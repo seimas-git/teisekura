@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1999, Nr. 11-239, i. k. 0991010ISTAIII-1019
+
 LIETUVOS RESPUBLIKOS RADIACINĖS SAUGOS ĮSTATYMAS
 
 1999 m. sausio 12 d. Nr. VIII-1019
@@ -152,7 +154,9 @@ VEIKLOS RADIACINĖS SAUGOS SRITYJE LICENCIJAVIMO SĄLYGOS
 
 1. Licencijas veiklai, nurodytai šio įstatymo 8 straipsnio 1 dalyje, išskyrus licencijas, kurias išduoda Branduolinės energijos įstatyme nurodytos valstybės institucijos, išduoda, perregistruoja, jų galiojimą sustabdo, atnaujina ir panaikina Radiacinės saugos centras.
 
-2. Leidimus radioaktyviąsias medžiagas, skirtas asmens ir visuomenės sveikatos priežiūros įstaigoms, įmonėms, mokslo ir mokymo įstaigoms bei valstybės valdymo ir savivaldos institucijoms, įvežti į Lietuvos Respubliką, išvežti iš jos, vežti tranzitu ar pervežti joje išduoda Aplinkos ministerija, suderinusi su Radiacinės saugos centru, o visais kitais atvejais - Aplinkos ministerijos teikimu Vyriausybė.
+2. Leidimus radioaktyviąsias medžiagas, skirtas asmens ir visuomenės sveikatos priežiūros įstaigoms, įmonėms, mokslo ir mokymo įstaigoms bei valstybės ir savivaldybių institucijoms, įvežti į Lietuvos Respubliką, išvežti iš jos, vežti tranzitu ar pervežti joje išduoda Radiacinės saugos centras, o visais kitais atvejais – Sveikatos apsaugos ministerijos teikimu Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2115](../../pakeitimai/2004/IX-2115.md), 2004-04-13, Žin., 2004, Nr. 60-2123 (2004-04-24), i. k. 1041010ISTA0IX-2115
 
 KETVIRTASIS SKIRSNIS
 RADIACINĖS SAUGOS REIKALAVIMAI
@@ -195,7 +199,9 @@ Juridinis asmuo ar įmonė, neturinti juridinio asmens teisių, turintys licenci
 
 1. Jonizuojančiosios spinduliuotės šaltinius, radiacinės saugos įrangą bei kitus įtaisus ir medžiagas, galinčius sąlygoti papildomą žmonių apšvitą, taip pat gaminius, turinčius jonizuojančiosios spinduliuotės šaltinių, galima parduoti ar naudoti tik nustačius, kad jie atitinka radiacinės saugos reikalavimus.
 
-2. Jonizuojančiosios spinduliuotės šaltinių, radiacinės saugos įrangos bei kitų įtaisų ir medžiagų, galinčių sąlygoti papildomą žmonių apšvitą, taip pat gaminių, turinčių jonizuojančiosios spinduliuotės šaltinių, radiacinės saugos reikalavimų atitiktį kontroliuoja Radiacinės saugos centras Sveikatos apsaugos ministerijos nustatyta tvarka, o tais atvejais, kai jonizuojančiosios spinduliuotės šaltiniai, radiacinės saugos įranga bei kiti įtaisai, medžiagos ir gaminiai, turintys jonizuojančiosios spinduliuotės šaltinių, gali sąlygoti papildomą įtaką aplinkai, - Radiacinės saugos centras kartu su Aplinkos ministerija.
+2. Jonizuojančiosios spinduliuotės šaltinių, radiacinės saugos įrangos bei kitų įtaisų ir medžiagų, galinčių sąlygoti papildomą žmonių apšvitą, taip pat gaminių, turinčių jonizuojančiosios spinduliuotės šaltinių, radiacinės saugos reikalavimų atitiktį kontroliuoja Radiacinės saugos centras Sveikatos apsaugos ministerijos nustatyta tvarka, o tais atvejais, kai jonizuojančiosios spinduliuotės šaltiniai, radiacinės saugos įranga bei kiti įtaisai, medžiagos ir gaminiai, turintys jonizuojančiosios spinduliuotės šaltinių, gali sąlygoti papildomą įtaką aplinkai, – Radiacinės saugos centras kartu su Aplinkos apsaugos agentūra.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2115](../../pakeitimai/2004/IX-2115.md), 2004-04-13, Žin., 2004, Nr. 60-2123 (2004-04-24), i. k. 1041010ISTA0IX-2115
 
 12 straipsnis. Darbuotojų pareigos
 
@@ -257,7 +263,9 @@ MAISTO PRODUKTŲ SĄLYGOTOS APŠVITOS RIBOJIMAS
 
 1. Leistinas maisto produktų, geriamojo vandens bei pašarų, galinčių įtakoti maisto produktų taršą, radioaktyviojo užterštumo normas ir šios taršos valstybinės ekspertizės bei kontrolės tvarką nustato Sveikatos apsaugos ministerija arba jos įgaliota institucija.
 
-2. Leistinas dirvožemio, galinčio įtakoti maisto produktų taršą, radioaktyviojo užterštumo normas ir šios taršos valstybinės ekspertizės bei kontrolės tvarką nustato Aplinkos ministerija kartu su Sveikatos apsaugos ministerija.
+2. Dirvožemio, galinčio daryti įtaką maisto produktų ir geriamojo vandens kokybei, radioaktyviojo užterštumo, atsiradusio dėl radiologinės ar branduolinės avarijos, leistinas normas ir kontrolės, ar atitinka normas, tvarką nustato Sveikatos apsaugos ministerija, suderinusi su Aplinkos ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2115](../../pakeitimai/2004/IX-2115.md), 2004-04-13, Žin., 2004, Nr. 60-2123 (2004-04-24), i. k. 1041010ISTA0IX-2115
 
 3. Maisto žaliavas, maisto produktus, geriamąjį vandenį ir besiliečiančias su jais medžiagas ir įrenginius, kurie neatitinka radiacinės saugos reikalavimų, gaminti, įvežti, išvežti, vežti tranzitu, perdirbti, realizuoti Lietuvos Respublikoje draudžiama.
 
@@ -338,3 +346,10 @@ Sveikatos apsaugos ministerija iki 1999 balandžio 1 d.:
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2115](../../pakeitimai/2004/IX-2115.md), 2004-04-13, Žin., 2004, Nr. 60-2123 (2004-04-24), i. k. 1041010ISTA0IX-2115
+Lietuvos Respublikos radiacinės saugos įstatymo 9, 11 ir 19 straipsnių pakeitimo įstatymas
