@@ -690,7 +690,11 @@ BAIGIAMOJI DALIS
 
 3) bankrutuojančios ar bankrutavusios įmonės turto pardavimo varžytynėse tvarką, suderintą su šio įstatymo ir Civilinio proceso kodekso atitinkamomis nuostatomis;
 
-4) teisės teikti bankroto administravimo paslaugas fiziniams ir juridiniams asmenims suteikimo tvarką.
+4) teisės teikti bankroto administravimo paslaugas fiziniams ir juridiniams asmenims suteikimo tvarką;
+
+5) sanavimo organizavimo tvarką ir sanavimo projekto reikalavimus, atsižvelgdama į šio įstatymo nuostatas.
+Papildyta straipsnio punktu:
+[Nr. VIII-962](../../pakeitimai/1998/VIII-962.md), 1998-12-10, Žin., 1998, Nr. 114-3189 (1998-12-30), i. k. 0981010ISTAVIII-962
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -702,3 +706,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-942](../../pakeitimai/1998/VIII-942.md), 1998-11-26, Žin., 1998, Nr. 109-2996 (1998-12-11), i. k. 0981010ISTAVIII-942
 Lietuvos Respublikos įmonių bankroto įstatymo 3, 21, 41 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-962](../../pakeitimai/1998/VIII-962.md), 1998-12-10, Žin., 1998, Nr. 114-3189 (1998-12-30), i. k. 0981010ISTAVIII-962
+Lietuvos Respublikos įmonių bankroto įstatymo 43 straipsnio papildymo įstatymas
