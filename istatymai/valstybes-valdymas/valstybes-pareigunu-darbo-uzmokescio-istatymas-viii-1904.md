@@ -121,8 +121,7 @@ dydžio koeficientus.
 alga apskaičiuojama atitinkamą pareiginės algos koeficientą, nustatytą šio
 įstatymo priedėlyje, padauginus iš Vyriausybės patvirtintos MMA. Pareiginė alga
 apvalinama vadovaujantis bendromis skaičių apvalinimo taisyklėmis taip, kad
-paskutinis skaitmuo būtų 0
-arba 5.
+paskutinis skaitmuo būtų 0 arba 5.
 3. Savivaldybių
 tarybų narių pagrindinėje darbovietėje negautas atlyginimas už laiką, praleistą
 tarybos, komitetų, komisijų, kolegijos posėdžiuose, taip pat už laiką,
@@ -320,12 +319,12 @@ laikotarpiu, taikomas Lietuvos Respublikos valstybės tarnybos įstatymo 69
 straipsnio 5 dalies 1 punkte nustatytas pareiginės algos koeficiento bazės
 dydis.
 7. Prokuratūros
-pareigūnams, kurių darbo užmokestis remiantis šio straipsnio 3 dalies
-1 punkto nuostatomis buvo mažinamas, nuo 2002 m. liepos 1 d. šis punktas
-netaikomas ir darbo užmokesčio mažinimas nutraukiamas.
+pareigūnams, kurių darbo užmokestis remiantis šio straipsnio 3 dalies 1 punkto
+nuostatomis buvo mažinamas, nuo 2002 m. liepos 1 d. šis punktas netaikomas ir
+darbo užmokesčio mažinimas nutraukiamas.
 8. Lietuvos
-Respublikos valstybės kontrolieriui ir jo pavaduotojams nuo 2003 m.
-sausio 1 d. šio įstatymo 7 straipsnio 3 dalies 1 punktas netaikomas.
+Respublikos valstybės kontrolieriui ir jo pavaduotojams nuo 2003 m. sausio 1 d.
+šio įstatymo 7 straipsnio 3 dalies 1 punktas netaikomas.
 
 *Pastaba.
 1. Pripažinti,
@@ -421,7 +420,8 @@ Pirmininko pirmasis pavaduotojas
 
 2.2.
 
-Pirmininko pavaduotojai
+Pirmininko pavaduotojai, Seimo
+  opozicijos lyderis
 
 13
 
@@ -554,10 +554,11 @@ Skirsnio
 pakeitimai:
 Nr. VIII-2057,
 00.10.17, Žin., 2000, Nr.92-2887 (00.10.31)
-[Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28,
-Žin., 2003, Nr. 17-703 (2003-02-19)
+[Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28, Žin., 2003, Nr. 17-703 (2003-02-19)
 [Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03, Žin., 2003, Nr. 59-2639 (2003-06-20)
 [Nr. IX-1918](../../pakeitimai/2003/IX-1918.md), 2003-12-18, Žin., 2003, Nr. 123-5589 (2003-12-30)
+[Nr. X-128](../../pakeitimai/2005/X-128.md), 2005-02-15,
+Žin., 2005, Nr. 28-877 (2005-02-26)
 
 *II. Teisėjų pareiginės algos
 
@@ -694,10 +695,9 @@ straipsnio 5 dalis (2000 m. rugpjūčio 29 d. ir 2001 m. kovo 27 d. redakcijos),
 7 straipsnio 6 dalies nuostata, įtvirtinanti pereinamąjį laikotarpį, ir šio įstatymo
 priedėlio II skirsnis “Teisėjų pareiginės algos” ta apimtimi, kuria juose
 nustatomas teisėjų, kurių darbo užmokestis yra didesnis už šio įstatymo
-nustatytą darbo užmokestį, darbo užmokesčio mažinimas, prieštarauja Lietuvos
-Respublikos Konstitucijos 5 straipsniui, 109 straipsniui, 114 straipsnio 1
-daliai ir Lietuvos Respublikos Konstitucijoje įtvirtintam teisinės valstybės
-principui.
+nustatytą darbo užmokestį, darbo užmokesčio mažinimas, prieštarauja Lietuvos Respublikos
+Konstitucijos 5 straipsniui, 109 straipsniui, 114 straipsnio 1 daliai ir
+Lietuvos Respublikos Konstitucijoje įtvirtintam teisinės valstybės principui.
 Skirsnio
 pakeitimai:
 Lietuvos
@@ -707,8 +707,8 @@ Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. IX-1390](../../pakeitimai/2003/IX-1390.md), 2003-03-25, Žin., 2003, Nr. 35-1464 (2003-04-11)
 
 III. Prokurorų pareiginės algos
-
-(MMA dydžiais)
+                                                                                                         (MMA
+dydžiais)
 
 Eil. Nr.
 
@@ -999,9 +999,9 @@ Vaiko teisių apsaugos kontrolierius
 
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Valstybinės lošimų
-  priežiūros komisijos,  Vertybinių popierių komisijos, Vyriausiosios rinkimų
-  komisijos ir Vyriausiosios tarnybinės etikos komisijos:
+  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Valstybinės
+  lošimų priežiūros komisijos,  Vertybinių popierių komisijos, Vyriausiosios
+  rinkimų  komisijos ir Vyriausiosios tarnybinės etikos komisijos:
 
 7.1.
 
@@ -1080,13 +1080,29 @@ nariai
 
 9,5
 
-   11.     Lietuvos
-Respublikos draudimo priežiūros komisija:
- 11.1.     pirmininkas                                                                                                  12
- 11.2.     pavaduotojai                                                                                                11
- 11.3.
+11.
+
+Lietuvos Respublikos draudimo
+  priežiūros komisija:
+
+11.1.
+
+pirmininkas
+
+12
+
+11.2.
+
+pavaduotojai
+
+11
+
+11.3.
+
 nariai
+
 9,5
+
 Pastaba. Komisijų ir
 tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis
 apskaičiuojamas proporcingai dirbtam laikui.
@@ -1103,11 +1119,10 @@ Nr. IX-349, 2001
 [Nr. IX-1045](../../pakeitimai/2002/IX-1045.md), 2002-07-05, Žin., 2002,
 Nr. 73-3104 (2002-07-19)
 [Nr. IX-1390](../../pakeitimai/2003/IX-1390.md), 2003-03-25, Žin., 2003, Nr. 35-1464 (2003-04-11)
-[Nr. IX-1738](../../pakeitimai/2003/IX-1738.md), 2003-09-18, Žin., 2003, Nr. 94-4247 (2003-10-08)
+[Nr. IX-1738](../../pakeitimai/2003/IX-1738.md), 2003-09-18,
+Žin., 2003, Nr. 94-4247 (2003-10-08)
 [Nr. IX-1918](../../pakeitimai/2003/IX-1918.md), 2003-12-18, Žin., 2003, Nr. 123-5589 (2003-12-30)
-
 __________________
-
 Pakeitimai:
 
 1.
@@ -1227,7 +1242,8 @@ STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 5(1) STRAIPSNIU IR
 14.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03, Žin., 2003, Nr. 59-2639 (2003-06-20)
+[Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03,
+Žin., 2003, Nr. 59-2639 (2003-06-20)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 4
 STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
@@ -1248,7 +1264,17 @@ VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2 STRAIPSNIO
 IR PRIEDĖLIO I BEI IV SKIRSNIŲ PAKEITIMO ĮSTATYMAS
 Šis
-įstatymas įsigalioja nuo 2004-01-01.
+įstatymas įsigalioja nuo 2004 m. sausio 1 d.
+
+17.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-128](../../pakeitimai/2005/X-128.md), 2005-02-15, Žin., 2005, Nr. 28-877 (2005-02-26)
+VALSTYBĖS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO I
+SKIRSNIO PAPILDYMO ĮSTATYMAS
+
+***Pabaiga***
 
 Konstitucinio
 Teismo nutarimai:
@@ -1260,28 +1286,28 @@ Respublikos Konstitucinis Teismas, Nutarimas
 2001, Nr. 62-2276 (2001-07-18)
 DĖL LIETUVOS RESPUBLIKOS VALSTYBĖS POLITIKŲ, TEISĖJŲ IR
 VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 4 STRAIPSNIO 1 IR 2 DALIŲ, 5
-STRAIPSNIO 1 IR 3 DALIŲ,
-7 STRAIPSNIO 3 DALIES 1 PUNKTO, 4, 5 IR 6 DALIŲ, ŠIO ĮSTATYMO PRIEDĖLIO II
-SKIRSNIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ
-BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 6 PRIEDĖLIO, LIETUVOS
-RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ
-RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9 STRAIPSNIO, LIETUVOS
-RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499 "DĖL
-VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS ORGANŲ VADOVŲ BEI KITŲ
-PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO TVARKOS", LIETUVOS
-RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL
-LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS SISTEMOS IR LIETUVOS
-RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI KITŲ DARBUOTOJŲ DARBO
-APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D.
-NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO
-30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS
-INSTITUCIJŲ VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO APMOKĖJIMO"
-DALINIO PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
+STRAIPSNIO 1 IR 3 DALIŲ, 7 STRAIPSNIO 3 DALIES 1 PUNKTO, 4, 5 IR 6 DALIŲ, ŠIO
+ĮSTATYMO PRIEDĖLIO II SKIRSNIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS
+BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 6
+PRIEDĖLIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ
+BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9
+STRAIPSNIO, LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO
+NR. 499 "DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS ORGANŲ
+VADOVŲ BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO TVARKOS",
+LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666
+"DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS SISTEMOS IR
+LIETUVOS RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI KITŲ
+DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M.
+GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
+1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR
+KONTROLĖS INSTITUCIJŲ VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO
+APMOKĖJIMO" DALINIO PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS
+KONSTITUCIJAI
 
 ***
 Pabaiga ***
 
 Redagavo:
-Aušra Bodin (2003-12-31)
+Aušrinė Trapinskienė (2005-02-28)
 
-aubodi@lrs.lt
+autrap@lrs.lt
