@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2001, Nr. 99-3516, i. k. 1011010ISTA00IX-575
+
 LIETUVOS RESPUBLIKOS
 ĮMONIŲ FINANSINĖS ATSKAITOMYBĖS
 Į S T A T Y M A S
@@ -133,6 +135,7 @@ Apskaitos informacija pateikiama nešališkai. Jos pateikimas neturėtų daryti 
 
 TREČIASIS SKIRSNIS
 FINANSINĖS ATSKAITOMYBĖS SUDARYMO REIKALAVIMAI
+TAR pastaba. Skirsnis įsigalioja 2004-01-01.
 
 15 straipsnis. Bendrieji finansinės atskaitomybės reikalavimai
 
@@ -196,6 +199,7 @@ Po metinės finansinės atskaitomybės patvirtinimo paaiškėjusių klaidų tais
 
 KETVIRTASIS SKIRSNIS
 FINANSINĖS ATSKAITOMYBĖS SUDĖTIS IR ATASKAITŲ APIBŪDINIMAS
+TAR pastaba. Skirsnis įsigalioja 2004-01-01.
 
 21 straipsnis. Finansinės atskaitomybės sudėtis
 
@@ -271,6 +275,7 @@ Finansinę atskaitomybę sudaro šios finansinės ataskaitos:
 
 PENKTASIS SKIRSNIS
 VERTINIMO TAISYKLĖS
+TAR pastaba. Skirsnis įsigalioja 2004-01-01.
 
 25 straipsnis. Turto ir įsipareigojimų įvertinimo taisyklės
 
@@ -307,12 +312,24 @@ BAIGIAMOSIOS NUOSTATOS
 
 29 straipsnis. Įstatymo įsigaliojimas ir taikymas
 
-1. Įstatymas įsigalioja nuo 2003 m. sausio 1 d., išskyrus 15 straipsnio 5 dalį.
+1. Įstatymas įsigalioja nuo 2003 m. sausio 1 d., išskyrus trečiąjį, ketvirtąjį ir penktąjį skirsnius.
 
-2. Įstatymo 15 straipsnio 5 dalis įsigalioja nuo 2004 m. sausio 1 d.
+2. Įstatymo trečiasis, ketvirtasis ir penktasis skirsniai įsigalioja nuo 2004 m. sausio 1 d.
 
-3. Pagal šį Įstatymą rengiama 2003 metų ir vėlesnių metų įmonių finansinė atskaitomybė.
+3. Pagal šį Įstatymą rengiama 2004 metų ir vėlesnių metų įmonių finansinė atskaitomybė.
+
+4. Iki 2004 metų finansinė atskaitomybė rengiama pagal Vyriausybės ir Finansų ministerijos teisės aktus, reglamentuojančius finansinės atskaitomybės sudarymą.
+
+Straipsnio pakeitimai:
+[Nr. IX-1261](../../pakeitimai/2002/IX-1261.md), 2002-12-10, Žin., 2002, Nr. 123-5546 (2002-12-24), i. k. 1021010ISTA0IX-1261
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1261](../../pakeitimai/2002/IX-1261.md), 2002-12-10, Žin., 2002, Nr. 123-5546 (2002-12-24), i. k. 1021010ISTA0IX-1261
+Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo 29 straipsnio pakeitimo įstatymas
