@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1997, Nr. 114-2868, i. k. 0971010ISTAVIII-541
+
 LIETUVOS RESPUBLIKOS
 VALSTYBĖS PARAMOS GINKLUOTO PASIPRIEŠINIMO (REZISTENCIJOS) DALYVIAMS
 Į S T A T Y M A S
@@ -27,7 +29,9 @@ Vilnius
 
 4) sužalotiems kovose – 5 600 Lt.
 
-2. Pašalpos išmokamos per 2 metus iš valstybės biudžeto. Pašalpų mokėjimo tvarką nustato Vyriausybė.
+2. Pašalpos išmokamos iš valstybės biudžeto. Pašalpų mokėjimo tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1471](../../pakeitimai/1999/VIII-1471.md), 1999-12-07, Žin., 1999, Nr. 108-3131 (1999-12-22), i. k. 0991010ISTAIII-1471
 
 4 straipsnis. Karių savanorių laidojimo tvarka
 
@@ -44,3 +48,10 @@ Vyriausybė iki 1998 m. vasario 1 d. parengia ir pateikia Seimui valstybės para
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1471](../../pakeitimai/1999/VIII-1471.md), 1999-12-07, Žin., 1999, Nr. 108-3131 (1999-12-22), i. k. 0991010ISTAIII-1471
+Lietuvos Respublikos valstybės paramos ginkluoto pasipriešinimo (rezistencijos) dalyviams įstatymo 3 straipsnio pakeitimo įstatymas
