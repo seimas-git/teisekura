@@ -374,9 +374,13 @@ Nekilnojamojo turto registrą sudaro atskirų nekilnojamųjų daiktų registro �
 
 36 straipsnis. Nekilnojamojo turto registro duomenų turinys
 
-1. Nekilnojamojo turto registro pirmojoje dalyje įrašomi kadastro duomenys apie nekilnojamąjį daiktą.
+1. Nekilnojamojo turto registro pirmojoje dalyje Nekilnojamojo turto kadastro įstatymo nustatyta tvarka įrašomi tekstiniai nekilnojamojo daikto kadastro duomenys.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1583](../../pakeitimai/2003/IX-1583.md), 2003-05-27, Žin., 2003, Nr. 57-2531 (2003-06-13), i. k. 1031010ISTA0IX-1583
 
-2. Nekilnojamojo turto registro antrojoje dalyje įrašomi grafiniai duomenys apie įregistruoto nekilnojamojo daikto buvimo vietą bei padėtį valstybinėje geodezinių koordinačių sistemoje – nekilnojamojo turto registro žemėlapis.
+2. Nekilnojamojo turto registro antrojoje dalyje Nekilnojamojo turto kadastro įstatymo nustatyta tvarka įrašomi grafiniai nekilnojamojo daikto kadastro duomenys apie nekilnojamojo daikto padėtį valstybinėje koordinačių sistemoje – nekilnojamojo turto kadastro žemėlapis.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1583](../../pakeitimai/2003/IX-1583.md), 2003-05-27, Žin., 2003, Nr. 57-2531 (2003-06-13), i. k. 1031010ISTA0IX-1583
 
 3. Nekilnojamojo turto registro trečiojoje dalyje įrašomos daiktinės teisės į nekilnojamąjį daiktą ir duomenys apie šių teisių turėtojus.
 
@@ -450,7 +454,10 @@ Nekilnojamojo turto registras tvarkomas lėšomis, gautomis už nekilnojamojo da
 
 45 straipsnis. Nekilnojamojo turto registro reorganizavimas ir likvidavimas
 
-Nekilnojamojo turto registras reorganizuojamas ir likviduojamas įstatymu. Likvidavus nekilnojamojo turto registrą, dokumentai, pagal kuriuos buvo įregistruotas nekilnojamasis daiktas, daiktinės teisės į jį, šių teisių suvaržymai, juridiniai faktai, bei nekilnojamojo turto registro žemėlapiai Archyvų įstatymo nustatyta tvarka perduodami Valstybės archyvui, o reorganizavus nekilnojamojo turto registrą, – naujajam registrui.
+Nekilnojamojo turto registras reorganizuojamas ir likviduojamas įstatymu. Likvidavus nekilnojamojo turto registrą, dokumentai, pagal kuriuos buvo įregistruotas nekilnojamasis daiktas, daiktinės teisės į jį, šių teisių suvaržymai, juridiniai faktai, Archyvų įstatymo nustatyta tvarka perduodami Valstybės archyvui, o reorganizavus nekilnojamojo turto registrą – naujajam registrui.
+
+Straipsnio pakeitimai:
+[Nr. IX-1583](../../pakeitimai/2003/IX-1583.md), 2003-05-27, Žin., 2003, Nr. 57-2531 (2003-06-13), i. k. 1031010ISTA0IX-1583
 
 46 straipsnis. Nekilnojamojo turto registro integravimas į Lietuvos Respublikos kadastrų ir registrų informacinę sistemą
 
@@ -486,3 +493,8 @@ Lietuvos Respublikos nekilnojamojo turto registro įstatymo 5, 12, 16, 22, 29, 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-391](../../pakeitimai/2001/IX-391.md), 2001-06-21, Žin., 2001, Nr. 55-1948 (2001-06-27), i. k. 1011010ISTA00IX-391
 Lietuvos Respublikos nekilnojamojo turto registro įstatymo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1583](../../pakeitimai/2003/IX-1583.md), 2003-05-27, Žin., 2003, Nr. 57-2531 (2003-06-13), i. k. 1031010ISTA0IX-1583
+Lietuvos Respublikos nekilnojamojo turto registro įstatymo 36 ir 45 straipsnių pakeitimo įstatymas
