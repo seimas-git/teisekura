@@ -234,7 +234,9 @@ Straipsnio dalies pakeitimai:
 
 7. Asmenims, paleidžiamiems iš kardomojo kalinimo vietos, kelionės į gyvenamąją arba darbo vietą išlaidas apmoka, aprūpina juos maisto produktais arba pinigais kelionei, taip pat skiria vienkartinę iki minimalaus gyvenimo lygio dydžio piniginę pašalpą kardomojo kalinimo vietos administracija Vyriausybės nustatyta tvarka.
 
-8. Kalinamųjų mitybos ir materialinio buitinio aprūpinimo normas nustato Vyriausybė.
+8. Kalinamųjų mitybos ir materialinio buitinio aprūpinimo normas nustato Vyriausybė arba jos įgaliota institucija
+Straipsnio dalies pakeitimai:
+[Nr. IX-2058](../../pakeitimai/2004/IX-2058.md), 2004-03-16, Žin., 2004, Nr. 47-1549 (2004-03-30), i. k. 1041010ISTA0IX-2058
 
 19 straipsnis. Kalinamųjų medicinos aptarnavimas
 
@@ -610,3 +612,8 @@ Lietuvos Respublikos kardomojo kalinimo įstatymo 5, 15, 19, 32 ir 33 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-431](../../pakeitimai/2001/IX-431.md), 2001-07-05, Žin., 2001, Nr. 62-2230 (2001-07-18), i. k. 1011010ISTA00IX-431
 Lietuvos Respublikos kardomojo kalinimo įstatymo 10, 15, 18 straipsnių bei 1 priedėlio pakeitimo ir papildymo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2058](../../pakeitimai/2004/IX-2058.md), 2004-03-16, Žin., 2004, Nr. 47-1549 (2004-03-30), i. k. 1041010ISTA0IX-2058
+Lietuvos Respublikos kardomojo kalinimo įstatymo 18 straipsnio pakeitimo įstatymas
