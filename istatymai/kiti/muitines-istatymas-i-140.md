@@ -45,6 +45,11 @@ Muitinės procedūras ir jų atlikimo tvarką nustato Lietuvos Respublikos Vyria
 Straipsnio pakeitimai:
 [Nr. I-536](../../pakeitimai/1994/I-536.md), 1994-07-12, Žin., 1994, Nr. 58-1129 (1994-07-29), i. k. 0941010ISTA000I-536
 
+101 straipsnis. Prekės bei kitos vertybės, neteisėtai gabenamos per Lietuvos Respublikos muitų sieną ir neturinčios savininko arba kurių savininkas muitinio tikrinimo metu nežinomas, teismo sprendimu pereina valstybės nuosavybėn pagal muitinės pareiškimą.
+Pareiškimas paduodamas suėjus dviems mėnesiams nuo tos dienos, kurią neteisėtai gabenamos prekės bei kitos vertybės buvo paimtos į muitinės apskaitą.
+Papildyta straipsniu:
+[Nr. I-752](../../pakeitimai/1995/I-752.md), 1995-01-12, Žin., 1995, Nr. 7-141 (1995-01-20), i. k. 0951010ISTA000I-752
+
 11 straipsnis. Muitinė laikosi jos veiklą reglamentuojančių tarptautinių susitarimų.
 
 III. MUITINĖS STRUKTŪRA
@@ -121,3 +126,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-536](../../pakeitimai/1994/I-536.md), 1994-07-12, Žin., 1994, Nr. 58-1129 (1994-07-29), i. k. 0941010ISTA000I-536
 Dėl Lietuvos Respublikos muitinės įstatymo pakeitimo ir papildymo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-752](../../pakeitimai/1995/I-752.md), 1995-01-12, Žin., 1995, Nr. 7-141 (1995-01-20), i. k. 0951010ISTA000I-752
+Dėl Lietuvos Respublikos muitinės įstatymo ir Civilinio kodekso pakeitimo ir papildymo
