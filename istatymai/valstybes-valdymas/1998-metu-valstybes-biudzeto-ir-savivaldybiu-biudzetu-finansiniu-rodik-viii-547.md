@@ -1,4 +1,4 @@
-Redagavo: Ramunė Lūžaitė (1998.06.12)
+Redagavo: Ramunė Lūžaitė (1998.12.22)
 
 Įstatymas paskelbtas: Žin., 1997, Nr.114-2869
 Neoficialus įstatymo tekstas
@@ -12,12 +12,20 @@ LIETUVOS RESPUBLIKOS 1998
 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
 PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
-*** Pabaiga ***
+2.
+Lietuvos Respublikos Seimas,
+Įstatymas
+Nr. VIII-944, 98.12.01,
+Žin., 1998, Nr.111 (98.12.18)
+LIETUVOS RESPUBLIKOS 1998
+METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
+PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
+*** Pabaiga ***
 LIETUVOS RESPUBLIKOS
 1998
-METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
-PATVIRTINIMO
+METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO
+
 ĮSTATYMAS
 1997 m. gruodžio 2 d. Nr. VIII-547
 Vilnius
@@ -27,10 +35,9 @@ išlaidų
               patvirtinimas
 
 1. Patvirtinti Lietuvos Respublikos 1998 metų
-valstybės biudžetą - 7009790 tūkst. litų pajamų,
-7704790 tūkst. litų išlaidų (išlaidos viršija pajamas
-695000 tūkst. litų) ir 100000 tūkst. litų kasos apyvartos
-lėšų (1, 2, 3 priedėliai).
+valstybės biudžetą 6711962 tūkst. litų pajamų, 7406962 tūkst. litų
+išlaidų (išlaidos viršija pajamas 695000 tūkst. litų) ir
+100000 tūkst. litų kasos apyvartos lėšų (1, 2, 3 priedėliai).
 2. Nustatyti, kad valstybės biudžeto asignavimų
 sumos darbo užmokesčiui, nurodytos 1 priedėlyje, yra maksimalios ir jų
 ekonomija asignavimų valdytojų nuožiūra gali būti naudojama kitoms
@@ -39,15 +46,18 @@ paprastosioms išlaidoms finansuoti.
 Straipsnio pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
+Nr. VIII-944, 98.12.01,
+Žin., 1998, Nr.111 (98.12.18)
 2 straipsnis. Savivaldybių
 biudžetų finansinių rodiklių patvirtinimas
 
 1. Patvirtinti savivaldybių biudžetams skiriamo
 fizinių asmenų pajamų mokesčio dalis procentais, valstybės biudžeto bendrąją
-dotaciją mokestinėms pajamoms išlyginti - 356204 tūkst. litų ir savivaldybių
-išlaidų struktūros skirtumams išlyginti - 39578 tūkst. litų (4 priedėlis).
+dotaciją mokestinėms pajamoms išlyginti - 356204 tūkst. litų ir
+savivaldybių išlaidų struktūros skirtumams išlyginti - 39578 tūkst. litų
+(4 priedėlis).
 2. Patvirtinti specialias  tikslines dotacijas -
-424099 tūkst. litų savivaldybių biudžetams, iš jų:
+377099 tūkst. litų savivaldybių biudžetams, iš jų:
 1) asignavimus grįžtantiems į Lietuvą politiniams
 kaliniams ir tremtiniams namams, butams statyti arba pirkti - 3000 tūkst. litų;
 2) asignavimus kompensacijoms už valstybės
@@ -61,7 +71,7 @@ Valstybinių pašalpų šeimoms, auginančioms vaikus, įstatymą - 12000 tūkst
 5) rezervą savivaldybių biudžetams dėl Savivaldybių
 biudžetų pajamų nustatymo metodikos įstatymo taikymo - 15000 tūkst. litų;
 6) savivaldybių biudžetų ir valstybės biudžeto
-mokestinių pajamų išlyginimo rezervą - 70000 tūkst. litų, iš jų 12270 tūkst.
+mokestinių pajamų išlyginimo rezervą - 23000 tūkst. litų, iš jų 12270 tūkst.
 litų paskirstyti pagal 6 priedėlį;
 7) likusią specialios dotacijos sumą - 188735 tūkst.
 litų (5 priedėlis);
@@ -71,6 +81,8 @@ darbuotojų darbo užmokesčiui padidinti - 51252 tūkst. litų.
 Straipsnio pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
+Nr. VIII-944, 98.12.01,
+Žin., 1998, Nr.111 (98.12.18)
 3 straipsnis. Savivaldybių
 biudžetų tvirtinimas
 
@@ -119,8 +131,8 @@ užsienio paskolų su valstybės garantija limitą - 2460000 tūkst. litų.
 straipsnis. Valstybės teikiamų garantijų už garantijų institucijų ir draudimo
 įmonių įsipareigojimus pagal garantijos ar draudimo sutartis limitas
 
-Nustatyti 1998 metais valstybės teikiamų garantijų
-už garantijų institucijų ir draudimo įmonių įsipareigojimus pagal garantijos ar
+Nustatyti 1998 metais valstybės teikiamų garantijų už
+garantijų institucijų ir draudimo įmonių įsipareigojimus pagal garantijos ar
 draudimo sutartis limitą - 480000 tūkst. litų.
 
 Straipsnio pakeitimai:
@@ -172,34 +184,32 @@ rezervo naudojimas
 
 Nustatyti šią savivaldybių biudžetų ir valstybės
 biudžeto mokestinių pajamų išlyginimo rezervo naudojimo tvarką:
-1) iš rezervo lėšų padengiamos 1997 metais negautos
-savivaldybių biudžetų pajamos, t.y. pajamų, priimtų skaičiuojant 1997 metų
-normatyvus ir dotacijas, ir faktiškai gautų pajamų (įskaitant 1997 metais iš
-valstybės biudžeto perduotas lėšas savivaldybių negautoms pajamoms padengti)
-skirtumas. Faktiškai gautos savivaldybių pajamos turi būti padidintos įmokomis,
-kurios negautos dėl 1997 metais savivaldybių tarybų sprendimais suteiktų
-mokesčių lengvatų;
-2) per 1998 metus Finansų ministerija teikia
-mokestinių pajamų išlyginimo rezervo lėšų kreditus savivaldybėms, kuriose
-nevykdomi biudžetų mokestinių pajamų planai;
-3) 1998 metų antrame pusmetyje rezervo lėšomis
-padengiamos savivaldybių biudžetų 1998 metais negautos planuotos mokestinės
-pajamos (pagal mokestinių pajamų plano įvykdymo duomenis);
-4) iš nepanaudotų pagal šio straipsnio 1 ir  3
-punktus rezervo lėšų padengiamos valstybės biudžeto 1998 metais negautos
-planuotos mokestinės pajamos (pagal mokestinių pajamų plano įvykdymo duomenis);
-5) nepanaudotas pagal šio straipsnio 1, 3 ir 4
-punktus mokestinių pajamų išlyginimo  rezervo likutis paskirstomas taip:
-a) savivaldybių butų fondui kaupti - ne daugiau kaip
-10 mln. litų;
-b) likusi suma - Vyriausybės
-rezervo fondui.
+1) per metus Finansų ministerija teikia mokestinių
+pajamų išlyginimo rezervo lėšų kreditus savivaldybėms, kuriose nevykdomi
+biudžetų mokestinių pajamų planai;
+2) Lietuvos Respublikos Vyriausybė savivaldybių
+biudžetų ir valstybės biudžeto mokestinių pajamų išlyginimo rezervo lėšas iki
+1998 m. gruodžio 20 d. paskirsto taip:
+a) savivaldybių biudžetų 1998 metais negautoms
+mokestinėms pajamoms dengti (pagal mokestinių pajamų plano numatomo įvykdymo
+duomenis);
+b) iš nepanaudotų pagal šio straipsnio 2 punkto a
+papunktį rezervo lėšų padengiamos valstybės biudžeto 1998 metais negautos
+planuotos mokestinės pajamos (pagal mokestinių pajamų plano numatomo įvykdymo
+duomenis);
+c) nepanaudotas pagal šio straipsnio 2 punkto a ir b
+papunkčius mokestinių pajamų išlyginimo rezervo likutis skiriamas savivaldybių
+butų fondui kaupti.
 
 Straipsnio pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
-12 straipsnis. Savivaldybių
-atsiskaitymas už sunaudotus energetinius išteklius
+Nr. VIII-944, 98.12.01,
+Žin., 1998, Nr.111 (98.12.18)
+
+12 straipsnis. Savivaldybių atsiskaitymas už
+sunaudotus energetinius
+                išteklius
 
 1. Savivaldybės užtikrina, kad būtų laiku
 atsiskaitoma už sunaudotus energetinius išteklius.
@@ -241,7 +251,8 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą
 RESPUBLIKOS PREZIDENTAS                                  ALGIRDAS
 BRAZAUSKAS
 
-                                              Lietuvos Respublikos
+                                              Lietuvos
+Respublikos
                                               1997
 m. gruodžio 2 d.
                                               įstatymo
@@ -253,34 +264,31 @@ LIETUVOS
 RESPUBLIKOS 1998 METŲ
 VALSTYBĖS
 BIUDŽETAS
-
-                                                                                                       tūkst.
-Lt
+tūkst. Lt
 
 Pajamos
 
-Iš
-  viso
+Iš viso
 
 MOKESTINĖS PAJAMOS
 
 Juridinių asmenų pelno
   mokestis
 
-621800
+610592
 
 Pridėtinės vertės mokestis
 
-3884203
+3829172
 
 Akcizai
 
-1681560
+1334000
 
 Tarptautinės prekybos ir
   sandorių mokesčiai
 
-170000
+267290
 
 Konsulinis mokestis
 
@@ -288,123 +296,127 @@ Konsulinis mokestis
 
 Žyminis mokestis
 
-115600
+118157
 
 NEMOKESTINĖS PAJAMOS
 
 Lietuvos banko likutinis
   pelnas
 
-23000
+9065
 
 Mokestis už valstybinius
   gamtos išteklius
 
-46522
+30472
 
 Palūkanos už valstybės
   kapitalo naudojimą
 
-12428
+12364
 
 Gautos palūkanos už
   paskolas ūkiniams subjektams
 
-154359
+170856
 
 Dividendai už akcijas
 
-45000
+77197
 
 Pajamos iš baudų ir
   konfiskacijos
 
-19200
+13448
 
 Mokestis už aplinkos
   teršimą
 
-26264
+20147
 
 Kitos
 
-51000
+60348
 
 IŠ VISO
 
-6885936
+6588108
 
-Biudžeto lėšų 1998m.
-  sausio 1d. likutis
+Biudžeto lėšų 1998 m.
+  sausio 1 d. likutis
 
 123854
 
 IŠ VISO
 
-7009790
+6711962
 
-1 priedėlio tęsinys
 IŠLAIDOS
-tūkst. Lt
 
-Ministerijų, departamentų, valstybinių
+                                                    1
+   priedėlio tęsinys
+tūkst.
+   Lt
 
 Iš jų
 
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
+Ministerijų,
+   departamentų, valstybinių tarnybų, įmonių, įstaigų ir
+   organizacijų-asignavimų
 
-Iš viso
+Iš
+   viso
 
-paprastosios išlaidos
+paprastosios
+   išlaidos
 
-nepaprastosios
+nepapras-tosios
+   išlaidos
 
-asignavimų
-  valdytojų pavadinimas
+valdytojų
+   pavadinimas
 
 iš
-  viso
+   viso
 
-iš jų darbo užmokestis
-
-išlaidos
+iš
+   jų darbo užmokestis
 
 Lietuvos Respublikos Prezidentūra
 
-34463
+34088
 
-18463
+15163
 
 3231
 
-16000
+18925
 
 Lietuvos Respublikos Seimas
 
-52216
+52986
 
-48216
+48616
 
-20355
+20509
 
-4000
+4370
 
 Vyriausioji rinkimų komisija
 
-3364
+3297
 
-3314
+3247
 
-2037
+1981
 
 50
 
 Seimo kontrolierių įstaiga
 
-2740
+2686
 
-2620
+2566
 
 1618
 
@@ -412,9 +424,9 @@ Seimo kontrolierių įstaiga
 
 Lietuvos Respublikos Konstitucinis Teismas
 
-4790
+4730
 
-4640
+4580
 
 2680
 
@@ -428,8 +440,8 @@ Lietuvos Respublikos valstybės kontrolė
 
 9529
 
-Valstybinė lietuvių kalbos komisija prie Lietuvos Respublikos
-  Seimo
+Valstybinė lietuvių kalbos komisija prie Lietuvos
+  Respublikos Seimo
 
 4212
 
@@ -439,51 +451,51 @@ Valstybinė lietuvių kalbos komisija prie Lietuvos Respublikos
 
 143
 
-Vyriausioji tarnybinės etikos  komisija
+Vyriausioji tarnybinės etikos komisija
 
-500
+194
 
-470
+164
 
-270
+96
 
 30
 
-Nacionalinė sveikatos taryba
-
-121
-
-107
-
-66
-
-14
-
 Žurnalistų etikos inspektorius
 
-162
+159
 
-157
+154
 
 104
 
 5
 
+Nacionalinės sveikatos taryba
+
+119
+
+90
+
+51
+
+29
+
 Valstybinė paminklosaugos komisija
 
-1045
+1020
 
-745
+677
 
 401
 
-300
+343
 
 Lietuvos Respublikos vertybinių popierių komisija
 
-3738
-
 3538
+
+3338
 
 1423
 
@@ -491,211 +503,151 @@ Lietuvos Respublikos vertybinių popierių komisija
 
 Lietuvos Respublikos Vyriausybės kanceliarija
 
-17924
+17551
 
-17424
+17064
 
 6461
 
-500
+487
 
-Valstybinė energetikos išteklių kainų ir energetinės veiklos
-  kontrolės komisija
+Valstybinė energetikos išteklių kainų ir
+  energetinės veiklos kontrolės komisija
 
-1399
+1373
 
-1269
+1243
 
 721
 
 130
 
-I.
-  Ministerijos
+I. Ministerijos
 
 Aplinkos ministerija
 
-42052
+48530
 
-40702
+46280
 
-17246
+18441
 
-1350
-
-Europos reikalų ministerija
-
-3420
-
-3320
-
-1584
-
-100
+2250
 
 Finansų ministerija
 
-29340
+17966
 
-27775
+16901
 
 6376
 
-1565
+1065
 
 Krašto apsaugos ministerija
 
-462121
+452114
 
-397097
+386820
 
-169959
+161359
 
-65024
+65294
 
 Kultūros ministerija
 
-122636
+120967
 
-113558
+112089
 
-13258
+13343
 
-9078
-
-Ryšių ir informatikos ministerija
-
-13614
-
-10444
-
-1313
-
-3170
+8878
 
 Socialinės apsaugos ir darbo ministerija
 
-562653
+555283
 
-537053
+529683
 
 47053
 
 25600
 
-Statybos ir urbanistikos ministerija
-
-7569
-
-6669
-
-1394
-
-900
-
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
-
-Ministerijų,
-  departamentų, valstybinių
-
-Iš
-  jų
-
-tarnybų, įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
 Susisiekimo ministerija
 
-15438
+18452
 
-10953
+13524
 
-2300
+3055
 
-4485
+4928
 
 Sveikatos apsaugos ministerija
 
-121418
+120193
 
-85491
+84401
 
 45664
 
-35927
+35792
 
 Švietimo ir mokslo ministerija
 
-312684
+310854
 
-282607
+281107
 
-126239
+129395
 
-30077
+29747
 
 Teisingumo ministerija
 
-14815
+10615
 
-14175
+9975
 
 4990
 
 640
 
-Užsienio reikalų ministerija
-
-115792
-
-102726
-
-31908
-
-13066
-
 Ūkio ministerija
 
-75715
+74234
 
-71515
+70084
 
 5156
 
-4200
+4150
 
-Valdymo reformų ir savivaldybių reikalų ministerija
+Užsienio
+  reikalų ministerija
 
-4017
+112883
 
-3517
+100290
 
-1296
+31908
 
-500
+12593
 
-Vidaus reikalų ministerija
+Valdymo reformų ir savivaldybių reikalų
+  ministerija
+
+15516
+
+12098
+
+2234
+
+3418
+
+Vidaus
+  reikalų ministerija
 
 148576
 
@@ -705,332 +657,301 @@ Vidaus reikalų ministerija
 
 20045
 
-Žemės ūkio ministerija
+Žemės
+  ūkio ministerija
 
-569364
+560415
 
-518333
+510784
 
-58939
+56992
 
-51031
+49631
 
-II.
-  Apskritys
+II. Apskritys
 
 Alytaus apskrities viršininko administracija
 
-23236
+23472
 
-19024
+19750
 
 9249
 
-4212
-
-iš
-  jų: melioracijai ir dirvų kalkinimui
-
-3340
-
-3340
-
-  žemės reformai
-
-2462
-
-2462
-
-Kauno apskrities viršininko administracija
-
-43381
-
-32160
-
-15760
-
-11221
-
-iš
-  jų: melioracijai ir dirvų kalkinimui
-
-9900
-
-9900
-
-  žemės reformai
-
-3821
-
-3821
-
-Klaipėdos apskrities viršininko administracija
-
-38887
-
-25002
-
-12406
-
-13885
-
-iš
-  jų: melioracijai ir dirvų kalkinimui
-
-10520
-
-10520
-
-  žemės reformai
-
-2328
-
-2328
-
-Marijampolės apskrities viršininko administracija
-
-20294
-
-13182
-
-5133
-
-7112
-
-iš
-  jų: melioracijai ir dirvų kalkinimui
-
-6225
-
-6225
-
-  žemės reformai
-
-2138
-
-2138
-
-Panevėžio apskrities viršininko administracija
-
-32206
-
-20819
-
-9065
-
-11387
-
-iš
-  jų: melioracijai ir dirvų kalkinimui
-
-11035
-
-11035
-
-  žemės reformai
-
-3702
-
-3702
-
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
-
-Ministerijų,
-  departamentų, valstybinių
-
-Iš
-  jų
-
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
-Šiaulių apskrities viršininko administracija
-
-38134
-
-24551
-
-11443
-
-13583
-
-iš
-  jų: melioracijai ir dirvų kalkinimui
-
-12195
-
-12195
-
-  žemės reformai
-
-3583
-
-3583
-
-Tauragės apskrities viršininko administracija
-
-15366
-
-9785
-
-3981
-
-5581
-
-iš
-  jų: melioracijai ir dirvų kalkinimui
-
-5325
-
-5325
-
-  žemės reformai
-
-2138
-
-2138
-
-Telšių apskrities viršininko administracija
-
-25102
-
-13869
-
-5911
-
-11233
+3722
 
 iš jų: melioracijai ir dirvų kalkinimui
 
-5920
+2850
 
-5920
+2850
 
-  žemės reformai
+         žemės reformai vykdyti
 
-2332
+3616
 
-2332
+3616
+
+Kauno apskrities viršininko administracija
+
+42246
+
+32394
+
+15760
+
+9852
+
+iš jų: melioracijai ir dirvų kalkinimui
+
+8553
+
+8553
+
+         žemės reformai vykdyti
+
+5000
+
+5000
+
+Klaipėdos apskrities viršininko administracija
+
+37931
+
+24959
+
+12406
+
+12972
+
+iš jų:melioracijai ir dirvų kalkinimui
+
+9617
+
+9617
+
+        žemės reformai vykdyti
+
+2963
+
+2963
+
+Marijampolės apskrities viršininko administracija
+
+20449
+
+14104
+
+5133
+
+6345
+
+iš jų: melioracijai ir dirvų kalkinimui
+
+5470
+
+5470
+
+         žemės reformai vykdyti
+
+3398
+
+3398
+
+Panevėžio apskrities viršininko administracija
+
+31724
+
+22114
+
+9065
+
+9610
+
+iš jų: melioracijai ir dirvų kalkinimui
+
+9268
+
+9268
+
+         žemės reformai vykdyti
+
+5450
+
+5450
+
+Šiaulių apskrities viršininko administracija
+
+37175
+
+24844
+
+11443
+
+12331
+
+iš jų: melioracijai ir dirvų kalkinimui
+
+10943
+
+10943
+
+žemės reformai vykdyti
+
+4398
+
+4398
+
+Tauragės apskrities viršininko  administracija
+
+14906
+
+10211
+
+3981
+
+4695
+
+iš jų: melioracijai ir dirvų kalkinimui
+
+4439
+
+4439
+
+          žemės reformai vykdyti
+
+2787
+
+2787
+
+Telšių apskrities viršininko administracija
+
+24936
+
+14003
+
+5911
+
+10933
+
+iš jų: melioracijai ir dirvų kalkinimui
+
+5632
+
+5632
+
+        žemės reformai vykdyti
+
+2782
+
+2782
 
 Utenos apskrities viršininko administracija
 
-26131
+25629
 
-18276
+18580
 
 8190
 
-7855
+7049
 
-iš
-  jų: melioracijai ir dirvų kalkinimui
+iš jų: melioracijai ir dirvų kalkinimui
 
-6820
+6026
 
-6820
+6026
 
-  žemės reformai
+        žemės reformai vykdyti
 
-3628
+4478
 
-3628
+4478
 
 Vilniaus apskrities viršininko administracija
 
-53717
+52451
 
-42975
+42627
 
 19894
 
-10742
+9824
 
-iš
-  jų: melioracijai ir dirvų kalkinimui
+iš jų: melioracijai ir dirvų kalkinimui
 
-8720
+7822
 
-8720
+7822
 
-  žemės reformai
+         žemės reformai vykdyti
 
-4721
+5361
 
-4721
+5361
 
-III. Departamentai, tarnybos ir inspekcijos
+III. Departamentai, tarnybos ir
+  inspekcijos
 
-Lietuvos archyvų departamentas prie Lietuvos Respublikos
-  Vyriausybės
+Lietuvos archyvų departamentas prie Lietuvos
+  Respublikos Vyriausybės
 
-10503
+10376
 
-9226
+9124
 
 5233
 
-1277
+1252
 
-Kūno kultūros ir sporto departamentas prie Lietuvos
+Europos teisės departamentas prie Lietuvos
   Respublikos Vyriausybės
 
-33847
+1468
 
-27897
+1468
+
+832
+
+Europos komitetas prie Lietuvos Respublikos
+  Vyriausybės
+
+3680
+
+3580
+
+1794
+
+100
+
+Kūno kultūros ir sporto departamentas prie
+  Lietuvos Respublikos Vyriausybės
+
+32989
+
+27039
 
 2753
 
 5950
 
-Regioninių problemų ir tautinių mažumų departamentas prie
-  Lietuvos Respublikos Vyriausybės
+Regioninių problemų ir tautinių mažumų
+  departamentas prie Lietuvos Respublikos   Vyriausybės
 
-7626
+7566
 
-3604
+3544
 
 1208
 
 4022
 
-Valstybės saugumo departamentas
+Statistikos departamentas prie Lietuvos
+  Respublikos Vyriausybės
 
-20044
+19017
 
-15340
-
-9268
-
-4704
-
-Statistikos departamentas prie Lietuvos Respublikos
-  Vyriausybės
-
-19117
-
-14806
+14706
 
 7046
 
@@ -1038,16 +959,16 @@ Statistikos departamentas prie Lietuvos Respublikos
 
 Teismų departamentas prie Teisingumo ministerijos
 
-1535
+1440
 
-1035
+1015
 
-500
+484
 
-500
+425
 
-Mokslo ir studijų departamentas prie Švietimo ir mokslo
-  ministerijos
+Mokslo ir studijų departamentas prie Švietimo ir
+  mokslo ministerijos
 
 380
 
@@ -1055,231 +976,208 @@ Mokslo ir studijų departamentas prie Švietimo ir mokslo
 
 292
 
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
+Valstybinė geodezijos ir kartografijos tarnyba
+  prie Lietuvos Respublikos Vyriausybės
 
-Ministerijų,
-  departamentų, valstybinių
+5876
 
-Iš
-  jų
-
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
-Valstybinė geodezijos ir kartografijos tarnyba prie Lietuvos
-  Respublikos Vyriausybės
-
-5997
-
-5967
+5846
 
 330
 
 30
 
-Valstybinė konkurencijos ir vartotojų teisių gynimo tarnyba
-  prie Lietuvos Respublikos Vyriausybės
+Valstybinė konkurencijos ir vartotojų teisių
+  gynimo tarnyba prie Lietuvos Respublikos Vyriausybės
 
-2043
+2005
 
-1903
+1865
 
 1059
 
 140
 
-Valstybinė tabako ir alkoholio kontrolės tarnyba prie Lietuvos
-  Respublikos Vyriausybės
+Valstybinė tabako ir alkoholio kontrolės tarnyba
+  prie Lietuvos Respublikos Vyriausybės
 
-1533
+1503
 
-1433
+1403
 
 818
 
 100
 
+Viešųjų pirkimų tarnyba prie Lietuvos Respublikos
+  Vyriausybės
+
+1149
+
+1014
+
+572
+
+135
+
+Ginklų fondas prie Lietuvos Respublikos
+  Vyriausybės
+
+2251
+
+1613
+
+438
+
+638
+
+Lietuvos ekonominės plėtros agentūra
+
+3783
+
+3783
+
+1511
+
+Lietuvos Respublikos valstybės saugumo departamentas
+
+19612
+
+15124
+
+9268
+
+4488
+
 Valstybinė veterinarijos tarnyba
 
-26884
+26442
 
-21651
+21209
 
 9765
 
 5233
 
-Viešųjų pirkimų tarnyba prie Lietuvos Respublikos Vyriausybės
-
-923
-
-903
-
-472
-
-20
-
 Valstybinė atominės energetikos saugos inspekcija
 
-2832
+2730
 
-2802
+2700
 
 1075
 
 30
 
-Lietuvos
-  valstybinė kokybės inspekcija prie Valstybinės konkurencijos ir vartotojų
-  teisių gynimo tarnybos
+Lietuvos valstybinė kokybės inspekcija prie
+  Valstybinės konkurencijos ir vartotojų teisių gynimo tarnybos
 
-6192
+6058
 
-5922
+5802
 
 3404
 
-270
+256
 
-Vyriausybinių
-  ryšių centras prie Lietuvos Respublikos saugumo departamento
+Vyriausybinių ryšių centras prie Lietuvos
+  Respublikos valstybės saugumo departamento
 
-6829
+6721
 
-5297
+5189
 
 2184
 
 1532
 
-Ginklų fondas prie Lietuvos Respublikos Vyriausybės
-
-2313
-
-1663
-
-438
-
-650
-
 IV. Įmonės ir organizacijos
 
-Aplinkos apsaugos ministerijos reguliavimo sritis
+Aplinkos ministerijos reguliavimo
+  sritis
 
-Lietuvos
-  hidrometeorologijos tarnyba prie Aplinkos apsaugos ministerijos
+Miškų ir saugomų teritorijų departamentas prie
+  Aplinkos ministerijos
 
-6810
+6379
 
-6760
+4562
+
+2534
+
+1817
+
+Lietuvos hidrometeorologijos tarnyba prie Aplinkos
+  ministerijos
+
+6683
+
+6633
 
 4099
 
 50
 
-Europos reikalų ministerijos reguliavimo sritis
+Lietuvos geologijos tarnyba prie Aplinkos
+  ministerijos
 
-Lietuvos
-  ekonominės plėtros agentūra prie Europos reikalų ministerijos
+  5960
 
-3860
+5910
 
-3860
+1419
 
-1511
+50
 
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
+Valstybės įmonė “Statybos produkcijos
+  sertifikavimo centras”
 
-Ministerijų,
-  departamentų, valstybinių
+40
 
-Iš
-  jų
+40
 
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
+Valstybinė teritorijų planavimo ir statybos
+  inspekcija prie Aplinkos ministerijos
 
-Iš
-  viso
+817
 
-paprastosios
-  išlaidos
+717
 
-nepaprastosios
+422
 
-asignavimų
-  valdytojų pavadinimas
+100
 
-iš
-  viso
+Žemės ir kito nekilnojamojo turto kadastro ir
+  registro valstybės įmonė
 
-iš
-  jų darbo
-užmokestis
+3000
 
-išlaidos
+3000
 
-Teisės
-  biuras prie Europos reikalų ministerijos
+Finansų ministerijos reguliavimo
+  sritis
 
-1499
+Muitinės departamentas prie Finansų ministerijos
 
-1499
+104639
 
-832
-
-Finansų
-  ministerijos reguliavimo sritis
-
-Muitinės
-  departamentas prie Finansų ministerijos
-
-105139
-
-90749
+90249
 
 63210
 
 14390
 
-Finansų
-  ministerijos mokymo centras
+Finansų ministerijos mokymo centras
 
-1985
+1954
 
-1560
+1529
 
 664
 
 425
 
-Revizijų
-  departamentas prie Finansų ministerijos
+Revizijų departamentas prie Finansų ministerijos
 
 6981
 
@@ -1287,65 +1185,70 @@ Revizijų
 
 4953
 
-Valstybinė
-  mokesčių inspekcija prie Finansų ministerijos
+Valstybinė mokesčių inspekcija prie Finansų
+  ministerijos
 
-121284
+120784
 
-110400
+109900
 
 79342
 
 10884
 
-Komisija
-  privalomam registruoti turtui įvertinti prie Finansų ministerijos
+Komisija privalomam registruoti turtui įvertinti
+  prie Finansų ministerijos
 
-244
+240
 
-229
+225
 
 157
 
 15
 
-Valstybės
-  dokumentų technologinės apsaugos tarnyba prie Finansų ministerijos
+Valstybės dokumentų technologinės apsaugos tarnyba
+  prie Finansų ministerijos
 
-3172
+3108
 
-3122
+3058
 
 1868
 
 50
 
-Lietuvos
-  prabavimo rūmai
+Viešoji įstaiga "Būsto kreditavimo fondas”
+
+8300
+
+8300
+
+Lietuvos prabavimo rūmai
 
 812
 
 812
 
-Kultūros ministerijos reguliavimo sritis
+Kultūros ministerijos reguliavimo
+  sritis
 
-Kultūros
-  ministerijos Kultūros vertybių apsaugos departamentas
+Kultūros ministerijos Kultūros vertybių apsaugos
+  departamentas
 
-24499
+24164
 
-24389
+23654
 
 2270
 
-110
+510
 
-Nacionalinė
-  Martyno Mažvydo biblioteka
+Nacionalinė Martyno Mažvydo biblioteka
 
-15422
+15212
 
-10262
+10052
 
 5895
 
@@ -1353,9 +1256,9 @@ Nacionalinė
 
 Lietuvos aklųjų biblioteka
 
-1119
+1097
 
-1106
+1084
 
 656
 
@@ -1363,19 +1266,19 @@ Lietuvos aklųjų biblioteka
 
 Lietuvos nacionalinis muziejus
 
-3823
+3696
 
-2393
+2341
 
 1448
 
-1430
+1355
 
 Lietuvos dailės muziejus
 
-7639
+7507
 
-6239
+6107
 
 3220
 
@@ -1383,203 +1286,58 @@ Lietuvos dailės muziejus
 
 Valstybinis M.K.Čiurlionio dailės muziejus
 
-3401
+3332
 
-3322
+3253
 
 1765
 
 79
 
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
+Vilniaus pilių direkcija
 
-Ministerijų,
-  departamentų, valstybinių
+13478
 
-Iš
-  jų
+13478
 
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
+Socialinės apsaugos ir darbo
+  ministerijos reguliavimo sritis
 
-Iš
-  viso
+Technikos priežiūros tarnyba prie Socialinės
+  apsaugos ir darbo  ministerijos
 
-paprastosios
-  išlaidos
+1593
 
-nepaprastosios
+1343
 
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
-Ryšių ir informatikos ministerijos reguliavimo
-  sritis
-
-Valstybinė
-  duomenų apsaugos inspekcija prie Ryšių ir informatikos ministerijos
-
-466
-
-381
-
-182
-
-85
-
-Valstybės
-  įmonė “Lietuvos paštas”
-
-7773
-
-7773
-
-Socialinės
-  apsaugos ir darbo ministerijos reguliavimo sritis
-
-Technikos
-  priežiūros tarnyba prie Socialinės apsaugos ir darbo ministerijos
-
-1621
-
-1371
-
-941
+939
 
 250
 
-Vaikų
-  teisių apsaugos tarnyba prie Socialinės apsaugos ir darbo ministerijos
+Vaikų teisių apsaugos tarnyba prie Socialinės
+  apsaugos ir darbo ministerijos
 
-211
+207
 
-196
+192
 
 109
 
 15
 
-Valstybinė
-  darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos
+Valstybinė darbo inspekcija prie Socialinės
+  apsaugos ir darbo ministerijos
 
-4562
+4502
 
-4462
+4402
 
 2867
 
 100
 
-Statybos
-  ir urbanistikos ministerijos reguliavimo sritis
-
-Komunalinio
-  ūkio ir paslaugų departamentas prie Statybos ir urbanistikos ministerijos
-
-922
-
-864
-
-475
-
-58
-
-Lietuvos
-  geologijos tarnyba prie Statybos ir urbanistikos ministerijos
-
-6081
-
-6031
-
-1419
-
-50
-
-Vilniaus
-  pilių direkcija
-
-13478
-
-13478
-
-Valstybės
-  įmonė Statybos produkcijos sertifikavimo centras
-
-40
-
-40
-
-Valstybinė
-  teritorijų planavimo ir statybos inspekcija prie Statybos ir urbanistikos
-  ministerijos
-
-832
-
-732
-
-422
-
-100
-
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
-
-Ministerijų,
-  departamentų, valstybinių
-
-Iš
-  jų
-
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
-Viešoji
-  įstaiga Būsto kreditavimo fondas
-
-9000
-
-9000
-
-Žemės
-  ir kito nekilnojamojo turto kadastro ir registro valstybės įmonė
-
-3000
-
-3000
-
-Susisiekimo ministerijos reguliavimo sritis
+Susisiekimo ministerijos reguliavimo
+  sritis
 
 Lietuvos valstybinė tiltų inspekcija
 
@@ -1589,17 +1347,15 @@ Lietuvos valstybinė tiltų inspekcija
 
 90
 
-Valstybės
-  įmonė Vidaus vandens kelių direkcija
+Valstybės įmonė Vidaus vandens kelių direkcija
 
-10907
+9230
 
-7895
+7236
 
-3012
+1994
 
-Vandens
-  transporto valstybinės kontrolės ir saugaus plaukiojimo inspekcija
+Valstybinė vidaus vandenų laivybos inspekcija
 
 688
 
@@ -1607,12 +1363,12 @@ Vandens
 
 300
 
-Specialiosios paskirties akcinė bendrovė “Lietuvos
-  geležinkeliai”
+Specialiosios paskirties akcinė bendrovė
+  "Lietuvos geležinkeliai"
 
-25278
+24773
 
-25278
+24773
 
 Valstybinė geležinkelio inspekcija
 
@@ -1624,13 +1380,13 @@ Valstybinė geležinkelio inspekcija
 
 Transporto investicijų direkcija
 
-2316
+1816
 
 316
 
 163
 
-2000
+1500
 
 Valstybės įmonė Vilniaus aerouostas
 
@@ -1638,7 +1394,7 @@ Valstybės įmonė Vilniaus aerouostas
 
 84
 
-Aviakompanija “Lietuvos avialinijos”
+Aviakompanija "Lietuvos avialinijos"
 
 14255
 
@@ -1646,91 +1402,70 @@ Aviakompanija “Lietuvos avialinijos”
 
 11788
 
-Sveikatos apsaugos ministerijos reguliavimo sritis
+Valstybės įmonė "Lietuvos paštas"
+
+7773
+
+7773
+
+Sveikatos apsaugos ministerijos
+  reguliavimo sritis
 
 Valstybinė ligonių kasa
 
-512784
+497388
 
-512784
+497388
 
 Ūkio ministerijos reguliavimo sritis
 
-Energetikos
-  valstybinė inspekcija prie Ūkio ministerijos
+Energetikos valstybinė inspekcija prie Ūkio
+  ministerijos
 
-2528
+2480
 
-2408
+2360
 
 1429
 
 120
 
-Uždaroji
-  akcinė bendrovė “Geoterma”
+Uždaroji akcinė bendrovė “Geoterma”
 
 3120
 
 3120
 
-Valstybės
-  įmonė Ignalinos atominė elektrinė
+Valstybės įmonė Ignalinos atominė elektrinė
 
 20000
 
 20000
 
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
+Valdymo reformų ir savivaldybių
+  reikalų ministerijos reguliavimo sritis
 
-Ministerijų,
-  departamentų, valstybinių
+Lietuvos standartizacijos departamentas prie
+  Valdymo reformų ir savivaldybių reikalų ministerijos
 
-Iš
-  jų
+2191
 
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
+2091
 
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
-Valdymo
-  reformų ir savivaldybių reikalų ministerijos reguliavimo sritis
-
-Lietuvos
-  standartizacijos departamentas prie Valdymo reformų ir savivaldybių reikalų
-  ministerijos
-
-3929
-
-3829
-
-715
+569
 
 100
 
-Lietuvos
-  metrologijos inspekcija prie Lietuvos standartizacijos departamento
+Valstybinė metrologijos tarnyba prie Valdymo
+  reformų ir savivaldybių reikalų ministerijos
+
+1659
+
+1659
+
+104
+
+Lietuvos metrologijos inspekcija
 
 2344
 
@@ -1740,179 +1475,163 @@ Lietuvos
 
 406
 
-Viešoji
-  įstaiga Valstybės ir savivaldybių tarnautojų mokymo centras “Dainava” prie
-  Valdymo reformų ir savivaldybių reikalų ministerijos
+Viešoji įstaiga valstybės ir savivaldybių
+  tarnautojų mokymo centras "Dainava" prie Valdymo reformų ir
+  savivaldybių reikalų ministerijos
 
-342
+337
 
-267
+262
 
 92
 
 75
 
-Valstybės
-  tarnautojų tobulinimosi centras prie Valdymo reformų ir savivaldybių reikalų
-  ministerijos
+Viešoji organizacija "Valstybės tarnautojų
+  tobulinimosi centras"
 
 152
 
 152
 
-Valstybinis
-  turizmo departamentas prie Valdymo reformų ir savivaldybių reikalų
-  ministerijos
+Nacionalinis akreditacijos biuras prie Valdymo
+  reformų ir savivaldybių reikalų ministerijos
 
-1707
+156
 
-1697
+156
+
+101
+
+Valstybinis turizmo departamentas prie Valdymo
+  reformų ir savivaldybių reikalų ministerijos
+
+1657
+
+1647
 
 312
 
 10
 
-Vidaus reikalų ministerijos reguliavimo sritis
+Valstybinė duomenų apsaugos inspekcija prie
+  Valdymo reformų ir savivaldybių reikalų ministerijos
 
-Lietuvos
-  Respublikos Prezidento, Seimo  Pirmininko, Ministro Pirmininko ir oficialių
-  svečių apsaugos departamentas prie Vidaus reikalų ministerijos
+466
 
-24068
+381
 
-21698
+182
+
+85
+
+Vidaus reikalų ministerijos
+  reguliavimo sritis
+
+Lietuvos Respublikos Prezidento, Seimo Pirmininko,
+  Ministro Pirmininko ir oficialių svečių apsaugos departamentas prie Vidaus
+  reikalų ministerijos
+
+23778
+
+21478
 
 14048
 
-2370
+2300
 
-Priešgaisrinės
-  apsaugos departamentas prie Vidaus reikalų ministerijos
+Priešgaisrinės apsaugos departamentas prie Vidaus
+  reikalų ministerijos
 
-103749
+101895
 
-84750
+83021
 
 54682
 
-18999
+18874
 
-Pasienio
-  policijos departamentas prie Vidaus reikalų ministerijos
+Pasienio policijos departamentas prie Vidaus reikalų
+  ministerijos
 
-133793
+133726
 
-101777
+101710
 
-59143
+61643
 
 32016
 
-Pataisos
-  reikalų departamentas prie Vidaus reikalų ministerijos
+Pataisos reikalų departamentas prie Vidaus reikalų
+  ministerijos
 
-132796
+130359
 
-115060
+112708
 
 53630
 
-17736
+17651
 
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
+Specialiųjų tyrimų tarnyba prie Vidaus reikalų
+  ministerijos
 
-Ministerijų,
-  departamentų, valstybinių
+15783
 
-Iš
-  jų
+15783
 
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
+9650
 
-Iš
-  viso
+Mokesčių policijos departamentas prie Vidaus
+  reikalų ministerijos
 
-paprastosios
-  išlaidos
+9728
 
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
-Specialiųjų
-  tyrimų tarnyba prie Vidaus reikalų ministerijos
-
-21583
-
-21583
-
-13650
-
-Mokesčių
-  policijos departamentas prie Vidaus reikalų ministerijos
-
-10038
-
-10038
+9728
 
 6716
 
-Policijos
-  departamentas prie Vidaus reikalų ministerijos
+Policijos departamentas prie Vidaus reikalų
+  ministerijos
 
-404915
+405695
 
-404315
+405115
 
-272938
+273588
 
-600
+580
 
-Žemės ir miškų ūkio  ministerijos reguliavimo
+Žemės ūkio ministerijos reguliavimo
   sritis
 
-Žemėtvarkos
-  ir teisės departamentas prie Žemės ir miškų ūkio ministerijos
+Žemėtvarkos ir teisės departamentas prie Žemės
+  ūkio ministerijos
 
-7921
+7762
 
-7901
+7742
 
 719
 
 20
 
-Lietuvos
-  Respublikos žemės ūkio rūmai
+Lietuvos Respublikos žemės ūkio rūmai
 
-2626
+2578
 
-2400
+2078
 
-226
+500
 
-Valstybės
-  įmonė “Pieno tyrimai”
+Valstybės įmonė “Pieno tyrimai”
 
 75
 
 75
 
-Kompleksinis
-  kokybės bandymo centras UAB “Labtarna”
+Kompleksinio kokybės bandymo centras UAB
+  “Labtarna”
 
 70
 
@@ -1922,9 +1641,9 @@ V. Teisėsaugos institucijos
 
 Lietuvos Aukščiausiasis Teismas
 
-8146
+8096
 
-7066
+7016
 
 5083
 
@@ -1932,25 +1651,36 @@ Lietuvos Aukščiausiasis Teismas
 
 Generalinė ir teritorinės prokuratūros
 
-69620
+68620
 
-62520
+62396
 
-43667
+43057
 
-7100
+6224
 
 Teismai (Teisingumo ministerija)
 
-118532
+119097
 
-107732
+108497
 
-69705
+70705
 
-10800
+10600
 
-Teismai (Teismų departamentas prie Teisingumo ministerijos)
+Hipotekos įstaigos (Teisingumo ministerija)
+
+10394
+
+6519
+
+1720
+
+3875
+
+Teismai (Teismų departamentas prie Teisingumo
+  ministerijos)
 
 3000
 
@@ -1960,24 +1690,14 @@ Teismai (Teismų departamentas prie Teisingumo ministerijos)
 
 2500
 
-Hipotekos įstaigos (Teisingumo ministerija)
-
-10723
-
-6723
-
-1770
-
-4000
-
-VI. Švietimo, kultūros ir kitos įstaigos bei
-  organizacijos
+VI. Švietimo, kultūros ir kitos
+  įstaigos bei organizacijos
 
 Lietuvos technikos biblioteka
 
-3882
+3806
 
-3722
+3646
 
 1598
 
@@ -1985,19 +1705,19 @@ Lietuvos technikos biblioteka
 
 Lietuvos medicinos biblioteka
 
-1064
+1243
 
-1044
+1023
 
 623
 
-20
+220
 
 Spaudos, radijo ir televizijos rėmimo fondas
 
-4589
+4452
 
-4569
+4432
 
 268
 
@@ -2005,95 +1725,66 @@ Spaudos, radijo ir televizijos rėmimo fondas
 
 Valstybinė jaunimo reikalų taryba
 
-2392
+2347
 
-2192
+2147
 
 180
 
 200
 
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
-
-Ministerijų,
-  departamentų, valstybinių
-
-Iš
-  jų
-
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
 Valstybinė privatizavimo agentūra
 
-831
+330
 
-771
-
-538
-
-60
-
-Lietuvos smulkaus ir vidutinio verslo plėtros agentūra
+305
 
 212
 
-212
+25
+
+Lietuvos smulkaus ir vidutinio verslo plėtros
+  agentūra
+
+208
+
+208
 
 95
 
-Lietuvos gyventojų genocido ir rezistencijos tyrimo centras
+Lietuvos gyventojų genocido ir rezistencijos
+  tyrimo centras
 
-6422
+6375
 
-3756
+3859
 
 1982
 
-2666
+2516
 
-Lietuvos gyventojų genocido ir rezistencijos tyrimo, aukų
-  rėmimo ir įamžinimo fondas
+Lietuvos gyventojų genocido ir rezistencijos
+  tyrimo, aukų rėmimo ir įamžinimo fondas
 
 594
 
-574
+578
 
-30
+28
 
-20
+16
 
 Lietuvos nacionalinis radijas ir televizija
 
-46277
+46842
 
-39992
+40642
 
-6285
+6200
 
-iš jų: Lietuvos nacionalinė radijo ir televizijos taryba
+iš jų: Lietuvos nacionalinė radijo ir
+
+         televizijos taryba
 
 141
 
@@ -2101,25 +1792,25 @@ iš jų: Lietuvos nacionalinė radijo ir televizijos taryba
 
 Valstybinis patentų biuras
 
-2152
+2110
 
-2052
+2010
 
 796
 
 100
 
-Valstybės įmonė poilsio namai “Baltija”
+Valstybės įmonė poilsio namai "Baltija"
 
-2333
+2266
 
-2233
+2166
 
 253
 
 100
 
-Valstybės įmonė sanatorija “Lietuva”
+Valstybės įmonė sanatorija "Lietuva"
 
 118
 
@@ -2127,34 +1818,25 @@ Valstybės įmonė sanatorija “Lietuva”
 
 25
 
-Valstybės
-  įmonė “Greminta”
+Valstybės įmonė "Greminta"
 
 416
 
 416
 
-Lietuvos
-  Respublikos Vyriausybės kanceliarijos Specialiosios paskirties akcinė
-  komunalinių paslaugų bendrovė
+Lietuvos Respublikos Vyriausybės kanceliarijos
+  Specialiosios paskirties akcinė komunalinių paslaugų bendrovė
 
-916
+889
 
-916
+889
 
-Specialios
-  paskirties akcinė bendrovė “Autoūkis”
+Lietuvos tūkstantmečio minėjimo direkcija prie
+  Lietuvos Respublikos Prezidento kanceliarijos
 
-200
+915
 
-200
-
-Lietuvos
-  tūkstantmečio direkcija prie Lietuvos Respublikos Prezidento kanceliarijos
-
-945
-
-885
+855
 
 194
 
@@ -2162,9 +1844,9 @@ Lietuvos
 
 Mokslininkų rūmai
 
-241
+236
 
-231
+226
 
 137
 
@@ -2172,29 +1854,36 @@ Mokslininkų rūmai
 
 Lietuvių grįžimo į Tėvynę informacijos centras
 
-194
+190
 
-152
+148
 
-76
+72
 
 42
 
+Specialiosios paskirties akcinė bendrovė
+  “Autoūkis”
+
+200
+
+200
+
 Studijų kreditai
 
-7457
+5957
 
-7457
+5957
 
 Mokslas ir studijos
 
-540789
+531626
 
-507266
+497013
 
-290610
+290911
 
-33523
+34613
 
 iš jų: kunigų seminarijos
 
@@ -2202,59 +1891,26 @@ iš jų: kunigų seminarijos
 
 1523
 
-Lietuvos vartotojų kooperatyvų sąjunga (aukštesniosios
-  kooperacijos mokyklos)
+Lietuvos vartotojų kooperatyvų sąjunga
+  (aukštesniosios kooperacijos mokyklos)
 
 170
 
 170
-
-1
-  priedėlio tęsinys
-tūkst.
-  Lt
-
-Ministerijų,
-  departamentų, valstybinių
-
-Iš
-  jų
-
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
 
 Vilniaus apskrities visuomeninio judėjimo “Stabdyk
   nusikalstamumą” koordinacinis štabas
 
-99
+96
 
-99
+96
 
-Lietuvos invalidų reikalų taryba prie Lietuvos Respublikos
-  Vyriausybės
+Lietuvos invalidų reikalų taryba prie Lietuvos
+  Respublikos Vyriausybės
 
-32061
+31768
 
-27061
+26768
 
 562
 
@@ -2262,18 +1918,18 @@ Lietuvos invalidų reikalų taryba prie Lietuvos Respublikos
 
 Lietuvos blaivybės fondas
 
-300
+291
 
-300
+291
 
 Lietuvos raudonojo kryžiaus draugija
 
-1559
+1513
 
-1559
+1513
 
-Tradicinių religinių bendrijų maldos namams atstatyti ir
-  kitoms reikmėms
+Tradicinių religinių bendrijų maldos namams
+  atstatyti ir kitoms reikmėms
 
 6783
 
@@ -2283,9 +1939,9 @@ Tradicinių religinių bendrijų maldos namams atstatyti ir
 
 Marijampolės krikščioniškosios kultūros centras
 
-1643
+1630
 
-643
+630
 
 412
 
@@ -2297,7 +1953,8 @@ Lietuvos invalidų draugijos centro taryba
 
 435
 
-Lietuvos aklųjų ir silpnaregių sąjungos centro taryba
+Lietuvos aklųjų ir silpnaregių sąjungos centro
+  taryba
 
 50
 
@@ -2305,111 +1962,79 @@ Lietuvos aklųjų ir silpnaregių sąjungos centro taryba
 
 Nusikalstamumo prevencijos Lietuvoje centras
 
-495
+481
 
-495
+481
 
-Gyventojams
-  taikomų padidėjusių šiluminės energijos kainų dalinis kompensavimas (Finansų
+Gyventojams taikomų padidėjusių šiluminės ir
+  elektros energijos kainų dalinis kompensavimas (Finansų ministerija)
+
+108500
+
+108500
+
+Bendrasis paramos gyvenamiesiems namams, butams
+  statyti arba pirkti fondas
+
+3000
+
+3000
+
+Išmokos žalai atlyginti, kai ši prievolė pereina
+  valstybei (Finansų ministerija)
+
+500
+
+500
+
+Kompensacijos asmenims, patyrusiems žalą
+  likviduojant Černobylio atominės elektrinės avarijos padarinius (Finansų
   ministerija)
 
-70000
+1400
 
-70000
+1400
 
-Bendrasis paramos gyvenamiesiems namams, butams statyti arba
-  pirkti fondas *
-
-31400
-
-31400
-
-Išmokos žalai atlyginti, kai ši prievolė pereina valstybei
-  (Finansų ministerija)
-
-5000
-
-5000
-
-Kompensacijos asmenims,patyrusiems žalą likviduojant
-  Černobylio atominės elektrinės avarijos padarinius (Finansų ministerija)
-
-1000
-
-1000
-
-1 priedėlio tęsinys
-tūkst. Lt
-
-Ministerijų,
-  departamentų, valstybinių
-
-Iš
-  jų
-
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
-
-Vienkartinės kompensacijos žuvusiųjų šeimoms ir nukentėjusiems
-  nuo 1991 m. sausio 11-13 dienomis įvykdytos agresijos ir vėlesnių įvykių
-  (Krašto apsaugos ministerija)
+Vienkartinės kompensacijos žuvusiųjų šeimoms ir
+  nukentėjusiems nuo 1991 m. sausio 11-13 dienomis  įvykdytos agresijos ir
+  vėlesnių įvykių (Krašto  apsaugos ministerija)
 
 600
 
 600
 
-Valstybės
-  parama pasipriešinimo 1940-1990 metų okupacijų dalyviams (Krašto apsaugos
-  ministerija)
+Valstybės parama pasipriešinimo 1940-1990 metų
+  okupacijų dalyviams (Krašto apsaugos ministerija)
 
-9000
+1000
 
-9000
+1000
 
-Specialusis
-  fondas veikiančioms ir besisteigiančioms profesinėms sąjungoms remti
+Specialusis fondas veikiančioms ir
+  besisteigiančioms profesinėms sąjungoms remti
 
-99
+96
 
-99
+96
 
-Indėlių draudimo fondas (Finansų  ministerija)
-
-20000
+Indėlių draudimo fondas (Finansų ministerija)
 
 20000
 
-Lėšos darbo užmokesčiui, pensijoms, stipendijoms ir pašalpoms
-  indeksuoti (Finansų ministerija)
+20000
 
-102637
+Lėšos darbo užmokesčiui, pensijoms, stipendijoms
+  ir pašalpoms indeksuoti (Finansų ministerija)
 
-102637
+96137
+
+96137
 
 Vyriausybės rezervo fondas
 
-75200
+77000
 
-75200
+77000
 
 iš jų: apskričių viršininkų administracijoms
 
@@ -2417,67 +2042,29 @@ iš jų: apskričių viršininkų administracijoms
 
 10000
 
-Bankams restruktūrizuoti išleistiems Vyriausybės vertybiniams
-  popieriams išpirkti (Finansų ministerija)
+Išlaidos, susijusios su vidaus ir užsienio skola
+  (Finansų ministerija)
 
-23355
+106790
 
-23355
+106790
 
-Išlaidos, susijusios su vidaus ir užsienio skola (Finansų
-  ministerija)
+Palūkanos už Vyriausybės išleistus vertybinius
+  popierius ir užsienio paskolas (Finansų ministerija)
 
-156790
+417400
 
-156790
-
-Palūkanos už Vyriausybės išleistus vertybinius popierius ir
-  užsienio paskolas (Finansų ministerija)
-
-490400
-
-490400
+417400
 
 IŠ VISO
 
-6884909
+6634081
 
-6219811
+5978320
 
-1854231
+1848884
 
-665098
-
-1 priedėlio tęsinys
-tūkst..Lt
-
-Ministerijų,
-  departamentų, valstybinių
-
-Iš
-  jų
-
-tarnybų,
-  įmonių, įstaigų ir organizacijų -
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprastosios
-
-asignavimų
-  valdytojų pavadinimas
-
-iš
-  viso
-
-iš
-  jų darbo užmokestis
-
-išlaidos
+655761
 
 Bendroji dotacija savivaldybėms
 
@@ -2487,19 +2074,19 @@ Bendroji dotacija savivaldybėms
 
 Speciali tikslinė dotacija savivaldybėms
 
-424099
+377099
 
-424099
+377099
 
 IŠ VISO
 
-7704790
+7406962
 
-7039692
+6751201
 
-1854231
+1848884
 
-665098
+655761
 
 Išlaidos viršija pajamas
 
@@ -2509,15 +2096,11 @@ Paskolos, atėmus grąžinamas lėšas
 
 574000
 
-*) Palūkanų skirtumui ir
-  lengvatoms padengti, valstybės garantijai užtikrinti teikiant lengvatines
-  paskolas iš bankų kredito išteklių - 20000 tūkst. Lt piliečiams, įtrauktiems
-  į savivaldybėse sudarytas apsirūpinimo gyvenamosiomis patalpomis eiles, ir
-  11400 tūkst. Lt  - jaunoms šeimoms.
-
 Priedėlio pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
+Nr. VIII-944, 98.12.01,
+Žin., 1998, Nr.111 (98.12.18)
 
                                               Lietuvos
 Respublikos
@@ -2528,17 +2111,18 @@ Nr.VIII-547
                                               2
 priedėlis
 
-SOCIALINĖS EKONOMINĖS PROGRAMOS, FINANSUOJAMOS IŠ
-1 PRIEDĖLYJE PATVIRTINTŲ ASIGNAVIMŲ
-
-tūkst.Lt
+SOCIALINĖS
+EKONOMINĖS PROGRAMOS, FINANSUOJAMOS IŠ
+1
+PRIEDĖLYJE PATVIRTINTŲ ASIGNAVIMŲ
+tūkst.
+Lt
 
 Ministerijų, departamentų,
 
 Iš jų
 
-valstybinių tarnybų
-ir organizacijų -
+valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
@@ -2546,41 +2130,60 @@ Iš viso
 
 paprastosios išlaidos
 
-nepaprasto-
+nepa-prasto-
 
-asignavimų valdytojų pavadinimas
+valdytojų pavadinimas
 
 pavadinimas
 
 iš  viso
 
-iš jų darbo užmokestis
+iš jų darbo užmo-kestis
 
 sios išlaidos
 
 Valstybinė lietuvių kalbos komisija prie Lietuvos Respublikos
   Seimo
 
-Valstybinės kalbos
-vartojimo ir ugdymo programa
+Valstybinės kalbos vartojimo ir ugdymo programa
 
-3620
+3537
 
-3540
+3457
 
-1701
+1681
 
 80
 
-Aplinkos apsaugos ministerija
+Aplinkos ministerija
 
 Netinkamų naudoti pesticidų utilizavimas ir nukenksminimas,
   kitos programos (vandens ir atmosferos apsauga, kraštovaizdžio apsauga,
   žuvivaisa ir žuvisauga, aplinkos monitoringas ir kitos)
 
-4886
+4569
 
-4886
+4569
+
+-
+
+-
+
+Teritorinio planavimo darbai
+
+1774
+
+1774
+
+-
+
+750
+
+Programa “Būstas”
+
+336
+
+336
 
 -
 
@@ -2590,11 +2193,11 @@ Krašto apsaugos ministerija
 
 Dalyvavimas tarptautinėse operacijose
 
-7685
+7085
 
-7685
+7085
 
-4481
+3981
 
 -
 
@@ -2603,73 +2206,40 @@ Kultūros ministerija
 Martyno Mažvydo pirmosios lietuviškos knygos 450 metų
   jubiliejiniai renginiai
 
-164
+160
 
-164
-
--
+160
 
 -
 
-Ryšių ir informatikos ministerija
-
-Informatikos plėtojimo programa
-
-8931
-
-6031
-
 -
 
-2900
+2 priedėlio tęsinys
+tūkst. Lt
 
-Vyriausybės administracinės informacinės sistemos (VADIS)
-  programa
+Ministerijų, departamentų,
 
-654
+Iš jų
 
-654
-
-95
-
--
-
-2
-  priedėlio tęsinys
-tūkst.
-  Lt
-
-Ministerijų,
-  departamentų,
-
-Iš
-  jų
-
-valstybinių
-  tarnybų ir organizacijų -
+valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
-Iš
-  viso
+Iš viso
 
-paprastosios
-  išlaidos
+paprastosios išlaidos
 
-nepaprasto-
+nepa-prasto-
 
-asignavimų
-  valdytojų pavadinimas
+valdytojų pavadinimas
 
 pavadinimas
 
-iš
-  viso
+iš  viso
 
-iš jų darbo užmokestis
+iš jų darbo užmo-kestis
 
-sios
-  išlaidos
+sios išlaidos
 
 Socialinės apsaugos ir darbo ministerija
 
@@ -2683,32 +2253,9 @@ Socialinių paslaugų infrastruktūros plėtros programa
 
 4000
 
-Statybos ir urbanistikos
-ministerija
-
-Teritorinio planavimo darbai
-
-1944
-
-1194
-
--
-
-750
-
-Programa “Būstas”
-
-346
-
-346
-
--
-
--
-
 Sveikatos apsaugos ministerija
 
-Pirminės sveikatos priežiūros; motinos ir vaiko sveikatos
+Pirminės sveikatos priežiūra; motinos ir vaiko sveikatos
   apsauga; ligų profilaktika; darbo aplinka ir higieninė priežiūra ir kitos
 
 16074
@@ -2724,24 +2271,24 @@ Pirminės sveikatos priežiūros; motinos ir vaiko sveikatos
 Vaikų ir paauglių nusikalstamumo prevencijos nacionalinė
   programa
 
-6452
+6152
 
-6452
+6152
 
 1620
 
 -
 
-Rytų Lietuvos rajonų socialinio plėtojimo 1996-2000 metų
+Rytų Lietuvos rajonų socialinio  plėtojimo 1996-2000 metų
   programa
 
-14180
+14780
 
 -
 
 -
 
-14180
+14780
 
 Ūkio  ministerija
 
@@ -2757,51 +2304,13 @@ Antrinių žaliavų panaudojimas ir pavojingų atliekų tvarkymas
 
 Eksporto plėtojimo programa
 
-46738
+45307
 
-46738
-
--
+45307
 
 -
 
-2
-  priedėlio tęsinys
-tūkst.
-  Lt
-
-Ministerijų,
-  departamentų,
-
-Iš
-  jų
-
-valstybinių
-  tarnybų ir organizacijų -
-asignavimų
-
-Socialinės ekonominės programos
-
-Iš
-  viso
-
-paprastosios
-  išlaidos
-
-nepaprasto-
-
-valdytojų
-  pavadinimas
-
-pavadinimas
-
-iš
-  viso
-
-iš jų darbo užmokestis
-
-sios
-  išlaidos
+-
 
 Nacionalinės energijos vartojimo efektyvumo didinimo,
   nacionalinės energetikos strategijos ir kitos programos
@@ -2824,6 +2333,33 @@ Nacionalinė kokybės programa
 
 -
 
+2 priedėlio tęsinys
+tūkst. Lt
+
+Ministerijų, departamentų,
+
+Iš jų
+
+valstybinių tarnybų ir organizacijų-asignavimų
+
+Socialinės ekonominės programos
+
+Iš viso
+
+paprastosios išlaidos
+
+nepa-prasto-
+
+valdytojų pavadinimas
+
+pavadinimas
+
+iš  viso
+
+iš jų darbo užmo-kestis
+
+sios išlaidos
+
 Pramonės plėtojimo programa
 
 20
@@ -2834,13 +2370,36 @@ Pramonės plėtojimo programa
 
 -
 
-Žemės ir miškų ūkio ministerija
+Valdymo reformų ir savivaldybių reikalų ministerija
+
+Informatikos plėtojimo programa
+
+8728
+
+5828
+
+-
+
+2900
+
+Vyriausybės administracinės informacinės sistemos (VADIS)
+  programa
+
+531
+
+531
+
+-
+
+-
+
+Žemės ūkio ministerija
 
 Nacionalinė žemės ūkio plėtojimo programa
 
-375089
+373690
 
-375089
+373690
 
 -
 
@@ -2856,27 +2415,24 @@ Nacionalinė žemės ūkio plėtojimo programa
 
 -
 
-Žemėtvarkos ir teisės departamentas prie Žemės ir miškų ūkio
-  ministerijos
+Žemėtvarkos ir teisės departamentas prie Žemės ūkio ministerijos
 
 Žemėtvarkos, žemės ir kito nekilnojamojo turto kadastro ir
-  registro programa:
+  registro programa: žemėtvarkos ir žemės apskaitos darbai
 
-žemėtvarkos ir žemės apskaitos darbai
+2460
 
-2510
-
-2510
+2460
 
 -
 
 -
 
-žemės ir kito nekilnojamojo turto kadastro ir registro darbai
+Žemės ir kito nekilnojamojo turto kadastro ir registro darbai
 
-3772
+3696
 
-3772
+3696
 
 -
 
@@ -2907,53 +2463,42 @@ Nekilnojamųjų kultūros vertybių tvarkymo darbų programa
 
 -
 
-2
-  priedėlio tęsinys
-tūkst.
-  Lt
+2 priedėlio tęsinys
+tūkst. Lt
 
-Ministerijų,
-  departamentų,
+Ministerijų, departamentų,
 
-Iš
-  jų
+Iš jų
 
-valstybinių
-  tarnybų ir organizacijų -
-asignavimų
+valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
-Iš
-  viso
+Iš viso
 
-paprastosios
-  išlaidos
+paprastosios išlaidos
 
-nepaprasto-
+nepa-prasto-
 
-valdytojų
-  pavadinimas
+valdytojų pavadinimas
 
 pavadinimas
 
-iš
-  viso
+iš  viso
 
-iš jų darbo užmokestis
+iš jų darbo užmo-kestis
 
-sios
-  išlaidos
+sios išlaidos
 
-Regioninių problemų ir tautinių mažumų departamentas prie
-  Lietuvos Respublikos Vyriausybės
+Regioninių problemų ir tautinių
+mažumų departamentas prie Lietuvos Respublikos Vyriausybės
 
-Užsienio lietuvių bendruomenių kultūros ir švietimo rėmimo
+Užsienio lietuvių bendruomenių  kultūros ir švietimo rėmimo
   1998-2000 metų programa
 
-1670
+1610
 
-1670
+1610
 
 220
 
@@ -2964,23 +2509,22 @@ Valstybinis turizmo departamentas prie Valdymo reformų ir
 
 Nacionalinė turizmo plėtojimo programa
 
-297
+247
 
-297
-
--
+247
 
 -
 
-Lietuvos geologijos tarnyba prie Statybos ir urbanistikos
-  ministerijos
+-
+
+Lietuvos geologijos tarnyba prie Aplinkos ministerijos
 
 Geologinio kartografavimo, informacinės sistemos sukūrimo,
   litosferos monitoringo, naudingųjų iškasenų tyrimų ir kitos programos
 
-3506
+3385
 
-3506
+3385
 
 -
 
@@ -2991,19 +2535,9 @@ Lietuvos standartizacijos departamentas prie Valdymo reformų ir
 
 Standartų rengimo programa
 
-Lietuvos etalonų rengimo programa
-
 350
 
-1500
-
 350
-
-1500
-
--
-
--
 
 -
 
@@ -3019,13 +2553,54 @@ Standartizuotų terminų bazės programinei įrangai sukurti
 
 -
 
-Lietuvos ekonominės plėtros agentūra prie Europos reikalų ministerijos
+Valstybinė metrologijos tarnyba prie Valdymo reformų ir
+  savivaldybių reikalų ministerijos
+
+Lietuvos etalonų rengimo programa
+
+1500
+
+1500
+
+-
+
+-
+
+2 priedėlio tęsinys
+tūkst. Lt
+
+Ministerijų, departamentų,
+
+Iš jų
+
+valstybinių tarnybų ir organizacijų-asignavimų
+
+Socialinės ekonominės programos
+
+Iš viso
+
+paprastosios išlaidos
+
+nepa-prasto-
+
+valdytojų pavadinimas
+
+pavadinimas
+
+iš  viso
+
+iš jų darbo užmo-kestis
+
+sios išlaidos
+
+Lietuvos ekonominės plėtros
+agentūra
 
 Investicijų skatinimo, eksporto plėtojimo ir kitos programos
 
-3860
+3783
 
-3860
+3783
 
 1511
 
@@ -3043,34 +2618,6 @@ Narkomanijos prevencija, policijos įstatymų rengimas ir kita
 
 -
 
-2 priedėlio tęsinys
-tūkst. Lt
-
-Ministerijų, departamentų,
-
-Iš jų
-
-valstybinių tarnybų
-ir organizacijų -
-
-Socialinės ekonominės
-programos pavadinimas
-
-Iš viso
-
-paprastosios išlaidos
-
-nepaprasto-
-
-asignavimų valdytojų pavadinimas
-
-iš viso
-
-iš jų darbo
-užmokestis
-
-sios išlaidos
-
 Valstybinė jaunimo reikalų taryba
 
 Jaunimo veiklos projektai
@@ -3078,10 +2625,6 @@ Jaunimo veiklos projektai
 1500
 
 1500
-
--
-
--
 
 Invalidų reikalų taryba prie Lietuvos Respublikos Vyriausybės
 
@@ -3109,17 +2652,21 @@ Atminimo ženklų, simbolių ir paminklų genocido aukoms ir
 
 -
 
-Viešoji įstaiga Būsto kreditavimo fondas
+Viešoji įstaiga“Būsto kreditavimo fondas”
 
 Programa “Būstas” (pastatų šiltinimas)
 
-9000
+8300
 
 -
 
 -
 
-9000
+8300”
+
+Priedėlio pakeitimai:
+Nr. VIII-944, 98.12.01,
+Žin., 1998, Nr.111 (98.12.18)
 
                                               Lietuvos
 Respublikos
@@ -4322,8 +3869,8 @@ m. gruodžio 2 d.
 Nr.VIII-547
 
                                                               6 priedėlis
-Savivaldybių biudžetų ir valstybės
-biudžeto mokestinių
+Savivaldybių biudžetų ir
+valstybės biudžeto mokestinių
 pajamų išlyginimo rezervo
 lėšų paskirstymas savivaldybių
 biudžetų 1997 metais
