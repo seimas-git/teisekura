@@ -1,35 +1,51 @@
 Įstatymas skelbtas: Žin., 2002, Nr. 116-5189
 Neoficialus įstatymo tekstas
 
-LIETUVOS RESPUBLIKOS
-VALSTYBĖS PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI ĮSTATYMO ĮGYVENDINIMO
-ĮSTATYMAS
+LIETUVOS
+RESPUBLIKOS
+valstybės paramos būstui įsigyti ar išsinuomoti bei daugiabučiams
+namams modernizuoti įstatymo įgyvendinimo
+įstatymas
+Įstatymo pavadinimas keistas:
+[Nr. X-145](../../pakeitimai/2005/X-145.md), 2005-03-24,
+Žin., 2005, Nr. 47-1556 (2005-04-12)
+
 2002 m. lapkričio 12 d. Nr. IX-1189
 Vilnius
 
 1 straipsnis. Valstybės paramos būstui įsigyti ar
-išsinuomoti įstatymo taikymas asmenims, įrašytiems į eiles valstybės paramai
-gauti pagal Gyventojų apsirūpinimo gyvenamosiomis patalpomis įstatymą
-Asmenys
-(šeimos), įrašyti į eiles valstybės paramai gauti pagal Gyventojų apsirūpinimo
-gyvenamosiomis patalpomis įstatymą ir turintys teisę į savivaldybės socialinio
-būsto nuomą pagal Valstybės paramos būstui įsigyti ar išsinuomoti įstatymą,
-jeigu pageidauja, vadovaujantis Gyventojų apsirūpinimo gyvenamosiomis
-patalpomis įstatyme nustatytais eilių sudarymo kriterijais įrašomi į
-atitinkamus asmenų, turinčių teisę į socialinį būstą, sąrašus, kurie yra
-nurodyti Valstybės paramos būstui įsigyti ar išsinuomoti įstatyme. Šių asmenų
-įrašymo į nurodytus sąrašus tvarką nustato Vyriausybė ar jos įgaliota
-institucija.
+išsinuomoti bei daugiabučiams namams modernizuoti įstatymo taikymas asmenims,
+įrašytiems į eiles valstybės paramai gauti pagal Gyventojų apsirūpinimo
+gyvenamosiomis patalpomis įstatymą
+Asmenys (šeimos), įrašyti į eiles
+valstybės paramai gauti pagal Gyventojų apsirūpinimo gyvenamosiomis patalpomis
+įstatymą ir turintys teisę į savivaldybės socialinio būsto nuomą pagal
+Valstybės paramos būstui įsigyti ar išsinuomoti bei daugiabučiams namams
+modernizuoti įstatymą, jeigu pageidauja, vadovaujantis Gyventojų apsirūpinimo
+gyvenamosiomis patalpomis įstatyme nustatytais eilių sudarymo kriterijais
+įrašomi į atitinkamus asmenų, turinčių teisę į socialinį būstą, sąrašus, kurie
+yra nurodyti Valstybės paramos būstui įsigyti ar išsinuomoti bei daugiabučiams
+namams modernizuoti įstatyme. Šių asmenų įrašymo į nurodytus sąrašus tvarką
+nustato Vyriausybė ar jos įgaliota institucija.
+Straipsnio pakeitimai:
+[Nr. X-145](../../pakeitimai/2005/X-145.md), 2005-03-24,
+Žin., 2005, Nr. 47-1556 (2005-04-12)
 
-2 straipsnis. Valstybės paramos būstui įsigyti ar
-išsinuomoti įstatymo taikymas asmenims, kurie yra išsinuomoję savivaldybės
+2 straipsnis.
+Valstybės paramos būstui įsigyti ar išsinuomoti bei daugiabučiams namams
+modernizuoti įstatymo taikymas asmenims, kurie yra išsinuomoję savivaldybės
 gyvenamąsias patalpas pagal Gyventojų apsirūpinimo gyvenamosiomis patalpomis
 įstatymą
-Asmenims (šeimoms), kurie yra išsinuomoję savivaldybės gyvenamąsias
-patalpas pagal Gyventojų apsirūpinimo gyvenamosiomis patalpomis įstatymą,
-Valstybės paramos būstui įsigyti ar išsinuomoti įstatyme nustatytas socialinio
-būsto naudingojo ploto normatyvas ir šio būsto nuomos sąlygos netaikomi ir dėl
-to nuomos sutartis nekeičiama, išskyrus Civiliniame kodekse numatytus atvejus.
+Asmenims
+(šeimoms), kurie yra išsinuomoję savivaldybės gyvenamąsias patalpas pagal
+Gyventojų apsirūpinimo gyvenamosiomis patalpomis įstatymą, Valstybės paramos
+būstui įsigyti ar išsinuomoti bei daugiabučiams namams modernizuoti įstatyme
+nustatytas socialinio būsto naudingojo ploto normatyvas ir šio būsto nuomos
+sąlygos netaikomi ir dėl to nuomos sutartis nekeičiama, išskyrus Civiliniame
+kodekse numatytus atvejus.
+Straipsnio pakeitimai:
+[Nr. X-145](../../pakeitimai/2005/X-145.md), 2005-03-24,
+Žin., 2005, Nr. 47-1556 (2005-04-12)
 
 2(1)
 straipsnis. Subsidijų būsto kredito ar kredito likučio daliai padengti teikimas
@@ -52,16 +68,25 @@ vaikų, padengiama 10 procentų kredito likučio sumos.
 3. Kitiems asmenims (šeimoms), iki
 2002 m. gruodžio 31 d. lengvatinėmis sąlygomis gavusiems kreditus pagal
 Lietuvos Respublikos gyventojų apsirūpinimo gyvenamosiomis patalpomis įstatymą,
-Valstybės paramos būstui įsigyti ar išsinuomoti įstatymo 6 straipsnio 1 dalyje
-numatytos subsidijos neteikiamos.
+Valstybės paramos būstui įsigyti ar išsinuomoti bei daugiabučiams namams
+modernizuoti įstatymo 6 straipsnio 1 dalyje numatytos subsidijos neteikiamos.
 Įstatymas papildytas straipsniu:
 [Nr. IX-1550](../../pakeitimai/2003/IX-1550.md), 2003-04-29, Žin., 2003, Nr. 47-2066 (2003-05-14)
+Straipsnio pakeitimai:
+[Nr. X-145](../../pakeitimai/2005/X-145.md), 2005-03-24,
+Žin., 2005, Nr. 47-1556 (2005-04-12)
 
-3 straipsnis. Valstybės paramos būstui įsigyti ar
-išsinuomoti įstatymo įgyvendinimo finansavimas
-Valstybės paramos būstui įsigyti ar išsinuomoti įstatymui įgyvendinti
-valstybės biudžete yra numatomi asignavimai Specialiajai valstybės paramos
-gyvenamiesiems namams, butams įsigyti finansavimo programai.
+3 straipsnis.
+Valstybės paramos būstui įsigyti ar išsinuomoti bei daugiabučiams namams
+modernizuoti įstatymo įgyvendinimo finansavimas
+Valstybės
+paramos būstui įsigyti ar išsinuomoti bei daugiabučiams namams modernizuoti
+įstatymui įgyvendinti valstybės biudžete yra numatomi asignavimai Specialiajai
+valstybės paramos gyvenamiesiems namams, butams įsigyti finansavimo programai
+ir Daugiabučių namų modernizavimo programai.
+Straipsnio pakeitimai:
+[Nr. X-145](../../pakeitimai/2005/X-145.md), 2005-03-24,
+Žin., 2005, Nr. 47-1556 (2005-04-12)
 
 4 straipsnis.
 Įstatymo įsigaliojimas
@@ -74,7 +99,6 @@ Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS PREZIDENTAS                                                                 VALDAS
 ADAMKUS
 ___________________
-
 Pakeitimai:
 
 1.
@@ -85,10 +109,20 @@ VALSTYBĖS
 PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI ĮSTATYMO ĮGYVENDINIMO ĮSTATYMO PAPILDYMO
 ĮSTATYMAS
 
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-145](../../pakeitimai/2005/X-145.md), 2005-03-24, Žin., 2005, Nr. 47-1556 (2005-04-12)
+VALSTYBĖS
+PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI ĮSTATYMO ĮGYVENDINIMO ĮSTATYMO PAVADINIMO
+IR 1, 2, 2(1), 3 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+Keistas
+įstatymo pavadinimas
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2003-05-22)
+Aušrinė Trapinskienė (2005-04-13)
 
 autrap@lrs.lt
