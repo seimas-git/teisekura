@@ -141,8 +141,8 @@ Nr. VIII-451,
 Nr.
 VIII-557,
 97.12.09, Žin., 1997, Nr.117-2997 (97.12.24)
-Nr. VIII-1229,
-99.06.15, Žin., 1999, Nr.57-1832 (99.06.30)
+Nr. VIII-1229, 99.06.15,
+Žin., 1999, Nr.57-1832 (99.06.30)
 Nr. VIII-1606,
 00.04.04, Žin., 2000, Nr.32-891 (00.04.19), įsigalioja nuo 2000.05.01
 Nr. VIII-1879,
@@ -376,9 +376,9 @@ Nr. IX-70, 2000
 skaičiuojamas taikant 18 procentų, o šio įstatymo 13 straipsnio pirmosios
 dalies 3 punkte nurodytu atveju – 5 procentų, 4 punkte nurodytu atveju –
 9 procentų tarifus, skaičiuojant nuo realizuojamų ar importuojamų prekių
-(teikiamų paslaugų) apmokestinamosios vertės, arba atitinkamai 15,25, 4,76
-ir 8,26 procentų tarifus, skaičiuojant nuo prekių ir paslaugų vertės
-kartu su PVM.
+(teikiamų paslaugų) apmokestinamosios vertės, arba atitinkamai 15,25,
+4,76 ir 8,26 procentų tarifus, skaičiuojant nuo prekių ir paslaugų
+vertės kartu su PVM.
 Skaičiuojant PVM 15,25, 4,76 ir 8,26 procentų
 tarifai taikomi:
 1) jeigu prekės parduodamos (paslaugos
@@ -479,14 +479,14 @@ Kitiems
 PVM mokėtojams, neįrašytiems į Įmonių, turinčių teisę susigrąžinti iš
 biudžeto per mokestinį laikotarpį susidariusio PVM skirtumo likutį, sąrašą,
 pateikusiems centrinio mokesčio administratoriaus nustatytos formos raštišką
-prašymą Mokesčių administravimo įstatymo nustatytais terminais gali būti
-grąžintas tris mokesčio laikotarpius iš eilės neįskaitytas ir negrąžintas PVM
-skirtumo, susidariusio dėl ilgalaikio turto įsigijimo, likutis. Visais kitais
-atvejais neįskaityto ir negrąžinto PVM skirtumo likučio suma gali būti grąžinta
-tik pasibaigus kalendoriniam pusmečiui mokesčio mokėtojui, pateikusiam
-centrinio mokesčio administratoriaus nustatytos formos raštišką prašymą ir
-kalendorinio pusmečio PVM deklaraciją, tačiau tik tuo atveju, jeigu neįskaityto
-ir negrąžinto skirtumo likutis per kalendorinį pusmetį susidarė 3 mokesčio
+prašymą Mokesčių administravimo įstatymo nustatytais terminais gali būti grąžintas
+tris mokesčio laikotarpius iš eilės neįskaitytas ir negrąžintas PVM skirtumo,
+susidariusio dėl ilgalaikio turto įsigijimo, likutis. Visais kitais atvejais
+neįskaityto ir negrąžinto PVM skirtumo likučio suma gali būti grąžinta tik
+pasibaigus kalendoriniam pusmečiui mokesčio mokėtojui, pateikusiam centrinio
+mokesčio administratoriaus nustatytos formos raštišką prašymą ir kalendorinio
+pusmečio PVM deklaraciją, tačiau tik tuo atveju, jeigu neįskaityto ir
+negrąžinto skirtumo likutis per kalendorinį pusmetį susidarė 3 mokesčio
 laikotarpius iš eilės. Jeigu mokesčio mokėtojas likviduojamas arba
 išregistruojamas iš PVM mokėtojų, neįskaitytas ir negrąžintas PVM skirtumo
 likutis grąžinamas Mokesčių administravimo įstatymo nustatyta tvarka,
@@ -751,6 +751,38 @@ ekonomines zonas ir laisvuosius sandėlius;
 5) užsienio
 šalies rezidentų tiesiogiai apmokamos prekės ir paslaugos, susijusios su
 eksportui ir reeksportui skirtų prekių gamyba.
+
+[1 dalies redakcija nuo 2001 m. birželio
+1 d.:
+13 straipsnyje
+nustatytu 0 tarifu apmokestinama:
+1) eksportuotos
+prekės, įskaitant grąžintas atgal į užsienį laikinai įvežtas perdirbti prekes
+ar iš jų pagamintus kompensacinius produktus;
+2) tarptautinis keleivių ir (arba) krovinių vežimas
+(įskaitant papildomas vežimo paslaugas (pakrovimo, iškrovimo, krovinių tvarkymo
+ir kitos paslaugos), susijusias su tarptautiniu krovinių vežimu), taip pat
+tarpininkavimo paslaugos, kai tarpininkaujama teikiant minėtas paslaugas.
+Taikant šio punkto nuostatas, tarptautiniu vežimu laikomas keleivių ir (arba)
+krovinių vežimas maršrutu, kuris prasideda Lietuvos Respublikos teritorijoje, o
+baigiasi už Lietuvos Respublikos ribų, taip pat maršrutu, kuris prasideda už
+Lietuvos Respublikos ribų, o baigiasi Lietuvos Respublikos teritorijoje, taip
+pat maršrutu, kuris prasideda ir baigiasi už Lietuvos Respublikos ribų;
+3) turizmo agentūrų (kelionių organizatorių)
+ir kelionių agentūrų, kaip jos apibrėžtos turizmo paslaugų teikimą
+reglamentuojančiuose teisės aktuose, teikiamos tarpininkavimo paslaugos, kai
+tarpininkaujama parduodant turizmo paslaugas;
+4) lėktuvų ir
+laivų, vežančių prekes ir keleivius tarptautiniais maršrutais, aprūpinimas,
+komplektavimas (įskaitant bilietų pardavimą), remontas, eksploatavimas ir
+nuoma;
+5) prekės,
+įvežamos į muitinės sandėlius, neapmuitinamas parduotuves, laisvąsias
+ekonomines zonas ir laisvuosius sandėlius;
+6) užsienio
+šalies rezidentų tiesiogiai apmokamos prekės ir paslaugos, susijusios su
+eksportui ir reeksportui skirtų prekių gamyba.]
+
 13 straipsnyje
 nustatytu 0 tarifu taip pat apmokestinamos šios už Lietuvos Respublikos ribų
 suteiktos paslaugos (eksportuotos paslaugos):
@@ -760,30 +792,28 @@ ir šio turto vertintojų, rangovų, projektuotojų, architektų paslaugos, stat
 techninės priežiūros ir kitos su šiuo nekilnojamuoju turtu susijusios
 paslaugos;
 2) meno, kultūros, sporto, mokslo, mokymo,
-švietimo ir pramogų paslaugos, kilnojamojo turto vertinimas, kilnojamojo turto
-aptarnavimas -  kai šios paslaugos fiziškai
-suteiktos už Lietuvos Respublikos ribų;
+švietimo ir pramogų paslaugos, kilnojamojo turto vertinimas, kilnojamojo turto aptarnavimas -  kai šios paslaugos
+fiziškai suteiktos už Lietuvos Respublikos ribų;
 3) autorių teisių, taip pat gretutinių teisių,
 teisių naudotis išradimų patentu, pramoniniu dizainu, puslaidininkių gaminių
-topografija, prekių ir paslaugų ženklu, firmos vardu, slapta formule ar metodu, franšize perdavimas ar teisės
-naudotis jais suteikimas, taip pat konsultavimo, teisės, audito, buhalterinės,
-reklamos, rinkos tyrimo ir viešosios nuomonės apklausos paslaugos,
-telekomunikacijų paslaugos, programinės įrangos sukūrimas, duomenų apdorojimas, informacijos perdavimas bei
-sportininkų perleidimas, taip pat tarpininkavimo paslaugos, kai tarpininkaujama suteikiant šiame
-punkte nurodytas paslaugas, - kai šių paslaugų gavėjas yra užsienio valstybės
-juridinis asmuo. Taikant šio punkto nuostatas,
-užsienio valstybės juridiniu asmeniu laikomas pagal užsienio valstybių
-įstatymus įsteigtas juridinis asmuo, neatsižvelgiant į jo turtinę atsakomybę,
-kurio veiklą reglamentuoja užsienio valstybių įstatymai ir kurio buveinės yra
-užsienio valstybėse. Užsienio valstybių
-įmonių filialams, atstovybėms ar nuolatinėms buveinėms, esančioms Lietuvos
-Respublikoje, suteiktos paslaugos nelaikomos suteiktomis už Lietuvos
-Respublikos ribų (eksportuotomis);
-4) kilnojamojo turto nuoma, kilnojamojo turto
-lizingas (finansinė nuoma) - kai paslaugos
-gavėjas yra užsienio valstybės juridinis asmuo, o nuomotojas arba lizingo
-davėjas pateikia dokumentus, įrodančius, kad turtas bus naudojamas už Lietuvos
-Respublikos ribų.
+topografija, prekių ir paslaugų ženklu,
+firmos vardu, slapta formule ar metodu, franšize perdavimas ar teisės naudotis
+jais suteikimas, taip pat konsultavimo, teisės, audito, buhalterinės, reklamos,
+rinkos tyrimo ir viešosios nuomonės apklausos paslaugos, telekomunikacijų
+paslaugos, programinės įrangos sukūrimas,
+duomenų apdorojimas, informacijos perdavimas bei sportininkų perleidimas, taip pat tarpininkavimo paslaugos, kai
+tarpininkaujama suteikiant šiame punkte nurodytas paslaugas, - kai šių paslaugų
+gavėjas yra užsienio valstybės juridinis
+asmuo. Taikant šio punkto nuostatas, užsienio valstybės juridiniu asmeniu
+laikomas pagal užsienio valstybių įstatymus įsteigtas juridinis asmuo,
+neatsižvelgiant į jo turtinę atsakomybę, kurio veiklą reglamentuoja užsienio
+valstybių įstatymai ir kurio buveinės yra
+užsienio valstybėse. Užsienio valstybių įmonių filialams, atstovybėms ar
+nuolatinėms buveinėms, esančioms Lietuvos Respublikoje, suteiktos paslaugos
+nelaikomos suteiktomis už Lietuvos Respublikos ribų (eksportuotomis);
+4) kilnojamojo turto nuoma, kilnojamojo turto lizingas (finansinė nuoma) - kai paslaugos gavėjas yra
+užsienio valstybės juridinis asmuo, o nuomotojas arba lizingo davėjas pateikia
+dokumentus, įrodančius, kad turtas bus naudojamas už Lietuvos Respublikos ribų.
 Valstybinėje mokesčių inspekcijoje
 įregistruotas asmuo PVM mokėtojas, norėdamas taikyti 0 tarifą eksportuotoms
 prekėms, turi turėti dokumentus, įrodančius, kad prekės yra Muitinės
@@ -808,8 +838,8 @@ Jeigu mokesčio
 administratorius turi patvirtinimą, kad pateikti klaidingi duomenys apie
 užsienio šalies rezidentą, tai parduodamos prekės (teikiamos paslaugos (šio
 straipsnio 1 dalies 5 punktas), už kurias tiesiogiai apmoka užsienio šalies
-subjektas, susijusios su eksportui ir reeksportui skirtų prekių gamyba, apmokestinamos
-taikant 13 straipsnio 2 punkte nustatytą tarifą.
+subjektas, susijusios su eksportui ir reeksportui skirtų prekių gamyba,
+apmokestinamos taikant 13 straipsnio 2 punkte nustatytą tarifą.
 Jeigu mokėtojas
 nesutinka su PVM suma, papildomai apskaičiuota dėl šio straipsnio 4–6 dalyse
 nurodytų priežasčių, jis privalo pats įrodyti, kad ši suma yra neteisinga.
@@ -835,6 +865,8 @@ Nr. VIII-2060,
 00.10.17, Žin., 2000, Nr.90-2779 (00.10.27), įsigalioja nuo 2001.01.01
 Nr. IX-165, 2001 01 25, Žin., 2001, Nr.
 116-493 (2001 02 21)
+Nr. IX-310,
+2001 05 08, Žin., 2001, Nr. 43-1490 (2001 05 23), įsigalioja nuo 2001 06 01
 
 VII. PRIDĖTINĖS
 VERTĖS MOKESČIO APSKAITA
@@ -901,9 +933,9 @@ I-1185,
 Nr. VIII-451,
 97.10.14, Žin., 1997, Nr.98-2479 (97.10.30)
 
-            30 straipsnis. PVM
-mokėtojai privalo vesti atskirą apmokestinamų PVM prekių (paslaugų) pirkimo ir
-pardavimo apskaitą, kuria remiantis apskaičiuojamas PVM.
+            30 straipsnis. PVM mokėtojai
+privalo vesti atskirą apmokestinamų PVM prekių (paslaugų) pirkimo ir pardavimo
+apskaitą, kuria remiantis apskaičiuojamas PVM.
             Ūkininkai, kuriems taikomas
 PVM kompensacinis tarifas, tvarko parduotos produkcijos ir suteiktų paslaugų su
 PVM apskaitos žurnalą ir saugo sąskaitas-faktūras Buhalterinės apskaitos
@@ -1058,7 +1090,8 @@ VIII-557,
 Nr. VIII-1841,
 00.07.13, Žin., 2000, Nr.64-1918 (00.07.31), įsigalioja nuo 2000.10.01
 
-X. BAIGIAMOSIOS NUOSTATOS
+X. BAIGIAMOSIOS
+NUOSTATOS
 
             37 straipsnis. Neteko
 galios
@@ -1081,8 +1114,8 @@ Nr.
 I-567,
 94.07.20, Žin., 1994, Nr. 58-1136 (94.07.29)
 Nr.
-I-774,
-95.01.26, Žin., 1995, Nr. 12-261 (95.02.08)
+I-774, 95.01.26,
+Žin., 1995, Nr. 12-261 (95.02.08)
 Nr.
 I-1083,
 95.10.31, Žin., 1995, Nr. 92-2057 (95.11.10)
@@ -1122,8 +1155,8 @@ priskyrimo prie gamybinių įmonių tvarką nustato Lietuvos Respublikos
 Vyriausybė.
 Invalidų visuomeninių organizacijų
 akcinės ir uždarosios akcinės bendrovės, kurių visos akcijos priklauso invalidų
-visuomeninėms organizacijoms, kitų rūšių įmonės, kurių steigėjai yra tik invalidų
-visuomeninės organizacijos ir kurios įsteigtos iki šio įstatymo įsigaliojimo
+visuomeninėms organizacijoms, kitų rūšių įmonės, kurių steigėjai yra tik
+invalidų visuomeninės organizacijos ir kurios įsteigtos iki šio įstatymo įsigaliojimo
 dienos, pataisos darbų įstaigos, kuriose dirba nuteistieji, sveikatos
 priežiūros įstaigų darbo terapijos dirbtuvės, kuriose dirba ligoniai,
 apskaičiuotą mokėti į biudžetą PVM skirtumą mažina 100 procentų. Invalidų
@@ -1135,8 +1168,8 @@ Nr.
 I-423,
 94.04.07, Žin., 1994, Nr. 28-489 (94.04.15)
 Nr.
-I-774,
-95.01.26, Žin., 1995, Nr. 12-261 (95.02.08)
+I-774, 95.01.26,
+Žin., 1995, Nr. 12-261 (95.02.08)
 Nr.
 I-904,
 95.05.30, Žin., 1995, Nr. 49-1178 (95.06.14)
@@ -1149,6 +1182,42 @@ I-1346,
 Nr.
 VIII-707,
 98.04.16, Žin., 1998, Nr.41-1095 (98.05.01)
+
+[Įstatymas
+papildomas 38(2) straipsniu nuo 2001 m. birželio 1 d.:
+38(2) straipsnis. Turizmo
+paslaugos, kurias PVM mokėtojas, teikiantis kelionės organizavimo paslaugas,
+įsigyja iš trečiųjų asmenų ir vėliau savo vardu parduoda tiesiogiai galutiniam
+paslaugos vartotojui, apmokestinamos PVM laikantis šio straipsnio nuostatų.
+Jeigu galutiniam paslaugos vartotojui parduodamos kelių iš trečiųjų asmenų
+įsigytų turizmo paslaugų, teikiamų vienoje kelionėje, rinkinys, laikoma, kad
+PVM mokėtojas suteikė vieną turizmo paslaugą. Šioje dalyje numatytais atvejais
+PVM mokėtojo teikiamos paslaugos apmokestinamoji vertė yra laikantis šio
+straipsnio 2 dalies nuostatų apskaičiuota marža. Taikant šio straipsnio
+nuostatas, turizmo paslaugų ir kelionių organizavimo paslaugų sąvokos
+suprantamos taip, kaip jos apibrėžtos turizmo paslaugų teikimą
+reglamentuojančiuose teisės aktuose.
+Marža nustatoma
+kaip skirtumas tarp sumos (neįskaitant PVM), kurią už šio straipsnio pirmojoje
+dalyje nurodytas paslaugas PVM mokėtojui turi sumokėti galutinis paslaugos
+vartotojas, ir sumos, kurią PVM mokėtojas sumokėjo ar turi sumokėti tretiesiems
+asmenims už šias turizmo paslaugas
+(įskaitant PVM). Skaičiuojant maržą, neatsižvelgiama į tai, ar tos trečiųjų
+asmenų teikiamos turizmo paslaugos yra apmokestinamos PVM.
+Marža apmokestinama taikant 0 procentų PVM tarifą.
+Šio straipsnio
+antrojoje dalyje nurodytos tretiesiems asmenims sumokėtinos PVM sumos už
+įsigytas iš jų turizmo paslaugas negali būti traukiamos į PVM mokėtojo PVM
+atskaitą. Kitos PVM sumos už tiekėjų pateiktas prekes, suteiktas paslaugas bei
+importuotas prekes atskaitomos laikantis kitų šio įstatymo straipsnių nuostatų.
+
+Turizmo
+paslaugos, kurias PVM mokėtojas ne įsigijo iš trečiųjų asmenų, o suteikė pats,
+apmokestinamos PVM atsižvelgiant į jų pobūdį, laikantis šioms konkrečioms
+paslaugoms taikytinų atitinkamų šio įstatymo nuostatų.
+Įstatymas papildytas straipsniu:
+Nr. IX-310, 2001 05 08, Žin., 2001, Nr.
+43-1490 (2001 05 23), įsigalioja nuo 2001 06 01
 
             39 straipsnis.
 Lietuvos Respublikos Vyriausybė:
@@ -1491,11 +1560,12 @@ Nr. VIII-1841,
 00.07.13, Žin., 2000, Nr.64-1918 (00.07.31)
 PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 6, 7, 17, 25, 32,
 35, 36, 41 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
-Šis įstatymas įsigalioja nuo 2000 m. spalio 1 d.
-Mokėtojams, iki šio įstatymo
-įsigaliojimo pateikusiems prašymą gražinti (įskaityti) PVM skirtumą,
-įsigaliojus šiam įstatymui, negrąžintas (neįskaitytas) skirtumas įskaitomas
-(grąžinamas), kaip nustatyta šiame įstatyme.
+Šis įstatymas įsigalioja nuo 2000 m.
+spalio 1 d.
+Mokėtojams, iki šio įstatymo įsigaliojimo pateikusiems prašymą gražinti
+(įskaityti) PVM skirtumą, įsigaliojus šiam įstatymui, negrąžintas
+(neįskaitytas) skirtumas įskaitomas (grąžinamas), kaip nustatyta šiame
+įstatyme.
 
 28.
 Lietuvos Respublikos Seimas, Įstatymas
@@ -1544,9 +1614,9 @@ PAKEITIMO ĮSTATYMAS
 Lietuvos Respublikos Seimas, Įstatymas
 Nr. IX-105, 2000 12
 20, Žin., 2000, Nr. 113-3608 (2000 12 30)
-PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 4 STRAIPSNIO PAKEITIMO
-ĮSTATYMO PANAIKINIMO IR PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 4 STRAIPSNIO
-PAKEITIMO ĮSTATYMAS
+PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 4 STRAIPSNIO
+PAKEITIMO ĮSTATYMO PANAIKINIMO IR PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 4
+STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas įsigalioja nuo 2001 m. sausio 1 d.
 
@@ -1573,7 +1643,23 @@ PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas įsigalioja nuo 2001 m.                liepos 1 d.
 
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+Nr. IX-310, 2001 05 08, Žin., 2001, Nr.
+43-1490 (2001 05 23)
+PRIDĖTINĖS VERTĖS
+MOKESČIO ĮSTATYMO 25 STRAIPSNIO PAPILDYMO IR PAKEITIMO IR ĮSTATYMO PAPILDYMO
+38(2) STRAIPSNIU ĮSTATYMAS
+Šis įstatymas
+įsigalioja nuo 2001 m. birželio 1 d.
+Tais
+atvejais, kai įsigaliojus šiam įstatymui galutiniams paslaugos vartotojams
+parduotas turizmo paslaugas PVM mokėtojas įsigijo iš trečiųjų asmenų iki šio
+įstatymo įsigaliojimo ir už jas šiems asmenims sumokėtą ar sumokėtiną PVM
+sumą įtraukė į PVM atskaitą, PVM mokėtojas privalo patikslinti PVM
+atskaitą ir šias PVM sumas grąžinti į biudžetą.
+
 *** Pabaiga ***
 
-Redagavo: Aušrinė Trapinskienė (2001 05 09)
+Redagavo: Aušrinė Trapinskienė (2001 05 23)
                   autrap@lrs.lt
