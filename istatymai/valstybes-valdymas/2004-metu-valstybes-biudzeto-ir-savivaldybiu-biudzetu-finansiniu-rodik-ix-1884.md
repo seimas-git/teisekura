@@ -1,3633 +1,6172 @@
-LIETUVOS RESPUBLIKOS SEIMAS
+Įstatymas skelbtas: Žin., 2003, Nr. 121-5466
+Neoficialus įstatymo tekstas
 
-LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMAS
-
+LIETUVOS RESPUBLIKOS
+2004 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ
+FINANSINIŲ RODIKLIŲ PATVIRTINIMO
+ĮSTATYMAS
 2003 m. gruodžio 11 d. Nr. IX-1884
 Vilnius
-
-1 straipsnis. Lietuvos Respublikos 2004 metų valstybės biudžeto pajamų ir asignavimų patvirtinimas
-
-Patvirtinti Lietuvos Respublikos 2004 metų valstybės biudžetą – 11806010 tūkst. litų pajamų, 13668229 tūkst. litų asignavimų išlaidoms ir nefinansiniam turtui įsigyti (asignavimai viršija pajamas 1862219 tūkst. litų) (1, 2, 4 priedėliai).
-
-2 straipsnis. Savivaldybių biudžetų finansinių rodiklių patvirtinimas
-
-1. Patvirtinti gyventojų pajamų mokesčio dalį, tenkančią visų savivaldybių biudžetams nuo pajamų į nacionalinį biudžetą – 47,14 procento (įskaitant 76740 tūkst. litų minimaliai mėnesinei algai ir biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, darbo užmokesčiui padidinti nuo 2004 m. gegužės 1 d.).
-
-2. Patvirtinti savivaldybių biudžetams valstybės biudžeto specialias tikslines dotacijas – 2143943 tūkst. litų ir valstybės biudžeto bendrosios dotacijos kompensacijas – 55526 tūkst. litų (5 priedėlis).
-
-3. Patvirtinti iš savivaldybių biudžetų valstybės biudžetui grąžinamas bendrosios dotacijos kompensacijas – 5231 tūkst. litų. Jas savivaldybės perveda į valstybės biudžetą kas ketvirtį lygiomis dalimis (6 priedėlis).
-
-3 straipsnis.         Specialios tikslinės dotacijos valstybinėms (perduotoms savivaldybėms) funkcijoms atlikti naudojimas
-
-Nustatyti, kad vykdant biudžetą nepanaudotos specialios tikslinės dotacijos valstybinėms (perduotoms savivaldybėms) funkcijoms atlikti sumos gali būti naudojamos bendroms savivaldybių biudžetų reikmėms finansuoti, pirmiausia – įsiskolinimams dengti.
-
-4 straipsnis.         Specialios tikslinės dotacijos 1997–2000 metų savivaldybių biudžetų negautoms pajamoms iš dalies dengti naudojimas
-
-1. Nustatyti, kad speciali tikslinė dotacija 1997–2000 metų savivaldybių biudžetų negautoms pajamoms, priimtoms skaičiuojant 1997–2000 metų savivaldybių biudžetų finansinius rodiklius, iš dalies dengti skiriama savivaldybių biudžetinių įstaigų įsiskolinimui kreditoriams, susidariusiam iki 2004 m. sausio 1 d., dengti pagal savivaldybių tarybų patvirtintus šio įsiskolinimo dengimo grafikus ir kitoms savivaldybių biudžetų skoloms dengti.
-
-2. Nustatyti, kad šio straipsnio 1 dalyje nurodyta speciali tikslinė dotacija savivaldybėms pervedama atsižvelgiant į tai, kad praėjusio ataskaitinio laikotarpio įsiskolinimas kreditoriams sumažintas ne mažesne negu anksčiau pervesta tikslinės dotacijos suma.
-
-3. Nustatyti, kad savivaldybės kiekvienam ketvirčiui pasibaigus pateikia Finansų ministerijai informaciją apie šio straipsnio 1 dalyje nurodytos specialios tikslinės dotacijos, skirtos įsiskolinimui kreditoriams dengti, panaudojimą.
-
-5 straipsnis. Mokinio krepšelio dydis ir jam patvirtintų asignavimų perskirstymas
-
-1. Mokinio krepšelis – tai mokymo lėšos, skirtos vienam sutartiniam mokiniui.
-
-2. Nustatyti mokinio krepšelio dydį: iki 2004 m. balandžio 30 d. – 1555 litai ir nuo 2004 m. gegužės 1 d. – 1703 litai.
-
-3. Nustatyti, kad iš mokymui patvirtintų asignavimų tarpusavyje suderintas sumas perveda:
-
-1) atitinkamos savivaldybės viena kitai – kai mokiniai migruoja tarp savivaldybių finansuojamų mokyklų;
-
-2) Finansų ministerija atitinkamoms savivaldybėms ir valstybės biudžeto asignavimų valdytojams tarpusavio atsiskaitymų tvarka – kai mokiniai migruoja tarp savivaldybių ir valstybės biudžeto finansuojamų mokyklų.
-
-6 straipsnis. Specialios tikslinės dotacijos mokinio krepšeliui finansuoti naudojimas
-
-Nustatyti, kad vykdant biudžetą nepanaudotos specialios tikslinės dotacijos mokinio krepšeliui finansuoti sumos, įvykdžius bendruosius ugdymo planus, gali būti naudojamos kitoms savivaldybių švietimo reikmėms finansuoti.
-
-7 straipsnis.         Atskaitymų iš gyventojų pajamų mokesčio į Privalomojo sveikatos draudimo fondo biudžetą dydis
-
-Nustatyti, kad 2004 metais gyventojų pajamų mokesčio įmokos į Privalomojo sveikatos draudimo fondo biudžetą sudaro 30 procentų apskaičiuotos šio mokesčio sumos.
-
-8 straipsnis. Įmokų dydis už valstybės lėšomis draudžiamus asmenis
-
-Nustatyti, kad 2004 metais valstybės biudžeto įmokos į Privalomojo sveikatos draudimo fondo biudžetą yra po 221,4 lito už kiekvieną valstybės lėšomis draudžiamą asmenį.
-
-9 straipsnis.         Įmokos į valstybės biudžetą, skiriamos pagal įstatymus specialiosioms programoms finansuoti
-
-1. Patvirtinti iš Lietuvos Respublikos 2004 metų valstybės biudžeto išlaikomų įstaigų bei valstybinių mokslo ir studijų institucijų pajamų įmokas į valstybės biudžetą – 884679 tūkst. litų (3 priedėlis).
-
-2. Nustatyti, kad yra kompensuojami į valstybės biudžetą pervesti nuompinigiai už valstybės ilgalaikį materialųjį turtą, kurį išnuomoja valstybės institucijos ir įstaigos, valstybinės mokslo ir studijų institucijos.
-
-10 straipsnis.       Garantijų institucijų prisiimtų įsipareigojimų su valstybės garantija limitas
-
-Nustatyti, kad garantijų institucijų prisiimtų įsipareigojimų, kuriems suteikta valstybės garantija, suma negali viršyti 300000 tūkst. litų.
-
-11 straipsnis. Valstybės skolos limitai
-
-1. Nustatyti 2004 metų valstybės grynojo skolinimosi limitą – 1500000 tūkst. litų.
-
-2. Nustatyti, kad 2004 metais naujos valstybės garantijos nebus teikiamos, išskyrus atvejus, kai valstybės garantijos teikiamos suteiktoms paskoloms su valstybės garantija grąžinti ir šio Įstatymo 10 straipsnyje nurodytiems prisiimamiems įsipareigojimams užtikrinti.
-
-12 straipsnis. Savivaldybių skolinimosi limitai
-
-1. Nustatyti šiuos savivaldybės skolinimosi limitus:
-
-1) savivaldybės skola negali viršyti 35 procentų (Vilniaus miesto savivaldybės – 50 procentų, Kauno miesto savivaldybės – 50 procentų) patvirtintų tų metų savivaldybės biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų specialių tikslinių dotacijų);
-
-2) metinio savivaldybės grynojo skolinimosi suma negali viršyti 20 procentų, iš jų metinio trumpalaikio skolinimosi suma – 10 procentų patvirtintų tų metų savivaldybės biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų specialių tikslinių dotacijų);
-
-3) grąžintina tais kalendoriniais metais savivaldybės paskolų ir palūkanų bei su paskolų ėmimu susijusių įmokų suma negali viršyti 20 procentų patvirtintų tų metų savivaldybės biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų specialių tikslinių dotacijų);
-
-4) savivaldybės garantijų limitas negali viršyti 5 procentų patvirtintų tų metų savivaldybės biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų specialių tikslinių dotacijų).
-
-2. Savivaldybėms, vykdančioms investicijų projektus, finansuojamus ir iš Europos Sąjungos paramos lėšų, nustatomas papildomas 3 procentų skolos limitas (išskyrus Vilniaus ir Kauno miestų savivaldybes).
-
-3. Savivaldybėms, kurių investicijų projektai įtraukti į Valstybės investicijų 2004–2006 metų programą, Vyriausybės sprendimu gali būti nustatyti didesni skolinimosi limitai, išskyrus tas savivaldybes, kurios nemažina kreditorių įsiskolinimo.
-
-4. Į skolinimosi limitus neįskaitomos iš valstybės biudžeto suteiktos trumpalaikės beprocentės paskolos laikinam pajamų trūkumui padengti.
-
-13 straipsnis. Vyriausybės teisės vykdant biudžetą
-
-Suteikti Vyriausybei arba jos įgaliotai institucijai teisę:
-
-1) asignavimus, numatytus valstybės biudžete tradicinių Lietuvos religinių bendruomenių, bendrijų ir centrų maldos namams atstatyti ir kitoms reikmėms, paskirstyti tradicinėms Lietuvos religinėms bendruomenėms, bendrijoms ir centrams;
-
-2) Valstybės investicijų 2004–2006 metų programoje numatytas kapitalo investicijas paskirstyti pagal asignavimų valdytojus ir investicijų projektus;
-
-3) pirminei teisinei pagalbai finansuoti valstybės biudžete numatytus asignavimus paskirstyti savivaldybėms;
-
-4) laikantis valstybės grynojo skolinimosi limito, išleisti vertybinius popierius ir imti paskolas valstybės vardu valstybės biudžeto deficitui dengti, valstybės investicijoms finansuoti, valstybės skoliniams įsipareigojimams Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondui dengti;
-
-5) laikantis valstybės grynojo skolinimosi limito, išleisti vertybinius popierius ir imti paskolas valstybės vardu išlaidoms, susijusioms su valstybės skola, apmokėti ir valstybės skolai dengti, valstybės fondų skoliniams įsipareigojimams dengti bei šių fondų pinigų srautams subalansuoti ir kitiems tikslams, kai yra atskiras Lietuvos Respublikos įstatymas;
-
-6) nustatyti maksimalią lėšų sumą, dėl kurios einamaisiais biudžetiniais metais asignavimų valdytojai turi teisę prisiimti įsipareigojimus, sudarydami sutartis dėl projektų, remiamų Europos Sąjungos paramos ir bendrojo finansavimo lėšomis, įgyvendinimo;
-
-7) perskirstyti Europos Sąjungos paramos ir bendrojo finansavimo programoms bei projektams skirtas lėšas tarp asignavimų valdytojų, investavimo sričių, valstybės funkcijų ir ekonominės klasifikacijos straipsnių. Leisti iš Europos Sąjungos paramos bendrai finansuojamoms programoms ir projektams skirtų lėšų nepanaudotus (palyginti su planu) 2003 metų pabaigos likučius naudoti bendrai finansuojamiems projektams kaip specialiųjų programų nepanaudotas lėšas;
-
-8) paimti į valstybės biudžetą iš savivaldybių biudžetų priklausančias pervesti, bet nepervestas valstybės biudžetui bendrosios dotacijos kompensacijas;
-
-9) paskirstyti Privatizavimo fondo lėšų dalį, Seimo patvirtintą Vyriausybės patvirtintoms programoms įgyvendinti, Privatizavimo komisijos ir Valstybės turto fondo funkcijoms atlikti ir ekspertams už paslaugas sumokėti, pagal programas ir asignavimų valdytojus;
-
-10) paskirstyti savivaldybėms, valstybės institucijoms ir įstaigoms numatytus asignavimus piliečių nuosavybės teisėms į išlikusius gyvenamuosius namus, jų dalis, butus atkurti bei kompensacijoms už išperkamą nekilnojamąjį turtą religinėms bendrijoms išmokėti;
-
-11) Europos Sąjungos paramos programų laikinam lėšų stygiui padengti panaudoti valstybės biudžeto apyvartos bei skolintas lėšas;
-
-12) apyvartos lėšas papildyti 2003 metais nepanaudotais valstybės biudžeto asignavimais bei iš 2004 metų valstybės biudžeto viršplaninių pajamų;
-
-13) asignavimus, numatytus Finansų ministerijai minimaliai mėnesinei algai ir biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, darbo užmokesčiui padidinti, paskirstyti pagal asignavimų valdytojus;
-
-14) leisti Europos Sąjungos paramos 2003 metams numatytus, bet nepanaudotus lėšų likučius 2004 metais naudoti viršijant šiuo Įstatymu patvirtintas asignavimų sumas;
-
-15) įvertinant bendrojo šalies biudžeto deficitą, naudoti pagal nustatytą paskirtį 2004 metų Privatizavimo fondo lėšų sąmatos II skirsnio trečiojoje pastraipoje rezervuojamas lėšas;
-
-16) nustatyta tvarka kompensuoti Lietuvos Respublikos atstovų kelionių į Europos Tarybos darbo organų susitikimus išlaidas iš tam tikslui Finansų ministerijai numatytų asignavimų.
-
-14 straipsnis. Biudžetinių įstaigų skolų padengimas
-
-1. Pavesti valstybės biudžeto asignavimų valdytojams, biudžetinių įstaigų vadovams ir savivaldybėms išanalizuoti įsiskolinimų priežastis, imtis priemonių įsiskolinimams sumažinti ir sudarant bei tvirtinant 2004 metų išlaidų sąmatas numatyti reikiamus asignavimus 2004 m. sausio 1 d. esamiems įsiskolinimams už suteiktas paslaugas, atliktus darbus ir įsigytas prekes padengti.
-
-2. Sutaupytų išlaidoms asignavimų sumomis pirmiausia turi būti dengiamas įsiskolinimas.
-
-15 straipsnis. Pridėtinės vertės mokesčio grąžinimas
-
-Pridėtinės vertės mokesčio mokėtojai į pridėtinės vertės mokesčio atskaitą įtrauktas iš valstybės biudžeto (išskyrus pajamas už teikiamas paslaugas) ir Privatizavimo fondo apmokamas pirkimo (importo) pridėtinės vertės mokesčio sumas privalo grąžinti į Valstybinės mokesčių inspekcijos prie Finansų ministerijos nurodytas sąskaitas.
-
-16 straipsnis.       Privatizavimo fondo ir Rezervinio (stabilizavimo) fondo lėšų sąmatų patvirtinimas
-
-Patvirtinti 2004 metų Privatizavimo fondo ir Rezervinio (stabilizavimo) fondo lėšų sąmatas (7 priedėlis).
-
-17 straipsnis. Valstybės investicijų 2004–2006 metų programos patvirtinimas
-
-Patvirtinti Valstybės investicijų 2004–2006 metų programą (8 priedėlis).
-
-18 straipsnis.       Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondo lėšų sąmatos patvirtinimas
-
-Patvirtinti 2004 metų Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondo lėšų sąmatą (9 priedėlis).
-
-Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
-
-RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
-______________
-
-Lietuvos Respublikos
-2003 m. gruodžio 11 d. įstatymo Nr. IX-1884
+1
+straipsnis. Lietuvos Respublikos 2004 metų valstybės biudžeto pajamų ir
+asignavimų patvirtinimas
+Patvirtinti
+Lietuvos Respublikos 2004 metų valstybės biudžetą – 11925193  tūkst. litų
+pajamų, 13752962 tūkst. litų asignavimų išlaidoms ir nefinansiniam
+turtui įsigyti (asignavimai viršija pajamas 1827769 tūkst. litų) (1, 2, 4
+priedėliai).
+Straipsnio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22,
+Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+2 straipsnis. Savivaldybių
+biudžetų finansinių rodiklių patvirtinimas
+1. Patvirtinti
+gyventojų pajamų mokesčio dalį, tenkančią visų savivaldybių biudžetams nuo
+pajamų į nacionalinį biudžetą – 47,14 procento (įskaitant 76740 tūkst. litų
+minimaliai mėnesinei algai ir biudžetinių įstaigų darbuotojų, dirbančių pagal
+darbo sutartis, darbo užmokesčiui padidinti nuo 2004 m. gegužės 1 d.).
+2. Patvirtinti
+savivaldybių biudžetams valstybės biudžeto specialias tikslines dotacijas –
+2205705 tūkst. litų ir valstybės biudžeto bendrosios dotacijos kompensacijas –
+77481 tūkst. litų (5 priedėlis), ir specialią tikslinę dotaciją Vilniaus miesto savivaldybės
+biudžetui 2260 tūkst. litų, iš jų: 2000 tūkst. litų – gyventojams iškeldinti iš
+patalpų, esančių Labdarių g. 3, Vilniuje, perduotų Lietuvos dailės muziejui, ir
+260 tūkst. litų – gyventojams iškeldinti iš Lietuvių literatūros ir tautosakos
+institutui priklausančių patalpų, Birštono savivaldybės biudžetui – 200 tūkst.
+litų Birštono vienkiemio kaimo seniūnijos patalpų remontui, Kauno miesto
+savivaldybės biudžetui – 60 tūkst. litų stadiono renovacijai, Panevėžio miesto
+savivaldybės biudžetui – 100 tūkst. litų Nevėžio pagrindinės mokyklos salės ir
+pagrindinių patalpų remontui, Kretingos rajono savivaldybės biudžetui – 45
+tūkst. litų Kretingos miesto vasaros estrados renovacijai.
+3. Patvirtinti
+iš savivaldybių biudžetų valstybės biudžetui grąžinamas bendrosios dotacijos
+kompensacijas – 20047 tūkst. litų. Jas savivaldybės perveda į valstybės
+biudžetą kas ketvirtį lygiomis dalimis (6 priedėlis).
+Straipsnio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+3
+straipsnis. Specialios tikslinės dotacijos valstybinėms (perduotoms
+savivaldybėms) funkcijoms atlikti naudojimas
+Nustatyti, kad
+vykdant biudžetą nepanaudotos specialios tikslinės dotacijos valstybinėms
+(perduotoms savivaldybėms) funkcijoms, išskyrus specialią tikslinę dotaciją,
+numatytą valstybės garantijų nuomininkams, išsikeliantiems iš savininkams
+grąžintų gyvenamųjų namų ar jų dalių ir butų, atlikti sumos gali būti
+naudojamos bendroms savivaldybių biudžetų reikmėms finansuoti, pirmiausia –
+įsiskolinimams dengti.
+Straipsnio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+4
+straipsnis. Specialios tikslinės dotacijos 1997–2000 metų savivaldybių biudžetų
+negautoms pajamoms iš dalies dengti naudojimas
+1. Nustatyti, kad speciali
+tikslinė dotacija 1997–2000 metų savivaldybių biudžetų negautoms pajamoms, priimtoms
+skaičiuojant 1997–2000 metų savivaldybių biudžetų finansinius rodiklius, iš
+dalies dengti skiriama savivaldybių biudžetinių įstaigų įsiskolinimui
+kreditoriams, susidariusiam iki 2004 m. sausio 1 d., dengti pagal savivaldybių
+tarybų patvirtintus šio įsiskolinimo dengimo grafikus ir kitoms savivaldybių
+biudžetų skoloms dengti.
+2. Nustatyti, kad šio straipsnio
+1 dalyje nurodyta speciali tikslinė dotacija savivaldybėms pervedama
+atsižvelgiant į tai, kad praėjusio ataskaitinio laikotarpio įsiskolinimas
+kreditoriams sumažintas ne mažesne negu anksčiau pervesta tikslinės dotacijos
+suma.
+3. Nustatyti, kad savivaldybės
+kiekvienam ketvirčiui pasibaigus pateikia Finansų ministerijai informaciją apie
+šio straipsnio 1 dalyje nurodytos specialios tikslinės dotacijos, skirtos
+įsiskolinimui kreditoriams dengti, panaudojimą.
+
+5
+straipsnis. Mokinio krepšelio dydis ir jam patvirtintų asignavimų perskirstymas
+1. Mokinio krepšelis – tai mokymo lėšos,
+skirtos vienam sutartiniam mokiniui.
+2. Nustatyti
+mokinio krepšelio dydį: iki 2004 m. balandžio 30 d. – 1555 litai ir nuo 2004 m.
+gegužės 1 d. – 1703 litai.
+3. Nustatyti, kad iš mokymui patvirtintų asignavimų
+tarpusavyje suderintas sumas perveda:
+1) atitinkamos
+savivaldybės viena kitai – kai mokiniai migruoja tarp savivaldybių finansuojamų
+mokyklų;
+2) Finansų
+ministerija atitinkamoms savivaldybėms ir valstybės biudžeto asignavimų
+valdytojams tarpusavio atsiskaitymų tvarka – kai mokiniai migruoja tarp
+savivaldybių ir valstybės biudžeto finansuojamų mokyklų.
+
+6
+straipsnis. Specialios tikslinės dotacijos mokinio krepšeliui finansuoti
+naudojimas
+Nustatyti, kad vykdant biudžetą
+nepanaudotos specialios tikslinės dotacijos mokinio krepšeliui finansuoti
+sumos, įvykdžius bendruosius ugdymo planus, gali būti naudojamos kitoms
+savivaldybių švietimo reikmėms finansuoti.
+7 straipsnis. Atskaitymų iš gyventojų pajamų mokesčio į Privalomojo
+sveikatos draudimo fondo biudžetą dydis
+Nustatyti, kad 2004 metais gyventojų pajamų mokesčio
+įmokos į Privalomojo sveikatos draudimo fondo biudžetą sudaro 30 procentų
+apskaičiuotos šio mokesčio sumos.
+
+8 straipsnis. Įmokų dydis už valstybės lėšomis
+draudžiamus asmenis
+Nustatyti, kad 2004 metais valstybės biudžeto įmokos į
+Privalomojo sveikatos draudimo fondo biudžetą yra po 221,4 lito už kiekvieną
+valstybės lėšomis draudžiamą asmenį.
+
+9
+straipsnis.
+Įmokos į valstybės biudžetą, skiriamos pagal įstatymus specialiosioms
+programoms finansuoti
+1. Patvirtinti 2004 metų asignavimų valdytojų bei
+valstybinių mokslo ir studijų institucijų pajamų įmokas į valstybės biudžetą –
+902125 tūkst. litų (3 priedėlis).
+2. Nustatyti, kad yra kompensuojami į valstybės
+biudžetą pervesti nuompinigiai už valstybės ilgalaikį materialųjį turtą, kurį
+išnuomoja valstybės institucijos ir įstaigos, valstybinės mokslo ir studijų
+institucijos.
+Straipsnio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+10
+straipsnis.
+Garantijų institucijų prisiimtų įsipareigojimų su valstybės garantija
+limitas
+Nustatyti, kad garantijų
+institucijų prisiimtų įsipareigojimų, kuriems suteikta valstybės garantija,
+suma negali viršyti 300000 tūkst. litų.
+
+11 straipsnis.
+Valstybės skolos limitai
+1. Nustatyti 2004 metų Vyriausybės grynojo skolinimosi
+limitą – 1500000 tūkst. litų.
+2. Nustatyti, kad 2004 metais naujos valstybės
+garantijos nebus teikiamos, išskyrus atvejus, kai valstybės garantijos
+teikiamos suteiktoms paskoloms su valstybės garantija grąžinti ir šio Įstatymo
+10 straipsnyje nurodytiems prisiimamiems įsipareigojimams užtikrinti.
+Straipsnio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+12 straipsnis.
+Savivaldybių skolinimosi limitai
+1. Nustatyti
+šiuos savivaldybės skolinimosi limitus:
+1) savivaldybės
+skola negali viršyti 35 procentų (Vilniaus miesto savivaldybės – 50 procentų,
+Kauno miesto savivaldybės – 50 procentų) patvirtintų tų metų savivaldybės
+biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų
+specialių tikslinių dotacijų);
+2) metinio
+savivaldybės grynojo skolinimosi suma negali viršyti 20 procentų, iš jų metinio
+trumpalaikio skolinimosi suma – 10 procentų patvirtintų tų metų savivaldybės
+biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų
+specialių tikslinių dotacijų);
+3) grąžintina
+tais kalendoriniais metais savivaldybės paskolų ir palūkanų bei su paskolų
+ėmimu susijusių įmokų suma negali viršyti 20 procentų patvirtintų tų metų
+savivaldybės biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei
+skiriamų specialių tikslinių dotacijų);
+4) savivaldybės
+garantijų limitas negali viršyti 5 procentų patvirtintų tų metų savivaldybės
+biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų
+specialių tikslinių dotacijų).
+2.
+Savivaldybėms, vykdančioms investicijų projektus, finansuojamus ir iš Europos
+Sąjungos paramos lėšų, nustatomas papildomas 3 procentų skolos limitas
+(išskyrus Vilniaus ir Kauno miestų savivaldybes).
+3.
+Savivaldybėms, kurių investicijų projektai įtraukti į Valstybės investicijų
+2004–2006 metų programą, Vyriausybės sprendimu gali būti nustatyti didesni
+skolinimosi limitai, išskyrus tas savivaldybes, kurios nemažina kreditorių
+įsiskolinimo.
+4. Į skolinimosi
+limitus neįskaitomos iš valstybės biudžeto suteiktos trumpalaikės paskolos
+(įskaitant ir trumpalaikes beprocentes paskolas, suteiktas iki 2003 m. gruodžio
+31 d.) laikinam pajamų trūkumui padengti.
+Straipsnio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+13 straipsnis. Vyriausybės
+teisės vykdant biudžetą
+Suteikti Vyriausybei arba jos
+įgaliotai institucijai teisę:
+1) asignavimus, numatytus
+valstybės biudžete tradicinių Lietuvos religinių bendruomenių, bendrijų ir
+centrų maldos namams atstatyti ir kitoms reikmėms, paskirstyti tradicinėms
+Lietuvos religinėms bendruomenėms, bendrijoms ir centrams;
+2) Valstybės investicijų 2004–2006
+metų programoje numatytas kapitalo investicijas paskirstyti pagal asignavimų
+valdytojus ir investicijų projektus;
+3) pirminei teisinei pagalbai
+finansuoti valstybės biudžete numatytus asignavimus paskirstyti savivaldybėms;
+4) laikantis
+Vyriausybės grynojo skolinimosi limito, išleisti vertybinius popierius ir imti
+paskolas valstybės vardu valstybės biudžeto deficitui dengti, valstybės
+investicijoms finansuoti, valstybės skoliniams įsipareigojimams valstybės
+įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondui dengti;
+5) laikantis
+Vyriausybės grynojo skolinimosi limito, išleisti vertybinius popierius ir imti
+paskolas valstybės vardu išlaidoms, susijusioms su valstybės skola, apmokėti ir
+valstybės skolai dengti, valstybės fondų skoliniams įsipareigojimams dengti bei
+šių fondų pinigų srautams subalansuoti ir kitiems tikslams, kai yra atskiras
+Lietuvos Respublikos įstatymas;
+6) nustatyti maksimalią lėšų
+sumą, dėl kurios einamaisiais biudžetiniais metais asignavimų valdytojai turi
+teisę prisiimti įsipareigojimus, sudarydami sutartis dėl projektų, remiamų
+Europos Sąjungos paramos ir bendrojo finansavimo lėšomis, įgyvendinimo;
+7) perskirstyti Europos Sąjungos
+paramos ir bendrojo finansavimo programoms bei projektams skirtas lėšas tarp
+asignavimų valdytojų, investavimo sričių, valstybės funkcijų ir ekonominės
+klasifikacijos straipsnių. Leisti iš Europos Sąjungos paramos bendrai
+finansuojamoms programoms ir projektams skirtų lėšų nepanaudotus (palyginti su
+planu) 2003 metų pabaigos likučius naudoti bendrai finansuojamiems projektams
+kaip specialiųjų programų nepanaudotas lėšas;
+8) paimti į valstybės biudžetą iš
+savivaldybių biudžetų priklausančias pervesti, bet nepervestas valstybės
+biudžetui bendrosios dotacijos kompensacijas;
+9) paskirstyti Privatizavimo
+fondo lėšų dalį, Seimo patvirtintą Vyriausybės patvirtintoms programoms
+įgyvendinti, Privatizavimo komisijos ir Valstybės turto fondo funkcijoms
+atlikti ir ekspertams už paslaugas sumokėti, taip pat objektams parengti
+privatizuoti, pagal programas ir asignavimų valdytojus;
+10) paskirstyti savivaldybėms,
+valstybės institucijoms ir įstaigoms numatytus asignavimus piliečių nuosavybės
+teisėms į išlikusius gyvenamuosius namus, jų dalis, butus atkurti bei
+kompensacijoms už išperkamą nekilnojamąjį turtą religinėms bendrijoms išmokėti;
+11) Europos Sąjungos paramos
+programų laikinam lėšų stygiui padengti ir nenumatytiems mokėjimams į Europos
+Sąjungos biudžetą panaudoti valstybės biudžeto apyvartos bei skolintas lėšas;
+12) apyvartos lėšas papildyti
+2003 metais nepanaudotais valstybės biudžeto asignavimais bei iš 2004 metų
+valstybės biudžeto viršplaninių pajamų;
+13) asignavimus, numatytus
+Finansų ministerijai minimaliai mėnesinei algai ir bazinei mėnesiniai algai
+padidinti, paskirstyti pagal asignavimų valdytojus;
+14) leisti Europos Sąjungos
+paramos 2003 metams numatytus, bet nepanaudotus lėšų likučius 2004 metais
+naudoti viršijant šiuo Įstatymu patvirtintas asignavimų sumas;
+15) įvertinant bendrojo šalies
+biudžeto deficitą, naudoti pagal nustatytą paskirtį 2004 metų Privatizavimo
+fondo lėšų sąmatos II skirsnio trečiojoje pastraipoje rezervuojamas lėšas;
+16) nustatyta
+tvarka kompensuoti Lietuvos Respublikos atstovų kelionių į Europos Sąjungos
+Tarybos darbo organų susitikimus išlaidas iš tam tikslui Finansų ministerijai
+numatytų asignavimų.
+Straipsnio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+14 straipsnis.
+Biudžetinių įstaigų skolų padengimas
+1. Pavesti valstybės biudžeto asignavimų
+valdytojams, biudžetinių įstaigų vadovams ir savivaldybėms išanalizuoti
+įsiskolinimų priežastis, imtis priemonių įsiskolinimams sumažinti ir sudarant
+bei tvirtinant 2004 metų išlaidų sąmatas numatyti reikiamus asignavimus 2004 m.
+sausio 1 d. esamiems įsiskolinimams už suteiktas paslaugas, atliktus darbus ir
+įsigytas prekes padengti.
+2. Sutaupytų išlaidoms asignavimų
+sumomis pirmiausia turi būti dengiamas įsiskolinimas.
+
+15 straipsnis.
+Pridėtinės vertės mokesčio grąžinimas
+Pridėtinės vertės mokesčio
+mokėtojai į pridėtinės vertės mokesčio atskaitą įtrauktas iš valstybės biudžeto
+(išskyrus pajamas už teikiamas paslaugas) ir Privatizavimo fondo apmokamas
+pirkimo (importo) pridėtinės vertės mokesčio sumas privalo grąžinti į
+Valstybinės mokesčių inspekcijos prie Finansų ministerijos nurodytas sąskaitas.
+
+16
+straipsnis. Privatizavimo fondo ir Rezervinio (stabilizavimo) fondo lėšų sąmatų
+patvirtinimas
+Patvirtinti 2004 metų
+Privatizavimo fondo ir Rezervinio (stabilizavimo) fondo lėšų sąmatas (7
+priedėlis).
+
+17 straipsnis.
+Valstybės investicijų 2004–2006 metų programos patvirtinimas
+Patvirtinti Valstybės investicijų
+2004–2006 metų programą (8 priedėlis).
+
+18
+straipsnis. Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo
+nutraukimo fondo lėšų sąmatos patvirtinimas
+Patvirtinti 2004 metų Valstybės
+įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondo lėšų sąmatą
+(9 priedėlis).
+
+Skelbiu šį
+Lietuvos Respublikos Seimo priimtą įstatymą.
+
+RESPUBLIKOS PREZIDENTAS                                                           ROLANDAS
+PAKSAS
+
+Lietuvos
+Respublikos
+2003 m. gruodžio 11 d.
+įstatymo Nr. IX-1884
 1 priedėlis
 
-LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETAS
+LIETUVOS
+RESPUBLIKOS 2004 METŲ
+VALSTYBĖS
+BIUDŽETAS
 
-tūkst. Lt
+                                                                                                                        tūkst.
+Lt
 
- Pajamos
- Iš viso
+Pajamos
 
- PAJAMOS
- 10161864
+Iš viso
 
- MOKESČIAI
- 9342910
+PAJAMOS
 
- Pajamų ir pelno mokesčiai
- 2039890
+10280077
 
- Gyventojų pajamų mokestis
- 1338234
+MOKESČIAI
 
- Pelno mokestis
- 701656
+9428861
 
- Prekių ir paslaugų mokesčiai
- 7143670
+Pajamų ir pelno mokesčiai
 
- Pridėtinės vertės mokestis
- 4668807
+2175641
 
- Atskaitymai nuo pajamų pagal Lietuvos Respublikos miškų įstatymą
- 13000
+Gyventojų pajamų mokestis
 
- Atskaitymai nuo pajamų pagal Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymą
- 341353
+1338234
 
- Prekių apyvartos mokestis
- 1500
+Pelno mokestis
 
- Akcizai
- 1854372
+837407
 
- Cukraus mokestis
- 28000
+Prekių ir paslaugų mokesčiai
 
- Loterijų ir azartinių lošimų mokestis
- 10000
+7093870
 
- Transporto priemonių mokesčiai
- 66000*
+Pridėtinės vertės mokestis
 
- Mokestis už aplinkos teršimą
- 101238
+4628807
 
- Rinkliavos
- 59400
+Atskaitymai nuo pajamų pagal Lietuvos
+  Respublikos miškų įstatymą
 
- Tarptautinės prekybos ir sandorių mokesčiai
- 159350
+13000
 
- KITOS PAJAMOS
- 818954
+Atskaitymai nuo pajamų pagal Lietuvos
+  Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymą
 
- Turto pajamos
- 325314
+341353
 
- Palūkanos už paskolas
- 99242
+Prekių apyvartos mokestis
 
- Palūkanos už depozitus
- 18700
+1500
 
- Lietuvos banko likutinis pelnas
- 65400
+Akcizai
 
- Dividendai
- 57986
+1854372
 
- Palūkanos už kapitalo naudojimą
- 18660
+Cukraus mokestis
 
- Mokestis už valstybinius gamtos išteklius
- 15172
+28000
 
- Naftos ir dujų išteklių mokestis
- 50154
+Loterijų ir azartinių lošimų mokestis
 
- Pajamos už teikiamas paslaugas
- 443701
+10000
 
- Pajamos už patalpų nuomą
- 15160
+Transporto priemonių mokesčiai
 
- Konsulinis mokestis
- 19500
+66000*
 
- Pajamos už atsitiktines paslaugas
- 226043
+Mokestis už aplinkos teršimą
 
- Pajamos
- Iš viso
+91238
 
- Įmokos už mokslą aukštosiose mokyklose
- 150798
+Rinkliavos
 
- Žyminis mokestis
- 9200
+59600
 
- Kitos pajamos
- 23000
+Tarptautinės prekybos ir sandorių
+  mokesčiai
 
- Pajamos iš baudų ir konfiskacijos
- 35845
+159350
 
- Kitos neišvardintos pajamos
- 14094
+KITOS
+  PAJAMOS
 
- SANDORIAI SU MATERIALIUOJU IR NEMATERIALIUOJU TURTU BEI FINANSINIŲ ĮSIPAREIGOJIMŲ PRISIĖMIMAS
- 54835
+851216
 
- Ilgalaikio materialiojo turto realizavimo pajamos
- 28850
+Turto pajamos
 
- Žemė
- 17500
+325314
 
- Kitas ilgalaikis materialusis turtas
- 11350
+Palūkanos už paskolas
 
- SANDORIAI SU FINANSINIU TURTU
- 25985
+99242
 
- Kitos gautinos sumos
- 25985
+Palūkanos už depozitus
 
- Iš viso
- 10216699
+18700
 
- Europos Sąjungos parama
- 1589311
+Lietuvos banko likutinis pelnas
 
- IŠ VISO
- 11806010
+65400
 
- * Iš šių lėšų 29000 tūkst. litų skirti bendroms biudžeto reikmėms
+Dividendai
+
+57986
+
+Palūkanos už kapitalo naudojimą
+
+18660
+
+Mokestis už valstybinius gamtos išteklius
+
+15172
+
+Naftos ir dujų išteklių mokestis
+
+50154
+
+Pajamos už teikiamas paslaugas
+
+461147
+
+Pajamos už patalpų nuomą
+
+15160
+
+Konsulinis mokestis
+
+19500
+
+Pajamos už atsitiktines paslaugas
+
+243459
+
+Įmokos už mokslą aukštosiose mokyklose
+
+150828
+
+Žyminis mokestis
+
+9200
+
+Kitos pajamos
+
+23000
+
+Pajamos iš baudų ir konfiskacijos
+
+35845
+
+Kitos neišvardytos pajamos
+
+28910
+
+SANDORIAI
+  SU MATERIALIUOJU  IR NEMATERIALIUOJU TURTU BEI FINANSINIŲ ĮSIPAREIGOJIMŲ
+  PRISIĖMIMAS
+
+54835
+
+Ilgalaikio materialiojo turto realizavimo
+  pajamos
+
+28850
+
+Žemė
+
+17500
+
+Kitas ilgalaikis materialusis turtas
+
+11350
+
+SANDORIAI
+  SU FINANSINIU TURTU
+
+25985
+
+Kitos gautinos sumos
+
+25985
+
+Iš viso
+
+10334912
+
+Europos Sąjungos parama
+
+1590281
+
+IŠ VISO
+
+11925193
+
+* Iš šių lėšų 29000 tūkst. litų skirti
+  bendroms biudžeto reikmėms
 
 ASIGNAVIMAI
 
-tūkst. Lt
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- Lietuvos Respublikos Prezidentūra
- 14685
- 14385
- 4376
- 300
-
- Lietuvos Respublikos Seimo kanceliarija
- 71796
- 69701
- 33623
- 2095
-
- Vyriausioji rinkimų komisija
- 24556
- 24556
- 17379
-
- Lietuvos Respublikos Seimo kontrolierių įstaiga
- 3203
- 3026
- 1769
- 177
-
- Lietuvos Respublikos Konstitucinis Teismas
- 5599
- 5549
- 3399
- 50
-
- Lietuvos Respublikos valstybės kontrolė
- 22408
- 20098
- 12241
- 2310
-
- Valstybinė lietuvių kalbos komisija
- 3415
- 3317
- 1828
- 98
-
- Lietuvos Respublikos konkurencijos taryba
- 3435
- 2945
- 1961
- 490
-
- Vyriausioji tarnybinės etikos komisija
- 668
- 668
- 430
-
- Žurnalistų etikos inspektoriaus tarnyba
- 464
- 464
- 263
-
- Nacionalinė sveikatos taryba
- 234
- 214
- 120
- 20
-
- Vaiko teisių apsaugos kontrolieriaus įstaiga
- 610
- 600
- 397
- 10
-
- Moterų ir vyrų lygių galimybių kontrolieriaus tarnyba
- 480
- 480
- 330
-
- Valstybinė paminklosaugos komisija
- 640
- 640
- 400
-
- Lietuvos Respublikos vertybinių popierių komisija
- 3396
- 3341
- 1867
- 55
-
- Lietuvos Respublikos Vyriausybės kanceliarija
- 27237
- 25949
- 10668
- 1288
-
- Valstybinė kainų ir energetikos kontrolės komisija
- 5150
- 5150
- 1537
-
- Etninės kultūros globos taryba
- 475
- 475
- 226
-
- I. Ministerijos
-
- Aplinkos ministerija
- 330751
- 160028
- 27544
- 170723
-
- Finansų ministerija
- 3782971
- 3778229
- 83651
- 4742
-
- iš jų Vyriausybės rezervas
- 25000
- 25000
- 0
- 0
-
- Krašto apsaugos ministerija
- 805098
- 645231
- 248300
- 159867
-
- Kultūros ministerija
- 123178
- 86561
- 19490
- 36617
-
- iš jų: Valdovų rūmams atstatyti
- 15000
- 0
- 0
- 15000
-
- subsidijoms teatrams ir koncertinėms įstaigoms
- 26919
- 26919
- 0
- 0
-
- Socialinės apsaugos ir darbo ministerija
- 637138
- 607818
- 11059
- 29320
-
- Susisiekimo ministerija
- 208383
- 38293
- 6286
- 170090
-
- Sveikatos apsaugos ministerija
- 154759
- 85984
- 43141
- 68775
-
- Švietimo ir mokslo ministerija
- 590211
- 505108
- 214459
- 85103
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmo-kesčiui
-
- Teisingumo ministerija
- 53340
- 30719
- 11200
- 22621
-
- Ūkio ministerija
- 253720
- 239671
- 9532
- 14049
-
- Užsienio reikalų ministerija
- 159236
- 144059
- 35867
- 15177
-
- Vidaus reikalų ministerija
- 310163
- 203574
- 49841
- 106589
-
- Žemės ūkio ministerija
- 1167991
- 1133970
- 19058
- 34021
-
- *)iš jų: tiesioginės išmokos 55 proc. Europos Sąjungos mokamo dydžio
- 291890
- 291890
- 0
- 0
-
- II. Apskritys
-
- Alytaus apskrities viršininko administracija
- 18167
- 17642
- 9420
- 525
-
- iš jų: žemės reformai vykdyti
- 1214
- 1214
- 0
- 0
-
- Kauno apskrities viršininko administracija
- 52375
- 49789
- 26421
- 2586
-
- iš jų: žemės reformai vykdyti
- 1475
- 1475
- 0
- 0
-
- Klaipėdos apskrities viršininko administracija
- 39419
- 35123
- 17298
- 4296
-
- iš jų: žemės reformai vykdyti
- 1447
- 1447
- 0
- 0
-
- Marijampolės apskrities viršininko administracija
- 23401
- 20410
- 8823
- 2991
-
- iš jų: žemės reformai vykdyti
- 1232
- 1232
- 0
- 0
-
- Panevėžio apskrities viršininko administracija
- 31652
- 28249
- 13537
- 3403
-
- iš jų: žemės reformai vykdyti
- 1908
- 1908
- 0
- 0
-
- Šiaulių apskrities viršininko administracija
- 41544
- 37475
- 18198
- 4069
-
- iš jų: žemės reformai vykdyti
- 1897
- 1897
- 0
- 0
-
- Tauragės apskrities viršininko administracija
- 11938
- 10895
- 5381
- 1043
-
- iš jų: žemės reformai vykdyti
- 1061
- 1061
- 0
- 0
-
- Telšių apskrities viršininko administracija
- 22631
- 18249
- 8978
- 4382
-
- iš jų: žemės reformai vykdyti
- 1004
- 1004
- 0
- 0
-
- Utenos apskrities viršininko administracija
- 27738
- 26560
- 12300
- 1178
-
- iš jų: žemės reformai vykdyti
- 1413
- 1413
- 0
- 0
-
- Vilniaus apskrities viršininko administracija
- 65882
- 59727
- 30994
- 6155
-
- iš jų: žemės reformai vykdyti
- 1600
- 1600
- 0
- 0
-
- III. Vyriausybės įstaigos ir kitos valstybės institucijos ir įstaigos
-
- Lietuvos archyvų departamentas prie Lietuvos Respublikos Vyriausybės
- 12460
- 11312
- 7124
- 1148
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- Europos teisės departamentas prie Lietuvos Respublikos Vyriausybės
- 1757
- 1621
- 959
- 136
-
- Kūno kultūros ir sporto departamentas prie Lietuvos Respublikos Vyriausybės
- 38343
- 30553
- 3856
- 7790
-
- Tautinių mažumų ir išeivijos departamentas prie Lietuvos Respublikos Vyriausybės
- 6459
- 5126
- 2241
- 1333
-
- Statistikos departamentas prie Lietuvos Respublikos Vyriausybės
- 28246
- 27945
- 15190
- 301
-
- Mokestinių ginčų komisija prie Lietuvos Respublikos Vyriausybės
- 1306
- 1306
- 860
-
- Vyriausioji administracinių ginčų komisija
- 936
- 886
- 600
- 50
-
- Informacinės visuomenės plėtros komitetas prie Lietuvos Respublikos Vyriausybės
- 32372
- 7557
- 1400
- 24815
-
- Valstybinė lošimų priežiūros komisija
- 1429
- 1429
- 943
-
- Lietuvos Respublikos draudimo priežiūros komisija
- 2900
- 2900
- 2229
-
- Valstybinė tabako ir alkoholio kontrolės tarnyba prie Lietuvos Respublikos Vyriausybės
- 1161
- 1161
- 697
-
- Valstybinė duomenų apsaugos inspekcija
- 1995
- 1915
- 667
- 80
-
- Ryšių reguliavimo tarnyba prie Lietuvos Respublikos Vyriausybės
- 15500
- 14500
- 6767
- 1000
-
- Viešųjų pirkimų tarnyba prie Lietuvos Respublikos Vyriausybės
- 2510
- 1410
- 955
- 1100
-
- Ginklų fondas prie Lietuvos Respublikos Vyriausybės
- 3114
- 3014
- 702
- 100
-
- Narkotikų kontrolės departamentas prie Lietuvos Respublikos Vyriausybės
- 1239
- 1239
- 620
-
- Lietuvos Respublikos valstybės saugumo departamentas
- 33795
- 30340
- 20333
- 3455
-
- Valstybinė maisto ir veterinarijos tarnyba
- 64298
- 47322
- 25386
- 16976
-
- Valstybinė atominės energetikos saugos inspekcija
- 13168
- 11787
- 1894
- 1381
-
- Lietuvos Respublikos specialiųjų tyrimų tarnyba
- 20785
- 17326
- 9580
- 3459
-
- Vyriausybinių ryšių centras prie Lietuvos Respublikos valstybės saugumo departamento
- 6130
- 4730
- 2409
- 1400
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- IV. Įstaigos prie ministerijų
-
- Aplinkos ministerijos valdymo sritis
-
- Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos
- 13934
- 12300
- 7815
- 1634
-
- Lietuvos hidrometeorologijos tarnyba prie Aplinkos ministerijos
- 5161
- 4961
- 3401
- 200
-
- Lietuvos geologijos tarnyba prie Aplinkos ministerijos
- 4975
- 4364
- 2613
- 611
-
- Valstybinė teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos
- 1229
- 1064
- 710
- 165
-
- Lietuvos standartizacijos departamentas prie Aplinkos ministerijos
- 8029
- 6904
- 1611
- 1125
-
- Valstybinė metrologijos tarnyba prie Aplinkos ministerijos
- 9511
- 3590
- 504
- 5921
-
- Nacionalinis akreditacijos biuras prie Aplinkos ministerijos
- 969
- 949
- 560
- 20
-
- Finansų ministerijos valdymo sritis
-
- Muitinės departamentas prie Finansų ministerijos
- 153533
- 102885
- 65770
- 50648
-
- Finansų ministerijos mokymo centras
- 2061
- 1355
- 717
- 706
-
- Valstybinė mokesčių inspekcija prie Finansų ministerijos
- 231494
- 190573
- 93999
- 40921
-
- Valstybės dokumentų technologinės apsaugos tarnyba prie Finansų ministerijos
- 3777
- 2159
- 1415
- 1618
-
- Kultūros ministerijos valdymo sritis
-
- Kultūros ministerijos Kultūros vertybių apsaugos departamentas
- 23642
- 19403
- 2798
- 4239
-
- Valstybinė kalbos inspekcija
- 364
- 364
- 252
-
- Nacionalinė Martyno Mažvydo biblioteka
- 13018
- 10618
- 6123
- 2400
-
- Lietuvos aklųjų biblioteka
- 1893
- 1193
- 731
- 700
-
- Lietuvos nacionalinis muziejus
- 4779
- 4725
- 3031
- 54
-
- Lietuvos dailės muziejus
- 11382
- 5994
- 3596
- 5388
-
- Nacionalinis M. K. Čiurlionio dailės muziejus
- 3409
- 3409
- 1813
-
- Lietuvos nacionalinis operos ir baleto teatras (subsidijos)
- 15097
- 13330
-
- 1767
-
- Lietuvos nacionalinis dramos teatras (subsidijos)
- 2870
- 2870
-
- Lietuvos nacionalinė filharmonija (subsidijos)
- 9595
- 9595
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- Socialinės apsaugos ir darbo ministerijos valdymo sritis
-
- Valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos
- 11349
- 11014
- 6311
- 335
-
- Susisiekimo ministerijos valdymo sritis
-
- Valstybinė kelių transporto inspekcija prie Susisiekimo ministerijos
- 15562
- 14892
- 3435
- 670
-
- Valstybinė vidaus vandenų laivybos inspekcija
- 1486
- 1093
- 691
- 393
-
- Valstybinė geležinkelio inspekcija prie Susisiekimo ministerijos
- 1098
- 915
- 636
- 183
-
- Transporto investicijų direkcija
- 51355
- 1650
- 995
- 49705
-
- Civilinės aviacijos administracija
- 3770
- 3495
- 1960
- 275
-
- Lietuvos saugios laivybos administracija
- 13200
- 12200
- 4200
- 1000
-
- Lietuvos automobilių kelių direkcija prie Susisiekimo ministerijos
- 872614
- 611592
- 4200
- 261022
-
- Sveikatos apsaugos ministerijos valdymo sritis
-
- Valstybinė ligonių kasa
- 577614
- 577614
-
- Teisingumo ministerijos valdymo sritis
-
- Kalėjimų departamentas prie Teisingumo ministerijos
- 133693
- 122169
- 67013
- 11524
-
- Valstybinis patentų biuras
- 6347
- 5347
- 2105
- 1000
-
- Lietuvos metrologijos inspekcija
- 2243
- 1993
- 1331
- 250
-
- Nacionalinė vartotojų teisių apsaugos taryba
- 5847
- 5044
- 1201
- 803
-
- Valstybės įmonė Registrų centras
- 1600
- 1600
-
- Ūkio ministerijos valdymo sritis
-
- Valstybinis turizmo departamentas prie Ūkio ministerijos
- 13143
- 5684
- 648
- 7459
-
- Valstybinė ne maisto produktų inspekcija prie Ūkio ministerijos
- 5830
- 5130
- 2950
- 700
-
- Valstybinė energetikos inspekcija prie Ūkio ministerijos
- 3960
- 3760
- 2590
- 200
-
- Įmonių bankroto valdymo departamentas prie Ūkio ministerijos
- 1244
- 1244
- 700
-
- Valstybės įmonė Ignalinos atominė elektrinė
- 1440
-
- 1440
-
- Vidaus reikalų ministerijos valdymo sritis
-
- Vadovybės apsaugos departamentas prie Vidaus reikalų ministerijos
- 19080
- 16380
- 11849
- 2700
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos
- 121010
- 107750
- 77098
- 13260
-
- Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos
- 268627
- 155416
- 90442
- 113211
-
- Finansinių nusikaltimų tyrimo tarnyba prie Vidaus reikalų ministerijos
- 24126
- 20578
- 14168
- 3548
-
- Policijos departamentas prie Vidaus reikalų ministerijos
- 470555
- 456294
- 316666
- 14261
-
- Civilinės saugos departamentas prie Vidaus reikalų ministerijos (iki 2004 m. balandžio 1 d. – Civilinės saugos departamentas prie KAM)
- 6750
- 4800
- 2380
- 1950
-
- Žemės ūkio ministerijos valdymo sritis
-
- Valstybinė sėklų ir grūdų tarnyba prie Žemės ūkio ministerijos
- 3577
- 3077
- 2053
- 500
-
- Valstybinė gyvulių veislininkystės priežiūros tarnyba prie Žemės ūkio ministerijos
- 1909
- 1909
- 990
-
- Žuvininkystės departamentas prie Žemės ūkio ministerijos
- 1945
- 1445
- 644
- 500
-
- Lietuvos Respublikos žemės ūkio rūmai
- 1765
- 1765
-
- Nacionalinė mokėjimo agentūra prie Žemės ūkio ministerijos
- 18679
- 14679
- 9594
- 4000
-
- Nacionalinė žemės tarnyba prie Žemės ūkio ministerijos
- 62102
- 26902
- 2225
- 35200
-
- V. Teisėsaugos valdžios institucijos
-
- Lietuvos Aukščiausiasis Teismas
- 10417
- 10186
- 7366
- 231
-
- Generalinė prokuratūra
- 88816
- 76534
- 52448
- 12282
-
- Nacionalinė teismų administracija
- 2236
- 2236
- 1060
-
- Lietuvos vyriausiasis administracinis teismas
- 4878
- 4878
- 3531
-
- Lietuvos apeliacinis teismas
- 5591
- 5591
- 3867
-
- Teismai
- 102964
- 102964
- 69921
-
- VI. Švietimo, kultūros ir kitos įstaigos bei organizacijos
-
- Teismo medicinos institutas
- 8584
- 7284
- 4512
- 1300
-
- Lietuvos technikos biblioteka
- 3042
- 3012
- 1734
- 30
-
- Lietuvos medicinos biblioteka
- 821
- 817
- 574
- 4
-
- Viešoji įstaiga Spaudos, radijo ir televizijos rėmimo fondas
- 3844
- 3844
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- iš jų: regionų, miestų ir rajonų laikraščių kultūrinei – šviečiamajai veiklai remti
- 500
- 500
-
- Valstybinė jaunimo reikalų taryba
- 2262
- 2262
- 206
-
- Komisija privalomam registruoti turtui įvertinti
- 181
- 181
- 134
-
- Lietuvos gyventojų genocido ir rezistencijos tyrimo centras
- 4551
- 3545
- 2188
- 1006
-
- Lietuvos gyventojų genocido ir rezistencijos tyrimo, aukų rėmimo ir atminimo įamžinimo fondas
- 431
- 431
- 45
-
- Viešoji ne pelno institucija Lietuvos nacionalinis radijas ir televizija
- 38169
- 37669
-
- 500
-
- Lietuvos šaulių sąjunga
- 1700
- 1700
-
- Valstybės įmonė poilsio namai „Baltija“
- 1094
- 1094
- 267
-
- Lietuvos tūkstantmečio minėjimo direkcija prie Lietuvos Respublikos Prezidento kanceliarijos
- 562
- 562
- 135
-
- Mokslininkų rūmai
- 194
- 194
- 111
-
- Lietuvių grįžimo į Tėvynę informacijos centras
- 146
- 146
- 81
-
- Vilniaus universitetas
- 107497
- 97165
-
- 10332
-
- Vytauto Didžiojo universitetas
- 25720
- 24417
-
- 1303
-
- Kauno technologijos universitetas
- 95623
- 93611
-
- 2012
-
- Vilniaus Gedimino technikos universitetas
- 58906
- 54801
-
- 4105
-
- Klaipėdos universitetas
- 30480
- 29191
-
- 1289
-
- Lietuvos žemės ūkio universitetas
- 29872
- 26868
-
- 3004
-
- Lietuvos veterinarijos akademija
- 13503
- 11717
-
- 1786
-
- Lietuvos teisės universitetas
- 28253
- 25916
-
- 2337
-
- Kauno medicinos universitetas
- 51530
- 48760
-
- 2770
-
- Vilniaus dailės akademija
- 11990
- 11833
-
- 157
-
- Vilniaus pedagoginis universitetas
- 34803
- 33815
-
- 988
-
- Lietuvos kūno kultūros akademija
- 11571
- 10956
-
- 615
-
- Šiaulių universitetas
- 29672
- 28401
-
- 1271
-
- Lietuvos muzikos akademija
- 13592
- 13422
-
- 170
-
- Lietuvos mokslų akademija
- 3571
- 3307
-
- 264
-
- Kauno technologijos universiteto Architektūros ir statybos institutas
- 2336
- 2286
-
- 50
-
- Lietuvos veterinarijos akademijos Gyvulininkystės institutas
- 2166
- 2086
-
- 80
-
- Kauno technologijos universiteto Maisto institutas
- 1165
- 1140
-
- 25
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- Lietuvos žemės ūkio universiteto Vandens ūkio institutas
- 2404
- 2312
-
- 92
-
- Lietuvos sodininkystės ir daržininkystės institutas
- 3531
- 3251
-
- 280
-
- Vilniaus Gedimino technikos universiteto Termoizoliacijos institutas
- 2768
- 2693
-
- 75
-
- Lietuvos veterinarijos akademijos Veterinarijos institutas
- 1404
- 1404
-
- Lietuvos žemdirbystės institutas
- 10612
- 10236
-
- 376
-
- Lietuvos žemės ūkio universiteto Žemės ūkio inžinerijos institutas
- 1505
- 1495
-
- 10
-
- Biotechnologijos institutas
- 3384
- 3332
-
- 52
-
- Vilniaus universiteto Eksperimentinės klinikinės medicinos institutas
- 3891
- 3841
-
- 50
-
- Matematikos ir informatikos institutas
- 4505
- 4455
-
- 50
-
- Fizikos institutas
- 3475
- 3435
-
- 40
-
- Vilniaus universiteto Teorinės fizikos ir astronomijos institutas
- 2904
- 2864
-
- 40
-
- Puslaidininkių fizikos institutas
- 6648
- 6448
-
- 200
-
- Lietuvos energetikos institutas
- 10754
- 9954
-
- 800
-
- Chemijos institutas
- 6070
- 6070
-
- Biochemijos institutas
- 4352
- 4292
-
- 60
-
- Vilniaus universiteto Imunologijos institutas
- 1190
- 1125
-
- 65
-
- Botanikos institutas
- 3019
- 3019
-
- Vilniaus universiteto Ekologijos institutas
- 3102
- 2937
-
- 165
-
- Socialinių tyrimų institutas
- 1384
- 1334
-
- 50
-
- Vilniaus universiteto Onkologijos institutas
- 2620
- 2120
-
- 500
-
- Geologijos ir geografijos institutas
- 3501
- 3401
-
- 100
-
- Kultūros, filosofijos ir meno institutas
- 2137
- 2137
-
- Lietuvos istorijos institutas
- 2422
- 2295
-
- 127
-
- Lietuvos literatūros ir tautosakos institutas
- 5069
- 2569
-
- 2500
-
- Lietuvos mokslų akademijos biblioteka
- 4383
- 4353
-
- 30
-
- Lietuvių kalbos institutas
- 2053
- 1863
-
- 190
-
- Lietuvos miškų institutas
- 1614
- 1554
-
- 60
-
- Lietuvos valstybinis mokslo ir studijų fondas
- 36500
- 36500
-
- Lietuvos mokslo taryba
- 800
- 800
-
- Kauno kunigų seminarija
- 353
- 353
-
- Telšių kunigų seminarija
- 340
- 340
-
- Valstybės institucijos ir įstaigos
- Iš viso
- Iš jų:
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- Vilniaus kunigų seminarija
- 418
- 418
-
- Vilkaviškio vyskupijos palaimintojo Jurgio Matulaičio kunigų seminarija
- 196
- 196
-
- Viešoji įstaiga Lietuvos Respublikos audito, apskaitos ir turto vertinimo institutas
- 82
- 82
-
- Viešoji įstaiga Lietuvos Respublikos apskaitos institutas
- 295
- 295
-
- Lietuvos invalidų reikalų taryba prie Lietuvos Respublikos Vyriausybės
- 26042
- 25903
- 203
- 139
-
- Tarptautinės komisijos nacių ir sovietinio okupacinių režimų nusikaltimams Lietuvoje įvertinti sekretoriatas
- 419
- 419
- 147
-
- Lietuvos Raudonojo Kryžiaus draugija
- 349
- 349
-
- Tradicinių Lietuvos religinių bendruomenių, bendrijų ir centrų maldos namams atstatyti ir kitoms reikmėms
- 3879
- 3879
-
- iš jų: Kauno arkivyskupijos dvasinio centro Šiluvoje statybai
- 1000
- 1000
- 0
- 0
-
- Viešoji įstaiga Nusikalstamumo prevencijos Lietuvoje centras
- 343
- 343
-
- Dotacija politinėms partijoms ir politinėms organizacijoms
- 1000
- 1000
-
- Viešoji įstaiga Centrinė projektų valdymo agentūra
- 29497
- 3540
-
- 25957
-
- IŠ VISO:
- 13668229
- 11924365
- 2104068
- 1743864
-
- * iš to skaičiaus valstybės biudžeto lėšos – 79600 tūkst. litų išmokamos atsižvelgiant į faktinius Europos Sąjungos ir valstybės biudžeto piniginių lėšų srautus
-
-______________
+                tūkst.Lt
+
+Valstybės institucijos ir
+   įstaigos
+
+Iš viso
+
+Iš jų:
+
+išlaidoms
+
+iš viso
+
+iš jų darbo užmo-kesčiui
+
+turtui įsigyti
+
+Lietuvos
+  Respublikos Prezidentūra
+
+15568
+
+15268
+
+4813
+
+300
+
+Lietuvos
+  Respublikos Seimo kanceliarija
+
+73005
+
+70206
+
+33966
+
+2799
+
+Vyriausioji
+  rinkimų komisija
+
+31226
+
+31226
+
+22011
+
+Lietuvos
+  Respublikos Seimo kontrolierių įstaiga
+
+3403
+
+3266
+
+1769
+
+137
+
+Lietuvos
+  Respublikos Konstitucinis Teismas
+
+5749
+
+5699
+
+3399
+
+50
+
+Lietuvos
+  Respublikos valstybės kontrolė
+
+20613
+
+18303
+
+12241
+
+2310
+
+Valstybinė
+  lietuvių kalbos komisija
+
+3415
+
+3317
+
+1825
+
+98
+
+Lietuvos
+  Respublikos konkurencijos taryba
+
+3435
+
+2945
+
+1961
+
+490
+
+Vyriausioji
+  tarnybinės etikos komisija
+
+783
+
+668
+
+430
+
+115
+
+Žurnalistų
+  etikos inspektoriaus tarnyba
+
+464
+
+464
+
+263
+
+Nacionalinė
+  sveikatos taryba
+
+234
+
+214
+
+120
+
+20
+
+Vaiko
+  teisių apsaugos kontrolieriaus įstaiga
+
+640
+
+600
+
+397
+
+40
+
+Lygių
+  galimybių kontrolieriaus tarnyba
+
+550
+
+550
+
+361
+
+Valstybinė
+  paminklosaugos komisija
+
+640
+
+640
+
+400
+
+Lietuvos
+  Respublikos vertybinių popierių komisija
+
+3396
+
+3341
+
+1867
+
+55
+
+Lietuvos
+  Respublikos Vyriausybės kanceliarija
+
+27244
+
+25956
+
+10675
+
+1288
+
+Valstybinė
+  kainų ir energetikos kontrolės komisija
+
+2603
+
+2551
+
+1657
+
+52
+
+Etninės
+  kultūros globos taryba
+
+475
+
+475
+
+226
+
+I. MINISTERIJOS
+
+Aplinkos
+  ministerija
+
+309112
+
+171185
+
+28211
+
+137927
+
+Finansų
+  ministerija
+
+3953671
+
+3826864
+
+73993
+
+126807
+
+iš jų
+  Vyriausybės rezervas
+
+28000
+
+28000
+
+0
+
+0
+
+Krašto
+  apsaugos ministerija
+
+805457
+
+645590
+
+249632
+
+159867
+
+Kultūros
+  ministerija
+
+128044
+
+87848
+
+19497
+
+40196
+
+iš jų:
+  Valdovų rūmams atstatyti
+
+17000
+
+0
+
+0
+
+17000
+
+Subsidijos
+  teatrams ir koncertinėms įstaigoms
+
+26519
+
+26519
+
+0
+
+0
+
+Socialinės
+  apsaugos ir darbo ministerija
+
+661795
+
+632113
+
+11293
+
+29682
+
+Susisiekimo
+  ministerija
+
+225698
+
+35208
+
+6293
+
+190490
+
+Sveikatos
+  apsaugos ministerija
+
+157062
+
+87302
+
+43294
+
+69760
+
+Švietimo
+  ir mokslo ministerija
+
+590531
+
+504709
+
+215115
+
+85822
+
+Teisingumo
+  ministerija
+
+52713
+
+28683
+
+11205
+
+24030
+
+Ūkio
+  ministerija
+
+230136
+
+217710
+
+8877
+
+12426
+
+Užsienio
+  reikalų ministerija
+
+164867
+
+148665
+
+37534
+
+16202
+
+Vidaus
+  reikalų ministerija
+
+409958
+
+210802
+
+50104
+
+199156
+
+Žemės
+  ūkio ministerija
+
+1128919
+
+1119538
+
+19186
+
+9381
+
+*iš
+  jų:  tiesioginės išmokos 55 proc. Europos Sąjungos mokamo lygio
+
+291890
+
+291890
+
+0
+
+0
+
+II. APSKRITYS
+
+Alytaus
+  apskrities viršininko administracija
+
+18992
+
+17967
+
+9435
+
+1025
+
+iš
+  jų:   žemės reformai vykdyti
+
+1429
+
+1429
+
+0
+
+0
+
+Kauno
+  apskrities viršininko administracija
+
+53113
+
+50527
+
+26562
+
+2586
+
+iš
+  jų:   žemės reformai vykdyti
+
+1710
+
+1710
+
+0
+
+0
+
+Klaipėdos
+  apskrities viršininko administracija
+
+43313
+
+36673
+
+17517
+
+6640
+
+iš
+  jų:   žemės reformai vykdyti
+
+1642
+
+1642
+
+0
+
+0
+
+Marijampolės
+  apskrities viršininko administracija
+
+24098
+
+20909
+
+8998
+
+3189
+
+iš
+  jų:   žemės reformai vykdyti
+
+1394
+
+1394
+
+0
+
+0
+
+Panevėžio
+  apskrities viršininko administracija
+
+33451
+
+28798
+
+13649
+
+4653
+
+iš
+  jų:   žemės reformai vykdyti
+
+2118
+
+2118
+
+0
+
+0
+
+Šiaulių
+  apskrities viršininko administracija
+
+43686
+
+38282
+
+18308
+
+5404
+
+iš
+  jų:   žemės reformai vykdyti
+
+2157
+
+2157
+
+0
+
+0
+
+Tauragės
+  apskrities viršininko administracija
+
+12171
+
+11128
+
+5403
+
+1043
+
+iš
+  jų:   žemės reformai vykdyti
+
+1163
+
+1163
+
+0
+
+0
+
+Telšių
+  apskrities viršininko administracija
+
+23022
+
+18600
+
+9045
+
+4422
+
+iš
+  jų:   žemės reformai vykdyti
+
+1120
+
+1120
+
+0
+
+0
+
+Utenos
+  apskrities viršininko administracija
+
+28292
+
+26924
+
+12394
+
+1368
+
+iš
+  jų:   žemės reformai vykdyti
+
+1598
+
+1598
+
+0
+
+0
+
+Vilniaus
+  apskrities viršininko administracija
+
+68230
+
+61515
+
+31197
+
+6715
+
+iš
+  jų:   žemės reformai vykdyti
+
+1920
+
+1920
+
+0
+
+0
+
+III.VYRIAUSYBĖS
+  ĮSTAIGOS IR KITOS VALSTYBĖS INSTITUCIJOS IR ĮSTAIGOS
+
+Lietuvos
+  archyvų departamentas prie Lietuvos Respublikos Vyriausybės
+
+12561
+
+11313
+
+7125
+
+1248
+
+Kūno
+  kultūros ir sporto departamentas prie Lietuvos Respublikos Vyriausybės
+
+40369
+
+32579
+
+3867
+
+7790
+
+Tautinių
+  mažumų ir išeivijos departamentas prie Lietuvos Respublikos Vyriausybės
+
+7145
+
+5326
+
+2241
+
+1819
+
+Statistikos
+  departamentas prie Lietuvos Respublikos Vyriausybės
+
+26176
+
+25875
+
+15311
+
+301
+
+Mokestinių
+  ginčų komisija prie Lietuvos Respublikos Vyriausybės
+
+1306
+
+1306
+
+860
+
+Vyriausioji
+  administracinių ginčų komisija
+
+936
+
+886
+
+600
+
+50
+
+Informacinės
+  visuomenės plėtros komitetas prie   Lietuvos Respublikos Vyriausybės
+
+30372
+
+7557
+
+1450
+
+22815
+
+Valstybinė
+  lošimų priežiūros komisija
+
+1499
+
+1499
+
+993
+
+Lietuvos
+  Respublikos draudimo priežiūros komisija
+
+2900
+
+2900
+
+2229
+
+Valstybinė
+  tabako ir alkoholio kontrolės tarnyba prie Lietuvos Respublikos Vyriausybės
+
+1161
+
+1161
+
+697
+
+Valstybinė
+  duomenų apsaugos inspekcija
+
+1074
+
+994
+
+667
+
+80
+
+Ryšių
+  reguliavimo tarnyba
+
+15500
+
+14500
+
+6767
+
+1000
+
+Viešųjų
+  pirkimų tarnyba prie Lietuvos Respublikos Vyriausybės
+
+2870
+
+1770
+
+1095
+
+1100
+
+Ginklų
+  fondas prie Lietuvos Respublikos Vyriausybės
+
+3114
+
+3014
+
+702
+
+100
+
+Narkotikų
+  kontrolės departamentas prie Lietuvos Respublikos Vyriausybės
+
+1729
+
+1439
+
+620
+
+290
+
+Lietuvos
+  Respublikos valstybės saugumo departamentas
+
+35395
+
+31340
+
+20833
+
+4055
+
+Valstybinė
+  maisto ir veterinarijos tarnyba
+
+62801
+
+48615
+
+25787
+
+14186
+
+Valstybinė
+  atominės energetikos saugos inspekcija
+
+4399
+
+4399
+
+1894
+
+Lietuvos
+  Respublikos specialiųjų tyrimų tarnyba
+
+15338
+
+13873
+
+9580
+
+1465
+
+Vyriausybinių
+  ryšių centras prie Lietuvos Respublikos valstybės saugumo departamento
+
+6130
+
+4730
+
+2409
+
+1400
+
+IV. ĮSTAIGOS PRIE
+  MINISTERIJŲ
+
+Aplinkos ministerijos
+  valdymo sritis
+
+Valstybinė
+  saugomų teritorijų tarnyba prie Aplinkos ministerijos
+
+14184
+
+12550
+
+7920
+
+1634
+
+Lietuvos
+  hidrometeorologijos tarnyba prie Aplinkos ministerijos
+
+5161
+
+4961
+
+3401
+
+200
+
+Lietuvos
+  geologijos tarnyba prie Aplinkos ministerijos
+
+4975
+
+4364
+
+2613
+
+611
+
+Valstybinė
+  teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos
+
+1229
+
+1064
+
+710
+
+165
+
+Lietuvos
+  standartizacijos departamentas prie Aplinkos ministerijos
+
+3644
+
+3624
+
+1701
+
+20
+
+Valstybinė
+  metrologijos tarnyba prie Aplinkos ministerijos
+
+3468
+
+1725
+
+514
+
+1743
+
+Nacionalinis
+  akreditacijos biuras prie Aplinkos ministerijos
+
+969
+
+949
+
+560
+
+20
+
+Finansų
+  ministerijos valdymo sritis
+
+Muitinės
+  departamentas prie Finansų ministerijos
+
+147160
+
+104300
+
+68574
+
+42860
+
+Finansų
+  ministerijos mokymo centras
+
+2061
+
+1355
+
+717
+
+706
+
+Valstybinė
+  mokesčių inspekcija prie Finansų ministerijos
+
+205930
+
+171816
+
+94013
+
+34114
+
+Valstybės
+  dokumentų technologinės apsaugos tarnyba prie Finansų ministerijos
+
+3777
+
+2159
+
+1415
+
+1618
+
+Viešoji
+  įstaiga Centrinė projektų valdymo agentūra
+
+8896
+
+3606
+
+5290
+
+Kultūros ministerijos
+  valdymo sritis
+
+Kultūros
+  ministerijos Kultūros vertybių apsaugos departamentas
+
+24947
+
+20458
+
+2798
+
+4489
+
+Valstybinė
+  kalbos inspekcija
+
+364
+
+364
+
+252
+
+Nacionalinė
+  Martyno Mažvydo biblioteka
+
+13018
+
+10618
+
+6123
+
+2400
+
+Lietuvos
+  aklųjų biblioteka
+
+1893
+
+1193
+
+731
+
+700
+
+Lietuvos
+  nacionalinis muziejus
+
+5160
+
+5049
+
+3031
+
+111
+
+Lietuvos
+  dailės muziejus
+
+11445
+
+6057
+
+3596
+
+5388
+
+Nacionalinis
+  M. K. Čiurlionio dailės muziejus
+
+3409
+
+3409
+
+1813
+
+Lietuvos
+  nacionalinis operos ir baleto teatras (subsidijos)
+
+17397
+
+13630
+
+3767
+
+Lietuvos
+  nacionalinis dramos teatras (subsidijos)
+
+2870
+
+2870
+
+Lietuvos
+  nacionalinė filharmonija (subsidijos)
+
+10239
+
+10239
+
+Socialinės
+  apsaugos ir darbo ministerijos valdymo sritis
+
+Valstybinė
+  darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos
+
+10232
+
+9897
+
+6555
+
+335
+
+Susisiekimo
+  ministerijos valdymo sritis
+
+Valstybinė
+  kelių transporto inspekcija prie Susisiekimo ministerijos
+
+15562
+
+14892
+
+3435
+
+670
+
+Valstybinė
+  vidaus vandenų laivybos inspekcija
+
+1578
+
+1185
+
+691
+
+393
+
+Valstybinė
+  geležinkelio inspekcija prie Susisiekimo ministerijos
+
+1156
+
+973
+
+636
+
+183
+
+Transporto
+  investicijų direkcija
+
+54955
+
+1650
+
+995
+
+53305
+
+Civilinės
+  aviacijos administracija
+
+3770
+
+3495
+
+1960
+
+275
+
+Lietuvos
+  saugios laivybos administracija
+
+9200
+
+8200
+
+4200
+
+1000
+
+Lietuvos
+  automobilių kelių direkcija prie Susisiekimo ministerijos
+
+848614
+
+587592
+
+4200
+
+261022
+
+Sveikatos
+  apsaugos ministerijos valdymo sritis
+
+Valstybinė
+  ligonių kasa
+
+583134
+
+583134
+
+Teisingumo
+  ministerijos valdymo sritis
+
+Europos
+  teisės departamentas prie Teisingumo ministerijos
+
+1757
+
+1621
+
+959
+
+136
+
+Kalėjimų
+  departamentas prie Teisingumo ministerijos
+
+133220
+
+121056
+
+66552
+
+12164
+
+Valstybinis
+  patentų biuras
+
+6347
+
+5347
+
+2105
+
+1000
+
+Lietuvos
+  metrologijos inspekcija
+
+2243
+
+1993
+
+1331
+
+250
+
+Nacionalinė
+  vartotojų teisių apsaugos taryba
+
+2196
+
+1897
+
+1247
+
+299
+
+Valstybės
+  įmonė Registrų centras
+
+1600
+
+1600
+
+Ūkio ministerijos
+  valdymo sritis
+
+Valstybinis
+  turizmo departamentas prie Ūkio ministerijos
+
+6138
+
+4198
+
+648
+
+1940
+
+Valstybinė
+  ne maisto produktų inspekcija prie Ūkio ministerijos
+
+5834
+
+5134
+
+2954
+
+700
+
+Valstybinė
+  energetikos inspekcija prie Ūkio ministerijos
+
+3960
+
+3760
+
+2590
+
+200
+
+Įmonių
+  bankroto valdymo departamentas prie Ūkio ministerijos
+
+1244
+
+1244
+
+700
+
+Valstybės
+  įmonė Ignalinos atominė elektrinė
+
+1440
+
+1440
+
+Vidaus
+  reikalų ministerijos valdymo sritis
+
+Vadovybės
+  apsaugos departamentas prie Vidaus reikalų ministerijos
+
+19531
+
+16681
+
+12078
+
+2850
+
+Priešgaisrinės
+  apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos
+
+124721
+
+110861
+
+79343
+
+13860
+
+Valstybės
+  sienos apsaugos tarnyba prie Vidaus reikalų ministerijos
+
+143642
+
+138625
+
+91250
+
+5017
+
+Finansinių
+  nusikaltimų tyrimo tarnyba prie Vidaus reikalų ministerijos
+
+21748
+
+20531
+
+14487
+
+1217
+
+Policijos
+  departamentas prie Vidaus reikalų ministerijos
+
+475598
+
+460755
+
+320433
+
+14843
+
+Civilinės
+  saugos departamentas prie Vidaus reikalų ministerijos
+
+6780
+
+4830
+
+2390
+
+1950
+
+Žemės
+  ūkio ministerijos valdymo sritis
+
+Valstybinė
+  sėklų ir grūdų tarnyba prie Žemės ūkio ministerijos
+
+3577
+
+3077
+
+2053
+
+500
+
+Valstybinė
+  gyvulių veislininkystės priežiūros tarnyba prie Žemės ūkio ministerijos
+
+2312
+
+2312
+
+1402
+
+Žuvininkystės
+  departamentas prie Žemės ūkio ministerijos
+
+2333
+
+1833
+
+982
+
+500
+
+Lietuvos
+  Respublikos žemės ūkio rūmai
+
+1765
+
+1765
+
+1135
+
+Nacionalinė
+  mokėjimo agentūra prie Žemės ūkio ministerijos
+
+25580
+
+15055
+
+9851
+
+10525
+
+Nacionalinė
+  žemės tarnyba prie Žemės ūkio ministerijos
+
+92102
+
+26902
+
+2225
+
+65200
+
+V.
+  TEISĖSAUGOS VALDŽIOS INSTITUCIJOS
+
+Lietuvos
+  Aukščiausiasis Teismas
+
+10617
+
+10386
+
+7416
+
+231
+
+Generalinė
+  prokuratūra
+
+83529
+
+75804
+
+52448
+
+7725
+
+Nacionalinė
+  teismų administracija
+
+2236
+
+2236
+
+1060
+
+Lietuvos
+  vyriausiasis administracinis teismas
+
+4878
+
+4878
+
+3531
+
+Lietuvos
+  apeliacinis teismas
+
+5829
+
+5799
+
+4027
+
+30
+
+Teismai
+
+109219
+
+109219
+
+74333
+
+VI.
+  ŠVIETIMO, KULTŪROS IR KITOS ĮSTAIGOS BEI ORGANIZACIJOS
+
+Lietuvos
+  teisės universiteto Teismo medicinos institutas
+
+8584
+
+7284
+
+4512
+
+1300
+
+Lietuvos
+  technikos biblioteka
+
+3042
+
+3012
+
+1734
+
+30
+
+Lietuvos
+  medicinos biblioteka
+
+821
+
+817
+
+574
+
+4
+
+Viešoji
+  įstaiga Spaudos, radijo ir televizijos rėmimo fondas
+
+3844
+
+3844
+
+iš
+  jų:  regionų, miestų ir rajonų laikraščių kultūrinei-šviečiamajai veiklai
+  remti
+
+500
+
+500
+
+0
+
+0
+
+Valstybinė
+  jaunimo reikalų taryba
+
+2262
+
+2262
+
+206
+
+Komisija
+  privalomam registruoti turtui įvertinti
+
+181
+
+181
+
+134
+
+Lietuvos
+  gyventojų genocido ir rezistencijos tyrimo centras
+
+4801
+
+3795
+
+2188
+
+1006
+
+Lietuvos
+  gyventojų genocido ir rezistencijos tyrimo, aukų rėmimo ir atminimo įamžinimo
+  fondas
+
+481
+
+481
+
+45
+
+Viešoji
+  įstaiga Lietuvos nacionalinis radijas ir televizija
+
+38369
+
+37869
+
+500
+
+Lietuvos
+  šaulių sąjunga
+
+1700
+
+1700
+
+Valstybės
+  įmonė poilsio namai „Baltija“
+
+1094
+
+1094
+
+267
+
+Lietuvos
+  tūkstantmečio minėjimo direkcija prie Lietuvos Respublikos Prezidento
+  kanceliarijos
+
+862
+
+862
+
+135
+
+Mokslininkų
+  rūmai
+
+194
+
+194
+
+115
+
+Lietuvių
+  grįžimo į Tėvynę informacijos centras
+
+146
+
+146
+
+81
+
+Vilniaus
+  universitetas
+
+107797
+
+97165
+
+10632
+
+Vytauto
+  Didžiojo universitetas
+
+25720
+
+24417
+
+1303
+
+Kauno
+  technologijos universitetas
+
+96180
+
+93661
+
+2519
+
+Vilniaus
+  Gedimino technikos universitetas
+
+60006
+
+54801
+
+5205
+
+Klaipėdos
+  universitetas
+
+30480
+
+29191
+
+1289
+
+Lietuvos
+  žemės ūkio universitetas
+
+30322
+
+27318
+
+3004
+
+Lietuvos
+  veterinarijos akademija
+
+14203
+
+11717
+
+2486
+
+Lietuvos
+  teisės universitetas
+
+28253
+
+25916
+
+2337
+
+Kauno
+  medicinos universitetas
+
+52030
+
+48760
+
+3270
+
+Vilniaus
+  dailės akademija
+
+11990
+
+11833
+
+157
+
+Vilniaus
+  pedagoginis universitetas
+
+34803
+
+33815
+
+988
+
+Lietuvos
+  kūno kultūros akademija
+
+11940
+
+10956
+
+984
+
+Šiaulių
+  universitetas
+
+29672
+
+28401
+
+1271
+
+Lietuvos
+  muzikos ir teatro akademija
+
+13592
+
+13422
+
+170
+
+Lietuvos
+  mokslų akademija
+
+3721
+
+3457
+
+264
+
+Kauno
+  technologijos universiteto Architektūros ir statybos institutas
+
+2336
+
+2286
+
+50
+
+Lietuvos
+  veterinarijos akademijos Gyvulininkystės institutas
+
+2166
+
+2086
+
+80
+
+Kauno
+  technologijos universiteto Maisto institutas
+
+1165
+
+1140
+
+25
+
+Lietuvos
+  žemės ūkio universiteto Vandens ūkio institutas
+
+2404
+
+2312
+
+92
+
+Lietuvos
+  sodininkystės ir daržininkystės institutas
+
+3531
+
+3251
+
+280
+
+Vilniaus
+  Gedimino technikos universiteto Termoizoliacijos institutas
+
+2768
+
+2693
+
+75
+
+Lietuvos
+  veterinarijos akademijos Veterinarijos institutas
+
+1404
+
+1404
+
+Lietuvos
+  žemdirbystės institutas
+
+10612
+
+10236
+
+376
+
+Lietuvos
+  žemės ūkio universiteto Žemės ūkio inžinerijos institutas
+
+1505
+
+1495
+
+10
+
+Biotechnologijos
+  institutas
+
+3384
+
+3332
+
+52
+
+Vilniaus
+  universiteto Eksperimentinės klinikinės medicinos institutas
+
+3891
+
+3841
+
+50
+
+Matematikos
+  ir informatikos institutas
+
+4505
+
+4455
+
+50
+
+Fizikos
+  institutas
+
+3475
+
+3435
+
+40
+
+Vilniaus
+  universiteto Teorinės fizikos ir astronomijos institutas
+
+2904
+
+2864
+
+40
+
+Puslaidininkių
+  fizikos institutas
+
+6648
+
+6448
+
+200
+
+Lietuvos
+  energetikos institutas
+
+11654
+
+9954
+
+1700
+
+Chemijos
+  institutas
+
+6070
+
+6070
+
+Biochemijos
+  institutas
+
+4352
+
+4292
+
+60
+
+Vilniaus
+  universiteto Imunologijos institutas
+
+1190
+
+1125
+
+65
+
+Botanikos
+  institutas
+
+3019
+
+3019
+
+Vilniaus
+  universiteto Ekologijos institutas
+
+3102
+
+2937
+
+165
+
+Socialinių
+  tyrimų institutas
+
+1384
+
+1334
+
+50
+
+Vilniaus
+  universiteto Onkologijos institutas
+
+3150
+
+2150
+
+1000
+
+Geologijos
+  ir geografijos institutas
+
+3501
+
+3401
+
+100
+
+Kultūros,
+  filosofijos ir meno institutas
+
+2137
+
+2137
+
+Lietuvos
+  istorijos institutas
+
+2422
+
+2295
+
+127
+
+Lietuvių
+  literatūros ir tautosakos institutas
+
+5269
+
+2769
+
+2500
+
+Lietuvos
+  mokslų akademijos biblioteka
+
+4383
+
+4353
+
+30
+
+Lietuvių
+  kalbos institutas
+
+2389
+
+2063
+
+326
+
+Lietuvos
+  miškų institutas
+
+1614
+
+1554
+
+60
+
+Lietuvos
+  valstybinis mokslo ir studijų fondas
+
+36500
+
+36500
+
+Lietuvos
+  mokslo taryba
+
+800
+
+800
+
+Kauno
+  kunigų seminarija
+
+353
+
+353
+
+Telšių
+  kunigų seminarija
+
+340
+
+340
+
+Vilniaus
+  kunigų seminarija
+
+418
+
+418
+
+Vilkaviškio
+  vyskupijos palaimintojo Jurgio Matulaičio kunigų seminarija
+
+196
+
+196
+
+Viešoji
+  įstaiga Lietuvos Respublikos audito, apskaitos ir turto vertinimo institutas
+
+82
+
+82
+
+Viešoji
+  įstaiga Lietuvos Respublikos apskaitos institutas
+
+375
+
+375
+
+Lietuvos
+  invalidų reikalų taryba prie Lietuvos Respublikos Vyriausybės
+
+27262
+
+26023
+
+213
+
+1239
+
+Tarptautinės
+  komisijos nacių ir sovietinio okupacinių režimų nusikaltimams Lietuvoje
+  įvertinti sekretoriatas
+
+419
+
+419
+
+147
+
+Lietuvos
+  Raudonojo Kryžiaus draugija
+
+349
+
+349
+
+Tradicinių
+  Lietuvos religinių bendruomenių,  bendrijų ir centrų maldos namams atstatyti
+  ir kitoms reikmėms
+
+4179
+
+4179
+
+iš jų:
+  Kauno arkivyskupijos dvasinio centro Šiluvoje statybai
+
+1000
+
+1000
+
+0
+
+0
+
+Kauno
+  Kristaus Prisikėlimo parapijai (Prisikėlimo bažnyčiai atstatyti)
+
+300
+
+300
+
+0
+
+0
+
+Viešoji
+  įstaiga Nusikalstamumo prevencijos Lietuvoje centras
+
+343
+
+343
+
+Dotacija
+  politinėms partijoms ir politinėms organizacijoms
+
+1000
+
+1000
+
+IŠ
+  VISO:
+
+13752962
+
+11935561
+
+2123885
+
+1817401
+
+* Iš to skaičiaus valstybės
+biudžeto lėšos – 79600 tūkst. litų išmokamos atsižvelgiant į faktinius Europos
+Sąjungos ir valstybės biudžeto piniginių lėšų srautus.
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
 
 Lietuvos Respublikos
-2003 m. gruodžio 11 d. įstatymo Nr. IX-1884
+2003 m. gruodžio 11 d.
+įstatymo Nr. IX-1884
 2 priedėlis
 
-LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETO ASIGNAVIMAI
+LIETUVOS RESPUBLIKOS
+  2004 METŲ VALSTYBĖS BIUDŽETO ASIGNAVIMAI
+       tūkst.Lt
 
- tūkst. Lt
+Pavadinimas
 
- Pavadinimas
- Iš viso
- Iš jų:
+Iš viso
 
- išlaidoms
- turtui įsigyti
+Iš jų:
 
- iš viso
- iš jų darbo užmokesčiui
+išlaidoms
 
- Bendros valstybės paslaugos
- 5449458
- 5274139
- 456726
- 175319
+iš viso
 
- iš jų:
+iš jų darbo užmo-kesčiui
 
- valstybės skolos aptarnavimo išlaidos
- 826369
- 826369
+turtui įsigyti
 
- dotacijos ir kompensacija savivaldybėms
- 2199469
- 2199469
+Bendros
+  valstybės paslaugos
 
- Gynyba
- 1055117
- 765372
- 331140
- 289745
+5415450
 
- iš jų Krašto apsaugos ministerija
- 726492
- 569945
- 218543
- 156547
+5229506
 
- Viešoji tvarka ir visuomenės apsauga
- 1211570
- 1045538
- 661251
- 166032
+457825
 
- Ekonomika
- 2924509
- 2284344
- 144001
- 640165
+185944
 
- Aplinkos apsauga
- 338325
- 166065
- 34590
- 172260
+iš jų:
 
- Būstas ir komunalinis ūkis
- 400
- 400
+valstybės
+  skolos aptarnavimo išlaidos
 
- Sveikatos apsauga
- 220386
- 140440
- 72064
- 79946
+716361
 
- Poilsis, kultūra ir religija
- 309823
- 248215
- 48200
- 61608
+716361
 
- Švietimas
- 1270180
- 1152455
- 303695
- 117725
+dotacijos
+  ir kompensacija savivaldybėms
 
- Socialinė apsauga
- 888461
- 847397
- 52401
- 41064
+2285851
 
- IŠ VISO:
- 13668229
- 11924365
- 2104068
- 1743864
+2285851
 
-______________
+Gynyba
+
+1056913
+
+766568
+
+333385
+
+290345
+
+iš jų
+  Krašto apsaugos ministerija
+
+725055
+
+568508
+
+219875
+
+156547
+
+Viešoji
+  tvarka ir visuomenės apsauga
+
+1238874
+
+1064255
+
+672193
+
+174619
+
+Ekonomika
+
+2949833
+
+2251363
+
+146658
+
+698470
+
+Aplinkos
+  apsauga
+
+332327
+
+184527
+
+35444
+
+147800
+
+Būstas
+  ir komunalinis ūkis
+
+400
+
+400
+
+Sveikatos
+  apsauga
+
+225594
+
+142205
+
+72286
+
+83389
+
+Poilsis,
+  kultūra ir religija
+
+326304
+
+257750
+
+48223
+
+68554
+
+Švietimas
+
+1278837
+
+1155747
+
+304393
+
+123090
+
+Socialinė
+  apsauga
+
+928430
+
+883240
+
+53478
+
+45190
+
+IŠ
+  VISO:
+
+13752962
+
+11935561
+
+2123885
+
+1817401
+
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+                                                                                    Lietuvos
+Respublikos
+                                                                                    2003
+m. gruodžio 11 d.
+                                                                        įstatymo
+Nr. IX-1884
+                                                                        3
+priedėlis
+
+IŠ
+LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETO IŠLAIKOMŲ ĮSTAIGŲ BEI
+VALSTYBINIŲ MOKSLO IR STUDIJŲ INSTITUCIJŲ PAJAMŲ ĮMOKOS Į VALSTYBĖS BIUDŽETĄ
+
+                                                                         tūkst.
+Lt
+
+Institucijos, įstaigos pavadinimas
+
+Iš viso
+
+Lietuvos Respublikos Seimo kanceliarija
+
+260
+
+Aplinkos ministerija
+
+100410
+
+Finansų ministerija
+
+20000
+
+Krašto apsaugos ministerija
+
+940
+
+Kultūros ministerija
+
+4923
+
+Socialinės apsaugos ir darbo ministerija
+
+211
+
+Sveikatos apsaugos ministerija
+
+21319
+
+Švietimo ir mokslo ministerija
+
+32553
+
+Teisingumo ministerija
+
+3478
+
+Ūkio ministerija
+
+2285
+
+Užsienio
+  reikalų ministerija
+
+3450
+
+Vidaus reikalų ministerija
+
+3028
+
+Žemės ūkio ministerija
+
+14332
+
+Alytaus apskrities viršininko
+  administracija
+
+406
+
+Kauno apskrities viršininko administracija
+
+3035
+
+Klaipėdos apskrities viršininko
+  administracija
+
+2216
+
+Marijampolės apskrities viršininko
+  administracija
+
+1532
+
+Panevėžio apskrities viršininko
+  administracija
+
+1834
+
+Šiaulių apskrities viršininko
+  administracija
+
+2581
+
+Tauragės apskrities viršininko
+  administracija
+
+430
+
+Telšių apskrities viršininko
+  administracija
+
+1167
+
+Utenos apskrities viršininko
+  administracija
+
+2166
+
+Vilniaus apskrities viršininko
+  administracija
+
+2742
+
+Lietuvos archyvų departamentas prie
+  Lietuvos Respublikos Vyriausybės
+
+830
+
+Kūno kultūros ir sporto departamentas prie
+  Lietuvos Respublikos Vyriausybės
+
+330
+
+Statistikos departamentas prie Lietuvos
+  Respublikos Vyriausybės
+
+3500
+
+Lietuvos Respublikos draudimo priežiūros
+  komisija
+
+2800
+
+Ryšių reguliavimo tarnyba prie Lietuvos
+  Respublikos Vyriausybės
+
+40500*
+
+Ginklų fondas prie Lietuvos Respublikos
+  Vyriausybės
+
+1800
+
+Valstybinė maisto ir veterinarijos tarnyba
+
+23000
+
+Valstybinė saugomų teritorijų tarnyba prie
+  Aplinkos ministerijos
+
+1200
+
+Lietuvos hidrometeorologijos tarnyba prie
+  Aplinkos ministerijos
+
+450
+
+Lietuvos geologijos tarnyba prie Aplinkos
+  ministerijos
+
+180
+
+Lietuvos standartizacijos departamentas
+  prie Aplinkos ministerijos
+
+580
+
+Valstybinė metrologijos tarnyba prie
+  Aplinkos ministerijos
+
+130
+
+Nacionalinis akreditacijos biuras prie
+  Aplinkos ministerijos
+
+210
+
+Muitinės departamentas prie Finansų
+  ministerijos
+
+2057
+
+Finansų ministerijos mokymo centras
+
+400
+
+Valstybinė mokesčių inspekcija prie
+  Finansų ministerijos
+
+14692
+
+Kultūros ministerijos Kultūros vertybių
+  apsaugos departamentas
+
+110
+
+Nacionalinė Martyno Mažvydo biblioteka
+
+550
+
+Lietuvos aklųjų biblioteka
+
+18
+
+Lietuvos nacionalinis muziejus
+
+400
+
+Lietuvos dailės muziejus
+
+500
+
+Nacionalinis M. K. Čiurlionio dailės
+  muziejus
+
+200
+
+Valstybinė darbo inspekcija prie
+  Socialinės apsaugos ir darbo ministerijos
+
+51
+
+Valstybinė kelių transporto inspekcija
+
+100
+
+Civilinės aviacijos administracija
+
+2100
+
+Lietuvos saugios laivybos administracija
+
+9200
+
+Lietuvos automobilių kelių direkcija
+
+341353
+
+Kalėjimų departamentas prie Teisingumo ministerijos
+
+159
+
+Valstybinis patentų biuras
+
+3700
+
+Valstybinė ne maisto produktų inspekcija prie Ūkio
+  ministerijos
+
+149
+
+Valstybinė energetikos  inspekcija prie Ūkio
+  ministerijos
+
+800
+
+Priešgaisrinės apsaugos ir gelbėjimo departamentas
+  prie Vidaus reikalų ministerijos
+
+11424
+
+Valstybės sienos apsaugos tarnyba prie Vidaus reikalų
+  ministerijos
+
+13056
+
+Policijos departamentas prie Vidaus reikalų
+  ministerijos
+
+30068
+
+Civilinės
+  saugos departamentas prie Vidaus reikalų ministerijos
+
+30
+
+Valstybinė sėklų ir grūdų tarnyba prie Žemės ūkio
+  ministerijos
+
+500
+
+Nacionalinė žemės tarnyba prie Žemės ūkio ministerijos
+
+17627
+
+Lietuvos Aukščiausiasis Teismas
+
+75
+
+Lietuvos vyriausiasis administracinis teismas
+
+50
+
+Teismo medicinos institutas
+
+800
+
+Lietuvos technikos biblioteka
+
+240
+
+Lietuvos medicinos biblioteka
+
+25
+
+Lietuvos gyventojų genocido ir
+  rezistencijos tyrimo centras
+
+45
+
+Mokslininkų rūmai
+
+10
+
+Mokslo ir studijų institucijos
+
+150798
+
+iš jų:
+
+Vilniaus universitetas
+
+21500
+
+Vilniaus pedagoginis universitetas
+
+10400
+
+Vilniaus Gedimino technikos universitetas
+
+10100
+
+Vytauto Didžiojo universitetas
+
+3825
+
+Kauno technologijos universitetas
+
+24000
+
+Klaipėdos universitetas
+
+7228
+
+Vilniaus dailės akademija
+
+930
+
+Lietuvos muzikos akademija
+
+230
+
+Lietuvos teisės universitetas
+
+6000
+
+Kauno medicinos universitetas
+
+11335
+
+Lietuvos veterinarijos akademija
+
+4727
+
+Lietuvos žemės ūkio universitetas
+
+8500
+
+Lietuvos kūno kultūros akademija
+
+4060
+
+Šiaulių universitetas
+
+10022
+
+Kauno technologijos universiteto
+  Architektūros ir statybos institutas
+
+1060
+
+Lietuvos mokslų akademija
+
+93
+
+Lietuvos mokslų akademijos biblioteka
+
+50
+
+Lietuvių literatūros ir tautosakos
+  institutas
+
+50
+
+Lietuvių kalbos institutas
+
+50
+
+Biochemijos institutas
+
+1350
+
+Biotechnologijos institutas
+
+720
+
+Botanikos institutas
+
+10
+
+Chemijos institutas
+
+1340
+
+Vilniaus universiteto Ekologijos
+  institutas
+
+175
+
+Vilniaus universiteto Eksperimentinės
+  klinikinės medicinos institutas
+
+1000
+
+Vilniaus
+  universiteto Onkologijos institutas
+
+30
+
+Fizikos institutas
+
+545
+
+Geologijos ir geografijos institutas
+
+1050
+
+Vilniaus universiteto Imunologijos
+  institutas
+
+70
+
+Kultūros, filosofijos ir meno institutas
+
+50
+
+Lietuvos energetikos institutas
+
+5586
+
+Lietuvos veterinarijos akademijos
+  Gyvulininkystės institutas
+
+820
+
+Lietuvos istorijos institutas
+
+127
+
+Kauno technologijos universiteto Maisto
+  institutas
+
+424
+
+Lietuvos žemės ūkio universiteto Lietuvos
+  vandens ūkio institutas
+
+856
+
+Lietuvos miškų institutas
+
+400
+
+Lietuvos sodininkystės ir daržininkystės
+  institutas
+
+1300
+
+Lietuvos veterinarijos akademijos Lietuvos
+  veterinarijos institutas
+
+700
+
+Lietuvos žemdirbystės institutas
+
+5410
+
+Lietuvos žemės ūkio universiteto Žemės
+  ūkio inžinerijos institutas
+
+160
+
+Matematikos ir informatikos institutas
+
+805
+
+Puslaidininkių fizikos institutas
+
+1100
+
+Socialinių tyrimų institutas
+
+150
+
+Vilniaus universiteto Teorinės fizikos ir
+  astronomijos institutas
+
+734
+
+Vilniaus Gedimino technikos universiteto
+  Termoizoliacijos institutas
+
+1756
+
+Iš viso:
+
+902125
+
+*Iš šių
+lėšų 25000 tūkst. litų viršplaninių pajamų skirti bendroms biudžeto reikmėms.
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
 
 Lietuvos Respublikos
-2003 m. gruodžio 11 d. įstatymo Nr. IX-1884
-3 priedėlis
-
-IŠ LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETO IŠLAIKOMŲ ĮSTAIGŲ BEI VALSTYBINIŲ MOKSLO IR STUDIJŲ INSTITUCIJŲ PAJAMŲ ĮMOKOS Į VALSTYBĖS BIUDŽETĄ
-tūkst. Lt
-
- Institucijos, įstaigos pavadinimas
- Iš viso
-
- Lietuvos Respublikos Seimo kanceliarija
- 260
-
- Aplinkos ministerija
- 100410
-
- Finansų ministerija
- 20000
-
- Krašto apsaugos ministerija
- 940
-
- Kultūros ministerija
- 4923
-
- Socialinės apsaugos ir darbo ministerija
- 211
-
- Sveikatos apsaugos ministerija
- 21319
-
- Švietimo ir mokslo ministerija
- 32553
-
- Teisingumo ministerija
- 3478
-
- Ūkio ministerija
- 2285
-
- Vidaus reikalų ministerija
- 3028
-
- Žemės ūkio ministerija
- 14532
-
- Alytaus apskrities viršininko administracija
- 406
-
- Kauno apskrities viršininko administracija
- 3024
-
- Klaipėdos apskrities viršininko administracija
- 2216
-
- Marijampolės apskrities viršininko administracija
- 1532
-
- Panevėžio apskrities viršininko administracija
- 1834
-
- Šiaulių apskrities viršininko administracija
- 2545
-
- Tauragės apskrities viršininko administracija
- 392
-
- Telšių apskrities viršininko administracija
- 1067
-
- Utenos apskrities viršininko administracija
- 2166
-
- Vilniaus apskrities viršininko administracija
- 2742
-
- Lietuvos archyvų departamentas prie Lietuvos Respublikos Vyriausybės
- 830
-
- Kūno kultūros ir sporto departamentas prie Lietuvos Respublikos Vyriausybės
- 330
-
- Statistikos departamentas prie Lietuvos Respublikos Vyriausybės
- 3500
-
- Lietuvos Respublikos draudimo priežiūros komisija
- 2800
-
- Ryšių reguliavimo tarnyba prie Lietuvos Respublikos Vyriausybės
- 17500*
-
- Ginklų fondas prie Lietuvos Respublikos Vyriausybės
- 1800
-
- Valstybinė maisto ir veterinarijos tarnyba
- 23000
-
- Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos
- 1200
-
- Lietuvos hidrometeorologijos tarnyba prie Aplinkos ministerijos
- 450
-
- Lietuvos geologijos tarnyba prie Aplinkos ministerijos
- 180
-
- Lietuvos standartizacijos departamentas prie Aplinkos ministerijos
- 580
-
- Valstybinė metrologijos tarnyba prie Aplinkos ministerijos
- 130
-
- Nacionalinis akreditacijos biuras prie Aplinkos ministerijos
- 210
-
- Muitinės departamentas prie Finansų ministerijos
- 2057
-
- Finansų ministerijos mokymo centras
- 400
-
- Valstybinė mokesčių inspekcija prie Finansų ministerijos
- 16500
-
- Kultūros ministerijos Kultūros vertybių apsaugos departamentas
- 110
-
- Nacionalinė Martyno Mažvydo biblioteka
- 550
-
- Lietuvos aklųjų biblioteka
- 18
-
- Lietuvos nacionalinis muziejus
- 400
-
- Lietuvos dailės muziejus
- 500
-
- Nacionalinis M. K. Čiurlionio dailės muziejus
- 200
-
- Valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos
- 51
-
- Valstybinė kelių transporto inspekcija
- 100
-
- Civilinės aviacijos administracija
- 2100
-
- Lietuvos saugios laivybos administracija
- 13200
-
- Lietuvos automobilių kelių direkcija
- 341353
-
- Kalėjimų departamentas prie Teisingumo ministerijos
- 1400
-
- Valstybinis patentų biuras
- 3700
-
- Valstybinė ne maisto produktų inspekcija prie Ūkio ministerijos
- 149
-
- Valstybinė energetikos inspekcija prie Ūkio ministerijos
- 800
-
- Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos
-   11424
-
- Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos
- 13056
-
- Policijos departamentas prie Vidaus reikalų ministerijos
- 32068
-
- Valstybinė sėklų ir grūdų tarnyba prie Žemės ūkio ministerijos
- 500
-
- Nacionalinė žemės tarnyba prie Žemės ūkio ministerijos
- 17627
-
- Lietuvos Aukščiausiasis Teismas
- 75
-
- Lietuvos vyriausiasis administracinis teismas
- 50
-
- Teismo medicinos institutas
- 800
-
- Lietuvos technikos biblioteka
- 240
-
- Lietuvos medicinos biblioteka
- 25
-
- Lietuvos gyventojų genocido ir rezistencijos tyrimo centras
- 45
-
- Mokslininkų rūmai
- 10
-
- Mokslo ir studijų institucijos
- 150798
-
- iš jų:
-
- Vilniaus universitetas
- 21500
-
- Vilniaus pedagoginis universitetas
- 10400
-
- Vilniaus Gedimino technikos universitetas
- 10100
-
- Vytauto Didžiojo universitetas
- 3825
-
- Kauno technologijos universitetas
- 24000
-
- Klaipėdos universitetas
- 7228
-
- Vilniaus dailės akademija
- 930
-
- Lietuvos muzikos akademija
- 230
-
- Lietuvos teisės universitetas
- 6000
-
- Kauno medicinos universitetas
- 11335
-
- Lietuvos veterinarijos akademija
- 4727
-
- Lietuvos žemės ūkio universitetas
- 8500
-
- Lietuvos kūno kultūros akademija
- 4060
-
- Šiaulių universitetas
- 10022
-
- Kauno technologijos universiteto Architektūros ir statybos institutas
- 1060
-
- Lietuvos mokslų akademija
- 93
-
- Lietuvos mokslų akademijos biblioteka
- 50
-
- Lietuvių literatūros ir tautosakos institutas
- 50
-
- Lietuvių kalbos institutas
- 50
-
- Biochemijos institutas
- 1350
-
- Biotechnologijos institutas
- 720
-
- Botanikos institutas
- 10
-
- Chemijos institutas
- 1340
-
- Vilniaus universiteto Ekologijos institutas
- 175
-
- Vilniaus universiteto Eksperimentinės klinikinės medicinos institutas
- 1000
-
- Fizikos institutas
- 545
-
- Geologijos ir geografijos institutas
- 1050
-
- Vilniaus universiteto Imunologijos institutas
- 70
-
- Kultūros, filosofijos ir meno institutas
- 50
-
- Lietuvos energetikos institutas
- 5586
-
- Lietuvos veterinarijos akademijos Gyvulininkystės institutas
- 820
-
- Lietuvos istorijos institutas
- 127
-
- Kauno technologijos universiteto Maisto institutas
- 424
-
- Lietuvos žemės ūkio universiteto Lietuvos vandens ūkio institutas
- 856
-
- Lietuvos miškų institutas
- 400
-
- Lietuvos sodininkystės ir daržininkystės institutas
- 1300
-
- Lietuvos veterinarijos akademijos Lietuvos veterinarijos institutas
- 700
-
- Lietuvos žemdirbystės institutas
- 5410
-
- Lietuvos žemės ūkio universiteto Žemės ūkio inžinerijos institutas
- 160
-
- Matematikos ir informatikos institutas
- 805
-
- Puslaidininkių fizikos institutas
- 1100
-
- Socialinių tyrimų institutas
- 150
-
- Vilniaus universiteto Teorinės fizikos ir astronomijos institutas
- 734
-
- Vilniaus Gedimino technikos universiteto Termoizoliacijos institutas
- 1756
-
- Iš viso:
- 884679
-
-*Iš šių lėšų 2000 tūkst. litų skirti bendroms biudžeto reikmėms
-______________
-
-Lietuvos Respublikos
-2003 m. gruodžio 11 d. įstatymo Nr. IX-1884
+2003 m. gruodžio 11 d.
+įstatymo Nr. IX-1884
 4 priedėlis
 
-LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETO ASIGNAVIMAI TEISMAMS
-
- tūkst. Lt
-
- Įstaigos pavadinimas
- Iš viso
- Iš jų
-
- išlaidoms
- turtui įsigyti
-
- iš viso
- iš jų darbo užmokesčiui
-
- Vilniaus apygardos teismas
- 8389
- 8389
- 6012
-
- Kauno apygardos teismas
- 6180
- 6180
- 4420
-
- Klaipėdos apygardos teismas
- 3955
- 3955
- 2794
-
- Šiaulių apygardos teismas
- 3401
- 3401
- 2390
-
- Panevėžio apygardos teismas
- 3455
- 3455
- 2419
-
- Vilniaus miesto 1 apylinkės teismas
- 5240
- 5240
- 3564
-
- Vilniaus miesto 2 apylinkės teismas
- 3364
- 3364
- 2326
-
- Vilniaus miesto 3 apylinkės teismas
- 2723
- 2723
- 1877
-
- Vilniaus miesto 4 apylinkės teismas
- 757
- 757
- 497
-
- Kauno miesto apylinkės teismas
- 6778
- 6778
- 4650
-
- Klaipėdos miesto apylinkės teismas
- 4672
- 4672
- 3335
-
- Šiaulių miesto apylinkės teismas
- 2558
- 2558
- 1748
-
- Panevėžio miesto apylinkės teismas
- 3235
- 3235
- 2102
-
- Druskininkų miesto apylinkės teismas
- 583
- 583
- 379
-
- Palangos miesto apylinkės teismas
- 728
- 728
- 452
-
- Akmenės rajono apylinkės teismas
- 660
- 660
- 439
-
- Alytaus rajono apylinkės teismas
- 1986
- 1986
- 1337
-
- Anykščių rajono apylinkės teismas
- 673
- 673
- 437
-
- Biržų rajono apylinkės teismas
- 655
- 655
- 417
-
- Ignalinos rajono apylinkės teismas
- 648
- 648
- 435
-
- Jonavos rajono apylinkės teismas
- 1150
- 1150
- 711
-
- Joniškio rajono apylinkės teismas
- 608
- 608
- 401
-
- Jurbarko rajono apylinkės teismas
- 740
- 740
- 476
-
- Kaišiadorių rajono apylinkės teismas
- 985
- 985
- 643
-
- Kauno rajono apylinkės teismas
- 1371
- 1371
- 862
-
- Kėdainių rajono apylinkės teismas
- 1207
- 1207
- 808
-
- Kelmės rajono apylinkės teismas
- 619
- 619
- 422
-
- Klaipėdos rajono apylinkės teismas
- 848
- 848
- 566
-
- Kretingos rajono apylinkės teismas
- 764
- 764
- 525
-
- Kupiškio rajono apylinkės teismas
- 582
- 582
- 380
-
- Lazdijų rajono apylinkės teismas
- 990
- 990
- 603
-
- Marijampolės rajono apylinkės teismas
- 1932
- 1932
- 1259
-
- Mažeikių rajono apylinkės teismas
- 1182
- 1182
- 664
-
- Molėtų rajono apylinkės teismas
- 658
- 658
- 430
-
- Pakruojo rajono apylinkės teismas
- 787
- 787
- 434
-
- Pasvalio rajono apylinkės teismas
- 628
- 628
- 409
-
- Plungės rajono apylinkės teismas
- 812
- 812
- 538
-
- Prienų rajono apylinkės teismas
- 669
- 669
- 398
-
- Radviliškio rajono apylinkės teismas
- 947
- 947
- 642
-
- Raseinių rajono apylinkės teismas
- 786
- 786
- 512
-
- Rokiškio rajono apylinkės teismas
- 920
- 920
- 601
-
- Skuodo rajono apylinkės teismas
- 539
- 539
- 356
-
- Šakių rajono apylinkės teismas
- 644
- 644
- 417
-
- Šalčininkų rajono apylinkės teismas
- 813
- 813
- 523
-
- Šiaulių rajono apylinkės teismas
- 1010
- 1010
- 677
-
- Šilalės rajono apylinkės teismas
- 607
- 607
- 400
-
- Šilutės rajono apylinkės teismas
- 1210
- 1210
- 792
-
- Širvintų rajono apylinkės teismas
- 538
- 538
- 358
-
- Švenčionių rajono apylinkės teismas
- 664
- 664
- 426
-
- Tauragės rajono apylinkės teismas
- 1063
- 1063
- 698
-
- Telšių rajono apylinkės teismas
- 868
- 868
- 594
-
- Trakų rajono apylinkės teismas
- 1026
- 1026
- 687
-
- Ukmergės rajono apylinkės teismas
- 923
- 923
- 611
-
- Utenos rajono apylinkės teismas
- 929
- 929
- 614
-
- Varėnos rajono apylinkės teismas
- 782
- 782
- 519
-
- Vilkaviškio rajono apylinkės teismas
- 882
- 882
- 566
-
- Vilniaus rajono apylinkės teismas
- 1481
- 1481
- 994
-
- Visagino miesto apylinkės teismas
- 710
- 710
- 450
-
- Zarasų rajono apylinkės teismas
- 672
- 672
- 430
-
- Vilniaus apygardos administracinis teismas
- 3423
- 3423
- 2431
-
- Kauno apygardos administracinis teismas
- 1468
- 1468
- 1042
-
- Klaipėdos apygardos administracinis teismas
- 1260
- 1260
- 887
-
- Šiaulių apygardos administracinis teismas
- 851
- 851
- 599
-
- Panevėžio apygardos administracinis teismas
- 776
- 776
- 536
-
- Iš viso:
- 102964
- 102964
- 69921
-
-______________
+LIETUVOS RESPUBLIKOS 2004 METŲ
+  VALSTYBĖS BIUDŽETO
+ASIGNAVIMAI TEISMAMS
+
+tūkst.Lt
+
+Įstaigos pavadinimas
+
+Iš viso
+
+Iš jų
+
+išlaidoms
+
+turtui įsigyti
+
+iš viso
+
+iš jų darbo užmokesčiui
+
+Vilniaus
+  apygardos teismas
+
+8892
+
+8892
+
+6397
+
+Kauno
+  apygardos teismas
+
+6592
+
+6592
+
+4736
+
+Klaipėdos
+  apygardos teismas
+
+4329
+
+4329
+
+3034
+
+Šiaulių
+  apygardos teismas
+
+3693
+
+3693
+
+2613
+
+Panevėžio
+  apygardos teismas
+
+3723
+
+3723
+
+2623
+
+Vilniaus
+  miesto 1 apylinkės teismas
+
+5563
+
+5563
+
+3811
+
+Vilniaus
+  miesto 2 apylinkės teismas
+
+3589
+
+3589
+
+2499
+
+Vilniaus
+  miesto 3 apylinkės teismas
+
+2933
+
+2933
+
+2038
+
+Vilniaus
+  miesto 4 apylinkės teismas
+
+800
+
+800
+
+530
+
+Kauno
+  miesto apylinkės teismas
+
+7117
+
+7117
+
+4910
+
+Klaipėdos
+  miesto apylinkės teismas
+
+4906
+
+4906
+
+3514
+
+Šiaulių
+  miesto apylinkės teismas
+
+2641
+
+2641
+
+1812
+
+Panevėžio
+  miesto apylinkės teismas
+
+3312
+
+3312
+
+2161
+
+Druskininkų
+  miesto apylinkės teismas
+
+620
+
+620
+
+407
+
+Palangos
+  miesto apylinkės teismas
+
+748
+
+748
+
+467
+
+Akmenės
+  rajono apylinkės teismas
+
+705
+
+705
+
+473
+
+Alytaus
+  rajono apylinkės teismas
+
+2127
+
+2127
+
+1444
+
+Anykščių
+  rajono apylinkės teismas
+
+693
+
+693
+
+452
+
+Biržų
+  rajono apylinkės teismas
+
+675
+
+675
+
+432
+
+Ignalinos
+  rajono apylinkės teismas
+
+675
+
+675
+
+455
+
+Jonavos
+  rajono apylinkės teismas
+
+1196
+
+1196
+
+746
+
+Joniškio
+  rajono apylinkės teismas
+
+654
+
+654
+
+436
+
+Jurbarko
+  rajono apylinkės teismas
+
+770
+
+770
+
+499
+
+Kaišiadorių
+  rajono apylinkės teismas
+
+1042
+
+1042
+
+686
+
+Kauno
+  rajono apylinkės teismas
+
+1409
+
+1409
+
+891
+
+Kėdainių
+  rajono apylinkės teismas
+
+1245
+
+1245
+
+837
+
+Kelmės
+  rajono apylinkės teismas
+
+661
+
+661
+
+454
+
+Klaipėdos
+  rajono apylinkės teismas
+
+868
+
+868
+
+581
+
+Kretingos
+  rajono apylinkės teismas
+
+788
+
+788
+
+543
+
+Kupiškio
+  rajono apylinkės teismas
+
+625
+
+625
+
+405
+
+Lazdijų
+  rajono apylinkės teismas
+
+1010
+
+1010
+
+618
+
+Marijampolės
+  rajono apylinkės teismas
+
+2001
+
+2001
+
+1312
+
+Mažeikių
+  rajono apylinkės teismas
+
+1220
+
+1220
+
+693
+
+Molėtų
+  rajono apylinkės teismas
+
+678
+
+678
+
+445
+
+Pakruojo
+  rajono apylinkės teismas
+
+840
+
+840
+
+459
+
+Pasvalio
+  rajono apylinkės teismas
+
+652
+
+652
+
+427
+
+Plungės
+  rajono apylinkės teismas
+
+839
+
+839
+
+558
+
+Prienų
+  rajono apylinkės teismas
+
+779
+
+779
+
+443
+
+Radviliškio
+  rajono apylinkės teismas
+
+967
+
+967
+
+657
+
+Raseinių
+  rajono apylinkės teismas
+
+831
+
+831
+
+527
+
+Rokiškio
+  rajono apylinkės teismas
+
+940
+
+940
+
+616
+
+Skuodo
+  rajono apylinkės teismas
+
+571
+
+571
+
+380
+
+Šakių
+  rajono apylinkės teismas
+
+664
+
+664
+
+432
+
+Šalčininkų
+  rajono apylinkės teismas
+
+892
+
+892
+
+564
+
+Šiaulių
+  rajono apylinkės teismas
+
+1091
+
+1091
+
+720
+
+Šilalės
+  rajono apylinkės teismas
+
+627
+
+627
+
+415
+
+Šilutės
+  rajono apylinkės teismas
+
+1289
+
+1289
+
+833
+
+Širvintų
+  rajono apylinkės teismas
+
+578
+
+578
+
+388
+
+Švenčionių
+  rajono apylinkės teismas
+
+684
+
+684
+
+441
+
+Tauragės
+  rajono apylinkės teismas
+
+1126
+
+1126
+
+746
+
+Telšių
+  rajono apylinkės teismas
+
+906
+
+906
+
+623
+
+Trakų
+  rajono apylinkės teismas
+
+1069
+
+1069
+
+720
+
+Ukmergės
+  rajono apylinkės teismas
+
+961
+
+961
+
+640
+
+Utenos
+  rajono apylinkės teismas
+
+996
+
+996
+
+661
+
+Varėnos
+  rajono apylinkės teismas
+
+820
+
+820
+
+548
+
+Vilkaviškio
+  rajono apylinkės teismas
+
+914
+
+914
+
+590
+
+Vilniaus
+  rajono apylinkės teismas
+
+1639
+
+1639
+
+1096
+
+Visagino
+  miesto apylinkės teismas
+
+775
+
+775
+
+477
+
+Zarasų
+  rajono apylinkės teismas
+
+692
+
+692
+
+445
+
+Vilniaus
+  apygardos administracinis teismas
+
+3881
+
+3881
+
+2694
+
+Kauno
+  apygardos administracinis teismas
+
+1527
+
+1527
+
+1087
+
+Klaipėdos
+  apygardos administracinis teismas
+
+1342
+
+1342
+
+904
+
+Šiaulių
+  apygardos administracinis teismas
+
+945
+
+945
+
+671
+
+Panevėžio
+  apygardos administracinis teismas
+
+882
+
+882
+
+617
+
+Iš
+  viso:
+
+109219
+
+109219
+
+74333
+
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
 
 Lietuvos Respublikos
-2003 m. gruodžio 11 d. įstatymo Nr. IX-1884
+2003 m. gruodžio 11 d.
+įstatymo Nr. IX-1884
 5 priedėlis
+LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETO
+SPECIALIOS TIKSLINĖS DOTACIJOS IR BENDROSIOS DOTACIJOS KOMPENSACIJOS SAVIVALDYBIŲ BIUDŽETAMS
 
-LIETUVOS RESPUBLIKOS 2004 METŲ VALSTYBĖS BIUDŽETO SPECIALIOS TIKSLINĖS DOTACIJOS IR BENDROSIOS DOTACIJOS KOMPENSACIJOS SAVIVALDYBIŲ BIUDŽETAMS
+tūkst. Lt
 
- tūkst. litų
+Savivaldybės
+   pavadinimas
 
- Savivaldybės pavadinimas
- Specialios tikslinės dotacijos
- Bendrosios dotacijos kompensacija
+Specialios tikslinės
+   dotacijos
 
- lėšos valstybinėms (perduotoms savivaldybėms) funkcijoms atlikti
- mokinio krepšeliui finansuoti
- specialiųjų poreikių moksleiviams išlaikyti
- negautoms 1997–2000 metų pajamoms iš dalies kompensuoti
- valstybės investicijų programoje numatytiems projektams finansuoti
+Bendrosios dotacijos
+   kompensacija
 
- sausio– balandžio mėnesiams
- gegužės– gruodžio mėnesiams
- iš jų:
+lėšos valstybinėms
+   (perduotoms savivaldybėms) funkcijoms atlikti
 
- melioracijai ir dirvoms kalkinti
- vaikų teisių apsaugai
- sausio– balandžio mėnesiams
- gegužės– gruodžio mėnesiams
- iš viso
- iš jų ES parama
+mokinio krepšeliui
+   finansuoti
 
- iš viso
- iš jų polderiams eksploatuoti
+specia-liųjų
+   poreikių mokslei-viams išlaikyti
 
- Vilniaus miesto
- 33087,6
- 68206,2
+negau-toms 1997 –
+   2000 metų pajamoms iš dalies kompen-suoti
 
- 389,7
- 49715
- 108892
+valstybės
+   investicijų programoje numatytiems projektams finansuoti
 
- 232
- 7000
+sausio – balandžio
+   mėne-siams
 
- 0
+gegužės – gruodžio
+   mėne-siams
 
- Alytaus miesto
- 3704,8
- 7841,6
+iš jų:
 
- 158,7
- 7643
- 16741
+melioracijai ir
+   dirvoms kalkinti
 
- 2289
- 2600
+vaikų teisių
+   ap-saugai
 
- 0
+valsty-bės garantijų
+   nuomi-ninkams vykdy-mui
 
- Birštono
- 461,5
- 953,2
- 35
+sausio – balan-džio
+   mėne-siams
 
- 40,6
- 561
- 1229
+gegužės – gruodžio
+   mėne-siams
 
- 254,7
- 1800
+iš viso
 
- 4161
+iš jų ES parama
 
- Druskininkų
- 3076,9
- 6519,4
- 35
+iš viso
 
- 109,5
- 2611
- 5719
+iš jos gyventojų
+   pajamų mokesčiui kompen-suoti
 
- 719,4
- 4282
+iš viso
 
- 0
+iš jų polde-riams
+   eksploa-tuoti
 
- Kauno miesto
- 22610,5
- 47585
+Vilniaus
+  miesto
 
- 609,4
- 32390
- 70945
+33087,6
 
- 10882
- 1784
+74646,7
 
- 418
+389,7
 
- Klaipėdos miesto
- 8883,9
- 19129
+1200
 
- 332,9
- 17102
- 37461
+49715
 
- 2601
- 7749
- 5974
- 1593
+108892
 
- Marijampolės
- 5456,9
- 11514,6
- 709
+232
 
- 196,3
- 7855
- 17205
+8407
 
- 1727
- 3000
+0
 
- 0
+Alytaus miesto
 
- Neringos
- 581,5
- 1179,7
+3704,8
 
- 40,5
- 232
- 509
+8990,9
 
- 0
- 1553
+158,7
 
- 1428
+40
 
- Palangos miesto
- 1722,9
- 3544,2
- 162
- 162
- 75
- 1877
- 4112
+7643
 
- 0
- 1438
+16741
 
- 0
+2289
 
- Panevėžio miesto
- 8670,1
- 18139,3
+3300
 
- 243,8
- 12489
- 27356
+1742
 
- 3038
- 2740
+1742
 
- 2124
+Birštono
 
- Šiaulių miesto
- 9298,1
- 19181,1
+461,5
 
- 281,4
- 13211
- 28936
+1054,2
 
- 3209
- 900
+35
 
- 0
+40,6
 
- Visagino miesto
- 1078,5
- 2306,1
+561
 
- 158,8
- 3348
- 7334
+1229
 
- 376
- 0
+254,7
 
- 1059
+3300
 
- Akmenės rajono
- 3948,7
- 8396,4
- 796
+4200
 
- 109,5
- 3260
- 7141
+39
 
- 1391,9
- 300
+Druskininkų
 
- 0
+3076,9
 
- Alytaus rajono
- 2660,7
- 5596,2
- 623
+7003,4
 
- 109,5
- 3033
- 6643
+35
 
- 742
- 100
+109,5
 
- 2327
+12,2
 
- Anykščių rajono
- 3617,8
- 7416,4
- 1081
+2611
 
- 109,5
- 3639
- 7970
+5719
 
- 185
- 2120
+719,4
 
- 413
+4282
 
- Biržų rajono
- 3966,8
- 8126,8
- 1433
+0
 
- 109,5
- 3757
- 8229
+Kauno miesto
 
- 1409
- 0
+22610,5
 
- 1741
+51524,5
 
- Ignalinos rajono
- 2873,6
- 5965,6
- 499
+609,4
 
- 75
- 2201
- 4822
+2331,7
 
- 491
- 2040
+32390
 
- 6592
+70945
 
- Jonavos rajono
- 4833,5
- 10151,2
- 604
+10882
 
- 139,5
- 5584
- 12230
+2784
 
- 1311
- 0
+418
 
- 0
+Klaipėdos miesto
 
- Joniškio rajono
- 3519,5
- 7295,1
- 1148
+8883,9
 
- 109,5
- 3695
- 8093
+22280,1
 
- 833
- 2000
+332,9
 
- 816
+220,5
 
- Jurbarko rajono
- 3215,1
- 6894,1
- 1032
+17102
 
- 109,5
- 4543
- 9951
+37461
 
- 1068
- 0
+2601
 
- 689
+7749
 
- Kaišiadorių rajono
- 3094,6
- 6328,9
- 974
- 150
- 109,5
- 3883
- 8504
+5974
 
- 1162
- 2026
+4259
 
- 0
+2666
 
- Kauno rajono
- 5104,7
- 10738,1
- 1225
+Marijampolės
 
- 196,3
- 8178
- 17912
+5456,9
 
- 1874
- 3429
+12542,6
 
- 0
+709
 
- Kėdainių rajono
- 6285,7
- 12825,4
- 1565
+196,3
 
- 139,5
- 6913
- 15142
+52,5
 
- 0
- 1700
+7855
 
- 618
+17205
 
- Kelmės rajono
- 4333,7
- 8993,2
- 1094
+1727
 
- 109,5
- 5121
- 11215
+4200
 
- 747
- 300
+0
 
- 586
+Neringos
 
- Klaipėdos rajono
- 3455
- 7217,5
- 1333
- 340
- 149,1
- 4982
- 10913
+581,5
 
- 1078
- 0
+1220,7
 
- 0
+40,5
 
- Kretingos rajono
- 4582,2
- 9380
- 868
- 18
- 158,7
- 5104
- 11181
+232
 
- 1138
- 2795
+509
 
- 0
+0
 
- Kupiškio rajono
- 2646,2
- 5379,4
- 939
+1553
 
- 75
- 2991
- 6551
+1447
 
- 698
- 0
+19
 
- 2106
+Palangos miesto
 
- Lazdijų rajono
- 2635,6
- 5606,7
- 439
- 40
- 75
- 3079
- 6745
+1722,9
 
- 66,3
- 0
+3807,2
 
- 346
+162
 
- Mažeikių rajono
- 6151,3
- 13231,8
- 878
+162
 
- 158,7
- 7965
- 17445
+75
 
- 2885,1
- 600
+147,2
 
- 4032
+1877
 
- Molėtų rajono
- 1988,3
- 4081,8
- 472
+4112
 
- 109,5
- 2847
- 6234
+0
 
- 160
- 1020
+1516
 
- 1374
+692
 
- Pakruojo rajono
- 3112,7
- 6350,9
- 1275
+25
 
- 139,5
- 3616
- 7921
+Panevėžio miesto
 
- 460
- 1668
+8670,1
 
- 2318
+19757,3
 
- Panevėžio rajono
- 4480,3
- 9334,4
- 1927
+243,8
 
- 109,5
- 4442
- 9729
- 475
- 1072
- 290
+199,1
 
- 0
+12489
 
- Pasvalio rajono
- 3994,6
- 8425
- 1680
+27356
 
- 109,5
- 4133
- 9052
+3038
 
- 1651,6
- 300
+2740
 
- 752
+2401
 
- Plungės rajono
- 3825,6
- 7862
- 673
+277
 
- 139,5
- 5475
- 11993
+Šiaulių miesto
 
- 103
- 150
+9298,1
 
- 261
+20967,3
 
- Prienų rajono
- 3138,8
- 6424,9
- 637
+281,4
 
- 109,5
- 3725
- 8160
+140
 
- 916
- 2864
+13211
 
- 0
+28936
 
- Radviliškio rajono
- 4791,9
- 9915,9
- 1519
+3209
 
- 139,5
- 6087
- 13333
+900
 
- 1224
- 900
+182
 
- 552
+182
 
- Raseinių rajono
- 4027,5
- 8289,3
- 1332
+Visagino miesto
 
- 109,5
- 4941
- 10821
+1078,5
 
- 955
- 1399
+2643,1
 
- 952
+158,8
 
- Rokiškio rajono
- 3656,1
- 7669,2
- 1235
+3348
 
- 109,5
- 4607
- 10092
- 416
- 1430
- 500
+7334
 
- 1653
+376
 
- Skuodo rajono
- 3065,9
- 6348,8
- 937
+0
 
- 109,5
- 3282
- 7189
+1170
 
- 435
- 0
+Akmenės rajono
 
- 1715
+3948,7
 
- Šakių rajono
- 4131,2
- 8667,3
- 1319
+8816,8
 
- 109,5
- 4864
- 10655
+796
 
- 325
- 0
+109,5
 
- 0
+2,8
 
- Šalčininkų rajono
- 4466,5
- 9374,1
- 666
- 120
- 109,5
- 4475
- 9802
+3260
 
- 0
- 0
+7141
 
- 405
+1391,9
 
- Šiaulių rajono
- 5361,2
- 11038,6
- 1354
+300
 
- 139,5
- 5135
- 11246
+207
 
- 1257
- 1000
+207
 
- 0
+Alytaus rajono
 
- Šilalės rajono
- 3833,9
- 7928,9
- 844
+2660,7
 
- 109,5
- 4389
- 9614
+5994,2
 
- 558
- 0
+623
 
- 864
+109,5
 
- Šilutės rajono
- 6766,9
- 13963,3
- 2634
- 1530
- 158,8
- 6801
- 14897
+2,4
 
- 1320
- 812
+3033
 
- 0
+6643
 
- Širvintų rajono
- 1767,1
- 3613,9
- 529
+742
 
- 75
- 2469
- 5407
+100
 
- 435
- 0
+2327
 
- 2713
+Anykščių rajono
 
- Švenčionių rajono
- 2696,4
- 5659,7
- 491
+3617,8
 
- 139,5
- 3489
- 7643
+7811,4
 
- 969
- 2200
+1081
 
- 3185
+109,5
 
- Tauragės rajono
- 4872,8
- 10241,7
- 751
+115
 
- 158,8
- 5981
- 13102
+3639
 
- 1019
- 0
+7970
 
- 411
+185
 
- Telšių rajono
- 5849,3
- 12013,5
- 899
+2370
 
- 139,5
- 6826
- 14952
+774
 
- 0
- 1911
+361
 
- 0
+Biržų rajono
 
- Trakų rajono
- 2524,1
- 5149,5
- 286
+3966,8
 
- 109,5
- 4282
- 9380
+8619,8
 
- 0
- 1779
+1433
 
- 0
+109,5
 
- Ukmergės rajono
- 4058,9
- 8512,6
- 1198
- 55
- 139,5
- 5044
- 11049
+65,2
 
- 0
- 420
+3757
 
- 0
+8229
 
- Utenos rajono
- 3713,4
- 7827,2
- 519
+1409
 
- 109,5
- 5256
- 11512
+0
 
- 1132
- 200
+2384
 
- 753
+519
 
- Varėnos rajono
- 3015
- 6290,7
- 327
+Ignalinos rajono
 
- 109,5
- 3218
- 7049
+2873,6
 
- 793
- 1000
+6205,1
 
- 1455
+499
 
- Vilkaviškio rajono
- 4601,3
- 9702,7
- 1127
+75
 
- 139,5
- 5899
- 12922
- 754
- 1471
- 5500
+7,8
 
- 0
+2201
 
- Vilniaus rajono
- 7601,7
- 16057,9
- 772
+4822
 
- 196,3
- 9237
- 20231
+491
 
- 2410
- 0
+2501
 
- 0
+6744
 
- Zarasų rajono
- 2009
- 4105,2
- 334
+152
 
- 75
- 2402
- 5262
+Jonavos rajono
 
- 753
- 2113
+4833,5
 
- 2965
+10884,2
 
- Elektrėnų
- 1584,2
- 3248,7
- 188
+604
 
- 75
- 3050
- 6682
+139,5
 
- 605
- 1891
+40,2
 
- 2021
+5584
 
- Kalvarijos
- 1436,8
- 3062,2
- 306
+12230
 
- 75
- 1719
- 3764
+1311
 
- 250
- 0
+180
 
- 36
+0
 
- Kazlų Rūdos
- 1265,3
- 2620
- 334
+Joniškio rajono
 
- 75
- 1682
- 3683
+3519,5
 
- 217
- 255
+7721,1
 
- 92
+1148
 
- Pagėgių
- 1411,8
- 2948,8
- 596
- 50
- 40,6
- 1586
- 3474
+109,5
 
- 227
- 900
+100,3
 
- 0
+3695
 
- Rietavo
- 1075,6
- 2179,1
- 367
+8093
 
- 75
- 1344
- 2942
+833
 
- 0
- 0
+2250
 
- 0
+1093
 
- Iš viso:
- 275682
- 574550
- 45000
- 2465
- 8223,4
- 359265
- 786918
- 1645
- 64555
- 81328
- 5974
- 55526
+277
 
-______________
+Jurbarko rajono
+
+3215,1
+
+7382,1
+
+1032
+
+109,5
+
+129,7
+
+4543
+
+9951
+
+1068
+
+0
+
+882
+
+193
+
+Kaišiadorių rajono
+
+3094,6
+
+6789,6
+
+974
+
+150
+
+109,5
+
+15,6
+
+3883
+
+8504
+
+1162
+
+2376
+
+685
+
+685
+
+Kauno rajono
+
+5104,7
+
+11890,1
+
+1225
+
+196,3
+
+370,3
+
+8178
+
+17912
+
+1874
+
+3429
+
+0
+
+Kėdainių rajono
+
+6285,7
+
+13659,4
+
+1565
+
+139,5
+
+53,4
+
+6913
+
+15142
+
+0
+
+1700
+
+839
+
+221
+
+Kelmės rajono
+
+4333,7
+
+9517,9
+
+1094
+
+109,5
+
+35
+
+5121
+
+11215
+
+747
+
+300
+
+708
+
+122
+
+Klaipėdos rajono
+
+3455
+
+7852,5
+
+1333
+
+340
+
+149,1
+
+105,4
+
+4982
+
+10913
+
+1078
+
+0
+
+235
+
+235
+
+Kretingos rajono
+
+4582,2
+
+10082
+
+868
+
+18
+
+158,7
+
+93,4
+
+5104
+
+11181
+
+1138
+
+3680
+
+212
+
+212
+
+Kupiškio rajono
+
+2646,2
+
+5691,4
+
+939
+
+75
+
+2,4
+
+2991
+
+6551
+
+698
+
+0
+
+2369
+
+263
+
+Lazdijų rajono
+
+2635,6
+
+5956,4
+
+439
+
+40
+
+75
+
+101
+
+3079
+
+6745
+
+66,3
+
+0
+
+468
+
+122
+
+Mažeikių rajono
+
+6151,3
+
+14253
+
+878
+
+158,7
+
+16,4
+
+7965
+
+17445
+
+2885,1
+
+1400
+
+10974
+
+705
+
+Molėtų rajono
+
+1988,3
+
+4392,8
+
+472
+
+109,5
+
+2847
+
+6234
+
+160
+
+1776
+
+1525
+
+151
+
+Pakruojo rajono
+
+3112,7
+
+6758,9
+
+1275
+
+139,5
+
+107,7
+
+3616
+
+7921
+
+460
+
+1858
+
+2488
+
+170
+
+Panevėžio rajono
+
+4480,3
+
+9870,4
+
+1927
+
+109,5
+
+40,7
+
+4442
+
+9729
+
+475
+
+1072
+
+490
+
+0
+
+Pasvalio rajono
+
+3994,6
+
+8877
+
+1680
+
+109,5
+
+58,3
+
+4133
+
+9052
+
+1651,6
+
+500
+
+1089
+
+337
+
+Plungės rajono
+
+3825,6
+
+8538,5
+
+673
+
+139,5
+
+26
+
+5475
+
+11993
+
+103
+
+650
+
+261
+
+Prienų rajono
+
+3138,8
+
+6870,9
+
+637
+
+109,5
+
+30
+
+3725
+
+8160
+
+916
+
+3844
+
+20
+
+20
+
+Radviliškio rajono
+
+4791,9
+
+10601,7
+
+1519
+
+139,5
+
+98,7
+
+6087
+
+13333
+
+1224
+
+1400
+
+1705
+
+1153
+
+Raseinių rajono
+
+4027,5
+
+8877,3
+
+1332
+
+109,5
+
+35,3
+
+4941
+
+10821
+
+955
+
+1649
+
+952
+
+Rokiškio rajono
+
+3656,1
+
+8207,2
+
+1235
+
+109,5
+
+45,7
+
+4607
+
+10092
+
+416
+
+1430
+
+900
+
+1653
+
+Skuodo rajono
+
+3065,9
+
+6698
+
+937
+
+109,5
+
+8,5
+
+3282
+
+7189
+
+435
+
+50
+
+1971
+
+256
+
+Šakių rajono
+
+4131,2
+
+9191,3
+
+1319
+
+109,5
+
+15
+
+4864
+
+10655
+
+325
+
+250
+
+141
+
+141
+
+Šalčininkų rajono
+
+4466,5
+
+9877,5
+
+666
+
+120
+
+109,5
+
+15,3
+
+4475
+
+9802
+
+0
+
+0
+
+542
+
+137
+
+Šiaulių rajono
+
+5361,2
+
+11750,6
+
+1354
+
+139,5
+
+11
+
+5135
+
+11246
+
+1257
+
+2240
+
+0
+
+Šilalės rajono
+
+3833,9
+
+8392,9
+
+844
+
+109,5
+
+77,9
+
+4389
+
+9614
+
+558
+
+0
+
+989
+
+125
+
+Šilutės rajono
+
+6766,9
+
+14778,3
+
+2634
+
+1530
+
+158,8
+
+43,6
+
+6801
+
+14897
+
+1320
+
+812
+
+515
+
+515
+
+Širvintų rajono
+
+1767,1
+
+3865,9
+
+529
+
+75
+
+2469
+
+5407
+
+435
+
+0
+
+3005
+
+292
+
+Švenčionių rajono
+
+2696,4
+
+6045,7
+
+491
+
+139,5
+
+3489
+
+7643
+
+969
+
+2250
+
+3291
+
+106
+
+Tauragės rajono
+
+4872,8
+
+10998,7
+
+751
+
+158,8
+
+93,6
+
+5981
+
+13102
+
+1019
+
+550
+
+573
+
+162
+
+Telšių rajono
+
+5849,3
+
+12811,5
+
+899
+
+139,5
+
+75,6
+
+6826
+
+14952
+
+0
+
+1911
+
+0
+
+Trakų rajono
+
+2524,1
+
+5641,7
+
+286
+
+109,5
+
+16
+
+4282
+
+9380
+
+0
+
+2094
+
+24
+
+24
+
+Ukmergės rajono
+
+4058,9
+
+9134,6
+
+1198
+
+55
+
+139,5
+
+64,5
+
+5044
+
+11049
+
+0
+
+720
+
+8
+
+8
+
+Utenos rajono
+
+3713,4
+
+8465,2
+
+519
+
+109,5
+
+13
+
+5256
+
+11512
+
+1132
+
+200
+
+1267
+
+514
+
+Varėnos rajono
+
+3015
+
+6660,7
+
+327
+
+109,5
+
+16,9
+
+3218
+
+7049
+
+793
+
+1000
+
+1528
+
+73
+
+Vilkaviškio rajono
+
+4601,3
+
+10401,7
+
+1127
+
+139,5
+
+22,2
+
+5899
+
+12922
+
+754
+
+1471
+
+5770
+
+529
+
+529
+
+Vilniaus rajono
+
+7601,7
+
+17157,9
+
+772
+
+196,3
+
+2,4
+
+9237
+
+20231
+
+2410
+
+0
+
+48
+
+48
+
+Zarasų rajono
+
+2009
+
+4368,2
+
+334
+
+75
+
+26,9
+
+2402
+
+5262
+
+753
+
+2113
+
+3007
+
+42
+
+Elektrėnų
+
+1584,2
+
+3608,1
+
+188
+
+75
+
+0,4
+
+3050
+
+6682
+
+605
+
+2191
+
+2325
+
+304
+
+Kalvarijos
+
+1436,8
+
+3262,2
+
+306
+
+75
+
+27,9
+
+1719
+
+3764
+
+250
+
+0
+
+207
+
+171
+
+Kazlų Rūdos
+
+1265,3
+
+2836
+
+334
+
+75
+
+9,8
+
+1682
+
+3683
+
+217
+
+255
+
+406
+
+314
+
+Pagėgių
+
+1411,8
+
+3120,8
+
+596
+
+50
+
+40,6
+
+2,5
+
+1586
+
+3474
+
+227
+
+900
+
+0
+
+Rietavo
+
+1075,6
+
+2322,8
+
+367
+
+75
+
+54,5
+
+1344
+
+2942
+
+0
+
+0
+
+0
+
+Iš viso:
+
+275682
+
+619950
+
+45000
+
+2465
+
+8223,4
+
+6639,4
+
+359265
+
+786918
+
+1645
+
+64555
+
+97690
+
+5974
+
+77481
+
+14816
+
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
 
 Lietuvos Respublikos
 2003 m. gruodžio 11 d.
 įstatymo Nr. IX-1884
 6 priedėlis
 
-2004 METŲ IŠ SAVIVALDYBIŲ BIUDŽETŲ VALSTYBĖS BIUDŽETUI GRĄŽINAMOS BENDROSIOS DOTACIJOS KOMPENSACIJOS
+2004 METŲ IŠ SAVIVALDYBIŲ
+BIUDŽETŲ VALSTYBĖS BIUDŽETUI
+GRĄŽINAMOS BENDROSIOS DOTACIJOS
+KOMPENSACIJOS
 
 tūkst. Lt
 
- Savivaldybės pavadinimas
- Suma
+Savivaldybės pavadinimas
 
- Palangos miesto
- 19
+Suma
 
- Jonavos rajono
- 151
+iš viso
 
- Kaišiadorių rajono
- 1842
+iš jos gyventojų pajamų mokesčiui kompensuoti
 
- Šilutės rajono
- 3024
+Vilniaus
+  miesto
 
- Pagėgių
- 195
+12056
 
- Iš viso:
- 5231
+12056
 
-______________
+Kauno miesto
 
-Lietuvos Respublikos
-2003 m. gruodžio 11 d.įstatymo Nr. IX-1884
-7 priedėlis
+1035
 
-2004 METŲ PRIVATIZAVIMO FONDO IR REZERVINIO (STABILIZAVIMO) FONDO LĖŠŲ SĄMATOS
+1035
 
-2004 METŲ PRIVATIZAVIMO FONDO LĖŠŲ SĄMATA
+Marijampolės
+
+39
+
+39
+
+Palangos miesto
+
+19
+
+Alytaus rajono
+
+33
+
+33
+
+Jonavos rajono
+
+1083
+
+932
+
+Kaišiadorių rajono
+
+1842
+
+Kauno rajono
+
+121
+
+121
+
+Panevėžio rajono
+
+48
+
+48
+
+Plungės rajono
+
+66
+
+66
+
+Rokiškio rajono
+
+340
+
+340
+
+Šiaulių rajono
+
+47
+
+47
+
+Šilutės rajono
+
+3024
+
+Pagėgių
+
+289
+
+94
+
+Rietavo
+
+5
+
+5
+
+Iš viso:
+
+20047
+
+14816
+
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22,
+Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+                                                                                    Lietuvos
+Respublikos
+                                                                                    2003
+m. gruodžio 11 d.
+                                                                                    įstatymo
+Nr. IX-1884
+                                                                                    7
+priedėlis
+
+2004
+METŲ PRIVATIZAVIMO FONDO IR REZERVINIO (STABILIZAVIMO) FONDO LĖŠŲ SĄMATOS
+
+2004
+METŲ PRIVATIZAVIMO FONDO LĖŠŲ SĄMATA
 
 tūkst. Lt
 
- I. Numatomas lėšų likutis pagal 2004 m. sausio 1 d. būklę
- 55000
+I. Numatomas lėšų likutis pagal
+2004 m. sausio 1 d. būklę                            55000
 
- II. Numatoma Privatizavimo fondo pajamų 2004 metais kartu
+II.
+Numatoma Privatizavimo fondo pajamų 2004 metais kartu
+su lėšų likučiu pagal 2004 m.
+sausio 1 d. būklę                                              455000
 
- su lėšų likučiu pagal 2004 m. sausio 1 d. būklę
- 455000
+iš jų:
+gyventojų santaupoms atkurti ir su tuo
+susijusioms išlaidoms padengti
+(įskaitant tam tikslui rezervuojamas lėšas
+110000 tūkst. litų), taip pat
+Rezerviniam (stabilizavimo) fondui sudaryti                                                  321700
 
- iš jų: gyventojų santaupoms atkurti ir su tuo susijusioms išlaidoms padengti (įskaitant tam tikslui rezervuojamas lėšas 70000 tūkst. litų), taip pat Rezerviniam (stabilizavimo) fondui sudaryti
- 321700
+Lietuvos
+Respublikos Vyriausybės patvirtintoms programoms įgyvendinti,
+Privatizavimo
+komisijos, Valstybės turto fondo funkcijoms atlikti ir
+ekspertams
+už paslaugas sumokėti, taip pat objektams parengti privaizuoti   133300
 
- Lietuvos Respublikos Vyriausybės patvirtintoms programoms įgyvendinti, Privatizavimo komisijos, Valstybės turto fondo funkcijoms atlikti ir ekspertams už paslaugas sumokėti
- 133300
+III.
+Išlaidos
 
- III. Išlaidos
+1.
+Gyventojų santaupoms atkurti ir su tuo susijusioms išlaidoms
 
- 1. Gyventojų santaupoms atkurti ir su tuo susijusioms išlaidoms apmokėti
- 105000
+apmokėti
+                          105000
 
- 2. Rezerviniam (stabilizavimo) fondui sudaryti
- 146700
+2.
+Rezerviniam (stabilizavimo) fondui sudaryti
+106700
 
- 3. Lietuvos Respublikos Vyriausybės patvirtintoms programoms įgyvendinti
- 100000*
+3. Lietuvos Respublikos Vyriausybės patvirtintoms
+programoms
+įgyvendinti                                                                                                      100000*
 
- 4. Privatizavimo komisijos, Valstybės turto fondo funkcijoms atlikti ir ekspertams už paslaugas sumokėti
- 17000
+4. Privatizavimo komisijos, Valstybės turto fondo
+funkcijoms atlikti ir
+ekspertams už paslaugas sumokėti, taip pat objektams
+parengti privaizuoti   17000
 
- 5. Iš viso išlaidų
- 368700
+5.
+Iš viso išlaidų
+          328700
 
- IV. Numatomas lėšų likutis pagal 2005 m. sausio 1 d. būklę
- 86300
+IV.
+Numatomas lėšų likutis pagal 2005 m. sausio 1 d. būklę                          126300
 
-2004 METŲ REZERVINIO (STABILIZAVIMO) FONDO LĖŠŲ SĄMATA
+*
+iš jų 35000 tūkst. litų naudojama pagal atskirą Lietuvos Respublikos
+Vyriausybės sprendimą
 
-tūkst. Lt
+2004 METŲ REZERVINIO
+(STABILIZAVIMO) FONDO LĖŠŲ SĄMATA
 
- I. Numatomas lėšų likutis pagal 2004 m. sausio 1 d. būklę
- 1534000
+                                                                                                            tūkst. Lt
 
- II. Pajamos
- 166700
+I.
+Numatomas lėšų likutis pagal 2004 m. sausio 1 d. būklę                            1534000
 
- iš jų: pajamos iš Privatizavimo fondo
- 146700
+II.
+Pajamos                                                                                                      126700
+iš
+jų:
 
- pajamos iš lėšų investavimo
- 20000
+pajamos
+iš Privatizavimo fondo                                                                      106700
 
- III. Išlaidos
- 55000
+pajamos
+iš lėšų investavimo                                                                            20000
 
- iš jų: pensijų sistemos reformai finansuoti
- 55000
+III.
+Išlaidos                                                                                                     89450
+iš
+jų:
 
- IV. Lėšos valstybės turtiniams įsipareigojimams, susijusiems su valstybės skola, vykdyti (grąžintinai)
- 445000
+pensijų
+sistemos reformai finansuoti                                                               89450
 
- V. Numatomas lėšų likutis pagal 2005 m. sausio 1 d. būklę
- 1200700
+IV.
+Lėšos valstybės turtiniams įsipareigojimams, susijusiems su valstybės
+skola,
+vykdyti (grąžintinai)                                                                             445000
 
-______________
+V.
+Numatomas lėšų likutis pagal 2005 m. sausio 1 d. būklę                           1126250
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
 
 Lietuvos Respublikos
 2003 m. gruodžio 11 d.
 įstatymo Nr. IX-1884
 8 priedėlis
 
-VALSTYBĖS INVESTICIJŲ 2004–2006 METŲ PROGRAMA
+VALSTYBĖS
+INVESTICIJŲ 2004–2006 METŲ PROGRAMA
 (pagal investavimo sritis)
+Lietuvos Respublikos valstybės
+remiamų programų investicijų projektams įgyvendinti 2004–2006 metams
+planuojamos šios Lietuvos Respublikos valstybės biudžeto, Privatizavimo fondo
+lėšos ir paskolos, gaunamos valstybės vardu ir su valstybės garantija (tūkst.
+Lt):
 
- Lietuvos Respublikos valstybės remiamų programų investicijų projektams įgyvendinti 2004–2006 metams planuojamos šios Lietuvos Respublikos valstybės biudžeto, Privatizavimo fondo lėšos ir paskolos, gaunamos valstybės vardu ir su valstybės garantija (tūkst. Lt):
+Sritis
 
- Sritis
- 2004 metams iš viso
- Iš jų
- 2005 metams iš viso
- 2006 metams iš viso
+2004 metams
+   iš viso
 
- valstybės biudžetas
- Privatizavimo fondas
- valstybės vardu gaunamos paskolos*
- paskolos, gauna-mos su valstybės garantija
+Iš jų
 
- Valstybės valdymas
- 134 563
- 125 295
- 9 268
- 0
- 0
- 122 550
- 120 250
+2005 metams
+   iš viso
 
- Krašto apsauga
- 266 692
- 189 212
- 77 480
- 0
- 0
- 199 123
- 213 255
+2006 metams
+   iš viso
 
- Viešoji tvarka
- 52 356
- 52 356
- 0
- 0
- 0
- 52 760
- 56 560
+valstybės
+   biudžetas
 
- Švietimas
- 195 356
- 161683
- 0
- 33 673
- 0
- 176 090
- 179 755
+Privati-zavimo
+   fondas
 
- Sveikatos apsauga
- 126 360
- 98 262
- 0
- 28 098
- 0
- 121 325
- 128 810
+valstybės
+   vardu gauna-mos paskolos*
 
- Socialinė apsauga
- 48 782
- 40 782
- 0
- 8 000
- 0
- 63 350
- 68 010
+paskolos,
+   gauna-mos su valstybės garantija
 
- Aplinkos apsauga
- 241 076
- 210 554
- 2 000
- 28 522
- 0
- 524 850
- 540 310
+Valstybės
+  valdymas
 
- Kultūra
- 62 622
- 62 622
- 0
- 0
- 0
- 60 770
- 68 155
+140 746
 
- Energetika
- 32 204
- 6 676
- 0
- 17 528
- 8 000
- 19 460
- 14 680
+131 478
 
- Žemės ūkis
- 102 308
- 102 308
- 0
- 0
- 0
- 73 452
- 70 043
+9 268
 
- Visuomenės apsauga
- 124 907
- 123 655
- 1 252
- 0
- 0
- 277 335
- 170 900
+0
 
- Transportas ir ryšiai
- 567 036
- 485 173
- 0
- 0
- 81 863
- 723 270
- 689 865
+0
 
- Kita veikla
- 48 934
- 48 934
- 0
- 0
- 0
- 80 083
- 68 533
+122 550
 
- Iš viso
- 2003 196
- 1707 512
- 90 000
- 115 821
- 89 863
- 2494 418
- 2389 126
+120 250
 
- iš jų informacinėms technologijoms
- 178 464
- 175 131
- 3 333
- 0
- 0
- 155 490
- 151 949
+Krašto
+  apsauga
 
- * iš jų 82600 tūkst. litų valstybės vardu gaunamų paskolų, atsižvelgiant į poreikį
+267 292
 
-______________
+189 812
 
-Lietuvos Respublikos
-2003 m. gruodžio 11d. įstatymo Nr. IX-1884
-9 priedėlis
+77 480
 
-2004 METŲ VALSTYBINĖS ĮMONĖS IGNALINOS ATOMINĖS ELEKTRINĖS EKSPLOATAVIMO NUTRAUKIMO FONDO LĖŠŲ SĄMATA
+0
 
-tūkst. Lt
+0
 
- 1.
- Numatomas lėšų likutis valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fonde 2004 m. sausio 1 d.
- 214394
+199 123
 
- 2.
- Numatomos pajamos 2004 metais
- 48000
+213 255
 
- 3.
- Išlaidos:
+Viešoji
+  tvarka
 
- 3.1.
- Valstybės įmonės Ignalinos atominės elektrinės Eksploatacijos nutraukimo tarnybos veiklai užtikrinti
- 5008
+56 365
 
- 3.2.
- Lėšos, skirtos valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo techniniams projektams įgyvendinti
- 51307
+56 365
 
- iš jų:
+0
 
- statybos aikštelėms paruošti
- 1500
+0
 
- senos šiluminės katilinės remontui atlikti
- 2835
+0
 
- patalpoms naujam archyvui paruošti
- 1800
+52 760
 
- šiluminės katilinės ir Visagino miestą jungiančių magistralinių vamzdynų remontui atlikti ir šiluminei izoliacijai pakeisti
- 5277
+56 560
 
- dujotiekiui į katilines nutiesti
- 20000
+Švietimas
 
- Lietuvos šiluminei elektrinei Elektrėnuose modernizuoti ir jos saugumo normoms aplinkos atžvilgiu gerinti
- 19895
+214 112
 
- 3.3.
- Lėšos, skirtos valstybės įmonės Ignalinos atominės elektrinės radioaktyviosioms atliekoms, įskaitant panaudotą branduolinį kurą, tvarkyti
- 970
+176 349
 
- iš jų:
+0
 
- trumpaamžių mažo ir vidutinio aktyvumo radioaktyviųjų atliekų paviršinio kapinyno įrengimo tyrimams atlikti ir rekomendacijoms parengti
- 600
+37 763
 
- integruotai nacionalinei tyrimų programai įgyvendinti, skirtos galimybėms palaidoti panaudotą branduolinį kurą ir ilgaamžes radioaktyviąsias atliekas, susidariusias Lietuvos Respublikoje, įvertinti
- 370
+0
 
- 3.4.
- Kitoms valstybės įmonės Ignalinos atominės elektrinės pirmojo bloko eksploatavimo nutraukimo programos priemonėms vykdyti
- 4000
+176 090
 
- 3.5.
- Iš viso išlaidų
- 61285
+179 755
 
- 4.
- Numatomas lėšų likutis Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fonde 2005 m. sausio 1 d.
- 201109
+Sveikatos
+  apsauga
 
-Remiantis 2003 m. stojimo į Europos Sąjungą sutarties protokolu Nr. 4, 2004–2006 m. laikotarpiu Ignalinos programai numatoma skirti 984 mln. litų (285 mln. eurų). Šią sumą numatoma skirti lygiomis metinėmis dalimis, t. y. 2004 metais turėtų būti skiriama ne mažiau kaip 328 mln. litų (95 mln. eurų).
-______________
+133 778
 
-* iš jų 35000 tūkst. litų naudojama pagal atskirą Lietuvos Respublikos Vyriausybės sprendimą
+105 680
+
+0
+
+28 098
+
+0
+
+121 325
+
+128 810
+
+Socialinė
+  apsauga
+
+52 598
+
+44 598
+
+0
+
+8 000
+
+0
+
+63 350
+
+68 010
+
+Aplinkos
+  apsauga
+
+218 396
+
+187 874
+
+2 000
+
+28 522
+
+0
+
+524 850
+
+540 310
+
+Kultūra
+
+72 552
+
+72 552
+
+0
+
+0
+
+0
+
+60 770
+
+68 155
+
+Energetika
+
+49 969
+
+8 566
+
+0
+
+17 528
+
+23 875
+
+19 460
+
+14 680
+
+Žemės
+  ūkis
+
+110 113
+
+110 113
+
+0
+
+0
+
+0
+
+73 452
+
+70 043
+
+Visuomenės
+  apsauga
+
+128 135
+
+126 883
+
+1 252
+
+0
+
+0
+
+277 335
+
+170 900
+
+Transportas
+  ir ryšiai
+
+591 036
+
+509 173
+
+0
+
+0
+
+81 863
+
+723 270
+
+689 865
+
+Kita
+  veikla
+
+47 968
+
+47 968
+
+0
+
+0
+
+0
+
+80 083
+
+68 533
+
+Iš
+  viso
+
+2 083 060
+
+1 767 411
+
+90 000
+
+119 911
+
+105 738
+
+2 494 418
+
+2 389 126
+
+iš
+  jų informacinėms technologijoms
+
+182 362
+
+179 029
+
+3 333
+
+0
+
+0
+
+155 490
+
+151 949
+
+*
+  iš jų 82600 tūkst. litų valstybės vardu gaunamų paskolų, atsižvelgiant į
+  poreikį
+
+Priedėlio pakeitimai:
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+
+                                                                                    Lietuvos
+Respublikos
+                                                                                    2003
+m. gruodžio 11d.
+                                                                                    įstatymo
+Nr. IX-1884
+                                                                   9
+priedėlis
+
+2004 METŲ
+VALSTYBINĖS ĮMONĖS IGNALINOS ATOMINĖS ELEKTRINĖS EKSPLOATAVIMO NUTRAUKIMO FONDO
+LĖŠŲ SĄMATA
+
+ tūkst. Lt
+
+1.
+
+Numatomas lėšų likutis valstybės įmonės Ignalinos
+  atominės elektrinės eksploatavimo nutraukimo fonde 2004 m. sausio 1 d.
+
+214394
+
+2.
+
+Numatomos pajamos 2004 metais
+
+48000
+
+3.
+
+Išlaidos:
+
+3.1.
+
+Valstybės įmonės Ignalinos atominės elektrinės
+  Eksploatacijos nutraukimo tarnybos veiklai užtikrinti
+
+5008
+
+3.2.
+
+Lėšos, skirtos valstybės įmonės Ignalinos atominės
+  elektrinės eksploatavimo nutraukimo techniniams projektams įgyvendinti
+
+51307
+
+iš jų:
+
+statybos aikštelėms paruošti
+
+1500
+
+senos šiluminės katilinės
+  remontui atlikti
+
+2835
+
+patalpoms naujam archyvui
+  paruošti
+
+1800
+
+šiluminės katilinės ir
+  Visagino miestą jungiančių magistralinių vamzdynų remontui atlikti ir
+  šiluminei izoliacijai pakeisti
+
+5277
+
+dujotiekiui į katilines
+  nutiesti
+
+20000
+
+Lietuvos šiluminei elektrinei
+  Elektrėnuose modernizuoti ir jos saugumo normoms aplinkos atžvilgiu gerinti
+
+19895
+
+3.3.
+
+Lėšos, skirtos valstybės įmonės Ignalinos atominės
+  elektrinės radioaktyviosioms atliekoms, įskaitant panaudotą branduolinį kurą,
+  tvarkyti
+
+970
+
+iš jų:
+
+trumpaamžių mažo ir vidutinio
+  aktyvumo radioaktyviųjų atliekų paviršinio kapinyno įrengimo tyrimams atlikti
+  ir rekomendacijoms parengti
+
+600
+
+integruotai nacionalinei
+  tyrimų programai įgyvendinti, skirtos galimybėms palaidoti panaudotą
+  branduolinį kurą ir ilgaamžes radioaktyviąsias atliekas, susidariusias
+  Lietuvos Respublikoje, įvertinti
+
+370
+
+3.4.
+
+Kitoms valstybės įmonės Ignalinos atominės elektrinės
+  pirmojo bloko eksploatavimo nutraukimo programos priemonėms vykdyti
+
+4000
+
+3.5.
+
+Iš viso išlaidų
+
+61285
+
+4.
+
+Numatomas lėšų likutis Valstybės įmonės Ignalinos
+  atominės elektrinės eksploatavimo nutraukimo fonde 2005 m. sausio 1 d.
+
+201109
+
+Remiantis
+2003 m. stojimo į Europos Sąjungą sutarties protokolu Nr. 4, 2004–2006 m.
+laikotarpiu Ignalinos programai numatoma skirti 984 mln. litų (285 mln. eurų).
+Šią sumą numatoma skirti lygiomis metinėmis dalimis, t. y. 2004 metais turėtų
+būti skiriama ne mažiau kaip 328 mln. litų (95 mln. eurų).
+
+_________________
+
+Pakeitimai:
+
+1.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-2294](../../pakeitimai/2004/IX-2294.md), 2004-06-22, Žin., 2004, Nr. 104-3828 (2004-07-03)
+2004
+METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
+PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMAS
+
+***
+Pabaiga ***
+
+Redagavo:
+Aušrinė Trapinskienė (2004-07-13)
+
+autrap@lrs.lt
