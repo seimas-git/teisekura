@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1994, Nr. 100-2001, i. k. 0941010ISTA000I-712
+
 LIETUVOS RESPUBLIKOS VALSTYBĖS IŽDO Į S T A T Y M A S
 
 1994 m. gruodžio 20 d. Nr. I-712
@@ -33,7 +35,9 @@ Valstybės iždui valdyti finansų ministras steigia Lietuvos Respublikos finans
 
 Finansų ministras patvirtina Valstybės iždo departamento struktūrą ir veiklos nuostatus.
 
-Valstybės iždo departamentui vadovauja Finansų ministerijos sekretorius – departamento direktorius, kurį finansų ministro teikimu skiria, taip pat atleidžia Lietuvos Respublikos Ministras Pirmininkas.
+Valstybės iždo departamentui vadovauja direktorius, kurį skiria ir atleidžia finansų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-153](../../pakeitimai/1997/VIII-153.md), 1997-03-25, Žin., 1997, Nr. 30-709 (1997-04-09), i. k. 0971010ISTAVIII-153
 
 4 straipsnis. Valstybės iždo veiklos užtikrinimas
 
@@ -48,3 +52,10 @@ Valstybės iždas savo funkcijas įgyvendina nuosekliai, vadovaudamasis jo veikl
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-153](../../pakeitimai/1997/VIII-153.md), 1997-03-25, Žin., 1997, Nr. 30-709 (1997-04-09), i. k. 0971010ISTAVIII-153
+Lietuvos Respublikos valstybės iždo įstatymo 3 straipsnio pakeitimo įstatymas
