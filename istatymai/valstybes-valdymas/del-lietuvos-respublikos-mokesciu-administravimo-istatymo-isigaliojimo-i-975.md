@@ -1,6 +1,5 @@
 LIETUVOS RESPUBLIKOS
-ĮSTATYMAS
-
+Į S T A T Y M A S
 DĖL LIETUVOS RESPUBLIKOS MOKESČIŲ ADMINISTRAVIMO ĮSTATYMO ĮSIGALIOJIMO
 
 1995 m. birželio 28 d. Nr. I-975
@@ -26,4 +25,4 @@ Vilnius
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
