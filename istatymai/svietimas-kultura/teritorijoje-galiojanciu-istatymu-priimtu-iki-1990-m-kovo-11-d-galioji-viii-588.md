@@ -15,7 +15,9 @@ Patvirtinti Lietuvos Respublikos teritorijoje galiojančių įstatymų, kurie bu
 
 3) Lietuvos Respublikos civilinį kodeksą, priimtą 1964 m. liepos 7 d., (Žin., 1964, Nr. 19-138) su vėlesniais pakeitimais ir papildymais – iki 2001 m. liepos 1 d.;
 
-4) Lietuvos Respublikos civilinio proceso kodeksą, priimtą 1964 m. liepos 7 d., (Žin., 1964, Nr. 19-139) su vėlesniais pakeitimais ir papildymais – iki 2001 m. liepos 1 d.;
+4) Neteko galios nuo 2001-07-01
+Straipsnio punkto naikinimas:
+[Nr. IX-390](../../pakeitimai/2001/IX-390.md), 2001-06-21, Žin. 2001, Nr. 55-1947 (2001-06-27), i. k. 1011010ISTA00IX-390
 
 5) Lietuvos Respublikos santuokos ir šeimos kodeksą, priimtą 1969 m. liepos 16 d., (Žin., 1969, Nr. 21-186) su vėlesniais pakeitimais ir papildymais – iki 2001 m. liepos 1 d.;
 
@@ -65,3 +67,8 @@ Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-416](../../pakeitimai/2001/IX-416.md), 2001-06-28, Žin., 2001, Nr. 56-1985 (2001-06-30), i. k. 1011010ISTA00IX-416
 Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-390](../../pakeitimai/2001/IX-390.md), 2001-06-21, Žin., 2001, Nr. 55-1947 (2001-06-27), i. k. 1011010ISTA00IX-390
+Lietuvos Respublikos civilinio proceso kodekso pakeitimo ir papildymo įstatymas
