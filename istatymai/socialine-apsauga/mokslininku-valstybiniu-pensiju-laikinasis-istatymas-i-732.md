@@ -13,17 +13,20 @@ Lietuvos Respublikos Seimas, atsižvelgdamas į tai, kad Lietuvoje nėra sukurta
 
 Mokslininkų valstybinės pensijos mokamos iš Lietuvos Respublikos valstybės biudžeto.
 
-3 straipsnis. Mokslininkų valstybinės pensijos skyrimo sąlygos
+3 straipsnis. Mokslininkų valstybinės pensijos skyrimo ir mokėjimo sąlygos
 
 Mokslininkų valstybinė pensija skiriama ir mokama šio įstatymo 1 straipsnyje nurodytiems asmenims, kurie:
 
-1) nedirba pagal darbo sutartį;
+1) sukako Lietuvos Respublikos įstatymų nustatytą senatvės pensijos amžių arba yra pripažinti I ar II grupių invalidais;
 
-2) sukako Lietuvos Respublikos įstatymų nustatytą senatvės pensijos amžių arba yra pripažinti I ar II grupių invalidais;
+2) turi ne mažesnį kaip 10 metų daktaro ar habilituoto daktaro darbo stažą.
 
-3) turi ne mažesnį kaip 10 metų daktaro ar habilituoto daktaro darbo stažą.
+Šio straipsnio 1 dalyje nurodytiems asmenims mokslininkų valstybinė pensija neskiriama, o paskirtoji nemokama tol, kol jie turi pajamų, nuo kurių skaičiuojamos ir mokamos valstybinio socialinio pensijų draudimo įmokos, arba jei jie gauna valstybinio socialinio draudimo ligos (įskaitant ir darbdavio mokamas ligos dienomis), motinystės, motinystės (tėvystės) ar bedarbio pašalpas. Apie draudžiamųjų pajamų turėjimą mokslininkų valstybinių pensijų gavėjai privalo pranešti pensiją jiems mokančiai institucijai per 10 dienų nuo šių pajamų atsiradimo dienos. Jeigu apie šias pajamas laiku nepranešama ir dėl to permokama pensija, permokėtos pensijos dydis išieškomas iš pensijos gavėjo, neapribojant kokiu nors terminu, Valstybinių socialinio draudimo pensijų įstatymo ir kitų įstatymų nustatyta tvarka.
 
 Mokslininkų valstybinė pensija neskiriama, o paskirtosios skyrimas ir mokėjimas panaikinamas asmenims, teismo nuosprendžiu pripažintiems kaltais už tyčinio nusikaltimo padarymą.
+
+Straipsnio pakeitimai:
+[Nr. IX-920](../../pakeitimai/2002/IX-920.md), 2002-05-30, Žin., 2002, Nr. 60-2414 (2002-06-19), i. k. 1021010ISTA00IX-920
 
 4 straipsnis. Daktaro ir habilituoto daktaro stažas
 
@@ -75,3 +78,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-909](../../pakeitimai/1998/VIII-909.md), 1998-10-22, Žin., 1998, Nr. 98-2711 (1998-11-11), i. k. 0981010ISTAVIII-909
 Lietuvos Respublikos mokslininkų valstybinių pensijų laikinojo įstatymo 4, 5, 6 straipsnių papildymo ir pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-920](../../pakeitimai/2002/IX-920.md), 2002-05-30, Žin., 2002, Nr. 60-2414 (2002-06-19), i. k. 1021010ISTA00IX-920
+Lietuvos Respublikos mokslininkų valstybinių pensijų laikinojo įstatymo 3 straipsnio pakeitimo ir papildymo įstatymas
