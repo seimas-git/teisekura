@@ -306,10 +306,11 @@ IV. LIETUVOS RESPUBLIKOS MINISTERIJŲ SĄRAŠAS
 25 straipsnis. Lietuvos Respublikos ministerijos
 
 Respublikoje yra šios ministerijos:
-Ekonomikos ministerija; Energetikos ministerija; Finansų ministerija; Kultūros ir švietimo ministerija; Materialinių išteklių ministerija; Miškų ūkio ministerija; Pramonės ministerija; Prekybos ministerija; Ryšių ministerija; Statybos ir urbanistikos ministerija; Susisiekimo ministerija; Socialinės apsaugos ministerija; Sveikatos apsaugos ministerija; Teisingumo ministerija; Užsienio reikalų ministerija; Vidaus reikalų ministerija; Žemės ūkio ministerija.
+Ekonomikos ministerija; Energetikos ministerija; Finansų ministerija; Kultūros ir švietimo ministerija; Materialinių išteklių ministerija; Miškų ūkio ministerija; Prekybos ministerija; Ryšių ministerija; Statybos ir urbanistikos ministerija; Susisiekimo ministerija; Socialinės apsaugos ministerija; Sveikatos apsaugos ministerija; Teisingumo ministerija; Užsienio reikalų ministerija; Vidaus reikalų ministerija; Žemės ūkio ministerija.
 
 Straipsnio pakeitimai:
 [Nr. I-108](../../pakeitimai/1990/I-108--vyriausybes-istatymas-i-61.md), 1990-04-03, Lietuvos aidas, 1990, Nr. 16-0 (1990-04-06); Žin., 1990, Nr. 11-347 (1990-04-20), i. k. 0901010NUTA000I-108
+[Nr. I-1112](../../pakeitimai/1991/I-1112.md), 1991-02-28, Lietuvos aidas, 1991, Nr. 45-0 (1991-03-05); Žin., 1991, Nr. 8-226 (1991-03-20), i. k. 0911010ISTA00I-1112
 
 V. LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
 DARBO ORGANIZAVIMAS
@@ -417,3 +418,8 @@ Dėl Lietuvos Respublikos Vyriausybės įstatymo 9 straipsnio pakeitimo
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-979](../../pakeitimai/1991/I-979--vyriausybes-istatymas-i-61.md), 1991-01-22, Lietuvos aidas, 1991, Nr. 16-0 (1991-01-23); Žin., 1991, Nr. 4-109 (1991-02-10), i. k. 0911010ISTA000I-979
 Dėl Lietuvos Respublikos Vyriausybės įstatymo pakeitimo ir papildymo
+
+7.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-1112](../../pakeitimai/1991/I-1112.md), 1991-02-28, Lietuvos aidas, 1991, Nr. 45-0 (1991-03-05); Žin., 1991, Nr. 8-226 (1991-03-20), i. k. 0911010ISTA00I-1112
+Dėl Lietuvos Respublikos pramonės ministerijos panaikinimo
