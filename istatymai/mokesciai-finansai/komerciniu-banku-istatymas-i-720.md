@@ -427,13 +427,12 @@ paraiškos gavimo dienos Lietuvos bankas priima sprendimą dėl banko licencijos
 išdavimo ir apie tai raštu praneša pareiškėjui. Jei šio įstatymo 10 straipsnio
 ketvirtosios dalies nustatyta tvarka Lietuvos bankas pareikalavo papildomų
 dokumentų, šešių mėnesių terminas skaičiuojamas nuo tos dienos, kai gauti visi
-sprendimui priimti reikalingi dokumentai ir informacija. Valstybės ir
-savivaldybės institucijos, taip pat įmonės, įstaigos ir organizacijos privalo
-Lietuvos banko prašymu pateikti visą jų turimą informaciją apie banko steigėjus
-ir akcininkus, jų finansinę būklę, veiklą, nustatytus įstatymų ir kitų teisės
-aktų pažeidimus, atliktų patikrinimų ir revizijų išvadas bei kitą informaciją,
-kuri Lietuvos bankui reikalinga priimant sprendimą dėl banko licencijos
-išdavimo.
+sprendimui priimti reikalingi dokumentai ir informacija. Valstybės ir savivaldybės
+institucijos, taip pat įmonės, įstaigos ir organizacijos privalo Lietuvos banko
+prašymu pateikti visą jų turimą informaciją apie banko steigėjus ir akcininkus,
+jų finansinę būklę, veiklą, nustatytus įstatymų ir kitų teisės aktų pažeidimus,
+atliktų patikrinimų ir revizijų išvadas bei kitą informaciją, kuri Lietuvos
+bankui reikalinga priimant sprendimą dėl banko licencijos išdavimo.
             Lietuvos banko sprendimu
 išduodama banko licencija gali būti su apribojimais operacijoms, kurioms bankas
 dar nepasirengęs.
@@ -564,8 +563,8 @@ kad:
 pasirašytos ir apmokėtos;
             2) akcijos išleistos ir
 apmokėtos nepažeidžiant įstatymų ir kitų teisės aktų, taip pat akcininkų
-susirinkimo sprendime, banko statute, akcijų emisijos prospekte (memorandume) bei
-akcijų pasirašymo sutartyse nurodytų sąlygų ir terminų;
+susirinkimo sprendime, banko statute, akcijų emisijos prospekte (memorandume)
+bei akcijų pasirašymo sutartyse nurodytų sąlygų ir terminų;
             3) lėšų už nupirktas akcijas
 kilmė yra legali.
             Bankui draudžiama priimti
@@ -737,8 +736,8 @@ išvardytų banko kapitalo dalių sudarymo ir naudojimo tvarką.
 skirti ekspertą (ekspertų grupę) banko finansinei apskaitai patikrinti ir
 įvertinti.
             Banko tarybos reikalavimu
-banko valdyba ir administracija privalo pateikti dokumentus, susijusius su banko
-veikla.
+banko valdyba ir administracija privalo pateikti dokumentus, susijusius su
+banko veikla.
 Straipsnio
 pakeitimai:
 Nr. IX-164,
@@ -749,9 +748,10 @@ darbo tvarka
             Banko tarybos nariai turi
 lygias teises. Balsavime kiekvienas narys turi vieną balsą. Balsams
 pasiskirsčius po lygiai, lemia pirmininko balsas.
-            Jeigu banko tarybos narys negali
-atvykti į posėdį, savo valią - "už" ar "prieš" balsuojamą
-nutarimą, su kurio projektu jis yra susipažinęs, gali pranešti raštu.
+            Jeigu banko tarybos narys
+negali atvykti į posėdį, savo valią - "už" ar "prieš"
+balsuojamą nutarimą, su kurio projektu jis yra susipažinęs, gali pranešti
+raštu.
             Banko tarybos posėdis yra
 teisėtas, kai jame dalyvauja daugiau kaip pusė jos narių. Nutarimai priimami
 paprasta posėdžio dalyvių balsų dauguma, išskyrus nutarimus dėl banko valdybos
@@ -1169,9 +1169,9 @@ taikoma ir tuo atveju, jei šio straipsnio ketvirtojoje dalyje nurodyto dydžio
 nuostolius nustato Lietuvos bankas ir apie tai praneša banko valdybai.
             Apie šaukiamą visuotinį
 akcininkų susirinkimą ir jo darbotvarkę ne vėliau kaip prieš 30 dienų pranešama
-visiems akcininkams. Dėl akcinio kapitalo sumažinimo bankų statutų pakeitimai
-registruojami Lietuvos Respublikos įstatymų nustatyta tvarka. Akcinis kapitalas
-laikomas sumažintu tik įregistravus statutų pakeitimus.
+visiems akcininkams. Dėl akcinio kapitalo sumažinimo bankų statutų pakeitimai registruojami
+Lietuvos Respublikos įstatymų nustatyta tvarka. Akcinis kapitalas laikomas
+sumažintu tik įregistravus statutų pakeitimus.
             Jeigu bankas yra nemokus,
 banko akcinis kapitalas gali būti didinamas papildomais įnašais už viešai
 platinamas akcijas, kurių pasirašymo sutartyje nurodyta, kad bankas yra
@@ -1398,8 +1398,8 @@ administratorius - tai banko tarybos įgaliojimų sustabdymo ir banko valdybos
 bei administracijos vadovo nušalinimo nuo pareigų laikotarpiui Lietuvos banko
 paskirtas banko valdytojas.
 Laikinasis
-administratorius ir jo padėjėjai yra Lietuvos banko darbuotojai. Jų teisės,
-pareigos ir atsakomybė nustatomos su Lietuvos banku sudarytoje darbo sutartyje.
+administratorius ir jo padėjėjai yra Lietuvos banko darbuotojai. Jų teisės, pareigos
+ir atsakomybė nustatomos su Lietuvos banku sudarytoje darbo sutartyje.
 Laikinasis
 administratorius, įspėjęs raštu prieš 7 kalendorines dienas, turi nutraukti
 darbo sutartį su banko valdybos nariais, banko administracijos vadovu, taip pat
@@ -1538,8 +1538,8 @@ nutartį iškelti banko bankroto bylą ir privalo:
             1) pranešti apie iškeltą
 bylą žinomiems kreditoriams, šio banko bankams korespondentams, rejestro
 tvarkytojui bei viešai paskelbti nurodydamas:
-            teismą, kuriame bus
-nagrinėjama bankroto byla, ir bylos numerį,
+            teismą, kuriame bus nagrinėjama
+bankroto byla, ir bylos numerį,
             bankrutuojančio banko
 rekvizitus,
             terminus, iki kada yra
@@ -1759,9 +1759,9 @@ Nr. IX-193,
 
 53(1) straipsnis. Atlyginimas įkaito turėtojui
 Įkeitimu ir
-(arba) hipoteka užtikrinti kreditoriaus reikalavimai tenkinami pirmiausia iš lėšų,
-gautų pardavus įkeistą banko turtą, arba perduodant įkeistą turtą. Jei įkeistas
-turtas parduodamas už didesnę kainą, negu įkeitimu ir (arba) hipoteka
+(arba) hipoteka užtikrinti kreditoriaus reikalavimai tenkinami pirmiausia iš
+lėšų, gautų pardavus įkeistą banko turtą, arba perduodant įkeistą turtą. Jei
+įkeistas turtas parduodamas už didesnę kainą, negu įkeitimu ir (arba) hipoteka
 užtikrintų reikalavimų suma, šių lėšų skirtumas skiriamas kitų kreditorių
 reikalavimams tenkinti 54 straipsnyje nustatyta tvarka. Įkaito turėtojui
 atsisakius perimti įkeistą turtą ar iki galo nepatenkinus jo įkeitimu
@@ -1786,6 +1786,9 @@ tenkinami valstybės įmonės Indėlių draudimo fondo reikalavimai dėl išlaid
 susijusių su draudimo išmokų banko indėlininkams išmokėjimu, bei Finansų
 ministerijos reikalavimai dėl išlaidų, neviršijančių banko indėlininkams
 išmokėtų indėlių dalinių kompensacijų.
+
+[3 dalies redakcija nuo 2002 m. liepos 1 d.:
+Antrąja eile tenkinami valstybės įmonės Indėlių draudimo fondo reikalavimai dėl išlaidų, susijusių su draudimo išmokų banko indėlininkams ar investuotojams, apibrėžtiems Lietuvos Respublikos komercinių bankų ir finansų maklerio įmonių įsipareigojimų investuotojams draudimo įstatyme, išmokėjimu, bei Finansų ministerijos reikalavimai dėl išlaidų, neviršijančių banko indėlininkams išmokėtų indėlių dalinių kompensacijų.]
 Trečiąja eile
 tenkinami reikalavimai dėl mokesčių ir kitų mokėjimų į biudžetą bei privalomojo
 valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokų, taip
@@ -1797,9 +1800,9 @@ indėlių draudimo įstatymą. Jeigu fizinių asmenų indėliai ar jų dalis buv
 kompensuoti iš Gyventojų indėlių kompensavimo fondo lėšų, tai šia eile
 tenkinamas tik 5000 litų ir išmokėtos kompensacijos sumos skirtumas.
 Penktąja
-eile tenkinami kiti banko kreditorių, išskyrus nurodytus šio straipsnio antrojoje,
-trečiojoje, ketvirtojoje, penktojoje, septintojoje, aštuntojoje ir devintojoje
-dalyse, reikalavimai.
+eile tenkinami kiti banko kreditorių, išskyrus nurodytus šio straipsnio
+antrojoje, trečiojoje, ketvirtojoje, penktojoje, septintojoje, aštuntojoje ir
+devintojoje dalyse, reikalavimai.
 Šeštąja
 eile tenkinami kreditorių (paskolų davėjų) reikalavimai pagal paskolos sutartį,
 jeigu paskolos sutarties šalys susitarė, jog, likviduojant paskolos gavėją,
@@ -1824,6 +1827,7 @@ Nr. VIII-295,
 Nr.
 VIII-1301,
 99.07.07, Žin., 1999, Nr.66-2119 (99.07.30)
+[Nr. IX-722](../../pakeitimai/2002/IX-722.md), 2002-01-22, Žin., 2002, Nr. 13-476 (2002-02-06), įsigalioja nuo 2002-07-01
 
 XI skyrius
 BAIGIAMOSIOS
@@ -1865,11 +1869,12 @@ teisminio nagrinėjimo tvarkos ypatumų" (Žin., 1994, Nr. 59-1154);
 Aukščiausiosios Tarybos nutarimą "Dėl Lietuvos Respublikos komercinių
 (akcinių) bankų įstatymo įsigaliojimo tvarkos" (Žin., 1992, Nr.24-697);
             Lietuvos Respublikos
-Aukščiausiosios Tarybos 1992 m. spalio 6 d. nutarimo Nr.I-2928 "Dėl pavedimo
-Lietuvos Respublikos Vyriausybei spręsti kai kuriuos klausimus" 2 punktą.
+Aukščiausiosios Tarybos 1992 m. spalio 6 d. nutarimo Nr.I-2928 "Dėl
+pavedimo Lietuvos Respublikos Vyriausybei spręsti kai kuriuos klausimus" 2
+punktą.
 
-            Skelbiu šį Lietuvos
-Respublikos Seimo priimtą įstatymą.
+            Skelbiu šį Lietuvos Respublikos
+Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                             ALGIRDAS
 BRAZAUSKAS
@@ -2064,7 +2069,19 @@ bankrutavusiais ir pradėti jų likvidavimo procedūrą, 24 mėnesių likvidavim
 procedūros užbaigimo terminas pradedamas skaičiuoti nuo šio įstatymo
 įsigaliojimo dienos.
 
-*** Pabaiga ***
+22.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-722](../../pakeitimai/2002/IX-722.md), 2002-01-22, Žin., 2002, Nr. 13-476 (2002-02-06)
+KOMERCINIŲ
+BANKŲ ĮSTATYMO 54 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis
+Įstatymas įsigalioja nuo 2002 m. liepos 1 d.
 
-Redagavo: Aušra Petraitienė (2001-07-16)
-                  aupetr@lrs.lt
+***
+Pabaiga ***
+
+Redagavo:
+Aušrinė Trapinskienė (2002-02-07)
+
+autrap@lrs.lt
