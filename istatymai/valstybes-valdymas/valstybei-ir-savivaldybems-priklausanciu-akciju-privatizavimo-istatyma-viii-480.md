@@ -99,7 +99,9 @@ Straipsnio punkto pakeitimai:
 
 2. Privatizavimo komisija yra atskaitinga Seimui.
 
-3. Privatizavimo komisija yra sudaroma iš 13 narių. Privatizavimo komisijos pirmininką ir jos narius skiria ir atleidžia Seimas Vyriausybės teikimu.
+3. Privatizavimo komisija yra sudaroma iš 13 narių. Privatizavimo komisijos pirmininką ir 6 jos narius skiria ir atleidžia Seimas Vyriausybės teikimu. Kitus 6 Privatizavimo komisijos narius skiria ir atleidžia Seimas Seimo narių frakcijų teikimu.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1391](../../pakeitimai/1999/VIII-1391.md), 1999-11-04, Žin., 1999, Nr. 101-2905 (1999-11-26), i. k. 0991010ISTAIII-1391
 
 4. Privatizavimo komisija turi teisę:
 
@@ -561,3 +563,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1360](../../pakeitimai/1999/VIII-1360.md), 1999-10-14, Žin., 1999, Nr. 90-2640 (1999-10-27), i. k. 0991010ISTAIII-1360
 Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 4 ir 13 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1391](../../pakeitimai/1999/VIII-1391.md), 1999-11-04, Žin., 1999, Nr. 101-2905 (1999-11-26), i. k. 0991010ISTAIII-1391
+Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 5 straipsnio pakeitimo įstatymas
