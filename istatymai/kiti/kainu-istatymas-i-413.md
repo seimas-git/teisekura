@@ -1,70 +1,205 @@
+Redaguota: 1995 07 19
+
+     Redaguota: 1995
+07 19
+
+     Pakeitimai:
+     1. 1-261;
+1993.10.05.
+        Žin.,1993,
+Nr.52-1000;
+
+     2. Lietuvos
+Respublikos 1995 07 05
+        Įstatymas
+Nr. 1-1020
+        žin., 1995,
+Nr.59-1480
+        DĖL LIETUVOS
+RESPUBLIKOS KAINŲ
+        ĮSTATYMO 12
+STRAIPSNIO PAKEITIMO
+
 LIETUVOS RESPUBLIKOS
-KAINŲ
+
+K A I N Ų
+
 Į S T A T Y M A S
 
-1990 m. liepos 26 d. Nr. I-413
-Vilnius
+     1 straipsnis.
 
-1 straipsnis.
+     Šis įstatymas
+nusako  kainų  sistemos,  jų  reguliavimo  ir
+kontrolės pagrindus
+Lietuvos Respublikoje.
 
-Šis įstatymas nusako kainų sistemos, jų reguliavimo ir kontrolės pagrindus Lietuvos Respublikoje.
+     2 straipsnis.
 
-2 straipsnis.
+     Lietuvos
+Respublikoje veikia:
+     1) valstybinių
+valdymo organų reguliuojamos kainos;
+     2) rinkos
+kainos.
 
-Lietuvos Respublikoje veikia:
+     3 straipsnis.
 
-1) valstybinių valdymo organų reguliuojamos kainos;
+     Vyriausybė
+vykdo   valstybinį  kainų   reguliavimą   šiomis
+priemonėmis:
+     1) nustatydama
+kai kurių  prekių ar paslaugų aukščiausią ar
+žemiausią kainų lygį
+ar dydį;
+     2)
+deklaruodama  prekių  ir  paslaugų,  įtrauktų  į  atskirą
+Vyriausybės parengtą
+sąrašą, kainas.
 
-2) rinkos kainos.
+     4 straipsnis.
 
-3 straipsnis.
+     Valstybė nustato
+kainas produkcijos ir paslaugų, gaminamų ir
+teikiamų pagal
+valstybinį kontraktą  arba valstybinių  supirkimų
+tvarka.
 
-Vyriausybė vykdo valstybinį kainų reguliavimą šiomis priemonėmis:
+     5 straipsnis.
 
-1) nustatydama kai kurių prekių ar paslaugų aukščiausią ar žemiausią kainų lygį ar dydį;
+     Lietuvos
+Respublikos  Vyriausybė  nustato  akcizo  dydį  bei
+prekių, kurioms jis
+taikomas, sąrašus.
 
-2) deklaruodama prekių ir paslaugų, įtrauktų į atskirą Vyriausybės parengtą sąrašą, kainas.
+     6 straipsnis.
 
-4 straipsnis.
+     Vietos
+savivaldos     organai   įstatymo  nustatyta
+tvarkareguliuoja
+savivaldybės   vietinio    ūkio    įmonėse
+gaminamosprodukcijos
+kainas  ir teikiamų  paslaugų tarifus, jeigu
+jų reguliavimo
+tvarka nenumatyta šio įstatymo 3 straipsnyje.
 
-Valstybė nustato kainas produkcijos ir paslaugų, gaminamų ir teikiamų pagal valstybinį kontraktą arba valstybinių supirkimų tvarka.
+     7 straipsnis.
 
-5 straipsnis.
+     Produkcijai ir
+paslaugoms,  kurioms  netaikoma  valstybinio
+reguliavimo tvarka
+pagal šio įstatymo 3 ir 6 straipsnius, veikia
+rinkos kainos ir
+tarifai.
 
-Lietuvos Respublikos Vyriausybė nustato akcizo dydį bei prekių, kurioms jis taikomas, sąrašus.
+     8 straipsnis.
 
-6 straipsnis.
+     Jeigu rinkos
+kainų  ir   tarifų   dinamika   sukelia  arba
+galisukelti
+ekonomikos    funkcionavimo    sutrikimus,    kurie
+pažeidžiaRespublikos
+ūkio   ir  gyventojų   interesus,  Lietuvos
+RespublikosVyriausybė
+gali  sustabdyti arba apriboti rinkos kainų
+ir tarifų didėjimą
+ne ilgesniam kaip 6 mėnesių laikotarpiui.
 
-Vietos savivaldos organai įstatymo nustatyta tvarka reguliuoja savivaldybės vietinio ūkio įmonėse gaminamos produkcijos kainas ir teikiamų paslaugų tarifus, jeigu jų reguliavimo tvarka nenumatyta šio įstatymo 3 straipsnyje.
+     9 straipsnis.
 
-7 straipsnis.
+     Valstybinė
+kainų kontrolė apima kainų sistemos priežasčių ir
+veiksnių, kurie
+turi įtakos  kainų lygiui  ir jo  pasikeitimams,
+tyrimą, šio įstatymo
+ir kitų norminių kainodaros aktųįgyvendinimą
+ūkinėje veikloje.
 
-Produkcijai ir paslaugoms, kurioms netaikoma valstybinio reguliavimo tvarka pagal šio įstatymo 3 ir 6 straipsnius, veikia rinkos kainos ir tarifai.
+     10 straipsnis.
 
-8 straipsnis.
+     Ūkiniai
+subjektai  privalo  įstatymų  nustatytais  atvejais
+pateikti
+reikalingą   informaciją  valstybės   kainų   kontrolei
+vykdyti.
+     Kainos ir
+tarifai nustatyta tvarka skelbiami viešai.
 
-Jeigu rinkos kainų ir tarifų dinamika sukelia arba gali sukelti ekonomikos funkcionavimo sutrikimus, kurie pažeidžia Respublikos ūkio ir gyventojų interesus, Lietuvos Respublikos Vyriausybė gali sustabdyti arba apriboti rinkos kainų ir tarifų didėjimą ne ilgesniam kaip 6 mėnesių laikotarpiui.
+     11 straipsnis.
 
-9 straipsnis.
+     Už   šio   ir
+kitų   Lietuvos  Respublikos   įstatymų   bei
+Vyriausybės norminių
+aktų kainų formavimo ir kontrolės klausimais
+pažeidimus įstatymų
+nustatyta tvarka  kaltieji asmenys traukiami
+administracinėn
+ar   baudžiamojon   atsakomybėn,   o   ūkiniams
+subjektams taikomos
+ekonominės sankcijos.
+     Baudos,
+skiriamos  vietiniam ūkiui  priklausantiems ūkiniams
+subjektams,
+mokamos  į  savivaldybių  biudžetus.  Visais  kitais
+atvejais - į
+valstybės biudžetą.
 
-Valstybinė kainų kontrolė apima kainų sistemos priežasčių ir veiksnių, kurie turi įtakos kainų lygiui ir jo pasikeitimams, tyrimą, šio įstatymo ir kitų norminių kainodaros aktų įgyvendinimą ūkinėje veikloje.
+          Straipsnio
+pakeitimai:
+          1. 1-261,
+1993.10.05,
+             Žin.,
+1993, Nr.52-1000;
 
-10 straipsnis.
+     12 straipsnis.
 
-Ūkiniai subjektai privalo įstatymų nustatytais atvejais pateikti reikalingą informaciją valstybės kainų kontrolei vykdyti.
+     Šio įstatymo
+ir Lietuvos  Respublikos  Vyriausybės  priimtų
+kainodaros norminių
+dokumentų taikymą bei galiojimą kontroliuoja
+Valstybinė
+konkurencijos ir vartotojų teisių gynimo  tarnyba prie
+Lietuvos Respublikos
+Vyriausybės
 
-Kainos ir tarifai nustatyta tvarka skelbiami viešai.
+          Straipsnio
+pakeitimai:
+          1.1-261,
+1993.10.05,
+            Žin.,
+1993, Nr.52-1000;
+    2. Lietuvos
+Respublikos 1995 07 05
+        Įstatymas
+Nr. 1-1020
+        žin., 1995,
+Nr.59-1480
 
-11 straipsnis.
+     13 straipsnis
 
-Už šio įstatymo ir Lietuvos Respublikos Vyriausybės priimtų kainodaros norminių aktų pažeidimus įstatymo nustatyta tvarka kaltieji asmenys traukiami administracinėn ar baudžiamojon atsakomybėn.
+     Valstybiniai
+valdymo organai, nustatydami prekių ir paslaugų
+kainas bei tarifus,
+privalo juos suderinti su Valstybine kainų ir
+konkurencijos
+tarnyba  prie  Lietuvos  Respublikos  Vyriausybės,
+išskyrus kainas  ir
+tarifus,  kuriuos  nustato  miestų  (rajonų)
+valdybos.
 
-Baudos, skiriamos vietiniam ūkiui priklausantiems ūkiniams subjektams, mokamos į savivaldybių biudžetus. Visais kitais atvejais - į valstybės biudžetą.
-
-12 straipsnis.
-
-Šio įstatymo ir Lietuvos Respublikos Vyriausybės priimtų kainodaros norminių dokumentų taikymą bei galiojimą kontroliuoja Ekonomikos ministerija ir savivaldybės.
+          Straipsnio
+pakeitimai:
+          1. 1-261,
+1993.10.05,
+          Žin.,
+1993, Nr.52-1000;
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                          V. LANDSBERGIS
-______________
+AUKŠČIAUSIOSIOS
+TARYBOS
+PIRMININKAS
+V. LANDSBERGIS
+
+Vilnius, 1990 m.
+liepos 20 d.
+     Nr. I-413
+_
