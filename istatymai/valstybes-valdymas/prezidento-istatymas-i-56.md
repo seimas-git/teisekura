@@ -166,7 +166,7 @@ Išėjusiam iš valstybės tarnybos Respublikos Prezidentui iki gyvos galvos:
 Respublikos Prezidentai laidojami valstybės lėšomis.
 
 LAIKINAI EINANTIS
-RESPUBLIKOS PREZIDENTO PAREIGAS                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTO PAREIGAS                                    ALGIRDAS BRAZAUSKAS
 
 Vilnius, 1993 m. sausio 26 d.
 Nr. I-56
