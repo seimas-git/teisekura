@@ -110,11 +110,12 @@ KOMERCINIŲ SANDORIŲ UŽDRAUDIMAS
 
 10 straipsnis. Komercinių sandorių neleistinumas
 
-1. Gyvo ar mirusio žmogaus audiniai ir organai negali būti civilinių sandorių objektas. Šis reikalavimas netaikomas Lietuvos Respublikos tarptautinėms sutartims dėl pasikeitimo organais transplantacijos tikslams.
+1. Gyvo ar mirusio žmogaus audiniai ir organai negali būti civilinių komercinių sandorių objektas. Audinių ir organų, skirtų transplantacijai, įvežimo iš užsienio ir išvežimo į užsienį tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
-2. Juridiniams ir fiziniams asmenims draudžiama imti užmokestį už žmogaus audinius ar organus.
+2. Sveikatos priežiūros įstaigų išlaidos dėl žmogaus audinių ir organų paėmimo, paruošimo ir transportavimo apmokamos iš Privalomojo sveikatos draudimo fondo biudžeto ar valstybės biudžeto lėšų teisės aktų nustatyta tvarka. Žmogaus audinių ir organų, skirtų transplantacijai, kai jie įvežami iš užsienio ar išvežami į užsienį, paruošimo ir transportavimo išlaidos apmokamos Sveikatos apsaugos ministerijos nustatyta tvarka.
 
-3. Sveikatos priežiūros įstaigų išlaidos dėl žmogaus audinių ar organų paėmimo, paruošimo ir transportavimo apmokamos iš Privalomojo sveikatos draudimo fondo biudžeto ar valstybės biudžeto lėšų teisės aktų nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. VIII-1985](../../pakeitimai/2000/VIII-1985.md), 2000-10-10, Žin., 2000, Nr. 89-2749 (2000-10-25), i. k. 1001010ISTAIII-1985
 
 V SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -137,3 +138,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1484](../../pakeitimai/1999/VIII-1484.md), 1999-12-21, Žin., 2000, Nr. 1-2 (2000-01-05), i. k. 0991010ISTAIII-1484
 Lietuvos Respublikos žmogaus audinių ir organų donorystės ir transplantacijos įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1985](../../pakeitimai/2000/VIII-1985.md), 2000-10-10, Žin., 2000, Nr. 89-2749 (2000-10-25), i. k. 1001010ISTAIII-1985
+Lietuvos Respublikos žmogaus audinių ir organų donorystės ir transplantacijos įstatymo 10 straipsnio pakeitimo įstatymas
