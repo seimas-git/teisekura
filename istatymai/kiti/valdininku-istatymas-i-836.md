@@ -1,24 +1,34 @@
-@D1=19950404;D2=19960530;D3=19960614
+Neoficialus įstatymo tekstas
 
-@D1=19950404;D2=19960530;D3=19960614
+Neoficialus įstatymo
+tekstas
+
 Pakeitimai:
- 1.
- Parlamentas,
-Įstatymas
-{#19960530AA1354 ;}
-Nr. 1-1354, 96.05.30, Žin., 1996, Nr. 55-1292 (96.06.12)
- LIETUVOS
-RESPUBLIKOS VALDININKŲ ĮSTATYMO 16 STRAIPSNIO PAKEITIMO
- ĮSTATYMAS
+
+1.
+Lietuvos Respublikos
+Seimas, Įstatymas
+Nr. 1-1354,
+96.05.30, Žin., 1996, Nr. 55-1292 (96.06.12)
+LIETUVOS RESPUBLIKOS
+VALDININKŲ ĮSTATYMO 16 STRAIPSNIO PAKEITIMO
+ĮSTATYMAS
+
+2.
+Lietuvos Respublikos
+Seimas, Įstatymas
+Nr. 1-1499,
+96.08.20, Žin., 1996, Nr. 82-1968 (96.08.30)
+LIETUVOS RESPUBLIKOS
+VALDININKŲ ĮSTATYMO 16 STRAIPSNIO PAPILDYMO
+ĮSTATYMAS
 
  *** Pabaiga ***
 
-                       LIETUVOS
-RESPUBLIKOS
+LIETUVOS RESPUBLIKOS
 
 V A L D I N I N K Ų
-
-ĮSTATYMAS
+                            ĮSTATYMAS
 
 1995 m. balandžio 4 d. Nr.I-836
 
@@ -74,8 +84,8 @@ profesinius korpusus  (mokytojų, policijos, teisėjų,
 medicinos
 darbuotojų, diplomatų, valdininkų  ir t.t.).
 
-     4 straipsnis. Valstybės
-valdymo tarnyba
+     4 straipsnis.
+Valstybės valdymo tarnyba
 
      Valstybės
 valdymo  tarnyba  yra  pareigų  atlikimas  Seimo,
@@ -132,8 +142,8 @@ Seimo, Prezidento,
 Vyriausybės ir kiti pareigybių sąraše nurodyti
 tarnautojai,
 padedantys   valstybės  politikams   vykdyti   savo
-funkcijas. Šių  valdininkų
-tarnyba  susieta  su  jų  tiesioginių
+funkcijas. Šių
+valdininkų  tarnyba  susieta  su  jų  tiesioginių
 vadovų įgaliojimų
 trukme.
      "B"
@@ -241,8 +251,7 @@ nustatytus, kvalifikacinius reikalavimus.
 
      10 straipsnis.
 Draudimai dirbti valstybės valdymo
-
-tarnyboje
+               tarnyboje
 
      Valstybės
 valdymo tarnyboje negali dirbti:
@@ -272,8 +281,8 @@ atitinkamų institucijų  ar jų  vadovų  įgaliojimų
 laikui.
      "B"
 lygio  valdininkai į  valstybės valdymo tarnybą priimami
-darbo ir kitų
-įstatymų nustatyta tvarka. Šių valdininkų priėmimas
+darbo ir kitų įstatymų
+nustatyta tvarka. Šių valdininkų priėmimas
 galimas tik  viešo
 konkurso  būdu arba  išlaikius kvalifikacinius
 egzaminus. Konkursų
@@ -288,8 +297,8 @@ nustatytą formą.
      12 straipsnis.
 Valstybės valdymo tarnybos pradžia
 
-     Valdininkų tarnyba
-prasideda nuo  jų išrinkimo ar paskyrimo
+     Valdininkų
+tarnyba  prasideda nuo  jų išrinkimo ar paskyrimo
 dienos, jeigu
 įstatyme arba darbo sutartyje nenurodyta kitaip.
 
@@ -315,8 +324,8 @@ privalo:
 Lietuvos Respublikos Konstitucijos ir įstatymų;
      2)  vykdyti
 Vyriausybės  nutarimus,  kitus  teisės  aktus,
-reglamentuojančius
-valdininkų  funkcijas,  jiems  duotas  vadovų
+reglamentuojančius  valdininkų
+funkcijas,  jiems  duotas  vadovų
 užduotis ir
 pavedimus;
      3)   priimti
@@ -371,14 +380,14 @@ prestižui.
      15 straipsnis.
 Valdininkų teisės
 
-     Valdininkai
-turi teisę:
+     Valdininkai turi
+teisę:
      1) atsisakyti
 vykdyti užduotį ar pavedimą, jeigu jų nuomone,
 duota užduotis  ar
 pavedimas  prieštarauja  įstatymui;  apie  tai
-valdininkas praneša  savo
-institucijos  vadovui  ir  vykdo  duotą
+valdininkas praneša
+savo institucijos  vadovui  ir  vykdo  duotą
 užduotį ar  pavedimą
 tik  tuo atveju, jei institucijos vadovas to
 reikalauja raštu,
@@ -417,8 +426,8 @@ patarėjais,
 ekspertais   ar   konsultantais,   eiti   renkamas,
 skiriamas  ar
 turimas pareigas, išskyrus mokslininkų ir pedagogų
-pareigas
-valstybinėse  mokslo ir studijų institucijose, švietimo
+pareigas  valstybinėse
+mokslo ir studijų institucijose, švietimo
 ir  kultūros
 įstaigose bei gydytojų pareigas valstybinėse gydymo
 įstaigose;  taip
@@ -454,6 +463,33 @@ tarnybos tikslams;
 dovanas  už  tarnybos  pareigų  vykdymą, jeigu to
 nenumato
 tarptautinis protokolas.
+     Valdininkams
+nėra   draudžiama  būti  visų  lygių  Seimo,
+Respublikos
+Prezidento,   savivaldybių   tarybų   rinkimų   ir
+referendumų
+organizavimo  komisijų  pirmininkais  ar  nariais ir
+gauti   atlyginimą
+už   šį   darbą.  Rinkimų  arba  referendumų
+organizavimo
+laikotarpiu  valdininkai  pagal sutartis su rinkimų
+arba  referendumų
+komisijomis gali dirbti ir kitą darbą bei už jį
+gauti atlyginimą
+įstatymų nustatyta tvarka.
+     Valdininkams,
+rinkimų  arba  referendumų  komisijų nariams,
+taip  pat
+valdininkams,  dirbantiems  pagal  sutartis su rinkimų
+arba   referendumų
+komisijomis,   netaikomas   šio   straipsnio
+pirmosios  dalies
+6  punkte  numatytas  draudimas  naudoti darbo
+laiką  ne tarnybos
+tikslams, tačiau darbas rinkimų ar referendumo
+komisijoje
+neatleidžia  valdininko  nuo  jo  tiesioginių pareigų
+vykdymo.
 
 * Pastaba:
 Valdininkai,  kurie pagal  16 straipsnio 1 punktą gali
@@ -469,8 +505,10 @@ rugpjūčio 1 dienos.
 
 Straipsnio
 pakeitimai:
-Nr. 1-1354,
-96.05.30, Žin., 1996, Nr. 55-1292 (96.06.12)
+Nr. 1-1354, 96.05.30,
+Žin., 1996, Nr. 55-1292 (96.06.12)
+Nr. 1-1499,
+96.08.20, Žin., 1996, Nr. 82-1968 (96.08.30)
 
      17 straipsnis.
 Valdininkų darbo vertinimas
@@ -528,8 +566,8 @@ taip  pat  už  šio
 įstatymo  14  ir  16  straipsniuose  numatytų
 reikalavimų
 nevykdymą ar pažeidimą institucijos vadovo sprendimu,
-jeigu įstatymai
-nenustato  kitaip,  gali  būti  skiriamos  darbo
+jeigu įstatymai  nenustato
+kitaip,  gali  būti  skiriamos  darbo
 įstatymų
 nustatytos   drausminės  nuobaudos,   laikantis   juose
 numatytos nuobaudų
@@ -539,8 +577,8 @@ skyrimo tvarkos.
 Atsistatydinimas ir atleidimas iš tarnybos
 
 Atsistatydinimas   -    tai   valdininko   raštu   pateiktas
-pareiškimas institucijos
-vadovui atleisti  iš valstybės  valdymo
+pareiškimas
+institucijos  vadovui atleisti  iš valstybės  valdymo
 tarnybos šio
 straipsnio nustatytais atvejais.
      "A"
@@ -605,8 +643,8 @@ Valdininkų darbo užmokestis
 darbo  užmokestį sudaro  tarnybinė alga  ir kitos
 įstatymų nustatytos
 išmokos.
-     Darbo
-užmokestis   mokamas  iš  valstybės  ar  savivaldybių
+     Darbo  užmokestis
+mokamas  iš  valstybės  ar  savivaldybių
 biudžeto lėšų.
      Valdininkų
 darbo užmokestį nustato įstatymas, reguliuojantis
@@ -660,8 +698,8 @@ jo trijų paskutinių
 tarnybinių atlyginimų dydžio kompensacija.
      "B"
 lygio  valdininkai  negali  būti  atleisti  dėl  Seimo,
-Prezidento,
-Vyriausybės, savivaldybės tarybos atsistatydinimo "in
+Prezidento, Vyriausybės,
+savivaldybės tarybos atsistatydinimo "in
 corpore"  ar
 šių  institucijų   politikų  (vadovų)   įgaliojimų
 pasibaigimo ar
@@ -731,8 +769,8 @@ institucijos vadovui, o vadovo sprendimai - teismui.
 skundai   dėl   valdininkų   piktnaudžiavimo   ar
 biurokratizmo
 nagrinėjami Lietuvos Respublikos Seimo kontrolierių
-įstatymo nustatyta  tvarka,
-o  skundai dėl  šių  valdininkų  kitų
+įstatymo nustatyta
+tvarka, o  skundai dėl  šių  valdininkų  kitų
 veiksmų ir sprendimų
 nagrinėjami teisme.
 
