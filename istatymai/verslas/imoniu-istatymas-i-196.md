@@ -1,8 +1,8 @@
-@D1=19900508;D2=19950201;D3=19950526
+@D1=19900508;D2=19950526;D3=19950608
 
-@D1=19900508;D2=19950201;D3=19950526
+@D1=19900508;D2=19950526;D3=19950608
      Redaguota: 1995
-05 26
+06 08
      Pakeitimai:
 
 1.Lietuvos
@@ -188,6 +188,16 @@ Respublikos 1995 05 11
 DĖL LIETUVOS
 RESPUBLIKOS ĮMONIŲ ĮSTATYMO PAKEITIMO
 IR PAPILDYMO
+
+24.Lietuvos
+Respublikos 1995 06 08
+įstatymas Nr.1-932
+Žin., 1995, Nr.
+51-1247
+DĖL LIETUVOS
+RESPUBLIKOS ĮMONIŲ ĮSTATYMO
+13 STRAIPSNIO PAPILDYMO
+
  *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
@@ -268,8 +278,8 @@ laikotarpiui
      4
 straipsnis.Įmonės valdymas
 
-     Įmonės
-valdymo   organų  sistemą,  jų  sudarymo  tvarką  ir
+     Įmonės  valdymo
+organų  sistemą,  jų  sudarymo  tvarką  ir
 kompetenciją
 nustato    atitinkamos   rūšies    įmonių   veiklą
 reglamentuojantis
@@ -298,7 +308,8 @@ pagrįstus  naryste ūkinėje bendrijoje, reguliuoja
 įmonės steigimo
 dokumentai.
 
-II skirsnis
+                           II
+skirsnis
 
 ĮMONIŲ RŪŠYS
 
@@ -309,8 +320,8 @@ straipsnis.Įmonių rūšys ir įmonių junginiai
 Respublikoje gali veikti šios įmonės:
      1)
 individualios (personalinės);
-     2) tikrosios
-ūkinės bendrijos;
+     2) tikrosios ūkinės
+bendrijos;
      3) komanditinės
 (pasitikėjimo) ūkinės bendrijos;
      4) akcinės ir
@@ -320,8 +331,8 @@ uždarosios akcinės bendrovės;
      6) žemės  ūkio
 bendrovės  (veikla reglamentuojama  atskirame
 įstatyme);
-     7)
-kooperatinės   bendrovės   (kooperatyvai).   Jų   veikla
+     7)  kooperatinės
+bendrovės   (kooperatyvai).   Jų   veikla
 reglamentuojama
 atskirame įstatyme.
      Įmonės,  jei
@@ -372,8 +383,8 @@ kodeksas bei kiti
 
      Straipsnio
 pakeitimai:
-     1-529;
-1994.07.05.  Žin., 1994, Nr.55-1047
+     1-529; 1994.07.05.
+Žin., 1994, Nr.55-1047
 
      8
 straipsnis.Tikroji ūkinė bendrija
@@ -585,45 +596,41 @@ pakeitimai:
      1-763, priimtas
 95.01.17.; Žin., 1995, Nr.10-207
 
-     13
-straipsnis.Licenzijų išdavimas
+     13 straipsnis.
+Licenzijų išdavimas
 
      Be Lietuvos
-Vyriausybės ar jos pavedimu kito organo arba
-įstatyme numatyto
-organo išduoto leidimo (licenzijos) draudžiama:
+Vyriausybės ar jos pavedimu kito organo arba įstatyme numatyto organo išduoto
+leidimo (licenzijos)
+draudžiama:
      žvalgyti ir
 eksploatuoti naudingųjų iškasenų telkinius;
-     eksploatuoti
-gamtinius išteklius;
+     eksploatuoti gamtinius
+išteklius;
      taisyti
-sportinius  ir  medžioklinius  graižtvinius  ir
-lygiavamzdžius
-šautuvus,  pneumatinius  šautuvus,  pistoletus
-(revolverius)
-savigynai, arbaletus;
+sportinius ir medžioklinius graižtvinius ir lygiavamzdžius šautuvus,
+pneumatinius šautuvus, pistoletus (revolverius) savigynai, arbaletus;
      užsiimti
 farmacine veikla;
      auginti ir
-realizuoti  kultūras, kuriose yra narkotinių,
-psichotropinių
-stipriai veikiančių ir nuodingųjų medžiagų;
+realizuoti  kultūras,  kuriose  yra  narkotinių, psichotropinių
+stipriai veikiančių
+ir nuodingųjų medžiagų;
      gaminti
 alkoholio produktus;
      užsiimti ar
 vykdyti asmens sveikatos priežiūrą, visuomenės
 sveikatos
 priežiūrą,   teikti  tradicinės   medicinos,  liaudies
-medicinos ir
-nemedicinines sveikatos atgavimo paslaugas;
+medicinos ir nemedicinines
+sveikatos atgavimo paslaugas;
      užsiimti
 veterinarine praktika;
      užsiimti
 teisininko   praktika,  jei   ko  kita   nenustato
 įstatymai;
-     steigti
-mokymo  įstaigas  įmones  ir įstaigas, užsiimančias
-sveikatinimo veikla;
+     steigti mokymo
+įstaigas įmones ir įstaigas, užsiimančias sveikatinimo veikla;
      vykdyti
 geodezinius    topografinius   darbus,    užsiimti
 topografinių,
@@ -679,7 +686,7 @@ pat  rengti   šių  darbų   sąlygas,  programas,
 projektus;
      projektuoti ir
 tiesti valstybės kelius;
-     gaminti,
+      gaminti,
 importuoti  į Lietuvos  Respubliką, eksportuoti iš
 Lietuvos
 Respublikos  narkotines,  psichotropines,  ne  vaistinės
@@ -699,10 +706,12 @@ antspaudus, spaudus, medžioklinius peilius;
 (šaudyklas), medžioklinius šaudymo stendus;
      užsiimti
 transporto  priemonių komisine prekyba, apsauginės-
-gaisrinės
-signalizacijos projektavimu, gamyba, diegimu, montavimu
+gaisrinės signalizacijos
+projektavimu, gamyba, diegimu, montavimu
 ir eksploatavimo
-paslaugomis.
+paslaugomis;
+     konservuoti ir
+restauruoti kultūros vertybes.
      Tik
 valstybinėms  įmonėms ir  specialios paskirties akcinėms
 bendrovėms
@@ -711,11 +720,11 @@ leidžiama:
 realizuoti narkotines  medžiagas,  ne  vaistinės
 paskirties stipriai
 veikiančias ir nuodingąsias medžiagas;
-     gaminti,
+      gaminti,
 importuoti   į  Lietuvos   Respubliką  narkotines
-medžiagas, užsiimti jų
-didmenine prekyba;
-     gaminti
+medžiagas, užsiimti
+jų didmenine prekyba;
+      gaminti
 nedenatūruotą   etilo  alkoholį  bei  alkoholinius
 gėrimus, kuriuose
 tūrinė etilo alkoholio koncentracija viršija 22
@@ -725,7 +734,7 @@ kontrolės įstatymas
 nenustato kitaip;
      gaminti
 ginklus, sprogmenis;
-     gydyti
+      gydyti
 ligonius,  sergančius užkrečiamomis  ligomis, kurios
 yra  nurodytos
 Sveikatos  apsaugos   ministerijos   nustatytame
@@ -742,10 +751,10 @@ išmokėti pinigines pašto perlaidas, teikti pašto
 kasos (žiro   pašto)
 paslaugas  (tik  valstybinė  įmonė "Lietuvos
 paštas");
-     gaminti,
+      gaminti,
 importuoti  į Lietuvos  Respubliką, realizuoti  ne
-vaistinės
-paskirties   stipriai  veikiančias   ir   nuodingąsias
+vaistinės  paskirties
+stipriai  veikiančias   ir   nuodingąsias
 medžiagas.
      Leidimas
 (licenzija) žvalgyti naudingųjų iškasenų telkinius,
@@ -775,7 +784,7 @@ Atsisakymas
 išduoti   licenziją  negali  būti grindžiamas  įmonės
 veiklos
 netikslingumu.
-     Leidimai
+      Leidimai
 (licencijos) gali būti išduodami ir nustatytam, ir
 nenustatytam
 laikotarpiui.   Leidimų   (licencijų),   išduodamų
@@ -787,16 +796,16 @@ leidimuose
 (licencijose),  nustato kiti  įstatymai  ar  valstybės
 organas, išduodantis
 tokius leidimus.
-     Valstybės
-organas,  išdavęs  leidimą  (licenciją)  užsiimti
+     Valstybės  organas,
+išdavęs  leidimą  (licenciją)  užsiimti
 komercine-ūkine
 veikla,  kitų valstybės  organų, kontroliuojančių
 įmonių  vykdomą
 ūkinę,  komercinę,  sveikatingumo  ar  aplinkos
 apsaugos veiklą,
 teikimu privalo jį atšaukti, jeigu:
-     1) įmonės
-veikla kelia  realią grėsmę  ir kenkia  gyventojų
+     1) įmonės  veikla
+kelia  realią grėsmę  ir kenkia  gyventojų
 sveikatai;
      2) įmonės
 veikla daro žalą gamtinei aplinkai;
@@ -817,8 +826,8 @@ tvarkytojui.
 
      Straipsnio
 pakeitimai:
-     1.
-1-448;1990.07.31; Žin., 1990, Nr.23-573
+     1. 1-448;1990.07.31;
+Žin., 1990, Nr.23-573
      2.
 1-1027;1991.01.31; Žin., 1991, Nr.5-128
      3.
@@ -827,8 +836,8 @@ pakeitimai:
 1-2658;1992.06.23; Žin., 1992, Nr.20-590
      5.
 1-3016;1992.10.29; Žin., 1992, Nr.33-1009
-     6.
-1-46;1993.01.14; Žin., 1993, Nr.4-75
+     6. 1-46;1993.01.14;
+Žin., 1993, Nr.4-75
      7.
 1-187;1993.06.17; Žin., 1993, Nr.25-581
      8. 1-367,
@@ -853,6 +862,12 @@ Respublikos 1995 05 11
 Nr.1-888
         Žin., 1995,
 Nr. 44-1074
+     17.Lietuvos
+Respublikos 1995 06 08
+        įstatymas
+Nr.1-932
+        Žin., 1995,
+Nr. 51-1247
 
      14
 straipsnis.Įmonių santykiai su valstybės organais
@@ -882,8 +897,8 @@ rajonu, įmonės
 privalo vykdyti  Lietuvos Respublikos Vyriausybės
 arba vietos
 savivaldybės organo nurodymus.
-     Įmonė gali
-gauti valstybės  centralizuota  tvarka skiriamų
+     Įmonė gali   gauti
+valstybės  centralizuota  tvarka skiriamų
 (parduodamų)
 finansinių,  medžiaginių  ir  kitokių vertybių  už
 valstybės
@@ -910,7 +925,7 @@ komercinę veiklą.
 tikrinimas ir revizija leidžiama tik Lietuvos
 Respublikos įstatymų
 numatytais atvejais.
-     Valstybės
+      Valstybės
 organas,  išdavęs  leidimą  (licenciją)  veiklai,
 kuriai pagal  šio
 įstatymo 13 straipsnį reikalingas toks leidimas
@@ -920,13 +935,6 @@ teisę gauti  iš leidimą  (licenciją)  gavusios
 reikalingą leidime  (licencijoje)  nurodytai
 veiklai
 kontroliuoti.
-
-      Pakeitimai:
-Lietuvos Respublikos
-1995 05 11
-įstatymas Nr.1-888
-Žin., 1995, Nr.
-44-1074
 
      16
 straipsnis.Atsakomybė už įmonių įstatymų pažeidimus
@@ -970,8 +978,8 @@ straipsnis.Įmonės steigimo dokumentai
 
      Įmonės
 steigimo  dokumentai  yra  įmonės  įstatai,  leidimas
-(licenzija)   užsiimti
-tam  tikros   rūšies  ūkine   veikla ir
+(licenzija)
+užsiimti    tam  tikros   rūšies  ūkine   veikla ir
 kvalifikacijos
 atestatas, žemės sklypo suteikimo aktas, jei pagal
 šį  ar   kitus
@@ -997,38 +1005,31 @@ Teisingumo  ministerijos  dokumentus.  Atskirais
 įstatymais  gali
 būti  nustatomi   ir  kiti   įmonės   steigimo
 dokumentai.Įmonės,
-užsiimančios Lietuvos Respublikos  Vyriausybės
-nustatytų  rūšių
-komercine-ūkine  ar kitokia  veikla,  taip  pat
-privalo turėti
-Valstybinės higienos inspekcijos išduotą leidimą -
-higienos pasą. Šio
-leidimo  išdavimo  tvarką ir  sąlygas  nustato
-Sveikatos  apsaugos
-ministerija.  Jeigu  įmonės,   užsiimančios
-komercine-ūkine
-veikla, kuriai reikalingas toks leidimas, neturi
-leidimo,  jos
-atsako
+užsiimančios
+Lietuvos  Respublikos  Vyriausybės  nustatytų  rūšių
+komercine-ūkine  ar
+kitokia  veikla,  taip  pat  privalo  turėti
+Valstybinės higienos
+inspekcijos išduotą leidimą - higienos pasą.
+Šio leidimo išdavimo
+tvarką ir sąlygas nustato Sveikatos apsaugos
+ministerija. Jeigu
+įmonės, užsiimančios  komercine-ūkine veikla,
+kuriai reikalingas
+toks leidimas,  neturi  leidimo,  jos  atsako
 pagal Lietuvos
 Respublikos įstatymus.
      Įmonės
 steigimo  dokumentų turinį ir formą nustato norminiai
-aktai,
-reglamentuojantys atskirų rūšių įmonių steigimą.
+aktai, reglamentuojantys
+atskirų rūšių įmonių steigimą.
 
      Straipsnio
 pakeitimai:
-    1.
+
 1-448;1990.07.31; Žin., 1990, Nr.23-573
-    2. 1-763;
+     1-763;
 1995.01.17.; Žin., 1995, Nr.10-207
-    3. Lietuvos
-Respublikos 1995 05 11
-       įstatymas
-Nr.1-888
-       Žin., 1995,
-Nr. 44-1074
 
      20
 straipsnis.Vietos  savivaldybės leidimas
@@ -1054,8 +1055,8 @@ organas, gavęs visus
      Leidime
 užsiimti   ūkine veikla  gali būti  nurodytas įmonės
 veikimo terminas.
-     Savivaldybės organas
-neleidžia užsiimti ūkine veikla:
+     Savivaldybės
+organas neleidžia užsiimti ūkine veikla:
      1)  jeigu
 įmonės įsteigimas sukeltų realų pavojų ar pakenktų
 gyventojų sveikatai
@@ -1082,27 +1083,19 @@ leidimo  atšaukimą  savivaldybės organas raštu
 praneša
 įmonininkui,   įmonės   administracijai   ir   valstybės
 organams,
-kontroliuojantiems  įmonių  ūkinę  ir  komercinę  bei
-sveikatinimo veiklą.
+kontroliuojantiems įmonių ūkinę ir komercinę bei sveikatinimo veiklą.
      Jeigu
 įmoninkas,  gavęs leidimą užsiimti ūkine veikla, per 1
 metus įmonės
 neįregistruoja, leidimas nustoja galios.
      Savivaldybės
 organo  atsisakymą duoti leidimą arba sprendimą
-atšaukti  leidimą
-užsiimti   ūkine veikla    įmonės   steigėjas
-ne  vėliau  kaip per
-30 dienų  po savivaldybės organo   sprendimo
-įteikimo  dienos
-gali  užginčyti teismine tvarka.
-
-      Pakeitimai:
-Lietuvos Respublikos
-1995 05 11
-įstatymas Nr.1-888
-Žin., 1995, Nr.
-44-1074
+atšaukti   leidimą
+užsiimti   ūkine veikla    įmonės   steigėjas  ne  vėliau  kaip  per  30
+dienų  po
+savivaldybės
+organo   sprendimo  įteikimo  dienos gali  užginčyti
+teismine tvarka.
 
      21
 straipsnis.Įmonės registravimas ir perregistravimas
@@ -1145,8 +1138,7 @@ dokumentų,
 nurodytų   šio  straipsnio  4  dalyje, įteikimo.  Apie
 įmonės
 įregistravimą  rejestro  tvarkytojas skelbia  vietos  ir
-Respublikos
-spaudoje.
+Respublikos spaudoje.
      Tais atvejais,
 kai įmonės (įmonės steigimo sutarties ar jos
 įstatų)
@@ -1155,8 +1147,8 @@ registravimas prilygsta leidimui ją steigti, taikomas šio
 straipsnis.
      Jeigu įmonės
 steigimo  dokumentai  keičiami  ar  papildomi,
-įmonė perregistruojama
-pagal šio  straipsnio reikalavimus. Įmonė
+įmonė
+perregistruojama  pagal šio  straipsnio reikalavimus. Įmonė
 taip pat  turi būti
 perregistruojama, jei  ji įstatymų nustatyta
 tvarka parduodama,
@@ -1211,8 +1203,8 @@ registravimas  prilygsta leidimui  užsiimti ūkine veikla,
 ginčai dėl
 registravimo nagrinėjami  pagal   šio  įstatymo    20
 straipsnį.
-     Šiame
-straipsnyje  išdėstytos taisyklės taikomos taip pat ir
+     Šiame straipsnyje
+išdėstytos taisyklės taikomos taip pat ir
 įmonių
 perregistravimui.
 
