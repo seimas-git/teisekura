@@ -55,7 +55,9 @@ Straipsnio dalies pakeitimai:
 
 1. Įmonė, vadovaudamasi Lietuvos Respublikos įstatymais ir siekdama savo įstatuose suformuluotų tikslų, gali:
 
-1) turėti Lietuvos Respublikoje ir užsienio valstybėse įregistruotų bankų įstaigose savo sąskaitas ir naudoti jose esančias lėšas;
+1) turėti atsiskaitomąją ir valiutinę sąskaitas tik viename iš Lietuvos Respublikoje pasirinktų bankų, taip pat po vieną valiutinę sąskaitą bet kurioje užsienio valstybėje;
+Straipsnio punkto pakeitimai:
+[Nr. I-219](../../pakeitimai/1993/I-219.md), 1993-07-14, Žin., 1993, Nr. 31-710 (1993-07-23), i. k. 0931010ISTA000I-219
 
 2) nustatyti viso turimo valstybinio ir akcinio kapitalo naudojimo kryptis ir būdus;
 
@@ -696,3 +698,8 @@ Dėl Lietuvos Respublikos valstybinių įmonių įstatymo pakeitimo
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-2927](../../pakeitimai/1992/I-2927.md), 1992-10-06, Lietuvos aidas, 1992, Nr. 199-0 (1992-10-10); Žin., 1992, Nr. 30-914 (1992-10-31), i. k. 0921010ISTA00I-2927
 Dėl Lietuvos Respublikos valstybinių įmonių įstatymo kai kurių straipsnių pakeitimo
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-219](../../pakeitimai/1993/I-219.md), 1993-07-14, Žin., 1993, Nr. 31-710 (1993-07-23), i. k. 0931010ISTA000I-219
+Dėl Lietuvos Respublikos valstybinių įmonių įstatymo pakeitimo
