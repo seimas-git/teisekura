@@ -228,9 +228,13 @@ Bendrovės pagrindinis kapitalas sumažinamas:
 
 3) mažėjant pagrindinio kapitalo sudėtinių dalių vertėms;
 
-4) perkainojant turtą (jei jis sumažėjo).
+4) perkainojant turtą (jei jis sumažėjo;
 Papildyta straipsnio punktu:
 [Nr. I-352](../../pakeitimai/1993/I-352.md), 1993-12-23, Žin., 1994, Nr. 1-1 (1994-01-05), i. k. 0931010ISTA000I-352
+
+5) perduodant turtą už įsiskolinimus valstybės ar savivaldybių biudžetams.
+Papildyta straipsnio punktu:
+[Nr. I-1161](../../pakeitimai/1995/I-1161.md), 1995-12-28, Žin., 1996, Nr. 1-5 (1996-01-05), i. k. 0951010ISTA00I-1161
 
 IV S K I R S N I S
 PELNAS IR DIVIDENDAI
@@ -582,3 +586,8 @@ Dėl Lietuvos Respublikos žemės ūkio bendrovių įstatymo pakeitimo ir papild
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-942](../../pakeitimai/1995/I-942.md), 1995-06-13, Žin., 1995, Nr. 53-1297 (1995-06-28), i. k. 0951010ISTA000I-942
 Dėl Lietuvos Respublikos žemės ūkio bendrovių įstatymo pakeitimo
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1161](../../pakeitimai/1995/I-1161.md), 1995-12-28, Žin., 1996, Nr. 1-5 (1996-01-05), i. k. 0951010ISTA00I-1161
+Dėl Lietuvos Respublikos žemės ūkio bendrovių įstatymo 16 straipsnio laikino papildymo
