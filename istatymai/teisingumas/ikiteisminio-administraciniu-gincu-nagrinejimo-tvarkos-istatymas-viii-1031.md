@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1999, Nr. 13-310, i. k. 0991010ISTAIII-1031
+
 LIETUVOS RESPUBLIKOS
 ADMINISTRACINIŲ GINČŲ KOMISIJŲ
 ĮSTATYMAS
@@ -25,19 +27,28 @@ Vilnius
 
 1. Savivaldybės visuomeninė administracinių ginčų komisija sudaroma 3 metams savivaldybės tarybos sprendimu iš 5 narių, iš kurių bent pirmininkas ir sekretorius turi turėti aukštąjį teisinį išsilavinimą. Komisijos narių kandidatūras, iš jų ir pirmininko kandidatūrą, savivaldybės tarybai teikia savivaldybės meras.
 
-2. Apskrities administracinių ginčų komisija sudaroma 4 metams Vyriausybės sprendimu iš 5 narių, turinčių aukštąjį teisinį išsilavinimą. Komisijos narių kandidatūras, iš jų ir pirmininko kandidatūrą, Vyriausybei teikia apskrities viršininkas.
+2. Apskrities administracinių ginčų komisija sudaroma 4 metams iš 5 narių, turinčių aukštąjį teisinį išsilavinimą. Komisijos narius, iš jų komisijos pirmininką ir pirmininko pavaduotoją, skiria Vyriausybė. Komisijos narių, komisijos pirmininko ir pirmininko pavaduotojo kandidatūras Vyriausybei teikia apskrities taryba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1941](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2578 (2000-10-11), i. k. 1001010ISTAIII-1941
 
-3. Komisijos pirmininkas ir nariai turi teisę atsistatydinti. Apskrities viršininkas ir savivaldybės meras motyvuotu teikimu gali siūlyti Vyriausybei ar savivaldybės tarybai atleisti komisijos pirmininką ar narį prieš laiką, o vietoj jų teikti naujas kandidatūras.
+3. Komisijos pirmininkas, pirmininko pavaduotojas ir nariai turi teisę atsistatydinti. Motyvuotu teikimu apskrities taryba gali siūlyti Vyriausybei, o savivaldybės meras – savivaldybės tarybai atleisti atitinkamos komisijos pirmininką, pirmininko pavaduotoją ar narį prieš laiką ir vietoj jų teikti naujas kandidatūras.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1941](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2578 (2000-10-11), i. k. 1001010ISTAIII-1941
 
 4. Siūlyti Vyriausybei ar savivaldybės tarybai pirma laiko atleisti konkrečios apskrities administracinių ginčų komisijos pirmininką ar narį iš pareigų turi teisę ir Vyriausioji administracinių ginčų komisija.
 
-4 straipsnis. Apskrities administracinių ginčų komisijos statusas
+4 straipsnis. Apskrities administracinių ginčų komisijų statusas
 
-1. Apskrities administracinių ginčų komisija yra juridinis asmuo, išlaikomas iš valstybės biudžeto asignavimų, skirtų apskričiai.
+1. Apskrities administracinių ginčų komisijos nariais jų sutikimu gali būti valstybės ar savivaldybių tarnautojai, taip pat šio statuso neturintys asmenys.
 
-2. Komisijos pirmininkas (ar narys) ir sekretorius yra valstybės tarnautojai ir jų darbas komisijoje laikytinas darbu pagrindinėje darbovietėje; kitiems komisijos nariams darbas komisijoje laikytinas darbu nepagrindinėje darbovietėje.
+2. Apskrities administracinių ginčų komisiją aptarnauja apskrities viršininko administracija.
 
-3. Komisijos pirmininko, narių ir sekretoriaus atlyginimus nustato Vyriausybė.
+3. Komisijos technines funkcijas (skundų registravimas, raštvedyba, susirašinėjimas ir kt.) atlieka apskrities viršininko paskirtas administracijos tarnautojas. Jis kartu yra ir atsakingasis komisijos sekretorius.
+
+4. Valstybės ir savivaldybių tarnautojams už darbą komisijoje nemokama, o kitiems komisijos nariams atlyginama Vyriausybės nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1941](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2578 (2000-10-11), i. k. 1001010ISTAIII-1941
 
 5 straipsnis. Savivaldybės ir apskrities administracinių ginčų komisijos kompetencija
 
@@ -57,7 +68,9 @@ Vilnius
 
 2. Už savo darbą savivaldybės visuomeninė administracinių ginčų komisija kartą per metus atsiskaito savivaldybės tarybai, taip pat yra atsakinga savivaldybės merui.
 
-3. Už savo darbą apskrities administracinių ginčų komisija kartą per metus atsiskaito apskrities viršininkui, taip pat yra atsakinga Vyriausiajai administracinių ginčų komisijai.
+3. Už savo darbą apskrities administracinių ginčų komisija kartą per metus atsiskaito apskrities tarybai, taip pat yra atsakinga Vyriausiajai administracinių ginčų komisijai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1941](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2578 (2000-10-11), i. k. 1001010ISTAIII-1941
 
 7 straipsnis. Vyriausiosios administracinių ginčų komisijos sudarymas
 
@@ -146,3 +159,15 @@ Visų administracinių ginčų komisijų sprendimus skųsti administraciniams te
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1930](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2569 (2000-10-11), i. k. 1001010ISTAIII-1930
+Lietuvos Respublikos administracinių ginčų komisijų įstatymo 2, 5, 9, 13, 18, 19 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1941](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2578 (2000-10-11), i. k. 1001010ISTAIII-1941
+Lietuvos Respublikos administracinių ginčų komisijų įstatymo 3, 4, 6 straipsnių pakeitimo ir papildymo įstatymas
