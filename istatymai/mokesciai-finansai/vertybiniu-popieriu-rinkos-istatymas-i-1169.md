@@ -1,21 +1,31 @@
-@D1=19960116;D2=19960423;D3=19960515
+@D1=19960116;D2=19960711;D3=19960812
 
-@D1=19960116;D2=19960423;D3=19960515
+@D1=19960116;D2=19960711;D3=19960812
 Pakeitimai:
  1.
  Parlamentas,
 Įstatymas
-{#96CVAA1303 ;} Nr.
-1-1303, 96.04.23, Žin., 1996, Nr. 41-992 (96.05.08)
+{#19960423AA1303 ;}
+Nr. 1-1303, 96.04.23, Žin., 1996, Nr. 41-992 (96.05.08)
  LIETUVOS
 RESPUBLIKOS VERTYBINIŲ POPIERIŲ VIEŠOSIOS APYVARTOS
  ĮSTATYMO 3
 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 
+ 2.
+ Parlamentas,
+Įstatymas
+{#19960711AA1480 ;}
+Nr. 1-1480, 96.07.11, Žin., 1996, Nr. 71-1713 (96.07.26)
+ LIETUVOS
+RESPUBLIKOS VERTYBINIŲ POPIERIŲ VIEŠOSIOS APYVARTOS
+ ĮSTATYMO 41
+STRAIPSNIO PAPILDYMO LAIKINASIS ĮSTATYMAS
+
  *** Pabaiga ***
 
-  LIETUVOS
-RESPUBLIKOS VERTYBINIŲ POPIERIŲ VIEŠOSIOS APYVARTOS
+  LIETUVOS RESPUBLIKOS
+VERTYBINIŲ POPIERIŲ VIEŠOSIOS APYVARTOS
 
 ĮSTATYMAS
 
@@ -24,8 +34,8 @@ RESPUBLIKOS VERTYBINIŲ POPIERIŲ VIEŠOSIOS APYVARTOS
 Vilnius
 
 PIRMASIS SKIRSNIS
-                      BENDROSIOS
-NUOSTATOS
+
+BENDROSIOS NUOSTATOS
 
      1 straipsnis.
 Įstatymo paskirtis
@@ -36,8 +46,8 @@ atvirai ir
 efektyviai funkcionuoti  vertybinių popierių  rinkai,
 kad būtų
 maksimaliai apsaugoti  visų investitorių  interesai bei
-užtikrinta
-konkurencija tarp šios rinkos dalyvių.
+užtikrinta konkurencija
+tarp šios rinkos dalyvių.
 
      2 straipsnis.
 Įstatyme vartojamos sąvokos
@@ -161,8 +171,8 @@ vertybinių popierių dalis;
 popierių  portfelis - fizinio ar juridinio asmens
 turimų vertybinių
 popierių rinkinys;
-     vertybinių
-popierių  viešoji apyvarta  - vertybinių popierių
+     vertybinių popierių
+viešoji apyvarta  - vertybinių popierių
 siūlymas,
 platinimas  ar  perleidimas  per  vertybinių  popierių
 viešosios apyvartos
@@ -187,8 +197,8 @@ sąžiningai veiklai
 užtikrinti;
      vertybiniai
 popieriai  - serijomis  išleidžiamos finansavimo
-priemonės, patvirtinančios
-dalyvavimą  akciniame  kapitale  arba
+priemonės,
+patvirtinančios  dalyvavimą  akciniame  kapitale  arba
 (ir) teises,
 kylančias iš kreditinių santykių, bei suteikiančios
 teisę gauti
@@ -262,8 +272,7 @@ pakeitimai:
 {#96CVAA1303 ;} Nr.
 1-1303, 96.04.23, Žin., 1996, Nr. 41-992 (96.05.08)
 
-                        ANTRASIS
-SKIRSNIS
+ANTRASIS SKIRSNIS
 
 VERTYBINIŲ POPIERIŲ VIEŠOJI APYVARTA
 
@@ -343,16 +352,16 @@ Respublikos
 popierių komisija pagal iš anksto patvirtintas
 taisykles  gali
 nustatyti  skirtingus  informacijos  atskleidimo
-reikalavimus
-atsižvelgdama  į  emitento  dydį,  veiklos  pobūdį,
+reikalavimus  atsižvelgdama
+į  emitento  dydį,  veiklos  pobūdį,
 išleistų ar
 išleidžiamų vertybinių  popierių rūšį bei vertybinių
 popierių savininkų
 skaičių.
      5.
 Vertybinių   popierių  komisija   per  30   dienų   turi
-išnagrinėti   vertybiniams
-popieriams   registruoti   pateiktus
+išnagrinėti
+vertybiniams   popieriams   registruoti   pateiktus
 dokumentus  ir
 raštu  atsakyti  emitentui.  Vertybinių  popierių
 komisija turi  teisę
@@ -383,8 +392,8 @@ trūkumus, gali
 pateikti dokumentus  iš naujo.  Iš naujo pateikti
 dokumentai
 nagrinėjami   bendra  tvarka.  Sprendimas  atsisakyti
-įregistruoti
-vertybinius popierius gali būti apskųstas teismui.
+įregistruoti vertybinius
+popierius gali būti apskųstas teismui.
 6. Vertybinių
 popierių įregistravimas  patvirtina, kad  emitento
 teikiama
@@ -407,8 +416,8 @@ susipažinti su
 prospektu (memorandumu).  Emitentas turi sudaryti
 sąlygas
 susipažinti   su   vertybinių   popierių   registravimui
-pateiktais
-dokumentais visiems to pageidaujantiems asmenims.
+pateiktais dokumentais
+visiems to pageidaujantiems asmenims.
 
      5 straipsnis.
 Periodinis informacijos atskleidimas
@@ -475,8 +484,8 @@ sąlygas susipažinti
 kiekvienam jo  išleistų vertybinių  popierių
 savininkui su
 visomis šiame straipsnyje numatytomis ataskaitomis,
-o jei  pastarasis  pareikalauja
-raštu,  už  įstatuose  nustatytą
+o jei  pastarasis
+pareikalauja  raštu,  už  įstatuose  nustatytą
 mokestį padaryti jam
 šių ataskaitų kopijas.
      6. Šio
@@ -502,8 +511,8 @@ kurioje prekiaujama
 jo vertybiniais  popieriais, pateikti vadovo
 pasirašytą
 informacinį  pranešimą apie  kiekvieną  esminį  įvykį,
-išskyrus  šio  straipsnio
-antrojoje  dalyje  numatytus  atvejus.
+išskyrus  šio
+straipsnio  antrojoje  dalyje  numatytus  atvejus.
 Informaciniame
 pranešime  turi būti atskleistas įvykio pobūdis ir
 trumpas turinys.
@@ -621,16 +630,16 @@ metu pasikeičia
 prospekte pateikti  duomenys ar  įvyksta esminis
 įvykis,  emitentas
 turi  apie  tai  paskelbti  šio  įstatymo  6
-straipsnyje
-nustatyta  tvarka.  Tokiais  atvejais  asmenys,  jau
+straipsnyje  nustatyta
+tvarka.  Tokiais  atvejais  asmenys,  jau
 pasirašę emitento
 vertybinių popierių,  per 5  dienas nuo naujos
 informacijos
 atskleidimo  turi teisę  jų atsisakyti,  o emitentas
 privalo be jokių
 atskaitymų per 10 dienų grąžinti jų įnašus.
-     4.  Jeigu
-emitentas  ar   jo  vardu  veikiantis  viešosios
+     4.  Jeigu   emitentas
+ar   jo  vardu  veikiantis  viešosios
 apyvartos
 tarpininkas  nesilaiko  šiame  straipsnyje  nustatytos
 pirminės vertybinių
@@ -786,8 +795,8 @@ privalomą
 deklaruoti  ribą, visuose per šį laikotarpį šaukiamuose
 akcininkų
 susirinkimuose.  Be  to,  teismine  tvarka  gali  būti
-panaikinti visi  sprendimai,
-priimti  nuo akcijų paketo įsigijimo
+panaikinti visi
+sprendimai, priimti  nuo akcijų paketo įsigijimo
 iki  teisingos
 informacijos  atskleidimo  momento,  jeigu  šiais
 sprendimais buvo
@@ -797,16 +806,17 @@ ar neturtinės teisės.
 
      10 straipsnis.
 Oficialus pasiūlymas
-     1. Asmenys,
-ketinantys įsigyti emitento vertybinių popierių
+
+     1. Asmenys,  ketinantys
+įsigyti emitento vertybinių popierių
 paketą, gali  tai
 padaryti  oficialaus pasiūlymo  būdu. Oficialus
 pasiūlymas -  tai
 fizinio  ar juridinio  asmens ketinimo  įsigyti
 dalį  ar   visus
 emitento   vertybinius   popierius   paskelbimo
-procedūra.
-Oficialūs   pasiūlymai  įgyvendinami  per  vertybinių
+procedūra.  Oficialūs
+pasiūlymai  įgyvendinami  per  vertybinių
 popierių biržą.
      2. Oficialūs
 pasiūlymai įsigyti atskaitingo emitento akcijų
@@ -817,7 +827,7 @@ kartu su kitais asmenimis, įgyja daugiau kaip 50
 procentų  balsų
 emitento,  išleidusio  vertybinius  popierius  į
 viešąją apyvartą,
-akcininkų  susirinkime  jis  privalo  pateikti
+akcininkų  susirinkime, jis  privalo  pateikti
 oficialų
 pasiūlymą   supirkti  likusias   emitento  akcijas   už
 pasiūlyme  nurodytą
@@ -839,12 +849,13 @@ POPIERIŲ VIEŠOSIOS APYVARTOS TARPININKAI
 
      11 straipsnis.
 Draudimas be licencijos verstis
-                    tarpininkavimo
-viešojoje vertybinių popierių
+
+tarpininkavimo viešojoje vertybinių popierių
 
 apyvartoje veikla ar konsultavimu tiesioginių
 
 investicijų klausimais
+
      1.  Tik
 įmonės,  turinčios  Vertybinių  popierių  komisijos
 išduotą licenciją,
@@ -970,8 +981,8 @@ skirtas operacijoms su vertybiniais popieriais;
 klientų vertybinius popierius;
      6) konsultuoti
 emitentus vertybinių  popierių  emisijos  ir
-investicijų
-pritraukimo klausimais;
+investicijų pritraukimo
+klausimais;
      7) pagal
 susitarimą su  emitentu organizuoti  ir atlikti jo
 vertybinių popierių
@@ -1091,8 +1102,8 @@ straipsnyje
 nustatyta   tvarka  gavusi   licenciją   konsultuoti
 trečiąsias šalis
 investicijų klausimais.  Investicijų valdymo ir
-konsultavimo įmonės išleidžiamos
-akcijos gali būti tik vardinės.
+konsultavimo įmonės
+išleidžiamos akcijos gali būti tik vardinės.
      2. Investicijų
 valdymo ir  konsultavimo įmonė  gali verstis
 šio  įstatymo   11
@@ -1289,8 +1300,8 @@ yra  didesnės   už  šios  komisijos  nustatytą
 maksimumą;
      3)
 pretendento    savininkai   ar    asmenys,   tiesiogiai
-vadovaujantys
-jo    veiklai,   turi   blogą   reputaciją   (yra
+vadovaujantys   jo
+veiklai,   turi   blogą   reputaciją   (yra
 nesąžiningumo  ar
 nuolatinių  finansinės   drausmės   pažeidimų
 įrodymų,  turi
@@ -1365,8 +1376,8 @@ komisija gali
 išduoti generalinę  licenciją, suteikiančią  teisę
 vykdyti  visas
 numatytas  finansų   maklerių  operacijas,  arba
-specializuotą licenciją,
-suteikiančią  teisę  vykdyti  vieną  ar
+specializuotą
+licenciją,  suteikiančią  teisę  vykdyti  vieną  ar
 kelias numatytas
 maklerių operacijas.
      2. Asmuo,
@@ -1397,8 +1408,8 @@ rezultatus gali būti
 mažinama funkcijų, kurias turi teisę atlikti
 makleris,  o  jeigu
 nustatoma,  kad  makleris  visiškai  prarado
-kvalifikaciją, - panaikinama
-jo licencija.
+kvalifikaciją, -
+panaikinama jo licencija.
 
      18 straipsnis.
 Licencijos galiojimo sustabdymas ir
@@ -1437,8 +1448,8 @@ apyvartos tarpininkų
 etikos kodeksą;
      7) nuslėpė
 informaciją apie  teistumą už  šio  įstatymo  16
-straipsnio
-septintosios dalies 5 punkte nurodytas veikas;
+straipsnio septintosios
+dalies 5 punkte nurodytas veikas;
      8) nesilaiko
 šio įstatymo  ar Vertybinių popierių komisijos
 priimtų taisyklių ir
@@ -1495,8 +1506,8 @@ valdymo ir
 konsultavimo įmonės licencijos galiojimas sustabdytas,
 Vertybinių popierių
 komisija turi teisę paskirti administratorių
-jos veiklai
-prižiūrėti. Paskyrus administratorių, įmonės vadovai
+jos veiklai  prižiūrėti.
+Paskyrus administratorių, įmonės vadovai
 ir makleriai  turi
 gauti  jo sutikimą  dėl  kiekvieno  su  įmonės
 veikla susijusio
@@ -1511,8 +1522,8 @@ reorganizuojama
 pagal  atitinkamos rūšies  įmonių likvidavimą  ar
 reorganizavimą
 reglamentuojančius   įstatymus   ir   licencijos
-panaikinimo
-atveju   Vertybinių  popierių  komisijos  nustatytas
+panaikinimo  atveju
+Vertybinių  popierių  komisijos  nustatytas
 klientų
 vertybinių   popierių  ir   pinigų   sąskaitų   tvarkymo
 taisykles.  Apie
@@ -1597,8 +1608,8 @@ popierių komisija.
 Vertybinių   popierių  viešosios   apyvartos  tarpininkų
 asociacija  gali
 nustatyti  pinigines  sankcijas  už  vertybinių
-popierių  viešosios
- apyvartos  tarpininkų   etikos  kodekso  ar
+popierių
+viešosios   apyvartos  tarpininkų   etikos  kodekso  ar
 asociacijos įstatų
 pažeidimus. Apie tokius pažeidimus asociacija
 turi informuoti
@@ -1627,8 +1638,8 @@ pelno įmonė. Jos paskirtis:
 vertybinių popierių paklausą bei pasiūlą;
      2) organizuoti
 prekybą vertybiniais popieriais, jų įtraukimą
-į  prekybos
-sąrašus,  kotiravimą,  saugų  ir  efektyvų  sandorių
+į  prekybos  sąrašus,
+kotiravimą,  saugų  ir  efektyvų  sandorių
 sudarymą bei
 atsiskaitymus;
      3) skatinti
@@ -1709,8 +1720,8 @@ tuo metu
 egzistuojančia rinkos  kaina. Jeigu per vienerius metus
 neatsiranda norinčių
 įsigyti šios akcijos, birža ją išperka pagal
-nominalią vertę.
-Supirktos savos biržos akcijos gali sudaryti ne
+nominalią vertę.  Supirktos
+savos biržos akcijos gali sudaryti ne
 daugiau  kaip   10
 procentų  jos  įstatinio  kapitalo.  Akcijos,
 viršijančios  šią
@@ -1727,8 +1738,8 @@ akciją.
 popierių birža  neturi  teisės  įsigyti  savo
 vardu vertybinių
 popierių, išskyrus atvejus, kai:
-     1) birža
-superka savo akcijas dėl šio straipsnio penktojoje
+     1) birža  superka
+savo akcijas dėl šio straipsnio penktojoje
 dalyje numatytų
 priežasčių;
      2) emitentas,
@@ -1803,8 +1814,8 @@ vertybinių popierių biržoje.
      5. Vertybinių
 popierių biržos  įstatuose turi būti nurodyti
 šie duomenys:
-     1) biržos
-pavadinimas ir buveinės adresas;
+     1) biržos pavadinimas
+ir buveinės adresas;
      2) biržos
 įstatinis kapitalas ir jo struktūra;
      3) prekybos
@@ -1980,8 +1991,8 @@ sustabdyti jo  teisę
 dalyvauti  biržos prekyboje. Tokių pažeidimų
 sąrašas
 pateikiamas   biržos  prekybos   taisyklėse.  Sprendimas
-sustabdyti nario  dalyvavimą
-biržos  prekyboje priimamas 2/3 visų
+sustabdyti nario
+dalyvavimą biržos  prekyboje priimamas 2/3 visų
 biržos valdybos
 narių balsų. Jeigu biržos narys, pažeidęs biržos
 veiklą
@@ -2029,8 +2040,8 @@ narystės sustabdymo
 ar panaikinimo  biržos narys  gali  apskųsti
 teismui.  Skundo
 pateikimas  teismui   nepanaikina   vertybinių
-popierių biržos
-valdybos ar visuotinio susirinkimo sprendimo.
+popierių biržos valdybos
+ar visuotinio susirinkimo sprendimo.
      8. Biržos
 įstatuose gali  būti numatytos  ir  kitos  biržos
 narių teisės bei
@@ -2064,8 +2075,8 @@ patariamuoju balsu.
 
      24 straipsnis.
 Vertybinių popierių biržos įstatinis
-                    kapitalas
-ir rezervai
+
+kapitalas ir rezervai
      1. Biržos
 įstatinis kapitalas formuojamas iš jos steigėjų ir
 narių (akcininkų)
@@ -2120,8 +2131,8 @@ veiklos pajamas gali sudaryti:
 mokestis už biržoje registruojamus sandorius;
      2) metinis
 nario mokestis;
-     3)  vertybinių
-popierių  įtraukimo   į  prekybos   sąrašus
+     3)
+vertybinių   popierių  įtraukimo   į  prekybos   sąrašus
 mokestis;
      4) mokestis už
 vertybinių popierių rinkos dalyvių mokymą;
@@ -2166,8 +2177,8 @@ einamasis ir oficialusis.
 popieriai įtraukiami  į vertybinių  popierių
 biržos einamąjį
 prekybos sąrašą  biržos valdybos sprendimu pagal
-vertybinių
-popierių   emitento  arba   finansų  maklerio  įmonės
+vertybinių  popierių
+emitento  arba   finansų  maklerio  įmonės
 paraišką.  Prie
 paraiškos  turi   būti  pridėti  prospektas  ir
 paskutinis metų
@@ -2197,8 +2208,8 @@ einamajame biržos  prekybos  sąraše,  šios  biržos
 nustatyta tvarka  ir
 numatytu laiku turi pateikti jai informaciją
 apie:
-     1) įstatinio  kapitalo
-pokyčius  (jeigu emitentas yra akcinė
+     1) įstatinio
+kapitalo pokyčius  (jeigu emitentas yra akcinė
 bendrovė);
      2) kotiruojamų
 vertybinių  popierių  nominalios  vertės  ar
@@ -2231,8 +2242,8 @@ oficialųjį prekybos sąrašą. Į šį sąrašą gali būti
 visiškai apmokėti,  be perleidimo teisių apribojimų
 vertybiniai
 popieriai.   Kiti  reikalavimai   nustatomi   biržos
-prekybos taisyklėse,
-tačiau jie  negali būti  mažesni negu šiame
+prekybos
+taisyklėse,  tačiau jie  negali būti  mažesni negu šiame
 įstatyme nustatyti
 atskaitingiems emitentams.
      7.
@@ -2249,8 +2260,8 @@ oficialųjį biržos
 prekybos sąrašą.
      8.
 Vertybinių   popierių  birža  gali  ne  daugiau  kaip  3
-mėnesiams
-sustabdyti   prekybą  oficialiajame   prekybos  sąraše
+mėnesiams  sustabdyti
+prekybą  oficialiajame   prekybos  sąraše
 esančiais
 vertybiniais popieriais, jeigu:
      1) daugiau
@@ -2275,8 +2286,8 @@ tai pranešti
 Vertybinių popierių  komisijai ir  emitentui. Jeigu
 per 3  mėnesius nuo
 prekybos sustabdymo šį sprendimą sąlygojusios
-priežastys nepašalinamos,
-vertybinių popierių  birža turi  teisę
+priežastys
+nepašalinamos,  vertybinių popierių  birža turi  teisę
 išbraukti
 vertybinius popierius iš oficialiojo prekybos sąrašo.
      10. Vertybinių
@@ -2304,8 +2315,8 @@ tvarką nustato
 Vertybinių popierių komisija.
      13. Vertybinių
 popierių biržos valdybos, tarybos, revizijos
-komisijos nariai,
-arbitražo darbuotojai,  taip pat  visi  biržos
+komisijos nariai,  arbitražo
+darbuotojai,  taip pat  visi  biržos
 tarnautojai
 neturi   teisės  be   specialaus   biržos   valdybos
 įgaliojimo
@@ -2329,8 +2340,8 @@ fondas formuojamas
 iš biržoje  prekiaujančių vertybinių popierių
 viešosios apyvartos
 tarpininkų įnašų. Garantinio fondo formavimo
-ir  naudojimo
-taisykles  tvirtina  visuotinis  biržos  akcininkų
+ir  naudojimo  taisykles
+tvirtina  visuotinis  biržos  akcininkų
 susirinkimas.
 Garantinio  fondo  lėšos  negali  būti  naudojamos
 biržos  einamosioms
@@ -2400,8 +2411,8 @@ likviduotojai turi
 perduoti jo įnašui proporcingą biržos rezervų
 dalį.  Kitoms   ne
 pelno   organizacijoms  (įmonėms)  neperduota
-likviduojamos biržos
-rezervų dalis  Vyriausybės nustatyta tvarka
+likviduojamos
+biržos  rezervų dalis  Vyriausybės nustatyta tvarka
 pervedama į
 valstybės biudžetą.
 
@@ -2460,8 +2471,8 @@ viešosios apyvartos
 tarpininkui. Sutartimi,  patvirtinta notaro,
 emitentas  gali
 perduoti  tokių   sąskaitų  tvarkymą  viešosios
-apyvartos
-tarpininkui,  ne vėliau  kaip 10  dienų  iki  perdavimo
+apyvartos tarpininkui,
+ne vėliau  kaip 10  dienų  iki  perdavimo
 informavęs apie  tai
 Vertybinių  popierių komisiją  bei  Centrinį
 depozitoriumą.
@@ -2500,8 +2511,8 @@ apyvartos
 tarpininkai, tvarkantys jo išleistų vardinių vertybinių
 popierių sąskaitas
 pagal sutartis su investitoriais, pateiktų jam
-šių vertybinių  popierių
-savininkų sąrašus. Ši teisė įgyvendinama
+šių vertybinių
+popierių savininkų sąrašus. Ši teisė įgyvendinama
 pateikiant
 paklausimą Centriniam depozitoriumui.
      7. Kiekvienoje
@@ -2572,8 +2583,8 @@ sąskaitų tvarkytojo
 tvarkytojo  vadovai  ir  darbuotojai  privalo
 užtikrinti
 informacijos,    kurią   jie   sužinojo   tvarkydami
-investitorių
-sąskaitas,  konfidencialumą, išskyrus  atvejus,  kai
+investitorių sąskaitas,
+konfidencialumą, išskyrus  atvejus,  kai
 pagal šį  ar kitus
 įstatymus jie  yra įpareigoti  suteikti tokią
 informaciją.
@@ -2706,8 +2717,8 @@ VERTYBINIŲ POPIERIŲ KOMISIJA
 
      30 straipsnis.
 Vertybinių popierių komisija - vertybinių
-                    popierių
-rinkos priežiūros institucija
+
+popierių rinkos priežiūros institucija
      1.
 Vertybinių   popierių  viešąją  apyvartą  reguliuoja  ir
 prižiūri  Lietuvos
@@ -2982,8 +2993,8 @@ fondo, tvirtina
 komisijos pirmininkas.
      7.  Kai
 kuriems  darbams  atlikti  ir  klausimams  spręsti
-komisija  gali   pasitelkti
-ministerijų,   departamentų,   kitų
+komisija  gali
+pasitelkti   ministerijų,   departamentų,   kitų
 valstybinių
 tarnybų,   vietos  savivaldybių,  mokslo  ir  mokymo
 įstaigų,
@@ -3026,8 +3037,8 @@ kaip laikomasi šio įstatymo.
 įstatymų nustatytais atvejais turintis teisę gauti
 iš   Vertybinių
 popierių   komisijos   narių   ar   tarnautojų
-konfidencialią
-informaciją,   privalo  laikytis  šio  straipsnio
+konfidencialią  informaciją,
+privalo  laikytis  šio  straipsnio
 pirmosios, antrosios
 ir trečiosios dalies nuostatų.
 
@@ -3035,8 +3046,8 @@ ir trečiosios dalies nuostatų.
 Įgaliojimų perdavimas
      Vertybinių
 popierių komisija gali priimti sprendimą įgalioti
-komisijos narį  ar tarnautoją
-atlikti bet  kurią savo  funkciją,
+komisijos narį  ar
+tarnautoją  atlikti bet  kurią savo  funkciją,
 išskyrus taisyklių
 priėmimą, pakeitimą, sustabdymą ar panaikinimą
 bei šiame įstatyme
@@ -3066,7 +3077,8 @@ priimtų
 poįstatyminių aktų pažeidimus.
      2.  Atlikdami
 patikrinimą,  Vertybinių  popierių  komisijos
-pareigūnai turi teisę:
+pareigūnai turi
+teisę:
      1) gauti
 paaiškinimus iš  asmenų,  susijusių  su  tiriamais
 pažeidimais;
@@ -3112,8 +3124,8 @@ ATSAKOMYBĖ UŽ ĮSTATYMO PAŽEIDIMUS
      38 straipsnis.
 Įstatymo pažeidimo pasekmės
 
-     1. Ūkio
-subjektai, pažeidę šį įstatymą, privalo:
+     1. Ūkio subjektai,
+pažeidę šį įstatymą, privalo:
      1) vykdyti
 Vertybinių popierių komisijos nurodymus nutraukti
 veiksmus,  atkurti
@@ -3201,8 +3213,8 @@ atsakomybės.
      39 straipsnis.
 Piniginių baudų išieškojimas
 
-     1. Piniginės baudos
-į valstybės biudžetą sumokamos ne vėliau
+     1. Piniginės
+baudos į valstybės biudžetą sumokamos ne vėliau
 kaip per  vieną
 mėnesį  nuo  dienos,  kai  ūkio  subjektas  gavo
 Vertybinių popierių
@@ -3229,8 +3241,8 @@ komisijos sprendimo
 gavimo dienos  gali kreiptis  į  teismą  dėl
 minėto sprendimo
 atšaukimo arba jo pakeitimo.
-     2.  Kreipimasis
-į  teismą  nesustabdo  Vertybinių  popierių
+     2.
+Kreipimasis  į  teismą  nesustabdo  Vertybinių  popierių
 komisijos nurodymų
 ir sprendimų  vykdymo, jei  teismas  nenurodo
 kitaip.
@@ -3239,43 +3251,74 @@ popierių komisijos  sprendimai ir  jų motyvai
 skelbiami viešai.
 
 DEVINTASIS SKIRSNIS
-                     BAIGIAMOSIOS
-NUOSTATOS
+
+BAIGIAMOSIOS NUOSTATOS
 
      41 straipsnis.
 Pereinamasis laikotarpis
 
-     1. Vertybinių
-popierių  komisija  yra  Vertybinių  popierių
-komisijos prie
-Finansų ministerijos  turto,  teisių  ir  pareigų
+     1.  Vertybinių
+popierių  komisija  yra  Vertybinių popierių
+komisijos  prie
+Finansų  ministerijos  turto,  teisių ir pareigų
 perėmėja.
-Vertybinių  popierių komisija prie Finansų ministerijos
-tęsia savo  veiklą
-pagal  Vyriausybės patvirtintus nuostatus, kol
+Vertybinių popierių komisija prie Finansų ministerijos
+tęsia  savo  veiklą
+pagal Vyriausybės patvirtintus nuostatus, kol
 Seimas,
-vadovaudamasis   šio  įstatymo  31  straipsniu,  paskirs
+vadovaudamasis  šio  įstatymo  31  straipsniu,  paskirs
 Vertybinių popierių
 komisijos pirmininką ir narius.
-     2. Lietuvos
-centrinis vertybinių  popierių  depozitoriumas,
+     2.  Lietuvos
+centrinis  vertybinių popierių depozitoriumas,
 įsteigtas
-Vyriausybės  sprendimu, bei vertybinių popierių biržos,
-įregistruotos iki
+Vyriausybės sprendimu, bei vertybinių popierių biržos,
+įregistruotos  iki
 šio įstatymo įsigaliojimo, turi ne vėliau kaip
-per vienerius
-metus,  remdamiesi  šiuo  įstatymu,  priimti  savo
+per  vienerius
+metus,  remdamiesi  šiuo  įstatymu,  priimti savo
 įstatų ir taisyklių
 pataisas.
      3.
-Veikiančių   vertybinių   popierių   biržų   akcininkai,
-neatitinkantys šio
-įstatymo 20  straipsnio  ketvirtosios  dalies
-nuostatų, turi
-teisę toliau  disponuoti savo  akcijomis,  tačiau
-gali jas  perleisti
-tik  asmenims,  kurie  atitinka  nurodytąsias
+Veikiančių   vertybinių   popierių   biržų  akcininkai,
+neatitinkantys  šio
+įstatymo  20  straipsnio ketvirtosios dalies
+nuostatų,  turi
+teisę  toliau  disponuoti savo akcijomis, tačiau
+gali  jas
+perleisti  tik  asmenims,  kurie atitinka nurodytąsias
 nuostatas.
+     4.   Iki
+bus   priimtas  įstatymas,  reglamentuojantis  iš
+valstybės   ir
+savivaldybių  biudžetų  finansuojamų  įstaigų  ir
+organizacijų
+darbuotojų  darbo  apmokėjimą,  Vertybinių popierių
+komisijos
+pirmininkui  mokamas  4  VDU  mėnesinis  atlyginimas.
+Vertybinių
+popierių  komisijos pirmininko pavaduotojui mėnesinis
+atlyginimas
+mokamas   15   procentų,  komisijos  nariams  -  25
+procentais
+mažesnis   negu  komisijos  pirmininkui.  Vertybinių
+popierių  komisijos
+pirmininkui, jo pavaduotojui ir kitiems šios
+komisijos  nariams
+negali  būti  mokami  papildomi  priedai  bei
+premijos.
+Vertybinių    popierių   komisijos   administracijos
+darbuotojų   darbo
+užmokestį   nustato   komisijos  pirmininkas
+vadovaudamasis
+Vyriausybės  nustatyta  Vyriausybės kanceliarijos
+darbuotojų darbo
+apmokėjimo tvarka.
+
+Straipsnio
+pakeitimai:
+{#19960711AA1480 ;}
+Nr. 1-1480, 96.07.11, Žin., 1996, Nr. 71-1713 (96.07.26)
 
      Skelbiu šį
 Lietuvos Respublikos Seimo priimtą įstatymą.
