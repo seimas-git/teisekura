@@ -630,7 +630,9 @@ Straipsnio dalies pakeitimai:
 
 9. Nutraukus bendrovės veiklą, likvidatoriai arba patikėtinis įteikia įmonių rejestro pareigūnui gautų įplaukų ir jų naudojimo apyskaitą ir bendrovės likvidavimo aktą.
 
-10. Likviduotos bendrovės dokumentai perduodami savivaldybei saugoti dešimtį metų. Buvę bendrovės nariai ir jų įpėdiniai turi teisę susipažinti su saugomais dokumentais ir gauti jų nuorašus.
+10. Likviduotos bendrovės ilgo ir laikino saugojimo dokumentai perduodami saugoti vietos savivaldos institucijai. Buvę bendrovės nariai ir jų įpėdiniai turi teisę susipažinti su saugomais dokumentais ir gauti jų nuorašus.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-562](../../pakeitimai/1997/VIII-562.md), 1997-12-09, Žin., 1997, Nr. 117-3002 (1997-12-24), i. k. 0971010ISTAVIII-562
 
 11. Bendrovės likvidavimo procedūros trukmė – ne ilgiau kaip 6 mėnesiai nuo antrojo viešo skelbimo spaudoje apie bendrovės likvidavimą, neskaitant laiko, per kurį nagrinėjami turtiniai ginčai teisme.
 Papildyta straipsnio dalimi:
@@ -710,3 +712,8 @@ Lietuvos Respublikos žemės ūkio bendrovių įstatymo 4, 17, 18, 19, 20, 22, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-379](../../pakeitimai/1997/VIII-379.md), 1997-07-02, Žin., 1997, Nr. 69-1740 (1997-07-23), i. k. 0971010ISTAVIII-379
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo 29 ir 33 straipsnių papildymo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-562](../../pakeitimai/1997/VIII-562.md), 1997-12-09, Žin., 1997, Nr. 117-3002 (1997-12-24), i. k. 0971010ISTAVIII-562
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo 33 straipsnio pakeitimo įstatymas
