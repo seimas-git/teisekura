@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1996, Nr. 39-961; Žin. 1996, Nr.45-0, i. k. 0961010ISTA00I-1274
+
 LIETUVOS RESPUBLIKOS
 KOMERCINIO ARBITRAŽO
 Į S T A T Y M A S
@@ -135,7 +137,9 @@ Teismas, gavęs ieškininį pareiškimą klausimu, dėl kurio šalys yra sudariu
 
 1. Arbitražui negali būti perduoti ginčai, kylantys iš konstitucinių, darbo, šeimos, administracinių teisinių santykių, taip pat ginčai, susiję su konkurencija, patentais, prekių ir paslaugų ženklais, bankrotu, bei ginčai, kylantys iš vartojimo sutarčių.
 
-2. Arbitražui negali būti perduoti ginčai, jeigu viena iš šalių yra valstybės ar savivaldybės įmonė, taip pat valstybės ar savivaldybės įstaiga ar organizacija, jeigu tokiam susitarimui nebuvo gautas išankstinis šios įmonės, įstaigos ar organizacijos steigėjo sutikimas.
+2. Arbitražui negali būti perduoti ginčai, jeigu viena iš šalių yra valstybės ar savivaldybės įmonė, taip pat valstybės ar savivaldybės įstaiga ar organizacija, išskyrus Lietuvos banką, jeigu tokiam susitarimui nebuvo gautas išankstinis šios įmonės, įstaigos ar organizacijos steigėjo sutikimas.
+Straipsnio dalies pakeitimai:
+[Nr. IX-210](../../pakeitimai/2001/IX-210.md), 2001-03-13, Žin., 2001, Nr. 28-894 (2001-03-30), i. k. 1011010ISTA00IX-210
 
 3. Lietuvos Respublikos Vyriausybė ar jos įgaliota valstybės institucija bendra tvarka gali sudaryti arbitražinį susitarimą dėl ginčų, susijusių su Vyriausybės ar jos įgaliotos valstybės institucijos sudarytomis komercinėmis ir ūkinėmis sutartimis.
 
@@ -475,3 +479,10 @@ Tarpininkavimo sprendimai, priimti norint sureguliuoti ginčą ikiarbitražinio 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-210](../../pakeitimai/2001/IX-210.md), 2001-03-13, Žin., 2001, Nr. 28-894 (2001-03-30), i. k. 1011010ISTA00IX-210
+Lietuvos Respublikos komercinio arbitražo įstatymo 11 straipsnio papildymo įstatymas
