@@ -120,4 +120,4 @@ Konfiskuotos kontroliuojamosios prekės realizuojamos Lietuvos Respublikos Vyria
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
