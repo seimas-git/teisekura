@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 26-0; Žin. 1991, Nr.5-130, i. k. 0911010ISTA00I-1029
+
 LIETUVOS RESPUBLIKOS
 LAIKINASIS MUITŲ TARIFŲ
 Į S T A T Y M A S
@@ -90,7 +92,11 @@ V. ATLEIDIMAS NUO MUITŲ MOKĖJIMO
 
 4) prekės ir kitos vertybės, kurios gabenant pateks į Lietuvos Respubliką kaip humanitarinė pagalba, įforminta atitinkamais dokumentais;
 
-5) vertybės, kurios laikinai įvežamos į Lietuvos Respubliką ir išvežamos ir įvežamos, jų neapdirbus arba neperdirbus.
+5) vertybės, kurios laikinai įvežamos į Lietuvos Respubliką ir išvežamos ir įvežamos, jų neapdirbus arba neperdirbus;
+
+6) kompensacinė technika invalidams.
+Papildyta punktu:
+[Nr. I-2046](../../pakeitimai/1991/I-2046.md), 1991-11-28, Lietuvos aidas, 1991, Nr. 251-0 (1991-12-17); Žin., 1991, Nr. 36-971 (1991-12-31), i. k. 0911010ISTA00I-2046
 
 VI. MUITŲ GRĄŽINIMAS, IŠIEŠKOJIMAS, APMOKESTINIMAS IR
 ATSAKOMYBĖ UŽ MUITŲ MOKESČIŲ NESUMOKĖJIMĄ
@@ -113,3 +119,10 @@ PIRMININKAS                                                                     
 
 Vilnius, 1991 m. sausio 31 d.
 Nr. I-1029
+
+Pakeitimai:
+
+1.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-2046](../../pakeitimai/1991/I-2046.md), 1991-11-28, Lietuvos aidas, 1991, Nr. 251-0 (1991-12-17); Žin., 1991, Nr. 36-971 (1991-12-31), i. k. 0911010ISTA00I-2046
+Dėl Lietuvos Respublikos laikinojo muitų tarifų įstatymo papildymo
