@@ -41,6 +41,30 @@ METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
 BIUDŽETUS
 NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
 
+4.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+I-697, 94.12.13, Žin., 1994, Nr.99-1962 (94.12.23)
+DĖL
+LIETUVOS RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS
+1994
+METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
+BIUDŽETUS
+NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
+
+5.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+I-717, 94.12.20, Žin., 1994, Nr.99-1963 (94.12.23)
+DĖL
+LIETUVOS RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS
+1994
+METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
+BIUDŽETUS
+NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
+
 ***
 Pabaiga ***
 
@@ -52,8 +76,7 @@ LIETUVOS RESPUBLIKOS
 
 Vilnius
 
-      DĖL
-LIETUVOS RESPUBLIKOS 1994 METŲ VALSTYBĖS BIUDŽETO
+DĖL LIETUVOS RESPUBLIKOS 1994 METŲ VALSTYBĖS BIUDŽETO
 
 IR ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS
 
@@ -110,7 +133,7 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS
 PREZIDENTAS                       ALGIRDAS BRAZAUSKAS
 
-   Lietuvos Respublikos
+           Lietuvos Respublikos
 
 1993 m. gruodžio 23 d.
 
@@ -120,14 +143,14 @@ PREZIDENTAS                       ALGIRDAS BRAZAUSKAS
 
 LIETUVOS RESPUBLIKOS 1994 METŲ
 
-              VALSTYBĖS BIUDŽETAS
+VALSTYBĖS BIUDŽETAS
 
 _________________________________________________________________
 
 Pajamos                       tūkst. Lt
 _________________________________________________________________
 
-MOKESTINĖS PAJAMOS
+    MOKESTINĖS PAJAMOS
 
 Fizinių
 asmenų pajamų mokestis                             539261
@@ -136,7 +159,7 @@ asmenų pelno mokestis                            547494
 Pridėtosios
 vertės mokestis                                969309
 Akcizai
-                 301700
+                         301700
 Tarptautinės
 prekybos ir sandėrių mokesčiai                180000
 Kiti
@@ -179,7 +202,7 @@ pajamos už monetų kaldinimą ir
 
 Lietuvos banko pelno likutis                      60000
 
-įplaukos iš ūkiui suteiktų paskolų                 3303
+   įplaukos iš ūkiui suteiktų paskolų                 3303
 
 kitos pajamos                                     37055
 
@@ -187,8 +210,7 @@ __________________________________________________
 
 Iš viso pajamų                   2782322
 
-                         I
-Š L A I D O S
+I Š L A I D O S
 
 (tūkst. Lt)
 _________________________________________________________________
@@ -203,7 +225,7 @@ pavadinimas                        išlaidos       prast
 
 osios
 
-                               išlaidos
+                                       išlaidos
 
 _______________
 
@@ -211,7 +233,7 @@ iš viso   iš jų
 
 darbo
 
-                      užmo-
+                              užmo-
 
 kestis
 _________________________________________________________________
@@ -222,7 +244,7 @@ Respublikos Seimas        30427     19783     6359 10644
 
 iš jų - Baltijos Asamblėja    200       200
 Seimo
-kontrolieriai                192       192       269
+kontrolieriai                192       10        7    182
 Konstitucinis
 Teismas              1957      1846      738  111
 Aplinkos
@@ -236,7 +258,7 @@ Respublikos Vyriausybės
 kanceliarija
 10609     9850,5   2420 758,5
 
-I. Ministerijos
+    I. Ministerijos
 
 Ekonomikos
 ministerija             3146      3085      1267 61
@@ -363,7 +385,7 @@ Energetikos ministerijos reguliavimo sritis
 Lietuvos
 valstybinė energetikos
 sistema
-107440    96000          11440
+     107440    96000          11440
 Valstybinė
 įmonė "Lietuvos kuras"  100                      100
 Dujų
@@ -437,7 +459,7 @@ valdyba                      1267      1267
 Lietuvos
 valstybinė upių
 laivininkystė
-  89        89
+             89        89
 Klaipėdos
 valstybinė įmonė
 "Smiltynės
@@ -471,7 +493,8 @@ europinio standarto
 geležinkelio
 direkcija             114       64        44   50
 
-Žemės ūkio ministerijos
+     Žemės
+ūkio ministerijos
 
 reguliavimo sritis
 
@@ -486,7 +509,7 @@ perdirbimo
 Kauno
 valstybinis pieno
 kombinatas
-                       500                      500
+500                      500
 Obelių
 valstybinė rapsų
 aliejaus
@@ -547,8 +570,8 @@ valstybinė gamykla
 117       117
 
 Valstybinės veterinarijos tarnybos
-
-reguliavimo sritis
+     reguliavimo
+sritis
 
 Ukmergės
 valstybinis biofabrikas   350                      350
@@ -574,7 +597,7 @@ prokuratūra ir
 teritorinės
 prokuratūros           16785     14445     8275 2340
 Teismai
-24842     23051    11296 1791
+          24842     22351    10796 2491
 Valstybinis
 arbitražas             72        72        51
 
@@ -587,7 +610,7 @@ generalinė direkcija
 prie
 Lietuvos Respublikos
 Vyriausybės
- 3478      3419      1499 59
+            3478      3419      1499 59
 Technikos
 biblioteka               2180      2162      485  18
 Valstybės
@@ -673,7 +696,7 @@ išlaidos               7040      7040
 Lėšos
 restitucijos aktui
 įgyvendinti
-2000                     2000
+ 2000                     2000
 Butų
 statyba politiniams kaliniams
 ir
@@ -731,6 +754,10 @@ Nr.
 I-574, 94.07.20, Žin., 1994, Nr.59-1160 (94.08.03)
 Nr.
 I-683, 94.12.07, Žin., 1994, Nr.96-1878 (94.12.14)
+Nr.
+I-697, 94.12.13, Žin., 1994, Nr.99-1962 (94.12.23)
+Nr.
+I-717, 94.12.20, Žin., 1994, Nr.99-1963 (94.12.23)
 
 Lietuvos Respublikos
 
@@ -837,7 +864,7 @@ Rokiškio
 Skuodo
 100            100                 5013
 Šakių
-   100            100                 7936
+100            100                 7936
 Šalčininkų
 100            100                 7781
 Šiaulių
@@ -879,27 +906,27 @@ Lietuvos Respublikos
 
 įstatymo Nr.I-349
 
-3 priedėlis
+           3 priedėlis
 
 ASIGNAVIMAI MELIORACIJOS IR GAMTOSAUGOS OBJEKTAMS
 
 FINANSUOTI, NUMATYTI ATSKAITYMŲ Į SAVIVALDYBIŲ
 
-       BIUDŽETUS NORMATYVUOSE
+BIUDŽETUS NORMATYVUOSE
 
 (tūkst.Lt)
 
-Melioracijai        Gamtos apsaugos
+                         Melioracijai        Gamtos apsaugos
 
 objektams
 
 Miestai
 Vilnius
-                                40850
+40850
 Alytus
 6332
 Kaunas
-41912
+                                        41912
 Klaipėda
 9850
 Neringa
@@ -909,7 +936,7 @@ Palanga
 Panevėžys
 550
 Šiauliai
-8190
+            8190
 
 Rajonai
 Akmenės
@@ -939,13 +966,13 @@ Kelmės
 Klaipėdos
 2300           350
 Kretingos
-                         2100           125
+2100           125
 Kupiškio
 2050
 Lazdijų
 1350
 Marijampolės
-2150           4000
+          2150           4000
 Mažeikių
 1650
 Molėtų
@@ -965,7 +992,7 @@ Radviliškio
 Raseinių
 2700           40
 Rokiškio
-3500
+             3500
 Skuodo
 1900           490
 Šakių
@@ -987,11 +1014,11 @@ Tauragės
 Telšių
 2200
 Trakų
-950
+                           950
 Ukmergės
 2050           1100
 Utenos
-              1800           3000
+1800           3000
 Varėnos
 1100           600
 Vilkaviškio
@@ -1001,6 +1028,6 @@ Vilniaus
 Zarasų
 2150           4276
 
-                    ________________________________________
+________________________________________
 
 Iš viso   100000         150000
