@@ -1,0 +1,111 @@
+LIETUVOS RESPUBLIKOS
+Į S T A T Y M A S
+DĖL BUVUSIOS SAVANORIŠKOSIOS DRAUGIJOS ARMIJAI, AVIACIJAI IR LAIVYNUI REMTI TURTO TOLESNIO NAUDOJIMO
+
+1995 m. vasario 23 d. Nr. I-815
+Vilnius
+
+1 straipsnis.
+
+Pakeisti Lietuvos Respublikos Aukščiausiosios Tarybos nutarimo „Dėl Lietuvos Respublikos savanoriškosios draugijos armijai, aviacijai ir laivynui remti turto“ (Žin., 1990, Nr. 33-802) 1 punktą – antrąjį sakinį išdėstyti taip: „Buvusios Savanoriškosios draugijos armijai, aviacijai ir laivynui remti turtą, jeigu jis nepriskirtas savivaldybių nuosavybėn, perduoti valdyti ir naudotis Lietuvos techninio sporto draugijai, Lietuvos aeroklubui, Vilniaus technikos universitetui ir kitoms valstybės institucijoms.“
+
+2 straipsnis.
+
+Lietuvos Respublikos Vyriausybė nustatyta tvarka paskirsto buvusios Savanoriškosios draugijos armijai, aviacijai ir laivynui remti turtą šio įstatymo 1 straipsnyje nurodytoms institucijoms ir organizacijoms pagal 1, 2 ir 3 priedėlius.
+
+Lietuvos Respublikos Vyriausybė nustato tvarką ir sudaro su šio įstatymo 1 straipsnyje nurodytomis institucijomis ir organizacijomis turto panaudos sutartis bei kontroliuoja, kaip laikomasi sutarties sąlygų.
+
+3 straipsnis.
+
+Pasiūlyti Lietuvos Respublikos Vyriausybei pripažinti netekusiais galios Lietuvos Respublikos Vyriausybės nutarimus ir potvarkius, prieštaraujančius Lietuvos Respublikos Aukščiausiosios Tarybos 1990 m. lapkričio 15 d. nutarimui Nr. I-787 ir šiam įstatymui.
+
+4 straipsnis.
+
+Pasiūlyti Lietuvos Respublikos Vyriausybei kartu su šio įstatymo 1 straipsnyje nurodytomis institucijomis ir organizacijomis nustatyta tvarka iki 1995 m. gegužės 1 d. atlikti buvusios Savanoriškosios draugijos armijai, aviacijai ir laivynui remti turto, koks jis dabar yra, perdavimą pagal 1990 m. spalio 1 d. inventorizacinius dokumentus ir priskirti tiesioginei pastatų ir statinių paskirčiai reikalingus žemės plotus bei nustatyti jų ribas.
+
+5 straipsnis.
+
+Įpareigoti Lietuvos Respublikos valstybės kontrolės departamentą kontroliuoti, kaip vykdomas šis įstatymas ir užtikrinti, kad buvusios Savanoriškosios draugijos armijai, aviacijai ir laivynui remti turtas būtų perduotas Lietuvos techninio sporto draugijai, Lietuvos aeroklubui, Vilniaus technikos universitetui ir kitoms valstybės institucijoms.
+
+Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
+
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+______________
+
+Lietuvos Respublikos
+995 m. vasario 23 d.
+įstatymo Nr. I-815
+1 PRIEDĖLIS
+
+LIETUVOS TECHNINIO SPORTO DRAUGIJAI PERDUODAMAS TURTAS
+
+Perduoti Lietuvos techninio sporto draugijai buvusios Savanoriškosios draugijos armijai, aviacijai ir laivynui remti (SDAALR) organizacijoms priklausiusį turtą:
+
+1) techniniam sportui plėtoti ir vaikų bei jaunimo techninės kūrybos sąlygoms sudaryti perduoti Palangos techninio mokymo namus, Materialinio-techninio tiekimo įmonę prie buvusios SDAALR CK, Povandeninių darbų grupę su buvusios Vilniaus prieplaukos pastatais ir teritorija bei turtą, priklausiusį šioms buvusios SDAALR organizacijoms:
+Akmenės, Anykščių, Biržų, Klaipėdos, Kupiškio, Palangos, Plungės, Prienų, Radviliškio, Rokiškio, Skuodo, Šalčininkų, Šiaulių, Šilutės, Tauragės, Trakų, Ukmergės, Utenos, Varėnos, Vilkaviškio sportiniams-techniniams klubams;
+Kelmės, Klaipėdos, Kretingos, Mažeikių rajonų, Kauno miesto Lenino, Panemunės rajonų, Vilniaus miesto sportiniams-techniniams klubams;
+Respublikiniam sportiniam-techniniam jūrų ir Klaipėdos miesto jūrų klubams;
+Respublikiniam sportiniam-techniniam klubui;
+Respublikiniam ir Panevėžio miesto šaudymo klubui, Respublikiniam radijo klubui;
+specializuotoms Vilniaus miesto ir Panevėžio rajono vaikų-jaunimo technikos sporto mokykloms;
+SDAALR CK karinių-techninių sporto šakų aukštojo sportinio meistriškumo mokyklai (išskyrus aviamodeliavimo sekcijos turtą, kuris perduodamas Lietuvos aeroklubui);
+Druskininkų, Klaipėdos, Vilniaus miestų, Ignalinos, Palangos, Raseinių, Šilalės, Zarasų SDAALR komitetams;
+
+2) vairuotojų mokymo sistemai atkurti ir tolesnei jos plėtrai perduoti turtą, priklausiusį šioms SDAALR organizacijoms:
+Kauno, Klaipėdos, Marijampolės, Panevėžio, Vilniaus vairuotojų, Alytaus, Šiaulių, Vilniaus jungtinėms technikos ir Kauno radijo mokykloms;
+
+3) mokiniams apgyvendinti kursų metu ir sportininkams apgyvendinti varžybų ir treniruočių metu perduoti:
+Alytaus miesto „Signalo“, Kauno miesto „Vairo“, Klaipėdos miesto „Jūragio“, Šiaulių miesto „Salduvės“ viešbučius.
+______________
+
+Lietuvos Respublikos
+1995 m. vasario 23 d.
+Įstatymo Nr. I-818
+2 PRIEDĖLIS
+
+BUVUSIOS SAVANORIŠKOSIOS DRAUGIJOS ARMIJAI, AVIACIJAI IR LAIVYNUI REMTI AEROKLUBŲ SU JŲ NEKILNOJAMUOJU TURTU IR KITOMIS MATERIALINĖMIS VERTYBĖMIS, PERDUODAMŲ LIETUVOS AEROKLUBUI,
+S Ą R A Š A S
+
+Lietuvos aeroklubas (Vilnius, Sporto g. 34)
+Vilniaus kardodromas (Vilnius, Rasų g. 48a, yra Lietuvos aeroklubo balanse)
+Alytaus aeroklubas
+Akmenės aeroklubas
+Biržų aeroklubas
+Jurbarko aeroklubas
+Kauno aeroklubas
+Kauno kardodromas
+Kauno parašiutinio sporto klubas
+Kauno aviacijos sporto klubas
+Klaipėdos aeroklubas
+Klaipėdos sklandymo klubas
+Marijampolės aeroklubas
+Mažeikių aeroklubas
+Panevėžio aeroklubas
+Rokiškio aeroklubas
+Šiaulių aeroklubas
+Telšių aeroklubas
+Vilniaus aeroklubas (Paluknė)
+Zarasų aeroklubas
+Žurnalas „Lietuvos sparnai“
+Valstybinės įmonės „Saulėtekis“ gamybos baras
+Savanoriškiosios krašto apsaugos tarnybos sistemai priklausantys Vilniaus Dariaus ir Girėno aeroklubas, Šilutės aeroklubas.
+______________
+
+Lietuvos Respublikos
+1995 m. vasario 23 d.
+įstatymo Nr. I-815
+3 PRIEDĖLIS
+
+LIETUVOS RESPUBLIKOS VALSTYBĖS INSTITUCIJOMS IR SAVIVALDYBĖMS PERDUODAMAS TURTAS
+
+Perduoti Lietuvos Respublikos valstybės institucijoms ir savivaldybėms Vilniaus gamybinį kombinatą (Krivių g. 48), Vilniaus siuvimo gamybinį kombinatą (Basanavičiaus g. 15), Šalčininkų gamybinį kombinatą, Prienų aviacijos sporto technikos gamyklą bei turtą, priklausiusį šioms buvusios Savanoriškosios draugijos armijai ir aviacijai ir laivynui remti (SDAALR) organizacijoms:
+Vilniaus miesto Lenino, Spalio, Tarybų, Naujosios Vilnios rajonų, Kauno miesto, Kauno miesto Lenino, K.Požėlos, Panemunės rajonų, Šiaulių, Panevėžio, Alytaus, Marijampolės, Neringos miestų SDAALR komitetams;
+Akmenės, Anykščių, Biržų, Jonavos, Joniškio, Jurbarko, Kaišiadorių, Kauno, Kėdainių, Kelmės, Klaipėdos, Kretingos, Kupiškio, Lazdijų, Mažeikių, Molėtų, Pakruojo, Panevėžio, Pasvalio, Plungės, Prienų, Radviliškio, Rokiškio, Skuodo, Šakių, Šalčininkų, Švenčionių, Šilutės, Širvintų, Šiaulių, Tauragės, Telšių, Trakų, Ukmergės, Utenos, Varėnos, Vilkaviškio, Vilniaus rajonų SDAALR komitetams;
+Prienų aviasporto klubui;
+Respublikiniam tarnybinės šunininkystės klubui;
+Klaipėdos šaudymo klubui;
+Kauno, Klaipėdos ir Panevėžio miestų tarnybinės šunininkystės klubams;
+Kauno politechnikos instituto, Kauno rajono techninio sporto klubams;
+Šiaulių miesto radijo sporto klubui;
+Anykščių rajono auto-motoklubui, Vilniaus miesto vandens sporto, Naujosios Vilnios vaikų sporto, Alytaus rajono Daugų vaikų sporto, Jonavos miesto kulkinio šaudymo vaikų-jaunimo sporto techninos, Kauno miesto specializuotai vandens sporto vaikų-jaunimo, Kauno miesto vaikų-jaunimo radijo sporto technikos, Kauno miesto motosporto technikos, Klaipėdos miesto vandens sporto technikos, Rietavo miesto vaikų-jaunimo sporto technikos, Šiaulių miesto vaikų-jaunimo auto-mototechnikos sporto mokykloms.
+______________
