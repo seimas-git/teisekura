@@ -1,9 +1,9 @@
-Redaguota: 1995 07 19
+Redaguota: 1996 03 14
 
-Redaguota: 1995 07
-19
+Redaguota: 1996 03
+14
 g
-  Pakeitimai:
+Pakeitimai:
 
 1.Lietuvos
 Respublikos 1995 04 04
@@ -36,12 +36,22 @@ RESPUBLIKOS VIETOS SAVIVALDOS
   ĮSTATYMO 19
 SRAIPSNIO PAPILDYMO
 
-                      LIETUVOS
-RESPUBLIKOS
+4.Lietuvos
+Respublikos 1996 03 14
+  Įstatymas
+Nr.1-1227
+  Žin., 1996,
+Nr.33-804
+  LIETUVOS
+RESPUBLIKOS VIETOS SAVIVALDOS
+  ĮSTATYMO 29
+STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
+LIETUVOS RESPUBLIKOS
 
 VIETOS SAVIVALDOS
 
-ĮSTATYMAS
+                            ĮSTATYMAS
 
 1994 m. liepos 7 d. Nr.I-533
 
@@ -49,8 +59,7 @@ Vilnius
 
 I skyrius
 
-                      BENDROSIOS
-NUOSTATOS
+BENDROSIOS NUOSTATOS
 
      1 straipsnis.
 Vietos savivaldos samprata ir įstatymo
@@ -86,8 +95,8 @@ Konstitucija, šis ir kiti įstatymai, tarybų statutai.
 įstatymas   nustato   bendrą   savivaldos   institucijų
 organizavimo ir
 veiklos tvarką.
-     Jeigu savivaldybei
-deleguojamos kitokios  valstybės valdymo
+     Jeigu
+savivaldybei  deleguojamos kitokios  valstybės valdymo
 ar administravimo
 funkcijos  arba  to  reikia  jos  išskirtiniam
 statusui
@@ -121,8 +130,8 @@ savarankiškumo.
      3 straipsnis.
 Savivaldos teritorinis pagrindas
 
-     Savivaldos
-teisė  laiduojama įstatymo  numatytiems valstybės
+     Savivaldos teisė
+laiduojama įstatymo  numatytiems valstybės
 teritorijos
 administraciniams vienetams.
 
@@ -322,8 +331,8 @@ atstovų  ir
 gyventojų  dalyvavimo  tarybos  posėdžiuose  tvarką
 nustato tarybos
 statutas.
-     Tarybos posėdžiuose
-svarstomi tik  tie klausimai, dėl kurių
+     Tarybos
+posėdžiuose  svarstomi tik  tie klausimai, dėl kurių
 tarybos  statuto
 nustatyta  tvarka   yra   pateikti   sprendimų
 projektai.
@@ -340,8 +349,8 @@ Tarybos komitetai
 
      Tarybos
 komitetai - tai tarybos organai, sudaromi klausimams
-preliminariai
-nagrinėti,   rengti  ir   teikti  tarybai,  merui,
+preliminariai  nagrinėti,
+rengti  ir   teikti  tarybai,  merui,
 valdybai bei
 kontroliuoti, kaip  laikomasi įstatymų  ir  vykdomi
 tarybos, mero,
@@ -377,22 +386,22 @@ Meras, mero pavaduotojas
 įgaliojimų  laikui  iš  tarybos  narių  renka
 savivaldybės merą ir
 mero siūlymu - mero pavaduotoją. Meras, mero
-pavaduotojas
-renkami  slaptu balsavimu.  Meras, mero pavaduotojas
+pavaduotojas renkami
+ slaptu balsavimu.  Meras, mero pavaduotojas
 laikomi išrinktais,
 jeigu už  jų kandidatūras  balsavo nustatyto
 viso tarybos narių
 skaičiaus dauguma.
-     Už savarankiškosios
-kompetencijos įgaliojimų vykdymą meras,
+     Už
+savarankiškosios  kompetencijos įgaliojimų vykdymą meras,
 mero pavaduotojas
 yra atsakingi ir atskaitingi tarybai.
      Meras,  mero
 pavaduotojas  yra   tiesiogiai  atsakingi  už
 valstybės
 deleguotų   įgaliojimų  vykdymą.   Jei   meras,   mero
-pavaduotojas  nevykdo
-arba  blogai  vykdo  valstybės  deleguotus
+pavaduotojas
+nevykdo  arba  blogai  vykdo  valstybės  deleguotus
 įgaliojimus,
 Vyriausybė   apie  tai  praneša  tarybai,  o  šiuos
 pareigūnus įspėja
@@ -411,14 +420,14 @@ Vyriausybė kreipiasi į Seimą dėl tiesioginio valdymo
      Meras, mero
 pavaduotojas taip  pat netenka savo įgaliojimų,
 jeigu:
-     l)
-įsigalioja   teismo   nuosprendis   dėl   jų   padarytų
+     l)   įsigalioja
+teismo   nuosprendis   dėl   jų   padarytų
 nusikaltimų;
      2) jie
 neatsisako kito darbo ar pareigų pagal šio straipsnio
 dešimtąją dalį;
-     3) savivaldybės
-teritorijoje laikinai  įvedamas tiesioginis
+     3)
+savivaldybės  teritorijoje laikinai  įvedamas tiesioginis
 valdymas.
      Prieš
 terminą   motyvuotu  tarybos  sprendimu  meras,  mero
@@ -516,24 +525,24 @@ paskelbimo,  jeigu
 pačiuose  aktuose   nenustatyta  vėlesnė  jų
 įsigaliojimo data.
 Valdybos sprendimus  tarybos savarankiškosios
-kompetencijos klausimais
-privalo pasirašyti  meras.  Meras  turi
+kompetencijos
+klausimais  privalo pasirašyti  meras.  Meras  turi
 teisę nepasirašyti
 valdybos sprendimų,  susijusių  su  valstybės
 deleguotomis
 funkcijomis,  jeigu  jie  prieštarauja  įstatymams.
 Piliečių ir
 organizacijų teises  pažeidžiantys mero veiksmai dėl
-sprendimo nepasirašymo
-gali būti skundžiami teisme.
+sprendimo
+nepasirašymo gali būti skundžiami teisme.
      Taryba  gali
 1/3  tarybos   narių   iniciatyva   pareikšti
 nepasitikėjimą visa
 valdyba, jeigu  ši  sudaroma,  arba  atskiru
 valdybos nariu,
 jeigu už  tai balsuoja  nustatyto  viso  tarybos
-narių  skaičiaus   dauguma.
-Kai   pareiškiamas  nepasitikėjimas,
+narių  skaičiaus
+dauguma.  Kai   pareiškiamas  nepasitikėjimas,
 valdyba ar  atskiras
 jos narys privalo iš pareigų atsistatydinti.
 Jeigu sprendimas
@@ -675,8 +684,7 @@ kontrolieriui.
 
 III skyrius
 
-               SAVIVALDOS
-INSTITUCIJŲ KOMPETENCIJA
+SAVIVALDOS INSTITUCIJŲ KOMPETENCIJA
 
      14 straipsnis.
 Bendrosios nuostatos
@@ -687,8 +695,8 @@ valstybės
 deleguotoji.
      Savivaldos
 institucijos  pagal šio  įstatymo joms  priskirtą
-savarankiškąją  kompetenciją
-turi  veikimo,   iniciatyvos   bei
+savarankiškąją
+kompetenciją   turi  veikimo,   iniciatyvos   bei
 sprendimų priėmimo
 laisvę, kiek tai leidžia Lietuvos Respublikos
 Konstitucija,
@@ -717,8 +725,8 @@ numatytais atvejais ir formomis.
 
      15 straipsnis.
 Tarybos savarankiškoji kompetencija
-     Taryba:
 
+     Taryba:
      1) renka bei
 atleidžia iš pareigų merą ir mero pavaduotoją;
      2)  sudaro
@@ -742,8 +750,8 @@ tarybos statutą;
 mero  (valdybos,   jeigu  ji   sudaroma)  bei
 kontrolieriaus
 veiklos nuostatus;
-     8) nutraukia  tarybos
-narių įgaliojimus prieš terminą Vietos
+     8) nutraukia
+tarybos narių įgaliojimus prieš terminą Vietos
 savivaldybės
 tarybos  nario statuso įstatymo nustatytais atvejais
 ir tvarka;
@@ -829,8 +837,8 @@ institucijų
 siūlymu   ar  reikalavimu   panaikina  ar   atšaukia
 įstatymams,
 Vyriausybės  ar tarybos sprendimams prieštaraujančius
-tarybos, mero  (valdybos,
-jeigu  ji sudaroma) bei kitų savivaldos
+tarybos, mero
+(valdybos, jeigu  ji sudaroma) bei kitų savivaldos
 institucijų
 sprendimus ir potvarkius;
      26) tvirtina
@@ -851,8 +859,8 @@ savivaldybės herbą;
 siūlymus  dėl  savivaldybės  teritorijos  ribų
 keitimo.
 
-     16 straipsnis.
-Valstybės deleguotoji kompetencija
+     16 straipsnis. Valstybės
+deleguotoji kompetencija
 
      Savivaldos
 institucijos   atlieka  civilinės   metrikacijos
@@ -874,12 +882,13 @@ savivaldybės  teritorijoje  Vyriausybės nustatyta tvarka,
 institucijos, įgyvendindamos deleguotas valstybės
 funkcijas,
 vadovaujasi įstatymais, vykdo Vyriausybės nutarimus.
-Pakeitimai:
 
+  Pakeitimai:
 1.Lietuvos
 Respublikos 1995 07 05
-Įstatymas Nr.1-1033
-Žin., 1995
+  Įstatymas
+Nr.1-1033
+  Žin., 1995
 Nr.59-1486
 
      17 straipsnis.
@@ -950,8 +959,8 @@ reikalavimų,   plėtoja  gyventojų  poilsio  ir  turizmo
 industriją;
      6) organizuoja
 invalidų, vienišų  nusenusių asmenų  rūpybą,
-priežiūrą ir  aptarnavimą,
-labdaros  renginius, tarybos nustatyta
+priežiūrą ir
+aptarnavimą, labdaros  renginius, tarybos nustatyta
 tvarka skirsto
 surinktas lėšas ir aukas.
      Vykdydamas
@@ -975,8 +984,8 @@ biudžeto lėšas bei
 kitus išteklius;
      3)
 organizuoja   teritorijos   raidos   analizę,   bendrųjų
-ilgalaikių
-socialinių,    kultūrinių,   ūkinių,   investicinių,
+ilgalaikių   socialinių,
+kultūrinių,   ūkinių,   investicinių,
 demografinių,
 ekologinių ir kitų programų projektų rengimą;
      4) organizuoja
@@ -1008,7 +1017,8 @@ biudžeto įvykdymo
 apyskaitą;
      9)   pagal
 tarybos    patvirtintus    nuostatus    sudaro
-nebiudžetinius  fondus;
+nebiudžetinius
+fondus;
      10)
 kontroliuoja,   ar  tikslingai  ir  teisėtai  naudojami
 savivaldybės
@@ -1069,16 +1079,16 @@ Seniūno kompetencija
      Seniūno darbą
 reglamentuoja jo veiklos nuostatai.
      Seniūnas:
-     1) mero
-pavedimu rengia  ir teikia mero potvarkių (valdybos
+     1) mero  pavedimu
+rengia  ir teikia mero potvarkių (valdybos
 sprendimų, jeigu ji
 sudaroma) projektus seniūnijos klausimais;
      2) teikia merui
 rekomendacijas dėl socialinės globos;
      3)  teikia
 merui  pasiūlymus   dėl  savivaldybės   saugomų
-teritorijų ir
-kraštovaizdžio objektų priežiūros;
+teritorijų ir kraštovaizdžio
+objektų priežiūros;
      4) renka jo
 kompetencijai priskirtus statistikos duomenis;
      5) išduoda
@@ -1113,11 +1123,12 @@ kitas mero potvarkiu (valdybos sprendimu, jeigu
 ji sudaroma)
 deleguotas funkcijas.
 
-Pakeitimai:
+  Pakeitimai:
 1.Lietuvos
 Respublikos 1995 09 14
-Įstatymas Nr.1-1041
-Žin., 1995
+  Įstatymas
+Nr.1-1041
+  Žin., 1995
 Nr.79-1820
 
      20 straipsnis.
@@ -1208,7 +1219,8 @@ institucijoms arba
      22 straipsnis.
 Turtiniai santykiai, keičiant Lietuvos
 
-Respublikos savivaldybių teritorijų ribas
+Respublikos savivaldybių teritorijų
+                    ribas
 
      Likviduojant
 savivaldybę  ar keičiant  Lietuvos  Respublikos
@@ -1334,8 +1346,8 @@ institucijos.
 ir   jos   institucijos   sprendimus   valstybės
 teritorijos
 planavimo  klausimais  derina  su  savivaldybėmis  ir
-savivaldybių ribas  siūlo
-keisti,  atsižvelgdamos į  savivaldybių
+savivaldybių ribas
+siūlo keisti,  atsižvelgdamos į  savivaldybių
 pasiūlymus.
      Vyriausybė
 remia   savivaldybes  rengiant,   tobulinant  ir
@@ -1417,21 +1429,35 @@ Savivaldybių atributika ir raštvedyba
 
      Savivaldybės
 herbu  laikomas  savivaldybės  centro  herbas.
-Savivaldybė,
-neturinti savo herbo, naudoja valstybės herbą.
+Savivaldybės,
+kurios   neturi   nustatyta   tvarka   patvirtinto
+savivaldybės herbo,
+naudoja valstybės herbą.
      Savivaldybės
-herbas   naudojamas   herbiniuose   savivaldos
-institucijų
-antspauduose, iškabose ir firminiuose blankuose.
+herbas   naudojamas  savivaldybės   vėliavoje,
+vietos savivaldos
+institucijų, savivaldybės  administracijos bei
+jos  padalinių   ir
+pareigūnų   antspauduose,  merų   ženkluose,
+dokumentų blankuose
+ir iškabose.
      Savivaldybių
 raštvedyba  tvarkoma  lietuvių  kalba  ir  turi
 atitikti valstybės
 nustatytus raštvedybos reikalavimus.
 
-     30 straipsnis.
-Tiesioginio valdymo įvedimas savivaldybės
+  Pakeitimai:
+1.Lietuvos
+Respublikos 1996 03 14
+  Įstatymas
+Nr.1-1227
+  Žin., 1996,
+Nr.33-804
 
-teritorijoje
+     30 straipsnis.
+Tiesioginio valdymo įvedimas
+
+savivaldybės teritorijoje
 
      Savivaldybės
 teritorijoje  laikinai, bet  ne ilgiau kaip iki
@@ -1484,8 +1510,8 @@ valdymo"
 
      Šis įstatymas
 įsigalioja pirmą  dieną po įvykusių rinkimų į
-Lietuvos
-Respublikos   savivaldybių  tarybas.  Įsigaliojus  šiam
+Lietuvos  Respublikos
+savivaldybių  tarybas.  Įsigaliojus  šiam
 įstatymui, nustoja
 galios Lietuvos Respublikos vietos savivaldos
 pagrindų įstatymas.
