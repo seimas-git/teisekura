@@ -21,7 +21,10 @@ II. Mokesčio tarifai ir jų nustatymo tvarka
 Skardžiai, karstinės duobės, smėlynai ir natūralių vandens telkinių užimta žemė neapmokestinama.
 
 4 straipsnis. Ne žemės ūkio paskirties bendras žemės plotas apmokestinamas pagal bazinį mokesčio tarifą – 335 rubliai už 1 hektarą.
+Durpynų žemė, sporto aikštynų ir techninių taikomųjų sporto bazių žemė, išskyrus ne sporto paskirties objektais užimtą žemę, apmokestinama pagal 10 kartų sumažintą bazinį mokesčių tarifą.
 Šiam įstatymui įsigaliojus, ne žemės ūkio paskirčiai skirtas (įgytas) buvęs žemės ūkio paskirties bendras žemės plotas pirmuosius trejus kalendorinius metus apmokestinamas pagal šio įstatymo 2 priedėlyje nurodytus bazinius mokesčio tarifus.
+Straipsnio pakeitimai:
+[Nr. I-2278](../../pakeitimai/1992/I-2278.md), 1992-02-06, Lietuvos aidas, 1992, Nr. 30-0 (1992-02-13); Žin., 1992, Nr. 7-149 (1992-03-10), i. k. 0921010ISTA00I-2278
 
 5 straipsnis. Nustatant minimalius žemės mokesčio tarifus, 3 ir 4 straipsniuose nurodyti baziniai mokesčio tarifai padidinami naudojant tokius koeficientus:
 
@@ -107,3 +110,8 @@ Pakeitimai:
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-1063](../../pakeitimai/1991/I-1063.md), 1991-02-14, Lietuvos aidas, 1991, Nr. 37-0 (1991-02-21); Žin., 1991, Nr. 6-177 (1991-02-28), i. k. 0911010ISTA00I-1063
 Dėl Lietuvos Respublikos žemės mokesčio įstatymo 7 straipsnio pakeitimo
+
+2.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-2278](../../pakeitimai/1992/I-2278.md), 1992-02-06, Lietuvos aidas, 1992, Nr. 30-0 (1992-02-13); Žin., 1992, Nr. 7-149 (1992-03-10), i. k. 0921010ISTA00I-2278
+Dėl Lietuvos Respublikos žemės mokesčio įstatymo 4 straipsnio papildymo
