@@ -38,7 +38,9 @@ BENDROJI DALIS
 
 5) pirkti ir kitokiais būdais įsigyti turtą, jį parduoti, nuomoti, įkeisti ar kitaip disponuoti;
 
-6) sudaryti sutartis, skolinti ir skolintis pinigines lėšas ir kitą turtą;
+6) sudaryti sutartis, skolinti (tik nuosavo kapitalo lėšas) bei skolintis pinigines lėšas ir kitą turtą;
+Straipsnio punkto pakeitimai:
+[Nr. I-300](../../pakeitimai/1993/I-300--zemes-ukio-bendroviu-istatymas-i-1222.md), 1993-11-09, Žin., 1993, Nr. 62-1169 (1993-11-19), i. k. 0931010ISTA000I-300
 
 7) nustatyti savo išteklių, produkcijos, teikiamų paslaugų kainas, įkainius ir tarifus, išskyrus tuos atvejus, kai kainas reguliuoja valstybė;
 
@@ -469,3 +471,8 @@ Dėl Lietuvos Respublikos žemės ūkio bendrovių įstatymo pakeitimo ir papild
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-256](../../pakeitimai/1993/I-256.md), 1993-09-28, Žin., 1993, Nr. 52-997 (1993-10-13), i. k. 0931010ISTA000I-256
 Dėl Lietuvos Respublikos žemės ūkio bendrovių įstatymo pakeitimo ir papildymo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-300](../../pakeitimai/1993/I-300--zemes-ukio-bendroviu-istatymas-i-1222.md), 1993-11-09, Žin., 1993, Nr. 62-1169 (1993-11-19), i. k. 0931010ISTA000I-300
+Dėl kai kurių Lietuvos Respublikos įstatymų, reglamentuojančių įmonių veiklą, pakeitimo ir papildymo
