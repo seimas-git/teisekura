@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1996, Nr. 9-215, i. k. 0951010ISTA00I-1151
+
 LIETUVOS RESPUBLIKOS
 KŪNO KULTŪROS IR SPORTO
 Į S T A T Y M A S
@@ -65,7 +67,9 @@ KŪNO KULTŪROS IR SPORTO VALDYMAS
 
 9 straipsnis.         Valstybės institucijos, vykdančios kūno kultūros ir sporto valdymo funkcijas
 
-Kūno kultūros ir sporto valstybinio valdymo funkcijas šalyje vykdo Lietuvos Respublikos Vyriausybė, Kūno kultūros ir sporto departamentas prie Lietuvos Respublikos Vyriausybės, Švietimo ir mokslo ministerija, apskričių valdytojai, savivaldos institucijos, bendradarbiaudamos su įvairiomis suinteresuotomis organizacijomis.
+Kūno kultūros ir sporto valstybinio valdymo funkcijas šalyje vykdo Lietuvos Respublikos Vyriausybė, Kūno kultūros ir sporto departamentas prie Lietuvos Respublikos Vyriausybės, Švietimo ir mokslo ministerija, apskričių viršininkai, savivaldos institucijos, bendradarbiaudamos su įvairiomis suinteresuotomis organizacijomis.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-324](../../pakeitimai/1997/VIII-324.md), 1997-06-26, Žin., 1997, Nr. 65-1549 (1997-07-09), i. k. 0971010ISTAVIII-324
 
 Valstybė, garantuodama šio straipsnio pirmojoje dalyje nurodytas ir kitas teises kūno kultūros ir sporto srityje, finansuoja kūno kultūrą ir sportą, šios srities mokslinius tyrimus, rūpinasi kūno kultūros ir sporto įrenginių statyba, jų materialine technine būkle, organizuoja kūno kultūros ir sporto specialistų rengimą, jų tobulinimąsi, skatina gyventojus rūpintis savo sveikata ir puoselėti sveiką gyvenseną.
 
@@ -127,15 +131,17 @@ Kūno kultūros ir sporto departamentas:
 
 8) rūpinasi švietimo įstaigų kūno kultūros ir sporto materialinės techninės bazės plėtimu, aprūpinimu būtinomis mokymo priemonėmis ir sporto inventoriumi;
 
-9) teikia pasiūlymus bei rekomendacijas apskričių valdytojų ir savivaldos administracijų švietimo padaliniams moksleivių kūno kultūros ir sporto klausimais;
+9) teikia pasiūlymus bei rekomendacijas apskričių viršininkų ir savivaldos administracijų švietimo padaliniams moksleivių kūno kultūros ir sporto klausimais;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-324](../../pakeitimai/1997/VIII-324.md), 1997-06-26, Žin., 1997, Nr. 65-1549 (1997-07-09), i. k. 0971010ISTAVIII-324
 
 10) planuoja ir vykdo nacionalinius bei tarptautinius moksleivių sporto renginius ir varžybas;
 
 11) atstovauja Lietuvos Respublikai bendradarbiaujant su kitomis valstybėmis moksleivių kūno kultūros ir sporto srityje.
 
-13 straipsnis. Apskrities valdytojo kompetencija kūno kultūros ir sporto srityje
+13 straipsnis. Apskrities viršininko kompetencija kūno kultūros ir sporto srityje
 
-Apskrities valdytojas:
+Apskrities viršininkas:
 
 1) įstatymų nustatyta tvarka steigia, reorganizuoja ir likviduoja valstybines kūno kultūros ir sporto įstaigas bei tarnybas;
 
@@ -150,6 +156,9 @@ Apskrities valdytojas:
 6) rūpinasi vaikų, jaunimo, dirbančiųjų bei pagyvenusių žmonių, taip pat invalidų ir kitų apskrities gyventojų kūno kultūra ir sportu;
 
 7) rūpinasi sportininkų rezervo, didelio meistriškumo sportininkų rengimu, rengia iš valstybės lėšų finansuojamų apskrities sporto varžybų sistemą ir ją įgyvendina.
+
+Straipsnio pakeitimai:
+[Nr. VIII-324](../../pakeitimai/1997/VIII-324.md), 1997-06-26, Žin., 1997, Nr. 65-1549 (1997-07-09), i. k. 0971010ISTAVIII-324
 
 14 straipsnis. Savivaldybės kompetencija kūno kultūros ir sporto srityje
 
@@ -531,3 +540,10 @@ Sporto organizacijos įstatymų ir savo įstatų nustatyta tvarka gali stoti į 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-324](../../pakeitimai/1997/VIII-324.md), 1997-06-26, Žin., 1997, Nr. 65-1549 (1997-07-09), i. k. 0971010ISTAVIII-324
+Lietuvos Respublikos kūno kultūros ir sporto įstatymo 9, 12, 13 straipsnių pakeitimo įstatymas
