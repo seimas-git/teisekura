@@ -14,15 +14,15 @@ Nustatyti Lietuvos Respublikos apylinkių teismų teisėjų etatų skaičių:
 
  Vilniaus miesto 1 apylinkės teisme
  –
- 33 teisėjų etatus;
+ 35 teisėjų etatus;
 
  Vilniaus miesto 2 apylinkės teisme
  –
- 19 teisėjų etatų;
+ 22 teisėjų etatus;
 
  Vilniaus miesto 3 apylinkės teisme
  –
- 11 teisėjų etatų;
+ 13 teisėjų etatų;
 
  Vilniaus miesto 4 apylinkės teisme
  –
@@ -231,6 +231,7 @@ Nustatyti Lietuvos Respublikos apylinkių teismų teisėjų etatų skaičių:
 Straipsnio pakeitimai:
 [Nr. I-682](../../pakeitimai/1994/I-682.md), 1994-12-06, Žin., 1994, Nr. 96-1877 (1994-12-14), i. k. 0941010ISTA000I-682
 [Nr. I-695](../../pakeitimai/1994/I-682.md), 1994-12-13, Žin., 1994, Nr. 99-1960 (1994-12-23), i. k. 0941010ISTA000I-695
+[Nr. VIII-653](../../pakeitimai/1998/VIII-653.md), 1998-03-03, Žin., 1998, Nr. 26-674 (1998-03-18), i. k. 0981010ISTAVIII-653
 
 2 straipsnis
 
@@ -251,3 +252,8 @@ Dėl Lietuvos Respublikos įstatymo "Dėl apylinkių teismų teisėjų etatų sk
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-695](../../pakeitimai/1994/I-682.md), 1994-12-13, Žin., 1994, Nr. 99-1960 (1994-12-23), i. k. 0941010ISTA000I-695
 Dėl Lietuvos Respublikos įstatymo "Dėl apylinkių teismų teisėjų etatų skaičiaus" 1 straipsnio pakeitimo
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-653](../../pakeitimai/1998/VIII-653.md), 1998-03-03, Žin., 1998, Nr. 26-674 (1998-03-18), i. k. 0981010ISTAVIII-653
+Lietuvos Respublikos įstatymo "Dėl apylinkių teismų teisėjų etatų skaičiaus" 1 straipsnio pakeitimo įstatymas
