@@ -1,213 +1,245 @@
 Įstatymas paskelbtas: Žin. 1993, Nr. 54-1048, i. k. 0931010ISTA000I-270
 
+Nauja redakcija nuo 1999-12-31:
+[Nr. VIII-1511](../../pakeitimai/1999/VIII-1511.md), 1999-12-23, Žin. 1999, Nr. 114-3299 (1999-12-31), i. k. 0991010ISTAIII-1511
+
 LIETUVOS RESPUBLIKOS
 STATISTIKOS
 Į S T A T Y M A S
 
 1993 m. spalio 12 d. Nr. I-270
-Vilnius,
+Vilnius
+
+PIRMASIS SKIRSNIS
+BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas reglamentuoja Lietuvos Respublikos statistikos organizavimo bendruosius principus, juridinių ir fizinių asmenų pareigą teikti statistikos duomenis bei teisę jais naudotis.
+Šis įstatymas nustato oficialiosios statistikos organizavimo bendruosius principus, fizinių ir juridinių asmenų bei juridinio asmens teisių neturinčių įmonių teises ir pareigas teikiant duomenis statistikos reikmėms, valstybės ir vietos savivaldos institucijų bei įstaigų teises ir pareigas tvarkant bei naudojant statistinius duomenis, jų apsaugą, taip pat atsakomybę už šio įstatymo pažeidimus.
 
-2 straipsnis. Įstatymo taikymas
+2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-Šio įstatymo, organizuodami statistiką, privalo laikytis:
+1. Oficialioji statistika – valstybės ir vietos savivaldos institucijų ir įstaigų valstybės reikmėms skirtų statistinių duomenų apie ekonominius, demografinius procesus, socialinius veiksnius ir visuomeninius bei aplinkos pokyčius rinkimo, tvarkymo ir statistinės informacijos skelbimo pagal Oficialiosios statistikos darbų programą sistema.
 
-1) valstybės valdžios ir valdymo institucijos, visų nuosavybės formų įmonės, įstaigos bei organizacijos, politinės partijos, politinės ir visuomeninės organizacijos, profesinės sąjungos, Lietuvos Respublikos juridiniai asmenys, esantys ne Lietuvos teritorijoje;
+2. Statistiniai duomenys – respondentų pateikti bei iš tvarkomųjų, organizacinių dokumentų, registrų ir informacinių sistemų gauti duomenys statistinėms suvestinėms sudaryti.
 
-2) Lietuvos Respublikos piliečiai, kitų valstybių piliečiai ir asmenys be pilietybės, nuolat gyvenantys Lietuvos Respublikoje ir privalantys statistikos tarnyboms teikti duomenis;
+3. Statistinių duomenų apdorojimas – statistinių duomenų tikrinimas, sumavimas, grupavimas, klasifikavimas, statistinių lentelių ir grafikų rengimas.
 
-3) statistikos tarnybos ir įstaigos bei organizacijos, užsiimančios statistika.
+4. Statistinė informacija – informacija, gauta apdorojus statistinius duomenis.
 
-3 straipsnis. Statistikos lygmenys
+5. Statistiniai tyrimai – statistinių duomenų rinkimas, kaupimas, apdorojimas, analizė, statistinės informacijos rengimas ir teikimas.
 
-Statistika yra:
+6. Statistinių duomenų tvarkymas – statistinio tyrimo ataskaitų bei anketų, taisyklių joms pildyti rengimas, jų teikimas respondentams, rinkimas ir rengimas apdorojimui.
 
-1) valstybinė - vertinanti, analizuojanti ir prognozuojanti ekonominius, socialinius, demografinius ir aplinkos procesus valstybėje;
+7. Statistinis registras – statistiką tvarkančių įstaigų sudaromas fizinių ir juridinių asmenų bei įmonių, neturinčių juridinio asmens teisių, (respondentų) sąrašas, kuris atnaujinamas ir pildomas statistiniais duomenimis bei naudojamas statistiniams tyrimams ir suvestinei informacijai rengti, saugoti, naudoti.
 
-2) žinybinė - tenkinanti atskirų valstybinių ir nevalstybinių institucijų poreikius ir atitinkanti jų veiklos ypatybes;
+8. Statistinių duomenų konfidencialumas – gautų duomenų naudojimas tik statistikos reikmėms taip, kad nebūtų galima identifikuoti konkretaus respondento ir jo veiklos rezultatų.
 
-3) apskričių ir savivaldybių - apie atitinkamą teritorinį darinį, detalesnė negu valstybinės ir žinybinės statistikų teikiama;
-Straipsnio punkto pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
+9. Respondentas – fizinis ar juridinis asmuo bei juridinio asmens teisių neturinti įmonė, teikiantys ar privalantys teikti duomenis apie save statistiką tvarkančioms institucijoms ir įstaigoms.
 
-4) politinių partijų bei kitų politinių ir visuomeninių organizacijų, profesinių sąjungų - tenkinanti šių partijų, kitų politinių ir visuomeninių organizacijų, profesinių sąjungų poreikius ir atitinkanti jų veiklos ypatybes;
+10. Oficialiosios statistikos darbų programa – statistikos darbų (tyrimų), būtinų valstybės valdymui ir visuomenės reikmėms, pavedamų vykdyti Statistikos departamentui prie Lietuvos Respublikos Vyriausybės (toliau – Statistikos departamentas), jo teritorinėms įstaigoms, kitoms valstybės ir vietos savivaldos institucijoms bei įstaigoms, sąrašas, kuriame nurodoma už darbo atlikimą atsakinga institucija, darbo pavadinimas, atlikimo periodiškumas, būdas ir rezultatų pateikimo laikas.
 
-5) privati - tvarkoma privačių statistikos įstaigų, kurios šią veiklą įregistravo Lietuvos Respublikos įstatymų nustatyta tvarka.
+3 straipsnis. Įstatymo taikymas
 
-4 straipsnis. Statistikos tvarkymas
+Šis įstatymas taikomas:
 
-Statistiką Lietuvos Respublikoje tvarko:
+1) valstybės ir vietos savivaldos institucijoms ir įstaigoms;
 
-1) Statistikos departamentas prie Lietuvos Respublikos Vyriausybės (toliau - Statistikos departamentas), išlaikomas iš valstybės biudžeto;
+2) statistiką tvarkančioms institucijoms ir įstaigoms;
 
-2) Statistikos taryba, kurią sudaro Lietuvos Respublikos Vyriausybė;
+3) respondentams.
 
-3) Statistikos departamento apskričių statistikos valdybos, miestų ir rajonų statistikos skyriai išlaikomi iš Statistikos departamento lėšų;
-Straipsnio punkto pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
+4 straipsnis. Oficialiosios statistikos organizavimo bendrieji principai
 
-4) kitos įstaigos ir organizacijos, politinės partijos, kitos politinės ir visuomeninės organizacijos, profesinės sąjungos, privačios įstaigos pagal šį įstatymą ar Respublikos Vyriausybei pavedus.
+Oficialiosios statistikos organizavimas grindžiamas šiais principais:
 
-Statistikos tarnybos statistikos duomenis rengia, naudodamosi mokslo teorija, vienoda metodologija bei informatikos priemonėmis.
+1) objektyvumo ir profesinio nepriklausomumo nuo politinių bei kitų interesų grupių;
 
-Valstybinės statistikos atskaitomybės, surašymų ir tyrimų blankai pildomi ir pateikiami statistikos tarnyboms nemokamai.
+2) statistinių rodiklių reikalingumo ir tinkamumo ekonominei, socialinei padėčiai bei dinamikai vertinti;
 
-Įmonių, įstaigų, organizacijų, taip pat privačių asmenų korespondencija su statistikos formuliarais siunčiama Statistikos departamentui, apskričių statistikos valdyboms, miestų ir rajonų statistikos skyriams nemokamai. Pašto išlaidas apmoka Statistikos departamentas. Šios korespondencijos siuntimo ir apmokėjimo tvarką nustato Lietuvos Respublikos Vyriausybė.
-Straipsnio dalies pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
+3) statistinių duomenų naudojimo tik statistikos reikmėms;
 
-Savaveiksmiai statistikos tyrimai atliekami savanoriškai šalims susitarus.
+4) statistinių duomenų konfidencialumo;
 
-5 straipsnis. Pagrindiniai statistikos tarnybų tikslai
+5) statistiniuose stebėjimuose taikomų metodų ir metodikų skaidrumo;
 
-Pagrindiniai statistikos tarnybų tikslai yra:
+6) statistinių duomenų palyginamumo;
 
-1) rinkti, apibendrinti, analizuoti ir skelbti duomenis apie ekonominius, socialinius, demografinius ir aplinkos procesus;
+7) tarptautinių klasifikacijų ir standartų, pagal kuriuos tvarkomi statistiniai duomenys, laikymosi;
 
-2) garantuoti statistikos duomenų objektyvumą, patikimumą, palyginamumą ir viešumą;
+8) statistikos metodikų tarpusavio suderinamumo.
 
-3) siekti metodologinio vienodumo su Jungtinių Tautų Organizacijos ir Europos tarptautinių organizacijų statistikos tarnybų duomenimis.
+5 straipsnis. Oficialiąją statistiką tvarkančių institucijų ir įstaigų uždaviniai
 
-6 straipsnis. Statistikos departamentas
+Pagrindiniai oficialiąją statistiką tvarkančių institucijų ir įstaigų uždaviniai:
 
-Statistikos departamentui vadovauja generalinis direktorius, kurį skiria ir atleidžia Lietuvos Respublikos Ministras Pirmininkas. Generalinio direktoriaus pavaduotojus skiria Lietuvos Respublikos Ministras  Pirmininkas Statistikos departamento generalinio direktoriaus teikimu.
+1) nustatyti vienodą statistinės informacijos apie valstybės ekonominius, demografinius procesus, socialinius veiksnius ir visuomeninius bei aplinkos pokyčius rinkimo ir tvarkymo sistemą, vadovaujantis nacionalinėmis reikmėmis ir tarptautinių organizacijų taikoma metodologija;
 
-Statistikos departamentas:
+2) apdoroti, apibendrinti ir analizuoti statistinius duomenis, rengti statistinę informaciją;
 
-1) organizuoja ir tvarko valstybinę statistiką bei statistikos  registrus, gauna, apibendrina ir analizuoja statistikos duomenis apie gyventojus, taip pat demografinius ir aplinkos procesus, juridinių bei fizinių asmenų gamybinę, komercinę, finansinę veiklą ir jos sąlygas;
+3) skelbti pagal Oficialiosios statistikos darbų programą parengtą informaciją ir užtikrinti, kad ji bei jos parengimo metodai būtų prieinami visuomenei;
 
-2) rengia metines statistikos darbų programas ir jas įgyvendina;
+4) teikti statistinę informaciją valstybės ir vietos savivaldos institucijoms ir įstaigoms, mokslo įstaigoms, Europos bendrijų statistikos tarnybai (EUROSTAT) ir kitoms tarptautinėms organizacijoms pagal tarptautinius susitarimus;
 
-3) atsižvelgdamas į valstybės, apskričių ir savivaldybių poreikius, rengia metines darbų programas apskričių statistikos valdyboms, miestų ir rajonų statistikos skyriams;
+5) įgyvendinti priemones, skirtas respondentų patiriamoms darbo bei kitoms sąnaudoms, susijusioms su statistikos duomenų rinkimu ir teikimu, mažinti.
 
-4) kartu su ministerijomis, valstybės valdymo ir kitomis institucijomis sprendžia bendruosius metodologinius statistikos rodiklių formavimo klausimus, rūpinasi statistikos mokslo tyrimų plėtojimu;
+ANTRASIS SKIRSNIS
+STATISTIKOS TVARKYMAS
 
-5) leidžia taisykles ir instrukcijas, kaip pildyti valstybinę statistikos atskaitomybę, aprūpina respondentus (juridinius ir fizinius asmenis, teikiančius statistikos duomenis) atskaitomybės, surašymų ir tyrimų blankais, taisyklėmis bei instrukcijomis, kaip juos pildyti;
+6 straipsnis. Oficialiąją statistiką tvarkančios įstaigos
 
-6) koordinuoja kitų statistikos tarnybų atliekamus tyrimus ir atskaitomybę, derina jų metodologiją;
+Oficialiąją statistiką Lietuvos Respublikoje tvarko:
 
-7) nemokamai  teikia  valstybės  valdžios  ir  valdymo institucijoms nustatytos apimties statistikos informaciją, taip pat pagal sutartis teikia ir mokamą statistikos informaciją;
+1) Statistikos departamentas;
 
-8) informuoja visuomenę apie ekonominę ir socialinę padėtį, demografinių bei aplinkos procesų pokyčius;
+2) Statistikos departamento teritorinės įstaigos;
 
-9) atstovauja Lietuvos Respublikai tarptautinėse statistikos organizacijose, dalyvauja įgyvendinant šių organizacijų programas, rengia joms Lietuvos Respublikos statistikos duomenis, naudojasi tų organizacijų metodikomis ir rekomendacijomis dėl nacionalinės sąskaitybos, statistikos rodiklių rengimo ir skelbimo, laikosi  tarptautinių statistikos klasifikacijų ir standartų, kontroliuoja, kaip laikomasi Lietuvos Respublikoje statistiką reglamentuojančių tarptautinių susitarimų;
+3) ministerijos, kitos valstybės ir vietos savivaldos institucijos, įstaigos, taip pat Lietuvos bankas, jeigu tai numatyta Oficialiosios statistikos darbų programoje.
 
-10) apibendrina ir taiko užsienio šalių statistikos tarnybų veiklos patyrimą.
+7 straipsnis. Statistikos departamentas
 
-Statistikos departamentas turi teisę:
+1. Statistikos departamentas yra Lietuvos Respublikos vykdomosios valdžios institucija, finansuojama iš valstybės biudžeto. Statistikos departamentas yra juridinis asmuo, turintis sąskaitą banke ir antspaudą su Lietuvos valstybės herbu bei savo pavadinimu. Statistikos departamento nuostatus tvirtina Vyriausybė.
 
-1) tvirtinti statistikos atskaitomybės formas, nustatyti duomenų pateikimo tvarką ir laiką bei tikrinti duomenų tikslumą;
+2. Statistikos departamentas, kaip oficialiosios statistikos įstaiga, įgyvendina bendrą valstybės politiką statistikos metodologijos ir organizavimo srityse. Statistikos departamentas rengia Oficialiosios statistikos darbų programą ir jos įvykdymo ataskaitą, kurias tvirtina Vyriausybė ar jos įgaliota institucija.
 
-2) atlikti surašymus ir kitus statistikos tyrimus, pasitelkęs gyventojus. Statistikos tarnybos juos atlieka Lietuvos Respublikos Vyriausybės sprendimu ir jos nustatyta gyventojų pasitelkimo tvarka;
+3. Statistikos departamentui vadovauja generalinis direktorius, kurį skiria ir atleidžia Ministras Pirmininkas.
 
-3) naudotis leidybos teise ir skelbti statistikos duomenis.
+8 straipsnis. Statistikos departamento teisės atliekant statistinius tyrimus
 
-Straipsnio pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
+Statistikos departamentas, atlikdamas statistinius tyrimus, turi teisę:
 
-7 straipsnis. Statistikos taryba
+1) iš valstybės ir vietos savivaldos institucijų ir įstaigų gauti informaciją apie numatomus statistinius tyrimus Oficialiosios statistikos darbų programai rengti;
 
-Svarbiausius statistikos organizavimo ir metodologijos klausimus nagrinėja Statistikos taryba. Ji svarsto surašymų, registrų, svarbiausiųjų tyrimų bei metines statistikos darbų programas, metodologijos principus, pagrindinius valstybinių statistikos tyrimų rezultatus, duomenų apsaugos klausimus ir teikia pasiūlymus Lietuvos Respublikos Vyriausybei arba Statistikos departamentui.
+2) neatlygintinai iš respondentų, valstybės registrų ir informacinių sistemų gauti Oficialiosios statistikos darbų programai vykdyti reikalingus statistinius duomenis;
 
-Statistikos tarybos sudėtį ir nuostatus tvirtina Lietuvos Respublikos Vyriausybė. Tarybos nariai nemokamai gauna visą jų įgaliojimams vykdyti reikalingą statistikos medžiagą.
+3) organizuoti statistinį namų ūkių stebėjimą, atlikti statistinius tyrimus respondentų savanoriškumo pagrindu;
 
-8 straipsnis. Statistikos departamento apskričių statistikos valdybos, miestų ir rajonų statistikos skyriai
+4) įstatymų arba Vyriausybės nustatyta tvarka organizuoti ir atlikti visuotinius surašymus, prireikus tam pasitelkti gyventojus;
 
-Apskričių statistikos valdybos, miestų ir rajonų statistikos skyriai pavaldūs Statistikos departamentui. Jie:
+5) organizuoti statistinės informacijos leidybą;
 
-1) atlieka statistikos darbus, numatytus Statistikos departamento metinėse darbų programose, gali atlikti kitus statistikos darbus, kuriuos paveda ir finansuoja apskrities viršininkas ir savivaldybės;
+6) tikrinti, ar pateikti duomenys apskaičiuoti pagal pateiktas metodikas;
 
-2) rengia išsamią atitinkamo teritorinio darinio statistikos informaciją apie:
-gyventojų skaičių ir sudėtį,
-administracinį suskirstymą,
-ūkio subjektų gamybinį potencialą ir veiklos rezultatus,
-aplinkos apsaugą,
-ekonomiką,
-memorialinius objektus,
-politinių partijų, politinių ir visuomeninių organizacijų bei profesinių sąjungų veiklą.
-Šiam tikslui statistikos valdybos ir skyriai naudoja savo sukauptą ir kitų apskrities viršininko administracijos ir savivaldybės administracijos padalinių surinktą statistikos medžiagą, nurodydami šaltinius ar autorius.
+7) statistinių duomenų patikimumui įvertinti reikiamais atvejais kviesti ekspertus.
 
-3) nemokamai teikia apskričių viršininkams ir vietos savivaldos institucijoms statistikos informaciją, pagal sutartis teikia ir mokamą statistikos informaciją;
+9 straipsnis. Statistikos departamento teritorinės statistikos įstaigos
 
-4) informuoja visuomenę apie teritorinio darinio ekonominę ir socialinę būklę, demografinius bei aplinkos procesus.
+1. Teritorines statistikos įstaigas steigia ir jų nuostatus tvirtina Statistikos departamentas. Teritorinės statistikos įstaigos yra juridiniai asmenys, išlaikomi iš valstybės biudžeto.
 
-Straipsnio pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
-[Nr. VIII-312](../../pakeitimai/1997/VIII-312.md), 1997-06-26, Žin., 1997, Nr. 65-1542 (1997-07-09), i. k. 0971010ISTAVIII-312
+2. Statistikos departamento teritorinės statistikos įstaigos:
 
-9 straipsnis. Kitos įstaigos ir organizacijos, užsiimančios statistika
+1) atlieka statistikos darbus, numatytus Oficialiosios statistikos darbų programoje, taip pat gali atlikti kitus statistikos darbus, kuriuos užsako ir finansuoja apskrities viršininko administracija ar vietos savivaldos institucija;
 
-Statistikos informaciją, atitinkančią jų veiklos pobūdį, nedubliuodamos valstybinės statistikos atskaitomybės, gali rinkti, analizuoti ir skelbti ministerijos, valstybės valdymo ir kitos institucijos bei politinės partijos, politinės ir visuomeninės organizacijos, profesinės sąjungos.
+2) rengia teritorijos administracinio vieneto statistinę informaciją apie gyventojų skaičių ir sudėtį, administracinį suskirstymą, ūkio subjektų gamybinį pajėgumą ir veiklos rezultatus, ekonomiką, aplinką, memorialinius objektus ir tam naudoja savo ir kitų oficialiosios statistikos institucijų ir įstaigų sukauptą informaciją bei statistinius duomenis;
 
-Statistikos tyrimus Lietuvos Respublikos Vyriausybės, apskričių viršininkų ar vietos savivaldos institucijų pavedimu gali atlikti kitos įstaigos ir organizacijos, jei užsakovas apmoka.
-Straipsnio dalies pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
-[Nr. VIII-312](../../pakeitimai/1997/VIII-312.md), 1997-06-26, Žin., 1997, Nr. 65-1542 (1997-07-09), i. k. 0971010ISTAVIII-312
+3) teikia apskričių viršininkams ir vietos savivaldos institucijoms bei įstaigoms statistinę informaciją;
 
-Savo iniciatyva ir lėšomis atskirų ekonominių, socialinių, demografinių ar aplinkos procesų tyrimus gali atlikti politinės partijos, kitos politinės ir visuomeninės organizacijos, profesinės sąjungos ir privačios statistikos įstaigos.
+4) informuoja visuomenę apie teritorijos administracinio vieneto ekonominę ir socialinę būklę, demografinius bei aplinkos procesus.
 
-10 straipsnis. Statistikos duomenų gavimo būdai
+3. Teritorinės statistikos įstaigos, vykdydamos Oficialiosios statistikos darbų programą, turi teisę gauti iš jų teritorijos administracinio vieneto respondentų Statistikos departamento generalinio direktoriaus patvirtintas ataskaitas, anketas, duomenis iš administracinių tvarkomųjų dokumentų, tvarkyti ir skelbti statistinę informaciją.
 
-Statistikos tyrimai gali būti valstybiniai, žinybiniai bei savaveiksmiai, ištisiniai ir atrankiniai.
+10 straipsnis. Kitos statistiką tvarkančios įstaigos ir organizacijos
 
-Valstybiniai statistikos tyrimai rengiami pagal statistikos darbų programą arba Lietuvos Respublikos Vyriausybės pavedimu. Jų būdus ir formas nustato Statistikos departamentas.
+1. Kitos oficialiąją statistiką tvarkančios įstaigos:
 
-Žinybiniai statistikos tyrimai atliekami ministerijų, kitų valstybės valdymo institucijų, politinių partijų, kitų politinių ir visuomeninių organizacijų, profesinių sąjungų sprendimu ir jų nustatyta tvarka. Šie tyrimai registruojami Statistikos departamente.
+1) suderinusios su Statistikos departamentu, tvirtina statistinius formuliarus, jų pildymo taisykles, nustato duomenų pateikimo tvarką bei laiką, tikrina, ar pateikti duomenys apskaičiuoti pagal pateiktas metodikas;
 
-Apskričių viršininkai ir vietos savivaldos institucijos gali atlikti statistikos tyrimus savo teritorijoje. Šių tyrimų atlikimo tvarką nustato atitinkamai apskričių statistikos valdybos, miestų ir rajonų statistikos skyriai ar kitos juos atliekančios tarnybos.
-Straipsnio dalies pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
-[Nr. VIII-312](../../pakeitimai/1997/VIII-312.md), 1997-06-26, Žin., 1997, Nr. 65-1542 (1997-07-09), i. k. 0971010ISTAVIII-312
+2) savarankiškai renka duomenis, apdoroja, apibendrina, analizuoja ir skelbia statistinę informaciją.
 
-Savaveiksmiai statistikos tyrimai gali būti atliekami įmonėse ir organizacijose jų pačių, taip pat politinių partijų, kitų politinių ir visuomeninių organizacijų, profesinių sąjungų ir privačių statistikos įstaigų iniciatyva. Šie tyrimai statistikos tarnybose nederinami ir neregistruojami.
+2. Politinės partijos, politinės ir visuomeninės organizacijos, profesinės sąjungos, religinės organizacijos, įmonės, įstaigos bei kitos organizacijos:
 
-Ištisinių statistikos tyrimų metu duomenis pateikia visi respondentai, o atrankinių tyrimų metu - tam tikra visumą reprezentuojanti respondentų dalis. Atrankos būdus nustato Statistikos departamentas ar tyrimus atliekanti statistikos tarnyba.
+1) savarankiškai renka duomenis ir tvarko statistinę informaciją;
 
-11 straipsnis. Statistikos duomenų pateikimo formos
+2) atlieka statistikos darbus (tyrimus), kai su jomis sudaro sutartis oficialiąją statistiką tvarkančios institucijos ir įstaigos.
 
-Statistikos duomenys pateikiami nustatytos formos blankuose arba techninėse laikmenose ir turi vienodą galią.
+11 straipsnis. Statistikos taryba
 
-Ataskaitų ir tyrimų blankuose pateikiamų duomenų tikrumą patvirtina juos užpildę asmenys savo parašais. Už melagingų duomenų pateikimą jie atsako pagal Lietuvos Respublikos įstatymus.
+1. Statistikos taryba yra Statistikos departamento patariamoji institucija, nagrinėjanti svarbiausius statistikos organizavimo ir metodologijos klausimus. Ji svarsto surašymų, statistinių registrų, svarbiausių tyrimų metodologijos principus bei Oficialiosios statistikos darbų programą, pagrindinius statistinių tyrimų rezultatus, duomenų apsaugos, statistinės informacijos pateikimo valstybės ir mokslo įstaigoms ir skelbimo visuomenei klausimus, rengia išvadas bei teikia siūlymus Statistikos departamentui šiais klausimais.
 
-Valstybinės statistikos reikalams gali būti naudojama ir kitose duomenų sistemose sukaupta informacija: bankų, mokesčių, muitinių, švietimo, sveikatos, užimtumo, socialinės apsaugos, pasų, komunalinio ūkio, žemės kadastro, apskričių, savivaldybių ir kitose.
-Straipsnio dalies pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
+2. Statistikos tarybą sudaro valstybės ir vietos savivaldos institucijų, įstaigų, tvarkančių statistiką, mokslo įstaigų, visuomeninių organizacijų, įmonių, kitų respondentų bei visuomenės informavimo priemonių atstovai. Statistikos tarybos sudėtį ir nuostatus tvirtina Vyriausybė.
 
-12 straipsnis. Statistikos duomenų pateikimo prievolė
+12 straipsnis. Oficialiosios statistikos duomenų šaltiniai
 
-Statistikos duomenis korespondencijos būdu statistikos tarnyboms privalo teikti visų nuosavybės formų įmonės, įstaigos ir organizacijos, ministerijos, kitos valstybės valdymo institucijos, apskričių viršininkai, vietos savivaldos institucijos, politinės partijos, kitos politinės ir visuomeninės organizacijos, profesinės sąjungos bei fiziniai asmenys. Duomenys rengiami, išnagrinėjus metodinius nurodymus ir remiantis atitinkamais dokumentais, o pateikiami statistikos tarnybų nustatytu laiku.
-Straipsnio dalies pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
-[Nr. VIII-312](../../pakeitimai/1997/VIII-312.md), 1997-06-26, Žin., 1997, Nr. 65-1542 (1997-07-09), i. k. 0971010ISTAVIII-312
+1. Oficialiosios statistikos duomenų šaltiniai:
 
-Valstybinės ir valstybinės akcinės įmonės statistikos duomenis esant reikalui teikia ir savo steigėjams. Šiais atvejais apie tokį duomenų teikimą turi būti pranešama Statistikos departamentui ir šie veiksmai koordinuojami.
+1) fizinių asmenų, juridinių asmenų bei juridinio asmens teisių neturinčių įmonių apskaitos duomenys, statistiniai stebėjimai ir surašymai;
 
-Statistikos duomenis privalo pateikti juridiniai ir fiziniai asmenys, kurie užsiima ūkine, komercine ar kita ekonomine veikla ir turi ekonominių interesų Lietuvos Respublikos teritorijoje, bet jų nuolatinė būstinė yra už Lietuvos Respublikos ribų.
+2) mokesčių, muitinių, švietimo, sveikatos, darbo biržos, socialinės apsaugos ir komunalinio ūkio, Lietuvos banko informacinės sistemos, valstybės registrai, taip pat apskričių viršininkų, vietos savivaldos institucijų ir įstaigų sukaupti administracinių tvarkomųjų bei asmens dokumentų duomenys.
 
-13 straipsnis. Statistikos duomenų konfidencialumas
+2. Statistiniai duomenys pateikiami Statistikos departamento, kitų oficialiąją statistiką tvarkančių institucijų ir įstaigų nustatytos formos ataskaitose, anketose arba kompiuterinėse laikmenose. Statistiką tvarkančios institucijos ir įstaigos respondento sutikimu duomenis gali rinkti telefonu.
 
-Statistikos duomenys gali būti panaudojami tik statistikos reikalams ir skelbiami tik suvestinėse, jeigu nėra kitokio susitarimo su duomenų pateikėju. Duomenys, kurie yra valstybės ar komercinė paslaptis, pateikiami Statistikos departamento bei Ryšių ir informatikos ministerijos nustatyta tvarka.
+TREČIASIS SKIRSNIS
+RESPONDENTŲ TEISĖS IR PAREIGOS TEIKIANT STATISTINIUS DUOMENIS IR JAIS NAUDOJANTIS
 
-Statistikos tarnybos išsaugo pateiktų duomenų anonimiškumą, neatskleidžia iš jų galimų nustatyti dalykinių santykių ir asmeninės padėties. Draudžiama pateikti duomenis apie atskirai įvardintus fizinius ir juridinius asmenis bei ūkio subjektus bet kuriems asmenims ar institucijoms, išskyrus teisingumo ir teisėsaugos įstaigas, kai pradėtas šių asmenų baudžiamasis persekiojimas (iškelta byla).
+13 straipsnis. Respondentų teisės
 
-14 straipsnis. Statistikos duomenų naudojimas
+1. Respondentai turi teisę gauti iš statistiką tvarkančių institucijų, įstaigų ir organizacijų informaciją apie teisinį statistinio tyrimo pagrindą, duomenų rinkimo tikslą, jų pateikimo privalomumą ar savanoriškumą bei nepateikimo pasekmes, pateiktų duomenų apsaugą.
 
-Statistikos departamento leidiniuose paskelbti arba valstybės valdžios ir valdymo institucijoms pateikti duomenys negali būti kitų įstaigų, organizacijų bei masinės informacijos priemonių skelbiami be nuorodos į duomenis pateikusią statistikos tarnybą.
+2. Kiekvienas respondentas turi teisę susipažinti su jo pateiktais statistiką tvarkančioms institucijoms, įstaigoms ir organizacijoms duomenimis, saugomais informacinėse sistemose arba registruose.
 
-Lietuvos Respublikos juridiniai ir fiziniai asmenys gali naudotis tik suvestinėse skelbiamais statistikos duomenimis, išskyrus atvejus, numatytus Lietuvos Respublikos gyventojų registro įstatyme ar kituose įstatymuose.
+3. Respondentas, pastebėjęs, kad statistiką tvarkančiai institucijai, įstaigai ar organizacijai pateikė klaidingus duomenis, turi teisę raštu juos patikslinti. Jeigu respondentas neturi reikiamų duomenų statistikos ataskaitoms užpildyti, jis gali pateikti kiek galima tikslesnę informaciją kartu su aiškinamuoju raštu.
 
-15 straipsnis. Statistikos duomenų patikimumas ir atsakomybė už statistikos duomenų pateikimo ir naudojimo tvarkos pažeidimą
+14 straipsnis. Respondentų pareiga teikti statistinius duomenis
 
-Kai respondentai pateikia nepatikimus ataskaitų duomenis, Statistikos departamentas, apskričių statistikos valdybos, miestų ir rajonų statistikos skyriai gali tikrinti jų tikslumą, derindami finansinių statistikos ataskaitų rodiklius su finansinės atskaitomybės formomis, apskaitos dokumentais, gauti žodinius ir raštiškus paaiškinimus, reikiamais atvejais kviesti ekspertus duomenims įvertinti.
-Straipsnio dalies pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
+1. Respondentai privalo statistiką tvarkančioms institucijoms ir įstaigoms teikti tikslius duomenis įstatymų ir kitų teisės aktų nustatyta tvarka.
 
-Asmenys, pažeidę statistikos duomenų pateikimo valstybinės statistikos tarnyboms tvarką arba pateikę melagingus statistikos duomenis, taip pat Statistikos departamento, apskričių statistikos valdybų bei miestų ir rajonų statistikos skyrių pareigūnai ir tarnautojai, pažeidę šio įstatymo reikalavimus arba pateikę melagingus duomenis valstybės valdžios ir valdymo institucijoms, paskelbę juos savo leidiniuose, atsako pagal Lietuvos Respublikos įstatymus.
-Straipsnio dalies pakeitimai:
-[Nr. I-956](../../pakeitimai/1995/I-956.md), 1995-06-20, Žin., 1995, Nr. 55-1355 (1995-07-05), i. k. 0951010ISTA000I-956
+2. Juridiniai asmenys bei juridinio asmens teisių neturinčios įmonės, įstaigos ir organizacijos privalo neatlygintinai teikti statistinius duomenis Oficialiosios statistikos darbų programai įgyvendinti.
+
+3. Fiziniai asmenys privalo teikti duomenis, jeigu tai nustato įstatymai arba Oficialiosios statistikos darbų programa.
+
+4. Ataskaitose ir tyrimų anketose pateikiamų duomenų tikrumą savo parašais patvirtina jas užpildę asmenys.
+
+KETVIRTASIS SKIRSNIS
+OFICIALIOSIOS STATISTINĖS INFORMACIJOS NAUDOJIMAS
+
+15 straipsnis. Oficialiosios statistinės informacijos naudojimas ir apsauga
+
+1. Surinkti oficialiosios statistikos reikmėms statistiniai duomenys gali būti naudojami tik statistinei informacijai rengti.
+
+2. Oficialiosios statistikos duomenys, jeigu pagal juos tiesiogiai ar netiesiogiai galima identifikuoti respondentą, apie kurį ar kurio veiklos rezultatus buvo surinkti pirminiai statistiniai duomenys, yra konfidencialūs ir saugomi įstatymų nustatyta tvarka.
+
+3. Šio įstatymo nustatytas duomenų konfidencialumas netaikomas informacijai apie:
+
+1) įmonių, įstaigų ir organizacijų veiklos rūšis pagal Ekonominės veiklos rūšių klasifikatorių (EVRK);
+
+2) pagamintą produkciją pagal Europos Ekonominės Bendrijos produktų sąrašą (PRODCOM), įplaukas už parduotą produkciją ar suteiktas paslaugas;
+
+3) fizinio asmens, juridinio asmens ar juridinio asmens teisių neturinčios įmonės samdomų darbuotojų skaičių;
+
+4) aplinkos taršą apibūdinančius duomenis;
+
+5) duomenis, kuriuos raštu leidžia skelbti respondentas.
+
+4. Konfidencialūs statistiniai duomenys gali būti teikiami naudotis mokslo tikslais taip, kad pagal duomenis negalima būtų tiesiogiai identifikuoti respondentų, jeigu mokslo įstaigos užtikrina šių duomenų apsaugą.
+
+5. Statistikos departamentas arba kita statistiką tvarkanti institucija ar įstaiga imasi organizacinių ir techninių priemonių, užtikrinančių respondento pateiktų duomenų apsaugą, diegia kompiuterines technologijas, užkertančias kelią neteisėtam jų naudojimui, platinimui, sunaikinimui.
+
+16 straipsnis. Statistinės informacijos platinimas
+
+1. Statistikos departamentas ir kitos statistiką tvarkančios institucijos, įstaigos pagal savo kompetenciją skelbia ir per visuomenės informavimo priemones reguliariai pateikia statistinę informaciją apie ekonominius, socialinius ir demografinius pokyčius bei aplinkos procesus.
+
+2. Statistikos departamento ir kitų statistiką tvarkančių institucijų, įstaigų leidiniuose paskelbti arba valstybės bei vietos savivaldos institucijoms pateikti duomenys negali būti skelbiami be nuorodos į duomenis pateikusią statistiką tvarkančią instituciją ar įstaigą.
+
+3. Statistiniai duomenys gali būti perduodami Europos bendrijų statistikos tarnybai (EUROSTAT), kitoms tarptautinėms organizacijoms laikantis šio įstatymo ir kitų teisės aktų nuostatų.
+
+PENKTASIS SKIRSNIS
+RESPONDENTŲ BEI OFICIALIĄJĄ STATISTIKĄ TVARKANČIŲ INSTITUCIJŲ IR ĮSTAIGŲ TARNAUTOJŲ ATSAKOMYBĖ
+
+17 straipsnis. Respondentų atsakomybė
+
+Fiziniai asmenys, įmonių, įstaigų ar organizacijų vadovai ir kiti atsakingi už oficialiosios statistikos duomenų rengimą ir teikimą asmenys, pažeidę šio įstatymo ir kitų su statistika susijusių teisės aktų reikalavimus, atsako pagal Lietuvos Respublikos įstatymus.
+
+18 straipsnis. Oficialiąją statistiką tvarkančių institucijų ir įstaigų valstybės tarnautojų atsakomybė
+
+1. Statistikos departamento, jo teritorinių statistikos įstaigų, kitų oficialiąją statistiką tvarkančių institucijų ir įstaigų valstybės tarnautojai privalo užtikrinti darbe naudojamų respondentų pateiktų duomenų konfidencialumą visą duomenų įslaptinimo terminą.
+
+2. Oficialiąją statistiką tvarkančių institucijų ir įstaigų valstybės tarnautojai, kuriems leista dirbti su konfidencialia informacija, įsipareigoja iš respondentų gautus duomenis naudoti tik statistikos reikmėms ir juos saugoti. Darbo santykių nutraukimas neatleidžia asmens nuo įsipareigojimo saugoti jam patikėtą konfidencialią informaciją bei nuo atsakomybės už tokios informacijos atskleidimą.
+
+3. Statistikos departamento, jo teritorinių statistikos įstaigų, kitų oficialiąją statistiką tvarkančių institucijų ir įstaigų valstybės tarnautojai, pažeidę šio įstatymo ir kitų su statistika susijusių teisės aktų reikalavimus, atsako pagal Lietuvos Respublikos įstatymus.
+
+19 straipsnis. Pasiūlymas Vyriausybei
+
+Vyriausybė iki 2000 m. kovo 10 d. pateikia Seimui įstatymų, susijusių su šio įstatymo nuostatomis, pakeitimų ir papildymų įstatymų projektus.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -224,3 +256,8 @@ Dėl Lietuvos Respublikos statistikos įstatymo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-312](../../pakeitimai/1997/VIII-312.md), 1997-06-26, Žin., 1997, Nr. 65-1542 (1997-07-09), i. k. 0971010ISTAVIII-312
 Lietuvos Respublikos statistikos įstatymo 8, 9, 10, 12 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1511](../../pakeitimai/1999/VIII-1511.md), 1999-12-23, Žin., 1999, Nr. 114-3299 (1999-12-31), i. k. 0991010ISTAIII-1511
+Lietuvos Respublikos statistikos įstatymo pakeitimo įstatymas
