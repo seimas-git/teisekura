@@ -193,7 +193,9 @@ VIII SKYRIUS. ASMENŲ, NUTEISTŲ LAISVĖS ATĖMIMU IR SUSIRGUSIŲ PSICHIKOS LIGA
 
 35 straipsnis. Psichikos ligonių, gydomų laisvės atėmimo vietose, teisės gali būti ribojamos pagal šio įstatymo ir kitų Lietuvos Respublikos įstatymų reikalavimus, kaip ir kitų laisvės atėmimu nuteistų asmenų.
 
-IX SKYRIUS. PSICHIKOS LIGONIŲ, PADARIUSIŲ VISUOMENEI PAVOJINGĄ VEIKĄ (NUSIKALTIMĄ), PSICHIKOS SVEIKATOS PRIEŽIŪRA
+IX SKYRIUS. PSICHIKOS LIGONIŲ, PADARIUSIŲ VISUOMENEI PAVOJINGĄ VEIKĄ (NUSIKALSTAMĄ VEIKĄ), PSICHIKOS SVEIKATOS PRIEŽIŪRA
+Pakeistas skyriaus pavadinimas:
+[Nr. IX-1444](../../pakeitimai/2003/IX-1444.md), 2003-04-03, Žin., 2003, Nr. 38-1689 (2003-04-24), i. k. 1031010ISTA0IX-1444
 
 36 straipsnis. Dėl psichikos ligonių, padariusių visuomenei pavojingą veiką ir pripažintų nepakaltinamais, priverstinio hospitalizavimo ir priverstinio gydymo sprendžia teismas, vadovaudamasis šio įstatymo 27 straipsniu ir Lietuvos Respublikos baudžiamuoju kodeksu.
 
@@ -255,3 +257,8 @@ Lietuvos Respublikos psichikos sveikatos priežiūros įstatymo papildymo IX(1) 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-429](../../pakeitimai/2001/IX-429.md), 2001-07-05, Žin., 2001, Nr. 64-2326 (2001-07-25), i. k. 1011010ISTA00IX-429
 Lietuvos Respublikos psichikos sveikatos priežiūros įstatymo 1, 4, 14, 15, 16, 17, 19, 25, 28, 29, 47 straipsnių bei V skyriaus pakeitimo ir X skyriaus pripažinimo netekusiu galios įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1444](../../pakeitimai/2003/IX-1444.md), 2003-04-03, Žin., 2003, Nr. 38-1689 (2003-04-24), i. k. 1031010ISTA0IX-1444
+Lietuvos Respublikos psichikos sveikatos priežiūros įstatymo IX skyriaus pavadinimo pakeitimo įstatymas
