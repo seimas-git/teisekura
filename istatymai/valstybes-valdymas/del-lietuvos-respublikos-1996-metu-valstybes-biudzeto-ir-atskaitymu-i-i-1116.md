@@ -62,6 +62,18 @@ SAVIVALDYBIŲ BIUDŽETUS NORMATYVŲ BEI DOTACIJŲ
 PATVIRTINIMO"
 PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
+6.
+Parlamentas,
+Įstatymas
+Nr. I-1625,
+96.11.19, Žin., 1996, Nr.114-2613 (96.11.27)
+ĮSTATYMO "DĖL
+LIETUVOS RESPUBLIKOS 1996 METŲ VALSTYBĖS BIUDŽETO
+IR ATSKAITYMŲ Į
+SAVIVALDYBIŲ BIUDŽETUS NORMATYVŲ BEI DOTACIJŲ
+PATVIRTINIMO"
+PAKEITIMO ĮSTATYMAS
+
 *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
@@ -166,8 +178,8 @@ reikalui numatytų
 asignavimų. Vyriausybė iki 1995 m. gruodžio  31
 d.   turi  pranešti
 valstybės  biudžeto  asignavimų  valdytojams
-numatytas sumas
-darbo užmokesčiui indeksuoti;
+numatytas sumas darbo
+užmokesčiui indeksuoti;
      Vyriausybės
 rezervo fondo lėšas naudoti ir  nepaprastosioms
 išlaidoms.
@@ -179,8 +191,8 @@ Nr. I-1384,
 Nr. I-1427,
 96.07.03, Žin., 1996, Nr.67-1599 (96.07.17)
 
-     6
-straipsnis.   Nustatyti,  kad  iš  savivaldybių  biudžetų
+     6  straipsnis.
+Nustatyti,  kad  iš  savivaldybių  biudžetų
 finansuojamoms
 įstaigoms  darbo užmokesčio fondą tvirtina miestų,
 rajonų  tarybos,
@@ -215,7 +227,8 @@ nustatoma maržos
 dydžio palūkanų  norma, neviršijanti 5 procentų
 metinių palūkanų.
 
-Straipsnio pakeitimai:
+Straipsnio
+pakeitimai:
 Nr.1-1271, 96.04.02,
 Žin., 1996, Nr.33-811 (96.04.12)
 
@@ -253,7 +266,7 @@ Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS
 PREZIDENTAS             ALGIRDAS BRAZAUSKAS
 
-         Lietuvos Respublikos
+Lietuvos Respublikos
 
 1995 m. gruodžio 7 d.
 
@@ -262,8 +275,8 @@ PREZIDENTAS             ALGIRDAS BRAZAUSKAS
 1 priedėlis
 
 LIETUVOS RESPUBLIKOS 1996 METŲ
-
-VALSTYBĖS BIUDŽETAS
+                      VALSTYBĖS
+BIUDŽETAS
 
 tūkst.  Lt
 ----------------------------------------------------------------
@@ -313,7 +326,7 @@ iš savivaldybių           23480
 
 IŠ VISO                 4883924
 
-                      1 priedėlio tęsinys
+          1 priedėlio tęsinys
 
 IŠLAIDOS
 
@@ -337,7 +350,7 @@ užmokes-  dos
 tis
 ----------------------------------------------------------------
 Lietuvos
-Respublikos            26301     11451    1950  14850
+Respublikos            26301     11451    2060  14850
 Prezidentūra
 Lietuvos Respublikos
 Seimas     49172     42775   16117   6397
@@ -355,6 +368,8 @@ kalbos
 komisija prie
 Lietuvos Respublikos
 Seimo       3382      3227    1474    155
+Žurnalistų etikos
+inspektorius      9        9       7      -
 Valstybinė
 paminklosaugos         441       431     280     10
 komisija
@@ -373,8 +388,8 @@ Finansų
 ministerija             14311     13190    3344   1121
 Krašto apsaugos
 ministerija    177122    163200   72560  13922
-Kultūros
-ministerija            83465     79665   12662   3800
+Kultūros ministerija
+83465     79665   12662   3800
 Miškų ūkio
 ministerija           5690      4484    2224   1206
 Pramonės ir
@@ -384,7 +399,7 @@ Ryšių ir
 informatikos           11499      8794     605   2705
 ministerija
 Socialinės apsaugos
-ir darbo   483372    467040   20240  16332
+ir darbo   483372    467040   21540  16332
 ministerija
 Statybos ir
 urbanistikos         4885      4185     867    700
@@ -417,8 +432,8 @@ iš jų:
 melioracijai           5005                      5005
             dirvoms
 kalkinti      555                       555
-Kauno apskritis                 26474
-7503    4498  18971
+Kauno
+apskritis                 26474      7503    4498  18971
 iš jų:
 melioracijai          15425                     15425
             dirvoms
@@ -529,8 +544,8 @@ apsaugos tarnyba
 prie
 Socialinės apsaugos
 ir darbo
-ministerijos
-177       162      60     15
+ministerijos                      177
+162      60     15
 Valstybinė
 žemėtvarkos ir
 geodezijos
@@ -570,8 +585,8 @@ komisija                136       120      84     16
 Vyriausybinių ryšių
 centras
 prie
-Valstybės
-saugumo                4098      3738    1611    360
+Valstybės saugumo                4098
+3738    1611    360
 departamento
 Lietuvos
 standartizacijos
@@ -661,8 +676,8 @@ ministerijos
 Finansų ministerijos
 mokymo      1547      1306     505    241
 centras
-Revizijų
-departamentas prie
+Revizijų departamentas
+prie
 Finansų
 ministerijos
 3743      3743    2675
@@ -679,7 +694,7 @@ Vertybinių popierių
 komisija
 prie
 Finansų
-ministerijos              869       774     453     95
+ministerijos             1036       941     553     95
 Valstybės dokumentų
 technologinės
 apsaugos tarnyba
@@ -690,7 +705,7 @@ Draudimo reikalų
 taryba prie
 Finansų
 ministerijos
-556       531     300     25
+380       355     193     25
 Lietuvos prabavimo
 rūmai          477                       477
 
@@ -739,8 +754,8 @@ rūmų
 statybos
 direkcija
 1000                      1000
-Vilniaus pilių
-direkcija        14900                     14900
+Vilniaus pilių direkcija
+14900                     14900
 Valstybės įmonė
 ÖStatybos
 produkcijos
@@ -762,11 +777,11 @@ paštas"
 institucijos
 Aukščiausiasis
 Teismas           3298      3255    2154     43
-Generalinė ir teritorinės
-48907     42763   28781   6144
+Generalinė ir
+teritorinės       48907     42763   28781   6144
 prokuratūros
 Teismai
-68899     58699   36455  10200
+           68899     58699   36455  10200
 
   VI.
 Švietimo,kultūros ir
@@ -800,8 +815,8 @@ Valstybės tarnautojų
 tobulinimosi
 centras prie Valdymo
 reformų
-ir savivaldybių
-reikalų           144       144
+ir savivaldybių reikalų
+144       144
 ministerijos
 Lietuvos gyventojų
 genocido
@@ -832,8 +847,8 @@ poilsio namai    1898      1898     171
 Valstybės įmonė
 sanatorija         98        98      17
 "Lietuva"
-Mokslininkų rūmai
-173       168      97      5
+Mokslininkų
+rūmai                 173       168      97      5
 Kompozitorių
 sąjunga              107       107      55
 Rašytojų
@@ -841,7 +856,7 @@ sąjunga                  294       294      78
 Studijų
 kreditai                 3148      3148
 Mokslas ir
-studijos            351094    325851  175602  25243
+studijos            351094    325851  176322  25243
 Lietuvos
 vartotojų                118       118
 kooperatyvų sąjunga
@@ -851,7 +866,7 @@ Lietuvos invalidų
 reikalų
 taryba prie
 Lietuvos
-Respublikos            45353     41293     259   4060
+Respublikos            45353     40293     259   5060
 Vyriausybės
 Globos ir rūpybos
 fondas          106        94      53     12
@@ -893,12 +908,13 @@ kaliniams ir
 tremtiniams
 3000                      3000
 
-Subsidijos ir kompensacijos
+Subsidijos ir
+kompensacijos
 gyventojams
 už šiluminę
 energiją           179310    179310
-"Būsto"
-kreditavimo fondas      11000                     11000
+"Būsto" kreditavimo
+fondas      11000                     11000
 Bendrasis paramos
 gyvenamiesiems
 namams,
@@ -948,7 +964,7 @@ reorganizuojamą AB
 ministerija)
 
 IŠ
-VISO                       5029882   4424566 1316120 605316
+VISO                       5029882   4423566 1318250  606316
 
 Perduota
 dotacija              550617    550617
@@ -957,7 +973,7 @@ Perduotos lėšos
 savivaldybėms    7600                      7600
 
 IŠ
-VISO                       5588099   4975183 1316120 612916
+VISO                       5588099   4974183 1318250  613916
 
 Išlaidos viršija
 pajamas       704175
@@ -972,8 +988,11 @@ Nr. I-1427,
 96.07.03, Žin., 1996, Nr.67-1599 (96.07.17)
 Nr. I-1605,
 96.11.05, Žin., 1996, Nr.107-2438 (96.11.08)
+Nr. I-1625,
+96.11.19, Žin., 1996, Nr.114-2613 (96.11.27)
 
-Lietuvos Respublikos
+                                            Lietuvos
+Respublikos
 
 1995 m. gruodžio 7 d.
 
@@ -981,8 +1000,8 @@ Lietuvos Respublikos
 
 2 priedėlis
 
-       SOCIALINĖS
-EKONOMINĖS PROGRAMOS, FINANSUOJAMOS IŠ
+       SOCIALINĖS EKONOMINĖS
+PROGRAMOS, FINANSUOJAMOS IŠ
               1
 PRIEDĖLYJE PATVIRTINTŲ ASIGNAVIMŲ
 
@@ -998,8 +1017,8 @@ programos             paprastosios
 pavadinimas              išlaidos      nepapras-
 organizacijų
 tosios
-asignavimų                              iš
-viso  iš jų   išlaidos
+asignavimų
+   iš viso  iš jų   išlaidos
 
 valdytojų                                      darbo
  pavadinimas
@@ -1023,8 +1042,7 @@ Aplinkos
 Netinkamų         1500     1500
 apsaugos
 naudoti
-ministerija
-pesticidų
+ministerija   pesticidų
 
 utilizavimas
               ir
@@ -1042,8 +1060,8 @@ apsauga,
 kraštovaizdži
               o
 apsauga,
-
-žuvivaisa ir
+              žuvivaisa
+ir
 
 žuvisauga,
 
@@ -1058,9 +1076,9 @@ ministerija
 energijos
 
 vartojimo
-              efektyvumo
 
-didinimo
+efektyvumo
+              didinimo
 
 programa
 
@@ -1074,8 +1092,7 @@ realizuoti
 Krašto
 "Partnerystė     10000     9800   4930      200
 apsaugos      vardan
-ministerija
-taikos"
+ministerija   taikos"
 Kultūros
 Martyno            900      900
 ministerija
@@ -1110,8 +1127,8 @@ atliekų
 naudojimas ir
 
 pavojingų
-
-atliekų           4500     4500
+              atliekų
+4500     4500
 
 tvarkymas
 
@@ -1139,9 +1156,10 @@ planavimo
 Sveikatos
 Motinos ir       16344    8444    1372     7900
 apsaugos      vaiko
-ministerija   sveikatos
-
-apsauga; ligų
+ministerija
+sveikatos
+              apsauga;
+ligų
 
 profilaktika;
 
@@ -1158,9 +1176,9 @@ sveikata;
 reabilitacija
               ;
 sveikatos
-              priežiūros
 
-reorganizavim
+priežiūros
+              reorganizavim
               as
 šeimos
 
@@ -1175,8 +1193,8 @@ ministerija
 nusikalstamum
               o
 prevencijai
-Valdymo       Valstybinei
-900     900
+Valdymo
+Valstybinei        900     900
 reformų ir
 valdymo
 savivaldybių
@@ -1249,7 +1267,7 @@ savivaldybių
 reikalų
 ministerijos
 Lietuvos
-Invalidų metų    30500   26000             4500
+Invalidų metų    30000   25000             5000
 invalidų
 programa
 reikalų
@@ -1277,7 +1295,8 @@ genocido ir
 simbolių ir
 rezistencijos
 paminklų
-tyrimo        genocido
+tyrimo
+genocido
 centras       aukoms
 ir
 
@@ -1295,7 +1314,8 @@ režimams,
 sukūrimas ir
 
 įgyvendinimas
-              1996-2000
+
+1996-2000
               metais
 "Būsto"
 Gyvenamųjų       11000                   11000"
@@ -1309,6 +1329,8 @@ Nr. I-1305,
 96.04.30, Žin., 1996, Nr.44-1067 (96.05.15)
 Nr. I-1427,
 96.07.03, Žin., 1996, Nr.67-1599 (96.07.17)
+Nr. I-1625,
+96.11.19, Žin., 1996, Nr.114-2613 (96.11.27)
 
 Lietuvos Respublikos
 
@@ -1316,10 +1338,10 @@ Lietuvos Respublikos
 
 įstatymo Nr.I-1116
 
-3 priedėlis
+    3 priedėlis
 
-      LIETUVOS RESPUBLIKOS
-1996 METŲ VALSTYBĖS BIUDŽETAS
+      LIETUVOS
+RESPUBLIKOS 1996 METŲ VALSTYBĖS BIUDŽETAS
 
 tūkst. Lt
 
@@ -1336,8 +1358,8 @@ išlaidos            sios
 išlaidos
 
 --------------------
-                                 iš
-viso   iš jų
+
+iš viso   iš jų
 
 darbo
 
@@ -1425,7 +1447,7 @@ Lietuvos Respublikos
 
 įstatymo Nr.I-1116
 
-4 priedėlis
+                 4 priedėlis
 
 ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS
 
@@ -1434,8 +1456,8 @@ NORMATYVAI IR DOTACIJOS
 _________________________________________________________________
 
 Iš fizinių    Iš juridinių    Dotacija
-
-asmenų pajamų  asmenų pelno  (tūkst. Lt)
+                    asmenų
+pajamų  asmenų pelno  (tūkst. Lt)
 
 mokesčio       mokesčio
 
@@ -1443,8 +1465,8 @@ mokesčio       mokesčio
 
 _________________________________________________________________
          MIESTAI
-
-Vilnius             49,6           22,5          0
+       Vilnius
+      49,6           22,5          0
 
 Alytus              78,7           41            0
 
@@ -1453,8 +1475,8 @@ Birštonas           100           100         1546
 Druskininkai        100           100         3783
 
 Kaunas              76,7           32,3          0
-       Klaipėda
-55,8           14,9          0
+
+Klaipėda            55,8           14,9          0
 
 Marijampolė         63,1           41,8          0
 
@@ -1481,8 +1503,8 @@ Biržų               100           58,7          0
 Ignalinos           100           100        11054
 
 Jonavos             85,9          5,8          0
-       Joniškio
-100           100         6658
+
+Joniškio            100           100         6658
 
 Jurbarko            100           100        14933
 
@@ -1552,8 +1574,8 @@ Skuodo              100           100        13590
 Šilutės             100           100        23591
 
 Širvintų            100           100         9804
-
-Švenčionių          100           100        10111
+       Švenčionių
+100           100        10111
 
 Tauragės            100           100        14576
 
@@ -1570,8 +1592,8 @@ Varėnos             100           100         9299
 Vilkaviškio         100           100        15531
 
 Vilniaus            100           100        19727
-       Zarasų              100
-100        16076
+       Zarasų
+100           100        16076
 ________________________________________________________________
            Iš
 VISO                                  550617
