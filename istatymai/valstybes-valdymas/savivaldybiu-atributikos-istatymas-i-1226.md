@@ -1,37 +1,97 @@
+Įstatymas skelbtas: Žin., 1996, Nr. 33-803
+Neoficialus įstatymo tekstas
+
 LIETUVOS RESPUBLIKOS
 SAVIVALDYBIŲ ATRIBUTIKOS
-Į S T A T Y M A S
+
+ĮSTATYMAS
 
 1996 m. kovo 14 d. Nr. I-1226
 Vilnius
 
-1 straipsnis. Įstatymo paskirtis
+            1 straipsnis. Įstatymo paskirtis
+            Šis
+įstatymas nustato savivaldybių atributikos objektus ir jų naudojimo tvarką.
 
-Šis įstatymas nustato savivaldybių atributikos objektus ir jų naudojimo tvarką.
+2 straipsnis. Savivaldybių
+atributikos objektai
+1. Savivaldybių atributikos objektai yra savivaldybių herbai, vėliavos,
+antspaudai, iškabos, merų bei seniūnų ženklai ir dokumentų blankai.
+2. Savivaldybės
+herbas yra jos centro herbas. Kai savivaldybės centras nėra savivaldybės
+teritorijoje, savivaldybės herbas yra didžiausio savivaldybės teritorijoje
+esančio miesto herbas. Šiuo atveju sprendimą dėl savivaldybės herbo priima
+savivaldybės taryba.
+Straipsnio pakeitimai:
+[Nr. IX-1567](../../pakeitimai/2003/IX-1567.md), 2003-05-20, Žin., 2003, Nr. 54-2370 (2003-06-04)
 
-2 straipsnis. Savivaldybių atributikos objektai
+3 straipsnis. Savivaldybių
+atributikos patvirtinimas
+Savivaldybių herbų etalonus, suderinus su Lietuvos
+heraldikos komisija prie Respublikos Prezidento, tvirtina Respublikos
+Prezidentas. Patvirtintų herbų pagrindu vėliavų,  antspaudų ir merų ženklų
+projektus tvirtina Lietuvos heraldikos komisijos pirmininkas, suderinęs
+su savivaldybės taryba.
+Straipsnio pakeitimai:
+[Nr. IX-1567](../../pakeitimai/2003/IX-1567.md), 2003-05-20, Žin., 2003, Nr. 54-2370 (2003-06-04)
 
-Savivaldybių atributikos objektai yra savivaldybių herbai, vėliavos, antspaudai, iškabos, merų bei seniūnų ženklai ir dokumentų blankai.
+            4 straipsnis. Savivaldybių atributikos
+naudojimas
+1. Savivaldybės institucijos, įstaigos, savivaldybės
+administracijos padaliniai ir valstybės tarnautojai bei darbuotojai
+patvirtintus savivaldybės atributus gali naudoti tik įstatymų nustatyta tvarka.
+2. Savivaldybės herbas naudojamas savivaldybės
+institucijų, įstaigų, savivaldybės administracijos padalinių bei seniūnijų,
+kurios neturi įstatymo numatyta tvarka patvirtintų herbų, herbiniuose
+antspauduose, merų ženkluose, dokumentų blankuose, iškabose ir savivaldybės
+vėliavoje. Savivaldybės institucijos, įstaigos pavadinimas herbiniame
+antspaude, dokumento blanke ir iškaboje turi sutapti.
+            3.
+Savivaldybės vėliava iškeliama savivaldybės tarybos nustatyta tvarka.
+            4.
+Jeigu savivaldybės vėliava iškeliama šalia valstybės vėliavos, jos abi turi
+būti viename lygyje (aukštyje). Žiūrint į pastato fasadą, savivaldybės vėliava
+turi būti dešinėje valstybės vėliavos pusėje.
+Straipsnio pakeitimai:
+[Nr. IX-1567](../../pakeitimai/2003/IX-1567.md), 2003-05-20, Žin., 2003, Nr. 54-2370 (2003-06-04)
 
-3 straipsnis. Savivaldybių atributikos patvirtinimas
+5 straipsnis. Teisė naudoti
+Lietuvos valstybės atributiką
+1. Jeigu savivaldybė neturi nustatyta tvarka patvirtintų
+savivaldybės herbo ir vėliavos, savivaldybės institucijos, įstaigos,
+savivaldybės administracijos padaliniai ir valstybės tarnautojai bei
+darbuotojai naudoja valstybės herbą ir vėliavą.
+2. Savivaldybėje, turinčioje nustatyta tvarka
+patvirtintą savo herbą, antspaudą su Lietuvos valstybės herbu naudoja
+savivaldybės administracijos padaliniai, įgyvendinantys valstybines (perduotas
+savivaldybėms) funkcijas, seniūnai įstatymų nustatyta tvarka atlikdami
+notarinius veiksmus ir tvirtindami oficialiesiems testamentams prilyginamus
+testamentus, kaimo gyvenamųjų vietovių ir miestų, kuriuose nėra civilinės
+metrikacijos įstaigų, seniūnijų (išskyrus savivaldybių centrų seniūnijas)
+seniūnai registruodami mirtis.
+Straipsnio pakeitimai:
+[Nr. IX-1567](../../pakeitimai/2003/IX-1567.md), 2003-05-20, Žin., 2003, Nr. 54-2370 (2003-06-04)
 
-Savivaldybių herbų etalonus, suderinus su Lietuvos heraldikos komisija prie Respublikos Prezidento, tvirtina Respublikos Prezidentas. Patvirtintų herbų pagrindu vėliavų, antspaudų ir merų ženklų etalonus tvirtina Lietuvos heraldikos komisijos pirmininkas.
+            Skelbiu
+šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-4 straipsnis. Savivaldybių atributikos naudojimas
+RESPUBLIKOS
+PREZIDENTAS                                  ALGIRDAS BRAZAUSKAS
 
-1. Vietos savivaldos institucijos, savivaldybės administracija bei jos padaliniai ir pareigūnai patvirtintus savivaldybės atributus gali naudoti tik įstatymų nustatyta tvarka.
+__________________
 
-2. Savivaldybės herbas naudojamas savivaldos institucijų, savivaldybės administracijos ir jos padalinių bei seniūnų herbiniuose antspauduose, merų ženkluose, dokumentų blankuose, iškabose ir savivaldybės vėliavoje. Vietos savivaldos institucijos pavadinimas herbiniame antspaude, dokumento blanke ir iškaboje turi sutapti.
+Pakeitimai:
 
-3. Savivaldybės vėliava iškeliama savivaldybės tarybos nustatyta tvarka.
+1.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-1567](../../pakeitimai/2003/IX-1567.md), 2003-05-20, Žin., 2003, Nr. 54-2370 (2003-06-04)
+SAVIVALDYBIŲ
+ATRIBUTIKOS ĮSTATYMO 2, 3, 4, 5 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
-4. Jeigu savivaldybės vėliava iškeliama šalia valstybės vėliavos, jos abi turi būti viename lygyje (aukštyje). Žiūrint į pastato fasadą, savivaldybės vėliava turi būti dešinėje valstybės vėliavos pusėje.
+***
+Pabaiga ***
 
-5 straipsnis. Teisė naudoti Lietuvos valstybės atributiką
-
-Jeigu savivaldybė neturi nustatyta tvarka patvirtintų savivaldybės herbo ir vėliavos, vietos savivaldos institucijos, savivaldybės administracija bei jos padaliniai ir pareigūnai naudoja valstybės herbą ir vėliavą.
-
-Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
-
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
-______________
+Redagavo:
+Aušrinė Trapinskienė (2003-06-05)
+                autrap@lrs.lt
