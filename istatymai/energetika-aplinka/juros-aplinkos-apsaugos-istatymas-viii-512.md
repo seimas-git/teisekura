@@ -431,4 +431,4 @@ Leidimai, kurie išduodami pagal šį įstatymą ar pagal normatyvinius dokument
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
