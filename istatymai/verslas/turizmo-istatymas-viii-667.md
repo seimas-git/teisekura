@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1998, Nr. 32-852, i. k. 0981010ISTAVIII-667
+
 LIETUVOS RESPUBLIKOS TURIZMO Į S T A T Y M A S
 
 1998 m. kovo 19 d. Nr. VIII-667
@@ -326,7 +328,9 @@ Turistų apgyvendinimo paslaugas teikia:
 
 4. Kaimo turizmo paslaugą kaimo vietovėse teikia ūkininkai ar individualių namų savininkai, papildomai sudarydami aktyvaus poilsio galimybes. Ūkininkas ar individualių namų savininkas turi turėti patentą apgyvendinimo paslaugoms teikti. Patentas išduodamas įstatymų nustatyta tvarka, paeiliui penkerius metus nuo patento išdavimo dienos netaikant patento mokesčio ir savininkui pateikus savivaldybės išduotą pažymėjimą (sertifikatą) dėl minimalių reikalavimų įvykdymo.
 
-5. Šio straipsnio 4 dalyje išvardyti asmenys kaimo turizmo paslaugai plėsti turi teisę gauti finansinę paramą iš Kaimo rėmimo ir Miškų fondų bei kitų fondų Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka bei kompensacijas dėl jų ūkinės veiklos apribojimų saugomose teritorijose.
+5. Kaimo turizmo paslaugų sukūrimas ir plėtojimas gali būti remiamas specialiųjų ir kitų programų vykdymui skirtomis lėšomis įstatymų ir kitų teisės aktų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. IX-239](../../pakeitimai/2001/IX-239.md), 2001-04-05, Žin., 2001, Nr. 34-1128 (2001-04-20), i. k. 1011010ISTA00IX-239
 
 6. Patalpų individualiems turistams apgyvendinti įrengimo minimalius reikalavimus, pažymėjimo (sertifikato) išdavimo ir paslaugų registravimo tvarką nustato Valstybinis turizmo departamentas.
 
@@ -528,3 +532,10 @@ Vyriausybė iki 1998 m. rugsėjo 1 d. priima teisės aktus, susijusius su Turizm
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-239](../../pakeitimai/2001/IX-239.md), 2001-04-05, Žin., 2001, Nr. 34-1128 (2001-04-20), i. k. 1011010ISTA00IX-239
+Lietuvos Respublikos turizmo įstatymo 18 straipsnio pakeitimo įstatymas
