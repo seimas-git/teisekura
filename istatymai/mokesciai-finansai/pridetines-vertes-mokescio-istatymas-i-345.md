@@ -433,7 +433,7 @@ I-1185,
 Nr. VIII-451,
 97.10.14, Žin., 1997, Nr.98-2479 (97.10.30)
 
-17 straipsnis. Jeigu per mokesčio
+*17 straipsnis. Jeigu per mokesčio
 laikotarpį atskaitoma PVM suma yra didesnė už parduotų prekių ir suteiktų
 paslaugų PVM sumą, susidaręs skirtumas, mokesčio mokėtojui pateikus centrinio
 mokesčio administratoriaus nustatytos formos raštišką prašymą, įskaitomas.
@@ -461,18 +461,18 @@ visą gautų pajamų (įplaukų) sumą neįskaitomos pajamos (įplaukos) už rea
 prekes, gautas mainais į savos gamybos prekes, taip pat sumos, gautos
 realizavus ne mažiau kaip vienerius metus naudotą ilgalaikį turtą. Jeigu nuo
 įmonės įregistravimo PVM mokėtoja nepraėjo 12 kalendorinių mėnesių, nurodytoji
-pajamų dalis skaičiuojama už visą įmonės veiklos laikotarpį, bet ne trumpesnį
-kaip 3 kalendoriniai mėnesiai ir ne ilgesnį kaip 12 kalendorinių mėnesių;
+pajamų dalis skaičiuojama už visą įmonės veiklos laikotarpį, bet ne trumpesnį kaip
+3 kalendoriniai mėnesiai ir ne ilgesnį kaip 12 kalendorinių mėnesių;
 2) įmonė yra sumokėjusi visus
 privalomus mokesčius, delspinigius, baudas, palūkanas už suteiktas mokestines
-paskolas į valstybės ir savivaldybės biudžetus bei fondus (arba šių mokesčių, delspinigių,
-baudų mokėjimas atidėtas arba pateiktas prašymas dėl atidėjimo Lietuvos
-Respublikos teisės aktų nustatyta tvarka, arba dėl šių mokesčių, delspinigių,
-baudų vyksta mokestinis ginčas, arba įmonė Lietuvos Respublikos Vyriausybės
-nustatyta tvarka kreipėsi į Komisiją mokesčio mokėtojų prašymams dėl
-atsiskaitymo akcijomis ir turtu nagrinėti dėl atsiskaitymo už šiuos mokesčius,
-delspinigius ir baudas akcijomis ir turtu) ir pateikusi visas reikalaujamas
-mokesčių deklaracijas ar apyskaitas;
+paskolas į valstybės ir savivaldybės biudžetus bei fondus (arba šių mokesčių,
+delspinigių, baudų mokėjimas atidėtas arba pateiktas prašymas dėl atidėjimo
+Lietuvos Respublikos teisės aktų nustatyta tvarka, arba dėl šių mokesčių,
+delspinigių, baudų vyksta mokestinis ginčas, arba įmonė Lietuvos Respublikos
+Vyriausybės nustatyta tvarka kreipėsi į Komisiją mokesčio mokėtojų prašymams
+dėl atsiskaitymo akcijomis ir turtu nagrinėti dėl atsiskaitymo už šiuos
+mokesčius, delspinigius ir baudas akcijomis ir turtu) ir pateikusi visas
+reikalaujamas mokesčių deklaracijas ar apyskaitas;
 3)
 įmonei
 nėra įsigaliojęs nutarimas skirti baudą už padarytą piktybinį mokesčių įstatymų
@@ -498,6 +498,50 @@ Skirtumo (viso
 ar jo dalies) grąžinimas (įskaitymas) šio straipsnio pirmojoje ir antrojoje
 dalyse nustatytais atvejais gali būti sustabdomas Lietuvos Respublikos mokesčių
 administravimo įstatymo nustatyta tvarka.
+
+[1
+ir 2 dalies redakcija nuo 2001 m. liepos 1 d.:
+Jeigu per mokesčio laikotarpį atskaitoma PVM suma
+yra didesnė už parduotų prekių ir suteiktų paslaugų PVM sumą, susidaręs
+skirtumas įskaitomas Mokesčių administravimo įstatymo nustatyta tvarka ir terminais. PVM skirtumo likučio,
+likusio po įskaitymo, dalis (tačiau ne didesnė kaip sąlyginė 18 procentų PVM
+suma, apskaičiuota nuo to mokesčio laikotarpio deklaracijoje deklaruotos
+apmokestinamosios vertės prekių ir paslaugų, kurioms pritaikytas nulinis (0 procentų) PVM tarifas, PVM suma,
+per mokestinį laikotarpį atskaityta už įsigytą ilgalaikį turtą (išskyrus
+ilgalaikio gamybinės paskirties turto importo PVM sumą, užskaitytą
+vadovaujantis šio įstatymo 18 straipsnio nuostatomis) ir PVM suma, per
+mokestinį laikotarpį atskaityta už įsigytas prekes ir (arba) paslaugas, skirtas
+ilgalaikio turto pasistatymui ir (arba) nebaigtai statybai) grąžinama Mokesčių
+administravimo įstatymo nustatyta tvarka ir terminais, jeigu mokesčio mokėtojas
+atitinka šiuos kriterijus:
+1) yra sumokėjęs visus privalomus
+mokesčius, delspinigius, baudas, palūkanas už suteiktas mokestines paskolas į
+biudžetus bei fondus (arba šių mokesčių, delspinigių, baudų mokėjimas atidėtas,
+arba pateiktas prašymas dėl atidėjimo Lietuvos Respublikos teisės aktų
+nustatyta tvarka, arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis
+ginčas, arba mokėtojas Lietuvos Respublikos Vyriausybės nustatyta tvarka
+kreipėsi į Komisiją mokesčio mokėtojų prašymams dėl atsiskaitymo akcijomis ir
+turtu nagrinėti dėl atsiskaitymo už šiuos mokesčius, delspinigius ir baudas
+akcijomis ir turtu) ir pateikęs visas reikalaujamas mokesčių deklaracijas ar
+apyskaitas;
+2) nėra įsigaliojęs nutarimas skirti
+mokesčio mokėtojui baudą už padarytą piktybinį mokesčių įstatymų pažeidimą,
+nurodytą Mokesčių administravimo įstatymo 49 straipsnyje, arba nuo tokio
+pažeidimo padarymo yra praėję 3 metai.
+Pagal šio straipsnio 1 dalies nuostatas
+neįskaityto ir negrąžinto PVM skirtumo likučio suma gali būti grąžinta tik
+pasibaigus kalendoriniam pusmečiui mokesčio mokėtojui, pateikusiam centrinio
+mokesčio administratoriaus nustatytos formos raštišką prašymą, jeigu mokesčio
+mokėtojas atitinka šio straipsnio 1 dalies 1 ir 2 punktuose nurodytus
+kriterijus ir buvo įregistruotas PVM mokėtoju ne vėliau kaip prieš 3 mėnesius
+iki kalendorinio pusmečio pabaigos. Mokesčio mokėtojui gali būti grąžintas
+neįskaityto ir negrąžinto PVM skirtumo likutis, susidaręs iki to kalendorinio
+pusmečio pabaigos. Jeigu mokesčio mokėtojas likviduojamas arba išregistruojamas
+iš PVM mokėtojų, neįskaitytas ir negrąžintas PVM skirtumo likutis grąžinamas
+Mokesčių administravimo įstatymo nustatyta tvarka, neatsižvelgiant į šioje
+dalyje nustatytus apribojimus. PVM skirtumo likutis grąžinamas Mokesčių
+administravimo įstatymo nustatytais terminais.]
+
 Atskaityta PVM suma Lietuvos Respublikos
 Vyriausybės nustatyta tvarka grąžinama į biudžetą, jeigu pakeičiama ilgalaikio
 turto paskirtis ir dėl to netenkama teisės atskaityti PVM, įmonė likviduojama
@@ -508,6 +552,11 @@ jeigu Lietuvos Respublikos Vyriausybės nustatyta tvarka patvirtinama, kad
 ilgalaikis turtas prarastas dėl nusikalstamos trečiųjų asmenų veikos ar nuo
 turto savininko nepriklausančių priežasčių - stichinės nelaimės ar kitos
 nenugalimos jėgos.
+
+*Pastaba: Iki šio įstatymo įsigaliojimo (2001-07-01) negrąžintas
+(neįskaitytas) PVM skirtumas grąžinamas (įskaitomas) vadovaujantis šio įstatymo
+nuostatomis.
+
 Straipsnio
 pakeitimai:
 Nr.
@@ -520,8 +569,8 @@ Nr.
 I-774,
 95.01.26, Žin., 1995, Nr. 12-261 (95.02.08)
 Nr.
-I-1185, 96.01.23,
-Žin., 1996, Nr. 13-343 (96.02.10)
+I-1185,
+96.01.23, Žin., 1996, Nr. 13-343 (96.02.10)
 Nr.
 VIII-126,
 97.02.25, Žin., 1997, Nr.20-448 (97.03.07)
@@ -533,6 +582,7 @@ Nr. VIII-1276,
 99.07.01, Žin., 1999, Nr.62-2033 (99.07.16)
 Nr. VIII-1841,
 00.07.13, Žin., 2000, Nr.64-1918 (00.07.31), įsigalioja nuo 2000.10.01
+[Nr. IX-407](../../pakeitimai/2001/IX-407.md), 2001-06-26, Žin., 2001, Nr. 56-1982 (2001-06-30), įsigalioja nuo 2001-07-01
 
             18 straipsnis.
 Atskaityti kitiems PVM mokėtojams priklausančias sumokėti mokesčio sumas galima
@@ -593,9 +643,9 @@ Nr. VIII-451,
 
             20 straipsnis. Jeigu
 mokėtojas gamina apmokestinamas ir neapmokestinamas PVM prekes (teikia
-paslaugas), tai įtraukta į apskaitą per mokesčio laikotarpį tiekėjams
-sumokėtina PVM suma už prekes ir paslaugas (išskyrus nurodytas 19 straipsnio
-2-5 punktuose) atskaitoma proporcingai per tą laikotarpį išsiųstų pirkėjams
+paslaugas), tai įtraukta į apskaitą per mokesčio laikotarpį tiekėjams sumokėtina
+PVM suma už prekes ir paslaugas (išskyrus nurodytas 19 straipsnio 2-5
+punktuose) atskaitoma proporcingai per tą laikotarpį išsiųstų pirkėjams
 apmokestinamų ir neapmokestinamų prekių (suteiktų paslaugų) vertei.
             Šiame straipsnyje
 išvardintiems atvejams Lietuvos Respublikos Vyriausybė gali nustatyti ir
@@ -626,8 +676,8 @@ pagal techninės bei humanitarinės pagalbos programas užsienio valstybių,
 tarptautinių organizacijų ir fondų bei valstybei skirtų paskolų lėšomis, taip
 pat valstybės garantuotų paskolų lėšomis biudžetinėms įstaigoms. Jeigu PVM
 mokėjimo terminas nesuėjęs ir mokestis nesumokėtas, jis gali būti panaikintas.
-Šis mokestis Lietuvos Respublikos Vyriausybės nustatyta tvarka taip pat gali būti
-grąžinamas už prekes ir paslaugas, įsigyjamas Lietuvos Respublikoje pagal
+Šis mokestis Lietuvos Respublikos Vyriausybės nustatyta tvarka taip pat gali
+būti grąžinamas už prekes ir paslaugas, įsigyjamas Lietuvos Respublikoje pagal
 techninės pagalbos programas ir už valstybei skirtų paskolų lėšas bei valstybės
 garantuotas paskolų lėšas biudžetinėms įstaigoms. Jeigu tarptautinėse sutartyse
 nustatytos kitokios apmokestinimo PVM taisyklės ir šios sutartys yra
@@ -779,8 +829,8 @@ laivų, vežančių prekes ir keleivius tarptautiniais maršrutais, aprūpinimas
 komplektavimas (įskaitant bilietų pardavimą), remontas, eksploatavimas ir
 nuoma;
 5) prekės,
-įvežamos į muitinės sandėlius, neapmuitinamas parduotuves, laisvąsias ekonomines
-zonas ir laisvuosius sandėlius;
+įvežamos į muitinės sandėlius, neapmuitinamas parduotuves, laisvąsias
+ekonomines zonas ir laisvuosius sandėlius;
 6) užsienio
 šalies rezidentų tiesiogiai apmokamos prekės ir paslaugos, susijusios su
 eksportui ir reeksportui skirtų prekių gamyba.]
@@ -794,30 +844,29 @@ ir šio turto vertintojų, rangovų, projektuotojų, architektų paslaugos, stat
 techninės priežiūros ir kitos su šiuo nekilnojamuoju turtu susijusios
 paslaugos;
 2) meno, kultūros, sporto, mokslo, mokymo,
-švietimo ir pramogų paslaugos, kilnojamojo turto vertinimas, kilnojamojo turto
-aptarnavimas -  kai šios paslaugos fiziškai suteiktos už Lietuvos Respublikos ribų;
+švietimo ir pramogų paslaugos, kilnojamojo turto vertinimas, kilnojamojo turto aptarnavimas -  kai šios paslaugos
+fiziškai suteiktos už Lietuvos Respublikos ribų;
 3) autorių teisių, taip pat gretutinių teisių,
 teisių naudotis išradimų patentu, pramoniniu dizainu, puslaidininkių gaminių
-topografija, prekių ir paslaugų ženklu, firmos vardu, slapta formule ar metodu,
-franšize perdavimas ar teisės naudotis jais
-suteikimas, taip pat konsultavimo, teisės, audito, buhalterinės, reklamos,
+topografija, prekių ir paslaugų ženklu,
+firmos vardu, slapta formule ar metodu, franšize perdavimas ar teisės naudotis
+jais suteikimas, taip pat konsultavimo, teisės, audito, buhalterinės, reklamos,
 rinkos tyrimo ir viešosios nuomonės apklausos paslaugos, telekomunikacijų
-paslaugos, programinės įrangos sukūrimas, duomenų apdorojimas, informacijos
-perdavimas bei sportininkų perleidimas, taip pat tarpininkavimo paslaugos, kai
+paslaugos, programinės įrangos sukūrimas,
+duomenų apdorojimas, informacijos perdavimas bei sportininkų perleidimas, taip pat tarpininkavimo paslaugos, kai
 tarpininkaujama suteikiant šiame punkte nurodytas paslaugas, - kai šių paslaugų
-gavėjas yra užsienio valstybės juridinis asmuo. Taikant šio punkto nuostatas,
-užsienio valstybės juridiniu asmeniu
-laikomas pagal užsienio valstybių įstatymus įsteigtas juridinis asmuo,
-neatsižvelgiant į jo turtinę atsakomybę, kurio veiklą reglamentuoja užsienio
-valstybių įstatymai ir kurio buveinės yra užsienio valstybėse. Užsienio
-valstybių įmonių filialams, atstovybėms ar
-nuolatinėms buveinėms, esančioms Lietuvos Respublikoje, suteiktos paslaugos
-nelaikomos suteiktomis už Lietuvos Respublikos ribų (eksportuotomis);
-4) kilnojamojo turto nuoma, kilnojamojo turto
-lizingas (finansinė nuoma) - kai paslaugos gavėjas
-yra užsienio valstybės juridinis asmuo, o nuomotojas arba lizingo davėjas
-pateikia dokumentus, įrodančius, kad turtas bus naudojamas už Lietuvos
-Respublikos ribų.
+gavėjas yra užsienio valstybės juridinis asmuo.
+Taikant šio punkto nuostatas, užsienio valstybės juridiniu asmeniu laikomas
+pagal užsienio valstybių įstatymus įsteigtas juridinis asmuo, neatsižvelgiant į
+jo turtinę atsakomybę, kurio veiklą reglamentuoja užsienio valstybių įstatymai
+ir kurio buveinės yra užsienio valstybėse.
+Užsienio valstybių įmonių filialams, atstovybėms ar nuolatinėms buveinėms,
+esančioms Lietuvos Respublikoje, suteiktos paslaugos nelaikomos suteiktomis už
+Lietuvos Respublikos ribų (eksportuotomis);
+4) kilnojamojo turto nuoma, kilnojamojo turto lizingas (finansinė nuoma) - kai
+paslaugos gavėjas yra užsienio valstybės juridinis asmuo, o nuomotojas arba
+lizingo davėjas pateikia dokumentus, įrodančius, kad turtas bus naudojamas už
+Lietuvos Respublikos ribų.
 Valstybinėje mokesčių inspekcijoje
 įregistruotas asmuo PVM mokėtojas, norėdamas taikyti 0 tarifą eksportuotoms
 prekėms, turi turėti dokumentus, įrodančius, kad prekės yra Muitinės
@@ -882,8 +931,8 @@ sąskaitos-faktūros, įregistruoti teritorinėse valstybinėse mokesčių
 inspekcijose, ar kiti apskaitos dokumentai, turintys Lietuvos Respublikos
 buhalterinės apskaitos pagrindų įstatymo 10 straipsnyje nustatytus privalomus
 rekvizitus ir PVM mokėtojo kodą.
-            PVM sąskaitas-faktūras produkcijai
-ir suteiktoms paslaugoms, gautoms iš ūkininkų, kuriems taikomas PVM
+            PVM sąskaitas-faktūras
+produkcijai ir suteiktoms paslaugoms, gautoms iš ūkininkų, kuriems taikomas PVM
 kompensacinis tarifas, išrašo prekių ir paslaugų gavėjas.
 Straipsnio
 pakeitimai:
@@ -937,13 +986,13 @@ I-1185,
 Nr. VIII-451,
 97.10.14, Žin., 1997, Nr.98-2479 (97.10.30)
 
-            30 straipsnis. PVM
-mokėtojai privalo vesti atskirą apmokestinamų PVM prekių (paslaugų) pirkimo ir
-pardavimo apskaitą, kuria remiantis apskaičiuojamas PVM.
+            30 straipsnis. PVM mokėtojai
+privalo vesti atskirą apmokestinamų PVM prekių (paslaugų) pirkimo ir pardavimo
+apskaitą, kuria remiantis apskaičiuojamas PVM.
             Ūkininkai, kuriems taikomas
 PVM kompensacinis tarifas, tvarko parduotos produkcijos ir suteiktų paslaugų su
-PVM apskaitos žurnalą ir saugo sąskaitas-faktūras Buhalterinės apskaitos pagrindų
-įstatymo nustatytą laiką.
+PVM apskaitos žurnalą ir saugo sąskaitas-faktūras Buhalterinės apskaitos
+pagrindų įstatymo nustatytą laiką.
 Straipsnio
 pakeitimai:
 Nr.
@@ -967,12 +1016,25 @@ Nr.
 I-1185,
 96.01.23, Žin., 1996, Nr. 13-343 (96.02.10)
 
-32 straipsnis. Mokesčio
+*32 straipsnis. Mokesčio
 laikotarpiui pasibaigus, kiekvienas PVM mokėtojas privalo iki kito mėnesio 15
 dienos pateikti teritorinei valstybinei mokesčių inspekcijai deklaraciją apie
 apskaičiuotą ir atskaitomą PVM sumą. Šio įstatymo nustatytais atvejais
 PVM mokėtojas pateikia ir pusmečio deklaraciją. PVM deklaracijų formas ir
 užpildymo tvarką nustato centrinis mokesčio administratorius.
+
+[32 straipsnio redakcija nuo 2001 m.
+liepos 1 d.:
+32 straipsnis. Mokesčio
+laikotarpiui pasibaigus, kiekvienas PVM mokėtojas privalo iki kito mėnesio 15
+dienos pateikti teritorinei valstybinei mokesčių inspekcijai deklaraciją apie
+apskaičiuotą ir atskaitomą PVM sumą. PVM deklaracijos formą ir užpildymo tvarką
+nustato centrinis mokesčio administratorius.]
+
+*Pastaba: Iki šio įstatymo įsigaliojimo (2001-07-01)
+negrąžintas (neįskaitytas) PVM skirtumas grąžinamas (įskaitomas) vadovaujantis
+šio įstatymo nuostatomis.
+
 Straipsnio
 pakeitimai:
 Nr.
@@ -980,6 +1042,7 @@ I-1185,
 96.01.23, Žin., 1996, Nr. 13-343 (96.02.10)
 Nr. VIII-1841,
 00.07.13, Žin., 2000, Nr.64-1918 (00.07.31), įsigalioja nuo 2000.10.01
+[Nr. IX-407](../../pakeitimai/2001/IX-407.md), 2001-06-26, Žin., 2001, Nr. 56-1982 (2001-06-30), įsigalioja nuo 2001-07-01
 
             33 straipsnis. Jeigu mokėtojas
 nustatytu laiku deklaracijos nepateikė, tai teritorinė valstybinė mokesčių
@@ -1018,12 +1081,12 @@ PVM apskaičiavimo ir mokėjimo tvarką. Apskaičiuota grąžintina PVM suma tur
 būti įskaityta, o likusi dalis grąžinta iš biudžeto šio įstatymo 17
 straipsnyje nustatyta tvarka ir terminais.
             Nustatytu laiku PVM
-nesumokėjus (negrąžinus), imami delspinigiai Lietuvos Respublikos mokesčių
-administravimo įstatymo nustatyta tvarka. Ta pačia tvarka delspinigiai
-skaičiuojami ir už ne laiku sumokėtas PVM avansines įmokas. Jeigu nesilaikoma
-Muitinės kodekso nustatytos muitinės sankcionuotų veiksmų atlikimo tvarkos ir
-dėl to atsiranda importo skola muitinei, delspinigiai pradedami skaičiuoti nuo
-importo skolos muitinei atsiradimo dienos.
+nesumokėjus (negrąžinus), imami delspinigiai Lietuvos Respublikos mokesčių administravimo
+įstatymo nustatyta tvarka. Ta pačia tvarka delspinigiai skaičiuojami ir už ne
+laiku sumokėtas PVM avansines įmokas. Jeigu nesilaikoma Muitinės kodekso
+nustatytos muitinės sankcionuotų veiksmų atlikimo tvarkos ir dėl to atsiranda
+importo skola muitinei, delspinigiai pradedami skaičiuoti nuo importo skolos
+muitinei atsiradimo dienos.
             Nesumokėtas PVM išieškomas
 už einamuosius ir 5 praėjusius metus.
 Straipsnio
@@ -1130,8 +1193,8 @@ Nr.
 I-1615,
 96.11.14, Žin., 1996, Nr.116-2690 (96.12.04)
 Nr.
-VIII-557,
-97.12.09, Žin., 1997, Nr.117-2997 (97.12.24)
+VIII-557, 97.12.09,
+Žin., 1997, Nr.117-2997 (97.12.24)
 
 38(1)
 straipsnis.
@@ -1184,8 +1247,8 @@ Nr.
 I-1346,
 96.05.21, Žin., 1996, Nr. 50-1198 (96.05.29)
 Nr.
-VIII-707,
-98.04.16, Žin., 1998, Nr.41-1095 (98.05.01)
+VIII-707, 98.04.16,
+Žin., 1998, Nr.41-1095 (98.05.01)
 
 [Įstatymas
 papildomas 38(2) straipsniu nuo 2001 m. birželio 1 d.:
@@ -1202,12 +1265,10 @@ nuostatas, turizmo paslaugų ir kelionių organizavimo paslaugų sąvokos
 suprantamos taip, kaip jos apibrėžtos turizmo paslaugų teikimą
 reglamentuojančiuose teisės aktuose.
 Marža nustatoma kaip skirtumas tarp sumos
-(neįskaitant PVM), kurią už šio straipsnio
-pirmojoje dalyje nurodytas paslaugas PVM mokėtojui turi sumokėti galutinis
+(neįskaitant PVM), kurią už šio straipsnio pirmojoje dalyje nurodytas paslaugas PVM mokėtojui turi sumokėti galutinis
 paslaugos vartotojas, ir sumos, kurią PVM mokėtojas sumokėjo ar turi sumokėti
 tretiesiems asmenims už šias turizmo paslaugas (įskaitant PVM). Skaičiuojant
-maržą, neatsižvelgiama į tai, ar tos
-trečiųjų asmenų teikiamos turizmo paslaugos yra apmokestinamos PVM.
+maržą, neatsižvelgiama į tai, ar tos trečiųjų asmenų teikiamos turizmo paslaugos yra apmokestinamos PVM.
 Marža apmokestinama taikant 0 procentų PVM tarifą.
 Šio straipsnio
 antrojoje dalyje nurodytos tretiesiems asmenims sumokėtinos PVM sumos už
@@ -1226,9 +1287,9 @@ Nr. IX-310, 2001 05 08, Žin., 2001, Nr.
             39 straipsnis.
 Lietuvos Respublikos Vyriausybė:
             1) iki 1995 m. balandžio 15
-d. nustato PVM kompensacinį tarifą ir jo taikymo tvarką ūkininkams, kurių metinės
-pajamos neviršija 50 tūkst. litų. Ši tvarka pradedama taikyti realizuotai
-produkcijai ir suteiktoms paslaugoms nuo 1995 m. liepos 1 dienos.
+d. nustato PVM kompensacinį tarifą ir jo taikymo tvarką ūkininkams, kurių
+metinės pajamos neviršija 50 tūkst. litų. Ši tvarka pradedama taikyti
+realizuotai produkcijai ir suteiktoms paslaugoms nuo 1995 m. liepos 1 dienos.
 Straipsnio
 pakeitimai:
 Nr.
@@ -1300,7 +1361,8 @@ Nr.
 I-423,
 94.04.07, Žin., 1994, Nr. 28-489 (94.04.15)
 DĖL
-LIETUVOS RESPUBLIKOS PRIDĖTOSIOS VERTĖS MOKESČIO ĮSTATYMO PAKEITIMO IR PAPILDYMO
+LIETUVOS RESPUBLIKOS PRIDĖTOSIOS VERTĖS MOKESČIO ĮSTATYMO PAKEITIMO IR
+PAPILDYMO
 
 3.
 Lietuvos
@@ -1565,7 +1627,8 @@ PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 6, 7, 17, 25, 32,
 Šis įstatymas įsigalioja nuo 2000 m.
 spalio 1 d.
 Mokėtojams, iki šio įstatymo
-įsigaliojimo pateikusiems prašymą gražinti (įskaityti) PVM skirtumą, įsigaliojus šiam įstatymui, negrąžintas
+įsigaliojimo pateikusiems prašymą gražinti (įskaityti) PVM skirtumą,
+įsigaliojus šiam įstatymui, negrąžintas
 (neįskaitytas) skirtumas įskaitomas (grąžinamas), kaip nustatyta šiame
 įstatyme.
 
@@ -1643,7 +1706,7 @@ Nr. IX-255, 2001 04 17, Žin., 2001, Nr.
 PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 4 STRAIPSNIO
 PAKEITIMO ĮSTATYMAS
 Šis
-įstatymas įsigalioja nuo 2001 m.                liepos 1 d.
+įstatymas įsigalioja nuo 2001 m. liepos 1 d.
 
 35.
 Lietuvos Respublikos Seimas, Įstatymas
@@ -1668,7 +1731,18 @@ Nr. IX-311, 2001 05 08, Žin., 2001, Nr.
 PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 13 STRAIPSNIO
 PAPILDYMO ĮSTATYMAS
 
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-407](../../pakeitimai/2001/IX-407.md), 2001-06-26, Žin., 2001, Nr.
+56-1982 (2001-06-30)
+PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO 17 IR 32 STRAIPSNIŲ
+PAKEITIMO ĮSTATYMAS
+Šis įstatymas
+įsigalioja nuo 2001 m. liepos 1 d.
+Iki šio įstatymo įsigaliojimo negrąžintas (neįskaitytas)
+PVM skirtumas grąžinamas (įskaitomas) vadovaujantis šio įstatymo nuostatomis.
+
 *** Pabaiga ***
 
-Redagavo: Aušrinė Trapinskienė (2001 05 23)
-                  autrap@lrs.lt
+Redagavo: Angonita Rupšytė (2001-07-04)
+                  anrups@lrs.lt
