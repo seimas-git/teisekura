@@ -1,6 +1,4 @@
-LIETUVOS RESPUBLIKOS
-TARPTAUTINIŲ SUTARČIŲ
-ĮSTATYMAS
+LIETUVOS RESPUBLIKOS TARPTAUTINIŲ SUTARČIŲ ĮSTATYMAS
 
 1999 m. birželio 22 d. Nr. VIII-1248
 Vilnius
@@ -137,4 +135,4 @@ Lietuvos Respublikos tarptautinės sutartys Užsienio reikalų ministerijos teik
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
