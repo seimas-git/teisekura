@@ -15,9 +15,10 @@ BENDROJI DALIS
 
 1. Bendrija yra kelių fizinių ar juridinių asmenų, taip pat fizinių ir juridinių asmenų bendrosios jungtinės veiklos sutartimi įsteigta įmonė komercinei-ūkinei ir kitokiai įstatymų nedraudžiamai veiklai bendru firmos vardu, sujungus jų turtą į bendrąją dalinę nuosavybę.
 
-2. Bendrijoje turi būti ne mažiau kaip 2 ir ne daugiau kaip 20 narių. Bendrijos nariu negali būti valstybinės valdžios ir valdymo organai, valstybinės ir valstybinės akcinės įmonės, išskyrus tuos atvejus, kai jos yra konsorciumų, steigiamų kaip tikrosios ar ūkinės bendrijos, nariai.
+2. Bendrijoje turi būti ne mažiau kaip 2 ir ne daugiau kaip 20 narių. Bendrijos nariu negali būti valstybinės valdžios ir valdymo organai, valstybinės ir valstybinės akcinės įmonės, išskyrus tuos atvejus, kai jos yra konsorciumų, steigiamų kaip tikrosios ūkinės bendrijos, nariai.
 Straipsnio dalies pakeitimai:
 [Nr. I-233](../../pakeitimai/1993/I-233.md), 1993-07-15, Žin., 1993, Nr. 32-731 (1993-07-28), i. k. 0931010ISTA000I-233
+[Nr. I-249](../../pakeitimai/1993/I-249.md), 1993-09-21, Žin., 1993, Nr. 49-964 (1993-09-29), i. k. 0931010ISTA000I-249
 
 3. Bendrija nėra juridinis asmuo.
 
@@ -305,4 +306,9 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-233](../../pakeitimai/1993/I-233.md), 1993-07-15, Žin., 1993, Nr. 32-731 (1993-07-28), i. k. 0931010ISTA000I-233
+Dėl Lietuvos Respublikos ūkinių bendrijų įstatymo pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-249](../../pakeitimai/1993/I-249.md), 1993-09-21, Žin., 1993, Nr. 49-964 (1993-09-29), i. k. 0931010ISTA000I-249
 Dėl Lietuvos Respublikos ūkinių bendrijų įstatymo pakeitimo
