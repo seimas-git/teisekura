@@ -125,6 +125,10 @@ Teismui iškėlus įmonės bankroto bylą:
 įmonės valdymo organai netenka savo įgaliojimų. Jei įmonės bankroto byla yra nutraukiama dėl šiame įstatyme numatytų priežasčių, tai įmonės valdymo organai turi teisę toliau vykdyti savo funkcijas;
 uždraudžiamas visų finansinių prievolių, įskaitant palūkanas ir mokesčius, mokėjimas, išieškojimas teismine ar ne ginčo tvarka, taip pat be atskiro teismo leidimo uždraudžiama dalinti ar kitaip skirstyti įmonės turtą, išskyrus einamuosius mokėjimus, reikalingus įmonės veiklos procesui bylos nagrinėjimo metu palaikyti.
 
+Jeigu įmonės, kuriai iškelta bankroto byla, turtas buvo areštuotas baudžiamojoje byloje, visi su šio turto areštu susiję dokumentai gali būti perduoti bankroto bylą nagrinėjančiam teismui ir apie tai pranešta areštuoto turto saugotojui. Klausimus, susijusius su šio turto areštu, sprendžia bankroto bylą nagrinėjantis teismas. Baudžiamojoje byloje paskirtam turto saugotojui išlieka visos su areštuoto turto apsauga susijusios teisės ir pareigos, iki bus panaikintas to turto areštas.
+Papildyta straipsnio dalimi:
+[Nr. I-1632](../../pakeitimai/1996/I-1632.md), 1996-11-19, Žin., 1996, Nr. 116-2700 (1996-12-04), i. k. 0961010ISTA00I-1632
+
 7 straipsnis. Įmonės administratorius
 
 Administratorius – tai įmonės bankroto bylos nagrinėjimo laikotarpiui skiriamas įmonės valdytojas.
@@ -160,6 +164,10 @@ Straipsnio dalies pakeitimai:
 [Nr. I-1325](../../pakeitimai/1996/I-1325.md), 1996-05-02, Žin., 1996, Nr. 43-1045 (1996-05-10), i. k. 0961010ISTA00I-1325
 
 Teismas turi teisę iki bylos nagrinėjimo pabaigos priimti kreditorių ieškinius, kurie buvo pateikti pažeidus dėl svarbių priežasčių šio straipsnio pirmojoje dalyje nustatytą terminą.
+
+Tais atvejais, kai bankroto bylą nagrinėjančiam teismui perduodami kreditoriaus civiliniai ieškiniai Baudžiamojo proceso kodekso nustatyta tvarka, laikoma, kad šio straipsnio pirmojoje dalyje nustatyti terminai perduotiems ieškiniams nepraleisti. Šie kreditorių ieškiniai bankroto bylą nagrinėjančiam teismui gali būti perduodami tik iki bankroto bylos nagrinėjimo pabaigos.
+Papildyta straipsnio dalimi:
+[Nr. I-1632](../../pakeitimai/1996/I-1632.md), 1996-11-19, Žin., 1996, Nr. 116-2700 (1996-12-04), i. k. 0961010ISTA00I-1632
 
 III SKIRSNIS
 KREDITORIŲ SUSIRINKIMAS
@@ -446,3 +454,8 @@ Dėl Lietuvos Respublikos įmonių bankroto įstatymo 4 straipsnio papildymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1325](../../pakeitimai/1996/I-1325.md), 1996-05-02, Žin., 1996, Nr. 43-1045 (1996-05-10), i. k. 0961010ISTA00I-1325
 Lietuvos Respublikos įmonių bankroto įstatymo 9 ir 10 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1632](../../pakeitimai/1996/I-1632.md), 1996-11-19, Žin., 1996, Nr. 116-2700 (1996-12-04), i. k. 0961010ISTA00I-1632
+Lietuvos Respublikos įmonių bankroto įstatymo 6 ir 9 straipsnių papildymo įstatymas
