@@ -515,7 +515,9 @@ Pakeistas skirsnio pavadinimas:
 
 2) reorganizuojamos bendrovės turto įvertinimo ar perkainojimo aktas;
 
-3) teisių bei prievolių perėmimo tvarka ir terminai;
+3) teisių bei prievolių, įskaitant nesumokėtas į valstybinio socialinio draudimo fondo biudžetą, taip pat mokesčio administratoriaus pareigūnų ir kitų valstybės institucijų priskaičiuotas sumas, tarp jų baudas ir delspinigius, iki po reorganizavimo veikiančių įmonių įstatų įregistravimo įstatymų nustatyta tvarka, perėmimo tvarka ir terminai;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-379](../../pakeitimai/1997/VIII-379.md), 1997-07-02, Žin., 1997, Nr. 69-1740 (1997-07-23), i. k. 0971010ISTAVIII-379
 
 4) bendrovių, kurios yra reorganizuojamos, pajininkų pajų paskirstymo po reorganizavimo tvarka;
 
@@ -605,9 +607,10 @@ Straipsnio dalies pakeitimai:
 
 3. Likvidatoriai turi pateikti įmonių rejestro pareigūnui nutarimą dėl bendrovės likvidavimo. Prie pranešimo pridedama susirinkimo protokolas, likvidatorių vardai, pavardės ir adresai.
 
-4. Pajininkams negali būti išmokėta jų turto dalis, kol nėra patenkinti kreditorių reikalavimai ir kitos pretenzijos. Kreditorių reikalavimai pradedami tenkinti tik tada, kai bendrovė yra sumokėjusi mokesčius valstybei, o bendrovės bankroto atveju – Lietuvos Respublikos įmonių bankroto įstatymo nustatyta tvarka.
+4. Pajininkams negali būti išmokėta jų turto dalis, kol nėra patenkinti kreditorių reikalavimai ir kitos pretenzijos. Kreditorių reikalavimai pradedami tenkinti tada, kai bendrovė yra sumokėjusi mokesčius valstybei, įskaitant nesumokėtas į valstybinio socialinio draudimo fondo biudžetą, taip pat mokesčio administratoriaus pareigūnų ir kitų valstybės institucijų priskaičiuotas sumas, tarp jų baudas ir delspinigius, iki likviduojamos bendrovės veiklos nutraukimo įregistravimo įstatymų nustatyta tvarka, o bendrovės bankroto atveju – Lietuvos Respublikos įmonių bankroto įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. I-256](../../pakeitimai/1993/I-256.md), 1993-09-28, Žin., 1993, Nr. 52-997 (1993-10-13), i. k. 0931010ISTA000I-256
+[Nr. VIII-379](../../pakeitimai/1997/VIII-379.md), 1997-07-02, Žin., 1997, Nr. 69-1740 (1997-07-23), i. k. 0971010ISTAVIII-379
 
 5. Patenkinus kreditorių reikalavimus , kilus narių ginčui dėl likusio turto ar turto dalies padalijimo, likvidatoriai sustabdo turto, dėl kurio ginčijamasi, dalijimą. Likviduojamosios bendrovės narių tarpusavio ginčai ir ginčai su likvidatoriais nagrinėjami teismine tvarka.
 Straipsnio dalies pakeitimai:
@@ -702,3 +705,8 @@ Lietuvos Respublikos žemės ūkio bendrovių įstatymo 3, 11, 14, 15, 16, 17, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-118](../../pakeitimai/1997/VIII-118.md), 1997-02-18, Žin., 1997, Nr. 20-445 (1997-03-07), i. k. 0971010ISTAVIII-118
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo 4, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 29, 33 straipsnių pakeitimo ir papildymo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-379](../../pakeitimai/1997/VIII-379.md), 1997-07-02, Žin., 1997, Nr. 69-1740 (1997-07-23), i. k. 0971010ISTAVIII-379
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo 29 ir 33 straipsnių papildymo įstatymas
