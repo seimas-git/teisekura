@@ -1,22 +1,33 @@
-@D1=19911217;D2=19960417;D3=19960515
+@D1=19911217;D2=19960613;D3=19960624
 
-@D1=19911217;D2=19960417;D3=19960515
+@D1=19911217;D2=19960613;D3=19960624
 Pakeitimai:
  1.
  Parlamentas,
 Įstatymas
-{#96CPAA1288 ;} Nr.
-1-1288, 96.04.17, Žin., 1996, Nr. 41-986 (96.05.08)
+{#19960417AA1288 ;}
+Nr. 1-1288, 96.04.17, Žin., 1996, Nr. 41-986 (96.05.08)
  LIETUVOS
 RESPUBLIKOS ATOSTOGŲ ĮSTATYMO 6 IR 16 STRAIPSNIŲ
  PAKEITIMO IR
 PAPILDYMO ĮSTATYMAS
 
+ 2.
+ Parlamentas,
+Įstatymas
+{#19960613AA1383 ;}
+Nr. 1-1383, 96.06.13, Žin., 1996, Nr. 57-1348 (96.06.19)
+ LIETUVOS
+RESPUBLIKOS ATOSTOGŲ ĮSTATYMO 15 STRAIPSNIO PAKEITIMO
+ LAIKINASIS
+ĮSTATYMAS
+
  *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
 
-ATOSTOGŲ ĮSTATYMAS
+                        ATOSTOGŲ
+ĮSTATYMAS
 
                  I
 skirsnis. BENDRIEJI NUOSTATAI
@@ -204,10 +215,10 @@ susitarus,  atostogos  suteikiamos  pageidaujamu
 laiku.
 
 Besimokantiesiems  neatsitraukus  nuo  darbo  atostogos,  jų
-pageidavimu, derinamos
-prie egzaminų,  įskaitų, diplominio darbo
-gynimo,
-laboratorinių darbų ir konsultacijų laiko.
+pageidavimu,
+derinamos  prie egzaminų,  įskaitų, diplominio darbo
+gynimo, laboratorinių
+darbų ir konsultacijų laiko.
 
      10 straipsnis.
 Kasmetinių atostogų pratęsimo ir perkėlimo
@@ -255,10 +266,10 @@ Atšaukimas iš kasmetinių atostogų
 atostogų leidžiama tik darbuotojui sutikus.
      Nepanaudota
 atostogų  dalis turi  būti suteikiama kitu darbo
-metų laiku  arba prijungiama
-prie kitų  darbo metų  atostogų šio
-įstatymo 11
-straipsnyje nustatyta tvarka.
+metų laiku  arba
+prijungiama  prie kitų  darbo metų  atostogų šio
+įstatymo 11 straipsnyje
+nustatyta tvarka.
 
      13 straipsnis.
 Laikotarpiai, įskaitomi į darbo stažą, už
@@ -275,8 +286,8 @@ vieta (pareigos)  ir
 visas  darbo užmokestis  arba jo dalis, taip
 pat, kai jam mokama
 stipendija arba kitokios išmokos;
-     laikas, kai  darbuotojas
-gavo  laikinojo  nedarbingumo  arba
+     laikas, kai
+darbuotojas gavo  laikinojo  nedarbingumo  arba
 nėštumo ir gimdymo
 pašalpą;
      nemokamos
@@ -324,18 +335,38 @@ užmokestis.
 darbo  užmokesčio  apskaičiavimo  tvarką  nustato
 Lietuvos Respublikos
 Vyriausybė.
+***[3 dalies
+redakcija nuo 19960620 iki 19961031 imtinai]
+     Darbo
+užmokestis už kasmetines minimalias atostogas mokamas
+ne vėliau  kaip
+prieš  tris kalendorines  dienas iki  prasidedant
+atostogoms. Darbo
+užmokestis už  kasmetines pailgintas atostogas
+mokamas dalimis. Už
+pirmąją atostogų dalį (30 kalendorinių dienų)
+sumokama ne  vėliau
+kaip  prieš  tris  kalendorines  dienas  iki
+prasidedant
+atostogoms,  o už  likusią atostogų  dalį - ne vėliau
+kaip prieš tris
+kalendorines dienas iki jų tęsinio.
+***[3 dalies
+redakcija nuo 19961101 ]
      Darbo
 užmokestis  už atostogas  mokamas ne vėliau kaip prieš
 tris kalendorines
 dienas iki prasidedant atostogoms.
+***[3 dalies laikino
+pakeitimo pabaiga]
      Jei
 darbuotojui  priklausantis  darbo  užmokestis  nustatytu
 laiku nesumokamas ne
 dėl darbuotojo kaltės, atostogos pratęsiamos
 tiek dienų,  kiek
 buvo  delsiama  sumokėti  darbo  užmokestį,  už
-praleistą laiką mokant
-kaip už atostogas.
+praleistą laiką
+mokant kaip už atostogas.
 
      16 straipsnis.
 Piniginė kompensacija už nepanaudotas
@@ -506,8 +537,8 @@ pasirengti  ir laikyti  - po dvi dienas kiekvienai
 darbams  atlikti ir  konsultavimuisi -  tiek
 dienų, kiek nurodyta
 mokymo planuose ir tvarkaraščiuose;
-     diplominiam
-darbui baigti ir ginti - trisdešimt kalendorinių
+     diplominiam darbui
+baigti ir ginti - trisdešimt kalendorinių
 dienų;
      valstybiniams
 egzaminams  (tarp  jų  ir  vidurinės  bendrojo
@@ -515,8 +546,8 @@ lavinimo  mokyklos
 brandos  atestato  egzaminui)  pasirengti  ir
 laikyti - po šešias
 dienas kiekvienam egzaminui.
-     Į atostogų
-laiką neįskaitomas kelionėje sugaištas laikas.
+     Į atostogų laiką
+neįskaitomas kelionėje sugaištas laikas.
 
      24 straipsnis.
 Atostogų, suteikiamų besimokantiesiems
@@ -525,8 +556,8 @@ neatsitraukus nuo darbo,  apmokėjimo sąlygos
 
      Šio įstatymo
 23 straipsnyje nurodytiems darbuotojams, kurie
-mokosi,   laiko
-stojamuosius   egzaminus   į   aukštąsias   ir
+mokosi,   laiko    stojamuosius
+egzaminus   į   aukštąsias   ir
 aukštesniąsias
 mokyklas  su  įmonių  siuntimais,  už  suteikiamas
 atostogas  šios
@@ -612,8 +643,8 @@ TARYBOS
 PIRMININKAS
 VYTAUTAS LANDSBERGIS
 
-Vilnius, 1991 m.
-gruodžio 17 d.
+Vilnius, 1991 m. gruodžio
+17 d.
           Nr.I-2113
 
 _
