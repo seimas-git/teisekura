@@ -458,6 +458,13 @@ Jeigu licenciatas įrodo, kad norint išvengti nuostolių reikia imtis neatidėl
 
 Jeigu patento objektas yra gaminio gamybos būdas ir atsakovo gaminamas gaminys yra naujas ir yra pagrindo spėti, jog jis gaminamas pažeidžiant patentą, o ieškovas negali nustatyti, kokiu būdu pagamintas gaminys, tai atsakovas privalo įrodyti, kad gaminys nepažeidžia patento.
 
+411 straipsnis. Muitinės priežiūros priemonių taikymas
+
+Gaminiams, kurių importas į Lietuvos Respubliką ir eksportas iš jos laikytinas išradimo patento savininko teisių pažeidimu, gali būti taikomos įstatymų nustatytos muitinės priežiūros priemonės.
+
+Papildyta straipsniu:
+[Nr. IX-118](../../pakeitimai/2000/IX-118.md), 2000-12-21, Žin., 2000, Nr. 113-3612 (2000-12-30), i. k. 1001010ISTA00IX-118
+
 42 straipsnis. Patento pažeidimo fakto nebuvimo nustatymas
 
 Suinteresuotas asmuo turi teisę pareikšti patento savininkui ieškinį, prašydamas teismo nustatyti, kad jo veikla nepažeidžia savininkui išduoto patento.
@@ -665,3 +672,8 @@ Lietuvos Respublikos patentų įstatymo 7, 8, 22 straipsnių pakeitimo ir papild
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1738](../../pakeitimai/2000/VIII-1738.md), 2000-06-15, Žin., 2000, Nr. 54-1560 (2000-07-05), i. k. 1001010ISTAIII-1738
 Lietuvos Respublikos patentų įstatymo 26, 39, 40 straipsnių pakeitimo ir papildymo bei 38 straipsnio pripažinimo netekusiu galios įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-118](../../pakeitimai/2000/IX-118.md), 2000-12-21, Žin., 2000, Nr. 113-3612 (2000-12-30), i. k. 1001010ISTA00IX-118
+Lietuvos Respublikos patentų įstatymo papildymo 41(1) straipsniu įstatymas
