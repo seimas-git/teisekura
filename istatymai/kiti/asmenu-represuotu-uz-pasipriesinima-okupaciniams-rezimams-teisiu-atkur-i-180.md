@@ -41,7 +41,7 @@ Papildyta straipsniu:
 [Nr. I-1051](../../pakeitimai/1995/I-1051--asmenu-represuotu-uz-pasipriesinima-okupaciniams-rezimams-teisiu-atkur-i-180.md), 1995-09-28, Žin., 1995, Nr. 85-1915 (1995-10-18), i. k. 0951010ISTA00I-1051
 
 6. Šio įstatymo 4 straipsnio trečiojoje dalyje bei 5 straipsnyje numatytais atvejais Lietuvos Aukščiausiojo Teismo pirmininkas per keturiolika dienų nuo teikimo ar skundo gavimo sudaro trijų teisėjų kolegiją, kuri nagrinėja teikimą ar skundą dėl sprendimų išduoti pažymėjimus arba atsisakymo juos išduoti pagrįstumo.
-Trijų teisėjų kolegija, gavusi teikimą arba skundą, gali pavesti Generalinei prokuratūrai prie Lietuvos Aukščiausiojo Teismo atlikti papildomą tyrimą, kuris turi būti pabaigtas per du mėnesius.
+Trijų teisėjų kolegija, gavusi teikimą arba skundą, gali pavesti, o jeigu pareiškėjas reikalauja, paveda Generalinei prokuratūrai prie Lietuvos Aukščiausiojo Teismo atlikti papildomą tyrimą, kuris turi būti pabaigtas per du mėnesius.
 Teisėjų kolegija gautą teikimą ar skundą privalo išnagrinėti per tris mėnesius. Jeigu byla yra didelė ir sudėtinga, taip pat jeigu reikia atlikti papildomą tyrimą, Lietuvos Aukščiausiojo Teismo pirmininkas gali pratęsti terminą, tačiau ne daugiau kaip dar trims mėnesiams.
 Teismo posėdyje, kuriame nagrinėjamas teikimas ar skundas dėl sprendimo išduoti pažymėjimą arba atsisakymo jį išduoti pagrįstumo, gali dalyvauti prokuroras, asmuo, kuriam buvo išduotas pažymėjimas arba atsisakyta jį išduoti, šio asmens atstovas, nukentėjusysis, nukentėjusiojo atstovas. Šių asmenų neatvykimas nagrinėti bylą nekliudo.
 Bylos nagrinėjimas pradedamas teisėjo pranešimu, kuriame jis išdėsto bylos ir papildomos medžiagos esmę, teikimo ar skundo argumentus. Posėdyje gali būti apklausiami liudytojai.
@@ -56,8 +56,8 @@ Po to teismas priima vieną iš šių nutarčių:
 Teisėjų kolegijos sprendimas galutinis.
 Kolegijos posėdžio metu teismo posėdžių sekretorius rašo protokolą, kurį pasirašo teisėjas (pranešėjas).
 
-Papildyta straipsniu:
-[Nr. I-1051](../../pakeitimai/1995/I-1051--asmenu-represuotu-uz-pasipriesinima-okupaciniams-rezimams-teisiu-atkur-i-180.md), 1995-09-28, Žin., 1995, Nr. 85-1915 (1995-10-18), i. k. 0951010ISTA00I-1051
+Straipsnio pakeitimai:
+[Nr. I-1441](../../pakeitimai/1996/I-1441.md), 1996-07-04, Žin., 1996, Nr. 67-1603 (1996-07-17), i. k. 0961010ISTA00I-1441
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
@@ -77,3 +77,8 @@ Dėl Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešini
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1082](../../pakeitimai/1995/I-1082.md), 1995-10-31, Žin., 1995, Nr. 94-2086 (1995-11-17), i. k. 0951010ISTA00I-1082
 Dėl Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atstatymo" papildymo
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1441](../../pakeitimai/1996/I-1441.md), 1996-07-04, Žin., 1996, Nr. 67-1603 (1996-07-17), i. k. 0961010ISTA00I-1441
+Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atstatymo" 6 straipsnio pakeitimo įstatymas
