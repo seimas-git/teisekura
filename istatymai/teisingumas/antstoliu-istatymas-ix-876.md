@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2002, Nr. 53-2042, i. k. 1021010ISTA00IX-876
+
 LIETUVOS RESPUBLIKOS
 ANTSTOLIŲ
 Į S T A T Y M A S
@@ -107,7 +109,9 @@ Antstolis, vykdydamas šiame Įstatyme numatytą veiklą, negali eiti kitų apmo
 
 1. Antstolio įgaliojimai teisingumo ministro įsakymu gali būti sustabdomi, jei:
 
-1) antstolis patraukiamas kaltinamuoju. Antstolio įgaliojimai sustabdomi iki sprendimo baudžiamojoje byloje įsiteisėjimo. Jei baudžiamoji byla nutraukiama arba įsiteisėja išteisinamasis nuosprendis, teisingumo ministro įsakymu antstolio įgaliojimai atnaujinami;
+1) antstolis yra įtariamas arba kaltinamas padaręs nusikalstamą veiką. Antstolio įgaliojimai sustabdomi iki sprendimo baudžiamojoje byloje įsiteisėjimo. Jei baudžiamoji byla nutraukiama arba įsiteisėja išteisinamasis nuosprendis, teisingumo ministro įsakymu antstolio įgaliojimai atnaujinami;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1459](../../pakeitimai/2003/IX-1459.md), 2003-04-03, Žin., 2003, Nr. 38-1704 (2003-04-24), i. k. 1031010ISTA0IX-1459
 
 2) atlikus antstolio veiklos patikrinimą, buvo nustatyta šiurkščių pažeidimų tvarkant, saugant ir naudojant pinigines lėšas ar kitas materialines vertybes, kurios antstoliui buvo patikėtos ar buvo gautos jam atliekant šiame Įstatyme nustatytas funkcijas ir dėl to iškelta drausmės byla. Šiuo atveju antstolio įgaliojimai gali būti sustabdyti, kol bus išnagrinėta drausmės byla;
 
@@ -577,3 +581,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1459](../../pakeitimai/2003/IX-1459.md), 2003-04-03, Žin., 2003, Nr. 38-1704 (2003-04-24), i. k. 1031010ISTA0IX-1459
+Lietuvos Respublikos antstolių įstatymo 11 straipsnio pakeitimo įstatymas
