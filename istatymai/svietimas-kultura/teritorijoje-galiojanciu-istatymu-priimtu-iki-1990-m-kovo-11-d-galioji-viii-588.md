@@ -45,10 +45,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin., 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
-10) Lietuvos Respublikos tautinių mažumų įstatymą, priimtą 1989 m. lapkričio 23 d., (Žin., 1989, Nr. 34-485; 1991, Nr. 4-117) – iki 2003 m. sausio 1 d.
+10) Lietuvos Respublikos tautinių mažumų įstatymą, priimtą 1989 m. lapkričio 23 d., (Žin., 1989, Nr. 34-485; 1991, Nr. 4-117) – iki 2003 m. liepos 1 d.
 Straipsnio punkto pakeitimai:
 [Nr. IX-416](../../pakeitimai/2001/IX-416.md), 2001-06-28, Žin., 2001, Nr. 56-1985 (2001-06-30), i. k. 1011010ISTA00IX-416
 [Nr. IX-1000](../../pakeitimai/2002/IX-1000.md), 2002-06-27, Žin., 2002, Nr. 72-3015 (2002-07-17), i. k. 1021010ISTA0IX-1000
+[Nr. IX-1242](../../pakeitimai/2002/IX-1242.md), 2002-12-10, Žin., 2002, Nr. 123-5533 (2002-12-24), i. k. 1021010ISTA0IX-1242
 
 Straipsnio pakeitimai:
 [Nr. VIII-1470](../../pakeitimai/1999/VIII-1470.md), 1999-12-07, Žin., 1999, Nr. 107-3101 (1999-12-17), i. k. 0991010ISTAIII-1470
@@ -103,4 +104,9 @@ Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m.
 9.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1167](../../pakeitimai/2002/IX-1167.md), 2002-10-31, Žin., 2002, Nr. 112-4972 (2002-11-22); Žin., 2002, Nr. 113-0 (2002-11-27), i. k. 1021010ISTA0IX-1167
+Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1242](../../pakeitimai/2002/IX-1242.md), 2002-12-10, Žin., 2002, Nr. 123-5533 (2002-12-24), i. k. 1021010ISTA0IX-1242
 Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
