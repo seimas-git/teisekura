@@ -137,13 +137,14 @@ Papildyta straipsnio dalimi:
 
 3. Vyriausybės ar jos įgaliotų valstybės institucijų patvirtintos branduolinės saugos ir radiacinės apsaugos normos bei taisyklės yra privalomos visoms valstybės valdymo, savivaldos institucijoms, įmonėms, įstaigoms, organizacijoms, jų susivienijimams, pareigūnams ir kitiems asmenims, kurių veikla susijusi su branduolinės energetikos objektų eksploatavimu ir branduolinių bei radioaktyviųjų medžiagų juose naudojimu ar tvarkymu. Saugos garantijos branduolinėje energetikoje grindžiamos Lietuvos Respublikos įstatymų, poįstatyminių aktų ir Lietuvos Respublikos tarptautinių sutarčių reikalavimais, taip pat Tarptautinės atominės energijos agentūros (TATENA), kitų tarptautinių organizacijų ar institucijų rekomendacijomis.
 
-5 straipsnis. Branduolinės energetikos objektų nuosavybė
+5 straipsnis. Branduolinės energetikos objektų ir branduolinių medžiagų nuosavybė
 
-1. Branduolinės energetikos objektai Lietuvos Respublikoje yra valstybės nuosavybė.
+1. Branduolinės energetikos objektai nuosavybės teise priklauso valstybei ir (ar) turintiems šio įstatymo numatytas licencijas juridiniams asmenims.
 
-2. Branduolinės ir radioaktyviosios medžiagos gali priklausyti nuosavybės teise pagal Lietuvos Respublikos įstatymus įsteigtai įmonei, kurios įstatuose numatyta atitinkama ūkinė veikla.
+2. Branduolinės ir radioaktyviosios medžiagos nuosavybės teise gali priklausyti valstybei ir (ar) turintiems šio įstatymo numatytas licencijas juridiniams asmenims.
 
-3. Branduolinis kuras yra tik Lietuvos Respublikos valstybės įmonių nuosavybė.
+Straipsnio pakeitimai:
+[Nr. IX-1021](../../pakeitimai/2002/IX-1021.md), 2002-07-02, Žin., 2002, Nr. 72-3020 (2002-07-17), i. k. 1021010ISTA0IX-1021
 
 ANTRASIS SKIRSNIS
 BRANDUOLINĖS ENERGETIKOS VALDYMAS
@@ -204,7 +205,9 @@ Straipsnio punkto pakeitimai:
 
 Ūkio ministerija:
 
-1) vykdo branduolinės energetikos objektus eksploatuojančių organizacijų steigėjo funkcijas;
+1) įgyvendina branduolinės energetikos objektus eksploatuojančių organizacijų dalyvio teises ir pareigas;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1021](../../pakeitimai/2002/IX-1021.md), 2002-07-02, Žin., 2002, Nr. 72-3020 (2002-07-17), i. k. 1021010ISTA0IX-1021
 
 2) įgyvendina valstybės politiką branduolinės energetikos srityje;
 
@@ -1053,3 +1056,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo 1, 2, 48, 49, 50, 51 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-586](../../pakeitimai/2001/IX-586.md), 2001-11-08, Žin., 2001, Nr. 99-3520 (2001-11-28), i. k. 1011010ISTA00IX-586
 Lietuvos Respublikos branduolinės energijos įstatymo 16 ir 32 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1021](../../pakeitimai/2002/IX-1021.md), 2002-07-02, Žin., 2002, Nr. 72-3020 (2002-07-17), i. k. 1021010ISTA0IX-1021
+Lietuvos Respublikos branduolinės energijos įstatymo 5 ir 9 straipsnių pakeitimo įstatymas
