@@ -132,14 +132,10 @@ INVESTAVIMO YPATUMAI
 
 1. Investicijos Lietuvos Respublikoje leidžiamos į visas teisėtas komercines-ūkines veiklas, atsižvelgiant į šio ir kitų Lietuvos Respublikos įstatymų nustatytus apribojimus.
 
-2. Užsienio investicijos neleidžiamos į šias komercines-ūkines veiklas:
-
-1) valstybės saugumo ir gynybos užtikrinimo (išskyrus investicijas iš Lietuvos pasirinktos europinės ir transatlantinės integracijos kriterijus atitinkančių užsienio subjektų, jei tam pritaria Valstybės gynimo taryba);
-
-2) loterijų organizavimo.
-
+2. Užsienio investicijos neleidžiamos į valstybės saugumo ir gynybos užtikrinimo veiklą (išskyrus investicijas iš Lietuvos pasirinktos europinės ir transatlantinės integracijos kriterijus atitinkančių ūkio subjektų, jei tam pritaria Valstybės gynimo taryba).
 Straipsnio dalies pakeitimai:
 [Nr. VIII-1558](../../pakeitimai/2000/VIII-1558.md), 2000-02-17, Žin., 2000, Nr. 20-495 (2000-03-08), i. k. 1001010ISTAIII-1558
+[Nr. IX-1665](../../pakeitimai/2003/IX-1665.md), 2003-07-01, Žin., 2003, Nr. 73-3345 (2003-07-23), i. k. 1031010ISTA0IX-1665
 
 3. Investuojant į steigiamą ūkio subjektą, kurio veikla pagal Lietuvos Respublikos įmonių įstatymą ir kitus tą veiklos sritį reglamentuojančius įstatymus yra licencijuojama, ūkio subjektas savo veiklai privalo įsigyti licenciją įstatymų ir kitų teisės aktų nustatyta tvarka.
 
@@ -266,3 +262,8 @@ Lietuvos Respublikos investicijų įstatymo 2, 3 ir 10 straipsnių pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1645](../../pakeitimai/2003/IX-1645.md), 2003-06-24, Žin., 2003, Nr. 69-3119 (2003-07-10), i. k. 1031010ISTA0IX-1645
 Lietuvos Respublikos investicijų įstatymo 2, 12, 13 straipsnių pakeitimo ir papildymo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1665](../../pakeitimai/2003/IX-1665.md), 2003-07-01, Žin., 2003, Nr. 73-3345 (2003-07-23), i. k. 1031010ISTA0IX-1665
+Lietuvos Respublikos investicijų įstatymo 8 straipsnio pakeitimo įstatymas
