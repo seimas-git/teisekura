@@ -215,10 +215,11 @@ Pakeistas skirsnio pavadinimas:
 
 15 straipsnis. Valstybės rinkliava
 
-Už kelių transporto priemonių registravimą, dokumentų, licencijų (leidimų) verstis keleivių ir krovinių vežimais išdavimą mokama nustatyto dydžio valstybės rinkliava.
+Už licencijų (leidimų) verstis kelių transporto ūkine komercine veikla, kitų su kelių transporto veikla susijusių juridinę galią turinčių dokumentų ir jų dublikatų išdavimą mokama nustatyto dydžio valstybės rinkliava.
 
 Straipsnio pakeitimai:
 [Nr. IX-283](../pakeitimai/2001/IX-283.md), 2001-04-19, Žin., 2001, Nr. 39-1353 (2001-05-09), i. k. 1011010ISTA00IX-283
+[Nr. IX-2328](../pakeitimai/2004/IX-2328.md), 2004-07-08, Žin., 2004, Nr. 116-4318 (2004-07-27), i. k. 1041010ISTA0IX-2328
 
 16 straipsnis. Tarifai
 
@@ -765,3 +766,8 @@ Lietuvos Respublikos kelių transporto kodekso 1, 2, 4, 7, 8, 13, 14, 16, 17, 18
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2195](../pakeitimai/2004/IX-2195.md), 2004-04-29, Žin., 2004, Nr. 73-2529 (2004-04-30), i. k. 1041010ISTA0IX-2195
 Lietuvos Respublikos kelių transporto kodekso 1, 3, 8, 11, 16 straipsnių pakeitimo ir papildymo bei Kodekso papildymo priedu įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2328](../pakeitimai/2004/IX-2328.md), 2004-07-08, Žin., 2004, Nr. 116-4318 (2004-07-27), i. k. 1041010ISTA0IX-2328
+Lietuvos Respublikos kelių transporto kodekso 15 straipsnio pakeitimo įstatymas
