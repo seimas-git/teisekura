@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1995, Nr. 20-449, i. k. 0951010ISTA000I-798
+
 LIETUVOS RESPUBLIKOS DAUGIABUČIŲ NAMŲ SAVININKŲ BENDRIJŲ ĮSTATYMAS
 
 1995 m. vasario 21 d. Nr. I-798
@@ -39,7 +41,10 @@ II. BENDRIJOS STEIGIMAS
 
 5 straipsnis. Bendrijos steigimas
 
-Daugiabučių namų savininkai arba savivaldybės meras (valdyba) šaukia savininkų susirinkimus bendrijai steigti. Name arba keliuose namuose, susietuose bendrojo naudojimo inžinerine įranga, gali būti steigiama tik viena daugiabučių namų savininkų bendrija.
+Daugiabučių namų savininkai arba savivaldybės meras (valdyba) šaukia savininkų susirinkimus bendrijai steigti. Name arba keliuose namuose, susietuose bendrojo naudojimo inžinerine įranga, jei nėra galimybės jų atskirai eksploatuoti, steigiama tik viena daugiabučių namų savininkų bendrija.
+
+Straipsnio pakeitimai:
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
 
 6 straipsnis. Bendrijos steigiamasis susirinkimas
 
@@ -149,7 +154,9 @@ Aukščiausiasis bendrijos valdymo organas yra bendrijos narių susirinkimas, ku
 
 2) rinkti ir atšaukti valdybą arba valdytoją ir revizijos komisiją arba revizorių;
 
-3) nustatyti valdybos narių (valdytojo) apmokėjimo už atliekamą darbą dydį ir tvarką;
+3) nutarti, ar su valdybos nariais (valdytoju) bus sudaroma darbo sutartis, nustatyti apmokėjimo už jų darbą dydį ir tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
 
 4) vertinti bendrijos valdybos veiklą, metinę ataskaitą ir revizijos komisijos (revizoriaus) pateiktą išvadą apie bendrijos finansinę veiklą;
 
@@ -181,7 +188,9 @@ Susirinkimo nutarimai yra teisėti, jeigu už juos balsavo daugiau kaip pusė su
 
 13 straipsnis. Bendrijos valdyba arba valdytojas
 
-Bendrijos valdyba arba valdytojas yra bendrijos valdymo organas, vadovaujantis bendrijos veiklai tarp bendrijos narių (įgaliotinių) susirinkimų. Valdyba renkama ne mažiau kaip iš trijų bendrijos narių ne ilgesniam kaip trejų metų laikui. Valdybos narių kadencijų skaičius neribojamas. Su bendrijos valdybos nariais (valdytoju) darbo sutartis nesudaroma.
+Bendrijos valdyba arba valdytojas yra bendrijos valdymo organas, vadovaujantis bendrijos veiklai tarp bendrijos narių (įgaliotinių) susirinkimų. Valdyba renkama ne mažiau kaip iš trijų bendrijos narių ne ilgesniam kaip trejų metų laikui. Valdybos narių kadencijų skaičius neribojamas.
+Straipsnio dalies pakeitimai:
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
 
 Bendrijos valdybos posėdžiai yra teisėti, jei juose dalyvauja ne mažiau kaip 2/3 valdybos narių. Valdybos nutarimai yra teisėti, jeigu už juos balsavo daugiau kaip pusė posėdyje dalyvaujančių valdybos narių.
 
@@ -289,7 +298,9 @@ Daugiabučio namo bendrojo naudojimo patalpos, bendrojo naudojimo inžinerinė �
 
 Bendrija turi teisę valdyti ir naudoti bendrojo naudojimo patalpas, namo konstrukcijas ir inžinerinę įrangą.
 
-Įregistravus bendrijos įstatus, savivaldybė per 1 mėnesį privalo nustatyta tvarka perduoti bendrijai valdyti ir naudoti gyvenamąjį namą (namus). Bendrija, perėmusi namą, sprendžia klausimą dėl gyventojų sutarčių su namą eksploatuojančia organizacija peržiūrėjimo ir naujų bendrijos sutarčių sudarymo.
+Įregistravus bendrijos įstatus, savivaldybė, įmonė, įstaiga, organizacija, kurios žinioje yra gyvenamasis namas (namai), per 1 mėnesį privalo nustatyta tvarka perduoti bendrijai valdyti ir naudoti gyvenamąjį namą (namus). Bendrija, perėmusi namą, sprendžia klausimą dėl gyventojų sutarčių su namą eksploatuojančia organizacija peržiūrėjimo ir naujų bendrijos sutarčių sudarymo.
+Straipsnio dalies pakeitimai:
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
 
 21 straipsnis. Bendrijos lėšos
 
@@ -355,9 +366,17 @@ Valstybė ir savivaldybės, atsakydamos už nacionalinio turto – gyvenamojo fo
 
 3) nemokamai įrengia namo šilumos ir vandens apskaitos prietaisus;
 
-4) atleidžia bendrijas nuo žemės mokesčio;
+4) atleidžia bendrijas nuo žemės nuomos mokesčio;
+Straipsnio punkto pakeitimai:
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
 
-5) kitais paramos būdais.
+5) atleidžia bendrijas ir jų narius nuo žyminio mokesčio ginčuose tarp bendrijos ir nario, taip pat tarp bendrijų;
+Papildyta straipsnio punktu:
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
+
+6) kitais paramos būdais.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
 
 Bendrijoms remti iš savivaldybės pajamų už negyvenamųjų patalpų nuomą sudaromas specialus bendrijų rėmimo fondas. Fondui sudaryti gali būti naudojami ir kiti valstybės bei savivaldybių pajamų šaltiniai. Bendrijų rėmimo fondo sudarymo ir jo lėšų paskirstymo tvarką nustato Lietuvos Respublikos Vyriausybė.
 
@@ -366,3 +385,10 @@ Per 3 mėnesius nuo bendrijos įregistravimo jos gyvenamuosius namus eksploatavu
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1138](../../pakeitimai/1995/I-1138.md), 1995-12-19, Žin., 1995, Nr. 106-2353 (1995-12-29), i. k. 0951010ISTA00I-1138
+Dėl Lietuvos Respublikos daugiabučių namų savininkų bendrijų įstatymo pakeitimo ir papildymo
