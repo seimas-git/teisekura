@@ -249,6 +249,13 @@ Teisę pareikšti ieškinį dėl teisės į pramoninį dizainą pažeidimo turi 
 
 Kiekviena licencinės sutarties šalis turi teisę dalyvauti kitos šalies pradėtame teismo procese dėl teisių į pramoninį dizainą pažeidimo ir gauti atlyginimą už padarytą žalą.
 
+261 straipsnis. Muitinės priežiūros priemonių taikymas
+
+Gaminiams ir jų dalims, kurių importas į Lietuvos Respubliką ir eksportas iš Lietuvos Respublikos laikytinas teisių į pramoninį dizainą pažeidimu, gali būti taikomos įstatymų nustatytos muitinės priežiūros priemonės.
+
+Papildyta straipsniu:
+[Nr. IX-119](../../pakeitimai/2001/IX-119.md), 2000-12-21, Žin., 2000, Nr. 113-3613 (2000-12-30), i. k. 1001010ISTA00IX-119
+
 27 straipsnis. Pramoninio dizaino registracijos Lietuvos Respublikos pramoninio dizaino registre panaikinimas
 
 Pramoninio dizaino registracija panaikinama Lietuvos Respublikos pramoninio dizaino registre, jeigu:
@@ -285,3 +292,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1676](../../pakeitimai/2000/VIII-1676.md), 2000-05-11, Žin., 2000, Nr. 42-1196 (2000-05-24), i. k. 1001010ISTAIII-1676
 Lietuvos Respublikos pramoninio dizaino įstatymo 5 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-119](../../pakeitimai/2001/IX-119.md), 2000-12-21, Žin., 2000, Nr. 113-3613 (2000-12-30), i. k. 1001010ISTA00IX-119
+Lietuvos Respublikos pramoninio dizaino įstatymo papildymo 26(1) straipsniu įstatymas
