@@ -174,7 +174,9 @@ VALSTYBINĖ INVESTAVIMO POLITIKA
 
 1. Valstybės investicijų politika formuojama Lietuvos Respublikos Vyriausybės veiklos programoje, valstybės remiamose programose, Valstybės investicijų bei Valstybės skolinimosi programose, atsižvelgiant į Lietuvos Respublikos ūkio ir ekonominės-socialinės raidos prognozes.
 
-2. Valstybės investicijų programą, sudaromą ne mažiau kaip trejiems metams, tvirtina Lietuvos Respublikos Vyriausybė. Valstybės investicijų programa teikiama Lietuvos Respublikos Seimui kartu su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektu.
+2. Valstybės investicijų programa sudaroma ne mažiau kaip trejiems metams. Lietuvos Respublikos Vyriausybė Valstybės investicijų programą teikia svarstyti ir tvirtinti Lietuvos Respublikos Seimui kartu su atitinkamų metų valstybės ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektu įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1659](../../pakeitimai/2000/VIII-1659.md), 2000-05-02, Žin., 2000, Nr. 42-1187 (2000-05-24), i. k. 1001010ISTAIII-1659
 
 3. Lietuvos Respublikos Vyriausybė nustato valstybės lėšų, skirtų valstybės investicijoms, planavimo, tikslinimo, naudojimo, apskaitos bei kontrolės tvarką.
 
@@ -201,3 +203,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1558](../../pakeitimai/2000/VIII-1558.md), 2000-02-17, Žin., 2000, Nr. 20-495 (2000-03-08), i. k. 1001010ISTAIII-1558
 Lietuvos Respublikos investicijų įstatymo 8 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1659](../../pakeitimai/2000/VIII-1659.md), 2000-05-02, Žin., 2000, Nr. 42-1187 (2000-05-24), i. k. 1001010ISTAIII-1659
+Lietuvos Respublikos investicijų įstatymo 14 straipsnio pakeitimo įstatymas
