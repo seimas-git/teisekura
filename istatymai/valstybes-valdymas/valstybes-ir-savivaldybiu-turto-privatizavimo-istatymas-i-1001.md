@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 1995, Nr. 61-1530, i. k. 0951010ISTA00I-1001
 
+TAR pastaba. Įstatymas Nr. I-1001 1997-12-01 netenka galios, išskyrus objektų privatizavimą, kurių privatizavimo programos nustatyta tvarka patvirtintos iki 1997-12-01.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-480](../../pakeitimai/1997/VIII-480--valstybes-ir-savivaldybiu-turto-privatizavimo-istatymas-i-1001.md), 1997-11-04, Žin., 1997, Nr. 107-2688 (1997-11-26), i. k. 0971010ISTAVIII-480
+Lietuvos Respublikos valstybei ir savivaldybėms priklausančių akcijų privatizavimo įstatymas
+
 LIETUVOS RESPUBLIKOS
 VALSTYBĖS IR SAVIVALDYBIŲ TURTO PRIVATIZAVIMO
 ĮSTATYMAS
@@ -441,3 +446,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 4
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-269](../../pakeitimai/1997/VIII-269.md), 1997-06-17, Žin., 1997, Nr. 64-1499 (1997-07-04), i. k. 0971010ISTAVIII-269
 Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 10 straipsnio papildymo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-480](../../pakeitimai/1997/VIII-480--valstybes-ir-savivaldybiu-turto-privatizavimo-istatymas-i-1001.md), 1997-11-04, Žin., 1997, Nr. 107-2688 (1997-11-26), i. k. 0971010ISTAVIII-480
+Lietuvos Respublikos valstybei ir savivaldybėms priklausančių akcijų privatizavimo įstatymas
