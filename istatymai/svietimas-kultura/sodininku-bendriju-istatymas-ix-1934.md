@@ -548,4 +548,4 @@ Asmenys, pažeidę šį Įstatymą, atsako Lietuvos Respublikos įstatymų nusta
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
