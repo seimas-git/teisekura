@@ -158,7 +158,9 @@ Veisliniai gyvuliai ir hibridai tolesniam veisimui gali būti siūlomi, jeigu ji
 
 3) embrionų ir kiaušialąsčių pasiūlos, embrionų, kiaušialąsčių apskaitos, suženklinimo tvarką, embrionų ir kiaušialąsčių kokybės pažymėjimų formų reikalavimus.
 
-2. Veislinių gyvulių bei hibridų, sėklinimo centrų, reproduktorių, spermos, embrionų ir kiaušialąsčių veterinarinius reikalavimus nustato Valstybinė veterinarijos tarnyba.
+2. Veislinių gyvulių bei hibridų, sėklinimo centrų, reproduktorių, spermos, embrionų ir kiaušialąsčių veterinarinius reikalavimus nustato Valstybinė maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1795](../../pakeitimai/2000/VIII-1795.md), 2000-07-04, Žin., 2000, Nr. 61-1806 (2000-07-26), i. k. 1001010ISTAIII-1795
 
 IV SKYRIUS
 GYVULIŲ SĖKLINIMAS IR KERGIMAS
@@ -213,7 +215,9 @@ GYVULIŲ SĖKLINIMAS IR KERGIMAS
 
 2) leidimų sėklintojams išdavimo, sėklintojų kursų organizavimo tvarką.
 
-2. Sėklinimo centrų, kergimo punktų ir sėklintojų veiklos veterinarinius reikalavimus nustato Valstybinė veterinarijos tarnyba.
+2. Sėklinimo centrų, kergimo punktų ir sėklintojų veiklos veterinarinius reikalavimus nustato Valstybinė maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1795](../../pakeitimai/2000/VIII-1795.md), 2000-07-04, Žin., 2000, Nr. 61-1806 (2000-07-26), i. k. 1001010ISTAIII-1795
 
 V SKYRIUS
 EMBRIONŲ PERSODINIMAS
@@ -236,7 +240,9 @@ EMBRIONŲ PERSODINIMAS
 
 1. Leidimų embrionų ir kiaušialąsčių persodinimo įmonių veiklai išdavimo tvarką, embrionų ir kiaušialąsčių kokybės ir apskaitos reikalavimus, reikalavimus embrionų ir kiaušialąsčių persodinimo įmonėms, jų personalui ir jų įrangos reikalavimus nustato Žemės ūkio ministerija.
 
-2. Embrionų persodinimo veterinarinius reikalavimus nustato Valstybinė veterinarijos tarnyba.
+2. Embrionų persodinimo veterinarinius reikalavimus nustato Valstybinė maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1795](../../pakeitimai/2000/VIII-1795.md), 2000-07-04, Žin., 2000, Nr. 61-1806 (2000-07-26), i. k. 1001010ISTAIII-1795
 
 VI SKYRIUS
 VEISLININKYSTĖS SISTEMA
@@ -315,7 +321,9 @@ Kiekvienas gyvulys, kuris pagal kilmę bei produktyvumą atitinka nustatytus rei
 
 1. Veislininkystės institucijų pripažinimo tvarką ir reikalavimus personalui, taip pat įrangos reikalavimus, kilmės knygų ir registrų turinio, formos bei tvarkymo reikalavimus nustato Žemės ūkio ministerija, atsižvelgdama į Žemės ūkio rūmų pasiūlymus.
 
-2. Veterinarijos reikalavimus veislininkystės institucijoms nustato Valstybinė veterinarijos tarnyba.
+2. Veterinarijos reikalavimus veislininkystės institucijoms nustato Valstybinė maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1795](../../pakeitimai/2000/VIII-1795.md), 2000-07-04, Žin., 2000, Nr. 61-1806 (2000-07-26), i. k. 1001010ISTAIII-1795
 
 VII SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -343,3 +351,8 @@ Lietuvos Respublikos gyvulių veislininkystės įstatymo 5, 6, 8 ir 10 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-934](../../pakeitimai/1998/VIII-934.md), 1998-11-24, Žin., 1998, Nr. 110-3023 (1998-12-16), i. k. 0981010ISTAVIII-934
 Lietuvos Respublikos gyvulių veislininkystės įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1795](../../pakeitimai/2000/VIII-1795.md), 2000-07-04, Žin., 2000, Nr. 61-1806 (2000-07-26), i. k. 1001010ISTAIII-1795
+Lietuvos Respublikos gyvulių veislininkystės įstatymo 9, 12, 14, 19 straipsnių pakeitimo įstatymas
