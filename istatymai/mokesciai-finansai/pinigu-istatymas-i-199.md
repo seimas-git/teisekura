@@ -1,59 +1,165 @@
+Redaguota: 1994
+
+     Redaguota:
+1994.10.24.
+     Pakeitimai:
+1.Lietuvos
+Respublikos 1994 04 12
+įstatymas Nr. 1-431;
+Žin., 1994,
+Nr.30-532
+Dėl Lietuvos
+Respublikos pinigų
+įstatymo pakeitimo
+ir papildymo
+      2.Lietuvos
+Respublikos 1994 10 12
+      įstatymas Nr.
+1-603;
+      Žin., 1994,
+Nr.81-1516
+      Dėl Lietuvos
+Respublikos pinigų
+      įstatymo 4
+straipsnio pakeitimo
+
 LIETUVOS RESPUBLIKOS
+
 PINIGŲ
-Į S T A T Y M A S
 
-1993 m. liepos 1 d. Nr. I-199
-Vilnius
+ĮSTATYMAS
 
-1 straipsnis. Piniginis vienetas
+1993 m. liepos 1 d. Nr.I-199
+                             Vilnius
 
-Lietuvos Respublikos piniginis vienetas yra litas, kurį sudaro 100 centų.
+     1 straipsnis.
+Piniginis vienetas
+     Lietuvos
+Respublikos   piniginis  vienetas  yra  litas, kurį
+sudaro 100 centų.
+     Grynieji
+pinigai   yra litų  banknotai ir  monetos bei centų
+monetos.
+     Lietuvos
+bankas  nustato banknotų bei monetų vertę, taip pat
+jų dizainą.
 
-Grynieji pinigai yra litų banknotai ir monetos bei centų monetos.
+     2 straipsnis.
+Emisija
+     Lietuvos
+bankui  priklauso išimtinė teisė išleisti ar išimti
+iš apyvartos  litus
+Lietuvos Respublikos lito patikimumo įstatymo
+nustatyta tvarka.
+      Pakeitimas :
+      1.Lietuvos
+Respublikos 1994 04 12
+      įstatymas Nr.
+1-431;
+      Žin., 1994,
+Nr.30-532
 
-Lietuvos bankas nustato banknotų bei monetų vertę, taip pat jų dizainą.
+     3 straipsnis.
+Mokėjimo ir atsiskaitymo priemonė
+     Vienintelė
+teisėta   mokėjimo  ir   atsiskaitymo   priemonė
+Lietuvos
+Respublikoje yra litas. Juridiniai bei fiziniai asmenys,
+esantys
+Lietuvos    Respublikoje,    neturi    teisės    vidaus
+atsiskaitymams
+naudoti kitos mokėjimo priemonės, išskyrus litą.
+     Įvedus litą,
+visi finansiniai  aktai, skolų ir pasižadėjimų
+dokumentai bei
+sutartys, mokėjimai  ir atsiskaitymai   atliekami
+litais.
+     Lietuvos
+bankas,  kiti Lietuvos  Respublikos bankai, kredito
+įstaigos   bei
+kiti  juridiniai  asmenys  privalo be apribojimų
+priimti Lietuvos
+Respublikos teisėtą mokėjimo priemonę - litus.
 
-2 straipsnis. Emisija
+     4 straipsnis.
+Lito kursas
+     Oficialus lito  kursas
+nustatomas  parinktos bazine valiutos
+atžvilgiu.
+     Bazinę
+valiutą   ir oficialų  lito kursą  nustato  ir keičia
+Lietuvos bankas Lito
+patikimumo įstatymo nustatyta tvarka.
+     Lito ir   kitų
+užsienio  valiutų santykius  pagal vidaus ir
+pasaulio   valiutų
+rinkų  kursus  nustato  ir  skelbia Lietuvos
+bankas.
+      Pakeitimai :
+      1.Lietuvos
+Respublikos 1994 04 12
+      įstatymas Nr.
+1-431;
+      Žin., 1994,
+Nr.30-532
+2.Lietuvos
+Respublikos 1994 10 12
+įstatymas Nr. 1-603;
+Žin., 1994,
+Nr.81-1516
 
-Lietuvos bankui priklauso išimtinė teisė išleisti ar išimti iš apyvartos litus.
+     5 straipsnis.
+Litų keitimas
+     Litus  į
+užsienio  valiutą  keičia  tik  Lietuvos  banke
+įregistruotos
+kredito įstaigos,    turinčios  Lietuvos    banko
+išduotus leidimus
+operacijoms užsienio valiuta atlikti.
+     Valiutų,
+privalomai   keičiamų  į   litus,  sąrašą  nustato
+Lietuvos bankas.
+      Pakeitimas :
+      1.Lietuvos
+Respublikos 1994 04 12
+      įstatymas Nr.
+1-431;
+      Žin., 1994,
+Nr.30-532
 
-3 straipsnis. Mokėjimo ir atsiskaitymo priemonė
+     6 straipsnis.
+Informacija apie lito patikimumą
+     Lietuvos
+bankas   ne rečiau  kaip  kartą  per  mėnesį viešai
+praneša apie  turimo
+aukso  atsargas ir   konvertuojamos užsienio
+valiutos rezervą,
+taip pat apie litų kiekį, esantį apyvartoje.
 
-Vienintelė teisėta mokėjimo ir atsiskaitymo priemonė Lietuvos Respublikoje yra litas. Juridiniai bei fiziniai asmenys, esantys Lietuvos Respublikoje, neturi teisės vidaus atsiskaitymams naudoti kitos mokėjimo priemonės, išskyrus litą.
+     7 straipsnis.
+Susidėvėję ir sugadinti pinigai
+     Susidėvėjusius
+ir   sugadintus  Lietuvos  Respublikos pinigų
+banknotus bei
+monetas priima  ir keičia  Lietuvos bankas ir kiti
+bankai.
 
-Įvedus litą, visi finansiniai aktai, skolų ir pasižadėjimų dokumentai bei sutartys, mokėjimai ir atsiskaitymai atliekami litais.
+     8 straipsnis.
+Atsakomybė už netikrų litų ar centų gaminimą,
+laikymą arba
+paleidimą apyvarton
+     Netikrų litų
+ar centų  gaminimas, laikymas  arba paleidimas
+apyvarton baudžiamas
+pagal Lietuvos Respublikos įstatymus.
 
-Lietuvos bankas, kiti Lietuvos Respublikos bankai, kredito įstaigos bei kiti juridiniai asmenys privalo be apribojimų priimti Lietuvos Respublikos teisėtą mokėjimo priemonę – litus.
+     9 straipsnis.
+Įstatymo įsigaliojimas
+     Šis įstatymas
+įsigalioja nuo 1993 m. rugpjūčio 1 dienos.
+     Skelbiu šį
+Lietuvos Respublikos Seimo priimtą įstatymą.
 
-4 straipsnis. Lito kursas
-
-Oficialų lito kursą nustato Lietuvos bankas.
-
-Lito kursui užsienio valiutos atžvilgiu palaikyti Lietuvos bankas naudoja valstybės aukso ir užsienio valiutos atsargas, perka ir parduoda valstybės vertybinius popierius, nustato ir keičia palūkanų už teikiamus kreditus normas ir taiko kitas lito apyvartos bei jo perkamosios galios reguliavimo priemones.
-
-5 straipsnis. Litų keitimas
-
-Litus į užsienio valiutą rinkos kursu keičia tik Lietuvos banke įregistruotos kredito įstaigos, turinčios Lietuvos banko išduotus leidimus operacijoms užsienio valiuta atlikti.
-
-Valiutų, privalomai keičiamų į litus, sąrašą nustato Lietuvos bankas.
-
-6 straipsnis. Informacija apie lito patikimumą
-
-Lietuvos bankas ne rečiau kaip kartą per mėnesį viešai praneša apie turimo aukso atsargas ir konvertuojamos užsienio valiutos rezervą, taip pat apie litų kiekį, esantį apyvartoje.
-
-7 straipsnis. Susidėvėję ir sugadinti pinigai
-
-Susidėvėjusius ir sugadintus Lietuvos Respublikos pinigų banknotus bei monetas priima ir keičia Lietuvos bankas ir kiti bankai.
-
-8 straipsnis. Atsakomybė už netikrų litų ar centų gaminimą, laikymą arba paleidimą apyvarton
-
-Netikrų litų ar centų gaminimas, laikymas arba paleidimas apyvarton baudžiamas pagal Lietuvos Respublikos įstatymus.
-
-9 straipsnis. Įstatymo įsigaliojimas
-
-Šis įstatymas įsigalioja nuo 1993 m. rugpjūčio 1 dienos.
-
-Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
-
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
-______________
+RESPUBLIKOS
+PREZIDENTAS            ALGIRDAS BRAZAUSKAS
+_
