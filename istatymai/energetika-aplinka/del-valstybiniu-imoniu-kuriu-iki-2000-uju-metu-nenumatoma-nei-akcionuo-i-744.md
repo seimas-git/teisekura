@@ -1,7 +1,7 @@
 Redagavo: Ramun? L??ait? (1997
 
 Redagavo: Ramunė
-Lūžaitė (1997.12.02)
+Lūžaitė (1998.06.19)
 
 Įstatymas
 paskelbtas: Žin., 1994, Nr.102-2051
@@ -65,6 +65,15 @@ LIETUVOS RESPUBLIKOS
 ĮSTATYMO “DĖL VALSTYBINIŲ ĮMONIŲ, KURIŲ IKI 2000-ŲJŲ METŲ NENUMATOMA NEI AKCIONUOTI,
 NEI PRIVATIZUOTI” PAKEITIMO ĮSTATYMAS
 
+7.
+Lietuvos Respublikos
+Seimas, Įstatymas
+Nr. VIII-773,
+98.06.09, Žin., 1998, Nr.56-1547 (98.06.19)
+LIETUVOS RESPUBLIKOS
+ĮSTATYMO “DĖL VALSTYBINIŲ ĮMONIŲ, KURIŲ IKI 2000-ŲJŲ METŲ NENUMATOMA NEI
+AKCIONUOTI, NEI PRIVATIZUOTI” PAKEITIMO ĮSTATYMAS
+
 *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
@@ -94,8 +103,7 @@ Lietuvos Respublikos
 
 priedėlis
 
-           Valstybinių
-įmonių, kurių iki 2000-ųjų metų
+Valstybinių įmonių, kurių iki 2000-ųjų metų
           nenumatoma
 nei akcionuoti, nei privatizuoti,
 
@@ -126,8 +134,8 @@ radijo dažnių tarnyba
 Statybos ir urbanistikos ministerija
 3208373
 Respublikinis valstybinis inventorizavimo,
-
-projektavimo ir paslaugų biuras
+          projektavimo
+ir paslaugų biuras
 2008215   Valstybinė
 projektų ekspertizės valdyba
 2135144
@@ -237,8 +245,7 @@ Valstybinis gyvulių veislininkystės informacijos
           centras
 3381629   Valstybinė
 eksperimentinė pieno kokybės tyrimo
-
-laboratorija
+          laboratorija
 2009321
 Valstybinis žemėtvarkos institutas
 2123235   Valstybinė
@@ -267,27 +274,18 @@ respublikinė sporto renginių valdyba
 3265272   Valstybinė
 įmonė "Lietuvos loto"
 
-Lietuvos standartizacijos tarnyba
-2022939   Vilniaus
+Valstybinė metrologijos tarnyba
+
+2022939 Vilniaus
 valstybinis metrologijos centras
-3244233   Kauno
+3244233 Kauno
 valstybinis metrologijos centras
-4021649   Klaipėdos
+4021649 Klaipėdos
 valstybinis metrologijos centras
-4413211   Šiaulių
+4413211 Šiaulių
 valstybinis metrologijos centras
-4714667   Panevėžio
+4714667 Panevėžio
 valstybinis metrologijos centras
-2082689   Valstybinė
-įmonė "Matas"
-3312806   Valstybinė
-įmonė "Skalė"
-4052522   Valstybinė
-įmonė "Rodyklė"
-4463495   Valstybinė
-įmonė "Svaras"
-4762675   Valstybinė
-įmonė "Svarstis"
 
 Aplinkos apsaugos ministerija
 5885293   Laukystos
@@ -312,8 +310,7 @@ Panevėžio apskrities viršininko administracija
 6913115  Valstybinė
 gyvulių  sėklinimo  įmonė  (Pasvalio rajonas)
 
-               Šiaulių
-apskrities viršininko administracija
+Šiaulių apskrities viršininko administracija
 7132079  Šeduvos
 valstybinė avių  veislininkystės  įmonė
 (Radviliškio
@@ -376,7 +373,8 @@ knygynas
 
 tinklai"
 
-Klaipėdos miesto valdyba
+                    Klaipėdos
+miesto valdyba
 4084288   Valstybinė
 įmonė "Naujasis turgus"
 4084292   Valstybinė
@@ -390,8 +388,7 @@ Akmenės rajono valdyba
 5302496   Valstybinė
 ekologijos laboratorija
 
-                      Biržų
-rajono valdyba
+Biržų rajono valdyba
 5472442   Valstybinė
 agrolaboratorija
 
@@ -417,3 +414,5 @@ Nr. VIII-317,
 97.06.26, Žin., 1997, Nr.66-1599 (97.07.11)
 Nr. VIII-531,
 97.11.20, Žin., 1997, Nr.108-2738 (97.11.28)
+Nr. VIII-773,
+98.06.09, Žin., 1998, Nr.56-1547 (98.06.19)
