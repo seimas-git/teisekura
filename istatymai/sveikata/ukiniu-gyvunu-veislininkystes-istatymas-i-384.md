@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1994, Nr. 14-226, i. k. 0941010ISTA000I-384
+
 LIETUVOS RESPUBLIKOS
 GYVULIŲ VEISLININKYSTĖS
 Į S T A T Y M A S
@@ -52,14 +54,17 @@ IR ORGANIZACIJOS
 
 Lietuvos valstybinę gyvulių veislininkystės priežiūros tarnybą sudaro:
 
-1) Lietuvos Respublikos žemės ūkio ministerijos valstybinė gyvulių veislininkystės priežiūros tarnyba.
+1) Lietuvos Respublikos žemės ir miškų ūkio ministerijos valstybinė gyvulių veislininkystės priežiūros tarnyba.
 Tarnybos viršininkas kartu yra ir Lietuvos Respublikos vyriausiasis valstybinis gyvulių veislininkystės inspektorius. Jo pavaduotojas yra Lietuvos Respublikos vyriausiojo gyvulių veislininkystės inspektoriaus pavaduotojas. Vyriausieji specialistai yra Lietuvos Respublikos valstybiniai gyvulių veislininkystės inspektoriai;
 
-2) regionų valstybinės gyvulių veislininkystės priežiūros tarnybos, kurių specialistus (inspektorius ir zootechnikus selekcininkus-konsultantus) skiria ir atleidžia Lietuvos Respublikos žemės ūkio ministras.
+2) regionų valstybinės gyvulių veislininkystės priežiūros tarnybos, kurių specialistus (inspektorius ir zootechnikus selekcininkus–konsultantus) skiria ir atleidžia Lietuvos Respublikos žemės ir miškų ūkio ministras.
+
+Straipsnio pakeitimai:
+[Nr. VIII-246](../../pakeitimai/1997/VIII-246.md), 1997-06-10, Žin., 1997, Nr. 59-1365 (1997-06-25), i. k. 0971010ISTAVIII-246
 
 6 straipsnis. Valstybinės gyvulių veislininkystės priežiūros tarnybos funkcijos
 
-Lietuvos Respublikos žemės ūkio ministerijos valstybinė gyvulių veislininkystės priežiūros tarnyba:
+Lietuvos Respublikos žemės ir miškų ūkio ministerijos valstybinė gyvulių veislininkystės priežiūros tarnyba:
 
 1) rengia ilgalaikes gyvulių veislininkystės programas;
 
@@ -81,6 +86,9 @@ Lietuvos Respublikos žemės ūkio ministerijos valstybinė gyvulių veislininky
 
 10) organizuoja veislinių gyvulių parodas, konkursus ir arklių pajėgumo išbandymus.
 
+Straipsnio pakeitimai:
+[Nr. VIII-246](../../pakeitimai/1997/VIII-246.md), 1997-06-10, Žin., 1997, Nr. 59-1365 (1997-06-25), i. k. 0971010ISTAVIII-246
+
 7 straipsnis. Regionų valstybinių gyvulių veislininkystės priežiūros tarnybų funkcijos
 
 Regionų valstybinės gyvulių veislininkystės priežiūros tarnybos specialistai:
@@ -95,11 +103,14 @@ Regionų valstybinės gyvulių veislininkystės priežiūros tarnybos specialist
 
 8 straipsnis. Valstybinės gyvulių veislininkystės priežiūros tarnybos teisės
 
-Lietuvos Respublikos žemės ūkio ministerijos bei regionų valstybinės gyvulių veislininkystės priežiūros tarnybos specialistai ir inspektoriai turi teisę:
+Lietuvos Respublikos žemės ir miškų ūkio ministerijos bei regionų valstybinės gyvulių veislininkystės priežiūros tarnybos specialistai ir inspektoriai turi teisę:
 
 1) tikrinti gyvulių veislininkystės organizacijas, gyvulius auginančius fizinius ir juridinius asmenis, kaip jie vykdo Lietuvos Respublikos gyvulių veislininkystės įstatymą, poįstatyminius gyvulių veislininkystę reglamentuojančius aktus;
 
 2) jeigu yra išaiškinti šio įstatymo, Lietuvos Respublikos Vyriausybės ir žinybų gyvulių veislininkystę reglamentuojančių norminių aktų pažeidimai, valstybinės gyvulių veislininkystės priežiūros tarnybos inspektoriai turi teisę įstatymų nustatyta tvarka skirti administracines nuobaudas pareigūnams ir piliečiams arba uždrausti fiziniams ir juridiniams asmenims prekybą veisliniais gyvuliais, veislinių reproduktorių sėkla, veislinių gyvulių embrionais.
+
+Straipsnio pakeitimai:
+[Nr. VIII-246](../../pakeitimai/1997/VIII-246.md), 1997-06-10, Žin., 1997, Nr. 59-1365 (1997-06-25), i. k. 0971010ISTAVIII-246
 
 9 straipsnis. Gyvulių veislininkystės organizacijos
 
@@ -116,7 +127,9 @@ Fiziniai ir juridiniai asmenys, vykdantys valstybinę gyvulių veislininkystės 
 
 2) laikytis gyvulių veislininkystės programų ir norminių aktų reikalavimų;
 
-3) turėti atitinkamą išsilavinimą arba kvalifikaciją ir Lietuvos Respublikos žemės ūkio ministerijos nustatyta tvarka išduotą leidimą (licenciją) gyvulių veislininkystei savarankiškai tvarkyti ar veislininkystės paslaugoms teikti;
+3) turėti atitinkamą išsilavinimą arba kvalifikaciją ir Lietuvos Respublikos žemės ir miškų ūkio ministerijos nustatyta tvarka išduotą leidimą (licenciją) gyvulių veislininkystei savarankiškai tvarkyti ar veislininkystės paslaugoms teikti;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-246](../../pakeitimai/1997/VIII-246.md), 1997-06-10, Žin., 1997, Nr. 59-1365 (1997-06-25), i. k. 0971010ISTAVIII-246
 
 4) sudaryti sąlygas valstybinei gyvulių veislininkystės priežiūros tarnybai tikrinti ir vertinti gyvulių veislininkystę ir reprodukciją, vykdyti jos nurodymus;
 
@@ -144,3 +157,10 @@ Ginčai tarp gyvulių veislininkystės organizacijų ir fizinių bei juridinių 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-246](../../pakeitimai/1997/VIII-246.md), 1997-06-10, Žin., 1997, Nr. 59-1365 (1997-06-25), i. k. 0971010ISTAVIII-246
+Lietuvos Respublikos gyvulių veislininkystės įstatymo 5, 6, 8 ir 10 straipsnių pakeitimo įstatymas
