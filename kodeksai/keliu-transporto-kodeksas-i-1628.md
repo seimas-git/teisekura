@@ -141,11 +141,16 @@ Kelių transporto kontrolė
 4. Kitos institucijos, kontroliuojančios kelių transporto veiklą, veikia pagal savo įgaliojimus.
 
 KETVIRTASIS skirsnis
-Žyminis mokestis ir tarifai
+VALSTYBĖS RINKLIAVA IR TARIFAI
+Pakeistas skirsnio pavadinimas:
+[Nr. IX-283](../pakeitimai/2001/IX-283.md), 2001-04-19, Žin., 2001, Nr. 39-1353 (2001-05-09), i. k. 1011010ISTA00IX-283
 
-15 straipsnis. Žyminis mokestis
+15 straipsnis. Valstybės rinkliava
 
-Už kelių transporto priemonių registravimą, dokumentų, licencijų (leidimų) verstis keleivių ir krovinių vežimais išdavimą mokamas nustatyto dydžio žyminis mokestis.
+Už kelių transporto priemonių registravimą, dokumentų, licencijų (leidimų) verstis keleivių ir krovinių vežimais išdavimą mokama nustatyto dydžio valstybės rinkliava.
+
+Straipsnio pakeitimai:
+[Nr. IX-283](../pakeitimai/2001/IX-283.md), 2001-04-19, Žin., 2001, Nr. 39-1353 (2001-05-09), i. k. 1011010ISTA00IX-283
 
 16 straipsnis. Tarifai
 
@@ -577,3 +582,8 @@ Lietuvos Respublikos kelių transporto kodekso 29 straipsnio pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-924](../pakeitimai/1998/VIII-924.md), 1998-11-17, Žin., 1998, Nr. 105-2895 (1998-12-02), i. k. 0981010ISTAVIII-924
 Lietuvos Respublikos kelių transporto kodekso 16 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-283](../pakeitimai/2001/IX-283.md), 2001-04-19, Žin., 2001, Nr. 39-1353 (2001-05-09), i. k. 1011010ISTA00IX-283
+Lietuvos Respublikos kelių transporto kodekso ketvirtojo skirsnio pavadinimo ir 15 straipsnio pakeitimo įstatymas
