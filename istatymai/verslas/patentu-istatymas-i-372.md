@@ -334,7 +334,9 @@ Licencinė sutartis sudaroma raštu. Žodinė sutartis negalioja.
 
 Sumokėjus mokestį, licencinė sutartis įrašoma į Lietuvos Respublikos patentų registrą ir įsigalioja nuo įrašymo datos.
 
-Licencinių sutarčių sudarymo ir pakeitimo tvarką nustato atskiras įstatymas.
+4. Neteko galios nuo 1997-12-24
+Straipsnio dalies naikinimas:
+[Nr. VIII-565](../../pakeitimai/1997/VIII-565.md), 1997-12-09, Žin. 1997, Nr. 117-3005 (1997-12-24), i. k. 0971010ISTAVIII-565
 
 35 straipsnis. Licenciato teisės
 
@@ -601,3 +603,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-638](../../pakeitimai/1994/I-638.md), 1994-11-08, Žin., 1994, Nr. 89-1713 (1994-11-18), i. k. 0941010ISTA000I-638
 Dėl Lietuvos Respublikos patentų įstatymo pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-565](../../pakeitimai/1997/VIII-565.md), 1997-12-09, Žin., 1997, Nr. 117-3005 (1997-12-24), i. k. 0971010ISTAVIII-565
+Lietuvos Respublikos patentų įstatymo 34 straipsnio pakeitimo įstatymas
