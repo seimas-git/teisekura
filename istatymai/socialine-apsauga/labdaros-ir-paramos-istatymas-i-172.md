@@ -37,9 +37,11 @@ Parama yra teikiama siekiant:
 
 4) remti kitą socialiai naudingą veiklą bei programas, kurias skelbia Lietuvos Respublikos Vyriausybė.
 
-Remiamos šio straipsnio antrojoje dalyje nurodytos programos, kurioms pritaria ar kurias tvirtina Lietuvos Respublikos Vyriausybė, ministerijos, apskričių valdytojai, vietos savivaldos institucijos ar tvirtina nevalstybinių organizacijų aukščiausieji valdymo organai. Programose turi būti numatyti tikslai, įgyvendinimo būdai ir priemonės, vykdytojai ir finansavimo šaltiniai.
+Remiamos šio straipsnio antrojoje dalyje nurodytos programos, kurioms pritaria ar kurias tvirtina Lietuvos Respublikos Vyriausybė, ministerijos, apskričių viršininkai, vietos savivaldos institucijos ar tvirtina nevalstybinių organizacijų aukščiausieji valdymo organai. Programose turi būti numatyti tikslai, įgyvendinimo būdai ir priemonės, vykdytojai ir finansavimo šaltiniai.
 Papildyta straipsnio dalimi:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
+Straipsnio dalies pakeitimai:
+[Nr. VIII-311](../../pakeitimai/1997/VIII-311.md), 1997-06-26, Žin., 1997, Nr. 65-1541 (1997-07-09), i. k. 0971010ISTAVIII-311
 
 3 straipsnis. Labdaros ir paramos pripažinimas
 
@@ -204,3 +206,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 Dėl Lietuvos Respublikos labdaros ir paramos įstatymo pakeitimo ir papildymo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-311](../../pakeitimai/1997/VIII-311.md), 1997-06-26, Žin., 1997, Nr. 65-1541 (1997-07-09), i. k. 0971010ISTAVIII-311
+Lietuvos Respublikos labdaros ir paramos įstatymo 2 straipsnio pakeitimo įstatymas
