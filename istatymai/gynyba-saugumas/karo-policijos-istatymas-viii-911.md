@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1998, Nr. 98-2713, i. k. 0981010ISTAVIII-911
+
 LIETUVOS RESPUBLIKOS KARO POLICIJOS ĮSTATYMAS
 
 1998 m. spalio 22 d. Nr. VIII-911
@@ -77,9 +79,13 @@ Pagrindiniai karo policijos uždaviniai yra nusikaltimų bei kitų teisės paže
 
 4) įstatymų nustatyta tvarka atlieka įtariamų ar kaltinamų padarius nusikaltimus ir kitus teisės pažeidimus, dezertyravusių (pasišalinusių iš tarnybos) ar dingusių be žinios karių paiešką;
 
-5) įstatymų nustatyta tvarka atlieka kvotą jos kompetencijai pagal baudžiamojo proceso įstatymus priklausančiose bylose;
+5) įstatymų nustatyta tvarka atlieka ikiteisminį tyrimą jos kompetencijai pagal baudžiamojo proceso įstatymus priklausančiose bylose;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
-6) įstatymų numatytais atvejais ir tvarka vykdo tardytojo, prokuroro, teisėjo ir teismo pavedimus;
+6) įstatymų numatytais atvejais ir tvarka vykdo ikiteisminio tyrimo pareigūno, prokuroro, teisėjo ir teismo pavedimus;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 7) tvarko krašto apsaugos sistemoje padarytų nusikaltimų ir kitų teisės pažeidimų apskaitą;
 
@@ -137,7 +143,9 @@ KARO POLICININKŲ PAREIGOS, TEISĖS IR ATSAKOMYBĖ
 
 2) imtis neatidėliotinų ir būtinų priemonių užkirsti kelią karių ir kitų asmenų daromiems nusikaltimams ir kitiems teisės pažeidimams, įskaitant akivaizdžius asmenų, kurių atžvilgiu šio įstatymo 5 straipsnis bendrosios karo policijos kompetencijos nenustato, ne karinėse teritorijose daromus nusikaltimus ir kitus teisės pažeidimus;
 
-3) įstatymų nustatyta tvarka sulaikyti asmenis, darančius ar įtariamus darant nusikaltimą ar kitokį teisės pažeidimą, imtis priemonių įvykio vietai apsaugoti bei nusikaltimo liudytojams nustatyti, atlikti kitus būtinus procesinius veiksmus;
+3) įstatymų nustatyta tvarka sulaikyti asmenis, darančius ar įtariamus darant nusikaltimą ar kitokį teisės pažeidimą, imtis priemonių įvykio vietai apsaugoti bei nusikalstamos veikos liudytojams nustatyti, atlikti kitus būtinus procesinius veiksmus;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 4) užtikrinti sulaikytų ar pristatytų į karo policiją asmenų teises ir teisėtus interesus, sveikatos apsaugą, suteikti nukentėjusiems neatidėliotiną medicinos pagalbą;
 
@@ -159,7 +167,9 @@ KARO POLICININKŲ PAREIGOS, TEISĖS IR ATSAKOMYBĖ
 
 5) nušalinti nuo transporto priemonių vairavimo karius, neturinčius teisės vairuoti transporto priemonę, arba įtariamus, kad jie yra apsvaigę nuo alkoholio, narkotinių bei toksinių medžiagų ar paveikti vaistų, ir naudoti teisės aktų numatytas priemones apsvaigimui nustatyti arba įtariamuosius pristatyti mediciniškai patikrinti;
 
-6) vykdydamas tiesiogines pareigas, taip pat persekiodamas įtariamus padarius nusikaltimą asmenis, besislepiančius nuo teisėsaugos institucijų nusikaltėlius ar siekdamas užkirsti kelią daromiems nusikaltimams ir kitiems teisės pažeidimams, bet kuriuo paros metu įeiti į visas karinėje teritorijoje esančias patalpas;
+6) vykdydamas tiesiogines pareigas, taip pat persekiodamas įtariamus padarius nusikalstamą veiką asmenis, besislepiančius nuo teisėsaugos institucijų nusikaltėlius ar siekdamas užkirsti kelią daromiems nusikaltimams ir kitiems teisės pažeidimams, bet kuriuo paros metu įeiti į visas karinėje teritorijoje esančias patalpas;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 7) pagal įgaliojimus atlikti įstatymų nustatytus procesinius veiksmus;
 
@@ -179,7 +189,9 @@ KARO POLICININKŲ PAREIGOS, TEISĖS IR ATSAKOMYBĖ
 
 1. Karo policininkas asmeniškai atsako už savo sprendimus, veiksmus ir jų pasekmes.
 
-2. Už padarytus nusikaltimus karo policininkas atsako Lietuvos Respublikos įstatymų nustatyta tvarka. Už administracinius teisės pažeidimus karo policininkas atsako pagal drausmės statutus, išskyrus Lietuvos Respublikos administracinių teisės pažeidimų kodekso 15 straipsnio 1 dalyje numatytas išimtis. Už drausminius nusižengimus karo policininkas atsako drausmės statutų nustatyta tvarka.
+2. Už padarytas nusikalstamas veikas karo policininkas atsako Lietuvos Respublikos įstatymų nustatyta tvarka. Už administracinius teisės pažeidimus karo policininkas atsako pagal drausmės statutus, išskyrus Lietuvos Respublikos administracinių teisės pažeidimų kodekso 15 straipsnio 1 dalyje numatytas išimtis. Už drausminius nusižengimus karo policininkas atsako drausmės statutų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 3. Karo policininkas neturi vykdyti akivaizdžiai neteisėto įsakymo. Apie tokio įsakymo gavimą jis turi pranešti karo policijos vadovybei. Akivaizdžiai neteisėto įsakymo vykdymas karo policininko nuo atsakomybės neatleidžia.
 
@@ -222,7 +234,9 @@ SPECIALIŲJŲ PRIEMONIŲ IR GINKLŲ PANAUDOJIMAS
 
 6) persekioti arba sulaikyti asmenis, užkluptus darant sunkų nusikaltimą, jeigu kitaip jų sulaikyti neįmanoma;
 
-7) persekioti arba sulaikyti įtariamą padarius nusikaltimą asmenį, jeigu šis asmuo, norėdamas išvengti sulaikymo, ketina panaudoti ar panaudoja šaunamąjį ginklą, taip pat kitokius daiktus arba įrankius bei veiksmus, pavojingus žmonių sveikatai ar gyvybei;
+7) persekioti arba sulaikyti įtariamą padarius nusikalstamą veiką asmenį, jeigu šis asmuo, norėdamas išvengti sulaikymo, ketina panaudoti ar panaudoja šaunamąjį ginklą, taip pat kitokius daiktus arba įrankius bei veiksmus, pavojingus žmonių sveikatai ar gyvybei;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 8) norint sulaikyti suimtąjį, bandantį pabėgti ar pabėgusį iš karinio vieneto areštinės arba palydos (konvojaus) metu;
 
@@ -288,7 +302,9 @@ SPECIALIŲJŲ PRIEMONIŲ IR GINKLŲ PANAUDOJIMAS
 
 2) sulaikant asmenį, pabėgusį iš sulaikymo vietos ar konvojavimo metu;
 
-3) sulaikant asmenį, padariusį nusikaltimą arba šiurkščiai pažeidžiantį viešąją tvarką ar tvarką karinėje teritorijoje;
+3) sulaikant asmenį, įtariamą padarius nusikalstamą veiką arba šiurkščiai pažeidžiantį viešąją tvarką ar tvarką karinėje teritorijoje;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 4) ginant asmenį, save ar saugomą objektą nuo užpuolimo.
 
@@ -305,30 +321,46 @@ SANTYKIAI SU KITOMIS TEISĖSAUGOS INSTITUCIJOMIS
 
 Karo policija bendradarbiauja su Lietuvos Respublikos policija, prokuratūra ir kitomis teisėsaugos institucijomis įstatymų, kitų teisės aktų bei karo policijos, policijos, prokuratūros ir kitų teisėsaugos institucijų vadovų nustatyta tvarka.
 
-20 straipsnis. Karo policijos santykiai su prokuratūra ir parengtinio tardymo institucijomis
+20 straipsnis. Karo policijos santykiai su prokuratūra ir ikiteisminio tyrimo įstaigomis
 
-1. Karo policija palaiko santykius su prokuratūros ir parengtinio tardymo institucijų specializuotais karinės teisėsaugos padaliniais ir pareigūnais.
+1. Karo policija palaiko santykius su prokuratūros ir ikiteisminio tyrimo įstaigų specializuotais karinės teisėsaugos padaliniais ir pareigūnais.
 
-2. Prokuratūra įstatymų nustatyta tvarka kontroliuoja karo policijos atliekamą kvotą bei derina karo policijos ir kitų kvotos ir parengtinio tardymo institucijų kovos su nusikalstamumu veiksmus.
+2. Prokuratūra įstatymų nustatyta tvarka organizuoja karo policijos atliekamą ikiteisminį tyrimą ir jam vadovauja bei derina karo policijos ir ikiteisminio tyrimo įstaigų kovos su nusikalstamumu veiksmus.
 
 3. Karo policija privalo pateikti prokuratūrai visus duomenis, reikalingus prokuratūros funkcijoms vykdyti.
 
-4. Prokuratūra ir parengtinio tardymo institucijos informuoja karo policiją apie nusikaltimų, kuriais įtariami kariai, tyrimą.
+4. Prokuratūra ir ikiteisminio tyrimo įstaigos informuoja karo policiją apie nusikalstamų veikų, kuriomis įtariami kariai, tyrimą.
+
+Straipsnio pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 21 straipsnis. Karo policijos bendradarbiavimas su policijos institucijomis
 
 1. Karo policija ir policija koordinuoja kovos su nusikalstamumu veiksmus.
 
-2. Policija, karo policijai pareikalavus, įstatymų ir kitų teisės aktų nustatyta tvarka privalo pateikti visus duomenis, reikalingus karo policijai kvotos veiksmams bei kitoms funkcijoms atlikti.
+2. Policija, karo policijai pareikalavus, įstatymų ir kitų teisės aktų nustatyta tvarka privalo pateikti visus duomenis, reikalingus karo policijai ikiteisminio tyrimo veiksmams bei kitoms funkcijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
-3. Policijai pareikalavus, karo policija įstatymų ir kitų teisės aktų nustatyta tvarka privalo pateikti visus duomenis, reikalingus policijai kvotos ir tardymo veiksmams bei kitoms funkcijoms atlikti.
+3. Ikiteisminio tyrimo įstaigoms ar prokurorui pareikalavus, karo policija įstatymų ir kitų teisės aktų nustatyta tvarka privalo pateikti visus duomenis, reikalingus ikiteisminio tyrimo veiksmams bei kitoms funkcijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 4. Policijos pareigūnai, įstatymo nustatyta tvarka sulaikę asmenį ir nustatę, kad jis yra karys, privalo nedelsdami pranešti apie tai karo policijai. Atvykus karo policininkams, policija privalo nedelsdama jiems perduoti sulaikytą karį ir jo turimus dokumentus bei kitus daiktus. Jeigu sulaikytasis įtariamas padaręs nusikaltimą ar kitą teisės pažeidimą, karo policijai taip pat perduodama visa policijos turima medžiaga, reikalinga nusikaltimui ar kitam teisės pažeidimui tirti. Karo policija informuoja policiją apie tokio nusikaltimo ar teisės pažeidimo tyrimą.
 
-5. Karo policija privalo nedelsdama pranešti policijai apie sulaikytus civilius bei juos perduoti atvykusiems policijos pareigūnams, jeigu sulaikytieji įtariami padarę nusikaltimą ar kitą teisės pažeidimą. Policijai taip pat perduodama visa karo policijos turima medžiaga, reikalinga nusikaltimui ar kitam teisės pažeidimui tirti. Policija informuoja karo policiją apie tokio nusikaltimo ar teisės pažeidimo tyrimą. Policijai neperduodami civiliai, įtariami padarę nusikaltimus, dėl kurių pagal baudžiamojo proceso įstatymus bylose kvotą atlieka karo policija.
+5. Karo policija privalo nedelsdama pranešti policijai apie sulaikytus civilius bei juos perduoti atvykusiems policijos pareigūnams, jeigu sulaikytieji įtariami padarę nusikaltimą ar kitą teisės pažeidimą. Policijai taip pat perduodama visa karo policijos turima medžiaga, reikalinga nusikaltimui ar kitam teisės pažeidimui tirti. Policija informuoja karo policiją apie tokio nusikaltimo ar teisės pažeidimo tyrimą. Policijai neperduodami civiliai, įtariami padarę nusikalstamas veikas, dėl kurių pagal baudžiamojo proceso įstatymus ikiteisminį tyrimą atlieka karo policija.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
 
 6. Šio straipsnio 4 ir 5 dalyse numatytų karo policijos ir policijos pareigų vykdymo tvarka nustatoma bendru krašto apsaugos ministro ir vidaus reikalų ministro įsakymu.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1434](../../pakeitimai/2003/IX-1434.md), 2003-04-03, Žin., 2003, Nr. 38-1679 (2003-04-24), i. k. 1031010ISTA0IX-1434
+Lietuvos Respublikos karo policijos įstatymo 10, 13, 14, 15, 17, 18, 20 ir 21 straipsnių pakeitimo įstatymas
