@@ -365,4 +365,4 @@ Be Civilinio kodekso 2.66 straipsnyje išvardytų duomenų, juridinių asmenų r
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
