@@ -41,12 +41,10 @@ Straipsnio pakeitimai:
 
 5 ir 6 straipsniuose nurodyta kompensacija Černobylio AE avarijos likvidavimo dalyviams ar jų šeimoms mažinama dydžiu, kuris buvo išmokėtas pagal Lietuvos Respublikos Vyriausybės 1992 m. balandžio 22 d. nutarimo Nr.281 1 straipsnį.
 
-8 straipsnis.
-
-Kompensacijos išmokamos iš Valstybės biudžeto ir kitų lėšų šiame įstatyme nurodytiems asmenims, jeigu jie kreipėsi dėl kompensacijų iki 1997 m. rugpjūčio 1 d. Kompensacijų mokėjimo tvarką nustato Lietuvos Respublikos Vyriausybė. Įstatymas įsigalioja nuo 1995 m. sausio 1 dienos.
-
+8 straipsnis. Šiame įstatyme nurodytiems asmenims kompensacijos išmokamos iš Valstybės biudžeto ir kitų lėšų. Kompensacijų mokėjimo tvarką nustato Lietuvos Respublikos Vyriausybė. Įstatymas įsigalioja nuo 1995 m. sausio 1 d.
 Straipsnio pakeitimai:
 [Nr. VIII-241](../../pakeitimai/1997/VIII-241.md), 1997-06-05, Žin., 1997, Nr. 63-1467 (1997-07-02), i. k. 0971010ISTAVIII-241
+[Nr. IX-1984](../../pakeitimai/2004/IX-1984.md), 2004-01-27, Žin., 2004, Nr. 25-755 (2004-02-14), i. k. 1041010ISTA0IX-1984
 
 9 straipsnis.
 
@@ -76,3 +74,8 @@ Dėl Lietuvos Respublikos įstatymo "Dėl socialinės paramos asmenims, sužalot
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-241](../../pakeitimai/1997/VIII-241.md), 1997-06-05, Žin., 1997, Nr. 63-1467 (1997-07-02), i. k. 0971010ISTAVIII-241
 Lietuvos Respublikos įstatymo "Dėl socialinės paramos asmenims, sužalotiems atliekant būtinąją karinę tarnybą sovietinėje armijoje, ir šioje armijoje žuvusiųjų šeimoms (1945 07 22 - 1991 12 31)" pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1984](../../pakeitimai/2004/IX-1984.md), 2004-01-27, Žin., 2004, Nr. 25-755 (2004-02-14), i. k. 1041010ISTA0IX-1984
+Lietuvos Respublikos įstatymo dėl socialinės paramos asmenims, sužalotiems atliekant būtinąją karinę tarnybą sovietinėje armijoje, ir šioje armijoje žuvusiųjų šeimoms (1945 07 22-1991 12 31) 8 straipsnio pakeitimo įstatymas
