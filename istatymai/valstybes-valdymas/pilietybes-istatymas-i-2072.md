@@ -172,9 +172,12 @@ III. TEISĖS Į LIETUVOS RESPUBLIKOS PILIETYBĘ IŠSAUGOJIMAS. LIETUVOS RESPUBLI
 
 Teisė į Lietuvos Respublikos pilietybę neterminuotai išsaugoma:
 
-1) asmenims, iki 1940 m. birželio 15 d. turėjusiems Lietuvos pilietybę, ir jų vaikams (jei šie asmenys ar jų vaikai nerepatrijavo iš Lietuvos);
+1) asmenims, iki 1940 m. birželio 15 d. turėjusiems Lietuvos pilietybę, ir jų vaikams (jei šie asmenys ar jų vaikai nerepatrijavo iš Lietuvos), gyvenantiems kitose valstybėse;
 
 2) lietuvių kilmės asmenims, gyvenantiems kitose valstybėse.
+
+Straipsnio dalies pakeitimai:
+[Nr. I-1199](../../pakeitimai/1996/I-1199.md), 1996-02-06, Žin., 1996, Nr. 16-415 (1996-02-21), i. k. 0961010ISTA00I-1199
 
 Lietuvių kilmės asmeniu laikomas asmuo, kurio tėvai ar seneliai arba vienas iš tėvų ar senelių yra lietuviai ir pats asmuo pripažįsta, kad laiko save lietuviu.
 
@@ -225,7 +228,10 @@ Straipsnio punkto pakeitimai:
 
 22 straipsnis. Lietuvos Respublikos pilietybės grąžinimas
 
-Asmeniui, netekusiam Lietuvos Respublikos pilietybės šio įstatymo 19 straipsnio 1,3 ir 4 punktuose numatytais pagrindais, pagal jo prašymą gali būti grąžinta Lietuvos Respublikos pilietybė, jei prašymo pateikimo metu šis asmuo nuolat gyvena Lietuvos Respublikos teritorijoje ir atitinka šio įstatymo 12 straipsnio pirmosios dalies 2, 3 ir 5 punktuose nustatytas sąlygas.
+Asmeniui, netekusiam Lietuvos Respublikos pilietybės šio įstatymo 19 straipsnio 1, 2, 3 ir 4 punktuose numatytais pagrindais, pagal jo prašymą gali būti grąžinta Lietuvos Respublikos pilietybė, jei prašymo pateikimo metu šis asmuo nuolat gyvena Lietuvos Respublikos teritorijoje ir atitinka šio įstatymo 12 straipsnio pirmosios dalies 2, 3 ir 5 punktuose nustatytas sąlygas.
+
+Straipsnio pakeitimai:
+[Nr. I-1199](../../pakeitimai/1996/I-1199.md), 1996-02-06, Žin., 1996, Nr. 16-415 (1996-02-21), i. k. 0961010ISTA00I-1199
 
 23 straipsnis. Lietuvos Respublikos pilietybės suteikimo akto pripažinimas negaliojančiu
 
@@ -365,10 +371,11 @@ Straipsnio dalies pakeitimai:
 
 Jeigu paaiškėja, kad asmuo įgijo kitos valstybės pilietybę, vidaus reikalų ministras konstatuoja Lietuvos Respublikos pilietybės netekimo faktą pagal šio įstatymo 19 straipsnio 2 punktą. Toks asmuo laikomas netekusiu Lietuvos Respublikos pilietybės nuo kitos valstybės pilietybės įgijimo dienos.
 
-Respublikos Prezidento dekretai dėl Lietuvos Respublikos pilietybės suteikimo, vidaus reikalų ministro sprendimas dėl teisės į Lietuvos Respublikos pilietybę pagal šio įstatymo 17 straipsnio trečiąją dalį įsigalioja tik asmeniui prisiekus vietos savivaldos vykdomosiose institucijose arba Lietuvos Respublikos diplomatinėse atstovybėse ar konsulinėse įstaigose užsienyje.
+Respublikos Prezidento dekretai dėl Lietuvos Respublikos pilietybės suteikimo, vidaus reikalų ministro sprendimas dėl teisės į Lietuvos Respublikos pilietybę pagal šio įstatymo 17 straipsnio šeštąją dalį įsigalioja tik asmeniui prisiekus vietos savivaldos vykdomosiose institucijose arba Lietuvos Respublikos diplomatinėse atstovybėse ar konsulinėse įstaigose užsienyje.
 Straipsnio dalies pakeitimai:
 [Nr. I-945](../../pakeitimai/1995/I-945.md), 1995-06-13, Žin., 1995, Nr. 53-1300 (1995-06-28), i. k. 0951010ISTA000I-945
 [Nr. I-1053](../../pakeitimai/1995/I-1053.md), 1995-10-03, Žin., 1995, Nr. 86-1940 (1995-10-20), i. k. 0951010ISTA00I-1053
+[Nr. I-1199](../../pakeitimai/1996/I-1199.md), 1996-02-06, Žin., 1996, Nr. 16-415 (1996-02-21), i. k. 0961010ISTA00I-1199
 
 Asmenys, kurie įgydami Lietuvos Respublikos pilietybę netenka turėtos kitos valstybės pilietybės, prisiekia Lietuvos Respublikai po to, kai pateikia įrodymus, kad jie neteko kitos valstybės pilietybės.
 
@@ -460,3 +467,8 @@ Dėl Lietuvos Respublikos pilietybės įstatymo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1053](../../pakeitimai/1995/I-1053.md), 1995-10-03, Žin., 1995, Nr. 86-1940 (1995-10-20), i. k. 0951010ISTA00I-1053
 Dėl Lietuvos Respublikos pilietybės įstatymo pakeitimo ir papildymo
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1199](../../pakeitimai/1996/I-1199.md), 1996-02-06, Žin., 1996, Nr. 16-415 (1996-02-21), i. k. 0961010ISTA00I-1199
+Lietuvos Respublikos pilietybės įstatymo 17 ir 22 straipsnių papildymo ir 31 straipsnio pakeitimo įstatymas
