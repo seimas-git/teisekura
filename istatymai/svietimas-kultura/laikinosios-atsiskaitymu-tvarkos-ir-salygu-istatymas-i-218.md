@@ -38,6 +38,10 @@ Vilnius
 
 3. Žemės ūkio produkcijos gamintojai, žemės ūkio produkciją superkančios, perdirbančios bei prekybos ir kitos įmonės, parduodančios žemės ūkio produkciją ir maisto produktus, sudarydamos tarpusavio sutartis, atsiskaitymo sąlygas numato ne blogesnes, negu nustatytos šio įstatymo.
 
+4. Žemės ūkio produkcijos supirkimo, perdirbimo, prekybos ir kitos įmonės privalo sudaryti su žemės ūkio produkcijos gamintojais žemės ūkio produkcijos pirkimo sutartis pagal Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos patvirtintą tipinę žemės ūkio produkcijos pirkimo sutarties formą. Pažeidus įstatymo reikalavimus, šių įmonių vadovai atsako įstatymų ir sutartyje nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. VIII-1133](../../pakeitimai/1999/VIII-1133.md), 1999-04-08, Žin., 1999, Nr. 36-1063 (1999-04-23), i. k. 0991010ISTAIII-1133
+
 4 straipsnis. Pirkėjų atsakomybė
 
 1. Jeigu žemės ūkio produkciją superkančios, perdirbančios bei prekybos ir kitos įmonės, parduodančios žemės ūkio produkciją ir maisto produktus, iš karto už šias prekes neatsiskaito, nuo kitos po prekių pateikimo dienos prekių pardavėjui kiekvieną mėnesį moka Lietuvos Respublikos Vyriausybės nustatyto dydžio palūkanas.
@@ -93,3 +97,8 @@ Lietuvos Respublikos įstatymo "Dėl laikinosios atsiskaitymų tvarkos ir sąlyg
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-992](../../pakeitimai/1998/VIII-992.md), 1998-12-21, Žin., 1998, Nr. 115-3244 (1998-12-31), i. k. 0981010ISTAVIII-992
 Lietuvos Respublikos laikinosios atsiskaitymų tvarkos ir sąlygų įstatymo 5 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1133](../../pakeitimai/1999/VIII-1133.md), 1999-04-08, Žin., 1999, Nr. 36-1063 (1999-04-23), i. k. 0991010ISTAIII-1133
+Lietuvos Respublikos laikinosios atsiskaitymų tvarkos ir sąlygų įstatymo 3 straipsnio papildymo įstatymas
