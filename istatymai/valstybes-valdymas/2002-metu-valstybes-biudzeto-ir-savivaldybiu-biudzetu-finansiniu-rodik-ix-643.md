@@ -133,14 +133,16 @@ Valstybės skolos limitai
 1. Nustatyti 2002 metų valstybės
 grynojo skolinimosi limitą – 1100000 tūkst. litų.
 2. Nustatyti
-2002 metais pasirašomų naujų valstybės garantijų limitą – 100000 tūkst. litų
+2002 metais pasirašomų naujų valstybės garantijų limitą –400000 tūkst. litų
 (neįskaitant šio Įstatymo 10 straipsnyje nurodytų prisiimtų įsipareigojimų, dėl
 kurių suteikta valstybės garantija, sumos).
+Straipsnio pakeitimai:
+[Nr. IX-947](../../pakeitimai/2002/IX-947.md), 2002-06-11, Žin., 2002, Nr. 58-2349 (2002-06-14)
 
 12 straipsnis. Savivaldybių skolinimosi
 limitai
-1. Nustatyti šiuos savivaldybės
-skolinimosi limitus:
+1. Nustatyti šiuos savivaldybės skolinimosi
+limitus:
 1) savivaldybės
 skola negali viršyti 35 procentų (Vilniaus miesto savivaldybės – 50 procentų)
 patvirtintų tų metų savivaldybės biudžeto pajamų (neįskaitant iš valstybės
@@ -183,8 +185,8 @@ vardu valstybės biudžeto deficitui dengti – iki 1135388 tūkst. litų, valst
 investicijoms finansuoti – iki 150000 tūkst. litų, Valstybinio socialinio
 draudimo fondo 2002 metų biudžeto laikinam lėšų trūkumui finansuoti – iki 34300
 tūkst. litų, taip pat Valstybinio socialinio draudimo fondo biudžeto gautoms
-paskoloms su valstybės garantija ir finansų ministro pasirašytais pritarimo
-raštais, kurių grąžinimo terminas sueina 2002 metais, finansuoti;
+paskoloms su valstybės garantija ir finansų ministro pasirašytais pritarimo raštais,
+kurių grąžinimo terminas sueina 2002 metais, finansuoti;
 5) laikantis valstybės grynojo
 skolinimosi limito, finansuoti Valstybės investicijų programą iš jau pasirašytų
 arba numatomų pasirašyti paskolų su valstybės garantija – iki 270000 tūkst.
@@ -913,8 +915,8 @@ iš jų:   žemės reformai vykdyti
 III.Vyriausybės įstaigos ir kitos
   valstybės institucijos bei įstaigos
 
-Lietuvos archyvų departamentas prie
-  Lietuvos Respublikos Vyriausybės
+Lietuvos archyvų departamentas prie Lietuvos
+  Respublikos Vyriausybės
 
 9252
 
@@ -1180,8 +1182,8 @@ Lietuvos geologijos tarnyba prie Aplinkos
 
 40
 
-Valstybinė teritorijų planavimo ir
-  statybos inspekcija prie Aplinkos ministerijos
+Valstybinė teritorijų planavimo ir statybos
+  inspekcija prie Aplinkos ministerijos
 
 614
 
@@ -1633,8 +1635,8 @@ Energetikos valstybinė inspekcija prie
 Vidaus reikalų ministerijos valdymo sritis
 
 Lietuvos Respublikos Prezidento, Seimo
-  Pirmininko, Ministro Pirmininko ir oficialių svečių apsaugos departamentas prie
-  VRM
+  Pirmininko, Ministro Pirmininko ir oficialių svečių apsaugos departamentas
+  prie VRM
 
 14966
 
@@ -1864,8 +1866,8 @@ Lietuvos medicinos biblioteka
 
 2
 
-Viešoji įstaiga Spaudos, radijo ir televizijos
-  rėmimo fondas
+Viešoji įstaiga Spaudos, radijo ir
+  televizijos rėmimo fondas
 
 2844
 
@@ -2399,7 +2401,7 @@ RESPUBLIKOS 2002 METŲ IŠ VALSTYBĖS BIUDŽETO IŠLAIKOMŲ ĮSTAIGŲ IR VALSTYB
 MOKSLO BEI STUDIJŲ INSTITUCIJŲ PAJAMŲ UŽ TEIKIAMAS PASLAUGAS
 ĮMOKOS Į VALSTYBĖS BIUDŽETĄ
 
-tūkst. Lt
+                                                         tūkst. Lt
 
 Institucijos, įstaigos
   pavadinimas
@@ -3359,7 +3361,8 @@ Kauno apygardos administracinis teismas
 
 1036
 
-Klaipėdos apygardos administracinis teismas
+Klaipėdos apygardos administracinis
+  teismas
 
 1106
 
@@ -4473,8 +4476,7 @@ Iš viso:
 35754
 
 Priedėlio pakeitimai:
-[Nr. IX-851](../../pakeitimai/2002/IX-851.md), 2002-04-18,
-Žin., 2002, Nr. 42-1558 (2002-04-24)
+[Nr. IX-851](../../pakeitimai/2002/IX-851.md), 2002-04-18, Žin., 2002, Nr. 42-1558 (2002-04-24)
 
                                                                                                 Lietuvos
 Respublikos
@@ -4568,14 +4570,15 @@ METŲ PRIVATIZAVIMO FONDO LĖŠŲ SĄMATA
                                                                                                                         tūkst. Lt
 
 I. Numatomas lėšų likutis pagal 2002 m. sausio 1
-d. būklę                               948
+d. būklę
+948
 II. Numatoma Privatizavimo fondo pajamų 2002
 metais                                 1160000
 Iš jų:
 gyventojų santaupoms atkurti ir su tuo susijusioms išlaidoms padengti,
 taip pat Vyriausybės sprendimu Rezerviniam (stabilizavimo) fondui
 sudaryti (įskaitant atkuriamas 2000 metais laikinai panaudotas lėšas –
-60000 tūkst. Lt)                                                                                                      833400
+60000 tūkst. Lt)                                                                                                       833400
 
 III.
 Išlaidos
@@ -4589,25 +4592,24 @@ sudaryti
 Iš
 jų:
 gyventojų
-santaupoms atkurti ir su tuo susijusioms išlaidoms padengti
-43000
+santaupoms atkurti ir su tuo susijusioms išlaidoms padengti                     76000
 Rezerviniam
-(stabilizavimo) fondui sudaryti                                                         790400
-2. Vyriausybės patvirtintoms šalies programoms
-įgyvendinti                          217000*
+(stabilizavimo) fondui sudaryti                                                            757400
+2. Vyriausybės patvirtintoms šalies programoms įgyvendinti
+                                  217000*
 3. Privatizavimo komisijos ir Valstybės turto fondo
 funkcijoms atlikti
-ir ekspertų paslaugoms apmokėti
-25000
+ir ekspertų paslaugoms apmokėti                                                                                25000
 4.
-Iš viso išlaidų                                                                                                     1075400
+Iš viso išlaidų                                                                                                      1075400
 
 IV.
-Numatomas lėšų likutis pagal 2003 m. sausio 1 d. būklę
-85548
+Numatomas lėšų likutis pagal 2003 m. sausio 1 d. būklę                                 85548
 
 *Iš
 jų 45000 tūkst. litų naudojama pagal atskirą Vyriausybės sprendimą.
+Priedėlio pakeitimai:
+[Nr. IX-947](../../pakeitimai/2002/IX-947.md), 2002-06-11, Žin., 2002, Nr. 58-2349 (2002-06-14)
 
                                                                                                 Lietuvos
 Respublikos
@@ -4628,19 +4630,22 @@ I. Numatomas lėšų likutis pagal 2002 m. sausio 1
 d. būklę                        1086114
 
 II. Numatoma Rezervinio (stabilizavimo) fondo
-pajamų 2002 metais      860400
+pajamų 2002 metais        827400
 
  iš jų:
 
-pajamos iš Privatizavimo fondo                                                          790400
+pajamos iš Privatizavimo fondo                                                           757400
 
-pajamos iš lėšų investavimo                                                                70000
+pajamos iš lėšų investavimo
+70000
 
 III.
 Išlaidos                                                                                                     –
 
 IV.
-Numatomas lėšų likutis pagal 2003 m. sausio 1 d. būklę                     1946514
+Numatomas lėšų likutis pagal 2003 m. sausio 1 d. būklę                     1913514
+Priedėlio pakeitimai:
+[Nr. IX-947](../../pakeitimai/2002/IX-947.md), 2002-06-11, Žin., 2002, Nr. 58-2349 (2002-06-14)
 
                                                                                                 Lietuvos
 Respublikos
@@ -4655,10 +4660,11 @@ VALSTYBĖS INVESTICIJŲ 2002–2004
 METŲ PROGRAMA
 (pagal investavimo sritis)
 
-Lietuvos Respublikos
-valstybės remiamų programų investicijų projektams įgyvendinti 2002 – 2004
-metams planuojamos šios Lietuvos Respublikos valstybės biudžeto, Privatizavimo
-fondo lėšos ir paskolos, gaunamos valstybės vardu ir su valstybės garantija
+Lietuvos
+Respublikos valstybės remiamų programų investicijų projektams įgyvendinti 2002
+– 2004 metams planuojamos šios Lietuvos Respublikos valstybės biudžeto,
+Privatizavimo fondo lėšos ir paskolos, gaunamos valstybės vardu ir su valstybės
+garantija
 
 tūkst. Lt
 
@@ -4887,8 +4893,8 @@ Nr. IX-643
                                                                                                 11
 priedėlis
 
-2002 METŲ VALSTYBĖS ĮMONĖS IGNALINOS ATOMINĖS ELEKTRINĖS
-EKSPLOATAVIMO NUTRAUKIMO FONDO LĖŠŲ SĄMATA
+2002 METŲ VALSTYBĖS
+ĮMONĖS IGNALINOS ATOMINĖS ELEKTRINĖS EKSPLOATAVIMO NUTRAUKIMO FONDO LĖŠŲ SĄMATA
 
                                                                                     tūkst.
 Lt
@@ -4950,11 +4956,18 @@ Pakeitimai:
 1.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-851](../../pakeitimai/2002/IX-851.md), 2002-04-18,
-Žin., 2002, Nr. 42-1558 (2002-04-24)
+[Nr. IX-851](../../pakeitimai/2002/IX-851.md), 2002-04-18, Žin., 2002, Nr. 42-1558 (2002-04-24)
 2002
 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
 PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-947](../../pakeitimai/2002/IX-947.md), 2002-06-11, Žin., 2002, Nr. 58-2349 (2002-06-14)
+2002
+METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
+PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMAS
 
 ***
 Pabaiga ***
