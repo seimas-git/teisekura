@@ -365,4 +365,4 @@ Per 3 mėnesius nuo bendrijos įregistravimo jos gyvenamuosius namus eksploatavu
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
