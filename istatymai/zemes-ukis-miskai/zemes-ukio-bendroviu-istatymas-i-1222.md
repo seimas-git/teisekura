@@ -170,9 +170,10 @@ Rezervinio kapitalo fondą sudaro privalomi atskaitymai iš pelno. Rezervinio ka
 
 6. Pajai ir jų kasmetinis padidėjimas (sumažėjimas) registruojamas pajininkų turto apskaitos dokumentuose. Pajininkas turi teisę bet kada susipažinti su turto apskaitos dokumentais ir gauti jų išrašus.
 
-7. Neteko galios nuo 1992-04-30.
+7. Pajai negali būti pardavinėjami ir perkami per biržos įstaigas ir aukcionuose;
 Straipsnio dalies pakeitimai:
 [Nr. I-2523](../../pakeitimai/1992/I-2523.md), 1992-04-23, Lietuvos aidas, 1992, Nr. 82-0 (1992-04-29); Žin., 1992, Nr. 14-386 (1992-05-20), i. k. 0921010ISTA00I-2523
+[Nr. I-73](../../pakeitimai/1993/I-73.md), 1993-02-03, Žin., 1993, Nr. 7-140 (1993-03-10), i. k. 0931010ISTA0000I-73
 
 8. Sugrąžinus asmeniui pajų ar jo dalį natūra ar pinigais, jo verte sumažinamas bendrovės pagrindinis kapitalas.
 
@@ -244,6 +245,9 @@ BENDROVĖS NARIŲ TEISĖS IR PAREIGOS
 1. Nariai turi turtines ir asmenines neturtines teises ir pareigas, numatytas šiame bei kituose Lietuvos Respublikos įstatymuose, bendrovės įstatuose.
 
 2. Bendrovės narys savo pajų ar jo dalį pirkimo-pardavimo, dovanojimo, paveldėjimo ir kitais būdais gali perleisti kitam bendrovės nariui arba trečiajam asmeniui šio įstatymo ir bendrovės įstatuose nustatyta tvarka.
+Pajaus ar jo dalies (pinigais) perleidimo kitam bendrovės nariui arba trečiajam asmeniui sutartis leidžiama tvirtinti apylinkės (valsčiaus) viršaičiui. Mokestis už tokių sutarčių tvirtinimą – 0,5 procento perleidžiamo pajaus vertės.
+Straipsnio dalies pakeitimai:
+[Nr. I-73](../../pakeitimai/1993/I-73.md), 1993-02-03, Žin., 1993, Nr. 7-140 (1993-03-10), i. k. 0931010ISTA0000I-73
 
 3. Bendrovės narys turi pirmumo teisę dirbti bendrovėje.
 
@@ -271,8 +275,10 @@ Nutarimai priimami paprasta balsų dauguma, jeigu šiame įstatyme ar bendrovės
 2. Narys iš bendrovės išstoja pateikęs rašytinį pareiškimą.
 
 3. Narys visais atvejais turi teisę gauti, o bendrovė privalo išmokėti pinigais ar natūra jam priklausantį pajų. Išstodamas iš bendrovės, narys turi teisę susigrąžinti nekilnojamąjį turtą, įskaitant ir žemę. Nariui, pareiškusiam norą išstoti iš bendrovės ir steigiančiam ūkininko ūkį, jo pageidavimu, pajus (pirmiausia nario materialinis įnašas) Lietuvos Respublikos Vyriausybės nustatyta tvarka grąžinamas natūra. Kitas nario išstojimo iš bendrovės ir atsiskaitymo sąlygas bei terminus nustato bendrovės įstatai.
+Išstojantis iš bendrovės ir steigiantis ūkininko ūkį narys arba narių grupė, steigianti kitą žemės ūkio įmonę, turi teisę gauti iš bendrovės natūra (technikos, gyvulių, apyvartinio ar kito turto) arba pinigais turto dalį, proporcingą jo pajaus dydžiui.
 Straipsnio dalies pakeitimai:
 [Nr. I-2523](../../pakeitimai/1992/I-2523.md), 1992-04-23, Lietuvos aidas, 1992, Nr. 82-0 (1992-04-29); Žin., 1992, Nr. 14-386 (1992-05-20), i. k. 0921010ISTA00I-2523
+[Nr. I-73](../../pakeitimai/1993/I-73.md), 1993-02-03, Žin., 1993, Nr. 7-140 (1993-03-10), i. k. 0931010ISTA0000I-73
 
 4. Narys, pažeidžiantis šiame įstatyme ir bendrovės įstatuose nustatytas pareigas, susirinkimo nutarimu gali būti iš bendrovės pašalintas. Nutarimas dėl pašalinimo gali būti skundžiamas teismui.
 
@@ -446,3 +452,8 @@ Pakeitimai:
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-2523](../../pakeitimai/1992/I-2523.md), 1992-04-23, Lietuvos aidas, 1992, Nr. 82-0 (1992-04-29); Žin., 1992, Nr. 14-386 (1992-05-20), i. k. 0921010ISTA00I-2523
 Dėl Lietuvos Respublikos žemės ūkio bendrovių įstatymo papildymo ir pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-73](../../pakeitimai/1993/I-73.md), 1993-02-03, Žin., 1993, Nr. 7-140 (1993-03-10), i. k. 0931010ISTA0000I-73
+Dėl Lietuvos Respublikos žemės ūkio bendrovių įstatymo pakeitimo ir papildymo
