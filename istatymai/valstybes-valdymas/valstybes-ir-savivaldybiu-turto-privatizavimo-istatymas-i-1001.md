@@ -201,7 +201,11 @@ Privatizavimo komisija neigiamą sprendimą šio straipsnio nurodytais atvejais 
 
 3) teikti paskoloms (kreditams) už palūkanas smulkiam ir vidutiniam verslui skatinti ir kitoms investicijoms į Lietuvos ūkį;
 
-4) išlaidoms, susijusioms su šiame įstatyme nustatytų Privatizavimo komisijos, taip pat Privatizavimo agentūros ir įmonės steigėjo techniniu aprūpinimu, privatizavimo srityje dirbančių darbuotojų skatinimu, Informacinio privatizavimo biuletenio leidimu bei kitų šiame įstatyme nustatytų funkcijų įgyvendinimu, padengti.
+4) išlaidoms, susijusioms su šiame įstatyme nustatytų Privatizavimo komisijos, taip pat Privatizavimo agentūros ir įmonės steigėjo techniniu aprūpinimu, privatizavimo srityje dirbančių darbuotojų skatinimu, Informacinio privatizavimo biuletenio leidimu bei kitų šiame įstatyme nustatytų funkcijų įgyvendinimu, padengti;
+
+5) fondui bankrutuojančių ir bankrutavusių įmonių darbuotojų reikalavimams, susijusiems su darbo santykiais, tenkinti.
+Papildyta straipsnio punktu:
+[Nr. VIII-269](../../pakeitimai/1997/VIII-269.md), 1997-06-17, Žin., 1997, Nr. 64-1499 (1997-07-04), i. k. 0971010ISTAVIII-269
 
 4. Privatizavimo fondo lėšos naudojamos pagal sąmatą, kurią kiekvieną metų ketvirtį Finansų ministerijos teikimu tvirtina Lietuvos Respublikos Vyriausybė. Vyriausybė nustato ir Privatizavimo fondo lėšų apskaitos ir naudojimo tvarką.
 
@@ -432,3 +436,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-154](../../pakeitimai/1997/VIII-154.md), 1997-03-25, Žin., 1997, Nr. 30-710 (1997-04-09), i. k. 0971010ISTAVIII-154
 Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 4 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-269](../../pakeitimai/1997/VIII-269.md), 1997-06-17, Žin., 1997, Nr. 64-1499 (1997-07-04), i. k. 0971010ISTAVIII-269
+Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 10 straipsnio papildymo įstatymas
