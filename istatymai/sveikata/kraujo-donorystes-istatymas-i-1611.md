@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1996, Nr. 115-2666, i. k. 0961010ISTA00I-1611
+
 LIETUVOS RESPUBLIKOS
 KRAUJO DONORYSTĖS
 ĮSTATYMAS
@@ -10,25 +12,34 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato kraujo donorystės įgyvendinimo principus, tvarką ir sąlygas, donorų teises ir pareigas, kraujo donorystės subjektus, kraujo preparatų gamybos bei transfuzijos ypatumus.
+1. Šis įstatymas nustato kraujo donorystės įgyvendinimo principus, tvarką ir sąlygas, donorų teises ir pareigas, kraujo donorystės subjektus bei transfuzijos ypatumus.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
-2 straipsnis. Įstatyme vartojamos sąvokos
+2. Kraujo preparatų gamybą ir jų vartojimą reglamentuoja kiti įstatymai.
+Papildyta straipsnio dalimi:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
-1. Donoras – asmuo, šio įstatymo nustatyta tvarka savanoriškai duodantis kraujo ar kraujo sudėtinių dalių.
+2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-2. Kraujas – skystas žmogaus organizmo audinys, susidedantis iš kraujo plazmos ir kraujo ląstelinių komponentų (eritrocitų, trombocitų, leukocitų, kamieninių ląstelių).
+1. Donoras – sveikas asmuo, kurio sveikatos būklė atitinka Sveikatos apsaugos ministerijos nustatytus reikalavimus, savanoriškai duodantis kraujo ar kraujo sudėtinių dalių.
 
-3. Kraujo donorystė – priemonių visuma, apimanti visuomenės telkimą duoti kraują, donorų atranką, kraujo ar jo sudėtinių dalių paėmimo, saugojimo, kraujo preparatų gamybos bei transfuzijos veiklą.
+2. Donoro kraujas (toliau – kraujas) – iš donoro surinktas kraujas, susidedantis iš plazmos ir ląstelinių komponentų (eritrocitų, trombocitų, leukocitų, kamieninių ląstelių) ir paruoštas transfuzijai ar toliau perdirbti.
 
-4. Kraujo donorystės įstaiga – asmens sveikatos priežiūros įstaiga ar jos padalinys, akredituoti žmogaus kraujo ar jo sudėtinių dalių paėmimo, saugojimo, kraujo preparatų gamybos bei jų transfuzijos veiklai.
+3. Kraujo donorystė – priemonių visuma, apimanti visuomenės telkimą duoti kraujo, donorų atranką, kraujo ar jo sudėtinių dalių paėmimo, paruošimo transfuzijai ar toliau perdirbti, saugojimo bei transfuzijos veiklą.
 
-5. Kraujo preparatai – iš kraujo ar jo sudėtinių dalių pagaminti vaistai.
+4. Kraujo donorystės įstaiga – sveikatos priežiūros įstaiga ar jos padalinys, licencijuoti visai kraujo donorystės veiklai arba daliai šios veiklos.
 
-6. Kraujo preparatų gamybos įmonė – farmacinės veiklos įmonė, akredituota kraujo preparatų gamybai.
+5. Kraujo komponentai – terapiniam naudojimui skirtos sudėtinės kraujo dalys (eritrocitai, leukocitai, trombocitai, plazma), kurios gali būti paruoštos įvairiais būdais.
 
-7. Recipientas – asmuo, kuriam gydymo tikslu atliekama kraujo, jo sudėtinių dalių ar kraujo preparatų transfuzija arba profilaktikos tikslu – kraujo preparatų transfuzija.
+6. Kraujo preparatai – vaistiniai preparatai, pagaminti iš žmogaus kraujo ar plazmos.
 
-8. Transfuzija – kraujo perpylimas, jo sudėtinių dalių ar kraujo preparatų perkėlimas į žmogaus organizmą gydymo tikslu arba kraujo preparatų – profilaktikos tikslu.
+7. Recipientas – asmuo, kuriam gydymo tikslu atliekama kraujo ar kraujo komponentų transfuzija.
+
+8. Transfuzija – kraujo ar kraujo komponentų perpylimas į žmogaus organizmą gydymo tikslu.
+
+Straipsnio pakeitimai:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
 II SKYRIUS
 KRAUJO DONORYSTĖS ĮGYVENDINIMO TVARKA,
@@ -76,9 +87,17 @@ Kraujas duodamas vadovaujantis savanoriškumo, anonimiškumo ir neatlygintinumo 
 
 6) būti atleistas nuo darbo kraujo ar kraujo sudėtinių dalių davimo dieną. Įmonių, įstaigų, organizacijų administracija neturi kliudyti darbuotojui kraujo ar kraujo sudėtinių dalių davimo dieną išvykti į kraujo donorystės įstaigą;
 
-7) kraujo ar kraujo sudėtinių dalių davimo dieną Vyriausybės nustatyta tvarka iš valstybės biudžeto gauti kompensaciją, lygią vienos dienos vidutiniam darbo užmokesčiui Lietuvos Respublikoje;
+7) Vyriausybės nustatyta tvarka iš Valstybės biudžeto gauti kompensaciją;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
-8) Vyriausybės nustatyta tvarka gauti garbės donoro vardą. Garbės donoras įstatymų ir kitų teisės aktų nustatyta tvarka turi teisę gauti valstybinę pensiją.
+8) duoti kraujo ar jo sudėtinių dalių neatlygintinai;
+Papildyta straipsnio punktu:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
+
+9) Vyriausybės nustatyta tvarka gauti garbės donoro vardą. Garbės donoras įstatymų ir kitų teisės aktų nustatyta tvarka turi teisę gauti valstybinę pensiją.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
 2. Įstatymai, kiti teisės aktai donorams gali numatyti ir kitų teisių.
 
@@ -87,6 +106,7 @@ Kraujas duodamas vadovaujantis savanoriškumo, anonimiškumo ir neatlygintinumo 
 1. Donorui, davusiam 450 mililitrų kraujo arba 600 mililitrų plazmos, iš valstybės biudžeto mokama kompensacija, lygi dviejų dienų vidutiniam darbo užmokesčiui Lietuvos Respublikoje. Donorui, davusiam mažiau kaip 450 mililitrų kraujo arba mažiau kaip 600 mililitrų plazmos, iš valstybės biudžeto mokama kompensacija, lygi vienos dienos vidutiniam darbo užmokesčiui Lietuvos Respublikoje.
 
 2. Vienos dienos vidutinis darbo užmokestis Lietuvos Respublikoje apskaičiuojamas užpraeito mėnesio prieš duodant kraują arba plazmą vidutinį darbo užmokestį, paskelbtą Statistikos departmento prie Lietuvos Respublikos Vyriausybės, dalijant iš užpraeito mėnesio prieš duodant kraują ar plazmą darbo dienų skaičiaus. Užpraeito mėnesio prieš duodant kraują ar plazmą darbo dienų skaičius nustatomas pagal penkių darbo dienų savaitę.
+TAR pastaba. Pagal šio įstatymo 18 straipsnio 2 dalį 71 straipsnis netenka galios nuo 1997-07-01.
 
 8 straipsnis. Donorų pareigos
 
@@ -119,28 +139,21 @@ Kraujo donorystės veiklą kontroliuoja ir koordinuoja Sveikatos apsaugos minist
 
 11 straipsnis. Kraujo donorystės įgyvendinimas
 
-Kraujo donorystės įgyvendinimo subjektai yra kraujo donorystės įstaigos ir sveikatos priežiūros įstaigos, propaguojančios kraujo donorystę.
+Kraujo donorystės įgyvendinimo subjektai yra kraujo donorystės įstaigos ir propaguojančios neatlygintiną donorystę sveikatos priežiūros įstaigos, Lietuvos Raudonojo Kryžiaus draugija bei donorų asociacijos. Valstybė remia neatlygintiną donorystę.
 
-IV SKYRIUS
-ŽMOGAUS KRAUJO PREPARATŲ GAMYBOS IR
-VARTOJIMO YPATUMAI
+Straipsnio pakeitimai:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
-12 straipsnis. Kraujo preparatų gamybos ypatumai
-
-1. Kraujo preparatų gamyba gali verstis tik akredituotos šiai veiklai kraujo preparatų gamybos įmonės.
-
-2. Kraujo preparatų gamybos sąlygos bei kraujo preparatai turi atitikti standartus.
-
-13 straipsnis. Kraujo preparatų vartojimo ypatumai
-
-Lietuvos Respublikoje gali būti vartojami tik Valstybinės vaistų kontrolės tarnybos prie Sveikatos apsaugos ministerijos registruoti kraujo preparatai.
+4 skyrius. Neteko galios nuo 2004-03-01
+Skyriaus naikinimas:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin. 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
 V SKYRIUS
 TRANSFUZIJOS ATLIKIMO YPATUMAI
 
-14 straipsnis. Teisė atlikti transfuziją
-
-Teisę atlikti transfuziją turi asmens sveikatos priežiūros specialistas, turintis sertifikatą šiai veiklai. Sertifikato transfuzijai išdavimo tvarką ir transfuzijos atlikimo metodiką nustato kiti įsatymai ir teisės aktai.
+14 straipsnis. Neteko galios nuo 2004-03-01
+Straipsnio naikinimas:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin. 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
 15 straipsnis. Pareiga pranešti apie su transfuzija susijusias komplikacijas
 
@@ -150,13 +163,12 @@ VI SKYRIUS
 KRAUJO IR KRAUJO PREPARATŲ
 EKSPORTAS IR IMPORTAS
 
-16 straipsnis. Kraujo ir kraujo preparatų eksportas ir importas
+16 straipsnis. Kraujo ir kraujo komponentų eksportas ir importas
 
-1. Kraujo ir kraujo preparatų įvežimo į Lietuvos Respubliką ir išvežimo iš jos sąlygas bei tvarką nustato Sveikatos apsaugos ministerija.
+Kraujo ir kraujo komponentų įvežimo į Lietuvos Respubliką ir išvežimo iš jos sąlygas bei tvarką nustato Sveikatos apsaugos ministerija.
 
-2. Kraujo ir kraujo preparatų importas ir eksportas galimi tik esant ekvivalentiniams kraujo ir kraujo preparatų mainams tarp valstybių.
-
-3. Importuojamas ir eksportuojamas kraujas ir kraujo preparatai turi atitikti Sveikatos apsaugos ministerijos nustatytus reikalavimus.
+Straipsnio pakeitimai:
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 
 VII SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -178,3 +190,10 @@ Pasiūlyti Lietuvos Respublikos Vyriausybei pavesti atitinkamoms institucijoms i
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
+Lietuvos Respublikos kraujo donorystės įstatymo 1, 2, 7, 11, 16 straipsnių pakeitimo ir papildymo ir IV skyriaus bei 14 straipsnio pripažinimo netekusiais galios įstatymas
