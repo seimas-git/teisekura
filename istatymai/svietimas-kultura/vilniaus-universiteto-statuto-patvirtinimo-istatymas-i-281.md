@@ -1,3 +1,10 @@
+Įstatymas paskelbtas: Žin. 1990, Nr. 18-468, i. k. 0901010ISTA000I-281
+
+TAR pastaba. Įsigaliojus šiam įstatymui, Vilniaus universiteto statutas, patvirtintas Lietuvos Respublikos įstatymu „Dėl Vilniaus universiteto statuto patvirtinimo“ (Žin., 1990, Nr. 18-468); galioja tiek, kiek jis neprieštarauja šiam įstatymui.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1586](../../pakeitimai/2000/VIII-1586--vilniaus-universiteto-statuto-patvirtinimo-istatymas-i-281.md), 2000-03-21, Žin., 2000, Nr. 27-715 (2000-03-31), i. k. 1001010ISTAIII-1586
+Lietuvos Respublikos aukštojo mokslo įstatymas
+
 LIETUVOS RESPUBLIKOS
 VILNIAUS UNIVERSITETO STATUTO PATVIRTINIMO
 Į S T A T Y M A S
@@ -323,3 +330,10 @@ Jos išlaikomos Respublikos biudžeto ir užsakovų lėšomis.
 Pasiūlymus keisti Universiteto Statutą priima Universiteto taryba dviem trečdaliais balsų ir teikia tvirtinti įstatymų numatyta tvarka.
 
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1586](../../pakeitimai/2000/VIII-1586--vilniaus-universiteto-statuto-patvirtinimo-istatymas-i-281.md), 2000-03-21, Žin., 2000, Nr. 27-715 (2000-03-31), i. k. 1001010ISTAIII-1586
+Lietuvos Respublikos aukštojo mokslo įstatymas
