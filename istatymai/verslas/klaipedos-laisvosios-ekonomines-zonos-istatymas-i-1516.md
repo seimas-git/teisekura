@@ -19,7 +19,10 @@ Zona steigiama 49 metams. Zonos veiklos terminas gali būti pratęstas tik įsta
 
 1. Zonos teritorija užima 205 ha.
 
-2. Zonos teritorija Žemės nuomos įstatymo nustatyta tvarka išnuomojama zonos valdymo bendrovei.
+2. Zonos teritorija ne aukciono būdu Civilinio kodekso, Žemės įstatymo bei šio įstatymo nustatytomis sąlygomis ir tvarka išnuomojama zonos valdymo bendrovei (pasibaigus zonos veiklos laikotarpiui – jos teisių ir pareigų perėmėjui) 99 metams. Zonos valdymo bendrovė turi teisę žemės nuomos mokestį Lietuvos Respublikos Vyriausybės arba jos įgaliotos valstybės institucijos nustatyta tvarka sumokėti iš anksto už visą nuomos laikotarpį ar jo dalį. Jeigu zonos valdymo bendrovė iš anksto sumokėjo žemės nuomos mokestį, o vėliau pasikeitė žemės vertė, pagal kurią skaičiuojamas žemės nuomos mokesčio dydis, ar žemės nuomos mokesčio tarifas, ar kitoks žemės nuomos mokesčio skaičiavimo pagrindas, žemės nuomos mokesčio dydis už laikotarpį, už kurį žemės nuomos mokestis sumokėtas iš anksto, nekeičiamas. Pasibaigus zonos veiklos terminui, nurodytam šio įstatymo 2 straipsnyje,  išnuomotos zonos teritorijos nuomos sutartis lieka galioti likusiam nuomos laikotarpiui, o zonos teritorijos nuomininku lieka zonos valdymo bendrovė ar jos teisių ir pareigų perėmėjas.
+
+Straipsnio pakeitimai:
+[Nr. IX-2015](../../pakeitimai/2004/IX-2015.md), 2004-02-12, Žin., 2004, Nr. 32-1007 (2004-02-28), i. k. 1041010ISTA0IX-2015
 
 4 straipsnis. Zonos teritorijos ribos
 
@@ -51,7 +54,9 @@ Straipsnio dalies pakeitimai:
 
 1) zonos steigimo ir jos būsimos veiklos ekonominio pagrindimo realumas;
 
-2) investicijų, pirmiausia užsienio, realumas, šių investicijų dydis, jų dalis zonos infrastruktūrai plėtoti, investicijų atsipirkimo trukmė;
+2) investicijų realumas, šių investicijų dydis, jų dalis zonos infrastruktūrai plėtoti, investicijų atsipirkimo trukmė;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2015](../../pakeitimai/2004/IX-2015.md), 2004-02-12, Žin., 2004, Nr. 32-1007 (2004-02-28), i. k. 1041010ISTA0IX-2015
 
 3) zonos veiklos naudos Lietuvos Respublikai ir Klaipėdos miestui pagrindimas;
 
@@ -111,7 +116,9 @@ Straipsnio dalies pakeitimai:
 
 9) nustato žemės subnuomos mokesčio skaičiavimo ir mokėjimo tvarką;
 
-10) suderinusi su Muitinės departamentu prie Finansų ministerijos, nustato Lietuvos Respublikos piliečių ir kitų asmenų įleidimo į laisvąsias teritorijas tvarką bei tvirtina leidimų pavyzdžius;
+10) neteko galios;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2015](../../pakeitimai/2004/IX-2015.md), 2004-02-12, Žin., 2004, Nr. 32-1007 (2004-02-28), i. k. 1041010ISTA0IX-2015
 
 11) suderinusi su Muitinės departamentu prie Finansų ministerijos, skelbia zonos teritorijos dalis laisvosiomis teritorijomis ir nustato šių teritorijų ribas.
 
@@ -128,7 +135,9 @@ Straipsnio dalies pakeitimai:
 
 3) sudaro savitarpio paslaugų teikimo sutartis su zonos įmonėmis pagal valdybos nustatytas finansines ir kitas sąlygas;
 
-4) išduoda zonos valdymo bendrovės valdybos nustatyto bei su Muitinės departamentu prie Finansų ministerijos suderinto pavyzdžio leidimus įeiti į laisvąsias teritorijas;
+4) neteko galios;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2015](../../pakeitimai/2004/IX-2015.md), 2004-02-12, Žin., 2004, Nr. 32-1007 (2004-02-28), i. k. 1041010ISTA0IX-2015
 
 5) užtikrina, kad zonoje registruoti ūkio subjektai laikytųsi zonos statuto, nesiverstų veikla, draudžiama Lietuvos Respublikos įstatymų, veiktų pagal sutartyje nustatytas sąlygas, laikytųsi Aplinkos apsaugos įstatymo ir kitų teisės aktų aplinkos apsaugos srityje reikalavimų;
 
@@ -189,3 +198,8 @@ Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo 7 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-669](../../pakeitimai/2001/IX-669.md), 2001-12-18, Žin., 2001, Nr. 112-4085 (2001-12-30), i. k. 1011010ISTA00IX-669
 Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo 7, 9 straipsnių pakeitimo ir papildymo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2015](../../pakeitimai/2004/IX-2015.md), 2004-02-12, Žin., 2004, Nr. 32-1007 (2004-02-28), i. k. 1041010ISTA0IX-2015
+Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo 3, 6 ir 7 straipsnių pakeitimo įstatymas
