@@ -313,13 +313,14 @@ IV. LIETUVOS RESPUBLIKOS MINISTERIJŲ SĄRAŠAS
 25 straipsnis. Lietuvos Respublikos ministerijos
 
 Respublikoje yra šios ministerijos:
-Ekonomikos ministerija; Energetikos ministerija; Finansų ministerija; Krašto apsaugos ministerija; Kultūros ir švietimo ministerija; Miškų ūkio ministerija; Pramonės ir prekybos ministerija; Ryšių ir informatikos ministerija; Statybos ir urbanistikos ministerija; Susisiekimo ministerija; Socialinės apsaugos ministerija; Sveikatos apsaugos ministerija; Tarptautinių ekonominių santykių ministerija; Teisingumo ministerija; Užsienio reikalų ministerija; Vidaus reikalų ministerija; Žemės ūkio ministerija.
+Ekonomikos ministerija; Energetikos ministerija; Finansų ministerija; Krašto apsaugos ministerija; Kultūros ir švietimo ministerija; Miškų ūkio ministerija; Pramonės ir prekybos ministerija; Ryšių ir informatikos ministerija; Statybos ir urbanistikos ministerija; Susisiekimo ministerija; Socialinės apsaugos ministerija; Sveikatos apsaugos ministerija; Teisingumo ministerija; Užsienio reikalų ministerija; Vidaus reikalų ministerija; Žemės ūkio ministerija.
 
 Straipsnio pakeitimai:
 [Nr. I-108](../../pakeitimai/1990/I-108--vyriausybes-istatymas-i-61.md), 1990-04-03, Lietuvos aidas, 1990, Nr. 16-0 (1990-04-06); Žin., 1990, Nr. 11-347 (1990-04-20), i. k. 0901010NUTA000I-108
 [Nr. I-1112](../../pakeitimai/1991/I-1112.md), 1991-02-28, Lietuvos aidas, 1991, Nr. 45-0 (1991-03-05); Žin., 1991, Nr. 8-226 (1991-03-20), i. k. 0911010ISTA00I-1112
 [Nr. I-1858](../../pakeitimai/1991/I-1858.md), 1991-10-03, Žin., 1991, Nr. 29-792 (1991-10-20), i. k. 0911010ISTA00I-1858
 [Nr. I-2814](../../pakeitimai/1992/I-2814--vyriausybes-istatymas-i-61.md), 1992-07-30, Žin., 1992, Nr. 24-700 (1992-08-31), i. k. 0921010ISTA00I-2814
+[Nr. I-42](../../pakeitimai/1993/I-42.md), 1993-01-05, Žin., 1993, Nr. 3-54 (1993-01-31), i. k. 0931010ISTA0000I-42
 
 V. LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
 DARBO ORGANIZAVIMAS
@@ -457,3 +458,8 @@ Dėl Lietuvos Respublikos prekybos ir materialinių išteklių ministerijos pert
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-3070](../../pakeitimai/1992/I-3070.md), 1992-11-19, Lietuvos aidas, 1992, Nr. 232-0 (1992-11-26); Žin., 1992, Nr. 34-1034 (1992-11-30), i. k. 0921010ISTA00I-3070
 Dėl Lietuvos Respublikos Vyriausybės įstatymo 19 straipsnio pakeitimo
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-42](../../pakeitimai/1993/I-42.md), 1993-01-05, Žin., 1993, Nr. 3-54 (1993-01-31), i. k. 0931010ISTA0000I-42
+Dėl Lietuvos Respublikos tarptautinių ekonominių santykių ministerijos panaikinimo
