@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1991, Nr. 14-361, i. k. 0911010ISTA00I-1276
+
 LIETUVOS RESPUBLIKOS UŽSIENIO INVESTICIJOMS DRAUDŽIAMŲ IR RIBOJAMŲ  VEIKLOS SRIČIŲ ĮSTATYMAS
 
 1 straipsnis
@@ -24,9 +26,11 @@ užsiimti kurortiniu gydymu.
 
 Užsienio kapitalo įmonėms ir bendroms įmonėms, kurios veikia ne kaip valstybinės ar valstybinės akcinės įmonės, draudžiama:
 gaminti degtinės, likerio ir kitus spiritinius gėrimus;
-gaminti tabako gaminius;
 gydyti ligonius, sergančius pavojingomis ir ypač pavojingomis infekcinėmis, tarp jų ir venerinėmis bei užkrečiamomis odos ligomis, agresyviomis psichinių ligų formomis;
 gydyti gyvulius, sergančius ypač pavojingomis ligomis.
+
+Straipsnio pakeitimai:
+[Nr. I-2658](../../pakeitimai/1992/I-2658--uzsienio-investicijoms-draudziamu-ir-ribojamu-veiklos-sriciu-istatymas-i-1276.md), 1992-06-23, Lietuvos aidas, 1992, Nr. 128-0 (1992-07-02); Žin., 1992, Nr. 20-590 (1992-07-20), i. k. 0921010ISTA00I-2658
 
 6 straipsnis
 
@@ -50,3 +54,10 @@ PIRMININKAS                                                                     
 
 Vilnius, 1991 m. gegužės 2 d.
 Nr. I-1276
+
+Pakeitimai:
+
+1.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-2658](../../pakeitimai/1992/I-2658--uzsienio-investicijoms-draudziamu-ir-ribojamu-veiklos-sriciu-istatymas-i-1276.md), 1992-06-23, Lietuvos aidas, 1992, Nr. 128-0 (1992-07-02); Žin., 1992, Nr. 20-590 (1992-07-20), i. k. 0921010ISTA00I-2658
+Dėl kai kurių Lietuvos Respublikos įstatymų atskirų straipsnių pakeitimo
