@@ -27,27 +27,34 @@ Straipsnio dalies pakeitimai:
 
 5) Šiaulių apygardos administracinis teismas;
 
-6) Aukštesnysis administracinis teismas (Vilniuje);
-
-7) Lietuvos apeliacinio teismo Administracinių bylų skyrius.
+6) Lietuvos vyriausiasis administracinis teismas.
 
 2. Konkrečios apygardos administracinio teismo veiklos teritorija sutampa su atitinkamo bendrosios kompetencijos apygardos teismo veiklos teritorija.
 
-3. Aukštesnysis administracinis teismas ir Lietuvos apeliacinio teismo Administracinių bylų skyrius veikia visoje valstybės teritorijoje.
+3. Lietuvos vyriausiasis administracinis teismas veikia visoje valstybės teritorijoje.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
 
 3 straipsnis. Administracinių teismų sudėtis
 
 1. Administracinį teismą sudaro teismo pirmininkas ir kiti teisėjai. Administraciniame teisme, kuriame yra ne mažiau kaip šeši teisėjai, gali būti skiriami teismo pirmininko pavaduotojai.
 
-2. Lietuvos apeliacinio teismo Administracinių bylų skyrių sudaro skyriaus pirmininkas ir teisėjai. Administracinių bylų skyriaus teisinė padėtis yra tolygi to paties teismo civilinių ir baudžiamųjų bylų skyrių teisinei padėčiai.
+2. Lietuvos vyriausiąjį administracinį teismą sudaro teismo pirmininkas, pirmininko pavaduotojas ir kiti teisėjai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
 
 4 straipsnis. Administracinių teismų teisėjai
 
 1. Administracinių teismų teisėjais gali būti skiriami ne jaunesni kaip 25 metų, nepriekaištingos reputacijos asmenys, turintys aukštąjį teisinį išsilavinimą, atitinkantį Vyriausybės nustatytus kvalifikacinius reikalavimus, ir išlaikę teisėjo egzaminus.
 
-2. Pretendentai į apygardų administracinių teismų teisėjus turi turėti ne mažesnį kaip 3 metų teisėjo, Lietuvos Aukščiausiojo Teismo teisėjo padėjėjo, teismo pirmininko ar skyriaus pirmininko patarėjo, prokuroro, prokuroro pavaduotojo, advokato, notaro ar Seimo kontrolieriaus darbo stažą ar ne mažesnį kaip 5 metų teisinio darbo stažą pagal Vyriausybės patvirtintą teisinių pareigybių sąrašą.
+2. Pretendentai į apygardų administracinių teismų teisėjus turi turėti ne mažesnį kaip 3 metų teisėjo, Lietuvos Aukščiausiojo Teismo teisėjo padėjėjo, teismo pirmininko ar skyriaus pirmininko patarėjo, prokuroro, prokuroro pavaduotojo, advokato, notaro ar Seimo kontrolieriaus darbo stažą, 5 metų darbo stažą valstybės tarnyboje ar ne mažesnį kaip 5 metų teisinio darbo stažą pagal Vyriausybės patvirtintą teisinių pareigybių sąrašą, taip pat Teismų įstatymo nustatyta tvarka laimėti konkursą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
 
-3. Pretendentai į Aukštesniojo administracinio teismo ir Lietuvos apeliacinio teismo Administracinių bylų skyriaus teisėjus turi turėti ne mažesnį kaip 3 metų bendrosios kompetencijos ar administracinio apygardos teismo teisėjo darbo stažą, 4 metų Seimo kontrolieriaus darbo stažą arba 10 metų teisinio darbo stažą pagal Vyriausybės patvirtintą teisinių pareigybių sąrašą.
+3. Pretendentai į Lietuvos vyriausiojo administracinio teismo teisėjus turi turėti ne mažesnį kaip 10 metų teisėjo darbo stažą, iš jų ne mažiau kaip 5 metų apygardos, apygardos administracinio ar Lietuvos apeliacinio teismo teisėjo darbo stažą, arba teisės krypties socialinių mokslų daktaro ar habilituoto daktaro mokslinį laipsnį ir ne mažesnį kaip 10 metų teisinio pedagoginio darbo stažą, arba 10 metų darbo stažą valstybės tarnyboje, taip pat Teismų įstatymo nustatyta tvarka laimėti konkursą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
 
 4. Administracinių teismų teisėjais be egzaminų gali būti skiriami Konstitucinio Teismo, Lietuvos Aukščiausiojo Teismo, Lietuvos apeliacinio teismo teisėjai (taip pat buvę išvardytų teismų teisėjai), apygardų, apylinkių teismų teisėjai, teisės krypties socialinių mokslų daktarai bei habilituoti daktarai.
 
@@ -55,19 +62,27 @@ Straipsnio dalies pakeitimai:
 
 6. Administracinių teismų teisėjų teisinė padėtis yra tolygi bendrosios kompetencijos teismų teisėjų teisinei padėčiai, t.y. jiems taikomos Teismų įstatymo nuostatos, išskyrus šiame įstatyme numatytas išimtis. Administracinių teismų teisėjams taip pat taikoma darbo užmokesčio sistema, socialinio aprūpinimo bei kitos garantijos, nustatytos bendrosios kompetencijos teismų teisėjams.
 
-7. Nustatant teisėjų atlyginimus, tos pačios grandies teismai laikomi lygiaverčiais. Aukštesniojo administracinio teismo teisėjo tarnybinis atlyginimas lygus bendrosios kompetencijos Vilniaus apygardos teismo teisėjo ir Lietuvos apeliacinio teismo teisėjo tarnybinių atlyginimų vidurkiui.
+7. Iki Valstybės politikų, teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymo įgyvendinimo pradžios paskirtiems į pareigas apygardos administracinio teismo pirmininkui, pirmininko pavaduotojui ir teisėjui mokama atitinkamai bendrosios kompetencijos apygardos teismo pirmininko, skyriaus pirmininko ir teisėjo pareiginė alga. Šiuo laikotarpiu į pareigas paskirtų Lietuvos vyriausiojo administracinio teismo pirmininko, pirmininko pavaduotojo ir teisėjo pareiginė alga yra atitinkamai lygi Lietuvos Aukščiausiojo Teismo pirmininko, skyriaus pirmininko ir teisėjo bei Lietuvos apeliacinio teismo pirmininko, skyriaus pirmininko ir teisėjo pareiginių algų vidurkiui.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
 
 5 straipsnis. Administracinių teismų darbo organizavimas
 
-1. Neteko galios nuo 1999-04-23
-Straipsnio dalies naikinimas:
-[Nr. VIII-1138](../../pakeitimai/1999/VIII-1138.md), 1999-04-13, Žin. 1999, Nr. 36-1068 (1999-04-23), i. k. 0991010ISTAIII-1138
+1. Administraciniuose teismuose bylas nagrinėja trijų teisėjų kolegija. Tik įstatymų nustatytais atvejais atskirų kategorijų bylas pirmąja instancija nagrinėja vienas teisėjas. Lietuvos vyriausiajame administraciniame teisme sudėtingoms byloms nagrinėti gali būti sudaroma išplėstinė penkių ar septynių teisėjų kolegija arba byla gali būti perduota nagrinėti teismo plenarinei sesijai.
 
-2. Administracinių teismų darbo organizavimo ir kiti jų veiklos klausimai sprendžiami vadovaujantis Teismų įstatymo nuostatoms, jeigu šis įstatymas bei Administracinių bylų teisenos įstatymas nenustato kitaip.
+2. Administracinių teismų darbo organizavimo ir kiti jų veiklos klausimai sprendžiami vadovaujantis Teismų įstatymo nuostatomis, jeigu šis įstatymas bei Administracinių bylų teisenos įstatymas nenustato kitaip.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
 
 6 straipsnis. Administracinių teismų sudarymas
 
-Administraciniai teismai turi būti sudaryti iki 1999 m. gegužės 1 d. Administraciniai teismai pradeda veikti nuo 1999 m. gegužės 1 d.
+1. Administraciniai teismai turi būti sudaryti iki 1999 m. gegužės 1 d. Administraciniai teismai pradeda veikti nuo 1999 m. gegužės 1 d.
+
+2. Lietuvos vyriausiasis administracinis teismas pradeda veikti nuo 2001 m. sausio 1 d.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -79,3 +94,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1138](../../pakeitimai/1999/VIII-1138.md), 1999-04-13, Žin., 1999, Nr. 36-1068 (1999-04-23), i. k. 0991010ISTAIII-1138
 Lietuvos Respublikos administracinių teismų įsteigimo įstatymo 1 ir 5 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
+Lietuvos Respublikos administracinių teismų įsteigimo įstatymo 2, 3, 4, 5, 6 straipsnių pakeitimo ir papildymo įstatymas
