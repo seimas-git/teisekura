@@ -17,11 +17,12 @@ DĖL BUVUSIŲ LIETUVOS TSR VALSTYBINIŲ PROFESINIŲ SĄJUNGŲ TURTO
 
 3 straipsnis. Buvusių Lietuvos TSR valstybinių profesinių sąjungų turtas, sukurtas valstybės ir Lietuvos žmonių lėšomis, inventorizuotas 1990 m. liepos 30 d. Lietuvos Respublikos Aukščiausiosios Tarybos nutarimo „Dėl paramos besisteigiančioms profsąjungoms ir buvusių valstybinių profsąjungų organizacijų turto“ nustatyta tvarka, perduodamas nuosavybėn:
 1) valstybei – Lietuvos žmonių poreikiams tenkinti ir Lietuvos sporto draugijai „Žalgiris“;
-2) Lietuvos sporto draugijai „Žalgiris“ ir Specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti, kurio nuostatus tvirtina Lietuvos Respublikos Seimas ir kuris veikia iki 2001 metų liepos 1 dienos;
+2) Lietuvos sporto draugijai „Žalgiris“ ir Specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti, kurio nuostatus tvirtina Lietuvos Respublikos Seimas;
 3) buvusiems savininkams pagal Lietuvos Respublikos įstatymą „Dėl piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atstatymo tvarkos ir sąlygų“.
 Straipsnio pakeitimai:
 [Nr. I-969](../../pakeitimai/1995/I-969.md), 1995-06-27, Žin., 1995, Nr. 56-1389 (1995-07-08), i. k. 0951010ISTA000I-969
 [Nr. VIII-1891](../../pakeitimai/2000/VIII-1891.md), 2000-07-20, Žin., 2000, Nr. 67-2019 (2000-08-09), i. k. 1001010ISTAIII-1891
+[Nr. IX-724](../../pakeitimai/2002/IX-724.md), 2002-01-22, Žin., 2002, Nr. 15-550 (2002-02-13), i. k. 1021010ISTA00IX-724
 
 4 straipsnis. Buvusių Lietuvos TSR valstybinių profesinių sąjungų turto ir jo dalių perdavimo tvarką nustato Lietuvos Respublikos Seimo nutarimas „Dėl Lietuvos Respublikos įstatymo „Dėl buvusių Lietuvos TSR valstybinių profesinių sąjungų turto“ įgyvendinimo“.
 
@@ -29,8 +30,8 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. I-969](../../pakeitimai/1995/I-969.md), 1995-06-27, Žin., 1995, Nr. 56-1389 (1995-07-08), i. k. 0951010ISTA000I-969
 
-6 straipsnis. Specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti perduotas turtas negali būti privatizuojamas ar akcionuojamas, taip pat parduodamas ar kitaip perleidžiamas, išskyrus šio straipsnio antrojoje dalyje nurodytus atvejus.
-Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti taryba privalo perduoti Lietuvos profesinių sąjungų nuosavybėn Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti valdomą ir naudojamą turtą bei lėšas Profesinių sąjungų turto paskirstymo įstatymo nustatyta tvarka.
+6 straipsnis. 1 dalis neteko galios 2002-02-13.
+Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti taryba privalo per 2 mėnesius nuo šio įstatymo įsigaliojimo nustatyti Specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti perduoto turto valdymo, naudojimo ir disponavimo juo tvarką ir numatyti, kaip bus atsiskaityta už Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti įsteigtų viešųjų įstaigų įsipareigojimus.
 Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti taryba privalo iki 1999 m. spalio 1 d. perimti perduotą buvusių Lietuvos TSR valstybinių profesinių sąjungų turtą.
 Papildyta straipsniu:
 [Nr. I-817](../../pakeitimai/1995/I-817.md), 1995-02-23, Žin., 1995, Nr. 19-437 (1995-03-03), i. k. 0951010ISTA000I-817
@@ -41,6 +42,7 @@ Straipsnio pakeitimai:
 [Nr. VIII-1485](../../pakeitimai/1999/VIII-1485.md), 1999-12-21, Žin., 1999, Nr. 112-3257 (1999-12-30), i. k. 0991010ISTAIII-1485
 [Nr. VIII-1696](../../pakeitimai/2000/VIII-1696.md), 2000-05-23, Žin., 2000, Nr. 45-1296 (2000-06-02), i. k. 1001010ISTAIII-1696
 [Nr. VIII-1891](../../pakeitimai/2000/VIII-1891.md), 2000-07-20, Žin., 2000, Nr. 67-2019 (2000-08-09), i. k. 1001010ISTAIII-1891
+[Nr. IX-724](../../pakeitimai/2002/IX-724.md), 2002-01-22, Žin., 2002, Nr. 15-550 (2002-02-13), i. k. 1021010ISTA00IX-724
 
 7 straipsnis. Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti veiklą turi teisę kontroliuoti Valstybės kontrolės departamentas.
 Papildyta straipsniu:
@@ -89,4 +91,9 @@ Lietuvos Respublikos įstatymo "Dėl buvusių Lietuvos TSR valstybinių profesin
 7.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1891](../../pakeitimai/2000/VIII-1891.md), 2000-07-20, Žin., 2000, Nr. 67-2019 (2000-08-09), i. k. 1001010ISTAIII-1891
+Lietuvos Respublikos įstatymo "Dėl buvusių Lietuvos TSR valstybinių profesinių sąjungų turto" 3 ir 6 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-724](../../pakeitimai/2002/IX-724.md), 2002-01-22, Žin., 2002, Nr. 15-550 (2002-02-13), i. k. 1021010ISTA00IX-724
 Lietuvos Respublikos įstatymo "Dėl buvusių Lietuvos TSR valstybinių profesinių sąjungų turto" 3 ir 6 straipsnių pakeitimo įstatymas
