@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1996, Nr. 109-2474, i. k. 0961010ISTA00I-1591
+
 LIETUVOS RESPUBLIKOS KAUNO LAISVOSIOS EKONOMINĖS ZONOS ĮSTATYMAS
 
 1996 m. spalio 22 d. Nr. I-1591
@@ -37,7 +39,9 @@ Zonoje plėtojama transporto ir tarptautinio krovinių vežimo, prekybos, gamybo
 
 6 straipsnis. Konkurso sąlygos ir kriterijai geriausiam zonos verslo planui bei zonos  statutui parengti ir steigėjų grupei parinkti
 
-1. Tarptautinį konkursą organizuoja Kauno apskrities valdytojo administracija, o konkurso komisiją ir nuostatus tvirtina Lietuvos Respublikos Vyriausybė. Į komisiją turi būti įtraukta ne mažiau kaip po 1 Kauno miesto tarybos, Kauno rajono tarybos ir Kauno apskrities valdytojo skiriamą narį.
+1. Tarptautinį konkursą organizuoja Kauno apskrities viršininko administracija, o konkurso komisiją ir nuostatus tvirtina Lietuvos Respublikos Vyriausybė. Į komisiją turi būti įtraukta ne mažiau kaip po 1 Kauno miesto tarybos, Kauno rajono tarybos ir Kauno apskrities viršininko skiriamą narį.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-334](../../pakeitimai/1997/VIII-334.md), 1997-06-26, Žin., 1997, Nr. 65-1556 (1997-07-09), i. k. 0971010ISTAVIII-334
 
 2. Tarptautinis konkursas turi būti paskelbtas ne vėliau kaip per mėnesį nuo šio įstatymo įsigaliojimo dienos.
 
@@ -87,7 +91,9 @@ Zonoje plėtojama transporto ir tarptautinio krovinių vežimo, prekybos, gamybo
 
 3) Kauno rajono tarybos skiriamas 1 narys;
 
-4) Kauno apskrities valdytojo skiriamas 1 narys;
+4) Kauno apskrities viršininko skiriamas 1 narys;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-334](../../pakeitimai/1997/VIII-334.md), 1997-06-26, Žin., 1997, Nr. 65-1556 (1997-07-09), i. k. 0971010ISTAVIII-334
 
 5) Visuotiniame akcininkų susirinkime išrinkti 5 nariai.
 
@@ -149,7 +155,9 @@ Zonoje plėtojama transporto ir tarptautinio krovinių vežimo, prekybos, gamybo
 
 1. Zonos valdymo bendrovė gali būti likviduojama Akcinių bendrovių įstatymo nustatytais atvejais.
 
-2. Atsiradus įstatymo nustatytam pagrindui likviduoti zonos valdymo bendrovę, naujai zonos valdymo bendrovei sudaryti Vyriausybė priima sprendimą skelbti tarptautinį konkursą steigėjų grupei parinkti. Šį konkursą organizuoja Kauno apskrities valdytojo administracija, o naują konkurso komisiją ir nuostatus tvirtina Vyriausybė.
+2. Atsiradus įstatymo nustatytam pagrindui likviduoti zonos valdymo bendrovę, naujai zonos valdymo bendrovei sudaryti Vyriausybė priima sprendimą skelbti tarptautinį konkursą steigėjų grupei parinkti. Šį konkursą organizuoja Kauno apskrities viršininko administracija, o naują konkurso komisiją ir nuostatus tvirtina Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-334](../../pakeitimai/1997/VIII-334.md), 1997-06-26, Žin., 1997, Nr. 65-1556 (1997-07-09), i. k. 0971010ISTAVIII-334
 
 3. Pagrindinės konkurso sąlygos:
 
@@ -174,3 +182,10 @@ Per Kauno oro uostą įvežamų į zoną ir iš jos išvežamų prekių muitinis
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-334](../../pakeitimai/1997/VIII-334.md), 1997-06-26, Žin., 1997, Nr. 65-1556 (1997-07-09), i. k. 0971010ISTAVIII-334
+Lietuvos Respublikos Kauno laisvosios ekonominės zonos įstatymo 6, 7, 8 straipsnių pakeitimo įstatymas
