@@ -15,11 +15,20 @@ RESPUBLIKOS ĮSTATYMO "DĖL SPECIALIOS PASKIRTIES
  BENDROVIŲ IR JŲ
 VEIKLOS SRIČIŲ" PAPILDYMO
 
- ***Pabaiga***
+ 2.
+ Parlamentas,
+Įstatymas
+ Nr. I-1409,
+96.06.27, Žin., 1996, Nr.62-1468 (96.07.02)
+ LIETUVOS
+RESPUBLIKOS ĮSTATYMO "DĖL SPECIALIOS PASKIRTIES
+ BENDROVIŲ IR JŲ
+VEIKLOS SRIČIŲ"  PAKEITIMO ĮSTATYMAS
+
+***Pabaiga***
 
 LIETUVOS RESPUBLIKOS
-
-ĮSTATYMAS
+                            ĮSTATYMAS
 
 1995 m. vasario 15 d. Nr.I-794
 
@@ -54,14 +63,40 @@ akcines bendroves.
 Visos valstybei  priklausančios akcijos šiose
 bendrovėse turi
 balsavimo teisę.
-     Uždrausti
-įmonėms,  įrašytoms į  šio  įstatymo  2  priedėlį,
-kaupti ir  didinti
-šiose  įmonėse  fizinių  ir  juridinių  asmenų
-akcinį  kapitalą
-kitaip   negu   pagal   Lietuvos   Respublikos
-valstybinio turto
-pirminio privatizavimo įstatymą.
+     Įmonės,
+įrašytos    į  šio    įstatymo   2   priedėlį   ir
+reorganizuotos   į
+specialios  paskirties   bendroves,  Akcinių
+bendrovių  įstatymo
+nustatyta  tvarka  gali   didinti   įstatinį
+kapitalą  tik iš
+bendrovės lėšų.  Didinti  įstatinį  kapitalą  iš
+juridinių   ir
+fizinių   asmenų,  valstybės    ir  savivaldybės
+papildomų  įnašų
+galima  Akcinių  bendrovių  įstatymo  nustatyta
+tvarka  tik
+Vyriausybei   priėmus  nutarimą.  Šioms  specialios
+paskirties
+bendrovėms  įstatinį  kapitalą  didinti  papildomais
+įnašais  leidžiama,
+kai  visos perkainojimo rezervo  lėšos   yra
+panaudotos
+įstatiniam  kapitalui  didinti ir  bendrovės  įstatų
+pakeitimai   dėl
+įstatinio   kapitalo  padidinimo  įregistruoti
+Įmonių  rejestro
+įstatymo  nustatyta  tvarka.  Įstatinį  kapitalą
+didinti
+perkainojimo   rezervo    lėšomis   galima   ir   esant
+nepadengtiems
+bendrovės finansinėje ataskaitomybėje apskaitytiems
+bendrovės
+nuostoliams. Didinant įstatinį kapitalą  iš papildomų
+įnašų,  naujų
+akcijų  emisijos  kainą  ir turtinių  įnašų vertę
+tvirtina Vyriausybė.
+
      Uždrausti
 įmonėms,  įrašytoms į  šio įstatymo  2 priedėlį ir
 reorganizuotoms į
@@ -70,34 +105,28 @@ specialios
 bendrovės  statusą,  reorganizuotis  kitaip,  kaip  į
 specialios
 paskirties bendroves.
-     Lietuvos
-valstybinei  energetikos  sistemai  (įmonės  kodas
-2055155)
-papildomai   taikomos  ir  šio  įstatymo  3  straipsnio
-nuostatos.
+
+Straipsnio
+pakeitimai:
+Nr. I-1409,
+96.06.27, Žin., 1996, Nr.62-1468 (96.07.02)
 
      3 straipsnis.
-Nustatyti  Lietuvos  valstybinės  energetikos
-sistemos (įmonės
-kodas 2055155)  privatizavimo pagal Valstybinio
-turto pirminio
-privatizavimo įstatymą  laipsnį - iki 15 procentų
-įstatinio kapitalo.
-     Uždrausti
-Lietuvos  valstybinei energetikos sistemai (įmonės
-kodas 2055155),
-reorganizuotai į specialios paskirties bendrovę,
-iki 2000 metų
-mažinti valstybei priklausančių akcijų dalį.
+(Panaikintas)
 
-     4
+Straipsnio
+pakeitimai:
+Nr. I-1409, 96.06.27,
+Žin., 1996, Nr.62-1468 (96.07.02)
+
+     3
 straipsnis.    Valstybinių   įmonių   įstatai   iki   jų
 perregistravimo
 pagal   Lietuvos   Respublikos   valstybės   ir
 savivaldybės įmonių
 įstatymą, taip pat valstybinių ir valstybinių
-akcinių  įmonių
-įstatai  iki  šių  įmonių  reorganizavimo  pagal
+akcinių  įmonių  įstatai
+iki  šių  įmonių  reorganizavimo  pagal
 Akcinių bendrovių
 įstatymą galioja tiek, kiek jie neprieštarauja
 Valstybės ir
@@ -109,19 +138,24 @@ pagal Akcinių bendrovių įstatymą galioja tiek,
 kiek jie
 neprieštarauja Akcinių bendrovių įstatymui.
 
+Straipsnio žymėjimas
+pakeistas:
+Nr. I-1409,
+96.06.27, Žin., 1996, Nr.62-1468 (96.07.02)
+
      Skelbiu šį
 Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS
-PREZIDENTAS                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS
+ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 
 1995 m. vasario 15 d.
 
 įstatymo Nr.I-794
-                                        1
-priedėlis
+
+                   1 priedėlis
 
 Veiklos sričių, kuriose gali būti
 
@@ -130,8 +164,8 @@ specialios paskirties bendrovių,
 s ą r a š a s
 
 _________________________________________________________________
-Veiklos kodas
-Veiklos pavadinimas
+Veiklos kodas            Veiklos
+pavadinimas
 _________________________________________________________________
 
 Žemės ūkis
@@ -139,7 +173,8 @@ _________________________________________________________________
 grunto daržininkystė
 012100    Galvijų,
 avių, ožkų, arklių, kiaulių veisimas
-014003    Dirbtinis sėklinimas
+014003    Dirbtinis
+sėklinimas
 
 Miškininkystė
 020001    Miško
@@ -265,8 +300,8 @@ gatvių tiesimas
 452012
 Geležinkelių tiesimas
 454009    Remontas
-454010    Restauravimo
-darbai
+454010
+Restauravimo darbai
 
 Didmeninė ir komisinė prekyba
 512209    Didmeninė
@@ -304,8 +339,8 @@ prekyba farmacijos prekėmis
 prekyba medicinos ir ortopedinėmis prekėmis
 523105    Mažmeninė
 prekyba ne vaistinės paskirties stipriai
-
-veikiančiomis ir nuodingosiomis medžiagomis
+          veikiančiomis
+ir nuodingosiomis medžiagomis
 523903    Mažmeninė
 prekyba knygomis
 523913    Mažmeninė
@@ -374,8 +409,8 @@ Nacionalinio pašto veikla
 ir konstravimo - bandomieji darbai
 731011    Tyrimai ir
 konstravimo - bandomieji darbai vidaus
-          reikalų, krašto
-apsaugos ir saugumo sistemai
+          reikalų,
+krašto apsaugos ir saugumo sistemai
 731012    Tyrimai
 architektūros srityje
 
@@ -445,8 +480,8 @@ priežiūra
 paslaugos
 930401    Pirčių
 paslaugos
-930406    Prekyviečių
-(turgaviečių) paslaugos
+930406
+Prekyviečių (turgaviečių) paslaugos
 
 Priedėlio
 pakeitimai:
@@ -456,8 +491,8 @@ Nr. I-1091,
 Lietuvos Respublikos
 
 1995 m. vasario 15 d.
-                                        įstatymo
-Nr.I-794
+
+           įstatymo Nr.I-794
 
 2 priedėlis
 
@@ -522,8 +557,8 @@ Birštono valstybinė vandens tiekimo įmonė
 
 5300599
 Valstybinė Naujosios Akmenės šilumos ir vandens
-               tiekimo
-įmonė
+
+tiekimo įmonė
 5413866
 Anykščių valstybinė vandens tiekimo įmonė
 5414164
@@ -541,8 +576,8 @@ Kaišiadorių valstybinė vandens tiekimo įmonė
                įmonė
 6118642
 Kėdainių valstybinė vandens tiekimo įmonė
-6243382
-Kelmės valstybinė vandens tiekimo įmonė
+6243382        Kelmės
+valstybinė vandens tiekimo įmonė
 6399442
 Kretingos valstybinė vandens tiekimo įmonė
 6517137
@@ -578,8 +613,8 @@ Tauragės valstybinė vandens tiekimo įmonė
 Telšių valstybinė vandens tiekimo įmonė
 8274336
 Ukmergės valstybinė vandens tiekimo įmonė
-8363398        Utenos
-valstybinė vandens tiekimo įmonė
+8363398
+Utenos valstybinė vandens tiekimo įmonė
 8459818
 Varėnos valstybinė vandens tiekimo įmonė
 4703879
