@@ -138,7 +138,10 @@ Straipsnio dalies pakeitimai:
 
 11 straipsnis. Labdaros ir paramos teikėjų ir gavėjų apmokestinimas
 
-Labdaros ir paramos teikėjų ir gavėjų apmokestinimą Lietuvos Respublikoje nustato Lietuvos Respublikos mokesčių ir Muitų tarifų įstatymai.
+Labdaros ir paramos teikėjų ir gavėjų apmokestinimą Lietuvos Respublikoje nustato mokesčių įstatymai.
+
+Straipsnio pakeitimai:
+[Nr. IX-2190](../../pakeitimai/2004/IX-2190.md), 2004-04-27, Žin., 2004, Nr. 73-2524 (2004-04-30), i. k. 1041010ISTA0IX-2190
 
 12 straipsnis. Labdaros ir paramos apskaita
 
@@ -246,3 +249,8 @@ Lietuvos Respublikos labdaros ir paramos įstatymo 1, 3, 5, 10, 12 ir 15 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1519](../../pakeitimai/2003/IX-1519.md), 2003-04-22, Žin., 2003, Nr. 40-1812 (2003-04-30), i. k. 1031010ISTA0IX-1519
 Lietuvos Respublikos labdaros ir paramos įstatymo 5 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2190](../../pakeitimai/2004/IX-2190.md), 2004-04-27, Žin., 2004, Nr. 73-2524 (2004-04-30), i. k. 1041010ISTA0IX-2190
+Lietuvos Respublikos labdaros ir paramos įstatymo 11 straipsnio pakeitimo įstatymas
