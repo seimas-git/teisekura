@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1999, Nr. 60-1944, i. k. 0991010ISTAIII-1226
+
 LIETUVOS RESPUBLIKOS
 LAUKINĖS AUGALIJOS
 ĮSTATYMAS
@@ -71,7 +73,7 @@ Laukinės augalijos apsauga organizuojama ir vykdoma pagal šiuos principus:
 
 3. Laukinės augalijos apsaugos priemones įgyvendina Vyriausybė arba jos įgaliota institucija.
 
-5 straipsnis.         Laukinės augalijos augaviečių apsauga organizuojant ir vykdant jose ūkinę veiklą
+5 straipsnis. Laukinės augalijos augaviečių apsauga organizuojant ir vykdant jose ūkinę veiklą
 
 1. Planuojant ir vykdant statybas, tobulinant esamas ir diegiant naujas technologijas, jų galimas neigiamas poveikis laukinės augalijos augavietėms įvertinamas Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nustatyta tvarka.
 
@@ -91,7 +93,9 @@ Laukinės augalijos būklei ir jos pokyčiams stebėti bei vertinti vykdomas lau
 
 1. Laukinės augalijos taikomuosius mokslinio tyrimo darbus, jos apsaugos, atkūrimo ir gausinimo priemonių įgyvendinimą pagal atitinkamus teisės aktus finansuoja valstybė, remdamasi biologinės įvairovės ir gamtos išteklių apsaugos programomis, taip pat valstybinės žemės, miškų, vandens telkinių valdytojai ir laukinės augalijos išteklių naudotojai.
 
-2. Papildomi laukinės augalijos apsaugos priemonių finansavimo šaltiniai yra savivaldos institucijų lėšos, gamtos apsaugos fondai, tarp jų ir tarptautiniai, taip pat savanoriškos fizinių bei juridinių asmenų įmokos, užsienio šalių kreditai ir kiti šaltiniai.
+2. Papildomi laukinės augalijos apsaugos priemonių finansavimo šaltiniai yra savivaldybių biudžetų lėšos, tarptautinių organizacijų ir programų lėšos, savanoriškos fizinių bei juridinių asmenų įmokos, užsienio šalių kreditai ir kiti šaltiniai.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1616](../../pakeitimai/2003/IX-1616.md), 2003-06-10, Žin., 2003, Nr. 61-2769 (2003-06-27), i. k. 1031010ISTA0IX-1616
 
 TREČIASIS SKIRSNIS
 LAUKINĖS AUGALIJOS IR JOS IŠTEKLIŲ NAUDOJIMAS
@@ -201,3 +205,10 @@ Fiziniai ir juridiniai asmenys, įmonės, neturinčios juridinio asmens teisių,
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1616](../../pakeitimai/2003/IX-1616.md), 2003-06-10, Žin., 2003, Nr. 61-2769 (2003-06-27), i. k. 1031010ISTA0IX-1616
+Lietuvos Respublikos laukinės augalijos įstatymo 8 straipsnio pakeitimo įstatymas
