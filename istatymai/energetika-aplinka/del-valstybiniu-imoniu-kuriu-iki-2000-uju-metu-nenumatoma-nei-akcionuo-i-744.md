@@ -1,7 +1,7 @@
 Redagavo: Ramun? L??ait? (1997
 
 Redagavo: Ramunė
-Lūžaitė (1998.06.19)
+Lūžaitė (1998.07.22)
 
 Įstatymas
 paskelbtas: Žin., 1994, Nr.102-2051
@@ -74,6 +74,15 @@ LIETUVOS RESPUBLIKOS
 ĮSTATYMO “DĖL VALSTYBINIŲ ĮMONIŲ, KURIŲ IKI 2000-ŲJŲ METŲ NENUMATOMA NEI
 AKCIONUOTI, NEI PRIVATIZUOTI” PAKEITIMO ĮSTATYMAS
 
+8.
+Lietuvos Respublikos
+Seimas, Įstatymas
+Nr. VIII-827,
+98.07.01, Žin., 1998, Nr.65-1873 (98.07.22)
+LIETUVOS RESPUBLIKOS
+ĮSTATYMO “DĖL VALSTYBINIŲ ĮMONIŲ, KURIŲ IKI 2000-ŲJŲ METŲ NENUMATOMA NEI
+AKCIONUOTI, NEI PRIVATIZUOTI” PAKEITIMO ĮSTATYMAS
+
 *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
@@ -95,7 +104,8 @@ Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS
 PREZIDENTAS                                ALGIRDAS BRAZAUSKAS
 
-Lietuvos Respublikos
+                                        Lietuvos
+Respublikos
 
 1994 m. gruodžio 28 d.
 
@@ -125,7 +135,8 @@ Finansų ministerija
 3328706   Valstybinė
 brangiųjų metalų perdirbimo įmonė
 
-Ryšių ir informatikos ministerija
+                Ryšių
+ir informatikos ministerija
 2121558   Valstybinė
 įmonė "Lietuvos paštas"
 2144221   Valstybinė
@@ -288,27 +299,12 @@ valstybinis metrologijos centras
 valstybinis metrologijos centras
 
 Aplinkos apsaugos ministerija
-5885293   Laukystos
-žuvų veislynas
+5885293   Laukystos žuvų
+veislynas
 
 Lietuvos bankas
 1005293   Lietuvos
 monetų kalykla
-
-Alytaus apskrities viršininko administracija
-8453729
-Valstybinė  gyvulių  sėklinimo  įmonė  (Varėnos rajonas)
-
-              Kauno
-apskrities viršininko administracija
-5657226
-Valstybinė   veislininkystės   įmonė   (Jonavos rajonas)
-6113181
-Valstybinė  įmonė  “Pagirių  sodai”   (Kėdainių rajonas)
-
-Panevėžio apskrities viršininko administracija
-6913115  Valstybinė
-gyvulių  sėklinimo  įmonė  (Pasvalio rajonas)
 
 Šiaulių apskrities viršininko administracija
 7132079  Šeduvos
@@ -317,21 +313,6 @@ valstybinė avių  veislininkystės  įmonė
 rajonas)
 6243708 Valstybinė
 sėklinimo įmonė (Kelmės rajonas)
-
-            Telšių
-apskrities viršininko administracija
-6981037
-Valstybinė  gyvulių  sėklinimo  įmonė  (Plungės rajonas)
-
-              Utenos
-apskrities viršininko administracija
-8365663
-Valstybinė  gyvulių  sėklinimo  įmonė   (Utenos rajonas)
-
-            Vilniaus
-apskrities viršininko administracija
-8276783  Valstybinė
-gyvulių  sėklinimo  įmonė  (Ukmergės rajonas)
 
 Vilniaus miesto valdyba
 2012142   Vilniaus
@@ -373,8 +354,7 @@ knygynas
 
 tinklai"
 
-                    Klaipėdos
-miesto valdyba
+Klaipėdos miesto valdyba
 4084288   Valstybinė
 įmonė "Naujasis turgus"
 4084292   Valstybinė
@@ -416,3 +396,5 @@ Nr. VIII-531,
 97.11.20, Žin., 1997, Nr.108-2738 (97.11.28)
 Nr. VIII-773,
 98.06.09, Žin., 1998, Nr.56-1547 (98.06.19)
+Nr. VIII-827,
+98.07.01, Žin., 1998, Nr.65-1873 (98.07.22)
