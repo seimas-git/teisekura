@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2000, Nr. 41-1162, i. k. 1001010ISTAIII-1649
+
 LIETUVOS RESPUBLIKOS
 SPECIALIŲJŲ TYRIMŲ TARNYBOS
 ĮSTATYMAS
@@ -155,7 +157,9 @@ SPECIALIŲJŲ TYRIMŲ TARNYBOS PAREIGŪNŲ TEISĖS, PAREIGOS IR VEIKLOS APRIBOJI
 
 1) tikrinti asmenų ir pareigūnų, transporto priemonių bei krovinių dokumentus;
 
-2) sulaikyti pasienio ir muitų režimo pažeidėjus bei kitus asmenis, atlikti jų asmens bei daiktų apžiūrą ir pristatyti juos į pasienio policijos, muitinės ar kitų teisėsaugos institucijų tarnybines patalpas, laikantis įstatymų, reglamentuojančių asmenų sulaikymo tvarką bei sulaikytų asmenų garantijas;
+2) sulaikyti pasienio ir muitų režimo pažeidėjus bei kitus asmenis, atlikti jų asmens bei daiktų apžiūrą ir pristatyti juos į Valstybės sienos apsaugos tarnybos, muitinės ar kitų teisėsaugos institucijų tarnybines patalpas, laikantis įstatymų, reglamentuojančių asmenų sulaikymo tvarką bei sulaikytų asmenų garantijas;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-2011](../../pakeitimai/2000/VIII-2011.md), 2000-10-10, Žin., 2000, Nr. 92-2863 (2000-10-31), i. k. 1001010ISTAIII-2011
 
 3) stabdyti ir tikrinti transporto priemones, nustatyta tvarka atlikti daiktų ar dokumentų poėmį;
 
@@ -284,3 +288,10 @@ Specialiųjų tyrimų tarnybos įstatymas įsigalioja nuo 2000 m. birželio 1 d.
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-2011](../../pakeitimai/2000/VIII-2011.md), 2000-10-10, Žin., 2000, Nr. 92-2863 (2000-10-31), i. k. 1001010ISTAIII-2011
+Lietuvos Respublikos specialiųjų tyrimų tarnybos įstatymo 13 straipsnio pakeitimo įstatymas
