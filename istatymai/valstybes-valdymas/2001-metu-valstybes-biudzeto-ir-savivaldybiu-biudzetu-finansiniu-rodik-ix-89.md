@@ -34,22 +34,26 @@ priedėlis).
 3. Patvirtinti savivaldybių
 biudžetams valstybės biudžeto bendrąją dotaciją mokestinėms pajamoms išlyginti
 – 89426 tūkst. litų (7 priedėlis).
-4. Patvirtinti savivaldybių biudžetams valstybės
-biudžeto bendrosios dotacijos kompensacijas – 147095 tūkst. litų (7 priedėlis).
-5. Patvirtinti savivaldybių biudžetams valstybės
-biudžeto specialias dotacijas – 16727 tūkst. litų (8 priedėlis).
+4. Patvirtinti savivaldybių biudžetams
+valstybės biudžeto bendrosios dotacijos kompensacijas – 147095 tūkst. litų (7 priedėlis).
+5. Patvirtinti savivaldybių biudžetams valstybės biudžeto
+specialias dotacijas –
+14527 tūkst. litų (8 priedėlis).
 Straipsnio pakeitimai:
 [Nr. IX-454](../../pakeitimai/2001/IX-454.md), 2001-07-12, Žin., 2001, Nr.
 66-2406 (2001-08-01)
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11,
+Žin., 2001, Nr. 105-3739 (2001-12-14)
 
 3 straipsnis. Atskaitymų iš fizinių asmenų pajamų mokesčio į
-Privalomojo sveikatos draudimo fondo biudžetą dydis
+Privalomojo sveikatos
+draudimo fondo biudžetą dydis
 Nustatyti, kad 2001 metais fizinių asmenų pajamų
 mokesčio įmokos į Privalomojo sveikatos draudimo fondo biudžetą sudaro 30
 procentų apskaičiuotos šio mokesčio sumos.
 
-4 straipsnis. Įmokų dydis už valstybės lėšomis draudžiamus
-asmenis
+4 straipsnis. Įmokų dydis už valstybės lėšomis
+draudžiamus asmenis
 Nustatyti, kad 2001 metais valstybės biudžeto įmokos į
 Privalomojo sveikatos draudimo fondo biudžetą yra po 187,6 lito už kiekvieną
 valstybės lėšomis draudžiamą asmenį.
@@ -153,8 +157,7 @@ valstybės skola, apmokėti ir valstybės skolai dengti bei kitiems tikslams, ka
 yra atskiras Lietuvos Respublikos įstatymas;
 7) pirminei teisinei pagalbai finansuoti valstybės biudžete
 numatytus asignavimus paskirstyti savivaldybėms;
-8) iš valstybės biudžeto savivaldybių biudžetams 1997–2000
-metais neperduotą valstybės biudžeto lėšų dalį ir 2001 metais prognozuojamoms
+8) 2001 metais prognozuojamoms
 savivaldybių biudžetų negautoms pajamoms kompensuoti numatytus asignavimus –
 25643 tūkst. litų paskirstyti savivaldybėms;
 9) valstybės biudžeto pajamos,
@@ -165,6 +168,7 @@ valstybės turto eksploatavimo išlaidoms dengti.
 Straipsnio pakeitimai:
 [Nr. IX-454](../../pakeitimai/2001/IX-454.md), 2001-07-12, Žin., 2001, Nr.
 66-2406 (2001-08-01)
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11, Žin., 2001, Nr. 105-3739 (2001-12-14)
 
 10 straipsnis.
 Biudžetinių įstaigų skolų padengimas
@@ -195,6 +199,26 @@ Lietuvos Respublikos Vyriausybė,
 metais krašto apsaugos sistemos investicijų projektams įgyvendinti skiria
 asignavimų ne tik iš valstybės biudžeto, bet ir iš Privatizavimo fondo bei
 skolintų lėšų.
+
+14
+straipsnis. Švietimo ir mokslo ministerijos Švietimo aprūpinimo centro
+debitorinio
+įsiskolinimo
+panaudojimas mokyklų vadovėlių leidybai
+Suteikti teisę Švietimo ir mokslo ministerijai Švietimo
+aprūpinimo centro 1094 tūkst. litų debitorinį įsiskolinimą, perimtą iš
+likviduoto Bibliotekų kolektoriaus, panaudoti mokyklų vadovėlių leidybai.
+Įstatymas papildytas straipsniu:
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11, Žin., 2001, Nr. 105-3739 (2001-12-14)
+
+15
+straipsnis. Kreditorinio įsiskolinimo dengimas
+Suteikti teisę
+Mokslo ir studijų departamentui prie Švietimo ir mokslo ministerijos šiuo
+įstatymu patvirtintus 700 tūkst. litų panaudoti mokslo ir studijų įstaigų
+kreditoriniam įsiskolinimui dengti.
+Įstatymas papildytas straipsniu:
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11, Žin., 2001, Nr. 105-3739 (2001-12-14)
 
 Skelbiu šį
 Lietuvos Respublikos Seimo priimtą įstatymą.
@@ -325,7 +349,7 @@ Lt
 
 Ministerijų,
   departamentų,
-valstybinių
+Valstybinių
   tarnybų, įstaigų ir organizacijų – asignavimų valdytojų
 pavadinimas
 
@@ -507,15 +531,15 @@ Aplinkos ministerija
 
 Finansų ministerija
 
-1561691
+1508654
 
-1464772
+1411735
 
 8488
 
 96919
 
-iš jų: Vyriausybės rezervui
+Iš jų: Vyriausybės rezervui
 
 10205
 
@@ -541,7 +565,7 @@ Kultūros ministerija
 
 7014
 
-iš jų: Valdovų rūmams atstatyti
+Iš jų: Valdovų rūmams atstatyti
 
 1000
 
@@ -569,33 +593,33 @@ Susisiekimo ministerija
 
 Sveikatos apsaugos ministerija
 
-140530
+140297
 
 75247
 
 36778
 
-65283
+65050
 
 Švietimo ir mokslo ministerija
 
-416338
+417479
 
-385413
+386658
 
 198590
 
-30925
+30821
 
 Teisingumo ministerija
 
 31728
 
-27418
+26348
 
 13540
 
-4310
+5380
 
 Ūkio ministerija
 
@@ -609,50 +633,58 @@ Teisingumo ministerija
 
 Užsienio reikalų ministerija
 
-112707
+142707
 
 107821
 
 43236
 
-4886
+34886
 
 Vidaus reikalų ministerija
 
 167201
 
-146918
+144708
 
 42153
 
-20283
+22493
 
 Žemės ūkio ministerija
 
-454387
+474387
 
-447908
+467908
 
 8608
 
 6479
+
+Iš jų: Valstybės įmonės
+  Lietuvos žemės ūkio ir maisto produktų rinkos reguliavimo agentūros
+  nuostoliams padengti
+
+20000
+
+20000
 
 II.
   Apskritys
 
 Alytaus apskrities viršininko
 
-administracija
+Administracija
 
 20648
 
-19113
+19107
 
-9616
+9611
 
-1535
+1541
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 2271
 
@@ -660,19 +692,19 @@ iš jų: žemės reformai vykdyti
 
 Kauno apskrities viršininko administracija
 
-57531
+58331
 
-51221
+52021
 
 25949
 
 6310
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
-4421
+4203
 
-4421
+4203
 
 Klaipėdos apskrities viršininko
   administracija
@@ -681,11 +713,11 @@ Klaipėdos apskrities viršininko
 
 35123
 
-16437
+16407
 
 7490
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 3448
 
@@ -702,7 +734,7 @@ Marijampolės apskrities viršininko
 
 4273
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 2151
 
@@ -711,15 +743,15 @@ iš jų: žemės reformai vykdyti
 Panevėžio apskrities viršininko
   administracija
 
-37255
+37488
 
 29385
 
-13219
+13215
 
-7870
+8103
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 4401
 
@@ -736,7 +768,7 @@ iš jų: žemės reformai vykdyti
 
 6520
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 4421
 
@@ -753,7 +785,7 @@ Tauragės apskrities viršininko
 
 2930
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 1741
 
@@ -770,7 +802,7 @@ Telšių apskrities viršininko
 
 2530
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 1831
 
@@ -787,24 +819,23 @@ Utenos apskrities viršininko
 
 2920
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 4201
 
 4201
 
-Vilniaus apskrities viršininko
-  administracija
+Vilniaus apskrities viršininko administracija
 
 65226
 
 59246
 
-29426
+29302
 
 5980
 
-iš jų: žemės reformai vykdyti
+Iš jų: žemės reformai vykdyti
 
 5124
 
@@ -977,9 +1008,9 @@ Lietuvos Respublikos valstybės saugumo
 Mokslo ir studijų departamentas prie
   Švietimo ir mokslo ministerijos
 
-4352
+5052
 
-4152
+4852
 
 761
 
@@ -1058,7 +1089,7 @@ Aplinkos ministerijos
 2090
 
 Valstybinė teritorijų planavimo ir
-statybos inspekcija prie Aplinkos
+Statybos inspekcija prie Aplinkos
 ministerijos
 
 559
@@ -1068,7 +1099,7 @@ ministerijos
 398
 
 Žemės ir kito nekilnojamojo turto
-kadastro ir registro valstybės įmonė
+Kadastro ir registro valstybės įmonė
 
 150
 
@@ -1149,7 +1180,7 @@ Valstybinė mokesčių inspekcija prie
 11074
 
 Valstybės dokumentų technologinės
-apsaugos tarnyba prie Finansų
+Apsaugos tarnyba prie Finansų
 ministerijos
 
 2265
@@ -1339,7 +1370,8 @@ Teismų departamentas prie Teisingumo
 
 368
 
-Kalėjimų departamentas prie Teisingumo ministerijos
+Kalėjimų departamentas prie Teisingumo
+  ministerijos
 
 90464
 
@@ -1678,8 +1710,8 @@ Etninės kultūros globos taryba
 
 241
 
-Lietuvos gyventojų genocido ir rezistencijos
-  tyrimo centras
+Lietuvos gyventojų genocido ir
+  rezistencijos tyrimo centras
 
 3198
 
@@ -1756,15 +1788,15 @@ Lietuvos samariečių bendrija
 Mokslas
   ir studijos
 
-611531
+611927
 
-572621
+572663
 
 322099
 
-38910
+39264
 
-iš jų: Kunigų seminarijoms
+Iš jų: Kunigų seminarijoms
 
 1307
 
@@ -1819,7 +1851,7 @@ Tradicinių religinių bendrijų maldos
 
 3123
 
-iš jų: Kauno Kristaus Prisikėlimo
+Iš jų: Kauno Kristaus Prisikėlimo
   parapijai
 
 500
@@ -1864,11 +1896,11 @@ IŠ VISO:
 
 7414456
 
-6839684
+6806184
 
-2018479
+2018316
 
-574772
+608308
 
 Išlaidos viršija pajamas
 
@@ -1877,14 +1909,17 @@ Išlaidos viršija pajamas
 Priedėlio pakeitimai:
 [Nr. IX-454](../../pakeitimai/2001/IX-454.md), 2001-07-12, Žin., 2001, Nr.
 66-2406 (2001-08-01)
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11,
+Žin., 2001, Nr. 105-3739 (2001-12-14)
 
 Lietuvos Respublikos
-                                                                                    2000
-m. gruodžio 19 d.
-                                                                            įstatymo
-Nr. IX-89
-                                                                                                2
-priedėlis
+2000 m. gruodžio 19 d.
+įstatymo Nr. IX-89
+2 priedėlis
+(Lietuvos Respublikos
+2001 m. gruodžio 11 d.
+įstatymo Nr. IX-641
+redakcija)
 
 LIETUVOS RESPUBLIKOS 2001 METŲ
 VALSTYBĖS BIUDŽETO ASIGNAVIMAI
@@ -1902,29 +1937,29 @@ Nepaprasto-sioms išlaidoms
 
 iš viso
 
-iš jų darbo užmokesčiui
+iš jų darbo užmokes-čiui
 
 Bendrosios valstybės paslaugos
 
-656853
+687161
 
-617166
+617424
 
-355728
+355580
 
-39687
+69737
 
 iš jų:
 
 valstybės valdymo išlaidos
 
-190414
+190037
 
-175798
+175371
 
-102948
+102458
 
-14616
+14666
 
 fundamentalūs moksliniai tyrimai
 
@@ -1938,13 +1973,13 @@ fundamentalūs moksliniai tyrimai
 
 Krašto apsauga
 
-718105
+717505
 
 626520
 
 279782
 
-91585
+90985
 
 iš jų:
 
@@ -1960,43 +1995,43 @@ Krašto apsaugos ministerija
 
 Viešoji tvarka ir visuomenės apsauga
 
-945660
+949261
 
-893393
+893224
 
-596065
+596051
 
-52267
+56037
 
 Švietimas
 
-1014447
+1017748
 
-953762
+956755
 
-490013
+489932
 
-60685
+60993
 
 Sveikatos priežiūra
 
-586906
+589256
 
-518983
+521223
 
 44280
 
-67923
+68033
 
 Socialinė apsauga, globa ir rūpyba
 
-633763
+633556
 
-623504
+623349
 
 56859
 
-10259
+10207
 
 Sveikatingumas (sportas), rekreacija,
   kultūra
@@ -2020,24 +2055,24 @@ Kuro ir energijos tiekimo paslaugos
 Žemės ūkis, miškininkystė, žuvininkystė ir
   veterinarija
 
-667539
+687572
 
-595455
+615488
 
-59336
+59467
 
 72084
 
 Mineralinių išteklių gavyba (išskyrus
   kurą), pramonė ir statyba
 
-151772
+151722
 
 100454
 
 8188
 
-51318
+51268
 
 Transportas ir ryšiai
 
@@ -2051,9 +2086,9 @@ Transportas ir ryšiai
 
 Kita ekonominė veikla
 
-70554
+70769
 
-64757
+64972
 
 34239
 
@@ -2074,11 +2109,11 @@ Aplinkos ministerija ir jos valdymo sritis
 Išlaidos, nepriskirtinos pagrindinių
   funkcijų grupėms
 
-1660100
+1601149
 
-1560729
+1501778
 
-37712
+37661
 
 99371
 
@@ -2086,40 +2121,37 @@ iš jų:
 
 valstybės skolos aptarnavimo išlaidos
 
-1069464
+1014827
 
-974445
+919808
 
 95019
 
 dotacijos ir kompensacija savivaldybėms
 
-253248
+251048
 
-253248
+251048
 
 IŠ VISO:
 
 7414456
 
-6839684
+6806148
 
-2018479
+2018316
 
-574772
+608308
 
 Priedėlio pakeitimai:
 [Nr. IX-454](../../pakeitimai/2001/IX-454.md), 2001-07-12, Žin., 2001, Nr.
 66-2406 (2001-08-01)
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11, Žin., 2001, Nr. 105-3739 (2001-12-14)
 
-                                                                                    Lietuvos
-Respublikos
-                                                                                    2000
-m. gruodžio 19 d.
-                                                                            įstatymo
-Nr. IX-89
-                                                                                    3
-priedėlis
+Lietuvos Respublikos
+2000 m. gruodžio 19 d.
+įstatymo Nr. IX-89
+3 priedėlis
 
 LIETUVOS RESPUBLIKOS 2001 METŲ VALSTYBĖS
 INSTITUCIJŲ, ĮSTAIGŲ, VYKDANČIŲ VIEŠOJO ADMINISTRAVIMO FUNKCIJAS, IR KONTROLĖS
@@ -2913,8 +2945,8 @@ mokestinės pajamos savivaldybės teritorijoje
 pajamos iš Valstybės iždo mokestinėms pajamoms
   išlyginti
 
-pajamos iš Valstybės iždo išlaidų struktūros
-  skirtumams išlyginti
+pajamos iš Valstybės iždo išlaidų struktūros skirtumams
+  išlyginti
 
 Vilniaus miesto
 
@@ -4035,28 +4067,24 @@ Iš viso:
 
 143795
 
-                                                                                    Lietuvos
-Respublikos
-                                                                                    2000
-m. gruodžio 19 d.
-                                                                            įstatymo
-Nr. IX-89
-                                                                                    8
-priedėlis
+Lietuvos Respublikos
+2000 m. gruodžio 19 d.
+įstatymo Nr. IX-89
+8 priedėlis
+(Lietuvos Respublikos
+2001 m. gruodžio 11 d.
+įstatymo Nr. IX-641
+redakcija)
 
 VALSTYBĖS BIUDŽETO SPECIALIOS DOTACIJOS
 SAVIVALDYBĖMS
 
-Savivaldybės
-pavadinimas
+Savivaldybės pavadinimas
 
 Karo prievolei administruoti
 
 Valstybinių pašalpų šeimoms, auginančioms vaikus, įstatymo pakeitimo
    ir papildymo įstatymui vykdyti
-
-Palūkanoms už valstybės vardu gaunamas paskolas švietimo įstaigoms
-   atnaujinti mokėti
 
 Vilniaus miesto
 
@@ -4064,21 +4092,15 @@ Vilniaus miesto
 
 206,1
 
-292,3
-
 Alytaus miesto
 
 46
 
 7,9
 
-47,3
-
 Birštono
 
 23
-
-3,5
 
 Druskininkų
 
@@ -4086,15 +4108,11 @@ Druskininkų
 
 10,5
 
-17,2
-
 Kauno miesto
 
 54
 
 47,3
-
-197,7
 
 Klaipėdos miesto
 
@@ -4102,21 +4120,15 @@ Klaipėdos miesto
 
 90,6
 
-106
-
 Marijampolės
 
 46
 
 7,9
 
-43,7
-
 Neringos
 
 23
-
-1,5
 
 Palangos miesto
 
@@ -4124,15 +4136,11 @@ Palangos miesto
 
 5,3
 
-12,6
-
 Panevėžio miesto
 
 46
 
 13,1
-
-72
 
 Šiaulių miesto
 
@@ -4140,15 +4148,11 @@ Panevėžio miesto
 
 10,5
 
-82,1
-
 Visagino miesto
 
 46
 
 32,8
-
-25,3
 
 Akmenės rajono
 
@@ -4156,21 +4160,15 @@ Akmenės rajono
 
 2,6
 
-21
-
 Alytaus rajono
 
 46
 
 1,3
 
-19,7
-
 Anykščių rajono
 
 46
-
-25
 
 Biržų rajono
 
@@ -4178,15 +4176,11 @@ Biržų rajono
 
 4
 
-26,9
-
 Ignalinos rajono
 
 46
 
 6,6
-
-17,2
 
 Jonavos rajono
 
@@ -4194,15 +4188,11 @@ Jonavos rajono
 
 14,4
 
-35,6
-
 Joniškio rajono
 
 46
 
 6,6
-
-22,1
 
 Jurbarko rajono
 
@@ -4210,15 +4200,11 @@ Jurbarko rajono
 
 2,6
 
-29,9
-
 Kaišiadorių rajono
 
 46
 
 2,6
-
-23,9
 
 Kauno rajono
 
@@ -4226,15 +4212,11 @@ Kauno rajono
 
 7,9
 
-45,9
-
 Kėdainių rajono
 
 46
 
 13,1
-
-41,9
 
 Kelmės rajono
 
@@ -4242,15 +4224,11 @@ Kelmės rajono
 
 4
 
-29,2
-
 Klaipėdos rajono
 
 46
 
 11,8
-
-34
 
 Kretingos rajono
 
@@ -4258,15 +4236,11 @@ Kretingos rajono
 
 4
 
-29,6
-
 Kupiškio rajono
 
 46
 
 5,3
-
-19,7
 
 Lazdijų rajono
 
@@ -4274,15 +4248,11 @@ Lazdijų rajono
 
 2,6
 
-21,8
-
 Mažeikių rajono
 
 46
 
 11,8
-
-48,1
 
 Molėtų rajono
 
@@ -4290,27 +4260,19 @@ Molėtų rajono
 
 1,3
 
-17,8
-
 Pakruojo rajono
 
 46
 
 2,6
 
-22
-
 Panevėžio rajono
 
 46
 
-25,7
-
 Pasvalio rajono
 
 46
-
-25,4
 
 Plungės rajono
 
@@ -4318,13 +4280,9 @@ Plungės rajono
 
 5,3
 
-30,4
-
 Prienų rajono
 
 46
-
-23,3
 
 Radviliškio rajono
 
@@ -4332,13 +4290,9 @@ Radviliškio rajono
 
 1,3
 
-40,9
-
 Raseinių rajono
 
 46
-
-30,4
 
 Rokiškio rajono
 
@@ -4346,21 +4300,15 @@ Rokiškio rajono
 
 2,6
 
-29,9
-
 Skuodo rajono
 
 46
 
 1,3
 
-20,7
-
 Šakių rajono
 
 46
-
-28,2
 
 Šalčininkų rajono
 
@@ -4368,21 +4316,15 @@ Skuodo rajono
 
 19,7
 
-26,4
-
 Šiaulių rajono
 
 46
 
 6,6
 
-29,9
-
 Šilalės rajono
 
 46
-
-25,6
 
 Šilutės rajono
 
@@ -4390,15 +4332,11 @@ Skuodo rajono
 
 7,9
 
-43,4
-
 Širvintų rajono
 
 46
 
 1,3
-
-13,5
 
 Švenčionių rajono
 
@@ -4406,15 +4344,11 @@ Skuodo rajono
 
 2,6
 
-21,3
-
 Tauragės rajono
 
 46
 
 1,3
-
-35,6
 
 Telšių rajono
 
@@ -4422,15 +4356,11 @@ Telšių rajono
 
 5,3
 
-42,9
-
 Trakų rajono
 
 46
 
 10,5
-
-24,9
 
 Ukmergės rajono
 
@@ -4438,15 +4368,11 @@ Ukmergės rajono
 
 2,6
 
-32,6
-
 Utenos rajono
 
 46
 
 2,6
-
-38,4
 
 Varėnos rajono
 
@@ -4454,15 +4380,11 @@ Varėnos rajono
 
 1,3
 
-21,2
-
 Vilkaviškio rajono
 
 46
 
 5,3
-
-32,9
 
 Vilniaus rajono
 
@@ -4470,13 +4392,9 @@ Vilniaus rajono
 
 23,6
 
-49,7
-
 Zarasų rajono
 
 46
-
-18,3
 
 Elektrėnų
 
@@ -4484,15 +4402,11 @@ Elektrėnų
 
 7,9
 
-18,9
-
 Kalvarijos
 
 46
 
 1,3
-
-9,2
 
 Kazlų Rūdos
 
@@ -4500,13 +4414,9 @@ Kazlų Rūdos
 
 1,3
 
-9,8
-
 Pagėgių
 
 46
-
-9,7
 
 Rietavo
 
@@ -4514,15 +4424,11 @@ Rietavo
 
 1,3
 
-8,4
-
 Iš viso:
 
 2714
 
 650
-
-2200
 
 Vilniaus miesto
 savivaldybės biudžetui Senamiesčio atgaivinimo programai vykdyti – 3000 tūkst.
@@ -4536,7 +4442,7 @@ ir narkomanijos prevencijos programai vykdyti – 400 tūkst. litų;
 Neringos
 savivaldybės biudžetui Nidos oro uostui rekonstruoti – 674 tūkst. litų;
 Palangos miesto
-savivaldybės biudžetui Ražės upės daliai ekologiškai sutvarkyti – 709 tūkst.
+savivaldybės biudžetui Rąžės upės daliai ekologiškai sutvarkyti – 709 tūkst.
 litų;
 Kauno rajono
 savivaldybės biudžetui Lapių pagrindinės mokyklos statybai – 500 tūkst. litų;
@@ -4554,6 +4460,7 @@ savivaldybės biudžetui – 206 tūkst. litų jų įsikūrimo išlaidoms padeng
 Priedėlio pakeitimai:
 [Nr. IX-454](../../pakeitimai/2001/IX-454.md), 2001-07-12, Žin., 2001, Nr.
 66-2406 (2001-08-01)
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11, Žin., 2001, Nr. 105-3739 (2001-12-14)
 
                                                                                     Lietuvos
 Respublikos
@@ -4706,15 +4613,15 @@ metams iš viso
 
 Iš viso
 
-1275998
+1305587
 
-313256
+349845
 
 227000
 
 410000
 
-325742
+318742
 
 1103526
 
@@ -4724,9 +4631,9 @@ Iš jų:
 
 švietimas
 
-129813
+131467
 
-19700
+21354
 
 28113
 
@@ -4753,9 +4660,9 @@ mokslas ir studijos
 narystė Europos
   Sąjungoje
 
-3700
+33700
 
-2700
+32700
 
 1000
 
@@ -4794,9 +4701,9 @@ tolesnis verslo
 
 informa-tika
 
-76216
+78316
 
-51746
+53846
 
 8200
 
@@ -4820,8 +4727,7 @@ Energetika
 
 71188
 
-Transpor-tas ir
-  ryšiai
+Transpor-tas ir ryšiai
 
 192294
 
@@ -4867,15 +4773,13 @@ Socialinė
 Sveikatos
   apsauga
 
-101861
+96626
 
-30362
+32127
 
 15499
 
 49000
-
-7000
 
 105610
 
@@ -4883,9 +4787,9 @@ Sveikatos
 
 Teisėsauga
 
-51490
+52560
 
-2010
+3080
 
 14570
 
@@ -4958,8 +4862,9 @@ Valstybės
 Priedėlio pakeitimai:
 [Nr. IX-454](../../pakeitimai/2001/IX-454.md), 2001-07-12, Žin., 2001, Nr.
 66-2406 (2001-08-01)
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11, Žin., 2001, Nr. 105-3739 (2001-12-14)
 
-______________________
+______________
 
 Pakeitimai:
 
@@ -4972,8 +4877,18 @@ Respublikos Seimas, Įstatymas
 VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO
 ĮSTATYMO PAKEITIMO ĮSTATYMAS
 
-*** Pabaiga ***
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-641](../../pakeitimai/2001/IX-641.md), 2001-12-11, Žin., 2001, Nr. 105-3739 (2001-12-14)
+2001
+METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
+PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
-Redagavo: Angonita
-Rupšytė (2001-08-01)
-                  anrups@lrs.lt
+***
+Pabaiga ***
+
+Redagavo:
+Aušrinė Trapinskienė (2001-12-14)
+
+autrap@lrs.lt
