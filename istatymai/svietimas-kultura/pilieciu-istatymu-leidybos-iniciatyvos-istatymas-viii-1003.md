@@ -121,4 +121,4 @@ Pareigūnai ir tarnautojai, pažeidę šį įstatymą, atsako įstatymų nustaty
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
