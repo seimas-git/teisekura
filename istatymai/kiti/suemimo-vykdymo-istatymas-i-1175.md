@@ -96,7 +96,9 @@ Straipsnio dalies pakeitimai:
 
 4. Daiktų bei reikmenų, kuriuos draudžiama turėti kalinamiesiems, sąrašas pateiktas šio įstatymo 1 priedėlyje.
 
-5. Jeigu kalinamiesiems iki priėmimo į kardomojo kalinimo vietas (tardymo izoliatorius) asmens bylos nebuvo pradėtos, jos pradedamos tardymo izoliatoriuose. Kalinamojo asmens bylos sudėtį ir jos vedimo tvarką nustato Kardomojo kalinimo vietų vidaus tvarkos taisyklės.
+5. Jeigu kalinamiesiems iki priėmimo į kardomojo kalinimo vietas (tardymo izoliatorius) asmens bylos nebuvo pradėtos, jos pradedamos tardymo izoliatoriuose. Kalinamo asmens bylos sudėtį ir jos vedimo tvarką nustato teisingumo ministro patvirtintos Kardomojo kalinimo vietų vidaus tvarkos taisyklės.
+Straipsnio dalies pakeitimai:
+[Nr. IX-431](../../pakeitimai/2001/IX-431.md), 2001-07-05, Žin., 2001, Nr. 62-2230 (2001-07-18), i. k. 1011010ISTA00IX-431
 
 TREČIASIS SKIRSNIS
 KARDOMOJO KALINIMO VYKDYMAS
@@ -185,21 +187,20 @@ Nuo to momento, kai gynėjui leidžiama dalyvauti byloje, kalinamasis turi teis�
 
 15 straipsnis. Kalinamojo teisė susirašinėti, teikti pasiūlymus, prašymus (pareiškimus) ir skundus
 
-1. Kalinamieji turi teisę susirašinėti su artimais giminaičiais ir kitais asmenimis. Kardomojo kalinimo vietos administracija gautus kalinamojo vardu laiškus jam įteikia, taip pat kalinamųjų įteiktus laiškus išsiunčia adresatams ne vėliau kaip per tris paras nuo jų gavimo arba įteikimo. Kalinamojo siunčiami laiškai, išskyrus šio straipsnio antrojoje dalyje numatytus atvejus, taip pat jo vardu gauti laiškai gali būti cenzūruojami.
+1. Kalinamieji turi teisę susirašinėti su giminaičiais ir kitais asmenimis. Kardomojo kalinimo vietos administracija gautus kalinamojo vardu laiškus jam įteikia, taip pat kalinamųjų įteiktus laiškus išsiunčia adresatams nė vėliau kaip per tris darbo dienas nuo gavimo arba įteikimo. Kalinamojo siunčiami laiškai, išskyrus šio straipsnio antrojoje dalyje numatytus atvejus, taip pat jo vardu gauti laiškai gali būti cenzūruojami tik bylą tiriančio pareigūno, prokuroro nutarimu ar teismo nutartimi.
 
-2. Bylą tiriančiam pareigūnui, teismui, kurio žinioje yra byla, Lietuvos Respublikos Seimo kontrolieriui, prokurorui, valstybės institucijoms, teisingumo ministrui ir Europos žmogaus teisių teismui adresuoti pasiūlymai, pareiškimai ir skundai necenzūruojami ir išsiunčiami per vieną parą nuo jų gavimo momento.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-1634](../../pakeitimai/2000/VIII-1634.md), 2000-04-18, Žin., 2000, Nr. 39-1090 (2000-05-12), i. k. 1001010ISTAIII-1634
+2. Bylą tiriančiam pareigūnui, teismui, kurio žinioje yra byla, Seimo kontrolieriui, prokurorui, valstybės ir savivaldybių institucijoms, teisingumo ministrui ir Europos žmogaus teisių teismui bei kitoms kompetentingoms tarptautinėms institucijoms adresuoti pasiūlymai, prašymai (pareiškimai) ir skundai necenzūruojami ir išsiunčiami per vieną darbo dieną nuo gavimo momento.
 
 3. Kalinamieji turi teisę tiesiogiai kreiptis į Respublikos Prezidentą, Seimo ar Vyriausybės narį, Seimo kontrolierių, prokurorą arba Teisingumo ministerijos atstovą jų lankymosi kardomojo kalinimo vietose metu.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-1634](../../pakeitimai/2000/VIII-1634.md), 2000-04-18, Žin., 2000, Nr. 39-1090 (2000-05-12), i. k. 1001010ISTAIII-1634
 
-4. Kalinamiesiems draudžiama siųsti anoniminius ar kolektyvinius prašymus (pareiškimus) ir skundus. Jiems taip pat draudžiama kreiptis į valstybės institucijas, visuomenines organizacijas bei pareigūnus su pasiūlymais, prašymais (pareiškimais) ir skundais už kitus kalinamuosius arba ne per kardomojo kalinimo vietos administraciją.
+4. Kalinamiesiems draudžiama siųsti anoniminius ar kolektyvinius prašymus (pareiškimus) ir skundus. Jiems taip pat draudžiama kreiptis į valstybės ir savivaldybių institucijų pareigūnus, tarnautojus bei visuomenines organizacijas su pasiūlymais, prašymais (pareiškimais) ir skundais už kitus kalinamuosius arba ne per kardomojo kalinimo vietos administraciją.
 
-5. Kardomojo kalinimo vietos administracija su iš valstybės institucijų gautais atsakymais supažindina kalinamuosius pasirašytinai per tris paras nuo jų gavimo.
+5. Kardomojo kalinimo vietos administracija iš valstybės ir savivaldybių institucijų bei visuomeninių organizacijų gautus atsakymus, adresuotus kalinamiesiems, jiems įteikia per tris darbo dienas nuo gavimo. Europos žmogaus teisių teismo bei kitų kompetentingų tarptautinių institucijų atsakymai, adresuoti kalinamiesiems, jiems įteikiami ne vėliau kaip per vieną darbo dieną nuo gavimo.
 
 6. Siunčiamų giminaičiams ir kitiems asmenims laiškų pašto išlaidas apmoka patys kalinamieji.
+
+Straipsnio pakeitimai:
+[Nr. IX-431](../../pakeitimai/2001/IX-431.md), 2001-07-05, Žin., 2001, Nr. 62-2230 (2001-07-18), i. k. 1011010ISTA00IX-431
 
 16 straipsnis. Pasimatymų leidimo kalinamiesiems tvarka
 
@@ -217,7 +218,9 @@ Kalinamiesiems pasimatyti su giminaičiais arba kitais asmenimis leidžia kardom
 
 18 straipsnis. Kalinamųjų materialinis buitinis aprūpinimas
 
-1. Kalinamieji laikomi kardomojo kalinimo vietų bendrose, skirtose ne daugiau kaip keturiems asmenims, kamerose arba vienutėse, kuriose užtikrintos reikiamos gyvenimo ir buities sąlygos, atitinkančios Lietuvos Respublikos sveikatos apsaugos ministerijos nustatytas sanitarijos ir higienos taisykles. Gyvenamojo ploto norma vienam kalinamajam negali būti mažesnė kaip trys kvadratiniai metrai. Kameroje turi būti langas, užtikrinantis natūralią dienos šviesą ir patalpos ventiliaciją.
+1. Kalinamieji laikomi kardomojo kalinimo vietų bendrose, skirtose ne daugiau kaip keturiems asmenims kamerose arba vienutėse, kuriose užtikrintos reikiamos gyvenimo ir buities sąlygos, atitinkančios Lietuvos higienos normas. Kameroje turi būti langas, užtikrinantis natūralią dienos šviesą ir patalpos ventiliaciją.
+Straipsnio dalies pakeitimai:
+[Nr. IX-431](../../pakeitimai/2001/IX-431.md), 2001-07-05, Žin., 2001, Nr. 62-2230 (2001-07-18), i. k. 1011010ISTA00IX-431
 
 2. Nėščioms moterims, žindyvėms, nepilnamečiams, taip pat ligoniams sudaromos geresnės gyvenimo ir buities sąlygos.
 
@@ -541,7 +544,9 @@ SĄRAŠAS
 
 14. Fotoaparatai, fotomedžiagos, chemikalai.
 
-15. Dokumentai (išskyrus įstatymų ir kitų teisės aktų, skelbiamų „Valstybės žiniose“, tekstus, teismų nuosprendžių, nutarčių ir nutarimų nuorašus, atiduotų saugoti pinigų, vertingų daiktų kvitus).
+15. Dokumentai (išskyrus įstatymų ir kitų teisės aktų, skelbiamų „Valstybės žiniose“, tekstus, teismų nuosprendžių, nutarčių ir nutarimų nuorašus, Europos žmogaus teisių teismo bei kitų kompetentingų tarptautinių institucijų, valstybės ir savivaldybių institucijų bei visuomeninių organizacijų atsakymus, adresuotus kalinamiesiems, atiduotų saugoti pinigų, vertingų daiktų kvitus).
+Punkto pakeitimai:
+[Nr. IX-431](../../pakeitimai/2001/IX-431.md), 2001-07-05, Žin., 2001, Nr. 62-2230 (2001-07-18), i. k. 1011010ISTA00IX-431
 
 16. Topografiniai žemėlapiai, kompasai.
 
@@ -600,3 +605,8 @@ Lietuvos Respublikos kardomojo kalinimo įstatymo 5 straipsnio ir 1 priedėlio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1634](../../pakeitimai/2000/VIII-1634.md), 2000-04-18, Žin., 2000, Nr. 39-1090 (2000-05-12), i. k. 1001010ISTAIII-1634
 Lietuvos Respublikos kardomojo kalinimo įstatymo 5, 15, 19, 32 ir 33 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-431](../../pakeitimai/2001/IX-431.md), 2001-07-05, Žin., 2001, Nr. 62-2230 (2001-07-18), i. k. 1011010ISTA00IX-431
+Lietuvos Respublikos kardomojo kalinimo įstatymo 10, 15, 18 straipsnių bei 1 priedėlio pakeitimo ir papildymo įstatymas
