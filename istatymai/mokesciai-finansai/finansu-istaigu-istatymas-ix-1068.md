@@ -54,7 +54,9 @@ BENDROSIOS NUOSTATOS
 
 11. Finansinis laidavimas – įstatymų nustatyta tvarka sudarytoje laidavimo sutartyje nustatytas finansų įstaigos neatšaukiamas įsipareigojimas išmokėti tam tikrą laidavimo sutartyje nurodytą sumą, jeigu asmuo, už kurį finansų įstaiga laiduoja, nevykdo visos ar dalies savo prievolės.
 
-12. Finansinis tarpininkavimas (agento veikla) – veikla vienos arba kelių finansų įstaigų vardu ir naudai priimant indėlius ir kitas grąžintinas lėšas, skolinant, priimant įmokas už kitų asmenų suteiktas paslaugas ir teikiant kitas finansines paslaugas.
+12. Finansinis tarpininkavimas (agento veikla) – veikla vienos arba kelių finansų įstaigų vardu ir naudai priimant indėlius ir kitas grąžintinas lėšas, skolinant, priimant įmokas už kitų asmenų suteiktas paslaugas, teikiant kitas finansines paslaugas, taip pat finansų įstaigų vykdoma priklausomo draudimo tarpininkavimo veikla, išskyrus draudiminių įvykių administravimą.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2528](../../pakeitimai/2004/IX-2528.md), 2004-11-02, Žin., 2004, Nr. 167-6107 (2004-11-17), i. k. 1041010ISTA0IX-2528
 
 13. Finansinis turtas – finansų įstaigos balansinio finansinio turto ir nebalansinių pretenzijų verčių suma.
 
@@ -1181,3 +1183,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo 2, 4, 45 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1720](../../pakeitimai/2003/IX-1720.md), 2003-07-04, Žin., 2003, Nr. 74-3435 (2003-07-25), i. k. 1031010ISTA0IX-1720
 Lietuvos Respublikos finansų įstaigų įstatymo 3 straipsnio papildymo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2528](../../pakeitimai/2004/IX-2528.md), 2004-11-02, Žin., 2004, Nr. 167-6107 (2004-11-17), i. k. 1041010ISTA0IX-2528
+Lietuvos Respublikos finansų įstaigų įstatymo 2 straipsnio pakeitimo įstatymas
