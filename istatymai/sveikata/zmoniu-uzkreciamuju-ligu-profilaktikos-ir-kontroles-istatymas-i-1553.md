@@ -524,7 +524,9 @@ VALSTYBĖS IR SAVIVALDOS INSTITUCIJŲ PAREIGŪNŲ KOMPETENCIJA VALDANT UŽKREČI
 
 5) apžiūrėti pasienio kontrolės postuose, importo ir eksporto terminaluose kiekvieną transporto priemonę, įvažiavusią į Lietuvos Respubliką, bei pagal savo kompetenciją apklausti valstybės sieną kertančius asmenis, jeigu jie atvyksta (tiesiai ar tranzitu) iš pavojingų ir ypač pavojingų užkrečiamųjų ligų sukėlėjais užkrėstų teritorijų, reikalauti tarptautinės teisės aktų numatytų užkrečiamųjų ligų profilaktikos ir kontrolės dokumentų;
 
-6) tarptautinės teisės aktuose nustatytais pagrindais ir tvarka priimti sprendimą dėl keleivių ir transporto priemonių, atvykusių į Lietuvos Respubliką ar esančių jos teritorijoje, sulaikymo, keleivių privalomo sveikatos patikrinimo ir jų privalomo ištyrimo, ar neserga pavojingomis ir ypač pavojingomis užkrečiamosiomis ligomis, taip pat prekių, bagažo, konteinerių, esančių transporto priemonėje, privalomo laboratorinio ištyrimo, ar neturi šių ligų sukėlėjų. Šio sprendimo vykdymą turi pagal savo kompetenciją užtikrinti Pasienio policijos departamentas prie Vidaus reikalų ministerijos, policija ir kitos atsakingos valstybės institucijos;
+6) tarptautinės teisės aktuose nustatytais pagrindais ir tvarka priimti sprendimą dėl keleivių ir transporto priemonių, atvykusių į Lietuvos Respubliką ar esančių jos teritorijoje, sulaikymo, keleivių privalomo sveikatos patikrinimo ir jų privalomo ištyrimo, ar neserga pavojingomis ir ypač pavojingomis užkrečiamosiomis ligomis, taip pat prekių, bagažo, konteinerių, esančių transporto priemonėje, privalomo laboratorinio ištyrimo, ar neturi šių ligų sukėlėjų. Šio sprendimo vykdymą turi pagal savo kompetenciją užtikrinti Valstybės sienos apsaugos tarnyba, policija ir kitos atsakingos valstybės institucijos;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-2012](../../pakeitimai/2000/VIII-2012.md), 2000-10-10, Žin., 2000, Nr. 92-2864 (2000-10-31), i. k. 1001010ISTAIII-2012
 
 7) priimti sprendimą dėl geriamojo vandens, maisto produktų, kurių vartojimas galėjo lemti ar lėmė užkrečiamųjų ligų atsiradimą ir išplitimą, realizavimo sustabdymo ir jų išėmimo iš apyvartos, geriamojo vandens tiekimo sustabdymo, apkrėstų maisto produktų nustatyta tvarka sunaikinimo ar utilizavimo, geriamojo vandens tiekimo sistemų dezinfekcijos;
 
@@ -687,3 +689,8 @@ Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1801](../../pakeitimai/2000/VIII-1801.md), 2000-07-04, Žin., 2000, Nr. 61-1812 (2000-07-26), i. k. 1001010ISTAIII-1801
 Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymo 8, 13, 14, 17, 18, 21, 26, 27, 41 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-2012](../../pakeitimai/2000/VIII-2012.md), 2000-10-10, Žin., 2000, Nr. 92-2864 (2000-10-31), i. k. 1001010ISTAIII-2012
+Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymo 27 straipsnio pakeitimo įstatymas
