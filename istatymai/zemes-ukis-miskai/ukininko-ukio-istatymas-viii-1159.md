@@ -154,7 +154,9 @@ PARAMA ŪKININKUI
 
 3. Ūkininkams teikiamą kitą paramą nustato Žemės ūkio ir kaimo plėtros įstatymas bei kiti teisės aktai.
 
-4. Ūkininkas ir jo partneriai, nurodyti Ūkininkų ūkių registre, valstybiniu socialiniu draudimu draudžiami laisvai, o sveikatos draudimu – privalomai.
+4. Ūkininkas ir jo partneriai, nurodyti Ūkininkų ūkių registre, valstybiniu socialiniu draudimu draudžiasi savanoriškai, o sveikatos draudimu – privalomai.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--ukininko-ukio-istatymas-viii-1159.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
 
 5. Vienintelis darbingas ūkininko partneris karinės prievolės atlikti nešaukiamas.
 
@@ -168,3 +170,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1250](../../pakeitimai/2002/IX-1250.md), 2002-12-10, Žin., 2002, Nr. 123-5537 (2002-12-24), i. k. 1021010ISTA0IX-1250
 Lietuvos Respublikos ūkininko ūkio įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--ukininko-ukio-istatymas-viii-1159.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
+Lietuvos Respublikos garantinio fondo įstatymo, Įmonių bankroto įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo, Žemės ūkio bendrovių įstatymo, Ūkininko ūkio įstatymo pakeitimo įstatymas
