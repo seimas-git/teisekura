@@ -48,12 +48,13 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. I-1313](../../pakeitimai/1996/I-1313.md), 1996-04-30, Žin., 1996, Nr. 46-1108 (1996-05-17), i. k. 0961010ISTA00I-1313
 
-11 straipsnis. Mokestis už valstybinius gamtos išteklius mokamas į valstybės biudžetą, išskyrus mokestį už medžiojamųjų gyvūnų išteklių naudojimą. 70 procentų apskaičiuotos mokesčio už medžiojamųjų gyvūnų išteklių naudojimą mokėtinos sumos mokama į savivaldybės, kurios teritorijoje naudojami medžiojamųjų gyvūnų ištekliai, gamtos apsaugos fondą, o likę 30 procentų – į Valstybės iždo sąskaitą, kurioje kaupiamos Aplinkos apsaugos rėmimo programos lėšos.
+11 straipsnis. Mokestis už valstybinius gamtos išteklius mokamas į valstybės biudžetą, išskyrus mokestį už medžiojamųjų gyvūnų išteklių naudojimą. 70 procentų apskaičiuotos mokesčio už medžiojamųjų gyvūnų išteklių naudojimą mokėtinos sumos mokama į savivaldybės, kurios teritorijoje naudojami medžiojamųjų gyvūnų ištekliai, biudžetą, o likę 30 procentų – į Valstybės iždo sąskaitą, kurioje kaupiamos Aplinkos apsaugos rėmimo programos lėšos.
 Lėšos už ekonomines sankcijas išieškomos iš mokėtojui liekančio pelno į Valstybės iždo sąskaitą, kurioje kaupiamos Aplinkos apsaugos rėmimo programos lėšos.
-Valstybės iždo sąskaitos, kurioje kaupiamos Aplinkos apsaugos rėmimo programos lėšos, ir savivaldybių gamtos apsaugos fondų lėšos naudojamos Savivaldybės gamtos apsaugos fondo nuostatuose ir Aplinkos apsaugos rėmimo programos įstatyme numatytiems tikslams.
+Valstybės iždo sąskaitos, kurioje kaupiamos Aplinkos apsaugos rėmimo programos lėšos, ir šio straipsnio 1 dalyje nurodytos savivaldybių biudžetų lėšos naudojamos Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatyme ir Aplinkos apsaugos rėmimo programos įstatyme numatytiems tikslams.
 Straipsnio pakeitimai:
 [Nr. VIII-2028](../../pakeitimai/2000/VIII-2028.md), 2000-10-12, Žin., 2000, Nr. 90-2775 (2000-10-27), i. k. 1001010ISTAIII-2028
 [Nr. IX-1093](../../pakeitimai/2002/IX-1093.md), 2002-09-19, Žin., 2002, Nr. 96-4170 (2002-10-04), i. k. 1021010ISTA0IX-1093
+[Nr. IX-1609](../../pakeitimai/2003/IX-1609.md), 2003-06-10, Žin., 2003, Nr. 61-2762 (2003-06-27), i. k. 1031010ISTA0IX-1609
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
@@ -78,3 +79,8 @@ Lietuvos Respublikos mokesčių už valstybinius gamtos išteklius įstatymo 11 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1093](../../pakeitimai/2002/IX-1093.md), 2002-09-19, Žin., 2002, Nr. 96-4170 (2002-10-04), i. k. 1021010ISTA0IX-1093
 Lietuvos Respublikos mokesčių už valstybinius gamtos išteklius įstatymo 3, 4, 6, 7, 11 straipsnių papildymo ir pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1609](../../pakeitimai/2003/IX-1609.md), 2003-06-10, Žin., 2003, Nr. 61-2762 (2003-06-27), i. k. 1031010ISTA0IX-1609
+Lietuvos Respublikos mokesčių už valstybinius gamtos išteklius įstatymo 11 straipsnio pakeitimo įstatymas
