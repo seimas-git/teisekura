@@ -88,15 +88,28 @@ RESPUBLIKOS PRIDĖTINĖS
   IR PAPILDYMO
 ĮSTATYMAS
 
+9.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+1-1259, 96.03.28, Žin., 1996, Nr. 35-866 (96.04.19)
+LIETUVOS
+RESPUBLIKOS PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO
+6
+STRAIPSNIO PAPILDYMO ĮSTATYMAS
+
+*** Pabaiga ***
+
 LIETUVOS RESPUBLIKOS
 
 PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMAS
 
 1993 m. gruodžio 22 d. Nr.I-345
 
-                             Vilnius
+Vilnius
 
-I. MOKESČIO OBJEKTAS
+                      I.
+MOKESČIO OBJEKTAS
 
      1 straipsnis.
 Pridėtinės vertės  mokesčio (toliau  -  PVM)
@@ -185,8 +198,8 @@ paslaugas;
 platinimą;
      8)  paslaugas
 ir  veiksmus,   už  kuriuos  imamas  žyminis
-mokestis,  taip
-pat  mokesčius,  kurie  įskaitomi  į  specialias
+mokestis,  taip  pat
+mokesčius,  kurie  įskaitomi  į  specialias
 valstybės ižde
 atidarytas sąskaitas bei į privatizavimo fondus;
      9)
@@ -259,8 +272,8 @@ Nr.1-1185
        Žin., 1996,
 Nr.13-343
 
-            II.
-PRIDĖTOSIOS VERTĖS MOKESČIO MOKĖTOJAI
+            II. PRIDĖTOSIOS
+VERTĖS MOKESČIO MOKĖTOJAI
 
      5 straipsnis.
 PVM apskaičiuoja   ir   sumoka   į  biudžetą:
@@ -268,16 +281,16 @@ juridiniai asmenys,
 juridinio asmens  teisių neturinčios įmonės,
 užsienio valstybių
 ūkio subjektų padaliniai, veikiantys Lietuvos
-Respublikoje, ir
-fiziniai asmenys.          Ūkininkai,   kuriems
+Respublikoje, ir  fiziniai
+asmenys.          Ūkininkai,   kuriems
 taikomas   PVM
 kompensacinis tarifas,  gauto PVM  už realizuotą
 produkciją   ir
 suteiktas paslaugas   į  biudžetą  nemoka,    o
 sumokėtas   PVM už
 pirktas  prekes   ir   gautas  paslaugas  iš
-biudžeto
-negrąžinamas.  Kompensacinis tarifas  gali būti taikomas
+biudžeto negrąžinamas.
+Kompensacinis tarifas  gali būti taikomas
 ūkininkams, kurių
 metinės   realizacinės   pajamos neviršija  50
 tūkst. litų.
@@ -317,18 +330,24 @@ paslaugas   viršija 50 tūkst. litų,  tai pradedant  tuo
 mėnesiu, kurį
 viršijo, PVM  turi skaičiuoti ir mokėti į biudžetą
 bendra tvarka.
+     Laisvosiose
+ekonominėse zonose zonų įmonės PVM neskaičiuoja
+ir į biudžetą
+nemoka.
 
        Pakeitimai:
      1.Nr.1-423;
 1994.04.07.;
        Žin., 1994,
 Nr. 28-489
-     3.Lietuvos
+     2.Lietuvos
 Respublikos 1996 01 23
        Įstatymas
 Nr.1-1185
        Žin., 1996,
 Nr.13-343
+Nr.
+1-1259, 96.03.28, Žin., 1996, Nr. 35-866 (96.04.19)
 
      7 straipsnis.
 Asmenys, kurie  pagal 6 straipsnio nuostatas
@@ -406,8 +425,8 @@ sumoka prekių pardavėjui (paslaugos teikėjui).
 Importuojamų į  Lietuvos  Respubliką  prekių
 apmokestinamoji
 kaina  nustatoma ta   pačia tvarka kaip ir muitui
-skaičiuoti
-(įskaitant į ją akcizus ir muitą).
+skaičiuoti (įskaitant
+į ją akcizus ir muitą).
 
        Pakeitimai:
      1.Nr.1-423;
@@ -500,8 +519,8 @@ neišrašant PVM sąskaitos-faktūros;
 prekių kainos  (paslaugų tarifų)  dydis nustatytas
 valstybės valdymo
 institucijų;
-     3)  jeigu
-sąskaitoje-faktūroje  už  apmokestinamas  prekes
+     3)  jeigu   sąskaitoje-faktūroje
+už  apmokestinamas  prekes
 (paslaugas) PVM
 neišskirtas. Prekių  ir paslaugų  gavėjai neturi
 teisės taip
@@ -515,8 +534,8 @@ atvejais.
 1994.07.20.;
        Žin., 1994,
 Nr. 58-1136
-     2.Lietuvos Respublikos
-1996 01 23
+     2.Lietuvos
+Respublikos 1996 01 23
        Įstatymas
 Nr.1-1185
        Žin., 1996,
@@ -558,7 +577,8 @@ nuostatų.
 Nr. 28-489
      2.Lietuvos
 Respublikos 1996 01 23
-       Įstatymas Nr.1-1185
+       Įstatymas
+Nr.1-1185
        Žin., 1996,
 Nr.13-343
 
@@ -568,8 +588,8 @@ suma yra  didesnė
 už  parduotų prekių  ir suteiktų  paslaugų  PVM
 sumą, mokėtojas
 gali pateikti  teritorinei valstybinei  mokesčių
-inspekcijai  nustatytos
-formos   prašymą   skirtumą   grąžinti.
+inspekcijai
+nustatytos   formos   prašymą   skirtumą   grąžinti.
 Skirtumas
 grąžinamas  ne vėliau  kaip per  10 dienų  nuo mokėtojo
 raštiško prašymo
@@ -664,8 +684,8 @@ dokumentuose  yra
 atitinkama  muitinės   žyma   apie   mokesčio
 apskaičiavimą ir
 šis mokestis importuotojo sumokėtas į biudžetą.
-Už importuojamą  ilgalaikį
-gamybinės  paskirties turtą  PVM  gali
+Už importuojamą
+ilgalaikį gamybinės  paskirties turtą  PVM  gali
 būti  užskaitomas
 Lietuvos  Respublikos  Vyriausybės  nustatyta
 tvarka.
@@ -700,8 +720,8 @@ ir paslaugas  sumos
 neatskaitomas  įtrauktas į  apskaitą  PVM  už
 prekes ir paslaugas,
 panaudotas:
-     1)  PVM  neapmokestinamoms
-prekėms  gaminti  ir  paslaugoms
+     1)  PVM
+neapmokestinamoms  prekėms  gaminti  ir  paslaugoms
 teikti (nurodytoms
 šio įstatymo 4 ir 38 straipsniuose);
      2) mokėtojo
@@ -756,8 +776,8 @@ proporcingai    per tą laikotarpį  išsiųstų  pirkėjams
 apmokestinamų ir
 neapmokestinamų   prekių   (suteiktų  paslaugų)
 vertei.
-     Šiame straipsnyje
-išvardintiems    atvejams        Lietuvos
+     Šiame
+straipsnyje  išvardintiems    atvejams        Lietuvos
 Respublikos
 Vyriausybė  gali nustatyti  ir kitokią PVM atskaitymo
 tvarką.
@@ -766,8 +786,8 @@ tvarką.
 Sumokėtas PVM grąžinamas:
      1)
 paritetiniais  pagrindais užsienio šalių diplomatinėms ir
-konsulinėms atstovybėms
-už Lietuvos Respublikoje įsigytas prekes
+konsulinėms
+atstovybėms  už Lietuvos Respublikoje įsigytas prekes
 ir gautas paslaugas,
 skirtas oficialiai misijos veiklai, taip pat
 šių atstovybių
@@ -787,8 +807,8 @@ sutartyse su
 Lietuvos Respublika  numatyta  neimti  PVM  ar  jam
 tapačių mokesčių
 arba numatyta  juos  grąžinti,  pagal  Lietuvos
-Respublikos
-Vyriausybės sudarytą sąrašą;
+Respublikos Vyriausybės
+sudarytą sąrašą;
      3) Lietuvos
 Respublikos  Vyriausybės  nustatyta  tvarka  už
 importuojamas
@@ -843,8 +863,8 @@ IMPORTO IR EKSPORTO APMOKESTINIMAS
 
      22 straipsnis.
 Nuo  importuojamų  prekių vertės  imamas šio
-įstatymo 13 straipsnio
-pirmosios dalies 2 punkte nustatyto dydžio
+įstatymo 13
+straipsnio pirmosios dalies 2 punkte nustatyto dydžio
 PVM, kuris
 sumokamas į biudžetą Lietuvos Respublikos Vyriausybės
 nustatyta mokesčiams
@@ -904,7 +924,8 @@ Respublikos muitų
 tarifų įstatymo nuostatas.
 
        Pakeitimai:
-     1.Nr.1-423; 1994.04.07.;
+     1.Nr.1-423;
+1994.04.07.;
        Žin., 1994,
 Nr. 28-489
 
@@ -959,8 +980,8 @@ PRIDĖTINĖS VERTĖS MOKESČIO APSKAITA
 
      26
 straipsnis.   Pirkėjams,  įsiregistravusiems   nustatyta
-tvarka PVM  mokėtojais,
-turi  būti išrašytos Lietuvos Respublikos
+tvarka PVM
+mokėtojais, turi  būti išrašytos Lietuvos Respublikos
 Vyriausybės
 nustatytos   formos  ir  įregistruotos  teritorinėse
 valstybinėse
@@ -973,8 +994,8 @@ PVM.
 sąskaitas-faktūras produkcijai ir suteiktoms paslaugoms,
 gautoms iš
 ūkininkų, kuriems taikomas PVM kompensacinis tarifas,
-išrašo prekių ir
-paslaugų gavėjas.
+išrašo prekių ir paslaugų
+gavėjas.
 
        Pakeitimai:
      1.Nr.1-774;
@@ -1003,8 +1024,8 @@ Nr.1-1185
      Žin., 1996,
 Nr.13-343
 
-     28
-straipsnis.  Jeigu  išrašytos  PVM  sąskaitos - faktūros
+     28  straipsnis.
+ Jeigu  išrašytos  PVM  sąskaitos - faktūros
 neatitinka šio
 įstatymo 26  ir 27  straipsnių reikalavimų, pagal
 šias
@@ -1047,8 +1068,8 @@ remiantis apskaičiuojamas PVM.
 kuriems  taikomas  PVM  kompensacinis    tarifas,
 tvarko   parduotos
 produkcijos  ir   suteiktų  paslaugų  su PVM
-apskaitos
-žurnalą  ir  saugo  sąskaitas-faktūras  Buhalterinės
+apskaitos    žurnalą
+ir  saugo  sąskaitas-faktūras  Buhalterinės
 apskaitos pagrindų
 įstatymo nustatytą laiką.
 
@@ -1069,8 +1090,8 @@ mokėjimo į  biudžetą
 dydį,  terminus ir tvarką, taip pat kitą PVM
 apskaičiavimo  ir
 mokėjimo  tvarką   už  Lietuvos  Respublikoje
-pagamintus ir
-įvežamus alkoholinius gėrimus, tabako gaminius bei
+pagamintus ir  įvežamus
+alkoholinius gėrimus, tabako gaminius bei
 naftos produktus.
 
        Pakeitimai:
@@ -1095,8 +1116,8 @@ apskaičiuotą ir
 atskaitomą PVM sumą.
 
      Pakeitimai:
-   1.Lietuvos
-Respublikos 1996 01 23
+   1.Lietuvos Respublikos
+1996 01 23
      Įstatymas
 Nr.1-1185
      Žin., 1996,
@@ -1143,8 +1164,8 @@ Nr. 58-1136
 1995.01.26.;
        Žin., 1995,
 Nr.12-261
-     3.Lietuvos
-Respublikos 1996 01 23
+     3.Lietuvos Respublikos
+1996 01 23
        Įstatymas
 Nr.1-1185
        Žin., 1996,
@@ -1178,8 +1199,8 @@ nepagrįstai jam
 grąžintas PVM  sumas nuo  grąžinimo iš  biudžeto
 dienos. Jeigu
 nesilaikoma nustatytos muitinės procedūrų atlikimo
-tvarkos  ir
-importo  muitinės  deklaracija  laiku  nepateikiama,
+tvarkos  ir  importo
+muitinės  deklaracija  laiku  nepateikiama,
 delspinigiai
 pradedami  skaičiuoti tą  dieną, kai  ši deklaracija
 turėjo būti
@@ -1225,8 +1246,8 @@ mokesčio sumą   ir
 jos dydžio baudą privalo per penkias dienas po
 pažeidimo nustatymo
 dienos sumokėti į biudžetą.
-     Laiku
-nesumokėtas   mokesčių   ir   baudų   sumas   išieško
+     Laiku  nesumokėtas
+mokesčių   ir   baudų   sumas   išieško
 valstybinės mokesčių
 inspekcijos, o laiku nesumokėtas importo PVM
 sumas, baudas  ir
@@ -1266,16 +1287,16 @@ X. BAIGIAMOSIOS NUOSTATOS
        Žin., 1994,
 Nr.25-399
 
-     38 straipsnis.
- Iki 1997  m. sausio 1 d. laikinu 9 procentų
+     38
+straipsnis.   Iki 1997  m. sausio 1 d. laikinu 9 procentų
 (o įstatymo  14
 straipsnio antrojoje dalyje numatytais atvejais -
 8,26 procento)  PVM
 tarifu  apmokestinama   Lietuvos  Respublikos
 gamintojų pagaminti
 kombinuotieji pašarai,  žuvis ir  žemės ūkio
-produkcija, išskyrus
-mėsėdžius   švelniaplaukius   žvėrelius,
+produkcija,
+išskyrus     mėsėdžius   švelniaplaukius   žvėrelius,
 nutrijas ir  jų
 kailiukus,  iš šios produkcijos pagamintos maisto
 prekės, kurios  iki
@@ -1291,8 +1312,8 @@ krosnims kuras,
 mazutas, malkos, branduolinis kuras;
      2)
 gyvenamiesiems  namams ir  butų ūkiui  tiekiamas  vanduo,
-elektros ir  šiluminė
-energija  bei jų išleidžiamas kanalizacinis
+elektros ir
+šiluminė energija  bei jų išleidžiamas kanalizacinis
 vanduo;
      3) žemės  ūkio
 bendrovių ir žemės ūkio kooperatyvų paslaugos
@@ -1362,8 +1383,8 @@ lengvatą, riboto darbingumo asmenimis laikomi:
 grupių invalidai;
      II ir III
 kurtumo laipsnio asmenys (pagal Neimaną);
-     pataisos įstaigose
-dirbantys nuteistieji;
+     pataisos
+įstaigose dirbantys nuteistieji;
      gydymo
 įstaigų   darbo   terapijos  dirbtuvėse  dirbantys
 ligoniai.
@@ -1400,8 +1421,8 @@ tarifą ir  jo
 taikymo  tvarką ūkininkams,  kurių metinės  pajamos
 neviršija 50 tūkst.
 litų. Ši tvarka pradedama taikyti realizuotai
-produkcijai  ir  suteiktoms
-paslaugoms  nuo  1995  m.  liepos  1
+produkcijai  ir
+suteiktoms  paslaugoms  nuo  1995  m.  liepos  1
 dienos.
 
        Pakeitimai:
@@ -1415,7 +1436,8 @@ Nr. 28-489
 Nr.12-261
      3.Lietuvos
 Respublikos 1996 01 23
-       Įstatymas Nr.1-1185
+       Įstatymas
+Nr.1-1185
        Žin., 1996,
 Nr.13-343
 
