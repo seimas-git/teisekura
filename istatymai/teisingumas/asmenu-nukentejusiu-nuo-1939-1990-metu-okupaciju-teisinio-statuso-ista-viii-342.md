@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1997, Nr. 66-1609, i. k. 0971010ISTAVIII-342
+
 LIETUVOS RESPUBLIKOS
 ASMENŲ, NUKENTĖJUSIŲ NUO 1939–1990 METŲ OKUPACIJŲ, TEISINIO STATUSO
 Į S T A T Y M A S
@@ -37,7 +39,9 @@ Nuo okupacijų nukentėjusiais asmenimis pripažįstami asmenys, kurie:
 
 1) okupacinių režimų buvo įkalinti, ištremti, nutremti arba kuriems dėl politinių ar kilmės motyvų kitokiais būdais buvo atimta laisvė;
 
-2) okupacijų metais dėl okupacinio režimo represinių ar kitų struktūrų bei okupavusių valstybių slaptųjų tarnybų veiksmų yra žuvę, suluošinti, praradę sveikatą ar turtą;
+2) okupacijų metais dėl okupacinio režimo represinių ir kitų struktūrų bei okupavusių valstybių slaptųjų tarnybų veiksmų yra suluošinti, praradę sveikatą ar turtą;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 
 3) prievarta paimti į okupavusių valstybių karinius dalinius arba priverstiniams darbams;
 
@@ -57,9 +61,16 @@ a) politiniai kaliniai ir jiems prilyginti asmenys,
 
 b) tremtiniai ir jiems prilyginti asmenys,
 
-c) kiti represuoti asmenys;
+c) perkeltieji asmenys,
 
-2) kiti nukentėję asmenys.
+d) kiti represuoti asmenys;
+
+2) buvę beglobiai vaikai;
+
+3) kiti nukentėję asmenys.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 
 4 straipsnis. Politiniai kaliniai ir jiems prilyginti asmenys
 
@@ -97,25 +108,43 @@ c) kiti represuoti asmenys;
 
 1. Tremtiniais pripažįstami:
 
-1) asmenys, okupacinių režimų struktūrų arba teismų sprendimais dėl politinių ar kilmės motyvų tam tikram arba visam laikui priversti išsikelti arba prievarta iškeldinti iš nuolatinės gyvenamosios vietos (ištremti);
+1) asmenys, okupacinių režimų struktūrų arba teismų sprendimais dėl politinių ar kilmės motyvų tam tikram arba visam laikui priversti išsikelti iš Lietuvos arba prievarta iškeldinti iš nuolatinės gyvenamosios vietos (ištremti) už Lietuvos ribų;
 
-2) asmenys, okupacinių režimų struktūrų arba teismo sprendimais dėl politinių ar kilmės motyvų tam tikram arba visam laikui priversti išsikelti arba prievarta iškeldinti iš nuolatinės gyvenamosios vietos ir priversti apsigyventi arba prievarta apgyvendinti nurodytoje vietoje (nutremti), pritaikius specialios įskaitos (komendantūros) sąlygas;
+2) asmenys, okupacinių režimų struktūrų arba teismo sprendimais dėl politinių ar kilmės motyvų tam tikram arba visam laikui priversti išsikelti arba prievarta iškeldinti iš nuolatinės gyvenamosios vietos ir priversti apsigyventi arba prievarta apgyvendinti nurodytoje vietoje (nutremti), pritaikius specialios įskaitos (komendantūros) sąlygas arba apribojus gyvenamosios vietos pasirinkimo teisę (uždraudus grįžti ir gyventi Lietuvoje);
 
 3) asmenys, kurie, pasibaigus jų įkalinimo laikui, dėl politinių ar kilmės motyvų buvo prievarta apgyvendinti nustatytoje vietoje (nutremti), pritaikius specialios įskaitos (komendantūros) sąlygas;
 
-4) asmenys, kuriems, pasibaigus jų įkalinimo laikui, dėl politinių ar kilmės motyvų uždrausta grįžti ir nuolatos gyventi Lietuvoje (ištremti);
+4) asmenys, kuriems, pasibaigus jų įkalinimo laikui arba panaikinus specialios įskaitos (komendantūros) sąlygą, dėl politinių ar kilmės motyvų buvo uždrausta grįžti ir gyventi Lietuvoje (ištremti);
 
-5) asmenys, gimę tremtinių šeimose trėmimo metu ar tremtyje, jeigu bent vienas iš tėvų buvo tremtinys ir jeigu bent vienam iš tėvų buvo taikomos specialios įskaitos (komendantūros) sąlygos;
+5) asmenys, gimę tremtinių šeimose trėmimo metu ir tremtyje, jeigu bent vienas iš tėvų buvo tremtinys ir jeigu bent vienam iš tėvų buvo taikomas specialios įskaitos (komendantūros) sąlygos arba buvo apribota gyvenamosios vietos pasirinkimo teisė ( uždrausta grįžti ir gyventi Lietuvoje);
 
-6) asmenys, savo noru nuvykę pas savo šeimas į tremtį ir patekę į tremtinio teisinę padėtį, t.y. jiems buvo taikomos specialios įskaitos (komendantūros) sąlygos.
+6) asmenys, savo noru nuvykę pas savo šeimas į tremtį ir patekę į tremtinio teisinę padėtį, t. y. jiems buvo taikomos specialios įskaitos (komendantūros) sąlygos arba buvo apribota gyvenamosios vietos pasirinkimo teisė (uždrausta grįžti ir gyventi Lietuvoje).
 
-2 . Tremtiniams prilygintais asmenimis pripažįstami:
+2. Tremtiniams prilygintais asmenimis pripažįstami:
 
-1) tremtinių šeimos nariai, jeigu bent vienas iš sutuoktinių buvo tremtinys ir jam buvo taikomos specialios įskaitos (komendantūros) sąlygos;
+1) tremtinių šeimos nariai, jeigu bent vienas iš sutuoktinių buvo tremtinys ir jam buvo taikomos specialios įskaitos (komendantūros) sąlygos arba buvo apribota gyvenamosios vietos pasirinkimo teisė (uždrausta grįžti ir gyventi Lietuvoje);
 
-2) asmenys, įrašyti į tremiamųjų sąrašus ir trėmimo metu pabėgę, pasislėpę arba kitaip išvengę ištrėmimo, jeigu jie trėmimo metu buvo nepilnamečiai arba pilnamečiai, tačiau toliau negalėjo legaliai gyventi savo ankstesnėje nuolatinėje gyvenamojoje vietoje.
+2) asmenys, įrašyti į tremiamųjų sąrašus ir trėmimo metu pabėgę, pasislėpę arba kitaip išvengę ištrėmimo, jeigu jie trėmimo metu buvo nepilnamečiai arba pilnamečiai, tačiau toliau negalėjo legaliai gyventi savo ankstesnėje nuolatinėje gyvenamojoje vietoje. Įrašymo į tremiamųjų sąrašus sąlyga nebūtina ištremtų šeimų nepilnamečiams vaikams, išvengusiems tremties.
 
-3. Šio straipsnio 1 ir 2 dalyse išvardytiems asmenims pripažįstamas nuo okupacijų nukentėjusio asmens-tremtinio teisinis statusas.
+3. Asmeniui, kuriam buvo apribota gyvenamosios vietos pasirinkimo teisė (uždrausta grįžti ir gyventi Lietuvoje), pateikus Lietuvos Aukščiausiojo Teismo, Generalinės prokuratūros prie Lietuvos Aukščiausiojo Teismo ir Vidaus reikalų ministerijos bei kitų valstybių įgaliotų institucijų išduotus dokumentus, kad nėra duomenų apie šio apribojimo panaikinimo datą, leidimo grįžti ir gyventi data 5 straipsnio 1 dalyje ir 2 dalies 1 punkte išvardytais atvejais laikoma faktinio grįžimo į Lietuvą data, bet ne vėlesnė kaip iki 1990 m. kovo 11 d.
+
+4. Šio straipsnio 1 ir 2 dalyse išvardytiems asmenims pripažįstamas nuo okupacijų nukentėjusio asmens-tremtinio teisinis statusas.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
+
+51 straipsnis. Perkeltieji asmenys
+
+1. Perkeltaisiais asmenimis pripažįstami:
+
+1) asmenys, pagal Sovietų Sąjungos ir nacistinės Vokietijos 1941 m. sausio 10 d. susitarimą dėl gyventojų mainų atkelti į Lietuvą;
+
+2) asmenys, 1951-1952 metais okupacinio režimo struktūrų sprendimais perkelti iš vienų Lietuvos vietovių į kitas.
+
+2. Šio straipsnio 1 dalyje išvardytiems asmenims pripažįstamas nuo okupacijų nukentėjusio asmens - perkeltojo teisinis statusas.
+
+Papildyta straipsniu:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 
 6 straipsnis. Kiti represuoti asmenys
 
@@ -133,7 +162,9 @@ c) kiti represuoti asmenys;
 
 1) asmenys, nukentėję represinių ar baudžiamųjų akcijų metu, kurie dėl šių akcijų vykdytojų - okupacinės kariuomenės dalinių ar okupacinio režimo represinių struktūrų ginkluotų būrių veiksmų arba dėl slaptų ar pogrindžio ginkluotų ar neginkluotų struktūrų, veikusių prieš Lietuvos valstybingumą bei jos gyventojus ir kitų valstybių naudai, taip pat dėl karo veiksmų fronto metu:
 
-a) žuvo, buvo suluošinti ar sužaloti,
+a) buvo suluošinti ar sužaloti,
+Papunkčio pakeitimai:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 
 b) prarado kilnojamąjį ar nekilnojamąjį turtą,
 
@@ -181,28 +212,57 @@ h) asmenys, nukentėję ar persekioti už okupacinių režimų persekiojamų nep
 
 2. Šio straipsnio 1 dalyje išvardytiems asmenims pripažįstamas nuo okupacijų nukentėjusio asmens teisinis statusas.
 
+71 straipsnis. Buvę beglobiai vaikai
+
+1. Buvusiais beglobiais vaikais pripažįstami:
+
+1) pasipriešinimo 1940-1990 metų okupacijoms dalyvių, žuvusių kovos lauke ar suėmimo metu, nužudytų ar mirusių tardymo ar kalinimo metu, nuteistų mirties bausme, jei bausmė įvykdyta, vaikai (įvaikiai) iki 16 metų, likę be tėvų globos;
+
+2) pasipriešinimo 1940-1990 metų okupacijoms dalyvių likę be tėvų globos vaikai (įvaikiai) iki 16 metų, jeigu jų abu tėvai tuo metu priklausė ginkluoto pasipriešinimo struktūroms ir gyveno nelegaliai, taip pat jeigu vienas jų tėvų (įtėvių) buvo miręs, žuvęs, dingęs be žinios, kalėjo ar buvo ištremtas, o kitas priklausė ginkluoto pasipriešinimo struktūroms ir gyveno nelegaliai;
+
+3) politinių kalinių vaikai (įvaikiai), jeigu jie abiejų tėvų kalinimo metu (taip pat jeigu vienas tėvų (įtėvių) buvo miręs, dingęs be žinios ar ištremtas, o kitas kalėjo) buvo ne vyresni kaip 16 metų;
+
+4) ištremtų šeimų vaikai iki 16 metų Lietuvoje likę be abiejų tėvų;
+
+5) iki 16 metų vaikai, kurių abu tėvai (įtėviai) buvo nužudyti represinių ar baudžiamųjų akcijų metu.
+
+2. Šio straipsnio 1 dalyje išvardytiems asmenims pripažįstamas nuo okupacijų nukentėjusio asmens - buvusio beglobio vaiko teisinis statusas.
+
+Papildyta straipsniu:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
+
 8 straipsnis. Įstatymo taikymas
 
-1. Asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso įstatymas taikomas:
+1. Asmenų, nukentėjusių nuo 1939-1990 metų okupacijų, teisinio statuso įstatymas taikomas asmenims, kurie šio įstatymo 1 straipsnio 2 dalyje apibrėžtais laikotarpiais buvo Lietuvai šiuo metu priklausančių teritorijų nuolatiniai gyventojai.
 
-1) asmenims, kurie šio įstatymo 1 straipsnio 2 dalyje apibrėžtais laikotarpiais ir nurodytose teritorijose buvo nuolatiniai šių teritorijų gyventojai ir šiuo metu yra Lietuvos Respublikos piliečiai arba nuolatiniai gyventojai;
+2. Asmenims, kurie nukentėjo nuo Sovietų Sąjungos ir nacistinės Vokietijos represinių režimų, neatsižvelgiant į jų pilietybę ir gyvenamąją vietą represavimo ar žalos padarymo metu, jeigu šiuo metu jie yra Lietuvos Respublikos piliečiai, yra pripažįstamas nuo okupacijų nukentėjusio asmens teisinis statusas.
 
-2) nuo Sovietų Sąjungos ir nacistinės Vokietijos okupacinių režimų nukentėjusiems asmenims, neatsižvelgiant į jų pilietybę ir gyvenamąją vietą represavimo ar žalos padarymo metu, jeigu šiuo metu jie yra Lietuvos Respublikos piliečiai.
+3. Asmenų, nukentėjusių nuo 1939-1990 metų okupacijų, teisinis statusas nepripažįstamas asmenims:
 
-2. Asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinis statusas nepripažįstamas asmenims:
-
-1) vykdžiusiems genocido nusikaltimus, nusikaltimus žmonijai ir žmoniškumui ar karo nusikaltimus;
+1) vykdžiusiems genocido nusikaltimus žmonijai ir žmoniškumui ar karo nusikaltimus;
 
 2) Sovietų Sąjungos ir nacistinės Vokietijos represinių struktūrų kadriniams darbuotojams, šių struktūrų agentams ir informatoriams bei nacionalsocialistų ir komunistų partijų vadovaujantiems darbuotojams, taip pat organizacijų ar struktūrų, veikusių prieš Lietuvos nepriklausomybę ir teritorijos vientisumą bei jos gyventojus, nariams. Komunistų partijos vadovaujantiems darbuotojams yra priskiriami LKP CK sekretoriai, padalinių vadovai iki skyrių instruktorių imtinai, rajonų komitetų sekretoriai, padalinių vadovai ir instruktoriai, įmonių ir organizacijų etatiniai partijos sekretoriai.
 
-3. Šio straipsnio 2 dalies nuostata asmenims, išvardytiems šios dalies 2 punkte, netaikoma, jeigu jie tuo metu bendradarbiavo su pasipriešinimo (rezistencijos) organizacijomis ar struktūromis ir vykdė jų specialias užduotis.
+4. Šio straipsnio 3 dalies nuostata asmenims, išvardytiems šios dalies 2 punkte, netaikoma, jeigu jie tuo metu bendradarbiavo su pasipriešinimo (rezistencijos) organizacijomis ar struktūromis ir vykdė jų specialias užduotis.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 
 9 straipsnis. Baigiamosios nuostatos
 
 1. Asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, socialinės rūpybos ir valstybės paramos bei kompensacijų ir lengvatų skyrimo tvarką nustato įstatymai.
 
-2. Asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso pripažinimą, pažymėjimų išdavimą bei jų apskaitą Vyriausybės nustatyta tvarka vykdo Lietuvos gyventojų genocido ir rezistencijos tyrimo centras.
+2. Asmenų, nukentėjusių nuo 1939-1990 metų okupacijų, teisinio statuso pripažinimą, pažymėjimų išdavimą bei jų apskaitą Vyriausybės nustatyta tvarka vykdo Lietuvos gyventojų genocido ir rezistencijos tyrimo centras. Lietuvos gyventojų genocido ir rezistencijos tyrimo centro sprendimą dėl nukentėjusio asmens statuso pripažinimo ar nepripažinimo asmuo gali apskųsti administraciniam teismui per 30 dienų nuo sprendimo priėmimo.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
+Lietuvos Respublikos asmenų, nukentėjusių nuo 1939-1990 metų okupacijų, teisinio statuso įstatymo 2, 3, 5, 7, 8, 9 straipsnių pakeitimo ir papildymo įstatymas
