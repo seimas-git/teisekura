@@ -208,7 +208,10 @@ Nustatyti, kad šio įstatymo 14 straipsnio antrojoje dalyje nurodytų mirusių 
 
 25 straipsnis.
 
-Skirti ir mokėti maitintojo netekimo pensijas šio įstatymo 14 straipsnio antrojoje ir ketvirtojoje dalyse nurodytų mirusių asmenų, taip pat mirusių karo invalidų ir karo dalyvių šeimų vaikams bei visiems vaikams – visiškiems našlaičiams iki 18 metų arba vyresniems negu šio amžiaus, jeigu jie tapo invalidais iki 18 metų, o profesinių technikos mokyklų ir specialiųjų vidurinių mokyklų moksleiviams bei aukštųjų mokyklų studentams, kol jie baigia šias mokyklas, bet ne ilgiau kaip iki jiems sukaks 23 metai. Tokia pat tvarka skirti ir mokėti maitintojo netekimo pensijas mirusiųjų šios kategorijos asmenų broliams, seserims ir anūkams, neturintiems darbingų tėvų.
+Skirti ir mokėti maitintojo netekimo pensijas vaikams iki 18 metų arba vyresniems negu šio amžiaus, jeigu pastarieji tapo invalidais iki 18 metų, o nustatyta tvarka įregistruotų aukštųjų ir aukštesniųjų bei vidurinių mokyklų dieninių skyrių studentams ir moksleiviams – iki šių mokyklų baigimo, bet ne ilgiau kaip iki jiems sukaks 24 metai.
+
+Straipsnio pakeitimai:
+[Nr. I-462](../../pakeitimai/1994/I-462.md), 1994-05-17, Žin., 1994, Nr. 39-705 (1994-05-25), i. k. 0941010ISTA000I-462
 
 26 straipsnis.
 
@@ -271,3 +274,8 @@ Dėl Lietuvos Respublikos gyventojų pensinio aprūpinimo gerinimo įstatymo 15 
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-783](../../pakeitimai/1990/I-783.md), 1990-11-15, Lietuvos aidas, 1990, Nr. 126-0 (1990-11-20); Žin., 1990, Nr. 33-799 (1990-11-30), i. k. 0901010ISTA000I-783
 Dėl Lietuvos Respublikos gyventojų pensinio aprūpinimo gerinimo įstatymo dalinio pakeitimo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-462](../../pakeitimai/1994/I-462.md), 1994-05-17, Žin., 1994, Nr. 39-705 (1994-05-25), i. k. 0941010ISTA000I-462
+Dėl Lietuvos Respublikos gyventojų pensinio aprūpinimo gerinimo įstatymo 25 straipsnio pakeitimo
