@@ -1,4 +1,4 @@
-Redagavo: Ramunė Lūžaitė (1996
+Redagavo: Ramun? L??ait? (1996
 
 Redagavo:
 Ramunė Lūžaitė (1996.12.13)
@@ -25,12 +25,23 @@ RESPUBLIKOS VYRIAUSYBĖS ĮSTATYMO 23 IR 29 STRAIPSNIŲ
 PAKEITIMO
 ĮSTATYMAS
 
+3.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+VIII-25, 96.12.05, Žin., 1996, Nr.121-2850 (96.12.14)
+LIETUVOS
+RESPUBLIKOS VYRIAUSYBĖS ĮSTATYMO 13 IR 16 STRAIPSNIŲ
+PAKEITIMO
+ĮSTATYMAS
+
 ***Pabaiga***
 
 LIETUVOS RESPUBLIKOS
 
 VYRIAUSYBĖS
-                            ĮSTATYMAS
+
+ĮSTATYMAS
 
 1994 m. gegužės 19 d. Nr.I-464
 
@@ -71,8 +82,7 @@ dekretais, taip pat šiuo įstatymu.
 
 Vyriausybės veiklos principai
 
-     Lietuvos
-Respublikos   Vyriausybė  savo   veikloje  remiasi
+Lietuvos  Respublikos   Vyriausybė  savo   veikloje  remiasi
 demokratijos,
 teisėtumo ir viešumo principais.
 
@@ -101,8 +111,8 @@ II skirsnis
 LIETUVOS RESPUBLIKOS VYRIAUSYBĖS SUDARYMAS
 
 6 straipsnis.  Lietuvos Respublikos Vyriausybės sudarymo
-
-tvarka ir Vyriausybės programa
+               tvarka
+ir Vyriausybės programa
 
 Lietuvos Respublikos  Ministrą  Pirmininką  Seimo  pritarimu
 skiria
@@ -152,8 +162,7 @@ ir Vyriausybės programa.
 
 ministrų prisaikdinimas
 
-     Pradėdami
-eiti  savo  pareigas,  Ministras  Pirmininkas  ir
+Pradėdami  eiti  savo  pareigas,  Ministras  Pirmininkas  ir
 ministrai
 prisiekia Seimo posėdyje. Nustatomas toks jų priesaikos
 tekstas:
@@ -305,7 +314,7 @@ Pirmininkui ar ministrui arba nutarimo
 
 projekto dėl nepasitikėjimo Vyriausybe
 
-pateikimas
+          pateikimas
 
 Seimo sesijos  metu ne  mažesnė kaip  1/5 Seimo  narių grupė
 gali
@@ -347,7 +356,7 @@ ministras.
 dienų   pateikia  Respublikos   Prezidentui  naują   ministro
 kandidatūrą.
 
-IV skirsnis
+           IV skirsnis
 
 LIETUVOS RESPUBLIKOS VYRIAUSYBĖS NARIŲ GARANTIJOS
 
@@ -355,8 +364,7 @@ LIETUVOS RESPUBLIKOS VYRIAUSYBĖS NARIŲ GARANTIJOS
 
 neliečiamumo garantijos
 
-     Ministras
-Pirmininkas  ir ministrai  negali  būti  patraukti
+Ministras Pirmininkas  ir ministrai  negali  būti  patraukti
 baudžiamojon
 atsakomybėn, suimti, negali būti kitaip suvaržyta jų
 laisvė
@@ -371,29 +379,23 @@ garantijos
 Ministro  Pirmininko   ir  ministrų   sveikata   ir   gyvybė
 apdraudžiami
 valstybės lėšomis.
-
-Pasibaigus   Ministro  Pirmininko  ar  ministrų  kadencijai,
-jiems
-atsistatydinus  arba  atleidus  ministrą  iš  pareigų  dėl
-Vyriausybės
-reorganizavimo,    taikomos    šios    socialinės
+     Pasibaigus Ministro
+Pirmininko ar ministrų kadencijai, jiems atsistatydinus arba atleidus juos iš
+pareigų dėl ministerijų panaikinimo ar reorganizavimo, taikomos šios socialinės
 garantijos:
-
-1)  pasibaigus  pareigų  perdavimui,  Ministrui  Pirmininkui
-ar
-ministrui,  dirbusiems  Vyriausybėje  ilgiau  negu  vienerius
-metus,
-išmokama  6  jo  vidutinių  mėnesinių   darbo  užmokesčių
-dydžio
-išeitinė pašalpa,  dirbusiems  Vyriausybėje  trumpiau negu
-vienerius
-metus  - 2  jo  vidutinių  mėnesinių darbo  užmokesčių
-dydžio
-išeitinė pašalpa;
-
-2)  suteikiamas  esant  galimybei  ankstesnis  arba  tolygus
-darbas
-ar pareigos valstybinėje įstaigoje, organizacijoje.
+     1) esant galimybei,
+suteikiamas iki darbo Vyriausybėje dirbtas ar tolygus darbas arba pareigos
+valstybės įstaigoje, organizacijoje, valstybės ar savivaldybės įmonėje,
+išskyrus renkamas pareigas arba pareigas, į kurias skiriama konkurso būdu. Jei
+buvusios pareigos panaikintos arba įmonė, įstaiga, organizacija likviduota,
+asmens sutikimu esant galimybei jam suteikiamas tolygus darbas arba pareigos
+kitoje valstybės įstaigoje, organizacijoje, valstybės ar savivaldybės įmonėje;
+     2) pasibaigus pareigų
+perdavimui, Ministrui Pirmininkui ar ministrui išmokama vieno jo vidutinio
+mėnesinio darbo užmokesčio dydžio išeitinė pašalpa, o dirbusiems Vyriausybėje
+(įskaitant ir ankstesniąsias Vyriausybes) be pertraukos ilgiau kaip vienerius
+metus išmokama dviejų vidutinių mėnesinių darbo užmokesčių dydžio išeitinė
+pašalpa.
 
 Ministro Pirmininko  ar ministro, kurie žuvo eidami tarnybą,
 šeimai
@@ -408,13 +410,11 @@ tarnybinio
 atlyginimo   dydžio  kompensacija   atsižvelgiant   į
 sužalojimų
 sunkumo laipsnį.
-
-Šio   straipsnio   antrojoje   dalyje  numatytos  socialinės
-garantijos
-netaikomos    asmenims,    atsistatydinusiems   dėl
-pareikšto
-nepasitikėjimo šio įstatymo  11  straipsnio  nustatyta
-tvarka.
+     Šio straipsnio 2 dalyje
+numatytos socialinės garantijos netaikomos asmenims, atsistatydinusiems dėl
+jiems pareikšto nepasitikėjimo šio įstatymo 11 straipsnio nustatyta tvarka,
+taip pat dėl to, kad šie asmenys paskirti arba išrinkti į kitas pareigas
+valstybės įstaigoje, organizacijoje, valstybės ar savivaldybės įmonėje.
 
 Lėšos socialinėms garantijoms mokamos iš valstybės biudžeto.
 
@@ -424,6 +424,8 @@ Straipsnio
 pakeitimai:
 Nr.
 I-1624, 96.11.19, Žin., 1996, Nr.115-2667(96.11.29)
+Nr.
+VIII-25, 96.12.05, Žin., 1996, Nr.121-2850 (96.12.14)
 
 14 straipsnis. Draudimas Ministrui Pirmininkui ir
 
@@ -436,8 +438,8 @@ darbine veikla
 Ministras Pirmininkas  ir ministrai negali užimti jokių kitų
 renkamų
 ar  skiriamų pareigų, išskyrus Seimo nario pareigas, taip
-pat dirbti
-verslo, komercijos  ar kitokiose privačiose įstaigose
+pat
+dirbti  verslo, komercijos  ar kitokiose privačiose įstaigose
 ar
 įmonėse,  taip  pat  gauti  kitokį  atlyginimą,  išskyrus  jam
 nustatytą
@@ -463,7 +465,7 @@ SU SEIMU IR RESPUBLIKOS PREZIDENTU
 
 15 straipsnis. Lietuvos Respublikos Vyriausybės teisė
 
-  teikti siūlymą dėl pirmalaikių Seimo
+teikti siūlymą dėl pirmalaikių Seimo
 
 rinkimų
 
@@ -475,7 +477,7 @@ Seimas pareiškia tiesioginį nepasitikėjimą Vyriausybe.
 
 16 straipsnis. Lietuvos Respublikos Vyriausybės teisė
 
-paskelbti Respublikos Prezidento rinkimus
+        paskelbti Respublikos Prezidento rinkimus
 
 Lietuvos Respublikos  Konstitucijos 89  straipsnio pirmojoje
 dalyje
@@ -483,16 +485,20 @@ numatytais   atvejais  Seimui   negalint  susirinkti   ir
 paskelbti
 Respublikos   Prezidento  rinkimų,   rinkimus  skelbia
 Vyriausybė.
+     Šio nutarimo vykdymas
+pavedamas Vyriausiajai rinkimų komisijai.
 
-Šio  nutarimo   vykdymas  pavedamas  Respublikos  Prezidento
-rinkimų
-komisijai.
+Straipsnio
+pakeitimai:
+Nr.
+VIII-25, 96.12.05, Žin., 1996, Nr.121-2850 (96.12.14)
 
 17 straipsnis. Ministro Pirmininko ir ministrų
 
 dalyvavimas Seimo darbe
 
-Ministras Pirmininkas  ir ministrai turi teisę Seimo statuto
+     Ministras
+Pirmininkas  ir ministrai turi teisę Seimo statuto
 nustatyta
 tvarka  dalyvauti  Seimo,  jo  komitetų,  komisijų  bei
 frakcijų
@@ -612,8 +618,8 @@ administraciniuose vienetuose;
 12)  siūlo   įstatymo  numatytais   atvejais  Seimui  įvesti
 tiesioginį
 valdymą savivaldybės teritorijoje;
-
-13)  vykdo   kitas  pareigas,   kurias  Vyriausybei   paveda
+     13)
+vykdo   kitas  pareigas,   kurias  Vyriausybei   paveda
 Konstitucija,
 šis ir kiti įstatymai;
 
@@ -710,8 +716,8 @@ pačius
 įstatymo  9 straipsnyje  ir 23  straipsnio 1  ir 2  punktuose
 numatytus
 įgaliojimus.
-
-Ministras,  einantis   Ministro   Pirmininko   pareigas   ar
+     Ministras,
+einantis   Ministro   Pirmininko   pareigas   ar
 pavaduojantis
 Ministrą   Pirmininką,  dokumentuose  nurodo  savo
 pareigas
@@ -823,8 +829,8 @@ Aplinkos apsaugos ministerija;
 Ekonomikos ministerija;
 
 Energetikos ministerija;
-
-Finansų ministerija;
+     Finansų
+ministerija;
 
 Krašto apsaugos ministerija;
 
@@ -851,8 +857,8 @@ Teisingumo ministerija;
 Užsienio reikalų ministerija;
 
 Valdymo reformų ir savivaldybių reikalų ministerija;
-
-Vidaus reikalų ministerija;
+     Vidaus
+reikalų ministerija;
 
 Žemės ūkio ministerija.
 
@@ -862,7 +868,7 @@ Respublikos Seimas, priimdamas įstatymą.
 
 28 straipsnis. Lietuvos Respublikos ministerijų
 
-   uždaviniai, funkcijos ir teisės
+uždaviniai, funkcijos ir teisės
 
 Ministerijos  sprendžia   jų  kompetencijai   priklausančius
 klausimus,
@@ -924,8 +930,8 @@ kolegijos
 posėdžius  gali būti  kviečiami ir  kitų ministerijų ir
 valstybinių
 institucijų atstovai bei mokslininkai, šiems sutikus.
-     Kolegijos
-narių  skaičių nustato  ir jos  personalinę sudėtį
+
+Kolegijos narių  skaičių nustato  ir jos  personalinę sudėtį
 tvirtina
 ministras.
 
@@ -980,7 +986,7 @@ jie vykdomi.
 
 33 straipsnis. Lietuvos Respublikos Vyriausybės vykdoma
 
-ministerijų ir kitų Vyriausybės įstaigų
+              ministerijų ir kitų Vyriausybės įstaigų
 
 kontrolė ir jų teisės aktų įsigaliojimo
 
@@ -1165,7 +1171,8 @@ X skirsnis
 
 LIETUVOS RESPUBLIKOS VYRIAUSYBĖS KANCELIARIJA
 
-41 straipsnis. Lietuvos Respublikos Vyriausybės
+     41
+straipsnis. Lietuvos Respublikos Vyriausybės
 
 kanceliarija
 
