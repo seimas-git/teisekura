@@ -169,4 +169,4 @@ Vyriausybės įgaliotų asmenų ir savivaldybių ginčus dėl dalies valstybės 
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
