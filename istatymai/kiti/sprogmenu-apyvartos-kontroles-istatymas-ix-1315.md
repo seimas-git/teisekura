@@ -467,7 +467,7 @@ Asmenys, pažeidę sprogmenų apyvartos, jos kontrolės tvarką, atsako įstatym
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Lietuvos Respublikos
 2003 m. sausio 28 d.
