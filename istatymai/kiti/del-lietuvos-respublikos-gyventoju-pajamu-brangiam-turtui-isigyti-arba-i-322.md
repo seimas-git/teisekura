@@ -1,97 +1,410 @@
-LIETUVOS RESPUBLIKOS
-Į S T A T Y M A S
-DĖL LIETUVOS RESPUBLIKOS GYVENTOJŲ PAJAMŲ BRANGIAM TURTUI ĮSIGYTI ARBA KITŲ ĮSIGYTŲ BEI PERLEIDŽIAMŲ LĖŠŲ DEKLARAVIMO
+Redaguota:1995 05 26
 
-1993 m. gruodžio 9 d. Nr. I-322
+Redaguota:1995 05 26
+g
+Pakeitimai:
+
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
+DĖL LIETUVOS
+RESPUBLIKOS ĮSTATYMO "DĖL BRANGŲ TURTĄ
+ĮSIGIJUSIŲ ARBA
+ĮSIGYJANČIŲ LIETUVOS RESPUBLIKOS
+GYVENTOJŲ PAJAMŲ
+DEKLARAVIMO" PAKEITIMO IR PAPILDYMO
+
+LIETUVOS RESPUBLIKOS
+
+ĮSTATYMAS
+
+1993 m. gruodžio 9 d. Nr.I-322
+
 Vilnius
 
-1 straipsnis.
+          DĖL BRANGŲ
+TURTĄ ĮSIGIJUSIŲ ARBA ĮSIGYJANČIŲ
 
-Šis įstatymas reglamentuoja Lietuvos Respublikos gyventojų, po 1990 m. kovo 11 d. visais būdais įsigijusių arba įsigyjančių brangų turtą, pajamų deklaravimą.
+        LIETUVOS RESPUBLIKOS
+GYVENTOJŲ PAJAMŲ DEKLARAVIMO
 
-2 straipsnis.
+      1 straipsnis.
+Šis  įstatymas   reglamentuoja   Lietuvos
+Respublikos
+gyventojų,  nuo 1994  m. birželio  1 d. visais būdais
+įsigyjančių
+(įsigijusių)  brangų  turtą  arba  įsigyjančių  arba
+perleidžiančių
+pinigines   lėšas,  pajamų  deklaravimą.  Pajamos
+pagrindžiamos
+įstatymų  reikalaujama forma  sudarytais sandoriais
+arba juridinę  galią
+turinčiais  dokumentais. Prie užsienio kalba
+parašytų
+dokumentų   turi   būti   pridėtas   notarine   tvarka
+patvirtintas jų vertimas
+į lietuvių kalbą.
 
-Deklaruojamas brangus turtas – tai iš karto ar dalimis įsigyjamas (įsigytas) turtas, kurio visa įsigijimo rinkos kaina, taip pat kitų lėšų suma ne mažesnės kaip 15000 litų.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-3 straipsnis.
+     2 straipsnis.
+Brangiu turtu laikomas ne mažesnės kaip 30000
+litų  vertės
+įsigijimo  rinkos  kaina  iš  karto  arba  dalimis
+įsigyjamas
+(įsigytas)  turtas, taip pat įsigytų ar perleistų kitų
+lėšų (įskaitant
+paskolas) ne mažesnė kaip 30000 litų suma.
 
-Lietuvos Respublikos gyventojų pajamos, atsižvelgiant į šio įstatymo 2 straipsnio nuostatą, deklaruojamos, kai:
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-1) registruojamas Lietuvos Respublikos Vyriausybės nustatyta tvarka privalomas registruoti turtas, įskaitant ir pačių pasistatytus pastatus bei statinius;
+     3
+straipsnis.   Lietuvos  Respublikos   gyventojų  pajamos,
+atsižvelgiant į šio
+įstatymo 2 straipsnio nuostatą, deklaruojamos
+kiekvienu atveju,
+kai:
+     1)
+registruojamas   Lietuvos   Respublikos   įstatymų   ir
+Vyriausybės
+nustatyta   tvarka  privalomas  registruoti  turtas,
+įskaitant ir pačių
+pasistatytus pastatus bei statinius;
+     2) įsigyjami
+vertybiniai popieriai;
+     3)  sumokami
+pajai  ar  kitos  įmokos  įmonėms,  įstaigoms,
+organizacijoms bei
+bendrijoms,  išskyrus  įmokas  registruojamam
+turtui įsigyti;
+     4)
+investuojamos lėšos į įmones bei kitus ūkio subjektus;
+     5) grąžinamos
+paskolos kredito ir kitoms įstaigoms, įmonėms
+ar organizacijoms
+bei kitiems juridiniams bei fiziniams asmenims;
+     6) dovanojamos
+juridiniams ar  fiziniams asmenims piniginės
+lėšos arba
+suteikiamos paskolos  (įskaitant terminuotus indėlius
+kredito įstaigoms).
+     Šiame
+straipsnyje   nurodyto  turto   arba  lėšų  įsigijimo
+(perleidimo)
+pajamos  taip pat  deklaruojamos,  kai  įsigyto  per
+metus turto
+įsigijimo rinkos kaina arba bendra šio straipsnio 2-6
+punktuose išvardytų
+lėšų suma viršijo 30000 litų per metus. Šiais
+atvejais pajamos
+deklaruojamos pasibaigus  kalendoriniams metams
+iki kitų metų
+balandžio 1 dienos.
 
-2) įsigyjami vertybiniai popieriai;
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-3) sumokami pajai ar kitos įmokos kooperatyvams, žemės ūkio bendrovėms, ūkinėms ir kitokioms bendrijoms;
+     4 straipsnis.
+Pajamų deklaracija pateikiama jas deklaruojančio
+asmens  nuolatinės
+gyvenamosios  vietos  valstybinei  mokesčių
+inspekcijai.
+      Kai valstybinė
+mokesčių inspekcija turi pagrindo įtarti, kad
+pajamos yra
+neteisėtos, apie  tai praneša pajamas deklaruojančio
+asmens gyvenamosios
+vietos policijos komisariatui.
 
-4) investuojamos lėšos į įmones bei kitus ūkio subjektus;
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-5) grąžinamos kredito ir kitoms įstaigoms bei kitiems ūkio subjektams paskolos, jeigu jų visa suma ne mažesnė už 2 straipsnyje nurodytąją;
+     5 straipsnis.
+Valstybinė mokesčių  inspekcija, gavusi  šio
+įstatymo  3
+straipsnio  pirmojoje  dalyje  numatytais  atvejais
+Vyriausybės
+nustatyta  tvarka  užpildytą  pajamų  deklaraciją  ir
+įsitikinusi, kad
+joje nurodytos pajamos yra apmokestintos, o tam
+tikrais atvejais  -
+laikinuosius pinigus-talonus keičiant į litus
+-   Vyriausybės
+nustatyta   tvarka   piniginės   pajamos   buvo
+deklaruotos, per  5
+darbo  dienas išduoda  pajamas  deklaravusiam
+asmeniui pažymą apie
+pajamų deklaravimą.
+     Jei pajamų
+deklaracijoje nurodomos iki lito įvedimo turėtos
+piniginės pajamos,
+o  keičiant  laikinuosius  pinigus-talonus  į
+litus, jos nebuvo
+deklaruotos, atsižvelgiama tik į sutuoktinių ir
+jų  nepilnamečių
+vaikų  nuo   16  metų  turėtų  grynųjų  pinigų
+Vyriausybės
+nustatytą nedeklaruotiną dydį.
+     Grynųjų
+pinigų     konvertuojama    valiuta    įsigijimas
+pagrindžiamas šio
+įstatymo nustatyta  tvarka ir  Lietuvos banko,
+vadovaujantis
+Lietuvos  Respublikos Aukščiausiosios  Tarybos 1991
+m. kovo  21 d.
+nutarimu Nr.I-1160,  nustatyta  tvarka,  išskyrus
+atvejus, kai ši
+valiuta buvo gauta oficialiai.
+     Nustačius, kad
+deklaruotos pajamos nebuvo apmokestintos arba
+jos nepagrįstos
+įstatymų reikalaujama forma sudarytais sandoriais
+ar juridinę galią
+turinčiais dokumentais, o keičiant laikinuosius
+pinigus-talonus į
+litus, Vyriausybės  nustatyta tvarka piniginės
+pajamos nebuvo
+deklaruotos, jos  (išskyrus nedeklaruotiną  dydį)
+apmokestinamos
+taikant 20 procentų pajamų mokesčio tarifą. Pajamų
+mokestis  turi
+būti  sumokėtas  per  10  dienų  nuo  valstybinės
+mokesčių
+inspekcijos  pranešimo apie apskaičiuotą mokestį dienos.
+Jeigu  mokestis
+nesumokėtas,  pažyma  apie  pajamų  deklaravimą
+neišduodama.
+Nesumokėtas  mokestis išieškomas  įstatymų nustatyta
+tvarka.
 
-6) suteikiamos kitiems juridiniams ar fiziniams asmenims paskolos, kurių visa suma ne mažesnė už 2 straipsnyje nurodytąją.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-4 straipsnis.
+     6 straipsnis.
+Neteko galios
 
-Pajamų deklaracija pateikiama jas deklaruojančio asmens gyvenamosios vietos valstybinei mokesčių inspekcijai.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-Kai valstybinė mokesčių inspekcija turi pagrindo įtarti, kad pajamos yra neteisėtos, apie tai praneša pajamas deklaruojančio asmens gyvenamosios vietos policijos komisariatui.
+     7
+straipsnis.   Valstybinės  mokesčių   inspekcijos  pajamų
+deklaracijų
+duomenis  naudoja  tik  apmokestinimo  reikalams  ir
+neturi teisės  jų skelbti,
+išskyrus šio įstatymo 4 ir 11 straipsniuose
+ir kituose
+įstatymuose numatytais atvejais.
 
-5 straipsnis.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-Valstybinė mokesčių inspekcija, gavusi pajamų deklaraciją, per 3 darbo dienas išduoda pajamas deklaravusiam asmeniui pažymą apie pajamų deklaravimą.
+     8 straipsnis.
+Nepateikus valstybinės  mokesčių  inspekcijos
+pažymos apie  pajamų
+deklaravimą,  draudžiama registruoti  turtą,
+parduoti
+vertybinius    popierius,   priimti   pajus,   priimti
+suteikiamas paskolas
+(įskaitant terminuotus indėlius), investuojamas
+lėšas ar kitas
+įmokas, kurių įsigijimo rinkos kaina ar  lėšų suma
+ne mažesnė už 2
+straipsnyje nurodytąją.
+     Už šios tvarkos
+pažeidimą asmenys, taip pat pareigūnai atsako
+įstatymų nustatyta
+tvarka.
 
-6 straipsnis.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-Valstybinė mokesčių inspekcija, gavusi pajamų deklaraciją, per 3 mėnesius nuo jos gavimo dienos patikrina deklaruotų pajamų apmokestinimą jų gavimo metu galiojusio pajamų mokesčio įstatymo nustatyta tvarka ir papildomai apskaičiuotas pajamų mokesčio sumas išieško į biudžetą.
+     9 straipsnis.
+Pajamų deklaraciją  pateikęs asmuo  atsako už
+joje pateiktų
+duomenų teisingumą.
+     Asmuo,
+nepateikęs  deklaracijos,  neteisingai  nurodęs  joje
+duomenis, taip  pat
+neteisėtai  gavęs pajamų, baudžiamas įstatymų
+nustatyta tvarka.
 
-Valstybinės mokesčių inspekcijos teikimu deklaruojamų pajamų, kurios turėjo būti apmokestintos ne pajamų deklaracijos pateikimo vietoje, apmokestinimą patikrina tų pajamų gavimo vietos valstybinė mokesčių inspekcija.
+      10
+straipsnis.   Valstybinės    mokesčių    inspekcijos
+kontroliuoja,  kaip
+įmonės,  įstaigos,  organizacijos  bei  kiti
+juridiniai ar
+fiziniai asmenys,  registruojantys  brangų  turtą,
+parduodantys
+vertybinius  popierius, taip  pat priimantys  pajus,
+suteikiamas
+paskolas    (įskaitant    terminuotus    indėlius),
+investuojamas
+lėšas  ar  kitas  įmokas,  vykdo  šio  įstatymo  8
+straipsnio
+reikalavimus,  taip pat  tikrina šių institucijų pagal
+šio įstatymo 12-2
+straipsnį pateiktus duomenis."
 
-7 straipsnis.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-Valstybinės mokesčių inspekcijos pajamų deklaracijų duomenis naudoja tik apmokestinimo reikalams ir neturi teisės jų skelbti, išskyrus šio įstatymo 4 straipsnyje ir kituose įstatymuose numatytais atvejais.
+      11
+straipsnis.  Nustačius,  kad  šiame  įstatyme  įvardytas
+registruojamas
+brangus  turtas įsigytas  nedeklaravus pajamų, per
+teismą šio turto
+registravimas panaikinamas."
 
-8 straipsnis.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-Nepateikus valstybinės mokesčių inspekcijos pažymos apie pajamų deklaravimą, draudžiama registruoti turtą, parduoti vertybinius popierius, priimti pajus, priimti suteikiamas paskolas, investuojamas lėšas ar kitas įmokas, kurių įsigijimo rinkos kaina ar lėšų suma ne mažesnė už 2 straipsnyje nurodytąją.
+     12
+straipsnis.    Valstybės    kontrolės    departamentas
+kontroliuoja, kaip
+valstybinės mokesčių  inspekcijos  vykdo  šio
+įstatymo pavestas
+funkcijas.
 
-Už šios tvarkos pažeidimą baudžiama įstatymų nustatyta tvarka.
+      12-1
+straipsnis.  Įmonės, įstaigos,  organizacijos bei kiti
+juridiniai  ar
+fiziniai  asmenys  privalo  suteikti  gyventojams
+duomenis (raštu)
+apie jų tose institucijose ar iš fizinių asmenų
+gautas  arba
+deklaruotas  valstybinėms   mokesčių  inspekcijoms
+pajamas ir sumokėtus
+mokesčius.
 
-9 straipsnis.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-Pajamų deklaraciją pateikęs asmuo atsako už joje pateiktų duomenų teisingumą.
+     12-2
+straipsnis.  Įmonės, įstaigos,  organizacijos bei  kiti
+juridiniai ar
+fiziniai asmenys  apie šio  įstatymo 3 straipsnyje
+numatytus veiksmus,
+atliktus po  1994 m.  birželio 1 d., praneša
+valstybinėms
+mokesčių  inspekcijoms  metams  pasibaigus,  bet  ne
+vėliau kaip kitų
+metų balandžio 1 dieną.
+     Šie duomenys
+valstybinėms mokesčių  inspekcijoms pateikiami
+Vyriausybės
+nustatyta tvarka ir forma.
+     Už 12-1 ir 12-2
+straipsniuose nustatytos tvarkos nesilaikymą
+asmenys, taip pat
+pareigūnai atsako įstatymų nustatyta tvarka.
 
-Asmuo, nepateikęs deklaracijos, neteisingai nurodęs joje duomenis, taip pat neteisėtai gavęs pajamų, baudžiamas įstatymų nustatyta tvarka.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-10 straipsnis.
-
-Valstybinės mokesčių inspekcijos kontroliuoja, kaip įstaigos, įmonės bei kiti ūkio subjektai, registruojantys deklaruojamą brangų turtą, parduodantys vertybinius popierius, taip pat priimantys pajus, suteikiamas paskolas, investuojamas lėšas bei kitas įmokas, vykdo šio įstatymo 8 straipsnio reikalavimus.
-
-11 straipsnis.
-
-Nustačius, kad šiame įstatyme įvardintas registruojamas brangus turtas įsigytas nedeklaravus pajamų, kad pajamų deklaracijos duomenys yra neteisingi arba pajamos gautos neteisėtai, per teismą šio turto registravimas panaikinamas.
-
-12 straipsnis.
-
-Valstybės kontrolės departamentas kontroliuoja, kaip valstybinės mokesčių inspekcijos vykdo šio įstatymo pavestas funkcijas.
-
-13 straipsnis.
-
+     13 straipsnis.
 Baigiamosios nuostatos:
+     Šis įstatymas
+įsigalioja nuo 1994 m. birželio 1 dienos.
+     Lietuvos
+Respublikos  Vyriausybė iki  1994  m.  balandžio  1
+dienos:
+     1)  parengia
+brangų  turtą   įsigijusių  arba  įsigyjančių
+Lietuvos
+Respublikos  gyventojų  pajamų  deklaravimo  tvarką  bei
+pajamų deklaracijos
+ir išduodamos pažymos apie pajamų deklaravimą
+formas;
+     2) parengia
+privalomo registruoti turto sąrašą bei šio turto
+įvertinimo metodiką;
+     3) pateikia
+pasiūlymus dėl galiojančių Lietuvos Respublikos
+įstatymų ir  kitų
+norminių  aktų pakeitimų  bei papildymų, būtinų
+šiam įstatymui
+įgyvendinti;
+     4) nustato šio
+įstatymo 2 straipsnyje nurodytos deklaruojamo
+brangaus turto
+įsigijimo kainos dydį atskirais laikotarpiais nuo
+1990 m.  kovo 11  d.
+iki  šio  įstatymo  įsigaliojimo  dienos  ir
+indeksuoja jį,
+atsižvelgdama į  vartojimo kainų  pasikeitimus po
+įstatymo
+įsigaliojimo.
+      Pasiūlyti
+Lietuvos  Respublikos  Vyriausybei  iki  1995  m.
+rugpjūčio  1  d.
+atitinkamai  pakeisti  priimtus  šiuo  klausimu
+norminius aktus,
+taip pat  pateikti norminių  aktų,  būtinų  šio
+įstatymo pakeitimams
+bei papildymams įgyvendinti, projektus.
 
-Šis įstatymas įsigalioja nuo 1994 m. birželio 1 dienos.
+Pakeitimai:
+Lietuvos Respublikos
+1995 05 11
+įstatymas Nr.1-890
+Žin., 1995, Nr.
+1-890
 
-Pajamų, už kurias buvo įsigytas turtas po 1990 m. kovo 11 d. ir iki 1994 m. birželio 1 d., deklaracijos pateikiamos iki 1994 m. spalio 1 dienos. Šiuo atveju iki 1994 m. spalio 1 d. šio įstatymo 11 straipsnio nuostatos netaikomos.
+     Skelbiu šį
+Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Lietuvos Respublikos Vyriausybė iki 1994 m. balandžio 1 dienos:
-
-1) parengia brangų turtą įsigijusių arba įsigyjančių Lietuvos Respublikos gyventojų pajamų deklaravimo tvarką bei pajamų deklaracijos ir išduodamos pažymos apie pajamų deklaravimą formas;
-
-2) parengia privalomo registruoti turto sąrašą bei šio turto įvertinimo metodiką;
-
-3) pateikia pasiūlymus dėl galiojančių Lietuvos Respublikos įstatymų ir kitų norminių aktų pakeitimų bei papildymų, būtinų šiam įstatymui įgyvendinti;
-
-4) nustato šio įstatymo 2 straipsnyje nurodytos deklaruojamo brangaus turto įsigijimo kainos dydį atskirais laikotarpiais nuo 1990 m. kovo 11 d. iki šio įstatymo įsigaliojimo dienos ir indeksuoja jį, atsižvelgdama į vartojimo kainų pasikeitimus po įstatymo įsigaliojimo.
-
-Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
-
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
-______________
+RESPUBLIKOS PREZIDENTAS
+ALGIRDAS BRAZAUSKAS
+_
