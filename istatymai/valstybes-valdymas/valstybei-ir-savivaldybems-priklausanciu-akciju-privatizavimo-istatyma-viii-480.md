@@ -373,6 +373,10 @@ Straipsnio dalies pakeitimai:
 
 4. Informaciniai leidiniai apie tiesioginių derybų būdu parduodamus akcinių ir uždarųjų akcinių bendrovių akcijų paketus yra rengiami Turto fondo nustatyta tvarka. Šiems informaciniams leidiniams Vertybinių popierių viešosios apyvartos įstatymo reikalavimai netaikomi.
 
+5. Tiesioginių derybų būdu gali būti privatizuojami valstybei ar savivaldybei nuosavybės teise priklausantys pastatai ar patalpos, į kuriuos buvo investuota privataus kapitalo, ir tenkinamos sąlygos, nustatytos Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 20 straipsnio 5 dalyje. Privatizuojant tokį turtą, Vyriausybės nustatyta tvarka tiesioginės derybos gali būti vykdomos su vienu pirkėju, investavusiu privatų kapitalą.
+Papildyta straipsnio dalimi:
+[Nr. VIII-1888](../../pakeitimai/2000/VIII-1888.md), 2000-07-20, Žin., 2000, Nr. 66-1986 (2000-08-04), i. k. 1001010ISTAIII-1888
+
 18 straipsnis.       Valstybės ar savivaldybės kontrolės perdavimas valstybės ar savivaldybės kontroliuojamoje įmonėje
 
 1. Kontrolės perdavimas valstybės ar savivaldybės kontroliuojamoje įmonėje – konvertuojamų obligacijų arba naujų akcijų emisija iš papildomų įnašų, dėl kurios valstybės ar savivaldybės dalis įmonės įstatiniame kapitale sumažėja ar gali sumažėti atitinkamai peržengdama 2/3, 1/2 ar 1/3 akcijų, suteikiančių balso teisę visuotiniame akcininkų susirinkime, ribą.
@@ -385,7 +389,14 @@ Straipsnio dalies pakeitimai:
 
 1. Nuoma su išsipirkimu – viešas privatizavimo būdas, kai potencialus pirkėjas, pasirašęs privatizavimo sandorį ir perėmęs privatizavimo objektą – ilgalaikį materialųjį turtą, įgyja teisę jį valdyti ir naudoti. Nuosavybės teisę į privatizavimo objektą potencialus pirkėjas įgyja tik visiškai apmokėjęs už šį objektą ir įvykdęs kitas privatizavimo objekto įsigijimo sąlygas, nustatytas privatizavimo sandoryje. Šio straipsnio nuostatos netaikomos tiems fiziniams ir juridiniams asmenims, kurie valstybės ar savivaldybės turtą išsinuomojo ne pagal šį įstatymą.
 
-2. Nuoma su išsipirkimu gali būti taikoma privatizuoti ilgalaikį materialųjį turtą, kurio pagal šį įstatymą nepavyko privatizuoti viešame aukcione. Nuomos su išsipirkimu vertinimo kriterijus yra nuomos kaina, diskontuota nuomos su išsipirkimu konkurso rengimo dieną.
+2. Nuoma su išsipirkimu gali būti taikoma privatizuoti:
+
+1) ilgalaikį materialųjį turtą, kurio pagal šį įstatymą nepavyko privatizuoti viešame aukcione. Nuomos su išsipirkimu vertinimo kriterijus yra nuomos kaina, diskontuota nuomos su išsipirkimu konkurso rengimo dieną;
+
+2) valstybei ar savivaldybei nuosavybės teise priklausančius pastatus ar patalpas, į kurias buvo investuota privataus kapitalo, ir yra tenkinamos sąlygos, nustatytos Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 20 straipsnio 5 dalyje. Privatizuojant tokį turtą nuomos su išsipirkimu būdu, Vyriausybės nustatyta tvarka derybos gali būti vykdomos su vienu nuomininku (pirkėju), investavusiu privatų kapitalą. Tokiais atvejais nuomos su išsipirkimu vertinimo kriterijus yra nuomos kaina, diskontuota nuomos su išsipirkimu sutarties pasirašymo dieną.
+
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1888](../../pakeitimai/2000/VIII-1888.md), 2000-07-20, Žin., 2000, Nr. 66-1986 (2000-08-04), i. k. 1001010ISTAIII-1888
 
 3. Įvertinus ilgalaikio materialiojo turto amortizacijos trukmę, objekto privatizavimo programoje turi būti nustatyti maksimalūs šio turto nuomos su išsipirkimu terminai – ne ilgesni kaip 10 metų.
 
@@ -592,3 +603,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1614](../../pakeitimai/2000/VIII-1614.md), 2000-04-11, Žin., 2000, Nr. 33-923 (2000-04-21), i. k. 1001010ISTAIII-1614
 Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 14 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1888](../../pakeitimai/2000/VIII-1888.md), 2000-07-20, Žin., 2000, Nr. 66-1986 (2000-08-04), i. k. 1001010ISTAIII-1888
+Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 17, 19 straipsnių papildymo ir pakeitimo įstatymas
