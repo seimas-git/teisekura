@@ -169,4 +169,4 @@ Vyriausybė iki 1999 m. rugsėjo 1d. parengia su šiuo įstatymu susijusių įst
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
