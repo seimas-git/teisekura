@@ -201,4 +201,4 @@ Nutraukus religinės bendruomenės, bendrijos ar centro veiklą, likęs turtas p
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
