@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1994, Nr. 102-2049, i. k. 0941010ISTA000I-722
+
 LIETUVOS RESPUBLIKOS VALSTYBĖS IR SAVIVALDYBĖS ĮMONIŲ Į S T A T Y M A S
 
 1994 m. gruodžio 21 d. Nr. I-722
@@ -396,7 +398,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 22 straipsnis
 
-1. Valstybinės įmonės, kurios įrašytos į Lietuvos Respublikos Seimo patvirtintą įmonių, kurių nenumatoma iki 2000 metų nei akcionuoti, nei privatizuoti, sąrašą, turi pataisyti savo įstatus pagal šį įstatymą ir įregistruoti juos per 3 mėnesius nuo šio įstatymo įsigaliojimo Įmonių rejestro įstatymo nustatyta tvarka. Šių įmonių įstatai iki jų perregistravimo galioja tiek, kiek jie neprieštarauja šiam įstatymui.
+1. Valstybinės įmonės, kurios įrašytos į Lietuvos Respublikos Seimo patvirtintą įmonių, kurių nenumatoma iki 2000 metų nei akcionuoti, nei privatizuoti, sąrašą, turi pataisyti savo įstatus pagal šį įstatymą ir įregistruoti juos per 6 mėnesius nuo šio įstatymo įsigaliojimo Įmonių rejestro įstatymo nustatyta tvarka. Šių įmonių įstatai iki jų perregistravimo galioja tiek, kiek jie neprieštarauja šiam įstatymui.
+Straipsnio dalies pakeitimai:
+[Nr. I-866](../../pakeitimai/1995/I-866.md), 1995-04-27, Žin., 1995, Nr. 36-888 (1995-05-03), i. k. 0951010ISTA000I-866
 
 2. Įmonių, kurios priklauso savivaldybių reguliavimo sričiai, steigėjo funkcijas, nustatytas šio įstatymo, iki įmonės bus perduotos savivaldybių nuosavybėn, atlieka atitinkamos savivaldybės taryba.
 
@@ -407,3 +411,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-866](../../pakeitimai/1995/I-866.md), 1995-04-27, Žin., 1995, Nr. 36-888 (1995-05-03), i. k. 0951010ISTA000I-866
+Dėl Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo pakeitimo
