@@ -1,6 +1,6 @@
-@D1=19941221;D2=19960604;D3=19960624
+@D1=19941221;D2=19960702;D3=19960903
 
-@D1=19941221;D2=19960604;D3=19960624
+@D1=19941221;D2=19960702;D3=19960903
 Pakeitimai:
  1.
  Parlamentas,
@@ -39,6 +39,16 @@ RESPUBLIKOS KOMERCINIŲ BANKŲ ĮSTATYMO 2, 6, 7, 10, 11, 14
  STRAIPSNIŲ
 PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
+ 5.
+ Parlamentas,
+Įstatymas
+{#19960702AA1417 ;}
+Nr. 1-1417, 96.07.02, Žin., 1996, Nr. 65-1535 (96.07.10)
+ LIETUVOS
+RESPUBLIKOS KOMERCINIŲ BANKŲ ĮSTATYMO 34 IR 40 STRAIPSNIŲ
+ PAKEITIMO IR PAPILDYMO
+ĮSTATYMAS
+
  *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
@@ -51,7 +61,8 @@ KOMERCINIŲ BANKŲ
 
 Vilnius
 
-I skyrius
+                            I
+skyrius
 
 BENDROJI DALIS
 
@@ -106,8 +117,8 @@ daugiau kaip 50 procentų balsų, arba akcinio
 kapitalo  dalį,
 suteikiančią  galimybę  kontroliuoti  šio  banko
 valdymą.
-     Banko  filialas
-(skyrius)  -  neturintis  juridinio  asmens
+     Banko
+filialas  (skyrius)  -  neturintis  juridinio  asmens
 teisių  Lietuvos
 Respublikoje  įregistruoto   banko   padalinys
 Lietuvos
@@ -131,8 +142,8 @@ operacijų ir  neužsiimantis kita komercine -
 licencija  - raštiškas Lietuvos banko leidimas bankui
 verstis  statute
 (įstatuose)  nurodyta   veikla  atliekant  šio
-įstatymo 25 straipsnyje
-nustatytas visas ar dalį operacijų.
+įstatymo 25
+straipsnyje nustatytas visas ar dalį operacijų.
      Akcijų paketas
 - fizinių  ar juridinių  asmenų ar jų grupės
 tiesiogiai ar  (ir)
@@ -148,8 +159,8 @@ akcijų  paketas,
 suteikiantis  jų  savininkams  ar  valdytojams
 galimybę
 kontroliuoti banko valdymą ir veiklą.
-     Tiesiogiai  įgytos
-ar  (ir)  valdomos  akcijos  -  akcinio
+     Tiesiogiai
+įgytos   ar  (ir)  valdomos  akcijos  -  akcinio
 kapitalo dalis,
 kurią akcininkas įsigijo ar (ir) valdo savo vardu
 ar yra perdavęs
@@ -280,8 +291,8 @@ licenciją, jeigu:
 dukterinio  banko  kontrolinį  akcijų  paketą
 įsigijo užsienio
 bankas;
-     2) steigiamo  dukterinio
-banko  pagrindinis kapitalas yra ne
+     2) steigiamo
+dukterinio banko  pagrindinis kapitalas yra ne
 mažesnis už Lietuvos
 banko nustatytą minimalų pagrindinį kapitalą
 ir visiškai
@@ -344,8 +355,8 @@ pateikiama:
 įregistruoti filialą (skyrių);
      2) filialo
 (skyriaus) steigimo dokumentai;
-     3)   banko   (steigėjo)
-statutas   (įstatai),   licencija,
+     3)   banko
+(steigėjo)   statutas   (įstatai),   licencija,
 registracijos
 pažymėjimas  ar  kiti  dokumentai,  patvirtinantys
 teisę verstis banko
@@ -383,8 +394,8 @@ užsienio    valstybės   įstatymai    nenumato   indėlių
 kompensavimo
 užsienio   valstybėse  esančių   filialų   (skyrių)
 indėlininkams;
-     3)  indėlių
-kompensavimo  sąlygos   yra  blogesnės,   negu
+     3)  indėlių   kompensavimo
+sąlygos   yra  blogesnės,   negu
 nustatyta Lietuvos
 Respublikos įstatymų.
      Užsienio
@@ -467,8 +478,8 @@ bankas
 neįregistruotas įstatymų nustatyta tvarka.
      Veikiančiai
 bendrovei,    kurios   visuotinis    akcininkų
-susirinkimas priėmė  sprendimą
-verstis  banko  veikla,  taikomos
+susirinkimas priėmė
+sprendimą  verstis  banko  veikla,  taikomos
 Lietuvos
 Respublikos  akcinių bendrovių  įstatymo  10  straipsnio
 pirmoji, šeštoji  -
@@ -483,8 +494,8 @@ rejestro įstatymo  nustatyta  tvarka,  bankas
 veiklą.  Banko statuto  (įstatų)  pakeitimai
 registruojami
 Lietuvos   Respublikos  įmonių  rejestro  įstatymo
-nustatyta tvarka, prieš
-tai gavus Lietuvos banko leidimą.
+nustatyta tvarka,
+prieš tai gavus Lietuvos banko leidimą.
 
      9 straipsnis.
 Banko filialų (skyrių) ir atstovybių steigimas
@@ -493,8 +504,8 @@ Banko filialų (skyrių) ir atstovybių steigimas
 (skyriai) ir atstovybės Lietuvos Respublikoje
 ir  užsienyje
 steigiami  gavus   Lietuvos  banko   leidimą   ir
-registruojami Lietuvos
-Respublikos  įstatymų  nustatyta  tvarka.
+registruojami
+Lietuvos  Respublikos  įstatymų  nustatyta  tvarka.
 Kiti  banko
 padaliniai  steigiami   banko  statute  (įstatuose)
 nustatyta  tvarka.
@@ -561,8 +572,8 @@ akcininkų sąrašas;
      7) dokumentai,
 patvirtinantys, jog yra apmokėtas pagrindinis
 kapitalas;
-     8)
-dokumentai   ir  informacija   apie  banko  steigėjų  ir
+     8)  dokumentai
+ir  informacija   apie  banko  steigėjų  ir
 akcininkų statusą,
 lėšų, naudojamų banko akcijoms įsigyti, kilmę,
 finansinę būklę,
@@ -577,8 +588,7 @@ naudosis bankas,
 atitinka Lietuvos banko nustatytus reikalavimus;
      10)
 dokumentas,  patvirtinantis žyminio  mokesčio  už  banko
-licenciją
-sumokėjimą.
+licenciją sumokėjimą.
      Veikianti
 bendrovė,  priėmusi  sprendimą  reorganizuotis  į
 banką, iki  banko
@@ -717,8 +727,8 @@ pakeitimai:
 {#19960604AA1358 ;}
 Nr. 1-1358, 96.06.04, Žin., 1996, Nr. 57-1337 (96.06.19)
 
-     12 straipsnis.
-Banko licencijos atšaukimas
+     12 straipsnis. Banko
+licencijos atšaukimas
 
      Banko
 licencija  netenka galios nuo tos dienos, kai Lietuvos
@@ -843,8 +853,8 @@ akcijas, dienos.
 mėnesių  nuo akcininkų  susirinkimo, priėmusio
 nutarimą padidinti
 banko akcinį kapitalą, banko statuto (įstatų)
-pakeitimai,
-susiję   su  akcinio   kapitalo  padidėjimu,  nebuvo
+pakeitimai,  susiję
+su  akcinio   kapitalo  padidėjimu,  nebuvo
 įregistruoti
 Lietuvos  Respublikos  įstatymų  nustatyta  tvarka,
 akcinis kapitalas
@@ -867,8 +877,8 @@ pasirašymo sutartyse
 nurodytų sąlygų ir terminų;
      3) lėšų už
 nupirktas akcijas kilmė yra legali.
-     Bankui draudžiama
-priimti skolininkui  priklausančias  šio
+     Bankui
+draudžiama  priimti skolininkui  priklausančias  šio
 banko akcijas už
 šiam bankui negrąžintą paskolą.
      Lėšos
@@ -1185,8 +1195,8 @@ neribojamas.
 valdybos  nariu  gali  būti  skiriamas  tik  veiksnus
 fizinis asmuo. Banko
 valdybos nariu negali būti skiriamas:
-     1) to paties banko
-tarybos narys;
+     1) to paties
+banko tarybos narys;
      2) asmuo,
 esantis  bet  kurio  kito  Lietuvos  Respublikoje
 įregistruoto banko
@@ -1211,8 +1221,8 @@ nariai dirba  banke
 ir  gauna pareiginį  atlyginimą,  kurį  jiems
 nustato banko
 taryba. Visuotinio akcininkų susirinkimo sprendimu
-banko valdybos  pirmininkui,
-jo pavaduotojams ir valdybos nariams
+banko valdybos
+pirmininkui, jo pavaduotojams ir valdybos nariams
 gali būti mokamos
 tantjemos.
      Banko valdybos
@@ -1241,8 +1251,8 @@ ir valdybos nutarimus.
 administracijos  pareigas ir įgalinimus nustato banko
 statutas (įstatai)
 ir banko valdybos patvirtintos taisyklės.
-     Banko
-administraciją  ir jos  vadovą į  darbą  priima  banko
+     Banko administraciją
+ir jos  vadovą į  darbą  priima  banko
 valdyba. Banko
 administracijos vadovas negali vykdyti vyriausiojo
 finansininko
@@ -1295,8 +1305,8 @@ pranešti  apie    patikrinimų  metu  nustatytus
 pažeidimus.
      Banko revizijų
 tarnyba  (revizorius)  atlieka  patikrinimus
-visuotinio
-akcininkų  susirinkimo,  banko  tarybos  ar  valdybos
+visuotinio  akcininkų
+susirinkimo,  banko  tarybos  ar  valdybos
 pavedimu.
 
      23 straipsnis.
@@ -1305,8 +1315,8 @@ Banko komitetai ir tarnybos
 turėti nuolat veikiančius paskolų komitetą ir
 vidaus audito
 tarnybą. Gali būti sudaromi ir kiti banko komitetai
-bei tarnybos.  Jų
-funkcijas,  sudarymo ir  veiklos tvarką nustato
+bei tarnybos.  Jų funkcijas,
+sudarymo ir  veiklos tvarką nustato
 Lietuvos banko
 teisės aktai ir banko statutas (įstatai).
 
@@ -1326,8 +1336,8 @@ pagrindinė buveinė;
 atliekamos operacijos;
      4) akcinio
 kapitalo nominali  vertė  ir  jo  sudėtis  pagal
-akcijų  klases,   akcijų
-savininkams  suteikiamas  teises  ir
+akcijų  klases,
+akcijų     savininkams  suteikiamas  teises  ir
 pareigas;
      5) kiti
 kapitalai;
@@ -1337,7 +1347,8 @@ už akcijas tvarka;
 perdavimo kitų asmenų nuosavybėn tvarka;
      8) vienos
 klasės ar rūšies akcijų keitimo į kitos klasės ar
-rūšies akcijas tvarka;
+rūšies akcijas
+tvarka;
      9) obligacijų
 išleidimo ir jų apyvartos tvarka;
      10) banko
@@ -1496,8 +1507,8 @@ valdo daugiau kaip
 dukterinių bankų bei įmonių tarybų ir valdybų
 nariai, revizoriai,
 administracijos ir  filialų (skyrių) vadovai
-bei jų  sutuoktiniai,
-tėvai ir vaikai arba įmonės, kuriose minėti
+bei jų
+sutuoktiniai, tėvai ir vaikai arba įmonės, kuriose minėti
 asmenys  tiesiogiai
 ar  (ir)  netiesiogiai  įsigijo  arba  valdo
 daugiau kaip 20
@@ -1541,8 +1552,8 @@ gali vienašališkai
 nutraukti  sutartį  arba  ją  pakeisti,  arba
 pareikalauti
 papildomos garantijos.
-     Bankams
-draudžiama  banko prievolių  pagal paskolų  sutartis
+     Bankams draudžiama
+banko prievolių  pagal paskolų  sutartis
 įvykdymui
 užtikrinti  priimti paties  banko ir su banku susijusių
 asmenų išleistus
@@ -1551,8 +1562,8 @@ sutartis.
 
      31 straipsnis.
 Paslapties saugojimas
-     Esantys   ir
-buvę   banko   tarybos,   valdybos   nariai,
+     Esantys   ir    buvę
+banko   tarybos,   valdybos   nariai,
 administracija
 bei   darbuotojai  privalo   laikyti   paslaptyje
 informaciją, gautą
@@ -1595,6 +1606,7 @@ KAPITALAI IR PELNO PASKIRSTYMAS
 
      33 straipsnis.
 Kapitalų rūšys
+
      Bankas turi
 pagrindinį ir papildomus kapitalus.
 
@@ -1602,108 +1614,140 @@ pagrindinį ir papildomus kapitalus.
 Banko pagrindinis kapitalas
 
      Banko
-pagrindinis kapitalas negali būti mažesnis už Lietuvos
-banko nustatytą
-minimalų pagrindinio kapitalo dydį.
+pagrindinis   kapitalas   negali  būti  mažesnis  už
+Lietuvos  banko
+nustatytą  minimalų  pagrindinio  kapitalo dydį,
+išskyrus šio
+straipsnio ketvirtojoje dalyje numatytą atvejį.
      Bankas,
-gavęs   išankstinį  Lietuvos  banko  leidimą,  gali
-sumažinti savo
-pagrindinį kapitalą  iki Lietuvos banko nustatyto
+gavęs  išankstinį  Lietuvos  banko  leidimą,  gali
+sumažinti  savo
+pagrindinį kapitalą iki Lietuvos banko nustatyto
 minimalaus
 pagrindinio kapitalo dydžio.
-     Banko atsargos
-kapitalas  formuojamas  iš  banko  akcininkų
-papildomų įnašų
-ar (ir)  atskaitymų  iš  banko  pelno.  Banko
-atsargos  kapitalo
-paskirtis  -   garantuoti  banko   finansinį
-stabilumą.
+     Banko
+atsargos  kapitalas  formuojamas  iš  banko akcininkų
+papildomų  įnašų
+ar(ir) atskaitymų iš banko pelno. Banko atsargos
+kapitalo paskirtis -
+garantuoti banko finansinį stabilumą.
      Banko  akcinis
-kapitalas turi  būti  sumažintas  visuotinio
-akcininkų
-susirinkimo  nutarimu, jeigu  banko metų  ir  ketvirčių
-finansinėse
-ataskaitose  nurodyti nuostoliai  siekia 75 procentus
-banko akcinio
-kapitalo nominalios vertės.
+kapitalas turi būti sumažintas nuostolių suma
+visuotinio
+akcininkų  susirinkimo  nutarimu,  jeigu  banko  metų
+ar(ir)  ketvirčių
+finansinėse  ataskaitose  nurodyti  nuostoliai
+siekia 75 procentus
+banko akcinio kapitalo nominalios vertės.
      Jeigu  banko
-metų  ir  ketvirčių  finansinėse  ataskaitose
-nurodyti nuostoliai
-siekia šio  straipsnio  ketvirtojoje  dalyje
-nustatytą dydį,
-banko valdyba  privalo per  tris dienas apie tai
-informuoti banko
-tarybą bei  Lietuvos banką  ir  per  45  dienas
-sušaukti neeilinį
-visuotinį banko akcininkų susirinkimą, kuriame,
-jeigu   reikia,
-pateikiama   nepriklausomo    audito   išvada.
+metų  ar(ir) ketvirčių finansinėse ataskaitose
+nurodyti
+nuostoliai  siekia  šio  straipsnio ketvirtojoje dalyje
+nustatytą  dydį,
+banko  valdyba privalo per tris dienas apie tai
+informuoti  banko
+tarybą  bei  Lietuvos  banką  ir per 45 dienas
+sušaukti
+neeilinį   visuotinį   banko   akcininkų  susirinkimą,
+kuriame,  jeigu
+reikia,  pateikiama nepriklausomo audito išvada.
 Susirinkimas
-sprendžia  akcinio  kapitalo  mažinimo  ir  tolesnės
+sprendžia  akcinio  kapitalo  mažinimo  ir tolesnės
 banko veiklos
 klausimus.
-     Jei visuotinis
-akcininkų susirinkimas  per nustatytą  laiką
+     Jeigu  banko
+metų  ar(ir) ketvirčių finansinėse ataskaitose
+nurodyti
+nuostoliai  yra lygūs banko akcinio kapitalo nominaliai
+vertei   arba   už
+ją   didesni,   visuotinis  banko  akcininkų
+susirinkimas
+privalo    sumažinti    banko   akcinį   kapitalą
+anuliuodamas
+turimas  savo akcijas nuostoliams padengti. Priėmus
+šį   sprendimą,
+Lietuvos  bankas  šio  įstatymo  39  straipsnio
+nustatyta tvarka
+skiria banko laikinąjį administratorių.
+     Jei
+visuotinis  akcininkų  susirinkimas per nustatytą laiką
 nesušaukiamas,
 neįvyksta   ar   nepritaria   akcinio   kapitalo
 sumažinimui
-nuostolių  suma,  Lietuvos  bankas  šio  įstatymo  39
-straipsnio nustatyta
-tvarka skiria laikinąjį administratorių.
-     Šiuo atveju
-laikinasis administratorius ne vėliau kaip per 7
-dienas nuo  jo
-paskyrimo turi kreiptis į teismą dėl banko akcinio
-kapitalo
-sumažinimo.  Kai  teismas  priima  sprendimą  sumažinti
-akcinį  kapitalą,
-laikinasis  administratorius  Lietuvos  banko
-pritarimu  priima
-sprendimą  banką  reorganizuoti  arba  pasiūlo
-Lietuvos bankui
-remiantis 45  straipsniu iškelti bankui bankroto
-bylą.
+nuostolių  suma,  Lietuvos  bankas  šio  įstatymo 39
+straipsnio
+nustatyta  tvarka  skiria  laikinąjį  administratorių
+arba kreipiasi į
+teismą dėl bankroto bylos iškėlimo bankui.
+     Šiuo  atveju
+laikinasis administratorius ne vėliau kaip per
+7  dienas  nuo  jo
+paskyrimo  turi  kreiptis  į teismą dėl banko
+akcinio   kapitalo
+sumažinimo.  Kai  teismas  priima  sprendimą
+sumažinti  akcinį
+kapitalą, laikinasis administratorius Lietuvos
+banko   pritarimu
+priima  sprendimą  banką  reorganizuoti  arba
+pasiūlo  Lietuvos
+bankui  remiantis 45 straipsniu iškelti bankui
+bankroto bylą.
      Šio
-straipsnio   ketvirtojoje,  penktojoje,  šeštojoje  ir
-septintojoje dalyse
-nustatyta tvarka  taikoma ir tuo atveju, jei
-šio straipsnio
-ketvirtojoje dalyje  nurodyto  dydžio  nuostolius
-nustato Lietuvos
-bankas ir apie tai praneša banko valdybai.
-     Apie
-šaukiamą   visuotinį  akcininkų   susirinkimą  ir   jo
-darbotvarkę ne  vėliau
-kaip  prieš  30  dienų  pranešama  visiems
-akcininkams.  Dėl
+straipsnio   ketvirtojoje,   penktojoje,   šeštojoje,
+septintojoje  ir
+aštuntojoje  dalyse nustatyta tvarka taikoma ir
+tuo  atveju,  jei
+šio  straipsnio  ketvirtojoje  dalyje nurodyto
+dydžio  nuostolius
+nustato  Lietuvos  bankas ir apie tai praneša
+banko valdybai.
+     Apie   šaukiamą
+visuotinį   akcininkų  susirinkimą  ir  jo
+darbotvarkę  ne
+vėliau  kaip  prieš  30  dienų pranešama visiems
+akcininkams.   Dėl
 akcinio  kapitalo  sumažinimo  bankų  statutų
 pakeitimai
-registruojami  Lietuvos Respublikos įstatymų nustatyta
-tvarka. Akcinis
-kapitalas laikomas  sumažintu  tik  įregistravus
+registruojami Lietuvos Respublikos įstatymų nustatyta
+tvarka.  Akcinis
+kapitalas  laikomas  sumažintu tik įregistravus
 statutų pakeitimus.
-     Kai bankai
-mažina akcinį  kapitalą šio straipsnio nustatyta
+     Jeigu  bankas
+yra nemokus, banko akcinis kapitalas gali būti
+didinamas
+papildomais  įnašais  už  viešai  platinamas  akcijas,
+kurių pasirašymo
+sutartyje nurodyta, kad bankas yra nemokus.
+     Šio
+straipsnio  vienuoliktojoje  dalyje  nustatyta  tvarka
+akcinis   kapitalas
+gali  būti  didinamas  tik  Lietuvos  bankui
+leidus, išskyrus
+atvejį, kai bankui iškelta bankroto byla.
+     Kai  bankai
+mažina akcinį kapitalą šio straipsnio nustatyta
 tvarka,
-netaikomos   Lietuvos  Respublikos   akcinių   bendrovių
-įstatymo 45
-straipsnio ketvirtoji, penktoji, šeštoji ir aštuntoji
-dalys.
+netaikomos   Lietuvos   Respublikos  akcinių  bendrovių
+įstatymo   45
+straipsnio   ketvirtoji,   penktoji,  šeštoji  ir
+aštuntoji dalys.
 
-Straipsnio
+ Straipsnio
 pakeitimai:
 {#95K\AA1165 ;} Nr.
 1-1165, 95.12.29, Žin., 1995, Nr. 107-2411 (95.12.30)
 {#96ATAA1218 ;} Nr.
 1-1218, 96.02.21, Žin., 1996, Nr. 19-495 (96.03.01)
+{#19960702AA1417 ;}
+Nr. 1-1417, 96.07.02, Žin., 1996, Nr. 65-1535 (96.07.10)
 
      35 straipsnis.
 Pelno paskirstymas
 
      Banko pelnas
 yra lėšos,  kurios lieka  iš banko  finansinių
-metų pajamų atskaičius
-tų metų banko išlaidas ir nuostolių sumas.
+metų pajamų
+atskaičius tų metų banko išlaidas ir nuostolių sumas.
      Banko
 finansiniai metai sutampa su kalendoriniais metais.
      Sprendime dėl
@@ -1838,8 +1882,8 @@ nenustatyta  kitaip. Apskundimas nesustabdo šio nutarimo
 vykdymo.
      Teismas
 nagrinėja,   ar  buvo  pagrindas  taikyti  poveikio
-priemonę ir  ar laikytasi
-jos taikymo  tvarkos.  Teismas  negali
+priemonę ir  ar
+laikytasi  jos taikymo  tvarkos.  Teismas  negali
 spręsti klausimo
 dėl poveikio  priemonės rūšies parinkimo ir jos
 taikymo tikslingumo.
@@ -1914,8 +1958,8 @@ poveikio priemonės negali būti taikomos.
 Banko tarybos įgaliojimų sustabdymo ir banko
 
 valdybos bei administracijos vadovo
-
-nušalinimo tvarka
+                    nušalinimo
+tvarka
 
      Banko tarybos
 įgaliojimai  sustabdomi,  banko  valdyba  bei
@@ -1954,14 +1998,28 @@ laikinajam
 administratoriui,  o  jų  po  šio  paskyrimo  priimti
 sprendimai yra
 neteisėti ir nevykdytini.
+     Jeigu   banko
+akcijos   yra  anuliuotos  šio  įstatymo  34
+straipsnyje
+nustatyta  tvarka  ir yra paskirtas banko laikinasis
+administratorius,
+visų  banko valdymo organų įgaliojimai pereina
+šiam
+administratoriui.  Laikinojo  administratoriaus  sprendimai
+tais
+klausimais,    kurie   priklauso   visuotinio   akcininkų
+susirinkimo
+kompetencijai,  privalo  būti  suderinti su Lietuvos
+Respublikos
+Vyriausybe ir Lietuvos banku.
      Laikinasis
-administratorius,   įspėjęs   raštu   prieš  7
+administratorius,   įspėjęs   raštu   prieš   7
 kalendorines
 dienas, turi teisę nutraukti darbo sutartį su banko
 valdybos
 nariais,   banko   administracijos  vadovu,  taip  pat
-padalinių  vadovais,
-kurie  pagal  savo  pareigines instrukcijas
+padalinių
+vadovais,  kurie  pagal  savo  pareigines instrukcijas
 turi  teisę
 priimti  sprendimus  imti ir duoti paskolas, vykdyti
 kitokias
@@ -2042,8 +2100,8 @@ administratoriaus
 paskyrimo  ar  bankroto bylos iškėlimo bankui.
 Lietuvos   banko
 išlaidas   laikinojo  administratoriaus  darbo
-apmokėjimui kompensuoja
-bankas.
+apmokėjimui
+kompensuoja bankas.
      Laikinasis
 administratorius už žalą bankui, atsiradusią dėl
 jo   kaltės,
@@ -2053,25 +2111,27 @@ tvarka.
 bankas  paskiria  laikinąjį  administratorių,
 sustabdomi
 išieškojimai teisme ar ne ginčo tvarka ir be Lietuvos
-banko  leidimo
-draudžiami  visų  šio banko finansinių prievolių,
+banko  leidimo  draudžiami
+visų  šio banko finansinių prievolių,
 įskaitant  palūkanas
 ir mokesčius, mokėjimai, taip pat draudžiama
 banko  kreditorių
 reikalavimus  perleisti  kitiems  asmenims  ir
 draudžiama  dalyti
 ar  kitaip  skirstyti  banko  turtą, išskyrus
-išlaidas,
-reikalingas   laikinojo   administratoriaus   veiklai
+išlaidas,   reikalingas
+laikinojo   administratoriaus   veiklai
 užtikrinti, pagal
 išlaidų sąmatą, suderintą su Lietuvos banku.
 
-Straipsnio
+ Straipsnio
 pakeitimai:
 {#95K\AA1165 ;} Nr.
 1-1165, 95.12.29, Žin., 1995, Nr. 107-2411 (95.12.30)
 {#96CQAA1295 ;} Nr.
 1-1295, 96.04.18, Žin., 1996, Nr. 41-989 (96.05.08)
+{#19960702AA1417 ;}
+Nr. 1-1417, 96.07.02, Žin., 1996, Nr. 65-1535 (96.07.10)
 
      41 straipsnis.
 Laikinojo administratoriaus atšaukimas
@@ -2104,8 +2164,7 @@ likviduojamas  Lietuvos Respublikos akcinių bendrovių
 įstatymo nustatyta
 tvarka.
 
-                            X
-skyrius
+X skyrius
            BANKO
 BANKROTO BYLOS IŠKĖLIMO IR TEISMINIO
 
@@ -2162,8 +2221,8 @@ dienas  priima nutartį iškelti banko bankroto
 bylą ir privalo:
      1) pranešti
 apie iškeltą  bylą žinomiems  kreditoriams, šio
-banko bankams
-korespondentams, rejestro  tvarkytojui bei  viešai
+banko bankams  korespondentams,
+rejestro  tvarkytojui bei  viešai
 paskelbti
 nurodydamas:
      teismą,
@@ -2201,8 +2260,8 @@ bankroto byla  yra
 nutraukiama,   tai  banko valdymo organai turi
 teisę toliau atlikti
 savo funkcijas;
-     2)  uždraudžiamas
-visų  finansinių   prievolių,  įskaitant
+     2)
+uždraudžiamas   visų  finansinių   prievolių,  įskaitant
 palūkanas ir
 mokesčius, mokėjimas,  išieškojimas teismine  ar ne
 ginčo tvarka,  taip
@@ -2221,16 +2280,16 @@ Banko administratorius
 
      Banko
 administratorius   -   tai   banko   bankroto   bylos
-nagrinėjimo laikotarpiui
-skiriamas banko valdytojas.
+nagrinėjimo
+laikotarpiui skiriamas banko valdytojas.
      Bankos
 administratoriumi  negali būti  paskirtas  skolininko
 atstovas,  banko
 savininkas  (savininkai),   akcininkai,  banko
 tarybos ir valdybos
 narys, administracijos vadovas, kreditorius.
-     Banko administratorius
-privalo:
+     Banko
+administratorius privalo:
      1) po
 paskyrimo  per  3  dienas  bankuose  korespondentuose
 esančių  banko
@@ -2271,8 +2330,8 @@ atostogas.  Banko
 administratorius taip pat turi teisę sumažinti
 darbo  užmokestį
 darbuotojams  be  jų  sutikimo  iki biudžetinių
-įstaigų,
-organizacijų   darbuotojų  vidutinio  mėnesinio  darbo
+įstaigų,   organizacijų
+darbuotojų  vidutinio  mėnesinio  darbo
 užmokesčio
 dydžio,   kurį   kas   mėnesį   skelbia  Statistikos
 departamentas
@@ -2297,8 +2356,8 @@ bylose dėl turto išieškojimo.
 bankroto bylą ir dėl to sustabdžius bylas dėl
 kreditorių  pinigų
 išieškojimo,  kreditoriams   (ieškovams)  iš
-valstybės  biudžeto
-lėšų  grąžinamas   jų  sumokėtas    žyminis
+valstybės
+biudžeto   lėšų  grąžinamas   jų  sumokėtas    žyminis
 mokestis.
 
 Straipsnio
@@ -2330,8 +2389,8 @@ Kreditorių teisės, teismui iškėlus banko
 
 bankroto bylą
 
-     Teismui iškėlus
-banko bankroto bylą, kreditoriai turi teisę
+     Teismui
+iškėlus  banko bankroto bylą, kreditoriai turi teisę
 per teismo nustatytą
 laikotarpį, ne trumpesnį kaip 30 dienų ir ne
 ilgesnį kaip  3
@@ -2357,8 +2416,8 @@ kreditorių  ar  trečiųjų  asmenų    bankui  taikomos
 ekonominės ir
 finansinės priemonės,  kad būtų galima išvengti jo
 likvidavimo.
-     Bankrutuojančiam
-bankui   taikomos  sanavimo   sąlygos  yra
+
+Bankrutuojančiam  bankui   taikomos  sanavimo   sąlygos  yra
 nustatytos
 Lietuvos  Respublikos  įmonių  bankroto  įstatymo  23
 straipsnyje.
@@ -2416,8 +2475,8 @@ sprendimo likviduoti jį priėmimo dienos.
      Bankrutavusio
 banko  nekilnojamasis turtas  perkainojamas ir
 parduodamas.
-     Teismo sprendimas
-dėl  bankrutavusio banko likvidavimo  gali
+     Teismo
+sprendimas dėl  bankrutavusio banko likvidavimo  gali
 būti  apskųstas
 Lietuvos  Respublikos  civilinio proceso kodekso
 nustatyta tvarka.
@@ -2437,8 +2496,8 @@ priėmus sprendimą
 likviduoti banką.
      Pirmąja eile
 tenkinama:
-     1) įkaitu
-garantuoti kreditorių reikalavimai;
+     1) įkaitu garantuoti
+kreditorių reikalavimai;
      2) teismo
 paskirto likvidatoriaus darbo užmokesčio ir kitos
 išlaidos, susijusios
@@ -2509,8 +2568,8 @@ teisėsaugos institucijos.
 įstatymo įsigaliojimo  dienos  bankų  išleistos  ir
 valstybei
 priklausančios   privilegijuotos  akcijos  pakeičiamos
-paprastomis
-vardinėmis.   Su  tuo  susijusios  statuto  (įstatų)
+paprastomis  vardinėmis.
+Su  tuo  susijusios  statuto  (įstatų)
 pataisos Lietuvos
 Respublikos Vyriausybės  ar  atitinkamo  banko
 valdybos teikimu
