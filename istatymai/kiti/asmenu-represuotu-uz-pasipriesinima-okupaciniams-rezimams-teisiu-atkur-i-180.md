@@ -10,8 +10,10 @@ konstatuodama, kad Lietuvos gyventojų pasipriešinimas agresijai ir okupaciniam
 pažymėdama, kad represijas šiems asmenims vykdė TSRS teismai ir neteisminiai organai, hitlerinės Vokietijos ir krašto teismai, taip pat buvusios Lietuvos TSR teismai,
 siekdama pašalinti represijų pasekmes ir atstatyti teisingumą, nutaria:
 
-1. Paskelbti, kad Lietuvos gyventojai, kurie tiek Lietuvoje, tiek už jos ribų buvo represinių organų nuteisti arba įkalinti neteismine tvarka, arba kitaip apribota jų laisvė pagal RTFSR baudžiamąjį kodeksą (1926 m.), kitų TSRS respublikų baudžiamuosius įstatymus, hitlerinės Vokietijos baudžiamuosius nuostatus arba vietos įstatymus (1941-1944 m.) už pasipriešinimą agresijai ir okupaciniams režimams, taip pat ištremti iš Lietuvos 1940-1953 metais bei nuteisti pagal buvusios Lietuvos TSR baudžiamojo kodekso 62, 63, 66-68, 70, 73, 79-82, 88, 89, 199-1, 210, 211 straipsnius, yra nekalti Lietuvos Respublikai ir atstatomos visos jų pilietinės teisės.
+1. Paskelbti, kad Lietuvos gyventojai, kurie tiek Lietuvoje, tiek už jos ribų buvo represinių organų nuteisti arba įkalinti neteismine tvarka, arba kitaip apribota jų laisvė pagal RTFSR baudžiamąjį kodeksą (1926 m.), kitų TSRS respublikų baudžiamuosius įstatymus, hitlerinės Vokietijos baudžiamuosius nuostatus arba vietos įstatymus (1941-1944 m.) už pasipriešinimą agresijai ir okupaciniams režimams, taip pat ištremti iš Lietuvos 1940-1953 metais bei nuteisti pagal buvusios Lietuvos TSR baudžiamojo kodekso 62, 63, 66-68, 70, 73, 79-82, 88, 89, 199-1, 210, 211, o po 1990 m. kovo 11 d. nuteisti pagal 259, 260, 261, 263 ir atitinkamus buvusių TSRS respublikų baudžiamųjų kodeksų straipsnius, yra nekalti Lietuvos Respublikai ir atstatomos visos jų pilietinės teisės.
 Lietuvos Respublikos Aukščiausioji Taryba pasipriešinimo dalyvių kovą vertina kaip tautos teisės į savigyną pasireiškimą.
+Straipsnio pakeitimai:
+[Nr. I-1082](../../pakeitimai/1995/I-1082.md), 1995-10-31, Žin., 1995, Nr. 94-2086 (1995-11-17), i. k. 0951010ISTA00I-1082
 
 2. Šio įstatymo pirmojo straipsnio nuostata netaikoma asmenims, dalyvavusiems darant genocido nusikaltimus, taip pat beginklių civilių žmonių žudynėse ir kankinimuose.
 
@@ -70,3 +72,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1051](../../pakeitimai/1995/I-1051--asmenu-represuotu-uz-pasipriesinima-okupaciniams-rezimams-teisiu-atkur-i-180.md), 1995-09-28, Žin., 1995, Nr. 85-1915 (1995-10-18), i. k. 0951010ISTA00I-1051
 Dėl Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atstatymo" pakeitimo ir papildymo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1082](../../pakeitimai/1995/I-1082.md), 1995-10-31, Žin., 1995, Nr. 94-2086 (1995-11-17), i. k. 0951010ISTA00I-1082
+Dėl Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atstatymo" papildymo
