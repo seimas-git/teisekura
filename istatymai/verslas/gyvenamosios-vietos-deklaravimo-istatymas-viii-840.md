@@ -178,15 +178,14 @@ Gyvenamosios vietos deklaravimo duomenų valdytojai, pažeidę duomenų tvarkymo
 V SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
 
-17 straipsnis. Įstatymo įgyvendinimas
+17 straipsnis. Įstatymo įsigaliojimo ir įgyvendinimo tvarka
 
-1. Vyriausybė iki 1999 m. liepos 1 d. parengia šio įstatymo įgyvendinimo programą, priima teisės aktus ir parengia įstatymų projektus, kurių reikia šiam įstatymui įgyvendinti.
+1. Šis įstatymas įsigalioja nuo 2003 m. sausio 1 d.
 
-2. Asmenys, turintys Lietuvos Respublikos piliečio pase ar leidime nuolat gyventi Lietuvos Respublikoje jų gyvenamąją vietą atitinkantį įrašą apie nuolatinę gyvenamąją vietą, laikomi deklaravusiais savo gyvenamąją vietą. Kiti asmenys deklaruoja savo gyvenamąją vietą šio įstatymo nustatyta tvarka.
+2. Šio įstatymo įgyvendinimo tvarką nustato Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo įgyvendinimo įstatymas.
 
-3. Šis įstatymas įsigalioja nuo 2000 m. balandžio 1 d.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-1259](../../pakeitimai/1999/VIII-1259.md), 1999-06-22, Žin., 1999, Nr. 60-1953 (1999-07-09), i. k. 0991010ISTAIII-1259
+Straipsnio pakeitimai:
+[Nr. VIII-1598](../../pakeitimai/2000/VIII-1598.md), 2000-03-28, Žin., 2000, Nr. 27-716 (2000-03-31), i. k. 1001010ISTAIII-1598
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -197,4 +196,9 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1259](../../pakeitimai/1999/VIII-1259.md), 1999-06-22, Žin., 1999, Nr. 60-1953 (1999-07-09), i. k. 0991010ISTAIII-1259
+Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 17 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1598](../../pakeitimai/2000/VIII-1598.md), 2000-03-28, Žin., 2000, Nr. 27-716 (2000-03-31), i. k. 1001010ISTAIII-1598
 Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 17 straipsnio pakeitimo įstatymas
