@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1995, Nr. 53-1292, i. k. 0951010ISTA000I-930
+
 LIETUVOS RESPUBLIKOS
 MUZIEJŲ
 ĮSTATYMAS
@@ -115,7 +117,9 @@ Nacionalinius muziejus steigia Kultūros ministerija. Sprendimą dėl nacionalin
 
 Respublikinius muziejus steigia Kultūros ministerija bei kitos valstybės valdymo institucijos.
 
-Apskrities muziejus steigia apskričių valdytojai.
+Apskrities muziejus steigia apskričių viršininkai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-319](../../pakeitimai/1997/VIII-319.md), 1997-06-26, Žin., 1997, Nr. 65-1546 (1997-07-09), i. k. 0971010ISTAVIII-319
 
 Vietinius muziejus steigia savivaldybės.
 
@@ -219,9 +223,9 @@ V. MUZIEJŲ VEIKLOS REGULIAVIMAS
 
 9) rūpinasi muziejininkų ir restauratorių rengimu, jų kvalifikacijos kėlimu ir perkvalifikavimu.
 
-21 straipsnis. Apskrities valdytojo kompetencija muziejų veiklos reguliavimo srityje
+21 straipsnis. Apskrities viršininko kompetencija muziejų veiklos reguliavimo srityje
 
-Apskrities valdytojas pagal savo kompetenciją:
+Apskrities viršininkas pagal savo kompetenciją:
 
 1) steigia, finansuoja ir kontroliuoja apskrities muziejus;
 
@@ -230,6 +234,9 @@ Apskrities valdytojas pagal savo kompetenciją:
 3) reorganizuoja ir likviduoja apskrities muziejų, gavęs Kultūros ministerijos raštišką sutikimą;
 
 4) esant bendram susitarimui, kooperuoja apskrities teritorijoje esančių savivaldybių lėšas bendroms muziejų programoms finansuoti.
+
+Straipsnio pakeitimai:
+[Nr. VIII-319](../../pakeitimai/1997/VIII-319.md), 1997-06-26, Žin., 1997, Nr. 65-1546 (1997-07-09), i. k. 0971010ISTAVIII-319
 
 22 straipsnis. Savivaldybės kompetencija muziejų veiklos reguliavimo srityje
 
@@ -266,3 +273,10 @@ Jeigu Lietuvos Respublikos tarptautinėse sutartyse nustatytos kitokios taisykl�
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-319](../../pakeitimai/1997/VIII-319.md), 1997-06-26, Žin., 1997, Nr. 65-1546 (1997-07-09), i. k. 0971010ISTAVIII-319
+Lietuvos Respublikos muziejų įstatymo 9 ir 21 straipsnių pakeitimo įstatymas
