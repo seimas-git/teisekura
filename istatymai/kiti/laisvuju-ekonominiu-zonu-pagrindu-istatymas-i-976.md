@@ -395,12 +395,12 @@ pajamų mokestį;
 3) mokestį už
 aplinkos teršimą ir gamtos išteklius;
 4) valstybinio
-privalomojo socialinio draudimo įmokas;
+socialinio draudimo įmokas;
 5) privalomojo
 sveikatos draudimo įmokas;
 6) pridėtinės
-vertės mokestį, akcizą, cukraus mokestį, prekių apyvartos mokestį – šiuos mokesčius
-reglamentuojančių teisės aktų nustatyta tvarka ir atvejais.
+vertės mokestį, akcizą, cukraus mokestį, prekių apyvartos mokestį – šiuos
+mokesčius reglamentuojančių teisės aktų nustatyta tvarka ir atvejais.
 2. Zonos valdymo
 bendrovė už nuomojamą valstybinę žemę moka lengvatinį – 50 procentų mažesnį
 žemės nuomos mokestį. Zonos valdymo bendrovė turi teisę žemės nuomos mokestį
@@ -462,6 +462,7 @@ Nr. IX-285, 2001 04 19, Žin., 2001, Nr.
 [Nr. IX-973](../../pakeitimai/2002/IX-973.md), 2002-06-20, Žin., 2002, Nr. 68-2772 (2002-07-03)
 [Nr. IX-2014](../../pakeitimai/2004/IX-2014.md), 2004-02-12, Žin., 2004, Nr. 32-1006 (2004-02-28)
 [Nr. IX-2191](../../pakeitimai/2004/IX-2191.md), 2004-04-27, Žin., 2004, Nr. 73-2525 (2004-04-30)
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--laisvuju-ekonominiu-zonu-pagrindu-istatymas-i-976.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26)
 
 16 straipsnis.
 Muitinės priežiūros ypatumai laisvosiose teritorijose
@@ -475,8 +476,7 @@ Straipsnio
 pakeitimai:
 Nr.I-1268,
 96.04.02, Žin., 1996, Nr.35-871
-[Nr. IX-668](../../pakeitimai/2001/IX-668.md), 2001-12-18,
-Žin., 2001, Nr. 112-4084 (2001-12-30)
+[Nr. IX-668](../../pakeitimai/2001/IX-668.md), 2001-12-18, Žin., 2001, Nr. 112-4084 (2001-12-30)
 [Nr. IX-2014](../../pakeitimai/2004/IX-2014.md), 2004-02-12, Žin., 2004, Nr. 32-1006 (2004-02-28)
 [Nr. IX-2191](../../pakeitimai/2004/IX-2191.md), 2004-04-27, Žin., 2004, Nr. 73-2525 (2004-04-30)
 
@@ -484,9 +484,7 @@ Nr.I-1268,
 straipsnis. Bankų ir draudimo įmonių veikla zonoje. Valiutinės ir finansinės
 sąlygos
 1. Bankų ir draudimo
-įmonių veiklą zonoje nustato Lietuvos Respublikos komercinių bankų ir draudimo
-įstatymai. Valstybės pagalbą bankams ir draudimo įmonėms nustato Valstybės
-pagalbos ūkio subjektams kontrolės įstatymas.
+įmonių veiklą zonoje nustato Lietuvos Respublikos bankų ir draudimo įstatymai.
 2. Mokėjimams bei
 atsiskaitymams laisvojoje ekonominėje zonoje naudojamas litas. Mokėjimams bei
 atsiskaitymams tarp zonos įmonių gali būti naudojama užsienio valiuta.
@@ -499,6 +497,8 @@ Nr. VIII-1155,
 99.04.22, Žin., 1999, Nr.39-1202 (99.05.05)
 Nr. VIII-1917, 00.09.12, Žin., 2000,
 Nr.83-2509 (00.10.04)
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--laisvuju-ekonominiu-zonu-pagrindu-istatymas-i-976.md), 2004-11-04,
+Žin., 2004, Nr. 171-6298 (2004-11-26)
 
             18 straipsnis. Apskaita ir
 atskaitomybė zonoje
@@ -511,12 +511,15 @@ SANTYKIAI, KALBŲ VARTOJIMAS
 LAISVOJOJE
 EKONOMINĖJE ZONOJE
 
-            19 straipsnis. Darbo
-santykių, darbo sąlygų ir socialinio draudimo reguliavimas zonoje
-            Darbo, žmonių saugos darbe,
-valstybinio privalomojo socialinio draudimo ir kitus su darbo santykiais
-susijusius klausimus zonoje reguliuoja Lietuvos Respublikos įstatymai ir kiti
-teisės aktai.
+19
+straipsnis. Darbo santykių, darbo sąlygų ir socialinio draudimo reguliavimas
+zonoje
+Darbo, žmonių saugos darbe, valstybinio
+socialinio draudimo ir kitus su darbo santykiais susijusius klausimus zonoje reguliuoja
+Lietuvos Respublikos įstatymai ir kiti teisės aktai.
+Straipsnio
+pakeitimai:
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--laisvuju-ekonominiu-zonu-pagrindu-istatymas-i-976.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26)
 
             20 straipsnis. Kalbų
 vartojimas zonoje
@@ -595,8 +598,8 @@ teisėtai gautą pelną, pajamas, dividendus, teises ir teisėtus interesus gina
 Lietuvos Respublikos įstatymai.
             2. Visiems zonos
 ūkinės-komercinės ar kitokios veiklos ūkio subjektams taikoma investicijų
-apsaugos valstybės garantijų sistema. Valstybė garantuoja ekonominės veiklos ūkio
-subjektams teisę be apribojimų įvežti į zoną ir išvežti už zonos ribų bei
+apsaugos valstybės garantijų sistema. Valstybė garantuoja ekonominės veiklos
+ūkio subjektams teisę be apribojimų įvežti į zoną ir išvežti už zonos ribų bei
 Lietuvos Respublikos ribų kapitalą ir pelną.
 3. Ūkio subjektams garantuojama teisė turėti 100
 procentų zonos įmonės nuosavybės. Kapitalo investavimo arba investicijų buvimo
@@ -741,8 +744,8 @@ LAISVŲJŲ
 EKONOMINIŲ ZONŲ PAGRINDŲ ĮSTATYMO 3, 7, 8, 9, 11, 15, 16, 21, 25, 27 STRAIPSNIŲ
 PAKEITIMO IR PAPILDYMO BEI 26 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 Šis
-Įstatymas, išskyrus 4 straipsnį ir 6 straipsnyje išdėstyto 15 straipsnio 2
-dalį, įsigalioja nuo 2004 m. gegužės 1 d.
+Įstatymas, išskyrus 4 straipsnį ir 6 straipsnyje išdėstyto 15 straipsnio 2 dalį,
+įsigalioja nuo 2004 m. gegužės 1 d.
 
 10.
 Lietuvos
@@ -753,10 +756,19 @@ EKONOMINIŲ ZONŲ PAGRINDŲ ĮSTATYMO 2, 15 IR 16 STRAIPSNIŲ PAKEITIMO ĮSTATYM
 Šis
 Įstatymas įsigalioja nuo 2004 m. gegužės 1 d.
 
+11.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--laisvuju-ekonominiu-zonu-pagrindu-istatymas-i-976.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26)
+GARANTINIO
+FONDO ĮSTATYMO, ĮMONIŲ BANKROTO ĮSTATYMO, LAISVŲJŲ EKONOMINIŲ ZONŲ PAGRINDŲ
+ĮSTATYMO, ŽEMĖS ŪKIO BENDROVIŲ ĮSTATYMO, ŪKININKO ŪKIO ĮSTATYMO PAKEITIMO
+ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2004-05-17)
+Aušrinė Trapinskienė (2004-11-30)
 
 autrap@lrs.lt
