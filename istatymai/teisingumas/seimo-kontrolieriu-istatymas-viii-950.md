@@ -359,7 +359,9 @@ Straipsnio dalies pakeitimai:
 
 30 straipsnis. Seimo kontrolierių darbo apmokėjimas ir garantijos
 
-1. Seimo kontrolieriui mokamas Statistikos departamento prie Lietuvos Respublikos Vyriausybės skelbiamo praėjusio mėnesio Lietuvos Respublikos ūkio vidutinio darbo užmokesčio (VDU) 5 dydžių atlyginimas. Seimo kontrolierių įstaigos vadovas ar laikinai jį pavaduojantis kontrolierius gauna 10 procentų didesnį atlyginimą negu Seimo kontrolieriaus atlyginimas. Kiti priedai ar premijos Seimo kontrolieriams nemokami.
+1. Seimo kontrolieriui mokamas paskutinio paskelbto šalies ūkio vidutinio mėnesinio darbo užmokesčio (VMDU) 5 dydžių atlyginimas. Seimo kontrolierių įstaigos vadovas ar laikinai jį pavaduojantis kontrolierius gauna 10 procentų didesnį atlyginimą negu Seimo kontrolieriaus atlyginimas. Kiti priedai ar premijos Seimo kontrolieriams nemokami. Pradėjus įgyvendinti Lietuvos Respublikos valstybės politikų, teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymo nustatytą darbo apmokėjimo sistemą, Seimo kontrolieriams taikomos minėtu įstatymu nustatytos darbo apmokėjimo sąlygos.
+Straipsnio dalies pakeitimai:
+[Nr. IX-271](../../pakeitimai/2001/IX-271.md), 2001-04-19, Žin., 2001, Nr. 39-1342 (2001-05-09), i. k. 1011010ISTA00IX-271
 
 2. Seimo kontrolieriui, atleidžiamam iš pareigų pasibaigus įgaliojimų laikui, išmokama 1 mėnesio atlyginimo dydžio išeitinė pašalpa. Seimo kontrolieriui, atleidžiamam iš pareigų sukakus įstatymo nustatytam valstybinių socialinio draudimo pensijų senatvės amžiui ar kai jis negali eiti pareigų dėl sveikatos būklės, išmokama 2 mėnesių atlyginimų dydžio išeitinė pašalpa. Seimo kontrolieriui mirus, jo šeimai išmokama 2 mėnesių atlyginimų dydžio išeitinė pašalpa. Išeitinė pašalpa mokama iš Seimo kontrolierių įstaigai skirtų valstybės biudžeto lėšų. Atleidus Seimo kontrolierių paties prašymu ar kai dėl jo įsiteisėja apkaltinamasis teismo nuosprendis, ar kai daugiau kaip pusė Seimo narių pareiškia nepasitikėjimą juo, išeitinė pašalpa nemokama.
 
@@ -384,3 +386,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-123](../../pakeitimai/2000/IX-123.md), 2000-12-21, Žin., 2000, Nr. 111-3582 (2000-12-29), i. k. 1001010ISTA00IX-123
 Lietuvos Respublikos Seimo kontrolierių įstatymo 28 ir 30 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-271](../../pakeitimai/2001/IX-271.md), 2001-04-19, Žin., 2001, Nr. 39-1342 (2001-05-09), i. k. 1011010ISTA00IX-271
+Lietuvos Respublikos Seimo kontrolierių įstatymo 30 straipsnio pakeitimo įstatymas
