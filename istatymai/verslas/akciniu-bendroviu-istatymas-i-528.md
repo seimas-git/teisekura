@@ -1067,7 +1067,7 @@ FINANSAI IR PELNO PASKIRSTYMAS
 VII SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
 
-50 straipsnis
+50 straipsnis.
 
 1. Akcinės bendrovės ir uždarosios akcinės bendrovės turi pataisyti savo įstatus pagal šį įstatymą ir įregistruoti juos per 9 mėnesius nuo šio įstatymo įsigaliojimo Įmonių rejestro įstatymo nustatyta tvarka. Per šį laiką neperregistravusios įstatų bendrovės likviduojamos Lietuvos Respublikos Vyriausybės nustatyta tvarka.
 
@@ -1080,6 +1080,8 @@ BAIGIAMOSIOS NUOSTATOS
 5. Lietuvos Respublikos akcinių bendrovių įstatymą (Žin., 1990, Nr. 24-594; 1993, Nr. 52-996, Nr. 62-1169) pripažinti netekusiu galios.
 
 6. Neteko galios 1994-12-31.
+
+6. Lietuvos Respublikos valstybinių įmonių įstatymas (Žin., 1990, Nr. 30-709; 1991, Nr. 4-107; 1992, Nr. 30-914; 1993, Nr. 31-710, Nr. 32-730, Nr. 49-963, Nr. 52-995, Nr. 62-1169) galioja tik valstybinėms įmonėms, kurios įrašytos šio straipsnio trečiojoje dalyje nustatytame įmonių sąraše.
 
 Straipsnio pakeitimai:
 [Nr. I-723](../../pakeitimai/1994/I-723.md), 1994-12-21, Žin., 1994, Nr. 102-2050 (1994-12-31), i. k. 0941010ISTA000I-723
@@ -1099,3 +1101,8 @@ Dėl Lietuvos Respublikos akcinių bendrovių įstatymo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-807](../../pakeitimai/1995/I-807.md), 1995-02-22, Žin., 1995, Nr. 21-492 (1995-03-10), i. k. 0951010ISTA000I-807
 Dėl Lietuvos Respublikos akcinių bendrovių įstatymo papildymo
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-878](../../pakeitimai/1995/I-878.md), 1995-05-04, Žin., 1995, Nr. 41-993 (1995-05-17), i. k. 0951010ISTA000I-878
+Dėl Lietuvos Respublikos akcinių bendrovių įstatymo 50 straipsnio pakeitimo ir papildymo
