@@ -12,7 +12,12 @@ Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato labdaros ir paramos teikimą ir gavimą, jos teikimo ir gavimo tikslus, teikėjus ir gavėjus, labdaros ir paramos teikimo ir gavimo kontrolę bei apskaitą, kai labdaros ir (arba) paramos teikėjai ir (arba) gavėjai naudojasi įstatymų nustatytomis mokesčių ir muitų lengvatomis.
+1. Šis įstatymas nustato labdaros ir paramos teikimą ir gavimą, jos teikimo ir gavimo tikslus, teikėjus ir gavėjus, labdaros ir paramos teikimo ir gavimo kontrolę bei apskaitą, kai labdaros ir (arba) paramos tiekėjai ir (arba) gavėjai naudojasi įstatymų nustatytomis mokesčių ir muitų lengvatomis.
+
+2. Jeigu Lietuvos Respublikos tarptautinėse sutartyse nustatytos kitokios negu šio įstatymo ir kitų Lietuvos Respublikos įstatymų normos, taikomos Lietuvos Respublikos tarptautinių sutarčių normos.
+
+Straipsnio pakeitimai:
+[Nr. IX-854](../../pakeitimai/2002/IX-680.md), 2002-04-18, Žin., 2002, Nr. 45-1707 (2002-05-04), i. k. 1021010ISTA00IX-854
 
 2 straipsnis. Labdaros ir paramos samprata
 
@@ -24,7 +29,9 @@ Vilnius
 
 1. Labdaros dalykai šiame įstatyme nurodytiems labdaros gavėjams teikiami jų minimaliems socialiai priimtiniems poreikiams tenkinti, sveikatos priežiūrai užtikrinti, padėti likviduoti karo ir gaivalinių nelaimių, gaisrų, ekologinių katastrofų, užkrečiamųjų ligų protrūkių bei epidemijų pasekmes.
 
-2. Paramos dalykai šiame įstatyme nurodytiems paramos gavėjams teikiami jų įstatuose ar nuostatuose numatytiems šio straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams, o biudžetinėms įstaigoms - jų nuostatuose nustatytiems uždaviniams ir funkcijoms įgyvendinti.
+2. Paramos dalykai šiame įstatyme nurodytiems paramos gavėjams teikiami jų įstatuose ar nuostatuose arba religinių bendruomenių, bendrijų ir centrų kanonuose, statutuose ir kitose normose numatytiems šio straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams, o biudžetinėms įstaigoms – jų nuostatuose nustatytiems uždaviniams ir funkcijoms įgyvendinti.
+Straipsnio dalies pakeitimai:
+[Nr. IX-854](../../pakeitimai/2002/IX-680.md), 2002-04-18, Žin., 2002, Nr. 45-1707 (2002-05-04), i. k. 1021010ISTA00IX-854
 
 3. Visuomenei naudingais tikslais šiame įstatyme laikoma veikla tarptautinio bendradarbiavimo, žmogaus teisių apsaugos, mažumų integracijos, kultūros, religinių ir etinių vertybių puoselėjimo, švietimo, mokslo ir profesinio tobulinimo, neformalaus ir pilietinio ugdymo, sporto, socialinės apsaugos ir darbo, sveikatos priežiūros, nacionalinio saugumo ir gynybos, teisėtvarkos, nusikalstamumo prevencijos, gyvenamosios aplinkos pritaikymo ir būsto plėtros, autorių teisių ir gretutinių teisių apsaugos, aplinkos apsaugos ir kitose visuomenei naudingomis ir nesavanaudiškomis pripažįstamose srityse.
 
@@ -42,7 +49,9 @@ Vilnius
 
 5 straipsnis. Labdaros ir paramos teikėjai
 
-1. Labdara pagal šį įstatymą pripažįstama, kai ją teikia tik Lietuvos Respublikoje registruoti labdaros ir paramos fondai, asociacijos, viešosios įstaigos, visuomeninės organizacijos, religinės bendruomenės, bendrijos ir centrai, tarptautinių visuomeninių organizacijų skyriai (padaliniai), jeigu labdaros teikimas numatytas jų įstatuose bei veiklą reglamentuojančiuose teisės aktuose ir jeigu jie pagal šio įstatymo nuostatas turi teisę gauti paramą. Asociacijų, visuomeninių organizacijų ar kitų narystės pagrindais veikiančių organizacijų savo nariams perduotos piniginės lėšos, turtas (įskaitant pagamintas ar įsigytas prekes) bei suteiktos paslaugos pagal šį įstatymą nepripažįstamos labdara.
+1. Labdara pagal šį įstatymą pripažįstama, kai ją teikia tik Lietuvos Respublikoje registruoti labdaros ir paramos fondai, asociacijos, viešosios įstaigos, visuomeninės organizacijos, religinės bendruomenės, bendrijos ir centrai, tarptautinių visuomeninių organizacijų skyriai (padaliniai), jeigu labdaros teikimas numatytas jų įstatuose arba religinių bendruomenių, bendrijų ir centrų kanonuose, statutuose ir kitose normose bei veiklą reglamentuojančiuose teisės aktuose ir jeigu jie pagal šio įstatymo nuostatas turi teisę gauti paramą. Asociacijų, visuomeninių organizacijų ar kitų narystės pagrindais veikiančių organizacijų savo nariams perduotos piniginės lėšos, turtas (įskaitant pagamintas ar įsigytas prekes) bei suteiktos paslaugos pagal šį įstatymą nepripažįstamos labdara.
+Straipsnio dalies pakeitimai:
+[Nr. IX-854](../../pakeitimai/2002/IX-680.md), 2002-04-18, Žin., 2002, Nr. 45-1707 (2002-05-04), i. k. 1021010ISTA00IX-854
 
 2. Parama pagal šį įstatymą pripažįstama, jeigu ją teikia:
 
@@ -115,7 +124,9 @@ Labdara ir parama teikiama:
 
 10 straipsnis. Paramos panaudojimas
 
-1. Paramos gavėjai pagal šį įstatymą gautą paramą gali naudoti savo įstatuose ar nuostatuose numatytiems šio įstatymo 3 straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams, labdarai (jeigu jie pagal šį įstatymą turi teisę teikti labdarą), o biudžetinės įstaigos - nuostatuose nustatytiems uždaviniams ir funkcijoms įgyvendinti.
+1. Paramos gavėjai pagal šį įstatymą gautą paramą gali naudoti savo įstatuose ar nuostatuose arba religinių bendruomenių, bendrijų ir centrų kanonuose, statutuose ir kitose normose numatytiems šio įstatymo 3 straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams, labdarai (jeigu jie pagal šį įstatymą turi teisę teikti labdarą), o biudžetinės įstaigos – nuostatuose nustatytiems uždaviniams ir funkcijoms įgyvendinti.
+Straipsnio dalies pakeitimai:
+[Nr. IX-854](../../pakeitimai/2002/IX-680.md), 2002-04-18, Žin., 2002, Nr. 45-1707 (2002-05-04), i. k. 1021010ISTA00IX-854
 
 2. Pagal šį įstatymą kaip parama gautos lėšos ir kitas turtas negali būti:
 
@@ -180,6 +191,10 @@ Straipsnio punkto pakeitimai:
 
 4. Juridinis asmuo, kuriam už šio straipsnio 3 dalyje nurodytą bent vieną pažeidimą buvo panaikintas paramos gavėjo statusas, pakartotinai dėl šio statuso suteikimo gali kreiptis į juridinių asmenų registro tvarkytoją ne anksčiau kaip po metų, kurie pradedami skaičiuoti nuo statuso panaikinimo dienos. Paramos gavėjo statusas pakartotinai suteikiamas, jeigu juridinis asmuo yra sumokėjęs visus mokėtinus mokesčius, baudas bei delspinigius, o per metų laikotarpį nebuvo nustatyta mokesčių įstatymų piktybinių pažeidimų arba Pinigų plovimo prevencijos įstatymo pažeidimų.
 TAR pastaba. Straipsnis įsigalioja nuo juridinių asmenų registro, nurodyto Lietuvos Respublikos civilinio kodekso antrojoje knygoje, veiklos pradžios 2004-01-01.
+
+5. Tradicinės Lietuvos religinės bendruomenės, bendrijos ir centrai turi paramos gavėjo statusą. Jiems netaikomos šio straipsnio 1, 2, 3 ir 4 dalių nuostatos.
+Papildyta straipsnio dalimi:
+[Nr. IX-854](../../pakeitimai/2002/IX-680.md), 2002-04-18, Žin., 2002, Nr. 45-1707 (2002-05-04), i. k. 1021010ISTA00IX-854
 
 16 straipsnis. Atsakomybė už įstatymo pažeidimą
 
