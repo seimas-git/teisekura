@@ -49,9 +49,11 @@ Papildyta straipsniu:
 
 7 straipsnis. Šio įstatymo 2 straipsnis įsigalioja per 10 dienų nuo įstatymo paskelbimo dienos.
 
-8 straipsnis. Šis įstatymas galioja iki 1995 m. gruodžio 31 dienos.
+8 straipsnis. Šis įstatymas galioja iki 1997 m. gruodžio 31 dienos.
 Papildyta straipsniu:
 [Nr. I-979](../../pakeitimai/1995/I-979--laikinosios-atsiskaitymu-tvarkos-ir-salygu-istatymas-i-218.md), 1995-06-29, Žin., 1995, Nr. 59-1463 (1995-07-19), i. k. 0951010ISTA000I-979
+Straipsnio pakeitimai:
+[Nr. I-1125](../../pakeitimai/1995/I-1125.md), 1995-12-12, Žin., 1995, Nr. 104-2324 (1995-12-22), i. k. 0951010ISTA00I-1125
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -73,3 +75,8 @@ Dėl Lietuvos Respublikos įstatymo "Dėl laikinosios atsiskaitymų tvarkos ir s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-979](../../pakeitimai/1995/I-979--laikinosios-atsiskaitymu-tvarkos-ir-salygu-istatymas-i-218.md), 1995-06-29, Žin., 1995, Nr. 59-1463 (1995-07-19), i. k. 0951010ISTA000I-979
 Dėl Lietuvos Respublikos įstatymo "Dėl laikinosios atsiskaitymų tvarkos ir sąlygų" pakeitimo ir papildymo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1125](../../pakeitimai/1995/I-1125.md), 1995-12-12, Žin., 1995, Nr. 104-2324 (1995-12-22), i. k. 0951010ISTA00I-1125
+Dėl Lietuvos Respublikos įstatymo "Dėl laikinosios atsiskaitymų tvarkos ir sąlygų" pakeitimo
