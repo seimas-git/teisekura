@@ -29,7 +29,9 @@ Teisė važiuoti keleiviniu transportu nemokamai suteikiama:
 
 2) II grupės invalidams – vietinio susisiekimo (miesto) keleiviniu transportu, pateikus invalido pažymėjimą;
 
-3) asmenims, nukentėjusiems dėl 1991 m. sausio 11–13 dienomis vykdytos agresijos bei su ja susijusių įvykių, ir žuvusiųjų per šią agresiją šeimų nariams, buvusiems politiniams kaliniams ir tremtiniams – vietinio susisiekimo autobusais ir troleibusais, vietinio susisiekimo paprastaisiais traukiniais sėdimuose vagonuose, pateikus specialų pažymėjimą;
+3) asmenims, nukentėjusiems dėl 1991 m. sausio 11–13 dienomis vykdytos agresijos bei su ja susijusių įvykių, ir žuvusiųjų per šią agresiją šeimų nariams, taip pat pasipriešinimo 1940–1990 metų okupacijoms (rezistencijos) dalyviams – kariams savanoriams ir laisvės kovų dalyviams, buvusiems politiniams kaliniams ir tremtiniams, kuriems įstatymų nustatyta tvarka pripažinti šie statusai arba yra atkurtos jų visos pilietinės teisės, – vietinio susisiekimo autobusais ir troleibusais, vietinio susisiekimo paprastaisiais traukiniais sėdimuose vagonuose, pateikus atitinkamą statusą liudijantį arba specialų (važiavimo lengvatų) pažymėjimą;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-1274](../../pakeitimai/1999/VIII-1274.md), 1999-06-29, Žin., 1999, Nr. 60-1958 (1999-07-09), i. k. 0991010ISTAIII-1274
 
 4) asmenims, sukakusiems 70 metų – vietinio susisiekimo (miesto) keleiviniu transportu, pateikus pasą arba pensininko pažymėjimą;
 
@@ -145,3 +147,8 @@ Dėl Lietuvos Respublikos įstatymo "Dėl važiavimo keleiviniu transportu lengv
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-578](../../pakeitimai/1997/VIII-578.md), 1997-12-09, Žin., 1997, Nr. 117-3014 (1997-12-24), i. k. 0971010ISTAVIII-578
 Lietuvos Respublikos įstatymo "Dėl važiavimo keleiviniu transportu lengvatų ir kai kurių kategorijų pareigūnų, tarnautojų bei kitų asmenų važiavimo keleiviniu transportu išlaidų kompensavimo tvarkos" 5, 6, 7 straipsnių pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1274](../../pakeitimai/1999/VIII-1274.md), 1999-06-29, Žin., 1999, Nr. 60-1958 (1999-07-09), i. k. 0991010ISTAIII-1274
+Lietuvos Respublikos įstatymo "Dėl važiavimo keleiviniu transportu lengvatų ir kai kurių kategorijų pareigūnų, tarnautojų bei kitų asmenų važiavimo keleiviniu transportu išlaidų kompensavimo tvarkos" 3 straipsnio papildymo įstatymas
