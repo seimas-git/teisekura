@@ -84,7 +84,9 @@ Smulkaus ir vidutinio verslo subjektams gali būti taikomos šios valstybės pag
 
 3) įmonėms, kurių paskutinių finansinių metų pajamos iš valstybės neremtinos veiklos sudaro daugiau kaip 1/3 visų paskutinių finansinių metų įmonės pajamų. Šis apribojimas netaikomas tais atvejais, kai suteikiama valstybės pagalba bus panaudota konkrečiai veiklai pradėti ar plėtoti ir ši veikla nėra valstybės neremtina veikla. Valstybės neremtinos veiklos rūšių sąrašą tvirtina Vyriausybė ar jos įgaliota institucija.
 
-2. Valstybės pagalba smulkaus ir vidutinio verslo subjektams teikiama nepažeidžiant Valstybės pagalbos ūkio subjektams kontrolės įstatymo nustatytų apribojimų.
+2. Valstybės pagalba smulkaus ir vidutinio verslo subjektams teikiama nepažeidžiant valstybės pagalbą reglamentuojančių Europos Sąjungos teisės aktų.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2365](../../pakeitimai/2004/IX-2365.md), 2004-07-15, Žin., 2004, Nr. 120-4428 (2004-08-03), i. k. 1041010ISTA0IX-2365
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -96,3 +98,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1142](../../pakeitimai/2002/IX-1142.md), 2002-10-22, Žin., 2002, Nr. 105-4689 (2002-11-06), i. k. 1021010ISTA0IX-1142
 Lietuvos Respublikos smulkaus ir vidutinio verslo plėtros įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2365](../../pakeitimai/2004/IX-2365.md), 2004-07-15, Žin., 2004, Nr. 120-4428 (2004-08-03), i. k. 1041010ISTA0IX-2365
+Lietuvos Respublikos smulkaus ir vidutinio verslo įstatymo 5 straipsnio pakeitimo įstatymas
