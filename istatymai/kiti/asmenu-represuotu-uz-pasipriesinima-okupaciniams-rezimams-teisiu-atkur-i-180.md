@@ -11,9 +11,10 @@ pažymėdama, kad represijas šiems asmenims vykdė TSRS teismai ir neteisminiai
 siekdama pašalinti represijų pasekmes ir atstatyti teisingumą, nutaria:
 
 1. Paskelbti, kad Lietuvos gyventojai, kurie tiek Lietuvoje, tiek už jos ribų buvo represinių organų nuteisti arba įkalinti neteismine tvarka, arba kitaip apribota jų laisvė pagal RTFSR baudžiamąjį kodeksą (1926 m.), kitų TSRS respublikų baudžiamuosius įstatymus, hitlerinės Vokietijos baudžiamuosius nuostatus arba vietos įstatymus (1941-1944 m.) už pasipriešinimą agresijai ir okupaciniams režimams, taip pat ištremti iš Lietuvos 1940-1953 metais bei nuteisti pagal buvusios Lietuvos TSR baudžiamojo kodekso 62, 63, 66-68, 70, 73, 79-82, 88, 89, 199-1, 210, 211, o po 1990 m. kovo 11 d. nuteisti pagal 259, 260, 261, 263 ir atitinkamus buvusių TSRS respublikų baudžiamųjų kodeksų straipsnius, yra nekalti Lietuvos Respublikai ir atstatomos visos jų pilietinės teisės.
-Lietuvos Respublikos Aukščiausioji Taryba pasipriešinimo dalyvių kovą vertina kaip tautos teisės į savigyną pasireiškimą.
+Lietuvos Respublikos Aukščiausioji Taryba pasipriešinimo dalyvių kovą vertina kaip tautos teisės į savigyną pasireiškimą. Ginkluoto pasipriešinimo (rezistencijos) dalyviai skelbiami Lietuvos kariais savanoriais ir pripažįstami jų kariniai laipsniai bei apdovanojimai.
 Straipsnio pakeitimai:
 [Nr. I-1082](../../pakeitimai/1995/I-1082.md), 1995-10-31, Žin., 1995, Nr. 94-2086 (1995-11-17), i. k. 0951010ISTA00I-1082
+[Nr. VIII-11](../../pakeitimai/1996/VIII-11.md), 1996-11-28, Žin., 1996, Nr. 119-2773 (1996-12-11), i. k. 0961010ISTA0VIII-11
 
 2. Šio įstatymo pirmojo straipsnio nuostata netaikoma asmenims, dalyvavusiems darant genocido nusikaltimus, taip pat beginklių civilių žmonių žudynėse ir kankinimuose.
 
@@ -82,3 +83,8 @@ Dėl Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešini
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1441](../../pakeitimai/1996/I-1441.md), 1996-07-04, Žin., 1996, Nr. 67-1603 (1996-07-17), i. k. 0961010ISTA00I-1441
 Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atstatymo" 6 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-11](../../pakeitimai/1996/VIII-11.md), 1996-11-28, Žin., 1996, Nr. 119-2773 (1996-12-11), i. k. 0961010ISTA0VIII-11
+Lietuvos Respublikos įstatymo "Dėl asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atstatymo" 1 straipsnio papildymo įstatymas
