@@ -27,7 +27,9 @@ BENDROJI DALIS
 
 5. Bendrovės buveinė turi būti Lietuvos Respublikoje.
 
-6. Bendrovė gali būti steigiama ribotam arba neribotam laikui. Jei bendrovės įstatuose nenurodytas laikotarpis, kuriam ji įsteigta, tai laikoma, kad ji įsteigta neribotam laikui. Bendrovės veiklos laiką galima pratęsti.
+6. Bendrovė gali būti steigiama ribotam arba neribotam laikui. Jei bendrovės įstatuose nenurodytas laikotarpis, kuriam ji įsteigta, tai laikoma, kad ji įsteigta neribotam laikui. Bendrovės veiklos laiką galima pratęsti atitinkamai keičiant jos įstatus.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3 straipsnis. Steigėjai
 
@@ -51,7 +53,11 @@ BENDROJI DALIS
 
 7) steigimo kaštų kompensavimas ir atlyginimas už steigimą;
 
-8) ginčų tarp steigėjų sprendimo tvarka.
+8) ginčų tarp steigėjų sprendimo tvarka;
+
+9) steigėjai, kurie gali atstovauti bendrovei.
+Papildyta straipsnio punktu:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 Sutartį pasirašo visi steigėjai arba jų įgalioti asmenys. Jeigu bent vienas steigėjas yra fizinis asmuo, sutartis turi būti patvirtinta notaro. Jeigu visi steigėjai yra juridiniai asmenys arba įmonės, jų vadovo arba įgalioto asmens parašas tvirtinamas antspaudu. Neturinčiam antspaudo užsienio juridiniam asmeniui taikoma fiziniams asmenims nustatyta tvarka.
 
@@ -61,7 +67,9 @@ Bendrovės steigimo sutartis yra viešas dokumentas.
 
 5. Bendrovės steigėjai, sudarę steigimo sutartį, parengia bendrovės įstatus ir išplatina akcijas. Akcinės bendrovės steigėjai turi teisę platinti akcijas tik įregistravę įstatus Lietuvos Respublikos įmonių rejestro įstatymo nustatyta tvarka ir akcijų emisiją Vertybinių popierių komisijoje.
 
-6. Iki steigiamojo akcininkų susirinkimo bet kuris steigėjų, taip pat steigimo sutartyje nurodyti asmenys turi teisę sudaryti steigiamos bendrovės vardu sandorius. Šie sandoriai bendrovei sukuria prievoles po to, kai steigiamasis akcininkų susirinkimas juos patvirtina. Jeigu susirinkimas šių sandorių nepatvirtina, tai už prievoles, pagrįstas šiais sandoriais, steigėjai atsako solidariai, o kiti steigimo sutartyje nurodyti asmenys – individualiai. Steigėjui pasiūlius, akcininkų susirinkimas gali perkelti bendrovei prievoles, sukurtas sandoriais, kuriuos steigėjas sudarė savo vardu.
+6. Iki steigiamojo akcininkų susirinkimo steigimo sutartyje nurodyti asmenys turi teisę sudaryti steigiamos bendrovės vardu sandorius. Šie sandoriai bendrovei sukuria prievoles po to, kai steigiamasis akcininkų susirinkimas juos patvirtina. Jeigu susirinkimas šių sandorių nepatvirtina, tai už prievoles, pagrįstas šiais sandoriais, steigėjai atsako solidariai, o kiti steigimo sutartyje nurodyti asmenys – individualiai. Steigėjui pasiūlius, akcininkų susirinkimas gali perkelti bendrovei prievoles, sukurtas sandoriais, kuriuos steigėjas sudarė savo vardu.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 7. Akcininkai turi teisę reikalauti, kad steigėjai atlygintų nuostolius, padarytus iki bendrovės įregistravimo dienos dėl pareigų nevykdymo, nesąžiningo bendrovės steigimo reikalų tvarkymo, išskyrus atvejus, kai žala padaryta dėl normalios gamybinės ar ūkinės rizikos. Ginčai dėl nuostolių atlyginimo sprendžiami teismo.
 
@@ -69,7 +77,9 @@ Bendrovės steigimo sutartis yra viešas dokumentas.
 
 4 straipsnis. Akcininkai
 
-1. Akcininkas yra fizinis ar juridinis asmuo, kuris įstatymo nustatyta tvarka turi įsigijęs bent vieną bendrovės akciją.
+1. Akcininkas yra fizinis ar juridinis asmuo, valstybė ar savivaldybė, kuri įstatymo nustatyta tvarka turi įsigijusi bent vieną bendrovės akciją. Valstybei ar savivaldybei bendrovėje atstovauja valstybės ar savivaldybės institucija.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2. Kiekvienas akcininkas bendrovėje turi tokias teises, kokias suteikia jo turimos bendrovės akcijos.
 
@@ -118,15 +128,21 @@ BENDROVĖS STEIGIMAS, REORGANIZAVIMAS IR LIKVIDAVIMAS
 
 6) sandoriai, kuriais pagrįstas prievoles steigėjai ar kiti asmenys perduoda bendrovei.
 
-6. Akcinės bendrovės steigimo ataskaitą turi patikrinti ir pateikti išvadas steigiamajam akcininkų susirinkimui nepriklausomas auditorius arba revizorius, kurie turi teisę kviestis turto įvertinimo ekspertus. Nepriklausomas auditorius naudojasi šio įstatymo nustatytomis revizoriaus teisėmis. Jeigu steigėjai atsisako pateikti auditoriui duomenis ir paaiškinimus, auditorius apie tai raštu informuoja steigiamąjį akcininkų susirinkimą. Kiekvienas akcininkas turi teisę susipažinti su ataskaita bei auditoriaus išvadomis ir daryti jų nuorašus.
+6. Akcinės bendrovės steigimo ataskaitą turi patikrinti ir pateikti išvadas steigiamajam akcininkų susirinkimui nepriklausomas auditorius arba revizorius, kurie turi teisę kviestis turto įvertinimo ekspertus. Jeigu steigėjai atsisako pateikti auditoriui, revizoriui duomenis ir paaiškinimus, auditorius, revizorius  apie tai raštu informuoja steigiamąjį akcininkų susirinkimą. Kiekvienas akcininkas turi teisę susipažinti su ataskaita bei auditoriaus, revizoriaus išvadomis ir daryti jų nuorašus.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 7. Jeigu steigiant akcinę bendrovę per akcijoms pasirašyti skirtą laiką išplatintos ne visos akcijos, tai steigiamojo akcininkų susirinkimo nutarimu įstatinio kapitalo dydis gali būti sumažintas, tačiau ne daugiau kaip 50 procentų. Sumažintasis įstatinis kapitalas negali būti mažesnis už 2 straipsnio trečiojoje dalyje numatytą minimalų dydį. Jei per akcijų pasirašymo laiką išplatintos ne visos akcijos ir įstatinis kapitalas nesumažintas, tai akcinė bendrovė negali būti įregistruota. Šiuo atveju visiems akcijas pasirašiusiems asmenims per 15 dienų turi būti grąžinti jų įnašai be jokių atskaitymų. Už įnašų grąžinimą atsako solidariai visi steigėjai.
 
 8. Bendrovės steigėjai per 60 dienų nuo akcijų pasirašymo termino pabaigos arba paskutinės akcijos pasirašymo dienos (jei visos akcijos išplatintos anksčiau nustatyto laiko) privalo sušaukti steigiamąjį akcininkų susirinkimą. Jei per šį laiką akcininkų susirinkimas nesušaukiamas, tai visi akcijas pasirašiusieji asmenys atleidžiami nuo įsipareigojimų bendrovei ir turi teisę reikalauti, kad jiems per 15 dienų būtų grąžinti visi įnašai už akcijas.
 
-9. Steigiamajam akcininkų susirinkimui taikomos šio įstatymo nustatytos visuotinio akcininkų susirinkimo nuostatos. Steigiamajame akcininkų susirinkime taip pat privalo dalyvauti visi bendrovės steigėjai. Jeigu kvorumo nėra, šaukiamas pakartotinis susirinkimas.
+9. Steigiamajam akcininkų susirinkimui taikomos šio įstatymo nustatytos visuotinio akcininkų susirinkimo nuostatos. Steigiamajame akcininkų susirinkime taip pat dalyvauja visi bendrovės steigėjai. Jeigu kvorumo nėra, šaukiamas pakartotinis susirinkimas.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
-10. Steigiamasis akcininkų susirinkimas tvirtina bendrovės steigimo ataskaitą, bendrovės steigėjų sudarytus sandorius, renka valdymo organus, revizorių, gali keisti arba papildyti įstatus, spręsti kitus visuotinio akcininkų susirinkimo kompetencijos klausimus.
+10. Steigiamasis akcininkų susirinkimas tvirtina bendrovės steigimo ataskaitą, bendrovės steigėjų sudarytus sandorius, renka valdymo organus, revizorių arba auditorių, gali keisti arba papildyti įstatus, spręsti kitus visuotinio akcininkų susirinkimo kompetencijos klausimus.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 11. Pirmoji bendrovės stebėtojų taryba arba valdyba renkama ne ilgiau kaip 2 ūkiniams metams.
 
@@ -235,7 +251,9 @@ Jei bendrovė nebuvo įregistruota dėl priežasčių, nesusijusių su bendrovė
 
 3) prievolių perėmimas ir perėmimo terminai;
 
-4) bendrovių, kurios susiję su reorganizavimu, akcininkų ir jų akcijų skirstymo po reorganizavimo veiksiančioms bendrovėms kriterijai ir taisyklės;
+4) bendrovių, kurios susiję su reorganizavimu, akcininkų ir jų akcijų skirstymo po reorganizavimo veiksiančioms bendrovėms kriterijai ir taisyklės. Jeigu akcininkų akcijos skirstomos veiksiančioms po reorganizavimo bendrovėms neproporcingai jų įstatiniam kapitalui, projekte turi būti nustatyta tvarka, sudaranti galimybę kiekvienam akcininkui pasirinkti bendroves, kuriose jis nori turėti akcijų;
+Straipsnio punkto pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 5) turimų akcijų keitimo į naujas, atkreipiant dėmesį į jų kainos skirtumą, santykis, naujų akcijų skaičius pagal klases bei jų nominali vertė;
 
@@ -251,17 +269,27 @@ Jei bendrovė nebuvo įregistruota dėl priežasčių, nesusijusių su bendrovė
 
 Kartu su reorganizavimo projektu turi būti parengti kiekvienos po reorganizavimo veiksiančios bendrovės įstatai.
 
-8. Kiekvienos reorganizuojamos bendrovės valdyba parašo išsamų reorganizavimo projekto vertinimą, taip pat skiria vieną ar daugiau ekspertų reorganizavimo projektų ekspertizei. Ekspertai turi teisę gauti iš reorganizuojamų bendrovių bet kokią su tuo susijusią informaciją. Ekspertizės aktą, kuriame privalo būti išvados dėl turto įvertinimo, kreditavimo sąlygų ir akcijų kainos pasikeitimo, ekspertai pateikia valdybai raštu iki visuotinio akcininkų susirinkimo paskelbimo.
+8. Kiekvienos reorganizuojamos bendrovės valdyba parašo išsamų reorganizavimo projekto vertinimą, taip pat skiria vieną ar daugiau ekspertų reorganizavimo projektų ekspertizei. Ekspertai turi teisę gauti iš reorganizuojamų bendrovių bet kokią su tuo susijusią informaciją. Ekspertizės aktą, kuriame privalo būti išvados dėl turto įvertinimo, kreditavimo sąlygų ir akcijų kainos pasikeitimo, ekspertai pateikia valdybai raštu iki visuotinio akcininkų susirinkimo paskelbimo. Bendrovę reorganizuojant šio straipsnio antrosios dalies 3 punkte nurodytu būdu, turto įvertinimas reorganizavimo projekte ir projekto ekspertizė nėra privalomi, jeigu to nereikalauja akcininkai paprasta balsų dauguma.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
-9. Apie numatomą reorganizavimą kiekviena bendrovė privalo viešai paskelbti ne vėliau kaip prieš 30 dienų iki visuotinio akcininkų susirinkimo, kurio darbotvarkėje numatyta svarstyti jos reorganizavimą. Kiekvienas akcininkas turi teisę per tą laikotarpį susipažinti su reorganizavimo projektu, jo vertinimais, reorganizuojamų įmonių veiklos rodikliais ir ekspertizės aktais bei kopijuoti šiuos dokumentus.
+9. Apie numatomą reorganizavimą kiekviena bendrovė privalo viešai paskelbti ir kiekvienam kreditoriui pranešti raštu ne vėliau kaip prieš 30 dienų iki visuotinio akcininkų susirinkimo, kurio darbotvarkėje numatyta svarstyti jos reorganizavimą. Kiekvienas akcininkas turi teisę per tą laikotarpį susipažinti su reorganizavimo projektu, jo vertinimais, reorganizuojamų įmonių veiklos rodikliais ir ekspertizės aktais bei kopijuoti šiuos dokumentus.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
-10. Priimti nutarimą reorganizuoti bendrovę ir kartu patvirtinti reorganizavimo projektą bei parengtus įstatus gali akcininkai ne mažiau kaip 2/3 kiekvienos klasės akcijų balsų. Visuotinio susirinkimo nutarimą dėl atsisakymo reorganizuoti bendrovę apskųsti teismui turi teisę ne mažiau kaip 1/2 kiekvienos klasės akcijų balsų turintys akcininkai.
+10. Priimti nutarimą reorganizuoti bendrovę ir kartu patvirtinti reorganizavimo projektą bei parengtus įstatus gali akcininkai ne mažiau kaip 2/3 kiekvienos klasės akcijų balsų. Patvirtintas reorganizavimo projektas ir jį patvirtinusio visuotinio akcininkų susirinkimo protokolas turi būti perduoti įmonių rejestro tvarkytojui ne vėliau kaip per 15 dienų nuo susirinkimo, patvirtinusio projektą, dienos.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 11. Bendrovė, kuriai iškelta bankroto byla arba kuriai taikoma neteisminė bankroto procedūra, gali būti reorganizuojama Lietuvos Respublikos įmonių bankroto įstatymo nustatyta tvarka.
 
-12. Apie bendrovės reorganizavimą viešai skelbiama tris kartus su ne mažesniu kaip 2 mėnesių intervalu arba kiekvienam akcininkui ir kreditoriui pranešama raštu.
+12. Apie bendrovės reorganizavimą viešai skelbiama tris kartus su ne mažesniu kaip 2 mėnesių intervalu arba kiekvienam akcininkui ir kreditoriui pranešama raštu. Bendrovė privalo suteikti papildomas savo prievolių įvykdymo garantijas kiekvienam to pareikalavusiam kreditoriui.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
-13. Po reorganizavimo veikiančių bendrovių įstatai registruojami po pirmojo visuotinio akcininkų susirinkimo. Reorganizuojamų įmonių registravimą reglamentuoja Įmonių rejestro įstatymas.
+13. Po reorganizavimo veikiančių bendrovių įstatai registruojami po pirmojo visuotinio akcininkų susirinkimo. Reorganizuojamų įmonių registravimą reglamentuoja Įmonių rejestro įstatymas. Bendrovės ar jos įstatų registravimui po reorganizavimo vietoj steigimo sutarties pateikiamas visuotinio akcininkų susirinkimo, patvirtinusio reorganizavimo projektą, protokolas.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 11 straipsnis. Bendrovės likvidavimas
 
@@ -275,7 +303,9 @@ Kartu su reorganizavimo projektu turi būti parengti kiekvienos po reorganizavim
 
 4) visuotinio akcininkų susirinkimo nutarimas (jeigu bendrovei nekeliama bankroto byla).
 
-2. Institucija, nutarusi likviduoti bendrovę, skiria likvidatorių (likviduojamos bendrovės administratorių). Nuo likvidatoriaus paskyrimo dienos bendrovės valdymo organai netenka įgaliojimų valdyti bendrovę, jų funkcijas atlieka likvidatorius.
+2. Institucija, nutarusi likviduoti bendrovę, skiria likvidatorių (likviduojamos bendrovės administratorių). Nuo likvidatoriaus paskyrimo dienos bendrovės valdymo organai netenka įgaliojimų valdyti bendrovę.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3. Likvidatorius Įmonių rejestro įstatymo nustatyta tvarka praneša bendrovę registravusiam rejestro tvarkytojui apie bendrovės statuso pasikeitimą ir duomenis apie likvidatorių. Bendrovei įgijus likviduojamos įmonės statusą, prieš jos pavadinimą rašomas žodis „likviduojama“.
 
@@ -332,7 +362,9 @@ BENDROVĖS BEI AKCININKŲ TEISĖS IR PAREIGOS
 
 5) skirti lėšų labdarai, sveikatos apsaugai, kultūrai, mokslui, švietimui, kūno kultūrai ir sportui, taip pat stichinių nelaimių ir ypatingos padėties padarinių likvidavimui;
 
-6) sudaryti sutartis, prisiimti įsipareigojimus, skolinti nuosavo kapitalo lėšas ir skolintis piniginių lėšų už palūkanas, nustatomas sutartimi;
+6) sudaryti sutartis, prisiimti įsipareigojimus, skolintis ir skolinti pinigus tik Lietuvos Respublikos įmonių įstatymo 12 straipsnio trečiojoje dalyje, taip pat įstatymo „Dėl ūkinių subjektų piniginių lėšų skolinimo fiziniams bei juridiniams asmenims“ nustatyta tvarka bei sąlygomis;
+Straipsnio punkto pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 7) nustatyti savo produkcijos, teikiamų paslaugų ir kitų išteklių kainas, įkainius ir tarifus, išskyrus Lietuvos Respublikos įstatymų numatytus atvejus;
 
@@ -345,6 +377,10 @@ BENDROVĖS BEI AKCININKŲ TEISĖS IR PAREIGOS
 Bendrovė taip pat gali turėti ir kitokias, šio įstatymo nenustatytas, civilines teises ir pareigas, jeigu jos neprieštarauja Lietuvos Respublikos įstatymams.
 
 3. Jeigu bendrovė įgyja kitos bendrovės kontrolinį akcijų paketą, tai ši tampa kontroliuojama bendrove. Kontrolinį akcijų paketą sudaro akcijos, kurios suteikia turėtojui daugiau kaip 50 procentų balsų visuotiniame akcininkų susirinkime. Kontroliuojamoji bendrovė yra dukterinė, o ją kontroliuojanti – patronuojanti bendrovė. Dukterinė bendrovė negali įsigyti patronuojančios bendrovės akcijų.
+
+4. Bendrovei, neatsiskaičiusiai su kreditoriais per nustatytus terminus, jeigu įsiskolinimas didesnis kaip 5 procentai bendrovės įstatinio kapitalo, draudžiama investuoti turtą į kitą įmonę be raštiško šių kreditorių sutikimo.
+Papildyta straipsnio dalimi:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 14 straipsnis. Akcininkų teisės ir pareigos
 
@@ -397,9 +433,13 @@ Straipsnio dalies pakeitimai:
 
 4. Akcininkas neturi teisės balsuoti, kai visuotinis akcininkų susirinkimas sprendžia šio įstatymo 3 straipsnio septintojoje dalyje ar 19 straipsnio trečiosios dalies 9 punkte nurodytus klausimus, kurių sprendimu akcininkas yra tiesiogiai suinteresuotas.
 
-5. Jeigu akcijos, suteikiančios balsavimo teisę, yra skirtingos nominalios vertės, tai viena mažiausios nominalios vertės akcija jos savininkui suteikia vieną balsą. Kitų akcijų suteikiamų balsų skaičius yra lygus jų nominaliai vertei, padalintai iš mažiausios nominalios akcijos vertės. Bendrovės įstatuose gali būti numatoma ir kitokia balsų skaičiaus nustatymo tvarka, tačiau akcijos suteikiamų balsų skaičius turi būti proporcingas jos nominaliai vertei, išskyrus šio straipsnio trečiojoje dalyje numatytas išimtis.
+5. Jeigu akcijos, suteikiančios balsavimo teisę, yra skirtingos nominalios vertės, tai viena mažiausios nominalios vertės akcija jos savininkui suteikia vieną balsą. Kitų akcijų suteikiamų balsų skaičius yra lygus jų nominaliai vertei, padalintai iš mažiausios nominalios akcijos vertės. Bendrovės įstatuose gali būti numatoma ir kitokia balsų skaičiaus nustatymo tvarka, tačiau akcijos suteikiamų balsų skaičius turi būti proporcingas jos nominaliai vertei.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
-6. Balsavimo teisę visuotiniuose akcininkų susirinkimuose, vykstančiuose iki pirmosios akcijų laidos apmokėjimo termino, nurodyto akcijų pasirašymo sutartyje, suteikia akcijos, apmokėtos ne mažiau kaip 1/4 jų emisijos kainos, po to – tik visiškai apmokėtos akcijos.
+6. Balsavimo teisę visuotiniuose akcininkų susirinkimuose, vykstančiuose iki pirmosios akcijų laidos apmokėjimo termino, nurodyto akcijų pasirašymo sutartyje, suteikia akcijos, apmokėtos šio įstatymo 41 straipsnio trečiojoje dalyje nustatyta tvarka, po to – tik visiškai apmokėtos akcijos.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 7. Akcininkui pareikalavus, bendrovė privalo pateikti susipažinti ar kopijuoti metinę bei tarpinę finansinę atskaitomybę, valdybos ataskaitas apie bendrovės veiklą, susirinkimų protokolus, akcininkų registracijos sąrašą. Kiti dokumentai turi būti akcininkui pateikiami, jeigu juose nėra tarnybinių paslapčių, kurių atskleidimas padarytų bendrovei turtinės žalos. Atsisakyti suteikti informaciją dėl kitų priežasčių draudžiama. Atsisakymas pateikti prašomus dokumentus turi būti įforminamas raštu, jeigu to reikalauja akcininkas. Ginčai dėl akcininko teisės į informaciją sprendžiami teismo.
 
@@ -411,6 +451,10 @@ Straipsnio dalies pakeitimai:
 
 2. Įgaliojimas atstovauti akcininkui susirinkime turi būti pateiktas asmeniui, atsakingam už susirinkimo dalyvių registravimą, kuris registravimo sąraše užrašo, kieno ir kada įgaliojimas patvirtintas, jo numerį ir galiojimo laiką.
 
+3. Valstybės ar savivaldybės akcijoms bendrovėje gali atstovauti ir būti bendrovės valdymo organų nariais valstybės bei savivaldybės valdininkai Lietuvos Respublikos Vyriausybės nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+
 IV SKIRSNIS
 BENDROVĖS VALDYMAS
 
@@ -418,11 +462,17 @@ BENDROVĖS VALDYMAS
 
 1. Bendrovės valdymo organai yra visuotinis akcininkų susirinkimas, stebėtojų taryba, valdyba ir administracija.
 
-2. Akcinėje bendrovėje visuotinio akcininkų susirinkimo nutarimu gali būti sudaroma arba stebėtojų taryba, arba valdyba. Jeigu sudaroma tik valdyba, tai ji sudaroma šio įstatymo 24 straipsnyje nustatyta stebėtojų tarybos sudarymo tvarka.
+2. Akcinėje bendrovėje visuotinio akcininkų susirinkimo nutarimu gali būti nesudaroma arba stebėtojų taryba, arba valdyba. Jeigu sudaroma tik valdyba, tai ji sudaroma šio įstatymo 24 straipsnio antrojoje, trečiojoje ir penktojoje dalyse nustatyta stebėtojų tarybos sudarymo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
-3. Uždarojoje akcinėje bendrovėje visuotinio susirinkimo nutarimu gali būti nesudaromos nei stebėtojų taryba, nei valdyba. Jeigu nei vienas šių valdymo organų nesudaromi, tai valdybos funkcijos perduodamos bendrovės administracijos vadovui ir visuotiniam akcininkų susirinkimui. Jeigu nesudaromos stebėtojų taryba ir valdyba, uždarosios akcinės bendrovės administracijos vadovą renka visuotinis akcininkų susirinkimas.
+3. Uždarojoje akcinėje bendrovėje visuotinio susirinkimo nutarimu gali būti nesudaromos nei stebėtojų taryba, nei valdyba. Jeigu nesudaromas vienas ar abu šie valdymo organai, jo (jų) funkcijos, teisės ir atsakomybė perduodama kitiems valdymo organams. Jeigu nesudaromos stebėtojų taryba ir valdyba, uždarosios akcinės bendrovės administracijos vadovą renka visuotinis akcininkų susirinkimas. Jeigu sudaroma tik valdyba, tai ji sudaroma 24 straipsnio antrojoje, trečiojoje ir penktojoje dalyse nustatyta stebėtojų tarybos sudarymo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
-4. Jeigu bendrovėje kuris nors valdymo organas nesudaromas, tai funkcijų paskirstymas kitiems valdymo organams turi būti nurodytas bendrovės įstatuose.
+4. Jeigu bendrovėje kuris nors valdymo organas nesudaromas, tai funkcijų, teisių ir atsakomybės paskirstymas kitiems valdymo organams turi būti nurodytas bendrovės įstatuose.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 19 straipsnis. Visuotinis akcininkų susirinkimas
 
@@ -434,11 +484,11 @@ BENDROVĖS VALDYMAS
 
 1) keisti ir papildyti bendrovės įstatus;
 
-2) rinkti revizorių, stebėtojų tarybos narius, jeigu stebėtojų taryba nesudaroma – valdybos narius, o jeigu nesudaroma nei stebėtojų taryba, nei valdyba – rinkti administracijos vadovą;
+2) rinkti auditorių, revizorių, stebėtojų tarybos narius, jeigu stebėtojų taryba nesudaroma – valdybos narius, o jeigu nesudaroma nei stebėtojų taryba, nei valdyba – rinkti administracijos vadovą;
 
-3) atšaukti visuotinio akcininkų susirinkimo išrinktus stebėtojų tarybos ir valdybos narius, revizorių, administracijos vadovą;
+3) atšaukti visuotinio akcininkų susirinkimo išrinktus stebėtojų tarybos ir valdybos narius, revizorių (auditorių), administracijos vadovą;
 
-4) nustatyti revizoriaus atlyginimą, metines išmokas (tantjemas) iš pelno valdybos ir stebėtojų tarybos nariams;
+4) nustatyti revizoriaus atlyginimą bei audito paslaugų apmokėjimo sąlygas, metines išmokas (tantjemas) iš grynojo pelno valdybos ir stebėtojų tarybos nariams atsižvelgiant į šio įstatymo 47 straipsnio ketvirtosios dalies ir 48 straipsnio nuostatas;
 
 5) tvirtinti metinę finansinę atskaitomybę, priimti nutarimą dėl pelno paskirstymo;
 
@@ -452,6 +502,9 @@ BENDROVĖS VALDYMAS
 
 10) spręsti valdybai pavestus bendrovės veiklos klausimus, jeigu to prašo valdyba.
 
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+
 4. Visuotiniame akcininkų susirinkime dalyvaujantys akcininkai (jų įgaliotiniai) registruojami pasirašytinai registravimo sąraše. Registravimo sąraše turi būti nurodytas kiekvieno dalyvio turimų balsų skaičius. Šį sąrašą pasirašo susirinkimo pirmininkas ir sekretorius.
 
 5. Visuotinio akcininkų susirinkimo protokolą pasirašo susirinkimo pirmininkas, sekretorius ir nors vienas susirinkimo įgaliotas akcininkas. Prie protokolo pridedamas susirinkimo dalyvių sąrašas ir iš anksto raštu balsavusių akcininkų biuleteniai.
@@ -460,11 +513,15 @@ BENDROVĖS VALDYMAS
 
 1. Visuotinis akcininkų susirinkimas gali priimti nutarimus, jeigu jame dalyvauja akcininkai, turintys daugiau kaip 1/2 visų balsų skaičiaus. Jei nėra kvorumo, tai per 15 dienų turi būti sušauktas pakartotinis susirinkimas, kuris turi teisę priimti nutarimus pagal darbotvarkę, nesvarbu, kiek akcininkų besusirinktų. Jeigu nutarimui priimti reikia kurios nors klasės akcijų savininkų sutikimo, dėl tokio sutikimo nutarimą gali priimti atitinkamos klasės akcijų savininkų susirinkimas, kurio dalyviai turi daugiau kaip pusę šios klasės akcijų. Šiam susirinkimui sušaukti galioja visuotinio akcininkų susirinkimo sušaukimo tvarka.
 
-2. Akcininkas, turintis balsavimo teisę ir susipažinęs su darbotvarke bei nutarimo projektu, gali raštu pranešti visuotiniam akcininkų susirinkimui savo valią „už“ ar „prieš“ tik dėl pavienių nutarimų. Šie pranešimai yra įskaitomi į susirinkimo kvorumą ir balsavimo rezultatus tik raštu balsuotam klausimui.
+2. Akcininkas, turintis balsavimo teisę ir susipažinęs su darbotvarke bei nutarimo projektu, gali raštu pranešti visuotiniam akcininkų susirinkimui savo valią „už“ ar „prieš“ pavieniui dėl kiekvieno nutarimo. Šie pranešimai yra įskaitomi į susirinkimo kvorumą ir balsavimo rezultatus tik raštu balsuotam klausimui.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3. Balsavimas visuotiniame akcininkų susirinkime yra atviras. Dėl tų klausimų, dėl kurių nors vienas akcininkas pageidauja slapto balsavimo ir jeigu tam pritaria ne mažiau kaip 2 akcininkai, slaptas balsavimas yra privalomas.
 
-4. Susirinkimo nutarimai priimami paprasta dalyvaujančių susirinkime akcininkų balsų dauguma, išskyrus šio įstatymo numatytus atvejus, kuriems reikia kvalifikuotos balsų daugumos: pagal 10 straipsnio dešimtąją dalį, 19 straipsnio trečiosios dalies 1, 6, 7 punktus ir 48 straipsnio pirmosios dalies 6 punktą nutarimams ne mažiau 2/3 balsų.
+4. Susirinkimo nutarimai priimami paprasta dalyvaujančių susirinkime akcininkų balsų dauguma, išskyrus šio įstatymo numatytus atvejus, kurių nutarimams reikia ne mažiau kaip 2/3 dalyvaujančiųjų balsų: pagal 10 straipsnio dešimtąją dalį, 19 straipsnio trečiosios dalies 1, 5, 6, 7, 9 punktus, 31 straipsnio trečiąją dalį ir 48 straipsnio pirmosios dalies 6 punktą.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 21 straipsnis. Visuotinio akcininkų susirinkimo sušaukimas
 
@@ -474,7 +531,9 @@ BENDROVĖS VALDYMAS
 
 3. Neeilinis visuotinis akcininkų susirinkimas turi būti sušauktas, jeigu:
 
-1) bendrovės nuosavi aktyvai sumažėja iki 1/2 įstatinio kapitalo;
+1) bendrovės mokėtinos sumos ir įsipareigojimai didesni kaip 1/2 nuosavo kapitalo;
+Straipsnio punkto pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2) bendrovę numatoma reorganizuoti;
 
@@ -520,7 +579,9 @@ BENDROVĖS VALDYMAS
 
 1) klausimas, dėl kurio buvo priimtas nutarimas, įstatymo nustatyta tvarka nebuvo įrašytas į susirinkimo darbotvarkę;
 
-2) įstatymų numatytais atvejais ir terminais susirinkimo nutarimas nebuvo įregistruotas Lietuvos Respublikos įmonių rejestre;
+2) įstatymų numatytais atvejais ir terminais susirinkimo nutarimu pakeisti registravimo dokumentai ir duomenys nebuvo įregistruoti Lietuvos Respublikos įmonių rejestre;
+Straipsnio punkto pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3) buvo pažeista susirinkimo sušaukimo arba darbotvarkės priėmimo tvarka, nustatyta šio įstatymo 21 ir 22 straipsniuose;
 
@@ -534,11 +595,15 @@ BENDROVĖS VALDYMAS
 
 2. Stebėtojų tarybą renka visuotinis akcininkų susirinkimas. Renkant stebėtojų tarybą, kiekvienas akcininkas turi tokį balsų skaičių, kuris lygus jo akcijų balsų skaičiaus, nustatyto pagal šio įstatymo 16 straipsnį, ir stebėtojų tarybos narių skaičiaus sandaugai. Šiuos balsus akcininkas skirsto savo nuožiūra – už vieną ar kelis kandidatus. Išrinkti bus daugiau balsų surinkę kandidatai.
 
-3. Stebėtojų taryba renkama ne daugiau kaip 4 metams. Leidžiama stebėtojų tarybos narį atšaukti, taip pat pakartotinai išrinkti kitai kadencijai. Stebėtojų taryba savo veiklą pradeda pasibaigus ją išrinkusiam visuotiniam susirinkimui.
+3. Stebėtojų taryba renkama ne daugiau kaip 4 metams. Leidžiama stebėtojų tarybos narį atšaukti, taip pat pakartotinai išrinkti kitai kadencijai. Stebėtojų taryba savo veiklą pradeda pasibaigus ją išrinkusiam visuotiniam susirinkimui. Stebėtojų tarybos pirmininką renka tarybos nariai.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Stebėtojų tarybos nariu gali būti tik veiksnus fizinis asmuo. Kiekvienas kandidatas į stebėtojų tarybos narius privalo informuoti akcininkus, kur ir kokias pareigas jis turi. Stebėtojų tarybos nariu negali būti bendrovės valdybos narys, administracijos vadovas arba asmuo, kuris pagal Lietuvos Respublikos įstatymus neturi teisės eiti šių pareigų.
 
-5. Visuotinis akcininkų susirinkimas gali atšaukti visą stebėtojų tarybą arba pavienius jos narius. Jeigu atšaukiant pavienius narius nors vienas akcininkas balsuoja prieš, turi būti naujai renkama visa stebėtojų taryba.
+5. Visuotinis akcininkų susirinkimas gali atšaukti visą stebėtojų tarybą arba pavienius jos narius. Jeigu atšaukiant pavienius narius nors vienas akcininkas balsuoja prieš atšaukus narį, turi būti naujai renkama visa stebėtojų taryba.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 6. Stebėtojų taryba turi teisę skirti savo narį į valdybą ne daugiau kaip 6 mėnesiams. Jei tas pats stebėtojų tarybos narys pakartotinai paskiriamas laikinam darbui į valdybą, bendras šio darbo laikas neturi viršyti 12 mėnesių per 4 metus iš eilės. Stebėtojų tarybos narys, eidamas valdybos nario pareigas, negali dirbti stebėtojų taryboje.
 
@@ -546,7 +611,9 @@ BENDROVĖS VALDYMAS
 
 8. Stebėtojų tarybos narys gali atsistatydinti iš pareigų kadencijai nesibaigus, apie tai raštu įspėjęs stebėtojų tarybą ne vėliau kaip prieš keturiolika kalendorinių dienų.
 
-9. Už veiklą stebėtojų taryboje jos nariams visuotinis susirinkimas gali atlyginti (mokėti tantjemas) tik iš bendrovės pelno.
+9. Už veiklą stebėtojų taryboje jos nariams visuotinis akcininkų susirinkimas gali atlyginti (mokėti tantjemas) tik iš grynojo pelno, atsižvelgdamas į šio įstatymo 47 straipsnio ketvirtosios dalies ir 48 straipsnio nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 25 straipsnis. Stebėtojų tarybos įgaliojimai
 
@@ -588,17 +655,23 @@ BENDROVĖS VALDYMAS
 
 2. Valdybos nariu gali būti skiriamas arba renkamas tik veiksnus fizinis asmuo. Kiekvienas kandidatas į valdybos narius privalo informuoti stebėtojų tarybą, kur ir kokias pareigas jis turi. Bendrovės valdybos nariu negali būti skiriamas arba renkamas:
 
-1) bendrovės arba Lietuvos Respublikoje įregistruotos ją patronuojančios bendrovės stebėtojų tarybos narys, išskyrus 24 straipsnio penktojoje dalyje numatytą atvejį;
+1) bendrovės arba Lietuvos Respublikoje įregistruotos ją patronuojančios bendrovės stebėtojų tarybos narys, išskyrus 24 straipsnio šeštojoje dalyje numatytą atvejį;
+Straipsnio punkto pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2) asmuo, kuris pagal Lietuvos Respublikos įstatymus neturi teisės eiti šių pareigų.
 
 Įstatuose taip pat gali būti numatomi papildomi reikalavimai valdybos nariui.
 
-3. Valdybos narius ir jos pirmininką ne daugiau kaip 4 metams skiria stebėtojų taryba, o kai jos nėra, renka visuotinis akcininkų susirinkimas. Valdybos nario kadencijų skaičius neribojamas.
+3. Valdybos narius ir jos pirmininką ne daugiau kaip 4 metams skiria stebėtojų taryba, o kai jos nėra, valdybos narius renka visuotinis akcininkų susirinkimas. Valdybos nario kadencijų skaičius neribojamas.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Valdybos narys gali atsistatydinti iš pareigų kadencijai nesibaigus, apie tai raštu įspėjęs valdybą ne vėliau kaip prieš 14 kalendorinių dienų.
 
-5. Už darbą valdyboje jos nariams visuotinis akcininkų susirinkimas gali atlyginti (mokėti tantjemas) tik iš bendrovės pelno. Valdybos nariai gauna pareiginį atlyginimą tuo atveju, jei jie su bendrove yra sudarę darbo sutartį.
+5. Už darbą valdyboje jos nariams visuotinis akcininkų susirinkimas gali atlyginti (mokėti tantjemas) tik iš grynojo pelno, atsižvelgdamas į šio įstatymo 47 straipsnio ketvirtosios dalies ir 48 straipsnio nuostatas. Valdybos nariai gauna pareiginį atlyginimą tuo atveju, jei jie su bendrove yra sudarę darbo sutartį.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 27 straipsnis. Valdybos įgaliojimai ir atsakomybė
 
@@ -614,7 +687,7 @@ BENDROVĖS VALDYMAS
 
 4) administracijos vadovo ir jo pavaduotojų (direktorių) pareiginius nuostatus, įmonės padalinių nuostatus, administracijos darbo reglamentą.
 
-3. Valdyba analizuoja ir aprobuoja administracijos ir revizoriaus pateiktą medžiagą apie:
+3. Valdyba analizuoja ir aprobuoja administracijos ir revizoriaus (auditoriaus) pateiktą medžiagą apie:
 
 1) gamybinės, techninės, mokslinių tyrimų, konstravimo ir eksperimentinių darbų bei kitos ūkinės veiklos strategiją;
 
@@ -626,7 +699,10 @@ BENDROVĖS VALDYMAS
 
 5) ketvirčių ir metų ūkinės veiklos rezultatus, bendrovės finansinės atskaitomybės projektą, pajamų ir išlaidų sąmatas, pelno paskirstymo projektą, inventorizacijos ir kitus vertybių apskaitos duomenis;
 
-6) revizijų rezultatus.
+6) revizijų bei audito rezultatus.
+
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Valdyba privalo laiku rengti visuotinius akcininkų susirinkimus, sudaryti jų darbotvarkę, pateikti akcininkams bendrovės metinę finansinę atskaitomybę, pelno paskirstymo projektą, ataskaitą apie bendrovės veiklą bei kitą reikiamą informaciją darbotvarkės klausimams svarstyti.
 
@@ -634,21 +710,25 @@ BENDROVĖS VALDYMAS
 
 6. Valdybai draudžiama riboti revizoriaus įgaliojimus ar kitaip trukdyti jo darbą.
 
-7. Valdybos sprendimams dėl didesnės kaip 1/10 bendrovės įstatinio kapitalo vertės ilgalaikio turto dalies pardavimo, perleidimo ar nuomos reikalingas visuotinio akcininkų susirinkimo nutarimas.
+7. Valdybos sprendimams dėl didesnės kaip 1/20 bendrovės įstatinio kapitalo vertės ilgalaikio turto dalies pardavimo, perleidimo, nuomos ar įkeitimo, taip pat laidavimo ar garantavimo juo kitų subjektų prievolių įvykdymą reikalingas visuotinio akcininkų susirinkimo nutarimas. Tokių sandorių, sudaromų be visuotinio akcininkų susirinkimo nutarimo, suminė vertė ūkiniais metais negali būti didesnė kaip 1/20 bendrovės įstatinio kapitalo vertės.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 8. Valdybos pirmininkas ir nariai privalo solidariai atlyginti bendrovei nuostolius, padarytus dėl valdybos nutarimų, priimtų pažeidžiant bendrovės įstatus, šį ir kitus Lietuvos Respublikos įstatymus. Nuo pareigos atlyginti nuostolius atleidžiami tie asmenys, kurie balsavo prieš tokį nutarimą arba nedalyvavo posėdyje jį priimant ir jei per 7 dienas po to, kai sužinojo ar turėjo sužinoti apie tokį nutarimą, įteikė posėdžio pirmininkui rašytinį protestą. Valdybos nario atsistatydinimas ar pašalinimas iš užimamų pareigų neatleidžia jo nuo padarytų dėl jo kaltės nuostolių atlyginimo. Valdybos narys gali būti atleidžiamas nuo atlyginimo nuostolių, kuriuos jis padarė atlikdamas savo pareigas, jeigu jis rėmėsi bendrovės dokumentais ir kita informacija, kurios tikrumu nebuvo pagrindo abejoti, arba veikė neviršydamas normalios gamybinės ar ūkinės rizikos laipsnio. Ginčai dėl nuostolių atlyginimo sprendžiami teismo.
 
 9. Jeigu šio įstatymo ir bendrovės įstatų nustatytos akcininkų teisės buvo įgyvendintos teisminiu būdu, tai valdybos nariai solidariai atlygina teismo išlaidas ir nuostolius, kuriuos akcininkai turėjo dėl jų teisių ignoravimo.
 
-10. Valdybos posėdžio šaukimo iniciatyvos teisę turi valdybos pirmininkas, taip pat nariai, jeigu tam pritaria daugiau kaip pusė valdybos narių. Valdybos posėdis yra teisėtas, jeigu jame dalyvauja daugiau kaip pusė narių, o priimti sprendimai yra teisėti, kai už juos balsavo ne mažiau kaip pusė valdybos narių. Valdybos nariai turi lygias balso teises. Jei balsai pasiskirsto po lygiai, lemia valdybos pirmininko balsas.
+10. Valdybos posėdžio šaukimo iniciatyvos teisę turi valdybos pirmininkas, taip pat nariai, jeigu tam pritaria daugiau kaip pusė valdybos narių. Valdybos posėdis yra teisėtas, jeigu jame dalyvauja daugiau kaip pusė narių, o priimti sprendimai yra teisėti, kai už juos balsavo ne mažiau kaip pusė valdybos narių. Valdybos nariai turi lygias balso teises. Jei balsai pasiskirsto po lygiai, lemia valdybos pirmininko balsas. Valdybos narys neturi teisės balsuoti, kai valdybos posėdis sprendžia jo materialinės atsakomybės ar personalinius jo darbo bendrovėje klausimus.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 11. Valdybos nariai privalo saugoti bendrovės paslaptis.
 
 12. Valdyba savo funkcijas atlieka įstatuose nustatytą laiką arba iki bus paskirta ar išrinkta ir pradės dirbti nauja valdyba.
 
-28 straipsnis. Bendrovės revizorius
+28 straipsnis. Bendrovės revizorius ir auditorius
 
-1. Bendrovėje turi būti bent vienas revizorius, kurį renka visuotinis akcininkų susirinkimas bendrovės įstatuose nustatytam, bet ne ilgesniam kaip 4 metų laikui. Juo gali būti veiksnus fizinis asmuo, turintis kvalifikacinį diplomą, arba juridinis asmuo, turintis teisę teikti audito paslaugas. Revizoriumi negali būti renkamas bendrovės darbuotojas, stebėtojų tarybos bei valdybos narys, taip pat akcininkas, turintis daugiau kaip 10 procentų bendrovės akcijų.
+1. Bendrovėje, ūkiniams metams pasibaigus, iki visuotinio akcininkų susirinkimo privalo būti patikrinta buhalterinė apskaita ir finansinė atskaitomybė. Tikrina revizorius arba auditorius. Revizoriumi arba auditoriumi gali būti veiksnus fizinis asmuo, turintis kvalifikacijos atestatą, arba įmonė, teikianti buhalterinės apskaitos ar audito paslaugas. Revizorių (auditorių) renka visuotinis akcininkų susirinkimas bendrovės įstatuose nustatytam, bet ne ilgesniam kaip 4 metų laikui. Revizoriumi (auditoriumi) negali būti renkamas bendrovės darbuotojas, stebėtojų tarybos bei valdybos narys, taip pat akcininkas, turintis daugiau kaip 10 procentų bendrovės akcijų.
 
 2. Revizorius kontroliuoja bendrovės finansinę veiklą. Revizoriaus darbo tvarką nustato jo darbo reglamentas, kurį tvirtina visuotinis akcininkų susirinkimas.
 
@@ -662,13 +742,16 @@ BENDROVĖS VALDYMAS
 
 4. Patronuojančios bendrovės revizorius turi teisę tikrinti dukterinę bendrovę.
 
-5. Bendrovės administracija ir valdyba privalo pateikti revizoriui jo reikalaujamus buhalterinius-finansinius dokumentus.
+5. Bendrovės administracija ir valdyba privalo pateikti revizoriui (auditoriui) jo reikalaujamus buhalterinius-finansinius dokumentus.
 
-6. Už darbą revizoriui bendrovė moka atlyginimą, kurio dydį nustato visuotinis akcininkų susirinkimas.
+6. Už darbą revizoriui (auditoriui) bendrovė moka atlyginimą. Jo dydį ar darbo apmokėjimo sąlygas nustato visuotinis akcininkų susirinkimas.
 
 7. Revizorius privalo saugoti bendrovės paslaptis, kurias sužino kontroliuodamas bendrovės veiklą.
 
 8. Bendrovės revizorius įstatymų nustatyta tvarka atsako už nepatenkinamą bendrovės veiklos kontrolę ir veiklos trūkumų slėpimą.
+
+Straipsnio pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 29 straipsnis. Administracija
 
@@ -701,31 +784,47 @@ BENDROVĖS KAPITALAS
 
 30 straipsnis. Kapitalo sudėtis
 
-1. Bendrovės kapitalas skirstomas į nuosavą ir skolintą. Nuosavas kapitalas formuojamas iš akcininkų įnašų, obligacijų emisijos kainos ir nominalios vertės skirtumo įplaukų, iš bendrovės pelno. Skolintas kapitalas susiformuoja platinant išleistas obligacijas, imant kreditus ir kitaip skolinantis lėšų.
+1. Bendrovės kapitalas skirstomas į nuosavą ir skolintą. Nuosavas kapitalas formuojamas iš akcijų emisijos kainos ir bendrovės pelno. Skolintas kapitalas susiformuoja platinant išleistas obligacijas, imant kreditus ir kitaip skolinantis lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2. Nuosavą bendrovės kapitalą sudaro:
 
 1) įstatinis kapitalas;
 
-2) kapitalo rezervo fondas;
+2) akcijų priedai (nominalios vertės perviršijimas);
 
-3) privalomasis atsargos fondas;
+3) perkainojimo rezervas;
 
-4) pelno rezervo fondas;
+4) privalomasis rezervas;
 
-5) pelnas.
+5) kiti rezervai;
+
+6) nepaskirstytasis pelnas (nuostolis);
+
+7) dotacijos ir negrąžintos subsidijos;
+
+8) atidėtosios išlaidos.
+Atidėtosios išlaidos – einamojo laikotarpio sąnaudų didinimo arba pajamų mažinimo būdu formuojamos išlaidos, numatomos ateinantiems laikotarpiams tam, kad būtų teisingai atspindėti tų laikotarpių veiklos rezultatai.
+
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3. Bendrovės nuosavi aktyvai negali būti mažesni už įstatinį kapitalą. Įstatinio kapitalo dydžiu laikomas įstatymų nustatyta tvarka įregistruotas įstatinis kapitalas. Jeigu bendrovės nuosavi aktyvai tapo mažesni už įstatinį kapitalą, valdyba pagal savo kompetenciją privalo tokią būklę ištaisyti arba sušaukti neeilinį visuotinį akcininkų susirinkimą įstatinio kapitalo sumažinimui apsvarstyti.
 
-31 straipsnis. Rezervų fondai
+31 straipsnis. Rezervai ir jų sudėtis
 
-1. Kapitalo rezervo fondas formuojamas iš pelnui nepriskirtų lėšų, kurias sudaro bendrovės naujų akcijų bei obligacijų emisijos kainos ir nominalios vertės skirtumas.
+1. Perkainojimo rezervas – tai ilgalaikio materialiojo ir finansinio turto vertės padidėjimo suma, gauta perkainojus turtą. Perkainojimo rezervas mažinamas, kai perkainotas turtas parduodamas arba nurašomas. Perkainojimo rezervu negalima mažinti nuostolių. Perkainojimo rezervu gali būti didinamas įstatinis kapitalas 42 straipsnyje nustatyta tvarka.
 
-2. Privalomasis atsargos fondas formuojamas iš metinių pelno atskaitymų 48 straipsnio penktojoje dalyje nustatyta tvarka ir naudojamas nuostoliams atlyginti.
+2. Privalomasis rezervas formuojamas iš grynojo pelno atskaitymų 48 straipsnio penktojoje dalyje nustatyta tvarka ir naudojamas nuostoliams padengti. Mažinant įstatinį kapitalą, privalomasis rezervas gali būti sumažintas išlaikant šio įstatymo 48 straipsnio penktojoje dalyje nurodytą santykį. Privalomojo rezervo skirtumas mažinant įstatinį kapitalą priskiriamas prie ataskaitinio laikotarpio paskirstytinojo rezultato.
 
-3. Pelno dalis, neišmokėta dividendo forma ar nepanaudota kitaip, kaupiama pelno rezervo fonde.
+3. Kitus rezervus sudaro nepaskirstytinieji ir paskirstytinieji rezervai. Nepaskirstytinieji rezervai sudaromi įstatymo ir bendrovės įstatų nustatyta tvarka konkretiems tikslams įgyvendinti pervedant dalį ataskaitinio laikotarpio grynojo pelno. Nepaskirstytinieji rezervai sudaromi, mažinami ir naikinami visuotinio akcininkų susirinkimo nutarimu ne mažiau kaip 2/3 balsų. Mažinant ir naikinant nepaskirstytinuosius rezervus, tuo dydžiu didinamas įstatinis kapitalas ir proporcingai akcininkų turimų akcijų nominaliai vertei didinama akcijų nominali vertė arba išleidžiamos naujos akcijos.
+Paskirstytinieji rezervai sudaromi ir naudojami tik bendrovės įstatuose nustatyta tvarka. Iš šių rezervų gali būti didinamas įstatinis kapitalas, kartu proporcingai akcininkų turimų akcijų nominaliai vertei didinama akcijų nominali vertė arba išleidžiamos naujos akcijos.
 
-4. Jei kapitalo rezervo ir privalomasis atsargos fondai sudaro mažiau kaip 1/10 įstatinio kapitalo, tai šių fondų lėšos gali būti panaudotos tik bendrovės nuostoliams atlyginti ir tik tuo atveju, jei šių nuostolių negalima padengti iš pelno ar pelno rezervo fondo.
+4. Šio straipsnio trečiojoje dalyje numatyti rezervai yra sudaromi tik po to, kai yra sudarytas šio straipsnio antrojoje dalyje nustatytas privalomasis rezervas.
+
+Straipsnio pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 32 straipsnis. Akcijos
 
@@ -733,7 +832,14 @@ BENDROVĖS KAPITALAS
 
 2. Akcijos nominali vertė turi būti nurodyta litais be jo dalių (centų). Akcijos emisijos kaina turi būti ne mažesnė už jos nominalią vertę.
 
-3. Akcijos pagal disponavimo būdą skirstomos į vardines ir pareikštines, o pagal suteikiamas teises – į paprastąsias ir privilegijuotąsias.
+3. Akcijos skirstomos į rūšis:
+
+1) pagal disponavimo būdą – į vardines ir pareikštines;
+
+2) pagal suteikiamas teises – į paprastąsias ir privilegijuotąsias.
+
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Uždarosios akcinės bendrovės akcijos gali būti tik vardinės, jų perdavimo tvarka nustatoma įstatuose. Šios akcijos neregistruojamos Vertybinių popierių komisijoje. Akcinių bendrovių akcijų emisija turi būti įregistruota Vertybinių popierių komisijoje.
 
@@ -761,13 +867,20 @@ BENDROVĖS KAPITALAS
 
 8) valdybos pirmininko ir stebėtojų tarybos pirmininko (jei stebėtojų taryba nesudaroma – valdybos pirmininko pavaduotojo) parašai ar jų parašų faksimilinės reprodukcijos.
 
-Informaciją, kuri turi būti pateikta apie nematerialias akcijas vertybinių popierių sąskaitose, nustato norminiai aktai, reglamentuojantys vertybinių popierių ir jų cirkuliacijos apskaitą.
+Informaciją, kuri turi būti pateikta apie nematerialias akcijas vertybinių popierių sąskaitose, nustato norminiai aktai, reglamentuojantys vertybinių popierių ir jų cirkuliacijos apskaitą. Sertifikatas gali būti išduotas bet kokiam akcijų kiekiui, nurodant akcijų numerius.
 
-9. Akcijos pagal jų savininkams suteikiamas teises skirstomos į klases. Skirtingų klasių akcijų suteikiamos teisės turi būti nurodytos bendrovės įstatuose.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+
+9. Vienos rūšies akcijos pagal jų savininkams suteikiamas teises skirstomos į klases. Skirtingų klasių akcijų suteikiamos teisės turi būti nurodytos bendrovės įstatuose. Visų tos pačios klasės akcijų nominalios vertės turi būti vienodos.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 10. Akcijos į apyvartą gali būti išleidžiamos įregistravus bendrovę ar padidinus jos įstatinį kapitalą ir visiškai apmokėjus šias akcijas emisijos kaina.
 
-11. Bendrovei draudžiama išleisti akcijas, kurias galima keisti į obligacijas. Konvertuojamąsias obligacijas (kurias galima keisti į akcijas) bendrovė gali išleisti tik šio įstatymo 43 straipsnio ketvirtojoje dalyje numatytu atveju. Kitokias, šiame įstatyme nenumatytų rūšių akcijas išleisti draudžiama.
+11. Bendrovei draudžiama išleisti akcijas, kurias galima keisti į obligacijas. Konvertuojamąsias obligacijas (kurias galima keisti į akcijas) bendrovė gali išleisti tik šio įstatymo 43 straipsnio trečiojoje dalyje numatytu atveju. Kitokias, šiame įstatyme nenumatytų rūšių akcijas išleisti draudžiama.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 12. Likviduojamos bendrovės akcijų apyvarta leidžiama tik iki jos likvidatorių nustatyto atsiskaitymo su akcininkais termino pabaigos.
 
@@ -775,7 +888,9 @@ Informaciją, kuri turi būti pateikta apie nematerialias akcijas vertybinių po
 
 1. Iki steigiamos bendrovės įregistravimo arba jos įstatinio kapitalo padidinimo ir visiško akcijų apmokėjimo akcijas pasirašęs asmuo neturi teisės perleisti pasirašytų akcijų kitiems asmenims.
 
-2. Įregistravus bendrovę arba padidinus jos įstatinį kapitalą, asmenims, pasirašiusiems akcijas ir sumokėjusiems pradinius įnašus, išduodami laikinieji akcininkų pažymėjimai. Laikinasis akcininko pažymėjimas yra terminuotas investicijų vertybinis popierius, turintis vardinių akcijų rekvizitus ir nesantis viešosios apyvartos objektu. Šiame pažymėjime turi būti nurodyta, už kiek pasirašytų akcijų sumokėta suma ir šio pažymėjimo galiojimo terminas. Valdyba turi teisę pratęsti laikinųjų akcininko pažymėjimų galiojimo terminą. Sumokėjus visą akcijų emisijos kainą, laikinieji akcininko pažymėjimai turi būti pakeisti į materialias akcijas arba akcijos pažymėtos atitinkamais įrašais vertybinių popierių sąskaitose.
+2. Įregistravus bendrovę arba padidinus jos įstatinį kapitalą, asmenims, pasirašiusiems akcijas ir sumokėjusiems pradinius įnašus, išduodami laikinieji akcininkų pažymėjimai, išskyrus šio straipsnio trečiojoje dalyje nurodytus atvejus. Laikinasis akcininko pažymėjimas yra terminuotas investicijų vertybinis popierius, turintis vardinių akcijų rekvizitus ir nesantis viešosios apyvartos objektu. Šiame pažymėjime turi būti nurodyta, už kiek pasirašytų akcijų sumokėta suma ir šio pažymėjimo galiojimo terminas. Valdyba turi teisę pratęsti laikinųjų akcininko pažymėjimų galiojimo terminą. Sumokėjus visą akcijų emisijos kainą, laikinieji akcininko pažymėjimai turi būti pakeisti į materialias akcijas arba akcijos pažymėtos atitinkamais įrašais vertybinių popierių sąskaitose.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3. Nevisiškai apmokėtos nematerialios akcijos pažymimos įrašu šias akcijas pasirašiusio asmens vertybinių popierių sąskaitoje – nurodama sumokėta už šias akcijas suma, iki visiško jos apmokėjimo trūkstama suma ir mokėjimo termino pabaiga. Šie duomenys taip pat nurodomi akcininkui išduodamame jo vertybinių popierių sąskaitos išraše.
 
@@ -783,7 +898,9 @@ Informaciją, kuri turi būti pateikta apie nematerialias akcijas vertybinių po
 
 34 straipsnis. Vardinės ir pareikštinės akcijos
 
-1. Materialios vardinės akcijos savininkas (akcininkas) yra tas fizinis ar juridinis asmuo, kuris yra nurodytas akcijoje ir įrašytas į bendrovės akcininkų registracijos knygą. Akcininkų registracijos knygoje turi būti įrašyti tokie duomenys apie akcininką: vardas ir pavardė (pavadinimas), adresas (buveinė), turimų akcijų skaičius.
+1. Materialios vardinės akcijos savininkas (akcininkas) yra tas fizinis ar juridinis asmuo, kuris yra nurodytas akcijoje ir įrašytas į bendrovės akcininkų registracijos knygą. Akcininkų registracijos knygoje turi būti įrašyti tokie duomenys apie akcininką: vardas ir pavardė (pavadinimas), adresas (buveinė), turimų akcijų skaičius, akcijų nominali vertė.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2. Materialios vardinės akcijos perleidžiamos kitiems asmenims padarant atitinkamą įrašą akcijoje (sertifikate) – indosamentą. Indosamento formai ir vardinių akcijų savininko identifikavimui taikomos Lietuvos Respublikos vekselių įstatymo 12, 13 ir 16 straipsnių nuostatos.
 
@@ -802,11 +919,15 @@ savininkų teisę šio įstatymo nustatyta tvarka parduoti ar kitaip perleisti a
 
 1. Paprastosios akcijos sudaro pagrindinę bendrovės akcijų dalį. Privilegijuotųjų akcijų nominali vertė negali būti didesnė kaip 1/3 įstatinio kapitalo.
 
-2. Paprastųjų akcijų savininkų turtinės teisės į dividendą ir likviduojamos bendrovės turto dalį gali būti įgyvendintos tik po to, kai yra patenkinti privilegijuotųjų akcijų savininkų reikalavimai. Paprastųjų akcijų savininkai turi teisę gauti naujų akcijų, kurios išleidžiamos, kai iš bendrovės pelno rezervo fondo padidinamas įstatinis kapitalas. Jeigu įstatinis kapitalas padidinamas iš kapitalo rezervo fondo, tai gauti naujų akcijų privilegijuotųjų ir paprastųjų akcijų savininkai turi lygias teises.
+2. Paprastųjų akcijų savininkų turtinės teisės į dividendą ir likviduojamos bendrovės turto dalį gali būti įgyvendintos tik po to, kai yra patenkinti privilegijuotųjų akcijų savininkų reikalavimai. Paprastųjų akcijų savininkai turi teisę gauti naujų akcijų, kurios išleidžiamos, kai iš nepaskirstytojo pelno fondo padidinamas įstatinis kapitalas. Jeigu įstatinis kapitalas padidinamas iš akcijų priedų, tai gauti naujų akcijų privilegijuotųjų ir paprastųjų akcijų savininkai turi lygias teises.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3. Bendrovės įstatuose ar akcijų pasirašymo sutartyje paprastųjų akcijų savininkams nustatyti dividendo dydį draudžiama.
 
-4. Privilegijuotųjų akcijų suteikiamos turtinės ir neturtinės teisės, taip pat jų pakeitimo tvarka turi būti nustatyta iš anksto, iki jas parduodant, ir įrašyta bendrovės įstatuose.
+4. Privilegijuotųjų akcijų suteikiamos turtinės ir neturtinės teisės, taip pat jų pakeitimo tvarka turi būti nustatyta iš anksto, iki jas parduodant, ir įrašyta bendrovės įstatuose. Dividendo dydis nustatomas procentais skaičiuojant nuo akcijos nominalios vertės.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 5. Jeigu privilegijuotosiose akcijose nurodytam dividendui išmokėti pelno nepakanka, tai visos privilegijuotosios akcijos su skirtingomis dividendo normomis gauna proporcingai mažesnio dydžio dividendą.
 
@@ -832,13 +953,20 @@ savininkų teisę šio įstatymo nustatyta tvarka parduoti ar kitaip perleisti a
 
 37 straipsnis. Žemės ūkio produkcijos gamintojų akcijos
 
-1. Žemės ūkio produkcijos gamintojų akcijos yra žemės ūkio produkcijos gamintojų, kurie yra žaliavų tiekėjai arba paslaugų vartotojai, taip pat jų įkurtų kooperatyvų įsigytos žemės ūkio aptarnavimo ir žemės ūkio produkcijos perdirbimo įmonių akcijos. Šios akcijos yra materialios paprastosios vardinės akcijos.
+1. Žemės ūkio produkcijos gamintojų akcijos yra Lietuvos Respublikos Vyriausybės nustatyta tvarka lengvatinėmis sąlygomis parduotos akcijos, kurias įsigijo žemės ūkio produkcijos gamintojai (žaliavų tiekėjai arba paslaugų vartotojai), taip pat jų kooperatinės bendrovės (kooperatyvai). Šios akcijos yra paprastosios vardinės akcijos.
 
-2. Žemės ūkio produkcijos gamintojų akcijų cirkuliacijos sfera apribojama neterminuotai. Žemės ūkio produkcijos gamintojų akcijų statusas negali būti keičiamas.
+2. Šia tvarka įsigytos akcijos žemės ūkio produkcijos gamintojų akcijų statusą įgyja nuo jų įsigijimo dienos, išskyrus atvejus, kai tokios akcijos buvo parduotos arba kitaip perleistos ne žemės ūkio produkcijos gamintojams iki 1994 m. liepos 21 dienos.
+
+3. Žemės ūkio produkcijos gamintojų akcijų cirkuliacijos sritis ribojama. Šių akcijų savininkai turi teisę jas parduoti ar kitaip perleisti tik žemės ūkio produkcijos gamintojams ir jų kooperatinėms bendrovėms (kooperatyvams) Lietuvos Respublikos Vyriausybės nustatyta tvarka. Žemės ūkio produkcijos gamintojų akcijų statusas negali būti keičiamas.
+
+Straipsnio pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 38 straipsnis. Obligacijos
 
-1. Akcinės bendrovės obligacija yra terminuotas kredito vertybinis popierius, suteikiantis teisę jo savininkui į metines palūkanas ir kitas teises, kurios yra nurodytos obligacijoje arba nutarime išleisti obligacijas. Pasibaigus obligacijos terminui, ji suteikia teisę gauti iš akcinės bendrovės pinigų sumą, lygią obligacijos nominaliai vertei. Obligacijos savininkui metinės palūkanos nemokamos, jeigu taip nurodyta obligacijoje (nutarime išleisti obligacijas) ir jos emisijos kaina mažesnė už nominalią vertę. Obligacijos gali būti nematerialios, tada jos pažymimos įrašais jų savininkų vertybinių popierių sąskaitose. Obligacijų ir jų cirkuliacijos apskaitai taikomos 32 straipsnio penktosios- aštuntosios dalių ir 34 straipsnio antrosios ir ketvirtosios dalių nuostatos.
+1. Akcinės bendrovės obligacija yra terminuotas kredito vertybinis popierius, suteikiantis teisę jo savininkui į metines palūkanas ir kitas teises, kurios yra nurodytos obligacijoje arba nutarime išleisti obligacijas. Pasibaigus obligacijos terminui, ji suteikia teisę gauti iš akcinės bendrovės pinigų sumą, lygią obligacijos nominaliai vertei. Obligacijos savininkui metinės palūkanos nemokamos, jeigu taip nurodyta obligacijoje (nutarime išleisti obligacijas). Obligacijos gali būti nematerialios, tada jos pažymimos įrašais jų savininkų vertybinių popierių sąskaitose. Obligacijų ir jų cirkuliacijos apskaitai taikomos 32 straipsnio penktosios- aštuntosios dalių ir 34 straipsnio antrosios ir ketvirtosios dalių nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2. Akcinėms bendrovėms, kurių įstatinis kapitalas nevisiškai apmokėtas, išleisti obligacijas draudžiama, išskyrus tą atvejį, kai jos platinamos tik šių bendrovių darbuotojams ar akcininkams. Akcinės bendrovės leidžiamų obligacijų nominali vertė negali viršyti apmokėto įstatinio kapitalo, o esant trečiosios šalies garantijoms – negali viršyti apmokėto įstatinio kapitalo ir suteiktų garantijų dydžio sumos.
 
@@ -872,7 +1000,9 @@ savininkų teisę šio įstatymo nustatyta tvarka parduoti ar kitaip perleisti a
 
 40 straipsnis. Akcijų pasirašymas
 
-1. Akcijų pasirašymas yra sutartis tarp bendrovės ir fizinio ar juridinio asmens, kuria viena šalis įsipareigoja pateikti tam tikrą skaičių naujų akcijų, o kita šalis – apmokėti visą pasirašytų akcijų emisijos kainą.
+1. Akcijų pasirašymas yra sutartis tarp bendrovės ir fizinio ar juridinio asmens, kuria viena šalis įsipareigoja pateikti tam tikrą skaičių naujų akcijų, o kita šalis – apmokėti visą pasirašytų akcijų emisijos kainą. Steigiamos uždarosios akcinės bendrovės akcijų pasirašymo ir bendrovės steigimo sutartis gali būti vienas dokumentas.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2. Bendrovės akcijų pasirašymo sutartyje turi būti nurodyta:
 
@@ -916,8 +1046,10 @@ Akcijų pasirašymo sutarties projektą rengia, skelbia ir už duomenų teisingu
 
 2. Bendrovės išleistos akcijos turi būti visiškai apmokėtos per akcijų pasirašymo sutartyje nustatytą laiką, kuris negali būti ilgesnis kaip 1 metai nuo sutarties pasirašymo dienos. Akcijų pasirašymo sutartyje turi būti nurodyti akcijų apmokėjimo terminai, tarp jų ir pradinio įnašo.
 
-3. Pradiniai įnašai pinigais turi būti ne mažesni kaip 1/4 akcijų emisijos kainos. Jie akcijų pasirašymo sutartyje nustatytu laiku mokami į kaupiamąją sąskaitą, kurioje esančias lėšas bendrovė gali naudoti tik po jos įregistravimo. Jeigu likusi akcijų emisijos kaina apmokama nepiniginiais (turtiniais) įnašais ir šie įnašai daromi dalimis, jie įskaitomi tik po to, kai nustatyta tvarka įvertintas ir patvirtintas paskutinis turtinis įnašas.
-Jeigu pradiniai įnašai nemokami pinigais, tai tada visa akcijų kaina turtiniais įnašais turi būti padengta iš karto per pradinių įnašų mokėjimo terminą.
+3. Pradiniai įnašai pinigais turi būti ne mažesni kaip 1/4 akcijų emisijos kainos. Nepiniginiai (turtiniai) įnašai už pasirašytas akcijas daromi akcijų pasirašymo sutartyje nustatytais terminais. Jie akcijų pasirašymo sutartyje nustatytu laiku mokami į kaupiamąją sąskaitą, kurioje esančias lėšas bendrovė gali naudoti tik po jos įregistravimo. Jeigu likusi akcijų emisijos kaina apmokama nepiniginiais (turtiniais) įnašais ir šie įnašai daromi dalimis, jie įskaitomi tik po to, kai nustatyta tvarka įvertintas ir patvirtintas paskutinis turtinis įnašas.
+Jeigu už kitų laidų (išskyrus pirmosios) akcijas pradiniai įnašai nemokami pinigais, tai tada visa akcijų kaina turtiniais įnašais turi būti padengta iš karto per pradinių įnašų mokėjimo terminą.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Nepiniginius (turtinius) įnašus įvertina bendrovės revizorius arba valdybos (steigėjų) paskirtas nepriklausomas ekspertas ar jų komisija. Po to, kai visuotinis akcininkų susirinkimas patvirtino nepiniginių (turtinių) įnašų įvertinimą, akcijos tampa apmokėtomis.
 
@@ -931,7 +1063,9 @@ Jeigu pradiniai įnašai nemokami pinigais, tai tada visa akcijų kaina turtinia
 
 1. Bendrovės įstatinis kapitalas didinamas, jeigu visuotinis akcininkų susirinkimas ne mažiau kaip 2/3 balsų nutaria išleisti naujas akcijas arba padidinti išleistų akcijų nominalią vertę ir atitinkamai pakeisti įstatus. Išleisti naujas akcijas arba didinti akcijų nominalią vertę bendrovė gali tik tuomet, kai visiškai apmokėtas jos įstatinis kapitalas (paskutinės laidos akcijų emisijos kaina).
 
-2. Bendrovės įstatų pakeitimai dėl įstatinio kapitalo padidinimo registruojami Įmonių rejestro įstatymo nustatyta tvarka po to, kai pasirašytos akcijos ir surinkti pradiniai įnašai.
+2. Bendrovės įstatų pakeitimai dėl įstatinio kapitalo padidinimo registruojami Įmonių rejestro įstatymo nustatyta tvarka po to, kai pasirašytos akcijos ir surinkti pradiniai įnašai. Jeigu per akcijoms pasirašyti skirtą laiką išplatintos ne visos akcijos, tai visuotinio akcininkų susirinkimo nutarimu keičiami įstatai ir nustatomas įstatinio kapitalo dydis. Šiuo atveju įstatinio kapitalo padidėjimas gali būti ne didesnis kaip išplatintų akcijų nominali vertė.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3. Įstatinis kapitalas laikomas padidintu tik įregistravus bendrovės įstatų pakeitimus Lietuvos Respublikos įmonių rejestre.
 
@@ -949,15 +1083,21 @@ Jeigu pradiniai įnašai nemokami pinigais, tai tada visa akcijų kaina turtinia
 
 44 straipsnis. Įstatinio kapitalo didinimas iš bendrovės lėšų
 
-1. Įstatinis kapitalas gali būti didinamas visuotinio susirinkimo nutarimu iš pelno rezervo ar kapitalo rezervo fondų išleidžiant naujas akcijas, kurios nemokamai perduodamos akcininkams, arba padidinant anksčiau išleistų akcijų nominalias vertes.
+1. Įstatinis kapitalas gali būti didinamas visuotinio susirinkimo nutarimu iš nepaskirstytojo rezultato, akcijų priedų ar rezervų išleidžiant naujas akcijas, kurios nemokamai perduodamos akcininkams, arba padidinant anksčiau išleistų akcijų nominalias vertes.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2. Padidinti įstatinį kapitalą visuotinis susirinkimas nutaria vadovaudamasis bendrovės finansine atskaitomybe, sudaryta ne anksčiau kaip prieš 30 dienų.
 
-3. Iš kapitalo rezervo ir pelno rezervo fondų draudžiama didinti bendrovės įstatinį kapitalą, kol nepadengti finansinėje atskaitomybėje apskaityti bendrovės nuostoliai.
+3. Iš nepaskirstytojo pelno, akcijų priedų ar rezervų draudžiama didinti bendrovės įstatinį kapitalą, kol nepadengti finansinėje atskaitomybėje apskaityti bendrovės nuostoliai.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Padidinus įstatinį kapitalą iš bendrovės lėšų, bendrovės įstatų pakeitimai registruojami Įmonių rejestro įstatymo nustatyta tvarka. Kartu su kitais dokumentais įmonių rejestro tvarkytojui pateikiama ir bendrovės finansinė atskaitomybė (balansas).
 
-5. Kai bendrovė iš kapitalo rezervo ir pelno rezervo fondų didina įstatinį kapitalą, akcininkai turi teisę nemokamai gauti naujų akcijų, kurių skaičius būtų proporcingas jų turimų akcijų nominaliai vertei, išskyrus šio įstatymo 35 straipsnio antrojoje dalyje numatytus atvejus.
+5. Kai bendrovė iš nepaskirstytojo pelno, akcijų priedų ar rezervų didina įstatinį kapitalą, akcininkai turi teisę nemokamai gauti naujų akcijų, kurių skaičius būtų proporcingas jų turimų akcijų nominaliai vertei, išskyrus šio įstatymo 35 straipsnio antrojoje dalyje numatytus atvejus. Akcijos skiriamos pagal susirinkimo dienos bendrovės akcininkų sąrašą ir tą dieną jų turėtų akcijų nominalią vertę.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 6. Įregistravusi padidėjusį įstatinį kapitalą, valdyba įstatuose nustatyta tvarka praneša akcininkams apie naujų akcijų įsigijimo tvarką. Jeigu per 6 mėnesius nuo pranešimo dienos akcininkai nepareikalauja akcijų, tai bendrovė turi teisę realizuoti jas visuotinio akcininkų susirinkimo nustatyta tvarka. Jei akcijos nematerialios, tai naujos akcijos įrašomos į vertybinių popierių sąskaitas jas kredituojant.
 
@@ -971,7 +1111,9 @@ Jeigu pradiniai įnašai nemokami pinigais, tai tada visa akcijų kaina turtinia
 
 1) išmokėtos akcininkams laisvos bendrovės lėšos;
 
-2) išlygintas skirtumas tarp bendrovės nuosavų aktyvų ir įstatinio kapitalo dydžio, susidaręs dėl nuostolių.
+2) išlygintas skirtumas tarp bendrovės nuosavų aktyvų ir įstatinio kapitalo dydžio, susidaręs dėl nuostolių arba bendrovių reorganizavimo.
+Straipsnio punkto pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 3. Įstatinis kapitalas gali būti sumažinamas tik šiais būdais:
 
@@ -979,13 +1121,18 @@ Jeigu pradiniai įnašai nemokami pinigais, tai tada visa akcijų kaina turtinia
 
 2) anuliuojant akcijas.
 
-Bendrovė, mažindama įstatinį kapitalą, pirmiausia turi anuliuoti turimas savo akcijas.
+Bendrovė, mažindama įstatinį kapitalą, pirmiausia turi anuliuoti turimas savo akcijas. Visų akcijų nominali vertė mažinama proporcingai, o visų akcininkų turimų akcijų skaičius – proporcingai jų nominaliai vertei.
+
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Nutarimas sumažinti įstatinį kapitalą turi būti viešai paskelbtas 3 kartus ne trumpesniais kaip 30 dienų intervalais arba praneštas kiekvienam bendrovės akcininkui ir kreditoriui.
 
 5. Mažindama įstatinį kapitalą, bendrovė privalo suteikti papildomas savo prievolių įvykdymo garantijas kiekvienam to pareikalavusiam savo kreditoriui.
 
-6. Dėl įstatinio kapitalo sumažinimo bendrovės įstatų pakeitimai registruojami Įmonių rejestro įstatymo nustatyta tvarka: ne anksčiau kaip praėjus 6 mėnesiams po pirmojo ir 30 dienų po trečiojo viešo paskelbimo arba 3 mėnesiams po to, kai buvo pranešta visiems akcininkams ir kreditoriams bei buvo suteiktos papildomos garantijos jų pareikalavusiems kreditoriams. Šios taisyklės netaikomos, jei įstatinis kapitalas mažinamas anuliuojant bendrovės akcijas, kurias bendrovė supirko iš grynojo pelno ar pelno rezervo fondo arba įsigijo nemokamai. Įstatinis kapitalas laikomas sumažintu tik įstatų pakeitimus įregistravus Lietuvos Respublikos įmonių rejestre.
+6. Dėl įstatinio kapitalo sumažinimo bendrovės įstatų pakeitimai registruojami Įmonių rejestro įstatymo nustatyta tvarka: ne anksčiau kaip praėjus 6 mėnesiams po pirmojo ir 30 dienų po trečiojo viešo paskelbimo arba 3 mėnesiams po to, kai buvo pranešta visiems akcininkams ir kreditoriams bei buvo suteiktos papildomos garantijos jų pareikalavusiems kreditoriams. Šios taisyklės netaikomos, jei įstatinis kapitalas mažinamas anuliuojant bendrovės akcijas, kurias bendrovė supirko iš grynojo pelno ar nepaskirstytojo pelno arba įsigijo nemokamai. Įstatinis kapitalas laikomas sumažintu tik įstatų pakeitimus įregistravus Lietuvos Respublikos įmonių rejestre.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 7. Jeigu akcininkai nustatytu laiku nepristato bendrovės valdybai akcijų išimti iš apyvartos ir anuliuoti, tai bendrovės valdyba viešai paskelbia jas negaliojančiomis.
 
@@ -997,11 +1144,17 @@ Bendrovė, mažindama įstatinį kapitalą, pirmiausia turi anuliuoti turimas sa
 
 1) norėdama išvengti nuostolių dėl didelio akcijų kainos (kurso) kritimo;
 
-2) šio įstatymo nustatyta tvarka sumažinus bendrovės įstatinį kapitalą.
+2) šio įstatymo nustatyta tvarka sumažinus bendrovės įstatinį kapitalą;
+
+3) šio įstatymo 36 straipsnio ketvirtosios dalies nustatytu atveju.
+Papildyta straipsnio punktu:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 2. Akcijos superkamos visuotinio akcininkų susirinkimo nutarimu. Akcinės bendrovės savų akcijų, įsigyjamų šio straipsnio pirmosios dalies 1 punkte nurodytam tikslui, nominali vertė kartu su kitomis jau turimomis savomis akcijomis negali būti didesnė kaip 1/10 įstatinio kapitalo.
 
-3. Akcinė bendrovė gali įsigyti savo akcijas iš įstatinio kapitalo ir privalomojo atsargos fondo lėšų tik įstatinio kapitalo mažinimo atveju.
+3. Akcinė bendrovė gali įsigyti savo akcijų iš įstatinio kapitalo tik įstatinio kapitalo mažinimo atveju.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Akcinės bendrovės akcijos, įsigytos pažeidžiant šio straipsnio nuostatas, valstybės institucijos, registruojančios akcijas, nutarimu anuliuojamos ir sumažinamas šios bendrovės įstatinis kapitalas.
 
@@ -1018,35 +1171,52 @@ FINANSAI IR PELNO PASKIRSTYMAS
 
 2. Bendrovės valdyba nustato amortizacinių atskaitymų apskaičiavimo metodą ir normatyvus savo neapyvartinių aktyvų susidėvėjimui atstatyti ir remonto išlaidoms dengti. Šie normatyvai nustatomi atsižvelgiant į bendrovės turto efektyvumo realų kitimą ir negali viršyti Lietuvos Respublikos Vyriausybės nustatytų maksimalių ekonominių normatyvų. Pirma laiko nurašytų (nevisiškai amortizuotų) neapyvartinių aktyvų likutinė (neamortizuota) dalis priskiriama prie bendrovės nuostolių.
 
-3. Visuotinio akcininkų susirinkimo ar jo pavedimu valdybos nutarimu visos ar dalis pajamų, gautų dėl bendrovės akcijų ir obligacijų emisijos kainos bei jų nominalios vertės skirtumo, gali būti priskiriamos prie pelno. Jeigu visuotinis susirinkimas ar valdyba nepriėmė tokio nutarimo, šios pajamos priskiriamos kapitalo rezervo fondui ir neapmokestinamos.
+3. Neteko galios 1995-12-30.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Kol bendrovė nesumoka įstatymų nustatytų mokesčių, ji neturi teisės naudoti pelno kitiems tikslams.
 
 48 straipsnis. Pelno paskirstymas
 
-1. Bendrovės pelnas turi būti paskirstytas ne vėliau kaip per 3 mėnesius po ūkinių metų pabaigos, prieš tai patvirtinus metinę finansinę atskaitomybę. Nutarime dėl pelno paskirstymo turi būti nurodyta:
+1. Per ūkinius metus uždirbtas grynasis pelnas, kuris yra gaunamas prieš tai atskaičius visus mokesčius, turi būti paskirstytas ne vėliau kaip per 3 mėnesius pasibaigus ūkiniams metams, kai tvirtinama metinė finansinė atskaitomybė visuotiniame akcininkų susirinkime. Nutarime dėl grynojo pelno paskirstymo turi būti nurodyta:
 
-1) pelnas;
+1) nepaskirstytasis pelnas (nuostolis) ūkinių metų pradžioje;
 
-2) privalomi mokėjimai iš pelno;
+2) grynasis ūkinių metų rezultatas (pelnas arba nuostolis);
 
-3) dividendas;
+3) paskirstytinasis rezultatas (pelnas arba nuostolis);
 
-4) atskaitymai į privalomąjį atsargos ir pelno rezervo fondus;
+4) pervedimai iš rezervų;
 
-5) metiniai išmokėjimai (tantjemos) valdybos ir stebėtojų tarybos nariams;
+5) akcininkų įnašai nuostoliams padengti (jeigu visą ar dalį paskirstytinojo rezultato (nuostolio) nusprendė padengti akcininkai);
 
-6) pelno panaudojimas darbuotojų premijoms ir kitiems tikslams;
+6) pelno paskirstymas į privalomąjį rezervą;
 
-7) pelno likutis.
+7) pelno paskirstymas į kitus rezervus;
 
-2. Visuotinis akcininkų susirinkimas, skirstydamas pelną, turi teisę prie jo pridėti dalį pelno rezervo ar kapitalo rezervo fondų.
+8) pelno paskirstymas dividendams išmokėti;
 
-3. Metiniams išmokėjimams (tantjemoms) valdybos ir stebėtojų tarybos nariams, darbuotojų premijoms ir kitiems tikslams (šio straipsnio pirmosios dalies 5 ir 6 punktai) gali būti skirta ne daugiau kaip 1/5 grynojo pelno.
+9) kiti pelno paskirstymo atvejai: metinės išmokos (tantjemos) valdybos ir stebėtojų tarybos nariams, pelno panaudojimas darbuotojų premijoms ir kitiems tikslams;
+
+10) nepaskirstytasis rezultatas, perkeliamas į kitus ūkinius metus.
+
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+
+2. Visuotinis akcininkų susirinkimas, skirstydamas paskirstytinąjį rezultatą, turi teisę į jį įtraukti nepaskirstytąjį rezultatą ūkinių metų pradžioje, grynąjį ūkinių metų rezultatą – pelną arba nuostolį, pervedimus iš rezervų, atsižvelgdamas į šio įstatymo kitų straipsnių nuostatas, akcininkų įnašus nuostoliams padengti.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+
+3. Metiniams išmokėjimams (tantjemoms) valdybos ir stebėtojų tarybos nariams, darbuotojų premijoms ir kitiems tikslams (šio straipsnio pirmosios dalies 9 punktas) gali būti skirta ne daugiau kaip 1/5 grynojo pelno.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 4. Premijos darbuotojams iš pelno gali būti išmokamos avansu kiekvieną ketvirtį, jei remiantis einamaisiais ūkinės veiklos rezultatais numatoma gauti pakankamai pelno. Tantjemas stebėtojų tarybos ir valdybos nariams mokėti avansu draudžiama.
 
-5. Jei privalomojo atsargos fondo ir kapitalo rezervo fondo dydžių suma yra mažesnė kaip 1/10 įstatinio kapitalo, tai atskaitymai į privalomąjį atsargos fondą yra privalomi ir negali būti mažesni kaip 1/20 grynojo pelno.
+5. Jei privalomojo rezervo ir akcijų priedų dydžių suma yra mažesnė kaip 1/10 įstatinio kapitalo, tai atskaitymai į privalomąjį rezervą yra privalomi ir negali būti mažesni kaip 1/20 grynojo pelno.
+Straipsnio dalies pakeitimai:
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 
 6. Mokėti dividendus, metinius išmokėjimus (tantjemas) valdybos ir stebėtojų tarybos nariams, darbuotojams premijas bei kitaip skirstyti ir naudoti pelną draudžiama, jeigu per nustatytus terminus neatsiskaityta su žemės ūkio gamintojais už parduotą produkciją.
 
@@ -1106,3 +1276,8 @@ Dėl Lietuvos Respublikos akcinių bendrovių įstatymo papildymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-878](../../pakeitimai/1995/I-878.md), 1995-05-04, Žin., 1995, Nr. 41-993 (1995-05-17), i. k. 0951010ISTA000I-878
 Dėl Lietuvos Respublikos akcinių bendrovių įstatymo 50 straipsnio pakeitimo ir papildymo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+Dėl Lietuvos Respublikos akcinių bendrovių įstatymo pakeitimo ir papildymo
