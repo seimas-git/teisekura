@@ -10,6 +10,7 @@ Vilnius
 1 straipsnis. Įstatymo tikslas
 
 Lietuvos Respublikos labdaros ir paramos įstatymo tikslas – reglamentuoti ir skatinti labdarą bei paramą Lietuvos Respublikoje, nustatant atvejus, kada taikomos valstybės mokesčių ir muito mokesčių lengvatos.
+
 Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
@@ -38,6 +39,7 @@ Parama yra teikiama siekiant:
 4) remti kitą socialiai naudingą veiklą bei programas, kurias skelbia Lietuvos Respublikos Vyriausybė.
 
 Remiamos šio straipsnio antrojoje dalyje nurodytos programos, kurioms pritaria ar kurias tvirtina Lietuvos Respublikos Vyriausybė, ministerijos, apskričių viršininkai, vietos savivaldos institucijos ar tvirtina nevalstybinių organizacijų aukščiausieji valdymo organai. Programose turi būti numatyti tikslai, įgyvendinimo būdai ir priemonės, vykdytojai ir finansavimo šaltiniai.
+
 Papildyta straipsnio dalimi:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 Straipsnio dalies pakeitimai:
@@ -58,6 +60,7 @@ Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
 Parama pagal šį įstatymą nepripažįstamas tiesioginis pinigų ar materialinių vertybių perdavimas fiziniams asmenims, išskyrus kai tai numatyta 2 straipsnio antrojoje dalyje nurodytose programose.
+
 Papildyta straipsnio dalimi:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
@@ -91,6 +94,7 @@ Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
 Labdaros ir paramos gavėjais pagal šį įstatymą negali būti politinės partijos, politinės organizacijos ir pelno siekiančios organizacijos.
+
 Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
@@ -124,6 +128,7 @@ Labdaros ir paramos dalykas yra labdaros ir paramos davėjo:
 4) teikiamos paslaugos.
 
 Labdaros ir paramos dalykas negali būti Lietuvos valstybės biudžeto ir savivaldybių biudžetų lėšos. Už valstybės biudžeto ir savivaldybių biudžetų lėšas įsigytos materialinės vertybės gali būti labdaros ir paramos dalykas tik su steigėjo leidimu.
+
 Papildyta straipsnio dalimi:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
@@ -162,9 +167,12 @@ Labdaros ir paramos skatinimo ir mokesčių lengvatų teikimo tvarka nustatoma m
 Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
-Labdarai ar paramai skirtos materialinės vertybės, įvežamos į Lietuvos Respubliką arba išvežamos iš jos, neapmokestinamos muito mokesčiu. Iš Lietuvos Respublikos išvežamų labdarai skirtų materialinių vertybių išvežimo tvarką nustato Lietuvos Respublikos Vyriausybė.
+Labdarai ar paramai skirtos materialinės vertybės, įvežamos į Lietuvos Respubliką arba išvežamos iš jos, atleidžiamos nuo muitų Muitų tarifų įstatymo nustatyta tvarka. Iš Lietuvos Respublikos išvežamų labdarai skirtų materialinių vertybių išvežimo tvarką nustato Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-627](../../pakeitimai/1998/VIII-627.md), 1998-02-17, Žin., 1998, Nr. 25-630 (1998-03-13), i. k. 0981010ISTAVIII-627
 
 Asmenys, dovanojantys ar kitaip perduodantys turtą labdaros ar paramos gavėjams, yra atleidžiami nuo žyminio mokesčio.
+
 Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
@@ -177,6 +185,7 @@ Straipsnio dalies pakeitimai:
 Ginčus dėl labdaros ar paramos pripažinimo nagrinėja teismas.
 
 Nustačius, kad lėšų ar materialinių vertybių perdavimas nėra labdara ar parama, mokesčių lengvatos, taikytos atsižvelgiant į šio įstatymo nuostatas, panaikinamos, o nesumokėti mokesčiai išieškomi mokesčių mokėjimą reglamentuojančių įstatymų nustatyta tvarka.
+
 Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
@@ -185,6 +194,7 @@ Straipsnio dalies pakeitimai:
 Labdaros organizacijos ir fondai turi teisę laisvai skelbti per masinės informacijos priemones labdaros ir paramos tikslus, gavėjus bei objektus.
 
 Informacija apie labdaros ir paramos davėjus per masinės informacijos priemones bei kitiems fiziniams ir juridiniams asmenims, nenurodytiems šio įstatymo 9 straipsnyje, teikiama tik labdaros ir paramos davėjui sutikus.
+
 Straipsnio dalies pakeitimai:
 [Nr. I-1149](../../pakeitimai/1995/I-1149.md), 1995-12-20, Žin., 1995, Nr. 107-2398 (1995-12-30); Žin., 1996, Nr. 1-0 (1996-01-05), i. k. 0951010ISTA00I-1149
 
@@ -211,3 +221,8 @@ Dėl Lietuvos Respublikos labdaros ir paramos įstatymo pakeitimo ir papildymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-311](../../pakeitimai/1997/VIII-311.md), 1997-06-26, Žin., 1997, Nr. 65-1541 (1997-07-09), i. k. 0971010ISTAVIII-311
 Lietuvos Respublikos labdaros ir paramos įstatymo 2 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-627](../../pakeitimai/1998/VIII-627.md), 1998-02-17, Žin., 1998, Nr. 25-630 (1998-03-13), i. k. 0981010ISTAVIII-627
+Lietuvos Respublikos labdaros ir paramos įstatymo 10 straipsnio pakeitimo įstatymas
