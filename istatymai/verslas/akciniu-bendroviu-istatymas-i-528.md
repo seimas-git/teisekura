@@ -1084,6 +1084,15 @@ Straipsnio dalies pakeitimai:
 
 3. Jeigu akcinė bendrovė išleido konvertuojamąsias obligacijas, tai jos įstatinis kapitalas gali būti didinamas išleidžiant naujas (konvertuojamųjų obligacijų išleidimo nutarime nurodytos nominalios vertės) akcijas, į kurias galėtų keisti savo konvertuojamąsias obligacijas jų savininkai. Išleidžiant konvertuojamąsias obligacijas, akcininkams turi būti sudaryta pirmumo teisė įsigyti šių obligacijų proporcingai jų turimų akcinės bendrovės akcijų skaičiui, jeigu jos įstatuose nenumatyta kitaip.
 
+4. Jeigu didinamas bendrovės, kurioje valstybei (savivaldybei) priklauso daugiau kaip 50 procentų visų akcijų, įstatinis kapitalas papildomais įnašais, tai valstybei (savivaldybei) priklausančių akcijų, suteikiančių teisę balsuoti visuotiniame akcininkų susirinkime, dalis po įstatinio kapitalo padidinimo visais atvejais:
+
+1) negali būti mažesnė kaip 70 procentų, kai iki įstatinio kapitalo padidinimo valstybei (savivaldybei) priklausė daugiau kaip 70 procentų visų akcijų;
+
+2) turi būti didesnė kaip 50 procentų, kai iki įstatinio kapitalo padidinimo valstybei (savivaldybei) priklausė daugiau kaip 50 procentų, bet mažiau kaip 70 procentų visų akcijų.
+
+Papildyta straipsnio dalimi:
+[Nr. VIII-60](../../pakeitimai/1996/VIII-60.md), 1996-12-23, Žin., 1996, Nr. 126-2947 (1996-12-31), i. k. 0961010ISTA0VIII-60
+
 44 straipsnis. Įstatinio kapitalo didinimas iš bendrovės lėšų
 
 1. Įstatinis kapitalas gali būti didinamas visuotinio susirinkimo nutarimu iš nepaskirstytojo rezultato, akcijų priedų ar rezervų išleidžiant naujas akcijas, kurios nemokamai perduodamos akcininkams, arba padidinant anksčiau išleistų akcijų nominalias vertes.
@@ -1313,3 +1322,8 @@ Lietuvos Respublikos akcinių bendrovių įstatymo 20, 45 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1533](../../pakeitimai/1996/I-1533.md), 1996-09-24, Žin., 1996, Nr. 100-2257 (1996-10-16), i. k. 0961010ISTA00I-1533
 Lietuvos Respublikos akcinių bendrovių įstatymo 20 ir 27 straipsnių pakeitimo ir papildymo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-60](../../pakeitimai/1996/VIII-60.md), 1996-12-23, Žin., 1996, Nr. 126-2947 (1996-12-31), i. k. 0961010ISTA0VIII-60
+Lietuvos Respublikos akcinių bendrovių įstatymo 43 straipsnio papildymo įstatymas
