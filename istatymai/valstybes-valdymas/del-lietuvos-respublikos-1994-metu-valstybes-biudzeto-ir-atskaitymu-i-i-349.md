@@ -65,6 +65,18 @@ METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
 BIUDŽETUS
 NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
 
+6.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+I-728, 94.12.22, Žin., 1994, Nr.100-2003 (94.12.28)
+DĖL
+LIETUVOS RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS
+1994
+METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
+BIUDŽETUS
+NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
+
 ***
 Pabaiga ***
 
@@ -74,7 +86,7 @@ LIETUVOS RESPUBLIKOS
 
 1993 m. gruodžio 23 d. Nr.I-349
 
-Vilnius
+  Vilnius
 
 DĖL LIETUVOS RESPUBLIKOS 1994 METŲ VALSTYBĖS BIUDŽETO
 
@@ -82,7 +94,8 @@ IR ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS
 
 NORMATYVŲ BEI DOTACIJŲ
 
-1 straipsnis.  Patvirtinti Lietuvos  Respublikos  1994  metų
+     1 straipsnis.  Patvirtinti Lietuvos  Respublikos  1994
+metų
 valstybės
 biudžetą:  2782322 tūkst.  litų pajamų,  2945855 tūkst.
 litų
@@ -90,17 +103,20 @@ išlaidų  (išlaidos viršija  pajamas 163533  tūkst. litų)  ir
 40000
 tūkst. litų kasos apyvartos lėšų (1 priedėlis).
 
-2 straipsnis.  Nustatyti 1994  metams fizinių  asmenų pajamų
+     2 straipsnis.  Nustatyti 1994  metams fizinių  asmenų
+pajamų
 mokesčio
 ir  pridėtosios vertės  mokesčio  įplaukų  atskaitymų  į
 savivaldybių
 biudžetus normatyvus bei dotacijas (2 priedėlis).
 
-3 straipsnis. Nustatyti asignavimus iš savivaldybių biudžetų
+     3 straipsnis. Nustatyti asignavimus iš savivaldybių
+biudžetų
 melioracijai
 ir gamtosaugos objektams finansuoti (3 priedėlis).
 
-4 straipsnis.  Lietuvos  Respublikos  Vyriausybė,  vykdydama
+     4 straipsnis.  Lietuvos  Respublikos  Vyriausybė,
+vykdydama
 1994
 metų   valstybės  biudžetą   ir  atsižvelgdama  į  Lietuvos
 Respublikos
@@ -115,14 +131,15 @@ biudžeto
 išlaidų  darbo  užmokesčiui,  pašalpoms,  pensijoms  ir
 stipendijoms.
 
-5  straipsnis.  Suteikti  Lietuvos  Respublikos  Vyriausybei
+     5  straipsnis.  Suteikti  Lietuvos  Respublikos  Vyriausybei
 teisę,
 didinant darbo užmokestį biudžetinių įstaigų darbuotojams,
 tikslinti
 šio įstatymo 1 priedėlyje patvirtintus darbo užmokesčio
 asignavimus.
 
-6 straipsnis.  Suteikti rajonų  taryboms teisę  perskirstyti
+     6 straipsnis.  Suteikti rajonų  taryboms teisę
+perskirstyti
 pagal
 poreikius    aukštesniosios   ir   žemesniosios   pakopos
 savivaldybių
@@ -133,7 +150,7 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS
 PREZIDENTAS                       ALGIRDAS BRAZAUSKAS
 
-           Lietuvos Respublikos
+                 Lietuvos Respublikos
 
 1993 m. gruodžio 23 d.
 
@@ -150,7 +167,7 @@ _________________________________________________________________
 Pajamos                       tūkst. Lt
 _________________________________________________________________
 
-    MOKESTINĖS PAJAMOS
+          MOKESTINĖS PAJAMOS
 
 Fizinių
 asmenų pajamų mokestis                             539261
@@ -159,7 +176,7 @@ asmenų pelno mokestis                            547494
 Pridėtosios
 vertės mokestis                                969309
 Akcizai
-                         301700
+                               301700
 Tarptautinės
 prekybos ir sandėrių mokesčiai                180000
 Kiti
@@ -171,7 +188,7 @@ iš jų
 
 atskaitymai valstybiniams automobilių
 
-keliams tiesti, taisyti ir prižiūrėti             82000
+    keliams tiesti, taisyti ir prižiūrėti             82000
 
 NEMOKESTINĖS PAJAMOS
 
@@ -202,7 +219,7 @@ pajamos už monetų kaldinimą ir
 
 Lietuvos banko pelno likutis                      60000
 
-   įplaukos iš ūkiui suteiktų paskolų                 3303
+įplaukos iš ūkiui suteiktų paskolų                 3303
 
 kitos pajamos                                     37055
 
@@ -225,7 +242,7 @@ pavadinimas                        išlaidos       prast
 
 osios
 
-                                       išlaidos
+                                             išlaidos
 
 _______________
 
@@ -233,7 +250,7 @@ iš viso   iš jų
 
 darbo
 
-                              užmo-
+                                    užmo-
 
 kestis
 _________________________________________________________________
@@ -258,7 +275,7 @@ Respublikos Vyriausybės
 kanceliarija
 10609     9850,5   2420 758,5
 
-    I. Ministerijos
+I. Ministerijos
 
 Ekonomikos
 ministerija             3146      3085      1267 61
@@ -295,7 +312,7 @@ iš jų: valstybės įmokos
 
 tarptautinėms
 
-organizacijoms         41820     41820
+ organizacijoms         41820     41820
 
 Lietuvos diplomatinės
 
@@ -340,7 +357,7 @@ tarnyba               408       397       159  11
 Valstybinė
 technikos priežiūros
 tarnyba
-641       616       328  25
+ 641       616       328  25
 Valstybinė
 turizmo tarnyba         290       273       100  17
 Valstybinė
@@ -385,7 +402,7 @@ Energetikos ministerijos reguliavimo sritis
 Lietuvos
 valstybinė energetikos
 sistema
-     107440    96000          11440
+           107440    96000          11440
 Valstybinė
 įmonė "Lietuvos kuras"  100                      100
 Dujų
@@ -459,7 +476,7 @@ valdyba                      1267      1267
 Lietuvos
 valstybinė upių
 laivininkystė
-             89        89
+                   89        89
 Klaipėdos
 valstybinė įmonė
 "Smiltynės
@@ -493,8 +510,7 @@ europinio standarto
 geležinkelio
 direkcija             114       64        44   50
 
-     Žemės
-ūkio ministerijos
+Žemės ūkio ministerijos
 
 reguliavimo sritis
 
@@ -570,8 +586,8 @@ valstybinė gamykla
 117       117
 
 Valstybinės veterinarijos tarnybos
-     reguliavimo
-sritis
+
+reguliavimo sritis
 
 Ukmergės
 valstybinis biofabrikas   350                      350
@@ -597,7 +613,7 @@ prokuratūra ir
 teritorinės
 prokuratūros           16785     14445     8275 2340
 Teismai
-          24842     22351    10796 2491
+                24842     22351    10796 2491
 Valstybinis
 arbitražas             72        72        51
 
@@ -610,7 +626,7 @@ generalinė direkcija
 prie
 Lietuvos Respublikos
 Vyriausybės
-            3478      3419      1499 59
+                  3478      3419      1499 59
 Technikos
 biblioteka               2180      2162      485  18
 Valstybės
@@ -696,7 +712,7 @@ išlaidos               7040      7040
 Lėšos
 restitucijos aktui
 įgyvendinti
- 2000                     2000
+       2000                     2000
 Butų
 statyba politiniams kaliniams
 ir
@@ -736,7 +752,7 @@ programos                     15        15
 
 Iš viso                     2793311  2362604  565753  430707
 
-Perduota dotacija             152544    152544
+Perduota dotacija            401116   401116
 
 Iš viso                     2945855  2515148  565753  430707
 
@@ -758,6 +774,8 @@ Nr.
 I-697, 94.12.13, Žin., 1994, Nr.99-1962 (94.12.23)
 Nr.
 I-717, 94.12.20, Žin., 1994, Nr.99-1963 (94.12.23)
+Nr.
+I-728, 94.12.22, Žin., 1994, Nr.100-2003 (94.12.28)
 
 Lietuvos Respublikos
 
@@ -765,7 +783,7 @@ Lietuvos Respublikos
 
 įstatymo Nr.I-349
 
-2 priedėlis
+                          2 priedėlis
 
 ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS
 
@@ -784,121 +802,126 @@ _________________________________________________________________
 
 Miestai
 Vilnius
-9,2            6
+9,2            6                   63998
 Alytus
-20             11,8
+20             11,8                12827
 Birštonas
 100            100                 339
 Druskininkai
 100            100                 1738
 Kaunas
-80             18
+80             18                  12194
 Klaipėda
-20             11,9
+20             11,9                5668
 Marijampolė
-60             10
+60             10                  437
 Neringa
-100            70
+100            70                  777
 Palanga
 100            100                 304
 Panevėžys
-50             28,2
+ 50             28,2                4627
 Šiauliai
-55             22,3
+55             22,3                4438
 
 Rajonai
 Akmenės
-100            42,5
+100            42,5                4494
 Alytaus
-100            100                 10203
+100            100                 12638
 Anykščių
-100            100                 4489
+     100            100                 7131
 Biržų
 100            55,5
 Ignalinos
 30             69,4
 Jonavos
-50             25,9
+50             25,9                11513
 Joniškio
 100            100                 5431
 Jurbarko
-100            100                 5258
+          100            100                 6250
 Kaišiadorių
-100            67,8
+100            67,8                1572
 Kauno
-100            100                 3633
+100            100                 10354
 Kėdainių
-90             32,4
+90             32,4                7799
 Kelmės
-100            100                 6963
+100            100                 9231
 Klaipėdos
 100            94,6
 Kretingos
-100            100                 2032
+100            100                 3244
 Kupiškio
-100            100                 1822
+100            100                 5328
 Lazdijų
-100            100                 3487
+100            100                 4716
 Marijampolės
-100            100                 15503
+100            100                 18127
 Mažeikių
 30             10,3
 Molėtų
-100            100                 1882
+100            100                 3268
 Pakruojo
-100            100                 6022
+100            100                 8127
 Panevėžio
-100            100                 2115
+100            100                 6900
 Pasvalio
-100            100                 2300
+100            100                 6688
 Plungės
-100            100                 145
+100            100                 5062
 Prienų
-100            100                 6597
+100            100                 9887
 Radviliškio
-100            100                 4008
+100            100                 7354
 Raseinių
-100            100                 1268
+100            100                 6006
 Rokiškio
-100            50,7
+100            50,7                5423
 Skuodo
-100            100                 5013
+100            100                 5756
 Šakių
-100            100                 7936
+100            100                 9089
 Šalčininkų
-100            100                 7781
+100            100                 11841
 Šiaulių
-100            67,7
+100            67,7                4424
 Šilalės
-100            100                 6536
+100            100                 8754
 Šilutės
 100            100                 18171
 Širvintų
-100            100                 2662
+100            100                 4525
 Švenčionių
-100            45,3
+100            45,3                4073
 Tauragės
 100            60,9
 Telšių
-90             55,5
+90             55,5                6193
 Trakų
-90             34,9
+90             34,9                9919
 Ukmerėgės
-100            75,2
+100            75,2                3672
 Utenos
-70             16,5
+70             16,5                4226
 Varėnos
-70             27,7
+70             27,7                7041
 Vilkaviškio
 100            100                 4024
 Vilniaus
-100            100                 8053
+100            100                 12925
 Zarasų
 100            100                 6829
 
 _____________________________________________
 
-Iš viso                            152544
+Iš viso                            401116
+
+Priedėlio
+pakeitimai:
+Nr.
+I-728, 94.12.22, Žin., 1994, Nr.100-2003 (94.12.28)
 
 Lietuvos Respublikos
 
@@ -906,7 +929,7 @@ Lietuvos Respublikos
 
 įstatymo Nr.I-349
 
-           3 priedėlis
+3 priedėlis
 
 ASIGNAVIMAI MELIORACIJOS IR GAMTOSAUGOS OBJEKTAMS
 
@@ -914,9 +937,9 @@ FINANSUOTI, NUMATYTI ATSKAITYMŲ Į SAVIVALDYBIŲ
 
 BIUDŽETUS NORMATYVUOSE
 
-(tūkst.Lt)
+               (tūkst.Lt)
 
-                         Melioracijai        Gamtos apsaugos
+Melioracijai        Gamtos apsaugos
 
 objektams
 
@@ -924,9 +947,9 @@ Miestai
 Vilnius
 40850
 Alytus
-6332
+                 6332
 Kaunas
-                                        41912
+41912
 Klaipėda
 9850
 Neringa
@@ -934,9 +957,9 @@ Neringa
 Palanga
 3430
 Panevėžys
-550
+                                    550
 Šiauliai
-            8190
+8190
 
 Rajonai
 Akmenės
@@ -946,7 +969,7 @@ Alytaus
 Anykščių
 2650           500
 Biržų
-2900           4974
+                      2900           4974
 Ignalinos
 1900
 Jonavos
@@ -968,11 +991,11 @@ Klaipėdos
 Kretingos
 2100           125
 Kupiškio
-2050
+        2050
 Lazdijų
 1350
 Marijampolės
-          2150           4000
+2150           4000
 Mažeikių
 1650
 Molėtų
@@ -992,7 +1015,7 @@ Radviliškio
 Raseinių
 2700           40
 Rokiškio
-             3500
+3500
 Skuodo
 1900           490
 Šakių
@@ -1000,7 +1023,7 @@ Skuodo
 Šalčininkų
 1450           145
 Šiaulių
-2900
+                       2900
 Šilalės
 2100           413
 Šilutės
@@ -1010,11 +1033,11 @@ Skuodo
 Švenčionių
 1400           140
 Tauragės
-1500
+                         1500
 Telšių
 2200
 Trakų
-                           950
+950
 Ukmergės
 2050           1100
 Utenos
@@ -1030,4 +1053,4 @@ Zarasų
 
 ________________________________________
 
-Iš viso   100000         150000
+               Iš viso   100000         150000
