@@ -283,7 +283,9 @@ ANTSTOLIO VEIKLA
 
 22 straipsnis. Antstolio teisė gauti informaciją
 
-1. Atlikdamas šio Įstatymo 21 straipsnio 1 dalyje nurodytas funkcijas, antstolis turi teisę neatlygintinai gauti iš Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos, Valstybinio socialinio draudimo fondo įstaigų, kadastrų ir registrų bei kitų fizinių ir juridinių asmenų, tarp jų iš bankų ir kitų kredito bei finansų įstaigų reikalingus duomenis, nepaisant jų pateikimo formos ir būdo, dokumentų nuorašus, kompiuterinių laikmenų duomenis ar jų kopijas apie skolininko turtą, lėšas, pajamas, išlaidas ir veiklą bei kitus duomenis, reikalingus antstolio funkcijoms atlikti.
+1. Atlikdamas šio Įstatymo 21 straipsnio 1 dalyje nurodytas funkcijas, antstolis turi teisę neatlygintinai gauti iš Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos, Valstybinio socialinio draudimo fondo administravimo įstaigų, kadastrų ir registrų bei kitų fizinių ir juridinių asmenų, tarp jų iš bankų ir kitų kredito bei finansų įstaigų, reikalingus duomenis, nepaisant jų pateikimo formos ir būdo, dokumentų nuorašus, kompiuterinių laikmenų duomenis ar jų kopijas apie skolininko turtą, lėšas, pajamas, išlaidas ir veiklą bei kitus duomenis, reikalingus antstolio funkcijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2537](../../pakeitimai/2004/IX-2537--antstoliu-istatymas-ix-876.md), 2004-11-04, Žin., 2004, Nr. 171-6297 (2004-11-26), i. k. 1041010ISTA0IX-2537
 
 2. Antstolis neturi teisės reikalauti šio straipsnio 1 dalyje nurodytų duomenų, dokumentų ar kitos informacijos, jeigu jie nėra susiję su antstolio funkcijų atlikimu.
 
@@ -580,7 +582,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -588,3 +590,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1459](../../pakeitimai/2003/IX-1459.md), 2003-04-03, Žin., 2003, Nr. 38-1704 (2003-04-24), i. k. 1031010ISTA0IX-1459
 Lietuvos Respublikos antstolių įstatymo 11 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2537](../../pakeitimai/2004/IX-2537--antstoliu-istatymas-ix-876.md), 2004-11-04, Žin., 2004, Nr. 171-6297 (2004-11-26), i. k. 1041010ISTA0IX-2537
+Lietuvos Respublikos antstolių įstatymo, Notariato įstatymo, Bankų įstatymo, Centrinės kredito unijos įstatymo pakeitimo įstatymas
