@@ -1,37 +1,41 @@
-Redaguota: 1996 04 12
+Redagavo: Ramunė Lūžaitė (1996
 
-Redaguota: 1996 04
-12
-     Pakeitimai:
+Redagavo: Ramunė
+Lūžaitė (1996.11.29)
 
-  1. Lietuvos
-Respublikos 1996 04 02
-     Įstatymas
-Nr.1-1271
-     Žin., 1996,
-Nr.33-811
-     LIETUVOS
-RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS
-     RESPUBLIKOS
-1996 METŲ VALSTYBĖS BIUDŽETO IR
-     ATSKAITYMŲ Į
-SAVIVALDYBIŲ BIUDŽETUS NORMATYVŲ
-     BEI DOTACIJŲ
-PATVIRTINIMO" 8 STRAIPSNIO
-     PAKEITIMO
-ĮSTATYMAS
+Pakeitimai:
+1.
+Parlamentas,
+Įstatymas
+Nr.1-1271, 96.04.02,
+Žin., 1996, Nr.33-811 (96.04.12)
+LIETUVOS RESPUBLIKOS
+ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS 1996 METŲ VALSTYBĖS BIUDŽETO IR
+ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS NORMATYVŲ
+BEI DOTACIJŲ
+PATVIRTINIMO" 8 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
+2.
+Parlamentas,
+Įstatymas
+Nr. I-1305,
+96.04.30, Žin., 1996, Nr.44-1067 (96.05.15)
+LIETUVOS RESPUBLIKOS
+ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS 1996 METŲ
+VALSTYBĖS BIUDŽETO
+IR ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS NORMATYVŲ
+BEI DOTACIJŲ
+PATVIRTINIMO" 1 IR 2 PRIEDĖLIŲ PAKEITIMO ĮSTATYMAS
 
 LIETUVOS RESPUBLIKOS
 
 ĮSTATYMAS
 
 1995 m. gruodžio 7 d. Nr.I-1116
-
-   Vilnius
+                             Vilnius
 
     DĖL LIETUVOS
 RESPUBLIKOS 1996 METŲ VALSTYBĖS BIUDŽETO IR
-
          ATSKAITYMŲ
 Į SAVIVALDYBIŲ BIUDŽETUS NORMATYVŲ
 
@@ -75,9 +79,10 @@ kapitalo
 investicijoms, kurių sąmatinė kaina viršija 5 000 tūkst.
 litų, ir gamtosaugos
 objektams finansuoti (5 priedėlis).
-Nepanaudoti  pagal
-tikslinę  paskirtį  asignavimai  grąžinami  į
-valstybės biudžetą.
+     Nepanaudoti
+pagal tikslinę  paskirtį asignavimai  grąžinami
+į valstybės
+biudžetą.
 
      4 straipsnis.
 Nustatyti  asignavimų  darbo  užmokesčiui  ir
@@ -118,8 +123,8 @@ reikalui numatytų
 asignavimų. Vyriausybė iki 1995 m. gruodžio 31
 d.  turi   pranešti
 valstybės  biudžeto  asignavimų  valdytojams
-numatytas sumas
-darbo užmokesčiui indeksuoti;
+numatytas sumas darbo
+užmokesčiui indeksuoti;
      Vyriausybės
 rezervo  fondo lėšas  naudoti ir nepaprastosioms
 išlaidoms.  Teikti
@@ -129,8 +134,8 @@ Vyriausybės  rezervo  fonde  gamtos  apsaugos  objektams
 finansuoti,
 paskirstymo savivaldybėms.
 
-     6  straipsnis.
-Nustatyti,  kad  iš  savivaldybių  biudžetų
+     6
+straipsnis.   Nustatyti,  kad  iš  savivaldybių  biudžetų
 finansuojamoms
 įstaigoms  darbo užmokesčio fondą tvirtina miestų,
 rajonų  tarybos,
@@ -207,8 +212,7 @@ Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS
 PREZIDENTAS             ALGIRDAS BRAZAUSKAS
 
-                                      Lietuvos
-Respublikos
+Lietuvos Respublikos
 
 1995 m. gruodžio 7 d.
 
@@ -223,8 +227,9 @@ VALSTYBĖS BIUDŽETAS
 tūkst. Lt
 _________________________________________________________________
 Pajamos
-                           Iš viso
+                       Iš viso
 _________________________________________________________________
+
      MOKESTINĖS
 PAJAMOS
 Fizinių asmenų
@@ -263,17 +268,18 @@ konfiskacijų                  16079
 Mokestis už aplinkos
 teršimą                      16741
 Kitos
-                  40801
+                    40801
 
 _______________________________________
 
 IŠ VISO                  4843015
 
-        1 priedėlio tęsinys
+          1 priedėlio tęsinys
 
 IŠLAIDOS
 
 tūkst. Lt
+
 _________________________________________________________________
 Ministerijų,
 departamentų,                   Iš jų
@@ -285,8 +291,8 @@ asignavimų
 valdytojų                    išlaidos       išlaidos
 pavadinimas
 _________________
-
-     iš viso   iš jų
+                                     iš
+viso   iš jų
 
 darbo
 
@@ -317,16 +323,19 @@ Lietuvos
 Respublikos
 Seimo             3392      3237      1474      155
 
-Valstybinė paminklosaugos
+Valstybinė
+paminklosaugos
 komisija
 483       443       280       40
 
 Lietuvos Respublikos
 Vyriausybės
+
 kanceliarija
 16106     14297     4452      1809
 
      I. Ministerijos
+
 Aplinkos apsaugos
 ministerija 27900     27354     9735      546
 Ekonomikos
@@ -346,14 +355,14 @@ ministerija
 13574     12504     2031      1070
 Ryšių ir
 informatikos
-ministerija                   16430
-10725     605       5705
+ministerija
+16430     10725     605       5705
 
 1 priedėlio tęsinys
 
 IŠLAIDOS
 
-tūkst. Lt
+                             tūkst. Lt
 _________________________________________________________________
 Ministerijų,
 departamentų,                   Iš jų
@@ -370,7 +379,7 @@ iš viso   iš jų
 
 darbo
 
-                užmokestis
+užmokestis
 _________________________________________________________________
 
 Socialinės apsaugos
@@ -400,7 +409,7 @@ ministerija           2428      2309      528       119
 Vidaus reikalų
 ministerija    490608    444008    245528    46600
 Žemės ūkio
-ministerija        593890    525987    38137     67903
+ministerija        593890    514987    38137     78903
 
      II. Apskritys
 Alytaus
@@ -439,7 +448,7 @@ valdytojų                    išlaidos       išlaidos
 pavadinimas
 _________________
 
-  iš viso   iš jų
+     iš viso   iš jų
 
 darbo
 
@@ -492,7 +501,8 @@ kalkinti    3050                          3050
 
 IŠLAIDOS
 
-                           tūkst. Lt
+                                                  tūkst.
+Lt
 _________________________________________________________________
 Ministerijų,
 departamentų,                   Iš jų
@@ -507,7 +517,7 @@ _________________
 
 iš viso   iš jų
 
-    darbo
+       darbo
 
 užmokestis
 _________________________________________________________________
@@ -555,7 +565,7 @@ Pirmininko ir
 oficialių svečių
 apsaugos
 departamentas
-9514    8103      5062      1411
+         9514    8103      5062      1411
 Valstybės saugumo
 departamentas 14773   9723      5155      5050
 
@@ -579,7 +589,8 @@ ir darbo
 ministerijos
 179      164       60        15
 
-                     1 priedėlio tęsinys
+                                             1
+priedėlio tęsinys
 
 IŠLAIDOS
 
@@ -593,7 +604,8 @@ valstybinių tarnybų,
 organizacijų -             paprastosios nepaprastosios
 asignavimų
 valdytojų                    išlaidos       išlaidos
-pavadinimas                          _________________
+pavadinimas
+_________________
 
 iš viso   iš jų
 
@@ -628,8 +640,8 @@ veterinarijos tarnyba
 
 19777     17695     6362      2082
 
-Valstybinė
-konkurencijos ir
+Valstybinė konkurencijos
+ir
 vartotojų teisių
 gynimo tarnyba
 prie Lietuvos
@@ -672,8 +684,8 @@ ministerijos
 
 Valstybinė atominės
 energetikos
-saugos
-inspekcija             1568      1508      819       60
+saugos inspekcija
+1568      1508      819       60
 
 1 priedėlio tęsinys
 
@@ -724,8 +736,8 @@ reguliavimo sritis
 
 Lietuvos
 hidrometeorologijos
-valdyba
-4675      4260      2496      415
+valdyba                       4675
+4260      2496      415
 
 Energetikos
 ministerijos
@@ -762,7 +774,7 @@ bendrovė
 
 1 priedėlio tęsinys
 
-       IŠLAIDOS
+IŠLAIDOS
 
 tūkst. Lt
 _________________________________________________________________
@@ -776,13 +788,14 @@ asignavimų
 valdytojų                    išlaidos       išlaidos
 pavadinimas
 _________________
-
-iš viso   iš jų
+                                     iš
+viso   iš jų
 
 darbo
 
 užmokestis
 _________________________________________________________________
+
 Finansų ministerijos
 reguliavimo sritis
 
@@ -867,9 +880,10 @@ asignavimų
 valdytojų                    išlaidos       išlaidos
 pavadinimas
 _________________
+                                     iš
+viso   iš jų
 
-iš viso   iš jų
-                                               darbo
+darbo
 
 užmokestis
 _________________________________________________________________
@@ -912,8 +926,8 @@ informatikos ministerijos
 reguliavimo sritis
 
 Valstybės įmonė
-"Lietuvos
-telekomas"          2180      2180
+"Lietuvos telekomas"
+2180      2180
 
 Valstybės įmonė
 "Lietuvos
@@ -925,8 +939,7 @@ institucijos
 Aukščiausiasis
 Teismas        3416      3343      2154      73
 
-Generalinė ir
-teritorinės
+Generalinė ir teritorinės
 prokuratūros
 53186     43842     28781     9344
 
@@ -951,7 +964,7 @@ iš viso   iš jų
 
 darbo
 
-užmokestis
+                      užmokestis
 _________________________________________________________________
 
 Teismai
@@ -991,8 +1004,8 @@ agentūra       95        95        36
 
 Lietuvos Respublikos
 Vyriausybės
-informacijos centras
-400       400
+informacijos
+centras          400       400
 
 Valstybės tarnautojų
 tobulinimosi
@@ -1017,15 +1030,15 @@ fondas
 Lietuvos radijas ir
 televizija 36621    36171     14551     450
 
-     iš jų:    Lietuvos
-radijo ir
+     iš jų:
+Lietuvos radijo ir
 
 televizijos valdyba 77        77        58
 
 Valstybinis patentų
 biuras    1683      1653      577       30
 
-1 priedėlio tęsinys
+      1 priedėlio tęsinys
 
 IŠLAIDOS
 
@@ -1043,7 +1056,8 @@ pavadinimas
 _________________
 
 iš viso   iš jų
-                                               darbo
+
+darbo
 
 užmokestis
 _________________________________________________________________
@@ -1113,7 +1127,7 @@ fondas
 ministerija)         10000     10000
 
 1 priedėlio tęsinys
-IŠLAIDOS
+                         IŠLAIDOS
 
 tūkst. Lt
 _________________________________________________________________
@@ -1128,11 +1142,11 @@ valdytojų                    išlaidos       išlaidos
 pavadinimas
 _________________
 
-iš viso   iš jų
+          iš viso   iš jų
 
 darbo
 
-                 užmokestis
+užmokestis
 _________________________________________________________________
 
 Indėliams
@@ -1161,8 +1175,8 @@ Subsidijos ir
 kompensacijos
 gyventojams už
 šiluminę
-energiją                      94000
-94000
+energiją
+94000     94000
 
 Gyvenamųjų namų,
 butų
@@ -1176,8 +1190,8 @@ Bendrasis paramos
 gyvenamiesiems
 namams, butams
 statyti
-arba pirkti fondas            50000
-50000
+arba pirkti
+fondas            50000     50000
 
 Kompensacija
 buvusiems
@@ -1221,12 +1235,12 @@ asignavimų
 valdytojų                    išlaidos       išlaidos
 pavadinimas
 _________________
-                                     iš
-viso   iš jų
+
+iš viso   iš jų
 
 darbo
 
-užmokestis
+          užmokestis
 _________________________________________________________________
 
 Valstybės brangiųjų
@@ -1257,58 +1271,63 @@ VISO             5498055   4728376   1314140 769679
 Išlaidos viršija
 pajamas      655040
 
+Priedėlio
+pakeitimai:
+Nr. I-1305,
+96.04.30, Žin., 1996, Nr.44-1067 (96.05.15)
+
 Lietuvos Respublikos
 
-1995 m. druodžio 7 d.
+1995 m. gruodžio 7 d.
 
-                                     įstatymo Nr.I-1116
+įstatymo Nr.I-1116
 
-2 priedėlis
+                        2 priedėlis
 
-SOCIALINĖS EKONOMINĖS PROGRAMOS, FINANSUOJAMOS IŠ
-
-1 PRIEDĖLYJE PATVIRTINTŲ ASIGNAVIMŲ
+SOCIALINĖS
+EKONOMINĖS PROGRAMOS, FINANSUOJAMOS IŠ
+1 PRIEDĖLYJE
+PATVIRTINTŲ ASIGNAVIMŲ
 
 tūkst. Lt.
+
 _____________________________________________________________________________________________________________
 
 Ministerijų,
-departamentų,      Socialinės ekonominės programos       Iš viso             Iš
-jų
-valstybinių tarnybų
-ir          pavadinimas
-______________________________
+departamentų,      Socialinės ekonominės programos       Iš valstybinių tarnybų
+ir          pavadinimas                                     ______________________________
 organizacijų
 -asignavimų
-paprastosios       nepapras-
-valdytojų
-pavadinimas
-išlaidos           tosios
+paprastosios       nepapras-valdytojų
+pavadinimas                                                             išlaidos
+tosios
+____________________
+išlaidos
+iš viso  iš jų darbo
 
-____________________ išlaidos
+                                                                                          užmokestis
 
-                                         iš viso  iš jų darbo
-
-užmokestis
 ______________________________________________________________________________________________________________
+
 Valstybinė lietuvių
-kalbos  Valstybinė lietuvių kalbos ugdymo        2970       2825
-1199       145
+kalbos  Valstybinė lietuvių kalbos ugdymo  2970       2825      1199       145
 komisija
 programa
 prie Lietuvos
 Respublikos
 Seimo
+
 Aplinkos
 apsaugos           Netinkamų naudoti pesticidų              1500       1500
 ministerija
 utilizavimas ir nukenksminimas
 
-Kitos (vandens ir atmosferos apsauga,    2856       2856
+Kitos (vandens ir atmosferos apsauga,
+2856       2856
 
 kraštovaizdžio apsauga, žuvivaisa ir
 
-  žuvisauga, ekologinis monitoringas ir
+žuvisauga, ekologinis monitoringas ir
 
 kitos)
 Energetikos
@@ -1350,8 +1369,8 @@ naudojimas, teritorinio planavimo
 darbai
 
 2 priedėlio tęsinys
-
 tūkst. Lt
+
 _____________________________________________________________________________________________________________
 
 Ministerijų,
@@ -1361,15 +1380,15 @@ valstybinių tarnybų
 ir          pavadinimas
 ______________________________
 organizacijų
--asignavimų                                                          paprastosios
-nepapras-
+-asignavimų
+paprastosios       nepapras-
 valdytojų
-pavadinimas
-išlaidos           tosios
+pavadinimas                                                             išlaidos
+tosios
 
 ____________________ išlaidos
 
-iš viso  iš jų darbo
+                  iš viso  iš jų darbo
 
 užmokestis
 ______________________________________________________________________________________________________________
@@ -1380,7 +1399,7 @@ apsaugos          Motinos ir vaiko sveikatos apsauga;      8444       8444
 ministerija
 ligų profilaktika; medicinos programos;
 
-       aplinka, žmogus, sveikata;
+aplinka, žmogus, sveikata;
 
 reabilitacija; sveikatos priežiūros
 
@@ -1393,20 +1412,21 @@ mokslo          Nepilnamečių užimtumo ir nusikalstamumo  3000       3000
 ministerija
 prevencijai
 Žemės ūkio
-ministerija      Nacionalinė žemės ūkio veikla            412901     412901
+ministerija      Nacionalinė žemės ūkio veikla            412901    401901
+11000
 Apskritys
 Teritorinio planavimo darbai             1010                            1010
 Lietuvos
-geologijos         Požeminio vandens išteklių įvertinimas,  3563
+geologijos         Požeminio vandens išteklių įvertinimas,
+3563
 3388                 175
 tarnyba prie
 Statybos ir    litosferos monitoringas, valstybinės
 urbanistikos
 ministerijos   geologinės nuotraukos, jūros
-                            nuotraukos,
-naudingosios iškasenos ir
 
-kitos
+nuotraukos, naudingosios iškasenos ir
+                            kitos
 Valstybinė
 darbo            Valstybinė darbų saugos ir darbo          306
 256                  50
@@ -1415,14 +1435,16 @@ Socialinės  medicinos programa
 apsaugos ir darbo
 ministerijos
 Valstybinis
-turizmo         Nacionalinė turizmo plėtojimo programa    229       229
+turizmo         Nacionalinė turizmo plėtojimo programa
+229       229
 departamentas prie
 Valdymo
 reformų ir
 savivaldybių
 reikalų ministerijos
 Lietuvos invalidų
-reikalų   Invalidų metų programa                    31000     26000                5000
+reikalų   Invalidų metų programa                    31000
+26000                5000
 taryba prie Lietuvos
 Respublikos
 Vyriausybės
@@ -1441,7 +1463,7 @@ centras              represuotiems už pasipriešinimą
 
 okupaciniams režimams, sukūrimas ir
 
-       įgyvendinimas 1996-2000 metais
+įgyvendinimas 1996-2000 metais
 Gyvenamųjų namų,
 butų       Gyvenamųjų namų šiltinimas
 13000                           13000
@@ -1449,9 +1471,14 @@ renovacijos ir
 šildymo
 kreditavimo fondas
 
+Priedėlio
+pakeitimai:
+Nr. I-1305,
+96.04.30, Žin., 1996, Nr.44-1067 (96.05.15)
+
 Lietuvos Respublikos
-                                   1995
-m. gruodžio 7 d.
+
+1995 m. gruodžio 7 d.
 
 įstatymo Nr.I-1116
 
@@ -1460,7 +1487,7 @@ m. gruodžio 7 d.
        LIETUVOS
 RESPUBLIKOS 1996 METų VALSTYBėS BIUDžETAS
 
- tūkst. Lt
+                         tūkst. Lt
 
 _________________________________________________________________
 
@@ -1486,8 +1513,8 @@ Krašto apsauga
 Viešoji tvarka ir
 896973   773057      433671    123916
 visuomenės apsauga
-Švietimas            632616
-582863      264836     49753
+Švietimas
+632616   582863      264836     49753
 Sveikatos apsauga
 449611   429216      182515     20395
 Socialinė apsauga,
@@ -1503,13 +1530,13 @@ rekreacija, kultūra
 Kuro ir energijos
 161029    87847       2055      73182
 tiekimo paslaugos
-Žemės ūkis,
+Žmės ūkis,
 miškininkystė,
 778090   546189      44378     231901
 žuvininkystė ir
 veterinarija
 Mineralinių
-išteklių gavyba
+Išteklių gavyba
 (išskyrus
 kurą),      44243    23055       4394      21188
 pramonė ir statyba
@@ -1525,10 +1552,12 @@ pagrindinių
 992721   975984       6834      16737
 funkcijų grupėms
 _________________________________________________________________
+
             IŠ VISO
 5498055  4728376    1314140    769679
 
-Lietuvos Respublikos
+                                        Lietuvos
+Respublikos
 
 1995 m. gruodžio 7 d.
 
@@ -1537,26 +1566,27 @@ Lietuvos Respublikos
 4 priedėlis
 
 ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS
-                     NORMATYVAI
-IR DOTACIJOS
+
+NORMATYVAI IR DOTACIJOS
 
 _________________________________________________________________
 
 Iš fizinių    Iš juridinių    Dotacija
 
 asmenų pajamų  asmenų pelno  (tūkst. Lt)
-
-mokesčio       mokesčio
+                      mokesčio
+mokesčio
 
 (proc.)        (proc.)
+
 _________________________________________________________________
          MIESTAI
 
 Vilnius             49,6           22,5          0
 
 Alytus              78,7           41            0
-       Birštonas
-100           100         1546
+
+Birštonas           100           100         1546
 
 Druskininkai        100           100         3783
 
@@ -1571,8 +1601,8 @@ Neringa             100           100         5965
 Palanga             100           100         7791
 
 Panevėžys           58,3           30,5          0
-
-Šiauliai            92,6           60,1          0
+       Šiauliai            92,6
+60,1          0
 
 Visaginas*)         100            82,1          0
 
@@ -1599,8 +1629,8 @@ Kaišiadorių         100           95,9          0
 Kauno               100           100        17831
 
 Kėdainių            100           100         6567
-
-Kelmės              100           100        19032
+       Kelmės              100
+100        19032
 
 Klaipėdos           100           100        10361
 
@@ -1609,15 +1639,15 @@ Kretingos           100           100        13648
 Kupiškio            100           100         6413
 
 Lazdijų             100           100        11328
-       Marijampolė
-100           100        29681
-       s
+
+Marijampolės        100           100        29681
 
 Mažeikių            82,7          60,3          0
 
 Molėtų              100           100         7916
 
 4 priedėlio tęsinys
+
 _________________________________________________________________
 
 Iš fizinių    Iš juridinių    Dotacija
@@ -1627,6 +1657,7 @@ asmenų pajamų  asmenų pelno  (tūkst. Lt)
 mokesčio       mokesčio
 
 (proc.)        (proc.)
+
 _________________________________________________________________
 
 Pakruojo            100           100        10400
@@ -1642,8 +1673,8 @@ Prienų              100           100        14322
 Radviliškio         100           100         9088
 
 Raseinių            100           100        18705
-
-Rokiškio            100           100         9907
+       Rokiškio            100
+100         9907
 
 Skuodo              100           100        13590
 
@@ -1652,16 +1683,16 @@ Skuodo              100           100        13590
 Šalčininkų          100           100        19424
 
 Šiaulių             100           100         5622
-       Šilalės
-100           100        15038
+
+Šilalės             100           100        15038
 
 Šilutės             100           100        23591
 
 Širvintų            100           100         9804
 
 Švenčionių          100           100        10111
-
-Tauragės            100           100        14576
+       Tauragės
+100           100        14576
 
 Telšių              100           100        15267
 
@@ -1670,8 +1701,8 @@ Trakų               100           100        18922
 Ukmergės            100           100        13463
 
 Utenos              94,1          39           0
-       Varėnos
-100           100         9299
+
+Varėnos             100           100         9299
 
 Vilkaviškio         100           100        15531
 
@@ -1688,8 +1719,8 @@ VISO                                  550617
 Lietuvos Respublikos
 
 1995 m. gruodžio 7 d.
-                              įstatymo
-Nr.I-1116
+
+įstatymo Nr.I-1116
 
 5 priedėlis
 
@@ -1699,8 +1730,8 @@ KAPITALO INVESTICIJOMS, KURIŲ SĄMATINĖ
 VIRŠIJA 5000 TŪKST. LITŲ, IR GAMTOSAUGOS
            OBJEKTAMS
 FINANSUOTI, NUMATYTI ATSKAITYMŲ Į
-               SAVIVALDYBIŲ
-BIUDŽETUS NORMATYVUOSE
+
+SAVIVALDYBIŲ BIUDŽETUS NORMATYVUOSE
 
 tūkst.Lt
 ______________________________________________________
@@ -1709,7 +1740,7 @@ Kapitalo       Gamtos
 
 investicijoms apsaugos
 
-    objektams
+objektams
 ______________________________________________________
          MIESTAI
 
@@ -1718,10 +1749,10 @@ Vilnius                       3000
 Alytus         12950         10000
 
 Kaunas          1300         35000
+       Klaipėda
+5500         10000
 
-Klaipėda        5500         10000
-       Neringa
-2300
+Neringa         2300
 
 Palanga         4000          4100
 
@@ -1747,8 +1778,8 @@ Prienų           500          1000
 Raseinių                      5400
 
 Skuodo                        1000
-       Šalčininkų
-  4300
+
+Šalčininkų      4300
 
 Šilutės                       3500
 
@@ -1761,8 +1792,8 @@ Telšių           600
 Trakų           7200
 
 Ukmergės                      5800
-
-Utenos                        3000
+       Utenos
+3000
 
 Zarasų          2000          3300
 ___________________________________________________________
@@ -1770,8 +1801,8 @@ ___________________________________________________________
 VISO    77450         96400
 
 Lietuvos Respublikos
-
-1995 m. gruodžio 7 d.
+                                   1995
+m. gruodžio 7 d.
 
 įstatymo Nr.I-1116
 
@@ -1806,16 +1837,16 @@ Klaipėda          6575       Pasvalio          1190
 Marijampolė       1413       Plungės           1951
 
 Neringa            164       Prienų            1435
-      Palanga
-    731       Radviliškio       1729
+
+Palanga            731       Radviliškio       1729
 
 Panevėžys         2968       Raseinių          1396
 
 Šiauliai          3827       Rokiškio          1827
 
 Visaginas         1786       Skuodo             974
-
-RAJONAI                   Šakių             1442
+         RAJONAI
+Šakių             1442
 
 Akmenės           1338       Šalčininkų        1459
 
@@ -1824,16 +1855,16 @@ Alytaus           2184       Šiaulių           1283
 Anykščių          1312       Šilalės           1105
 
 Biržų             1568       Šilutės           2525
-      Ignalinos
-820       Širvintų           814
+
+Ignalinos          820       Širvintų           814
 
 Jonavos           1905       Švenčionių        1277
 
 Joniškio          1333       Tauragės          1698
 
 Jurbarko          1563       Telšių            1825
-
-Kaišiadorių       1105       Trakų             2562
+      Kaišiadorių
+1105       Trakų             2562
 
 Kauno             2146       Ukmergės          1773
 
@@ -1850,5 +1881,3 @@ Kupiškio           932       Zarasų             940
 Lazdijų           1096       ___________________________
 
 Iš VISO    118633
-
-_
