@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1997, Nr. 104-2615, i. k. 0971010ISTAVIII-474
+
 LIETUVOS RESPUBLIKOS VANDENS ĮSTATYMAS
 
 1997 m. spalio 21 d. Nr. VIII-474
@@ -272,7 +274,9 @@ Juridiniai ir fiziniai asmenys, kurie tiesiogiai naudoja vandens išteklius ir t
 
 3. Dirbtinių paviršinio vandens telkinių (melioracijos kanalų, žuvininkystės tvenkinių, kūdrų ir kt.) vandens kokybė turi būti tokia, kad nepakeistų telkinių, į kuriuos įteka, kategorijos.
 
-4. Valstybinės reikšmės paviršiniai vandens telkiniai žuvininkystei nenuomojami. Kitų valstybinio vidaus vandenų fondo paviršinio vandens telkinių nuomos žuvininkystei bei leidimų žvejybai išdavimo tvarką nustato Vyriausybė.
+4. Valstybinio vidaus vandenų fondo paviršinio vandens telkinių naudojimo žuvininkystei tvarką nustato bei nenuomotinų vandens telkinių sąrašą tvirtina Vyriausybė arba jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1807](../../pakeitimai/2000/VIII-1807.md), 2000-07-05, Žin., 2000, Nr. 61-1816 (2000-07-26), i. k. 1001010ISTAIII-1807
 
 5. Išnuomojant valstybinio vidaus vandenų fondo paviršinius vandens telkinius žuvininkystei, žemė po vandeniu neišnuomojama.
 
@@ -534,3 +538,10 @@ Lietuvos Respublikos vandens kodeksą (Žin., 1972, Nr. 36-290; 1973, Nr. 3-23; 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1807](../../pakeitimai/2000/VIII-1807.md), 2000-07-05, Žin., 2000, Nr. 61-1816 (2000-07-26), i. k. 1001010ISTAIII-1807
+Lietuvos Respublikos vandens įstatymo 21 straipsnio pakeitimo įstatymas
