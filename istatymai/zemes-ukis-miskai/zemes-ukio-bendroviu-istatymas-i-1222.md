@@ -468,7 +468,7 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. VIII-118](../../pakeitimai/1997/VIII-118.md), 1997-02-18, Žin., 1997, Nr. 20-445 (1997-03-07), i. k. 0971010ISTAVIII-118
 
-27 straipsnis. Revizijos komisija
+27 straipsnis. Bendrovės veiklos kontrolė
 
 1. Revizijos komisija (revizorius) privalo:
 
@@ -478,11 +478,14 @@ Papildyta straipsnio dalimi:
 
 2. Pasibaigus ūkiniams metams, likus dviem savaitėms iki narių susirinkimo, valdyba (administracija) turi pranešti revizijos komisijai, kad bendrovės metinė apyskaita ir balansas yra parengti ir dokumentus ji galinti tikrinti.
 
-3. Revizijos komisija (revizorius) pranešime narių susirinkimui pateikia išvadą apie metinę apyskaitą, bendrovės balansą ir padėtį.
+3. Revizijos komisija ( revizorius) pranešime narių susirinkimui pateikia išvadą apie metinę apyskaitą, bendrovės balansą ir padėtį.
 
 4. Nepriklausomi ekspertai bendrovės veiklos revizijai atlikti kviečiami revizijos komisijos iniciatyva arba reikalaujant 1/10 bendrovės narių.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-118](../../pakeitimai/1997/VIII-118.md), 1997-02-18, Žin., 1997, Nr. 20-445 (1997-03-07), i. k. 0971010ISTAVIII-118
+
+5. Bendrovės veiklą įstatymų nustatyta tvarka turi teisę tikrinti valstybės institucijos.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1194](../../pakeitimai/1999/VIII-1194.md), 1999-05-20, Žin., 1999, Nr. 50-1601 (1999-06-09), i. k. 0991010ISTAIII-1194
 
 28 straipsnis. Bendrovės vykdomojo organo narių atsakomybė
 
@@ -717,3 +720,8 @@ Lietuvos Respublikos žemės ūkio bendrovių įstatymo 29 ir 33 straipsnių pap
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-562](../../pakeitimai/1997/VIII-562.md), 1997-12-09, Žin., 1997, Nr. 117-3002 (1997-12-24), i. k. 0971010ISTAVIII-562
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo 33 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1194](../../pakeitimai/1999/VIII-1194.md), 1999-05-20, Žin., 1999, Nr. 50-1601 (1999-06-09), i. k. 0991010ISTAIII-1194
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo 27 straipsnio pakeitimo ir papildymo įstatymas
