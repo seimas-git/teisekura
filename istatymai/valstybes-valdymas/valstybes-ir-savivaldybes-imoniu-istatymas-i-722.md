@@ -341,7 +341,9 @@ VI SKIRSNIS
 
 5) kiekvienos reorganizuojamos įmonės turto įvertinimas;
 
-6) prievolių perėmimas ir perėmimo terminai;
+6) prievolių, įskaitant nesumokėtas į valstybinio socialinio draudimo fondo biudžetą, taip pat mokesčio administratoriaus pareigūnų ir kitų valstybės institucijų priskaičiuotas sumas, tarp jų baudas ir delspinigius, iki reorganizuojamos įmonės išregistravimo įstatymų nustatyta tvarka, perėmimas ir perėmimo terminai;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-377](../../pakeitimai/1997/VIII-377.md), 1997-07-02, Žin., 1997, Nr. 69-1738 (1997-07-23), i. k. 0971010ISTAVIII-377
 
 7) teisės, reorganizavimo laikotarpiu suteikiamos įmonių administracijai ir ekspertams;
 
@@ -386,7 +388,9 @@ Praėjus ne mažiau kaip dviems mėnesiams nuo tos dienos, kai trečią kartą b
 
 1) sudaro likvidavimo laikotarpio pradžios įmonės finansinę atskaitomybę (likvidavimo balansą);
 
-2) baigia vykdyti prievoles pagal anksčiau sudarytus sandorius ir sudaro naujus sandorius pagal savo kompetenciją;
+2) baigia vykdyti prievoles, įskaitant nesumokėtas į valstybinio socialinio draudimo fondo biudžetą, taip pat mokesčio administratoriaus pareigūnų ir kitų valstybės institucijų priskaičiuotas sumas, tarp jų baudas ir delspinigius, iki likviduojamos įmonės išregistravimo įstatymų nustatyta tvarka, pagal anksčiau sudarytus sandorius ir sudaro naujus sandorius pagal savo kompetenciją;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-377](../../pakeitimai/1997/VIII-377.md), 1997-07-02, Žin., 1997, Nr. 69-1738 (1997-07-23), i. k. 0971010ISTAVIII-377
 
 3) baigia sandorius su įmonės kreditoriais ir debitoriais;
 
@@ -430,3 +434,8 @@ Dėl Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1403](../../pakeitimai/1996/I-1403.md), 1996-06-25, Žin., 1996, Nr. 64-1508 (1996-07-05), i. k. 0961010ISTA00I-1403
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 3, 4 ir 13 straipsnių pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-377](../../pakeitimai/1997/VIII-377.md), 1997-07-02, Žin., 1997, Nr. 69-1738 (1997-07-23), i. k. 0971010ISTAVIII-377
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 19 ir 21 straipsnių papildymo įstatymas
