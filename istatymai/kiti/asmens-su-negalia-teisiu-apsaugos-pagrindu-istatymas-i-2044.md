@@ -136,9 +136,10 @@ MEDICININĖ, PROFESINĖ IR SOCIALINĖ INVALIDŲ REABILITACIJA, JŲ MEDICININIS, 
 
 2. Pastatyti, rekonstruoti ir išplėsti aukščiau nurodytieji objektai priimami naudoti, tik įvykdžius jų pritaikymo specifiniams invalidų poreikiams reikalavimus.
 
-3. Lietuvos Respublikos Vyriausybė, apskričių valdytojų administracijos ir vietos savivaldybės užtikrina aukščiau nurodytų reikalavimų įgyvendinimą.
+3. Lietuvos Respublikos Vyriausybė, apskričių viršininkų administracijos ir vietos savivaldybės užtikrina aukščiau nurodytų reikalavimų įgyvendinimą.
 Straipsnio dalies pakeitimai:
 [Nr. I-1587](../../pakeitimai/1996/I-1587.md), 1996-10-22, Žin., 1996, Nr. 105-2395 (1996-11-02), i. k. 0961010ISTA00I-1587
+[Nr. VIII-309](../../pakeitimai/1997/VIII-309.md), 1997-06-26, Žin., 1997, Nr. 67-1649 (1997-07-16), i. k. 0971010ISTAVIII-309
 
 13 straipsnis. Medicininės, profesinės, ir socialinės invalidų reabilitacijos programos. Invalidų aprūpinimo kompensacine technika skatinimas
 
@@ -339,3 +340,8 @@ Dėl kai kurių Lietuvos Respublikos įstatymų ir kitų teisės aktų, susijusi
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1587](../../pakeitimai/1996/I-1587.md), 1996-10-22, Žin., 1996, Nr. 105-2395 (1996-11-02), i. k. 0961010ISTA00I-1587
 Lietuvos Respublikos invalidų socialinės integracijos įstatymo 2, 12, 13, 25, 26, 27, 28 straipsnių papildymo ir pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-309](../../pakeitimai/1997/VIII-309.md), 1997-06-26, Žin., 1997, Nr. 67-1649 (1997-07-16), i. k. 0971010ISTAVIII-309
+Lietuvos Respublikos invalidų socialinės integracijos įstatymo 12 straipsnio pakeitimo įstatymas
