@@ -288,7 +288,9 @@ Straipsnio dalies pakeitimai:
 
 21 straipsnis. Likviduojamosios bendrijos turto padalijimas
 
-1. Atsiskaičius su kreditoriais pagal bendrijos prievoles, likusį turtą likvidatoriai padalija bendrijos nariams. Pirmiausia atsiskaitoma su komanditoriais. Komanditoriams, įnešusiems visą įnašą, grąžinama visa jo suma. Tikriesiems nariams ir ne įnešusiems viso sutartyje numatyto įnašo komanditoriams, likusį turtą likvidatoriai padalija proporcingai jų dalies dydžiui. Bendrijos nuostoliai paskirstomi tikriesiems jos nariams proporcingai jų dalies dydžiui, o komanditoriams – proporcingai jų nepadaryto įnašo sumai.
+1. Atsiskaičius su kreditoriais pagal bendrijos prievoles, įskaitant nesumokėtas į valstybinio socialinio draudimo fondo biudžetą, taip pat mokesčio administratoriaus pareigūnų ir kitų valstybės institucijų priskaičiuotas sumas, tarp jų baudas ir delspinigius, iki bendrijos veiklos nutraukimo įregistravimo įstatymų nustatyta tvarka, likusį turtą likvidatoriai padalija bendrijos nariams. Pirmiausia atsiskaitoma su komanditoriais. Komanditoriams, įnešusiems visą įnašą, grąžinama visa jo suma. Tikriesiems nariams ir neįnešusiems viso sutartyje numatyto įnašo komanditoriams likusį turtą likvidatoriai padalija proporcingai jų dalies dydžiui. Bendrijos nuostoliai paskirstomi tikriesiems jos nariams proporcingai jų dalies dydžiui, o komanditoriams – proporcingai jų nepadaryto įnašo sumai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-381](../../pakeitimai/1997/VIII-381.md), 1997-07-02, Žin., 1997, Nr. 69-1742 (1997-07-23), i. k. 0971010ISTAVIII-381
 
 2. Jeigu likvidavimo metu išaiškėja ginčytinos prievolės, tai jų vykdymui iš bendro turto išskiriama atitinkama suma, kuri įnešama į notariato depozitinę sąskaitą.
 
@@ -338,3 +340,8 @@ Dėl kai kurių Lietuvos Respublikos įstatymų, reglamentuojančių įmonių ve
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-339](../../pakeitimai/1997/VIII-339.md), 1997-06-26, Žin., 1997, Nr. 66-1608 (1997-07-11), i. k. 0971010ISTAVIII-339
 Lietuvos Respublikos ūkinių bendrijų įstatymo 2 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-381](../../pakeitimai/1997/VIII-381.md), 1997-07-02, Žin., 1997, Nr. 69-1742 (1997-07-23), i. k. 0971010ISTAVIII-381
+Lietuvos Respublikos ūkinių bendrijų įstatymo 21 straipsnio papildymo įstatymas
