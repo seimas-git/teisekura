@@ -288,9 +288,13 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. IX-1688](../../pakeitimai/2003/IX-1688.md), 2003-07-03, Žin., 2003, Nr. 73-3356 (2003-07-23), i. k. 1031010ISTA0IX-1688
 
-5) nustato branduolinių medžiagų apskaitos ir kontrolės Lietuvos Respublikoje procedūras ir kontroliuoja, kaip jų laikomasi šių medžiagų importo, eksporto, reeksporto, transportavimo, naudojimo, saugojimo ir laidojimo metu;
+5) Neteko galios nuo 2004-05-01
+Straipsnio punkto naikinimas:
+[Nr. IX-1688](../../pakeitimai/2003/IX-1688.md), 2003-07-03, Žin. 2003, Nr. 73-3356 (2003-07-23), i. k. 1031010ISTA0IX-1688
 
-6) išduoda juridiniams ir fiziniams asmenims licencijas branduolinės energetikos objektams bei jų sistemoms projektuoti, statyti, eksploatuoti, atlikti saugos įvertinimo bei kitus su saugia branduolinės energetikos objektų eksploatacija susijusius darbus;
+6) Neteko galios nuo 2004-05-01
+Straipsnio punkto naikinimas:
+[Nr. IX-1688](../../pakeitimai/2003/IX-1688.md), 2003-07-03, Žin. 2003, Nr. 73-3356 (2003-07-23), i. k. 1031010ISTA0IX-1688
 
 7) informuoja visuomenės informavimo priemones apie radiacinę situaciją ir saugos būklę branduolinės energetikos objektuose;
 
@@ -486,7 +490,9 @@ Straipsnio punkto pakeitimai:
 
 4) nutraukti branduolinės energetikos objekto eksploataciją;
 
-5) saugoti ir laidoti branduolines ir radioaktyviąsias medžiagas bei jų atliekas;
+5) laidoti branduolines ir radioaktyviąsias medžiagas bei jų atliekas;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1688](../../pakeitimai/2003/IX-1688.md), 2003-07-03, Žin., 2003, Nr. 73-3356 (2003-07-23), i. k. 1031010ISTA0IX-1688
 
 6) įsigyti, turėti ir transportuoti branduolines medžiagas;
 
@@ -496,16 +502,17 @@ Straipsnio punkto pakeitimai:
 
 26 straipsnis. Licencijas išduodančios institucijos
 
-1. Veiklai, išvardytai 25 straipsnio 1 punkte, licencijas išduoda VATESI, suderinus su Sveikatos apsaugos ministerija, Aplinkos ministerija ir vietos savivaldos institucija, kurios teritorija ar jos dalis yra branduolinės energetikos objekto sanitarinės apsaugos zonoje.
+1. Veiklai, išvardytai 25 straipsnio 1 punkte, licencijas išduoda VATESI, suderinus su Aplinkos ministerija ar jos įgaliota institucija, Radiacinės saugos centru ir savivaldybės, kurios teritorija ar jos dalis yra branduolinės energetikos objekto sanitarinės apsaugos zonoje, administracijos direktoriumi.
 
-2. Veiklai, išvardytai 25 straipsnio 2-6 punktuose, licencijas išduoda VATESI, suderinus su Sveikatos apsaugos ministerija ir Aplinkos ministerija.
+2. Veiklai, išvardytai 25 straipsnio 2–5 punktuose, licencijas išduoda VATESI, suderinus su Aplinkos ministerija ar jos įgaliota institucija ir Radiacinės saugos centru, o veiklai, išvardytai 6 punkte, licencijas išduoda VATESI, suderinus su Radiacinės saugos centru.
 
-3. Veiklai, išvardytai 25 straipsnio 7 punkte, licencijas išduoda Radiacinės saugos centras, suderinus su VATESI ir Aplinkos ministerija.
+3. Veiklai, išvardytai 25 straipsnio 7 punkte, licencijas išduoda Radiacinės saugos centras, suderinus su VATESI.
 
-4. Veiklai, išvardytai 25 straipsnio 8 punkte, licencijas išduoda Ūkio ministerija, suderinus su VATESI, Aplinkos ministerija ir Sveikatos apsaugos ministerija.
+4. Veiklai, išvardytai 25 straipsnio 8 punkte, licencijas išduoda Ūkio ministerija, suderinus su VATESI ir Radiacinės saugos centru.
 
 Straipsnio pakeitimai:
 [Nr. VIII-1309](../../pakeitimai/1999/VIII-1309.md), 1999-07-07, Žin., 1999, Nr. 65-2088 (1999-07-28); Žin., 1999, Nr. 68-0 (1999-08-11), i. k. 0991010ISTAIII-1309
+[Nr. IX-2114](../../pakeitimai/2004/IX-1688--2004-05-01.md), 2004-04-13, Žin., 2004, Nr. 60-2122 (2004-04-24), i. k. 1041010ISTA0IX-2114
 
 27 straipsnis. Išduodančios licenciją valstybės valdymo institucijos veiklos principinės nuostatos
 
@@ -683,7 +690,7 @@ BRANDUOLINĖS ENERGETIKOS OBJEKTŲ EKSPLOATAVIMAS
 
 1. Atominę elektrinę ar kitą branduolinės energetikos objektą galima pradėti eksploatuoti tik turint priėmimo komisijos pasirašytą aktą ir Valstybinės atominės energetikos saugos inspekcijos išduotą licenciją.
 
-2. Branduolinio reaktoriaus išbandymo metu VATESI, suderinus su Aplinkos ministerija ir Radiacinės saugos centru, išduoda atskirus leidimus:
+2. Branduolinio reaktoriaus išbandymo metu VATESI, suderinus su Aplinkos ministerija ar jos įgaliota institucija ir Radiacinės saugos centru, išduoda atskirus leidimus:
 
 1) branduoliniam kurui įvežti į objekto aikštelę;
 
@@ -693,6 +700,7 @@ BRANDUOLINĖS ENERGETIKOS OBJEKTŲ EKSPLOATAVIMAS
 
 Straipsnio dalies pakeitimai:
 [Nr. VIII-1309](../../pakeitimai/1999/VIII-1309.md), 1999-07-07, Žin., 1999, Nr. 65-2088 (1999-07-28); Žin., 1999, Nr. 68-0 (1999-08-11), i. k. 0991010ISTAIII-1309
+[Nr. IX-2114](../../pakeitimai/2004/IX-1688--2004-05-01.md), 2004-04-13, Žin., 2004, Nr. 60-2122 (2004-04-24), i. k. 1041010ISTA0IX-2114
 
 36 straipsnis. Objektą eksploatuojančios organizacijos pagrindinės pareigos
 
@@ -1105,3 +1113,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo 14, 17, 25, 28, 31 ir 32 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2003](../../pakeitimai/2004/IX-2003.md), 2004-02-05, Žin., 2004, Nr. 28-874 (2004-02-21), i. k. 1041010ISTA0IX-2003
 Lietuvos Respublikos branduolinės energijos įstatymo 20, 21 straipsnių pakeitimo ir papildymo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2114](../../pakeitimai/2004/IX-1688--2004-05-01.md), 2004-04-13, Žin., 2004, Nr. 60-2122 (2004-04-24), i. k. 1041010ISTA0IX-2114
+Lietuvos Respublikos branduolinės energijos įstatymo 26 ir 35 straipsnių pakeitimo įstatymas
