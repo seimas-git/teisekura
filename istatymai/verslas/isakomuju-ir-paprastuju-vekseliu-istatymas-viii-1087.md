@@ -731,4 +731,4 @@ Jeigu vekselis sunaikintas, pavogtas ar dėl kitos priežasties prarastas, teis�
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
