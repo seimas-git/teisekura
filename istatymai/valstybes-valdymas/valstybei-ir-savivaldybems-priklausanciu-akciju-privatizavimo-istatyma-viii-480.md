@@ -65,7 +65,9 @@ PRIVATIZAVIMO INSTITUCIJOS
 
 2) nustato objekto privatizavimo būdą ir atskiro objekto (arba objektų grupės) privatizavimo sąlygas;
 
-3) konkurso būdu parenka ekspertus privatizavimo užduotims atlikti (įskaitant privatizavimo objektų vertinimą) ir pasirašo su jais sutartis dėl užduočių atlikimo;
+3) Lietuvos Respublikos viešųjų pirkimų įstatymo nustatyta tvarka samdo fizinius ar juridinius asmenis, taip pat įmones, neturinčias juridinio asmens teisių, privatizavimo užduotims atlikti (įskaitant privatizavimo objektų vertinimą) ir pasirašo su jais sutartis dėl užduočių atlikimo;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-1360](../../pakeitimai/1999/VIII-1360.md), 1999-10-14, Žin., 1999, Nr. 90-2640 (1999-10-27), i. k. 0991010ISTAIII-1360
 
 4) sudaro privatizavimo objekto (įmonės akcijų paketo) vertinimo ir pradinės pardavimo kainos nustatymo komisiją, kuri vertina privatizavimo objektą;
 
@@ -314,7 +316,9 @@ PRIVATIZAVIMO BŪDAI IR PRIVATIZAVIMO OBJEKTO ĮSIGIJIMAS
 
 3. Šiame įstatyme nustatytų privatizavimo būdų įgyvendinimo tvarką nustato Vyriausybė.
 
-4. Kiekvienam iš privatizavimo objektų, privatizuojamų bet kuriuo šiame įstatyme nustatytu privatizavimo būdu, Turto fondas turi teisę Vyriausybės nustatyta tvarka viešo konkurso būdu parinkti fizinį ar juridinį asmenį visoms su privatizavimu susijusioms užduotims atlikti (įskaitant investitoriaus suradimą ir pirkimo-pardavimo sutarties projekto parengimą).
+4. Kiekvienam iš privatizavimo objektų, privatizuojamų bet kuriuo šiame įstatyme nustatytu privatizavimo būdu, Turto fondas turi teisę Lietuvos Respublikos viešųjų pirkimų įstatymo nustatyta tvarka samdyti fizinius ar juridinius asmenis, taip pat įmones, neturinčias juridinio asmens teisių, visoms su privatizavimu susijusioms užduotims atlikti (įskaitant investitoriaus suradimą ir pirkimo-pardavimo sutarties projekto parengimą).
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1360](../../pakeitimai/1999/VIII-1360.md), 1999-10-14, Žin., 1999, Nr. 90-2640 (1999-10-27), i. k. 0991010ISTAIII-1360
 
 14 straipsnis. Viešas akcijų pardavimas
 
@@ -552,3 +556,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1302](../../pakeitimai/1999/VIII-1302.md), 1999-07-07, Žin., 1999, Nr. 66-2120 (1999-07-30), i. k. 0991010ISTAIII-1302
 Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 2, 5, 6, 7, 10, 14, 15, 17, 20, 21 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1360](../../pakeitimai/1999/VIII-1360.md), 1999-10-14, Žin., 1999, Nr. 90-2640 (1999-10-27), i. k. 0991010ISTAIII-1360
+Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo 4 ir 13 straipsnių pakeitimo įstatymas
