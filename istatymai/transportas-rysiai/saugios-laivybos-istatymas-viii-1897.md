@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2000, Nr. 75-2264, i. k. 1001010ISTAIII-1897
+
 LIETUVOS RESPUBLIKOS
 SAUGIOS LAIVYBOS
 Į S T A T Y M A S
@@ -567,9 +569,19 @@ BAIGIAMOSIOS NUOSTATOS
 
 52 straipsnis. Įstatymo įsigaliojimas
 
-Šis įstatymas įsigalioja nuo 2001 m. liepos 1 d.
+Šis įstatymas įsigalioja nuo 2000 m. spalio 1 d.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1961](../../pakeitimai/2000/VIII-1961.md), 2000-09-26, Žin., 2000, Nr. 85-2583 (2000-10-11), i. k. 1001010ISTAIII-1961
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1961](../../pakeitimai/2000/VIII-1961.md), 2000-09-26, Žin., 2000, Nr. 85-2583 (2000-10-11), i. k. 1001010ISTAIII-1961
+Lietuvos Respublikos saugios laivybos įstatymo 52 straipsnio pakeitimo įstatymas
