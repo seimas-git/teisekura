@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1994, Nr. 25-396, i. k. 0941010ISTA000I-408
+
 LIETUVOS RESPUBLIKOS
 Į S T A T Y M A S
 
@@ -40,13 +42,17 @@ Nustatyti Lietuvos Respublikos apylinkių teismų teisėjų etatų skaičių:
 
  Panevėžio miesto apylinkės teisme
  –
- 15 teisėjų etatų;
+ 21 teisėjų etatą;
 
  Druskininkų miesto apylinkės teisme
  –
  3 teisėjų etatus;
 
  Palangos miesto apylinkės teisme
+ –
+ 3 teisėjų etatus;
+
+ Visagino miesto apylinkės teisme
  –
  3 teisėjų etatus;
 
@@ -68,7 +74,7 @@ Nustatyti Lietuvos Respublikos apylinkių teismų teisėjų etatų skaičių:
 
  Ignalinos rajono apylinkės teisme
  –
- 5 teisėjų etatus;
+ 3 teisėjų etatus;
 
  Jonavos rajono apylinkės teisme
  –
@@ -129,10 +135,6 @@ Nustatyti Lietuvos Respublikos apylinkių teismų teisėjų etatų skaičių:
  Pakruojo rajono apylinkės teisme
  –
  3 teisėjų etatus;
-
- Panevėžio rajono apylinkės teisme
- –
- 6 teisėjų etatus;
 
  Pasvalio rajono apylinkės teisme
  –
@@ -226,6 +228,10 @@ Nustatyti Lietuvos Respublikos apylinkių teismų teisėjų etatų skaičių:
  –
  3 teisėjų etatus.
 
+Straipsnio pakeitimai:
+[Nr. I-682](../../pakeitimai/1994/I-682.md), 1994-12-06, Žin., 1994, Nr. 96-1877 (1994-12-14), i. k. 0941010ISTA000I-682
+[Nr. I-695](../../pakeitimai/1994/I-682.md), 1994-12-13, Žin., 1994, Nr. 99-1960 (1994-12-23), i. k. 0941010ISTA000I-695
+
 2 straipsnis
 
 Pripažinti netekusiu galios Lietuvos Respublikos įstatymą „Dėl apylinkių teismų teisėjų etatų skaičiaus“ (Žin., 1993, Nr. 11-267).
@@ -233,3 +239,15 @@ Pripažinti netekusiu galios Lietuvos Respublikos įstatymą „Dėl apylinkių 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-682](../../pakeitimai/1994/I-682.md), 1994-12-06, Žin., 1994, Nr. 96-1877 (1994-12-14), i. k. 0941010ISTA000I-682
+Dėl Lietuvos Respublikos įstatymo "Dėl apylinkių teismų teisėjų etatų skaičiaus" 1 straipsnio pakeitimo ir papildymo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-695](../../pakeitimai/1994/I-682.md), 1994-12-13, Žin., 1994, Nr. 99-1960 (1994-12-23), i. k. 0941010ISTA000I-695
+Dėl Lietuvos Respublikos įstatymo "Dėl apylinkių teismų teisėjų etatų skaičiaus" 1 straipsnio pakeitimo
