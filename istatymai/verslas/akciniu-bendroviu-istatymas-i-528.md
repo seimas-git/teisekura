@@ -519,11 +519,11 @@ Straipsnio dalies pakeitimai:
 
 3. Balsavimas visuotiniame akcininkų susirinkime yra atviras. Dėl tų klausimų, dėl kurių nors vienas akcininkas pageidauja slapto balsavimo ir jeigu tam pritaria ne mažiau kaip 2 akcininkai, slaptas balsavimas yra privalomas.
 
-4. Susirinkimo nutarimai priimami paprasta dalyvaujančių susirinkime akcininkų balsų dauguma, išskyrus šio įstatymo numatytus atvejus, kurių nutarimams reikia ne mažiau kaip 2/3 dalyvaujančiųjų balsų: pagal 10 straipsnio 10 dalį, 19 straipsnio 3 dalies 1, 5, 6, 7, 9 punktus, 31 straipsnio 3 dalį, 45 straipsnio 2 dalies 4 punktą ir 48 straipsnio 1 dalies 6 punktą.
-TAR pastaba. 4 dalies redakcija, galiojanti iki 1997-04-01.
+4. Susirinkimo nutarimai priimami paprasta dalyvaujančių susirinkime akcininkų balsų dauguma, išskyrus šio įstatymo numatytus atvejus, kurių nutarimams reikia ne mažiau kaip 2/3 dalyvaujančiųjų balsų: pagal 10 straipsnio 10 dalį, 19 straipsnio 3 dalies 1, 5, 6, 7, 9 punktus, 27 straipsnio 7 dalį, 31 straipsnio 3 dalį ir 48 straipsnio 1 dalies 6 punktą.
 Straipsnio dalies pakeitimai:
 [Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 [Nr. I-1504](../../pakeitimai/1996/I-1504.md), 1996-08-22, Žin., 1996, Nr. 84-2003 (1996-09-06), i. k. 0961010ISTA00I-1504
+[Nr. I-1533](../../pakeitimai/1996/I-1533.md), 1996-09-24, Žin., 1996, Nr. 100-2257 (1996-10-16), i. k. 0961010ISTA00I-1533
 
 21 straipsnis. Visuotinio akcininkų susirinkimo sušaukimas
 
@@ -712,9 +712,10 @@ Straipsnio dalies pakeitimai:
 
 6. Valdybai draudžiama riboti revizoriaus įgaliojimus ar kitaip trukdyti jo darbą.
 
-7. Valdybos sprendimams dėl didesnės kaip 1/20 bendrovės įstatinio kapitalo vertės ilgalaikio turto dalies pardavimo, perleidimo, nuomos ar įkeitimo, taip pat laidavimo ar garantavimo juo kitų subjektų prievolių įvykdymą reikalingas visuotinio akcininkų susirinkimo nutarimas. Tokių sandorių, sudaromų be visuotinio akcininkų susirinkimo nutarimo, suminė vertė ūkiniais metais negali būti didesnė kaip 1/20 bendrovės įstatinio kapitalo vertės.
+7. Valdybos sprendimams dėl didesnės kaip 1/20 bendrovės įstatinio kapitalo vertės ilgalaikio turto dalies pardavimo, perleidimo, nuomos ar įkeitimo, taip pat laidavimo ar garantavimo juo kitų subjektų prievolių įvykdymą reikalingas visuotinio akcininkų susirinkimo nutarimas, priimtas ne mažiau kaip 2/3 dalyvaujančiųjų balsų. Tokių sandorių, sudaromų be visuotinio akcininkų susirinkimo nutarimo, suminė vertė ūkiniais metais negali būti didesnė kaip 1/20 bendrovės įstatinio kapitalo vertės.
 Straipsnio dalies pakeitimai:
 [Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+[Nr. I-1533](../../pakeitimai/1996/I-1533.md), 1996-09-24, Žin., 1996, Nr. 100-2257 (1996-10-16), i. k. 0961010ISTA00I-1533
 
 8. Valdybos pirmininkas ir nariai privalo solidariai atlyginti bendrovei nuostolius, padarytus dėl valdybos nutarimų, priimtų pažeidžiant bendrovės įstatus, šį ir kitus Lietuvos Respublikos įstatymus. Nuo pareigos atlyginti nuostolius atleidžiami tie asmenys, kurie balsavo prieš tokį nutarimą arba nedalyvavo posėdyje jį priimant ir jei per 7 dienas po to, kai sužinojo ar turėjo sužinoti apie tokį nutarimą, įteikė posėdžio pirmininkui rašytinį protestą. Valdybos nario atsistatydinimas ar pašalinimas iš užimamų pareigų neatleidžia jo nuo padarytų dėl jo kaltės nuostolių atlyginimo. Valdybos narys gali būti atleidžiamas nuo atlyginimo nuostolių, kuriuos jis padarė atlikdamas savo pareigas, jeigu jis rėmėsi bendrovės dokumentais ir kita informacija, kurios tikrumu nebuvo pagrindo abejoti, arba veikė neviršydamas normalios gamybinės ar ūkinės rizikos laipsnio. Ginčai dėl nuostolių atlyginimo sprendžiami teismo.
 
@@ -1307,3 +1308,8 @@ Dėl Lietuvos Respublikos akcinių bendrovių įstatymo 45 straipsnio laikino pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1504](../../pakeitimai/1996/I-1504.md), 1996-08-22, Žin., 1996, Nr. 84-2003 (1996-09-06), i. k. 0961010ISTA00I-1504
 Lietuvos Respublikos akcinių bendrovių įstatymo 20, 45 straipsnių pakeitimo ir papildymo laikinasis įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1533](../../pakeitimai/1996/I-1533.md), 1996-09-24, Žin., 1996, Nr. 100-2257 (1996-10-16), i. k. 0961010ISTA00I-1533
+Lietuvos Respublikos akcinių bendrovių įstatymo 20 ir 27 straipsnių pakeitimo ir papildymo įstatymas
