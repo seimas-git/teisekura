@@ -17,16 +17,23 @@ DĖL BUVUSIŲ LIETUVOS TSR VALSTYBINIŲ PROFESINIŲ SĄJUNGŲ TURTO
 
 3 straipsnis. Buvusių Lietuvos TSR valstybinių profesinių sąjungų turtas, sukurtas valstybės ir Lietuvos žmonių lėšomis, inventorizuotas 1990 m. liepos 30 d. Lietuvos Respublikos Aukščiausiosios Tarybos nutarimo „Dėl paramos besisteigiančioms profsąjungoms ir buvusių valstybinių profsąjungų organizacijų turto“ nustatyta tvarka, perduodamas nuosavybėn:
 1) valstybei – Lietuvos žmonių poreikiams tenkinti ir Lietuvos sporto draugijai „Žalgiris“;
-2) Lietuvos sporto draugijai „Žalgiris“ ir specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti, kurio nuostatus tvirtina Lietuvos Respublikos Seimas ir kuris per 5 metus perduoda turtą veikiančioms ir besisteigiančioms profesinėms sąjungoms;
+2) Lietuvos sporto draugijai „Žalgiris“ ir specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti, kurio nuostatus tvirtina Lietuvos Respublikos Seimas ir kuris veikia iki 2006 metų birželio 1 dienos;
 3) buvusiems savininkams pagal Lietuvos Respublikos įstatymą „Dėl piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atstatymo tvarkos ir sąlygų“.
+Straipsnio pakeitimai:
+[Nr. I-969](../../pakeitimai/1995/I-969.md), 1995-06-27, Žin., 1995, Nr. 56-1389 (1995-07-08), i. k. 0951010ISTA000I-969
 
 4 straipsnis. Buvusių Lietuvos TSR valstybinių profesinių sąjungų turto ir jo dalių perdavimo tvarką nustato Lietuvos Respublikos Seimo nutarimas „Dėl Lietuvos Respublikos įstatymo „Dėl buvusių Lietuvos TSR valstybinių profesinių sąjungų turto“ įgyvendinimo“.
 
-5 straipsnis. Lietuvos sanatorijų ir poilsio namų turto perdavimo ir naudojimo tvarką nustato atskiras Lietuvos Respublikos Seimo nutarimas.
+5 straipsnis. Lietuvos sanatorijų ir poilsio namų turto perdavimo ir naudojimo tvarką nustato atskiras Lietuvos Respublikos Seimo įstatymas.
+Straipsnio pakeitimai:
+[Nr. I-969](../../pakeitimai/1995/I-969.md), 1995-06-27, Žin., 1995, Nr. 56-1389 (1995-07-08), i. k. 0951010ISTA000I-969
 
-6 straipsnis. Specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti perduotas turtas negali būti privatizuojamas ar akcionuojamas, taip pat parduodamas ar kitaip perleidžiamas ne profesinėms sąjungoms.
+6 straipsnis. Specialiajam fondui veikiančioms ir besisteigiančioms profesinėms sąjungoms remti perduotas turtas negali būti privatizuojamas ar akcionuojamas, taip pat parduodamas ar kitaip perleidžiamas, išskyrus šio straipsnio antrojoje dalyje nurodytus atvejus.
+Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti taryba po 1999 m. sausio 1 d. Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti valdomą ir naudojamą turtą, o po 2006 m. sausio 1 d. – Fondo lėšas privalo perduoti Lietuvos profesinių sąjungų nuosavybėn.
 Papildyta straipsniu:
 [Nr. I-817](../../pakeitimai/1995/I-817.md), 1995-02-23, Žin., 1995, Nr. 19-437 (1995-03-03), i. k. 0951010ISTA000I-817
+Straipsnio pakeitimai:
+[Nr. I-969](../../pakeitimai/1995/I-969.md), 1995-06-27, Žin., 1995, Nr. 56-1389 (1995-07-08), i. k. 0951010ISTA000I-969
 
 7 straipsnis. Specialiojo fondo veikiančioms ir besisteigiančioms profesinėms sąjungoms remti veiklą turi teisę kontroliuoti Valstybės kontrolės departamentas.
 Papildyta straipsniu:
@@ -45,4 +52,9 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-817](../../pakeitimai/1995/I-817.md), 1995-02-23, Žin., 1995, Nr. 19-437 (1995-03-03), i. k. 0951010ISTA000I-817
+Dėl Lietuvos Respublikos įstatymo "Dėl buvusių Lietuvos TSR valstybinių profesinių sąjungų turto" pakeitimo ir papildymo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-969](../../pakeitimai/1995/I-969.md), 1995-06-27, Žin., 1995, Nr. 56-1389 (1995-07-08), i. k. 0951010ISTA000I-969
 Dėl Lietuvos Respublikos įstatymo "Dėl buvusių Lietuvos TSR valstybinių profesinių sąjungų turto" pakeitimo ir papildymo
