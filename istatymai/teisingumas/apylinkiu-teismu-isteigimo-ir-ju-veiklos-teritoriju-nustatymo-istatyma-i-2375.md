@@ -19,7 +19,7 @@ Alytaus rajono apylinkės teismą;
 Akmenės rajono apylinkės teismą;
 Anykščių rajono apylinkės teismą;
 Biržų rajono apylinkės teismą;
-Ignalinos rajono apylinkės teismą;
+Ignalinos rajono apylinkės teismą ir 3 teisėjų etatus;
 Jonavos rajono apylinkės teismą;
 Jurbarko rajono apylinkės teismą;
 Joniškio rajono apylinkės teismą;
@@ -35,7 +35,6 @@ Marijampolės rajono apylinkės teismą;
 Mažeikių rajono apylinkės teismą;
 Molėtų rajono apylinkės teismą;
 Pakruojo rajono apylinkės teismą;
-Panevėžio rajono apylinkės teismą;
 Pasvalio rajono apylinkės teismą;
 Plungės rajono apylinkės teismą;
 Prienų rajono apylinkės teismą;
@@ -62,10 +61,20 @@ Zarasų rajono apylinkės teismą.
 TAR pastaba. Pripažintos netekusiomis galios Lietuvos Respublikos apylinkių teismų įsteigimo įstatymo  (Žin., 1992, Nr. 10-240) 1 straipsnio nuostatos dėl apylinkių teismų teisėjų etatų skaičiaus.
 Straipsnio pakeitimai:
 [Nr. I-110](../../pakeitimai/1993/I-110--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1993-03-25, Lietuvos aidas, 1993, Nr. 60-0 (1993-03-31); Žin., 1993, Nr. 11-267 (1993-04-20), i. k. 0931010ISTA000I-110
+[Nr. I-681](../../pakeitimai/1994/I-681--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1994-12-06, Žin., 1994, Nr. 96-1876 (1994-12-14), i. k. 0941010ISTA000I-681
+[Nr. I-696](../../pakeitimai/1994/I-681--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1994-12-13, Žin., 1994, Nr. 99-1961 (1994-12-23), i. k. 0941010ISTA000I-696
 
-2. Nustatyti, kad iki šiol išrinktų miestų ir rajonų teismų teisėjai savo įgaliojimus vykdo penkerius metus nuo jų išrinkimo dienos.
+2. Įsteigti Visagino miesto apylinkės teismą ir nustatyti jame 3 teisėjų etatus.
+Papildyta straipsniu:
+[Nr. I-681](../../pakeitimai/1994/I-681--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1994-12-06, Žin., 1994, Nr. 96-1876 (1994-12-14), i. k. 0941010ISTA000I-681
 
-3. Šis įstatymas įsigalioja nuo jo priėmimo.
+3. Nustatyti, kad iki šiol išrinktų miestų ir rajonų teismų teisėjai savo įgaliojimus vykdo penkerius metus nuo jų išrinkimo dienos.
+Straipsnio numeracijos pakeitimas:
+[Nr. I-681](../../pakeitimai/1994/I-681--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1994-12-06, Žin., 1994, Nr. 96-1876 (1994-12-14), i. k. 0941010ISTA000I-681
+
+4. Šis įstatymas įsigalioja nuo jo priėmimo.
+Straipsnio numeracijos pakeitimas:
+[Nr. I-681](../../pakeitimai/1994/I-681--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1994-12-06, Žin., 1994, Nr. 96-1876 (1994-12-14), i. k. 0941010ISTA000I-681
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
@@ -80,3 +89,13 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-110](../../pakeitimai/1993/I-110--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1993-03-25, Lietuvos aidas, 1993, Nr. 60-0 (1993-03-31); Žin., 1993, Nr. 11-267 (1993-04-20), i. k. 0931010ISTA000I-110
 Dėl apylinkių teismų teisėjų etatų skaičiaus
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-681](../../pakeitimai/1994/I-681--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1994-12-06, Žin., 1994, Nr. 96-1876 (1994-12-14), i. k. 0941010ISTA000I-681
+Dėl Lietuvos Respublikos apylinkių teismų įsteigimo įstatymo pakeitimo ir papildymo
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-696](../../pakeitimai/1994/I-681--apylinkiu-teismu-isteigimo-ir-ju-veiklos-teritoriju-nustatymo-istatyma-i-2375.md), 1994-12-13, Žin., 1994, Nr. 99-1961 (1994-12-23), i. k. 0941010ISTA000I-696
+Dėl Lietuvos Respublikos apylinkių teismų įsteigimo įstatymo 1 straipsnio pakeitimo
