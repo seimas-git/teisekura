@@ -11,7 +11,7 @@ Vilnius
 
 I. BENDROSIOS NUOSTATOS
 
-1 straipsnis. Muziejus,muziejinė vertybė ir rinkinys
+1 straipsnis. Muziejus, muziejinė vertybė ir rinkinys
 
 Muziejus – tai visuomenei tarnaujanti ir jos bei gamtos raidą atspindinti vieša, pastovi, šio įstatymo nustatyta tvarka įregistruota kultūros įstaiga, kurios svarbiausia veikla yra kaupti, saugoti, restauruoti, tirti, eksponuoti bei populiarinti materialines ir dvasines kultūros vertybes bei gamtos objektus.
 
@@ -74,6 +74,9 @@ Muziejus, turintis juridinio asmens teises, gali:
 Lietuvos Respublikos muziejų fondą sudaro Lietuvoje esančių muziejų rinkiniai, taip pat Lietuvai priklausančios muziejinės vertybės, esančios kitose valstybėse.
 
 Valstybinių muziejų fondas yra valstybinė nuosavybė. Šio fondo muziejinės vertybės ankstesniems savininkams negrąžinamos.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos muziejų įstatymo 5 straipsnio 2 dalis ta apimtimi, kuria paneigiama teisė išreikalauti kultūros vertybes iš svetimo neteisėto valdymo, kai jos valstybinių muziejų fondui yra atitekusios po 1990 m. kovo 11 d., prieštarauja Lietuvos Respublikos Konstitucijos 23 straipsniui.
+Straipsnio dalies pakeitimai:
+1999-03-16, Žin., 1999, Nr. 26-740 (1999-03-19), i. k. 0991000NUTARG990487
 
 Muziejų fondo rinkiniai skirstomi į pagrindinį ir pagalbinį fondus.
 
@@ -280,3 +283,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-319](../../pakeitimai/1997/VIII-319.md), 1997-06-26, Žin., 1997, Nr. 65-1546 (1997-07-09), i. k. 0971010ISTAVIII-319
 Lietuvos Respublikos muziejų įstatymo 9 ir 21 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+1999-03-16, Žin., 1999, Nr. 26-740 (1999-03-19), i. k. 0991000NUTARG990487
+Dėl Lietuvos Respublikos muziejų įstatymo 5 straipsnio 2 dalies atitikimo Lietuvos Respublikos Konstitucijai
