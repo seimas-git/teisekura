@@ -118,10 +118,11 @@ Papildyta straipsniu:
 
 V. NEAPMUITINAMOS PARDUOTUVĖS IR MUITINĖS SANDĖLIAI
 
-22 straipsnis.
-Tarptautiniuose aerouostuose, tarptautiniame jūrų uoste ir Lietuvos Respublikos valstybės sienos perėjimo punktuose gali būti įsteigtos neapmuitinamos parduotuvės – muitinės prižiūrimos parduotuvės, kuriose vykstantys iš Lietuvos Respublikos į užsienį keleiviai gali įsigyti neapmokestintų importo muitais ir mokesčiais prekių. Neapmuitinamų parduotuvių steigimo ir veiklos tvarką reglamentuoja įstatymas.
+22 straipsnis. Tarptautiniuose oro uostuose, tarptautiniame jūrų uoste gali būti įsteigtos neapmuitinamos parduotuvės – muitinės prižiūrimos parduotuvės, kuriose vykstantys iš Lietuvos Respublikos į užsienį keleiviai gali įsigyti neapmokestintų importo ir eksporto muitais ir mokesčiais prekių. Į neapmuitinamas parduotuves pristatytomis importo ir eksporto muitais ir mokesčiais neapmokestintomis prekėmis taip pat gali būti prekiaujama Lietuvos Respublikoje įregistruotuose laivuose ir orlaiviuose, vežančiuose keleivius tarptautiniais maršrutais.
+Neapmuitinamų parduotuvių steigimo, veiklos priežiūros ir kontrolės tvarką reglamentuoja Lietuvos Respublikos neapmuitinamų parduotuvių įstatymas.
 Straipsnio pakeitimai:
 [Nr. I-1058](../../pakeitimai/1995/I-1058.md), 1995-10-04, Žin., 1995, Nr. 85-1917 (1995-10-18), i. k. 0951010ISTA00I-1058
+[Nr. I-1618](../../pakeitimai/1996/I-1360--muitines-istatymas-i-140.md), 1996-11-14, Žin., 1996, Nr. 116-2693 (1996-12-04), i. k. 0961010ISTA00I-1618
 
 23 straipsnis. Lietuvos Respublikos Vyriausybės nustatyta tvarka gali būti steigiami muitinės sandėliai bei importo ir eksporto terminalai (laikinieji prekių saugojimo sandėliai).
 Straipsnio pakeitimai:
@@ -154,3 +155,8 @@ Dėl Lietuvos Respublikos muitinės įstatymo ir Civilinio kodekso pakeitimo ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1058](../../pakeitimai/1995/I-1058.md), 1995-10-04, Žin., 1995, Nr. 85-1917 (1995-10-18), i. k. 0951010ISTA00I-1058
 Dėl Lietuvos Respublikos muitinės įstatymo pakeitimo ir papildymo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1618](../../pakeitimai/1996/I-1360--muitines-istatymas-i-140.md), 1996-11-14, Žin., 1996, Nr. 116-2693 (1996-12-04), i. k. 0961010ISTA00I-1618
+Lietuvos Respublikos muitinės įstatymo 22 straipsnio pakeitimo įstatymas
