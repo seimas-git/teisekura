@@ -1,85 +1,84 @@
-@D1=19910521;D2=19950719;D3=19951102;
+@D1=19910521;D2=19960528;D3=19960614
 
-@D1=19910521;D2=19950719;D3=19951102;
-Redaguota: 1995 11
-02
-G
+@D1=19910521;D2=19960528;D3=19960614
 Pakeitimai:
+ 1.
+ Parlamentas,
+Įstatymas
+{#19920416AA2501 ;}
+Nr. 1-2501, 92.04.16, Žin., 1992, Nr. 13-350
+ DĖL LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO
+ 25 STRAIPSNIO
+PAKEITIMO
 
-     1. Lietuvos
-Respublikos 1992 04 16,
-     įstatymas Nr.
-1-2501,
-     Žin., 1992,
-Nr.13-350;
-     DĖL LIETUVOS
-RESPUBLIKOS  VALSTYBINIO  SOCIALINIO
-     DRAUDIMO
-ĮSTATYMO 25 STRAIPSNIO PAKEITIMO
+ 2.
+ Parlamentas, Įstatymas
+{#19940512AA0455 ;}
+Nr. 1-455, 94.05.12, Žin., 1994, Nr. 39-702 (94.05.25)
+ DĖL LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO
+ PAPILDYMO
 
-     2. Lietuvos
-Respublikos 1994 05 12
-     įstatymas Nr.
-1-455,
-     Žin., 1994,
-Nr.39-702;
-     DĖL LIETUVOS
-RESPUBLIKOS VALSTYBINIO SOCIALINIO
-     DRAUDIMO
-ĮSTATYMO PAPILDYMO
+ 3.
+ Parlamentas,
+Įstatymas
+{#19941103AA0623 ;}
+Nr. 1-623, 94.11.03, Žin., 1994, Nr. 88-1666 (94.11.16)
+ DĖL LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO
+ PAKEITIMO
 
-     3.Lietuvos
-Respublikos 1994 11 03
-     įstatymas Nr.1-623
-     Žin., 1994
-Nr.88-1666
-     DĖL LIETUVOS
-RESPUBLIKOS VALSTYBINIO SOCIALINIO
-     DRAUDIMO
-ĮSTATYMO PAKEITIMO
+ 4.
+ Parlamentas,
+Įstatymas
+{#19941129AA0676 ;}
+Nr. 1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+ DĖL LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO
+ PAKEITIMO IR
+PAPILDYMO
 
-     4.Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-     DĖL LIETUVOS
-RESPUBLIKOS VALSTYBINIO SOCIALINIO
-     DRAUDIMO
-ĮSTATYMO PAKEITIMO IR PAPILDYMO
+ 5.
+ Parlamentas,
+Įstatymas
+{#19950427AA0869 ;}
+Nr. 1-869, 95.04.27, Žin., 1995, Nr. 36-889 (95.05.03)
+ DĖL LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO
+ PAKEITIMO
 
-     5.Lietuvos
-Respublikos 1995 04 27,
-     įstatymas
-Nr.1-869,
-     Žin., 1995,
-Nr.36-889
-     DĖL LIETUVOS
-RESPUBLIKOS VALSTYBINIO SOCIALINIO
-     DRAUDIMO
-ĮSTATYMO PAKEITIMO
+ 6.
+ Parlamentas,
+Įstatymas
+{#19950705AA1024 ;}
+Nr. 1-1024, 95.07.05, Žin., 1995, Nr. 59-1481 (95.07.19)
+ DĖL LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO
+ PAPILDYMO IR
+PAKEITIMO
 
-     6.Lietuvos Respublikos
-1995 07 05
-     įstatymas
-Nr.1-1024,
-     Žin., 1995,
-Nr.59-1481
-     DĖL LIETUVOS
-RESPUBLIKOS VALSTYBINIO SOCIALINIO
-     DRAUDIMO
-ĮSTATYMO PAPILDYMO IR PAKEITIMO
+ 7.
+ Parlamentas,
+Įstatymas
+{#19951017AA1062 ;}
+Nr. 1-1062, 95.10.17, Žin., 1995, Nr. 89-1987 (95.11.02)
+ DĖL LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO
+ PAKEITIMO IR
+PAPILDYMO
 
-     7.Lietuvos
-Respublikos 1995 10 17
-     įstatymas
-Nr.1-1062,
-     Žin., 1995, Nr.89-1987
-     DĖL LIETUVOS
-RESPUBLIKOS VALSTYBINIO SOCIALINIO
-     DRAUDIMO
-ĮSTATYMO PAKEITIMO IR PAPILDYMO
+ 8.
+ Parlamentas,
+Įstatymas
+{#19960528AA1353 ;}
+Nr. 1-1353, 96.05.28, Žin., 1996, Nr. 53-1250 (96.06.05)
+ LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 37-1
+ IR 38 STRAIPSNIŲ
+PAKEITIMO ĮSTATYMAS
+
+ *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
 
@@ -87,10 +86,8 @@ VALSTYBINIO SOCIALINIO DRAUDIMO
 
 Į S T A T Y M A S
 
-                           I
-SKYRIUS.
-
-BENDRIEJI NUOSTATAI
+                 I
+SKYRIUS. BENDRIEJI NUOSTATAI
 
      1 straipsnis.
 Valstybinis socialinis draudimas
@@ -98,21 +95,21 @@ Valstybinis socialinis draudimas
      Valstybinis
 socialinis   draudimas  -  valstybės nustatytų
 socialinių
-ekonominių priemonių sistema, teikianti apdraustiesiems
-Respublikos
-gyventojams, taip  pat įstatymo numatytais   atvejais
-apdraustųjų šeimų
-nariams gyvenimui reikalingų lėšų ir paslaugų,
-jei jie  negali dėl
-įstatymo  numatytų priežasčių apsirūpinti  iš
-darbo  ir  kitokių
-pajamų arba  dėl įstatymo  numatytų   svarbių
-priežasčių   turi
-papildomų  išlaidų.  Įgyvendinant   valstybinį
-socialinį draudimą,
-dalyvauja draudėjų ir draudžiamųjų interesus
-ginančios
-organizacijos.
+ekonominių priemonių sistema,  teikianti
+apdraustiesiems
+Respublikos   gyventojams,  taip   pat įstatymo
+numatytais   atvejais
+apdraustųjų   šeimų   nariams   gyvenimui
+reikalingų lėšų ir
+paslaugų, jei jie negali dėl įstatymo numatytų
+priežasčių
+apsirūpinti  iš darbo  ir kitokių  pajamų  arba    dėl
+įstatymo numatytų
+svarbių   priežasčių turi papildomų  išlaidų.
+Įgyvendinant
+valstybinį socialinį draudimą, dalyvauja draudėjų ir
+draudžiamųjų
+interesus ginančios organizacijos.
 
      2 straipsnis.
 Valstybinio socialinio draudimo
@@ -138,13 +135,10 @@ biudžeto   sudarymo   ir   vykdymo   taisyklės,
 Savanoriškojo
 valstybinių socialinio pensijų draudimo taisyklės.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      3 straipsnis.
 Valstybinio socialinio draudimo rūšys
@@ -183,15 +177,13 @@ draudžiama
 pašalpoms  suluošinimo darbe  ir profesinių  susirgimų
 atvejais ir  kitoms
 išmokoms,  numatytoms Draudimo nuo nelaimingų
-atsitikimų darbe įstatyme.
+atsitikimų darbe
+įstatyme.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      4 straipsnis.
 Asmenys, draudžiami valstybiniu socialiniu
@@ -222,13 +214,10 @@ asmenys;
 ir  dirbantys  ūkyje  pilnamečiai  jų  šeimų
 nariai.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      5 straipsnis.
 Valstybinio socialinio draudimo stažas
@@ -243,13 +232,13 @@ valstybinio
 socialinio  draudimo stažui  prilygina  galiojantys
 įstatymai.
 
-II SKYRIUS.
-
+      II SKYRIUS.
 VALSTYBINIO SOCIALINIO DRAUDIMO PAŠALPOS
 
-1. Ligos pašalpa
+                       1.
+Ligos pašalpa
 
-     6  straipsnis.
+     6 straipsnis.
 Ligos pašalpos skyrimo atvejai
 
      Ligos pašalpa
@@ -266,39 +255,37 @@ proteziniame-ortopediniame stacionare;
 perkėlus į  kitą darbą  dėl susirgimo profesine
 liga, tuberkulioze
 arba dėl užkrečiamų ligų sukėlėjų nešiojimo.
-     Ligos pašalpa
-kaip  nedarbingumo dėl ligos atveju (1
-punktas) taip  pat
-skiriama  iškilus būtinybei gydytis
+     Ligos  pašalpa
+kaip  nedarbingumo   dėl  ligos  atveju   (1
+punktas)   taip
+pat   skiriama   iškilus   būtinybei    gydytis
 tuberkuliozės arba
-kitoje sanatorijoje, į kurią siunčiama baigti
-gydymą po   sunkaus
-susirgimo, įrašyto į  Sveikatos  apsaugos  ir
+kitoje sanatorijoje, į kurią siunčiama  baigti
+gydymą  po  sunkaus
+susirgimo,  įrašyto  į Sveikatos apsaugos ir
 Socialinės apsaugos
-ministerijų tvirtinamą sąrašą (24 straipsnio
+ministerijų tvirtinamą sąrašą (24  straipsnio
 trečioji dalis).
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      7 straipsnis.
 Teisė į ligos pašalpą
 
-     Teisę  į ligos
-pašalpą  turi  apdraustieji,  išvardinti šio
-įstatymo 4
-straipsnio  1  punkte,  jei  jie  dėl šio įstatymo  6
-straipsnyje
-numatytų  priežasčių  yra  palaisvinami nuo darbo ar
-tarnybinių  pareigų
-ir  dėl to  praranda  savo darbo pajamas. Šią
-teisę jie įgyja
-nuo  pirmosios  darbo  (draudimo) dienos.
+     Teisę į  ligos
+pašalpą turi  apdraustieji,
+išvardinti šio
+įstatymo 4  straipsnio 1-6 punktuose, jei jie dėl
+šio įstatymo  6
+straipsnyje  numatytų priežasčių yra palaisvinami
+nuo darbo   ar
+tarnybinių pareigų ir  dėl to  praranda savo darbo
+pajamas. Šią  teisę
+jie įgyja  nuo  pirmosios  darbo  (draudimo)
+dienos.
      Pašalpa
 bendrąja  tvarka mokoma, jei teisė ją gauti atsirado
 darbo laikotarpiu
@@ -308,50 +295,46 @@ pat  trijų kalendorinių dienų po savanoriško
 išėjimo iš  darbo
 arba  atleidimo su teise gauti išeitinę pašalpą
 laikotarpiu.
-     Asmenys,
-kurie buvo  draudžiami    pagal   šio  įstatymo 4
+     Asmenys,  kurie
+buvo  draudžiami   pagal  šio  įstatymo   4
 straipsnio 1 punktą
-ir  neteko  darbo,  turi  teisę  į laikinojo
-nedarbingumo
-pašalpą   dėl ligos  arba  traumos  (6 straipsnio  1
-punktas), jei   jie
-prarado  darbingumą laikotarpiu, kuriuo pagal
-įstatymus mokama
-išeitinė pašalpa,  visas uždarbis arba jo dalis
-ir yra nedarbingi
-šiam laikotarpiui pasibaigus.
+ir neteko  darbo, turi teisę į ligos  pašalpą
+dėl ligos arba
+traumos (6 straipsnio 1 punktas), jei jie  prarado
+darbingumą
+laikotarpiu,  kuriuo pagal  įstatymus mokama  išeitinė
+pašalpa,  visas
+uždarbis  arba  jo  dalis ir yra nedarbingi šiam
+laikotarpiui
+pasibaigus.
      Pagrindas
-skirti ligos pašalpą yra nustatyta tvarka išduotas
-nedarbingumo
-pažymėjimas.
+skirti   ligos  pašalpą   yra  nustatyta   tvarka
+išduotas
+nedarbingumo pažymėjimas.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      8 straipsnis.
 Ligos pašalpos mokėjimo trukmė
 
-     Apdraustiesiems,
-netekusiems   darbingumo  dėl  ligos arba
+Apdraustiesiems,   netekusiems   darbingumo  dėl  ligos arba
 traumos (6
 straipsnio 1  punktas)   šio įstatymo  7 straipsnyje
 nurodytais
-laikotarpiais,  ligos  pašalpa  mokama  nuo pirmosios
-darbingumo
-netekimo  dienos  (neskaitant  dienų,  už kurias buvo
-gauta išeitinė
-pašalpa arba uždarbis)  iki  darbingumo  atstatymo
-arba iki invalidumo
-pripažinimo.
+laikotarpiais,  ligos  pašalpa mokama
+nuo pirmosios
+darbingumo netekimo  dienos (neskaitant  dienų, už
+kurias buvo  gauta
+išeitinė pašalpa arba uždarbis) iki darbingumo
+atstatymo arba iki
+invalidumo pripažinimo.
      Ligos  pašalpa
 už pirmąsias  dvi kalendorines  nedarbingumo
-dėl ligos,
-nelaimingo atsitikimo darbe, susirgimo profesine liga
+dėl ligos,  nelaimingo
+atsitikimo darbe, susirgimo profesine liga
 ar kitokio
 sveikatos  pakenkimo,  susijusio  su  darbu,  dienas,
 išskyrus motinystės
@@ -360,8 +343,8 @@ pašalpą už nėštumo ir gimdymo laikotarpį bei
 slaugos pašalpą, moka darbdavys iš savo lėšų. Ligos
 atveju ši  pašalpa
 turi  būti ne  mažesnė  kaip  80  procentų,  o
-nelaimingo atsitikimo
-darbe, susirgimo profesine liga ar kitokio
+nelaimingo
+atsitikimo  darbe, susirgimo profesine liga ar kitokio
 sveikatos pakenkimo,
 susijusio su darbu, atveju - ne mažesnė kaip
 100   procentų
@@ -394,19 +377,12 @@ invalidams   ligos  pašalpų   mokėjimo   trukmė
 nustatoma
 Valstybinio socialinio draudimo pašalpų nuostatuose.
 
-     Pakeitimai:
-     1.Lietuvos Respublikos
-1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-     2.Lietuvos
-Respublikos 1995 10 17
-     įstatymas
-Nr.1-1062,
-     Žin., 1995,
-Nr.89-1987
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+{#19951017AA1062 ;}
+Nr. 1-1062, 95.10.17, Žin., 1995, Nr. 89-1987 (95.11.02)
 
      9 straipsnis.
 Ligos pašalpa atostogų metu
@@ -423,91 +399,69 @@ pašalpa mokama  nuo
 tos  dienos, kurią darbuotojas turėjo pradėti
 dirbti.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-
      10 straipsnis.
 Ligos pašalpos dydis
 
-     Ligos  pašalpa
-mokama  80 procentų kompensuojamojo uždarbio
+     Ligos pašalpa
+mokama 80  procentų kompensuojamojo  uždarbio
 dydžio.
      Jei laikinasis
 nedarbingumas trunka  ilgiau kaip trisdešimt
 kalendorinių dienų,
 nuo trisdešimt pirmosios mokama 100 procentų
 kompensuojamojo
-uždarbio dydžio ligos pašalpa.
+uždarbio dydžio laikinojo nedarbingumo pašalpa.
      Susižalojus
-darbe  ar  susirgus  profesine  liga, taip   pat
+darbe  ar  susirgus  profesine  liga,  taip pat
 asmenims,
-dalyvavusiems   likviduojant   Černobylio    atominės
-elektrinės avarijos
-padarinius, ligos pašalpa mokama 100 procentų
-kompensuojamojo
-uždarbio dydžio.
+dalyvavusiems   likviduojant   Černobylio   atominės
+elektrinės
+avarijos   padarinius,   ligos  pašalpa  mokama  100
+procentų
+kompensuojamojo uždarbio dydžio.
      Ligos
-pašalpa,  skiriama  pagal  6 straipsnio 1-4  punktus,
-negali būti mažesnė
-už  Lietuvos  Respublikos įstatymų nustatytą
+pašalpa,  skiriama  pagal  6  straipsnio 1-4 punktus,
+negali būti  mažesnė
+už  Lietuvos Respublikos  įstatymų nustatytą
 darbo  užmokesčio
 minimumą,  apskaičiuotą  proporcingai  dirbtam
 laikui arba atliktam
 darbui.
 
-     Pakeitimai:
-     1.Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-     2.Lietuvos
-Respublikos 1995 10 17
-     įstatymas
-Nr.1-1062,
-     Žin., 1995,
-Nr.89-1987
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+{#19951017AA1062 ;}
+Nr. 1-1062, 95.10.17, Žin., 1995, Nr. 89-1987 (95.11.02)
 
      11 straipsnis.
 Kompensuojamasis uždarbis pašalpai
 
 skaičiuoti
 
-Kompensuojamasis uždarbis  ligos  ir  motinystės  (tėvystės)
+Kompensuojamasis  uždarbis  ligos  ir  motinystės (tėvystės)
 pašalpoms yra
-skaičiuojamas pagal  visose darbo vietose gaunamas
-pajamas,  nuo
-kurių   skaičiuojamos   privalomojo   valstybinio
+skaičiuojamas  pagal visose darbo  vietose gaunamas
+pajamas,   nuo
+kurių   skaičiuojamos   privalomojo  valstybinio
 socialinio
-draudimo    įmokos.    Kompensuojamasis    uždarbis
+draudimo   įmokos.      Kompensuojamasis    uždarbis
 apskaičiuojamas
-pagal  Valstybinio  socialinio  draudimo  pašalpų
-nuostatus.   Visais
-atvejais kompensuojamasis  uždarbis  pašalpai
+pagal  Valstybinio  socialinio  draudimo pašalpų
+nuostatus.  Visais
+atvejais  kompensuojamasis  uždarbis pašalpai
 skaičiuoti  negali
 viršyti  Statistikos  departamento  skelbiamo
-užpraeito  mėnesio
+užpraeito mėnesio
 vidutinio darbo užmokesčio trijų dydžių sumos.
 
-     Pakeitimai:
-     1.Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-     2.Lietuvos
-Respublikos 1995 07 05
-     įstatymas
-Nr.1-1024,
-     Žin., 1995,
-Nr.59-1481
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+{#95FDAA1024 ;} Nr.
+1-1024, 95.07.05, Žin., 1995, Nr. 59-1481 (95.07.19)
 
      12 straipsnis.
 Sąlygos, kurioms esant, pašalpa nemokama
@@ -523,18 +477,18 @@ sveikatą,   kad
 išvengtų   darbo   ar   kitokių   pareigų arba
 apsimetusiems
 sergančiais (simuliantams);
-     3)  asmenims,
-kurių   laikinojo   nedarbingumo   tiesioginė
-priežastis -
-alkoholio,   narkotinių   arba   toksinių   medžiagų
+     3) asmenims,
+kurių laikinojo  nedarbingumo       tiesioginė
+priežastis   -
+alkoholio,  narkotinių arba  toksinių  medžiagų
 vartojimas.
-     Tuo atveju,
-kai savanoriškai  gydomasi    stacionare    nuo
+     Tuo  atveju,
+kai   savanoriškai  gydomasi  stacionare   nuo
 alkoholizmo,
-narkomanijos ar toksikomanijos, ligos pašalpa mokama
-ne ilgiau kaip
-keturiolika  kalendorinių  dienų per kalendorinius
-metus.
+narkomanijos  ar   toksikomanijos,  ligos   pašalpa
+mokama  ne  ilgiau
+kaip   keturiolika  kalendorinių  dienų   per
+kalendorinius metus.
      Asmenims,
 pažeidžiantiems     gydytojo  nustatytą  gydymo ir
 slaugos režimą,
@@ -546,13 +500,10 @@ socialinio draudimo pašalpų nuostatų numatyta
 tvarka gali būti
 neskiriama arba jos mokėjimas nutraukiamas.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      13 straipsnis.
 Ligos pašalpa šeimos nariui slaugyti
@@ -579,16 +530,13 @@ mokama visą
 slaugymo laiką,  bet ne  ilgiau kaip šimtą dvidešimt
 dvi dienas.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      14 straipsnis.
-Ligos pašalpa  epideminių situacijų atveju
+Ligos pašalpa epideminių situacijų atveju
 
      Įvedus
 nustatyta  tvarka  karantino  režimą  ypač  pavojingų
@@ -598,13 +546,15 @@ asmenims.
      Valstybiniams
 gydytojams  higienistams  laikinai  nušalinus
 apdraustąjį kaip
-užkrečiamų ligų  sukėlėją nešiotoją ir negalint
-jo  perkelti   į
-kitą  darbą,  ligonio  pašalpa  jam mokama visą
-nušalinimo nuo darbo
-laiką ir apskaičiuojama pagal kompensuojamąjį
-uždarbį tik toje
-darbovietėje, kurioje jis nušalintas nuo darbo.
+užkrečiamų  ligų sukėlėją nešiotoją  ir negalint
+jo  perkelti  į
+kitą  darbą,  ligos  pašalpa  jam  mokama   visą
+nušalinimo   nuo
+darbo   laiką    ir   apskaičiuojama    pagal
+kompensuojamąjį
+uždarbį  tik  toje  darbovietėje,  kurioje   jis
+nušalintas nuo
+darbo.
      Valstybiniams
 gydytojams higienistams įvedus vaikų įstaigose
 infekcijų plitimą
@@ -614,13 +564,10 @@ pašalpa mokama kaip šeimos nario slaugos atveju
 pagal šio įstatymo
 13 straipsnio antrąją dalį.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      15 straipsnis.
 Pašalpa, esant proteziniame-ortopediniame
@@ -639,8 +586,8 @@ Pašalpa laikinai perkėlus į kitą darbą
 
      Jeigu
 apdraustasis dėl profesinės ligos, tuberkuliozės, taip
-pat dėl  to, kad  jis
-yra  užkrečiamų ligų sukėlėjų nešiotojas (6
+pat dėl  to, kad
+jis yra  užkrečiamų ligų sukėlėjų nešiotojas (6
 straipsnio 5
 punktas), laikinai  negali dirbti  savo darbo, bet,
 nepažeisdamas
@@ -654,7 +601,8 @@ kad  gaunamas   uždarbis  ir  pašalpa  neviršytų
 vidutinio uždarbio
 iki perkėlimo.
 
-2.Motinystės (tėvystės) pašalpa
+               2.
+Motinystės (tėvystės) pašalpa
 
      17 straipsnis.
 Motinystės (tėvystės) pašalpa
@@ -667,8 +615,8 @@ skiriama vienam iš tėvų (globėjų), apdraustam pagal
 straipsnio 1 punktą.
      Moterims,
 pagimdžiusioms suėjus dvidešimt aštuonioms nėštumo
-savaitėms ir  vėliau,
-apmokama  už  septyniasdešimt  kalendorinių
+savaitėms ir
+vėliau, apmokama  už  septyniasdešimt  kalendorinių
 dienų iki  gimdymo
 ir už penkiasdešimt šešias kalendorines dienas
 po gimdymo
@@ -705,37 +653,30 @@ organizacijos
 likvidavimo,  pašalpa mokama, jei tuo metu nemokama
 išeitinė pašalpa.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 03
-     įstatymas
-Nr.1-623
-     Žin., 1994
-Nr.88-1666
+Straipsnio
+pakeitimai:
+{#94JBAA0623 ;} Nr.
+1-623, 94.11.03, Žin., 1994, Nr. 88-1666 (94.11.16)
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
 3. Pašalpa vaiko priežiūrai
 
      18 straipsnis.
-Neteko galios.
+(Panaikintas)
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 03
-     įstatymas
-Nr.1-623
-     Žin., 1994
-Nr.88-1666
+Straipsnio
+pakeitimai:
+{#94JBAA0623 ;} Nr.
+1-623, 94.11.03, Žin., 1994, Nr. 88-1666 (94.11.16)
 
      19 straipsnis.
-Neteko galios.
+(Panaikintas)
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 03
-     įstatymas
-Nr.1-623
-     Žin., 1994
-Nr.88-1666
+Straipsnio
+pakeitimai:
+{#94JBAA0623 ;} Nr.
+1-623, 94.11.03, Žin., 1994, Nr. 88-1666 (94.11.16)
 
 4. Laidojimo pašalpa
 
@@ -743,13 +684,13 @@ Nr.88-1666
 Teisė į laidojimo pašalpą
 
      Laidojimo
-pašalpa  mokama,  mirus  pačiam   apdraustajam (4
+pašalpa  mokama, mirus  pačiam  apdraustajam    (4
 straipsnis) arba jo
 išlaikomajam šeimos nariui.
      Mirus
 apdraustajam,  laidojimo  pašalpa  mokama    mirusiojo
-šeimos nariams
-arba tiems  asmenims,  kurie  jį  laidojo. Mirus
+šeimos nariams   arba
+tiems  asmenims,  kurie  jį  laidojo. Mirus
 apdraustojo šeimos
 nariui, pašalpa mokama pačiam apdraustajam.
      Laidojimo
@@ -764,18 +705,17 @@ Laidojimo pašalpos dydis
 pašalpa   mokama  trijų  minimalių  gyvenimo lygių
 dydžio.
 
-     22
-straipsnis.   Pašalpos  išmokėjimas,   mirus   asmeniui,
+     22 straipsnis.
+Pašalpos išmokėjimas, mirus asmeniui,
 
 turėjusiam teisę ją gauti
 
-     Laikinojo
-nedarbingumo,  nėštumo  ir  gimdymo      pašalpos,
-negautos iki
-gavėjo  mirties  dienos,  išmokamos  kartu  su juo
-gyvenusiems šeimos
-nariams,  taip  pat  nedarbingiems asmenims,
-kurie buvo mirusiojo
+     Ligos,
+nėštumo  ir  gimdymo  pašalpos,  negautos iki gavėjo
+mirties  dienos,  išmokamos
+kartu  su  juo  gyvenusiems   šeimos
+nariams, taip  pat
+nedarbingiems  asmenims, kurie  buvo mirusiojo
 išlaikomi.
      Pašalpa vaiko
 iki trejų metų priežiūrai, negauta dėl gavėjo
@@ -785,9 +725,13 @@ auginančiam vaiką.
      Negauta pašalpa
 į paveldimą turtą neįtraukiama.
 
-III SKYRIUS.
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
-GYDYMO IR PROFILAKTIKOS IŠMOKOS
+          III
+SKYRIUS. GYDYMO IR PROFILAKTIKOS IŠMOKOS
 
      23 straipsnis.
 Išlaidų vaistams ir medicinos pagalbos
@@ -825,8 +769,8 @@ gauti valstybinę
 socialinio draudimo pensiją;
      3) šio
 įstatymo 4  straipsnyje  išvardintiems  apdraustiems
-asmenims,
-netekusiems darbo ir gaunantiems išeitinę arba bedarbio
+asmenims, netekusiems
+darbo ir gaunantiems išeitinę arba bedarbio
 pašalpas, taip  pat
 asmenims,  gaunantiems arba  turintiems teisę
 gauti valstybinę
@@ -856,76 +800,74 @@ pensiją II grupės ir nedirbantiems III grupės
 invalidams bei
 kitiems nedirbantiems pensininkams.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      24 straipsnis.
 Kelialapiai į sanatorines įstaigas
 
      Išlaidos
-kelialapiams į sanatorines įstaigas kompensuojamos,
-remiantis
-Vyriausybės    nustatyta    tvarka    patvirtintomis
-standartinėmis
-sanatorinio gydymo dienos kainomis.
+kelialapiams     į     sanatorines     įstaigas
+kompensuojamos,
+remiantis    Vyriausybės    nustatyta   tvarka
+patvirtintomis
+standartinėmis    sanatorinio   gydymo   dienos
+kainomis.
+     Valstybinio  socialinio
+draudimo  lėšomis  apdraustiesiems,
+išvardintiems
+4    straipsnyje,   ,pensininkams,   gaunantiems
+valstybinio
+socialinio   draudimo   pensijas,   apmokama   visa
+standartinė  jų
+sergančių  vaikų  iki septynerių metų amžiaus ir
+vaikų  invalidų
+iki  šešiolikos  metų amžiaus sanatorinio gydymo
+dienų  kaina,  jei
+vaikas vyksta gydytis pagal atskirą kelialapį,
+arba  90  procentų
+standartinės kainos, jei vaikas vyksta gydytis
+pagal  bendrą
+kelialapį  kartu su apdraustuoju. Visa standartinė
+sanatorinio  gydymo
+kaina apmokama taip pat I grupės invalidams,
+kuriems paskirta
+valstybinio socialinio draudimo pensija.
      Valstybinio
-socialinio  draudimo  lėšomis  apdraustiesiems,
-išvardintiems 4
-straipsnyje, pensininkams, gaunantiems valstybinio
-socialinio
-draudimo   pensijas,  apmokama  visa  standartinė jų
-sergančių vaikų iki
-septynerių metų amžiaus ir vaikų invalidų iki
-šešiolikos metų
-amžiaus  sanatorinio gydymo  dienų  kaina,  jei
-vaikas vyksta
-gydytis pagal atskirą kelialapį, arba 90 procentų
-standartinės
-kainos,  jei vaikas   vyksta  gydytis  pagal  bendrą
-kelialapį  kartu
-su  apdraustuoju.  Visa standartinė sanatorinio
-gydymo  kaina
-apmokama  taip  pat  I  grupės invalidams, kuriems
-paskirta valstybinio
-socialinio draudimo pensija.
-     Valstybinio
-socialinio   draudimo  lėšomis   apmokama visa
+socialinio   draudimo  lėšomis  apmokama  visa
 standartinė
-sanatorinio  gydymo kaina  šiems siunčiamiems  baigti
-gydymą po   sunkaus
-susirgimo,  įrašyto į  Sveikatos apsaugos  ir
+sanatorinio  gydymo  kaina šiems siunčiamiems baigti
+gydymą  po  sunkaus
+susirgimo,  įrašyto  į Sveikatos apsaugos ir
 Socialinės
 apsaugos  ir  darbo  ministerijų  patvirtintą sąrašą,
 asmenims:
      1)
 apdraustiesiems, išvardintiems 4 straipsnio 1 punkte;
-     2) asmenims,
-kurie buvo  draudžiami pagal   šio  įstatymo 4
+     2)  asmenims,
+kurie  buvo  draudžiami  pagal šio įstatymo 4
 straipsnio  1
 punktą  ir  neteko  darbo, jei sanatorinis gydymas
 paskirtas
-išeitinės    pašalpos   arba   laikinojo nedarbingumo
-pašalpos, paskirtos
-darbo laikotarpiu, gavimo metu;
+išeitinės  pašalpos  arba  ligos  pašalpos,  paskirtos
+darbo laikotarpiu,
+gavimo metu;
      3)
-pensininkams,  gaunantiems  arba  turintiems teisę gauti
-valstybinio
-socialinio draudimo pensijas;
-     4) šio
-straipsnio 1-3  punktuose     išvardintų      asmenų
+pensininkams  arba  turintiems  teisę gauti, gaunantiems
+valstybinio socialinio
+draudimo pensijas;
+     4)   šio
+straipsnio   1-3   punktuose   išvardintų  asmenų
 išlaikomiems šeimos
 nariams.
      Kitais
 atvejais apdraustiesiems, išvardintiems 4 straipsnio
-1 punkte,  ir jų
-vaikams nuo  septynerių iki  šešiolikos metų iš
+1  punkte,  ir  jų
+vaikams nuo septynerių iki šešiolikos metų iš
 valstybinio
-socialinio   draudimo  lėšų   apmokama  50  procentų
+socialinio   draudimo  lėšų  apmokama  50  procentų
 kiekvienos
 sanatorinio  gydymo  dienos  standartinės  kainos,  o
 pensininkams,
@@ -933,19 +875,11 @@ gaunantiems   valstybines   socialinio   draudimo
 pensijas, - 80
 procentų standartinės kainos.
 
-     Pakeitimai:
-     1.Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-     2.Lietuvos
-Respublikos 1995 10 17
-     įstatymas
-Nr.1-1062,
-     Žin., 1995,
-Nr.89-1987
+Straipsnio pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+{#19951017AA1062 ;}
+Nr. 1-1062, 95.10.17, Žin., 1995, Nr. 89-1987 (95.11.02)
 
      25 straipsnis.
 Kompensacija donorams
@@ -964,7 +898,8 @@ plazmos,  iš
 valstybinio  socialinio   draudimo  fondo   mokama
 kompensacija, lygi
 dviejų  dienų  vidutiniam  darbo  užmokesčiui
-Lietuvos Respublikoje.
+Lietuvos
+Respublikoje.
      Vienos
 dienos    vidutinis   darbo   užmokestis   Lietuvos
 Respublikoje
@@ -981,18 +916,12 @@ plazmą darbo  dienų
 skaičius  nustatomas pagal penkių darbo dienų
 savaitę.
 
-Pakeitimai:
-1.Lietuvos
-Respublikos 1992.04.16.;
-įstatymas Nr.1-2501
-Žin., 1992,
-Nr.13-350;
-     2.Lietuvos
-Respublikos 1995 04 27,
-     įstatymas
-Nr.1-869,
-     Žin., 1995,
-Nr.36-889
+Straipsnio
+pakeitimai:
+{#92COAA2501 ;} Nr.
+1-2501, 92.04.16, Žin., 1992, Nr. 13-350
+{#95CZAA0869 ;} Nr.
+1-869, 95.04.27, Žin., 1995, Nr. 36-889 (95.05.03)
 
      26 straipsnis.
 Išlaidų transportui kompensavimas
@@ -1031,8 +960,8 @@ arba motorinių
 vežimėlių įsigijimo  ir jų  techninio  pritaikymo
 išlaidų
 kompensacija, jeigu pagal invalidumą nustatančių komisijų
-sprendimą ir  nustatytos
-formos  pažymą šie  asmenys  turi  teisę
+sprendimą ir
+nustatytos formos  pažymą šie  asmenys  turi  teisę
 įsigyti ir  gali
 vairuoti  šiuos  lengvuosius  automobilius  arba
 motorinius
@@ -1042,13 +971,10 @@ Lietuvos  Respublikos  Vyriausybė  Valstybinio
 socialinio draudimo
 fondo tarybos teikimu.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      27 straipsnis.
 Sąlygos, kurioms esant, gydymo ir
@@ -1062,58 +988,56 @@ išmokas   iš valstybinio  socialinio draudimo lėšų 12
 straipsnyje
 nurodytais atvejais.
 
-IV SKYRIUS.
-
+      IV SKYRIUS.
 VALSTYBINIO SOCIALINIO DRAUDIMO FINANSAI
 
      28 straipsnis.
-Valstybinio socialinio draudimo biudžetas
+Valstybinio socialinio draudimo fondo
+
+biudžetas
 
      Lietuvos
-Respublikos valstybinio socialinio draudimo finansų
-pagrindą sudaro
-savarankiškas Lietuvos  Respublikos valstybinio
-socialinio
-draudimo  biudžetas,  neįtraukiamas į  Valstybės  ir
-savivaldybių
-biudžetus.
+Respublikos   valstybinio   socialinio   draudimo
+finansų  pagrindą
+sudaro   savarankiškas  Lietuvos   Respublikos
+valstybinio
+socialinio draudimo fondo biudžetas, neįtraukiamas  į
+Valstybės ir
+savivaldybių biudžetus.
      Lietuvos
-Respublikos  valstybinio  socialinio      draudimo
-biudžetą ir  jo
-vykdymo  metinę   ataskaitą   tvirtina   Lietuvos
+Respublikos  valstybinio socialinio  draudimo fondo
+biudžetą  ir  jo
+vykdymo  metinę  ataskaitą  tvirtina   Lietuvos
 Respublikos
 Vyriausybė.
      Lietuvos
-Respublikos  valstybinio socialinio draudimo fondo
-biudžetas   sudaromas
-kalendoriniams  metams.  Biudžetas ir jo
+Respublikos  valstybinio socialinio  draudimo fondo
+biudžetas
+sudaromas  kalendoriniams  metams.   Biudžetas  ir  jo
 vykdymo ataskaita
 skelbiami viešai Vyriausybės nustatyta tvarka.
      Lietuvos
-Respublikos  valstybinio socialinio draudimo fondo
-biudžeto
-projektą   rengia  ir  pateikia  Vyriausybei tvirtinti
+Respublikos  valstybinio socialinio  draudimo fondo
+biudžeto  projektą
+rengia  ir  pateikia  Vyriausybei   tvirtinti
 Valstybinio
 socialinio draudimo fondo taryba.
      Lietuvos
-Respublikos   valstybinio   socialinio   draudimo
-fondo  biudžeto
-sudarymo ir vykdymo taisykles  tvirtina  Lietuvos
+Respublikos  valstybinio socialinio  draudimo fondo
+biudžeto  sudarymo
+ir  vykdymo   taisykles  tvirtina   Lietuvos
 Respublikos
 Vyriausybė.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      29 straipsnis.
-Valstybinio socialinio  draudimo ir Lietuvos
-
-Respublikos valstybės biudžetų santykiai
+Valstybinio socialinio draudimo ir Lietuvos
+                    Respublikos
+valstybės biudžetų santykiai
 
      Asignavimai
 iš   Valstybės  biudžeto   skiriami,  kai   dėl
@@ -1125,41 +1049,37 @@ pajamos, o įmokų
 socialiniam draudimui tarifai nekeičiami.
 
      30 straipsnis.
-Valstybinio socialinio draudimo fondo
-               biudžeto
+Valstybinio socialinio draudimo biudžeto
+
 pajamos
 
      Lietuvos
 Respublikos   valstybinio   socialinio   draudimo
 biudžeto pajamas
 sudaro:
-     1) juridinių
-bei fizinių  asmenų privalomosios  valstybinio
+     1) juridinių  bei
+fizinių  asmenų privalomosios  valstybinio
 socialinio draudimo
 įmokos;
-     2)
-Valstybinio  socialinio  draudimo fondo valdybos veiklos
+     2) Valstybinio
+socialinio draudimo  fondo valdybos  veiklos
 pajamos;
      3)
 asignavimai   iš Valstybės  biudžeto, skiriami  pagal šio
 įstatymo 29
-straipsnį.
+straipsnį;
      4) valstybinio
 savanoriškojo socialinio draudimo įmokos.
      Valstybinio
-socialinio  draudimo  fondo  biudžeto   pajamos
-apskaitomos  atskirose
-sąskaitose  pagal  Lietuvos  Respublikos
+socialinio  draudimo  fondo  biudžeto  pajamos
+apskaitomos
+atskirose   sąskaitose  pagal  Lietuvos  Respublikos
 Vyriausybės
 nustatytus kiekvienos draudimo rūšies įmokų dydžius.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      31 straipsnis.
 Valstybinio socialinio draudimo fondo
@@ -1175,13 +1095,10 @@ klasifikaciją  nustato Valstybinio socialinio draudimo
 fondo biudžeto
 sudarymo ir vykdymo taisyklės.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      32 straipsnis.
 Valstybinio socialinio draudimo fondo
@@ -1216,13 +1133,10 @@ užtikrinti Valstybinio  socialinio  draudimo
 fondo rezervo lėšų
 realiosios vertės išsaugojimą.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      33 straipsnis.
 Kasos apyvartos lėšos
@@ -1234,13 +1148,10 @@ lėšos, būtinos  pinigų cirkuliacijai užtikrinti.
 Šių lėšų dydis
 nustatomas tvirtinant fondo biudžetą.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      34 straipsnis.
 Valstybinio socialinio draudimo įmokos
@@ -1254,59 +1165,46 @@ socialinio draudimo
      Įmokos
 skaičiuojamos    nuo    kiekvienam    apdraustajam
 priskaičiuoto
-atlyginimo  už darbą.  Atlyginimo suma,  nuo kurios
+atlyginimo už darbą.   Atlyginimo suma, nuo  kurios
 skaičiuojamos
-įmokos,   negali  būti    mažesnė  kaip  kiekvieno
-kalendorinio
-mėnesio  minimalus darbo užmokestis.
+įmokos,   negali  būti   mažesnė  kaip   kiekvieno
+kalendorinio mėnesio
+minimalus darbo užmokestis.
      Asmenys,
 išvardinti  šio  įstatymo  4  straipsnio  2  ir  3
 punktuose,
-valstybinio  socialinio draudimo  įmokas  moka  patys.
-Jie gali  įmokų
-nemokėti  (tas laikotarpis  bus
-neįskaitytas į
-valstybinio socialinio  draudimo stažą) tik tada,
-jeigu jie  yra
-Valstybinio socialinio draudimo fondo pensininkai,
-taip pat jei yra
-draudžiami valstybiniu socialiniu draudimu pagal
-Lietuvos
-Respublikos   įstatymus,  o  ūkininkai  -  už  save  ir
-pilnamečius šeimos
-narius, dirbančius ūkyje, - dar ir tuo atveju,
-kai šie asmenys turi
-būtinąjį stažą pensijai gauti.
-Įmokų dydis
-bazinei  valstybinei  socialinio  draudimo  pensijai
-gauti
-apskaičiuojamas   pagal   aktuarinius   skaičiavimus   ir
-tvirtinamas
-Vyriausybės.
+valstybinio  socialinio  draudimo  įmokas moka patys.
+Jie  gali  įmokų
+nemokėti  (tas  laikotarpis  bus neįskaitytas į
+valstybinio
+socialinio  draudimo  stažą) tik tada, jeigu jie yra
+Valstybinio
+socialinio  draudimo fondo pensininkai, taip pat jei
+yra  draudžiami
+valstybiniu  socialiniu  draudimu pagal Lietuvos
+Respublikos
+įstatymus,  o  ūkininkai  -  už  save ir pilnamečius
+šeimos  narius,
+dirbančius  ūkyje,  - dar ir tuo atveju, kai šie
+asmenys  turi  būtinąjį
+stažą pensijai gauti. Įmokų dydis bazinei
+valstybinei
+socialinio  draudimo  pensijai gauti apskaičiuojamas
+pagal aktuarinius
+skaičiavimus ir tvirtinamas Vyriausybės.
      Įmokų
 mokėjimo   terminus  ir  tvarką  nustato  Valstybinio
 socialinio draudimo
 fondo biudžeto sudarymo ir vykdymo taisyklės.
 
-     Pakeitimai:
-     1.Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-     2.Lietuvos
-Respublikos 1995 07 05
-     įstatymas
-Nr.1-1024,
-     Žin., 1995,
-Nr.59-1481
-     3.Lietuvos
-Respublikos 1995 10 17
-     įstatymas
-Nr.1-1062,
-     Žin., 1995,
-Nr.89-1987
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+{#95FDAA1024 ;} Nr.
+1-1024, 95.07.05, Žin., 1995, Nr. 59-1481 (95.07.19)
+{#19951017AA1062 ;}
+Nr. 1-1062, 95.10.17, Žin., 1995, Nr. 89-1987 (95.11.02)
 
      35 straipsnis.
 Valstybinio socialinio draudimo įmokų
@@ -1317,8 +1215,8 @@ tarifai
 privalomojo  valstybinio socialinio  draudimo įmokų
 tarifą ir  jo
 dydžius  atskiroms draudimo rūšims nustato Lietuvos
-Respublikos  Vyriausybė,
-tvirtindama   Valstybinio   socialinio
+Respublikos
+Vyriausybė,   tvirtindama   Valstybinio   socialinio
 draudimo fondo
 biudžetą.
      Apdraustųjų,
@@ -1326,13 +1224,10 @@ išvardintų  šio įstatymo 4 straipsnio 1 punkte,
 įmokų tarifus
 nustato Lietuvos Respublikos Seimas.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      36 straipsnis.
 Valstybinio socialinio draudimo įmokų
@@ -1344,28 +1239,24 @@ socialinio  draudimo įmokų mokėtojas (draudėjas)
 pats jas
 apskaičiuoja ir sumoka į valstybinio socialinio draudimo
 biudžetą.
-     Draudėjai -
-įmonės, įstaigos ir organizacijos, kuriose dirba
-4  straipsnio  1
-punkte   apdraustieji  asmenys,   apskaičiuoja,
+     Draudėjai  -
+įmonės,  įstaigos  ir  organizacijos,  kuriose
+dirba 4 straipsnio
+1 punkte apdraustieji  asmenys, apskaičiuoja,
 išskaito ir įmoka į
-valstybinio socialinio draudimo fondo biudžetą
-iš minėtų
-apdraustųjų   asmenų pajamų mokamas socialinio draudimo
+valstybinio socialinio draudimo biudžetą  iš
+minėtų  apdraustųjų
+asmenų  pajamų  mokamas  socialinio draudimo
 įmokas.
      Įmokų mokėjimo
 tvarka  ir  terminai  nustatomi  Valstybinio
-socialinio
-draudimo   fondo   biudžeto   sudarymo  ir   vykdymo
-taisyklėse.
+socialinio draudimo
+biudžeto sudarymo ir vykdymo taisyklėse.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      37 straipsnis.
 Atsakomybė valstybiniam socialiniam draudimui
@@ -1383,26 +1274,33 @@ turtui, privalo tą
 
      37-1
 straipsnis. Valstybinio socialinio draudimo įstaigų
-          santykiai
-su Lietuvos bankų įstaigomis
+
+santykiai su Lietuvos bankų įstaigomis
 
      Lietuvos
-bankų  įstaigos  valstybinio  socialinio  draudimo
+komerciniai bankai valstybinio socialinio draudimo
 fondo lėšų
-apyvartos operacijas  atlieka nemokamai. Atidarydamos
+apyvartos operacijas  atlieka nemokamai.  Atidarydami
 ūkio subjektų
-sąskaitas,  bankų  įstaigos  privalo  išreikalauti
-pažymą apie  ūkio
-subjekto  įregistravimą valstybinio  socialinio
-draudimo įstaigoje,
-o uždarydamos  sąskaitas, - pažymą apie tai,
-kad ūkio  subjektas
-neskolingas valstybiniam socialiniam draudimo
-fondui. Bankų
-įstaigos pirmiausia  vykdo valstybinio  socialinio
-draudimo  įstaigų
-reikalavimus  dėl  socialinio  draudimo  lėšų
-išieškojimo.
+sąskaitas, bankai privalo išreikalauti pažymą apie
+ūkio  subjekto
+įregistravimą  valstybinio  socialinio  draudimo
+įstaigoje, o
+uždarydami sąskaitas,  - pažymą  apie tai, kad ūkio
+subjektas
+neskolingas  valstybinio  socialinio  draudimo  fondui.
+Bankai pirmiausiai
+vykdo darbininkų  ir tarnautojų reikalavimus,
+susijusius su darbo
+teisiniais santykiais, reikalavimus atlyginti
+žalą  dėl
+sveikatos  sužalojimo,   taip  pat  gyvybės  atėmimo,
+reikalavimus
+apmokėti  už perdirbti  supirktą ir neapmokėtą žemės
+ūkio produkciją,  po
+to - valstybinio socialinio draudimo įstaigų
+reikalavimus dėl socialinio
+draudimo lėšų išieškojimo.
      Lietuvos
 bankų   įstaigos,   pažeidusios   šio   straipsnio
 nuostatas ir
@@ -1410,13 +1308,12 @@ padariusios žalos  valstybinio socialinio  draudimo
 fondui, privalo ją
 atlyginti.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+{#19960528AA1353 ;}
+Nr. 1-1353, 96.05.28, Žin., 1996, Nr. 53-1250 (96.06.05)
 
      38 straipsnis.
 Atsakomybė už įmokų mokėjimo teisingumą
@@ -1445,32 +1342,26 @@ paimama visa  suma, kuria sumažintos įmokos, taip
 pat dvigubos šios
 sumos dydžio bauda.
      Valstybinio
-socialinio  draudimo  fondui  laiku  nesumokėtos
+socialinio  draudimo fondui  laiku  nesumokėtos
 draudėjų ir  jų
 draudžiamų  asmenų įmokos, delspinigiai ir baudos
 išieškomos ne  ginčo
 tvarka,  bet už  ne ilgesnį  kaip paskutinių
-dvejų metų
-laikotarpį. Delspinigiai  ir baudos  visais  atvejais
-turi būti sumokamos
-pirmiausiai."
+dvejų  metų
+laikotarpį.  Pirmiausiai   sumokamos  privalomosios
+įmokos, po to -
+baudos, o vėliausiai - delspinigiai.
 
-     Pakeitimai:
-     1.Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
-     2.Lietuvos
-Respublikos 1995 10 17
-     įstatymas
-Nr.1-1062,
-     Žin., 1995,
-Nr.89-1987
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
+{#19951017AA1062 ;}
+Nr. 1-1062, 95.10.17, Žin., 1995, Nr. 89-1987 (95.11.02)
+{#19960528AA1353 ;}
+Nr. 1-1353, 96.05.28, Žin., 1996, Nr. 53-1250 (96.06.05)
 
-V SKYRIUS.
-
+       V SKYRIUS.
 VALSTYBINIO SOCIALINIO DRAUDIMO VALDYMAS
 
      39 straipsnis.
@@ -1494,13 +1385,10 @@ akredituotos  valstybinio   socialinio  draudimo
 įstaigos;
      4) draudėjai.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      40 straipsnis.
 Valstybinio socialinio draudimo fondo
@@ -1533,21 +1421,18 @@ vadovauja  Socialinės apsaugos  ir  darbo  ministras
 arba jo įgaliotas
 tarybos narys.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      41 straipsnis.
 Valstybinio socialinio draudimo fondo
-                    tarybos
-kompetencija
+
+tarybos kompetencija
 
      Valstybinio
-socialinio draudimo taryba:
+socialinio draudimo fondo taryba:
      1)  nustato
 perspektyvinius  ir   einamuosius  valstybinio
 socialinio draudimo
@@ -1582,13 +1467,10 @@ darbas  organizuojamas   pagal   jos   pačios
 patvirtintą
 reglamentą.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      42 straipsnis.
 Valstybinio socialinio draudimo fondo
@@ -1605,8 +1487,7 @@ valstybės herbu ir
 sąskaitas bankuose. Valdyba:
      1)  vykdo
 Lietuvos  Respublikos   valstybinio   socialinio
-draudimo fondo
-biudžetą;
+draudimo fondo biudžetą;
      2)  sudaro
 sutartis  su  kitais  juridiniais  ar  fiziniais
 asmenimis dėl  kai
@@ -1654,23 +1535,20 @@ veikia   pagal  Lietuvos   Respublikos  Vyriausybės
 patvirtintus
 Valstybinio socialinio draudimo įstaigų nuostatus.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      43 straipsnis.
-Valstybinio socialinio draudimo
+Valstybinio socialinio draudimo fondo
 
-fondo valdybos teritorinės įstaigos
+valdybos teritorinės įstaigos
 
      Rajonuose  ir
 miestuose  steigiami  Valstybinio  socialinio
-draudimo  fondo
-valdybos skyriai, kurie yra tiesiogiai atsakingi
+draudimo fondo
+valdybos  skyriai, kurie yra  tiesiogiai atsakingi
 už:
      1) valstybinio
 socialinio draudimo įmokų surinkimą;
@@ -1681,38 +1559,36 @@ Valstybinio socialinio draudimo įstaigų nuostatuose
 numatytų funkcijų
 vykdymą.
      Valstybinio
-socialinio   draudimo   fondo  valdyba  ir jos
+socialinio  draudimo   fondo  valdyba  ir   jos
 teritoriniai
-skyriai yra  juridiniai  asmenys,  turi   antspaudą
-su    Lietuvos
-Respublikos valstybinio herbo atvaizdu.
+skyriai  yra juridiniai  asmenys, turi  antspaudą su
+Lietuvos Respublikos
+valstybinio herbo atvaizdu.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994 Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      44 straipsnis.
 Draudėjų pareigos
 
      Visi
-draudėjai,  kurie turi  mokėti  valstybinio  socialinio
+draudėjai,  kurie  turi  mokėti valstybinio socialinio
 draudimo įmokas  už
 draudžiamuosius,  išvardintus šio  įstatymo 4
 straipsnio  1
-punkte,  taip  pat  4  straipsnio 3 ir 4 punktuose
-nurodyti   asmenys
-privalo registruotis  Valstybinio  socialinio
+punkte,  taip  pat  4  straipsnio 2 ir 3 punktuose
+nurodyti  asmenys
+privalo  registruotis  Valstybinio  socialinio
 draudimo fondo
 valdybos teritoriniuose skyriuose.
      Draudėjai yra
 atsakingi už  teisingą ir  laiku    atliekamą
 valstybinio
 socialinio draudimo įmokų priskaičiavimą ir įmokėjimą
-į valstybinio socialinio
-draudimo fondo biudžetą.
+į valstybinio
+socialinio draudimo biudžetą.
      Draudėjai
 išmoka   apdraustiesiems  valstybinio  socialinio
 draudimo
@@ -1720,13 +1596,10 @@ pašalpas  Valstybinio  socialinio  draudimo  pašalpų
 nuostatų numatyta
 tvarka.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      45 straipsnis.
 Valstybinio socialinio draudimo įstaigų
@@ -1748,9 +1621,10 @@ Respublikos  valstybinės mokesčių inspekcijos įstatymo 4
 straipsnyje
 nurodytos teisės.
      Valstybinio
-socialinio   draudimo valdybos direktorius ir jo
-pavaduotojai,
-teritorinių  skyrių vedėjai ir jų pavaduotojai turi
+socialinio  draudimo fondo  valdybos direktorius
+ir   jo
+pavaduotojai,   teritorinių   skyrių   vedėjai   ir  jų
+pavaduotojai turi
 teisę:
      1)  išieškoti
 neginčo  tvarka  iš  įmonių  sąskaitų  banko
@@ -1770,63 +1644,56 @@ išmokų  arba   kai
 tikrinimo  metu  nustatyti  neteisingo  įmokų
 apskaičiavimo
 faktai;
-     3)  įstatymų
+     3)   įstatymų
 nustatyta  tvarka   skirti   administracines
 nuobaudas.
 Paskirtos  piniginės baudos  išieškomos į  valstybinio
 socialinio draudimo
 fondo biudžetą.
      Valstybinio
-socialinio  draudimo valdybos  direktorius  turi
-teisę siūlyti
-rejestro tvarkytojui atšaukti įmonės registravimą,
-jeigu ši  be
-pateisinamų  priežasčių nevykdo  socialinio draudimo
-įstaigų pareigūnų
-reikalavimų dėl valstybinio socialinio draudimo
-įmokų   mokėjimo,
-finansinių   ataskaitų   ir   duomenų   apie
-apdraustuosius
-pateikimo.
-     Draudėjų  ir
-apdraustųjų   pretenzijas   dėl   valstybinio
+socialinio  draudimo fondo  valdybos direktorius
+turi  teisę
+siūlyti  rejestro   tvarkytojui  atšaukti    įmonės
+registravimą,
+jeigu   ši  be   pateisinamų  priežasčių   nevykdo
 socialinio
-draudimo   įstaigų  pareigūnų,   vykdančių kontrolę,
-veiksmų  sprendžia
-atitinkamos  įstaigos  vadovas  arba      jo
-pavaduotojas, o
-dėl pastarųjų  pareigūnų veiksmų -  Valstybinio
+draudimo   įstaigų    pareigūnų   reikalavimų    dėl
+valstybinio
+socialinio  draudimo   įmokų  mokėjimo,   finansinių
+ataskaitų ir duomenų
+apie apdraustuosius pateikimo.
+     Draudėjų   ir
+apdraustųjų   pretenzijas   dėl  valstybinio
 socialinio
-draudimo    valdyba.  Pareiškėjas, nesutinkantis  su
-Valdybos sprendimu,
-turi teisę  per 10 dienų po sprendimo gavimo
-kreiptis į teismą.
+draudimo  įstaigų   pareigūnų,  vykdančių   kontrolę,
+veiksmų
+sprendžia   atitinkamos   įstaigos   vadovas   arba  jo
+pavaduotojas,  o
+dėl  pastarųjų  pareigūnų veiksmų - Valstybinio
+socialinio draudimo
+fondo valdyba.   Pareiškėjas,  nesutinkantis
+su  Valdybos
+sprendimu,  turi  teisę  per  10 dienų po sprendimo
+gavimo kreiptis į
+teismą.
 
-     Pakeitimai:
-     1. Lietuvos
-Respublikos 1994 05 12
-     įstatymas
-Nr.1-455;
-     Žin., 1994,
-Nr.39-702
-
-     2.Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94DKAA0455 ;} Nr.
+1-455, 94.05.12, Žin., 1994, Nr. 39-702 (94.05.25)
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
      46 straipsnis.
-Ginčų, kylančių  iš  valstybinio  socialinio
+Ginčų, kylančių iš valstybinio socialinio
 
 draudimo teisių santykių, sprendimas
 
-     Ginčus tarp
-draudėjų  ir  valstybinio  socialinio  draudimo
-įstaigų
-sprendžia   Valstybinio  socialinio   draudimo    fondo
-valdyba, Valstybinis
+     Ginčus  tarp
+draudėjų  ir  valstybinio  socialinio draudimo
+įstaigų sprendžia
+Valstybinio socialinio draudimo fondo  valdyba,
+Valstybinis
 arbitražas arba teismas.
      Apdraustųjų
 ginčai  su draudėjais  ir valstybinio socialinio
@@ -1839,21 +1706,19 @@ pat Valstybinio socialinio  draudimo  pašalpų
 nuostatuose numatyta
 tvarka.
 
-     Pakeitimai:
-     Lietuvos
-Respublikos 1994 11 29,
-     įstatymas
-Nr.1-676,
-     Žin., 1994
-Nr.96-1874
+Straipsnio
+pakeitimai:
+{#94J\AA0676 ;} Nr.
+1-676, 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS
 TARYBOS
 PIRMININKAS
-V.LANDSBERGIS
+           V.LANDSBERGIS
 
 Vilnius, 1991 m.
 gegužės 21 d.
      Nr. I-1336
+
 _
