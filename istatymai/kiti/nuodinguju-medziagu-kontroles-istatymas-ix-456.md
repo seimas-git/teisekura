@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2001, Nr. 64-2330, i. k. 1011010ISTA00IX-456
+
 LIETUVOS RESPUBLIKOS
 NUODINGŲJŲ MEDŽIAGŲ KONTROLĖS
 ĮSTATYMAS
@@ -59,7 +61,9 @@ Pagrindiniai VEIKLOS, SUSIJUSIOS SU NUODINGOSIOMIS MEDŽIAGOMIS, REIKALAVIMAI
 
 4. Sveikatos priežiūros įstaigos ir kompetentingi asmenys Sveikatos apsaugos ministerijai ar jos įgaliotai kompetentingai sveikatos priežiūros įstaigai privalo teikti jiems žinomą informaciją apie atvejus, kai nuodingosios medžiagos padarė žalos sveikatai. Informacijos pateikimo tvarką nustato Sveikatos apsaugos ministerija.
 
-5. Įvykus avarijai ir išsipylus ar išsklidus nuodingosioms medžiagoms, avarinė situacija likviduojama ir nuodingųjų medžiagų poveikio pasekmės šalinamos Civilinės saugos įstatymo, kitų įstatymų ir teisės aktų nustatyta tvarka. Informaciją apie šias avarines situacijas kaupia ir teisės aktų nustatyta tvarka teikia Civilinės saugos departamentas.
+5. Įvykus avarijai ir išsipylus ar išsklidus nuodingosioms medžiagoms, avarinė situacija likviduojama ir nuodingųjų medžiagų poveikio pasekmės šalinamos Civilinės saugos įstatymo, kitų įstatymų ir teisės aktų nustatyta tvarka. Informaciją apie šias avarines situacijas kaupia ir teisės aktų nustatyta tvarka teikia Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2509](../../pakeitimai/2004/IX-2509.md), 2004-10-26, Žin., 2004, Nr. 163-5947 (2004-11-09); Žin., 2004, Nr. 164-0 (2004-11-11), i. k. 1041010ISTA0IX-2509
 
 5 straipsnis. Veiklos, susijusios su potencialiai nuodingomis medžiagomis, reikalavimai
 
@@ -193,3 +197,10 @@ Asmenys, pažeidę šio įstatymo reikalavimus, atsako Lietuvos Respublikos įst
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2509](../../pakeitimai/2004/IX-2509.md), 2004-10-26, Žin., 2004, Nr. 163-5947 (2004-11-09); Žin., 2004, Nr. 164-0 (2004-11-11), i. k. 1041010ISTA0IX-2509
+Lietuvos Respublikos nuodingųjų medžiagų kontrolės įstatymo 4 straipsnio pakeitimo įstatymas
