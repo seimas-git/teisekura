@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1993, Nr. 31-713, i. k. 0931010ISTA000I-221
+
 LIETUVOS RESPUBLIKOS
 LAIKINASIS
 LIETUVOS RESPUBLIKOS KARIUOMENĖS VADOVYBĖS
@@ -16,7 +18,9 @@ Lietuvos Respublikos Prezidentas yra vyriausias valstybės ginkluotųjų pajėg�
 
 Vyriausiasis Lietuvos Respublikos ginkluotųjų pajėgų vadas atsako už valstybės paruošimą organizuotai atremti ginkluotą agresiją.
 
-Vyriausiasis Lietuvos Respublikos ginkluotųjų pajėgų vadas skiria ir atleidžia atskirų kariuomenės rūšių vadus, karininkus pulko, brigados vadų pareigoms užimti; suteikia pirminį ir aukščiausius (nuo pulkininko) karininkų laipsnius.
+Vyriausiasis Lietuvos Respublikos ginkluotųjų pajėgų vadas skiria atskirų kariuomenės rūšių vadus, karininkus pulko, brigados vadų pareigoms užimti ir juos atleidžia, suteikia aukščiausius (nuo pulkininko) karininkų laipsnius.
+Straipsnio dalies pakeitimai:
+[Nr. I-302](../../pakeitimai/1993/I-302.md), 1993-11-11, Žin., 1993, Nr. 62-1170 (1993-11-19), i. k. 0931010ISTA000I-302
 
 3 straipsnis.
 
@@ -34,7 +38,9 @@ Krašto apsaugos ministras atsako už:
 
 3) kariuomenės finansinių išteklių tvarkymą.
 
-Krašto apsaugos ministras teikia Respublikos Prezidentui pasiūlymus dėl pirminio ir aukščiausių (nuo pulkininko) karinių laipsnių suteikimo, atskirų kariuomenės rūšių vadų skyrimo ar atleidimo, dėl karininkų paskyrimo pulko vado, brigados vado ir aukštesnėms pareigoms.
+Krašto apsaugos ministras teikia Respublikos Prezidentui pasiūlymus dėl aukščiausių (nuo pulkininko) karinių laipsnių suteikimo, atskirų kariuomenės rūšių vadų skyrimo ir atleidimo, dėl karininkų paskyrimo pulko vado, brigados vado ir aukštesnėms pareigoms.
+Straipsnio dalies pakeitimai:
+[Nr. I-302](../../pakeitimai/1993/I-302.md), 1993-11-11, Žin., 1993, Nr. 62-1170 (1993-11-19), i. k. 0931010ISTA000I-302
 
 Krašto apsaugos ministras tvirtina:
 
@@ -85,3 +91,10 @@ Generaliniai inspektoriai nuolat informuoja krašto apsaugos ministrą ir kas tr
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-302](../../pakeitimai/1993/I-302.md), 1993-11-11, Žin., 1993, Nr. 62-1170 (1993-11-19), i. k. 0931010ISTA000I-302
+Dėl Lietuvos Respublikos laikinojo kariuomenės vadovybės įstatymo pakeitimo
