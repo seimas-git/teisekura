@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1995, Nr. 44-1076, i. k. 0951010ISTA000I-891
+
 LIETUVOS RESPUBLIKOS
 KELIŲ
 Į S T A T Y M A S
@@ -69,9 +71,10 @@ KELIŲ TIESIMAS IR PRIEŽIŪRA
 
 8 straipsnis.
 
-Projektuoti ir tiesti valstybės kelius gali tik ūkio subjektai, turintys Susisiekimo ministerijos išduotą leidimą (licenciją) užsiimti šia veikla.
+Keliai projektuojami remiantis patvirtintais teritorinio planavimo dokumentais, o tiesiami pagal nustatyta tvarka patvirtintus projektus. Kelių tiesimo ir taisymo projektai rengiami vadovaujantis Lietuvos Respublikos įstatymais, normatyviniais statybos dokumentais.
 
-Keliai projektuojami remiantis patvirtintais teritorinio planavimo dokumentais, o tiesiami pagal nustatyta tvarka patvirtintus projektus. Kelių tiesimo ir taisymo projektai rengiami vadovaujantis Lietuvos Respublikos įstatymais, Lietuvos kelių projektavimo normomis ir taisyklėmis.
+Straipsnio pakeitimai:
+[Nr. VIII-426](../../pakeitimai/1997/VIII-426.md), 1997-09-25, Žin., 1997, Nr. 96-2424 (1997-10-24), i. k. 0971010ISTAVIII-426
 
 9 straipsnis.
 
@@ -117,7 +120,10 @@ Kelio sanitarinėje apsaugos zonoje rudens ir žiemos laikotarpiu leidžiama sta
 
 13 straipsnis.
 
-Keliai tiesiami, taisomi ir atiduodami naudotis vadovaujantis atitinkamomis valstybinėmis kelių normomis ir taisyklėmis.
+Keliai tiesiami, taisomi ir atiduodami naudotis vadovaujantis atitinkamais normatyviniais statybos dokumentais.
+
+Straipsnio pakeitimai:
+[Nr. VIII-426](../../pakeitimai/1997/VIII-426.md), 1997-09-25, Žin., 1997, Nr. 96-2424 (1997-10-24), i. k. 0971010ISTAVIII-426
 
 14 straipsnis.
 
@@ -208,3 +214,10 @@ Jei Lietuvos Respublikoje tarptautinėmis sutartimis nustatytos kitokios taisykl
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-426](../../pakeitimai/1997/VIII-426.md), 1997-09-25, Žin., 1997, Nr. 96-2424 (1997-10-24), i. k. 0971010ISTAVIII-426
+Lietuvos Respublikos kelių įstatymo 8, 13 straipsnių pakeitimo įstatymas
