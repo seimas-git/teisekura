@@ -3,10 +3,11 @@
 LIETUVOS RESPUBLIKOS VALSTYBINĖS LIETUVIŲ KALBOS KOMISIJOS STATUSO
 ĮSTATYMAS
 
-1 straipsnis. Valstybinė lietuvių kalbos komisija prie Lietuvos Respublikos Seimo sprendžia lietuvių kalbos kodifikacijos, normų vartojimo ir Valstybinės kalbos įstatymo įgyvendinimo klausimus.
+1 straipsnis. Valstybinė lietuvių kalbos komisija prie Lietuvos Respublikos Seimo sprendžia lietuvių kalbos kodifikacijos, normų vartojimo ir Valstybinės kalbos įstatymo įgyvendinimo klausimus, taip pat vykdo valstybinės lietuvių kalbos ugdymo programas, tvarko ir naudoja valstybės biudžeto bei kitas lėšas, skirtas šioms programoms įgyvendinti.
 Valstybinė lietuvių kalbos komisija koordinuoja Kalbos inspekcijos inspektorių, apskričių ir savivaldybių kalbos tvarkytojų darbą, savo nustatyta tvarka atestuoja Kalbos inspekcijos inspektorius ir kalbos tvarkytojus.
 Straipsnio pakeitimai:
 [Nr. I-1061](../../pakeitimai/1995/I-1061.md), 1995-10-12, Žin., 1995, Nr. 87-1955 (1995-10-25), i. k. 0951010ISTA00I-1061
+[Nr. I-1098](../../pakeitimai/1995/I-1098.md), 1995-11-28, Žin., 1995, Nr. 100-2227 (1995-12-08), i. k. 0951010ISTA00I-1098
 
 2 straipsnis. Valstybinės lietuvių kalbos komisijos prie Lietuvos Respublikos Seimo sudėtį tvirtina ir keičia Seimo Pirmininkas pagal Švietimo, mokslo ir kultūros komiteto teikimą.
 
@@ -48,4 +49,9 @@ Dėl Lietuvos Respublikos valstybinės lietuvių kalbos komisijos statuso įstat
 3.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1061](../../pakeitimai/1995/I-1061.md), 1995-10-12, Žin., 1995, Nr. 87-1955 (1995-10-25), i. k. 0951010ISTA00I-1061
+Dėl Lietuvos Respublikos valstybinės lietuvių kalbos komisijos statuso įstatymo papildymo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1098](../../pakeitimai/1995/I-1098.md), 1995-11-28, Žin., 1995, Nr. 100-2227 (1995-12-08), i. k. 0951010ISTA00I-1098
 Dėl Lietuvos Respublikos valstybinės lietuvių kalbos komisijos statuso įstatymo papildymo
