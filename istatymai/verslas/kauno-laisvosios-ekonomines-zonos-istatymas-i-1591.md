@@ -128,7 +128,9 @@ Straipsnio punkto pakeitimai:
 
 10) nustato zonos valdymo bendrovės iškvietimų norintiems atvykti į zoną užsienio piliečiams ir asmenims be pilietybės, nuolat gyvenantiems užsienyje, išdavimo tvarką bei tarpininkavimo dėl vizų išdavimo užsieniečiams vykti per Lietuvos Respublikos teritoriją nuo sienos perėjimo punktų iki zonos teritorijos tvarką;
 
-11) suderinusi su Pasienio policijos departamentu prie Vidaus reikalų ministerijos bei Muitinės departamentu prie Finansų ministerijos, nustato Lietuvos Respublikos piliečių ir kitų asmenų įleidimo į zoną tvarką bei tvirtina leidimų pavyzdžius.
+11) suderinusi su Valstybės sienos apsaugos tarnyba bei Muitinės departamentu prie Finansų ministerijos, nustato Lietuvos Respublikos piliečių ir kitų asmenų įleidimo į zoną tvarką bei tvirtina leidimų pavyzdžius.
+Straipsnio punkto pakeitimai:
+[Nr. VIII-2004](../../pakeitimai/2000/VIII-2004.md), 2000-10-10, Žin., 2000, Nr. 92-2856 (2000-10-31), i. k. 1001010ISTAIII-2004
 
 8. Zonos valdymo bendrovės administracija organizuoja ir vykdo zonos veiklą pagal bendrovės valdybos patvirtintą darbo reglamentą.
 
@@ -140,7 +142,9 @@ Straipsnio punkto pakeitimai:
 
 3) sudaro savitarpio paslaugų teikimo sutartis su zonos įmonėmis pagal bendrovės valdybos nustatytas finansines ir kitas sąlygas;
 
-4) išduoda bendrovės valdybos nustatyto ir su Pasienio policijos departamentu prie Vidaus reikalų ministerijos ir Muitinės departamentu prie Finansų ministerijos suderinto pavyzdžio leidimus įeiti į zoną;
+4) išduoda bendrovės valdybos nustatyto ir su Valstybės sienos apsaugos tarnyba bei Muitinės departamentu prie Finansų ministerijos suderinto pavyzdžio leidimus įeiti į zoną;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-2004](../../pakeitimai/2000/VIII-2004.md), 2000-10-10, Žin., 2000, Nr. 92-2856 (2000-10-31), i. k. 1001010ISTAIII-2004
 
 5) užtikrina, kad zonoje registruoti ūkio subjektai laikytųsi zonos statuto, neužsiimtų įstatymų draudžiama veikla, veiktų pagal sutartyje nustatytas sąlygas, laikytųsi Aplinkos apsaugos įstatymo ir kitų aplinkos apsaugos teisės aktų reikalavimų;
 
@@ -201,3 +205,8 @@ Lietuvos Respublikos Kauno laisvosios ekonominės zonos įstatymo 6, 7, 8 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1457](../../pakeitimai/1999/VIII-1457.md), 1999-12-02, Žin., 1999, Nr. 108-3126 (1999-12-22), i. k. 0991010ISTAIII-1457
 Lietuvos Respublikos Kauno laisvosios ekonominės zonos įstatymo 3 ir 4 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-2004](../../pakeitimai/2000/VIII-2004.md), 2000-10-10, Žin., 2000, Nr. 92-2856 (2000-10-31), i. k. 1001010ISTAIII-2004
+Lietuvos Respublikos Kauno laisvosios ekonominės zonos įstatymo 7 straipsnio pakeitimo įstatymas
