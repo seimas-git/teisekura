@@ -1,294 +1,738 @@
 LIETUVOS RESPUBLIKOS
-MOKSLO IR STUDIJŲ
-Į S T A T Y M A S
 
-1991 m. vasario 12 d. Nr. I-1052
-Vilnius
-
-Šis įstatymas:
-
-grindžiamas nuostata, kad valstybė globoja ir remia mokslą bei studijas kaip ypač svarbias Lietuvos Respublikos kultūros ir ūkio sritis;
-įteisina mokslo ir studijų nedalomą vienovę;
-atsižvelgia į būtinumą humanizuoti mokslą ir studijas, aktyvinti Lietuvos reikmes tenkinančią mokslinę veiklą, plačiau įsitraukti į pasaulinį mokslą;
-pripažįsta mokslinius tyrimus kūrybinio darbo forma;
-įtvirtina mokslininko akademinę laisvę, atsakomybę, profesines ir socialines veiklos garantijas.
-
-I. BENDRIEJI NUOSTATAI
-
-1 straipsnis. Mokslo ir studijų sistema
-
-Lietuvos Respublikos mokslo ir studijų sistemą sudaro šios mokslo ir studijų institucijos:
-
-aukštosios mokyklos;
-
-mokslo institutai;
-
-Lietuvos Mokslų Akademija;
-
-kitos mokslo įstaigos;
-
-mokslininkai ir jų grupės.
-
-2 straipsnis. Mokslininkas
-
-Mokslininkas yra asmuo, dirbantis mokslinį darbą ir turintis mokslo laipsnį arba pedagoginį (mokslo) vardą.
-
-3 straipsnis. Mokslo įstaiga
-
-Mokslo įstaiga – institucija, kurios pagrindinė veikla yra moksliniai tyrimai.
-
-4 straipsnis. Aukštoji mokykla
-
-Aukštoji mokykla – studijų ir mokslo įstaiga, rengianti specialistus su aukštuoju išsilavinimu bei mokslininkus, atliekanti mokslinius tyrimus ir kitą kūrybinį darbą.
-
-Studijos – aukštojo mokymo, mokslininkų rengimo ir specialistų su aukštuoju išsilavinimu tobulinimosi bei perkvalifikavimo procesas. Studijuojančiųjų (studentų, doktorantų, stažuotojų, rezidentų ir kitų) priėmimo sąlygas, suderintas su Lietuvos Respublikos Vyriausybe, studijų formas ir turinį, atsižvelgdamos į valstybės reikmes, nustato mokslo ir studijų institucijos. Reikalavimai stojantiesiems į aukštosios mokyklos pirmąjį kursą turi atitikti vidurinio mokslo programas.
-
-5 straipsnis. Mokslo institutas
-
-Mokslo institutas yra mokslo įstaiga, kuri atlieka mokslinius tyrimus ir kartu su aukštąja mokykla rengia mokslininkus bei padeda aukštosioms mokykloms rengti specialistus.
-
-6 straipsnis. Lietuvos Mokslų Akademija
-
-Lietuvos Mokslų Akademija yra valstybės remiama institucija, jungianti žymiausius Lietuvos ir savo veikla su Lietuva susijusius užsienio mokslininkus. Lietuvos Mokslų Akademija veikia pagal savo statutą, kurį priima ir keičia Mokslų Akademijos visuotinis susirinkimas, o tvirtina Lietuvos Respublikos Aukščiausioji Taryba.
-
-7 straipsnis. Mokslininkų ir studijuojančiųjų visuomeninės organizacijos
-
-Mokslininkų ir studijuojančiųjų visuomeninės organizacijos (sąjungos, mokslų akademijos, rektorių konferencijos, draugijos ir pan.) steigiamos jų iniciatyva profesiniams, kūrybiniams bei socialiniams poreikiams tenkinti. Šios organizacijos veikia pagal savo statutus (įstatus), kuriuos priima suvažiavimuose (konferencijose) ir registruoja įstatymų nustatyta tvarka.
-
-II. LIETUVOS MOKSLO TARYBA
-
-8 straipsnis. Mokslo ir studijų savivalda
-
-Lietuvos Mokslo taryba – savarankiškai veikianti mokslo ir studijų savivaldos institucija. Ji yra Lietuvos Respublikos Aukščiausiosios Tarybos bei Vyriausybės mokslinis ekspertas mokslo ir studijų organizavimo ir bei finansavimo klausimais.
-
-9 straipsnis. Lietuvos Mokslo Tarybos sudarymas ir veikla
-
-Lietuvos Mokslo Taryba sudaroma ir veikia pagal Lietuvos Respublikos Aukščiausiosios Tarybos patvirtintus nuostatus.
-
-10 straipsnis. Lietuvos Mokslo Tarybos kompetencija
-
-Lietuvos Mokslo Taryba:
-
-teikia mokslo sričių plėtotės kryptis bei įvertina valstybines mokslo programas;
-
-teikia siūlymus Lietuvos Respublikos Vyriausybei valstybės biudžeto projektui sudaryti;
-
-įvertina finansavimo paskirstymą mokslui ir studijoms, taip pat mokslo ir studijų infrastruktūros objektams išlaikyti, plėtoti ir steigti;
-
-organizuoja Lietuvos ūkio, kultūros ir socialinės sferos plėtotės programų mokslinę ekspertizę;
-
-teikia siūlymus steigti, reorganizuoti arba likviduoti mokslo ir studijų institucijas;
-
-teikia Lietuvos Respublikos Vyriausybei išvadas dėl mokslo ir studijų institucijų teisės suteikti mokslo laipsnius arba pedagoginius (mokslo) vardus.
-
-11 straipsnis. Lietuvos Mokslo Tarybos teisės
-
-Lietuvos Mokslo Taryba turi teisę:
-
-gauti iš valstybės valdymo įstaigų ir mokslo bei studijų institucijų informaciją ir statistinius duomenis savo kompetencijos klausimais;
-
-nagrinėti ginčus, kylančius įgyvendinant mokslo ir studijų institucijų statutus (įstatus).
-
-III. MOKSLO IR STUDIJŲ INSTITUCIJOS
-
-12 straipsnis. Valstybinė mokslo ir studijų įstaiga
-
-Valstybinė mokslo ir studijų įstaiga steigiama (įgyjama) valstybės lėšomis. Šiai įstaigai valstybė steigimo (perregistravimo) aktu perduoda valdyti ir naudoti valstybės turtą.
-
-13 straipsnis. Nevalstybinė mokslo ir studijų institucija
-
-Visuomeninių organizacijų, privačių, mišrių, bei tarptautinių mokslo ir studijų institucijų veiklos pobūdį, kompetenciją ir teises nustato jų steigėjai ir Lietuvos Respublikos įstatymai.
-
-Tarptautinės arba bendros su užsienio partneriais mokslo ir studijų institucijos savo veiklai Lietuvos Respublikos teritorijoje turi gauti Lietuvos Respublikos Vyriausybės leidimą.
-
-14 straipsnis. Mokslininko teisė dirbti privačiai
-
-Mokslininkas (mokslininkų grupė) įstatymų nustatyta tvarka gali veikti privačios mokslo ir studijų institucijos teisėmis.
-
-15 straipsnis. Institucijų steigimo tvarka
-
-Valstybines aukštąsias mokyklas Lietuvos Respublikos Vyriausybės teikimu steigia, reorganizuoja ir likviduoja Lietuvos Respublikos Aukščiausioji Taryba. Kitas valstybines mokslo ir studijų įstaigas steigia, reorganizuoja ir likviduoja Lietuvos Respublikos Vyriausybė.
-
-Nevalstybinės aukštosios mokyklos steigiamos, gavus Lietuvos Respublikos Vyriausybės licenciją.
-
-Nevalstybinės mokslo įstaigos kuriamos steigėjų sprendimu, remiantis Lietuvos Respublikos įstatymais.
-
-Kvalifikacinius reikalavimus aukštosioms mokykloms ir mokslo institutams nustato Lietuvos Respublikos Vyriausybė Lietuvos Mokslo Tarybos teikimu.
-
-16 straipsnis. Institucijų savarankiškumas
-
-Valstybinės aukštosios mokyklos ir valstybiniai mokslo institutai turi autonomiją, nustatytą Lietuvos Respublikos įstatymuose ir patvirtintame institucijos statute. Jų veiklą valstybė gali reguliuoti subsidijomis, valstybės finansuojamais užsakymais (sutartimis) bei kitomis Lietuvos Respublikos įstatymų numatytomis priemonėmis.
-
-Aukščiausias valstybinės aukštosios mokyklos ir mokslo instituto sprendžiantysis organas yra taryba (senatas), kurią renka mokslo laipsnį ar pedagoginius (mokslo) vardus turintys institucijos darbuotojai. Taryba (senatas) paprasta balsų dauguma renka arba skiria institucijos vadovą (rektorių, direktorių) ir tvirtina jo pavaduotojus. Tarybos (senato) ir institucijos vadovas negali būti tas pats asmuo.
-
-Kitų mokslo įstaigų savarankiškumo ribas, valdymo struktūrą ir formavimo tvarką nustato jų įstatai ir Lietuvos Respublikos įstatymai.
-
-17 straipsnis. Institucijų statutai bei įstatai
-
-Mokslo ir studijų institucijos statutas yra teisinis aktas, kuris reglamentuoja aukštųjų mokyklų ir mokslo institutų veiklą, o įstatai – kitų mokslo įstaigų veiklą.
-
-Steigiamos institucijos statuto (įstatų) projektą rengia steigėjo paskirta laikinoji (steigiamoji) taryba, o tvirtina steigėjas.
-
-Veikiančios institucijos statutą priima arba keičia institucijos darbuotojų, turinčių mokslo laipsnius bei pedagoginius (mokslo) vardus, susirinkimas (konferencija) paprasta balsų dauguma arba jo pavedimu – taryba (senatas) dviejų trečdalių balsų dauguma.
-
-Mokslo ir studijų institucijos statute turi būti nurodyta:
-
-1) institucijos pavadinimas;
-
-2) adresas;
-
-3) pagrindiniai veiklos tikslai, mokslinės ir mokomosios veiklos pobūdis;
-
-4) institucijos turtas, įskaitant perduotus jai naudotis žemės sklypus, ir to turto naudojimo sąlygos;
-
-5) tarybos (senato) ir valdymo organų kompetencija, jų sudėtis ir sudarymo tvarka.
-
-Kitų institucijų įstatai sudaromi pagal Lietuvos Respublikos Vyriausybės patvirtintus tipinius įstatus.
-
-Statutuose (įstatuose) taip pat gali būti išdėstytos ir kitos taisyklės, neprieštaraujančios Lietuvos Respublikos įstatymams ir tarptautinėms sutartims.
-
-Valstybinių aukštųjų mokyklų statutus tvirtina Lietuvos Respublikos Aukščiausioji Taryba, o valstybinių mokslo institutų statutus – Lietuvos Respublikos Vyriausybė. Kitų mokslo ir studijų institucijų įstatai bei jų pakeitimai registruojami Lietuvos Respublikos Vyriausybės nustatyta tvarka. Mokslo ir studijų institucija, išskyrus privačiąją, nuo statuto patvirtinimo ar įstatų įregistravimo dienos turi juridinio asmens teises.
-
-18 straipsnis. Mokslo ir studijų institucijų veiklos formos
-
-Mokslo ir studijų institucija savarankiškai nustato savo struktūrą ir ryšius su kitais (taip pat ir užsienio) partneriais. Ji gali steigti ir turėti mokslo bei mokymo centrus, institutus, klinikas, bandymų stotis, fakultetus, katedras, laboratorijas, observatorijas, muziejus, botanikos sodus, bibliotekas, informacinius centrus, įmones, eksperimentinius ir mokomuosius ūkius bei kitus mokslui ir studijoms reikalingus padalinius.
-
-19 straipsnis. Mokslo ir studijų institucijų turtas
-
-Mokslo ir studijų institucijų turtą sudaro intelektualaus darbo produktai (tiek, kiek nepažeidžiamos autoriaus teisės), žemė, pastatai, kilnojamasis turtas, finansiniai ištekliai, vertybiniai popieriai bei kitos įstatymų nedraudžiamos turėti vertybės. Šį turtą institucijos naudoja Lietuvos Respublikos įstatymų nustatyta tvarka.
-
-Valstybinės mokslo ir studijų įstaigos joms paskirtu valstybės turtu naudojasi neatlyginamai ir privalo jį išsaugoti bei gausinti.
-
-20 straipsnis. Mokslo ir studijų institucijų asociacijos
-
-Mokslo ir studijų institucijos arba jų padaliniai bendriems mokslo ir studijų bei ūkiniams ar socialiniams uždaviniams spręsti gali jungtis tarpusavyje arba su kitomis įstaigomis ar įmonėmis įvairių formų nuolatiniais arba laikinais asociaciniais ryšiais. Tokiu atveju sudaroma sutartis, kurią tvirtina susijungiančiųjų institucijų tarybos (senatai). Asociacijų tikslai, valdymo struktūra, kompetencija, veikla ir likvidavimo sąlygos nustatomos sutartyje.
-
-Mokslo ir studijų institucijų asociacijų sutartys registruojamos Lietuvos Respublikos Vyriausybės nustatyta tvarka. Mokslo ir studijų asociacijos įgyja juridinio asmens teises nuo įregistravimo dienos sutartyje numatytais atvejais.
-
-Valstybė remia asociacijas, kurios sudaromos siekiant studijų ir mokslo integracijos.
-
-IV. MOKSLO IR STUDIJŲ FINANSAVIMAS
-
-21 straipsnis. Mokslo ir studijų institucijų finansavimo šaltiniai
-
-Mokslo ir studijų institucijos gali gauti valstybės subsidijas, mokslo ir studijų fondų bei rėmimo (šalpos) lėšas, taip pat naudoti kitas lėšas. Mokslo ir studijų institucijos gali vykdyti valstybines mokslo ir kitų krypčių plėtotės programas, užsakymus pagal sutartis (taip pat ir su kitų valstybių organizacijomis) bei dalyvauti tarptautinėse mokslo programose.
-
-Lietuvos ūkio, kultūros, socialinės sferos, sveikatos, gamtos apsaugos ir kitų sričių plėtotės programoms reikalingi taikomieji moksliniai tyrimai finansuojami iš asignavimų toms programoms vykdyti bei ūkio plėtotei reguliuoti.
-
-22 straipsnis. Biudžetiniai asignavimai
-
-Biudžetiniai asignavimai skiriami studijoms, fundamentiniams tyrimams ir Lietuvos Respublikai būtiniems taikomiesiems tyrimams finansuoti.
-
-Valstybė visada pripažįsta lietuvių kalbos ir Lietuvos kultūros fundamentinių tyrimų prioritetą.
-
-Lietuvos Respublikos Aukščiausioji Taryba tvirtina bendrą asignavimų mokslui ir studijoms sumą.
-
-Lietuvos Respublikos Vyriausybė, atsižvelgdama į Lietuvos Mokslo Tarybos atliktą finansavimo projektų ekspertizę, paskirsto biudžetines subsidijas mokslo ir studijų institucijoms, asignavimus valstybinėms mokslo programoms, mokslo ir studijų fondams, mokslo ir studijų infrastruktūrai bei kitoms mokslo ir studijų reikmėms.
-
-23 straipsnis. Valstybinės subsidijos mokslo ir studijų institucijoms
-
-Valstybinėms aukštosioms mokykloms ir mokslo institutams, kurių sąrašą Lietuvos Respublikos Vyriausybės tiekimu tvirtina Lietuvos Respublikos Aukščiausioji Taryba, skiriamos subsidijos. Minimalus šių subsidijų dydis nustatomas institucijos steigimo (perregistravimo) metu.
-
-24 straipsnis. Valstybinės mokslo programos
-
-Valstybinių mokslo programų sudarymą ir jų vykdymą organizuoja Lietuvos Respublikos Vyriausybė. Sutartys valstybinėms mokslo programoms vykdyti sudaromos konkurso tvarka.
-
-25 straipsnis. Mokslo ir studijų fondai
-
-Mokslo ir studijų fondai skiriami fundamentinių tyrimų, naujų mokslo krypčių paieškų bei mokslininkų rengimo papildomam finansavimui.
-
-Valstybinių mokslo ir studijų fondų valdybas ir veiklos nuostatus Lietuvos Mokslo Tarybos teikimu tvirtina Lietuvos Respublikos Vyriausybė.
-
-Firmos, įmonės, kitos organizacijos bei privatūs asmenys gali remti valstybinius mokslo ir studijų fondus arba steigti savo fondus tikslinėms programoms vykdyti. Juridiniams bei fiziniams asmenims, kurie remia mokslo ir studijų fondų veiklą, valstybė teikia mokesčių lengvatas.
-
-26 straipsnis. Mokslo ir studijų institucijų finansinė veikla
-
-Mokslo ir studijų institucijos disponuoja turimomis lėšomis statutų (įstatų) nustatyta tvarka. Jos turi teisę nustatyti įvairių kategorijų darbuotojų darbo užmokestį ir darbų normatyvus pagal patvirtintą darbo užmokesčio fondą (išskyrus atvejus, kai Lietuvos Respublikos Vyriausybė priima specialius reguliuojančius potvarkius), taip pat realizuoti mokslinę produkciją ir gaminius.
-
-Valstybinių mokslo ir studijų institucijų ūkinės ir komercinės veiklos pelno dalis, skirta moksliniams tyrimams ir studijoms finansuoti, neapmokestinama.
-
-V. STUDIJŲ KVALIFIKACINIŲ IR MOKSLO LAIPSNIŲ
-BEI VARDŲ SISTEMA
-
-27 straipsnis. Studijų kvalifikaciniai laipsniai
-
-Lietuvoje pripažįstamos vienos, dviejų ir kelių pakopų studijos, kurias baigus, gali būti suteikiami bakalauro, magistro arba kiti kvalifikaciniai laipsniai. Kvalifikacinius šių laipsnių reikalavimus Lietuvos Mokslo Tarybos teikimu tvirtina Lietuvos Respublikos Vyriausybė.
-
-28 straipsnis. Mokslo laipsniai
-
-Lietuvos Respublikos suteikiami daktaro ir habilituoto daktaro mokslo laipsniai.
-
-29 straipsnis. Mokslininkų rengimas
-
-Mokslų daktarai rengiami doktorantūroje. Mokslo ir studijų institucijos parengtus doktorantūros ir habilitacijos nuostatus Lietuvos Mokslo Tarybos teikimu tvirtina Lietuvos Respublikos Vyriausybė.
-
-30 straipsnis. Mokslo laipsnių suteikimo ir nostrifikavimo tvarka
-
-Mokslo laipsnius teikia mokslo ir studijų institucijos, kurioms šią teisę suteikia Lietuvos Respublikos Vyriausybė. Mokslo laipsnių suteikimo ir nostrifikavimo tvarką Lietuvos Mokslo Tarybos teikimu reglamentuoja Lietuvos Respublikos Vyriausybė.
-
-31 straipsnis. Pedagoginiai (mokslo) vardai
-
-Lietuvos Respublikoje suteikiami docento ir profesoriaus pedagoginiai (mokslo) vardai. Pedagoginių (mokslo) vardų kvalifikacinius reikalavimus ir suteikimo bei nostrifikavimo tvarką Lietuvos Mokslo Tarybos teikimu nustato Lietuvos Respublikos Vyriausybė.
-
-32 straipsnis. Mokslo laipsnių ir pedagoginių (mokslo) vardų valstybinė registracija
-
-Lietuvos Respublikoje suteikti arba nostrifikuoti mokslo laipsnių ir pedagoginių (mokslo) vardų diplomai (atestatai) registruojami Lietuvos Respublikos Vyriausybės nustatyta tvarka. Lietuvos Respublikoje pripažįstami kitose valstybėse įgyti ir Lietuvos Respublikos Vyriausybės nustatyta tvarka įregistruoti mokslo laipsnių ir pedagoginių (mokslo) vardų diplomai (atestatai).
-
-VI. STUDIJUOJANČIŲJŲ IR MOKSLININKŲ PROFESINĖS
-BEI SOCIALINĖS GARANTIJOS
-
-33 straipsnis. Studijuojančiųjų teisės ir pareigos
-
-Kiekvienas visuomenės narys pagal savo kompetenciją ir žinias turi teisę tapti studijuojančiuoju.
-
-Mokslo ir studijų institucijų studijuojančiųjų teises ir pareigas reglamentuoja institucijų statutai (įstatai).
-
-34 straipsnis. Studijuojančiųjų stipendijos
-
-Studijuojantieji gali gauti įmonių, aukštųjų mokyklų, mokslo institutų, valstybės bei kitas stipendijas.
-
-Valstybės stipendijos skiriamos studentams ir doktorantams, negaunantiems kitų stipendijų. Valstybės stipendijos mokamos iš mokslo ir studijų institucijoms skirtų valstybės subsidijų ir asignavimų Lietuvos Respublikos Vyriausybės nustatyta tvarka. Kitų stipendijų dydžius ir skyrimo tvarką nustato stipendijų steigėjai.
-
-35 straipsnis. Mokslininko teisės
-
-Mokslininkai turi lygias teises, neatsižvelgiant į jų lytį, rasę, politinius ir religinius įsitikinimus bei tautybę, taip pat pilietybę, dalyvauti konkursuose darbui valstybinėse mokslo ir studijų įstaigose gauti.
-
-Mokslininkas turi teisę:
-
-dirbti savarankiškai arba jungtis į kūrybines grupes;
-
-dalyvauti konkursuose mokslo programoms vykdyti bei mokslo ir studijų fondų paramai gauti, disponuoti skirtomis lėšomis;
-
-dalyvauti konkursuose stažuotėms Lietuvoje ir užsienyje;
-
-skelbti savo mokslinius darbus;
-
-gauti iš valstybinių įstaigų moksliniam darbui reikalingą informaciją. Jei tokia informacija yra valstybinė ar kitaip Lietuvos Respublikos Vyriausybės reglamentuota paslaptis, ji teikiama ir naudojama Lietuvos Respublikos Vyriausybės nustatyta tvarka;
-
-dalyvauti priimant sprendimus dėl savo institucijos statuto (įstatų) turinio ir veiklos plano;
-
-dalyvauti įvairiuose mokslininkų profesiniuose bei visuomeniniuose susivienijimuose ir organizacijose, tarp jų ir esančiuose užsienyje.
-
-Mokslininkui garantuojama:
-
-kūrybos ir intelektualaus darbo produkto autorystės normos, nustatytos Lietuvos Respublikos įstatymuose bei tarptautinėse sutartyse;
-
-nepriklausomybė nuo ideologijos ir politinių institucijų;
-
-apsauga nuo varžymų ir sankcijų už savo tyrimų rezultatų bei įsitikinimų skelbimą, išskyrus atvejus, kai skelbiama informacija yra valstybinė ar kitaip Lietuvos Respublikos Vyriausybės reglamentuota paslaptis.
-
-36 straipsnis. Mokslininko atsakomybė
-
-Mokslininkas privalo vykdyti mokslo ir studijų institucijų statutuose (įstatuose) nustatytus sutartinius ir kitaip savanoriškai prisiimtus įsipareigojimus bei funkcijas. Už tokių įsipareigojimų ar funkcijų nevykdymą mokslininkas atsako pagal Lietuvos Respublikos įstatymus.
-
-Mokslininkas privalo laikytis mokslinės ir profesinės etikos normų.
-
-37 straipsnis. Socialinės garantijos
-
-Mokslo ir studijų darbuotojų užimtumą ir kitus darbo santykius reguliuoja Lietuvos Respublikos įstatymai. Be to, mokslo ir studijų institucijos savo statutuose (įstatuose) numato sąlygas, kurias įvykdęs, mokslininkas negali būti atleistas iš einamų neadministracinių pareigų institucijos iniciatyva, taip pat gali numatyti ir kitokias socialines garantijas.
-
-Mokslininko atleidimo iš darbo ginčus nagrinėja teismas.
+Įstatymas skelbtas: Žin., 1991,
+Nr. 7-191
+Neoficialus įstatymo tekstas
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                          V. LANDSBERGIS
-______________
+MOKSLO IR STUDIJŲ
+ĮSTATYMAS
+
+Nauja įstatymo redakcija
+nuo 2002 m. spalio 1 d.:
+[Nr. IX-945](../../pakeitimai/2002/IX-945.md), 2002-06-11,
+Žin., 2002, Nr. 68-2758 (2002-07-03)
+
+1 straipsnis. Įstatymo paskirtis
+Šis įstatymas
+nustato:
+1) Lietuvos Respublikos mokslo ir studijų sistemą;
+2) mokslo ir studijų institucijų
+steigimo, pertvarkymo ir pabaigos teisinius pagrindus;
+3) mokslo ir studijų institucijų veiklos
+valstybinio reglamentavimo ribas;
+4) mokslo laipsnių ir pedagoginių vardų
+įgijimo principus;
+5) studijų, mokslinių tyrimų,
+eksperimentinės plėtros bei mokslinių tyrimų įstaigų finansavimo principus;
+6) mokslininkų ir tyrėjų organizacijų veiklos
+teisinius pagrindus;
+7) mokslininkų ir tyrėjų profesinės veiklos teises
+ir pareigas.
+
+2 straipsnis. Pagrindinės įstatymo
+sąvokos
+1. Moksliniai tyrimai (kitaip
+– mokslinis darbas) – tyrimai, skirstomi į fundamentinius ir
+taikomuosius mokslinius tyrimus.
+2. Fundamentiniai moksliniai tyrimai
+– eksperimentiniai ir (arba) teoriniai darbai, atliekami pirmiausia reiškinių
+esmei ir stebimai tikrovei pažinti, tuo metu neturint tikslo konkrečiai
+panaudoti gautus rezultatus.
+3. Taikomieji moksliniai
+tyrimai – eksperimentiniai ir (arba) teoriniai pažinimo darbai,
+pirmiausia skiriami specifiniams praktiniams tikslams pasiekti arba uždaviniams
+spręsti.
+4. Eksperimentinė plėtra
+(kitaip – taikomoji mokslinė veikla) – mokslinių tyrimų ir praktinės
+patirties sukauptu pažinimu paremti sistemingi darbai, kurių tikslas – kurti
+naujas medžiagas, technologijas, produktus ir įrenginius, diegti naujus
+procesus, sistemas ir paslaugas arba iš esmės tobulinti jau sukurtus ar
+įdiegtus.
+5. Mokslininkas – tyrėjas,
+atliekantis mokslinius tyrimus ir turintis mokslo laipsnį ir (ar) pedagoginį
+vardą.
+6. Mokslo ir studijų
+institucija – įstaiga ar organizacija, suteikianti studijuojantiesiems
+aukštąjį išsilavinimą ir (arba) rengianti mokslininkus, ir (arba) atliekanti
+mokslinius tyrimus, ir (arba) atliekanti eksperimentinės plėtros darbus.
+7. Mokslinių tyrimų įstaiga –
+įstaiga, kurios pagrindinė veikla yra moksliniai tyrimai ir (arba)
+eksperimentinė plėtra.
+8. Tyrėjas – aukštąjį
+išsilavinimą turintis asmuo, atliekantis mokslinius tyrimus ir (arba)
+eksperimentinės plėtros darbus.
+
+3 straipsnis. Mokslo ir studijų
+sistema
+Lietuvos Respublikos mokslo ir studijų sistemą sudaro:
+1) mokslo ir studijų
+institucijos: aukštosios mokyklos ir mokslinių tyrimų įstaigos;
+2) Lietuvos valstybinis mokslo ir
+studijų fondas;
+3) Lietuvos mokslo taryba;
+4) Lietuvos mokslų akademija;
+5) Lietuvių katalikų mokslo
+akademija;
+6) Lietuvos universitetų rektorių
+konferencija;
+7) Lietuvos mokslo institutų direktorių
+konferencija;
+8) mokslo ir studijų institucijų asociacijos;
+9) mokslo ir technologijų parkai;
+10) mokslininkų ir tyrėjų organizacijos,
+sąjungos, studentų atstovybės;
+11) kitos institucijos, įstaigos ar
+organizacijos, kurių veikla susijusi su mokslo ir studijų veiklos vertinimu ar
+organizavimu.
+
+4 straipsnis. Aukštosios mokyklos
+Aukštųjų mokyklų steigimą, veiklą, pabaigą ir
+pertvarkymą bei studijų jose tvarką nustato Aukštojo mokslo įstatymas.
+
+5 straipsnis. Mokslinių tyrimų
+įstaigos
+1. Mokslinių tyrimų įstaigos,
+kurių steigėja yra Vyriausybė, šiame Įstatyme vadinamos valstybės mokslinių
+tyrimų įstaigomis. Kitos mokslinių tyrimų įstaigos šiame Įstatyme vadinamos
+privačiomis mokslinių tyrimų įstaigomis.
+2. Valstybės mokslinių tyrimų
+įstaigos gali būti biudžetinės įstaigos arba viešosios įstaigos. Biudžetinės mokslinių
+tyrimų įstaigos savo veiklą grindžia šiuo įstatymu,
+kitais teisės aktais, taip pat savo statutais ar įstatais. Viešosios mokslinių
+tyrimų įstaigos savo veiklą grindžia šiuo įstatymu,
+Viešųjų įstaigų įstatymu, jeigu šis Įstatymas nenustato kitaip, kitais teisės
+aktais, taip pat savo statutais ar įstatais.
+3. Privačios mokslinių tyrimų
+įstaigos steigėjas gali pasirinkti Lietuvos Respublikos įstatymuose numatytą
+įstaigos teisinę formą. Savo veiklą šios įstaigos grindžia įstatymais, kitais
+teisės aktais, taip pat savo įstatais.
+4. Mokslinių tyrimų įstaigos
+atlieka mokslinius tyrimus ir (arba) eksperimentinės plėtros darbus, kaupia
+mokslo žinias, skatina visuomenės imlumą mokslui ir kultūrai, jos gebėjimus
+konkuruoti aukšto lygio technologijų, gaminių bei paslaugų rinkoje, skatina
+regionų bei visos šalies plėtrą, plėtoja šalies humanitarinę, informacinę ir
+technologinę kultūrą, puoselėja akademinės bendruomenės tradicijas.
+
+6 straipsnis.
+Mokslinių tyrimų įstaigų veiklos teisiniai pagrindai
+1. Valstybės mokslinių tyrimų įstaigos
+yra šios:
+1) valstybės mokslo institutai;
+2) universitetų mokslo institutai;
+3) valstybės mokslo įstaigos.
+2. Valstybės mokslo institutas yra
+mokslinių tyrimų įstaiga, steigiama, kad atliktų Lietuvos ūkiui ir kultūrai bei
+tarptautiniam bendradarbiavimui svarbius ilgalaikius tarptautinio lygio
+mokslinius tyrimus, kuriems reikia specializuotų mokslininkų grupių, duomenų
+sankaupų bei specializuotos eksperimentinės įrangos. Kartu su aukštosiomis
+mokyklomis valstybės mokslo institutas rengia mokslininkus, padeda rengti
+specialistus. Valstybės mokslo institutų mokslinių tyrimų kryptis tvirtina
+Vyriausybė Švietimo ir mokslo ministerijos teikimu, parengtu išnagrinėjus
+Lietuvos mokslo tarybos bei suinteresuotų valstybės institucijų pasiūlymus.
+3. Universiteto mokslo institutas yra
+mokslinių tyrimų įstaiga, pagal sutartis su universitetu suteikianti mokslinę
+bazę universiteto studentų studijoms ir mokslininkams rengti doktorantūroje,
+taip pat dėstytojų mokslinei kvalifikacijai kelti. Universitetų mokslo
+institutai steigiami tarptautinio lygio
+atskirų mokslo krypčių ar šakų moksliniams tyrimams atlikti. Universiteto mokslo institutas savo veikloje vadovaujasi šiuo Įstatymu, Aukštojo
+mokslo įstatymu ir kitais teisės aktais.
+4. Mokslo įstaigos
+pagrindinė veikla yra moksliniai tyrimai. Valstybės mokslo įstaigos steigiamos,
+kad atliktų ūkio ir kultūros plėtrai svarbius taikomuosius tyrimus ir
+eksperimentinės plėtros darbus ir (ar) plėtotų eksperimentinę gamybą, rengtų
+moksliniais tyrimais pagrįstas rekomendacijas įmonėms, valstybės ir kitoms
+institucijoms.
+5. Privačios mokslinių tyrimų
+įstaigos steigiamos jų steigėjų moksliniams uždaviniams spręsti.
+
+7 straipsnis.
+Mokslinių tyrimų įstaigų steigimo sąlygos
+1. Mokslinių tyrimų įstaiga gali būti steigiama, jei
+Vyriausybės įgaliota mokslinių tyrimų įstaigų ir jų veiklos vertinimo
+institucija nustato, kad tam yra būtina materialinė bazė ir yra įvykdyti kiti
+steigiamoms įstaigoms keliami reikalavimai, yra Vyriausybės įgaliotų institucijų
+išvados, patvirtinančios, kad steigiamos įstaigos materialinė bazė atitinka
+darbuotojų saugos ir sveikatos reikalavimus.
+2. Reikalavimus
+steigiamoms mokslinių tyrimų įstaigoms, šių įstaigų veiklos kvalifikacinius
+reikalavimus ir jų veiklos priežiūros tvarką nustato Vyriausybė, atsižvelgdama
+į Lietuvos mokslo tarybos ir Lietuvos mokslų akademijos siūlymus.
+3. Mokslinių tyrimų įstaigos registruojamos juridinių
+asmenų registre Juridinių asmenų registro nuostatų nustatyta tvarka.
+
+8 straipsnis. Mokslinių tyrimų
+įstaigų steigimas
+1. Valstybės mokslo institutą
+Švietimo ir mokslo ministerijos teikimu steigia Vyriausybė.
+2. Universiteto mokslo institutą
+bendru universiteto bei Švietimo ir mokslo ministerijos teikimu steigia
+Vyriausybė, išnagrinėjusi Lietuvos mokslo tarybos išvadas ir rekomendacijas.
+3. Valstybės mokslo įstaigą
+Švietimo ir mokslo ministerijos teikimu steigia Vyriausybė, atsižvelgdama į
+suinteresuotų valstybės institucijų siūlymus. Vyriausybė gali pavesti valstybės
+mokslo įstaigos steigėjo funkcijas, nesusijusias su jos steigimu, pabaiga ir
+pertvarkymu, atlikti su įstaigos veikla susijusiai valstybės institucijai ar
+įstaigai.
+4. Privačias mokslinių tyrimų įstaigas gali steigti
+Lietuvos Respublikos bei užsienio fiziniai ir juridiniai asmenys.
+5. Mokslinių tyrimų įstaiga laikoma
+įsteigta nuo jos įregistravimo juridinių asmenų registre.
+
+9 straipsnis. Mokslinių tyrimų
+įstaigų pabaiga ir pertvarkymas
+1. Mokslinių tyrimų įstaigos
+reorganizuojamos, likviduojamos ir pertvarkomos Civilinio kodekso ir šio
+Įstatymo nustatytais pagrindais bei tvarka.
+2. Jei Vyriausybės įgaliota mokslinių
+tyrimų įstaigų ir jų veiklos vertinimo institucija ar įstaigos steigėjo
+funkcijas atliekanti institucija pakartotinai nustato, kad valstybės mokslinių
+tyrimų įstaigos veikla neatitinka Vyriausybės nustatytų šios įstaigos veiklos
+kvalifikacinių reikalavimų, Vyriausybė Švietimo ir mokslo ministerijos ar
+įstaigos steigėjo funkcijas atliekančios institucijos teikimu (valstybės
+universiteto mokslo instituto atveju – bendru Švietimo ir mokslo ministerijos bei
+universiteto teikimu), parengtu įvertinus Lietuvos mokslo tarybos ir
+suinteresuotų valstybės institucijų išvadas, sprendžia dėl mokslinių tyrimų
+įstaigos pabaigos ar pertvarkymo.
+3. Jei Vyriausybės įgaliota mokslinių tyrimų įstaigų
+ir jų veiklos vertinimo institucija pakartotinai nustato, kad privačios
+mokslinių tyrimų įstaigos veikla neatitinka Vyriausybės nustatytų
+kvalifikacinių reikalavimų, ji netenka mokslinių tyrimų įstaigos statuso.
+
+10 straipsnis. Lietuvos valstybinis
+mokslo ir studijų fondas
+1. Lietuvos valstybinis mokslo ir
+studijų fondas yra biudžetinė įstaiga. Jį steigia, jo nuostatus ir valdybą
+tvirtina Vyriausybė.
+2. Lietuvos valstybinis mokslo ir
+studijų fondas, vykdydamas specialiąsias programas, Vyriausybės nustatyta
+tvarka teikia studentams valstybės paskolas, doktorantams bei mokslininkams
+finansinę paramą ir vykdo konkursus moksliniams tyrimams ir eksperimentinei
+plėtrai finansuoti tam tikslui skirtomis valstybės biudžeto lėšomis.
+
+11 straipsnis. Lietuvos mokslo taryba
+1. Lietuvos mokslo taryba yra valstybės
+įstaiga. Ją Vyriausybės teikimu steigia ir jos nuostatus tvirtina Seimas.
+2. Lietuvos mokslo tarybą sudaro
+mokslininkų, ūkio bei verslo interesams atstovaujančių organizacijų ir
+valstybės institucijų atstovai. Lietuvos mokslo taryba yra Seimo ir Vyriausybės
+patarėja mokslo, studijų ir eksperimentinės plėtros politikos klausimais.
+
+12 straipsnis. Lietuvos mokslų
+akademija
+1. Lietuvos mokslų akademija yra
+biudžetinė įstaiga, jungianti žymiausius Lietuvos ir savo veikla su Lietuva susijusius
+užsienio mokslininkus.
+2. Lietuvos mokslų akademija yra
+mokslinis ekspertas mokslo ir studijų, technikos, ūkio, kultūros, socialinės
+raidos, aplinkos apsaugos, sveikatos apsaugos ir kitais klausimais.
+3. Lietuvos mokslų akademija
+veikia pagal savo statutą. Jį priima ir keičia akademijos narių visuotinis
+susirinkimas. Statutą ir jo pakeitimus tvirtina Seimas.
+4. Lietuvos mokslų akademijos
+nariams gali būti mokamos mėnesinės išmokos. Išmokų dydį ir mokėjimo tvarką
+nustato Vyriausybė.
+
+13 straipsnis. Lietuvių katalikų
+mokslo akademija
+Lietuvių katalikų mokslo
+akademija yra visuomeninė organizacija, jungianti katalikiškos orientacijos
+Lietuvos ir užsienio lietuvius mokslininkus. Jos veiklą gali remti valstybė.
+
+14 straipsnis.
+Lietuvos universitetų rektorių konferencija
+1. Lietuvos
+universitetų rektorių konferencija yra visuomeninė organizacija, kurią sudaro
+universitetinių aukštųjų mokyklų rektoriai. Jos veiklą gali remti valstybė.
+2. Lietuvos universitetų rektorių
+konferencija koordinuoja universitetų tarpusavio ryšius, taip pat ryšius su
+valdžios ir valdymo bei savivaldybių institucijomis ir yra ekspertas studijų,
+mokslinių tyrimų ir eksperimentinės plėtros politikos klausimais.
+
+15 straipsnis. Lietuvos mokslo
+institutų direktorių konferencija
+1. Lietuvos mokslo institutų direktorių
+konferencija yra visuomeninė organizacija, kurią sudaro valstybės mokslo
+institutų ir universitetų mokslo institutų direktoriai. Jos veiklą gali remti
+valstybė.
+2. Lietuvos mokslo institutų
+direktorių konferencija koordinuoja institutų tarpusavio ryšius, taip
+pat ryšius su valstybės bei savivaldybių institucijomis ir yra ekspertas
+mokslinių tyrimų ir eksperimentinės plėtros politikos klausimais.
+
+16 straipsnis. Mokslo ir studijų
+įstaigų asociacijos
+1. Mokslo ir studijų įstaigos
+bendriems mokslo ir studijų bei ūkiniams ar socialiniams uždaviniams spręsti
+gali jungtis tarpusavyje arba su kitomis įstaigomis ar įmonėmis nuolatiniais
+arba laikinais asociaciniais ryšiais. Sprendimus dėl asociacijų steigimo ir
+(ar) įstaigos įstojimo į asociaciją priima įstaigų senatai (tarybos).
+Asociacijų tikslai, valdymo organai, jų sudarymo tvarka ir kompetencija,
+asociacijų pabaigos ir pertvarkymo tvarka nustatoma asociacijų įstatuose,
+sudaromuose pagal Asociacijų įstatymą. Asociacijos įstatams ir jų pakeitimams
+turi pritarti įstaigų – asociacijos narių senatai (tarybos).
+2. Mokslo ir studijų įstaigų asociacijos
+registruojamos juridinių asmenų registre Juridinių asmenų registro nuostatų
+nustatyta tvarka. Jos gali būti remiamos valstybės.
+
+17 straipsnis. Mokslo ir technologijų
+parkai
+1. Mokslo ir technologijų parkai (toliau
+– parkai) steigiami įmonėms, veikiančioms taikomųjų mokslinių tyrimų ir
+eksperimentinės plėtros srityje, remti, taip pat mokslo ir studijų įstaigų
+atliekamų mokslinių tyrimų rezultatų komercializavimui bei mokslinių tyrimų ir
+ūkio ryšiams skatinti.
+2. Parkų steigimo, veikimo,
+pabaigos ir pertvarkymo tvarką nustato Civilinis kodeksas ir Viešųjų įstaigų
+įstatymas. Vyriausybė tvirtina pavyzdinius mokslo ir technologijų parkų įstatus.
+Savo veiklai parkai, atitinkantys Vyriausybės nustatytus kriterijus, kai bent
+vienas iš steigėjų yra valstybės ar savivaldybės institucija, gali naudoti
+panaudos pagrindais jiems perduotą valstybės ir savivaldybių turtą. Parkai gali
+vykdyti valstybės institucijų ar įstaigų patvirtintas programas.
+3. Parko ir jo remiamų įmonių tarpusavio
+santykiai ir įsipareigojimai nustatomi sutartyse.
+
+18 straipsnis. Mokslininkų ir tyrėjų
+organizacijos, sąjungos, studentų atstovybės
+1. Mokslininkų ir tyrėjų
+organizacijų steigimą ir veiklą reglamentuoja Visuomeninių organizacijų
+įstatymas.
+2. Lietuvos mokslininkų sąjungos yra
+mokslininkų ir tyrėjų organizacijų asociacijos, veikiančios pagal Asociacijų
+įstatymą. Vyriausybės nustatyta tvarka sąjungos registruojamos juridinių asmenų
+registre.
+3. Studentų atstovybių veiklos pagrindus
+ir funkcijas nustato Aukštojo mokslo įstatymas.
+
+19 straipsnis. Mokslo ir studijų
+institucijų turtas
+1. Mokslo ir studijų institucijų turtą
+sudaro daiktai, pinigai ir vertybiniai popieriai, kitas turtas bei turtinės
+teisės, intelektinės veiklos rezultatai, informacija, veiksmai ir veiksmų
+rezultatai, taip pat kitos turtinės ir neturtinės vertybės. Šį turtą mokslo ir
+studijų institucijos naudoja, valdo ir juo disponuoja įstatymų nustatyta
+tvarka.
+2. Valstybės mokslo ir studijų
+institucijos (išskyrus viešąsias įstaigas) joms perduotu valstybės turtu
+naudojasi neatlygintinai patikėjimo teise.
+3. Turtą, kuris įsigytas iš nebiudžetinių lėšų, gautas
+dovanų, priimtas kaip palikimas ar įgytas kitu teisėtu būdu, mokslo ir studijų
+institucijos valdo, naudoja ir juo disponuoja nuosavybės teise pagal Civilinio
+kodekso normas.
+
+20 straipsnis. Mokslinių tyrimų
+įstaigų statutai ir įstatai
+1. Valstybės mokslinių tyrimų įstaigų
+veiklą reglamentuoja Vyriausybės patvirtinti statutai ar įstatai. Vyriausybė
+gali pavesti patvirtinti valstybės mokslo įstaigos įstatus institucijai, kuri
+jos pavedimu atlieka steigėjo funkcijas.
+2. Mokslinių tyrimų įstaigos statute
+(įstatuose) turi būti nurodyta:
+1) įstaigos pavadinimas;
+2) teisinė forma;
+3) buveinė;
+4) veiklos tikslai;
+5) mokslo darbuotojų ir tyrėjų
+susirinkimo šaukimo tvarka ir kompetencija;
+6) tarybos ir kitų valdymo organų
+sudarymo tvarka ir kompetencija;
+7) darbuotojų teisės, pareigos ir
+atsakomybė;
+8) lėšų šaltiniai, turto ir lėšų
+naudojimo tvarka;
+9) statuto (įstatų) keitimo tvarka;
+10) kiti veiklos klausimai.
+
+21 straipsnis. Mokslinių tyrimų
+įstaigų savivalda ir valdymas
+1. Valstybės
+mokslo institutai ir universitetų mokslo institutai turi savivaldą, apibrėžtą
+šiame ir kituose įstatymuose bei jų statutuose. Institutai turi teisę:
+1) pasirinkti
+mokslinių tyrimų kryptis ir teikti jas Švietimo ir mokslo ministerijai;
+2) nustatyti savo
+struktūrą, vidaus darbo tvarką, darbuotojų skaičių, jų teises ir pareigas, taip
+pat, jeigu Vyriausybė nenustato kitaip, darbuotojų darbo apmokėjimo sąlygas;
+3) statuto
+nustatyta tvarka sudaryti savivaldos organus;
+4) nustatyti
+bendradarbiavimo su Lietuvos Respublikos ir užsienio įmonėmis, įstaigomis ir
+organizacijomis formas;
+5) leisti mokslo
+ir kitą literatūrą, taip pat pasirinkti mokslinius leidinius savo tyrimų
+rezultatams skelbti ir jų skelbimo būdus;
+6) įstatymų
+nustatyta tvarka įgyti kitų teisių ir pareigų.
+2. Aukščiausiasis
+valstybės mokslo instituto savivaldos organas yra taryba. Du trečdalius tarybos
+narių renka instituto mokslininkai ir trečdalį narių deleguoja steigėjas arba
+jo įgaliota institucija. Vyriausybė
+gali nustatyti ir kitokį instituto mokslininkų išrinktų ir steigėjo paskirtų
+tarybos narių santykį, be to, ji gali nustatyti, kad į instituto tarybą
+įtraukiami ir suinteresuotų institucijų, įstaigų bei organizacijų atstovai. Mokslo
+instituto direktorius pagal pareigas yra tarybos narys, bet negali būti jos
+pirmininku.
+3. Valstybės mokslo instituto
+taryba:
+1) nustato
+pagrindines instituto mokslinės veiklos kryptis, tvirtina perspektyvinį
+instituto veiklos planą;
+2) viešo konkurso
+būdu slaptu balsavimu renka instituto direktorių;
+3) tvirtina
+instituto struktūrą ir jos pakeitimus;
+4) tvirtina
+instituto metines veiklos ataskaitas, organizuoja veiklos nuolatinę
+kvalifikacinę analizę ir vertina, kaip institutas vykdo savo tikslus,
+uždavinius ir paskirtį valstybėje;
+5) tvirtina
+mokslininkų rengimą doktorantūroje reglamentuojančius dokumentus ir
+kontroliuoja mokslininkų rengimo kokybę;
+6) nustato
+instituto mokslo darbuotojų kvalifikacinius reikalavimus, jų atestavimo ir
+konkursų į pareigas organizavimo tvarką;
+7) svarsto
+instituto pajamų ir išlaidų sąmatą, jos vykdymo apyskaitą, kitus mokslinę
+veiklą ir vidaus tvarką reglamentuojančius dokumentus;
+8) atlieka kitas
+statute nustatytas funkcijas.
+4. Valstybės
+mokslo instituto tarybos išrinktą direktorių tvirtina švietimo ir mokslo
+ministras.
+5. Valstybės
+mokslo instituto direktorius yra instituto vadovas, veikia instituto vardu ir
+jam atstovauja. Direktorius atlieka statuto ir teisės aktų įstaigos vadovui
+nustatytas funkcijas ir atsako už tai, kad instituto veikla nepažeistų
+įstatymų, statuto ir kitų teisės aktų.
+6. Universiteto
+mokslo instituto valdymą reglamentuoja Aukštojo mokslo įstatymas.
+7. Valstybės
+mokslo įstaigos savivaldos ir valdymo organus, jų formavimo tvarką nustato
+Vyriausybės patvirtinti pavyzdiniai valstybinių mokslo įstaigų įstatai.
+8. Valstybės
+mokslinių tyrimų įstaigos direktorius turi būti mokslininkas. Tas pats asmuo mokslo
+instituto ar universiteto mokslo instituto direktoriaus pareigas gali eiti ne
+ilgiau kaip dvi penkerių metų kadencijas iš eilės.
+9. Privačių mokslinių tyrimų įstaigų
+valdymą reglamentuoja jų įstatai.
+
+22 straipsnis. Mokslinių tyrimų
+įstaigų veiklos priežiūra
+1. Mokslinių tyrimų įstaigos kasmet
+pagal švietimo ir mokslo ministro patvirtintas taisykles pateikia Švietimo ir
+mokslo ministerijai mokslinės ir su ja susijusios kitos veiklos ataskaitą.
+2. Mokslinių tyrimų įstaigos nuolat
+atlieka savo veiklos kvalifikacinę analizę. Ją papildo reguliarus Švietimo ir
+mokslo ministerijos nustatyta tvarka organizuojamas ekspertinis mokslinės
+veiklos vertinimas. Ne rečiau kaip kas penkeri metai atliekama mokslinių tyrimų
+įstaigos atestacija. Jos rezultatai gali būti pagrindas keisti mokslinės
+įstaigos teisinį statusą, ją pabaigti ar pertvarkyti.
+3. Švietimo ir mokslo ministerija savo
+nustatyta tvarka vykdo visų Lietuvos Respublikoje valstybės biudžeto lėšomis
+atliekamų mokslinių tyrimų ir eksperimentinės plėtros darbų stebėseną.
+Ministerijos ir kitos įstaigos privalo teikti Švietimo ir mokslo ministerijai
+informaciją apie tokius jų užsakymu atliekamus darbus.
+
+23 straipsnis.
+Mokslo ir studijų institucijų veiklos finansavimo šaltiniai
+Mokslo ir studijų institucijų veikla
+gali būti finansuojama valstybės biudžeto asignavimais, Lietuvos valstybinio
+mokslo ir studijų fondo bei kitų fondų lėšomis, taip pat kitomis teisėtai
+įgytomis lėšomis. Mokslo ir studijų institucijos taip pat gali vykdyti
+valstybines mokslo bei kitas programas, užsakymus pagal sutartis su Lietuvos
+Respublikos ir užsienio fiziniais bei juridiniais asmenimis, dalyvauti
+tarptautinėse mokslo ar studijų programose.
+
+24 straipsnis. Valstybės lėšos
+mokslui ir studijoms bei eksperimentinei plėtrai
+1. Studijos, moksliniai tyrimai ir
+eksperimentinė plėtra finansuojami valstybės lėšomis. Valstybė pripažįsta
+lituanistikos tyrimų prioritetą.
+2. Seimas kasmet
+nustato asignavimų mokslui ir studijoms bendrą sumą: paprastosioms išlaidoms
+(neišskiriant lėšų darbo užmokesčiui) ir Valstybės investicijų programoje
+numatytus valstybės biudžeto asignavimus nepaprastosioms išlaidoms. Kartu iš
+asignavimų mokslui ir studijoms nurodomi asignavimai kiekvienai valstybės
+aukštajai mokyklai.
+3. Aukštosioms
+mokykloms nepriskirtus biudžeto asignavimus Vyriausybė paskirsto studijų,
+mokslinių tyrimų ir eksperimentinės plėtros programoms, jas vykdančioms
+mokslinių tyrimų įstaigoms, Lietuvos valstybiniam mokslo ir studijų fondui bei
+kitiems tikslams. Mokslo ir studijų infrastruktūros ir jos objektų, ekspertinių
+ir kitų mokslo ir studijų sistemos veiklą aprūpinančių institucijų veikla,
+bendrieji mokslo ir studijų sistemos poreikiai, vykdomų programų
+administravimas finansuojami iš studijų, mokslinių tyrimų ir eksperimentinės
+plėtros programoms skirtų asignavimų.
+4. Mokslinius
+tyrimus ir jų rezultatų pritaikymo ūkinėje veikloje darbus atliekantys ūkio
+subjektai Valstybės pagalbos ūkio subjektams kontrolės įstatymo nustatytomis
+sąlygomis gali gauti valstybės pagalbą. Tokią pagalbą Vyriausybės nustatyta
+tvarka teikia ministerijos arba Lietuvos valstybinis mokslo ir studijų fondas.
+5. Lietuvos ūkio, kultūros, socialinės,
+sveikatos, krašto ir gamtos apsaugos bei kitų sričių programoms reikalingi
+moksliniai tyrimai, eksperimentinė plėtra ir specialistų rengimas finansuojami
+iš tvirtinant šias programas joms numatomų lėšų.
+
+25
+straipsnis. Valstybės biudžeto lėšų skyrimas aukštosioms mokykloms
+Valstybės biudžeto lėšos aukštosioms
+mokykloms skiriamos vadovaujantis Aukštojo mokslo įstatymo nuostatomis.
+
+26 straipsnis. Mokslinių tyrimų
+įstaigų nebiudžetinės lėšos
+Lėšos, kurias valstybės mokslinių tyrimų
+įstaigos gauna vykdydamos sutartinius įsipareigojimus, tarptautines programas
+ar teikdamos paslaugas, yra įstaigų nuosavybė. Vyriausybės nustatyta tvarka jos
+įtraukiamos į apskaitą valstybės biudžete, tačiau įstaigos statutuose
+nurodytiems tikslams ir uždaviniams įgyvendinti valdo ir naudoja šias lėšas bei
+jomis disponuoja savarankiškai.
+
+27 straipsnis. Valstybės biudžeto
+lėšų skyrimas valstybės mokslinių tyrimų įstaigoms
+1. Valstybės biudžeto tiksliniai
+asignavimai skiriami valstybės mokslo institutams ir universitetų mokslo
+institutams (toliau šiame straipsnyje – įstaigoms) jų mokslinių tyrimų ir
+eksperimentinės plėtros programoms įgyvendinti. Įstaigų atsiskaitymo ir
+atskaitomybės už valstybės biudžeto lėšas tvarką nustato Finansų ministerija.
+2. Įstaigai skiriamų valstybės
+biudžeto tikslinių asignavimų dydis yra siejamas su jos veiklos rezultatais ir
+nustatomas pagal Vyriausybės patvirtintą metodiką, kuria remiantis
+apskaičiuojamos šios įstaigos išlaidos:
+1) moksliniams tyrimams ir
+eksperimentinei plėtrai;
+2) doktorantūrai;
+3) įstaigos administravimo, pastatų
+išlaikymo, šildymo ir kitos ūkio išlaidos;
+4) išlaidos, susijusios su objektų,
+įrašytų į nekilnojamųjų kultūros vertybių registrą ir Lietuvos kultūros
+vertybių sąrašus, priežiūra;
+5) kitos Vyriausybės nustatytos išlaidos.
+3. Įstaigai taip pat skiriami valstybės
+biudžeto asignavimai:
+1) valstybės investicijų ir kitoms
+programoms vykdyti;
+2) tarptautiniams mainams plėtoti;
+3) ilgalaikiam turtui (mokslinių tyrimų
+ir eksperimentinės plėtros įrangai, leidybos bei kompiuterių įrangai ir kt.)
+įsigyti ir pastatams atnaujinti.
+4. Valstybės mokslinių tyrimų įstaigų programos
+finansuojamos pagal sutartis su steigėju ar jo funkcijas atliekančia
+institucija.
+
+28 straipsnis. Mokslinių tyrimų
+įstaigų finansinė atskaitomybė
+1. Pajamas ir
+išlaidas mokslinių tyrimų įstaiga tvarko Buhalterinės apskaitos įstatymo
+nustatyta tvarka. Iš valstybės biudžeto gaunamiems tiksliniams asignavimams
+panaudoti sudaroma išlaidų sąmata.
+2. Mokslinių tyrimų įstaiga kasmet (ne
+vėliau kaip kovo mėnesį) viešai skelbia praėjusių metų pajamų ir išlaidų
+ataskaitą.
+3. Mokslinių tyrimų įstaiga išlaidų
+apyskaitas įstatymų nustatyta tvarka pateikia institucijoms, iš kurių gavo
+finansavimą. Valstybės biudžeto lėšų panaudojimo tikslingumą kontroliuoja
+Valstybės kontrolė.
+4. Prireikus Švietimo ir mokslo
+ministerija gali inicijuoti įstaigos finansinės atskaitomybės auditą.
+
+29 straipsnis. Mokslo laipsniai
+1. Lietuvos Respublikoje pripažįstami
+daktaro ir habilituoto daktaro mokslo laipsniai.
+2. Daktaro mokslo laipsnis suteikiamas
+asmenims, įvykdžiusiems doktorantūros reikalavimus ir apgynusiems daktaro
+disertaciją. Doktorantūros nuostatus, reglamentuojančius ir mokslo laipsnio
+teikimo tvarką, tvirtina Vyriausybė. Mokslinių tyrimų įstaigų doktorantai turi
+Aukštojo mokslo įstatymo ir kitų įstatymų nustatytas studentų teises.
+3. Habilitacijos tvarką nustato
+Vyriausybė, atsižvelgdama į Lietuvos mokslo tarybos, Lietuvos universitetų
+rektorių konferencijos, Lietuvos valstybinių mokslo institutų direktorių
+konferencijos ir Aukštojo mokslo tarybos siūlymus.
+
+30 straipsnis. Pedagoginiai vardai
+1. Lietuvos Respublikoje teikiami docento ir
+profesoriaus pedagoginiai vardai.
+2. Atitinkamas pareigas einantiems
+dėstytojams pedagoginius vardus teikia aukštųjų mokyklų senatai Vyriausybės
+nustatyta tvarka.
+
+31 straipsnis. Mokslo laipsnius ir
+pedagoginius vardus patvirtinantys dokumentai
+1. Mokslo laipsnį ir pedagoginį vardą
+patvirtinančių dokumentų formą, jų gamybos, apskaitos, registravimo ir išdavimo
+tvarką nustato Vyriausybė.
+2. Užsienyje įgyti mokslo laipsnių
+diplomai pripažįstami (nostrifikuojami) Vyriausybės nustatyta tvarka, jeigu
+Lietuvos Respublikos tarptautinės sutartys nenustato kitaip.
+
+32 straipsnis. Mokslo ir studijų
+institucijų personalas
+1. Mokslo ir studijų institucijų personalą sudaro
+dėstytojai, mokslo darbuotojai bei kiti tyrėjai, administracijos ir kiti
+tarnautojai.
+2. Dėstytojų ir mokslo darbuotojų pareigas nustato
+Aukštojo mokslo įstatymas.
+
+33 straipsnis. Mokslinių tyrimų
+įstaigų tyrėjai
+1. Minimalius kvalifikacinius tyrėjų pareigybių
+reikalavimus, konkursų į šias pareigas organizavimo, tyrėjų atestavimo tvarką
+nustato Vyriausybė ar jos įgaliota institucija.
+2. Asmuo, norintis dirbti
+mokslinių tyrimų įstaigoje kaip nepagrindinėje darbovietėje, kartu su prašymu
+priimti dirbti tyrėju privalo nurodyti savo pareigas (dirbamą darbą)
+pagrindinėje ir visose nepagrindinėse darbovietėse.
+
+34 straipsnis. Administracijos ir
+kiti tarnautojai
+1. Mokslinių tyrimų įstaigos turi turėti
+administraciją, būtiną jos ir jos padalinių administracinėms funkcijoms
+atlikti, taip pat kitų tarnautojų, reikalingų įstaigos mokslinių tyrimų,
+eksperimentinės plėtros bei ūkinės veiklos uždaviniams įgyvendinti.
+2. Administraciją sudaro
+mokslinių tyrimų įstaigų ir jų padalinių vadovai, vadovų pavaduotojai bei
+įstaigų moksliniai sekretoriai, jei kitaip nenustato įstaigos statutas
+(įstatai).
+3. Kitų (ne administracijos)
+mokslinių tyrimų įstaigos tarnautojų skaičių, jų pareigas ir funkcijas nustato
+pati įstaiga.
+
+35 straipsnis. Skyrimo į pareigas
+mokslinių tyrimų įstaigose tvarka
+1. Į mokslinių tyrimų įstaigų mokslo darbuotojų ir
+kitų tyrėjų pareigas asmenys skiriami viešo konkurso būdu ne ilgesniam kaip
+penkerių metų laikotarpiui.
+2. Prieš du mėnesius iki
+mokslinių tyrimų įstaigos mokslo darbuotojo ar kito tyrėjo darbo sutarties
+termino pabaigos skelbiamas viešas konkursas į šias pareigas. Jame gali
+dalyvauti ir šias pareigas einantis asmuo.
+3. Įstaigos tarybos sprendimu
+gali būti rengiama mokslo darbuotojo ar kito tyrėjo atestacija. Neatestuotas
+asmuo atleidžiamas iš pareigų įstatymų nustatyta tvarka.
+4. Vyresni kaip šešiasdešimt
+penkerių metų mokslo darbuotojai ar kiti tyrėjai gali dirbti mokslinių tyrimų
+įstaigoje, jei įstaigos taryba pritaria, kad su jais būtų sudaroma terminuota
+darbo sutartis ne ilgesniam kaip trejų metų laikotarpiui. Tokia sutartis
+tarybos sprendimu gali būti sudaroma pakartotinai.
+5. Į mokslinių tyrimų įstaigų,
+taip pat jų padalinių vadovų ar jų pavaduotojų pareigas gali būti renkami
+(skiriami) ne vyresni kaip šešiasdešimt penkerių metų asmenys. Vyresniems kaip
+šešiasdešimt penkerių metų asmenims, kurie eina mokslinių tyrimų
+įstaigų, jų padalinių vadovų ar šių vadovų pavaduotojų bei įstaigų mokslinių
+sekretorių pareigas ir kurių kadencija dar nėra pasibaigusi, šio straipsnio 4
+dalies reikalavimai netaikomi iki kadencijos pabaigos.
+6. Mokslinių tyrimų įstaigos direktorius ne ilgesniam
+kaip vienerių metų laikotarpiui gali be konkurso priimti dirbti mokslo
+darbuotojus ar kitus tyrėjus pagal terminuotą darbo sutartį. Šiems asmenims
+taikomi atitinkamoms pareigoms nustatyti reikalavimai. Tolesniam darbui
+įstaigoje toks darbuotojas gali būti priimtas tik viešo konkurso būdu.
+
+36 straipsnis. Asocijuoti
+mokslininkai
+1. Asocijuoto mokslininko
+statusas Lietuvos mokslo ir studijų institucijos senato (tarybos) sprendimu
+gali būti suteikiamas toje institucijoje dirbusiam mokslininkui, palaikančiam
+su ja mokslinius ryšius, bet laikinai (trumpiau negu iki kadencijos pabaigos)
+išvykusiam dirbti į užsienio mokslo ir (ar) studijų įstaigą.
+2. Asocijuotas mokslininkas, grįžęs
+dirbti į valstybės aukštąją mokyklą ar mokslinių tyrimų įstaigą, gali be
+konkurso susigrąžinti ankstesnes pareigas ir jas eiti iki kadencijos pabaigos,
+jeigu tam pritaria aukštosios mokyklos senatas ar mokslinių tyrimų įstaigos
+taryba.
+
+37 straipsnis. Kviestiniai
+dėstytojai, mokslo darbuotojai ir tyrėjai
+1. Mokslo ir studijų įstaiga gali
+ne ilgesniam kaip dvejų metų laikotarpiui pakviesti dėstytojus, mokslo
+darbuotojus ir kitus tyrėjus iš kitų valstybių dirbti pagal terminuotą darbo
+sutartį. Kviestiniams dėstytojams, mokslo darbuotojams ir kitiems tyrėjams
+netaikoma šiame Įstatyme nustatyta skyrimo į pareigas tvarka.
+2. Mokslinių tyrimų įstaiga gali
+pagal sutartis su ūkio subjektais sudaryti galimybes jų tarnautojams atlikti
+įstaigoje mokslinius tyrimus ir (ar) eksperimentinės plėtros darbus.
+
+38 straipsnis. Profesoriai emeritai
+1. Vyresniems kaip šešiasdešimt
+penkerių metų profesoriams ar vyriausiesiems mokslo darbuotojams, turintiems
+profesoriaus pedagoginį vardą, aktyviai dirbusiems mokslinį ir pedagoginį darbą
+universitete, valstybės ar universiteto mokslo institute, už ypatingus
+nuopelnus mokslui ar menui įstaigos senatas (taryba) gali suteikti profesoriaus
+emerito vardą.
+2. Profesoriui emeritui statuto
+nustatyta tvarka sudaromos sąlygos dalyvauti įstaigos mokslinėje ir kitoje
+veikloje. Kiekvieno universiteto profesorių emeritų skaičius nustatomas
+universiteto sutartyje su Švietimo ir mokslo ministerija. Valstybės ar
+universiteto mokslo instituto profesorių emeritų skaičius turi būti suderintas
+su Švietimo ir mokslo ministerija.
+3. Profesoriaus emerito vardas suteikia teisę gauti
+profesoriaus emerito valstybinę mokslininko pensiją.
+
+39 straipsnis. Mokslininkų ir kitų
+tyrėjų teisės ir pareigos
+1. Mokslininkai ir kiti tyrėjai turi
+lygias teises, neatsižvelgiant į jų lytį, rasę, politinius įsitikinimus,
+pažiūras, tikėjimą, kilmę, socialinę padėtį, tautybę ir kalbą, taip pat pilietybę,
+dalyvauti konkursuose į pareigas įstaigose.
+2. Mokslininkai ir kiti tyrėjai turi
+teisę:
+1) dalyvauti konkursuose mokslo
+programoms vykdyti bei mokslo ir studijų fondų paramai gauti, disponuoti
+skirtomis lėšomis;
+2) dalyvauti konkursuose stažuotėms Lietuvos
+Respublikoje ir užsienyje;
+3) gauti iš valstybės institucijų
+moksliniam darbui reikalingą informaciją. Jeigu tokia informacija yra valstybės
+ar tarnybos paslaptis, ji teikiama ir naudojama teisės aktų nustatyta tvarka;
+4) dalyvauti priimant sprendimus dėl
+savo įstaigos statuto (įstatų) turinio ir veiklos plano;
+5) dalyvauti įvairiose profesinėse
+sąjungose bei visuomeninėse organizacijose, tarp jų ir esančiose užsienyje.
+3. Mokslininkai, be šio straipsnio 2
+dalyje išvardytų teisių, taip pat turi teisę:
+1) dirbti savarankiškai arba jungtis į
+kūrybines grupes;
+2) savarankiškai skelbti savo mokslinius
+darbus.
+4. Mokslininkams ir kitiems tyrėjams
+garantuojama:
+1) kūrybos ir intelektualaus darbo
+autorinės teisės, nustatytos Lietuvos Respublikos įstatymuose bei tarptautinėse
+sutartyse;
+2) nepriklausomybė nuo ideologijos ir
+politinių institucijų;
+3) apsauga nuo varžymų ir sankcijų už
+savo tyrimų rezultatų bei įsitikinimų skelbimą, išskyrus atvejus, kai skelbiama
+informacija yra valstybės ar tarnybos paslaptis.
+5. Mokslininkai ir kiti tyrėjai
+privalo:
+1) laikytis mokslinės ir profesinės
+etikos normų;
+2) vykdyti savo įstaigos statute (įstatuose)
+nustatytas pareigas bei funkcijas.
+
+LIETUVOS
+RESPUBLIKOS
+AUKŠČIAUSIOSIOS
+TARYBOS
+PIRMININKAS
+                                                               VYTAUTAS LANDSBERGIS
+
+Vilnius,
+1991 m. vasario 12 d.
+Nr. I-1052
+
+_________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-945](../../pakeitimai/2002/IX-945.md), 2002-06-11, Žin., 2002, Nr. 68-2758 (2002-07-03)
+MOKSLO IR STUDIJŲ ĮSTATYMO PAKEITIMO ĮSTATYMAS
+Šis Įstatymas, išskyrus 2 straipsnį, įsigalioja nuo
+2002 m. spalio 1 d.
+Nauja įstatymo redakcija
+
+*** Pabaiga ***
+
+Redagavo: Aušrinė Trapinskienė (2002-07-04)
+                  autrap@lrs.lt
