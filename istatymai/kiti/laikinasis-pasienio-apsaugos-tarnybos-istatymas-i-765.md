@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Lietuvos aidas 1990, Nr. 124-0; Žin. 1990, Nr.34-821, i. k. 0901010ISTA000I-765
+
 LIETUVOS RESPUBLIKOS
 LAIKINASIS PASIENIO APSAUGOS TARNYBOS
 ĮSTATYMAS
@@ -50,7 +52,10 @@ Pasienio apsaugos tarnybon priimti asmenys (išskyrus atliekančius krašto apsa
 
 11 straipsnis. Pasienio apsaugos tarnyba bendradarbiauja su Lietuvos Respublikos prokuratūra, vidaus reikalų ir valstybės saugumo tarnybomis, muitine, kaimyninių valstybių pasienio tarnybomis.
 Lietuvos Respublikos vidaus reikalų ir valstybės saugumo tarnybos, muitinė, jų teritoriniai padaliniai, miestų ir rajonų savivaldybės, įmonės ir organizacijos privalo perduoti pasienio apsaugos tarnybos padaliniams informaciją, susijusią su pasienio apsauga.
-Visų žinybų veikla pasienio ruože ir pasienio apsaugos tarnybos patalpose turi būti suderinta su Pasienio apsaugos tarnybos užkardos viršininku.
+Pasienio ruože leidžiama kitų žinybų veikla, jeigu ši tiesiogiai netrukdo valstybės sienų apsaugai. Visų žinybų veikla Pasienio apsaugos tarnybos patalpose turi būti suderinta su Pasienio apsaugos tarnybos užkardos viršininku.
+Pasienio apsaugos tarnybai draudžiama užsiimti ūkine-komercine veikla.
+Straipsnio pakeitimai:
+[Nr. I-2017](../../pakeitimai/1991/I-2017.md), 1991-11-21, Lietuvos aidas, 1991, Nr. 237-0 (1991-11-27); Žin., 1991, Nr. 34-932 (1991-12-10), i. k. 0911010ISTA00I-2017
 
 III. PAREIGŪNŲ KOMPETENCIJA IR VEIKLOS GARANTIJOS
 
@@ -101,3 +106,10 @@ AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                          V
 
 Vilnius, 1990 m. lapkričio 8 d.
 Nr. I-765
+
+Pakeitimai:
+
+1.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-2017](../../pakeitimai/1991/I-2017.md), 1991-11-21, Lietuvos aidas, 1991, Nr. 237-0 (1991-11-27); Žin., 1991, Nr. 34-932 (1991-12-10), i. k. 0911010ISTA00I-2017
+Dėl Lietuvos Respublikos laikinojo pasienio apsaugos tarnybos įstatymo 11 straipsnio pakeitimo ir papildymo
