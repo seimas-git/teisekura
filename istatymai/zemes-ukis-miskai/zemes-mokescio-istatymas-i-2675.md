@@ -89,14 +89,17 @@ Straipsnio dalies pakeitimai:
 
 12 straipsnis.
 
-Nustatytu laiku neapmokestinti mokėtojai apmokestinami ne daugiau kaip už dvejus praėjusius metus. Neteisingą apmokestinimą patikslinti ir mokestį grąžinti arba išieškoti leidžiama taip pat ne daugiau kaip už dvejus praėjusius metus.
+Laiku neapmokestinti mokėtojai apmokestinami, mokestis išieškomas, grąžinamas bei patikslinamas Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. I-1312](../../pakeitimai/1996/I-1312.md), 1996-04-30, Žin., 1996, Nr. 46-1107 (1996-05-17), i. k. 0961010ISTA00I-1312
 
 13 straipsnis.
 
-Mokesčio laiku nesumokėjus, už kiekvieną pavėluotą dieną imama 0,1 procento delspinigių.
+Mokesčio laiku nesumokėjus, imami delspinigiai Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
 
-Straipsnio dalies pakeitimai:
-[Nr. I-843](../../pakeitimai/1995/I-843.md), 1995-04-06, Žin., 1995, Nr. 31-703 (1995-04-12), i. k. 0951010ISTA000I-843
+Straipsnio pakeitimai:
+[Nr. I-1312](../../pakeitimai/1996/I-1312.md), 1996-04-30, Žin., 1996, Nr. 46-1107 (1996-05-17), i. k. 0961010ISTA00I-1312
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                        VYTAUTAS LANDSBERGIS
@@ -120,3 +123,8 @@ Dėl Lietuvos Respublikos žemės mokesčio įstatymo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-992](../../pakeitimai/1995/I-992.md), 1995-07-03, Žin., 1995, Nr. 59-1468 (1995-07-19), i. k. 0951010ISTA000I-992
 Dėl Lietuvos Respublikos žemės mokesčio įstatymo papildymo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1312](../../pakeitimai/1996/I-1312.md), 1996-04-30, Žin., 1996, Nr. 46-1107 (1996-05-17), i. k. 0961010ISTA00I-1312
+Lietuvos Respublikos žemės mokesčio įstatymo 12 ir 13 straipsnių pakeitimo įstatymas
