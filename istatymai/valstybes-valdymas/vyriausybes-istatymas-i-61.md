@@ -128,13 +128,14 @@ Straipsnio dalies pakeitimai:
 
 9 straipsnis. Nepasitikėjimas Lietuvos Respublikos Vyriausybe
 
-Lietuvos Respublikos Aukščiausioji Taryba gali pareikšti nepasitikėjimą Lietuvos Respublikos Vyriausybe arba Lietuvos Respublikos ministru.
+Lietuvos Respublikos Aukščiausioji Taryba gali pareikšti nepasitikėjimą Lietuvos Respublikos Vyriausybe arba jos nariu.
 
-Sprendimas dėl nepasitikėjimo Lietuvos Respublikos Vyriausybe arba Lietuvos Respublikos ministru priimamas , jeigu už tokį sprendimą slaptu balsavimu balsavo du trečdaliai bendro deputatų skaičiaus.
+Sprendimas dėl nepasitikėjimo Vyriausybe ar paskiru jos nariu priimamas slaptu balsavimu daugiau kaip pusės bendro Aukščiausiosios Tarybos deputatų skaičiaus balsų dauguma.
 
-Pareiškus nepasitikėjimą Lietuvos Respublikos Vyriausybe arba Lietuvos Respublikos ministru, visa Vyriausybė arba tas ministras privalo atsistatydinti. Lietuvos Respublikos Vyriausybė arba Lietuvos Respublikos ministras Aukščiausiosios Tarybos pavedimu vykdo savo pareigas, kol bus sudaryta nauja Vyriausybė arba paskirtas naujas ministras.
-Straipsnio dalies pakeitimai:
-[Nr. I-693](../../pakeitimai/1990/I-693--vyriausybes-istatymas-i-61.md), 1990-10-23, Lietuvos aidas, 1990, Nr. 111-0 (1990-10-26); Žin., 1990, Nr. 31-753 (1990-11-10), i. k. 0901010ISTA000I-693
+Pareiškus nepasitikėjimą Lietuvos Respublikos Vyriausybe arba jos nariu, visa Vyriausybė ar tas Vyriausybės narys privalo atsistatydinti. Lietuvos Respublikos Vyriausybė arba jos narys Aukščiausiosios Tarybos pavedimu vykdo savo pareigas, kol bus sudaryta nauja Vyriausybė arba paskirtas naujas jos narys.
+
+Straipsnio pakeitimai:
+[Nr. I-922](../../pakeitimai/1991/I-922--vyriausybes-istatymas-i-61.md), 1991-01-09, Lietuvos aidas, 1991, Nr. 7-0 (1991-01-11); Žin., 1991, Nr. 2-45 (1991-01-20), i. k. 0911010ISTA000I-922
 
 10 straipsnis. Lietuvos Respublikos Vyriausybės dalyvavimas Lietuvos Respublikos Aukščiausiosios Tarybos darbe
 
@@ -400,3 +401,8 @@ Dėl Lietuvos Respublikos Vyriausybės įstatymo pakeitimo
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-693](../../pakeitimai/1990/I-693--vyriausybes-istatymas-i-61.md), 1990-10-23, Lietuvos aidas, 1990, Nr. 111-0 (1990-10-26); Žin., 1990, Nr. 31-753 (1990-11-10), i. k. 0901010ISTA000I-693
 Dėl Lietuvos Respublikos Vyriausybės įstatymo kai kurių straipsnių pakeitimo
+
+5.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-922](../../pakeitimai/1991/I-922--vyriausybes-istatymas-i-61.md), 1991-01-09, Lietuvos aidas, 1991, Nr. 7-0 (1991-01-11); Žin., 1991, Nr. 2-45 (1991-01-20), i. k. 0911010ISTA000I-922
+Dėl Lietuvos Respublikos Vyriausybės įstatymo 9 straipsnio pakeitimo
