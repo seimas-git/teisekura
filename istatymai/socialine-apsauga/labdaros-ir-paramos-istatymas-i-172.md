@@ -1,5 +1,8 @@
 Įstatymas paskelbtas: Žin. 1993, Nr. 21-506, i. k. 0931010ISTA000I-172
 
+Nauja redakcija nuo 2001-01-01:
+[Nr. VIII-1811](../../pakeitimai/2000/VIII-1811.md), 2000-07-11, Žin. 2000, Nr. 61-1818 (2000-07-26), i. k. 1001010ISTAIII-1811
+
 LIETUVOS RESPUBLIKOS
 LABDAROS IR PARAMOS
 Į S T A T Y M A S
@@ -226,3 +229,8 @@ Lietuvos Respublikos labdaros ir paramos įstatymo 2 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-627](../../pakeitimai/1998/VIII-627.md), 1998-02-17, Žin., 1998, Nr. 25-630 (1998-03-13), i. k. 0981010ISTAVIII-627
 Lietuvos Respublikos labdaros ir paramos įstatymo 10 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1811](../../pakeitimai/2000/VIII-1811.md), 2000-07-11, Žin., 2000, Nr. 61-1818 (2000-07-26), i. k. 1001010ISTAIII-1811
+Lietuvos Respublikos labdaros ir paramos įstatymo pakeitimo įstatymas
