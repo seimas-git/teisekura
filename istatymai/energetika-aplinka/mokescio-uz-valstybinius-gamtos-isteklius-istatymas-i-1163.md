@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 67-0; Žin. 1991, Nr.11-274, i. k. 0911010ISTA00I-1163
+
 LIETUVOS RESPUBLIKOS
 MOKESČIŲ UŽ VALSTYBINIUS GAMTOS IŠTEKLIUS
 Į S T A T Y M A S
@@ -25,14 +27,19 @@ IV. Mokesčio mokėjimo tvarka ir kontrolė
 
 6 straipsnis. Mokesčiai mokami avansu lygiomis metinių mokesčių sumos, kuri apskaičiuojama pagal numatomų sunaudoti išteklių kiekį, dalimis kas ketvirtį iki kito ketvirčio pirmo mėnesio 15 dienos. Metų gale mokesčių suma perskaičiuojama pagal faktiškai išgautų išteklių kiekį, ir iki vasario 1 dienos metiniai apskaičiavimai pateikiami valstybinei mokesčių inspekcijai.
 
-7 straipsnis. Aplinkos apsaugos departamentas kontroliuoja mokesčių apskaičiavimo teisingumą. Už nuslėptą išteklių kiekį mokamas mokestis ir taikoma dešimteriopo tarifo dydžio ekonominė sankcija.
+7 straipsnis. Aplinkos apsaugos ministerija kontroliuoja mokesčių apskaičiavimo teisingumą. Už nuslėptą išteklių kiekį mokamas mokestis ir taikoma dešimteriopo tarifo dydžio bauda.
+Straipsnio pakeitimai:
+[Nr. I-1313](../../pakeitimai/1996/I-1313.md), 1996-04-30, Žin., 1996, Nr. 46-1108 (1996-05-17), i. k. 0961010ISTA00I-1313
 
 8 straipsnis. Juridiniams ir fiziniams asmenims, nustatyta tvarka nevykdantiems valstybinių gamtos išteklių apskaitos, naudojamų valstybinių gamtos išteklių kiekiai nustatomi pagal valstybinės aplinkos apsaugos kontrolės duomenis.
 
-9 straipsnis. Laiku neapmokestinti mokėtojai apmokestinami ne daugiau kaip už dvejus praėjusius metus. Neteisingo apmokestinimo patikslinimas ir mokesčio grąžinimas arba išieškojimas taip pat leidžiamas ne daugiau kaip už dvejus metus.
+9 straipsnis. Laiku neapmokestinti mokėtojai apmokestinami, mokestis išieškomas, grąžinamas bei patikslinamas Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. I-1313](../../pakeitimai/1996/I-1313.md), 1996-04-30, Žin., 1996, Nr. 46-1108 (1996-05-17), i. k. 0961010ISTA00I-1313
 
-10 straipsnis.
-Mokesčių laiku nesumokėjus, už kiekvieną pavėluotą dieną imami 0,5 procento delspinigiai.
+10 straipsnis. Mokesčio laiku nesumokėjus, imami delspinigiai Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. I-1313](../../pakeitimai/1996/I-1313.md), 1996-04-30, Žin., 1996, Nr. 46-1108 (1996-05-17), i. k. 0961010ISTA00I-1313
 
 11 straipsnis. Mokestis už valstybinius gamtos išteklius įskaitomas į gamybos kaštus ir mokamas į valstybės biudžetą.
 Lėšos už ekonomines sankcijas išieškomos iš mokėtojui liekančio pelno į Valstybinį gamtos apsaugos fondą.
@@ -43,3 +50,10 @@ PIRMININKAS                                                                     
 
 Vilnius, 1991 m. kovo 21 d.
 Nr. I-1163
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1313](../../pakeitimai/1996/I-1313.md), 1996-04-30, Žin., 1996, Nr. 46-1108 (1996-05-17), i. k. 0961010ISTA00I-1313
+Lietuvos Respublikos mokesčių už valstybinius gamtos išteklius įstatymo 7, 9, 10 straipsnių pakeitimo įstatymas
