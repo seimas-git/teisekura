@@ -1,7 +1,7 @@
-Redaguota: 1995 12 30
+Redaguota: 1996 01 26
 
-    Redaguota: 1995
-12 30
+    Redaguota: 1996
+01 26
      Pakeitimai:
 
 1.Lietuvos
@@ -248,11 +248,23 @@ RESPUBLIKOS ĮMONIŲ ĮSTATYMO
 12 IR 14 STRAIPSNIŲ
 PAKEITIMO
 
+28.Lietuvos
+Respublikos 1995 12 21
+įstatymas Nr.1-1156
+Žin., 19956, Nr.
+1-195
+DĖL LIETUVOS
+RESPUBLIKOS ADMINISTRACINIŲ TEISĖS
+PAŽEIDIMŲ KODEKSO,
+ĮMONIŲ ĮSTATYMO IR
+ALKOHOLIO KONTROLĖS
+ĮSTATYMO PAKEITIMO
+
  *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
 
-    Į M O N I Ų
+Į M O N I Ų
 
 ĮSTATYMAS
 
@@ -295,11 +307,12 @@ kaip darbdaviai su kitais asmenimis, išskyrus
 straipsnio antrosios dalies nuostatą, kuri taikoma
 ir ne pelno įmonėms.
 
-Pakeitimai:
+  Pakeitimai:
 1.Lietuvos
 Respublikos 1995 07 05
-įstatymas Nr.1-1015
-Žin., 1995, Nr.
+  įstatymas
+Nr.1-1015
+  Žin., 1995, Nr.
 60-1503
 
      2
@@ -323,8 +336,8 @@ straipsnis.Įmonininkas
 
      Įmonininkas
 yra   fizinis  arba juridinis  asmuo, taip pat į
-bendrovę    (bendriją)
-susijungę  keli  fiziniai  ar  juridiniai
+bendrovę
+(bendriją)  susijungę  keli  fiziniai  ar  juridiniai
 asmenys, kurie
 nuosavybės  teise valdo,  naudoja ir  disponuoja
 įmonės turtu,
@@ -342,8 +355,8 @@ išnuomojama,  tai  nuomos  sutarties  galiojimo
 laikotarpiui
 įmonininko teises turi nuomininkas.
 
-     4
-straipsnis.Įmonės valdymas
+     4 straipsnis.Įmonės
+valdymas
 
      Įmonės
 valdymo   organų  sistemą,  jų  sudarymo  tvarką  ir
@@ -352,18 +365,19 @@ nustato    atitinkamos   rūšies    įmonių   veiklą
 reglamentuojantis
 įstatymas,   įmonės  įstatai  ir  kiti  įmonės
 steigimo dokumentai.
-   Valstybės ar
-savivaldybės kapitalui įmonių valdymo organuose
+   Valstybės ar  savivaldybės
+kapitalui įmonių valdymo organuose
 gali atstovauti
 valstybės ar  savivaldybės valdininkai  Lietuvos
 Respublikos
 Vyriausybės nustatyta tvarka.
 
-Pakeitimai:
+  Pakeitimai:
 1.Lietuvos
 Respublikos 1995 07 05
-įstatymas Nr.1-1015
-Žin., 1995, Nr.
+  įstatymas
+Nr.1-1015
+  Žin., 1995, Nr.
 60-1503
 
      5
@@ -397,8 +411,8 @@ straipsnis.Įmonių rūšys ir įmonių junginiai
 
      Lietuvos
 Respublikoje gali veikti šios įmonės:
-     1)
-individualios (personalinės);
+     1) individualios
+(personalinės);
      2) tikrosios
 ūkinės bendrijos;
      3) komanditinės
@@ -474,7 +488,7 @@ reglamentuoja  ir Lietuvos Respublikos civilinis
 kodeksas bei kiti
 įstatymai.
 
-     Pakeitimai:
+       Pakeitimai:
      1.1-529;
 1994.07.05.
        Žin., 1994,
@@ -515,10 +529,9 @@ bendrosios
 jungtinės  veiklos sutartis,  kuria steigiama  tikroji
 ūkinė bendrija.
 
-     9 straipsnis.Komanditinė
-(pasitikėjimo) ūkinė
-
-bendrija
+     9
+straipsnis.Komanditinė (pasitikėjimo) ūkinė
+                  bendrija
 
      Komanditinę
 (pasitikėjimo)  ūkinę  bendriją  sudaro  bendros
@@ -568,7 +581,7 @@ komanditinė (pasitikėjimo) ūkinė bendrija.
 
    10 straipsnis.
 Akcinė bendrovė, uždaroji akcinė bendrovė
-                    ir
+                  ir
 investicinė bendrovė
 
    Akcinė
@@ -619,8 +632,8 @@ Nr.1-1015
     Žin., 1995, Nr.
 60-1503
 
-     11
-straipsnis.Valstybinė įmonė
+     11 straipsnis.Valstybinė
+įmonė
 
      Valstybinė
 įmonė  valstybinės  nuosavybės  teise  priklauso
@@ -659,13 +672,19 @@ steigimo  sutartimi  ar  kitais įmonės  steigimo
 dokumentais arba
 kitaip neuždrausta įstatymo nustatyta tvarka.
      Lietuvos
-Respublikoje  draudžiama steigti  ir laikyti lošimo
+Respublikoje  draudžiama  steigti ir laikyti lošimo
 namus,
-organizuoti   azartinius   lošimus   taip   pat   teikti
+organizuoti   azartinius   lošimus.   Leidžiama   teikti
 poligrafijos
-paslaugas,   neįregistravus  šio   veiklos  Spaudos
-kontrolės valdyboje
-prie Teisingumo ministerijos.
+paslaugas,  leisti laikraščius,  žurnalus, knygas ir
+kitus  spaudinius,  steigti
+radijo,  televizijos  stotis,  kino,
+garso, vaizdo
+studijas, informacijos  agentūras tik įregistravus
+šią  veiklą
+Visuomenės  informavimo  priemonių  valdyboje  prie
+Teisingumo
+ministerijos.
      Šio  įstatymo
 6  straipsnyje   nurodytoms  įmonėms  ir  jų
 junginiams
@@ -683,14 +702,14 @@ neleidžiama  tais  atvejais, kai atskirų įmonių
 rūšių įstatymai
 draudžia išleisti kredito vertybinius popierius -
 obligacijas.
-
-Komercinės-ūkinės veiklos sritis, kuriose draudžiama užsienio
+    Komercinės-ūkinės
+veiklos sritis, kuriose draudžiama užsienio
 kilmės   kapitalo
 investicija,   nustato   Užsienio   kapitalo
 investicijų Lietuvos
 Respublikoje įstatymas.
 
-    Pakeitimai:
+       Pakeitimai:
     1. 1-367,
 priimtas 94.01.11,
        Žin., 1994,
@@ -715,6 +734,12 @@ Respublikos 1995 12 20
 Nr.1-1146
        Žin., 1995,
 Nr. 107(priedas)-2395
+    6. Lietuvos
+Respublikos 1995 12 21
+       įstatymas
+Nr.1-1156
+       Žin., 19956,
+Nr. 1-195
 
    13 straipsnis.
 Licencijų išdavimas
@@ -729,8 +754,8 @@ gelmių (geologinius) tyrimus;
 gelmių išteklius ir ertmes;
    3)  taisyti
 sportinius  ir   medžioklinius  graižtvinius  ir
-lygiavamzdžius  šautuvus,
-pneumatinius   šautuvus,   pistoletus
+lygiavamzdžius
+šautuvus,   pneumatinius   šautuvus,   pistoletus
 (revolverius),
 kovinius  ginklus  bei  pistoletus  (revolverius)
 savigynai,
@@ -739,8 +764,8 @@ arbaletus;
 farmacine veikla;
    5) auginti  ir
 realizuoti  kultūras, kuriose  yra  narkotinių,
-psichotropinių, stipriai
-veikiančių ir nuodingųjų medžiagų;
+psichotropinių,
+stipriai veikiančių ir nuodingųjų medžiagų;
    6) gaminti
 alkoholio produktus;
    7) užsiimti  ir
@@ -815,15 +840,16 @@ ir tiesti valstybės kelius;
 importuoti į Lietuvos Respubliką, eksportuoti iš
 Lietuvos
 Respublikos  narkotines,  psichotropines,  ne  vaistinės
-paskirties  stipriai
-veikiančias  ir   nuodingąsias  medžiagas,
+paskirties
+stipriai   veikiančias  ir   nuodingąsias  medžiagas,
 užsiimti jų
 didmenine ir mažmenine prekyba Lietuvos Respublikoje;
    25) importuoti  į
 Lietuvos  Respubliką  specialios  paskirties
 maisto produktus ir
 maisto priedus, užsiimti jų didmenine prekyba
-Lietuvos Respublikoje;
+Lietuvos
+Respublikoje;
    26) gaminti
 antspaudus, spaudus, medžioklinius peilius;
    27) steigti tirus
@@ -842,8 +868,7 @@ saugojimu ir
 laidojimu;
    30) užsiimti
 ūkine-komercine veikla, susijusia su tauriaisiais
-metalais ir
-brangakmeniais;
+metalais ir brangakmeniais;
    31)  užsiimti
 tarpininkavimo  veikla   viešojoje  vertybinių
 popierių apyvartoje;
@@ -851,8 +876,8 @@ popierių apyvartoje;
 vertybinių popierių biržų veikla;
    33)  užsiimti
 investavimu  ir  reinvestavimu  į  vertybinius
-popierius  bei   prekyba
-jais,   kaip  pagrindine   veikla,  bei
+popierius  bei
+prekyba  jais,   kaip  pagrindine   veikla,  bei
 investicinių
 bendrovių  turto  valdymu,  jei  ko  kita  nenustato
 įstatymai;
@@ -918,8 +943,8 @@ pardavinėti ginklus, sprogmenis, šaudmenis;
 vertybinius  popierius,  piniginius  ženklus  ir
 monetas, pašto
 ženklus;
-   3) užsiimti radioktyviųjų,
-branduolinių medžiagų ar jų atliekų
+   3) užsiimti
+radioktyviųjų, branduolinių medžiagų ar jų atliekų
 pervežimu,
 naudojimu  ar  kita  susijusia  su  tomis  medžiagomis
 veikla.
@@ -945,8 +970,8 @@ kontrolės įstatymas
 nenustato kitaip;
    2) gydyti
 ligonius, sergančius  užkrečiamomis ligomis, kurios
-yra nurodytos
-Sveikatos apsaugos ministerijos nustatytame sąraše;
+yra nurodytos Sveikatos
+apsaugos ministerijos nustatytame sąraše;
    3) gydyti
 gyvulius, sergančius ypač pavojingomis ligomis;
    4) surinkti  ir
@@ -979,8 +1004,8 @@ draudžiama:
 geležinkelius, jūros  uostus,  aerouostus  ir
 valstybinius
 automobilių kelius pagal jų funkcinę paskirtį;
-   2)    eksploatuoti
-valstybinės    reikšmės    dujotiekius,
+   2)
+eksploatuoti     valstybinės    reikšmės    dujotiekius,
 naftotiekius, ryšių
 linijas, elektros perdavimo linijas, šilumos
 tinklus ir
@@ -1036,8 +1061,8 @@ licencijuojamos
 veiklos  sąlygų laikymosi priežiūrą atlieka, taip
 pat licencijų
 galiojimą sustabdo ir panaikina ministerijos (prie
-ministerijų  esantys
-departamentai,  inspekcijos,  tarnybos)  ar
+ministerijų
+esantys  departamentai,  inspekcijos,  tarnybos)  ar
 Vyriausybės
 įstaigos.
    Licencija
@@ -1062,7 +1087,7 @@ panaikinimą
 "Valstybės   žiniose"  skelbia   licenciją  išdavusi
 institucija.
 
-    Pakeitimai:
+        Pakeitimai:
      1.
 1-448;1990.07.31;
         Žin., 1990,
@@ -1083,8 +1108,8 @@ Nr.20-590
 1-3016;1992.10.29;
         Žin., 1992,
 Nr.33-1009
-     6.
-1-46;1993.01.14;
+     6. 1-46;1993.01.14;
+
         Žin., 1993,
 Nr.4-75
      7.
@@ -1099,8 +1124,8 @@ Nr. 8-119 (94.01.28);
 priimtas 94.02.15,
         Žin., 1994,
 Nr.14-232;
-     10.1-432,
-priimtas 94.04.12,
+     10.1-432, priimtas
+94.04.12,
         Žin., 1994,
 Nr.30-533;
      11.1-529;
@@ -1157,8 +1182,8 @@ tvarkyti įmonių
 reikalų ar administraciniais metodais  reguliuoti
 jų  ūkinę  veiklą,
 išskyrus  Lietuvos  Respublikos  valstybės  ir
-savivaldybės
-įmonių  bei  Akcinių  bendrovių  įstatymų numatytus
+savivaldybės  įmonių
+bei  Akcinių  bendrovių  įstatymų numatytus
 atvejus,  kai  šie
 organai  yra  valstybės  įmonių  steigėjai ar
 specialios
@@ -1173,8 +1198,8 @@ likvidatorius.
      Visos įmonės
 turi vienodas teisines-ekonomines ūkininkavimo
 sąlygas.
-     Lietuvos  Respublikos
-Aukščiausiosios   Tarybos   nutarimu
+     Lietuvos
+Respublikos   Aukščiausiosios   Tarybos   nutarimu
 paskelbus
 ypatingąją  padėtį ar  tam tikrą  teritoriją - nelaimės
 rajonu, įmonės
@@ -1205,8 +1230,8 @@ straipsnis.Įmonių veiklos kontrolė
 
      Įmonė
 privaloma  tvarka veda  apskaitą, apie  kurią    pagal
-Lietuvos     Respublikos
-įstatymus   valstybės  organams  teikia
+Lietuvos
+Respublikos  įstatymus   valstybės  organams  teikia
 informaciją
 įmonių   apmokestinimo  ir   buhalterinės-finansinės
 apskaitos
@@ -1233,8 +1258,8 @@ straipsnis.Atsakomybė už įmonių įstatymų pažeidimus
 
      Už šio  ar
 kitų  įstatymų, reguliuojančių įmonių steigimą ar
-jų   veiklą,    pažeidimą
-įmonės    (įmonininkai)   ir   įmonių
+jų   veiklą,
+pažeidimą   įmonės    (įmonininkai)   ir   įmonių
 administracijos
 pareigūnai   įstatymų nustatyta  tvarka gali būti
 traukiami teisinėn
@@ -1245,8 +1270,8 @@ IV skirsnis
            ĮMONIŲ
 STEIGIMAS IR JŲ VEIKLOS NUTRAUKIMAS
 
-   17 straipsnis.
-Įmonės steigėjas
+   17 straipsnis. Įmonės
+steigėjas
 
    Įmonės
 steigėjais   gali  būti  Lietuvos  valstybė,  Lietuvos
@@ -1256,11 +1281,12 @@ pat  Lietuvos
 Respublikos  ir  užsienio  valstybių  fiziniai  ir
 juridiniai asmenys.
 
-Pakeitimai:
+  Pakeitimai:
 1.Lietuvos
 Respublikos 1995 07 05
-įstatymas Nr.1-1015
-Žin., 1995, Nr.
+  įstatymas
+Nr.1-1015
+  Žin., 1995, Nr.
 60-1503
 
      18
@@ -1280,45 +1306,50 @@ steigimo  dokumentai  yra  įmonės  įstatai,  leidimas
 užsiimti    tam  tikros   rūšies  ūkine   veikla ir
 kvalifikacijos
 atestatas, žemės sklypo suteikimo aktas, jei pagal
-šį  ar   kitus  įstatymus
-tokie   dokumentai   reikalingi,   ir
+šį  ar   kitus
+įstatymus   tokie   dokumentai   reikalingi,   ir
 savivaldybės
 leidimas užsiimti ūkine veikla, jei jos teritorijoje
 numatoma   steigti
 įmonę  Lietuvos  Valstybės biudžeto lėšomis.
 Atskirų rūšių
 įmonių steigimo  dokumentai taip pat yra ir įmonės
-steigimo,  bendrosios
-jungtinės  veiklos  ar  nuomos  sutartis.
+steigimo,
+bendrosios   jungtinės  veiklos  ar  nuomos  sutartis.
 Įmonės,
 užsiimančios   ūkine-gamybine   veikla   arba
 eksploatuojančios
 gamtos   išteklius,  privalo   turėti   gamtos
 išteklių naudojimo
 leidimą.
-    Įmonės,
-teikiančios   poligrafijos
-paslaugas,
-privalo   turėti  registracijos   Spaudos   kontrolės
-valdyboje  prie
-Teisingumo  ministerijos  dokumentus.  Atskirais
-įstatymais  gali
-būti  nustatomi   ir  kiti   įmonės   steigimo
-dokumentai.Įmonės,
-užsiimančios
-Lietuvos  Respublikos  Vyriausybės  nustatytų  rūšių
-komercine-ūkine  ar
-kitokia  veikla,  taip  pat  privalo  turėti
-Valstybinės higienos
-inspekcijos išduotą leidimą - higienos pasą.
-Šio leidimo išdavimo
-tvarką ir sąlygas nustato Sveikatos apsaugos
-ministerija. Jeigu
-įmonės, užsiimančios  komercine-ūkine veikla,
-kuriai reikalingas
-toks leidimas,  neturi  leidimo,  jos  atsako
-pagal Lietuvos
-Respublikos įstatymus.
+      Įmonės,
+teikiančios  poligrafijos  paslaugas,  leidžiančios
+laikraščius,
+žurnalus,knygas ir  kitus  spaudinius,  steigiančios
+radijo,
+televizijos  stotis,  kino,   garso,  vaizdo   studijas,
+informacijos
+agentūras, privalo  turėti registracijos  Visuomenės
+informavimo
+priemonių  valdyboje  prie  Teisingumo  ministerijos
+dokumentus.
+Atskirais įstatymais gali  būti  nustatomi   ir  kiti
+įmonės   steigimo
+dokumentai.  Įmonės,   užsiimančios  Lietuvos
+Respublikos
+Vyriausybės  nustatytų  rūšių  komercine - ūkine  ar
+kitokia  veikla,
+taip  pat  privalo  turėti Valstybinės higienos
+inspekcijos išduotą
+leidimą - higienos pasą. Šio leidimo išdavimo
+tvarką ir sąlygas
+nustato Sveikatos  apsaugos  ministerija. Jeigu
+įmonės,
+užsiimančios  komercine-ūkine veikla,  kuriai reikalingas
+toks  leidimas,
+neturi  leidimo,  jos  atsako   pagal   Lietuvos
+Respublikos
+įstatymus.
      Įmonės
 steigimo  dokumentų turinį ir formą nustato norminiai
 aktai,
@@ -1339,9 +1370,15 @@ Respublikos 1995 07 05
 Nr.1-1015
       Žin., 1995,
 Nr. 60-1503
+   4. Lietuvos
+Respublikos 1995 12 21
+       įstatymas
+Nr.1-1156
+       Žin., 19956,
+Nr. 1-195
 
-     20
-straipsnis.Vietos  savivaldybės leidimas
+     20 straipsnis.Vietos
+savivaldybės leidimas
                   užsiimti
 ūkine veikla
 
@@ -1351,8 +1388,8 @@ reikalingas tik
 tada, kai  įmonė steigiama iš Lietuvos Valstybės
 biudžeto lėšų  ir
 registruojama  Lietuvos Respublikos  ekonomikos
-ministerijoje. Kitais
-atvejais vietos savivaldybės organo įmonės
+ministerijoje.
+Kitais  atvejais vietos savivaldybės organo įmonės
 (įmonės  steigimo
 sutarties  ar   jos  įstatų)   įregistravimas
 prilygsta leidimui
@@ -1415,8 +1452,8 @@ straipsnis.Įmonės registravimas ir perregistravimas
 įsteigta  nuo   jos  įregistravimo  Lietuvos
 Respublikos įmonių
 rejestre dienos.  Įmonę  steigiantys  asmenys
-steigimo laikotarpiu
--  nuo  įmonės  steigimo  sutarties  (akto)
+steigimo
+laikotarpiu  -  nuo  įmonės  steigimo  sutarties  (akto)
 sudarymo iki  įmonės
 įregistravimo  - neturi  teisės įmonės vardu
 užsiimti
@@ -1472,7 +1509,8 @@ juridiniams asmenims ar valstybei.
 Nr.10-206
     2. Lietuvos
 Respublikos 1995 07 05
-       įstatymas Nr.1-1015
+       įstatymas
+Nr.1-1015
        Žin., 1995,
 Nr. 60-1503
 
@@ -1567,8 +1605,8 @@ steigimo dokumentai.
 būti  reorganizuojamos:   joms  susijungus  į
 gamybinius
 susivienijimus  ir asociacijas,  prisijungus prie kitų
-įmonių,
-susivienijimų,   pasidalijus  į  kelias  įmones.  Įmonių
+įmonių,  susivienijimų,
+pasidalijus  į  kelias  įmones.  Įmonių
 reorganizavimo
 tvarką   ir pasekmes  nustato Lietuvos Respublikos
 civilinis kodeksas,
@@ -1590,8 +1628,8 @@ spaudoje.
 
 Žin.,1993,Nr.52-994
 
-     24 straipsnis.Įmonės
-filialai ir atstovybės
+     24
+straipsnis.Įmonės filialai ir atstovybės
 
      Įmonės gali
 steigti savo  filialus ir  atstovybes.   Įmonės
@@ -1600,8 +1638,8 @@ atstovybės veikia  pagal įmonės  įgaliojimą.  Įmonės
 filialui   steigti
 taikomos  įmonių steigimo   ir    registravimo
 taisyklės.
-    Filialus  steigti
-gali  tik   Lietuvos  Respublikos  įmonių
+    Filialus
+steigti   gali  tik   Lietuvos  Respublikos  įmonių
 rejestre
 įregistruotos  įmonės atitinkamos rūšies įmonių įstatymo
 nustatyta tvarka.
@@ -1626,7 +1664,7 @@ LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS
 TARYBOS
 PIRMININKAS
-V. LANDSBERGIS
+     V. LANDSBERGIS
    Vilnius,
 1990 m. gegužės 8 d.
 Nr. 1-196
