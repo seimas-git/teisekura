@@ -28,7 +28,9 @@ Išmokėti žuvusiųjų kovojant už Lietuvos Respublikos laisvę nuo 1991 m. sa
 
 Išmokėti asmenims, sužalotiems kovojant už Lietuvos Respublikos laisvę nuo 1991 m. sausio 11–13 dienomis vykdytos agresijos ir po to buvusių įvykių, tokio dydžio vienkartines kompensacijas: asmenims, kuriems padarytas sunkus kūno sužalojimas, – 90 tūkst. rublių, asmenims, kuriems padarytas apysunkis kūno sužalojimas, – 45 tūkst. rublių, asmenims, kuriems padarytas lengvas kūno sužalojimas, – 10 tūkst. rublių.
 
-Kompensacijos turi būti išmokėtos ne vėliau kaip per vieną mėnesį nuo atitinkamų dokumentų pateikimo Krašto apsaugos ministerijai ir ne vėliau kaip iki 1992 m. kovo 31 dienos.
+Dokumentai iš nukentėjusių asmenų priimami ne vėliau kaip iki 1992 m. spalio 31 d., o kompensacijos išmokamos ne vėliau kaip per vieną mėnesį nuo atitinkamų dokumentų pateikimo Krašto apsaugos ministerijai.
+Straipsnio dalies pakeitimai:
+[Nr. I-2751](../../pakeitimai/1992/I-2751.md), 1992-07-15, Lietuvos aidas, 1992, Nr. 140-0 (1992-07-21); Žin., 1992, Nr. 22-642 (1992-08-10), i. k. 0921010ISTA00I-2751
 
 Papildyta straipsniu:
 [Nr. I-2198](../../pakeitimai/1992/I-2198.md), 1992-01-12, Lietuvos aidas, 1992, Nr. 10-0 (1992-01-16); Žin., 1992, Nr. 3-38 (1992-01-31), i. k. 0921010ISTA00I-2198
@@ -53,3 +55,8 @@ Pakeitimai:
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-2198](../../pakeitimai/1992/I-2198.md), 1992-01-12, Lietuvos aidas, 1992, Nr. 10-0 (1992-01-16); Žin., 1992, Nr. 3-38 (1992-01-31), i. k. 0921010ISTA00I-2198
 Dėl Lietuvos Respublikos įstatymo "Dėl papildomų socialinių garantijų šeimoms asmenų, nukentėjusių kovojant už Lietuvos Respublikos laisvę nuo 1991 m. sausio 11-13 d. vykdytos agresijos ir po to buvusių įvykių" pakeitimo ir papildymo
+
+2.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-2751](../../pakeitimai/1992/I-2751.md), 1992-07-15, Lietuvos aidas, 1992, Nr. 140-0 (1992-07-21); Žin., 1992, Nr. 22-642 (1992-08-10), i. k. 0921010ISTA00I-2751
+Dėl Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymo "Dėl papildomų socialinių garantijų šeimoms asmenų, nukentėjusių kovojant už Lietuvos Respublikos laisvę nuo 1991 m. sausio 11-13 d. vykdytos agresijos ir po to buvusių įvykių" pakeitimo ir papildymo" pakeitimo
