@@ -1070,9 +1070,10 @@ VIETOS SAVIVALDA IR VALDYMAS
 
 Savivaldos teisė laiduojama įstatymo numatytiems valstybės teritorijos administraciniams vienetams. Ji įgyvendinama per atitinkamas savivaldybių tarybas.
 
-Savivaldybių tarybų narius trejiems metams renka administracinio vieneto gyventojai - Lietuvos Respublikos piliečiai, remdamiesi visuotine, lygia ir tiesiogine rinkimų teise, slaptu balsavimu.
+Savivaldybių tarybų nariais Lietuvos Respublikos piliečius ir kitus nuolatinius administracinio vieneto gyventojus pagal įstatymą ketveriems metams renka Lietuvos Respublikos piliečiai ir kiti nuolatiniai administracinio vieneto gyventojai, remdamiesi visuotine, lygia ir tiesiogine rinkimų teise, slaptu balsavimu.
 Straipsnio dalies pakeitimai:
 [Nr. VIII-32](../pakeitimai/1996/VIII-32.md), 1996-12-12, Žin., 1996, Nr. 122-2863 (1996-12-18), i. k. 0961010ISTA0VIII-32
+[Nr. IX-959](../pakeitimai/2002/IX-959.md), 2002-06-20, Žin., 2002, Nr. 65-2629 (2002-06-28), i. k. 1021010ISTA00IX-959
 
 Savivaldos institucijų organizavimo ir veiklos tvarką nustato įstatymas.
 
@@ -1330,4 +1331,9 @@ Lietuvos Respublikos Konstitucijos 47 straipsnio papildymo įstatymas
 2.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-32](../pakeitimai/1996/VIII-32.md), 1996-12-12, Žin., 1996, Nr. 122-2863 (1996-12-18), i. k. 0961010ISTA0VIII-32
+Lietuvos Respublikos Konstitucijos 119 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-959](../pakeitimai/2002/IX-959.md), 2002-06-20, Žin., 2002, Nr. 65-2629 (2002-06-28), i. k. 1021010ISTA00IX-959
 Lietuvos Respublikos Konstitucijos 119 straipsnio pakeitimo įstatymas
