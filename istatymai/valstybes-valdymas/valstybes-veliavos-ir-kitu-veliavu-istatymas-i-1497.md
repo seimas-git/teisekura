@@ -29,7 +29,9 @@ Prie Lietuvos Respublikos valstybės ir savivaldybių institucijų bei įstaigų
 Straipsnio punkto pakeitimai:
 [Nr. IX-1704](../../pakeitimai/2003/IX-1704.md), 2003-07-04, Žin., 2003, Nr. 74-3422 (2003-07-25), i. k. 1031010ISTA0IX-1704
 
-2) prie valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų pastatų, gyvenamųjų namų – Vasario 16-ąją, o prie valstybės ir savivaldybių institucijų bei įstaigų – ir kitomis dienomis Lietuvos Respublikos Vyriausybės nutarimu;
+2) prie valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų pastatų, gyvenamųjų namų – vasario 16-ąją ir kovo 11-ąją, o prie valstybės ir savivaldybių institucijų bei įstaigų – ir kitomis dienomis Lietuvos Respublikos Vyriausybės nutarimu;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1845](../../pakeitimai/2003/IX-1845.md), 2003-11-25, Žin., 2003, Nr. 116-5251 (2003-12-12), i. k. 1031010ISTA0IX-1845
 
 3) prie Lietuvos Respublikos diplomatinių, prekybinių atstovybių, konsulinių įstaigų pastatų – pagal diplomatinio protokolo reikalavimus;
 
@@ -61,9 +63,11 @@ Straipsnio pakeitimai:
 
 Miestų arba apskričių istorinių ar naujo pavyzdžio vėliavų tvirtinimo ir naudojimo tvarką nustato įstatymai.
 
-Vasario 16-ąją – Lietuvos valstybės atkūrimo dieną, taip pat vasario 24-ąją – Estijos Nepriklausomybės dieną ir lapkričio 18-ąją – Latvijos Nepriklausomybės paskelbimo dieną prie Lietuvos Respublikos Seimo kartu su Lietuvos valstybės vėliava iškeliamos Latvijos ir Estijos valstybių vėliavos.
+Vasario 16-ąją – Lietuvos valstybės atkūrimo dieną, kovo 11-ąją – Lietuvos nepriklausomybės atkūrimo dieną, taip pat vasario 24-ąją – Estijos Nepriklausomybės dieną ir lapkričio 18-ąją – Latvijos Nepriklausomybės paskelbimo dieną prie Lietuvos Respublikos Seimo kartu su Lietuvos valstybės vėliava iškeliamos Latvijos ir Estijos valstybių vėliavos.
 Papildyta straipsnio dalimi:
 [Nr. I-397](../../pakeitimai/1994/I-397.md), 1994-02-17, Žin., 1994, Nr. 15-248 (1994-02-25), i. k. 0941010ISTA000I-397
+Straipsnio dalies pakeitimai:
+[Nr. IX-1845](../../pakeitimai/2003/IX-1845.md), 2003-11-25, Žin., 2003, Nr. 116-5251 (2003-12-12), i. k. 1031010ISTA0IX-1845
 
 Kitais atvejais užsienio valstybių vėliavos prie Lietuvos Respublikos valstybės ir savivaldybių institucijų bei įstaigų, taip pat kitų pastatų gali būti iškeliamos tik oficialių vizitų, oficialių ceremonijų ir tarptautinių renginių metu diplomatinio protokolo bei tarptautinių dokumentų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -180,3 +184,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3, 5, 8 ir 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1704](../../pakeitimai/2003/IX-1704.md), 2003-07-04, Žin., 2003, Nr. 74-3422 (2003-07-25), i. k. 1031010ISTA0IX-1704
 Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3 straipsnio papildymo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1845](../../pakeitimai/2003/IX-1845.md), 2003-11-25, Žin., 2003, Nr. 116-5251 (2003-12-12), i. k. 1031010ISTA0IX-1845
+Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3 ir 5 straipsnių pakeitimo įstatymas
