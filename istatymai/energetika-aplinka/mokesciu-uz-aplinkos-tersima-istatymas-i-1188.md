@@ -48,11 +48,17 @@ III. MOKĖJIMO TVARKA IR KONTROLĖ
 
 10 straipsnis. Mokesčiai mokami avansiniais mokėjimais lygiomis dalimis nuo metinių mokesčių sumos, apskaičiuotos pagal pagrindinį tarifą už normatyvinį teršalų kiekį kas ketvirtį iki kito ketvirčio pirmojo mėnesio 15 dienos. Metų pabaigoje mokesčių suma perskaičiuojama pagal faktinį išmestų teršalų kiekį ir iki vasario 1 dienos metiniai apskaičiavimai pateikiami Valstybinei mokesčių inspekcijai.
 
-11 straipsnis. Lietuvos Respublikos aplinkos apsaugos departamentas kartu su Lietuvos Respublikos finansų ministerija kontroliuoja mokesčių apskaičiavimo teisingumą. Už nuslėptų teršalų kiekį mokamas mokestis ir taikoma dešimteriopo tarifo dydžio ekonominė sankcija.
+11 straipsnis. Lietuvos Respublikos aplinkos apsaugos ministerija kartu su Valstybine mokesčių inspekcija prie Finansų ministerijos kontroliuoja mokesčių apskaičiavimo teisingumą. Už nuslėptų teršalų kiekį mokamas mokestis ir taikoma dešimteriopo tarifo dydžio bauda.
+Straipsnio pakeitimai:
+[Nr. I-1315](../../pakeitimai/1996/I-1315.md), 1996-04-30, Žin., 1996, Nr. 46-1110 (1996-05-17), i. k. 0961010ISTA00I-1315
 
-12 straipsnis. Nustatytu laiku neapmokestinti mokėtojai apmokestinami ne daugiau kaip už praėjusius dvejus metus. Neteisingo apmokestinimo patikslinimas, mokesčių grąžinimas arba išieškojimas taip pat galimas ne daugiau kaip už dvejus metus.
+12 straipsnis. Laiku neapmokestinti mokėtojai apmokestinami, mokestis išieškomas, grąžinamas bei patikslinamas Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. I-1315](../../pakeitimai/1996/I-1315.md), 1996-04-30, Žin., 1996, Nr. 46-1110 (1996-05-17), i. k. 0961010ISTA00I-1315
 
-13 straipsnis. Nesumokėjus laiku mokesčių, už kiekvieną pavėluotą dieną imami 0,5 procento delspinigiai.
+13 straipsnis. Laiku nesumokėjus mokesčių, imami delspinigiai Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. I-1315](../../pakeitimai/1996/I-1315.md), 1996-04-30, Žin., 1996, Nr. 46-1110 (1996-05-17), i. k. 0961010ISTA00I-1315
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
@@ -729,3 +735,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-427](../../pakeitimai/1994/I-427.md), 1994-04-12, Žin., 1994, Nr. 30-528 (1994-04-22), i. k. 0941010ISTA000I-427
 Dėl Lietuvos Respublikos mokesčių už aplinkos teršimą įstatymo papildymo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1315](../../pakeitimai/1996/I-1315.md), 1996-04-30, Žin., 1996, Nr. 46-1110 (1996-05-17), i. k. 0961010ISTA00I-1315
+Lietuvos Respublikos mokesčių už aplinkos teršimą įstatymo 11, 12, 13 straipsnių pakeitimo įstatymas
