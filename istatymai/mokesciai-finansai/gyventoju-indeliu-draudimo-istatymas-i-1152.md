@@ -1,7 +1,7 @@
-Redagavo: Ramunė Lūžaitė (1997
+Redagavo: Ramunė Lūžaitė (1997.07.11)
 
 Redagavo:
-Ramunė Lūžaitė (1997.07.11)
+Ramunė Lūžaitė (1999.01.06)
 
 Įstatymas
 paskelbtas: Žin., 1996 Nr.1-1
@@ -29,6 +29,15 @@ IR PAPILDYMO ĮSTATYMAS
 
 Įstatymas įsigalioja
 nuo 1998 m. sausio 1 d.
+
+3.
+Lietuvos Respublikos
+Seimas, Įstatymas
+Nr. VIII-1004,
+98.12.22, Žin., 1998, Nr.115-3247 (98.12.31)
+LIETUVOS
+RESPUBLIKOS GYVENTOJŲ INDĖLIŲ DRAUDIMO ĮSTATYMO 17 STRAIPSNIO PAKEITIMO
+ĮSTATYMAS
 
 ***
 Pabaiga ***
@@ -64,15 +73,15 @@ draudiminio įvykio atveju;
 - komercinis bankas, nustatyta tvarka į Fondą sumokėjęs visą pirmąją metinę
 draudimo įmoką ir mokantis kitas įmokas;
      draudiminis
-įvykis - Lietuvos Respublikos komercinių bankų įstatymo nustatyta tvarka
-bankroto bylos iškėlimas draudėjui;
+įvykis - Lietuvos Respublikos komercinių bankų įstatymo nustatyta tvarka bankroto
+bylos iškėlimas draudėjui;
      indėlis
 - vienas ar keli vardiniai indėliai tame pačiame banke, priklausantys vienam
 gyventojui;
      draudimo
 suma - draudžiamo indėlio suma.
 
-             II SKIRSNIS. INDĖLIŲ DRAUDIMAS
+II SKIRSNIS. INDĖLIŲ DRAUDIMAS
 
      3
 straipsnis. Draudimo objektas ir draudimo suma
@@ -81,8 +90,8 @@ straipsnis. Draudimo objektas ir draudimo suma
 straipsnio redakcija iki 1998 m. sausio 1 d.]
      Draudimo
 objektas yra Lietuvos bankuose laikomi gyventojų indėliai litais ir užsienio
-valiuta - Jungtinių Amerikos Valstijų doleriais ir Vokietijos Federacinės
-Respublikos markėmis (toliau - užsienio valiuta).
+valiuta - Jungtinių Amerikos Valstijų doleriais ir Vokietijos Federacinės Respublikos
+markėmis (toliau - užsienio valiuta).
      Neapdraudžiami
 gyventojų  indėliai  Lietuvos  bankų dukteriniuose bankuose ar šių bankų
 teritoriniuose padaliniuose, veikiančiuose ne Lietuvos Respublikos
@@ -209,8 +218,8 @@ su banku susijusių asmenų indėlius;
 banko paskolos gavėjo indėlius, jeigu jų dydis neviršija jo negrąžintų paskolų
 su palūkanomis dydžio. Jeigu banko paskolos gavėjo indėlis yra didesnis už šio
 gavėjo negrąžintas paskolas kartu su palūkanomis, kompensuojamas indėlio ir
-paskolų su palūkanomis skirtumas,  bet ne didesnis negu nurodytas šio įstatymo 4
-straipsnio pirmojoje dalyje;
+paskolų su palūkanomis skirtumas,  bet ne didesnis negu nurodytas šio įstatymo
+4 straipsnio pirmojoje dalyje;
      5)
 anoniminėse ir užkoduotose sąskaitose laikomus indėlius;
      6)
@@ -305,8 +314,8 @@ straipsnis. Fondo įstatai
      Fondo
 įstatuose turi būti nurodytos Fondo funkcijos, jo tarybos ir administracijos
 teisės bei pareigos, taip pat Lietuvos Respublikos valstybės  ir savivaldybės
-įmonių  įstatymo  6 straipsnyje nustatyti kiti reikalavimai. Fondo įstatus
-tvirtina Lietuvos Respublikos Vyriausybė.
+įmonių  įstatymo  6 straipsnyje nustatyti kiti reikalavimai. Fondo įstatus tvirtina
+Lietuvos Respublikos Vyriausybė.
 
      10
 straipsnis. Fondo funkcijos
@@ -330,7 +339,7 @@ straipsnis. Fondo veikla
 draudžia gyventojų indėlius, investuoja Fondo lėšas ir atlieka kitą veiklą,
 kuri numatyta Fondo įstatuose.
 
-     12
+    12
 straipsnis. Fondo teisės
 
      Fondas,
@@ -448,8 +457,8 @@ kapitalą sudaro įstatinis ir atsargos kapitalas.
 įstatinis kapitalas formuojamas iš valstybės biudžeto lėšų.
      Fondo
 įstatinis kapitalas steigimo metu yra 10 mln. litų.
-     Fondo
-įstatinis kapitalas per 1997 ir 1998 metus turi būti padidintas iki 50 mln.
+Fondo
+įstatinis kapitalas iki 2002 metų turi būti padidintas iki 60 mln.
 litų.
      Jeigu
 Fondo aktyvai tampa mažesni už jo įsipareigojimus, lėšos jiems  padidinti iki
@@ -457,6 +466,11 @@ Fondo įstatinio kapitalo dydžio numatomos tvirtinant ateinančių metų valsty
 biudžetą.
      Atsargos
 kapitalas formuojamas iš Fondo pelno.
+
+Straipsnio
+pakeitimai:
+Nr. VIII-1004,
+98.12.22, Žin., 1998, Nr.115-3247 (98.12.31)
 
      18
 straipsnis. Fondo pajamos
@@ -513,8 +527,8 @@ kitų  valstybių  vyriausybių vertybinius popierius.
 straipsnis. Finansinės veiklos kontrolė
 
      Metinė
-Fondo  finansinė ataskaita turi būti patikrinta nepriklausomo audito ir paskelbta
-ne vėliau kaip per 3 mėnesius nuo finansinių metų pabaigos.
+Fondo  finansinė ataskaita turi būti patikrinta nepriklausomo audito ir
+paskelbta ne vėliau kaip per 3 mėnesius nuo finansinių metų pabaigos.
 
      23
 straipsnis. Fondo atleidimas nuo mokesčių
