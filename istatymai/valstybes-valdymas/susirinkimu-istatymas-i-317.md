@@ -219,4 +219,4 @@ Jeigu miesto, rajono policijos komisaras turi duomenų, kad susirinkimo dalyviai
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
