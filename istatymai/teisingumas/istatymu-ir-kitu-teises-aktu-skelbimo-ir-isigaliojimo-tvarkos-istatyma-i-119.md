@@ -49,9 +49,11 @@ Lietuvos Respublikos Seimo priimti teisės aktai, išskyrus įstatymus, Respubli
 Ministrų, Vyriausybės įstaigų, kitų valstybės valdymo institucijų vadovų įsakymai ir įsakymais patvirtinti kiti teisės aktai, kuriuose nėra nustatomos, keičiamos ar pripažįstamos netekusiomis galios teisės normos, šiuos aktus pasirašiusių asmenų nuožiūra gali būti skelbiami „Valstybės žinių“ priede „Informaciniai pranešimai“.
 
 Teisės aktai, kuriuose yra valstybės ar tarnybinę paslaptį sudarančių žinių, „Valstybės žiniose“ neskelbiami. Šie aktai turi būti išsiunčiami toms institucijoms, kurios įstatymų nustatyta tvarka gali disponuoti valstybės ar tarnybinę paslaptį sudarančiomis žiniomis.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos įstatymo „Dėl Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos“ 3 straipsnio (1996 m. liepos 4 d. ir 1999 m. gegužės 18 d. redakcijos) nuostata, pagal kurią Lietuvos Respublikos Vyriausybės nutarimai, kuriuose nėra nustatomos, keičiamos ar pripažįstamos netekusiomis galios teisės normos, šiuos aktus pasirašiusių asmenų nuožiūra gali būti oficialiai neskelbiami, prieštarauja Lietuvos Respublikos Konstitucijoje įtvirtintam teisinės valstybės principui.
 
 Straipsnio pakeitimai:
 [Nr. VIII-1184](../../pakeitimai/1999/VIII-1184.md), 1999-05-18, Žin., 1999, Nr. 48-1524 (1999-06-02), i. k. 0991010ISTAIII-1184
+2001-11-29, Žin., 2001, Nr. 102-3636 (2001-12-05), i. k. 1011000NUTARG013574
 
 4 straipsnis
 
@@ -86,6 +88,9 @@ Straipsnio naikinimas:
 Lietuvos Respublikos Vyriausybės nutarimai, kuriuose nustatomos, keičiamos ar pripažįstamos netekusiomis galios teisės normos, įsigalioja kitą dieną po to, kai jie Ministro Pirmininko ir atitinkamo ministro pasirašyti paskelbiami „Valstybės žiniose“, jeigu pačiuose nutarimuose nenustatyta vėlesnė jų įsigaliojimo data.
 
 Lietuvos Respublikos Vyriausybės nutarimai, kuriuose nėra nustatomos, keičiamos ar pripažįstamos netekusiomis galios teisės normos, taip pat Ministro Pirmininko potvarkiai įsigalioja jų pasirašymo dieną, nors jie ir paskelbti „Valstybės žiniose“, jeigu pačiuose nutarimuose ir potvarkiuose nenustatyta vėlesnė jų įsigaliojimo data.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos įstatymo „Dėl Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos“ 8 straipsnio 2 dalies (1993 m. balandžio 6 d. ir 1999 m. gegužės 18 d. redakcijos) nuostata, pagal kurią Lietuvos Respublikos Vyriausybės nutarimai, kuriuose nėra nustatomos, keičiamos ar pripažįstamos netekusiomis galios teisės normos, gali įsigalioti jų oficialiai nepaskelbus, prieštarauja Lietuvos Respublikos Konstitucijoje įtvirtintam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+2001-11-29, Žin., 2001, Nr. 102-3636 (2001-12-05), i. k. 1011000NUTARG013574
 
 Straipsnio pakeitimai:
 [Nr. VIII-1184](../../pakeitimai/1999/VIII-1184.md), 1999-05-18, Žin., 1999, Nr. 48-1524 (1999-06-02), i. k. 0991010ISTAIII-1184
@@ -277,3 +282,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymų ir kitų te
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-501](../../pakeitimai/2001/IX-501.md), 2001-09-11, Žin., 2001, Nr. 82-2831 (2001-09-26), i. k. 1011010ISTA00IX-501
 Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos" 2, 15 ir 17 straipsnių papildymo įstatymas
+
+7.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+2001-11-29, Žin., 2001, Nr. 102-3636 (2001-12-05), i. k. 1011000NUTARG013574
+Dėl į Lietuvos Respublikos Vyriausybės 1998 m. liepos 22 d. posėdžio protokolą įrašyto Lietuvos Respublikos Vyriausybės sprendimo "Dėl kompanijos "Danisco Sugar" A/S prašymo įsigyti cukraus pramonės įmonių akcijų" atitikties Lietuvos Respublikos Konstitucijai ir dėl Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos" 3 bei 8 straipsnių nuostatų atitikties Lietuvos Respublikos Konstitucijai
