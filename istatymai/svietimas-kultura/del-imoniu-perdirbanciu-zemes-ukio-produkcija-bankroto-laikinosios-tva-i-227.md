@@ -1,79 +1,230 @@
-LIETUVOS RESPUBLIKOS
-DĖL ĮMONIŲ, PERDIRBANČIŲ ŽEMĖS ŪKIO PRODUKCIJĄ, BANKROTO LAIKINOSIOS TVARKOS
+Redaguota: 1994
+
+     Redaguota:
+1994.07.18.
+
+     Pakeitimai:
+     1.Parlamentas,
+Įstatymas
+     Nr.1-411,
+priimtas 1994.03.24.; Žin., 1994, Nr.25-399
+     DĖL LIETUVOS
+RESPUBLIKOS ĮSTATYMO "DĖL ĮMONIŲ, PERDIRBANČIŲ
+ŽEMĖS ŪKIO
+PRODUKCIJĄ, BANKROTO LAIKINOSIOS TVARKOS" PAKEITIMO
+
+     2. Parlamentas,
+Įstatymas
+     Nr.1-511,
+priimtas 1994.06.23.; Žin., 1994, Nr.50-934
+     DĖL LIETUVOS
+RESPUBLIKOS ĮSTATYMO "DĖL ĮMONIŲ, PERDIRBANČIŲ
+ŽEMĖS ŪKIO
+PRODUKCIJĄ, BANKROTO LAIKINOSIOS TVARKOS" PAPILDYMO
+
+                      LIETUVOS
+RESPUBLIKOS
+
 Į S T A T Y M A S
 
-1993 m. liepos 15 d. Nr. I-227
+1993 m. liepos 15 d. Nr.I-227
+
 Vilnius
 
-1 straipsnis. Įstatymo paskirtis
+         DĖL ĮMONIŲ,
+PERDIRBANČIŲ ŽEMĖS ŪKIO PRODUKCIJĄ,
 
-Šis įstatymas reglamentuoja santykius, atsirandančius taikant įmonių, perdirbančių žemės ūkio produkciją, bankroto procedūrą tais atvejais, kai tokios įmonės delsia atsiskaityti su žemės ūkio produkcijos tiekėjais.
+BANKROTO LAIKINOSIOS TVARKOS
 
-2 straipsnis. Įmonės bankroto bylos iniciatoriai
+     1 straipsnis.
+Įstatymo paskirtis
 
-Bankroto bylą pagal šį įstatymą gali kelti žemės ūkio ministerija arba oficialiai įregistruota visuomeninė žemės ūkio produkcijos gamintojų organizacija.
+     Šis įstatymas
+reglamentuoja  santykius,      atsirandančius
+taikant įmonių,
+perdirbančių  žemės  ūkio  produkciją, bankroto
+procedūrą tais
+atvejais, kai tokios įmonės delsia atsiskaityti su
+žemės ūkio produkcijos
+tiekėjais.
 
-3 straipsnis. Įmonės bankroto bylos iškėlimo sąlygos.
+     2 straipsnis.
+Įmonės bankroto bylos iniciatoriai
 
-Bankroto byla pagal šį įstatymą gali būti iškelta, jei įmonė už pateiktą žemės ūkio produkciją neapmoka tiekėjams ilgiau kaip per 28 dienas.
+     Bankroto bylą
+pagal  šį  įstatymą  gali  kelti  žemės ūkio
+ministerija arba
+oficialiai įregistruota  visuomeninė žemės ūkio
+produkcijos
+gamintojų organizacija.
 
-Bankroto bylą teismas iškelia pagal 2 straipsnyje nurodytų iniciatorių pareiškimą.
+     3 straipsnis.
+Įmonės bankroto bylos iškėlimo sąlygos.
 
-4 straipsnis. Bankroto bylos iškėlimas teisme
+     Bankroto byla
+pagal šį įstatymą gali būti iškelta, jei įmonė
+už pateiktą  žemės
+ūkio produkciją neapmoka tiekėjams ilgiau kaip
+per 28 dienas.
+     Bankroto bylą
+teismas iškelia  pagal 2 straipsnyje nurodytų
+iniciatorių
+pareiškimą.
 
-Įmonės bankroto bylą iškelia vietovės, kurioje yra įmonės buveinė, teismas.
+     4 straipsnis.
+Bankroto bylos iškėlimas teisme
 
-Teismas, priėmęs iniciatorių pareiškimą, per 4 darbo dienas privalo:
+     Įmonės
+bankroto   bylą iškelia  vietovės, kurioje yra įmonės
+buveinė, teismas.
+     Teismas,
+priėmęs  iniciatorių pareiškimą, per 4 darbo dienas
+privalo:
+     1) raštu įspėti
+įmonę apie bylos pradžią;
+     2) paskelbti
+įmonės   buveinės  vietovės  spaudoje  ir per
+Lietuvos radiją
+skelbimą apie bankroto bylos pradžią, nurodydamas
+-
+     teismą,
+kuriame   bus nagrinėjama  bankroto  byla,  ir bylos
+numerį;
+     bankrutuojančios
+įmonės rekvizitus;
+     pirmo teismo
+posėdžio vietą ir datą.
+     Lietuvos
+radijas   tokį  skelbimą  turi priimti ir ne mažiau
+kaip 3  kartus per
+artimiausias 3 dienas skelbti informacinėse ir
+kaimui skirtose
+laidose;
 
-1) raštu įspėti įmonę apie bylos pradžią;
+     3) informuoti
+raštu bylos  iniciatorių apie bylos iškėlimą,
+pateikdamas 2 punkte
+išdėstytą informaciją;
+     4) paskirti
+įmonės administratorių.
 
-2) paskelbti įmonės buveinės vietovės spaudoje ir per Lietuvos radiją skelbimą apie bankroto bylos pradžią, nurodydamas –
+     5 straipsnis.
+Įmonės administratorius
 
-teismą, kuriame bus nagrinėjama bankroto byla, ir bylos numerį;
+Administratorius -  tai įmonės bankroto bylos nagrinėjimo ir
+likvidavimo
+laikotarpiui   skiriamas įmonės valdytojas. Jo teises
+ir   pareigas
+apibrėžia  Lietuvos Respublikos  įmonių  bankroto
+įstatymo 7 bei 8
+straipsniai.
 
-bankrutuojančios įmonės rekvizitus;
+     6 straipsnis.
+Bankroto bylos nagrinėjimas teismo posėdyje
 
-pirmo teismo posėdžio vietą ir datą.
+     Pagal   šį
+įstatymą  keliamos  bankroto  bylos nagrinėjimas
+teismo posėdyje
+turi būti paskirtas ne anksčiau kaip po 30 ir ne
+vėliau kaip per 45
+dienas nuo administratoriaus paskyrimo dienos.
+     Bankroto byla
+nutraukiama, jei įmonė teismo posėdyje įrodo,
+kad nebeliko  žemės
+ūkio  produktų tiekėjų, įsiskolinimas kuriems
+viršija   28
+dienas,  arba  kad likusio  įsiskolinimo  negalima
+likviduoti dėl
+techninių priežasčių,  nepriklausančių nuo pačios
+įmonės.
+     Jei įmonė
+nesugebėjo  likviduoti  įsiskolinimų  žemės ūkio
+produktų tiekėjams,
+teismas ją skelbia bankrutavusia.
 
-Lietuvos radijas tokį skelbimą turi priimti ir ne mažiau kaip 3 kartus per artimiausias 3 dienas skelbti informacinėse ir kaimui skirtose laidose;
+     7 straipsnis.
+Bylos sustabdymas ir nutraukimas
 
-3) informuoti raštu bylos iniciatorių apie bylos iškėlimą, pateikdamas 2 punkte išdėstytą informaciją;
+iniciatoriaus iniciatyva
 
-4) paskirti įmonės administratorių.
+     Kai įmonė
+imasi realių  veiksmų atsiskaityti  su žemės ūkio
+produktų tiekėjais,
+bylos iniciatorius turi teisę prašyti teismą
+atidėti posėdį iki
+30 dienų.
+     Jei  bylos
+iniciatorius  įsitikina,  kad  įmonė  likvidavo
+įsiskolinimus žemės
+ūkio produktų   tiekėjams,  viršijančius  28
+dienas, jis gali
+nutraukti bankroto bylą.
 
-5 straipsnis. Įmonės administratorius
+     8 straipsnis.
+Teisinės bankroto pasekmės
 
-Administratorius – tai įmonės bankroto bylos nagrinėjimo ir likvidavimo laikotarpiui skiriamas įmonės valdytojas. Jo teises ir pareigas apibrėžia Lietuvos Respublikos įmonių bankroto įstatymo 7 bei 8 straipsniai.
+     Įmonės
+bankrotas,  įvykdytas pagal šį įstatymą, reiškia, kad
+nuo   teismo
+sprendimo  paskelbti  įmonę  bankrutavusia priėmimo
+dienos buvę  įmonių
+savininkai netenka nuosavybės teisių į įmonę,
+o šios   įmonės
+laikinojo  steigėjo teisės perduodamos Žemės ūkio
+ministerijai. Šiuo
+atveju netaikoma  kitų   įstatymų   nustatyta
+įmonių likvidavimo
+tvarka.
+     Įmonės
+administratorius  kartu su laikinuoju steigėju per 45
+dienas atlieka
+visus juridinius  veiksmus, reikalingus  išleisti
+įmonės akcijas  ir paskirstyti
+jas žemės ūkio produktų tiekėjams.
+Šios akcijos
+skirstomos proporcingai  įmonės įsiskolinimui, kuri
+jį turėjo   žemės
+ūkio  produkcijos  tiekėjams  teismo  sprendimo
+paskelbti įmonę
+bankrutavusia dieną.  Kartu ir per tą patį laiką
+įmonės administratorius
+su   laikinuoju  steigėju  paskelbia ir
+akcininkų
+susirinkimo  datą bei   vietą.   Šis  susirinkimas turi
+įvykti pagal
+Lietuvos  Respublikos  akcinių  bendrovių įstatymo
+reikalavimus.
 
-6 straipsnis. Bankroto bylos nagrinėjimas teismo posėdyje
+     9 straipsnis.
+Įmonės ir kitų kreditorių santykiai
 
-Pagal šį įstatymą keliamos bankroto bylos nagrinėjimas teismo posėdyje turi būti paskirtas ne anksčiau kaip po 30 ir ne vėliau kaip per 45 dienas nuo administratoriaus paskyrimo dienos.
+     Visi įmonės,
+kuri pagal šį įstatymą paskelbiama
+bankrutavusia,
+įsipareigojimai  jos kreditoriams  ne  žemės ūkio
+produkcijos
+tiekėjams išlieka ir vykdomi bendra tvarka.
+     Už   supirktą
+žemės  ūkio   produkciją  ir   jos  žaliavas
+atsiskaitoma
+pirmiausia.
+     Pakeitimai:
+Nr.1-511; 1994.06.23; Žin., 1994, Nr.50-934
 
-Bankroto byla nutraukiama, jei įmonė teismo posėdyje įrodo, kad nebeliko žemės ūkio produktų tiekėjų, įsiskolinimas kuriems viršija 28 dienas, arba kad likusio įsiskolinimo negalima likviduoti dėl techninių priežasčių, nepriklausančių nuo pačios įmonės.
+     10 straipsnis.
+Įstatymo galiojimo laikas
+     Šis įstatymas
+įsigalioja per  21 dieną nuo jo paskelbimo ir
+bankroto procedūros
+gali būti  pradėtos  iki  1994  m. liepos 31
+dienos.
 
-Jei įmonė nesugebėjo likviduoti įsiskolinimų žemės ūkio produktų tiekėjams, teismas ją skelbia bankrutavusia.
+Pakeitimai: 1-411; 1994.03.24.; Žin., 1994, Nr.25-399;
 
-7 straipsnis. Bylos sustabdymas ir nutraukimas iniciatoriaus iniciatyva
+     Skelbiu šį
+Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Kai įmonė imasi realių veiksmų atsiskaityti su žemės ūkio produktų tiekėjais, bylos iniciatorius turi teisę prašyti teismą atidėti posėdį iki 30 dienų.
+RESPUBLIKOS
+PREZIDENTAS            ALGIRDAS BRAZAUSKAS
 
-Jei bylos iniciatorius įsitikina, kad įmonė likvidavo įsiskolinimus žemės ūkio produktų tiekėjams, viršijančius 28 dienas, jis gali nutraukti bankroto bylą.
-
-8 straipsnis. Teisinės bankroto pasekmės
-
-Įmonės bankrotas, įvykdytas pagal šį įstatymą, reiškia, kad nuo teismo sprendimo paskelbti įmonę bankrutavusia priėmimo dienos buvę įmonių savininkai netenka nuosavybės teisių į įmonę, o šios įmonės laikinojo steigėjo teisės perduodamos Žemės ūkio ministerijai. Šiuo atveju netaikoma kitų įstatymų nustatyta įmonių likvidavimo tvarka.
-
-Įmonės administratorius kartu su laikinuoju steigėju per 45 dienas atlieka visus juridinius veiksmus, reikalingus išleisti įmonės akcijas ir paskirstyti jas žemės ūkio produktų tiekėjams. Šios akcijos skirstomos proporcingai įmonės įsiskolinimui, kuri jį turėjo žemės ūkio produkcijos tiekėjams teismo sprendimo paskelbti įmonę bankrutavusia dieną. Kartu ir per tą patį laiką įmonės administratorius su laikinuoju steigėju paskelbia ir akcininkų susirinkimo datą bei vietą. Šis susirinkimas turi įvykti pagal Lietuvos Respublikos akcinių bendrovių įstatymo reikalavimus.
-
-9 straipsnis. Įmonės ir kitų kreditorių santykiai
-
-Visi įmonės, kuri pagal šį įstatymą paskelbiama bankrutavusia, įsipareigojimai jos kreditoriams ne žemės ūkio produkcijos tiekėjams išlieka ir vykdomi bendra tvarka.
-
-10 straipsnis. Įstatymo galiojimo laikas
-
-Šis įstatymas įsigalioja per 21 dieną nuo jo paskelbimo ir bankroto procedūros gali būti pradėtos iki 1994 m. kovo 31 dienos.
-
-Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
-
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
-______________
+_
