@@ -56,9 +56,10 @@ kolegialiai svarsto klausimus, priima sprendimus ir užtikrina asmeninę Lietuvo
 
 4 straipsnis. Lietuvos Respublikos Vyriausybės sudėtis. Lietuvos Respublikos Vyriausybės sudarymo tvarka
 
-Lietuvos Respublikos Vyriausybė sudaroma šios sudėties: Lietuvos Respublikos Vyriausybės Pirmininkas (Ministras Pirmininkas), jo pavaduotojai ir Lietuvos Respublikos ministrai. Lietuvos Respublikos Vyriausybėje gali būti ministras be portfelio.
+Lietuvos Respublikos Vyriausybė sudaroma šios sudėties: Lietuvos Respublikos Vyriausybės Pirmininkas (Ministras Pirmininkas), jo pavaduotojai ir Lietuvos Respublikos ministrai. Lietuvos Respublikos Vyriausybėje gali būti ministrai be portfelio.
 Straipsnio dalies pakeitimai:
 [Nr. I-979](../../pakeitimai/1991/I-979--vyriausybes-istatymas-i-61.md), 1991-01-22, Lietuvos aidas, 1991, Nr. 16-0 (1991-01-23); Žin., 1991, Nr. 4-109 (1991-02-10), i. k. 0911010ISTA000I-979
+[Nr. I-1628](../../pakeitimai/1991/I-1628--vyriausybes-istatymas-i-61.md), 1991-07-30, Lietuvos aidas, 1991, Nr. 151-0 (1991-08-02); Žin., 1991, Nr. 23-598 (1991-08-20), i. k. 0911010ISTA00I-1628
 
 Lietuvos Respublikos Vyriausybės nariu gali būti tik Lietuvos pilietis, skiriamas ne daugiau kaip dviem kadencijoms paeiliui.
 
@@ -423,3 +424,8 @@ Dėl Lietuvos Respublikos Vyriausybės įstatymo pakeitimo ir papildymo
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-1112](../../pakeitimai/1991/I-1112.md), 1991-02-28, Lietuvos aidas, 1991, Nr. 45-0 (1991-03-05); Žin., 1991, Nr. 8-226 (1991-03-20), i. k. 0911010ISTA00I-1112
 Dėl Lietuvos Respublikos pramonės ministerijos panaikinimo
+
+8.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-1628](../../pakeitimai/1991/I-1628--vyriausybes-istatymas-i-61.md), 1991-07-30, Lietuvos aidas, 1991, Nr. 151-0 (1991-08-02); Žin., 1991, Nr. 23-598 (1991-08-20), i. k. 0911010ISTA00I-1628
+Dėl Lietuvos Respublikos Vyriausybės įstatymo 4 straipsnio pakeitimo
