@@ -124,7 +124,9 @@ Straipsnio dalies pakeitimai:
 
 4. Savivaldybės:
 
-1) Savivaldybės gamtos apsaugos fondo nuostatų nustatyta tvarka finansuoja laukinių gyvūnų daromos žalos prevencijos priemones;
+1) Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka finansuoja laukinių gyvūnų daromos žalos prevencijos priemones;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1614](../../pakeitimai/2003/IX-1614.md), 2003-06-10, Žin., 2003, Nr. 61-2767 (2003-06-27), i. k. 1031010ISTA0IX-1614
 
 2) Saugomų teritorijų įstatymo nustatyta tvarka steigia saugomas teritorijas;
 
@@ -153,11 +155,15 @@ LAUKINĖS GYVŪNIJOS APSAUGA
 
 8 straipsnis. Laukinės gyvūnijos išteklių apsaugos, atkūrimo ir laukinių gyvūnų daromos žalos prevencijos priemonių finansavimas
 
-1. Aplinkos apsaugos rėmimo programos įstatymo, Savivaldybės gamtos apsaugos fondo nuostatų ir kitų teisės aktų nustatytais atvejais laukinės gyvūnijos išteklių apsaugos ir atkūrimo priemones finansuoja valstybė, savivaldybės ir laukinės gyvūnijos išteklių naudotojai.
+1. Aplinkos apsaugos rėmimo programos įstatymo, Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo ir kitų teisės aktų nustatytais atvejais laukinės gyvūnijos išteklių apsaugos ir atkūrimo priemones finansuoja valstybė, savivaldybės ir laukinės gyvūnijos išteklių naudotojai.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1614](../../pakeitimai/2003/IX-1614.md), 2003-06-10, Žin., 2003, Nr. 61-2767 (2003-06-27), i. k. 1031010ISTA0IX-1614
 
 2. Papildomi laukinės gyvūnijos išteklių apsaugos ir atkūrimo priemonių finansavimo šaltiniai gali būti žemės, miško, vandens telkinių savininkų, valdytojų ir naudotojų bei laukinės gyvūnijos išteklių naudotojų savanoriškai skiriamos lėšos, taip pat kitos lėšos.
 
-3. Prevencijos priemonės, kurių imasi žemės, miško ir vandens telkinių savininkai, valdytojai ir naudotojai siekdami išvengti retų ir nykstančių rūšių laukinių gyvūnų arba medžiojamųjų gyvūnų daromos žalos, finansuojamos Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybės gamtos apsaugos fondo nuostatų nustatytais atvejais bei tvarka, išskyrus atvejus, kai medžiojamųjų gyvūnų daromą žalą privalo atlyginti medžiojamųjų gyvūnų išteklių naudotojai pagal šio Įstatymo 24 straipsnio reikalavimus.
+3. Prevencijos priemonės, kurių imasi žemės, miško ir vandens telkinių savininkai, valdytojai ir naudotojai siekdami išvengti retų ir nykstančių rūšių laukinių gyvūnų arba medžiojamųjų gyvūnų daromos žalos, finansuojamos Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatytais atvejais bei tvarka, išskyrus atvejus, kai medžiojamųjų gyvūnų daromą žalą privalo atlyginti medžiojamųjų gyvūnų išteklių naudotojai pagal šio Įstatymo 24 straipsnio reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1614](../../pakeitimai/2003/IX-1614.md), 2003-06-10, Žin., 2003, Nr. 61-2767 (2003-06-27), i. k. 1031010ISTA0IX-1614
 
 TREČIASIS SKIRSNIS
 LAUKINĖS GYVŪNIJOS IŠTEKLIŲ NAUDOJIMAS
@@ -176,7 +182,9 @@ LAUKINĖS GYVŪNIJOS IŠTEKLIŲ NAUDOJIMAS
 
 1) naudoti laukinės gyvūnijos išteklius pagal Aplinkos apsaugos įstatymo, Saugomų gyvūnų, augalų, grybų rūšių ir bendrijų įstatymo, Saugomų teritorijų įstatymo, Žuvininkystės įstatymo, šio Įstatymo ir kitų teisės aktų nustatytus laukinės gyvūnijos apsaugos ir jos išteklių naudojimo reikalavimus;
 
-2) Aplinkos apsaugos rėmimo programos įstatymo, Savivaldybės gamtos apsaugos fondo nuostatų ir kitų teisės aktų nustatytais atvejais ir tvarka gauti finansinę pagalbą laisvėje gyvenančios laukinės gyvūnijos ištekliams apsaugoti ir atkurti;
+2) Aplinkos apsaugos rėmimo programos įstatymo, Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo ir kitų teisės aktų nustatytais atvejais ir tvarka gauti finansinę pagalbą laisvėje gyvenančios laukinės gyvūnijos ištekliams apsaugoti ir atkurti;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1614](../../pakeitimai/2003/IX-1614.md), 2003-06-10, Žin., 2003, Nr. 61-2767 (2003-06-27), i. k. 1031010ISTA0IX-1614
 
 3) jei nelaisvėje laikyti laukiniai gyvūnai ištrūko į laisvę, per vieną mėnesį nuo šių gyvūnų ištrūkimo į laisvę dienos organizuoti jų paiešką ir juos sugauti, išskyrus šio straipsnio 2 dalies 4 punkte numatytą atvejį.
 
@@ -328,11 +336,14 @@ Fiziniai ir juridiniai asmenys, pažeidę šio Įstatymo reikalavimus, įstatym�
 
 2) kai kanopiniai žvėrys ar bebrai padaro žalos miškui, jeigu juos medžioti nėra uždrausta ištisus metus ir jeigu pagal Aplinkos ir Žemės ūkio ministerijų patvirtintą Medžiojamųjų gyvūnų padarytos žalos žemės ūkio pasėliams ir miškui apskaičiavimo metodiką apskaičiuota stipriai pažeistų bei žuvusių tikslinės rūšies medelių jaunuolynuose dalis viršija 20 procentų arba vyresnio amžiaus medynuose stipriai pažeistų perspektyvių tikslinės rūšies medžių dalis viršija 10 procentų.
 
-6. Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybės gamtos apsaugos fondo nuostatų nustatyta tvarka valstybės vardu šiuose teisės aktuose nurodytos institucijos atlygina laukinių gyvūnų padarytą žalą:
+6. Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka valstybės vardu šiuose teisės aktuose nurodytos institucijos atlygina laukinių gyvūnų padarytą žalą:
 
 1) žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams, kai pakenkdami žemės ūkio pasėliams, miškui ir hidrotechnikos įrenginiams ją padarė kanopiniai žvėrys ir bebrai ir šios žalos neprivalo atlyginti laukinės gyvūnijos išteklių naudotojai pagal šio straipsnio 5 dalį;
 
 2) žemės, miško ir vandens telkinių savininkams, valdytojams ir naudotojams, kai pakenkdami žemės ūkio pasėliams, miškui ir hidrotechnikos įrenginiams žalos padarė retų ir nykstančių rūšių laukiniai gyvūnai.
+
+Straipsnio dalies pakeitimai:
+[Nr. IX-1614](../../pakeitimai/2003/IX-1614.md), 2003-06-10, Žin., 2003, Nr. 61-2767 (2003-06-27), i. k. 1031010ISTA0IX-1614
 
 7. Kiti įstatymai gali nustatyti atvejus, kuriais valstybė ir asmenys, turintys teisę tam tikroje teritorijoje naudoti laisvėje gyvenančių laukinių gyvūnų išteklius, yra atleidžiami nuo šių gyvūnų padarytos žalos atlyginimo.
 
@@ -351,3 +362,8 @@ Lietuvos Respublikos laukinės gyvūnijos įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1091](../../pakeitimai/2002/IX-1091.md), 2002-09-19, Žin., 2002, Nr. 96-4168 (2002-10-04), i. k. 1021010ISTA0IX-1091
 Lietuvos Respublikos laukinės gyvūnijos įstatymo 4, 10 ir 13 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1614](../../pakeitimai/2003/IX-1614.md), 2003-06-10, Žin., 2003, Nr. 61-2767 (2003-06-27), i. k. 1031010ISTA0IX-1614
+Lietuvos Respublikos laukinės gyvūnijos įstatymo 4, 8, 10 ir 24 straipsnių pakeitimo įstatymas
