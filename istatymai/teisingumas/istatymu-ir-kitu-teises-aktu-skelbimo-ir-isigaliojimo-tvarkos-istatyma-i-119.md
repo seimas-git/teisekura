@@ -30,7 +30,11 @@ Straipsnio punkto pakeitimai:
 
 4) Lietuvos Respublikos Vyriausybės nutarimai;
 
-5) Konstitucinio Teismo nutarimai, išvados, taip pat sprendimai priimti nagrinėti Konstitucijoje numatytus prašymus ar teikimus.
+5) Konstitucinio Teismo nutarimai, išvados, taip pat sprendimai priimti nagrinėti Konstitucijoje numatytus prašymus ar teikimus;
+
+6) įsiteisėję teismų sprendimai, pripažįstantys negaliojančiais įstatymams prieštaraujančius teisės aktus ar jų dalis, jeigu šių aktų ir Konstitucijos ar įstatymų atitikimo kontrolė neįeina į Konstitucinio Teismo kompetenciją.
+Papildyta straipsnio punktu:
+[Nr. IX-501](../../pakeitimai/2001/IX-501.md), 2001-09-11, Žin., 2001, Nr. 82-2831 (2001-09-26), i. k. 1011010ISTA00IX-501
 
 „Valstybės žiniose“ taip pat turi būti skelbiami kiti Lietuvos Respublikos Seimo priimti teisės aktai, ministrų, Vyriausybės įstaigų, kitų valstybės valdymo institucijų vadovų įsakymai ir įsakymais patvirtinti kiti norminiai teisės aktai bei Lietuvos banko valdybos nutarimai, kuriuose nustatomos, keičiamos ar pripažįstamos netekusiomis galios teisės normos.
 Straipsnio dalies pakeitimai:
@@ -154,7 +158,9 @@ Straipsnio dalies pakeitimai:
 
 5) „V skyrius. Lietuvos Respublikos Vyriausybės nutarimai“;
 
-6) „VI skyrius. Konstitucinio Teismo sprendimai, nutarimai ir išvados“;
+6) „VI skyrius. Konstitucinio Teismo sprendimai, nutarimai ir išvados bei įsiteisėję teismų sprendimai“;
+Straipsnio punkto pakeitimai:
+[Nr. IX-501](../../pakeitimai/2001/IX-501.md), 2001-09-11, Žin., 2001, Nr. 82-2831 (2001-09-26), i. k. 1011010ISTA00IX-501
 
 7) VII skyrius. Ministrų, Vyriausybės įstaigų, kitų valstybės valdymo institucijų vadovų įsakymai ir įsakymais patvirtinti kiti norminiai teisės aktai bei Lietuvos banko valdybos nutarimai.
 Straipsnio punkto pakeitimai:
@@ -195,7 +201,9 @@ Straipsnio punkto pakeitimai:
 
 5) V skyriuje – Lietuvos Respublikos Vyriausybės norminiai nutarimai, o reikalui esant – ir Ministro Pirmininko potvarkiai;
 
-6) VI skyriuje – Konstitucinio Teismo nutarimai ir išvados, sprendimai priimti nagrinėti Konstitucijoje nurodytus prašymus ar teikimus;
+6) VI skyriuje – Konstitucinio Teismo nutarimai ir išvados, sprendimai priimti nagrinėti Konstitucijoje nurodytus prašymus ar teikimus, taip pat įsiteisėję teismų sprendimai, pripažįstantys negaliojančiais įstatymams prieštaraujančius teisės aktus ar jų dalis;
+Straipsnio punkto pakeitimai:
+[Nr. IX-501](../../pakeitimai/2001/IX-501.md), 2001-09-11, Žin., 2001, Nr. 82-2831 (2001-09-26), i. k. 1011010ISTA00IX-501
 
 7) VII skyriuje – ministrų, Vyriausybės įstaigų, kitų valstybės valdymo institucijų vadovų įsakymai ir įsakymais patvirtinti kiti norminiai teisės aktai bei Lietuvos banko valdybos nutarimai.
 Straipsnio punkto pakeitimai:
@@ -264,3 +272,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymų ir kitų te
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1722](../../pakeitimai/2000/VIII-1722.md), 2000-06-08, Žin., 2000, Nr. 52-1483 (2000-06-28), i. k. 1001010ISTAIII-1722
 Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos" 4 ir 6 straipsnių papildymo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-501](../../pakeitimai/2001/IX-501.md), 2001-09-11, Žin., 2001, Nr. 82-2831 (2001-09-26), i. k. 1011010ISTA00IX-501
+Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos" 2, 15 ir 17 straipsnių papildymo įstatymas
