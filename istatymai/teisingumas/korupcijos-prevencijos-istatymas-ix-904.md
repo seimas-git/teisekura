@@ -285,4 +285,4 @@ Vyriausybė ir kitos šiame Įstatyme nurodytos įstaigos iki 2002 m. rugsėjo 1
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
