@@ -340,4 +340,4 @@ Pasiūlyti Vyriausybei iki 2003 m. lapkričio 1 d. patvirtinti:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
