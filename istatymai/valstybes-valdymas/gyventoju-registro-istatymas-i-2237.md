@@ -125,7 +125,9 @@ Registre tvarkomi šių asmenų duomenys:
 
 7) gimimo vieta;
 
-8) gyvenamoji vieta, atvykimo į gyvenamąją vietą data; jeigu išvyksta gyventi į užsienį, – išvykimo vieta (valstybė) ir išvykimo data;
+8) gyvenamoji vieta, atvykimo į gyvenamąją vietą data; jeigu išvyksta gyventi į užsienį, – išvykimo vieta (valstybė) ir išvykimo data; jeigu nuolat gyvena užsienyje, – valstybė; jeigu neturi gyvenamosios vietos, – savivaldybė, kurioje gyvena;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2218](../../pakeitimai/2004/IX-2218.md), 2004-05-04, Žin., 2004, Nr. 80-2836 (2004-05-14), i. k. 1041010ISTA0IX-2218
 
 9) šeiminė padėtis ir jos pasikeitimo data;
 
@@ -232,3 +234,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1085](../../pakeitimai/1999/VIII-1085.md), 1999-03-16, Žin., 1999, Nr. 28-793 (1999-03-26), i. k. 0991010ISTAIII-1085
 Lietuvos Respublikos gyventojų registro įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2218](../../pakeitimai/2004/IX-2218.md), 2004-05-04, Žin., 2004, Nr. 80-2836 (2004-05-14), i. k. 1041010ISTA0IX-2218
+Lietuvos Respublikos gyventojų registro įstatymo 9 straipsnio papildymo įstatymas
