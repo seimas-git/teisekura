@@ -1,35 +1,119 @@
-LIETUVOS RESPUBLIKOS
-DELSPINIGIŲ SKAIČIAVIMO UŽ NE LAIKU PERVESTUS MOKESČIUS PER BANKUS, KURIŲ VEIKLA SUSTABDYTA,
-Į S T A T Y M A S
+Pakeitimai:
 
-1996 m. vasario 13 d. Nr. I-1204
-Vilnius
+Pakeitimai:
+
+ 1.
+ Lietuvos
+Respublikos Seimas, Įstatymas
+ Nr. 1-1453,
+96.07.10, Žin., 1996, Nr. 67-1608 (96.07.17)
+ LIETUVOS
+RESPUBLIKOS DELSPINIGIŲ SKAIČIAVIMO UŽ NE LAIKU
+ PERVESTUS MOKESČIUS
+PER BANKUS, KURIŲ VEIKLA SUSTABDYTA,
+ ĮSTATYMO 5
+STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
+ *** Pabaiga ***
+
+    LIETUVOS
+RESPUBLIKOS DELSPINIGIŲ SKAIČIAVIMO UŽ NE LAIKU
+    PERVESTUS
+MOKESČIUS PER BANKUS, KURIŲ VEIKLA SUSTABDYTA,
+
+ĮSTATYMAS
+
+                1996
+m. vasario 13 d. Nr. I-1204
+                             Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato sąlygas, kurioms esant įmonėms, įstaigoms ir organizacijoms delspinigiai už pavėluotai pervestas į biudžetus sumas neskaičiuojami.
+     Šis
+įstatymas  nustato  sąlygas,  kurioms  esant  įmonėms,
+įstaigoms  ir
+organizacijoms delspinigiai už pavėluotai pervestas
+į biudžetus sumas
+neskaičiuojami.
 
-2 straipsnis. Įmonės, įstaigos ir organizacijos, kurioms neskaičiuojami delspinigiai
+2 straipsnis.  Įmonės, įstaigos ir organizacijos, kurioms
 
-Delspinigiai už pavėluotai į biudžetus pervestas sumas neskaičiuojami, jei mokesčio mokėtojas turi atsiskaitomąją sąskaitą akcinėse bendrovėse Lietuvos akcinis inovacinis bankas ir „Litimpeks“ bankas.
+neskaičiuojami delspinigiai
 
-3 straipsnis. Mokesčiai, kuriems neskaičiuojami delspinigiai
+     Delspinigiai
+už  pavėluotai  į  biudžetus  pervestas  sumas
+neskaičiuojami,
+jei   mokesčio  mokėtojas   turi  atsiskaitomąją
+sąskaitą akcinėse
+bendrovėse Lietuvos  akcinis inovacinis bankas
+ir
+"Litimpeks" bankas.
 
-Antrame šio įstatymo straipsnyje nurodytiems mokesčių mokėtojams delspinigiai už ne laiku pervestas sumas neskaičiuojami tai mokesčių daliai, kuri atitinka įšaldytos atsiskaitomosios sąskaitos lėšų likutį, neįskaitant bankų sustabdymo dieną buvusių mokesčių nepriemokų.
+3 straipsnis. Mokesčiai, kuriems
 
-4 straipsnis. Dokumentų pateikimas ir tikrinimas
+neskaičiuojami delspinigiai
 
-1. Mokesčių mokėtojas, kuriam taikomos šio įstatymo nuostatos, apie tai raštu praneša teritorinei valstybinei mokesčių inspekcijai ir kartu pateikia dokumentus, įrodančius išvardytų sąlygų atitikimą.
+     Antrame   šio
+įstatymo  straipsnyje  nurodytiems  mokesčių
+mokėtojams
+delspinigiai    už   ne   laiku   pervestas   sumas
+neskaičiuojami  tai
+mokesčių  daliai,  kuri  atitinka  įšaldytos
+atsiskaitomosios
+sąskaitos   lėšų   likutį,  neįskaitant  bankų
+sustabdymo dieną
+buvusių mokesčių nepriemokų.
 
-2. Teritorinės valstybinės mokesčių inspekcijos tikrina mokesčių mokėtojo pateiktų duomenų teisingumą.
+4 straipsnis. Dokumentų pateikimas ir
+                 tikrinimas
+
+     1.   Mokesčių
+mokėtojas,   kuriam  taikomos  šio  įstatymo
+nuostatos,   apie
+tai  raštu  praneša  teritorinei  valstybinei
+mokesčių
+inspekcijai  ir  kartu  pateikia dokumentus, įrodančius
+išvardytų sąlygų
+atitikimą.
+     2.  Teritorinės
+valstybinės  mokesčių  inspekcijos  tikrina
+mokesčių mokėtojo
+pateiktų duomenų teisingumą.
 
 5 straipsnis. Baigiamosios nuostatos
 
-1. Jeigu mokesčių mokėtojas pateikė klaidingus duomenis, delspinigiai už pavėluotą mokesčių sumokėjimą skaičiuojami mokesčių įstatymų nustatyta tvarka.
+     1.  Jeigu
+mokesčių  mokėtojas  pateikė klaidingus duomenis,
+delspinigiai   už
+pavėluotą  mokesčių  sumokėjimą  skaičiuojami
+mokesčių įstatymų
+nustatyta tvarka.
+     2.  Lietuvos
+akcinio inovacinio banko klientams, turintiems
+atsiskaitomąsias
+sąskaitas  šiame  banke, šio įstatymo nuostatos
+taikomos  nuo  1995
+m. gruodžio 19 d. iki 1996 m. spalio 1 d. tai
+indėlių  sumos
+daliai,  kuri pagal Lietuvos Respublikos įstatymo
+"Dėl  akcinių
+bendrovių  Lietuvos  akcinis  inovacinis bankas ir
+"Litimpeks"
+bankas"  įgyvendinimo  įstatymo  5 straipsnio 2 dalį
+nepanaudota naujos
+emisijos banko akcijoms įsigyti.
 
-2. Lietuvos akcinio inovacinio ir „Litimpeks“ bankų klientams šio įstatymo nuostatos taikomos nuo 1995 m. gruodžio 19 d. iki įmonės galės laisvai tvarkyti lėšas savo sąskaitose.
+Straipsnio
+pakeitimai:
+Nr. 1-1453,
+96.07.10, Žin., 1996, Nr. 67-1608 (96.07.17)
 
-Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
+     Skelbiu šį
+Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
-______________
+RESPUBLIKOS
+PREZIDENTAS                      ALGIRDAS BRAZAUSKAS
+
+_____________
+
+_
