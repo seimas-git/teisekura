@@ -611,6 +611,24 @@ sudaro iš skirtingų valstybės ar savivaldybių institucijų ar įstaigų vals
 tarnautojų. Savivaldybės administratorių, savivaldybės kontrolierių ir
 savivaldybės institucijų ar įstaigų valstybės tarnautojų vertinimo komisijos
 narius vertina savivaldybės tarybos sudaryta vertinimo komisija.
+
+[3 dalies redakcija
+nuo 2003 m. sausio 1 d.:
+3.
+Karjeros valstybės
+tarnautoją vertina valstybės ar savivaldybės institucijos ar įstaigos vadovo
+sudaryta vertinimo komisija. Įstaigos vadovus, vidaus audito tarnybos vadovus
+bei auditorius, vertinimo komisijos narius ir 18–20 kategorijų valstybės tarnautojus
+vertina valstybės
+tarnybos
+tvarkymo funkcijas atliekančios įstaigos vadovo sudaryta vertinimo komisija.
+Valstybės tarnybos tvarkymo funkcijas atliekančios įstaigos vadovas vertinimo
+komisiją sudaro iš skirtingų valstybės ar savivaldybių institucijų ar
+įstaigų valstybės
+tarnautojų. Savivaldybės administratorių, savivaldybės kontrolierių ir
+savivaldybės institucijų ar įstaigų valstybės tarnautojų vertinimo komisijos
+narius vertina savivaldybės tarybos sudaryta vertinimo komisija.]
+
 4.
 Vertinimo komisija sudaroma dvejiems metams. Vertinimo komisija
 susideda iš 5 arba 7 valstybės tarnautojų. Jei valstybės ar
@@ -688,6 +706,9 @@ skundžiami Administracinių bylų teisenos įstatymo nustatyta tvarka.
 16. Valstybės tarnautojų kvalifikacinių klasių suteikimo
 tvarką, taip pat valstybės tarnautojų tarnybinės veiklos vertinimo
 kriterijus ir valstybės tarnautojų vertinimo tvarką nustato Vyriausybė.
+Straipsnio
+pakeitimai:
+[Nr. IX-1254](../../pakeitimai/2002/IX-1254.md), 2002-12-10, Žin., 2002, Nr. 123-5541 (2002-12-24), įsigalioja nuo 2003-01-01
 
 VI SKYRIUS
 DARBO UŽMOKESTIS
@@ -756,10 +777,10 @@ atliekamų viršijant nustatytą darbo trukmę, atlikimą. Papildomos užduotys
 valstybės tarnautojui turi būti suformuluotos raštu.
 2. Šio straipsnio 1 dalies 3 punkte nurodyta priemoka negali
 būti mokama ilgiau kaip vienerius metus nuo jos paskyrimo, išskyrus politinio
-(asmeninio) pasitikėjimo valstybės tarnautojus. Jei valstybės tarnautojui
-ilgiau negu vienerius metus tenka dirbti šio straipsnio 1 dalies 3 punkte
-nurodytomis sąlygomis, laikoma, kad jos įgavo nuolatinį pobūdį. Šiuo atveju
-sprendžiama dėl valstybės tarnautojo pareigybės aprašymo papildymo.
+(asmeninio) pasitikėjimo valstybės tarnautojus. Jei valstybės tarnautojui ilgiau
+negu vienerius metus tenka dirbti šio straipsnio 1 dalies 3 punkte nurodytomis
+sąlygomis, laikoma, kad jos įgavo nuolatinį pobūdį. Šiuo atveju sprendžiama dėl
+valstybės tarnautojo pareigybės aprašymo papildymo.
 3. Šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytos priemokos negali
 viršyti 60 procentų pareiginės algos.
 
@@ -826,15 +847,15 @@ kurį valstybės tarnautojas nėjo pareigų dėl ligos ar atostogų.
 nuobaudą.
 4. Kai paaiškėja,
 kad tarnybinis nusižengimas turi baudžiamosios veikos ar administracinio teisės
-pažeidimo požymių, tarnybinių nuobaudų skyrimo procedūra sustabdoma ir tarnybinio
-patikrinimo medžiaga perduodama institucijai, kompetentingai tirti atitinkamas
-bylas. Jeigu atsisakoma iškelti baudžiamąją arba administracinę bylą ar asmuo
-atleidžiamas nuo baudžiamosios arba administracinės atsakomybės, tarnybinės
-nuobaudos skyrimo procedūra tęsiama ir tarnybinė nuobauda turi būti paskirta ne
-vėliau kaip per vieną mėnesį nuo šių sąlygų atsiradimo, jei po atitinkamą bylą
-tirti kompetentingos institucijos sprendimo priėmimo nepraėjo daugiau kaip
-vieneri metai. Jei daugiau kaip vienerių metų terminas praėjo, tarnybinės
-nuobaudos skyrimo procedūra nutraukiama.
+pažeidimo požymių, tarnybinių nuobaudų skyrimo procedūra sustabdoma ir
+tarnybinio patikrinimo medžiaga perduodama institucijai, kompetentingai tirti
+atitinkamas bylas. Jeigu atsisakoma iškelti baudžiamąją arba administracinę
+bylą ar asmuo atleidžiamas nuo baudžiamosios arba administracinės atsakomybės,
+tarnybinės nuobaudos skyrimo procedūra tęsiama ir tarnybinė nuobauda turi būti
+paskirta ne vėliau kaip per vieną mėnesį nuo šių sąlygų atsiradimo, jei po
+atitinkamą bylą tirti kompetentingos institucijos sprendimo priėmimo nepraėjo
+daugiau kaip vieneri metai. Jei daugiau kaip vienerių metų terminas praėjo,
+tarnybinės nuobaudos skyrimo procedūra nutraukiama.
 5. Tarnybines nuobaudas skiria valstybės tarnautoją į pareigas priėmęs
 asmuo.
 6. Sprendimas dėl tarnybinės nuobaudos paskyrimo gali būti skundžiamas
@@ -892,20 +913,20 @@ savivaldybės institucijos vadovas ir nariai privalo solidariai atlyginti
 valstybės ir savivaldybės institucijai ir įstaigai žalą, padarytą dėl
 kolegialios institucijos sprendimų, priimtų pažeidžiant Lietuvos Respublikos
 įstatymus ir kitus teisės aktus. Nuo pareigos atlyginti žalą atleidžiami tie
-asmenys, kurie balsavo prieš tokį sprendimą arba nedalyvavo posėdyje jį priimant
-ir per 7 dienas po to, kai sužinojo ar turėjo sužinoti apie tokį sprendimą,
-įteikė institucijos vadovui rašytinį pareiškimą. Kolegialios valstybės ar
-savivaldybės institucijos vadovo ir nario atsistatydinimas ar atšaukimas iš
-pareigų neatleidžia jų nuo padarytos dėl jų kaltės žalos atlyginimo. Ginčus dėl
-žalos atlyginimo sprendžia teismas.
+asmenys, kurie balsavo prieš tokį sprendimą arba nedalyvavo posėdyje jį
+priimant ir per 7 dienas po to, kai sužinojo ar turėjo sužinoti apie tokį
+sprendimą, įteikė institucijos vadovui rašytinį pareiškimą. Kolegialios
+valstybės ar savivaldybės institucijos vadovo ir nario atsistatydinimas ar
+atšaukimas iš pareigų neatleidžia jų nuo padarytos dėl jų kaltės žalos
+atlyginimo. Ginčus dėl žalos atlyginimo sprendžia teismas.
 
 34 straipsnis. Nušalinimas nuo pareigų
 1. Valstybės
 tarnautojui, kuris pasirodė tarnyboje (darbe) neblaivus, apsvaigęs nuo
 narkotinių ar toksinių medžiagų, tiesioginis jo vadovas tą dieną gali neleisti
-dirbti ir sustabdyti darbo užmokesčio mokėjimą. Kitais atvejais nušalinti
-valstybės tarnautoją nuo pareigų tiesioginis jo vadovas gali tik įstatymų
-nustatytais pagrindais.
+dirbti ir sustabdyti darbo užmokesčio mokėjimą. Kitais atvejais nušalinti valstybės
+tarnautoją nuo pareigų tiesioginis jo vadovas gali tik įstatymų nustatytais
+pagrindais.
 2. Tiesioginis
 valstybės tarnautojo vadovas nušalina valstybės tarnautoją nuo pareigų ir
 sustabdo jam darbo užmokesčio mokėjimą, remdamasis pagal įstatymus turinčių
@@ -951,8 +972,8 @@ ar savivaldybių tarybų rinkimuose suteikiamos įstatymų nustatyta tvarka.
 
 38 straipsnis. Atostogos kvalifikacijai tobulinti
 1.
-Karjeros valstybės tarnautojui, turinčiam ne trumpesnį kaip
-3 mėnesių tarnybos stažą toje valstybės ar savivaldybės
+Karjeros valstybės tarnautojui, turinčiam ne trumpesnį
+kaip 3 mėnesių tarnybos stažą toje valstybės ar savivaldybės
 institucijoje ar įstaigoje, jo ir į pareigas jį priėmusio asmens susitarimu
 gali
 būti suteiktos iki vienerių metų trukmės atostogos kvalifikacijai tobulinti.
@@ -1097,10 +1118,10 @@ miręs užsienyje atlikdamas tarnybines pareigas valstybės tarnautojas laidojam
 valstybės lėšomis. Valstybės tarnautojo, kuris mirė užsienyje atlikdamas
 tarnybines pareigas, palaikų pervežimo į Lietuvą išlaidas apmoka valstybė
 teisės aktų nustatyta tvarka. Valstybės apmokamų laidojimo išlaidų
-aprašą nustato Vyriausybė ar jos įgaliota institucija. Žuvusio valstybės
-tarnautojo šeimai išmokama vienkartinė 12 mėnesių jo gauto vidutinio darbo
-užmokesčio dydžio pašalpa. Ši pašalpa išmokama neatsižvelgiant į iš Valstybinio
-socialinio draudimo fondo mokamą laidojimo pašalpą.
+aprašą nustato Vyriausybė ar jos įgaliota institucija. Žuvusio valstybės tarnautojo
+šeimai išmokama vienkartinė 12 mėnesių jo gauto vidutinio darbo užmokesčio
+dydžio pašalpa. Ši pašalpa išmokama neatsižvelgiant į iš Valstybinio socialinio
+draudimo fondo mokamą laidojimo pašalpą.
 4. Valstybės tarnautojams yra garantuojama einamos pareigos ir nustatytas darbo užmokestis:
 1) kai valstybės tarnautojai valstybės ar savivaldybės institucijos ar įstaigos vadovo
 sprendimu yra pasiųsti į šio Įstatymo nustatytą mokymą;
@@ -1136,8 +1157,8 @@ tarptautinių organizacijų, taip pat į kitų valstybių arba tarptautines
 institucijas valstybės tarnautojais, garantuojamos einamos pareigos, jeigu iki
 išvykimo jie buvo karjeros valstybės tarnautojai.
 6. Valstybės
-tarnautojas turi teisę Vyriausybės nustatyta tvarka gauti išmokas už komandiruotės
-išlaidas.
+tarnautojas turi teisę Vyriausybės nustatyta tvarka gauti išmokas už
+komandiruotės išlaidas.
 7.
 Įstaigos vadovo ar karjeros valstybės tarnautojo, kuriems suėjo 62 metai ir 6
 mėnesiai, valstybės tarnyba gali būti pratęsta. Šio amžiaus sukakusio valstybės
@@ -1199,8 +1220,8 @@ alternatyviosios krašto apsaugos tarnybos, per ilgesnį negu 2 mėnesių termin
 negrįžta į eitas pareigas;
 12) į tas pareigas
 teismo sprendimu grąžinamas anksčiau jas ėjęs valstybės tarnautojas arba
-paaiškėja, kad priimant valstybės tarnautoją į pareigas buvo pažeisti šio
-Įstatymo reikalavimai ir šių pažeidimų neįmanoma pašalinti;
+paaiškėja, kad priimant valstybės tarnautoją į pareigas buvo pažeisti šio Įstatymo
+reikalavimai ir šių pažeidimų neįmanoma pašalinti;
 13) nedirba
 dėl laikino nedarbingumo ilgiau kaip 120 kalendorinių dienų iš eilės arba
 ilgiau kaip 140 dienų per paskutinius 12 mėnesių, jei įstatymų nenustatyta, kad
@@ -1211,8 +1232,8 @@ negali eiti savo pareigų;
 tarnautojui įstatymų nustatyta tvarka atimtos specialios teisės, susijusios su
 jo tiesioginių pareigų atlikimu;
 15) paskirta tarnybinė nuobauda – atleidimas iš pareigų;
-16) įsiteisėja teismo nuosprendis, kuriuo jam paskirta bausmė už sunkų
-nusikaltimą ar nusikaltimą valstybės tarnybai arba bausmė, dėl kurios jis
+16) įsiteisėja teismo nuosprendis, kuriuo jam paskirta bausmė už
+sunkų nusikaltimą ar nusikaltimą valstybės tarnybai arba bausmė, dėl kurios jis
 negali eiti savo pareigų;
 17) nesutinka sudaryti darbo sutarties, kai jo pareigybė
 nepriskiriama valstybės tarnautojų pareigybėms.
@@ -1246,14 +1267,14 @@ kategorijos valstybės tarnautojams yra vienodas. Pradėję eiti pareigas karjer
 valstybės tarnautojai, kurie prieš tai nėra išklausę įvadinio mokymo
 bendrųjų programų, per metus nuo priėmimo į pareigas dienos privalo jas
 išklausyti;
-2) kvalifikacijos tobulinimas – tęstinės studijos, specialių
-profesinių žinių plėtimas, valstybės valdymo ir administravimo įgūdžių bei
-gebėjimų tobulinimas paties valstybės tarnautojo arba valstybės ar savivaldybės
-institucijos ar įstaigos iniciatyva per visą tarnybos einant pareigas arba
-siekiant aukštesnių valstybės tarnautojo pareigų laiką. Valstybės tarnautojai,
-pradėję eiti 18–20 kategorijų pareigas, per dvejus metus nuo paskyrimo į šias
-pareigas dienos privalo išklausyti patvirtintas 18–20 kategorijų valstybės
-tarnautojų mokymo programas.
+2) kvalifikacijos tobulinimas – tęstinės studijos, specialių profesinių
+žinių plėtimas, valstybės valdymo ir administravimo įgūdžių bei gebėjimų
+tobulinimas paties valstybės tarnautojo arba valstybės ar savivaldybės institucijos
+ar įstaigos iniciatyva per visą tarnybos einant pareigas arba siekiant
+aukštesnių valstybės tarnautojo pareigų laiką. Valstybės tarnautojai, pradėję
+eiti 18–20 kategorijų pareigas, per dvejus metus nuo paskyrimo į šias pareigas
+dienos privalo išklausyti patvirtintas 18–20 kategorijų valstybės tarnautojų
+mokymo programas.
 2. Valstybės tarnautojų mokymo programos rengiamos pagal vidaus
 reikalų ministro nustatytus mokymo programų turinio reikalavimus.
 Kvalifikacijos tobulinimo bendrąsias programas integracijos į Europos Sąjungą
@@ -1269,10 +1290,10 @@ Valstybės ir savivaldybių institucijų ir įstaigų valstybės tarnautojų mok
 valstybės ir savivaldybių biudžetuose numatomos lėšos. Jos turi sudaryti ne
 mažiau kaip 1 procentą ir ne daugiau kaip 5 procentus valstybės tarnautojų
 darbo užmokesčiui nustatytų asignavimų.
-2. Jei mokymas trunka ilgiau kaip 3 mėnesius ir finansuojamas iš
-valstybės ar savivaldybės biudžeto, su valstybės tarnautoju turi būti sudaroma
-sutartis dėl mokymui skirtų lėšų grąžinimo. Šioje sutartyje turi būti numatyta,
-kad lėšas valstybės tarnautojas grąžina, jeigu jis:
+2. Jei mokymas trunka ilgiau kaip 3 mėnesius ir finansuojamas iš valstybės
+ar savivaldybės biudžeto, su valstybės tarnautoju turi būti sudaroma sutartis
+dėl mokymui skirtų lėšų grąžinimo. Šioje sutartyje turi būti numatyta, kad
+lėšas valstybės tarnautojas grąžina, jeigu jis:
 1) savo noru atsistatydina iš valstybės tarnautojo pareigų anksčiau negu
 po vienerių metų nuo mokymo pabaigos;
 2) dėl tarnybinės nuobaudos atleidžiamas iš pareigų.
@@ -1610,8 +1631,7 @@ balandžio 1 d.
 14.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-815](../../pakeitimai/2002/IX-815.md), 2002-03-28,
-Žin., 2002, Nr. 38-1362 (2002-04-10)
+[Nr. IX-815](../../pakeitimai/2002/IX-815.md), 2002-03-28, Žin., 2002, Nr. 38-1362 (2002-04-10)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 15, 16, 27, 59 STRAIPSNIŲ IR 1 BEI 2 PRIEDĖLIŲ PAKEITIMO
 ĮSTATYMAS
@@ -1651,10 +1671,19 @@ Respublikos Seimas, Įstatymas
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 17 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 
+19.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-1254](../../pakeitimai/2002/IX-1254.md), 2002-12-10, Žin., 2002, Nr. 123-5541 (2002-12-24)
+VALSTYBĖS
+TARNYBOS ĮSTATYMO 22 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis
+Įstatymas įsigalioja nuo 2003 m. sausio 1 d.
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2002-12-06)
+Aušrinė Trapinskienė (2002-12-24)
 
 autrap@lrs.lt
