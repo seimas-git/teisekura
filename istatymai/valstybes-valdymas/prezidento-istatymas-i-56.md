@@ -174,6 +174,10 @@ Išėjusiam iš valstybės tarnybos Respublikos Prezidentui iki gyvos galvos:
 1) nustatoma 50 procentų Respublikos Prezidento darbo užmokesčio dydžio pensija per mėnesį;
 
 2) suteikiama poilsiavietė su aptarnavimu, taip pat apsauga ir transportas. Aptarnaujančių asmenų skaičių, apsaugos ir transporto priemonių kiekį nustato Lietuvos Respublikos Vyriausybė.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos Prezidento įstatymo 20 straipsnio 2 dalis ta apimtimi, kuria Respublikos Prezidento pensijos nustatymas susiejamas su buvusio Respublikos Prezidento išėjimu iš valstybės tarnybos, prieštarauja Lietuvos Respublikos Konstitucijos 77 straipsnio 1 daliai.
+
+Straipsnio dalies pakeitimai:
+2002-06-19, Žin., 2002, Nr. 62-2515 (2002-06-21), i. k. 1021000NUTARG021955
 
 Respublikos Prezidentai laidojami valstybės lėšomis.
 
@@ -199,3 +203,8 @@ Lietuvos Respublikos Prezidento įstatymo 6 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-180](../../pakeitimai/2001/IX-180.md), 2001-02-20, Žin., 2001, Nr. 21-688 (2001-03-09), i. k. 1011010ISTA00IX-180
 Lietuvos Respublikos Prezidento įstatymo 18 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+2002-06-19, Žin., 2002, Nr. 62-2515 (2002-06-21), i. k. 1021000NUTARG021955
+Dėl Lietuvos Respublikos valstybinių pensijų įstatymo 7, 11, 15 straipsnių pakeitimo ir papildymo įstatymo, Lietuvos Respublikos valstybinių pensijų įstatymo 7 straipsnio 1 bei 4 dalių ir Lietuvos Respublikos Prezidento įstatymo 20 straipsnio 2 dalies atitikties Lietuvos Respublikos Konstitucijai
