@@ -9,6 +9,13 @@ Lietuvos Respublikos Seimas, atsižvelgdamas į tai, kad Lietuvoje nėra sukurta
 
 1 straipsnis. Teisė gauti mokslininkų valstybinę pensiją
 
+Teisę gauti mokslininkų valstybinę pensiją turi nuolat Lietuvos Respublikoje gyvenantys asmenys, kuriems įstatymų nustatyta tvarka Lietuvos Respublikoje yra suteiktas ar nostrifikuotas mokslo laipsnis arba pedagoginis mokslo vardas.
+
+Nuolat Lietuvos Respublikoje gyvenančiais asmenimis laikomi Lietuvos Respublikos piliečiai, kurių duomenys apie gyvenamąją vietą Lietuvos Respublikoje yra įrašyti į Lietuvos Respublikos gyventojų registrą arba kurie, vadovaujantis Lietuvos Respublikos civiliniu kodeksu, Lietuvos Respublikos Vyriausybės nustatyta tvarka yra pripažinti turinčiais nuolatinę gyvenamąją vietą Lietuvos Respublikoje, arba nuolat Lietuvos Respublikoje gyvenantys užsieniečiai.
+
+Straipsnio pakeitimai:
+[Nr. IX-1298](../../pakeitimai/2003/IX-1298--mokslininku-valstybiniu-pensiju-laikinasis-istatymas-i-732.md), 2003-01-21, Žin., 2003, Nr. 14-538 (2003-02-07), i. k. 1031010ISTA0IX-1298
+
 2 straipsnis. Mokslininkų valstybinių pensijų mokėjimo šaltiniai
 
 Mokslininkų valstybinės pensijos mokamos iš Lietuvos Respublikos valstybės biudžeto.
@@ -83,3 +90,8 @@ Lietuvos Respublikos mokslininkų valstybinių pensijų laikinojo įstatymo 4, 5
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-920](../../pakeitimai/2002/IX-920.md), 2002-05-30, Žin., 2002, Nr. 60-2414 (2002-06-19), i. k. 1021010ISTA00IX-920
 Lietuvos Respublikos mokslininkų valstybinių pensijų laikinojo įstatymo 3 straipsnio pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1298](../../pakeitimai/2003/IX-1298--mokslininku-valstybiniu-pensiju-laikinasis-istatymas-i-732.md), 2003-01-21, Žin., 2003, Nr. 14-538 (2003-02-07), i. k. 1031010ISTA0IX-1298
+Lietuvos Respublikos pilietybės įstatymo įgyvendinimo įstatymo, Valstybinių socialinio draudimo pensijų įstatymo, Šalpos (socialinių) pensijų įstatymo, Mokslininkų valstybinių pensijų laikinojo įstatymo, Valstybinių pensijų įstatymo pakeitimo ir papildymo įstatymas
