@@ -416,9 +416,12 @@ Vyriausybės Ekstremalių situacijų komisija:
 
 3) vykdo kitas šios komisijos nuostatuose numatytas užduotis ir funkcijas.
 
-24 straipsnis. Apskrities valdytojas
+24 straipsnis. Apskrities viršininkas
 
-Apskrities, kurios teritorijoje yra numatomas statyti arba pradėtas statyti branduolinės energetikos objektas, valdytojas, vykdydamas šio objekto priežiūrą ir kontrolę, veikia laikydamasis įgaliojimų, kuriuos jam suteikia Lietuvos Respublikos apskrities valdymo, šis ir kiti Lietuvos Respublikos įstatymai bei poįstatyminiai aktai.
+Apskrities, kurios teritorijoje yra numatomas statyti arba pradėtas statyti branduolinės energetikos objektas, viršininkas, vykdydamas šio objekto priežiūrą ir kontrolę, veikia laikydamasis įgaliojimų, kuriuos jam suteikia Lietuvos Respublikos apskrities valdymo, šis ir kiti Lietuvos Respublikos įstatymai bei poįstatyminiai aktai.
+
+Straipsnio pakeitimai:
+[Nr. VIII-335](../../pakeitimai/1997/VIII-335.md), 1997-06-26, Žin., 1997, Nr. 66-1605 (1997-07-11), i. k. 0971010ISTAVIII-335
 
 KETVIRTASIS SKIRSNIS
 LICENCIJAVIMO BRANDUOLINĖJE ENERGETIKOJE PAGRINDINĖS SĄLYGOS
@@ -534,11 +537,15 @@ Straipsnio punkto pakeitimai:
 
 32 straipsnis. Branduolinės energetikos objektų statybos valstybinė kontrolė ir priežiūra
 
-1. Leidimą statyti branduolinės energetikos objektą nustatyta tvarka išduoda apskrities valdytojo administracija.
+1. Leidimą statyti branduolinės energetikos objektą nustatyta tvarka išduoda apskrities viršininko administracija.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-335](../../pakeitimai/1997/VIII-335.md), 1997-06-26, Žin., 1997, Nr. 66-1605 (1997-07-11), i. k. 0971010ISTAVIII-335
 
 2. Branduolinės energetikos objektų statybos valstybinė kontrolė ir priežiūra atliekama visose pagrindinėse darbų vykdymo stadijose: objekto projektavimo ir statybos metu, perduodant jį eksploatuoti, eksploatuojant ir nutraukiant eksploataciją.
 
-3. Visose darbų vykdymo stadijose branduolinės saugos, radiacinės apsaugos ir kituose norminiuose aktuose nustatytų sąlygų bei reikalavimų įgyvendinimą kontroliuoja ir prižiūri pagal kompetenciją: Valstybinė atominės energetikos saugos inspekcija, Sveikatos apsaugos ministerija, Aplinkos apsaugos ministerija, Statybos ir urbanistikos ministerija, Socialinės apsaugos ir darbo ministerija, Vidaus reikalų ministerija, Valstybės saugumo departamentas ir apskrities valdytojas.
+3. Visose darbų vykdymo stadijose branduolinės saugos, radiacinės apsaugos ir kituose norminiuose aktuose nustatytų sąlygų bei reikalavimų įgyvendinimą kontroliuoja ir prižiūri pagal kompetenciją: Valstybinė atominės energetikos saugos inspekcija, Sveikatos apsaugos ministerija, Aplinkos apsaugos ministerija, Statybos ir urbanistikos ministerija, Socialinės apsaugos ir darbo ministerija, Vidaus reikalų ministerija, Valstybės saugumo departamentas ir apskrities viršininkas.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-335](../../pakeitimai/1997/VIII-335.md), 1997-06-26, Žin., 1997, Nr. 66-1605 (1997-07-11), i. k. 0971010ISTAVIII-335
 
 33 straipsnis. Sanitarinė apsaugos ir stebėjimo zonos
 
@@ -601,9 +608,10 @@ Straipsnio dalies pakeitimai:
 
 38 straipsnis. Atominę elektrinę eksploatuojančios organizacijos pareigos rengiantis nutraukti objekto eksploataciją
 
-1. Atominę elektrinę eksploatuojanti organizacija, ketinanti nutraukti objekto eksploataciją, turi prieš 5 metus pateikti VATESI eksploatacijos nutraukimo programą, atitinkančią elektrinės statybos įstatymą, suderintą su Ūkio ministerija, Aplinkos apsaugos ministerija, Sveikatos apsaugos ministerija, Socialinės apsaugos ir darbo ministerija, apskrities valdytoju bei vietos savivaldos institucija, kurios teritorija ar jos dalis yra objekto sanitarinėje apsaugos zonoje. Programoje turi būti numatytos įrenginių demontavimo, konservavimo, radioaktyviųjų medžiagų tvarkymo ir objekto vėlesnės kontrolės bei priežiūros priemonės.
+1. Atominę elektrinę eksploatuojanti organizacija, ketinanti nutraukti objekto eksploataciją, turi prieš 5 metus pateikti VATESI eksploatacijos nutraukimo programą, atitinkančią elektrinės statybos įstatymą, suderintą su Ūkio ministerija, Aplinkos apsaugos ministerija, Sveikatos apsaugos ministerija, Socialinės apsaugos ir darbo ministerija, apskrities viršininku bei vietos savivaldos institucija, kurios teritorija ar jos dalis yra objekto sanitarinėje apsaugos zonoje. Programoje turi būti numatytos įrenginių demontavimo, konservavimo, radioaktyviųjų medžiagų tvarkymo ir objekto vėlesnės kontrolės bei priežiūros priemonės.
 Straipsnio dalies pakeitimai:
 [Nr. VIII-249](../../pakeitimai/1997/VIII-249.md), 1997-06-10, Žin., 1997, Nr. 59-1368 (1997-06-25), i. k. 0971010ISTAVIII-249
+[Nr. VIII-335](../../pakeitimai/1997/VIII-335.md), 1997-06-26, Žin., 1997, Nr. 66-1605 (1997-07-11), i. k. 0971010ISTAVIII-335
 
 2. Ne vėliau kaip prieš 3 metus iki eksploatacijos nutraukimo atominę elektrinę eksploatuojanti organizacija turi gauti iš VATESI licenciją eksploatacijai nutraukti.
 
@@ -909,3 +917,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-249](../../pakeitimai/1997/VIII-249.md), 1997-06-10, Žin., 1997, Nr. 59-1368 (1997-06-25), i. k. 0971010ISTAVIII-249
 Lietuvos Respublikos branduolinės energijos įstatymo 7, 9, 26, 29, 30, 37, 38, 71 ir 74 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-335](../../pakeitimai/1997/VIII-335.md), 1997-06-26, Žin., 1997, Nr. 66-1605 (1997-07-11), i. k. 0971010ISTAVIII-335
+Lietuvos Respublikos branduolinės energijos įstatymo 24, 32, 38 straipsnių pakeitimo įstatymas
