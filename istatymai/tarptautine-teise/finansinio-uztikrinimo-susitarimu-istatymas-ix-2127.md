@@ -69,7 +69,7 @@ BENDROSIOS NUOSTATOS
 
 20. Pagrindinė sutarties šalis – kaip ši sąvoka apibrėžta Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatyme ar kitos Europos Sąjungos valstybės narės įmonė, atitinkanti tos valstybės teisės aktuose nustatytą pagrindinės sutarties šalies apibrėžimą.
 
-21. Pateiktas finansinis užstatas – finansinis užstatas, kuris yra perduotas, laikomas, užregistruotas ar kitaip priskirtas valdyti ar kontroliuoti užstato turėtojui ar asmeniui, veikiančiam užstato turėtojo vardu.
+21. Pateiktas finansinis užstatas – finansinis užstatas, kuris yra perduotas, laikomas, užregistruotas ar  kitaip priskirtas valdyti ar kontroliuoti užstato turėtojui ar asmeniui, veikiančiam užstato turėtojo vardu.
 
 22. Pinigai – lėšos sąskaitose bet kuria valiuta ar kitos grąžintinos lėšos, tokios kaip pinigų rinkos depozitai, išskyrus grynuosius pinigus.
 
@@ -277,7 +277,7 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 LAIKINAI EINANTIS
-RESPUBLIKOS PREZIDENTO PAREIGAS                                         ARTŪRAS PAULAUSKAS
+RESPUBLIKOS PREZIDENTO PAREIGAS                                      ARTŪRAS PAULAUSKAS
 
 Lietuvos Respublikos
 2004 m. balandžio 15 d.
