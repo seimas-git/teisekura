@@ -1,129 +1,118 @@
 Įstatymas paskelbtas: Žin. 1993, Nr. 71-1326, i. k. 0931010ISTA000I-323
 
-LIETUVOS RESPUBLIKOS MELIORACIJOS ĮSTATYMAS
+Nauja redakcija nuo 2004-02-21:
+[Nr. IX-2009](../../pakeitimai/2004/IX-2009.md), 2004-02-05, Žin. 2004, Nr. 28-877 (2004-02-21), i. k. 1041010ISTA0IX-2009
+
+LIETUVOS RESPUBLIKOS MELIORACIJOS  ĮSTATYMAS
 
 1993 m. gruodžio 9 d. Nr. I-323
 Vilnius
 
-I SKYRIUS.
-BENDRIEJI NUOSTATAI
+I SKYRIUS
+BENDROSIOS NUOSTATOS
 
-1 straipsnis. Pagrindinės sąvokos
+1 straipsnis. Įstatymo paskirtis
 
-Melioracija – tai žemės gerinimas hidrotechninėmis, kultūrtechninėmis, agromelioracinėmis ir kitomis priemonėmis, norint sureguliuoti dirvožemio vandens, šilumos ir oro režimą, sudaryti geresnes sąlygas žemdirbystei, išsaugoti ir padidinti dirvos derlingumą, formuoti racionalią žemėveikslių struktūrą.
+Šis Įstatymas nustato melioracijos statinių nuosavybės santykius, žemės savininkų ir kitų naudotojų teises ir pareigas, susijusias su melioracijos statinių statyba, naudojimu ir apsauga, taip pat melioracijos organizavimą, valdymą, projektavimą, ekspertizę, melioruotos žemės ir melioracijos statinių apskaitą bei melioracijos finansavimo tvarką.
 
-Melioracijos įrenginiai – drenažas, grioviai, pylimai ir kiti hidrotechnikos statiniai, drėkinimo įrenginiai ir melioruotoje žemėje esantys vidaus keliai.
+2 straipsnis. Pagrindinės šio Įstatymo sąvokos
 
-Melioracijos darbai – melioracijos įrenginių statyba, rekonstrukcija, remontas, šių įrenginių priežiūra, taip pat kitų melioracijos priemonių įgyvendinimas.
+1. Bendro naudojimo melioracijos sistema – grupė melioracijos statinių, esančių dviejų ar daugiau melioruotos žemės savininkų ar kitų naudotojų žemės sklypuose.
 
-Melioracijos įrenginių naudotojas – žemės savininkas ar nuomininkas, kurio žemėje esantys melioracijos įrenginiai priskirti jam naudoti arba yra žemės savininko nuosavybė.
+2. Melioracija – dirvožemio gerinimas hidrotechninėmis, kultūrtechninėmis, agromelioracinėmis ir kitomis priemonėmis siekiant sureguliuoti dirvožemio vandens, šilumos ir oro režimą, sudaryti geresnes sąlygas žemdirbystei, išsaugoti ir padidinti dirvos derlingumą, formuoti racionalią ūkio žemėvaldą.
 
-2 straipsnis. Įstatymo paskirtis
+3. Melioracijos darbai – naujų melioracijos statinių statyba, esamų melioracijos statinių rekonstravimas, remontas, nugriovimas, šių statinių priežiūra, taip pat kultūrtechninių, agromelioracinių ir agrocheminių dirvos gerinimo priemonių įgyvendinimas.
 
-Šis įstatymas reglamentuoja melioracijos įrenginių projektavimo, naudojimo, apsaugos, melioracijos darbų organizavimo, finansavimo bei atlikimo tvarką, fizinių ir juridinių asmenų bei valstybinių institucijų teisinius santykius melioracijos srityje.
+4. Melioracijos sistema – grupė melioracijos statinių, kurie yra susiję funkciniais ryšiais ir išsidėstę konkrečiame melioruotos žemės plote.
 
-3 straipsnis. Melioracijos darbų objektas
+5. Melioracijos statiniai – melioracijai naudojami įvairūs statiniai (grioviai, slenksčiai, greitvietės, vandens pralaidos, drenažo rinktuvai ir sausintuvai, siurblinės, tvenkinių žemės užtvankos, pylimai, drėkinimo vamzdynai, šuliniai, vandens nuleistuvai ir kiti).
 
-Melioracijos darbų objektas yra privati ir valstybinė žemė bei joje esantys melioracijos įrenginiai.
+6. Melioruota žemė – žemės sklypas su įrengta ir veikiančia melioracijos sistema bei įgyvendintomis kultūrtechninėmis, agromelioracinėmis ir kitomis priemonėmis, sudarančiomis palankias sąlygas žemdirbystei vystyti.
 
-4 straipsnis. Melioracijos įrenginių priklausomybė,  privatizavimas
+7. Ūkinė melioracijos sistema – grupė melioracijos statinių, esančių viename melioruotos žemės sklype.
 
-Melioracijos įrenginiai, pastatyti biudžeto lėšomis, žemės savininkams arba valstybinės žemės nuomininkams priskiriami naudoti Lietuvos Respublikos Vyriausybės nustatyta tvarka.
+II SKYRIUS
+MELIORACIJOS STATINIŲ NUOSAVYBĖ
 
-Melioracijos įrenginiai privatizuojami Lietuvos Respublikos įstatymų nustatyta tvarka.
+3 straipsnis. Melioracijos statinių nuosavybė
 
-5 straipsnis. Melioracijos darbų organizavimas ir valdymas
+1. Žemės sklype esantys melioracijos statiniai yra žemės sklypo priklausiniai ir nuosavybės teise priklauso žemės sklypo savininkui, jeigu sutartis nenustato kitaip, išskyrus valstybei nuosavybės teise priklausančius melioracijos ir hidrotechnikos statinius, nurodytus šio straipsnio 2 dalyje.
 
-Melioracijos krypčių ir prioritetų programas tvirtina Lietuvos Respublikos Vyriausybė.
+2. Valstybei nuosavybės teise priklauso: sureguliuoti upeliai, grioviai, nuvedantys vandenį nuo daugiau kaip vieno žemės savininko ar kito naudotojo sklypo, juose esantys melioracijos statiniai, tvenkinių, kurie ribojasi su dviejų ir daugiau žemės savininkų ar kitų naudotojų žeme, hidrotechnikos statiniai, polderiai ir kitos melioracijos sistemos, jeigu jose mechaniškai keliamas vanduo, kanalizuoti grioviai ir drenažo rinktuvai, jeigu jų skersmuo yra 12,5 cm ir didesnis ir jeigu jie yra pastatyti už valstybės lėšas, nepaisant to, kas yra žemės sklypo, kuriame yra šie melioracijos statiniai, savininkas.
 
-Lietuvos Respublikos žemės ir miškų ūkio ministerija rengia melioracijos programas, nustato melioracijos prioritetus, rengia ir tvirtina norminius aktus melioracijos klausimais, atlieka melioracijos darbų valstybinę priežiūrą, sudaro melioracijos įrenginių kadastrą, koordinuoja valstybinių melioracijos tarnybų veiklą.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
+III SKYRIUS
+ŽEMĖS SAVININKŲ AR KITŲ NAUDOTOJŲ TEISĖS IR PAREIGOS, SUSIJUSIOS SU MELIORACIJOS STATINIŲ STATYBA, NAUDOJIMU IR APSAUGA
 
-Apskrities viršininkas atlieka valstybinę melioracijos ir hidrotechnikos įrenginių priežiūrą. Valstybei priklausančius melioracijos ir hidrotechnikos įrenginius patikėjimo teise valdo, naudoja ir jais disponuoja savivaldybės. Savivaldybės valdyba organizuoja šių įrenginių eksploatavimą, atlieka iš biudžeto finansuojamų melioracijos darbų užsakovo funkcijas. Savivaldybės administracija tvarko valstybinę melioracijos ir hidrotechnikos įrenginių apskaitą. Savivaldybės meras atsako už šio įstatymo bei Lietuvos Respublikos Vyriausybės nutarimų melioracijos klausimais įgyvendinimą.
-Straipsnio dalies pakeitimai:
-[Nr. I-943](../../pakeitimai/1995/I-943.md), 1995-06-13, Žin., 1995, Nr. 53-1298 (1995-06-28), i. k. 0951010ISTA000I-943
-[Nr. IX-634](../../pakeitimai/2001/IX-634.md), 2001-12-10, Žin., 2001, Nr. 110-3985 (2001-12-29), i. k. 1011010ISTA00IX-634
-Straipsnio dalies pakeitimai:
-[Nr. VIII-313](../../pakeitimai/1997/VIII-313.md), 1997-06-26, Žin., 1997, Nr. 65-1543 (1997-07-09), i. k. 0971010ISTAVIII-313
+4 straipsnis. Žemės savininkų ar kitų naudotojų teisės
 
-6 straipsnis. Melioracijos projektavimas
+Žemės savininkai ar kiti naudotojai turi teisę:
 
-Melioracija planuojama, melioracijos statybos ir rekonstravimo projektai rengiami pagal patvirtintus teritorinio planavimo bei kitus norminius dokumentus.
+1) nemokamai gauti informaciją iš valstybės ir savivaldybių institucijų apie melioracijos programų, finansuojamų valstybės lėšomis, įgyvendinimą, taip pat informaciją ir techninius dokumentus apie jų žemėje esančius melioracijos statinius;
 
-II SKYRIUS.
-MELIORACIJOS FINANSAVIMAS, VALSTYBINĖ EKSPERTIZĖ IR PRIEŽIŪRA, KADASTRAS
+2) dalyvauti valstybės ir savivaldybių institucijose svarstant melioracijos programas ir projektus, susijusius su jų interesais;
 
-7 straipsnis. Melioracijos finansavimas
+3) reikalauti melioracijos statinių projekto ir jo ekspertizės, jei jų žemėje statomi nauji ar rekonstruojami valstybei nuosavybės teise priklausantys melioracijos statiniai;
 
-Smulkūs melioracijos įrenginių priežiūros darbai visuose ūkiuose, melioracijos darbai užsienio piliečių, firmų bei įmonių, bendrų su užsienio valstybių fiziniais ir juridiniais asmenimis ūkių nuomojamoje žemėje atliekami žemės savininkų arba naudotojų lėšomis.
+4) reikalauti atlyginti nuostolius, jiems padarytus kitų asmenų atliekant melioracijos darbus bendro naudojimo ar valstybei nuosavybės teise priklausančiose melioracijos sistemose arba atsiradusius ne dėl jų kaltės sugedus bendro naudojimo melioracijos sistemų statiniams ar valstybei nuosavybės teise priklausantiems melioracijos statiniams;
 
-Melioracijos įrenginių smulkių priežiūros darbų sąrašą tvirtina Žemės ir miškų ūkio ministerija.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
+5) steigti juridinius asmenis ar sudaryti jungtinės veiklos (partnerystės) sutartis ūkinėms ir bendro naudojimo melioracijos sistemoms statyti ar jų veikimui užtikrinti.
 
-Kiti melioracijos darbai finansuojami iš biudžeto.
+5 straipsnis. Žemės savininkų ar kitų naudotojų pareigos
 
-Eksperimentinių melioracijos objektų statyba, melioracijos programų rengimas, taikomojo pobūdžio melioracijos mokslo darbai finansuojami iš valstybės biudžeto.
+1. Žemės savininkai ar kiti naudotojai turi leisti statyti, prižiūrėti, remontuoti bei rekonstruoti jų žemėje melioracijos statinius, reikalingus kitų savininkų žemei melioruoti. Žemės savininkams ir kitiems naudotojams dėl to padaryti nuostoliai atlyginami įstatymų nustatyta tvarka.
 
-Lietuvos Respublikos Seimas tvirtina biudžeto asignavimus melioracijos darbams pagal tikslinę paskirtį. Biudžeto asignavimai melioracijos darbams turi laiduoti normalų valstybės nuosavybe esančių melioracijos įrenginių funkcionavimą.
+2. Žemės savininkai naujas melioracijos sistemas statyti, melioracijos statinius remontuoti ir rekonstruoti privalo Statybos įstatymo ir kitų teisės aktų nustatyta tvarka.
 
-Stichinių nelaimių metu sugriauti ar sugadinti melioracijos įrenginiai atstatomi Lietuvos Respublikos Vyriausybės nustatyta tvarka.
+6 straipsnis. Melioruotos žemės savininkų ar kitų naudotojų pareigos
 
-8 straipsnis. Valstybinė ekspertizė ir priežiūra
+Melioruotos žemės savininkai ar kiti naudotojai privalo:
 
-Valstybinė melioracijos projektų ekspertizė ir melioracijos darbų valstybinė priežiūra atliekama Lietuvos Respublikos Vyriausybės nustatyta tvarka.
+1) naudoti pagal paskirtį ir prižiūrėti melioruotoje žemėje esančius melioracijos statinius, nuosavybės teise priklausančius žemės savininkui, ir skubiai remontuoti, jei dėl jų gedimo gali būti padaryta žalos kitų asmenų ar valstybės turtui, gamtinei aplinkai;
 
-9 straipsnis. Melioracijos kadastras
+2) valstybei nuosavybės teise priklausančius melioracijos statinius leisti tikrinti valstybinę priežiūrą atliekančioms ir patikėjimo teise juos valdančioms bei eksploatuojančioms institucijoms, o mokymo ir mokslo įstaigų specialistams – nepadarant žalos tirti bei rinkti duomenis apie šių statinių būklę;
 
-Melioruotos žemės ir melioracijos įrenginių kadastras yra sudėtinė valstybinio žemės kadastro dalis ir apima visumą žinių apie teisinę, geografinę ir ūkinę melioruotos žemės ir melioracijos įrenginių padėtį. Melioruotos žemės, melioracijos įrenginių apskaitos, atskaitomybės ir kadastro sudarymo tvarką nustato Žemės ir miškų ūkio ministerija.
+3) pagal iš anksto suderintą su statytoju darbų grafiką leisti atlikti valstybei nuosavybės teise priklausančių melioracijos statinių priežiūros, remonto arba rekonstravimo darbus;
 
-Straipsnio pakeitimai:
-[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
+4) derinti žemės kasimo darbus su kitais, kurių turtui ar interesams gali būti padaryta žala, žemės savininkais ir institucijomis, patikėjimo teise valdančiomis valstybei nuosavybės teise priklausančius melioracijos statinius;
 
-III SKYRIUS.
-LIETUVOS RESPUBLIKOS PILIEČIŲ, ORGANIZACIJŲ IR MELIORACIJOS ĮRENGINIŲ NAUDOTOJŲ TEISĖS BEI PAREIGOS
+5) atlyginti valstybei ar kitam savininkui nuosavybės teise priklausantiems melioracijos statiniams neteisėtais veiksmais padarytą žalą.
 
-10 straipsnis. Teisės
+IV SKYRIUS
+MELIORACIJOS ORGANIZAVIMAS IR VALDYMAS.
+MELIORACIJOS PROJEKTAVIMAS, STATYBA, EKSPERTIZĖ, MELIORUOTOS ŽEMĖS IR MELIORACIJOS STATINIŲ APSKAITA
 
-Fiziniai ir juridiniai asmenys, melioracijos įrenginių naudotojai, turi teisę gauti informaciją apie melioracijos priemonių įgyvendinimą, dalyvauti svarstant žemių melioravimo programas ir projektus, reikalauti melioracijos darbų valstybinės ekspertizės, taip pat reikalauti bausti asmenis, kaltus dėl melioracijos įrenginių gadinimo, atlyginti nuostolius, padarytus atliekant melioracijos darbus arba susidariusius dėl melioracijos įrenginių sugadinimo.
+7 straipsnis. Melioracijos organizavimas ir valdymas
 
-11 straipsnis. Žemės savininkų pareigos
+1. Žemės ūkio ministerija rengia melioracijos programas, nustato melioracijos prioritetus, koordinuoja melioracijos darbų ir melioracijos statinių naudojimo valstybinę priežiūrą, melioruotos žemės ir melioracijos statinių apskaitos tvarkymą bei valstybei nuosavybės teise priklausančius melioracijos statinius patikėjimo teise valdančių institucijų veiklą šioje srityje, kartu su Aplinkos ministerija, kuriai pagal Statybos įstatymą pavesta rengti statybos techninius reglamentus, rengia melioracijos statinių projektavimo, statybos, statinio pripažinimo tinkamu naudoti normatyvinius dokumentus ir juos tvirtina, nustato melioracijos statinių techninių dokumentų pateikimo melioruotos žemės savininkams ar kitiems naudotojams tvarką.
 
-Žemės savininkai turi leisti įrengti jų žemėje melioracijos įrenginius, reikalingus kitų savininkų žemei melioruoti.
+2. Melioracijos darbų ir melioracijos statinių naudojimo valstybinę priežiūrą atlieka apskrities viršininko administracija.
 
-Žemės savininkams ar naudotojams dėl to padaryti nuostoliai turi būti atlyginti, o melioracijos įrenginiais užimta žemė - išpirkta.
+3. Valstybei nuosavybės teise priklausančius melioracijos statinius patikėjimo teise valdo ir naudoja savivaldybės.
 
-12 straipsnis. Valstybei priklausančių melioracijos įrenginių naudotojų pareigos
+4. Naujų melioracijos statinių, išskyrus nurodytų šio Įstatymo 3 straipsnio 2 dalyje, statybą, esamų rekonstravimą, remontą ir priežiūrą organizuoja žemės savininkai.
 
-Valstybei priklausančių melioracijos įrenginių naudotojai privalo:
+8 straipsnis. Melioracijos statinių projektavimas, statyba ir ekspertizė
 
-1) tausoti juos ir neatlygintinai atlikti smulkius jų priežiūros darbus. Neatlikus melioracijos įrenginių nustatytų priežiūros darbų, jie atliekami valstybės lėšomis. Padarytos išlaidos šiems darbams atlikti išieškomos iš melioracijos įrenginių naudotojo Civilinio proceso kodekso nustatyta tvarka;
+1. Melioracijos statinio projektavimas, melioracijos statinio projekto ir melioracijos statinio ekspertizė, statyba, statybos techninė priežiūra, projekto vykdymo priežiūra, statinio pripažinimas tinkamu naudoti bei valstybinė priežiūra atliekama įstatymų nustatyta tvarka.
 
-2) leisti Žemės ir miškų ūkio ministerijos ir valstybinių melioracijos tarnybų įgaliotiems asmenims tikrinti ir, suderinus su naudotojais, remontuoti jų žemėje esančius melioracijos įrenginius, atlikti nustatytus priežiūros darbus;
-Straipsnio punkto pakeitimai:
-[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
+2. Melioracijos statinių projektų, įrašytų į valstybės investicijų programą arba finansuojamų iš Europos Sąjungos struktūrinių ar kitų fondų, ekspertizė privaloma.
 
-3) derinti su valstybinėmis melioracijos tarnybomis melioruotoje žemėje atliekamus žemės kasimo darbus.
+3. Melioracijos statinių projektavimą, melioracijos statinių ir jų projektų ekspertizę (išskyrus avarinių gedimų šalinimo darbus), melioracijos statinių statybą turi teisę atlikti įmonė, turinti Žemės ūkio ministerijos išduotą ar pripažintą kvalifikacinį atestatą verstis konkrečia technine veikla.
 
-13 straipsnis. Projektuojamų objektų reikalavimai
+9 straipsnis. Melioruotos žemės ir melioracijos statinių apskaita
 
-Keliams, geležinkeliams, požeminėms komunikacijoms, dujotiekiams, elektros tiekimo, ryšių linijoms, tiltams, vandens pralaidoms ir kitiems įrenginiams bei statiniams melioruotoje žemėje ir kaimo vietovėje projektuoti privaloma gauti valstybinių melioracijos tarnybų išduotas technines sąlygas ir jų laikytis.
+Melioruotos žemės ir melioracijos statinių apskaita yra sudėtinė žemės informacinės sistemos dalis ir apima visumą žinių apie teisinę, geografinę ir ūkinę melioruotos žemės ir melioracijos statinių būklę. Melioruotos žemės ir melioracijos statinių apskaitos tvarką nustato Žemės ūkio ministerija.
 
-IV SKYRIUS.
-ATSAKOMYBĖ UŽ MELIORACIJOS ĮSTATYMO PAŽEIDIMUS
+V SKYRIUS
+MELIORACIJOS FINANSAVIMAS
 
-14 straipsnis. Teisinė atsakomybė
+10 straipsnis. Melioracijos finansavimas
 
-Asmenys, pažeidę šį įstatymą ar kitų norminių aktų melioracijos klausimais reikalavimus, traukiami drausminėn, administracinėn ir baudžiamojon atsakomybėn pagal Lietuvos Respublikos įstatymus.
+1. Valstybei nuosavybės teise priklausančių melioracijos statinių priežiūros, remonto, rekonstravimo darbus finansuoja valstybė. Seimas tvirtina biudžeto asignavimus melioracijos darbams pagal tikslinę paskirtį.
 
-15 straipsnis. Neteisėta veika padarytos žalos melioracijos įrenginiams atlyginimas
+2. Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka valstybė teikia finansinę paramą melioruotos žemės savininkams melioracijos statinių statybos, rekonstravimo, remonto ir priežiūros darbams atlikti. Tam tikslui naudojamos valstybės biudžeto, Europos Sąjungos struktūrinių ir kitų fondų lėšos.
 
-Juridiniai ir fiziniai asmenys, neteisėta veika padarę žalos melioracijos įrenginiams ir tuo kitų juridinių ir fizinių asmenų turtui bei interesams, privalo atlyginti visus nuostolius ir atstatyti įrenginių būklę.
-
-Valstybei priklausantiems melioracijos įrenginiams padarytus nuostolius išieško valstybinės melioracijos tarnybos.
-
-Nuostolių apskaičiavimo metodiką ir įkainius tvirtina Lietuvos Respublikos Vyriausybė.
+3. Valstybei nuosavybės teise priklausančių melioracijos statinių rekonstravimą dėl būtinumo statyti inžinerinius statinius, nesusijusius su žemės melioravimu, finansuoja inžinerinių statinių statytojai. Kitų melioracijos statinių rekonstravimą dėl būtinumo statyti inžinerinius statinius, nesusijusius su žemės melioravimu, finansuoja inžinerinių statinių statytojai, jeigu nesusitariama kitaip.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -150,3 +139,8 @@ Lietuvos Respublikos melioracijos įstatymo 5 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-634](../../pakeitimai/2001/IX-634.md), 2001-12-10, Žin., 2001, Nr. 110-3985 (2001-12-29), i. k. 1011010ISTA00IX-634
 Lietuvos Respublikos melioracijos įstatymo 5 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2009](../../pakeitimai/2004/IX-2009.md), 2004-02-05, Žin., 2004, Nr. 28-877 (2004-02-21), i. k. 1041010ISTA0IX-2009
+Lietuvos Respublikos melioracijos įstatymo pakeitimo įstatymas
