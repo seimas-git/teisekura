@@ -137,7 +137,9 @@ Straipsnio dalies pakeitimai:
 [Nr. VIII-1558](../../pakeitimai/2000/VIII-1558.md), 2000-02-17, Žin., 2000, Nr. 20-495 (2000-03-08), i. k. 1001010ISTAIII-1558
 [Nr. IX-1665](../../pakeitimai/2003/IX-1665.md), 2003-07-01, Žin., 2003, Nr. 73-3345 (2003-07-23), i. k. 1031010ISTA0IX-1665
 
-3. Investuojant į steigiamą ūkio subjektą, kurio veikla pagal Lietuvos Respublikos įmonių įstatymą ir kitus tą veiklos sritį reglamentuojančius įstatymus yra licencijuojama, ūkio subjektas savo veiklai privalo įsigyti licenciją įstatymų ir kitų teisės aktų nustatyta tvarka.
+3. Investuojant į steigiamą ūkio subjektą, kurio veikla pagal tą veiklos sritį reglamentuojančius įstatymus yra licencijuojama, ūkio subjektas savo veiklai privalo įsigyti licenciją įstatymų ir kitų teisės aktų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2527](../../pakeitimai/2004/IX-2527.md), 2004-11-02, Žin., 2004, Nr. 167-6106 (2004-11-17), i. k. 1041010ISTA0IX-2527
 
 9 straipsnis. Investavimas laisvosiose ekonominėse zonose
 
@@ -215,7 +217,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
 
-2. Investavimo skatinimo būdai taikomi tiek, kiek tai neprieštarauja Lietuvos Respublikos valstybės pagalbos ūkio subjektams kontrolės įstatymo nuostatoms.
+2. Investavimo skatinimo būdai taikomi tiek, kiek tai neprieštarauja Europos Sąjungos teisės aktams, reglamentuojantiems valstybės pagalbos teikimą.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2527](../../pakeitimai/2004/IX-2527.md), 2004-11-02, Žin., 2004, Nr. 167-6106 (2004-11-17), i. k. 1041010ISTA0IX-2527
 
 Straipsnio pakeitimai:
 [Nr. IX-1645](../../pakeitimai/2003/IX-1645.md), 2003-06-24, Žin., 2003, Nr. 69-3119 (2003-07-10), i. k. 1031010ISTA0IX-1645
@@ -278,3 +282,8 @@ Lietuvos Respublikos investicijų įstatymo 8 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
 Lietuvos Respublikos investicijų įstatymo 13 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2527](../../pakeitimai/2004/IX-2527.md), 2004-11-02, Žin., 2004, Nr. 167-6106 (2004-11-17), i. k. 1041010ISTA0IX-2527
+Lietuvos Respublikos investicijų įstatymo 8 ir 13 straipsnių pakeitimo įstatymas
