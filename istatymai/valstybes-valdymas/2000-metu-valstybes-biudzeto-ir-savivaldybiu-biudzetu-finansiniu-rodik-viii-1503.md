@@ -1,214 +1,248 @@
-Redagavo: Aušrinė Trapinskienė (2000.05.08)
-
-Įstatymas paskelbtas: Žin., 1999, Nr. 113-3295
-
+Įstatymas skelbtas: Žin., 1999, Nr. 113-3295
 Neoficialus įstatymo tekstas
 
-Pakeitimai:
-
-1.
-Lietuvos Respublikos Seimas, Įstatymas
-Nr. VIII-1643, 00.04.20, Žin., 2000, Nr.37-1027
-(00.05.05)
-2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ
-FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 2, 10 STRAIPSNIŲ, 4, 5 PRIEDĖLIŲ
-PAKEITIMO IR ĮSTATYMO PAPILDYMO 15 STRAIPSNIU ĮSTATYMAS
-
 LIETUVOS RESPUBLIKOS
-2000 METŲ
-VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO
+2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
+PATVIRTINIMO
 ĮSTATYMAS
 1999 m. gruodžio 23 d. Nr. VIII-1503
 Vilnius
 
-1 straipsnis. 2000
-metų valstybės biudžeto pajamų ir išlaidų patvirtinimas
-1. Patvirtinti Lietuvos
-Respublikos 2000 metų valstybės biudžetą - 6051088 tūkst. litų pajamų, 6851088
-tūkst. litų išlaidų (išlaidos viršija pajamas 800000 tūkst. litų) ir 100000
-tūkst. litų kasos apyvartos lėšų (1, 2, 6 priedėliai).
-2. Nustatyti, kad
-valstybės biudžeto asignavimų sumos darbo užmokesčiui, nurodytos 1 priedėlyje,
-yra maksimalios ir jų ekonomija naudojama kreditoriniam įsiskolinimui dengti
-bei kitoms paprastosioms išlaidoms finansuoti.
+1 straipsnis.
+2000 metų valstybės biudžeto pajamų ir išlaidų patvirtinimas
+1. Patvirtinti
+Lietuvos Respublikos 2000 metų valstybės biudžetą - 6057735 tūkst.litų pajamų,
+6857735 tūkst.litų išlaidų (išlaidos viršija pajamas 800000 tūkst. litų) ir
+100000 tūkst.litų kasos apyvartos lėšų (1, 2, 6 priedėliai).
+2. Nustatyti,
+kad valstybės biudžeto asignavimų sumos darbo užmokesčiui, nurodytos 1
+priedėlyje, yra maksimalios ir jų ekonomija naudojama kreditoriniam
+įsiskolinimui dengti bei kitoms paprastosioms išlaidoms finansuoti.
+Straipsnio
+pakeitimai:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
-2 straipsnis. Savivaldybių biudžetų finansinių
-rodiklių patvirtinimas
-1. Patvirtinti savivaldybių biudžetams
-prognozuojamas mokestinių pajamų sumas (4 priedėlis).
-2. Patvirtinti savivaldybių biudžetams skiriamas
-fizinių asmenų pajamų mokesčio dalis procentais (4 priedėlis).
-3. Patvirtinti savivaldybių biudžetams bendrąsias
-dotacijas - 176201 tūkst. litų (5 priedėlis), iš jų:
+2 straipsnis. Savivaldybių
+biudžetų finansinių rodiklių patvirtinimas
+1. Patvirtinti savivaldybių
+biudžetams prognozuojamas mokestinių pajamų sumas (4 priedėlis).
+2. Patvirtinti savivaldybių
+biudžetams skiriamas fizinių asmenų pajamų mokesčio dalis procentais (4
+priedėlis).
+3. Patvirtinti savivaldybių
+biudžetams bendrąsias dotacijas - 176201 tūkst. litų (5 priedėlis), iš jų:
 1) mokestinėms pajamoms išlyginti - 157299 tūkst. litų;
-2) išlaidų struktūros skirtumams išlyginti - 18902 tūkst. litų.
-4. Patvirtinti savivaldybių biudžetams valstybės biudžeto bendrosios
-dotacijos kompensacijas - 97000
-tūkst. litų (5 priedėlis).
-5. Patvirtinti Vilniaus miesto savivaldybės biudžetui specialią tikslinę
-dotaciją Vilniaus senamiesčio atgaivinimo programai vykdyti - 2000 tūkst. litų.
+2) išlaidų struktūros skirtumams išlyginti - 18902
+tūkst. litų.
+4. Patvirtinti savivaldybių biudžetams valstybės
+biudžeto bendrosios dotacijos kompensacijas - 97000 tūkst. litų (5 priedėlis).
+5. Patvirtinti Vilniaus miesto savivaldybės biudžetui
+specialią tikslinę dotaciją Vilniaus senamiesčio atgaivinimo programai vykdyti
+- 2000 tūkst. litų.
+6. Patvirtinti Marijampolės savivaldybės biudžetui 50
+tūkst. litų, Kalvarijos savivaldybės biudžetui - 150 tūkst. litų ir Kazlų Rūdos
+savivaldybės biudžetui - 200 tūkst. litų specialias tikslines dotacijas
+darbuotojų išeitinėms kompensacijoms išmokėti dėl to, kad vykdant
+administracinę-teritorinę reformą panaikinta Marijampolės rajono savivaldybė.
 Straipsnio pakeitimai:
 Nr. VIII-1643, 00.04.20, Žin., 2000, Nr.37-1027
 (00.05.05)
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
-3 straipsnis. Savivaldybių biudžetų tvirtinimas
-Nustatyti, kad miestų, rajonų tarybos patvirtina savivaldybių biudžetus
-per vieną mėnesį nuo valstybės biudžeto ir savivaldybių biudžetų finansinių
-rodiklių patvirtinimo ir vieną egzempliorių pateikia Finansų ministerijai.
+3 straipsnis.
+Savivaldybių biudžetų tvirtinimas
+Nustatyti, kad miestų, rajonų tarybos patvirtina savivaldybių
+biudžetus per vieną mėnesį nuo valstybės biudžeto ir savivaldybių biudžetų
+finansinių rodiklių patvirtinimo ir vieną egzempliorių pateikia Finansų
+ministerijai.
 
-4 straipsnis. Atskaitymų iš fizinių asmenų pajamų
-mokesčio į Privalomojo sveikatos draudimo fondo biudžetą dydis
-Nustatyti, kad 2000 metais fizinių asmenų pajamų mokesčio įmokos į
-Privalomojo sveikatos draudimo fondo biudžetą sudaro 30 procentų apskaičiuotos
-šio mokesčio sumos.
+4 straipsnis. Atskaitymų iš fizinių
+asmenų pajamų mokesčio į Privalomojo sveikatos
+draudimo fondo biudžetą dydis
+Nustatyti, kad 2000 metais fizinių asmenų pajamų
+mokesčio įmokos į Privalomojo sveikatos draudimo fondo biudžetą sudaro 30
+procentų apskaičiuotos šio mokesčio sumos.
 
-5 straipsnis. Įmokų dydis už valstybės
-lėšomis draudžiamus asmenis
-Nustatyti, kad 2000 metais valstybės biudžeto įmokos
-į Privalomojo sveikatos draudimo fondo biudžetą yra po 201,7 lito už kiekvieną
-valstybės lėšomis draudžiamą asmenį.
+5 straipsnis. Įmokų dydis
+už valstybės lėšomis draudžiamus asmenis
+Nustatyti, kad 2000 metais
+valstybės biudžeto įmokos į Privalomojo sveikatos draudimo fondo biudžetą yra
+po 201,7 lito už kiekvieną valstybės lėšomis draudžiamą asmenį.
 
 6 straipsnis.
 Nebiudžetinių (specialiųjų) lėšų įmokos
-1. Valstybės institucijų, įstaigų, vykdančių viešojo
-administravimo funkcijas, ir kontrolės institucijų iš ūkinės veiklos gautas
-lėšas - 71590 tūkst. litų - įtraukti į apskaitą kaip valstybės biudžeto pajamas
-(3 priedėlis).
-2. Finansų ministerija, pervesdama asignavimų
-valdytojams patvirtintas valstybės biudžeto sumas, atsižvelgia į faktiškai
-negautas (palyginti su planu) nebiudžetinių (specialiųjų) lėšų įmokas į valstybės
-biudžetą.
+1. Valstybės institucijų,
+įstaigų, vykdančių viešojo administravimo funkcijas, ir kontrolės institucijų
+iš ūkinės veiklos gautas lėšas - 78237 tūkst. litų - įtraukti į apskaitą kaip
+valstybės biudžeto pajamas (3 priedėlis).
+2. Finansų ministerija,
+pervesdama asignavimų valdytojams patvirtintas valstybės biudžeto sumas,
+atsižvelgia į faktiškai negautas (palyginti su planu) nebiudžetinių
+(specialiųjų) lėšų įmokas į valstybės biudžetą.
+Straipsnio
+pakeitimai:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
-7 straipsnis. Privatizavimo fondo lėšų
-naudojimas
-Nustatyti Privatizavimo fondo lėšų naudojimo limitus
-pagal pagrindines naudojimo kryptis: gyventojų santaupoms atkurti ir su tuo
-susijusioms išlaidoms padengti, taip pat Lietuvos Respublikos Vyriausybės
-sprendimu rezerviniam (stabilizavimo) fondui sudaryti (ne mažiau kaip 2/3 iš
-privatizavimo gautų lėšų; šios lėšos Vyriausybės sprendimu laikinai gali būti
-naudojamos įgyvendinant Valstybės skolos įstatymą atsirandantiems valstybės
-turtiniams įsipareigojimams vykdyti) - iki 1067000 tūkst. litų; Smulkaus ir
-vidutinio verslo skatinimo fondui formuoti bei Vyriausybės patvirtintoms šalies
-programoms įgyvendinti (iki 1/3 iš privatizavimo gautų lėšų) - iki 463000
-tūkst. litų, iš jų iki 352000 tūkst. litų pagrindiniam kapitalui įsigyti
-(investicijoms, numatytoms Valstybės investicijų programoje, įskaitant 1999
-metų finansavimo skolą); atskaitymams į specialų fondą bankrutuojančių ir
-bankrutavusių įmonių darbuotojų reikalavimams, susijusiems su darbo santykiais,
-tenkinti - iki 20000 tūkst. litų; išlaidoms, susijusioms su Privatizavimo
-komisijos ir Turto fondo funkcijų įgyvendinimu, ekspertų paslaugoms apmokėti
-bei išlaidoms, susijusioms su objektų parengimu privatizuoti, - iki 50000
-tūkst. litų.
+7 straipsnis. Privatizavimo
+fondo lėšų naudojimas
+Nustatyti Privatizavimo fondo
+lėšų naudojimo limitus pagal pagrindines naudojimo kryptis: gyventojų
+santaupoms atkurti ir su tuo susijusioms išlaidoms padengti, taip pat Lietuvos
+Respublikos Vyriausybės sprendimu rezerviniam (stabilizavimo) fondui sudaryti
+(ne mažiau kaip 2/3 iš privatizavimo gautų lėšų; šios lėšos Vyriausybės
+sprendimu laikinai gali būti naudojamos įgyvendinant Valstybės skolos įstatymą
+atsirandantiems valstybės turtiniams įsipareigojimams vykdyti) - iki 1067000
+tūkst. litų; Smulkaus ir vidutinio verslo skatinimo fondui formuoti bei
+Vyriausybės patvirtintoms šalies programoms įgyvendinti (iki 1/3 iš
+privatizavimo gautų lėšų) - iki 463000 tūkst. litų, iš jų iki 352000 tūkst.
+litų pagrindiniam kapitalui įsigyti (investicijoms, numatytoms Valstybės
+investicijų programoje, įskaitant 1999 metų finansavimo skolą); atskaitymams į
+specialų fondą bankrutuojančių ir bankrutavusių įmonių darbuotojų
+reikalavimams, susijusiems su darbo santykiais, tenkinti - iki 20000 tūkst.
+litų; išlaidoms, susijusioms su Privatizavimo komisijos ir Turto fondo funkcijų
+įgyvendinimu, ekspertų paslaugoms apmokėti bei išlaidoms, susijusioms su
+objektų parengimu privatizuoti, - iki 50000 tūkst. litų.
 
 8
-straipsnis. Garantijų
-institucijų ir draudimo įmonių prisiimamų įsipareigojimų su valstybės garantija
-limitas
-Nustatyti, kad garantijų institucijų ir draudimo
-įmonių prisiimtų įsipareigojimų, dėl kurių teikiama valstybės garantija, suma
-negali viršyti 300000 tūkst. litų.
+straipsnis.
+Garantijų institucijų ir draudimo įmonių prisiimamų įsipareigojimų su
+valstybės
+garantija limitas
+Nustatyti, kad garantijų
+institucijų ir draudimo įmonių prisiimtų įsipareigojimų, dėl kurių teikiama
+valstybės garantija, suma negali viršyti 300000 tūkst. litų.
 
-9 straipsnis.
-Valstybės skolos limitai
-Nustatyti 2000 metų valstybės grynojo skolinimosi
-limitą - 1600000 tūkst. litų. Valstybės grynojo skolinimosi dydis
-fiksuojamas biudžetinių metų paskutinę kalendorinę dieną Finansų ministerijos
-nustatyta tvarka.
+9 straipsnis. Valstybės
+skolos limitai
+Nustatyti 2000 metų valstybės
+grynojo skolinimosi limitą - 1600000 tūkst. litų. Valstybės grynojo
+skolinimosi dydis fiksuojamas biudžetinių metų paskutinę kalendorinę dieną
+Finansų ministerijos nustatyta tvarka.
 
 10 straipsnis.
 Savivaldybių skolinimosi limitai
 Nustatyti šiuos
 savivaldybės skolinimosi limitus:
-1) bendra savivaldybės skola negali viršyti 20
-procentų (Vilniaus miesto savivaldybės - 30 procentų) patvirtintų tų metų
-savivaldybės biudžeto pajamų (neįskaitant iš valstybės biudžeto savivaldybei
-skiriamų specialiųjų tikslinių dotacijų bei nepalūkaninių paskolų, skirtų
-laikinam biudžeto lėšų trūkumui padengti);
-2) metinio savivaldybės grynojo skolinimosi suma
-negali viršyti 15 procentų, iš jų metinio trumpalaikio skolinimosi suma - 10
-procentų, patvirtintų tų metų savivaldybės biudžeto pajamų (neįskaitant iš
-valstybės biudžeto savivaldybei skiriamų specialiųjų tikslinių dotacijų bei
-nepalūkaninių paskolų, skirtų laikinam biudžeto lėšų trūkumui padengti,
-pirmiausia socialinėms išmokoms ir lengvatoms finansuoti);
-3) grąžintina tais kalendoriniais metais bendra
-savivaldybės paskolų ir palūkanų bei su paskolų ėmimu susijusių įmokų suma
-negali viršyti 15 procentų patvirtintų tų metų savivaldybės biudžeto pajamų
-(neįskaitant iš valstybės biudžeto savivaldybei skiriamų specialiųjų tikslinių
-dotacijų bei nepalūkaninių paskolų, skirtų laikinam biudžeto lėšų trūkumui
-padengti).
-2. Savivaldybėms, kurių investicijų projektai
-įtraukti į Valstybės investicijų 2000-2002 metų programą (2000 metai) ir
-finansuojami paskolų, gaunamų su valstybės garantija ir valstybės vardu,
-lėšomis, Vyriausybės ar jos įgaliotos institucijos sprendimu gali būti
-nustatyti didesni skolinimosi limitai.
+1) bendra savivaldybės skola
+negali viršyti 20 procentų (Vilniaus miesto savivaldybės - 30 procentų)
+patvirtintų tų metų savivaldybės biudžeto pajamų (neįskaitant iš valstybės biudžeto
+savivaldybei skiriamų specialiųjų tikslinių dotacijų bei nepalūkaninių paskolų,
+skirtų laikinam biudžeto lėšų trūkumui padengti);
+2) metinio savivaldybės grynojo
+skolinimosi suma negali viršyti 15 procentų, iš jų metinio trumpalaikio
+skolinimosi suma - 10 procentų, patvirtintų tų metų savivaldybės biudžeto
+pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų specialiųjų
+tikslinių dotacijų bei nepalūkaninių paskolų, skirtų laikinam biudžeto lėšų
+trūkumui padengti, pirmiausia socialinėms išmokoms ir lengvatoms finansuoti);
+3) grąžintina tais kalendoriniais
+metais bendra savivaldybės paskolų ir palūkanų bei su paskolų ėmimu susijusių
+įmokų suma negali viršyti 15 procentų patvirtintų tų metų savivaldybės biudžeto
+pajamų (neįskaitant iš valstybės biudžeto savivaldybei skiriamų specialiųjų
+tikslinių dotacijų bei nepalūkaninių paskolų, skirtų laikinam biudžeto lėšų
+trūkumui padengti).
+2. Savivaldybėms, kurių
+investicijų projektai įtraukti į Valstybės investicijų 2000-2002 metų programą
+(2000 metai) ir finansuojami paskolų, gaunamų su valstybės garantija ir
+valstybės vardu, lėšomis, Vyriausybės ar jos įgaliotos institucijos sprendimu
+gali būti nustatyti didesni skolinimosi limitai.
 Straipsnio pakeitimai:
 Nr. VIII-1643, 00.04.20, Žin., 2000, Nr.37-1027
 (00.05.05)
 
-11 straipsnis. Vyriausybės teisės vykdant
-biudžetą
-Suteikti Vyriausybei arba jos įgaliotai institucijai
-teisę:
-1) laikantis valstybės grynojo skolinimosi limito,
-išleisti vertybinius popierius ir imti paskolas valstybės vardu valstybės
-biudžeto deficitui dengti - iki 800000 tūkst. litų, valstybės investicijoms
-finansuoti ir įmonių apyvartinėms lėšoms papildyti - iki 538600 tūkst. litų;
-2) laikantis valstybės grynojo skolinimosi
-limito, teikti valstybės garantijas paskoloms, naudojamoms valstybės
-investicijoms finansuoti, įmonių apyvartinėms lėšoms papildyti,
-Valstybinio socialinio draudimo fondo skoliniams įsipareigojimams dengti bei
-šio fondo pinigų srautams subalansuoti - iki 1089000 tūkst. litų;
-3) laikantis valstybės grynojo skolinimosi
-limito, išleisti vertybinius popierius ir imti paskolas valstybės vardu
-išlaidoms, susijusioms su valstybės skola, apmokėti ir valstybės skolai dengti
-bei kitiems tikslams, kai yra atskiras Lietuvos Respublikos įstatymas.
+11 straipsnis. Vyriausybės
+teisės vykdant biudžetą
+Suteikti Vyriausybei arba jos
+įgaliotai institucijai teisę:
+1) laikantis valstybės grynojo
+skolinimosi limito, išleisti vertybinius popierius ir imti paskolas valstybės
+vardu valstybės biudžeto deficitui dengti - iki 800000 tūkst. litų, valstybės
+investicijoms finansuoti ir įmonių apyvartinėms lėšoms papildyti - iki 538600
+tūkst. litų;
+2) laikantis valstybės
+grynojo skolinimosi limito, teikti valstybės garantijas paskoloms, naudojamoms
+valstybės investicijoms finansuoti, įmonių apyvartinėms lėšoms
+papildyti, Valstybinio socialinio draudimo fondo skoliniams įsipareigojimams
+dengti bei šio fondo pinigų srautams subalansuoti - iki 1089000 tūkst. litų;
+3) laikantis valstybės
+grynojo skolinimosi limito, išleisti vertybinius popierius ir imti paskolas
+valstybės vardu išlaidoms, susijusioms su valstybės skola, apmokėti ir
+valstybės skolai dengti bei kitiems tikslams, kai yra atskiras Lietuvos
+Respublikos įstatymas.
 
-12 straipsnis. Patvirtintų programų finansavimą
-užtikrinančios priemonės
-1. Pavesti valstybės biudžeto asignavimų valdytojams
-ir savivaldybėms parengti, patvirtinti ir vykdyti valstybės biudžeto ir
-savivaldybių biudžetų išlaidų sumažinimo (lyginant 2000 metams patvirtintas
-asignavimų sumas su 1999 metų patikslintu planu) priemonių planus,
-užtikrinančius patvirtintų programų finansavimą ir kreditorinio įsiskolinimo
-padengimą.
-2. Pavesti valstybės ir savivaldybių kontrolės
-institucijoms tikrinti šio straipsnio 1 dalyje numatytų priemonių planų realumą
-bei vykdymą ir išvadas pateikti atitinkamai Seimui ir savivaldybių taryboms.
+12 straipsnis.
+Patvirtintų programų finansavimą užtikrinančios priemonės
+1. Pavesti valstybės biudžeto
+asignavimų valdytojams ir savivaldybėms parengti, patvirtinti ir vykdyti
+valstybės biudžeto ir savivaldybių biudžetų išlaidų sumažinimo (lyginant 2000
+metams patvirtintas asignavimų sumas su 1999 metų patikslintu planu) priemonių
+planus, užtikrinančius patvirtintų programų finansavimą ir kreditorinio
+įsiskolinimo padengimą.
+2. Pavesti valstybės ir
+savivaldybių kontrolės institucijoms tikrinti šio straipsnio 1 dalyje numatytų
+priemonių planų realumą bei vykdymą ir išvadas pateikti atitinkamai Seimui ir
+savivaldybių taryboms.
+3. Įpareigoti savivaldybes
+pateikti Finansų ministerijai parengtus ir patvirtintus savivaldybių biudžetų
+išlaidų sumažinimo (2000 metams patvirtintas asignavimų sumas lyginant su 1999
+metų patikslintu planu) priemonių planus, užtikrinančius patvirtintų programų
+finansavimą ir kreditorinio įsiskolinimo padengimą, ir kas mėnesį teikti jai
+šių planų vykdymo ataskaitas.
+4. Už šiame straipsnyje nustatytų
+reikalavimų nevykdymą atsakoma įstatymų nustatyta tvarka.
+Straipsnio
+pakeitimai:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
 13
 straipsnis. Krašto apsaugos sistemos finansavimo strategijos įstatymo
-įgyvendinimas 2000 metais
-Lietuvos Respublikos Vyriausybė, įgyvendindama
-Krašto apsaugos sistemos finansavimo strategijos įstatymą, nustato, kad 2000
-metais gynybos investiciniams projektams iš Privatizavimo fondo, valstybės
-vardu gaunamų paskolų ir paskolų, gaunamų su valstybės garantija, skiriamas
-finansavimas kartu su krašto apsaugai nustatytais asignavimais iš valstybės
-biudžeto turi atitikti Krašto apsaugos sistemos finansavimo strategijos
-įstatyme nustatytą krašto apsaugos sistemos finansavimo santykinį rodiklį
-(procentais nuo bendrojo vidaus produkto).
+įgyvendinimas
+2000 metais
+Lietuvos Respublikos Vyriausybė,
+įgyvendindama Krašto apsaugos sistemos finansavimo strategijos įstatymą,
+nustato, kad 2000 metais gynybos investiciniams projektams iš Privatizavimo
+fondo, valstybės vardu gaunamų paskolų ir paskolų, gaunamų su valstybės
+garantija, skiriamas finansavimas kartu su krašto apsaugai nustatytais
+asignavimais iš valstybės biudžeto turi atitikti Krašto apsaugos sistemos
+finansavimo strategijos įstatyme nustatytą krašto apsaugos sistemos finansavimo
+santykinį rodiklį (procentais nuo bendrojo vidaus produkto).
 
-14 straipsnis. Melioracijos ir dirvų kalkinimo darbų
-finansavimas
-Lietuvos Respublikos Vyriausybė, įgyvendindama Žemės
-ūkio ekonominių santykių valstybinio reguliavimo įstatymą, nustato, kad
-melioracijos ir dirvų kalkinimo darbai bus finansuojami iš valstybės biudžeto
-ir iš melioracijos ir vandentvarkos įrenginių naudotojų surinktų lėšų įstatymų
-nustatyta tvarka.
+14 straipsnis.
+Melioracijos ir dirvų kalkinimo darbų finansavimas
+Lietuvos Respublikos Vyriausybė,
+įgyvendindama Žemės ūkio ekonominių santykių valstybinio reguliavimo įstatymą,
+nustato, kad melioracijos ir dirvų kalkinimo darbai bus finansuojami iš
+valstybės biudžeto ir iš melioracijos ir vandentvarkos įrenginių naudotojų
+surinktų lėšų įstatymų nustatyta tvarka.
 
-15
-straipsnis. Išlaidų kompensavimas
-Panaikinus Marijampolės rajono savivaldybę,
-išlaidos, susijusios su neįdarbintų buvusios Marijampolės rajono savivaldybės
-tarnautojų atleidimu pagal Lietuvos Respublikos valstybės tarnybos ir darbo
-sutarties įstatymus, dengiamos iš Marijampolės, Kalvarijos ir Kazlų Rūdos
-savivaldybių biudžetų.
+15 straipsnis. Išlaidų kompensavimas
+Panaikinus Marijampolės rajono
+savivaldybę, išlaidos, susijusios su neįdarbintų buvusios Marijampolės rajono
+savivaldybės tarnautojų atleidimu pagal Lietuvos Respublikos valstybės tarnybos
+ir darbo sutarties įstatymus, dengiamos iš Marijampolės, Kalvarijos ir Kazlų
+Rūdos savivaldybių biudžetų.
 Įstatymas papildytas straipsniu:
 Nr. VIII-1643, 00.04.20, Žin., 2000, Nr.37-1027
 (00.05.05)
 
-Skelbiu šį Lietuvos Respublikos Seimo priimtą
-įstatymą.
+16 straipsnis.
+Dėl Vyriausybės rezervo fondo
+Sumažinti Vyriausiajai rinkimų
+komisijai Rinkimų organizavimo programai lėšas 4500 tūkst. litų, iš jų darbo
+užmokesčiui - 2500 tūkst. litų, ir padidinti Finansų ministerijai Vyriausybės
+rezervo fondo programai lėšas 4500 tūkst. litų.
+Įstatymas papildytas straipsniu:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
-RESPUBLIKOS PREZIDENTAS                                                   VALDAS ADAMKUS
+Skelbiu šį
+Lietuvos Respublikos Seimo priimtą įstatymą.
+
+RESPUBLIKOS PREZIDENTAS                                                           VALDAS
+ADAMKUS
 
                                                                                                 Lietuvos
 Respublikos
@@ -295,11 +329,11 @@ Valstybės institucijų, įstaigų, vykdančių
   viešojo administravimo funkcijas, kontrolės institucijų nebiudžetinių
   (specialiųjų) lėšų įmokos
 
-71590
+78237
 
 Iš viso
 
-6051088
+6057735
 
 1 priedėlio tęsinys
 
@@ -325,7 +359,7 @@ klasifi-kacijos
 
 paprastosios išlaidos
 
-nepapras-tosios
+Nepapras-tosios
 
 kodai
 
@@ -335,7 +369,7 @@ iš viso
 
 iš jų darbo užmo-kestis
 
-išlaidos
+Išlaidos
 
 1.900.
   1
@@ -450,11 +484,11 @@ Rinkimų organizavimas
 
 14.
 
-25000
+20500
 
-25000
+20500
 
-15000
+12500
 
 1  2
 
@@ -470,11 +504,11 @@ Valstybės valdymas
 
 Iš viso
 
-25488
+20988
 
-25488
+20988
 
-15304
+12804
 
 4.900.
   4
@@ -575,9 +609,9 @@ Valstybinės kalbos norminimas. Visuomenės švietimas
 
 4.
 
-2084
+2069
 
-2084
+2069
 
 1309
 
@@ -587,9 +621,9 @@ Valstybės valdymas
 
 1.
 
-590
+605
 
-590
+605
 
 412
 
@@ -888,11 +922,11 @@ Centrinių institucijų išlaikymas
 
 13.
 
-928
+890
 
-923
+885
 
-433
+526
 
 5
 
@@ -902,11 +936,11 @@ Lietuvos gamtinė aplinka ir kokybiniai pokyčiai
 
 13.
 
-3027
+3272
 
-3002
+3247
 
-1768
+1961
 
 25
 
@@ -1005,11 +1039,11 @@ Aplinkos kokybės gerinimas Lielupės baseino aukštupyje
 
 Iš viso
 
-28652
+28859
 
-28504
+28711
 
-15209
+15495
 
 148
 
@@ -1067,9 +1101,9 @@ Vyriausybės rezervo fondas
 
 14.
 
-18102
+22602
 
-18102
+22602
 
 7  1
 
@@ -1088,11 +1122,11 @@ Valstybės skolos aptarnavimo išlaidos
 
 14.
 
-997699
+998768
 
-931246
+931975
 
-66453
+66793
 
 9  1
 
@@ -1168,15 +1202,25 @@ Bendrosios dotacijos kompensacija
 
 97000
 
+16  1
+
+Perskaičiuotos kompensacijos už konfiskuotą turtą
+
+14.
+
+1500
+
+1500
+
 Iš viso
 
-1505169
+1512238
 
-1438716
+1445445
 
 7621
 
-66453
+66793
 
 13.900.
   91
@@ -1383,9 +1427,9 @@ Profesionalaus meno rėmimas
 
 8.
 
-37375
+37424
 
-37075
+37124
 
 534
 
@@ -1430,9 +1474,9 @@ Teatras - Rytų Lietuvai
 
 8.
 
-132
+33
 
-132
+33
 
 5  1
 
@@ -1441,9 +1485,9 @@ Nacionalinių ir tarptautinių renginių (festivalių,
 
 8.
 
-2662
+2712
 
-2662
+2712
 
 6  3
 
@@ -1464,11 +1508,11 @@ Muziejaus rinkinių kaupimas, išsaugojimas,
 
 8.
 
-10688
+11207
 
-10688
+11207
 
-6314
+6464
 
 7  2
 
@@ -1517,7 +1561,8 @@ Kultūros darbuotojų kvalifikacijos kėlimas
 
 11  1
 
-Istorinių tyrimų vykdymas, paminklų įtraukimas į sąrašus
+Istorinių tyrimų vykdymas, paminklų įtraukimas į
+  sąrašus
 
 8.
 
@@ -1572,11 +1617,11 @@ Centrinių institucijų išlaikymas
 
 Iš viso
 
-75384
+75903
 
-75084
+75603
 
-16222
+16372
 
 300
 
@@ -1630,11 +1675,11 @@ Socialinių paslaugų plėtra valstybinėse stacionariose
 
 6.
 
-33451
+23785
 
-33451
+23785
 
-12913
+9569
 
 5  1
 
@@ -1703,9 +1748,9 @@ Paskolų ir socialinės saugos tinklo projektų
 
 14.
 
-3435
+3227
 
-3435
+3227
 
 9  1
 
@@ -1715,15 +1760,19 @@ Nedarbo mažinimas
 
 2000
 
-2000
+1000
+
+1000
 
 Iš viso
 
-527975
+518101
 
-527975
+517101
 
-17267
+13923
+
+1000
 
 20.900.
   219
@@ -1780,9 +1829,9 @@ Geležinkelio apsauga ir priežiūra
 
 12.
 
-2350
+2320
 
-2350
+2320
 
 1  9
 
@@ -1790,11 +1839,11 @@ Specialiojo atašė delegavimas
 
 12.
 
-370
+400
 
-370
+400
 
-90
+113
 
 Iš viso
 
@@ -1802,7 +1851,7 @@ Iš viso
 
 9290
 
-3240
+3263
 
 4386
 
@@ -1817,11 +1866,13 @@ Visuomenės sveikatos priežiūra
 
 5.
 
-40058
+40373
 
-40058
+39373
 
-29085
+28040
+
+1000
 
 2  1
 
@@ -1831,9 +1882,9 @@ Patologinių anatomijos centrų, medicininės teisės ir
 
 5.
 
-10803
+11103
 
-10803
+11103
 
 7592
 
@@ -1843,9 +1894,9 @@ Valstybinių medicininių išteklių rezervo kaupimas
 
 5.
 
-1926
+2126
 
-1401
+1601
 
 777
 
@@ -1858,11 +1909,11 @@ Sveikatos apsaugos teisės ir ekonomikos centro,
 
 5.
 
-2328
+2688
 
-2328
+2688
 
-1099
+1114
 
 5  1
 
@@ -1871,11 +1922,11 @@ Sveikatos priežiūros įstaigų bazės stiprinimas ir
 
 5.
 
-67276
+60818
 
-21771
+11743
 
-45505
+49075
 
 6  1
 
@@ -1884,9 +1935,9 @@ Nacionalinė imunoprofilaktikos ir užkrečiamųjų ligų
 
 5.
 
-4390
+5390
 
-4390
+5390
 
 7  1
 
@@ -1894,9 +1945,9 @@ Medicinos specialistų kvalifikacijos kėlimas
 
 5.
 
-3927
+5927
 
-3927
+5927
 
 2396
 
@@ -1907,9 +1958,9 @@ Slaugos darbuotojų tobulinimas, specializacija ir
 
 4.
 
-1821
+1881
 
-1821
+1881
 
 1394
 
@@ -1919,9 +1970,9 @@ Visuomenės sveikatos priežiūra (Higienos institutas)
 
 5.
 
-1374
+1474
 
-1374
+1474
 
 987
 
@@ -1961,13 +2012,13 @@ Centrinių institucijų išlaikymas
 
 Iš viso
 
-139578
+137455
 
-93548
+86855
 
-46635
+45605
 
-46030
+50600
 
 22.900.
   326
@@ -1980,9 +2031,9 @@ Iš viso
 
 4.
 
-20943
+20643
 
-15507
+15207
 
 2119
 
@@ -2020,11 +2071,11 @@ Kitų švietimo įstaigų, finansuojamų iš valstybės
 
 4.
 
-24389
+24677
 
-24389
+24677
 
-16730
+16874
 
 8.
 
@@ -2050,11 +2101,11 @@ Profesinis mokymas
 
 4.
 
-106564
+173427
 
-106564
+173427
 
-52342
+88653
 
 2  2
 
@@ -2062,11 +2113,11 @@ Aukštesniosios studijos
 
 4.
 
-90026
+120743
 
-90026
+120743
 
-48441
+64898
 
 3  1
 
@@ -2099,19 +2150,19 @@ Centrinių institucijų išlaikymas
 
 4.
 
-4301
+4353
 
-4301
+4353
 
-2763
+2801
 
 Iš viso
 
-291798
+389418
 
-286362
+383982
 
-144301
+197251
 
 5436
 
@@ -2240,9 +2291,9 @@ Pramonės plėtojimas iki 2005 m.
 
 11.
 
-950
+748
 
-950
+748
 
 1  4
 
@@ -2295,9 +2346,9 @@ Antrinių žaliavų ir atliekų naudojimas
 
 11.
 
-100
+302
 
-100
+302
 
 1 11
 
@@ -2342,11 +2393,11 @@ Centrinių institucijų išlaikymas
 
 11.
 
-7529
+7858
 
-7529
+7858
 
-4232
+4354
 
 1 20
 
@@ -2394,11 +2445,11 @@ Specialiojo atašė delegavimas
 
 Iš viso
 
-43478
+43807
 
-40878
+41207
 
-5143
+5265
 
 2600
 
@@ -2739,9 +2790,9 @@ Pensinis aprūpinimas
 
 6.
 
-49950
+54650
 
-49950
+54650
 
 1  9
 
@@ -2757,9 +2808,9 @@ Centrinių institucijų išlaikymas
 
 Iš viso
 
-133711
+138411
 
-129153
+133853
 
 42746
 
@@ -2775,9 +2826,9 @@ Nacionalinė žemės ūkio plėtojimo programa
 
 10.
 
-395516
+393787
 
-395516
+393787
 
 iš jų: subsidijos už supirktus perdirbti cukrinius
   runkelius
@@ -2829,11 +2880,11 @@ Grūdų ir jų produktų kokybės valstybinė priežiūra
 
 10.
 
-254
+124
 
-254
+124
 
-153
+75
 
 6  1
 
@@ -2842,11 +2893,11 @@ Valstybinė veislinių sėklinių pasėlių ir sodmenų bei
 
 10.
 
-3283
+1648
 
-3283
+1648
 
-2094
+1046
 
 7  1
 
@@ -2919,9 +2970,9 @@ Strateginių ir neliečiamų atsargų sudarymas
 
 10.
 
-3506
+4406
 
-3506
+4406
 
 14  1
 
@@ -2949,8 +3000,8 @@ Atstovavimas žemės ūkiui tarptautinėse ir
 
 16  1
 
-Žemės ūkio konkursų - apžiūrų ūkininkams ir
-  žemdirbiams organizavimas
+Žemės ūkio konkursų - apžiūrų ūkininkams ir žemdirbiams
+  organizavimas
 
 10.
 
@@ -3009,11 +3060,11 @@ Profesinis rengimas
 
 4.
 
-97665
+97
 
-97665
+97
 
-52903
+61
 
 22  3
 
@@ -3033,11 +3084,11 @@ Centrinių institucijų išlaikymas
 
 10.
 
-10876
+10483
 
-10876
+10483
 
-4624
+4416
 
 28  1
 
@@ -3051,11 +3102,11 @@ Nacionalinė ACQUIS priėmimo programa
 
 Iš viso
 
-524579
+424024
 
-524579
+424024
 
-63690
+9514
 
 0.  0.
   0
@@ -3156,11 +3207,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-2554
+2550
 
-2554
+2550
 
-1671
+1668
 
 1 17
 
@@ -3196,11 +3247,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-20526
+20522
 
-18974
+18970
 
-9833
+9830
 
 1552
 
@@ -3334,11 +3385,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-4739
+4734
 
-4739
+4734
 
-3125
+3121
 
 1 24
 
@@ -3364,11 +3415,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-57142
+57137
 
-51650
+51645
 
-25860
+25856
 
 5492
 
@@ -3478,11 +3529,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-3274
+3270
 
-3274
+3270
 
-2154
+2151
 
 1 22
 
@@ -3508,11 +3559,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-42657
+42653
 
-36869
+36865
 
-17886
+17883
 
 5788
 
@@ -3611,11 +3662,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-2726
+2721
 
-2726
+2721
 
-1788
+1784
 
 1 18
 
@@ -3641,11 +3692,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-26014
+26009
 
-22635
+22630
 
-8887
+8883
 
 3379
 
@@ -3731,11 +3782,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-3413
+3409
 
-3413
+3409
 
-2421
+2418
 
 1 16
 
@@ -3783,13 +3834,25 @@ Administracinių ginčų komisijos išlaikymas
 
 45
 
+1 21
+
+Socialinių paslaugų plėtra globos įstaigose
+
+6.
+
+9666
+
+9666
+
+3344
+
 Iš viso
 
-25053
+34715
 
-19411
+29073
 
-9809
+13150
 
 5642
 
@@ -3804,11 +3867,11 @@ Valstybės valdymas
 
 1.
 
-1985
+2044
 
-1985
+2044
 
-1346
+1391
 
 1  2
 
@@ -3875,11 +3938,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-4637
+4632
 
-4637
+4632
 
-3182
+3178
 
 1 18
 
@@ -3929,11 +3992,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-46691
+46686
 
-40112
+40107
 
-18293
+18289
 
 6579
 
@@ -4007,11 +4070,11 @@ Medicininė socialinė reabilitacija
 
 10.
 
-2084
+2079
 
-2084
+2079
 
-1388
+1384
 
 1 16
 
@@ -4049,11 +4112,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-13783
+13778
 
-11265
+11260
 
-5068
+5064
 
 2518
 
@@ -4068,11 +4131,11 @@ Valstybės valdymas
 
 1.
 
-1276
+1335
 
-1276
+1335
 
-824
+869
 
 1  2
 
@@ -4115,11 +4178,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-2308
+2304
 
-2308
+2304
 
-1433
+1430
 
 1 11
 
@@ -4157,11 +4220,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-21499
+21495
 
-19137
+19133
 
-8778
+8775
 
 2362
 
@@ -4235,11 +4298,11 @@ Socialinių paslaugų plėtra globos įstaigose
 
 10.
 
-3832
+3827
 
-3832
+3827
 
-2633
+2629
 
 1 15
 
@@ -4277,11 +4340,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-31923
+31918
 
-29009
+29004
 
-12494
+12490
 
 2914
 
@@ -4418,11 +4481,11 @@ Civilinės saugos sistemos veiklos organizavimas
 
 10.
 
-4755
+4750
 
-4755
+4750
 
-3377
+3373
 
 1 19
 
@@ -4475,11 +4538,11 @@ Administracinių ginčų komisijos išlaikymas
 
 Iš viso
 
-49614
+49609
 
-45360
+45355
 
-24517
+24513
 
 4254
 
@@ -4554,8 +4617,7 @@ Iš viso
 
 90.900.1988
 
-Europos komitetas prie Lietuvos Respublikos
-  Vyriausybės
+Europos komitetas prie Lietuvos Respublikos Vyriausybės
 
 1  1
 
@@ -4630,15 +4692,19 @@ Visuomenės informavimo programa
 
 570
 
-570
+532
+
+38
 
 Iš viso
 
 4843
 
-4843
+4805
 
 2120
+
+38
 
 90.  1.
   806
@@ -4900,9 +4966,9 @@ Centrinių institucijų išlaikymas
 
 10.
 
-874
+934
 
-874
+934
 
 488
 
@@ -4924,9 +4990,9 @@ Lietuvos teritorijos, ekonominės zonos ir
 
 10.
 
-2820
+2760
 
-2820
+2760
 
 Iš viso
 
@@ -5116,23 +5182,19 @@ Lietuvos ekonominės plėtros agentūros struktūros ir
 
 14.
 
-1582
+108
 
-1242
+108
 
 82
 
-340
-
 Iš viso
 
-3889
+2415
 
-3549
+2415
 
 1459
-
-340
 
 90.  7.
   925
@@ -5231,11 +5293,11 @@ Pasienio valstybinė veterinarijos tarnyba
 
 10.
 
-1504
+854
 
-1304
+654
 
-960
+480
 
 200
 
@@ -5245,11 +5307,11 @@ Centrinių institucijų išlaikymas
 
 10.
 
-1258
+648
 
-1258
+648
 
-651
+328
 
 7  1
 
@@ -5257,9 +5319,9 @@ Valstybės rezervas
 
 10.
 
-23
+12
 
-23
+12
 
 8  1
 
@@ -5269,13 +5331,13 @@ Gyvūnų apsauga,ligų profilaktika ir likvidavimas bei
 
 10.
 
-15206
+7538
 
-14031
+7238
 
-8148
+4074
 
-1175
+300
 
 9  1
 
@@ -5284,21 +5346,41 @@ Pasaulio banko paskolos veterinariniams prepa-ratams
 
 10.
 
-900
+703
 
 291
 
-609
+412
 
 Iš viso
 
-18891
+9755
 
-16907
+8843
 
-9759
+4882
 
-1984
+912
+
+90. 51.
+  2212
+
+Valstybinė maisto ir veterinarijos tarnyba
+
+1  1
+
+Valstybinės maisto ir veterinarijos tarnybos veiklos
+  programa
+
+10.
+
+11040
+
+9890
+
+6123
+
+1150
 
 90.
   18.1056
@@ -5348,11 +5430,11 @@ Centrinių institucijų išlaikymas ir rinkos kontrolė
 
 13.
 
-4518
+2418
 
-4518
+2418
 
-3388
+1768
 
 1  2
 
@@ -5360,11 +5442,11 @@ Kokybės kontrolės programa įmonėse pagal sutartis
 
 13.
 
-967
+483
 
-967
+483
 
-620
+310
 
 1  3
 
@@ -5372,11 +5454,11 @@ Laboratoriniai tyrimai vykdant rinkos priežiūrą
 
 13.
 
-440
+260
 
-440
+260
 
-258
+129
 
 1  4
 
@@ -5384,19 +5466,19 @@ Produkcijos sertifikavimas ir gamybos atestavimas
 
 13.
 
-260
+66
 
-260
+66
 
-157
+18
 
 Iš viso
 
-6185
+3227
 
-6185
+3227
 
-4423
+2225
 
 90.
   16.1050
@@ -5447,9 +5529,9 @@ Gamtinių ekosistemų išsaugojimas
 
 10.
 
-13119
+13319
 
-12764
+12964
 
 7595
 
@@ -5484,11 +5566,11 @@ Centrinių institucijų išlaikymas
 
 10.
 
-2575
+2375
 
-2575
+2375
 
-1450
+1375
 
 Iš viso
 
@@ -5496,7 +5578,7 @@ Iš viso
 
 15352
 
-9045
+8970
 
 399
 
@@ -5511,11 +5593,11 @@ Hidrometeorologiniai stebėjimai ir prognozės
 
 13.
 
-4431
+4748
 
-4331
+4648
 
-3057
+3299
 
 100
 
@@ -5546,11 +5628,11 @@ Telekomunikacinis hidrometeorologinio tinklo
 
 Iš viso
 
-5480
+5797
 
-5380
+5697
 
-3762
+4004
 
 100
 
@@ -5674,11 +5756,11 @@ Valstybės valdymas
 
 1.
 
-73963
+72915
 
-73963
+72915
 
-52897
+52097
 
 1  2
 
@@ -5690,13 +5772,25 @@ Specialūs apskaitos blankai
 
 9188
 
+1  4
+
+Pažeidimų prevencija
+
+14.
+
+1139
+
+1139
+
+874
+
 Iš viso
 
-83151
+83242
 
-83151
+83242
 
-52897
+52971
 
 90.900.1556
 
@@ -5906,9 +6000,9 @@ Kultūros vertybių apsauga
 
 8.
 
-13000
+13695
 
-13000
+13695
 
 2  1
 
@@ -5918,11 +6012,11 @@ Kultūros vertybių apskaita, propagavimas, informacijos
 
 8.
 
-1554
+1240
 
-1554
+1240
 
-940
+790
 
 3  1
 
@@ -5938,11 +6032,11 @@ Valstybės valdymas
 
 Iš viso
 
-16767
+17148
 
-16767
+17148
 
-2248
+2098
 
 90.900.1715
 
@@ -6479,19 +6573,47 @@ Keleivių ir krovinių pervežimų vykdymas
 
 12.
 
-12471
+12480
 
-683
+692
 
 11788
 
 Iš viso
 
-12471
+12480
 
-683
+692
 
 11788
+
+90.900.2214
+
+Ryšių reguliavimo tarnyba
+
+12.
+
+3926
+
+2426
+
+1275
+
+1500
+
+1  1
+
+Ryšių valdymas ir kontrolė
+
+12.
+
+3926
+
+2426
+
+1275
+
+1500
 
 90.900.1566
 
@@ -6546,13 +6668,29 @@ Centrinių institucijų išlaikymas
 
 155
 
+1  2
+
+Mokamos paslaugos
+
+5.
+
+2883
+
+2701
+
+1020
+
+182
+
 Iš viso
 
-201
+3084
 
-201
+2902
 
-155
+1175
+
+182
 
 90.900.1816
 
@@ -6617,7 +6755,8 @@ Energetikos valstybinė inspekcija prie Ūkio
 
 1  1
 
-Energetikos valstybinės priežiūros ir kontrolės vykdymas
+Energetikos valstybinės priežiūros ir kontrolės
+  vykdymas
 
 9.
 
@@ -6660,6 +6799,43 @@ Iš viso
 753
 
 510
+
+90.900.2213
+
+Valstybinė ne maisto produktų inspekcija prie Ūkio
+  ministerijos
+
+1  1
+
+Centrinių institucijų išlaikymas ir ribos kontrolė
+
+13.
+
+1977
+
+1977
+
+1463
+
+1  2
+
+Laboratoriniai tyrimai vykdant rinkos priežiūrą
+
+13.
+
+371
+
+371
+
+224
+
+Iš viso
+
+2348
+
+2348
+
+1687
 
 0.925.
   0
@@ -6863,21 +7039,21 @@ Atitikties įvertinimo įstaigų įvertinimas ir jų
 
 13.
 
-120
+180
 
-94
+154
 
-72
+108
 
 26
 
 Iš viso
 
-646
+706
 
-620
+680
 
-362
+398
 
 26
 
@@ -6958,8 +7134,7 @@ Lietuvos viešojo administravimo institutas
 
 1  4
 
-Valstybės tarnautojų įvadinio mokymo programų
-  parengimas
+Valstybės tarnautojų įvadinio mokymo programų parengimas
 
 4.
 
@@ -7132,13 +7307,13 @@ Valstybės sienos apsaugos ir neliečiamumo sausumoje ir
 
 3.
 
-28219
+20339
 
-15509
+15110
 
 5612
 
-12710
+5229
 
 1  2
 
@@ -7164,13 +7339,13 @@ Nelegalių imigrantų reguliavimas
 
 Iš viso
 
-117584
+109704
 
-104874
+104475
 
 68398
 
-12710
+5229
 
 90.  2.
   809
@@ -7300,22 +7475,21 @@ Nusikaltimų ir teisėtvarkos pažeidimų išaiškinimas bei
 
 3.
 
-381747
+381656
 
-381747
+381656
 
-277400
+277326
 
 Iš viso
 
-381747
+381656
 
-381747
+381656
 
-277400
+277326
 
-0.930.
-  0
+0.930.   0
 
 Žemės ūkio ministerijos valdymo sritis
 
@@ -7344,6 +7518,43 @@ Iš viso
 1279
 
 826
+
+90.900.2210
+
+Valstybinė sėklų ir grūdų tarnyba prie Žemės ūkio
+  ministerijos
+
+1  1
+
+Valstybinė veislinių sėklinių pasėlių, sodmenų bei
+  sėklinės medžiagos kokybės kontrolė ir grūdų bei jų produktų kokybės
+  valstybinė priežiūra integruojantis į bendrą Europos rinką
+
+10.
+
+1765
+
+1765
+
+1269
+
+90.900.2211
+
+Žuvininkystės departamentas prie Žemės ūkio
+  ministerijos
+
+1  1
+
+Lietuvos Respublikos žuvininkystės ūkio administravimo
+  programa
+
+10.
+
+454
+
+454
+
+235
 
 90.900.2083
 
@@ -7469,19 +7680,19 @@ Paramos žemės ūkiui ir maisto pramonei programa
 
 10.
 
-544
+1534
 
-544
+1534
 
-300
+797
 
 Iš viso
 
-544
+1534
 
-544
+1534
 
-300
+797
 
 0.  0.
   0
@@ -7560,17 +7771,21 @@ Teisinės sistemos reformos metmenų įgyvendinimas
 
 106495
 
-106495
+106465
 
-73389
+73359
+
+30
 
 Iš viso
 
 106495
 
-106495
+106465
 
-73389
+73359
+
+30
 
 0.  0.
   0
@@ -7664,8 +7879,7 @@ Jaunimo integracija į aktyvų ir pilnavertį visuomenės
 
 2  1
 
-Valstybės valdymas - programų įgyvendinimo
-  koordinavimas
+Valstybės valdymas - programų įgyvendinimo koordinavimas
 
 8.
 
@@ -7974,8 +8188,8 @@ Iš viso
 
 90.900.1814
 
-Lietuvos Respublikos Vyriausybės kanceliarijos Specialiosios
-  paskirties akcinė komunalinių paslaugų bendrovė
+Lietuvos Respublikos Vyriausybės kanceliarijos
+  Specialiosios paskirties akcinė komunalinių paslaugų bendrovė
 
 1  1
 
@@ -8107,13 +8321,13 @@ Aukščiausios kvalifikacijos specialistų bei
 
 4.
 
-320415
+321325
 
-319557
+319804
 
 198206
 
-858
+1521
 
 1  2
 
@@ -8142,13 +8356,13 @@ Mokslo ir studijų institucijų bendrųjų reikmių
 
 Iš viso
 
-453366
+454276
 
-452508
+452755
 
 282916
 
-858
+1521
 
 90.900.1979
 
@@ -8316,8 +8530,8 @@ Lietuvos blaivybės fondas
 
 1  1
 
-Visuomeninių organizacijų blaivybės veiklos
-  skatinimas, rėmimas ir koordinavimas
+Visuomeninių organizacijų blaivybės veiklos skatinimas,
+  rėmimas ir koordinavimas
 
 8.
 
@@ -8451,8 +8665,8 @@ Nusikalstamumo prevencijos Lietuvoje centras
 
 1  1
 
-Naujų nusikalstamumo prevencijos programų rengimas,
-  vykdomų programų koordinavimas ir metodinis vadovavimas
+Naujų nusikalstamumo prevencijos programų rengimas, vykdomų
+  programų koordinavimas ir metodinis vadovavimas
 
 14.
 
@@ -8509,18 +8723,22 @@ Iš viso
 
 IŠ VISO
 
-6851088
+6857735
 
-6582699
+6588766
 
-1981979
+1982822
 
-268389
+268969
 
-Išlaidos viršija
-  pajamas
+Išlaidos viršija pajamas
 
 800000
+
+Priedėlio
+pakeitimai:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
                                                                                                 Lietuvos Respublikos
                                                                                                 1999
@@ -8551,25 +8769,25 @@ nepaprasto-sios išlaidos
 
 Bendrosios valstybės paslaugos
 
-589043
+588128
 
-587028
+586075
 
-355145
+354435
 
-2015
+2053
 
 iš jų:
 
 Valstybės valdymo išlaidos
 
-179908
+180041
 
-179079
+179174
 
-105232
+105322
 
-829
+867
 
 Fundamentalūs moksliniai tyrimai
 
@@ -8591,41 +8809,43 @@ Krašto apsauga
 
 Viešoji tvarka ir visuomenės apsauga
 
-918694
+910605
 
-895427
+894789
 
-610501
+610307
 
-23267
+15816
 
 Švietimas
 
-826014
+827021
 
-819240
+819584
 
-462044
+462152
 
-6774
+7437
 
 Sveikatos apsauga
 
-594835
+595535
 
-548805
+544753
 
-53666
+53656
 
-46030
+50782
 
 Socialinė apsauga, globa ir rūpyba
 
-688773
+693473
 
-688773
+692473
 
 56916
+
+1000
 
 Butų ir komunalinis ūkis
 
@@ -8636,9 +8856,9 @@ Butų ir komunalinis ūkis
 Sveikatingumas (sportas), rekreacija,
   kultūra
 
-223484
+224384
 
-219573
+220473
 
 39303
 
@@ -8655,42 +8875,42 @@ Kuro ir energijos tiekimo paslaugos
 Žemės ūkis, miškininkystė, žuvininkystė ir
   veterinarija
 
-577593
+579673
 
-535210
+537212
 
-56013
+57815
 
-42383
+42461
 
 Mineralinių išteklių gavyba (išskyrus
   kurą), pramonė ir statyba
 
-49700
+50029
 
-47100
+47429
 
-8063
+8185
 
 2600
 
 Transportas ir ryšiai
 
-57300
+61235
 
-39039
+41474
 
-8857
+10155
 
-18261
+19761
 
 Kita ekonominė veikla
 
-65827
+65801
 
-64943
+64917
 
-37556
+37609
 
 884
 
@@ -8698,22 +8918,22 @@ iš jų:
 
 Aplinkos ministerija ir jos valdymo sritis
 
-34050
+34574
 
-33802
+34326
 
-18926
+19454
 
 248
 
 Išlaidos, nepriskirtos pagrindinių
   funkcijų grupėms
 
-1601704
+1603730
 
-1531077
+1533103
 
-26392
+24766
 
 70627
 
@@ -8721,11 +8941,11 @@ iš jų:
 
 Valstybės skolos aptarnavimo išlaidos
 
-997699
+998768
 
-931246
+931975
 
-66453
+66793
 
 Dotacijos ir kompensacija savivaldybėms
 
@@ -8735,13 +8955,18 @@ Dotacijos ir kompensacija savivaldybėms
 
 Iš viso:
 
-6851088
+6857735
 
-6582699
+6588766
 
-1981979
+1982822
 
-268389
+268969
+
+Priedėlio
+pakeitimai:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
                                                                                                 Lietuvos
 Respublikos
@@ -8776,7 +9001,7 @@ Aplinkos
 Ūkio
   ministerija
 
-324
+450
 
 Užsienio
   reikalų ministerija
@@ -8801,13 +9026,33 @@ Valstybinė
 Valstybinė
   veterinarijos tarnyba
 
-600
+316
+
+Valstybinė
+  ne maisto produktų inspekcija prie Ūkio ministerijos
+
+330
 
 Lietuvos
   valstybinė kokybės inspekcija prie Valstybinės konkurencijos ir vartotojų
   teisių gynimo tarnybos
 
-1227
+549
+
+Valstybinė
+  maisto ir veterinarijos tarnyba prie Lietuvos Respublikos Vyriausybės
+
+284
+
+Farmacijos
+  departamentas prie Sveikatos apsaugos ministerijos
+
+2883
+
+Ryšių
+  reguliavimo tarnyba
+
+3926
 
 Miškų
   ir saugomų teritorijų departamentas prie Aplinkos ministerijos
@@ -8882,7 +9127,7 @@ Nacionalinis
   akreditacijos biuras prie Valdymo reformų ir savivaldybių reikalų
   ministerijos
 
-120
+180
 
 Energetikos
   valstybinė inspekcija prie Ūkio ministerijos
@@ -8897,7 +9142,12 @@ Energetikos
 Iš
   viso:
 
-71590
+78237
+
+Priedėlio
+pakeitimai:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
 
 Lietuvos Respublikos
 1999 m. gruodžio 23 d.
@@ -11204,11 +11454,11 @@ tosios išlaidos
 
 Lietuvos apeliacinis teismas
 
-5336
+5260
 
-5336
+5260
 
-3920
+3870
 
 Vilniaus apygardos teismas
 
@@ -11220,11 +11470,11 @@ Vilniaus apygardos teismas
 
 Kauno apygardos teismas
 
-6090
+5966
 
-6090
+5966
 
-4300
+4220
 
 Klaipėdos apygardos teismas
 
@@ -11244,11 +11494,11 @@ Klaipėdos apygardos teismas
 
 Panevėžio apygardos teismas
 
-3112
+3147
 
-3112
+3147
 
-2300
+2330
 
 Vilniaus miesto 1-os apylinkės teismas
 
@@ -11276,11 +11526,11 @@ Vilniaus miesto 3-os apylinkės teismas
 
 Vilniaus miesto 4-os apylinkės teismas
 
-872
+908
 
-872
+908
 
-540
+570
 
 Kauno miesto apylinkės teismas
 
@@ -11364,11 +11614,11 @@ Biržų rajono apylinkės teismas
 
 Ignalinos rajono apylinkės teismas
 
-530
+606
 
-530
+606
 
-410
+435
 
 Jonavos rajono apylinkės teismas
 
@@ -11428,11 +11678,11 @@ Kelmės rajono apylinkės teismas
 
 Klaipėdos rajono apylinkės teismas
 
-780
+810
 
-780
+810
 
-530
+555
 
 Kretingos rajono apylinkės teismas
 
@@ -11696,19 +11946,21 @@ Visagino miesto apylinkės teismas
 
 Zarasų rajono apylinkės teismas
 
-628
+651
 
-628
+651
 
-400
+420
 
 Aukštesnysis administracinis teismas
 
 1700
 
-1700
+1670
 
-1201
+1171
+
+30
 
 Vilniaus apygardos administracinis teismas
 
@@ -11756,6 +12008,41 @@ Iš viso:
 
 106495
 
-106495
+106465
 
-73389
+73359
+
+30
+
+Priedėlio
+pakeitimai:
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
+
+________________
+
+Pakeitimai:
+
+1.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr. VIII-1643,
+00.04.20, Žin., 2000, Nr.37-1027 (00.05.05)
+2000 METŲ
+VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO
+ĮSTATYMO 2, 10 STRAIPSNIŲ, 4, 5 PRIEDĖLIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO 15
+STRAIPSNIU ĮSTATYMAS
+
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr. VIII-1833,
+00.07.13, Žin., 2000, Nr.61-1835 (00.07.26)
+2000 METŲ
+VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO
+ĮSTATYMO PAKEITIMO ĮSTATYMAS
+
+*** Pabaiga ***
+
+Redagavo: Aušrinė
+Trapinskienė (2000.08.04)
