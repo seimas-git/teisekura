@@ -1,22 +1,30 @@
-@D1=19941215;D2=19960404;D3=19960603
+@D1=19941215;D2=19960530;D3=19960918
 
-@D1=19941215;D2=19960404;D3=19960603
+@D1=19941215;D2=19960530;D3=19960918
 Pakeitimai:
  1.
  Parlamentas,
 Įstatymas
-{#96CCAA1280 ;} Nr.
-1-1280, 96.04.04, Žin., 1996, Nr. 35-876 (96.04.19)
+{#19960404AA1280 ;}
+Nr. 1-1280, 96.04.04, Žin., 1996, Nr. 35-876 (96.04.19)
  LIETUVOS
 RESPUBLIKOS APSKRITIES VALDYMO ĮSTATYMO 11 STRAIPSNIO
  PAPILDYMO ĮSTATYMAS
 
+ 2.
+ Parlamentas,
+Įstatymas
+{#19960530AA1355 ;}
+Nr. 1-1355, 96.05.30, Žin., 1996, Nr. 55-1293 (96.06.12)
+ LIETUVOS
+RESPUBLIKOS APSKRITIES VALDYMO ĮSTATYMO 6 STRAIPSNIO
+ PAPILDYMO ĮSTATYMAS
+
  *** Pabaiga ***
 
-                       APSKRITIES
-VALDYMO
+APSKRITIES VALDYMO
 
-ĮSTATYMAS
+     ĮSTATYMAS
 
 1994 m. gruodžio 15 d. Nr.I-707
 
@@ -35,8 +43,8 @@ administracinis
 vienetas, kurio valdymą per apskrities valdytoją,
 ministerijas  bei
 kitas  Vyriausybės  institucijas  organizuoja
-Vyriausybė. Apskrities
-valdymas yra  sudėtinė valstybės  valdymo
+Vyriausybė.
+Apskrities  valdymas yra  sudėtinė valstybės  valdymo
 dalis.
      Apskrities
 ribas  bei centrą  nustato ir  keičia, pavadinimą
@@ -67,8 +75,8 @@ valdymui  organizuoti  ir  valdytojo  funkcijoms
 skiriamos  iš  valstybės  biudžeto  bei  kitų
 finansavimo
 šaltinių.
-                           II
-skyrius
+
+II skyrius
 
 APSKRITIES VALDYTOJAS IR JO KOMPETENCIJA
 
@@ -126,37 +134,43 @@ Vyriausybės
 institucijų  struktūrinių padalinių  veiklą, taip pat
 derinti savivaldos
 vykdomųjų  institucijų  veiklą,  įgyvendinant
-regionines
-programas;
+regionines programas;
      3)  numatyti
 prioritetines  apskrities  raidos  kryptis  ir
 rengti programas.
 
      6 straipsnis.
-Apskrities valdytojo įgaliojimai švietimo,
+Apskrities valdytojo įgaliojimai
 
-kultūros ir socialiniais klausimais
+švietimo, kultūros ir socialiniais klausimais
 
      Apskrities
 valdytojas:
-     1)  įstatymų
-nustatyta  tvarka  steigia,  reorganizuoja  ir
+     1)  įstatymų  nustatyta
+tvarka  steigia,  reorganizuoja  ir
 likviduoja
-apskrities   valstybines  švietimo,   kultūros,  kūno
-kultūros ir  sporto,
-socialinės  paramos ir  globos įstaigas  bei
-tarnybas;
-     2) atsako  už
-šio  straipsnio 1  punkte nurodytų valstybinių
+apskrities   valstybines  švietimo,  kultūros,  kūno
+kultūros  ir
+sporto,  socialinės  paramos ir globos įstaigas bei
+tarnybas, išskyrus
+aukštesniąsias ir profesines mokyklas;
+     2)  atsako  už
+šio straipsnio 1 punkte nurodytų valstybinių
 įstaigų
 funkcionavimą ir jų išlaikymą;
-     3) prižiūri
-bendrosios valstybinės  švietimo,  kultūros  ir
+     3)  prižiūri
+bendrosios  valstybinės  švietimo, kultūros ir
 socialinės politikos
 vykdymą;
-     4) kartu su
-teritorinėmis darbo biržomis sprendžia gyventojų
-užimtumo problemas.
+     4)   kartu
+su   teritorinėmis   darbo  biržomis  sprendžia
+gyventojų užimtumo
+problemas.
+
+Straipsnio
+pakeitimai:
+{#19960530AA1355 ;}
+Nr. 1-1355, 96.05.30, Žin., 1996, Nr. 55-1293 (96.06.12)
 
      7 straipsnis.
 Apskrities valdytojo įgaliojimai
@@ -197,7 +211,8 @@ būklės tendencijas.
 Apskrities valdytojo įgaliojimai
 
 teritorijos planavimo ir paminklotvarkos
-                    klausimais
+
+klausimais
 
      Apskrities
 valdytojas:
@@ -274,8 +289,8 @@ augalų apsaugos priemonių naudojimą;
 valstybinę  melioracijos   ir   hidrotechnikos
 įrenginių
 priežiūrą,    organizuoja   valstybei   priklausančių
-melioracijos ir
-hidrotechnikos įrenginių eksploataciją.
+melioracijos ir hidrotechnikos
+įrenginių eksploataciją.
 
      10 straipsnis.
 Apskrities valdytojo įgaliojimai gamtos
@@ -316,8 +331,7 @@ ekologinį švietimą.
 
 11 straipsnis.
 Apskrities valdytojo įgaliojimai kitais
-
-klausimais
+                    klausimais
 
      Apskrities
 valdytojas, neviršydamas savo įgaliojimų:
@@ -339,16 +353,16 @@ konkurencijos
 registruoja  visuomeninių  organizacijų,  kurių  veikla
 apima  daugiau
 kaip  vienos  savivaldybės  teritoriją  ir  kurių
-buveinės  yra apskrities
-centre ar kitoje apskrities teritorijoje
+buveinės  yra
+apskrities centre ar kitoje apskrities teritorijoje
 esančioje miesto ar
 kaimo gyvenamojoje vietovėje, įstatus;
      5) organizuoja
 apskrities (rajoninių) kelių priežiūrą;
      6)
 registruoja    traktorius,    savaeiges    važiuokles,
-traktorines priekabas
-ir kelių tiesimo mašinas;
+traktorines
+priekabas ir kelių tiesimo mašinas;
      7) atlieka
 pastatų, statinių ir butų teisinį registravimą;
      8)
@@ -401,8 +415,7 @@ savivaldos institucijų posėdžiuose;
 kviesti apskrityje esančių ministerijų ir kitų
 Vyriausybės
 institucijų struktūrinių padalinių vadovų pasitarimus
-ir jiems
-pirmininkauti;
+ir jiems pirmininkauti;
      5)  sustabdyti
 ar  panaikinti  apskrityje  esančių  įmonių,
 įstaigų ir
@@ -420,8 +433,8 @@ nustatytais atvejais  imtis papildomų priemonių
 gyventojų bei  jų
 turto  saugumui užtikrinti,  tvarkai apskrityje
 palaikyti;
-     8) sudaryti
-ekspertų komisijas jo kompetencijai priskirtiems
+     8) sudaryti ekspertų
+komisijas jo kompetencijai priskirtiems
 klausimams
 analizuoti ir išvadoms pateikti;
      9)
@@ -483,8 +496,8 @@ valstybės valdymo institucijomis, joms pavaldžiomis
 valdymo įstaigomis
 bei organizacijomis apskrityje ir Vyriausybės
 atstovu.
-     Valstybės valdymo
-institucijos, įsteigtos  apskrityje pagal
+     Valstybės
+valdymo  institucijos, įsteigtos  apskrityje pagal
 šio įstatymo  13
 straipsnio nuostatas, nėra pavaldžios apskrities
 valdytojui.  Šios
@@ -579,8 +592,8 @@ ir padalinių
 vedėjus;
      4)
 neviršydamas  nustatyto metinio  darbo apmokėjimo  fondo,
-tvirtina administracijos
-etatų sąrašą;
+tvirtina
+administracijos etatų sąrašą;
      5)
 organizuoja  apskrities  tarybos    posėdžius  ir  jiems
 vadovauja;
@@ -607,16 +620,15 @@ valdytojo   įsakymai  ir   kiti  teisės   aktai,
 neviršijantys jo
 kompetencijos, privalomi visiems juridiniams ir
 fiziniams asmenims.
-     Vyriausybė
-turi   teisę  panaikinti   apskrities  valdytojo
+     Vyriausybė  turi
+teisę  panaikinti   apskrities  valdytojo
 įsakymus ir  kitus
 teisės  aktus, jeigu  jie neatitinka  Lietuvos
 Respublikos
 Konstitucijos,  įstatymų, kitų  Lietuvos  Respublikos
 Seimo priimtų
 teisės aktų,  Respublikos  Prezidento  dekretų  ir
-Vyriausybės
-nutarimų.
+Vyriausybės nutarimų.
 
      19 straipsnis.
 Įstatymo įgyvendinimas
