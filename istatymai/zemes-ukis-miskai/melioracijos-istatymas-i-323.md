@@ -36,7 +36,9 @@ Melioracijos įrenginiai privatizuojami Lietuvos Respublikos įstatymų nustatyt
 
 Melioracijos krypčių ir prioritetų programas tvirtina Lietuvos Respublikos Vyriausybė.
 
-Lietuvos Respublikos žemės ūkio ministerija rengia melioracijos programas, nustato melioracijos prioritetus, rengia ir tvirtina norminius aktus melioracijos klausimais, atlieka melioracijos darbų valstybinę priežiūrą, sudaro melioracijos įrenginių kadastrą, koordinuoja valstybinių melioracijos tarnybų veiklą.
+Lietuvos Respublikos žemės ir miškų ūkio ministerija rengia melioracijos programas, nustato melioracijos prioritetus, rengia ir tvirtina norminius aktus melioracijos klausimais, atlieka melioracijos darbų valstybinę priežiūrą, sudaro melioracijos įrenginių kadastrą, koordinuoja valstybinių melioracijos tarnybų veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
 
 Apskrities valdytojas atlieka valstybei priklausančių melioracijos įrenginių savininko funkcijas, organizuoja šių įrenginių eksploataciją ir atsako už šių įrenginių būklę, atlieka iš biudžeto finansuojamų melioracijos darbų užsakovo funkcijas, tvarko valstybinę melioracijos įrenginių apskaitą, atlieka valstybinę melioracijos ir hidrotechnikos įrenginių priežiūrą ir atsako už šio įstatymo bei Lietuvos Respublikos Vyriausybės nutarimų melioracijos klausimais įgyvendinimą.
 Straipsnio dalies pakeitimai:
@@ -53,7 +55,9 @@ MELIORACIJOS FINANSAVIMAS, VALSTYBINĖ EKSPERTIZĖ IR PRIEŽIŪRA, KADASTRAS
 
 Smulkūs melioracijos įrenginių priežiūros darbai visuose ūkiuose, melioracijos darbai užsienio piliečių, firmų bei įmonių, bendrų su užsienio valstybių fiziniais ir juridiniais asmenimis ūkių nuomojamoje žemėje atliekami žemės savininkų arba naudotojų lėšomis.
 
-Melioracijos įrenginių smulkių priežiūros darbų sąrašą tvirtina Žemės ūkio ministerija.
+Melioracijos įrenginių smulkių priežiūros darbų sąrašą tvirtina Žemės ir miškų ūkio ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
 
 Kiti melioracijos darbai finansuojami iš biudžeto.
 
@@ -69,7 +73,10 @@ Valstybinė melioracijos projektų ekspertizė ir melioracijos darbų valstybin�
 
 9 straipsnis. Melioracijos kadastras
 
-Melioruotos žemės ir melioracijos įrenginių kadastras yra sudėtinė valstybinio žemės kadastro dalis ir apima visumą žinių apie teisinę, geografinę ir ūkinę melioruotos žemės ir melioracijos įrenginių padėtį. Melioruotos žemės, melioracijos įrenginių apskaitos, atskaitomybės ir kadastro sudarymo tvarką nustato Žemės ūkio ministerija.
+Melioruotos žemės ir melioracijos įrenginių kadastras yra sudėtinė valstybinio žemės kadastro dalis ir apima visumą žinių apie teisinę, geografinę ir ūkinę melioruotos žemės ir melioracijos įrenginių padėtį. Melioruotos žemės, melioracijos įrenginių apskaitos, atskaitomybės ir kadastro sudarymo tvarką nustato Žemės ir miškų ūkio ministerija.
+
+Straipsnio pakeitimai:
+[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
 
 III SKYRIUS.
 LIETUVOS RESPUBLIKOS PILIEČIŲ, ORGANIZACIJŲ IR MELIORACIJOS ĮRENGINIŲ NAUDOTOJŲ TEISĖS BEI PAREIGOS
@@ -90,7 +97,9 @@ Valstybei priklausančių melioracijos įrenginių naudotojai privalo:
 
 1) tausoti juos ir neatlygintinai atlikti smulkius jų priežiūros darbus. Neatlikus melioracijos įrenginių nustatytų priežiūros darbų, jie atliekami valstybės lėšomis. Padarytos išlaidos šiems darbams atlikti išieškomos iš melioracijos įrenginių naudotojo Civilinio proceso kodekso nustatyta tvarka;
 
-2) leisti Žemės ūkio ministerijos ir valstybinių melioracijos tarnybų įgaliotiems asmenims tikrinti ir, suderinus su naudotojais, remontuoti jų žemėje esančius melioracijos įrenginius, atlikti nustatytus priežiūros darbus;
+2) leisti Žemės ir miškų ūkio ministerijos ir valstybinių melioracijos tarnybų įgaliotiems asmenims tikrinti ir, suderinus su naudotojais, remontuoti jų žemėje esančius melioracijos įrenginius, atlikti nustatytus priežiūros darbus;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
 
 3) derinti su valstybinėmis melioracijos tarnybomis melioruotoje žemėje atliekamus žemės kasimo darbus.
 
@@ -123,3 +132,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-943](../../pakeitimai/1995/I-943.md), 1995-06-13, Žin., 1995, Nr. 53-1298 (1995-06-28), i. k. 0951010ISTA000I-943
 Dėl Lietuvos Respublikos melioracijos įstatymo pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-243](../../pakeitimai/1997/VIII-243.md), 1997-06-10, Žin., 1997, Nr. 59-1362 (1997-06-25), i. k. 0971010ISTAVIII-243
+Lietuvos Respublikos melioracijos įstatymo 5, 7, 9 ir 12 straipsnių pakeitimo įstatymas
