@@ -15,7 +15,10 @@ I. BENDROSIOS NUOSTATOS
 
 2 straipsnis
 
-Šio įstatymo paskirtis – ginti tauriųjų metalų ir brangakmenių vartotojų teises, saugoti jų bei valstybės interesus gaminant, perdirbant, superkant, realizuojant, naudojant, saugant ir pervežant, taip pat eksportuojant ir importuojant tauriuosius metalus bei brangakmenius.
+Šio įstatymo paskirtis – ginti tauriųjų metalų ir brangakmenių vartotojų teises, saugoti jų bei valstybės interesus gaminant, perdirbant, superkant, realizuojant, naudojant, saugant ir pervežant, taip pat išvežant ir įvežant tauriuosius metalus bei brangakmenius.
+
+Straipsnio pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 3 straipsnis
 
@@ -39,34 +42,55 @@ prabavimas – tauriųjų metalų, jų lydinių kokybės bei kiekybės, taip pat
 
 praba – Tarptautinės standartizacijos organizacijos (ISO) arba valstybės nustatytas standartas, kuris rodo lydinio, iš kurio pagamintas gaminys, vertingumą ir santykinį tauriųjų metalų kiekį lydinio masės tūkstantyje dalių. Šio santykio ženklas įspaudžiamas gaminyje;
 
-tauriųjų metalų ir brangakmenių valstybinė priežiūra – organizacinių-techninių ir teisinių priemonių sistema, užtikrinanti tauriųjų metalų ir brangakmenių gamybos, perdirbimo, supirkimo ir realizavimo, naudojimo, saugojimo ir pervežimo, taip pat tauriųjų metalų bei brangakmenių eksporto ir importo valstybinę kontrolę;
+tauriųjų metalų ir brangakmenių valstybinė priežiūra – organizacinių-techninių ir teisinių priemonių sistema, užtikrinanti tauriųjų metalų ir brangakmenių gamybos, perdirbimo, supirkimo ir realizavimo, naudojimo, saugojimo ir pervežimo, taip pat tauriųjų metalų bei brangakmenių išvežimo ir įvežimo valstybinę kontrolę;
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 Lietuvos valstybinis kontrolinis prabavimo ženklas – nustatytas vieno pavyzdžio ženklas, patvirtinantis prabą;
 
 įspaudavimas – prabavimo technologinė operacija, kurios metu tauriųjų metalų gaminiuose įspaudžiamas Lietuvos valstybinis kontrolinis prabavimo ženklas ir praba;
 
-ūkio subjektai – juridiniai asmenys, įmonės, neturinčios juridinio asmens teisių, ir fiziniai asmenys, užsiimantys visokia komercine-ūkine veikla, susijusia su tauriaisiais metalais, brangakmeniais bei jų gaminiais, nesvarbu, kokia nuosavybės forma ir įmonės rūšis;
+ūkio subjektas – Lietuvos Respublikoje įsteigtas ir veikiantis juridinis asmuo, užsienio juridinis asmuo ar jo padalinys, taip pat fizinis asmuo, kurie Lietuvos Respublikos teisės aktų nustatyta tvarka verčiasi ūkine komercine veikla, susijusia su tauriaisiais metalais ir brangakmeniais;
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
-gamintojo ženklas – specialus simbolis ar abreviatūra, patvirtinanti gaminių iš tauriųjų metalų gamintoją;
+atsakomybės ženklas – specialus simbolis ar abreviatūra, patvirtinanti asmenį, pateikusį gaminį į rinką;
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 pagaminimo metų šifras – tauriųjų metalų ir brangakmenių valstybinės priežiūros institucijos nustatytas metų šifras, nurodantis, kada pagamintas gaminys;
 
 tauriųjų metalų ir brangakmenių gaminiai – juvelyriniai gaminiai su brangakmeniais ar be jų, dekoratyviniai bei buities dirbiniai, taip pat gamybai ir mokslui naudojami gaminiai iš aukso, sidabro ir platinos grupės metalų lydinių;
 
-remediumas – leistinas nukrypimas praboje;
+18. Neteko galios nuo 2005-03-05
+Straipsnio dalies naikinimas:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin. 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
-kokybės pažymėjimas – dokumentas, patvirtinantis tauriųjų metalų prabą, masę, kiekį bei brangakmenių tapatybę ir charakteristikas.
+kokybės pažymėjimas – dokumentas, patvirtinantis tauriųjų metalų prabą, masę, kiekį bei brangakmenių tapatybę ir charakteristikas;
+
+bendrasis kontrolės ženklas – ženklas, numatytas Tauriųjų metalų gaminių kontrolės ir prabavimo konvencijoje;
+Papildyta straipsnio dalimi:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
+
+įvežimas – tauriųjų metalų ir brangakmenių gaminių įvežimas į Lietuvos Respubliką;
+Papildyta straipsnio dalimi:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
+
+išvežimas – tauriųjų metalų ir brangakmenių gaminių išvežimas iš Lietuvos Respublikos.
+Papildyta straipsnio dalimi:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 Straipsnio pakeitimai:
 [Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
 
 4 straipsnis
 
-l. Visi tauriųjų metalų ir brangakmenių gaminiai, skirti realizuoti Lietuvos Respublikoje ar eksportui, taip pat importuojami į Lietuvos Respubliką, turi atitikti šio įstatymo nustatytas prabas. Tauriųjų metalų ir brangakmenių gaminiuose turi būti įspauduotas Lietuvos valstybinis kontrolinis prabavimo ženklas, praba, gamintojo ženklas ir pagaminimo metų šifras arba šie gaminiai turi turėti kokybės pažymėjimą.
+1. Visi tauriųjų metalų ir brangakmenių gaminiai, skirti realizuoti Lietuvos Respublikoje, taip pat įvežti į Lietuvos Respubliką, turi atitikti šio įstatymo nustatytas prabas. Tauriųjų metalų ir brangakmenių gaminiuose turi būti įspauduotas Lietuvos valstybinis kontrolinis prabavimo ženklas, praba, atsakomybės ženklas, išskyrus šio įstatymo 17 straipsnio 2 dalyje nurodytus atvejus, o Lietuvoje pagamintuose gaminiuose – ir pagaminimo metų šifras.
 
-2. Jeigu yra Lietuvos Respublikos tarptautinė sutartis ar susitarimas dėl abipusio įspaudavimo bei kokybės pažymėjimo pripažinimo, tauriųjų metalų ir brangakmenių gaminiai iš susitarusiųjų šalių gali būti eksportuojami arba importuojami be papildomo kontrolinio įspaudavimo bei kokybės pažymėjimo. Taurieji metalai ir brangakmeniai, kurie laikinai įvežti į Lietuvos Respubliką perdirbti ir kuriuos numatoma reeksportuoti pakeitus jų pavidalą, reeksportuojami be papildomo kontrolinio įspaudavimo. Reeksportuojami tauriųjų metalų ir brangakmenių gaminiai turi turėti Lietuvos prabavimo rūmų išduotą kokybės pažymėjimą.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
+2. Jeigu yra Lietuvos Respublikos tarptautinė sutartis ar susitarimas dėl abipusio įspaudavimo bei kokybės pažymėjimo pripažinimo, tauriųjų metalų ir brangakmenių gaminiai iš susitarusiųjų šalių gali būti išvežami arba į jas įvežami be papildomo kontrolinio įspaudavimo ir kokybės pažymėjimo. Taurieji metalai ir brangakmeniai, kurie yra laikinai įvežti į Lietuvos Respubliką perdirbti ir kuriuos numatoma išvežti pakeitus jų pavidalą, išvežami be papildomo kontrolinio įspaudavimo.
+
+Straipsnio pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 5 straipsnis
 
@@ -78,7 +102,9 @@ Lietuvos Respublikoje tauriųjų metalų ir brangakmenių bei jų gaminių valst
 Straipsnio dalies pakeitimai:
 [Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
 
-2. Ūkio subjektai, gaminantys tauriųjų metalų ir brangakmenių gaminius, privalo turėti gamintojo ženklą, kuris registruojamas Lietuvos prabavimo rūmuose.
+2. Ūkio subjektai, pateikiantys rinkai tauriųjų metalų ir brangakmenių gaminius, privalo turėti atsakomybės ženklą, kuris registruojamas Lietuvos prabavimo rūmuose.
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 II. PRABOS IR PRABAVIMAS
 
@@ -96,20 +122,19 @@ l) platinos – 950;
 
 2. Aukso 500 ir 583 prabos, sidabro 875 ir 916 prabos leidžiamos tik taisant juvelyrinius ir kitus buities gaminius, kurie buvo pagaminti iki 1994 m. sausio l dienos.
 
-3. Naujiems gaminiams bei skirtiems eksportui, taip pat importuojamiems tauriųjų metalų gaminiams nustatomos šios prabos:
+3. Naujiems gaminiams bei skirtiems išvežti, taip pat įvežamiems tauriųjų metalų gaminiams nustatomos šios prabos:
 
-1) platinos – 850o, 900o, 950, 999o;
+1) platinos – 850o, 900o, 950º, 999o;
 
-2) aukso – 375, 585, 750, 916o, 999o;
+2) aukso – 375º, 585º, 750º, 916o, 999o;
 
-3) sidabro – 800, 830, 925, 999o;
+3) sidabro – 800º, 830º, 925º, 999o;
 
-4) paladžio – 500, 850, 950o, 999o.
-
-Tarptautinė standartizacijos organizacija nurodo šių prabų remediumą.
+4) paladžio – 500º, 850º, 950o, 999.o
 
 Straipsnio dalies pakeitimai:
 [Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 4. Plėvelinio aukso ir sidabro gaminiams nustatomos prabos nuo 910 iki 1000, kas 10 vienetų, t.y. 910, 920, 930, 940, 950, 960, 970, 980, 990, 1000.
 
@@ -140,10 +165,11 @@ Lietuvos prabavimo rūmai prabuoja ir įspauduoja tauriųjų metalų ir brangakm
 
 9 straipsnis
 
-Tauriųjų metalų ir brangakmenių gaminiai atitinka prabą, jei santykinis gryno aukso, sidabro, platinos ar paladžio kiekis juose atsižvelgiant į remediumą yra ne mažesnis kaip nurodyta praboje. Jei šis kiekis mažesnis, gaminys yra laikomas nustatytos iš eilės einančios žemesnės prabos, kuria ir yra įspauduojamas.
+Tauriųjų metalų ir brangakmenių gaminiai atitinka prabą, jei santykinis gryno aukso, sidabro, platinos ar paladžio kiekis juose yra ne mažesnis kaip nurodyta praboje. Jei šis kiekis mažesnis, gaminys yra laikomas nustatytos iš eilės einančios žemesnės prabos, kuria ir yra įspauduojamas.
 
 Straipsnio pakeitimai:
 [Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 10 straipsnis
 
@@ -175,9 +201,13 @@ l. Lietuvos valstybinio kontrolinio prabavimo ženklo pavyzdį tvirtina Lietuvos
 
 3. Lietuvos prabavimo rūmai turi išimtinę teisę:
 
-1) užsakyti pagaminti Lietuvos valstybinį kontrolinį prabavimo ženklą ir prabų įspaudus;
+1) užsakyti pagaminti Lietuvos valstybinį kontrolinį prabavimo ženklą ir prabų įspaudus bei bendrąjį kontrolės ženklą;
+Straipsnio punkto pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
-2) įspausti Lietuvos valstybinį kontrolinį prabavimo ženklą ir prabą;
+2) įspausti Lietuvos valstybinį kontrolinį prabavimo ženklą ir prabą bei bendrąjį kontrolės ženklą;
+Straipsnio punkto pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 3) išduoti kokybės pažymėjimą.
 
@@ -187,9 +217,13 @@ Lietuvos valstybinis kontrolinis prabavimo ženklas ir kiti įspaudai įspaudži
 
 15 straipsnis
 
-l. Lietuvos valstybinio kontrolinio prabavimo ženklo ir prabos įspaudai įspaudžiami mechaniniu būdu, o gamintojo ženklai ir pagaminimo metų šifras – liejimo ar mechaniniu būdu. Įspauduose vartojami arabiški skaitmenys.
+1. Lietuvos valstybinio kontrolinio prabavimo ženklo ir prabos įspaudai įspaudžiami mechaniniu ar lazeriniu būdu, o atsakomybės ženklai ir pagaminimo metų šifras – mechaniniu, liejimo ar graviravimo būdu. Įspauduose vartojami arabiški skaitmenys. Tarptautinėse sutartyse numatytiems ženklams įspausti naudojami tose sutartyse nustatyti būdai.
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
-2. Gamintojas įspaudžia gamintojo ženklą ir pagaminimo metų šifrą, kurį nustato Lietuvos prabavimo rūmai.
+2. Gamintojas, prieš pateikdamas gaminius prabuoti, įspaudžia savo atsakomybės ženklą ir pagaminimo metų šifrą, kurį nustato Lietuvos prabavimo rūmai, o asmuo, įvežantis gaminius iš užsienio, – tik savo atsakomybės ženklą.
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 3. Brangakmeniams, kai yra nustatyta jų tapatybė ir charakteristikos, išduodami nustatytos formos kokybės pažymėjimai.
 
@@ -211,26 +245,40 @@ l. Lietuvos valstybinio kontrolinio prabavimo ženklo ir prabos įspaudai įspau
 Straipsnio dalies pakeitimai:
 [Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
 
-III. TAURIŲJŲ METALŲ IR BRANGAKMENIŲ GAMINIŲ IMPORTAS
-IR EKSPORTAS, REALIZAVIMAS BEI PERDIRBIMAS
+III.TAURIŲJŲ METALŲ IR BRANGAKMENIŲ GAMINIŲ ĮVEŽIMAS IR IŠVEŽIMAS, REALIZAVIMAS BEI PERDIRBIMAS
+Pakeistas skyriaus pavadinimas:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 17 straipsnis
 
-l. Į Lietuvos Respubliką importuoti tauriųjų metalų ir brangakmenių gaminiai turi būti įspauduojami Lietuvos valstybiniu kontroliniu prabavimo ženklu. Turi būti patikrinta brangakmenių gaminių tapatybė ir charakteristikos bei išduoti kokybės pažymėjimai. Importuojantys ūkio subjektai pateikia šiuos gaminius Lietuvos prabavimo rūmams kokybės pažymėjimui gauti, prabuoti bei įspauduoti.
+1. Į Lietuvos Respubliką įvežti tauriųjų metalų ir brangakmenių gaminiai turi būti įspauduojami Lietuvos valstybiniu kontroliniu prabavimo ženklu. Turi būti patikrinta brangakmenių gaminių tapatybė ir charakteristikos bei išduoti kokybės pažymėjimai. Įvežantys ūkio subjektai pateikia tauriuosius metalus bei neįtvirtintus brangakmenius Lietuvos prabavimo rūmams kokybės pažymėjimui gauti, o tauriųjų metalų gaminius – prabuoti bei įspauduoti.
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
-2. Be Lietuvos prabavimo rūmų kontrolinio įspaudavimo ar kokybės pažymėjimo gali būti realizuojami tauriųjų metalų ir brangakmenių gaminiai:
+2. Tauriųjų metalų ir brangakmenių gaminiai be Lietuvos prabavimo rūmų kontrolinio įspaudavimo ar kokybės pažymėjimo gali būti realizuojami:
 
 1) jeigu įvežanti šalis yra pasirašiusi su Lietuvos Respublika tarptautinę sutartį ar susitarimą dėl įspaudavimo ir kokybės pažymėjimo abipusio pripažinimo;
 
-2) monetos, ordinai, garbės ženklai, prizai, išgraviruotos asmeninės dovanos, tauriųjų metalų ir brangakmenių gaminių siuntos bei prekės, gabenamos tranzitu.
+2) jeigu tauriųjų metalų ir brangakmenių gaminiai, įvežami iš kitos valstybės – priklausančios Europos ekonominei erdvei ir Turkijos, kuriose juos leidžiama teikti rinkai, – yra patikrinti ir paženklinti įgaliotos ir nepriklausomos institucijos, turi savo gaminyje įspaustą toje valstybėje registruotą atsakomybės ženklą;
 
-3. Lietuvos Respublikoje draudžiama realizuoti reeksportui skirtus tauriuosius metalus ir brangakmenius, kurie laikinai įvežti į Lietuvos Respubliką perdirbti ar pavidalui pakeisti.
+3) jeigu tauriųjų metalų gaminiai paženklinti bendruoju kontrolės ženklu pagal Tauriųjų metalų gaminių kontrolės ir prabavimo konvencijos reikalavimus;
+
+4) monetos, ordinai, garbės ženklai, prizai, išgraviruotos asmeninės dovanos.
+
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
+
+3. Lietuvos Respublikoje draudžiama realizuoti išvežimui skirtus tauriuosius metalus ir brangakmenius, kurie laikinai įvežti į Lietuvos Respubliką perdirbti ar pavidalui pakeisti.
 Papildyta straipsnio dalimi:
 [Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 18 straipsnis
 
-1. Visi importuojami ar eksportuojami tauriųjų metalų ir brangakmenių gaminiai turi atitikti šio įstatymo reikalavimus.
+1. Visi įvežami ar išvežami tauriųjų metalų ir brangakmenių gaminiai turi atitikti šio įstatymo reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 2. Lietuvos prabavimo rūmai gali leisti gaminti gaminius iš užsienio ūkio subjektų pateiktų tauriųjų metalų, kurių prabos neatitinka šio įstatymo 7 straipsnyje nustatytų prabų. Tokie gaminiai Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi būti grąžinami į užsienį. Šios tvarkos laikymąsi kontroliuoja Lietuvos prabavimo rūmai.
 Straipsnio dalies pakeitimai:
@@ -265,7 +313,9 @@ Straipsnio dalies pakeitimai:
 
 2. Lietuvos prabavimo rūmų įstatus tvirtina steigėjas – Lietuvos Respublikos finansų ministerija.
 
-3. Lietuvos prabavimo rūmai atleidžiami nuo palūkanų už valstybinį kapitalą mokėjimo.
+3. Neteko galios nuo 2005-03-05.
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 23 straipsnis
 
@@ -279,7 +329,9 @@ Lietuvos prabavimo rūmai:
 
 4) kontroliuoja, kad ūkio subjektai, dirbdami su tauriaisiais metalais ir brangakmeniais, tauriųjų metalų ir brangakmenių gaminiais, laikytųsi valstybės standartų, metrologijos taisyklių ir kitų norminių aktų reikalavimų;
 
-5) atlieka tauriųjų metalų, brangakmenių, tauriųjų metalų ir brangakmenių gaminių, pagamintų Lietuvoje ar importuotų, kontrolinę analizę, prabavimą, nustato brangakmenių tapatybę ir charakteristikas;
+5) atlieka tauriųjų metalų, brangakmenių, tauriųjų metalų ir brangakmenių gaminių, pagamintų Lietuvoje ar įvežtų į Lietuvos Respubliką, kontrolinę analizę, prabavimą, vertinimą, nustato brangakmenių tapatybę ir charakteristikas;
+Straipsnio punkto pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 6) atlieka Lietuvos valstybinio kontrolinio prabavimo ženklo ir prabų ženklų įspaudų bei kokybės pažymėjimų ekspertizę;
 
@@ -295,7 +347,9 @@ Straipsnio punkto pakeitimai:
 
 l. Lietuvos prabavimo rūmų vadovas kartu yra ir Lietuvos Respublikos vyriausiasis tauriųjų metalų ir brangakmenių valstybinės priežiūros inspektorius. Jį skiria pareigoms ir atleidžia iš jų finansų ministras. Lietuvos prabavimo rūmų vadovo pavaduotojas kartu yra Lietuvos Respublikos vyriausiojo tauriųjų metalų ir brangakmenių valstybinės priežiūros inspektoriaus pavaduotojas. Jį skiria pareigoms ir atleidžia iš pareigų Lietuvos prabavimo rūmų vadovas, suderinęs su Finansų ministerija.
 
-2. Specialistai yra tauriųjų metalų ir brangakmenių valstybinės priežiūros pareigūnai.
+2. Specialistai yra tauriųjų metalų ir brangakmenių valstybinės priežiūros pareigūnai, taip pat tauriųjų metalų ir brangakmenių bei jų gaminių vertintojai.
+Straipsnio dalies pakeitimai:
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
 
 25 straipsnis
 
@@ -356,3 +410,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-710](../../pakeitimai/1998/VIII-710.md), 1998-04-21, Žin., 1998, Nr. 44-1197 (1998-05-13), i. k. 0981010ISTAVIII-710
 Lietuvos Respublikos tauriųjų metalų ir brangakmenių valstybinės priežiūros įstatymo 3, 4, 6, 7, 9, 10, 11, 12, 16, 17, 18, 22, 23, 25, 26 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-114](../../pakeitimai/2005/X-114.md), 2005-02-15, Žin., 2005, Nr. 31-972 (2005-03-05), i. k. 1051010ISTA000X-114
+Lietuvos Respublikos tauriųjų metalų ir brangakmenių valstybinės priežiūros įstatymo 2, 3, 4, 6, 7, 9, 13, 15, 17, 18, 22, 23, 24 straipsnių ir III skyriaus pavadinimo pakeitimo įstatymas
