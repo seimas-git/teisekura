@@ -1458,6 +1458,14 @@ padidėjimo pajamos, gautos pardavus Lietuvos Respublikos Vyriausybės,
 savivaldybių ir tarptautinių finansinių organizacijų, kurių narė yra Lietuvos
 Respublika, vertybinius popierius antrinėje rinkoje.
 
+[Straipsnis
+papildomas2 dalimi nuo2001 m. sausio 1 d.:
+Kaimo
+turizmo paslaugą kaimo vietovėse teikiantys ūkininkai ar individualių namų
+savininkai, kuriems pirmą kartą išduodami patentai apgyvendinimo paslaugoms
+teikti, penkerius metus paeiliui nuo patento išdavimo dienos patento mokesčio
+nemoka.]
+
 * Pastaba.
 Pajamų mokestis, apskaičiuotas nuo savininkams (pajininkams) grąžintų įnašų
 vertės, perskaičiuojamas atsižvelgiant į įnašų vertės padidėjimą dėl turto
@@ -1504,6 +1512,8 @@ VIII-1476, 99.12.14, Žin., 1999,
 Nr.109-3174 (99.12.24)
 Nr. VIII-1813, 00.07.11, Žin., 2000,
 Nr.64-1911 (00.07.31)
+Nr. VIII-1983, 00.10.10, Žin., 2000, Nr.89-2747
+(00.10.25), įsigalioja nuo 2001.01.01
 
      36
 straipsnis.
@@ -1639,9 +1649,9 @@ mokesčio suma ir bauda Lietuvos Respublikos mokesčių administravimo įstatymo
 nustatyta tvarka.
 Jei valstybinė
 mokesčių inspekcija nustato, kad gyventojo pajamos už parduotą turtą viršija 1
-PNM per mėnesį arba gyventojas pardavė per metus ne vieną tos pačios rūšies daiktą
-skirtingoms arba toms pačioms įmonėms, įstaigoms ar organizacijoms (arba per
-jas), bet nepranešė joms apie tai ir dėl to nesumokėjo pajamų mokesčio, iš
+PNM per mėnesį arba gyventojas pardavė per metus ne vieną tos pačios rūšies
+daiktą skirtingoms arba toms pačioms įmonėms, įstaigoms ar organizacijoms (arba
+per jas), bet nepranešė joms apie tai ir dėl to nesumokėjo pajamų mokesčio, iš
 mokėtojo išieškoma nuo jam išmokėtos sumos apskaičiuota pajamų mokesčio suma ir
 bauda Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
 Straipsnio
@@ -1720,8 +1730,8 @@ Nr. VIII-865,
      42
 straipsnis.
      Savivaldybių
-tarybos turi teisę savo biudžeto sąskaita mažinti pajamų mokestį arba iš viso nuo
-jo atleisti paskirus asmenis, gavusius kitų pajamų.
+tarybos turi teisę savo biudžeto sąskaita mažinti pajamų mokestį arba iš viso
+nuo jo atleisti paskirus asmenis, gavusius kitų pajamų.
 Straipsnio
 pakeitimai:
 Nr.I-2280,
@@ -1743,7 +1753,8 @@ Pajamų, gautų natūra, pripažinimo, įvertinimo rinkos kaina ir apskaičiavim
 tvarką.
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                           V.
+AUKŠČIAUSIOSIOS TARYBOS -
+ATKURIAMOJO SEIMO PIRMININKAS                                                       V.
 LANDSBERGIS
 
 Vilnius, 1990 m. spalio 5 d. Nr. I-641
@@ -2184,6 +2195,15 @@ FIZINIŲ ASMENŲ PAJAMŲ MOKESČIO LAIKINOJO ĮSTATYMO 5
 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Įstatymas įsigalioja nuo 2001 m. sausio 1 d.
 
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+Nr. VIII-1983, 00.10.10, Žin., 2000,
+Nr.89-2747 (00.10.25)
+FIZINIŲ ASMENŲ PAJAMŲ MOKESČIO LAIKINOJO ĮSTATYMO 35
+STRAIPSNIO PAPILDYMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja nuo 2001 m. sausio 1 d.
+
 *** Pabaiga ***
 
-Redagavo: Aušrinė Trapinskienė (2000.10.06)
+Redagavo: Aušrinė Trapinskienė (2000.10.27)
