@@ -362,9 +362,10 @@ Straipsnio punkto pakeitimai:
 [Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 [Nr. VIII-1616](../../pakeitimai/2000/VIII-1616.md), 2000-04-11, Žin., 2000, Nr. 34-956 (2000-04-26), i. k. 1001010ISTAIII-1616
 
-5. Kai keičiama įmonės rūšis, įmonė gali būti reorganizuojama į akcinę bendrovę – akcionuojant įmonės turtą ir įregistruojant akcijas Vertybinių popierių komisijoje. Seimui atskaitingų bei pavaldžių valstybės institucijų įmonės šioje dalyje nustatyta tvarka gali būti reorganizuojamos tik po to, kai šių įmonių steigėjo funkcijos Seimo nutarimu bus perduotos Lietuvos Respublikos Vyriausybei.
+5. Kai keičiama įmonės rūšis, įmonė gali būti reorganizuojama į akcinę bendrovę arba uždarąją akcinę bendrovę – akcionuojant įmonės turtą. Akcinės bendrovės akcijos įregistruojamos Vertybinių popierių komisijoje. Seimui atskaitingų bei pavaldžių valstybės institucijų įmonės šioje dalyje nustatyta tvarka gali būti reorganizuojamos tik po to, kai šių įmonių steigėjo funkcijos Seimo nutarimu bus perduotos Lietuvos Respublikos Vyriausybei.
 Straipsnio dalies pakeitimai:
 [Nr. VIII-1264](../../pakeitimai/1999/VIII-1264.md), 1999-06-24, Žin., 1999, Nr. 60-1956 (1999-07-09), i. k. 0991010ISTAIII-1264
+[Nr. VIII-1658](../../pakeitimai/2000/VIII-1658.md), 2000-05-02, Žin., 2000, Nr. 42-1186 (2000-05-24), i. k. 1001010ISTAIII-1658
 
 6. Kai keičiama įmonės priklausomybė, ji gali būti reorganizuojama:
 
@@ -536,4 +537,9 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 3, 11 ir 18 
 8.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1616](../../pakeitimai/2000/VIII-1616.md), 2000-04-11, Žin., 2000, Nr. 34-956 (2000-04-26), i. k. 1001010ISTAIII-1616
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 19 straipsnio pakeitimo ir papildymo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1658](../../pakeitimai/2000/VIII-1658.md), 2000-05-02, Žin., 2000, Nr. 42-1186 (2000-05-24), i. k. 1001010ISTAIII-1658
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 19 straipsnio pakeitimo ir papildymo įstatymas
