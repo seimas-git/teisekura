@@ -208,7 +208,11 @@ f) šio straipsnio 8 punkto „b“ ir „c“ papunkčiuose išvardytų asmenų
 
 g) paimti priverstiniams darbams už Lietuvos ribų, taip pat kartu su jais buvę nepilnamečiai šeimos nariai,
 
-h) asmenys, nukentėję ar persekioti už okupacinių režimų persekiojamų nepilnamečių asmenų gelbėjimą ir globą.
+h) asmenys, nukentėję ar persekioti už okupacinių režimų persekiojamų nepilnamečių asmenų gelbėjimą ir globą,
+
+i) kurie būtinosios karinės tarnybos ar karinių mokymų sovietinėje armijoje metu atliko tarnybą Afganistane.
+Papildyta papunkčiu:
+[Nr. IX-2384](../../pakeitimai/2004/IX-2384.md), 2004-07-15, Žin., 2004, Nr. 116-4331 (2004-07-27), i. k. 1041010ISTA0IX-2384
 
 2. Šio straipsnio 1 dalyje išvardytiems asmenims pripažįstamas nuo okupacijų nukentėjusio asmens teisinis statusas.
 
@@ -256,6 +260,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 
+3. Asmenų, nurodytų šio įstatymo 7 straipsnio 1 dalies 8 punkto i papunktyje, teisinio statuso pripažinimą, pažymėjimų išdavimą bei jų apskaitą Vyriausybės nustatyta tvarka atlieka Krašto apsaugos ministerija.
+Papildyta straipsnio dalimi:
+[Nr. IX-2384](../../pakeitimai/2004/IX-2384.md), 2004-07-15, Žin., 2004, Nr. 116-4331 (2004-07-27), i. k. 1041010ISTA0IX-2384
+
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
@@ -266,3 +274,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1522](../../pakeitimai/2000/VIII-1522.md), 2000-01-04, Žin., 2000, Nr. 5-129 (2000-01-19), i. k. 1001010ISTAIII-1522
 Lietuvos Respublikos asmenų, nukentėjusių nuo 1939-1990 metų okupacijų, teisinio statuso įstatymo 2, 3, 5, 7, 8, 9 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2384](../../pakeitimai/2004/IX-2384.md), 2004-07-15, Žin., 2004, Nr. 116-4331 (2004-07-27), i. k. 1041010ISTA0IX-2384
+Lietuvos Respublikos asmenų, nukentėjusių nuo 1939-1990 metų okupacijų, teisinio statuso įstatymo 7 ir 9 straipsnių papildymo įstatymas
