@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1997, Nr. 108-2728, i. k. 0971010ISTAVIII-500
+
 LIETUVOS RESPUBLIKOS
 GYVŪNŲ GLOBOS, LAIKYMO IR NAUDOJIMO
 Į S T A T Y M A S
@@ -93,7 +95,9 @@ Pavojingi gyvūnai gali būti laikomi ir auginami tik pagal taisykles, kurias nu
 
 7 straipsnis. Gyvūnų vežimas
 
-1. Gyvūnai turi būti vežami laikantis vežimo taisyklių, kurias tvirtina Žemės ir miškų ūkio ministerija kartu su Valstybine veterinarijos tarnyba.
+1. Gyvūnai turi būti vežami laikantis vežimo taisyklių, kurias tvirtina Žemės ūkio ministerija kartu su Valstybine maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 2. Gyvūnus galima vežti tik specialiai paruoštu transportu (laivais, lėktuvais, automobiliais), kad transportavimo metu gyvūnai nebūtų žalojami ir nepatirtų streso. Ilgesnio vežimo metu gyvūnai turi būti reguliariai maitinami ir girdomi.
 
@@ -113,19 +117,25 @@ Prekiauti naminiais ir dekoratyviniais gyvūnais leidžiama savivaldos instituci
 
 9 straipsnis. Gyvūnų skerdimas
 
-1. Skerdyklose gyvūnai turi būti apsvaiginami ir skerdžiami Valstybinės veterinarijos tarnybos patvirtintais būdais ir konkrečiai gyvūnų rūšiai pritaikytais instrumentais.
+1. Skerdyklose gyvūnai turi būti apsvaiginami ir skerdžiami Valstybinės maisto ir veterinarijos tarnybos patvirtintais būdais ir konkrečiai gyvūnų rūšiai pritaikytais instrumentais.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 2. Gyvūnus apsvaiginti ir skersti skerdyklose turi teisę tik veterinarijos specialistų apmokyti asmenys.
 
 3. Ūkinės paskirties gyvūnų laikymo, šėrimo ir girdymo iki skerdimo, skerdimo taisykles tvirtina Vyriausybės įgaliota institucija.
 
-4. Skersti gyvūnus pagal religinius ritualus be išankstinio apsvaiginimo leidžiama turint veterinarijos tarnybos išduotą leidimą.
+4. Skersti gyvūnus pagal religinius ritualus be išankstinio apsvaiginimo leidžiama tik turint Valstybinės maisto ir veterinarijos tarnybos leidimą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 10 straipsnis. Gyvūnų gydymas
 
 1. Operuoti ir gydyti gyvūnus turi teisę veterinarijos gydytojai ir specialiai apmokyti asmenys.
 
-2. Apmokyti ir išduoti leidimus operuoti gyvūnus turi teisę tik veterinarijos tarnyba. Operacijų, kurias leidžiama atlikti specialiai apmokytiems asmenims, sąrašus tvirtina Valstybinė veterinarijos tarnyba.
+2. Apmokyti ir išduoti leidimus operuoti gyvūnus turi teisę tik veterinarijos tarnyba. Operacijų, kurias leidžiama atlikti specialiai apmokytiems asmenims, sąrašus tvirtina Valstybinė maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 3. Visos skausmą sukeliančios operacijos atliekamos tik nuskausminus.
 
@@ -137,17 +147,23 @@ Prekiauti naminiais ir dekoratyviniais gyvūnais leidžiama savivaldos instituci
 
 12 straipsnis. Laukinių gyvūnų gaudymas, laikymas ir jaukinimas
 
-1. Juridiniai ir fiziniai asmenys gali gaudyti, laikyti ir jaukinti laukinius gyvūnus tik gavę Aplinkos apsaugos ministerijos leidimą ir laikydamiesi jos nustatytos tvarkos.
+1. Juridiniai ir fiziniai asmenys gali gaudyti, laikyti ir jaukinti laukinius gyvūnus tik gavę Aplinkos ministerijos leidimą ir laikydamiesi jos nustatytos tvarkos.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 2. Atsitiktinai patekę nelaisvėn laukiniai gyvūnai turi būti grąžinti į laisvę, o jeigu to padaryti negalima, – globojami pagal šio įstatymo reikalavimus.
 
 13 straipsnis. Gyvūnų naudojimas zoologinėms kolekcijoms
 
-1. Juridiniai ir fiziniai asmenys rinkti zoologines kolekcijas (zoologijos sodams, okeanariumams, terariumams, taip pat gyvūnų iškamšų ir kitas) gali tik gavę Aplinkos apsaugos ministerijos leidimą.
+1. Juridiniai ir fiziniai asmenys rinkti zoologines kolekcijas (zoologijos sodams, okeanariumams, terariumams, taip pat gyvūnų iškamšų ir kitas) gali tik gavę Aplinkos ministerijos leidimą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 2. Be atskiro leidimo pagal nustatytus reikalavimus galima rinkti medžioklės ir žūklės trofėjų kolekcijas.
 
-3. Laukinių gyvūnų paėmimo iš aplinkos zoologinėms kolekcijoms tvarką, taip pat gyvūnų laikymo nelaisvėje taisykles tvirtina Aplinkos apsaugos ministerija ir Valstybinė veterinarijos tarnyba.
+3. Laukinių gyvūnų paėmimo iš aplinkos zoologinėms kolekcijoms tvarką, taip pat gyvūnų laikymo nelaisvėje taisykles tvirtina Aplinkos ministerija ir Valstybinė maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 14 straipsnis. Gyvūnų naudojimas mokymui ir tyrimams
 
@@ -161,9 +177,13 @@ Prekiauti naminiais ir dekoratyviniais gyvūnais leidžiama savivaldos instituci
 
 2) nuskausminimo priemonių taikymas yra nesuderinamas su bandymo tikslais.
 
-4. Laboratorinių gyvūnų veisimą, auginimą, laikymą ir naudojimą bandymams reguliuoja Valstybinės veterinarijos tarnybos patvirtintos taisyklės.
+4. Laboratorinių gyvūnų veisimą, auginimą, laikymą ir naudojimą bandymams reguliuoja Valstybinės maisto ir veterinarijos tarnybos patvirtintos taisyklės.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
-5. Gyvūnų naudojimą bandymams kontroliuoja Vyriausybės įgaliotų institucijų patvirtinta Lietuvos laboratorinių gyvūnų naudojimo etikos komisija prie Valstybinės veterinarijos tarnybos, sudaryta iš suinteresuotų institucijų ir organizacijų atstovų. Leidimus atlikti bandymus su stuburiniais gyvūnais išduoda Valstybinė veterinarijos tarnyba Lietuvos laboratorinių gyvūnų naudojimo etikos komisijos teikimu.
+5. Gyvūnų naudojimą bandymams kontroliuoja Vyriausybės įgaliotų institucijų patvirtinta Lietuvos laboratorinių gyvūnų naudojimo etikos komisija prie Valstybinės maisto ir veterinarijos tarnybos, sudaryta iš suinteresuotų institucijų ir organizacijų atstovų. Leidimus atlikti bandymus su stuburiniais gyvūnais išduoda Valstybinė maisto ir veterinarijos tarnyba Lietuvos laboratorinių gyvūnų naudojimo etikos komisijos teikimu.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
 
 15 straipsnis. Gyvūnų numarinimas (eutanazija)
 
@@ -238,3 +258,10 @@ Teismas, gavęs šio įstatymo vykdymą kontroliuojančių institucijų ieškini
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1797](../../pakeitimai/2000/VIII-1797.md), 2000-07-04, Žin., 2000, Nr. 61-1808 (2000-07-26), i. k. 1001010ISTAIII-1797
+Lietuvos Respublikos gyvūnų globos, laikymo ir naudojimo įstatymo 7, 9, 10, 12, 13, 14 straipsnių pakeitimo įstatymas
