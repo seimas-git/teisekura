@@ -61,7 +61,9 @@ KONCESIJOS OBJEKTAI IR VEIKLOS SRITYS
 
 1. Koncesijos sutartimi grindžiama veikla leidžiama visose ūkinės veiklos srityse, išskyrus tas, kuriose pagal Įmonių įstatymo 13 straipsnį leidžiama veikti tik valstybės įmonėms, savivaldybės įmonėms ir specialios paskirties akcinėms bendrovėms.
 
-2. Užsienio koncesininko veiklai taikomi Užsienio kapitalo investicijų Lietuvos Respublikoje įstatymo 8 straipsnio ribojimai.
+2. Užsienio koncesininko veiklai taikomi Lietuvos Respublikos investicijų įstatymo 8 straipsnio ribojimai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1306](../../pakeitimai/1999/VIII-1306.md), 1999-07-07, Žin., 1999, Nr. 66-2123 (1999-07-30), i. k. 0991010ISTAIII-1306
 
 3. Ūkinė veikla pagal koncesiją šio straipsnio 1 ir 2 dalyse nustatytose draudžiamose srityse gali būti leidžiama pagal atskirus įstatymus.
 
@@ -284,3 +286,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-629](../../pakeitimai/1998/VIII-629.md), 1998-02-17, Žin., 1998, Nr. 25-632 (1998-03-13), i. k. 0981010ISTAVIII-629
 Lietuvos Respublikos koncesijų įstatymo 16 straipsnio pripažinimo netekusiu galios įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1306](../../pakeitimai/1999/VIII-1306.md), 1999-07-07, Žin., 1999, Nr. 66-2123 (1999-07-30), i. k. 0991010ISTAIII-1306
+Lietuvos Respublikos koncesijų įstatymo 4 straipsnio pakeitimo įstatymas
