@@ -309,11 +309,12 @@ IV. LIETUVOS RESPUBLIKOS MINISTERIJŲ SĄRAŠAS
 25 straipsnis. Lietuvos Respublikos ministerijos
 
 Respublikoje yra šios ministerijos:
-Ekonomikos ministerija; Energetikos ministerija; Finansų ministerija; Kultūros ir švietimo ministerija; Materialinių išteklių ministerija; Miškų ūkio ministerija; Prekybos ministerija; Ryšių ministerija; Statybos ir urbanistikos ministerija; Susisiekimo ministerija; Socialinės apsaugos ministerija; Sveikatos apsaugos ministerija; Teisingumo ministerija; Užsienio reikalų ministerija; Vidaus reikalų ministerija; Žemės ūkio ministerija.
+Ekonomikos ministerija; Energetikos ministerija; Finansų ministerija; Krašto apsaugos ministerija; Kultūros ir švietimo ministerija; Miškų ūkio ministerija; Prekybos ir materialinių išteklių ministerija; Ryšių ir informatikos ministerija; Statybos ir urbanistikos ministerija; Susisiekimo ministerija; Socialinės apsaugos ministerija; Sveikatos apsaugos ministerija; Tarptautinių ekonominių santykių ministerija; Teisingumo ministerija; Užsienio reikalų ministerija; Vidaus reikalų ministerija; Žemės ūkio ministerija.
 
 Straipsnio pakeitimai:
 [Nr. I-108](../../pakeitimai/1990/I-108--vyriausybes-istatymas-i-61.md), 1990-04-03, Lietuvos aidas, 1990, Nr. 16-0 (1990-04-06); Žin., 1990, Nr. 11-347 (1990-04-20), i. k. 0901010NUTA000I-108
 [Nr. I-1112](../../pakeitimai/1991/I-1112.md), 1991-02-28, Lietuvos aidas, 1991, Nr. 45-0 (1991-03-05); Žin., 1991, Nr. 8-226 (1991-03-20), i. k. 0911010ISTA00I-1112
+[Nr. I-1858](../../pakeitimai/1991/I-1858.md), 1991-10-03, Žin., 1991, Nr. 29-792 (1991-10-20), i. k. 0911010ISTA00I-1858
 
 V. LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
 DARBO ORGANIZAVIMAS
@@ -436,3 +437,8 @@ Dėl Lietuvos Respublikos Vyriausybės įstatymo 4 straipsnio pakeitimo
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-1795](../../pakeitimai/1991/I-1795.md), 1991-09-12, Lietuvos aidas, 1991, Nr. 190-0 (1991-09-20); Žin., 1991, Nr. 27-737 (1991-09-30), i. k. 091XX01ISTA00I-1795
 Dėl Lietuvos Respublikos Vyriausybės įstatymo 19 straipsnio papildymo
+
+10.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-1858](../../pakeitimai/1991/I-1858.md), 1991-10-03, Žin., 1991, Nr. 29-792 (1991-10-20), i. k. 0911010ISTA00I-1858
+Dėl Lietuvos Respublikos Vyriausybės įstatymo pakeitimo
