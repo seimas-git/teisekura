@@ -81,13 +81,12 @@ BENDROSIOS NUOSTATOS
 
 4) Saugomų teritorijų įstatymo nustatyta tvarka steigia saugomas teritorijas;
 
-5) nustato laukinės gyvūnijos išteklių naudotojams privalomas laukinės gyvūnijos išteklių apsaugos ir atkūrimo priemones;
+5) tvirtina žalos, padarytos laukinei gyvūnijai, apskaičiavimo metodiką;
 
-6) tvirtina žalos, padarytos laukinei gyvūnijai, apskaičiavimo metodiką;
+6) atlieka kitas įstatymų nustatytas funkcijas.
 
-7) tvirtina Medžioklės Lietuvos Respublikoje nuostatus;
-
-8) atlieka kitas įstatymų nustatytas funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1091](../../pakeitimai/2002/IX-1091.md), 2002-09-19, Žin., 2002, Nr. 96-4168 (2002-10-04), i. k. 1021010ISTA0IX-1091
 
 2. Aplinkos ministerija:
 
@@ -185,7 +184,9 @@ LAUKINĖS GYVŪNIJOS IŠTEKLIŲ NAUDOJIMAS
 
 1) laikytis šio straipsnio 1 dalies 1 punkte nurodytų reikalavimų ir nepažeisti žemės, miško ar vandens telkinių savininkų, valdytojų ir naudotojų teisių bei interesų;
 
-2) Lietuvos Respublikos Vyriausybės nustatyta tvarka įgyvendinti privalomas laukinės gyvūnijos apsaugos ir jos išteklių atkūrimo priemones;
+2) įgyvendinti privalomas laukinės gyvūnijos apsaugos ir jos išteklių atkūrimo priemones, nurodytas leidime naudoti laisvėje gyvenančios laukinės gyvūnijos išteklius;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1091](../../pakeitimai/2002/IX-1091.md), 2002-09-19, Žin., 2002, Nr. 96-4168 (2002-10-04), i. k. 1021010ISTA0IX-1091
 
 3) šio Įstatymo 24 straipsnio nustatyta tvarka ir atvejais atlyginti žemės, miško, vandens telkinių savininkams, valdytojams ir naudotojams žalą, atsiradusią dėl laukinės gyvūnijos išteklių naudojimo;
 
@@ -219,10 +220,13 @@ Atsižvelgiant į saugomų teritorijų paskirtį, laukinės gyvūnijos ištekli�
 
 1. Medžiojimas yra veikla, kurios tikslas – paimti laisvėje gyvenančius medžiojamuosius gyvūnus, juos sekant, tykojant, persekiojant, šaudant arba gaudant. Medžioti leidžiama tik asmenims, turintiems medžiotojo bilietą ar analogišką užsienio valstybėse išduotą dokumentą bei kitus Medžioklės Lietuvos Respublikos teritorijoje taisyklių nustatytus dokumentus.
 
-2. Kad būtų užtikrintas racionalus medžiojamųjų gyvūnų populiacijų naudojimas, šiuos gyvūnus medžioti leidžiama tik vientisoje ne mažesnėje kaip 1000 ha teritorijoje, kurioje neuždrausta medžioti ir kuri Lietuvos Respublikos Vyriausybės nustatyta tvarka įregistruota kaip medžioklės plotų vienetas, išskyrus Lietuvos Respublikos Vyriausybės nustatytus atvejus, kai medžiojamųjų gyvūnų išteklius leidžiama naudoti mažesnėje teritorijoje.
-TAR pastaba. 13 straipsnio 2 dalis įsigalioja nuo 2003 m. balandžio 1 d.
+2. Kad būtų užtikrintas racionalus medžiojamųjų gyvūnų populiacijų naudojimas, šiuos gyvūnus medžioti leidžiama tik vientisoje ne mažesnėje kaip 1000 ha teritorijoje, kurioje neuždrausta medžioti, išskyrus Medžioklės įstatyme nustatytus atvejus, kai medžiojamųjų gyvūnų išteklius leidžiama naudoti mažesnėje teritorijoje.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1091](../../pakeitimai/2002/IX-1091.md), 2002-09-19, Žin., 2002, Nr. 96-4168 (2002-10-04), i. k. 1021010ISTA0IX-1091
 
-3. Medžiojimą reglamentuoja Lietuvos Respublikos Vyriausybės tvirtinami Medžioklės Lietuvos Respublikoje nuostatai, Aplinkos ministerijos tvirtinamos Medžioklės Lietuvos Respublikos teritorijoje taisyklės bei kiti teisės aktai.
+3. Medžiojimą reglamentuoja Medžioklės įstatymas, Aplinkos ministerijos tvirtinamos Medžioklės Lietuvos Respublikos teritorijoje taisyklės bei kiti teisės aktai.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1091](../../pakeitimai/2002/IX-1091.md), 2002-09-19, Žin., 2002, Nr. 96-4168 (2002-10-04), i. k. 1021010ISTA0IX-1091
 
 14 straipsnis. Žvejojimas
 
@@ -342,3 +346,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-638](../../pakeitimai/2001/IX-638.md), 2001-12-11, Žin., 2001, Nr. 110-3988 (2001-12-29), i. k. 1011010ISTA00IX-638
 Lietuvos Respublikos laukinės gyvūnijos įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1091](../../pakeitimai/2002/IX-1091.md), 2002-09-19, Žin., 2002, Nr. 96-4168 (2002-10-04), i. k. 1021010ISTA0IX-1091
+Lietuvos Respublikos laukinės gyvūnijos įstatymo 4, 10 ir 13 straipsnių pakeitimo įstatymas
