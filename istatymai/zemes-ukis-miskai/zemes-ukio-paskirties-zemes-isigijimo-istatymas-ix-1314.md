@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2003, Nr. 15-600, i. k. 1031010ISTA0IX-1314
+
 LIETUVOS RESPUBLIKOS
 ŽEMĖS ŪKIO PASKIRTIES ŽEMĖS ĮSIGIJIMO LAIKINASIS
 Į S T A T Y M A S
@@ -9,7 +11,13 @@ Vilnius
 
 1. Šio Įstatymo tikslas – užtikrinti, kad Lietuvos nacionalinis turtas – žemės ūkio paskirties žemė būtų naudojama racionaliai, būtų skatinama žemės rinka ir konkurencingas žemės ūkis, sudarytos sąlygos žemės konsolidacijai.
 
-2. Įstatyme nustatyti reikalavimai taikomi įsigyjant valstybės, savivaldybių ir privačią žemės ūkio paskirties žemę pirkimo, mainų ir kitais būdais, kurie neprieštarauja šio Įstatymo nustatytoms sąlygoms, išskyrus paveldėjimą ir nuosavybės teisių atkūrimą.
+2. Įstatyme nustatyti reikalavimai taikomi įsigyjant valstybės, savivaldybių ir privačią žemės ūkio paskirties žemę pirkimo ir kitais šio Įstatymo nustatytoms sąlygoms neprieštaraujančiais būdais, išskyrus paveldėjimą, dovanojimą artimiesiems giminaičiams, nurodytiems Civilinio kodekso 3.135 straipsnyje, mainus, nuosavybės teisių atkūrimą.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1570](../../pakeitimai/2003/IX-1570.md), 2003-05-20, Žin., 2003, Nr. 52-2315 (2003-05-30), i. k. 1031010ISTA0IX-1570
+
+3. Šis Įstatymas netaikomas įsigyjant sodininkų bendrijų sodų žemės sklypus.
+Papildyta straipsnio dalimi:
+[Nr. IX-1570](../../pakeitimai/2003/IX-1570.md), 2003-05-20, Žin., 2003, Nr. 52-2315 (2003-05-30), i. k. 1031010ISTA0IX-1570
 
 2 straipsnis. Pagrindinės Įstatymo sąvokos
 
@@ -108,3 +116,10 @@ Pasiūlyti Vyriausybei:
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1570](../../pakeitimai/2003/IX-1570.md), 2003-05-20, Žin., 2003, Nr. 52-2315 (2003-05-30), i. k. 1031010ISTA0IX-1570
+Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo laikinojo įstatymo 1 straipsnio pakeitimo ir papildymo įstatymas
