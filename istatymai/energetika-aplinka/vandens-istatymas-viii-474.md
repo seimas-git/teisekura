@@ -533,4 +533,4 @@ Lietuvos Respublikos vandens kodeksą (Žin., 1972, Nr. 36-290; 1973, Nr. 3-23; 
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
