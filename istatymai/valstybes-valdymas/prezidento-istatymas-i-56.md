@@ -47,7 +47,10 @@ Respublikos Prezidento priesaikos priėmimo ceremoniją tiesiogiai transliuoja L
 
 6 straipsnis
 
-Kitą dieną po to, kai Respublikos Prezidentas prisiekė, Lietuvos Respublikos Vyriausybė grąžina jam savo įgaliojimus.
+Tą dieną, kai naujasis Respublikos Prezidentas pradeda eiti pareigas, Lietuvos Respublikos Vyriausybė grąžina jam savo įgaliojimus.
+
+Straipsnio pakeitimai:
+[Nr. VIII-642](../../pakeitimai/1998/VIII-642.md), 1998-02-24, Žin., 1998, Nr. 20-506 (1998-02-25), i. k. 0981010ISTAVIII-642
 
 7 straipsnis
 
@@ -185,3 +188,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-664](../../pakeitimai/1994/I-664.md), 1994-11-17, Žin., 1994, Nr. 94-1835 (1994-12-07), i. k. 0941010ISTA000I-664
 Dėl Lietuvos Respublikos Prezidento įstatymo 18 straipsnio pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-642](../../pakeitimai/1998/VIII-642.md), 1998-02-24, Žin., 1998, Nr. 20-506 (1998-02-25), i. k. 0981010ISTAVIII-642
+Lietuvos Respublikos Prezidento įstatymo 6 straipsnio pakeitimo įstatymas
