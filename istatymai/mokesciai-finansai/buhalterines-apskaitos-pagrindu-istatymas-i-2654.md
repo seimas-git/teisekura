@@ -116,6 +116,13 @@ naudojantis buhalterinių, auditinių ir kitų konsultacinių įmonių paslaugom
             Savarankiška buhalterinės
 apskaitos tarnyba arba pareigybė privaloma valstybės ir savivaldybės įmonėse,
 akcinėse ir uždarosiose akcinėse bendrovėse.
+
+[2 dalies redakcija nuo 2001 m.
+lapkričio 1 d.:
+Savarankiška
+buhalterinės apskaitos tarnyba arba pareigybė privaloma valstybės ir
+savivaldybės įmonėse.]
+
             Savarankiškų buhalterinės
 apskaitos tarnybų, buhalterinių, auditinių ir kitų konsultacinių įmonių
 funkcijas reglamentuoja jų veiklos nuostatai.
@@ -123,6 +130,7 @@ Straipsnio
 pakeitimai:
 Nr.
 I-1050, 95.09.28, Žin., 1995, Nr. 83-1882 (95.10.11)
+[Nr. IX-520](../../pakeitimai/2001/IX-520.md), 2001-09-25, Žin., 2001, Nr. 85-2970 (2001-10-05), įsigalioja nuo 2001 11 01
 
             8 straipsnis. Vyriausiojo
 finansininko (buhalterio) statusas
@@ -143,8 +151,9 @@ APSKAITOS REGISTRAI
 operacijų fiksavimas
             Apskaitos dokumentai yra
 įrašų apie ūkines operacijas į apskaitos registrus pagrindas. Jie surašomi
-ranka ar techninėmis priemonėmis aiškiai ir įskaitomai. Įrašai į apskaitos registrus
-taip pat daromi ranka arba techninėmis priemonėmis aiškiai ir įskaitomai.
+ranka ar techninėmis priemonėmis aiškiai ir įskaitomai. Įrašai į apskaitos
+registrus taip pat daromi ranka arba techninėmis priemonėmis aiškiai ir
+įskaitomai.
 Duomenys apie
 ūkines operacijas turi būti įrašyti į įmonės pasirinktus apskaitos registrus ne
 vėliau kaip per 30 dienų, pasibaigus kalendoriniam mėnesiui, išskyrus dokumentų
@@ -190,11 +199,11 @@ mėnesio 10 dienos.
 telekomunikacijų paslaugų teikimą masiniams vartotojams) privalomi rekvizitai:
 įmonės ar organizacijos, surašiusios apskaitos dokumentą, pavadinimas,
 apskaitos dokumento pavadinimas, jo surašymo data, ūkinės operacijos turinys,
-ūkinės operacijos matavimo rodikliai, ūkinės operacijos rezultato kiekinė ir
-piniginė išraiška, asmenų, atlikusių ūkinę operaciją ir atsakingų už jos
-atlikimą bei teisingą įforminimą, pareigos, vardai, pavardės, parašai. Fizinio
-asmens išrašomame apskaitos dokumente papildomai yra nurodoma fizinio asmens
-vardas, pavardė, asmens kodas, paso numeris ir gyvenamoji vieta.
+ūkinės operacijos matavimo rodikliai, ūkinės operacijos rezultato kiekinė ir piniginė
+išraiška, asmenų, atlikusių ūkinę operaciją ir atsakingų už jos atlikimą bei
+teisingą įforminimą, pareigos, vardai, pavardės, parašai. Fizinio asmens
+išrašomame apskaitos dokumente papildomai yra nurodoma fizinio asmens vardas,
+pavardė, asmens kodas, paso numeris ir gyvenamoji vieta.
             Kasos aparato išduodamame
 kvite turi būti nurodyta: įmonės, įstaigos ar organizacijos, nurodytos šio
 įstatymo 1 straipsnyje, kodas arba jeigu įmonė, įstaiga arba organizacija,
@@ -210,14 +219,14 @@ naudojimo tvarką nustato Lietuvos Respublikos Vyriausybė.
 jurisdikcijai priklausančios įmonės išrašytas apskaitos dokumentas, kuriame
 nėra privalomų visų rekvizitų, išskyrus apskaitos dokumentus, išrašytus už
 telekomunikacijų paslaugų suteikimą masiniams vartotojams, ir specialus
-apskaitos dokumentas, kuriame nėra visų privalomų ir papildomų privalomų
-rekvizitų arba jei jis surašytas ne ant Lietuvos Respublikos Vyriausybės
-nustatyta tvarka įsigyto blanko, juridinės galios neturi. Apskaitos dokumente,
-išrašytame už telekomunikacijų paslaugų suteikimą masiniams vartotojams, turi
-būti nurodyta: įmonės, suteikusios šias paslaugas, pavadinimas, kodas, o jei
-įmonė yra PVM mokėtoja, - PVM mokėtojo kodas, adresas, įmonės, gavusios
-paslaugą, pavadinimas, paslaugos pavadinimas ir jos piniginė išraiška bei
-apskaitos dokumento surašymo data.
+apskaitos dokumentas, kuriame nėra visų privalomų ir papildomų privalomų rekvizitų
+arba jei jis surašytas ne ant Lietuvos Respublikos Vyriausybės nustatyta tvarka
+įsigyto blanko, juridinės galios neturi. Apskaitos dokumente, išrašytame už
+telekomunikacijų paslaugų suteikimą masiniams vartotojams, turi būti nurodyta:
+įmonės, suteikusios šias paslaugas, pavadinimas, kodas, o jei įmonė yra PVM
+mokėtoja, - PVM mokėtojo kodas, adresas, įmonės, gavusios paslaugą,
+pavadinimas, paslaugos pavadinimas ir jos piniginė išraiška bei apskaitos
+dokumento surašymo data.
 Straipsnio
 pakeitimai:
 Nr.
@@ -236,12 +245,13 @@ Nr. VIII-842,
 
             11 straipsnis. Dokumentų
 pasirašymas ir atsakomybė
-            Įmonės vadovas patvirtina
-asmenų, turinčių teisę pasirašyti apskaitos dokumentus, sąrašą ir jų parašų
-pavyzdžius. Apskaitos dokumentai pasirašomi asmeniškai.
+            Įmonės vadovas patvirtina asmenų,
+turinčių teisę pasirašyti apskaitos dokumentus, sąrašą ir jų parašų pavyzdžius.
+Apskaitos dokumentai pasirašomi asmeniškai.
             Už apskaitos dokumentų
 išrašymą laiku ir teisingai, už juose esančių duomenų tikrumą ir ūkinės
-operacijos teisėtumą atsako asmenys, surašiusieji ir pasirašiusieji apskaitos dokumentus.
+operacijos teisėtumą atsako asmenys, surašiusieji ir pasirašiusieji apskaitos
+dokumentus.
 Straipsnio
 pakeitimai:
 Nr.
@@ -294,8 +304,8 @@ administracijos vadovas arba savininkas. Juridinio asmens teises turinčios
 dar įmonės steigimo ir likvidavimo dienos duomenimis.
 
 V SKIRSNIS
-TURTO ĮKAINOJIMAS
-IR INVENTORIZACIJA
+TURTO
+ĮKAINOJIMAS IR INVENTORIZACIJA
 
             16 straipsnis. Turto
 įkainojimas
@@ -321,8 +331,8 @@ pakeitimai:
 Nr. VIII-842,
 98.07.02, Žin., 1998, Nr.68-1981 (98.07.31)
 
-            18 straipsnis. Pajamų ir
-sąnaudų apskaita bei įvertinimas
+            18 straipsnis. Pajamų ir sąnaudų
+apskaita bei įvertinimas
             Apskaitinės pajamos rodomos
 tuo laiku, kada jos uždirbtos, o sąnaudos apskaitomos jų susidarymo metu,
 neatsižvelgiant į sumokėjimo laiką. Pajamų ir sąnaudų apskaitos tvarką nustato
@@ -501,6 +511,19 @@ Nr.52-1488 (00.06.28)
 BUHALTERINĖS APSKAITOS PAGRINDŲ ĮSTATYMO 2 STRAIPSNIO
 PAKEITIMO ĮSTATYMAS
 
-*** Pabaiga ***
+10.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-520](../../pakeitimai/2001/IX-520.md), 2001-09-25, Žin., 2001, Nr. 85-2970 (2001-10-05)
+BUHALTERINĖS
+APSKAITOS PAGRINDŲ ĮSTATYMO 7 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Įstatymas įsigalioja nuo 2001 m.
+lapkričio 1 d.
 
-Redagavo: Aušrinė Trapinskienė (2000.06.28)
+***
+Pabaiga ***
+
+Redagavo:
+Aušrinė Trapinskienė (2001-10-08)
+
+autrap@lrs.lt
