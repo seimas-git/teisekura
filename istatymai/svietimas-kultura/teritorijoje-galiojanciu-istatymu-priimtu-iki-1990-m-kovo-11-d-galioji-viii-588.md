@@ -13,21 +13,29 @@ Patvirtinti Lietuvos Respublikos teritorijoje galiojančių įstatymų, kurie bu
 
 2) Lietuvos Respublikos baudžiamojo proceso kodeksą, priimtą 1961 m. birželio 26 d., (Žin., 1961, Nr. 18-148) su vėlesniais pakeitimais ir papildymais – iki 2003 m. sausio 1 d.;
 
-3) Lietuvos Respublikos civilinį kodeksą, priimtą 1964 m. liepos 7 d., (Žin., 1964, Nr. 19-138) su vėlesniais pakeitimais ir papildymais – iki 2001 m. liepos 1 d.;
+3) Neteko galios nuo 2001-12-29
+Straipsnio punkto naikinimas:
+[Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin. 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
 4) Neteko galios nuo 2001-07-01
 Straipsnio punkto naikinimas:
 [Nr. IX-390](../../pakeitimai/2001/IX-390.md), 2001-06-21, Žin. 2001, Nr. 55-1947 (2001-06-27), i. k. 1011010ISTA00IX-390
 
-5) Lietuvos Respublikos santuokos ir šeimos kodeksą, priimtą 1969 m. liepos 16 d., (Žin., 1969, Nr. 21-186) su vėlesniais pakeitimais ir papildymais – iki 2001 m. liepos 1 d.;
+5) Neteko galios nuo 2001-12-29
+Straipsnio punkto naikinimas:
+[Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin. 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
 6) Lietuvos Respublikos pataisos darbų kodeksą, priimtą 1971 m. liepos 15 d., (Žin., 1971, Nr. 20-142) su vėlesniais pakeitimais ir papildymais – iki 2003 m. sausio 1 d.;
 
-7) Lietuvos Respublikos darbo įstatymų kodeksą, priimtą 1972 m. birželio 1 d., (Žin., 1972, Nr. 18-137) su vėlesniais pakeitimais ir papildymais – iki 2002 m. sausio 1 d.;
+7) Lietuvos Respublikos darbo įstatymų kodeksą, priimtą 1972 m. birželio 1 d. (Žin., 1972, Nr. 18-137), su vėlesniais pakeitimais ir papildymais – iki 2003 m. sausio 1 d.;
+Straipsnio punkto pakeitimai:
+[Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin., 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
 8) Lietuvos Respublikos administracinių teisės pažeidimų kodeksą, priimtą 1984 m. gruodžio 13 d., (Žin., 1985, Nr. 1-1) su vėlesniais pakeitimais ir papildymais – iki 2003 m. sausio 1 d.;
 
-9) Lietuvos Respublikos referendumo įstatymą, priimtą 1989 m. lapkričio 3 d., (Žin., 1989, Nr. 33-445) su vėlesniais pakeitimais ir papildymais – iki 2002 m. sausio 1 d.;
+9) Lietuvos Respublikos referendumo įstatymą, priimtą 1989 m. lapkričio 3 d. (Žin., 1989, Nr. 33-445), su vėlesniais pakeitimais ir papildymais – iki 2003 m. sausio 1 d.;
+Straipsnio punkto pakeitimai:
+[Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin., 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
 10) Lietuvos Respublikos tautinių mažumų įstatymą, priimtą 1989 m. lapkričio 23 d., (Žin., 1989, Nr. 34-485; 1991, Nr. 4-117) – iki 2002 m. liepos 1 d.
 Straipsnio punkto pakeitimai:
@@ -72,3 +80,8 @@ Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-390](../../pakeitimai/2001/IX-390.md), 2001-06-21, Žin., 2001, Nr. 55-1947 (2001-06-27), i. k. 1011010ISTA00IX-390
 Lietuvos Respublikos civilinio proceso kodekso pakeitimo ir papildymo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin., 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
+Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
