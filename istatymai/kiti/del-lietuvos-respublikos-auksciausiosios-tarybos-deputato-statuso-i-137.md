@@ -33,7 +33,10 @@ Deputato įgaliojimai gali būti nutraukti: 1) rinkėjams jį atšaukus; 2) Auk�
 
 4 straipsnis. Deputato pareigų derinimas su kitokia veikla
 
-Deputatas gali užsiimti kita darbine veikla tik Aukščiausiosios Tarybos sutikimu. Tokio sutikimo nereikia deputatams, užsiimantiems moksline, pedagogine ar kūrybine veikla ir laisvųjų profesijų susivienijimų nariams.
+Deputatas gali užsiimti kita darbine veikla tik Aukščiausiajai Tarybai sutikus. Lietuvos Respublikos valstybės organai, įmonės, įstaigos ar organizacijos negali priimti į nuolatinį darbą Aukščiausiosios Tarybos deputato be Aukščiausiosios Tarybos sutikimo. Negavus tokio sutikimo, kita darbinė veikla turi būti nutraukta. Tokio sutikimo nereikia deputatams, užsiimantiems moksline, pedagogine ar kūrybine veikla.
+
+Straipsnio pakeitimai:
+[Nr. I-1933](../../pakeitimai/1991/I-1933.md), 1991-10-29, Lietuvos aidas, 1991, Nr. 221-0 (1991-11-05); Žin., 1991, Nr. 32-865 (1991-11-20), i. k. 091XX01ISTA00I-1933
 
 5 straipsnis. Deputato ryšys su rinkėjais
 
@@ -186,3 +189,8 @@ Pakeitimai:
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-438](../../pakeitimai/1990/I-438--del-lietuvos-respublikos-auksciausiosios-tarybos-deputato-statuso-i-137.md), 1990-07-30, Lietuvos aidas, 1990, Nr. 52-0 (1990-08-03); Žin., 1990, Nr. 23-568 (1990-08-20), i. k. 0901010ISTA000I-438
 Dėl Lietuvos Respublikos įstatymo "Dėl Aukščiausiosios Tarybos deputato statuso" papildymo
+
+2.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-1933](../../pakeitimai/1991/I-1933.md), 1991-10-29, Lietuvos aidas, 1991, Nr. 221-0 (1991-11-05); Žin., 1991, Nr. 32-865 (1991-11-20), i. k. 091XX01ISTA00I-1933
+Dėl Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos Aukščiausiosios Tarybos deputato statuso" 4 straipsnio pakeitimo
