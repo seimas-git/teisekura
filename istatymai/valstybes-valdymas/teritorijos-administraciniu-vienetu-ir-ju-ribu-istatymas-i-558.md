@@ -141,9 +141,10 @@ Pakeistas straipsnio pavadinimas:
 
 Gyvenamosioms vietovėms pavadinimus savivaldybės tarybos teikimu suteikia ir keičia Lietuvos Respublikos Vyriausybė, atsižvelgdama į vietos gyventojų siūlymus.
 
-Gatvėms, pastatams, statiniams ir kitiems savivaldybių teritorijoje esantiems jų nuosavybės objektams pavadinimai suteikiami ir keičiami atitinkamų savivaldybių tarybų sprendimais, pritarus Valstybinei lietuvių kalbos komisijai.
+Gatvėms, pastatams, statiniams ir kitiems savivaldybių teritorijoje esantiems jų nuosavybės teisės objektams pavadinimai suteikiami ir keičiami atitinkamų savivaldybių tarybų sprendimais pagal Vyriausybės nustatytus kriterijus.
 Straipsnio dalies pakeitimai:
 [Nr. I-1040](../../pakeitimai/1995/I-1040.md), 1995-09-14, Žin., 1995, Nr. 79-1819 (1995-09-27), i. k. 0951010ISTA00I-1040
+[Nr. IX-1839](../../pakeitimai/2003/IX-1839.md), 2003-11-20, Žin., 2003, Nr. 115-5194 (2003-12-10), i. k. 1031010ISTA0IX-1839
 
 Valstybinės nuosavybės objektams pavadinimus suteikia ir juos keičia Lietuvos Respublikos Vyriausybė.
 
@@ -252,3 +253,8 @@ Dėl Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1101](../../pakeitimai/2002/IX-1101.md), 2002-09-26, Žin., 2002, Nr. 101-4489 (2002-10-23), i. k. 1021010ISTA0IX-1101
 Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatymo 4 ir 5 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1839](../../pakeitimai/2003/IX-1839.md), 2003-11-20, Žin., 2003, Nr. 115-5194 (2003-12-10), i. k. 1031010ISTA0IX-1839
+Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatymo 9 straipsnio pakeitimo įstatymas
