@@ -1,4 +1,4 @@
-Redagavo: Ramunė Lūžaitė (1996
+Redagavo: Ramun? L??ait? (1996
 
 Redagavo:
 Ramunė Lūžaitė (1996.12.09)
@@ -10,6 +10,18 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 Nr.
 I-443, 94.04.26, Žin., 1994, Nr.34-619 (94.05.06)
+DĖL
+LIETUVOS RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS
+1994
+METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
+BIUDŽETUS
+NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
+
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+I-574, 94.07.20, Žin., 1994, Nr.59-1160 (94.08.03)
 DĖL
 LIETUVOS RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS
 1994
@@ -95,7 +107,7 @@ Lietuvos Respublikos
 
 LIETUVOS RESPUBLIKOS 1994 METŲ
 
-     VALSTYBĖS BIUDŽETAS
+         VALSTYBĖS BIUDŽETAS
 
 _________________________________________________________________
 
@@ -111,7 +123,7 @@ asmenų pelno mokestis                            547494
 Pridėtosios
 vertės mokestis                                969309
 Akcizai
-        301700
+            301700
 Tarptautinės
 prekybos ir sandėrių mokesčiai                180000
 Kiti
@@ -162,7 +174,7 @@ __________________________________________________
 
 Iš viso pajamų                   2782322
 
-            I Š L A I D O S
+                I Š L A I D O S
 
 (tūkst. Lt)
 _________________________________________________________________
@@ -177,7 +189,7 @@ pavadinimas                        išlaidos       prast
 
 osios
 
-                      išlaidos
+                          išlaidos
 
 _______________
 
@@ -185,7 +197,7 @@ iš viso   iš jų
 
 darbo
 
-             užmo-
+                 užmo-
 
 kestis
 _________________________________________________________________
@@ -302,9 +314,9 @@ ir konkurencijos tarnyba prie
 Lietuvos
 Respublikos Vyriausybės   833       831       409  2
 Lietuvos
-Respublikos saugumo
-tarnyba
-8665      2865      1849 5800
+Respublikos valstybės
+saugumo
+departamentas              8665      3845      1849 4820
 Vyriausybinių
 ryšių centras prie
 Lietuvos
@@ -460,7 +472,7 @@ perdirbimo
 Kauno
 valstybinis pieno
 kombinatas
-               500                      500
+                     500                      500
 Obelių
 valstybinė rapsų
 aliejaus
@@ -597,7 +609,7 @@ taupomasis bankas         78300     78300
 Valstybinė
 lietuvių kalbos
 komisija
-                        36        34        23   2
+36        34        23   2
 Mokslininkų
 rūmai                  70        69        44   1
 Kompozitorių
@@ -607,7 +619,7 @@ sąjunga                   113       113       37
 Studijų
 kreditai                   1200      1200
 Mokslas
-ir studijos                180511    160537   76092 19974
+ir studijos                180511    160237   76092 20274
 Lietuvos
 vartotojų kooperatyvų
 sąjunga
@@ -701,6 +713,8 @@ Priedėlio
 pakeitimai:
 Nr.
 I-443, 94.04.26, Žin., 1994, Nr.34-619 (94.05.06)
+Nr.
+I-574, 94.07.20, Žin., 1994, Nr.59-1160 (94.08.03)
 
 Lietuvos Respublikos
 
@@ -710,8 +724,7 @@ Lietuvos Respublikos
 
 2 priedėlis
 
-               ATSKAITYMŲ
-Į SAVIVALDYBIŲ BIUDŽETUS
+ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS
 
 NORMATYVAI IR DOTACIJOS
 
@@ -772,7 +785,7 @@ Kaišiadorių
 Kauno
 100            100                 3633
 Kėdainių
-90             32,4
+   90             32,4
 Kelmės
 100            100                 6963
 Klaipėdos
@@ -782,9 +795,9 @@ Kretingos
 Kupiškio
 100            100                 1822
 Lazdijų
-100            100                 3487
+       100            100                 3487
 Marijampolės
-      100            100                 15503
+100            100                 15503
 Mažeikių
 30             10,3
 Molėtų
@@ -818,9 +831,9 @@ Skuodo
 Šilutės
 100            100                 18171
 Širvintų
-100            100                 2662
+    100            100                 2662
 Švenčionių
-   100            45,3
+100            45,3
 Tauragės
 100            60,9
 Telšių
@@ -830,7 +843,7 @@ Trakų
 Ukmerėgės
 100            75,2
 Utenos
-70             16,5
+        70             16,5
 Varėnos
 70             27,7
 Vilkaviškio
@@ -840,17 +853,17 @@ Vilniaus
 Zarasų
 100            100                 6829
 
-_____________________________________________
-                    Iš
-viso                            152544
+            _____________________________________________
+
+Iš viso                            152544
 
 Lietuvos Respublikos
 
 1993 m. gruodžio 23 d.
 
-įstatymo Nr.I-349
+                                įstatymo Nr.I-349
 
-                             3 priedėlis
+3 priedėlis
 
 ASIGNAVIMAI MELIORACIJOS IR GAMTOSAUGOS OBJEKTAMS
 
@@ -858,7 +871,7 @@ FINANSUOTI, NUMATYTI ATSKAITYMŲ Į SAVIVALDYBIŲ
 
 BIUDŽETUS NORMATYVUOSE
 
- (tūkst.Lt)
+(tūkst.Lt)
 
 Melioracijai        Gamtos apsaugos
 
@@ -866,9 +879,9 @@ objektams
 
 Miestai
 Vilnius
-40850
+        40850
 Alytus
-   6332
+6332
 Kaunas
 41912
 Klaipėda
@@ -876,9 +889,9 @@ Klaipėda
 Neringa
 250
 Palanga
-3430
+                            3430
 Panevėžys
-                      550
+550
 Šiauliai
 8190
 
@@ -888,9 +901,9 @@ Akmenės
 Alytaus
 1550
 Anykščių
-2650           500
+               2650           500
 Biržų
-        2900           4974
+2900           4974
 Ignalinos
 1900
 Jonavos
@@ -898,11 +911,11 @@ Jonavos
 Joniškio
 2000           4720
 Jurbarko
-2250
+   2250
 Kaišiadorių
 1500
 Kauno
-                      2250
+2250
 Kėdainių
 3000
 Kelmės
@@ -910,7 +923,7 @@ Kelmės
 Klaipėdos
 2300           350
 Kretingos
-2100           125
+ 2100           125
 Kupiškio
 2050
 Lazdijų
@@ -924,7 +937,7 @@ Molėtų
 Pakruojo
 2500           3986
 Panevėžio
-                      3350
+3350
 Pasvalio
 2800           290
 Plungės
@@ -934,7 +947,7 @@ Prienų
 Radviliškio
 2900           480
 Raseinių
-                        2700           40
+2700           40
 Rokiškio
 3500
 Skuodo
@@ -942,9 +955,9 @@ Skuodo
 Šakių
 2850
 Šalčininkų
-1450           145
+                1450           145
 Šiaulių
-         2900
+2900
 Šilalės
 2100           413
 Šilutės
@@ -952,9 +965,9 @@ Skuodo
 Širvintų
 1400           1000
 Švenčionių
-1400           140
+                  1400           140
 Tauragės
-           1500
+1500
 Telšių
 2200
 Trakų
@@ -974,4 +987,4 @@ Zarasų
 
 ________________________________________
 
- Iš viso   100000         150000
+Iš viso   100000         150000
