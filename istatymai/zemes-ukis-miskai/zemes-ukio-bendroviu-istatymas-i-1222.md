@@ -485,7 +485,9 @@ Straipsnio dalies pakeitimai:
 
 6) organizuoja bendrovės turto apsaugą;
 
-7) užbaigia gamybinę ir komercinę veiklą, baigia vykdyti prievoles, įskaitant mokesčius į biudžetą ir privalomojo valstybinio socialinio draudimo bei privalomojo sveikatos draudimo įmokas;
+7) užbaigia gamybinę ir komercinę veiklą, baigia vykdyti prievoles, įskaitant mokesčius į biudžetą ir valstybinio socialinio draudimo bei privalomojo sveikatos draudimo įmokas;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--zemes-ukio-bendroviu-istatymas-i-1222.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
 
 8) esant ginčytinų prievolių, iš bendrovės turto išskiria atitinkamą sumą joms vykdyti ir įmoka į notariato depozito sąskaitą;
 
@@ -519,7 +521,9 @@ Straipsnio dalies pakeitimai:
 
 2) pirmąja eile tenkinami darbuotojų reikalavimai, susiję su darbo santykiais; reikalavimai atlyginti žalą dėl suluošinimo ar kitokio sveikatos sužalojimo, susirgimo profesine liga arba žuvus dėl nelaimingo atsitikimo darbe; taip pat fizinių asmenų reikalavimai apmokėti už perdirbti supirktą žemės ūkio produkciją;
 
-3) antrąja eile tenkinami reikalavimai dėl mokesčių bei kitų įmokų į biudžetą ir dėl privalomojo valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokų;
+3) antrąja eile tenkinami reikalavimai dėl mokesčių bei kitų įmokų į biudžetą ir dėl valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokų;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--zemes-ukio-bendroviu-istatymas-i-1222.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
 
 4) trečiąja eile tenkinami likę kreditorių reikalavimai.
 
@@ -637,3 +641,8 @@ Lietuvos Respublikos žemės ūkio bendrovių įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1513](../../pakeitimai/2003/IX-1513.md), 2003-04-17, Žin., 2003, Nr. 42-1917 (2003-05-01), i. k. 1031010ISTA0IX-1513
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo 18, 19, 30, 33 straipsnių pakeitimo ir 32 straipsnio pripažinimo netekusiu galios įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2538](../../pakeitimai/2004/IX-2538--zemes-ukio-bendroviu-istatymas-i-1222.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
+Lietuvos Respublikos garantinio fondo įstatymo, Įmonių bankroto įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo, Žemės ūkio bendrovių įstatymo, Ūkininko ūkio įstatymo pakeitimo įstatymas
