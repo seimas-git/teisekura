@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2002, Nr. 65-2634; Žin. 2002, Nr.112-0, i. k. 1021010ISTA00IX-966
+
 LIETUVOS RESPUBLIKOS MEDŽIOKLĖS ĮSTATYMAS
 
 2002 m. birželio 20 d. Nr. IX-966
@@ -160,7 +162,9 @@ BENDROSIOS NUOSTATOS
 
 2. Mokesčių už medžiojamųjų gyvūnų išteklių naudojimą objektus, šio mokesčio mokėjimo tvarką bei jį administruojančias institucijas nustato Mokesčių už valstybinius gamtos išteklius, Mokesčių administravimo įstatymai bei kiti teisės aktai.
 
-3. Žemės sklypų, kuriuose medžioklė neuždrausta, savininkai, valdytojai ir naudotojai turi teisę Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybės gamtos apsaugos fondo nuostatų nustatyta tvarka gauti finansinę paramą medžiojamųjų gyvūnų daromos žalos prevencijos priemonėms įgyvendinti. Prevencijos priemonėms, kuriomis miško savininkai, valdytojai ir naudotojai siekia išvengti medžiojamųjų gyvūnų daromos žalos miškui (želdinių apdorojimas repelentais, aptvėrimas tvoromis ar apsauginėmis juostomis, želdinių, gerinančių laukinių gyvūnų natūralias mitybos sąlygas, veisimas ir kitos priemonės), finansuoti turi būti skiriama ne mažiau kaip 70 procentų lėšų, surinktų iš mokesčių už medžiojamųjų gyvūnų išteklių naudojimą.
+3. Žemės sklypų, kuriuose medžioklė neuždrausta, savininkai, valdytojai ir naudotojai turi teisę Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka gauti finansinę paramą medžiojamųjų gyvūnų daromos žalos prevencijos priemonėms įgyvendinti. Prevencijos priemonėms, kuriomis miško savininkai, valdytojai ir naudotojai siekia išvengti medžiojamųjų gyvūnų daromos žalos miškui (želdinių apdorojimas repelentais, aptvėrimas tvoromis ar apsauginėmis juostomis, želdinių, gerinančių laukinių gyvūnų natūralias mitybos sąlygas, veisimas ir kitos priemonės), finansuoti turi būti skiriama ne mažiau kaip 70 procentų lėšų, surinktų iš mokesčių už medžiojamųjų gyvūnų išteklių naudojimą.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1612](../../pakeitimai/2003/IX-1612.md), 2003-06-10, Žin., 2003, Nr. 61-2765 (2003-06-27), i. k. 1031010ISTA0IX-1612
 
 4. Laukinių gyvūnų užkrečiamųjų ligų židinių (epizootijų) likvidavimo priemonės finansuojamos iš valstybės ir savivaldybių biudžetų lėšų.
 
@@ -307,7 +311,9 @@ MEDŽIOKLĖS PLOTŲ VIENETAI IR TEISĖS NAUDOTI JUOSE MEDŽIOJAMŲJŲ GYVŪNŲ I
 
 3) susitarę su žemės sklypų savininkais ir valdytojais, vykdyti jų žemėje biotechnines priemones, statyti ir eksploatuoti medžioklės įrenginius, įrengti aptvarus medžiojamiesiems gyvūnams laikyti;
 
-4) Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybės gamtos apsaugos fondo nuostatų nustatyta tvarka gauti finansinę pagalbą medžiojamųjų gyvūnų gyvenamosios aplinkos sąlygoms gerinti, retų ir nykstančių medžiojamųjų gyvūnų rūšių populiacijoms atkurti, laukinių gyvūnų užkrečiamųjų ligų židinių (epizootijų) likvidavimo priemonėms ir kitiems šiuose teisės aktuose numatytiems tikslams;
+4) Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka gauti finansinę pagalbą medžiojamųjų gyvūnų gyvenamosios aplinkos sąlygoms gerinti, retų ir nykstančių medžiojamųjų gyvūnų rūšių populiacijoms atkurti, laukinių gyvūnų užkrečiamųjų ligų židinių (epizootijų) likvidavimo priemonėms ir kitiems šiuose teisės aktuose numatytiems tikslams;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1612](../../pakeitimai/2003/IX-1612.md), 2003-06-10, Žin., 2003, Nr. 61-2765 (2003-06-27), i. k. 1031010ISTA0IX-1612
 
 5) pratęsti leidimą naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete.
 
@@ -431,7 +437,9 @@ Fiziniai ir juridiniai asmenys, pažeidę šio Įstatymo reikalavimus, atsako ci
 
 2) kanopiniai žvėrys ar bebrai padaro žalos miškui, jeigu juos medžioti nėra uždrausta ištisus metus ir jeigu pagal Aplinkos ir Žemės ūkio ministerijų patvirtintą Medžiojamųjų gyvūnų padarytos žalos žemės ūkio pasėliams ir miškui apskaičiavimo metodiką apskaičiuota stipriai pažeistų bei žuvusių tikslinės rūšies medelių jaunuolynuose dalis viršija 20 procentų arba vyresnio amžiaus medynuose stipriai pažeistų perspektyvių tikslinės rūšies medžių dalis viršija 10 procentų ir jeigu neįvykdomi žvėrių, kurių sumedžiojimas yra limituojamas, sumedžiojimo limitai.
 
-4. Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybės gamtos apsaugos fondo nuostatų nustatyta tvarka valstybės vardu šiuose teisės aktuose nurodytos institucijos atlygina laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams, kai pakenkdami žemės ūkio pasėliams, miškui ir hidrotechnikos įrenginiams ją padarė medžiojamieji gyvūnai, kuriuos medžioti yra uždrausta ištisus metus.
+4. Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka valstybės vardu šiuose teisės aktuose nurodytos institucijos atlygina laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams, kai pakenkdami žemės ūkio pasėliams, miškui ir hidrotechnikos įrenginiams ją padarė medžiojamieji gyvūnai, kuriuos medžioti yra uždrausta ištisus metus.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1612](../../pakeitimai/2003/IX-1612.md), 2003-06-10, Žin., 2003, Nr. 61-2765 (2003-06-27), i. k. 1031010ISTA0IX-1612
 
 5. Žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkai, valdytojai ir naudotojai apie laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą nedelsdami privalo pranešti atitinkamai seniūnijai, ne vėliau kaip per 3 darbo dienas nuo žalos pastebėjimo išsiųsdami rašytinį prašymą dėl žalos įvertinimo ir atlyginimo. Seniūnijos seniūnas, gavęs pranešimą apie padarytą žalą, privalo tą pačią dieną pranešti medžioklės plotų naudotojui ir per 7 dienas organizuoti žalos įvertinimą, išskyrus atvejus, kai dėl žalos pobūdžio jos dydį įmanoma nustatyti tik praėjus daugiau negu 7 dienoms.
 
@@ -500,3 +508,10 @@ Lietuvos Respublikos Vyriausybė, atsižvelgdama į šio Įstatymo ir kai kurių
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1612](../../pakeitimai/2003/IX-1612.md), 2003-06-10, Žin., 2003, Nr. 61-2765 (2003-06-27), i. k. 1031010ISTA0IX-1612
+Lietuvos Respublikos medžioklės įstatymo 6, 12 ir 18 straipsnių pakeitimo įstatymas
