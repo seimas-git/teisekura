@@ -1,7 +1,7 @@
-Redaguota: 1995 06 28
+Redaguota: 1995 12 20
 
      Redaguota: 1995
-06 28
+12 20
 
      1. Nr.1-2138;
 1991.12.20.; Žin., 1992, Nr.1-11;
@@ -22,13 +22,24 @@ Nr.1-940
         Žin., 1995,
 Nr.53-1295
         DĖL LIETUVOS
-RESPUBLIKOS ŽEMĖS REFORMOS ĮSTATYMO
-        PAKEITIMO IR
-PAPILDYMO
+RESPUBLIKOS ŽEMĖS REFORMOS
+        ĮSTATYMO
+PAKEITIMO IR PAPILDYMO
+    8. Lietuvos
+Respublikos 1995 11 30
+        Įstatymas
+Nr.1-1112
+        Žin., 1995,
+Nr.103-2301
+        DĖL LIETUVOS
+RESPUBLIKOS ŽEMĖS
+        REFORMOS
+ĮSTATYMO PAPILDYMO
 
 LIETUVOS RESPUBLIKOS
 
-ŽEMĖS REFORMOS ĮSTATYMAS
+                    ŽEMĖS
+REFORMOS ĮSTATYMAS
 
                 I
 skyrius.Bendrieji nuostatai
@@ -57,8 +68,7 @@ prielaidas   disponuoti   privačia   žeme   rinkos
 ekonomikos
 sąlygomis.
 
-          Pakeitimai:
-
+Pakeitimai:
         1.Nr.1-230;
 1993.07.15.;
           Žin.,
@@ -74,8 +84,8 @@ fondas.
 
      1.   Žemės
 reforma  kaimo  vietovėje  vykdoma  pagal  žemės
-reformos
-žemėtvarkos  projektus,  vadovaujantis  šiuo  ir  kitais
+reformos žemėtvarkos
+projektus,  vadovaujantis  šiuo  ir  kitais
 žemės  santykius
 reguliuojančiais  įstatymais,  atsižvelgiant  į
 pageidaujančių
@@ -149,7 +159,7 @@ Respublikos 1995 06 13
             Žin.,
 1995, Nr.53-1295
 
-              II skyrius
+II skyrius
 
 Privati žemė
 
@@ -210,8 +220,19 @@ suteikiamas   žemės
 sklypas  individualiai   statybai   Lietuvos
 Respublikos
 Vyriausybės nustatyta tvarka.
-     3. Žemė   privatinėn
-nuosavybėn gali būti įsigyjama ūkininko
+     5)  asmenims,
+iki 1993  m.  rugsėjo  10  d.  nepateikusiems
+prašymų atstatyti
+nuosavybės teisę į jiems priklausiusią žemę ir
+mišką (išskyrus
+piliečius, turinčius  teisę į  nuosavybės teisės
+atstatymą po
+nustatyto termino),  suteikiant laisvos valstybinės
+žemės  fondo
+žemės  sklypus  Lietuvos  Respublikos  Vyriausybės
+nustatyta tvarka.
+     3. Žemė
+privatinėn nuosavybėn gali būti įsigyjama ūkininko
 ūkiui steigti,
 bendrai žemės  ūkio veiklai, asmeniniam ūkiui bei
 kitai žemės  ūkio
@@ -223,6 +244,23 @@ neuždraustai veiklai.
 jos savininkai
 nuomoja juridinio asmens teise veikiančioms žemės
 ūkio įmonėms.
+     4.  Įsigytos
+privatinėn nuosavybėn  žemės  (miško)  sklypai
+vietovėje
+ženklinami,   matuojami   ir   jų   plotai   nustatomi
+Valstybinės
+žemėtvarkos  ir geodezijos  tarnybos prie  Žemės ūkio
+ministerijos
+nustatyta   tvarka.  Suprojektuotos   ir  vietovėje
+paženklintos
+privačios  žemės  (miško)  sklypų  ribos  atliekant
+tikslius
+geodezinius  matavimus nekeičiamos, o už nustatytą žemės
+(miško) sklypo
+ploto skirtumą,  neviršijantį  leistino  matavimų
+tikslumo,
+valstybei     arba    žemės    (miško)    savininkui
+nekompensuojama.
 
 Pakeitimai:
 
@@ -247,6 +285,12 @@ Lietuvos Respublikos 1995 06 13
 Įstatymas Nr.1-94.
             Žin.,
 1995, Nr.53-1295
+          6.
+Lietuvos Respublikos 1995 11 30
+
+Įstatymas Nr.1-1112
+            Žin.,
+1995, Nr.103-2301
 
 7 straipsnis. Nuosavybės teisės į žemę atstatymas
 
@@ -273,8 +317,8 @@ sugrąžinamos
 privatinėn nuosavybėn žemės ekvivalentiškas  plotas,
 taip pat jeigu jie
 neturėjo susigrąžinamos, perka ją iš valstybės
-išsimokėtinai Lietuvos
-Respublikos Vyriausybės nustatyta tvarka,
+išsimokėtinai
+Lietuvos  Respublikos Vyriausybės nustatyta tvarka,
 bet ne  ilgiau kaip
 per 15  metų. Kitą  žemę  piliečiai  įsigyja
 išpirkdami iš  karto
@@ -322,7 +366,7 @@ valstybinės žemės ir miško kainą bei mokėjimo
 tvarką nustato
 Lietuvos Respublikos Vyriausybė.
 
-Pakeitimai:
+          Pakeitimai:
 
 1.Nr.1-2214;  1992.01.16.;
             Žin.,
@@ -361,6 +405,16 @@ suformuotos
 sprendimu šie
 maksimaliai  leistini  plotai  gali  būti  iki  10
 procentų padidinti.
+     Sugrąžinant
+žemę,  suformuotos pagal  žemėtvarkos  projektą
+žemėnaudos plotas
+gali būti didesnis už turėtos žemės plotą arba
+jam ekvivalentišką
+plotą ne  daugiau kaip  10 procentų; už žemės
+ploto skirtumą
+pilietis sumoka  valstybei  Lietuvos  Respublikos
+Vyriausybės
+nustatyta tvarka.
      2. Piliečiams
 kitai žemės  ūkio veiklai (asmeniniam ūkiui)
 žemės reformos  metu
@@ -379,8 +433,8 @@ produkciją
 gaminančių  įmonių  savininkams  šių  įmonių  veiklai
 parduodamo žemės
 sklypo dydis nustatomas:
-     įmonių
-rejestre  įregistruotoms įmonėms  -  pagal  faktiškai
+     įmonių rejestre
+įregistruotoms įmonėms  -  pagal  faktiškai
 įmonių veiklai
 reikalingą žemės plotą;
      steigiamoms
@@ -388,8 +442,8 @@ reikalingą žemės plotą;
 žemės sklypų ribas.
      4. Atskirai
 sodybai (namų  valdai) parduodama  žemė, užimta
-statiniais,
-daugiamečiais  sodiniais, kitais  sodybos želdiniais,
+statiniais, daugiamečiais
+sodiniais, kitais  sodybos želdiniais,
 kiemas  ir  sodybos
 ribose  pastoviai  daržui  naudojamos  žemės
 sklypas.  Kaip
@@ -404,8 +458,22 @@ bet  ne   didesni
 kaip   0,2  ha  Vilniuje,  Kaune,  Klaipėdoje,
 Šiauliuose,
 Panevėžyje,  Alytuje, Marijampolėje,  Druskininkuose,
-Palangoje, Birštone
-ir 0,3 ha - kituose miestuose.
+Palangoje,
+Birštone  ir  0,3 ha - kituose  miestuose. Parduodamo
+žemės   sklypo
+norma  apskrities  valdytojo  sprendimu gali būti
+padidinta parduodant
+visą faktiškai  naudojamą namų  valdos žemės
+sklypą namo
+savininkui, jeigu  šio žemės sklypo  arba jo  dalies
+pagal  nustatyta  tvarka
+patvirtintus   ir   savivaldybės  mero
+(valdybos)
+suderintus teritorijų planavimo dokumentus nenumatoma
+panaudoti  miesto
+ūkio,  visuomenės  poreikiams  ar,  suformavus
+atskirą atidalijamą
+sklypą, individualiai satybai.
       Parduodant
 esamų  privačių namų  valdų žemės  sklypus,  jei
 šiuose namuose
@@ -428,7 +496,7 @@ nustatyto  dydžio
 pagal  patvirtintus   teritorinio   planavimo
 dokumentus.
 
-          Pakeitimai:
+Pakeitimai:
 
 1.Nr.1-2214;  1992.01.16.;
             Žin.,
@@ -441,12 +509,18 @@ dokumentus.
 3.Nr.1-230; 1993.07.15.;
             Žin.,
 1993, Nr.32-727;
-          4. Lietuvos
-Respublikos 1995 06 13
+          4.
+Lietuvos Respublikos 1995 06 13
 
 Įstatymas Nr.1-94.
             Žin.,
 1995, Nr.53-1295
+          5.Lietuvos
+Respublikos 1995 11 30
+            Įstatymas
+Nr.1-1112
+            Žin.,
+1995, Nr.103-2301
 
 10 straipsnis. Pretendentų įsigyti žemės ūkio
 
@@ -481,8 +555,8 @@ toje buvusioje žemės
 ūkio įmonėje ir toje apylinkėje turėtą žemę;
      6) kaime
 gyvenantys politiniai  kaliniai ir tremtiniai arba
-jų vaikai,
-susigrąžinantys žemę  toje  apylinkėje  ekvivalentine
+jų vaikai,  susigrąžinantys
+žemę  toje  apylinkėje  ekvivalentine
 natūra.  Jeigu
 šie  asmenys   gyvena  mieste   ar  miesto  tipo
 gyvenvietėje, tai
@@ -514,8 +588,8 @@ natūra;
 piliečiai, perkantys valstybinę žemę.
      2.  Jeigu  tą
 patį  žemės  plotą  pretenduoja  susigrąžinti
-ekvivalentine natūra
-ar pirkti  keli asmenys,  turintys  vienodą
+ekvivalentine
+natūra  ar pirkti  keli asmenys,  turintys  vienodą
 pirmumo teisę  jį
 įsigyti, žemės sklypų paskirstymas sprendžiamas
 pagal  parengtą
@@ -540,8 +614,8 @@ nepretenduoja
 susigrąžinti natūra arba ekvivalentine natūra.
 
 Pakeitimai:
-          1.Nr.1-230;
-1993.07.15.;
+
+1.Nr.1-230;  1993.07.15.;
             Žin.,
 1993, Nr.32-727;
 
@@ -655,8 +729,8 @@ miško parkams, miško
 genetiniams rezervatams, miško medelynams ir
 sėklininkystės
 plantacijoms.
-     Taip pat
-neprivatizuojami miškai,  priskirti Baltijos jūros
+     Taip pat  neprivatizuojami
+miškai,  priskirti Baltijos jūros
 ir Kuršių  marių
 apsauginėms  juostoms  iki  7  km  pločio,  ypač
 vertingiems
@@ -708,6 +782,9 @@ buvusios   bažnyčių   (religinių   konfesijų   ir   jų
 institucijų)  žemės
 valdos,  kurios  nėra  priskirtos  valstybės
 išperkamai žemei.
+     12) žemė,
+nustatyta  tvarka  priskirta Lietuvos Respublikos
+pajūrio juostai.
 
         Pakeitimai:
 
@@ -716,14 +793,20 @@ išperkamai žemei.
 1992, Nr.15- 404;
         2.Nr.1-230;
 1993.07.15.;
-          Žin.,
-1993, Nr.32-727,
+          Žin., 1993,
+Nr.32-727,
         3.Lietuvos
 Respublikos 1995 06 13
           Įstatymas
 Nr.1-94.
           Žin.,
 1995, Nr.53-1295
+       4. Lietuvos
+Respublikos 1995 11 30
+          Įstatymas
+Nr.1-1112
+          Žin.,
+1995, Nr.103-2301
 
 14 straipsnis. Neteko galios.
 
@@ -765,8 +848,8 @@ valstybės
 interesus,   žemės   reformos   žemėtvarkos   projekte
 numatomas žemės
 ploto paskirstymas  naujiems žemės  naudotojams.
-Patvirtinus žemės
-reformos žemėtvarkos  projektą, žemės  sklypai
+Patvirtinus žemės  reformos
+žemėtvarkos  projektą, žemės  sklypai
 Lietuvos
 Respublikos  Vyriausybės  nustatyta  tvarka  suteikiami
 naudotis arba
@@ -783,8 +866,7 @@ plotą ir jo vietą.
 suteikiamų  naudotis  žemės  sklypų  dydis  ir
 išsidėstymas turi
 užtikrinti galimybę  juos racionaliai tvarkyti
-ir efektyviai
-ūkininkauti.
+ir efektyviai ūkininkauti.
      5. Miestuose
 valstybinė žemė
 parduodama,
@@ -802,8 +884,8 @@ Pakeitimai:
 1993, Nr.32- 727;
           2.
 Lietuvos Respublikos 1995 06 13
-            Įstatymas
-Nr.1-94.
+
+Įstatymas Nr.1-94.
             Žin.,
 1995, Nr.53-1295
 
@@ -813,8 +895,8 @@ Nr.1-94.
 žemės reformos  žemėtvarkos projektą  asmeninio
 ūkio žemės  sklypų
 išdėstymas gali būti patikslinamas, jeigu taip
-nusprendė   asmenų,
-naudojančių   šią   žemę   toje   vietoje,
+nusprendė
+asmenų,    naudojančių   šią   žemę   toje   vietoje,
 susirinkimas.
 Susirinkimo  sušaukimo ir sprendimų priėmimo tvarką
 nustato Žemės ūkio
@@ -825,8 +907,8 @@ teisę  rinktis
 sklypo  vietą  turi  toje  vietovėje  gyvenantys
 asmenys,  kurių
 žemę  išperka   valstybė,  remdamasi   Lietuvos
-Respublikos
-įstatymo  "Dėl piliečių  nuosavybės teisių į išlikusį
+Respublikos įstatymo
+"Dėl piliečių  nuosavybės teisių į išlikusį
 nekilnojamąjį turtą
 atstatymo tvarkos  ir sąlygų"  12 straipsnio
 pirmosios dalies 3
@@ -912,14 +994,40 @@ už perkamą asmeninio
 ūkio žemę, tačiau pirkimo-pardavimo sutartis
 nebuvo sudaryta, jam
 mirus, teisė įsigyti šį žemės sklypą pereina
-toje  vietovėje  gyvenantiems
-testamentiniams  arba  šaukiamiems
+toje  vietovėje
+gyvenantiems  testamentiniams  arba  šaukiamiems
 paveldėti pagal
 įstatymą įpėdiniams,  jeigu šie  paveldėjo  toje
 vietovėje esančius
 pastatus (ar  jų dalį) bei patys ar jų šeimos
 nariai neturi
 asmeninio ūkio žemės.
+     8.  Jei
+apylinkių  tarybos   pagal  anksčiau   galiojusius
+įstatymus
+nepriėmė   sprendimo  suteikti   asmeninio  ūkio  žemę
+piliečiams,  turėjusiems
+teisę  šią   žemę  gauti,   apskrities
+valdytojas,
+remdamasis   agrarinės  reformos  tarnybos  pateikta
+medžiaga,  gali
+priimti  sprendimą,   patvirtinantį,  kad   šie
+piliečiai teisėtai
+naudojasi asmeninio ūkio žeme (bet ne daugiau
+kaip 2-3  ha
+faktiškai naudojamų žemės ūkio naudmenų). Apskrities
+valdytojui priėmus
+tokį  sprendimą,  šie  asmeninio  ūkio  žemės
+naudotojai  gali
+tą  žemę  įsigyti  privatinėn  nuosavybėn  šio
+straipsnio
+nustatyta tvarka.
+     9. Asmeninio
+ūkio žemės sklypas (jo dalis) neparduodamas jį
+naudojantiems
+asmenims,  kuriems jis  buvo suteiktas  pažeidžiant
+galiojančius
+įstatymus.
 
      Pakeitimai:
      1.Nr.1-230;
@@ -936,6 +1044,12 @@ Respublikos 1995 06 13
 Nr.1-94.
        Žin., 1995,
 Nr.53-1295
+    6. Lietuvos
+Respublikos 1995 11 30
+       Įstatymas
+Nr.1-1112
+       Žin., 1995,
+Nr.103-2301
 
 IV skyrius
 
@@ -944,7 +1058,7 @@ IV skyrius
 17 straipsnis. Žemės reformos vykdytojai
 
      1. Žemės
-reformą  vykdo  apskričių  valdytojai  bei  į  jų
+reformą   vykdo  apskričių  valdytojai  bei  į  jų
 administracijos
 sudėtį įeinančios agrarinės reformos tarnybos. Jų
 darbą
@@ -1003,23 +1117,22 @@ Nr.53-1295
 
 svarstymo tvarka
 
-     1. Fiziniai  ir
-juridiniai  asmenys, pageidaujantys  įsigyti
+     1.  Fiziniai
+ir  juridiniai  asmenys,  pageidaujantys  įsigyti
 žemės  ūkinei   ir
 kitai   veiklai,  prašymus   pateikia  agrarinės
 reformos tarnybai
 pagal pageidaujamo įsigyti žemės sklypo buvimo vietą.
-Prašymai   žemei
-įsigyti   pateikiami   Lietuvos   Respublikos
-Vyriausybės
-nustatyta tvarka ir terminais.
+Prašymai  žemei
+įsigyti pateikiami Lietuvos Respublikos Vyriausybės
+nustatyta tvarka ir
+terminais.
      2. Agrarinės
-reformos tarnyba kartu su Valstybiniu
-žemėtvarkos
-institutu išanalizuoja prašymus žemei gauti, parengia
-sprendimų dėl jų
-tenkinimo projektus ir apie tai raštu informuoja
-pretendentus.
+reformos tarnyba kartu su  Valstybiniu  žemėtvarkos
+institutu
+išanalizuoja prašymus žemei gauti, parengia  sprendimų  dėl
+jų tenkinimo
+projektus ir apie tai raštu informuoja pretendentus.
 
 Pakeitimai:
           1.
@@ -1036,7 +1149,7 @@ sprendimų pateikimo ir nagrinėjimo
 tvarka
 
     1. Fiziniai
-ir  juridiniai  asmenys  agrarinės  reformos
+ir  juridiniai   asmenys   agrarinės   reformos
 tarnybos
 sprendimus   dėl  prašymų  gauti  žemę  tenkinimo  gali
 apskųsti apskrities
@@ -1045,9 +1158,9 @@ gavimo. Apskrities
 valdytojas gautą skundą per mėnesį išnagrinėja
 ir priima sprendimą.
      Apskrities
-valdytojų sprendimai dėl žemės įsigijimo per 20 dienų
-nuo jų priėmimo gali
-būti apskųsti teismui.
+valdytojų  sprendimai dėl žemės įsigijimo per 20
+dienų nuo jų
+priėmimo gali būti apskųsti teismui.
      2.  Nustačius
 įstatymų  pažeidimus,  žemės  reformos  metu
 neteisėtai įsigyta
@@ -1119,8 +1232,8 @@ pretendentų
 gauti   žemės   (fizinių   ir   juridinių   asmenų)
 susirinkimuose,
 dalyvaujant    agrarinės   reformos
-tarnybai,  ir   suderinamai
-su   suinteresuotomis  valstybinėmis
+tarnybai,  ir
+suderinamai  su   suinteresuotomis  valstybinėmis
 institucijomis.
      2.
 Suderintus   kompleksinius  žemės  reformos  žemėtvarkos
