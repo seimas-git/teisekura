@@ -28,7 +28,9 @@ Straipsnio dalies pakeitimai:
 
 5. Nuolatinė įrenginių priežiūra – įrenginių naudojimo ir priežiūros teisės norminiuose aktuose, gamintojo pateiktuose įrenginių techniniuose dokumentuose nurodyti įrenginių savininkams privalomi nuolatiniai naudojamų įrenginių techninės būklės tikrinimai, apžiūros, remontas bei kiti veiksmai.
 
-6. Įgaliota įrenginių techninės būklės tikrinimo įstaiga (toliau – įgaliota įstaiga) – pagal Viešųjų įstaigų įstatymą veikianti viešoji įstaiga, kuriai valstybės institucija suteikė įgaliojimus tikrinti įrenginių techninę būklę ir į kurios kolegialų valdymo organą (tarybą ar (ir) valdybą) įeina viešosios įstaigos dalininkai (savininkas), valstybės institucijos, suteikusios įgaliojimus tikrinti įrenginių techninę būklę, bei įrenginių savininkų atstovas (atstovai).
+6. Įgaliota įrenginių techninės būklės tikrinimo įstaiga (toliau – įgaliota įstaiga) – pagal Viešųjų įstaigų įstatymą veikianti akredituota viešoji įstaiga, kuriai valstybės institucija suteikė įgaliojimus tikrinti įrenginių techninę būklę ir į kurios kolegialų valdymo organą (tarybą ar (ir) valdybą) įeina viešosios įstaigos dalininkai (savininkas), valstybės institucijos, suteikusios įgaliojimus tikrinti įrenginių techninę būklę, bei įrenginių savininkų atstovas (atstovai).
+Straipsnio dalies pakeitimai:
+[Nr. IX-1867](../../pakeitimai/2003/IX-1867.md), 2003-12-02, Žin., 2003, Nr. 119-5404 (2003-12-18), i. k. 1031010ISTA0IX-1867
 
 7. Įrenginio savininkas – juridinis ar fizinis asmuo, kuriam įrenginys priklauso nuosavybės teise, arba įrenginio valdytojas, kuris valdo, naudoja įrenginį bei juo disponuoja turto patikėjimo teise.
 Straipsnio dalies pakeitimai:
