@@ -34,9 +34,11 @@ Straipsnio dalies pakeitimai:
 
 3) administracijos, kurios darbuotojus skiria steigėjas, pareigybes;
 
-4) tantjemoms skiriamas lėšas.
+4) neteko galios nuo 2000-04-05.
 Papildyta straipsnio punktu:
 [Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
+Straipsnio punkto pakeitimai:
+[Nr. VIII-1571](../../pakeitimai/2000/VIII-1571.md), 2000-03-16, Žin., 2000, Nr. 28-761 (2000-04-05), i. k. 1001010ISTAIII-1571
 
 3. Valstybės įmonės pavadinime privalomi žodžiai „valstybės įmonė“, o savivaldybės įmonės – „savivaldybės įmonė“ arba atitinkamos šių žodžių santrumpos – „VĮ“, „SĮ“. Įmonės pavadinimas turi atitikti Lietuvos Respublikos Vyriausybės patvirtintų Firmų vardų nuostatų reikalavimus. Ginčus dėl įmonės pavadinimo sprendžia teismas.
 
@@ -180,9 +182,10 @@ Straipsnio dalies pakeitimai:
 
 11 straipsnis. Valdyba
 
-1. Valdyba įmonėje sudaroma steigėjo sprendimu. Valdybos narių skaičius, jos pareigos, teisės, atsakomybė nustatoma įmonės įstatuose. Valdybos narių darbui valdyboje apmokėti steigėjo sprendimu gali būti skiriamos tantjemos iš grynojo pelno. Šios tantjemos pervedamos tai valstybės institucijai ar savivaldybei, kuri deleguoja valdininkus į įmonės valdybą. Administracijos vadovo darbas valdyboje taip pat apmokamas iš tantjemų.
+1. Valdyba įmonėje sudaroma steigėjo sprendimu. Valdybos narių skaičius, jos pareigos, teisės, atsakomybė nustatoma įmonės įstatuose.
 Straipsnio dalies pakeitimai:
 [Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
+[Nr. VIII-1571](../../pakeitimai/2000/VIII-1571.md), 2000-03-16, Žin., 2000, Nr. 28-761 (2000-04-05), i. k. 1001010ISTAIII-1571
 
 2. Valdyba yra kolegialus organas, jos veiklai vadovauja pirmininkas. Valdybos pirmininku negali būti administracijos vadovas. Valdybos darbo tvarką nustato jos priimtas valdybos darbo reglamentas.
 Straipsnio dalies pakeitimai:
@@ -310,9 +313,10 @@ V SKIRSNIS
 
 3) atskaitymams į įmonės pelno rezervą.
 
-3. Likusi pelno dalis steigėjo nustatytu santykiu skiriama įmonės įstatiniam kapitalui didinti ir ne mažiau kaip 25 procentai – kitoms reikmėms (premijoms, tantjemoms, socialinėms ir kultūrinėms priemonėms ir kt. finansuoti bei rezervams sudaryti).
+3. Likusi pelno dalis steigėjo nustatytu santykiu skiriama įmonės įstatiniam kapitalui didinti ir ne mažiau kaip 25 procentai - kitoms reikmėms (premijoms, socialinėms ir kultūrinėms priemonėms finansuoti bei rezervams sudaryti).
 Straipsnio dalies pakeitimai:
 [Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
+[Nr. VIII-1571](../../pakeitimai/2000/VIII-1571.md), 2000-03-16, Žin., 2000, Nr. 28-761 (2000-04-05), i. k. 1001010ISTAIII-1571
 
 4. Kol įmonė nesumoka įstatymų nustatytų mokesčių, ji neturi teisės naudoti pelno kitiems tikslams. Premijos įmonės darbuotojams gali būti išmokamos kiekvieną ketvirtį, jeigu gauta pakankamai pelno. Draudžiama iš pelno mokėti premijas darbuotojams, jeigu per nustatytus terminus neatsiskaityta su kreditoriais.
 
@@ -500,3 +504,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 3, 9, 10, 11
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1264](../../pakeitimai/1999/VIII-1264.md), 1999-06-24, Žin., 1999, Nr. 60-1956 (1999-07-09), i. k. 0991010ISTAIII-1264
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 5, 11, 19 straipsnių pakeitimo ir papildymo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1571](../../pakeitimai/2000/VIII-1571.md), 2000-03-16, Žin., 2000, Nr. 28-761 (2000-04-05), i. k. 1001010ISTAIII-1571
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 3, 11 ir 18 straipsnių pakeitimo įstatymas
