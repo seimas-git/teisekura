@@ -1,224 +1,343 @@
-LIETUVOS RESPUBLIKOS
-SAVANORIŠKOSIOS KRAŠTO APSAUGOS TARNYBOS
-Į S T A T Y M A S
+Redagavo: Ramunė Lūžaitė (1997
 
-1991 m. sausio 17 d. Nr. I-958
-Vilnius
+Redagavo: Ramunė Lūžaitė (1997.01.30)
+
+Neoficialus įstatymo tekstas
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+Nr. I-1080, 95.10.31, Žin., 1995, Nr.92-2056
+(95.11.10)
+DĖL KAI KURIŲ LIETUVOS RESPUBLIKOS ĮSTATYMŲ IR KITŲ
+TEISĖS AKTŲ, SUSIJUSIŲ SU LIETUVOS RESPUBLIKOS ĮSTATYMU "DĖL VAŽIAVIMO
+KELEIVINIU TRANSPORTU LENGVATŲ IR KAI KURIŲ KATEGORIJŲ PAREIGŪNŲ, TARNAUTOJŲ
+BEI KITŲ ASMENŲ VAŽIAVIMO KELEIVINIU TRANSPORTU IŠLAIDŲ KOMPENSAVIMO
+TVARKOS", PAKEITIMO IR PAPILDYMO
+
+LIETUVOS RESPUBLIKOS
+SAVANORIŠKOSIOS KRAŠTO
+APSAUGOS TARNYBOS
+Į S T A T Y M A S
 
 I. BENDRIEJI NUOSTATAI
 
-1 straipsnis.
+     1 straipsnis.
 
-Savanoriškoji krašto apsaugos tarnyba (toliau vadinama tarnyba) yra nuolat veikianti, piliečių savanoriškumo principu formuojama sudėtinė krašto apsaugos sistemos dalis.
+     Savanoriškoji krašto
+apsaugos tarnyba (toliau vadinama tarnyba) yra nuolat veikianti, piliečių
+savanoriškumo principu formuojama sudėtinė krašto apsaugos sistemos dalis.
+     Ši tarnyba taip pat
+yra pagrindinis krašto apsaugos tarnybų rezervas.
 
-Ši tarnyba taip pat yra pagrindinis krašto apsaugos tarnybų rezervas.
+     2 straipsnis.
 
-2 straipsnis.
+     Savanoriškosios krašto
+apsaugos tarnybos tikslai:
+     1) rengti krašto
+apsaugos specialistus;
+     2) saugoti svarbius
+valstybinius, ūkio objektus;
+     3) padėti  likviduoti
+ekologinių  katastrofų, stichinių nelaimių padarinius;
+     4) esant būtinybei,
+padėti pasienio apsaugos tarnyboms saugoti pasienį,  o policijai - užtikrinti
+viešąją tvarką, palaikyti visuomenės rimtį ir saugumą;
+     5) gresiant valstybės
+saugumui, vykdyti teritorinę krašto gynybą;
+     6) pagal Lietuvos
+Respublikos Vyriausybės atskirus nutarimus atlikti valstybines užduotis.
 
-Savanoriškosios krašto apsaugos tarnybos tikslai:
+     3 straipsnis.
 
-1) rengti krašto apsaugos specialistus;
+     1. Šios tarnybos
+vidaus tvarką nustato Savanoriškosios krašto apsaugos  tarnybos statutas,  kurį
+tvirtina Lietuvos Respublikos Vyriausybė.
+     2. Savanoriškosios
+krašto apsaugos  tarnybos  statutas nustato, kiek savanoriai vadovaujasi šio
+įstatymo 2 straipsnyje išvardytų tarnybų veiklą reguliuojančiais teisiniais aktais.
 
-2) saugoti svarbius valstybinius, ūkio objektus;
+     4 straipsnis.
 
-3) padėti likviduoti ekologinių katastrofų, stichinių nelaimių padarinius;
+     Savanoriai dėvi
+uniformą su šios tarnybos skiriamaisiais ženklais, o  jų padaliniai turi savo
+vėliavas, ženklus ir pavadinimus.
 
-4) esant būtinybei, padėti pasienio apsaugos tarnyboms saugoti pasienį, o policijai - užtikrinti viešąją tvarką, palaikyti visuomenės rimtį ir saugumą;
+     5 straipsnis.
 
-5) gresiant valstybės saugumui, vykdyti teritorinę krašto gynybą;
-
-6) pagal Lietuvos Respublikos Vyriausybės atskirus nutarimus atlikti valstybines užduotis.
-
-3 straipsnis.
-
-1. Šios tarnybos vidaus tvarką nustato Savanoriškosios krašto apsaugos tarnybos statutas, kurį tvirtina Lietuvos Respublikos Vyriausybė.
-
-2. Savanoriškosios krašto apsaugos tarnybos statutas nustato, kiek savanoriai vadovaujasi šio įstatymo 2 straipsnyje išvardytų tarnybų veiklą reguliuojančiais teisiniais aktais.
-
-4 straipsnis.
-
-Savanoriai dėvi uniformą su šios tarnybos skiriamaisiais ženklais, o jų padaliniai turi savo vėliavas, ženklus ir pavadinimus.
-
-5 straipsnis.
-
-Savanoriškoji krašto apsaugos tarnyba finansuojama iš krašto apsaugai skirto valstybės biudžeto.
+     Savanoriškoji krašto
+apsaugos tarnyba finansuojama iš krašto apsaugai skirto valstybės biudžeto.
 
 II. SAVANORIAI
 
-6 straipsnis.
+     6 straipsnis.
 
-1. Savanorių tarnybą atliekantys asmenys vadinami savanoriais.
+     1.  Savanorių
+tarnybą  atliekantys  asmenys  vadinami savanoriais.
+     2. Savanorių tarnybą
+gali atlikti tikrosios krašto apsaugos tarnybos prievolininkai ir atsargos
+tarnyboje esantys asmenys.
 
-2. Savanorių tarnybą gali atlikti tikrosios krašto apsaugos tarnybos prievolininkai ir atsargos tarnyboje esantys asmenys.
+     7 straipsnis.
 
-7 straipsnis.
+     Savanoriai skirstomi į
+rikiuotės, nerikiuotės ir garbės savanorius.
 
-Savanoriai skirstomi į rikiuotės, nerikiuotės ir garbės savanorius.
+     8 straipsnis.
 
-8 straipsnis.
+     Savanoriais negali
+būti:
+     1) asmenys, teisti už
+sunkius nusikaltimus;
+     2) asmenys, kurių
+veiksnumą apriboja teismas.
 
-Savanoriais negali būti:
+     9 straipsnis.
 
-1) asmenys, teisti už sunkius nusikaltimus;
+     Rikiuotės savanoriais
+gali būti  Lietuvos  Respublikos piliečiai, ne jaunesni kaip 18 metų, kurių
+sveikatos būklė atitinka reikalavimus,  sudarę sutartis  su Krašto apsaugos
+departamentu bei  dalyvaujantys  šios  tarnybos  teritorinių padalinių
+veikloje.
 
-2) asmenys, kurių veiksnumą apriboja teismas.
+     10 straipsnis.
 
-9 straipsnis.
+     Nerikiuotės savanoriai
+yra asmenys dėl sveikatos būklės netinkantys rikiuotės  tarnybai, tačiau
+norintys  dalyvauti savanoriškoje krašto apsaugos veikloje.
 
-Rikiuotės savanoriais gali būti Lietuvos Respublikos piliečiai, ne jaunesni kaip 18 metų, kurių sveikatos būklė atitinka reikalavimus, sudarę sutartis su Krašto apsaugos departamentu bei dalyvaujantys šios tarnybos teritorinių padalinių veikloje.
+     11 straipsnis.
 
-10 straipsnis.
-
-Nerikiuotės savanoriai yra asmenys dėl sveikatos būklės netinkantys rikiuotės tarnybai, tačiau norintys dalyvauti savanoriškoje krašto apsaugos veikloje.
-
-11 straipsnis.
-
-Garbės savanoriais Krašto apsaugos departamento nustatyta tvarka įrašomi ypač pasižymėję tarnyboje ir kovoje asmenys.
+     Garbės savanoriais
+Krašto apsaugos departamento nustatyta tvarka įrašomi ypač pasižymėję tarnyboje
+ir kovoje asmenys.
 
 III. VALDYMAS IR STRUKTŪRA
 
-12 straipsnis.
+     12 straipsnis.
 
-1. Tarnyba yra tiesiogiai pavaldi Krašto apsaugos departamento generaliniam direktoriui.
+     1. Tarnyba  yra
+tiesiogiai  pavaldi  Krašto  apsaugos departamento generaliniam direktoriui.
+     2. Tarnybai vadovauja
+štabas, veikiantis Krašto apsaugos departamento skyriaus teisėmis.
+     3. Štabui vadovauja
+štabo viršininkas, kurį skiria Krašto apsaugos departamento generalinis
+direktorius.
+     Kitus šio  štabo
+pareigūnus  skiria štabo  viršininkas teritorinių krašto rinktinių vadų
+teikimu.
 
-2. Tarnybai vadovauja štabas, veikiantis Krašto apsaugos departamento skyriaus teisėmis.
+     13 straipsnis.
 
-3. Štabui vadovauja štabo viršininkas, kurį skiria Krašto apsaugos departamento generalinis direktorius.
-Kitus šio štabo pareigūnus skiria štabo viršininkas teritorinių krašto rinktinių vadų teikimu.
+     1. Tarnyba
+komplektuojama teritoriniu principu.
+     2. Tarnyba skirstoma į
+rinktines, kuopas ir būrius.
+     3. Rinktinių vadus
+štabo viršininko teikimu skiria Krašto apsaugos departamento generalinis
+direktorius.
+     Kuopų ir būrių vadus
+skiria štabo viršininkas.
 
-13 straipsnis.
+     14 straipsnis.
 
-1. Tarnyba komplektuojama teritoriniu principu.
-
-2. Tarnyba skirstoma į rinktines, kuopas ir būrius.
-
-3. Rinktinių vadus štabo viršininko teikimu skiria Krašto apsaugos departamento generalinis direktorius.
-Kuopų ir būrių vadus skiria štabo viršininkas.
-
-14 straipsnis.
-
-1. Teritoriniai savanoriškosios tarnybos padaliniai yra pavaldūs štabui. Jų veikla suderinta su Krašto apsaugos departamento teritoriniais padaliniais.
-
-2. Teritorinių padalinių veiklą miestuose ir rajonuose organizuoja štabo paskirti etatiniai darbuotojai.
+     1. Teritoriniai
+savanoriškosios tarnybos padaliniai yra pavaldūs štabui.  Jų veikla  suderinta
+su  Krašto apsaugos departamento teritoriniais padaliniais.
+     2. Teritorinių
+padalinių veiklą miestuose ir rajonuose organizuoja štabo paskirti etatiniai
+darbuotojai.
 
 IV. SAVANORIŲ RENGIMAS
 
-15 straipsnis.
+     15 straipsnis.
 
-1. Savanorių rengimą organizuoja šios tarnybos teritorinių padalinių vadovybė, padedant Krašto apsaugos departamento teritorinių padalinių pareigūnams.
+     1. Savanorių rengimą
+organizuoja šios tarnybos teritorinių padalinių vadovybė,  padedant Krašto
+apsaugos  departamento teritorinių padalinių pareigūnams.
+     2. Savanoriai rengiami
+pagal programas per kasmetinius dvidešimties parų trumės apmokymus, atsitraukus
+nuo darbo.
+     3. Programas rengia
+štabas, o tvirtina Krašto apsaugos departamento generalinis direktorius.
+     4.  Apmokymai
+organizuojami  pagal  Krašto  apsaugos departamento generalinio direktoriaus
+įsakymą.
+     5. Apmokėjimo
+savanoriams, atsitraukusiems nuo darbo, tvarką nustato Lietuvos Respublikos
+Vyriausybė.
+     6. Įmonių, įstaigų ir
+organizacijų administracijos apmokymo laikotarpiu privalo atleisti savanorius
+nuo darbo.
 
-2. Savanoriai rengiami pagal programas per kasmetinius dvidešimties parų trukmės apmokymus, atsitraukus nuo darbo.
+     16 straipsnis.
 
-3. Programas rengia štabas, o tvirtina Krašto apsaugos departamento generalinis direktorius.
-
-4. Apmokymai organizuojami pagal Krašto apsaugos departamento generalinio direktoriaus įsakymą.
-
-5. Apmokėjimo savanoriams, atsitraukusiems nuo darbo, tvarką nustato Lietuvos Respublikos Vyriausybė.
-
-6. Įmonių, įstaigų ir organizacijų administracijos apmokymo laikotarpiu privalo atleisti savanorius nuo darbo.
-
-16 straipsnis.
-
-1. Ekologinių katastrofų, stichinių nelaimių, avarijų atvejais visuomenės rimties ir saugumo palaikymo interesais savanorius šaukia Krašto apsaugos departamento generalinius direktorius Vyriausybės nustatyta tvarka.
-
-2. Gresiant valstybės saugumui, savanoriai mobilizuojami mobilizacijos įstatymo nustatyta tvarka.
+     1. Ekologinių
+katastrofų, stichinių  nelaimių, avarijų atvejais visuomenės rimties ir saugumo
+palaikymo interesais savanorius šaukia  Krašto apsaugos departamento
+generalinius direktorius Vyriausybės nustatyta tvarka.
+     2. Gresiant valstybės
+saugumui, savanoriai mobilizuojami mobilizacijos įstatymo nustatyta tvarka.
 
 V. TARNYBA
 
-17 straipsnis.
+     17 straipsnis.
 
-1. Stodamas į tarnybą, savanoris prisiekia Lietuvos Respublikai, jeigu to nepadarė atlikdamas tarnybą prieš tai kitose krašto apsaugos struktūrose.
+     1. Stodamas  į
+tarnybą,  savanoris prisiekia  Lietuvos Respublikai, jeigu to nepadarė
+atlikdamas tarnybą prieš tai kitose krašto apsaugos struktūrose.
+     2. Priesaikos tekstą
+nustato Savanoriškosios krašto apsaugos tarnybos statutas.
 
-2. Priesaikos tekstą nustato Savanoriškosios krašto apsaugos tarnybos statutas.
+     18 straipsnis.
 
-18 straipsnis.
+     1. Savanoriai, eidami
+šio įstatymo 2 straipsnyje nurodytas tarnybas, taip  pat  paklūsta  tų
+tarnybų  norminių  aktų reikalavimams ir naudojasi tų aktų suteiktais
+įgaliojimais, taikomais žemesniesiems pareigūnams.
+     2. Šio įstatymo 2
+straipsnyje nustatytų tarnybinių užduočių atlikimo trukmę nustato Lietuvos
+Respublikos Vyriausybė Krašto apsaugos departamento teikimu.
 
-1. Savanoriai, eidami šio įstatymo 2 straipsnyje nurodytas tarnybas, taip pat paklūsta tų tarnybų norminių aktų reikalavimams ir naudojasi tų aktų suteiktais įgaliojimais, taikomais žemesniesiems pareigūnams.
+     19 straipsnis.
 
-2. Šio įstatymo 2 straipsnyje nustatytų tarnybinių užduočių atlikimo trukmę nustato Lietuvos Respublikos Vyriausybė Krašto apsaugos departamento teikimu.
+     Tarnybos ginkluotės
+įsigijimą, laikymą, apskaitą, išdavimą ir panaudojimą reglamentuoja Lietuvos
+Respublikos Vyriausybė.
 
-19 straipsnis.
+     20 straipsnis.
 
-Tarnybos ginkluotės įsigijimą, laikymą, apskaitą, išdavimą ir panaudojimą reglamentuoja Lietuvos Respublikos Vyriausybė.
+     Krašto  apsaugos
+departamentas,  rinktinės   vadui tarpininkaujant, gali savanoriui išduoti
+leidimą įsigyti ir laikyti asmeninį ginklą ne tarnybos metu Savanoriškosios
+krašto apsaugos tarnybos statuto nustatyta tvarka.
 
-20 straipsnis.
+     21 straipsnis.
 
-Krašto apsaugos departamentas, rinktinės vadui tarpininkaujant, gali savanoriui išduoti leidimą įsigyti ir laikyti asmeninį ginklą ne tarnybos metu Savanoriškosios krašto apsaugos tarnybos statuto nustatyta tvarka.
+     Už  nuopelnus
+Lietuvos  Respublikai  Krašto  apsaugos departamento  generalinio
+direktoriaus  teikimu  savanoriai apdovanojami valstybiniais arba kitokiais
+apdovanojimais.
 
-21 straipsnis.
+     22 straipsnis.
 
-Už nuopelnus Lietuvos Respublikai Krašto apsaugos departamento generalinio direktoriaus teikimu savanoriai apdovanojami valstybiniais arba kitokiais apdovanojimais.
+     Už  tarnybinius
+nusikaltimus,  priesaikos  sulaužymą, neleistiną ginklo panaudojimą savanoriai
+atsako pagal Krašto apsaugos tarnybos drausmės statutą bei Lietuvos Respublikos
+įstatymus.
 
-22 straipsnis.
+             V. SOCIALINĖS
+GARANTIJOS
 
-Už tarnybinius nusikaltimus, priesaikos sulaužymą, neleistiną ginklo panaudojimą savanoriai atsako pagal Krašto apsaugos tarnybos drausmės statutą bei Lietuvos Respublikos įstatymus.
+     23 straipsnis.
 
-V. SOCIALINĖS GARANTIJOS
+     Apmokymo ir tarnybinių
+užduočių vykdymo metu savanoriui paliekama darbo vieta, iš krašto apsaugai
+skirto biudžeto mokamas atlyginimo darbovietėje vidurkis.
 
-23 straipsnis.
+     24 straipsnis.
 
-Apmokymo ir tarnybinių užduočių vykdymo metu savanoriui paliekama darbo vieta, iš krašto apsaugai skirto biudžeto mokamas atlyginimo darbovietėje vidurkis.
+     1. Jeigu savanoris,
+vykdydamas tarnybines užduotis, tapo laikinai nedarbingu, išmokama 100 procentų
+darbo užmokesčio pašalpa nepriklausomai nuo darbo stažo.
+     2. Jeigu savanoris,
+vykdydamas tarnybines užduotis, tapo pastoviai nedarbingu,  skiriama tokio
+dydžio pensija, kokia skiriama darbininkams ir tarnautojams, netekusiems
+darbingumo dėl gamybinės traumos arba profesinio susirgimo.
+     3. Jeigu savanoris,
+vykdydamas tarnybines užduotis, žuvo, šeimos nariams taikomos Lietuvos
+Respublikos 1991 m. sausio 16 d. įstatymo Nr. I-954 nustatytos papildomos
+socialinės garantijos.
 
-24 straipsnis.
+     25 straipsnis.
 
-1. Jeigu savanoris, vykdydamas tarnybines užduotis, tapo laikinai nedarbingu, išmokama 100 procentų darbo užmokesčio pašalpa nepriklausomai nuo darbo stažo.
+     1. Jeigu savanoris
+žuvo vykdydamas tarnybines užduotis, jo šeimai per penkerius metus Vyriausybės
+nustatyta tvarka išmokamos pašalpos, kurių visa suma turi sudaryti savanorio
+paskutinėje darbovietėje gauto darbo užmokesčio dešimties metų (120 mėnesių)
+sumą.
+     2. Vykdydamas
+tarnybines užduotis žuvęs savanoris laidojamas valstybės lėšomis.
 
-2. Jeigu savanoris, vykdydamas tarnybines užduotis, tapo pastoviai nedarbingu, skiriama tokio dydžio pensija, kokia skiriama darbininkams ir tarnautojams, netekusiems darbingumo dėl gamybinės traumos arba profesinio susirgimo.
+     26 straipsnis.
 
-3. Jeigu savanoris, vykdydamas tarnybines užduotis, žuvo, šeimos nariams taikomos Lietuvos Respublikos 1991 m. sausio 16 d. įstatymo Nr. I-954 nustatytos papildomos socialinės garantijos.
+     [ 26 straipsnio redakcija iki 1996 m. sausio 1
+d. ]
 
-25 straipsnis.
+     Savanoriai tarnybos ir
+apmokimo metu nemokamai aprūpinami maistu, reikalinga technika ir naudojasi
+susisiekimo priemonėmis (išskyrus taksi).
 
-1. Jeigu savanoris žuvo vykdydamas tarnybines užduotis, jo šeimai per penkerius metus Vyriausybės nustatyta tvarka išmokamos pašalpos, kurių visa suma turi sudaryti savanorio paskutinėje darbovietėje gauto darbo užmokesčio dešimties metų (120 mėnesių) sumą.
+     [ 26 straipsnio redakcija nuo 1996 m. sausio 1
+d. ]
 
-2. Vykdydamas tarnybines užduotis žuvęs savanoris laidojamas valstybės lėšomis.
+     Savanoriai tarnybos ir
+apmokimo metu nemokamai aprūpinami maistu, reikalinga technika.
 
-26 straipsnis.
+Straipsnio pakeitimai:
+Nr. I-1080, 95.10.31, Žin., 1995, Nr.92-2056
+(95.11.10)
 
-Savanoriai tarnybos ir apmokimo metu nemokamai aprūpinami maistu, reikalinga technika ir naudojasi susisiekimo priemonėmis (išskyrus taksi).
+     27 straipsnis.
 
-27 straipsnis.
+     Savanorių tarnybos,
+štabo, miestų ir rajonų etatiniams darbuotojams atlyginimas mokamas, pensijos
+ir pašalpos skiriamos tokia pat tvarka ir tokio dydžio, kaip ir tikrąją krašto
+apsaugos tarnybą atliekantiems etatiniams darbuotojams.
 
-Savanorių tarnybos, štabo, miestų ir rajonų etatiniams darbuotojams atlyginimas mokamas, pensijos ir pašalpos skiriamos tokia pat tvarka ir tokio dydžio, kaip ir tikrąją krašto apsaugos tarnybą atliekantiems etatiniams darbuotojams.
+     28 straipsnis.
 
-28 straipsnis.
+     Savanorių gydymo ie
+reabilitacijos išlaidos apmokamos iš krašto apsaugai skirtų lėšų.
 
-Savanorių gydymo ir reabilitacijos išlaidos apmokamos iš krašto apsaugai skirtų lėšų.
+     29 straipsnis.
 
-29 straipsnis.
+     Krašto apsaugos
+departamentas turi teisę savanorį pasiųsti į mokslo įstaigas, kad jis nemokamai
+įsigytų reikiamą specialybę arba pakeltų kvalifikaciją.
 
-Krašto apsaugos departamentas turi teisę savanorį pasiųsti į mokslo įstaigas, kad jis nemokamai įsigytų reikiamą specialybę arba pakeltų kvalifikaciją.
+     30 straipsnis.
 
-30 straipsnis.
-
-Savanoriams, ištarnavusiems daugiau kaip aštuonerius metus ir negavusiems atlyginimo Lietuvos Respublikos Vyriausybės nustatyta tvarka gali būti apmokėta buto statybos vertės dalis ar paskirta paskola gyvenamojo namo (buto) statybai lengvatine tvarka.
+     Savanoriams,
+ištarnavusiems daugiau kaip aštuoneris metus ir negavusiems atlyginimo Lietuvos
+Respublikos Vyriausybės nustatyta tavrka gali būti apmokėta buto statybos
+vertės dalis ar paskirta paskola gyvenamojo namo (buto) statybai lengvatine
+tvarka.
 
 VI. LĖŠOS IR TURTAS
 
-31 straipsnis.
+     31 straipsnis.
 
-1. Savanorių tarnybos lėšas sudaro:
-
-1) iš valstybės biudžeto skirtos lėšos;
-
-2) juridinių, fizinių asmenų savanoriškai perduotos, paaukotos lėšos.
-
-2. Savanorių tarnybos turtas taip pat gali būti įgytas pagal civilinius įstatymus.
+     1. Savanorių tarnybos
+lėšas sudaro:
+     1) iš valstybės
+biudžeto skirtos lėšos;
+     2) juridinių,  fizinių
+asmenų  savanoriškai  perduotos, paaukotos lėšos.
+     2. Savanorių tarnybos
+turtas taip pat gali būti įgytas pagal civilinius įstatymus.
 
 VII. BAIGIAMIEJI NUOSTATAI
 
-32 straipsnis.
+     32 straipsnis.
 
-Savanorių tarnyba likviduojama įstatymų nustatyta tvarka.
+     Savanorių tarnyba
+likviduojama įstatymų nustatyta tvarka.
 
-33 straipsnis.
+     33 straipsnis.
 
-Priėmus Savanoriškosios krašto apsaugos tarnybos statutą, šio įstatymo 18 straipsnio 1 dalis netenka galios.
+     Priėmus
+Savanoriškosios krašto apsaugos tarnybos statutą, šio įstatymo 18 straipsnio 1
+dalis netenka galios.
 
-34 straipsnis.
+     34 straipsnis.
 
-Įstatymas įsigalioja nuo jo priėmimo dienos.
+     Įstatymas įsigalioja
+nuo jo priėmimo dienos.
 
-LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                          V. LANDSBERGIS
-______________
+ Lietuvos Respublikos Aukščiausiosios Tarybos
+Pirmininkas                    V.LANDSBERGIS
+
+Vilnius, 1991 m. sausio 17 d.
+      Nr. I-958
