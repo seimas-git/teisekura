@@ -32,7 +32,11 @@ Straipsnio dalies pakeitimai:
 
 2) prekių (paslaugų) kainas ir tarifus bei jų apskaičiavimo taisykles;
 
-3) administracijos, kurios darbuotojus skiria steigėjas, pareigybes.
+3) administracijos, kurios darbuotojus skiria steigėjas, pareigybes;
+
+4) tantjemoms skiriamas lėšas.
+Papildyta straipsnio punktu:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 3. Valstybės įmonės pavadinime privalomi žodžiai „valstybės įmonė“, o savivaldybės įmonės – „savivaldybės įmonė“ arba atitinkamos šių žodžių santrumpos – „VĮ“, „SĮ“. Įmonės pavadinimas turi atitikti Lietuvos Respublikos Vyriausybės patvirtintų Firmų vardų nuostatų reikalavimus. Ginčus dėl įmonės pavadinimo sprendžia teismas.
 
@@ -140,7 +144,10 @@ III SKIRSNIS
 
 9 straipsnis. Įmonės valdymo organai
 
-Būtinas įmonės valdymo organas yra administracija. Steigėjo sprendimu įmonėje gali būti sudaroma valdyba. Administracijos vadovo sprendimu įmonėje gali būti sudaromos nuolat arba tam tikrą laikotarpį veikiančios specializuotos tarybos, turinčios teisę priimti rekomendacinio pobūdžio nutarimus.
+Būtinas valdymo organas yra administracija. Steigėjo sprendimu įmonėje gali būti sudaroma valdyba.
+
+Straipsnio pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 10 straipsnis. Administracija
 
@@ -152,7 +159,9 @@ Būtinas įmonės valdymo organas yra administracija. Steigėjo sprendimu įmon�
 
 4. Administracijos veiklai vadovauja administracijos vadovas (generalinis direktorius, direktorius).
 
-5. Darbo sutartis su administracijos vadovu, vyriausiuoju finansininku (buhalteriu) ir darbuotojais kitų pareigybių, į kurias skirti darbuotojus steigėjo teisė nustatyta įmonės įstatuose, sudaro steigėjas įmonės vardu Lietuvos Respublikos darbo sutarties įstatymo nustatyta tvarka.
+5. Darbo sutartis su administracijos vadovu, vyriausiuoju finansininku (buhalteriu) ir darbuotojais kitų pareigybių, į kurias skirti darbuotojus steigėjo teisė nustatyta įmonės įstatuose, sudaro steigėjas įmonės vardu Lietuvos Respublikos darbo sutarties įstatymo nustatyta tvarka. Jei įmonė dirba nuostolingai, steigėjas privalo svarstyti, ar administracijos vadovas yra tinkamas toliau eiti pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 6. Administracijos vadovu negali būti skiriamas asmuo, kuriam įstatymų nustatyta tvarka atimta teisė eiti tokias pareigas. Administracijos vadovas negali būti kitos bet kurios rūšies įmonės vadovu, valdybos, stebėtojų tarybos nariu, revizoriumi. Jeigu skiriant jis tokias pareigas eina, tai per vieną mėnesį po paskyrimo privalo iš jų atsistatydinti.
 
@@ -160,7 +169,9 @@ Būtinas įmonės valdymo organas yra administracija. Steigėjo sprendimu įmon�
 
 8. Administracijos vadovas sudaro kolektyvines sutartis, priima į darbą įmonėje darbuotojus ir sudaro su jais darbo sutartis.
 
-9. Administracijos vadovas, vadovaudamasis įmonės įstatais ir darbo reglamentu, turi teisę sudaryti įmonės sandorius. Įmonės įstatuose ir darbo reglamente gali būti nustatytos veiklos sritys, kuriose savarankiškai veikti ir sudaryti įmonės sandorius turi teisę kiti įgalioti administracijos darbuotojai. Administracijos vadovas atstovauja įmonei valstybės valdžios ir valdymo institucijose, teisme, santykiuose su kitais asmenimis.
+9. Administracijos vadovas, vadovaudamasis įmonės įstatais ir darbo reglamentu, turi teisę sudaryti įmonės sandorius. Įmonės įstatuose gali būti nurodytos rūšys sutarčių, kurioms sudaryti administracijos vadovas turi gauti valdybos pritarimą, ir nustatytos veiklos sritys, kuriose sudaryti įmonės sandorius be atskiro administracijos vadovo įgaliojimo turi teisę įstatuose įvardytų pareigybių administracijos darbuotojai. Administracijos vadovas atstovauja įmonei valstybės valdžios ir valdymo institucijose, teisme, santykiuose su kitais asmenimis.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 10. Administracijos vadovo ir kitų administracijos darbuotojų sudaryti sandoriai gali būti pripažinti negaliojančiais Lietuvos Respublikos civilinio kodekso nustatytais atvejais ir tvarka.
 
@@ -168,13 +179,21 @@ Būtinas įmonės valdymo organas yra administracija. Steigėjo sprendimu įmon�
 
 11 straipsnis. Valdyba
 
-1. Valdyba įmonėje sudaroma steigėjo sprendimu. Valdybos narių skaičius, jos pareigos, teisės, atsakomybė ir darbo apmokėjimo tvarka nustatoma įmonės įstatuose.
+1. Valdyba įmonėje sudaroma steigėjo sprendimu. Valdybos narių skaičius, jos pareigos, teisės, atsakomybė nustatoma įmonės įstatuose. Valdybos narių darbui valdyboje apmokėti steigėjo sprendimu gali būti skiriamos tantjemos iš grynojo pelno. Šios tantjemos pervedamos tai valstybės institucijai ar savivaldybei, kuri deleguoja valdininkus į įmonės valdybą. Administracijos vadovo darbas valdyboje taip pat apmokamas iš tantjemų.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
-2. Valdyba yra kolegialus organas, jos veiklai vadovauja pirmininkas. Juo gali būti tik administracijos vadovas. Valdybos darbo tvarką nustato jos priimtas valdybos darbo reglamentas.
+2. Valdyba yra kolegialus organas, jos veiklai vadovauja pirmininkas. Valdybos pirmininku negali būti administracijos vadovas. Valdybos darbo tvarką nustato jos priimtas valdybos darbo reglamentas.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
-3. Valdybos pirmininko teikimu valdybos narius tvirtina ir atšaukia steigėjas. Valdybos nariai skiriami ne ilgesniam kaip 4 metų laikotarpiui. Valdybos nariu gali būti tik tos įmonės darbuotojas arba steigėjo atstovas. Valdyboje gali būti tik vienas steigėjo atstovas. Valdybos nario kadencijų skaičius neribojamas. Įstatuose gali būti nustatyti papildomi reikalavimai valdybos nariams.
+3. Valdybos pirmininką bei narius skiria ir atšaukia steigėjas. Valdybos nariai skiriami ne ilgesniam kaip 4 metų laikotarpiui. Valdybos nariais gali būti tik tos įmonės administracijos vadovas ir valstybės ar savivaldybių valdininkai. Valdybos nario kadencijų skaičius neribojamas. Įstatuose gali būti nustatyti papildomi reikalavimai valdybos nariams.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
-4. Valdybos narys gali atsistatydinti iš valdybos kadencijai nesibaigus, apie tai raštu įspėjęs valdybą ne vėliau kaip prieš 14 kalendorinių dienų.
+4. Valdybos narys gali atsistatydinti iš valdybos kadencijai nesibaigus, apie tai raštu įspėjęs valdybą ir steigėją ne vėliau kaip prieš 14 kalendorinių dienų. Jeigu įmonė dirba nuostolingai, steigėjas privalo svarstyti valdybos narių atšaukimo iš valdybos klausimą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 12 straipsnis. Finansinės veiklos kontrolė
 
@@ -241,7 +260,14 @@ Straipsnio dalies pakeitimai:
 
 16 straipsnis. Įmonės kapitalo mažinimas
 
-1. Valstybės įmonės įstatinis kapitalas gali būti sumažintas Lietuvos Respublikos Vyriausybės nutarimu, o savivaldybės įmonės – savivaldybės tarybos sprendimu. Lėšos, gautos sumažinus valstybės įmonės kapitalą, grąžinamos į valstybės biudžetą, o sumažinus savivaldybės įmonės kapitalą - į savivaldybės biudžetą.
+1. Valstybės įmonės įstatinis kapitalas gali būti sumažintas Lietuvos Respublikos Vyriausybės nutarimu, o savivaldybės įmonės – savivaldybės tarybos sprendimu. Įmonės įstatinis kapitalas, priėmus šioje dalyje nurodytus sprendimus, gali būti mažinamas:
+
+1) pervedant įmonės lėšų dalį, kuri yra nurodyta sprendime sumažinti įstatinį kapitalą, atitinkamai į valstybės arba savivaldybės biudžetą;
+
+2) perduodant įmonės ilgalaikio materialiojo turto dalį, kuri yra nurodyta sprendime sumažinti įstatinį kapitalą, valstybės institucijai arba savivaldybei ar valstybės arba savivaldybės įmonei.
+
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 2. Nutarimas sumažinti įmonės įstatinį kapitalą turi būti viešai paskelbtas 3 kartus ne trumpesniais kaip 30 dienų intervalais arba raštu įteiktas kiekvienam įmonės kreditoriui.
 
@@ -282,7 +308,9 @@ V SKIRSNIS
 
 3) atskaitymams į įmonės pelno rezervą.
 
-3. Likusi pelno dalis steigėjo nustatytu santykiu skiriama įmonės įstatiniam kapitalui didinti ir ne mažiau kaip 25 procentai – kitoms įmonės reikmėms (premijoms, socialinėms ir kultūrinėms priemonėms ir kt. finansuoti bei rezervams sudaryti).
+3. Likusi pelno dalis steigėjo nustatytu santykiu skiriama įmonės įstatiniam kapitalui didinti ir ne mažiau kaip 25 procentai – kitoms reikmėms (premijoms, tantjemoms, socialinėms ir kultūrinėms priemonėms ir kt. finansuoti bei rezervams sudaryti).
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 4. Kol įmonė nesumoka įstatymų nustatytų mokesčių, ji neturi teisės naudoti pelno kitiems tikslams. Premijos įmonės darbuotojams gali būti išmokamos kiekvieną ketvirtį, jeigu gauta pakankamai pelno. Draudžiama iš pelno mokėti premijas darbuotojams, jeigu per nustatytus terminus neatsiskaityta su kreditoriais.
 
@@ -311,11 +339,15 @@ VI SKIRSNIS
 
 4. Reorganizuoti įmonių skaidymo būdu galima:
 
-1) įmonę, kuri baigia veiklą, išdalijant kitoms įmonėms, kurios tęsia veiklą;
+1) įmonės, kuri baigia veiklą, turtą, jos teises ir pareigas perduodant kitoms įmonėms, kurios tęsia veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 2) iš įmonės, kuri baigia veiklą, steigiant naujas įmones;
 
-3) iš įmonės, kuri tęsia veiklą, atskiriant dalis, kurios jungiamos prie kitų įmonių arba iš kurių steigiamos naujos įmonės.
+3) neteko galios nuo 1998-03-18;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 5. Kai keičiama įmonės rūšis, įmonė gali būti reorganizuojama į akcinę bendrovę – akcionuojant įmonės turtą ir įregistruojant akcijas Vertybinių popierių komisijoje.
 
@@ -359,7 +391,9 @@ Straipsnio punkto pakeitimai:
 
 Kartu su reorganizavimo projektu turi būti parengtas kiekvienos po reorganizavimo veiksiančios įmonės bei bendrovės įstatų projektas.
 
-10. Reorganizavimo šio straipsnio trečiojoje ir ketvirtojoje dalyse nurodytais būdais projektą tvirtina reorganizuojamų ir po reorganizavimo veiksiančių įmonių steigėjai. Reorganizavimo šio straipsnio penktojoje dalyje nurodytu būdu projektą valstybės įmonės tvirtina Lietuvos Respublikos Vyriausybė, savivaldybės įmonės – savivaldybės taryba. Reorganizavimo projektą tvirtinančios institucijos turi teisę skirti ekspertus reorganizavimo projekto ekspertizei. Ekspertai turi teisę gauti iš reorganizuojamų įmonių bet kokią su tuo susijusią informaciją.
+10. Reorganizavimo šio straipsnio trečiojoje ir ketvirtojoje dalyse nurodytais būdais projektą tvirtina reorganizuojamų ir po reorganizavimo veiksiančių įmonių steigėjai. Reorganizavimo šio straipsnio penktojoje dalyje nurodytu būdu projektą valstybės įmonės tvirtina Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija, savivaldybės įmonės – savivaldybės taryba. Reorganizavimo projektą tvirtinančios institucijos turi teisę Vyriausybės nustatyta tvarka skirti ekspertus reorganizavimo projekto ekspertizei. Ekspertai turi teisę gauti iš reorganizuojamų įmonių bet kokią su tuo susijusią informaciją.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
 
 11. Patvirtintam reorganizavimo projektui įgyvendinti sudaroma reorganizavimo komisija. Ją sudaro ir pirmininką skiria reorganizuojamų ir po reorganizavimo veiksiančių įmonių ar bendrovių steigėjai bendru nutarimu.
 
@@ -452,3 +486,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 19 ir 21 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-566](../../pakeitimai/1997/VIII-566.md), 1997-12-09, Žin., 1997, Nr. 117-3006 (1997-12-24), i. k. 0971010ISTAVIII-566
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 4 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-648](../../pakeitimai/1998/VIII-648.md), 1998-03-03, Žin., 1998, Nr. 26-671 (1998-03-18), i. k. 0981010ISTAVIII-648
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 3, 9, 10, 11, 16 , 18, 19 straipsnių pakeitimo ir papildymo įstatymas
