@@ -65,4 +65,4 @@ Administraciniai teismai turi būti sudaryti iki 1999 m. gegužės 1 d. Administ
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
