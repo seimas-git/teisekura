@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2002, Nr. 68-2762, i. k. 1021010ISTA00IX-957
+
 LIETUVOS RESPUBLIKOS  VALSTYBĖS APDOVANOJIMŲ  ĮSTATYMAS
 
 2002 m. birželio 18 d. Nr. IX-957
@@ -755,7 +757,9 @@ ORDINO „UŽ NUOPELNUS LIETUVAI“ STATUTAS
 
 37 straipsnis. Ordino „Už nuopelnus Lietuvai“ medalis
 
-1. Ordino „Už nuopelnus Lietuvai“ medaliu apdovanojami asmenys už nuopelnus garsinant Lietuvos vardą kultūros, mokslo, švietimo, verslo, gamybos, sveikatos, socialinės apsaugos, karybos, sporto, ūkio bei kitose srityse, taip pat už humanitarinę pagalbą Lietuvai.
+1. Ordino „Už nuopelnus Lietuvai“ medaliu apdovanojami asmenys už nuopelnus garsinant Lietuvos vardą kultūros, mokslo, švietimo, verslo, gamybos, sveikatos, socialinės apsaugos, karybos, sporto, ūkio bei kitose srityse, už humanitarinę pagalbą Lietuvai, taip pat motinos, pagimdžiusios ir užauginusios bei gerai išauklėjusios 7 ir daugiau vaikų.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1587](../../pakeitimai/2003/IX-1587.md), 2003-05-27, Žin., 2003, Nr. 57-2535 (2003-06-13), i. k. 1031010ISTA0IX-1587
 
 2. Ordino „Už nuopelnus Lietuvai“ medalis – sidabrinis, 36 mm skersmens. Priekinėje medalio pusėje – ordino „Už nuopelnus Lietuvai“ ženklas, kitoje – vainikas, įrašas „Pro Lituania“ ir medalio įsteigimo data „2002“. Medalis tvirtinamas prie Ordino „Už nuopelnus Lietuvai“ 32 mm pločio kaspinėlio.
 
@@ -835,3 +839,10 @@ Pripažinti netekusiais galios:
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1587](../../pakeitimai/2003/IX-1587.md), 2003-05-27, Žin., 2003, Nr. 57-2535 (2003-06-13), i. k. 1031010ISTA0IX-1587
+Lietuvos Respublikos valstybės apdovanojimų įstatymo 37 straipsnio papildymo įstatymas
