@@ -18,11 +18,12 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. VIII-1846](../../pakeitimai/2000/VIII-1846.md), 2000-07-13, Žin., 2000, Nr. 64-1921 (2000-07-31), i. k. 1001010ISTAIII-1846
 
-2. Įmonei iškėlus restruktūrizavimo ar bankroto bylą arba pradėjus bankroto procedūrą ne teismo tvarka, delspinigių skaičiavimas nutraukiamas nuo restruktūrizavimo ar bankroto bylos iškėlimo (kreditorių sprendimo bankroto procedūrą vykdyti ne teismo tvarka) dienos.
+2. Įmonei iškėlus bankroto bylą arba pradėjus bankroto procedūrą ne teismo tvarka, delspinigių skaičiavimas nutraukiamas nuo bankroto bylos iškėlimo (kreditorių sprendimo bankroto procedūrą vykdyti ne teismo tvarka) dienos.
 Papildyta straipsnio dalimi:
 [Nr. VIII-284](../../pakeitimai/1997/VIII-284.md), 1997-06-24, Žin., 1997, Nr. 66-1591 (1997-07-11), i. k. 0971010ISTAVIII-284
 Straipsnio dalies pakeitimai:
 [Nr. IX-221](../../pakeitimai/2001/IX-221.md), 2001-03-20, Žin., 2001, Nr. 31-1015 (2001-04-11), i. k. 1011010ISTA00IX-221
+[Nr. IX-1331](../../pakeitimai/2003/IX-1331.md), 2003-01-28, Žin., 2003, Nr. 17-707 (2003-02-19), i. k. 1031010ISTA0IX-1331
 
 3. Delspinigiai neįskaitomi, kai yra apskaičiuojamas darbuotojo vidutinis darbo užmokestis, jie neapmokestinami fizinių asmenų pajamų mokesčiu, nuo jų nemokamos privalomojo valstybinio socialinio draudimo įmokos.
 Straipsnio dalies numeracijos pakeitimas:
@@ -59,4 +60,9 @@ Lietuvos Respublikos delspinigių nustatymo už išmokų, susijusių su darbo sa
 3.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-221](../../pakeitimai/2001/IX-221.md), 2001-03-20, Žin., 2001, Nr. 31-1015 (2001-04-11), i. k. 1011010ISTA00IX-221
+Lietuvos Respublikos delspinigių nustatymo už išmokų, susijusių su darbo santykiais, pavėluotą mokėjimą įstatymo 2 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1331](../../pakeitimai/2003/IX-1331.md), 2003-01-28, Žin., 2003, Nr. 17-707 (2003-02-19), i. k. 1031010ISTA0IX-1331
 Lietuvos Respublikos delspinigių nustatymo už išmokų, susijusių su darbo santykiais, pavėluotą mokėjimą įstatymo 2 straipsnio pakeitimo įstatymas
