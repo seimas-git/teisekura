@@ -13,6 +13,7 @@ LIETUVIŲ TAUTA
 – puoselėdama Lietuvos žemėje tautinę santarvę,
 – siekdama atviros, teisingos, darnios pilietinės visuomenės ir teisinės valstybės,
 atgimusios Lietuvos valstybės piliečių valia priima ir skelbia šią
+
 KONSTITUCIJĄ
 
 I SKIRSNIS
@@ -1307,6 +1308,6 @@ Referendumu priimtą Lietuvos Respublikos Konstituciją ir Lietuvos Respublikos 
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
-PIRMININKAS                                                                                    VYTAUTAS LANDSBERGIS
+PIRMININKAS                                                                                  VYTAUTAS LANDSBERGIS
 
 Vilnius, 1992 m. lapkričio 6 d.
