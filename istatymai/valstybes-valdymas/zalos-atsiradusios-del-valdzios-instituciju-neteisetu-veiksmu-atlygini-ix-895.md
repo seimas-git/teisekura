@@ -110,4 +110,4 @@ Kol Lietuvos Respublikos valstybės biudžete nėra numatyta lėšų žalai, ats
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
