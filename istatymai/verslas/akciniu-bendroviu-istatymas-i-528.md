@@ -1111,9 +1111,13 @@ Straipsnio dalies pakeitimai:
 
 1) išmokėtos akcininkams laisvos bendrovės lėšos;
 
-2) išlygintas skirtumas tarp bendrovės nuosavų aktyvų ir įstatinio kapitalo dydžio, susidaręs dėl nuostolių arba bendrovių reorganizavimo.
+2) išlygintas skirtumas tarp bendrovės nuosavų aktyvų ir įstatinio kapitalo dydžio, susidaręs dėl nuostolių arba bendrovių reorganizavimo;
 Straipsnio punkto pakeitimai:
 [Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+
+3) perduotas turtas už įsiskolinimus valstybės ar savivaldybių biudžetams.
+Papildyta straipsnio punktu:
+[Nr. I-1160](../../pakeitimai/1995/I-1160.md), 1995-12-28, Žin., 1996, Nr. 1-4 (1996-01-05), i. k. 0951010ISTA00I-1160
 
 3. Įstatinis kapitalas gali būti sumažinamas tik šiais būdais:
 
@@ -1281,3 +1285,8 @@ Dėl Lietuvos Respublikos akcinių bendrovių įstatymo 50 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
 Dėl Lietuvos Respublikos akcinių bendrovių įstatymo pakeitimo ir papildymo
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1160](../../pakeitimai/1995/I-1160.md), 1995-12-28, Žin., 1996, Nr. 1-4 (1996-01-05), i. k. 0951010ISTA00I-1160
+Dėl Lietuvos Respublikos akcinių bendrovių įstatymo 45 straipsnio laikino papildymo
