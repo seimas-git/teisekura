@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1996, Nr. 74-1768, i. k. 0961010ISTA00I-1452
+
 LIETUVOS RESPUBLIKOS METROLOGIJOS ĮSTATYMAS
 
 1996 m. liepos 9 d. Nr. I-1452
@@ -182,7 +184,9 @@ Lietuvos metrologijos sistemą sudaro:
 
 4) akredituotos laboratorijos – laboratorijos, nustatyta tvarka Lietuvos Respublikos Vyriausybės įgaliotos institucijos įteisintos atlikti darbinių matavimo priemonių patikrą ar kalibravimą;
 
-5) Lietuvos metrologijos inspekcija – Lietuvos Respublikos Vyriausybės įgaliotos institucijos padalinys, kuris atlieka valstybinę matavimo priemonių būklės ir naudojimo kontrolę.
+5) Lietuvos metrologijos inspekcija – įstaiga prie Lietuvos Respublikos Vyriausybės įgaliotos ministerijos, atliekanti valstybinę matavimo priemonių būklės ir naudojimo kontrolę.
+Straipsnio punkto pakeitimai:
+[Nr. VIII-1660](../../pakeitimai/2000/VIII-1660.md), 2000-05-02, Žin., 2000, Nr. 42-1188 (2000-05-24), i. k. 1001010ISTAIII-1660
 
 DEVINTASIS SKIRSNIS
 FINANSAVIMAS
@@ -215,3 +219,10 @@ Juridiniai ir fiziniai asmenys, pažeidę šio įstatymo reikalavimus, traukiami
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1660](../../pakeitimai/2000/VIII-1660.md), 2000-05-02, Žin., 2000, Nr. 42-1188 (2000-05-24), i. k. 1001010ISTAIII-1660
+Lietuvos Respublikos metrologijos įstatymo 18 straipsnio pakeitimo įstatymas
