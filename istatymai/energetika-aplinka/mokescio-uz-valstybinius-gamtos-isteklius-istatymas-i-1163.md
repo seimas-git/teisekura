@@ -42,7 +42,9 @@ Straipsnio pakeitimai:
 [Nr. I-1313](../../pakeitimai/1996/I-1313.md), 1996-04-30, Žin., 1996, Nr. 46-1108 (1996-05-17), i. k. 0961010ISTA00I-1313
 
 11 straipsnis. Mokestis už valstybinius gamtos išteklius įskaitomas į gamybos kaštus ir mokamas į valstybės biudžetą.
-Lėšos už ekonomines sankcijas išieškomos iš mokėtojui liekančio pelno į Valstybinį gamtos apsaugos fondą.
+Lėšos už ekonomines sankcijas išieškomos iš mokėtojui liekančio pelno į Valstybės iždo sąskaitą, kurioje kaupiamos Aplinkos apsaugos rėmimo programos lėšos. Išieškotos lėšos naudojamos Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatyme numatytiems tikslams.
+Straipsnio pakeitimai:
+[Nr. VIII-2028](../../pakeitimai/2000/VIII-2028.md), 2000-10-12, Žin., 2000, Nr. 90-2775 (2000-10-27), i. k. 1001010ISTAIII-2028
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
@@ -57,3 +59,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1313](../../pakeitimai/1996/I-1313.md), 1996-04-30, Žin., 1996, Nr. 46-1108 (1996-05-17), i. k. 0961010ISTA00I-1313
 Lietuvos Respublikos mokesčių už valstybinius gamtos išteklius įstatymo 7, 9, 10 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-2028](../../pakeitimai/2000/VIII-2028.md), 2000-10-12, Žin., 2000, Nr. 90-2775 (2000-10-27), i. k. 1001010ISTAIII-2028
+Lietuvos Respublikos mokesčių už valstybinius gamtos išteklius įstatymo 11 straipsnio pakeitimo įstatymas
