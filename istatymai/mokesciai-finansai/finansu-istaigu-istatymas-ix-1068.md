@@ -226,7 +226,11 @@ Straipsnio punkto pakeitimai:
 
 17) su vertybinių popierių emisijomis susijusių paslaugų teikimas;
 
-18) elektroninių pinigų išleidimas ir tvarkymas.
+18) elektroninių pinigų išleidimas ir tvarkymas;
+
+19) investicinių fondų ar investicinių kintamojo kapitalo bendrovių administravimas.
+Papildyta straipsnio punktu:
+[Nr. IX-1720](../../pakeitimai/2003/IX-1720.md), 2003-07-04, Žin., 2003, Nr. 74-3435 (2003-07-25), i. k. 1031010ISTA0IX-1720
 
 2. Licencines finansines paslaugas nustato Lietuvos Respublikos įstatymai.
 
@@ -1172,3 +1176,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo 31 ir 59 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2067](../../pakeitimai/2004/IX-2067.md), 2004-03-23, Žin., 2004, Nr. 54-1828 (2004-04-15), i. k. 1041010ISTA0IX-2067
 Lietuvos Respublikos finansų įstaigų įstatymo 2, 4, 45 straipsnių pakeitimo ir papildymo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1720](../../pakeitimai/2003/IX-1720.md), 2003-07-04, Žin., 2003, Nr. 74-3435 (2003-07-25), i. k. 1031010ISTA0IX-1720
+Lietuvos Respublikos finansų įstaigų įstatymo 3 straipsnio papildymo įstatymas
