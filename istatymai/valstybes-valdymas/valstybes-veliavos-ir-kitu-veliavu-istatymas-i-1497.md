@@ -24,13 +24,10 @@ Vėliava ir jos atvaizdas visada turi atitikti Lietuvos valstybės vėliavos spa
 
 Lietuvos valstybės vėliava iškeliama:
 
-1) prie Lietuvos Respublikos Seimo, Lietuvos Respublikos Vyriausybės, Lietuvos Respublikos krašto apsaugos ministerijos ir savarankiškų karinių dalinių teritorijose, apskričių viršininkų administracijos, savivaldybių tarybų pastatų, taip pat ant Gedimino pilies bokšto Vilniuje - nuolat.
-Prie Lietuvos Respublikos valdžios įstaigų nuolat iškeliama tik Lietuvos valstybės vėliava. Naudoti kitų valstybių vėliavas prie Lietuvos Respublikos valdžios įstaigų, taip pat jų pastatų viduje neleidžiama, išskyrus šio įstatymo 5 straipsnyje nurodytus atvejus;
-Straipsnio punkto pakeitimai:
-[Nr. VIII-208](../../pakeitimai/1997/VIII-208.md), 1997-04-29, Žin., 1997, Nr. 41-991 (1997-05-14), i. k. 0971010ISTAVIII-208
-[Nr. VIII-307](../../pakeitimai/1997/VIII-307.md), 1997-06-26, Žin., 1997, Nr. 65-1538 (1997-07-09), i. k. 0971010ISTAVIII-307
+1) prie Lietuvos Respublikos Seimo, Lietuvos Respublikos Vyriausybės, Lietuvos Respublikos krašto apsaugos ministerijos ir savarankiškų karinių dalinių teritorijose, prie apskričių viršininkų administracijų, savivaldybių tarybų pastatų, taip pat ant Gedimino pilies bokšto Vilniuje – nuolat.
+Prie Lietuvos Respublikos valstybės ir savivaldybių institucijų bei įstaigų nuolat iškeliama tik Lietuvos valstybės vėliava. Naudoti kitų valstybių vėliavas prie Lietuvos Respublikos valstybės ir savivaldybių institucijų bei įstaigų, taip pat jų pastatų viduje neleidžiama, išskyrus šio įstatymo 5 straipsnyje nurodytus atvejus;
 
-2) prie valstybinės valdžios ar valdymo organų, įmonių, įstaigų ir organizacijų pastatų, gyvenamųjų namų – Vasario 16-ąją, o kitomis dienomis – Lietuvos Respublikos Vyriausybei nutarus;
+2) prie valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų pastatų, gyvenamųjų namų – Vasario 16-ąją, o prie valstybės ir savivaldybių institucijų bei įstaigų – ir kitomis dienomis Lietuvos Respublikos Vyriausybės nutarimu;
 
 3) prie Lietuvos Respublikos diplomatinių, prekybinių atstovybių, konsulinių įstaigų pastatų – pagal diplomatinio protokolo reikalavimus;
 
@@ -40,18 +37,19 @@ Straipsnio punkto pakeitimai:
 
 6) laivuose, įplaukusiuose į Lietuvos Respublikos teritorinius vandenis, uostus;
 
-7) prie balsavimo patalpų – Lietuvos Respublikos Seimo narių ir savivaldybių tarybų deputatų rinkimų, referendumo, visuotinės gyventojų apklausos (plebiscito) dienomis;
+7) prie balsavimo patalpų – Lietuvos Respublikos Seimo narių ir savivaldybių tarybų rinkimų, referendumo, visuotinės gyventojų apklausos (plebiscito) dienomis;
 
 8) prie pastatų, kuriuose vyksta savivaldybių tarybų sesijos, – tarybos posėdžių dienomis;
 
 9) sporto arenose – per Lietuvos Respublikos čempionatus ir pirmenybes, tarptautines sporto varžybas, kuriose dalyvauja nacionalinės rinktinės, ir per tarptautinių varžybų nugalėtojų, atstovaujančių Lietuvos Respublikos sporto rinktinėms, apdovanojimo ceremonijas;
 
-10) prie Lietuvos Respublikos krašto apsaugos ministerijos pastatų ir savarankiškų karinių dalinių teritorijose - krašto apsaugos ministro nustatyta tvarka.
-Straipsnio punkto pakeitimai:
-[Nr. VIII-208](../../pakeitimai/1997/VIII-208.md), 1997-04-29, Žin., 1997, Nr. 41-991 (1997-05-14), i. k. 0971010ISTAVIII-208
+10) prie Lietuvos Respublikos krašto apsaugos ministerijos pastatų ir savarankiškų karinių dalinių teritorijose – krašto apsaugos ministro nustatyta tvarka.
+
+Lietuvos Respublikos privatūs asmenys, valstybės ir savivaldybių įmonės bei organizacijos gali savo nuožiūra iškelti Lietuvos valstybės vėliavą.
 
 Straipsnio pakeitimai:
 [Nr. I-1229](../../pakeitimai/1996/I-1229.md), 1996-03-14, Žin., 1996, Nr. 33-806 (1996-04-12), i. k. 0961010ISTA00I-1229
+[Nr. IX-853](../../pakeitimai/2002/IX-853.md), 2002-04-18, Žin., 2002, Nr. 44-1652 (2002-04-30), i. k. 1021010ISTA00IX-853
 
 4 straipsnis
 
@@ -65,13 +63,18 @@ Vasario 16-ąją – Lietuvos valstybės atkūrimo dieną, taip pat vasario 24-�
 Papildyta straipsnio dalimi:
 [Nr. I-397](../../pakeitimai/1994/I-397.md), 1994-02-17, Žin., 1994, Nr. 15-248 (1994-02-25), i. k. 0941010ISTA000I-397
 
-Kitais atvejais užsienio valstybių vėliavos prie Lietuvos Respublikos valdžios įstaigų, taip pat kitų pastatų gali būti iškeliamos tik oficialių vizitų, oficialių ceremonijų ir tarptautinių renginių metu diplomatinio protokolo bei tarptautinių dokumentų nustatyta tvarka.
+Kitais atvejais užsienio valstybių vėliavos prie Lietuvos Respublikos valstybės ir savivaldybių institucijų bei įstaigų, taip pat kitų pastatų gali būti iškeliamos tik oficialių vizitų, oficialių ceremonijų ir tarptautinių renginių metu diplomatinio protokolo bei tarptautinių dokumentų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. I-397](../../pakeitimai/1994/I-397.md), 1994-02-17, Žin., 1994, Nr. 15-248 (1994-02-25), i. k. 0941010ISTA000I-397
+[Nr. IX-853](../../pakeitimai/2002/IX-853.md), 2002-04-18, Žin., 2002, Nr. 44-1652 (2002-04-30), i. k. 1021010ISTA00IX-853
 
 Užsienio valstybių vėliavos gali būti iškeliamos tik prie Lietuvos Respublikoje teisėtai įsteigtų užsienio valstybinių įstaigų, išskyrus šio straipsnio antrojoje dalyje nurodytą atvejį.
 Straipsnio dalies pakeitimai:
 [Nr. I-397](../../pakeitimai/1994/I-397.md), 1994-02-17, Žin., 1994, Nr. 15-248 (1994-02-25), i. k. 0941010ISTA000I-397
+
+Lietuvos Respublikos privatūs asmenys ir užsieniečiai gali savo nuožiūra iškelti užsienio valstybių vėliavas.
+Papildyta straipsnio dalimi:
+[Nr. IX-853](../../pakeitimai/2002/IX-853.md), 2002-04-18, Žin., 2002, Nr. 44-1652 (2002-04-30), i. k. 1021010ISTA00IX-853
 
 6 straipsnis
 
@@ -93,7 +96,10 @@ Jeigu pažymint gedulą valstybės vėliava iškelta ant stiebo, ji nuleidžiama
 
 Lietuvos valstybės vėliava gali būti keliama kitomis švenčių ir atmintinomis dienomis bei viešųjų renginių proga.
 
-Lietuvos piliečiai gali iškelti Lietuvos valstybės vėliavą prie savo namų asmeninių švenčių metu, o Lietuvoje gyvenantys užsienio valstybių piliečiai – valstybės, kurios piliečiais jie yra, vėliavą.
+2 dalis netenka galios 2002-04-30.
+
+Straipsnio pakeitimai:
+[Nr. IX-853](../../pakeitimai/2002/IX-853.md), 2002-04-18, Žin., 2002, Nr. 44-1652 (2002-04-30), i. k. 1021010ISTA00IX-853
 
 9 straipsnis
 
@@ -109,9 +115,12 @@ Lietuvos valstybės vėliavos atvaizdas yra ant oro laivų, įregistruotų Lietu
 
 Lietuvos valstybės vėliavos atvaizdą galima naudoti dekoratyviniais tikslais kaip valstybinį ir tautinį simbolį tokiu būdu, kad nebūtų parodyta nepagarba valstybės vėliavai.
 
-12 straipsnis
+12 straipsnis.
 
-Atsakomybė už šių nuostatų vykdymą iškeliant Lietuvos valstybės vėliavą prie valstybinės valdžios ir valdymo organų, įmonių, įstaigų ir organizacijų pastatų tenka jų administracijos vadovams, o iškeliant vėliavą prie gyvenamųjų namų – jų savininkams arba pareigūnams, kuriems pavesta organizuoti namų eksploatavimą.
+Atsakomybė už šių nuostatų vykdymą iškeliant Lietuvos valstybės vėliavą prie valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų pastatų tenka jų administracijos vadovams, o iškeliant vėliavą prie gyvenamųjų namų – jų savininkams arba asmenims, kuriems pavesta organizuoti namų eksploatavimą.
+
+Straipsnio pakeitimai:
+[Nr. IX-853](../../pakeitimai/2002/IX-853.md), 2002-04-18, Žin., 2002, Nr. 44-1652 (2002-04-30), i. k. 1021010ISTA00IX-853
 
 13 straipsnis
 
@@ -159,3 +168,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-307](../../pakeitimai/1997/VIII-307.md), 1997-06-26, Žin., 1997, Nr. 65-1538 (1997-07-09), i. k. 0971010ISTAVIII-307
 Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-853](../../pakeitimai/2002/IX-853.md), 2002-04-18, Žin., 2002, Nr. 44-1652 (2002-04-30), i. k. 1021010ISTA00IX-853
+Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3, 5, 8 ir 12 straipsnių pakeitimo įstatymas
