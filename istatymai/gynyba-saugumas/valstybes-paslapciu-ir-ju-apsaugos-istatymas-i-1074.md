@@ -104,7 +104,11 @@ Valstybės paslaptį sudarančių žinių apsaugą reglamentuoja šis įstatymas
 
 26) Lietuvos Respublikos topografiniai žemėlapiai (M 1:50 000 ir stambesnių mastelių), kuriuose nurodytos valstybinės reikšmės ir rizikos objektų charakteristikos bei paskirtis, taip pat kita kartografinė medžiaga, kurioje pateikiama šiame sąraše esanti informacija;
 
-27) valstybės sienos tarp Lietuvos Respublikos ir kitų valstybių bei 5 km pasienio zonos topografiniai žemėlapiai (1:10 000 ir stambesnių mastelių).
+27) valstybės sienos tarp Lietuvos Respublikos ir kitų valstybių bei 5 km pasienio zonos topografiniai žemėlapiai (1:10 000 ir stambesnių mastelių);
+
+28) žinios, kurias buvę VSK kadriniai darbuotojai suteikė Valstybės saugumo departamentui pagal Lietuvos Respublikos įstatymo „Dėl SSRS valstybės saugumo komiteto (NKVD, NKGB, MGB, KGB) vertinimo ir šios organizacijos kadrinių darbuotojų dabartinės veiklos“ 3 straipsnio 2 dalį.
+Papildyta straipsnio punktu:
+[Nr. VIII-825](../../pakeitimai/1998/VIII-825.md), 1998-06-30, Žin., 1998, Nr. 65-1872 (1998-07-22), i. k. 0981010ISTAVIII-825
 
 2. Valstybės paslapčių sąrašą keičia Lietuvos Respublikos Seimas savo iniciatyva arba Lietuvos Respublikos Vyriausybės teikimu. Pasiūlymus dėl valstybės paslapčių sąrašo keitimo Vyriausybei gali teikti Valstybės saugumo departamentas arba valstybės paslapčių subjektai, suderinę šiuos siūlymus su Valstybės saugumo departamentu.
 
@@ -257,3 +261,8 @@ Dėl Lietuvos Respublikos valstybės paslapčių ir jų apsaugos įstatymo 5 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-255](../../pakeitimai/1997/VIII-255.md), 1997-06-10, Žin., 1997, Nr. 59-1369 (1997-06-25), i. k. 0971010ISTAVIII-255
 Lietuvos Respublikos valstybės paslapčių ir jų apsaugos įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-825](../../pakeitimai/1998/VIII-825.md), 1998-06-30, Žin., 1998, Nr. 65-1872 (1998-07-22), i. k. 0981010ISTAVIII-825
+Lietuvos Respublikos valstybės paslapčių ir jų apsaugos įstatymo 6 straipsnio papildymo įstatymas
