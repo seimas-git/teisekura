@@ -141,8 +141,8 @@ Visų administracinių ginčų komisijų sprendimus skųsti administraciniams te
 
 3. Savivaldybės, norinčios sudaryti savivaldybių visuomenines administracinių ginčų komisijas, iki 1999 m. gegužės 1 d. patvirtina tokių komisijų sudėtis ir jų pirmininkus.
 
-4. Vyriausybė iki 1999 m. gegužės 1 d. patvirtina Administracinių ginčų komisijų darbo nuostatus.
+4. Vyriausybė iki 1999 m. gegužės 1 d.  patvirtina Administracinių ginčų komisijų darbo nuostatus.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
