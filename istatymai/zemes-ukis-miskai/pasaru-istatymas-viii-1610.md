@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2000, Nr. 34-952, i. k. 1001010ISTAIII-1610
+
 LIETUVOS RESPUBLIKOS PAŠARŲ ĮSTATYMAS
 
 2000 m. balandžio 6 d. Nr. VIII-1610
@@ -70,7 +72,9 @@ BENDROSIOS NUOSTATOS
 
 22. Atitikties sertifikatas – pagal sertifikavimo taisykles išduotas dokumentas, liudijantis, kad reikiamu būdu identifikuotas pašaras atitinka tam tikrą normą.
 
-23. Veterinarijos sertifikatas – Valstybinės veterinarijos tarnybos išduodamas oficialus dokumentas, liudijantis apie gyvūnų užkrečiamų ligų paplitimą (ar nebuvimą) pašarus eksportuojančioje šalyje ar atitinkamoje jos teritorijoje.
+23. Veterinarijos sertifikatas – Valstybinės maisto ir veterinarijos tarnybos išduodamas oficialus dokumentas, liudijantis apie gyvūnų užkrečiamųjų ligų paplitimą (ar nebuvimą) pašarus eksportuojančioje šalyje ar atitinkamoje jos teritorijoje.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1832](../../pakeitimai/2000/VIII-1832.md), 2000-07-11, Žin., 2000, Nr. 61-1834 (2000-07-26), i. k. 1001010ISTAIII-1832
 
 24. Fitosanitarinis sertifikatas – Valstybinės augalų apsaugos tarnybos išduodamas oficialus dokumentas, pažymintis, kad augalų, augalinių produktų fitosanitarinė būklė atitinka juos įvežančios šalies nustatytus reikalavimus.
 
@@ -97,7 +101,7 @@ PAŠARŲ GAMYBOS, LAIKYMO, GABENIMO, NAUDOJIMO, PREKYBOS JAIS TVARKA
 
 3. Pašarai turi būti gaminami pagal veterinarijos ir higienos reikalavimus įrengtose patalpose ir atitikti jiems teisės aktų, standartų, metodikų nustatytus kokybės reikalavimus.
 
-4. Žemės ūkio ministerija kartu su Valstybine veterinarijos tarnyba nustato:
+4. Žemės ūkio ministerija kartu su Valstybine maisto ir veterinarijos tarnyba nustato:
 
 1) privalomuosius pašarų saugos ir ženklinimo reikalavimus;
 
@@ -110,6 +114,9 @@ PAŠARŲ GAMYBOS, LAIKYMO, GABENIMO, NAUDOJIMO, PREKYBOS JAIS TVARKA
 5) kenksmingų (nepageidautinų) medžiagų, produktų, augalinių priemaišų ir pašarų priedų didžiausias leistinas normas gaminamuose pašaruose;
 
 6) pašarų priedų gamybos, vartojimo, prekybos jais tvarką.
+
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1832](../../pakeitimai/2000/VIII-1832.md), 2000-07-11, Žin., 2000, Nr. 61-1834 (2000-07-26), i. k. 1001010ISTAIII-1832
 
 5 straipsnis. Pašarų laikymo sąlygos
 
@@ -136,7 +143,9 @@ PAŠARŲ EKSPORTAS IR IMPORTAS
 
 1. Pašarai eksportuojami ir importuojami vadovaujantis šio įstatymo, Muitinės kodekso, Veterinarijos įstatymo, kitų įstatymų bei teisės aktų nuostatomis, taip pat tarptautinėmis sutartimis. Importuojami ir eksportuojami pašarai privalo turėti atitikties, veterinarijos ir fitosanitarinį sertifikatus.
 
-2. Valstybinė veterinarijos tarnyba turi teisę uždrausti įvežti į Lietuvos Respubliką pašarus, jei jie neatitinka pašarams taikomų privalomųjų reikalavimų.
+2. Valstybinė maisto ir veterinarijos tarnyba turi teisę uždrausti įvežti į Lietuvos Respubliką pašarus, jei jie neatitinka pašarams taikomų privalomųjų reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1832](../../pakeitimai/2000/VIII-1832.md), 2000-07-11, Žin., 2000, Nr. 61-1834 (2000-07-26), i. k. 1001010ISTAIII-1832
 
 3. Importuojamų pašarų priedų ir premiksų registravimo ir atitikties įvertinimo tvarką nustato Žemės ūkio ministerija.
 
@@ -191,3 +200,10 @@ Vyriausybė ar jos įgaliota institucija numato kitų šiam įstatymui įgyvendi
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1832](../../pakeitimai/2000/VIII-1832.md), 2000-07-11, Žin., 2000, Nr. 61-1834 (2000-07-26), i. k. 1001010ISTAIII-1832
+Lietuvos Respublikos pašarų įstatymo 3, 4, 8 straipsnių pakeitimo įstatymas
