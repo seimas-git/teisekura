@@ -1,7 +1,7 @@
-Redagavo: Ramunė Lūžaitė (1997
+Redagavo: Ramunė Lūžaitė (1997.05.13)
 
 Redagavo: Ramunė
-Lūžaitė (1997.05.13)
+Lūžaitė (1998.06.17)
 
 Įstatymas
 paskelbtas: Žin., 1993, Nr.6-120
@@ -12,32 +12,35 @@ tekstas
 Pakeitimai:
 
 1.
-Lietuvos Respublikos
-Seimas, Įstatymas
-Nr.1-318, 93.12.02,
-Žin.,1993, Nr. 68-1277
-DĖL LIETUVOS
-RESPUBLIKOS KONSTITUCINIO TEISMO ĮSTATYMO 17
-STRAIPSNIO PAKEITIMO
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.I-318,
+93.12.02, Žin.,1993, Nr. 68-1277
+DĖL
+LIETUVOS RESPUBLIKOS KONSTITUCINIO TEISMO ĮSTATYMO 17 STRAIPSNIO PAKEITIMO
 
 2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+I-1475, 96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
+LIETUVOS
+RESPUBLIKOS KONSTITUCINIO TEISMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+
+3.
 Lietuvos Respublikos
 Seimas, Įstatymas
-Nr. I-1475,
-96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
+Nr. VIII-765,
+98.06.04, Žin., 1998, Nr.55-1519 (98.06.17)
 LIETUVOS RESPUBLIKOS
-KONSTITUCINIO TEISMO ĮSTATYMO PAKEITIMO
-IR PAPILDYMO
-ĮSTATYMAS
+KONSTITUCINIO TEISMO ĮSTATYMO 26 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 
 *** Pabaiga ***
 
-                      LIETUVOS
-RESPUBLIKOS
+LIETUVOS RESPUBLIKOS
 
 KONSTITUCINIO TEISMO
-
-ĮSTATYMAS
+                            ĮSTATYMAS
 
 I SKYRIUS. KONSTITUCINIO TEISMO STATUSAS
 
@@ -51,8 +54,8 @@ konstitucinį
 teisėtumą, nustatyta tvarka spręsdamas, ar įstatymai
 ir kiti  Seimo
 priimti  aktai neprieštarauja  Konstitucijai, taip
-pat   ar    Respublikos
-Prezidento    bei   Vyriausybės   aktai
+pat   ar
+Respublikos   Prezidento    bei   Vyriausybės   aktai
 neprieštarauja
 Konstitucijai arba įstatymams.
      Konstitucijos
@@ -145,7 +148,7 @@ pakeitimai:
 Nr. I-1475,
 96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
 
-   5 straipsnis. Kandidatai į Konstitucinio Teismo teisėjus
+5 straipsnis. Kandidatai į Konstitucinio Teismo teisėjus
 
      Konstitucinio
 Teismo    teisėju   gali    būti   skiriamas
@@ -182,8 +185,8 @@ garantijos.
 Teismas  yra  finansuojamas  iš  valstybės
 biudžeto
 užtikrinus  jam galimybę nepriklausomai  ir  deramai
-atlikti  konstitucinės
-priežiūros funkcijas.  Išlaidų  sąmatą
+atlikti
+konstitucinės  priežiūros funkcijas.  Išlaidų  sąmatą
 tvirtina
 Konstitucinis Teismas, kuris taip pat  savarankiškai
 disponuoja jam
@@ -215,7 +218,8 @@ pakeitimai:
 Nr. I-1475,
 96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
 
-II SKYRIUS. KONSTITUCINIO TEISMO TEISĖJŲ STATUSAS
+        II
+SKYRIUS. KONSTITUCINIO TEISMO TEISĖJŲ STATUSAS
 
 6 straipsnis. Reikalavimai Konstitucinio Teismo teisėjui
 
@@ -251,8 +255,8 @@ priesaikos tekstas:
 (vardas, pavardė),
      PRISIEKIU būti
 ištikimas Lietuvos Respublikai;
-     PRISIEKIU
-garbingai  ir sąžiningai eiti Konstitucinio Teismo
+     PRISIEKIU garbingai
+ir sąžiningai eiti Konstitucinio Teismo
 teisėjo pareigas;
      PRISIEKIU
 ginti    nepriklausomos    Lietuvos    valstybės
@@ -303,8 +307,8 @@ nustatoma jo asmenybė.
 gyvenamąsias  ar  tarnybines  Konstitucinio  Teismo
 teisėjo patalpas,
 daryti ten arba jo asmeniniame ar tarnybiniame
-automobilyje,  arba
-kitoje  asmeninėje  susisiekimo  priemonėje
+automobilyje,
+arba   kitoje  asmeninėje  susisiekimo  priemonėje
 apžiūrą, kratą
 arba  poėmį,  taip  pat  atlikti  teisėjo  asmens
 apžiūrą ar  kratą,
@@ -377,7 +381,7 @@ pakeitimai:
 Nr. I-1475,
 96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
 
- 10 straipsnis. Konstitucinio Teismo teisėjo įgaliojimų
+10 straipsnis. Konstitucinio Teismo teisėjo įgaliojimų
 
 sustabdymas
 
@@ -411,8 +415,8 @@ nurodytu laiku
 sprendimas nepriimamas, laikoma, kad Konstitucinio
 Teismo teisėjo
 įgaliojimai atstatyti  nuo tos  dienos,  kai  jis
-faktiškai pradeda eiti
-savo pareigas, pareiškimu pranešdamas apie
+faktiškai pradeda
+eiti savo pareigas, pareiškimu pranešdamas apie
 tai Konstitucinio
 Teismo pirmininkui.
 
@@ -442,8 +446,8 @@ Konstitucinio
 Teismo  teisėjo įgaliojimų nutraukimo priima Seimas
 jo Pirmininko
 teikimu.
-     Šio  straipsnio
-4  punkte  nustatytu  atveju  klausimą  dėl
+     Šio
+straipsnio  4  punkte  nustatytu  atveju  klausimą  dėl
 teisėjo įgaliojimų
 nutraukimo Seimas  sprendžia tik  tuomet, kai
 yra  Konstitucinio
@@ -528,8 +532,8 @@ dalyvauti Lietuvos
 Respublikos Seimo,  jo komitetų  ir  komisijų
 posėdžiuose,
 Vyriausybės,  Lietuvos teisėjų  senato, prokuratūros
-bei kitų teisinių
-institucijų posėdžiuose.
+bei kitų teisinių institucijų
+posėdžiuose.
 
 16 straipsnis. Konstitucinio Teismo teisėjų socialinis
 
@@ -587,8 +591,7 @@ pareigos.
 
 III SKYRIUS. PAGRINDINĖS TEISENOS TAISYKLĖS
 
-                     KONSTITUCINIAME
-TEISME
+KONSTITUCINIAME  TEISME
 
 1 SKIRSNIS. BENDROSIOS TAISYKLĖS
 
@@ -609,8 +612,8 @@ Konstitucijos ir jai
 neprieštaraujančių įstatymų.
      Valstybės
 valdžios  ir valdymo  institucijų, Seimo  narių ir
-kitų pareigūnų,
-politinių  partijų,  politinių  ir  visuomeninių
+kitų pareigūnų,  politinių
+partijų,  politinių  ir  visuomeninių
 organizacijų ar
 piliečių kišimasis  į teisėjo  ar  Konstitucinio
 Teismo  veiklą
@@ -635,7 +638,7 @@ veiklą.
 
 Straipsnio
 pakeitimai:
-Nr.1-318, 93.12.02,
+Nr.I-318, 93.12.02,
 Žin.,1993, Nr. 68-1277
 
 18 straipsnis. Konstitucinio Teismo veiklos viešumas
@@ -817,8 +820,8 @@ ištirti.  Konstitucinio  Teismo  pirmininkas  tai
 atlikti paveda
 vienam ar  keliems  teisėjams,  nustatydamas  šio
 darbo terminą.
-     Konstitucinio  Teismo
-pirmininkas  parengiamuosius  darbus
+     Konstitucinio
+Teismo   pirmininkas  parengiamuosius  darbus
 tolygiai paskirsto
 teisėjams.
      Teisėjas,
@@ -877,45 +880,45 @@ svarstyti ir spręsti
 Konstitucinio Teismo tvarkomajam posėdžiui.
 
 26   straipsnis.   Respublikos  Prezidento,   Seimo   ir
-                        Vyriausybės
-aktų galiojimo sustabdymas
 
-     Tais
-atvejais,   kai   Konstitucinis   Teismas   gauna
-Respublikos
-Prezidento teikimą ištirti, ar Vyriausybės  aktas
-atitinka
-Konstituciją,  arba kai jis  gauna  Seimo  nutarimą,
-kuriame  prašoma
-ištirti, ar Lietuvos Respublikos  įstatymas,
-kitas  Seimo
-priimtas aktas atitinka Konstituciją,  ne  vėliau
+Vyriausybės aktų galiojimo sustabdymas
+
+Tais
+atvejais, kai Konstitucinis Teismas gauna Respublikos
+Prezidento
+teikimą  ištirti,  ar  Vyriausybės  aktas  atitinka
+Konstituciją, arba
+kai jis gauna Seimo nutarimą, kuriame prašoma
+ištirti, ar Lietuvos
+Respublikos įstatymas, kitas Seimo priimtas
+aktas atitinka
+Konstituciją, ar Respublikos Prezidento dekretas,
+Vyriausybės aktas
+atitinka  Konstituciją ir įstatymus, ne vėliau
 kaip per 3 dienas
-turi būti atliktas išankstinis tos medžiagos
-tyrimas   ir
-tvarkomajame  Konstitucinio   Teismo   posėdyje
-išspręstas    klausimas,
-ar   priimti   prašymą    nagrinėti
-Konstituciniame
-Teisme.
+turi būti atliktas  išankstinis  tos medžiagos
+tyrimas ir
+tvarkomajame Konstitucinio Teismo posėdyje išspręstas
+klausimas, ar
+priimti prašymą nagrinėti Konstituciniame Teisme.
       Jeigu
-Konstitucinis  Teismas priima  sprendimą  priimti
+Konstitucinis  Teismas  priima  sprendimą  priimti
 nagrinėti prašymą,
-Konstitucinio Teismo pirmininkas  tuoj  pat
+Konstitucinio Teismo  pirmininkas  tuoj  pat
 apie   tai
-oficialiai  paskelbia  “Valstybės  žiniose”   arba
+oficialiai  paskelbia  “Valstybės   žiniose”   arba
 specialiame  Seimo
-leidinyje, arba laikraščiuose per  Lietuvos
+leidinyje, arba  laikraščiuose per  Lietuvos
 telegramų  agentūrą
-(ELTA). Šiame pirmininko  pranešime  turi
+(ELTA).  Šiame  pirmininko  pranešime  turi
 būti nurodytas
-tikslus ginčijamo akto pavadinimas, jo priėmimo
+tikslus  ginčijamo akto  pavadinimas, jo priėmimo
 data ir tai, jog
-pagal Lietuvos Respublikos Konstitucijos  106
-straipsnį   minėto
-akto  galiojimas  sustabdomas   nuo   šio
+pagal  Lietuvos  Respublikos Konstitucijos  106
+straipsnį
+minėto    akto  galiojimas   sustabdomas   nuo   šio
 oficialaus
-paskelbimo dienos iki Konstitucinio Teismo nutarimo
+paskelbimo  dienos iki Konstitucinio Teismo nutarimo
 dėl šios bylos
 paskelbimo.
      Tais atvejais,
@@ -941,6 +944,8 @@ Straipsnio
 pakeitimai:
 Nr. I-1475,
 96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
+Nr. VIII-765,
+98.06.04, Žin., 1998, Nr.55-1519 (98.06.17)
 
 27 straipsnis. Bylos rengimas Konstitucinio Teismo posėdžiui
 
@@ -976,8 +981,8 @@ rašytinius ir daiktinius įrodymus bei kitą reikalingą
 medžiagą;
      5) skiria
 ekspertizes, iškviečia ir apklausia specialistus,
-nesuinteresuotus bylos
-baigtimi;
+nesuinteresuotus
+bylos baigtimi;
      6)  atlieka
 kitus  būtinus   bylai   parengti   teisminiam
 nagrinėjimui
@@ -1022,8 +1027,8 @@ nagrinėti Teismo posėdyje ir paskirti teisėją
 pranešėją;
      2) grąžinti
 bylą papildomai ištirti;
-     3)
-atsisakyti   nagrinėti  bylą   šio  įstatymo  69  ir  80
+     3)  atsisakyti
+nagrinėti  bylą   šio  įstatymo  69  ir  80
 straipsniuose
 nustatyta tvarka.
      Konstitucinio
@@ -1043,8 +1048,8 @@ terminai
 
      Konstitucinis
 Teismas,  gavęs šio  įstatymo nustatyta tvarka
-jam žinybingą  kreipimąsi
--  prašymą ar  paklausimą,  -  turi  ne
+jam žinybingą
+kreipimąsi -  prašymą ar  paklausimą,  -  turi  ne
 vėliau kaip  per 7
 dienas pradėti tyrimą, t.y. pavesti konkrečiam
 Konstitucinio Teismo
@@ -1140,8 +1145,8 @@ Teismą, atstovauja nutartį  priėmęs  teisėjas
 pirmininkas).
      Dalyvaujančių
 byloje   įgaliotais   atstovais    (pagal
-pavedimą)
-Konstituciniame Teisme gali būti advokatai,  mokslo
+pavedimą)  Konstituciniame
+Teisme gali būti advokatai,  mokslo
 laipsnius  turintys
 teisininkai,  taip  pat  teisinio   darbo
 aukščiausiose
@@ -1159,7 +1164,8 @@ atstovauti  gali įpareigoti  ir  kitą  tos  įstaigos
 specialistą,
 išduodamas jam įgaliojimą.
 
-Straipsnio pakeitimai:
+Straipsnio
+pakeitimai:
 Nr. I-1475,
 96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
 
@@ -1321,8 +1327,8 @@ išvados, tai ją
 pasirašo visi ekspertai. Ekspertai, nesutinkantys
 su kitais, surašo
 savo atskirą išvadą.
-     Eksperto
-išvada  Konstituciniam  Teismui  neturi  iš  anksto
+     Eksperto išvada
+Konstituciniam  Teismui  neturi  iš  anksto
 nustatytos galios.
 
 39 straipsnis. Dalyvaujančių byloje asmenų išlaidų
@@ -1438,7 +1444,7 @@ bylos   medžiagos  nuorašai   teisėjams   įteikiami
 pradėjus išankstinį
 medžiagos tyrimą.
 
-2 SKIRSNIS. TEISMINIS NAGRINĖJIMAS
+            2 SKIRSNIS. TEISMINIS NAGRINĖJIMAS
 
 44 straipsnis. Teisminis posėdis
 
@@ -1503,8 +1509,8 @@ visoms bylos
 aplinkybėms visapusiškai,  iki galo  ir objektyviai
 ištirti; šalina  iš
 proceso visa tai, kas nesusiję su nagrinėjamu
-klausimu;  nutraukia
-proceso  dalyvius,  jeigu  jie  kalba  apie
+klausimu;
+nutraukia  proceso  dalyvius,  jeigu  jie  kalba  apie
 klausimus,
 nesusijusius  su nagrinėjama  byla arba   nežinybingus
 Konstituciniam
@@ -1546,8 +1552,8 @@ pagarbą Teismui,  be
 prieštaravimų  klausyti posėdžio  pirmininko
 reikalavimų laikytis
 tvarkos.
-     Nepilnamečiai, jeigu
-jie nėra  liudytojai, į  posėdžių salę
+     Nepilnamečiai,
+jeigu  jie nėra  liudytojai, į  posėdžių salę
 neįleidžiami.
      Teisėjams
 įeinant  į  posėdžių  salę  ir  išeinant  iš  jos,
@@ -1590,7 +1596,8 @@ nagrinėjama.
 Teismo  posėdžio sekretorius praneša, kurie iš
 šauktųjų  asmenų
 yra  atvykę,   kas  žinoma  apie  kitų  asmenų
-neatvykimo priežastis.
+neatvykimo
+priežastis.
      Teismas nustato
 atvykusiųjų asmenybę, patikrina pareigūnų ir
 atstovų
@@ -1664,8 +1671,8 @@ pradėtos   bylos   nagrinėjimą,   Teismas   gali
 apklausti
 atvykusius   liudytojus,  kurie   iš  naujo  paprastai
 nebešaukiami.
-     Atnaujinęs atidėtos
-bylos nagrinėjimą, Teismas nusprendžia,
+     Atnaujinęs
+atidėtos  bylos nagrinėjimą, Teismas nusprendžia,
 ar ją  pradėti
 nagrinėti  iš pradžių  ar nuo  tos teismo  proceso
 vietos, kurioje
@@ -1734,8 +1741,8 @@ jiems   iškeltais
 klausimais,   išdėsto   savo   argumentus.
 Specialistams gali
 būti užduodama klausimų.
-     Kai  išnagrinėti
-visi   įrodymai,   posėdžio   pirmininkas
+     Kai
+išnagrinėti   visi   įrodymai,   posėdžio   pirmininkas
 paklausia
 dalyvaujančių  byloje asmenų,  ar  jie  nori  papildyti
 bylos medžiagą.
@@ -1755,8 +1762,8 @@ Nr. I-1475,
      Teisminiai
 ginčai  susideda iš  dalyvaujančių byloje  asmenų
 kalbų.
-     Teisminiuose ginčuose
-pirmieji pasisako  pareiškėjas ir  jo
+     Teisminiuose
+ginčuose  pirmieji pasisako  pareiškėjas ir  jo
 atstovas, po to -
 suinteresuotas asmuo ir jo atstovas.
      Po to
@@ -1831,8 +1838,8 @@ priemonės;
 ar kitas sprendimas perskaitytas garsiai.
      Protokole
 turi  būti kiek galima tiksliau  ir  išsamiau
-atspindėta Konstitucinio
-Teismo posėdžio eiga ir visos kalbos.
+atspindėta
+Konstitucinio Teismo posėdžio eiga ir visos kalbos.
 Raštu  pateikti  ir
 pasirašyti liudytojų parodymai,  ekspertų
 išvados  ar  kitų
@@ -1876,8 +1883,8 @@ pirmininkas
 vadovauja    teisėjų   pasitarimui,   garantuodamas
 teisėjams galimybę
 laisvai ir nekliudomai pareikšti savo nuomonę,
-siekdamas
-visapusiško   ir  išsamaus   apsvarstymo,  organizuoja
+siekdamas  visapusiško
+ir  išsamaus   apsvarstymo,  organizuoja
 balsavimą,
 sprendimo  fiksavimą ir  surašymą.  Kai    pasitarimas
 baigtas,
@@ -1953,8 +1960,8 @@ sekretorius;
 byloje asmenys ir jų atstovai;
      nagrinėjamas
 klausimas, jo pagrindas;
-     Konstitucijos  ir
-šio  įstatymo  straipsniai,  nustatantys
+     Konstitucijos
+ir   šio  įstatymo  straipsniai,  nustatantys
 Konstitucinio Teismo
 teisę nagrinėti šį klausimą;
      reikalavimas,
@@ -1992,8 +1999,8 @@ Teisme
 nutarimą,  Konstitucinis Teismas  grįžta į  posėdžių
 salę ir posėdžio
 pirmininkas  paskelbia Teismo nutarimą.
-     Visi  esantieji
-posėdžių  salėje,  išskyrus  Konstitucinio
+     Visi
+esantieji   posėdžių  salėje,  išskyrus  Konstitucinio
 Teismo teisėjus,
 nutarimą išklauso stovėdami.
      Priėmus
@@ -2082,8 +2089,8 @@ turinio.
 
 Straipsnio
 pakeitimai:
-Nr. I-1475,
-96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
+Nr. I-1475, 96.07.11,
+Žin., 1996, Nr.73-1749 (96.07.31)
 
 62 straipsnis. Konstitucinio Teismo nutarimo peržiūrėjimas
 
@@ -2102,8 +2109,8 @@ buvo priimtas.
 Konstitucinis  Teismas  priima  sprendimą  ir
 pradeda bylą
 nagrinėti iš naujo.
-     Konstitucinio
-Teismo  sprendimas dėl savo nutarimo aiškinimo
+     Konstitucinio Teismo
+sprendimas dėl savo nutarimo aiškinimo
 gali  būti
 peržiūrėtas  ir   tuo  atveju,  kai  nutarimas  buvo
 išaiškintas ne pagal
@@ -2113,7 +2120,7 @@ IV SKYRIUS. PRAŠYMŲ IŠTIRTI TEISĖS AKTŲ ATITIKIMĄ
 
 KONSTITUCIJAI TEISENA
 
- 63 straipsnis. Bylų dėl teisės aktų atitikimo
+63 straipsnis. Bylų dėl teisės aktų atitikimo
 
 Konstitucijai žinybingumas Konstituciniam Teismui
 
@@ -2141,8 +2148,8 @@ Konstitucijai nagrinėjimo pagrindai ir vada
 
      Bylos dėl
 teisės akto  atitikimo Konstitucijai  nagrinėjimo
-Konstituciniame Teisme
-pagrindas yra teisiškai motyvuota abejonė,
+Konstituciniame
+Teisme pagrindas yra teisiškai motyvuota abejonė,
 kad visas aktas ar
 jo dalis prieštarauja Konstitucijai pagal:
      1) normų
@@ -2152,7 +2159,8 @@ apimtį;
      3) formą;
      4)
 Konstitucijoje nustatytą priėmimo, pasirašymo, paskelbimo
-ar įsigaliojimo tvarką.
+ar įsigaliojimo
+tvarką.
      Vada nagrinėti
 bylą dėl teisės akto atitikimo Konstitucijai
 yra šio  įstatymo
@@ -2161,8 +2169,8 @@ padavimas
 Konstituciniam Teismui.
 
 65 straipsnis. Prašymo ištirti teisės akto atitikimą
-
-Konstitucijai padavimas Konstituciniam
+                    Konstitucijai
+padavimas Konstituciniam
 
 Teismui
 
@@ -2183,7 +2191,7 @@ Vyriausybės akto  - ne  mažesnė kaip  1/5 visų Seimo
 narių grupė, teismai
 ir Respublikos Prezidentas.
 
-   66 straipsnis. Prašymo ištirti teisės akto atitikimą
+66 straipsnis. Prašymo ištirti teisės akto atitikimą
 
 Konstitucijai turinys
 
@@ -2221,8 +2229,8 @@ Konstitucijai  ir
 tos  pozicijos   juridinis   pagrindimas   su
 nuorodomis į
 įstatymus;
-     9)
-suformuluotas prašymas Konstituciniam Teismui;
+     9) suformuluotas
+prašymas Konstituciniam Teismui;
      10) pridedamų
 dokumentų sąrašas.
      Prašymą
@@ -2264,8 +2272,8 @@ patvirtinti.
 šio  straipsnio  trečiojoje  dalyje  nurodyti
 priedai pateikiami
 Konstituciniam Teismui  su  nuorašais  po  30
-egzempliorių.
-Konstitucinio  Teismo  pirmininkas  prireikus  gali
+egzempliorių. Konstitucinio
+Teismo  pirmininkas  prireikus  gali
 įpareigoti
 pareiškėją  pateikti ir  kitų priedų nuorašus - iki 30
 egzempliorių
@@ -2274,8 +2282,8 @@ kiekvieno iš jų.
 67 straipsnis. Lietuvos Aukščiausiojo Teismo, Lietuvos
 
 apeliacinio teismo, apygardų ir
-                    apylinkių
-teismų prašymų Konstituciniam
+
+apylinkių teismų prašymų Konstituciniam
 
 Teismui turinys
 
@@ -2301,8 +2309,8 @@ Nutartyje turi būti nurodyta:
 priėmimo laikas ir vieta;
      2) nutartį
 priėmusio teismo pavadinimas ir adresas;
-     3) nutartį  priėmusio
-teismo  sudėtis, dalyvaujantys  byloje
+     3) nutartį
+priėmusio teismo  sudėtis, dalyvaujantys  byloje
 asmenys;
      4) trumpa
 bylos esmė  ir kokiais  įstatymais  dalyvaujantys
@@ -2352,8 +2360,8 @@ nagrinėti prašymą ištirti teisės akto
 
 atitikimą Konstitucijai
 
-     Konstitucinis
-Teismas  savo  sprendimu  atsisako  nagrinėti
+     Konstitucinis  Teismas
+savo  sprendimu  atsisako  nagrinėti
 prašymą ištirti
 teisės akto atitikimą Konstitucijai, jeigu:
      1) prašymas
@@ -2409,8 +2417,8 @@ Konstitucijai sugrąžinimas pareiškėjui
 Teismo   pirmininkas  savo   iniciatyva  arba
 teisėjo siūlymu
 grąžina pareiškėjui prašymą, jeigu     prašymas
-arba jo  priedai
-neatitinka  šio įstatymo  66 ir 67 straipsniuose
+arba jo  priedai neatitinka
+šio įstatymo  66 ir 67 straipsniuose
 nustatytų
 reikalavimų.
      Prašymo
@@ -2438,8 +2446,8 @@ ar įstatymams.
 pirmosios dalies  2 punkte  numatytu  atveju
 nurodoma, kuriems
 konkretiems Konstitucijos  straipsniams ar  jų
-nuostatoms  arba
-kokiems  konkretiems  įstatymams  teisės  aktas
+nuostatoms  arba  kokiems
+konkretiems  įstatymams  teisės  aktas
 prieštarauja.
      Tais
 atvejais,   kai  teisės  akto  dalis  buvo  pripažinta
@@ -2749,8 +2757,7 @@ neskundžiama.
 VI SKYRIUS. BAIGIAMIEJI NUOSTATAI
 
 84 straipsnis. Konstitucinio Teismo sprendimų
-
-paskelbimas
+                    paskelbimas
 
      Konstitucinio
 Teismo nutarimai, išvados, o prireikus  ir
@@ -2769,8 +2776,7 @@ Teismo  nutarimai įsigalioja  tą dieną,  kurią
 jie pirmiausiai buvo
 paskelbti viename iš minėtų leidinių.
 
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 Nr. I-1475,
 96.07.11, Žin., 1996, Nr.73-1749 (96.07.31)
 
@@ -2792,8 +2798,8 @@ Nr. I-1475,
 
      Konstitucinis
 Teismas   turi   pagalbinį   aparatą,   kurio
-struktūrą ir nuostatus
-tvirtina Konstitucinis Teismas.
+struktūrą ir
+nuostatus tvirtina Konstitucinis Teismas.
 
 87 straipsnis. Konstitucinio Teismo apsauga
 
@@ -2842,8 +2848,8 @@ Respublikos Konstitucinis Teismas".
 
 90 straipsnis. Konstitucinio Teismo buveinė
 
-     Nuolatinė
-Konstitucinio Teismo buveinė yra Vilniaus miestas.
+     Nuolatinė Konstitucinio
+Teismo buveinė yra Vilniaus miestas.
      Konstitucinio
 Teismo   posėdžiai  vyksta   jo   nuolatinėje
 būstinėje.
