@@ -223,4 +223,4 @@ Sveikatos apsaugos ministerija per tris mėnesius nuo Narkotinių ir psichotropi
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
