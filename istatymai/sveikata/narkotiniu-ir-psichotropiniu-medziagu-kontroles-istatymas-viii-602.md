@@ -61,7 +61,10 @@ SU MEDŽIAGOMIS, ĮTRAUKTOMIS Į I SĄRAŠĄ, SUSIJUSIOS VEIKLOS REIKALAVIMAI
 
 7 straipsnis. Draudžiami augalai
 
-Lietuvos Respublikos teritorijoje draudžiama auginti opijines ir aliejines aguonas, kanapes bei kokamedžius.
+Lietuvos Respublikos teritorijoje draudžiama auginti opijines aguonas, kanapes bei kokamedžius.
+
+Straipsnio pakeitimai:
+[Nr. IX-1249](../../pakeitimai/2002/IX-1249.md), 2002-12-10, Žin., 2002, Nr. 123-5536 (2002-12-24), i. k. 1021010ISTA0IX-1249
 
 8 straipsnis. Į I sąrašą įtrauktų medžiagų teisėta apyvarta
 
@@ -236,4 +239,9 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1796](../../pakeitimai/2000/VIII-1796.md), 2000-07-04, Žin., 2000, Nr. 61-1807 (2000-07-26), i. k. 1001010ISTAIII-1796
+Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo 7 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1249](../../pakeitimai/2002/IX-1249.md), 2002-12-10, Žin., 2002, Nr. 123-5536 (2002-12-24), i. k. 1021010ISTA0IX-1249
 Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo 7 straipsnio pakeitimo įstatymas
