@@ -245,7 +245,8 @@ organizuoja ir įgyvendina regionines kaimo plėtros programas;
 5)
 (neteko galios);
 6) organizuoja
-valstybinės melioracijos ir hidrotechnikos įrenginių priežiūros vykdymą;
+melioracijos darbų ir melioracijos statinių naudojimo valstybinės priežiūros
+atlikimą;
 7) (neteko galios);
 8) parduoda ar kitaip perleidžia
 privačion nuosavybėn valstybinę žemę, išskyrus privatizuojamiems nekilnojamojo
@@ -269,6 +270,7 @@ Nr. VIII-2055, 2000 10 17, Žin., 2000, Nr.
 [Nr. IX-619](../../pakeitimai/2001/IX-619.md), 2001-11-27, Žin., 2001, Nr. 104-3702 (2001-12-12)
 [Nr. IX-681](../../pakeitimai/2001/IX-681.md), 2001-12-21, Žin., 2001, Nr. 112-4088 (2001-12-30)
 [Nr. IX-1511](../../pakeitimai/2003/IX-1511.md), 2003-04-17, Žin., 2003, Nr. 42-1915 (2003-05-01)
+[Nr. IX-2290](../../pakeitimai/2004/IX-2290.md), 2004-06-22, Žin., 2004, Nr. 103-3754 (2004-07-01)
 
 11 straipsnis. Apskrities viršininko
 įgaliojimai gamtos išteklių naudojimo ir aplinkos apsaugos klausimais
@@ -316,9 +318,9 @@ teritorijoje;
 6) organizuoja
 stichinių nelaimių, avarijų padarinių likvidavimą, paieškos ir gelbėjimo
 darbus;
-7) steigia, reorganizuoja,
-likviduoja valstybės įmones, valdo apskričių viršininkams perduotų įmonių
-valstybei priklausančias akcijas;
+7) steigia,
+reorganizuoja, likviduoja valstybės įmones, valdo apskričių viršininkams
+perduotų įmonių valstybei priklausančias akcijas;
 8) Vyriausybės
 įgaliotos institucijos nustatyta tvarka atstovauja valstybei akcinėse
 bendrovėse ar uždarosiose akcinėse bendrovėse, kuriose valstybei priklausančių
@@ -468,7 +470,8 @@ Nr. VIII-2055, 2000 10 17, Žin., 2000, Nr.
 Apskrities viršininkas inicijuoja regiono plėtros
 tarybos sudarymą. Regiono plėtros tarybos sudarymo tvarką bei funkcijas nustato
 Regioninės plėtros įstatymas.
-Straipsnio žymėjimas pakeistas:
+Straipsnio žymėjimas
+pakeistas:
 Nr. VIII-33,
 96.12.12, Žin., 1996, Nr.126-2938 (96.12.31)
 Straipsnio pakeitimai:
@@ -492,8 +495,7 @@ viršininko administracija yra juridinis asmuo, turi antspaudą su Lietuvos
 valstybės herbu ir apskrities pavadinimu.
 Apskrities viršininko administracijos struktūrą ir jos
 nuostatus tvirtina apskrities viršininkas pagal Vyriausybės patvirtintus
-apskrities viršininko administracijos tipinę struktūrą ir jos tipinius
-nuostatus.
+apskrities viršininko administracijos tipinę struktūrą ir jos tipinius nuostatus.
 Straipsnio žymėjimas
 pakeistas:
 Nr. VIII-33,
@@ -523,8 +525,7 @@ taryba išsirenka pirmininką ir patvirtina savo nuostatus;
 vykdo kitus Lietuvos Respublikos įstatymų, Vyriausybės ir Ministro Pirmininko
 jam suteiktus įgaliojimus.
             Kai
-apskrities viršininko nėra, jo pareigas eina apskrities viršininko
-pavaduotojas.
+apskrities viršininko nėra, jo pareigas eina apskrities viršininko pavaduotojas.
 Straipsnio žymėjimas
 pakeistas:
 Nr. VIII-33,
@@ -557,8 +558,7 @@ Nr. VIII-2055, 2000 10 17, Žin., 2000, Nr.
 
             21
 straipsnis. Neteko galios.
-Straipsnio žymėjimas
-pakeistas:
+Straipsnio žymėjimas pakeistas:
 Nr. VIII-33,
 96.12.12, Žin., 1996, Nr.126-2938 (96.12.31)
 Straipsnio pakeitimai:
@@ -682,10 +682,10 @@ ir IX-135 neteko galios nuo 2001 m. rugpjūčio 1 d.:
 Lietuvos Respublikos Seimas,
 Įstatymas
 [Nr. IX-471](../../pakeitimai/2001/IX-471.md), 2001-07-12, Žin., 2001, Nr. 66-2412 (2001-08-01)
-APSKRITIES VALDYMO ĮSTATYMO 9
-STRAIPSNIO PAKEITIMO ĮSTATYMO IR APSKRITIES VALDYMO ĮSTATYMO 9 STRAIPSNIO
-PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMO PRIPAŽINIMO NETEKUSIAIS
-GALIOS ĮSTATYMAS
+APSKRITIES VALDYMO ĮSTATYMO 9 STRAIPSNIO
+PAKEITIMO ĮSTATYMO IR APSKRITIES VALDYMO ĮSTATYMO 9 STRAIPSNIO PAKEITIMO
+ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMO PRIPAŽINIMO NETEKUSIAIS GALIOS
+ĮSTATYMAS
 
 13.
 Lietuvos Respublikos Seimas, Įstatymas
@@ -748,10 +748,17 @@ VALDYMO ĮSTATYMO 9 STRAIPSNIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šis
 Įstatymas įsigalioja nuo 2005 m. sausio 1 d.
 
+20.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-2290](../../pakeitimai/2004/IX-2290.md), 2004-06-22, Žin., 2004, Nr. 103-3754 (2004-07-01)
+APSKRITIES
+VALDYMO ĮSTATYMO 10 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2004-05-14)
+Aušra Bodin (2004-07-01)
 
-autrap@lrs.lt
+aubodi@lrs.lt
