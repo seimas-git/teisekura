@@ -205,7 +205,7 @@ Turtą vertinanti įmonė, išskyrus Vyriausybės arba miestų (rajonų) valdyb�
 
 17 straipsnis.       Dokumentų, patvirtinančių teisę vertinti turtą, išdavimas, jų galiojimo sustabdymas ir (ar) panaikinimas
 
-Dokumentai, patvirtinantys teisę verstis turto vertinimo veikla, yra:
+Dokumentai, patvirtinantys teisę verstis  turto vertinimo veikla, yra:
 
 1) turto vertintojo kvalifikacijos pažymėjimas, kuris išduodamas, jo galiojimas sustabdomas arba panaikinamas Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka;
 
@@ -370,4 +370,4 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
