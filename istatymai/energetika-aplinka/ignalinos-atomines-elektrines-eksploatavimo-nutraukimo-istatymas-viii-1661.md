@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2000, Nr. 42-1189, i. k. 1001010ISTAIII-1661
+
 LIETUVOS RESPUBLIKOS
 VALSTYBĖS ĮMONĖS IGNALINOS ATOMINĖS ELEKTRINĖS PIRMOJO BLOKO EKSPLOATAVIMO NUTRAUKIMO
 ĮSTATYMAS
@@ -7,7 +9,9 @@ Vilnius
 
 PREAMBULĖ
 
-Ignalinos atominė elektrinė buvo statyta didelės dalies Rytų Europos šalių energetikos problemoms spręsti, todėl šios elektrinės uždarymas yra ne tik Lietuvos, bet ir tarptautinė problema. Įstatymas priimamas remiantis Nacionaline energetikos strategija.
+Ignalinos atominės elektrinės uždarymas yra ne tik Lietuvos, bet ir tarptautinė problema. Įstatymas priimamas remiantis Nacionaline energetikos strategija.
+Skirsnio pakeitimai:
+[Nr. VIII-1747](../../pakeitimai/2000/VIII-1747.md), 2000-06-22, Žin., 2000, Nr. 53-1523 (2000-06-30), i. k. 1001010ISTAIII-1747
 
 PIRMASIS SKIRSNIS
 BENDROSIOS NUOSTATOS
@@ -86,3 +90,10 @@ Už tinkamą ir saugų Ignalinos AE pirmojo bloko eksploatavimą, jo priežiūr�
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1747](../../pakeitimai/2000/VIII-1747.md), 2000-06-22, Žin., 2000, Nr. 53-1523 (2000-06-30), i. k. 1001010ISTAIII-1747
+Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės pirmojo bloko eksploatavimo nutraukimo įstatymo preambulės pakeitimo įstatymas
