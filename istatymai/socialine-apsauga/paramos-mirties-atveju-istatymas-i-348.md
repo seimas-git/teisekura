@@ -24,9 +24,12 @@ Miestų (rajonų) valdybos gali skirti dvigubo dydžio pašalpą ir mirus kitiem
 
 3 straipsnis. Pašalpos mokėjimo tvarka
 
-Pašalpa mokama iš savivaldybių biudžetų nuo 1994 m. sausio 1 dienos. Ji turi būti išmokėta ne vėliau kaip per 24 valandas po kreipimosi.
+Pašalpa mokama iš tikslinių lėšų, numatytų savivaldybių biudžetams skaičiuojant jų finansinius rodiklius. Ji turi būti išmokėta besikreipiančiajam ne vėliau kaip per 24 valandas po kreipimosi.
 
-Laidojantis asmuo dėl pašalpos gavimo turi kreiptis ne vėliau kaip per tris mėnesius.
+Laidojantis asmuo dėl pašalpos gavimo turi kreiptis į savivaldybę pagal mirusio asmens buvusią gyvenamąją vietą arba laidojančio asmens gyvenamąją vietą ne vėliau kaip per tris mėnesius nuo šios teisės atsiradimo dienos.
+
+Straipsnio pakeitimai:
+[Nr. VIII-986](../../pakeitimai/1998/VIII-986.md), 1998-12-21, Žin., 1998, Nr. 115-3241 (1998-12-31), i. k. 0981010ISTAVIII-986
 
 4 straipsnis. Baigiamoji nuostata
 
@@ -42,3 +45,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-473](../../pakeitimai/1997/VIII-473.md), 1997-10-21, Žin., 1997, Nr. 98-2484 (1997-10-30), i. k. 0971010ISTAVIII-473
 Lietuvos Respublikos įstatymo "Dėl paramos mirties atveju" 2 straipsnio papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-986](../../pakeitimai/1998/VIII-986.md), 1998-12-21, Žin., 1998, Nr. 115-3241 (1998-12-31), i. k. 0981010ISTAVIII-986
+Lietuvos Respublikos įstatymo "Dėl paramos mirties atveju" 3 straipsnio pakeitimo įstatymas
