@@ -21,7 +21,9 @@ Vilnius
 
 2. Skundams (prašymams) dėl priimtų individualių administracinių aktų ar valstybės arba savivaldybės tarnautojų veiksmų (neveikimo) viešojo administravimo srityje ikiteismine tvarka nagrinėti steigiamos apskričių administracinių ginčų komisijos ir Vyriausioji administracinių ginčų komisija.
 
-3. Išskyrus išimtis, kurias nustato Administracinių bylų teisenos įstatymas arba kiti įstatymai, apskričių administracinių ginčų komisijos sprendžia ginčus, kurie priskirti apygardų administracinių teismų kompetencijai, o Vyriausioji administracinių ginčų komisija - ginčus, kurie priskirti Aukštesniojo administracinio teismo kompetencijai.
+3. Išskyrus išimtis, kurias nustato Administracinių bylų teisenos įstatymas arba kiti įstatymai, apskričių administracinių ginčų komisijos sprendžia ginčus, kurie priskirti apygardų administracinių teismų kompetencijai, o Vyriausioji administracinių ginčų komisija – ginčus, kurie priskirti Vilniaus apygardos administracinio teismo papildomai kompetencijai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1930](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2569 (2000-10-11), i. k. 1001010ISTAIII-1930
 
 3 straipsnis. Savivaldybės ir apskrities administracinių ginčų komisijos sudarymas
 
@@ -56,11 +58,14 @@ Straipsnio pakeitimai:
 
 2. Apskrities administracinių ginčų komisija nagrinėja skundus (prašymus) dėl teritorinių valstybinio administravimo subjektų, t.y. dėl apskrityje esančių valstybės institucijų, įstaigų, tarnybų bei jų tarnautojų, taip pat apskrities teritorijoje esančių savivaldybių institucijų, įstaigų, tarnybų bei jų tarnautojų priimtų individualių administracinių aktų ir veiksmų teisėtumo, taip pat dėl šių subjektų atsisakymo ar vilkinimo atlikti jų kompetencijai priskirtus veiksmus teisėtumo ir pagrįstumo.
 
-3. Komisijos nesprendžia:
+3. Savivaldybės ir apskrities administracinių ginčų komisijos nesprendžia:
 
-1) Administracinių bylų teisenos įstatymo 5 straipsnyje ir 6 straipsnio 2 dalyje nurodytų ginčų (bylų);
+1) Administracinių bylų teisenos įstatymo 16 straipsnyje, 18 straipsnio 2 ir 3 dalyse, 19 straipsnyje ir 20 straipsnio 1 dalyje nurodytų ginčų (bylų), taip pat mokesčių bylų;
 
 2) administracinių ginčų, kuriems nagrinėti įstatymai numato kitokią tvarką.
+
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1930](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2569 (2000-10-11), i. k. 1001010ISTAIII-1930
 
 6 straipsnis. Savivaldybės ir apskrities administracinių ginčų komisijos darbo tvarka
 
@@ -90,11 +95,14 @@ Straipsnio dalies pakeitimai:
 
 2. Vyriausioji administracinių ginčų komisija taip pat sprendžia ginčus dėl Lietuvos Respublikos antidempingo įstatymo pažeidimų.
 
-3. Komisija nesprendžia:
+3. Vyriausioji administracinių ginčų komisija nesprendžia:
 
-1) Administracinių bylų teisenos įstatymo 5 straipsnyje ir 7 straipsnio 2 dalyje nurodytų ginčų (bylų);
+1) Administracinių bylų teisenos įstatymo 16 straipsnyje, 18 straipsnyje, 19 straipsnio 2 ir 3 dalyse ir 20 straipsnio 1 dalyje nurodytų ginčų (bylų), taip pat mokesčių bylų;
 
 2) administracinių ginčų, kuriems nagrinėti įstatymai numato kitokią tvarką.
+
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1930](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2569 (2000-10-11), i. k. 1001010ISTAIII-1930
 
 10 straipsnis. Vyriausiosios administracinių ginčų komisijos darbo tvarka
 
@@ -116,7 +124,12 @@ Su skundu (prašymu) į atitinkamą administracinių ginčų komisiją jos kompe
 
 13 straipsnis. Administracinių ginčų nagrinėjimo terminai
 
-Administracinių ginčų komisijai paduoti skundai (prašymai) turi būti išnagrinėti ir sprendimai dėl jų priimti ne vėliau kaip per 14 dienų nuo jų gavimo.
+1. Administracinių ginčų komisijai paduoti skundai (prašymai) turi būti išnagrinėti ir sprendimai dėl jų priimti ne vėliau kaip per 14 dienų nuo jų gavimo.
+
+2. Prireikus motyvuotu komisijos sprendimu bendras skundo nagrinėjimo terminas gali būti pratęstas dar 14 dienų.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1930](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2569 (2000-10-11), i. k. 1001010ISTAIII-1930
 
 14 straipsnis. Administracinių ginčų komisijos sprendimas
 
@@ -140,11 +153,16 @@ Administracinių ginčų komisija, nagrinėdama skundus (prašymus), nei turtin�
 
 1. Savivaldybės ir apskrities administracinių ginčų komisijų sprendimas per 20 dienų nuo jo gavimo dienos gali būti apskųstas atitinkamos apygardos administraciniam teismui.
 
-2. Vyriausiosios administracinių ginčų komisijos sprendimas per 20 dienų nuo jo gavimo dienos gali būti apskųstas Aukštesniajam administraciniam teismui.
+2. Vyriausiosios administracinių ginčų komisijos sprendimas per 20 dienų nuo jo gavimo dienos gali būti apskųstas Vilniaus apygardos administraciniam teismui.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1930](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2569 (2000-10-11), i. k. 1001010ISTAIII-1930
 
-19 straipsnis. Asmenys, turintys teisę skųsti administracinių ginčų komisijų sprendimus
+19 straipsnis. Subjektai, turintys teisę skųsti administracinių ginčų komisijų sprendimus
 
-Visų administracinių ginčų komisijų sprendimus skųsti administraciniams teismams turi teisę tik asmenys ir kiti subjektai, kurių teisės viešojo administravimo srityje buvo pažeistos.
+Ginčo šalis, nesutinkanti su administracinių ginčų komisijos sprendimu, turi teisę skųsti tą sprendimą atitinkamam apygardos administraciniam teismui.
+
+Straipsnio pakeitimai:
+[Nr. VIII-1930](../../pakeitimai/2000/VIII-1930.md), 2000-09-19, Žin., 2000, Nr. 85-2569 (2000-10-11), i. k. 1001010ISTAIII-1930
 
 20 straipsnis. Įstatymo įsigaliojimas
 
