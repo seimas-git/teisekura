@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1999, Nr. 50-1600; Žin. 1999, Nr.68-0; Žin. 2011, Nr.91-4318, i. k. 0991010ISTAIII-1190
+
 LIETUVOS RESPUBLIKOS
 RADIOAKTYVIŲJŲ ATLIEKŲ TVARKYMO
 Į S T A T Y M A S
@@ -32,9 +34,13 @@ BENDROSIOS NUOSTATOS
 
 9. Galutinis radioaktyviųjų atliekų apdorojimas – operacijos, atliekamos gaminant radioaktyviųjų atliekų pakuotes, kurias galima vežti, saugoti ir (arba) laidoti. Galutinio apdorojimo metu atliekos gali būti sukietinamos, dedamos į atliekų konteinerius ir prireikus papildomai supakuojamos.
 
-10. Licenciaras – valstybės valdymo institucija, išduodanti licencijas.
+10. Licenciaras – valstybės institucija, išduodanti licencijas.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2004](../../pakeitimai/2004/IX-2004.md), 2004-02-05, Žin., 2004, Nr. 28-875 (2004-02-21), i. k. 1041010ISTA0IX-2004
 
-11. Licencija – valstybės valdymo institucijos išduotas oficialus dokumentas, kuris suteikia teisę laikantis nustatytų sąlygų ir reikalavimų verstis tam tikra radioaktyviųjų atliekų tvarkymo veikla.
+11. Licencija – valstybės institucijos išduotas oficialus dokumentas, kuris suteikia teisę laikantis nustatytų sąlygų ir reikalavimų verstis tam tikra radioaktyviųjų atliekų tvarkymo veikla.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2004](../../pakeitimai/2004/IX-2004.md), 2004-02-05, Žin., 2004, Nr. 28-875 (2004-02-21), i. k. 1041010ISTA0IX-2004
 
 12. Panaudotas branduolinis kuras – reaktoriaus aktyviojoje zonoje apšvitintas branduolinis kuras, jeigu reaktorių eksploatuojanti organizacija licenciaro nustatyta tvarka įformina, kad jis nebebus naudojamas reaktoriuose.
 
@@ -66,7 +72,9 @@ BENDROSIOS NUOSTATOS
 
 26. Smulkusis atliekų gamintojas – atliekų gamintojas, išskyrus atominę elektrinę eksploatuojančią organizaciją.
 
-27. Švarumo pagal radioaktyvumą lygiai (toliau – švarumo lygiai) – valstybės valdymo ir priežiūros institucijų nustatytos radioaktyvumo (savitojo aktyvumo, paviršiaus užterštumo, bendrojo aktyvumo ir t. t.) reikšmės, kurių neviršijant, užterštos radionuklidais arba turinčios jų savo sudėtyje medžiagos licenciaro nekontroliuojamos.
+27. Švarumo pagal radioaktyvumą lygiai (toliau – švarumo lygiai) – valstybės institucijų nustatytos radioaktyvumo (savitojo aktyvumo, paviršiaus užterštumo, bendrojo aktyvumo ir t. t.) reikšmės, kurių neviršijant, užterštos radionuklidais arba turinčios jų savo sudėtyje medžiagos licenciaro nekontroliuojamos.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2004](../../pakeitimai/2004/IX-2004.md), 2004-02-05, Žin., 2004, Nr. 28-875 (2004-02-21), i. k. 1041010ISTA0IX-2004
 
 28. Uždarasis šaltinis – kietos būsenos ir hermetizuotas kapsulėje arba apvalkale jonizuojančiosios spinduliuotės šaltinis, išskyrus reaktoriaus kuro elementus.
 
@@ -178,7 +186,9 @@ Be Vyriausybės nustatyta tvarka išduotos licencijos draudžiama:
 
 10 straipsnis. Licencijų ir leidimų išdavimas
 
-1. Šio įstatymo 9 straipsnio 1 punkte nurodytai veiklai licencijas išduoda Valstybinė atominės energetikos saugos inspekcija, suderinus su Radiacinės saugos centru, Aplinkos ministerija ir vietos savivaldos institucija, kurios teritorija ar jos dalis yra saugyklos ar kapinyno sanitarinės apsaugos zonoje.
+1. Šio įstatymo 9 straipsnio 1 punkte nurodytai veiklai licencijas išduoda Valstybinė atominės energetikos saugos inspekcija, suderinusi su Radiacinės saugos centru, Aplinkos ministerija ir savivaldybės, kurios teritorija ar jos dalis yra saugyklos ar kapinyno sanitarinės apsaugos zonoje, administracijos direktoriumi.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2004](../../pakeitimai/2004/IX-2004.md), 2004-02-05, Žin., 2004, Nr. 28-875 (2004-02-21), i. k. 1041010ISTA0IX-2004
 
 2. Šio įstatymo 9 straipsnio 2 punkte nurodytai veiklai licencijas radioaktyviųjų atliekų vežėjui išduoda Radiacinės saugos centras, suderinus su Aplinkos ministerija, o radioaktyviąsias atliekas vežti su branduolinėmis medžiagomis – ir Valstybine atominės energetikos saugos inspekcija.
 
@@ -223,7 +233,9 @@ RADIOAKTYVIŲJŲ ATLIEKŲ TVARKYMO AGENTŪRA
 
 1. Agentūra turi tarybą. Agentūros tarybos narius, tarybos pirmininką ir Agentūros direktorių skiria ir atleidžia ūkio ministras.
 
-2. Tarybą sudaro 9 nariai iš valstybės valdymo ir savivaldos institucijų, atliekų gamintojų ir mokslo institucijų. Agentūros tarybos nario pareigos yra visuomeninės. Tarybos nariai negali dirbti Agentūroje.
+2. Tarybą sudaro 9 nariai iš valstybės ir savivaldybės institucijų, atliekų gamintojų ir mokslo institucijų. Agentūros tarybos nario pareigos yra visuomeninės. Tarybos nariai negali dirbti Agentūroje.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2004](../../pakeitimai/2004/IX-2004.md), 2004-02-05, Žin., 2004, Nr. 28-875 (2004-02-21), i. k. 1041010ISTA0IX-2004
 
 3. Pagrindiniai Agentūros tarybos uždaviniai yra:
 
@@ -352,7 +364,9 @@ Radioaktyviųjų atliekų tvarkymo įrenginį eksploatuojanti organizacija atsak
 
 1. Radioaktyviųjų atliekų tvarkymo įrenginį eksploatuojanti organizacija atsako, kad iki radioaktyviųjų atliekų tvarkymo įrenginio priėmimo ir perdavimo eksploatuoti ir eksploatavimo metu būtų sudaryti avarijų ar incidentų likvidavimo planai.
 
-2. Krašto apsaugos ministerijos Civilinės saugos departamentas kartu su vietos savivaldos institucijomis iki radioaktyviųjų atliekų tvarkymo įrenginio eksploatavimo pradžios turi parengti gyventojų saugos planus tokios teritorijos, kuri gali būti paveikta įvykus branduolinei ar radiacinei avarijai radioaktyviųjų atliekų tvarkymo įrenginyje. Eksploatavimo metu avarijų ar incidentų likvidavimo bei gyventojų saugos planai kartu su eksploatuojančia organizacija turi būti reguliariai bandomi. Prieš nutraukiant radioaktyviųjų atliekų tvarkymo įrenginio eksploatavimą, planai turi būti atnaujinti atsižvelgiant į eksploatavimo nutraukimo sąlygas.
+2. Civilinės saugos departamentas prie Vidaus reikalų ministerijos kartu su savivaldybės institucijomis iki radioaktyviųjų atliekų tvarkymo įrenginio eksploatavimo pradžios turi parengti gyventojų saugos planus tokios teritorijos, kuri gali būti paveikta įvykus branduolinei ar radiacinei avarijai radioaktyviųjų atliekų tvarkymo įrenginyje. Eksploatavimo metu avarijų ar incidentų likvidavimo bei gyventojų saugos planai kartu su eksploatuojančia organizacija turi būti reguliariai bandomi. Prieš nutraukiant radioaktyviųjų atliekų tvarkymo įrenginio eksploatavimą, planai turi būti atnaujinti atsižvelgiant į eksploatavimo nutraukimo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2004](../../pakeitimai/2004/IX-2004.md), 2004-02-05, Žin., 2004, Nr. 28-875 (2004-02-21), i. k. 1041010ISTA0IX-2004
 
 3. Branduolinių ar radiacinių avarijų prevencija ir avarijų likvidavimas radioaktyviųjų atliekų tvarkymo įrenginiuose vykdomi Branduolinės energijos įstatymo ir kitų įstatymų bei teisės aktų nustatyta tvarka.
 
@@ -425,3 +439,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2004](../../pakeitimai/2004/IX-2004.md), 2004-02-05, Žin., 2004, Nr. 28-875 (2004-02-21), i. k. 1041010ISTA0IX-2004
+Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo 2, 10, 14 ir 24 straipsnių pakeitimo įstatymas
