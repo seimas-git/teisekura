@@ -54,7 +54,9 @@ Straipsnio dalies pakeitimai:
 
 4) pirkti ar kitokiais būdais įgyti turtą, taip pat jį parduoti, išnuomoti, įkeisti ar kitaip disponuoti;
 
-5) bendrosios jungtinės veiklos sutartyje numatytais atvejais sudaryti sutartis, prisiimti įsipareigojimus, skolinti ir skolintis piniginių lėšų už palūkanas, nustatomas sutartimi;
+5) bendrosios jungtinės veiklos sutartyje numatytais atvejais sudaryti sutartis, prisiimti įsipareigojimus, skolinti (tik nuosavo kapitalo lėšas) ir skolintis piniginių lėšų už palūkanas, nustatomas sutartimi;
+Straipsnio punkto pakeitimai:
+[Nr. I-300](../../pakeitimai/1993/I-300--ukiniu-bendriju-istatymas-i-676.md), 1993-11-09, Žin., 1993, Nr. 62-1169 (1993-11-19), i. k. 0931010ISTA000I-300
 
 6) nustatyti savo produkcijos, teikiamų paslaugų ir kitų išteklių kainas, įkainius ir tarifus, išskyrus tuos atvejus, kai kainas ir kitus normatyvus reguliuoja valstybė;
 
@@ -325,3 +327,8 @@ Dėl Lietuvos Respublikos ūkinių bendrijų įstatymo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-257](../../pakeitimai/1993/I-257.md), 1993-09-28, Žin., 1993, Nr. 52-998 (1993-10-13), i. k. 0931010ISTA000I-257
 Dėl Lietuvos Respublikos ūkinių bendrijų įstatymo papildymo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-300](../../pakeitimai/1993/I-300--ukiniu-bendriju-istatymas-i-676.md), 1993-11-09, Žin., 1993, Nr. 62-1169 (1993-11-19), i. k. 0931010ISTA000I-300
+Dėl kai kurių Lietuvos Respublikos įstatymų, reglamentuojančių įmonių veiklą, pakeitimo ir papildymo
