@@ -1,7 +1,7 @@
-Redagavo: Ramunė Lūžaitė (1996
+Redagavo: Ramun? L??ait? (1996
 
 Redagavo:
-Ramunė Lūžaitė (1996.12.11)
+Ramunė Lūžaitė (1996.12.13)
 
 Pakeitimai:
 
@@ -14,6 +14,16 @@ LIETUVOS
 RESPUBLIKOS VISUOMENĖS INFORMAVIMO ĮSTATYMO 30
 STRAIPSNIO
 PAPILDYMO ĮSTATYMAS
+
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+VIII-22, 96.12.05, Žin., 1996, Nr.121-2848 (96.12.14)
+LIETUVOS
+RESPUBLIKOS VISUOMENĖS INFORMAVIMO ĮSTATYMO 29
+STRAIPSNIO
+PAKEITIMO ĮSTATYMAS
 
 ***
 Pabaiga ***
@@ -28,7 +38,7 @@ VISUOMENĖS INFORMAVIMO
 
 Vilnius
 
-       I SKYRIUS
+I SKYRIUS
 
 BENDROSIOS NUOSTATOS
 
@@ -75,7 +85,7 @@ platinimui.
 
 4.  Viešosios  informacijos rengėjas - leidykla,  radijo,
 televizijos
-stotis,  kino, garso, vaizdo  studija,  agentūra,
+ stotis,  kino, garso, vaizdo  studija,  agentūra,
 redakcija
 ar  kitas ūkio subjektas, renkantis  ir  rengiantis
 informaciją
@@ -396,8 +406,8 @@ atvejus,
 kai  jų  privatus  gyvenimas  gali  turėti   įtakos
 visuomenei
 .
-
-4. Neleidžiama platinti pornografijos.
+     4.
+Neleidžiama platinti pornografijos.
 
 5.   Jeigu   nesilaikoma   šio  straipsnio   reikalavimų,
 kiekvienas
@@ -615,7 +625,7 @@ Taryba
 pateikia ataskaitą Seimui apie lėšų, gautų iš biudžeto,
 paskirstymą.
 
-IV SKYRIUS
+     IV SKYRIUS
 
 VIEŠOSIOS INFORMACIJOS RENGĖJŲ TEISĖS,
 
@@ -998,7 +1008,7 @@ retransliuoti, tvirtina konkursų sąlygas, priima sprendimus
 dėl
 konkursų   rezultatų.   Pirmenybė   teikiama   stotims,
 įsipareigojančioms
-rengti  originalios  kūrybos   kultūrinio,
+ rengti  originalios  kūrybos   kultūrinio,
 informacinio,
 šviečiamojo pobūdžio laidas arba tas  programas,
 kurių
@@ -1007,7 +1017,7 @@ stotys;
 
 2)   kontroliuoja,  kaip  laikomasi  konkursams  pateiktų
 įsipareigojimų
-dėl programų struktūros ir  turinio  bei  kitų
+ dėl programų struktūros ir  turinio  bei  kitų
 konkursų
 reikalavimų,  o  atradusi  pažeidimų,  kreipiasi   į
 valstybės
@@ -1169,29 +1179,19 @@ laikas
 Lietuvos nacionalinio radijo ir televizijos programose
 mažinamas
 nuosekliai Seimo nustatyta tvarka.
-
-3.   Aukščiausiasis  Lietuvos  nacionalinio   radijo   ir
-televizijos
-valdymo organas yra taryba, sudaroma 3  metams  iš
-13
-asmenų.  3  narius  skiria Respublikos  Prezidentas,  4  -
-Seimas,
-6  nariai  skiriami burtų  keliu  po  1  iš  Lietuvos
-periodinės
-spaudos  leidėjų asociacijos, Lietuvos  žurnalistų
-sąjungos,
-Lietuvos  žurnalistų draugijos,  Lietuvos  rašytojų
-sąjungos,
-Lietuvos  kinematografininkų  sąjungos,   Lietuvos
-teatro
-sąjungos,  Lietuvos  kompozitorių  sąjungos,  Lietuvos
-dailininkų
-sąjungos, Lietuvso architektų sąjungos. Po 3 metų 6
-parinktų
-organizacijų  atstovai  burtų  keliu  pakeičiami   3
-organizacijų,
-kurių nebuvo taryboje pirmosios kadencijos metu,
-atstovais.
+     3. Aukščiausiasis
+Lietuvos nacionalinio radijo ir televizijos valdymo organas yra taryba,
+sudaroma 3 metams iš 15 asmenų. Savo atstovus į Lietuvos nacionalinio radijo ir
+televizijos tarybą deleguoja šios meno kūrėjų bei visuomenės organizacijos:
+Lietuvos architektų sąjunga, Lietuvos dailininkų sąjunga, Lietuvių kalbos draugija,
+Lietuvių katalikų mokslo akademija, Lietuvos kinematografininkų sąjunga,
+Lietuvos kompozitorių sąjunga, Lietuvos periodinės spaudos leidėjų asociacija,
+Lietuvos pramonės, prekybos ir amatų rūmų asociacija, Lietuvos rašytojų
+sąjunga, Lietuvos Respublikos piliečių chartija, Lietuvos šeimos centras,
+Lietuvos teatro sąjunga, Lietuvos teisininkų draugija, Lietuvos žurnalistų
+draugija, Lietuvos žurnalistų sąjunga. Lietuvos nacionalinio radijo ir
+televizijos tarybos sudarymą organizuoja Seimo Švietimo, mokslo ir kultūros
+komitetas.
 
 4.  Politinių  partijų nariai, paskirti  į  tarybą,  turi
 sustabdyti
@@ -1204,6 +1204,11 @@ programų mastus ir struktūrą, konkurso būdu skiria
 ir
 atleidžia  generalinį direktorių,  taip  pat  tvirtina  jo
 pavaduotojus.
+
+Straipsnio
+pakeitimai:
+Nr.
+VIII-22, 96.12.05, Žin., 1996, Nr.121-2848 (96.12.14)
 
 V SKYRIUS
 
