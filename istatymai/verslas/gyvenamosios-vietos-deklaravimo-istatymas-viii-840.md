@@ -157,7 +157,22 @@ Straipsnio pakeitimai:
 
 3. Deklaravimo įstaiga, naudodamasi kitais valstybės registrais bei klasifikatoriais, gali tikrinti deklaravimo duomenų teisingumą ir turi teisę pareikalauti, kad deklaravęs gyvenamąją vietą asmuo arba gyvenamosios patalpos savininkas (bendraturčiai) pateiktų deklaravimo duomenis patvirtinančius ar paneigiančius dokumentus.
 
-4. Sprendimas dėl deklaravimo duomenų taisymo, keitimo ir panaikinimo gali būti skundžiamas gyvenamosios vietos deklaravimo duomenų valdytojui arba teismui.
+4. Deklaravimo įstaigos sprendimu deklaravimo duomenys taip pat naikinami, kai:
+
+1) panaikinamas užsieniečiui išduotas leidimas gyventi Lietuvos Respublikoje;
+
+2) atsisakoma išduoti ar pakeisti užsieniečiui leidimą gyventi Lietuvos Respublikoje;
+
+3) pasibaigia užsieniečiui išduoto leidimo laikinai gyventi Lietuvos Respublikoje galiojimo laikas;
+
+4) asmuo netenka Lietuvos Respublikos pilietybės, Lietuvos Respublikos pilietybės suteikimo aktas ar Lietuvos Respublikos pilietybės įgijimas pripažįstamas negaliojančiu arba pagal Lietuvos Respublikos pilietybės įstatymo įgyvendinimo įstatymo (Žin., 2002, Nr. 95-4088) 4 straipsnio 5 dalį priimamas sprendimas dėl asmens Lietuvos Respublikos pilietybės, pagal kurį asmuo nelaikomas Lietuvos Respublikos piliečiu, jeigu tas asmuo per 3 mėnesius nuo Lietuvos Respublikos pilietybės netekimo, Lietuvos Respublikos pilietybės suteikimo akto ar Lietuvos Respublikos pilietybės įgijimo pripažinimo negaliojančiu arba nuo sprendimo, kad asmuo nelaikomas Lietuvos Respublikos piliečiu, priėmimo dienos Lietuvos Respublikos teisės aktų nustatyta tvarka nepateikia prašymo išduoti leidimą gyventi Lietuvos Respublikoje.
+
+Papildyta straipsnio dalimi:
+[Nr. IX-2552](../../pakeitimai/2004/IX-2552.md), 2004-11-09, Žin., 2004, Nr. 171-6306 (2004-11-26), i. k. 1041010ISTA0IX-2552
+
+5. Sprendimas dėl deklaravimo duomenų taisymo, keitimo ir panaikinimo gali būti skundžiamas gyvenamosios vietos deklaravimo duomenų valdytojui arba teismui.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. IX-2552](../../pakeitimai/2004/IX-2552.md), 2004-11-09, Žin., 2004, Nr. 171-6306 (2004-11-26), i. k. 1041010ISTA0IX-2552
 
 Straipsnio pakeitimai:
 [Nr. IX-858](../../pakeitimai/2002/IX-858.md), 2002-04-23, Žin., 2002, Nr. 45-1711 (2002-05-04), i. k. 1021010ISTA00IX-858
@@ -252,3 +267,8 @@ Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 3, 4, 6, 7, 8, 9,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2216](../../pakeitimai/2004/IX-2216.md), 2004-05-04, Žin., 2004, Nr. 80-2834 (2004-05-14), i. k. 1041010ISTA0IX-2216
 Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 3, 4 ir 11 straipsnių papildymo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2552](../../pakeitimai/2004/IX-2552.md), 2004-11-09, Žin., 2004, Nr. 171-6306 (2004-11-26), i. k. 1041010ISTA0IX-2552
+Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 8 straipsnio papildymo ir pakeitimo įstatymas
