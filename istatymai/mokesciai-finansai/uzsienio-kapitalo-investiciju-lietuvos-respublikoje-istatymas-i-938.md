@@ -145,6 +145,10 @@ Jeigu įmonė buvo įsteigta (registruota) arba buvo investuotas užsienio kapit
 
 Jei įmonė buvo įsteigta (registruota) arba buvo investuotas užsienio kapitalas nuo 1994 m. sausio 1 d. iki šio įstatymo įsigaliojimo dienos, tai pelno (pajamų) dalis, tenkanti užsienio investicijai, šešerius metus apmokestinama 50 procentų mažesniu pelno (pajamų) mokesčiu.
 
+Jeigu investuotojas (investuotojai) po 1998 m. spalio 1 d. per 3 metus (36 kalendorinius mėnesius) investavo į Lietuvos Respublikoje įregistruotą įmonę ne mažiau kaip 200 mln. Lt, Vyriausybė investuotojo (investuotojų) pageidavimu turi sudaryti su investuotoju (investuotojais) investicijų sutartį, kurioje būtų numatyta, kad šiai įmonei 5 metus nuo investavimo momento nebus didinami įmonės mokamų tiesioginių mokesčių tarifai (Lietuvos Respublikos mokesčių administravimo įstatymo 5 straipsnio 1 dalyje išvardyti mokesčiai, išskyrus pridėtinės vertės mokestį ir akcizą), nustatyti investavimo momentu galiojusiuose atitinkamuose mokesčių įstatymuose. Vyriausybė turi teisę strateginiams investuotojams mokesčių nedidinimo terminą pratęsti iki 10 metų. Investavimo tvarką nustato Vyriausybė.
+Papildyta straipsnio dalimi:
+[Nr. VIII-868](../../pakeitimai/1998/VIII-868.md), 1998-09-29, Žin., 1998, Nr. 90-2484 (1998-10-14), i. k. 0981010ISTAVIII-868
+
 13 straipsnis. Įmonių mokesčių lengvatos
 
 Jeigu įmonėje užsienio investuotojo (investuotojų) užsienio kapitalo investicija yra pasiekusi du milijonus JAV dolerių, tai ši įmonė trejus metus nemoka pelno (pajamų) mokesčio. Kitus trejus metus ši įmonė moka 50 procentų mažesnį pelno (pajamų) mokestį.
@@ -223,3 +227,8 @@ Lietuvos Respublikos užsienio kapitalo investicijų Lietuvos Respublikoje įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-628](../../pakeitimai/1998/VIII-628.md), 1998-02-17, Žin., 1998, Nr. 25-631 (1998-03-13), i. k. 0981010ISTAVIII-628
 Lietuvos Respublikos užsienio kapitalo investicijų Lietuvos Respublikoje įstatymo 14 straipsnio pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-868](../../pakeitimai/1998/VIII-868.md), 1998-09-29, Žin., 1998, Nr. 90-2484 (1998-10-14), i. k. 0981010ISTAVIII-868
+Lietuvos Respublikos užsienio kapitalo investicijų Lietuvos Respublikoje įstatymo 12 straipsnio papildymo įstatymas
