@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1993, Nr. 73-1371, i. k. 0931010ISTA000I-348
+
 LIETUVOS RESPUBLIKOS
 ĮSTATYMAS
 
@@ -14,7 +16,9 @@ Mirus Lietuvos Respublikos nuolatiniam gyventojui, jo šeimos nariui ar kitam fa
 
 Pašalpos dydis lygus trims Lietuvos Respublikos Vyriausybės nustatytiems minimaliems gyvenimo lygiams (MGL).
 
-Mirus invalidui, pensininkui, socialinę pašalpą gaunančiam šeimos nariui, mokama dvigubo šio straipsnio pirmojoje dalyje nustatyto dydžio pašalpa.
+Mirus invalidui, pensininkui, socialinę pašalpą gaunančiam šeimos nariui, bedarbiui, įsiregistravusiam darbo biržoje, mokama dvigubo šio straipsnio pirmojoje dalyje nustatyto dydžio pašalpa.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-473](../../pakeitimai/1997/VIII-473.md), 1997-10-21, Žin., 1997, Nr. 98-2484 (1997-10-30), i. k. 0971010ISTAVIII-473
 
 Miestų (rajonų) valdybos gali skirti dvigubo dydžio pašalpą ir mirus kitiems asmenims, kurie šių valdybų sprendimu buvo pripažinti socialiai remtinais.
 
@@ -31,3 +35,10 @@ Siūlyti Lietuvos Respublikos Vyriausybei suderinti priimtus nutarimus su šiuo 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-473](../../pakeitimai/1997/VIII-473.md), 1997-10-21, Žin., 1997, Nr. 98-2484 (1997-10-30), i. k. 0971010ISTAVIII-473
+Lietuvos Respublikos įstatymo "Dėl paramos mirties atveju" 2 straipsnio papildymo įstatymas
