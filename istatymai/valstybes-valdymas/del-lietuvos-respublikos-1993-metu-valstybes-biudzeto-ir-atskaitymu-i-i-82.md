@@ -1,4 +1,4 @@
-LIETUVOS RESPUBLIKOS SEIMAS
+Įstatymas paskelbtas: Lietuvos aidas 1993, Nr. 40-0; Žin. 1993, Nr.8-169, i. k. 0931010ISTA0000I-82
 
 LIETUVOS RESPUBLIKOS SEIMAS
 
@@ -279,7 +279,7 @@ IŠLAIDOS
  Statistikos departamentas
  174735
  172504
- 61788
+ 71988
  2231
 
  Tautybių departamentas
@@ -913,6 +913,9 @@ IŠLAIDOS
 
 ______________
 
+Priedo pakeitimai:
+[Nr. I-264](../../pakeitimai/1993/I-264.md), 1993-10-05, Žin., 1993, Nr. 52-1002 (1993-10-13), i. k. 0931010ISTA000I-264
+
 Lietuvos Respublikos 1993 m. vasario 23 d.
 įstatymo Nr. I-82
 2 priedėlis
@@ -1175,3 +1178,10 @@ ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS NORMATYVAI IR DOTACIJOS
  Iš viso:
 
  5606542
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-264](../../pakeitimai/1993/I-264.md), 1993-10-05, Žin., 1993, Nr. 52-1002 (1993-10-13), i. k. 0931010ISTA000I-264
+Dėl Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos 1993 metų valstybės biudžeto ir atskaitymų į savivaldybių biudžetus normatyvų bei dotacijų" 1 priedėlio "Lietuvos Respublikos 1993 metų valstybės biudžetas" pakeitimo
