@@ -971,6 +971,8 @@ INTELEKTINĖS NUOSAVYBĖS APSAUGA IMPORTUOJANT IR EKSPORTUOJANT PREKES
 
 1. Intelektinės nuosavybės teisių subjektų, nurodytų Intelektinės nuosavybės apsaugos reglamento 2 straipsnio 2 dalyje, prašymai dėl muitinės priežiūros priemonių taikymo šių asmenų teisėms apsaugoti Intelektinės nuosavybės apsaugos reglamento 5 straipsnio nustatyta tvarka teikiami Muitinės departamentui.
 
+2. Muitinės departamento generalinio direktoriaus nustatytais atvejais ir tvarka šio straipsnio 1 dalyje nurodytus prašymus ir Intelektinės nuosavybės apsaugos reglamento 6 straipsnyje nurodytas deklaracijas, kurias privaloma pateikti kartu su minėtais prašymais, galima pateikti elektroniniu būdu.
+
 3. Šio straipsnio 1 ir 2 dalių nuostatos mutatis mutandis taikomos ir prašant pratęsti muitinės priežiūros priemonių taikymo laikotarpį.
 
 4. Jeigu muitinio tikrinimo metu paaiškėja, kad yra pagrindo manyti, jog tikrinamos prekės yra pagamintos pažeidžiant intelektinės nuosavybės teises, be intelektinės nuosavybės teisių subjekto prašymo taikomos Intelektinės nuosavybės apsaugos reglamento 4 straipsnio nuostatos. Muitinė, prieš pateikdama intelektinės nuosavybės teisių subjektui pranešimą apie spėjamą jo teisių pažeidimą, Muitinės departamento generalinio direktoriaus nustatyta tvarka gali prašyti intelektinės nuosavybės teisių subjekto pateikti informaciją, reikalingą kilusių įtarimų pagrįstumui įvertinti. Prašydama pateikti tokią informaciją, muitinė intelektinės nuosavybės teisių subjektui gali pateikti tik informaciją apie faktinį arba spėjamą prekių kiekį ir jų rūšį.
@@ -1000,6 +1002,12 @@ INTELEKTINĖS NUOSAVYBĖS APSAUGA IMPORTUOJANT IR EKSPORTUOJANT PREKES
 1. Intelektinės nuosavybės teisių subjektas turi teisę įstatymų nustatyta tvarka kreiptis su ieškinio pareiškimu į teismą dėl intelektinės nuosavybės teisių gynimo ir savo ieškinyje remtis iš muitinės gauta informacija, nurodyta šio Įstatymo 82 straipsnio 3 dalyje, išskyrus atvejus, kai taikomos šio Įstatymo 84 straipsnio nuostatos.
 
 2. Intelektinės nuosavybės teisių subjektas privalo nedelsdamas pateikti teritorinei muitinei, kuriai priklausantis muitinės postas neišleido prekių arba jas sulaikė, arba prekes sulaikiusiai specialiajai muitinės įstaigai dokumentą, liudijantį šio straipsnio 1 dalyje nurodytą kreipimąsi į teismą ir teismo nutartį taikyti ieškinio užtikrinimo priemones, jeigu ji buvo priimta.
+
+84 straipsnis. Neišleistų arba sulaikytų prekių sunaikinimas paprastesne tvarka
+
+1. Intelektinės nuosavybės apsaugos reglamento 11 straipsnio 1 dalyje nurodytais atvejais muitinės įstaigos neišleistos arba sulaikytos prekės, dalyvaujant muitinės pareigūnams, sunaikinamos nereikalaujant, kad teismas jas pripažintų pagamintomis pažeidžiant intelektinės nuosavybės teises, ir laikantis Vyriausybės arba jos įgaliotos institucijos nustatytos tvarkos.
+
+2. Taikant šio straipsnio 1 dalį, intelektinės nuosavybės teisių subjektas turi teisę remtis iš muitinės gauta informacija, nurodyta šio Įstatymo 82 straipsnio 3 ir 4 dalyse.
 
 85 straipsnis. Veiksmai su neišleistomis arba sulaikytomis prekėmis
 
