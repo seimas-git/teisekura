@@ -782,9 +782,10 @@ Straipsnio dalies pakeitimai:
 
 8. Stebėtojų tarybos narys gali atsistatydinti iš pareigų kadencijai nesibaigus, apie tai raštu įspėjęs stebėtojų tarybą ne vėliau kaip prieš keturiolika kalendorinių dienų.
 
-9. Už veiklą stebėtojų taryboje jos nariams visuotinis akcininkų susirinkimas gali atlyginti (mokėti tantjemas) tik iš grynojo pelno, atsižvelgdamas į šio įstatymo 47 straipsnio ketvirtosios dalies ir 48 straipsnio nuostatas.
+9. Už veiklą stebėtojų taryboje jos nariams visuotinis akcininkų susirinkimas gali atlyginti (mokėti tantjemas) tik iš grynojo pelno, atsižvelgdamas į šio įstatymo 47 straipsnio ketvirtosios dalies ir 48 straipsnio nuostatas. Jeigu stebėtojų tarybos nariai yra valstybės tarnautojai, kuriems tarnybinis atlyginimas mokamas iš valstybės biudžeto lėšų, jiems skirtos tantjemos pervedamos į valstybės biudžetą, o kai tarnybinis atlyginimas mokamas iš savivaldybių biudžetų lėšų, jiems skirtos tantjemos pervedamos į savivaldybių biudžetus. Jeigu stebėtojų tarybos nariai yra valstybės ar savivaldybės įmonės darbuotojai, tantjemos pervedamos tai valstybės ar savivaldybės įmonei, kuriai šie stebėtojų tarybos nariai atstovauja.
 Straipsnio dalies pakeitimai:
 [Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+[Nr. VIII-1570](../../pakeitimai/2000/VIII-1570.md), 2000-03-16, Žin., 2000, Nr. 28-760 (2000-04-05), i. k. 1001010ISTAIII-1570
 
 25 straipsnis. Stebėtojų tarybos įgaliojimai
 
@@ -847,9 +848,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. VIII-666](../../pakeitimai/1998/VIII-666.md), 1998-03-19, Žin., 1998, Nr. 36-961 (1998-04-17), i. k. 0981010ISTAVIII-666
 
-6. Už darbą valdyboje jos nariams visuotinis akcininkų susirinkimas gali atlyginti (mokėti tantjemas) tik iš grynojo pelno, atsižvelgdamas į šio įstatymo 47 straipsnio ketvirtosios dalies ir 48 straipsnio nuostatas. Valdybos nariai gauna pareiginį atlyginimą tuo atveju, jei jie su bendrove yra sudarę darbo sutartį.
+6. Už darbą valdyboje jos nariams visuotinis akcininkų susirinkimas gali atlyginti (mokėti tantjemas) tik iš grynojo pelno, atsižvelgdamas į šio įstatymo 47 straipsnio ketvirtosios dalies ir 48 straipsnio nuostatas. Valdybos nariai gauna pareiginį atlyginimą tuo atveju, jei jie su bendrove yra sudarę darbo sutartį. Jeigu valdybos nariai yra valstybės tarnautojai, kuriems tarnybinis atlyginimas mokamas iš valstybės biudžeto lėšų, jiems skirtos tantjemos pervedamos į valstybės biudžetą, o kai tarnybinis atlyginimas mokamas iš savivaldybių biudžetų lėšų, jiems skirtos tantjemos pervedamos į savivaldybių biudžetus. Jeigu valdybos nariai yra valstybės ar savivaldybės įmonės darbuotojai, tantjemos pervedamos tai valstybės ar savivaldybės įmonei, kuriai šie valdybos nariai atstovauja.
 Straipsnio dalies pakeitimai:
 [Nr. I-1144](../../pakeitimai/1995/I-1144--akciniu-bendroviu-istatymas-i-528.md), 1995-12-20, Žin., 1995, Nr. 107-2393 (1995-12-30), i. k. 0951010ISTA00I-1144
+[Nr. VIII-1570](../../pakeitimai/2000/VIII-1570.md), 2000-03-16, Žin., 2000, Nr. 28-760 (2000-04-05), i. k. 1001010ISTAIII-1570
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. VIII-666](../../pakeitimai/1998/VIII-666.md), 1998-03-19, Žin., 1998, Nr. 36-961 (1998-04-17), i. k. 0981010ISTAVIII-666
 
@@ -1651,3 +1653,8 @@ Lietuvos Respublikos akcinių bendrovių įstatymo 13 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1532](../../pakeitimai/2000/VIII-1532.md), 2000-02-08, Žin., 2000, Nr. 15-380 (2000-02-23), i. k. 1001010ISTAIII-1532
 Lietuvos Respublikos akcinių bendrovių įstatymo 43 ir 45 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1570](../../pakeitimai/2000/VIII-1570.md), 2000-03-16, Žin., 2000, Nr. 28-760 (2000-04-05), i. k. 1001010ISTAIII-1570
+Lietuvos Respublikos akcinių bendrovių įstatymo 24 ir 26 straipsnių papildymo įstatymas
