@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2000, Nr. 64-1928, i. k. 1001010ISTAIII-1857
+
 LIETUVOS RESPUBLIKOS KARIŲ MATERIALINĖS ATSAKOMYBĖS ĮSTATYMAS
 
 2000 m. liepos 17 d. Nr. VIII-1857
@@ -101,7 +103,9 @@ KARIŲ MATERIALINĖ ATSAKOMYBĖ
 
 2. Kariai materialiai atsako už visą dėl jų kaltės krašto apsaugos sistemos, vidaus reikalų sistemos ar kitoms institucijoms padarytą žalą neatsižvelgiant į einamas pareigas šiais atvejais:
 
-1) kai žala padaryta nusikaltimu arba kai esant nusikaltimo sudėčiai atsisakoma iškelti baudžiamąją bylą, arba kai asmuo atleidžiamas nuo baudžiamosios atsakomybės nereabilituojančiais pagrindais;
+1) kai žala padaryta nusikalstama veika;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1421](../../pakeitimai/2003/IX-1421.md), 2003-04-03, Žin., 2003, Nr. 38-1666 (2003-04-24), i. k. 1031010ISTA0IX-1421
 
 2) kai žala turtui ar materialinėms vertybėms padaryta tyčia;
 
@@ -180,7 +184,9 @@ TREČIASIS SKIRSNIS
 
 2) tikrinamos žalos padarymo dalyviams išaiškinti jų teises ir pareigas;
 
-3) nedelsdamas informuoti vadą (viršininką), paskyrusį tarnybinį patikrinimą, apie patikrinimo metu nustatytą veiką, turinčią nusikaltimo, administracinės teisės pažeidimo ar drausmės pažeidimo požymių;
+3) nedelsdamas informuoti vadą (viršininką), paskyrusį tarnybinį patikrinimą, apie patikrinimo metu nustatytą veiką, turinčią nusikalstamos veikos, administracinės teisės pažeidimo ar drausmės pažeidimo požymių;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1421](../../pakeitimai/2003/IX-1421.md), 2003-04-03, Žin., 2003, Nr. 38-1666 (2003-04-24), i. k. 1031010ISTA0IX-1421
 
 4) saugoti valstybės ir tarnybos paslaptis, taip pat konfidencialią informaciją apie asmenis, kurias sužinojo patikrinimo metu.
 
@@ -399,7 +405,9 @@ VYKDYMO TVARKA
 
 26 straipsnis. Išskaitymų iš kario tarnybinio atlyginimo apribojimas
 
-1. Mėnesiniai išskaitymai už padarytą žalą negali viršyti 20 procentų profesinės karo tarnybos kario tarnybinio atlyginimo bei 50 procentų privalomosios karo tarnybos kario išmokų buitinėms išlaidoms. Kai žala padaryta nusikaltimu ir išieškojimas nėra nukreiptas į kitą turtą arba kai atliekami ir kiti išskaitymai, jei išieškojimas nėra nukreiptas į kario turtą, išskaitymai už padarytą žalą negali viršyti 50 procentų profesinės karo tarnybos kario tarnybinio atlyginimo ar 70 procentų privalomosios karo tarnybos kario išmokų buitinėms išlaidoms.
+1. Mėnesiniai išskaitymai už padarytą žalą negali viršyti 20 procentų profesinės karo tarnybos kario tarnybinio atlyginimo bei 50 procentų privalomosios karo tarnybos kario išmokų buitinėms išlaidoms. Kai žala padaryta nusikalstama veika ir išieškojimas nėra nukreiptas į kitą turtą arba kai atliekami ir kiti išskaitymai, jei išieškojimas nėra nukreiptas į kario turtą, išskaitymai už padarytą žalą negali viršyti 50 procentų profesinės karo tarnybos kario tarnybinio atlyginimo ar 70 procentų privalomosios karo tarnybos kario išmokų buitinėms išlaidoms.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1421](../../pakeitimai/2003/IX-1421.md), 2003-04-03, Žin., 2003, Nr. 38-1666 (2003-04-24), i. k. 1031010ISTA0IX-1421
 
 2. Neleidžiama daryti išskaitymų iš išeitinės pašalpos, kompensacijų ir kitų išmokų, į kurias pagal Civilinio proceso kodekso nuostatas išieškojimas negali būti nukreipiamas.
 
@@ -410,3 +418,10 @@ Visiškos materialinės atsakomybės atveju, jei žalos atlyginimo klausimas nei
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1421](../../pakeitimai/2003/IX-1421.md), 2003-04-03, Žin., 2003, Nr. 38-1666 (2003-04-24), i. k. 1031010ISTA0IX-1421
+Lietuvos Respublikos karių materialinės atsakomybės įstatymo 7, 12 ir 26 straipsnių pakeitimo įstatymas
