@@ -48,7 +48,9 @@ Straipsnio pakeitimai:
 
 2 straipsnis.
 
-Priėmus Lietuvos Respublikos Seimo nutarimą laikinai įvesti Lietuvos Respublikos miesto ar rajono tiesioginį valdymą, Lietuvos Respublikos Vyriausybė valdymo reformų ir savivaldybių reikalų ministro teikimu per savaitę paskiria savo įgaliotinį to miesto ar rajono laikinam valdymui bei administravimui. Šio įgaliotinio teikimu Ministras Pirmininkas skiria įgaliotinio pavaduotoją.
+Priėmus Lietuvos Respublikos Seimo nutarimą laikinai įvesti Lietuvos Respublikos miesto ar rajono tiesioginį valdymą, Lietuvos Respublikos Vyriausybė vidaus reikalų ministro teikimu per savaitę paskiria savo įgaliotinį to miesto ar rajono laikinam valdymui bei administravimui. Šio įgaliotinio teikimu Ministras Pirmininkas skiria įgaliotinio pavaduotoją.
+Straipsnio dalies pakeitimai:
+[Nr. IX-125](../../pakeitimai/2000/IX-125.md), 2000-12-21, Žin., 2000, Nr. 111-3583 (2000-12-29), i. k. 1001010ISTA00IX-125
 
 Išrinkus savivaldybės merą, Vyriausybės įgaliotinis ir jo pavaduotojas atitinkamai Vyriausybės nutarimu ar Ministro Pirmininko potvarkiu iš pareigų atleidžiami.
 
@@ -109,3 +111,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos miestų ir rajonų lai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-232](../../pakeitimai/1997/VIII-232.md), 1997-05-29, Žin., 1997, Nr. 50-1192 (1997-06-06), i. k. 0971010ISTAVIII-232
 Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos miestų ir rajonų laikino tiesioginio valdymo" 1 straipsnio pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-125](../../pakeitimai/2000/IX-125.md), 2000-12-21, Žin., 2000, Nr. 111-3583 (2000-12-29), i. k. 1001010ISTA00IX-125
+Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos miestų ir rajonų laikino tiesioginio valdymo" 2 straipsnio pakeitimo įstatymas
