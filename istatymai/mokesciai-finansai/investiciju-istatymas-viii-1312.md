@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1999, Nr. 66-2127, i. k. 0991010ISTAIII-1312
+
 LIETUVOS RESPUBLIKOS INVESTICIJŲ ĮSTATYMAS
 
 1999 m. liepos 7 d. Nr. VIII-1312
@@ -118,9 +120,10 @@ INVESTAVIMO YPATUMAI
 
 1) valstybės saugumo ir gynybos užtikrinimo (išskyrus investicijas iš Lietuvos pasirinktos europinės ir transatlantinės integracijos kriterijus atitinkančių užsienio subjektų, jei tam pritaria Valstybės gynimo taryba);
 
-2) narkotinių ir psichotropinių medžiagų, ne vaistinės paskirties stipriai veikiančių ar nuodingųjų medžiagų gamybos ir pardavimo bei kultūrų, kuriose yra narkotinių, stipriai veikiančių ir nuodingųjų medžiagų, auginimo, perdirbimo, pardavimo;
+2) loterijų organizavimo.
 
-3) loterijų organizavimo.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1558](../../pakeitimai/2000/VIII-1558.md), 2000-02-17, Žin., 2000, Nr. 20-495 (2000-03-08), i. k. 1001010ISTAIII-1558
 
 3. Investuojant į steigiamą ūkio subjektą, kurio veikla pagal Lietuvos Respublikos įmonių įstatymą ir kitus tą veiklos sritį reglamentuojančius įstatymus yra licencijuojama, ūkio subjektas savo veiklai privalo įsigyti licenciją įstatymų ir kitų teisės aktų nustatyta tvarka.
 
@@ -191,3 +194,10 @@ Pripažinti netekusiu galios Lietuvos Respublikos užsienio kapitalo investicij�
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1558](../../pakeitimai/2000/VIII-1558.md), 2000-02-17, Žin., 2000, Nr. 20-495 (2000-03-08), i. k. 1001010ISTAIII-1558
+Lietuvos Respublikos investicijų įstatymo 8 straipsnio pakeitimo įstatymas
