@@ -32,13 +32,19 @@ III. MOKESČIO LENGVATOS
 
 5 straipsnis.
 
-Mokesčio lengvatas už apsauginių miškų, gamtosauginės paskirties bei gamtos paminklų žemę nustato Lietuvos Respublikos Vyriausybė, suderinusi su Aplinkos apsaugos departamentu.
+Mokesčio lengvatas už apsauginių miškų, gamtosauginės paskirties bei gamtos paminklų žemę nustato Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. I-944](../../pakeitimai/1995/I-944.md), 1995-06-13, Žin., 1995, Nr. 53-1299 (1995-06-28), i. k. 0951010ISTA000I-944
 
-Mokesčio lengvatas už istorijos ir kultūros paminklų žemę nustato Lietuvos Respublikos Vyriausybė, suderinusi su Kultūros paveldo inspekcija.
+Mokesčio lengvatas už istorijos ir kultūros paminklų žemę nustato Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. I-944](../../pakeitimai/1995/I-944.md), 1995-06-13, Žin., 1995, Nr. 53-1299 (1995-06-28), i. k. 0951010ISTA000I-944
 
 6 straipsnis.
 
-Nuo žemės mokesčio atleidžiami žemės savininkai - pirmos ir antros grupės invalidai, senatvės pensininkai ir nepilnamečiai vaikai, kai minėtų savininkų šeimose apmokestinamojo laikotarpio pradžioje nėra darbingų asmenų ir jiems priklausančio žemės sklypo dydis neviršija miestų ir rajonų savivaldybių tarybų nustatytų neapmokestinamųjų dydžių.
+Nuo žemės mokesčio atleidžiami žemės savininkai - pirmos ir antros grupės invalidai, senatvės pensininkai ir nepilnamečiai vaikai, kai minėtų savininkų šeimose apmokestinamojo laikotarpio pradžioje nėra darbingų asmenų ir jiems priklausančio žemės sklypo dydis neviršija savivaldybių tarybų nustatytų neapmokestinamųjų dydžių.
+Straipsnio dalies pakeitimai:
+[Nr. I-944](../../pakeitimai/1995/I-944.md), 1995-06-13, Žin., 1995, Nr. 53-1299 (1995-06-28), i. k. 0951010ISTA000I-944
 
 Teikiant lengvatą, prie darbingų asmenų nepriskiriami mokymo įstaigų dieninių skyrių moksleiviai bei studentai.
 
@@ -70,7 +76,9 @@ Nauji žemės savininkai mokestį moka:
 
 11 straipsnis.
 
-Žemės mokesčio apskaičiavimo ir sumokėjimo terminą nustato miestų ir rajonų valdybos.
+Žemės mokesčio apskaičiavimo ir sumokėjimo terminą nustato vietos savivaldos vykdomosios institucijos.
+Straipsnio dalies pakeitimai:
+[Nr. I-944](../../pakeitimai/1995/I-944.md), 1995-06-13, Žin., 1995, Nr. 53-1299 (1995-06-28), i. k. 0951010ISTA000I-944
 
 12 straipsnis.
 
@@ -79,6 +87,7 @@ Nustatytu laiku neapmokestinti mokėtojai apmokestinami ne daugiau kaip už dvej
 13 straipsnis.
 
 Mokesčio laiku nesumokėjus, už kiekvieną pavėluotą dieną imama 0,1 procento delspinigių.
+
 Straipsnio dalies pakeitimai:
 [Nr. I-843](../../pakeitimai/1995/I-843.md), 1995-04-06, Žin., 1995, Nr. 31-703 (1995-04-12), i. k. 0951010ISTA000I-843
 
@@ -94,3 +103,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-843](../../pakeitimai/1995/I-843.md), 1995-04-06, Žin., 1995, Nr. 31-703 (1995-04-12), i. k. 0951010ISTA000I-843
 Dėl Lietuvos Respublikos žemės mokesčio įstatymo 13 straipsnio pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-944](../../pakeitimai/1995/I-944.md), 1995-06-13, Žin., 1995, Nr. 53-1299 (1995-06-28), i. k. 0951010ISTA000I-944
+Dėl Lietuvos Respublikos žemės mokesčio įstatymo pakeitimo
