@@ -390,7 +390,10 @@ Bendrovė taip pat gali turėti ir kitokias, šio įstatymo nenustatytas, civili
 
 2. Jei visos bendrovės akcijos, suteikiančios balsavimo teisę, yra vienodos nominalios vertės, tai kiekviena akcija akcininkų susirinkime suteikia po vieną balsą.
 
-3. Bendrovės įstatuose gali būti numatyta taisyklė, jog kai kurių rūšių akcijoms balsavimo teisė nesuteikiama.
+3. Bendrovės įstatuose gali būti numatyta taisyklė, jog kai kurių rūšių akcijoms balsavimo teisė nesuteikiama. Valstybės valdžios ir valdymo institucijoms draudžiama įsigyti bendrovių akcijų, kurios nesuteikia balsavimo teisės.
+TAR pastaba. Iki įstatymo Nr. I-807 įsigaliojimo dienos (1995-03-10) akcinių bendrovių ir uždarųjų akcinių bendrovių išleistos valstybei (savivaldybėms) priklausančios akcijos, nesuteikiančios balsavimo teisės, turi būti pakeistos akcijomis, suteikiančiomis balsavimo teisę. Su tuo susiję įstatų pakeitimai gali būti padaryti ir įregistruojami bendrovės valdybos (stebėtojų tarybos, administracijos) arba valstybės valdžios ir valdymo institucijos, kuri yra valstybei (savivaldybei) priklausančių akcijų turėtoja, teikimu be visuotinio akcininkų susirinkimo. Ši nuostata turi būti įgyvendinta iki 1995 m. balandžio 20 dienos.
+Straipsnio dalies pakeitimai:
+[Nr. I-807](../../pakeitimai/1995/I-807.md), 1995-02-22, Žin., 1995, Nr. 21-492 (1995-03-10), i. k. 0951010ISTA000I-807
 
 4. Akcininkas neturi teisės balsuoti, kai visuotinis akcininkų susirinkimas sprendžia šio įstatymo 3 straipsnio septintojoje dalyje ar 19 straipsnio trečiosios dalies 9 punkte nurodytus klausimus, kurių sprendimu akcininkas yra tiesiogiai suinteresuotas.
 
@@ -1091,3 +1094,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-723](../../pakeitimai/1994/I-723.md), 1994-12-21, Žin., 1994, Nr. 102-2050 (1994-12-31), i. k. 0941010ISTA000I-723
 Dėl Lietuvos Respublikos akcinių bendrovių įstatymo pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-807](../../pakeitimai/1995/I-807.md), 1995-02-22, Žin., 1995, Nr. 21-492 (1995-03-10), i. k. 0951010ISTA000I-807
+Dėl Lietuvos Respublikos akcinių bendrovių įstatymo papildymo
