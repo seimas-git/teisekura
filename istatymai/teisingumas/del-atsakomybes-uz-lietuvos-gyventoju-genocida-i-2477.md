@@ -1,42 +1,74 @@
 LIETUVOS RESPUBLIKOS
-Į S T A T Y M A S
-DĖL ATSAKOMYBĖS UŽ LIETUVOS GYVENTOJŲ GENOCIDĄ
 
-1992 m. balandžio 9 d. Nr. I-2477
-Vilnius
+Redagavo:
+Ramunė Lūžaitė (1998.09.02)
 
-Lietuvos Respublikos Aukščiausioji Taryba,
+Pakeitimai:
 
-prisijungdama prie 1948 m. gruodžio 9 d. Konvencijos dėl kelio užkirtimo genocido nusikaltimui ir nubaudimo už jį bei 1968 m. lapkričio 26 d. Konvencijos dėl senaties termino netaikymo už karinius nusikaltimus ir nusikaltimus žmonijai,
-pripažindama 1945 m. rugpjūčio 8 d. Niurnbergo tarptautinio karinio tribunolo įstatus,
-atsižvelgdama į tai, kad minėtosios tarptautinės sutartys įpareigoja priimti nacionalinius įstatymus, numatančius atsakomybę už genocidą, nusikaltimus žmoniškumui, taikai ir karinius nusikaltimus,
-konstatuodama, kad genocido, nusikaltimų žmoniškumui politika Lietuvos gyventojų atžvilgiu buvo vykdoma nacistinės Vokietijos ar SSRS okupacijos ir aneksijos laikais,
-vadovaudamasi tarptautinės bendrijos visuotinai pripažinta nuostata, kad žmonių naikinimas bet kuriuo tikslu suvokiamas kaip nusikaltimas, priima šį įstatymą.
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+Nr. VIII-708, 98.04.21, Žin., 1998, Nr.42-1140
+(98.05.06)
+LIETUVOS RESPUBLIKOS BAUDŽIAMOJO KODEKSO PAPILDYMO
+62(1), 71 STRAIPSNIAIS IR 8(1), 24, 25, 26, 35, 49, 54(1), 89 STRAIPSNIŲ
+PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
-1 straipsnis
+***
+Pabaiga ***
 
-Veiksmai, kuriais siekiama fiziškai sunaikinti visus ar dalį gyventojų, priklausančių kokiai nors nacionalinei, etninei, rasinei ar religinei grupei, pasireiškusieji šių grupių narių žudymu, žiauriu kankinimu, sunkiu kūno sužalojimu, protinio vystymosi sutrikdymu; tyčiniu sudarymu tokių gyvenimo sąlygų, kuriomis siekiama sunaikinti visą ar dalį tokios žmonių grupės; prievartiniu vaikų perdavimu iš šių grupių į kitas ar panaudojimu priemonių, kuriomis siekiama prievarta apriboti gimstamumą (genocidas), – baudžiami laisvės atėmimu nuo penkerių iki penkiolikos metų su turto konfiskavimu  arba mirties bausme su turto konfiskavimu.
+LIETUVOS RESPUBLIKOS
 
-2 straipsnis
+ĮSTATYMAS
 
-Lietuvos žmonių žudymas ar kankinimas, jos gyventojų deportavimas, padaryti nacistinės Vokietijos ar SSRS okupacijos ir aneksijos Lietuvoje metais, atitinka tarptautinės teisės normose numatyto genocido nusikaltimo požymius.
+DĖL ATSAKOMYBĖS UŽ LIETUVOS GYVENTOJŲ
 
-3 straipsnis
+GENOCIDĄ
 
-Įstatymas „Dėl atsakomybės už Lietuvos gyventojų genocidą“ turi grįžtamąją galią, o asmenims, padariusiems šiame įstatyme numatytus veiksmus iki jo įsigaliojimo, patraukimo baudžiamojon atsakomybėn senatis netaikoma.
+     Lietuvos Respublikos Aukščiausioji Taryba,
+     prisijungdama prie  1948 m.  gruodžio 9  d.
+Konvencijos  dėl kelio užkirtimo genocido nusikaltimui ir nubaudimo už jį bei
+1968 m. lapkričio  26 d. Konvencijos dėl senaties termino netaikymo už karinius
+nusikaltimus ir nusikaltimus žmonijai,
+     pripažindama  1945  m.  rugpjūčio  8  d.
+Niurnbergo tarptautinio karinio tribunolo įstatus,
+     atsižvelgdama į tai, kad minėtosios
+tarptautinės sutartys įpareigoja   priimti    nacionalinius   įstatymus,
+numatančius atsakomybę  už  genocidą,  nusikaltimus  žmoniškumui,  taikai  ir
+karinius nusikaltimus,
+      konstatuodama, kad  genocido, nusikaltimų
+žmoniškumui politika Lietuvos  gyventojų atžvilgiu  buvo  vykdoma  nacistinės
+Vokietijos ar SSRS okupacijos ir aneksijos laikais,
+      vadovaudamasi  tarptautinės  bendrijos
+visuotinai pripažinta nuostata,  kad žmonių  naikinimas  bet  kuriuo  tikslu
+suvokiamas kaip nusikaltimas, priima šį įstatymą.
 
-4 straipsnis
+1 straipsnis. (Neteko galios)
 
-Jeigu šio įstatymo 3 straipsnyje nurodytiems asmenims paskiriama mirties bausmė, vadovaujantis Lietuvos Respublikos baudžiamojo kodekso 49 straipsniu, ji keičiama laisvės atėmimu iki gyvos galvos.
+2 straipsnis.
 
-5 straipsnis
+     Lietuvos žmonių  žudymas ar kankinimas, jos
+gyventojų deportavimas, padaryti  nacistinės Vokietijos  ar SSRS okupacijos ir
+aneksijos  Lietuvoje  metais,  atitinka  tarptautinės  teisės normose numatyto
+genocido nusikaltimo požymius.
 
-Šio įstatymo 1 ir 2 straipsniuose numatytų nusikaltimų bylose tardymą atlieka Lietuvos Respublikos prokuratūros tardytojai, o tokias bylas nagrinėja Lietuvos apygardų teismai.
+3 straipsnis. (Neteko galios)
 
-6 straipsnis
+4 straipsnis. (Neteko galios)
+
+5 straipsnis. (Neteko galios)
+
+6 straipsnis.
 
 Šis įstatymas įsigalioja nuo 1992 m. balandžio 15 dienos.
 
-LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                        VYTAUTAS LANDSBERGIS
-______________
+LIETUVOS
+RESPUBLIKOS
+AUKŠČIAUSIOSIOS
+TARYBOS
+PIRMININKAS
+                VYTAUTAS LANDSBERGIS
+
+Vilnius,
+1992 m. balandžio 9 d.
+
+Nr.I-2477
