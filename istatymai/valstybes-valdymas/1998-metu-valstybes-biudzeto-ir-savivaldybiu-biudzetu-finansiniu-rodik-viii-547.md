@@ -1,283 +1,277 @@
-Redagavo: Ramunė Lūžaitė (1998.12.22)
-
-Įstatymas paskelbtas: Žin., 1997, Nr.114-2869
+Įstatymas
+skelbtas: Žin., 1997, Nr. 114-2869
 Neoficialus įstatymo tekstas
-Pakeitimai:
-1.
-Lietuvos Respublikos Seimas,
-Įstatymas
-Nr. VIII-752, 98.05.21,
-Žin., 1998, Nr.53-1449 (98.06.10)
-LIETUVOS RESPUBLIKOS 1998
-METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
-PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
-2.
-Lietuvos Respublikos Seimas,
-Įstatymas
-Nr. VIII-944, 98.12.01,
-Žin., 1998, Nr.111 (98.12.18)
-LIETUVOS RESPUBLIKOS 1998
-METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ
-PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
-
-*** Pabaiga ***
 LIETUVOS RESPUBLIKOS
-1998
-METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO
-
+1998 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ
+RODIKLIŲ PATVIRTINIMO
 ĮSTATYMAS
-1997 m. gruodžio 2 d. Nr. VIII-547
+
+1997 m. Gruodžio 2 d. Nr. VIII-547
 Vilnius
 
-1 straipsnis. 1998 metų valstybės biudžeto pajamų ir
-išlaidų
-              patvirtinimas
-
-1. Patvirtinti Lietuvos Respublikos 1998 metų
-valstybės biudžetą 6711962 tūkst. litų pajamų, 7406962 tūkst. litų
-išlaidų (išlaidos viršija pajamas 695000 tūkst. litų) ir
-100000 tūkst. litų kasos apyvartos lėšų (1, 2, 3 priedėliai).
-2. Nustatyti, kad valstybės biudžeto asignavimų
-sumos darbo užmokesčiui, nurodytos 1 priedėlyje, yra maksimalios ir jų
-ekonomija asignavimų valdytojų nuožiūra gali būti naudojama kitoms
+1 straipsnis.
+1998 metų valstybės biudžeto pajamų ir išlaidų patvirtinimas
+1. Patvirtinti Lietuvos Respublikos 1998
+metų valstybės biudžetą 6711962 tūkst. Litų pajamų, 7406962
+tūkst. Litų išlaidų (išlaidos viršija pajamas
+695000 tūkst. Litų) ir 100000 tūkst. Litų kasos apyvartos
+lėšų (1, 2, 3 priedėliai).
+2. Nustatyti, kad valstybės biudžeto
+asignavimų sumos darbo užmokesčiui, nurodytos 1 priedėlyje, yra maksimalios ir
+jų ekonomija asignavimų valdytojų nuožiūra gali būti naudojama kitoms
 paprastosioms išlaidoms finansuoti.
-
-Straipsnio pakeitimai:
+Straipsnio
+pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
 Nr. VIII-944, 98.12.01,
-Žin., 1998, Nr.111 (98.12.18)
-2 straipsnis. Savivaldybių
-biudžetų finansinių rodiklių patvirtinimas
+Žin., 1998, Nr.111-3059 (98.12.18)
 
-1. Patvirtinti savivaldybių biudžetams skiriamo
-fizinių asmenų pajamų mokesčio dalis procentais, valstybės biudžeto bendrąją
-dotaciją mokestinėms pajamoms išlyginti - 356204 tūkst. litų ir
-savivaldybių išlaidų struktūros skirtumams išlyginti - 39578 tūkst. litų
+2
+straipsnis. Savivaldybių biudžetų finansinių rodiklių patvirtinimas
+1. Patvirtinti savivaldybių biudžetams
+skiriamo fizinių asmenų pajamų mokesčio dalis procentais, valstybės biudžeto
+bendrąją dotaciją mokestinėms pajamoms išlyginti - 356204 tūkst. Litų ir
+savivaldybių išlaidų struktūros skirtumams išlyginti - 39578 tūkst. Litų
 (4 priedėlis).
-2. Patvirtinti specialias  tikslines dotacijas -
-377099 tūkst. litų savivaldybių biudžetams, iš jų:
-1) asignavimus grįžtantiems į Lietuvą politiniams
-kaliniams ir tremtiniams namams, butams statyti arba pirkti - 3000 tūkst. litų;
-2) asignavimus kompensacijoms už valstybės
-išperkamus gyvenamuosius namus, jų dalis, butus buvusiems savininkams - 15000
-tūkst. litų;
-3) asignavimus savivaldybių biudžetinių įstaigų
-darbo užmokesčiui ir su juo susijusioms išmokoms indeksuoti -
-69112 tūkst. litų;
-4) asignavimus globojamiems vaikams išlaikyti pagal
-Valstybinių pašalpų šeimoms, auginančioms vaikus, įstatymą - 12000 tūkst. litų;
-5) rezervą savivaldybių biudžetams dėl Savivaldybių
-biudžetų pajamų nustatymo metodikos įstatymo taikymo - 15000 tūkst. litų;
-6) savivaldybių biudžetų ir valstybės biudžeto
-mokestinių pajamų išlyginimo rezervą - 23000 tūkst. litų, iš jų 12270 tūkst.
-litų paskirstyti pagal 6 priedėlį;
-7) likusią specialios dotacijos sumą - 188735 tūkst.
-litų (5 priedėlis);
-8) asignavimus savivaldybių pedagogų ir socialinių
-darbuotojų darbo užmokesčiui padidinti - 51252 tūkst. litų.
-
-Straipsnio pakeitimai:
+2. Patvirtinti specialias  tikslines
+dotacijas - 377099 tūkst. Litų savivaldybių biudžetams, iš jų:
+1) asignavimus grįžtantiems į Lietuvą
+politiniams kaliniams ir tremtiniams namams, butams statyti arba pirkti - 3000
+tūkst. Litų;
+2) asignavimus kompensacijoms už
+valstybės išperkamus gyvenamuosius namus, jų dalis, butus buvusiems savininkams
+- 15000 tūkst. Litų;
+3) asignavimus savivaldybių biudžetinių
+įstaigų darbo užmokesčiui ir su juo susijusioms išmokoms indeksuoti -
+69112 tūkst. Litų;
+4) asignavimus globojamiems vaikams
+išlaikyti pagal Valstybinių pašalpų šeimoms, auginančioms vaikus, įstatymą -
+12000 tūkst. Litų;
+5) rezervą savivaldybių biudžetams dėl
+Savivaldybių biudžetų pajamų nustatymo metodikos įstatymo taikymo - 15000
+tūkst. Litų;
+6) savivaldybių biudžetų ir valstybės
+biudžeto mokestinių pajamų išlyginimo rezervą - 23000 tūkst. Litų, iš jų 12270
+tūkst. Litų paskirstyti pagal 6 priedėlį;
+7) likusią specialios dotacijos sumą -
+188735 tūkst. Litų (5 priedėlis);
+8) asignavimus savivaldybių pedagogų ir
+socialinių darbuotojų darbo užmokesčiui padidinti -
+51252 tūkst. Litų.
+Straipsnio
+pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
 Nr. VIII-944, 98.12.01,
-Žin., 1998, Nr.111 (98.12.18)
-3 straipsnis. Savivaldybių
-biudžetų tvirtinimas
+Žin., 1998, Nr.111-3059 (98.12.18)
 
-Nustatyti, kad miestų, rajonų tarybos patvirtina
-savivaldybių biudžetus per vieną mėnesį nuo valstybės biudžeto ir savivaldybių
-biudžetų pajamų šaltinių patvirtinimo ir vieną egzempliorių pateikia Finansų
-ministerijai.
+3
+straipsnis. Savivaldybių biudžetų tvirtinimas
+Nustatyti, kad miestų, rajonų tarybos
+patvirtina savivaldybių biudžetus per vieną mėnesį nuo valstybės biudžeto ir
+savivaldybių biudžetų pajamų šaltinių patvirtinimo ir vieną egzempliorių
+pateikia Finansų ministerijai.
 
-4 straipsnis. Atskaitymų iš
-fizinių asmenų pajamų mokesčio į Privalomojo sveikatos draudimo fondo biudžetą
-dydis
-Nustatyti, kad 1998 metais
-fizinių asmenų pajamų mokesčio įmokos į Privalomojo sveikatos draudimo fondo
-biudžetą sudaro 30 procentų apskaičiuotos jų pajamų mokesčio sumos.
-5 straipsnis. Įmokų dydis už
-valstybės lėšomis draudžiamus asmenis
+4
+straipsnis. Atskaitymų iš fizinių asmenų pajamų mokesčio į Privalomojo
+sveikatos draudimo fondo biudžetą dydis
+Nustatyti, kad
+1998 metais fizinių asmenų pajamų mokesčio įmokos į Privalomojo sveikatos
+draudimo fondo biudžetą sudaro 30 procentų apskaičiuotos jų pajamų mokesčio
+sumos.
 
-Nustatyti, kad 1998 metais valstybės biudžeto įmokos
-į Privalomojo sveikatos draudimo fondo biudžetą yra po 242,5 lito už kiekvieną
-valstybės lėšomis draudžiamą asmenį.
-6 straipsnis. Nebiudžetinių
-lėšų naudojimas
+5
+straipsnis. Įmokų dydis už valstybės lėšomis draudžiamus asmenis
+Nustatyti, kad 1998 metais valstybės
+biudžeto įmokos į Privalomojo sveikatos draudimo fondo biudžetą yra po 242,5
+lito už kiekvieną valstybės lėšomis draudžiamą asmenį.
 
-Nebiudžetinių lėšų naudojimo tvarką iš valstybės
-biudžeto išlaikomų įstaigų poreikiams, įskaitant ir darbo užmokestį, nustato
-Lietuvos Respublikos Vyriausybė.
-7 straipsnis. Privatizavimo
-fondo lėšų naudojimas Ūkininkų ir valstybinio fondo žemių melioracijos ir dirvų
-kalkinimo rėmimo programai
-Nustatyti, kad 1998 metais
-iš Privatizavimo fondo lėšų būtų skiriama iki 48000 tūkst. litų Ūkininkų
-ir valstybinio fondo žemių melioracijos ir dirvų kalkinimo rėmimo programai.
-8 straipsnis. Valdininkų
-kvalifikacijos kėlimas
-Nustatyti, kad valstybės ir
-savivaldybių valdymo institucijos valdininkų kvalifikacijai kelti skiria lėšų
-tiek, kad jos nesudarytų mažiau kaip 3 procentus jiems patvirtintų asignavimų
-darbo užmokesčiui.
-9 straipsnis. Užsienio
-paskolų ir užsienio paskolų su valstybės   garantija limitas
+6
+straipsnis. Nebiudžetinių lėšų naudojimas
+Nebiudžetinių lėšų naudojimo tvarką iš
+valstybės biudžeto išlaikomų įstaigų poreikiams, įskaitant ir darbo užmokestį,
+nustato Lietuvos Respublikos Vyriausybė.
 
-Nustatyti 1998 metais gautinų užsienio paskolų ir
-užsienio paskolų su valstybės garantija limitą - 2460000 tūkst. litų.
+7
+straipsnis. Privatizavimo fondo lėšų naudojimas Ūkininkų ir valstybinio fondo
+žemių melioracijos ir dirvų kalkinimo rėmimo programai
+Nustatyti, kad
+1998 metais iš Privatizavimo fondo lėšų būtų skiriama iki 48000 tūkst.
+Litų Ūkininkų ir valstybinio fondo žemių melioracijos ir dirvų kalkinimo rėmimo
+programai.
 
-9(1)
-straipsnis. Valstybės teikiamų garantijų už garantijų institucijų ir draudimo
-įmonių įsipareigojimus pagal garantijos ar draudimo sutartis limitas
+8 straipsnis.
+Valdininkų kvalifikacijos kėlimas
+Nustatyti, kad valstybės ir savivaldybių
+valdymo institucijos valdininkų kvalifikacijai kelti skiria lėšų tiek, kad jos
+nesudarytų mažiau kaip 3 procentus jiems patvirtintų asignavimų darbo
+užmokesčiui.
+9
+straipsnis. Užsienio paskolų ir užsienio paskolų su valstybės   garantija
+limitas
+Nustatyti 1998 metais gautinų užsienio
+paskolų ir užsienio paskolų su valstybės garantija limitą - 2460000 tūkst.
+Litų.
 
-Nustatyti 1998 metais valstybės teikiamų garantijų už
-garantijų institucijų ir draudimo įmonių įsipareigojimus pagal garantijos ar
-draudimo sutartis limitą - 480000 tūkst. litų.
-
-Straipsnio pakeitimai:
-Nr. VIII-752, 98.05.21,
-Žin., 1998, Nr.53-1449 (98.06.10)
-10 straipsnis. Vyriausybės
-teisės vykdant nacionalinį biudžetą
-
-Suteikti Lietuvos Respublikos Vyriausybei arba jos
-įgaliotai institucijai teisę:
-1) leisti vertybinius popierius ir imti paskolas
-kapitalo investicijoms finansuoti, valstybės skolai, susidariusiai iki
-1998 m. sausio 1 d., dengti, 1998 metų valstybės biudžeto deficitui
+9(1) straipsnis. Valstybės teikiamų
+garantijų už garantijų institucijų ir draudimo įmonių įsipareigojimus pagal
+garantijos ar draudimo sutartis limitas
+Nustatyti 1998 metais valstybės teikiamų
+garantijų už garantijų institucijų ir draudimo įmonių įsipareigojimus pagal
+garantijos ar draudimo sutartis limitą - 480000 tūkst. Litų.
+Straipsnio
+pakeitimai:
+Nr. VIII-752, 1998.05.21,
+Žin., 1998, Nr.53-1449 (1998.06.10)
+10
+straipsnis. Vyriausybės teisės vykdant nacionalinį biudžetą
+Suteikti Lietuvos Respublikos
+Vyriausybei arba jos įgaliotai institucijai teisę:
+1) leisti vertybinius popierius ir imti
+paskolas kapitalo investicijoms finansuoti, valstybės skolai, susidariusiai iki
+1998 m. Sausio 1 d., Dengti, 1998 metų valstybės biudžeto deficitui
 ir nustatytai valstybės skolai už energetinius išteklius dengti, likviduojamų
-bankų kreditoriams suteiktoms valstybės garantijoms įvykdyti, bankų akciniams
-kapitalams didinti bei kompensacijų įsiskolinimui už valstybės išperkamą žemę
-iš dalies dengti;
-2) indeksuoti darbo užmokestį ir su juo susijusias
-išmokas biudžetinių įstaigų darbuotojams, taip pat mokamas iš biudžeto
-pensijas, pašalpas ir stipendijas, neviršijant valstybės biudžete tam numatytų
-asignavimų;
-3) paskirstyti miestų, rajonų savivaldybėms
-valstybės biudžeto specialią dotaciją:
-a) asignavimus grįžtantiems į Lietuvą politiniams
-kaliniams ir tremtiniams namams, butams statyti arba pirkti;
-b) asignavimus kompensacijoms už valstybės
-išperkamus gyvenamuosius namus, jų dalis, butus buvusiems savininkams;
-c) asignavimus savivaldybių biudžetinių įstaigų
-darbo užmokesčiui ir su juo susijusioms išmokoms indeksuoti;
-d) asignavimus globojamiems vaikams išlaikyti pagal
-Valstybinių pašalpų šeimoms, auginančioms vaikus, įstatymą;
-e) rezervą Savivaldybių biudžetų pajamų nustatymo
-metodikos įstatymui taikyti biudžetams tų savivaldybių, kurių 1998 metų
-bendrųjų pajamų didėjimas palyginti su 1997 metais sudaro ne daugiau kaip 27
-procentus;
-f) savivaldybių pedagogų ir socialinių darbuotojų
-darbo užmokesčiui padidinti.
-4) perskirsčius ministerijų, apskričių,
-departamentų, valstybės tarnybų kai kurias funkcijas, atitinkamai pakeisti
-patvirtintus asignavimus.
+bankų kreditoriams suteiktoms valstybės garantijoms įvykdyti, bankų akciniams kapitalams
+didinti bei kompensacijų įsiskolinimui už valstybės išperkamą žemę iš dalies
+dengti;
+2) indeksuoti darbo užmokestį ir su juo
+susijusias išmokas biudžetinių įstaigų darbuotojams, taip pat mokamas iš
+biudžeto pensijas, pašalpas ir stipendijas, neviršijant valstybės biudžete tam
+numatytų asignavimų;
+3) paskirstyti miestų, rajonų
+savivaldybėms valstybės biudžeto specialią dotaciją:
+A) asignavimus grįžtantiems į Lietuvą
+politiniams kaliniams ir tremtiniams namams, butams statyti arba pirkti;
+B) asignavimus kompensacijoms už
+valstybės išperkamus gyvenamuosius namus, jų dalis, butus buvusiems
+savininkams;
+C) asignavimus savivaldybių biudžetinių
+įstaigų darbo užmokesčiui ir su juo susijusioms išmokoms indeksuoti;
+D) asignavimus globojamiems vaikams
+išlaikyti pagal Valstybinių pašalpų šeimoms, auginančioms vaikus, įstatymą;
+E) rezervą Savivaldybių biudžetų pajamų
+nustatymo metodikos įstatymui taikyti biudžetams tų savivaldybių, kurių 1998
+metų bendrųjų pajamų didėjimas palyginti su 1997 metais sudaro ne daugiau kaip
+27 procentus;
+F) savivaldybių pedagogų ir socialinių
+darbuotojų darbo užmokesčiui padidinti.
+*4) perskirsčius ministerijų,
+apskričių, departamentų, valstybės tarnybų kai kurias funkcijas, atitinkamai
+pakeisti patvirtintus asignavimus.
+*Pastaba. 10 straipsnio 4
+punktas prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsniui, 94
+straipsnio 4 punktui ir 132 straipsnio 2 daliai.
+Straipsnio
+pakeitimai:
+Nr. VIII-752, 1998.05.21,
+Žin., 1998, Nr. 53-1449 (1998.06.10)
+Lietuvos
+Respublikos Konstitucinis Teismas, Nutarimas
+1999.07.09,
+Žin., 1999, Nr. 61-2015 (1999.07.14)
 
-Straipsnio pakeitimai:
-Nr. VIII-752, 98.05.21,
-Žin., 1998, Nr.53-1449 (98.06.10)
-
-11 straipsnis.
-Savivaldybių biudžetų ir valstybės biudžeto mokestinių pajamų išlyginimo
-rezervo naudojimas
-
-Nustatyti šią savivaldybių biudžetų ir valstybės
-biudžeto mokestinių pajamų išlyginimo rezervo naudojimo tvarką:
-1) per metus Finansų ministerija teikia mokestinių
-pajamų išlyginimo rezervo lėšų kreditus savivaldybėms, kuriose nevykdomi
-biudžetų mokestinių pajamų planai;
-2) Lietuvos Respublikos Vyriausybė savivaldybių
-biudžetų ir valstybės biudžeto mokestinių pajamų išlyginimo rezervo lėšas iki
-1998 m. gruodžio 20 d. paskirsto taip:
-a) savivaldybių biudžetų 1998 metais negautoms
-mokestinėms pajamoms dengti (pagal mokestinių pajamų plano numatomo įvykdymo
-duomenis);
-b) iš nepanaudotų pagal šio straipsnio 2 punkto a
-papunktį rezervo lėšų padengiamos valstybės biudžeto 1998 metais negautos
+11
+straipsnis. Savivaldybių biudžetų ir valstybės biudžeto mokestinių pajamų
+išlyginimo rezervo naudojimas
+Nustatyti šią savivaldybių biudžetų ir
+valstybės biudžeto mokestinių pajamų išlyginimo rezervo naudojimo tvarką:
+1) per metus Finansų ministerija teikia
+mokestinių pajamų išlyginimo rezervo lėšų kreditus savivaldybėms, kuriose
+nevykdomi biudžetų mokestinių pajamų planai;
+2) Lietuvos Respublikos Vyriausybė
+savivaldybių biudžetų ir valstybės biudžeto mokestinių pajamų išlyginimo
+rezervo lėšas iki 1998 m. Gruodžio 20 d. Paskirsto taip:
+A) savivaldybių biudžetų 1998 metais
+negautoms mokestinėms pajamoms dengti (pagal mokestinių pajamų plano numatomo
+įvykdymo duomenis);
+B) iš nepanaudotų pagal šio straipsnio 2
+punkto a papunktį rezervo lėšų padengiamos valstybės biudžeto 1998 metais negautos
 planuotos mokestinės pajamos (pagal mokestinių pajamų plano numatomo įvykdymo
 duomenis);
-c) nepanaudotas pagal šio straipsnio 2 punkto a ir b
-papunkčius mokestinių pajamų išlyginimo rezervo likutis skiriamas savivaldybių
-butų fondui kaupti.
-
-Straipsnio pakeitimai:
+C) nepanaudotas pagal šio straipsnio 2
+punkto a ir b papunkčius mokestinių pajamų išlyginimo rezervo likutis skiriamas
+savivaldybių butų fondui kaupti.
+Straipsnio
+pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
 Nr. VIII-944, 98.12.01,
-Žin., 1998, Nr.111 (98.12.18)
+Žin., 1998, Nr.111-3059 (98.12.18)
 
-12 straipsnis. Savivaldybių atsiskaitymas už
-sunaudotus energetinius
-                išteklius
+12 straipsnis.
+Savivaldybių atsiskaitymas už sunaudotus energetinius išteklius
+1. Savivaldybės užtikrina, kad būtų
+laiku atsiskaitoma už sunaudotus energetinius išteklius.
+2. Jeigu biudžetinių įstaigų skola
+šilumos tinklų specialiosios paskirties akcinėms bendrovėms tęsiasi ilgiau kaip
+30 dienų, ją Finansų ministerija padengia iš savivaldybių biudžetams
+priklausančių lėšų.
 
-1. Savivaldybės užtikrina, kad būtų laiku
-atsiskaitoma už sunaudotus energetinius išteklius.
-2. Jeigu biudžetinių įstaigų skola šilumos tinklų
-specialiosios paskirties akcinėms bendrovėms tęsiasi ilgiau kaip 30 dienų, ją
-Finansų ministerija padengia iš savivaldybių biudžetams priklausančių lėšų.
-13 straipsnis. Valstybės
-skolinimosi ir paskolų grąžinimo mastai
+13
+straipsnis. Valstybės skolinimosi ir paskolų grąžinimo mastai
+Nustatyti skolintų lėšų pajamas iki
+3281500 tūkst. Litų, skolintų lėšų išlaidas - 2012500 tūkst. Litų valstybės
+vardu gautoms skolintoms lėšoms grąžinti ir Lietuvos Respublikos įstatymų
+pripažintai valstybės vidaus skolai dengti.
 
-Nustatyti skolintų lėšų pajamas iki 3281500 tūkst.
-litų, skolintų lėšų išlaidas - 2012500 tūkst. litų valstybės vardu gautoms
-skolintoms lėšoms grąžinti ir Lietuvos Respublikos įstatymų pripažintai
-valstybės vidaus skolai dengti.
+14
+straipsnis. Savivaldybių 1997 metais nepanaudotų asignavimų grąžinimas į
+valstybės biudžetą
+1997 metais nepanaudoti pagal tikslinę
+paskirtį asignavimai kapitalo investicijoms, kurių sąmatinė kaina viršija 5000
+tūkst. Litų, gamtosaugos objektams finansuoti ir paskoloms su valstybės
+garantija grąžinti bei palūkanoms mokėti, sumažinti 1997 metais į savivaldybių
+biudžetus negautų pajamų suma (palyginti su pajamomis, nustatytomis tvirtinant
+atskaitymų į savivaldybių biudžetus normatyvus), grąžinami į valstybės
+biudžetą.
 
-14 straipsnis.
-Savivaldybių 1997 metais nepanaudotų asignavimų grąžinimas į valstybės biudžetą
-
-1997 metais nepanaudoti pagal tikslinę paskirtį
-asignavimai kapitalo investicijoms, kurių sąmatinė kaina viršija 5000 tūkst.
-litų, gamtosaugos objektams finansuoti ir paskoloms su valstybės garantija
-grąžinti bei palūkanoms mokėti, sumažinti 1997 metais į savivaldybių biudžetus
-negautų pajamų suma (palyginti su pajamomis, nustatytomis tvirtinant atskaitymų
-į savivaldybių biudžetus normatyvus), grąžinami į valstybės biudžetą.
-
-15 straipsnis.
-Leidimas asignavimų valdytojams perskirstyti išlaidas pagal biudžeto išlaidų
-funkcijas
-
-Asignavimų valdytojams leidžiama perskirstyti
-išlaidas pagal biudžeto išlaidų funkcijas.
-
-Straipsnio pakeitimai:
+15
+straipsnis. Leidimas asignavimų valdytojams perskirstyti išlaidas pagal biudžeto
+išlaidų funkcijas
+Asignavimų valdytojams leidžiama
+perskirstyti išlaidas pagal biudžeto išlaidų funkcijas.
+Straipsnio
+pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
 
-Skelbiu šį Lietuvos Respublikos Seimo priimtą
-įstatymą.
+Skelbiu šį Lietuvos Respublikos Seimo
+priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                  ALGIRDAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS
 BRAZAUSKAS
 
-                                              Lietuvos
+                                                                                                                          Lietuvos
 Respublikos
-                                              1997
-m. gruodžio 2 d.
-                                              įstatymo
+                                                                                            1997
+m. Gruodžio 2 d.
+                                                                                            Įstatymo
 Nr.VIII-547
-                                              1
+                                                                                            1
 priedėlis
 
 LIETUVOS
 RESPUBLIKOS 1998 METŲ
 VALSTYBĖS
 BIUDŽETAS
-tūkst. Lt
+Tūkst. Lt
 
 Pajamos
 
 Iš viso
 
-MOKESTINĖS PAJAMOS
+MOKESTINĖS
+  PAJAMOS
 
-Juridinių asmenų pelno
-  mokestis
+Juridinių
+  asmenų pelno mokestis
 
 610592
 
-Pridėtinės vertės mokestis
+Pridėtinės
+  vertės mokestis
 
 3829172
 
@@ -285,52 +279,56 @@ Akcizai
 
 1334000
 
-Tarptautinės prekybos ir
-  sandorių mokesčiai
+Tarptautinės
+  prekybos ir sandorių mokesčiai
 
 267290
 
-Konsulinis mokestis
+Konsulinis
+  mokestis
 
 35000
 
-Žyminis mokestis
+Žyminis
+  mokestis
 
 118157
 
-NEMOKESTINĖS PAJAMOS
+NEMOKESTINĖS
+  PAJAMOS
 
-Lietuvos banko likutinis
-  pelnas
+Lietuvos banko
+  likutinis pelnas
 
 9065
 
-Mokestis už valstybinius
-  gamtos išteklius
+Mokestis už
+  valstybinius gamtos išteklius
 
 30472
 
-Palūkanos už valstybės
-  kapitalo naudojimą
+Palūkanos už
+  valstybės kapitalo naudojimą
 
 12364
 
-Gautos palūkanos už
-  paskolas ūkiniams subjektams
+Gautos
+  palūkanos už paskolas ūkiniams subjektams
 
 170856
 
-Dividendai už akcijas
+Dividendai už
+  akcijas
 
 77197
 
-Pajamos iš baudų ir
-  konfiskacijos
+Pajamos iš
+  baudų ir konfiskacijos
 
 13448
 
-Mokestis už aplinkos
-  teršimą
+Mokestis už
+  aplinkos teršimą
 
 20147
 
@@ -342,8 +340,8 @@ IŠ VISO
 
 6588108
 
-Biudžeto lėšų 1998 m.
-  sausio 1 d. likutis
+Biudžeto lėšų
+  1998 m. Sausio 1 d. Likutis
 
 123854
 
@@ -353,9 +351,9 @@ IŠ VISO
 
 IŠLAIDOS
 
-                                                    1
+                                                                                                        1
    priedėlio tęsinys
-tūkst.
+Tūkst.
    Lt
 
 Iš jų
@@ -367,19 +365,19 @@ Ministerijų,
 Iš
    viso
 
-paprastosios
+Paprastosios
    išlaidos
 
-nepapras-tosios
+Nepapras-tosios
    išlaidos
 
-valdytojų
+Valdytojų
    pavadinimas
 
-iš
+Iš
    viso
 
-iš
+Iš
    jų darbo užmokestis
 
 Lietuvos Respublikos Prezidentūra
@@ -422,7 +420,8 @@ Seimo kontrolierių įstaiga
 
 120
 
-Lietuvos Respublikos Konstitucinis Teismas
+Lietuvos Respublikos Konstitucinis
+  Teismas
 
 4730
 
@@ -432,7 +431,8 @@ Lietuvos Respublikos Konstitucinis Teismas
 
 150
 
-Lietuvos Respublikos valstybės kontrolė
+Lietuvos Respublikos valstybės
+  kontrolė
 
 12785
 
@@ -440,8 +440,8 @@ Lietuvos Respublikos valstybės kontrolė
 
 9529
 
-Valstybinė lietuvių kalbos komisija prie Lietuvos
-  Respublikos Seimo
+Valstybinė lietuvių kalbos komisija
+  prie Lietuvos Respublikos Seimo
 
 4212
 
@@ -491,7 +491,8 @@ Valstybinė paminklosaugos komisija
 
 343
 
-Lietuvos Respublikos vertybinių popierių komisija
+Lietuvos Respublikos vertybinių
+  popierių komisija
 
 3538
 
@@ -501,7 +502,8 @@ Lietuvos Respublikos vertybinių popierių komisija
 
 200
 
-Lietuvos Respublikos Vyriausybės kanceliarija
+Lietuvos Respublikos Vyriausybės
+  kanceliarija
 
 17551
 
@@ -511,8 +513,8 @@ Lietuvos Respublikos Vyriausybės kanceliarija
 
 487
 
-Valstybinė energetikos išteklių kainų ir
-  energetinės veiklos kontrolės komisija
+Valstybinė energetikos išteklių kainų
+  ir energetinės veiklos kontrolės komisija
 
 1373
 
@@ -564,7 +566,8 @@ Kultūros ministerija
 
 8878
 
-Socialinės apsaugos ir darbo ministerija
+Socialinės apsaugos ir darbo
+  ministerija
 
 555283
 
@@ -624,8 +627,7 @@ Teisingumo ministerija
 
 4150
 
-Užsienio
-  reikalų ministerija
+Užsienio reikalų ministerija
 
 112883
 
@@ -635,8 +637,8 @@ Užsienio
 
 12593
 
-Valdymo reformų ir savivaldybių reikalų
-  ministerija
+Valdymo reformų ir savivaldybių
+  reikalų ministerija
 
 15516
 
@@ -646,8 +648,7 @@ Valdymo reformų ir savivaldybių reikalų
 
 3418
 
-Vidaus
-  reikalų ministerija
+Vidaus reikalų ministerija
 
 148576
 
@@ -657,8 +658,7 @@ Vidaus
 
 20045
 
-Žemės
-  ūkio ministerija
+Žemės ūkio ministerija
 
 560415
 
@@ -670,7 +670,8 @@ Vidaus
 
 II. Apskritys
 
-Alytaus apskrities viršininko administracija
+Alytaus apskrities viršininko
+  administracija
 
 23472
 
@@ -680,19 +681,21 @@ Alytaus apskrities viršininko administracija
 
 3722
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 2850
 
 2850
 
-         žemės reformai vykdyti
+         Žemės reformai vykdyti
 
 3616
 
 3616
 
-Kauno apskrities viršininko administracija
+Kauno apskrities viršininko
+  administracija
 
 42246
 
@@ -702,19 +705,20 @@ Kauno apskrities viršininko administracija
 
 9852
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų kalkinimui
 
 8553
 
 8553
 
-         žemės reformai vykdyti
+         Žemės reformai vykdyti
 
 5000
 
 5000
 
-Klaipėdos apskrities viršininko administracija
+Klaipėdos apskrities viršininko
+  administracija
 
 37931
 
@@ -724,19 +728,20 @@ Klaipėdos apskrities viršininko administracija
 
 12972
 
-iš jų:melioracijai ir dirvų kalkinimui
+Iš jų:melioracijai ir dirvų kalkinimui
 
 9617
 
 9617
 
-        žemės reformai vykdyti
+        Žemės reformai vykdyti
 
 2963
 
 2963
 
-Marijampolės apskrities viršininko administracija
+Marijampolės apskrities viršininko
+  administracija
 
 20449
 
@@ -746,19 +751,21 @@ Marijampolės apskrities viršininko administracija
 
 6345
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 5470
 
 5470
 
-         žemės reformai vykdyti
+         Žemės reformai vykdyti
 
 3398
 
 3398
 
-Panevėžio apskrities viršininko administracija
+Panevėžio apskrities viršininko
+  administracija
 
 31724
 
@@ -768,19 +775,21 @@ Panevėžio apskrities viršininko administracija
 
 9610
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 9268
 
 9268
 
-         žemės reformai vykdyti
+         Žemės reformai vykdyti
 
 5450
 
 5450
 
-Šiaulių apskrities viršininko administracija
+Šiaulių apskrities viršininko
+  administracija
 
 37175
 
@@ -790,19 +799,21 @@ iš jų: melioracijai ir dirvų kalkinimui
 
 12331
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 10943
 
 10943
 
-žemės reformai vykdyti
+Žemės reformai vykdyti
 
 4398
 
 4398
 
-Tauragės apskrities viršininko  administracija
+Tauragės apskrities viršininko
+  administracija
 
 14906
 
@@ -812,19 +823,21 @@ Tauragės apskrities viršininko  administracija
 
 4695
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 4439
 
 4439
 
-          žemės reformai vykdyti
+          Žemės reformai vykdyti
 
 2787
 
 2787
 
-Telšių apskrities viršininko administracija
+Telšių apskrities viršininko
+  administracija
 
 24936
 
@@ -834,19 +847,21 @@ Telšių apskrities viršininko administracija
 
 10933
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 5632
 
 5632
 
-        žemės reformai vykdyti
+        Žemės reformai vykdyti
 
 2782
 
 2782
 
-Utenos apskrities viršininko administracija
+Utenos apskrities viršininko
+  administracija
 
 25629
 
@@ -856,19 +871,21 @@ Utenos apskrities viršininko administracija
 
 7049
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 6026
 
 6026
 
-        žemės reformai vykdyti
+        Žemės reformai vykdyti
 
 4478
 
 4478
 
-Vilniaus apskrities viršininko administracija
+Vilniaus apskrities viršininko
+  administracija
 
 52451
 
@@ -878,23 +895,24 @@ Vilniaus apskrities viršininko administracija
 
 9824
 
-iš jų: melioracijai ir dirvų kalkinimui
+Iš jų: melioracijai ir dirvų
+  kalkinimui
 
 7822
 
 7822
 
-         žemės reformai vykdyti
+         Žemės reformai vykdyti
 
 5361
 
 5361
 
-III. Departamentai, tarnybos ir
-  inspekcijos
+III. Departamentai,
+  tarnybos ir inspekcijos
 
-Lietuvos archyvų departamentas prie Lietuvos
-  Respublikos Vyriausybės
+Lietuvos archyvų departamentas prie
+  Lietuvos Respublikos Vyriausybės
 
 10376
 
@@ -904,8 +922,8 @@ Lietuvos archyvų departamentas prie Lietuvos
 
 1252
 
-Europos teisės departamentas prie Lietuvos
-  Respublikos Vyriausybės
+Europos teisės departamentas prie
+  Lietuvos Respublikos Vyriausybės
 
 1468
 
@@ -913,8 +931,8 @@ Europos teisės departamentas prie Lietuvos
 
 832
 
-Europos komitetas prie Lietuvos Respublikos
-  Vyriausybės
+Europos komitetas prie Lietuvos
+  Respublikos Vyriausybės
 
 3680
 
@@ -924,8 +942,8 @@ Europos komitetas prie Lietuvos Respublikos
 
 100
 
-Kūno kultūros ir sporto departamentas prie
-  Lietuvos Respublikos Vyriausybės
+Kūno kultūros ir sporto departamentas
+  prie Lietuvos Respublikos Vyriausybės
 
 32989
 
@@ -946,8 +964,8 @@ Regioninių problemų ir tautinių mažumų
 
 4022
 
-Statistikos departamentas prie Lietuvos
-  Respublikos Vyriausybės
+Statistikos departamentas prie
+  Lietuvos Respublikos Vyriausybės
 
 19017
 
@@ -957,7 +975,8 @@ Statistikos departamentas prie Lietuvos
 
 4311
 
-Teismų departamentas prie Teisingumo ministerijos
+Teismų departamentas prie Teisingumo
+  ministerijos
 
 1440
 
@@ -967,8 +986,8 @@ Teismų departamentas prie Teisingumo ministerijos
 
 425
 
-Mokslo ir studijų departamentas prie Švietimo ir
-  mokslo ministerijos
+Mokslo ir studijų departamentas prie
+  Švietimo ir mokslo ministerijos
 
 380
 
@@ -976,8 +995,8 @@ Mokslo ir studijų departamentas prie Švietimo ir
 
 292
 
-Valstybinė geodezijos ir kartografijos tarnyba
-  prie Lietuvos Respublikos Vyriausybės
+Valstybinė geodezijos ir kartografijos
+  tarnyba prie Lietuvos Respublikos Vyriausybės
 
 5876
 
@@ -987,8 +1006,8 @@ Valstybinė geodezijos ir kartografijos tarnyba
 
 30
 
-Valstybinė konkurencijos ir vartotojų teisių
-  gynimo tarnyba prie Lietuvos Respublikos Vyriausybės
+Valstybinė konkurencijos ir vartotojų
+  teisių gynimo tarnyba prie Lietuvos Respublikos Vyriausybės
 
 2005
 
@@ -998,8 +1017,8 @@ Valstybinė konkurencijos ir vartotojų teisių
 
 140
 
-Valstybinė tabako ir alkoholio kontrolės tarnyba
-  prie Lietuvos Respublikos Vyriausybės
+Valstybinė tabako ir alkoholio
+  kontrolės tarnyba prie Lietuvos Respublikos Vyriausybės
 
 1503
 
@@ -1009,8 +1028,8 @@ Valstybinė tabako ir alkoholio kontrolės tarnyba
 
 100
 
-Viešųjų pirkimų tarnyba prie Lietuvos Respublikos
-  Vyriausybės
+Viešųjų pirkimų tarnyba prie Lietuvos
+  Respublikos Vyriausybės
 
 1149
 
@@ -1039,7 +1058,8 @@ Lietuvos ekonominės plėtros agentūra
 
 1511
 
-Lietuvos Respublikos valstybės saugumo departamentas
+Lietuvos Respublikos valstybės saugumo
+  departamentas
 
 19612
 
@@ -1059,7 +1079,8 @@ Valstybinė veterinarijos tarnyba
 
 5233
 
-Valstybinė atominės energetikos saugos inspekcija
+Valstybinė atominės energetikos saugos
+  inspekcija
 
 2730
 
@@ -1069,8 +1090,8 @@ Valstybinė atominės energetikos saugos inspekcija
 
 30
 
-Lietuvos valstybinė kokybės inspekcija prie
-  Valstybinės konkurencijos ir vartotojų teisių gynimo tarnybos
+Lietuvos valstybinė kokybės inspekcija
+  prie Valstybinės konkurencijos ir vartotojų teisių gynimo tarnybos
 
 6058
 
@@ -1080,8 +1101,8 @@ Lietuvos valstybinė kokybės inspekcija prie
 
 256
 
-Vyriausybinių ryšių centras prie Lietuvos
-  Respublikos valstybės saugumo departamento
+Vyriausybinių ryšių centras prie
+  Lietuvos Respublikos valstybės saugumo departamento
 
 6721
 
@@ -1091,13 +1112,14 @@ Vyriausybinių ryšių centras prie Lietuvos
 
 1532
 
-IV. Įmonės ir organizacijos
+IV. Įmonės ir
+  organizacijos
 
-Aplinkos ministerijos reguliavimo
-  sritis
+Aplinkos ministerijos
+  reguliavimo sritis
 
-Miškų ir saugomų teritorijų departamentas prie
-  Aplinkos ministerijos
+Miškų ir saugomų teritorijų
+  departamentas prie Aplinkos ministerijos
 
 6379
 
@@ -1107,8 +1129,8 @@ Miškų ir saugomų teritorijų departamentas prie
 
 1817
 
-Lietuvos hidrometeorologijos tarnyba prie Aplinkos
-  ministerijos
+Lietuvos hidrometeorologijos tarnyba
+  prie Aplinkos ministerijos
 
 6683
 
@@ -1118,8 +1140,8 @@ Lietuvos hidrometeorologijos tarnyba prie Aplinkos
 
 50
 
-Lietuvos geologijos tarnyba prie Aplinkos
-  ministerijos
+Lietuvos geologijos tarnyba prie
+  Aplinkos ministerijos
 
   5960
 
@@ -1136,8 +1158,8 @@ Valstybės įmonė “Statybos produkcijos
 
 40
 
-Valstybinė teritorijų planavimo ir statybos
-  inspekcija prie Aplinkos ministerijos
+Valstybinė teritorijų planavimo ir
+  statybos inspekcija prie Aplinkos ministerijos
 
 817
 
@@ -1147,17 +1169,18 @@ Valstybinė teritorijų planavimo ir statybos
 
 100
 
-Žemės ir kito nekilnojamojo turto kadastro ir
-  registro valstybės įmonė
+Žemės ir kito nekilnojamojo turto
+  kadastro ir registro valstybės įmonė
 
 3000
 
 3000
 
-Finansų ministerijos reguliavimo
-  sritis
+Finansų ministerijos
+  reguliavimo sritis
 
-Muitinės departamentas prie Finansų ministerijos
+Muitinės departamentas prie Finansų
+  ministerijos
 
 104639
 
@@ -1177,7 +1200,8 @@ Finansų ministerijos mokymo centras
 
 425
 
-Revizijų departamentas prie Finansų ministerijos
+Revizijų departamentas prie Finansų
+  ministerijos
 
 6981
 
@@ -1185,8 +1209,8 @@ Revizijų departamentas prie Finansų ministerijos
 
 4953
 
-Valstybinė mokesčių inspekcija prie Finansų
-  ministerijos
+Valstybinė mokesčių inspekcija prie
+  Finansų ministerijos
 
 120784
 
@@ -1196,8 +1220,8 @@ Valstybinė mokesčių inspekcija prie Finansų
 
 10884
 
-Komisija privalomam registruoti turtui įvertinti
-  prie Finansų ministerijos
+Komisija privalomam registruoti turtui
+  įvertinti prie Finansų ministerijos
 
 240
 
@@ -1207,8 +1231,8 @@ Komisija privalomam registruoti turtui įvertinti
 
 15
 
-Valstybės dokumentų technologinės apsaugos tarnyba
-  prie Finansų ministerijos
+Valstybės dokumentų technologinės
+  apsaugos tarnyba prie Finansų ministerijos
 
 3108
 
@@ -1218,7 +1242,8 @@ Valstybės dokumentų technologinės apsaugos tarnyba
 
 50
 
-Viešoji įstaiga "Būsto kreditavimo fondas”
+Viešoji įstaiga "Būsto
+  kreditavimo fondas”
 
 8300
 
@@ -1230,11 +1255,11 @@ Lietuvos prabavimo rūmai
 
 812
 
-Kultūros ministerijos reguliavimo
-  sritis
+Kultūros ministerijos
+  reguliavimo sritis
 
-Kultūros ministerijos Kultūros vertybių apsaugos
-  departamentas
+Kultūros ministerijos Kultūros
+  vertybių apsaugos departamentas
 
 24164
 
@@ -1284,7 +1309,8 @@ Lietuvos dailės muziejus
 
 1400
 
-Valstybinis M.K.Čiurlionio dailės muziejus
+Valstybinis M.K.Čiurlionio dailės
+  muziejus
 
 3332
 
@@ -1300,11 +1326,11 @@ Vilniaus pilių direkcija
 
 13478
 
-Socialinės apsaugos ir darbo
-  ministerijos reguliavimo sritis
+Socialinės apsaugos ir
+  darbo ministerijos reguliavimo sritis
 
-Technikos priežiūros tarnyba prie Socialinės
-  apsaugos ir darbo  ministerijos
+Technikos priežiūros tarnyba prie
+  Socialinės apsaugos ir darbo  ministerijos
 
 1593
 
@@ -1314,8 +1340,8 @@ Technikos priežiūros tarnyba prie Socialinės
 
 250
 
-Vaikų teisių apsaugos tarnyba prie Socialinės
-  apsaugos ir darbo ministerijos
+Vaikų teisių apsaugos tarnyba prie
+  Socialinės apsaugos ir darbo ministerijos
 
 207
 
@@ -1325,8 +1351,8 @@ Vaikų teisių apsaugos tarnyba prie Socialinės
 
 15
 
-Valstybinė darbo inspekcija prie Socialinės
-  apsaugos ir darbo ministerijos
+Valstybinė darbo inspekcija prie
+  Socialinės apsaugos ir darbo ministerijos
 
 4502
 
@@ -1336,8 +1362,8 @@ Valstybinė darbo inspekcija prie Socialinės
 
 100
 
-Susisiekimo ministerijos reguliavimo
-  sritis
+Susisiekimo ministerijos
+  reguliavimo sritis
 
 Lietuvos valstybinė tiltų inspekcija
 
@@ -1347,7 +1373,8 @@ Lietuvos valstybinė tiltų inspekcija
 
 90
 
-Valstybės įmonė Vidaus vandens kelių direkcija
+Valstybės įmonė Vidaus vandens kelių
+  direkcija
 
 9230
 
@@ -1355,7 +1382,8 @@ Valstybės įmonė Vidaus vandens kelių direkcija
 
 1994
 
-Valstybinė vidaus vandenų laivybos inspekcija
+Valstybinė vidaus vandenų laivybos
+  inspekcija
 
 688
 
@@ -1363,8 +1391,8 @@ Valstybinė vidaus vandenų laivybos inspekcija
 
 300
 
-Specialiosios paskirties akcinė bendrovė
-  "Lietuvos geležinkeliai"
+Specialiosios paskirties akcinė
+  bendrovė "Lietuvos geležinkeliai"
 
 24773
 
@@ -1394,7 +1422,8 @@ Valstybės įmonė Vilniaus aerouostas
 
 84
 
-Aviakompanija "Lietuvos avialinijos"
+Aviakompanija "Lietuvos
+  avialinijos"
 
 14255
 
@@ -1402,14 +1431,15 @@ Aviakompanija "Lietuvos avialinijos"
 
 11788
 
-Valstybės įmonė "Lietuvos paštas"
+Valstybės įmonė "Lietuvos
+  paštas"
 
 7773
 
 7773
 
-Sveikatos apsaugos ministerijos
-  reguliavimo sritis
+Sveikatos apsaugos
+  ministerijos reguliavimo sritis
 
 Valstybinė ligonių kasa
 
@@ -1417,10 +1447,11 @@ Valstybinė ligonių kasa
 
 497388
 
-Ūkio ministerijos reguliavimo sritis
+Ūkio ministerijos
+  reguliavimo sritis
 
-Energetikos valstybinė inspekcija prie Ūkio
-  ministerijos
+Energetikos valstybinė inspekcija prie
+  Ūkio ministerijos
 
 2480
 
@@ -1436,17 +1467,18 @@ Uždaroji akcinė bendrovė “Geoterma”
 
 3120
 
-Valstybės įmonė Ignalinos atominė elektrinė
+Valstybės įmonė Ignalinos atominė
+  elektrinė
 
 20000
 
 20000
 
-Valdymo reformų ir savivaldybių
-  reikalų ministerijos reguliavimo sritis
+Valdymo reformų ir
+  savivaldybių reikalų ministerijos reguliavimo sritis
 
-Lietuvos standartizacijos departamentas prie
-  Valdymo reformų ir savivaldybių reikalų ministerijos
+Lietuvos standartizacijos
+  departamentas prie Valdymo reformų ir savivaldybių reikalų ministerijos
 
 2191
 
@@ -1475,9 +1507,9 @@ Lietuvos metrologijos inspekcija
 
 406
 
-Viešoji įstaiga valstybės ir savivaldybių
-  tarnautojų mokymo centras "Dainava" prie Valdymo reformų ir
-  savivaldybių reikalų ministerijos
+Viešoji įstaiga valstybės ir
+  savivaldybių tarnautojų mokymo centras "Dainava" prie Valdymo
+  reformų ir savivaldybių reikalų ministerijos
 
 337
 
@@ -1487,15 +1519,15 @@ Viešoji įstaiga valstybės ir savivaldybių
 
 75
 
-Viešoji organizacija "Valstybės tarnautojų
-  tobulinimosi centras"
+Viešoji organizacija "Valstybės
+  tarnautojų tobulinimosi centras"
 
 152
 
 152
 
-Nacionalinis akreditacijos biuras prie Valdymo
-  reformų ir savivaldybių reikalų ministerijos
+Nacionalinis akreditacijos biuras prie
+  Valdymo reformų ir savivaldybių reikalų ministerijos
 
 156
 
@@ -1503,8 +1535,8 @@ Nacionalinis akreditacijos biuras prie Valdymo
 
 101
 
-Valstybinis turizmo departamentas prie Valdymo
-  reformų ir savivaldybių reikalų ministerijos
+Valstybinis turizmo departamentas prie
+  Valdymo reformų ir savivaldybių reikalų ministerijos
 
 1657
 
@@ -1514,8 +1546,8 @@ Valstybinis turizmo departamentas prie Valdymo
 
 10
 
-Valstybinė duomenų apsaugos inspekcija prie
-  Valdymo reformų ir savivaldybių reikalų ministerijos
+Valstybinė duomenų apsaugos inspekcija
+  prie Valdymo reformų ir savivaldybių reikalų ministerijos
 
 466
 
@@ -1525,12 +1557,12 @@ Valstybinė duomenų apsaugos inspekcija prie
 
 85
 
-Vidaus reikalų ministerijos
-  reguliavimo sritis
+Vidaus reikalų
+  ministerijos reguliavimo sritis
 
-Lietuvos Respublikos Prezidento, Seimo Pirmininko,
-  Ministro Pirmininko ir oficialių svečių apsaugos departamentas prie Vidaus
-  reikalų ministerijos
+Lietuvos Respublikos Prezidento, Seimo
+  Pirmininko, Ministro Pirmininko ir oficialių svečių apsaugos departamentas
+  prie Vidaus reikalų ministerijos
 
 23778
 
@@ -1540,8 +1572,8 @@ Lietuvos Respublikos Prezidento, Seimo Pirmininko,
 
 2300
 
-Priešgaisrinės apsaugos departamentas prie Vidaus
-  reikalų ministerijos
+Priešgaisrinės apsaugos departamentas
+  prie Vidaus reikalų ministerijos
 
 101895
 
@@ -1551,8 +1583,8 @@ Priešgaisrinės apsaugos departamentas prie Vidaus
 
 18874
 
-Pasienio policijos departamentas prie Vidaus reikalų
-  ministerijos
+Pasienio policijos departamentas prie
+  Vidaus reikalų ministerijos
 
 133726
 
@@ -1562,8 +1594,8 @@ Pasienio policijos departamentas prie Vidaus reikalų
 
 32016
 
-Pataisos reikalų departamentas prie Vidaus reikalų
-  ministerijos
+Pataisos reikalų departamentas prie
+  Vidaus reikalų ministerijos
 
 130359
 
@@ -1573,8 +1605,8 @@ Pataisos reikalų departamentas prie Vidaus reikalų
 
 17651
 
-Specialiųjų tyrimų tarnyba prie Vidaus reikalų
-  ministerijos
+Specialiųjų tyrimų tarnyba prie Vidaus
+  reikalų ministerijos
 
 15783
 
@@ -1582,8 +1614,8 @@ Specialiųjų tyrimų tarnyba prie Vidaus reikalų
 
 9650
 
-Mokesčių policijos departamentas prie Vidaus
-  reikalų ministerijos
+Mokesčių policijos departamentas prie
+  Vidaus reikalų ministerijos
 
 9728
 
@@ -1591,8 +1623,8 @@ Mokesčių policijos departamentas prie Vidaus
 
 6716
 
-Policijos departamentas prie Vidaus reikalų
-  ministerijos
+Policijos departamentas prie Vidaus
+  reikalų ministerijos
 
 405695
 
@@ -1602,11 +1634,11 @@ Policijos departamentas prie Vidaus reikalų
 
 580
 
-Žemės ūkio ministerijos reguliavimo
-  sritis
+Žemės ūkio ministerijos
+  reguliavimo sritis
 
-Žemėtvarkos ir teisės departamentas prie Žemės
-  ūkio ministerijos
+Žemėtvarkos ir teisės departamentas
+  prie Žemės ūkio ministerijos
 
 7762
 
@@ -1630,14 +1662,15 @@ Valstybės įmonė “Pieno tyrimai”
 
 75
 
-Kompleksinio kokybės bandymo centras UAB
-  “Labtarna”
+Kompleksinio kokybės bandymo centras
+  UAB “Labtarna”
 
 70
 
 70
 
-V. Teisėsaugos institucijos
+V. Teisėsaugos
+  institucijos
 
 Lietuvos Aukščiausiasis Teismas
 
@@ -1669,7 +1702,8 @@ Teismai (Teisingumo ministerija)
 
 10600
 
-Hipotekos įstaigos (Teisingumo ministerija)
+Hipotekos įstaigos (Teisingumo
+  ministerija)
 
 10394
 
@@ -1679,8 +1713,8 @@ Hipotekos įstaigos (Teisingumo ministerija)
 
 3875
 
-Teismai (Teismų departamentas prie Teisingumo
-  ministerijos)
+Teismai (Teismų departamentas prie
+  Teisingumo ministerijos)
 
 3000
 
@@ -1690,8 +1724,8 @@ Teismai (Teismų departamentas prie Teisingumo
 
 2500
 
-VI. Švietimo, kultūros ir kitos
-  įstaigos bei organizacijos
+VI. Švietimo, kultūros ir
+  kitos įstaigos bei organizacijos
 
 Lietuvos technikos biblioteka
 
@@ -1713,7 +1747,8 @@ Lietuvos medicinos biblioteka
 
 220
 
-Spaudos, radijo ir televizijos rėmimo fondas
+Spaudos, radijo ir televizijos rėmimo
+  fondas
 
 4452
 
@@ -1743,8 +1778,8 @@ Valstybinė privatizavimo agentūra
 
 25
 
-Lietuvos smulkaus ir vidutinio verslo plėtros
-  agentūra
+Lietuvos smulkaus ir vidutinio verslo
+  plėtros agentūra
 
 208
 
@@ -1752,8 +1787,8 @@ Lietuvos smulkaus ir vidutinio verslo plėtros
 
 95
 
-Lietuvos gyventojų genocido ir rezistencijos
-  tyrimo centras
+Lietuvos gyventojų genocido ir
+  rezistencijos tyrimo centras
 
 6375
 
@@ -1763,8 +1798,8 @@ Lietuvos gyventojų genocido ir rezistencijos
 
 2516
 
-Lietuvos gyventojų genocido ir rezistencijos
-  tyrimo, aukų rėmimo ir įamžinimo fondas
+Lietuvos gyventojų genocido ir
+  rezistencijos tyrimo, aukų rėmimo ir įamžinimo fondas
 
 594
 
@@ -1774,7 +1809,8 @@ Lietuvos gyventojų genocido ir rezistencijos
 
 16
 
-Lietuvos nacionalinis radijas ir televizija
+Lietuvos nacionalinis radijas ir
+  televizija
 
 46842
 
@@ -1782,9 +1818,9 @@ Lietuvos nacionalinis radijas ir televizija
 
 6200
 
-iš jų: Lietuvos nacionalinė radijo ir
+Iš jų: Lietuvos nacionalinė radijo ir
 
-         televizijos taryba
+         Televizijos taryba
 
 141
 
@@ -1800,7 +1836,8 @@ Valstybinis patentų biuras
 
 100
 
-Valstybės įmonė poilsio namai "Baltija"
+Valstybės įmonė poilsio namai
+  "Baltija"
 
 2266
 
@@ -1810,7 +1847,8 @@ Valstybės įmonė poilsio namai "Baltija"
 
 100
 
-Valstybės įmonė sanatorija "Lietuva"
+Valstybės įmonė sanatorija
+  "Lietuva"
 
 118
 
@@ -1824,15 +1862,15 @@ Valstybės įmonė "Greminta"
 
 416
 
-Lietuvos Respublikos Vyriausybės kanceliarijos
-  Specialiosios paskirties akcinė komunalinių paslaugų bendrovė
+Lietuvos Respublikos Vyriausybės
+  kanceliarijos Specialiosios paskirties akcinė komunalinių paslaugų bendrovė
 
 889
 
 889
 
-Lietuvos tūkstantmečio minėjimo direkcija prie
-  Lietuvos Respublikos Prezidento kanceliarijos
+Lietuvos tūkstantmečio minėjimo
+  direkcija prie Lietuvos Respublikos Prezidento kanceliarijos
 
 915
 
@@ -1852,7 +1890,8 @@ Mokslininkų rūmai
 
 10
 
-Lietuvių grįžimo į Tėvynę informacijos centras
+Lietuvių grįžimo į Tėvynę informacijos
+  centras
 
 190
 
@@ -1862,8 +1901,8 @@ Lietuvių grįžimo į Tėvynę informacijos centras
 
 42
 
-Specialiosios paskirties akcinė bendrovė
-  “Autoūkis”
+Specialiosios paskirties akcinė
+  bendrovė “Autoūkis”
 
 200
 
@@ -1885,7 +1924,7 @@ Mokslas ir studijos
 
 34613
 
-iš jų: kunigų seminarijos
+Iš jų: kunigų seminarijos
 
 1523
 
@@ -1898,15 +1937,15 @@ Lietuvos vartotojų kooperatyvų sąjunga
 
 170
 
-Vilniaus apskrities visuomeninio judėjimo “Stabdyk
-  nusikalstamumą” koordinacinis štabas
+Vilniaus apskrities visuomeninio
+  judėjimo “Stabdyk nusikalstamumą” koordinacinis štabas
 
 96
 
 96
 
-Lietuvos invalidų reikalų taryba prie Lietuvos
-  Respublikos Vyriausybės
+Lietuvos invalidų reikalų taryba prie
+  Lietuvos Respublikos Vyriausybės
 
 31768
 
@@ -1928,8 +1967,8 @@ Lietuvos raudonojo kryžiaus draugija
 
 1513
 
-Tradicinių religinių bendrijų maldos namams
-  atstatyti ir kitoms reikmėms
+Tradicinių religinių bendrijų maldos
+  namams atstatyti ir kitoms reikmėms
 
 6783
 
@@ -1937,7 +1976,8 @@ Tradicinių religinių bendrijų maldos namams
 
 1650
 
-Marijampolės krikščioniškosios kultūros centras
+Marijampolės krikščioniškosios
+  kultūros centras
 
 1630
 
@@ -1947,64 +1987,67 @@ Marijampolės krikščioniškosios kultūros centras
 
 1000
 
-Lietuvos invalidų draugijos centro taryba
-
-435
-
-435
-
-Lietuvos aklųjų ir silpnaregių sąjungos centro
+Lietuvos invalidų draugijos centro
   taryba
 
-50
+435
+
+435
+
+Lietuvos aklųjų ir silpnaregių
+  sąjungos centro taryba
 
 50
 
-Nusikalstamumo prevencijos Lietuvoje centras
+50
+
+Nusikalstamumo prevencijos Lietuvoje
+  centras
 
 481
 
 481
 
-Gyventojams taikomų padidėjusių šiluminės ir
-  elektros energijos kainų dalinis kompensavimas (Finansų ministerija)
+Gyventojams taikomų padidėjusių
+  šiluminės ir elektros energijos kainų dalinis kompensavimas (Finansų
+  ministerija)
 
 108500
 
 108500
 
-Bendrasis paramos gyvenamiesiems namams, butams
-  statyti arba pirkti fondas
+Bendrasis paramos gyvenamiesiems
+  namams, butams statyti arba pirkti fondas
 
 3000
 
 3000
 
-Išmokos žalai atlyginti, kai ši prievolė pereina
-  valstybei (Finansų ministerija)
+Išmokos žalai atlyginti, kai ši
+  prievolė pereina valstybei (Finansų ministerija)
 
 500
 
 500
 
-Kompensacijos asmenims, patyrusiems žalą
-  likviduojant Černobylio atominės elektrinės avarijos padarinius (Finansų
+Kompensacijos asmenims, patyrusiems
+  žalą likviduojant Černobylio atominės elektrinės avarijos padarinius (Finansų
   ministerija)
 
 1400
 
 1400
 
-Vienkartinės kompensacijos žuvusiųjų šeimoms ir
-  nukentėjusiems nuo 1991 m. sausio 11-13 dienomis  įvykdytos agresijos ir
-  vėlesnių įvykių (Krašto  apsaugos ministerija)
+Vienkartinės kompensacijos žuvusiųjų
+  šeimoms ir nukentėjusiems nuo 1991 m. Sausio 11-13 dienomis  įvykdytos
+  agresijos ir vėlesnių įvykių (Krašto  apsaugos ministerija)
 
 600
 
 600
 
-Valstybės parama pasipriešinimo 1940-1990 metų
-  okupacijų dalyviams (Krašto apsaugos ministerija)
+Valstybės parama pasipriešinimo
+  1940-1990 metų okupacijų dalyviams (Krašto apsaugos ministerija)
 
 1000
 
@@ -2017,14 +2060,15 @@ Specialusis fondas veikiančioms ir
 
 96
 
-Indėlių draudimo fondas (Finansų ministerija)
+Indėlių draudimo fondas (Finansų
+  ministerija)
 
 20000
 
 20000
 
-Lėšos darbo užmokesčiui, pensijoms, stipendijoms
-  ir pašalpoms indeksuoti (Finansų ministerija)
+Lėšos darbo užmokesčiui, pensijoms,
+  stipendijoms ir pašalpoms indeksuoti (Finansų ministerija)
 
 96137
 
@@ -2036,21 +2080,22 @@ Vyriausybės rezervo fondas
 
 77000
 
-iš jų: apskričių viršininkų administracijoms
+Iš jų: apskričių viršininkų
+  administracijoms
 
 10000
 
 10000
 
-Išlaidos, susijusios su vidaus ir užsienio skola
-  (Finansų ministerija)
+Išlaidos, susijusios su vidaus ir
+  užsienio skola (Finansų ministerija)
 
 106790
 
 106790
 
-Palūkanos už Vyriausybės išleistus vertybinius
-  popierius ir užsienio paskolas (Finansų ministerija)
+Palūkanos už Vyriausybės išleistus
+  vertybinius popierius ir užsienio paskolas (Finansų ministerija)
 
 417400
 
@@ -2096,51 +2141,49 @@ Paskolos, atėmus grąžinamas lėšas
 
 574000
 
-Priedėlio pakeitimai:
+Priedėlio
+pakeitimai:
 Nr. VIII-752, 98.05.21,
 Žin., 1998, Nr.53-1449 (98.06.10)
 Nr. VIII-944, 98.12.01,
 Žin., 1998, Nr.111 (98.12.18)
 
-                                              Lietuvos
+                                                                                            Lietuvos
 Respublikos
-                                              1997
-m. gruodžio 2 d.
-                                              įstatymo
+                                                                                            1997
+m. Gruodžio 2 d.
+                                                                                            Įstatymo
 Nr.VIII-547
-                                              2
+                                                                                            2
 priedėlis
 
-SOCIALINĖS
-EKONOMINĖS PROGRAMOS, FINANSUOJAMOS IŠ
-1
-PRIEDĖLYJE PATVIRTINTŲ ASIGNAVIMŲ
-tūkst.
-Lt
+SOCIALINĖS EKONOMINĖS PROGRAMOS, FINANSUOJAMOS IŠ
+1 PRIEDĖLYJE PATVIRTINTŲ ASIGNAVIMŲ
+Tūkst. Lt
 
 Ministerijų, departamentų,
 
 Iš jų
 
-valstybinių tarnybų ir organizacijų-asignavimų
+Valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
 Iš viso
 
-paprastosios išlaidos
+Paprastosios išlaidos
 
-nepa-prasto-
+Nepa-prasto-
 
-valdytojų pavadinimas
+Valdytojų pavadinimas
 
-pavadinimas
+Pavadinimas
 
-iš  viso
+Iš  viso
 
-iš jų darbo užmo-kestis
+Iš jų darbo užmo-kestis
 
-sios išlaidos
+Sios išlaidos
 
 Valstybinė lietuvių kalbos komisija prie Lietuvos Respublikos
   Seimo
@@ -2215,31 +2258,31 @@ Martyno Mažvydo pirmosios lietuviškos knygos 450 metų
 -
 
 2 priedėlio tęsinys
-tūkst. Lt
+Tūkst. Lt
 
 Ministerijų, departamentų,
 
 Iš jų
 
-valstybinių tarnybų ir organizacijų-asignavimų
+Valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
 Iš viso
 
-paprastosios išlaidos
+Paprastosios išlaidos
 
-nepa-prasto-
+Nepa-prasto-
 
-valdytojų pavadinimas
+Valdytojų pavadinimas
 
-pavadinimas
+Pavadinimas
 
-iš  viso
+Iš  viso
 
-iš jų darbo užmo-kestis
+Iš jų darbo užmo-kestis
 
-sios išlaidos
+Sios išlaidos
 
 Socialinės apsaugos ir darbo ministerija
 
@@ -2334,31 +2377,31 @@ Nacionalinė kokybės programa
 -
 
 2 priedėlio tęsinys
-tūkst. Lt
+Tūkst. Lt
 
 Ministerijų, departamentų,
 
 Iš jų
 
-valstybinių tarnybų ir organizacijų-asignavimų
+Valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
 Iš viso
 
-paprastosios išlaidos
+Paprastosios išlaidos
 
-nepa-prasto-
+Nepa-prasto-
 
-valdytojų pavadinimas
+Valdytojų pavadinimas
 
-pavadinimas
+Pavadinimas
 
-iš  viso
+Iš  viso
 
-iš jų darbo užmo-kestis
+Iš jų darbo užmo-kestis
 
-sios išlaidos
+Sios išlaidos
 
 Pramonės plėtojimo programa
 
@@ -2451,7 +2494,7 @@ Teritorinio planavimo darbai
 587
 
 Kultūros ministerijos Kultūros
-vertybių apsaugos departamentas
+Vertybių apsaugos departamentas
 
 Nekilnojamųjų kultūros vertybių tvarkymo darbų programa
 
@@ -2464,34 +2507,34 @@ Nekilnojamųjų kultūros vertybių tvarkymo darbų programa
 -
 
 2 priedėlio tęsinys
-tūkst. Lt
+Tūkst. Lt
 
 Ministerijų, departamentų,
 
 Iš jų
 
-valstybinių tarnybų ir organizacijų-asignavimų
+Valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
 Iš viso
 
-paprastosios išlaidos
+Paprastosios išlaidos
 
-nepa-prasto-
+Nepa-prasto-
 
-valdytojų pavadinimas
+Valdytojų pavadinimas
 
-pavadinimas
+Pavadinimas
 
-iš  viso
+Iš  viso
 
-iš jų darbo užmo-kestis
+Iš jų darbo užmo-kestis
 
-sios išlaidos
+Sios išlaidos
 
 Regioninių problemų ir tautinių
-mažumų departamentas prie Lietuvos Respublikos Vyriausybės
+Mažumų departamentas prie Lietuvos Respublikos Vyriausybės
 
 Užsienio lietuvių bendruomenių  kultūros ir švietimo rėmimo
   1998-2000 metų programa
@@ -2567,34 +2610,34 @@ Lietuvos etalonų rengimo programa
 -
 
 2 priedėlio tęsinys
-tūkst. Lt
+Tūkst. Lt
 
 Ministerijų, departamentų,
 
 Iš jų
 
-valstybinių tarnybų ir organizacijų-asignavimų
+Valstybinių tarnybų ir organizacijų-asignavimų
 
 Socialinės ekonominės programos
 
 Iš viso
 
-paprastosios išlaidos
+Paprastosios išlaidos
 
-nepa-prasto-
+Nepa-prasto-
 
-valdytojų pavadinimas
+Valdytojų pavadinimas
 
-pavadinimas
+Pavadinimas
 
-iš  viso
+Iš  viso
 
-iš jų darbo užmo-kestis
+Iš jų darbo užmo-kestis
 
-sios išlaidos
+Sios išlaidos
 
 Lietuvos ekonominės plėtros
-agentūra
+Agentūra
 
 Investicijų skatinimo, eksporto plėtojimo ir kitos programos
 
@@ -2664,22 +2707,23 @@ Programa “Būstas” (pastatų šiltinimas)
 
 8300”
 
-Priedėlio pakeitimai:
-Nr. VIII-944, 98.12.01,
-Žin., 1998, Nr.111 (98.12.18)
+Priedėlio
+pakeitimai:
+Nr. VIII-944, 1998.12.01,
+Žin., 1998, Nr.111 (1998.12.18)
 
-                                              Lietuvos
+                                                                                            Lietuvos
 Respublikos
-                                              1997
-m. gruodžio 2 d.
-                                              įstatymo
+                                                                                            1997
+m. Gruodžio 2 d.
+                                                                                            Įstatymo
 Nr.VIII-547
-                                              3
+                                                                                            3
 priedėlis
 
 Lietuvos Respublikos 1998 metų valstybės
 biudžeto išlaidos
-tūkst.
+Tūkst.
 Lt
 
 Iš jų
@@ -2688,15 +2732,15 @@ Pavadinimas
 
 Iš viso
 
-paprastosios išlaidos
+Paprastosios išlaidos
 
-nepaprastosios
+Nepaprastosios
 
-iš viso
+Iš viso
 
-iš jų darbo užmokestis
+Iš jų darbo užmokestis
 
-išlaidos
+Išlaidos
 
 Bendras valstybės valdymas
 
@@ -2768,7 +2812,8 @@ Butų ir komunalinis ūkis
 
 58
 
-Sveikatingumas (sportas), rekreacija, kultūra
+Sveikatingumas (sportas), rekreacija,
+  kultūra
 
 302795
 
@@ -2788,8 +2833,8 @@ Kuro ir energijos tiekimo paslaugos
 
 23270
 
-Žemės ūkis, miškininkystė, žuvininkystė ir
-  veterinarija
+Žemės ūkis, miškininkystė,
+  žuvininkystė ir veterinarija
 
 670308
 
@@ -2799,8 +2844,8 @@ Kuro ir energijos tiekimo paslaugos
 
 134929
 
-Mineralinių išteklių gavyba (išskyrus kurą),
-  pramonė ir statyba
+Mineralinių išteklių gavyba (išskyrus
+  kurą), pramonė ir statyba
 
 99106
 
@@ -2830,8 +2875,8 @@ Kita ekonominė veikla
 
 5751
 
-Išlaidos, nepriskirtos pagrindinių funkcijų
-  grupėms
+Išlaidos, nepriskirtos pagrindinių
+  funkcijų grupėms
 
 1738650
 
@@ -2851,13 +2896,13 @@ IŠ VISO
 
 678081
 
-                                              Lietuvos
+                                                                                            Lietuvos
 Respublikos
-                                              1997
-m. gruodžio 2 d.
-                                              įstatymo
+                                                                                            1997
+m. Gruodžio 2 d.
+                                                                                            Įstatymo
 Nr.VIII-547
-                                              4
+                                                                                            4
 priedėlis
 
 SAVIVALDYBIŲ
@@ -2869,31 +2914,31 @@ Savivaldybės
 
 Fizinių
   asmenų
-pajamų
+Pajamų
   mokesčio
 
 Valstybės
   biudžeto bendroji dotacija (tūkst. Lt)
 
-pavadinimas
+Pavadinimas
 
-dalis
+Dalis
 
-mokestinėms
+Mokestinėms
 
-išlaidų
+Išlaidų
   struktū-
 
 (proc.)
 
-pajamoms
+Pajamoms
 
-ros
+Ros
   skirtumams
 
-išlyginti
+Išlyginti
 
-išlyginti
+Išlyginti
 
 MIESTAI
 
@@ -3114,31 +3159,31 @@ Savivaldybės
 
 Fizinių
   asmenų
-pajamų
+Pajamų
   mokesčio
 
 Valstybės
   biudžeto bendroji dotacija (tūkst. Lt)
 
-pavadinimas
+Pavadinimas
 
-dalis
+Dalis
 
-mokestinėms
+Mokestinėms
 
-išlaidų
+Išlaidų
   struktū-
 
 (proc.)
 
-pajamoms
+Pajamoms
 
-ros
+Ros
   skirtumams
 
-išlyginti
+Išlyginti
 
-išlyginti
+Išlyginti
 
 Kupiškio
 
@@ -3386,19 +3431,19 @@ Iš viso
 
 39578
 
-                                                    Lietuvos
+                                                                                                        Lietuvos
 Respublikos
-                                          1997
-m. gruodžio 2 d.
-                                                    įstatymo
+                                                                                   1997
+m. Gruodžio 2 d.
+                                                                                                        Įstatymo
 Nr.VIII-547
-                                                    5
+                                                                                                        5
 priedėlis
 
 VALSTYBĖS
 BIUDŽETO SPECIALI DOTACIJA SAVIVALDYBĖMS
 
-tūkst.
+Tūkst.
   Lt
 
 Savivaldybės
@@ -3420,7 +3465,7 @@ Savivaldybių
   butų fondui kaupti
 
 Vilniaus
-  m. senamies-čiui tvarkyti
+  m. Senamies-čiui tvarkyti
 
 MIESTAI
 
@@ -3627,7 +3672,7 @@ Kupiškio
 5
   priedėlio tęsinys
 
-tūkst.
+Tūkst.
   Lt
 
 Savivaldybės
@@ -3639,8 +3684,8 @@ Kapitalo
 Gamto-saugos objektams
 
 Asignavimams,
- susijusiems su savininkams grąžintais ir grąžintinais
-  gyvenamaisiais namais
+ Susijusiems su savininkams grąžintais ir
+  grąžintinais gyvenamaisiais namais
 
 Savivaldybių
   bibliotekų darbuotojų darbo užmokesčiui
@@ -3649,7 +3694,7 @@ Savivaldybių
   butų fondui kaupti
 
 Vilniaus
-  m. senamies-čiui tvarkyti
+  m. Senamies-čiui tvarkyti
 
 Lazdijų
 
@@ -3861,25 +3906,27 @@ Iš viso
 
 15000
 
-                                                    Lietuvos
+                                                                                                        Lietuvos
 Respublikos
-                                                    1997
-m. gruodžio 2 d.
-                                                    įstatymo
+                                                                                                        1997
+m. Gruodžio 2 d.
+                                                                                                        Įstatymo
 Nr.VIII-547
+                                                                                                        6
+priedėlis
 
-                                                              6 priedėlis
-Savivaldybių biudžetų ir
-valstybės biudžeto mokestinių
-pajamų išlyginimo rezervo
-lėšų paskirstymas savivaldybių
-biudžetų 1997 metais
-negautoms pajamoms padengti
+Savivaldybių
+biudžetų ir valstybės biudžeto mokestinių
+Pajamų
+išlyginimo rezervo lėšų paskirstymas savivaldybių
+Biudžetų 1997
+metais negautoms pajamoms padengti
 
 Savivaldybės pavadinimas
 
 Suma
-tūkst. Lt
+Tūkst.
+  Lt
 
 MIESTAI
 
@@ -3905,13 +3952,14 @@ Anykščių
 
 1468
 
-6 priedėlio
-  tęsinys
+6
+  priedėlio tęsinys
 
 Savivaldybės pavadinimas
 
 Suma
-tūkst. Lt
+Tūkst.
+  Lt
 
 Jonavos
 
@@ -3945,11 +3993,62 @@ Utenos
 
 104
 
-Iš viso
+Iš
+  viso
 
 12270
 
-Įstatymas papildytas
-priedėliu:
-Nr. VIII-752, 98.05.21,
-Žin., 1998, Nr.53-1449 (98.06.10)
+Įstatymas
+papildytas priedėliu:
+Nr. VIII-752, 1998.05.21,
+Žin., 1998, Nr. 53-1449 (1998.06.10)
+
+______________
+
+Pakeitimai:
+
+1.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr. VIII-752,
+1998.05.21, Žin., 1998, Nr. 53-1449 (1998.06.10)
+LIETUVOS
+RESPUBLIKOS 1998 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ
+RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr. VIII-944,
+1998.12.01, Žin., 1998, Nr. 111-3059 (1998.12.18)
+LIETUVOS
+RESPUBLIKOS 1998 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ
+RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+
+*** Pabaiga ***
+
+LIETUVOS RESPUBLIKOS KONSTITUCINIO
+TEISMO NUTARIMAI:
+
+1.
+Lietuvos
+Respublikos Konstitucinis Teismas, Nutarimas
+1999.07.09,
+Žin., 1999, Nr.61-2015 (1999.07.14)
+DĖL LIETUVOS
+RESPUBLIKOS 1998 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ
+RODIKLIŲ PATVIRTINIMO ĮSTATYMO 10 STRAIPSNIO 4 PUNKTO, LIETUVOS RESPUBLIKOS
+VYRIAUSYBĖS 1998 M. SAUSIO 27 D. NUTARIMO NR. 105 “DĖL LIETUVOS
+STANDARTIZACIJOS DEPARTAMENTO PRIE VALDYMO REFORMŲ IR SAVIVALDYBIŲ REIKALŲ
+MINISTERIJOS REORGANIZAVIMO” 2 PUNKTO, LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1998 M.
+SAUSIO 30 D. NUTARIMO NR. 117 “DĖL LIETUVOS ZOOLOGIJOS SODO STEIGĖJO TEISIŲ
+PERDAVIMO” 2 PUNKTO IR LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1998 M. KOVO 30 D.
+NUTARIMO NR. 366 “DĖL KAI KURIŲ ŽEMĖS IR MIŠKŲ ŪKIO MINISTERIJOS FUNKCIJŲ
+PERDAVIMO APLINKOS APSAUGOS MINISTERIJAI IR MIŠKŲ IR SAUGOMŲ TERITORIJŲ
+DEPARTAMENTO PRIE APLINKOS APSAUGOS MINISTERIJOS ĮSTEIGIMO” 3 PUNKTO ATITIKIMO
+LIETUVOS RESPUBLIKOS KONSTITUCIJAI
+
+*** Pabaiga ***
+
+Redagavo Ramunė Lūžaitė
+(1999.08.09)
