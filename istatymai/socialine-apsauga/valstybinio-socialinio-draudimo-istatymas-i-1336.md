@@ -22,7 +22,7 @@ išlaidų. Įgyvendinant valstybinį socialinį draudimą, dalyvauja draudėjų 
 draudžiamųjų interesus ginančios organizacijos.
 
 [1 straipsnio redakcija nuo
-2003 m. liepos 1 d.:
+2004 m. sausio 1 d.:
 1 straipsnis. Valstybinis socialinis draudimas
 1. Valstybinis socialinis draudimas – valstybės
 nustatytų socialinių ekonominių priemonių sistema, teikianti apdraustiesiems
@@ -55,8 +55,8 @@ socialinį draudimą reglamentuoja šis, Valstybinio socialinio draudimo fondo
 biudžeto sandaros, Valstybinių socialinio draudimo pensijų, taip pat kiti
 Lietuvos Respublikos socialinio aprūpinimo įstatymai.
 
-[1 dalies redakcija nuo 2003
-m. liepos 1 d.:
+[1 dalies redakcija nuo 2004
+m. sausio 1 d.:
 Valstybinį socialinį draudimą reglamentuoja šis,
 Valstybinio socialinio draudimo fondo biudžeto sandaros, Mokesčių
 administravimo, Nelaimingų atsitikimų darbe ir profesinių ligų socialinio
@@ -116,15 +116,25 @@ pagal darbo sutartis, einantys narystės pagrindu renkamąsias pareigas renkamos
 organizacijose, dirbantys žemės ūkio bendrovėse arba kooperatinėse organizacijose,
 kandidatai į notarus (asesoriai), viešojo administravimo valstybės tarnautojai
 (išskyrus valstybės tarnautojus, nurodytus šios dalies 3 ir 5 punktuose);
+
+[1 dalies 1 punkto redakcija
+nuo 2003 m. sausio 1 d.:
+1)
+gaunantys atlyginimą už darbą asmenys: dirbantys pagal darbo sutartis, einantys
+narystės pagrindu renkamąsias pareigas renkamose organizacijose, dirbantys
+žemės ūkio bendrovėse arba kooperatinėse organizacijose, kandidatai į notarus
+(asesoriai), valstybės tarnautojai (išskyrus valstybės tarnautojus, nurodytus
+šios dalies 3 ir 5 punktuose);]
+
 2) valstybės politikai, Konstitucinio Teismo teisėjai,
 Lietuvos Aukščiausiojo Teismo teisėjai, kitų teismų teisėjai, kandidatai į
 teisėjus, prokuratūros pareigūnai, Lietuvos banko valdybos pirmininkas, jo
 pavaduotojai, valdybos nariai, Seimo ar Respublikos Prezidento paskirti
 valstybės institucijų ar įstaigų vadovai, kiti Seimo ar Respublikos Prezidento
 paskirti valstybės institucijų ar įstaigų pareigūnai, Seimo ar Respublikos
-Prezidento paskirti valstybinių (nuolatinių) komisijų ir tarybų, kitų
-valstybinių (nuolatinių) komisijų ir tarybų  pirmininkai, jų pavaduotojai ir
-nariai, taip pat pagal specialius įstatymus įsteigtų komisijų ar tarybų pareigūnai.
+Prezidento paskirti valstybinių (nuolatinių) komisijų ir tarybų, kitų valstybinių
+(nuolatinių) komisijų ir tarybų  pirmininkai, jų pavaduotojai ir nariai, taip
+pat pagal specialius įstatymus įsteigtų komisijų ar tarybų pareigūnai.
 Asmenys, išvardyti šiame punkte, valstybiniu socialiniu draudimu draudžiami tuo
 atveju, jei jie gauna atlyginimą už darbą;
 3) Vidaus reikalų ministerijos, policijos, Valstybės
@@ -132,6 +142,16 @@ sienos apsaugos tarnybos ir kitų vidaus reikalų įstaigų pareigūnai, vidaus
 tarnybos dalinių karininkai, liktinės tarnybos puskarininkiai ir kariai,
 Specialiųjų tyrimų tarnybos ir Kalėjimų departamento prie Lietuvos Respublikos
 teisingumo ministerijos bei jam pavaldžių įstaigų pareigūnai;
+
+[1 dalies 3 punkto redakcija
+nuo 2003 m. sausio 1 d.:
+3) Vidaus reikalų ministerijos, policijos, Valstybės
+sienos apsaugos tarnybos ir kitų vidaus reikalų įstaigų pareigūnai, vidaus
+tarnybos dalinių karininkai, liktinės tarnybos puskarininkiai ir kariai,
+Specialiųjų tyrimų tarnybos ir Kalėjimų departamento prie Lietuvos Respublikos
+teisingumo ministerijos bei jam pavaldžių įstaigų ir valstybės įmonių
+pareigūnai;]
+
 4) krašto apsaugos sistemos profesinės karo tarnybos
 kariai;
 5) Valstybės saugumo departamento sistemos pareigūnai;
@@ -144,13 +164,34 @@ nariai;
 9) nedirbantys diplomatų sutuoktiniai - tuo
 laikotarpiu, kai jie gyvena užsienyje kartu su diplomatu, dirbančiu Lietuvos
 Respublikos diplomatinėje atstovybėje ar konsulinėje įstaigoje;
+
+[1 dalies 9 punkto redakcija
+nuo 2003 m. sausio 1 d.:
+9) nedirbantys valstybės tarnautojų sutuoktiniai – tuo
+laikotarpiu, kai jie gyvena užsienyje kartu su valstybės tarnautoju, dirbančiu
+Lietuvos Respublikos diplomatinėje atstovybėje ar konsulinėje įstaigoje;]
+
 10) privalomosios nuolatinės pradinės karo tarnybos ir
 alternatyviosios krašto apsaugos tarnybos kariai;
 11) motina (tėvas), turinti (turintis) vaiko nuo
 vienerių iki trejų metų priežiūros atostogas;
+
+[1 dalies 11 punkto redakcija
+nuo 2003 m. sausio 1 d.:
+11) motina (tėvas) – vaiko iki trejų metų priežiūros
+atostogų metu, jeigu tuo laikotarpiu motina (tėvas) neturi draudžiamųjų
+pajamų;]
+
 12) motina (tėvas), nedirbanti (nedirbantis) ir
 neturinti (neturintis) vaiko priežiūros atostogų, bet auginanti (auginantis)
 vaiką iki trejų metų;
+
+[1 dalies 12 punkto redakcija
+nuo 2004 m. sausio 1 d.:
+12) motina (tėvas), neturinti (neturintis) vaiko
+priežiūros atostogų ir draudžiamųjų pajamų, tuo laikotarpiu, kai augina vaiką
+iki trejų metų;]
+
 13) tradicinių ir kitų valstybės pripažintų religinių
 bendruomenių ir bendrijų dvasininkai ir tik vienuolyne dirbantys vienuoliai;
 14) vienas iš visiškos negalios invalido tėvų arba
@@ -185,6 +226,7 @@ Nr. IX-113, 2000 12 21, Žin., 2000, Nr.
 111-3577 (2000 12 29), įsigalioja nuo 2001 01 01
 [Nr. IX-546](../../pakeitimai/2001/IX-546.md), 2001-10-11, Žin., 2001, Nr. 91-3189 (2001-10-26)
 [Nr. IX-615](../../pakeitimai/2001/IX-615.md), 2001-11-20, Žin., 2001, Nr. 103-3657 (2001-12-07), įsigalioja nuo 2002 01 01
+[Nr. IX-1246](../../pakeitimai/2002/IX-1229.md), 2002-12-10, Žin., 2002, Nr. 124-5621 (2002-12-27)
 
             5
 straipsnis. Valstybinio socialinio draudimo stažas
@@ -481,8 +523,8 @@ apdraustajam apskaičiuoto atlyginimo už darbą. Atlyginimo suma, nuo kurios
 skaičiuojamos įmokos, negali būti mažesnė kaip kiekvieno kalendorinio mėnesio
 minimali mėnesinė alga.
 
-[2 dalies redakcija nuo 2003
-m. liepos 1 d.:
+[2 dalies redakcija nuo 2004
+m. sausio 1 d.:
 2. Įmokos skaičiuojamos ir mokamos nuo kiekvienam
 apdraustajam priskaičiuoto atlyginimo už darbą, įskaitant ir kitas išmokas bei
 kompensacijas, taip pat nuo priskaičiuotų sumų, kurios skiriamos darbuotojui
@@ -492,12 +534,11 @@ patvirtinta minimali mėnesinė alga.]
 
 3. Asmenų, išvardytų šio įstatymo 4
 straipsnio 1 dalies 6, 7 ir 8 punktuose, valstybinio socialinio draudimo įmokos
-mokamos taip: individualios (personalinės) įmonės moka įmokas už šių įmonių
-savininkus ir nuomininkus, tikrosios ūkinės bendrijos – už jų narius,
-komanditinės ūkinės bendrijos – už jų tikruosius narius, o advokatai, advokatų
-padėjėjai, notarai, patentus įsigiję asmenys už save ir ūkininkai už save ir
-dirbančius ūkyje pilnamečius jų ūkio narius valstybinio socialinio draudimo
-įmokas moka patys:
+mokamos taip: individualios (personalinės) įmonės moka įmokas už šių įmonių savininkus
+ir nuomininkus, tikrosios ūkinės bendrijos – už jų narius, komanditinės ūkinės
+bendrijos – už jų tikruosius narius, o advokatai, advokatų padėjėjai, notarai,
+patentus įsigiję asmenys už save ir ūkininkai už save ir dirbančius ūkyje
+pilnamečius jų ūkio narius valstybinio socialinio draudimo įmokas moka patys:
 1) individualių (personalinių) įmonių
 savininkų, individualių (personalinių) įmonių nuomininkų, advokatų, advokatų
 padėjėjų, notarų, tikrųjų ūkinių bendrijų narių, komanditinių ūkinių bendrijų
@@ -568,7 +609,7 @@ biudžeto rodiklių patvirtinimo įstatymu.
 Vyriausybė ar jos įgaliota institucija.
 
 [7 dalis netenka galios nuo
-2003 m. liepos 1 d.]
+2004 m. sausio 1 d.]
 
 *Pastaba. Valstybinio
 socialinio draudimo įstatymo 34 straipsnyje nustatyta tvarka taikoma mokant
@@ -589,8 +630,8 @@ Nr. VIII-1355, 99.10.14, Žin., 1999,
 Nr.88-2583 (99.10.20)
 Nr. VIII-1573, 00.03.16, Žin., 2000,
 Nr.28-763 (00.04.05)
-Nr. VIII-1788, 00.07.04, Žin., 2000, Nr.56-1652
-(00.07.12)
+Nr. VIII-1788, 00.07.04, Žin., 2000,
+Nr.56-1652 (00.07.12)
 [Nr. IX-546](../../pakeitimai/2001/IX-546.md), 2001-10-11, Žin., 2001, Nr. 91-3189 (2001-10-26)
 [Nr. IX-615](../../pakeitimai/2001/IX-615.md), 2001-11-20, Žin., 2001, Nr. 103-3657 (2001-12-07), įsigalioja nuo 2002 01 01
 [Nr. IX-869](../../pakeitimai/2002/IX-869.md), 2002-05-07, Žin., 2002, Nr. 52-1983 (2002-05-24)
@@ -613,17 +654,17 @@ Valstybinio socialinio draudimo įmokų mokėtojas
 fondo biudžetą.
 Draudėjai – visi viešieji ir
 privatūs juridiniai asmenys, kurie privalo apskaičiuoti, išskaityti ir įmokėti
-į Valstybinio socialinio draudimo fondo biudžetą iš apdraustųjų asmenų pajamų mokamas
-valstybinio socialinio draudimo įmokas, taip pat fiziniai asmenys, kurie patys
-privalo mokėti valstybinio socialinio draudimo įmokas Lietuvos Respublikos
-Vyriausybės nustatyta tvarka.
+į Valstybinio socialinio draudimo fondo biudžetą iš apdraustųjų asmenų pajamų
+mokamas valstybinio socialinio draudimo įmokas, taip pat fiziniai asmenys,
+kurie patys privalo mokėti valstybinio socialinio draudimo įmokas Lietuvos
+Respublikos Vyriausybės nustatyta tvarka.
 Valstybinio
 socialinio draudimo fondo valdyba turi teisę perimti akcinės ar uždarosios
 akcinės bendrovės, siekiančios išvengti bankroto bylos iškėlimo už nesumokėtas
 įmokas, turto dalį, proporcingą bendrovės įsiskolinimui Valstybinio socialinio
-draudimo fondo biudžetui, ar įsigyti jos akcijų. Bendrovės turto perėmimo, akcijų
-įsigijimo, jų įvertinimo, apskaitos bei realizavimo tvarką nustato Lietuvos
-Respublikos Vyriausybė ar jos įgaliota institucija.
+draudimo fondo biudžetui, ar įsigyti jos akcijų. Bendrovės turto perėmimo,
+akcijų įsigijimo, jų įvertinimo, apskaitos bei realizavimo tvarką nustato
+Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 Valstybinio socialinio draudimo fondo valdyba gali
 atidėti privalomųjų įmokų į Valstybinio socialinio draudimo fondo biudžetą
 sumokėjimą iki 1 metų.
@@ -631,7 +672,7 @@ sumokėjimą iki 1 metų.
 Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 
 [36 straipsnio redakcija nuo
-2003 m. liepos 1 d.:
+2004 m. sausio 1 d.:
 36 straipsnis. Valstybinio socialinio draudimo
 įmokų mokėjimo tvarka
 1. Draudėjas pats apskaičiuoja ir sumoka į teritorinių
@@ -680,8 +721,8 @@ draudimo įmokas moka draudimo sutartyje nurodyto dydžio ir nustatytu laiku į
 teritorinių valstybinių mokesčių inspekcijų surenkamąsias sąskaitas.
 10. Valstybės biudžeto asignavimų valdytojai šio
 įstatymo 4 straipsnio 1 dalies 9 ir 10 punktuose išvardytų asmenų socialiniam
-draudimui skirtas lėšas perveda tiesiogiai į Valstybinio socialinio draudimo
-fondo biudžetą.
+draudimui skirtas lėšas perveda tiesiogiai į Valstybinio socialinio draudimo fondo
+biudžetą.
 11. Valstybės biudžeto asignavimai, skirti ekonomiškai
 silpnų ūkių ūkininkų ir šio įstatymo 4 straipsnio 1 dalies 11-14 punktuose išvardytų asmenų socialiniam draudimui, tiesiogiai
 pervedami į Valstybinio socialinio draudimo fondo biudžetą.
@@ -743,7 +784,7 @@ nuostatas ir padariusios žalos Valstybinio socialinio draudimo fondui, privalo
 ją atlyginti.
 
 [37(1) straipsnio
-redakcija nuo 2003 m. liepos 1 d.:
+redakcija nuo 2004 m. sausio 1 d.:
 37(1) straipsnis.
 Valstybinio socialinio draudimo fondo įstaigų santykiai su Lietuvos
 Respublikos kredito įstaigomis
@@ -776,15 +817,15 @@ pat dvigubos šios sumos dydžio bauda. Jeigu draudėjas pastebėjo, kad
 apskaičiavo per mažas valstybinio socialinio draudimo įmokas, bet iki pavedimo
 patikrinti draudėją (jei pavedimo nėra - iki tikrinimo pradžios) klaidas
 savanoriškai ištaisė, sumokėjo trūkstamą įmokų sumą ir pristatė valstybinio
-socialinio draudimo įstaigoms patikslintas apyskaitas bei informaciją apie draudžiamųjų
-asmenų pajamas, už padarytą pažeidimą bauda neskiriama. Šiuo atveju
-delspinigiai skaičiuojami nuo kitos dienos po to, kai įmokos turėjo būti
+socialinio draudimo įstaigoms patikslintas apyskaitas bei informaciją apie
+draudžiamųjų asmenų pajamas, už padarytą pažeidimą bauda neskiriama. Šiuo
+atveju delspinigiai skaičiuojami nuo kitos dienos po to, kai įmokos turėjo būti
 sumokėtos, iki įmokų sumokėjimo dienos.
 Valstybinio socialinio draudimo
 fondo valdyba Valstybinio socialinio draudimo fondo biudžeto sudarymo ir
 vykdymo taisyklėse nustatyta tvarka draudėjams gali atidėti delspinigių,
-apskaičiuotų už pavėluotai pervestas įmokas, išieškojimo laiką arba atleisti
-juos nuo priskaičiuotų delspinigių mokėjimo, jei šie dėl nuo jų pačių veiklos
+apskaičiuotų už pavėluotai pervestas įmokas, išieškojimo laiką arba atleisti juos
+nuo priskaičiuotų delspinigių mokėjimo, jei šie dėl nuo jų pačių veiklos
 nepriklausančių priežasčių negalėjo laiku sumokėti įmokų į Valstybinio
 socialinio draudimo fondo biudžetą. Ši lengvata netaikoma draudėjui, kuris
 padarė bent vieną šiame straipsnyje nurodytą piktybinį įstatymų pažeidimą.
@@ -819,8 +860,8 @@ ar kitą dokumentą ir sumokėti įmokas;
 5) draudėjas leidžia dirbti asmenims neįforminus darbo
 santykių, nepasirašius darbo sutarčių;
 6) draudėjas pažeidžia Darbo apmokėjimo įstatymą;
-7) draudėjas į buhalterinės apskaitos dokumentus neįtraukia
-darbuotojams mokamų su darbo santykiais susijusių išmokų;
+7) draudėjas į buhalterinės apskaitos dokumentus
+neįtraukia darbuotojams mokamų su darbo santykiais susijusių išmokų;
 8) draudėjas neleidžia valstybinio socialinio draudimo
 įstaigos pareigūnui susipažinti su apskaitos dokumentais;
 9) draudėjas, gavęs valstybinio socialinio draudimo
@@ -841,7 +882,7 @@ sumokamos privalomosios įmokos, po to - baudos, o vėliausiai - delspinigiai.
 Apskaičiuoti arba perskaičiuoti galima ne daugiau kaip penkerių praėjusių
 kalendorinių metų valstybinio socialinio draudimo fondui priklausančias įmokas.
 
-[38 straipsnio redakcija nuo 2003 m. liepos 1 d.:
+[38 straipsnio redakcija nuo 2004 m. sausio 1 d.:
 38 straipsnis. Atsakomybė už
 valstybinio socialinio draudimo įmokų, išmokų
 apskaičiavimo ir jų mokėjimo
@@ -891,8 +932,9 @@ sistema
 Lietuvos Respublikos valstybinio socialinio draudimo
 valdymo sistemą sudaro:
 1) Socialinės apsaugos ir darbo ministerija, kuri
-nustato perspektyvinius ir einamuosius valstybinio socialinio draudimo uždavinius,
-organizuoja Valstybinio socialinio draudimo fondo veiklos patikrinimus;
+nustato perspektyvinius ir einamuosius valstybinio socialinio draudimo
+uždavinius, organizuoja Valstybinio socialinio draudimo fondo veiklos
+patikrinimus;
 2) Valstybinio socialinio draudimo fondo
 taryba prie Socialinės apsaugos ir darbo ministerijos;
 3) Valstybinio socialinio draudimo fondo valdyba ir
@@ -911,10 +953,11 @@ socialinio draudimo fondo, kaip savarankiškos finansų sistemos grandies, veikl
 Lietuvos Respublikoje prižiūri 15 narių taryba. Ji sudaroma iš vienodo
 skaičiaus lygiateisių narių, atstovaujančių apdraustųjų interesus ginančioms
 organizacijoms (profesinėms sąjungoms, susivienijimams, asociacijoms ir kt.),
-darbdavių organizacijoms (susivienijimams, asociacijoms ir kt.) bei valstybės valdymo
-institucijoms. Apdraustųjų ir darbdavių atstovus deleguoja atstovaujamos
-organizacijos, o valstybės valdymo institucijų atstovus (viceministrus) skiria
-Lietuvos Respublikos Vyriausybė. Tarybos sudėtį tvirtina Vyriausybė.
+darbdavių organizacijoms (susivienijimams, asociacijoms ir kt.) bei valstybės
+valdymo institucijoms. Apdraustųjų ir darbdavių atstovus deleguoja
+atstovaujamos organizacijos, o valstybės valdymo institucijų atstovus
+(viceministrus) skiria Lietuvos Respublikos Vyriausybė. Tarybos sudėtį tvirtina
+Vyriausybė.
             Tarybai
 vadovauja socialinės apsaugos ir darbo ministras arba jo įgaliotas tarybos
 narys.
@@ -964,7 +1007,7 @@ operatyvus Valstybinio socialinio draudimo fondo biudžeto lėšų tvarkymas ir
 apskaita, užtikrinant įmokų surinkimą bei išmokų paskyrimą ir pristatymą
 gavėjams.
 
-[1 dalies redakcija nuo 2003 m. liepos 1 d.:
+[1 dalies redakcija nuo 2004 m. sausio 1 d.:
 Valstybinio socialinio draudimo fondo
 valdyba yra Valstybinio socialinio draudimo fondą administruojanti centrinė
 institucija, kurios pagrindinis uždavinys - operatyvus
@@ -976,9 +1019,9 @@ Valstybinio
 socialinio draudimo fondo valdyba yra juridinis asmuo, turintis savo sąskaitas
 bankuose bei antspaudą su Lietuvos valstybės herbu.
 Valdyba yra išlaikoma iš
-Valstybinio socialinio draudimo fondo lėšų ir veikia pagal šį įstatymą ir socialinės
-apsaugos ir darbo ministro tvirtinamus Valstybinio socialinio draudimo fondo
-įstaigų nuostatus.
+Valstybinio socialinio draudimo fondo lėšų ir veikia pagal šį įstatymą ir
+socialinės apsaugos ir darbo ministro tvirtinamus Valstybinio socialinio
+draudimo fondo įstaigų nuostatus.
 Valstybinio
 socialinio draudimo fondo valdybos funkcijos:
 1) vykdo Lietuvos Respublikos valstybinio socialinio
@@ -988,18 +1031,18 @@ asmenimis dėl kai kurių draudimo funkcijų atlikimo, išskyrus įmokų rinkim�
 3) užtikrina šiame įstatyme numatytą apdraustųjų
 aprūpinimą;
 4)
-priima sprendimus dėl kreditinių reikalavimų, atsiradusių dėl įmokų, baudų ir delspinigių
-nesumokėjimo, vykdymo terminų atidėjimo, kreditinių reikalavimų dalinio ar
-visiško atsisakymo arba atsiskaitymo už kreditinius reikalavimus Vyriausybės
-nustatyta tvarka turtu, akcijomis ir vertybiniais popieriais, kai įmonei
-iškelta restruktūrizavimo byla, bankrutuojanti įmonė sanuojama ar sudaroma
-taikos sutartis;
+priima sprendimus dėl kreditinių reikalavimų, atsiradusių dėl įmokų, baudų ir
+delspinigių nesumokėjimo, vykdymo terminų atidėjimo, kreditinių reikalavimų
+dalinio ar visiško atsisakymo arba atsiskaitymo už kreditinius reikalavimus
+Vyriausybės nustatyta tvarka turtu, akcijomis ir vertybiniais popieriais, kai
+įmonei iškelta restruktūrizavimo byla, bankrutuojanti įmonė sanuojama ar
+sudaroma taikos sutartis;
 5) įstatymų nustatyta tvarka organizuoja savanorišką
 valstybinį socialinį draudimą;
 6) kita veikla, numatyta Valstybinio socialinio
 draudimo įstaigų nuostatuose.
 
-[4 dalies redakcija nuo 2003 m. liepos 1 d.:
+[4 dalies redakcija nuo 2004 m. sausio 1 d.:
 Valstybinio socialinio draudimo fondo valdybos
 funkcijos:
 1) vykdo Lietuvos Respublikos valstybinio socialinio
@@ -1031,7 +1074,7 @@ atliktus darbus ir paslaugas bet kokia sutarta forma;
 4) įstatymų nustatyta tvarka steigti įmones veiklai,
 susijusiai su socialiniu draudimu;
 
-[6 dalies 4 punkto redakcija nuo 2003 m. liepos 1 d.:
+[6 dalies 4 punkto redakcija nuo 2004 m. sausio 1 d.:
 4)
 įstatymų nustatyta tvarka steigti įmones, įstaigas veiklai, susijusiai su
 valstybiniu socialiniu draudimu;]
@@ -1052,7 +1095,8 @@ Nr. VIII-1086,
 Nr. VIII-1188,
 99.05.18, Žin., 1999, Nr.50-1599 (99.06.09)
 [Nr. IX-869](../../pakeitimai/2002/IX-869.md), 2002-05-07, Žin., 2002, Nr. 52-1983 (2002-05-24)
-[Nr. IX-893](../../pakeitimai/2002/IX-893.md), 2002-05-21, Žin., 2002, Nr. 56-2226 (2002-06-07)
+[Nr. IX-893](../../pakeitimai/2002/IX-893.md), 2002-05-21,
+Žin., 2002, Nr. 56-2226 (2002-06-07)
 [Nr. IX-1213](../../pakeitimai/2002/IX-1213.md), 2002-12-03, Žin., 2002, Nr. 123-5509 (2002-12-24)
 
 43 straipsnis. Valstybinio socialinio draudimo fondo
@@ -1064,7 +1108,7 @@ socialinio draudimo fondo valdybos skyriai, kurie yra tiesiogiai atsakingi už:
 3) kitų Valstybinio socialinio draudimo įstaigų
 nuostatuose numatytų funkcijų vykdymą.
 
-[1 dalies redakcija nuo 2003 m. liepos 1 d.:
+[1 dalies redakcija nuo 2004 m. sausio 1 d.:
 Rajonuose ir miestuose steigiami Valstybinio
 socialinio draudimo fondo valdybos skyriai, kurie yra tiesiogiai atsakingi už:
 1) išmokų mokėjimą teisingai ir laiku;
@@ -1094,14 +1138,14 @@ biudžetą.
 išmoka apdraustiesiems valstybinio socialinio draudimo pašalpas Valstybinio
 socialinio draudimo pašalpų nuostatų numatyta tvarka.
 
-[44 straipsnio redakcija nuo 2003 m. liepos 1 d. 44
+[44 straipsnio redakcija nuo 2004 m. sausio 1 d. 44
 straipsnio 1 dalis įsigalioja nuo 2002 m. spalio 1 d.:
 44 straipsnis. Draudėjų pareigos
 1. Visi draudėjai, kurie turi mokėti valstybinio
 socialinio draudimo įmokas už save ir už draudžiamus asmenis, išvardytus šio
 įstatymo 4 straipsnio 1 dalies 1-8 punktuose, privalo
-registruotis teritorinėse valstybinėse mokesčių inspekcijose Mokesčių administravimo
-įstatymo nustatyta tvarka.
+registruotis teritorinėse valstybinėse mokesčių inspekcijose Mokesčių
+administravimo įstatymo nustatyta tvarka.
 2. Draudėjai yra atsakingi už teisingą ir laiku
 atliekamą valstybinio socialinio draudimo įmokų priskaičiavimą ir sumokėjimą į
 teritorinių valstybinių mokesčių inspekcijų surenkamąsias sąskaitas.
@@ -1117,8 +1161,7 @@ Nr. I-676,
 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 Nr. VIII-1573, 00.03.16, Žin., 2000,
 Nr.28-763 (00.04.05)
-[Nr. IX-869](../../pakeitimai/2002/IX-869.md), 2002-05-07,
-Žin., 2002, Nr. 52-1983 (2002-05-24)
+[Nr. IX-869](../../pakeitimai/2002/IX-869.md), 2002-05-07, Žin., 2002, Nr. 52-1983 (2002-05-24)
 
             45
 straipsnis. Valstybinio socialinio draudimo įstaigų teisė į kontrolę
@@ -1148,9 +1191,9 @@ metu. Kitais atvejais reikalingas draudėjo sutikimas;
 paimti laikinai - iki 30 dienų - iš draudėjo dokumentus, fiksuojančius darbo
 pajamas, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, taip
 pat išmokos iš valstybinio socialinio draudimo fondo lėšų, palikus dokumentų
-paėmimo aktą; užantspauduoti dokumentų, vertybinių popierių, pinigų ir
-materialinių vertybių saugojimo vietas, daryti dokumentų kopijas arba išrašus,
-žymas ant draudėjo dokumentų, kad būtų išvengta jų klastojimo;
+paėmimo aktą; užantspauduoti dokumentų, vertybinių popierių, pinigų ir materialinių
+vertybių saugojimo vietas, daryti dokumentų kopijas arba išrašus, žymas ant
+draudėjo dokumentų, kad būtų išvengta jų klastojimo;
             4)
 duoti draudėjui privalomus vykdyti nurodymus valstybinio socialinio draudimo
 klausimais;
@@ -1159,16 +1202,16 @@ surašyti administracinių teisės pažeidimų protokolus bylose, kurios pagal
 įstatymą priskirtos valstybinio socialinio draudimo pareigūno kompetencijai;
             6)
 pareikalauti iš draudėjo, kad būtų sutvarkyta buhalterinė apskaita;
-7) gauti iš draudėjo paaiškinimus dėl valstybinio
-socialinio draudimo įmokų ir išmokų mokėjimo bei paaiškinimus iš draudėjo
-teritorijoje esančių asmenų dėl darbo santykių, tarp jų ir draudėjo buvimo, kai
-yra pagrindo manyti, kad jie faktiškai ten dirba;
+7) gauti iš draudėjo paaiškinimus dėl valstybinio socialinio
+draudimo įmokų ir išmokų mokėjimo bei paaiškinimus iš draudėjo teritorijoje
+esančių asmenų dėl darbo santykių, tarp jų ir draudėjo buvimo, kai yra pagrindo
+manyti, kad jie faktiškai ten dirba;
             8)
 surašyti nustatytų pažeidimų aktus dėl valstybinio socialinio draudimo įmokų,
 baudų ir delspinigių apskaičiavimo, žalos, padarytos valstybinio socialinio
 draudimo fondo biudžetui, atlyginimo arba nepriemokų išmokėjimo gavėjams, taip
-pat kitų Lietuvos Respublikos valstybinio socialinio draudimo įstatymo
-reikalavimų vykdymo.
+pat kitų Lietuvos Respublikos valstybinio socialinio draudimo įstatymo reikalavimų
+vykdymo.
             Valstybinio
 socialinio draudimo fondo valdybos direktorius ir jo pavaduotojai, teritorinių
 skyrių vedėjai ir jų pavaduotojai turi teisę:
@@ -1195,9 +1238,9 @@ valstybinio socialinio draudimo fondo įstaigai apie priimtas priemones.
 socialinio draudimo fondo valdybos direktorius ir jo pavaduotojai turi teisę:
             1)
 siūlyti rejestro tvarkytojui atšaukti įmonės registravimą, jeigu ši be
-pateisinamų priežasčių nevykdo socialinio draudimo įstaigų pareigūnų
-reikalavimų dėl valstybinio socialinio draudimo įmokų mokėjimo, finansinių ataskaitų
-ir duomenų apie apdraustuosius pateikimo;
+pateisinamų priežasčių nevykdo socialinio draudimo įstaigų pareigūnų reikalavimų
+dėl valstybinio socialinio draudimo įmokų mokėjimo, finansinių ataskaitų ir
+duomenų apie apdraustuosius pateikimo;
 2) areštuoti draudėjo turtą bei sąskaitas bankuose
 Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka, jeigu
 nesumokėta (nepervesta) valstybinio socialinio draudimo fondo įstaigoms įmokos,
@@ -1209,7 +1252,7 @@ arba jo pavaduotojas, o dėl pastarųjų pareigūnų veiksmų - Valstybinio
 socialinio draudimo fondo valdyba. Pareiškėjas, nesutinkantis su Valdybos
 sprendimu, turi teisę per 10 dienų po sprendimo gavimo kreiptis į teismą.
 
-[45 straipsnio redakcija nuo 2003 m. liepos 1 d.:
+[45 straipsnio redakcija nuo 2004 m. sausio 1 d.:
 45 straipsnis. Valstybinio socialinio draudimo fondo
 įstaigų teisė į kontrolę
 1. Valstybinio socialinio draudimo fondo valdyba ir
@@ -1234,11 +1277,11 @@ nuo kurių skaičiuojamos išmokos iš Valstybinio socialinio draudimo fondo
 biudžeto lėšų, palikus dokumentų paėmimo aktą (šiuo atveju, jeigu draudėjas
 prašo, jam turi būti leidžiama pasidaryti paimamų dokumentų kopijas);
 4) užantspauduoti laikinai - iki 30 kalendorinių dienų - dokumentų,
-vertybinių popierių, pinigų ir materialinių vertybių saugojimo vietas (jei įmanoma,
-netrukdant draudėjo veiklai), daryti dokumentų kopijas arba išrašus, žymas ant
-draudėjo dokumentų, kad būtų išvengta jų klastojimo;
-5) duoti draudėjui privalomus vykdyti nurodymus
-valstybinio socialinio draudimo klausimais;
+vertybinių popierių, pinigų ir materialinių vertybių saugojimo vietas (jei
+įmanoma, netrukdant draudėjo veiklai), daryti dokumentų kopijas arba išrašus,
+žymas ant draudėjo dokumentų, kad būtų išvengta jų klastojimo;
+5) duoti draudėjui privalomus vykdyti nurodymus valstybinio
+socialinio draudimo klausimais;
 6) surašyti administracinių teisės pažeidimų
 protokolus bylose, kurios pagal įstatymus priskirtos Valstybinio socialinio
 draudimo fondo įstaigų pareigūnų kompetencijai;
@@ -1276,7 +1319,7 @@ Valstybinio socialinio draudimo pašalpų nuostatuose numatyta tvarka.
 Ginčus dėl valstybinių socialinio draudimo pensijų
 stažo ir dėl draudžiamųjų bei joms prilyginamų pajamų nagrinėja teismas.
 
-[46 straipsnio redakcija nuo 2003 m. liepos 1 d.:
+[46 straipsnio redakcija nuo 2004 m. sausio 1 d.:
 46 straipsnis. Ginčų, kylančių iš
 valstybinio socialinio draudimo teisinių santykių,
 sprendimas
@@ -1291,14 +1334,14 @@ fondo valdybos veiksmų nagrinėja teismas.
 3. Skundai dėl Valstybinio socialinio draudimo fondo
 įstaigų pareigūnų veiksmų nagrinėjami, jeigu jie pateikti per 30 kalendorinių
 dienų nuo tos dienos, kurią draudėjas ar apdraustas asmuo sužinojo arba turėjo
-sužinoti apie pažeistą teisę. Skundą dėl nepriimto sprendimo draudėjai ir
-apdrausti asmenys turi teisę pateikti per 30 kalendorinių dienų nuo tos dienos,
-kurią baigėsi sprendimui priimti nustatytas terminas.
+sužinoti apie pažeistą teisę. Skundą dėl nepriimto sprendimo draudėjai ir apdrausti
+asmenys turi teisę pateikti per 30 kalendorinių dienų nuo tos dienos, kurią
+baigėsi sprendimui priimti nustatytas terminas.
 4. Šiame straipsnyje nustatytais terminais pateiktą
-skundą Valstybinio socialinio draudimo fondo valdybos teritorinio skyriaus
-vedėjas, jo pavaduotojas arba Valstybinio socialinio draudimo fondo valdyba
-pagal savo kompetenciją išnagrinėja ir priima sprendimą ne vėliau kaip per 30
-kalendorinių dienų.
+skundą Valstybinio socialinio draudimo fondo valdybos teritorinio skyriaus vedėjas,
+jo pavaduotojas arba Valstybinio socialinio draudimo fondo valdyba pagal savo
+kompetenciją išnagrinėja ir priima sprendimą ne vėliau kaip per 30 kalendorinių
+dienų.
 5. Apdraustų asmenų ginčai su draudėjais ir
 valstybinio socialinio draudimo fondo įstaigomis dėl pensijų, pašalpų ir kitų
 išmokų yra sprendžiami šiame įstatyme, Valstybinių socialinio draudimo pensijų
@@ -1308,12 +1351,16 @@ aktuose nustatyta tvarka.
 6. Draudėjų skundai dėl papildomai priskaičiuotų
 valstybinio socialinio draudimo įmokų sumų, paskirtų baudų, priskaičiuotų
 delspinigių bei dėl kitų mokesčio administratoriaus pareigūnų veiksmų
-nagrinėjami Mokesčių administravimo įstatymo nustatyta tvarka.]
+nagrinėjami Mokesčių administravimo įstatymo nustatyta tvarka.
+7. Ginčus dėl valstybinių socialinio draudimo
+pensijų stažo ir dėl draudžiamųjų bei joms prilyginamų pajamų nagrinėja
+teismas.]
 Straipsnio pakeitimai:
 Nr. I-676,
 94.11.29, Žin., 1994, Nr. 96-1874 (94.12.14)
 [Nr. IX-615](../../pakeitimai/2001/IX-615.md), 2001-11-20, Žin., 2001, Nr. 103-3657 (2001-12-07), įsigalioja nuo 2002 01 01
 [Nr. IX-869](../../pakeitimai/2002/IX-869.md), 2002-05-07, Žin., 2002, Nr. 52-1983 (2002-05-24)
+[Nr. IX-1229](../../pakeitimai/2002/IX-1229.md), 2002-12-10, Žin., 2002, Nr. 123-5521 (2002-12-24)
 
 LIETUVOS
 RESPUBLIKOS
@@ -1364,8 +1411,7 @@ DĖL LIETUVOS RESPUBLIKOS
 VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO
 
 5.
-Lietuvos Respublikos Seimas,
-Įstatymas
+Lietuvos Respublikos Seimas, Įstatymas
 Nr. I-869,
 95.04.27, Žin., 1995, Nr. 36-889 (95.05.03)
 DĖL LIETUVOS RESPUBLIKOS
@@ -1560,9 +1606,9 @@ socialinio draudimo nuo 2000 m. sausio 1 d. iki 2001 m. kovo 1 d. stažas
 skaičiuojamas pagal į Valstybinio socialinio draudimo fondo biudžetą faktiškai
 sumokėtas sumas.
 2. Į ūkininkų ūkių registrą
-nepersiregistravę ūkininkai atleidžiami nuo nesumokėtų valstybinio socialinio draudimo
-įmokų, delspinigių ir baudų mokėjimo už laikotarpį nuo 2000 m. sausio 1 d. iki
-2001 m. kovo 1 d.
+nepersiregistravę ūkininkai atleidžiami nuo nesumokėtų valstybinio socialinio
+draudimo įmokų, delspinigių ir baudų mokėjimo už laikotarpį nuo 2000 m. sausio
+1 d. iki 2001 m. kovo 1 d.
 3.
 Individualių (personalinių) įmonių savininkai, ūkininkai bei patentus įsigiję
 asmenys, sukakę senatvės pensijos amžių ir gaunantys šalpos (socialinę)
@@ -1586,11 +1632,20 @@ Respublikos Seimas, Įstatymas
 VALSTYBINIO
 SOCIALINIO DRAUDIMO ĮSTATYMO 1, 2, 34, 36, 37(1), 38, 42, 43, 44, 45, 46
 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+Šio įstatymo įsigaliojimas
+pakeistas Įstatymu Nr. IX-1229:
 Šis Įstatymas, išskyrus 12
-straipsnį ir šio straipsnio 2 dalyje numatytą išlygą, įsigalioja nuo 2003 m.
-liepos 1 d.
-Valstybinio socialinio draudimo
-įstatymo 44 straipsnio 1 dalis įsigalioja nuo 2002 m. spalio 1 d.
+straipsnį ir šio straipsnio 2 dalyje numatytą išlygą, įsigalioja nuo 2004 m.
+sausio 1 d. Valstybinio socialinio draudimo įstatymo 44 straipsnio 1 dalis
+įsigalioja nuo 2002 m. spalio 1 d.
+Pakeitimai:
+1)
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. IX-1229](../../pakeitimai/2002/IX-1229.md), 2002-12-10, Žin., 2002, Nr. 123-5521 (2002-12-24)
+VALSTYBINIO SOCIALINIO DRAUDIMO
+ĮSTATYMO 1, 2, 34, 36, 37(1), 38, 42, 43, 44, 45, 46 STRAIPSNIŲ PAKEITIMO IR
+PAPILDYMO ĮSTATYMO 11, 12, 13 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 28.
 Lietuvos
@@ -1615,6 +1670,20 @@ Respublikos Seimas, Įstatymas
 [Nr. IX-1213](../../pakeitimai/2002/IX-1213.md), 2002-12-03, Žin., 2002, Nr. 123-5509 (2002-12-24)
 VALSTYBINIO
 SOCIALINIO DRAUDIMO ĮSTATYMO 42 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
+31.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-1246](../../pakeitimai/2002/IX-1229.md), 2002-12-10, Žin., 2002, Nr. 124-5621 (2002-12-27)
+VALSTYBINIO
+SOCIALINIO DRAUDIMO ĮSTATYMO 4 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis
+Įstatymas, išskyrus 1 straipsnio 5 dalies nuostatas dėl Valstybinio socialinio
+draudimo įstatymo 4 straipsnio 1 dalies 12 punkto pakeitimo, įsigalioja nuo
+2003 m. sausio 1 d.
+Šio Įstatymo 1 straipsnio 5
+dalies nuostatos dėl Valstybinio socialinio draudimo įstatymo 4 straipsnio 1
+dalies 12 punkto pakeitimo įsigalioja nuo 2004 m. sausio 1 d.
 
 ***
 Pabaiga ***
