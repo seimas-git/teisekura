@@ -12,7 +12,9 @@ BENDRosios NUOSTatos
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Įstatymas nustato teikiamo į rinką maisto bei jo tvarkymo reikalavimus, valstybės institucijų bei visuomeninių vartotojų teisių gynimo organizacijų kompetenciją užtikrinant maisto saugą, taip pat reglamentuoja maisto gamintojų, paslaugų teikėjų bei pardavėjų pareigas ir atsakomybę.
+1. Įstatymas nustato teikiamo į rinką maisto bei jo tvarkymo reikalavimus, valstybės institucijų bei visuomeninių vartotojų teisių gynimo organizacijų kompetenciją užtikrinant maisto saugą, taip pat reglamentuoja maisto gamintojų, paslaugų teikėjų bei pardavėjų pareigas ir atsakomybę. Šio įstatymo nuostatos suderintos su Įstatymo priede nurodytais Europos Sąjungos teisės aktais.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2256](../../pakeitimai/2004/IX-2256.md), 2004-06-01, Žin., 2004, Nr. 93-3397 (2004-06-12), i. k. 1041010ISTA0IX-2256
 
 2. Įstatymo tikslas – užtikrinti, kad:
 
@@ -24,9 +26,10 @@ BENDRosios NUOSTatos
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Maistas – tai perdirbtas, perdirbtas iš dalies arba neperdirbtas produktas ar medžiaga, skirta žmogui nuryti arba pagrįstai tikintis, kad ji bus nuryta. Maistui taip pat priskiriami gėrimai, kramtomoji guma ar bet kuri kita medžiaga, įskaitant vandenį, apgalvotai įdėta į maistą jį gaminant, ruošiant ar apdorojant. Į maisto sąvoką neįeina: pašarai, gyvi gyvūnai (nebent jie būtų paruošti teikti į rinką žmonėms vartoti), augalai iki jų derliaus nuėmimo, medicinos gaminiai, kosmetikos gaminiai, tabakas ir jo gaminiai, narkotinės ir psichotropinės medžiagos, augalų apsaugos priemonių likučiai ir kiti teršalai.
+1. Įstatymas nustato teikiamo į rinką maisto bei jo tvarkymo reikalavimus, valstybės institucijų bei visuomeninių vartotojų teisių gynimo organizacijų kompetenciją užtikrinant maisto saugą, taip pat reglamentuoja maisto gamintojų, paslaugų teikėjų bei pardavėjų pareigas ir atsakomybę. Šio įstatymo nuostatos suderintos su Įstatymo priede nurodytais Europos Sąjungos teisės aktais.
 Straipsnio dalies pakeitimai:
 [Nr. IX-1733](../../pakeitimai/2003/IX-1733.md), 2003-09-16, Žin., 2003, Nr. 92-4139 (2003-10-01), i. k. 1031010ISTA0IX-1733
+[Nr. IX-2256](../../pakeitimai/2004/IX-2256.md), 2004-06-01, Žin., 2004, Nr. 93-3397 (2004-06-12), i. k. 1041010ISTA0IX-2256
 
 2. Maistinės medžiagos – žmogaus organizmui būtinos maisto sudėtinės dalys (maiste esantys baltymai, riebalai, angliavandeniai, vitaminai, mineralinės ir kitos medžiagos bei specialūs maisto papildai – vitaminai, mineralinės ir kitos medžiagos).
 
@@ -67,11 +70,12 @@ Straipsnio dalies pakeitimai:
 
 11. Sauga – šio įstatymo bei kitų teisės aktų nustatytų maisto ir jo tvarkymo reikalavimų visuma, užtikrinanti, kad vartojant maistą įprastomis, gamintojo nustatytomis ar galimomis iš anksto pagrįstai numatyti vartojimo sąlygomis, įskaitant ir ilgalaikį vartojimą, nebus jokios rizikos vartotojų sveikatai ar gyvybei arba ji bus ne didesnė negu ta, kuri teisės aktuose nustatyta kaip leidžiama bei laikoma atitinkančia aukštą vartotojų apsaugos lygį.
 
-12. Vartotojas – maisto vartotojas, kuris maisto nevartoja kokiai nors su maisto verslu susijusiai operacijai atlikti ar veiklai vykdyti.
+12. Galutinis vartotojas (toliau – vartotojas) – kaip apibrėžta 2002 m. sausio 28 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 178/2002 dėl maisto įstatymo pagrindinių principų ir reikalavimų nustatymo, Europos maisto saugos institucijos įsteigimo ir maisto saugos procedūrų bei principų nustatymo 3 straipsnio 18 dalyje.
 Papildyta straipsnio dalimi:
 [Nr. IX-937](../../pakeitimai/2002/IX-937.md), 2002-06-06, Žin., 2002, Nr. 64-2574 (2002-06-26), i. k. 1021010ISTA00IX-937
 Straipsnio dalies pakeitimai:
 [Nr. IX-1733](../../pakeitimai/2003/IX-1733.md), 2003-09-16, Žin., 2003, Nr. 92-4139 (2003-10-01), i. k. 1031010ISTA0IX-1733
+[Nr. IX-2256](../../pakeitimai/2004/IX-2256.md), 2004-06-01, Žin., 2004, Nr. 93-3397 (2004-06-12), i. k. 1041010ISTA0IX-2256
 
 13. Kokybė – maisto savybių visuma, tenkinanti konkrečius vartotojo poreikius, kurių protingai galima tikėtis, bei atitinkanti saugos ir kitus privalomuosius teisės aktų nustatytus reikalavimus.
 Straipsnio dalies pakeitimai:
@@ -91,16 +95,19 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. IX-937](../../pakeitimai/2002/IX-937.md), 2002-06-06, Žin., 2002, Nr. 64-2574 (2002-06-26), i. k. 1021010ISTA00IX-937
 
-17. Pateikimas į rinką – maisto laikymas iki jį parduodant, įskaitant siūlymą parduoti arba kurį nors kitą jo perdavimo būdą nemokamai ar už pinigus, maisto pardavimas, paskirstymas bei kitos jo perdavimo formos.
+17. Pateikimas į rinką – kaip apibrėžta 2002 m. sausio 28 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 178/2002 dėl maisto įstatymo pagrindinių principų ir reikalavimų nustatymo, Europos maisto saugos institucijos įsteigimo ir maisto saugos procedūrų bei principų nustatymo 3 straipsnio 8 dalyje.
 Straipsnio dalies pakeitimai:
 [Nr. IX-937](../../pakeitimai/2002/IX-937.md), 2002-06-06, Žin., 2002, Nr. 64-2574 (2002-06-26), i. k. 1021010ISTA00IX-937
 [Nr. IX-1733](../../pakeitimai/2003/IX-1733.md), 2003-09-16, Žin., 2003, Nr. 92-4139 (2003-10-01), i. k. 1031010ISTA0IX-1733
+[Nr. IX-2256](../../pakeitimai/2004/IX-2256.md), 2004-06-01, Žin., 2004, Nr. 93-3397 (2004-06-12), i. k. 1041010ISTA0IX-2256
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. IX-937](../../pakeitimai/2002/IX-937.md), 2002-06-06, Žin., 2002, Nr. 64-2574 (2002-06-26), i. k. 1021010ISTA00IX-937
 
-18. Pirminės produkcijos gamyba – naminių ir laukinių gyvūnų bei augalų auginimas, veisimas, dauginimas, derliaus nuėmimas, melžimas, medžiojimas, žvejojimas.
+18. Pirminė gamyba – kaip apibrėžta 2002 m. sausio 28 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 178/2002 dėl maisto įstatymo pagrindinių principų ir reikalavimų nustatymo, Europos maisto saugos institucijos įsteigimo ir maisto saugos procedūrų bei principų nustatymo 3 straipsnio 17 dalyje.
 Papildyta straipsnio dalimi:
 [Nr. IX-1733](../../pakeitimai/2003/IX-1733.md), 2003-09-16, Žin., 2003, Nr. 92-4139 (2003-10-01), i. k. 1031010ISTA0IX-1733
+Straipsnio dalies pakeitimai:
+[Nr. IX-2256](../../pakeitimai/2004/IX-2256.md), 2004-06-01, Žin., 2004, Nr. 93-3397 (2004-06-12), i. k. 1041010ISTA0IX-2256
 
 19. Valstybinė maisto kontrolė – tikrinimas, kurį atlieka kompetentinga institucija, siekdama nustatyti, ar maistas, maisto priedai, vitaminai, mineralinės medžiagos, mikroelementai bei kitokie priedai, skirti parduoti, taip pat medžiagos ir prekės, kurios liečiasi su maisto produktais, atitinka nuostatas, skirtas užkirsti kelią pavojui visuomenės sveikatai, užtikrinant sąžiningus verslo sandorius ar saugant vartotojų interesus, įskaitant ir vartotojų informavimo nuostatas.
 Papildyta straipsnio dalimi:
@@ -357,3 +364,8 @@ Lietuvos Respublikos maisto įstatymo 2, 3, 4, 7, 9, 11 straipsnių pakeitimo ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1733](../../pakeitimai/2003/IX-1733.md), 2003-09-16, Žin., 2003, Nr. 92-4139 (2003-10-01), i. k. 1031010ISTA0IX-1733
 Lietuvos Respublikos maisto įstatymo 2, 3, 5, 9, 10, 11 ir 12 straipsnių pakeitimo ir papildymo bei įstatymo papildymo priedu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2256](../../pakeitimai/2004/IX-2256.md), 2004-06-01, Žin., 2004, Nr. 93-3397 (2004-06-12), i. k. 1041010ISTA0IX-2256
+Lietuvos Respublikos maisto įstatymo 1 ir 2 straipsnių pakeitimo įstatymas
