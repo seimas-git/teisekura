@@ -191,7 +191,9 @@ Straipsnio dalies pakeitimai:
 
 1) investuotojams teikiamos mokesčių lengvatos, kurias nustato atitinkami mokesčių įstatymai;
 
-2) darbuotojų perkvalifikavimo išlaidos iš dalies ar visiškai padengiamos Lietuvos Respublikos Vyriausybės nustatyta tvarka;
+2) darbuotojų perkvalifikavimo išlaidos iš dalies ar visiškai padengiamos Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
 
 3) Lietuvos ir užsienio kreditoriams, suteikusiems paskolas investicijų projektams įgyvendinti, teikiamos valstybės (savivaldybių) garantijos Lietuvos Respublikos įstatymų nustatyta tvarka;
 
@@ -205,9 +207,13 @@ Straipsnio dalies pakeitimai:
 
 8) Lietuvos Respublikos įstatymų nustatytais atvejais valstybinė žemė investuotojui išnuomojama ne aukciono būdu;
 
-9) infrastruktūra (iki investuotojui suteikto sklypo ribų) sutvarkoma valstybės (savivaldybės) lėšomis Lietuvos Respublikos Vyriausybės nustatyta tvarka;
+9) infrastruktūra (iki investuotojui suteikto sklypo ribų) sutvarkoma valstybės (savivaldybės) lėšomis Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
 
-10) investuojant į valstybės ir savivaldybių nebaigtus statyti statinius ar apleistus ir nenaudojamus pastatus, kurių nepavyko privatizuoti pagal Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymą, kai bent vieną kartą šio įstatymo nustatyta tvarka buvo paskelbta objekto privatizavimo programa, tačiau per objekto privatizavimo programoje nustatytą terminą šis objektas nebuvo privatizuotas, Lietuvos Respublikos Vyriausybė arba savivaldybė tokį turtą parduoda (perduoda) Vyriausybės arba savivaldybės tarybos nustatyta tvarka.
+10) neteko galios 2004-08-07.
+Straipsnio punkto pakeitimai:
+[Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
 
 2. Investavimo skatinimo būdai taikomi tiek, kiek tai neprieštarauja Lietuvos Respublikos valstybės pagalbos ūkio subjektams kontrolės įstatymo nuostatoms.
 
@@ -267,3 +273,8 @@ Lietuvos Respublikos investicijų įstatymo 2, 12, 13 straipsnių pakeitimo ir p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1665](../../pakeitimai/2003/IX-1665.md), 2003-07-01, Žin., 2003, Nr. 73-3345 (2003-07-23), i. k. 1031010ISTA0IX-1665
 Lietuvos Respublikos investicijų įstatymo 8 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
+Lietuvos Respublikos investicijų įstatymo 13 straipsnio pakeitimo įstatymas
