@@ -1,317 +1,902 @@
+Redaguota: 1993
+
+Redaguota:
+1993.04.28
+Pakeitimai:
+
+  1. Parlamentas,
+Įstatymas
+     Nr. 1-1400,
+priimtas 91.06.04, Žin., 1991, Nr. 17-454
+     DĖL LIETUVOS
+RESPUBLIKOS PROKURATŪROS ĮSTATYMO PAKEITIMO IR
+     PAPILDYMO
+
+*** Pabaiga **
+
 LIETUVOS RESPUBLIKOS
+
 PROKURATŪROS
+
 Į S T A T Y M A S
 
-1990 m. liepos 27 d. Nr. I-420
-Vilnius
+I  s k i r s n i s
 
-I s k i r s n i s
 BENDRIEJI NUOSTATAI
 
-1 straipsnis. Prokuratūra ir jos uždaviniai
+     1 straipsnis.
+Prokuratūra ir jos uždaviniai
 
-Lietuvos Respublikos prokuratūra yra savarankiškas Lietuvos Respublikos teisėsaugos organas, kuris turi:
+     Lietuvos
+Respublikos  prokuratūra yra savarankiškas Lietuvos
+Respublikos
+teisėsaugos organas, kuris turi:
+     1) prižiūrėti,
+kad ministerijos, departamentai, valstybinės
+tarnybos,
+inspekcijos,  vietinės valstybinės  valdžios ir valdymo
+organai,
+komercinės    ūkinės   veiklos   dalyviai,   partijos,
+visuomeninės
+organizacijos  ir judėjimai,  pareigūnai,  taip  pat
+piliečiai laikytųsi
+įstatymų;
+     2) ginti
+piliečių socialines-ekonomines, politines ir asmens
+teises bei laisves;
+     3)  vykdyti
+nusikaltimus  padariusių   asmenų  baudžiamąjį
+persekiojimą;
+     4)  derinti
+visų   teisėsaugos   organų   veiksmus   prieš
+nusikalstamumą.
 
-1) prižiūrėti, kad ministerijos, departamentai, valstybinės tarnybos, inspekcijos, vietinės valstybinės valdžios ir valdymo organai, komercinės ūkinės veiklos dalyviai, partijos, visuomeninės organizacijos ir judėjimai, pareigūnai, taip pat piliečiai laikytųsi įstatymų;
+     2 straipsnis.
+Prokurorinės veiklos kryptys
 
-2) ginti piliečių socialines-ekonomines, politines ir asmens teises bei laisves;
+     2.1. Bendroji
+Prokuratūros kompetencija:
+     1) siekia
+užtikrinti, kad  visų ministerijų,  departamentų,
+kontrolės  organų,
+valstybinių  tarnybų,  inspekcijų,  vietinės
+valstybinės valdžios
+ir valdymo organų, komercinės ūkinės veiklos
+dalyvių,  kitokių
+valdymo  organų,   visuomeninių  organizacijų
+pareigūnų
+priimami   teisiniai  aktai   neprieštarautų  Lietuvos
+Respublikos
+Laikinajam Pagrindiniam Įstatymui, kitiems įstatymams
+ir tarptautiniams
+susitarimams;
+     2) nagrinėja
+piliečių ir juridinių asmenų pareiškimus, kurių
+sprendimo tvarka
+nereglamentuota;
+     3) prižiūri
+įstatymų vykdymą.
 
-3) vykdyti nusikaltimus padariusių asmenų baudžiamąjį persekiojimą;
+     2.2.
+Specialioji Prokuratūros kompetencija:
+     1) palaiko
+valstybinį kaltinimą  baudžiamosiose bylose  bei
+gina valstybės  ir
+piliečių interesus civilinėse bylose. Prižiūri
+teismų ir arbitražo
+priimamų aktų teisėtumą;
+     2)  užtikrina
+teisėtumą  kvotos   ir  parengtinio  tardymo
+procese;
+     3)  prižiūri
+teismo  paskirtų   bausmių  ir  priverčiamojo
+pobūdžio priemonių
+vykdymą;
+     4) atlieka
+parengtinį tardymą.
 
-4) derinti visų teisėsaugos organų veiksmus prieš nusikalstamumą.
+    3 straipsnis.
+Prokurorinės veiklos pagrindiniai
+                  principai
 
-2 straipsnis. Prokurorinės veiklos kryptys
+     Prokurorai ir
+tardytojai priima sprendimus vienasmeniškai ir
+savo  įgaliojimus
+vykdo  nepriklausomai  nuo  kitų  valstybinės
+valdžios bei
+valdymo organų,  pareigūnų įtakos  ir  laikydamiesi
+nekaltumo
+prezumpcijos  bei  piliečių  lygybės  prieš  įstatymą,
+nežiūrint jo
+socialinės padėties,  pareigų, partiškumo,  kilmės,
+rasės ir  tautybės,
+kalbos,  išsilavinimo, santykio  su religija,
+užsiėmimo.
+     Parengtinio
+tardymo,  jo teisėtumo priežiūros ir valstybinio
+kaltinimo funkcijų
+vykdymas yra atskiras.
+     Prokuratūra
+apie   savo   veiklą   informuoja   visuomenę.
+Prokurorai
+bendradarbiauja  su valstybinės  valdžios  ir  valdymo
+organais,
+informuoja  juos  ir  pagal  savo  kompetenciją  teikia
+pasiūlymus.
+     Parengtinio
+tardymo  duomenys  spaudoje  ir  kitose  masinės
+informacijos
+priemonėse  gali būti  skelbiami  tik  prokuroro  ar
+tardytojo,
+atliekančio parengtinį tardymą, raštišku leidimu.
 
-2.1. Bendroji Prokuratūros kompetencija:
+     4 straipsnis.
+Draudimas kištis į prokuratūros
 
-1) siekia užtikrinti, kad visų ministerijų, departamentų, kontrolės organų, valstybinių tarnybų, inspekcijų, vietinės valstybinės valdžios ir valdymo organų, komercinės ūkinės veiklos dalyvių, kitokių valdymo organų, visuomeninių organizacijų, pareigūnų teisinius aktus, neatitinkančius Lietuvos Respublikos Laikinajam Pagrindiniam Įstatymui, kitiems įstatymams ir tarptautiniams susitarimams;
+veiklą
 
-2) nagrinėja piliečių ir juridinių asmenų pareiškimus, kurių sprendimo tvarka nereglamentuota;
+     Valstybės valdžios
+ir valdymo  organams bei jų pareigūnams,
+politinėms
+partijoms,    visuomeninėms    organizacijoms    bei
+judėjimams,
+spaudos,  radijo, televizijos darbuotojams draudžiama
+kištis į
+prokuratūros darbą  vykdant bylų  tyrimą ir prokurorinę
+priežiūrą.
+     Bet koks
+poveikis prokurorui ar tardytojui, siekiant priimti
+neteisėtą sprendimą,
+užtraukia atsakomybę pagal įstatymus.
 
-3) prižiūri įstatymų vykdymą.
+     5 straipsnis.
+Prokuroro reikalavimų vykdymo
 
-2.2. Specialioji Prokuratūros kompetencija:
+būtinumas
 
-1) palaiko valstybinį kaltinimą baudžiamosiose bylose bei gina valstybės ir piliečių interesus civilinėse bylose. Prižiūri teismų ir arbitražo priimamų aktų teisėtumą;
+     Įstatymu
+pagrįsti prokuroro reikalavimai yra privalomi.
+     Už teisėtų
+prokuroro reikalavimų  nevykdymą  pareigūnai  ir
+piliečiai atsako
+įstatymų nustatyta tvarka.
 
-2) užtikrina teisėtumą kvotos ir parengtinio tardymo procese;
+     6 straipsnis.
+Generalinio prokuroro įstatymų
 
-3) prižiūri teismo paskirtų bausmių ir priverčiamojo pobūdžio priemonių vykdymą;
+leidybos iniciatyvos teisė
 
-4) atlieka parengtinį tardymą.
+     Lietuvos
+Respublikos  generalinis prokuroras  turi  įstatymų
+leidybos iniciatyvos
+teisę.
 
-3 straipsnis. Prokurorinės veiklos pagrindiniai principai
+     7 straipsnis.
+Prokuroro teisė dalyvauti valstybinės
 
-Prokurorai ir tardytojai priima sprendimus vienasmeniškai ir savo įgaliojimus vykdo nepriklausomai nuo kitų valstybinės valdžios bei valdymo organų, pareigūnų įtakos ir laikydamiesi nekaltumo prezumpcijos bei piliečių lygybės prieš įstatymą, nežiūrint jo socialinės padėties, pareigų, partiškumo, kilmės, rasės ir tautybės, kalbos, išsilavinimo, santykio su religija, užsiėmimo.
+valdžios ir valdymo organų darbe
 
-Parengtinio tardymo, jo teisėtumo priežiūros ir valstybinio kaltinimo funkcijų vykdymas yra atskiras.
+     Lietuvos
+Respublikos   generalinis  prokuroras  turi  teisę
+dalyvauti Lietuvos
+Respublikos Aukščiausiosios Tarybos sesijose,
+jos  Prezidiumo,
+Vyriausybės,  ministerijų  ir  žinybų  kolegijų
+posėdžiuose,  o
+teritorijų  prokurorai  -  savivaldybių  Tarybų
+sesijose ir valdymo
+organų posėdžiuose.
 
-Prokuratūra apie savo veiklą informuoja visuomenę. Prokurorai bendradarbiauja su valstybinės valdžios ir valdymo organais, informuoja juos ir pagal savo kompetenciją teikia pasiūlymus.
+2  s k i r s n i s
 
-Parengtinio tardymo duomenys spaudoje ir kitose masinės informacijos priemonėse gali būti skelbiami tik prokuroro ar tardytojo, atliekančio parengtinį tardymą, raštišku leidimu.
-
-4 straipsnis. Draudimas kištis į prokuratūros veiklą
-
-Valstybės valdžios ir valdymo organams bei jų pareigūnams, politinėms partijoms, visuomeninėms organizacijoms bei judėjimams, spaudos, radijo, televizijos darbuotojams draudžiama kištis į prokuratūros darbą vykdant bylų tyrimą ir prokurorinę priežiūrą.
-
-Bet koks poveikis prokurorui ar tardytojui, siekiant priimti neteisėtą sprendimą, užtraukia atsakomybę pagal įstatymus.
-
-5 straipsnis. Prokuroro reikalavimų vykdymo būtinumas
-
-Įstatymu pagrįsti prokuroro reikalavimai yra privalomi.
-
-Už teisėtų prokuroro reikalavimų nevykdymą pareigūnai ir piliečiai atsako įstatymų nustatyta tvarka.
-
-6 straipsnis. Generalinio prokuroro įstatymų leidybos iniciatyvos teisė
-
-Lietuvos Respublikos generalinis prokuroras turi įstatymų leidybos iniciatyvos teisę.
-
-7 straipsnis. Prokuroro teisė dalyvauti valstybinės valdžios ir valdymo organų darbe
-
-Lietuvos Respublikos generalinis prokuroras turi teisę dalyvauti Lietuvos Respublikos Aukščiausiosios Tarybos sesijose, jos Prezidiumo, Vyriausybės, ministerijų ir žinybų kolegijų posėdžiuose, o teritorijų prokurorai - savivaldybių Tarybų sesijose ir valdymo organų posėdžiuose.
-
-2 s k i r s n i s
 PROKURATŪROS SISTEMA
 
-8 straipsnis. Prokuratūros sistema
+     8 straipsnis.
+Prokuratūros sistema
 
-Lietuvos Respublikos prokuratūros sistemą sudaro Generalinė prokuratūra ir jai pavaldžios teritorinės prokuratūros.
+     Lietuvos
+Respublikos  prokuratūros sistemą sudaro Generalinė
+prokuratūra ir jai
+pavaldžios teritorinės prokuratūros.
+     Lietuvos
+Respublikos   prokuratūrai   vadovauja   Lietuvos
+Respublikos
+generalinis prokuroras.
+     Prokuratūros
+vidaus  struktūrą ir etatus nustato Respublikos
+generalinis
+prokuroras.
 
-Lietuvos Respublikos prokuratūrai vadovauja Lietuvos Respublikos generalinis prokuroras.
+     9 straipsnis.
+Lietuvos Respublikos generalinė
 
-Prokuratūros vidaus struktūrą ir etatus nustato Respublikos generalinis prokuroras.
+prokuratūra
 
-9 straipsnis. Lietuvos Respublikos generalinė prokuratūra
+     Lietuvos
+Respublikos  generalinę prokuratūrą sudaro Lietuvos
+Respublikos
+generalinis   prokuroras,   jo   pavaduotojai   bei
+padėjėjai,
+departamentai, skyriai  bei grupės.
+     Struktūriniams
+padaliniams  vadovauja vyriausieji  padalinių
+prokurorai.
+     Prie
+Lietuvos   Respublikos  generalinės  prokuratūros  yra
+Nusikaltimo
+tyrimo   departamentas,  kuris   atlieka  parengtinį
+tardymą
+baudžiamosiose    bylose,   tardymingose   Prokuratūros
+tardytojams.
+Departamentui   vadovauja   generalinio   prokuroro
+pavaduotojas.
 
-Lietuvos Respublikos generalinę prokuratūrą sudaro Lietuvos Respublikos generalinis prokuroras, jo pavaduotojai bei padėjėjai, departamentai, skyriai bei grupės.
+     10 straipsnis.
+Generalinis prokuroras
 
-Struktūriniams padaliniams vadovauja vyriausieji padalinių prokurorai.
+     Lietuvos
+Respublikos   generalinis   prokuroras   vadovauja
+Lietuvos
+Respublikos   generalinės   prokuratūros,   teritorinių
+prokuratūrų veiklai
+ir ją kontroliuoja.
+     Generalinio
+prokuroro   įsakymai  ir   nurodymai  privalomi
+visiems pavaldiems
+prokurorams. Jis  turi  teisę  atšaukti  visų
+pavaldžių
+prokurorų   reagavimo  aktus,   panaikinti  įstatymams
+prieštaraujančius jų
+sprendimus.
+     Generalinis
+prokuroras duoda privalomus išaiškinimus tardymo
+ir kvotos
+klausimais.
 
-Prie Lietuvos Respublikos generalinės prokuratūros yra Nusikaltimo tyrimo departamentas, kuris atlieka parengtinį tardymą baudžiamosiose bylose, tardymingose Prokuratūros tardytojams. Departamentui vadovauja generalinio prokuroro pavaduotojas.
+     11 straipsnis.
+Prokuratūros kolegija
 
-10 straipsnis. Generalinis prokuroras
+     Prie Lietuvos
+Respublikos generalinio  prokuroro  sudaromas
+patariamasis
+organas  - kolegija.  Kolegijos  sudėtį  generalinio
+prokuroro teikimu
+tvirtina  Lietuvos  Respublikos  Aukščiausioji
+Taryba.
+     Kolegija
+nagrinėja   svarbiausius   prokuratūros   veiklos
+klausimus, svarsto
+padalinių vadovų,  teritorinių  prokurorų  ir
+kitų prokuratūros
+darbuotojų ataskaitas, darbuotojų parinkimo ir
+atleidimo,
+drausminės   atsakomybės,  paskatinimų   ir  laipsnių
+suteikimo klausimus.
+     Prokuratūros
+kolegija    gali   išklausyti    ministerijų,
+departamentų,
+žinybų,   įmonių,  įstaigų,   organizacijų  vadovų
+informacijas apie
+įstatymų vykdymą,  teisėsaugos  organų  vadovų
+ataskaitas apie
+veiksmus prieš nusikalstamumą.
+     Kolegijos
+sprendimai  įgyvendinami  generealinio  prokuroro
+įsakymais ir
+reikalavimais.
 
-Lietuvos Respublikos generalinis prokuroras vadovauja Lietuvos Respublikos generalinės prokuratūros, teritorinių prokuratūrų veiklai ir ją kontroliuoja.
+     12 straipsnis
+Generalinio prokuroro, jo pavaduotojų
 
-Generalinio prokuroro įsakymai ir nurodymai privalomi visiems pavaldiems prokurorams. Jis turi teisę atšaukti visų pavaldžių prokurorų reagavimo aktus, panaikinti įstatymams prieštaraujančius jų sprendimus.
+skyrimo ir atleidimo tvarka
 
-Generalinis prokuroras duoda privalomus išaiškinimus tardymo ir kvotos klausimais.
+     Lietuvos
+Respublikos   generalinį   prokurorą   skiria   ir
+atleidžia Lietuvos
+Respublikos Aukščiausioji  Taryba, kuriai jis
+yra atsakingas ir
+atskaitingas.
+     Lietuvos
+Respublikos   generalinio  prokuroro  pavaduotojus
+generalinio
+prokuroro   teikimu  skiria  ir  atleidžia  Lietuvos
+Respublikos
+Aukščiausioji Taryba.
 
-11 straipsnis. Prokuratūros kolegija
+     13 straipsnis.
+Teritorinės prokuratūros
 
-Prie Lietuvos Respublikos generalinio prokuroro sudaromas patariamasis organas - kolegija. Kolegijos sudėtį generalinio prokuroro teikimu tvirtina Lietuvos Respublikos Aukščiausioji Taryba.
+     Teritorines
+prokuratūras    kolegijos   nutarimu   steigia
+generalinis
+prokuroras. Joms vadovauja vyriausieji miestų, rajonų
+(apskričių)
+prokurorai.
 
-Kolegija nagrinėja svarbiausius prokuratūros veiklos klausimus, svarsto padalinių vadovų, teritorinių prokurorų ir kitų prokuratūros darbuotojų ataskaitas, darbuotojų parinkimo ir atleidimo, drausminės atsakomybės, paskatinimų ir laipsnių suteikimo klausimus.
+     14 straipsnis.
+Prokurorų ir tardytojų skyrimas
 
-Prokuratūros kolegija gali išklausyti ministerijų, departamentų, žinybų, įmonių, įstaigų, organizacijų vadovų informacijas apie įstatymų vykdymą, teisėsaugos organų vadovų ataskaitas apie veiksmus prieš nusikalstamumą.
+bei atleidimas
 
-Kolegijos sprendimai įgyvendinami generalinio prokuroro įsakymais ir reikalavimais.
+     Teritorinių
+prokuratūrų   vyriausiuosius   prokurorus,   jų
+pavaduotojus ir
+padėjėjus, prokurorus ir tardytojus, Respublikos
+prokuratūros
+departamentų,   skyrių  ir   grupių  vyriausiuosius
+prokurorus, jų
+pavaduotojus ir padalinių prokurorus, generalinio
+prokuroro padėjėjus
+bei tardytojus  skiria ir atleidžia Lietuvos
+Respublikos
+generalinis prokuroras.
+     Prokuratūros
+darbuotojų   darbo   santykius   prokuratūroje
+reglamentuoja
+Darbo   įstatymai  bei   Prokuratūros   darbuotojų
+skatinimo ir
+drausminės atsakomybės  nuostatai, kuriuos tvirtina
+Lietuvos Respublikos
+Aukščiausioji Taryba.
 
-12 straipsnis Generalinio prokuroro, jo pavaduotojų skyrimo ir atleidimo tvarka
+     15 straipsnis.
+Prokurorų įgaliojimų terminas.
 
-Lietuvos Respublikos generalinį prokurorą skiria ir atleidžia Lietuvos Respublikos Aukščiausioji Taryba, kuriai jis yra atsakingas ir atskaitingas.
+     Lietuvos Respublikos
+generalinio prokuroro,  jo pavaduotojų
+ir  teritorinių
+prokuratūrų  vyriausiųjų  prokurorų  įgaliojimų
+laikas - penkeri
+metai.
 
-Lietuvos Respublikos generalinio prokuroro pavaduotojus generalinio prokuroro teikimu skiria ir atleidžia Lietuvos Respublikos Aukščiausioji Taryba.
+     16 straipsnis.
+Reikalavimai asmenims, skiriamiems
 
-13 straipsnis. Teritorinės prokuratūros
+prokurorais, jų pavaduotojais,
+                    padėjėjais
+ir tardytojais
 
-Teritorines prokuratūras kolegijos nutarimu steigia generalinis prokuroras. Joms vadovauja vyriausieji miestų, rajonų (apskričių) prokurorai.
+     Generaliniu
+prokuroru,  jo  pavaduotojais,  vyriausiaisiais
+prokurorais,  jų
+pavaduotojais,  padėjėjais,   prokurorais   ir
+tardytojais gali
+būti skiriami  Lietuvos Respublikos  piliečiai,
+turintys aukštąjį
+teisinį išsilavinimą.
+     Generaliniu
+prokuroru ir jo pavaduotojais gali būti asmenys,
+ne jaunesni  kaip
+35  metų ir  turintys ne  mažesnį kaip  10 metų
+teisinių darbo
+stažą.
+     Vyriausiaisiais
+prokurorais  gali būti  asmenys, ne jaunesni
+kaip 25  metų ir  turintys
+ne  mažesnį kaip 5 metų teisinių darbo
+stažą.
+     Asmenys, baigę
+aukštąsias mokyklas, bet neturintys praktinio
+darbo patyrimo,
+vienerius metus stažuojasi.
+     Prokuratūros
+darbuotojas  negali  būti  politinės  partijos
+nariu,
+visuomeninio-politinio judėjimo dalyviu.
+     Prokuratūros
+darbuotojai  negali dirbti kito apmokamo darbo,
+išskyrus pedagoginę
+ir kūrybinę veiklą.
 
-14 straipsnis. Prokurorų ir tardytojų skyrimas bei atleidimas
+     17 straipsnis.
+Prokurorų ir tardytojų neliečiamumas
 
-Teritorinių prokuratūrų vyriausiuosius prokurorus, jų pavaduotojus ir padėjėjus, prokurorus ir tardytojus, Respublikos prokuratūros departamentų, skyrių ir grupių vyriausiuosius prokurorus, jų pavaduotojus ir padalinių prokurorus, generalinio prokuroro padėjėjus bei tardytojus skiria ir atleidžia Lietuvos Respublikos generalinis prokuroras.
+     Prokurorai ir
+tardytojai gali  būti patraukti  baudžiamojon
+atsakomybėn, suimti,
+arba kitaip apribota jų asmens laisvė, jiems
+gali būti  skiriama
+administracinė  nuobauda teismine  tvarka tik
+gavus Lietuvos
+Respublikos generalinio prokuroro sutikimą.
+     Baudžiamąją
+bylą prokurorams ir tardytojams gali iškelti tik
+Lietuvos
+Respublikos   generealinis  prokuroras.   Tokios  bylos
+teismingos Lietuvos
+Respublikos aukščiausiajam teismui.
 
-Prokuratūros darbuotojų darbo santykius prokuratūroje reglamentuoja Darbo įstatymai bei Prokuratūros darbuotojų skatinimo ir drausminės atsakomybės nuostatai, kuriuos tvirtina Lietuvos Respublikos Aukščiausioji Taryba.
+     18 straipsnis.
+Prokuratūros darbuotojų laipsniai, apranga
 
-15 straipsnis. Prokurorų įgaliojimų terminas.
+     Prokuratūros
+darbuotojams, atsižvelgiant į užimamas pareigas
+ir darbo stažą,
+suteikiami laipsniai.
+     Darbuotojams,
+kuriems suteikti laipsniai, nustatoma priemoka
+prie pareiginės
+algos, atsižvelgiant į laipsnį.
+     Prokuratūros
+darbuotojų  laipsnius ir skiriamuosius ženklus,
+laipsnių suteikimo
+tvarką, priemonių  už laipsnį  bei ištarnautą
+laiką dydį nustato
+Lietuvos Respublikos Aukščiausioji Taryba.
+     Atlikdami
+pareigas,  laipsnius  turintys  darbuotojai  vilki
+aprangą su
+atitinkamais skiriamaisiais ženklais.
 
-Lietuvos Respublikos generalinio prokuroro, jo pavaduotojų ir teritorinių prokuratūrų vyriausiųjų prokurorų įgaliojimų laikas - penkeri metai.
+     18-1
+straipsnis. Prokurorų ir tardytojų asmens apsaugos
 
-16 straipsnis.       Reikalavimai asmenims, skiriamiems prokurorais, jų pavaduotojais, padėjėjais ir tardytojais
+priemonės
 
-Generaliniu prokuroru, jo pavaduotojais, vyriausiaisiais prokurorais, jų pavaduotojais, padėjėjais, prokurorais ir tardytojais gali būti skiriami Lietuvos Respublikos piliečiai, turintys aukštąjį teisinį išsilavinimą.
+     Prokurorams
+ir   tardytojams  suteikiama  teisė  turėti  ir
+panaudoti
+šaunamuosius   ginklus  ir   specialiąsias  priemones,
+siekiant atremti
+pasikėsinimą, gresiantį  prokuratūros pareigūno
+sveikatai ar  gyvybei,
+taip  pat pasikėsinimą,  kuriuo norima  iš
+prokuratūros
+darbuotojo atimti šaunamąjį ginklą.
+     Prieš
+panaudojant   šaunamąjį   ginklą   ar   specialiąsias
+priemones, jei
+leidžia aplinkybės, asmenys, prieš kuriuos jie bus
+panaudojami,
+įspėjami.
+     Apie
+šaunamojo   ginklo  panaudojimo  faktą  ir  aplinkybes
+nedelsiant pranešama
+generaliniam prokurorui.
+     Šaunamųjų
+ginklų, specialiųjų priemonių išdavimo prokurorams
+ir tardytojams
+tvarką nustato generalinis prokuroras.
 
-Generaliniu prokuroru ir jo pavaduotojais gali būti asmenys, ne jaunesni kaip 35 metų ir turintys ne mažesnį kaip 10 metų teisinių darbo stažą.
+Įstatymas papildytas
+straipsniu:
+Nr. 1-1400, priimtas
+91.06.04, Žin., 1991, Nr. 17-454
 
-Vyriausiaisiais prokurorais gali būti asmenys, ne jaunesni kaip 25 metų ir turintys ne mažesnį kaip 5 metų teisinių darbo stažą.
+3  s k i r s n i s
 
-Asmenys, baigę aukštąsias mokyklas, bet neturintys praktinio darbo patyrimo, vienerius metus stažuojasi.
-
-Prokuratūros darbuotojas negali būti politinės partijos nariu, visuomeninio-politinio judėjimo dalyviu.
-
-Prokuratūros darbuotojai negali dirbti kito apmokamo darbo, išskyrus pedagoginę ir kūrybinę veiklą.
-
-17 straipsnis. Prokurorų ir tardytojų neliečiamumas
-
-Prokurorai ir tardytojai gali būti patraukti baudžiamojon atsakomybėn, suimti, arba kitaip apribota jų asmens laisvė, jiems gali būti skiriama administracinė nuobauda teismine tvarka tik gavus Lietuvos Respublikos generalinio prokuroro sutikimą.
-
-Baudžiamąją bylą prokurorams ir tardytojams gali iškelti tik Lietuvos Respublikos generalinis prokuroras. Tokios bylos teismingos Lietuvos Respublikos aukščiausiajam teismui.
-
-18 straipsnis. Prokuratūros darbuotojų laipsniai, apranga
-
-Prokuratūros darbuotojams, atsižvelgiant į užimamas pareigas ir darbo stažą, suteikiami laipsniai.
-
-Darbuotojams, kuriems suteikti laipsniai, nustatoma priemoka prie pareiginės algos, atsižvelgiant į laipsnį.
-
-Prokuratūros darbuotojų laipsnius ir skiriamuosius ženklus, laipsnių suteikimo tvarką, priemonių už laipsnį bei ištarnautą laiką dydį nustato Lietuvos Respublikos Aukščiausioji Taryba.
-
-Atlikdami pareigas, laipsnius turintys darbuotojai vilki aprangą su atitinkamais skiriamaisiais ženklais.
-
-3 s k i r s n i s
 BENDROJI PROKURORO KOMPETENCIJA
 
-19 straipsnis. Prokuroro teisės
+     19 straipsnis.
+Prokuroro teisės
 
-Prokurorai pagal savo kompetenciją turi teisę:
+     Prokurorai
+pagal savo kompetenciją turi teisę:
+     1) reikalauti
+iš  Vyriausybės,  ministerijų,  departamentų,
+kontrolės  organų,
+valstybinių  tarnybų,  inspekcijų,  vietinės
+vasltybinės valdžios
+ir valdymo organų, komercinės ūkinės veiklos
+dalyvių,  kitokių
+valdymo  organų,   profsąjunginių   ir   kitų
+visuomeninių
+organizacijų   pateikti   potvarkius,   nutarimus,
+instrukcijas,
+įsakymus, kitus teisinius aktus ir tikrinti, ar jie
+neprieštarauja
+Laikinajam  Pagrindiniam  Įstatymui  bei  kitiems
+įstatymams;
+     2)  tikrinti,
+ar  vietinės  valstybinės  valdžios,  valdymo
+organai,
+komercinės   ūkinės  veiklos   dalyviai,   visuomeninės
+(politinės)
+organizacijos,   kontrolės  organai,  pareigūnai  ir
+piliečiai vykdo
+įstatymus;
+     3)   pavesti
+ministerijų,   žinybų,    įmonių,   įstaigų,
+organizacijų  vadovams,
+valstybės  kontrolieriui   ir   kitiems
+pareigūnams
+atlikti   patikrinimus,  revizijas   ar  ekspertizes
+įmonėse, įstaigose
+bei organizacijose;
+     4) šaukti
+pareigūnus bei  piliečius ir  reikalauti, kad jie
+paaiškintų įstatymų
+pažeidimų aplinkybes;
+     5)  nagrinėti
+piliečių  pasiūlymus,  skundus,  pareiškimus
+(išskyrus tuos,
+kurių nagrinėjimui  nustatyta kita tvarka), taip
+pat įmonių,
+įstaigų, organizacijų  bei visuomeninių organizacijų
+pareiškimus, priimti
+piliečius.
 
-1) reikalauti iš Vyriausybės, ministerijų, departamentų, kontrolės organų, valstybinių tarnybų, inspekcijų, vietinės valstybinės valdžios ir valdymo organų, komercinės ūkinės veiklos dalyvių, kitokių valdymo organų, profsąjunginių ir kitų visuomeninių organizacijų pateikti potvarkius, nutarimus, instrukcijas, įsakymus, kitus teisinius aktus ir tikrinti, ar jie neprieštarauja Laikinajam Pagrindiniam Įstatymui bei kitiems įstatymams;
+     20 straipsnis.
+Prokuroro pareigos
 
-2) tikrinti, ar vietinės valstybinės valdžios, valdymo organai, komercinės ūkinės veiklos dalyviai, visuomeninės (politinės) organizacijos, kontrolės organai, pareigūnai ir piliečiai vykdo įstatymus;
+     Prokuroras,
+nustatęs įstatymo pažeidimus, privalo:
+     1) pareikšti
+protestą;
+     2) pareikalauti
+pašalinti įstatymo pažeidimą;
+     3) iškelti
+baudžiamąją, administracinę ar drausminę bylą.
 
-3) pavesti ministerijų, žinybų, įmonių, įstaigų, organizacijų vadovams, valstybės kontrolieriui ir kitiems pareigūnams atlikti patikrinimus, revizijas ar ekspertizes įmonėse, įstaigose bei organizacijose;
+     21 straipsnis.
+Prokuroro protestas
 
-4) šaukti pareigūnus bei piliečius ir reikalauti, kad jie paaiškintų įstatymų pažeidimų aplinkybes;
+     Nustatęs
+neteisėtus  ministerijų,  departamentų,  kontrolės
+organų, žinybų,
+inspekcijų, vietinės valdžios ir valdymo organų,
+valstybinių
+tarnybų,   komercinės   ūkinės   veiklos   dalyvių,
+profsąjunginių  ir
+kitų  visuomeninių  organizacijų,  pareigūnų
+teisinius aktus,
+neatitinkančius Lietuvos  Respublikos Laikinojo
+Pagrindinio
+Įstatymo  ir kitų  galiojančių  įstatymų,  prokuroras
+paduoda protestą
+betarpiškai teisinį aktą išleidusiam organui ar
+pareigūnui. Tokia
+pat tvarka protestuojami ir pareigūno neteisėti
+veiksmai.
+     Prokuroro
+protestas   turi  būti   išnagrinėtas  ir   apie
+rezultatus pranešta
+prokurorui per 7 dienas nuo jo gavimo dienos.
+Jeigu protestas
+adresuotas kolegialiam  organui, prokuroras gali
+nustatyti ilgesnį
+protesto nagrinėjimo terminą.
+     Protesto
+nepatenkinus arba negavus į jį atsakymo, prokuroras
+turi teisę per 10
+dienų nuo pranešimo termino pabaigos kreiptis į
+teismą dėl
+neteisėto akto  panaikinimo ar  pakeitimo.  Prokuroro
+pareiškimo teismui
+padavimas sustabdo užprotestuoto teisinio akto
+veikimą nuo
+pareiškimo įteikimo teismui dienos.
+     Šios  bylos
+nagrinėjamos  Lietuvos  Respublikos  civilinio
+proceso kodekso
+nustatyta tvarka.
+     Tais
+atvejais,  kai  generalinis  prokuroras  nustato,  kad
+priimti  Respublikos
+Vyriausybės  teisiniai  aktai  prieštarauja
+Lietuvos
+Respublikos   Laikinajam  Pagrindiniams   Įstatymui  ar
+kitiems įstatymams,
+jis privalo  nedelsdamas apie  tai  pranešti
+Lietuvos Respublikos
+Aukščiausiajai Tarybai.
 
-5) nagrinėti piliečių pasiūlymus, skundus, pareiškimus (išskyrus tuos, kurių nagrinėjimui nustatyta kita tvarka), taip pat įmonių, įstaigų, organizacijų bei visuomeninių organizacijų pareiškimus, priimti piliečius.
+Straipsnio
+pakeitimai:
+Nr. 1-1400, priimtas
+91.06.04, Žin., 1991, Nr. 17-454
 
-20 straipsnis. Prokuroro pareigos
+     22 straipsnis.
+Prokuroro reikalavimas pašalinti
 
-Prokuroras, nustatęs įstatymo pažeidimus, privalo:
+įstatymo pažeidimą
 
-1) pareikšti protestą;
+     Raštiškas
+reikalavimas    pašalinti   įstatymo   pažeidimą
+pareiškiamas  tais
+atvejais,   kai   yra   padarytas   įstatymo
+pažeidimas,
+sukėlęs    žalą   valstybės,    įmonės,   įstaigos,
+organizacijos ar
+asmens teisėms ir teisėtiems interesams.
+     Reikalavimas
+pašalinti   įstatymo   pažeidimą   pateikiamas
+organui ar
+pareigūnui, padariusiam  pažeidimą, ar  aukštesniajam
+pagal pavaldumą
+organui ar pareigūnui, turintiems teisę pašalinti
+padarytą pažeidimą.
+     Reikalavime
+turi   būti  nurodytas   pažeistas   įstatymas,
+pasiūlytos priemonės
+teisėtumui atstatyti, žalai atlyginti ir šio
+reikalavimo įvykdymo
+terminas.
+     Reikalavimas
+gali  būti apskųstas  aukštesniajam prokurorui,
+kurio
+sprendimas    yra   galutinis.   Apskundimas   nesustabdo
+reikalavimo vykdymo.
 
-2) pareikalauti pašalinti įstatymo pažeidimą;
+     23 straipsnis.
+Prokuroro nutarimas
 
-3) iškelti baudžiamąją, administracinę ar drausminę bylą.
+     Nustatęs
+įstatymo  pažeidimą,  prokuroras  priima  nutarimą
+iškelti
+baudžiamąją,  administracinę ar drausminę bylą ir siunčia
+ją nagrinėti
+kompetentingam organui.
+     Administracinė
+ar  drausminė byla  turi būti išnagrinėta per
+15 dienų  nuo jos
+gavimo  dienos  ir  apie  rezultatus  pranešta
+prokurorui.
 
-21 straipsnis. Prokuroro protestas
+     24 straipsnis.
+Piliečių, kviečiamų į prokuratūrą,
 
-Nustatęs neteisėtus ministerijų, departamentų, kontrolės organų, žinybų, inspekcijų, vietinės valdžios ir valdymo organų, valstybinių tarnybų, komercinės ūkinės veiklos dalyvių, profsąjunginių ir kitų visuomeninių organizacijų, pareigūnų teisinius aktus, neatitinkančius Lietuvos Respublikos Laikinojo Pagrindinio Įstatymo ir kitų galiojančių įstatymų, prokuroras paduoda protestą betarpiškai teisinį aktą išleidusiam organui ar pareigūnui. Tokia pat tvarka protestuojami ir pareigūno neteisėti veiksmai.
+materialinės ir kitokios garantijos
 
-Prokuroro protestas turi būti išnagrinėtas ir apie rezultatus raštu pranešta prokurorui per 7 dienas nuo jo gavimo dienos.
+     Į prokuratūrą
+šauktiems asmenims  dėl to  turėtos  išlaidos
+atlyginamos
+nustatyta tvarka.
 
-Protesto nepatenkinus arba negavus atsakymo, prokuroras turi teisę per 3 dienas kreiptis į teismą dėl neteisėto teisinio akto panaikinimo ar pakeitimo. Prokuroro pareiškimo teismui padavimas sustabdo teisinių akto veikimą nuo pareiškimo padavimo dienos.
+4  s k i r s n i s
 
-Šios bylos nagrinėjamos Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
-
-Tais atvejais, kai generalinis prokuroras nustato, kad priimti Respublikos Vyriausybės teisiniai aktai prieštarauja Lietuvos Respublikos Laikinajam Pagrindiniams Įstatymui ar kitiems įstatymams, jis privalo nedelsdamas apie tai pranešti Lietuvos Respublikos Aukščiausiajai Tarybai.
-
-22 straipsnis. Prokuroro reikalavimas pašalinti įstatymo pažeidimą
-
-Raštiškas reikalavimas pašalinti įstatymo pažeidimą pareiškiamas tais atvejais, kai yra padarytas įstatymo pažeidimas, sukėlęs žalą valstybės, įmonės, įstaigos, organizacijos ar asmens teisėms ir teisėtiems interesams.
-
-Reikalavimas pašalinti įstatymo pažeidimą pateikiamas organui ar pareigūnui, padariusiam pažeidimą, ar aukštesniajam pagal pavaldumą organui ar pareigūnui, turintiems teisę pašalinti padarytą pažeidimą.
-
-Reikalavime turi būti nurodytas pažeistas įstatymas, pasiūlytos priemonės teisėtumui atstatyti, žalai atlyginti ir šio reikalavimo įvykdymo terminas.
-
-Reikalavimas gali būti apskųstas aukštesniajam prokurorui, kurio sprendimas yra galutinis. Apskundimas nesustabdo reikalavimo vykdymo.
-
-23 straipsnis. Prokuroro nutarimas
-
-Nustatęs įstatymo pažeidimą, prokuroras priima nutarimą iškelti baudžiamąją, administracinę ar drausminę bylą ir siunčia ją nagrinėti kompetentingam organui.
-
-Administracinė ar drausminė byla turi būti išnagrinėta per 15 dienų nuo jos gavimo dienos ir apie rezultatus pranešta prokurorui.
-
-24 straipsnis. Piliečių, kviečiamų į prokuratūrą, materialinės ir kitokios garantijos
-
-Į prokuratūrą šauktiems asmenims dėl to turėtos išlaidos atlyginamos nustatyta tvarka.
-
-4 s k i r s n i s
 SPECIALIOJI PROKURORO KOMPETENCIJA
 
-25 straipsnis. Prokuroro įgaliojimai nagrinėjant bylas teismuose ir arbitraže
+     25 straipsnis.
+Prokuroro įgaliojimai nagrinėjant
 
-Lietuvos Respublikos generalinis prokuroras ir jam pavaldūs prokurorai turi teisę:
+bylas teismuose ir arbitraže
 
-1) dalyvauti tvarkomajame teismo posėdyje, nagrinėjant bylas pirmosios instancijos teisme, kasacinėje ir priežiūros instancijose;
+     Lietuvos
+Respublikos generealinis prokuroras ir jam pavaldūs
+prokurorai turi
+teisę:
+     1) dalyvauti
+tvarkomajame teismo posėdyje, nagrinėjant bylas
+pirmosios
+instancijos    teisme,   kasacinėje   ir   priežiūros
+instancijose;
+     2) pareikšti
+ieškinius ir  pareiškimus teisme ir arbitraže,
+teikti išvadas
+nagrinėjant  civilines  bylas  teisme.  Dalyvauti
+nagrinėjant
+civilines   bylas,  kuriose  atstovaujami  valstybės
+interesai, ginamos
+konstitucinės piliečių teisės;
+     3)  palaikyti
+kaltinimą  valstybės   vardu  baudžiamosiose
+bylose,  taip   pat
+atlikti  kitus  įstatymo  numatytus  proceso
+veiksmus;
+     4)
+užprotestuoti   neteisėtus  ar   nepagrįstus  teismų  ir
+arbitražo
+sprendimus,   nuosprendžius,  nutartis  ar  nutarimus,
+teisėjų nutarimus;
+     5) tikrinti
+teismo  sprendimų,  nuosprendžių,  nutarčių  ir
+nutarimų  nukreipimo
+vykdyti  teisėtumą  ir  atlikti  sprendimų
+civilinėse bylose
+vykdymo teisėtumo priežiūrą;
+     6) tikrinti
+kitų organų  nutarimų vykdymo civilinio proceso
+tvarka teisėtumą;
+     7)  siųsti
+teismui  teikimus   sprendimams,  nutartims  ir
+nutarimams
+peržiūrėti   civilinėse  bei  išvadas  baudžiamosiose
+bylose dėl jų
+atnaujinimo paaiškėjus naujoms aplinkybėms.
 
-2) pareikšti ieškinius ir pareiškimus teisme ir arbitraže, teikti išvadas nagrinėjant civilines bylas teisme. Dalyvauti nagrinėjant civilines bylas, kuriose atstovaujami valstybės interesai, ginamos konstitucinės piliečių teisės;
+     26 straipsnis.
+Generalinio prokuroro dalyvavimas
 
-3) palaikyti kaltinimą valstybės vardu baudžiamosiose bylose, taip pat atlikti kitus įstatymo numatytus proceso veiksmus;
+Aukščiausiojo teismo plenumo ir
 
-4) užprotestuoti neteisėtus ar nepagrįstus teismų ir arbitražo sprendimus, nuosprendžius, nutartis ar nutarimus, teisėjų nutarimus;
+prezidiumo posėdžiuose
 
-5) tikrinti teismo sprendimų, nuosprendžių, nutarčių ir nutarimų nukreipimo vykdyti teisėtumą ir atlikti sprendimų civilinėse bylose vykdymo teisėtumo priežiūrą;
+     Lietuvos
+Respublikos    generalinis   prokuroras   privalo
+dalyvauti
+Lietuvos   Respublikos  aukščiausiojo  teismo  plenumo
+posėdyje.
+     Aukščiausiojo
+teismo    prezidiumo   posėdyje    dalyvauja
+generalinis
+prokuroras ar jo pavaduotojai.
 
-6) tikrinti kitų organų nutarimų vykdymo civilinio proceso tvarka teisėtumą;
+     27 straipsnis.
+Generalinio prokuroro pasiūlymai dėl
 
-7) siųsti teismui teikimus sprendimams, nutartims ir nutarimams peržiūrėti civilinėse bei išvadas baudžiamosiose bylose dėl jų atnaujinimo paaiškėjus naujoms aplinkybėms.
+vadovaujamųjų išaiškinimų teismams
 
-26 straipsnis.       Generalinio prokuroro dalyvavimas Aukščiausiojo teismo plenumo ir prezidiumo posėdžiuose
+     Lietuvos
+Respublikos   generalinis  prokuroras  turi  teisę
+kreiptis į  Lietuvos
+Respublikos  aukščiausiojo teismo plenumą su
+pasiūlymu duoti
+teismams vadovaujamuosius  išaiškinimus įstatymų
+taikymo klausimais,
+kylančiais nagrinėjant bylas teismuose.
 
-Lietuvos Respublikos generalinis prokuroras privalo dalyvauti Lietuvos Respublikos aukščiausiojo teismo plenumo posėdyje.
+     28 straipsnis.
+Generalinio prokuroro informacija dėl
 
-Aukščiausiojo teismo prezidiumo posėdyje dalyvauja generalinis prokuroras ar jo pavaduotojai.
+Aukščiausiojo teismo plenumo nutarimo
+                    neatitikimo
+įstatymui
 
-27 straipsnis.       Generalinio prokuroro pasiūlymai dėl vadovaujamųjų išaiškinimų teismams
+     Lietuvos
+Respublikos generalinis prokuroras privalo pranešti
+Lietuvos
+Respublikos   Aukščiausiajai  Tarybai,   kai   Lietuvos
+Respublikos
+aukščiausiojo  teismo plenumo nutarimas dėl teisminės
+praktikos neatitinka
+įstatymo.
 
-Lietuvos Respublikos generalinis prokuroras turi teisę kreiptis į Lietuvos Respublikos aukščiausiojo teismo plenumą su pasiūlymu duoti teismams vadovaujamuosius išaiškinimus įstatymų taikymo klausimais, kylančiais nagrinėjant bylas teismuose.
+     29 straipsnis.
+Prokuroro veikla atliekant parengtinį
 
-28 straipsnis.       Generalinio prokuroro informacija dėl Aukščiausiojo teismo plenumo nutarimo neatitikimo įstatymui
+tyrimą
 
-Lietuvos Respublikos generalinis prokuroras privalo pranešti Lietuvos Respublikos Aukščiausiajai Tarybai, kai Lietuvos Respublikos aukščiausiojo teismo plenumo nutarimas dėl teisminės praktikos neatitinka įstatymo.
+     Lietuvos
+Respublikos  generalinis prokuroras ir jam pavaldūs
+prokurorai privalo
+užtikrinti, kad:
+     1)  piliečiai
+nebūtų  nepagrįstai  sulaikomi,  suimami  ar
+patraukiami
+baudžiamojon   atsakomybėn  ir  nepagrįstai  daromos
+kratos;
+     2) būtų
+laikomasi įstatymo  sulaikymo ir kardomojo kalinimo
+vietose;
+     3) žinomi
+nusikaltimus padariusieji  asmenys būtų patraukti
+baudžiamojon
+atsakomybėn;
+     4) būtų  laikomasi
+baudžiamojo  proceso kodekso  reikalavimų
+iškeliant,
+nutraukiant   ar  sustabdant   baudžiamąsias   bylas,
+nepažeidinėjamos
+proceso dalyvių ir kitų piliečių teisės;
+     5) būtų
+laikomasi  įstatymo  reikalavimų  dėl  visapusiško,
+išsamaus  ir   objektyvaus
+visų   įvykio  aplinkybių,  taip  pat
+atsakomybę
+sunkinančių ir lengvinančių aplinkybių nustatymo;
+     6)  būtų
+nustatomos  nusikaltimo  padarymo  priežastys  ir
+aplinkybės,
+padėjusios  padaryti nusikaltimą,  imamasi  priemonių
+joms pašalinti.
 
-29 straipsnis. Prokuroro veikla atliekant parengtinį tyrimą
+     30 straipsnis.
+Prokuroro priežiūra vykdant teismo
 
-Lietuvos Respublikos generalinis prokuroras ir jam pavaldūs prokurorai privalo užtikrinti, kad:
+paskirtas bausmes ir kitas priverčiamąsias
 
-1) piliečiai nebūtų nepagrįstai sulaikomi, suimami ar patraukiami baudžiamojon atsakomybėn ir nepagrįstai daromos kratos;
+priemones
 
-2) būtų laikomasi įstatymo sulaikymo ir kardomojo kalinimo vietose;
+     Lietuvos
+Respublikos  generalinis prokuroras ir jam pavaldūs
+prokurorai,
+atlikdami  teismo paskirtų  bausmių ir  priverčiamojo
+pobūdžio priemonių
+vykdymo priežiūrą, turi teisę:
+     1) bet kuriuo
+metu lankytis laisvės atėmimo ir priverčiamojo
+pobūdžio priemonių
+taikymo vietose  ir tikrinti  nuteistųjų  bei
+pasiųstųjų asmenų
+laikymo sąlygas bei tvarką;
+     2) paleisti  iš
+bausmės  atlikimo ir  priverčiamojo pobūdžio
+priemonių taikymo
+vietos neteisėtai laikomus asmenis;
+     3)  tikrinti
+bausmės  atlikimo  ir  priverčiamojo  pobūdžio
+priemonių  taikymo
+įstaigos   administracijos   teisinių   aktų
+pagrįstumą ir
+teisėtumą.
+     Prokuroro
+reikalavimai   dėl  laikymo   tvarkos  ir  sąlygų
+privalomai laisvės
+atėmimo ir  priverčiamojo pobūdžio  priemonių
+taikymo vietų
+administracijai ir vykdomi nedalsiant.
 
-3) žinomi nusikaltimus padariusieji asmenys būtų patraukti baudžiamojon atsakomybėn;
+5  s k i r s n i s
+                      BAIGIAMIEJI
+NUOSTATAI
 
-4) būtų laikomasi baudžiamojo proceso kodekso reikalavimų iškeliant, nutraukiant ar sustabdant baudžiamąsias bylas, nepažeidinėjamos proceso dalyvių ir kitų piliečių teisės;
+     31 straipsnis.
+Prokuratūros darbuotojų materialinis ir
 
-5) būtų laikomasi įstatymo reikalavimų dėl visapusiško, išsamaus ir objektyvaus visų įvykio aplinkybių, taip pat atsakomybę sunkinančių ir lengvinančių aplinkybių nustatymo;
+socialinis aprūpinimas
 
-6) būtų nustatomos nusikaltimo padarymo priežastys ir aplinkybės, padėjusios padaryti nusikaltimą, imamasi priemonių joms pašalinti.
+     Lietuvos
+Respublikos prokuratūra turi išlaidų sąmatą, kurią,
+generaliniam
+prokurorui  pateikus, tvirtina  Lietuvos Respublikos
+Aukščiausioji
+Taryba.
+     Prokuratūros
+darbuotojų  pareigines algas  nustato  Lietuvos
+Respublikos
+Aukščiausiosios Tarybos Prezidiumas.
+     Prokuratūros
+darbuotojai,  vykdydami  tarnybines  pareigas,
+turi teisę
+nemokamai naudotis  valstybiniu transportu,  išskyrus
+taksi.
+     Savivaldybių
+vykdomieji   organai   privalo   prokuratūros
+darbuotojo bute
+įrengti telefoną.
+     Valstybė
+privalomai apdraudžia prokurorų ir tardytojų gyvybę
+bei sveikatą.
 
-30 straipsnis.       Prokuroro priežiūra vykdant teismo paskirtas bausmes ir kitas priverčiamąsias priemones
+     32 straipsnis.
+Prokuratūrų aprūpinimas
 
-Lietuvos Respublikos generalinis prokuroras ir jam pavaldūs prokurorai, atlikdami teismo paskirtų bausmių ir priverčiamojo pobūdžio priemonių vykdymo priežiūrą, turi teisę:
+     Lietuvos
+Respublikos  Vyriausybė ir  savivaldybių vykdomieji
+organai aprūpina
+atitinkamas prokuratūras tinkamomis tarnybinėmis
+patalpomis ir  ryšių
+priemonėmis  bei užtikrina  kitą materialinį
+aprūpinimą.
+     Transporto
+priemonėmis prokuratūras aprūpina Vyriausybė.
 
-1) bet kuriuo metu lankytis laisvės atėmimo ir priverčiamojo pobūdžio priemonių taikymo vietose ir tikrinti nuteistųjų bei pasiųstųjų asmenų laikymo sąlygas bei tvarką;
+     33 straipsnis.
+Prokuratūros antspaudas
 
-2) paleisti iš bausmės atlikimo ir priverčiamojo pobūdžio priemonių taikymo vietos neteisėtai laikomus asmenis;
+     Lietuvos
+Respublikos   generalinė   prokuratūra   ir   jai
+pavaldžios
+teritorinės  prokuratūros turi  antspaudus su Lietuvos
+valstybės herbu.
 
-3) tikrinti bausmės atlikimo ir priverčiamojo pobūdžio priemonių taikymo įstaigos administracijos teisinių aktų pagrįstumą ir teisėtumą.
+     34 straipsnis.
+Prokuratūros kvalifikacijos kėlimo ir mokslo
 
-Prokuroro reikalavimai dėl laikymo tvarkos ir sąlygų privalomai laisvės atėmimo ir priverčiamojo pobūdžio priemonių taikymo vietų administracijai ir vykdomi nedelsiant.
+įstaigos
 
-5 s k i r s n i s
-BAIGIAMIEJI NUOSTATAI
+     Lietuvos
+Respublikos prokuratūra gali steigti kvalifikacijos
+kėlimo ir mokslo
+įstaigas, leisti specialius leidinius.
 
-31 straipsnis. Prokuratūros darbuotojų materialinis ir socialinis aprūpinimas
+     35 straipsnis.
+Prokuratūros ryšiai su kitų šalių prokuratūra
 
-Lietuvos Respublikos prokuratūra turi išlaidų sąmatą, kurią, generaliniam prokurorui pateikus, tvirtina Lietuvos Respublikos Aukščiausioji Taryba.
-
-Prokuratūros darbuotojų pareigines algas nustato Lietuvos Respublikos Aukščiausiosios Tarybos Prezidiumas.
-
-Prokuratūros darbuotojai, vykdydami tarnybines pareigas, turi teisę nemokamai naudotis valstybiniu transportu, išskyrus taksi.
-
-Savivaldybių vykdomieji organai privalo prokuratūros darbuotojo bute įrengti telefoną.
-
-Valstybė privalomai apdraudžia prokurorų ir tardytojų gyvybę bei sveikatą.
-
-32 straipsnis. Prokuratūrų aprūpinimas
-
-Lietuvos Respublikos Vyriausybė ir savivaldybių vykdomieji organai aprūpina atitinkamas prokuratūras tinkamomis tarnybinėmis patalpomis ir ryšių priemonėmis bei užtikrina kitą materialinį aprūpinimą.
-
-Transporto priemonėmis prokuratūras aprūpina Vyriausybė.
-
-33 straipsnis. Prokuratūros antspaudas
-
-Lietuvos Respublikos generalinė prokuratūra ir jai pavaldžios teritorinės prokuratūros turi antspaudus su Lietuvos valstybės herbu.
-
-34 straipsnis. Prokuratūros kvalifikacijos kėlimo ir mokslo įstaigos
-
-Lietuvos Respublikos prokuratūra gali steigti kvalifikacijos kėlimo ir mokslo įstaigas, leisti specialius leidinius.
-
-35 straipsnis. Prokuratūros ryšiai su kitų šalių prokuratūra
-
-Lietuvos Respublikos prokuratūra palaiko ryšius su kitų valstybių prokuratūromis ir kitais teisėsaugos organais.
+     Lietuvos
+Respublikos  prokuratūra  palaiko  ryšius  su  kitų
+valstybių
+prokuratūromis ir kitais teisėsaugos organais.
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                          V. LANDSBERGIS
-______________
+AUKŠČIAUSIOSIOS
+TARYBOS
+PIRMININKAS
+V. LANDSBERGIS
+
+Vilnius, 1990 m.
+liepos 27 d.
+     Nr. I-420
+
+_
