@@ -53,22 +53,21 @@ rajonų apylinkių teismų.
 nustatyti darbo užmokesčio dydžiai ir apmokėjimo sąlygos taip pat taikomi tiems
 valstybės pareigūnams, kuriems netaikomas Lietuvos Respublikos valstybės
 tarnybos įstatymas (toliau – valstybės pareigūnai):
-1) prokuratūros
-pareigūnams;
+1) prokuratūros pareigūnams;
 2) Valstybės
 saugumo departamento generaliniam direktoriui ir jo pavaduotojams;
 3) Specialiųjų
 tyrimų tarnybos direktoriui ir jo pavaduotojams;
-5) valstybės
+4) valstybės
 kontrolieriui ir jo pavaduotojams;
-6) Seimo
+5) Seimo
 kontrolieriams;
+6) Nacionalinės teismų administracijos
+direktoriui;
 7) moterų ir
 vyrų lygių galimybių kontrolieriui;
-8) vaiko teisių
-apsaugos kontrolieriui;
-9) žurnalistų
-etikos inspektoriui;
+8) vaiko teisių apsaugos kontrolieriui;
+9) žurnalistų etikos inspektoriui;
 10) Seimo, Seimo
 Pirmininko, Respublikos Prezidento ar Ministro Pirmininko paskirtiems
 institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams bei
@@ -85,6 +84,7 @@ Nr. IX-312, 2001 05 08, Žin., 2001, Nr.
 Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 48-1661 (2001 06 06) (atitaisymas skelbtas: Žin., 2001, Nr. 49)
 [Nr. IX-841](../../pakeitimai/2002/IX-841.md), 2002-04-09, Žin., 2002, Nr. 43-1606 (2002-04-26)
+[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
 
 3 straipsnis. Valstybės politikų,
 teisėjų ir valstybės pareigūnų darbo užmokestis
@@ -106,13 +106,13 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Valstybės politikų,
 teisėjų ir valstybės pareigūnų pareiginės algos
-1. Valstybės politikų,
-teisėjų ir valstybės pareigūnų pareiginės algos skaičiuojamos taikant
-Vyriausybės patvirtintos minimalios mėnesinės algos (toliau – MMA) dydžio
-koeficientus.
+1. Valstybės
+politikų, teisėjų ir valstybės pareigūnų pareiginės algos skaičiuojamos
+taikant Vyriausybės patvirtintos minimalios mėnesinės algos (toliau – MMA)
+dydžio koeficientus.
 2. Pareiginė
-alga apskaičiuojama atitinkamą pareiginės algos koeficientą, nustatytą šio įstatymo
-priedėlyje, padauginus iš Vyriausybės patvirtintos MMA. Pareiginė alga
+alga apskaičiuojama atitinkamą pareiginės algos koeficientą, nustatytą šio
+įstatymo priedėlyje, padauginus iš Vyriausybės patvirtintos MMA. Pareiginė alga
 apvalinama vadovaujantis bendromis skaičių apvalinimo taisyklėmis taip, kad
 paskutinis skaitmuo būtų 0
 arba 5.
@@ -137,8 +137,7 @@ taip pat mokamų atostogų laikas.
 ištarnautus valstybei metus sudaro 3 procentai valstybės politiko, teisėjo ar
 valstybės pareigūno pareiginės algos už kiekvienus trejus metus, tačiau
 priedo dydis neturi viršyti 30 procentų pareiginės algos.
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 Nr. VIII-2057,
 00.10.17, Žin., 2000, Nr.92-2887 (00.10.31)
 
@@ -147,26 +146,26 @@ Vienkartinė priemoka
 1. Teisėjams ir
 valstybės pareigūnams metų pabaigoje už viršvalandinį darbą, darbą poilsio ir
 švenčių dienomis išmokama ne didesnė kaip pareiginės algos dydžio vienkartinė
-priemoka. Ji mokama neviršijant teisėjų ar valstybės pareigūnų darbo
-užmokesčiui teisės aktų nustatyta tvarka skirtų lėšų. Jeigu šių lėšų nepakanka,
-taip pat jei teisėjas ar valstybės pareigūnas institucijoje nėra išdirbęs visų
-metų, priemokos dydis perskaičiuojamas proporcingai esamoms darbo užmokesčio
-lėšoms arba dirbtam laikui tais metais.
+priemoka. Ji mokama neviršijant teisėjų ar valstybės pareigūnų darbo užmokesčiui
+teisės aktų nustatyta tvarka skirtų lėšų. Jeigu šių lėšų nepakanka, taip pat
+jei teisėjas ar valstybės pareigūnas institucijoje nėra išdirbęs visų metų,
+priemokos dydis perskaičiuojamas proporcingai esamoms darbo užmokesčio lėšoms
+arba dirbtam laikui tais metais.
 2. Institucijų
 teisės aktuose (statutuose, nuostatuose), reglamentuojančiuose teisėjų ir
-valstybės pareigūnų darbą, atsižvelgiant į šio straipsnio nuostatas konkretizuojamos
-šio straipsnio 1 dalyje nurodytų priemokų dydžių nustatymo ir išmokėjimo
-sąlygos bei tvarka.
+valstybės pareigūnų darbą, atsižvelgiant į šio straipsnio nuostatas
+konkretizuojamos šio straipsnio 1 dalyje nurodytų priemokų dydžių nustatymo ir
+išmokėjimo sąlygos bei tvarka.
 
 7 straipsnis.
 Įstatymo įgyvendinimo tvarka
 1. Šio įstatymo
 nustatytas Respublikos Prezidento darbo užmokesčio dydis ir apmokėjimo sąlygos
 pradedamos taikyti naujai išrinktam ar perrinktam Respublikos Prezidentui.
-2. Seimo
-Pirmininko, Seimo pareigūnų ir Seimo narių darbo užmokesčio dydis ir apmokėjimo
-sąlygos pradedamos taikyti nuo kito naujai išrinkto Seimo pirmojo posėdžio
-dienos, o savivaldybių merams ir merų pavaduotojams – nuo 2002 m. sausio 1 d.
+2. Seimo Pirmininko,
+Seimo pareigūnų ir Seimo narių darbo užmokesčio dydis ir apmokėjimo sąlygos
+pradedamos taikyti nuo kito naujai išrinkto Seimo pirmojo posėdžio dienos, o
+savivaldybių merams ir merų pavaduotojams – nuo 2002 m. sausio 1 d.
 3. Valstybės
 politikams, teisėjams ir valstybės pareigūnams:
 *1) kurių
@@ -288,27 +287,33 @@ valstybės politikų, teisėjų ir valstybės pareigūnų darbo užmokestį pere
 laikotarpiu, taikomas Lietuvos Respublikos valstybės tarnybos įstatymo 69
 straipsnio 5 dalies 1 punkte nustatytas pareiginės algos koeficiento bazės
 dydis.
+7. Prokuratūros
+pareigūnams, kurių darbo užmokestis remiantis šio straipsnio 3 dalies
+1 punkto nuostatomis buvo mažinamas, nuo 2002 m. liepos 1 d. šis punktas
+netaikomas ir darbo užmokesčio mažinimas nutraukiamas.
 
-*Pastaba. 1. Pripažinti,
+*Pastaba.
+1. Pripažinti,
 kad Lietuvos Respublikos valstybės politikų, teisėjų ir valstybės pareigūnų
 darbo apmokėjimo įstatymo 7 straipsnio 3 dalies 1 punktas (2000 m.
 rugpjūčio 29 d., 2000 m. spalio 17 d., 2001 m. kovo 27 d. redakcijos), 7
-straipsnio 5 dalis (2000 m. rugpjūčio 29 d. ir
-2001 m. kovo 27 d. redakcijos), 7 straipsnio 6 dalies nuostata, įtvirtinanti
-pereinamąjį laikotarpį, ir šio įstatymo priedėlio II skirsnis “Teisėjų
-pareiginės algos” ta apimtimi, kuria juose nustatomas teisėjų, kurių darbo
-užmokestis yra didesnis už šio įstatymo nustatytą darbo užmokestį, darbo
-užmokesčio mažinimas, prieštarauja Lietuvos Respublikos Konstitucijos 5
-straipsniui, 109 straipsniui, 114 straipsnio 1 daliai ir Lietuvos
-Respublikos Konstitucijoje įtvirtintam teisinės valstybės principui.
-2. Pripažinti, kad Lietuvos Respublikos
-valstybės politikų, teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymo 7
-straipsnio 4 dalis ta apimtimi, kuria nustatyta, kad pereinamuoju
-laikotarpiu į teisėjo pareigas paskirtiems asmenims darbo užmokestis nustatomas
-ir apskaičiuojamas pagal tas šio įstatymo 7 straipsnio nuostatas ir formules,
-kurios nustato teisėjų atlyginimų mažinimą, prieštarauja Lietuvos
-Respublikos Konstitucijos 5 straipsniui,
-109 straipsniui, 114 straipsnio 1 daliai ir Lietuvos Respublikos Konstitucijoje
+straipsnio 5 dalis (2000 m. rugpjūčio 29 d. ir 2001 m. kovo 27 d.
+redakcijos),
+7 straipsnio 6 dalies nuostata, įtvirtinanti pereinamąjį laikotarpį, ir
+šio įstatymo priedėlio II skirsnis “Teisėjų pareiginės algos” ta apimtimi,
+kuria juose nustatomas teisėjų, kurių darbo užmokestis yra didesnis už šio
+įstatymo nustatytą darbo užmokestį, darbo užmokesčio mažinimas, prieštarauja
+Lietuvos Respublikos Konstitucijos 5 straipsniui, 109 straipsniui, 114
+straipsnio 1 daliai ir Lietuvos Respublikos Konstitucijoje įtvirtintam
+teisinės valstybės principui.
+2.
+Pripažinti, kad Lietuvos Respublikos valstybės politikų, teisėjų ir valstybės
+pareigūnų darbo apmokėjimo įstatymo 7 straipsnio 4 dalis ta apimtimi,
+kuria nustatyta, kad pereinamuoju laikotarpiu į teisėjo pareigas paskirtiems
+asmenims darbo užmokestis nustatomas ir apskaičiuojamas pagal tas šio įstatymo
+7 straipsnio nuostatas ir formules, kurios nustato teisėjų atlyginimų mažinimą,
+prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsniui, 109
+straipsniui, 114 straipsnio 1 daliai ir Lietuvos Respublikos Konstitucijoje
 įtvirtintam teisinės valstybės principui.
 Straipsnio
 pakeitimai:
@@ -322,6 +327,7 @@ Respublikos Konstitucinis Teismas, Nutarimas
 2001, Nr. 62-2276 (2001-07-18)
 [Nr. IX-667](../../pakeitimai/2001/IX-667.md), 2001-12-18, Žin., 2001, Nr. 111-4026 (2001-12-30)
 [Nr. IX-841](../../pakeitimai/2002/IX-841.md), 2002-04-09, Žin., 2002, Nr. 43-1606 (2002-04-26)
+[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
 
 8 straipsnis. Neteko galios.
 Straipsnio
@@ -332,17 +338,17 @@ Nr. VIII-2057,
 9 straipsnis.
 Pasiūlymai Vyriausybei
 Lietuvos
-Respublikos Vyriausybė per du mėnesius nuo šio įstatymo paskelbimo „Valstybės
-žiniose“ parengia ir pateikia Seimui įstatymų, susijusių su šiuo įstatymu,
-pakeitimų ir papildymų įstatymų projektus.
+Respublikos Vyriausybė per du mėnesius nuo šio įstatymo paskelbimo „Valstybės žiniose“
+parengia ir pateikia Seimui įstatymų, susijusių su šiuo įstatymu, pakeitimų ir
+papildymų įstatymų projektus.
 Skelbiu šį
 Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                           VALDAS
 ADAMKUS
 
-                                                                                                Lietuvos Respublikos
-
+                                                                                                Lietuvos
+Respublikos
                                                                                                 2000
 m. rugpjūčio 29 d.
                                                                                                 įstatymo
@@ -543,10 +549,11 @@ Pareiginės
 
 Eil. Nr.
 
-Įstaigos pavadinimas
+Įstaigos
+  pavadinimas
 
-pirmininko ar
-  jį pavaduojan–čiojo (kai nėra etatinio pavaduotojo)
+Pirmininko ar
+  jį pavaduojančiojo (kai nėra etatinio pavaduotojo)
 
 pirmininko
   pavaduotojo
@@ -659,18 +666,19 @@ Kuriuose dirba 14 ir mažiau teisėjų
 
 8,5
 
-** Pastaba. Pripažinti, kad
-Lietuvos Respublikos valstybės politikų, teisėjų ir valstybės pareigūnų darbo
-apmokėjimo įstatymo 7 straipsnio 3 dalies 1 punktas (2000 m. rugpjūčio 29 d.,
-2000 m. spalio 17 d., 2001 m. kovo 27 d. redakcijos), 7 straipsnio 5 dalis
-(2000 m. rugpjūčio 29 d. ir
-2001 m. kovo 27 d. redakcijos), 7 straipsnio 6 dalies nuostata, įtvirtinanti
-pereinamąjį laikotarpį, ir šio įstatymo priedėlio II skirsnis “Teisėjų
-pareiginės algos” ta apimtimi, kuria juose nustatomas teisėjų, kurių darbo
-užmokestis yra didesnis už šio įstatymo nustatytą darbo užmokestį, darbo
-užmokesčio mažinimas, prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsniui,
-109 straipsniui, 114 straipsnio 1 daliai ir Lietuvos Respublikos Konstitucijoje
-įtvirtintam teisinės valstybės principui.
+**
+Pastaba. Pripažinti, kad Lietuvos Respublikos valstybės politikų,
+teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymo 7 straipsnio 3 dalies
+1 punktas (2000 m. rugpjūčio 29 d., 2000 m. spalio 17 d., 2001 m. kovo 27 d.
+redakcijos), 7 straipsnio 5 dalis (2000 m. rugpjūčio 29 d. ir 2001 m. kovo 27
+d. redakcijos),
+7 straipsnio 6 dalies nuostata, įtvirtinanti pereinamąjį laikotarpį, ir šio įstatymo
+priedėlio II skirsnis “Teisėjų pareiginės algos” ta apimtimi, kuria juose
+nustatomas teisėjų, kurių darbo užmokestis yra didesnis už šio įstatymo
+nustatytą darbo užmokestį, darbo užmokesčio mažinimas, prieštarauja Lietuvos
+Respublikos Konstitucijos 5 straipsniui, 109 straipsniui, 114 straipsnio 1
+daliai ir Lietuvos Respublikos Konstitucijoje įtvirtintam teisinės valstybės
+principui.
 Lietuvos
 Respublikos Konstitucinis Teismas, Nutarimas
 2001-07-12, Žin.,
@@ -956,6 +964,7 @@ Prokuroras,
 
 IV.
 Valstybės pareigūnų pareiginės algos
+
 (MMA dydžiais)
 
 Eil. Nr.
@@ -972,13 +981,13 @@ Valstybės saugumo departamentas:
 
 1.1.
 
-Generalinis direktorius
+generalinis direktorius
 
 14,5
 
 1.2.
 
-Generalinio direktoriaus pavaduotojai
+generalinio direktoriaus pavaduotojai
 
 12,9
 
@@ -988,68 +997,75 @@ Specialiųjų tyrimų tarnyba:
 
 2.1.
 
-Direktorius
+direktorius
 
 14,5
 
 2.2.
 
-Direktoriaus pavaduotojai
+direktoriaus pavaduotojai
+
+12,9
+
+3.
+
+Valstybės kontrolė:
+
+3.1.
+
+valstybės kontrolierius
+
+14,5
+
+3.2.
+
+valstybės kontrolieriaus pavaduotojai
 
 12,9
 
 4.
 
-Valstybės kontrolė:
+Seimo kontrolieriai:
 
 4.1.
 
-Valstybės kontrolierius
-
-14,5
-
-4.2.
-
-Valstybės kontrolieriaus pavaduotojai
-
-12,9
-
-5.
-
-Seimo kontrolieriai:
-
-5.1.
-
-Įstaigos vadovas
+įstaigos vadovas
 
 13
 
-5.2.
+4.2.
 
 Seimo kontrolieriai
 
 12
 
+5.
+
+Nacionalinės teismų administracijos
+  direktorius
+
+12
+
 6.
 
-Moterų ir vyrų lygių galimybių
+moterų ir vyrų lygių galimybių
   kontrolierius
 
 12
 
 7.
 
-Vaiko teisių apsaugos kontrolierius
+vaiko teisių apsaugos kontrolierius
 
 12
 
 8.
 
-Žurnalistų etikos inspektorius
+žurnalistų etikos inspektorius
 
 12
 
-  9.
+9.
 
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
@@ -1059,43 +1075,43 @@ Seimo, Seimo Pirmininko, Respublikos
 
 9.1.
 
-Pirmininkai
+pirmininkai
 
 12
 
 9.2.
 
-Pavaduotojai
+pavaduotojai
 
 11
 
 9.3.
 
-Nariai
+nariai
 
 9,5
 
 10.
 
-Seimo, Respublikos Prezidento, kitų
-  pagal specialius įstatymus paskirtų valstybinių (nuolatinių) komisijų ir
-  tarybų:
+Seimo,
+  Respublikos Prezidento, kitų pagal specialius įstatymus paskirtų valstybinių
+  (nuolatinių) komisijų ir tarybų:
 
 10.1.
 
-Pirmininkai
+pirmininkai
 
 9
 
 10.2.
 
-Pavaduotojai
+pavaduotojai
 
 7,3
 
 10.3.
 
-Nariai
+nariai
 
 7
 
@@ -1106,19 +1122,19 @@ Kiti Seimo ar Respublikos Prezidento
 
 11.1.
 
-Vadovai
+vadovai
 
 8
 
 11.2.
 
-Pareigūnai
+pareigūnai
 
 7
 
-Pastaba. Komisijų ir
-tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis
-apskaičiuojamas proporcingai dirbtam laikui.
+Pastaba. Komisijų ir tarybų, kurių
+posėdžiai vyksta periodiškai, nariams pareiginės algos dydis apskaičiuojamas
+proporcingai dirbtam laikui.
 Skirsnio
 pakeitimai:
 Nr. VIII-2057, 00.10.17, Žin., 2000, Nr.92-2887 (00.10.31)
@@ -1128,6 +1144,7 @@ Nr. IX-349, 2001
 05 24, Žin., 2001, Nr. 48-1661 (2001 06 06) (atitaisymas skelbtas: Žin.,
 2001, Nr. 49)
 [Nr. IX-841](../../pakeitimai/2002/IX-841.md), 2002-04-09, Žin., 2002, Nr. 43-1606 (2002-04-26)
+[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
 
 __________________
 
@@ -1193,14 +1210,22 @@ VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 7
 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO BEI ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS
 
+8.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
+VALSTYBĖS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 7
+STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+
 *** Pabaiga ***
 
 LIETUVOS
 RESPUBLIKOS KONSTITUCINIO TEISMO NUTARIMAI:
 
 1.
-Lietuvos
-Respublikos Konstitucinis Teismas, Nutarimas
+Lietuvos Respublikos
+Konstitucinis Teismas, Nutarimas
 2001-07-12, Žin.,
 2001, Nr. 62-2276 (2001-07-18)
 DĖL LIETUVOS
@@ -1211,12 +1236,12 @@ SKIRSNIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ
 BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 6 PRIEDĖLIO, LIETUVOS
 RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ
 RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9 STRAIPSNIO, LIETUVOS
-RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499 "DĖL VALSTYBINĖS
-VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS ORGANŲ VADOVŲ BEI KITŲ PAREIGŪNŲ
-LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO TVARKOS", LIETUVOS RESPUBLIKOS
-VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL LIETUVOS
-RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS SISTEMOS IR LIETUVOS RESPUBLIKOS
-VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI KITŲ DARBUOTOJŲ DARBO
+RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499 "DĖL
+VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS ORGANŲ VADOVŲ BEI KITŲ
+PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO TVARKOS", LIETUVOS
+RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL
+LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS SISTEMOS IR LIETUVOS
+RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI KITŲ DARBUOTOJŲ DARBO
 APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D.
 NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO
 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS
@@ -1227,6 +1252,6 @@ DALINIO PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2002-04-26)
+Aušrinė Trapinskienė (2002-07-17)
 
-autrap@lrs.lt
+    autrap@lrs.lt
