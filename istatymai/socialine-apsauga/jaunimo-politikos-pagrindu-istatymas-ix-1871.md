@@ -198,4 +198,4 @@ Pasiūlyti Vyriausybei priimti teisės aktus, būtinus šiam Įstatymui įgyvend
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
