@@ -1,7 +1,7 @@
 Redagavo: Ramunė Lūžaitė (1997
 
 Redagavo: Ramunė
-Lūžaitė (1997.10.07)
+Lūžaitė (1998.06.03)
 
 Įstatymas
 paskelbtas: Žin., 1991,
@@ -121,13 +121,20 @@ Nr. VIII-429,
 LIETUVOS
 RESPUBLIKOS DARBO SUTARTIES ĮSTATYMO 26 IR 40 STRAIPSNIŲ PAPILDYMO
 
+15.
+Lietuvos Respublikos
+Seimas, Įstatymas
+Nr.
+VIII-741, 98.05.14, Žin., 1998, Nr.51-1394 (98.06.03)
+LIETUVOS
+RESPUBLIKOS DARBO SUTARTIES ĮSTATYMO 1 IR 36 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
+ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
-
 DARBO SUTARTIES
-
 ĮSTATYMAS
 
 I skyrius. Bendrieji nuostatai
@@ -139,14 +146,14 @@ straipsnis.Įstatymo reguliuojami santykiai
 įstatymas nustato darbo sutarčių sudarymo, pakeitimo ir nutraukimo bendrąją
 tvarką.
      Darbo
-sutarčių  sudarymo, pakeitimo ir nutraukimo  su renkamaisiais,  užimančiais
-pareigas  konkurso  tvarka  ir atestuojamaisiais darbuotojais,  valstybinės
-ir  vykdomosios valdžios,  teismo  ir prokuratūros tarnautojais,  komercinių
-bankų ir kitų kredito įstaigų darbuotojais, profesionaliosios karo tarnybos
-kariais, namudininkais, mokiniais, stažuotojais, riboto  darbingumo  ir  kitais
-asmenimis  ypatumus  nustato įstatymai  ir  kiti norminiai  aktai,
-reguliuojantys  tokių darbuotojų ir karių darbo santykius, jeigu šis įstatymas
-to nedraudžia.
+sutarčių sudarymo, pakeitimo ir nutraukimo su renkamaisiais, užimančiais
+pareigas konkurso tvarka ir atestuojamaisiais darbuotojais, valstybinės ir
+vykdomosios valdžios, teismo ir prokuratūros tarnautojais, komercinių bankų ir
+kitų kredito įstaigų darbuotojais, civilinę krašto apsaugos tarnybą
+atliekančiais darbuotojais, namudininkais, mokiniais, stažuotojais, riboto
+darbingumo ir kitais asmenimis ypatumus nustato įstatymai ir kiti norminiai
+aktai, reguliuojantys tokių darbuotojų darbo santykius, jeigu šis įstatymas to
+nedraudžia.
      Darbo
 santykių,  atsiradusių narystės pagrindu ūkinėse bendrijose, akcinėse ir žemės
 ūkio bendrovėse, ypatumus nustato tų bendrijų ir įmonių veiklą reguliuojantys
@@ -158,6 +165,11 @@ itin sunkiomis pasekmėmis žmonėms ir gamtai, taip pat sutarčių, sudaromų d
 sezoninius darbus, ir sutarčių, sudaromų atlikti patarnavimo atskiriems
 asmenims  darbus,  nustato  Lietuvos Respublikos Vyriausybė.
 
+Profesinės karo tarnybos sutarties su profesinę karo tarnybą atliekančiais
+kariais sudarymo, pakeitimo ir nutraukimo tvarką bei šios sutarties sąlygas
+nustato krašto apsaugos sistemos veiklą reglamentuojantys įstatymai ir
+statutai.
+
 Straipsnio
 pakeitimai:
 Nr.I-215,
@@ -166,6 +178,8 @@ Nr.
 I-1190, 96.02.01, Žin., 1996, Nr. 15-385 (96.02.17)
 Nr.
 I-1549, 96.09.25, Žin., 1996, Nr.101-2303 (96.10.18)
+Nr.
+VIII-741, 98.05.14, Žin., 1998, Nr.51-1394 (98.06.03)
 
      2
 straipsnis.Darbo santykių teisinio reguliavimo principai
@@ -242,17 +256,17 @@ straipsnis. Darbdavys, jo įgaliotas asmuo
 
      Darbdaviu
 pagal šį įstatymą yra visų rūšių įmonių, įstaigų, organizacijų (toliau -
-įmonės) savininkai, jų vadovai, paskirti, išrinkti ar kitokia tvarka įgiję
-įgalinimus pagal atitinkamų įmonių, tarp jų ūkinių bendrijų ir individualių
-(personalinių) įmonių,  įstatymus (įstatus, nuostatus, steigimo dokumentus)
-įmonės vardu sudaryti, pakeisti ir nutraukti darbo sutartį, taip pat atlikti
-kitokius veiksmus vykdant darbo įstatymų nuostatas.
+įmonės) savininkai, jų vadovai, paskirti, išrinkti ar kitokia tvarka įgiję įgalinimus
+pagal atitinkamų įmonių, tarp jų ūkinių bendrijų ir individualių (personalinių)
+įmonių,  įstatymus (įstatus, nuostatus, steigimo dokumentus) įmonės vardu
+sudaryti, pakeisti ir nutraukti darbo sutartį, taip pat atlikti kitokius
+veiksmus vykdant darbo įstatymų nuostatas.
      Kai
 darbo sutartis sudaroma tarp fizinių asmenų patarnavimo darbams atlikti,
 darbdavys yra fizinis asmuo.
      Darbdavio
-įgaliotas asmuo - asmuo, kuriam darbdavys perdavė dalį  savo  teisių  ir  pareigų
-Darbo  sutarties įstatymo klausimais.
+įgaliotas asmuo - asmuo, kuriam darbdavys perdavė dalį  savo  teisių  ir
+pareigų  Darbo  sutarties įstatymo klausimais.
 
 Straipsnio
 pakeitimai:
@@ -424,7 +438,7 @@ I-1599, 96.10.22, Žin., 1996, Nr.106-2429 (96.11.06)
      16
 straipsnis.Darbdavio pareiga pareikalauti, kad darbuotojas
 
-pateiktų valstybinio socialinio draudimo pažymėjimą
+ pateiktų valstybinio socialinio draudimo pažymėjimą
 
      Darbdavys
 privalo pareikalauti, kad priimtas dirbti asmuo pateiktų  valstybinio
@@ -441,12 +455,12 @@ sutartis laikoma sudaryta, kai šalys susitarė dėl būtinųjų sąlygų, nurod
      Darbo
 sutartis turi būti sudaroma raštu pagal tipinę šios sutarties formą
 (pridedama). Darbo sutartį dviem egzemplioriais pasirašo darbdavys ir
-darbuotojas. Kiekviena darbo sutartis turi būti registruojama įmonės darbo
-sutarčių registravimo žurnale, kurio formą ir darbo sutarčių registravimo
-taisykles Socialinės apsaugos  ir  darbo  ministerijos teikimu tvirtina
-Lietuvos Respublikos  Vyriausybė.  Už  darbo sutarties sudarymą, jos
-registravimą yra atsakingas darbdavys. Jeigu darbdavys pažeidžia šios nuostatos
-reikalavimus, jis traukiamas atsakomybėn įstatymų nustatyta tvarka.
+darbuotojas. Kiekviena darbo sutartis turi būti registruojama įmonės darbo sutarčių
+registravimo žurnale, kurio formą ir darbo sutarčių registravimo taisykles
+Socialinės apsaugos  ir  darbo  ministerijos teikimu tvirtina Lietuvos
+Respublikos  Vyriausybė.  Už  darbo sutarties sudarymą, jos registravimą yra
+atsakingas darbdavys. Jeigu darbdavys pažeidžia šios nuostatos reikalavimus,
+jis traukiamas atsakomybėn įstatymų nustatyta tvarka.
      Darbuotojas
 privalo pradėti dirbti kitą dieną po sutarties sudarymo, jeigu šalys nesusitarė
 kitaip.
@@ -548,7 +562,8 @@ neturi teisės be darbdavio ar jo įgalioto asmens sutikimo pavesti atlikti savo
 darbą kitam asmeniui.
 
      21
-straipsnis.Draudimas reikalauti atlikti darbą, nesulygtą darbo sutartyje
+straipsnis.Draudimas reikalauti atlikti darbą, nesulygtą darbo
+                  sutartyje
 
      Darbdavys
 neturi teisės reikalauti, kad darbuotojas atliktų darbą, nesulygtą darbo
@@ -561,21 +576,21 @@ straipsnis.Darbo sąlygų pakeitimas
 turi teisę pakeisti darbuotojo darbo sąlygas (pakeisti darbo vietą toje pačioje
 įmonėje ir toje pačioje vietovėje, pavesti dirbti kitu mechanizmu, agregatu),
 taip pat pakeisti kitas sąlygas (lengvatas, darbo režimą, materialinės
-atsakomybės dydį, pareigų pavadinimą ir kt.) tik tada, kai keičiama  gamyba,
-jos technologija arba pertvarkomas darbo organizavimas,  ir dėl to darbdavys
-turi keisti tam tikrų darbuotojų darbo sąlygas.
+atsakomybės dydį, pareigų pavadinimą ir kt.) tik tada, kai keičiama  gamyba,  jos
+technologija arba pertvarkomas darbo organizavimas,  ir dėl to darbdavys turi
+keisti tam tikrų darbuotojų darbo sąlygas.
      Apie
 numatomą darbo sąlygų pakeitimą darbuotojui turi būti pranešta ne vėliau kaip
 prieš mėnesį. Jei keičiama gamybos technologija, darbdavys privalo sudaryti
 darbuotojams sąlygas pasirengti (patobulinti kvalifikaciją, pakeisti
 specializaciją) dirbti, esant pakeistai gamybos technologijai. Kolektyvinėje
-sutartyje  gali būti numatyti ilgesni įspėjimo terminai ir papildomi
-darbdavio  įsipareigojimai  sudaryti  darbuotojams sąlygas  pasirengti
-dirbti,  pakitus  gamybai  ar  gamybos technologijai.
+sutartyje  gali būti numatyti ilgesni įspėjimo terminai ir papildomi  darbdavio
+įsipareigojimai  sudaryti  darbuotojams sąlygas  pasirengti  dirbti,  pakitus
+gamybai  ar  gamybos technologijai.
      Darbuotojui
-nesutikus dirbti pakeistomis darbo sąlygomis, jis, laikantis įstatymų nustatytos
-tvarkos, gali būti atleistas iš darbo pagal šio įstatymo 26 straipsnio 9
-punktą.
+nesutikus dirbti pakeistomis darbo sąlygomis, jis, laikantis įstatymų
+nustatytos tvarkos, gali būti atleistas iš darbo pagal šio įstatymo 26
+straipsnio 9 punktą.
      Tais
 atvejais, kai pakeitus darbo sąlygas sumažėja darbo užmokestis ne dėl nuo
 darbuotojo priklausančių priežasčių, jam ne mažiau kaip tris mėnesius nuo darbo
@@ -609,7 +624,7 @@ vidutinis darbo užmokestis.
      24-1
 straipsnis. Prastova, jos įforminimas ir darbuotojo teisinė
 
-                  padėtis
+padėtis
 
      Prastova
 ne dėl darbuotojo kaltės yra padėtis įmonėje, kai darbdavys neduoda darbuotojui
@@ -730,8 +745,9 @@ draudžiančią jiems būti personalinės įmonės savininkais,  ūkinės  bendr
 tikraisiais  nariais  arba komanditoriais, įsigyti arba valdyti pagal
 įgaliojimą daugiau kaip 10 procentų vienos įmonės vertybinių popierių;
      20)
-kai valstybės ar savivaldybių valdininkai nevykdo Lietuvos   Respublikos   valdininkų
-įstatymo  nuostatos, reikalaujančios, kad jie atsistatydintų iš pareigų;
+kai valstybės ar savivaldybių valdininkai nevykdo Lietuvos   Respublikos
+valdininkų  įstatymo  nuostatos, reikalaujančios, kad jie atsistatydintų iš
+pareigų;
      21)
 kai  komercinio  banko laikinasis administratorius (administratorius)
 įgyvendina jam suteiktą teisę nutraukti darbo sutartį su Lietuvos Respublikos
@@ -780,11 +796,11 @@ sutartį šalių susitarimu yra atmestas.
 straipsnis.Darbo sutarties nutraukimas darbuotojo pareiškimu
 
      Darbuotojas
-turi  teisę  nutraukti  neterminuotą darbo sutartį, apie tai raštu įspėjęs darbdavį
-ne vėliau kaip prieš keturiolika kalendorinių dienų. Kolektyvinėje sutartyje
-gali būti  numatytas  ir  trumpesnis įspėjimo terminas. Įspėjimo terminui
-pasibaigus, darbuotojas turi teisę nutraukti darbą, o darbdavys privalo
-įforminti atleidimą.
+turi  teisę  nutraukti  neterminuotą darbo sutartį, apie tai raštu įspėjęs
+darbdavį ne vėliau kaip prieš keturiolika kalendorinių dienų. Kolektyvinėje
+sutartyje gali būti  numatytas  ir  trumpesnis įspėjimo terminas. Įspėjimo
+terminui pasibaigus, darbuotojas turi teisę nutraukti darbą, o darbdavys
+privalo įforminti atleidimą.
      Jei
 reikalavimas  nutraukti neterminuotą darbo sutartį pagrįstas darbuotojo liga ar
 invalidumu, trukdančiu tinkamai atlikti darbą, arba kitomis svarbiomis
@@ -806,7 +822,7 @@ darbo ginčus nagrinėjantys organai.
 
 28(1) straipsnis. Darbo sutarties nutraukimas ne dėl nuo darbuotojo
 
-            priklausančių aplinkybių
+priklausančių aplinkybių
 
 Darbuotojas turi teisę nutraukti neterminuotą darbo sutartį, taip pat
 terminuotą darbo sutartį, sudarytą ilgesniam kaip 6 mėnesių laikui, kai jo
@@ -816,7 +832,7 @@ dienų per paskutiniuosius dvylika mėnesių, taip pat kai jam daugiau kaip du
 mėnesius iš eilės nemokamas visas jam priklausantis darbo užmokestis (mėnesinė
 alga).
 
-   Darbuotojas turi teisę nutraukti darbo sutartį, kai Įmonių bankroto įstatymo
+Darbuotojas turi teisę nutraukti darbo sutartį, kai Įmonių bankroto įstatymo
 nustatyta tvarka įmonėje pradedama bankroto procedūra.
 
 Darbo sutartis turi būti nutraukta nuo darbuotojo pareiškime nurodytos datos,
@@ -846,12 +862,12 @@ kai paaiškėja, jog darbuotojas negali tinkamai atlikti jam pavesto darbo dėl
 pablogėjusios sveikatos arba dėl to, kad jis neturi reikiamos kvalifikacijos;
      4)
 kai darbuotojas dėl laikinojo nedarbingumo neatvyksta į darbą daugiau kaip
-šimtą dvidešimt kalendorinių dienų iš eilės arba daugiau kaip šimtą
-keturiasdešimt kalendorinių dienų per paskutiniuosius dvylika mėnesių, jei
-įstatymuose nenustatyta, kad tam tikros ligos atveju darbo vieta (pareigos)
-paliekama ilgesnį  laiką.  Darbuotojams,  netekusiems  darbingumo  dėl
-suluošinimo darbe ar profesinės ligos, darbo vieta (pareigos) paliekama,  kol
-bus  atgautas  darbingumas arba nustatytas invalidumas;
+šimtą dvidešimt kalendorinių dienų iš eilės arba daugiau kaip šimtą keturiasdešimt
+kalendorinių dienų per paskutiniuosius dvylika mėnesių, jei įstatymuose
+nenustatyta, kad tam tikros ligos atveju darbo vieta (pareigos) paliekama
+ilgesnį  laiką.  Darbuotojams,  netekusiems  darbingumo  dėl suluošinimo darbe
+ar profesinės ligos, darbo vieta (pareigos) paliekama,  kol  bus  atgautas
+darbingumas arba nustatytas invalidumas;
      5)
 kai darbuotojas, atleistas iš krašto apsaugos tarnybos, daugiau kaip du
 mėnesius po atleidimo negrįžo į darbą;
@@ -880,10 +896,10 @@ kai darbuotojai, turintys įgalinimus duoti privalomus vykdyti  patvarkymus
 
 13) kai darbuotojas netinka eiti pareigų pagal atestavimo rezultatus.
      Darbdavys
-gali nutraukti darbo sutartį su darbuotojais, kurių  darbas susijęs su
-materialinių vertybių apskaita ar saugojimu,  priėmimu,  išdavimu  ar
-transportavimu, kai šie darbuotojai dėl savo kaltų veiksmų darbe netenka
-pasitikėjimo dirbti jiems pavestą darbą.
+gali nutraukti darbo sutartį su darbuotojais, kurių  darbas susijęs su materialinių
+vertybių apskaita ar saugojimu,  priėmimu,  išdavimu  ar transportavimu, kai
+šie darbuotojai dėl savo kaltų veiksmų darbe netenka pasitikėjimo dirbti jiems
+pavestą darbą.
      Valstybės
 bei savivaldybių valdininkai ir darbuotojai, atliekantys auklėjimo funkcijas,
 gali būti atleisti iš darbo, kai jų elgesys, nors ir ne darbo metu, yra
@@ -1089,25 +1105,28 @@ pakeitimai:
 Nr.I-2076,
 91.12.10, Žin., 1991, Nr. 36-979
 
-     36
-straipsnis.Apribojimai nutraukiant darbo sutartį su asmenimis,
+     36 straipsnis. Apribojimai
+nutraukiant darbo sutartį su asmenimis, kuriuos įdarbinti nustatytos kvotos, ir
+su darbuotojais, pašauktais atlikti privalomąją karo tarnybą, bei kariais
+savanoriais
 
-kuriuos įdarbinti nustatytos kvotos, ir su darbuotojais,
+Darbdavys negali nutraukti darbo sutarties
+savo iniciatyva, išskyrus pagal šio įstatymo 29 straipsnio 1 punktą, su
+invalidais ir kitais darbuotojais, kuriems pagal įstatymą nustatyta įdarbinimo
+ar papildomų darbo vietų steigimo kvota, kai nėra jų kaltės ir bendras jų
+skaičius neviršija savivaldybės nustatytos kvotos, taip pat su darbuotojais, pašauktais
+atlikti privalomąją karo tarnybą, ir kariais savanoriais jų mokymų metu ar
+pašaukus juos į tarnybą.
 
-pašauktais atlikti krašto apsaugos tarnybą
-
-     Darbdavys
-negali nutraukti darbo sutarties savo iniciatyva, išskyrus  pagal  šio
-įstatymo 29 straipsnio 1 punktą, su invalidais  ir  kitais darbuotojais,
-kuriems pagal įstatymą nustatyta įdarbinimo ar papildomų darbo vietų steigimo
-kvota, kai nėra jų kaltės ir bendras jų skaičius neviršija savivaldybės
-nustatytos kvotos, taip pat su darbuotojais, pašauktais atlikti krašto apsaugos
-tarnybą.
+Straipsnio
+pakeitimai:
+Nr.
+VIII-741, 98.05.14, Žin., 1998, Nr.51-1394 (98.06.03)
 
      37
 straipsnis.Pirmenybės teisė būti paliktam dirbti, kai
 
-sumažinamas darbuotojų skaičius
+                 sumažinamas darbuotojų skaičius
 
      Kai
 sumažinamas darbuotojų skaičius, pirmenybės teisę būti paliktiems dirbti turi
@@ -1138,7 +1157,7 @@ Nr.I-215,
      38
 straipsnis.Darbuotojo teisė reikalauti, kad jam būtų praneštos
 
-atleidimo priežastys
+         atleidimo priežastys
 
      Darbuotojas
 ne vėliau kaip per dešimt dienų nuo atleidimo turi  teisę  raštu  reikalauti,
@@ -1197,7 +1216,7 @@ Nr. VIII-429,
      41
 straipsnis. Darbdavio pareiga atsiskaityti su atleidžiamu iš
 
- darbo darbuotoju
+darbo darbuotoju
 
      Darbdavys
 privalo visiškai atsiskaityti su atleidžiamu iš darbo darbuotoju jo atleidimo
