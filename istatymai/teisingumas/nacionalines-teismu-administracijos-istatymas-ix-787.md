@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2002, Nr. 31-1130, i. k. 1021010ISTA00IX-787
+
 LIETUVOS RESPUBLIKOS NACIONALINĖS TEISMŲ ADMINISTRACIJOS Į S T A T Y M A S
 
 2002 m. kovo 14 d. Nr. IX-787
@@ -21,13 +23,19 @@ Vilnius
 
 1) sudaro Nacionalinės teismų administracijos biudžeto bei investicinių programų projektus ir pateikia juos Teismų tarybai tvirtinti;
 
-2) sudaro ir tvarko su Nacionalinės teismų administracijos veikla susijusias duomenų bazes;
+2) sudaro ir tvarko su Nacionalinės teismų administracijos veikla susijusias duomenų bazes, dalyvauja kuriant ir diegiant teismuose informacines sistemas, atlieka jų administravimą ir tobulinimą;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2109](../../pakeitimai/2004/IX-2109.md), 2004-04-08, Žin., 2004, Nr. 60-2119 (2004-04-24), i. k. 1041010ISTA0IX-2109
 
 3) rengia teismuose naudojamų statistinių ataskaitų formų bei teisės aktų, kuriuos pagal Teismų įstatymą tvirtina Teismų taryba, projektus;
 
 4) analizuoja teismų darbo krūvį;
 
-5) analizuoja teismų darbo sąlygas.
+5) analizuoja teismų darbo sąlygas;
+
+6) atlieka vidaus auditą apylinkių, apygardų, apygardų administraciniuose teismuose, taip pat Nacionalinėje teismų administracijoje.
+Papildyta straipsnio punktu:
+[Nr. IX-2109](../../pakeitimai/2004/IX-2109.md), 2004-04-08, Žin., 2004, Nr. 60-2119 (2004-04-24), i. k. 1041010ISTA0IX-2109
 
 2. Nacionalinė teismų administracija Teismų tarybos pavedimu:
 
@@ -68,3 +76,10 @@ Lietuvos Respublikos Vyriausybė iki 2002 m. liepos 1 d. suteikia patalpas Nacio
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2109](../../pakeitimai/2004/IX-2109.md), 2004-04-08, Žin., 2004, Nr. 60-2119 (2004-04-24), i. k. 1041010ISTA0IX-2109
+Lietuvos Respublikos nacionalinės teismų administracijos įstatymo 2 straipsnio papildymo įstatymas
