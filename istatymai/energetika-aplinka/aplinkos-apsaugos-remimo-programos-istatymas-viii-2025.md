@@ -39,7 +39,9 @@ Programos lėšas (įplaukas) sudaro:
 Papildyta straipsnio punktu:
 [Nr. IX-1092](../../pakeitimai/2002/IX-1092.md), 2002-09-19, Žin., 2002, Nr. 96-4169 (2002-10-04), i. k. 1021010ISTA0IX-1092
 
-9) lėšos, išieškotos už savivaldybės gamtos apsaugos fondo naudojimo nuostatų pažeidimą;
+9) lėšos, išieškotos už Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo pažeidimą;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1611](../../pakeitimai/2003/IX-1611.md), 2003-06-10, Žin., 2003, Nr. 61-2764 (2003-06-27), i. k. 1031010ISTA0IX-1611
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. IX-1092](../../pakeitimai/2002/IX-1092.md), 2002-09-19, Žin., 2002, Nr. 96-4169 (2002-10-04), i. k. 1021010ISTA0IX-1092
 
@@ -92,3 +94,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1092](../../pakeitimai/2002/IX-1092.md), 2002-09-19, Žin., 2002, Nr. 96-4169 (2002-10-04), i. k. 1021010ISTA0IX-1092
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 3, 4 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1611](../../pakeitimai/2003/IX-1611.md), 2003-06-10, Žin., 2003, Nr. 61-2764 (2003-06-27), i. k. 1031010ISTA0IX-1611
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 3 straipsnio pakeitimo įstatymas
