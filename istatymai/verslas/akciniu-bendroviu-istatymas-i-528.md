@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1994, Nr. 55-1046, i. k. 0941010ISTA000I-528
+
 LIETUVOS RESPUBLIKOS
 AKCINIŲ BENDROVIŲ
 ĮSTATYMAS
@@ -1074,8 +1076,18 @@ BAIGIAMOSIOS NUOSTATOS
 
 5. Lietuvos Respublikos akcinių bendrovių įstatymą (Žin., 1990, Nr. 24-594; 1993, Nr. 52-996, Nr. 62-1169) pripažinti netekusiu galios.
 
-6. Lietuvos Respublikos valstybinių įmonių įstatymas (Žin., 1990, Nr. 30-709; 1991, Nr. 4-107; 1992, Nr. 30-914; 1993, Nr. 31-710, Nr. 32-730, Nr. 49-963, Nr. 52-995, Nr. 62-1169) galioja tik valstybinėms įmonėms, kurios įrašytos šio straipsnio trečiojoje dalyje nustatytame įmonių sąraše.
+6. Neteko galios 1994-12-31.
+
+Straipsnio pakeitimai:
+[Nr. I-723](../../pakeitimai/1994/I-723.md), 1994-12-21, Žin., 1994, Nr. 102-2050 (1994-12-31), i. k. 0941010ISTA000I-723
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-723](../../pakeitimai/1994/I-723.md), 1994-12-21, Žin., 1994, Nr. 102-2050 (1994-12-31), i. k. 0941010ISTA000I-723
+Dėl Lietuvos Respublikos akcinių bendrovių įstatymo pakeitimo
