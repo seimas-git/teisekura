@@ -29,6 +29,18 @@ METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
 BIUDŽETUS
 NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
 
+3.
+Lietuvos
+Respublikos Seimas, Įstatymas
+Nr.
+I-683, 94.12.07, Žin., 1994, Nr.96-1878 (94.12.14)
+DĖL
+LIETUVOS RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS RESPUBLIKOS
+1994
+METŲ VALSTYBĖS BIUDŽETO IR ATSKAITYMŲ Į SAVIVALDYBIŲ
+BIUDŽETUS
+NORMATYVŲ BEI DOTACIJŲ" PAKEITIMO
+
 ***
 Pabaiga ***
 
@@ -40,7 +52,8 @@ LIETUVOS RESPUBLIKOS
 
 Vilnius
 
-DĖL LIETUVOS RESPUBLIKOS 1994 METŲ VALSTYBĖS BIUDŽETO
+      DĖL
+LIETUVOS RESPUBLIKOS 1994 METŲ VALSTYBĖS BIUDŽETO
 
 IR ATSKAITYMŲ Į SAVIVALDYBIŲ BIUDŽETUS
 
@@ -97,7 +110,7 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS
 PREZIDENTAS                       ALGIRDAS BRAZAUSKAS
 
-Lietuvos Respublikos
+   Lietuvos Respublikos
 
 1993 m. gruodžio 23 d.
 
@@ -107,7 +120,7 @@ Lietuvos Respublikos
 
 LIETUVOS RESPUBLIKOS 1994 METŲ
 
-         VALSTYBĖS BIUDŽETAS
+              VALSTYBĖS BIUDŽETAS
 
 _________________________________________________________________
 
@@ -123,7 +136,7 @@ asmenų pelno mokestis                            547494
 Pridėtosios
 vertės mokestis                                969309
 Akcizai
-            301700
+                 301700
 Tarptautinės
 prekybos ir sandėrių mokesčiai                180000
 Kiti
@@ -174,7 +187,8 @@ __________________________________________________
 
 Iš viso pajamų                   2782322
 
-                I Š L A I D O S
+                         I
+Š L A I D O S
 
 (tūkst. Lt)
 _________________________________________________________________
@@ -189,7 +203,7 @@ pavadinimas                        išlaidos       prast
 
 osios
 
-                          išlaidos
+                               išlaidos
 
 _______________
 
@@ -197,18 +211,18 @@ iš viso   iš jų
 
 darbo
 
-                 užmo-
+                      užmo-
 
 kestis
 _________________________________________________________________
 Lietuvos
-Respublikos Prezidentūra  8340      5310      878  3030
+Respublikos Prezidentūra  8600      5570      878  3030
 Lietuvos
-Respublikos Seimas        27898     19783     6359 8115
+Respublikos Seimas        30427     19783     6359 10644
 
 iš jų - Baltijos Asamblėja    200       200
 Seimo
-kontrolieriai                886       716       269  170
+kontrolieriai                192       192       269
 Konstitucinis
 Teismas              1957      1846      738  111
 Aplinkos
@@ -220,7 +234,7 @@ paveldo inspekcija        1247      1222      786  25
 Lietuvos
 Respublikos Vyriausybės
 kanceliarija
-10869     10110,5   2420 758,5
+10609     9850,5   2420 758,5
 
 I. Ministerijos
 
@@ -423,7 +437,7 @@ valdyba                      1267      1267
 Lietuvos
 valstybinė upių
 laivininkystė
-89        89
+  89        89
 Klaipėdos
 valstybinė įmonė
 "Smiltynės
@@ -472,7 +486,7 @@ perdirbimo
 Kauno
 valstybinis pieno
 kombinatas
-                     500                      500
+                       500                      500
 Obelių
 valstybinė rapsų
 aliejaus
@@ -554,7 +568,7 @@ Valstybinė
 IV. Teisėsaugos institucijos
 
 Lietuvos
-Aukščiausiasis Teismas    2142      1702      1309 440
+Aukščiausiasis Teismas    2142      1989      1309 153
 Generalinė
 prokuratūra ir
 teritorinės
@@ -573,7 +587,7 @@ generalinė direkcija
 prie
 Lietuvos Respublikos
 Vyriausybės
-3478      3419      1499 59
+ 3478      3419      1499 59
 Technikos
 biblioteka               2180      2162      485  18
 Valstybės
@@ -715,6 +729,8 @@ Nr.
 I-443, 94.04.26, Žin., 1994, Nr.34-619 (94.05.06)
 Nr.
 I-574, 94.07.20, Žin., 1994, Nr.59-1160 (94.08.03)
+Nr.
+I-683, 94.12.07, Žin., 1994, Nr.96-1878 (94.12.14)
 
 Lietuvos Respublikos
 
@@ -785,7 +801,7 @@ Kaišiadorių
 Kauno
 100            100                 3633
 Kėdainių
-   90             32,4
+90             32,4
 Kelmės
 100            100                 6963
 Klaipėdos
@@ -795,7 +811,7 @@ Kretingos
 Kupiškio
 100            100                 1822
 Lazdijų
-       100            100                 3487
+100            100                 3487
 Marijampolės
 100            100                 15503
 Mažeikių
@@ -821,7 +837,7 @@ Rokiškio
 Skuodo
 100            100                 5013
 Šakių
-100            100                 7936
+   100            100                 7936
 Šalčininkų
 100            100                 7781
 Šiaulių
@@ -831,7 +847,7 @@ Skuodo
 Šilutės
 100            100                 18171
 Širvintų
-    100            100                 2662
+100            100                 2662
 Švenčionių
 100            45,3
 Tauragės
@@ -843,7 +859,7 @@ Trakų
 Ukmerėgės
 100            75,2
 Utenos
-        70             16,5
+70             16,5
 Varėnos
 70             27,7
 Vilkaviškio
@@ -853,7 +869,7 @@ Vilniaus
 Zarasų
 100            100                 6829
 
-            _____________________________________________
+_____________________________________________
 
 Iš viso                            152544
 
@@ -861,7 +877,7 @@ Lietuvos Respublikos
 
 1993 m. gruodžio 23 d.
 
-                                įstatymo Nr.I-349
+įstatymo Nr.I-349
 
 3 priedėlis
 
@@ -869,7 +885,7 @@ ASIGNAVIMAI MELIORACIJOS IR GAMTOSAUGOS OBJEKTAMS
 
 FINANSUOTI, NUMATYTI ATSKAITYMŲ Į SAVIVALDYBIŲ
 
-BIUDŽETUS NORMATYVUOSE
+       BIUDŽETUS NORMATYVUOSE
 
 (tūkst.Lt)
 
@@ -879,7 +895,7 @@ objektams
 
 Miestai
 Vilnius
-        40850
+                                40850
 Alytus
 6332
 Kaunas
@@ -889,7 +905,7 @@ Klaipėda
 Neringa
 250
 Palanga
-                            3430
+3430
 Panevėžys
 550
 Šiauliai
@@ -901,7 +917,7 @@ Akmenės
 Alytaus
 1550
 Anykščių
-               2650           500
+2650           500
 Biržų
 2900           4974
 Ignalinos
@@ -911,7 +927,7 @@ Jonavos
 Joniškio
 2000           4720
 Jurbarko
-   2250
+2250
 Kaišiadorių
 1500
 Kauno
@@ -923,7 +939,7 @@ Kelmės
 Klaipėdos
 2300           350
 Kretingos
- 2100           125
+                         2100           125
 Kupiškio
 2050
 Lazdijų
@@ -955,7 +971,7 @@ Skuodo
 Šakių
 2850
 Šalčininkų
-                1450           145
+1450           145
 Šiaulių
 2900
 Šilalės
@@ -965,7 +981,7 @@ Skuodo
 Širvintų
 1400           1000
 Švenčionių
-                  1400           140
+1400           140
 Tauragės
 1500
 Telšių
@@ -975,7 +991,7 @@ Trakų
 Ukmergės
 2050           1100
 Utenos
-1800           3000
+              1800           3000
 Varėnos
 1100           600
 Vilkaviškio
@@ -985,6 +1001,6 @@ Vilniaus
 Zarasų
 2150           4276
 
-________________________________________
+                    ________________________________________
 
 Iš viso   100000         150000
