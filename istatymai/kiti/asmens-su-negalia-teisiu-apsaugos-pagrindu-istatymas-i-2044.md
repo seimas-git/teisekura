@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 249-0, i. k. 0911010ISTA00I-2044
+
 LIETUVOS RESPUBLIKOS INVALIDŲ SOCIALINĖS INTEGRACIJOS ĮSTATYMAS
 
 Lietuvos Respublikos Aukščiausioji Taryba, vadovaudamasi Lietuvos Respublikos Laikinuoju Pagrindiniu Įstatymu, humanizmo ir teisingumo principais, siekdama įgyvendinti tarptautiniuose aktuose įtvirtintas invalidų teises, pripažindama, kad invalidų integracija į visuomenės ir valstybės gyvenimą yra vienas iš civilizuotumo rodiklių, priima šį įstatymą.
@@ -241,7 +243,9 @@ INVALIDŲ MATERIALINĖS PADĖTIES GARANTIJOS
 
 2. Įstatymai, Lietuvos Respublikos Vyriausybės nutarimai, vietos savivaldybių sprendimai nustato transporto, prekybos, aptarnavimo ir kitas lengvatas invalidams, jų tėvams, globėjams, rūpintojams.
 
-3. Vaikai invalidai, I grupės invalidai ir juos lydintys asmenys (vienas asmuo), taip pat asmenys, kurie tapo invalidais dėl 1991 m. sausio 11–13 d. vykdytos agresijos ir po to buvusių įvykių, naudojasi visų rūšių valstybiniu miesto (rajono) priemiestiniu transportu, išskyrus taksi, nemokamai. Už važiavimą tarpmiestiniu transportu, išskyrus taksi, jiems taikoma 50% bilieto kainos nuolaida.
+3. Neteko galios nuo 1996-01-01
+Straipsnio dalies naikinimas:
+[Nr. I-1080](../../pakeitimai/1995/I-1080--asmens-su-negalia-teisiu-apsaugos-pagrindu-istatymas-i-2044.md), 1995-10-31, Žin. 1995, Nr. 92-2056 (1995-11-10), i. k. 0951010ISTA00I-1080
 
 VII SKIRSNIS.
 INVALIDŲ SOCIALINĖS INTEGRACIJOS ORGANIZACINĖS GARANTIJOS. INVALIDŲ SOCIALINIO APRŪPINIMO FINANSAVIMAS. INVALIDŲ FONDAS
@@ -302,3 +306,10 @@ AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                        VYTAUTAS LANDSBERGI
 
 Vilnius, 1991 m. lapkričio 28 d.
 Nr. I-2044
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1080](../../pakeitimai/1995/I-1080--asmens-su-negalia-teisiu-apsaugos-pagrindu-istatymas-i-2044.md), 1995-10-31, Žin., 1995, Nr. 92-2056 (1995-11-10), i. k. 0951010ISTA00I-1080
+Dėl kai kurių Lietuvos Respublikos įstatymų ir kitų teisės aktų, susijusių su Lietuvos Respublikos įstatymu "Dėl važiavimo keleiviniu transportu lengvatų ir kai kurių kategorijų pareigūnų, tarnautojų bei kitų asmenų važiavimo keleiviniu transportu išlaidų kompensavimo tvarkos", pakeitimo ir papildymo
