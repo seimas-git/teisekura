@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2001, Nr. 43-1496, i. k. 1011010ISTA00IX-326
+
 LIETUVOS RESPUBLIKOS
 AZARTINIŲ LOŠIMŲ MOKESČIO
 Į S T A T Y M A S
@@ -17,8 +19,10 @@ BENDROSIOS NUOSTATOS
 Lošimų mokestį moka akcinės bendrovės ir uždarosios akcinės bendrovės (toliau – bendrovės), organizuojančios azartinius lošimus pagal Azartinių lošimų įstatymą.
 
 3 straipsnis. Mokestinis laikotarpis
+Lošimų mokesčio mokestinis laikotarpis yra kalendorinių metų ketvirtis.
 
-Lošimų mokesčio mokestinis laikotarpis yra kalendorinių metų mėnuo.
+Straipsnio pakeitimai:
+[Nr. IX-996](../../pakeitimai/2002/IX-996.md), 2002-06-27, Žin., 2002, Nr. 72-3011 (2002-07-17), i. k. 1021010ISTA00IX-996
 
 ANTRASIS SKIRSNIS
 LOŠIMŲ MOKESTIS
@@ -37,9 +41,20 @@ Lošimų mokesčio bazė yra:
 
 2. Organizuojant lošimus automatais, stalo lošimus, nustatomas fiksuotas lošimų mokesčio dydis už kiekvieną lošimo įrenginį:
 
-1) lošimo automatą – 600 litų per mokestinį laikotarpį;
+ 1) už A kategorijos lošimo automatą
+ –
+ 1800 litų per mokestinį laikotarpį;
 
-2) ruletės, kortų arba kauliukų stalą – 4000 litų per mokestinį laikotarpį.
+ 2) už B kategorijos lošimo automatą
+ –
+ 600 litų per mokestinį laikotarpį;
+
+ 3) už ruletes, kortų arba kauliukų stalą
+ –
+ 12 000 litų per mokestinį laikotarpį.“
+
+Straipsnio dalies pakeitimai:
+[Nr. IX-996](../../pakeitimai/2002/IX-996.md), 2002-06-27, Žin., 2002, Nr. 72-3011 (2002-07-17), i. k. 1021010ISTA00IX-996
 
 TREČIASIS SKIRSNIS
 LOŠIMŲ MOKESČIO APSKAIČIAVIMO BEI SUMOKĖJIMO TVARKA
@@ -83,3 +98,10 @@ Už šio įstatymo pažeidimus taikomos baudos ir delspinigiai Mokesčių admini
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-996](../../pakeitimai/2002/IX-996.md), 2002-06-27, Žin., 2002, Nr. 72-3011 (2002-07-17), i. k. 1021010ISTA00IX-996
+Lietuvos Respublikos azartinių lošimų mokesčio įstatymo 3 ir 5 straipsnių pakeitimo įstatymas
