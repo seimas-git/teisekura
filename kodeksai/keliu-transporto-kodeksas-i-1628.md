@@ -149,7 +149,9 @@ Už kelių transporto priemonių registravimą, dokumentų, licencijų (leidimų
 
 16 straipsnis. Tarifai
 
-1. Keleivių vežimo reguliariais reisais tolimojo susisiekimo maršrutais ir su tuo susijusių transporto paslaugų maksimalius tarifus, jų taikymo tvarką nustato Vyriausybė.
+1. Keleivių vežimo reguliariais reisais tolimojo susisiekimo maršrutais tarifus nustato vežėjas, maksimalius jų dydžius suderinęs su Valstybine kainų ir energetikos kontrolės komisija.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-924](../pakeitimai/1998/VIII-924.md), 1998-11-17, Žin., 1998, Nr. 105-2895 (1998-12-02), i. k. 0981010ISTAVIII-924
 
 2. Keleivių vežimo reguliariais reisais vietinio susisiekimo maršrutais ir lengvaisiais automobiliais – taksi maksimalius tarifus nustato savivaldybės.
 
@@ -570,3 +572,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-346](../pakeitimai/1997/VIII-346.md), 1997-06-30, Žin., 1997, Nr. 66-1611 (1997-07-11), i. k. 0971010ISTAVIII-346
 Lietuvos Respublikos kelių transporto kodekso 29 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-924](../pakeitimai/1998/VIII-924.md), 1998-11-17, Žin., 1998, Nr. 105-2895 (1998-12-02), i. k. 0981010ISTAVIII-924
+Lietuvos Respublikos kelių transporto kodekso 16 straipsnio pakeitimo įstatymas
