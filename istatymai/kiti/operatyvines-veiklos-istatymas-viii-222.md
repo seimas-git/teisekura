@@ -64,7 +64,9 @@ Straipsnio pakeitimai:
 
 4. Operatyvinės paieškos pagrindas yra pirminė informacija apie rengiamą ar padarytą nusikaltimą, nusikaltimą rengusį ar padariusį asmenį, taip pat asmens dingimą be žinios.
 
-5. Negalima taikyti specialios technikos, gyvenamosios patalpos slaptos apžiūros, susirašinėjimo, telegrafo ir kitų pranešimų slaptos kontrolės prieš Lietuvos Respublikos Prezidentą, Seimo narius ir Vyriausybės narius.
+5. Negalima taikyti specialios technikos, gyvenamosios patalpos slaptos apžiūros, susirašinėjimo, telegrafo ir kitų pranešimų slaptos kontrolės prieš Lietuvos Respublikos Prezidentą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1572](../../pakeitimai/2000/VIII-1572.md), 2000-03-16, Žin., 2000, Nr. 28-762 (2000-04-05), i. k. 1001010ISTAIII-1572
 
 5 straipsnis. Operatyvinės veiklos subjektai ir slaptieji dalyviai
 
@@ -251,3 +253,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1199](../../pakeitimai/1999/VIII-1199.md), 1999-05-25, Žin., 1999, Nr. 50-1604 (1999-06-09), i. k. 0991010ISTAIII-1199
 Lietuvos Respublikos operatyvinės veiklos įstatymo 3, 5, 16 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1572](../../pakeitimai/2000/VIII-1572.md), 2000-03-16, Žin., 2000, Nr. 28-762 (2000-04-05), i. k. 1001010ISTAIII-1572
+Lietuvos Respublikos operatyvinės veiklos įstatymo 4 straipsnio pakeitimo įstatymas
