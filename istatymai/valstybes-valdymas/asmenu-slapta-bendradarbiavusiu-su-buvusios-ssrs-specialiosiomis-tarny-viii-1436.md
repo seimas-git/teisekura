@@ -96,7 +96,7 @@ Buvusios SSRS specialiosios tarnybos pagal šį įstatymą yra:
 
 Pagal šį įstatymą Valstybės saugumo departamentas:
 
-1) Komisijos siūlymu iš Valstybės saugumo departamento pareigūnų sudaro darbo grupę, kuri priima slapta bendradarbiavusių asmenų prisipažinimus, registruoja duomenis apie šiuos asmenis bei specialiųjų tarnybų veiklą ir perduoda šiuos duomenis Komisijai;
+1) Komisijos siūlymu iš Valstybės saugumo departamento pareigūnų sudaro darbo grupę, kuri priima slapta bendradarbiavusių asmenų prisipažinimus,  registruoja duomenis apie šiuos asmenis bei specialiųjų tarnybų veiklą ir perduoda šiuos duomenis Komisijai;
 
 2) kaupia, tikrina ir analizuoja slapta bendradarbiavusių asmenų pateiktus dokumentus, daiktus ir kitą medžiagą bei pateikia Komisijai dėl šių asmenų įrašymo į įskaitą;
 
@@ -154,4 +154,4 @@ Pagal šį įstatymą Valstybės saugumo departamentas:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
