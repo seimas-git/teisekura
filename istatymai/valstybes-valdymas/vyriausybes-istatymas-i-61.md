@@ -56,7 +56,9 @@ kolegialiai svarsto klausimus, priima sprendimus ir užtikrina asmeninę Lietuvo
 
 4 straipsnis. Lietuvos Respublikos Vyriausybės sudėtis. Lietuvos Respublikos Vyriausybės sudarymo tvarka
 
-Lietuvos Respublikos Vyriausybė sudaroma šios sudėties: Lietuvos Respublikos Vyriausybės Pirmininkas (Ministras Pirmininkas), jo pavaduotojai ir Lietuvos Respublikos ministrai.
+Lietuvos Respublikos Vyriausybė sudaroma šios sudėties: Lietuvos Respublikos Vyriausybės Pirmininkas (Ministras Pirmininkas), jo pavaduotojai ir Lietuvos Respublikos ministrai. Lietuvos Respublikos Vyriausybėje gali būti ministras be portfelio.
+Straipsnio dalies pakeitimai:
+[Nr. I-979](../../pakeitimai/1991/I-979--vyriausybes-istatymas-i-61.md), 1991-01-22, Lietuvos aidas, 1991, Nr. 16-0 (1991-01-23); Žin., 1991, Nr. 4-109 (1991-02-10), i. k. 0911010ISTA000I-979
 
 Lietuvos Respublikos Vyriausybės nariu gali būti tik Lietuvos pilietis, skiriamas ne daugiau kaip dviem kadencijoms paeiliui.
 
@@ -362,13 +364,17 @@ Lietuvos Respublikos Vyriausybės potvarkius pasirašo Lietuvos Respublikos Vyri
 
 30 straipsnis. Lietuvos Respublikos Vyriausybės aparatas
 
-Lietuvos Respublikos Vyriausybės aparatas yra Vyriausybės reikalų valdyba.
+Lietuvos Respublikos Vyriausybės aparatui vadovauja vienas iš Lietuvos Respublikos Vyriausybės Pirmininko (Ministro Pirmininko) pavaduotojų arba ministras be portfelio.
+Straipsnio dalies pakeitimai:
+[Nr. I-979](../../pakeitimai/1991/I-979--vyriausybes-istatymas-i-61.md), 1991-01-22, Lietuvos aidas, 1991, Nr. 16-0 (1991-01-23); Žin., 1991, Nr. 4-109 (1991-02-10), i. k. 0911010ISTA000I-979
 
-Reikalų valdybos funkcijas nustato Lietuvos Respublikos Vyriausybės tvirtinami nuostatai.
+Vyriausybės aparato struktūrą ir funkcijas tvirtina Lietuvos Respublikos Vyriausybės Pirmininkas (Ministras Pirmininkas).
+Straipsnio dalies pakeitimai:
+[Nr. I-979](../../pakeitimai/1991/I-979--vyriausybes-istatymas-i-61.md), 1991-01-22, Lietuvos aidas, 1991, Nr. 16-0 (1991-01-23); Žin., 1991, Nr. 4-109 (1991-02-10), i. k. 0911010ISTA000I-979
 
-Reikalų valdybos struktūrą tvirtina Lietuvos Respublikos Vyriausybės Pirmininkas (Ministras Pirmininkas).
-
-Lietuvos Respublikos Vyriausybės Pirmininkui (Ministrui Pirmininkui), Lietuvos Respublikos Vyriausybės nariams svarbiais valstybės valdymo ir ekonomikos klausimais konsultuoti Reikalų valdyboje įvedamos Vyriausybės patarėjų ir ekspertų pareigybės.
+Lietuvos Respublikos Vyriausybės Pirmininkui (Ministrui Pirmininkui), Lietuvos Respublikos Vyriausybės nariams svarbiais valstybės valdymo ir ekonomikos klausimais konsultuoti įvedamos Vyriausybės patarėjų ir ekspertų pareigybės.
+Straipsnio dalies pakeitimai:
+[Nr. I-979](../../pakeitimai/1991/I-979--vyriausybes-istatymas-i-61.md), 1991-01-22, Lietuvos aidas, 1991, Nr. 16-0 (1991-01-23); Žin., 1991, Nr. 4-109 (1991-02-10), i. k. 0911010ISTA000I-979
 
 Vyriausybės patarėjus skiria ir atleidžia iš pareigų Lietuvos Respublikos Vyriausybės Pirmininkas (Ministras Pirmininkas).
 
@@ -406,3 +412,8 @@ Dėl Lietuvos Respublikos Vyriausybės įstatymo kai kurių straipsnių pakeitim
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-922](../../pakeitimai/1991/I-922--vyriausybes-istatymas-i-61.md), 1991-01-09, Lietuvos aidas, 1991, Nr. 7-0 (1991-01-11); Žin., 1991, Nr. 2-45 (1991-01-20), i. k. 0911010ISTA000I-922
 Dėl Lietuvos Respublikos Vyriausybės įstatymo 9 straipsnio pakeitimo
+
+6.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-979](../../pakeitimai/1991/I-979--vyriausybes-istatymas-i-61.md), 1991-01-22, Lietuvos aidas, 1991, Nr. 16-0 (1991-01-23); Žin., 1991, Nr. 4-109 (1991-02-10), i. k. 0911010ISTA000I-979
+Dėl Lietuvos Respublikos Vyriausybės įstatymo pakeitimo ir papildymo
