@@ -103,9 +103,9 @@ Kitomis kalbomis „Valstybės žinios“ gali būti leidžiamos svarbiausiems �
 
 Kaip priedas prie „Valstybės žinių“ kas metai leidžiama išspausdintų teisės aktų raidinė-dalykinė rodyklė bei Teisingumo ministerijos parengta Lietuvos Respublikoje galiojančių įstatymų aktų raidinė-dalykinė rodyklė.
 
-„Valstybės žinias“ leidžia Lietuvos Respublikos Seimo leidykla.
-
-„Valstybės žinių“ vyriausiąjį redaktorių skiria ir atleidžia Lietuvos Respublikos Seimo Pirmininkas.
+„Valstybės žinias“ leidžia valstybės įmonė Seimo leidykla „Valstybės žinios“.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-46](../../pakeitimai/1996/VIII-46.md), 1996-12-19, Žin., 1996, Nr. 125-2894 (1996-12-24), i. k. 0961010ISTA0VIII-46
 
 15 straipsnis
 
@@ -194,3 +194,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1443](../../pakeitimai/1996/I-1443.md), 1996-07-04, Žin., 1996, Nr. 67-1604 (1996-07-17), i. k. 0961010ISTA00I-1443
 Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos" 3 straipsnio papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-46](../../pakeitimai/1996/VIII-46.md), 1996-12-19, Žin., 1996, Nr. 125-2894 (1996-12-24), i. k. 0961010ISTA0VIII-46
+Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos įstatymo 14 straipsnio pakeitimo įstatymas
