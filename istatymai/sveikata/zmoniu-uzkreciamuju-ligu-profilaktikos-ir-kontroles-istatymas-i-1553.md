@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1996, Nr. 104-2363, i. k. 0961010ISTA00I-1553
+
 LIETUVOS RESPUBLIKOS ŽMONIŲ UŽKREČIAMŲJŲ LIGŲ PROFILAKTIKOS IR KONTROLĖS ĮSTATYMAS
 
 1996 m. rugsėjo 25 d. Nr. I-1553
@@ -128,7 +130,9 @@ UŽKREČIAMŲJŲ LIGŲ EPIDEMIOLOGINĖ PRIEŽIŪRA
 
 1) savivaldybėse: savivaldybės gydytojas – savivaldybės tarybai ir atitinkamam teritoriniam visuomenės sveikatos centrui;
 
-2) apskrityse: teritorinis visuomenės sveikatos centras – atitinkamos apskrities valdytojui ir Tarnybai;
+2) apskrityse: teritorinis visuomenės sveikatos centras – atitinkamos apskrities viršininkui ir Tarnybai;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 3) Krašto apsaugos ministerijos, Vidaus reikalų ministerijos medicinos tarnybos – Krašto apsaugos ministerijos ir Vidaus reikalų ministerijos vadovybei ir Tarnybai .
 
@@ -312,7 +316,9 @@ Ypatingųjų epideminių situacijų nustatymo pagrindus reglamentuoja šis įsta
 
 1) visoje Lietuvos teritorijoje ar keliose apskrityse – Vyriausybė sveikatos apsaugos ministro teikimu;
 
-2) vienos apskrities teritorijoje – Vyriausybė bendru apskrities valdytojo ir sveikatos apsaugos ministro teikimu.
+2) vienos apskrities teritorijoje – Vyriausybė bendru apskrities viršininko ir sveikatos apsaugos ministro teikimu.
+Straipsnio punkto pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 4. Teritorijų skelbimo užkrėstomis, jo atšaukimo, užkrečiamųjų ligų profilaktikos ir kontrolės priemonių šiose teritorijose taikymo tvarką nustato Vyriausybė.
 
@@ -326,11 +332,15 @@ Ypatingųjų epideminių situacijų nustatymo pagrindus reglamentuoja šis įsta
 
 1) visoje Lietuvos teritorijoje ar keliose apskrityse – Vyriausybė sveikatos apsaugos ministro teikimu;
 
-2) vienos apskrities teritorijoje – Vyriausybė bendru apskrities valdytojo ir sveikatos apsaugos ministro teikimu.
+2) vienos apskrities teritorijoje – Vyriausybė bendru apskrities viršininko ir sveikatos apsaugos ministro teikimu.
+Straipsnio punkto pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 3. Teritorijų karantino skelbimo ir šio skelbimo atšaukimo tvarką nustato Vyriausybė.
 
-4. Teritorijų karantino režimo priemonių įgyvendinimą turi organizuoti atitinkamų savivaldybių, kurių teritorijose skelbiamas karantinas, tarybos ir merai, apskričių, kurioms priskiriamos šios savivaldybės, valdytojai.
+4. Teritorijų karantino režimo priemonių įgyvendinimą turi organizuoti atitinkamų savivaldybių, kurių teritorijose skelbiamas karantinas, tarybos ir merai, apskričių, kurioms priskiriamos šios savivaldybės, viršininkai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 5. Teritorijų, kurioms yra taikomas karantino režimas, ribų apsaugą ir viešosios tvarkos palaikymą šiose teritorijose pagal kompetenciją organizuoja Vidaus reikalų ministerija ir Krašto apsaugos ministerija.
 
@@ -364,13 +374,18 @@ Pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolė
 
 23 straipsnis. Pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės strategijos įgyvendinimas
 
-Vyriausybės institucijos, apskričių valdytojai ir savivaldybių merai, vadovaudamiesi Vyriausybės patvirtintu pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės valstybinės strategijos priemonių planu, privalo pagal kompetenciją planuoti pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės organizacines, teisines ir ekonomines priemones bei užtikrinti jų įgyvendinimą. Šių priemonių rengimą ir įgyvendinimą koordinuoja Valstybinė sveikatos reikalų komisija prie Lietuvos Respublikos Vyriausybės.
+Vyriausybės institucijos, apskričių viršininkai ir savivaldybių merai, vadovaudamiesi Vyriausybės patvirtintu pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės valstybinės strategijos priemonių planu, privalo pagal kompetenciją planuoti pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės organizacines, teisines ir ekonomines priemones bei užtikrinti jų įgyvendinimą. Šių priemonių rengimą ir įgyvendinimą koordinuoja Valstybinė sveikatos reikalų komisija prie Lietuvos Respublikos Vyriausybės.
+
+Straipsnio pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 24 straipsnis. Pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės valstybinės, apskričių ir savivaldybių tikslinės programos
 
 1. Užkrečiamųjų ligų profilaktikos ir kontrolės valstybinių privalomųjų programų, kurias rengti ir įgyvendinti yra būtina norint apsaugoti Lietuvos Respublikos teritoriją ir gyventojus nuo pavojingų ir ypač pavojingų užkrečiamųjų ligų įvežimo ir išplitimo, sąrašas, jų rengimo bei įgyvendinimo terminai, rengėjai nustatomi užkrečiamųjų ligų profilaktikos ir kontrolės valstybinės strategijos priemonių plane.
 
-2. Apskričių valdytojai ir savivaldybių merai, vadovaudamiesi Vyriausybės patvirtintu užkrečiamųjų ligų profilaktikos ir kontrolės valstybinės strategijos priemonių planu bei atsižvelgdami į Lietuvos Respublikos teritorijos administracinių vienetų higieninę ir gyventojų sveikatos būklę, privalo pagal kompetenciją rengti apskričių ir savivaldybių tikslines pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės programas bei užtikrinti jų įgyvendinimą.
+2. Apskričių viršininkai ir savivaldybių merai, vadovaudamiesi Vyriausybės patvirtintu užkrečiamųjų ligų profilaktikos ir kontrolės valstybinės strategijos priemonių planu bei atsižvelgdami į Lietuvos Respublikos teritorijos administracinių vienetų higieninę ir gyventojų sveikatos būklę, privalo pagal kompetenciją rengti apskričių ir savivaldybių tikslines pavojingų ir ypač pavojingų užkrečiamųjų ligų profilaktikos ir kontrolės programas bei užtikrinti jų įgyvendinimą.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 ANTRASIS SKIRSNIS
 UŽKREČIAMŲJŲ LIGŲ PROFILAKTIKOS IR KONTROLĖS VALDYMO INSTITUCIJOS
@@ -379,7 +394,9 @@ UŽKREČIAMŲJŲ LIGŲ PROFILAKTIKOS IR KONTROLĖS VALDYMO INSTITUCIJOS
 
 1. Užkrečiamųjų ligų profilaktikos ir kontrolės valstybinį valdymą Lietuvos Respublikoje vykdo Vyriausybė, Sveikatos apsaugos ministerija, Tarnyba, Valstybinė veterinarijos tarnyba, kitos įstatymų įgaliotos valstybės institucijos.
 
-2. Užkrečiamųjų ligų profilaktikos ir kontrolės valdymą apskrityse šio ir kitų įstatymų bei teisės aktų nustatyta tvarka vykdo apskričių valdytojai.
+2. Užkrečiamųjų ligų profilaktikos ir kontrolės valdymą apskrityse šio ir kitų įstatymų bei teisės aktų nustatyta tvarka vykdo apskričių viršininkai.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 3. Užkrečiamųjų ligų profilaktikos ir kontrolės valdymą savivaldybėse šio ir kitų įstatymų bei teisės aktų nustatyta tvarka vykdo pagal kompetenciją savivaldybių merai ir savivaldybių gydytojai.
 
@@ -415,7 +432,7 @@ UŽKREČIAMŲJŲ LIGŲ PROFILAKTIKOS IR KONTROLĖS VALDYMO INSTITUCIJOS
 
 8) vykdo kitas šio ir kitų įstatymų nustatytas funkcijas užkrečiamųjų ligų profilaktikos ir kontrolės srityse.
 
-8. Apskrities valdytojas, įgyvendindamas savo teritorijoje užkrečiamųjų ligų profilaktikos ir kontrolės valstybės politikos programą:
+8. Apskrities viršininkas, įgyvendindamas savo teritorijoje užkrečiamųjų ligų profilaktikos ir kontrolės valstybės politikos programą:
 
 1) organizuoja užkrečiamųjų ligų profilaktikos ir kontrolės valstybinių privalomųjų ir tikslinių programų įgyvendinimą;
 
@@ -424,6 +441,9 @@ UŽKREČIAMŲJŲ LIGŲ PROFILAKTIKOS IR KONTROLĖS VALDYMO INSTITUCIJOS
 3) organizuoja kontrolę, kaip apskrities savivaldybių merai pagal šio ir kitų įstatymų nustatytą kompetenciją įgyvendina užkrečiamųjų ligų kontrolę ir profilaktiką;
 
 4) vykdo kitas šio ir kitų įstatymų nustatytas funkcijas užkrečiamųjų ligų profilaktikos ir kontrolės srityse.
+
+Straipsnio dalies pakeitimai:
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
 
 26 straipsnis. Valstybės nustatyta savivaldos institucijų kompetencija valdyti užkrečiamųjų ligų profilaktiką ir kontrolę
 
@@ -626,3 +646,10 @@ Lietuvos Respublikos vyriausiasis valstybinis gydytojas higienistas, jo pavaduot
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-332](../../pakeitimai/1997/VIII-332.md), 1997-06-26, Žin., 1997, Nr. 66-1603 (1997-07-11), i. k. 0971010ISTAVIII-332
+Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymo 5, 20, 21, 23, 24, 25 straipsnių pakeitimo įstatymas
