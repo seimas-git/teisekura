@@ -1,6 +1,6 @@
 LIETUVOS RESPUBLIKOS
 SMULKAUS IR VIDUTINIO VERSLO
-Į S T A T Y M A S
+ĮSTATYMAS
 
 1998 m. lapkričio 24 d. Nr. VIII-935
 Vilnius
@@ -85,5 +85,4 @@ Smulkaus ir vidutinio verslo subjektai gali naudotis šiomis paramos formomis:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
-______________
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
