@@ -169,11 +169,17 @@ NAUDOJIMO TVARKA
 
 4) kitiems asmenims nuo užpuolimo apginti, kai gresia pavojus jų sveikatai ar gyvybei, taip pat pagrobtiems ar paimtiems įkaitais asmenims išlaisvinti;
 
-5) sulaikant asmenį, įtariamą padarius nusikaltimą, jeigu jis priešinasi pavojingu žmogaus gyvybei ar sveikatai būdu;
+5) sulaikant asmenį, įtariamą padarius nusikalstamą veiką, jeigu jis priešinasi pavojingu žmogaus gyvybei ar sveikatai būdu;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
 
-6) sulaikant karį, darantį nusikaltimą, jeigu kitaip jo sulaikyti neįmanoma;
+6) sulaikant karį, darantį nusikalstamą veiką, jeigu kitaip jo sulaikyti neįmanoma;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
 
-7) sulaikant kitus asmenis, užkluptus darant sunkų nusikaltimą, jeigu kitaip jų sulaikyti neįmanoma;
+7) sulaikant kitus asmenis, užkluptus darant sunkų ar labai sunkų nusikaltimą, jeigu kitaip jų sulaikyti neįmanoma;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
 
 8) sulaikant suimtąjį, bandantį pabėgti ar pabėgusį iš karinio vieneto areštinės arba palydos (konvojaus) metu;
 
@@ -253,9 +259,13 @@ NAUDOJIMO TVARKA
 
 5) karo policijos saugomų objektų ar karinių teritorijų užpuolimui atremti;
 
-6) persekioti arba sulaikyti asmenis, užkluptus darant sunkų nusikaltimą, jeigu kitaip jų sulaikyti neįmanoma;
+6) persekioti arba sulaikyti asmenis, užkluptus darant sunkų ar labai sunkų nusikaltimą, jeigu kitaip jų sulaikyti neįmanoma;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
 
-7) persekioti arba sulaikyti įtariamą padarius nusikaltimą asmenį, jeigu šis asmuo, norėdamas išvengti sulaikymo, ketina panaudoti ar panaudoja šaunamąjį ginklą, taip pat kitokius daiktus arba įrankius bei veiksmus, pavojingus žmonių sveikatai ar gyvybei;
+7) persekioti arba sulaikyti įtariamą padarius nusikalstamą veiką asmenį, jeigu šis asmuo, norėdamas išvengti sulaikymo, ketina panaudoti ar panaudoja šaunamąjį ginklą, taip pat kitokius daiktus arba įrankius bei veiksmus, pavojingus žmonių sveikatai ar gyvybei;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
 
 8) sulaikant suimtąjį, bandantį pabėgti ar pabėgusį iš karinio vieneto areštinės arba palydos (konvojaus) metu;
 
@@ -297,7 +307,9 @@ NAUDOJIMO TVARKA
 
 2) sulaikant asmenį, pabėgusį iš sulaikymo vietos ar konvojavimo metu;
 
-3) sulaikant asmenį, padariusį nusikaltimą arba šiurkščiai pažeidžiantį viešąją tvarką ar tvarką karinėje teritorijoje;
+3) sulaikant asmenį, padariusį nusikalstamą veiką arba šiurkščiai pažeidžiantį viešąją tvarką ar tvarką karinėje teritorijoje;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
 
 4) ginant asmenį, save ar saugomą objektą nuo užpuolimo.
 
@@ -329,7 +341,9 @@ NAUDOJIMO TVARKA
 
 20 straipsnis. Kovinių ginklų ir specialiųjų priemonių naudojimo ribos
 
-1. Kiekvienas karys ar civilis krašto apsaugos sistemos pareigūnas bei tarnautojas, kuriems šio statuto nustatyta tvarka leista naudoti kovinius ginklus ir specialiąsias priemones, turi teisę savarankiškai naudoti kovinį ginklą ir specialiąsias priemones esant Baudžiamajame kodekse numatytoms būtinosios ginties, būtinojo reikalingumo sąlygoms ir sulaikant nusikaltimą padariusį asmenį.
+1. Kiekvienas karys ar civilis krašto apsaugos sistemos pareigūnas bei tarnautojas, kuriems šio statuto nustatyta tvarka leista naudoti kovinius ginklus ir specialiąsias priemones, turi teisę savarankiškai naudoti kovinį ginklą ir specialiąsias priemones esant Baudžiamajame kodekse numatytoms būtinosios ginties, būtinojo reikalingumo sąlygoms ir sulaikant nusikalstamą veiką padariusį asmenį.
+Straipsnio dalies pakeitimai:
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
 
 2. Karys ar civilis krašto apsaugos sistemos pareigūnas bei tarnautojas veikdamas savarankiškai, vykdydamas teisėtą įsakymą ar eidamas savo pareigas, esant šio statuto numatytiems atvejams, asmeniškai priima sprendimą šio statuto nustatyta tvarka naudoti kovinį ginklą ar specialiąsias priemones ir asmeniškai atsako už pasekmes.
 
@@ -608,3 +622,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-2000](../../pakeitimai/2000/VIII-2000.md), 2000-10-10, Žin., 2000, Nr. 92-2852 (2000-10-31), i. k. 1001010ISTAIII-2000
 Lietuvos Respublikos kovinių ginklų naudojimo krašto apsaugos sistemoje statuto 30 ir 31 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1424](../../pakeitimai/2003/IX-1424.md), 2003-04-03, Žin., 2003, Nr. 38-1669 (2003-04-24), i. k. 1031010ISTA0IX-1424
+Lietuvos Respublikos kovinių ginklų naudojimo krašto apsaugos sistemoje statuto 14, 17 ir 20 straipsnių pakeitimo įstatymas
