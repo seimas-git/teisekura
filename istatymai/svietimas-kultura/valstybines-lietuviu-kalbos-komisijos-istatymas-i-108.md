@@ -11,9 +11,17 @@ LIETUVOS RESPUBLIKOS VALSTYBINĖS LIETUVIŲ KALBOS KOMISIJOS STATUSO
 Straipsnio pakeitimai:
 [Nr. I-516](../../pakeitimai/1994/I-516.md), 1994-06-28, Žin., 1994, Nr. 51-952 (1994-07-08), i. k. 0941010ISTA000I-516
 
-4 straipsnis. Valstybinės lietuvių kalbos komisijos prie Lietuvos Respublikos Seimo etatų skaičių ir darbo užmokesčio dydį tvirtina Seimo Pirmininkas pagal Švietimo, mokslo ir kultūros bei Biudžeto ir finansų komitetų teikimą.
+4 straipsnis. Valstybinėje lietuvių kalbos komisijoje prie Lietuvos Respublikos Seimo veikia Kalbos inspekcija, kurios uždavinys – kontroliuoti Valstybinės kalbos įstatymo bei Valstybinės lietuvių kalbos komisijos nutarimų įgyvendinimą.
+Papildyta straipsniu:
+[Nr. I-746](../../pakeitimai/1995/I-746.md), 1995-01-12, Žin., 1995, Nr. 9-183 (1995-01-27), i. k. 0951010ISTA000I-746
 
-5 straipsnis. Pripažinti netekusiu galios Lietuvos Respublikos Aukščiausiosios Tarybos Prezidiumo 1990 m. birželio 20 d. nutarimą „Dėl Valstybinės lietuvių kalbos komisijos sudarymo“ (Žin., 1990, Nr. 19-496).
+5 straipsnis. Valstybinės lietuvių kalbos komisijos prie Lietuvos Respublikos Seimo ir šios komisijos Kalbos inspekcijos etatų skaičių ir darbo užmokesčio dydį tvirtina Seimo Pirmininkas pagal Švietimo, mokslo ir kultūros bei Biudžeto ir finansų komitetų teikimą.
+Straipsnio pakeitimai:
+[Nr. I-746](../../pakeitimai/1995/I-746.md), 1995-01-12, Žin., 1995, Nr. 9-183 (1995-01-27), i. k. 0951010ISTA000I-746
+
+6 straipsnis. Pripažinti netekusiu galios Lietuvos Respublikos Aukščiausiosios Tarybos Prezidiumo 1990 m. birželio 20 d. nutarimą „Dėl Valstybinės lietuvių kalbos komisijos sudarymo“ (Žin., 1990, Nr. 19-496).
+Straipsnio numeracijos pakeitimas:
+[Nr. I-746](../../pakeitimai/1995/I-746.md), 1995-01-12, Žin., 1995, Nr. 9-183 (1995-01-27), i. k. 0951010ISTA000I-746
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -28,3 +36,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-516](../../pakeitimai/1994/I-516.md), 1994-06-28, Žin., 1994, Nr. 51-952 (1994-07-08), i. k. 0941010ISTA000I-516
 Dėl Lietuvos Respublikos valstybinės lietuvių kalbos komisijos statuso įstatymo pakeitimo
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-746](../../pakeitimai/1995/I-746.md), 1995-01-12, Žin., 1995, Nr. 9-183 (1995-01-27), i. k. 0951010ISTA000I-746
+Dėl Lietuvos Respublikos valstybinės lietuvių kalbos komisijos statuso įstatymo papildymo ir pakeitimo
