@@ -16,7 +16,7 @@ LIETUVIŲ TAUTA
 – siekdama atviros, teisingos, darnios pilietinės visuomenės ir teisinės valstybės,
 atgimusios Lietuvos valstybės piliečių valia priima ir skelbia šią
 
-KONSTITUCIJĄ
+KONSTITUCIJA
 
 I SKIRSNIS
 LIETUVOS VALSTYBĖ
@@ -717,7 +717,9 @@ Respublikos Prezidentas:
 
 10) nustatyta tvarka skiria ir atleidžia įstatymų numatytus valstybės pareigūnus;
 
-11) teikia Seimui Aukščiausiojo Teismo teisėjų kandidatūras, o paskyrus visus Aukščiausiojo Teismo teisėjus, iš jų teikia Seimui skirti Aukščiausiojo Teismo pirmininką; skiria Apeliacinio teismo teisėjus, o iš jų – Apeliacinio teismo pirmininką, jeigu jų kandidatūroms pritaria Seimas; skiria apygardų ir apylinkių teismų teisėjus ir pirmininkus, keičia jų darbo vietas; įstatymo numatytais atvejais teikia Seimui atleisti teisėjus;
+11) teikia Seimui Aukščiausiojo Teismo teisėjų kandidatūras, o paskyrus visus Aukščiausiojo Teismo teisėjus, iš jų teikia Seimui skirti Aukščiausiojo Teismo pirmininką; skiria Apeliacinio teismo teisėjus, o iš jų – Apeliacinio teismo pirmininką, jeigu jų kandidatūroms pritaria Seimas; skiria apygardų ir apylinkių teismų teisėjus ir pirmininkus, keičia jų darbo vietas; įstatymo numatytais atvejais teikia Seimui atleisti teisėjus; Seimo pritarimu skiria ir atleidžia Lietuvos Respublikos generalinį prokurorą;
+Straipsnio punkto pakeitimai:
+[Nr. IX-1378](../pakeitimai/2003/IX-1378.md), 2003-03-20, Žin., 2003, Nr. 32-1315 (2003-04-02), i. k. 1031010ISTA0IX-1378
 
 12) teikia Seimui trijų Konstitucinio Teismo teisėjų kandidatūras, o paskyrus visus Konstitucinio Teismo teisėjus, iš jų teikia Seimui skirti Konstitucinio Teismo pirmininko kandidatūrą;
 
@@ -1056,11 +1058,20 @@ Asmenims, nemokantiems lietuvių kalbos, garantuojama teisė dalyvauti tardymo i
 
 118 straipsnis
 
-Valstybinį kaltinimą baudžiamosiose bylose palaiko, baudžiamąjį persekiojimą vykdo ir kvotos organų veiklą kontroliuoja prokurorai.
+Ikiteisminį tyrimą organizuoja ir jam vadovauja, valstybinį kaltinimą baudžiamosiose bylose palaiko prokuroras.
 
-Parengtinį tardymą atlieka tardytojai.
+Prokuroras įstatymo nustatytais atvejais gina asmens, visuomenės ir valstybės teises bei teisėtus interesus.
 
-Prokurorų ir tardytojų skyrimo tvarką ir jų statusą nustato įstatymas.
+Prokuroras, vykdydamas savo funkcijas, yra nepriklausomas ir klauso tik įstatymo.
+
+Lietuvos Respublikos prokuratūra yra Generalinė prokuratūra ir teritorinės prokuratūros.
+
+Generalinį prokurorą skiria ir atleidžia Respublikos Prezidentas Seimo pritarimu.
+
+Prokurorų skyrimo ir atleidimo tvarką, jų statusą nustato įstatymas.
+
+Straipsnio pakeitimai:
+[Nr. IX-1379](../pakeitimai/2003/IX-1378.md), 2003-03-20, Žin., 2003, Nr. 32-1316 (2003-04-02), i. k. 1031010ISTA0IX-1379
 
 X SKIRSNIS
 VIETOS SAVIVALDA IR VALDYMAS
@@ -1341,3 +1352,13 @@ Lietuvos Respublikos Konstitucijos 119 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1305](../pakeitimai/2003/IX-1305.md), 2003-01-23, Žin., 2003, Nr. 14-540 (2003-02-07), i. k. 1031010ISTA0IX-1305
 Lietuvos Respublikos Konstitucijos 47 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1378](../pakeitimai/2003/IX-1378.md), 2003-03-20, Žin., 2003, Nr. 32-1315 (2003-04-02), i. k. 1031010ISTA0IX-1378
+Lietuvos Respublikos Konstitucijos 84 straipsnio papildymo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1379](../pakeitimai/2003/IX-1378.md), 2003-03-20, Žin., 2003, Nr. 32-1316 (2003-04-02), i. k. 1031010ISTA0IX-1379
+Lietuvos Respublikos Konstitucijos 118 straipsnio pakeitimo įstatymas
