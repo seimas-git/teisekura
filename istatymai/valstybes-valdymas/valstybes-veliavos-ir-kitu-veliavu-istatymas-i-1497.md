@@ -24,8 +24,10 @@ Vėliava ir jos atvaizdas visada turi atitikti Lietuvos valstybės vėliavos spa
 
 Lietuvos valstybės vėliava iškeliama:
 
-1) prie Lietuvos Respublikos Seimo, Lietuvos Respublikos Vyriausybės, apskričių valdytojų administracijos, savivaldybių tarybų pastatų, taip pat ant Gedimino pilies bokšto Vilniuje – nuolat.
+1) prie Lietuvos Respublikos Seimo, Lietuvos Respublikos Vyriausybės, Lietuvos Respublikos krašto apsaugos ministerijos ir savarankiškų karinių dalinių teritorijose, apskričių valdytojų administracijos, savivaldybių tarybų pastatų, taip pat ant Gedimino pilies bokšto Vilniuje – nuolat.
 Prie Lietuvos Respublikos valdžios įstaigų nuolat iškeliama tik Lietuvos valstybės vėliava. Naudoti kitų valstybių vėliavas prie Lietuvos Respublikos valdžios įstaigų, taip pat jų pastatų viduje neleidžiama, išskyrus šio įstatymo 5 straipsnyje nurodytus atvejus;
+Straipsnio punkto pakeitimai:
+[Nr. VIII-208](../../pakeitimai/1997/VIII-208.md), 1997-04-29, Žin., 1997, Nr. 41-991 (1997-05-14), i. k. 0971010ISTAVIII-208
 
 2) prie valstybinės valdžios ar valdymo organų, įmonių, įstaigų ir organizacijų pastatų, gyvenamųjų namų – Vasario 16-ąją, o kitomis dienomis – Lietuvos Respublikos Vyriausybei nutarus;
 
@@ -43,7 +45,9 @@ Prie Lietuvos Respublikos valdžios įstaigų nuolat iškeliama tik Lietuvos val
 
 9) sporto arenose – per Lietuvos Respublikos čempionatus ir pirmenybes, tarptautines sporto varžybas, kuriose dalyvauja nacionalinės rinktinės, ir per tarptautinių varžybų nugalėtojų, atstovaujančių Lietuvos Respublikos sporto rinktinėms, apdovanojimo ceremonijas;
 
-10) krašto apsaugos daliniuose – vadovaujantis krašto apsaugos tarnybos statutais.
+10) prie Lietuvos Respublikos krašto apsaugos ministerijos pastatų ir savarankiškų karinių dalinių teritorijose - krašto apsaugos ministro nustatyta tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. VIII-208](../../pakeitimai/1997/VIII-208.md), 1997-04-29, Žin., 1997, Nr. 41-991 (1997-05-14), i. k. 0971010ISTAVIII-208
 
 Straipsnio pakeitimai:
 [Nr. I-1229](../../pakeitimai/1996/I-1229.md), 1996-03-14, Žin., 1996, Nr. 33-806 (1996-04-12), i. k. 0961010ISTA00I-1229
@@ -144,3 +148,8 @@ Dėl Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybinės vėliavos" pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1229](../../pakeitimai/1996/I-1229.md), 1996-03-14, Žin., 1996, Nr. 33-806 (1996-04-12), i. k. 0961010ISTA00I-1229
 Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3 straipsnio pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-208](../../pakeitimai/1997/VIII-208.md), 1997-04-29, Žin., 1997, Nr. 41-991 (1997-05-14), i. k. 0971010ISTAVIII-208
+Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3 straipsnio papildymo ir pakeitimo įstatymas
