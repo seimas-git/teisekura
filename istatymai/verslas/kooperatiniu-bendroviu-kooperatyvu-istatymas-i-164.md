@@ -1,5 +1,4 @@
-LIETUVOS RESPUBLIKOS
-KOOPERACIJOS ĮSTATYMAS
+LIETUVOS RESPUBLIKOS  KOOPERACIJOS  ĮSTATYMAS
 
 1993 m. birželio 1 d. Nr. I-164
 Vilnius
@@ -346,7 +345,8 @@ Likvidatoriai yra solidariai atsakingi kooperatinei bendrovei ir tretiesiems asm
 Likviduotos kooperatinės bendrovės dokumentai saugomi Lietuvos Respublikos Vyriausybės nustatyta tvarka. Buvę kooperatinės bendrovės nariai ir jų įpėdiniai turi teisę susipažinti su saugomais dokumentais ir gauti jų nuorašus.
 
 VI SKIRSNIS.
-KOOPERATINIŲ BENDROVIŲ SĄJUNGOS (ASOCIACIJOS)
+KOOPERATINIŲ BENDROVIŲ SĄJUNGOS
+(ASOCIACIJOS)
 
 21 straipsnis. Sąjungų (asociacijų) steigimas ir veikla
 
@@ -367,4 +367,4 @@ BAIGIAMOJI DALIS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
