@@ -1,12 +1,12 @@
-Redaguota: 1995 04 26
+Redaguota: 1996 01 05
 
-Redaguota: 1995 04
-26
+Redaguota: 1996 01
+05
 g
 Pakeitimai:
 
-        1.
-Parlamentas, Įstatymas
+     1. Parlamentas,
+Įstatymas
         Nr. 1-642,
 priimtas 90.10.05,
       Žin., 1990,
@@ -16,8 +16,8 @@ RESPUBLIKOS  JURIDINIŲ ASMENŲ
       PELNO
 MOKESČIO  ĮSTATYMO PAPILDYMO
 
-        2.
-Parlamentas, Įstatymas
+     2. Parlamentas,
+Įstatymas
         Nr. 1-1397,
 priimtas 91.05.30,
       Žin., 1991,
@@ -27,8 +27,8 @@ RESPUBLIKOS  JURIDINIŲ ASMENŲ
       PELNO MOKESČIO
 ĮSTATYMO 7 STRAIPSNIO PAKEITIMO
 
-        3.
-Parlamentas, Įstatymas
+     3. Parlamentas,
+Įstatymas
         Nr. 1-1516,
 priimtas 91.06.27,
       Žin., 1991,
@@ -39,8 +39,8 @@ RESPUBLIKOS  JURIDINIŲ ASMENŲ
 ĮSTATYMO 5, 6 IR 8 STRAIPSNIŲ
       PAPILDYMO
 
-        4.
-Parlamentas, Įstatymas
+     4. Parlamentas,
+Įstatymas
         Nr. 1-2275,
 priimtas 92.02.06,
       Žin., 1992,
@@ -51,8 +51,8 @@ RESPUBLIKOS  JURIDINIŲ ASMENŲ
 ĮSTATYMO 3,5,6 IR 7 STRAIPSNIŲ
       PAKEITIMO
 
-        5.
-Parlamentas, Įstatymas
+     5. Parlamentas,
+Įstatymas
         Nr. 1-152,
 priimtas 93.05.11,
       Žin., 1993,
@@ -62,7 +62,7 @@ RESPUBLIKOS  JURIDINIŲ ASMENŲ
       PELNO
 MOKESČIO  ĮSTATYMO PAKEITIMO IR PAPILDYMO
 
-        6. Parlamentas,
+     6. Parlamentas,
 Įstatymas
         Nr. 1-212,
 priimtas 93.07.13,
@@ -73,8 +73,8 @@ RESPUBLIKOS  JURIDINIŲ ASMENŲ
       PELNO
 MOKESČIO  ĮSTATYMO PAPILDYMO IR PAKEITIMO
 
-        7.
-Parlamentas, Įstatymas
+     7. Parlamentas,
+Įstatymas
         Nr.1-326,
 priimtas 93.12.09.;
       Žin., 1993,
@@ -84,8 +84,8 @@ RESPUBLKOS JURIDINIŲ ASMENŲ
       PELNO MOKESČIO
 ĮSTATYMO 12 STRAIPSNIO PAPILDYMO
 
-        8.
-Parlamentas, Įstatymas
+     8. Parlamentas,
+Įstatymas
         Nr.1-395,
 priimtas 94.02.17.;
       Žin., 1994,
@@ -95,8 +95,8 @@ RESPUBLIKOS JURIDINIŲ ASMENŲ
       PELNO MOKESČIO
 ĮSTATYMO PAKEITIMO IR PAPILDYMO
 
-        9.
-Parlamentas, Įstatymas
+     9. Parlamentas,
+Įstatymas
         Nr. 1-539,
 priimtas 94.07.12.;
       Žin., 1994,
@@ -106,7 +106,8 @@ RESPUBLIKOS JURIDINIŲ ASMENŲ
       PELNO
 MOKESČIO ĮSTATYMO PAPILDYMO
 
-10.Parlamentas, Įstatymas
+    10. Parlamentas,
+Įstatymas
         Nr. 1-705,
 priimtas 94.12.15.;
       Žin., 1994,
@@ -116,7 +117,7 @@ RESPUBLIKOS JURIDINIŲ ASMENŲ
       PELNO MOKESČIO
 ĮSTATYMO 8 STRAIPSNIO PAKEITIMO
 
-        11.Lietuvos
+    11. Lietuvos
 Respublikos 1995 04 11,
       įstatymas Nr.
 1-848,
@@ -127,6 +128,16 @@ RESPUBLIKOS JURIDINIŲ ASMENŲ
       PELNO MOKESČIO
 ĮSTATYMO PAKEITIMO IR PAPILDYMO
 
+    12. Lietuvos
+Respublikos 1995 12 28
+        Įstatymas
+Nr.1-1159
+        Žin., 1996,
+Nr.1-3
+        DĖL LIETUVOS
+RESPUBLIKOS
+        MOKESČIŲ
+ĮSTATYMŲ PAPILDYMO
 *** Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
@@ -219,8 +230,8 @@ nurodytus gamybos ir
 cirkuliacijos kaštus, tenkančius realizuotai
 produkcijai,
 darbams ir  paslaugoms, apskaičiuojamas pelnas.
-     Iš pelno atskaičius
-6 straipsnyje  nurodytas
+     Iš pelno
+atskaičius 6 straipsnyje  nurodytas
 neapmokestinamąsias
 sumas, nustatomas apmokestinamasis pelnas.
      Juridinių
@@ -313,8 +324,8 @@ straipsnyje
 nustatyta tvarka apskaičiuoto pelno 2 kartus atimamos
 faktiškai padarytos
 ir  juridinę  galią  turinčiais  dokumentais
-patvirtintos  išlaidos,
-skirtos  labdarai  ir  paramai,  bet  ne
+patvirtintos
+išlaidos,  skirtos  labdarai  ir  paramai,  bet  ne
 daugiau kaip  40
 procentų  apmokestinamojo pelno.  Lėšos, skirtos
 labdarai ir
@@ -401,12 +412,12 @@ pakeitimai:
 1994.12.15.; Žin., 1994, Nr.100-1999.
 
      9 straipsnis.
-Įmonės,  kurių   realizavimo  pajamos  už  pačių  pagamintą
-produkciją sudaro
-daugiau kaip  50% visų gautų pajamų ir kuriose
-dirba riboto
-darbingumo dirbantieji,  mažina apskaičiuotą  pelno
-mokestį tokia
+Įmonės, kurių  realizavimo  pajamos  už  pačių
+pagamintą
+produkciją sudaro  daugiau kaip  50% visų gautų pajamų
+ir kuriose dirba
+riboto darbingumo dirbantieji, mažina apskaičiuotą
+pelno mokestį tokia
 tvarka:
       Riboto
 darbingumo  dirbančiųjų Apskaičiuoto  pelno  mokesčio
@@ -457,6 +468,20 @@ mokėtojas   pagal Lietuvos  Respublikos įstatymus turi
 teisę   į  kelias
 mokesčio  lengvatas,  teikiama  tik didžiausia
 lengvata.
+     Lietuvos
+Respublikos įstatymai gali numatyti atvejus, kuriems
+esant mokesčių
+mokėtojai gali būti atleisti nuo nesumokėtų mokesčių,
+taip pat dėl to
+priskaičiuotų baudų ir delspinigių mokėjimo.
+
+     Pakeitimai:
+  1. Lietuvos
+Respublikos 1995 12 28
+     Įstatymas
+Nr.1-1159
+     Žin., 1996,
+Nr.1-3
 
              V.
 Mokesčio apskaičiavimas ir mokėjimas
@@ -474,8 +499,8 @@ mokesčio dalį,
 priklausančią sumokėti į savivaldybės  biudžetą,
 paskirsto tarp
 savivaldybių proporcingai jų teritorijose esančių
-nesavarankiškų  struktūrinių
-padalinių   dirbančiųjų   skaičiui
+nesavarankiškų
+struktūrinių   padalinių   dirbančiųjų   skaičiui
 atitinkamo periodo
 pabaigoje.
 
@@ -523,18 +548,19 @@ mokėjimams  taikomas praėjusiais  metais     naudotas
 išėmimo
 koeficientas.
 
-     Straipsnio  pakeitimai:
+     Straipsnio
+pakeitimai:
 1. 1-326;
 1993.12.09; Žin., 1993, Nr.70-1306;
-2. 1-395;
-1994.02.17; Žin., 1994, Nr.15-251;
+2. 1-395; 1994.02.17;
+Žin., 1994, Nr.15-251;
 
      13 straipsnis.
 Mokėtojai, kurie didelę dalį pajamų gauna ne
 per bankus,
 avansinius mokėjimus moka suderinta  su valstybinėmis
-mokesčių inspekcijomis
-tvarka.
+mokesčių
+inspekcijomis tvarka.
 
           Straipsnio
 pakeitimai:
@@ -561,8 +587,8 @@ sumokėta mažiau
 negu priklauso,  mokėtojas  per    10  dienų  po
 mokesčio
 apskaičiavimui  pateikti  nustatyto    termino  privalo
-papildomai apskaičiuotą
-sumą  sumokėti  į  Lietuvos  Respublikos
+papildomai
+apskaičiuotą  sumą  sumokėti  į  Lietuvos  Respublikos
 biudžetinės
 sandaros    įstatymo    numatytą    biudžetą,    o
 permokamokėtojo
@@ -575,8 +601,8 @@ Atsakomybė už teisingą pelno mokesčio
 
 apskaičiavimą ir sumokėjimą
 
-     15
-straipsnis.Mokėtojas  atsako už  tai, kad  pelno mokestis
+     15 straipsnis.Mokėtojas
+atsako už  tai, kad  pelno mokestis
 būtų teisingai
 apskaičiuotas.
      Jeigu
@@ -626,8 +652,8 @@ biudžetą
 terminą.     Atidėjimo    laikotarpiu    delspinigiai
 neskaičiuojami.
 Jeigu   mokėtojas   iki   delspinigių   mokėjimo
-atidėjimo paskutinės
- dienos nesumoka  priskaičiuotų delspinigių,
+atidėjimo
+paskutinės  dienos nesumoka  priskaičiuotų delspinigių,
 tai delspinigiai
 priskaičiuojami ir  sumokami į  biudžetą ir  už
 visą atidėjimo
@@ -648,8 +674,8 @@ pakeitimai:
       1-395;
 1994.02.17.; Žin., 1994, Nr.15-251;
 
-     17
-straipsnis.  Mokėtojo  pareigūnai,  pateikę  neteisingas
+     17  straipsnis.
+Mokėtojo  pareigūnai,  pateikę  neteisingas
 žinias,  dėl
 kurių  mokestis  buvo  neteisingai  apskaičiuotas,
 traukiami
@@ -679,8 +705,8 @@ Nr.34-813
 Kai  Lietuvos  Respublikos  juridinis  asmuo
 gauna pelną,
 apmokestinamą užsienyje, ir nėra sutarties dvigubam
-apmokestinimui išvengti,
-Lietuvos Respublikos  Vyriausybės  arba
+apmokestinimui
+išvengti,  Lietuvos Respublikos  Vyriausybės  arba
 jos pavedimu
 Finansų ministerijos  nustatyta  tvarka  galima  iš
 tokio juridinio
