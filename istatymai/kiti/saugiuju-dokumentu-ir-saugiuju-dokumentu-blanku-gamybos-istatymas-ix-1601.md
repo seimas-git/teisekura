@@ -246,7 +246,9 @@ Straipsnio pakeitimai:
 
 1. Tarnyba ne vėliau kaip per du mėnesius nuo projektavimo paraiškos gavimo dienos parengia vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų eskizo projektą.
 
-2. Tarnyba, rengdama vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų eskizą, jį derina su Lietuvos heraldikos komisija (jeigu vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų projekte (toliau – projektas) naudojama Lietuvos Respublikos heraldika), Valstybine paminklosaugos komisija (jei projekte naudojami architektūros paminklų atvaizdai), Kultūros ministerija (jei projekte naudojami kultūros (muzikos, dailės, kitų menų) motyvai, veikėjai ar asmenybės) ar su kitomis institucijomis, jeigu pagal galiojančius teisės aktus toks derinimas numatytas. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų eskizai tvirtinami išleidžiančios įstaigos ir Tarnybos vadovų parašais ir antspaudais, nurodoma eskizo tvirtinimo data.
+2. Tarnyba, rengdama vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų eskizą, jį derina su Lietuvos heraldikos komisija (jeigu vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų projekte (toliau – projektas) naudojama Lietuvos Respublikos heraldika), Valstybine kultūros paveldo komisija (jei projekte naudojami architektūros paminklų atvaizdai), Kultūros ministerija (jei projekte naudojami kultūros (muzikos, dailės, kitų menų) motyvai, veikėjai ar asmenybės) ar su kitomis institucijomis, jeigu pagal galiojančius teisės aktus toks derinimas numatytas. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų eskizai tvirtinami išleidžiančios įstaigos ir Tarnybos vadovų parašais ir antspaudais, nurodoma eskizo tvirtinimo data.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2568](../../pakeitimai/2004/IX-2568.md), 2004-11-11, Žin., 2004, Nr. 171-6316 (2004-11-26), i. k. 1041010ISTA0IX-2568
 
 3. Jei išleidžianti įstaiga nesutinka su vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų eskizo projektu, ji teikia Tarnybai motyvuotas pastabas. Tokiu atveju Tarnyba per dešimt darbo dienų nuo pastabų gavimo turi pateikti išleidžiančiai įstaigai naują vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų eskizo projektą.
 
@@ -386,3 +388,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2348](../../pakeitimai/2004/IX-2348.md), 2004-07-13, Žin., 2004, Nr. 118-4394 (2004-07-31), i. k. 1041010ISTA0IX-2348
 Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų gamybos įstatymo 1, 2, 3, 6, 10, 12, 18 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2568](../../pakeitimai/2004/IX-2568.md), 2004-11-11, Žin., 2004, Nr. 171-6316 (2004-11-26), i. k. 1041010ISTA0IX-2568
+Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų gamybos įstatymo 11 straipsnio pakeitimo įstatymas
