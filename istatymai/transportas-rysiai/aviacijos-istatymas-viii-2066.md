@@ -96,6 +96,10 @@ Straipsnio dalies pakeitimai:
 
 4. Jeigu Lietuvos Respublikos tarptautinėse sutartyse nustatyti kitokie reikalavimai nei tie, kuriuos numato aviacijos santykius reglamentuojantys Lietuvos Respublikos teisės aktai, taikomi tarptautinių sutarčių reikalavimai.
 
+5. Šis įstatymas netaikomas bemotoriams orlaiviams, kurių minimalus greitis ne mažesnis kaip 45 kilometrai per valandą, maksimali pakilimo masė neviršija 170 kilogramų, kai šie orlaiviai naudojami vaikų aviaciniam švietimui ir mokymui.
+Papildyta straipsnio dalimi:
+[Nr. IX-2399](../../pakeitimai/2004/IX-2399.md), 2004-07-15, Žin., 2004, Nr. 120-4438 (2004-08-03), i. k. 1041010ISTA0IX-2399
+
 4 straipsnis. Kiti civilinės aviacijos teisės aktai
 
 Civilinę aviaciją reglamentuojantys Lietuvos Respublikos teisės aktai turi atitikti Tarptautinės civilinės aviacijos konvencijos (toliau – Čikagos konvencija) reikalavimus ir, kiek tai priimtina Lietuvos Respublikai, šios konvencijos prieduose pateiktus standartus, rekomenduojamą praktiką bei procedūras, taip pat atitinkamus Europos Sąjungos bei Jungtinės aviacijos institucijos reikalavimus.
@@ -739,3 +743,8 @@ Lietuvos Respublikos aviacijos įstatymo 56 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2197](../../pakeitimai/2004/IX-2197.md), 2004-04-29, Žin., 2004, Nr. 73-2531 (2004-04-30), i. k. 1041010ISTA0IX-2197
 Lietuvos Respublikos aviacijos įstatymo 56 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2399](../../pakeitimai/2004/IX-2399.md), 2004-07-15, Žin., 2004, Nr. 120-4438 (2004-08-03), i. k. 1041010ISTA0IX-2399
+Lietuvos Respublikos aviacijos įstatymo 3 straipsnio papildymo įstatymas
