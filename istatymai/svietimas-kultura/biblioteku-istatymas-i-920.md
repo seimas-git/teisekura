@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1995, Nr. 51-1245, i. k. 0951010ISTA000I-920
+
 LIETUVOS RESPUBLIKOS
 BIBLIOTEKŲ
 Į S T A T Y M A S
@@ -168,9 +170,13 @@ Visos bibliotekos registruojamos Kultūros įstaigų registro nuostatų, patvirt
 
 Bibliotekos turtą gali sudaryti pastatai, patalpos, kitos pagrindinės priemonės, spaudinių ir kitų dokumentų fondas, finansiniai ištekliai ir kitas su bibliotekos veikla susijęs turtas. Valstybinės bibliotekos joms priskirtą valstybės turtą valdo, juo naudojasi neatlygintinai ir privalo jį tausoti bei saugoti.
 
-Apskričių bibliotekų nuomojami ar kitaip naudojami pastatai ir patalpos yra šių bibliotekų balansuose.
+Valstybinių bibliotekų, jų skyrių ir filialų patalpos yra valdomos ir naudojamos patikėjimo teise
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1681](../../pakeitimai/2000/VIII-1681.md), 2000-05-16, Žin., 2000, Nr. 43-1223 (2000-05-26), i. k. 1001010ISTAIII-1681
 
-Pastatai ir patalpos, kuriose yra valstybinės bibliotekos, bei šių bibliotekų turtas neprivatizuojami.
+Pastatai ir patalpos, kuriose yra valstybinės bibliotekos, bei šių bibliotekų turtas neprivatizuojami, neparduodami, neperduodami, taip pat neįkeičiami.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1681](../../pakeitimai/2000/VIII-1681.md), 2000-05-16, Žin., 2000, Nr. 43-1223 (2000-05-26), i. k. 1001010ISTAIII-1681
 
 Bibliotekos steigėjas privalo rūpintis, kad biblioteka turėtų reikiamų lėšų, bibliotekininkystės specialistų, veiklai tinkamas patalpas ir bibliotekų įrangą.
 
@@ -349,3 +355,10 @@ Lietuvos Respublikos bibliotekos turi teisę užmegzti tiesioginius ryšius su k
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1681](../../pakeitimai/2000/VIII-1681.md), 2000-05-16, Žin., 2000, Nr. 43-1223 (2000-05-26), i. k. 1001010ISTAIII-1681
+Lietuvos Respublikos bibliotekų įstatymo 16 straipsnio pakeitimo ir papildymo įstatymas
