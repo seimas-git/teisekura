@@ -271,7 +271,9 @@ BENDRIJOS VEIKLOS NUTRAUKIMAS
 
 1. Bendrijos likvidavimo tvarką reglamentuoja šis ir kiti Lietuvos Respublikos įstatymai bei bendrosios jungtinės veiklos sutartis.
 
-2. Jeigu bendrija likviduojama pasibaigus bendrosios jungtinės veiklos sutarties terminui arba nariams nutarus nutraukti veiklą, tai jie turi teisę patys paskirti likvidatorius iš tikrųjų narių. Kitais likvidavimo atvejais likvidatorius skiria teismas.
+2. Jeigu bendrija likviduojama pasibaigus bendrosios jungtinės veiklos sutarties terminui arba nariams nutarus nutraukti veiklą, tai jie turi teisę patys paskirti likvidatorius iš tikrųjų narių. Kitais likvidavimo atvejais likvidatorius skiria teismas arba kreditorių susirinkimas.
+Straipsnio dalies pakeitimai:
+[Nr. I-257](../../pakeitimai/1993/I-257.md), 1993-09-28, Žin., 1993, Nr. 52-998 (1993-10-13), i. k. 0931010ISTA000I-257
 
 3. Paskyrus likvidatorius, bendrija įgyja likviduojamosios įmonės statusą. Bendrijos atstovai netenka savo įgaliojimų, jų funkcijas perima likvidatoriai.
 
@@ -293,7 +295,13 @@ BENDRIJOS VEIKLOS NUTRAUKIMAS
 
 5. Bendrijos tikrieji nariai kartu su likvidatoriais surašo bendrijos likvidavimo aktą ir jį įregistruoja.
 
-6. Likviduotos bendrijos dokumentai perduodami saugoti savivaldybei ir saugomi joje 10 metų. Buvę bendrijos nariai ir jų įpėdiniai turi teisę susipažinti su saugomais dokumentais ir gauti jų nuorašus.
+6. Likviduojant bankrutavusią bendriją, jos turtas dalijamas Lietuvos Respublikos įmonių bankroto įstatymo nustatyta tvarka.
+Papildyta punktu:
+[Nr. I-257](../../pakeitimai/1993/I-257.md), 1993-09-28, Žin., 1993, Nr. 52-998 (1993-10-13), i. k. 0931010ISTA000I-257
+
+7. Likviduotos bendrijos dokumentai perduodami saugoti savivaldybei ir saugomi joje 10 metų. Buvę bendrijos nariai ir jų įpėdiniai turi teisę susipažinti su saugomais dokumentais ir gauti jų nuorašus.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. I-257](../../pakeitimai/1993/I-257.md), 1993-09-28, Žin., 1993, Nr. 52-998 (1993-10-13), i. k. 0931010ISTA000I-257
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                          V. LANDSBERGIS
@@ -312,3 +320,8 @@ Dėl Lietuvos Respublikos ūkinių bendrijų įstatymo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-249](../../pakeitimai/1993/I-249.md), 1993-09-21, Žin., 1993, Nr. 49-964 (1993-09-29), i. k. 0931010ISTA000I-249
 Dėl Lietuvos Respublikos ūkinių bendrijų įstatymo pakeitimo
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-257](../../pakeitimai/1993/I-257.md), 1993-09-28, Žin., 1993, Nr. 52-998 (1993-10-13), i. k. 0931010ISTA000I-257
+Dėl Lietuvos Respublikos ūkinių bendrijų įstatymo papildymo
