@@ -62,6 +62,10 @@ Bankroto neteisminę procedūrą vykdo kreditorių susirinkimas. Šis susirinkim
 Straipsnio dalies pakeitimai:
 [Nr. I-466](../../pakeitimai/1994/I-466.md), 1994-05-19, Žin., 1994, Nr. 43-774 (1994-06-08), i. k. 0941010ISTA000I-466
 
+Bankroto neteisminės procedūros taikymo įmonėje atveju kyla šio įstatymo 6 straipsnio septintojoje dalyje numatytos pasekmės.
+Papildyta straipsnio dalimi:
+[Nr. I-1147](../../pakeitimai/1995/I-1147.md), 1995-12-20, Žin., 1995, Nr. 107-2396 (1995-12-30), i. k. 0951010ISTA00I-1147
+
 5 straipsnis. Tyčinis bankrotas
 
 Tyčinis bankrotas – teismo sprendimu nustatyta įmonės veika, kuria siekiama išvengti visiško ar dalinio atsiskaitymo su kreditoriais.
@@ -429,3 +433,8 @@ Dėl Lietuvos Respublikos įmonių bankroto įstatymo 29 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1136](../../pakeitimai/1995/I-1136.md), 1995-12-19, Žin., 1995, Nr. 106-2352 (1995-12-29), i. k. 0951010ISTA00I-1136
 Dėl Lietuvos Respublikos įmonių bankroto įstatymo 29 straipsnio pakeitimo
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1147](../../pakeitimai/1995/I-1147.md), 1995-12-20, Žin., 1995, Nr. 107-2396 (1995-12-30), i. k. 0951010ISTA00I-1147
+Dėl Lietuvos Respublikos įmonių bankroto įstatymo 4 straipsnio papildymo
