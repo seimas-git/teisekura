@@ -158,11 +158,9 @@ Kitos mokesčių lengvatos taikomos remiantis Lietuvos Respublikos įstatymais.
 Straipsnio pakeitimai:
 [Nr. I-1481](../../pakeitimai/1996/I-1481.md), 1996-07-11, Žin., 1996, Nr. 71-1714 (1996-07-26), i. k. 0961010ISTA00I-1481
 
-14 straipsnis. Muitų lengvatos
-
-Užsienio investuotojų įnašai į formuojamą arba didinamą įmonės įstatinį (nuosavą) kapitalą naudojami kaip ilgalaikis turtas, įvežami be muito mokesčių.
-
-Jeigu įmonė likviduojama steigėjo, akcininkų arba pajininkų sprendimu, užsienio investuotojams priklausantis turtas arba jo dalis, atitinkanti užsienio kapitalo investicijos dydį, išvežama be muito mokesčių.
+14 straipsnis. Neteko galios nuo 1998-07-01
+Straipsnio naikinimas:
+[Nr. VIII-628](../../pakeitimai/1998/VIII-628.md), 1998-02-17, Žin. 1998, Nr. 25-631 (1998-03-13), i. k. 0981010ISTAVIII-628
 
 15 straipsnis. Nuosavybės teisės į teisėtai gauta pelną, pajamas arba dividendus įgijimas
 
@@ -220,3 +218,8 @@ Lietuvos Respublikos užsienio kapitalo investicijų Lietuvos Respublikoje įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-1481](../../pakeitimai/1996/I-1481.md), 1996-07-11, Žin., 1996, Nr. 71-1714 (1996-07-26), i. k. 0961010ISTA00I-1481
 Lietuvos Respublikos užsienio kapitalo investicijų Lietuvos Respublikoje įstatymo 1, 2, 13, 17, 19 straipsnių papildymo ir pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-628](../../pakeitimai/1998/VIII-628.md), 1998-02-17, Žin., 1998, Nr. 25-631 (1998-03-13), i. k. 0981010ISTAVIII-628
+Lietuvos Respublikos užsienio kapitalo investicijų Lietuvos Respublikoje įstatymo 14 straipsnio pripažinimo netekusiu galios įstatymas
