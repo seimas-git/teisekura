@@ -409,15 +409,15 @@ Straipsnio pakeitimai:
 Nr. VIII-1980,
 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 
-19
-straipsnis. Ministro Pirmininko ir ministrų pareiga pasirašyti Respublikos
-Prezidento
-dekretus
+19 straipsnis.
+Respublikos Prezidento dekretų pasirašymas
 Ministras Pirmininkas arba atitinkamas ministras
-Lietuvos Respublikos Konstitucijos
-85 straipsnyje nurodytais klausimais ne vėliau kaip per 3 dienas pasirašo
-Respublikos Prezidento dekretus. Atsakomybė už tokį dekretą tenka jį
-pasirašiusiam Ministrui Pirmininkui arba ministrui.
+Lietuvos Respublikos Konstitucijos 85 straipsnyje nurodytais klausimais ne
+vėliau kaip per 3 dienas pasirašo Respublikos Prezidento dekretus. Atsakomybė
+už tokį dekretą tenka jį pasirašiusiam Ministrui Pirmininkui arba ministrui.
+Straipsnio pakeitimai:
+[Nr. IX-2559](../../pakeitimai/2004/IX-2559.md), 2004-11-11,
+Žin., 2004, Nr. 171-6310 (2004-11-26)
 
 20 straipsnis.
 Vyriausybės įstatymų leidybos iniciatyvos teisė
@@ -562,8 +562,8 @@ posėdžio darbotvarkę;
 10) suteikia
 įgaliojimus derėtis ir pasirašyti Lietuvos Respublikos tarptautines sutartis;
 11) sudaro
-vyriausybines delegacijas oficialiems vizitams į kitas šalis, taip pat dalyvauti
-tarptautiniuose kongresuose, konferencijose, sesijose;
+vyriausybines delegacijas oficialiems vizitams į kitas šalis, taip pat
+dalyvauti tarptautiniuose kongresuose, konferencijose, sesijose;
 12) suteikia
 įgaliojimus atstovauti Vyriausybei Konstituciniame Teisme ir kituose teismuose;
 13) sprendžia
@@ -670,9 +670,9 @@ prireikus gali sudaryti nuolatines ir laikinąsias komisijas.
 darbui vadovauja Vyriausybės skiriamas Vyriausybės narys ar kitas asmuo.
 3. Komisijų
 uždavinius, funkcijas, įgaliojimus, veiklos tvarką ir finansavimą nustato
-Vyriausybė. Lėšos nuolatinėms komisijoms finansuoti turi būti numatytos valstybės
-biudžete; nenumatytiems atvejams jų gali būti skiriama iš Vyriausybės rezervo
-fondo.
+Vyriausybė. Lėšos nuolatinėms komisijoms finansuoti turi būti numatytos
+valstybės biudžete; nenumatytiems atvejams jų gali būti skiriama iš Vyriausybės
+rezervo fondo.
 
 28 straipsnis.
 Ministro Pirmininko sudaromos darbo grupės
@@ -770,8 +770,8 @@ prie ministerijos
 1. Prie ministerijos gali būti Vyriausybės steigiami
 departamentai, taip pat kontrolės ar apskaitos funkcijas vykdančios tarnybos ir
 inspekcijos.
-2. Ministerijos administraciją
-sudaro departamentai, skyriai ir kiti padaliniai.
+2. Ministerijos
+administraciją sudaro departamentai, skyriai ir kiti padaliniai.
 Straipsnio pakeitimai:
 Nr. VIII-1980,
 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
@@ -823,8 +823,7 @@ ir koordinuoja ministerijos strateginių veiklos planų rengimą ir jų
 4) koordinuoja
 Ministro Pirmininko ir Vyriausybės pavedimų vykdymą, vadovaudamasis
 ministerijos strateginiais veiklos planais ir Vyriausybės programos
-įgyvendinimo priemonėmis, užtikrina ministerijos rengiamų sprendimų
-suderinamumą;
+įgyvendinimo priemonėmis, užtikrina ministerijos rengiamų sprendimų suderinamumą;
 5) koordinuoja
 ir kontroliuoja teisės aktų bei programų projektų rengimą ir derinimą;
 6) organizuoja
@@ -887,8 +886,8 @@ agentūras, inspekcijas ir kitas įstaigas).
 2. Vyriausybės
 įstaigos uždaviniai, funkcijos ir teisės nustatomos jos nuostatuose.
 3. Vyriausybės
-įstaigai vadovauja generalinis direktorius (direktorius, viršininkas). Vyriausybės
-įstaigos vadovas yra pavaldus Ministrui Pirmininkui.
+įstaigai vadovauja generalinis direktorius (direktorius, viršininkas).
+Vyriausybės įstaigos vadovas yra pavaldus Ministrui Pirmininkui.
 4. Vyriausybės
 įstaigos vadovas sprendžia įstaigos kompetencijai priskirtus klausimus, taip
 pat vykdo kitas įstatymų ir Vyriausybės nutarimų nustatytas funkcijas.
@@ -901,10 +900,10 @@ skiria ir atleidžia iš pareigų.
 įstaigos vadovas leidžia įsakymus ir įsakymu patvirtintus kitus teisės aktus,
 tikrina, kaip jie vykdomi.
 7. Vyriausybės
-įstaigos veikla organizuojama vadovaujantis Vyriausybės aprobuotais viešai
-paskelbtais strateginiais veiklos planais, rengiamais vadovaujantis
-Vyriausybės programa, kuriai Seimas pritaria, ir derinamais su Valstybės
-ilgalaikės raidos strategija.
+įstaigos veikla organizuojama vadovaujantis Vyriausybės aprobuotais viešai paskelbtais
+strateginiais veiklos planais, rengiamais vadovaujantis Vyriausybės
+programa, kuriai Seimas pritaria, ir derinamais su Valstybės ilgalaikės raidos
+strategija.
 Straipsnio pakeitimai:
 Nr. VIII-1980,
 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
@@ -963,9 +962,9 @@ Vyriausybės posėdžiai
 1. Vyriausybė
 valstybės valdymo reikalus sprendžia posėdžiuose visų Vyriausybės narių balsų
 dauguma priimdama nutarimus.
-2. Vyriausybės posėdžiuose
-gali dalyvauti asmenys, kuriems tokią teisę numato Lietuvos Respublikos
-Konstitucija ir kiti įstatymai.
+2. Vyriausybės
+posėdžiuose gali dalyvauti asmenys, kuriems tokią teisę numato Lietuvos
+Respublikos Konstitucija ir kiti įstatymai.
 3. Į Vyriausybės
 posėdžius gali būti kviečiami ir kiti asmenys.
 4. Svarbiausi
@@ -1051,8 +1050,8 @@ Vyriausybės nutarimai
 nutarimus pasirašo Ministras Pirmininkas ir atitinkamos valdymo srities
 ministras, nepaisant to, kaip jis balsavo posėdžio metu. Tais atvejais, kai
 nutarimas apima kelias valdymo sritis, nutarimą pasirašo Ministras Pirmininkas
-ir ministras, vadovaujantis nutarimo projektą pateikusiai ministerijai ar
-vizavęs nutarimo projektą šio įstatymo 38 straipsnio 1 dalyje nustatyta tvarka.
+ir ministras, vadovaujantis nutarimo projektą pateikusiai ministerijai ar vizavęs
+nutarimo projektą šio įstatymo 38 straipsnio 1 dalyje nustatyta tvarka.
 3. Vyriausybės
 nutarimus, kuriais keičiami ar pildomi anksčiau priimti nutarimai, pasirašo
 Ministras Pirmininkas ir tos valdymo srities ministras, kuris buvo pasirašęs
@@ -1287,8 +1286,8 @@ VYRIAUSYBĖS ĮSTATYMO 45 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-461](../../pakeitimai/2001/IX-461.md), 2001-07-12, Žin., 2001, Nr.
 66-2407 (2001-08-01)
-VYRIAUSYBĖS ĮSTATYMO 13, 20, 39 IR 40 STRAIPSNIŲ
-PAKEITIMO ĮSTATYMAS
+VYRIAUSYBĖS ĮSTATYMO 13, 20, 39 IR 40 STRAIPSNIŲ PAKEITIMO
+ĮSTATYMAS
 
 12.
 Lietuvos
@@ -1334,6 +1333,13 @@ Respublikos Seimas, Įstatymas
 VYRIAUSYBĖS
 ĮSTATYMO 31(1) STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
+18.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-2559](../../pakeitimai/2004/IX-2559.md), 2004-11-11, Žin., 2004, Nr. 171-6310 (2004-11-26)
+VYRIAUSYBĖS
+ĮSTATYMO 19 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
@@ -1353,6 +1359,6 @@ DALIES, 45 STRAIPSNIO 4 DALIES ATITIKIMO LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2004-11-18)
+Aušrinė Trapinskienė (2004-11-29)
 
 autrap@lrs.lt
