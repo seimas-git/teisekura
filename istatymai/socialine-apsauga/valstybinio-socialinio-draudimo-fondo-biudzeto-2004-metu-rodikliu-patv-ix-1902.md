@@ -1,293 +1,512 @@
-LIETUVOS RESPUBLIKOS SEIMAS
+Įstatymas skelbtas: Žin., 2004, Nr. 4-25
+Neoficialus įstatymo tekstas
 
-Į S T A T Y M A S
-LIETUVOS RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO FONDO BIUDŽETO 2004 METŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMAS
-
+LIETUVOS RESPUBLIKOS
+VALSTYBINIO SOCIALINIO DRAUDIMO FONDO BIUDŽETO 2004 METŲ RODIKLIŲ
+PATVIRTINIMO
+ĮSTATYMAS
 2003 m. gruodžio 16 d. Nr. IX-1902
 Vilnius
+1 straipsnis. Valstybinio socialinio draudimo fondo
+biudžeto 2004 metų pajamos ir išlaidos
+Patvirtinti
+Lietuvos Respublikos valstybinio socialinio draudimo fondo 2004 metų biudžetą –
+5286780 tūkst. litų pajamų, 5263780 tūkst. litų išlaidų (pajamos viršija
+išlaidas 23000 tūkst. litų) ir 92000 tūkst. litų kasos apyvartos lėšų (1
+priedėlis).
+Straipsnio
+pakeitimai:
+[Nr. IX-2376](../../pakeitimai/2004/IX-2376.md), 2004-07-15, Žin., 2004, Nr. 116-4326 (2004-07-27)
 
-1 straipsnis. Valstybinio socialinio draudimo fondo biudžeto 2004 metų pajamos ir išlaidos
+2 straipsnis. Valstybinio socialinio draudimo fondo
+biudžeto 2004 metų pinigų srautai
+Patvirtinti
+Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2004 metų
+pinigų srautus (2 priedėlis).
 
-Patvirtinti Lietuvos Respublikos valstybinio socialinio draudimo fondo 2004 metų biudžetą – 5250 043 tūkst. litų pajamų, 5227 043 tūkst. litų išlaidų (pajamos viršija išlaidas 23 000 tūkst. litų) ir 62 000 tūkst. litų kasos apyvartos lėšų (1 priedėlis).
-
-2 straipsnis. Valstybinio socialinio draudimo fondo biudžeto 2004 metų pinigų srautai
-
-Patvirtinti Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2004 metų pinigų srautus (2 priedėlis).
-
-3 straipsnis. Valstybinio socialinio draudimo įmokų tarifai 2004 metais
-
-1. Patvirtinti draudėjų bendrąjį valstybinio socialinio draudimo įmokų 31 procento tarifą ir jo dydžius atskiroms draudimo rūšims:
-
-1) pensijų socialiniam draudimui – 23,4 procento;
-
-2) ligos ir motinystės socialiniam draudimui – 2,8 procento;
-
+3
+straipsnis. Valstybinio socialinio draudimo įmokų tarifai 2004 metais
+1. Patvirtinti
+draudėjų bendrąjį valstybinio socialinio draudimo įmokų 31 procento tarifą ir
+jo dydžius atskiroms draudimo rūšims:
+1) pensijų
+socialiniam draudimui – 23,4 procento;
+2) ligos ir
+motinystės socialiniam draudimui – 2,8 procento;
 3) draudimui nuo nedarbo – 1,5 procento;
+4) nelaimingų
+atsitikimų darbe ir profesinių ligų socialiniam draudimui – 0,3 procento;
+5) sveikatos
+draudimui – 3,0 procentus.
+2. Patvirtinti
+apdraustųjų bendrąjį valstybinio socialinio draudimo įmokų 3 procentų tarifą ir
+jo dydžius atskiroms draudimo rūšims:
+1) pensijų
+socialiniam draudimui – 2,5 procento;
+2) ligos ir
+motinystės socialiniam draudimui – 0,5 procento.
+3. Patvirtinti įmokos valstybinei socialinio draudimo
+bazinei pensijai gauti dydį – 50 procentų bazinės pensijos.
+4. Patvirtinti
+valstybinio socialinio draudimo papildomai pensijos daliai gauti įmokos dydį –
+15 procentų valstybiniam socialiniam draudimui deklaruojamų pajamų.
+5. Patvirtinti
+valstybinio socialinio pensijų draudimo įmokos tarifo dalį, skirtą valstybinės
+socialinio draudimo senatvės pensijos papildomai daliai – 10,5 procento.
+
+4 straipsnis.
+Valstybinio savanoriškojo socialinio pensijų draudimo įmokų tarifai 2004 metais
+Patvirtinti
+šiuos Valstybinio savanoriškojo socialinio pensijų draudimo įmokų tarifus 2004
+metams:
+1) valstybinei
+socialinio draudimo bazinei pensijai gauti įmokos dydis – 50 procentų bazinės
+pensijos;
+2) valstybinio
+socialinio draudimo papildomai pensijos daliai gauti įmokos dydis – 15 procentų
+deklaruojamų pajamų.
+
+5 straipsnis. Valstybinio socialinio
+draudimo įmokų, pervedamų į pensijų kaupiamuosius fondus, kompensavimas
+Valstybinio
+socialinio draudimo įmokų, pervedamų į pensijų kaupiamuosius fondus,
+kompensavimui 2004 metams skirti 89450 tūkst. litų valstybės Rezervinio
+(stabilizavimo) fondo lėšų.
+Straipsnio
+pakeitimai:
+[Nr. IX-2376](../../pakeitimai/2004/IX-2376.md), 2004-07-15, Žin., 2004, Nr. 116-4326 (2004-07-27)
+
+6 straipsnis.
+Valstybinio socialinio draudimo fondo biudžeto laikino lėšų trūkumo dengimas
+1. Valstybinio
+socialinio draudimo fondo biudžeto laikiną lėšų trūkumą dengti skolintomis
+lėšomis.
+2. Privalomojo
+sveikatos draudimo fondui ir Užimtumo fondui pervesti faktiškai surinktas
+lėšas.
+
+Skelbiu šį Lietuvos
+Respublikos Seimo priimtą įstatymą.
 
-4) nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui – 0,3 procento;
+RESPUBLIKOS PREZIDENTAS                                                           ROLANDAS
+PAKSAS
 
-5) sveikatos draudimui – 3,0 procentus.
+Lietuvos
+Respublikos
+                                                                                                2003
+m. gruodžio 16 d.
+                                                                                                įstatymo
+Nr. IX-1902
+                                                                                                1
+priedėlis
 
-2. Patvirtinti apdraustųjų bendrąjį valstybinio socialinio draudimo įmokų 3 procentų tarifą ir jo dydžius atskiroms draudimo rūšims:
+                                                                                    (Lietuvos
+Respublikos
+                                                                                    2004
+m. liepos 15 d.
+            įstatymo
+Nr. IX-2376
+            redakcija)
 
-1) pensijų socialiniam draudimui – 2,5 procento;
+LIETUVOS RESPUBLIKOS
+VALSTYBINIO SOCIALINIO DRAUDIMO FONDO 2004 METŲ BIUDŽETAS
 
-2) ligos ir motinystės socialiniam draudimui – 0,5 procento.
+tūkst. Lt
 
-3. Patvirtinti įmokos valstybinei socialinio draudimo bazinei pensijai gauti dydį – 50 procentų bazinės pensijos.
+ 1.
+  Pajamos
 
-4. Patvirtinti valstybinio socialinio draudimo papildomai pensijos daliai gauti įmokos dydį – 15 procentų valstybiniam socialiniam draudimui deklaruojamų pajamų.
+5 286 780
 
-5. Patvirtinti valstybinio socialinio pensijų draudimo įmokos tarifo dalį, skirtą valstybinės socialinio draudimo senatvės pensijos papildomai daliai – 10,5 procento.
+ 1.1.
+  Draudėjų privalomosios valstybinio socialinio draudimo įmokos
 
-4 straipsnis. Valstybinio savanoriškojo socialinio pensijų draudimo įmokų tarifai 2004 metais
+4 661 196
 
-Patvirtinti šiuos Valstybinio savanoriškojo socialinio pensijų draudimo įmokų tarifus 2004 metams:
+ 1.2.
+  Apdraustųjų privalomosios valstybinio socialinio draudimo įmokos
 
-1) valstybinei socialinio draudimo bazinei pensijai gauti įmokos dydis – 50 procentų bazinės pensijos;
+447 111
 
-2) valstybinio socialinio draudimo papildomai pensijos daliai gauti įmokos dydis – 15 procentų deklaruojamų pajamų.
+ 1.3.
+  Savarankiškai dirbančių asmenų privalomosios valstybinio socialinio draudimo
+  įmokos
 
-5 straipsnis. Valstybinio socialinio draudimo įmokų, pervedamų į pensijų kaupiamuosius fondus, kompensavimas
+52 132
 
-Valstybinio socialinio draudimo įmokų, pervedamų į pensijų kaupiamuosius fondus, kompensavimui 2004 metams skirti 55 000 tūkst. litų valstybės rezervinio (stabilizavimo) fondo lėšų.
+ 1.4.
+  Valstybinio savanoriškojo socialinio draudimo įmokos
 
-6 straipsnis. Valstybinio socialinio draudimo fondo biudžeto laikino lėšų trūkumo dengimas
+852
 
-1. Valstybinio socialinio draudimo fondo biudžeto laikiną lėšų trūkumą dengti skolintomis lėšomis.
+ 1.5.
+  Baudos, delspinigiai ir kitos pajamos
 
-2. Privalomojo sveikatos draudimo fondui ir Užimtumo fondui pervesti faktiškai surinktas lėšas.
+11 239
 
-Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
+ 1.6.
+  Asignavimai iš valstybės Rezervinio (stabilizavimo) fondo
 
-RESPUBLIKOS PREZIDENTAS                                      ROLANDAS PAKSAS
+89 450
 
-Lietuvos Respublikos
-2003 m. gruodžio 16 d.
-įstatymo Nr. 1902
-1 priedėlis
+ 1.7.
+  Atgautos į ankstesnių metų išlaidas iškeltos
 
-Lietuvos Respublikos valstybinio socialinio
-draudimo fondo
-2004 mETŲ BIUDŽETAS
+abejotinai
+  atgautinos sumos
 
- tūkst. Lt
+17 800
 
- 1. Pajamos
- 5250043
+ 1.8.
+  Veiklos pajamos ir iš turimo kapitalo gaunamos pajamos
 
- 1.1. Draudėjų privalomosios valstybinio socialinio draudimo įmokos
- 4658763
+7 000
 
- 1.2. Apdraustųjų privalomosios valstybinio socialinio draudimo įmokos
- 447111
+ 2.
+  Išlaidos
 
- 1.3. Savarankiškai dirbančių asmenų privalomosios valstybinio socialinio draudimo įmokos
- 49979
+5 263 780
 
- 1.4. Valstybinio savanoriškojo socialinio draudimo įmokos
- 816
+ 2.1.
+  Pensijų socialiniam draudimui
 
- 1.5. Baudos, delspinigiai ir kitos pajamos
- 11239
+3 827 190
 
- 1.6. Asignavimai iš valstybės rezervinio (stabilizavimo) fondo
- 55000
+ 2.2.
+  Ligos ir motinystės socialiniam draudimui
 
- 1.7. Atgautos į ankstesnių metų išlaidas iškeltos abejotinai atgautinos sumos
- 20135
+402 919
 
- 1.8. Veiklos pajamos ir iš turimo kapitalo gaunamos pajamos
- 7000
+ 2.3.
+  Draudimui nuo nedarbo
 
- 2. Išlaidos
- 5227043
+212 251
 
- 2.1. Pensijų socialiniam draudimui
- 3827190
+ 2.4.
+  Nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui
 
- 2.2. Ligos ir motinystės socialiniam draudimui
- 402919
+24 143
 
- 2.3. Draudimui nuo nedarbo
- 212251
+ 2.5.
+  Lėšos, pervedamos į Privalomojo sveikatos draudimo fondą
 
- 2.4. Nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui
- 24143
+424 954
 
- 2.5. Lėšos, pervedamos į Privalomojo sveikatos draudimo fondą
- 424954
+ 2.6.
+  Lėšos, pervedamos į pensijų fondus
 
- 2.6. Lėšos, pervedamos į pensijų fondus
- 110000
+178 900
 
- 2.7. Neatgautinos ir abejotinai atgautinos sumos
- 52696
+ 2.7.
+  Neatgautinos ir abejotinai atgautinos sumos
 
- 2.8. Veiklos sąnaudos
- 172890
+20 533
 
- 3. Grynasis einamųjų metų rezultatas
- 23000
+ 2.8.
+  Veiklos sąnaudos
 
- 4. Kasos apyvartos lėšos
- 62000
+172 890
 
-                                                                                                                                                                Lietuvos Respublikos
+ 3.
+  Grynasis einamųjų metų rezultatas
 
-2003 m. gruodžio 16 d.
+23 000
 
-įstatymo Nr. 1902
-2 priedėlis
+ 4.
+  Kasos apyvartos lėšos
 
-Lietuvos Respublikos valstybinio socialinio draudimo
-fondo biudžeto
-2004 mETŲ pinigų srautai
+92 000
 
- tūkst. Lt
+1
+priedėlio pakeitimai:
+[Nr. IX-2376](../../pakeitimai/2004/IX-2376.md), 2004-07-15, Žin., 2004, Nr. 116-4326 (2004-07-27)
 
- 1. Įprastinė veikla
- 18160
+                                                                                    Lietuvos
+Respublikos
+                                                                                                2003
+m. gruodžio 16 d.
+                                                                                                įstatymo
+Nr. IX-1902
+                                                                                                2
+priedėlis
 
- 1.1. Grynųjų pinigų srautai iš įprastinės veiklos
- 18160
+                                                                                    (Lietuvos
+Respublikos
+                                                                                    2004
+m. liepos 15 d.
+            įstatymo
+Nr. IX-2376
+            redakcija)
 
- 1.1.1. Pinigų įplaukos
- 5164037
+LIETUVOS
+RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO FONDO
+BIUDŽETO 2004
+METŲ PINIGŲ SRAUTAI
 
- 1.1.1.1. Draudėjų privalomosios valstybinio socialinio draudimo įmokos
- 4603525
+tūkst. Lt
 
- 1.1.1.1.1. pensijų socialiniam draudimui
- 3472510
+ 1.
+  Įprastinė veikla
 
- 1.1.1.1.2. ligos ir motinystės socialiniam draudimui
- 396254
+20 120
 
- 1.1.1.1.3. draudimui nuo nedarbo
- 212251
+ 1.1.
+  Grynųjų pinigų srautai iš įprastinės veiklos
 
- 1.1.1.1.4. nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui
- 42429
+20 120
 
- 1.1.1.1.5. sveikatos draudimui
- 424502
+ 1.1.1.
+  Pinigų įplaukos
 
- 1.1.1.1.6. baziniam pensiniam draudimui valstybės lėšomis
- 55579
+5 203 087
 
- 1.1.1.2. Apdraustųjų privalomosios valstybinio socialinio draudimo įmokos
- 441473
+ 1.1.1.1.
+  Draudėjų privalomosios valstybinio socialinio draudimo įmokos:
 
- 1.1.1.2.1. pensijų socialiniam draudimui
- 370794
+4 605 958
 
- 1.1.1.2.2. ligos ir motinystės socialiniam draudimui
- 70679
+ 1.1.1.1.1.
+  pensijų socialiniam draudimui
 
- 1.1.1.3. Savarankiškai dirbančių asmenų privalomosios valstybinio socialinio draudimo įmokos
- 49479
+3 472 510
 
- 1.1.1.4. Valstybinio savanoriškojo socialinio draudimo įmokos
- 816
+ 1.1.1.1.2.
+  ligos ir motinystės socialiniam draudimui
 
- 1.1.1.5. Baudos, delspinigiai ir kitos pajamos
- 6744
+396 254
 
- 1.1.1.5.1. valstybinis socialinis draudimas
- 6292
+ 1.1.1.1.3.
+  draudimui nuo nedarbo
 
- 1.1.1.5.2. privalomasis sveikatos draudimas
- 452
+212 251
 
- 1.1.1.6. Asignavimai iš valstybės rezervinio (stabilizavimo) fondo
- 55000
+ 1.1.1.1.4.
+  nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui
 
- 1.1.1.7. Veiklos pajamos ir iš turimo kapitalo gaunamos pajamos
- 7000
+42 429
 
- 1.1.2. Pinigų išlaidos
- 5145877
+ 1.1.1.1.5.
+  sveikatos draudimui
 
- 1.1.2.1. Pensijų socialiniam draudimui
- 3825880
+424 502
 
- 1.1.2.2. Ligos ir motinystės socialiniam draudimui
- 402919
+ 1.1.1.1.6.
+  baziniam pensiniam draudimui valstybės lėšomis
 
- 1.1.2.3. Draudimui nuo nedarbo
- 212251
+58 012
 
- 1.1.2.4. Nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui
- 24143
+ 1.1.1.2.
+  apdraustųjų privalomosios valstybinio socialinio draudimo įmokos:
 
- 1.1.2.5. Lėšos, pervedamos į Privalomojo sveikatos draudimo fondą
- 424954
+441 473
 
- 1.1.2.6. Lėšos, pervedamos į kaupiamuosius pensijų fondus
- 101000
+ 1.1.1.2.1.
+  pensijų socialiniam draudimui
 
- 1.1.2.7. Veiklos sąnaudos
- 154730
+370 794
 
- 1.2. Grynųjų pinigų srautai iš kitos Valstybinio socialinio draudimo fondui pavestos veiklos
- 0
+ 1.1.1.2.2.
+  ligos ir motinystės socialiniam draudimui
 
- 1.2.1. Pinigų įplaukos
- 217812
+70 679
 
- 1.2.2. Pinigų išlaidos
- 217812
+ 1.1.1.3.
+  Savarankiškai dirbančių asmenų privalomosios valstybinio socialinio draudimo
+  įmokos
 
- 2. Investicinė veikla
- -18160
+51 610
 
- 2.1. Išlaidos nematerialiajam turtui įsigyti
- -7890
+ 1.1.1.4.
+  Valstybinio savanoriškojo socialinio draudimo įmokos
 
- 2.2. Įplaukos, gautos pardavus nematerialųjį turtą
- 0
+852
 
- 2.3. Išlaidos ilgalaikiam materialiajam turtui įsigyti
- -13030
+ 1.1.1.5.
+  Baudos, delspinigiai ir kitos pajamos
 
- 2.4. Įplaukos, gautos pardavus ilgalaikį materialųjį turtą
- 2760
+6 744
 
- 2.5. Išlaidos akcijoms, obligacijoms, kitiems
+ 1.1.1.5.1.
+  valstybinis socialinis draudimas
 
- vertybiniams popieriams įsigyti
- 0
+6 292
 
- 2.6. Įplaukos, gautos pardavus akcijas, obligacijas,
+ 1.1.1.5.2.
+  privalomasis sveikatos draudimas
 
- kitus vertybinius popierius
- 0
+452
 
- 3. Finansinė veikla
- 0
+ 1.1.1.6.
+  Asignavimai iš valstybės Rezervinio (stabilizavimo) fondo
 
- 3.1. Trumpalaikių paskolų pokytis
- 0
+89 450
 
- 3.2. Ilgalaikių paskolų pokytis
- 0
+ 1.1.1.7.
+  Veiklos pajamos ir iš turimo kapitalo gaunamos pajamos
 
- 3.3. Mokėjimai lizingu
- 0
+7 000
 
- 0
+ 1.1.2.
+  Pinigų išlaidos
 
- 4. Grynų pinigų ir jų ekvivalentų pokytis
- 0
+5 182 967
 
- 5. Grynų pinigų ir jų ekvivalentų cirkuliacija
+ 1.1.2.1.
+  Pensijų socialiniam draudimui
 
- 5.1. Metų pradžioje
- 51586
+3 825 880
 
- 5.2. Pokytis
- 0
+ 1.1.2.2. Ligos
+  ir motinystės socialiniam draudimui
 
- 5.3. Metų pabaigoje
- 51586
+402 919
+
+ 1.1.2.3.
+  Draudimui nuo nedarbo
+
+212 251
+
+ 1.1.2.4.
+  Nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui
+
+24 143
+
+ 1.1.2.5.
+  Lėšos, pervedamos į Privalomojo sveikatos draudimo fondą
+
+424 954
+
+ 1.1.2.6.
+  Lėšos, pervedamos į kaupiamuosius pensijų fondus
+
+138 090
+
+ 1.1.2.7.
+  Veiklos sąnaudos
+
+154 730
+
+ 1.2.
+  Grynųjų pinigų srautai iš kitos VSDF pavestos veiklos
+
+0
+
+ 1.2.1.
+  Pinigų įplaukos
+
+216 675
+
+ 1.2.2.
+  Pinigų išlaidos
+
+216 675
+
+ 2.
+  Investicinė veikla
+
+20 120
+
+ 2.1.
+  Išlaidos nematerialiajam turtui įsigyti
+
+4 710
+
+ 2.2.
+  Įplaukos, gautos pardavus nematerialųjį turtą
+
+0
+
+ 2.3.
+  Išlaidos ilgalaikiam materialiajam turtui įsigyti
+
+16 210
+
+ 2.4.
+  Įplaukos, gautos pardavus ilgalaikį materialųjį turtą
+
+800
+
+ 2.5.
+  Išlaidos akcijoms, obligacijoms, kitiems
+
+ vertybiniams
+  popieriams įsigyti
+
+0
+
+ 2.6.
+  Įplaukos, gautos pardavus akcijas, obligacijas, kitus vertybinius popierius
+
+0
+
+ 3.
+  Finansinė veikla
+
+0
+
+ 3.1.
+  Trumpalaikių paskolų pokytis
+
+0
+
+ 3.2.
+  Ilgalaikių paskolų pokytis
+
+0
+
+ 3.3.
+  Mokėjimai lizingu
+
+0
+
+ 4.
+  Grynųjų pinigų ir jų ekvivalentų pokytis
+
+0
+
+ 5.
+  Grynųjų pinigų ir jų ekvivalentų cirkuliacija
+
+ 5.1.
+  Metų pradžioje
+
+157 500
+
+ 5.2.
+  Pokytis
+
+0
+
+ 5.3.
+  Metų pabaigoje
+
+157 500
+
+ 5.3.1. Pensijų
+  kaupimo sąskaitoje
+
+30 000
+
+2
+priedėlio pakeitimai:
+[Nr. IX-2376](../../pakeitimai/2004/IX-2376.md), 2004-07-15, Žin., 2004, Nr. 116-4326 (2004-07-27)
+
+_____________
+
+Pakeitimai:
+
+1.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-2376](../../pakeitimai/2004/IX-2376.md), 2004-07-15, Žin., 2004, Nr. 116-4326 (2004-07-27)
+VALSTYBINIO
+SOCIALINIO DRAUDIMO FONDO BIUDŽETO 2004 METŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 1,
+5 STRAIPSNIŲ IR 1, 2 PRIEDĖLIŲ PAKEITIMO ĮSTATYMAS
+
+***
+Pabaiga ***
+
+Redagavo:
+Aušrinė Trapinskienė (2004-07-28)
+
+autrap@lrs.lt
