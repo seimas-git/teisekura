@@ -33,7 +33,9 @@ Tie patys veiksmai, padaryti pakartotinai, užtraukia administracinę nuobaudą 
 
 4 straipsnis. Neteisėtas prekių ir kitų materialinių vertybių išvežimas ar išsiuntimas
 
-Prekių, medžiagų, žaliavų, maisto produktų bei kitų materialinių vertybių vežimas ar siuntimas iš Lietuvos Respublikos, pažeidžiant jų išvežimo ar išsiuntimo tvarką, užtraukia administracinę nuobaudą – baudą nuo vieno tūkstančio rublių iki trijų tūkstančių rublių, konfiskuojant neteisėtai vežamas ar siunčiamas prekes ar kitas vertybes.
+Prekių, medžiagų, žaliavų, maisto produktų bei kitų materialinių vertybių vežimas ar išsiuntimas iš Lietuvos Respublikos, pažeidžiant jų išvežimo ar išsiuntimo tvarką, užtraukia administracinę nuobaudą – neteisėtai vežamų ar siunčiamų prekių ar kitų vertybių konfiskavimą arba baudą nuo vieno tūkstančio rublių iki trijų tūkstančių rublių, konfiskuojant neteisėtai vežamas ar siunčiamas prekes.
+Straipsnio dalies pakeitimai:
+[Nr. I-1364](../../pakeitimai/1991/I-1364.md), 1991-05-23, Lietuvos aidas, 1991, Nr. 105-0 (1991-05-29); Žin., 1991, Nr. 16-418 (1991-06-10), i. k. 0911010ISTA00I-1364
 
 Tie patys veiksmai, padaryti pakartotinai, užtraukia administracinę nuobaudą – baudą nuo penkių tūkstančių rublių iki dešimties tūkstančių rublių, konfiskuojant neteisėtai vežamas ar siunčiamas prekes ir kitas vertybes.
 
@@ -124,3 +126,8 @@ Pakeitimai:
 LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
 [Nr. I-808](../../pakeitimai/1990/I-808--del-atsakomybes-uz-prekybos-taisykliu-prekiu-supirkimo-ju-isvezimo-ar-i-572.md), 1990-11-27, Lietuvos aidas, 1990, Nr. 135-0 (1990-12-01); Žin., 1990, Nr. 35-839 (1990-12-20), i. k. 0901010ISTA000I-808
 Padaryti pataisas Lietuvos Respublikos laikinajame įstatyme "Dėl atsakomybės už prekybos taisyklių, prekių supirkimo, jų išvežimo ar išsiuntimo už Lietuvos Respublikos ribų tvarkos pažeidimus"
+
+2.
+LIETUVOS RESPUBLIKOS AUKŠČIAUSIOJI TARYBA, Įstatymas
+[Nr. I-1364](../../pakeitimai/1991/I-1364.md), 1991-05-23, Lietuvos aidas, 1991, Nr. 105-0 (1991-05-29); Žin., 1991, Nr. 16-418 (1991-06-10), i. k. 0911010ISTA00I-1364
+Dėl Lietuvos Respublikos laikinojo įstatymo "Dėl atsakomybės už prekybos taisyklių, prekių supirkimo, jų išvežimo ar išsiuntimo už Lietuvos Respublikos ribų tvarkos pažeidimus " pakeitimo
