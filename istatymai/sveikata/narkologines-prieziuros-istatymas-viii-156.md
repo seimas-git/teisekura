@@ -208,7 +208,9 @@ Straipsnio dalies pakeitimai:
 
 2. Detoksikacija prireikus turi būti atliekama visose asmens sveikatos priežiūros įstaigose, atsižvelgiant į paciento sveikatos būklę.
 
-3. Detoksikaciją gali atlikti asmens sveikatos priežiūros specialistai gydytojai, turintys tam teisę Gydytojo medicinos praktikos įstatymo ir kitų įstatymų nustatyta tvarka.
+3. Detoksikaciją gali atlikti asmens sveikatos priežiūros specialistai gydytojai, turintys tam teisę įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2149](../../pakeitimai/2004/IX-2149.md), 2004-04-20, Žin., 2004, Nr. 68-2366 (2004-04-29), i. k. 1041010ISTA0IX-2149
 
 17 straipsnis. Narkologinių ligonių gydymas, slauga ir medicininė reabilitacija
 
@@ -334,3 +336,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1467](../../pakeitimai/2003/IX-1467.md), 2003-04-03, Žin., 2003, Nr. 38-1712 (2003-04-24), i. k. 1031010ISTA0IX-1467
 Lietuvos Respublikos narkologinės priežiūros įstatymo 6 ir 14 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2149](../../pakeitimai/2004/IX-2149.md), 2004-04-20, Žin., 2004, Nr. 68-2366 (2004-04-29), i. k. 1041010ISTA0IX-2149
+Lietuvos Respublikos narkologinės priežiūros įstatymo 16 straipsnio pakeitimo įstatymas
