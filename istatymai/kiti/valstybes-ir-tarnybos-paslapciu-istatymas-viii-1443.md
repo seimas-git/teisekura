@@ -358,10 +358,10 @@ apie mobilizacinį materialinių išteklių rezervą;
 savivaldybių institucijų veiklos nepaprastosios padėties ir karo padėties
 sąlygomis planai bei mobilizacijos planai;
 3) detalūs
-duomenys apie technologinės apsaugos elementų, naudojamų vertybiniams
-popieriams, dokumentams, banderolėms, žymenims, banknotams, monetoms nuo
-suklastojimo apsaugoti, kūrimą, gamybos technologijas, fizikines ir chemines
-savybes;
+duomenys apie technologinės apsaugos priemonių, naudojamų vertybiniams
+popieriams, dokumentams, dokumentų blankams, banderolėms, oficialiems žymėjimo
+ženklams, banknotams, monetoms nuo suklastojimo apsaugoti, kūrimą, naudojimą,
+gamybos technologijas, techninius duomenis;
 4) detali
 informacija apie technologinių procesų panaudojimą kokybiškai tobulinant
 ginkluotę, karinę techniką bei operatyvinėje veikloje naudojamas technines
@@ -419,18 +419,18 @@ socialinio draudimo ir privalomojo sveikatos draudimo įmokas, pajamų mokesči�
 18) detalūs
 duomenys apie Valstybės saugumo departamento bei Antrojo operatyvinių tarnybų
 departamento prie Krašto apsaugos ministerijos struktūrinių padalinių,
-vykdančių žvalgybą ar kontržvalgybą, vykdomos operatyvinės veiklos
-organizavimą, eigą ir rezultatus, priemonių ir metodų naudojimą, jų
-finansavimą, aprūpinimą operatyvinės veiklos techninėmis priemonėmis, kitą
-materialinį bei techninį aprūpinimą, operatyvinių veiksmų metu gauta
-informacija, taip pat analitinė informacija, kurioje naudojama žvalgybos,
-kontržvalgybos metu gauta informacija;
+vykdančių žvalgybą ar kontržvalgybą, vykdomos operatyvinės veiklos organizavimą,
+eigą ir rezultatus, priemonių ir metodų naudojimą, jų finansavimą, aprūpinimą
+operatyvinės veiklos techninėmis priemonėmis, kitą materialinį bei techninį
+aprūpinimą, operatyvinių veiksmų metu gauta informacija, taip pat analitinė
+informacija, kurioje naudojama žvalgybos, kontržvalgybos metu gauta
+informacija;
 19) detalūs
 duomenys apie operatyvinės veiklos subjektų operatyvinės veiklos slaptųjų
 dalyvių vykdomos operatyvinės veiklos organizavimą, eigą ir rezultatus,
-priemonių ir metodų naudojimą, jų finansavimą, materialinį bei techninį aprūpinimą,
-operatyvinės veiklos slaptųjų dalyvių operatyvinių veiksmų metu gauta
-informacija bei jos pagrindu parengta analitinė informacija;
+priemonių ir metodų naudojimą, jų finansavimą, materialinį bei techninį
+aprūpinimą, operatyvinės veiklos slaptųjų dalyvių operatyvinių veiksmų metu
+gauta informacija bei jos pagrindu parengta analitinė informacija;
 20) informacija,
 kurią esami ar buvę kitų valstybių specialiųjų tarnybų darbuotojai ar
 slaptieji bendradarbiai savanoriškai suteikė operatyvinės veiklos
@@ -449,8 +449,8 @@ terorizmu bei diversijomis operacijų planai;
 susijusi su įslaptintais žvalgybos tarnautojais bei žvalgybos slaptaisiais
 bendradarbiais, apie jiems taikomas specialias garantijas;
 25) informacija,
-susijusi su operatyvinę veiklą užtikrinančiais ir jai palankias sąlygas sudarančiais
-juridiniais asmenimis;
+susijusi su operatyvinę veiklą užtikrinančiais ir jai palankias sąlygas
+sudarančiais juridiniais asmenimis;
 26) nacionalinį
 saugumą užtikrinančių institucijų parengta analitinė informacija, susijusi su
 užsienio rizikos veiksnių ir grėsmių įvertinimu;
@@ -518,9 +518,9 @@ pajėgų organizacinės bei techninės plėtros planai;
 detalizuoti duomenys apie Lietuvos kariuomenės, kitų krašto apsaugos sistemos
 institucijų ir ginkluotųjų pajėgų, vidaus reikalų sistemos institucijų,
 operatyvinės veiklos subjektų, Ginklų fondo aprūpinimą ginklais, šaudmenimis,
-sprogmenimis, kovine technika, specialiosiomis priemonėmis, taip pat
-informacija apie operatyvinės veiklos subjektų aprūpinimą operatyvinės veiklos
-techninėmis priemonėmis;
+sprogmenimis, kovine technika, specialiosiomis priemonėmis, taip pat informacija
+apie operatyvinės veiklos subjektų aprūpinimą operatyvinės veiklos techninėmis
+priemonėmis;
 17) detalūs
 duomenys apie ginklų, šaudmenų, sprogmenų, kovinės technikos, specialiųjų
 priemonių, operatyvinės veiklos techninių priemonių gamybos programas ir
@@ -537,9 +537,9 @@ specialiąsias priemones, operatyvinės veiklos technines priemones, taip pat
 asmens saugos ir aktyviosios ginties, radiacinės ir cheminės saugos,
 specialiųjų degazavimo priemonių ir inžinerinės technikos saugojimo bei
 apskaitos normas, paskirstymą ir apsaugos organizavimą;
-20) detalūs
-duomenys apie operatyvinės veiklos subjektų operatyvinės veiklos organizavimą
-ir eigą, priemonių ir metodų naudojimą, užduotis, operacijas, jų finansavimą,
+20) detalūs duomenys
+apie operatyvinės veiklos subjektų operatyvinės veiklos organizavimą ir eigą,
+priemonių ir metodų naudojimą, užduotis, operacijas, jų finansavimą,
 rezultatus, materialinį bei techninį aprūpinimą, operatyvinių veiksmų metu
 gauta informacija, jeigu tokia informacija nepriskiriama valstybės paslaptims,
 taip pat operatyvinės veiklos subjektų parengta analitinė-informacinė medžiaga,
@@ -550,15 +550,8 @@ charakteristikos, karinių ir valstybės sienos apsaugos objektų charakteristik
 bei paskirtis, taip pat karinės paskirties žemėlapiai;
 22) tyrimo
 poligrafu išvada ir tyrimo metu padaryti garso ir (ar) vaizdo įrašai;
-
-23) informacija,
-telekomunikacinės veiklos reguliavimo, priežiūros ir Telekomunikacijų įstatymo
-nuostatų įgyvendinimo tikslams gauta iš valstybės ir savivaldybės institucijų,
-telekomunikacijų operatorių bei paslaugų teikėjų ir radijo dažnių (kanalų) bei
-telefono ryšio numerių naudotojų;
-2 dalies 23 punktas netenka galios nuo
-2004 m. gegužės 1 d.
-
+23) (neteko galios
+nuo 2004 m. gegužės 1 d.);
 24) informacija
 apie Strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei
 kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 3 straipsnio 1
@@ -585,6 +578,8 @@ komisija.
 Straipsnio
 pakeitimai:
 [Nr. IX-2137](../../pakeitimai/2004/IX-2137.md), 2004-04-15, Žin., 2004, Nr. 68-2364 (2004-04-29)
+[Nr. IX-2349](../../pakeitimai/2004/IX-2349.md), 2004-07-13, Žin., 2004, Nr. 116-4322
+(2004-07-27)
 
 8 straipsnis.
 Įslaptinimo terminai
@@ -612,11 +607,11 @@ informacijos įslaptinimas yra tikslingas tik iki tam tikro įvykio, kuriam
 įvykus informacijos įslaptinimas nebetenka prasmės, šalia slaptumo žymos
 nurodomas konkretus įvykis ar kitos informacijos išslaptinimo sąlygos.
 5. Tais atvejais, kai neįmanoma
-nustatyti konkretaus įslaptinimo termino, tačiau žinoma, kad netikslinga
-informaciją laikyti įslaptintą visą įstatymo nustatytą įslaptinimo terminą arba
-ją automatiškai išslaptinti pasibaigus įstatymo nustatytam įslaptinimo
-terminui, arba yra žinoma, kad bus keičiama įslaptintos informacijos slaptumo
-žyma, informacijos rengėjo sprendimu šalia slaptumo žymos rašoma nuoroda „ISS“
+nustatyti konkretaus įslaptinimo termino, tačiau žinoma, kad netikslinga informaciją
+laikyti įslaptintą visą įstatymo nustatytą įslaptinimo terminą arba ją
+automatiškai išslaptinti pasibaigus įstatymo nustatytam įslaptinimo terminui,
+arba yra žinoma, kad bus keičiama įslaptintos informacijos slaptumo žyma,
+informacijos rengėjo sprendimu šalia slaptumo žymos rašoma nuoroda „ISS“
 (išslaptinama subjekto sprendimu).
 6. Tais atvejais, kai valstybės
 paslaptį sudarančios informacijos įslaptinimo terminas turi būti ilgesnis, negu
@@ -646,8 +641,8 @@ informacija.
 įslaptintos informacijos gavėjui atliekant savo funkcijas prireikia pakeisti
 nustatytą slaptumo žymą ar įslaptinimo terminą, jis motyvuotu prašymu privalo
 kreiptis į įslaptintos informacijos rengėją. Įslaptintos informacijos gavėjas
-gali keisti nustatytą slaptumo žymą ir įslaptinimo terminą tik gavęs informacijos
-rengėjo raštišką sutikimą.
+gali keisti nustatytą slaptumo žymą ir įslaptinimo terminą tik gavęs
+informacijos rengėjo raštišką sutikimą.
 
 10 straipsnis.
 Įslaptintos informacijos išslaptinimas
@@ -714,14 +709,14 @@ koordinavimo komisija atlieka šias pagrindines funkcijas:
 Lietuvos Respublikos tarptautinių sutarčių dėl įslaptintos informacijos
 abipusės apsaugos reikalavimų įgyvendinimą, prireikus inicijuoja tokių sutarčių
 sudarymo ar sudarytų sutarčių denonsavimo procesą;
-2) užtikrina užsienio
-valstybių, Europos Sąjungos ar tarptautinių organizacijų Lietuvos Respublikai
-perduotos įslaptintos informacijos, žymimos slaptumo žymų „Visiškai slaptai“,
-„Slaptai“ ir „Konfidencialiai“ atitikmenimis, reikiamų apsaugos veiksmų
-įgyvendinimo kontrolę, atlieka kitas funkcijas užtikrindama Lietuvos
+2) užtikrina
+užsienio valstybių, Europos Sąjungos ar tarptautinių organizacijų Lietuvos
+Respublikai perduotos įslaptintos informacijos, žymimos slaptumo žymų „Visiškai
+slaptai“, „Slaptai“ ir „Konfidencialiai“ atitikmenimis, reikiamų apsaugos
+veiksmų įgyvendinimo kontrolę, atlieka kitas funkcijas užtikrindama Lietuvos
 Respublikai perduotos įslaptintos informacijos saugumą pagal Europos Sąjungos
-teisės aktus ar Lietuvos Respublikos tarptautines sutartis su užsienio
-valstybėmis arba tarptautinėmis organizacijomis;
+teisės aktus ar Lietuvos Respublikos tarptautines sutartis su užsienio valstybėmis
+arba tarptautinėmis organizacijomis;
 3) užtikrina
 Lietuvos Respublikos tarptautinėse sutartyse, susijusiose su įslaptintos
 informacijos apsaugos užtikrinimu, numatytų informacijos apsaugos veiksmų
@@ -732,13 +727,13 @@ tarptautinių organizacijų Lietuvos Respublikai perduota įslaptinta informacij
 tikrinimą atlikusių institucijų teikimu išduoda asmens patikimumo pažymėjimus
 asmenims, kuriems atliekant tarnybines pareigas reikia dirbti ar susipažinti su
 įslaptinta užsienio valstybių ar tarptautinių organizacijų Lietuvos Respublikai
-perduota įslaptinta informacija, taip pat, esant šio Įstatymo nustatytiems
-pagrindams, panaikina asmens patikimumo pažymėjimus;
+perduota įslaptinta informacija, taip pat, esant šio Įstatymo nustatytiems pagrindams,
+panaikina asmens patikimumo pažymėjimus;
 5) siūlo Valstybės saugumo
 departamentui steigti nacionalinę Centrinę registratūrą, vykdančią užsienio
 valstybių, Europos Sąjungos ar tarptautinių organizacijų Lietuvos Respublikai
-perduotų įslaptintų dokumentų su slaptumo žymų „Visiškai slaptai“, „Slaptai“ atitikmenimis
-registraciją, apskaitą ir paskirstymą;
+perduotų įslaptintų dokumentų su slaptumo žymų „Visiškai slaptai“, „Slaptai“
+atitikmenimis registraciją, apskaitą ir paskirstymą;
 6) paslapčių
 subjektų teikimu priima sprendimus dėl naujų Lietuvos Respublikai perduotos
 įslaptintos informacijos registratūrų steigimo tikslingumo, įsteigtas
@@ -758,9 +753,9 @@ tobulinimo;
 9) nustato
 bendruosius atskirų įslaptintos informacijos apsaugos sričių (personalo
 patikimumo, fizinės apsaugos, įslaptintų sandorių saugumo, užsienio valstybių
-ar tarptautinių organizacijų Lietuvai perduotų įslaptintų dokumentų
-administravimo) reikalavimus, teikia paslapčių subjektams išaiškinimus
-įslaptintos informacijos apsaugos klausimais;
+ar tarptautinių organizacijų Lietuvai perduotų įslaptintų dokumentų administravimo)
+reikalavimus, teikia paslapčių subjektams išaiškinimus įslaptintos informacijos
+apsaugos klausimais;
 10) nagrinėja
 paslapčių subjektų parengtus detalius įslaptinamos informacijos, susijusios su
 jų vykdoma veikla, sąrašus bei tokių sąrašų pakeitimus ir teikia dėl jų
@@ -781,11 +776,11 @@ asmenų, kylančius dėl informacijos įslaptinimo, įslaptintos informacijos
 saugojimo, naudojimo, išslaptinimo, apsaugos kontrolės ir dėl leidimų dirbti ar
 susipažinti su įslaptinta informacija bei asmens patikimumo pažymėjimų, įmonės
 patikimumo pažymėjimų neišdavimo ar panaikinimo pagrįstumo;
-14) teikia
-paslapčių subjektams siūlymus dėl informacijos, kuri pagal savo pobūdį ir
-svarbą turėtų būti įslaptinta, tačiau nuosavybės teise priklauso paslapčių
-subjektu nesančiam fiziniam ar juridiniam asmeniui, įsigijimo pagrįstumo ir
-galimo atlygio informacijos savininkui dydžio;
+14) teikia paslapčių
+subjektams siūlymus dėl informacijos, kuri pagal savo pobūdį ir svarbą turėtų
+būti įslaptinta, tačiau nuosavybės teise priklauso paslapčių subjektu nesančiam
+fiziniam ar juridiniam asmeniui, įsigijimo pagrįstumo ir galimo atlygio
+informacijos savininkui dydžio;
 15) paslapčių
 subjektų teikimu sprendžia klausimus dėl galimybės valstybės paslaptį
 sudarančią informaciją perduoti kitoms valstybėms ar tarptautinėms
@@ -865,9 +860,9 @@ apsauga, prižiūri, kaip šie teisės aktai vykdomi;
 2) teikia siūlymus paslapčių
 subjekto vadovui dėl leidimų dirbti ar susipažinti su įslaptinta informacija
 išdavimo asmenims arba išduotų leidimų panaikinimo;
-3) teikia siūlymus
-bei išvadas dėl informacijos įslaptinimo pagrįstumo, slaptumo žymų keitimo,
-įslaptintos informacijos išslaptinimo ar sunaikinimo;
+3) teikia
+siūlymus bei išvadas dėl informacijos įslaptinimo pagrįstumo, slaptumo žymų
+keitimo, įslaptintos informacijos išslaptinimo ar sunaikinimo;
 4) organizuoja
 įslaptintos informacijos, kuria disponuoja paslapčių subjektas, apsaugos būklės
 tikrinimus ir teikia pasiūlymus dėl įslaptintos informacijos apsaugos
@@ -904,9 +899,9 @@ straipsnis. Leidimas dirbti ar susipažinti su įslaptinta informacija ir asmens
 patikimumo pažymėjimas
 1. Eiti
 pareigas, susijusias su Lietuvos Respublikos įslaptintos informacijos, žymimos
-slaptumo žymomis „Visiškai slaptai“, „Slaptai“ arba „Konfidencialiai“, naudojimu
-ar tokios informacijos apsauga, gali tik atitinkamus leidimus dirbti ar
-susipažinti su įslaptinta informacija turintys asmenys. Eiti pareigas,
+slaptumo žymomis „Visiškai slaptai“, „Slaptai“ arba „Konfidencialiai“,
+naudojimu ar tokios informacijos apsauga, gali tik atitinkamus leidimus dirbti
+ar susipažinti su įslaptinta informacija turintys asmenys. Eiti pareigas,
 susijusias su užsienio valstybių ar tarptautinių organizacijų įslaptintos
 informacijos, žymimos slaptumo žymų „Visiškai slaptai“, „Slaptai“ arba
 „Konfidencialiai“ atitikmenimis, naudojimu ar tokios informacijos apsauga, gali
@@ -915,16 +910,16 @@ atrinkti pareigoms, susijusioms su įslaptintos informacijos naudojimu ar jos
 apsauga, į šias pareigas gali būti skiriami prieš tai patikrinus jų
 kandidatūras ir gavus išvadą, kad asmuo atitinka šio Įstatymo 16 straipsnio 1
 dalyje nurodytas sąlygas.
-2. Pagal
-pareigas susipažinti su įslaptinta informacija ir ja naudotis gali Respublikos
+2. Pagal pareigas
+susipažinti su įslaptinta informacija ir ja naudotis gali Respublikos
 Prezidentas, Seimo Pirmininkas ir Ministras Pirmininkas.
 3. Atliekant
 ikiteisminį tyrimą ir nagrinėjant baudžiamąją bylą, kurių medžiagoje yra
 įslaptintos informacijos, įtariamasis (kaltinamasis) ir įtariamojo
 (kaltinamojo) gynėjai Baudžiamojo proceso kodekso nustatyta tvarka turi teisę
 susipažinti su bylos medžiagoje esančia įslaptinta informacija, išskyrus
-nukentėjusiojo ar liudytojo, kuriam taikomas anonimiškumas, asmens tapatybę
-padedančius nustatyti duomenis.
+nukentėjusiojo ar liudytojo, kuriam taikomas anonimiškumas, asmens tapatybę padedančius
+nustatyti duomenis.
 4. Šio
 straipsnio 3 dalyje išvardyti asmenys, prieš jiems suteikiant teisę susipažinti
 su įslaptinta informacija, yra įspėjami dėl baudžiamosios atsakomybės už
@@ -941,12 +936,12 @@ susipažinti, jeigu tokia informacija yra būtina atliekant jam pavestas
 funkcijas ar užduotis.
 6. Išimtiniais
 atvejais, nustatytais NATO norminiuose dokumentuose, reglamentuojančiuose
-įslaptintos informacijos apsaugą, asmeniui, neturinčiam asmens patikimumo
-pažymėjimo, paslapčių subjekto vadovas gali išduoti rašytinį laikiną leidimą
-susipažinti su Lietuvai perduota NATO įslaptinta informacija, jei tokio asmens
-lojalumas Lietuvos valstybei ir patikimumas nekelia abejonių. Paslapčių
-subjekto vadovo išduotame leidime privalo būti nurodyta, su kokia įslaptinta
-informacija asmeniui suteikiama teisė susipažinti.
+įslaptintos informacijos apsaugą, asmeniui, neturinčiam asmens patikimumo pažymėjimo,
+paslapčių subjekto vadovas gali išduoti rašytinį laikiną leidimą susipažinti su
+Lietuvai perduota NATO įslaptinta informacija, jei tokio asmens lojalumas
+Lietuvos valstybei ir patikimumas nekelia abejonių. Paslapčių subjekto vadovo
+išduotame leidime privalo būti nurodyta, su kokia įslaptinta informacija
+asmeniui suteikiama teisė susipažinti.
 7. Paslapčių
 subjektai gali išduoti asmenims leidimus dirbti ar susipažinti su įslaptinta
 informacija tik gavę Valstybės saugumo departamento išvadą, kad asmuo atitinka
@@ -1041,20 +1036,20 @@ kurių jis netinka darbui su įslaptinta informacija;
 18) turi
 psichinės veiklos sutrikimų ar kitų sveikatos būklės sutrikimų, galinčių riboti
 jo gebėjimus, neigiamai veikti jo veiksmus.
-3. Asmenims, turintiems
-leidimus ar asmens patikimumo pažymėjimus, suteikiančius teisę dirbti ar
-susipažinti su informacija, žymima aukštesnio laipsnio slaptumo žyma, atskiras
-leidimas ar patikimumo pažymėjimas dirbti ar susipažinti su informacija, žymima
-žemesnio laipsnio slaptumo žyma, nereikalingas.
+3. Asmenims,
+turintiems leidimus ar asmens patikimumo pažymėjimus, suteikiančius teisę
+dirbti ar susipažinti su informacija, žymima aukštesnio laipsnio slaptumo žyma,
+atskiras leidimas ar patikimumo pažymėjimas dirbti ar susipažinti su
+informacija, žymima žemesnio laipsnio slaptumo žyma, nereikalingas.
 4. Asmeniui
 prireikus dirbti ar susipažinti su įslaptinta informacija, žymima aukštesne
-slaptumo žyma, negu asmeniui yra išduotas leidimas arba asmens patikimumo
-pažymėjimas, jo kandidatūra tikrinama iš naujo.
-5. Asmens patikimumo
-pažymėjimas ir leidimas dirbti ar susipažinti su įslaptinta informacija, žymima
-slaptumo žyma “Visiškai slaptai”, išduodamas ne ilgesniam kaip 5 metų terminui,
-o su įslaptinta informacija, žymima slaptumo žymomis „Slaptai“,
-„Konfidencialiai“ – ne ilgesniam kaip 10 metų terminui. Šis terminas
+slaptumo žyma, negu asmeniui yra išduotas leidimas arba asmens patikimumo pažymėjimas,
+jo kandidatūra tikrinama iš naujo.
+5. Asmens
+patikimumo pažymėjimas ir leidimas dirbti ar susipažinti su įslaptinta
+informacija, žymima slaptumo žyma “Visiškai slaptai”, išduodamas ne ilgesniam
+kaip 5 metų terminui, o su įslaptinta informacija, žymima slaptumo žymomis
+„Slaptai“, „Konfidencialiai“ – ne ilgesniam kaip 10 metų terminui. Šis terminas
 skaičiuojamas nuo Valstybės saugumo departamento sutikimo išduoti tokį leidimą
 pasirašymo dienos arba nuo kandidatūros tikrinimą atlikusios institucijos
 išvados pateikimo dienos, kai leidimas dirbti ar susipažinti su įslaptinta
@@ -1069,16 +1064,16 @@ nustatytiems terminams, jeigu kyla įtarimas, kad atsirado šio straipsnio 2
 dalyje numatytų aplinkybių. Pakartotinio patikrinimo metu paslapčių subjekto
 vadovo sprendimu asmeniui gali būti uždrausta dirbti su įslaptinta informacija.
 7. Sprendimą dėl
-leidimo dirbti ar susipažinti su įslaptinta informacija neišdavimo, asmens patikimumo
-pažymėjimo neišdavimo, Valstybės saugumo departamento prieštaravimą, kad
-asmeniui būtų išduotas toks leidimas, taip pat kandidatūrą tikrinančių
+leidimo dirbti ar susipažinti su įslaptinta informacija neišdavimo, asmens
+patikimumo pažymėjimo neišdavimo, Valstybės saugumo departamento prieštaravimą,
+kad asmeniui būtų išduotas toks leidimas, taip pat kandidatūrą tikrinančių
 institucijų sprendimą nutraukti kandidatūros tikrinimą, nustačius šio
 straipsnio 2 dalyje nurodytas aplinkybes, per 30 darbo dienų nuo tokio
 sprendimo gavimo dienos pats asmuo arba paslapčių subjektas turi teisę apskųsti
-Paslapčių apsaugos koordinavimo komisijai. Prireikus ši komisija įpareigoja
-kandidatūros tikrinimą atlikusias institucijas surinkti ir pateikti papildomus
-duomenis apie tokį asmenį. Paslapčių apsaugos koordinavimo komisijos sprendimas
-paslapčių subjektui yra privalomas.
+Paslapčių apsaugos koordinavimo komisijai. Prireikus ši komisija įpareigoja kandidatūros
+tikrinimą atlikusias institucijas surinkti ir pateikti papildomus duomenis apie
+tokį asmenį. Paslapčių apsaugos koordinavimo komisijos sprendimas paslapčių
+subjektui yra privalomas.
 8. Asmenims,
 kurių darbas susijęs su tarnybos paslaptį sudarančios informacijos, žymimos
 slaptumo žyma „Riboto naudojimo“, naudojimu ar tokios informacijos apsauga,
@@ -1125,17 +1120,17 @@ tarnyba ir Valstybės saugumo departamentas;
 operatyvinės veiklos dalyvių, įslaptintų žvalgybos tarnautojų ir žvalgybos
 slaptųjų bendradarbių – patys paslapčių subjektai;
 5) Valstybės
-saugumo departamentas, jei leidimą dirbti ar susipažinti su įslaptinta
-informacija arba asmens patikimumo pažymėjimą pretenduoja gauti asmuo,
-nenurodytas šios dalies 1–4 punktuose.
+saugumo departamentas, jei leidimą dirbti ar susipažinti su įslaptinta informacija
+arba asmens patikimumo pažymėjimą pretenduoja gauti asmuo, nenurodytas šios
+dalies 1–4 punktuose.
 4. Jeigu
 kandidatūrą patikrino Antrasis operatyvinių tarnybų departamentas prie Krašto
 apsaugos ministerijos, vidaus reikalų ministro įgaliotos institucijos ar
 Specialiųjų tyrimų tarnyba ir patikrinimo metu nebuvo nustatytos aplinkybės,
 nurodytos šio Įstatymo 16 straipsnio 2 dalyje, asmens užpildytas klausimynas,
 autobiografija ir atlikto tikrinimo išvados pateikiamos Valstybės saugumo
-departamentui. Valstybės saugumo departamentas įvertina atlikto tikrinimo rezultatus
-pagal informaciją, kuria jis disponuoja, prireikus surenka papildomą
+departamentui. Valstybės saugumo departamentas įvertina atlikto tikrinimo
+rezultatus pagal informaciją, kuria jis disponuoja, prireikus surenka papildomą
 informaciją arba rekomenduoja tai padaryti kandidatūrą tikrinusioms
 institucijoms ir teikia paslapčių subjektui sutikimą arba motyvuotą
 prieštaravimą dėl galimybės asmeniui išduoti atitinkamos kategorijos leidimą
@@ -1208,8 +1203,8 @@ asmenų.
 straipsnis. Leidimo dirbti ar susipažinti su įslaptinta informacija ir asmens
 patikimumo pažymėjimo panaikinimas
 1. Leidimas
-dirbti ar susipažinti su įslaptinta informacija ir asmens patikimumo pažymėjimas
-panaikinamas, jeigu:
+dirbti ar susipažinti su įslaptinta informacija ir asmens patikimumo
+pažymėjimas panaikinamas, jeigu:
 1) asmuo
 atsisako arba netenka Lietuvos Respublikos pilietybės;
 2) asmuo daugiau
@@ -1247,10 +1242,10 @@ atlikusias institucijas surinkti ir pateikti papildomų duomenų apie tokį
 asmenį. Paslapčių apsaugos koordinavimo komisijos sprendimas paslapčių
 subjektui yra privalomas.
 6. Leidimo
-dirbti ar susipažinti su įslaptinta informacija arba asmens patikimumo
-pažymėjimo panaikinimas neatleidžia asmens nuo įsipareigojimo neatskleisti
-tarnybos metu sužinotos įslaptintos informacijos, taip pat nuo atsakomybės už
-tokios informacijos atskleidimą.
+dirbti ar susipažinti su įslaptinta informacija arba asmens patikimumo pažymėjimo
+panaikinimas neatleidžia asmens nuo įsipareigojimo neatskleisti tarnybos metu
+sužinotos įslaptintos informacijos, taip pat nuo atsakomybės už tokios
+informacijos atskleidimą.
 
 19
 straipsnis. Asmens, kuriam yra išduotas leidimas dirbti ar susipažinti su
@@ -1401,9 +1396,9 @@ dauginami ar kopijuojami tik raštišku paslapčių subjekto vadovo arba jo
 įgalioto asmens sprendimu, gavus rašytinį informacijos rengėjo sutikimą;
 4) kopijuojant
 registruojami ir sunumeruojami;
-5) įslaptintos informacijos
-gavėjo gali būti perduodami kitam paslapčių subjektui tik esant rašytiniam
-informacijos rengėjo sutikimui;
+5) įslaptintos
+informacijos gavėjo gali būti perduodami kitam paslapčių subjektui tik esant
+rašytiniam informacijos rengėjo sutikimui;
 6) vykdytojams
 perduodami pasirašytinai, apie perdavimo faktą pažymint įslaptintos
 informacijos registracijos laikmenose;
@@ -1441,8 +1436,8 @@ straipsnis. Susipažinimas su įslaptinta informacija, kuria disponuoja kitas
 paslapčių subjektas
 1. Asmeniui
 teisę susipažinti su įslaptinta informacija, žymima slaptumo žymomis „Visiškai
-slaptai“, „Slaptai“ ar „Konfidencialiai“, kuria disponuoja kitas paslapčių
-subjektas, vadovaudamasis principu „Būtina žinoti“, suteikia šia informacija
+slaptai“, „Slaptai“ ar „Konfidencialiai“, kuria disponuoja kitas paslapčių subjektas,
+vadovaudamasis principu „Būtina žinoti“, suteikia šia informacija
 disponuojančio paslapčių subjekto vadovas. Asmuo privalo pateikti institucijos,
 kurioje dirba, vadovo tikslinį siuntimą. Siuntime turi būti patvirtinta, kad
 asmuo turi leidimą dirbti ar susipažinti su atitinkama slaptumo žyma pažymėta
@@ -1514,8 +1509,8 @@ subjektas, kuriame dirbama su įslaptinta informacija arba tokia informacija yra
 saugoma, turi parengti ir patvirtinti įslaptintos informacijos evakuacijos arba
 sunaikinimo planus karo padėties ar ekstremalių situacijų atveju.
 2. Planuose turi
-būti nustatyta įslaptintos informacijos evakuacijos arba sunaikinimo eiliškumo tvarka
-iškilus realiai grėsmei prarasti ar atskleisti įslaptintą informaciją.
+būti nustatyta įslaptintos informacijos evakuacijos arba sunaikinimo eiliškumo
+tvarka iškilus realiai grėsmei prarasti ar atskleisti įslaptintą informaciją.
 Pirmiausia evakuojama arba naikinama aukštesnę slaptumo žymą turinti įslaptinta
 informacija.
 
@@ -1531,8 +1526,8 @@ trejus metus paslapčių subjekto vadovo įgalioti asmenys turi atlikti
 patikrinimą. Patikrinimo išvados įforminamos aktu. Jį tvirtina paslapčių
 subjekto vadovas.
 3. Įslaptintos
-informacijos, pažymėtos slaptumo žyma „Riboto naudojimo“, patikrinimo periodiškumą
-nustato paslapčių subjektas.
+informacijos, pažymėtos slaptumo žyma „Riboto naudojimo“, patikrinimo
+periodiškumą nustato paslapčių subjektas.
 4. Patikrinimo
 tikslas – nustatyti, ar įslaptinta informacija nėra prarasta arba sugadinta.
 5. Laikoma, kad
@@ -1573,15 +1568,15 @@ subjektų įgaliotus asmenis su įslaptinta informacija, žymima slaptumo žyma
 7) šio Įstatymo
 27 straipsnyje nustatytais terminais organizuoja įslaptintos informacijos
 patikrinimą;
-8) organizuoja įslaptintų
-dokumentų naikinimo procesą.
+8) organizuoja
+įslaptintų dokumentų naikinimo procesą.
 
 29 straipsnis.
 Įslaptintos informacijos administravimo reglamentavimas
 Smulkesnę
-įslaptintos informacijos rengimo, įforminimo, siuntimo, gabenimo, gavimo,
-dauginimo, naikinimo bei apskaitos tvarką, vadovaudamasi šio Įstatymo penktojo
-skirsnio nuostatomis, nustato Vyriausybė.
+įslaptintos informacijos rengimo, įforminimo, siuntimo, gabenimo, gavimo, dauginimo,
+naikinimo bei apskaitos tvarką, vadovaudamasi šio Įstatymo penktojo skirsnio
+nuostatomis, nustato Vyriausybė.
 
 ŠEŠTASIS
 SKIRSNIS
@@ -1662,14 +1657,14 @@ arba su tokia informacija dirbama. Administracinėje saugumo zonoje saugoma
 3. II klasės
 saugumo zona – teritorijos ir patalpos, kuriose saugoma informacija, žymima
 slaptumo žyma „Konfidencialiai“ ir aukštesnėmis slaptumo žymomis, arba su tokia
-informacija dirbama, taip pat patalpos, į kurias patekus galima tiesiogiai
-prieiti prie šios saugumo zonos elektroninių apsaugos priemonių centrinio
-valdymo. II klasės saugumo zonoje saugoma įslaptinta informacija, žymima
-slaptumo žyma „Slaptai“ arba „Visiškai slaptai“, turi būti laikoma seifuose,
-turinčiuose individualius vartotojų kodinius bei mechaninius užraktus, ar
-specialiai tokiai informacijai saugoti skirtose saugyklose. II klasės saugumo
-zonoje saugoma įslaptinta informacija, žymima slaptumo žyma „Konfidencialiai“,
-turi būti laikoma metalinėse spintose arba seifuose.
+informacija dirbama, taip pat patalpos, į kurias patekus galima tiesiogiai prieiti
+prie šios saugumo zonos elektroninių apsaugos priemonių centrinio valdymo. II
+klasės saugumo zonoje saugoma įslaptinta informacija, žymima slaptumo žyma
+„Slaptai“ arba „Visiškai slaptai“, turi būti laikoma seifuose, turinčiuose
+individualius vartotojų kodinius bei mechaninius užraktus, ar specialiai tokiai
+informacijai saugoti skirtose saugyklose. II klasės saugumo zonoje saugoma
+įslaptinta informacija, žymima slaptumo žyma „Konfidencialiai“, turi būti
+laikoma metalinėse spintose arba seifuose.
 4. II klasės
 saugumo zonai keliami šie reikalavimai:
 1) turi būti
@@ -1696,10 +1691,10 @@ informacija, žymima slaptumo žyma „Visiškai slaptai“, įėjimas į zoną 
 įėjimai į zonoje esančias patalpas turi būti stebimi vaizdo kameromis, turi
 būti kaupiamas 30 kalendorinių dienų vaizdo archyvas.
 5. I klasės
-saugumo zona – patalpos, kuriose dirbama ar saugoma informacija, žymima
-slaptumo žyma „Konfidencialiai“ ir aukštesnėmis slaptumo žymomis. Į jas patekus
-galima tiesiogiai prieiti prie jose saugomos informacijos, taip pat prie šios
-saugumo zonos elektroninių apsaugos priemonių centrinio valdymo.
+saugumo zona – patalpos, kuriose dirbama ar saugoma informacija, žymima slaptumo
+žyma „Konfidencialiai“ ir aukštesnėmis slaptumo žymomis. Į jas patekus galima
+tiesiogiai prieiti prie jose saugomos informacijos, taip pat prie šios saugumo
+zonos elektroninių apsaugos priemonių centrinio valdymo.
 6. I klasės
 saugumo zonai keliami šie reikalavimai:
 1) šio
@@ -1737,15 +1732,16 @@ neliečiamumui išsaugoti.
 32
 straipsnis. Atsakingo asmens funkcijos įgyvendinant įslaptintos informacijos
 fizinę apsaugą
-Atsakingas asmuo:
+Atsakingas
+asmuo:
 1) užtikrina,
 kad teritorijose ir patalpose, kuriose dirbama su įslaptinta informacija ar
 kuriose ji saugoma, būtų įdiegtos ir tinkamai veiktų reikiamos fizinės apsaugos
 priemonės;
-2) rengia
-fizinės apsaugos procedūras reglamentuojančius dokumentus, kontroliuoja, kaip
-laikomasi nustatytų procedūrų, periodiškai atlieka taikomų fizinės apsaugos
-priemonių patikrinimus;
+2) rengia fizinės
+apsaugos procedūras reglamentuojančius dokumentus, kontroliuoja, kaip laikomasi
+nustatytų procedūrų, periodiškai atlieka taikomų fizinės apsaugos priemonių
+patikrinimus;
 3) organizuoja
 darbuotojų apmokymus;
 4) teikia
@@ -1782,8 +1778,8 @@ paskelbtuose konkursuose dėl įslaptinto sandorio sudarymo, jei užsienio
 valstybė arba tarptautinė organizacija reikalauja jų patikimumą patvirtinančių
 pažymėjimų, taikomi šio Įstatymo 35 straipsnio reikalavimai.
 4. Užsienio
-valstybėse veikiančios ir ten registruotos įmonės, įstaigos ar organizacijos
-gali dalyvauti Lietuvos Respublikos paslapčių subjektų paskelbtuose konkursuose
+valstybėse veikiančios ir ten registruotos įmonės, įstaigos ar organizacijos gali
+dalyvauti Lietuvos Respublikos paslapčių subjektų paskelbtuose konkursuose
 sudaryti įslaptintą sandorį, kurį vykdant bus perduodama Lietuvos Respublikos
 įslaptinta informacija, žymima slaptumo žymomis „Visiškai slaptai“, „Slaptai“
 arba „Konfidencialiai“, jeigu jos atitinka tose valstybėse keliamus įslaptintų
@@ -1792,10 +1788,10 @@ pateikia atitinkamą išvadą.
 
 34
 straipsnis. Įslaptintos informacijos apsauga įslaptinto sandorio vykdymo metu
-1. Paslapčių
-subjektai, sudarę įslaptintą sandorį, privalo kontroliuoti, kaip rangovas ar
-subrangovas vykdo perduotos ar sandorio metu sukurtos įslaptintos
-informacijos apsaugos reikalavimus.
+1. Paslapčių subjektai,
+sudarę įslaptintą sandorį, privalo kontroliuoti, kaip rangovas ar subrangovas
+vykdo perduotos ar sandorio metu sukurtos įslaptintos informacijos apsaugos
+reikalavimus.
 2. Įslaptintas
 sandoris gali būti vienašališkai nutrauktas, jei rangovas ar subrangovas
 nevykdo nustatytų įslaptintos informacijos apsaugos reikalavimų.
@@ -1809,13 +1805,13 @@ sukurtą įslaptintą informaciją.
 1. Įslaptintų
 sandorių saugumą užtikrinanti institucija atlieka tikrinimą dėl rangovo
 (subrangovo) patikimumo, išduoda įmonės patikimumo pažymėjimą, išduotą
-pažymėjimą panaikina ir kontroliuoja, kaip rangovai ar subrangovai atitinka įslaptintų
-sandorių saugumo reikalavimus iki pasirašant įslaptintą sandorį, kaip laikosi
-šių reikalavimų įslaptintą sandorį vykdydami ir baigdami.
+pažymėjimą panaikina ir kontroliuoja, kaip rangovai ar subrangovai atitinka
+įslaptintų sandorių saugumo reikalavimus iki pasirašant įslaptintą sandorį,
+kaip laikosi šių reikalavimų įslaptintą sandorį vykdydami ir baigdami.
 2. Įmonės patikimumo tikrinimo
-tikslas – nustatyti, ar su rangovu gali būti sudarytas įslaptintas sandoris užtikrinant
-tinkamą įslaptintos informacijos apsaugą. Šio tikrinimo metu negali būti
-naudojami operatyvinės veiklos metodai ir priemonės, išskyrus operatyvinę
+tikslas – nustatyti, ar su rangovu gali būti sudarytas įslaptintas sandoris
+užtikrinant tinkamą įslaptintos informacijos apsaugą. Šio tikrinimo metu negali
+būti naudojami operatyvinės veiklos metodai ir priemonės, išskyrus operatyvinę
 apklausą ir duomenų, esančių operatyvinėje įskaitoje, peržiūrą.
 3. Atlikus šio straipsnio 8–10
 dalyse nustatytą tikrinimą, įmonės patikimumą patvirtinančius pažymėjimus
@@ -1891,15 +1887,15 @@ teisinė registracija;
 3) rangovo
 (subrangovo) finansinė būklė ir padaryti įstatymų pažeidimai, rangovo
 (subrangovo) darbuotojų ar savininkų padarytos korupcinės veikos;
-4) rangovo
-(subrangovo) verslo ryšiai, ryšiai su kriminaliniais elementais ir užsienio
-valstybių specialiosiomis tarnybomis, kurių veikla yra priešiška Lietuvos
-valstybės interesams;
+4) rangovo (subrangovo)
+verslo ryšiai, ryšiai su kriminaliniais elementais ir užsienio valstybių
+specialiosiomis tarnybomis, kurių veikla yra priešiška Lietuvos valstybės
+interesams;
 5) įslaptintos
 informacijos apsaugos užtikrinimo galimybės;
 6) darbuotojų,
-kurie pretenduoja gauti leidimus dirbti ar susipažinti su įslaptinta informacija
-ar asmens patikimumo pažymėjimus, patikimumas.
+kurie pretenduoja gauti leidimus dirbti ar susipažinti su įslaptinta
+informacija ar asmens patikimumo pažymėjimus, patikimumas.
 9. Rangovas ar
 subrangovas įslaptintų sandorių saugumą užtikrinančioms institucijoms turi
 pateikti duomenis apie praėjusių finansinių metų finansinę veiklą, taip pat
@@ -1908,11 +1904,11 @@ kitą įslaptintų sandorių saugumą užtikrinančių institucijų prašomą in
 apie rangovo ar subrangovo finansinius įsiskolinimus, padarytus finansinius
 pažeidimus įslaptintų sandorių saugumą užtikrinančioms institucijoms teikia
 mokesčių administratoriai.
-11. Įslaptintų sandorių
-saugumą užtikrinančios institucijos turi teisę gauti iš valstybės, savivaldybės
-institucijų, bankų ir kitų juridinių asmenų visą reikiamą informaciją,
-susijusią su rangovo ar subrangovo bei jo darbuotojų tikrinimu dėl įmonės
-patikimumo pažymėjimo išdavimo.
+11. Įslaptintų
+sandorių saugumą užtikrinančios institucijos turi teisę gauti iš valstybės,
+savivaldybės institucijų, bankų ir kitų juridinių asmenų visą reikiamą
+informaciją, susijusią su rangovo ar subrangovo bei jo darbuotojų tikrinimu dėl
+įmonės patikimumo pažymėjimo išdavimo.
 12. Įmonės
 patikimumą patvirtinantis pažymėjimas galioja tik konkretaus įslaptinto
 sandorio vykdymo metu. Įmonės patikimumą patvirtinantis pažymėjimas gali būti
@@ -2164,8 +2160,8 @@ sistemas ir tinklus, reikalingus gauti leidimui saugoti, apdoroti ar perduoti
 5) užtikrinti,
 kad ADA sistemose ir tinkluose dirbtų vartotojai, kuriems suteikta teisė
 susipažinti su ADA sistemose ar tinkluose saugoma, apdorojama, perduodama
-informacija, kuri susijusi su jų pareigų vykdymu, taip pat kontroliuoti
-vartotojų veiksmus;
+informacija, kuri susijusi su jų pareigų vykdymu, taip pat kontroliuoti vartotojų
+veiksmus;
 6) vykdyti
 vartotojams suteiktų slaptažodžių ir (ar) vartotojų tapatybės nustatymo
 įrenginių administravimo kontrolę;
@@ -2217,9 +2213,9 @@ paslapčių subjektams dėl įslaptintos informacijos apsaugos.
 2. Įslaptintos
 informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos kontrolę vykdo
 šia informacija disponuojantys paslapčių subjektai.
-3. Asmenys, kontroliuojantys
-įslaptintos informacijos apsaugą, privalo turėti leidimus dirbti ar susipažinti
-su įslaptinta informacija, žymima slaptumo žyma „Visiškai slaptai“. Asmenys,
+3. Asmenys, kontroliuojantys įslaptintos
+informacijos apsaugą, privalo turėti leidimus dirbti ar susipažinti su
+įslaptinta informacija, žymima slaptumo žyma „Visiškai slaptai“. Asmenys,
 kontroliuojantys kitų valstybių ar tarptautinių organizacijų Lietuvos
 Respublikai perduotos įslaptintos informacijos apsaugą, privalo turėti
 atitinkamus asmens patikimumo pažymėjimus.
@@ -2281,8 +2277,9 @@ SKIRSNIS
 ATSAKOMYBĖ
 
 46
-straipsnis. Atsakomybė už neteisėtą disponavimą įslaptinta informacija, įslaptintos
-informacijos atskleidimą, praradimą, pagrobimą ar kitokį neteisėtą įgijimą
+straipsnis. Atsakomybė už neteisėtą disponavimą įslaptinta informacija,
+įslaptintos informacijos atskleidimą, praradimą, pagrobimą ar kitokį neteisėtą
+įgijimą
 Asmuo už
 neteisėtą disponavimą įslaptinta informacija, įslaptintos informacijos
 atskleidimą, praradimą, pagrobimą ar kitokį neteisėtą įgijimą arba kitus
@@ -2315,24 +2312,24 @@ __________________
 Pakeitimai:
 
 1.
-Lietuvos Respublikos
-Seimas, Įstatymas
+Lietuvos
+Respublikos Seimas, Įstatymas
 Nr. VIII-1584, 00.03.21, Žin., 2000,
 Nr.27-713 (00.03.31)
 VALSTYBĖS IR
 TARNYBOS PASLAPČIŲ ĮSTATYMO 15 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 
 2.
-Lietuvos Respublikos
-Seimas, Įstatymas
+Lietuvos
+Respublikos Seimas, Įstatymas
 Nr. VIII-1699, 00.05.23, Žin., 2000,
 Nr.45-1297 (00.06.02)
 VALSTYBĖS IR
 TARNYBOS PASLAPČIŲ ĮSTATYMO 5 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 
 3.
-Lietuvos Respublikos
-Seimas, Įstatymas
+Lietuvos
+Respublikos Seimas, Įstatymas
 Nr. VIII-1713, 00.06.06, Žin., 2000,
 Nr.50-1433 (00.06.21)
 VALSTYBĖS IR
@@ -2409,10 +2406,17 @@ IX-1908, 7 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Įstatymas įsigalioja nuo 2004 m. gegužės 1 d.
 Įstatymo atitaisymas skelbtas: Žin., 2004, Nr. 82 (2004-05-20)
 
+12.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-2349](../../pakeitimai/2004/IX-2349.md), 2004-07-13, Žin., 2004, Nr. 116-4322 (2004-07-27)
+VALSTYBĖS
+IR TARNYBOS PASLAPČIŲ ĮSTATYMO 7 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2004-04-30)
+Aušrinė Trapinskienė (2004-07-27)
 
 autrap@lrs.lt
