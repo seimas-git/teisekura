@@ -351,8 +351,9 @@ DUOMENŲ SUBJEKTO TEISĖS
 
 3. Atlikdama šio straipsnio 2 dalyje nurodytą paslaugą duomenų subjektui, Valstybinė duomenų apsaugos inspekcija neturi teisės rinkti Valstybės ir tarnybos paslapčių įstatyme nustatytų duomenų, kurie yra įslaptinta informacija.
 
-4. Šio straipsnio 2 dalyje nustatyta paslauga duomenų subjektui teikiama atlygintinai. Atlyginimo dydis neturi viršyti duomenų rinkimo ir teikimo paslaugos sąnaudų. Atlyginimo už paslaugą tvarką nustato Vyriausybė.
-TAR pastaba. 23 straipsnis įsigalioja nuo 2004 m. balandžio 1 d.
+4. Už šio straipsnio 2 dalyje nustatytą paslaugą duomenų subjektui imama Vyriausybės nustatyto dydžio valstybės rinkliava.
+Straipsnio dalies pakeitimai:
+[Nr. IX-2111](../../pakeitimai/2004/IX-2111.md), 2004-04-13, Žin., 2004, Nr. 60-2120 (2004-04-24), i. k. 1041010ISTA0IX-2111
 
 KETVIRTASIS SKIRSNIS
 DUOMENŲ SAUGUMAS
@@ -390,9 +391,13 @@ Asmens duomenys gali būti tvarkomi automatiniu būdu tik kai duomenų valdytoja
 
 1. Valstybinė duomenų apsaugos inspekcija atlieka išankstinę patikrą šiais atvejais:
 
-1) kai duomenų valdytojas ketina tvarkyti ypatingus asmens duomenis, išskyrus šio Įstatymo 10 straipsnyje ir 5 straipsnio 2 dalies 6 ir 7 punktuose nustatytus atvejus;
+1) kai duomenų valdytojas automatiniu būdu ketina tvarkyti ypatingus asmens duomenis, išskyrus šių duomenų tvarkymą vidaus administravimo tikslais arba šio Įstatymo 10 straipsnyje ir 5 straipsnio 2 dalies 6 ir 7 punktuose nustatytais atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2111](../../pakeitimai/2004/IX-2111.md), 2004-04-13, Žin., 2004, Nr. 60-2120 (2004-04-24), i. k. 1041010ISTA0IX-2111
 
-2) kai duomenų valdytojas ketina tvarkyti viešas duomenų rinkmenas, jei įstatymuose ar kituose teisės aktuose neapibrėžta duomenų teikimo tvarka;
+2) kai duomenų valdytojas automatiniu būdu ketina tvarkyti viešas duomenų rinkmenas, jei įstatymuose ar kituose teisės aktuose neapibrėžta duomenų teikimo tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2111](../../pakeitimai/2004/IX-2111.md), 2004-04-13, Žin., 2004, Nr. 60-2120 (2004-04-24), i. k. 1041010ISTA0IX-2111
 
 3) kai valstybės registrų ar valstybės ir savivaldybių institucijų informacinių sistemų duomenų valdytojas įgalioja duomenų tvarkytoją tvarkyti asmens duomenis, išskyrus atvejus, kai įstatymuose ar kituose teisės aktuose įtvirtinta duomenų valdytojo teisė įgalioti tvarkyti asmens duomenis konkretų duomenų tvarkytoją arba kai duomenų tvarkytojas yra duomenų valdytojo įsteigtas juridinis asmuo;
 
@@ -555,3 +560,8 @@ Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo papildymo 10(1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1296](../../pakeitimai/2003/IX-1296.md), 2003-01-21, Žin., 2003, Nr. 15-597 (2003-02-12), i. k. 1031010ISTA0IX-1296
 Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2111](../../pakeitimai/2004/IX-2111.md), 2004-04-13, Žin., 2004, Nr. 60-2120 (2004-04-24), i. k. 1041010ISTA0IX-2111
+Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 23 ir 26 straipsnių pakeitimo įstatymas
