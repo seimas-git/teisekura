@@ -79,7 +79,7 @@ Nustatytu laiku neapmokestinti mokėtojai apmokestinami ne daugiau kaip už dvej
 Mokesčio laiku nesumokėjus, už kiekvieną pavėluotą dieną imama 0,5 procento delspinigių.
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                           VYTAUTAS LANDSBERGIS
+AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                        VYTAUTAS LANDSBERGIS
 
 Vilnius, 1992 m. birželio 25 d.
 Nr. I-2675
