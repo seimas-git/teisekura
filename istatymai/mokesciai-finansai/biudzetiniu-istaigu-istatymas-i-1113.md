@@ -12,7 +12,7 @@ BIUDŽETINIŲ
 ĮSTATYMAS
 
 1995 m. gruodžio
-5 d. Nr.I-1113
+5 d. Nr. I-1113
 Vilnius
 
             1 straipsnis. Įstatymo
@@ -129,6 +129,9 @@ paskirstyti jiems skirtas biudžeto lėšas pavaldžioms įstaigoms.
             Asignavimų valdytojai
 organizuoja socialinių ekonominių programų finansavimą ir tvirtina jų išlaidų
 apmokėjimo įkainius, normas bei sąlygas.
+
+3
+dalies redakcija iki 2005 m. sausio 1 d.:
             Biudžetinių įstaigų
 asignavimų valdytojai yra atsakingi už teisingą pavaldžių įstaigų išlaidų
 sąmatų bei nebiudžetinių lėšų sąmatų sudarymą. Jie turi užtikrinti, kad
@@ -136,12 +139,22 @@ biudžetinės įstaigos laiku išmokėtų darbuotojams apskaičiuotus atlyginimu
 laiku atsiskaitytų su biudžetu ir valstybinio socialinio draudimo fondo
 įstaigomis, taip pat už įstaigose sunaudotą visų rūšių energiją ir kitas
 paslaugas.
+3
+dalies redakcija nuo 2005 m. sausio 1 d.:
+Biudžetinių
+įstaigų asignavimų valdytojai yra atsakingi už teisingą pavaldžių įstaigų
+išlaidų sąmatų bei nebiudžetinių lėšų sąmatų sudarymą. Jie turi užtikrinti, kad
+biudžetinės įstaigos laiku išmokėtų darbuotojams apskaičiuotus atlyginimus,
+laiku atsiskaitytų su biudžetu ir valstybinio socialinio draudimo fondo
+administravimo įstaigomis, taip pat už įstaigose sunaudotą visų rūšių energiją
+ir kitas paslaugas.
+
             Valstybės biudžeto
 asignavimų valdytojai turi:
             rengti pavaldžioms įstaigoms
-darbų, paslaugų, valdymo ir aptarnaujančio personalo etatų normatyvus, materialinių
-vertybių atsargų, inventoriaus, mitybos, medikamentų finansinius normatyvus ir,
-suderinę su Finansų ministerija, juos tvirtinti bei taikyti;
+darbų, paslaugų, valdymo ir aptarnaujančio personalo etatų normatyvus,
+materialinių vertybių atsargų, inventoriaus, mitybos, medikamentų finansinius
+normatyvus ir, suderinę su Finansų ministerija, juos tvirtinti bei taikyti;
             prižiūrėti apskaitos
 tvarkymą, kontroliuoti įsiskolinimus bei imtis visų priemonių jiems išvengti ir
 analizuoti pavaldžių įstaigų apyskaitas;
@@ -159,6 +172,7 @@ pakeitimai:
 Nr.
 VIII-127,
 97.02.25, Žin., 1997, Nr.20-449 (97.03.07)
+[Nr. IX-2536](../../pakeitimai/2004/IX-2536--biudzetiniu-istaigu-istatymas-i-1113.md), 2004-11-04, Žin., 2004, Nr. 171-6296 (2004-11-26)
 
             9 straipsnis. Biudžetinių
 įstaigų išlaidos
@@ -186,10 +200,9 @@ savivaldybių biudžetų, - savivaldybių vykdomosios institucijos.
 
             12 straipsnis. Materialinių
 vertybių nurašymas ir realizavimas
-            Biudžetinės įstaigos
-susidėvėjusias ar joms nereikalingas materialines vertybes nurašo ar realizuoja
-ir gautas pajamas naudoja Lietuvos Respublikos įstatymų ar Vyriausybės
-nustatyta tvarka.
+            Biudžetinės įstaigos susidėvėjusias
+ar joms nereikalingas materialines vertybes nurašo ar realizuoja ir gautas
+pajamas naudoja Lietuvos Respublikos įstatymų ar Vyriausybės nustatyta tvarka.
 Straipsnio
 pakeitimai:
 Nr.
@@ -213,8 +226,7 @@ Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS
 PREZIDENTAS                                             ALGIRDAS BRAZAUSKAS
 
-___________
-
+________________
 Pakeitimai:
 
 1.
@@ -252,6 +264,21 @@ Nr.83-2511 (00.10.04)
 BIUDŽETINIŲ ĮSTAIGŲ ĮSTATYMO 4 STRAIPSNIO PAKEITIMO IR
 PAPILDYMO ĮSTATYMAS
 
-*** Pabaiga ***
+5.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-2536](../../pakeitimai/2004/IX-2536--biudzetiniu-istaigu-istatymas-i-1113.md), 2004-11-04, Žin., 2004, Nr. 171-6296 (2004-11-26)
+VALSTYBĖS
+TARNYBOS ĮSTATYMO, VIDAUS TARNYBOS STATUTO, BIUDŽETINIŲ ĮSTAIGŲ ĮSTATYMO,
+DIPLOMATINĖS TARNYBOS ĮSTATYMO, KRAŠTO APSAUGOS SISTEMOS ORGANIZAVIMO IR KARO
+TARNYBOS ĮSTATYMO PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja nuo 2005 m. sausio 1 d.
 
-Redagavo: Aušrinė Trapinskienė (2000.10.04)
+***
+Pabaiga ***
+
+Redagavo:
+Aušrinė Trapinskienė (2004-12-06)
+
+autrap@lrs.lt
