@@ -146,7 +146,9 @@ Respublikos Prezidento dekretus Lietuvos Respublikos Konstitucijos 85 straipsnyj
 
 2) dėl aukščiausių diplomatinių rangų ir specialių vardų teikimo – Lietuvos Respublikos užsienio reikalų ministras;
 
-3) dėl aukščiausių karinių laipsnių suteikimo – Lietuvos Respublikos Ministras Pirmininkas;
+3) dėl aukščiausių karinių laipsnių suteikimo – Lietuvos Respublikos krašto apsaugos ministras;
+Straipsnio punkto pakeitimai:
+[Nr. IX-2276](../../pakeitimai/2004/IX-2276.md), 2004-06-15, Žin., 2004, Nr. 98-3631 (2004-06-24), i. k. 1041010ISTA0IX-2276
 
 4) dėl nepaprastosios padėties skelbimo – Lietuvos Respublikos Ministras Pirmininkas;
 
@@ -309,3 +311,8 @@ Lietuvos Respublikos Prezidento įstatymo 18 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1813](../../pakeitimai/2003/IX-1813.md), 2003-11-11, Žin., 2003, Nr. 112-4992 (2003-11-28), i. k. 1031010ISTA0IX-1813
 Lietuvos Respublikos Prezidento įstatymo 1, 3, 5, 7, 8, 9, 13, 15, 20 straipsnių pakeitimo ir įstatymo papildymo 21, 22, 23, 24 straipsniais įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-2276](../../pakeitimai/2004/IX-2276.md), 2004-06-15, Žin., 2004, Nr. 98-3631 (2004-06-24), i. k. 1041010ISTA0IX-2276
+Lietuvos Respublikos Prezidento įstatymo 16 straipsnio pakeitimo įstatymas
