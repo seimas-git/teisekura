@@ -54,7 +54,7 @@ PIRMASIS SKIRSNIS
 
 Visokia veikla leidžiama ir vykdoma vadovaujantis šiais pagrindiniais radiacinės saugos principais:
 
-1) jonizuojančiosios spinduliuotės šaltinių naudojimo pagrįstumo principu - visų rūšių veiklos, kurios metu naudojami jonizuojančiosios spinduliuotės šaltiniai, duodama ekonominė, socialinė ir kitokia nauda žmogui ar visuomenei turi būti didesnė, negu daroma žala žmonių sveikatai ir aplinkai;
+1) jonizuojančiosios spinduliuotės šaltinių naudojimo pagrįstumo principu - visų rūšių veiklos, kurios metu naudojami  jonizuojančiosios spinduliuotės šaltiniai, duodama ekonominė, socialinė ir kitokia nauda žmogui ar visuomenei turi būti didesnė, negu daroma žala žmonių sveikatai ir aplinkai;
 
 2) optimizavimo principu - atskirų asmenų ar visos visuomenės visokia apšvita turi būti tokia maža, kokią įmanoma pasiekti atsižvelgiant į ekonominius ir socialinius faktorius;
 
@@ -205,7 +205,7 @@ Darbuotojai privalo naudotis reikiama radiacinės saugos bei saugumo įranga, im
 
 1. Darbą, susijusį su jonizuojančiosios spinduliuotės šaltiniais, gali dirbti asmenys, vyresni kaip 18 metų.
 
-2. 16-18 metų asmenys gali atlikti darbus su jonizuojančiosios spinduliuotės šaltiniais tik turint profesinio mokymo tikslų, neviršijant Sveikatos apsaugos ministerijos nustatytų apšvitos lygių.
+2. 16-18 metų asmenys gali atlikti darbus su jonizuojančiosios spinduliuotės šaltiniais tik turint profesinio mokymo tikslų, neviršijant Sveikatos  apsaugos ministerijos nustatytų apšvitos lygių.
 
 3. Darbdavys nėščiajai privalo suteikti tokį darbą, kad vaisiaus apšvita nėštumo metu neviršytų Sveikatos apsaugos ministerijos patvirtinto gyventojų apšvitos lygio, Žmonių saugos darbe bei Darbo sutarties įstatymų nustatyta tvarka.
 
@@ -337,4 +337,4 @@ Sveikatos apsaugos ministerija iki 1999 balandžio 1 d.:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
