@@ -1,277 +1,221 @@
 Įstatymas paskelbtas: Žin. 1995, Nr. 53-1292, i. k. 0951010ISTA000I-930
 
-LIETUVOS RESPUBLIKOS
-MUZIEJŲ
-ĮSTATYMAS
+TAR pastaba. Šio Įstatymo 7 straipsnio nuostatos, susijusios su Juridinių asmenų registru, įsigalioja nuo Juridinių asmenų registro veiklos pradžios.  Iki Juridinių asmenų registro veiklos pradžios muziejai, jų dokumentai ir duomenys registruojami ir kaupiami Lietuvos Respublikos kultūros įstaigų registre.  Per vienerius metus nuo šio Įstatymo įsigaliojimo muziejai turi suderinti steigimo dokumentus su šio Įstatymo nuostatomis.  Iki šio Įstatymo įsigaliojimo įsteigti muziejai, kurie nėra juridiniai asmenys, laikomi juos įsteigusių juridinių asmenų filialais, ir jų steigimo dokumentai galioja tiek, kiek neprieštarauja Civiliniam kodeksui, šiam ir kitiems įstatymams.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1593](../../pakeitimai/2003/IX-1593.md), 2003-05-29, Žin., 2003, Nr. 59-2638 (2003-06-20), i. k. 1031010ISTA0IX-1593
+Lietuvos Respublikos muziejų įstatymo pakeitimo įstatymas
+
+Nauja redakcija nuo 2003-06-20:
+[Nr. IX-1593](../../pakeitimai/2003/IX-1593.md), 2003-05-29, Žin. 2003, Nr. 59-2638 (2003-06-20), i. k. 1031010ISTA0IX-1593
+
+LIETUVOS RESPUBLIKOS MUZIEJŲ  STATYMAS
 
 1995 m. birželio 8 d. Nr. I-930
 Vilnius
 
-Šis įstatymas apibūdina Lietuvos Respublikos muziejų fondą, nustato Lietuvos muziejų sistemą, muziejų steigimo ir likvidavimo tvarką, muziejinių vertybių apskaitą ir apsaugą, finansavimą ir valdymą.
+PIRMASIS SKIRSNIS
+Bendrosios nuostatos
 
-I. BENDROSIOS NUOSTATOS
+1 straipsnis. Įstatymo paskirtis
 
-1 straipsnis. Muziejus, muziejinė vertybė ir rinkinys
+Šis Įstatymas reglamentuoja muziejų sistemą, klasifikaciją ir rūšis, steigimą, veiklą, pabaigą ir pertvarkymą, muziejinių vertybių apskaitą ir apsaugą bei kitus su muziejų veikla susijusius santykius.
 
-Muziejus – tai visuomenei tarnaujanti ir jos bei gamtos raidą atspindinti vieša, pastovi, šio įstatymo nustatyta tvarka įregistruota kultūros įstaiga, kurios svarbiausia veikla yra kaupti, saugoti, restauruoti, tirti, eksponuoti bei populiarinti materialines ir dvasines kultūros vertybes bei gamtos objektus.
+2 straipsnis. Pagrindinės šio Įstatymo sąvokos
 
-Muziejui įstatymų nustatyta tvarka gali būti suteiktas mokslo įstaigos statusas.
+1. Muziejus – juridinis asmuo, veikiantis kaip biudžetinė, viešoji įstaiga ar kitos teisinės formos juridinis asmuo, įsteigtas įstatymų nustatyta tvarka, kurio svarbiausia veikla yra kaupti, saugoti, restauruoti, tirti, eksponuoti bei populiarinti materialines ir dvasines kultūros vertybes bei gamtos objektus.
 
-Muziejinė vertybė – archeologiniu, istoriniu, meniniu, etniniu, religiniu, mokslo, memorialiniu arba kitokiu kultūros požiūriu vertingas daiktas, muziejų kaupimo, saugojimo, tyrimo ir eksponavimo objektas.
+2. Muziejinė vertybė – archeologiniu, istoriniu, meniniu, etniniu, religiniu, mokslo, memorialiniu arba kitokiu kultūros požiūriu vertingas daiktas, muziejų kaupimo, saugojimo, tyrimo ir eksponavimo objektas.
 
-Rinkinys – bendrais požymiais susietos ir susistemintos muziejinės vertybės.
+3. Rinkinys – bendrais požymiais susietos ir susistemintos muziejinės vertybės.
 
-2 straipsnis. Muziejų veiklos teisinis reguliavimas
+4. Muziejų fondas – Lietuvos Respublikos muziejuose esantys rinkiniai, taip pat šių rinkinių muziejinės vertybės, esančios kitose valstybėse.
 
-Lietuvos muziejai savo veikloje vadovaujasi Lietuvos Respublikos Konstitucija, šiuo ir kitais Lietuvos Respublikos įstatymais, Lietuvos Respublikos Vyriausybės nutarimais, Kultūros ministerijos teisės aktais, muziejaus statutu, taip pat tarptautinėmis konvencijomis ir tarptautinėmis sutartimis.
+aNTRASIS SKIRSNIS
+Muziejų sistema, klasifikacija ir rūšys, steigimas, pabaiga ir pertvarkymas, veiklos teisinio reguliavimo pagrindai
 
-Kiekvienas muziejus, nesvarbu, ar jis turi juridinio asmens teises, veikia pagal steigėjo patvirtintą muziejaus statutą.
+3 straipsnis. Muziejų sistema
 
-3 straipsnis. Muziejaus funkcijos
+Muziejų sistemą sudaro visi juridiniai asmenys, kurie Lietuvos Respublikoje užsiima ar verčiasi materialinių ir dvasinių kultūros vertybių bei gamtos objektų kaupimu, saugojimu, restauravimu, tyrimu, eksponavimu bei populiarinimu, neatsižvelgiant į jų teisinę formą.
 
-Pagrindinės muziejaus funkcijos:
+4 straipsnis. Muziejų klasifikacija
 
-1) kaupti muziejines vertybes, papildyti jomis jau esančius ir formuoti naujus muziejaus rinkinius, kultūros ministro nustatyta tvarka priimti archeologinių kasinėjimų metu rastus radinius;
+1. Lietuvos Respublikoje muziejai skirstomi į nacionalinius, respublikinius, apskričių, savivaldybių, žinybinius ir kitus.
 
-2) užtikrinti sukauptų muziejinių vertybių apskaitą ir apsaugą bei muziejinių vertybių prieinamumą visuomenei;
+2. Nacionaliniai muziejai kaupia, saugo, tiria, restauruoja, konservuoja ir eksponuoja svarbiausius valstybės istorijos, meno, technikos, gamtos ir kitokių vertybių rinkinius. Nacionaliniam muziejui įstatymų nustatyta tvarka gali būti suteiktas mokslinių tyrimų įstaigos statusas. Nacionalinius muziejus, kaip biudžetines įstaigas, steigia Vyriausybė, o Kultūros ministerija įgyvendina jai pavestas steigėjo funkcijas. Sprendimą dėl nacionalinio muziejaus steigimo ar nacionalinio muziejaus statuso suteikimo respublikiniam muziejui priima Vyriausybė kultūros ministro teikimu. Nacionaliniai muziejai:
 
-3) tyrinėti, klasifikuoti muziejines vertybes bei rinkinius ir jų atspindimus visuomenės bei gamtos raidos procesus;
+1) atlieka Lietuvos Respublikos muziejų ir juose esančių rinkinių metodinio apsaugos, apskaitos, eksponavimo ir tyrimo centro funkcijas;
 
-4) konservuoti, restauruoti muziejines vertybes;
+2) prisideda prie muziejų darbuotojų tobulinimosi programų rengimo ir vykdymo;
 
-5) supažindinti visuomenę su muziejinėmis vertybėmis bei jų rinkiniais: rengti nuolatines ir laikinas ekspozicijas, parodas, publikuoti mokslinių tyrinėjimų rezultatus, muziejinių vertybių katalogus, rengti muziejų populiarinančius leidinius, dirbti šviečiamąjį darbą.
+3) dalyvauja kartu su Kultūros ministerijos atstovais kontroliuojant kitų muziejų veiklą ir juose esančių rinkinių apskaitą bei apsaugą;
 
-Valstybiniai muziejai Lietuvos Respublikos Vyriausybės nustatyta tvarka teikia pagalbą kultūros kilnojamųjų vertybių savininkams ir nevalstybiniams muziejams.
+4) kaupia informaciją apie savo rūšies Lietuvos Respublikos muziejuose esančius rinkinius;
 
-4 straipsnis. Muziejaus teisės
+5) kaupia informaciją apie savo rūšies muziejų muziejines vertybes, neteisėtai išvežtas iš Lietuvos, taip pat apie Lietuvos kultūros vertybes užsienyje;
 
-Neturinčio juridinio asmens teisių muziejaus teises ir pareigas nustato steigėjo patvirtintas statutas.
+6) padeda rengti muziejų veiklą reglamentuojančių teisės aktų projektus;
 
-Muziejus, turintis juridinio asmens teises, gali:
+7) rengia muziejų fondų kompiuterizuotos apskaitos programas;
 
-1) turėti einamąsias nacionalinės ir užsienio valiutos sąskaitas viename iš Lietuvos Respublikoje pasirinktų bankų, taip pat steigėjui leidus – po vieną užsienio valiutos sąskaitą bet kurioje užsienio valstybėje;
+8) kartu su švietimo įstaigomis rengia ir vykdo muziejines moksleivių mokymo programas;
 
-2) steigėjui leidus steigti filialus, turinčius savo atskirą buveinę ir galinčius steigėjo leidimu turėti einamąją sąskaitą;
+9) vykdo parodų, švietimo ir tyrimo veiklą visoje Lietuvoje.
 
-3) muziejaus statute nustatyta tvarka valdyti jam priskirtą turtą, juo naudotis ir disponuoti;
+3. Respublikiniai muziejai yra pagrindiniai specializuoti muziejai. Jie kaupia, saugo, tiria, restauruoja, konservuoja ir eksponuoja jų specializaciją atitinkančius muziejinių vertybių rinkinius. Respublikinius muziejus steigia Kultūros ministerija arba kitos ministerijos. Respublikiniai muziejai:
 
-4) sudaryti sutartis, prisiimti įsipareigojimus; steigėjui leidus sudaryti sutartis, susijusias su muziejaus turto panaudojimu;
+1) atlieka savo rūšies muziejuose esančių rinkinių apskaitos, apsaugos ir tyrimo metodinio centro funkcijas;
 
-5) nustatyti savo vidaus struktūrą;
+2) dalyvauja steigėjo atstovams kontroliuojant savo rūšies Lietuvos muziejų veiklą ir juose esančių rinkinių apskaitą bei apsaugą;
 
-6) steigėjui leidus steigti fondus bei personalines įmones;
+3) kaupia informaciją apie savo rūšies muziejuose esančius rinkinius;
 
-7) nustatyti savo teikiamų paslaugų kainas, jei jų nenustato muziejaus steigėjas;
+4) prisideda prie darbuotojų, dirbančių su atitinkamos rūšies muziejuose esančiais rinkiniais, tobulinimosi programų rengimo ir vykdymo;
 
-8) atsiskaityti už pateiktas prekes, atliktus darbus bei paslaugas bet kuria sutarta forma, neprieštaraujančia Lietuvos Respublikos įstatymams ir kitiems teisės aktams;
+5) bendradarbiauja su švietimo įstaigomis ir rengia muziejines moksleivių lavinimo programas;
 
-9) jungtis į muziejų asociacijas;
+6) visoje Lietuvoje vykdo parodų, švietimo ir tyrimo veiklą;
 
-10) turėti kitų šio įstatymo nenustatytų civilinių teisių ir pareigų, jeigu jos neprieštarauja Lietuvos Respublikos įstatymams.
+7) teikia metines veiklos ataskaitas bei darbo planus steigėjui ir Kultūros ministerijai.
 
-5 straipsnis. Lietuvos Respublikos muziejų fondas
+4. Apskričių muziejai kaupia, saugo, tiria, restauruoja, konservuoja ir eksponuoja apskrities kultūros istoriją atspindinčius muziejinių vertybių rinkinius. Apskrities muziejus steigia apskričių viršininkai. Apskričių muziejai:
 
-Lietuvos Respublikos muziejų fondą sudaro Lietuvoje esančių muziejų rinkiniai, taip pat Lietuvai priklausančios muziejinės vertybės, esančios kitose valstybėse.
+1) atlieka apskrityje esančių savivaldybių muziejų metodinio centro funkcijas;
 
-Valstybinių muziejų fondas yra valstybinė nuosavybė. Šio fondo muziejinės vertybės ankstesniems savininkams negrąžinamos.
-TAR pastaba. Pripažinti, kad Lietuvos Respublikos muziejų įstatymo 5 straipsnio 2 dalis ta apimtimi, kuria paneigiama teisė išreikalauti kultūros vertybes iš svetimo neteisėto valdymo, kai jos valstybinių muziejų fondui yra atitekusios po 1990 m. kovo 11 d., prieštarauja Lietuvos Respublikos Konstitucijos 23 straipsniui.
-Straipsnio dalies pakeitimai:
-1999-03-16, Žin., 1999, Nr. 26-740 (1999-03-19), i. k. 0991000NUTARG990487
+2) inicijuoja bendras apskrities muziejines programas, koordinuoja jų įgyvendinimą;
 
-Muziejų fondo rinkiniai skirstomi į pagrindinį ir pagalbinį fondus.
+3) kaupia informaciją apie apskrities savivaldybių muziejuose esančius rinkinius;
 
-Pagrindinį muziejų fondą sudaro muziejinės vertybės, turinčios išliekamąją vertę. Pagrindiniame fonde gali būti išskirti fondai, kuriems reikia specialios apskaitos ir apsaugos.
+4) dalyvauja apskrities kultūros vertybių apsaugos pareigūnams kontroliuojant rinkinių apskaitą ir apsaugą savivaldybių muziejuose;
 
-Pagalbinį fondą sudaro muziejinės vertybės, neturinčios išliekamosios vertės, taip pat objektai, naudojami parodoms ir ekspozicijoms apipavidalinti, informacijos, mokymo, demonstravimo ir kitiems panašiems tikslams.
+5) prisideda prie apskrityje esančių savivaldybių muziejų darbuotojų tobulinimosi programų rengimo ir vykdymo;
 
-Iš pagrindinio fondo neprofilinių, dubletinių ir pagalbinio fondo vertybių muziejuje gali būti suformuotas mainų fondas.
+6) bendradarbiauja su švietimo įstaigomis ir rengia muziejines moksleivių lavinimo programas;
 
-Muziejinių vertybių priskyrimo pagrindiniam, pagalbiniam ir mainų fondams, jų naudojimo, apskaitos ir saugojimo tvarką nustato kultūros ministro patvirtinti Lietuvos Respublikos muziejų fondo nuostatai, privalomi visiems Lietuvos Respublikoje veikiantiems muziejams.
+7) vykdo parodų, švietimo ir tyrimo veiklą visoje apskrityje;
 
-Muziejus Lietuvos Respublikos muziejų fondo nuostatų nustatyta tvarka gali deponuoti jam priklausančias vertybes fiziniams ir juridiniams asmenims, jei jie užtikrina vertybių apsaugą ir tinkamas jų saugojimo sąlygas. Deponavimo laikas ir kitos sąlygos nurodomos deponavimo akte.
+8) teikia metų veiklos ataskaitas bei darbo planus steigėjui ir Kultūros ministerijai.
 
-6 straipsnis. Muziejaus rinkinių viešumas
+5. Savivaldybių muziejai kaupia, saugo, tiria, konservuoja ir eksponuoja tam tikros savivaldybės teritorijos kultūros istoriją atspindinčius muziejinių vertybių rinkinius. Savivaldybių muziejus steigia savivaldybės. Savivaldybių muziejai:
 
-Muziejinės vertybės ekspozicijose ir parodų salėse yra prieinamos visuomenei. Ekspozicijų lankymo, muziejaus rinkinių tyrinėjimo, reprodukavimo ir publikavimo tvarką nustato Lietuvos Respublikos muziejų fondo nuostatai.
+1) dalyvauja bendrose apskričių muziejinėse programose;
 
-Muziejaus darbuotojai perduoti arba viešai skelbti informaciją apie ne muziejuje esančias privačias kolekcijas arba vertybes, su kuriomis jie susiduria atlikdami savo tarnybines pareigas, gali tik šių vertybių savininkams leidus (išskyrus atvejus, kuriuos nustato Lietuvos Respublikos įstatymai).
+2) bendradarbiauja su švietimo įstaigomis ir rengia muziejines moksleivių lavinimo programas;
 
-7 straipsnis. Atsakomybė už Lietuvos Respublikos muziejų įstatymo pažeidimus
+3) organizuoja su muziejaus veikla susijusius kultūros renginius;
 
-Pareigūnai ir kiti asmenys, pažeidę Lietuvos Respublikos muziejų įstatymą, traukiami atsakomybėn įstatymų nustatyta tvarka.
+4) teikia metų veiklos ataskaitas bei darbo planus steigėjui ir Kultūros ministerijai.
 
-Muziejaus darbuotojai ir kiti asmenys, dėl kurių kaltės dingo, buvo pagrobtos, sunaikintos ar sužalotos muziejinės vertybės, atsako įstatymų nustatyta tvarka.
+6. Žinybiniai muziejai kaupia, saugo, tiria ir eksponuoja muziejinių vertybių rinkinius, susijusius su steigėjo veiklos sritimi ir jos istorija. Žinybinius muziejus steigia viešieji juridiniai asmenys, neatsižvelgiant į jų teisinę formą. Žinybiniai muziejai:
 
-Muziejaus reikalavimams grąžinti neteisėtai juridinių arba fizinių asmenų valdomas muziejines vertybes ieškininė senatis netaikoma.
+1) dalyvauja bendrose muziejinėse programose;
 
-II. MUZIEJŲ SISTEMA. MUZIEJŲ STEIGIMO, REGISTRAVIMO, REORGANIZAVIMO IR LIKVIDAVIMO TVARKA
+2) bendradarbiauja su švietimo įstaigomis ir rengia muziejines moksleivių lavinimo programas;
 
-8 straipsnis. Muziejų sistema
+3) organizuoja su muziejaus ar jo steigėjo veikla susijusius kultūros renginius;
 
-Lietuvos Respublikos muziejų sistemą sudaro valstybiniai ir nevalstybiniai muziejai.
+4) teikia metų veiklos ataskaitas bei darbo planus steigėjui ir Kultūros ministerijai.
 
-9 straipsnis. Valstybiniai muziejai, valstybinių muziejų steigimas
+7. Kiti muziejai kaupia, saugo, tiria, restauruoja, konservuoja ir eksponuoja archeologiniu, istoriniu, meniniu, etniniu, religiniu, mokslo, memorialiniu arba kitokiu kultūros požiūriu vertingus daiktus. Kitus muziejus steigia fiziniai ar juridiniai asmenys, neatsižvelgiant į jų teisinę formą. Kiti muziejai turi teisę dalyvauti bendrose muziejinėse programose.
 
-Valstybiniai muziejai – tai muziejai, kurių steigėjai yra valstybės valdymo institucijos, savivaldybės bei kitos valstybinės įmonės, įstaigos ir organizacijos.
+5 straipsnis. Muziejų taryba
 
-Pagal rinkinių svarbą, muziejaus veiklą, steigimo tvarką ir finansavimo šaltinius valstybiniai muziejai skirstomi į nacionalinius, respublikinius, apskrities, vietinius ir žinybinius. Valstybinių muziejų funkcijas nustato Lietuvos Respublikos Vyriausybės patvirtinti Valstybinio muziejaus nuostatai.
+Muziejų taryba yra visuomeniniais pagrindais veikianti institucija, atliekanti eksperto ir konsultanto funkcijas sprendžiant muziejų politikos formavimo ir įgyvendinimo klausimus. Muziejų tarybos sudėtį ir nuostatus tvirtina kultūros ministras.
 
-Nacionalinius muziejus steigia Kultūros ministerija. Sprendimą dėl nacionalinio muziejaus steigimo arba muziejaus reorganizavimo į nacionalinį muziejų priima Lietuvos Respublikos Vyriausybė kultūros ministro teikimu.
+6 straipsnis. Muziejų rūšys
 
-Respublikinius muziejus steigia Kultūros ministerija bei kitos valstybės valdymo institucijos.
+Lietuvos Respublikoje pagal muziejuose esančių rinkinių rūšį gali veikti archeologijos, etnografijos, gamtos, istorijos, literatūros, meno, mokslo, technikos, kraštotyros, memorialiniai ir kitokie muziejai.
 
-Apskrities muziejus steigia apskričių viršininkai.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-319](../../pakeitimai/1997/VIII-319.md), 1997-06-26, Žin., 1997, Nr. 65-1546 (1997-07-09), i. k. 0971010ISTAVIII-319
+7 straipsnis. Muziejų veiklos teisinis reguliavimas
 
-Vietinius muziejus steigia savivaldybės.
+1. Lietuvos Respublikos muziejai savo veikloje vadovaujasi šiuo ir kitais įstatymais, Lietuvos Respublikos tarptautinėmis sutartimis, kitais teisės aktais bei steigimo dokumentais. Jeigu Lietuvos Respublikos tarptautinėse sutartyse nustatytos kitokios normos negu šiame Įstatyme, taikomos tarptautinių sutarčių normos.
 
-Žinybinius muziejus steigia valstybės ir savivaldybių įmonės, įstaigos ir organizacijos.
+2. Kiekvienas muziejus, neatsižvelgiant į teisinę formą, veikia pagal steigėjo patvirtintus steigimo dokumentus, kuriuose, be Juridinių asmenų registro privalomų pateikti duomenų, papildomai turi būti nurodyta:
 
-10 straipsnis. Nevalstybiniai muziejai, nevalstybinių muziejų steigimas
+1) muziejaus pavadinimo santrumpa, muziejaus filialai ir jų buveinės (adresai);
 
-Nevalstybinius muziejus steigia nevalstybinės įmonės, įstaigos, organizacijos, taip pat politinės, religinės ir visuomeninės organizacijos, visuomeniniai judėjimai bei fiziniai asmenys.
+2) muziejaus rūšis, rinkinių struktūra, rinkinių šifrai ir komplektavimo kryptys.
 
-11 straipsnis. Muziejų registravimas
+3. Muziejaus steigėjas ar muziejaus valdymo organas sprendimą dėl muziejaus pabaigos ar pertvarkymo gali priimti ne anksčiau kaip po 30 kalendorinių dienų, apie tokį sprendimą informavęs Kultūros ministeriją.
 
-Visi muziejai registruojami Lietuvos Respublikos Vyriausybės patvirtinta Kultūros įstaigų registro nuostatų nustatyta tvarka.
+TREČIASIS SKIRSNIS
+MUZIEJŲ FONDAS, MUZIEJINIŲ VERTYBIŲ APSAUGOS UŽTIKRINIMAS IR JŲ RESTAURAVIMAS
 
-12 straipsnis. Muziejų reorganizavimas
+8 straipsnis. Lietuvos Respublikos muziejų fondas
 
-Valstybinio muziejaus steigėjas, norėdamas reorganizuoti muziejų, turi parengti jo reorganizavimo projektą ir prieš 1 mėnesį iki sprendimo apie muziejaus reorganizavimą priėmimo dienos pateikti jį Kultūros ministerijai ir gauti jos leidimą reorganizuoti. Reorganizavimo projekte turi būti nurodytas muziejaus pavadinimas, adresas, reorganizavimo būdas, tikslas, terminas, reorganizavimo pagrindimas, turto įvertinimas, prievolių perėmimas ir jų terminai, reorganizuojamo bei reorganizuoto muziejaus uždaviniai ir funkcijos bei išsami informacija apie muziejinių vertybių paskirstymą. Prie reorganizavimo projekto turi būti pateiktas po reorganizavimo veiksiančio muziejaus statuto projektas.
+1. Muziejų fondo vertybės ankstesniems savininkams negrąžinamos, išskyrus atvejus, kai jos muziejų fondui yra neteisėtai atitekusios po 1990 m. kovo 11 d., taip pat jei Lietuvos Respublikos tarptautinėse sutartyse numatyta kitaip.
 
-Kultūros ministerija per 2 savaites nuo kreipimosi gavimo dienos turi priimti sprendimą dėl muziejaus reorganizavimo. Kultūros ministerijos atsisakymą leisti reorganizuoti muziejų steigėjas turi teisę apskųsti teismui.
+2. Muziejų fondo rinkiniai skirstomi į pagrindinį ir pagalbinį fondus.
 
-13 straipsnis. Muziejų likvidavimas
+3. Pagrindinį muziejų fondą sudaro muziejinės vertybės, turinčios išliekamąją vertę. Pagrindiniame fonde gali būti išskirti fondai, kuriems reikia specialios apskaitos ir apsaugos.
 
-Valstybinių muziejų steigėjai, norėdami likviduoti muziejų, turi parengti jo likvidavimo projektą ir prieš 1,5 mėnesio iki sprendimo apie muziejaus likvidavimą priėmimo dienos pateikti jį Kultūros ministerijai ir gauti jos leidimą likviduoti. Likvidavimo projekte turi būti nurodytas muziejaus pavadinimas, adresas, likvidavimo terminas, likvidavimo pagrindimas, turto įvertinimas, išsami informacija apie numatomą muziejinių vertybių ir kitokio turto panaudojimą.
+4. Pagalbinį fondą sudaro muziejinės vertybės, neturinčios išliekamosios vertės, taip pat objektai, naudojami parodoms ir ekspozicijoms apipavidalinti, informacijos, mokymo, demonstravimo ir panašiems tikslams.
 
-Kultūros ministerija per 1 mėnesį nuo kreipimosi gavimo dienos turi priimti sprendimą dėl muziejaus likvidavimo. Kultūros ministerijos atsisakymą leisti likviduoti muziejų steigėjas turi teisę apskųsti teismui.
+5. Iš pagrindinio fondo neprofilinių, dubletinių ir pagalbinio fondo vertybių muziejuje gali būti sudarytas mainų fondas.
 
-Steigėjas, gavęs Kultūros ministerijos sutikimą likviduoti muziejų, turi sudaryti komisiją likviduojamo muziejaus rinkinių panaudojimo klausimams spręsti. Į komisiją turi būti įtraukti Kultūros ministerijos ir likviduojamo muziejaus atstovai.
+6. Muziejinių vertybių priskyrimo pagrindiniam, pagalbiniam ir mainų fondams, jų apskaitos, saugojimo, restauravimo ir naudojimo tvarką bei saugojimo sąlygas nustato kultūros ministro patvirtinta Muziejuose esančių rinkinių apsaugos, apskaitos ir saugojimo instrukcija.
 
-Likviduojamo valstybinio muziejaus muziejinės vertybės gali būti perduotos tik kitiems valstybiniams muziejams.
+9 straipsnis. Muziejinių vertybių apsauga ir jos kontrolė
 
-Jei likviduojama valstybės institucija, turinti žinybinį muziejų, šis muziejus likviduojamas arba reorganizuojamas pagal šio įstatymo 11 ir 12 straipsnių reikalavimus.
+1. Muziejus privalo užtikrinti muziejinių vertybių apskaitą ir apsaugą.
 
-Nevalstybiniai muziejai likviduojami steigėjo sprendimu, prieš 1 mėnesį apie tai pranešus Kultūros ministerijai. Likviduojamo nevalstybinio muziejaus muziejinių vertybių panaudojimo klausimus sprendžia steigėjas. Įsigyti parduodamas likviduojamo nevalstybinio muziejaus muziejines vertybes pirmumo teisę turi valstybiniai muziejai.
+2. Tikrinti muziejinių vertybių apskaitą ir apsaugą muziejuose turi teisę muziejaus steigėjas, Kultūros ministerija ir kitos įstatymų įgaliotos kontrolės institucijos.
 
-14 straipsnis. Muziejaus turtas, muziejaus steigėjo pareigos ir atsakomybė
+10 straipsnis. Muziejinių vertybių konservavimas ir restauravimas
 
-Muziejaus turtą gali sudaryti muziejinės vertybės, pastatai ir patalpos, kitos pagrindinės priemonės, kilnojamasis turtas, finansiniai ištekliai ir kitas su muziejaus veikla susijęs turtas. Valstybiniai muziejai jiems priskirtą turtą valdo ir juo naudojasi neatlygintinai, privalo jį tausoti bei saugoti.
+Konservuoti ir restauruoti muziejines vertybes turi teisę atestuoti restauratoriai (asmenys, Lietuvos Respublikoje arba užsienyje įgiję restauratoriaus profesinę kvalifikaciją, turintys Lietuvos Respublikos kultūros ministro suteiktą arba teisės aktų nustatyta tvarka pripažintą restauratoriaus kvalifikaciją), taip pat atestuotų restauratorių vadovaujami asmenys.
 
-Nacionalinių, respublikinių ir apskričių muziejų nuomojami pastatai ir patalpos yra šių muziejų balansuose.
+11 straipsnis. Muziejų perkėlimas iš užimamų patalpų
 
-Valstybinių muziejų pastatai ir patalpos neprivatizuojamos.
+Muziejus galima perkelti iš užimamų patalpų tik į geresnes, muziejaus funkcijoms atlikti tinkamas, patalpas, išskyrus šio Įstatymo 4 straipsnio 6 ir 7 dalyse nurodytus muziejus.
 
-Muziejaus steigėjas kontroliuoja muziejaus veiklą, atsako už tai, kad jis turėtų reikiamų lėšų, kvalifikuotų specialistų, materialinę bazę bei tinkamas muziejaus funkcijoms atlikti patalpas.
+KETVIRTASIS SKIRSNIS
+MUZIEJŲ FINANSAVIMAS
 
-III. MUZIEJINIŲ VERTYBIŲ APSAUGOS UŽTIKRINIMAS IR JŲ RESTAURAVIMAS
+12 straipsnis. Muziejų finansavimas ir lėšos
 
-15 straipsnis. Muziejinių vertybių apsauga ir apsaugos kontrolė
+1. Nacionaliniai muziejai finansuojami iš Lietuvos valstybės biudžeto pagal asignavimų valdytojų patvirtintas sąmatas, laikantis Finansų ministerijos nustatytų finansavimo taisyklių ir iždo procedūrų. Nacionaliniam muziejui išlaikyti skiriami asignavimai Lietuvos valstybės biudžete atskira eilute.
 
-Muziejus privalo užtikrinti muziejinių vertybių apskaitą ir apsaugą. Muziejinės vertybės turi būti saugomos bei eksponuojamos tinkamai įrengtose patalpose, pritaikytuose balduose, esant reikiamam temperatūros ir drėgmės režimui.
+2. Respublikinių, apskričių ir savivaldybių muziejų lėšų šaltiniai gali būti steigėjų lėšos, valstybės biudžeto ar savivaldybių biudžetų asignavimai, kitos teisėtai įgytos lėšos.
 
-Muziejų fondo apskaitos, saugojimo, restauravimo ir naudojimo tvarką bei saugojimo sąlygas nustato Lietuvos Respublikos muziejų fondo nuostatai.
+3. Žinybiniai ir kiti muziejai finansuojami iš steigėjų ir kitų teisėtai įgytų lėšų.
 
-Tikrinti muziejinių vertybių apskaitą ir apsaugą muziejuose turi teisę muziejaus steigėjas, Kultūros ministerija ir kitos įstatymų įgaliotos kontrolės institucijos.
+4. Muziejai gali būti finansuojami pagal specialiąsias programas.
 
-16 straipsnis. Muziejinių vertybių restauravimas
+5. Muziejų plėtojimo, muziejinių vertybių restauravimo bei mokslinio tyrimo programos finansuojamos iš valstybės biudžeto per Kultūros ministeriją ir iš kitų teisėtai įgytų lėšų.
 
-Lietuvos Respublikos muziejų fondo vertybės gali būti restauruojamos muziejuose, kurių statute numatyta restauravimo funkcija, bei institucijose, turinčiose Kultūros ministerijos išduotą licenciją restauruoti kultūros vertybes.
+PENKTASIS SKIRSNIS
+MUZIEJŲ VEIKLOS VALSTYBINIS VALDYMAS
 
-Restauruoti muziejines vertybes turi teisę restauratoriai (asmenys, turintys Kultūros ministerijos suteiktą restauratoriaus kvalifikaciją), taip pat restauratorių vadovaujami asmenys.
+13 straipsnis. Kultūros ministerijos kompetencija muziejų veiklos valdymo srityje
 
-17 straipsnis. Valstybinio muziejaus iškeldinimas iš užimamų patalpų
+Lietuvos Respublikos kultūros ministerija atlieka muziejų valstybinio valdymo institucijos funkcijas:
 
-Kultūros ministerijai leidus valstybinį muziejų galima iškeldinti iš užimamų patalpų tik į geresnes, muziejaus funkcijoms atlikti tinkamas patalpas.
+1) nustato nacionalinių, respublikinių ir apskričių muziejų plėtotės strategiją, rengia ir finansuoja ją įgyvendinančias programas;
 
-IV. MUZIEJŲ FINANSAVIMAS
+2) rengia muziejų veiklą reglamentuojančių dokumentų projektus ir teisės aktų nustatyta tvarka juos tvirtina;
 
-18 straipsnis. Muziejų finansavimas
+3) koordinuoja Lietuvos muziejų veiklą, jų dalyvavimą tarpvalstybinėse muziejininkystės programose;
 
-Nacionaliniai muziejai finansuojami iš Lietuvos valstybės biudžeto. Nacionaliniam muziejui išlaikyti skiriama suma nurodoma Lietuvos valstybės biudžete atskira eilute.
+4) tikrina muziejinių vertybių apsaugą ir apskaitą muziejuose;
 
-Respublikiniai, apskričių, vietiniai, žinybiniai ir nevalstybiniai muziejai finansuojami iš steigėjo lėšų.
+5) finansuoja Lietuvos kultūrai svarbias muziejų veiklos, restauravimo ir mokslinių tyrimų programas;
 
-Valstybinės muziejų plėtojimo, muziejinių vertybių restauravimo bei mokslinio tyrimo programos finansuojamos iš valstybės biudžeto per Kultūros ministeriją.
+6) konkurso būdu skiria muziejaus, kurio steigėja ar dalininkė yra Kultūros ministerija, vadovą ir jį atleidžia;
 
-19 straipsnis. Muziejaus pajamos
+7) konkurso būdu skiria muziejaus, kurio steigėja ar dalininkė yra Kultūros ministerija, vyriausiąjį fondų saugotoją ir jį atleidžia;
 
-Muziejaus pajamas sudaro steigėjo asignavimai, įplaukos už parduotus bilietus ir ekskursijoms teikiamas paslaugas, mokamas paslaugas, kurių sąrašą nustato kultūros ministras, leidybos veiklą, fizinių ir juridinių asmenų aukos, tikslinės subsidijos ir kitos lėšos.
+8) rūpinasi muziejininkų ir restauratorių rengimu, jų kvalifikacijos kėlimu ir perkvalifikavimu;
 
-Muziejaus pajamos neapmokestinamos.
+9) kultūros ministro įsakymu nustato pavaldžių muziejų teikiamų mokamų paslaugų sąrašą;
 
-V. MUZIEJŲ VEIKLOS REGULIAVIMAS
+10) tvirtina Muziejų tarybos sudėtį ir nuostatus.
 
-20 straipsnis. Kultūros ministerijos kompetencija muziejų veiklos reguliavimo srityje
+ŠEŠTASIS SKIRSNIS
+BAIGIAMOSIOS NUOSTATOS
 
-Įgaliota Lietuvos Respublikos muziejų valstybinio reguliavimo institucija yra Kultūros ministerija, kuri:
+14 straipsnis. Juridinių ar fizinių asmenų atsakomybė
 
-1) nustato Lietuvos valstybinių muziejų plėtotės strategiją, rengia ir finansuoja ją įgyvendinančias programas;
-
-2) steigia, reorganizuoja, likviduoja, finansuoja ir kontroliuoja pavaldžius muziejus;
-
-3) registruoja Lietuvos muziejus;
-
-4) rengia muziejų veiklą reglamentuojančius dokumentus;
-
-5) koordinuoja Lietuvos muziejų veiklą, jų dalyvavimą tarpvalstybinėse muziejininkystės programose;
-
-6) tikrina muziejinių vertybių apsaugą ir apskaitą muziejuose;
-
-7) finansuoja Lietuvos kultūrai svarbias muziejų veiklos, restauravimo ir mokslinių tyrimų programas;
-
-8) skiria ir atleidžia pavaldžių muziejų vadovus ir vyriausiuosius fondų saugotojus, raštu derina valstybinių muziejų vadovų ir vyriausiųjų fondų saugotojų skyrimą ir atleidimą;
-
-9) rūpinasi muziejininkų ir restauratorių rengimu, jų kvalifikacijos kėlimu ir perkvalifikavimu.
-
-21 straipsnis. Apskrities viršininko kompetencija muziejų veiklos reguliavimo srityje
-
-Apskrities viršininkas pagal savo kompetenciją:
-
-1) steigia, finansuoja ir kontroliuoja apskrities muziejus;
-
-2) skiria ir atleidžia apskrities muziejaus vadovą ir vyriausiąjį fondų saugotoją, gavęs Kultūros ministerijos raštišką sutikimą;
-
-3) reorganizuoja ir likviduoja apskrities muziejų, gavęs Kultūros ministerijos raštišką sutikimą;
-
-4) esant bendram susitarimui, kooperuoja apskrities teritorijoje esančių savivaldybių lėšas bendroms muziejų programoms finansuoti.
-
-Straipsnio pakeitimai:
-[Nr. VIII-319](../../pakeitimai/1997/VIII-319.md), 1997-06-26, Žin., 1997, Nr. 65-1546 (1997-07-09), i. k. 0971010ISTAVIII-319
-
-22 straipsnis. Savivaldybės kompetencija muziejų veiklos reguliavimo srityje
-
-Savivaldybė pagal savo kompetenciją:
-
-1) steigia vietinius muziejus, formuoja pavaldžių muziejų tinklo struktūrą ir nustato jo plėtotę;
-
-2) finansuoja ir kontroliuoja pavaldžius muziejus, rūpinasi jų materialine baze;
-
-3) skiria ir atleidžia pavaldžių muziejų vadovus ir vyriausiuosius fondų saugotojus, gavusi Kultūros ministerijos raštišką sutikimą;
-
-4) reorganizuoja ir likviduoja pavaldžius muziejus, gavusi Kultūros ministerijos raštišką sutikimą;
-
-5) koordinuoja jos teritorijoje veikiančių vietinių ir nevalstybinių muziejų veiklą;
-
-6) finansuoja kultūrai svarbias muziejų veiklos programas.
-
-23 straipsnis. Muziejaus valdymas
-
-Muziejus yra tiesiogiai pavaldus steigėjui.
-
-Valstybinio muziejaus valdymo sistemą, savivaldos institucijas, jų sudarymo tvarką ir kompetenciją nustato Lietuvos Respublikos Vyriausybės patvirtinti Valstybinio muziejaus nuostatai.
-
-VI. MUZIEJŲ BENDRADARBIAVIMAS IR TARPTAUTINĖS SUTARTYS
-
-24 straipsnis. Muziejų bendradarbiavimas
-
-Lietuvos Respublikos muziejai bendrai veiklai gali jungtis į muziejų asociacijas, turi teisę užmegzti tiesioginius ryšius su muziejais kitose valstybėse, stoti į tarptautines muziejų asociacijas ir dalyvauti jų veikloje.
-
-25 straipsnis. Tarptautinės sutartys
-
-Jeigu Lietuvos Respublikos tarptautinėse sutartyse nustatytos kitokios taisyklės negu Lietuvos Respublikos muziejų įstatyme, taikomos tarptautinės sutarties taisyklės.
+Juridiniai ar fiziniai asmenys, pažeidę šio Įstatymo nuostatas, atsako įstatymų ir kitų teisės aktų nustatyta tvarka.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -288,3 +232,8 @@ Lietuvos Respublikos muziejų įstatymo 9 ir 21 straipsnių pakeitimo įstatymas
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 1999-03-16, Žin., 1999, Nr. 26-740 (1999-03-19), i. k. 0991000NUTARG990487
 Dėl Lietuvos Respublikos muziejų įstatymo 5 straipsnio 2 dalies atitikimo Lietuvos Respublikos Konstitucijai
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. IX-1593](../../pakeitimai/2003/IX-1593.md), 2003-05-29, Žin., 2003, Nr. 59-2638 (2003-06-20), i. k. 1031010ISTA0IX-1593
+Lietuvos Respublikos muziejų įstatymo pakeitimo įstatymas
