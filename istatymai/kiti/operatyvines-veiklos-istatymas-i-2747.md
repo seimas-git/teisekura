@@ -134,6 +134,10 @@ Informacija, gauta operatyvinės veiklos prasiskverbiančio pobūdžio priemonė
 
 Asmenys, pažeidę Operatyvinės veiklos įstatymą, atsako pagal Lietuvos Respublikos įstatymus.
 
+Ne operatyvinės veiklos subjektų veika, kuriai reikalinga generalinio prokuroro ar jį pavaduojančio asmens sankcija, draudžiama ir užtraukia atsakomybę pagal Lietuvos Respublikos įstatymus.
+Papildyta straipsnio dalimi:
+[Nr. I-1471](../../pakeitimai/1996/I-1471.md), 1996-07-11, Žin., 1996, Nr. 71-1709 (1996-07-26), i. k. 0961010ISTA00I-1471
+
 11 straipsnis. Operatyvinės veiklos slaptųjų dalyvių ir informacijos teisinė apsauga
 
 Kilus pavojui slaptųjų dalyvių arba jų šeimos narių gyvybei, sveikatai, turtui, operatyvinės veiklos subjektai imasi visų priemonių gyvybei, sveikatai, orumui ir turtui apginti. Prieš šiuos asmenis padaryti dėl jų slapto bendradarbiavimo su atitinkamomis valstybinėmis institucijomis nusikaltimai kvalifikuojami pagal atitinkamus Lietuvos Respublikos baudžiamojo kodekso straipsnius.
@@ -176,3 +180,8 @@ Dėl Lietuvos Respublikos operatyvinės veiklos įstatymo papildymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. I-336](../../pakeitimai/1993/I-336.md), 1993-12-15, Žin., 1993, Nr. 70-1310 (1993-12-18), i. k. 0931010ISTA000I-336
 Dėl Lietuvos Respublikos baudžiamojo proceso kodekso papildymo
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. I-1471](../../pakeitimai/1996/I-1471.md), 1996-07-11, Žin., 1996, Nr. 71-1709 (1996-07-26), i. k. 0961010ISTA00I-1471
+Lietuvos Respublikos operatyvinės veiklos įstatymo 10 straipsnio papildymo įstatymas
