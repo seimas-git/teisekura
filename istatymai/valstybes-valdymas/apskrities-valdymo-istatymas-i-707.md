@@ -145,10 +145,10 @@ juos lemiančius veiksnius ir teikia Vyriausybei ir Sveikatos apsaugos
 ministerijai su apskrities savivaldybėmis suderintus pasiūlymus dėl apskrities
 gyventojų sveikatos išsaugojimo, atgavimo ir stiprinimo;
             3)
-suderinęs su Sveikatos apsaugos ministerija, steigia, reorganizuoja ir likviduoja
-apskričių ligonines, taip pat nustatytas ir įrašytas į Sveikatos apsaugos
-ministerijos patvirtintą sąrašą antrinės sveikatos priežiūros specializuotas
-stacionarines asmens sveikatos priežiūros įstaigas;
+suderinęs su Sveikatos apsaugos ministerija, steigia, reorganizuoja ir
+likviduoja apskričių ligonines, taip pat nustatytas ir įrašytas į Sveikatos
+apsaugos ministerijos patvirtintą sąrašą antrinės sveikatos priežiūros
+specializuotas stacionarines asmens sveikatos priežiūros įstaigas;
             4)
 organizuoja valstybinių privalomųjų sveikatos programų įgyvendinimą apskrityje,
 regioninių visuomenės sveikatos ugdymo ir neinfekcinių ligų bei traumų
@@ -170,8 +170,7 @@ Nr. VIII-300,
 
 9
 straipsnis. Apskrities viršininko įgaliojimai teritorijos planavimo ir
-paminklotvarkos
-klausimais
+paminklotvarkos klausimais
 Apskrities
 viršininkas:
 1) organizuoja
@@ -189,6 +188,16 @@ dokumentams;
 5) nustatyta
 tvarka atlieka savivaldybių teritorijų planavimo, statinių projektavimo,
 statybos, atidavimo naudoti, naudojimo ir griovimo valstybinę priežiūrą;
+
+[5 punkto redakcija nuo 2002 m. sausio 1
+d.:
+5) nustatyta tvarka atlieka
+savivaldybių teritorijų planavimo, statinių projektavimo, statybos, statinių
+pripažinimo tinkamais naudoti ir griovimo valstybinę priežiūrą; nustatyta
+tvarka išduoda statybos leidimus (išskyrus tuos, kurių išdavimas įstatymų
+pavestas savivaldybės merui (jo įgaliotam savivaldybės administratoriui ar
+kitam savivaldybės administracijos tarnautojui);]
+
 6) nustatyta
 tvarka prižiūri teritorijos planavimą;
 7) koordinuoja
@@ -210,6 +219,7 @@ Nr. VIII-1991, 2000 10 10, Žin., 2000, Nr.
 Nr. IX-135, 2000 12 23, Žin., 2000, Nr.
 113-3622 (2000 12 30)
 [Nr. IX-471](../../pakeitimai/2001/IX-471.md), 2001-07-12, Žin., 2001, Nr. 66-2412 (2001-08-01)
+[Nr. IX-584](../../pakeitimai/2001/IX-584.md), 2001-11-08, Žin., 2001, Nr. 99-3518 (2001-11-28), įsigalioja nuo 2002-01-01
 
 10
 straipsnis. Apskrities viršininko įgaliojimai žemėtvarkos ir žemės ūkio
@@ -255,8 +265,7 @@ Nr. VIII-2055, 2000 10 17, Žin., 2000, Nr.
 92-2886 (2000 10 31)
 
 11 straipsnis. Apskrities viršininko
-įgaliojimai gamtos išteklių naudojimo ir aplinkos
-apsaugos klausimais
+įgaliojimai gamtos išteklių naudojimo ir aplinkos apsaugos klausimais
 Apskrities viršininkas:
 1) organizuoja veiklą apskričiai priskirtose saugomose
 teritorijose ir dalyvauja valdant kitas valstybės saugomas teritorijas
@@ -343,9 +352,9 @@ tarpregioninių programų projektų;
 teikti pasiūlymus Vyriausybei ir kitoms valstybės valdymo institucijoms
 apskrities raidos klausimais;
             3)
-dalyvauti Vyriausybės posėdžiuose svarstant su apskrities valdytojo
-kompetencija susijusius klausimus, taip pat apskrityje esančių ministerijų ir
-kitų Vyriausybės institucijų struktūrinių padalinių bei savivaldos institucijų
+dalyvauti Vyriausybės posėdžiuose svarstant su apskrities valdytojo kompetencija
+susijusius klausimus, taip pat apskrityje esančių ministerijų ir kitų
+Vyriausybės institucijų struktūrinių padalinių bei savivaldos institucijų
 posėdžiuose;
             4)
 prireikus kviesti apskrityje esančių ministerijų ir kitų Vyriausybės
@@ -472,8 +481,7 @@ valstybės herbu ir apskrities pavadinimu.
 Apskrities viršininko administracijos struktūrą ir jos
 nuostatus tvirtina bei darbo apmokėjimo tvarką nustato Vyriausybė arba jos
 įgaliota institucija.
-Straipsnio žymėjimas
-pakeistas:
+Straipsnio žymėjimas pakeistas:
 Nr. VIII-33,
 96.12.12, Žin., 1996, Nr.126-2938 (96.12.31)
 Straipsnio pakeitimai:
@@ -569,13 +577,12 @@ LIETUVOS RESPUBLIKOS APSKRITIES
 VALDYMO ĮSTATYMO 6 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 
 3.
-Lietuvos Respublikos Seimas,
-Įstatymas
+Lietuvos Respublikos Seimas, Įstatymas
 Nr. VIII-33,
 96.12.12, Žin., 1996, Nr.126-2938 (96.12.31)
 LIETUVOS RESPUBLIKOS APSKRITIES
-VALDYMO ĮSTATYMO PAKEITIMO IR PAPILDYMO BEI VYRIAUSYBĖS ATSTOVO ĮSTATYMO
-PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
+VALDYMO ĮSTATYMO PAKEITIMO IR PAPILDYMO BEI VYRIAUSYBĖS ATSTOVO ĮSTATYMO PRIPAŽINIMO
+NETEKUSIU GALIOS ĮSTATYMAS
 
 4.
 Lietuvos Respublikos Seimas,
@@ -590,8 +597,8 @@ Lietuvos Respublikos Seimas,
 Įstatymas
 Nr. VIII-300,
 97.06.24, Žin., 1997, Nr.62-1466 (97.07.01)
-LIETUVOS RESPUBLIKOS APSKRITIES
-VALDYMO ĮSTATYMO 8, 17, 19 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+LIETUVOS RESPUBLIKOS APSKRITIES VALDYMO
+ĮSTATYMO 8, 17, 19 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 6.
 Lietuvos Respublikos Seimas,
@@ -672,10 +679,19 @@ Nr. VIII-2055, 2000 10 17, Žin., 2000, Nr.
 APSKRITIES VALDYMO ĮSTATYMO 5, 10, 12, 13, 16, 17, 19, 20 STRAIPSNIŲ
 PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
+14.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. IX-584](../../pakeitimai/2001/IX-584.md), 2001-11-08, Žin., 2001, Nr. 99-3518 (2001-11-28)
+APSKRITIES
+VALDYMO ĮSTATYMO 9 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Įstatymas įsigalioja nuo 2002 m.
+sausio 1 d.
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2001-08-16)
+Aušrinė Trapinskienė (2001-11-30)
 
- autrap@lrs.lt
+autrap@lrs.lt
