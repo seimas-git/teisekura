@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1998, Nr. 8-161, i. k. 0981010ISTAVIII-602
+
 LIETUVOS RESPUBLIKOS
 NARKOTINIŲ IR PSICHOTROPINIŲ MEDŽIAGŲ KONTROLĖS
 Į S T A T Y M A S
@@ -151,7 +153,9 @@ KETVIRTASIS SKIRSNIS
 
 2. Asmuo, pateikęs galiojantį receptą, sveikatos priežiūros ar veterinarijos tikslams turi teisę įsigyti vaistinėse į II ir III sąrašus įtrauktų paruoštos formos medžiagų.
 
-3. Į II ir III sąrašus įtrauktų medžiagų įsigijimo, išdavimo sveikatos priežiūros ar veterinarijos tikslams vaistinėse tvarką nustato Sveikatos apsaugos ministerija kartu su Valstybine veterinarijos tarnyba.
+3. Į II ir III sąrašus įtrauktų medžiagų įsigijimo, išdavimo sveikatos priežiūros ar veterinarijos tikslams vaistinėse tvarką nustato Sveikatos apsaugos ministerija kartu su Valstybine maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1796](../../pakeitimai/2000/VIII-1796.md), 2000-07-04, Žin., 2000, Nr. 61-1807 (2000-07-26), i. k. 1001010ISTAIII-1796
 
 4. Į II ir III sąrašus įtrauktų medžiagų įsigijimo, išrašymo, išdavimo bei apskaitos sveikatos priežiūros įstaigose tvarką nustato Sveikatos apsaugos ministerija.
 
@@ -165,7 +169,9 @@ KETVIRTASIS SKIRSNIS
 
 4) veterinarijos tarnybos įstaigų farmacijos ir veterinarijos specialistai.
 
-6. Reikalavimus sveikatos priežiūros ir veterinarijos specialistams, turintiems teisę įsigyti, išduoti į II ir III sąrašus įtrauktas medžiagas profesinėms pareigoms atlikti, nustato Sveikatos apsaugos ministerija kartu su Valstybine veterinarijos tarnyba.
+6. Reikalavimus sveikatos priežiūros ir veterinarijos specialistams, turintiems teisę įsigyti, išduoti į II ir III sąrašus įtrauktas medžiagas profesinėms pareigoms atlikti, nustato Sveikatos apsaugos ministerija kartu su Valstybine maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. VIII-1796](../../pakeitimai/2000/VIII-1796.md), 2000-07-04, Žin., 2000, Nr. 61-1807 (2000-07-26), i. k. 1001010ISTAIII-1796
 
 18 straipsnis. Į II ir III sąrašus įtrauktų medžiagų receptai
 
@@ -224,3 +230,10 @@ Sveikatos apsaugos ministerija per tris mėnesius nuo Narkotinių ir psichotropi
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. VIII-1796](../../pakeitimai/2000/VIII-1796.md), 2000-07-04, Žin., 2000, Nr. 61-1807 (2000-07-26), i. k. 1001010ISTAIII-1796
+Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo 7 straipsnio pakeitimo įstatymas
