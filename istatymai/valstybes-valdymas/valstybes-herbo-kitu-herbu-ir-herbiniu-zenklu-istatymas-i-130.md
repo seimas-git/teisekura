@@ -1,13 +1,13 @@
-Redagavo: Ramunė Lūžaitė (1997
+Redagavo: Ramunė Lūžaitė (1997.07.09)
 
 Redagavo:
-Ramunė Lūžaitė (1997.07.09)
+Ramunė Lūžaitė (1998.07.10)
 
 Įstatymas
 paskelbtas: Žin., 1990, Nr.17-439
 
 Neoficialus
-įstatymo tektas
+įstatymo tekstas
 
 Pakeitimai:
 
@@ -16,7 +16,7 @@ Pakeitimai:
 Lietuvos
 Respublikos Seimas, Įstatymas
 Nr.
-1-1751, 91.09.04, Žin., 1991, Nr. 26-681
+I-1751, 91.09.04, Žin., 1991, Nr. 26-681
 DĖL
 LIETUVOS RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS VALSTYBĖS HERBO"
 PAKEITIMO
@@ -24,7 +24,7 @@ PAKEITIMO
 2.
 Lietuvos
 Respublikos Seimas, Įstatymas
-Nr.1-1228,
+Nr.I-1228,
 96.03.14, Žin., 1996, Nr.33-805
 LIETUVOS
 RESPUBLIKOS ĮSTATYMO "DĖL LIETUVOS VALSTYBĖS HERBO" 2 STRAIPSNIO
@@ -39,28 +39,35 @@ LIETUVOS
 RESPUBLIKOS ĮSTATYMO “DĖL LIETUVOS VALSTYBĖS HERBO” 2 STRAIPSNIO PAKEITIMO
 ĮSTATYMAS
 
+4.
+Lietuvos Respublikos
+Seimas, Įstatymas
+Nr. VIII-821,
+98.06.30, Žin., 1998, Nr.61-1735 (98.07.08)
+LIETUVOS
+RESPUBLIKOS ĮSTATYMO “DĖL LIETUVOS VALSTYBĖS HERBO” PAPILDYMO ĮSTATYMAS
+
 ***
-Pabaiga *
+Pabaiga ***
 
 LIETUVOS RESPUBLIKOS
 
-   Į S T A T Y M A S
+Į S T A T Y M A S
 
 DĖL LIETUVOS VALSTYBĖS HERBO
 
      1
-straipsnis  Lietuvos  valstybės  herbas yra  Vytis: herbinio  skydo
+straipsnis. Lietuvos  valstybės  herbas yra  Vytis: herbinio  skydo
 raudonajame  lauke vaizduojamas  sidabrinis šarvuotas raitelis ant balto žirgo,
-laikantis dešinėje rankoje virš galvos iškeltą sidabrinį kalaviją. Prie
-raitelio kairiojo peties kabo mėlynas skydas su dvigubu auksiniu kryžiumi.
-Žirgo balnas, gūnia, kamanos ir diržai mėlyni. Kalavijo rankena, kamanų žąslai,
-balno kilpa ir pentinas, makšties bei žirgo aprangos metaliniai sutvirtinimai
-auksiniai.
+laikantis dešinėje rankoje virš galvos iškeltą sidabrinį kalaviją. Prie raitelio
+kairiojo peties kabo mėlynas skydas su dvigubu auksiniu kryžiumi. Žirgo balnas,
+gūnia, kamanos ir diržai mėlyni. Kalavijo rankena, kamanų žąslai, balno kilpa
+ir pentinas, makšties bei žirgo aprangos metaliniai sutvirtinimai auksiniai.
 
 Straipsnio
 pakeitimai:
 Nr.
-1-1751, 91.09.04, Žin., 1991, Nr. 26-681
+I-1751, 91.09.04, Žin., 1991, Nr. 26-681
 
      2
 straipsnis. Antspaudais, dokumentų blankais, leidinių viršeliais, tituliniais
@@ -96,12 +103,12 @@ valstybinės mokslo, tyrimo ir studijų institucijos, valstybinės švietimo
 įstaigos;
      12)
 Lietuvos bankas.
-Antspauduose raitelis (valstybės herbo
-elementas) vaizduojamas ne herbinio skydo lauke.
+Antspauduose
+raitelis (valstybės herbo elementas) vaizduojamas ne herbinio skydo lauke.
 
 Straipsnio
 pakeitimai:
-Nr.1-1228,
+Nr.I-1228,
 96.03.14, Žin., 1996, Nr.33-805
 Nr.
 VIII-305, 97.06.26, Žin., 1997, Nr.65-1536 (97.07.09)
@@ -115,6 +122,14 @@ herbo naudojimo atvejai.
 straipsnis. Antspaudų ir dokumentų blankų su Lietuvos valstybės herbu gaminimo,
 naudojimo, saugojimo ir sunaikinimo tvarką nustato Lietuvos Respublikos
 vyriausybė.
+
+41 straipsnis. Lietuvos valstybės
+herbo išniekinimas baudžiamas įstatymų nustatyta tvarka.
+
+Straipsnio
+pakeitimai:
+Nr. VIII-821,
+98.06.30, Žin., 1998, Nr.61-1735 (98.07.08)
 
      5
 straipsnis. Pripažinti netekusiais galios:
