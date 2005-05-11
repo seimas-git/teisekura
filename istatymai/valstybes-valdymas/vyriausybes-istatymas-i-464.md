@@ -477,15 +477,15 @@ prie ministerijų ir paveda ministerijoms vykdyti visas ar dalį įstaigų prie
 ministerijų steigėjo funkcijų. Vyriausybė gali pavesti atitinkamai ministerijai
 vykdyti dalį Vyriausybės įstaigos steigėjo funkcijų;
 9) tvirtina
-ministerijų, Vyriausybės įstaigų ir įstaigų prie ministerijų nuostatus.
-Tvirtinti įstaigų prie ministerijų nuostatus Vyriausybė gali pavesti
-atitinkamam ministrui;
+ministerijų, Vyriausybės įstaigų, įstaigų prie ministerijų nuostatus ir
+Vyriausybės atstovo tarnybos veiklos nuostatus. Tvirtinti įstaigų prie
+ministerijų nuostatus Vyriausybė gali pavesti atitinkamam ministrui;
 10) kartu su
 Respublikos Prezidentu vykdo užsienio politiką; užmezga diplomatinius santykius
 ir palaiko ryšius su užsienio valstybėmis bei tarptautinėmis organizacijomis;
-atsižvelgdama į Seimo Užsienio reikalų komiteto rekomendacijas, teikia
-Respublikos Prezidentui siūlymus dėl Lietuvos Respublikos diplomatinių atstovų
-užsienio valstybėse ir prie tarptautinių organizacijų skyrimo bei atšaukimo;
+atsižvelgdama į Seimo Užsienio reikalų komiteto rekomendacijas, teikia Respublikos
+Prezidentui siūlymus dėl Lietuvos Respublikos diplomatinių atstovų užsienio
+valstybėse ir prie tarptautinių organizacijų skyrimo bei atšaukimo;
 11) įstatymo
 nustatyta tvarka organizuoja valdymą aukštesniuosiuose administraciniuose
 vienetuose;
@@ -494,8 +494,8 @@ numatytais atvejais siūlo Seimui įvesti tiesioginį valdymą savivaldybės
 teritorijoje;
 13) turi teisę
 kreiptis į Konstitucinį Teismą su prašymu ištirti, ar Lietuvos Respublikos
-įstatymai ar kiti Seimo priimti teisės aktai neprieštarauja Lietuvos
-Respublikos Konstitucijai;
+įstatymai ar kiti Seimo priimti teisės aktai neprieštarauja Lietuvos Respublikos
+Konstitucijai;
 14) skiria ir
 atleidžia iš pareigų apskričių viršininkus, jų pavaduotojus bei savivaldybių
 veiklos administracinę priežiūrą vykdančius Vyriausybės atstovus, skiria jiems
@@ -509,6 +509,7 @@ Straipsnio pakeitimai:
 Nr. VIII-1980,
 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 [Nr. IX-842](../../pakeitimai/2002/IX-842.md), 2002-04-16, Žin., 2002, Nr. 41-1527 (2002-04-19)
+[Nr. X-198](../../pakeitimai/2005/X-198.md), 2005-05-12, Žin., 2005, Nr. 67-2405 (2005-05-28)
 
 23 straipsnis.
 Vyriausybės santykiai su savivaldybėmis
@@ -555,9 +556,9 @@ svarstyti Vyriausybės programą;
 8) teikia
 Vyriausybei siūlymus dėl apskričių viršininkų, jų pavaduotojų skyrimo ir
 atleidimo iš pareigų;
-9) kviečia
-Vyriausybės posėdžius ir jiems vadovauja (pirmininkauja), tvirtina Vyriausybės
-posėdžio darbotvarkę;
+9) kviečia Vyriausybės
+posėdžius ir jiems vadovauja (pirmininkauja), tvirtina Vyriausybės posėdžio
+darbotvarkę;
 10) suteikia
 įgaliojimus derėtis ir pasirašyti Lietuvos Respublikos tarptautines sutartis;
 11) sudaro
@@ -578,15 +579,16 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 1999 11 23, Žin., 1999, Nr. 101-2916 (1999 11 26)
 Nr. VIII-1980,
 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
-[Nr. IX-842](../../pakeitimai/2002/IX-842.md), 2002-04-16, Žin., 2002, Nr. 41-1527 (2002-04-19)
+[Nr. IX-842](../../pakeitimai/2002/IX-842.md), 2002-04-16,
+Žin., 2002, Nr. 41-1527 (2002-04-19)
 
 25
 straipsnis. Ministro, einančio Ministro Pirmininko pareigas ar pavaduojančio
 Ministrą
 Pirmininką, įgaliojimai
 1. Ministras,
-einantis Ministro Pirmininko pareigas, turi tuos pačius įgaliojimus kaip ir
-Ministras Pirmininkas.
+einantis Ministro Pirmininko pareigas, turi tuos pačius įgaliojimus kaip ir Ministras
+Pirmininkas.
 2. Ministras,
 pavaduojantis Ministrą Pirmininką, turi tuos pačius įgaliojimus kaip ir
 Ministras Pirmininkas, išskyrus šio įstatymo 9 straipsnio 2 ir 6 dalyse ir
@@ -608,10 +610,10 @@ laikinai pavaduoti tik Ministro Pirmininko paskirtas kitas Vyriausybės narys.
 Pavaduojantis ministras nevykdo funkcijų, numatytų šio straipsnio 3 dalies 8,
 11 ir 12 punktuose.
 3. Ministras:
-1) vadovauja
-ministerijai, sprendžia ministerijos kompetencijai priklausančius klausimus ir
-yra tiesiogiai atsakingas už Vyriausybės programos įgyvendinimą ministerijos
-kompetencijai priklausančiais klausimais;
+1) vadovauja ministerijai,
+sprendžia ministerijos kompetencijai priklausančius klausimus ir yra tiesiogiai
+atsakingas už Vyriausybės programos įgyvendinimą ministerijos kompetencijai
+priklausančiais klausimais;
 2) užtikrina
 įstatymų, Lietuvos Respublikos tarptautinių sutarčių, Respublikos Prezidento
 dekretų, Vyriausybės nutarimų, Ministro Pirmininko potvarkių ir kitų teisės
@@ -711,13 +713,14 @@ ministerija;
 apsaugos ministerija;
 8) Švietimo ir
 mokslo ministerija;
-9) Teisingumo ministerija;
+9) Teisingumo
+ministerija;
 10) Ūkio
 ministerija;
 11) Užsienio
 reikalų ministerija;
-12) Vidaus
-reikalų ministerija;
+12) Vidaus reikalų
+ministerija;
 13) Žemės ūkio
 ministerija.
 2. Ministerijas
@@ -821,7 +824,8 @@ ir koordinuoja ministerijos strateginių veiklos planų rengimą ir jų
 4) koordinuoja
 Ministro Pirmininko ir Vyriausybės pavedimų vykdymą, vadovaudamasis
 ministerijos strateginiais veiklos planais ir Vyriausybės programos
-įgyvendinimo priemonėmis, užtikrina ministerijos rengiamų sprendimų suderinamumą;
+įgyvendinimo priemonėmis, užtikrina ministerijos rengiamų sprendimų
+suderinamumą;
 5) koordinuoja
 ir kontroliuoja teisės aktų bei programų projektų rengimą ir derinimą;
 6) organizuoja
@@ -888,9 +892,9 @@ agentūras, inspekcijas ir kitas įstaigas).
 Vyriausybės įstaigos vadovas yra pavaldus Ministrui Pirmininkui.
 4. Vyriausybės
 įstaigos vadovas sprendžia įstaigos kompetencijai priskirtus klausimus, taip
-pat vykdo kitas įstatymų ir Vyriausybės nutarimų nustatytas funkcijas.
-Vyriausybės įstaigos vadovas yra asmeniškai atsakingas, kad įstaiga spręstų jai
-pavestus uždavinius.
+pat vykdo kitas įstatymų ir Vyriausybės nutarimų nustatytas funkcijas. Vyriausybės
+įstaigos vadovas yra asmeniškai atsakingas, kad įstaiga spręstų jai pavestus
+uždavinius.
 5. Vyriausybės
 įstaigos vadovas gali turėti pavaduotoją (pavaduotojų), kurį (kuriuos) jis
 skiria ir atleidžia iš pareigų.
@@ -898,10 +902,10 @@ skiria ir atleidžia iš pareigų.
 įstaigos vadovas leidžia įsakymus ir įsakymu patvirtintus kitus teisės aktus,
 tikrina, kaip jie vykdomi.
 7. Vyriausybės
-įstaigos veikla organizuojama vadovaujantis Vyriausybės aprobuotais viešai paskelbtais
-strateginiais veiklos planais, rengiamais vadovaujantis Vyriausybės
-programa, kuriai Seimas pritaria, ir derinamais su Valstybės ilgalaikės raidos
-strategija.
+įstaigos veikla organizuojama vadovaujantis Vyriausybės aprobuotais viešai
+paskelbtais strateginiais veiklos planais, rengiamais vadovaujantis
+Vyriausybės programa, kuriai Seimas pritaria, ir derinamais su Valstybės
+ilgalaikės raidos strategija.
 Straipsnio pakeitimai:
 Nr. VIII-1980,
 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
@@ -999,8 +1003,8 @@ Nr. VIII-1980,
 straipsnis. Nesutarimų, kylančių derinant teisės aktų projektus, sprendimo
 tvarka
 1. Teisės
-aktų projektų, apimančių kelių ministrų valdymo sritis, derinimo metu iškilę nesutarimai
-paprastai svarstomi Vyriausybės komitete.
+aktų projektų, apimančių kelių ministrų valdymo sritis, derinimo metu iškilę
+nesutarimai paprastai svarstomi Vyriausybės komitete.
 2. Komitetams
 pirmininkauja Ministro Pirmininko paskirti Vyriausybės nariai.
 3. Komitetų posėdžiuose dalyvauja Vyriausybės posėdyje
@@ -1033,8 +1037,8 @@ teisę Vyriausybės posėdžio metu pasiūlyti į tvirtinamą darbotvarkę įtra
 naujų klausimų. Pasiūlyti Ministrui Pirmininkui įtraukti klausimą į darbotvarkę
 turi teisę ir ministras Vyriausybės darbo reglamento nustatyta tvarka.
 Balsuojama, ar klausimą įtraukti į darbotvarkę. Jei šiuo klausimu teigiamas
-sprendimas nepriimamas, klausimas turi būti teikiamas svarstyti Vyriausybės darbo
-reglamento nustatyta tvarka.
+sprendimas nepriimamas, klausimas turi būti teikiamas svarstyti Vyriausybės
+darbo reglamento nustatyta tvarka.
 4. Vyriausybės
 posėdyje išklausomas pranešimas ir Vyriausybės narių nuomonė. Jeigu posėdžio
 pirmininkas leidžia, savo nuomonę gali pareikšti ir kiti posėdyje dalyvaujantys
@@ -1105,7 +1109,8 @@ potvarkiuose nenustatyta vėlesnė jų įsigaliojimo data.
 DEŠIMTASIS
 SKIRSNIS
 MINISTRO PIRMININKO
-POLITINIO (ASMENINIO) PASITIKĖJIMO VALSTYBĖS TARNAUTOJAI IR VYRIAUSYBĖS KANCELIARIJA
+POLITINIO (ASMENINIO) PASITIKĖJIMO VALSTYBĖS TARNAUTOJAI IR VYRIAUSYBĖS
+KANCELIARIJA
 Skirsnio pavadinimas keistas:
 Nr. VIII-1980,
 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
@@ -1469,6 +1474,14 @@ VYRIAUSYBĖS
 ĮSTATYMO 37 STRAIPSNIO PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 41(1)
 STRAIPSNIU BEI VIENUOLIKTUOJU SKIRSNIU ĮSTATYMAS
 
+20.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-198](../../pakeitimai/2005/X-198.md), 2005-05-12,
+Žin., 2005, Nr. 67-2405 (2005-05-28)
+VYRIAUSYBĖS
+ĮSTATYMO 22 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
@@ -1488,6 +1501,6 @@ DALIES, 45 STRAIPSNIO 4 DALIES ATITIKIMO LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2004-11-29)
+Aušrinė Trapinskienė (2005-05-30)
 
 autrap@lrs.lt
