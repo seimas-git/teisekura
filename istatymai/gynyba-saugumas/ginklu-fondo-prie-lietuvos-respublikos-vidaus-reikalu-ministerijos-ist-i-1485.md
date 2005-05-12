@@ -4,9 +4,12 @@ Nauja redakcija nuo 2004-10-01:
 [Nr. IX-2259](../../pakeitimai/2004/IX-2259.md), 2004-06-01, Žin. 2004, Nr. 96-3525 (2004-06-19), i. k. 1041010ISTA0IX-2259
 
 LIETUVOS RESPUBLIKOS
-GINKLŲ FONDO
+ GINKLŲ FONDO PRIE LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
 
 Į S T A T Y M A S
+
+Pakeistas teisės akto pavadinimas:
+[Nr. X-184](../../pakeitimai/2005/X-184.md), 2005-05-12, Žin., 2005, Nr. 67-2396 (2005-05-28), i. k. 1051010ISTA000X-184
 
 PIRMASIS SKIRSNIS
 BENDROSIOS NUOSTATOS
@@ -16,13 +19,19 @@ Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato Lietuvos Respublikos ginklų fondo teisinį statusą, veiklos teisinius pagrindus, uždavinius, funkcijas, struktūrą ir finansavimą.
+Šis įstatymas nustato Lietuvos Respublikos ginklų fondo prie Lietuvos Respublikos Vyriausybės teisinį statusą, veiklos teisinius pagrindus, uždavinius, funkcijas, struktūrą ir finansavimą.
 
-2 straipsnis. Lietuvos Respublikos ginklų fondas
+Straipsnio pakeitimai:
+[Nr. X-184](../../pakeitimai/2005/X-184.md), 2005-05-12, Žin., 2005, Nr. 67-2396 (2005-05-28), i. k. 1051010ISTA000X-184
 
-1. Lietuvos Respublikos ginklų fondas (toliau – Ginklų fondas) yra Vyriausybės įsteigta Vyriausybės įstaiga, aprūpinanti valstybės institucijas, juridinius ir fizinius asmenis ginklais, šaudmenimis, sprogmenimis, specialiosiomis priemonėmis ir atliekanti kitas šiame įstatyme nustatytas funkcijas.
+2 straipsnis. Lietuvos Respublikos ginklų fondas prie Lietuvos Respublikos Vyriausybės
 
-2. Ginklų fondas yra viešasis juridinis asmuo, turintis sąskaitų banke ir antspaudą su Lietuvos valstybės herbu bei pavadinimu „Lietuvos Respublikos ginklų fondas“.
+1. Lietuvos Respublikos ginklų fondas prie Lietuvos Respublikos Vyriausybės (toliau – Ginklų fondas) yra Vyriausybės įsteigta Vyriausybės įstaiga, aprūpinanti valstybės institucijas, juridinius ir fizinius asmenis ginklais, šaudmenimis, sprogmenimis, specialiosiomis priemonėmis ir atliekanti kitas šiame įstatyme nustatytas funkcijas.
+
+2. Ginklų fondas yra viešasis juridinis asmuo, turintis sąskaitų banke ir antspaudą su Lietuvos valstybės herbu bei pavadinimu „Lietuvos Respublikos ginklų fondas prie Lietuvos Respublikos Vyriausybės.
+
+Straipsnio pakeitimai:
+[Nr. X-184](../../pakeitimai/2005/X-184.md), 2005-05-12, Žin., 2005, Nr. 67-2396 (2005-05-28), i. k. 1051010ISTA000X-184
 
 3 straipsnis. Ginklų fondo veiklos teisiniai pagrindai
 
@@ -118,3 +127,8 @@ Lietuvos Respublikos ginklų fondo įstatymo 2 straipsnio pakeitimo ir papildymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2259](../../pakeitimai/2004/IX-2259.md), 2004-06-01, Žin., 2004, Nr. 96-3525 (2004-06-19), i. k. 1041010ISTA0IX-2259
 Lietuvos Respublikos ginklų fondo įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-184](../../pakeitimai/2005/X-184.md), 2005-05-12, Žin., 2005, Nr. 67-2396 (2005-05-28), i. k. 1051010ISTA000X-184
+Lietuvos Respublikos ginklų fondo įstatymo pavadinimo, 1 ir 2 straipsnių pakeitimo įstatymas
