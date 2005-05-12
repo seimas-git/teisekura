@@ -227,7 +227,9 @@ Straipsnio dalies pakeitimai:
 
 3) kas ketvirtį, ne vėliau kaip iki kito ketvirčio pirmojo mėnesio 5 dienos, pateikti licenciją išdavusiai institucijai ar jos įgaliotai įstaigai ūkinės komercinės veiklos, susijusios su sprogmenimis, nustatytos formos ataskaitą;
 
-4) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikti Lietuvos Respublikos ginklų fondui duomenis apie pagamintus, importuotus, eksportuotus, parduotus, laikomus ir sunaudotus sprogmenis;
+4) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikti Lietuvos Respublikos ginklų fondui prie Lietuvos Respublikos Vyriausybės (toliau – Lietuvos Respublikos ginklų fondas) duomenis apie pagamintus, importuotus, eksportuotus, parduotus, laikomus ir sunaudotus sprogmenis;
+Straipsnio punkto pakeitimai:
+[Nr. X-186](../../pakeitimai/2005/X-186.md), 2005-05-12, Žin., 2005, Nr. 67-2398 (2005-05-28), i. k. 1051010ISTA000X-186
 
 5) pasikeitus įmonės veiklos pobūdžiui ar kitoms sąlygoms, kurios buvo nurodytos dokumentuose, pateiktuose licencijai gauti, apie tai ne vėliau kaip per 10 darbo dienų pranešti licenciją išdavusiai institucijai;
 
@@ -490,3 +492,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1965](../../pakeitimai/2004/IX-1965.md), 2004-01-20, Žin., 2004, Nr. 21-618 (2004-02-07), i. k. 1041010ISTA0IX-1965
 Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatymo 11 ir 14 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-186](../../pakeitimai/2005/X-186.md), 2005-05-12, Žin., 2005, Nr. 67-2398 (2005-05-28), i. k. 1051010ISTA000X-186
+Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatymo 13 straipsnio pakeitimo įstatymas
