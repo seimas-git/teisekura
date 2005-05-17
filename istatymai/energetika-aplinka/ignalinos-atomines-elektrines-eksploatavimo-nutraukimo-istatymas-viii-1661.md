@@ -47,7 +47,9 @@ EKSPLOATAVIMO NUTRAUKIMO TVARKA
 
 2. Programa turi numatyti teisines, organizacines, finansines ir technines pirmojo bloko galutinio sustabdymo, įrenginių eksploatavimo nutraukimo, demontavimo, konservavimo, radioaktyviųjų atliekų sutvarkymo, laidojimo, eksploatavimo saugos užtikrinimo dirbant vienam blokui priemones, taip pat priemones neigiamoms ekonominėms, socialinėms ir galimoms sveikatos pasekmėms, susijusioms su Ignalinos AE pirmojo bloko ankstyvu uždarymu ir darbuotojų atleidimu, sumažinti.
 
-3. Vadovaudamasi eksploatavimo nutraukimo programa, eksploatuojanti organizacija – Ignalinos AE parengia galutinį eksploatavimo nutraukimo planą, parengiamųjų darbų planus, etapų ir objektų eksploatavimo nutraukimo projektus. Projektai rengiami vadovaujantis Lietuvos Respublikos statybos įstatymu, Lietuvos Respublikos branduolinės energijos įstatymu ir kitais teisės aktais.
+3. Vadovaudamasi Eksploatavimo nutraukimo programa, eksploatuojanti organizacija – Ignalinos AE parengia galutinį eksploatavimo nutraukimo planą, parengiamųjų darbų planus, etapų ir objektų eksploatavimo nutraukimo projektus. Projektai rengiami vadovaujantis Lietuvos Respublikos statybos įstatymu, Lietuvos Respublikos branduolinės energijos įstatymu ir kitais teisės aktais. Galutinį eksploatavimo nutraukimo planą Ignalinos AE suderina su Lietuvos Respublikos sveikatos apsaugos ministerija, Lietuvos Respublikos aplinkos ministerija bei Valstybine atominės energetikos saugos inspekcija ir pateikia šį planą tvirtinti Lietuvos Respublikos ūkio ministerijai.
+Straipsnio dalies pakeitimai:
+[Nr. X-202](../../pakeitimai/2005/X-202.md), 2005-05-17, Žin., 2005, Nr. 71-2553 (2005-06-07), i. k. 1051010ISTA000X-202
 
 5 straipsnis. Eksploatavimo nutraukimo programos finansavimas
 
@@ -85,7 +87,9 @@ Už tinkamą ir saugų Ignalinos AE pirmojo bloko eksploatavimą, jo priežiūr�
 
 1. Lietuvos Respublikos Vyriausybė per mėnesį nuo šio įstatymo įsigaliojimo parengia ir pateikia Seimui įstatymo projektą dėl Ignalinos AE pirmojo bloko eksploatavimo nutraukimo fondo.
 
-2. Lietuvos Respublikos Vyriausybė, vadovaudamasi Ignalinos AE pirmojo bloko eksploatavimo nutraukimo programa, iki 2002 m. kovo 31 d. patvirtina galutinį Ignalinos AE pirmojo bloko eksploatavimo nutraukimo planą, parengia jo ekonominį-finansinį pagrindimą ir numato piniginių srautų judėjimą.
+2. Lietuvos Respublikos Vyriausybė, vadovaudamasi Ignalinos AE primojo bloko eksploatavimo nutraukimo programa, iki 2006 m. sausio 1 d. patvirtina galutinio Ignalinos AE pirmojo bloko eksploatavimo nutraukimo plano ekonominį ir finansinį pagrindimą.
+Straipsnio dalies pakeitimai:
+[Nr. X-202](../../pakeitimai/2005/X-202.md), 2005-05-17, Žin., 2005, Nr. 71-2553 (2005-06-07), i. k. 1051010ISTA000X-202
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -97,3 +101,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1747](../../pakeitimai/2000/VIII-1747.md), 2000-06-22, Žin., 2000, Nr. 53-1523 (2000-06-30), i. k. 1001010ISTAIII-1747
 Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės pirmojo bloko eksploatavimo nutraukimo įstatymo preambulės pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-202](../../pakeitimai/2005/X-202.md), 2005-05-17, Žin., 2005, Nr. 71-2553 (2005-06-07), i. k. 1051010ISTA000X-202
+Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės pirmojo bloko eksploatavimo nutraukimo įstatymo 4 ir 10 straipsnių pakeitimo įstatymas
