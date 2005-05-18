@@ -1,0 +1,39 @@
+# Siūlomi pakeitimai X-211--ligos-ir-motinystes-socialinio-draudimo-istatymas-ix-110 — Ligos ir motinystės socialinio draudimo įstatymo, Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo, Žalos atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga laikinojo įstatymo bei Valstybinio socialinio draudimo įstatymo pakeitimo ir papildymo įstatymas
+
+| | |
+|---|---|
+| Būsena | Priimta |
+| Teisės aktas | [Ligos ir motinystės socialinio draudimo įstatymas (IX-110)](../../istatymai/socialine-apsauga/ligos-ir-motinystes-socialinio-draudimo-istatymas-ix-110.md) · [e-tar.lt](https://e-tar.lt/portal/lt/legalAct/TAR.068516AF734B) |
+| Pateikėjas | nerastas |
+| Projektas užregistruotas | 2005-05-18 |
+| Priimta | 2005-05-19 |
+| Įsigaliojo (nauja suvestinė redakcija) | 2005-05-19 |
+| Šaka | `pakeitimai/X-211--ligos-ir-motinystes-socialinio-draudimo-istatymas-ix-110` |
+
+## X-211 (2005-05-19) — Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo, Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo, Žalos atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga laikinojo įstatymo bei Valstybinio socialinio draudimo įstatymo pakeitimo ir papildymo įstatymas · [e-tar.lt](https://e-tar.lt/portal/lt/legalAct/TAR.F84C1050A429)
+
+Rūšis: Įstatymas · priėmė: Lietuvos Respublikos Seimas · paskelbta TAR: 2005-05-19 · įsigalioja: 2005-07-01
+
+Projekto Nr. **XP-449**
+
+**Pateikimas:**
+
+- 2005-05-18 · XP-449(2) · — · [e-seimas](https://e-seimas.lrs.lt/portal/legalAct/lt/TAK/TAIS.255947)
+
+**Balsavimai:**
+
+| Data | Klausimas | Už | Prieš | Susilaikė | Rezultatas |
+|---|---|---:|---:|---:|---|
+| [2005-05-12 13:32](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=32668) | dėl opozicinių - Tėvynės sąjungos ir Liberalų ir centro frakcijų vardu prašė daryti svarstymo pertraką | 37 | 14 | 20 | pritarta |
+| [2005-05-17 18:06](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=32734) | dėl pritarimo po svarstymo | 53 | 0 | 2 | pritarta |
+| [2005-05-19 10:36](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=32789) | dėl įstatymo priėmimo | 94 | 0 | 0 | pritarta |
+
+<details><summary>Kaip balsavo Seimo nariai (priėmimo balsavimas)</summary>
+
+**Už (94):** [Aldona Balsienė](../../nariai/B/aldona-balsiene.md), [Algimantas Matulevičius](../../nariai/M/algimantas-matulevicius.md), [Algimantas Salamakinas](../../nariai/S/algimantas-salamakinas.md), [Algirdas Butkevičius](../../nariai/B/algirdas-butkevicius.md), [Algirdas Ivanauskas](../../nariai/I/algirdas-ivanauskas.md), [Algirdas Monkevičius](../../nariai/M/algirdas-monkevicius.md), [Algirdas Paleckis](../../nariai/P/algirdas-paleckis.md), [Algirdas Sysas](../../nariai/S/algirdas-sysas.md), [Algis Rimas](../../nariai/R/algis-rimas.md), [Andrius Baranauskas](../../nariai/B/andrius-baranauskas.md), [Antanas Bosas](../../nariai/B/antanas-bosas.md), [Arimantas Dumčius](../../nariai/D/arimantas-dumcius.md), [Artūras Paulauskas](../../nariai/P/arturas-paulauskas.md), [Artūras Skardžius](../../nariai/S/arturas-skardzius.md), [Audrius Endzinas](../../nariai/E/audrius-endzinas.md), [Audronė Pitrėnienė](../../nariai/P/audrone-pitreniene.md), [Bronius Bradauskas](../../nariai/B/bronius-bradauskas.md), [Bronius Pauža](../../nariai/P/bronius-pauza.md), [Dangutė Mikutienė](../../nariai/M/dangute-mikutiene.md), [Danutė Bekintienė](../../nariai/B/danute-bekintiene.md), [Donatas Jankauskas](../../nariai/J/donatas-jankauskas.md), [Edmundas Pupinis](../../nariai/P/edmundas-pupinis.md), [Edvardas Žakaris](../../nariai/Z/edvardas-zakaris.md), [Egidijus Klumbys](../../nariai/K/egidijus-klumbys.md), [Egidijus Vareikis](../../nariai/V/egidijus-vareikis.md), [Eligijus Masiulis](../../nariai/M/eligijus-masiulis.md), [Gediminas Jakavonis](../../nariai/J/gediminas-jakavonis.md), [Gintaras Steponavičius](../../nariai/S/gintaras-steponavicius.md), [Gintautas Mikolaitis](../../nariai/M/gintautas-mikolaitis.md), [Henrikas Žukauskas](../../nariai/Z/henrikas-zukauskas.md), [Irena Degutienė](../../nariai/D/irena-degutiene.md), [Irena Šiaulienė](../../nariai/S/irena-siauliene.md), [Jonas Jagminas](../../nariai/J/jonas-jagminas.md), [Jonas Juozapaitis](../../nariai/J/jonas-juozapaitis.md), [Jonas Lionginas](../../nariai/L/jonas-lionginas.md), [Jonas Pinskus](../../nariai/P/jonas-pinskus.md), [Jonas Ramonas](../../nariai/R/jonas-ramonas.md), [Julius Sabatauskas](../../nariai/S/julius-sabatauskas.md), [Julius Veselka](../../nariai/V/julius-veselka.md), [Juozas Jaruševičius](../../nariai/J/juozas-jarusevicius.md), [Juozas Olekas](../../nariai/O/juozas-olekas.md), [Juozas Palionis](../../nariai/P/juozas-palionis.md), [Jurgis Razma](../../nariai/R/jurgis-razma.md), [Kazys Starkevičius](../../nariai/S/kazys-starkevicius.md), [Kęstutis Daukšys](../../nariai/D/kestutis-dauksys.md), [Kęstutis Glaveckas](../../nariai/G/kestutis-glaveckas.md), [Laima Vyskupaitytė Mogenienė](../../nariai/M/laima-vyskupaityte-mogeniene.md), [Leokadija Počikovska](../../nariai/P/leokadija-pocikovska.md), [Liudvikas Sabutis](../../nariai/S/liudvikas-sabutis.md), [Loreta Graužinienė](../../nariai/G/loreta-grauziniene.md), [Milda Petrauskienė](../../nariai/P/milda-petrauskiene.md), [Nijolė Steiblienė](../../nariai/S/nijole-steibliene.md), [Ona Valiukevičiūtė](../../nariai/V/ona-valiukeviciute.md), [Petras Baguška](../../nariai/B/petras-baguska.md), [Povilas Jakučionis](../../nariai/J/povilas-jakucionis.md), [Pranas Vilkas](../../nariai/V/pranas-vilkas.md), [Raimondas Šukys](../../nariai/S/raimondas-sukys.md), [Raimundas Palaitis](../../nariai/P/raimundas-palaitis.md), [Remigijus Ačas](../../nariai/A/remigijus-acas.md), [Rima Baškienė](../../nariai/B/rima-baskiene.md), [Rimantas Bašys](../../nariai/B/rimantas-basys.md), [Rimantas Smetona](../../nariai/S/rimantas-smetona.md), [Rimvydas Turčinskas](../../nariai/T/rimvydas-turcinskas.md), [Romas Venclovas](../../nariai/V/romas-venclovas.md), [Saulius Girdauskas](../../nariai/G/saulius-girdauskas.md), [Saulius Lapėnas](../../nariai/L/saulius-lapenas.md), [Skirmantas Pabedinskas](../../nariai/P/skirmantas-pabedinskas.md), [Stasys Mikelis](../../nariai/M/stasys-mikelis.md), [Vaclav Stankevič](../../nariai/S/vaclav-stankevic.md), [Vaclovas Karbauskis](../../nariai/K/vaclovas-karbauskis.md), [Valentinas Bukauskas](../../nariai/B/valentinas-bukauskas.md), [Valerijus Simulik](../../nariai/S/valerijus-simulik.md), [Viačeslav Škil](../../nariai/S/viaceslav-skil.md), [Vida Marija Čigriejienė](../../nariai/C/vida-marija-cigriejiene.md), [Vidmantas Žiemelis](../../nariai/Z/vidmantas-ziemelis.md), [Viktoras Muntianas](../../nariai/M/viktoras-muntianas.md), [Viktoras Rinkevičius](../../nariai/R/viktoras-rinkevicius.md), [Vilija Aleknaitė Abramikienė](../../nariai/A/vilija-aleknaite-abramikiene.md), [Vilija Blinkevičiūtė](../../nariai/B/vilija-blinkeviciute.md), [Vilija Vertelienė](../../nariai/V/vilija-verteliene.md), [Vilma Martinkaitienė](../../nariai/M/vilma-martinkaitiene.md), [Vincė Vaidevutė Margevičienė](../../nariai/M/vince-vaidevute-margeviciene.md), [Violeta Boreikienė](../../nariai/B/violeta-boreikiene.md), [Virginijus Domarkas](../../nariai/D/virginijus-domarkas.md), [Vladimir Orechov](../../nariai/O/vladimir-orechov.md), [Vladimiras Volčiok](../../nariai/V/vladimiras-volciok.md), [Vytas Navickas](../../nariai/N/vytas-navickas.md), [Vytautas Galvonas](../../nariai/G/vytautas-galvonas.md), [Vytautas Grubliauskas](../../nariai/G/vytautas-grubliauskas.md), [Vytautas Kamblevičius](../../nariai/K/vytautas-kamblevicius.md), [Vytautas Saulis](../../nariai/S/vytautas-saulis.md), [Vytautas Sigitas Draugelis](../../nariai/D/vytautas-sigitas-draugelis.md), [Zenonas Mikutis](../../nariai/M/zenonas-mikutis.md), [Zita Žvikienė](../../nariai/Z/zita-zvikiene.md)
+
+**Prieš (0):** —
+
+**Susilaikė (0):** —
+
+</details>
