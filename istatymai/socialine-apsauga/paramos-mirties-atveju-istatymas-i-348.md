@@ -29,16 +29,32 @@ Straipsnio pakeitimai:
 
 2 straipsnis. Pašalpos dydis
 
-Pašalpa yra 6 minimalių gyvenimo lygių dydžio.
+Pašalpa yra 6 minimalių gyvenimo lygių (toliau – MGL) dydžio. Pašalpos dydis apskaičiuojamas pagal tą mėnesį, kurį atsirado teisė į pašalpą, galiojusio MGL dydį.
 
 Straipsnio pakeitimai:
 [Nr. VIII-1704](../../pakeitimai/2000/VIII-1704.md), 2000-05-23, Žin., 2000, Nr. 45-1298 (2000-06-02), i. k. 1001010ISTAIII-1704
+[Nr. X-213](../../pakeitimai/2005/X-213.md), 2005-05-19, Žin., 2005, Nr. 71-2559 (2005-06-07), i. k. 1051010ISTA000X-213
 
 3 straipsnis. Pašalpos mokėjimo tvarka
 
 Pašalpa mokama iš tikslinių lėšų, numatytų savivaldybių biudžetams skaičiuojant jų finansinius rodiklius. Ji turi būti išmokėta besikreipiančiajam ne vėliau kaip per 24 valandas po kreipimosi.
 
-Laidojantis asmuo dėl pašalpos gavimo turi kreiptis į savivaldybę pagal mirusio asmens buvusią gyvenamąją vietą arba laidojančio asmens gyvenamąją vietą ne vėliau kaip per tris mėnesius nuo šios teisės atsiradimo dienos.
+Laidojantis asmuo dėl pašalpos gavimo turi kreiptis į savivaldybę pagal mirusio asmens buvusią gyvenamąją vietą arba laidojančio asmens gyvenamąją vietą ne vėliau kaip per šešis mėnesius nuo šios teisės atsiradimo dienos, pateikdamas prašymą, mirties liudijimą (išskyrus atvejus, kai vaikas gimė negyvas) ir pažymėjimą laidojimo pašalpai gauti.
+TAR pastaba. Jeigu teisė į pašalpą atsirado iki įstatymo Nr. X-213 įsigaliojimo (2005-06-07), o trijų mėnesių kreipimosi terminas nebuvo pasibaigęs ir pašalpa nebuvo išmokėta, taikomas šešių mėnesių kreipimosi terminas.
+Straipsnio dalies pakeitimai:
+[Nr. X-213](../../pakeitimai/2005/X-213.md), 2005-05-19, Žin., 2005, Nr. 71-2559 (2005-06-07), i. k. 1051010ISTA000X-213
+
+Teisės į pašalpą atsiradimo diena yra asmens mirties data (rasto mirusio asmens – mirties liudijimo išdavimo data)
+Papildyta straipsnio dalimi:
+[Nr. X-213](../../pakeitimai/2005/X-213.md), 2005-05-19, Žin., 2005, Nr. 71-2559 (2005-06-07), i. k. 1051010ISTA000X-213
+
+Teismas gali atnaujinti šio straipsnio 2 dalyje nurodytą terminą, jei jis praleistas dėl priežasčių, kurias teismas pripažįsta svarbiomis. Tokiu atveju kartu su kitais šio straipsnio 2 dalyje nurodytais dokumentais savivaldybei pateikiamas teismo nutarties nuorašas
+Papildyta straipsnio dalimi:
+[Nr. X-213](../../pakeitimai/2005/X-213.md), 2005-05-19, Žin., 2005, Nr. 71-2559 (2005-06-07), i. k. 1051010ISTA000X-213
+
+Laidojantis asmuo bylose dėl šio straipsnio 2 dalyje nurodyto termino atnaujinimo nuo žyminio mokesčio mokėjimo atleidžiamas.
+Papildyta straipsnio dalimi:
+[Nr. X-213](../../pakeitimai/2005/X-213.md), 2005-05-19, Žin., 2005, Nr. 71-2559 (2005-06-07), i. k. 1051010ISTA000X-213
 
 Straipsnio pakeitimai:
 [Nr. VIII-986](../../pakeitimai/1998/VIII-986.md), 1998-12-21, Žin., 1998, Nr. 115-3241 (1998-12-31), i. k. 0981010ISTAVIII-986
@@ -67,3 +83,8 @@ Lietuvos Respublikos įstatymo "Dėl paramos mirties atveju" 3 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1704](../../pakeitimai/2000/VIII-1704.md), 2000-05-23, Žin., 2000, Nr. 45-1298 (2000-06-02), i. k. 1001010ISTAIII-1704
 Lietuvos Respublikos įstatymo "Dėl paramos mirties atveju" 1, 2 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-213](../../pakeitimai/2005/X-213.md), 2005-05-19, Žin., 2005, Nr. 71-2559 (2005-06-07), i. k. 1051010ISTA000X-213
+Lietuvos Respublikos įstatymo "Dėl paramos mirties atveju" 2, 3 straipsnių pakeitimo ir papildymo įstatymas
