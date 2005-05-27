@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 132-0; Žin. 1991, Nr.20-517, i. k. 0911010ISTA00I-1497
 
-TAR pastaba. Vėliavos, pagamintos ir įsigytos iki šio įstatymo įsigaliojimo, gali būti naudojamos, kol jos tinkamos naudoti.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. IX-2331](../../pakeitimai/2004/IX-2331.md), 2004-07-08, Žin., 2004, Nr. 115-4274 (2004-07-24), i. k. 1041010ISTA0IX-2331
-Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" pakeitimo įstatymas
-
 Nauja redakcija nuo 2004-09-01:
 [Nr. IX-2331](../../pakeitimai/2004/IX-2331.md), 2004-07-08, Žin. 2004, Nr. 115-4274 (2004-07-24), i. k. 1041010ISTA0IX-2331
 
@@ -233,11 +228,16 @@ LIETUVOS VALSTYBĖS ISTORINĖ VĖLIAVA
 
 2) kovo 11 d. – Lietuvos nepriklausomybės atkūrimo dieną – prie Lietuvos Respublikos Seimo rūmų;
 
-3) liepos 6 d. – Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) dieną – prie Respublikos Prezidento rezidencijos;
+3) gegužės 15 d. – Steigiamojo Seimo susirinkimo dieną – prie Lietuvos Respublikos Seimo rūmų;
 
-4) liepos 15 d. – Žalgirio mūšio dieną – prie Lietuvos Respublikos krašto apsaugos ministerijos;
+4) liepos 6 d. – Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) dieną – prie Respublikos Prezidento rezidencijos;
 
-5) spalio 25 d. – Konstitucijos dieną – prie Lietuvos Respublikos Seimo rūmų, Respublikos Prezidento rezidencijos ir Lietuvos Respublikos Vyriausybės.
+5) liepos 15 d. – Žalgirio mūšio dieną – prie Lietuvos Respublikos krašto apsaugos ministerijos;
+
+6) spalio 25 d. – Konstitucijos dieną – prie Lietuvos Respublikos Seimo rūmų, Respublikos Prezidento rezidencijos ir Lietuvos Respublikos Vyriausybės.
+
+Straipsnio dalies pakeitimai:
+[Nr. X-197](../../pakeitimai/2005/X-197.md), 2005-05-12, Žin., 2005, Nr. 67-2404 (2005-05-28), i. k. 1051010ISTA000X-197
 
 KETVIRTASIS SKIRSNIS
 UŽSIENIO VALSTYBIŲ, EUROPOS SĄJUNGOS IR TARPTAUTINIŲ VIEŠŲJŲ ORGANIZACIJŲ VĖLIAVOS
@@ -399,3 +399,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" 3 ir 5 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2331](../../pakeitimai/2004/IX-2331.md), 2004-07-08, Žin., 2004, Nr. 115-4274 (2004-07-24), i. k. 1041010ISTA0IX-2331
 Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-197](../../pakeitimai/2005/X-197.md), 2005-05-12, Žin., 2005, Nr. 67-2404 (2005-05-28), i. k. 1051010ISTA000X-197
+Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 10 straipsnio papildymo ir pakeitimo įstatymas
