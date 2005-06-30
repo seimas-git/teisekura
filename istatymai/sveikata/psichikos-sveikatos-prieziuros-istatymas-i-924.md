@@ -58,8 +58,10 @@ Straipsnio pakeitimai:
 Psichikos ligonių ugdymo ir globos įstaigų steigimo bei veiklos tvarką reglamentuoja Lietuvos Respublikos įstatymai ir kiti teisės aktai.
 Specialiųjų mokyklų, vaikų darželių, specialiųjų grupių (klasių) švietimo įstaigose steigimo ir veikimo sąlygas nustato Švietimo ir mokslo ministerija ir savivaldybės. Nepilnamečiai gali būti įtraukti ir į bendro pobūdžio grupes bei klases.
 
-6 straipsnis. Psichikos invalidai yra globojami valstybės. Jiems Lietuvos Respublikos įstatymų nustatyta tvarka yra teikiama socialinė parama. Psichikos invalidų sveikatos priežiūra finansuojama Lietuvos Respublikos įstatymų nustatyta tvarka.
-Savivaldybė organizuoja ir remia psichikos invalidų slaugą ir globą šeimose, sveikatos priežiūros įstaigose, psichikos sveikatos centruose ir kitose globos bei reabilitacijos įstaigose.
+6 straipsnis. Žmonės su psichine negalia yra globojami valstybės. Jiems Lietuvos Respublikos įstatymų nustatyta tvarka yra teikiama socialinė parama. Žmonių su psichine negalia sveikatos priežiūra finansuojama Lietuvos Respublikos įstatymų nustatyta tvarka.
+Savivaldybė organizuoja ir remia žmonių su psichine negalia slaugą ir globą šeimose, sveikatos priežiūros įstaigose, psichikos sveikatos centruose ir kitose globos bei reabilitacijos įstaigose.
+Straipsnio pakeitimai:
+[Nr. X-298](../../pakeitimai/2005/X-298--psichikos-sveikatos-prieziuros-istatymas-i-924.md), 2005-06-30, Žin., 2005, Nr. 85-3142 (2005-07-14), i. k. 1051010ISTA000X-298
 
 III SKYRIUS. HOSPITALIZUOTŲ PACIENTŲ TEISĖS IR JŲ APRIBOJIMAI
 
@@ -262,3 +264,8 @@ Lietuvos Respublikos psichikos sveikatos priežiūros įstatymo 1, 4, 14, 15, 16
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1444](../../pakeitimai/2003/IX-1444.md), 2003-04-03, Žin., 2003, Nr. 38-1689 (2003-04-24), i. k. 1031010ISTA0IX-1444
 Lietuvos Respublikos psichikos sveikatos priežiūros įstatymo IX skyriaus pavadinimo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-298](../../pakeitimai/2005/X-298--psichikos-sveikatos-prieziuros-istatymas-i-924.md), 2005-06-30, Žin., 2005, Nr. 85-3142 (2005-07-14), i. k. 1051010ISTA000X-298
+Lietuvos Respublikos medicinos praktikos įstatymo, Odontologijos praktikos įstatymo, Sveikatos sistemos įstatymo, Psichikos sveikatos priežiūros įstatymo, Narkologinės priežiūros įstatymo pakeitimo įstatymas
