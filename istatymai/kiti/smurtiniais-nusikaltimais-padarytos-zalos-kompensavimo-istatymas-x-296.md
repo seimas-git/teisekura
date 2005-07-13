@@ -346,7 +346,7 @@ Pagal šį įstatymą kompensuojama tik dėl po 2005 m. liepos 1 d. padarytų sm
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                           VALDAS ADAMKUS
 
 Lietuvos Respublikos
 smurtiniais nusikaltimais padarytos
