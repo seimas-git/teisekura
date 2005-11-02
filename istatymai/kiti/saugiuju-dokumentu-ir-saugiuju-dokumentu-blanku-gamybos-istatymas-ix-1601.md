@@ -129,9 +129,13 @@ Straipsnio punkto numeracijos pakeitimas:
 
 4 straipsnis. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų registras
 
-1. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų registras yra valstybės ir savivaldybių institucijų bei įstaigų ir Lietuvos Respublikos teisės aktais įgaliotų kitų juridinių asmenų išleidžiamų vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų duomenų bazė.
+1. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų registras yra valstybės ir savivaldybių institucijų bei įstaigų ir Lietuvos Respublikos teisės aktais įgaliotų kitų juridinių asmenų, taip pat Europos Sąjungos institucijų nustatytų privalomai naudoti Lietuvos Respublikoje vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų, priskirtų technologinės apsaugos lygiui ir grupei, duomenų bazė.
+Straipsnio dalies pakeitimai:
+[Nr. X-369](../../pakeitimai/2005/X-369.md), 2005-10-18, Žin., 2005, Nr. 130-4663 (2005-11-03); Žin., 2005, Nr. 141-0 (2005-12-01), i. k. 1051010ISTA000X-369
 
-2. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų registro objektas – duomenys apie valstybės ir savivaldybių institucijų bei įstaigų, kitų Lietuvos Respublikos teisės aktais įgaliotų juridinių asmenų išleidžiamus vertybinius popierius, dokumentų blankus, banderoles, oficialius žymėjimo ženklus. Registro duomenų bazėje kaupiami duomenys apie vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų technologinę apsaugą, leidybą, gamybą ir klastojimą.
+2. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų registro objektas – duomenys apie valstybės ir savivaldybių institucijų bei įstaigų, kitų Lietuvos Respublikos teisės aktais įgaliotų juridinių asmenų, taip pat Europos Sąjungos institucijų nustatytus privalomai naudoti Lietuvos Respublikoje vertybinius popierius, dokumentų blankus, banderoles, oficialius žymėjimo ženklus. Registro duomenų bazėje kaupiami duomenys apie vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų, priskirtų technologinės apsaugos lygiui ir grupei, technologinę apsaugą, leidybą, gamybą ir klastojimą.
+Straipsnio dalies pakeitimai:
+[Nr. X-369](../../pakeitimai/2005/X-369.md), 2005-10-18, Žin., 2005, Nr. 130-4663 (2005-11-03); Žin., 2005, Nr. 141-0 (2005-12-01), i. k. 1051010ISTA000X-369
 
 3. Vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų registrą tvarko Tarnyba.
 
@@ -178,9 +182,10 @@ TECHNOLOGINĖS APSAUGOS PRIEMONĖS IR LYGIAI
 Straipsnio dalies pakeitimai:
 [Nr. IX-2348](../../pakeitimai/2004/IX-2348.md), 2004-07-13, Žin., 2004, Nr. 118-4394 (2004-07-31), i. k. 1041010ISTA0IX-2348
 
-4. Komisiją sudaro 7 nariai – po vieną atstovą iš Tarnybos, Vidaus reikalų ministerijos, Finansų ministerijos, Užsienio reikalų ministerijos, Valstybės saugumo departamento ir du iš Teisingumo ministerijos. Komisijos personalinę sudėtį, pirmininką ir darbo reglamentą tvirtina Vyriausybė ar jos įgaliota institucija.
+4. Komisiją sudaro 7 nariai – po vieną atstovą iš Tarnybos, Asmens dokumentų išrašymo centro prie Vidaus reikalų ministerijos, Finansų ministerijos, Užsienio reikalų ministerijos, Valstybės saugumo departamento, Lietuvos teismo ekspertizės centro ir Lietuvos policijos Kriminalistinių tyrimų centro. Komisijos personalinę sudėtį, pirmininką ir darbo reglamentą tvirtina Vyriausybė ar jos įgaliota institucija.
 Straipsnio dalies pakeitimai:
 [Nr. IX-2348](../../pakeitimai/2004/IX-2348.md), 2004-07-13, Žin., 2004, Nr. 118-4394 (2004-07-31), i. k. 1041010ISTA0IX-2348
+[Nr. X-369](../../pakeitimai/2005/X-369.md), 2005-10-18, Žin., 2005, Nr. 130-4663 (2005-11-03); Žin., 2005, Nr. 141-0 (2005-12-01), i. k. 1051010ISTA000X-369
 
 5. Komisijos posėdžiuose privalo dalyvauti išleidžiančios įstaigos atstovas. Prireikus į Komisijos posėdžius gali būti kviečiami ir kitų institucijų atstovai, nepriklausomi ekspertai.
 
@@ -393,3 +398,8 @@ Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, ofi
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2568](../../pakeitimai/2004/IX-2568.md), 2004-11-11, Žin., 2004, Nr. 171-6316 (2004-11-26), i. k. 1041010ISTA0IX-2568
 Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų gamybos įstatymo 11 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-369](../../pakeitimai/2005/X-369.md), 2005-10-18, Žin., 2005, Nr. 130-4663 (2005-11-03); Žin., 2005, Nr. 141-0 (2005-12-01), i. k. 1051010ISTA000X-369
+Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų gamybos įstatymo 4 ir 6 straipsnių pakeitimo įstatymas
