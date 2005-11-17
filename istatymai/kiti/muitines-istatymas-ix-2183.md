@@ -956,7 +956,9 @@ NEAPMUITINAMOS PARDUOTUVĖS
 
 79 straipsnis. Neapmuitinamų parduotuvių steigimas ir veikla
 
-1. Tarptautiniuose oro ir jūrų uostose gali būti įsteigtos neapmuitinamos parduotuvės. Tai muitinės prižiūrimos parduotuvės, kuriose vykstantys iš Lietuvos Respublikos muitų teritorijos į trečiąsias šalis arba į kitas Bendrijos muitų teritorijos dalis, kuriose netaikomos 1992 m. vasario 25 d. Tarybos direktyvos 92/12/EEB dėl bendrųjų procedūrų, susijusių su akcizais apmokestinamais produktais, ir dėl tokių produktų laikymo, judėjimo ir kontrolės nuostatos, keleiviai gali įsigyti neapmokestintų importo muitais bei mokesčiais prekių. Taikant šią straipsnio dalį, keleivio vykimo vieta laikoma artimiausia keleivio išlipimo iš orlaivio arba laivo vieta po įlipimo Lietuvos Respublikos muitų teritorijoje.
+1. Tarptautiniuose oro ir jūrų uostuose, Lietuvos Respublikos valstybės sienos su trečiosiomis šalimis perėjimo punktuose gali būti įsteigtos neapmuitinamos parduotuvės. Tai muitinės prižiūrimos parduotuvės, kuriose vykstantys iš Lietuvos Respublikos muitų teritorijos į trečiąsias šalis arba į kitas Bendrijos muitų teritorijos dalis, kuriose netaikomos 1992 m. vasario 25 d. Tarybos direktyvos 92/12/EEB dėl bendrųjų procedūrų, susijusių su akcizais apmokestinamais produktais, ir dėl tokių produktų laikymo, judėjimo ir kontrolės nuostatos, keleiviai gali įsigyti neapmokestintų importo muitais bei mokesčiais prekių. Taikant šios dalies nuostatas, susijusias su keleivio vykimu oro ar jūrų transportu, keleivio vykimo vieta laikoma artimiausia keleivio išlipimo iš orlaivio arba laivo vieta po įlipimo Lietuvos Respublikos muitų teritorijoje.
+Straipsnio dalies pakeitimai:
+[Nr. X-408](../../pakeitimai/2005/X-408.md), 2005-11-17, Žin., 2005, Nr. 142-5108 (2005-12-03), i. k. 1051010ISTA000X-408
 
 2. Į neapmuitinamas parduotuves pristatytomis importo ir eksporto muitais ir mokesčiais neapmokestintomis prekėmis taip pat gali būti prekiaujama Lietuvos Respublikoje įregistruotuose laivuose ir orlaiviuose, kuriais keleiviai iš Lietuvos Respublikos muitų teritorijos vežami į paskirties vietą trečiojoje šalyje arba Bendrijos muitų teritorijos dalyje, kurioje netaikomos 1977 m. gegužės 17 d. Šeštosios Tarybos direktyvos 77/388/EEB dėl valstybių narių įstatymų, susijusių su apyvartos mokesčiais, suderinimo – bendra pridėtinės vertės mokesčio sistema: vienodas apskaičiavimo pagrindas nuostatos. Taikant šią straipsnio dalį, paskirties vieta laikoma pirmoji vieta už Lietuvos Respublikos muitų teritorijos ribų, kurioje orlaivis nusileidžia arba laivas sustoja išlaipinti arba įlaipinti keleivių.
 
@@ -1270,3 +1272,10 @@ priedas
 12. 2003 m. liepos 22 d. Tarybos reglamentas (EB) Nr. 1383/2003 dėl muitinės veiksmų, atliekamų su prekėmis, kurios, kaip įtariama, pagamintos pažeidžiant tam tikras intelektinės nuosavybės teises, ir priemonių, kurių turi būti imamasi prekių atžvilgiu nustačius, kad jos pagamintos pažeidžiant tokias teises (Įstatyme – Intelektinės nuosavybės apsaugos reglamentas).
 
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-408](../../pakeitimai/2005/X-408.md), 2005-11-17, Žin., 2005, Nr. 142-5108 (2005-12-03), i. k. 1051010ISTA000X-408
+Lietuvos Respublikos muitinės įstatymo 79 straipsnio pakeitimo įstatymas
