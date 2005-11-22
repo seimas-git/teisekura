@@ -89,13 +89,19 @@ Asmuo negali būti laikomas nepriekaištingos reputacijos, jeigu:
 
 1. Asmuo, prieš pradėdamas vykdyti antstolio veiklą, bet ne vėliau kaip per du mėnesius nuo paskyrimo antstoliu, prisiekia. Priesaiką priima teisingumo ministras.
 
-2. Prisiekiama šiais žodžiais:
+2. Prisiekiantis asmuo turi teisę pasirinkti vieną iš šių priesaikos tekstų:
 
-„Aš, antstolis (-ė) (vardas, pavardė), prisiekiu būti ištikimas (-a) Lietuvos Respublikai, laikytis jos Konstitucijos, įstatymų, visada būti sąžiningas (-a) ir dorai vykdyti antstolio (-ės) pareigas.
+1) „Aš, antstolis (-ė) (vardas, pavardė),  prisiekiu būti ištikimas (-a) Lietuvos Respublikai, laikytis jos Konstitucijos, įstatymų, visada būti sąžiningas (-a) ir dorai vykdyti antstolio (-ės) pareigas.
+Tepadeda man Dievas.“;
 
-Tepadeda man Dievas.“
+2) „Aš, antstolis (-ė) (vardas, pavardė), prisiekiu būti ištikimas (-a) Lietuvos Respublikai, laikytis jos Konstitucijos, įstatymų, visada būti sąžiningas (-a) ir dorai vykdyti antstolio (-ės) pareigas.“
 
-3. Prisiekti galima ir be antrojo sakinio.
+Straipsnio dalies pakeitimai:
+[Nr. X-415](../../pakeitimai/2005/X-415.md), 2005-11-22, Žin., 2005, Nr. 143-5177 (2005-12-08), i. k. 1051010ISTA000X-415
+
+3. Neteko galios 2005-12-08.
+Straipsnio dalies pakeitimai:
+[Nr. X-415](../../pakeitimai/2005/X-415.md), 2005-11-22, Žin., 2005, Nr. 143-5177 (2005-12-08), i. k. 1051010ISTA000X-415
 
 4. Prisiekęs antstolis priesaikos tekstą pasirašo. Priesaikos tekstas saugomas antstolio asmens byloje.
 
@@ -595,3 +601,8 @@ Lietuvos Respublikos antstolių įstatymo 11 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2537](../../pakeitimai/2004/IX-2537--antstoliu-istatymas-ix-876.md), 2004-11-04, Žin., 2004, Nr. 171-6297 (2004-11-26), i. k. 1041010ISTA0IX-2537
 Lietuvos Respublikos antstolių įstatymo, Notariato įstatymo, Bankų įstatymo, Centrinės kredito unijos įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-415](../../pakeitimai/2005/X-415.md), 2005-11-22, Žin., 2005, Nr. 143-5177 (2005-12-08), i. k. 1051010ISTA000X-415
+Lietuvos Respublikos antstolių įstatymo 9 straipsnio pakeitimo įstatymas
