@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2003, Nr. 73-3348, i. k. 1031010ISTA0IX-1669
+
 LIETUVOS RESPUBLIKOS
 CIVILINĖS KRAŠTO APSAUGOS TARNYBOS STATUTO PATVIRTINIMO IR ĮGYVENDINIMO
 Į S T A T Y M A S
@@ -87,12 +89,19 @@ CIVILINĖS KRAŠTO APSAUGOS TARNYBOS ATLIKIMO SĄLYGOS
 
 1. Asmuo, stojantis į civilinę krašto apsaugos tarnybą, per oficialią ceremoniją prisiekia Lietuvos valstybei ir pasirašo vardinį priesaikos lapą. Priesaikos davimo tvarką nustato krašto apsaugos ministras.
 
-2. Nustatomas šis statutinio tarnautojo priesaikos tekstas:
-„Aš, (vardas, pavardė),
-prisiekiu ištikimai tarnauti Lietuvos Respublikai, gerbti ir vykdyti Lietuvos Respublikos Konstituciją ir įstatymus, saugoti man patikėtas valstybės ir tarnybos paslaptis, sąžiningai atlikti man pavestas pareigas.
-Tepadeda man Dievas!“
+2. Prisiekiantis statutinis tarnautojas turi teisę pasirinkti vieną iš šių priesaikos tekstų:
 
-3. Prisiekti galima ir be paskutinio sakinio.
+1) „Aš, (vardas, pavardė), prisiekiu ištikimai tarnauti Lietuvos Respublikai, gerbti ir vykdyti Lietuvos Respublikos Konstituciją ir įstatymus, saugoti man patikėtas valstybės ir tarnybos paslaptis, sąžiningai atlikti man pavestas pareigas.
+Tepadeda man Dievas!“;
+
+2) „Aš, (vardas, pavardė), prisiekiu ištikimai tarnauti Lietuvos Respublikai, gerbti ir vykdyti Lietuvos Respublikos Konstituciją ir įstatymus, saugoti man patikėtas valstybės ir tarnybos paslaptis, sąžiningai atlikti man pavestas pareigas.
+
+Straipsnio dalies pakeitimai:
+[Nr. X-420](../../pakeitimai/2005/X-420.md), 2005-11-22, Žin., 2005, Nr. 143-5182 (2005-12-08), i. k. 1051010ISTA000X-420
+
+3. Netenka galios 2005-12-08.
+Straipsnio dalies pakeitimai:
+[Nr. X-420](../../pakeitimai/2005/X-420.md), 2005-11-22, Žin., 2005, Nr. 143-5182 (2005-12-08), i. k. 1051010ISTA000X-420
 
 6 straipsnis. Statutinių tarnautojų pareigos ir teisės
 
@@ -366,3 +375,10 @@ STAŽUOTĖS IR MOKYMAS
 3. Statutinių tarnautojų, pasiųstų stažuoti ar mokytis užsienyje, tarnybos ir aprūpinimo stažuotės ar mokymosi užsienyje laikotarpiu sąlygas nustato krašto apsaugos ministras.
 
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-420](../../pakeitimai/2005/X-420.md), 2005-11-22, Žin., 2005, Nr. 143-5182 (2005-12-08), i. k. 1051010ISTA000X-420
+Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 5 straipsnio pakeitimo įstatymas
