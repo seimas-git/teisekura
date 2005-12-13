@@ -37,17 +37,18 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin., 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
-8) Lietuvos Respublikos administracinių teisės pažeidimų kodeksą, priimtą 1984 m. gruodžio 13 d., (Žin., 1985, Nr. 1-1) su vėlesniais pakeitimais ir papildymais – iki 2006 m. sausio 1 d.;
+8) Lietuvos Respublikos administracinių teisės pažeidimų kodeksą, priimtą 1984 m. gruodžio 13 d., (Žin., 1985, Nr. 1-1) su vėlesniais pakeitimais ir papildymais – iki 2007 m. sausio 1 d.;
 Straipsnio punkto pakeitimai:
 [Nr. IX-1167](../../pakeitimai/2002/IX-1167.md), 2002-10-31, Žin., 2002, Nr. 112-4972 (2002-11-22); Žin., 2002, Nr. 113-0 (2002-11-27), i. k. 1021010ISTA0IX-1167
 [Nr. IX-1886](../../pakeitimai/2003/IX-1886.md), 2003-12-11, Žin., 2003, Nr. 123-5573 (2003-12-30), i. k. 1031010ISTA0IX-1886
 [Nr. X-34](../../pakeitimai/2004/X-34.md), 2004-12-09, Žin., 2004, Nr. 185-6836 (2004-12-27), i. k. 1041010ISTA0000X-34
+[Nr. X-445](../../pakeitimai/2005/X-445.md), 2005-12-13, Žin., 2005, Nr. 149-5421 (2005-12-22), i. k. 1051010ISTA000X-445
 
 9) Lietuvos Respublikos referendumo įstatymą, priimtą 1989 m. lapkričio 3 d. (Žin., 1989, Nr. 33-445), su vėlesniais pakeitimais ir papildymais – iki 2003 m. sausio 1 d.;
 Straipsnio punkto pakeitimai:
 [Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin., 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
-10) Lietuvos Respublikos tautinių mažumų įstatymą, priimtą 1989 m. lapkričio 23 d., (Žin., 1989, Nr. 34-485; 1991, Nr. 4-117) – iki 2006 m. sausio 1 d.
+10) Lietuvos Respublikos tautinių mažumų įstatymą, priimtą 1989 m. lapkričio 23 d., (Žin., 1989, Nr. 34-485; 1991, Nr. 4-117) – iki 2007 m. sausio 1 d.
 Straipsnio punkto pakeitimai:
 [Nr. IX-416](../../pakeitimai/2001/IX-416.md), 2001-06-28, Žin., 2001, Nr. 56-1985 (2001-06-30), i. k. 1011010ISTA00IX-416
 [Nr. IX-1000](../../pakeitimai/2002/IX-1000.md), 2002-06-27, Žin., 2002, Nr. 72-3015 (2002-07-17), i. k. 1021010ISTA0IX-1000
@@ -55,6 +56,7 @@ Straipsnio punkto pakeitimai:
 [Nr. IX-1653](../../pakeitimai/2003/IX-1653.md), 2003-06-26, Žin., 2003, Nr. 64-2882 (2003-06-30), i. k. 1031010ISTA0IX-1653
 [Nr. IX-1886](../../pakeitimai/2003/IX-1886.md), 2003-12-11, Žin., 2003, Nr. 123-5573 (2003-12-30), i. k. 1031010ISTA0IX-1886
 [Nr. X-34](../../pakeitimai/2004/X-34.md), 2004-12-09, Žin., 2004, Nr. 185-6836 (2004-12-27), i. k. 1041010ISTA0000X-34
+[Nr. X-445](../../pakeitimai/2005/X-445.md), 2005-12-13, Žin., 2005, Nr. 149-5421 (2005-12-22), i. k. 1051010ISTA000X-445
 
 Straipsnio pakeitimai:
 [Nr. VIII-1470](../../pakeitimai/1999/VIII-1470.md), 1999-12-07, Žin., 1999, Nr. 107-3101 (1999-12-17), i. k. 0991010ISTAIII-1470
@@ -129,4 +131,9 @@ Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m.
 13.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-34](../../pakeitimai/2004/X-34.md), 2004-12-09, Žin., 2004, Nr. 185-6836 (2004-12-27), i. k. 1041010ISTA0000X-34
+Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-445](../../pakeitimai/2005/X-445.md), 2005-12-13, Žin., 2005, Nr. 149-5421 (2005-12-22), i. k. 1051010ISTA000X-445
 Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
