@@ -137,7 +137,9 @@ TREČIASIS SKIRSNIS
 
 1) ūkininko prašymu;
 
-2) ūkininkui mirus;
+2) ūkininkui mirus, jeigu nėra ūkio paveldėtojų ir ūkio veikla toliau netęsiama;
+Straipsnio punkto pakeitimai:
+[Nr. X-427](../../pakeitimai/2005/X-427.md), 2005-12-06, Žin., 2005, Nr. 148-5390 (2005-12-20), i. k. 1051010ISTA000X-427
 
 3) teismo sprendimu.
 
@@ -175,3 +177,8 @@ Lietuvos Respublikos ūkininko ūkio įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2538](../../pakeitimai/2004/IX-2538--ukininko-ukio-istatymas-viii-1159.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
 Lietuvos Respublikos garantinio fondo įstatymo, Įmonių bankroto įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo, Žemės ūkio bendrovių įstatymo, Ūkininko ūkio įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-427](../../pakeitimai/2005/X-427.md), 2005-12-06, Žin., 2005, Nr. 148-5390 (2005-12-20), i. k. 1051010ISTA000X-427
+Lietuvos Respublikos ūkininko ūkio įstatymo 9 straipsnio pakeitimo įstatymas
