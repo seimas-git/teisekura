@@ -68,15 +68,15 @@ Seimo kontrolieriumi skiriamas nepriekaištingos reputacijos Lietuvos Respubliko
 
 8 straipsnis. Seimo kontrolieriaus priesaika
 
-1. Asmuo, paskirtas Seimo kontrolieriumi, prieš pradėdamas eiti pareigas, prisiekia Lietuvos valstybei perskaitydamas šį priesaikos tekstą:
-„Aš, Lietuvos Respublikos Seimo kontrolierius (-ė) (vardas, pavardė), prisiekiu būti ištikimas (-a) Lietuvos valstybei, vykdyti jos Konstituciją ir įstatymus, savo pareigas atlikti garbingai, ginti žmogaus teises, laisves ir teisėtus interesus, visada būti nešališkas  (-a), saugoti man patikėtas paslaptis.
-Tepadeda man Dievas.“
+Asmuo, paskirtas Seimo kontrolieriumi, prieš pradėdamas eiti pareigas, prisiekia Lietuvos valstybei. Prisiekiantis asmuo turi teisę pasirinkti vieną iš šių priesaikos tekstų:
 
-2. Prisiekti galima ir be paskutinio sakinio.
+1) „Aš, Lietuvos Respublikos Seimo kontrolierius (-ė) (vardas, pavardė), prisiekiu būti ištikimas (-a) Lietuvos valstybei, vykdyti jos Konstituciją ir įstatymus, savo pareigas atlikti garbingai, ginti žmogaus teises, laisves ir teisėtus interesus, visada būti nešališkas (-a), saugoti man patikėtas paslaptis.
+Tepadeda man Dievas.“;
 
-3. Priesaiką priima Seimo Pirmininkas Seimo posėdyje.
+2) „Aš, Lietuvos Respublikos Seimo kontrolierius (-ė) (vardas, pavardė), prisiekiu būti ištikimas (-a) Lietuvos valstybei, vykdyti jos Konstituciją ir įstatymus, savo pareigas atlikti garbingai, ginti žmogaus teises, laisves ir teisėtus interesus, visada būti nešališkas (-a), saugoti man patikėtas paslaptis.“
 
-4. Seimo kontrolierius priesaikos tekstą pasirašo. Priesaikos tekstas saugomas Seime.
+Straipsnio pakeitimai:
+[Nr. X-442](../../pakeitimai/2005/X-442.md), 2005-12-13, Žin., 2005, Nr. 149-5419 (2005-12-22), i. k. 1051010ISTA000X-442
 
 9 straipsnis. Seimo kontrolieriaus įgaliojimų pasibaigimas
 
@@ -408,3 +408,8 @@ Lietuvos Respublikos Seimo kontrolierių įstatymo 25 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2544](../../pakeitimai/2004/IX-2544.md), 2004-11-04, Žin., 2004, Nr. 170-6238 (2004-11-25), i. k. 1041010ISTA0IX-2544
 Lietuvos Respublikos Seimo kontrolierių įstatymo pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-442](../../pakeitimai/2005/X-442.md), 2005-12-13, Žin., 2005, Nr. 149-5419 (2005-12-22), i. k. 1051010ISTA000X-442
+Lietuvos Respublikos Seimo kontrolierių įstatymo 8 straipsnio pakeitimo įstatymas
