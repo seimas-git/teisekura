@@ -58,6 +58,10 @@ Straipsnio dalies pakeitimai:
 
 Teikiant lengvatą, prie darbingų asmenų nepriskiriami mokymo įstaigų dieninių skyrių moksleiviai bei studentai.
 
+Kai žemės savininkai turi teisę į žemės mokesčio lengvatą ir turi ne vieną žemės sklypą, taikoma didžiausia lengvata vienam žemės sklypui.
+Papildyta straipsnio dalimi:
+[Nr. X-470](../../pakeitimai/2005/X-470.md), 2005-12-22, Žin., 2005, Nr. 153-5640 (2005-12-31), i. k. 1051010ISTA000X-470
+
 7 straipsnis.
 
 Savivaldybių tarybos savo biudžeto sąskaita turi teisę sumažinti žemės mokestį arba visai nuo jo atleisti.
@@ -84,12 +88,12 @@ Nauji žemės savininkai mokestį moka:
 
 2) žemę perleidžiama antrąjį pusmetį – nuo kitų metų.
 
-11 straipsnis.
+11 straipsnis. Teritorinės valstybinės mokesčių inspekcijos žemės mokestį apskaičiuoja ir žemės mokesčio deklaraciją žemės mokesčio mokėtojams pateikia iki kalendorinių metų spalio 1 dienos.
 
-Žemės mokesčio apskaičiavimo ir sumokėjimo terminą nustato vietos savivaldos vykdomosios institucijos.
+Žemės mokestis sumokamas iki kalendorinių metų lapkričio 1 dienos.
 
-Straipsnio dalies pakeitimai:
-[Nr. I-944](../../pakeitimai/1995/I-944.md), 1995-06-13, Žin., 1995, Nr. 53-1299 (1995-06-28), i. k. 0951010ISTA000I-944
+Straipsnio pakeitimai:
+[Nr. X-470](../../pakeitimai/2005/X-470.md), 2005-12-22, Žin., 2005, Nr. 153-5640 (2005-12-31), i. k. 1051010ISTA000X-470
 
 12 straipsnis.
 
@@ -137,3 +141,8 @@ Lietuvos Respublikos žemės mokesčio įstatymo 12 ir 13 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-357](../../pakeitimai/2005/X-357.md), 2005-09-29, Žin., 2005, Nr. 121-4331 (2005-10-11), i. k. 1051010ISTA000X-357
 Lietuvos Respublikos žemės mokesčio įstatymo 6 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-470](../../pakeitimai/2005/X-470.md), 2005-12-22, Žin., 2005, Nr. 153-5640 (2005-12-31), i. k. 1051010ISTA000X-470
+Lietuvos Respublikos žemės mokesčio įstatymo 6, 11 straipsnių papildymo ir pakeitimo įstatymas
