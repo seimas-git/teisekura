@@ -231,9 +231,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. VIII-924](../pakeitimai/1998/VIII-924.md), 1998-11-17, Žin., 1998, Nr. 105-2895 (1998-12-02), i. k. 0981010ISTAVIII-924
 
-2. Keleivių vežimo reguliariais reisais vietinio susisiekimo maršrutais tarifus nustato savivaldybių tarybos.
+2. Keleivių vežimo reguliariais reisais vietinio susisiekimo maršrutais konkrečius tarifų dydžius nustato savivaldybių tarybos, atsižvelgdamos į kiekvieną konkretų maršrutą, keleivių srautus bei aptarnavimo intensyvumą.
 Straipsnio dalies pakeitimai:
 [Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
+[Nr. X-476](../pakeitimai/2005/X-476.md), 2005-12-23, Žin., 2005, Nr. 153-5643 (2005-12-31), i. k. 1051010ISTA000X-476
 
 3. Keleivių vežimo lengvaisiais automobiliais taksi tarifus nustato vežėjas, apie nustatytus tarifus informuoja savivaldybių institucijas arba jų įgaliotas įstaigas ir juos skelbia Keleivių vežimo lengvaisiais automobiliais taksi taisyklių nustatyta tvarka.
 Papildyta straipsnio dalimi:
