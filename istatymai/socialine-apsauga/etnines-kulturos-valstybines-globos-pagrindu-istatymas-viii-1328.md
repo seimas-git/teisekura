@@ -232,7 +232,9 @@ FINANSAVIMAS
 
 10 straipsnis. Etninės kultūros valstybinės globos finansavimo šaltiniai
 
-1. Valstybės ir savivaldybių institucijų veikla, susijusi su etninės kultūros globa, finansuojama iš valstybės biudžeto, savivaldybių biudžetų, Etninės kultūros globos fondo ir kitų kultūros bei mokslo fondų lėšų.
+1. Valstybės ir savivaldybių institucijų veikla, susijusi su etninės kultūros globa, finansuojama iš valstybės biudžeto, savivaldybių biudžetų ir kitų lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. X-484](../../pakeitimai/2006/X-484.md), 2006-01-09, Žin., 2006, Nr. 6-192 (2006-01-17), i. k. 1061010ISTA000X-484
 
 2. Kultūros bei Švietimo ir mokslo ministerijos išlaiko jų valdymo sričiai priskirtas etninės kultūros institucijas, finansuoja etninės kultūros programas.
 
@@ -246,43 +248,13 @@ FINANSAVIMAS
 
 7. Spaudos, radijo ir televizijos rėmimo fondas, atsižvelgdamas į Etninės kultūros globos tarybos rekomendacijas, remia viešosios informacijos rengėjų programas, skirtas etninei kultūrai populiarinti, etninės kultūros periodinius leidinius.
 
-11 straipsnis. Etninės kultūros globos fondas
+11 straipsnis. Neteko galios nuo 2006-01-17
+Straipsnio naikinimas:
+[Nr. X-484](../../pakeitimai/2006/X-484.md), 2006-01-09, Žin. 2006, Nr. 6-192 (2006-01-17), i. k. 1061010ISTA000X-484
 
-1. Etninės kultūros globos fondo (toliau – Fondas) steigėjas yra Lietuvos Respublikos Vyriausybė. Fondas yra juridinis asmuo, veikiantis pagal Etninės kultūros globos tarybos teikimu Vyriausybės patvirtintus nuostatus. Fondas atsiskaito Vyriausybei ir Etninės kultūros globos tarybai, kasmet pateikia savo finansinės veiklos ataskaitą.
-
-2. Fondo pajamų šaltiniai:
-
-1) dotacijos iš valstybės biudžeto;
-
-2) besirūpinančių etnine kultūra tarptautinių institucijų ir organizacijų parama;
-
-3) kredito įstaigų palūkanos, mokamos už jose saugomas Fondo lėšas;
-
-4) juridinių ir fizinių asmenų savanoriški įnašai;
-
-5) kitos teisėtai gautos lėšos.
-
-3. Pagrindiniai fondo uždaviniai:
-
-1) remti etninės kultūros vertybių fiksavimo, kaupimo ir apsaugos ilgalaikes programas bei projektus;
-
-2) remti ilgalaikes programas ir projektus, padedančius puoselėti etninės kultūros gyvosios tradicijos tęstinumą;
-
-3) remti etninės kultūros tyrimų ir etninės kultūros vertybių rinkinių leidybos programas;
-
-4) premijuoti etnine kultūra pagrįstus vertingiausius architektūros, gamtosaugos ir kitus projektus;
-
-5) skirti stipendijas studentams, lėšų etninės kultūros tyrinėtojams stažuotei šalies bei užsienio mokslo ir studijų institucijose, dalyvauti mokslinėse konferencijose, taip pat premijas ir apdovanojimus nusipelniusiems etninei kultūrai asmenims bei vertingų projektų autoriams.
-
-IV skyrius
-BAIGIAMOSIOS NUOSTATOS
-
-12 straipsnis. Pasiūlymas Vyriausybei
-
-Lietuvos Respublikos Vyriausybė iki 2004 m. gruodžio 31 d. parengia Etninės kultūros globos fondo nuostatus.
-
-Straipsnio pakeitimai:
-[Nr. IX-2531](../../pakeitimai/2004/IX-2531.md), 2004-11-02, Žin., 2004, Nr. 170-6237 (2004-11-25), i. k. 1041010ISTA0IX-2531
+4 skyrius. Neteko galios nuo 2006-01-17
+Skyriaus naikinimas:
+[Nr. X-484](../../pakeitimai/2006/X-484.md), 2006-01-09, Žin. 2006, Nr. 6-192 (2006-01-17), i. k. 1061010ISTA000X-484
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -299,3 +271,8 @@ Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2531](../../pakeitimai/2004/IX-2531.md), 2004-11-02, Žin., 2004, Nr. 170-6237 (2004-11-25), i. k. 1041010ISTA0IX-2531
 Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo 5, 6, 7, 8 ir 12 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-484](../../pakeitimai/2006/X-484.md), 2006-01-09, Žin., 2006, Nr. 6-192 (2006-01-17), i. k. 1061010ISTA000X-484
+Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo 10 straipsnio pakeitimo ir 11 straipsnio bei IV skyriaus pripažinimo netekusiais galios įstatymas
