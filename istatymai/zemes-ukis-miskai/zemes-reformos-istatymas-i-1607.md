@@ -677,8 +677,10 @@ instrukcijų, normatyvų ir standartų parengimą, projektų autorių aprūpinim
 taip pat žemės reformos informacijos kaupimą organizuoja Vyriausybės įgaliota
 institucija.
 4. Žemės
-reformos žemėtvarkos projektus rengia konkursą laimėję juridiniai asmenys,
-Vyriausybės nustatyta tvarka gavę leidimus dirbti žemėtvarkos darbus.
+reformos žemėtvarkos projektus rengia konkursą laimėję fiziniai ir juridiniai
+asmenys, Lietuvos Respublikoje įsteigti Europos Sąjungos valstybių narių ir
+kitų Europos ekonominės erdvės susitarimą pasirašiusių valstybių įmonių
+filialai, Vyriausybės nustatyta tvarka gavę leidimus dirbti žemėtvarkos darbus.
 Konkursus dėl žemės reformos žemėtvarkos projektų rengimo ir įgyvendinimo
 organizuoja ir vykdo apskričių viršininkai Viešųjų pirkimų įstatymo nustatyta
 tvarka.
@@ -686,9 +688,10 @@ Straipsnio
 pakeitimai:
 Nr. VIII-1757,
 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
-[Nr. IX-496](../../pakeitimai/2001/IX-496.md), 2001-08-03,
-Žin., 2001, Nr. 71-2524 (2001-08-17)
+[Nr. IX-496](../../pakeitimai/2001/IX-496.md), 2001-08-03, Žin., 2001, Nr. 71-2524 (2001-08-17)
 [Nr. IX-1171](../../pakeitimai/2002/IX-1170.md), 2002-11-05, Žin., 2002, Nr. 112-4975 (2002-11-22)
+[Nr. X-540](../../pakeitimai/2006/X-540.md), 2006-03-30,
+Žin., 2006, Nr. 42-1503 (2006-04-15)
 
 17 straipsnis.
 Prašymų įsigyti valstybinės žemės ar ja naudotis nagrinėjimas
@@ -823,8 +826,8 @@ plotai apskaičiuojami pagal Vyriausybės įgaliotos institucijos patvirtintą
 metodiką.
 2. Žemės
 savininkams ir žemės naudotojams išduodami žemės nuosavybę ir žemės naudojimo
-teisę patvirtinantys dokumentai. Šie dokumentai parengiami ir išduodami
-Vyriausybės nustatyta tvarka.
+teisę patvirtinantys dokumentai. Šie dokumentai parengiami ir išduodami Vyriausybės
+nustatyta tvarka.
 3. Vietovėje
 paženklintos privačios žemės, miško sklypų ribos vėliau atliekant kadastrinius
 matavimus nekeičiamos, o už nustatytą žemės, miško sklypo ploto skirtumą,
@@ -835,7 +838,8 @@ Straipsnio
 pakeitimai:
 Nr. VIII-1757,
 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
-[Nr. IX-496](../../pakeitimai/2001/IX-496.md), 2001-08-03, Žin., 2001, Nr. 71-2524 (2001-08-17)
+[Nr. IX-496](../../pakeitimai/2001/IX-496.md), 2001-08-03,
+Žin., 2001, Nr. 71-2524 (2001-08-17)
 
 22 straipsnis. Specialiosios nuostatos
 1.
@@ -854,8 +858,7 @@ pakeitimai:
 Nr. VIII-1757,
 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
 [Nr. IX-496](../../pakeitimai/2001/IX-496.md), 2001-08-03, Žin., 2001, Nr. 71-2524 (2001-08-17)
-[Nr. IX-1415](../../pakeitimai/2003/IX-1415.md), 2003-04-03,
-Žin., 2003, Nr. 38-1660 (2003-04-24)
+[Nr. IX-1415](../../pakeitimai/2003/IX-1415.md), 2003-04-03, Žin., 2003, Nr. 38-1660 (2003-04-24)
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS
@@ -867,6 +870,7 @@ LANDSBERGIS
 Vilnius,
 1991 m. liepos 25 d.
 Nr. I-1607
+_____________
 
 Pakeitimai:
 
@@ -1007,7 +1011,8 @@ Konstitucijos 47 straipsnio pakeitimo įstatymo įsigaliojimo dienos.
 16.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1171](../../pakeitimai/2002/IX-1170.md), 2002-11-05, Žin., 2002, Nr. 112-4975 (2002-11-22)
+[Nr. IX-1171](../../pakeitimai/2002/IX-1170.md), 2002-11-05,
+Žin., 2002, Nr. 112-4975 (2002-11-22)
 ŽEMĖS
 REFORMOS ĮSTATYMO 7, 9, 10, 14, 15, 16, 18, 19 STRAIPSNIŲ PAKEITIMO IR
 PAPILDYMO ĮSTATYMAS
@@ -1040,10 +1045,17 @@ Respublikos Seimas, Įstatymas
 ŽEMĖS
 REFORMOS ĮSTATYMO 7, 8, 9, 10 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
+18.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-540](../../pakeitimai/2006/X-540.md), 2006-03-30, Žin., 2006, Nr. 42-1503 (2006-04-15)
+ŽEMĖS
+REFORMOS ĮSTATYMO 16 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušra Bodin (2004-08-09)
+Aušrinė Trapinskienė (2006-04-21)
 
-aubodi@lrs.lt
+autrap@lrs.lt
