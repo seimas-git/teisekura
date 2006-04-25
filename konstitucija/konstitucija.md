@@ -1131,9 +1131,9 @@ FINANSAI IR VALSTYBĖS BIUDŽETAS
 
 Lietuvos Respublikoje centrinis bankas yra Lietuvos bankas, kuris nuosavybės teise priklauso Lietuvos valstybei.
 
-Pinigų emisijos teisę turi tik Lietuvos bankas.
-
-Lietuvos banko organizavimo ir veiklos tvarką, taip pat įgaliojimus nustato įstatymas.
+Lietuvos banko organizavimo ir veiklos tvarką, taip pat įgaliojimus ir Lietuvos banko valdybos pirmininko teisinį statusą bei jo atleidimo pagrindus nustato įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. X-572](../pakeitimai/2006/X-572.md), 2006-04-25, Žin., 2006, Nr. 48-1701 (2006-04-29), i. k. 1061010ISTA000X-572
 
 126 straipsnis
 
@@ -1384,3 +1384,8 @@ Lietuvos Respublikos Konstitucijos papildymo Konstituciniu aktu "Dėl Lietuvos R
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2344](../pakeitimai/2004/IX-2343.md), 2004-07-13, Žin., 2004, Nr. 111-4124 (2004-07-17), i. k. 1041010ISTA0IX-2344
 Lietuvos Respublikos Konstitucijos 57 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-572](../pakeitimai/2006/X-572.md), 2006-04-25, Žin., 2006, Nr. 48-1701 (2006-04-29), i. k. 1061010ISTA000X-572
+Lietuvos Respublikos Konstitucijos 125 straipsnio pakeitimo įstatymas
