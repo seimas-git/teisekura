@@ -23,6 +23,10 @@ Patvirtinti Vilniaus universiteto statutą (pridedamas).
 
 6. Išrinkus senatą, senosios tarybos ir senato, sudaryto pagal 1990 m. birželio 12 d. patvirtintą statutą, įgaliojimai nutrūksta.
 
+7. Vilniaus universiteto bibliotekai asignavimai skiriami pagal bibliotekos finansavimo programą ir Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nurodoma: „iš jų Vilniaus universiteto bibliotekai
+Papildyta straipsnio dalimi:
+[Nr. X-624](../../pakeitimai/2006/X-624.md), 2006-05-25, Žin., 2006, Nr. 65-2388 (2006-06-10), i. k. 1061010ISTA000X-624
+
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                          V. LANDSBERGIS
 
@@ -714,3 +718,8 @@ Lietuvos Respublikos aukštojo mokslo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-860](../../pakeitimai/2002/IX-860.md), 2002-04-23, Žin., 2002, Nr. 48-1834 (2002-05-14), i. k. 1021010ISTA00IX-860
 Lietuvos Respublikos įstatymo "Dėl Vilniaus universiteto statuto patvirtinimo" pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-624](../../pakeitimai/2006/X-624.md), 2006-05-25, Žin., 2006, Nr. 65-2388 (2006-06-10), i. k. 1061010ISTA000X-624
+Lietuvos Respublikos Vilniaus universiteto statuto patvirtinimo įstatymo 2 straipsnio papildymo įstatymas
