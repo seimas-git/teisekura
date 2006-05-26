@@ -121,7 +121,9 @@ LIETUVOS VALSTYBĖS VĖLIAVA
 
 10) pasienio kontrolės punktuose – tarptautiniuose oro uostuose, atviruose tarptautinei laivybai jūrų ir upių (vidaus vandenų) uostuose, geležinkelio stotyse ar prie automobilių kelių Lietuvos Respublikos Vyriausybės nutarimu įsteigtose vietose, kuriose patikrinimą atlieka Valstybės sienos apsaugos tarnyba, muitinė ir kitos tam įgaliotos valstybės institucijos.
 
-2. Valstybės švenčių dienomis Lietuvos valstybės vėliava keliama prie, virš ar ant šių pastatų: prie kitų valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų, nesvarbu, kokia jų nuosavybės forma, taip pat gyvenamųjų namų.
+2. Švenčių dienomis: vasario 16-ąją – Lietuvos valstybės atkūrimo dieną, kovo 11-ąją – Lietuvos nepriklausomybės atkūrimo dieną, liepos 6-ąją – Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) dieną, Lietuvos valstybės vėliava keliama prie, virš ar ant šių pastatų: prie kitų valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų, nesvarbu, kokia jų nuosavybės forma, taip pat gyvenamųjų namų.
+Straipsnio dalies pakeitimai:
+[Nr. X-604](../../pakeitimai/2006/X-604.md), 2006-05-11, Žin., 2006, Nr. 60-2119 (2006-05-27), i. k. 1061010ISTA000X-604
 
 3. Lietuvos valstybės vėliava taip pat keliama:
 
@@ -404,3 +406,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos valstybės vėliavos" pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-197](../../pakeitimai/2005/X-197.md), 2005-05-12, Žin., 2005, Nr. 67-2404 (2005-05-28), i. k. 1051010ISTA000X-197
 Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 10 straipsnio papildymo ir pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-604](../../pakeitimai/2006/X-604.md), 2006-05-11, Žin., 2006, Nr. 60-2119 (2006-05-27), i. k. 1061010ISTA000X-604
+Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 5 straipsnio pakeitimo įstatymas
