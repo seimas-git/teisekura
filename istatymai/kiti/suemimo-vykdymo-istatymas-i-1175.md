@@ -14,6 +14,10 @@ PAGRINDINĖS NUOSTATOS
 
 2. Kardomojo kalinimo įstatymo nustatyta kardomojo kalinimo (suėmimo) tvarka yra vienoda ir privaloma visoms valstybės institucijoms, pareigūnams ir asmenims.
 
+3. Kardomojo kalinimo įstatymo nuostatos suderintos su Europos Sąjungos teisės aktų, nurodytų šio įstatymo 3 priedėlyje, nuostatomis.
+Papildyta straipsnio dalimi:
+[Nr. X-636](../../pakeitimai/2006/X-636--suemimo-vykdymo-istatymas-i-1175.md), 2006-06-01, Žin., 2006, Nr. 68-2494 (2006-06-17), i. k. 1061010ISTA000X-636
+
 2 straipsnis. Kardomojo kalinimo įstatymo uždaviniai
 
 Kardomojo kalinimo įstatymo uždaviniai – nustatyti taisykles, kuriomis remiantis kardomojo kalinimo vietose laikomi asmenys negalėtų pasislėpti nuo parengtinio tyrimo ir teismo, nekliudytų nustatyti tiesą baudžiamojoje byloje arba nepadarytų nusikaltimų, taip pat būtų užtikrintas nuosprendžio įvykdymas.
@@ -498,6 +502,10 @@ Straipsnio dalies pakeitimai:
 
 4. Paleidžiamiems iš kardomojo kalinimo vietų asmenims pasirašytinai grąžinami pinigai ir daiktai. Jų prašymu apie tai, kiek laiko jie išbuvo kardomojo kalinimo vietoje, išduodama pažyma.
 
+5. Jeigu kardomojo kalinimo vietoje yra gauta pažyma, kad nukentėjusysis pageidauja, jog jam būtų pranešta apie būsimą kalinamojo paleidimą į laisvę, kardomojo kalinimo vietos direktorius privalo pranešti nukentėjusiajam apie kalinamojo paleidimą. Nukentėjusiajam apie kalinamojo paleidimą į laisvę pranešama ne vėliau kaip likus vienai dienai iki kalinamojo paleidimo dienos. Tais atvejais, kai kalinamasis iš kardomojo kalinimo vietos turi būti paleidžiamas tuoj po to, kai gaunamas nuosprendis, nutartis ar nutarimas dėl kalinamojo paleidimo, nukentėjusiajam pranešama iš karto po kalinamojo paleidimo.
+Papildyta straipsnio dalimi:
+[Nr. X-636](../../pakeitimai/2006/X-636--suemimo-vykdymo-istatymas-i-1175.md), 2006-06-01, Žin., 2006, Nr. 68-2494 (2006-06-17), i. k. 1061010ISTA000X-636
+
 36 straipsnis. Kardomojo kalinimo vietos administracijos veiklos kontrolė
 
 Kardomojo kalinimo vietos administracijos veiklos kontrolę Lietuvos Respublikos įstatymų nustatyta tvarka vykdo Seimo kontrolieriai, prokurorai bei teismai, tirdami kalinamųjų skundus.
@@ -586,6 +594,16 @@ Kalinamiesiems draudžiama dirbti:
 
 9) eiti materialiai atsakingojo pareigas.
 
+Lietuvos Respublikos
+1996 m. sausio 18 d. įstatymo Nr. I-1175
+3 priedėlis
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+2001 m. kovo 15 d. Tarybos pagrindų sprendimas 2001/220/TVR dėl nukentėjusiųjų padėties baudžiamosiose bylose.
+Papildyta priedu:
+[Nr. X-636](../../pakeitimai/2006/X-636--suemimo-vykdymo-istatymas-i-1175.md), 2006-06-01, Žin., 2006, Nr. 68-2494 (2006-06-17), i. k. 1061010ISTA000X-636
+
 Pakeitimai:
 
 1.
@@ -617,3 +635,8 @@ Lietuvos Respublikos kardomojo kalinimo įstatymo 10, 15, 18 straipsnių bei 1 p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2058](../../pakeitimai/2004/IX-2058.md), 2004-03-16, Žin., 2004, Nr. 47-1549 (2004-03-30), i. k. 1041010ISTA0IX-2058
 Lietuvos Respublikos kardomojo kalinimo įstatymo 18 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-636](../../pakeitimai/2006/X-636--suemimo-vykdymo-istatymas-i-1175.md), 2006-06-01, Žin., 2006, Nr. 68-2494 (2006-06-17), i. k. 1061010ISTA000X-636
+Lietuvos Respublikos baudžiamojo proceso kodekso, Bausmių vykdymo kodekso ir Kardomojo kalinimo įstatymo pakeitimo ir papildymo įstatymas
