@@ -15,7 +15,9 @@ Vilnius
 
 1. Strateginę reikšmę nacionaliniam saugumui turi šios valstybės įmonės:
 
-1) valstybės įmonė „Dzūkijos šilas“;
+1. Neteko galios nuo 2006-06-10
+Straipsnio punkto naikinimas:
+[Nr. X-621](../../pakeitimai/2006/X-621.md), 2006-05-25, Žin. 2006, Nr. 65-2385 (2006-06-10), i. k. 1061010ISTA000X-621
 
 2) valstybės įmonė Giraitės ginkluotės gamykla;
 
@@ -169,3 +171,8 @@ Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2000](../../pakeitimai/2004/IX-2000.md), 2004-02-05, Žin., 2004, Nr. 28-871 (2004-02-21), i. k. 1041010ISTA0IX-2000
 Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 2, 3, 4 straipsnių pakeitimo ir papildymo ir įstatymo papildymo 5 straipsniu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-621](../../pakeitimai/2006/X-621.md), 2006-05-25, Žin., 2006, Nr. 65-2385 (2006-06-10), i. k. 1061010ISTA000X-621
+Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 2 straipsnio 1 dalies 1 punkto pripažinimo netekusiu galios įstatymas
