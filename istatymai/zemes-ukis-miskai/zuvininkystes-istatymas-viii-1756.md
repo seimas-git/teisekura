@@ -265,9 +265,13 @@ Straipsnio pakeitimai:
 
 2. Privačių žuvininkystės tvenkinių žuvų ištekliai nuosavybės teise priklauso šių tvenkinių savininkams.
 
-3. To paties vandens šaltinio baseine draudžiama įrengti naujus tvenkinius aukštupio kryptimi virš jau esančių žuvininkystės tvenkinių be Aplinkos ministerijos leidimo.
+3. To paties vandens šaltinio baseine draudžiama įrengti naujus tvenkinius aukštupio kryptimi virš jau esančių žuvininkystės tvenkinių, nesuderinus statinio projektavimo sąlygų su Žemės ūkio ministerija ar jos įgaliota institucija bei Valstybine maisto ir veterinarijos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. X-727](../../pakeitimai/2006/X-727.md), 2006-06-22, Žin., 2006, Nr. 77-2971 (2006-07-14), i. k. 1061010ISTA000X-727
 
-4. Valstybinė maisto ir veterinarijos tarnyba kontroliuoja žuvininkystės tvenkiniuose auginamų žuvų sanitarinę ir epizootinę būklę.
+4. Valstybinė maisto ir veterinarijos tarnyba kontroliuoja žuvininkystės tvenkiniuose auginamų žuvų sanitarinę ir epizootinę būklę. Vyriausybė nustato specialiąsias žemės naudojimo sąlygas aplink žuvininkystės tvenkinius.
+Straipsnio dalies pakeitimai:
+[Nr. X-727](../../pakeitimai/2006/X-727.md), 2006-06-22, Žin., 2006, Nr. 77-2971 (2006-07-14), i. k. 1061010ISTA000X-727
 
 5. Žuvivaisa valstybiniuose žuvininkystės vandens telkiniuose vykdoma pagal Žemės ūkio ministerijos patvirtintą ir su Aplinkos ministerija suderintą programą.
 
@@ -401,3 +405,8 @@ Lietuvos Respublikos žuvininkystės įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2390](../../pakeitimai/2004/IX-2390.md), 2004-07-15, Žin., 2004, Nr. 118-4396 (2004-07-31), i. k. 1041010ISTA0IX-2390
 Lietuvos Respublikos žuvininkystės įstatymo 8 ir 11 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-727](../../pakeitimai/2006/X-727.md), 2006-06-22, Žin., 2006, Nr. 77-2971 (2006-07-14), i. k. 1061010ISTA000X-727
+Lietuvos Respublikos žuvininkystės įstatymo 16 straipsnio pakeitimo įstatymas
