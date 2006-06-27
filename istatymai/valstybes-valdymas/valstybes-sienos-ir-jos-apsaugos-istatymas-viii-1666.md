@@ -400,7 +400,9 @@ VALSTYBĖS SIENOS APSAUGOS ORGANIZAVIMAS
 
 2. Valstybės sienos apsaugą atlieka Valstybės sienos apsaugos tarnyba.
 
-3. Prireikus sustiprinti valstybės sienos apsaugą, Respublikos Prezidento ar krašto apsaugos ministro įsakymu į pagalbą Valstybės sienos apsaugos tarnybai gali būti pasiųsta kariuomenė.
+3. Prireikus sustiprinti valstybės sienos apsaugą, į pagalbą Valstybės sienos apsaugos tarnybai įstatymų nustatyta tvarka gali būti pasiųsta kariuomenė.
+Straipsnio dalies pakeitimai:
+[Nr. X-675](../../pakeitimai/2006/X-675.md), 2006-06-08, Žin., 2006, Nr. 72-2690 (2006-06-28), i. k. 1061010ISTA000X-675
 
 4. Valstybės ir vietos savivaldos institucijos bendradarbiauja su Valstybės sienos apsaugos tarnyba pagal savo kompetenciją įstatymų ir kitų teisės aktų nustatyta tvarka. Kiti asmenys talkina Valstybės sienos apsaugos tarnybai savanoriškai.
 
@@ -462,3 +464,8 @@ Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo 2, 8, 9, 10, 11
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1423](../../pakeitimai/2003/IX-1423.md), 2003-04-03, Žin., 2003, Nr. 38-1668 (2003-04-24), i. k. 1031010ISTA0IX-1423
 Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo 2 ir 8 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-675](../../pakeitimai/2006/X-675.md), 2006-06-08, Žin., 2006, Nr. 72-2690 (2006-06-28), i. k. 1061010ISTA000X-675
+Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo 26 straipsnio pakeitimo įstatymas
