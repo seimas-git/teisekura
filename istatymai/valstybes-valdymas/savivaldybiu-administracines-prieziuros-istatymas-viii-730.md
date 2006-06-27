@@ -33,6 +33,34 @@ TAR pastaba. Pripažinti, kad Lietuvos Respublikos savivaldybių administracinė
 Straipsnio dalies pakeitimai:
 2006-04-14, Žin., 2006, Nr. 44-1608 (2006-04-22), i. k. 1061000NUTARG062499
 
+31 straipsnis. Vyriausybės atstovo priesaika
+
+1. Asmuo, paskirtas Vyriausybės atstovu, prieš pradėdamas eiti pareigas, prisiekia Lietuvos Respublikos Ministrui Pirmininkui. Prisiekiantis asmuo turi teisę pasirinkti vieną iš šiame straipsnyje nustatytų priesaikos tekstų. Nustatomi šie priesaikos tekstai:
+„1) „Aš, Vyriausybės atstovas (vardas, pavardė),
+prisiekiu būti ištikimas Lietuvos Respublikai,
+prisiekiu gerbti ir vykdyti jos Konstituciją ir įstatymus,
+saugoti jos žemių vientisumą,
+prisiekiu visomis išgalėmis stiprinti Lietuvos nepriklausomybę,
+sąžiningai tarnauti Tėvynei, demokratijai, Lietuvos žmonių gerovei,
+prisiekiu ginti žmogaus teises, laisves ir teisėtus interesus,
+prisiekiu sąžiningai ir garbingai atlikti savo pareigas.
+Tepadeda man Dievas.“ arba
+2) „Aš, Vyriausybės atstovas (vardas, pavardė),
+prisiekiu būti ištikimas Lietuvos Respublikai,
+prisiekiu gerbti ir vykdyti jos Konstituciją ir įstatymus,
+saugoti jos žemių vientisumą,
+prisiekiu visomis išgalėmis stiprinti Lietuvos nepriklausomybę,
+sąžiningai tarnauti Tėvynei, demokratijai, Lietuvos žmonių gerovei,
+prisiekiu ginti žmogaus teises, laisves ir teisėtus interesus,
+prisiekiu sąžiningai ir garbingai atlikti savo pareigas.“
+
+2. Vyriausybės atstovas priesaikos tekstą pasirašo. Priesaikos tekstas saugomas Vyriausybės atstovo asmens byloje.
+
+3. Asmuo, paskirtas Vyriausybės atstovu, bet neprisiekęs, negali eiti Vyriausybės atstovo pareigų.
+
+Papildyta straipsniu:
+[Nr. X-684](../../pakeitimai/2006/X-684.md), 2006-06-13, Žin., 2006, Nr. 72-2696 (2006-06-28), i. k. 1061010ISTA000X-684
+
 4 straipsnis. Vyriausybės atstovo įgaliojimai
 
 1. Prižiūrėdamas, ar savivaldybės laikosi Konstitucijos ir įstatymų, ar vykdo Vyriausybės sprendimus, Vyriausybės atstovas:
@@ -159,3 +187,8 @@ Lietuvos Respublikos savivaldybių administracinės priežiūros įstatymo pakei
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-04-14, Žin., 2006, Nr. 44-1608 (2006-04-22), i. k. 1061000NUTARG062499
 Dėl Lietuvos Respublikos savivaldybių administracinės priežiūros įstatymo 3 straipsnio 4 dalies (2002 m. gruodžio 10 d., 2004 m. birželio 8 d. redakcijos), 5 straipsnio 4 dalies (2002 m. gruodžio 10 d. redakcija), 7 straipsnio (2002 m. gruodžio 10 d. redakcija), 8 straipsnio (2002 m. gruodžio 10 d. redakcija), 9 straipsnio (2002 m. gruodžio 10 d. redakcija), 11 straipsnio (2002 m. gruodžio 10 d. redakcija), Lietuvos Respublikos savivaldybių administracinės priežiūros įstatymo pakeitimo įstatymo (2002 m. gruodžio 10 d. redakcija) 2 straipsnio 2 dalies, Lietuvos Respublikos valstybės tarnybos įstatymo 44 straipsnio 1 dalies (2002 m. gruodžio 10 d. redakcija), 62 straipsnio 12 dalies (2000 m. lapkričio 21 d. redakcija), Lietuvos Respublikos Vyriausybės 2003 m. gruodžio 3 d. nutarimo Nr. 1525 "Dėl Vyriausybės atstovo Marijampolės apskričiai atleidimo", Lietuvos Respublikos Vyriausybės 2003 m. gruodžio 3 d. nutarimo Nr. 1526 "Dėl Vyriausybės atstovo Panevėžio apskričiai atleidimo", Lietuvos Respublikos Vyriausybės 2003 m. gruodžio 3 d. nutarimo Nr. 1527 "Dėl Vyriausybės atstovo Šiaulių apskričiai atleidimo", Lietuvos Respublikos Vyriausybės 2003 m. gruodžio 3 d. nutarimo Nr. 1528 "Dėl Vyriausybės atstovo Telšių apskričiai atleidimo" 1 punkto, Lietuvos Respublikos Vyriausybės 2003 m. gruodžio 3 d. nutarimo Nr. 1529 "Dėl Vyriausybės atstovo Vilniaus apskričiai atleidimo", Lietuvos Respublikos Vyriausybės 2003 m. gruodžio 10 d. nutarimo Nr. 1578 "Dėl Vyriausybės atstovo Šiaulių apskričiai" 1 punkto atitikties Lietuvos Respublikos Konstitucijai
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-684](../../pakeitimai/2006/X-684.md), 2006-06-13, Žin., 2006, Nr. 72-2696 (2006-06-28), i. k. 1061010ISTA000X-684
+Lietuvos Respublikos savivaldybių administracinės priežiūros įstatymo papildymo 3-1 straipsniu įstatymas
