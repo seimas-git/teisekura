@@ -43,10 +43,11 @@ Teisėjų valstybinė pensija neskiriama, o paskirtoji nemokama, jei:
 
 5) asmuo dirbo arba tarnavo Valstybinių pensijų įstatymo 11 straipsnio 4 dalies 1–8 punktuose išvardytose struktūrose. Šiais atvejais asmens teisė gauti teisėjo valstybinę pensiją nustatoma remiantis Valstybinių pensijų įstatymo 11 straipsnio 5 dalyje nustatyta tvarka patvirtintu tarnybų ir pareigų sąrašu;
 
-6) asmuo turi pajamų, nuo kurių skaičiuojamos ir mokamos valstybinio socialinio pensijų draudimo įmokos, arba gauna valstybinio socialinio draudimo ligos (įskaitant ir darbdavio mokamas ligos dienomis), motinystės, motinystės (tėvystės), profesinės reabilitacijos pašalpas ar nedarbo socialinio draudimo išmokas.
+6) asmuo turi pajamų, nuo kurių skaičiuojamos ir mokamos valstybinio socialinio pensijų draudimo įmokos, arba gauna valstybinio socialinio draudimo ligos (įskaitant ir darbdavio mokamas ligos dienomis), motinystės, tėvystės, motinystės (tėvystės), profesinės reabilitacijos pašalpas ar nedarbo socialinio draudimo išmokas.
 Straipsnio punkto pakeitimai:
 [Nr. IX-2539](../../pakeitimai/2004/IX-2539--teiseju-valstybiniu-pensiju-istatymas-ix-1011.md), 2004-11-04, Žin., 2004, Nr. 171-6299 (2004-11-26), i. k. 1041010ISTA0IX-2539
 [Nr. X-208](../../pakeitimai/2005/X-208--teiseju-valstybiniu-pensiju-istatymas-ix-1011.md), 2005-05-19, Žin., 2005, Nr. 71-2554 (2005-06-07), i. k. 1051010ISTA000X-208
+[Nr. X-670](../../pakeitimai/2006/X-670.md), 2006-06-08, Žin., 2006, Nr. 72-2686 (2006-06-28), i. k. 1061010ISTA000X-670
 
 5 straipsnis. Teisėjų darbo stažas teisėjų valstybinei pensijai gauti
 
@@ -145,3 +146,8 @@ Lietuvos Respublikos mokslininkų valstybinių pensijų laikinojo įstatymo, Val
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-208](../../pakeitimai/2005/X-208--teiseju-valstybiniu-pensiju-istatymas-ix-1011.md), 2005-05-19, Žin., 2005, Nr. 71-2554 (2005-06-07), i. k. 1051010ISTA000X-208
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo, Valstybinių pensijų įstatymo, Mokslininkų valstybinių pensijų laikinojo įstatymo, Valstybinių socialinio draudimo senatvės pensijų išankstinio mokėjimo įstatymo, Teisėjų valstybinių pensijų įstatymo, Pensijų kaupimo įstatymo, Lietuvos nepriklausomybės akto signatarų statuso įstatymo pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-670](../../pakeitimai/2006/X-670.md), 2006-06-08, Žin., 2006, Nr. 72-2686 (2006-06-28), i. k. 1061010ISTA000X-670
+Lietuvos Respublikos teisėjų valstybinių pensijų įstatymo 4 straipsnio pakeitimo įstatymas
