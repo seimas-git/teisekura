@@ -20,7 +20,9 @@ BENDROSIOS NUOSTATOS
 
 1. Šio Įstatymo paskirtis – įgyvendinti tarptautinius susitarimus ir priemones, draudžiančius masinio naikinimo ginklų ir raketų, nešančių tuos ginklus, platinimą; garantuoti tarptautinių įsipareigojimų vykdymą sukuriant Lietuvos Respublikoje efektyvią strateginių prekių kontrolės sistemą, kuri būtų integruota į Europos Sąjungos ir tarptautinių neplatinimo režimų eksporto kontrolės sistemą, sudaryti sąlygas Lietuvos Respublikos saugumui užtikrinti, modernioms technologijoms įsigyti bei užsienio prekybai augti.
 
-2. Šis Įstatymas užtikrina Europos Tarybos reglamento, nustatančio Bendrijos dvejopo naudojimo prekių ir technologijų eksporto kontrolės režimą (toliau – Reglamentas), nurodyto šio Įstatymo priede, nuostatų įgyvendinimą.
+2. Šis Įstatymas užtikrina Europos Sąjungos teisės aktų, nurodytų šio Įstatymo priede, nuostatų įgyvendinimą.
+Straipsnio dalies pakeitimai:
+[Nr. X-545](../../pakeitimai/2006/X-545.md), 2006-04-06, Žin., 2006, Nr. 44-1586 (2006-04-22), i. k. 1061010ISTA000X-545
 
 3. Šis Įstatymas nustato karinės įrangos eksporto, importo, tranzito ir tarpininkavimo bei veiklos, kuri gali prisidėti prie masinio naikinimo ginklų ir įprastinės ginkluotės platinimo, kontrolės sąlygas.
 
@@ -44,7 +46,9 @@ BENDROSIOS NUOSTATOS
 
 7. Strateginės prekės – dvejopo naudojimo prekės ir technologijos ir (ar) karinė įranga, taip pat paslaugos, susijusios su šiomis prekėmis.
 
-8. Tarpininkavimas – Lietuvos Respublikoje gyvenančių arba registruotų fizinių ir juridinių asmenų bei užsienio juridinių asmenų ir kitų organizacijų filialų vedamos derybos arba sandorių parengimas, kurių metu į Bendrąjį karinės įrangos sąrašą įtrauktos prekės gali būti perduotos iš Lietuvos Respublikos teritorijos, kitos Europos Sąjungos valstybės teritorijos arba ne Europos Sąjungos valstybės į bet kurią kitą ne Europos Sąjungos valstybę.
+8. Tarpininkavimas – Lietuvos Respublikoje gyvenančių arba registruotų fizinių ir juridinių asmenų bei užsienio juridinių asmenų ir kitų organizacijų filialų vedamos derybos, parengimas arba vykdymas sandorių, pagal kuriuos į Bendrąjį karinės įrangos sąrašą įtrauktos prekės gali būti perduotos iš Lietuvos Respublikos teritorijos, kitos Europos Sąjungos valstybės teritorijos arba ne Europos Sąjungos valstybės į bet kurią kitą ne Europos Sąjungos valstybę.
+Straipsnio dalies pakeitimai:
+[Nr. X-545](../../pakeitimai/2006/X-545.md), 2006-04-06, Žin., 2006, Nr. 44-1586 (2006-04-22), i. k. 1061010ISTA000X-545
 
 9. Tarptautiniai neplatinimo režimai – Wassenaaro susitarimas (WA), Raketų technologijų kontrolės režimas (MTCR), Branduolinių tiekėjų grupė (NSG), Australijos grupė (AG), Konvencija dėl cheminio ginklo kūrimo, gamybos, kaupimo ir panaudojimo uždraudimo bei jo sunaikinimo (CWC), Konvencija dėl bakteriologinių ir toksinių ginklų kūrimo, gamybos ir saugojimo uždraudimo bei jų sunaikinimo (BTWC), Branduolinio ginklo neplatinimo sutartis (NPT) ir kiti susitarimai bei tarptautiniai valstybių įsipareigojimai, kurių tikslas – politinėmis, ekonominėmis, diplomatinėmis bei teisinėmis priemonėmis užkirsti kelią cheminio, biologinio ir branduolinio ginklo ir įprastinės ginkluotės platinimui.
 
@@ -87,13 +91,48 @@ Vyriausybė ar jos įgaliota institucija, vadovaudamasi Europos Sąjungos bendru
 
 9. Eksportuojančios šalies valstybės institucijų prašymu juridiniam ar fiziniam asmeniui, ar užsienio juridinių asmenų ir kitų organizacijų filialui, importuojančiam į Bendrąjį karinės įrangos sąrašą įtrauktas prekes, išduodamas importo sertifikatas arba galutinio panaudojimo dokumentas, patvirtinantis jų galutinį panaudojimą.
 
-10. Eksporto, importo, tranzito ir tarpininkavimo licencijų rūšis, jų išdavimo tvarką ir sąlygas bei galutinį panaudojimą patvirtinančių dokumentų išdavimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+10. Eksporto, importo, tranzito ir tarpininkavimo licencijų rūšis, jų išdavimo, galiojimo sustabdymo ir panaikinimo tvarką, sąlygas ir galutinį panaudojimą patvirtinančių dokumentų išdavimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. X-545](../../pakeitimai/2006/X-545.md), 2006-04-06, Žin., 2006, Nr. 44-1586 (2006-04-22), i. k. 1061010ISTA000X-545
 
-7 straipsnis. Apribojimai išduodant į Bendrąjį karinės įrangos sąrašą įtrauktų prekių eksporto, importo, tranzito ir tarpininkavimo licencijas
+7 straipsnis. Apribojimai išduodant licencijas karinės įrangos eksportui, importui, tranzitui ir tarpininkavimui, licencijų galiojimo sustabdymas ir panaikinimas
 
-1. Licencija neišduodama, jei tai prieštarauja Lietuvos Respublikos tarptautinėms sutartims, tarptautinėms sankcijoms, įgyvendinamoms pagal Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymą, Europos Sąjungos elgesio kodekso dėl ginklų eksporto kriterijams, tarptautiniams neplatinimo režimams, Lietuvos Respublikos užsienio politikos ir valstybės saugumo interesams.
+1. Licencija neišduodama, jeigu:
 
-2. Sprendžiant, ar išduoti eksporto, tranzito ar tarpininkavimo licenciją, privaloma atsižvelgti į aplinkybes, susijusias su numatomo jų panaudojimo ar galimybių panaudoti masinio naikinimo ginklų gamybai rizika.
+1) jos išdavimas prieštarauja Lietuvos Respublikos tarptautinėms sutartims, sankcijoms, įgyvendinamoms pagal Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymą, Europos Sąjungos elgesio kodekso dėl ginklų eksporto kriterijams, tarptautinių neplatinimo režimų nuostatoms, Lietuvos Respublikos užsienio politikos ir valstybės saugumo interesams;
+
+2) yra įsiteisėjęs apkaltinamasis teismo nuosprendis, teismo nutarimas, sprendimas ir neišnykęs ar nepanaikintas teistumas dėl eksportuotojo, importuotojo, vežėjo ar tarpininko padarytų karo nusikaltimų, nusikalstamų veikų žmogiškumui, Lietuvos valstybės nepriklausomybei, teritorijos vientisumui ir konstitucinei santvarkai;
+
+3) paaiškėja aplinkybės, susijusios su karinės įrangos galutinio panaudojimo ar galimybių panaudoti ją masinio naikinimo ginklų gamybai rizika.
+
+2. Licencija gali būti neišduodama, jeigu:
+
+1) yra įsiteisėjęs apkaltinamasis teismo nuosprendis, teismo nutarimas, sprendimas ir neišnykęs ar nepanaikintas teistumas dėl eksportuotojo, importuotojo, vežėjo ar tarpininko nusikalstamų veikų visuomenės saugumui, nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, valdymo tvarkai;
+
+2) vyksta ikiteisminis tyrimas dėl eksportuotojo, importuotojo, vežėjo ar tarpininko, įtariamų karo nusikaltimais, nusikalstamomis veikomis žmogiškumui, Lietuvos valstybės nepriklausomybei, teritorijos vientisumui ir konstitucinei santvarkai, visuomenės saugumui, nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, valdymo tvarkai, arba byla dėl šių nusikalstamų veikų perduota teismui;
+
+3) eksportuotojas, importuotojas, vežėjas ar tarpininkas licencijai gauti yra pateikęs klaidinančią informaciją, klaidingus duomenis.
+
+3. Licencijos galiojimas sustabdomas ir gali būti panaikinamas, jeigu:
+
+1) gauta informacija, kad eksportuotojas, importuotojas, vežėjas ar tarpininkas nevykdo licencijoje nustatytų sąlygų arba nesilaiko strateginių prekių kontrolę reglamentuojančių teisės aktų reikalavimų;
+
+2) paaiškėja, kad eksportuotojas, importuotojas, vežėjas ar tarpininkas yra pateikęs klaidinančią informaciją, klaidingus duomenis;
+
+3) gauta kitokios, negu deklaruota, informacijos, susijusios su galutiniu karinės įrangos panaudojimu;
+
+4) gali būti pažeisti Lietuvos Respublikos užsienio politikos, nacionalinės ekonomikos, valstybės saugumo interesai;
+
+5) importuojančioje valstybėje kilo politinis ir karinis konfliktas;
+
+6) valstybei, į kurią numatyta eksportuoti karinę įrangą, pradėtos taikyti tarptautinės sankcijos, įgyvendinamos pagal Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymą, kai licencija jau išduota;
+
+7) atliekamas ikiteisminis tyrimas dėl eksportuotojo, importuotojo, vežėjo ar tarpininko, įtariamų karo nusikaltimais, nusikalstamomis veikomis žmogiškumui, Lietuvos valstybės nepriklausomybei, teritorijos vientisumui ir konstitucinei santvarkai, visuomenės saugumui, nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, valdymo tvarkai, arba byla dėl šių nusikalstamų veikų perduota teismui, arba įsiteisėjęs apkaltinamasis teismo nuosprendis, teismo nutarimas, sprendimas, arba teismo sprendimu šie asmenys patraukti administracinėn atsakomybėn;
+
+8) gauta kita, nei nurodyta šio straipsnio 3 dalies 1 ir 3 punktuose, svarbi informacija, kuri nebuvo žinoma išduodant licenciją.
+
+Straipsnio pakeitimai:
+[Nr. X-545](../../pakeitimai/2006/X-545.md), 2006-04-06, Žin., 2006, Nr. 44-1586 (2006-04-22), i. k. 1061010ISTA000X-545
 
 TREČIASIS SKIRSNIS
 DUOMENŲ APIE STRATEGINES PREKES PATEIKIMAS, KAUPIMAS IR APSKAITA
@@ -143,16 +182,19 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
-strateginių prekių kontrolės
-įstatymo
+strateginių prekių kontrolės įstatymo
 priedas
 
-ĮGYVENDINAMAS EUROPOS SĄJUNGOS TEISĖS AKTAS
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2000 m. birželio 22 d. Tarybos reglamentas (EB) Nr. 1334/2000, nustatantis Bendrijos dvejopo naudojimo objektų ir technologijų eksporto kontrolės režimą (su paskutiniais pakeitimais, padarytais 2003 m. sausio 27 d. Tarybos reglamentu (EB) Nr. 149/2003).
+1. 2000 m. birželio 22 d. Tarybos reglamentas (EB) Nr. 1334/2000, nustatantis Bendrijos dvejopo naudojimo objektų ir technologijų eksporto kontrolės režimą, su paskutiniais pakeitimais, padarytais 2006 m. vasario 27 d. Tarybos reglamentu (EB) Nr. 394/2006, iš dalies pakeičiančiu ir atnaujinančiu Reglamentą (EB) Nr. 1334/2000, nustatantį Bendrijos dvejopo naudojimo objektų ir technologijų eksporto kontrolės režimą.
+
+2. 2003 m. birželio 23 d. Tarybos bendroji pozicija 2003/468/BUSP dėl tarpininkavimo ginklų prekyboje kontrolės.
 
 Papildyta priedu:
 [Nr. IX-2198](../../pakeitimai/2004/IX-2198.md), 2004-04-29, Žin., 2004, Nr. 73-2532 (2004-04-30), i. k. 1041010ISTA0IX-2198
+Priedo pakeitimai:
+[Nr. X-545](../../pakeitimai/2006/X-545.md), 2006-04-06, Žin., 2006, Nr. 44-1586 (2006-04-22), i. k. 1061010ISTA000X-545
 
 Pakeitimai:
 
@@ -175,3 +217,8 @@ Lietuvos Respublikos strateginių prekių ir technologijų importo, tranzito ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2198](../../pakeitimai/2004/IX-2198.md), 2004-04-29, Žin., 2004, Nr. 73-2532 (2004-04-30), i. k. 1041010ISTA0IX-2198
 Lietuvos Respublikos strateginių prekių eksporto, importo ir tranzito kontrolės įstatymo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-545](../../pakeitimai/2006/X-545.md), 2006-04-06, Žin., 2006, Nr. 44-1586 (2006-04-22), i. k. 1061010ISTA000X-545
+Lietuvos Respublikos strateginių prekių kontrolės įstatymo 1, 3, 6, 7 straipsnių ir įstatymo priedo pakeitimo įstatymas
