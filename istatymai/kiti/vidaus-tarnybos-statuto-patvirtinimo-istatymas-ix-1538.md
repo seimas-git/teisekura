@@ -1124,8 +1124,8 @@ straipsnis. Tarnybinės nuobaudos išnykimas
 laikomas nebaustu tarnybine nuobauda po tarnybinės nuobaudos paskyrimo dienos
 praėjus vieniems metams.
 2. Tarnybinė
-nuobauda gali būti panaikinta ją paskyrusio vadovo motyvuotu sprendimu anksčiau,
-nei sueis šio straipsnio 1 dalyje nustatytas terminas.
+nuobauda gali būti panaikinta ją paskyrusio vadovo motyvuotu sprendimu
+anksčiau, nei sueis šio straipsnio 1 dalyje nustatytas terminas.
 3. Panaikinus
 tarnybinę nuobaudą pirma laiko, apie tai padaroma žyma pareigūno tarnybos
 byloje bei Vidaus reikalų pareigūnų registre.
@@ -1155,11 +1155,11 @@ patikėtus tarnybinius dokumentus, inventorių, kitas darbo priemones.
 patikrinimo metu nustačius, kad pareigūnas nepadarė tarnybinio nusižengimo, kad
 nėra įstatymo nustatyta tvarka pripažintas kaltu dėl administracinio teisės
 pažeidimo ar nusikalstamos veikos padarymo, taip pat tais atvejais, kai
-nustatoma, kad pareigūnas padarė tarnybinį nusižengimą, tačiau tarnybinei
-nuobaudai paskirti yra pasibaigęs senaties terminas, jis toliau eina pareigas
-ir per 5 darbo dienas nuo tada, kai vėl pradėjo eiti pareigas, jam išmokamas
-darbo užmokestis už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat delspinigiai
-už šią sumą, apskaičiuoti Vyriausybės nustatyta tvarka.
+nustatoma, kad pareigūnas padarė tarnybinį nusižengimą, tačiau tarnybinei nuobaudai
+paskirti yra pasibaigęs senaties terminas, jis toliau eina pareigas ir per 5
+darbo dienas nuo tada, kai vėl pradėjo eiti pareigas, jam išmokamas darbo
+užmokestis už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat
+delspinigiai už šią sumą, apskaičiuoti Vyriausybės nustatyta tvarka.
 6. Laikotarpis,
 kurį pareigūnas buvo nušalintas nuo pareigų, į vidaus tarnybos stažą
 neįskaitomas, išskyrus atvejus, kai tarnybinio patikrinimo metu pripažįstama,
@@ -1199,18 +1199,18 @@ valandų pamainos trukmė, viršijanti šio straipsnio 1 dalyje nustatytą 40
 valandų per savaitę (7 dienų laikotarpį) darbo laiko normą, bet ne ilgesnė kaip
 48 valandų per savaitę (7 dienų laikotarpį) darbo laiko norma. Šių pareigūnų
 darbas, kiekvieną savaitę (7 dienų laikotarpį) neviršijantis 48 valandų darbo
-laiko normos, nelaikomas viršvalandiniu. Šioje dalyje nurodytų pareigūnų
-pareigybių sąrašą bei šių pareigūnų darbo ir poilsio laiko apskaitos ypatumus
-nustato Vyriausybė.
+laiko normos, nelaikomas viršvalandiniu. Šioje dalyje nurodytų pareigūnų pareigybių
+sąrašą bei šių pareigūnų darbo ir poilsio laiko apskaitos ypatumus nustato
+Vyriausybė.
 4. Šio
 straipsnio 3 dalyje nurodytiems pareigūnams dirbti viršvalandžius galima
 pavesti tik šio Statuto 30 straipsnyje nustatytais atvejais. Tokiais atvejais
 pamainos trukmė kartu su viršvalandžiais negali būti ilgesnė kaip 26 valandos,
 o vieno pareigūno viršvalandžiai per metus negali viršyti 164 valandų.
 5. Šio
-straipsnio 3 dalyje nurodytiems pareigūnams, į kurių pareigas įeina nuolat pasikartojantis
-darbas nakties metu, poilsio ir švenčių dienomis, priemokos mokamos šio Statuto
-38 straipsnio 1 dalyje nustatyta tvarka.
+straipsnio 3 dalyje nurodytiems pareigūnams, į kurių pareigas įeina nuolat
+pasikartojantis darbas nakties metu, poilsio ir švenčių dienomis, priemokos
+mokamos šio Statuto 38 straipsnio 1 dalyje nustatyta tvarka.
 
 30
 straipsnis. Atvejai, kai privalomas viršvalandinis darbas
@@ -1290,9 +1290,9 @@ straipsnis. Kasmetinių atostogų nutraukimas
 sutikimu kasmetinės atostogos gali būti nutrauktos ir jis vadovo, turinčio
 teisę skirti į pareigas, įsakymu gali būti iškviestas tęsti tarnybos ne daugiau
 kaip du kartus per vienas atostogas.
-2. Šio Statuto
-30 straipsnio 1 dalies nustatytais atvejais pareigūną iš atostogų be jo
-sutikimo gali atšaukti vidaus reikalų įstaigos vadovas savo įsakymu.
+2. Šio Statuto 30
+straipsnio 1 dalies nustatytais atvejais pareigūną iš atostogų be jo sutikimo
+gali atšaukti vidaus reikalų įstaigos vadovas savo įsakymu.
 
 34
 straipsnis. Kitos atostogos
@@ -1300,13 +1300,15 @@ Paskatinimo
 tvarka, taip pat esant svarbioms priežastims vidaus reikalų ministras bei
 vidaus reikalų centrinių įstaigų vadovai gali suteikti iki 10 kalendorinių
 dienų papildomų mokamų atostogų. Papildomų mokamų atostogų iki 5 kalendorinių
-dienų gali suteikti vidaus reikalų centrinių įstaigų vadovų įgalioti pareigūnai.
+dienų gali suteikti vidaus reikalų centrinių įstaigų vadovų įgalioti
+pareigūnai.
 
 SEPTINTASIS
 SKIRSNIS
 DARBO UŽMOKESTIS
 IR KITOS IŠMOKOS
 
+[Straipsnio redakcija iki 2007-01-01]
 35 straipsnis. Pareigūnų pareiginės algos priedų už
 turimus laipsnius koeficientai
 Pareigūnams
@@ -1336,23 +1338,55 @@ vyriausiasis komisaras – 0,9 MMA;
 11) generolas,
 generalinis komisaras – 1 MMA.
 
+[Straipsnio redakcija nuo 2007-01-01]
+35 straipsnis. Pareigūnų pareiginės algos priedų už
+turimus laipsnius koeficientai
+Pareigūnams
+nustatomi tokie pareiginės algos priedų už turimus laipsnius, nustatytus šio
+Statuto 13 straipsnyje, apskaičiavimo pagal pareiginės algos bazinį dydį
+(toliau – bazinis dydis) koeficientai:
+1) grandinis,
+jaunesnysis policininkas – 0,1 bazinio dydžio;
+2) jaunesnysis
+puskarininkis, policininkas – 0,15 bazinio dydžio;
+3)
+puskarininkis, vyresnysis policininkas – 0,2 bazinio dydžio;
+4) vyresnysis
+puskarininkis, viršila – 0,3 bazinio dydžio;
+5) leitenantas,
+inspektorius – 0,4 bazinio dydžio;
+6) vyresnysis
+leitenantas, vyresnysis inspektorius – 0,5 bazinio dydžio;
+7) kapitonas,
+komisaras inspektorius – 0,6 bazinio dydžio;
+8) majoras,
+komisaras – 0,7 bazinio dydžio;
+9) pulkininkas
+leitenantas, vyresnysis komisaras – 0,8 bazinio dydžio;
+10) pulkininkas,
+vyriausiasis komisaras – 0,9 bazinio dydžio;
+11) generolas,
+generalinis komisaras – 1 bazinio dydžio.
+Straipsnio
+pakeitimai:
+[Nr. X-791](../../pakeitimai/2006/X-791.md), 2006-07-19, Žin., 2006, Nr. 87-3402 (2006-08-08)
+
 36
 straipsnis. Pareigūnų kvalifikacinės kategorijos ir priedai už jas
 1. Pareigūnų
 profesionalumas vertinamas kvalifikacine kategorija. Pagal pareigūnų dalykines
 savybes, profesinius įgūdžius, administracinius gebėjimus, tarnybinės veiklos
-rezultatus ir vidaus tarnybos stažą nustatomos 3-ioji, 2-oji ir 1-oji
-kvalifikacinės kategorijos. 3-ioji kvalifikacinė kategorija gali būti suteikta
-pareigūnui, turinčiam ne mažesnį kaip dvejų metų vidaus tarnybos stažą. 2-oji
-kvalifikacinė kategorija gali būti suteikta pareigūnui, turinčiam ne mažesnį
-kaip penkerių metų vidaus tarnybos stažą. 1-oji kvalifikacinė kategorija gali
-būti suteikta pareigūnui, turinčiam ne mažesnį kaip dešimties metų vidaus
-tarnybos stažą.
+rezultatus ir vidaus tarnybos stažą nustatomos 3-ioji, 2-oji ir 1-oji kvalifikacinės
+kategorijos. 3-ioji kvalifikacinė kategorija gali būti suteikta pareigūnui,
+turinčiam ne mažesnį kaip dvejų metų vidaus tarnybos stažą. 2-oji kvalifikacinė
+kategorija gali būti suteikta pareigūnui, turinčiam ne mažesnį kaip penkerių
+metų vidaus tarnybos stažą. 1-oji kvalifikacinė kategorija gali būti suteikta
+pareigūnui, turinčiam ne mažesnį kaip dešimties metų vidaus tarnybos stažą.
 2. Pareigūnui
 suteikta kvalifikacinė kategorija iš naujo tvirtinama kas penkeri metai.
 3. Duomenys apie
-pareigūnui suteiktą ar patvirtintą kvalifikacinę kategoriją įrašomi į jo tarnybos
-bylą ir pateikiami Vidaus reikalų pareigūnų registrui.
+pareigūnui suteiktą ar patvirtintą kvalifikacinę kategoriją įrašomi į jo
+tarnybos bylą ir pateikiami Vidaus reikalų pareigūnų registrui.
 4. Konkrečius
 reikalavimus kvalifikacinėms kategorijoms gauti, kvalifikacinių kategorijų
 suteikimo ir patvirtinimo tvarką nustato vidaus reikalų ministras.
@@ -1372,8 +1406,8 @@ algos.
 straipsnis. Vidaus tarnybos stažas
 1. Vidaus tarnybos stažas pareigūnui
 skaičiuojamas tarnybos pradžia laikant jo priėmimo į vidaus tarnybą datą, į
-vidaus tarnybos stažą papildomai įskaitant (tarp jų ir laikotarpius, buvusius iki
- 1990 m. kovo 11 d.):
+vidaus tarnybos stažą papildomai įskaitant (tarp jų ir laikotarpius, buvusius
+iki 1990 m. kovo 11 d.):
 1) faktinį
 tarnybos vidaus reikalų, krašto apsaugos, valstybės saugumo, prokuratūros
 sistemose, Specialiųjų tyrimų tarnyboje, Kalėjimų departamente prie Teisingumo
@@ -1382,12 +1416,11 @@ muitinėje laiką nuo paskyrimo į pareigūno pareigas ar kario statuso įgijimo
 dienos;
 2) darbo
 įstaigose bei organizacijose laiką, jeigu pareigūnas buvo nusiųstas dirbti į
-jas būdamas įtrauktas į Vidaus reikalų ministerijos, Valstybės saugumo departamento
-ar Krašto apsaugos ministerijos kadrų rezervą bei Specialiųjų tyrimų tarnybos
-personalo rezervą;
+jas būdamas įtrauktas į Vidaus reikalų ministerijos, Valstybės saugumo
+departamento ar Krašto apsaugos ministerijos kadrų rezervą bei Specialiųjų
+tyrimų tarnybos personalo rezervą;
 3) nuteisto
-pareigūno ar kario bausmės atlikimo laiką, jeigu vėliau šis asmuo
-reabilituotas;
+pareigūno ar kario bausmės atlikimo laiką, jeigu vėliau šis asmuo reabilituotas;
 4) faktinį
 tarnybos kitų valstybių ginkluotosiose pajėgose, pasienio tarnyboje, vidaus
 reikalų ir kitose tarnybose (išskyrus tarnybą naikintojų būriuose ir
@@ -1408,11 +1441,10 @@ struktūriniuose padaliniuose nuo 1990 m. balandžio 25 d. iki 1991 m. rugpjūč
 sistemoje nuo 1990 m. kovo 26 d. iki 1991 m. rugpjūčio 23 d. ir Lietuvos Respublikos Aukščiausiosios Tarybos Apsaugos skyriuje nuo 1990 m. birželio 8 d. iki 1991 m. rugpjūčio 23 d. įskaitant kaip tris tarnybos dienas;
 8) pareigūnams,
 pradėjusiems tarnauti ar dirbti Lietuvos Respublikos krašto apsaugos sistemoje,
-ir asmenims, pradėjusiems tarnauti ar dirbti Lietuvos Respublikos Aukščiausiosios
-Tarybos Apsaugos skyriuje iki 1991 m. gruodžio 31 d., taip pat Valstybės
-saugumo departamente prie Lietuvos Respublikos Vyriausybės nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir Lietuvos Respublikos nacionalinio saugumo tarnyboje
-nuo 1991 m. gruodžio 2 d. iki 1991 m. gruodžio 31 d., – 80 procentų iki šio
-laiko turėto darbo stažo;
+ir asmenims, pradėjusiems tarnauti ar dirbti Lietuvos Respublikos
+Aukščiausiosios Tarybos Apsaugos skyriuje iki 1991 m. gruodžio 31 d., taip pat Valstybės saugumo departamente prie Lietuvos Respublikos Vyriausybės
+nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir Lietuvos Respublikos
+nacionalinio saugumo tarnyboje nuo 1991 m. gruodžio 2 d. iki 1991 m. gruodžio 31 d., – 80 procentų iki šio laiko turėto darbo stažo;
 9) mokymosi
 vidaus reikalų profesinio mokymo įstaigose, aukštosiose, specialiosiose
 vidurinėse, aukštesniosiose Lietuvos Respublikos policijos (vidaus reikalų),
@@ -1454,8 +1486,8 @@ kenksmingomis ir pavojingomis darbo sąlygomis;
 veiklą ar papildomų užduočių, atliekamų viršijant nustatytą darbo trukmę,
 atlikimą. Papildomos užduotys pareigūnui turi būti suformuluotos raštu.
 2. Pareigūnams, tarnaujantiems Jungtinių
-Tautų, kitų tarptautinių organizacijų pajėgų misijose už Lietuvos Respublikos ribų,
-mokama priemoka. Jos dydį nustato Vyriausybė.
+Tautų, kitų tarptautinių organizacijų pajėgų misijose už Lietuvos Respublikos
+ribų, mokama priemoka. Jos dydį nustato Vyriausybė.
 3. Pareigūnams, kurių darbas tiesiogiai
 susijęs su tarnybinių gyvūnų priežiūra ir dresavimu, gali būti mokama iki 20
 procentų pareiginės algos dydžio priemoka.
@@ -1478,9 +1510,9 @@ redakcija nuo 2006 m. rugsėjo 1 d.:
 straipsnis. Pareigūnų sveikatos priežiūra
 1. Asmens
 sveikatos priežiūros paslaugos pareigūnams Vyriausybės nustatyta tvarka
-apmokamos iš Privalomojo sveikatos draudimo fondo, valstybės ir savivaldybių biudžetų,
-savivaldybių sveikatos fondų lėšų. Pareigūnų papildomo asmens sveikatos
-priežiūros rėmimo programos finansuojamos iš valstybės biudžeto.
+apmokamos iš Privalomojo sveikatos draudimo fondo, valstybės ir savivaldybių
+biudžetų, savivaldybių sveikatos fondų lėšų. Pareigūnų papildomo asmens
+sveikatos priežiūros rėmimo programos finansuojamos iš valstybės biudžeto.
 2. Pareigūnų
 pirminio ir antrinio lygio sveikatos priežiūrą atlieka Lietuvos nacionalinės
 sveikatos sistemos asmens sveikatos priežiūros įstaigos, kurių steigėja yra
@@ -1544,8 +1576,8 @@ pakeitimai:
 mirties arba sveikatos sutrikimo atvejais
 1. Žuvus
 tarnybines pareigas vykdžiusiam pareigūnui, taip pat tais atvejais, kai jo
-mirtis yra susijusi su tarnyba, jo šeimai – vaikams (įvaikiams, taip pat
-vaikams, gimusiems po jo mirties), kol jiems sukaks 18 metų, taip pat vaikams
+mirtis yra susijusi su tarnyba, jo šeimai – vaikams (įvaikiams, taip pat vaikams,
+gimusiems po jo mirties), kol jiems sukaks 18 metų, taip pat vaikams
 (įvaikiams), kurie mokosi nustatyta tvarka įregistruotų mokymo įstaigų
 dieniniuose skyriuose, kol jiems sukaks 24 metai, sutuoktiniui, tėvui ar
 motinai – bei nedarbingiems asmenims, kurie buvo žuvusiojo išlaikomi arba jo
@@ -1612,8 +1644,8 @@ atsižvelgiant į jo kaltės dydį kompensacija gali būti sumažinama arba nemo
 Ginčai dėl atsisakymo mokėti kompensaciją nagrinėjami teisės aktų nustatyta
 tvarka.
 8. Pareigūno ar
-kursanto sveikatos sutrikdymo sunkumo laipsnį nustato Centrinė medicinos
-ekspertizės komisija Vyriausybės nustatyta tvarka.
+kursanto sveikatos sutrikdymo sunkumo laipsnį nustato Centrinė medicinos ekspertizės
+komisija Vyriausybės nustatyta tvarka.
 
 41
 straipsnis. Pareigūnų laikinasis nedarbingumas ir jo apmokėjimo tvarka
@@ -1624,10 +1656,10 @@ atostogų pažymėjimas. Jų išdavimo tvarką nustato Vyriausybė ar jos įgali
 institucijos. Apie nedarbingumo pažymėjimo išdavimą pareigūnas turi raštu ar
 žodžiu pranešti savo tiesioginiam vadovui.
 2. Pareigūnų
-laikinojo nedarbingumo dėl ligos, nelaimingo atsitikimo ar slaugos trukmę, pareigūnių
-nėštumo ir gimdymo atostogų trukmę, tėvystės atostogų trukmę, apmokėjimo
-sąlygas (išskyrus išimtis, nustatytas šio straipsnio 3 dalyje), taip pat
-laikinojo nedarbingumo pažymėjimo išdavimo tvarką reglamentuoja valstybinio
+laikinojo nedarbingumo dėl ligos, nelaimingo atsitikimo ar slaugos trukmę,
+pareigūnių nėštumo ir gimdymo atostogų trukmę, tėvystės atostogų trukmę,
+apmokėjimo sąlygas (išskyrus išimtis, nustatytas šio straipsnio 3 dalyje), taip
+pat laikinojo nedarbingumo pažymėjimo išdavimo tvarką reglamentuoja valstybinio
 socialinio draudimo santykius reglamentuojantys teisės aktai.
 3. Laikinojo
 nedarbingumo bei nėštumo ir gimdymo atostogų laikotarpiu pareigūnams mokamas
@@ -1639,13 +1671,14 @@ pareigūnui gimsta du ir daugiau vaikų, vaiko priežiūros, kol jam sueis vieni
 metai, atostogų laikotarpiu šios išmokos dydis yra 100 procentų vidutinio jų
 darbo užmokesčio.
 4. Tėvystės
-atostogų laikotarpiu pareigūnams mokamas Vyriausybės nustatyta tvarka apskaičiuotas
-vidutinis jų darbo užmokestis, jeigu jie gyvena santuokoje su kūdikio motina.
+atostogų laikotarpiu pareigūnams mokamas Vyriausybės nustatyta tvarka
+apskaičiuotas vidutinis jų darbo užmokestis, jeigu jie gyvena santuokoje su
+kūdikio motina.
 5. Pareigūnų,
 kai jų laikinojo nedarbingumo trukmė atitinka nedarbingumo pažymėjimų išdavimo
-tvarkoje nustatytus maksimalius terminus arba anksčiau, nei šie terminai nustatyti,
-jeigu yra invalidumo požymių, sveikata tikrinama Centrinėje medicinos
-ekspertizės komisijoje.
+tvarkoje nustatytus maksimalius terminus arba anksčiau, nei šie terminai
+nustatyti, jeigu yra invalidumo požymių, sveikata tikrinama Centrinėje
+medicinos ekspertizės komisijoje.
 Pastaba: Įsigaliojus šiam
 įstatymui, vidaus tarnybos sistemos pareigūnams, esantiems vaiko priežiūros,
 kol jam sueis vieni metai, atostogų, apskaičiuotos sumos perskaičiuojamos
@@ -1717,9 +1750,9 @@ susitarime su vidaus reikalų įstaigos vadovu.
 sąjungos neturi teisės paveikti vidaus reikalų įstaigos funkcijų įgyvendinimo.
 3. Pareigūnui,
 išrinktam į renkamuosius vidaus reikalų įstaigos profesinės sąjungos organus ir
-tarnaujančiam vidaus tarnyboje, skiriant tarnybines nuobaudas (išskyrus tarnybinę
-nuobaudą – atleidimą iš vidaus tarnybos) reikalingas išankstinis tos profesinės
-sąjungos renkamojo organo sutikimas.
+tarnaujančiam vidaus tarnyboje, skiriant tarnybines nuobaudas (išskyrus
+tarnybinę nuobaudą – atleidimą iš vidaus tarnybos) reikalingas išankstinis tos
+profesinės sąjungos renkamojo organo sutikimas.
 4. Pareigūnai, kurie yra profesinių sąjungų
 atstovai, turi teisę dalyvauti sprendžiant pareigūnų profesinius, ekonominius
 bei socialinius klausimus, taip pat profesinių sąjungų organizacinėje veikloje.
@@ -1768,10 +1801,10 @@ techninius ir sanitarinius reikalavimus atitinkančio buto, namo ar jo dalies ir
 pastaruosius 5 metus nėra jo perleidę (išskyrus perleidimą dėl santuokos
 nutraukimo), iš Vidaus reikalų ministerijos ar atitinkamos vidaus reikalų
 centrinės įstaigos atitinkamoje vietovėje turimo tarnybinių butų fondo
-aprūpinami pagal tos gyvenamosios vietovės sąlygas įrengtu, techninius ir
-higienos reikalavimus atitinkančiu ir suremontuotu tarnybiniu butu (viengungis
-arba pareigūnas, kurio šeima negali persikelti į pareigūno tarnybos vietą –
-atskira tarnybine gyvenamąja patalpa). Už suteiktą tarnybinį butą (gyvenamąsias
+aprūpinami pagal tos gyvenamosios vietovės sąlygas įrengtu, techninius ir higienos
+reikalavimus atitinkančiu ir suremontuotu tarnybiniu butu (viengungis arba
+pareigūnas, kurio šeima negali persikelti į pareigūno tarnybos vietą – atskira
+tarnybine gyvenamąja patalpa). Už suteiktą tarnybinį butą (gyvenamąsias
 patalpas) pareigūnas moka Vyriausybės nustatyta tvarka apskaičiuotą
 gyvenamosios patalpos nuomos mokestį ir mokesčius už energijos, ryšių bei visas
 komunalines paslaugas pagal toje vietovėje galiojančius tarifus.
@@ -1780,10 +1813,10 @@ perėjęs tarnauti į kitą vidaus reikalų įstaigą, dėl šios priežasties
 negali būti iškeldinamas iš anksčiau suteikto tarnybinio buto.
 3.
 Pareigūnas gali naudotis tarnybiniu butu (tarnybine gyvenamąja patalpa) tol,
-kol turi pareigūno statusą. Atleistas iš vidaus tarnybos pareigūnas privalo tarnybinį butą
-(tarnybinę gyvenamąją patalpą) atlaisvinti ne vėliau kaip per 30 dienų nuo
-atleidimo iš vidaus tarnybos dienos. Vyriausybės nustatytais atvejais,
-sąlygomis ir tvarka šį terminą vidaus reikalų ministras gali pratęsti. Atsisakęs atlaisvinti tarnybinį butą pareigūnas kartu su
+kol turi pareigūno statusą. Atleistas iš vidaus tarnybos pareigūnas privalo tarnybinį butą (tarnybinę
+gyvenamąją patalpą) atlaisvinti ne vėliau kaip per 30 dienų nuo atleidimo iš
+vidaus tarnybos dienos. Vyriausybės nustatytais atvejais, sąlygomis ir tvarka
+šį terminą vidaus reikalų ministras gali pratęsti. Atsisakęs atlaisvinti tarnybinį butą pareigūnas kartu su
 tame bute gyvenančiais asmenimis teisės aktų nustatyta tvarka iš jo
 iškeldinamas.
 4. Pareigūnui,
@@ -1830,9 +1863,9 @@ straipsnis. Grąžinimas į vidaus tarnybą
 Pareigūnas,
 atleistas iš vidaus tarnybos vidaus reikalų įstaigoje dėl pareigybės
 panaikinimo, atleistas iš vidaus tarnybos jo paties prašymu ar atleistas iš
-vidaus tarnybos jo paties prašymu dėl išėjimo į pensiją, jo prašymu gali būti
-grąžinamas į vidaus tarnybą. Grąžinimo į vidaus tarnybą tvarką nustato vidaus
-reikalų ministras.
+vidaus tarnybos jo paties prašymu dėl išėjimo į pensiją, jo prašymu gali būti grąžinamas
+į vidaus tarnybą. Grąžinimo į vidaus tarnybą tvarką nustato vidaus reikalų
+ministras.
 
 52
 straipsnis. Kompensacijos, pašalpos ir kitos išmokos
@@ -1846,10 +1879,10 @@ ligos, šeimos narių mirties, stichinės nelaimės ar turto netekimo, jeigu yra
 pareigūno raštiškas prašymas ir pateikti atitinkami tai patvirtinantys
 dokumentai, gali būti suteikiama iki 5 minimaliųjų mėnesinių algų dydžio
 pašalpa. Pašalpą skiria vidaus reikalų
-įstaigos vadovas iš vidaus
-reikalų įstaigai darbo užmokesčiui skirtų lėšų. Vidaus reikalų įstaigos vadovui
-pašalpa skiriama iš jo vadovaujamos vidaus reikalų įstaigos darbo užmokesčiui
-skirtų lėšų.
+įstaigos vadovas iš vidaus reikalų
+įstaigai darbo užmokesčiui skirtų lėšų. Vidaus reikalų įstaigos vadovui pašalpa
+skiriama iš jo vadovaujamos vidaus reikalų įstaigos darbo užmokesčiui skirtų
+lėšų.
 3.
 Pareigūnai gali būti vežami į tarnybos vietą tarnybiniu transportu. Vežimo
 tvarką ir sąlygas nustato vidaus reikalų ministras ar jo įgalioti vidaus
@@ -1861,8 +1894,8 @@ išskyrus taksi, važiavimo išlaidos kompensuojamos Vyriausybės ar jos įgalio
 institucijos nustatyta tvarka.
 5.
 Šiame Statute nustatytos socialinės garantijos pareigūnams teikiamos
-finansuojant iš tų pačių šaltinių, iš kurių išlaikomos atitinkamos vidaus
-reikalų įstaigos.
+finansuojant iš tų pačių šaltinių, iš kurių išlaikomos atitinkamos vidaus reikalų
+įstaigos.
 6. Pareigūnams,
 nusiųstiems saugoti Lietuvos Respublikos
 diplomatinių atstovybių, konsulinių įstaigų ir atstovybių prie tarptautinių
@@ -2037,7 +2070,8 @@ grąžinus neteisėtai atleistą pareigūną į ankstesnes pareigas, pareigūno
 grąžinimas į eitas pareigas įforminamas vadovo, turinčio teisę skirti į pareigas, įsakymu. Jei tokios
 pareigos panaikintos, pareigūnas grąžinamas į lygiavertes pareigas. Jeigu tokių
 pareigų nėra arba pareigūnas atsisako eiti pasiūlytas pareigas, jis
-atleidžiamas iš vidaus tarnybos pagal šio Statuto 53 straipsnio 1 dalies 11 punktą.
+atleidžiamas iš vidaus tarnybos pagal šio Statuto 53 straipsnio 1 dalies 11
+punktą.
 
 III SKYRIUS
 VIDAUS TARNYBOS
@@ -2051,13 +2085,13 @@ Vidaus reikalų ministerijoje yra sudaromas Vidaus reikalų pareigūnų registra
 Šio registro pagrindu išduodami pareigūnų tarnybiniai pažymėjimai, teikiama
 informacija valdymui, analizei, statistinei vidaus tarnybos personalo
 apskaitai, pareigybių komplektavimui ir poreikio nustatymui.
-3. Vidaus
-reikalų pareigūnų registras steigiamas ir tvarkomas Lietuvos Respublikos
-valstybės registrų, Asmens duomenų teisinės apsaugos įstatymų, kitų teisės aktų
-nustatyta tvarka. Vidaus reikalų pareigūnų registro paskirtį, jo objektus,
-registro tvarkymo įstaigas, jų teises ir pareigas, registro tvarkymą,
-reorganizavimą ir likvidavimą reglamentuoja Vidaus reikalų pareigūnų registro
-nuostatai. Šiuos nuostatus vidaus reikalų ministro teikimu tvirtina Vyriausybė.
+3. Vidaus reikalų
+pareigūnų registras steigiamas ir tvarkomas Lietuvos Respublikos valstybės
+registrų, Asmens duomenų teisinės apsaugos įstatymų, kitų teisės aktų nustatyta
+tvarka. Vidaus reikalų pareigūnų registro paskirtį, jo objektus, registro
+tvarkymo įstaigas, jų teises ir pareigas, registro tvarkymą, reorganizavimą ir
+likvidavimą reglamentuoja Vidaus reikalų pareigūnų registro nuostatai. Šiuos
+nuostatus vidaus reikalų ministro teikimu tvirtina Vyriausybė.
 ________________
 
 Pakeitimai:
@@ -2104,9 +2138,9 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. IX-2536](../../pakeitimai/2004/IX-2536--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2004-11-04, Žin., 2004, Nr. 171-6296 (2004-11-26)
 VALSTYBĖS
-TARNYBOS ĮSTATYMO, VIDAUS TARNYBOS STATUTO, BIUDŽETINIŲ ĮSTAIGŲ ĮSTATYMO, DIPLOMATINĖS
-TARNYBOS ĮSTATYMO, KRAŠTO APSAUGOS SISTEMOS ORGANIZAVIMO IR KARO TARNYBOS
-ĮSTATYMO PAKEITIMO ĮSTATYMAS
+TARNYBOS ĮSTATYMO, VIDAUS TARNYBOS STATUTO, BIUDŽETINIŲ ĮSTAIGŲ ĮSTATYMO,
+DIPLOMATINĖS TARNYBOS ĮSTATYMO, KRAŠTO APSAUGOS SISTEMOS ORGANIZAVIMO IR KARO
+TARNYBOS ĮSTATYMO PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas įsigalioja nuo 2005 m. sausio 1 d.
 
@@ -2125,8 +2159,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. X-163](../../pakeitimai/2005/X-163--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2005-04-21, Žin., 2005, Nr. 58-2001 (2005-05-07)
 DARBO
-KODEKSO, ADMINISTRACINIŲ TEISĖS PAŽEIDIMŲ KODEKSO, BAUSMIŲ VYKDYMO KODEKSO,
-SEIMO NARIŲ DARBO SĄLYGŲ ĮSTATYMO, VIDAUS TARNYBOS STATUTO, SVEIKATOS DRAUDIMO
+KODEKSO, ADMINISTRACINIŲ TEISĖS PAŽEIDIMŲ KODEKSO, BAUSMIŲ VYKDYMO KODEKSO, SEIMO
+NARIŲ DARBO SĄLYGŲ ĮSTATYMO, VIDAUS TARNYBOS STATUTO, SVEIKATOS DRAUDIMO
 ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 8.
@@ -2164,10 +2198,17 @@ TARNYBOS STATUTO 39 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šio įstatymo 1 straipsnis įsigalioja nuo
  2006 m. rugsėjo 1 d.
 
+11.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-791](../../pakeitimai/2006/X-791.md), 2006-07-19, Žin., 2006, Nr. 87-3402 (2006-08-08)
+VIDAUS
+TARNYBOS STATUTO 35 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2006-07-28)
+Aušra Bodin (2006-08-09)
 
-autrap@lrs.lt
+ausra.bodin@lrs.lt
