@@ -242,11 +242,11 @@ reikalų ministerijos (toliau – Priešgaisrinės apsaugos ir gelbėjimo
 departamentas); Finansinių nusikaltimų tyrimo tarnyba prie Vidaus reikalų
 ministerijos (toliau – Finansinių nusikaltimų tyrimo tarnyba); Vadovybės
 apsaugos departamentas prie Vidaus reikalų ministerijos (toliau – Vadovybės
-apsaugos departamentas);
+apsaugos departamentas);  Viešojo saugumo tarnyba prie Vidaus reikalų
+ministerijos (toliau – Viešojo saugumo tarnyba);
 2)
-Policijos viešojo saugumo dalinys (tarnyba) ir kitos vidaus reikalų įstaigos
-(vidaus reikalų centrinėms įstaigoms pavaldžios teritorinės, specializuotos ir
-kt. įstaigos);
+kitos vidaus reikalų įstaigos (vidaus reikalų centrinėms įstaigoms pavaldžios
+teritorinės, specializuotos ir kt. įstaigos);
 3)
 vidaus reikalų profesinio mokymo įstaigos.
 Straipsnio pakeitimai:
@@ -255,6 +255,8 @@ Nr. IX-2002,
 [Nr. IX-2263](../../pakeitimai/2004/IX-2263.md), 2004-06-08, Žin., 2004, Nr. 98-3625 (2004-06-24)
 [Nr. IX-2504](../../pakeitimai/2004/IX-2504.md), 2004-10-26, Žin., 2004, Nr. 163-5942 (2004-11-09)
 [Nr. X-590](../../pakeitimai/2006/X-590.md), 2006-05-02, Žin., 2006, Nr. 57-2022 (2006-05-20)
+[Nr. X-814](../../pakeitimai/2006/X-814--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2006-09-19,
+Žin., 2006, Nr. 102-3936 (2006-09-26)
 
 5
 straipsnis. Statuto taikymas
@@ -286,12 +288,12 @@ straipsnis. Reikalavimai asmeniui, pretenduojančiam į vidaus tarnybą
 Pretenduojantis į vidaus tarnybą asmuo turi:
 1) būti Lietuvos
 Respublikos pilietis ir mokėti lietuvių kalbą;
-2) būti nepriekaištingos
-reputacijos, sukakęs ne mažiau kaip 18 metų ir ne daugiau kaip 30 metų (asmuo,
-turintis aukštąjį universitetinį arba aukštąjį neuniversitetinį išsilavinimą –
-ne daugiau kaip 35 metus). Asmuo laikomas nepriekaištingos reputacijos, jei
-nėra šio Statuto 11 straipsnio 1 dalies 2–4, 6 punktuose ir 2 dalyje nurodytų
-aplinkybių;
+2) būti
+nepriekaištingos reputacijos, sukakęs ne mažiau kaip 18 metų ir ne daugiau kaip
+30 metų (asmuo, turintis aukštąjį universitetinį arba aukštąjį neuniversitetinį
+išsilavinimą – ne daugiau kaip 35 metus). Asmuo laikomas nepriekaištingos
+reputacijos, jei nėra šio Statuto 11 straipsnio 1 dalies 2–4, 6 punktuose ir 2
+dalyje nurodytų aplinkybių;
 3) turėti ne
 žemesnį kaip vidurinį išsilavinimą;
 4) būti tokios
@@ -345,9 +347,9 @@ kreipiasi dėl siuntimo, personalo tarnybai ar valstybės tarnautojui
 biografinius duomenis apie save, duomenis apie savo gyvenamąją aplinką, siekio
 tarnauti motyvaciją ir lūkesčius.
 3. Asmens,
-pageidaujančio mokytis vidaus reikalų profesinio mokymo įstaigoje, vidaus
-reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose ar kitoje mokymo
-įstaigoje, tikrinimas:
+pageidaujančio mokytis vidaus reikalų profesinio mokymo įstaigoje, vidaus reikalų
+profesinio mokymo įstaigos įvadinio mokymo kursuose ar kitoje mokymo įstaigoje,
+tikrinimas:
 1) Centrinė
 medicinos ekspertizės komisija patikrina sveikatą ir pateikia išvadą dėl asmens
 sveikatos būklės ir psichologinio tinkamumo vidaus tarnybai;
@@ -355,9 +357,8 @@ sveikatos būklės ir psichologinio tinkamumo vidaus tarnybai;
 reikalų ministro nustatyta tvarka asmuo tikrinamas pagal vidaus reikalų įstaigų
 įskaitas (esant būtinybei – pagal kitų operatyvinės veiklos subjektų įskaitas);
 3) bendras
-fizinis pasirengimas tikrinamas atitinkamai atrankos į vidaus reikalų
-profesinio mokymo įstaigas metu ar šio straipsnio 6 dalyje nurodytos atrankos
-metu.
+fizinis pasirengimas tikrinamas atitinkamai atrankos į vidaus reikalų profesinio
+mokymo įstaigas metu ar šio straipsnio 6 dalyje nurodytos atrankos metu.
 4. Asmens,
 pageidaujančio mokytis vidaus reikalų profesinio mokymo įstaigoje, vidaus
 reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose ar kitoje mokymo
@@ -465,9 +466,9 @@ reikalų įstaigos siuntimą į tą vidaus reikalų profesinio mokymo įstaigą.
 2. Į vidaus
 reikalų profesinio mokymo įstaigą šios įstaigos vadovo įsakymu priimami ir
 įrašomi į šios įstaigos kursantų sąrašus asmenys:
-1) laimėję vidaus
-reikalų profesinio mokymo įstaigos vykdomą atranką į šią įstaigą ir pasirašę
-stojimo į vidaus tarnybą sutartį;
+1) laimėję
+vidaus reikalų profesinio mokymo įstaigos vykdomą atranką į šią įstaigą ir
+pasirašę stojimo į vidaus tarnybą sutartį;
 
 [Punkto redakcija iki 2006-11-01]
 2) turintys ne
@@ -485,10 +486,9 @@ sutartis.
 priėmimo į vidaus reikalų profesinio mokymo įstaigas tvarką nustato vidaus
 reikalų ministras.
 4. Į vidaus
-reikalų profesinio mokymo įstaigą draudžiama priimti asmenį, jeigu jis
-neatitinka šio Statuto 6 straipsnio 1 dalies 1–5 punktuose nustatytų
-reikalavimų ir yra šio Statuto 11 straipsnio 1 dalies 1–4 punktuose nustatytos
-aplinkybės.
+reikalų profesinio mokymo įstaigą draudžiama priimti asmenį, jeigu jis neatitinka
+šio Statuto 6 straipsnio 1 dalies 1–5 punktuose nustatytų reikalavimų ir yra
+šio Statuto 11 straipsnio 1 dalies 1–4 punktuose nustatytos aplinkybės.
 
 [Dalies redakcija iki 2006-11-01]
 5. Jei šio
@@ -524,15 +524,15 @@ straipsnis. Stojimo į vidaus tarnybą sutartis
 vidaus tarnybą sutartis yra trišalis Lietuvos Respublikos piliečio, vidaus
 reikalų profesinio mokymo įstaigos ar kitos mokymo įstaigos bei vidaus reikalų
 centrinės įstaigos rašytinis susitarimas, kuriuo asmuo įsipareigoja laikytis
-šio Statuto ir kitų teisės aktų vidaus reikalų profesinio mokymo įstaigų
-kursantams nustatytų reikalavimų, vykdyti jam pavestas pareigas, vidaus reikalų
-profesinio mokymo įstaiga ar kita mokymo įstaiga įsipareigoja sudaryti asmeniui
-tinkamas profesinio ar įvadinio mokymo sąlygas, o vidaus reikalų centrinė
-įstaiga įsipareigoja užtikrinti, kad baigęs vidaus reikalų profesinio mokymo
-įstaigą kursantas ar kitą mokymo įstaigą baigęs asmuo bus paskirtas į jo
-išsilavinimą ir profesiją atitinkančias pareigas atitinkamoje vidaus reikalų
-įstaigoje, sudaryti jam tinkamas tarnybai sąlygas, užtikrinti pareigūno teises,
-socialines garantijas, nustatytas šiame Statute ir kituose įstatymuose.
+šio Statuto ir kitų teisės aktų vidaus reikalų profesinio mokymo įstaigų kursantams
+nustatytų reikalavimų, vykdyti jam pavestas pareigas, vidaus reikalų profesinio
+mokymo įstaiga ar kita mokymo įstaiga įsipareigoja sudaryti asmeniui tinkamas
+profesinio ar įvadinio mokymo sąlygas, o vidaus reikalų centrinė įstaiga
+įsipareigoja užtikrinti, kad baigęs vidaus reikalų profesinio mokymo įstaigą
+kursantas ar kitą mokymo įstaigą baigęs asmuo bus paskirtas į jo išsilavinimą
+ir profesiją atitinkančias pareigas atitinkamoje vidaus reikalų įstaigoje,
+sudaryti jam tinkamas tarnybai sąlygas, užtikrinti pareigūno teises, socialines
+garantijas, nustatytas šiame Statute ir kituose įstatymuose.
 2. Privaloma
 stojimo į vidaus tarnybą sutarties sąlyga yra:
 1) sudarant
@@ -559,12 +559,12 @@ vidaus tarnybą sutartis yra trišalis Lietuvos Respublikos piliečio, vidaus
 reikalų profesinio mokymo įstaigos ar kitos švietimo įstaigos ir vidaus reikalų
 centrinės įstaigos rašytinis susitarimas, kuriuo kursantas įsipareigoja
 laikytis šio Statuto ir kitų teisės aktų kursantams nustatytų reikalavimų,
-atlikti jam pavestas pareigas, o asmuo, nusiųstas mokytis į kitą švietimo
-įstaigą, – šios įstaigos nustatytų reikalavimų, vidaus reikalų profesinio
-mokymo įstaiga ar kita švietimo įstaiga įsipareigoja sudaryti asmeniui tinkamas
-mokymosi sąlygas, o vidaus reikalų centrinė įstaiga įsipareigoja užtikrinti,
-kad baigęs vidaus reikalų profesinio mokymo įstaigą kursantas ar kitą švietimo
-įstaigą baigęs asmuo bus paskirtas į jo išsilavinimą ir profesiją atitinkančias
+atlikti jam pavestas pareigas, o asmuo, nusiųstas mokytis į kitą švietimo įstaigą,
+– šios įstaigos nustatytų reikalavimų, vidaus reikalų profesinio mokymo įstaiga
+ar kita švietimo įstaiga įsipareigoja sudaryti asmeniui tinkamas mokymosi
+sąlygas, o vidaus reikalų centrinė įstaiga įsipareigoja užtikrinti, kad baigęs
+vidaus reikalų profesinio mokymo įstaigą kursantas ar kitą švietimo įstaigą
+baigęs asmuo bus paskirtas į jo išsilavinimą ir profesiją atitinkančias
 pareigas atitinkamoje vidaus reikalų įstaigoje, sudaryti jam tinkamas tarnybos
 sąlygas, užtikrinti pareigūno teises, socialines garantijas, nustatytas šiame
 Statute ir kituose įstatymuose.
@@ -667,8 +667,8 @@ pareigūno vardo pažeminimą, teisėjo vardą žeminantį poelgį, notarų prof
 etikos ir tarnybinius nusižengimus, prokuroro vardo pažeminimą, advokato
 profesinės etikos bei profesinės veiklos pažeidimus ar kario vardą arba krašto
 apsaugos sistemos institucijas žeminančius teisės pažeidimus;
-4) jeigu asmuo
-buvo atleistas iš valstybės tarnybos už tarnybinį nusižengimą ir jei nuo šio
+4) jeigu asmuo buvo
+atleistas iš valstybės tarnybos už tarnybinį nusižengimą ir jei nuo šio
 atleidimo iš valstybės tarnybos dienos nepraėjo 5 metai;
 5) jeigu
 asmuo skiriamas į pareigas vidaus reikalų įstaigoje, kurioje eina pareigas
@@ -697,8 +697,8 @@ prisiekia tarnauti Lietuvos valstybei šiais žodžiais:
 „Aš, (vardas,
 pavardė), prisiekiu būti ištikimas (-a) Lietuvos Respublikai, gerbti ir vykdyti
 jos Konstituciją ir įstatymus, negailėti jėgų gindamas (-a) žmogaus teises ir
-laisves, visuomenės ir valstybės interesus, sąžiningai atlikti man patikėtas
-pareigas ir visada saugoti gerą vidaus tarnybos sistemos pareigūno vardą.
+laisves, visuomenės ir valstybės interesus, sąžiningai atlikti man patikėtas pareigas
+ir visada saugoti gerą vidaus tarnybos sistemos pareigūno vardą.
 Tepadeda man
 Dievas“.
 3. Prisiekti
@@ -724,8 +724,9 @@ skirstomi į vidaus tarnybos ir policijos laipsnius.
 4.
 Vidaus tarnybos laipsniai suteikiami Valstybės sienos apsaugos tarnybos,
 Finansinių nusikaltimų tyrimo tarnybos, Priešgaisrinės apsaugos ir gelbėjimo
-departamento, Vadovybės apsaugos departamento bei jiems pavaldžių įstaigų,
-padalinių ir vidaus reikalų profesinio mokymo įstaigų pareigūnams.
+departamento, Vadovybės apsaugos departamento, Viešojo saugumo tarnybos bei
+jiems pavaldžių įstaigų, padalinių ir vidaus reikalų profesinio mokymo įstaigų
+pareigūnams.
 5. Vidaus
 tarnybos laipsniai yra:
 1) pirminės
@@ -813,13 +814,14 @@ Nr. IX-2002,
 [Nr. IX-2263](../../pakeitimai/2004/IX-2263.md), 2004-06-08, Žin., 2004, Nr. 98-3625 (2004-06-24)
 [Nr. IX-2504](../../pakeitimai/2004/IX-2504.md), 2004-10-26, Žin., 2004, Nr. 163-5942 (2004-11-09)
 [Nr. X-590](../../pakeitimai/2006/X-590.md), 2006-05-02, Žin., 2006, Nr. 57-2022 (2006-05-20)
+[Nr. X-814](../../pakeitimai/2006/X-814--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2006-09-19, Žin., 2006, Nr. 102-3936 (2006-09-26)
 
 14
 straipsnis. Laipsnių suteikimas
 1. Vidaus
-tarnybos majoro ir vidaus tarnybos pulkininko leitenanto bei komisaro ir vyresniojo
-komisaro laipsnius suteikia vidaus reikalų ministras vidaus reikalų centrinės
-ar profesinio mokymo įstaigos vadovo teikimu.
+tarnybos majoro ir vidaus tarnybos pulkininko leitenanto bei komisaro ir
+vyresniojo komisaro laipsnius suteikia vidaus reikalų ministras vidaus reikalų
+centrinės ar profesinio mokymo įstaigos vadovo teikimu.
 
 [Dalies redakcija iki 2006-11-01]
 2. Vidaus
@@ -831,10 +833,10 @@ profesinio mokymo įstaigoje vidaus reikalų centrinės įstaigos vadovo ar jo
 [Dalies redakcija nuo 2006-11-01]
 2. Vidaus
 tarnybos grandinio ar jaunesniojo policininko laipsnis suteikiamas įgijus
-pirminį profesinį parengimą arba po įvadinio mokymo kursų baigimo vidaus
-reikalų profesinio mokymo įstaigoje vidaus reikalų centrinės įstaigos vadovo ar
-jo įgalioto atitinkamos vidaus reikalų įstaigos vadovo įsakymu, paskyrus
-pareigūną į atitinkamas pareigas.
+pirminį profesinį parengimą arba po įvadinio mokymo kursų baigimo vidaus reikalų
+profesinio mokymo įstaigoje vidaus reikalų centrinės įstaigos vadovo ar jo
+įgalioto atitinkamos vidaus reikalų įstaigos vadovo įsakymu, paskyrus pareigūną
+į atitinkamas pareigas.
 
 3. Aukštesnis
 pirminės grandies pareigūnų laipsnis, atsižvelgiant į kvalifikaciją ir
@@ -888,9 +890,9 @@ ištarnauja:
 tarnybos majoru, komisaru – ne mažiau kaip 4 metus;
 2) vidaus
 tarnybos pulkininku leitenantu, vyresniuoju komisaru – ne mažiau kaip 4 metus.
-10. Vidaus
-tarnybos pulkininko ar vyriausiojo komisaro laipsnis suteikiamas Ministro
-Pirmininko potvarkiu vidaus reikalų ministro teikimu.
+10. Vidaus tarnybos
+pulkininko ar vyriausiojo komisaro laipsnis suteikiamas Ministro Pirmininko
+potvarkiu vidaus reikalų ministro teikimu.
 
 [Dalies redakcija iki 2006-11-01]
 11. Generolo
@@ -900,8 +902,8 @@ suteikiamas paskyrus jį Valstybės sienos apsaugos tarnybos vadu, Priešgaisrin
 apsaugos ir gelbėjimo departamento direktoriumi.
 [Dalies redakcija nuo 2006-11-01]
 11. Vidaus
-tarnybos generolo laipsnis gali būti suteikiamas Ministro Pirmininko potvarkiu vidaus
-reikalų ministro teikimu. Vidaus tarnybos generolo laipsnis suteikiamas
+tarnybos generolo laipsnis gali būti suteikiamas Ministro Pirmininko potvarkiu
+vidaus reikalų ministro teikimu. Vidaus tarnybos generolo laipsnis suteikiamas
 turinčiam vidaus tarnybos pulkininko laipsnį pareigūnui, kuris paskirtas
 Valstybės sienos apsaugos tarnybos vadu, Priešgaisrinės apsaugos ir gelbėjimo
 departamento, Finansinių nusikaltimų tyrimo tarnybos ar Vadovybės apsaugos
@@ -909,9 +911,9 @@ departamento direktoriumi ir šias pareigas eina ne trumpiau kaip 6 mėnesius.
 
 [Dalies redakcija iki 2006-11-01]
 12. Generalinio
-komisaro laipsnis suteikiamas Ministro Pirmininko potvarkiu vidaus reikalų ministro
-teikimu. Generalinio komisaro laipsnis turinčiam vyriausiojo komisaro laipsnį
-pareigūnui suteikiamas paskyrus jį policijos generaliniu komisaru.
+komisaro laipsnis suteikiamas Ministro Pirmininko potvarkiu vidaus reikalų
+ministro teikimu. Generalinio komisaro laipsnis turinčiam vyriausiojo komisaro
+laipsnį pareigūnui suteikiamas paskyrus jį policijos generaliniu komisaru.
 [Dalies redakcija nuo 2006-11-01]
 12. Generalinio
 komisaro laipsnis gali būti suteikiamas Ministro Pirmininko potvarkiu vidaus
@@ -975,9 +977,9 @@ policijos įstaigą iš kitos vidaus reikalų įstaigos arba į kitą vidaus rei
 įstaigą iš policijos įstaigos pareigūno arba atšaukto iš Vidaus reikalų
 ministerijos kadrų rezervo pareigūno iki perkėlimo turėtas vidaus tarnybos ar
 policijos laipsnis pervardijamas atitinkamu tos pačios grandies policijos ar
-vidaus tarnybos laipsniu. Atšauktam iš Vidaus reikalų ministerijos kadrų
-rezervo pareigūnui aukštesnis laipsnis suteikiamas atsižvelgiant į šio Statuto
-20 straipsnio 5 dalies reikalavimus.
+vidaus tarnybos laipsniu. Atšauktam iš Vidaus reikalų ministerijos kadrų rezervo
+pareigūnui aukštesnis laipsnis suteikiamas atsižvelgiant į šio Statuto 20
+straipsnio 5 dalies reikalavimus.
 
 [Papildyta dalimi nuo 2006-11-01]
 18. Grąžinto į
@@ -1016,9 +1018,9 @@ pareigas būtų susiję tiesioginio pavaldumo santykiais.
 pareigas vidaus reikalų įstaigose skelbiami „Valstybės žinių“ priede
 „Informaciniai pranešimai“ ir Vidaus reikalų ministerijos interneto puslapyje.
 6. Duomenys apie
-laisvas pareigas viešai neskelbiami komplektuojant operatyvinę veiklą vykdančius
-struktūrinius padalinius. Šiuose padaliniuose einančių pareigas pareigūnų
-karjeros tvarką nustato vidaus reikalų ministras.
+laisvas pareigas viešai neskelbiami komplektuojant operatyvinę veiklą
+vykdančius struktūrinius padalinius. Šiuose padaliniuose einančių pareigas
+pareigūnų karjeros tvarką nustato vidaus reikalų ministras.
 
 16
 straipsnis. Tarnybinis kaitumas
@@ -1135,9 +1137,9 @@ pareigūnų atestavimo rezultatų sprendžiami teisės aktų nustatyta tvarka.
 straipsnis. Tarnyba užsienyje
 1. Teisės aktų
 nustatyta tvarka pareigūnas jo sutikimu gali būti siunčiamas į užsienio
-valstybes atlikti patarėjo, stebėtojo ir kitų funkcijų Jungtinių Tautų ar kitose
-tarptautinėse organizacijose arba Jungtinių Tautų ar tarptautinių organizacijų
-misijose ne ilgesniam kaip vienų metų laikotarpiui.
+valstybes atlikti patarėjo, stebėtojo ir kitų funkcijų Jungtinių Tautų ar
+kitose tarptautinėse organizacijose arba Jungtinių Tautų ar tarptautinių
+organizacijų misijose ne ilgesniam kaip vienų metų laikotarpiui.
 2. Pareigūno
 dalyvavimo Jungtinių Tautų ar kitose tarptautinėse organizacijose arba
 Jungtinių Tautų ar kitų tarptautinių organizacijų misijose laikotarpis gali
@@ -1203,17 +1205,18 @@ pareigūną išsiųsti į šio straipsnio 1 dalyje nurodytas misijas priima
 Vyriausybė.
 Straipsnio pakeitimai:
 [Nr. X-68](../../pakeitimai/2004/X-68.md), 2004-12-22, Žin., 2004, Nr. 188-7000 (2004-12-31)
-[Nr. X-804](../../pakeitimai/2006/X-804--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2006-07-19, Žin., 2006, Nr. 87-3412 (2006-08-08)
+[Nr. X-804](../../pakeitimai/2006/X-804--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2006-07-19,
+Žin., 2006, Nr. 87-3412 (2006-08-08)
 
 20
 straipsnis. Vidaus reikalų ministerijos kadrų rezervas
 1. Esant
 tarnybinei būtinybei, atsižvelgus į pareigūno profesinį pasirengimą,
-išsilavinimo lygį, kompetenciją, pareigūnas jo sutikimu ir vidaus reikalų
-ministro įsakymu gali būti perkeliamas į lygiavertes arba viena kategorija
-aukštesnes nestatutinio valstybės tarnautojo pareigas (toliau – nestatutinės
-pareigos) Vidaus reikalų ministerijoje arba siunčiamas eiti lygiavertes arba
-viena kategorija aukštesnes pareigas valstybės institucijoje ar įstaigoje ir
+išsilavinimo lygį, kompetenciją, pareigūnas jo sutikimu ir vidaus reikalų ministro
+įsakymu gali būti perkeliamas į lygiavertes arba viena kategorija aukštesnes
+nestatutinio valstybės tarnautojo pareigas (toliau – nestatutinės pareigos)
+Vidaus reikalų ministerijoje arba siunčiamas eiti lygiavertes arba viena
+kategorija aukštesnes pareigas valstybės institucijoje ar įstaigoje ir
 įtraukiamas į Vidaus reikalų ministerijos kadrų rezervą.
 2. Pareigūno,
 esančio Vidaus reikalų ministerijos kadrų rezerve ir einančio nestatutines
@@ -1221,13 +1224,12 @@ pareigas Vidaus reikalų ministerijoje ar Vidaus reikalų ministerijos valdymo
 srities įstaigoje, tarnybą reglamentuoja šis Statutas ir kiti teisės aktai.
 3. Pareigūnas,
 esantis Vidaus reikalų ministerijos kadrų rezerve ir einantis nestatutines
-pareigas Vidaus reikalų ministerijoje ar Vidaus reikalų ministerijos valdymo
-srities įstaigoje, vykdo bendrąsias pareigūno pareigas ir specialiąsias
-nestatutinio valstybės tarnautojo pareigas, nurodytas jo pareigybės aprašyme.
-Šiuo atveju pareigūnui išduodamas tarnybinis pažymėjimas su nurodytu pareigūno
-laipsniu, šalia įrašius „VRM kadrų rezervas“, ir nurodomas einamų nestatutinių
-pareigų pavadinimas. Pažymėjimas galioja, kol einamos nurodytos nestatutinės
-pareigos.
+pareigas Vidaus reikalų ministerijoje ar Vidaus reikalų ministerijos valdymo srities
+įstaigoje, vykdo bendrąsias pareigūno pareigas ir specialiąsias nestatutinio
+valstybės tarnautojo pareigas, nurodytas jo pareigybės aprašyme. Šiuo atveju
+pareigūnui išduodamas tarnybinis pažymėjimas su nurodytu pareigūno laipsniu,
+šalia įrašius „VRM kadrų rezervas“, ir nurodomas einamų nestatutinių pareigų
+pavadinimas. Pažymėjimas galioja, kol einamos nurodytos nestatutinės pareigos.
 4. Pareigūnui
 nustojus eiti nestatutines pareigas, vidaus reikalų ministras sprendžia dėl
 tolesnės pareigūno tarnybos eigos. Esant būtinumui pareigūnas gali būti
@@ -1307,9 +1309,10 @@ III profesinio išsilavinimo lygio profesinio rengimo standartus.
 2. Asmenys,
 turintys ne žemesnį kaip aukštąjį neuniversitetinį, aukštesnįjį arba iki 1995
 metų įgytą specialųjį vidurinį išsilavinimą ir profesijas, įgytas ne vidaus
-reikalų profesinio mokymo įstaigose, ir siekiantys tarnauti, turi baigti įvadinio
-mokymo kursus (išskyrus asmenis, baigusius kitas švietimo įstaigas Vidaus
-reikalų ministerijos siuntimu) vidaus reikalų profesinio mokymo įstaigose.
+reikalų profesinio mokymo įstaigose, ir siekiantys tarnauti, turi baigti
+įvadinio mokymo kursus (išskyrus asmenis, baigusius kitas švietimo įstaigas
+Vidaus reikalų ministerijos siuntimu) vidaus reikalų profesinio mokymo
+įstaigose.
 3. Pareigūnai
 privalo nuolat tobulinti turimą kvalifikaciją – mokytis arba studijuoti, kai po
 mokymo baigimo neįgyjama profesinė kvalifikacija, nurodyta Lietuvos švietimo
@@ -1340,13 +1343,12 @@ pakeitimai:
 straipsnis. Vidaus reikalų profesinio mokymo įstaigos
 1. Vidaus
 reikalų profesinio mokymo įstaigos yra vidaus reikalų ministrui pavaldžios
-pareigūnų profesinio mokymo, kvalifikacijos kėlimo ir tobulinimo bei įvadinio
-mokymo įstaigos.
+pareigūnų profesinio mokymo, kvalifikacijos kėlimo ir tobulinimo bei įvadinio mokymo
+įstaigos.
 2. Vidaus
 reikalų profesinio mokymo įstaigas steigia ir jų nuostatus tvirtina Vyriausybė.
 Pareigūnų rengimo sistemą, vidaus reikalų profesinio mokymo įstaigų valdymo
-struktūrą, pareigybes ir biudžeto lėšų paskirstymą nustato vidaus reikalų
-ministras.
+struktūrą, pareigybes ir biudžeto lėšų paskirstymą nustato vidaus reikalų ministras.
 3. Pareigūnų
 rengimo užduotis ir reikalavimus vidaus reikalų centrinių įstaigų vadovų
 teikimu tvirtina vidaus reikalų ministras.
@@ -1454,8 +1456,8 @@ rinkimų, referendumo komisijose ir už darbą pagal sutartis su rinkimų arba
 referendumo komisijomis, už mokslinį ir pedagoginį darbą aukštosiose mokyklose
 ar valstybės tarnautojų kvalifikacijos kėlimo įstaigose, už neformalųjį
 suaugusiųjų švietimą, už teisės aktų projektų rengimą (jei ši funkcija
-nenurodyta pareigūno pareigybės aprašyme), kai jis Seimo nutarimu ar Seimo valdybos
-sprendimu, Seimo Pirmininko potvarkiu, Respublikos Prezidento dekretu,
+nenurodyta pareigūno pareigybės aprašyme), kai jis Seimo nutarimu ar Seimo
+valdybos sprendimu, Seimo Pirmininko potvarkiu, Respublikos Prezidento dekretu,
 Vyriausybės nutarimu ar Ministro Pirmininko potvarkiu paskiriamas rengti teisės
 aktų projektus, taip pat išskyrus autorinį atlyginimą už kūrinius, kurie yra
 intelektinės nuosavybės teisių objektai;
@@ -1479,9 +1481,9 @@ pareigūnai įstatymų nustatyta tvarka traukiami materialinėn atsakomybėn.
 26
 straipsnis. Tarnybinės nuobaudos ir jų skyrimas
 1. Už
-tarnybinius nusižengimus, atsižvelgiant į jų pobūdį, padarymo priežastis,
-nusižengusiojo kaltės laipsnį, asmenybę, sukeltus padarinius ir kitas
-aplinkybes, pareigūnui gali būti skiriama viena iš šių tarnybinių nuobaudų:
+tarnybinius nusižengimus, atsižvelgiant į jų pobūdį, padarymo priežastis, nusižengusiojo
+kaltės laipsnį, asmenybę, sukeltus padarinius ir kitas aplinkybes, pareigūnui
+gali būti skiriama viena iš šių tarnybinių nuobaudų:
 1) pastaba;
 2) papeikimas;
 3) griežtas
@@ -1497,8 +1499,8 @@ nuobauda – atleidimas iš vidaus tarnybos gali būti skiriama už:
 1) šio Statuto
 24 straipsnyje pareigūnui taikomų apribojimų pažeidimą;
 2) Viešųjų ir
-privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimų pažeidimą
-siekiant gauti neteisėtų pajamų ar privilegijų sau ar kitiems;
+privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimų
+pažeidimą siekiant gauti neteisėtų pajamų ar privilegijų sau ar kitiems;
 3) nebuvimą
 tarnybos vietoje vieną ar daugiau darbo dienų be pateisinamos priežasties;
 4) buvimą darbo
@@ -1508,9 +1510,9 @@ medžiagų;
 nusižengimą, jei prieš tai jam nors vieną kartą per paskutinius 12 mėnesių buvo
 taikyta tarnybinė nuobauda – griežtas papeikimas ar griežtesnė nuobauda.
 3. Tarnybinė
-nuobauda turi būti paskirta ne vėliau kaip per 30 dienų nuo tarnybinio nusižengimo
-išaiškėjimo dienos. Negalima skirti tarnybinės nuobaudos, jei nuo nusižengimo
-padarymo dienos praėjo vieni metai.
+nuobauda turi būti paskirta ne vėliau kaip per 30 dienų nuo tarnybinio
+nusižengimo išaiškėjimo dienos. Negalima skirti tarnybinės nuobaudos, jei nuo
+nusižengimo padarymo dienos praėjo vieni metai.
 
 [Dalies redakcija iki 2006-11-01]
 4. Į šio
@@ -1533,9 +1535,9 @@ patikrinimas.
 [Dalies redakcija iki 2006-11-01]
 7. Jei paaiškėja,
 kad tarnybinis nusižengimas turi nusikalstamos veikos ar administracinio teisės
-pažeidimo požymių, tarnybinių nuobaudų skyrimo procedūra sustabdoma ir tarnybinio
-patikrinimo medžiaga perduodama tirti kompetentingai institucijai. Jeigu
-atsisakoma pradėti ikiteisminį tyrimą, bylos dėl administracinio teisės
+pažeidimo požymių, tarnybinių nuobaudų skyrimo procedūra sustabdoma ir
+tarnybinio patikrinimo medžiaga perduodama tirti kompetentingai institucijai.
+Jeigu atsisakoma pradėti ikiteisminį tyrimą, bylos dėl administracinio teisės
 pažeidimo teiseną arba asmuo nėra patraukiamas baudžiamojon ar administracinėn
 atsakomybėn ir procesas yra pasibaigęs, tarnybinės nuobaudos skyrimo procedūra
 tęsiama ir tarnybinė nuobauda turi būti paskirta ne vėliau kaip per vieną
@@ -1548,15 +1550,14 @@ nuobaudos skyrimo procedūra nutraukiama.
 paaiškėja, kad tarnybinis nusižengimas turi nusikalstamos veikos ar
 administracinio teisės pažeidimo požymių, tarnybinių nuobaudų skyrimo procedūra
 sustabdoma ir tarnybinio patikrinimo medžiaga perduodama tirti kompetentingai
-institucijai. Jeigu atsisakoma pradėti ikiteisminį tyrimą, bylos dėl
-administracinio teisės pažeidimo teiseną arba asmuo nėra patraukiamas
-baudžiamojon ar administracinėn atsakomybėn ir procesas yra pasibaigęs,
-tarnybinės nuobaudos skyrimo procedūra tęsiama ir tarnybinė nuobauda turi būti
-paskirta ne vėliau kaip per vieną mėnesį nuo šių sąlygų atsiradimo, jei po
-kompetentingos institucijos sprendimo atlikti ikiteisminį tyrimą ar tirti
-administracinio teisės pažeidimo bylą priėmimo nepraėjo daugiau kaip vieni
-metai. Jei šis terminas praėjo, tarnybinės nuobaudos skyrimo procedūra
-nutraukiama.
+institucijai. Jeigu atsisakoma pradėti ikiteisminį tyrimą, bylos dėl administracinio
+teisės pažeidimo teiseną arba asmuo nėra patraukiamas baudžiamojon ar
+administracinėn atsakomybėn ir procesas yra pasibaigęs, tarnybinės nuobaudos
+skyrimo procedūra tęsiama ir tarnybinė nuobauda turi būti paskirta ne vėliau
+kaip per vieną mėnesį nuo šių sąlygų atsiradimo, jei po kompetentingos
+institucijos sprendimo atlikti ikiteisminį tyrimą ar tirti administracinio
+teisės pažeidimo bylą priėmimo nepraėjo daugiau kaip vieni metai. Jei šis
+terminas praėjo, tarnybinės nuobaudos skyrimo procedūra nutraukiama.
 
 8. Tarnybines
 nuobaudas pareigūnams skiria vadovai, turintys teisę skirti į pareigas.
@@ -1616,11 +1617,11 @@ patikėtus tarnybinius dokumentus, inventorių, kitas darbo priemones.
 5. Tarnybinio
 patikrinimo metu nustačius, kad pareigūnas nepadarė tarnybinio nusižengimo, kad
 nėra įstatymo nustatyta tvarka pripažintas kaltu dėl administracinio teisės
-pažeidimo ar nusikalstamos veikos padarymo, taip pat tais atvejais, kai
-nustatoma, kad pareigūnas padarė tarnybinį nusižengimą, tačiau tarnybinei
-nuobaudai paskirti yra pasibaigęs senaties terminas, jis toliau eina pareigas
-ir per 5 darbo dienas nuo tada, kai vėl pradėjo eiti pareigas, jam išmokamas
-darbo užmokestis už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat
+pažeidimo ar nusikalstamos veikos padarymo, taip pat tais atvejais, kai nustatoma,
+kad pareigūnas padarė tarnybinį nusižengimą, tačiau tarnybinei nuobaudai
+paskirti yra pasibaigęs senaties terminas, jis toliau eina pareigas ir per 5
+darbo dienas nuo tada, kai vėl pradėjo eiti pareigas, jam išmokamas darbo
+užmokestis už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat
 delspinigiai už šią sumą, apskaičiuoti Vyriausybės nustatyta tvarka.
 6. Laikotarpis,
 kurį pareigūnas buvo nušalintas nuo pareigų, į vidaus tarnybos stažą
@@ -1838,8 +1839,8 @@ Statuto 13 straipsnyje, apskaičiavimo pagal pareiginės algos bazinį dydį
 jaunesnysis policininkas – 0,1 bazinio dydžio;
 2) jaunesnysis
 puskarininkis, policininkas – 0,15 bazinio dydžio;
-3)
-puskarininkis, vyresnysis policininkas – 0,2 bazinio dydžio;
+3) puskarininkis,
+vyresnysis policininkas – 0,2 bazinio dydžio;
 4) vyresnysis
 puskarininkis, viršila – 0,3 bazinio dydžio;
 5) leitenantas,
@@ -1901,8 +1902,9 @@ iki 1990 m. kovo 11 d.):
 1) faktinį
 tarnybos vidaus reikalų, krašto apsaugos, valstybės saugumo, prokuratūros
 sistemose, Specialiųjų tyrimų tarnyboje, Kalėjimų departamente prie Teisingumo
-ministerijos, jam pavaldžiose įstaigose ir valstybės įmonėse bei Lietuvos muitinėje
-laiką nuo paskyrimo į pareigūno pareigas ar kario statuso įgijimo dienos;
+ministerijos, jam pavaldžiose įstaigose ir valstybės įmonėse bei Lietuvos
+muitinėje laiką nuo paskyrimo į pareigūno pareigas ar kario statuso įgijimo
+dienos;
 2) darbo
 įstaigose bei organizacijose laiką, jeigu pareigūnas buvo nusiųstas dirbti į
 jas būdamas įtrauktas į Vidaus reikalų ministerijos, Valstybės saugumo
@@ -1923,9 +1925,10 @@ pareigoms;
 
 [Punkto redakcija iki 2006-11-01]
 6) darbo laiką,
-išdirbtą profesionaliosios priešgaisrinės apsaugos padalinių vadovais, gaisrininkais,
-gaisrininkais vairuotojais Darbo sutarties įstatymo pagrindais, jeigu vėliau
-šie darbuotojai buvo paskirti statutiniais priešgaisrinės apsaugos pareigūnais;
+išdirbtą profesionaliosios priešgaisrinės apsaugos padalinių vadovais,
+gaisrininkais, gaisrininkais vairuotojais Darbo sutarties įstatymo pagrindais,
+jeigu vėliau šie darbuotojai buvo paskirti statutiniais priešgaisrinės apsaugos
+pareigūnais;
 [Punkto redakcija nuo 2006-11-01]
 6) darbo laiką,
 išdirbtą profesionaliosios priešgaisrinės apsaugos padalinių vadovais,
@@ -1941,35 +1944,34 @@ struktūriniuose padaliniuose nuo 1990 m. balandžio 25 d. iki 1991 m. rugpjūč
 sistemoje nuo 1990 m. kovo 26 d. iki 1991 m. rugpjūčio 23 d. ir Lietuvos Respublikos Aukščiausiosios Tarybos Apsaugos skyriuje nuo 1990 m. birželio 8 d. iki 1991 m. rugpjūčio 23 d. įskaitant kaip tris tarnybos dienas;
 8) pareigūnams,
 pradėjusiems tarnauti ar dirbti Lietuvos Respublikos krašto apsaugos sistemoje,
-ir asmenims, pradėjusiems tarnauti ar dirbti Lietuvos Respublikos Aukščiausiosios
-Tarybos Apsaugos skyriuje iki 1991 m. gruodžio 31 d., taip pat Valstybės
-saugumo departamente prie Lietuvos Respublikos Vyriausybės nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir Lietuvos Respublikos nacionalinio saugumo tarnyboje
-nuo 1991 m. gruodžio 2 d. iki 1991 m. gruodžio 31 d., – 80 procentų iki šio
-laiko turėto darbo stažo;
+ir asmenims, pradėjusiems tarnauti ar dirbti Lietuvos Respublikos
+Aukščiausiosios Tarybos Apsaugos skyriuje iki 1991 m. gruodžio 31 d., taip pat Valstybės saugumo departamente prie Lietuvos Respublikos Vyriausybės
+nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir Lietuvos Respublikos
+nacionalinio saugumo tarnyboje nuo 1991 m. gruodžio 2 d. iki 1991 m. gruodžio 31 d., – 80 procentų iki šio laiko turėto darbo stažo;
 
 [Punkto redakcija iki 2006-11-01]
 9) mokymosi
-vidaus reikalų profesinio mokymo įstaigose, aukštosiose, specialiosiose
-vidurinėse, aukštesniosiose Lietuvos Respublikos policijos (vidaus reikalų),
-saugumo bei karo mokyklose laiką. Mokymosi tokiose pat kitų valstybių mokyklose
-laikas gali būti įskaitytas į vidaus tarnybos stažą Vyriausybės nustatyta
-tvarka. Į vidaus tarnybos stažą taip pat įskaitoma pusė mokymosi kitose
-aukštosiose švietimo įstaigose laiko, jeigu jas baigę asmenys yra priimti į
-vidaus tarnybą per tris mėnesius, pailginant šį laikotarpį ligos, nėštumo ir
-gimdymo bei tėvystės atostogų, taip pat būtinosios tarnybos kariuomenėje ar
-dalyvavimo kariniuose mokymuose trukme;
+vidaus reikalų profesinio mokymo įstaigose, aukštosiose, specialiosiose vidurinėse,
+aukštesniosiose Lietuvos Respublikos policijos (vidaus reikalų), saugumo bei
+karo mokyklose laiką. Mokymosi tokiose pat kitų valstybių mokyklose laikas gali
+būti įskaitytas į vidaus tarnybos stažą Vyriausybės nustatyta tvarka. Į vidaus
+tarnybos stažą taip pat įskaitoma pusė mokymosi kitose aukštosiose švietimo
+įstaigose laiko, jeigu jas baigę asmenys yra priimti į vidaus tarnybą per tris
+mėnesius, pailginant šį laikotarpį ligos, nėštumo ir gimdymo bei tėvystės
+atostogų, taip pat būtinosios tarnybos kariuomenėje ar dalyvavimo kariniuose
+mokymuose trukme;
 [Punkto redakcija nuo 2006-11-01]
 9) mokymosi
 vidaus reikalų profesinio mokymo įstaigose, aukštosiose, specialiosiose
-vidurinėse, aukštesniosiose Lietuvos Respublikos policijos (vidaus reikalų),
-saugumo bei karo mokyklose laiką. Mokymosi tokiose pat kitų valstybių mokyklose
-laikas gali būti įskaitytas į vidaus tarnybos stažą Vyriausybės nustatyta
-tvarka. Į vidaus tarnybos stažą taip pat įskaitoma pusė mokymosi kitose
-aukštosiose švietimo įstaigose laiko, jeigu jas baigę asmenys yra priimti į
-vidaus tarnybą per tris mėnesius, pailginant šį laikotarpį ligos, nėštumo ir
-gimdymo bei tėvystės atostogų, taip pat būtinosios tarnybos kariuomenėje ar
-dalyvavimo kariniuose mokymuose, ar vidaus reikalų profesinio mokymo įstaigos
-įvadinio mokymo kursų trukme;
+vidurinėse, aukštesniosiose Lietuvos Respublikos policijos (vidaus reikalų), saugumo
+bei karo mokyklose laiką. Mokymosi tokiose pat kitų valstybių mokyklose laikas
+gali būti įskaitytas į vidaus tarnybos stažą Vyriausybės nustatyta tvarka. Į
+vidaus tarnybos stažą taip pat įskaitoma pusė mokymosi kitose aukštosiose
+švietimo įstaigose laiko, jeigu jas baigę asmenys yra priimti į vidaus tarnybą
+per tris mėnesius, pailginant šį laikotarpį ligos, nėštumo ir gimdymo bei
+tėvystės atostogų, taip pat būtinosios tarnybos kariuomenėje ar dalyvavimo
+kariniuose mokymuose, ar vidaus reikalų profesinio mokymo įstaigos įvadinio
+mokymo kursų trukme;
 
 [Punkto redakcija iki 2006-11-01]
 10) pareigūno
@@ -2058,13 +2060,13 @@ steigėja yra Vidaus reikalų ministerija), o ten, kur jų nėra – kitos Lietu
 nacionalinės sveikatos sistemos asmens sveikatos priežiūros įstaigos pagal
 pareigūno gyvenamąją vietą.
 3. Tretinio
-lygio sveikatos priežiūrą atlieka Lietuvos nacionalinės sveikatos sistemos tretinio
-lygio asmens sveikatos priežiūros įstaigos.
+lygio sveikatos priežiūrą atlieka Lietuvos nacionalinės sveikatos sistemos
+tretinio lygio asmens sveikatos priežiūros įstaigos.
 4. Sveikatos
 priežiūros įstaigos, kurių steigėja yra Vidaus reikalų ministerija, atlieka
-privalomus pareigūnų sveikatos periodinius profilaktinius patikrinimus. Šių
-patikrinimų atlikimo tvarką nustato vidaus reikalų ministras, suderinęs su
-sveikatos apsaugos ministru.
+privalomus pareigūnų sveikatos periodinius profilaktinius patikrinimus. Šių patikrinimų
+atlikimo tvarką nustato vidaus reikalų ministras, suderinęs su sveikatos
+apsaugos ministru.
 5. Pareigūnų
 profilaktiniai patikrinimai, skiepijimai bei sveikatinimo paslaugos
 finansuojami teisės aktų nustatyta tvarka.
@@ -2107,8 +2109,7 @@ turi teisę ir buvę pareigūnai – pareigūnų ir karių valstybinių pensijų
 gavėjai.“
 Straipsnio
 pakeitimai:
-[Nr. X-756](../../pakeitimai/2006/X-756.md), 2006-07-11,
-Žin., 2006, Nr. 82-3255 (2006-07-27)
+[Nr. X-756](../../pakeitimai/2006/X-756.md), 2006-07-11, Žin., 2006, Nr. 82-3255 (2006-07-27)
 
 [Straipsnio
 redakcija iki 2006-11-01]
@@ -2129,8 +2130,8 @@ pareigūnas ar kursantas laidojamas valstybės lėšomis arba jo artimiesiems
 išmokama 40 MGL dydžio piniginė kompensacija laidotuvių išlaidoms padengti. Pareigūno ar kursanto, kuris žuvo užsienyje
 atlikdamas tarnybines pareigas ar profesinio mokymo metu, palaikų pervežimo į
 Lietuvą išlaidas teisės aktų nustatyta tvarka apmoka valstybė. Valstybės
-apmokamų laidojimo išlaidų aprašą nustato Vyriausybė ar jos įgaliota
-institucija.
+apmokamų laidojimo išlaidų aprašą nustato Vyriausybė ar jos įgaliota institucija.
+
 3. Pareigūnui,
 kuris buvo sužalotas arba susirgo sunkia liga eidamas tarnybines pareigas arba
 dėl tarnybos, išmokama nuo vienų iki penkerių metų (nuo 12 iki 60 mėnesių) jo
@@ -2168,18 +2169,18 @@ svaigiųjų medžiagų, o kursanto žuvimo arba susižalojimo priežastis buvo
 nesusijusi su jo profesiniu ar įvadiniu mokymu;
 3) pareigūnas ar
 kursantas nusižudė, kėsinosi nusižudyti ar tyčia susižalojo;
-4) pareigūnas ar kursantas žuvo ar susižalojo autoavarijos metu, jei vairavo
-transporto priemonę neturėdamas teisės jos vairuoti arba perdavė ją vairuoti
-asmeniui, apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar kitų
-svaigiųjų medžiagų arba neturinčiam teisės jos vairuoti;
+4) pareigūnas ar kursantas žuvo ar susižalojo autoavarijos metu, jei
+vairavo transporto priemonę neturėdamas teisės jos vairuoti arba perdavė ją
+vairuoti asmeniui, apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar
+kitų svaigiųjų medžiagų arba neturinčiam teisės jos vairuoti;
 5) pareigūno ar
 kursanto sveikata sutriko ar jis mirė dėl ligos ir tai nesusiję su tarnybinių
 pareigų atlikimu arba profesiniu ar įvadiniu mokymu;
 6) pareigūno ar
 kursanto mirties arba susižalojimo priežastis buvo sąmoningas, su tarnybiniu
 būtinumu nesusijęs saugumo taisyklių pažeidimas.
-7. Jeigu pareigūnas
-ar kursantas mirė ar susižalojo dėl savo paties didelio neatsargumo,
+7. Jeigu
+pareigūnas ar kursantas mirė ar susižalojo dėl savo paties didelio neatsargumo,
 atsižvelgiant į jo kaltės dydį kompensacija gali būti sumažinama arba nemokama.
 Ginčai dėl atsisakymo mokėti kompensaciją nagrinėjami teisės aktų nustatyta
 tvarka.
@@ -2231,9 +2232,9 @@ vidutinio darbo užmokesčio dydžio;
 2) netekusiems
 60–70 procentų darbingumo dėl sužalojimo ar susižalojimo – 48 mėnesių vidutinio
 darbo užmokesčio dydžio;
-3) netekusiems
-45–55 procentų darbingumo dėl sužalojimo ar susižalojimo – 36 mėnesių vidutinio
-darbo užmokesčio dydžio;
+3) netekusiems 45–55
+procentų darbingumo dėl sužalojimo ar susižalojimo – 36 mėnesių vidutinio darbo
+užmokesčio dydžio;
 4) netekusiems iki 40 procentų darbingumo dėl sužalojimo ar
 susižalojimo ir dėl to pripažintiems netinkamais vidaus tarnybai – 30 mėnesių
 vidutinio darbo užmokesčio dydžio;
@@ -2255,8 +2256,8 @@ tarnybinių pareigų atlikimu ar pareigūno statusu, o kursanto – su profesini
 įvadinis mokymas susijęs su padidėjusiu pavojumi ar padidėjusia rizika
 pareigūno ar kursanto gyvybei ar sveikatai, nustatoma vidaus reikalų ministro
 nustatyta tvarka.
-6. Šiame
-straipsnyje nustatytos kompensacijos nemokamos, jeigu:
+6. Šiame straipsnyje
+nustatytos kompensacijos nemokamos, jeigu:
 1) darydamas
 tyčinį nusikaltimą ar tyčinį baudžiamąjį nusižengimą, pareigūnas ar kursantas
 žuvo, susižalojo, buvo sužalotas ar jo sveikata buvo sutrikdyta;
@@ -2298,23 +2299,24 @@ atostogų pažymėjimas. Jų išdavimo tvarką nustato Vyriausybė ar jos įgali
 institucijos. Apie nedarbingumo pažymėjimo išdavimą pareigūnas turi raštu ar
 žodžiu pranešti savo tiesioginiam vadovui.
 2. Pareigūnų
-laikinojo nedarbingumo dėl ligos, nelaimingo atsitikimo ar slaugos trukmę, pareigūnių
-nėštumo ir gimdymo atostogų trukmę, tėvystės atostogų trukmę, apmokėjimo
-sąlygas (išskyrus išimtis, nustatytas šio straipsnio 3 dalyje), taip pat
-laikinojo nedarbingumo pažymėjimo išdavimo tvarką reglamentuoja valstybinio
+laikinojo nedarbingumo dėl ligos, nelaimingo atsitikimo ar slaugos trukmę,
+pareigūnių nėštumo ir gimdymo atostogų trukmę, tėvystės atostogų trukmę,
+apmokėjimo sąlygas (išskyrus išimtis, nustatytas šio straipsnio 3 dalyje), taip
+pat laikinojo nedarbingumo pažymėjimo išdavimo tvarką reglamentuoja valstybinio
 socialinio draudimo santykius reglamentuojantys teisės aktai.
 3. Laikinojo
 nedarbingumo bei nėštumo ir gimdymo atostogų laikotarpiu pareigūnams mokamas
 vidutinis jų darbo užmokestis, o vaiko priežiūros, kol jam sueis vieni metai,
 atostogų laikotarpiu – 70 procentų (nuo 2007 m. sausio 1 d. – 85 procentai) vidutinio jų darbo užmokesčio. Nuo 2007 m. liepos 1 d. šios išmokos dydis nuo
 nėštumo ir gimdymo atostogų pabaigos, kol vaikui sueis 6 mėnesiai, yra 100
-procentų, o likusį laiką – 85 procentai vidutinio jų darbo užmokesčio. Jeigu pareigūnui
-gimsta du ir daugiau vaikų, vaiko priežiūros, kol jam sueis vieni metai,
-atostogų laikotarpiu šios išmokos dydis yra 100 procentų vidutinio jų darbo
-užmokesčio.
+procentų, o likusį laiką – 85 procentai vidutinio jų darbo užmokesčio. Jeigu
+pareigūnui gimsta du ir daugiau vaikų, vaiko priežiūros, kol jam sueis vieni
+metai, atostogų laikotarpiu šios išmokos dydis yra 100 procentų vidutinio jų
+darbo užmokesčio.
 4. Tėvystės
-atostogų laikotarpiu pareigūnams mokamas Vyriausybės nustatyta tvarka apskaičiuotas
-vidutinis jų darbo užmokestis, jeigu jie gyvena santuokoje su kūdikio motina.
+atostogų laikotarpiu pareigūnams mokamas Vyriausybės nustatyta tvarka
+apskaičiuotas vidutinis jų darbo užmokestis, jeigu jie gyvena santuokoje su
+kūdikio motina.
 
 [Dalies redakcija iki 2006-11-01]
 5. Pareigūnų,
@@ -2423,8 +2425,8 @@ straipsnis. Vidaus reikalų įstaigos vadovai ir profesinės sąjungos
 1. Profesinės
 sąjungos veiklai vidaus reikalų įstaigoje sudaromos sąlygos, nustatytos jos
 susitarime su vidaus reikalų įstaigos vadovu.
-2. Profesinės sąjungos
-neturi teisės paveikti vidaus reikalų įstaigos funkcijų įgyvendinimo.
+2. Profesinės
+sąjungos neturi teisės paveikti vidaus reikalų įstaigos funkcijų įgyvendinimo.
 3. Pareigūnui,
 išrinktam į renkamuosius vidaus reikalų įstaigos profesinės sąjungos organus ir
 tarnaujančiam vidaus tarnyboje, skiriant tarnybines nuobaudas (išskyrus
@@ -2494,9 +2496,9 @@ aprūpinami pagal tos gyvenamosios vietovės sąlygas įrengtu, techninius ir
 higienos reikalavimus atitinkančiu ir suremontuotu tarnybiniu butu (viengungis
 arba pareigūnas, kurio šeima negali persikelti į pareigūno tarnybos vietą –
 atskira tarnybine gyvenamąja patalpa). Už suteiktą tarnybinį butą (gyvenamąsias
-patalpas) pareigūnas moka Vyriausybės nustatyta tvarka apskaičiuotą
-gyvenamosios patalpos nuomos mokestį ir mokesčius už energijos, ryšių bei visas
-komunalines paslaugas pagal toje vietovėje galiojančius tarifus.
+patalpas) pareigūnas moka Vyriausybės nustatyta tvarka apskaičiuotą gyvenamosios
+patalpos nuomos mokestį ir mokesčius už energijos, ryšių bei visas komunalines
+paslaugas pagal toje vietovėje galiojančius tarifus.
 2. Pareigūnas,
 perėjęs tarnauti į kitą vidaus reikalų įstaigą, dėl šios priežasties
 negali būti iškeldinamas iš anksčiau suteikto tarnybinio buto.
@@ -2506,22 +2508,23 @@ kol turi pareigūno statusą. Atleistas iš vidaus tarnybos pareigūnas privalo 
 (tarnybinę gyvenamąją patalpą) atlaisvinti ne vėliau kaip per 30 dienų nuo
 atleidimo iš vidaus tarnybos dienos. Vyriausybės nustatytais atvejais,
 sąlygomis ir tvarka šį terminą vidaus reikalų ministras gali pratęsti. Atsisakęs atlaisvinti tarnybinį butą pareigūnas kartu su
-tame bute gyvenančiais asmenimis teisės aktų nustatyta tvarka iš jo iškeldinamas.
+tame bute gyvenančiais asmenimis teisės aktų nustatyta tvarka iš jo
+iškeldinamas.
 
 [Dalies redakcija iki 2006-11-01]
 4. Pareigūnui,
 kuris neaprūpintas tarnybiniu butu šio straipsnio 1 dalyje nustatyta tvarka
-(viengungis – atskira tarnybine gyvenamąja patalpa), gyvenamosios patalpos
-tarnybos vietoje išlaikymo išlaidoms kompensuoti iš Vidaus reikalų ministerijai
-ar vidaus reikalų centrinei įstaigai skirtų lėšų mokami Vyriausybės nustatyto
+(viengungis – atskira tarnybine gyvenamąja patalpa), gyvenamosios patalpos tarnybos
+vietoje išlaikymo išlaidoms kompensuoti iš Vidaus reikalų ministerijai ar
+vidaus reikalų centrinei įstaigai skirtų lėšų mokami Vyriausybės nustatyto
 dydžio butpinigiai.
 [Dalies redakcija nuo 2006-11-01]
 4. Pareigūnui,
 kuris neaprūpintas tarnybiniu butu šio straipsnio 1 dalyje nustatyta tvarka
 (viengungis – atskira tarnybine gyvenamąja patalpa), gyvenamosios patalpos
 tarnybos vietovėje išlaikymo išlaidoms kompensuoti iš Vidaus reikalų
-ministerijai ar vidaus reikalų centrinei įstaigai skirtų lėšų mokami
-Vyriausybės nustatyto dydžio butpinigiai.
+ministerijai ar vidaus reikalų centrinei įstaigai skirtų lėšų mokami Vyriausybės
+nustatyto dydžio butpinigiai.
 Straipsnio
 pakeitimai:
 [Nr. X-804](../../pakeitimai/2006/X-804--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2006-07-19, Žin., 2006, Nr. 87-3412 (2006-08-08)
@@ -2541,9 +2544,9 @@ centrinių įstaigų vadovai.
 48 straipsnis. Pareigūnų, vykdančių specialias
 tarnybines užduotis ar dirbančių lauko sąlygomis, aprūpinimas maistu
 Pareigūnai specialių
-tarnybinių užduočių, susijusių su apribojimu palikti užduoties vietą, vykdymo
-laikotarpiu, taip pat atliekantys tarnybą lauko sąlygomis aprūpinami maistu
-pagal Vyriausybės ar jos įgaliotos institucijos nustatytas fiziologines mitybos
+tarnybinių užduočių, susijusių su apribojimu palikti užduoties vietą, vykdymo laikotarpiu,
+taip pat atliekantys tarnybą lauko sąlygomis aprūpinami maistu pagal
+Vyriausybės ar jos įgaliotos institucijos nustatytas fiziologines mitybos
 normas arba jiems mokama Vyriausybės nustatyto dydžio maitinimosi išlaidų
 piniginė kompensacija. Aprūpinimo maistu tvarką ir maitinimosi išlaidų
 piniginės kompensacijos mokėjimo tvarką nustato vidaus reikalų centrinių
@@ -2584,8 +2587,8 @@ Nelaimingų atsitikimų tarnyboje, nelaimingų atsitikimų, susijusių su tarnyb
 nelaimingų atsitikimų vykstant į tarnybą ar grįžtant iš jos, taip pat
 nelaimingų atsitikimų profesinio ar įvadinio mokymo metu tyrimo ir apskaitos
 tvarką nustato vidaus reikalų ministras.
-4. Draudimo
-išmokos nemokamos šio Statuto 40 straipsnio 6 dalyje nustatytais atvejais.
+4. Draudimo išmokos
+nemokamos šio Statuto 40 straipsnio 6 dalyje nustatytais atvejais.
 5. Pareigūnai
 Valstybinių socialinio draudimo pensijų įstatymo nustatyta tvarka privalomai
 draudžiami valstybinių socialinio draudimo pensijų draudimu.
@@ -2626,9 +2629,9 @@ atlyginama Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 Pareigūnui, kurio materialinė padėtis sunki dėl jo paties ar jo šeimos narių
 ligos, šeimos narių mirties, stichinės nelaimės ar turto netekimo, jeigu yra
 pareigūno raštiškas prašymas ir pateikti atitinkami tai patvirtinantys
-dokumentai, gali būti suteikiama iki 5 minimaliųjų mėnesinių algų dydžio
-pašalpa. Pašalpą skiria vidaus reikalų
-įstaigos vadovas iš vidaus
+dokumentai, gali būti suteikiama iki 5 minimaliųjų mėnesinių algų dydžio pašalpa.
+Pašalpą skiria vidaus reikalų įstaigos
+vadovas iš vidaus
 reikalų įstaigai darbo užmokesčiui skirtų lėšų. Vidaus reikalų įstaigos vadovui
 pašalpa skiriama iš jo vadovaujamos vidaus reikalų įstaigos darbo užmokesčiui
 skirtų lėšų.
@@ -2648,8 +2651,8 @@ institucijos nustatyta tvarka.
 Pareigūnui, kuris pagal tarnybos pobūdį važinėja keleiviniu ar asmeniniu
 transportu tarnybiniais tikslais, taip pat vyksta į tarnybos vietą ir iš jos,
 kompensuojamos važiavimo išlaidos, išskyrus išlaidas taksi. Važiavimo išlaidų
-kompensavimo tvarką ir maksimalų važiavimo išlaidų kompensacijos dydį nustato Vyriausybė
-ar jos įgaliota institucija.
+kompensavimo tvarką ir maksimalų važiavimo išlaidų kompensacijos dydį nustato
+Vyriausybė ar jos įgaliota institucija.
 
 5.
 Šiame Statute nustatytos socialinės garantijos pareigūnams teikiamos
@@ -2691,14 +2694,15 @@ priesaikos;
 poelgiu pažemino pareigūno vardą;
 8) jei
 įsiteisėjo teismo nuosprendis, kuriuo pareigūnas nuteisiamas už tyčinį
-nusikaltimą ar baudžiamąjį nusižengimą arba jam atimama teisė dirbti teisėsaugos
-institucijose, arba dėl kurio vykdymo jis negali atlikti savo pareigų;
+nusikaltimą ar baudžiamąjį nusižengimą arba jam atimama teisė dirbti
+teisėsaugos institucijose, arba dėl kurio vykdymo jis negali atlikti savo
+pareigų;
 9) jei paaiškėjo
 šio Statuto 11 straipsnyje nurodytos aplinkybės, kurios pareigūno priėmimo į
 vidaus tarnybą metu nebuvo žinomos;
-10) jei
-įsiteisėja teismo sprendimas, kuriuo pripažįstamas neteisėtu sprendimas dėl
-pareigūno priėmimo į vidaus tarnybą;
+10) jei įsiteisėja
+teismo sprendimas, kuriuo pripažįstamas neteisėtu sprendimas dėl pareigūno
+priėmimo į vidaus tarnybą;
 11)
 jei panaikinama pareigybė dėl vidaus reikalų įstaigos ar jos struktūrinio
 padalinio likvidavimo, reorganizavimo ar dėl tarnybos organizavimo pakeitimų ir
@@ -2713,9 +2717,9 @@ jei paskirta tarnybinė nuobauda – atleidimas iš vidaus tarnybos;
 15) jei dėl
 laikinojo nedarbingumo neatvyko į tarnybą daugiau kaip 120 kalendorinių dienų
 iš eilės arba daugiau kaip 140 kalendorinių dienų per paskutinius 12 mėnesių,
-jeigu įstatymų nenustatyta, kad tam tikros ligos atveju pareigos paliekamos ilgesnį
-laiką, jei susirgimas nesusijęs su sužeidimu, suluošinimu ar kitu sveikatos
-sutrikimu vykdant tarnybos pareigas;
+jeigu įstatymų nenustatyta, kad tam tikros ligos atveju pareigos paliekamos
+ilgesnį laiką, jei susirgimas nesusijęs su sužeidimu, suluošinimu ar kitu
+sveikatos sutrikimu vykdant tarnybos pareigas;
 16) jeigu jis
 nesutinka eiti jam pasiūlytų pareigų, kai į jo einamas pareigas teismo
 sprendimu grąžinamas anksčiau šias pareigas ėjęs pareigūnas;
@@ -2820,9 +2824,9 @@ pakeitimai:
 
 58
 straipsnis. Atsiskaitymas su atleidžiamu iš vidaus tarnybos pareigūnu
-1. Su
-atleidžiamu iš vidaus tarnybos pareigūnu turi būti visiškai atsiskaityta jo
-atleidimo dieną.
+1. Su atleidžiamu
+iš vidaus tarnybos pareigūnu turi būti visiškai atsiskaityta jo atleidimo
+dieną.
 2. Atleidžiamas
 iš vidaus tarnybos pareigūnas ne vėliau kaip jo atleidimo dieną privalo
 atiduoti pareigūno tarnybinį pažymėjimą, specialų ženklą, tarnybinį šaunamąjį
@@ -2859,9 +2863,9 @@ apskaitai, pareigybių komplektavimui ir poreikio nustatymui.
 reikalų pareigūnų registras steigiamas ir tvarkomas Lietuvos Respublikos
 valstybės registrų, Asmens duomenų teisinės apsaugos įstatymų, kitų teisės aktų
 nustatyta tvarka. Vidaus reikalų pareigūnų registro paskirtį, jo objektus,
-registro tvarkymo įstaigas, jų teises ir pareigas, registro tvarkymą, reorganizavimą
-ir likvidavimą reglamentuoja Vidaus reikalų pareigūnų registro nuostatai. Šiuos
-nuostatus vidaus reikalų ministro teikimu tvirtina Vyriausybė.
+registro tvarkymo įstaigas, jų teises ir pareigas, registro tvarkymą,
+reorganizavimą ir likvidavimą reglamentuoja Vidaus reikalų pareigūnų registro
+nuostatai. Šiuos nuostatus vidaus reikalų ministro teikimu tvirtina Vyriausybė.
 ________________
 
 Pakeitimai:
@@ -2953,10 +2957,10 @@ TARNYBOS STATUTO 37 IR 41 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šis
 įstatymas įsigalioja nuo 2006 m. liepos 1 d.
 Įsigaliojus
-šiam įstatymui, vidaus tarnybos sistemos pareigūnams, esantiems vaiko
-priežiūros, kol jam sueis vieni metai, atostogų, apskaičiuotos sumos
-perskaičiuojamos vadovaujantis šio įstatymo nuostatomis ir mokamos nuo šio
-įstatymo nuostatų įsigaliojimo dienos.
+šiam įstatymui, vidaus tarnybos sistemos pareigūnams, esantiems vaiko priežiūros,
+kol jam sueis vieni metai, atostogų, apskaičiuotos sumos perskaičiuojamos
+vadovaujantis šio įstatymo nuostatomis ir mokamos nuo šio įstatymo nuostatų
+įsigaliojimo dienos.
 
 10.
 Lietuvos
@@ -2989,10 +2993,18 @@ TARNYBOS STATUTO IR LIETUVOS RESPUBLIKOS VIDAUS TARNYBOS STATUTO PATVIRTINIMO
 Įstatymas
 įsigalioja 2006-11-01.
 
+13.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-814](../../pakeitimai/2006/X-814--vidaus-tarnybos-statuto-patvirtinimo-istatymas-ix-1538.md), 2006-09-19,
+Žin., 2006, Nr. 102-3936 (2006-09-26)
+NACIONALINIO
+SAUGUMO PAGRINDŲ ĮSTATYMO IR VIDAUS TARNYBOS STATUTO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo:
-Aušra Bodin (2006-08-10)
+Aušra Bodin (2006-10-04)
 
 ausra.bodin@lrs.lt
