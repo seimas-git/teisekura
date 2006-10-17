@@ -236,7 +236,9 @@ LIETUVOS VALSTYBĖS ISTORINĖ VĖLIAVA
 
 5) liepos 15 d. – Žalgirio mūšio dieną – prie Lietuvos Respublikos krašto apsaugos ministerijos;
 
-6) spalio 25 d. – Konstitucijos dieną – prie Lietuvos Respublikos Seimo rūmų, Respublikos Prezidento rezidencijos ir Lietuvos Respublikos Vyriausybės.
+6) spalio 25 d. – Konstitucijos dieną – prie Lietuvos Respublikos Seimo rūmų, Respublikos Prezidento rezidencijos, Lietuvos Respublikos Vyriausybės ir Lietuvos Respublikos Konstitucinio Teismo.
+Straipsnio punkto pakeitimai:
+[Nr. X-859](../../pakeitimai/2006/X-859.md), 2006-10-17, Žin., 2006, Nr. 113-4299 (2006-10-24), i. k. 1061010ISTA000X-859
 
 Straipsnio dalies pakeitimai:
 [Nr. X-197](../../pakeitimai/2005/X-197.md), 2005-05-12, Žin., 2005, Nr. 67-2404 (2005-05-28), i. k. 1051010ISTA000X-197
@@ -411,3 +413,8 @@ Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 10 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-604](../../pakeitimai/2006/X-604.md), 2006-05-11, Žin., 2006, Nr. 60-2119 (2006-05-27), i. k. 1061010ISTA000X-604
 Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 5 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-859](../../pakeitimai/2006/X-859.md), 2006-10-17, Žin., 2006, Nr. 113-4299 (2006-10-24), i. k. 1061010ISTA000X-859
+Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 10 straipsnio pakeitimo įstatymas
