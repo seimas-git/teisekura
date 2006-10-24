@@ -103,7 +103,9 @@ Straipsnio pakeitimai:
 
 7) bankrutavusios įmonės nekilnojamasis turtas;
 
-8) religinių bendruomenių, bendrijų ir centrų nekilnojamasis turtas (ar jo dalis), naudojamas tik nekomercinei veiklai arba kulto apeigų reikmenų gamybai;
+8) tradicinių religinių bendruomenių, bendrijų ir centrų nekilnojamasis turtas, o kitų religinių bendruomenių, bendrijų ir centrų nekilnojamasis turtas (ar jo dalis), naudojamas tik nekomercinei veiklai arba kulto apeigų reikmenų gamybai;
+Straipsnio punkto pakeitimai:
+[Nr. X-878](../../pakeitimai/2006/X-878.md), 2006-10-24, Žin., 2006, Nr. 119-4549 (2006-11-07), i. k. 1061010ISTA000X-878
 
 9) nekilnojamasis turtas (ar jo dalis), naudojamas laidojimo paslaugoms arba esantis kapinių teritorijoje;
 
@@ -297,3 +299,8 @@ Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 10 ir 12 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-618](../../pakeitimai/2006/X-618.md), 2006-05-25, Žin., 2006, Nr. 65-2384 (2006-06-10), i. k. 1061010ISTA000X-618
 Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 6, 8, 15 straipsnių pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-878](../../pakeitimai/2006/X-878.md), 2006-10-24, Žin., 2006, Nr. 119-4549 (2006-11-07), i. k. 1061010ISTA000X-878
+Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio pakeitimo įstatymas
