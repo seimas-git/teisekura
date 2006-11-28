@@ -397,7 +397,9 @@ Straipsnio naikinimas:
 
 1) dalyvauja sudarant bei vykdant atominės elektrinės ir kitų branduolinės energetikos objektų antiteroristinės bei antiintervencinės apsaugos tarpžinybinės sąveikos planus;
 
-2) užtikrina branduolinių ir radioaktyviųjų medžiagų krovinių transportavimo per šalies teritoriją apsaugą.
+2) teisės aktų nustatyta tvarka dalyvauja užtikrinant atominės elektrinės fizinę saugą.
+Straipsnio punkto pakeitimai:
+[Nr. X-928](../../pakeitimai/2006/X-928.md), 2006-11-28, Žin., 2006, Nr. 137-5202 (2006-12-16), i. k. 1061010ISTA000X-928
 
 2. Neteko galios nuo 2004-04-01
 Straipsnio dalies naikinimas:
@@ -413,7 +415,9 @@ Vidaus reikalų ministerija:
 
 3) nedelsiant likviduoja gaisrų židinius, kilusius branduolinės energetikos objektuose, dalyvauja likviduojant branduolinę avariją ir jos padarinius, organizuoja radiacinę užterštos teritorijos žvalgybą;
 
-4) vykdo ir užtikrina atominės elektrinės fizinę saugą;
+4) vykdo ir užtikrina atominės elektrinės ir gabenamų per šalies teritoriją branduolinių medžiagų krovinių fizinę apsaugą.
+Straipsnio punkto pakeitimai:
+[Nr. X-928](../../pakeitimai/2006/X-928.md), 2006-11-28, Žin., 2006, Nr. 137-5202 (2006-12-16), i. k. 1061010ISTA000X-928
 
 5) sudaro, koordinuoja ir vykdo atominės elektrinės ir kitų branduolinės energetikos objektų antiteroristinės bei antiintervencinės tarpžinybinės sąveikos planus;
 
@@ -421,7 +425,9 @@ Vidaus reikalų ministerija:
 
 7) tiria branduolinių, radioaktyviųjų medžiagų, kitų dvigubos paskirties prekių grobimo bei neteisėto disponavimo atvejus;
 
-8) teikia paramą užtikrinant branduolinių ar radioaktyviųjų medžiagų krovinių transportavimo per šalies teritoriją apsaugą.
+8) Neteko galios nuo 2007-01-01
+Straipsnio punkto naikinimas:
+[Nr. X-928](../../pakeitimai/2006/X-928.md), 2006-11-28, Žin. 2006, Nr. 137-5202 (2006-12-16), i. k. 1061010ISTA000X-928
 
 2. Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos:
 
@@ -846,7 +852,9 @@ Straipsnio pakeitimai:
 
 3. Branduolinių medžiagų kategorijas bei branduolinės energetikos objektų ir branduolinių medžiagų fizinės saugos bendruosius reikalavimus nustato ir jų įgyvendinimą kontroliuoja VATESI.
 
-4. Branduolinės energetikos objektų projektinę grėsmę nustato ir ne rečiau kaip kartą per metus peržiūri Lietuvos Respublikos valstybės saugumo departamentas, dalyvaujant Krašto apsaugos ministerijai, Vidaus reikalų ministerijai, VATESI ir branduolinės energetikos objektą eksploatuojančiai organizacijai.
+4. Branduolinės energetikos objektų projektinę grėsmę ir projektinę grėsmę branduolinių medžiagų gabenimui nustato ir ne rečiau kaip kartą per metus persvarsto Lietuvos Respublikos valstybės saugumo departamentas, dalyvaujant Krašto apsaugos ministerijai, Vidaus reikalų ministerijai, VATESI ir branduolinės energetikos objektą eksploatuojančiai organizacijai.
+Straipsnio dalies pakeitimai:
+[Nr. X-928](../../pakeitimai/2006/X-928.md), 2006-11-28, Žin., 2006, Nr. 137-5202 (2006-12-16), i. k. 1061010ISTA000X-928
 
 Straipsnio pakeitimai:
 [Nr. IX-596](../../pakeitimai/2001/IX-596.md), 2001-11-13, Žin., 2001, Nr. 99-3528 (2001-11-28), i. k. 1011010ISTA00IX-596
@@ -1123,3 +1131,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo 26 ir 35 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2505](../../pakeitimai/2004/IX-2505.md), 2004-10-26, Žin., 2004, Nr. 163-5943 (2004-11-09); Žin., 2004, Nr. 164-0 (2004-11-11), i. k. 1041010ISTA0IX-2505
 Lietuvos Respublikos branduolinės energijos įstatymo 21 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-928](../../pakeitimai/2006/X-928.md), 2006-11-28, Žin., 2006, Nr. 137-5202 (2006-12-16), i. k. 1061010ISTA000X-928
+Lietuvos Respublikos branduolinės energijos įstatymo 20, 21 ir 50 straipsnių pakeitimo įstatymas
