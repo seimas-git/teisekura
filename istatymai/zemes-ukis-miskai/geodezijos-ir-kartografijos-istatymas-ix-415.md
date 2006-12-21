@@ -110,6 +110,10 @@ Geodezinė ir kartografinė veikla apima:
 
 6) geografinių informacinių sistemų duomenų bazių kūrimą ir palaikymą;
 
+7) nekilnojamųjų daiktų kadastro duomenų nustatymą.
+Papildyta straipsnio punktu:
+[Nr. X-1008](../../pakeitimai/2006/X-1008.md), 2006-12-21, Žin., 2007, Nr. 4-160 (2007-01-11), i. k. 1061010ISTA00X-1008
+
 4 straipsnis. Teisės aktai, reglamentuojantys geodezinę ir kartografinę veiklą
 
 Geodezinę ir kartografinę veiklą reglamentuoja šis įstatymas, Apskrities valdymo, Vietos savivaldos, Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų, Valstybės sienos ir jos apsaugos, Archyvų, Metrologijos, Statybos, Teritorijų planavimo, Valstybės registrų, Žemės, Valstybės ir tarnybos paslapčių, Autorių teisių ir gretutinių teisių, Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo, Nekilnojamojo turto kadastro, kiti įstatymai, Lietuvos Respublikos tarptautinės sutartys, Vyriausybės nutarimai ir kiti teisės aktai.
@@ -133,7 +137,10 @@ Geodezinės ir kartografinės veiklos objektai yra šie:
 
 6 straipsnis. Geodezinės ir kartografinės veiklos subjektai
 
-Geodezinės ir kartografinės veiklos subjektai yra Vyriausybės įgaliota institucija (toliau – įgaliota institucija), ministerijos, apskričių viršininkai, kitos valstybės įstaigos, savivaldybių vykdomosios institucijos, valstybės įmonės, įstaigos, kiti juridiniai ir fiziniai asmenys bei įmonės, neturinčios juridinio asmens teisių, kurių veikla susijusi su kartografavimu, geodeziniais matavimais, šių duomenų kaupimu, apskaita ar jų panaudojimu šio įstatymo ir kitų teisės aktų numatytais atvejais.
+Geodezinės ir kartografinės veiklos subjektai yra Vyriausybės įgaliota institucija (toliau – įgaliota institucija), ministerijos, apskričių viršininkai, kitos valstybės įstaigos, savivaldybių vykdomosios institucijos, valstybės įmonės, matininkai, matininkai ekspertai, kiti juridiniai ir fiziniai asmenys bei Europos ekonominės erdvės susitarimą pasirašiusiose valstybėse įsisteigusios įmonės, kurių veikla susijusi su kartografavimu, geodeziniais matavimais, nekilnojamųjų daiktų kadastro duomenų nustatymu Lietuvos Respublikoje, šių duomenų kaupimu, apskaita ar jų panaudojimu šio įstatymo ir kitų teisės aktų numatytais atvejais.
+
+Straipsnio pakeitimai:
+[Nr. X-1008](../../pakeitimai/2006/X-1008.md), 2006-12-21, Žin., 2007, Nr. 4-160 (2007-01-11), i. k. 1061010ISTA00X-1008
 
 III skyrius
 nuosavybės teisė į geodezinę,  topografinę ir kartografinę medžiagą
@@ -189,7 +196,9 @@ Vyriausybė:
 
 10) nustatyta tvarka rengia su jos veiklos sritimi susijusių Vyriausybės nutarimų projektus;
 
-11) įstatymų ir kitų teisės aktų nustatyta tvarka išduoda ir panaikina licencijas šiame įstatyme apibrėžtai geodezinei, kartografinei veiklai, kontroliuoja licencijuojamų darbų kokybę;
+11) įstatymų ir kitų teisės aktų nustatyta tvarka išduoda licencijas, sustabdo ir panaikina licencijų šiame įstatyme apibrėžtai geodezinei, kartografinei veiklai galiojimą;
+Straipsnio punkto pakeitimai:
+[Nr. X-1008](../../pakeitimai/2006/X-1008.md), 2006-12-21, Žin., 2007, Nr. 4-160 (2007-01-11), i. k. 1061010ISTA00X-1008
 
 12) įstatymų nustatyta tvarka administruoja oficialių žemėlapių ir georeferencinių duomenų bazių autorių išimtines turtines teises;
 
@@ -361,7 +370,9 @@ Straipsnio dalies pakeitimai:
 
 6) geodeziniai matavimai pastatų ir statinių nuosėdžiams ir posvyriams nustatyti;
 
-7) nekilnojamojo turto kadastro objektų geodeziniai matavimai;
+7) nekilnojamųjų daiktų kadastro duomenų nustatymas;
+Straipsnio punkto pakeitimai:
+[Nr. X-1008](../../pakeitimai/2006/X-1008.md), 2006-12-21, Žin., 2007, Nr. 4-160 (2007-01-11), i. k. 1061010ISTA00X-1008
 
 8) statinių ir įrenginių žymėjimas vietovėje ir jų padėties schemų sudarymas.
 
@@ -384,6 +395,10 @@ Straipsnio dalies pakeitimai:
 8) oro navigacinių žemėlapių sudarymas;
 
 9) komercinio pobūdžio teminis kartografavimas.
+
+4. Licencija vykdyti nekilnojamųjų daiktų kadastro duomenų nustatymo darbus išduodama juridiniams asmenims ir Europos ekonominės erdvės susitarimą pasirašiusiose valstybėse įsisteigusioms įmonėms, kurių matininkai ar matininkai ekspertai atitinka Vyriausybės nustatytus išsimokslinimo ir kvalifikacinius reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. X-1008](../../pakeitimai/2006/X-1008.md), 2006-12-21, Žin., 2007, Nr. 4-160 (2007-01-11), i. k. 1061010ISTA00X-1008
 
 5. Licencijos turėtojas turi teisę atlikti licencijoje nurodytus darbus ir atsako už darbų kokybę.
 Papildyta straipsnio dalimi:
