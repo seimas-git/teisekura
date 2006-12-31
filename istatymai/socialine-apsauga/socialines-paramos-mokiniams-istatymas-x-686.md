@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2006, Nr. 73-2755, i. k. 1061010ISTA000X-686
+
 LIETUVOS RESPUBLIKOS
 SOCIALINĖS PARAMOS MOKINIAMS
 Į S T A T Y M A S
@@ -20,9 +22,13 @@ BENDROSIOS NUOSTATOS
 
 2. Mokinys – asmuo, kuris mokosi mokykloje pagal priešmokyklinio ugdymo ar pagal bendrojo lavinimo (pradinio, pagrindinio, vidurinio ar specialiojo ugdymo) programas, išskyrus suaugusiųjų ugdymo programas. Mokiniu nelaikomas asmuo, kuris mokosi ir pagal bendrojo lavinimo, ir pagal profesinio mokymo programą.
 
-3. Socialinės rizikos šeima – kaip ši sąvoka apibrėžta Lietuvos Respublikos piniginės socialinės paramos mažas pajamas gaunančioms šeimoms (vieniems gyvenantiems asmenims) įstatyme.
+3. Socialinės rizikos šeima – kaip ši sąvoka apibrėžta Lietuvos Respublikos piniginės socialinės paramos nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. X-918](../../pakeitimai/2006/X-918.md), 2006-11-21, Žin., 2006, Nr. 130-4891 (2006-11-30), i. k. 1061010ISTA000X-918
 
-4. Šeima – kaip ši sąvoka apibrėžta Lietuvos Respublikos piniginės socialinės paramos mažas pajamas gaunančioms šeimoms (vieniems gyvenantiems asmenims) įstatyme.
+4. Šeima – kaip ši sąvoka apibrėžta Lietuvos Respublikos piniginės socialinės paramos nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. X-918](../../pakeitimai/2006/X-918.md), 2006-11-21, Žin., 2006, Nr. 130-4891 (2006-11-30), i. k. 1061010ISTA000X-918
 
 3 straipsnis. Socialinės paramos mokiniams rūšys
 
@@ -75,7 +81,10 @@ Socialinė parama mokiniams
 
 6 straipsnis. Šeimos pajamų socialinei paramai mokiniams gauti apskaičiavimas
 
-Šeimos pajamos per mėnesį apskaičiuojamos Lietuvos Respublikos piniginės socialinės paramos mažas pajamas gaunančioms šeimoms (vieniems gyvenantiems asmenims) įstatymo 13 straipsnyje nustatyta tvarka.
+Šeimos pajamos per mėnesį apskaičiuojamos Lietuvos Respublikos piniginės socialinės paramos nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims įstatymo penktajame skirsnyje nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. X-918](../../pakeitimai/2006/X-918.md), 2006-11-21, Žin., 2006, Nr. 130-4891 (2006-11-30), i. k. 1061010ISTA000X-918
 
 7 straipsnis. Mokinių nemokamo maitinimo kainų nustatymas
 
@@ -108,13 +117,17 @@ SOCIALINĖS PARAMOS MOKINIAMS ADMINISTRAVIMAS
 
 10 straipsnis. Kreipimasis dėl socialinės paramos mokiniams
 
-1. Vienas iš mokinio tėvų (įtėvių) (toliau – pareiškėjas) dėl socialinės paramos mokiniams kreipiasi į deklaruotos gyvenamosios vietos savivaldybės administraciją, o jeigu gyvenamoji vieta nedeklaruota, – į savivaldybės, kurioje gyvena, administraciją, užpildydamas Vyriausybės ar jos įgaliotos institucijos patvirtintą prašymo-paraiškos socialinei paramai mokiniams gauti formą, ir prideda reikalingus dokumentus, nustatytus Lietuvos Respublikos piniginės socialinės paramos mažas pajamas gaunančioms šeimoms (vieniems gyvenantiems asmenims) įstatymo 16 straipsnyje, išskyrus duomenis apie šeimos turimą turtą.
+1. Vienas iš mokinio tėvų (įtėvių) (toliau – pareiškėjas) dėl socialinės paramos mokiniams kreipiasi į deklaruotos gyvenamosios vietos savivaldybės administraciją, o jeigu gyvenamoji vieta nedeklaruota, – į savivaldybės, kurioje gyvena, administraciją, užpildydamas Vyriausybės ar jos įgaliotos institucijos patvirtintą prašymo-paraiškos socialinei paramai mokiniams gauti formą, ir prideda reikalingus dokumentus, nustatytus Lietuvos Respublikos piniginės socialinės paramos nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims įstatymo 19 straipsnyje, išskyrus duomenis apie šeimos turimą turtą.
+Straipsnio dalies pakeitimai:
+[Nr. X-918](../../pakeitimai/2006/X-918.md), 2006-11-21, Žin., 2006, Nr. 130-4891 (2006-11-30), i. k. 1061010ISTA000X-918
 
 2. Prašymą-paraišką dėl mokinio nemokamo maitinimo pareiškėjas gali pateikti ir mokyklos, kurioje mokinys mokosi ar kuri organizuoja dienines vasaros poilsio stovyklas, administracijai savivaldybės tarybos nustatyta kreipimosi dėl socialinės paramos mokiniams tvarka.
 
 3. Kad mokinys gautų nemokamą maitinimą ir būtų aprūpintas mokinio reikmenimis nuo mokslo metų pradžios, pareiškėjas gali kreiptis nuo tų metų rugpjūčio  1 dienos, o kad mokinys gautų nemokamą maitinimą nuo kalendorinių metų pradžios, – nuo prieš tai einančių metų gruodžio 1 dienos.
 
-4. Jei kreipimosi dėl socialinės paramos mokiniams metu šeima gauna piniginę socialinę paramą pagal Lietuvos Respublikos piniginės socialinės paramos mažas pajamas gaunančioms šeimoms (vieniems gyvenantiems asmenims) įstatymą, pareiškėjas pateikia mokyklos ar gyvenamosios vietos savivaldybės administracijai laisvos formos prašymą socialinei paramai mokiniams gauti.
+4. Jei kreipimosi dėl socialinės paramos mokiniams metu šeima gauna piniginę socialinę paramą pagal Lietuvos Respublikos piniginės socialinės paramos nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims įstatymą, pareiškėjas pateikia mokyklos ar gyvenamosios vietos savivaldybės administracijai laisvos formos prašymą socialinei paramai mokiniams gauti.
+Straipsnio dalies pakeitimai:
+[Nr. X-918](../../pakeitimai/2006/X-918.md), 2006-11-21, Žin., 2006, Nr. 130-4891 (2006-11-30), i. k. 1061010ISTA000X-918
 
 5. Jei socialinės rizikos šeimoje augančio mokinio tėvai (įtėviai) nesikreipia dėl socialinės paramos mokiniams, mokykla apie tai raštu informuoja mokinio gyvenamosios vietos savivaldybės administraciją ir pateikia turimą informaciją, reikalingą socialinei paramai mokiniams skirti. Tokiu atveju šios paramos prašo mokykla.
 
@@ -158,7 +171,7 @@ SOCIALINĖS PARAMOS MOKINIAMS ADMINISTRAVIMAS
 
 2. Socialinę paramą mokiniams administruojančios institucijos lėšų poreikį socialinei paramai mokiniams administruoti nustato vadovaudamosi savo patvirtinta lėšų poreikio planavimo ir paskirstymo mokykloms metodika.
 
-14 straipsnis.       Socialinę paramą mokiniams administruojančių institucijų pareigos ir teisės
+14 straipsnis. Socialinę paramą mokiniams administruojančių institucijų pareigos ir teisės
 
 1. Mokyklų steigėjai:
 
@@ -184,7 +197,9 @@ SOCIALINĖS PARAMOS MOKINIAMS ADMINISTRAVIMAS
 
 1) tikrina pareiškėjo pateiktą informaciją, turinčią įtakos teisei į socialinę paramą mokiniams;
 
-2) esant šio įstatymo 5 straipsnio 2 dalyje ar 10 straipsnio 5 dalyje nustatytoms aplinkybėms ar kilus įtarimui, kad pateikta neteisinga informacija, tikrina šeimos gyvenimo sąlygas ir surašo buities tyrimo aktą Lietuvos Respublikos piniginės socialinės paramos mažas pajamas gaunančioms šeimoms (vieniems gyvenantiems asmenims) įstatymo nustatyta tvarka. Tokiais atvejais šis aktas yra vienas iš dokumentų teisei į socialinę paramą mokiniams nustatyti;
+2) esant šio įstatymo 5 straipsnio 2 dalyje ar 10 straipsnio 5 dalyje nustatytoms aplinkybėms ar kilus įtarimui, kad pateikta neteisinga informacija, tikrina šeimos gyvenimo sąlygas ir surašo buities tyrimo aktą Lietuvos Respublikos piniginės socialinės paramos nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims įstatymo nustatyta tvarka. Tokiais atvejais šis aktas yra vienas iš dokumentų teisei į socialinę paramą mokiniams nustatyti;
+Straipsnio punkto pakeitimai:
+[Nr. X-918](../../pakeitimai/2006/X-918.md), 2006-11-21, Žin., 2006, Nr. 130-4891 (2006-11-30), i. k. 1061010ISTA000X-918
 
 3) sudaro mokinio reikmenų rinkinius ir nustato jų kainas, vadovaudamosi šio įstatymo 8 straipsniu.
 
@@ -243,4 +258,11 @@ Sprendimas dėl socialinės paramos mokiniams skyrimo gali būti skundžiamas Li
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-918](../../pakeitimai/2006/X-918.md), 2006-11-21, Žin., 2006, Nr. 130-4891 (2006-11-30), i. k. 1061010ISTA000X-918
+Lietuvos Respublikos socialinės paramos mokiniams įstatymo 2, 6, 10, 14 straipsnių pakeitimo įstatymas
