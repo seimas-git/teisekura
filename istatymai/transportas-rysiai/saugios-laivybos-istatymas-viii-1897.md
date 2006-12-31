@@ -126,7 +126,9 @@ SAUGIOS LAIVYBOS VALSTYBINIO ADMINISTRAVIMO ORGANIZAVIMAS
 
 2. Administracijos organizacinę struktūrą ir nuostatus tvirtina susisiekimo ministras.
 
-3. Administracija išlaikoma iš valstybės biudžeto ir uostų rinkliavų atskaitymų. Šių atskaitymų dydį nustato Lietuvos Respublikos Vyriausybė.
+3. Administracija išlaikoma iš Lietuvos valstybės biudžeto.
+Straipsnio dalies pakeitimai:
+[Nr. X-812](../../pakeitimai/2006/X-812.md), 2006-09-14, Žin., 2006, Nr. 107-4049 (2006-10-06), i. k. 1061010ISTA000X-812
 
 4. Administracijos direktorius nustato Administracijos darbuotojų pareigybes. Į jas skiriami asmenys privalo turėti jūrinį laipsnį. Darbo metu Administracijos darbuotojai dėvi uniformą, atitinkančią susisiekimo ministro nustatytus pavyzdžius.
 
@@ -685,3 +687,8 @@ Lietuvos Respublikos saugios laivybos įstatymo 52 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-116](../../pakeitimai/2005/X-116.md), 2005-02-15, Žin., 2005, Nr. 31-974 (2005-03-05); Žin., 2005, Nr. 35-0 (2005-03-17), i. k. 1051010ISTA000X-116
 Lietuvos Respublikos saugios laivybos įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-812](../../pakeitimai/2006/X-812.md), 2006-09-14, Žin., 2006, Nr. 107-4049 (2006-10-06), i. k. 1061010ISTA000X-812
+Lietuvos Respublikos saugios laivybos įstatymo 5 straipsnio pakeitimo įstatymas
