@@ -62,6 +62,10 @@ Kai žemės savininkai turi teisę į žemės mokesčio lengvatą ir turi ne vie
 Papildyta straipsnio dalimi:
 [Nr. X-470](../../pakeitimai/2005/X-470.md), 2005-12-22, Žin., 2005, Nr. 153-5640 (2005-12-31), i. k. 1051010ISTA000X-470
 
+Nuo žemės mokesčio taip pat atleidžiami žemės savininkai, kurių mokėtinas žemės mokestis (už visus nuosavybės teise priklausančius žemės sklypus) neviršija 5 litų.
+Papildyta straipsnio dalimi:
+[Nr. X-470](../../pakeitimai/2005/X-470.md), 2005-12-22, Žin., 2005, Nr. 153-5640 (2005-12-31), i. k. 1051010ISTA000X-470
+
 7 straipsnis.
 
 Savivaldybių tarybos savo biudžeto sąskaita turi teisę sumažinti žemės mokestį arba visai nuo jo atleisti.
