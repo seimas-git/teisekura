@@ -16,7 +16,9 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Pagrindinės šio Įstatymo sąvokos
 
-1. Centralizuota vidaus audito tarnyba – viešojo juridinio asmens departamentas, skyrius arba kitas savarankiškas padalinys, įsteigtas atlikti vidaus auditą viešajame juridiniame asmenyje bei visuose jam pavaldžiuose ir (arba) jo valdymo sričiai priskirtuose viešuosiuose juridiniuose asmenyse.
+1. Centralizuota vidaus audito tarnyba – viešojo juridinio asmens struktūrinis padalinys (skyrius, departamentas), įsteigtas atlikti vidaus auditą viešajame juridiniame asmenyje bei visuose jam pavaldžiuose ir (arba) jo valdymo sričiai priskirtuose viešuosiuose juridiniuose asmenyse.
+Straipsnio dalies pakeitimai:
+[Nr. X-806](../../pakeitimai/2006/X-806.md), 2006-09-14, Žin., 2006, Nr. 107-4044 (2006-10-06), i. k. 1061010ISTA000X-806
 
 2. Finansų kontrolė – viešojo juridinio asmens vidaus kontrolės sistemos dalis, kurios dėka siekiama užtikrinti viešojo juridinio asmens ūkinės veiklos teisėtumą ir patikimo finansų valdymo principų – ekonomiškumo, efektyvumo, rezultatyvumo bei skaidrumo – laikymąsi.
 
@@ -26,7 +28,9 @@ BENDROSIOS NUOSTATOS
 
 5. Vidaus auditorius – viešojo juridinio asmens vidaus audito tarnybos valstybės tarnautojas arba darbuotojas, atliekantis vidaus auditą šio Įstatymo ir kitų teisės aktų nustatyta tvarka.
 
-6. Vidaus audito tarnyba – viešojo juridinio asmens departamentas, skyrius arba kitas savarankiškas padalinys, įsteigtas atlikti vidaus auditą.
+6. Vidaus audito tarnyba – viešojo juridinio asmens struktūrinis padalinys (skyrius, departamentas), įsteigtas atlikti vidaus auditą viešajame juridiniame asmenyje.
+Straipsnio dalies pakeitimai:
+[Nr. X-806](../../pakeitimai/2006/X-806.md), 2006-09-14, Žin., 2006, Nr. 107-4044 (2006-10-06), i. k. 1061010ISTA000X-806
 
 7. Vidaus kontrolė – viešojo juridinio asmens vadovo sukurta visų kontrolės rūšių sistema, kurios dėka siekiama užtikrinti viešojo juridinio asmens veiklos teisėtumą, ekonomiškumą, efektyvumą, rezultatyvumą ir skaidrumą, strateginių ir kitų veiklos planų įgyvendinimą, turto apsaugą, informacijos ir ataskaitų patikimumą ir išsamumą, sutartinių ir kitų įsipareigojimų tretiesiems asmenims laikymąsi bei su visa tuo susijusių rizikos veiksnių valdymą.
 
@@ -121,6 +125,10 @@ Straipsnio dalies pakeitimai:
 3. Viešojo juridinio asmens vadovo arba kolegialaus valdymo organo sprendimu, jeigu steigimo dokumentuose arba viešųjų juridinių asmenų veiklą reglamentuojančiuose teisės aktuose yra numatyta tokia viešųjų juridinių asmenų valdymo organų kompetencija, gali būti įsteigta centralizuota vidaus audito tarnyba. Šiuo atveju vidaus audito tarnyba nesteigiama pavaldžiuose ir valdymo sričiai priskirtuose viešuosiuose juridiniuose asmenyse, nepaisant juose patvirtintų pareigybių (etatų) skaičiaus.
 
 4. Tuo atveju, kai šio straipsnio 2 dalyje nurodytuose viešuosiuose juridiniuose asmenyse yra patvirtinta mažiau kaip 200 pareigybių (etatų), juose steigėjo (steigėjų) arba Vyriausybės sprendimu gali būti įsteigta vidaus audito tarnyba arba vidaus auditą atlieka viešojo juridinio asmens steigėjo vidaus audito tarnyba. Kai viešojo juridinio asmens steigėjas (steigėjai) nėra viešasis juridinis asmuo, perdavęs valdyti, naudoti valstybės arba savivaldybės turtą bei juo disponuoti, vidaus auditą atlieka viešojo juridinio asmens, perdavusio valstybės arba savivaldybės turtą, vidaus audito tarnyba. Kai viešąjį juridinį asmenį yra įsteigę keli steigėjai, viešojo juridinio asmens vidaus auditą atlieka steigėjų bendru sprendimu paskirta viešojo juridinio asmens vidaus audito tarnyba.
+
+5. Vidaus audito tarnybą arba centralizuotą vidaus audito tarnybą kaip skyrių sudaro ne mažiau kaip 3 pareigybės. Vidaus audito tarnybą arba centralizuotą vidaus audito tarnybą kaip departamentą sudaro ne mažiau kaip 3 skyriai.
+Papildyta straipsnio dalimi:
+[Nr. X-806](../../pakeitimai/2006/X-806.md), 2006-09-14, Žin., 2006, Nr. 107-4044 (2006-10-06), i. k. 1061010ISTA000X-806
 
 7 straipsnis. Vidaus audito tarnybos veiklos nepriklausomumas
 
