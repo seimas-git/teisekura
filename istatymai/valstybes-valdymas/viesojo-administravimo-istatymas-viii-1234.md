@@ -7,11 +7,9 @@ VIEŠOJO ADMINISTRAVIMO
 1999 m. birželio 17 d. Nr. VIII-1234
 Vilnius
 Nauja
-įstatymo redakcija nuo 2007 m. sausio 1 d., 11 straipsnio 3, 4, 5, 6 ir 7
-dalys įsigalioja nuo 2007 m. liepos 1 d.:
+įstatymo redakcija nuo 2007 m. sausio 1 d.:
 [Nr. X-736](../../pakeitimai/2006/X-736.md), 2006-06-27,
 Žin., 2006, Nr. 77-2975 (2006-07-14)
-
 PIRMASIS SKIRSNIS
 BENDROSIOS
 NUOSTATOS
@@ -68,12 +66,11 @@ išreikšta viešojo administravimo subjekto valia.
 12. Administracinės procedūros
 sprendimas – administracinis sprendimas, kurio priėmimu baigiama
 administracinė procedūra.
-13. Asmuo – fizinis asmuo ar
-fizinių asmenų grupė, juridinis asmuo, kitas subjektas, neturintis juridinio
-asmens teisių (komisija, visuotinis narių susirinkimas, nuolatinis
-pasitarimas).
-14. Prašymas – su asmens teisių
-ar teisėtų interesų pažeidimu nesusijęs asmens kreipimasis į viešojo
+13. Asmuo – fizinis asmuo ar fizinių
+asmenų grupė, juridinis asmuo, kitas subjektas, neturintis juridinio asmens
+teisių (komisija, visuotinis narių susirinkimas, nuolatinis pasitarimas).
+14. Prašymas – su asmens
+teisių ar teisėtų interesų pažeidimu nesusijęs asmens kreipimasis į viešojo
 administravimo subjektą prašant priimti administracinį sprendimą arba atlikti
 kitus teisės aktuose nustatytus veiksmus.
 15. Skundas – asmens
@@ -130,9 +127,9 @@ nustatyta, tikslų;
 principas reiškia, kad viešojo administravimo subjektai, rengdami
 administracinius sprendimus, prireikus teikia vienas kitam reikalingą
 informacinę ir kitokią pagalbą;
-6) efektyvumo. Šis principas reiškia, kad viešojo administravimo subjektas, priimdamas ir įgyvendindamas
-sprendimus, jam skirtus išteklius naudoja ekonomiškai, rezultatų siekia kuo
-mažesnėmis sąnaudomis;
+6) efektyvumo. Šis principas reiškia, kad viešojo administravimo subjektas, priimdamas ir
+įgyvendindamas sprendimus, jam skirtus išteklius naudoja ekonomiškai, rezultatų
+siekia kuo mažesnėmis sąnaudomis;
 7) subsidiarumo. Šis
 principas reiškia, kad viešojo administravimo subjektų sprendimai turi
 būti priimami ir įgyvendinami tuo viešojo administravimo sistemos lygiu, kuriuo
@@ -140,12 +137,12 @@ jie yra efektyviausi;
 8) „vieno langelio“. Šis
 principas reiškia, kad asmeniui informacija suteikiama, prašymas,
 skundas ar pranešimas priimamas ir atsakymas į juos
-pateikiamas vienoje darbo vietoje. Prašymą, skundą ar pranešimą nagrinėja
-ir informaciją iš savo administracijos padalinių, pavaldžių subjektų, prireikus
-– ir iš kitų viešojo administravimo subjektų gauna pats prašymą, skundą ar
-pranešimą nagrinėjantis ir administracinį sprendimą priimantis viešojo
-administravimo subjektas, neįpareigodamas tai atlikti prašymą, skundą ar
-pranešimą padavusį asmenį.
+pateikiamas vienoje darbo vietoje. Prašymą, skundą ar pranešimą
+nagrinėja ir informaciją iš savo administracijos padalinių, pavaldžių subjektų,
+prireikus – ir iš kitų viešojo administravimo subjektų gauna pats prašymą,
+skundą ar pranešimą nagrinėjantis ir administracinį sprendimą priimantis
+viešojo administravimo subjektas, neįpareigodamas tai atlikti prašymą, skundą
+ar pranešimą padavusį asmenį.
 
 ANTRASIS
 SKIRSNIS
@@ -154,13 +151,13 @@ ADMINISTRAVIMAS
 
 4 straipsnis. Viešojo administravimo
 subjektų sistema
-1. Viešojo administravimo subjektų sistema –
-pavaldumo ir koordinaciniais ryšiais tarpusavyje
-susieti viešojo administravimo subjektai, turintys įstatymų nustatytus
-įgaliojimus atlikti viešąjį administravimą.
-2. Viešojo administravimo subjektų sistemą sudaro
-valstybinio administravimo subjektai, savivaldybių administravimo subjektai,
-kiti viešojo administravimo subjektai.
+1. Viešojo administravimo subjektų
+sistema – pavaldumo ir koordinaciniais ryšiais tarpusavyje susieti viešojo
+administravimo subjektai, turintys įstatymų nustatytus įgaliojimus atlikti
+viešąjį administravimą.
+2. Viešojo administravimo subjektų
+sistemą sudaro valstybinio administravimo subjektai, savivaldybių
+administravimo subjektai, kiti viešojo administravimo subjektai.
 3. Valstybinio administravimo subjektai
 – viešojo administravimo subjektai, veikiantys kaip valstybės institucijos ar
 įstaigos, jų pareigūnai ar valstybės tarnautojai.
@@ -198,8 +195,8 @@ reglamentavimas
 turi teisę leisti administracinius aktus, reikalingus įstatymams ir kitiems
 norminiams teisės aktams įgyvendinti.
 2. Norminius administracinius aktus turi
-teisę leisti tik viešojo administravimo institucijos, turinčios įstatymų nustatytus
-įgaliojimus.
+teisę leisti tik viešojo administravimo institucijos, turinčios įstatymų
+nustatytus įgaliojimus.
 3. Individualius administracinius aktus
 turi teisę leisti viešojo administravimo subjektai, remdamiesi įstatymų
 nustatytais įgaliojimais.
@@ -210,10 +207,9 @@ nustato tik įstatymai ar jų pagrindu priimti teisės aktai.
 administracinio reglamentavimo
 1. Viešojo administravimo subjektai dėl
 administracinių sprendimų, susijusių su bendrais teisėtais visuomenės
-interesais, turi konsultuotis su visuomenės interesams tam tikroje srityje atstovaujančiomis
-organizacijomis (asociacijų, profesinių sąjungų, kitų nevyriausybinių
-organizacijų atstovais), o įstatymų numatytais atvejais – ir su gyventojais ar
-jų grupėmis.
+interesais, turi konsultuotis su visuomenės interesams tam tikroje srityje
+atstovaujančiomis organizacijomis (asociacijų, profesinių sąjungų, kitų nevyriausybinių organizacijų atstovais), o įstatymų
+numatytais atvejais – ir su gyventojais ar jų grupėmis.
 2. Konsultavimosi būdus (suinteresuotų
 asmenų sueigos, apklausos, viešai skelbti susirinkimai, atstovų kvietimai, kiti
 nuomonių išaiškinimo būdai), jeigu įstatymų nenustatyta kitaip, pasirenka pats
@@ -273,37 +269,20 @@ pagrindu priimtais teisės aktais ir atsižvelgdami į nustatytus subjekto tiksl
 ir uždavinius, strateginius veiklos planus ir patvirtintą valstybės tarnautojų
 pareigybių ir darbuotojų, dirbančių pagal darbo sutartis (toliau –
 darbuotojai), skaičių.
-3.
-Viešojo administravimo subjekto administracijos padaliniai yra departamentas
-(valdyba), skyrius (biuras).
-4.
-Departamentas (valdyba) steigiamas, jeigu administruojant pavestą sritį būtina
-spręsti sudėtingus uždavinius, atlikti įvairias funkcijas ir dėl to atsiranda
-poreikis koordinuoti jų įgyvendinimą. Departamentą (valdybą) sudaro ne mažiau
-kaip trys skyriai. Departamentui vadovauja direktorius (valdybai –
-viršininkas). Direktorius (viršininkas) gali turėti pavaduotojų. Departamento
-(valdybos) veiklą reglamentuojančius teisės aktus (nuostatus, pareigybių
-aprašymus) tvirtina viešojo administravimo subjekto vadovas.
-5. Skyrius (biuras) yra departamento
-(valdybos) padalinys. Skyrių (biurą) sudaro ne mažiau kaip 5 pareigybės.
-Skyriui vadovauja vedėjas (biurui – viršininkas). Skyriaus vedėjas (biuro
-viršininkas) gali turėti pavaduotoją. Skyriaus (biuro) veiklą
-reglamentuojančius teisės aktus (nuostatus, pareigybių aprašymus ir kt.) tvirtina
-viešojo administravimo subjekto vadovas.
-6. Kai administruoti pavestoje srityje
-nepakankama uždavinių ir funkcijų įvairovė arba kai to reikalauja įstatymas ar
-jo pagrindu priimtas kitas teisės aktas, skyrius (biuras) gali nebūti
-departamento (valdybos) struktūrinė dalis. Skyriui (biurui), kuris nėra
-departamento (valdybos) struktūrinė dalis, vadovauja vedėjas
-(biurui – viršininkas). Skyriaus (biuro), kuris nėra departamento
-(valdybos) struktūrinė dalis, vedėjas (biuro viršininkas) gali turėti pavaduotoją.
-Skyriaus (biuro), kuris nėra departamento (valdybos) struktūrinė dalis, veiklą
-reglamentuojančius teisės aktus (nuostatus, pareigybių aprašymus) tvirtina
-viešojo administravimo subjekto vadovas.
-7. Uždaviniams ir funkcijoms, nepriskirtiems viešojo administravimo subjekto
-administracijos padaliniams, įgyvendinti gali būti steigiama atskira pareigybė,
-nepriklausanti skyriui (biurui) ar departamentui (valdybai). Tokios
-pareigybės aprašymą tvirtina viešojo administravimo subjekto vadovas.
+3. Neteko
+galios nuo 2007 m. sausio 30 d.
+4. Neteko
+galios nuo 2007 m. sausio 30 d.
+5. Neteko galios nuo 2007 m. sausio 30
+d.
+6. Neteko galios nuo 2007 m. sausio 30
+d.
+7. Neteko galios nuo 2007 m. sausio 30
+d.
+Straipsnio
+pakeitimai:
+[Nr. X-1036](../../pakeitimai/2007/X-1036.md), 2007-01-18,
+Žin., 2007, Nr. 12-497 (2007-01-30)
 
 12 straipsnis. Vidaus administravimo
 pagrindai
@@ -324,8 +303,8 @@ vidaus kontrolės ir vidaus audito sistemos patikimumą.
 
 14 straipsnis. Asmenų prašymų
 nagrinėjimas
-1. Asmenų prašymus viešojo administravimo
-subjektai nagrinėja pagal Vyriausybės patvirtintas taisykles.
+1. Asmenų prašymus viešojo
+administravimo subjektai nagrinėja pagal Vyriausybės patvirtintas taisykles.
 2. Nagrinėjant asmenų prašymus,
 Vyriausybės patvirtintų taisyklių nuostatos taikomos tiek, kiek tų klausimų
 nereglamentuoja įstatymai ir įstatymų pagrindu priimti kiti teisės aktai.
@@ -360,16 +339,16 @@ viešųjų paslaugų teikimo administravimą gali nustatyti tik įstatymai.
 
 17 straipsnis. Viešųjų paslaugų
 teikimo reglamentavimas
-1. Įstatymų numatytą viešųjų paslaugų teikimą
-valstybės lygiu reglamentuoja centriniai valstybinio administravimo subjektai
-pagal įstatymų ar nuostatų jiems priskirtą valdymo sritį.
+1. Įstatymų numatytą viešųjų paslaugų
+teikimą valstybės lygiu reglamentuoja centriniai valstybinio administravimo
+subjektai pagal įstatymų ar nuostatų jiems priskirtą valdymo sritį.
 2. Įstatymų numatytą viešųjų paslaugų
-teikimą teritoriniu lygiu reglamentuoja pagal įgaliojimus savivaldybių administravimo
-subjektai ir teritoriniai valstybinio administravimo subjektai.
+teikimą teritoriniu lygiu reglamentuoja pagal įgaliojimus savivaldybių
+administravimo subjektai ir teritoriniai valstybinio administravimo subjektai.
 3. Teritoriniai valstybinio
 administravimo subjektai negali dubliuoti ar keisti centrinių valstybinio
-administravimo subjektų viešųjų paslaugų teikimo reglamentavimo, tačiau gali jiems
-teikti siūlymus dėl viešųjų paslaugų teikimo tvarkos tobulinimo ar naujos
+administravimo subjektų viešųjų paslaugų teikimo reglamentavimo, tačiau gali
+jiems teikti siūlymus dėl viešųjų paslaugų teikimo tvarkos tobulinimo ar naujos
 viešosios paslaugos nustatymo.
 4. Centriniai valstybinio administravimo
 subjektai negali reikalauti iš teritorinių valstybinio administravimo subjektų
@@ -389,8 +368,8 @@ Trečiasis skirsnis
 Administracinė
 procedūra
 
-19 straipsnis. Administracinė procedūra
-ir jos dalyviai
+19 straipsnis. Administracinė
+procedūra ir jos dalyviai
 1. Administracinė procedūra – pagal šį įstatymą viešojo
 administravimo subjekto atliekami privalomi veiksmai nagrinėjant asmens skundą
 ar pranešimą apie viešojo administravimo subjekto veiksmais, neveikimu ar
@@ -552,11 +531,11 @@ priimti reikalingos informacijos gavimas
 Dokumentų ir informacijos, reikalingų administracinės procedūros sprendimui
 priimti, reikalavimas iš asmenų, dėl kurių pradėta administracinė procedūra,
 turi būti teisėtas ir motyvuotas.
-2. Viešojo
-administravimo subjektas gali reikalauti tik tų dokumentų ir informacijos,
-kurių nėra valstybės registruose ar kitose valstybės ar savivaldybių
-informacinėse sistemose, išskyrus atvejus, kai tokius dokumentus ir informaciją
-privaloma pateikti pagal įstatymus.
+2.
+Viešojo administravimo subjektas gali reikalauti tik tų dokumentų ir
+informacijos, kurių nėra valstybės registruose ar kitose valstybės ar
+savivaldybių informacinėse sistemose, išskyrus atvejus, kai tokius dokumentus
+ir informaciją privaloma pateikti pagal įstatymus.
 3.
 Dokumentams ir informacijai pateikti turi būti nustatytas konkretus terminas.
 Pakartotinai reikalauti dokumentų ir informacijos iš asmenų, dėl kurių pradėta
@@ -584,10 +563,10 @@ taip pat kiti asmenys gali būti apklausiami siekiant išsiaiškinti ginčijamo
 klausimo esmę ir su juo susijusias aplinkybes, išskyrus šio straipsnio 2 dalyje
 nustatytą atvejį, kai apklausa privaloma.
 2. Administracinės procedūros sprendimas
-priimamas tik apklausus asmenį, dėl kurio galimai pažeistų teisių ir
-teisėtų interesų buvo gautas pranešimas ir dėl gauto pranešimo pradėta
-administracinė procedūra. Jeigu šis asmuo atsisako atvykti į apklausą arba yra
-kitos objektyvios priežastys, dėl kurių apklausti asmenį per administracinei
+priimamas tik apklausus asmenį, dėl kurio galimai pažeistų teisių ir teisėtų
+interesų buvo gautas pranešimas ir dėl gauto pranešimo pradėta administracinė
+procedūra. Jeigu šis asmuo atsisako atvykti į apklausą arba yra kitos
+objektyvios priežastys, dėl kurių apklausti asmenį per administracinei
 procedūrai nustatytą laiką neįmanoma, administracinė procedūra nutraukiama.
 3. Administracinės procedūros sprendimas
 be apklausos priimamas, jeigu:
@@ -609,10 +588,10 @@ turi teisę disponuoti.
 
 30 straipsnis. Faktinių duomenų
 patikrinimas
-1. Viešojo administravimo subjektas, dalyvaujantis
-administracinėje procedūroje, prireikus gali faktinius duomenis patikrinti
-vietoje. Asmeniui, dėl kurio yra pradėta administracinė procedūra, ir
-suinteresuotiems asmenims turi būti pranešta apie patikrinimo laiką, kad jie
+1. Viešojo administravimo subjektas,
+dalyvaujantis administracinėje procedūroje, prireikus gali faktinius duomenis
+patikrinti vietoje. Asmeniui, dėl kurio yra pradėta administracinė procedūra,
+ir suinteresuotiems asmenims turi būti pranešta apie patikrinimo laiką, kad jie
 galėtų, jei pageidauja, dalyvauti tikrinant faktinius duomenis vietoje. Jeigu
 šio patikrinimo metu gali būti paskelbta informacija, kuri pagal įstatymus
 negali būti vieša, asmeniui, dėl kurio yra pradėta administracinė procedūra, ir
@@ -620,8 +599,8 @@ suinteresuotiems asmenims sudaroma galimybė susipažinti su faktinių duomenų
 patikrinimo vietoje rezultatais.
 2. Žodiniai paaiškinimai ir patikrinimo
 vietoje metu nustatyti faktiniai duomenys turi būti užfiksuoti patikrinimo akte
-(išvadoje) ir šis aktas (išvada) tikrintojų pasirašytas. Rašytiniai paaiškinimai
-pridedami prie patikrinimo akto (išvados).
+(išvadoje) ir šis aktas (išvada) tikrintojų pasirašytas. Rašytiniai
+paaiškinimai pridedami prie patikrinimo akto (išvados).
 
 31 straipsnis. Administracinės
 procedūros terminai
@@ -672,15 +651,15 @@ ir saugomas teisės aktų nustatyta tvarka.
 
 35 straipsnis. Klaidų ištaisymo
 procedūra
-1. Administracinės procedūros sprendimą priėmęs viešojo
-administravimo subjektas, gavęs asmens, dėl kurio buvo pradėta administracinė
-procedūra, ar kito suinteresuoto asmens motyvuotą pranešimą apie skaičiavimo,
-spausdinimo, faktinių duomenų neatitikimo ar kitas technines klaidas, imasi
-reikalingų priemonių klaidoms ištaisyti.
-2. Jeigu
-klaida gali turėti esminės įtakos sprendimo vykdymui, viešojo administravimo
-subjektas, priėmęs administracinės procedūros sprendimą, sustabdo sprendimo
-vykdymą iki klaidų ištaisymo.
+1. Administracinės procedūros sprendimą
+priėmęs viešojo administravimo subjektas, gavęs asmens, dėl kurio buvo pradėta
+administracinė procedūra, ar kito suinteresuoto asmens motyvuotą pranešimą apie
+skaičiavimo, spausdinimo, faktinių duomenų neatitikimo ar kitas technines
+klaidas, imasi reikalingų priemonių klaidoms ištaisyti.
+2. Jeigu klaida gali turėti esminės
+įtakos sprendimo vykdymui, viešojo administravimo subjektas, priėmęs
+administracinės procedūros sprendimą, sustabdo sprendimo vykdymą iki klaidų
+ištaisymo.
 3. Klaidos turi būti ištaisytos
 administracinės procedūros sprendimo egzemplioriuje, kurį saugo administracinės
 procedūros sprendimą priėmęs viešojo administravimo subjektas. Asmeniui per 3
@@ -704,8 +683,8 @@ prašymo atvejai
 Viešojo administravimo subjektas gali
 prašyti kito viešojo administravimo subjekto tarnybinės pagalbos
 administracinės procedūros sprendimui priimti, jeigu:
-1) administracinės procedūros sprendimui priimti reikia
-informacijos, kurios jis pats neturi;
+1) administracinės procedūros sprendimui
+priimti reikia informacijos, kurios jis pats neturi;
 2) reikalingi dokumentai, kuriuos turi
 tik viešojo administravimo subjektas, į kurį kreipiamasi;
 3) kitais būtinais atvejais.
@@ -727,8 +706,8 @@ Kai tarnybinę pagalbą gali suteikti keli
 viešojo administravimo subjektai, pirmiausia kreipiamasi į žemesnio lygio
 viešojo administravimo subjektą.
 
-40 straipsnis. Tarnybinės
-pagalbos teikimo ypatumai
+40 straipsnis. Tarnybinės pagalbos
+teikimo ypatumai
 1. Tarnybinės pagalbos prašantis viešojo
 administravimo subjektas yra atsakingas už prašymo pagrįstumą ir teisėtumą.
 2. Viešojo administravimo subjektas, į
@@ -748,19 +727,18 @@ NUOSTATOS
 
 41 straipsnis. Trečiojo skirsnio
 nuostatų taikymas
-Šio įstatymo trečiojo skirsnio nuostatos Valstybės
-kontrolei, Seimo kontrolieriams, Vyriausybės atstovams apskrityse, kitiems
-viešojo administravimo subjektams, atliekantiems funkcijas pagal atskiruose įstatymuose ar kituose teisės aktuose
-nustatytą tvarką, taikomos tiek, kiek jų veiklos priimant sprendimus dėl
-prašymų ar skundų nenustato jų veiklą reglamentuojantys įstatymai ar kiti
-teisės aktai.
+Šio įstatymo trečiojo skirsnio nuostatos
+Valstybės kontrolei, Seimo kontrolieriams, Vyriausybės atstovams apskrityse,
+kitiems viešojo administravimo subjektams, atliekantiems funkcijas pagal atskiruose įstatymuose ar kituose teisės aktuose
+nustatytą tvarką, taikomos tiek, kiek jų veiklos priimant sprendimus dėl prašymų
+ar skundų nenustato jų veiklą reglamentuojantys įstatymai ar kiti teisės aktai.
 
 42 straipsnis. Viešojo administravimo
 subjektų atsakomybė
 Viešojo administravimo subjektas,
-pažeidęs šio įstatymo reikalavimus, atsako įstatymų nustatyta tvarka. Turtinė
-ir neturtinė žala, atsiradusi dėl viešojo administravimo subjektų neteisėtų
-aktų, atlyginama Civilinio kodekso ir kitų įstatymų nustatyta tvarka.
+pažeidęs šio įstatymo reikalavimus, atsako įstatymų nustatyta tvarka. Turtinė ir
+neturtinė žala, atsiradusi dėl viešojo administravimo subjektų neteisėtų aktų,
+atlyginama Civilinio kodekso ir kitų įstatymų nustatyta tvarka.
 
 Skelbiu šį Lietuvos Respublikos Seimo
 priimtą įstatymą.
@@ -805,15 +783,9 @@ VIEŠOJO
 ADMINISTRAVIMO ĮSTATYMO PAKEITIMO ĮSTATYMAS
 Nauja
 įstatymo redakcija
-Šis įstatymas, išskyrus 2
-straipsnį ir šio įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos viešojo
-administravimo įstatymo 11 straipsnio 3, 4, 5, 6 ir 7 dalis, įsigalioja nuo
-2007 m. sausio 1 d.
-Šio
-įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos viešojo administravimo
-įstatymo 11 straipsnio 3, 4, 5, 6 ir 7 dalys įsigalioja nuo 2007 m. liepos
-1 d.
-Šio Įstatymo įsigaliojimas pakeistas:
+Šis
+įstatymas, išskyrus 2 straipsnį, įsigalioja nuo 2007 m. sausio 1 d.
+Šio Įstatymo įsigaliojimas keistas:
 1)
 Lietuvos Respublikos Seimas,
 Įstatymas
@@ -821,11 +793,25 @@ Lietuvos Respublikos Seimas,
 Žin., 2006, Nr. 132-4990 (2006-12-05)
 VIEŠOJO ADMINISTRAVIMO ĮSTATYMO
 PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+2)
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. X-1036](../../pakeitimai/2007/X-1036.md), 2007-01-18, Žin., 2007, Nr. 12-497 (2007-01-30)
+VIEŠOJO ADMINISTRAVIMO ĮSTATYMO
+PAKEITIMO ĮSTATYMO 1 IR 3 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+
+5.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-1036](../../pakeitimai/2007/X-1036.md), 2007-01-18, Žin., 2007, Nr. 12-497 (2007-01-30)
+VIEŠOJO
+ADMINISTRAVIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 1 IR 3 STRAIPSNIŲ PAKEITIMO
+ĮSTATYMAS
 
 ***
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2006-12-05)
+Aušrinė Trapinskienė (2007-01-30)
 
 autrap@lrs.lt
