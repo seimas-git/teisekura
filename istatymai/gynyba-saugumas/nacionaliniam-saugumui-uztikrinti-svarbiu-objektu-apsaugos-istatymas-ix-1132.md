@@ -96,7 +96,9 @@ Straipsnio dalies pakeitimai:
 
 6) akcinė bendrovė „Šilutės polderiai“;
 
-7) uždaroji akcinė bendrovė Šiaulių oro uostas;
+7. Neteko galios nuo 2007-04-26
+Straipsnio punkto naikinimas:
+[Nr. X-1079](../../pakeitimai/2007/X-1079.md), 2007-04-05, Žin. 2007, Nr. 46-1714 (2007-04-26), i. k. 1071010ISTA00X-1079
 
 8) akcinė bendrovė „Klaipėdos nafta“.
 
@@ -111,9 +113,13 @@ Straipsnio dalies pakeitimai:
 
 5. Po pertvarkymo ar reorganizavimo veiksiančiose šio straipsnio 1 dalyje nurodytose įmonėse turi išlikti valstybės sprendžiamoji galia.
 
-6. Likviduojant (taip pat dėl bankroto) šio straipsnio 1 dalyje nurodytas įmones, išskyrus šio straipsnio 1 dalies 7 punkte nurodytą įmonę, joms priklausantis nekilnojamasis ir įkeistas turtas, taip pat šio straipsnio 2 dalyje nurodytas turtas gali būti parduodamas ar kitaip perleidžiamas tik Lietuvos Respublikos valstybės institucijoms, valstybės įmonėms arba įmonėms, kurių kapitalo dalį sudaro privatus nacionalinis bei europinės ir transatlantinės integracijos kriterijus atitinkantis kapitalas, tačiau valstybei ar savivaldybei priklauso daugiau kaip 1/2 balsų suteikiančių šių įmonių akcijų.
+6. Likviduojant (taip pat dėl bankroto) šio straipsnio 1 dalyje nurodytas įmones, joms priklausantis nekilnojamasis ir įkeistas turtas, taip pat šio straipsnio 2 dalyje nurodytas turtas gali būti parduodamas ar kitaip perleidžiamas tik Lietuvos Respublikos valstybės institucijoms, valstybės įmonėms arba įmonėms, kurių kapitalo dalį sudaro privatus nacionalinis bei europinės ir transatlantinės integracijos kriterijus atitinkantis kapitalas, tačiau valstybei ar savivaldybei priklauso daugiau kaip 1/2 balsų suteikiančių šių įmonių akcijų.
+Straipsnio dalies pakeitimai:
+[Nr. X-1079](../../pakeitimai/2007/X-1079.md), 2007-04-05, Žin., 2007, Nr. 46-1714 (2007-04-26), i. k. 1071010ISTA00X-1079
 
-7. Likviduojant (taip pat dėl bankroto) šio straipsnio 1 dalies 7 punkte nurodytą įmonę, jai priklausantis nekilnojamasis ir įkeistas turtas parduodamas ar kitaip perleidžiamas tik Lietuvos Respublikos valstybės institucijoms ar valstybės įmonėms.
+7. Neteko galios nuo 2007-04-26
+Straipsnio dalies naikinimas:
+[Nr. X-1079](../../pakeitimai/2007/X-1079.md), 2007-04-05, Žin. 2007, Nr. 46-1714 (2007-04-26), i. k. 1071010ISTA00X-1079
 
 Papildyta citata:
 [Nr. IX-1677](../../pakeitimai/2003/IX-1677.md), 2003-07-01, Žin., 2003, Nr. 73-3354 (2003-07-23), i. k. 1031010ISTA0IX-1677
@@ -176,3 +182,8 @@ Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-621](../../pakeitimai/2006/X-621.md), 2006-05-25, Žin., 2006, Nr. 65-2385 (2006-06-10), i. k. 1061010ISTA000X-621
 Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 2 straipsnio 1 dalies 1 punkto pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1079](../../pakeitimai/2007/X-1079.md), 2007-04-05, Žin., 2007, Nr. 46-1714 (2007-04-26), i. k. 1071010ISTA00X-1079
+Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 3 straipsnio pakeitimo įstatymas
