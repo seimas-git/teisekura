@@ -29,7 +29,9 @@ Registro steigėja yra Lietuvos Respublikos Vyriausybė.
 
 2. Teritorinė registro tvarkymo įstaiga – vadovaujančiosios registro tvarkymo įstaigos steigiamas (skiriamas) padalinys administraciniame vienete.
 
-3. Registro tvarkymas – duomenų rinkimas, įrašymas, kaupimas, apdorojimas, saugojimas, teikimas.
+3. Registro duomenų tvarkymas – bet kurie su registro duomenimis atliekami veiksmai: duomenų rinkimas, užrašymas, apdorojimas, kaupimas, saugojimas, grupavimas, jungimas, teikimas, paskelbimas, naudojimas, loginės ir (ar) aritmetinės operacijos, duomenų paieška ir kiti veiksmai.
+Straipsnio dalies pakeitimai:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 
 4. Duomenų apdorojimas – registro duomenų papildymas, keitimas, taisymas, ištrynimas, klasifikavimas.
 
@@ -81,7 +83,11 @@ Registre tvarkomi šių asmenų duomenys:
 
 3) atsisakyti teikti registro duomenis Asmens duomenų teisinės apsaugos įstatymo numatytais atvejais ir nustatyta tvarka;
 
-4) priimti sprendimą dėl pateiktų klaidingų ar melagingų duomenų ištaisymo ar panaikinimo registro nuostatuose nustatyta tvarka.
+4) priimti sprendimą dėl pateiktų klaidingų ar melagingų duomenų ištaisymo ar panaikinimo registro nuostatuose nustatyta tvarka;
+
+5) teikti sujungtus šio įstatymo 9 straipsnyje išvardytus duomenis, nustatant giminystės ir svainystės ryšius, šio įstatymo 9 straipsnio 4 dalyje nurodytiems subjektams.
+Papildyta straipsnio punktu:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 
 3. Vadovaujančioji registro tvarkymo įstaiga privalo:
 
@@ -149,19 +155,34 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. X-623](../../pakeitimai/2006/X-623.md), 2006-05-25, Žin., 2006, Nr. 65-2387 (2006-06-10), i. k. 1061010ISTA000X-623
 
-15) parašas.
+15) parašas;
 Papildyta straipsnio punktu:
 [Nr. X-623](../../pakeitimai/2006/X-623.md), 2006-05-25, Žin., 2006, Nr. 65-2387 (2006-06-10), i. k. 1061010ISTA000X-623
 
-2. Duomenys apie asmenis be pilietybės ir kitų valstybių piliečius, neturinčius leidimo nuolat gyventi Lietuvos Respublikoje, nurodyti šio straipsnio 1 dalyje, į registrą įrašomi, jeigu jie pagrįsti Lietuvos Respublikoje galiojančiais dokumentais; šio straipsnio 1 dalies 7-15 punktuose nurodyti duomenys nėra privalomi ir gali būti įrašyti į registrą, jeigu dokumentais yra pagrįsti visi šio straipsnio 1 dalies 1-6 punktuose nurodyti duomenys.
+16) asmens dokumento duomenys (rūšis, išdavusios valstybės kodas ir pavadinimas, serija ir numeris, išdavimo (keitimo) priežastis, išrašymo data ir data, iki kurios galioja asmens dokumentas, išdavimo data, galiojimo (negaliojimo) būklė, negaliojimo priežastis ir data, ar asmens dokumentas grąžintas, ar negrąžintas);
+Papildyta straipsnio punktu:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
+
+17) prašymų gauti asmens dokumentus duomenys (registracijos numeris ir data, prašymą priėmusios įstaigos kodas ir pavadinimas);
+Papildyta straipsnio punktu:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
+
+18) civilinės būklės aktų įrašų duomenys (rūšis, įrašo pagrindas, įrašo vieta ir data, numeris, papildymo ar pakeitimo pagrindas, žyma apie liudijimo išdavimą, mirties vietovė, įraše įrašytos pastabos).
+Papildyta straipsnio punktu:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
+
+2. Duomenys apie asmenis be pilietybės ir kitų valstybių piliečius, neturinčius leidimo gyventi Lietuvos Respublikoje, nurodyti šio straipsnio 1 dalyje, į registrą įrašomi, jeigu jie pagrįsti Lietuvos Respublikoje galiojančiais dokumentais; šio straipsnio 1 dalies 7–12 punktuose nurodyti duomenys nėra privalomi ir į registrą įrašomi, jeigu dokumentais pagrįsti visi šio straipsnio 1 dalies 1–6 punktuose nurodyti duomenys; šio straipsnio 1 dalies 13–15 punktuose nurodyti duomenys apie asmenis be pilietybės ir kitų valstybių piliečius įrašomi, jeigu jie pagrįsti Lietuvos Respublikoje išduotais dokumentais.
 Straipsnio dalies pakeitimai:
 [Nr. X-623](../../pakeitimai/2006/X-623.md), 2006-05-25, Žin., 2006, Nr. 65-2387 (2006-06-10), i. k. 1061010ISTA000X-623
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 
 3. Šio įstatymo 9 straipsnio 1 dalies 13-15 punktuose nurodyti duomenys gali būti teikiami tik teisėtvarkos bei asmens tapatybę patvirtinančius dokumentus išduodančioms institucijoms.
 Papildyta straipsnio dalimi:
 [Nr. X-623](../../pakeitimai/2006/X-623.md), 2006-05-25, Žin., 2006, Nr. 65-2387 (2006-06-10), i. k. 1061010ISTA000X-623
 
-4. Registre tvarkomi dokumentų, kurių pagrindu daromi įrašai registre, duomenys.
+4. Giminystės ir svainystės ryšių duomenys pagal vienkartinį prašymą, nurodžius konkretų asmens duomenų naudojimo tikslą, gali būti teikiami teisėtvarkos subjektams – nustatytoms funkcijoms atlikti; Seimo komisijoms – įstatymų, Seimo nutarimų nustatyta tvarka pavestiems uždaviniams įgyvendinti. Giminystės ryšių duomenys gali būti teikiami Vyriausiajai tarnybinės etikos komisijai – jos tiesioginėms funkcijoms atlikti; notarams – paveldėjimo byloms tvarkyti ir nustatyti, ar nėra įstatymų nustatytų apribojimų sudaryti sandorius su artimaisiais giminaičiais; asmenims, kuriems įstatymų nustatyta teisė spręsti Lietuvos Respublikos pilietybės klausimus, – sprendimams šiais klausimais priimti.
+Straipsnio dalies pakeitimai:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. X-623](../../pakeitimai/2006/X-623.md), 2006-05-25, Žin., 2006, Nr. 65-2387 (2006-06-10), i. k. 1061010ISTA000X-623
 
@@ -176,7 +197,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 2. Teikiami registrui duomenys turi būti pagrįsti dokumentais. Duomenys apie asmenį renkami, į registrą įrašomi ir atnaujinami registro nuostatuose nustatyta tvarka.
 
-3. Teritorinės registro tvarkymo įstaigos renka asmens duomenis, teikia juos registro duomenų centrinei bazei, šios bazės duomenų pagrindu išduoda pažymėjimus ir teikia duomenis nuostatuose nustatyta tvarka.
+3. Teritorinės registro tvarkymo įstaigos renka asmens duomenis, teikia juos registro duomenų centrinei bazei, šios bazės duomenų pagrindu išduoda dokumentus ir teikia duomenis nuostatuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 
 4. Registro duomenys kaupiami ir apdorojami registro duomenų centrinėje bazėje.
 
@@ -186,7 +209,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 1. Registro duomenys naudojami ir skelbiami vadovaujantis šiuo įstatymu, Lietuvos Respublikos valstybės registrų, Asmens duomenų teisinės apsaugos įstatymais, registro nuostatais.
 
-2. Lietuvos Respublikos valstybės valdžios ir valdymo institucijos, vietos savivaldos institucijos ir valstybės registrus ar informacines sistemas tvarkančios institucijos, savo funkcijoms atlikti naudojančios šio įstatymo 9 straipsnyje išvardytus asmens duomenis, privalo juos atnaujinti pagal registro duomenis.
+2. Valstybės registrus ar informacines sistemas tvarkančios institucijos, kitos Lietuvos Respublikos valstybės ir savivaldybių institucijos ir įstaigos, savo funkcijoms atlikti naudojančios šio įstatymo 9 straipsnyje išvardytus asmens duomenis, privalo juos atnaujinti pagal registro duomenis.
+Straipsnio dalies pakeitimai:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 
 3. Šio straipsnio 2 dalyje išvardytos institucijos asmens dokumentus, kuriuose įrašomi asmens duomenys, išduoda remdamosi registro duomenų centrinės bazės duomenimis. Šių institucijų išduodamų asmens dokumentų duomenys turi atitikti registro duomenų centrinės bazės duomenis. Už tai atsako konkrečius asmens dokumentus išduodanti institucija.
 
@@ -194,7 +219,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. X-623](../../pakeitimai/2006/X-623.md), 2006-05-25, Žin., 2006, Nr. 65-2387 (2006-06-10), i. k. 1061010ISTA000X-623
 
-5. Registrą tvarkančių įstaigų teikiami pažymėjimai su asmens duomenimis turi juridinę galią.
+5. Registrą tvarkančių įstaigų teikiami dokumentai su asmens duomenimis turi juridinę galią.
+Straipsnio dalies pakeitimai:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 
 12 straipsnis. Asmens, kurio duomenys tvarkomi registre, pagrindinės teisės
 
@@ -202,7 +229,9 @@ Straipsnio dalies pakeitimai:
 
 2. Asmuo, kurio duomenys įrašyti registre, pateikęs asmens dokumentą registro nuostatų nustatyta tvarka, turi teisę:
 
-1) susipažinti ir gauti pažymėjimą su savo, savo nepilnamečių vaikų ir įvaikių, taip pat asmenų, kuriems paskirta globa ar rūpyba, duomenimis;
+1) susipažinti ir gauti dokumentą su savo, savo nepilnamečių vaikų ir įvaikių, taip pat asmenų, kuriems paskirta globa ar rūpyba, duomenimis;
+Straipsnio punkto pakeitimai:
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
 
 2) reikalauti patikslinti registre netikslius savo, savo nepilnamečių vaikų ir įvaikių, taip pat asmenų, kuriems paskirta globa ar rūpyba, duomenis;
 
@@ -273,3 +302,8 @@ Lietuvos Respublikos gyventojų registro įstatymo 9 straipsnio papildymo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-623](../../pakeitimai/2006/X-623.md), 2006-05-25, Žin., 2006, Nr. 65-2387 (2006-06-10), i. k. 1061010ISTA000X-623
 Lietuvos Respublikos gyventojų registro įstatymo 4, 9, 11 straipsnių pakeitimo ir papildymo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1069](../../pakeitimai/2007/X-1069.md), 2007-04-03, Žin., 2007, Nr. 43-1631 (2007-04-19), i. k. 1071010ISTA00X-1069
+Lietuvos Respublikos gyventojų registro įstatymo 4, 7, 9, 10, 11, 12 straipsnių pakeitimo ir papildymo įstatymas
