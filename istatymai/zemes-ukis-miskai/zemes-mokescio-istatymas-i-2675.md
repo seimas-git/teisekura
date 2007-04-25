@@ -51,10 +51,11 @@ Straipsnio dalies pakeitimai:
 
 6 straipsnis.
 
-Nuo žemės mokesčio atleidžiami žemės savininkai – asmenys, kuriems nustatytas 0–40 procentų darbingumo lygis (iki 2007 m. birželio 30 d. – ir I bei II grupės invalidai), asmenys, sukakę senatvės pensijos amžių, ir nepilnamečiai vaikai, kai minėtų savininkų šeimose apmokestinamojo laikotarpio pradžioje nėra darbingų asmenų ir jiems priklausančio žemės sklypo dydis neviršija savivaldybių tarybų nustatytų neapmokestinamųjų dydžių.
+Nuo žemės mokesčio atleidžiami žemės savininkai – asmenys, kuriems nustatytas 0–40 procentų darbingumo lygis (iki 2007 m. birželio 30 d. – ir I bei II grupės invalidai), asmenys, sukakę senatvės pensijos amžių, ir nepilnamečiai vaikai, kai minėtų savininkų šeimose apmokestinamojo laikotarpio pradžioje nėra darbingų asmenų ir jiems priklausančio žemės sklypo plotas neviršija savivaldybių tarybų nustatyto neapmokestinamojo žemės sklypo dydžio. Žemės savininkui nuosavybės teise priklausantys keli žemės sklypai, esantys tos pačios savivaldybės teritorijos vietovėse (vietovėje), kurioms (kuriai) nustatytas vienodas neapmokestinamasis žemės sklypo dydis, laikomi vienu žemės sklypu.
 Straipsnio dalies pakeitimai:
 [Nr. I-944](../../pakeitimai/1995/I-944.md), 1995-06-13, Žin., 1995, Nr. 53-1299 (1995-06-28), i. k. 0951010ISTA000I-944
 [Nr. X-357](../../pakeitimai/2005/X-357.md), 2005-09-29, Žin., 2005, Nr. 121-4331 (2005-10-11), i. k. 1051010ISTA000X-357
+[Nr. X-1081](../../pakeitimai/2007/X-1081.md), 2007-04-05, Žin., 2007, Nr. 46-1716 (2007-04-26), i. k. 1071010ISTA00X-1081
 
 Teikiant lengvatą, prie darbingų asmenų nepriskiriami mokymo įstaigų dieninių skyrių moksleiviai bei studentai.
 
@@ -150,3 +151,8 @@ Lietuvos Respublikos žemės mokesčio įstatymo 6 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-470](../../pakeitimai/2005/X-470.md), 2005-12-22, Žin., 2005, Nr. 153-5640 (2005-12-31), i. k. 1051010ISTA000X-470
 Lietuvos Respublikos žemės mokesčio įstatymo 6, 11 straipsnių papildymo ir pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1081](../../pakeitimai/2007/X-1081.md), 2007-04-05, Žin., 2007, Nr. 46-1716 (2007-04-26), i. k. 1071010ISTA00X-1081
+Lietuvos Respublikos žemės mokesčio įstatymo 6 straipsnio pakeitimo įstatymas
