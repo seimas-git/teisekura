@@ -121,7 +121,10 @@ Straipsnio dalies pakeitimai:
 
 7 straipsnis. Su civiline krašto apsaugos tarnyba nesuderinama veikla
 
-Su civiline krašto apsaugos tarnyba nesuderinamos veiklos atvejus nustato Valstybės tarnybos įstatymo 17 straipsnis ir Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 73 straipsnio 6 dalis.
+Su civiline krašto apsaugos tarnyba nesuderinamos veiklos atvejus nustato Valstybės tarnybos įstatymo 17 straipsnis ir Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 73 straipsnio 6 dalis su 7 dalyje nurodyta išimtimi.
+
+Straipsnio pakeitimai:
+[Nr. X-1085](../../pakeitimai/2007/X-1085.md), 2007-04-12, Žin., 2007, Nr. 46-1719 (2007-04-26), i. k. 1071010ISTA00X-1085
 
 8 straipsnis. Kvalifikacinių kategorijų suteikimas statutiniams tarnautojams
 
@@ -382,3 +385,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-420](../../pakeitimai/2005/X-420.md), 2005-11-22, Žin., 2005, Nr. 143-5182 (2005-12-08), i. k. 1051010ISTA000X-420
 Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 5 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1085](../../pakeitimai/2007/X-1085.md), 2007-04-12, Žin., 2007, Nr. 46-1719 (2007-04-26), i. k. 1071010ISTA00X-1085
+Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 7 straipsnio pakeitimo įstatymas
