@@ -67,6 +67,13 @@ Papildyta straipsnio dalimi:
 Straipsnio pakeitimai:
 [Nr. IX-2423](../../pakeitimai/2004/IX-2423.md), 2004-08-23, Žin., 2004, Nr. 135-4893 (2004-09-04), i. k. 1041010ISTA0IX-2423
 
+31 straipsnis. Lietuvos Respublikos adresų registro tvarkymas
+
+Lietuvos Respublikos adresų registrą tvarko vadovaujančioji registro tvarkymo įstaiga – Teisingumo ministerija ir registro tvarkymo įstaiga – valstybės įmonė Registrų centras (toliau – Lietuvos Respublikos adresų registro tvarkymo įstaiga).
+
+Papildyta straipsniu:
+[Nr. X-1240](../../pakeitimai/2007/X-1240.md), 2007-06-28, Žin., 2007, Nr. 81-3315 (2007-07-21), i. k. 1071010ISTA00X-1240
+
 II SKYRIUS
 LIETUVOS RESPUBLIKOS TERITORIJOS
 ADMINISTRACINIS SKIRSTYMAS
@@ -315,3 +322,8 @@ Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-307](../../pakeitimai/2005/X-307.md), 2005-07-05, Žin., 2005, Nr. 88-3284 (2005-07-21), i. k. 1051010ISTA000X-307
 Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatymo 1, 3, 6, 9, 10, 13 straipsnių pakeitimo ir papildymo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1240](../../pakeitimai/2007/X-1240.md), 2007-06-28, Žin., 2007, Nr. 81-3315 (2007-07-21), i. k. 1071010ISTA00X-1240
+Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatymo papildymo 3-1 straipsniu įstatymas
