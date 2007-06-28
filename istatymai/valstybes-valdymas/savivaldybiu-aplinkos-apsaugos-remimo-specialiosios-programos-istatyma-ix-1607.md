@@ -27,9 +27,17 @@ Specialiosios programos finansavimo šaltiniai:
 
 2) medžioklės plotų naudotojų 70 procentų mokamo mokesčio už medžiojamųjų gyvūnų išteklių naudojimą;
 
-3) savanoriškos juridinių ir fizinių asmenų įmokos ;
+3) lėšos, gautos kaip želdinių atkuriamosios vertės kompensacija;
+Papildyta straipsnio punktu:
+[Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
 
-4) kitos teisėtai gautos lėšos.
+4) savanoriškos juridinių ir fizinių asmenų įmokos ;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
+
+5) kitos teisėtai gautos lėšos.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
 
 4 straipsnis. Specialiosios programos lėšų naudojimas
 
@@ -43,9 +51,17 @@ Straipsnio punkto pakeitimai:
 
 3) finansiškai remti miško sklypų, kuriuose medžioklė nėra uždrausta, savininkus, valdytojus ir naudotojus, įgyvendinančius žalos prevencijos priemones, kuriomis jie siekia išvengti medžiojamųjų gyvūnų daromos žalos miškui (želdinių apdorojimas repelentais, aptvėrimas tvoromis ar apsauginėmis juostomis, želdinių, gerinančių laukinių gyvūnų natūralias mitybos sąlygas, veisimas ir kitos priemonės), įsigyti kartografinę ir kitą medžiagą, reikalingą pagal Medžioklės įstatymo reikalavimus rengiamiems medžioklės plotų vienetų sudarymo ar jų ribų pakeitimo projektams parengti – įplaukos pagal 3 straipsnio 2 punktą;
 
-4) kitoms aplinkos apsaugos priemonėms;
+4) želdynų kūrimui, želdinių veisimui, inventorizacijai;
+Papildyta straipsnio punktu:
+[Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
 
-5) savanoriškos juridinių ir fizinių asmenų įmokos naudojamos pagal mokėtojų pageidavimus.
+5) kitoms aplinkos apsaugos priemonėms;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
+
+6) savanoriškos juridinių ir fizinių asmenų įmokos naudojamos pagal mokėtojų pageidavimus.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
 
 2. Specialiosios programos lėšos, nepanaudotos einamaisiais biudžetiniais metais, naudojamos kitiems metams numatytoms priemonėms finansuoti.
 
@@ -75,3 +91,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1981](../../pakeitimai/2004/IX-1981.md), 2004-01-27, Žin., 2004, Nr. 25-754 (2004-02-14), i. k. 1041010ISTA0IX-1981
 Lietuvos Respublikos savivaldybių aplinkos apsaugos rėmimo Specialiosios programos įstatymo 4 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
+Lietuvos Respublikos savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo 3 ir 4 straipsnių pakeitimo ir papildymo įstatymas
