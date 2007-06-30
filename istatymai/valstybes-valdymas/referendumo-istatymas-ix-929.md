@@ -458,7 +458,9 @@ RINKĖJŲ SĄRAŠAI IR REFERENDUMO DOKUMENTAI
 
 1. Į Lietuvos Respublikos rinkėjų sąrašą įrašomi visi rinkimų teisę turintys piliečiai pagal pilietybę patvirtinančio dokumento (paso arba asmens tapatybės kortelės) duomenis ir Lietuvos Respublikos gyventojų registrą.
 
-2. Valstybės institucijos, išduodančios Lietuvos Respublikos pilietybę patvirtinančius dokumentus, tvarkančios piliečių gyvenamosios vietos deklaravimo duomenis, registruojančios piliečių mirtį ir pilietybės netekimą, taip pat yra atsakingos, kad Lietuvos Respublikos gyventojų registras laiku ir tinkamai būtų keičiamas ir tikslinamas. Pagal Lietuvos Respublikos gyventojų registro duomenis sudaryti sąrašai yra išankstiniai.
+2. Valstybės ir savivaldybių institucijos ir įstaigos, išduodančios Lietuvos Respublikos pilietybę patvirtinančius dokumentus, tvarkančios piliečių gyvenamosios vietos deklaravimo duomenis, registruojančios piliečių mirtį ir pilietybės netekimą, taip pat yra atsakingos, kad Lietuvos Respublikos gyventojų registras laiku ir tinkamai būtų keičiamas ir tikslinamas. Pagal Lietuvos Respublikos gyventojų registro duomenis sudaryti sąrašai yra išankstiniai.
+Straipsnio dalies pakeitimai:
+[Nr. X-398](../../pakeitimai/2005/X-398.md), 2005-11-17, Žin., 2005, Nr. 143-5172 (2005-12-08), i. k. 1051010ISTA000X-398
 
 3. Rinkėjų sąrašų sudarymą, tikslinimą ir tvarkymą organizuoja Vyriausioji rinkimų komisija, remdamasi valstybės, savivaldybių institucijų ir miestų, rajonų referendumo komisijų teikiama informacija.
 
@@ -988,3 +990,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1349](../../pakeitimai/2003/IX-1349.md), 2003-02-25, Žin., 2003, Nr. 21-874 (2003-02-27), i. k. 1031010ISTA0IX-1349
 Lietuvos Respublikos referendumo įstatymo 7, 11, 13, 35, 43, 50, 51, 54, 78 straipsnių pakeitimo ir papildymo bei įstatymo papildymo 78(1) straipsniu įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-398](../../pakeitimai/2005/X-398.md), 2005-11-17, Žin., 2005, Nr. 143-5172 (2005-12-08), i. k. 1051010ISTA000X-398
+Lietuvos Respublikos referendumo įstatymo 34 straipsnio pakeitimo įstatymas
