@@ -534,6 +534,13 @@ Kai augalo veislės licenciją gali išduoti tik Bendrijos augalų veislių tarn
 Papildyta straipsniu:
 [Nr. X-287](../../pakeitimai/2005/X-287.md), 2005-06-30, Žin., 2005, Nr. 85-3135 (2005-07-14), i. k. 1051010ISTA000X-287
 
+381 straipsnis. Priverstinė licencija dėl farmacijos produktų
+
+Priverstines licencijas pagal 2006 m. gegužės 17 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 816/2006 dėl patentų, susijusių su farmacijos produktų, eksportuojamų į šalis, turinčias problemų visuomenės sveikatos srityje, gamyba, priverstinio licencijavimo išduoda Vyriausybės įgaliota kompetentinga institucija.
+
+Papildyta straipsniu:
+[Nr. X-1119](../../pakeitimai/2007/X-1119.md), 2007-05-10, Žin., 2007, Nr. 55-2129 (2007-05-19), i. k. 1071010ISTA00X-1119
+
 VI SKIRSNIS
 PRIVERSTINĖ LICENCIJA
 
