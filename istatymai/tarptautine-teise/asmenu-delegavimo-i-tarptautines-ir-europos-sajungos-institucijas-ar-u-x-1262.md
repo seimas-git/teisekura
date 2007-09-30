@@ -1,6 +1,4 @@
-LIETUVOS RESPUBLIKOS
-ASMENŲ DELEGAVIMO Į TARPTAUTINES IR EUROPOS SĄJUNGOS INSTITUCIJAS AR UŽSIENIO VALSTYBIŲ INSTITUCIJAS
-Į S T A T Y M A S
+LIETUVOS RESPUBLIKOS ASMENŲ DELEGAVIMO Į TARPTAUTINES IR EUROPOS SĄJUNGOS INSTITUCIJAS AR UŽSIENIO VALSTYBIŲ INSTITUCIJAS ĮSTATYMAS
 
 2007 m. liepos 4 d. Nr. X-1262
 Vilnius
@@ -272,4 +270,4 @@ Lietuvos Respublikos Vyriausybė iki 2007 m. spalio 1 d. parengia ir priima teis
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
