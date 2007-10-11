@@ -130,7 +130,9 @@ Straipsnio dalies pakeitimai:
 
 4. Tuo atveju, kai šio straipsnio 2 dalyje nurodytuose viešuosiuose juridiniuose asmenyse yra patvirtinta mažiau kaip 200 pareigybių (etatų), juose steigėjo (steigėjų) arba Vyriausybės sprendimu gali būti įsteigta vidaus audito tarnyba arba vidaus auditą atlieka viešojo juridinio asmens steigėjo vidaus audito tarnyba. Kai viešojo juridinio asmens steigėjas (steigėjai) nėra viešasis juridinis asmuo, perdavęs valdyti, naudoti valstybės arba savivaldybės turtą bei juo disponuoti, vidaus auditą atlieka viešojo juridinio asmens, perdavusio valstybės arba savivaldybės turtą, vidaus audito tarnyba. Kai viešąjį juridinį asmenį yra įsteigę keli steigėjai, viešojo juridinio asmens vidaus auditą atlieka steigėjų bendru sprendimu paskirta viešojo juridinio asmens vidaus audito tarnyba.
 
-5. Centralizuotą vidaus audito tarnybą sudaro ne mažiau kaip 2 pareigybės. Centralizuotą vidaus audito tarnybą kaip departamentą sudaro ne mažiau kaip 3 skyriai.
+5. Neteko galios nuo 2008-01-01
+Straipsnio dalies naikinimas:
+[Nr. X-1293](../../pakeitimai/2007/X-1293.md), 2007-10-11, Žin. 2007, Nr. 110-4489 (2007-10-25), i. k. 1071010ISTA00X-1293
 Papildyta straipsnio dalimi:
 [Nr. X-806](../../pakeitimai/2006/X-806.md), 2006-09-14, Žin., 2006, Nr. 107-4044 (2006-10-06), i. k. 1061010ISTA000X-806
 Straipsnio dalies pakeitimai:
