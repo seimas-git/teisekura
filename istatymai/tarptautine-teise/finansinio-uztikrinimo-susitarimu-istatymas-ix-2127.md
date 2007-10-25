@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2004, Nr. 61-2183, i. k. 1041010ISTA0IX-2127
+
 LIETUVOS RESPUBLIKOS FINANSINIO UŽTIKRINIMO SUSITARIMŲ Į S T A T Y M A S
 2004 m. balandžio 15 d. Nr. IX-2127
 Vilnius
@@ -103,7 +105,11 @@ BENDROSIOS NUOSTATOS
 
 8) asmuo, išskyrus fizinius asmenis, veikiantis kaip šios dalies 1–7 punktuose nurodytų vieno ar daugiau asmenų arba institucijų, turinčių obligacijų ar kitų skolos vertybinių popierių, įgaliotinis, patikėtinis ar atstovas;
 
-9) asmuo, išskyrus fizinius asmenis, su sąlyga, kad kita šalis yra subjektas, nurodytas šios dalies 1–8 punktuose.
+9) asmuo, išskyrus fizinius asmenis, su sąlyga, kad kita šalis yra subjektas, nurodytas šios dalies 1–8 punktuose;
+
+10) uždaro tipo investicinė bendrovė.
+Papildyta straipsnio punktu:
+[Nr. X-1309](../../pakeitimai/2007/X-1309.md), 2007-10-25, Žin., 2007, Nr. 117-4778 (2007-11-15), i. k. 1071010ISTA00X-1309
 
 3. Šis Įstatymas netaikomas teisėms, kurias asmuo gali turėti turto, pateikto kaip finansinis užstatas, atžvilgiu ir kurios atsiranda ne pagal finansinio užtikrinimo susitarimo sąlygas ir ne pagal teisės aktų nuostatą, susijusią su likvidavimo procedūra arba reorganizavimo priemonėmis.
 
@@ -289,3 +295,10 @@ priedas
 Europos Parlamento ir Tarybos 2002 m. birželio 6 d. direktyva 2002/47/EB dėl susitarimų dėl finansinio įkaito.
 
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1309](../../pakeitimai/2007/X-1309.md), 2007-10-25, Žin., 2007, Nr. 117-4778 (2007-11-15), i. k. 1071010ISTA00X-1309
+Lietuvos Respublikos finansinio užtikrinimo susitarimų įstatymo 3 straipsnio papildymo įstatymas
