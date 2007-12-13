@@ -14,7 +14,10 @@ Vilnius
 
 2 straipsnis. Fondo steigėjas, valdytojas ir administratorius
 
-Fondo steigėja yra Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė), valdytoja – Lietuvos Respublikos ūkio ministerija, administratorė – Vyriausybės įgaliota institucija.
+Fondo steigėja yra Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė), valdytoja – Lietuvos Respublikos ūkio ministerija, administratorės – valstybės įmonė Energetikos agentūra ir viešoji įstaiga Ignalinos atominės elektrinės regiono plėtros agentūra.
+
+Straipsnio pakeitimai:
+[Nr. X-1374](../../pakeitimai/2007/X-1374.md), 2007-12-13, Žin., 2007, Nr. 140-5753 (2007-12-29), i. k. 1071010ISTA00X-1374
 
 3 straipsnis. Fondo lėšos
 
@@ -96,3 +99,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-710](../../pakeitimai/2006/X-710.md), 2006-06-22, Žin., 2006, Nr. 77-2960 (2006-07-14), i. k. 1061010ISTA000X-710
 Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondo įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1374](../../pakeitimai/2007/X-1374.md), 2007-12-13, Žin., 2007, Nr. 140-5753 (2007-12-29), i. k. 1071010ISTA00X-1374
+Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondo įstatymo 2 straipsnio pakeitimo įstatymas
