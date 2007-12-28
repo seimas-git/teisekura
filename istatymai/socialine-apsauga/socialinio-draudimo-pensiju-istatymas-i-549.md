@@ -53,6 +53,9 @@ sutartyse.
 Asmenys, draudžiami valstybiniu socialiniu pensijų draudimu
 1. Valstybiniu socialiniu pensijų
 draudimu privalomai draudžiami:
+
+1 ir 2
+punktų redakcija iki 2008 m. sausio 1 d.:
 1) asmenys, dirbantys pagal darbo
 sutartis pas juridinius ar fizinius asmenis, kandidatai į notarus (asesoriai),
 asmenys, gaunantys darbo užmokestį ir einantys narystės pagrindu renkamąsias
@@ -65,6 +68,13 @@ nurodyti valstybės politikai, teisėjai, valstybės pareigūnai, valstybės
 tarnautojai (išskyrus valstybės tarnautojus, nurodytus šios dalies 3 ir 5
 punktuose), taip pat gaunantys darbo užmokestį Seimo, Seimo Pirmininko,
 Respublikos Prezidento ar Ministro Pirmininko skiriami į pareigas asmenys;
+1 ir 2
+punktų redakcija nuo 2008 m. sausio 1 d.:
+1) asmenys, nurodyti Valstybinio socialinio draudimo
+įstatymo 4 straipsnio 1 dalies 1 punkte;
+2) asmenys, nurodyti Valstybinio
+socialinio draudimo įstatymo 4 straipsnio 1 dalies 2 punkte;
+
 3) vidaus tarnybos sistemos pareigūnai,
 Specialiųjų tyrimų tarnybos ir Kalėjimų departamento prie Lietuvos Respublikos
 teisingumo ministerijos bei jam pavaldžių įstaigų ir įmonių pareigūnai;
@@ -72,24 +82,47 @@ teisingumo ministerijos bei jam pavaldžių įstaigų ir įmonių pareigūnai;
 karo tarnybos kariai ir Antrajame operatyvinių tarnybų departamente prie Krašto
 apsaugos ministerijos civilinę krašto apsaugos tarnybą atliekantys statutiniai
 tarnautojai;
-5) Valstybės saugumo departamento
-sistemos pareigūnai;
+5) Valstybės saugumo departamento sistemos
+pareigūnai;
+
+6 punkto
+redakcija iki 2008 m. sausio 1 d.:
 6) nesukakę senatvės pensijos amžiaus ir
 negaunantys pajamų, susijusių su darbo santykiais, valstybės tarnautojų
 ir profesinės karo tarnybos karių sutuoktiniai – tuo laikotarpiu, kai jie
 gyvena užsienyje kartu su valstybės tarnautoju, jeigu valstybės tarnautojas
 perkeltas į pareigas Lietuvos Respublikos diplomatinėje atstovybėje,
 konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės
-organizacijos, užsienio valstybės institucijoje, tarptautinėje organizacijoje ar institucijoje, Europos Sąjungos institucijoje
-ar įstaigoje, Europos Komisijos ar Tarybos įsteigtoje institucijoje, Europos
-Komisijos ir Europos Sąjungos valstybių narių bendrai įsteigtoje organizacijoje
-(konsorciume), civilinėje tarptautinėje operacijoje ar misijoje,
-pasiųstas dirbti į specialiąją misiją, ar kai jie gyvena kartu su profesinės
-karo tarnybos kariu, jeigu profesinės karo tarnybos karys paskirtas atlikti karo
-tarnybą Lietuvos Respublikos diplomatinėje atstovybėje, konsulinėje įstaigoje,
-Lietuvos Respublikos atstovybėje prie tarptautinės organizacijos, užsienio
-valstybės ar tarptautinėje karinėje ar
-gynybos institucijoje;
+organizacijos, užsienio valstybės institucijoje, tarptautinėje organizacijoje ar institucijoje, Europos Sąjungos
+institucijoje ar įstaigoje, Europos Komisijos ar Tarybos įsteigtoje
+institucijoje, Europos Komisijos ir Europos Sąjungos valstybių narių bendrai
+įsteigtoje organizacijoje (konsorciume), civilinėje tarptautinėje operacijoje
+ar misijoje, pasiųstas dirbti į specialiąją misiją, ar kai jie gyvena
+kartu su profesinės karo tarnybos kariu, jeigu profesinės karo tarnybos karys
+paskirtas atlikti karo tarnybą Lietuvos Respublikos diplomatinėje atstovybėje,
+konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės
+organizacijos, užsienio valstybės ar tarptautinėje
+karinėje ar gynybos institucijoje;
+6 punkto
+redakcija nuo 2008 m. sausio 1 d.:
+6) nesukakę senatvės pensijos amžiaus ir
+negaunantys pajamų, susijusių su darbo santykiais, valstybės tarnautojų ir
+profesinės karo tarnybos karių bei deleguotų asmenų sutuoktiniai – tuo
+laikotarpiu, kai jie gyvena užsienyje kartu su valstybės tarnautoju ar
+deleguotu asmeniu, jeigu pastarasis asmuo deleguotas ar valstybės tarnautojas
+perkeltas į pareigas Lietuvos Respublikos diplomatinėje atstovybėje,
+konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės
+organizacijos, tarptautinėje ar Europos Sąjungos institucijoje, ar užsienio valstybės
+institucijoje, pasiųstas dirbti į specialiąją misiją, ar kai jie gyvena kartu
+su profesinės karo tarnybos kariu, jeigu profesinės karo tarnybos karys
+paskirtas atlikti karo tarnybą Lietuvos Respublikos diplomatinėje atstovybėje,
+konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės
+organizacijos, užsienio valstybės ar tarptautinėje karinėje ar gynybos
+institucijoje. Deleguotų asmenų sutuoktiniai draudžiami tik tuo atveju, jei
+deleguotam asmeniui darbo užmokestį ir jo
+socialinio draudimo įmokas moka asmenį delegavusi Lietuvos Respublikos
+deleguojančioji institucija;
+
 7) Lietuvos Respublikos kariuomenės
 privalomosios pradinės karo tarnybos kariai ir asmenys, atliekantys
 alternatyviąją krašto apsaugos tarnybą;
@@ -116,6 +149,9 @@ iki trejų metų;
 pripažintų religinių bendruomenių ir bendrijų dvasininkai ir tik vienuolyne
 dirbantys vienuoliai;
 12) nesukakę senatvės pensijos amžiaus vienas iš neįgalaus asmens, kuriam nustatytas specialusis nuolatinės slaugos poreikis, tėvų (įtėvių) arba asmuo, nustatyta tvarka paskirtas šio neįgalaus asmens globėju arba rūpintoju, slaugantis namuose nurodytą neįgalų asmenį. Ši nuostata taip pat taikoma vienam iš tėvų, globėjui ar rūpintojui, slaugančiam namuose visiškos negalios invalidą, pripažintą tokiu iki 2005 m. liepos 1 d.
+
+2 dalies
+redakcija iki 2008 m. sausio 1 d.:
 2. Šio straipsnio 1 dalies 7 punkte,
 taip pat 10–12 punktuose nurodyti asmenys valstybiniu socialiniu pensijų
 draudimu privalomai draudžiami valstybės lėšomis Vyriausybės ar jos įgaliotos
@@ -124,6 +160,18 @@ punkte, privalomai draudžiami valstybės lėšomis tik tuo atveju, kai negauna
 jiems patiems priklausančios valstybinės socialinio draudimo pensijos,
 valstybinės pensijos, šalpos pensijos, socialinės pensijos arba šalpos pensijos
 už invalidų slaugą namuose.
+2 dalies
+redakcija nuo 2008 m. sausio 1 d.:
+2. Šio straipsnio 1 dalies 7 punkte, taip pat 10–12
+punktuose nurodyti asmenys valstybiniu socialiniu pensijų draudimu privalomai
+draudžiami valstybės lėšomis Vyriausybės ar jos įgaliotos institucijos
+nustatyta tvarka. Asmenys, nurodyti šio straipsnio 1 dalies 12 punkte,
+privalomai draudžiami valstybės lėšomis tik tuo atveju, kai negauna jiems
+patiems priklausančios valstybinės socialinio draudimo pensijos, išskyrus
+valstybinę socialinio draudimo našlių (maitintojo netekimo) pensiją,
+valstybinės pensijos, šalpos pensijos, socialinės pensijos arba šalpos pensijos
+už invalidų slaugą namuose.
+
 3. Kiti asmenys gali savanoriškai
 draustis valstybiniu socialiniu pensijų draudimu valstybinio socialinio
 draudimo fondo administravimo įstaigose, vykdančiose šį draudimą Vyriausybės
@@ -134,6 +182,7 @@ pakeitimai:
 Žin., 2005, Nr. 144-5235 (2005-12-10)
 [Nr. X-658](../../pakeitimai/2006/X-658.md), 2006-06-08,
 Žin., 2006, Nr. 72-2675 (2006-06-28)
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 3 straipsnis. Valstybinių socialinio draudimo pensijų skyrimo
 sąlygos
@@ -181,8 +230,8 @@ pensijas ar valstybines socialinio draudimo maitintojo netekimo pensijas už
 mirusį iki 1995 m. sausio 1 d. maitintoją ir tuo pat metu turintiems teisę
 gauti valstybinę socialinio draudimo senatvės, netekto darbingumo, invalidumo,
 ištarnauto laiko, našlių arba našlaičių pensiją, mokama jų pasirinkimu viena iš
-šių pensijų, išskyrus našlaičių pensiją, kuri mokama kartu su maitintojo
-netekimo pensija už kitą mirusį iki 1995 m. sausio 1 d. tėvą (motiną).
+šių pensijų, išskyrus našlaičių pensiją, kuri mokama kartu su maitintojo netekimo
+pensija už kitą mirusį iki 1995 m. sausio 1 d. tėvą (motiną).
 3. Asmenys, turintys teisę gauti
 valstybinę socialinio draudimo pensiją, nepraranda teisės gauti kitas
 valstybines pensijas, taip pat nevalstybines pensijas, jei įstatymai nenustato
@@ -223,20 +272,21 @@ laikotarpį.
 redakcija nuo 2008 m. sausio 1 d.:
 4. Papildoma valstybinės socialinio
 draudimo pensijos dalis suteikia papildomą pensinį aprūpinimą asmenims,
-išvardytiems 2 straipsnio 1 dalies 1–7 ir 10 punktuose, draustiems valstybiniu
-socialiniu pensijų draudimu, taip pat 2 straipsnio 1 dalies 8 punkte
-nurodytiems asmenims, jeigu jie privalomai draudžiasi valstybiniu socialiniu
-pensijų draudimu papildomai pensijos daliai gauti, atsižvelgiant į šių asmenų
-draudimo stažą ir draudžiamąsias pajamas, turėtas per draudimo (draudimosi)
-laikotarpį.
+išvardytiems 2 straipsnio 1 dalies 1–7, 10 ir 12 punktuose, draustiems
+valstybiniu socialiniu pensijų draudimu, taip pat 2 straipsnio 1 dalies 8
+punkte nurodytiems asmenims, jeigu jie privalomai draudžiasi valstybiniu
+socialiniu pensijų draudimu papildomai pensijos daliai gauti, atsižvelgiant į
+šių asmenų draudimo stažą ir draudžiamąsias pajamas, turėtas per draudimo
+(draudimosi) laikotarpį.
 
 5. Priedas už stažo metus suteikia
-papildomą pensinį aprūpinimą asmenims, įgijusiems didesnį kaip 30 metų valstybinio
-socialinio pensijų draudimo stažą.
+papildomą pensinį aprūpinimą asmenims, įgijusiems didesnį kaip 30 metų
+valstybinio socialinio pensijų draudimo stažą.
 Straipsnio pakeitimai:
 [Nr. X-658](../../pakeitimai/2006/X-658.md), 2006-06-08,
 Žin., 2006, Nr. 72-2675 (2006-06-28)
 [Nr. X-1115](../../pakeitimai/2007/X-1115.md), 2007-05-10, Žin., 2007, Nr. 59-2277 (2007-05-29)
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 KETVIRTASIS
 SKIRSNIS
@@ -281,20 +331,19 @@ laikotarpiai prilyginami asmens valstybinio socialinio pensijų draudimo stažui
 įgytam dirbant pagal darbo sutartį, narystės ar tarnybos pagrindu, nuo 2005 m. sausio 1 d.
 3 dalies
 redakcija nuo 2008 m. sausio 1 d.:
-3. Asmenų, išvardytų
-2 straipsnio 1 dalies 6, 7 ir 10 punktuose, draudimo valstybiniu socialiniu
-pensijų draudimu laikotarpiai yra prilyginami asmens valstybinio socialinio
-pensijų draudimo stažui, įgytam dirbant pagal darbo sutartį, narystės ar
-tarnybos pagrindu. Šiam stažui taip pat prilyginami laikotarpiai, kuriais 2
-straipsnio 1 dalies 8 punkte nurodyti asmenys privalomai draudėsi valstybiniu
-socialiniu pensijų draudimu papildomai pensijos daliai gauti. Asmenims,
-išvardytiems 2 straipsnio 1 dalies 7 punkte, draudimo valstybiniu socialiniu
-pensijų draudimu laikotarpiai prilyginami asmens valstybinio socialinio pensijų
-draudimo stažui, įgytam dirbant pagal darbo sutartį, narystės ar tarnybos
-pagrindu, nuo 2005 m. sausio 1 d. Asmenims, išvardytiems 2 straipsnio 1 dalies 10
-punkte, draudimo valstybiniu socialiniu pensijų draudimu laikotarpiai
+3. Asmenų, išvardytų 2 straipsnio 1 dalies 6, 7, 10 ir
+12 punktuose, draudimo valstybiniu socialiniu pensijų draudimu laikotarpiai yra
 prilyginami asmens valstybinio socialinio pensijų draudimo stažui, įgytam
-dirbant pagal darbo sutartį, narystės ar tarnybos pagrindu, nuo 2008 m. sausio 1 d.
+dirbant pagal darbo sutartį, narystės ar tarnybos pagrindu. Šiam stažui taip
+pat prilyginami laikotarpiai, kuriais 2 straipsnio 1 dalies 8 punkte nurodyti
+asmenys privalomai draudėsi valstybiniu socialiniu pensijų draudimu papildomai
+pensijos daliai gauti. Asmenims, išvardytiems 2 straipsnio 1 dalies 7 punkte,
+draudimo valstybiniu socialiniu pensijų draudimu laikotarpiai prilyginami
+asmens valstybinio socialinio pensijų draudimo stažui, įgytam dirbant pagal
+darbo sutartį, narystės ar tarnybos pagrindu, nuo 2005 m. sausio 1 d. Asmenims, išvardytiems 2 straipsnio 1 dalies 10 ir 12 punktuose, draudimo
+valstybiniu socialiniu pensijų draudimu laikotarpiai prilyginami asmens
+valstybinio socialinio pensijų draudimo stažui, įgytam dirbant pagal darbo
+sutartį, narystės ar tarnybos pagrindu, nuo 2008 m. sausio 1 d.
 
 4. Valstybinių
 socialinio draudimo invalidumo ir netekto darbingumo pensijų, paskirtų pagal šį
@@ -326,17 +375,28 @@ draudžiami tik valstybinei socialinio draudimo bazinei pensijai.
 6 dalies
 redakcija nuo 2008 m. sausio 1 d.:
 6. Asmenų, išvardytų 2 straipsnio 1
-dalies 11 ir 12 punktuose, privalomojo draudimo valstybiniu socialiniu pensijų
-draudimu valstybės lėšomis laikotarpiai yra prilyginami asmens valstybinio
-socialinio pensijų draudimo stažui, įgytam dirbant savarankiškai. Šiam stažui
-taip pat prilyginami 2 straipsnio 1 dalies 7 punkte nurodytos tarnybos
+dalies 11 punkte, privalomojo draudimo valstybiniu socialiniu pensijų draudimu
+valstybės lėšomis laikotarpiai yra prilyginami asmens valstybinio socialinio
+pensijų draudimo stažui, įgytam dirbant savarankiškai. Šiam stažui taip pat
+prilyginami 2 straipsnio 1 dalies 7 punkte nurodytų asmenų tarnybos
 laikotarpiai, buvę iki 2005 m. sausio 1 d., kai tuo metu galiojusių teisės aktų
 nustatyta tvarka privalomosios nuolatinės pradinės karo tarnybos ir
 alternatyviosios krašto apsaugos tarnybos kariai valstybės lėšomis buvo
-draudžiami tik valstybinei socialinio draudimo bazinei pensijai.
+draudžiami tik valstybinei socialinio draudimo bazinei pensijai, 2 straipsnio 1
+dalies 10 punkte nurodytų asmenų vaiko iki trejų metų auginimo laikotarpiai,
+buvę iki 2008 m. sausio 1 d., kai tuo metu galiojusių teisės aktų nustatyta
+tvarka šeimos pasirinkimu motina (įmotė), tėvas (įtėvis), faktiškai auginantis vaiką,
+arba vaiko globėjas, auginantys vaiką iki trejų metų, valstybės lėšomis buvo
+draudžiami tik valstybinei socialinio draudimo bazinei pensijai, ir 2
+straipsnio 1 dalies 12 punkte nurodytų asmenų neįgalaus asmens slaugos
+laikotarpiai, buvę iki 2008 m. sausio 1 d., kai tuo metu galiojusių teisės aktų
+nustatyta tvarka neįgalų asmenį namuose slaugantys vienas iš neįgalaus asmens
+tėvų (įtėvių), globėjas arba rūpintojas valstybės lėšomis buvo draudžiami tik
+valstybinei socialinio draudimo bazinei pensijai.
 Straipsnio pakeitimai:
 [Nr. X-658](../../pakeitimai/2006/X-658.md), 2006-06-08,
 Žin., 2006, Nr. 72-2675 (2006-06-28)
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 9 straipsnis.
 Valstybinio socialinio pensijų draudimo stažo, kai buvo dirbta pagal darbo
@@ -353,8 +413,8 @@ valstybinio socialinio pensijų draudimo stažą, įgytą dirbant pagal darbo
 sutartį, narystės ar tarnybos pagrindu, įskaitomi visi mėnesiai iki išėjimo į
 pensiją, jei uždarbis ir kitos pajamos, nuo kurių buvo įmokėtos ar turėjo būti
 įmokėtos privalomos valstybinio socialinio pensijų draudimo įmokos, yra ne
-mažesnės už minimalaus darbo užmokesčio per visus šiuos mėnesius sumą. Priešingu
-atveju išėjimo į pensiją metų stažas laikomas proporcingai mažesniu.
+mažesnės už minimalaus darbo užmokesčio per visus šiuos mėnesius sumą.
+Priešingu atveju išėjimo į pensiją metų stažas laikomas proporcingai mažesniu.
 3. Šio straipsnio 1 ir 2 dalyse
 nustatytais atvejais valstybinio socialinio pensijų draudimo stažui
 apskaičiuoti taikoma stažo įgijimo metais galiojusi minimalioji mėnesinė alga,
@@ -371,8 +431,8 @@ laiką, kurį asmuo gavo valstybinę socialinio draudimo invalidumo ar netekto
 darbingumo pensiją
 Kalendorinių ar
 išėjimo į senatvės pensiją metų, kuriais asmuo gavo invalidumo ar netekto
-darbingumo pensiją, stažas, įgytas dirbant pagal darbo sutartį, narystės ar tarnybos
-pagrindu, apskaičiuojamas taip:
+darbingumo pensiją, stažas, įgytas dirbant pagal darbo sutartį, narystės ar
+tarnybos pagrindu, apskaičiuojamas taip:
 1) jeigu asmuo tais metais
 neturėjo darbo užmokesčio ir kitų pajamų, nuo kurių buvo įmokėtos ar turėjo
 būti įmokėtos privalomos valstybinio socialinio pensijų draudimo įmokos, stažas
@@ -390,8 +450,8 @@ apskaičiavimas
 1. Į asmens,
 kuriam skaičiuojamas valstybinio socialinio pensijų draudimo stažas, įgytas
 dirbant savarankiškai, stažą kalendoriniais metais įskaitoma tiek mėnesių, už
-kiek jis įmokėjo (ar už jį buvo įmokėta) visą jam nustatytą privalomą valstybinio
-socialinio pensijų draudimo įmoką.
+kiek jis įmokėjo (ar už jį buvo įmokėta) visą jam nustatytą privalomą
+valstybinio socialinio pensijų draudimo įmoką.
 2. Verslo liudijimus turinčių asmenų
 valstybinio socialinio pensijų draudimo stažas įskaitomas pagal faktiškai
 įmokėtas valstybinio socialinio pensijų draudimo įmokas į Valstybinio
@@ -433,31 +493,31 @@ Asmenų, išvardytų 2 straipsnio 1 dalies
 buvo įmokėtos ar turėjo būti įmokėtos privalomos valstybinio socialinio pensijų
 draudimo įmokos, taip pat gautos valstybinio socialinio draudimo pašalpos ir
 nedarbo socialinio draudimo išmokos. Asmenų, nurodytų 2 straipsnio 1 dalies 6
-ir 7 punktuose, draudžiamosiomis pajamomis jų draudimo valstybiniu socialiniu
-pensijų draudimu abiem pensijos dalims gauti laikotarpiu laikomos sumos, nuo
-kurių už šiuos asmenis buvo įmokėtos ar turėjo būti įmokėtos privalomos
-valstybinio socialinio pensijų draudimo įmokos į Valstybinio socialinio
-draudimo fondo biudžetą abiem pensijos dalims gauti. Asmenų, nurodytų 2 straipsnio
-1 dalies 8 punkte, draudžiamosiomis pajamomis jų privalomojo draudimosi
-valstybiniu socialiniu pensijų draudimu papildomai pensijos daliai gauti
-laikotarpiu laikomos sumos, nuo kurių šie asmenys įmokėjo valstybinio
-socialinio pensijų draudimo įmokas į Valstybinio socialinio draudimo fondo
-biudžetą papildomai pensijos daliai gauti.
+ir 7 punktuose, draudžiamosiomis pajamomis jų draudimo valstybiniu socialiniu pensijų
+draudimu abiem pensijos dalims gauti laikotarpiu laikomos sumos, nuo kurių už
+šiuos asmenis buvo įmokėtos ar turėjo būti įmokėtos privalomos valstybinio
+socialinio pensijų draudimo įmokos į Valstybinio socialinio draudimo fondo
+biudžetą abiem pensijos dalims gauti. Asmenų, nurodytų 2 straipsnio 1 dalies 8
+punkte, draudžiamosiomis pajamomis jų privalomojo draudimosi valstybiniu
+socialiniu pensijų draudimu papildomai pensijos daliai gauti laikotarpiu
+laikomos sumos, nuo kurių šie asmenys įmokėjo valstybinio socialinio pensijų
+draudimo įmokas į Valstybinio socialinio draudimo fondo biudžetą papildomai
+pensijos daliai gauti.
 14
 straipsnio redakcija nuo 2008 m. sausio 1 d.:
-14
-straipsnis. Asmens draudžiamosios pajamos
+14 straipsnis. Asmens
+draudžiamosios pajamos
 Asmenų, išvardytų 2 straipsnio 1 dalies
 1–5 punktuose, draudžiamosiomis pajamomis laikomos visos jų pajamos, nuo kurių
 buvo įmokėtos ar turėjo būti įmokėtos privalomos valstybinio socialinio pensijų
-draudimo įmokos, taip pat gautos valstybinio socialinio draudimo pašalpos ir
-nedarbo socialinio draudimo išmokos. Asmenų, nurodytų 2 straipsnio 1 dalies 6,
-7 ir 10 punktuose, draudžiamosiomis pajamomis jų draudimo valstybiniu
-socialiniu pensijų draudimu abiem pensijos dalims gauti laikotarpiu laikomos
-sumos, nuo kurių už šiuos asmenis buvo įmokėtos ar turėjo būti įmokėtos
-privalomos valstybinio socialinio pensijų draudimo įmokos į Valstybinio
-socialinio draudimo fondo biudžetą abiem pensijos dalims gauti. Asmenų,
-nurodytų 2 straipsnio 1 dalies 8 punkte, draudžiamosiomis pajamomis jų
+draudimo įmokos, taip pat priskaičiuotos valstybinio socialinio draudimo
+pašalpos ir nedarbo socialinio draudimo išmokos. Asmenų, nurodytų 2 straipsnio
+1 dalies 6, 7, 10 ir 12 punktuose, draudžiamosiomis pajamomis jų draudimo
+valstybiniu socialiniu pensijų draudimu abiem pensijos dalims gauti laikotarpiu
+laikomos sumos, nuo kurių už šiuos asmenis buvo įmokėtos ar turėjo būti
+įmokėtos privalomos valstybinio socialinio pensijų draudimo įmokos į
+Valstybinio socialinio draudimo fondo biudžetą abiem pensijos dalims gauti.
+Asmenų, nurodytų 2 straipsnio 1 dalies 8 punkte, draudžiamosiomis pajamomis jų
 privalomojo draudimosi valstybiniu socialiniu pensijų draudimu papildomai
 pensijos daliai gauti laikotarpiu laikomos sumos, nuo kurių šie asmenys įmokėjo
 valstybinio socialinio pensijų draudimo įmokas į Valstybinio socialinio
@@ -465,6 +525,7 @@ draudimo fondo biudžetą papildomai pensijos daliai gauti.
 Straipsnio pakeitimai:
 [Nr. X-658](../../pakeitimai/2006/X-658.md), 2006-06-08,
 Žin., 2006, Nr. 72-2675 (2006-06-28)
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 15 straipsnis.
 Pakaitinės asmens draudžiamosios pajamos
@@ -495,8 +556,9 @@ teikimu tvirtina Vyriausybė, nustatydama šių pajamų taikymo pradžią. Einam
 metų draudžiamosios pajamos apskaičiuojamos pagal Valstybinio socialinio
 draudimo fondo tarybos patvirtintą metodiką, atsižvelgiant į atitinkamų metų ar
 atitinkamo metų laikotarpio Valstybinio socialinio draudimo fondo biudžeto
-pajamas ir išlaidas. Pagal šias draudžiamąsias pajamas apskaičiuojama valstybinės
-socialinio draudimo senatvės pensijos papildoma dalis (24 straipsnis).
+pajamas ir išlaidas. Pagal šias draudžiamąsias pajamas apskaičiuojama
+valstybinės socialinio draudimo senatvės pensijos papildoma dalis (24
+straipsnis).
 2. Praeitų metų draudžiamąsias pajamas
 ne vėliau kaip iki einamųjų metų kovo 1 d. Valstybinio socialinio draudimo
 fondo valdybos prie Socialinės apsaugos ir darbo ministerijos (toliau –
@@ -515,9 +577,9 @@ draudžiamąsias pajamas dalijant iš tiek mėnesių, kiek tais metais asmeniui
 įskaitoma į valstybinio socialinio pensijų draudimo stažą, įgytą dirbant pagal
 darbo sutartį, narystės ar tarnybos pagrindu (toliau šiame straipsnyje –
 stažas), ir iš vidutinių tų metų mėnesinių draudžiamųjų pajamų. Apdraustojo
-asmens 2002 ir kiekvienų vėlesnių metų draudžiamųjų pajamų koeficientas apskaičiuojamas
-asmens atitinkamų kalendorinių metų draudžiamąsias pajamas dalijant iš tiek
-mėnesių, kiek tais metais asmeniui įskaitoma į stažą, ir iš tų metų
+asmens 2002 ir kiekvienų vėlesnių metų draudžiamųjų pajamų koeficientas
+apskaičiuojamas asmens atitinkamų kalendorinių metų draudžiamąsias pajamas dalijant
+iš tiek mėnesių, kiek tais metais asmeniui įskaitoma į stažą, ir iš tų metų
 draudžiamųjų pajamų (16 straipsnio 2 dalis).
 2. Jei pensija skiriama tuo metu, kai
 dar nepatvirtintos praeitų metų draudžiamosios pajamos, asmens draudžiamųjų
@@ -550,6 +612,9 @@ draudimo fondo biudžeto rodiklių patvirtinimo įstatyme;
 tk – tų metų kaupiamosios
 pensijų įmokos tarifas, nustatytas Valstybinio socialinio draudimo fondo
 biudžeto rodiklių patvirtinimo įstatyme.
+
+5 dalies
+redakcija iki 2008 m. sausio 1 d.:
 5. Jeigu tais metais, už kuriuos
 apskaičiuojamas metinis draudžiamųjų pajamų koeficientas, šio straipsnio 4
 dalyje nurodyti asmenys gavo (gauna) valstybinio socialinio draudimo pašalpas
@@ -559,6 +624,19 @@ dauginama tų metų asmens pajamų, nuo kurių buvo įmokėtos ar turėjo būti
 gautos sumos pridedamos tais metais gautos valstybinio socialinio draudimo
 pašalpos ir nedarbo socialinio draudimo išmokos, o po to metinis draudžiamųjų
 pajamų koeficientas apskaičiuojamas šio straipsnio 1–3 dalyse nustatyta tvarka.
+5 dalies
+redakcija nuo 2008 m. sausio 1 d.:
+5. Jeigu tais metais, už kuriuos apskaičiuojamas
+metinis draudžiamųjų pajamų koeficientas, šio straipsnio 4 dalyje nurodyti
+asmenys gavo (gauna) valstybinio socialinio draudimo pašalpas ir nedarbo
+socialinio draudimo išmokas, iš dydžio c (šio straipsnio 4 dalis) dauginama tų
+metų asmens pajamų, nuo kurių buvo įmokėtos ar turėjo būti įmokėtos privalomos
+valstybinio socialinio pensijų draudimo įmokos, suma. Prie gautos sumos
+pridedamos tais metais priskaičiuotos valstybinio socialinio draudimo pašalpos
+ir nedarbo socialinio draudimo išmokos, o po to metinis draudžiamųjų pajamų
+koeficientas apskaičiuojamas šio straipsnio 1–3 dalyse nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 18 straipsnis. Metinio draudžiamųjų pajamų koeficiento
 apskaičiavimas už laiką, kurį asmuo gavo valstybinę socialinio draudimo
@@ -652,12 +730,12 @@ proporcingai turimam stažui, dauginant bazinę pensiją iš asmens turimo staž
 dalijant iš būtinojo.
 23
 straipsnio redakcija nuo 2008 m. sausio 1 d.:
-23 straipsnis. Valstybinės socialinio draudimo senatvės
-pensijos pagrindinės dalies dydis
+23 straipsnis. Valstybinės socialinio draudimo
+senatvės pensijos pagrindinės dalies dydis
 1. Pagrindinė
 valstybinės socialinio draudimo senatvės pensijos dalis lygi 110 procentų
-valstybinės socialinio draudimo bazinės pensijos, kai asmuo turi būtinąjį
-senatvės pensijai valstybinio socialinio pensijų draudimo stažą.
+valstybinės socialinio draudimo bazinės pensijos, kai asmuo turi būtinąjį senatvės
+pensijai valstybinio socialinio pensijų draudimo stažą.
 2. Jei asmuo
 neturi būtinojo senatvės pensijai valstybinio socialinio pensijų draudimo
 stažo, bet turi minimalų valstybinio socialinio pensijų draudimo stažą senatvės
@@ -675,9 +753,9 @@ pensijos papildoma dalis apskaičiuojama asmenims, turintiems teisę gauti
 valstybinę socialinio draudimo senatvės pensiją ir turintiems valstybinio
 socialinio pensijų draudimo stažą, įgytą dirbant pagal darbo sutartį, narystės
 ar tarnybos pagrindu, pagal formulę 0,005 x S x K x D. Joje:
-S – asmens valstybinio socialinio pensijų
-draudimo stažas, įgytas dirbant pagal darbo sutartį, narystės ar tarnybos
-pagrindu;
+S – asmens valstybinio socialinio
+pensijų draudimo stažas, įgytas dirbant pagal darbo sutartį, narystės ar
+tarnybos pagrindu;
 K – asmens draudžiamųjų pajamų
 koeficientas (19 straipsnis);
 D – Vyriausybės patvirtintos einamųjų
@@ -705,9 +783,9 @@ Asmeniui, gavusiam valstybinę socialinio
 draudimo senatvės pensiją pagal Valstybinių socialinio draudimo senatvės
 pensijų išankstinio mokėjimo įstatymą (toliau – išankstinė senatvės pensija),
 šio įstatymo nustatyta tvarka apskaičiuotos valstybinės socialinio draudimo
-senatvės pensijos dydis mažinamas dydžiu, kurį sudaro apskaičiuotos pensijos
-0,4 procento, padauginto iš pilnų mėnesių, kuriuos asmuo gavo išankstinę
-senatvės pensiją, skaičiaus.
+senatvės pensijos dydis mažinamas dydžiu, kurį sudaro apskaičiuotos pensijos 0,4
+procento, padauginto iš pilnų mėnesių, kuriuos asmuo gavo išankstinę senatvės
+pensiją, skaičiaus.
 
 26 straipsnis. Amžiaus ir
 būtinojo stažo sumažinimas asmenims, sergantiems hipofiziniu nanizmu
@@ -721,16 +799,16 @@ Senatvės pensijos padidinimas dėl atidėto kreipimosi
 1. Jei asmuo tam tikru metu įgyja teisę
 gauti valstybinę socialinio draudimo senatvės pensiją pagal šį įstatymą ir turi
 būtinąjį valstybinio socialinio pensijų draudimo stažą, bet pensijos neima ir
-kreipiasi dėl jos vėliau, tai pensija jam apskaičiuojama pagal duomenis
-kreipimosi metu ir didinama 4 procentais apskaičiuoto dydžio už kiekvienus
-pilnus metus, praėjusius nuo dienos, kai jis įgijo teisę gauti senatvės pensiją
-turėdamas būtinąjį stažą.
+kreipiasi dėl jos vėliau, tai pensija jam apskaičiuojama pagal duomenis kreipimosi
+metu ir didinama 4 procentais apskaičiuoto dydžio už kiekvienus pilnus metus,
+praėjusius nuo dienos, kai jis įgijo teisę gauti senatvės pensiją turėdamas
+būtinąjį stažą.
 2. Gaunančiam senatvės pensiją ir
 turinčiam būtinąjį valstybinio socialinio pensijų draudimo stažą asmeniui jo
 prašymu pensijos mokėjimas gali būti atidėtas. Šiuo atveju pensija jam iš naujo
 apskaičiuojama pagal duomenis kreipimosi metu ir didinama 4 procentais
-apskaičiuoto dydžio už kiekvienus pilnus metus, praėjusius nuo mokėjimo
-atidėjimo dienos.
+apskaičiuoto dydžio už kiekvienus pilnus metus, praėjusius nuo mokėjimo atidėjimo
+dienos.
 3. Atidėjus pensijos mokėjimą ne
 pilniems metams, už paskutinių nepilnų atidėjimo metų mėnesius pensija
 išmokama, bet nedidinama.
@@ -796,8 +874,10 @@ kasmet didinamas vienais metais per metus, bet negali viršyti būtinojo stažo,
 nustatyto senatvės pensijai.
 
 32 straipsnis.
-Valstybinės socialinio draudimo netekto darbingumo pensijos apskaičiavimas ir
-dydis
+Valstybinės socialinio draudimo netekto darbingumo pensijos apskaičiavimas ir dydis
+
+1 dalies
+redakcija iki 2008 m. sausio 1 d.:
 1. Valstybinė
 socialinio draudimo netekto darbingumo pensija turintiems teisę gauti šią
 pensiją asmenims apskaičiuojama sudedant pagrindinę ir papildomą netekto
@@ -806,19 +886,32 @@ darbingumo pensijos papildomą dalį, nedarbo socialinio draudimo išmokų (iki 
 valstybinio socialinio pensijų draudimo stažą, o įskaitytu į stažą bedarbystės
 laikotarpiu gautos nedarbo socialinio draudimo išmokos (iki 2005 m. sausio 1 d. – bedarbio pašalpos) – į asmens draudžiamąsias pajamas (14 straipsnis), jeigu
 asmeniui tai naudinga. Tokios pat nuostatos laikomasi ir tuo atveju, kai asmuo
-gavo nedarbo socialinio draudimo išmoką išėjimo į netekto darbingumo pensiją metais.
+gavo nedarbo socialinio draudimo išmoką išėjimo į netekto darbingumo pensiją
+metais.
+1 dalies
+redakcija nuo 2008 m. sausio 1 d.:
+1. Valstybinė socialinio draudimo netekto darbingumo
+pensija turintiems teisę gauti šią pensiją asmenims apskaičiuojama sudedant
+pagrindinę ir papildomą netekto darbingumo pensijos dalis bei priedą už stažo
+metus. Apskaičiuojant netekto darbingumo pensijos papildomą dalį, nedarbo
+socialinio draudimo išmokų (iki 2005 m. sausio 1 d. – bedarbio pašalpų) gavimo
+laikas (8 straipsnio 2 dalies 2 punktas) įskaitomas į valstybinio socialinio
+pensijų draudimo stažą, o įskaitytu į stažą bedarbystės laikotarpiu priskaičiuotos
+nedarbo socialinio draudimo išmokos (iki 2005 m. sausio 1 d. – bedarbio pašalpos) – į asmens draudžiamąsias pajamas (14 straipsnis), jeigu asmeniui tai naudinga.
+Tokios pat nuostatos laikomasi ir tuo atveju, kai asmuo gavo nedarbo socialinio
+draudimo išmoką išėjimo į netekto darbingumo pensiją metais.
 
 2 dalies
 redakcija iki 2008 m. sausio 1 d.:
 2. Asmenų, netekusių 75–100 procentų
 darbingumo, turinčių būtinąjį valstybinio socialinio pensijų draudimo stažą
 netekto darbingumo pensijai, pagrindinė netekto darbingumo pensijos dalis yra
-lygi 1,5 bazinės pensijos, o asmenų, netekusių 60–70 procentų darbingumo, –
-bazinei pensijai. Jei asmuo turi mažesnį nei būtinąjį stažą, pagrindinė jo
-netekto darbingumo pensijos dalis apskaičiuojama dauginant 1,5 bazinės pensijos
-dydį asmenims, netekusiems 75–100 procentų darbingumo, bei bazinės pensijos
-dydį asmenims, netekusiems 60–70 procentų darbingumo, iš turimo stažo ir
-dalijant iš būtinojo stažo.
+lygi 1,5 bazinės pensijos, o asmenų, netekusių 60–70 procentų darbingumo, – bazinei
+pensijai. Jei asmuo turi mažesnį nei būtinąjį stažą, pagrindinė jo netekto
+darbingumo pensijos dalis apskaičiuojama dauginant 1,5 bazinės pensijos dydį
+asmenims, netekusiems 75–100 procentų darbingumo, bei bazinės pensijos dydį
+asmenims, netekusiems 60–70 procentų darbingumo, iš turimo stažo ir dalijant iš
+būtinojo stažo.
 2 dalies
 redakcija nuo 2008 m. sausio 1 d.:
 2. Asmenų, netekusių 75–100 procentų
@@ -843,15 +936,15 @@ socialinio pensijų draudimo stažą, įgytą dirbant pagal darbo sutartį, nary
 ar tarnybos pagrindu (8 straipsnio 2 ir 3 dalys bei 54 straipsnio 1 dalis ir 2
 dalies 1–9 punktai);
 2) asmeniui trūkstamą iki jam nustatyto
-senatvės pensijos amžiaus (21 ir 57 straipsniai) metų skaičių. Jei asmens
-valstybinio socialinio pensijų draudimo stažas, įgytas dirbant pagal darbo
-sutartį, narystės ar tarnybos pagrindu, mažesnis už būtinąjį netekto darbingumo
-pensijai stažą (31 straipsnis), į stažą įskaitomas ne visas trūkstamas iki
-senatvės pensijos amžiaus metų skaičius, o proporcingai mažesnė jo dalis, kuri
-gaunama dauginant trūkstamą iki senatvės pensijos amžiaus metų skaičių iš
-asmens turimo valstybinio socialinio pensijų draudimo stažo, įgyto dirbant
-pagal darbo sutartį, narystės ar tarnybos pagrindu, ir dalijant iš būtinojo
-netekto darbingumo pensijai stažo.
+senatvės pensijos amžiaus (21 ir 57 straipsniai) metų skaičių. Jei asmens valstybinio
+socialinio pensijų draudimo stažas, įgytas dirbant pagal darbo sutartį,
+narystės ar tarnybos pagrindu, mažesnis už būtinąjį netekto darbingumo pensijai
+stažą (31 straipsnis), į stažą įskaitomas ne visas trūkstamas iki senatvės
+pensijos amžiaus metų skaičius, o proporcingai mažesnė jo dalis, kuri gaunama
+dauginant trūkstamą iki senatvės pensijos amžiaus metų skaičių iš asmens turimo
+valstybinio socialinio pensijų draudimo stažo, įgyto dirbant pagal darbo
+sutartį, narystės ar tarnybos pagrindu, ir dalijant iš būtinojo netekto
+darbingumo pensijai stažo.
 4. Valstybinė socialinio draudimo
 netekto darbingumo pensija asmenims, netekusiems 45–55 procentų darbingumo,
 apskaičiuojama taip kaip asmenims, netekusiems 60–70 procentų darbingumo, o po
@@ -864,6 +957,7 @@ darbingumo, taip apskaičiuotas priedas mažinamas 50 procentų.
 Straipsnio pakeitimai:
 [Nr. X-1115](../../pakeitimai/2007/X-1115.md), 2007-05-10, Žin., 2007, Nr. 59-2277 (2007-05-29)
 [Nr. X-1358](../../pakeitimai/2007/X-1358.md), 2007-12-06, Žin., 2007, Nr. 132-5360 (2007-12-15)
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 33 straipsnis. Valstybinės socialinio draudimo netekto
 darbingumo pensijos apskaičiavimas asmeniui, gavusiam išankstinę senatvės
@@ -880,6 +974,9 @@ Skyriaus pavadinimas keistas:
 [Nr. X-979](../../pakeitimai/2006/X-979--socialinio-draudimo-pensiju-istatymas-i-549.md), 2006-12-12,
 Žin., 2006, Nr. 139-5295 (2006-12-21)
  34 straipsnis. Teisė gauti našlių ar našlaičių pensiją1. Teisę gauti valstybinę socialinio draudimo našlių pensiją (toliau – našlių pensija) ar valstybinę socialinio draudimo našlaičių pensiją (toliau – našlaičių pensija) turi šio įstatymo 35 ir 38 straipsniuose nurodyti mirusiojo (nustatyta tvarka pripažinto mirusiu ar nežinia kur esančiu) asmens sutuoktinis bei vaikai (įvaikiai), jeigu asmuo mirties (pripažinimo nežinia kur esančiu) dieną atitiko šias sąlygas:1) buvo įgijęs šio įstatymo nustatytą teisę gauti valstybinę socialinio draudimo netekto darbingumo (jei asmuo mirė iki 2005 m. liepos 1 d. – invalidumo) pensiją ar senatvės pensiją (priklausomai nuo mirusiojo amžiaus) arba gavo vieną iš šių pensijų – netekto darbingumo (invalidumo) ar senatvės;
+
+2 punkto
+redakcija iki 2008 m. sausio 1 d.:
 2) minimalų
 valstybinio socialinio pensijų draudimo ar jam prilyginamą stažą atitinkamos
 rūšies pensijai mirusysis įgijo dirbdamas Lietuvos, Europos Sąjungos ar Europos
@@ -889,26 +986,64 @@ stažo įgijusius neteisėto kalinimo metu ar tremtyje, kuriems sąlyga įgyti
 minimalų stažą dirbant Lietuvos, Europos Sąjungos ar Europos ekonominės
 erdvės susitarimą pasirašiusių valstybių narių įmonėse, įstaigose ar
 organizacijose netaikoma).
+2 punkto
+redakcija nuo 2008 m. sausio 1 d.:
+2) minimalų valstybinio socialinio pensijų draudimo ar
+jam prilyginamą stažą atitinkamos rūšies pensijai mirusysis įgijo dirbdamas
+Lietuvos, Europos Sąjungos ar Europos ekonominės erdvės susitarimą pasirašiusių
+valstybių narių įmonėse, įstaigose ar organizacijose (išskyrus asmenis, iki mirties dienos gavusius netekto
+darbingumo (invalidumo) ar senatvės pensiją, paskirtą ir (ar) mokėtą pagal šį
+įstatymą ar pagal pensijų įstatymus, galiojusius Lietuvos Respublikoje iki 1995 m. sausio 1 d., bei Lietuvos Respublikos įstatymų nustatyta tvarka reabilituotus
+politinius kalinius ir tremtinius, dalį stažo įgijusius neteisėto kalinimo metu
+ar tremtyje, kuriems sąlyga įgyti minimalų stažą dirbant Lietuvos, Europos
+Sąjungos ar Europos ekonominės erdvės susitarimą pasirašiusių valstybių narių
+įmonėse, įstaigose ar organizacijose netaikoma).
+
+2 ir 3
+dalių redakcija iki 2008 m. sausio 1 d.:
 2. Asmenų, mirusių po Valstybinio socialinio draudimo įstatymo įsigaliojimo, t. y. po 1991 m. birželio 1 d., sutuoktiniui bei vaikams (įvaikiams) našlių ar našlaičių pensija skiriama, jei asmuo mirties dieną buvo nuolatinis Lietuvos Respublikos gyventojas.
 3. Našlių ir našlaičių pensija
+neskiriama, o paskirtosios mokėjimas nutraukiamas asmenims, teismo nuosprendžiu
+pripažintiems kaltais už tyčinio nusikaltimo mirusiajam, už kurį ši pensija
+skiriama ir mokama, padarymą.
+Straipsnis
+papildomas nauja 2 dalimi, buvusios 2 ir 3 dalys laikomos atitinkamai 3 ir 4
+dalimis nuo 2008 m. sausio 1 d.:
+2. Šio straipsnio 1 dalyje nustatytos
+sąlygos, skiriant našlių pensiją šio įstatymo 35 straipsnyje nurodytam mirusio
+asmens sutuoktiniui, netaikomos, jeigu asmuo mirė iki 1991 m. birželio 1 d.
+3. Asmenų, mirusių po Valstybinio socialinio draudimo įstatymo įsigaliojimo, t. y. po 1991 m. birželio 1 d., sutuoktiniui bei vaikams (įvaikiams) našlių ar našlaičių pensija skiriama, jei asmuo mirties dieną buvo nuolatinis Lietuvos Respublikos gyventojas.
+4. Našlių ir našlaičių pensija
 neskiriama, o paskirtosios mokėjimas nutraukiamas asmenims, teismo nuosprendžiu
 pripažintiems kaltais už tyčinio nusikaltimo mirusiajam, už kurį ši pensija
 skiriama ir mokama, padarymą.
 Straipsnio pakeitimai:
 [Nr. X-979](../../pakeitimai/2006/X-979--socialinio-draudimo-pensiju-istatymas-i-549.md), 2006-12-12,
 Žin., 2006, Nr. 139-5295 (2006-12-21)
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 35 straipsnis. Asmenys, turintys teisę gauti našlių pensiją1. Teisę gauti našlių pensiją turi šie asmenys:1) sukakę senatvės pensijos amžių našlė arba našlys, neatsižvelgiant į jų amžių sutuoktinio mirties metu;
 2) pripažinti nedarbingais ar iš
 dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) našlė arba našlys,
 jeigu jie atitinka vieną iš šių sąlygų:
-a) buvo pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) iki sutuoktinio mirties arba pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) per 5 metus po sutuoktinio mirties; b) buvo pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) tuo metu, kai slaugė namuose mirusiojo vaikus (įvaikius) iki 18 metų, pripažintus neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais), taip pat mirusiojo vaikus (įvaikius), kuriems nustatyta 75–100 procentų netekto darbingumo (iki 2005 m. liepos 1 d. – I invalidumo grupė), jeigu šie vaikai (įvaikiai) buvo pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki jiems sukankant 18 metų. 2. Teisė gauti našlių pensiją išlieka, kai po našlių pensijos paskyrimo darbingais pripažinti našlė arba našlys vėl pripažįstami nedarbingais ar iš dalies darbingais nepraėjus 3 metams nuo dienos, kurią buvo nutrauktas našlių pensijos mokėjimas. 3. Našlė arba našlys, neturėję su mirusiu sutuoktiniu vaikų, turi teisę gauti našlių pensiją tik tuo atveju, jei nuo santuokos įregistravimo nustatyta tvarka iki sutuoktinio mirties dienos praėjo ne mažiau kaip 5 metai.
+a) buvo pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) iki sutuoktinio mirties arba pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) per 5 metus po sutuoktinio mirties; b) buvo pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) tuo metu, kai slaugė namuose mirusiojo vaikus (įvaikius) iki 18 metų, pripažintus neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais), taip pat mirusiojo vaikus (įvaikius), kuriems nustatyta 75–100 procentų netekto darbingumo (iki 2005 m. liepos 1 d. – I invalidumo grupė), jeigu šie vaikai (įvaikiai) buvo pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki jiems sukankant 18 metų. 2. Teisė gauti našlių pensiją išlieka, kai po našlių pensijos paskyrimo darbingais pripažinti našlė arba našlys vėl pripažįstami nedarbingais ar iš dalies darbingais nepraėjus 3 metams nuo dienos, kurią buvo nutrauktas našlių pensijos mokėjimas.
+3 dalies
+redakcija iki 2008 m. sausio 1 d.:
+3. Našlė arba našlys, neturėję su mirusiu sutuoktiniu vaikų, turi teisę gauti našlių pensiją tik tuo atveju, jei nuo santuokos įregistravimo nustatyta tvarka iki sutuoktinio mirties dienos praėjo ne mažiau kaip 5 metai.
+3 dalies
+redakcija nuo 2008 m. sausio 1 d.:
+3. Našlė arba našlys, neturėję su mirusiu sutuoktiniu
+vaikų, turi teisę gauti našlių pensiją tik tuo atveju, jei nuo santuokos
+įregistravimo nustatyta tvarka iki sutuoktinio mirties dienos praėjo ne mažiau
+kaip vieni metai.
+
 4. Našlei ar našliui našlių pensija
 neskiriama, o paskirtosios pensijos mokėjimas nutraukiamas dar kartą
 susituokus.
 Straipsnio pakeitimai:
 [Nr. X-979](../../pakeitimai/2006/X-979--socialinio-draudimo-pensiju-istatymas-i-549.md), 2006-12-12,
 Žin., 2006, Nr. 139-5295 (2006-12-21)
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 36 straipsnis. Našlių pensijos dydis1. Našlei arba našliui, turinčiam teisę gauti našlių pensiją, našlių pensija skiriama valstybinės socialinio draudimo našlių pensijos bazinio dydžio (šio straipsnio 2 dalis).
 2. Valstybinės socialinio draudimo
@@ -957,9 +1092,8 @@ PENSIJŲ NAGRINĖJIMAS
 Valstybinių socialinio draudimo pensijų skyrimas
 1. Valstybines socialinio draudimo
 pensijas skiria ir moka Valstybinio socialinio draudimo fondo valdybos
-teritoriniai skyriai, vadovaudamiesi šiuo įstatymu bei Vyriausybės
-patvirtintais Valstybinių socialinio draudimo pensijų skyrimo ir mokėjimo
-nuostatais.
+teritoriniai skyriai, vadovaudamiesi šiuo įstatymu bei Vyriausybės patvirtintais
+Valstybinių socialinio draudimo pensijų skyrimo ir mokėjimo nuostatais.
 2. Pensijas moka Valstybinio socialinio
 draudimo fondo valdybos teritoriniai skyriai pagal nuolatinę arba faktinę
 pensininko gyvenamąją vietą. Paslaugas, susijusias su pensijų pristatymu, už
@@ -1047,16 +1181,15 @@ pensija neskiriama iš naujo, o mokama pagal ankstesnius stažo ir uždarbio
 duomenis pradedant mokėti bazinės pensijos dydžio (neturintiems būtinojo stažo
 – proporcingai turimam stažui) pagrindinę pensijos dalį (vietoj 75–100 procentų
 netekto darbingumo ar vietoj I invalidumo grupės nustačius 60–70 procentų
-netekto darbingumo) arba mokama 50 procentų mažesnė pensija (vietoj 60–70
-procentų netekto darbingumo ar vietoj II invalidumo grupės nustačius 45–55
-procentų netekto darbingumo). Jeigu asmeniui vietoj I invalidumo grupės
-nustatoma 75–100 procentų netekto darbingumo, vietoj II invalidumo grupės –
-60–70 procentų netekto darbingumo, vietoj III invalidumo grupės nustačius 45–55
-procentų netekto darbingumo, vietoj mokėtos invalidumo pensijos pradedama
-mokėti netekto darbingumo pensija šio įstatymo 32 straipsnyje nustatytų dydžių.
-Jeigu po pakartotinio tikrinimo asmeniui vėl nustatomi tokie pat (to paties
-intervalo) netekto darbingumo procentai, jam toliau mokama netekto darbingumo
-pensija.
+netekto darbingumo) arba mokama 50 procentų mažesnė pensija (vietoj 60–70 procentų
+netekto darbingumo ar vietoj II invalidumo grupės nustačius 45–55 procentų
+netekto darbingumo). Jeigu asmeniui vietoj I invalidumo grupės nustatoma 75–100
+procentų netekto darbingumo, vietoj II invalidumo grupės – 60–70 procentų
+netekto darbingumo, vietoj III invalidumo grupės nustačius 45–55 procentų
+netekto darbingumo, vietoj mokėtos invalidumo pensijos pradedama mokėti netekto
+darbingumo pensija šio įstatymo 32 straipsnyje nustatytų dydžių. Jeigu po
+pakartotinio tikrinimo asmeniui vėl nustatomi tokie pat (to paties intervalo)
+netekto darbingumo procentai, jam toliau mokama netekto darbingumo pensija.
 4 dalies
 redakcija nuo 2008 m. sausio 1 d.:
 4. Jei asmeniui nustatomi didesni netekto darbingumo
@@ -1080,10 +1213,10 @@ nustačius 45–55 procentus netekto darbingumo). Jeigu asmeniui vietoj I
 invalidumo grupės nustatoma 75–100 procentų netekto darbingumo, vietoj II
 invalidumo grupės – 60–70 procentų netekto darbingumo, vietoj III invalidumo
 grupės nustačius 45–55 procentus netekto darbingumo, vietoj mokėtos invalidumo
-pensijos pradedama mokėti netekto darbingumo pensija šio įstatymo 32
-straipsnyje nustatytų dydžių. Jeigu po pakartotinio tikrinimo asmeniui vėl
-nustatomi tokie pat (to paties intervalo) netekto darbingumo procentai, jam
-toliau mokama netekto darbingumo pensija.
+pensijos pradedama mokėti netekto darbingumo pensija šio įstatymo 32 straipsnyje
+nustatytų dydžių. Jeigu po pakartotinio tikrinimo asmeniui vėl nustatomi tokie
+pat (to paties intervalo) netekto darbingumo procentai, jam toliau mokama
+netekto darbingumo pensija.
 Straipsnio pakeitimai:
 [Nr. X-1115](../../pakeitimai/2007/X-1115.md), 2007-05-10, Žin., 2007, Nr. 59-2277 (2007-05-29)
 [Nr. X-1358](../../pakeitimai/2007/X-1358.md), 2007-12-06, Žin., 2007, Nr. 132-5360 (2007-12-15)
@@ -1093,21 +1226,20 @@ straipsnis. Priedo už stažo metus apskaičiavimas iš naujo
 1. Kai senatvės
 ar netekto darbingumo (invalidumo) pensijos gavėjas kreipiasi dėl pensijos
 skyrimo iš naujo (42 straipsnio 1, 3 ir 4 dalys, 46 straipsnio 2 dalis), priedo
-už stažo metus dydis apskaičiuojamas iš naujo pagal naujus valstybinio
-socialinio pensijų draudimo stažo (8 straipsnio 1–3, 5, 6 dalys), įgyto iki
-pensijos skyrimo iš naujo mėnesio, duomenis. Priedo už stažo metus dydis iš
-naujo pagal naujus stažo duomenis apskaičiuojamas ir tais atvejais, kai
-senatvės ar netekto darbingumo (invalidumo) pensijos gavėjui pensijos skyrimas
-iš naujo nenaudingas.
+už stažo metus dydis apskaičiuojamas iš naujo pagal naujus valstybinio socialinio
+pensijų draudimo stažo (8 straipsnio 1–3, 5, 6 dalys), įgyto iki pensijos
+skyrimo iš naujo mėnesio, duomenis. Priedo už stažo metus dydis iš naujo pagal
+naujus stažo duomenis apskaičiuojamas ir tais atvejais, kai senatvės ar netekto
+darbingumo (invalidumo) pensijos gavėjui pensijos skyrimas iš naujo
+nenaudingas.
 2. Jeigu senatvės ar netekto darbingumo
 (invalidumo) pensijos gavėjas pateikia
 papildomus duomenis apie valstybinio
-socialinio pensijų draudimo stažui prilygintus laikotarpius (54 straipsnio 1
-dalis, 2 dalies 1–9 punktai, 3 ir 4 dalys) ir susidaro pilni valstybinio
-socialinio pensijų draudimo stažo metai, priedo už stažo metus dydis
-apskaičiuojamas iš naujo pagal naujus stažo duomenis nuo mėnesio, einančio po
-to mėnesio, kurį pensijos gavėjas pateikė papildomus stažo duomenis, pirmosios
-dienos.
+socialinio pensijų draudimo stažui prilygintus laikotarpius (54 straipsnio 1 dalis,
+2 dalies 1–9 punktai, 3 ir 4 dalys) ir susidaro pilni valstybinio socialinio
+pensijų draudimo stažo metai, priedo už stažo metus dydis apskaičiuojamas iš
+naujo pagal naujus stažo duomenis nuo mėnesio, einančio po to mėnesio, kurį
+pensijos gavėjas pateikė papildomus stažo duomenis, pirmosios dienos.
 3. Jeigu keičiasi
 asmeniui mokamos valstybinės socialinio draudimo pensijos rūšis ar netekto
 darbingumo procentai arba ši pensija skiriama iš naujo ar perskaičiuojama,
@@ -1121,8 +1253,15 @@ mokama pensija pagal šį įstatymą.
 papildytas straipsniu:
 [Nr. X-1115](../../pakeitimai/2007/X-1115.md), 2007-05-10, Žin., 2007, Nr. 59-2277 (2007-05-29)
 
+43 straipsnio
+pavadinimo redakcija iki 2008 m. sausio 1 d.:
 43 straipsnis.
 Pensijos mokėjimas persikėlus gyventi į užsienį
+43
+straipsnio pavadinimo redakcija nuo 2008 m. sausio 1 d.:
+43
+straipsnis. Pensijos mokėjimas pensininkui persikėlus gyventi į užsienį (grįžus
+gyventi į Lietuvos Respubliką)
 1. Pensininkui persikėlus nuolat gyventi
 į kitą valstybę, paskirta pensija jam mokama, jei:
 1) pensininkas yra įgijęs ne mažesnį
@@ -1133,22 +1272,43 @@ politinis kalinys ar tremtinys, įgijęs dalį stažo kalinimo metu ar tremtyje 
 straipsnis).
 2. Kitais atvejais pensija išmokama už
 šešis mėnesius į priekį išvykimo mėnesio dydžio, toliau ji nebemokama.
+
+3 dalies
+redakcija iki 2008 m. sausio 1 d.:
 3. Lietuvos Respublikai prisijungus prie
 tarptautinių konvencijų arba sudarius tarptautines sutartis dėl pensijos
 mokėjimo, pensija mokama taip, kaip nustatyta tarptautinėse konvencijose arba
 sutartyse.
+Straipsnis
+papildomas nauja 3 dalimi, buvusi 3 dalis laikoma 4 dalimi nuo 2008 m. sausio 1 d.:
+3. Pensininkui,
+kuriam pensija persikėlus nuolat gyventi į kitą valstybę buvo mokama pagal šio
+straipsnio 1 dalį, ši pensija toliau mokama jam grįžus gyventi į Lietuvos
+Respubliką, neatsižvelgiant į tai, ar pensininkas turi nuolatinio Lietuvos
+Respublikos gyventojo statusą.“
+4. Lietuvos Respublikai prisijungus prie
+tarptautinių konvencijų arba sudarius tarptautines sutartis dėl pensijos
+mokėjimo, pensija mokama taip, kaip nustatyta tarptautinėse konvencijose arba
+sutartyse.
+Straipsnio pakeitimai:
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 44 straipsnis.
 Pensijos permokėjimas arba neprimokėjimas
 1. Valstybinės socialinio draudimo
 pensijos suma, laiku negauta dėl pensiją skiriančios ar mokančios įstaigos
 kaltės, išmokama už praėjusį laiką neapribojant kokiu nors terminu.
-2. Pensijos gavėjas privalo pranešti
-Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui, kuris moka
-jam pensiją, apie aplinkybes, turinčias įtakos pensijos dydžiui ar mokėjimui,
-per 10 dienų nuo šių aplinkybių atsiradimo dienos. Jei apie tokias aplinkybes
-laiku nepranešus pensija yra permokama, permokėtas dydis iš gavėjo išieškomas
-pensiją mokančios įstaigos vadovo sprendimu.
+2. Pensijos gavėjas privalo pranešti Valstybinio
+socialinio draudimo fondo valdybos teritoriniam skyriui, kuris moka jam
+pensiją, apie aplinkybes, turinčias įtakos pensijos dydžiui ar mokėjimui, per
+10 dienų nuo šių aplinkybių atsiradimo dienos. Jei apie tokias aplinkybes laiku
+nepranešus pensija yra permokama, permokėtas dydis iš gavėjo išieškomas pensiją
+mokančios įstaigos vadovo sprendimu.
+Straipsnis papildomas 3 dalimi
+nuo 2008 m. sausio 1 d.:
+3. Jeigu valstybinė socialinio draudimo pensija yra permokama dėl pensiją skiriančios ar mokančios įstaigos kaltės, permokėtas dydis iš pensijos gavėjo neišieškomas.
+Straipsnio pakeitimai:
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 
 45 straipsnis.
 Valstybinio socialinio draudimo fondo administravimo įstaigų sprendimų
@@ -1185,17 +1345,17 @@ mėnesio, einančio po dokumentų pateikimo mėnesio, pirmos dienos.
 draudimo senatvės ar invalidumo pensija buvo paskirta iki 1995 m. sausio 1 d. ir kurie po pensijos paskyrimo įgijo (įgyja) papildomą, ne mažesnį kaip vienų
 metų, valstybinio socialinio pensijų draudimo stažą dirbdami pagal darbo
 sutartį, narystės ar tarnybos pagrindu (8 straipsnio 2 ir 3 dalys, 54
-straipsnio 1 dalis ir 2 dalies 1–9 punktai), pageidavimu pensija gali būti paskirta
-iš naujo, remiantis šio įstatymo nuostatomis dėl naujai skiriamų pensijų (42
-straipsnis). Remiantis nurodytomis nuostatomis, taip pat gali būti iš naujo
-paskirta senatvės ar netekto darbingumo pensija tiems senatvės ar invalidumo
-pensininkams, kuriems pensijos iki 1995 m. sausio 1 d. buvo paskirtos neturint viso tuo metu reikalauto stažo pensijai skirti ir kurie po pensijos
-paskyrimo dirbdami pagal darbo sutartį, narystės ar tarnybos pagrindu (8
-straipsnio 2 ir 3 dalys, 54 straipsnio 1 dalis ir 2 dalies 1–9 punktai) arba
-dirbdami savarankiškai (8 straipsnio 5 ir 6 dalys, 54 straipsnio 3 dalis) įgyja
-(įgijo) šio įstatymo nustatytą būtinąjį stažą, nepaisant to, kad po pensijos
-paskyrimo jų įgytas valstybinio socialinio pensijų draudimo stažas buvo mažesnis
-kaip vieni metai.
+straipsnio 1 dalis ir 2 dalies 1–9 punktai), pageidavimu pensija gali būti
+paskirta iš naujo, remiantis šio įstatymo nuostatomis dėl naujai skiriamų
+pensijų (42 straipsnis). Remiantis nurodytomis nuostatomis, taip pat gali būti
+iš naujo paskirta senatvės ar netekto darbingumo pensija tiems senatvės ar
+invalidumo pensininkams, kuriems pensijos iki 1995 m. sausio 1 d. buvo paskirtos neturint viso tuo metu reikalauto stažo pensijai skirti ir kurie
+po pensijos paskyrimo dirbdami pagal darbo sutartį, narystės ar tarnybos
+pagrindu (8 straipsnio 2 ir 3 dalys, 54 straipsnio 1 dalis ir 2 dalies 1–9
+punktai) arba dirbdami savarankiškai (8 straipsnio 5 ir 6 dalys, 54 straipsnio
+3 dalis) įgyja (įgijo) šio įstatymo nustatytą būtinąjį stažą, nepaisant to, kad
+po pensijos paskyrimo jų įgytas valstybinio socialinio pensijų draudimo stažas
+buvo mažesnis kaip vieni metai.
 3. Maitintojo netekimo pensijos pagal šį įstatymą neperskaičiuojamos ir kartu su senatvės, netekto darbingumo, invalidumo, ištarnauto laiko, našlių ar našlaičių pensijomis nemokamos, išskyrus našlaičių pensiją, kuri mokama kartu su maitintojo netekimo pensija už mirusį iki 1995 m. sausio 1 d. tėvą (motiną). Maitintojo netekimo pensijos mokamos Valstybinių socialinio draudimo pensijų skyrimo ir mokėjimo nuostatuose nustatyta tvarka.
 4. Ištarnauto laiko pensija
 perskaičiuojama į valstybinę socialinio draudimo
@@ -1240,12 +1400,12 @@ Pagrindinė perskaičiuotos pensijos dalis
 socialinio draudimo senatvės ir invalidumo pensijos dalis laikoma lygia
 atitinkamos pagrindinės valstybinės socialinio draudimo pensijos dalies dydžiui
 (23 straipsnis ir 32 straipsnio 2 dalis), jei asmeniui iki 1995 m. sausio 1 d. buvo paskirta viso dydžio atitinkamos rūšies pensija.
-2. Jei asmeniui iki 1995 m. sausio 1 d. buvo paskirta dalinė pensija, tai pagrindine perskaičiuotos pensijos dalimi
-laikoma atitinkamos pagrindinės valstybinės socialinio draudimo pensijos dalies
-dydžio dalis, kuri gaunama dauginant atitinkamos pagrindinės valstybinės
-socialinio draudimo pensijos dalies dydį (23 straipsnis ir 32 straipsnio 2
-dalis) iš pensijos byloje fiksuoto įrodyto stažo ir dalijant iš pensijos
-skyrimo metu reikalauto stažo viso dydžio pensijai skirti.
+2. Jei asmeniui iki 1995 m. sausio 1 d. buvo paskirta dalinė pensija, tai pagrindine perskaičiuotos pensijos dalimi laikoma
+atitinkamos pagrindinės valstybinės socialinio draudimo pensijos dalies dydžio
+dalis, kuri gaunama dauginant atitinkamos pagrindinės valstybinės socialinio
+draudimo pensijos dalies dydį (23 straipsnis ir 32 straipsnio 2 dalis) iš
+pensijos byloje fiksuoto įrodyto stažo ir dalijant iš pensijos skyrimo metu
+reikalauto stažo viso dydžio pensijai skirti.
 
 49 straipsnis.
 Stažo, įgyto iki 1995 m. sausio 1 d., apskaičiavimas perskaičiuojant
@@ -1278,11 +1438,12 @@ pensijos byloje fiksuotus duomenis tokia tvarka:
 fiksuotą asmens uždarbio vidurkį, apskaičiuotą pagal asmens uždarbio iki 1991 m. sausio 1 d. duomenis, tai šis vidurkis dalijamas iš atitinkamo laikotarpio vidutinio
 mėnesinio darbo užmokesčio Lietuvoje;
 2) jei pensija paskirta pagal asmens
-uždarbio po 1991 m. sausio 1 d. duomenis, tai byloje fiksuoti mėnesiniai
-uždarbiai dalijami iš atitinkamų metų to mėnesio vidutinio darbo užmokesčio
-Lietuvoje, ir visų taip apskaičiuotų dalmenų vidurkis laikomas draudžiamųjų
-pajamų koeficientu. Šiuo atveju iki 1991 m. sausio 1 d. vidutinis kiekvieno mėnesio darbo užmokestis laikomas lygiu tų metų vidutiniam mėnesiniam darbo
-užmokesčiui Lietuvoje.
+uždarbio po 1991 m. sausio 1 d. duomenis, tai byloje fiksuoti mėnesiniai uždarbiai
+dalijami iš atitinkamų metų to mėnesio vidutinio darbo užmokesčio Lietuvoje, ir
+visų taip apskaičiuotų dalmenų vidurkis laikomas draudžiamųjų pajamų
+koeficientu. Šiuo atveju iki 1991 m. sausio 1 d. vidutinis kiekvieno mėnesio
+darbo užmokestis laikomas lygiu tų metų vidutiniam mėnesiniam darbo užmokesčiui
+Lietuvoje.
 2. Perskaičiuojant paskirtas pensijas,
 asmens draudžiamųjų pajamų koeficientas imamas ne didesnis kaip 5.
 
@@ -1311,9 +1472,9 @@ patvirtinus naują valstybinės socialinio draudimo bazinės pensijos (ir) ar
 einamųjų metų draudžiamųjų pajamų dydį.
 2. Pensijos dalis, lygi buvusiam 110
 procentų valstybinės socialinio draudimo bazinės pensijos dydžiui,
-padidinama iki naujo 110 procentų valstybinės socialinio draudimo bazinės pensijos
-dydžio, likusi pensijos dalis be priedo už stažo metus indeksuojama pagal
-naujai patvirtintų ir prieš tai buvusių einamųjų metų draudžiamųjų pajamų
+padidinama iki naujo 110 procentų valstybinės socialinio draudimo bazinės
+pensijos dydžio, likusi pensijos dalis be priedo už stažo metus indeksuojama
+pagal naujai patvirtintų ir prieš tai buvusių einamųjų metų draudžiamųjų pajamų
 santykį, o priedas už stažo metus – pagal naują valstybinės socialinio draudimo
 bazinės pensijos dydį.
 
@@ -1452,9 +1613,8 @@ daliniuose ir Valstybės sienos apsaugos tarnyboje laikas;
 religinių organizacijų dvasininkų tarnybos laikas.
 4. Šiame straipsnyje išvardyti
 laikotarpiai į valstybinio socialinio pensijų draudimo stažą įskaitomi
-Valstybinių socialinio draudimo pensijų skyrimo ir mokėjimo nuostatuose
-nustatyta tvarka ir tik tuo atveju, jei už juos asmuo negauna kitos valstybės
-pensijos.
+Valstybinių socialinio draudimo pensijų skyrimo ir mokėjimo nuostatuose nustatyta
+tvarka ir tik tuo atveju, jei už juos asmuo negauna kitos valstybės pensijos.
 
 55 straipsnis.
 Pajamos, prilyginamos asmens draudžiamosioms pajamoms
@@ -1500,11 +1660,11 @@ socialinio pensijų draudimo stažo, įgyto dirbant pagal darbo sutartį, naryst
 ar tarnybos pagrindu (toliau šiame straipsnyje – stažas), metus iš laikotarpio
 nuo 1984 m. sausio 1 d. iki 1994 m. sausio 1 d. ir atskirai pagal visus metus,
 įskaitytus į stažą nuo 1994 m. sausio 1 d., bet ne daugiau kaip už 20 metų iš
-viso. Nuo 2009 m. sausio 1 d. asmens stažo metai, buvę iki 1994 m. sausio 1 d., vidurkiui skaičiuoti neįskaitomi. Asmenims, iki 2009 m. sausio 1 d. įgijusiems teisę gauti valstybinę socialinio draudimo senatvės pensiją,
-valstybinės socialinio draudimo senatvės pensijos papildomos dalies
-apskaičiavimo formulė (24 straipsnis) sudaroma iš dviejų atskirų dalių: 0,005 x
-s x k x D + 0,005 x S x K x D. Senatvės pensijos papildomos dalies pirmojoje
-dalyje įrašomas asmens stažas ir draudžiamųjų pajamų koeficientas iki 1994 m. sausio 1 d., antrojoje dalyje – asmens stažas ir draudžiamųjų pajamų koeficientas nuo 1994 m. sausio 1 d. Asmenims, įgijusiems teisę gauti valstybinę socialinio draudimo senatvės pensiją
+viso. Nuo 2009 m. sausio 1 d. asmens stažo metai, buvę iki 1994 m. sausio 1 d., vidurkiui skaičiuoti neįskaitomi. Asmenims, iki 2009 m. sausio 1 d. įgijusiems teisę gauti valstybinę socialinio draudimo senatvės pensiją, valstybinės
+socialinio draudimo senatvės pensijos papildomos dalies apskaičiavimo formulė
+(24 straipsnis) sudaroma iš dviejų atskirų dalių: 0,005 x s x k x D + 0,005 x S
+x K x D. Senatvės pensijos papildomos dalies pirmojoje dalyje įrašomas asmens
+stažas ir draudžiamųjų pajamų koeficientas iki 1994 m. sausio 1 d., antrojoje dalyje – asmens stažas ir draudžiamųjų pajamų koeficientas nuo 1994 m. sausio 1 d. Asmenims, įgijusiems teisę gauti valstybinę socialinio draudimo senatvės pensiją
 pradedant 2009 m. sausio 1 d.  ir vėliau, valstybinės socialinio draudimo
 senatvės pensijos papildomos dalies apskaičiavimo formulė sudaroma iš vienos
 dalies, kurioje įrašomas visas asmens įgytas stažas ir draudžiamųjų pajamų
@@ -1524,11 +1684,12 @@ pajamų koeficientas skaičiuojamas pagal to laikotarpio minimalų mėnesinį da
 užmokestį, o jeigu asmuo dirbo turėdamas ne visą etatą – pagal minimalaus
 mėnesinio darbo užmokesčio dalį, atitinkančią turėto etato dalį. Jeigu įmonės,
 įstaigos, organizacijos, kurioje asmuo dirbo, visi dokumentai išsaugoti, tačiau
-juose nėra duomenų apie asmens pajamas per valstybinio socialinio pensijų
-draudimo stažui prilygintą laiką, buvusį iki 1991 m. birželio 1 d., asmens draudžiamųjų pajamų koeficientas skaičiuojamas laikant to laikotarpio
-pajamas nulinėmis. Draudžiamųjų pajamų koeficientas už laiką, kai asmuo gavo
-valstybinę socialinio draudimo invalidumo pensiją iki 1995 m. sausio 1 d., apskaičiuojamas šio įstatymo 18 straipsnio nustatyta tvarka pagal pakaitines
-pajamas (15 straipsnis)( )arba pagal draudžiamąsias pajamas (55 straipsnis).
+juose nėra duomenų apie asmens pajamas per valstybinio socialinio pensijų draudimo
+stažui prilygintą laiką, buvusį iki 1991 m. birželio 1 d., asmens draudžiamųjų pajamų koeficientas skaičiuojamas laikant to laikotarpio pajamas nulinėmis.
+Draudžiamųjų pajamų koeficientas už laiką, kai asmuo gavo valstybinę socialinio
+draudimo invalidumo pensiją iki 1995 m. sausio 1 d., apskaičiuojamas šio
+įstatymo 18 straipsnio nustatyta tvarka pagal pakaitines pajamas (15
+straipsnis)( )arba pagal draudžiamąsias pajamas (55 straipsnis).
 5. Jeigu asmuo neturi šio straipsnio 2
 dalyje nurodytų palankiausių penkerių kalendorinių paeiliui einančių metų,
 tačiau kiekvienais metais per penkerius kalendorinius paeiliui einančius metus
@@ -1562,8 +1723,8 @@ Straipsnio pakeitimai:
 57 straipsnis.
 Pereinamojo laikotarpio senatvės pensijos amžiaus ir stažo reguliavimas
 1. Senatvės pensijos amžius iki 1995 m. sausio 1 d. nustatomas: moterims – 55 metai, vyrams – 60 metų.
-2. Nuo 1995 ir kiekvienų vėlesnių metų sausio
-l d. iki 2001 m. sausio 1 d. senatvės pensijos amžius kasmet didinamas:
+2. Nuo 1995 ir kiekvienų vėlesnių metų
+sausio l d. iki 2001 m. sausio 1 d. senatvės pensijos amžius kasmet didinamas:
 moterims – keturiais mėnesiais per metus, vyrams – dviem mėnesiais per metus.
 Nuo 2001 m. sausio 1 d. ir kiekvienų vėlesnių metų sausio l d. senatvės
 pensijos amžius didinamas moterims ir vyrams šešiais mėnesiais per metus, kol
@@ -1606,12 +1767,10 @@ pensijos ir pensijų išmokos), – jeigu šių pensijų ir (ar) pensijų išmok
 neviršija 325 Lt per mėnesį. Didinant asmeniui paskirtą ir mokamą valstybinę
 socialinio draudimo III grupės invalidumo pensiją, atsižvelgiama į invalidumo
 pensijos dydį pagal II invalidumo grupę.
-2. Ar asmuo atitinka visas šiame
-straipsnyje nustatytas sąlygas, būtinas valstybinėms socialinio draudimo
-senatvės ir invalidumo pensijoms padidinti, nustatoma pagal asmens pensijos
-byloje 2004 m. kovo 1 d. fiksuotą valstybinio socialinio pensijų draudimo stažą
-ir paskirtos pensijos dydį (bendrą paskirtų pensijų ir (ar) pensijų išmokų
-sumą).
+2. Ar asmuo atitinka visas šiame straipsnyje
+nustatytas sąlygas, būtinas valstybinėms socialinio draudimo senatvės ir
+invalidumo pensijoms padidinti, nustatoma pagal asmens pensijos byloje 2004 m. kovo 1 d. fiksuotą valstybinio socialinio pensijų draudimo stažą ir paskirtos pensijos dydį
+(bendrą paskirtų pensijų ir (ar) pensijų išmokų sumą).
 
 59 straipsnis.
 Valstybinių socialinio draudimo senatvės pensijų padidinimas
@@ -1660,8 +1819,8 @@ Valstybinių socialinio draudimo invalidumo pensijų padidinimas
 padidinamos pagal šią formulę:
 PPinv = M+(R–M) BPS/R–BPS.
 Joje:
-PPinv – individualus invalidumo
-pensijos prieaugis;
+PPinv – individualus
+invalidumo pensijos prieaugis;
 M – maksimalus invalidumo pensijos
 prieaugis – 120 Lt;
 R – invalidumo pensijos padidinimo riba
@@ -1694,18 +1853,16 @@ pensijų padidinimo tvarka
 valstybinės socialinio draudimo senatvės ir invalidumo pensijos padidinamos šio
 įstatymo 59 ir 60 straipsniuose nustatyta tvarka.
 2. Apskaičiavus individualų pensijos
-prieaugį PPs arba PPinv, asmens draudžiamųjų pajamų
-koeficientas pensijos apskaičiavimo formulėje atitinkamai pakeičiamas pagal
-formulę:
+prieaugį PPs arba PPinv, asmens draudžiamųjų pajamų koeficientas
+pensijos apskaičiavimo formulėje atitinkamai pakeičiamas pagal formulę:
 Kp = K +PPs
 /(0,005 x S x D) arba Kp = K + PPinv /(0,005 x S x D).
 3. Pakeistas koeficientas Kp
-įrašomas valstybinių socialinio draudimo senatvės ir invalidumo pensijų
-papildomos dalies apskaičiavimo formulėje vietoj buvusio apskaičiuoto asmens
-draudžiamųjų pajamų koeficiento K. Jei senatvės ar invalidumo pensija buvo
-padidinta galiojusia nuo 2003 m. sausio 1 d. pensijų padidinimo tvarka, naujas
-nuo 2004 m. kovo 1 d. atitinkamai padidintas koeficientas įrašomas vietoj
-pirmojo padidinimo metu pakeisto asmens draudžiamųjų pajamų koeficiento K.
+įrašomas valstybinių socialinio draudimo senatvės ir invalidumo pensijų papildomos
+dalies apskaičiavimo formulėje vietoj buvusio apskaičiuoto asmens draudžiamųjų
+pajamų koeficiento K. Jei senatvės ar invalidumo pensija buvo padidinta
+galiojusia nuo 2003 m. sausio 1 d. pensijų padidinimo tvarka, naujas nuo 2004 m. kovo 1 d. atitinkamai padidintas koeficientas įrašomas vietoj pirmojo padidinimo metu
+pakeisto asmens draudžiamųjų pajamų koeficiento K.
 4. Tais atvejais, kai nuo 2004 m. kovo 1 d. valstybinių socialinio draudimo senatvės ir invalidumo pensijų padidėjimas,
 apskaičiuotas šiame straipsnyje nustatyta tvarka, yra mažesnis kaip 1 Lt, šios
 pensijos padidinamos 1 Lt.
@@ -1716,9 +1873,9 @@ padidinimo tvarka
 1. Asmenims, atitinkantiems šio įstatymo
 58 straipsnio 1 dalyje nustatytas sąlygas, neperskaičiuotos valstybinės
 socialinio draudimo senatvės ir invalidumo pensijos padidinamos šia tvarka:
-1) neperskaičiuotos senatvės pensijos padidinamos
-pridedant prie asmeniui mokamos neperskaičiuotos senatvės pensijos prieaugį PPs
-(59 straipsnio 1 dalis);
+1) neperskaičiuotos senatvės pensijos
+padidinamos pridedant prie asmeniui mokamos neperskaičiuotos senatvės pensijos
+prieaugį PPs (59 straipsnio 1 dalis);
 2) neperskaičiuotos I ir II grupių
 invalidumo pensijos padidinamos pridedant prie asmeniui mokamos
 neperskaičiuotos invalidumo pensijos prieaugį PPinv (60 straipsnio 1
@@ -1752,10 +1909,10 @@ atitinka šio įstatymo 58 straipsnio 1 dalies 2 ir 3 punktuose nustatytas
 sąlygas, atsižvelgiama į asmens įgytą valstybinio socialinio pensijų draudimo
 stažą, apskaičiuotą pagal šio įstatymo nuostatas, kai pensija paskirta
 (skiriama) nuo 1995 m. sausio 1 d. Jeigu senatvės ar invalidumo pensija buvo
-paskirta iki 1995 m. sausio 1 d., teisę į senatvės ar invalidumo pensijos padidinimą
-įgyja tik tie šių pensijų gavėjai, kurių 58 straipsnio 1 dalies 2 ir 3
-punktuose nurodytą stažą sudaro stažas, apskaičiuotas pagal pensijų įstatymus,
-galiojusius Lietuvos Respublikoje iki 1995 m. sausio 1 d., ir (ar) pagal šio įstatymo nuostatas.
+paskirta iki 1995 m. sausio 1 d., teisę į senatvės ar invalidumo pensijos
+padidinimą įgyja tik tie šių pensijų gavėjai, kurių 58 straipsnio 1 dalies 2 ir
+3 punktuose nurodytą stažą sudaro stažas, apskaičiuotas pagal pensijų
+įstatymus, galiojusius Lietuvos Respublikoje iki 1995 m. sausio 1 d., ir (ar) pagal šio įstatymo nuostatas.
 2. Jeigu valstybinė socialinio draudimo
 senatvės ar invalidumo pensija nuo
 2004 m. kovo 1 d. (59 ir 60 straipsniai) arba nuo jos paskyrimo dienos (63
@@ -1774,8 +1931,8 @@ ar padidėti, pakeistas koeficientas ar pensijos prieaugis nekeičiamas, išskyr
 apskaičiuotos pagal kp arba Kp, dydžio ir pensijos, apskaičiuotos pagal
 koeficientą k arba K, dydžio ima viršyti šio įstatymo 59 straipsnio 1 dalyje ir
 60 straipsnio 1 dalyje nustatytą maksimalų, nustatyta tvarka indeksuotą,
-pensijos prieaugį (dydį M). Šiais atvejais pensijos padidinimo nuostatų taikymas
-reglamentuojamas šio įstatymo 65 straipsnyje.
+pensijos prieaugį (dydį M). Šiais atvejais pensijos padidinimo nuostatų
+taikymas reglamentuojamas šio įstatymo 65 straipsnyje.
 4. Jeigu padidinus senatvės ar
 invalidumo pensiją paaiškėja, kad pensijos padidinimo dieną asmuo turėjo teisę
 gauti kitas pensijas ir (ar) pensijų išmokas, kurios jam skiriamos po pensijos
@@ -1810,7 +1967,8 @@ pagal šio įstatymo 59 straipsnį, o po to didinama už atidėto kreipimosi lai
 šio įstatymo 27 straipsnio nustatyta tvarka.
 7. Išankstinės senatvės pensijos,
 skiriamos pagal Valstybinių socialinio draudimo senatvės pensijų išankstinio
-mokėjimo įstatymą, pagal šio įstatymo 58 ir 59 straipsnių nuostatas nedidinamos.
+mokėjimo įstatymą, pagal šio įstatymo 58 ir 59 straipsnių nuostatas
+nedidinamos.
 Straipsnio pakeitimai:
 [Nr. X-979](../../pakeitimai/2006/X-979--socialinio-draudimo-pensiju-istatymas-i-549.md), 2006-12-12,
 Žin., 2006, Nr. 139-5295 (2006-12-21)
@@ -1832,8 +1990,8 @@ indeksuotas pagal einamųjų metų draudžiamąsias pajamas (16 straipsnio 1 dal
 galiojusias aplinkybių atsiradimo metu, pakeistas koeficientas kp
 arba Kp perskaičiuojamas taip, kad pensijos padidinimo dydis būtų ne
 didesnis kaip indeksuotas maksimalus pensijos prieaugis (dydis M), o III grupės
-invalidams – ne didesnis kaip pusė nurodyto maksimalaus pensijos prieaugio.
-Šios nuostatos dėl pakeisto koeficiento kp arba Kp
+invalidams – ne didesnis kaip pusė nurodyto maksimalaus pensijos prieaugio. Šios
+nuostatos dėl pakeisto koeficiento kp arba Kp
 perskaičiavimo netaikomos tais atvejais, kai padidėja valstybinės socialinio
 draudimo bazinės pensijos arba einamųjų metų draudžiamųjų pajamų dydis.
 
@@ -1918,34 +2076,34 @@ laiko turi būti dirbta 1978–1994 metais.
 6. Jei asmuo dėl šiame straipsnyje
 minėtų priežasčių turi teisę į kelias kompensacijas, išmokama tik didžiausioji.
 7. Mėnesio kompensacijos dydis sudaro
-150 procentų valstybinės socialinio draudimo bazinės pensijos. Asmenims,
-nurodytiems šio straipsnio 3 dalyje ir 4 dalies 4 punkte, kompensacija gali
-būti mokama jų pasirinkto tvirto dydžio, tačiau ne mažiau kaip 50 procentų ir
-ne daugiau kaip 150 procentų valstybinės socialinio draudimo bazinės pensijos
-dydžio per mėnesį.
+150 procentų valstybinės socialinio draudimo bazinės pensijos. Asmenims, nurodytiems
+šio straipsnio 3 dalyje ir 4 dalies 4 punkte, kompensacija gali būti mokama jų
+pasirinkto tvirto dydžio, tačiau ne mažiau kaip 50 procentų ir ne daugiau kaip
+150 procentų valstybinės socialinio draudimo bazinės pensijos dydžio per
+mėnesį.
 8. Asmenims, išskyrus nurodytus šio
 straipsnio 3 dalyje ir 4 dalies 4 punkte, turintiems teisę gauti visą
-kompensaciją arba jos dalį, kompensacija pradedama mokėti likus tiek mėnesių, kol
-jiems sukaks šio įstatymo nustatytas senatvės pensijos amžius, už kiek mėnesių
+kompensaciją arba jos dalį, kompensacija pradedama mokėti likus tiek mėnesių,
+kol jiems sukaks šio įstatymo nustatytas senatvės pensijos amžius, už kiek mėnesių
 kompensaciją išmokėti priklauso. Kai kompensacijos arba jos dalies mokėjimo
 asmeniui terminas baigiasi (ar pasibaigė iki 2001 m. lapkričio 9 d.), bet asmuo dar nėra sukakęs (ar nebuvo sukakęs 2001 m. lapkričio 9 d.) senatvės pensijos amžiaus, kompensacija jam mokama, kol jam sukaks senatvės
 pensijos amžius, nepaisant to, kad šiais atvejais viršijamas asmeniui
 priklausančių mėnesio kompensacijų skaičius. Asmenims, nurodytiems šio
-straipsnio 3 dalyje ir 4 dalies 4 punkte, turintiems teisę gauti visą
-kompensaciją arba jos dalį, kompensacija gali būti pradėta mokėti anksčiau,
-jeigu jie nebedirba pagal pareigas, suteikusias teisę gauti kompensaciją.
-Kompensacija pradedama mokėti nuo jų pasirinktos datos pagal jų pareiškimą,
-paduotą Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui.
-Šiuo atveju bendras išmokėtinų mėnesio kompensacijų skaičius neturi viršyti
-šiam asmeniui priklausančių mėnesio kompensacijų skaičiaus.
+straipsnio 3 dalyje ir 4 dalies 4 punkte, turintiems teisę gauti visą kompensaciją
+arba jos dalį, kompensacija gali būti pradėta mokėti anksčiau, jeigu jie
+nebedirba pagal pareigas, suteikusias teisę gauti kompensaciją. Kompensacija
+pradedama mokėti nuo jų pasirinktos datos pagal jų pareiškimą, paduotą
+Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui. Šiuo
+atveju bendras išmokėtinų mėnesio kompensacijų skaičius neturi viršyti šiam
+asmeniui priklausančių mėnesio kompensacijų skaičiaus.
 9. Kreiptis dėl kompensacijos
 paskyrimo ir mokėjimo galima prieš 3 mėnesius iki teisės gauti kompensaciją
 atsiradimo dienos, nustatytos šio straipsnio 8 dalyje, arba bet kuriuo metu po
 teisės gauti kompensaciją atsiradimo dienos. Jeigu turintys teisę gauti
-kompensaciją asmenys dėl kompensacijos skyrimo kreipiasi po šio straipsnio 8
-dalyje nustatytų kompensacijos mokėjimo pradžios terminų, kompensacija jiems
-mokama nuo teisės gauti kompensaciją atsiradimo dienos, tačiau ne daugiau kaip
-už 12 mėnesių iki dokumentų kompensacijai skirti ir mokėti gavimo Valstybinio
+kompensaciją asmenys dėl kompensacijos skyrimo kreipiasi po šio straipsnio 8 dalyje
+nustatytų kompensacijos mokėjimo pradžios terminų, kompensacija jiems mokama
+nuo teisės gauti kompensaciją atsiradimo dienos, tačiau ne daugiau kaip už 12
+mėnesių iki dokumentų kompensacijai skirti ir mokėti gavimo Valstybinio
 socialinio draudimo fondo valdybos teritoriniame skyriuje dienos.
 10. Kompensacijų asmenims, dirbusiems
 ypatingomis darbo sąlygomis ne Lietuvoje, mokėjimo sąlygas ir tvarką nustato
@@ -1967,7 +2125,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 Nr.I-724, 94.12.21, Žin., 1994, Nr.101-2017
 DĖL LIETUVOS
-RESPUBLIKOS VALSTYBINIŲ SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO PAKEITIMO IR PAPILDYMO
+RESPUBLIKOS VALSTYBINIŲ SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO PAKEITIMO IR
+PAPILDYMO
 
 2.
 Lietuvos
@@ -2098,8 +2257,8 @@ nuo 2000 m. sausio 1 d.
 
 13.
 Lietuvos Respublikos Seimas, Įstatymas
-Nr. VIII-1510, 99.12.23, Žin., 1999, Nr.110-3208
-(99.12.29)
+Nr. VIII-1510, 99.12.23, Žin., 1999,
+Nr.110-3208 (99.12.29)
 VALSTYBINIŲ SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO
 44 STRAIPSNIO PAKEITIMO BEI 31 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS
 ĮSTATYMAS
@@ -2163,8 +2322,8 @@ VALSTYBINIŲ SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO
 Lietuvos Respublikos Seimas, Įstatymas
 Nr. IX-307, 2001 05 08, Žin., 2001, Nr.
 43-1487 (2001 05 23)
-VALSTYBINIŲ SOCIALINIO DRAUDIMO
-PENSIJŲ ĮSTATYMO 23 IR 32 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+VALSTYBINIŲ SOCIALINIO
+DRAUDIMO PENSIJŲ ĮSTATYMO 23 IR 32 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis įstatymas
 įsigalioja nuo 2001 m. liepos 1 d.
 
@@ -2194,7 +2353,8 @@ PENSIJŲ ĮSTATYMO 36, 45(1) STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 24.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. IX-1112](../../pakeitimai/2002/IX-1112.md), 2002-10-01, Žin., 2002, Nr. 101-4491 (2002-10-23)
+[Nr. IX-1112](../../pakeitimai/2002/IX-1112.md), 2002-10-01,
+Žin., 2002, Nr. 101-4491 (2002-10-23)
 VALSTYBINIŲ SOCIALINIO DRAUDIMO
 PENSIJŲ ĮSTATYMO 1 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 
@@ -2283,8 +2443,7 @@ PENSIJŲ ĮSTATYMO 3, 4, 5, 24, 39, 56 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO BEI
 Šis Įstatymas įsigalioja nuo 2004 m. liepos 1 d.
 
 33.
-Lietuvos Respublikos Seimas,
-Įstatymas
+Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2017](../../pakeitimai/2004/IX-2017.md), 2004-02-12, Žin., 2004, Nr. 32-1008 (2004-02-28)
 VALSTYBINIŲ SOCIALINIO DRAUDIMO
 PENSIJŲ ĮSTATYMO 9, 16, 28, 35, 36, 40, 43, 45, 49, 50, 54 STRAIPSNIŲ PAKEITIMO
@@ -2321,9 +2480,9 @@ Lietuvos Respublikos Seimas,
 [Nr. IX-2217](../../pakeitimai/2004/IX-2217--socialinio-draudimo-pensiju-istatymas-i-549.md), 2004-05-04, Žin., 2004, Nr. 80-2835 (2004-05-14)
 VALSTYBINIŲ SOCIALINIO DRAUDIMO
 PENSIJŲ ĮSTATYMO, VALSTYBINIŲ ŠALPOS IŠMOKŲ ĮSTATYMO, MOKSLININKŲ VALSTYBINIŲ
-PENSIJŲ LAIKINOJO ĮSTATYMO, VALSTYBINIŲ PENSIJŲ ĮSTATYMO, VALSTYBĖS PARAMOS
-BŪSTUI ĮSIGYTI AR IŠSINUOMOTI ĮSTATYMO, PINIGINĖS SOCIALINĖS PARAMOS MAŽAS
-PAJAMAS GAUNANČIOMS ŠEIMOMS (VIENIEMS GYVENANTIEMS ASMENIMS) ĮSTATYMO PAKEITIMO
+PENSIJŲ LAIKINOJO ĮSTATYMO, VALSTYBINIŲ PENSIJŲ ĮSTATYMO, VALSTYBĖS PARAMOS BŪSTUI
+ĮSIGYTI AR IŠSINUOMOTI ĮSTATYMO, PINIGINĖS SOCIALINĖS PARAMOS MAŽAS PAJAMAS
+GAUNANČIOMS ŠEIMOMS (VIENIEMS GYVENANTIEMS ASMENIMS) ĮSTATYMO PAKEITIMO
 ĮSTATYMAS
 
 36.
@@ -2483,19 +2642,18 @@ skiriamos iki šio įstatymo įsigaliojimo galiojusių dydžių, jeigu našlei a
 našliui tai naudinga.
 Našlių pensijos, paskirtos iki šio įstatymo įsigaliojimo našlei ar
 našliui, faktiniam sutuoktiniui, asmeniui, teisės aktų nustatyta tvarka
-pripažintam globėju ar rūpintoju (toliau – globėjas ar rūpintojas), kaip
-auginantiems mirusio asmens vaikus (įvaikius) iki 18 metų (bendrojo lavinimo ir
-profesinių mokyklų dieninių skyrių moksleivius – iki šių mokyklų baigimo, bet
-ne ilgiau, negu kol jiems sukaks 19 metų) arba kaip slaugantiems namuose
-mirusiojo vaikus (įvaikius), kuriems nustatyta 75–100 procentų netekto
-darbingumo (iki 2005 m. liepos 1 d. – I invalidumo grupė), jeigu šie vaikai
-(įvaikiai) buvo pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki jiems sukankant 18 metų ir jeigu jiems mokama našlaičių ar
-šalpos našlaičių pensija, mokamos kartu su mirusiojo vaikams (įvaikiams) iki
-šio įstatymo įsigaliojimo paskirtomis tuo metu galiojusių dydžių našlaičių
-pensijomis. Patvirtinus naują, didesnį, valstybinės socialinio draudimo bazinės
-pensijos dydį ir (ar) naujas, didesnes, einamųjų metų draudžiamąsias pajamas,
-našlių pensijų dydžiai nekeičiami, o kartu mokamos našlaičių pensijos
-atitinkamai didinamos.
+pripažintam globėju ar rūpintoju (toliau – globėjas ar rūpintojas), kaip auginantiems
+mirusio asmens vaikus (įvaikius) iki 18 metų (bendrojo lavinimo ir profesinių
+mokyklų dieninių skyrių moksleivius – iki šių mokyklų baigimo, bet ne ilgiau,
+negu kol jiems sukaks 19 metų) arba kaip slaugantiems namuose mirusiojo vaikus
+(įvaikius), kuriems nustatyta 75–100 procentų netekto darbingumo (iki 2005 m. liepos 1 d. – I invalidumo grupė), jeigu šie vaikai (įvaikiai) buvo pripažinti neįgaliaisiais
+(iki 2005 m. liepos 1 d. – invalidais) iki jiems sukankant 18 metų ir jeigu
+jiems mokama našlaičių ar šalpos našlaičių pensija, mokamos kartu su mirusiojo
+vaikams (įvaikiams) iki šio įstatymo įsigaliojimo paskirtomis tuo metu
+galiojusių dydžių našlaičių pensijomis. Patvirtinus naują, didesnį, valstybinės
+socialinio draudimo bazinės pensijos dydį ir (ar) naujas, didesnes, einamųjų
+metų draudžiamąsias pajamas, našlių pensijų dydžiai nekeičiami, o kartu mokamos
+našlaičių pensijos atitinkamai didinamos.
 Šio
 straipsnio 5 dalyje nurodytos našlių ir našlaičių pensijos,
 paskirtos iki šio įstatymo įsigaliojimo galiojusių dydžių, mokamos tol, kol
@@ -2514,9 +2672,10 @@ našlaičių pensija. Pradėjus ją mokėti, našlių pensijos mokėjimas nutrau
 ir neatnaujinamas. Jeigu dėl našlių pensijos mokėjimo nutraukimo kreipiamasi
 iki 2007 m. gruodžio 31 d., nurodytųjų dydžių našlaičių pensija mirusiojo
 vaikams (įvaikiams) skiriama nuo 2007 m. sausio 1 d., o už laikotarpį nuo 2007 m. sausio 1 d. iki našlių pensijos mokėjimo nutraukimo dienos išmokamas nuo 2007 m. sausio 1 d. skiriamos našlaičių pensijos ir iki našlių pensijos mokėjimo nutraukimo dienos
-mokėtų našlių ir našlaičių pensijų sumos skirtumas. Jeigu dėl našlių pensijos
-mokėjimo nutraukimo kreipiamasi po 2008 m. sausio 1 d., mirusiojo vaikams (įvaikiams) Valstybinių socialinio draudimo pensijų įstatymo 39 straipsnio 1
-dalyje nustatytų dydžių našlaičių pensija skiriama nuo mėnesio, einančio po to
+mokėtų našlių ir našlaičių pensijų sumos skirtumas. Jeigu dėl našlių pensijos mokėjimo
+nutraukimo kreipiamasi po 2008 m. sausio 1 d., mirusiojo vaikams (įvaikiams)
+Valstybinių socialinio draudimo pensijų įstatymo 39 straipsnio 1 dalyje
+nustatytų dydžių našlaičių pensija skiriama nuo mėnesio, einančio po to
 mėnesio, kurį buvo gautas prašymas
 dėl našlių pensijos mokėjimo nutraukimo, pirmos dienos. Jeigu už tą patį mirusį asmenį
 buvo paskirtos kelios našlių pensijos, kreipimosi dėl našlių pensijos mokėjimo
@@ -2567,14 +2726,13 @@ Pirmą kartą
 maksimalią valstybinę socialinio draudimo neperskaičiuotą pensiją Vyriausybė
 tvirtina, kai po šio įstatymo paskelbimo „Valstybės žiniose“ pirmą kartą
 tvirtinamas naujas valstybinės socialinio draudimo bazinės pensijos dydis.
-Vyriausybė kartu nustato maksimalios valstybinės socialinio draudimo
-neperskaičiuotos pensijos taikymo pradžios datą.
+Vyriausybė kartu nustato maksimalios valstybinės socialinio draudimo neperskaičiuotos
+pensijos taikymo pradžios datą.
 
 47.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. X-1032](../../pakeitimai/2007/X-1032.md), 2007-01-18,
-Žin., 2007, Nr. 8-319 (2007-01-19)
+[Nr. X-1032](../../pakeitimai/2007/X-1032.md), 2007-01-18, Žin., 2007, Nr. 8-319 (2007-01-19)
 VALSTYBINIŲ SOCIALINIO DRAUDIMO
 PENSIJŲ ĮSTATYMO 46 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -2591,10 +2749,10 @@ Valstybinio socialinio draudimo
 fondo valdybos prie Socialinės apsaugos ir darbo ministerijos teritoriniai
 skyriai ir Užsienio išmokų tarnyba ne vėliau kaip iki 2007 m. gruodžio 1 d. privalo be asmens prašymo paskirti ir nuo 2007 m. liepos 1 d. išmokėti pagal šį įstatymą apskaičiuotą priedą už stažo metus valstybinių
 socialinio draudimo senatvės, netekto darbingumo (invalidumo), ištarnauto laiko
-pensijų gavėjams, sukakusiems senatvės pensijos amžių arba pripažintiems nedarbingais
-ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais), taip pat
-senatvės pensijų, paskirtų pagal Lietuvos Respublikos valstybinių socialinio
-draudimo senatvės pensijų išankstinio mokėjimo įstatymą (Žin., 2003, Nr. 114–5116),
+pensijų gavėjams, sukakusiems senatvės pensijos amžių arba pripažintiems
+nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais), taip pat senatvės pensijų, paskirtų pagal Lietuvos Respublikos
+valstybinių socialinio draudimo senatvės pensijų išankstinio mokėjimo įstatymą
+(Žin., 2003, Nr. 114–5116),
 gavėjams. Skiriant šį priedą, įskaitomas asmens iki 2006 m. gruodžio 31 d. įgytas valstybinio socialinio pensijų draudimo stažas ir šiam stažui
 prilyginami laikotarpiai (8 straipsnio 1–3, 5, 6 dalys, 49 straipsnis, 54
 straipsnio 1 dalis, 2 dalies 1–9 punktai, 3 ir 4 dalys).
@@ -2610,8 +2768,8 @@ Respublikos Seimas, Įstatymas
 VALSTYBINIŲ
 SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO 23, 32, 42 IR 52 STRAIPSNIŲ PAKEITIMO
 ĮSTATYMAS
-
-Šis įstatymas įsigalioja 2008 m. sausio 1 d.
+Šis
+įstatymas įsigalioja 2008 m. sausio 1 d.
 Įsigaliojus šiam įstatymui, pagal
 naujas Valstybinių socialinio draudimo pensijų įstatymo 23 straipsnio, 32
 straipsnio 2 dalies, 52 straipsnio 1 ir 2 dalių nuostatas padidinamos iki
@@ -2624,6 +2782,16 @@ neperskaičiuotų pensijų dalis, lygi valstybinės socialinio draudimo bazinės
 pensijos dydžiui, padidinama iki 110 procentų valstybinės socialinio draudimo
 bazinės pensijos dydžio ir prie padidintos pensijos dalies pridedamos likusios
 pensijos dalys.
+
+50.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
+VALSTYBINIŲ
+SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO 2, 6, 8, 14, 17, 32, 34, 35, 43 IR 44
+STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2008 m. sausio 1 d.
 
 *** Pabaiga ***
 
@@ -2657,6 +2825,6 @@ DALIAI (1994 M. LIEPOS 18 D. REDAKCIJA)
 Pabaiga ***
 
 Redagavo:
-Aušrinė Trapinskienė (2007-12-18)
+Aušrinė Trapinskienė (2008-01-03)
 
 autrap@lrs.lt
