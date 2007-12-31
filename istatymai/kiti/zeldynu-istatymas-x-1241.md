@@ -246,7 +246,7 @@ III SKYRIUS
 
 2. Želdynų planavimo, kūrimo, apsaugos, tvarkymo ir priežiūros darbus savivaldybėje organizuoja vienas struktūrinis padalinys arba atsakingas savivaldybės tarnautojas.
 
-11 straipsnis. Želdynų ir želdinių tvarkymo, želdynų kūrimo ir želdinių veisimo programa
+11 straipsnis.       Želdynų ir želdinių tvarkymo, želdynų kūrimo ir želdinių veisimo programa
 
 1. Želdynų ir želdinių tvarkymo, želdynų kūrimo ir želdinių veisimo programą (toliau – Programa) penkeriems metams rengia miesto savivaldybė.
 
@@ -271,7 +271,7 @@ III SKYRIUS
 IV SKYRIUS
 FIZINIŲ IR JURIDINIŲ ASMENŲ TEISĖS IR PAREIGOS
 
-14 straipsnis. Fizinių ir juridinių asmenų teisės ir pareigos želdynų ir želdinių apsaugos, tvarkymo ir želdynų kūrimo srityse
+14 straipsnis.       Fizinių ir juridinių asmenų teisės ir pareigos želdynų ir želdinių apsaugos, tvarkymo ir želdynų kūrimo srityse
 
 1. Fiziniai ir juridiniai asmenys turi teisę:
 
@@ -476,4 +476,4 @@ Fiziniai ir juridiniai asmenys, padarę žalą želdynų ir želdinių savinink�
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
