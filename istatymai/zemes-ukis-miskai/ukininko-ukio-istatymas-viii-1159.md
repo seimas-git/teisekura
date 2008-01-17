@@ -13,19 +13,27 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis Įstatymas nustato ūkininko teisinį statusą, ūkininko ir jo partnerių veiklos pagrindus, ūkininko ūkio įregistravimo bei išregistravimo sąlygas ir tvarką, ūkininkui teikiamą paramą.
+Šis Įstatymas nustato ūkininko teisinį statusą, ūkininko ir jo partnerių veiklos pagrindus, ūkininko ūkio įregistravimo bei išregistravimo sąlygas ir tvarką, ūkininkui teikiamą paramą ir ūkininko sodybos ar pagalbinio ūkio ir kitos paskirties (fermų, ūkio, šiltnamių, kaimo turizmo) pastatų statybos sąlygas.
 
-2 straipsnis. Pagrindinės Įstatymo sąvokos
+Straipsnio pakeitimai:
+[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
 
-1. Ūkininkas – fizinis asmuo, kuris vienas arba su partneriais verčiasi žemės ūkio veikla ir miškininkyste, o jo ūkis yra įregistruotas Ūkininkų ūkių registre.
+2 straipsnis. Pagrindinės šio Įstatymo sąvokos
 
-2. Ūkininko partneriai – fiziniai asmenys ( ūkininko sutuoktinis, pilnamečiai šeimos nariai ar kiti fiziniai asmenys), kurie kartu su ūkininku verčiasi žemės ūkio veikla pagal sudarytą jungtinės veiklos (partnerystės) sutartį.
+1. Talkininkas – fizinis asmuo, tarpusavio susitarimu ūkyje dirbantis nemokamai.
 
-3. Ūkininko ūkis (toliau – ūkis) – ūkininko turtinių ir asmeninių neturtinių teisių bei prievolių visuma.
+2. Ūkininkas – fizinis asmuo, kuris vienas arba su partneriais verčiasi žemės ūkio veikla ir miškininkyste, o jo ūkis yra įregistruotas Ūkininkų ūkių registre.
 
-4. Talkininkas – fizinis asmuo, tarpusavio susitarimu ūkyje atliekantis neapmokamą darbą.
+3. Ūkininko partneris – fizinis asmuo (ūkininko sutuoktinis, pilnametis šeimos narys ar kitas fizinis asmuo), kuris kartu su ūkininku verčiasi žemės ūkio veikla ir miškininkyste pagal sudarytą jungtinės veiklos (partnerystės) sutartį.
 
-5. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos kituose įstatymuose.
+4. Ūkininko sodyba – nuosavybės teise priklausančiame žemės sklype pastatytas vienas gyvenamosios paskirties pastatas su pagalbinio ūkio ir kitos paskirties (fermų, ūkio, šiltnamių, kaimo turizmo) pastatais, reikalingais ūkininko veiklai vykdyti.
+
+5. Ūkininko ūkis (toliau – ūkis) – ūkininko turtinių ir asmeninių neturtinių teisių ir prievolių visuma.
+
+6. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos kituose įstatymuose.
+
+Straipsnio pakeitimai:
+[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
 
 3 straipsnis. Įstatymo subjektas ir jo teisinis statusas
 
@@ -131,22 +139,32 @@ TREČIASIS SKIRSNIS
 
 4. Jeigu ūkiui įregistruoti pateiktuose dokumentuose nurodyti duomenys pasikeičia, ūkininkas per 6 mėnesius nuo šių pokyčių atsiradimo dienos privalo pateikti savivaldybės administracijai prašymą, kad šiuos pakitimus įregistruotų, ir dokumentus, patvirtinančius, kad duomenys pasikeitė.
 
+81 straipsnis. Ūkininko ūkio duomenų pasikeitimo įregistravimas ūkininkui mirus
+
+Ūkininkui mirus, jeigu įpėdinis tęsia ūkio veiklą, registro tvarkymo įstaigai pateikiami ūkio įregistravimo pažymėjimas ir prašymas įregistruoti ūkį įpėdinio vardu kartu su tai patvirtinančiais ir kitais dokumentais, nurodytais šio Įstatymo 7 straipsnyje.
+
+Papildyta straipsniu:
+[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
+
 9 straipsnis. Ūkio išregistravimas
 
 1. Ūkis iš Ūkininkų ūkių registro išregistruojamas:
 
 1) ūkininko prašymu;
 
-2) ūkininkui mirus, jeigu nėra ūkio paveldėtojų ir ūkio veikla toliau netęsiama;
+2) ūkininkui mirus, jeigu nėra įpėdinio ir ūkio veikla toliau netęsiama;
 Straipsnio punkto pakeitimai:
 [Nr. X-427](../../pakeitimai/2005/X-427.md), 2005-12-06, Žin., 2005, Nr. 148-5390 (2005-12-20), i. k. 1051010ISTA000X-427
+[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
 
 3) teismo sprendimu.
 
 2. Ūkį iš Ūkininkų ūkių registro išregistruoja savivaldybės administracija. Priimtas sprendimas dėl išregistravimo gali būti skundžiamas teismui įstatymų nustatyta tvarka.
 
 KETVIRTASIS SKIRSNIS
-PARAMA ŪKININKUI
+PARAMA ŪKININKUI IR ŪKININKO SODYBOS STATYBOS SĄLYGOS
+Pakeistas skirsnio pavadinimas:
+[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
 
 10 straipsnis. Parama ūkininkui
 
@@ -161,6 +179,15 @@ Straipsnio dalies pakeitimai:
 [Nr. IX-2538](../../pakeitimai/2004/IX-2538--ukininko-ukio-istatymas-viii-1159.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
 
 5. Vienintelis darbingas ūkininko partneris karinės prievolės atlikti nešaukiamas.
+
+11 straipsnis. Ūkininko sodybos statybos sąlygos
+
+1. Nerengiant detaliųjų planų žemės ūkio paskirties žemėje ūkininkas gali statyti vieną ūkininko sodybą, išskyrus miestams po 1995 m. birželio 1 d. nustatyta tvarka priskirtose teritorijose. Ūkininko sodyba ar pagalbinio ūkio ir kitos paskirties (fermų, ūkio, šiltnamių, kaimo turizmo) pastatai statomi nuosavybės teise priklausančiame žemės ūkio paskirties žemės sklype, ne mažesniame kaip 0,5 hektaro.
+
+2. Leidimas statyti ūkininko sodybą išduodamas vadovaujantis Lietuvos Respublikos statybos įstatymu.
+
+Papildyta straipsniu:
+[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -182,3 +209,8 @@ Lietuvos Respublikos garantinio fondo įstatymo, Įmonių bankroto įstatymo, La
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-427](../../pakeitimai/2005/X-427.md), 2005-12-06, Žin., 2005, Nr. 148-5390 (2005-12-20), i. k. 1051010ISTA000X-427
 Lietuvos Respublikos ūkininko ūkio įstatymo 9 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
+Lietuvos Respublikos ūkininko ūkio įstatymo 1, 2, 9 straipsnių pakeitimo ir papildymo, ketvirtojo skirsnio pavadinimo pakeitimo bei Įstatymo papildymo 8(1), 11 straipsniais įstatymas
