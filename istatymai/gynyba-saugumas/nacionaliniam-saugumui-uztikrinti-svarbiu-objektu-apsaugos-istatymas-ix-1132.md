@@ -102,12 +102,23 @@ Straipsnio punkto naikinimas:
 
 8) akcinė bendrovė „Klaipėdos nafta“.
 
+9) nacionalinis investuotojas, nurodytas Lietuvos Respublikos atominės elektrinės įstatymo ketvirtajame skirsnyje (toliau – nacionalinis investuotojas);
+
+10) AB Kruonio hidroakumuliacinė elektrinė;
+
+11) AB Kauno hidroelektrinė.
+
+Papildyta citata:
+[Nr. X-1447](../../pakeitimai/2008/X-1447.md), 2008-02-01, Žin., 2008, Nr. 19-675 (2008-02-14), i. k. 1081010ISTA00X-1447
+
 Straipsnio dalies pakeitimai:
 [Nr. IX-2000](../../pakeitimai/2004/IX-2000.md), 2004-02-05, Žin., 2004, Nr. 28-871 (2004-02-21), i. k. 1041010ISTA0IX-2000
 
 2. Strateginę reikšmę nacionaliniam saugumui turi akcinės bendrovės „Lietuvos energija“ įrenginiai, sudarantys 110 kV ir aukštesnės įtampos elektros perdavimo tinklą ir jo priklausinius.
 
-3. Šiame Įstatyme valstybės sprendžiamoji galia reiškia, kad šio straipsnio 1 dalyje nurodytose įmonėse valstybei turi priklausyti daugiau kaip 1/2 balsų suteikiančių šių įmonių akcijų.
+3. Šiame Įstatyme valstybės sprendžiamoji galia reiškia, kad šio straipsnio 1 dalyje nurodytose įmonėse, išskyrus akcinę bendrovę „Lietuvos energija“, valstybei turi priklausyti daugiau kaip 1/2 balsų suteikiančių šių įmonių akcijų. Valstybės sprendžiamoji galia akcinėje bendrovėje „Lietuvos energija“ reiškia, kad valstybei, o įsteigus nacionalinį investuotoją ir kaip nepiniginį įnašą į jo įstatinį kapitalą įnešus valstybei nuosavybės teise priklausančias akcinės bendrovės „Lietuvos energija“ akcijas, nacionaliniam investuotojui priklauso daugiau kaip 2/3 balsų suteikiančių šios įmonės akcijų.
+Straipsnio dalies pakeitimai:
+[Nr. X-1447](../../pakeitimai/2008/X-1447.md), 2008-02-01, Žin., 2008, Nr. 19-675 (2008-02-14), i. k. 1081010ISTA00X-1447
 
 4. Europinės ir transatlantinės integracijos kriterijus atitinkantis užsienio kapitalas sudaro šio straipsnio 1 dalyje nurodytų įmonių kapitalo dalį tokiomis pačiomis sąlygomis kaip ir privatus nacionalinis kapitalas Lietuvos Respublikos įstatymų nustatyta tvarka.
 
@@ -123,6 +134,10 @@ Straipsnio dalies naikinimas:
 
 Papildyta citata:
 [Nr. IX-1677](../../pakeitimai/2003/IX-1677.md), 2003-07-01, Žin., 2003, Nr. 73-3354 (2003-07-23), i. k. 1031010ISTA0IX-1677
+
+8. Įsteigus nacionalinį investuotoją ir kaip nepiniginį įnašą į jo įstatinį kapitalą įnešus akcinės bendrovės „Lietuvos energija“, akcinės bendrovės Rytų skirstomųjų tinklų ir akcinės bendrovės „VST“ akcijas, sudarančias daugiau kaip 2/3 akcijų ir balsų kiekvienos bendrovės visuotiniame akcininkų susirinkime, nacionalinis investuotojas ir jo organai turi veikti taip, kad nacionaliniam investuotojui nuosavybės teise visada priklausytų ne mažiau kaip 2/3 akcinės bendrovės „Lietuvos energija“, akcinės bendrovės Rytų skirstomųjų tinklų ir akcinės bendrovės „VST“ akcijų ir balsų kiekvienos bendrovės visuotiniame akcininkų susirinkime. Jeigu akcinės bendrovės „Lietuvos energija“, akcinės bendrovės Rytų skirstomųjų tinklų ir akcinės bendrovės „VST“ vykdoma veikla reorganizuojant, pertvarkant bendroves ar kitokiu būdu būtų atskirta, perduota ar perleista, nacionaliniam investuotojui tiesiogiai ar netiesiogiai turi priklausyti ne mažiau kaip 2/3 akcijų ir balsų visuotiniame akcininkų susirinkime bendrovėse, kurioms nuosavybės teise priklauso Lietuvos Respublikos elektros energijos perdavimo tinklas, elektros energijos skirstomieji tinklai, taip pat bendrovėse, kurios vykdo elektros energijos perdavimo, elektros energijos rinkos operatoriaus, elektros energijos skirstymo ir visuomeninio elektros energijos tiekėjo veiklą.
+Papildyta straipsnio dalimi:
+[Nr. X-1447](../../pakeitimai/2008/X-1447.md), 2008-02-01, Žin., 2008, Nr. 19-675 (2008-02-14), i. k. 1081010ISTA00X-1447
 
 4 straipsnis. Nacionaliniam saugumui užtikrinti svarbios įmonės
 
@@ -151,6 +166,47 @@ Papildyta straipsnio punktu:
 3. Vandens tiekimo bei nuotekų šalinimo paslaugas teikiančios įmonės, nurodytos šio straipsnio 1 dalies 8 punkte, turi nuosavybės teise priklausyti valstybei ar savivaldybei arba valstybei ar savivaldybei turi priklausyti daugiau kaip 75 procentai balsų suteikiančių šių įmonių akcijų.
 Papildyta straipsnio dalimi:
 [Nr. IX-2000](../../pakeitimai/2004/IX-2000.md), 2004-02-05, Žin., 2004, Nr. 28-871 (2004-02-21), i. k. 1041010ISTA0IX-2000
+
+41 straipsnis. Ypatingą strateginę reikšmę nacionaliniam saugumui turinčios įmonės ir įrenginiai bei jiems ir investuotojams taikomos nacionalinio saugumo interesus užtikrinančios specialiosios saugumo priemonės
+
+1. Ypatingą strateginę reikšmę nacionaliniam saugumui turi Lietuvos Respublikos atominės elektrinės įstatyme nurodytos Lietuvos Respublikos elektros energetikos sistemos jungtys su Lenkijos Respublikos ir Švedijos Karalystės elektros energetikos sistemomis, projekto įgyvendinimo bendrovė ir nauja atominė elektrinė.
+
+2. Lietuvos Respublikos Vyriausybė ir nacionalinis investuotojas, per savo dukterines įmones valdantis pagrindinę Lietuvos elektros energetikos sistemos dalį, įgyvendina Lietuvos strateginį tikslą – kompleksiškai integruoja Lietuvos Respublikos elektros energetikos sistemą į Europos Sąjungos valstybių elektros perdavimo sistemas ir elektros energijos vidaus rinkas.
+
+3. Įgyvendindamos šio straipsnio 2 dalyje numatytą strateginį tikslą, Vyriausybė ir valstybės institucijos, priimdamos nutarimus ir sprendimus bei sudarydamos susitarimus, valstybės akcijų valdytojai, priimdami sprendimus, sudarydami susitarimus ir įgyvendindami valstybei nuosavybės teise priklausančių nacionalinio investuotojo ar jo teisių perėmėjo bendrovėje, taip pat šių bendrovių įsteigtose dukterinėse bendrovėse akcininkų teises, užtikrina, kad:
+
+1) nacionalinis investuotojas, siekdamas savo veiklos tikslo, įgyvendintų pagrindinį Lietuvos Respublikos elektros energetikos sistemos uždavinį – neribotą laiką, nepriklausomai, saugiai, patikimai aprūpinti Lietuvos vartotojus elektros energija;
+
+2) Nacionalinėje energetikos strategijoje numatyti strateginiai objektai – nauja atominė elektrinė, elektros perdavimo jungtys į Lenkijos Respubliką ir Švedijos Karalystę, užtikrinančios efektyvius ir reikiamos apimties elektros energijos mainus tarp Lietuvos Respublikos elektros energetikos sistemos ir Elektros energijos perdavimo koordinavimo sąjungai (toliau – UCTE) bei Šiaurės šalių perdavimo sistemos operatorių organizacijai (NORDEL) priklausančių sistemų, – būtų realizuoti neatidėliojant;
+
+3) naujos atominės elektrinės ir elektros perdavimo jungčių į Švedijos Karalystę bei Lenkijos Respubliką techniniai sprendimai ir parametrai būtų parinkti taip, kad pagrindinė dalis atominei elektrinei reikalingų galios rezervų būtų gaunama iš Europos Sąjungos valstybių ir būtų patenkintos Lietuvos Respublikos elektros energetikos sistemos darbo sinchroniniu režimu su UCTE sistema sąlygos;
+
+4) Lietuvos Respublikos elektros energetikos sistema būtų parengta neatidėliotinam prisijungimui prie UCTE sistemos sinchroniniam darbui, kai tik bus įrengtos elektros tinklų jungtys, įgyvendintos techninės priemonės ir atlikti veiksmai, reikalingi Lietuvai tapti UCTE nare;
+
+5) naujos atominės elektrinės projekto įgyvendinimo bendrovės kapitale dalyvaujant Lietuvos ir užsienio investuotojams, būtų apsaugoti Lietuvos Respublikos nacionalinio saugumo ir valstybės esminiai interesai, o pasirenkant atominės elektrinės projekto įgyvendinimo dalyvius, būtų taikomi europinės bei transatlantinės integracijos kriterijai.
+
+4. Projekto įgyvendinimo bendrovei, naujai atominei elektrinei, Lietuvos Respublikos elektros energetikos sistemos jungtims su Lenkijos Respublikos ir Švedijos Karalystės energetikos sistemomis ir investuotojams taikomos nacionalinio saugumo interesus užtikrinančios specialiosios saugumo priemonės. Nacionalinio saugumo interesus užtikrinančios specialiosios saugumo priemonės yra teisės aktuose ir tarptautinėse sutartyse nustatytos sąlygos ir reikalavimai, skirti esminių valstybės interesų (valstybės saugumo, suvereniteto, ekonominės galios, visuomenės sveikatos ir saugios aplinkos, viešosios tvarkos užtikrinimo ir kitų) apsaugai, siekiant užkirsti kelią grėsmę keliantiems veiksmams ir neveikimui, šalinti jų atsiradimo priežastis bei sąlygas.
+
+5. Teisės aktuose nustatomos šios nacionalinio saugumo interesus užtikrinančios specialiosios saugumo priemonės:
+
+1) fizinės ir informacinės saugos reikalavimai;
+
+2) energetinio tiekimo saugumo ir pirminių energijos šaltinių diversifikacija, ilgalaikės kuro tiekimo sutartys ir būtinų kuro atsargų rezervas;
+
+3) atominės elektrinės technologijų atitiktis nustatytiems saugos reikalavimams ir technologijų tiekėjų alternatyvos;
+
+4) Lietuvos Respublikos elektros energetikos sistemos rezervų užtikrinimas;
+
+5) atominės elektrinės eksploatacijos nutraukimo, atliekų tvarkymo finansavimo užtikrinimas;
+
+6) projekto įgyvendinimo bendrovės valdymo organų teisė pagal kompetenciją savarankiškai priimti operatyvinius valdymo sprendimus, jei to reikia atominės elektrinės saugai užtikrinti.
+
+6. Projekto įgyvendinimo bendrovei ir investuotojams taikomos ir kitos specialiosios saugumo priemonės, nustatytos Lietuvos Respublikos atominės elektrinės įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme ir kituose teisės aktuose.
+
+7. Šiame straipsnyje vartojamos sąvokos suprantamos taip, kaip jos yra apibrėžtos Lietuvos Respublikos atominės elektrinės įstatyme.
+
+Papildyta straipsniu:
+[Nr. X-1447](../../pakeitimai/2008/X-1447.md), 2008-02-01, Žin., 2008, Nr. 19-675 (2008-02-14), i. k. 1081010ISTA00X-1447
 
 5 straipsnis.         Strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių sauga
 
@@ -187,3 +243,8 @@ Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1079](../../pakeitimai/2007/X-1079.md), 2007-04-05, Žin., 2007, Nr. 46-1714 (2007-04-26), i. k. 1071010ISTA00X-1079
 Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 3 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1447](../../pakeitimai/2008/X-1447.md), 2008-02-01, Žin., 2008, Nr. 19-675 (2008-02-14), i. k. 1081010ISTA00X-1447
+Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 3 straipsnio pakeitimo bei papildymo ir Įstatymo papildymo 4(1) straipsniu įstatymas
