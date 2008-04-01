@@ -14,7 +14,9 @@ BENDROSIOS NUOSTATOS
 
 1. Šis įstatymas reglamentuoja Lietuvos valstybės vėliavą, kitas vėliavas, jų aprašymus, oficialaus naudojimo Lietuvos Respublikoje principus ir tvarką, atsakomybę už vėliavų iškėlimo tvarkos pažeidimus ar vėliavų išniekinimą, vėliavų gamybą ir priežiūrą.
 
-2. Lietuvos Respublikos teritorijoje oficialiai gali būti naudojamos Lietuvos valstybės vėliava, Lietuvos valstybės istorinė vėliava, užsienio valstybių vėliavos, Europos Sąjungos vėliava, tarptautinių viešųjų organizacijų vėliavos, kitų tarptautinių organizacijų vėliavos, Respublikos Prezidento vėliava, apskričių ir savivaldybių vėliavos, štandartai, kitos vėliavos, stalo ir automobilio vėliavėlės (toliau – vėliavos).
+2. Lietuvos Respublikos teritorijoje oficialiai gali būti naudojamos Lietuvos valstybės vėliava, Lietuvos valstybės istorinė (herbinė) vėliava, užsienio valstybių vėliavos, Europos Sąjungos vėliava, tarptautinių viešųjų organizacijų vėliavos, kitų tarptautinių organizacijų vėliavos, Respublikos Prezidento vėliava, apskričių ir savivaldybių vėliavos, štandartai, kitos vėliavos, stalo ir automobilio vėliavėlės (toliau – vėliavos).
+Straipsnio dalies pakeitimai:
+[Nr. X-1472](../../pakeitimai/2008/X-1472.md), 2008-04-01, Žin., 2008, Nr. 45-1680 (2008-04-19), i. k. 1081010ISTA00X-1472
 
 3. Lietuvos valstybės vėliavos etalonas negali būti naudojamas kaip heraldikos pagrindas kitoms vėliavoms. Kitos vėliavos negali būti identiškos Lietuvos valstybės vėliavai.
 
@@ -26,7 +28,9 @@ BENDROSIOS NUOSTATOS
 
 1. Lietuvos valstybės vėliava – oficialus Lietuvos valstybės simbolis, tautinė vėliava – audeklas iš trijų lygių horizontalių spalvų juostų: viršutinės – geltonos, vidurinės – žalios, žemutinės – raudonos.
 
-2. Lietuvos valstybės istorinė vėliava – istorinis Lietuvos valstybės simbolis, audeklas, kurio raudoname lauke vaizduojamas sidabrinis šarvuotas raitelis ant balto žirgo, laikantis dešinėje rankoje virš galvos iškeltą sidabrinį kalaviją. Prie raitelio kairiojo peties kabo mėlynas skydas su dvigubu auksiniu kryžiumi. Žirgo balnas, gūnia, kamanos ir diržai mėlyni. Kalavijo rankena, kamanų žąslai, balno kilpa ir pentinas, makšties bei žirgo aprangos metaliniai sutvirtinimai auksiniai.
+2. Lietuvos valstybės istorinė (herbinė) vėliava (toliau – Lietuvos valstybės istorinė vėliava) – istorinis Lietuvos valstybės simbolis, audeklas, kurio raudoname lauke vaizduojamas baltas (sidabrinis) šarvuotas raitelis ant balto (sidabrinio) žirgo, laikantis dešinėje rankoje virš galvos iškeltą baltą (sidabrinį) kalaviją. Prie raitelio kairiojo peties kabo mėlynas skydas su dvigubu geltonu (auksiniu) kryžiumi. Žirgo balnas, gūnia, kamanos ir diržai mėlyni. Kalavijo rankena, kamanų žąslai, balno kilpa ir pentinas, makšties bei žirgo aprangos metaliniai sutvirtinimai ir pasagos geltoni (auksiniai).
+Straipsnio dalies pakeitimai:
+[Nr. X-1472](../../pakeitimai/2008/X-1472.md), 2008-04-01, Žin., 2008, Nr. 45-1680 (2008-04-19), i. k. 1081010ISTA00X-1472
 
 3. Užsienio valstybės vėliava – užsienio valstybės teisės aktų nustatyta tvarka priimta ar patvirtinta valstybės ar tautinė (nacionalinė) vėliava.
 
@@ -243,6 +247,15 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. X-197](../../pakeitimai/2005/X-197.md), 2005-05-12, Žin., 2005, Nr. 67-2404 (2005-05-28), i. k. 1051010ISTA000X-197
 
+101 straipsnis. Lietuvos valstybės istorinės vėliavos projekto ir etalono tvirtinimas
+
+1. Lietuvos heraldikos komisija rengia ir teikia Respublikos Prezidentui Lietuvos valstybės istorinės vėliavos heraldinį projektą.
+
+2. Lietuvos valstybės istorinės vėliavos projektą ir etaloną tvirtina Lietuvos Respublikos Seimas Respublikos Prezidento teikimu.
+
+Papildyta straipsniu:
+[Nr. X-1472](../../pakeitimai/2008/X-1472.md), 2008-04-01, Žin., 2008, Nr. 45-1680 (2008-04-19), i. k. 1081010ISTA00X-1472
+
 KETVIRTASIS SKIRSNIS
 UŽSIENIO VALSTYBIŲ, EUROPOS SĄJUNGOS IR TARPTAUTINIŲ VIEŠŲJŲ ORGANIZACIJŲ VĖLIAVOS
 
@@ -418,3 +431,8 @@ Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 5 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-859](../../pakeitimai/2006/X-859.md), 2006-10-17, Žin., 2006, Nr. 113-4299 (2006-10-24), i. k. 1061010ISTA000X-859
 Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 10 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1472](../../pakeitimai/2008/X-1472.md), 2008-04-01, Žin., 2008, Nr. 45-1680 (2008-04-19), i. k. 1081010ISTA00X-1472
+Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 1, 2 straipsnių pakeitimo ir įstatymo papildymo 10(1) straipsniu įstatymas
