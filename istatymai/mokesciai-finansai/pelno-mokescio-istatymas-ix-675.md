@@ -346,16 +346,16 @@ transportui.
 mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
 pelną.
 
-*30. Tarptautinis
-vežimas jūrų laivais – laivybos vieneto vykdomas keleivių ir (arba)
-krovinių vežimas jūrų laivais, kurie priklauso tam laivybos vienetui nuosavybės
-teise arba pagal finansinės nuomos sutartį, kurioje numatytas nuosavybės teisės
-perėjimas, arba pagal pirkimo–pardavimo ar nuomos sutartį, kurioje numatytas nuosavybės
-teisės perėjimas laivybos vienetui apmokėjus visą turto vertę, arba pagal laivo
-nuomos be įgulos sutartį (bareboat charter) ir
-kurie yra įregistruoti Lietuvos jūrų registre arba kitos Europos ekonominės
-erdvės valstybės narės jūrų laivų registre, išskyrus atvejus, kai jūrų laivai
-kursuoja tik tarp Lietuvos Respublikos uostų.
+*30.
+Tarptautinis vežimas jūrų laivais – laivybos vieneto vykdomas keleivių
+ir (arba) krovinių vežimas jūrų laivais, kurie priklauso tam laivybos vienetui
+nuosavybės teise arba pagal finansinės nuomos sutartį, kurioje numatytas
+nuosavybės teisės perėjimas, arba pagal pirkimo–pardavimo ar nuomos sutartį,
+kurioje numatytas nuosavybės teisės perėjimas laivybos vienetui apmokėjus visą
+turto vertę, arba pagal laivo nuomos be įgulos sutartį (bareboat charter) ir kurie yra įregistruoti Lietuvos jūrų
+registre arba kitos Europos ekonominės erdvės valstybės narės jūrų laivų
+registre, išskyrus atvejus, kai jūrų laivai kursuoja tik tarp Lietuvos
+Respublikos uostų.
 *Pastaba.
 30 dalies nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
 mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
@@ -439,8 +439,16 @@ nustatyta tvarka pelno mokesčio nemoka:
 įstaigos;
 2) Lietuvos
 bankas;
+
+3 punkto
+redakcija iki 2009 m. sausio 1 d.:
 3) valstybė ir
 savivaldybės, išskyrus šio Įstatymo VII skyriuje numatytus atvejus;
+3 punkto
+redakcija nuo 2009 m. sausio 1 d.:
+3) valstybė ir
+savivaldybės;
+
 4) valstybės ir
 savivaldybių institucijos, įstaigos, tarnybos ar organizacijos;
 5)
@@ -454,6 +462,7 @@ IX-976,
 2002-06-20, Žin., 2002, Nr. 65-2636 (2002-06-28)
 [Nr. IX-2102](../../pakeitimai/2004/IX-2102.md), 2004-04-08, Žin., 2004, Nr. 60-2117 (2004-04-24)
 [Nr. IX-2120](../../pakeitimai/2004/IX-2120.md), 2004-04-13, Žin., 2004, Nr. 60-2127 (2004-04-24)
+[Nr. X-1481](../../pakeitimai/2008/X-1481.md), 2008-04-08, Žin., 2008, Nr. 47-1748 (2008-04-24)
 
 4
 straipsnis. Mokesčio bazė
@@ -483,8 +492,8 @@ aktais nustatytus kriterijus;
 2) pajamos iš paskirstytojo
 pelno;
 3) autorinio atlyginimo,
-įskaitant atlyginimą už suteiktas gretutines teises, pajamos, taip pat
-įskaitant šio straipsnio 5 dalyje nustatytus atvejus;
+įskaitant atlyginimą už suteiktas gretutines teises, pajamos, taip pat įskaitant
+šio straipsnio 5 dalyje nustatytus atvejus;
 4) pajamos, gautos kaip
 atlyginimas už perduotą ar licencine sutartimi suteiktą teisę naudotis
 pramoninės nuosavybės objektu, franšize;
@@ -518,14 +527,14 @@ viršijanti 250 minimalių gyvenimo lygių (toliau – MGL) dydžio sumą.
 
 *7. Šio
 straipsnio nuostatos netaikomos laivybos vieneto pajamoms iš tarptautinio
-vežimo jūrų laivais ir su juo tiesiogiai susijusios veiklos, jei laivybos
-vieneto pasirinkimu pajamoms iš tarptautinio vežimo jūrų laivais ir su juo
-tiesiogiai susijusios veiklos pagal šio Įstatymo 38(1)
+vežimo jūrų laivais ir su juo tiesiogiai susijusios veiklos, jei laivybos vieneto
+pasirinkimu pajamoms iš tarptautinio vežimo jūrų laivais ir su juo tiesiogiai
+susijusios veiklos pagal šio Įstatymo 38(1)
 straipsnio nuostatas taikomas fiksuotas pelno mokestis.
 *Pastaba.
-7 dalies nuostatos taikomos apskaičiuojant 2007 metais
-prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
-apmokestinamąjį pelną.
+7 dalies nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
+mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
+pelną.
 Straipsnio
 pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
@@ -541,8 +550,8 @@ apmokestinamasis pelnas apmokestinamas taikant 15 procentų mokesčio tarifą,
 jeigu šis Įstatymas nenustato ko kita;
 
 1 dalies 2
-punkto redakcija iki praėjus ketveriems kalendoriniams metams nuo 2003 m. birželio 3 d. Tarybos direktyvos 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų, apmokestinimo
-taikymo pradžios.:
+punkto redakcija iki praėjus ketveriems kalendoriniams metams nuo 2003 m. birželio 3 d. Tarybos direktyvos 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų,
+apmokestinimo taikymo pradžios.:
 *2)
 užsienio vieneto pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne
 per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4
@@ -561,7 +570,8 @@ valstybės narės taiko ES Tarybos direktyvos 2003/48/EB
 nuostatas nuo 2005 m. liepos 1 d. (yra sąlygos)
 
 3)
-pajamos iš paskirstytojo pelno apmokestinamos taikant 15 procentų mokesčio tarifą.
+pajamos iš paskirstytojo pelno apmokestinamos taikant 15 procentų mokesčio
+tarifą.
 4) gauta
 parama, panaudota ne pagal Lietuvos Respublikos labdaros ir paramos įstatyme
 nustatytą paramos paskirtį, taip pat iš vieno paramos teikėjo per mokestinį
@@ -616,9 +626,9 @@ mažiau kaip 40 procentų metinio vidutinio sąrašuose esančių darbuotojų
 skaičiaus, ir
 2) per mokestinį laikotarpį
 vienetas nevykdo veiklos, įtrauktos į socialinių įmonių neremtinų veiklos rūšių
-sąrašą,  tvirtinamą Lietuvos Respublikos Vyriausybės, arba per mokestinį laikotarpį
-iš tokios veiklos gautos pajamos sudaro ne daugiau kaip 20 procentų visų
-vieneto pajamų, ir
+sąrašą,  tvirtinamą Lietuvos Respublikos Vyriausybės, arba per mokestinį
+laikotarpį iš tokios veiklos gautos pajamos sudaro ne daugiau kaip 20 procentų
+visų vieneto pajamų, ir
 3)
 mokestinio laikotarpio paskutinę dieną vienetai turi socialinės įmonės statusą.
 Straipsnio
@@ -627,7 +637,8 @@ pakeitimai:
 [Nr. IX-2120](../../pakeitimai/2004/IX-2120.md), 2004-04-13, Žin., 2004, Nr. 60-2127 (2004-04-24)
 [Nr. IX-2201](../../pakeitimai/2004/IX-2201.md), 2004-04-29, Žin., 2004, Nr. 73-2534 (2004-04-30)
 [Nr. IX-2252](../../pakeitimai/2004/IX-2252--pelno-mokescio-istatymas-ix-675.md), 2004-06-01, Žin., 2004, Nr. 96-3520 (2004-06-19)
-[Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
+[Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20,
+Žin., 2005, Nr. 153-5635 (2005-12-31)
 
 6
 straipsnis. Mokestinis laikotarpis
@@ -681,9 +692,9 @@ Straipsnio pakeitimai:
 
 8 straipsnis. Pajamų ir sąnaudų
 pripažinimas pagal pinigų apskaitos principą
-1. Taikant pinigų apskaitos principą, Lietuvos
-vieneto pajamos pripažįstamos faktišku pajamų gavimo momentu. Taip pat
-pripažįstamos šio Įstatymo 37 straipsnyje nustatytos pajamos.
+1. Taikant pinigų apskaitos principą, Lietuvos vieneto
+pajamos pripažįstamos faktišku pajamų gavimo momentu. Taip pat pripažįstamos
+šio Įstatymo 37 straipsnyje nustatytos pajamos.
 2. Taikant pinigų apskaitos principą, Lietuvos
 vieneto sąnaudos pripažįstamos tokia pat tvarka, kaip jos pripažįstamos taikant
 kaupimo apskaitos principą, tačiau pripažįstamos tik tos vieneto sąnaudos,
@@ -722,7 +733,8 @@ kaupimo apskaitos principo.
 įsigaliojimo taikė kaupimo apskaitos principą, ir Lietuvos vienetas, kuriam
 pagal šio Įstatymo nuostatas nustatyta prievolė pereiti nuo pinigų apskaitos
 principo prie kaupimo apskaitos principo, negali kaupimo apskaitos principo
-keisti į pinigų apskaitos principą iki Lietuvos vieneto likvidavimo arba pabaigos.
+keisti į pinigų apskaitos principą iki Lietuvos vieneto likvidavimo arba
+pabaigos.
 
 III
 SKYRIUS
@@ -735,16 +747,16 @@ straipsnis. Apmokestinamasis pelnas
 pelną, jeigu šis straipsnis nenustato ko kita, iš pajamų:
 1) atimamos
 neapmokestinamosios pajamos;
-2) atskaitomi
-leidžiami atskaitymai;
+2) atskaitomi leidžiami
+atskaitymai;
 3)
 atskaitomi ribojamų dydžių leidžiami atskaitymai.
 2. Nuolatinių
 buveinių apmokestinamasis pelnas apskaičiuojamas iš uždirbtų pajamų atimant
-neapmokestinamąsias pajamas, ribojamų dydžių leidžiamus atskaitymus bei tokius atskaitymus,
-kurie susiję su užsienio vieneto pajamų uždirbimu per nuolatines buveines.
-Atskaitymų, susijusių su pajamų uždirbimu per nuolatines buveines, tvarką
-nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+neapmokestinamąsias pajamas, ribojamų dydžių leidžiamus atskaitymus bei tokius
+atskaitymus, kurie susiję su užsienio vieneto pajamų uždirbimu per nuolatines
+buveines. Atskaitymų, susijusių su pajamų uždirbimu per nuolatines buveines,
+tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 3. Užsienio vieneto apmokestinamąjį pelną,
 neuždirbtą per nuolatines buveines, sudaro visos gautos pajamos, kurių šaltinis
 yra Lietuvos Respublikoje, ir šio Įstatymo 37 straipsnyje nustatyta prievolė
@@ -752,21 +764,21 @@ jas apmokestinti prie šaltinio be jokių atskaitymų.
 4. Išlaidos, kurių pagrindu pripažįstamos sąnaudos,
 gali būti grindžiamos tik juridinę galią turinčiais dokumentais, kurie privalo
 turėti visus buhalterinę apskaitą reglamentuojančių teisės aktų nustatytus
-privalomus apskaitos dokumentų rekvizitus. Be šių rekvizitų, išlaidas, kurių pagrindu
-pripažįstamos sąnaudos, pagrindžiančiuose dokumentuose privalo būti nurodyti ir
-kiti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyti
-papildomi rekvizitai.
+privalomus apskaitos dokumentų rekvizitus. Be šių rekvizitų, išlaidas, kurių
+pagrindu pripažįstamos sąnaudos, pagrindžiančiuose dokumentuose privalo būti
+nurodyti ir kiti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos
+nustatyti papildomi rekvizitai.
 5. (Neteko galios nuo 2005 m. birželio 30 d.)
 6. Šio straipsnio 4 dalies reikalavimai netaikomi
 užsienio vienetų ar fizinių asmenų surašytiems dokumentams. Sąnaudos pagal
 užsienio vienetų arba fizinių asmenų surašytus dokumentus pripažįstamos, jei iš
 šių dokumentų galima nustatyti ūkinės operacijos turinį.
 
-*7. Šio straipsnio
-nuostatos netaikomos laivybos vieneto pajamoms iš tarptautinio vežimo jūrų
-laivais ir su juo tiesiogiai susijusios veiklos, jei laivybos vieneto
-pasirinkimu pajamoms iš tarptautinio vežimo jūrų laivais ir su juo tiesiogiai
-susijusios veiklos pagal šio Įstatymo 38(1)
+*7. Šio
+straipsnio nuostatos netaikomos laivybos vieneto pajamoms iš tarptautinio
+vežimo jūrų laivais ir su juo tiesiogiai susijusios veiklos, jei laivybos
+vieneto pasirinkimu pajamoms iš tarptautinio vežimo jūrų laivais ir su juo
+tiesiogiai susijusios veiklos pagal šio Įstatymo 38(1)
 straipsnio nuostatas taikomas fiksuotas pelno mokestis.
 *Pastaba.
 7 dalies nuostatos taikomos apskaičiuojant 2007 metais
@@ -793,8 +805,8 @@ išmokos dalis, viršijanti iš pajamų šio Įstatymo 26 straipsnyje nustatyta
 tvarka atskaitytas draudimo įmokas;
 3) bankrutavusio vieneto pajamos,
 gautos už parduotą turtą;
-4) draudimo įmonės organizacinio fondo
-likutis Lietuvos Respublikos draudimo įstatymo nustatyta tvarka;
+4) draudimo įmonės organizacinio
+fondo likutis Lietuvos Respublikos draudimo įstatymo nustatyta tvarka;
 
 5 punkto
 redakcija iki 2008 m. gegužės 1 d.:
@@ -814,17 +826,17 @@ prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
 apmokestinamąjį pelną.
 5 punkto
 redakcija nuo 2008 m. gegužės 1 d.:
-5) pagal Lietuvos
-Respublikos kolektyvinio investavimo subjektų įstatymą veikiančių investicinių
-kintamojo kapitalo bendrovių ir uždaro tipo investicinių bendrovių investicinės
-pajamos, išskyrus dividendus ir kitą paskirstytąjį pelną, taip pat draudimo
-įmonių gyvybės draudimo įmokos, jei draudimo sutarties terminas ne trumpesnis
-kaip 10 metų arba jei draudimo išmoka išmokama apdraustajam sulaukus pensinio
-amžiaus pagal Profesinių pensijų kaupimo įstatymo nuostatas, draudimo įmonių
-draudimo investicinės pajamos, išskyrus dividendus ir kitą paskirstytąjį pelną,
-bei draudimo įmonių draudimo investicinės pajamos pagal profesinių pensijų
-gyvybės draudimo sutartis, sudarytas pagal Profesinių pensijų kaupimo įstatymo
-nuostatas;
+5) pagal
+Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą veikiančių
+investicinių kintamojo kapitalo bendrovių ir uždaro tipo investicinių bendrovių
+investicinės pajamos, išskyrus dividendus ir kitą paskirstytąjį pelną, taip pat
+draudimo įmonių gyvybės draudimo įmokos, jei draudimo sutarties terminas ne
+trumpesnis kaip 10 metų arba jei draudimo išmoka išmokama apdraustajam sulaukus
+pensinio amžiaus pagal Profesinių pensijų kaupimo įstatymo nuostatas, draudimo
+įmonių draudimo investicinės pajamos, išskyrus dividendus ir kitą paskirstytąjį
+pelną, bei draudimo įmonių draudimo investicinės pajamos pagal profesinių
+pensijų gyvybės draudimo sutartis, sudarytas pagal Profesinių pensijų kaupimo
+įstatymo nuostatas;
 
 6) sveikatos
 priežiūros įstaigų pajamos už paslaugas, kurios finansuojamos iš Privalomojo
@@ -847,7 +859,8 @@ surinktos lėšos;
 taisymai pagal Lietuvos Respublikos buhalterinės apskaitos įstatymo 18
 straipsnį;
 12) vieneto
-gautas žalos atlyginimas, išskyrus šio straipsnio 2 punkte nustatytais atvejais;
+gautas žalos atlyginimas, išskyrus šio straipsnio 2 punkte nustatytais
+atvejais;
 13) (neteko
 galios nuo 2005 m. birželio 30 d.);
 14)
@@ -859,12 +872,11 @@ Lietuvos Respublikos programas už žvejybos laivų atidavimą
 vertės padidėjimo pajamos už vieneto, kuris įregistruotas ar kitaip
 organizuotas Europos ekonominės erdvės valstybėje arba valstybėje, su kuria
 sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, ir kuris yra
-pelno mokesčio arba jam tapataus mokesčio mokėtojas, akcijų perleidimą, jei akcijas
-perleidžiantis vienetas šiame vienete ne trumpiau kaip 2 metus be pertraukų
-turėjo daugiau kaip 25 procentus balsus suteikiančių akcijų.
-*Pastaba. 15 punkto
-nuostatos taikomos apskaičiuojant 2007 metų ir vėlesnių metų mokestinių
-laikotarpių pelno mokestį.
+pelno mokesčio arba jam tapataus mokesčio mokėtojas, akcijų perleidimą, jei
+akcijas perleidžiantis vienetas šiame vienete ne trumpiau kaip 2 metus be
+pertraukų turėjo daugiau kaip 25 procentus balsus suteikiančių akcijų.
+*Pastaba. 15 punkto nuostatos taikomos
+apskaičiuojant 2007 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį.
 Straipsnio
 pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
@@ -906,10 +918,10 @@ tiesiogiai sumokėtos sumos Europos ekonominės erdvės valstybių narių ir
 užsienio valstybių, kurios nepriklauso Europos ekonominei erdvei, tačiau su
 kuriomis Lietuvos Respublika yra sudariusi dvigubo apmokestinimo išvengimo
 sutartis, mokymo įstaigoms už fizinių asmenų, susijusių su šiuo vienetu darbo
-santykiais, arba fizinių asmenų, pagal su šiuo vienetu sudarytą sutartį įsipareigojusių
-jame dirbti po mokymo pabaigos, mokymą, kurį baigę jie įgyja aukštesnįjį arba
-aukštąjį išsilavinimą ir (arba) kvalifikaciją, po šių fizinių
-asmenų išsilavinimo ir (arba) kvalifikacijos įgijimo gali būti priskiriamos ilgalaikiam
+santykiais, arba fizinių asmenų, pagal su šiuo vienetu sudarytą sutartį
+įsipareigojusių jame dirbti po mokymo pabaigos, mokymą, kurį baigę jie įgyja
+aukštesnįjį arba aukštąjį išsilavinimą ir (arba) kvalifikaciją, po šių
+fizinių asmenų išsilavinimo ir (arba) kvalifikacijos įgijimo gali būti priskiriamos ilgalaikiam
 nematerialiajam turtui.
 4.
 Trumpalaikis turtas – tai turtas, kuris gali būti naudojamas vieneto pajamoms
@@ -939,13 +951,13 @@ turto įsigijimu.
 turtą, naujai įsigyto turto įsigijimo kaina yra išmainyto turto įsigijimo
 kaina. Jei išmainyto turto įsigijimo kainos negalima nustatyti, tai naujai
 įsigyto turto įsigijimo kaina yra šio turto tikroji rinkos kaina.
-4. Jei vieneto akcijas (dalis,
-pajus) jo dalyvis (dalininkas, pajininkas) apmoka turtu, to turto įsigijimo
-kaina vienetui yra ta pati, už kurią šį turtą įsigijo dalyvis (dalininkas,
+4. Jei vieneto akcijas (dalis, pajus)
+jo dalyvis (dalininkas, pajininkas) apmoka turtu, to turto įsigijimo kaina
+vienetui yra ta pati, už kurią šį turtą įsigijo dalyvis (dalininkas,
 pajininkas). Ši vieneto turto įsigijimo kaina gali būti didinama akcininko
-(dalininko, pajininko) turto vertės padidėjimo pajamų, uždirbtų iš tokio šio turto
-perleidimo ir įtrauktų į akcininko (dalininko, pajininko) pajamas, kurios buvo
-apmokestintos, suma.
+(dalininko, pajininko) turto vertės padidėjimo pajamų, uždirbtų iš tokio šio
+turto perleidimo ir įtrauktų į akcininko (dalininko, pajininko) pajamas, kurios
+buvo apmokestintos, suma.
 5. Tais atvejais, kai vertybiniai
 popieriai mainomi į kitą turtą, šio turto įsigijimo kaina yra šių vertybinių
 popierių tikroji rinkos kaina turto įsigijimo momentu.
@@ -1071,35 +1083,25 @@ priedėlyje ilgalaikio turto nusidėvėjimo arba amortizacijos normatyvai
 (metais), ir likvidacinę vertę, ne mažesnę kaip 1 lito ir ne didesnę kaip 10
 procentų įsigijimo kainos.
 3. Vienetai, kuriuose vidutinis sąrašuose esančių
-darbuotojų skaičius neviršija 10 žmonių ir mokestinio laikotarpio pajamos
-neviršija 500 tūkstančių litų bei kurie neatitinka šio Įstatymo 5 straipsnio 3
-dalyje nustatytų kriterijų, ilgalaikio turto grupėms, išskyrus naujus pastatus,
+darbuotojų skaičius neviršija 10 žmonių ir mokestinio laikotarpio pajamos neviršija
+500 tūkstančių litų bei kurie neatitinka šio Įstatymo 5 straipsnio 3 dalyje
+nustatytų kriterijų, ilgalaikio turto grupėms, išskyrus naujus pastatus,
 naudojamus veiklai, ir pastatų, įtrauktų į Lietuvos Respublikos nekilnojamųjų
-kultūros vertybių registrą, rekonstravimą, jei pastatai pastatyti arba rekonstravimas
-atliktas nuo 2002 m. sausio 1 d., taip pat gyvenamuosius namus ir kitus
-pastatus, gali patys nusistatyti maksimalius nusidėvėjimo arba amortizacijos
-normatyvus, neatsižvelgdami į normatyvus, nustatytus šio Įstatymo 1 priedėlyje.
+kultūros vertybių registrą, rekonstravimą, jei pastatai pastatyti arba
+rekonstravimas atliktas nuo 2002 m. sausio 1 d., taip pat gyvenamuosius namus
+ir kitus pastatus, gali patys nusistatyti maksimalius nusidėvėjimo arba
+amortizacijos normatyvus, neatsižvelgdami į normatyvus, nustatytus šio Įstatymo
+1 priedėlyje.
 
 *4. Ilgalaikio turto nusidėvėjimas arba
 amortizacija skaičiuojami taikant tiesiogiai proporcingą (tiesinį) (toliau –
-tiesinis metodas) arba dvigubą – mažėjančios vertės (dvigubo balanso) (toliau –
-dvigubo balanso metodas) metodus pagal šio Įstatymo 1 priedėlį. Pasirinkto
-metodo turi būti laikomasi nuosekliai: šio Įstatymo 1 priedėlyje nustatytai
-ilgalaikio turto grupei ir kiekvienam tai grupei priskirtam turto vienetui
-taikomas tas pats vieneto pasirinktas nusidėvėjimo arba amortizacijos metodas
-per visą ilgalaikio turto nusidėvėjimo arba amortizacijos laikotarpį.
-*Pastaba.
-4 dalies nuostatos taikomos apskaičiuojant iki 2007 metų
-prasidėjusio mokestinio laikotarpio apmokestinamąjį pelną.
-*4. Ilgalaikio turto
-nusidėvėjimas arba amortizacija skaičiuojami taikant tiesiogiai proporcingą
-(tiesinį) (toliau – tiesinis metodas), dvigubą – mažėjančios vertės (dvigubo
-balanso) (toliau – dvigubo balanso metodas) arba produkcijos metodus
-pagal šio Įstatymo 1 priedėlį. Pasirinkto metodo turi būti laikomasi
-nuosekliai: šio Įstatymo 1 priedėlyje nustatytai ilgalaikio turto grupei ir
-kiekvienam tai grupei priskirtam turto vienetui taikomas tas pats vieneto
-pasirinktas nusidėvėjimo arba amortizacijos metodas per visą ilgalaikio turto
-nusidėvėjimo arba amortizacijos laikotarpį.
+tiesinis metodas), dvigubą – mažėjančios vertės (dvigubo balanso) (toliau –
+dvigubo balanso metodas) arba produkcijos metodus pagal šio Įstatymo 1
+priedėlį. Pasirinkto metodo turi būti laikomasi nuosekliai: šio Įstatymo 1
+priedėlyje nustatytai ilgalaikio turto grupei ir kiekvienam tai grupei
+priskirtam turto vienetui taikomas tas pats vieneto pasirinktas nusidėvėjimo
+arba amortizacijos metodas per visą ilgalaikio turto nusidėvėjimo arba
+amortizacijos laikotarpį.
 *Pastaba.
 4 dalies nuostatos taikomos apskaičiuojant 2007 metais
 prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
@@ -1129,11 +1131,11 @@ skirtumas tarp ilgalaikio turto likutinės vertės mokestinio laikotarpio
 pradžioje ir vieneto likvidacinės vertės, nusistatytos pagal šio straipsnio 2
 dalį.
 
-*7. Taikant produkcijos metodą, metinė nusidėvėjimo
-suma apskaičiuojama ilgalaikio materialiojo turto įsigijimo kainos ir to turto
-likvidacinės vertės skirtumą padauginus iš per mokestinį laikotarpį pagamintos
-produkcijos ar perdirbtos žaliavos kiekio ir maksimalaus šiuo turtu pagaminamos
-produkcijos ar perdirbamos žaliavos kiekio santykio.
+*7. Taikant produkcijos metodą, metinė
+nusidėvėjimo suma apskaičiuojama ilgalaikio materialiojo turto įsigijimo kainos
+ir to turto likvidacinės vertės skirtumą padauginus iš per mokestinį laikotarpį
+pagamintos produkcijos ar perdirbtos žaliavos kiekio ir maksimalaus šiuo turtu
+pagaminamos produkcijos ar perdirbamos žaliavos kiekio santykio.
 *Pastaba.
 7 dalies nuostatos taikomos apskaičiuojant 2007 metais
 prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
@@ -1193,8 +1195,7 @@ nuomos sutartį, kurioje numatytas nuosavybės teisės perėjimas pirkėjui
 apmokėjus visą turto vertę, perduoto ilgalaikio turto, taip pat bibliotekų
 fondų ir į kultūros vertybių registrą įtraukto ilgalaikio turto nusidėvėjimas
 ar amortizacija neskaičiuojami, išskyrus pastatų, įtrauktų į Lietuvos
-Respublikos nekilnojamųjų kultūros vertybių registrą, rekonstravimo
-nusidėvėjimą.
+Respublikos nekilnojamųjų kultūros vertybių registrą, rekonstravimo nusidėvėjimą.
 2.
 Neskaičiuojama amortizacija paties vieneto susikurtam nematerialiajam
 ilgalaikiam turtui, nustatytam šio Įstatymo 1 priedėlio grupėse – įsigytos
@@ -1250,14 +1251,13 @@ materialiojo turto įsigijimo kainą tuo mokestiniu laikotarpiu, kuriuo remontas
 arba rekonstravimas buvo iki galo atliktas, ir apmokestina šio Įstatymo
 nustatyta tvarka.
 4. Materialiojo ilgalaikio turto, kuris nuosavybės
-teise priklauso ūkinių bendrijų nariams, individualių įmonių savininkams ir jų
-šeimų nariams ir yra naudojamas šių vienetų veikloje, eksploatavimo ir remonto
+teise priklauso ūkinių bendrijų nariams, individualių įmonių savininkams ir jų šeimų
+nariams ir yra naudojamas šių vienetų veikloje, eksploatavimo ir remonto
 sąnaudos iš pajamų atskaitomos finansų ministro nustatyta tvarka.
 Straipsnio
 pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
-[Nr. IX-2492](../../pakeitimai/2004/IX-2492.md), 2004-10-12,
-Žin., 2004, Nr. 158-5758 (2004-10-30)
+[Nr. IX-2492](../../pakeitimai/2004/IX-2492.md), 2004-10-12, Žin., 2004, Nr. 158-5758 (2004-10-30)
 
 21 straipsnis.
 Komandiruočių sąnaudos
@@ -1281,10 +1281,10 @@ darbo tarybos komiteto narių išvykimas dalyvauti šio specialiojo derybų
 komiteto, Europos kooperatinės bendrovės darbo tarybos ar Europos kooperatinės
 bendrovės darbo tarybos komiteto posėdžiuose.
 2. Komandiruote
-į užsienį nelaikomas darbuotojo išvykimas už Lietuvos Respublikos ribų į užsienį,
-jei jis vienoje vietoje užsienyje būna ilgiau kaip 183 dienas, išskyrus
-darbuotojus, kurių darbas yra susijęs su važinėjimu arba yra kilnojamasis ar
-pakaitinis (pamaininis).
+į užsienį nelaikomas darbuotojo išvykimas už Lietuvos Respublikos ribų į
+užsienį, jei jis vienoje vietoje užsienyje būna ilgiau kaip 183 dienas,
+išskyrus darbuotojus, kurių darbas yra susijęs su važinėjimu arba yra
+kilnojamasis ar pakaitinis (pamaininis).
 3. Komandiruočių
 sąnaudos iš pajamų atskaitomos Lietuvos Respublikos Vyriausybės arba jos
 įgaliotos institucijos nustatyta tvarka.
@@ -1296,12 +1296,12 @@ pakeitimai:
 
 22
 straipsnis. Reklamos ir reprezentacijos sąnaudos
-1. Reklamos
-sąnaudomis pripažįstamos vieneto sąnaudos, skirtos informacijai, susijusiai su
-vieneto veikla ir skatinančiai įsigyti prekių ar naudotis paslaugomis, bet
-kokia forma ir bet kuriomis priemonėmis skleisti esamiems ar potencialiems
-pirkėjams, išskyrus kontroliuojamuosius vienetus, kontroliuojančius asmenis ar
-vienetų grupės narius, informuoti.
+1. Reklamos sąnaudomis
+pripažįstamos vieneto sąnaudos, skirtos informacijai, susijusiai su vieneto
+veikla ir skatinančiai įsigyti prekių ar naudotis paslaugomis, bet kokia forma
+ir bet kuriomis priemonėmis skleisti esamiems ar potencialiems pirkėjams,
+išskyrus kontroliuojamuosius vienetus, kontroliuojančius asmenis ar vienetų
+grupės narius, informuoti.
 2. Reprezentacinės sąnaudos – vieneto lėšos, kurias
 jis skiria naujiems verslo ryšiams su kitais vienetais arba fiziniais
 asmenimis, išskyrus vieneto darbuotojus, akcininkus, savininkus bei
@@ -1383,13 +1383,6 @@ atskaitoma iš pajamų, jei yra mokamos:
 1) įmokos į
 dalyvių pensijų sąskaitas pensijų fonduose arba
 
-*2) gyvybės
-draudimo įmokos, kai draudimo sutarties terminas ne trumpesnis kaip 10 metų
-arba kai draudimo išmoka išmokama apdraustajam sulaukus pensinio amžiaus pagal
-Papildomo savanoriško pensijų kaupimo įstatymo nuostatas,  arba
-*Pastaba.
-1 dalies 2 punkto nuostatos taikomos apskaičiuojant iki 2007 metų
-prasidėjusio mokestinio laikotarpio apmokestinamąjį pelną.
 *2) gyvybės
 draudimo įmokos, kai draudimo sutarties terminas ne trumpesnis kaip 10 metų
 arba kai draudimo išmoka išmokama apdraustajam sulaukus pensinio amžiaus pagal Profesinių pensijų
@@ -1496,17 +1489,11 @@ draudimo įmokų, ne didesni kaip 15 procentų šių įmokų sumos.
 straipsnis. Mokestinio laikotarpio nuostolių perkėlimas
 1. Jeigu mokestiniais metais iš pajamų
 atėmus neapmokestinamąsias pajamas ir atskaičius leidžiamus atskaitymus bei
-ribojamų dydžių leidžiamus atskaitymus gaunami mokestinio laikotarpio nuostoliai,
-šių nuostolių suma perkeliama į kitus mokestinius metus, išskyrus nuostolius,
-patirtus dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių
-perleidimo.
+ribojamų dydžių leidžiamus atskaitymus gaunami mokestinio laikotarpio
+nuostoliai, šių nuostolių suma perkeliama į kitus mokestinius metus, išskyrus
+nuostolius, patirtus dėl vertybinių popierių ir (arba) išvestinių finansinių
+priemonių perleidimo.
 
-*2.
-Nuostoliai dėl vertybinių popierių arba išvestinių finansinių priemonių perleidimo
-perkeliami į kitus mokestinius metus, tačiau dengiami tik vertybinių popierių
-ir (arba) išvestinių finansinių priemonių perleidimo veiklos pajamomis.
-*Pastaba. Nuostatos
-taikomos apskaičiuojant 2006 metų pelno mokestį.
 *2.
 Nuostoliai dėl vertybinių popierių arba išvestinių finansinių priemonių
 perleidimo perkeliami į kitus mokestinius metus, tačiau dengiami tik vertybinių
@@ -1522,9 +1509,8 @@ tačiau taip atskaitomų nuostolių suma negali būti didesnė už to mokestinio
 laikotarpio apmokestinamųjų vertybinių popierių turto vertės padidėjimo pajamų
 sumą, o neatskaityta tokio nuostolio suma į kitus mokestinius metus
 neperkeliama.
-*Pastaba. 2 dalies
-nuostatos taikomos apskaičiuojant 2007 metų ir vėlesnių metų mokestinių
-laikotarpių pelno mokestį.
+*Pastaba. 2 dalies nuostatos taikomos
+apskaičiuojant 2007 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį.
 
 3. Jeigu
 mokesčio mokėtojas gauna mokestinius nuostolius ilgiau negu vienerius
@@ -1613,23 +1599,23 @@ apmokestinamąjį pelną.
 leidžiami atskaitymai ir ribojamų dydžių leidžiami atskaitymai;
 
 *18) sąnaudos,
-susijusios su pajamomis iš tarptautinio vežimo jūrų laivais ir su juo tiesiogiai
-susijusios veiklos, jei laivybos vieneto pasirinkimu pajamoms iš tarptautinio
-vežimo jūrų laivais ir su juo tiesiogiai susijusios veiklos pagal šio Įstatymo
-38(1)
-straipsnio nuostatas taikomas fiksuotas pelno mokestis.
+susijusios su pajamomis iš tarptautinio vežimo jūrų laivais ir su juo
+tiesiogiai susijusios veiklos, jei laivybos vieneto pasirinkimu pajamoms iš
+tarptautinio vežimo jūrų laivais ir su juo tiesiogiai susijusios veiklos pagal
+šio Įstatymo 38(1) straipsnio nuostatas taikomas fiksuotas
+pelno mokestis.
 *Pastaba.
-18 punkto nuostatos taikomos apskaičiuojant 2007 metais
-prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
-apmokestinamąjį pelną.
+18 punkto nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
+mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
+pelną.
 
 2. Lietuvos vieneto arba nuolatinės buveinės išmokos
-(išskyrus išmokas už materialias vertybes, jeigu Lietuvos vienetas arba nuolatinė
-buveinė turi dokumentus, patvirtinančius šių vertybių įvežimą) užsienio
-vienetams, kurie įregistruoti ar kitaip organizuoti tikslinėse teritorijose,
-laikomos neleidžiamais atskaitymais, jei jas išmokantis Lietuvos vienetas ar
-nuolatinė buveinė centrinio mokesčio administratoriaus nustatyta tvarka
-nepateikia įrodymų vietos mokesčių administratoriui, kad:
+(išskyrus išmokas už materialias vertybes, jeigu Lietuvos vienetas arba
+nuolatinė buveinė turi dokumentus, patvirtinančius šių vertybių įvežimą)
+užsienio vienetams, kurie įregistruoti ar kitaip organizuoti tikslinėse
+teritorijose, laikomos neleidžiamais atskaitymais, jei jas išmokantis Lietuvos
+vienetas ar nuolatinė buveinė centrinio mokesčio administratoriaus nustatyta
+tvarka nepateikia įrodymų vietos mokesčių administratoriui, kad:
 1) šios išmokos
 yra susijusios su jas išmokančio ir gaunančio vieneto įprastine veikla;
 2) išmokas
@@ -1659,8 +1645,8 @@ straipsnis. Dividendai ir paskirstytasis pelnas
 nustato vieneto išmokėtų dividendų ir kito paskirstytojo pelno apmokestinimo
 tvarką. Visos nuostatos, kurios yra taikomos dividendams, taip pat taikomos ir
 paskirstytajam pelnui, nors paskirstytasis pelnas ir nėra teisiškai įformintas
-kaip vieneto dividendai Lietuvos Respublikos akcinių bendrovių įstatymo,
-Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo ir Lietuvos
+kaip vieneto dividendai Lietuvos Respublikos akcinių bendrovių įstatymo, Lietuvos
+Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo ir Lietuvos
 Respublikos žemės ūkio bendrovių įstatymo nustatyta tvarka, jeigu šis Įstatymas
 nenustato kitaip.
 2. Iš vieneto lėšų arba dėl turto
@@ -1689,6 +1675,8 @@ Straipsnio
 pakeitimai:
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
 
+33 straipsnio
+redakcija iki 2009 m. sausio 1 d.:
 33 straipsnis. Dividendų, išmokamų
 Lietuvos vienetams, apmokestinimo tvarka
 1. Lietuvos vieneto gaunami dividendai už turimas
@@ -1702,8 +1690,8 @@ Lietuvos vienetas ne trumpiau kaip 12 mėnesių be pertraukų, įskaitant divide
 paskirstymo momentą, valdo daugiau kaip 10 procentų balsus suteikiančių akcijų
 (dalių, pajų), pelno mokesčiu neapmokestinami ir neįtraukiami į juos gaunančio
 vieneto pajamas. Ši nuostata netaikoma, jei dividendus išmokančio Lietuvos
-vieneto apmokestinamasis pelnas nėra apmokestinamas taikant šio Įstatymo 5
-straipsnyje nustatytus 15 arba 13 procentų mokesčio tarifus.
+vieneto apmokestinamasis pelnas nėra apmokestinamas taikant šio Įstatymo 5 straipsnyje
+nustatytus 15 arba 13 procentų mokesčio tarifus.
 3. Jei vienetas
 paskirsto pelną išmokėdamas dividendus pinigais Lietuvos Respublikos akcinių
 bendrovių įstatymo, Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų)
@@ -1735,10 +1723,37 @@ surinktų grynųjų dividendų likutį atskiroje sąskaitoje, šis skirtumas
 apmokestinamas šio straipsnio 1 arba 2 dalyje nustatyta tvarka, o šio
 straipsnio 3 dalyje nustatyta teisė arba prievolė galios tai daliai išmokėtų
 dividendų sumos, kuri viršija grynųjų dividendų sąskaitos likutį.
+33 straipsnio
+redakcija nuo 2009 m. sausio 1 d.:
+33 straipsnis. Dividendų, išmokamų
+Lietuvos vienetams, apmokestinimo tvarka
+1. Lietuvos vieneto gaunami dividendai už turimas
+Lietuvos vienetų akcijas, kapitalo dalį ar kitų teisių turėjimą apmokestinami
+taikant 15 procentų pelno mokesčio tarifą. Mokestį apskaičiuoja, išskaito ir
+sumoka į biudžetą dividendus išmokantis Lietuvos vienetas ne vėliau kaip iki
+mėnesio, einančio po mėnesio, kurį dividendai buvo išmokėti, dešimtos dienos.
+2. Lietuvos vieneto gaunami dividendai iš Lietuvos vienetų, kuriuose dividendus gaunantis Lietuvos vienetas ne trumpiau kaip 12 mėnesių be pertraukų, įskaitant dividendų paskirstymo momentą, valdo ne mažiau kaip 10 procentų balsus suteikiančių akcijų (dalių, pajų), pelno mokesčiu neapmokestinami ir neįtraukiami į juos gaunančio vieneto pajamas. Ši nuostata netaikoma, jei dividendus išmokančio Lietuvos vieneto apmokestinamasis pelnas nėra apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 15 arba 13 procentų mokesčio tarifus, išskyrus atvejus, kai dividendus išmokantis Lietuvos vienetas yra laisvosios ekonominės zonos įmonė.
+3. Jei vienetas paskirsto pelną išmokėdamas
+dividendus pinigais Lietuvos Respublikos akcinių bendrovių įstatymo, Lietuvos
+Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo ir Lietuvos
+Respublikos žemės ūkio bendrovių įstatymo nustatyta tvarka, tai išskaityto
+pelno mokesčio suma yra užskaitoma ir sumažina dividendus gaunančio Lietuvos
+vieneto mokėtino pelno mokesčio sumą tą mokestinį laikotarpį, kurį buvo
+išskaitytas mokestis iš jam išmokėtų dividendų, jei dividendus išmokančio
+Lietuvos vieneto apmokestinamasis pelnas yra apmokestinamas taikant šio
+Įstatymo 5 straipsnyje nustatytus 15 arba 13 procentų mokesčio tarifus. Jei
+dividendus gaunančio Lietuvos vieneto užskaitomo išskaityto mokesčio suma
+viršija to vieneto mokėtino pelno mokesčio sumą tuo mokestiniu laikotarpiu,
+kada buvo iš išmokamų dividendų išskaitytas mokestis, tai šis skirtumas
+dividendus gaunančiam vienetui grąžinamas (įskaitomas) taikant Lietuvos
+Respublikos mokesčių administravimo įstatyme nustatytą mokesčių permokos
+grąžinimo (įskaitymo) tvarką.
+4. Jei Lietuvos vienetas gauna dividendus Lietuvos Respublikos akcinių bendrovių įstatymo, Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo ir Lietuvos Respublikos žemės ūkio bendrovių įstatymo nustatyta tvarka, tai šis vienetas į pajamas neįtraukia iš kito Lietuvos vieneto gautų dividendų.
 Straipsnio
 pakeitimai:
 [Nr. IX-1008](../../pakeitimai/2002/IX-1008.md), 2002-07-02, Žin., 2002, Nr. 73-3086 (2002-07-19)
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
+[Nr. X-1481](../../pakeitimai/2008/X-1481.md), 2008-04-08, Žin., 2008, Nr. 47-1748 (2008-04-24)
 
 34
 straipsnis. Dividendai, išmokami užsienio vienetams
@@ -1747,6 +1762,9 @@ vieneto akcijas, kapitalo dalį ar kitų teisių turėjimą dividendai apmokesti
 taikant 15 procentų pelno mokesčio tarifą. Mokestį apskaičiuoja, išskaito ir
 sumoka į biudžetą dividendus išmokantis Lietuvos vienetas ne vėliau kaip iki
 mėnesio, einančio po mėnesio, kurį dividendai buvo išmokėti, dešimtos dienos.
+
+2 dalies
+redakcija iki 2009 m. sausio 1 d.:
 2. Lietuvos vieneto, kuriame dividendus gaunantis
 užsienio vienetas ne trumpiau kaip 12 mėnesių be pertraukų, įskaitant dividendų
 paskirstymo momentą, valdo daugiau kaip 10 procentų balsus suteikiančių akcijų
@@ -1757,10 +1775,24 @@ jei dividendus išmokančio Lietuvos vieneto apmokestinamasis pelnas nėra
 apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 15 arba 13
 procentų mokesčio tarifus, išskyrus atvejus, kai dividendus išmokantis Lietuvos
 vienetas yra laisvosios ekonominės zonos įmonė.
+2 dalies
+redakcija nuo 2009 m. sausio 1 d.:
+2. Lietuvos vieneto, kuriame dividendus gaunantis užsienio vienetas ne trumpiau kaip 12 mėnesių be pertraukų, įskaitant dividendų paskirstymo momentą, valdo ne mažiau kaip 10 procentų balsus suteikiančių akcijų (dalių, pajų), tam užsienio vienetui išmokami dividendai neapmokestinami, išskyrus atvejus, kai dividendus gaunantis užsienio vienetas įregistruotas ar kitaip organizuotas tikslinėse teritorijose. Ši nuostata taip pat netaikoma, jei dividendus išmokančio Lietuvos vieneto apmokestinamasis pelnas nėra apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 15 arba 13 procentų mokesčio tarifus, išskyrus atvejus, kai dividendus išmokantis Lietuvos vienetas yra laisvosios ekonominės zonos įmonė.
+
+Straipsnis
+papildomas 3 dalimi nuo 2009 m. sausio 1 d.:
+3. Nuolatinės
+buveinės už jai priskirtas Lietuvos vienetų akcijas, kapitalo dalį ar kitų
+teisių turėjimą gaunami dividendai apmokestinami taikant Lietuvos vieneto
+gaunamiems dividendams už turimas Lietuvos vienetų akcijas, kapitalo dalį ar
+kitų teisių turėjimą taikomą apmokestinimo tvarką.
 Straipsnio
 pakeitimai:
 [Nr. IX-2091](../../pakeitimai/2004/IX-2091.md), 2004-03-30, Žin., 2004, Nr. 54-1834 (2004-04-15)
+[Nr. X-1481](../../pakeitimai/2008/X-1481.md), 2008-04-08, Žin., 2008, Nr. 47-1748 (2008-04-24)
 
+35 straipsnio
+redakcija iki 2009 m. sausio 1 d.:
 35
 straipsnis. Užsienio vienetų dividendai
 1. Lietuvos
@@ -1778,25 +1810,43 @@ turėjimą mokami šie dividendai) gauna šiuos dividendus, ne trumpiau kaip 12
 mėnesių be pertraukų, įskaitant dividendų paskirstymo momentą, valdo daugiau
 kaip 10 procentų balsus suteikiančių akcijų (dalių, pajų), neapmokestinami, jei
 dividendai gaunami iš užsienio vieneto, kuris nėra įregistruotas ar kitaip
-organizuotas tikslinėse teritorijose. Taip pat ši nuostata netaikoma, jei dividendus
-gaunančio Lietuvos vieneto ar nuolatinės buveinės apmokestinamasis pelnas nėra
-apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 15 arba 13
-procentų mokesčio tarifus.
+organizuotas tikslinėse teritorijose. Taip pat ši nuostata netaikoma, jei
+dividendus gaunančio Lietuvos vieneto ar nuolatinės buveinės apmokestinamasis
+pelnas nėra apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 15
+arba 13 procentų mokesčio tarifus.
 3. Lietuvos
 vienetas neįtraukia į pajamas iš užsienio vieneto gautų dividendų.
+35 straipsnio
+redakcija nuo 2009 m. sausio 1 d.:
+35 straipsnis. Užsienio vienetų dividendai
+1. Lietuvos vieneto už turimas ar nuolatinės buveinės už jai priskirtas užsienio vienetų akcijas, kapitalo dalį ar kitų teisių turėjimą gaunami dividendai apmokestinami taikant 15 procentų pelno mokesčio tarifą, išskyrus šio straipsnio 2 ir 3 dalyse nustatytus atvejus. Mokestį apskaičiuoja ir sumoka į biudžetą dividendus gaunantis Lietuvos vienetas ar nuolatinė buveinė ne vėliau kaip iki mėnesio, einančio po mėnesio, kurį dividendai buvo gauti, dešimtos dienos.2. Lietuvos vieneto už turimas ar nuolatinės buveinės už jai priskirtas užsienio vienetų, kurie įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje ir kurių pelnas yra apmokestinamas pelno mokesčiu arba jam tapačiu mokesčiu, akcijas, kapitalo dalį ar kitų teisių turėjimą gaunami dividendai neapmokestinami.
+3.
+Lietuvos vieneto ar nuolatinės buveinės gaunami dividendai iš užsienio vienetų,
+nenurodytų šio straipsnio 2 dalyje, kuriuose dividendus gaunantis Lietuvos
+vienetas ar užsienio vienetas, kurio nuolatinė buveinė (kai jai priskirtos
+akcijos, kapitalo dalis ar kitos teisės, už kurių turėjimą mokami šie
+dividendai) gauna šiuos dividendus, ne trumpiau kaip 12 mėnesių be pertraukų,
+įskaitant dividendų paskirstymo momentą, valdo ne mažiau kaip 10 procentų
+balsus suteikiančių akcijų (dalių, pajų), neapmokestinami, jei dividendai
+gaunami iš užsienio vieneto, kurio pelnas yra apmokestinamas pelno mokesčiu
+arba jam tapačiu mokesčiu ir kuris nėra įregistruotas ar kitaip organizuotas
+tikslinėse teritorijose.
+4. Lietuvos
+vienetas į pajamas neįtraukia iš užsienio vieneto gautų dividendų.
 Straipsnio
 pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
 [Nr. IX-2201](../../pakeitimai/2004/IX-2201.md), 2004-04-29, Žin., 2004, Nr. 73-2534 (2004-04-30)
+[Nr. X-1481](../../pakeitimai/2008/X-1481.md), 2008-04-08, Žin., 2008, Nr. 47-1748 (2008-04-24)
 
 36
 straipsnis. Dividendų deklaracija
 Deklaracija apie dividendų
-išmokėjimą vienetui ar dividendų gavimą iš vieneto ir pelno mokesčio
-apskaičiavimą pateikiama tam vietos mokesčio administratoriui, kurio veiklos
-teritorijoje įregistruotas pelno mokestį apskaičiuojantis ir sumokantis
-vienetas ar nuolatinė buveinė, iki mėnesio, einančio po mėnesio, kurį
-dividendai buvo išmokėti arba gauti, dešimtos dienos.
+išmokėjimą vienetui ar dividendų gavimą iš vieneto ir pelno mokesčio apskaičiavimą
+pateikiama tam vietos mokesčio administratoriui, kurio veiklos teritorijoje
+įregistruotas pelno mokestį apskaičiuojantis ir sumokantis vienetas ar
+nuolatinė buveinė, iki mėnesio, einančio po mėnesio, kurį dividendai buvo
+išmokėti arba gauti, dešimtos dienos.
 Straipsnio
 pakeitimai:
 [Nr. IX-2201](../../pakeitimai/2004/IX-2201.md), 2004-04-29, Žin., 2004, Nr. 73-2534 (2004-04-30)
@@ -1815,8 +1865,8 @@ Pelno mokestį
 prie pajamų šaltinio nuo 4 straipsnio 4 dalyje nurodytų pajamų (sumų)
 išskaičiuoja ir sumoka į biudžetą išmokas išmokėjęs asmuo – Lietuvos vienetas,
 nuolatinė buveinė arba nuolatinis Lietuvos gyventojas. Šiuo atveju užsienio
-vieneto pajamos pripažįstamos taikant šio Įstatymo 8 straipsnio 1 dalyje
-nustatytą principą.
+vieneto pajamos pripažįstamos taikant šio Įstatymo 8 straipsnio 1 dalyje nustatytą
+principą.
 Straipsnio
 redakcija praėjus šešeriems kalendoriniams metams nuo 2003 m. birželio 3 d. Tarybos direktyvos 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų,
 apmokestinimo taikymo pradžios:
@@ -1829,8 +1879,8 @@ išskaičiuoja ir sumoka į biudžetą išmokas išmokėjęs asmuo – Lietuvos 
 nuolatinė buveinė arba nuolatinis Lietuvos gyventojas. Šiuo atveju užsienio
 vieneto pajamos pripažįstamos taikant šio Įstatymo 8 straipsnio 1 dalyje
 nustatytą principą.
-*Pastaba:
-valstybės narės taiko ES Tarybos direktyvos 2003/48/EB
+*Pastaba: valstybės narės taiko
+ES Tarybos direktyvos 2003/48/EB
 nuostatas nuo 2005 m. liepos 1 d. (yra sąlygos)
 Straipsnio
 pakeitimai:
@@ -1905,14 +1955,14 @@ nuolatinės buveinės pajamų pagal šio Įstatymo ir kitų teisės aktų nuosta
 6. Įstatymo 4 straipsnio 4 dalies
 1, 3, 4, 5 ir 7 punktuose nurodytas sumas išmokantis Lietuvos vienetas ar
 nuolatinė buveinė turi turėti dokumentus, įrodančius, kad tenkinami šio
-straipsnio 1–3 dalyse nustatyti kriterijai. Reikalavimus šiems dokumentams nustato
-centrinis mokesčio administratorius.
+straipsnio 1–3 dalyse nustatyti kriterijai. Reikalavimus šiems dokumentams
+nustato centrinis mokesčio administratorius.
 7. Šio straipsnio nuostatos
 taikomos taip pat valstybėms ir Europos Sąjungos valstybėms narėms
 priklausomoms teritorijoms, jeigu toks taikymas numatytas Europos Sąjungos
 teisės aktuose.
-*Pastaba:
-valstybės narės taiko ES Tarybos direktyvos 2003/48/EB
+*Pastaba: valstybės narės
+taiko ES Tarybos direktyvos 2003/48/EB
 nuostatas nuo 2005 m. liepos 1 d. (yra sąlygos)
 Įstatymas
 papildytas straipsniu:
@@ -1949,9 +1999,9 @@ yra Direktyvos 2003/49/EB 3 straipsnio a dalies iii punkte nustatytų mokesčių
 mokėtojas, neatleistas nuo šių mokesčių mokėjimo, nuolatinė buveinė kitoje
 Europos Sąjungos valstybėje narėje, jeigu skolinis reikalavimas, už kurį
 mokamos Įstatymo 4 straipsnio 4 dalies 1 punkte nurodytos sumos, yra faktiškai
-susijusios su šia nuolatine buveine ir Įstatymo 4 straipsnio 4 dalies 1 punkte
-nurodytos sumos pripažįstamos pajamomis, dėl kurių ji tampa Direktyvos
-2003/49/EB 3 straipsnio a dalies iii punkte nustatyto mokesčio arba „impôt des
+susijusios su šia nuolatine buveine ir Įstatymo 4 straipsnio 4 dalies 1 punkte nurodytos
+sumos pripažįstamos pajamomis, dėl kurių ji tampa Direktyvos 2003/49/EB 3
+straipsnio a dalies iii punkte nustatyto mokesčio arba „impôt des
 non-résidents/belasting der niet-verblijfhouders“ Belgijos Karalystėje, arba
 „Impuesto sobre la Renta de no Residentes“ Ispanijos Karalystėje, arba kurio
 nors kito identiško mokesčio, atsiradusio vėliau ar vietoj buvusio, mokėtoja.
@@ -1992,21 +2042,20 @@ administratorius.
 taikomos taip pat valstybėms ir Europos Sąjungos valstybėms narėms
 priklausomoms teritorijoms, jeigu toks taikymas numatytas Europos Sąjungos
 teisės aktuose.
-*Pastaba:
-valstybės narės taiko ES Tarybos direktyvos 2003/48/EB
+*Pastaba: valstybės narės
+taiko ES Tarybos direktyvos 2003/48/EB
 nuostatas nuo 2005 m. liepos 1 d. (yra sąlygos)
 Įstatymas
 papildytas straipsniu:
-[Nr. IX-2201](../../pakeitimai/2004/IX-2201.md), 2004-04-29,
-Žin., 2004, Nr. 73-2534 (2004-04-30)
+[Nr. IX-2201](../../pakeitimai/2004/IX-2201.md), 2004-04-29, Žin., 2004, Nr. 73-2534 (2004-04-30)
 
 37(3)
 straipsnis. Gautos paramos, panaudotos ne pagal Lietuvos Respublikos labdaros
 ir paramos įstatyme nustatytą paramos paskirtį, ir grynais pinigais gautos
 paramos apmokestinimas
-Vienetas nuo gautos paramos, panaudotos
-ne pagal Lietuvos Respublikos labdaros ir paramos įstatyme nustatytą paramos
-paskirtį, taip pat nuo iš vieno paramos teikėjo per mokestinį laikotarpį
+Vienetas nuo gautos paramos,
+panaudotos ne pagal Lietuvos Respublikos labdaros ir paramos įstatyme nustatytą
+paramos paskirtį, taip pat nuo iš vieno paramos teikėjo per mokestinį laikotarpį
 grynais pinigais gautos paramos dalies, viršijančios 250 MGL dydžio sumą,
 apskaičiuoja ir sumoka į biudžetą pelno mokestį šio Įstatymo nustatyta tvarka.
 Įstatymas
@@ -2043,7 +2092,8 @@ straipsnio 1 dalies 2 punkto nuostatos netaikomos lizingo (finansinės nuomos)
 sandoriams.
 Straipsnio
 pakeitimai:
-[Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
+[Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01,
+Žin., 2003, Nr. 74-3417 (2003-07-25)
 
 *38(1) straipsnis.
 Tarptautinio vežimo jūrų laivais ir su juo tiesiogiai susijusios veiklos pajamų
@@ -2088,8 +2138,8 @@ nebeatitinka šio straipsnio 1 dalyje nustatytų kriterijų.
 vienetas pasirinktu fiksuoto pelno mokesčio mokėjimo laikotarpiu (šis
 laikotarpis pradedamas skaičiuoti nuo mokestinio laikotarpio, kurį laivybos
 vienetas pirmą kartą įgijo teisę ir pasirinko mokėti fiksuotą pelno mokestį)
-praranda teisę mokėti fiksuotą pelno mokestį (t. y. nebeatitinka
-šio straipsnio 1 dalyje nustatytų kriterijų) arba atsisako
+praranda teisę mokėti fiksuotą pelno mokestį (t. y.
+nebeatitinka šio straipsnio 1 dalyje nustatytų kriterijų) arba atsisako
 teisės mokėti fiksuotą pelno mokestį nuo pajamų iš tarptautinio vežimo jūrų
 laivais ir su juo tiesiogiai susijusios veiklos, tai pradedant mokestiniu
 laikotarpiu, kurį buvo prarasta ši teisė (išskyrus šio straipsnio 4 dalyje
@@ -2123,9 +2173,9 @@ administratorių iki mokestinio laikotarpio, kurį pirmą kartą laivybos vienet
 paskutinės dienos.
 *Pastaba.
 38(1)
-straipsnio nuostatos
-taikomos apskaičiuojant 2007 metais prasidėjusio mokestinio laikotarpio ir
-vėlesnių mokestinių laikotarpių apmokestinamąjį pelną.
+straipsnio nuostatos taikomos apskaičiuojant
+2007 metais prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių
+laikotarpių apmokestinamąjį pelną.
 Įstatymas
 papildytas straipsniu:
 [Nr. X-1110](../../pakeitimai/2007/X-1110.md), 2007-05-03, Žin., 2007, Nr. 55-2126 (2007-05-19)
@@ -2166,16 +2216,17 @@ vienetas pagal šio Įstatymo 38(1) straipsnio
 nuostatas pasirinktu fiksuoto pelno mokesčio mokėjimo laikotarpiu (šis
 laikotarpis pradedamas skaičiuoti nuo mokestinio laikotarpio, kurį laivybos
 vienetas pirmą kartą įgijo teisę ir pasirinko mokėti fiksuotą pelno mokestį)
-praranda teisę mokėti fiksuotą pelno mokestį (t. y. nebeatitinka šio Įstatymo 38(1)
+praranda teisę mokėti fiksuotą pelno mokestį (t. y. nebeatitinka šio Įstatymo
+38(1)
 straipsnio 1 dalyje nustatytų kriterijų) arba atsisako teisės mokėti fiksuotą
 pelno mokestį, tai pradedant mokestiniu laikotarpiu, kurį buvo prarasta ši
 teisė (išskyrus
 šio Įstatymo 38(1)
 straipsnio 4 dalyje numatytus atvejus) arba kurį buvo atsisakyta šios
 teisės, turto, naudojamo tarptautiniam vežimui jūrų laivais ir su juo
-tiesiogiai susijusiai veiklai, nusidėvėjimas ar amortizacija skaičiuojami nuo
-turto įsigijimo kainos, sumažintos nusidėvėjimo ar amortizacijos suma, kuri
-būtų apskaičiuota, jeigu laivybos vienetas visą laiką būtų taikęs bendras pelno
+tiesiogiai susijusiai veiklai, nusidėvėjimas ar amortizacija skaičiuojami nuo turto
+įsigijimo kainos, sumažintos nusidėvėjimo ar amortizacijos suma, kuri būtų
+apskaičiuota, jeigu laivybos vienetas visą laiką būtų taikęs bendras pelno
 mokesčio apskaičiavimo nuostatas. Tokiu atveju šio turto nusidėvėjimas ar
 amortizacija skaičiuojami pagal normatyvus, ne mažesnius, negu nustatyta šio
 Įstatymo 1 priedėlyje, įskaitant mokestinį(-ius) laikotarpį(-ius), kurį(-iais)
@@ -2186,9 +2237,9 @@ vežimo jūrų laivais ir su juo tiesiogiai susijusios veiklos apmokestinamos
 fiksuotu pelno mokesčiu, avansinis fiksuotas pelno mokestis nemokamas.
 *Pastaba.
 38(2)
-straipsnio nuostatos
-taikomos apskaičiuojant 2007 metais prasidėjusio mokestinio laikotarpio ir
-vėlesnių mokestinių laikotarpių apmokestinamąjį pelną.
+straipsnio nuostatos taikomos apskaičiuojant
+2007 metais prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių
+laikotarpių apmokestinamąjį pelną.
 Įstatymas
 papildytas straipsniu:
 [Nr. X-1110](../../pakeitimai/2007/X-1110.md), 2007-05-03, Žin., 2007, Nr. 55-2126 (2007-05-19)
@@ -2208,9 +2259,9 @@ Respublikos Vyriausybė arba jos įgaliota institucija.
 3. Tos pačios kontroliuojamojo
 užsienio vieneto pajamos šiame straipsnyje nustatyta tvarka gali būti
 apmokestintos Lietuvos Respublikoje tik vieną kartą.
-4.
-Kontroliuojamojo užsienio vieneto pajamos yra apmokestinamos pagal šio
-straipsnio nuostatas, jeigu:
+4. Kontroliuojamojo
+užsienio vieneto pajamos yra apmokestinamos pagal šio straipsnio nuostatas,
+jeigu:
 1)
 vienetas nėra įregistruotas ar kitaip organizuotas valstybėse arba zonose,
 kurių sąrašą tvirtina finansų ministras;
@@ -2221,8 +2272,8 @@ straipsnio nuostatos netaikomos tais atvejais, jeigu:
 1) kontroliuojamojo užsienio vieneto pajamas sudaro
 tik kontroliuojančio vieneto išmokos, laikomos neleidžiamais atskaitymais pagal
 šio Įstatymo 31 straipsnio 1 dalies 12 punktą, arba
-2) kontroliuojamojo užsienio vieneto
-pajamos sudaro mažiau kaip 5 procentus kontroliuojančio vieneto pajamų.
+2) kontroliuojamojo užsienio
+vieneto pajamos sudaro mažiau kaip 5 procentus kontroliuojančio vieneto pajamų.
 6. Lietuvos
 vienetas turi teisę nuo kontroliuojamojo užsienio vieneto pozityviųjų pajamų,
 įtrauktų į Lietuvos vieneto pajamas, pelno mokesčio, sumokėto toje valstybėje
@@ -2235,9 +2286,9 @@ mokesčio sumokėta daugiau, negu tai numato tos valstybės arba zonos įstatyma
 Lietuvos vienetas turi teisę sumažinti į biudžetą mokėtiną pagal šį Įstatymą
 nuo pozityviųjų pajamų, įtrauktų į Lietuvos vieneto pajamas, apskaičiuotą pelno
 mokestį tuo dydžiu, kuris turėjo būti sumokėtas nuo kontroliuojamojo užsienio
-vieneto pozityviųjų pajamų, įtrauktinų į Lietuvos vieneto pajamas toje valstybėje
-arba zonoje, kurioje įregistruotas arba kitaip organizuotas kontroliuojamasis
-užsienio vienetas.
+vieneto pozityviųjų pajamų, įtrauktinų į Lietuvos vieneto pajamas toje
+valstybėje arba zonoje, kurioje įregistruotas arba kitaip organizuotas
+kontroliuojamasis užsienio vienetas.
 7. Lietuvos
 vienetas turi teisę nuo kontroliuojamojo užsienio vieneto pozityviųjų pajamų,
 įtrauktų į Lietuvos vieneto pajamas, pelno mokesčio, sumokėto užsienio
@@ -2271,8 +2322,7 @@ vadovaujantis šio straipsnio 1 dalyje nustatytais principais.
 5. Europos
 ekonominių interesų grupės dalyvis iš savo pajamų atskaito tas Europos
 ekonominių interesų grupės sąnaudas, kurios pagal šio Įstatymo nuostatas
-priskiriamos leidžiamiems atskaitymams ir ribojamų dydžių leidžiamiems
-atskaitymams.
+priskiriamos leidžiamiems atskaitymams ir ribojamų dydžių leidžiamiems atskaitymams.
 6. Priskiriamos
 Europos ekonominių interesų grupės pajamos ir sąnaudos išreiškiamos litais
 pagal Lietuvos banko skelbiamą oficialų lito ir užsienio valiutos santykį,
@@ -2296,18 +2346,18 @@ o leidžiamais atskaitymais arba ribojamų dydžių leidžiamais atskaitymais tu
 pripažinti bet kokio sandorio arba bet kokios ūkinės operacijos sąnaudų sumą,
 atitinkančią tokio sandorio arba tokios ūkinės operacijos tikrąją rinkos kainą.
 
-2. Jei asocijuotų
-asmenų tarpusavio sandoriuose arba ūkinėse operacijose sudaromos arba
-nustatomos kitokios sąlygos, negu būtų sudaromos ar nustatomos neasocijuotų
-asmenų tarpusavio sandoriu arba ūkine operacija, tada bet koks pelnas
-(pajamos), kuris, jei tokių sąlygų nebūtų, būtų priskiriamas vienam iš tų
-asmenų, bet dėl tokių sąlygų jam nepriskiriamas, gali būti įtraukiamas į to
+2. Jei
+asocijuotų asmenų tarpusavio sandoriuose arba ūkinėse operacijose sudaromos
+arba nustatomos kitokios sąlygos, negu būtų sudaromos ar nustatomos
+neasocijuotų asmenų tarpusavio sandoriu arba ūkine operacija, tada bet koks
+pelnas (pajamos), kuris, jei tokių sąlygų nebūtų, būtų priskiriamas vienam iš
+tų asmenų, bet dėl tokių sąlygų jam nepriskiriamas, gali būti įtraukiamas į to
 asmens pajamas ir atitinkamai apmokestinamas. Finansų ministras nustato šios
 dalies įgyvendinimo taisykles.
-3. Vienetai, šio Įstatymo nustatyta
-tvarka apskaičiuodami apmokestinamąjį pelną, Lietuvos Respublikos Vyriausybės
-ar jos įgaliotos institucijos nustatytais atvejais ir tvarka turi iš naujo
-apibūdinti pajamas ar išmokas.
+3. Vienetai, šio Įstatymo
+nustatyta tvarka apskaičiuodami apmokestinamąjį pelną, Lietuvos Respublikos
+Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais ir tvarka turi
+iš naujo apibūdinti pajamas ar išmokas.
 Straipsnio
 pakeitimai:
 [Nr. IX-1972](../../pakeitimai/2004/IX-1972.md), 2004-01-22, Žin., 2004, Nr. 25-748 (2004-02-14)
@@ -2396,11 +2446,11 @@ perleidžiančiojo vieneto dalyviai vietoj turėtų perleidžiančiojo vieneto a
 įsigyjančiųjų vienetų akcijas, akcijų kainų skirtumas apmokamas pinigais – tai
 ne daugiau kaip 10 procentų akcijų nominalios vertės arba, kai nominalios
 vertės nėra, ne daugiau kaip 10 procentų balansinės akcijų vertės;
-6) vienetas,
-toliau tęsiantis veiklą (toliau – perleidžiantysis vienetas), perleidžia veiklą
-kaip kompleksą arba vieną ar daugiau veiklos dalių kitam vienetui (toliau –
-įsigyjantysis vienetas) mainais už įsigyjančiojo vieneto akcijas (dalis,
-pajus);
+6)
+vienetas, toliau tęsiantis veiklą (toliau – perleidžiantysis vienetas),
+perleidžia veiklą kaip kompleksą arba vieną ar daugiau veiklos dalių kitam
+vienetui (toliau – įsigyjantysis vienetas) mainais už įsigyjančiojo vieneto
+akcijas (dalis, pajus);
 7)
 vienetas, siekdamas visiškai kontroliuoti kitą vienetą įsigyjant kvalifikuotą
 daugumą balsų (t. y. turėti ne mažiau kaip 2/3 to vieneto akcijų suteikiamų
@@ -2410,9 +2460,9 @@ siekdamas įsigyti daugiau to vieneto akcijų, perleidžia išleidžiamas savo
 akcijas (dalis, pajus) mainais įsigyjamojo vieneto dalyviams už jų turimas
 įsigyjamojo vieneto akcijas; jei, keičiant įsigyjamojo vieneto dalyvių turimas
 įsigyjamojo vieneto akcijas į įsigyjančiojo vieneto akcijas, akcijų kainų
-skirtumas apmokamas pinigais – tai ne daugiau kaip 10 procentų akcijų
-nominalios vertės arba, kai nominalios vertės nėra, ne daugiau kaip 10 procentų
-balansinės akcijų vertės;
+skirtumas apmokamas pinigais – tai ne daugiau kaip 10 procentų akcijų nominalios
+vertės arba, kai nominalios vertės nėra, ne daugiau kaip 10 procentų balansinės
+akcijų vertės;
 8)
 vienetas, toliau tęsiantis veiklą (toliau – perleidžiantysis vienetas),
 atskiria dalį, kuriai priskirtų turto, teisių ir pareigų pagrindu sukuriamas
@@ -2421,8 +2471,8 @@ kapitalą, turtą, teises ir pareigas padalija proporcingai perleidžiančiajame
 vienete likusių ir iš jo atskirtų akcijų skaičiui;
 9)
 vienetas (Europos bendrovė ar Europos kooperatinė bendrovė), kuris nėra
-likviduojamas ar nėra sukuriamas naujas vienetas, perkelia registruotą buveinę į
-kitą Europos Sąjungos valstybę narę.
+likviduojamas ar nėra sukuriamas naujas vienetas, perkelia registruotą buveinę
+į kitą Europos Sąjungos valstybę narę.
 3. Kai
 šio straipsnio 2 dalyje nustatytais atvejais įsigyjantysis vienetas yra šio
 straipsnio 1 dalies 2 punkte nurodytas užsienio vienetas, tai šio skyriaus
@@ -2441,13 +2491,12 @@ pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
 
-42
-straipsnis. Turto vertės padidėjimo pajamos reorganizavimo ir perleidimo
-atvejais
+42 straipsnis.
+Turto vertės padidėjimo pajamos reorganizavimo ir perleidimo atvejais
 1. Kai šio Įstatymo 41
 straipsnyje nustatytais atvejais vieneto dalyviai už turimas šio vieneto
-akcijas (dalis, pajus) mainais gauna kito vieneto akcijų (dalių, pajų), tai
-turto vertės padidėjimas nelaikomas tų dalyvių, mainais gavusių naujas akcijas
+akcijas (dalis, pajus) mainais gauna kito vieneto akcijų (dalių, pajų), tai turto
+vertės padidėjimas nelaikomas tų dalyvių, mainais gavusių naujas akcijas
 (dalis, pajus), pajamomis. Tokiu atveju vieneto dalyvių mainais gautų naujų
 akcijų (dalių, pajų) įsigijimo kaina yra šių dalyvių išmainytų akcijų (dalių,
 pajų) įsigijimo kaina, buvusi iki šių akcijų (dalių, pajų) perdavimo mainais.
@@ -2528,10 +2577,10 @@ vienetai.
 įsigyjančiojo vieneto prijungiamas įsigyjamasis vienetas ar vienetai ir daugiau
 kaip 66 procentai įsigyjančiojo vieneto savininkų yra tie patys asmenys, kurie
 įsigyjančiojo vieneto savininkais buvo ir iki prijungimo, įsigyjantysis
-vienetas tęsia tą pačią veiklą kaip ir iki prijungimo, o pajamos iš šios veiklos
-sudaro ne mažiau kaip 85 procentus šio vieneto pajamų ir mokestinis laikotarpis
-išlieka tas pats, tai mokestinio laikotarpio nuostoliai, susidarę iki
-prijungimo, yra perkeliami šiame straipsnyje nustatyta tvarka. Prijungtų
+vienetas tęsia tą pačią veiklą kaip ir iki prijungimo, o pajamos iš šios
+veiklos sudaro ne mažiau kaip 85 procentus šio vieneto pajamų ir mokestinis
+laikotarpis išlieka tas pats, tai mokestinio laikotarpio nuostoliai, susidarę
+iki prijungimo, yra perkeliami šiame straipsnyje nustatyta tvarka. Prijungtų
 įsigytųjų vienetų nuostoliai neperkeliami.
 3. Tuo atveju,
 jei įsigyjantysis vienetas neatitinka 2 dalyje nustatytų kriterijų, iki vieneto
@@ -2551,7 +2600,8 @@ nustatyta tvarka neperkeltus į kitus metus, tęsdamas šių nuostolių perkėli
 gali perkelti vienetas, toliau vykdantis veiklą Lietuvos Respublikoje per
 nuolatinę buveinę.
 *Pastaba.
-43 straipsnio nuostatos taikomos apskaičiuojant
+43
+straipsnio nuostatos taikomos apskaičiuojant
 iki 2007 metų prasidėjusio mokestinio laikotarpio apmokestinamąjį pelną.
 *43 straipsnis. Nuostoliai vienetų reorganizavimo,
 perleidimo, pertvarkymo atvejais
@@ -2567,8 +2617,8 @@ ar veiklos dalį ne trumpesnį kaip 3 metų laikotarpį. Įsigyjančiajam vienet
 vienetams gali būti perduodami tik su įsigyjamojo ar perleidžiančiojo vieneto
 ar vienetų perleista ir įsigyjančiajame vienete tęsiama veikla ar veiklos
 dalimi susiję mokestinių laikotarpių nuostoliai.
-2. Pasibaigus šio
-straipsnio 1 dalyje nurodytam 3 metų laikotarpiui, įsigyjančiajam vienetui
+2. Pasibaigus
+šio straipsnio 1 dalyje nurodytam 3 metų laikotarpiui, įsigyjančiajam vienetui
 perduoti su įsigyjamojo ar perleidžiančiojo vieneto ar vienetų perleista veikla
 ar veiklos dalimi susiję mokestinių laikotarpių nuostoliai, pradedant
 mokestiniu laikotarpiu, kurį įsigyjantysis vienetas nebetęsia perimtos veiklos
@@ -2593,9 +2643,10 @@ nustatyta tvarka neperkeltus į kitus metus, tęsdamas šių nuostolių perkėli
 gali perkelti vienetas, toliau vykdantis veiklą Lietuvos Respublikoje per
 nuolatinę buveinę.
 *Pastaba.
-43 straipsnio nuostatos taikomos
-apskaičiuojant 2007 metais prasidėjusio mokestinio laikotarpio ir vėlesnių
-mokestinių laikotarpių apmokestinamąjį pelną.
+43
+straipsnio nuostatos taikomos apskaičiuojant
+2007 metais prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių
+laikotarpių apmokestinamąjį pelną.
 Straipsnio
 pakeitimai:
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
@@ -2666,9 +2717,9 @@ rezultatus. Avansinis pelno mokestis už pirmuosius devynis mokestinio
 laikotarpio mėnesius apskaičiuojamas pagal faktiškai apskaičiuotą pelno
 mokesčio sumą už mokestinį laikotarpį, buvusį prieš praėjusį mokestinį
 laikotarpį. Avansinis pelno mokestis už dešimtą – dvyliktą mokestinio
-laikotarpio mėnesius apskaičiuojamas pagal praėjusį mokestinį laikotarpį
-faktiškai apskaičiuotą pelno mokesčio sumą. Kiekvieno ketvirčio avansinis pelno
-mokestis sudarys atitinkamai 1/4 faktiškai per minėtus mokestinius laikotarpius
+laikotarpio mėnesius apskaičiuojamas pagal praėjusį mokestinį laikotarpį faktiškai
+apskaičiuotą pelno mokesčio sumą. Kiekvieno ketvirčio avansinis pelno mokestis
+sudarys atitinkamai 1/4 faktiškai per minėtus mokestinius laikotarpius
 apskaičiuoto pelno mokesčio sumos;
 2) pagal
 numatomą mokestinio laikotarpio pelno mokesčio sumą. Mokesčio mokėtojas gali
@@ -2679,15 +2730,16 @@ turi sudaryti ne mažiau kaip 80 procentų faktiškos metinio pelno mokesčio
 sumos. Jeigu avansinio pelno mokesčio deklaracijoje apskaičiuota numatyta pelno
 mokesčio suma yra mažesnė kaip 80 procentų metinėje pelno mokesčio
 deklaracijoje apskaičiuotos pelno mokesčio sumos, nuo kiekvieną ketvirtį
-nesumokėtos avansinio pelno mokesčio sumos skaičiuojami delspinigiai Mokesčių administravimo
-įstatymo nustatyta tvarka. Mokesčio mokėtojas gali patikslinti avansinio pelno
-mokesčio deklaraciją, apskaičiuodamas kiekvieno ketvirčio avansinio pelno
-mokesčio sumą lygiomis dalimis nuo mokestinio laikotarpio pradžios.
+nesumokėtos avansinio pelno mokesčio sumos skaičiuojami delspinigiai Mokesčių
+administravimo įstatymo nustatyta tvarka. Mokesčio mokėtojas gali patikslinti
+avansinio pelno mokesčio deklaraciją, apskaičiuodamas kiekvieno ketvirčio avansinio
+pelno mokesčio sumą lygiomis dalimis nuo mokestinio laikotarpio pradžios.
 3. Apskaičiuojant avansinio pelno mokesčio sumą,
 neatsižvelgiama į pelno mokesčio sumą, apskaičiuotą nuo gautos paramos,
 panaudotos ne pagal Lietuvos Respublikos labdaros ir paramos įstatyme nustatytą
-paramos paskirtį, taip pat nuo iš vieno paramos teikėjo per mokestinį laikotarpį
-grynais pinigais gautos paramos dalies, viršijančios 250 MGL dydžio sumą.
+paramos paskirtį, taip pat nuo iš vieno paramos teikėjo per mokestinį
+laikotarpį grynais pinigais gautos paramos dalies, viršijančios 250 MGL dydžio
+sumą.
 4. Pirmaisiais mokestiniais metais įregistruoti
 vienetai nuo avansinio pelno mokesčio atleidžiami, o antraisiais mokestiniais
 metais mokesčio mokėtojas, pasirinkęs avansinį pelno mokestį mokėti pagal
@@ -2697,9 +2749,9 @@ prieš praėjusį mokestinį laikotarpį, buvo trumpesnis negu dvylika mėnesių
 apskaičiuojant avansinį pelno mokestį faktiškai sumokėta pelno mokesčio suma
 laikoma už tą mokestinį laikotarpį apskaičiuota pelno mokesčio suma, padalyta
 iš to mokestinio laikotarpio mėnesių skaičiaus ir padauginta iš dvylikos.
-5. Jei praėjusio mokestinio laikotarpio
-apmokestinamosios pajamos neviršijo 100 tūkst. litų, vienetas mokestiniu
-laikotarpiu avansinio pelno mokesčio mokėti neprivalo.
+5. Jei praėjusio mokestinio
+laikotarpio apmokestinamosios pajamos neviršijo 100 tūkst. litų, vienetas
+mokestiniu laikotarpiu avansinio pelno mokesčio mokėti neprivalo.
 6. Avansinis pelno mokestis turi būti
 sumokėtas ne vėliau kaip paskutinę kiekvieno mokestinio laikotarpio ketvirčio
 dieną, o už paskutinį mokestinio laikotarpio ketvirtį – ne vėliau kaip iki šio
@@ -2736,14 +2788,14 @@ apie nuo gautų ir išmokėtų dividendų apskaičiuotą ir sumokėtą pelno mok
 mokesčio deklaracija.
 *Pastaba.
 1
-dalies 6 punkto nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
-mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
-pelną.
+dalies 6 punkto nuostatos taikomos apskaičiuojant
+2007 metais prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių
+laikotarpių apmokestinamąjį pelną.
 
 2. Ataskaitos – metinės pelno mokesčio
 deklaracijos priedai:
-1) asocijuotų asmenų tarpusavio
-sandorių arba ūkinių operacijų ataskaita;
+1) asocijuotų asmenų
+tarpusavio sandorių arba ūkinių operacijų ataskaita;
 2) ataskaita apie kontroliuojamuosius ir
 kontroliuojančius vienetus bei gyventojus.
 3. Kitos ataskaitos:
@@ -2753,22 +2805,14 @@ priemonių ataskaita;
 centrinio mokesčio administratoriaus nustatytos deklaracijų arba ataskaitų
 formos.
 
-*4. Šio straipsnio 1 dalies 3 ir 5 punktuose, 2
-dalies 1 punkte ir 3 dalies 1 punkte nustatytos ataskaitos pateikiamos tik tuo
-atveju, jei per mokestinį laikotarpį vienetas atliko atitinkamas ūkines
-operacijas.
-*Pastaba.
-4
-dalies nuostatos taikomos apskaičiuojant iki 2007 metų prasidėjusio
-mokestinio laikotarpio apmokestinamąjį pelną.
 *4. Šio straipsnio 1 dalies 3, 5, 6 punktuose,
 2 dalies 1 punkte ir 3 dalies 1 punkte nustatytos ataskaitos ir deklaracijos
 pateikiamos tik tuo atveju, jei per mokestinį laikotarpį vienetas atliko
 atitinkamas ūkines operacijas.
 *Pastaba.
 4
-dalies nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
-mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
+dalies nuostatos taikomos apskaičiuojant 2007 metais
+prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
 pelną.
 
 5. Šio straipsnio 3 dalies 1 punkte nustatyta
@@ -2784,40 +2828,14 @@ pakeitimai:
 [Nr. IX-1972](../../pakeitimai/2004/IX-1972.md), 2004-01-22, Žin., 2004, Nr. 25-748 (2004-02-14)
 [Nr. X-1110](../../pakeitimai/2007/X-1110.md), 2007-05-03, Žin., 2007, Nr. 55-2126 (2007-05-19)
 
-*51 straipsnis. Metinės pelno mokesčio
-deklaracijos ir avansinio pelno mokesčio
-deklaracijos
-pateikimas
+*51 straipsnis.
+Metinės pelno mokesčio deklaracijos, metinės fiksuoto pelno mokesčio
+deklaracijos ir avansinio pelno mokesčio deklaracijos pateikimas
 *Pastaba.
-Straipsnio
-pavadinimo
-nuostatos taikomos apskaičiuojant iki 2007 metų prasidėjusio
-mokestinio laikotarpio apmokestinamąjį pelną.
-*51 straipsnis. Metinės pelno mokesčio deklaracijos,
-metinės fiksuoto pelno mokesčio deklaracijos ir avansinio pelno mokesčio
-deklaracijos pateikimas
-*Pastaba.
-Straipsnio
-pavadinimo
-nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
-mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
-pelną.
+Straipsnio pavadinimo nuostatos
+taikomos apskaičiuojant 2007 metais prasidėjusio mokestinio laikotarpio ir
+vėlesnių mokestinių laikotarpių apmokestinamąjį pelną.
 
-*1.
-Lietuvos vienetai ir nuolatinės buveinės, kurių pajamos apmokestinamos šio
-Įstatymo nustatyta tvarka, privalo užpildyti metines pelno mokesčio bei
-avansinio pelno mokesčio deklaracijas ir pateikti jas tam vietos mokesčio
-administratoriui, kurio veiklos teritorijoje jie yra arba privalo būti
-įregistruoti mokesčio mokėtojais. Vienetai, gautą paramą panaudoję ne pagal
-Lietuvos Respublikos labdaros ir paramos įstatyme nustatytą paramos paskirtį,
-taip pat iš vieno paramos teikėjo per mokestinį laikotarpį grynais pinigais gavę
-paramą, viršijančią 250 MGL dydžio sumą, privalo užpildyti metines pelno
-mokesčio deklaracijas ir pateikti jas tam vietos mokesčio administratoriui,
-kurio veiklos teritorijoje jie yra arba privalo būti įregistruoti mokesčio
-mokėtojais.
-*Pastaba: 1 dalies nuostatos
-taikomos apskaičiuojant 2006 metais prasidėjusio mokestinio laikotarpio
-apmokestinamąjį pelną.
 *1.
 Lietuvos vienetai ir nuolatinės buveinės, kurių pajamos apmokestinamos šio
 Įstatymo nustatyta tvarka, privalo užpildyti metines pelno mokesčio ir (arba)
@@ -2831,36 +2849,25 @@ privalo užpildyti metines pelno mokesčio deklaracijas ir pateikti jas tam
 vietos mokesčio administratoriui, kurio veiklos teritorijoje jie yra arba
 privalo būti įregistruoti mokesčio mokėtojais.
 *Pastaba.
-1 dalies nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
-mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
-pelną.
+1
+dalies nuostatos taikomos apskaičiuojant 2007 metais
+prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
+apmokestinamąjį pelną.
 
-2. Metinė pelno
-mokesčio deklaracija kartu su finansine atskaitomybe (jeigu teisės aktų
-nustatyta tvarka ji privalo būti sudaryta) pateikiama pasibaigus mokestiniam
-laikotarpiui iki kito mokestinio laikotarpio dešimto mėnesio pirmos dienos. Lietuvos
-vieneto arba nuolatinės buveinės paskutinio mokestinio laikotarpio metinė pelno
-mokesčio deklaracija kartu su finansine atskaitomybe (jeigu teisės aktų
-nustatyta tvarka ji privalo būti sudaryta) pateikiama per 30 dienų nuo veiklos
-pabaigos.
+*2. Metinė
+pelno mokesčio ir (arba) metinė fiksuoto pelno mokesčio deklaracijos kartu
+su finansine atskaitomybe (jeigu teisės aktų nustatyta tvarka ji privalo būti
+sudaryta) pateikiamos pasibaigus mokestiniam laikotarpiui iki kito mokestinio
+laikotarpio dešimto mėnesio pirmos dienos. Lietuvos vieneto arba nuolatinės
+buveinės paskutinio mokestinio laikotarpio metinė pelno mokesčio ir (arba)
+metinė fiksuoto pelno mokesčio deklaracijos kartu su finansine atskaitomybe
+(jeigu teisės aktų nustatyta tvarka ji privalo būti sudaryta) pateikiamos per
+30 dienų nuo veiklos pabaigos.
 *Pastaba.
 2
-dalies nuostatos taikomos apskaičiuojant iki 2007 metų prasidėjusio
-mokestinio laikotarpio.
-2. Metinė pelno mokesčio ir
-(arba) metinė fiksuoto pelno mokesčio deklaracijos kartu su finansine
-atskaitomybe (jeigu teisės aktų nustatyta tvarka ji privalo būti sudaryta) pateikiamos
-pasibaigus mokestiniam laikotarpiui iki kito mokestinio laikotarpio dešimto
-mėnesio pirmos dienos. Lietuvos vieneto arba nuolatinės buveinės paskutinio
-mokestinio laikotarpio metinė pelno mokesčio ir (arba) metinė fiksuoto pelno
-mokesčio deklaracijos kartu su finansine atskaitomybe (jeigu teisės aktų
-nustatyta tvarka ji privalo būti sudaryta) pateikiamos per 30 dienų nuo veiklos
-pabaigos.
-*Pastaba.
-2
-dalies nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
-mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
-pelną.
+dalies nuostatos taikomos apskaičiuojant 2007 metais
+prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
+apmokestinamąjį pelną.
 
 3. Avansinio
 pelno mokesčio deklaracijos pateikimas:
@@ -2872,8 +2879,8 @@ apyskaita už mokestinio laikotarpio dešimtą – dvyliktą mėnesius pateikiam
 vėliau kaip mokestinio laikotarpio dešimto mėnesio paskutinę dieną;
 2) jei avansinis pelno mokestis
 apskaičiuojamas pagal numatomą mokestinio laikotarpio pelno mokesčio sumą,
-avansinio pelno mokesčio deklaracija pateikiama ne vėliau kaip mokestinio laikotarpio
-pirmo mėnesio paskutinę dieną.
+avansinio pelno mokesčio deklaracija pateikiama ne vėliau kaip mokestinio
+laikotarpio pirmo mėnesio paskutinę dieną.
 Straipsnio
 pakeitimai:
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
@@ -2897,18 +2904,6 @@ buvo išmokėtos pajamos (sumos).
 53
 straipsnis. Pelno mokesčio sumokėjimas ir grąžinimas
 *1. Pelno
-mokestis mokamas pagal metinę pelno mokesčio deklaraciją. Pelno mokestis turi
-būti sumokėtas ne vėliau kaip paskutinę metinės pelno mokesčio deklaracijos
-pateikimo termino dieną. Jeigu metinėje pelno mokesčio deklaracijoje
-apskaičiuota pelno mokesčio suma viršija už mokestinį laikotarpį sumokėtą
-avansinio pelno mokesčio sumą, mokesčio mokėtojas privalo šį skirtumą sumokėti
-į biudžetą. Mokesčio permoka grąžinama Mokesčių administravimo įstatymo
-nustatyta tvarka.
-*Pastaba.
-1
-dalies nuostatos taikomos apskaičiuojant iki 2007 metų prasidėjusio
-mokestinio laikotarpio apmokestinamąjį pelną.
-*1. Pelno
 mokestis ir (arba) fiksuotas pelno mokestis mokami pagal metines pelno mokesčio
 ir (arba) fiksuoto pelno mokesčio deklaracijas. Pelno mokestis ir (arba)
 fiksuotas pelno mokestis turi būti sumokėti ne vėliau kaip paskutinę metinės
@@ -2919,9 +2914,9 @@ sumą, mokesčio mokėtojas privalo šį skirtumą sumokėti į biudžetą. Moke
 permoka grąžinama Mokesčių administravimo įstatymo nustatyta tvarka.
 *Pastaba.
 1
-dalies nuostatos taikomos apskaičiuojant 2007 metais prasidėjusio
-mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį
-pelną.
+dalies nuostatos taikomos apskaičiuojant 2007 metais
+prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių
+apmokestinamąjį pelną.
 
 Straipsnio 2
 dalies redakcija iki praėjus šešeriems kalendoriniams metams nuo 2003 m. birželio 3 d. Tarybos direktyvos 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų,
@@ -2947,33 +2942,20 @@ Sumokėtas pelno mokestis turi būti grąžinamas (įskaitomas) ne vėliau kaip 
 vienerius metus nuo raštiško prašymo grąžinti (įskaityti) mokestį ir dokumentų,
 įrodančių, kad tenkinami šio Įstatymo 37(1) straipsnio 1–3 dalyse
 nustatyti kriterijai, gavimo dienos.
-*Pastaba:
-valstybės narės taiko ES Tarybos direktyvos 2003/48/EB
+*Pastaba: valstybės narės
+taiko ES Tarybos direktyvos 2003/48/EB
 nuostatas nuo 2005 m. liepos 1 d. (yra sąlygos)
 
-3. Lietuvos
-Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais, kai
-tai reikalinga tinkamam mokestinių prievolių įvykdymui užtikrinti, vietos
-mokesčių administratorius turi teisę pareikalauti, kad mokesčio mokėtojas prieš
-metinės pelno mokesčio deklaracijos pateikimo ir pelno mokesčio sumokėjimo
-terminą pateiktų Lietuvos Respublikoje įsteigto ir veikiančio vieneto (banko
-įstaigos arba draudimo įmonės) išduotą laidavimo arba garantijos dokumentą,
-pagal kurį laiduotojas arba garantas įsipareigoja įvykdyti mokesčio mokėtojo
-mokestines prievoles, susijusias su pelno mokesčiu, jei šio mokėtojo pelno
-mokestis nebus sumokėtas per šiame straipsnyje nustatytą terminą. Laidavimo
-arba garantijos sumos apskaičiavimo, tikslinimo, taip pat laidavimo arba
-garantijos dokumentų pateikimo ir panaikinimo tvarką nustato Lietuvos
-Respublikos Vyriausybė ar jos įgaliota institucija.
-3
-dalis netenka galios nuo 2008 m. sausio 1 d.
+3. Neteko
+galios nuo 2008 m. sausio 1 d.
 Straipsnio
 pakeitimai:
 [Nr. IX-2201](../../pakeitimai/2004/IX-2201.md), 2004-04-29, Žin., 2004, Nr. 73-2534 (2004-04-30)
 [Nr. X-1110](../../pakeitimai/2007/X-1110.md), 2007-05-03, Žin., 2007, Nr. 55-2126 (2007-05-19)
 [Nr. X-1250](../../pakeitimai/2007/X-1250.md), 2007-07-03, Žin., 2007, Nr. 80-3221 (2007-07-19)
 
-54 straipsnis. Užsienio vieneto apskaičiuoto
-ir sumokėto pelno mokesčio
+54 straipsnis. Užsienio vieneto
+apskaičiuoto ir sumokėto pelno mokesčio
 perskaičiavimas
 1. Užsienio
 vienetas, gavęs pajamų už parduotą ar kitaip perleistą nuosavybėn nekilnojamąjį
@@ -2981,16 +2963,16 @@ pagal prigimtį daiktą, esantį Lietuvos Respublikos teritorijoje (toliau
 straipsnyje – turtas), turi teisę kreiptis į vietos mokesčio administratorių,
 kurio veiklos teritorijoje įregistruotas mokestį išskaičiuojantis asmuo, dėl
 apskaičiuoto ir sumokėto pelno mokesčio už parduotą ar kitaip perleistą
-nuosavybėn turtą perskaičiavimo. Šiuo atveju pelno mokestis būtų apskaičiuojamas
-nuo turto vertės padidėjimo pajamų.
+nuosavybėn turtą perskaičiavimo. Šiuo atveju pelno mokestis būtų
+apskaičiuojamas nuo turto vertės padidėjimo pajamų.
 2. Prašymas ir
-dokumentai, pagrindžiantys turto įsigijimo kainą, dėl pelno mokesčio
-perskaičiavimo pateikiami tam vietos mokesčio administratoriui, kurio veiklos
-teritorijoje įregistruotas mokestį išskaičiuojantis asmuo. Vietos mokesčio
-administratorius, patikrinęs šių dokumentų ir sandorių teisėtumą, apskaičiuoja
-turto vertės padidėjimo pajamas, uždirbtas pardavus ar kitaip perleidus
-nuosavybėn turtą, ir pelno mokestį. Mokesčio permoka grąžinama Mokesčių administravimo
-įstatymo nustatyta tvarka.
+dokumentai, pagrindžiantys turto įsigijimo kainą, dėl pelno mokesčio perskaičiavimo
+pateikiami tam vietos mokesčio administratoriui, kurio veiklos teritorijoje
+įregistruotas mokestį išskaičiuojantis asmuo. Vietos mokesčio administratorius,
+patikrinęs šių dokumentų ir sandorių teisėtumą, apskaičiuoja turto vertės
+padidėjimo pajamas, uždirbtas pardavus ar kitaip perleidus nuosavybėn turtą, ir
+pelno mokestį. Mokesčio permoka grąžinama Mokesčių administravimo įstatymo
+nustatyta tvarka.
 
 55
 straipsnis. Pelno mokesčio, sumokėto užsienio valstybėse, atskaitymai
@@ -3001,25 +2983,37 @@ labdaros ir paramos įstatyme nustatytą paramos paskirtį, taip pat nuo iš vie
 paramos teikėjo per mokestinį laikotarpį grynais pinigais gautos paramos
 dalies, viršijančios 250 MGL dydžio sumą, apskaičiuotos pelno mokesčio sumos,
 gali atskaityti pelno mokesčio arba jam tapataus mokesčio sumą, sumokėtą
-užsienio valstybėje nuo toje valstybėje per tuos mokestinius metus gautų
-pajamų, atsižvelgiant į dividendus, kurie neįtraukiami į vieneto pajamas, jeigu
-šis straipsnis nenustato ko kita.
+užsienio valstybėje nuo toje valstybėje per tuos mokestinius metus gautų pajamų,
+atsižvelgiant į dividendus, kurie neįtraukiami į vieneto pajamas, jeigu šis
+straipsnis nenustato ko kita.
 2. Jeigu nuo
 užsienio valstybėje gautų pajamų šio Įstatymo nustatyta tvarka apskaičiuota
 pelno mokesčio suma yra mažesnė negu pelno mokesčio arba jam tapataus mokesčio
 suma, sumokėta nuo tų pajamų užsienio valstybėje, tai atskaitoma tik šio
 Įstatymo nustatyta tvarka apskaičiuota pelno mokesčio suma.
+
+3 dalies
+redakcija iki 2009 m. sausio 1 d.:
 3. Jeigu
 mokesčio mokėtojas per mokestinius metus gauna pajamų keliose užsienio
 valstybėse, atskaitoma pelno mokesčio suma apskaičiuojama atskirai pagal
 kiekvieną valstybę, kurioje gautos pajamos, išskyrus atvejus, kai gaunamos
 pagal šį Įstatymą apmokestinamos palūkanos.
+3 dalies
+redakcija nuo 2009 m. sausio 1 d.:
+3. Jeigu mokesčio mokėtojas per mokestinius metus gauna pajamų keliose
+užsienio valstybėse, atskaitoma pelno mokesčio
+suma apskaičiuojama atskirai pagal kiekvieną valstybę, kurioje gautos pajamos.
+
 4. Tuo atveju,
 kai užsienio valstybėse gaunamos pagal šį Įstatymą apmokestinamos palūkanos,
 kurios sudaro ne daugiau kaip 25 procentus jas gaunančio vieneto pajamų,
 atskaitoma pelno mokesčio suma atskaitoma nuo bendros pelno mokesčio sumos,
 skaičiuojant nuo visų pajamų, bet ne daugiau kaip 1/5 bendros pelno mokesčio
 sumos.
+4 dalis netenka
+galios nuo 2009 m. sausio 1 d.
+
 5. Atskaitymai iš apskaičiuotos
 pelno mokesčio sumos šiame straipsnyje nustatyta tvarka leidžiami tik tuo
 atveju, kai yra išduoti užsienio valstybės mokesčio administratoriaus
@@ -3052,10 +3046,13 @@ Lietuvos vienetas pateikia centrinio mokesčių administratoriaus nustatyta
 tvarka.
 8. Šio straipsnio nuostatos
 netaikomos dividendams.
+8 dalis netenka
+galios nuo 2009 m. sausio 1 d.
 Straipsnio
 pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
+[Nr. X-1481](../../pakeitimai/2008/X-1481.md), 2008-04-08, Žin., 2008, Nr. 47-1748 (2008-04-24)
 
 56
 straipsnis. Atsakomybė už šio Įstatymo pažeidimus
@@ -3068,8 +3065,8 @@ SKYRIUS
 APSKAITOS
 REIKALAVIMAI
 
-57 straipsnis.
-Buhalterinės apskaitos tvarkymo reikalavimai
+57
+straipsnis. Buhalterinės apskaitos tvarkymo reikalavimai
 1. Mokesčio mokėtojų buhalterinė
 apskaita privalo būti tvarkoma taip, kad ji teiktų pakankamą informaciją pelno
 mokesčiui apskaičiuoti.
@@ -3107,23 +3104,23 @@ laikinajame įstatyme nustatytoms lengvatoms, įskaitant ilgalaikiam
 materialiajam turtui ir kompiuterių programoms taikomas investicijų lengvatas,
 tęstinumas netaikomas, jei šis straipsnis nenustato ko kita.
 2. Mokesčio mokėtojams, kuriems
-iki šio Įstatymo įsigaliojimo dienos buvo taikomos Lietuvos Respublikos juridinių
-asmenų pelno mokesčio įstatymo 8 straipsnyje ir Lietuvos Respublikos fizinių
-asmenų pajamų mokesčio laikinojo įstatymo 24 straipsnyje nustatytos su užsienio
-kapitalo investicijomis susijusios lengvatos, šios lengvatos taikomos minėtuose
-įstatymuose nustatytais terminais ir tvarka iki 2003 metais prasidėsiančio
-mokestinio laikotarpio pabaigos.
-3. Jeigu po šio Įstatymo įsigaliojimo dienos
-ilgalaikis materialusis turtas arba kompiuterių programos, kuriems buvo taikoma
+iki šio Įstatymo įsigaliojimo dienos buvo taikomos Lietuvos Respublikos
+juridinių asmenų pelno mokesčio įstatymo 8 straipsnyje ir Lietuvos Respublikos
+fizinių asmenų pajamų mokesčio laikinojo įstatymo 24 straipsnyje nustatytos su
+užsienio kapitalo investicijomis susijusios lengvatos, šios lengvatos taikomos
+minėtuose įstatymuose nustatytais terminais ir tvarka iki 2003 metais
+prasidėsiančio mokestinio laikotarpio pabaigos.
+3. Jeigu po šio Įstatymo įsigaliojimo dienos ilgalaikis
+materialusis turtas arba kompiuterių programos, kuriems buvo taikoma
 investicijos lengvata, nustatyta Lietuvos Respublikos juridinių asmenų pelno
 mokesčio įstatymo 21 straipsnyje, perduodami panaudos būdu, investuojami į kitą
 vienetą, vieneto pajamos didinamos šio turto įsigijimo kaina tuo mokestiniu
 laikotarpiu, kuriuo turtas, perduodamas panaudos būdu, investuojamas į kitą
 vienetą. Jeigu po šio Įstatymo įsigaliojimo dienos ilgalaikis materialusis
 turtas arba kompiuterių programos, kuriems buvo taikoma investicijos lengvata,
-nustatyta Lietuvos Respublikos fizinių asmenų pajamų mokesčio laikinojo įstatymo
-24 straipsnyje, perduodami panaudos būdu, investuojami į kitą vienetą arba
-pakeičiama jų naudojimo paskirtis, įskaitant atvejus, kai ūkinių bendrijų
+nustatyta Lietuvos Respublikos fizinių asmenų pajamų mokesčio laikinojo
+įstatymo 24 straipsnyje, perduodami panaudos būdu, investuojami į kitą vienetą
+arba pakeičiama jų naudojimo paskirtis, įskaitant atvejus, kai ūkinių bendrijų
 nariai ir individualių (personalinių) įmonių savininkai išsimoka ūkinių
 bendrijų ir individualių (personalinių) įmonių pajamų dalį, panaudotą toms
 investicijoms, ūkinės bendrijos ir individualios (personalinės) įmonės pajamos
@@ -3132,9 +3129,9 @@ investicijoms, tuo mokestiniu laikotarpiu, kuriuo turtas, perduodamas panaudos
 būdu, investuojamas į kitą vienetą arba pakeičiama jo naudojimo paskirtis.
 4. Ilgalaikio
 materialiojo turto arba kompiuterių programų, kuriems buvo taikoma investicijos
-lengvata, nustatyta Lietuvos Respublikos juridinių asmenų pelno mokesčio įstatymo
-21 straipsnio 1 dalies 2 punkte ir Lietuvos Respublikos fizinių asmenų pajamų
-mokesčio laikinojo įstatymo 24 straipsnyje, nusidėvėjimas arba amortizacija
+lengvata, nustatyta Lietuvos Respublikos juridinių asmenų pelno mokesčio
+įstatymo 21 straipsnio 1 dalies 2 punkte ir Lietuvos Respublikos fizinių asmenų
+pajamų mokesčio laikinojo įstatymo 24 straipsnyje, nusidėvėjimas arba amortizacija
 neskaičiuojami. Jeigu ši investicijos lengvata buvo taikoma ilgalaikio
 materialiojo turto arba kompiuterių programų vertės daliai, nusidėvėjimas arba
 amortizacija pradedami skaičiuoti nuo to momento, kai nusidėvėjimo arba
@@ -3165,8 +3162,8 @@ mokestiniu laikotarpiu.
 7. Iš draudimo įmonių (draudikų) gautos draudimo
 išmokos neapmokestinamos pagal draudimo sutartis, sudarytas iki 2002 m. sausio 1 d.
 8. 2002 metais prasidėjusiu mokestiniu laikotarpiu
-avansinis pelno mokestis, kurį mokesčio mokėtojas privalo sumokėti pagal
-pateiktą avansinio pelno mokesčio deklaraciją, apskaičiuojamas šia tvarka:
+avansinis pelno mokestis, kurį mokesčio mokėtojas privalo sumokėti pagal pateiktą
+avansinio pelno mokesčio deklaraciją, apskaičiuojamas šia tvarka:
 1) avansinis
 pelno mokestis už pirmuosius 4 mokestinio laikotarpio mėnesius apskaičiuojamas
 pagal faktiškai apskaičiuotą pelno (pajamų) mokesčio sumą už mokestinį
@@ -3174,15 +3171,15 @@ laikotarpį, buvusį prieš praėjusį mokestinį laikotarpį. Mokestinio laikot
 penktojo - dvyliktojo mėnesių pelno avansinis mokestis apskaičiuojamas pagal
 praėjusį mokestinį laikotarpį faktiškai apskaičiuotą pelno (pajamų) mokesčio
 sumą. Kiekvieno mėnesio pelno avansinis mokestis sudarys atitinkamai 1/12
-faktiškai per minėtus mokestinius laikotarpius apskaičiuoto pelno mokesčio sumos;
-
+faktiškai per minėtus mokestinius laikotarpius apskaičiuoto pelno mokesčio
+sumos;
 2) vienetas,
 kuris įrodo, kad mokestiniu laikotarpiu, prasidėjusiu 2002 metais, jo pajamos
 yra 25 procentais ir daugiau mažesnės už 2001 metais prasidėjusio mokestinio
 laikotarpio pajamas, turi teisę ne vėliau kaip prieš mėnesį iki eilinio
 avansinio pelno mokesčio mokėjimo termino, nustatyto šioje dalyje, kreiptis į
-vietos mokesčio administratorių, kad sumažintų likusį avansinį pelno mokestį
-arba nuo jo atleistų. Vietos mokesčio administratorius tokiam vienetui turi
+vietos mokesčio administratorių, kad sumažintų likusį avansinį pelno mokestį arba
+nuo jo atleistų. Vietos mokesčio administratorius tokiam vienetui turi
 sumažinti avansinio pelno mokesčio sumą proporcingai sumažėjusioms pajamoms
 arba atleisti nuo avansinio pelno mokesčio. Jeigu šio vieneto 2002 metais
 prasidėjusio mokestinio laikotarpio pajamos padidės iki 25 procentų ir daugiau,
@@ -3199,10 +3196,10 @@ pelno mokesčio deklaracija už pirmuosius keturis 2002 metais prasidėjusio
 mokestinio laikotarpio mėnesius pateikiama iki mokestinio laikotarpio pirmojo
 mėnesio paskutinės dienos. Avansinio pelno mokesčio deklaracija už 2002 metais
 prasidėjusio mokestinio laikotarpio penktąjį – dvyliktąjį mėnesius pateikiama
-iki mokestinio laikotarpio penktojo mėnesio paskutinės dienos. Jeigu vienetas pasirinko
-avansinį pelno mokestį mokėti pagal apskaičiuotą 2002 metais prasidėjusio
-mokestinio laikotarpio kiekvieno mėnesio pelno mokesčio sumą, avansinio pelno
-mokesčio deklaracija pateikiama ne vėliau kaip pasibaigus kiekvienam 2002
+iki mokestinio laikotarpio penktojo mėnesio paskutinės dienos. Jeigu vienetas
+pasirinko avansinį pelno mokestį mokėti pagal apskaičiuotą 2002 metais
+prasidėjusio mokestinio laikotarpio kiekvieno mėnesio pelno mokesčio sumą, avansinio
+pelno mokesčio deklaracija pateikiama ne vėliau kaip pasibaigus kiekvienam 2002
 metais prasidėjusio mokestinio laikotarpio mėnesiui iki kito mėnesio 15 dienos.
 Pelno avansinis mokestis turi būti sumokėtas ne vėliau kaip pasibaigus
 kiekvienam 2002 metais prasidėjusio mokestinio laikotarpio mėnesiui iki kito
@@ -3211,13 +3208,13 @@ mėnesio 15 dienos.
 pajamų deklaracija arba pelno mokesčio apyskaita kartu su Lietuvos Respublikos
 buhalterinės apskaitos įstatyme nustatyta finansine atskaitomybe pateikiama
 pasibaigus mokestiniams metams iki 2002 m. gegužės 1 d. arba iki 2002 metais prasidėjusio mokestinio laikotarpio penkto mėnesio pirmos dienos. Pelno
-(pajamų) mokestis už 2001 metais prasidėjusį mokestinį laikotarpį sumokamas
-pagal pelno mokesčio apyskaitą arba pagal pajamų deklaraciją. Jeigu pelno
-mokesčio apyskaitoje arba pajamų deklaracijoje apskaičiuota pelno mokesčio suma
-viršija už mokestinį laikotarpį pagal pelno (pajamų) mokesčio avansines
-apyskaitas sumokėtą pelno (pajamų) mokesčio sumą, mokesčio mokėtojas privalo
-kitą darbo dieną po pelno mokesčio apyskaitos arba pajamų deklaracijos
-pateikimo termino pabaigos šį skirtumą sumokėti į biudžetą.
+(pajamų) mokestis už 2001 metais prasidėjusį mokestinį laikotarpį sumokamas pagal
+pelno mokesčio apyskaitą arba pagal pajamų deklaraciją. Jeigu pelno mokesčio
+apyskaitoje arba pajamų deklaracijoje apskaičiuota pelno mokesčio suma viršija
+už mokestinį laikotarpį pagal pelno (pajamų) mokesčio avansines apyskaitas
+sumokėtą pelno (pajamų) mokesčio sumą, mokesčio mokėtojas privalo kitą darbo
+dieną po pelno mokesčio apyskaitos arba pajamų deklaracijos pateikimo termino
+pabaigos šį skirtumą sumokėti į biudžetą.
 11. Šio Įstatymo
 1 priedėlyje nustatyti nusidėvėjimo arba amortizacijos normatyvai taikomi po
 šio Įstatymo įsigaliojimo dienos įsigytam ilgalaikiam materialiajam ir
@@ -3235,18 +3232,18 @@ obligacijas, jei jos išleistos po šio Įstatymo įsigaliojimo dienos. Pagal š
 (institucijos arba organizacijos, kurių visi nariai arba steigėjai yra kelių
 valstybių vyriausybės, taip pat užsienio valstybių fondai ir valstybinės
 finansų institucijos, kurių daugiau kaip 50 procentų akcijų paketo turėtojai
-yra užsienio valstybių vyriausybės), kurių sąrašas patvirtintas Lietuvos Respublikos
-finansų ministro įsakymu, paskolas, įskaitant su tais skoliniais
-įsipareigojimais susijusias priemokas bei premijas, išskyrus Lietuvos
-Respublikos valstybei suteiktas paskolas pagal paskolų sutartis, sudarytas po
-šio Įstatymo įsigaliojimo dienos. Pagal šio Įstatymo 4 straipsnio nuostatas
-apmokestinamos palūkanos už užsienio valstybių bankų ir tarptautinių finansų
-institucijų (institucijos arba organizacijos, kurių visi nariai arba steigėjai
-yra kelių valstybių vyriausybės, taip pat užsienio valstybių fondai ir
-valstybinės finansų institucijos, kurių daugiau kaip 50 procentų akcijų paketo
-turėtojai yra užsienio valstybių vyriausybės), kurių sąrašas patvirtintas
-Lietuvos Respublikos finansų ministro įsakymu, Lietuvos Respublikos valstybei
-suteiktas paskolas pagal sutartis, sudarytas po 2003 m. sausio 1 d.
+yra užsienio valstybių vyriausybės), kurių sąrašas patvirtintas Lietuvos
+Respublikos finansų ministro įsakymu, paskolas, įskaitant su tais
+skoliniais įsipareigojimais susijusias priemokas bei premijas, išskyrus
+Lietuvos Respublikos valstybei suteiktas paskolas pagal paskolų sutartis,
+sudarytas po šio Įstatymo įsigaliojimo dienos. Pagal šio Įstatymo 4 straipsnio
+nuostatas apmokestinamos palūkanos už užsienio valstybių bankų ir tarptautinių
+finansų institucijų (institucijos arba organizacijos, kurių visi nariai arba
+steigėjai yra kelių valstybių vyriausybės, taip pat užsienio valstybių fondai
+ir valstybinės finansų institucijos, kurių daugiau kaip 50 procentų akcijų
+paketo turėtojai yra užsienio valstybių vyriausybės), kurių sąrašas
+patvirtintas Lietuvos Respublikos finansų ministro įsakymu, Lietuvos
+Respublikos valstybei suteiktas paskolas pagal sutartis, sudarytas po 2003 m. sausio 1 d.
 14. Pagal šio Įstatymo 4
 straipsnio nuostatas apmokestinamos palūkanos už Lietuvos Respublikos
 Vyriausybės ir savivaldybių bei tarptautinių finansų organizacijų, kurių narė
@@ -3257,8 +3254,8 @@ jeigu sutartys dėl vertybinių popierių platinimo sudarytos po 2003 m. sausio 
 1) palūkanos už Lietuvos
 Respublikos Vyriausybės ir savivaldybių bei tarptautinių finansų organizacijų,
 kurių narė yra Lietuvos Respublika ir kurių steigimo sutartys yra ratifikuotos
-pagal Lietuvos Respublikos tarptautinių sutarčių įstatymą, taip pat Šiaurės investicijų
-banko vertybinius popierius;
+pagal Lietuvos Respublikos tarptautinių sutarčių įstatymą, taip pat Šiaurės
+investicijų banko vertybinius popierius;
 2) pajamos iš Lietuvos
 Respublikos Vyriausybės ir savivaldybių bei tarptautinių finansinių
 organizacijų, kurių narė yra Lietuvos Respublika ir kurių steigimo sutartys yra
@@ -3273,8 +3270,8 @@ narių pagamintus žemės ūkio produktus ir (arba) parduodančių savo nariams
 degalus, trąšas, sėklas, pašarus, priemones nuo kenkėjų ir piktžolių bei
 materialųjį turtą, skirtą naudoti tik savo narių žemės ūkio veikloje, laisvųjų
 ekonominių zonų įmonių, juridinių asmenų (išskyrus nurodytus šio  Įstatymo 5
-straipsnio 5 dalyje), kuriuose dirba riboto darbingumo asmenys, kredito unijų ir
-Centrinės kredito unijos apmokestinamasis pelnas apmokestinamas šioje dalyje
+straipsnio 5 dalyje), kuriuose dirba riboto darbingumo asmenys, kredito unijų
+ir Centrinės kredito unijos apmokestinamasis pelnas apmokestinamas šioje dalyje
 nustatyta tvarka:
 1) jeigu žemės
 ūkio veiklą vykdančių vienetų pajamų iš žemės ūkio veiklos dalis sudaro 50 ir
@@ -3289,9 +3286,9 @@ dalyje nustatyta lengvata gali būti taikoma tik tuo atveju, kai ne mažiau kaip
 75 procentus atitinkamo mokestinio laikotarpio zonos įmonės pajamų sudaro
 pajamos iš zonoje vykdomos prekių gamybos, apdirbimo, perdirbimo,
 sandėliavimo veiklos, didmeninės prekybos zonoje sandėliuojamomis prekėmis ir
-(arba) teikiamų paslaugų, susijusių su minėtomis zonoje vykdomos veiklos rūšimis
-(zonoje pagamintų, apdirbtų, perdirbtų ar sandėliuojamų, taip pat zonoje
-vykdomai gamybai, apdirbimui ar perdirbimui reikalingų prekių transportavimo,
+(arba) teikiamų paslaugų, susijusių su minėtomis zonoje vykdomos veiklos
+rūšimis (zonoje pagamintų, apdirbtų, perdirbtų ar sandėliuojamų, taip pat
+zonoje vykdomai gamybai, apdirbimui ar perdirbimui reikalingų prekių transportavimo,
 aptarnavimo, statybos zonos teritorijoje ir kitų su minėtomis veiklomis
 susijusių paslaugų). Šioje dalyje nustatyta lengvata gali būti pritaikyta tik
 tuo atveju, kai laisvosios ekonominės zonos įmonė turi auditoriaus išvadą,
@@ -3299,9 +3296,9 @@ patvirtinančią reikalaujamą kapitalo investicijos dydį. Jeigu nesibaigus ši
 dalyje nustatytam lengvatos taikymo terminui kapitalo investicijų suma sumažėja
 ir nebesiekia 1 milijono eurų, lengvatos taikymas sustabdomas tą mokestinį
 laikotarpį, kurį kapitalo investicijos suma taip sumažėjo, ir gali būti
-atnaujintas tą mokestinį laikotarpį, kurį kapitalo investicija vėl pasiekia 1 milijoną
-eurų. Šioje dalyje nustatyta lengvata jokiais atvejais negali būti taikoma
-kredito įstaigoms ir draudimo įmonėms;
+atnaujintas tą mokestinį laikotarpį, kurį kapitalo investicija vėl pasiekia 1
+milijoną eurų. Šioje dalyje nustatyta lengvata jokiais atvejais negali būti
+taikoma kredito įstaigoms ir draudimo įmonėms;
 3) juridiniai asmenys (išskyrus
 nurodytus šio Įstatymo 5 straipsnio 5 dalyje), kurių pajamos už pačių pagamintą
 produkciją sudaro daugiau kaip 50 procentų visų gautų pajamų
@@ -3343,20 +3340,20 @@ tvarka dienos, o pradedant ketvirtuoju mokestiniu laikotarpiu, mokėtina pelno
 mokesčio suma mažinama 70 procentų;
 6) jeigu
 kooperatinės bendrovės (kooperatyvai) neatitinka šios dalies 1 punkte nustatytų
-kriterijų, tačiau jų pajamų iš šios dalies 1 punkte nustatytos veiklos ir (arba)
-pajamų už parduotus įsigytus iš savo narių (vienetų, kuriems gali būti taikomos
-šios dalies 1 punkto nuostatos, ar gyventojų, kuriems gali būti taikomos
-Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo 17 straipsnio 1 dalies
-24 ir 25 punktų nuostatos dėl pajamų iš žemės ūkio produktų pardavimo) šių
-narių pagamintus žemės ūkio produktus ir (arba) savo nariams (vienetams,
+kriterijų, tačiau jų pajamų iš šios dalies 1 punkte nustatytos veiklos ir
+(arba) pajamų už parduotus įsigytus iš savo narių (vienetų, kuriems gali būti
+taikomos šios dalies 1 punkto nuostatos, ar gyventojų, kuriems gali būti
+taikomos Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo 17 straipsnio
+1 dalies 24 ir 25 punktų nuostatos dėl pajamų iš žemės ūkio produktų pardavimo)
+šių narių pagamintus žemės ūkio produktus ir (arba) savo nariams (vienetams,
 kuriems gali būti taikomos šios dalies 1 punkto nuostatos, ar gyventojams,
 kuriems gali būti taikomos Lietuvos Respublikos gyventojų pajamų mokesčio
 įstatymo 17 straipsnio 1 dalies 24 ir 25 punktų nuostatos dėl pajamų iš žemės
 ūkio produktų pardavimo) parduotus degalus, trąšas, sėklas, pašarus, priemones
 nuo kenkėjų ir piktžolių bei materialųjį turtą, skirtą naudoti tik savo narių
 žemės ūkio veikloje, dalis sudaro 85 ir daugiau procentų pajamų, šių
-kooperatinių bendrovių (kooperatyvų) apmokestinamasis pelnas apmokestinamas
-taikant 0 procentų pelno mokesčio tarifą.
+kooperatinių bendrovių (kooperatyvų) apmokestinamasis pelnas apmokestinamas taikant
+0 procentų pelno mokesčio tarifą.
 17. Vieneto turto arba turtinio
 komplekso perdavimas pagal nuomos sandorį šio Įstatymo 38 straipsnio numatytais
 atvejais apskaičiuojant pelno mokestį apmokestinamas kaip pardavimas, jei
@@ -3382,28 +3379,19 @@ pakeitimai:
 [Nr. IX-1008](../../pakeitimai/2002/IX-1008.md), 2002-07-02, Žin., 2002, Nr. 73-3086 (2002-07-19)
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
 [Nr. IX-1663](../../pakeitimai/2003/IX-1663.md), 2003-07-01, Žin., 2003, Nr. 73-3343 (2003-07-23)
-[Nr. IX-1775](../../pakeitimai/2003/IX-1775.md), 2003-10-14, Žin., 2003, Nr. 104-4645 (2003-11-05)
+[Nr. IX-1775](../../pakeitimai/2003/IX-1775.md), 2003-10-14,
+Žin., 2003, Nr. 104-4645 (2003-11-05)
 [Nr. IX-2091](../../pakeitimai/2004/IX-2091.md), 2004-03-30, Žin., 2004, Nr. 54-1834 (2004-04-15)
 [Nr. IX-2252](../../pakeitimai/2004/IX-2252--pelno-mokescio-istatymas-ix-675.md), 2004-06-01, Žin., 2004, Nr. 96-3520 (2004-06-19)
 [Nr. X-1110](../../pakeitimai/2007/X-1110.md), 2007-05-03, Žin., 2007, Nr. 55-2126 (2007-05-19)
 
 59
 straipsnis. Įstatymo įsigaliojimas ir taikymas
-1
-ir 2 dalių redakcija iki 2008 m. sausio 1 d.:
-1. Įstatymas, išskyrus 2 straipsnio 18 dalies 5
-punktą, 40 straipsnį, 42 straipsnio 4 dalies 3 punktą, 53 straipsnio 3 dalį,
-įsigalioja nuo 2002 m. sausio 1 d.
-2. Įstatymo 2 straipsnio 18 dalies 5 punkto ir 53
-straipsnio 3 dalies nuostatos įsigalioja nuo 2003 m. sausio 1 d.
-1
-ir 2 dalių redakcija nuo 2008 m. sausio 1 d.:
 1. Įstatymas,
 išskyrus 2 straipsnio 18 dalies 5 punktą, 40 straipsnį, 42 straipsnio 4 dalies
 3 punktą, įsigalioja nuo 2002 m. sausio 1 d.
 2. Įstatymo 2
 straipsnio 18 dalies 5 punkto nuostatos įsigalioja nuo 2003 m. sausio 1 d.
-
 3. Įstatymo 42
 straipsnio 4 dalies 3 punkto nuostatos įsigalioja nuo 2004 m. sausio 1 d.
 4. Įstatymo 40 straipsnio nuostatos taikomos nuo 2004
@@ -3431,8 +3419,8 @@ avansinis pelno mokestis ir išskaičiuotas prie šaltinio pelno mokestis.
 Straipsnio
 pakeitimai:
 [Nr. IX-1008](../../pakeitimai/2002/IX-1008.md), 2002-07-02, Žin., 2002, Nr. 73-3086 (2002-07-19)
-[Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25), atitaisymas skelbtas:
-Žin., 2003, Nr. 81(1)
+[Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25), atitaisymas skelbtas: Žin.,
+2003, Nr. 81(1)
 [Nr. IX-1972](../../pakeitimai/2004/IX-1972.md), 2004-01-22, Žin., 2004, Nr. 25-748 (2004-02-14)
 [Nr. X-1250](../../pakeitimai/2007/X-1250.md), 2007-07-03, Žin., 2007, Nr. 80-3221 (2007-07-19)
 
@@ -3598,18 +3586,9 @@ tiesinis
 
 *Kitas aukščiau neišvardytas
   materialusis turtas
-*Pastaba. Nuostatos taikomos apskaičiuojant iki 2007 metų prasidėjusio
-  mokestinio laikotarpio apmokestinamąjį pelną.
-
-tiesinis
-
-4
-
-*Kitas aukščiau neišvardytas
-  materialusis turtas
-*Pastaba. Nuostatos taikomos apskaičiuojant nuo 2007 metais prasidėjusio
-  mokestinio laikotarpio ir vėlesnių apmokestinių laikotarpių apmokestinamąjį
-  pelną.
+*Pastaba. Nuostatos taikomos apskaičiuojant nuo 2007 metais
+  prasidėjusio mokestinio laikotarpio ir vėlesnių apmokestinių laikotarpių
+  apmokestinamąjį pelną.
 
 tiesinis arba produkcijos
 
@@ -3656,7 +3635,8 @@ Lietuvos
 Respublikos
 2001m. gruodžio
 20 d.
-įstatymo Nr. IX-675
+įstatymo Nr.
+IX-675
 2 priedėlis
 2
 priedėlis neteko galios nuo 2004 m. rugsėjo 2 d.:
@@ -3785,14 +3765,12 @@ apmokestinamąjį pelną.
 5.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. IX-1663](../../pakeitimai/2003/IX-1663.md), 2003-07-01,
-Žin., 2003, Nr. 73-3343 (2003-07-23)
+[Nr. IX-1663](../../pakeitimai/2003/IX-1663.md), 2003-07-01, Žin., 2003, Nr. 73-3343 (2003-07-23)
 PELNO MOKESČIO ĮSTATYMO 28 IR 58
 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 Šis Įstatymas įsigalioja nuo 2004 m. sausio 1 d.
 Pakeitimai:
-[Nr. IX-1775](../../pakeitimai/2003/IX-1775.md), 2003-10-14,
-Žin., 2003, Nr. 104-4645 (2003-11-05)
+[Nr. IX-1775](../../pakeitimai/2003/IX-1775.md), 2003-10-14, Žin., 2003, Nr. 104-4645 (2003-11-05)
 PELNO MOKESČIO ĮSTATYMO
 2, 58 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO BEI PELNO MOKESČIO ĮSTATYMO 28 IR 58
 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PRIPAŽINIMO NETEKUSIU
@@ -3846,7 +3824,8 @@ STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 įsigalioja nuo 2004 m. gegužės 1 d.
 
 10.
-Lietuvos Respublikos Seimas, Įstatymas
+Lietuvos Respublikos Seimas,
+Įstatymas
 [Nr. IX-2102](../../pakeitimai/2004/IX-2102.md), 2004-04-08, Žin., 2004, Nr. 60-2117 (2004-04-24)
 PELNO MOKESČIO ĮSTATYMO 1, 3, 4
 STRAIPSNIŲ PAPILDYMO IR ĮSTATYMO PAPILDYMO 39(1) STRAIPSNIU BEI 3 PRIEDĖLIU
@@ -3877,8 +3856,8 @@ PELNO MOKESČIO ĮSTATYMO 5, 12,
 26, 35, 36, 37, 53 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 37(1)
 BEI 37(2) STRAIPSNIAIS IR ĮSTATYMO 3 PRIEDĖLIO PAPILDYMO ĮSTATYMAS
 *1. Šio
-Įstatymo 2 straipsnis įsigalioja praėjus ketveriems kalendoriniams metams nuo 2003 m. birželio 3 d. Tarybos direktyvos 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų,
-apmokestinimo taikymo pradžios.
+Įstatymo 2 straipsnis įsigalioja praėjus ketveriems kalendoriniams metams nuo 2003 m. birželio 3 d. Tarybos direktyvos 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų, apmokestinimo
+taikymo pradžios.
 2. Šio Įstatymo 5 ir 6
 straipsniai įsigalioja nuo 2005 m. sausio 1 d.
 *3. Šio
@@ -3897,12 +3876,12 @@ Respublikos Seimas, Įstatymas
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20,
 Žin., 2005, Nr. 153-5635 (2005-12-31)
 PELNO MOKESČIO ĮSTATYMO
-2, 4, 5, 7, 12, 16, 18, 21, 27, 28, 30, 31, 32, 41, 42, 43, 47, 51, 55
-STRAIPSNIŲ, 1, 3 PRIEDĖLIŲ PAKEITIMO BEI PAPILDYMO, ĮSTATYMO PAPILDYMO 37(3)
-STRAIPSNIU IR 44 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS BEI PELNO MOKESČIO
-ĮSTATYMO 5, 12, 26, 35, 36, 37, 53 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO
-PAPILDYMO 37(1) BEI 37(2) STRAIPSNIAIS IR ĮSTATYMO 3 PRIEDĖLIO PAPILDYMO
-ĮSTATYMO 12 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+2, 4, 5, 7, 12, 16, 18, 21, 27, 28, 30, 31, 32, 41, 42, 43, 47, 51, 55 STRAIPSNIŲ,
+1, 3 PRIEDĖLIŲ PAKEITIMO BEI PAPILDYMO, ĮSTATYMO PAPILDYMO 37(3) STRAIPSNIU IR
+44 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS BEI PELNO MOKESČIO ĮSTATYMO 5, 12,
+26, 35, 36, 37, 53 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 37(1)
+BEI 37(2) STRAIPSNIAIS IR ĮSTATYMO 3 PRIEDĖLIO PAPILDYMO ĮSTATYMO 12 STRAIPSNIO
+PAKEITIMO ĮSTATYMAS
 
 13.
 Lietuvos
@@ -3941,8 +3920,7 @@ Lietuvos Respublikos Seimas,
 PELNO MOKESČIO ĮSTATYMO 31
 STRAIPSNIO PAPILDYMO ĮSTATYMAS
 Šis įstatymas taikomas
-apskaičiuojant 2006 metų ir 2007 metų mokestinių laikotarpių apmokestinamąjį
-pelną.
+apskaičiuojant 2006 metų ir 2007 metų mokestinių laikotarpių apmokestinamąjį pelną.
 
 17.
 Lietuvos
@@ -3973,8 +3951,8 @@ Lietuvos Respublikos Seimas,
 PELNO MOKESČIO ĮSTATYMO 13 IR 26
 STRAIPSNIŲ PAPILDYMO ĮSTATYMAS
 Šio įstatymo
-nuostatos taikomos apskaičiuojant 2005 metais prasidėjusio ir vėlesnių mokestinių
-laikotarpių apmokestinamąjį pelną.
+nuostatos taikomos apskaičiuojant 2005 metais prasidėjusio ir vėlesnių
+mokestinių laikotarpių apmokestinamąjį pelną.
 
 20.
 Lietuvos
@@ -3998,8 +3976,8 @@ Iki 2006 metais prasidedančio
 mokestinio laikotarpio pradžios sukauptos ir pagal Lietuvos Respublikos pelno
 mokesčio įstatymo nuostatas neatskaitytos formavimo savikainos sąnaudos iš
 pajamų atskaitomos kaip ribojamų dydžių leidžiami atskaitymai per likusius iki
-2006 metais prasidedančio mokestinio laikotarpio pradžios nustatytus amortizacijos
-laikotarpius.
+2006 metais prasidedančio mokestinio laikotarpio pradžios nustatytus
+amortizacijos laikotarpius.
 
 21.
 Lietuvos
@@ -4062,7 +4040,8 @@ administravimo įstatymo nustatyta tvarka.
 25.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1250](../../pakeitimai/2007/X-1250.md), 2007-07-03, Žin., 2007, Nr. 80-3221 (2007-07-19)
+[Nr. X-1250](../../pakeitimai/2007/X-1250.md), 2007-07-03,
+Žin., 2007, Nr. 80-3221 (2007-07-19)
 PELNO
 MOKESČIO ĮSTATYMO 53 IR 59 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis
@@ -4077,10 +4056,19 @@ MOKESČIO ĮSTATYMO 12 STRAIPSNIO PAKEITIMO
 Šis
 įstatymas įsigalioja nuo 2008 m. gegužės 1 d.
 
+27.
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. X-1481](../../pakeitimai/2008/X-1481.md), 2008-04-08, Žin., 2008, Nr. 47-1748 (2008-04-24)
+PELNO MOKESČIO ĮSTATYMO 3, 33,
+34, 35, 55 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2009 m. sausio 1 d.
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2007-11-16)
+Aušrinė Trapinskienė (2008-04-28)
 
 autrap@lrs.lt
