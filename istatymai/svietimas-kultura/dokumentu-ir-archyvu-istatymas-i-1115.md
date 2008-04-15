@@ -207,7 +207,9 @@ DOKUMENTŲ VALDYMAS IR PERDAVIMAS
 
 2) dokumentacijos planus, apskaitos dokumentus, kompiuterizuotas dokumentų valdymo sistemas.
 
-4. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės, neperduodančios dokumentų į valstybės archyvus, šio straipsnio 3 dalies 1 ir 2 punktuose nurodytus dokumentus derina su jų steigėjo funkcijas atliekančia institucija ar įstaiga.
+4. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės, neperduodančios dokumentų į valstybės archyvus, šio straipsnio 3 dalies 1 ir 2 punktuose nurodytus dokumentus derina su jų steigėjo funkcijas atliekančia ar jos įgaliota institucija ar įstaiga.
+Straipsnio dalies pakeitimai:
+[Nr. X-1497](../../pakeitimai/2008/X-1497.md), 2008-04-15, Žin., 2008, Nr. 50-1846 (2008-04-30), i. k. 1081010ISTA00X-1497
 
 5. Valstybės įgalioti asmenys veiklos dokumentų valdymą organizuoja šio ir įgaliojimus suteikiančių įstatymų nustatyta tvarka tiek, kiek jie neprieštarauja šiam Įstatymui.
 
@@ -253,15 +255,18 @@ DOKUMENTŲ VALDYMAS IR PERDAVIMAS
 
 14 straipsnis. Dokumentų naikinimas
 
-1. Dokumentus galima naikinti atlikus jų vertės ekspertizę, kai pasibaigia teisės norminių aktų nustatyti dokumentų saugojimo terminai. Sprendimą dėl valstybės ar savivaldybės institucijos, įstaigos ar įmonės, nevalstybinės organizacijos, privataus juridinio asmens veiklos dokumentų naikinimo ar jų saugojimo terminų pratęsimo priima vadovas pagal Lietuvos Respublikos Vyriausybės nustatytus dokumentų rengimo, tvarkymo ir apskaitos bendruosius reikalavimus.
+1. Dokumentus galima naikinti atlikus jų vertės ekspertizę, kai pasibaigia teisės norminių aktų nustatyti dokumentų saugojimo terminai. Sprendimą dėl valstybės ar savivaldybės institucijos, įstaigos ar įmonės, nevalstybinės organizacijos, privataus juridinio asmens veiklos dokumentų naikinimo ar jų saugojimo terminų pratęsimo priima vadovas pagal Lietuvos archyvų departamento nustatytus dokumentų rengimo, tvarkymo ir apskaitos bendruosius reikalavimus.
 Straipsnio dalies pakeitimai:
 [Nr. X-992](../../pakeitimai/2006/X-992.md), 2006-12-19, Žin., 2007, Nr. 4-154 (2007-01-11), i. k. 1061010ISTA000X-992
+[Nr. X-1497](../../pakeitimai/2008/X-1497.md), 2008-04-15, Žin., 2008, Nr. 50-1846 (2008-04-30), i. k. 1081010ISTA00X-1497
 
 2. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės sprendimus dėl dokumentų naikinimo turi suderinti su:
 
 1) valstybės archyvu, kuriam perduoda nuolatinio saugojimo dokumentus;
 
-2) steigėjo funkcijas atliekančia institucija ar įstaiga, kai dokumentai valstybės archyvams neperduodami.
+2) steigėjo funkcijas atliekančia ar jos įgaliota institucija ar įstaiga, kai dokumentai valstybės archyvams neperduodami.
+Straipsnio punkto pakeitimai:
+[Nr. X-1497](../../pakeitimai/2008/X-1497.md), 2008-04-15, Žin., 2008, Nr. 50-1846 (2008-04-30), i. k. 1081010ISTA00X-1497
 
 3. Naikinti atrinkti valstybės ir savivaldybių institucijų, įstaigų ir įmonių dokumentai turi būti sunaikinti.
 
@@ -425,3 +430,8 @@ Lietuvos Respublikos archyvų įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-992](../../pakeitimai/2006/X-992.md), 2006-12-19, Žin., 2007, Nr. 4-154 (2007-01-11), i. k. 1061010ISTA000X-992
 Lietuvos Respublikos dokumentų ir archyvų įstatymo 1, 2, 3, 14, 20 straipsnių papildymo ir pakeitimo bei Įstatymo papildymo priedu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1497](../../pakeitimai/2008/X-1497.md), 2008-04-15, Žin., 2008, Nr. 50-1846 (2008-04-30), i. k. 1081010ISTA00X-1497
+Lietuvos Respublikos dokumentų ir archyvų įstatymo 10 ir 14 straipsnių pakeitimo įstatymas
