@@ -129,7 +129,12 @@ Straipsnio punkto pakeitimai:
 
 19) Lietuvos banko, Lietuvos darbo biržos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos, Lietuvos darbo rinkos mokymo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos nekilnojamasis turtas;
 
-20) juridinių asmenų, veikiančių pagal Lietuvos Respublikos meno kūrėjų ir meno kūrėjų organizacijų statuso įstatymą, nekilnojamas turtas.
+20) juridinių asmenų, veikiančių pagal Lietuvos Respublikos meno kūrėjų ir meno kūrėjų organizacijų statuso įstatymą, nekilnojamas turtas;
+
+21) nekilnojamasis turtas (arba jo dalis), naudojamas teikiant tik sveikatos priežiūros paslaugas.
+TAR pastaba. 21 punktas taikomas apskaičiuojant nekilnojamojo turto mokestį nuo 2009 m. sausio 1 d.
+Papildyta straipsnio punktu:
+[Nr. X-1479](../../pakeitimai/2008/X-1479.md), 2008-04-03, Žin., 2008, Nr. 45-1681 (2008-04-19), i. k. 1081010ISTA00X-1479
 
 3. Mokesčiu taip pat neapmokestinami tinkamais naudoti nepripažinti statiniai, jeigu jie nėra faktiškai naudojami.
 
@@ -304,3 +309,8 @@ Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 6, 8, 15 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-878](../../pakeitimai/2006/X-878.md), 2006-10-24, Žin., 2006, Nr. 119-4549 (2006-11-07), i. k. 1061010ISTA000X-878
 Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1479](../../pakeitimai/2008/X-1479.md), 2008-04-03, Žin., 2008, Nr. 45-1681 (2008-04-19), i. k. 1081010ISTA00X-1479
+Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio papildymo įstatymas
