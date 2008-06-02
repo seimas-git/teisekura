@@ -75,7 +75,9 @@ DARBO TARYBOS SUDARYMAS
 
 6 straipsnis. Darbo tarybos rinkimų iniciatyva
 
-1. Darbo tarybos rinkimus skelbia darbdavys, gavęs rašytinį ne mažiau kaip vieno penktadalio įmonės darbuotojų pasirašytą pasiūlymą dėl darbo tarybos sudarymo. Darbdavys darbo tarybos rinkimų komisiją privalo sudaryti ne vėliau kaip per septynias dienas nuo šio pasiūlymo gavimo dienos.
+1. Darbo tarybos rinkimus skelbia darbdavys, gavęs rašytinį nemažiau kaip vieno dešimtadalio įmonės darbuotojų pasirašytą siūlymą dėl darbo tarybos sudarymo. Darbdavys darbo tarybos rinkimų komisiją privalo sudaryti ne vėliau kaip per septynias dienas nuo šio siūlymo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. X-1536](../../pakeitimai/2008/X-1536.md), 2008-05-13, Žin., 2008, Nr. 63-2377 (2008-06-03), i. k. 1081010ISTA00X-1536
 
 2. Naujos darbo tarybos rinkimo procedūra pradedama likus ne mažiau kaip trims mėnesiams iki darbo tarybos kadencijos pabaigos, taip pat atsiradus šio įstatymo 25 straipsnio 4 ir 6 punktuose nustatytiems darbo tarybos veiklos pasibaigimo pagrindams.
 
@@ -434,3 +436,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-411](../../pakeitimai/2005/X-411.md), 2005-11-17, Žin., 2005, Nr. 142-5111 (2005-12-03), i. k. 1051010ISTA000X-411
 Lietuvos Respublikos darbo tarybų įstatymo 19 ir 23 straipsnių papildymo ir pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1536](../../pakeitimai/2008/X-1536.md), 2008-05-13, Žin., 2008, Nr. 63-2377 (2008-06-03), i. k. 1081010ISTA00X-1536
+Lietuvos Respublikos darbo tarybų įstatymo 6 straipsnio pakeitimo įstatymas
