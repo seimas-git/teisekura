@@ -80,6 +80,13 @@ Ginklų fondo uždaviniai – aprūpinti valstybės institucijas ir juridinius a
 
 4) kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas teises.
 
+51 straipsnis. Pareiga teikti informaciją
+
+Ginklų fondo motyvuotu prašymu valstybės ar savivaldybių institucijos, registrai ar kiti juridiniai asmenys privalo Ginklų fondui neatlygintinai teikti duomenis, būtinus jo uždaviniams ir funkcijoms įgyvendinti.
+
+Papildyta straipsniu:
+[Nr. X-1550](../../pakeitimai/2008/X-1550.md), 2008-05-20, Žin., 2008, Nr. 63-2386 (2008-06-03), i. k. 1081010ISTA00X-1550
+
 TREČIASIS SKIRSNIS
 GINKLŲ FONDO STRUKTŪRA IR PERSONALAS
 
@@ -132,3 +139,8 @@ Lietuvos Respublikos ginklų fondo įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-184](../../pakeitimai/2005/X-184.md), 2005-05-12, Žin., 2005, Nr. 67-2396 (2005-05-28), i. k. 1051010ISTA000X-184
 Lietuvos Respublikos ginklų fondo įstatymo pavadinimo, 1 ir 2 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1550](../../pakeitimai/2008/X-1550.md), 2008-05-20, Žin., 2008, Nr. 63-2386 (2008-06-03), i. k. 1081010ISTA00X-1550
+Lietuvos Respublikos ginklų fondo prie Lietuvos Respublikos Vyriausybės įstatymo papildymo 5(1) straipsniu įstatymas
