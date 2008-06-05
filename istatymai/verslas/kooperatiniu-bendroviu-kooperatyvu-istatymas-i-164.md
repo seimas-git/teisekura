@@ -23,7 +23,9 @@ Lietuvos valstybė palaiko kooperatinį judėjimą, pripažįsta kooperatinių b
 
 2. Kooperatinė bendrovė – įstatymų nustatyta tvarka fizinių ir (arba) juridinių asmenų įsteigta įmonė, skirta narių ekonominiams, socialiniams bei kultūriniams poreikiams tenkinti. Jos nariai įneša lėšas kapitalui sudaryti, tarpusavyje pasiskirsto riziką bei naudą pagal narių prekių ir paslaugų apyvartą su šia bendrove ir aktyviai dalyvauja kooperatinės bendrovės valdyme.
 
-3. Pajaus vardinis dokumentas – dokumentas, patvirtinantis asmens dalyvavimą sudarant kooperatinės bendrovės kapitalą ir šio Įstatymo nustatytus kooperatinės bendrovės įsipareigojimus kooperatinės bendrovės nariui. Kooperatinės bendrovės pajams Vertybinių popierių rinkos įstatymas netaikomas.
+3. Pajaus vardinis dokumentas – dokumentas, patvirtinantis asmens dalyvavimą sudarant kooperatinės bendrovės kapitalą ir šio Įstatymo nustatytus kooperatinės bendrovės įsipareigojimus kooperatinės bendrovės nariui. Kooperatinės bendrovės pajams Vertybinių popierių įstatymas netaikomas.
+Straipsnio dalies pakeitimai:
+[Nr. X-1586](../../pakeitimai/2008/X-1586.md), 2008-06-05, Žin., 2008, Nr. 71-2712 (2008-06-21), i. k. 1081010ISTA00X-1586
 
 4. Pajinis įnašas – asmens piniginis arba nepiniginis turtinis įnašas į kooperatinę bendrovę.
 
@@ -623,3 +625,8 @@ Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo papildymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1154](../../pakeitimai/2007/X-1154.md), 2007-05-24, Žin., 2007, Nr. 64-2458 (2007-06-09), i. k. 1071010ISTA00X-1154
 Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 3-1, 10, 11 ir 13 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1586](../../pakeitimai/2008/X-1586.md), 2008-06-05, Žin., 2008, Nr. 71-2712 (2008-06-21), i. k. 1081010ISTA00X-1586
+Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 2 straipsnio pakeitimo įstatymas
