@@ -113,4 +113,4 @@ Valstybė Vyriausybės nustatyta tvarka remia taikinamojo tarpininkavimo vystym�
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                          VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
