@@ -31,9 +31,10 @@ Straipsnio punkto pakeitimai:
 
 4) lėšos, gautos Lietuvos Respublikos teisės aktų nustatyta tvarka realizavus konfiskuotus aplinkos apsaugos nusikaltimų ir pažeidimų padarymo įrankius bei priemones ir neteisėtai įgytus gamtos išteklius;
 
-5) juridinių ir fizinių asmenų, kurie verčiasi versline žūkle valstybinės reikšmės vandens telkiniuose, kitų valstybių ekonominėse zonose (pagal valstybių pasikeitimus kvotomis) bei tarptautiniuose vandenyse, lėšos, skirtos žuvų ištekliams atkurti ir saugoti;
+5) asmenų, kurie užsiima žvejyba vidaus vandenyse, lėšos, skirtos žuvų ištekliams atkurti ir išsaugoti;
 Straipsnio punkto pakeitimai:
 [Nr. X-268](../../pakeitimai/2005/X-268.md), 2005-06-23, Žin., 2005, Nr. 84-3107 (2005-07-12), i. k. 1051010ISTA000X-268
+[Nr. X-1728](../../pakeitimai/2008/X-1728.md), 2008-09-22, Žin., 2008, Nr. 117-4444 (2008-10-11), i. k. 1081010ISTA00X-1728
 
 6) užsienio valstybių, organizacijų bei piliečių, tarptautinių organizacijų lėšos, skirtos žuvų ištekliams atkurti ir saugoti;
 
@@ -119,3 +120,8 @@ Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 3 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-268](../../pakeitimai/2005/X-268.md), 2005-06-23, Žin., 2005, Nr. 84-3107 (2005-07-12), i. k. 1051010ISTA000X-268
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 3 ir 4 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1728](../../pakeitimai/2008/X-1728.md), 2008-09-22, Žin., 2008, Nr. 117-4444 (2008-10-11), i. k. 1081010ISTA00X-1728
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 3 straipsnio pakeitimo įstatymas
