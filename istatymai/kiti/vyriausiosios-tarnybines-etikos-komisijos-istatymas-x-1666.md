@@ -1,4 +1,4 @@
-LIETUVOS RESPUBLIKOS VYRIAUSIOSIOS TARNYBINĖS ETIKOS KOMISIJOS ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2008, Nr. 81-3176, i. k. 1081010ISTA00X-1666
 
 LIETUVOS RESPUBLIKOS
 VYRIAUSIOSIOS TARNYBINĖS ETIKOS KOMISIJOS
@@ -143,7 +143,9 @@ Tepadeda man Dievas.“;
 
 16 straipsnis. VTEK narių darbo apmokėjimas, socialinės garantijos ir garantijos atleidus iš pareigų
 
-1. VTEK pirmininkui ir nariams darbo užmokestis mokamas Valstybės politikų, teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymo nustatyta tvarka.
+1. VTEK pirmininkui ir nariams darbo užmokestis mokamas Valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. X-1777](../../pakeitimai/2008/X-1777.md), 2008-11-06, Žin., 2008, Nr. 131-5027 (2008-11-15), i. k. 1081010ISTA00X-1777
 
 2. VTEK nariai valstybiniu socialiniu draudimu draudžiami Valstybinio socialinio draudimo įstatymo nustatyta tvarka.
 
@@ -383,3 +385,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1777](../../pakeitimai/2008/X-1777.md), 2008-11-06, Žin., 2008, Nr. 131-5027 (2008-11-15), i. k. 1081010ISTA00X-1777
+Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo 16 straipsnio pakeitimo įstatymas
