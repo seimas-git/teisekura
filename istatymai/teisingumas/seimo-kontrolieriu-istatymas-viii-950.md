@@ -363,7 +363,9 @@ SEIMO KONTROLIERIŲ VEIKLOS IR KITOS GARANTIJOS
 
 29 straipsnis. Seimo kontrolierių darbo apmokėjimas ir socialinės garantijos
 
-1. Seimo kontrolierių darbo užmokesčio dydį ir apmokėjimo sąlygas nustato Valstybės politikų, teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymas.
+1. Seimo kontrolierių darbo užmokesčio dydį ir apmokėjimo sąlygas nustato Valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. X-1781](../../pakeitimai/2008/X-1781.md), 2008-11-06, Žin., 2008, Nr. 131-5031 (2008-11-15), i. k. 1081010ISTA00X-1781
 
 2. Seimo kontrolieriai draudžiami valstybiniu socialiniu draudimu Valstybinio socialinio draudimo įstatymo nustatyta tvarka.
 
@@ -413,3 +415,8 @@ Lietuvos Respublikos Seimo kontrolierių įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-442](../../pakeitimai/2005/X-442.md), 2005-12-13, Žin., 2005, Nr. 149-5419 (2005-12-22), i. k. 1051010ISTA000X-442
 Lietuvos Respublikos Seimo kontrolierių įstatymo 8 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1781](../../pakeitimai/2008/X-1781.md), 2008-11-06, Žin., 2008, Nr. 131-5031 (2008-11-15), i. k. 1081010ISTA00X-1781
+Lietuvos Respublikos Seimo kontrolierių įstatymo 29 straipsnio pakeitimo įstatymas
