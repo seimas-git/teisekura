@@ -725,7 +725,7 @@ Tepadeda man Dievas.“;
 2) „Aš, Lietuvos Respublikos prokuroras (-ė) (vardas, pavardė),
 prisiekiu būti ištikimas (-a) Lietuvos valstybei, vykdyti jos Konstituciją ir
 įstatymus, savo pareigas atlikti garbingai, ginti žmogaus teises, laisves ir
-teisėtus interesus, visada būti nešališkas  (-a), sąžiningas (-a), saugoti man
+teisėtus interesus, visada būti nešališkas (-a), sąžiningas (-a), saugoti man
 patikėtas paslaptis ir gerą prokuroro vardą.“
 2. Prisiekęs asmuo po priesaikos tekstu pasirašo.
 3. Prokuroro priesaiką priima generalinis prokuroras.
@@ -1044,8 +1044,8 @@ dovana (iki penkių minimalių gyvenimo lygių dydžio vertės);
 (iki vieno pareigūno vidutinio darbo užmokesčio (VDU) pinigine išmoka;
 4) prokuroro
 garbės ženklo medaliu arba kitu pasižymėjimo ženklu;
-5) suteikiant
-aukštesnį kvalifikacinį rangą.
+5) suteikiant aukštesnį
+kvalifikacinį rangą.
 2. Už ypatingus
 nuopelnus Lietuvos valstybei prokuroras gali būti teikiamas valstybės
 apdovanojimui ir (ar) vardiniam ginklui gauti.
@@ -1109,9 +1109,9 @@ pažeidimo padarymo dienos nepraėjo trisdešimt šeši mėnesiai.
 8. Prokuroro dėl
 laikino nedarbingumo ar atostogų nebūtas tarnyboje laikas į tarnybinės
 nuobaudos skyrimo terminą neįskaitomas.
-9. Už vieną įstatymo
-pažeidimą, tarnybinį nusižengimą arba prokuroro vardą žeminantį poelgį skiriama
-viena tarnybinė nuobauda.
+9. Už vieną
+įstatymo pažeidimą, tarnybinį nusižengimą arba prokuroro vardą žeminantį poelgį
+skiriama viena tarnybinė nuobauda.
 10. Jei
 prokuroras padarė įstatymo pažeidimą, tarnybinė nuobauda gali būti paskirta
 neatsižvelgiant į kitą atsakomybę.
@@ -1176,8 +1176,8 @@ apkaltinamasis teismo nuosprendis;
 4) netenka
 Lietuvos Respublikos pilietybės;
 5) nenutraukia
-dalyvavimo politinių partijų ar politinių organizacijų veikloje, kitaip pažeidžia
-šio Įstatymo 21 straipsnio 2 dalies reikalavimus;
+dalyvavimo politinių partijų ar politinių organizacijų veikloje, kitaip
+pažeidžia šio Įstatymo 21 straipsnio 2 dalies reikalavimus;
 6) nesutinka
 būti perkeltas į žemesnes pareigas dėl tarnybinės nuobaudos paskyrimo;
 7) keičiant
@@ -1232,14 +1232,13 @@ išskyrus šio Įstatymo 44 straipsnio 1 dalies 1–4, 11 punktuose ir 2 dalies 
 punkte nustatytus atvejus, draudžiama. Jeigu prokuroras atleidžiamas iš
 tarnybos pažeidžiant šią nuostatą, jo atleidimo diena laikoma kita po atostogų
 ar laikino nedarbingumo pasibaigimo tarnybos diena.
-3. Nėščią
-prokurorę atleisti iš tarnybos, išskyrus šio Įstatymo 44 straipsnio 1 dalies
-1–6, 9–12 punktuose ir 2 dalies 1, 3, 6, 8 punktuose nustatytus atvejus,
-draudžiama.
+3. Nėščią prokurorę
+atleisti iš tarnybos, išskyrus šio Įstatymo 44 straipsnio 1 dalies 1–6, 9–12
+punktuose ir 2 dalies 1, 3, 6, 8 punktuose nustatytus atvejus, draudžiama.
 4. Prokurorą,
-kuris vienas augina vaiką iki trejų metų, atleisti iš tarnybos, išskyrus šio Įstatymo
-44 straipsnio 1 dalies 1–6, 8–12 punktuose ir 2 dalies 1–6, 8 punktuose
-nustatytus atvejus, draudžiama.
+kuris vienas augina vaiką iki trejų metų, atleisti iš tarnybos, išskyrus šio
+Įstatymo 44 straipsnio 1 dalies 1–6, 8–12 punktuose ir 2 dalies 1–6, 8
+punktuose nustatytus atvejus, draudžiama.
 5. Atleisti
 prokurorą iš tarnybos šio Įstatymo 44 straipsnio 1 dalies 7, 12 punktuose ir 2
 dalies 8 punkte nustatytais atvejais galima tik apie tai įspėjus raštu prieš du
@@ -1320,8 +1319,13 @@ SOCIALINĖS GARANTIJOS
 
 49
 straipsnis. Prokurorų darbo užmokestis
-Prokurorų darbo užmokestį nustato Valstybės
-politikų, teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymas.
+Prokurorų darbo
+užmokestį nustato Valstybės politikų ir valstybės pareigūnų darbo apmokėjimo
+įstatymas.
+Straipsnio
+pakeitimai:
+[Nr. X-1785](../../pakeitimai/2008/X-1785.md), 2008-11-06,
+Žin., 2008, Nr. 131-5035 (2008-11-15)
 
 50
 straipsnis. Prokurorų atostogos
@@ -1481,8 +1485,9 @@ panaudodamas šaunamąjį ginklą, šaudmenis ir specialiąsias asmens apsaugos
 priemones, turi siekti išvengti sunkių padarinių žmogaus gyvybei ir sveikatai
 ar asmenų turtui. Panaudojęs šaunamąjį ginklą, šaudmenis ir specialiąsias
 asmens apsaugos priemones, prokuroras turi:
-1) imtis priemonių,
-kad nukentėjusiam asmeniui būtų suteikta neatidėliotina medicinos pagalba;
+1) imtis
+priemonių, kad nukentėjusiam asmeniui būtų suteikta neatidėliotina medicinos
+pagalba;
 2) organizuoti
 įvykio vietos ir veikos tyrimui svarbių daiktų apsaugą;
 3) apie tai
@@ -1701,10 +1706,17 @@ Respublikos Seimas, Įstatymas
 PROKURATŪROS
 ĮSTATYMO 12 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
+14.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. X-1785](../../pakeitimai/2008/X-1785.md), 2008-11-06, Žin., 2008, Nr. 131-5035 (2008-11-15)
+PROKURATŪROS
+ĮSTATYMO 49 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
-Redagavo:
-Aušrinė Trapinskienė (2008-07-21)
+Redagavo
+Aušrinė Trapinskienė (2008-11-19)
 
 autrap@lrs.lt
