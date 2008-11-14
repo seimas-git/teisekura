@@ -308,7 +308,9 @@ Papildyta straipsnio punktu:
 
 5. Komisijos pirmininkui ir Komisijos nariams draudžiama eiti kitas pareigas, išskyrus dirbti mokslinį ar pedagoginį darbą.
 
-6. Komisijos pirmininkui ir Komisijos nariams darbo užmokestis ir apmokėjimo sąlygos nustatomos pagal Lietuvos Respublikos valstybės politikų, teisėjų ir valstybės pareigūnų darbo apmokėjimo įstatymą ir kitus teisės aktus.
+6. Komisijos pirmininkui ir Komisijos nariams darbo užmokestis ir apmokėjimo sąlygos nustatomos pagal Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymą ir kitus teisės aktus.
+Straipsnio dalies pakeitimai:
+[Nr. X-1778](../../pakeitimai/2008/X-1778.md), 2008-11-06, Žin., 2008, Nr. 131-5028 (2008-11-15), i. k. 1081010ISTA00X-1778
 
 7. Pasibaigus įgaliojimų laikui, Komisijos pirmininkas ir Komisijos nariai pareigas eina, kol paskiriami nauji nariai.
 
@@ -496,3 +498,8 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo, Valstybin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-373](../../pakeitimai/2005/X-373.md), 2005-10-18, Žin., 2005, Nr. 127-4534 (2005-10-27), i. k. 1051010ISTA000X-373
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo 15, 16, 17, 23 ir 24 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1778](../../pakeitimai/2008/X-1778.md), 2008-11-06, Žin., 2008, Nr. 131-5028 (2008-11-15), i. k. 1081010ISTA00X-1778
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo 23 straipsnio pakeitimo įstatymas
