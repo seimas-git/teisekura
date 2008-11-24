@@ -77,7 +77,9 @@ Straipsnio dalies pakeitimai:
 
 4. Kooperatinės bendrovės (kooperatyvo) pripažinimas žemės ūkio kooperatine bendrove (kooperatyvu) gali būti panaikintas, jeigu kooperatinė bendrovė (kooperatyvas) pateikė klaidingus arba suklastotus duomenis.
 
-5. Kooperatines bendroves (kooperatyvus) žemės ūkio kooperatinėmis bendrovėmis (kooperatyvais) pripažįsta Vyriausybės įgaliota institucija pagal valstybės įmonės Žemės ūkio informacijos ir kaimo verslo centro teikime pateiktą išvadą dėl pripažinimo ir įgalioja valstybės įmonę Žemės ūkio informacijos ir kaimo verslo centrą išduoti pažymėjimą. Teritorinė valstybinė mokesčių inspekcija ir Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius valstybės įmonės Žemės ūkio informacijos ir kaimo verslo centro prašymu teikia šio straipsnio 3 dalies 2 punkte nurodytą informaciją. Pripažinimas suteikiamas ir pažymėjimas išduodamas dvejiems kalendoriniams metams. Už šio pažymėjimo išdavimą imama nustatyto dydžio valstybės rinkliava. Pasibaigus pripažinimo galiojimui, kooperatinė bendrovė (kooperatyvas) iš naujo gali siekti būti pripažinta žemės ūkio kooperatine bendrove (kooperatyvu).
+5. Kooperatines bendroves (kooperatyvus) žemės ūkio kooperatinėmis bendrovėmis (kooperatyvais) pripažįsta Vyriausybės įgaliota institucija pagal valstybės įmonės Žemės ūkio informacijos ir kaimo verslo centro teikime pateiktą išvadą dėl pripažinimo ir įgalioja valstybės įmonę Žemės ūkio informacijos ir kaimo verslo centrą išduoti pažymėjimą. Teritorinė valstybinė mokesčių inspekcija ir Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius valstybės įmonės Žemės ūkio informacijos ir kaimo verslo centro prašymu teikia šio straipsnio 3 dalies 2 punkte nurodytą informaciją. Pripažinimas suteikiamas ir pažymėjimas išduodamas dvejiems kalendoriniams metams. Pasibaigus pripažinimo galiojimui, kooperatinė bendrovė (kooperatyvas) iš naujo gali siekti būti pripažinta žemės ūkio kooperatine bendrove (kooperatyvu).
+Straipsnio dalies pakeitimai:
+[Nr. X-1804](../../pakeitimai/2008/X-1804.md), 2008-11-11, Žin., 2008, Nr. 135-5240 (2008-11-25), i. k. 1081010ISTA00X-1804
 
 6. Kooperatinių bendrovių (kooperatyvų) pripažinimo žemės ūkio kooperatinėmis bendrovėmis (kooperatyvais) tvarką nustato Vyriausybės įgaliota institucija.
 
@@ -630,3 +632,8 @@ Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 3-1, 10, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1586](../../pakeitimai/2008/X-1586.md), 2008-06-05, Žin., 2008, Nr. 71-2712 (2008-06-21), i. k. 1081010ISTA00X-1586
 Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 2 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. X-1804](../../pakeitimai/2008/X-1804.md), 2008-11-11, Žin., 2008, Nr. 135-5240 (2008-11-25), i. k. 1081010ISTA00X-1804
+Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 3-1 straipsnio pakeitimo įstatymas
