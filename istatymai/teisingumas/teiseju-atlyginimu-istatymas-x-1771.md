@@ -1,4 +1,4 @@
-LIETUVOS RESPUBLIKOS TEISĖJŲ ATLYGINIMŲ ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2008, Nr. 131-5022, i. k. 1081010ISTA00X-1771
 
 LIETUVOS RESPUBLIKOS  TEISĖJŲ ATLYGINIMŲ  ĮSTATYMAS
 
@@ -19,7 +19,10 @@ Vilnius
 
 3 straipsnis. Atlyginimo ir pareiginės algos bazinis dydis
 
-Teisėjų atlyginimų skaičiavimui taikomas atlyginimo ir pareiginės algos bazinis dydis (toliau – bazinis dydis), kurį ateinantiems metams Lietuvos Respublikos Vyriausybės teikimu, įvertinus teisėjams atstovaujančių organizacijų pasiūlymus, praėjusių metų vidutinę metinę infliaciją (skaičiuojant nacionalinį vartotojų kainų indeksą) ir kitų vidutinio darbo užmokesčio viešajame sektoriuje dydžiui ir kitimui poveikį turinčių veiksnių įtaką, tvirtina Lietuvos Respublikos Seimas iki Seimo pavasario sesijos pabaigos. Tvirtinamas naujas bazinis dydis negali būti mažesnis už esamą bazinį dydį.
+Teisėjų atlyginimų skaičiavimui taikomas atlyginimo ir pareiginės algos bazinis dydis (toliau – bazinis dydis), kurį ateinantiems metams Lietuvos Respublikos Vyriausybės teikimu, įvertinus teisėjams atstovaujančių organizacijų pasiūlymus, praėjusių metų vidutinę metinę infliaciją (skaičiuojant nacionalinį vartotojų kainų indeksą) ir kitų vidutinio darbo užmokesčio viešajame sektoriuje dydžiui ir kitimui poveikį turinčių veiksnių įtaką, tvirtina Lietuvos Respublikos Seimas iki Seimo pavasario sesijos pabaigos. Tvirtinamas naujas bazinis dydis negali būti mažesnis už esamą bazinį dydį, išskyrus atvejus, kai iš esmės pablogėja valstybės ekonominė ir finansinė būklė.
+
+Straipsnio pakeitimai:
+[Nr. XI-83](../../pakeitimai/2008/XI-83.md), 2008-12-19, Žin., 2008, Nr. 149-6009 (2008-12-30), i. k. 1081010ISTA000XI-83
 
 4 straipsnis. Teisėjų atlyginimas
 
@@ -143,3 +146,10 @@ II. BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALG
  14,2
 
 _________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-83](../../pakeitimai/2008/XI-83.md), 2008-12-19, Žin., 2008, Nr. 149-6009 (2008-12-30), i. k. 1081010ISTA000XI-83
+Lietuvos Respublikos teisėjų atlyginimų įstatymo 3 straipsnio pakeitimo įstatymas
