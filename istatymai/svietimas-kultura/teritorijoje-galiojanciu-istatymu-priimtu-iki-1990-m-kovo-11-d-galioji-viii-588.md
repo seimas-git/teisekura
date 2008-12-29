@@ -51,7 +51,7 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. IX-642](../../pakeitimai/2001/IX-642.md), 2001-12-11, Žin., 2001, Nr. 110-3989 (2001-12-29), i. k. 1011010ISTA00IX-642
 
-10) Lietuvos Respublikos tautinių mažumų įstatymą, priimtą 1989 m. lapkričio 23 d., (Žin., 1989, Nr. 34-485; 1991, Nr. 4-117) – iki 2009 m. sausio 1 d.
+10) Lietuvos Respublikos tautinių mažumų įstatymą, priimtą 1989 m. lapkričio 23 d., (Žin., 1989, Nr. 34-485; 1991, Nr. 4-117) – iki 2010 m. sausio 1 d.
 Straipsnio punkto pakeitimai:
 [Nr. IX-416](../../pakeitimai/2001/IX-416.md), 2001-06-28, Žin., 2001, Nr. 56-1985 (2001-06-30), i. k. 1011010ISTA00IX-416
 [Nr. IX-1000](../../pakeitimai/2002/IX-1000.md), 2002-06-27, Žin., 2002, Nr. 72-3015 (2002-07-17), i. k. 1021010ISTA0IX-1000
@@ -62,6 +62,7 @@ Straipsnio punkto pakeitimai:
 [Nr. X-445](../../pakeitimai/2005/X-445.md), 2005-12-13, Žin., 2005, Nr. 149-5421 (2005-12-22), i. k. 1051010ISTA000X-445
 [Nr. X-984](../../pakeitimai/2006/X-984.md), 2006-12-14, Žin., 2006, Nr. 141-5406 (2006-12-28), i. k. 1061010ISTA000X-984
 [Nr. X-1383](../../pakeitimai/2007/X-1383.md), 2007-12-18, Žin., 2007, Nr. 138-5645 (2007-12-29), i. k. 1071010ISTA00X-1383
+[Nr. XI-61](../../pakeitimai/2008/XI-61.md), 2008-12-16, Žin., 2008, Nr. 149-5993 (2008-12-30), i. k. 1081010ISTA000XI-61
 
 Straipsnio pakeitimai:
 [Nr. VIII-1470](../../pakeitimai/1999/VIII-1470.md), 1999-12-07, Žin., 1999, Nr. 107-3101 (1999-12-17), i. k. 0991010ISTAIII-1470
@@ -156,4 +157,9 @@ Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m.
 17.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1812](../../pakeitimai/2008/X-1812.md), 2008-11-13, Žin., 2008, Nr. 135-5243 (2008-11-25), i. k. 1081010ISTA00X-1812
+Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-61](../../pakeitimai/2008/XI-61.md), 2008-12-16, Žin., 2008, Nr. 149-5993 (2008-12-30), i. k. 1081010ISTA000XI-61
 Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., galiojimo laikino pratęsimo įstatymo 1 straipsnio pakeitimo įstatymas
