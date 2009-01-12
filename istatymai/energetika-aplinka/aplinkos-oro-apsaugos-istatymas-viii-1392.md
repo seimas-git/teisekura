@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1999, Nr. 98-2813, i. k. 0991010ISTAIII-1392
+
 LIETUVOS RESPUBLIKOS APLINKOS ORO APSAUGOS ĮSTATYMAS
 
 1999 m. lapkričio 4 d. Nr. VIII-1392
@@ -149,7 +151,9 @@ Sanitarinių apsaugos zonų nustatymo ir priežiūros tvarką tvirtina Vyriausyb
 
 13 straipsnis. Kuro reikalavimai
 
-1. Lietuvos Respublikoje naudoti galima tik tokį kurą ir tokius degalus, kurie atitinka Ūkio, Aplinkos ir Susisiekimo ministerijų nustatytus sudėties ir kokybės reikalavimus poveikio žmogaus sveikatai ir aplinkai vertinimo atžvilgiu.
+1. Lietuvos Respublikoje naudoti galima tik tokį kurą ir tokius degalus, kurie atitinka Energetikos, Aplinkos ir Susisiekimo ministerijų nustatytus sudėties ir kokybės reikalavimus poveikio žmogaus sveikatai ir aplinkai vertinimo atžvilgiu.
+Straipsnio dalies pakeitimai:
+[Nr. XI-140](../../pakeitimai/2009/XI-140.md), 2009-01-12, Žin., 2009, Nr. 10-362 (2009-01-27), i. k. 1091010ISTA00XI-140
 
 2. Gamintojai, importuotojai ir prekybininkai privalo užtikrinti, kad gaminamo, importuojamo ir vartotojams parduodamo kuro bei degalų sudėtis ir kokybė atitiktų šio straipsnio 1 dalies reikalavimus.
 
@@ -263,3 +267,10 @@ Pripažįstami netekusiais galios:
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-140](../../pakeitimai/2009/XI-140.md), 2009-01-12, Žin., 2009, Nr. 10-362 (2009-01-27), i. k. 1091010ISTA00XI-140
+Lietuvos Respublikos aplinkos oro apsaugos įstatymo 13 straipsnio pakeitimo įstatymas
