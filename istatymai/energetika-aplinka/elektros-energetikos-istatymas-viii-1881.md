@@ -581,7 +581,9 @@ Elektros energijos gamintoju gali tapti kiekvienas asmuo, gavęs šio įstatymo 
 
 1. Rinkos operatorius privalo organizuoti elektros energijos prekybą pagal Prekybos elektros energija taisykles.
 
-2. Rinkos operatorius yra atsakingas už balansavimo elektros energijos pirkimo–pardavimo kainos, susidariusios pasibaigus prekybos laikotarpiui, viešą skelbimą pagal Prekybos elektros energija taisykles ir (ar) ūkio ministro patvirtintas Prekybos elektros energija aukcione taisykles, taip pat už rinkos operatoriaus prekiaujamos elektros energijos atsiskaitymo procedūros organizavimą.
+2. Rinkos operatorius yra atsakingas už balansavimo elektros energijos pirkimo-pardavimo kainos, susidariusios pasibaigus prekybos laikotarpiui, viešą skelbimą pagal Prekybos elektros energija taisykles ir (ar) energetikos ministro patvirtintas Prekybos elektros energija aukcione taisykles, taip pat už rinkos operatoriaus prekiaujamos elektros energijos atsiskaitymo procedūros organizavimą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-131](../../pakeitimai/2009/XI-131.md), 2009-01-12, Žin., 2009, Nr. 10-353 (2009-01-27), i. k. 1091010ISTA00XI-131
 
 40 straipsnis. Elektros energijos rinkos liberalizavimas
 
@@ -766,3 +768,8 @@ Lietuvos Respublikos elektros energetikos įstatymo 31, 46, 47 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2307](../../pakeitimai/2004/IX-2307.md), 2004-07-01, Žin., 2004, Nr. 107-3964 (2004-07-10), i. k. 1041010ISTA0IX-2307
 Lietuvos Respublikos elektros energetikos įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-131](../../pakeitimai/2009/XI-131.md), 2009-01-12, Žin., 2009, Nr. 10-353 (2009-01-27), i. k. 1091010ISTA00XI-131
+Lietuvos Respublikos elektros energetikos įstatymo 39 straipsnio pakeitimo įstatymas
