@@ -107,10 +107,8 @@ Nacionalinė teismų administracija, įgyvendindama Teismų įstatyme nustatytus
 1. Nacionalinei teismų administracijai vadovauja direktorius. Jis yra atskaitingas Teisėjų tarybai. Direktorius gali turėti pavaduotojų.
 
 2. Nacionalinės teismų administracijos nuostatus, aprobavus Teisėjų tarybai, tvirtina steigėjas. Nacionalinės teismų administracijos struktūrą, didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių skaičių, vadovaudamasis įstatymų nustatyta tvarka ir suderinęs su steigėju, tvirtina Nacionalinės teismų administracijos direktorius.
-TAR pastaba. 4 straipsnio 2 dalis įsigalioja 2009-02-01.
 
 3. Nacionalinės teismų administracijos direktorių konkurso būdu 5 metų kadencijai į pareigas priima steigėjo funkcijas vykdančios institucijos vadovas Valstybės tarnybos įstatymo nustatyta tvarka.
-TAR pastaba. 4 straipsnio 3 dalis įsigalioja 2009-02-01.
 
 4. Nacionalinės teismų administracijos direktoriumi gali būti skiriamas nepriekaištingos reputacijos asmuo, turintis aukštąjį universitetinį teisinį išsilavinimą, ne mažesnį kaip 10 metų teisinio darbo stažą ir 5 metų vadovaujamo darbo stažą.
 
