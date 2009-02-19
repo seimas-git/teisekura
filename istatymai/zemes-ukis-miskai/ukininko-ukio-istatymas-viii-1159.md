@@ -174,9 +174,10 @@ Pakeistas skirsnio pavadinimas:
 
 3. Ūkininkams teikiamą kitą paramą nustato Žemės ūkio ir kaimo plėtros įstatymas bei kiti teisės aktai.
 
-4. Ūkininkas ir jo partneriai, nurodyti Ūkininkų ūkių registre, valstybiniu socialiniu draudimu draudžiasi savanoriškai, o sveikatos draudimu – privalomai.
+4. Neteko galios nuo 2009-03-05.
 Straipsnio dalies pakeitimai:
 [Nr. IX-2538](../../pakeitimai/2004/IX-2538--ukininko-ukio-istatymas-viii-1159.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26), i. k. 1041010ISTA0IX-2538
+[Nr. XI-178](../../pakeitimai/2009/XI-178.md), 2009-02-19, Žin., 2009, Nr. 25-980 (2009-03-05), i. k. 1091010ISTA00XI-178
 
 5. Vienintelis darbingas ūkininko partneris karinės prievolės atlikti nešaukiamas.
 
@@ -214,3 +215,8 @@ Lietuvos Respublikos ūkininko ūkio įstatymo 9 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
 Lietuvos Respublikos ūkininko ūkio įstatymo 1, 2, 9 straipsnių pakeitimo ir papildymo, ketvirtojo skirsnio pavadinimo pakeitimo bei Įstatymo papildymo 8(1), 11 straipsniais įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-178](../../pakeitimai/2009/XI-178.md), 2009-02-19, Žin., 2009, Nr. 25-980 (2009-03-05), i. k. 1091010ISTA00XI-178
+Lietuvos Respublikos ūkininko ūkio įstatymo 10 straipsnio pakeitimo įstatymas
