@@ -826,8 +826,8 @@ darbo apmokėjimo
                                                                                                 įstatymo
                                                                                                 priedėlis
 
-I. VALSTYBĖS
-POLITIKŲ PAREIGINĖS ALGOS
+I.
+VALSTYBĖS POLITIKŲ PAREIGINĖS ALGOS
 (Baziniais dydžiais)
 
 Eil. Nr.
@@ -1039,7 +1039,8 @@ Departamento vyriausiojo prokuroro
 
 1.6.
 
-Skyriaus vyriausiojo prokuroro pavaduotojas
+Skyriaus vyriausiojo prokuroro
+  pavaduotojas
 
 14,1
 
@@ -1411,14 +1412,15 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. IX-1918](../../pakeitimai/2003/IX-1918.md), 2003-12-18, Žin., 2003, Nr. 123-5589 (2003-12-30)
 [Nr. X-128](../../pakeitimai/2005/X-128.md), 2005-02-15,
 Žin., 2005, Nr. 28-877 (2005-02-26)
-[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904.md), 2006-07-19, Žin., 2006, Nr. 87-3400 (2006-08-08)
+[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904.md), 2006-07-19,
+Žin., 2006, Nr. 87-3400 (2006-08-08)
 [Nr. X-1253](../../pakeitimai/2007/X-1253.md), 2007-07-03, Žin., 2007, Nr. 80-3223 (2007-07-19)
-[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18, Žin., 2007, Nr. 140-5757 (2007-12-29)
+[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18,
+Žin., 2007, Nr. 140-5757 (2007-12-29)
 [Nr. X-1688](../../pakeitimai/2008/X-1688.md), 2008-07-03, Žin., 2008, Nr. 81-3188 (2008-07-17)
 [Nr. X-1773](../../pakeitimai/2008/X-1773.md), 2008-11-06, Žin., 2008, Nr. 131-5021 (2008-11-15)
 [Nr. X-1816](../../pakeitimai/2008/X-1816.md), 2008-11-13, Žin., 2008, Nr. 135-5245 (2008-11-25)
-[Nr. XI-157](../../pakeitimai/2009/XI-157.md), 2009-01-20,
-Žin., 2009, Nr. 11-398 (2009-01-29)\
+[Nr. XI-157](../../pakeitimai/2009/XI-157.md), 2009-01-20, Žin., 2009, Nr. 11-398 (2009-01-29)\
 [Nr. XI-224](../../pakeitimai/2009/XI-224.md), 2009-04-23, Žin., 2009, Nr. 49-1935 (2009-04-30)
 ________________
 
@@ -1549,8 +1551,7 @@ STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 15.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1738](../../pakeitimai/2003/IX-1738.md), 2003-09-18,
-Žin., 2003, Nr. 94-4247 (2003-10-08)
+[Nr. IX-1738](../../pakeitimai/2003/IX-1738.md), 2003-09-18, Žin., 2003, Nr. 94-4247 (2003-10-08)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO
 PAPILDYMO ĮSTATYMAS
@@ -1658,7 +1659,16 @@ VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO I SKIRSNIO
 PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2009 m. vasario 1 d.
-Šis įstatymas galioja iki 2009 m. gruodžio 31 d
+Šis įstatymas galioja iki 2009 m. gruodžio 31 d.
+Šis įstatymas neteko galios nuo 2009 m. gegužės 1 d.:
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-225](../../pakeitimai/2009/XI-225.md), 2009-04-23, Žin., 2009, Nr. 49-1936 (2009-04-30)
+VALSTYBĖS
+POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO I SKIRSNIO
+PAKEITIMO ĮSTATYMO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2009 m. gegužės 1 d.
 
 27.
 Lietuvos
