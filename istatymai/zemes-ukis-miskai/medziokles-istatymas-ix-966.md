@@ -78,7 +78,9 @@ BENDROSIOS NUOSTATOS
 
 2. Medžiojamųjų gyvūnų, laikomų ir naudojamų nelaisvėje pagal Aplinkos ministerijos ir Valstybinės maisto ir veterinarijos tarnybos patvirtintas Laukinių gyvūnų laikymo nelaisvėje taisykles, išteklių naudojimo teisė priklauso šių gyvūnų savininkui.
 
-3. Sodybose ir negyvenamuose pastatuose bei jų priklausiniuose šių objektų savininkai, valdytojai ir naudotojai turi teisę, nepaisydami Medžioklės Lietuvos Respublikos teritorijoje taisyklėse nustatytų medžioklės terminų, naudodami šiose taisyklėse numatytas leistinas gaudymo priemones, gaudyti bei pasiimti tų rūšių plėšriuosius medžiojamuosius žvėris ir varninius paukščius, kuriems minėtose taisyklėse yra nustatytas leistinas jų medžioklės terminas. Ši veikla nelaikoma medžiojimu, ir ją vykdantis asmuo neprivalo būti medžiotojas.
+3. Sodybose ir negyvenamuose pastatuose bei jų priklausiniuose šių objektų savininkai, valdytojai ir naudotojai turi teisę, nepaisydami Medžioklės Lietuvos Respublikos teritorijoje taisyklėse nustatytų medžioklės terminų, naudodami šiose taisyklėse numatytas leistinas gaudymo priemones, gaudyti bei pasiimti tų rūšių plėšriuosius medžiojamuosius žvėris, kuriems minėtose taisyklėse yra nustatytas leistinas jų medžioklės terminas. Ši veikla nelaikoma medžiojimu, ir ją vykdantis asmuo neprivalo būti medžiotojas.
+Straipsnio dalies pakeitimai:
+[Nr. XI-327](../../pakeitimai/2009/XI-327.md), 2009-07-07, Žin., 2009, Nr. 85-3584 (2009-07-18), i. k. 1091010ISTA00XI-327
 
 4. Medžioklės plotų naudotojai įgytus laukinių medžiojamųjų gyvūnų išteklius gali sunaudoti savo reikmėms arba realizuoti Medžioklės Lietuvos Respublikoje taisyklių nustatyta tvarka.
 
@@ -539,3 +541,8 @@ Lietuvos Respublikos medžioklės įstatymo 6, 12 ir 18 straipsnių pakeitimo į
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2005-05-13, Žin., 2005, Nr. 63-2235 (2005-05-19), i. k. 1051000NUTARG053456
 Dėl Lietuvos Respublikos medžioklės įstatymo 7 straipsnio 2 dalies, 8 straipsnio 1, 9, 10 dalių, 13 straipsnio 2 dalies, 18 straipsnio 7 dalies ir 22 straipsnio 3, 6, 7 dalių atitikties Lietuvos Respublikos Konstitucijai
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-327](../../pakeitimai/2009/XI-327.md), 2009-07-07, Žin., 2009, Nr. 85-3584 (2009-07-18), i. k. 1091010ISTA00XI-327
+Lietuvos Respublikos medžioklės įstatymo 4 straipsnio pakeitimo įstatymas
