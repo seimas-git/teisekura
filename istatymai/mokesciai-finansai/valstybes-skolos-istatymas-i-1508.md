@@ -289,8 +289,17 @@ pinigų srautams subalansuoti;
 5) kitiems
 tikslams, kai dėl to yra priimtas atskiras įstatymas.
 2. Vyriausybė
-valstybės vardu gali teikti valstybės garantijas dėl paskolų, naudojamų
-valstybės investicijoms finansuoti.
+valstybės vardu gali teikti valstybės garantijas dėl paskolų:
+1) naudojamų
+valstybės investicijoms finansuoti;
+2) naudojamų
+Lietuvos Respublikos finansinio tvarumo įstatyme numatytiems tikslams
+įgyvendinti;
+3) teikiamų
+studentams pagal Lietuvos Respublikos mokslo ir studijų įstatymą. Šiame punkte
+nurodytiems asmenims šio įstatymo 9 straipsnio nuostatos netaikomos.
+Straipsnio pakeitimai:
+[Nr. XI-344](../../pakeitimai/2009/XI-344.md), 2009-07-15, Žin., 2009, Nr. 93-3960 (2009-08-04)
 
 5
 straipsnis. Skolinimasis valstybės vardu
@@ -345,8 +354,8 @@ suteikti valstybės garantiją dėl didesnės kaip 40 mln. litų paskolos
 Vyriausybės siūlymu priima Seimas.
 2. Sprendimą suteikti valstybės garantiją dėl ne didesnės kaip 40 mln.
 litų paskolos priima Vyriausybė, vadovaudamasi atitinkamų metų Lietuvos
-Respublikos valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių
-patvirtinimo įstatymu arba kitais įstatymais.
+Respublikos valstybės biudžeto ir savivaldybių biudžetų finansinių
+rodiklių patvirtinimo įstatymu arba kitais įstatymais.
 3. Valstybės
 garantiją pasirašo finansų ministras, o kreditoriaus pageidavimu teikiamą
 teisinę išvadą dėl suteiktos garantijos pasirašo teisingumo ministras arba jo
@@ -369,10 +378,13 @@ straipsnis. Valstybinė paskolų komisija
 1. Vyriausybė
 sudaro Valstybinę paskolų komisiją, kuri teiktų pasiūlymus Vyriausybei dėl
 paskolų iš valstybės vardu pasiskolintų lėšų ir valstybės garantijų suteikimo
-bei šiame įstatyme nustatytų priemonių taikymo administruojant minėtas paskolas
-ir valstybės garantijas.
+(išskyrus pasiūlymus dėl šio įstatymo 4 straipsnio 2 dalies 3 punkte numatytų
+valstybės garantijų suteikimo) bei šiame įstatyme nustatytų priemonių taikymo
+administruojant minėtas paskolas ir valstybės garantijas.
 2. Valstybinės
 paskolų komisijos funkcijas nustato ir sudėtį tvirtina Vyriausybė.
+Straipsnio pakeitimai:
+[Nr. XI-344](../../pakeitimai/2009/XI-344.md), 2009-07-15, Žin., 2009, Nr. 93-3960 (2009-08-04)
 
 8 straipsnis. Garantijų institucijų
 steigimas ir valstybės garantija už garantijų instituciją
@@ -435,9 +447,10 @@ Straipsnio pakeitimai:
 Skolininkų ir skolininkų, už kurių įsipareigojimų įvykdymą garantuoja valstybė,
 finansinės veiklos kontrolė
 1. Asmenys, norintys gauti paskolą iš valstybės vardu pasiskolintų lėšų
-arba valstybės garantiją dėl gaunamos paskolos investicijų projektui
-finansuoti, Finansų ministerijai privalo pateikti Vyriausybės nustatytus
-dokumentus.
+arba valstybės garantiją dėl gaunamos paskolos investicijų projektui finansuoti
+ar valstybės garantiją Lietuvos Respublikos finansinio tvarumo įstatyme
+numatytiems tikslams įgyvendinti, Finansų ministerijai privalo pateikti Vyriausybės
+nustatytus dokumentus.
 2. Skolininkai ir skolininkai, už kurių įsipareigojimų įvykdymą
 garantuoja valstybė, privalo teikti Finansų ministerijai arba akcinei bendrovei
 Turto bankui, kai ši bendrovė administruoja Finansų ministerijos perduotas
@@ -463,6 +476,8 @@ bendrovė administruoja Finansų ministerijos perduotas paskolas, valstybės
 garantijas ir kitus turtinius įsipareigojimus, audito įmonėms, kontrolės
 institucijoms ir įstaigoms jų reikalaujamus dokumentus jų nustatytais
 terminais, išskyrus dokumentus, kurių pateikimo tvarką nustato Vyriausybė.
+Straipsnio pakeitimai:
+[Nr. XI-344](../../pakeitimai/2009/XI-344.md), 2009-07-15, Žin., 2009, Nr. 93-3960 (2009-08-04)
 
 10 straipsnis. Prievolių neįvykdymo teisinės pasekmės
 1. Už pavėluotą
@@ -471,18 +486,18 @@ vykdymą šiose sutartyse nustatomi delspinigiai už kiekvieną pradelstą
 dieną. Delspinigių dydis apskaičiuojamas naudojant praėjusio kalendorinio
 ketvirčio aukciono būdu išleistų Lietuvos Respublikos valstybės iždo vekselių
 metinės palūkanų normos svertinį vidurkį, kuris sutartyse gali būti padidintas
-ne daugiau kaip 10 procentinių punktų, ir padalintą iš 360. Kai Finansų
-ministerijos perduotas paskolas, valstybės garantijas ir kitus turtinius
-įsipareigojimus administruoja akcinė bendrovė Turto bankas, Vyriausybė turi
-teisę atleisti skolininką nuo apskaičiuotų, bet nesumokėtų delspinigių už laiku
-negrąžintas paskolas arba skolas ir nesumokėtas palūkanas mokėjimo arba
-sustabdyti delspinigių skaičiavimą skolininkui arba skolininkui, už kurio
-įsipareigojimų įvykdymą garantuoja valstybė, taip pat atleisti šiuos
-skolininkus nuo nesumokėto valiutų kursų skirtumo, kuris apskaičiuotas, kai jie
-praleido prievolės įvykdymo terminą, o po šio termino pabaigos - kai dėl
-valiutų kursų pasikeitimo valiuta, kuria turi būti mokama, nuvertėjo, mokėjimo.
-Atleidimo nuo delspinigių mokėjimo, nuo valiutų kursų skirtumo mokėjimo, taip
-pat delspinigių skaičiavimo sustabdymo kriterijus nustato Vyriausybė.
+ne daugiau kaip 10 procentinių punktų, ir padalintą iš 360. Kai Finansų ministerijos
+perduotas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus
+administruoja akcinė bendrovė Turto bankas, Vyriausybė turi teisę atleisti
+skolininką nuo apskaičiuotų, bet nesumokėtų delspinigių už laiku negrąžintas
+paskolas arba skolas ir nesumokėtas palūkanas mokėjimo arba sustabdyti
+delspinigių skaičiavimą skolininkui arba skolininkui, už kurio įsipareigojimų
+įvykdymą garantuoja valstybė, taip pat atleisti šiuos skolininkus nuo
+nesumokėto valiutų kursų skirtumo, kuris apskaičiuotas, kai jie praleido
+prievolės įvykdymo terminą, o po šio termino pabaigos - kai dėl valiutų kursų
+pasikeitimo valiuta, kuria turi būti mokama, nuvertėjo, mokėjimo. Atleidimo nuo
+delspinigių mokėjimo, nuo valiutų kursų skirtumo mokėjimo, taip pat delspinigių
+skaičiavimo sustabdymo kriterijus nustato Vyriausybė.
 2. Finansų ministerija turi teisę
 išieškoti iš skolininko arba skolininko, už kurio įsipareigojimų įvykdymą
 garantuoja valstybė, laiku negrąžintą paskolą arba skolą ar jos dalį,
@@ -522,8 +537,8 @@ už kurio įsipareigojimų įvykdymą garantuoja valstybė, laiku nevykdo turtin
 įsipareigojimų ir ekonominiu požiūriu netikslinga šiam skolininkui keisti
 paskolos ir (arba) skolos grąžinimo sąlygas arba priimti ir pateikti vykdyti
 Finansų ministerijos sprendimą išieškoti skolą, Finansų ministerija arba jos
-pavedimu akcinė bendrovė Turto bankas turi teisę teisės aktų nustatyta tvarka
-kreiptis į teismą su pareiškimu dėl bankroto bylos iškėlimo skolininkui arba
+pavedimu akcinė bendrovė Turto bankas turi teisę teisės aktų nustatyta tvarka kreiptis
+į teismą su pareiškimu dėl bankroto bylos iškėlimo skolininkui arba
 skolininkui, už kurio įsipareigojimų įvykdymą garantuoja valstybė. Apie savo
 ketinimus kreiptis į teismą dėl bankroto bylos iškėlimo Finansų ministerija
 arba akcinė bendrovė Turto bankas, kai ši bendrovė administruoja Finansų
@@ -542,8 +557,8 @@ straipsnis. Paskolų arba skolų pripažinimas beviltiškomis
 1. Beviltiška paskola arba skola gali būti pripažinta ta skolininko
 arba skolininko, už kurio įsipareigojimų įvykdymą garantuoja valstybė,
 negrąžinta paskola arba skola, jos dalis, taip pat nesumokėtos palūkanos,
-delspinigiai ir kiti turtiniai įsipareigojimai, kurių neįmanoma arba
-netikslinga išieškoti dėl šių priežasčių:
+delspinigiai ir kiti turtiniai įsipareigojimai, kurių neįmanoma arba netikslinga
+išieškoti dėl šių priežasčių:
 1) mirus
 skolininkui nėra įpėdinių, galinčių atsakyti už jo turtinius įsipareigojimus
 valstybei; skolininkas arba skolininkas, už kurio įsipareigojimų įvykdymą
@@ -646,8 +661,8 @@ STRAIPSNIO PAKEITIMO IR PAPILDYMO 7(1) STRAIPSNIU ĮSTATYMAS
 Lietuvos
 Respublikos Seimas, Įstatymas
 Nr.
-VIII-501, 97.11.11,
-Žin., 1997, Nr.107-2689 (97.11.26)
+VIII-501,
+97.11.11, Žin., 1997, Nr.107-2689 (97.11.26)
 LIETUVOS
 RESPUBLIKOS VALSTYBĖS SKOLOS ĮSTATYMO 2, 3, 7(1), 9, 10 STRAIPSNIŲ PAKEITIMO IR
 PAPILDYMO ĮSTATYMAS
@@ -728,10 +743,17 @@ Lietuvos Respublikos Seimas,
 VALSTYBĖS SKOLOS ĮSTATYMO
 3, 8, 12 STRAIPSNIŲ PAKEITIMO ĮSTATYMO 4 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
+11.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-344](../../pakeitimai/2009/XI-344.md), 2009-07-15, Žin., 2009, Nr. 93-3960 (2009-08-04)
+VALSTYBĖS
+SKOLOS ĮSTATYMO 4, 7 IR 9 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2008-12-02)
+Aušra Bodin (2009-08-04)
 
-autrap@lrs.lt
+aubodi@lrs.lt
