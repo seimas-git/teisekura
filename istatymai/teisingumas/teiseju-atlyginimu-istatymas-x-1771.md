@@ -61,7 +61,8 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
 
 Lietuvos Respublikos
-teisėjų atlyginimų įstatymo
+teisėjų atlyginimų
+įstatymo
 priedėlis
 
 I. LIETUVOS RESPUBLIKOS KONSTITUCINIO TEISMO TEISĖJŲ ATLYGINIMAI
@@ -74,11 +75,11 @@ I. LIETUVOS RESPUBLIKOS KONSTITUCINIO TEISMO TEISĖJŲ ATLYGINIMAI
 
  1.
  Lietuvos Respublikos Konstitucinio Teismo pirmininkas (ar jį pavaduojantis teisėjas)
- 22,7
+ 21
 
  2.
  Lietuvos Respublikos Konstitucinio Teismo teisėjas
- 20,6
+ 19,06
 
 II. BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALGOS
 
@@ -86,7 +87,7 @@ II. BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALG
 
  Eil. Nr.
  Įstaigos pavadinimas
- Pareiginės algos koeficientas
+ Pareiginės algos koeficientas:
 
  pirmininko ar jį pavaduojančiojo (kai nėra etatinio pavaduotojo)
  pirmininko pavaduotojo
@@ -95,55 +96,55 @@ II. BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALG
 
  1.
  Lietuvos Aukščiausiasis Teismas
- 19,1
+ 17,67
  –
- 17,78
- 16,9
+ 16,45
+ 15,63
 
  2.
  Lietuvos vyriausiasis administracinis teismas
- 18,39
- 17,34
+ 17,01
+ 16,07
  –
- 16,46
+ 15,23
 
  3.
  Lietuvos apeliacinis teismas
- 17,78
+ 16,45
  –
- 16,9
- 16,02
+ 15,63
+ 14,98
 
  4.
  Apygardų teismai
- 16,9
+ 15,63
  –
- 16,02
- 15,14
+ 14,98
+ 14
 
  5.
  Apygardų administraciniai teismai
- 16,9
- 16,02
+ 15,63
+ 14,98
  –
- 15,14
+ 14
 
  6.
  Apylinkių teismai:
 
  6.1.
  kuriuose dirba 15 ir daugiau teisėjų
- 15,58
- 14,08
+ 14,41
+ 13,02
  –
- 12,5
+ 11,56
 
  6.2.
  kuriuose dirba 14 ir mažiau teisėjų
- 14,7
- 13,46
+ 13,6
+ 12,45
  –
- 12,5
+ 11,56
 
 Priedėlio redakcija nuo 2011-01-01:
 
@@ -234,6 +235,7 @@ II. BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALG
 
 Priedo pakeitimai:
 [Nr. XI-235](../../pakeitimai/2009/XI-235.md), 2009-04-28, Žin., 2009, Nr. 49-1940 (2009-04-30), i. k. 1091010ISTA00XI-235
+[Nr. XI-362](../../pakeitimai/2009/XI-362.md), 2009-07-17, Žin., 2009, Nr. 91-3917 (2009-07-31), i. k. 1091010ISTA00XI-362
 
 Pakeitimai:
 
@@ -245,4 +247,9 @@ Lietuvos Respublikos teisėjų atlyginimų įstatymo 3 straipsnio pakeitimo įst
 2.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-235](../../pakeitimai/2009/XI-235.md), 2009-04-28, Žin., 2009, Nr. 49-1940 (2009-04-30), i. k. 1091010ISTA00XI-235
+Lietuvos Respublikos teisėjų atlyginimų įstatymo priedėlio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-362](../../pakeitimai/2009/XI-362.md), 2009-07-17, Žin., 2009, Nr. 91-3917 (2009-07-31), i. k. 1091010ISTA00XI-362
 Lietuvos Respublikos teisėjų atlyginimų įstatymo priedėlio pakeitimo įstatymas
