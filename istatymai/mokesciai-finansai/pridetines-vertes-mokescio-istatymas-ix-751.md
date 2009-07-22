@@ -238,12 +238,24 @@ kaip 25 procentus akcijų (dalių, pajų) kiekviename iš jų;
 17) du apmokestinamieji asmenys, jeigu vienas iš jų turi teisę išrinkti
 (paskirti) daugumą kito asmens valdymo organų narių ir (arba) faktiškai
 kontroliuoja to kito asmens priimamus sprendimus.
+[Dalies
+redakcija iki 2009-09-01]
 *32. Standartinis
 PVM tarifas – 19 procentų PVM tarifas.
 *Pastaba. Neatsižvelgiant į 32 dalies nuostatas, cigarečių ir kito
 apdoroto tabako, kurie privalo būti paženklinti iki 2008 m. gruodžio 31 d. užsakytais specialiais ženklais – banderolėmis ir kuriems maksimali mažmeninė
 kaina yra nustatyta atsižvelgiant į 18 procentų pridėtinės vertės mokesčio
 tarifą, o akcizas yra sumokėtas iki 2009 m. sausio 31 d., tiekimui iki 2009 m. kovo 1 d. taikomas 18 procentų pridėtinės vertės mokesčio tarifas.
+[Dalies
+redakcija nuo 2009-09-01]
+*32. Standartinis
+PVM tarifas – 21 procento PVM tarifas.
+*Pastaba: Neatsižvelgiant į 32
+dalies nuostatas, cigarečių ir kito apdoroto tabako, kurie privalo būti
+paženklinti specialiais ženklais – banderolėmis, kurios buvo užsakytos iki 2009
+m. rugsėjo 1 d. ir kuriose maksimali mažmeninė kaina yra nustatyta
+atsižvelgiant į iki 2009 m. rugsėjo 1 d. galiojusį 19 procentų PVM tarifą,
+tiekimui iki 2009 m. gruodžio 1 d. taikomas 19 procentų PVM tarifas.
 
 33. Šalies
 teritorija – Lietuvos Respublikos teritorija ir greta Lietuvos Respublikos
@@ -253,9 +265,9 @@ eksploatuoti jūros dugno ir požeminius gamtos išteklius.
 34. Telekomunikacijų paslaugos – paslaugos, susijusios su
 signalų, žodžių, vaizdo ir garso, duomenų arba kitokios informacijos perdavimu,
 siuntimu arba priėmimu laidinėmis, radijo, optinėmis arba kitokiomis
-elektromagnetinėmis sistemomis, įskaitant teisės naudotis šiomis perdavimo,
-siuntimo arba priėmimo galimybėmis suteikimą arba perdavimą, taip pat prieigos
-prie pasaulinių informacijos tinklų suteikimą.
+elektromagnetinėmis sistemomis, įskaitant teisės naudotis šiomis perdavimo, siuntimo
+arba priėmimo galimybėmis suteikimą arba perdavimą, taip pat prieigos prie
+pasaulinių informacijos tinklų suteikimą.
 35. Transporto priemonės – keleiviams ir (arba) kroviniams vežti
 skirtos transporto priemonės, tenkinančios vieną iš šių sąlygų:
 1) motorinės kelių transporto priemonės, kurių variklio cilindrų
@@ -325,6 +337,7 @@ pakeitimai:
 [Nr. X-261](../../pakeitimai/2005/X-261.md), 2005-06-21, Žin., 2005, Nr. 81-2944 (2005-06-30)
 [Nr. X-1322](../../pakeitimai/2007/X-1322.md), 2007-11-13, Žin., 2007, Nr. 125-5091 (2007-12-01)
 [Nr. XI-114](../../pakeitimai/2008/XI-114.md), 2008-12-23, Žin., 2008, Nr. 149-6034 (2008-12-30)
+[Nr. XI-386](../../pakeitimai/2009/XI-386.md), 2009-07-22, Žin., 2009, Nr. 93-3978 (2009-08-04)
 
 3 straipsnis. Lietuvos Respublikos PVM
 objektas
@@ -352,8 +365,8 @@ apmokestinamasis asmuo.
 3. Importo PVM objektas yra prekių importas, kai prekės pagal šio
 Įstatymo nuostatas laikomos importuotomis šalies teritorijoje.
 4. Be šio straipsnio 1 dalyje nurodyto prekių tiekimo (paslaugų
-teikimo), 2 dalyje nurodyto prekių įsigijimo ir 3 dalyje nurodyto prekių importo,
-PVM objektas yra ir šio Įstatymo 53 straipsnyje nurodytų aplinkybių
+teikimo), 2 dalyje nurodyto prekių įsigijimo ir 3 dalyje nurodyto prekių
+importo, PVM objektas yra ir šio Įstatymo 53 straipsnyje nurodytų aplinkybių
 susidarymas.
 5.
 Neatsižvelgiant į šio straipsnio 2 dalies 1 punktą, PVM objektu nelaikomas šis
@@ -388,14 +401,14 @@ asmeniui, kuriam prekės perduotos, arba trečiajai šaliai perduodama didžioji
 dalis rizikos ir naudos, susijusios su turto nuosavybe, ir numatytas turto
 nuosavybės perdavimas.
 3. Daiktinių teisių į nekilnojamąjį pagal prigimtį daiktą (servituto,
-uzufrukto, užstatymo teisės ar ilgalaikės nuomos) nustatymas ar perdavimas šiame
-Įstatyme taip pat laikomas prekės (to nekilnojamojo pagal prigimtį daikto, dėl
-kurio jos nustatytos) tiekimu. Prekės (nekilnojamojo pagal prigimtį daikto)
-tiekimu šiame Įstatyme laikomas ir pajaus ar vertybinio popieriaus perleidimas
-tuo atveju, kai perleidžiamas pajus ar vertybinis popierius suteikia jo
-turėtojui teisę disponuoti nekilnojamuoju pagal prigimtį daiktu (ar jo dalimi)
-kaip jo savininkui. Šios dalies nuostatos taikomos tik tuo atveju, jeigu
-atlygio už daiktinių teisių nustatymą ar perdavimą, pajaus ar vertybinio
+uzufrukto, užstatymo teisės ar ilgalaikės nuomos) nustatymas ar perdavimas
+šiame Įstatyme taip pat laikomas prekės (to nekilnojamojo pagal prigimtį
+daikto, dėl kurio jos nustatytos) tiekimu. Prekės (nekilnojamojo pagal prigimtį
+daikto) tiekimu šiame Įstatyme laikomas ir pajaus ar vertybinio popieriaus
+perleidimas tuo atveju, kai perleidžiamas pajus ar vertybinis popierius
+suteikia jo turėtojui teisę disponuoti nekilnojamuoju pagal prigimtį daiktu (ar
+jo dalimi) kaip jo savininkui. Šios dalies nuostatos taikomos tik tuo atveju,
+jeigu atlygio už daiktinių teisių nustatymą ar perdavimą, pajaus ar vertybinio
 popieriaus perleidimą suma atitinka nekilnojamojo pagal prigimtį daikto rinkos
 kainą.
 Straipsnio
@@ -473,12 +486,11 @@ pagal šį Įstatymą negalėtų atskaityti.
 suvartojimu PVM mokėtojo privatiems poreikiams tenkinti nelaikomas jų
 perdavimas ar sunaudojimas, kai prekės perduodamos ar sunaudojamos kaip tyrimų
 pavyzdžiai, t. y. prekės, atitinkančios įprastinės PVM mokėtojo veiklos pobūdį
-perduodamos ar sunaudojamos ištyrimui, analizei ar bandymui. Šiuo atveju gali
-būti perduodamas ar sunaudojamas toks prekių kiekis, koks atsižvelgiant į
-prekių prigimtį bei tyrimo, analizės ar bandymo pobūdį, taip pat tai
-reglamentuojančių teisės aktų (jeigu tai reglamentuota teisės aktais)
-atitinkamas nuostatas yra reikalingas tyrimo, analizės ar bandymo kokybei
-užtikrinti.
+perduodamos ar sunaudojamos ištyrimui, analizei ar bandymui. Šiuo atveju gali būti
+perduodamas ar sunaudojamas toks prekių kiekis, koks atsižvelgiant į prekių
+prigimtį bei tyrimo, analizės ar bandymo pobūdį, taip pat tai reglamentuojančių
+teisės aktų (jeigu tai reglamentuota teisės aktais) atitinkamas nuostatas yra
+reikalingas tyrimo, analizės ar bandymo kokybei užtikrinti.
 4. Neatsižvelgiant į šio straipsnio 2 dalies nuostatas, prekių
 suvartojimu PVM mokėtojo privatiems poreikiams tenkinti nelaikomas jų
 perdavimas ar sunaudojimas, kai jos perduodamos arba sunaudojamos kaip
@@ -490,12 +502,12 @@ apribojimus.
 5. Neatsižvelgiant į šio straipsnio 2 dalies nuostatas, prekių
 praradimas nelaikomas jų suvartojimu PVM mokėtojo privatiems poreikiams
 tenkinti.
-6. Jeigu fizinis asmuo PVM mokėtojas, vadovaudamasis šio Įstatymo
-nuostatomis, dalį įsigyto ilgalaikio materialiojo turto priskyrė ekonominei
-veiklai, šio straipsnio nuostatos taikomos tik taip priskirtai to turto daliai.
-Bet kokiam likusios to turto dalies perdavimui ar sunaudojimui šio straipsnio
-nuostatos netaikomos neatsižvelgiant į tai, kad dalis turto pirkimo arba
-importo PVM buvo įtraukta į PVM atskaitą.
+6. Jeigu fizinis asmuo PVM mokėtojas, vadovaudamasis šio Įstatymo nuostatomis,
+dalį įsigyto ilgalaikio materialiojo turto priskyrė ekonominei veiklai, šio
+straipsnio nuostatos taikomos tik taip priskirtai to turto daliai. Bet kokiam
+likusios to turto dalies perdavimui ar sunaudojimui šio straipsnio nuostatos
+netaikomos neatsižvelgiant į tai, kad dalis turto pirkimo arba importo PVM buvo
+įtraukta į PVM atskaitą.
 
 5(1) straipsnis. Prekių pervežimas į kitą
 valstybę narę
@@ -531,11 +543,11 @@ aptarnavimas (remontas, priežiūra, derinimas ir kt.), apdirbimas ir (arba)
 perdirbimas, jeigu po to prekės bus grąžintos atgal į valstybę narę, iš kurios
 jos buvo išvežtos, tam pačiam apmokestinamajam asmeniui, kuris tas prekes
 išvežė;
-6)
-prekių pervežimas į kitą valstybę narę, kurioje šias prekes jomis
-disponuojantis apmokestinamasis asmuo, įsikūręs išvežimo valstybėje narėje,
-naudoja teikti paslaugoms ir todėl jos ten pervežamos laikinai (t. y. tol, kol
-jos reikalingos kitoje valstybėje narėje minėtoms paslaugoms teikti);
+6) prekių
+pervežimas į kitą valstybę narę, kurioje šias prekes jomis disponuojantis
+apmokestinamasis asmuo, įsikūręs išvežimo valstybėje narėje, naudoja teikti
+paslaugoms ir todėl jos ten pervežamos laikinai (t. y. tol, kol jos reikalingos
+kitoje valstybėje narėje minėtoms paslaugoms teikti);
 7)
 prekių laikinas pervežimas ne ilgesniam kaip 24 mėnesių laikotarpiui į kitą
 valstybę narę, jeigu šioms prekėms, jei jos būtų importuojamos iš trečiosios
@@ -565,9 +577,9 @@ perdirbimo, gamybos ir kitų operacijų, atliekamų PVM mokėtojo jėgomis, ir
 (arba) įsigytų paslaugų visuma, kurios rezultatas yra naujas ilgalaikio
 materialiojo turto vienetas. Ilgalaikio materialiojo turto pasigaminimu taip
 pat laikomas pastato (statinio), naudojamo PVM mokėtojo ekonominėje veikloje,
-esminis pagerinimas, nesvarbu, ar šis pastatas (statinys) priklauso PVM mokėtojui
-nuosavybės teise, ar naudojamas kitais pagrindais (jeigu šio Įstatymo 9
-straipsnyje nenustatyta kitaip), ir nesvarbu, ar pastatą (statinį) PVM
+esminis pagerinimas, nesvarbu, ar šis pastatas (statinys) priklauso PVM
+mokėtojui nuosavybės teise, ar naudojamas kitais pagrindais (jeigu šio Įstatymo
+9 straipsnyje nenustatyta kitaip), ir nesvarbu, ar pastatą (statinį) PVM
 mokėtojas pagerino savo jėgomis ar įsigydamas paslaugų iš kitų apmokestinamųjų
 asmenų.
 2. Šio straipsnio nuostatos taikomos tik tuo atveju, jeigu ilgalaikiam
@@ -642,22 +654,23 @@ paslaugų teikimu už atlygį (kai perduodamas objektas, kuris šiame Įstatyme
 preke nelaikomas).
 3. Bet kokio nuosavybės teisės objekto perdavimas dėl juridinio asmens
 PVM mokėtojo pasibaigimo reorganizavimo būdu, kai šio nuosavybės teisės objekto
-(o jeigu jis pasigamintas, – jam pasigaminti sunaudotų prekių ir (arba) paslaugų)
-pirkimo ir (arba) importo PVM ar jo dalis buvo įtraukta į pasibaigiančio PVM
-mokėtojo PVM atskaitą, šiame Įstatyme laikomas prekių tiekimu už atlygį (kai
-perduodamas objektas, kuris šiame Įstatyme laikomas preke) arba paslaugų
-teikimu už atlygį (kai perduodamas objektas, kuris šiame Įstatyme preke
-nelaikomas).
+(o jeigu jis pasigamintas, – jam pasigaminti sunaudotų prekių ir (arba)
+paslaugų) pirkimo ir (arba) importo PVM ar jo dalis buvo įtraukta į
+pasibaigiančio PVM mokėtojo PVM atskaitą, šiame Įstatyme laikomas prekių
+tiekimu už atlygį (kai perduodamas objektas, kuris šiame Įstatyme laikomas
+preke) arba paslaugų teikimu už atlygį (kai perduodamas objektas, kuris šiame
+Įstatyme preke nelaikomas).
 4. Iš esmės pagerinto pastato (statinio), naudoto kitais pagrindais
 negu nuosavybės teise, grąžinimas jo savininkui nepasibaigus šiame Įstatyme
 nustatytam PVM atskaitos tikslinimo laikotarpiui laikomas prekės tiekimu už
 atlygį, jeigu pastatą (statinį) pagerinęs PVM mokėtojas tokiam pagerinimui
 sunaudotų prekių ir (arba) paslaugų pirkimo ir (arba) importo PVM ar jo dalį
-buvo įtraukęs į PVM atskaitą. Šalys turi teisę susitarti, kad pastato (statinio)
-esminis pagerinimas bus laikomas patiektu pastato (statinio) savininkui ne
-grąžinimo metu, o iš karto baigus pagerinimo darbus, ir tokiu atveju tokį
-pagerinimą atlikusiam PVM mokėtojui dėl šio pastato (statinio) netaikomos šio
-Įstatymo nuostatos, susijusios su ilgalaikio materialiojo turto pasigaminimu.
+buvo įtraukęs į PVM atskaitą. Šalys turi teisę susitarti, kad pastato
+(statinio) esminis pagerinimas bus laikomas patiektu pastato (statinio)
+savininkui ne grąžinimo metu, o iš karto baigus pagerinimo darbus, ir tokiu
+atveju tokį pagerinimą atlikusiam PVM mokėtojui dėl šio pastato (statinio)
+netaikomos šio Įstatymo nuostatos, susijusios su ilgalaikio materialiojo turto
+pasigaminimu.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -682,24 +695,24 @@ nustatoma prekių tiekimo (išskyrus prekių tiekimą keleivius Europos Bendrij�
 teritorijoje vežančiuose laivuose, orlaiviuose ir traukiniuose) vieta
 1. Jeigu
 tiekiamos prekės turi būti gabenamos, laikoma, kad prekių tiekimas įvyko šalies
-teritorijoje tuo atveju, kai šių prekių gabenimas pirkėjui prasidėjo šalies teritorijoje
-(neatsižvelgiant į tai, kas (prekių tiekėjas, pirkėjas ar bet kurio iš jų
-užsakymu trečioji šalis) prekes gabena). Tais atvejais, kai tiekiamų prekių
-gabenimas prasidėjo trečiojoje teritorijoje ar trečiojoje valstybėje, prekių
-tiekimas, kai prekes tiekia importuotojas, ir bet koks tolesnis tiekimas
-laikomas įvykusiu šalies teritorijoje, jeigu prekės buvo importuotos Lietuvos
-Respublikoje. Šios dalies nuostatos netaikomos ir prekių tiekimas nelaikomas
-įvykusiu šalies teritorijoje, jeigu prekės išgabenamos į kitą valstybę narę,
-kurioje šis prekių tiekimas bus laikomas įvykusiu dėl tos valstybės narės
-atitinkamų teisės aktų reikalavimų ar dėl prekių tiekėjui suteiktos teisės
-taikant nuostatas, iš esmės tolygias šio straipsnio 3 dalies nuostatoms. Prekių
-tiekėjas (jei pagal šios dalies nuostatas jo prekių, tiekiamų ir gabenamų į
-kitą valstybę narę šio straipsnio 3 dalyje nustatytomis sąlygomis, tiekimo
-vieta būtų šalies teritorijoje), kuris pats pageidauja jo tiekiamų
-prekių tiekimo vieta laikyti kitą valstybę narę, privalo centrinio mokesčio
-administratoriaus nustatyta tvarka kreiptis į vietos mokesčio administratorių
-su prašymu suteikti tokią teisę. Suteiktos teisės negalima atsisakyti ne
-trumpiau kaip 24 mėnesius nuo jos suteikimo.
+teritorijoje tuo atveju, kai šių prekių gabenimas pirkėjui prasidėjo šalies
+teritorijoje (neatsižvelgiant į tai, kas (prekių tiekėjas, pirkėjas ar bet
+kurio iš jų užsakymu trečioji šalis) prekes gabena). Tais atvejais, kai
+tiekiamų prekių gabenimas prasidėjo trečiojoje teritorijoje ar trečiojoje
+valstybėje, prekių tiekimas, kai prekes tiekia importuotojas, ir bet koks
+tolesnis tiekimas laikomas įvykusiu šalies teritorijoje, jeigu prekės buvo
+importuotos Lietuvos Respublikoje. Šios dalies nuostatos netaikomos ir prekių
+tiekimas nelaikomas įvykusiu šalies teritorijoje, jeigu prekės išgabenamos į
+kitą valstybę narę, kurioje šis prekių tiekimas bus laikomas įvykusiu dėl tos
+valstybės narės atitinkamų teisės aktų reikalavimų ar dėl prekių tiekėjui
+suteiktos teisės taikant nuostatas, iš esmės tolygias šio straipsnio 3 dalies
+nuostatoms. Prekių tiekėjas (jei pagal šios dalies nuostatas jo prekių,
+tiekiamų ir gabenamų į kitą valstybę narę šio straipsnio 3 dalyje nustatytomis
+sąlygomis, tiekimo vieta būtų šalies teritorijoje), kuris pats
+pageidauja jo tiekiamų prekių tiekimo vieta laikyti kitą valstybę narę, privalo
+centrinio mokesčio administratoriaus nustatyta tvarka kreiptis į vietos
+mokesčio administratorių su prašymu suteikti tokią teisę. Suteiktos teisės
+negalima atsisakyti ne trumpiau kaip 24 mėnesius nuo jos suteikimo.
 2. Kai tiekiamos prekės (nesvarbu, kas jas gabena) prekių tiekėjo arba
 jo užsakymu kito asmens turi būti surenkamos arba instaliuojamos (nepaisant to,
 ar jos išbandomos), laikoma, kad prekių tiekimas įvyko šalies teritorijoje,
@@ -749,9 +762,9 @@ prekes įsigyja Lietuvos Respublikoje įsikūręs (t. y. kai jo buveinė (jeigu 
 ne fizinis asmuo), padalinys (per kurį įsigyjamos šios prekės) arba nuolatinė
 gyvenamoji vieta (jeigu tai fizinis asmuo) yra Lietuvos Respublikoje)
 apmokestinamasis asmuo, kurio pagrindinis tikslas, kuriam jis įsigyja gamtines
-dujas ir (arba) elektros energiją, yra šių gamtinių dujų ir (arba) elektros
-energijos perpardavimas kitiems asmenims, o šių prekių sunaudojimas jo
-poreikiams yra nedidelis;
+dujas ir (arba) elektros energiją, yra šių gamtinių dujų ir (arba) elektros energijos
+perpardavimas kitiems asmenims, o šių prekių sunaudojimas jo poreikiams yra
+nedidelis;
 2) kai šias prekes įsigyja šios dalies 1 punkte nenurodytas asmuo, –
 jeigu faktinis šių prekių sunaudojimas įvyksta Lietuvos Respublikoje, o kai jos
 faktiškai nesunaudojamos, – pirkėjo buveinė (jeigu tai ne fizinis asmuo),
@@ -939,16 +952,16 @@ paslaugos taip pat laikomos suteiktomis šalies teritorijoje.
 šioje dalyje išvardytas paslaugas ne šalies teritorijoje įsikūręs paslaugų
 teikėjas ar šalies teritorijoje įsikūręs paslaugų teikėjas per padalinį
 užsienio valstybėje teikia Lietuvos Respublikos apmokestinamiesiems asmenims
-(išskyrus tuos atvejus, kai paslaugos suteikiamos šių asmenų padaliniams,
-esantiems už šalies teritorijos ribų) arba užsienio apmokestinamųjų asmenų
-padaliniams, esantiems šalies teritorijoje, laikoma, kad paslaugos suteiktos
-šalies teritorijoje. Šios nuostatos taikomos:
+(išskyrus tuos atvejus, kai paslaugos suteikiamos šių asmenų padaliniams, esantiems
+už šalies teritorijos ribų) arba užsienio apmokestinamųjų asmenų padaliniams,
+esantiems šalies teritorijoje, laikoma, kad paslaugos suteiktos šalies
+teritorijoje. Šios nuostatos taikomos:
 1)
 autorių teisių, taip pat gretutinių teisių, teisių naudotis išradimų patentu,
 pramoniniu dizainu, puslaidininkių gaminio topografija, prekių ženklu, firmos
 vardu, slapta formule ar metodu perdavimui ar teisės naudotis jais suteikimui,
-teisių perdavimui pagal franšizės sutartį ir kitokių pagal savo esmę panašių
-teisių perdavimui;
+teisių perdavimui pagal franšizės sutartį ir kitokių pagal savo esmę panašių teisių
+perdavimui;
 2)
 konsultacinėms, teisinėms, audito, apskaitos, inžinerinėms paslaugoms
 (nenurodytoms šio straipsnio 3 dalies 3 punkte), techninio tikrinimo ir
@@ -967,13 +980,13 @@ reklamos paslaugoms;
 7)
 telekomunikacijų paslaugoms;
 8)
-elektroniniu būdu teikiamoms paslaugoms (tokioms kaip: interneto puslapių
-kūrimas ir jų priežiūra, kompiuterinių programų tiekimas, jų atnaujinimas ir
-priežiūra, prieigos prie duomenų bazių teisės suteikimas, muzikos kūrinių,
-filmų, žaidimų tiekimas, nuotolinis mokymas ir kt. Jeigu tiekėjas ir pirkėjas
-bendrauja elektroniniu būdu, tačiau pati prekė patiekiama arba paslauga
-suteikiama ne elektroniniu būdu, toks bendravimas nelaikomas elektroniniu būdu
-suteiktomis paslaugomis);
+elektroniniu būdu teikiamoms paslaugoms (tokioms kaip: interneto puslapių kūrimas
+ir jų priežiūra, kompiuterinių programų tiekimas, jų atnaujinimas ir priežiūra,
+prieigos prie duomenų bazių teisės suteikimas, muzikos kūrinių, filmų, žaidimų
+tiekimas, nuotolinis mokymas ir kt. Jeigu tiekėjas ir pirkėjas bendrauja
+elektroniniu būdu, tačiau pati prekė patiekiama arba paslauga suteikiama ne
+elektroniniu būdu, toks bendravimas nelaikomas elektroniniu būdu suteiktomis
+paslaugomis);
 9)
 radijo ir televizijos transliavimo paslaugoms;
 10)
@@ -982,10 +995,10 @@ kilnojamųjų daiktų (išskyrus bet kokių rūšių transportą) nuomos paslaug
 įsipareigojimui susilaikyti nuo bet kurios iš šioje dalyje nurodytų veiklų
 vykdymo arba pasinaudojimo bet kuria iš šioje dalyje nurodytų teisių;
 12)
-teisės prieiti prie gamtinių dujų ir elektros energijos tiekimo sistemų,
-transportuoti gamtines dujas ir (arba) elektros energiją gamtinių dujų ir
-elektros energijos tiekimo sistemomis suteikimui bei kitoms tiesiogiai su tuo
-susijusioms paslaugoms;
+teisės prieiti prie gamtinių dujų ir elektros energijos tiekimo sistemų, transportuoti
+gamtines dujas ir (arba) elektros energiją gamtinių dujų ir elektros energijos
+tiekimo sistemomis suteikimui bei kitoms tiesiogiai su tuo susijusioms
+paslaugoms;
 13)
 atstovavimo (agento) paslaugoms, kai atstovaujama teikiant arba įsigyjant bet
 kurią iš šioje dalyje nurodytų paslaugų.
@@ -1024,9 +1037,9 @@ kūrimo, pardavimo ir kitokio perdavimo paslaugos laikomos suteiktomis šalies
 teritorijoje ir tuo atveju, kai jas asmeniui, kuris nėra apmokestinamasis
 asmuo, kurio buveinė (jeigu tai ne fizinis asmuo) arba nuolatinė gyvenamoji
 vieta (jeigu tai fizinis asmuo) yra Lietuvos Respublikoje, teikia įsikūręs už
-Europos Bendrijų teritorijos ribų asmuo arba kai paslauga teikiama per
-padalinį, esantį už Europos Bendrijų teritorijos ribų, o suteikta paslauga
-faktiškai naudojamasi šalies teritorijoje.
+Europos Bendrijų teritorijos ribų asmuo arba kai paslauga teikiama per padalinį,
+esantį už Europos Bendrijų teritorijos ribų, o suteikta paslauga faktiškai
+naudojamasi šalies teritorijoje.
 Straipsnio
 pakeitimai:
 [Nr. IX-1708](../../pakeitimai/2003/IX-1708--pridetines-vertes-mokescio-istatymas-ix-751.md), 2003-07-04, Žin., 2003, Nr. 75-3474 (2003-07-30)
@@ -1120,20 +1133,20 @@ pirkėjas (klientas) moka atlygį už patiektą prekę arba suteiktą paslaugą;
 mokestinio laikotarpio, kurį prekės buvo patiektos arba paslaugos suteiktos,
 mokestinio laikotarpio paskutinę dieną, jeigu iki šios dienos neįvyko nė vienas
 iš šios dalies 1 ir 2 punktuose nurodytų įvykių.
-4. Neatsižvelgiant į šio straipsnio 1, 2 ir 3 dalių nuostatas, tais atvejais,
-kai už prekes arba paslaugas visiškai ar iš dalies atlyginama prieš prekių
-perdavimą ar paslaugų suteikimą, prievolė apskaičiuoti PVM atsiranda, kai
-gaunamas toks visiškas ar dalinis atlygis, jeigu pagal sandorio sąlygas šios
-prekės bus perduotos arba visos paslaugos suteiktos ne anksčiau kaip po 12
+4. Neatsižvelgiant į šio straipsnio 1, 2 ir 3 dalių nuostatas, tais
+atvejais, kai už prekes arba paslaugas visiškai ar iš dalies atlyginama prieš
+prekių perdavimą ar paslaugų suteikimą, prievolė apskaičiuoti PVM atsiranda,
+kai gaunamas toks visiškas ar dalinis atlygis, jeigu pagal sandorio sąlygas
+šios prekės bus perduotos arba visos paslaugos suteiktos ne anksčiau kaip po 12
 mėnesių nuo sandorio sudarymo dienos (toliau šiame Įstatyme visiškas arba
 dalinis atlygis, mokamas prieš prekės perdavimą arba paslaugos suteikimą,
 vadinamas avansu). Šios dalies nuostatos netaikomos tais atvejais, kai
 apmokestinamoji vertė yra marža, apskaičiuota šio Įstatymo 102 ir 107
 straipsniuose nustatyta tvarka.
-5.
-Neatsižvelgiant į kitas šio straipsnio nuostatas, prekių tiekimo atveju,
-nurodytu šio Įstatymo 4 straipsnio 2 dalyje, prievolė apskaičiuoti PVM
-atsiranda, kai prekės perduodamos.
+5. Neatsižvelgiant
+į kitas šio straipsnio nuostatas, prekių tiekimo atveju, nurodytu šio Įstatymo
+4 straipsnio 2 dalyje, prievolė apskaičiuoti PVM atsiranda, kai prekės
+perduodamos.
 6.
 Neatsižvelgiant į kitas šio straipsnio nuostatas, ilgalaikių paslaugų (t. y.
 paslaugų, kurios teikiamos tam tikrą tęstinį laikotarpį (telekomunikacijų,
@@ -1150,11 +1163,11 @@ ir negautas atlygis, prievolė apskaičiuoti PVM atsiranda kitą dieną po minė
 termino, per kurį dokumentas turėjo būti išrašytas, pabaigos. Jeigu pagal
 nuomos sutartį nuomojamą daiktą numatyta nuomininkui perduoti ne anksčiau kaip
 po 12 mėnesių nuo sandorio sudarymo dienos ir gaunamas avansas, taikomos šio
-straipsnio 4 dalies nuostatos. Jeigu šiame straipsnyje nurodytų paslaugų teikėjas
-arba prekių tiekėjas yra užsienio apmokestinamasis asmuo, o pagal šio Įstatymo
-nuostatas apskaičiuoti ir sumokėti PVM privalo pirkėjas (klientas), prievolė
-apskaičiuoti PVM atsiranda įvykus tam iš nurodytų įvykių, kuris įvyksta
-anksčiau:
+straipsnio 4 dalies nuostatos. Jeigu šiame straipsnyje nurodytų paslaugų
+teikėjas arba prekių tiekėjas yra užsienio apmokestinamasis asmuo, o pagal šio
+Įstatymo nuostatas apskaičiuoti ir sumokėti PVM privalo pirkėjas (klientas),
+prievolė apskaičiuoti PVM atsiranda įvykus tam iš nurodytų įvykių, kuris
+įvyksta anksčiau:
 1) kai
 pirkėjas (klientas) gauna apskaitos dokumentą, kuriuo įformintas per atitinkamą
 ataskaitinį laikotarpį suteiktų paslaugų arba patiektų prekių kiekis;
@@ -1177,13 +1190,13 @@ pasigamintas turtas pradedamas naudoti PVM mokėtojo ekonominėje veikloje
 9. PVM
 mokėtojas, tiekiantis žemės ūkio produkciją, kurios tiekimas šio Įstatymo ir
 kitų teisės aktų nustatyta tvarka turi būti įforminamas žemės ūkio produkcijos
-pirkėjo išrašoma PVM sąskaita-faktūra, turi teisę pasirinkti specialią apmokestinamojo
-momento nustatymo tvarką, pagal kurią prievolė apskaičiuoti PVM už jo tiekiamą
-žemės ūkio produkciją atsiranda, kai sumokamas atlygis už ją. Jeigu atlygis
-mokamas dalimis, PVM apskaičiuojamas dalimis kiekvienos atlygio dalies
-sumokėjimo momentu. Kai už patiektą žemės ūkio produkciją turi būti mokamos
-subsidijos ar dotacijos, kurios įtraukiamos į apmokestinamąją žemės ūkio
-produkcijos vertę, PVM nuo šios apmokestinamosios vertės dalies
+pirkėjo išrašoma PVM sąskaita-faktūra, turi teisę pasirinkti specialią
+apmokestinamojo momento nustatymo tvarką, pagal kurią prievolė apskaičiuoti PVM
+už jo tiekiamą žemės ūkio produkciją atsiranda, kai sumokamas atlygis už ją.
+Jeigu atlygis mokamas dalimis, PVM apskaičiuojamas dalimis kiekvienos atlygio
+dalies sumokėjimo momentu. Kai už patiektą žemės ūkio produkciją turi būti
+mokamos subsidijos ar dotacijos, kurios įtraukiamos į apmokestinamąją žemės
+ūkio produkcijos vertę, PVM nuo šios apmokestinamosios vertės dalies
 apskaičiuojamas, kai pirkėjas sumoka atitinkamą sumą. Pasirinkimą taikyti šioje
 dalyje nustatytą specialią apmokestinamojo momento nustatymo tvarką PVM
 mokėtojas privalo deklaruoti vietos mokesčio administratoriui centrinio
@@ -1192,9 +1205,9 @@ mokesčio administratoriaus nustatyta tvarka ir ji taikoma apskaičiuojant PVM u
 prašymo pateikimo dienos. PVM mokėtojas turi teisę šio pasirinkimo atsisakyti,
 tačiau ne anksčiau kaip praėjus 24 mėnesiams nuo to mokestinio laikotarpio,
 kurį ši tvarka buvo pradėta taikyti, pradžios, o PVM už žemės ūkio produkciją,
-kuri buvo patiekta, bet mokestis nebuvo apskaičiuotas, apskaičiuojamas pirmąjį
-mokestinį laikotarpį, nuo kurio vėl pradėta taikyti bendra apmokestinamojo
-momento nustatymo tvarka.
+kuri buvo patiekta, bet mokestis nebuvo apskaičiuotas, apskaičiuojamas pirmąjį mokestinį
+laikotarpį, nuo kurio vėl pradėta taikyti bendra apmokestinamojo momento
+nustatymo tvarka.
 10. Prievolė
 apskaičiuoti PVM už prekių tiekimą į kitą valstybę narę, kuriam taikomos šio
 Įstatymo VI skyriaus nuostatos, atsiranda, kai išrašoma PVM sąskaita-faktūra,
@@ -1224,9 +1237,9 @@ importo skola muitinei, jeigu prekėms šie muitai ar rinkliavos būtų taikomi.
 straipsnio 7 dalį, PVM turi būti apskaičiuojamas tame straipsnyje nustatytu
 momentu.
 Straipsnio pakeitimai:
-[Nr. IX-1362](../../pakeitimai/2003/IX-1362.md), 2003-03-13,
-Žin., 2003, Nr. 32-1310 (2003-04-02)
-[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
+[Nr. IX-1362](../../pakeitimai/2003/IX-1362.md), 2003-03-13, Žin., 2003, Nr. 32-1310 (2003-04-02)
+[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15,
+Žin., 2004, Nr. 17-505 (2004-01-31)
 
 15
 straipsnis. Apmokestinamoji vertė
@@ -1317,10 +1330,10 @@ vertę sudaro nurodytosios palūkanos.
 10.
 Apmokestinamoji vertė šio Įstatymo 9 straipsnio 2 dalyje nurodytais prekių
 tiekimo arba paslaugų teikimo atvejais yra ta vertė, kokios vertės nuosavybės
-teisės objektas yra perduodamas. Apmokestinamoji vertė šio Įstatymo 9
-straipsnio 3 dalyje nurodytais prekių tiekimo arba paslaugų teikimo atvejais
-yra ta nuosavybės teisės objekto vertės dalis, nuo kurios turėtų būti
-tikslinama PVM atskaita šio Įstatymo VIII skyriaus nustatyta tvarka.
+teisės objektas yra perduodamas. Apmokestinamoji vertė šio Įstatymo 9 straipsnio
+3 dalyje nurodytais prekių tiekimo arba paslaugų teikimo atvejais yra ta
+nuosavybės teisės objekto vertės dalis, nuo kurios turėtų būti tikslinama PVM
+atskaita šio Įstatymo VIII skyriaus nustatyta tvarka.
 11.
 Apmokestinamoji vertė šio Įstatymo 9 straipsnio 4 dalyje nurodytu atveju yra
 visa pastato (statinio) esminio pagerinimo darbų vertė (kai pastato (statinio)
@@ -1353,9 +1366,9 @@ apmokestinimo taikant 0 procentų PVM tarifą, ir neįtrauktos į prekių įsigi
 vertę.
 14. Kai
 teikiamos prekių vežimo tarp valstybių narių paslaugos ir dalis vežimo maršruto
-eina per Europos Bendrijų teritorijai nepriklausančius vandenis,
-apmokestinamoji paslaugos vertė sumažinama dalimi, proporcinga tai maršruto
-daliai visame maršrute.
+eina per Europos Bendrijų teritorijai nepriklausančius vandenis, apmokestinamoji
+paslaugos vertė sumažinama dalimi, proporcinga tai maršruto daliai visame
+maršrute.
 15.
 Importuojamų prekių apmokestinamoji vertė, nuo kurios skaičiuojamas importo
 PVM, apskaičiuojama prie šių prekių muitinės vertės, nustatytos vadovaujantis
@@ -1409,8 +1422,8 @@ galiojusį apmokestinimo momentu, o jeigu dėl šio Įstatymo 83 straipsnyje
 nurodytų aplinkybių keičiasi pirkėjo mokėtinas atlygis, – tų aplinkybių
 įforminimo dieną.
 22.
-Atsiradus prievolei skaičiuoti PVM pagal šio Įstatymo 53 straipsnį, PVM turi
-būti skaičiuojamas nuo apmokestinamosios vertės, apskaičiuotos laikantis tame
+Atsiradus prievolei skaičiuoti PVM pagal šio Įstatymo 53 straipsnį, PVM turi būti
+skaičiuojamas nuo apmokestinamosios vertės, apskaičiuotos laikantis tame
 straipsnyje nustatytų taisyklių.
 Straipsnio
 pakeitimai:
@@ -1521,9 +1534,9 @@ neapmokestinamos asmens ir visuomenės sveikatos priežiūros paslaugos, kurias
 teikia asmenys, atitinkamų teisės aktų nustatyta tvarka įgiję teisę
 teikti šias paslaugas.
 2. PVM
-neapmokestinamos šio straipsnio 1 dalyje nurodytų asmenų tiekiamos prekės ir teikiamos
-kitos, negu nurodyta šio straipsnio 1 dalyje, paslaugos, kai tenkinamos visos
-šios sąlygos:
+neapmokestinamos šio straipsnio 1 dalyje nurodytų asmenų tiekiamos prekės ir
+teikiamos kitos, negu nurodyta šio straipsnio 1 dalyje, paslaugos, kai
+tenkinamos visos šios sąlygos:
 1) šios
 prekės tiekiamos ir paslaugos teikiamos šio straipsnio 1 dalyje nurodytų
 paslaugų vartotojams;
@@ -1605,9 +1618,9 @@ teikiamos bibliografinės ir informacinės paslaugos.
 neapmokestinamos šio straipsnio 1 dalyje nurodytų asmenų tiekiamos prekės ir
 teikiamos kitos, negu nurodyta šio straipsnio 1 dalyje, paslaugos, kai
 tenkinamos visos šios sąlygos:
-1) šios prekės
-tiekiamos ir paslaugos teikiamos šio straipsnio 1 dalyje nurodytų paslaugų
-vartotojams;
+1) šios
+prekės tiekiamos ir paslaugos teikiamos šio straipsnio 1 dalyje nurodytų
+paslaugų vartotojams;
 2) šių prekių
 tiekimas ir paslaugų teikimas yra susiję su šio straipsnio 1 dalyje nurodytų
 paslaugų teikimu.
@@ -1622,10 +1635,10 @@ paslaugomis šiame straipsnyje laikoma:
 dalyvauti kūno kultūros arba sporto renginyje suteikimas. Šio punkto nuostatos
 netaikomos bilietų į kūno kultūros arba sporto renginius pardavimui;
 2) paslaugos,
-teikiamos kūno kultūros ir sporto dalyviams, tiesiogiai susijusios su jų dalyvavimu,
-t. y. teisės naudotis kūno kultūrai ir sportui pritaikytomis patalpomis,
-teritorijomis ir (arba) inventoriumi suteikimas, kūno kultūros ir sporto
-dalyvių treniravimo ir kitos panašios paslaugos. Prie tokių paslaugų
+teikiamos kūno kultūros ir sporto dalyviams, tiesiogiai susijusios su jų
+dalyvavimu, t. y. teisės naudotis kūno kultūrai ir sportui pritaikytomis
+patalpomis, teritorijomis ir (arba) inventoriumi suteikimas, kūno kultūros ir
+sporto dalyvių treniravimo ir kitos panašios paslaugos. Prie tokių paslaugų
 nepriskiriamos apgyvendinimo, maitinimo ir vežimo paslaugos.
 
 24 straipsnis. Veikla, nenurodyta šio Įstatymo 20, 21,
@@ -1646,10 +1659,9 @@ prekės (kai šis prekių tiekimas yra susijęs su minėtų paslaugų teikimu), 
 šias prekes ir paslaugas, be aukojamų lėšų, negaunamas joks papildomas atlygis.
 
 3. PVM
-neapmokestinamos religinių bendruomenių, bendrijų ir centrų teikiamos
-paslaugos, kai šie asmenys kitą asmenį aprūpina personalu, reikalingu
-atitinkamoms šio Įstatymo 20, 21 arba 22 straipsnyje nurodytoms paslaugoms
-teikti.
+neapmokestinamos religinių bendruomenių, bendrijų ir centrų teikiamos paslaugos,
+kai šie asmenys kitą asmenį aprūpina personalu, reikalingu atitinkamoms šio
+Įstatymo 20, 21 arba 22 straipsnyje nurodytoms paslaugoms teikti.
 4. PVM
 neapmokestinamos pelno nesiekiančių juridinių asmenų, vykdančių šio Įstatymo
 20, 21, 22, 23 straipsniuose ar šio straipsnio 1, 2 ir 6 dalyse nurodytą
@@ -1658,12 +1670,12 @@ prekės ir (arba) teikiamos paslaugos (įskaitant bilietų į nurodytus renginiu
 pardavimą), jeigu surinktos lėšos, likusios padengus renginio organizavimo
 išlaidas, bus skirtos tik labdarai ir (arba) šių asmenų vykdomai visuomenei
 naudingai veiklai. Ši nuostata taikoma ne daugiau kaip 12 konkretaus juridinio
-asmens organizuojamų labdaros ir paramos renginių per kalendorinius metus.
-Jeigu per kalendorinius metus organizuojama daugiau kaip 12 renginių,
-kiekvienam vėlesniam renginiui ir su juo susijusiam prekių tiekimui ir (arba)
-paslaugų teikimui PVM taikomas vadovaujantis bendra šio Įstatymo nustatyta
-tvarka. Labdaros ir paramos renginiu šiame Įstatyme laikomas kultūros (teatro,
-muzikos, choreografijos ir pan.) renginys, mugė ar panašus renginys, jeigu jį
+asmens organizuojamų labdaros ir paramos renginių per kalendorinius metus. Jeigu
+per kalendorinius metus organizuojama daugiau kaip 12 renginių, kiekvienam
+vėlesniam renginiui ir su juo susijusiam prekių tiekimui ir (arba) paslaugų
+teikimui PVM taikomas vadovaujantis bendra šio Įstatymo nustatyta tvarka.
+Labdaros ir paramos renginiu šiame Įstatyme laikomas kultūros (teatro, muzikos,
+choreografijos ir pan.) renginys, mugė ar panašus renginys, jeigu jį
 organizuojant nurodoma (bilietuose, skelbimuose ar kitu būdu), kad visos tokio
 renginio metu surinktos lėšos, likusios padengus renginio organizavimo
 išlaidas, bus naudojamos labdarai ir (arba) renginį organizuojančio juridinio
@@ -1713,10 +1725,11 @@ pardavimui, reklamos paslaugoms ir kitai ūkinei komercinei veiklai šio
 straipsnio 1 dalies nuostatos netaikomos.
 
 27 straipsnis. Draudimo paslaugos
-PVM neapmokestinamos
-visų rūšių draudimo ir perdraudimo paslaugos, išskyrus nurodytąsias šio
-Įstatymo 46 straipsnyje, taip pat su draudimo ir perdraudimo paslaugomis
-susijusios paslaugos, kurias teikia draudimo ir perdraudimo tarpininkai.
+PVM
+neapmokestinamos visų rūšių draudimo ir perdraudimo paslaugos, išskyrus
+nurodytąsias šio Įstatymo 46 straipsnyje, taip pat su draudimo ir perdraudimo
+paslaugomis susijusios paslaugos, kurias teikia draudimo ir perdraudimo
+tarpininkai.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -1747,11 +1760,11 @@ neapmokestinami sandoriai dėl valiutos (įskaitant valiutų keitimą), taip
 pat grynųjų pinigų įmokų priėmimo ir išmokų mokėjimo, pinigų tvarkymo ir kitos
 paslaugos, tiesiogiai susijusios su bet kokios valiutos banknotais ir
 monetomis.
-5. PVM
-neapmokestinami sandoriai dėl vertybinių popierių, išvestinių finansinių
-priemonių, taip pat tarpininkavimo nurodytuose sandoriuose ir kitos tiesiogiai
-su nurodytais sandoriais susijusios paslaugos (emisijos organizavimas,
-vykdymas, registravimas ir kt.). Šios dalies nuostatos netaikomos:
+5. PVM neapmokestinami
+sandoriai dėl vertybinių popierių, išvestinių finansinių priemonių, taip pat
+tarpininkavimo nurodytuose sandoriuose ir kitos tiesiogiai su nurodytais
+sandoriais susijusios paslaugos (emisijos organizavimas, vykdymas,
+registravimas ir kt.). Šios dalies nuostatos netaikomos:
 1) sandoriams
 dėl vertybinių popierių, patvirtinančių kokias nors teises į nekilnojamuosius
 pagal prigimtį daiktus;
@@ -1765,9 +1778,9 @@ vertybinius popierius, nurodytus šios dalies 2 punkte;
 popierių ir (arba) išvestinių finansinių priemonių saugojimo paslaugoms;
 5) vertybinių
 popierių ir (arba) išvestinių finansinių priemonių portfelio valdymo,
-konsultavimo investavimo į vertybinius popierius ir (arba) išvestines finansines
-priemones klausimais, taip pat vertybinių popierių ir (arba) išvestinių
-finansinių priemonių rinkos tyrimo paslaugoms.
+konsultavimo investavimo į vertybinius popierius ir (arba) išvestines
+finansines priemones klausimais, taip pat vertybinių popierių ir (arba)
+išvestinių finansinių priemonių rinkos tyrimo paslaugoms.
 6. PVM
 neapmokestinamos investicinių kintamojo kapitalo bendrovių, uždaro tipo
 investicinių bendrovių, investicinių fondų ir pensijų fondų turto valdymo
@@ -1790,12 +1803,12 @@ Straipsnio pakeitimai:
 [Nr. X-1322](../../pakeitimai/2007/X-1322.md), 2007-11-13, Žin., 2007, Nr. 125-5091 (2007-12-01)
 
 29 straipsnis. Specialūs ženklai
-PVM
-neapmokestinami pašto mokos ženklai ir kiti Lietuvos Respublikos Vyriausybės ar
-jos įgaliotos institucijos patvirtintame sąraše nurodyti specialūs ženklai,
-kurie parduodami už jų nominalią vertę. Ši nuostata taikoma tik tiems pašto
-mokos ženklams, kurie Lietuvos Respublikoje gali būti naudojami apmokėjimui už
-suteiktą pašto paslaugą patvirtinti.
+PVM neapmokestinami
+pašto mokos ženklai ir kiti Lietuvos Respublikos Vyriausybės ar jos įgaliotos
+institucijos patvirtintame sąraše nurodyti specialūs ženklai, kurie parduodami
+už jų nominalią vertę. Ši nuostata taikoma tik tiems pašto mokos ženklams,
+kurie Lietuvos Respublikoje gali būti naudojami apmokėjimui už suteiktą pašto
+paslaugą patvirtinti.
 
 30 straipsnis. Azartiniai lošimai ir loterijos
 PVM
@@ -1818,9 +1831,9 @@ ilgesnis kaip 2 mėnesiai.
 neapmokestinama kitų, negu gyvenamosios patalpos, nekilnojamųjų pagal prigimtį
 daiktų nuoma, išskyrus:
 1) bet kokių
-transporto priemonių (įskaitant orlaivius, laivus, geležinkelio riedmenis) stovėjimo,
-saugojimo aikštelių, garažų ar kitų panašios paskirties nekilnojamųjų pagal
-prigimtį daiktų nuomą;
+transporto priemonių (įskaitant orlaivius, laivus, geležinkelio riedmenis)
+stovėjimo, saugojimo aikštelių, garažų ar kitų panašios paskirties
+nekilnojamųjų pagal prigimtį daiktų nuomą;
 2) bet kokių
 įrengimų (įskaitant seifo kameras), atitinkančių nekilnojamojo pagal prigimtį
 daikto sąvoką nuomą.
@@ -1831,7 +1844,8 @@ neapmokestinamas, jeigu to daikto nuoma buvo neapmokestinama PVM.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
-[Nr. X-1322](../../pakeitimai/2007/X-1322.md), 2007-11-13, Žin., 2007, Nr. 125-5091 (2007-12-01)
+[Nr. X-1322](../../pakeitimai/2007/X-1322.md), 2007-11-13,
+Žin., 2007, Nr. 125-5091 (2007-12-01)
 
 32 straipsnis. Nekilnojamųjų pagal prigimtį
 daiktų pardavimas ar kitoks perdavimas
@@ -1840,10 +1854,10 @@ neapmokestinamas pastatų, statinių ar jų dalių (išskyrus naujus pastatus ir
 statinius, naujas pastatų ir statinių dalis) pardavimas ar kitoks perdavimas,
 kai pagal sandorio sąlygas asmuo, kuriam toks daiktas perduodamas, arba
 trečioji šalis įgyja teisę disponuoti juo kaip jo savininkas. Laikoma, kad:
-1) naujas pastatas
-ar statinys – tai nebaigtas pastatas ar statinys, taip pat baigtas pastatas ar
-statinys – 24 mėnesius po jo užbaigimo (pripažinimo tinkamu naudoti) arba
-esminio pagerinimo;
+1) naujas
+pastatas ar statinys – tai nebaigtas pastatas ar statinys, taip pat baigtas
+pastatas ar statinys – 24 mėnesius po jo užbaigimo (pripažinimo tinkamu
+naudoti) arba esminio pagerinimo;
 2) nauja
 pastato ar statinio dalis – tai naujo pastato ar statinio, kaip jis apibrėžtas
 šios dalies 1 punkte, dalis, taip pat naujai pastatyta nenaujo pastato ar
@@ -1945,10 +1959,10 @@ pakeitimai:
 35
 straipsnis. Importuojamos ir į kitą valstybę narę tiekiamos prekės
 1. Importo PVM neapmokestinamos importuojamos
-prekės, jeigu importo metu žinoma, kad jos yra skirtos išgabenti ir bus
-išgabentos į kitą valstybę narę, o importuotojo prekių tiekimas iš Lietuvos
-Respublikos į kitą valstybę narę pagal šio Įstatymo VI skyriaus nuostatas
-apmokestinamas taikant 0 procentų PVM tarifą.
+prekės, jeigu importo metu žinoma, kad jos yra skirtos išgabenti ir bus išgabentos
+į kitą valstybę narę, o importuotojo prekių tiekimas iš Lietuvos Respublikos į
+kitą valstybę narę pagal šio Įstatymo VI skyriaus nuostatas apmokestinamas
+taikant 0 procentų PVM tarifą.
 2. Šio
 straipsnio nuostatos taikomos, jeigu importuotojas yra registruotas PVM
 mokėtoju Lietuvos Respublikoje, o prekės išgabenamos į kitą valstybę narę per
@@ -1959,8 +1973,7 @@ gali būti nustatytas ir ilgesnis išgabenimo terminas.
 straipsnio įgyvendinimo tvarką nustato Muitinės departamentas prie Lietuvos
 Respublikos finansų ministerijos (toliau – Muitinės departamentas) kartu su
 centriniu mokesčio administratoriumi.
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 
 36 straipsnis. Diplomatinėms atstovybėms,
@@ -2003,10 +2016,10 @@ pakeitimai:
 
 37 straipsnis. Keleivių atgabenamos prekės
 Lietuvos
-Respublikos Vyriausybės nustatytais atvejais ir tvarka importo PVM
-neapmokestinamos keleivių atgabenamos prekės, jeigu jos neviršija Lietuvos
-Respublikos Vyriausybės nustatytų kiekių, kuriuos keleiviams leista įsivežti be
-importo mokesčių.
+Respublikos Vyriausybės nustatytais atvejais ir tvarka importo PVM neapmokestinamos
+keleivių atgabenamos prekės, jeigu jos neviršija Lietuvos Respublikos
+Vyriausybės nustatytų kiekių, kuriuos keleiviams leista įsivežti be importo
+mokesčių.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -2123,8 +2136,8 @@ institucija.
 4. Importo PVM neapmokestinamos prekės, atsiunčiamos nedidelės vertės
 nekomercinio pobūdžio siuntmenose (dokumentų siuntose, pašto siuntose ar pašto
 siuntiniuose). Siuntmena laikoma nedidelės vertės, jeigu jos muitinė vertė
-neviršija 160 litų. Siuntmena laikoma nekomercinio pobūdžio, jeigu tenkinamos
-visos šios sąlygos:
+neviršija 160 litų. Siuntmena laikoma nekomercinio pobūdžio, jeigu tenkinamos visos
+šios sąlygos:
 1) siuntmenos
 gavėjas – fizinis asmuo;
 2) siuntmeną
@@ -2170,11 +2183,11 @@ Bendrijų teritorijos.
 2. Jeigu šiame skyriuje nenustatyta kitaip, tiekiamos prekės
 apmokestinamos taikant 0 procentų PVM tarifą, jeigu jas pirkėjas, įsikūręs už
 šalies teritorijos ribų ir neturintis šalies teritorijoje padalinio, ar jo
-užsakymu kitas asmuo išgabena iš Europos Bendrijų teritorijos, išskyrus atvejus,
-kai pirkėjas išgabena įrangą, atsargines dalis ar atsargas, skirtas asmeniniams
-poreikiams naudojamiems laivams, orlaiviams ar kitoms transporto priemonėms.
-Kai prekės išgabenamos asmeniniame keleivio bagaže, 0 procentų PVM tarifas
-taikomas 42 straipsnyje nustatyta tvarka.
+užsakymu kitas asmuo išgabena iš Europos Bendrijų teritorijos, išskyrus
+atvejus, kai pirkėjas išgabena įrangą, atsargines dalis ar atsargas, skirtas
+asmeniniams poreikiams naudojamiems laivams, orlaiviams ar kitoms transporto
+priemonėms. Kai prekės išgabenamos asmeniniame keleivio bagaže, 0 procentų PVM
+tarifas taikomas 42 straipsnyje nustatyta tvarka.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -2184,10 +2197,10 @@ straipsnis. Keleivių išgabenamos prekės
 1. Taikant 0 procentų PVM tarifą apmokestinamos asmenų, kurių nuolatinė
 gyvenamoji vieta nėra Europos Bendrijų teritorijoje (toliau šiam straipsnyje –
 užsienio keleivis), išgabenamos iš Europos Bendrijų teritorijos Lietuvos
-Respublikoje įsigytos prekės, kurių vertė viršija Lietuvos Respublikos Vyriausybės
-nustatytą minimalią ribą. Užsienio keleivis privalo įrodyti, kad jo nuolatinė
-gyvenamoji vieta nėra Europos Bendrijų teritorijoje, pateikdamas Lietuvos
-Respublikos Vyriausybės nustatytos rūšies dokumentą.
+Respublikoje įsigytos prekės, kurių vertė viršija Lietuvos Respublikos
+Vyriausybės nustatytą minimalią ribą. Užsienio keleivis privalo įrodyti, kad jo
+nuolatinė gyvenamoji vieta nėra Europos Bendrijų teritorijoje, pateikdamas
+Lietuvos Respublikos Vyriausybės nustatytos rūšies dokumentą.
 2. Šio
 straipsnio 1 dalies nuostatos įgyvendinamos grąžinant nurodytiesiems užsienio
 keleiviams PVM sumą, kurią jie sumokėjo už Lietuvos Respublikoje įsigytas ir
@@ -2195,7 +2208,8 @@ išgabenamas prekes. Šių nuostatų taikymo tvarką ir atvejus nustato Lietuvos
 Respublikos Vyriausybė.
 Straipsnio
 pakeitimai:
-[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
+[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15,
+Žin., 2004, Nr. 17-505 (2004-01-31)
 
 43 straipsnis. Laivai ir orlaiviai1. Taikant 0 procentų PVM tarifą apmokestinamas tiekimas, priežiūra, remontas ir (arba) pertvarkymas (modernizavimas), taip pat nuoma ar čarteris:1) jūrų laivų, skirtų keleiviams ir (arba) kroviniams vežti tarptautiniais maršrutais ir (arba) kitokioms paslaugoms už atlygį teikti;2) jūrų žvejybos laivų;3) laivų, skirtų paieškos ir gelbėjimo darbams jūroje.2. Taikant 0 procentų PVM tarifą apmokestinamas orlaivių tiekimas, nuoma ar čarteris, jeigu orlaiviai tiekiami ar nuomojami apmokestinamiesiems asmenims, daugiau kaip pusę pajamų per metus gaunantiems iš keleivių ir (arba) krovinių vežimo ar kitokių paslaugų teikimo už atlyginimą oro transportu tarptautiniais maršrutais, taip pat šių orlaivių (išskyrus orlaivius, naudojamus asmeniniams poreikiams) priežiūra ir remontas, jeigu šios paslaugos teikiamos šioje dalyje nurodytiems apmokestinamiesiems asmenims.3. Taikant 0 procentų PVM tarifą apmokestinamas įprastinės ir būtinos šio straipsnio 1 ir 2 dalyse nurodytiems laivams ir orlaiviams įrangos tiekimas ir montavimas į tokius laivus ir orlaivius, jau įmontuotos tokios įrangos remontas ir priežiūra (įskaitant atvejus, kai įrangos, naudotos šio straipsnio 1 ir 2 dalyse nurodytuose laivuose ir orlaiviuose, remontas ar priežiūra atliekama šią įrangą išmontavus), atsarginių dalių tiekimas į nurodytus laivus ir orlaivius, taip pat atsarginių dalių nuoma, kai šios dalys įmontuojamos į nurodytus laivus ir orlaivius. Šios dalies nuostatos netaikomos, jei orlaiviai naudojami asmeniniams poreikiams.4. Taikant 0 procentų PVM tarifą taip pat apmokestinamos:1) paslaugos, reikalingos šio straipsnio 1 dalyje nurodytiems laivams ar jų kroviniams tiesiogiai aptarnauti ir tiesioginiams jų poreikiams tenkinti;2) paslaugos, teikiamos šio straipsnio 2 dalyje nurodytiems asmenims, reikalingos orlaiviams ar jų kroviniams tiesiogiai aptarnauti ir tiesioginiams jų poreikiams tenkinti. Šio punkto nuostatos netaikomos, jei orlaiviai naudojami asmeniniams poreikiams.
 Straipsnio
@@ -2230,11 +2244,11 @@ straipsnis. Vežimo paslaugos ir susiję sandoriai
 Taikant 0 procentų PVM tarifą apmokestinamos paslaugos, įskaitant vežimą bei
 papildomas vežimo paslaugas, kai šios paslaugos yra tiesiogiai susijusios su
 prekių eksportu iš Europos Bendrijų teritorijos.
-2. Taikant
-0 procentų PVM tarifą apmokestinamos paslaugos, įskaitant vežimą bei papildomas
-vežimo paslaugas, kai šios paslaugos yra tiesiogiai susijusios su prekėmis,
-kurioms taikomos šio Įstatymo 12(3) straipsnio 1 ar 3 dalyje
-nurodyti veiksmai, procedūros ar režimas, taip pat su į Europos Bendrijų
+2.
+Taikant 0 procentų PVM tarifą apmokestinamos paslaugos, įskaitant vežimą bei
+papildomas vežimo paslaugas, kai šios paslaugos yra tiesiogiai susijusios su
+prekėmis, kurioms taikomos šio Įstatymo 12(3) straipsnio 1 ar 3
+dalyje nurodyti veiksmai, procedūros ar režimas, taip pat su į Europos Bendrijų
 teritoriją įvežtomis prekėmis, gabenamomis į PVM lengvatų sandėlį.
 3.
 Taikant 0 procentų PVM tarifą apmokestinamos paslaugos, įskaitant vežimą ir
@@ -2257,8 +2271,8 @@ kuris prasideda šalies teritorijoje ir baigiasi už jos ribų, vežimas, kuris
 prasideda už šalies teritorijos ribų ir baigiasi šalies teritorijoje, taip pat
 vežimas, kuris prasideda ir baigiasi už šalies teritorijos ribų.
 7.
-Taikant 0 procentų tarifą apmokestinamas prekių vežimas į Azorų ir Madeiros
-salas ir iš šių salų, taip pat vežimas tarp Azorų ir Madeiros salų.
+Taikant 0 procentų tarifą apmokestinamas prekių vežimas į Azorų ir Madeiros salas
+ir iš šių salų, taip pat vežimas tarp Azorų ir Madeiros salų.
 8. Šio
 straipsnio nuostatos netaikomos šio Įstatymo IV skyriuje nurodytoms paslaugoms,
 išskyrus šio Įstatymo 46 straipsnyje nurodytas draudimo ir finansines
@@ -2274,8 +2288,7 @@ procentų PVM tarifą apmokestinamos draudimo paslaugos, taip pat finansinės
 paslaugos, nurodytos šio Įstatymo 28 straipsnyje, kai šios draudimo ar
 finansinės paslaugos tiesiogiai susijusios su prekių, nenurodytų šio Įstatymo
 IV skyriuje, eksportu iš Europos Bendrijų teritorijos.
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 
 47 straipsnis. Diplomatinėms
@@ -2284,14 +2297,15 @@ atstovybėms, taip pat šių atstovybių ir įstaigų personalui ir jo šeimos n
 skirtos prekės ir paslaugos
 1. Tiekiamos
 prekės ir (arba) teikiamos paslaugos, skirtos užsienio valstybių diplomatinių
-atstovybių ar konsulinių įstaigų Lietuvos Respublikoje oficialiai veiklai,
-apmokestinamos taikant 0 procentų PVM tarifą. Taikant 0 procentų PVM tarifą
-taip pat apmokestinamos šių diplomatinių atstovybių ar konsulinių įstaigų
-narių, išskyrus aptarnaujantį personalą, ir kartu gyvenančių jų šeimos narių
+atstovybių ar konsulinių įstaigų Lietuvos Respublikoje oficialiai veiklai, apmokestinamos
+taikant 0 procentų PVM tarifą. Taikant 0 procentų PVM tarifą taip pat
+apmokestinamos šių diplomatinių atstovybių ar konsulinių įstaigų narių,
+išskyrus aptarnaujantį personalą, ir kartu gyvenančių jų šeimos narių
 asmeniniam naudojimui tiekiamos prekės ir teikiamos paslaugos, jeigu šie
 asmenys nėra Lietuvos Respublikos piliečiai ir jų nuolatinė gyvenamoji vieta
-nėra Lietuvos Respublika. Prekių ir paslaugų, už kurias sumokėtas PVM negrąžinamas,
-sąrašą nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+nėra Lietuvos Respublika. Prekių ir paslaugų, už kurias sumokėtas PVM
+negrąžinamas, sąrašą nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota
+institucija.
 2. Taikant 0
 procentų PVM tarifą apmokestinamas Lietuvos Respublikoje pripažintoms
 tarptautinėms organizacijoms ar jų atstovybėms ir jų nariams tiekiamos prekės
@@ -2302,8 +2316,8 @@ mutandis taikomos šio straipsnio 1 dalies nuostatos.
 3. Šio
 straipsnio 1 dalies nuostatos taikomos pariteto pagrindais. Jeigu Lietuvos
 Respublikos diplomatinei atstovybei ar konsulinei įstaigai užsienio valstybėje
-taikoma PVM (ar jam prilygintino mokesčio) grąžinimo tvarka yra nepalankesnė arba
-palankesnė už tvarką, taikomą tos valstybės diplomatinei atstovybei ar
+taikoma PVM (ar jam prilygintino mokesčio) grąžinimo tvarka yra nepalankesnė
+arba palankesnė už tvarką, taikomą tos valstybės diplomatinei atstovybei ar
 konsulinei įstaigai Lietuvos Respublikoje, Lietuvos Respublikos Vyriausybė ar
 jos įgaliota institucija turi teisę nustatyti tos valstybės diplomatinei
 atstovybei ar konsulinei įstaigai Lietuvos Respublikoje taikomą atitinkamai
@@ -2404,8 +2418,8 @@ padalinio paslaugų pirkėjui, jeigu šie daiktai buvo įsigyti ar įvežti į E
 Bendrijų teritoriją tokiam aptarnavimui, apdirbimui ar perdirbimui atlikti, o
 vėliau jie bus išgabenti iš Europos Bendrijų teritorijos. Jeigu paaiškėja, kad
 daiktai nebus išgabenti iš Europos Bendrijų teritorijos, PVM už suteiktas
-aptarnavimo, apdirbimo ar perdirbimo paslaugas perskaičiuojamas taikant standartinį
-PVM tarifą.
+aptarnavimo, apdirbimo ar perdirbimo paslaugas perskaičiuojamas taikant
+standartinį PVM tarifą.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -2420,9 +2434,9 @@ paslaugos, kai kito vardu ir sąskaita dalyvaujama:
 tiekimo arba paslaugų teikimo sandoryje, kuriam pagal šio Įstatymo 41–45, 47,
 48, 50, 51 straipsnių nuostatas taikomas 0 procentų PVM tarifas, arba
 2) prekių
-tiekimo ar paslaugų teikimo sandoryje, kai pagal šio Įstatymo nuostatas laikoma,
-kad tas prekių tiekimas arba paslaugų teikimas įvyko ne Europos Bendrijų
-teritorijoje.
+tiekimo ar paslaugų teikimo sandoryje, kai pagal šio Įstatymo nuostatas
+laikoma, kad tas prekių tiekimas arba paslaugų teikimas įvyko ne Europos
+Bendrijų teritorijoje.
 2. Atvejai,
 kai dėl sandorių už šalies teritorijos ribų 0 procentų PVM tarifas taikomas
 kelionių organizatorių paslaugoms, nustatyti šio Įstatymo 104 straipsnyje.
@@ -2500,10 +2514,10 @@ būti apskaičiuotas nuo tokios apmokestinamosios vertės:
 sudaromi vien šio straipsnio 1 dalies 1–3 ir 6 punktuose nurodyti sandoriai ar
 atitinkamai importuojama arba įsigyjama iš kitos valstybės narės, – nuo prekių
 apmokestinamosios vertės, nuo kurios šio Įstatymo nustatyta tvarka būtų
-skaičiuojamas PVM, jeigu prekių tiekimas, importas ar įsigijimas iš kitos valstybės
-narės nebūtų apmokestinamas taikant 0 procentų PVM tarifą (ar atitinkamai
-atleistas nuo PVM), taip pat nuo paslaugų, kurių teikimas remiantis šio
-Įstatymo nuostatomis buvo apmokestintas taikant 0 procentų PVM tarifą,
+skaičiuojamas PVM, jeigu prekių tiekimas, importas ar įsigijimas iš kitos
+valstybės narės nebūtų apmokestinamas taikant 0 procentų PVM tarifą (ar
+atitinkamai atleistas nuo PVM), taip pat nuo paslaugų, kurių teikimas remiantis
+šio Įstatymo nuostatomis buvo apmokestintas taikant 0 procentų PVM tarifą,
 apmokestinamosios vertės;
 2) kai buvo
 sudaromi šio straipsnio 1 dalies 4, 5 ir 7 punktuose nurodyti prekių tiekimo
@@ -2520,8 +2534,8 @@ neveikimo prekėms nustojo galioti šio straipsnio 1 dalyje nurodytos aplinkybė
 nustos galioti 1 dalyje nurodytos aplinkybės, – prekių tiekėjui). Laikoma, kad
 šio straipsnio 1 dalyje nurodytos aplinkybės nustoja galioti ir tada, kai
 prekės suvartojamos ar prarandamos, išskyrus atvejus, kai prekės prarastos dėl
-nenugalimos jėgos (force majeure) ar nusikalstamos trečiųjų asmenų
-veikos, jeigu tai įrodyta Lietuvos Respublikos Vyriausybės ar jos įgaliotos
+nenugalimos jėgos (force majeure) ar nusikalstamos trečiųjų asmenų veikos,
+jeigu tai įrodyta Lietuvos Respublikos Vyriausybės ar jos įgaliotos
 institucijos nustatyta tvarka. Prievolė apskaičiuoti PVM neatsiranda, jeigu
 prekės, kurioms nustojo galioti 1 dalyje nurodytos aplinkybės, išgabenamos iš
 Europos Bendrijų teritorijos ar išgabenamos į kitą valstybę narę, kai toks
@@ -2596,8 +2610,7 @@ taikant standartinį PVM tarifą arba lengvatinį PVM tarifą, jeigu jis šioms
 prekėms ar paslaugoms nustatytas.
 Straipsnio
 pakeitimai:
-[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15,
-Žin., 2004, Nr. 17-505 (2004-01-31)
+[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 [Nr. X-932](../../pakeitimai/2006/X-932.md), 2006-11-28,
 Žin., 2006, Nr. 137-5203 (2006-12-16)
 [Nr. XI-114](../../pakeitimai/2008/XI-114.md), 2008-12-23, Žin., 2008, Nr. 149-6034 (2008-12-30)
@@ -2638,6 +2651,9 @@ ribų tuo atveju, kai toks prekių tiekimas ir (arba) paslaugų teikimas pagal �
 teritorijoje. Ši sąlyga netaikoma, jeigu už Europos Bendrijų teritorijos ribų
 suteiktos draudimo ir (arba) šio Įstatymo 28 straipsnyje nurodytos finansinės
 paslaugos.
+
+[Dalies
+redakcija iki 2009-09-01]
 2. Į kitą
 valstybę narę tiekiantys naujas transporto priemones asmenys, kurie nėra PVM
 mokėtojai, taip pat asmenys, kurie PVM mokėtojais įregistruoti vien dėl prekių
@@ -2647,6 +2663,18 @@ sumokėta naujas transporto priemones įsigyjant arba importuojant, bet ne
 didesnę kaip sąlyginė 19 procentų PVM suma, apskaičiuota nuo į kitą
 valstybę narę tiekiamos naujos transporto priemonės apmokestinamosios vertės.
 Teisę atskaityti šią sumą šie asmenys įgyja ne anksčiau, negu įvyksta naujos
+transporto priemonės tiekimas.
+[Dalies
+redakcija nuo 2009-09-01]
+2. Į kitą
+valstybę narę tiekiantys naujas transporto priemones asmenys, kurie nėra PVM
+mokėtojai, taip pat asmenys, kurie PVM mokėtojais įregistruoti vien dėl prekių
+įsigijimo iš kitų valstybių narių ir nevykdo jokios ekonominės veiklos, turi
+teisę įtraukti į PVM atskaitą PVM sumą, kuri buvo šio Įstatymo nustatyta tvarka
+sumokėta naujas transporto priemones įsigyjant arba importuojant, bet ne
+didesnę kaip sąlyginė 21 procento PVM suma, apskaičiuota nuo į kitą valstybę
+narę tiekiamos naujos transporto priemonės apmokestinamosios vertės. Teisę
+atskaityti šią sumą šie asmenys įgyja ne anksčiau, negu įvyksta naujos
 transporto priemonės tiekimas.
 3. Norėdamas
 į PVM atskaitą įtraukti prekių ir (arba) paslaugų, skirtų naudoti šio
@@ -2665,6 +2693,7 @@ Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 [Nr. XI-114](../../pakeitimai/2008/XI-114.md), 2008-12-23, Žin., 2008, Nr. 149-6034 (2008-12-30)
+[Nr. XI-386](../../pakeitimai/2009/XI-386.md), 2009-07-22, Žin., 2009, Nr. 93-3978 (2009-08-04)
 
 59 straipsnis. PVM atskaita mišrios veiklos atveju
 1. Jeigu PVM
@@ -2740,9 +2769,9 @@ kalendorinių metų rodiklių nėra, – PVM mokėtojo prognozuojamais einamųj�
 kalendorinių metų rodikliais, suderintais su vietos mokesčio administratoriumi.
 Nustatyta dalis naudojama visus einamuosius kalendorinius metus. Kalendoriniams
 metams pasibaigus, šio Įstatymo 58 straipsnio 1 dalyje nurodytai veiklai
-tenkanti pirkimo ir (arba) importo PVM dalis turi būti perskaičiuota
-atsižvelgiant į faktinius tų kalendorinių metų rodiklius ir PVM atskaita patikslinta
-pagal šio Įstatymo VIII skyriaus nuostatas.
+tenkanti pirkimo ir (arba) importo PVM dalis turi būti perskaičiuota atsižvelgiant
+į faktinius tų kalendorinių metų rodiklius ir PVM atskaita patikslinta pagal
+šio Įstatymo VIII skyriaus nuostatas.
 6. Jeigu
 skaičiuojant šio Įstatymo 58 straipsnio 1 dalyje nurodytai veiklai tenkančią
 pirkimo ir (arba) importo PVM dalį (procentais) nustatoma, kad šiai veiklai
@@ -4004,6 +4033,9 @@ pažeidimo padarymo praėjo 3 metai.
 3. Šio
 straipsnio 2 dalyje nurodytam PVM mokėtojui grąžinamo PVM skirtumo likučio
 dalis negali būti didesnė už šios dalies 1–5 punktuose nurodytą sumą:
+
+[Punktų
+redakcija iki 2009-09-01]
 1) sąlyginę 19
 procentų PVM sumą, apskaičiuotą nuo to mokestinio laikotarpio PVM deklaracijoje
 deklaruotos apmokestinamosios vertės prekių ir paslaugų, kurioms pritaikytas 0
@@ -4012,6 +4044,16 @@ procentų PVM tarifas, ir
 procentų PVM sumą, apskaičiuotą nuo to mokestinio laikotarpio PVM deklaracijoje
 deklaruotos apmokestinamosios vertės prekių ir paslaugų, nurodytų šio Įstatymo
 58 straipsnio 1 dalies 2 punkte, ir
+[Punktų
+redakcija nuo 2009-09-01]
+1) sąlyginę 21
+procento PVM sumą, apskaičiuotą nuo to mokestinio laikotarpio PVM
+deklaracijoje deklaruotos apmokestinamosios vertės prekių ir paslaugų, kurioms
+pritaikytas 0 procentų PVM tarifas, ir
+2) sąlyginę 21
+procento PVM sumą, apskaičiuotą nuo to mokestinio laikotarpio PVM
+deklaracijoje deklaruotos apmokestinamosios vertės prekių ir paslaugų, nurodytų
+šio Įstatymo 58 straipsnio 1 dalies 2 punkte, ir
 3) PVM
 sumą, per mokestinį laikotarpį atskaitytą už įsigytą ilgalaikį turtą (išskyrus
 į PVM atskaitą įtrauktą importo PVM sumą, įskaitytą vadovaujantis šio Įstatymo
@@ -4020,8 +4062,8 @@ materialųjį turtą), ir
 4) PVM
 sumą, per mokestinį laikotarpį atskaitytą už įsigytas ir (arba) importuotas
 medžiagas, žaliavas ir (arba) paslaugas, skirtas ilgalaikiam turtui pasigaminti
-ir (arba) nebaigtai statybai (išskyrus į PVM atskaitą įtrauktą importo PVM sumą,
-įskaitytą vadovaujantis šio Įstatymo 94 straipsnio nuostatomis), ir
+ir (arba) nebaigtai statybai (išskyrus į PVM atskaitą įtrauktą importo PVM
+sumą, įskaitytą vadovaujantis šio Įstatymo 94 straipsnio nuostatomis), ir
 5) PVM
 sumą, per mokestinį laikotarpį atskaitytą už įsigytus ir (arba) importuotus
 degalus, trąšas, sėklas, pašarus, priemones nuo kenkėjų ir piktžolių. Šis
@@ -4073,6 +4115,7 @@ Straipsnio pakeitimai:
 Žin., 2006, Nr. 137-5203 (2006-12-16)
 [Nr. X-1251](../../pakeitimai/2007/X-1251.md), 2007-07-03, Žin., 2007, Nr. 80-3222 (2007-07-19)
 [Nr. XI-114](../../pakeitimai/2008/XI-114.md), 2008-12-23, Žin., 2008, Nr. 149-6034 (2008-12-30)
+[Nr. XI-386](../../pakeitimai/2009/XI-386.md), 2009-07-22, Žin., 2009, Nr. 93-3978 (2009-08-04)
 
 91(1)
 straipsnis. Klaidų PVM deklaracijoje taisymas
@@ -4083,8 +4126,8 @@ nustato centrinis mokesčio administratorius.
 klaidos neatskaitytoji pirkimo ir (arba) importo PVM suma turėjo būti
 atskaityta daugiau kaip prieš 3 metus, skaičiuojant nuo to laiko, kai paaiškėjo
 minėtos aplinkybės, ši klaida negali būti taisoma.
-Įstatymas
-papildytas straipsniu:
+Įstatymas papildytas
+straipsniu:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 
 92 straipsnis. PVM mokėtojais
@@ -4096,9 +4139,9 @@ tačiau to nepadaręs, privalo laikydamasis šiame straipsnyje nustatytos tvarko
 skaičiuoti ir mokėti į biudžetą PVM už prekes ir paslaugas, už kurias jis pagal
 šio Įstatymo nuostatas privalėtų skaičiuoti ir mokėti PVM būdamas PVM mokėtoju.
 Mokėtina už patiektas prekes ir (arba) suteiktas paslaugas PVM suma
-apskaičiuojama pagal tokią formulę (kai taikoma šio Įstatymo 71 straipsnio 2
-dalis, – už patiektas prekes ir suteiktas paslaugas, už kurias atlygis sudarė
-71 straipsnio 2 dalyje nurodytą 100 000 litų sumą, PVM neskaičiuojamas):
+apskaičiuojama pagal tokią formulę (kai taikoma šio Įstatymo 71 straipsnio 2 dalis,
+– už patiektas prekes ir suteiktas paslaugas, už kurias atlygis sudarė 71
+straipsnio 2 dalyje nurodytą 100 000 litų sumą, PVM neskaičiuojamas):
 
 Mokėtina PVM suma = atlygis*T/(100%+T),
 čia: T – šioms prekėms ir (arba) paslaugoms šiame
@@ -4127,8 +4170,8 @@ nėra PVM mokėtojas, bet privalo sumokėti PVM į biudžetą pagal šio Įstaty
 straipsnio nuostatas, privalo jį sumokėti ne vėliau kaip per 10 dienų nuo
 aplinkybių, dėl kurių atsirado prievolė apskaičiuoti PVM, susidarymo, o asmuo,
 privalantis sumokėti PVM į biudžetą pagal 71 straipsnio 6 dalies nuostatas,
-privalo jį sumokėti ne vėliau kaip per 10 dienų nuo dokumento, kuriame
-nepagrįstai išskirtas PVM, išrašymo.
+privalo jį sumokėti ne vėliau kaip per 10 dienų nuo dokumento, kuriame nepagrįstai
+išskirtas PVM, išrašymo.
 6. Juridinis
 asmuo, kuris nėra ir pagal šį Įstatymą neprivalo būti PVM mokėtoju, į kitą
 valstybę narę tiekiantis naują transporto priemonę, privalo ne vėliau kaip per
@@ -4150,8 +4193,8 @@ asmuo, kuris nėra ir pagal šį Įstatymą neprivalo būti PVM mokėtoju, iš k
 valstybės narės įsigijęs akcizais apmokestinamų prekių ar naują transporto
 priemonę, privalo ne vėliau kaip per 5 darbo dienas nuo šių prekių atgabenimo į
 šalies teritoriją sumokėti už šias prekes mokėtiną PVM. Kartu turi būti
-pateikiama centrinio mokesčio administratoriaus nustatytos formos PVM mokėtoju
-neįregistruoto asmens mokėtino PVM apyskaita.
+pateikiama centrinio mokesčio administratoriaus nustatytos formos PVM mokėtoju neįregistruoto
+asmens mokėtino PVM apyskaita.
 8. Kai naują
 transporto priemonę iš kitos valstybės narės įsigyja fizinis asmuo, kuris nėra
 ir pagal šį Įstatymą neprivalo būti PVM mokėtoju, jis privalo ne vėliau kaip
@@ -4196,8 +4239,8 @@ atsiradus prievolei jį apskaičiuoti ir kai tai reikalinga tinkamam
 sumokėtas užstatas ar pateikta garantija, užtikrinanti minėtųjų įsipareigojimų
 įvykdymą. Šios nuostatos įgyvendinamos ta pačia tvarka kaip ir skolininko
 įsipareigojimai, susiję su importo muitais.
-3. Sumokėti
-importo PVM privalo importuotojas.
+3. Sumokėti importo
+PVM privalo importuotojas.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -4262,13 +4305,13 @@ veiklą ir nėra įsiregistravęs PVM mokėtoju, jo tiekiamų prekių ir (arba)
 teikiamų paslaugų pirkėjas, jei jis yra apmokestinamasis asmuo, už šias
 užsienio asmens tiekiamas prekes ir (arba) teikiamas paslaugas privalo šiame
 Įstatyme nustatyta tvarka apskaičiuoti ir sumokėti pardavimo PVM.
-6. Jeigu pirkėjas
-yra PVM mokėtojas, už užsienio asmens šalies teritorijoje patiektas prekes ir
-(arba) suteiktas paslaugas per mokestinį laikotarpį apskaičiuotas pardavimo PVM
-įtraukiamas į pirkėjo to mokestinio laikotarpio PVM deklaraciją kaip
-priklausantis mokėti į biudžetą PVM. Taip apskaičiuotos pardavimo PVM sumos
-šiame Įstatyme nustatyta bendra tvarka gali būti pirkėjo atskaitytos kaip ir
-kitas pirkimo PVM.
+6. Jeigu
+pirkėjas yra PVM mokėtojas, už užsienio asmens šalies teritorijoje patiektas
+prekes ir (arba) suteiktas paslaugas per mokestinį laikotarpį apskaičiuotas
+pardavimo PVM įtraukiamas į pirkėjo to mokestinio laikotarpio PVM deklaraciją
+kaip priklausantis mokėti į biudžetą PVM. Taip apskaičiuotos pardavimo PVM
+sumos šiame Įstatyme nustatyta bendra tvarka gali būti pirkėjo atskaitytos kaip
+ir kitas pirkimo PVM.
 7. Jeigu
 pirkėjas nėra PVM mokėtojas, šiame straipsnyje nustatyta tvarka apskaičiuotą
 pardavimo PVM sumą jis privalo sumokėti į biudžetą iki kito mėnesio, einančio
@@ -4277,29 +4320,29 @@ būti pateikiama centrinio mokesčio administratoriaus nustatytos formos PVM
 mokėtoju neįregistruoto asmens mokėtino PVM apyskaita.
 8. Užsienio
 asmenų išrašomuose apskaitos dokumentuose, kuriais įforminamas šiame
-straipsnyje nurodytų prekių tiekimas ir (arba) paslaugų teikimas, Lietuvos
-Respublikos PVM nenurodomas.
+straipsnyje nurodytų prekių tiekimas ir (arba) paslaugų teikimas, Lietuvos Respublikos
+PVM nenurodomas.
 Straipsnio
 pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
-[Nr. X-261](../../pakeitimai/2005/X-261.md), 2005-06-21, Žin., 2005, Nr. 81-2944 (2005-06-30)
+[Nr. X-261](../../pakeitimai/2005/X-261.md), 2005-06-21,
+Žin., 2005, Nr. 81-2944 (2005-06-30)
 
 96 straipsnis. Atvejai, kai pirkėjas
 privalo išskaityti ir sumokėti PVM už jam tiekiamas prekes ar teikiamas
 paslaugas
 1. Išskaityti
-ir sumokėti į biudžetą PVM, apskaičiuotą už nuosavybės teisės objektus,
-perimtus kaip turtinis įnašas arba dėl kito PVM mokėtojo reorganizavimo, taip
-pat šio Įstatymo 9 straipsnio 4 dalyje nustatyto prekių tiekimo atveju
-apskaičiuotą PVM už perduodamą pastato (statinio) esminį pagerinimą privalo PVM
-mokėtojas, kuriam išrašomas tokį prekių tiekimą arba paslaugų teikimą
-įforminantis dokumentas, t. y. PVM mokėtojas, perimantis nuosavybės teisės
-objektus kaip turtinį įnašą arba dėl kito PVM mokėtojo reorganizavimo, arba PVM
-mokėtojas – pagerinto pastato (statinio) daikto savininkas. Lietuvos
-Respublikos Vyriausybė ar jos įgaliota institucija turi teisę nustatyti ir
-kitus atvejus, kai PVM už tiekiamas prekes ir (arba) teikiamas paslaugas
-išskaito ir sumoka į biudžetą šių prekių ir (arba) paslaugų pirkėjas
-(klientas), jeigu jis yra PVM mokėtojas.
+ir sumokėti į biudžetą PVM, apskaičiuotą už nuosavybės teisės objektus, perimtus
+kaip turtinis įnašas arba dėl kito PVM mokėtojo reorganizavimo, taip pat šio
+Įstatymo 9 straipsnio 4 dalyje nustatyto prekių tiekimo atveju apskaičiuotą PVM
+už perduodamą pastato (statinio) esminį pagerinimą privalo PVM mokėtojas,
+kuriam išrašomas tokį prekių tiekimą arba paslaugų teikimą įforminantis
+dokumentas, t. y. PVM mokėtojas, perimantis nuosavybės teisės objektus kaip
+turtinį įnašą arba dėl kito PVM mokėtojo reorganizavimo, arba PVM mokėtojas –
+pagerinto pastato (statinio) daikto savininkas. Lietuvos Respublikos Vyriausybė
+ar jos įgaliota institucija turi teisę nustatyti ir kitus atvejus, kai PVM už
+tiekiamas prekes ir (arba) teikiamas paslaugas išskaito ir sumoka į biudžetą
+šių prekių ir (arba) paslaugų pirkėjas (klientas), jeigu jis yra PVM mokėtojas.
 2. Neteko
 galios nuo 2006 m. gruodžio 16 d.
 3. Per
@@ -4333,12 +4376,11 @@ KOMPENSACINIO PVM TARIFO
 skirsnio nuostatos taikomos ūkininkams, kurie atitinka visus šiuos
 reikalavimus:
 1) bendra
-atlygio per metus (paskutinius 12 mėnesių) už vykdant ekonominę veiklą
-patiektas prekes ir suteiktas paslaugas suma neviršija šio Įstatymo 71
-straipsnio 2 dalyje nustatytos ribos. Jeigu visų ūkininko ir jo
-partnerių atlygio už vykdant ekonominę veiklą patiektas prekes ir suteiktas
-paslaugas bendra suma kartu minėtą ribą viršija, laikoma, kad ūkininkas šio
-reikalavimo neatitinka;
+atlygio per metus (paskutinius 12 mėnesių) už vykdant ekonominę veiklą patiektas
+prekes ir suteiktas paslaugas suma neviršija šio Įstatymo 71 straipsnio 2 dalyje
+nustatytos ribos. Jeigu visų ūkininko ir jo partnerių atlygio už vykdant
+ekonominę veiklą patiektas prekes ir suteiktas paslaugas bendra suma kartu
+minėtą ribą viršija, laikoma, kad ūkininkas šio reikalavimo neatitinka;
 2) yra
 įregistravę ūkininko ūkį Lietuvos Respublikos ūkininko ūkio įstatymo nustatyta
 tvarka arba turi dokumentus, patvirtinančius žemės suteikimą asmeniniam ūkiui;
@@ -4368,9 +4410,9 @@ kuriems taikoma kompensacinio PVM tarifo schema, turi teisę gauti iš pirkėjų
 (klientų), kompensacinį priedą už:
 1) žemės
 ūkio produkciją ir žemės ūkio paslaugas (pagal šio Įstatymo 1 priede nurodytą
-žemės ūkio paslaugų sąrašą), kai ji tiekiama (jos teikiamos)
-apmokestinamiesiems asmenims, kurie nėra ūkininkai, kuriems Lietuvos
-Respublikoje taikoma kompensacinio PVM tarifo schema;
+žemės ūkio paslaugų sąrašą), kai ji tiekiama (jos teikiamos) apmokestinamiesiems
+asmenims, kurie nėra ūkininkai, kuriems Lietuvos Respublikoje taikoma
+kompensacinio PVM tarifo schema;
 2) žemės ūkio
 produkciją, kai ji tiekiama į kitą valstybę narę PVM mokėtoju įregistruotam
 juridiniam asmeniui, kuris nėra apmokestinamasis asmuo.
@@ -4428,8 +4470,7 @@ valstybėje, kurioje pirkėjas įsikūręs, jam taikomos nuostatos, iš esmės
 tolygios šio Įstatymo 71 straipsnio 2 dalies nuostatoms.
 Straipsnio pakeitimai:
 [Nr. IX-1362](../../pakeitimai/2003/IX-1362.md), 2003-03-13, Žin., 2003, Nr. 32-1310 (2003-04-02)
-[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15,
-Žin., 2004, Nr. 17-505 (2004-01-31)
+[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 
 99 straipsnis. Kompensacinio PVM tarifo taikymo
 apskaita
@@ -4446,7 +4487,8 @@ Respublikos apmokestinamieji asmenys, šalies teritorijoje įsigyjantys
 žemės ūkio produkciją ir (arba) paslaugas iš ūkininkų, kuriems taikoma
 kompensacinio PVM tarifo schema, teikia centrinio mokesčio administratoriaus
 nustatytos formos tokių įsigijimų ataskaitas.
-Straipsnio pakeitimai:
+Straipsnio
+pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 
 100 straipsnis. Kompensacinio PVM tarifo dydis
@@ -4487,9 +4529,9 @@ paslaugos yra apmokestinamos PVM, ar ne.
 
 103 straipsnis. PVM atskaitos ypatybės
 1. Kelionės
-organizatorius šio Įstatymo 102 straipsnio 2 dalyje nurodyto tretiesiems asmenims
-sumokėto ar sumokėtino pirkimo PVM už iš jų įsigytas turizmo paslaugas neturi
-teisės įtraukti į PVM atskaitą.
+organizatorius šio Įstatymo 102 straipsnio 2 dalyje nurodyto tretiesiems
+asmenims sumokėto ar sumokėtino pirkimo PVM už iš jų įsigytas turizmo paslaugas
+neturi teisės įtraukti į PVM atskaitą.
 2. Pirkimo ir
 (arba) importo PVM, nenurodytas šio straipsnio 1 dalyje, atskaitomas laikantis
 šiame Įstatyme nustatytos bendros tvarkos.
@@ -4535,11 +4577,10 @@ skirsnio nuostatos taikomos, kai PVM mokėtojas tiekia be PVM Europos Bendrijų
 teritorijoje įsigytas naudotas prekes, meno kūrinius, kolekcinius ir (arba)
 antikvarinius daiktus, taip pat naudotas prekes, meno kūrinius, kolekcinius ir
 (arba) antikvarinius daiktus, kuriuos įsigyjant buvo taikoma ši speciali
-apmokestinimo schema, arba naudotas transporto priemones, kurias įsigyjant
-išgabenimo valstybėje narėje buvo taikomos specialios toje valstybėje narėje
-taikomos pereinamosios nuostatos naudotoms transporto priemonėms. Be to, PVM
-mokėtojas turi teisę pasirinkti taikyti šio skirsnio nuostatas ir šiems
-sandoriams:
+apmokestinimo schema, arba naudotas transporto priemones, kurias įsigyjant išgabenimo
+valstybėje narėje buvo taikomos specialios toje valstybėje narėje taikomos
+pereinamosios nuostatos naudotoms transporto priemonėms. Be to, PVM mokėtojas
+turi teisę pasirinkti taikyti šio skirsnio nuostatas ir šiems sandoriams:
 1) kai
 tiekiami meno kūriniai, kolekciniai ir (arba) antikvariniai daiktai, kuriuos
 jis pats importavo ir už kuriuos nustatyta tvarka buvo apskaičiuotas importo
@@ -4594,8 +4635,8 @@ paveikslai, piešiniai ir pastelės;
 2) KN
 9702 pozicijoje klasifikuojami graviūrų, estampų ir litografijų originalai;
 3) KN
-9703 pozicijoje klasifikuojami skulptūrų ir statulų originalai, jeigu jų nėra
-pagaminta daugiau kaip 8 kopijos;
+9703 pozicijoje klasifikuojami skulptūrų ir statulų originalai, jeigu jų nėra pagaminta
+daugiau kaip 8 kopijos;
 4) KN
 5805 pozicijoje klasifikuojami gobelenai ir KN 6304 pozicijoje klasifikuojami
 sienų dekoravimo dirbiniai, kurie pagaminti rankiniu būdu pagal menininkų
@@ -4634,9 +4675,9 @@ yra pardavėjo marža, apskaičiuota šio straipsnio 2 dalyje nustatyta tvarka.
 2. Pardavėjo
 marža apskaičiuojama kaip atlygio (išskyrus patį PVM), kurį pardavėjas gavo
 arba turi gauti už patiektą prekę, ir sumos (įskaitant PVM), kurią jis sumokėjo
-arba turi sumokėti savo tiekėjui šią prekę įsigydamas, skirtumas. Jeigu
-tiekiama PVM mokėtojo importuota prekė, papildomai atimama už šią prekę
-apskaičiuoto importo muito, importo mokesčių ir importo PVM suma.
+arba turi sumokėti savo tiekėjui šią prekę įsigydamas, skirtumas. Jeigu tiekiama
+PVM mokėtojo importuota prekė, papildomai atimama už šią prekę apskaičiuoto
+importo muito, importo mokesčių ir importo PVM suma.
 3. Tiekiant
 šio Įstatymo 106 straipsnio 4 dalyje nurodytas prekes per aukcioną,
 apmokestinamoji vertė yra aukciono organizatoriaus marža, kuri apskaičiuojama
@@ -4732,8 +4773,8 @@ nuosavybės teisę į šio straipsnio 1 dalies 1 punkte nurodytą auksą.
 straipsnio 1 dalies 2 punkte nurodytos aukso monetos šiame Įstatyme nelaikomos
 numizmatinės paskirties monetomis.
 
-112 straipsnis. Investicinio aukso ir su juo susijusių
-paslaugų apmokestinimo tvarka
+112 straipsnis. Investicinio aukso ir su juo
+susijusių paslaugų apmokestinimo tvarka
 1. Investicinio
 aukso tiekimas, įsigijimas iš kitos valstybės narės ir importas PVM
 neapmokestinamas.
@@ -4746,10 +4787,10 @@ tiekiamą investicinį auksą skaičiuoti PVM šiame Įstatyme nustatyta bendra
 tvarka, jeigu investicinio aukso pirkėjas yra PVM mokėtojas.
 4. Jeigu PVM mokėtojas, gaminantis investicinį auksą
 arba bet kokį kitą auksą perdirbantis į investicinį auksą, pasinaudojo šio
-straipsnio 3 dalyje nurodyta teise, agentas, kito asmens vardu ir sąskaita dalyvaujantis
-to investicinio aukso tiekimo sandoryje, taip pat turi teisę už savo teikiamas
-atstovavimo (agento) paslaugas skaičiuoti PVM šiame Įstatyme nustatyta bendra
-tvarka.
+straipsnio 3 dalyje nurodyta teise, agentas, kito asmens vardu ir sąskaita
+dalyvaujantis to investicinio aukso tiekimo sandoryje, taip pat turi teisę už
+savo teikiamas atstovavimo (agento) paslaugas skaičiuoti PVM šiame Įstatyme
+nustatyta bendra tvarka.
 5. Pasirinkęs
 skaičiuoti PVM šio straipsnio 3 ir 4 dalyse nustatytais atvejais, PVM mokėtojas
 privalo tokį pasirinkimą deklaruoti centrinio mokesčio administratoriaus
@@ -4801,9 +4842,9 @@ ELEKTRONINIU BŪDU TEIKIAMŲ PASLAUGŲ APMOKESTINIMO SCHEMA
 
 115(1) straipsnis. Šio skirsnio nuostatų
 taikymas
-1. Šio skirsnio nuostatos taikomos tik toms elektroniniu būdu teikiamoms
-paslaugoms, kurias asmenims, kurie nėra apmokestinamieji asmenys, teikia
-apmokestinamasis asmuo, įsikūręs už Europos Bendrijų teritorijos ribų.
+1. Šio skirsnio nuostatos taikomos tik toms elektroniniu būdu
+teikiamoms paslaugoms, kurias asmenims, kurie nėra apmokestinamieji asmenys,
+teikia apmokestinamasis asmuo, įsikūręs už Europos Bendrijų teritorijos ribų.
 Apmokestinamasis asmuo, įsikūręs už Europos Bendrijų teritorijos ribų ir
 Europos Bendrijų teritorijoje elektroniniu būdu teikiantis paslaugas skirtingų
 valstybių narių asmenims, kurie nėra apmokestinamieji asmenys, turi teisę
@@ -4842,25 +4883,25 @@ ribų ir Europos Bendrijų teritorijoje elektroniniu būdu teikiantys paslaugas,
 nusprendę pasirinkti registravimosi valstybe nare Lietuvos Respubliką,
 registruojami ir išregistruojami, taip pat registracijos numeris jiems
 suteikiamas centrinio mokesčio administratoriaus nustatyta tvarka.
-2. Apmokestinamasis
-asmuo reikalingą informaciją mokesčio administratoriui, taip pat mokesčio
-administratorius informaciją apmokestinamajam asmeniui teikia elektroninėmis
-priemonėmis.
+2.
+Apmokestinamasis asmuo reikalingą informaciją mokesčio administratoriui, taip
+pat mokesčio administratorius informaciją apmokestinamajam asmeniui teikia
+elektroninėmis priemonėmis.
 
 115(3) straipsnis. PVM deklaracijos
 pateikimas ir PVM sumokėjimas
-1. Apmokestinamasis
-asmuo, kuriam taikomos šio skirsnio nuostatos, kiekvienam kalendoriniam
-ketvirčiui pasibaigus iki kito ketvirčio pirmo mėnesio 20 dienos privalo
-centrinio mokesčio administratoriaus nustatyta tvarka pateikti šiame skirsnyje
-nurodytą PVM deklaraciją. PVM deklaracija teikiama neatsižvelgiant į tai, ar
-jis tą kalendorinį ketvirtį elektroniniu būdu teikė paslaugas Europos Bendrijų
-teritorijoje, ar ne.
-2.
-Apmokestinamasis asmuo, kuriam taikomos šio skirsnio nuostatos, centrinio
-mokesčio administratoriaus nustatyta tvarka ne vėliau kaip iki šio straipsnio 1
-dalyje nurodyto PVM deklaracijos pateikimo termino pabaigos privalo sumokėti
-PVM deklaracijoje nurodytą PVM sumą, apskaičiuotą už visas Europos Bendrijų
+1.
+Apmokestinamasis asmuo, kuriam taikomos šio skirsnio nuostatos, kiekvienam
+kalendoriniam ketvirčiui pasibaigus iki kito ketvirčio pirmo mėnesio 20 dienos
+privalo centrinio mokesčio administratoriaus nustatyta tvarka pateikti šiame
+skirsnyje nurodytą PVM deklaraciją. PVM deklaracija teikiama neatsižvelgiant į
+tai, ar jis tą kalendorinį ketvirtį elektroniniu būdu teikė paslaugas Europos
+Bendrijų teritorijoje, ar ne.
+2. Apmokestinamasis
+asmuo, kuriam taikomos šio skirsnio nuostatos, centrinio mokesčio
+administratoriaus nustatyta tvarka ne vėliau kaip iki šio straipsnio 1 dalyje
+nurodyto PVM deklaracijos pateikimo termino pabaigos privalo sumokėti PVM
+deklaracijoje nurodytą PVM sumą, apskaičiuotą už visas Europos Bendrijų
 teritorijoje elektroniniu būdu suteiktas paslaugas.
 3.
 Apmokestinamojo asmens, kuriam taikomos šio skirsnio nuostatos, sumokėtas PVM
@@ -4933,10 +4974,10 @@ pateikti prašymą turi ir toks užsienio apmokestinamasis asmuo, kuris atitinka
 šio straipsnio 1 dalies 1 punkte nustatytą kriterijų, o tuo laikotarpiu, kuriuo
 sumokėtą PVM prašo grąžinti, šalies teritorijoje:
 1) vykdė tik
-veiklą, nurodytą šio Įstatymo 45 straipsnyje, arba atstovavo minėtame straipsnyje
-nurodytiems sandoriams, taip pat vykdė šio Įstatymo 53 straipsnyje nurodytą
-veiklą, kuri pagal šio Įstatymo nuostatas būtų apmokestinama taikant 0 procentų
-PVM tarifą ir (arba)
+veiklą, nurodytą šio Įstatymo 45 straipsnyje, arba atstovavo minėtame
+straipsnyje nurodytiems sandoriams, taip pat vykdė šio Įstatymo 53 straipsnyje
+nurodytą veiklą, kuri pagal šio Įstatymo nuostatas būtų apmokestinama taikant 0
+procentų PVM tarifą ir (arba)
 2) teikė tik
 tokias paslaugas ir tiekė tik tokias prekes, už kurias mokestį pagal šio
 Įstatymo 95 straipsnio 2–4 dalių nuostatas privalo apskaičiuoti ir sumokėti jų
@@ -4957,9 +4998,9 @@ pakeitimai:
 apmokestinamajam asmeniui gali būti grąžintas:
 1) Lietuvos Respublikoje sumokėtas importo PVM, kurį sumokėti prievolė
 jam atsirado už į Europos Bendrijų teritoriją importuotas prekes;
-2) PVM, šio
-apmokestinamojo asmens sumokėtas už jo Lietuvos Respublikoje įsigytas
-(įskaitant įsigytas iš kitų valstybių narių) prekes ir (arba) paslaugas.
+2) PVM, šio apmokestinamojo
+asmens sumokėtas už jo Lietuvos Respublikoje įsigytas (įskaitant įsigytas iš
+kitų valstybių narių) prekes ir (arba) paslaugas.
 2. Šio
 straipsnio 1 dalyje nurodytas PVM gali būti grąžinamas tik tuo atveju, jeigu
 prekės ir (arba) paslaugos, už kurias sumokėtą PVM prašoma grąžinti, skirtos
@@ -4996,10 +5037,10 @@ sumokėtas PVM gali būti grąžintas, mažiausia
 grąžintina PVM suma ir grąžinimo tvarka
 Didžiausią ir
 mažiausią laikotarpio, per kurį sumokėtą PVM galima prašyti grąžinti, trukmę,
-mažiausią grąžintino PVM sumą, už kurią mažesnės sumos, nurodytos užsienio
-apmokestinamųjų asmenų prašymuose, negrąžinamos, taip pat prašymų grąžinti
-užsienio apmokestinamiesiems asmenims jų sumokėtą PVM pateikimo ir nagrinėjimo
-tvarką bei PVM grąžinimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos
+mažiausią grąžintino PVM sumą, už kurią mažesnės sumos, nurodytos užsienio apmokestinamųjų
+asmenų prašymuose, negrąžinamos, taip pat prašymų grąžinti užsienio
+apmokestinamiesiems asmenims jų sumokėtą PVM pateikimo ir nagrinėjimo tvarką
+bei PVM grąžinimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos
 įgaliota institucija.
 
 XIV SKYRIUS
@@ -5024,12 +5065,12 @@ prekės gali būti pateiktos vidinio tranzito procedūrai, numatytai Muitinės
 kodekse, įforminti. Kai į Europos Bendrijų teritoriją iš trečiųjų teritorijų
 įvežamos prekės, kurios, jeigu būtų įvežtos iš trečiųjų valstybių, galėtų būti
 pateiktos laikinajam saugojimui muitinės prižiūrimose laikino prekių saugojimo
-vietose, įvežtos į laisvąją zoną ar padėtos į laisvąjį sandėlį, joms galėtų
-būti įformintos muitinio sandėliavimo, laikinojo įvežimo perdirbti
-neapmokestinant importo muitais, muitinės prižiūrimo perdirbimo, laikinojo
-įvežimo visiškai neapmokestinant importo muitais procedūros, joms taikomos
-tokios pat sąlygos kaip ir atlikus minėtus muitinės sankcionuotus veiksmus ar
-įforminus atitinkamas procedūras.
+vietose, įvežtos į laisvąją zoną ar padėtos į laisvąjį sandėlį, joms galėtų būti
+įformintos muitinio sandėliavimo, laikinojo įvežimo perdirbti neapmokestinant
+importo muitais, muitinės prižiūrimo perdirbimo, laikinojo įvežimo visiškai
+neapmokestinant importo muitais procedūros, joms taikomos tokios pat sąlygos
+kaip ir atlikus minėtus muitinės sankcionuotus veiksmus ar įforminus
+atitinkamas procedūras.
 4. Prekių išvežimui iš Europos Bendrijų teritorijos į trečiąsias
 teritorijas taikomi tokie pat muitinės formalumai kaip ir eksportuojant prekes
 iš Europos Bendrijų muitų teritorijos. Kai prekės laikinai išvežamos iš Europos
@@ -5058,9 +5099,9 @@ straipsnio 2 dalyje nurodytą atvejį.
 2. Už importuojamas prekes sumokėtas PVM grąžinamas arba atsisakoma jį
 išieškoti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos
 nustatytais atvejais. Prašymai grąžinti sumokėtą PVM arba atsisakyti jį
-išieškoti nagrinėjami Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos
-nustatyta tvarka. Nepagrįstai sumokėtą (išieškotą) importo PVM grąžina muitinė
-Muitinės departamento nustatyta tvarka.
+išieškoti nagrinėjami Lietuvos Respublikos Vyriausybės ar jos įgaliotos
+institucijos nustatyta tvarka. Nepagrįstai sumokėtą (išieškotą) importo PVM
+grąžina muitinė Muitinės departamento nustatyta tvarka.
 3. Jeigu
 juridinis asmuo, kuris nėra apmokestinamasis asmuo, Lietuvos Respublikoje
 sumokėjo importo PVM už iš trečiųjų valstybių ar trečiųjų teritorijų atgabentas
@@ -5159,8 +5200,8 @@ prekių, kurios apmokestinamos taikant lengvatinį 5 procentų PVM tarifą nuo �
 procentų PVM tarifas ekologiškai švariems maisto produktams (reikalavimus
 ekologiškai švariems maisto produktams nustato Lietuvos Respublikos
 Vyriausybė), įsigalioja nuo 2006 m. sausio 1 d.
-6. Šio
-Įstatymo XII skyriaus ketvirtasis skirsnis įsigalioja nuo 2004 m. sausio 1 d.
+6. Šio Įstatymo
+XII skyriaus ketvirtasis skirsnis įsigalioja nuo 2004 m. sausio 1 d.
 7. Už 2002 m. birželio mėnesio mokestinį laikotarpį PVM deklaracijos teikiamos ir PVM į biudžetą mokamas
 šiame Įstatyme nustatyta tvarka bei terminais.
 8. PVM už
@@ -5256,8 +5297,8 @@ padaryti iki šios datos.
 galios
 Įsigaliojus
 šiam Įstatymui, netenka galios:
-1) Lietuvos Respublikos
-pridėtosios vertės mokesčio įstatymas (Žin., 1994, Nr. 3-40);
+1) Lietuvos
+Respublikos pridėtosios vertės mokesčio įstatymas (Žin., 1994, Nr. 3-40);
 2) Lietuvos
 Respublikos įstatymas „Dėl Lietuvos Respublikos pridėtosios vertės mokesčio
 įstatymo pakeitimo“ (Žin., 1994, Nr. 25-399);
@@ -5284,9 +5325,9 @@ papildymo“ (Žin., 1995, Nr. 49-1178);
 Respublikos įstatymas „Dėl
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 38 straipsnio
 pakeitimo“ (Žin., 1995, Nr. 92-2057);
-9) Lietuvos Respublikos
-įstatymo „Dėl Lietuvos Respublikos mokesčių įstatymų papildymo“ 3 straipsnis
-(Žin., 1996, Nr. 1-3);
+9) Lietuvos
+Respublikos įstatymo „Dėl Lietuvos Respublikos mokesčių įstatymų papildymo“ 3
+straipsnis (Žin., 1996, Nr. 1-3);
 10) Lietuvos
 Respublikos pridėtinės
 vertės mokesčio įstatymo pakeitimo ir papildymo įstatymas (Žin.,
@@ -5325,20 +5366,20 @@ Respublikos pridėtinės vertės mokesčio įstatymo 2, 4, 9, 10, 11, 12, 13, 21
 22, 23, 24, 25, 35, 36, 38 straipsnių pakeitimo ir papildymo įstatymas (Žin.,
 1997, Nr. 117-2997);
 21)
-Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 41 straipsnio
-pakeitimo įstatymas (Žin., 1998, Nr. 8-167);
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 41 straipsnio pakeitimo
+įstatymas (Žin., 1998, Nr. 8-167);
 22)
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 38(1)
 straipsnio pakeitimo įstatymas (Žin., 1998, Nr. 41-1095);
 23)
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 5, 6, 8 straipsnių
 pakeitimo ir papildymo įstatymas (Žin., 1998, Nr. 56-1544);
-24) Lietuvos
-Respublikos pridėtinės vertės mokesčio įstatymo 18 straipsnio pakeitimo
-įstatymas (Žin., 1998, Nr. 68-1982);
+24) Lietuvos Respublikos
+pridėtinės vertės mokesčio įstatymo 18 straipsnio pakeitimo įstatymas (Žin.,
+1998, Nr. 68-1982);
 25) Lietuvos
-Respublikos pridėtinės vertės mokesčio įstatymo 17 straipsnio papildymo ir
-pakeitimo įstatymas (Žin., 1999, Nr. 36-1061);
+Respublikos pridėtinės vertės mokesčio įstatymo 17 straipsnio papildymo ir pakeitimo
+įstatymas (Žin., 1999, Nr. 36-1061);
 26) Lietuvos
 Respublikos pridėtinės vertės mokesčio įstatymo 4 straipsnio papildymo
 įstatymas (Žin., 1999, Nr. 57-1832);
@@ -5349,8 +5390,8 @@ pakeitimo įstatymas (Žin., 1999, Nr. 62-2033);
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 4, 13, 14 straipsnių
 pakeitimo ir papildymo įstatymas (Žin., 2000, Nr.32-891);
 29) Lietuvos
-Respublikos pridėtinės vertės mokesčio įstatymo 23 straipsnio pakeitimo
-įstatymas (Žin., 2000, Nr. 61-1821);
+Respublikos pridėtinės vertės mokesčio įstatymo 23 straipsnio pakeitimo įstatymas
+(Žin., 2000, Nr. 61-1821);
 30) Lietuvos
 Respublikos
 pridėtinės vertės mokesčio įstatymo 6, 7, 17, 25, 32, 35, 36, 41 straipsnių
@@ -5463,9 +5504,9 @@ apmokestinamiesiems asmenims, kurie nėra įsisteigę Bendrijos teritorijoje,
 tvarka (OL 2004 m. specialusis leidimas, 9 skyrius, 1 tomas, p. 129).
 5. 2006 m. liepos 24 d. Tarybos direktyva 2006/69/EB iš dalies keičianti Direktyvos 77/388/EEB
 nuostatas, susijusias su tam tikromis priemonėmis, kuriomis siekiama
-supaprastinti apmokestinimo pridėtinės vertės mokesčiu tvarką ir padėti užkirsti
-kelią mokesčių slėpimui ar vengimui, bei panaikinanti tam tikrus sprendimus dėl
-leidžiančių nukrypti nuostatų (OL 2006 L 221, p. 9).
+supaprastinti apmokestinimo pridėtinės vertės mokesčiu tvarką ir padėti
+užkirsti kelią mokesčių slėpimui ar vengimui, bei panaikinanti tam tikrus
+sprendimus dėl leidžiančių nukrypti nuostatų (OL 2006 L 221, p. 9).
 6. 2006 m. spalio 5 d. Tarybos direktyva 2006/79/EB dėl nekomercinio pobūdžio smulkių prekių siuntų
 importo iš trečiųjų šalių atleidimo nuo mokesčių (kodifikuota redakcija) (OL 2006 L 286, p. 15).
 7. 2006 m. lapkričio 28 d. Tarybos direktyva 2006/112/EB dėl pridėtinės vertės mokesčio bendros sistemos
@@ -5473,8 +5514,8 @@ importo iš trečiųjų šalių atleidimo nuo mokesčių (kodifikuota redakcija)
 8. 2006 m. gruodžio 19 d. Tarybos direktyva 2006/138/EB, iš dalies keičianti Tarybos direktyvos
 2006/112/EB dėl bendros pridėtinės vertės mokesčio sistemos nuostatas dėl
 pridėtinės vertės mokesčio priemonių, taikomų radijo ir televizijos
-transliacijų paslaugoms ir tam tikroms elektroninėmis priemonėmis teikiamoms
-paslaugoms, taikymo laikotarpio (OL 2006 L 384, p. 92).
+transliacijų paslaugoms ir tam tikroms elektroninėmis priemonėmis
+teikiamoms paslaugoms, taikymo laikotarpio (OL 2006 L 384, p. 92).
 Įstatymas
 papildytas priedu:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -5662,8 +5703,8 @@ Lietuvos Respublikos Seimas,
 Įstatymas
 [Nr. X-225](../../pakeitimai/2005/X-225.md), 2005-05-26,
 Žin., 2005, Nr. 72-2590 (2005-06-09)
-PRIDĖTINĖS VERTĖS MOKESČIO
-ĮSTATYMO 19 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+PRIDĖTINĖS VERTĖS MOKESČIO ĮSTATYMO
+19 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 18.
 Lietuvos
@@ -5682,7 +5723,8 @@ PRIDĖTINĖS VERTĖS MOKESČIO
 ĮSTATYMO 53 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 20.
-Lietuvos Respublikos Seimas, Įstatymas
+Lietuvos Respublikos Seimas,
+Įstatymas
 [Nr. X-487](../../pakeitimai/2006/X-487.md), 2006-01-12,
 Žin., 2006, Nr. 6-193 (2006-01-17)
 PRIDĖTINĖS VERTĖS MOKESČIO
@@ -5704,8 +5746,8 @@ Lietuvos Respublikos Seimas,
 PRIDĖTINĖS VERTĖS MOKESČIO
 ĮSTATYMO 4, 4(1), 15, 17, 22, 27, 43, 56, 77, 80, 90, 91, 94, 96 STRAIPSNIŲ
 PAKEITIMO IR PAPILDYMO ĮSTATYMAS
-Šio įstatymo 1, 2, 4, 8 straipsniai
-ir 10 straipsnio 3 dalis įsigalioja nuo 2007 m. sausio 1 d.
+Šio įstatymo 1, 2, 4, 8
+straipsniai ir 10 straipsnio 3 dalis įsigalioja nuo 2007 m. sausio 1 d.
 
 23.
 Lietuvos Respublikos Seimas,
@@ -5770,22 +5812,38 @@ STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 straipsnį, įsigalioja 2009 m. sausio 1 d.
 Šio įstatymo 2 straipsnio 2 dalis
 taikoma iki 2009 m. birželio 30 d.
-Šio įstatymo 8 straipsnis
-įsigalioja 2009 m. rugsėjo 1 d. Šiuo įstatymu pripažįstamo netekusiu galios
-Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 1251
-straipsnio nuostatos taikomos iki 2009 m. rugpjūčio 31 d. tame straipsnyje nurodytoms faktiškai patiektoms prekėms.
+Šio įstatymo 8 straipsnis įsigalioja
+ 2009 m. rugsėjo 1 d. Šiuo įstatymu pripažįstamo netekusiu galios Lietuvos
+Respublikos pridėtinės vertės mokesčio įstatymo 1251 straipsnio
+nuostatos taikomos iki 2009 m. rugpjūčio 31 d. tame straipsnyje nurodytoms
+faktiškai patiektoms prekėms.
 
 29.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. XI-317](../../pakeitimai/2009/XI-317.md), 2009-06-23, Žin.,
-2009, Nr. 77-3173 (2009-06-30)
+[Nr. XI-317](../../pakeitimai/2009/XI-317.md), 2009-06-23, Žin., 2009, Nr. 77-3173 (2009-06-30)
 PRIDĖTINĖS VERTĖS MOKESČIO
 ĮSTATYMO 19 IR 56 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
-*** Pabaiga ***
+30.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-386](../../pakeitimai/2009/XI-386.md), 2009-07-22, Žin., 2009, Nr. 93-3978 (2009-08-04)
+PRIDĖTINĖS VERTĖS MOKESČIO
+ĮSTATYMO 2, 58 IR 91 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2009 m. rugsėjo 1 d.
+Neatsižvelgiant į šio įstatymo 1
+straipsnio nuostatas, cigarečių ir kito apdoroto tabako, kurie privalo būti
+paženklinti specialiais ženklais – banderolėmis, kurios buvo užsakytos iki 2009
+m. rugsėjo 1 d. ir kuriose maksimali mažmeninė kaina yra nustatyta
+atsižvelgiant į iki 2009 m. rugsėjo 1 d. galiojusį 19 procentų PVM tarifą,
+tiekimui iki 2009 m. gruodžio 1 d. taikomas 19 procentų PVM tarifas.
 
-Redagavo Aušrinė Trapinskienė
-(2009-06-30)
+***
+Pabaiga ***
 
-autrap@lrs.lt
+Redagavo
+Aušra Bodin (2009-08-07)
+
+aubodi@lrs.lt
