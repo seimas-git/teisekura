@@ -1,6 +1,5 @@
 Įstatymas skelbtas: Žin., 2000, Nr. 75-2271
 Neoficialus įstatymo tekstas
-
 LIETUVOS RESPUBLIKOS
 VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO
 ĮSTATYMAS
@@ -232,6 +231,7 @@ Lietuvos Respublikos
 Vyriausybė per du mėnesius nuo šio įstatymo paskelbimo „Valstybės žiniose“
 parengia ir pateikia Seimui įstatymų, susijusių su šiuo įstatymu, pakeitimų ir
 papildymų įstatymų projektus.
+
 Skelbiu šį
 Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -239,7 +239,7 @@ RESPUBLIKOS PREZIDENTAS                                                         
 ADAMKUS
 
 Priedėlio
-redakcija iki 2011 m. sausio 1 d. :
+redakcija nuo 2009 m. rugpjūčio 1 d. iki 2010 gruodžio 31 d. :
                                                                                                 Lietuvos
 Respublikos
                                                                                                 valstybės
@@ -247,6 +247,7 @@ politikų ir valstybės
                                                                                                 pareigūnų
 darbo apmokėjimo
                                                                                                 įstatymo
+
                                                                                                 priedėlis
 
 I. VALSTYBĖS
@@ -265,7 +266,7 @@ Pareiginės
 
 Seimo Pirmininkas
 
-22,7
+20,43
 
 2.
 
@@ -275,40 +276,40 @@ Seimo pareigūnai:
 
 Pirmininko pirmasis pavaduotojas
 
-20,42
+18,38
 
 2.2.
 
 Pirmininko pavaduotojai, Seimo
   opozicijos lyderis
 
-19,71
+17,74
 
 2.3.
 
 Komitetų pirmininkai
 
-19,1
+17,19
 
 2.4.
 
 Komitetų pirmininkų pavaduotojai
 
-18,04
+16,24
 
 2.5.
 
 Pakomitečių pirmininkai, nuolatinių
   komisijų pirmininkai
 
-17,78
+16,00
 
 2.6.
 
 Nuolatinių komisijų pirmininkų
   pavaduotojai
 
-17,25
+15,53
 
 2.7.
 
@@ -324,47 +325,47 @@ Seniūnų
 
 nuo 7 iki 10 narių
 
-17,6
+15,84
 
-17,25
+15,53
 
 2.7.2.
 
 nuo 11 iki 20 narių
 
-17,78
+16,00
 
-17,51
+15,76
 
 2.7.3.
 
 nuo 21 iki 30 narių
 
-18,22
+16,40
 
-17,69
+15,92
 
 2.7.4.
 
 nuo 31 iki 40 narių
 
-18,83
+16,95
 
-18,22
+16,40
 
 2.7.5.
 
 daugiau kaip 40 narių
 
-19,27
+17,34
 
-18,66
+16,79
 
 3.
 
 Seimo nariai
 
-17,07
+15,36
 
 4.
 
@@ -374,21 +375,23 @@ Vyriausybė:
 
 Ministras Pirmininkas
 
-22,7
+20,43
 
 4.2.
 
 Ministrai
 
-20,94
+18,85
 
 5.
 
-Savivaldybių merai ir
-merų pavaduotojai
+Savivaldybių
+  merai ir
+merų
+  pavaduotojai:
 
 Savivaldybės
-  teritorijoje gyvena
+  teritorijoje gyvena:
 
 per 100 tūkst.
   gyventojų
@@ -400,18 +403,18 @@ iki 100 tūkst.
 
 Merai
 
-12,2
+10,98
 
-10,5
+9,45
 
 5.2.
 
 Merų
   pavaduotojai
 
-10,5
+9,45
 
-8,8
+7,92
 
 III. Prokurorų pareiginės algos
 (Baziniais
@@ -420,117 +423,119 @@ dydžiais)
 Eil. Nr.
 
 Pareigų
-   pavadinimas
+  pavadinimas
 
 Pareiginės
-   algos koeficientas
+  algos koeficientas
 
 1.
 
-Generalinė prokuratūra
+Generalinė
+  prokuratūra
 
 1.1.
 
 Generalinis prokuroras
 
-14,7
+13,60
 
 1.2.
 
 Generalinio prokuroro pavaduotojas
 
-13,38
+12,38
 
 1.3.
 
 Departamento vyriausiasis prokuroras
 
-12,94
+11,97
 
 1.4.
 
 Skyriaus vyriausiasis prokuroras
 
-12,76
+11,80
 
 1.5.
 
 Departamento vyriausiojo prokuroro
   pavaduotojas
 
-12,58
+11,64
 
 1.6.
 
 Skyriaus vyriausiojo prokuroro
   pavaduotojas
 
-12,4
+11,47
 
 1.7.
 
 ONKT departamento prokuroras
 
-12,14
+11,23
 
 1.8.
 
 Departamento prokuroras
 
-11,53
+10,67
 
 1.9.
 
 Skyriaus prokuroras
 
-11,44
+10,58
 
 1.10.
 
 Prokuroras
 
-11,35
+10,50
 
 2.
 
-Apygardų prokuratūros
+Apygardų
+  prokuratūros
 
 2.1.
 
 Vyriausiasis prokuroras
 
-11,8
+10,92
 
 2.2.
 
 Vyriausiojo prokuroro pavaduotojas
 
-10,8
+10,10
 
 2.3.
 
 Skyriaus vyriausiasis prokuroras
 
-10,4
+9,72
 
 2.4.
 
 Skyriaus vyriausiojo prokuroro
   pavaduotojas
 
-10,1
+9,54
 
 2.5.
 
 ONKT prokuroras
 
-10,0
+9,45
 
 2.6.
 
 Prokuroras
 
-9,5
+9,03
 
 3.
 
@@ -541,32 +546,32 @@ Vilniaus, Kauno ir Klaipėdos miestų
 
 Vyriausiasis prokuroras
 
-9,8
+9,26
 
 3.2.
 
 Vyriausiojo prokuroro pavaduotojas
 
-9,3
+8,88
 
 3.3.
 
 Skyriaus vyriausiasis prokuroras
 
-8,5
+8,20
 
 3.4.
 
 Skyriaus vyriausiojo prokuroro
   pavaduotojas
 
-8,4
+8,11
 
 3.5.
 
 Prokuroras
 
-8,3
+8,01
 
 4.
 
@@ -577,32 +582,32 @@ Prokuroras
 
 Vyriausiasis prokuroras
 
-9,7
+9,22
 
 4.2.
 
 Vyriausiojo prokuroro pavaduotojas
 
-9,2
+8,79
 
 4.3.
 
 Skyriaus vyriausiasis prokuroras
 
-8,5
+8,20
 
 4.4.
 
 Skyriaus vyriausiojo prokuroro
   pavaduotojas
 
-8,4
+8,11
 
 4.5.
 
 Prokuroras
 
-8,3
+8,01
 
 5.
 
@@ -613,34 +618,34 @@ Kitų rajonų (miestų) apylinkių
 
 Vyriausiasis prokuroras
 
-9,3
+8,88
 
 5.2.
 
 Vyriausiojo prokuroro pavaduotojas
 
-8,8
+8,45
 
 5.3.
 
 Prokuroras
 
-8,0
+7,76
 
 Pastaba. ONKT –
 Organizuotų nusikaltimų ir korupcijos tyrimas.
 
-IV.
-VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS
+IV. VALSTYBĖS
+PAREIGŪNŲ PAREIGINĖS ALGOS
 (Baziniais dydžiais)
 
 Eil. Nr.
 
 Pareigų
-   pavadinimas
+  pavadinimas
 
 Pareiginės
-   algos koeficientas
+  algos koeficientas
 
 1.
 
@@ -650,13 +655,13 @@ Valstybės kontrolė:
 
 valstybės kontrolierius
 
-13,64
+12,62
 
 1.2.
 
 valstybės kontrolieriaus pavaduotojai
 
-12,14
+11,23
 
 2.
 
@@ -666,35 +671,36 @@ Seimo kontrolieriai:
 
 įstaigos vadovas
 
-13,64
+12,62
 
 2.2.
 
 Seimo kontrolieriai
 
-12,76
+11,80
 
 3.
 
-(neteko galios nuo 2009 m. vasario 1 d.)
+(neteko galios nuo 2009 m. vasario 1
+  d.)
 
 4.
 
 Lygių galimybių kontrolierius
 
-11,44
+10,58
 
 5.
 
 Vaiko teisių apsaugos kontrolierius
 
-11,44
+10,58
 
 6.
 
 Žurnalistų etikos inspektorius
 
-10,8
+10,10
 
 7.
 
@@ -708,19 +714,19 @@ Seimo, Seimo Pirmininko, Respublikos
 
 pirmininkai
 
- 10,8
+10,10
 
 7.2.
 
 pavaduotojai
 
- 9,99
+9,44
 
 7.3.
 
 nariai
 
-8,93
+8,57
 
 8.
 
@@ -732,19 +738,19 @@ Seimo, Respublikos Prezidento, kitų
 
 pirmininkai
 
-8,5
+8,20
 
 8.2.
 
 pavaduotojai
 
-7,3
+7,12
 
 8.3.
 
 nariai
 
-7
+6,86
 
 9.
 
@@ -755,13 +761,13 @@ Kiti Seimo ar Respublikos Prezidento
 
 vadovai
 
- 7,7
+7,51
 
 9.2.
 
 pareigūnai
 
-7
+6,86
 
 10.
 
@@ -771,15 +777,15 @@ Mokestinių ginčų komisijos prie
 
 10.1.
 
-pirmininkas
+pirmininkai
 
- 10,8
+10,10
 
 10.2.
 
 nariai
 
-8,93
+8,57
 
 11.
 
@@ -790,26 +796,26 @@ Lietuvos Respublikos draudimo
 
 pirmininkas
 
- 10,8
+10,10
 
 11.2.
 
 pavaduotojai
 
- 9,99
+9,44
 
 11.3.
 
 nariai
 
-8,93
+8,57
 
 12.
 
 Lietuvos
   gyventojų genocido ir rezistencijos tyrimo centro generalinis direktorius
 
-10,8
+10,10
 
 Pastaba. Komisijų ir
 tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis
@@ -1412,16 +1418,16 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. IX-1918](../../pakeitimai/2003/IX-1918.md), 2003-12-18, Žin., 2003, Nr. 123-5589 (2003-12-30)
 [Nr. X-128](../../pakeitimai/2005/X-128.md), 2005-02-15,
 Žin., 2005, Nr. 28-877 (2005-02-26)
-[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904.md), 2006-07-19,
-Žin., 2006, Nr. 87-3400 (2006-08-08)
+[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904.md), 2006-07-19, Žin., 2006, Nr. 87-3400 (2006-08-08)
 [Nr. X-1253](../../pakeitimai/2007/X-1253.md), 2007-07-03, Žin., 2007, Nr. 80-3223 (2007-07-19)
-[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18,
-Žin., 2007, Nr. 140-5757 (2007-12-29)
+[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18, Žin., 2007, Nr. 140-5757 (2007-12-29)
 [Nr. X-1688](../../pakeitimai/2008/X-1688.md), 2008-07-03, Žin., 2008, Nr. 81-3188 (2008-07-17)
 [Nr. X-1773](../../pakeitimai/2008/X-1773.md), 2008-11-06, Žin., 2008, Nr. 131-5021 (2008-11-15)
 [Nr. X-1816](../../pakeitimai/2008/X-1816.md), 2008-11-13, Žin., 2008, Nr. 135-5245 (2008-11-25)
 [Nr. XI-157](../../pakeitimai/2009/XI-157.md), 2009-01-20, Žin., 2009, Nr. 11-398 (2009-01-29)\
 [Nr. XI-224](../../pakeitimai/2009/XI-224.md), 2009-04-23, Žin., 2009, Nr. 49-1935 (2009-04-30)
+[Nr. XI-361](../../pakeitimai/2009/XI-361.md), 2009-07-17,
+Žin., 2009, Nr. 91-3916 (2009-07-31)
 ________________
 
 Pakeitimai:
@@ -1491,8 +1497,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
 VALSTYBĖS
-POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 7
-STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 7 STRAIPSNIŲ
+IR ĮSTATYMO PRIEDĖLIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 9.
 Lietuvos
@@ -1682,6 +1688,16 @@ POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEI
 Šio
 įstatymo 2 straipsnis įsigalioja 2011 m. sausio 1 d.
 
+28.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-361](../../pakeitimai/2009/XI-361.md), 2009-07-17, Žin., 2009, Nr. 91-3916 (2009-07-31)
+VALSTYBĖS
+POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
+ĮSTATYMAS
+Šis įstatymas įsigalioja 2009 m. rugpjūčio 1 d. ir
+galioja iki 2010 m. gruodžio 31 d.
+
 ***Pabaiga***
 
 Konstitucinio
@@ -1707,9 +1723,10 @@ KITŲ DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. 
 VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO APMOKĖJIMO" DALINIO
 PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 
-*** Pabaiga ***
+***
+Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė
-(2009-05-05)
+Redagavo
+Aušra Bodin (2009-08-03)
 
-autrap@lrs.lt
+aubodi@lrs.lt
