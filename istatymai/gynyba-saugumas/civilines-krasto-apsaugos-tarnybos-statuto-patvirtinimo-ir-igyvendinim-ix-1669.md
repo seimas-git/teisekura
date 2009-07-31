@@ -330,11 +330,22 @@ DARBO UŽMOKESTIS IR DARBO TRUKMĖ,  SOCIALINĖS IR KITOS GARANTIJOS
 2. Pareiginės algos dydžiai nustatomi bendra valstybės tarnautojams galiojančia tvarka.
 
 3. Statutiniams tarnautojams nustatomi šie priedai už kvalifikacinę kategoriją:
+1) už pirmąją kvalifikacinę kategoriją – 10 procentų pareiginės algos;
+2) už antrąją kvalifikacinę kategoriją – 15 procentų pareiginės algos;
+3) už trečiąją kvalifikacinę kategoriją – 20 procentų pareiginės algos;
+4) už ketvirtąją kvalifikacinę kategoriją – 25 procentai pareiginės algos;
+5) už penktąją kvalifikacinę kategoriją – 30 procentų pareiginės algos.
+3 dalies redakcija nuo 2011-01-01:
+
+3. Statutiniams tarnautojams nustatomi šie priedai už kvalifikacinę kategoriją:
 1) už pirmąją kvalifikacinę kategoriją – 15 procentų pareiginės algos;
 2) už antrąją kvalifikacinę kategoriją – 25 procentai pareiginės algos;
 3) už trečiąją kvalifikacinę kategoriją – 35 procentai pareiginės algos;
 4) už ketvirtąją kvalifikacinę kategoriją – 45 procentai pareiginės algos;
 5) už penktąją kvalifikacinę kategoriją – 55 procentai pareiginės algos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XI-366](../../pakeitimai/2009/XI-366.md), 2009-07-17, Žin., 2009, Nr. 91-3921 (2009-07-31), i. k. 1091010ISTA00XI-366
 
 4. Statutiniams tarnautojams mokamos Valstybės tarnybos įstatymo nustatytos priemokos už darbą poilsio ir švenčių dienomis, nakties metu, kenksmingomis, labai kenksmingomis ir pavojingomis darbo sąlygomis, taip pat už įprastą darbo krūvį viršijančią veiklą ar papildomų užduočių, atliekamų viršijant nustatytą darbo trukmę, atlikimą. Papildomos užduotys statutiniam tarnautojui turi būti suformuluotos raštu. Priemokos už šioje dalyje nurodytas sąlygas negali viršyti 60 procentų pareiginės algos.
 
@@ -390,3 +401,8 @@ Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 5 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1085](../../pakeitimai/2007/X-1085.md), 2007-04-12, Žin., 2007, Nr. 46-1719 (2007-04-26), i. k. 1071010ISTA00X-1085
 Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 7 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-366](../../pakeitimai/2009/XI-366.md), 2009-07-17, Žin., 2009, Nr. 91-3921 (2009-07-31), i. k. 1091010ISTA00XI-366
+Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 20 straipsnio pakeitimo įstatymas
