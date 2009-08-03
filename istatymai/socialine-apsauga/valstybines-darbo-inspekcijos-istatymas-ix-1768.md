@@ -188,11 +188,12 @@ informaciją, kaip laikomasi kitų šalyje ratifikuotų šios organizacijos
 konvencijų, susijusių su darbuotojų sauga ir sveikata bei darbo
 santykiais;
 
-24 punkto redakcija iki 2010 m. sausio 1 d.:
+24 punkto redakcija iki 2011 m.
+sausio 1 d.:
 24)
 atlieka kitas funkcijas, nustatytas kitų norminių teisės aktų.
 Straipsnis papildomas nauju 24
-punktu, buvęs 24 punktas laikomas 25 punktu nuo 2010 m. sausio 1 d.:
+punktu, buvęs 24 punktas laikomas 25 punktu nuo 2011 m. sausio 1 d.:
 24)
 Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikia Valstybinio
 socialinio draudimo fondo valdybai prie Socialinės apsaugos ir darbo
@@ -203,11 +204,16 @@ apie tai, kad darbo priemonės, darbo sąlygos neatitinka teisės aktų nustatyt
 reikalavimų, apie nustatytus darbuotojų saugos ir sveikatos teisės aktų
 pažeidimus, nelaimingų atsitikimų, įvykusių dirbant pavojingus darbus, skaičių
 ir pavojingus darbus dirbančių darbuotojų atitinkamoje įmonėje skaičių;
+Pastaba. 6 straipsnio 24 punkto
+nuostatos dėl duomenų apie darbo priemonių, darbo sąlygų neatitiktį darbuotojų
+saugos ir sveikatos teisės aktų nustatytiems reikalavimams teikimo įsigalioja
+2012 m. sausio 1 d.
 25)
 atlieka kitas funkcijas, nustatytas kitų norminių teisės aktų.
 Straipsnio pakeitimas:
-Nr. X-1841,
-2008-11-14, Žin., 2008, Nr. 137-5385 (2008-11-29)
+Nr. X-1841, 2008-11-14,
+Žin., 2008, Nr. 137-5385 (2008-11-29)
+[Nr. XI-402](../../pakeitimai/2009/XI-402.md), 2009-07-23, Žin., 2009, Nr. 93-3991 (2009-08-04)
 
 TREČIASIS
 SKIRSNIS
@@ -226,8 +232,8 @@ vyriausiąjį valstybinį darbo inspektorių;
 skyrių vedėjus – vyriausiuosius darbo inspektorius;
 4)
 skyrių vedėjų pavaduotojus – vyriausiuosius darbo inspektorius;
-5) vyriausiuosius
-darbo inspektorius;
+5)
+vyriausiuosius darbo inspektorius;
 6)
 vyresniuosius darbo inspektorius;
 7) darbo
@@ -286,11 +292,11 @@ skiria jiems tarnybines ar drausmines nuobaudas;
 inspektorius atstovauti Valstybinei darbo inspekcijai kitose institucijose,
 įstaigose ar organizacijose bei teismuose;
 
-11 punkto redakcija iki 2010 m. sausio 1 d.:
+11 punkto redakcija iki 2011 m. sausio 1 d.:
 11) vykdo socialinės apsaugos ir darbo
 ministro pavedimus.
 2 dalis papildoma nauju 11
-punktu, buvęs 11 punktas laikomas 12 punktu nuo 2010 m. sausio 1 d.:
+punktu, buvęs 11 punktas laikomas 12 punktu nuo 2011 m. sausio 1 d.:
 11) dalyvauja
 Valstybinio socialinio draudimo fondo tarybos posėdžiuose ir teikia savo
 nuomonę, kai svarstomi klausimai yra susiję su nelaimingų atsitikimų darbe ir
@@ -321,11 +327,12 @@ pareikalauti, kad darbdaviui atstovaujantis asmuo, darbdavio įgaliotas asmuo
 darbuotojų saugai ir sveikatai (padalinio vadovas ar kitas administracijos
 pareigūnas, kuriam asmuo, atstovaujantis darbdaviui, pavedė įgyvendinti
 darbuotojų saugos ir sveikatos reikalavimus įmonėje ir (ar) įmonės
-struktūriniame padalinyje, (toliau – darbdavio įgaliotas asmuo) pakartotinai
-pasitikrintų darbuotojų saugos ir sveikatos srities žinias.
+struktūriniame padalinyje, (toliau – darbdavio įgaliotas asmuo) pakartotinai pasitikrintų
+darbuotojų saugos ir sveikatos srities žinias.
 Straipsnio pakeitimas:
 Nr. X-1841,
 2008-11-14, Žin., 2008, Nr. 137-5385 (2008-11-29)
+[Nr. XI-402](../../pakeitimai/2009/XI-402.md), 2009-07-23, Žin., 2009, Nr. 93-3991 (2009-08-04)
 
 9
 straipsnis. Valstybinės darbo inspekcijos inspektorių teisės ir pareigos
@@ -340,8 +347,8 @@ norminių teisės aktų reikalavimų;
 iš darbdavio duomenis ir dokumentus (jų nuorašus, išrašus) ir kitus įrodymus,
 reikalingus Valstybinės darbo inspekcijos funkcijoms atlikti;
 3) gauti
-iš darbdaviams atstovaujančių asmenų, darbdavio įgaliotų asmenų, darbuotojų, kitų
-tikrinamoje darbo vietoje esančių asmenų paaiškinimus žodžiu ar raštu dėl
+iš darbdaviams atstovaujančių asmenų, darbdavio įgaliotų asmenų, darbuotojų,
+kitų tikrinamoje darbo vietoje esančių asmenų paaiškinimus žodžiu ar raštu dėl
 darbo, darbuotojų saugos ir sveikatos įstatymų, kitų norminių teisės aktų,
 reglamentuojančių darbuotojų saugą ir sveikatą bei darbo santykius, pažeidimų
 ar dėl Valstybinės darbo inspekcijos nurodymų nevykdymo (nesant galimybės gauti
@@ -362,10 +369,10 @@ institucijų gauti papildomą informaciją;
 6) atlikti kontrolinius darbo
 aplinkos parametrų matavimus;
 7)
-teikti darbdaviui atstovaujančiam asmeniui, darbdavio įgaliotam asmeniui nurodymus
-dėl įmonėje statomų, rekonstruojamų statinių bei darbo priemonių projektų, kai
-paaiškėja, kad projektuose numatyti sprendimai neatitinka darbuotojų saugos ir
-sveikatos norminių teisės aktų reikalavimų;
+teikti darbdaviui atstovaujančiam asmeniui, darbdavio įgaliotam asmeniui
+nurodymus dėl įmonėje statomų, rekonstruojamų statinių bei darbo priemonių
+projektų, kai paaiškėja, kad projektuose numatyti sprendimai neatitinka
+darbuotojų saugos ir sveikatos norminių teisės aktų reikalavimų;
 8)
 vyriausiojo valstybinio darbo inspektoriaus nustatyta tvarka uždrausti
 darbdaviui naudoti darbo ir asmeninės apsaugos priemones, jeigu jos neatitinka
@@ -400,8 +407,8 @@ Valstybinės darbo inspekcijos inspektoriai privalo:
 nustatę darbuotojų saugos ir sveikatos bei darbo santykius reglamentuojančių
 norminių teisės aktų pažeidimus, Valstybinės darbo inspekcijos darbo reglamento
 nustatyta tvarka surašyti darbdaviui atstovaujančiam asmeniui ar darbdavio
-įgaliotam asmeniui reikalavimą, jame nurodyti nustatytus pažeidimus ir nustatyti
-laiką, per kurį minėti asmenys įpareigojami juos pašalinti;
+įgaliotam asmeniui reikalavimą, jame nurodyti nustatytus pažeidimus ir
+nustatyti laiką, per kurį minėti asmenys įpareigojami juos pašalinti;
 2)
 tyrimo medžiagą perduoti teisėsaugos institucijoms, jeigu nustatoma, kad darbo
 įstatymų, darbuotojų saugos ir sveikatos ar kitų norminių teisės aktų
@@ -415,12 +422,12 @@ pranešti darbdaviui atstovaujančiam asmeniui, darbdavio įgaliotam asmeniui ap
 darbuotojų saugos ir sveikatos bei kitų norminių teisės aktų reikalavimų;
 5)
 nustatę darbo įstatymų, darbuotojų saugos ir sveikatos norminių teisės aktų
-pažeidimus, nustatyta tvarka surašyti protokolus, reikalavimus, aktus ir
-kitokius patvirtintos formos dokumentus;
+pažeidimus, nustatyta tvarka surašyti protokolus, reikalavimus, aktus ir kitokius
+patvirtintos formos dokumentus;
 6)
 kreiptis į policijos pareigūnus dėl darbuotojų išvedimo iš pavojingų darbo
-vietų ar zonos, kai darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas asmuo
-atsisako vykdyti Valstybinės darbo inspekcijos inspektoriaus reikalavimą
+vietų ar zonos, kai darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas
+asmuo atsisako vykdyti Valstybinės darbo inspekcijos inspektoriaus reikalavimą
 sustabdyti darbus;
 7)
 gerbti tikrinamo subjekto teises ir teisėtus interesus;
@@ -468,13 +475,13 @@ darbdavio įgaliotam asmeniui pasirašytinai arba išsiunčiami paštu.
 5. Su
 inspektavimo rezultatais ir surašytais dokumentais darbuotojų atstovai
 supažindinami jų prašymu.
-6.
-Valstybinės darbo inspekcijos inspektorių reikalavimai ir nurodymai yra
-privalomi. Asmenys, nevykdantys Valstybinės darbo inspekcijos inspektorių
-reikalavimų, atsako įstatymų nustatyta tvarka.
-7. Inspektavimo
-vykdymo tvarka nustatoma socialinės apsaugos ir darbo ministro tvirtinamuose
-Valstybinės darbo inspekcijos nuostatuose.
+6. Valstybinės
+darbo inspekcijos inspektorių reikalavimai ir nurodymai yra privalomi. Asmenys,
+nevykdantys Valstybinės darbo inspekcijos inspektorių reikalavimų, atsako
+įstatymų nustatyta tvarka.
+7.
+Inspektavimo vykdymo tvarka nustatoma socialinės apsaugos ir darbo ministro
+tvirtinamuose Valstybinės darbo inspekcijos nuostatuose.
 
 12
 straipsnis. Išlaidų ekspertizėms atlyginimas
@@ -526,9 +533,7 @@ Skelbiu
 šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                         ROLANDAS PAKSAS
-
 _____________
-
 Pakeitimai:
 
 1.
@@ -538,7 +543,18 @@ Nr. X-1841,
 2008-11-14, Žin., 2008, Nr. 137-5385 (2008-11-29)
 VALSTYBINĖS DARBO INSPEKCIJOS
 ĮSTATYMO 6 IR 8 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
-Šis įstatymas įsigalioja 2010 m. sausio 1 d.
+Šis įstatymas įsigalioja 2011
+m. sausio 1 d.
+Valstybinės darbo inspekcijos
+įstatymo 6 straipsnio 24 punkto nuostatos dėl duomenų apie darbo priemonių,
+darbo sąlygų neatitiktį darbuotojų saugos ir sveikatos teisės aktų nustatytiems
+reikalavimams teikimo įsigalioja 2012 m. sausio 1 d.
+Įstatymo įsigaliojimo pakeitimai.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-402](../../pakeitimai/2009/XI-402.md), 2009-07-23, Žin., 2009, Nr. 93-3991 (2009-08-04)
+VALSTYBINĖS DARBO
+INSPEKCIJOS ĮSTATYMO 6 IR 8 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMO 3
+STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 2.
 Lietuvos
@@ -546,10 +562,9 @@ Respublikos Seimas, Įstatymas
 [Nr. X-1842](../../pakeitimai/2008/X-1842.md), 2008-11-14, Žin., 2008, Nr. 137-5386 (2008-11-29)
 VALSTYBINĖS DARBO INSPEKCIJOS
 ĮSTATYMO 9 STRAIPSNIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
-
 ***
 Pabaiga ***
-
 Redagavo
-Aušrinė Trapinskienė (2008-12-03)
- autrap@lrs.lt
+Aušra Bodin (2009-08-06)
+
+aubodi@lrs.lt
