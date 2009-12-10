@@ -44,23 +44,26 @@ jos organizavimą ir tvarkymą.
 verčiasi individualia veikla, pelno nesiekiančių ribotos civilinės atsakomybės
 juridinių asmenų buhalterinės apskaitos tvarką nustato Vyriausybė arba jos
 įgaliota institucija tiek, kiek šis Įstatymas nenustato kitaip.
-3. Lietuvos banko, kitų kredito įstaigų, finansų
-maklerio įmonių, investicinių kintamojo kapitalo bendrovių ir jų valdymo įmonių,
-uždaro tipo investicinių bendrovių ir jų valdymo įmonių, pensijų fondų ir jų
-valdymo įmonių, investicinių fondų valdymo įmonių, draudimo įmonių buhalterinės
-apskaitos tvarkymą ir organizavimą nustato šis įstatymas, jei kiti Lietuvos
-Respublikos įstatymai nenustato kitaip.
+3. Lietuvos banko, kitų kredito įstaigų, mokėjimo
+įstaigų, finansų maklerio įmonių, investicinių kintamojo kapitalo bendrovių ir
+jų valdymo įmonių, uždaro tipo investicinių bendrovių ir jų valdymo įmonių,
+pensijų fondų ir jų valdymo įmonių, investicinių fondų valdymo įmonių, draudimo
+įmonių buhalterinės apskaitos tvarkymą ir organizavimą nustato šis įstatymas,
+jei kiti Lietuvos Respublikos įstatymai nenustato kitaip.
 4. Šio Įstatymo nuostatos suderintos su šio Įstatymo
 priede nurodytais Europos Sąjungos teisės aktais.
 Straipsnio
 pakeitimai:
 [Nr. IX-1159](../../pakeitimai/2002/IX-1159.md), 2002-10-29, Žin., 2002, Nr. 112-4967 (2002-11-22)
-[Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10, Žin., 2002, Nr. 123-5548 (2002-12-24)
+[Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10,
+Žin., 2002, Nr. 123-5548 (2002-12-24)
 [Nr. IX-1712](../../pakeitimai/2003/IX-1712.md), 2003-07-04, Žin., 2003, Nr. 74-3427 (2003-07-25)
-[Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
+[Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18,
+Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1308](../../pakeitimai/2007/X-1308.md), 2007-10-25, Žin., 2007, Nr. 117-4777 (2007-11-15)
 [Nr. X-1822](../../pakeitimai/2008/X-1822.md), 2008-11-14, Žin., 2008, Nr. 137-5371 (2008-11-29)
+[Nr. XI-552](../../pakeitimai/2009/XI-552.md), 2009-12-10, Žin., 2009, Nr. 153-6890 (2009-12-28)
 
 2 straipsnis.
 Pagrindinės Įstatymo sąvokos
@@ -123,17 +126,17 @@ nuo ūkio subjekto nepriklausantis faktas, keičiantis turto ir (arba) nuosavo
 kapitalo, finansavimo sumų bei įsipareigojimų dydį ir (arba) struktūrą.
 20. Neteko galios nuo 2008 m. rugsėjo 1 d.
 21. Ūkinė operacija – ūkio subjekto veikla,
-keičianti turto ir (arba) nuosavo kapitalo, finansavimo sumų bei
-įsipareigojimų dydį ir (arba) struktūrą.
+keičianti turto ir (arba) nuosavo kapitalo, finansavimo sumų bei įsipareigojimų
+dydį ir (arba) struktūrą.
 
 22 dalies redakcija iki tų metų,
 kurių ataskaitų rinkinius viešojo sektoriaus subjektai privalo sudaryti pagal
 Viešojo sektoriaus atskaitomybės įstatymą, sausio 1 dieną:
-22. Ūkio subjekto vadovas – juridinio asmens
-vadovas arba jo administracijos vadovas, arba ūkio subjekto, kuris neturi
-vadovo, savininkas. Ūkinėje bendrijoje ūkio subjekto vadovu laikytinas tikrasis
-narys, kuris paskirtas vykdyti Civilinio kodekso 2.82 straipsnio 3 dalyje
-nurodytas valdymo organo pareigas.
+22. Ūkio subjekto vadovas – juridinio asmens vadovas
+arba jo administracijos vadovas, arba ūkio subjekto, kuris neturi vadovo,
+savininkas. Ūkinėje bendrijoje ūkio subjekto vadovu laikytinas tikrasis narys,
+kuris paskirtas vykdyti Civilinio kodekso 2.82 straipsnio 3 dalyje nurodytas
+valdymo organo pareigas.
 22 dalies redakcija nuo tų metų,
 kurių ataskaitų rinkinius viešojo sektoriaus subjektai privalo sudaryti pagal
 Viešojo sektoriaus atskaitomybės įstatymą, sausio 1 dieną:
@@ -181,9 +184,9 @@ civilinės atsakomybės juridinis asmuo, savo veikla siekiantis pelno, tampa
 „Valstybės žiniose“ paskelbia Audito ir apskaitos tarnyba. Verslo apskaitos
 standartai turi būti parengti remiantis Europos Sąjungos teise ir
 tarptautiniais apskaitos standartais. Neribotos civilinės atsakomybės
-juridiniai asmenys, tvarkydami apskaitą, vadovaujasi verslo apskaitos standartais tuo atveju, kai savo nuožiūra
-nusprendžia sudaryti finansines ataskaitas arba kai Įmonių finansinės
-atskaitomybės įstatymas įpareigoja jas sudaryti.
+juridiniai asmenys, tvarkydami apskaitą, vadovaujasi verslo apskaitos standartais tuo atveju, kai savo nuožiūra nusprendžia
+sudaryti finansines ataskaitas arba kai Įmonių finansinės atskaitomybės
+įstatymas įpareigoja jas sudaryti.
 
 5 dalies redakcija iki tų metų,
 kurių ataskaitų rinkinius viešojo sektoriaus subjektai privalo sudaryti pagal
@@ -334,8 +337,8 @@ Straipsnio pakeitimai:
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
 
-10 straipsnis. Apskaitos
-tvarkymas
+10 straipsnis.
+Apskaitos tvarkymas
 1. Ūkio subjekto apskaitą tvarko:
 1) ūkio subjekto struktūrinis padalinys arba
 vyriausiasis buhalteris (buhalteris);
@@ -360,9 +363,11 @@ Straipsnio
 pakeitimai:
 [Nr. IX-1159](../../pakeitimai/2002/IX-1159.md), 2002-10-29, Žin., 2002, Nr. 112-4967 (2002-11-22)
 [Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10, Žin., 2002, Nr. 123-5548 (2002-12-24)
-[Nr. IX-1619](../../pakeitimai/2003/IX-1619.md), 2003-06-10, Žin., 2003, Nr. 61-2771 (2003-06-27)
+[Nr. IX-1619](../../pakeitimai/2003/IX-1619.md), 2003-06-10,
+Žin., 2003, Nr. 61-2771 (2003-06-27)
 [Nr. IX-1668](../../pakeitimai/2003/IX-1668.md), 2003-07-01, Žin., 2003, Nr. 73-3347 (2003-07-23)
-[Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
+[Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18,
+Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
 
@@ -370,15 +375,14 @@ pakeitimai:
 buhalterinių įrašų teisingumą
 1. Už
 buhalterinių įrašų teisingumą Lietuvos Respublikos teisės aktų nustatyta tvarka
-atsako vyriausiasis buhalteris (buhalteris) arba struktūrinio padalinio,
-tvarkančio apskaitą, vadovas, arba kiti šio Įstatymo 10 straipsnyje nurodyti
-asmenys, kurie tvarko ūkio subjekto apskaitą.
+atsako vyriausiasis buhalteris (buhalteris) arba struktūrinio padalinio, tvarkančio
+apskaitą, vadovas, arba kiti šio Įstatymo 10 straipsnyje nurodyti asmenys,
+kurie tvarko ūkio subjekto apskaitą.
 2. (Neteko
 galios nuo 2007 m. birželio 21 d.)
 3. Apskaitos
-paslaugas teikiančios įmonės arba centralizuotai tvarkančios apskaitą
-biudžetinės įstaigos atsakomybė nustatoma rašytinėje sutartyje, sudarytoje su
-užsakovu.
+paslaugas teikiančios įmonės arba centralizuotai tvarkančios apskaitą biudžetinės
+įstaigos atsakomybė nustatoma rašytinėje sutartyje, sudarytoje su užsakovu.
 Straipsnio
 pakeitimai:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
@@ -841,10 +845,15 @@ BUHALTERINĖS APSKAITOS ĮSTATYMO
 įsigalioja tų metų, kurių ataskaitų rinkinius viešojo sektoriaus subjektai privalo
 sudaryti pagal Viešojo sektoriaus atskaitomybės įstatymą, sausio 1 dieną.
 
-***
-Pabaiga ***
+12.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-552](../../pakeitimai/2009/XI-552.md), 2009-12-10, Žin., 2009, Nr. 153-6890 (2009-12-28)
+BUHALTERINĖS
+APSKAITOS ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
-Redagavo
-Aušrinė Trapinskienė (2008-12-01)
+*** Pabaiga ***
 
-autrap@lrs.lt
+Redagavo Aušrinė
+Trapinskienė (2009-12-30)
+                  autrap@lrs.lt
