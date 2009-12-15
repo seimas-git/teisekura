@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2006, Nr. 73-2764, i. k. 1061010ISTA000X-696
+
 LIETUVOS RESPUBLIKOS
 EUROPOS KOOPERATINIŲ BENDROVIŲ
 Į S T A T Y M A S
@@ -17,9 +19,13 @@ Vilnius
 
 1. Balsavimas priimant sprendimą dėl Europos kooperatinės bendrovės buveinės perkėlimo negali būti slaptas. Dokumentas, patvirtinantis Europos kooperatinės bendrovės visuotinio narių susirinkimo sprendimą dėl Europos kooperatinės bendrovės buveinės perkėlimo, ne vėliau kaip per 5 dienas nuo visuotinio narių susirinkimo sprendimo priėmimo turi būti pateiktas juridinių asmenų registro tvarkytojui.
 
-2. Apie valdymo organo arba administravimo organo parengtą pasiūlymą dėl Europos kooperatinės bendrovės buveinės perkėlimo turi būti paskelbta įstatuose nurodytame dienraštyje 3 kartus ne mažesniais kaip 30 dienų intervalais arba viešai paskelbta įstatuose nurodytame dienraštyje vieną kartą ir pranešta visiems Europos kooperatinės bendrovės kreditoriams raštu. Skelbime ir pranešime turi būti nurodyti Europos kooperatinės bendrovės pavadinimas, buveinė ir kodas, Reglamento 7 straipsnio 2 dalies a ir e punktuose išvardyti duomenys, kur ir kada galima susipažinti su Reglamento 7 straipsnio 4 dalyje išvardytais dokumentais.
+2. Apie valdymo organo arba administravimo organo parengtą pasiūlymą dėl Europos kooperatinės bendrovės buveinės perkėlimo turi būti viešai paskelbta įstatuose nurodytame šaltinyje 3 kartus ne mažesniais kaip 30 dienų intervalais arba viešai paskelbta įstatuose nurodytame šaltinyje vieną kartą ir pranešta visiems Europos kooperatinės bendrovės kreditoriams raštu. Skelbime ir pranešime turi būti nurodyti Europos kooperatinės bendrovės pavadinimas, buveinė ir kodas, Reglamento 7 straipsnio 2 dalies a ir e punktuose išvardyti duomenys, kur ir kada galima susipažinti su Reglamento 7 straipsnio 4 dalyje išvardytais dokumentais.
+Straipsnio dalies pakeitimai:
+[Nr. XI-566](../../pakeitimai/2009/XI-566.md), 2009-12-15, Žin., 2009, Nr. 154-6947 (2009-12-28), i. k. 1091010ISTA00XI-566
 
-3. Pasiūlymas dėl Europos kooperatinės bendrovės buveinės perkėlimo turi būti pateiktas juridinių asmenų registro tvarkytojui ne vėliau kaip pirmą parengto pasiūlymo dėl buveinės perkėlimo viešo paskelbimo dieną įstatuose nurodytame dienraštyje.
+3. Pasiūlymas dėl Europos kooperatinės bendrovės buveinės perkėlimo turi būti pateiktas juridinių asmenų registro tvarkytojui ne vėliau kaip pirmą parengto pasiūlymo dėl buveinės perkėlimo viešo paskelbimo dieną įstatuose nurodytame šaltinyje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-566](../../pakeitimai/2009/XI-566.md), 2009-12-15, Žin., 2009, Nr. 154-6947 (2009-12-28), i. k. 1091010ISTA00XI-566
 
 4. Nuo juridinių asmenų registro tvarkytojo viešo paskelbimo apie pasiūlymą perkelti Europos kooperatinės bendrovės buveinę Europos kooperatinė bendrovė įgyja Europos kooperatinės bendrovės, kurios buveinė yra perkeliama, statusą.
 
@@ -77,7 +83,9 @@ Vilnius
 
 3. Kartu su pertvarkymo sąlygų projektu turi būti parengti kooperatinės bendrovės (kooperatyvo) įstatai ir valdymo arba administravimo organo ataskaita.
 
-4. Pertvarkymo sąlygų projektas turi būti pateikiamas juridinių asmenų registro tvarkytojui ne vėliau kaip pirmą viešo paskelbimo apie parengtą pertvarkymo sąlygų projektą dieną įstatuose nurodytame dienraštyje. Kartu su pertvarkymo sąlygų projektu juridinių asmenų registro tvarkytojui turi būti pateikiama audito įmonės parengta ataskaita ir valdymo arba administravimo organo ataskaita.
+4. Pertvarkymo sąlygų projektas turi būti pateikiamas juridinių asmenų registro tvarkytojui ne vėliau kaip pirmą viešo paskelbimo apie parengtą pertvarkymo sąlygų projektą dieną įstatuose nurodytame šaltinyje. Kartu su pertvarkymo sąlygų projektu juridinių asmenų registro tvarkytojui turi būti pateikiama audito įmonės parengta ataskaita ir valdymo arba administravimo organo ataskaita.
+Straipsnio dalies pakeitimai:
+[Nr. XI-566](../../pakeitimai/2009/XI-566.md), 2009-12-15, Žin., 2009, Nr. 154-6947 (2009-12-28), i. k. 1091010ISTA00XI-566
 
 5. Nuo juridinių asmenų registro tvarkytojo viešo paskelbimo apie pertvarkymo sąlygų projekto sudarymą Europos kooperatinė bendrovė įgyja pertvarkomos Europos kooperatinės bendrovės statusą.
 
@@ -125,3 +133,10 @@ priedas
 2003 m. liepos 22 d. Tarybos reglamentas (EB) Nr. 1435/2003 dėl Europos kooperatinės bendrovės (SCE) statuto. Europos Sąjungos oficialusis leidinys, 2004 m. specialiojo leidimo 17 skyriaus 1 tomas, p. 280.
 
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-566](../../pakeitimai/2009/XI-566.md), 2009-12-15, Žin., 2009, Nr. 154-6947 (2009-12-28), i. k. 1091010ISTA00XI-566
+Lietuvos Respublikos Europos kooperatinių bendrovių įstatymo 2 ir 5 straipsnių pakeitimo įstatymas
