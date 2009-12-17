@@ -112,7 +112,9 @@ Straipsnio punkto pakeitimai:
 
 9) nekilnojamasis turtas (ar jo dalis), naudojamas laidojimo paslaugoms arba esantis kapinių teritorijoje;
 
-10) neįgaliųjų draugijų ir jų įmonių nekilnojamasis turtas;
+10) neįgaliųjų asociacijų, įmonių ir įstaigų, kurių dalyviai yra tik neįgaliųjų asociacijos, nekilnojamasis turtas;
+Straipsnio punkto pakeitimai:
+[Nr. XI-576](../../pakeitimai/2009/XI-576.md), 2009-12-17, Žin., 2009, Nr. 154-6954 (2009-12-28), i. k. 1091010ISTA00XI-576
 
 11) juridinių asmenų, kurių daugiau kaip 50 procentų pajamų per mokestinį laikotarpį sudaro pajamos iš žemės ūkio veiklos, kaip tai apibrėžta Lietuvos Respublikos pelno mokesčio įstatymo 2 straipsnio 281 dalyje, nekilnojamasis turtas;
 TAR pastaba. 11 punkto nuostatos taikomos apskaičiuojant 2009 metų ir vėlesnių mokestinių laikotarpių nekilnojamojo turto mokestį.
@@ -324,4 +326,9 @@ Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio papild
 5.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-177](../../pakeitimai/2009/XI-177.md), 2009-02-19, Žin., 2009, Nr. 25-979 (2009-03-05), i. k. 1091010ISTA00XI-177
+Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-576](../../pakeitimai/2009/XI-576.md), 2009-12-17, Žin., 2009, Nr. 154-6954 (2009-12-28), i. k. 1091010ISTA00XI-576
 Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio pakeitimo įstatymas
