@@ -39,7 +39,9 @@ Vilnius
 
 2) teisinė forma;
 
-3) individualios įmonės buveinė;
+3) Neteko galios nuo 2010-01-05
+Straipsnio punkto naikinimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin. 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
 4) individualios įmonės veiklos tikslai, nurodant veiklos sritis;
 
@@ -61,7 +63,9 @@ Straipsnio punkto pakeitimai:
 
 3. Individualios įmonės nuostatuose gali būti ir kitų nuostatų, neprieštaraujančių šiam ir kitiems įstatymams.
 
-4. Individualios įmonės savininko kompetencijos, individualios įmonės vadovo skyrimo ir atšaukimo tvarkos bei kompetencijos individualios įmonės nuostatuose nurodyti nebūtina, jeigu ji nesiskiria nuo šiame Įstatyme nustatytos ir apie tai nurodoma pačiuose nuostatuose.
+4. Individualios įmonės savininko kompetencijos, vadovo skyrimo ir atšaukimo tvarkos ir kompetencijos, nuostatų keitimo tvarkos individualios įmonės nuostatuose nurodyti nebūtina, jeigu tai nesiskiria nuo šiame Įstatyme nustatytųjų ir apie tai nurodoma pačiuose nuostatuose.
+Straipsnio dalies pakeitimai:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
 5. Individualios įmonės nuostatai gali būti sudaromi vadovaujantis individualios įmonės pavyzdiniais nuostatais. Individualios įmonės pavyzdinius nuostatus tvirtina Vyriausybė ar jos įgaliota institucija.
 Papildyta straipsnio dalimi:
@@ -89,7 +93,9 @@ Be Civilinio kodekso 2.66 straipsnyje išvardytų duomenų, juridinių asmenų r
 
 3) veiklos laikotarpis, jeigu jis yra ribotas;
 
-4) finansinių metų pradžios ir pabaigos datos;
+4) Neteko galios nuo 2010-01-05
+Straipsnio punkto naikinimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin. 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
 5) išregistravimo data.
 
@@ -107,19 +113,35 @@ Be Civilinio kodekso 2.66 straipsnyje išvardytų duomenų, juridinių asmenų r
 
 1) keisti individualios įmonės nuostatus;
 
-2) paskirti individualios įmonės vadovu kitą asmenį, jei tai nustatyta individualios įmonės nuostatuose, jį atšaukti, individualios įmonės vardu sudaryti su juo darbo ar civilinę sutartį;
+2) pakeisti individualios įmonės buveinę;
+Papildyta straipsnio punktu:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
-3) tvirtinti metinių finansinių ataskaitų rinkinį, jeigu finansinių ataskaitų rinkinio sudarymas yra nustatytas individualios įmonės nuostatuose ir individualios įmonės vadovu yra paskirtas kitas asmuo;
+3) paskirti individualios įmonės vadovu kitą asmenį, jei tai nustatyta individualios įmonės nuostatuose, jį atšaukti, individualios įmonės vardu sudaryti su juo darbo ar civilinę sutartį;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
+
+4) tvirtinti metinių finansinių ataskaitų rinkinį, jeigu finansinių ataskaitų rinkinio sudarymas yra nustatytas individualios įmonės nuostatuose ir individualios įmonės vadovu yra paskirtas kitas asmuo;
 Straipsnio punkto pakeitimai:
 [Nr. XI-350](../../pakeitimai/2009/XI-350.md), 2009-07-15, Žin., 2009, Nr. 89-3806 (2009-07-28), i. k. 1091010ISTA00XI-350
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
-4) steigti filialus ir atstovybes, nutraukti jų veiklą ir tvirtinti filialų bei atstovybių nuostatus;
+5) steigti filialus ir atstovybes, nutraukti jų veiklą ir tvirtinti filialų bei atstovybių nuostatus;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
-5) pertvarkyti individualią įmonę;
+6) pertvarkyti individualią įmonę;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
-6) reorganizuoti individualią įmonę, kai ji remiantis šiuo Įstatymu gali būti reorganizuojama;
+7) reorganizuoti individualią įmonę, kai ji remiantis šiuo Įstatymu gali būti reorganizuojama;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
-7) likviduoti individualią įmonę.
+8) likviduoti individualią įmonę.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 
 6. Individualios įmonės savininkas turi šias teises:
 
@@ -259,3 +281,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-350](../../pakeitimai/2009/XI-350.md), 2009-07-15, Žin., 2009, Nr. 89-3806 (2009-07-28), i. k. 1091010ISTA00XI-350
 Lietuvos Respublikos individualių įmonių įstatymo 4, 6, 7, 9, 11 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
+Lietuvos Respublikos individualių įmonių įstatymo 4, 5, 6 straipsnių pakeitimo ir papildymo įstatymas
