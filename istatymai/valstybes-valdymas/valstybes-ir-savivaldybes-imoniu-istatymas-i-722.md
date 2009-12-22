@@ -65,21 +65,41 @@ BENDROsios nuostatos
 
 2) tvirtina įmonės įstatus;
 
-3) skiria ir atšaukia įmonės vadovą, nustato darbo sutarties su įmonės vadovu sąlygas, įmonės vardu sudaro ir nutraukia darbo sutartį su įmonės vadovu, tvirtina įmonės vadovo pareigybės nuostatus. Sprendimas dėl savivaldybės įmonės vadovo skyrimo ir atšaukimo gali būti priimamas tik savivaldybės tarybai pritarus;
+3) priima sprendimą pakeisti įmonės buveinę;
+Papildyta straipsnio punktu:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-4) skiria ir atšaukia valdybos narius, jei sudaroma valdyba;
+4) skiria ir atšaukia įmonės vadovą, nustato darbo sutarties su įmonės vadovu sąlygas, įmonės vardu sudaro ir nutraukia darbo sutartį su įmonės vadovu, tvirtina įmonės vadovo pareigybės nuostatus. Sprendimas dėl savivaldybės įmonės vadovo skyrimo ir atšaukimo gali būti priimamas tik savivaldybės tarybai pritarus;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-5) tvirtina įmonės metinę finansinę atskaitomybę ir pelno (nuostolių) paskirstymą;
+5) skiria ir atšaukia valdybos narius, jei sudaroma valdyba;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-6) parenka audito įmonę;
+6) tvirtina įmonės metinę finansinę atskaitomybę ir pelno (nuostolių) paskirstymą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-7) priima sprendimą reorganizuoti įmonę;
+7) parenka audito įmonę;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-8) priima sprendimą pertvarkyti įmonę, išskyrus šio Įstatymo nustatytas išimtis;
+8) priima sprendimą reorganizuoti įmonę;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-9) priima sprendimus likviduoti įmonę ir atšaukti įmonės likvidavimą;
+9) priima sprendimą pertvarkyti įmonę, išskyrus šio Įstatymo nustatytas išimtis;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-10) paskiria ir atleidžia įmonės likvidatorių.
+10) priima sprendimus likviduoti įmonę ir atšaukti įmonės likvidavimą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
+
+11) paskiria ir atleidžia įmonės likvidatorių.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
 5. Įmonės savininko teises ir pareigas įgyvendinanti institucija sprendžia kitus šiame Įstatyme, kituose teisės aktuose ir įmonės įstatuose jos kompetencijai priskirtus klausimus.
 
@@ -100,7 +120,9 @@ Antrasis skirsnis
 
 3. Šio straipsnio 1 ir 2 dalyse nurodytuose teisės aktuose, kuriais steigiama įmonė, be kita ko, turi būti nurodyta:
 
-1) įmonės pavadinimas;
+1) įmonės pavadinimas ir buveinė;
+Straipsnio punkto pakeitimai:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
 2) įmonės steigimo tikslas;
 
@@ -122,7 +144,9 @@ Antrasis skirsnis
 
 2) įmonės teisinė forma;
 
-3) įmonės buveinė;
+3) neteko galios nuo 2010-01-05;
+Straipsnio punkto pakeitimai:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
 4) įmonės veiklos tikslai, kurie turi būti apibrėžti aiškiai ir išsamiai, nurodant įmonės veiklos sritis bei rūšis;
 
@@ -140,7 +164,9 @@ Antrasis skirsnis
 
 11) įmonės veiklos laikotarpis, jeigu jis yra ribotas.
 
-3. Įstatuose gali būti ir kitų nuostatų, neprieštaraujančių šiam ir kitiems įstatymams.
+3. Įmonės savininko teises ir pareigas įgyvendinančios institucijos kompetencijos, valdybos, jei ji sudaroma, kompetencijos, sudarymo ir atšaukimo tvarkos, vadovo kompetencijos, jo skyrimo ir atšaukimo tvarkos ir įmonės įstatų keitimo tvarkos nurodyti nereikia, jeigu tai nesiskiria nuo šiame Įstatyme nustatytųjų ir apie tai nurodoma pačiuose įstatuose. Įstatuose gali būti ir kitų nuostatų, neprieštaraujančių šiam ir kitiems įstatymams.
+Straipsnio dalies pakeitimai:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
 4. Steigiamos įmonės įstatus rengia ir tvirtina teisės akte, kuriuo steigiama įmonė, nurodyta įmonės savininko teises ir pareigas įgyvendinanti institucija.
 
@@ -170,7 +196,9 @@ Antrasis skirsnis
 
 4) duomenys apie likvidatorių, jo paskyrimo ir įgaliojimų pabaigos datos, likvidatoriaus įgaliojimai, išskyrus numatytus įstatymuose ar įmonės įstatuose.
 
-2. Kai yra nuspręsta pakeisti juridinių asmenų registro duomenis ar įmonės įstatus, įmonės vadovas per 30 dienų nuo įmonės savininko teises ir pareigas įgyvendinančios institucijos sprendimo, kuriuo buvo pakeistas registro duomuo ar įstatai, juridinių asmenų registrui turi pateikti šį sprendimą patvirtinantį dokumentą ir kitus teisės aktų nustatytus dokumentus.
+2. Įmonės savininko teises ir pareigas įgyvendinančiai institucijai priėmus sprendimą, kuriuo buvo pakeistas registro duomuo ar įstatai, įmonės vadovas per įstatymų nustatytus terminus juridinių asmenų registrui turi pateikti šį sprendimą patvirtinantį dokumentą ir kitus teisės aktų nustatytus dokumentus.
+Straipsnio dalies pakeitimai:
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
 Trečiasis skirsnis
 ĮMONĖS VALDYMAS
@@ -656,3 +684,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 4, 11, 12, 13, 15, 19, 23 straipsnių pakeitimo ir papildymo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 4, 5, 6, 8 straipsnių pakeitimo ir papildymo įstatymas
