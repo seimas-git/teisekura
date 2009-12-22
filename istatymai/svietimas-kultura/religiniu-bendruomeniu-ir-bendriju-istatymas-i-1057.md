@@ -118,15 +118,29 @@ Norint registruoti religinės bendruomenės, bendrijos įstatus ar juos atitinka
 
 Pateikiamuose registruoti religinės bendruomenės, bendrijos įstatuose ar juos atitinkančiame dokumente turi būti nurodoma:
 
-1) religinės bendruomenės ar bendrijos pavadinimas ir jos buveinė;
+1) religinės bendruomenės ar bendrijos pavadinimas;
+Straipsnio punkto pakeitimai:
+[Nr. XI-601](../../pakeitimai/2009/XI-601.md), 2009-12-22, Žin., 2010, Nr. 1-12 (2010-01-05), i. k. 1091010ISTA00XI-601
 
-2) išpažįstamo religinio mokymo pagrindai, veiklos kryptys ir tikslai;
+2) religinės bendruomenės ar bendrijos buveinės keitimo tvarka;
+Papildyta straipsnio punktu:
+[Nr. XI-601](../../pakeitimai/2009/XI-601.md), 2009-12-22, Žin., 2010, Nr. 1-12 (2010-01-05), i. k. 1091010ISTA00XI-601
 
-3) religinės bendruomenės ar bendrijos organizacinė struktūra, vadovybė;
+3) išpažįstamo religinio mokymo pagrindai, veiklos kryptys ir tikslai;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-601](../../pakeitimai/2009/XI-601.md), 2009-12-22, Žin., 2010, Nr. 1-12 (2010-01-05), i. k. 1091010ISTA00XI-601
 
-4) religinei bendruomenei ar bendrijai priklausančio turto valdymo, naudojimo ir disponavimo juo tvarka;
+4) religinės bendruomenės ar bendrijos organizacinė struktūra, vadovybė;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-601](../../pakeitimai/2009/XI-601.md), 2009-12-22, Žin., 2010, Nr. 1-12 (2010-01-05), i. k. 1091010ISTA00XI-601
 
-5) religinės bendruomenės ar bendrijos likvidavimo ir likusio turto paskirstymo ją likvidavus tvarka.
+5) religinei bendruomenei ar bendrijai priklausančio turto valdymo, naudojimo ir disponavimo juo tvarka;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-601](../../pakeitimai/2009/XI-601.md), 2009-12-22, Žin., 2010, Nr. 1-12 (2010-01-05), i. k. 1091010ISTA00XI-601
+
+6) religinės bendruomenės ar bendrijos likvidavimo ir likusio turto paskirstymo ją likvidavus tvarka.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-601](../../pakeitimai/2009/XI-601.md), 2009-12-22, Žin., 2010, Nr. 1-12 (2010-01-05), i. k. 1091010ISTA00XI-601
 
 Religinių bendruomenių, bendrijų įstatus ar juos atitinkantį dokumentą įregistruoja Teisingumo ministerija ne vėliau kaip per 6 mėnesius nuo jų pateikimo.
 
@@ -229,3 +243,8 @@ Lietuvos Respublikos religinių bendruomenių ir bendrijų įstatymo 14 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-981](../../pakeitimai/2006/X-981.md), 2006-12-12, Žin., 2006, Nr. 144-5463 (2006-12-30), i. k. 1061010ISTA000X-981
 Lietuvos Respublikos religinių bendruomenių ir bendrijų įstatymo 16 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-601](../../pakeitimai/2009/XI-601.md), 2009-12-22, Žin., 2010, Nr. 1-12 (2010-01-05), i. k. 1091010ISTA00XI-601
+Lietuvos Respublikos religinių bendruomenių ir bendrijų įstatymo 11 straipsnio pakeitimo ir papildymo įstatymas
