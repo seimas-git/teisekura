@@ -169,7 +169,9 @@ Lietuvos Respublikos Vyriausybė:
 
 3) nustato rentų buvusiems sportininkams mokėjimo sąlygas ir tvarką;
 
-4) nustato premijų didelio meistriškumo sportininkams dydžius ir mokėjimo tvarką.
+4) nustato premijų didelio meistriškumo sportininkams ir kitiems rinktinių nariams dydžius.
+Straipsnio punkto pakeitimai:
+[Nr. XI-493](../../pakeitimai/2009/XI-493.md), 2009-11-19, Žin., 2009, Nr. 144-6346 (2009-12-05), i. k. 1091010ISTA00XI-493
 
 8 straipsnis. Nacionalinė kūno kultūros ir sporto taryba ir jos kompetencija
 
@@ -241,7 +243,7 @@ Apskrities viršininkas, plėtodamas kūno kultūrą ir sportą regione:
 
 3. Savivaldybių tarybos gali nustatyti stipendijų, kurios būtų mokamos iš savivaldybių biudžetų, skyrimo sportininkams kriterijus ir tvarką, taip pat premijų, kurios būtų mokamos iš savivaldybių biudžetų, skyrimo savivaldybių rinktinių nariams kriterijus ir tvarką.
 
-4. Savivaldybės administracijos direktorius arba jo įgaliota savivaldybės įstaiga, įgyvendindama kūno kultūros ir sporto politiką savivaldybės teritorijoje:
+4. Savivaldybės administracijos direktorius arba jo įgaliotas kitas savivaldybės administracijos padalinys ar savivaldybės įstaiga, įgyvendindami kūno kultūros ir sporto politiką savivaldybės teritorijoje:
 
 1) rengia ir įgyvendina kūno kultūros ir sporto plėtojimo savivaldybėje programas;
 
@@ -252,6 +254,9 @@ Apskrities viršininkas, plėtodamas kūno kultūrą ir sportą regione:
 4) vykdo šviečiamąją veiklą, formuoja jų teritorijoje gyvenančių žmonių pozityvų požiūrį į kūno kultūros ir sporto reikšmę sveikatai;
 
 5) tvirtina miestų ir (ar) savivaldybių sporto šakų rinktines.
+
+Straipsnio dalies pakeitimai:
+[Nr. XI-493](../../pakeitimai/2009/XI-493.md), 2009-11-19, Žin., 2009, Nr. 144-6346 (2009-12-05), i. k. 1091010ISTA00XI-493
 
 ANTRASIS SKIRSNIS
 NEVYRIAUSYBINIŲ ORGANIZACIJŲ KOMPETENCIJA PLĖTOJANT KŪNO KULTŪRĄ IR SPORTĄ
@@ -274,7 +279,9 @@ NEVYRIAUSYBINIŲ ORGANIZACIJŲ KOMPETENCIJA PLĖTOJANT KŪNO KULTŪRĄ IR SPORT�
 
 1. Gali būti steigiamos nacionalinė arba regioninės sporto (šakų) federacijos.
 
-2. Kūno kultūros ir sporto departamentas pripažįsta tik vieną teisės aktų nustatyta tvarka Juridinių asmenų registre įregistruotą nacionalinę sporto (šakos) federaciją, kurios pavadinime vartojamas Lietuvos vardas ir kuri jungia trijose skirtingose Lietuvos apskrityse veikiančias sporto (šakos) asociacijas. Nacionalinių sporto (šakų) federacijų pripažinimo tvarką ir kitus kriterijus nustato Kūno kultūros ir sporto departamentas.
+2. Kūno kultūros ir sporto departamentas pripažįsta tik vieną teisės aktų nustatyta tvarka Juridinių asmenų registre įregistruotą nacionalinę sporto (šakos) federaciją, kurios pavadinime vartojamas Lietuvos vardas ir kuri jungia ne mažiau kaip trijose skirtingose Lietuvos apskrityse veikiančias to sporto (tos šakos) kūno kultūros ir sporto organizacijas. Nacionalinių sporto (šakų) federacijų pripažinimo tvarką ir kitus kriterijus nustato Kūno kultūros ir sporto departamentas.
+Straipsnio dalies pakeitimai:
+[Nr. XI-493](../../pakeitimai/2009/XI-493.md), 2009-11-19, Žin., 2009, Nr. 144-6346 (2009-12-05), i. k. 1091010ISTA00XI-493
 
 3. Kūno kultūros ir sporto departamentas tik su pripažinta nacionaline sporto (šakos) federacija pasirašo biudžeto lėšų naudojimo sutartį. Sutarties sudarymo tvarką ir formą nustato Kūno kultūros ir sporto departamentas.
 
@@ -580,32 +587,40 @@ SPORTININKŲ IR KŪNO KULTŪROS IR SPORTO SPECIALISTŲ GARANTIJOS
 
 3. Nusipelniusio Lietuvos Respublikos sportininko, trenerio ir sporto darbuotojo vardas suteikiamas Kūno kultūros ir sporto departamento nustatyta tvarka.
 
-41 straipsnis. Rentos buvusiems sportininkams mokėjimo sąlygos ir tvarka
+41 straipsnis. Rentos sportininkams mokėjimo sąlygos ir tvarka
 
-1. Sportininkas, Lietuvos Respublikos pilietis, baigęs sportininko karjerą, nedalyvaujantis olimpinėse žaidynėse, pasaulio ir Europos čempionatuose, turi teisę gauti 1,5 vidutinio darbo užmokesčio dydžio rentą per mėnesį, jeigu jis yra:
+1. Sportininkas, Lietuvos Respublikos pilietis, baigęs sportininko karjerą, nedalyvaujantis olimpinėse žaidynėse, pasaulio ir Europos čempionatuose, turi teisę gauti 1,5 Statistikos departamento prie Lietuvos Respublikos Vyriausybės paskelbto šalies ūkio vidutinio mėnesinio darbo užmokesčio dydžio rentą per mėnesį, jeigu jis, turėdamas Lietuvos Respublikos pilietybę ir atstovaudamas Lietuvos Respublikai, tapo arba iki šio įstatymo įsigaliojimo įgijo Lietuvos Respublikos pilietybę ir iki pilietybės įgijimo yra tapęs:
 
-1) olimpinių žaidynių čempionas ir prizininkas (aukso, sidabro ar bronzos medalių laimėtojas);
+1) olimpinių žaidynių čempionu ar prizininku (aukso, sidabro ar bronzos medalių laimėtoju);
 
-2) olimpinės sporto šakos olimpinės rungties Europos ir (ar) pasaulio čempionas;
+2) olimpinės sporto šakos olimpinės rungties Europos ar pasaulio čempionu;
 
-3) olimpinės sporto šakos olimpinės rungties Europos ir (ar) pasaulio čempionato, olimpinių žaidynių rekordininkas;
+3) rungties, kuri iki rezultato pasiekimo buvo išbraukta iš olimpinių žaidynių programos arba įtraukta į ją po rezultato pasiekimo, pasaulio ar Europos čempionu iki 1990 m. kovo 11 d.;
 
-4) parolimpinių ir kurčiųjų žaidynių nugalėtojas.
+4) olimpinės sporto šakos olimpinės rungties Europos ar pasaulio, olimpinių žaidynių rekordininku;
+
+5) parolimpinių ar kurčiųjų žaidynių nugalėtoju;
+
+6) olimpinės sporto šakos neolimpinės rungties ir pasaulio čempionu, ir pasaulio rekordininku.
 
 2. Sportininkui renta neskiriama, o paskirtoji nemokama, jeigu:
 
 1) jis turi draudžiamųjų pajamų, išskyrus pajamas, gaunamas už darbą kūno kultūros ir sporto srityje;
 
-2) sportininkui yra įsiteisėjęs apkaltinamasis teismo nuosprendis už tyčinio nusikaltimo padarymą (kol išnyksta teistumas);
+2) sportininkas neteko Lietuvos Respublikos pilietybės;
 
-3) sportininkas gauna valstybinę pensiją;
+3) sportininkui yra įsiteisėjęs apkaltinamasis teismo nuosprendis už tyčinio nusikaltimo padarymą (kol išnyksta teistumas);
 
-4) sportininkas buvo diskvalifikuotas dėl dopingo preparatų vartojimo ar sporto organizacijų uždraustų metodų taikymo ir jo sportiniai rezultatai, numatyti šio straipsnio 1 dalyje, buvo anuliuoti;
+4) sportininkas gauna valstybinę pensiją;
 
-5) sportininkas yra kūno kultūros ir sporto organizacijos, kuri nepripažįsta ir nesilaiko dopingo kontrolės taisyklių, narys.
+5) sportininkas buvo diskvalifikuotas dėl dopingo preparatų vartojimo ar sporto organizacijų uždraustų metodų taikymo ir jo sportiniai rezultatai, numatyti šio straipsnio 1 dalyje, buvo anuliuoti.
 
 3. Vyriausybės nustatyta tvarka rentas išmoka Kūno kultūros ir sporto departamentas iš valstybės biudžeto lėšų.
-TAR pastaba. 41 straipsnis įsigalioja 2009-01-01.
+
+4. Sportininkas privalo pranešti jam rentą mokančiai institucijai apie šio straipsnio 2 dalyje nurodytų aplinkybių atsiradimą per 5 darbo dienas nuo jų atsiradimo. Jeigu apie nurodytas aplinkybes laiku nepranešama ir dėl to renta permokama, permokėtos rentos suma išieškoma iš rentos gavėjo įstatymų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XI-493](../../pakeitimai/2009/XI-493.md), 2009-11-19, Žin., 2009, Nr. 144-6346 (2009-12-05), i. k. 1091010ISTA00XI-493
 
 VI SKYRIUS
 SPORTO VARŽYBOS IR RENGINIAI
@@ -644,7 +659,9 @@ SPORTO VARŽYBOS IR RENGINIAI
 
 44 straipsnis. Sporto varžybų organizavimas ir vykdymas
 
-1. Už visų lygių sporto varžybų organizavimą ir vykdymą atsako Kūno kultūros ir sporto departamento pripažinta nacionalinė atitinkamos sporto šakos federacija.
+1. Sporto (šakos) varžybų sistemos Lietuvoje įgyvendinimą ir organizavimą koordinuoja Kūno kultūros ir sporto departamento pripažinta nacionalinė atitinkamo (atitinkamos) sporto (šakos) federacija.
+Straipsnio dalies pakeitimai:
+[Nr. XI-493](../../pakeitimai/2009/XI-493.md), 2009-11-19, Žin., 2009, Nr. 144-6346 (2009-12-05), i. k. 1091010ISTA00XI-493
 
 2. Nacionalinė federacija gali pavesti regioninio ir vietinio lygio sporto varžybų organizavimą ir vykdymą kitoms sporto organizacijos.
 
@@ -731,3 +748,8 @@ Lietuvos Respublikos kūno kultūros ir sporto įstatymo 41 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1501](../../pakeitimai/2008/X-1501.md), 2008-04-17, Žin., 2008, Nr. 47-1752 (2008-04-24), i. k. 1081010ISTA00X-1501
 Lietuvos Respublikos kūno kultūros ir sporto įstatymo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-493](../../pakeitimai/2009/XI-493.md), 2009-11-19, Žin., 2009, Nr. 144-6346 (2009-12-05), i. k. 1091010ISTA00XI-493
+Lietuvos Respublikos kūno kultūros ir sporto įstatymo 7, 12, 15, 41 ir 44 straipsnių pakeitimo įstatymas
