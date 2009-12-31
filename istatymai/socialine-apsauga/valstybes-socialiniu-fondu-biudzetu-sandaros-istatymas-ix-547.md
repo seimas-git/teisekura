@@ -232,9 +232,8 @@ motinystės socialiniam draudimui – Fondo biudžeto išlaidos socialinio draud
 pašalpoms, numatytoms Ligos ir motinystės socialinio draudimo įstatyme, ir
 savanoriškojo socialinio draudimo ligos ir motinystės pašalpoms;
 4) nedarbo
-socialiniam draudimui – gautos nedarbo socialinio draudimo įmokos, pervedamos
-Užimtumo fondui (nuo 2010 m. sausio 1 d. – Lietuvos darbo biržai prie
-Socialinės apsaugos ir darbo ministerijos);
+socialiniam draudimui – Fondo biudžeto išlaidos nedarbo socialinio draudimo
+išmokoms ir išlaidoms, numatytoms Nedarbo socialinio draudimo įstatyme;
 5) nelaimingų
 atsitikimų darbe ir profesinių ligų socialiniam draudimui (toliau – nelaimingų
 atsitikimų darbe socialinis draudimas) – Fondo biudžeto išlaidos visų rūšių
@@ -248,25 +247,28 @@ draudimui – gautos sveikatos draudimo įmokos, baudos ir delspinigiai, perveda
 2. Kitas Fondo
 išlaidas sudaro:
 1) neatgautinos
-ir abejotinai atgautinos sumos – Fondo valdybos nustatyta tvarka įvertinta
-neatgautinų ir abejotinai atgautinų sumų nuvertėjimo nuostolių padidėjimo suma;
+ir abejotinai atgautinos sumos – Fondo valdybos nustatyta tvarka įvertinta neatgautinų
+ir abejotinai atgautinų sumų nuvertėjimo nuostolių padidėjimo suma;
 2) Fondo veiklos
 sąnaudos – Fondo administravimo įstaigų valstybės tarnautojų ir darbuotojų
 darbo užmokesčio ir už juos mokamų įmokų sumos, prekių ir paslaugų įsigijimo,
 ilgalaikio materialiojo turto ir nematerialiojo turto nusidėvėjimo
 (amortizacijos) sąnaudos, ilgalaikio turto likutinės vertės dalis, viršijanti
-pajamas, gautinas pardavus šį turtą, kitos Fondo sąnaudos (palūkanos, delspinigiai,
-nuostolis dėl į Fondo biudžeto apskaitą įtraukto turto vertės sumažėjimo ir
-kt.), patiriamos administruojant visų rūšių socialinį draudimą, socialinio
-draudimo išmokas, mokamas pagal tarptautines sutartis ar Europos Sąjungos
-reglamentus dėl socialinės apsaugos, Fondo valdybos administruojamus registrus,
-pensijų socialinio draudimo įmokų dalies pervedimą pensijų kaupimo bendrovėms,
-išmokų, finansuojamų iš Lietuvos Respublikos valstybės biudžeto ar kitų
-šaltinių, apskaičiavimą ir mokėjimą.
+pajamas, gautinas pardavus šį turtą, kitos Fondo sąnaudos (palūkanos,
+delspinigiai, nuostolis dėl į Fondo biudžeto apskaitą įtraukto turto vertės
+sumažėjimo ir kt.), patiriamos administruojant visų rūšių socialinį draudimą,
+socialinio draudimo išmokas, mokamas pagal tarptautines sutartis ar Europos
+Sąjungos reglamentus dėl socialinės apsaugos, Fondo valdybos administruojamus
+registrus, pensijų socialinio draudimo įmokų dalies pervedimą pensijų kaupimo
+bendrovėms, išmokų, finansuojamų iš Lietuvos Respublikos valstybės biudžeto ar
+kitų šaltinių, apskaičiavimą ir mokėjimą.
 3. Fondo
 išlaidos išmokoms, kurioms taikomos tarptautinės sutartys ar Europos Sąjungos
 reglamentai dėl socialinės apsaugos, priskiriamos Fondo išlaidoms atskiroms
 socialinio draudimo rūšims pagal šių išmokų pobūdį.
+Straipsnio
+pakeitimas;
+[Nr. XI-308](../../pakeitimai/2009/XI-308.md), 2009-06-18, Žin., 2009, Nr. 77-3172 (2009-06-30)
 
 6
 straipsnis. Fondo biudžeto išlaidų planavimas kitiems biudžetiniams metams
@@ -307,9 +309,8 @@ asignavimų valdytojų.
 7
 straipsnis. Fondo biudžeto piniginės įplaukos ir išlaidos
 1. Fondo
-biudžeto piniginių įplaukų ir išlaidų straipsnyje parodomos šio biudžeto
-faktiškai gautos pinigų įplaukos ir faktinės išlaidos atitinkamais
-biudžetiniais metais.
+biudžeto piniginių įplaukų ir išlaidų straipsnyje parodomos šio biudžeto faktiškai
+gautos pinigų įplaukos ir faktinės išlaidos atitinkamais biudžetiniais metais.
 2. Fondo
 biudžeto piniginės įplaukos ir išlaidos planuojamos ir registruojamos apskaitoje
 pagal veiklos pobūdį, išskiriant įprastinę, investicinę bei finansinę veiklą ir
@@ -645,11 +646,18 @@ Lietuvos Respublikos Seimas,
 VALSTYBINIO SOCIALINIO DRAUDIMO
 FONDO BIUDŽETO SANDAROS ĮSTATYMO PAKEITIMO ĮSTATYMO PAKEITIMO ĮSTATYMAS
 Nauja įstatymo redakcija
+Naujos
+įstatymo redakcijos pakeitimas:
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-308](../../pakeitimai/2009/XI-308.md), 2009-06-18, Žin., 2009, Nr. 77-3172 (2009-06-30)
+VALSTYBINIO
+SOCIALINIO DRAUDIMO FONDO BIUDŽETO SANDAROS ĮSTATYMO PAKEITIMO ĮSTATYMO 1
+STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
-***
-Pabaiga ***
+*** Pabaiga ***
 
-Redagavo
-Aušrinė Trapinskienė (2008-12-02)
+Redagavo Aušrinė Trapinskienė
+(2009-07-10)
 
 autrap@lrs.lt
