@@ -1122,14 +1122,17 @@ papildytas straipsniu:
 
 54
 straipsnis. Pretendentų į teisėjus egzamino komisija
-1. Pretendentų į
-teisėjus egzamino komisiją trejiems metams iš septynių asmenų sudaro Teisėjų
-taryba. Ne mažiau kaip keturi šios komisijos nariai turi būti teisėjai. Du
-asmenis Komisijos nariais iš teisėjų ir vieną asmenį iš teisės krypties
-mokslininkų pasiūlo Teisėjų tarybos pirmininkas, po vieną asmenį iš teisėjų ir
-po vieną asmenį iš teisės krypties mokslininkų – daugiausiai teisėjų vienijanti
-teisėjų visuomeninė organizacija ir teisingumo ministras. Teisėjų taryba iš
-Pretendentų į teisėjus egzamino komisijos narių skiria Komisijos pirmininką.
+1. Pretendentų į teisėjus egzamino komisiją trejiems
+metams iš septynių asmenų sudaro Teisėjų taryba. Ne mažiau kaip keturi šios
+komisijos nariai turi būti teisėjai. Du asmenis Komisijos nariais iš teisėjų ir
+vieną asmenį iš teisės krypties mokslininkų pasiūlo Teisėjų tarybos
+pirmininkas, po vieną asmenį iš teisėjų ir po vieną asmenį iš teisės krypties
+mokslininkų – daugiausia teisėjų vienijanti teisėjų visuomeninė organizacija ir
+teisingumo ministras. Teisėjų taryba iš Pretendentų į teisėjus egzamino
+komisijos narių skiria Komisijos pirmininką.
+Pretendentų į teisėjus
+egzamino komisijos
+nariais negali būti skiriami Teisėjų tarybos nariai.
 2. Pretendentų į
 teisėjus egzamino komisijos posėdis yra teisėtas, jeigu jame dalyvauja ne
 mažiau kaip penki Komisijos nariai.
@@ -1137,12 +1140,23 @@ mažiau kaip penki Komisijos nariai.
 teisėjus egzamino komisijos nutarimas dėl egzamino rezultatų per dešimt dienų
 nuo nutarimo paskelbimo gali būti skundžiamas Teisėjų tarybai. Teisėjų tarybos
 sprendimas yra galutinis.
+
+4
+dalies redakcija iki 2012 m. sausio 1 d.:
 4. Pretendentų į
 teisėjus egzamino komisijos nuostatus, egzamino programą tvirtina Teisėjų
 taryba.
+4
+dalies redakcija nuo 2012 m. sausio 1 d.:
+4. Pretendentų į
+teisėjus egzamino komisijos nuostatus, egzamino programą tvirtina Teisėjų
+taryba. Pretendentų į teisėjus egzamino komisijos narių, išskyrus teisėjus,
+darbo apmokėjimo tvarką nustato Vyriausybė.
 Straipsnio
 pakeitimai:
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 55
 straipsnis. Pretendentų į laisvas apylinkės teismo teisėjų vietas sąrašas
@@ -1162,110 +1176,71 @@ pakeitimai:
 [Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21, Žin., 2003, Nr. 17-700 (2003-02-19)
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
 
-551
-straipsnis. Pretendentų į teisėjus atranka ir Atrankos komisija
+551 straipsnis. Pretendentų į
+teisėjus atranka ir Pretendentų į teisėjus atrankos komisija
 1. Pretendentai į laisvas apylinkės teismo teisėjų
-vietas priimami atrankos būdu. Pretendentų į laisvas apylinkės teismo teisėjų vietas skyrimo
-klausimams svarstyti Respublikos Prezidentas sudaro Pretendentų į teisėjus
-atrankos komisiją (toliau – Atrankos komisija) ir nustato šios komisijos darbo
-tvarką ir pretendentų į teisėjus atrankos kriterijus. Atrankos komisija trejiems metams
-sudaroma iš septynių asmenų. Trys Atrankos komisijos nariai turi būti teisėjai ir keturi –
+vietas priimami atrankos būdu. Pretendentų į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas skyrimo klausimams svarstyti
+Respublikos Prezidentas sudaro Pretendentų į teisėjus atrankos komisiją (toliau
+– Atrankos komisija) ir nustato šios komisijos darbo tvarką ir pretendentų į
+teisėjus atrankos kriterijus. Atrankos komisija trejiems metams sudaroma iš
+septynių asmenų. Trys Atrankos komisijos nariai turi būti teisėjai ir keturi –
 visuomenės atstovai. Respublikos Prezidentas iš Atrankos komisijos narių skiria
-komisijos pirmininką. Atrankos
-komisijos nariais negali būti skiriami Teisėjų tarybos nariai.
+Komisijos pirmininką. Atrankos komisijos nariais negali būti skiriami Teisėjų
+tarybos nariai. Atrankos komisijos
+narių, išskyrus teisėjus, darbo apmokėjimo tvarką nustato Vyriausybė.
+Pastaba. 1 dalis įsigalioja nuo
+2012 m. sausio 1 d.
+
 2. Atrankos
 komisijos posėdis yra teisėtas, jeigu jame dalyvauja ne mažiau kaip penki
-komisijos nariai. Sprendimai priimami visų komisijos narių balsų dauguma.
+Komisijos nariai. Sprendimai priimami visų Komisijos narių balsų dauguma.
 3. Pretendentų į
-laisvas apylinkės teismo teisėjų vietas atranką Respublikos Prezidento
-nustatyta tvarka skelbia ir organizuoja Respublikos Prezidento kanceliarija.
-4. Pretendentų į
-laisvas apylinkės teismo teisėjų vietas atranka gali būti pradedama, kai
-neplanuotai atsiranda laisva apylinkės teismo teisėjo vieta arba likus ne
-mažiau kaip 6 mėnesiams iki numatomo laisvos apylinkės teismo teisėjo vietos
-atsiradimo. Informaciją apie laisvas ir atsilaisvinsiančias apylinkės teismo
-teisėjų vietas ir numatomos atrankos vietą ir laiką Respublikos Prezidento
-kanceliarija paskelbia Nacionalinės teismų administracijos interneto
-tinklalapyje.
-5. Informaciją
-apie laisvą arba atsilaisvinsiančią apylinkės teismo teisėjo vietą ir numatomos
-atrankos vietą ir laiką Respublikos Prezidento kanceliarija taip pat pateikia
-registruotu laišku ir elektroninių ryšių priemonėmis teisėjams, siekiantiems
-būti paskirtiems į kitą teismą šio Įstatymo 64 straipsnio nustatyta tvarka, ir
-pasiūlo dalyvauti šioje atrankoje.
-6. Jeigu nė
-vienas teisėjas, siekiantis būti paskirtas į kitą teismą šio Įstatymo 64
-straipsnio nustatyta tvarka, ar buvęs teisėjas, siekiantis būti paskirtas šio
-Įstatymo 61 straipsnio nustatyta tvarka, nepateikė rašytinio prašymo dalyvauti
-atrankoje arba nesutiko su pasiūlymu dirbti teisėju konkrečiame teisme, kuriame
-šio straipsnio numatytomis sąlygomis atsirado ar atsiras laisva teisėjo vieta,
-apie laisvą arba atsilaisvinsiančią apylinkės teismo teisėjo vietą ir numatomos
-atrankos vietą ir laiką Respublikos Prezidento kanceliarija registruotu laišku
-ir elektroninių ryšių priemonėmis praneša teisėjams, siekiantiems būti
-perkeltiems į kitą teismą šio Įstatymo 63 straipsnio nustatyta tvarka, ir
-pasiūlo dalyvauti šioje atrankoje.
-7. Dalyvauti šio
-straipsnio 5 dalyje nurodytoje atrankoje arba šio straipsnio 6 dalyje
-nurodytoje atrankoje kviečiami tik tie teisėjai, kurie iki paskelbtos atrankos
-dienos Respublikos Prezidento kanceliarijai yra pateikę rašytinius prašymus
-dalyvauti atrankoje.
-8. Atrenkant
-teisėjus, įvertinamos kiekvieno pretendento profesinės žinios ir įgūdžiai,
-gebėjimas teorines žinias ir įgūdžius taikyti praktikoje, darbo teisėju arba
+laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas atranką skelbia
+ir organizuoja Respublikos Prezidento kanceliarija ir Nacionalinė teismų
+administracija. Atrankos skelbimo ir organizavimo tvarką, suderinus su Teisėjų
+taryba, tvirtina Respublikos Prezidentas.
+4. Į laisvas
+arba atsilaisvinsiančias apylinkės teismo teisėjų vietas atranka pradedama
+likus ne mažiau kaip 6 mėnesiams iki numatomos laisvos apylinkės teismo teisėjo
+vietos atsiradimo arba kai dėl nenumatytų aplinkybių atsiranda laisva apylinkės
+teismo teisėjo vieta.
+5. Pirmenybę į
+laisvą arba atsilaisvinsiančią apylinkės teismo teisėjo vietą turi teisėjai,
+siekiantys būti paskirti į kitą teismą šio Įstatymo 64 straipsnyje nustatyta
+tvarka, arba buvę teisėjai, siekiantys būti paskirti šio Įstatymo 61
+straipsnyje nustatyta tvarka. Jeigu tokių pretendentų nėra, atrankoje,
+vadovaujantis šio straipsnio 3 dalyje nurodyta skelbimo ir organizavimo tvarka,
+dalyvauja teisėjai, pageidaujantys būti perkelti į kitą teismą šio Įstatymo 63
+straipsnyje nustatyta tvarka, ir pretendentai į teisėjus.
+6. Per
+atranką Atrankos komisija išnagrinėja pretendentų į laisvas arba atsilaisvinsiančias
+apylinkės teismo teisėjų vietas dokumentus, o po to atranka vyksta žodžiu
+(pokalbis). Per pokalbį su kiekvienu atrankoje dalyvaujančiu pretendentu į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų
+vietas Atrankos komisija nustato, kurie pretendentai į laisvas arba
+atsilaisvinsiančias apylinkės teismo teisėjų vietas yra tinkamiausi būti
+apylinkės teismo teisėjais, ir savo išvadą dėl pretendentų į laisvas arba
+atsilaisvinsiančias apylinkės teismo teisėjų vietas pateikia Respublikos
+Prezidentui.
+7. Atrenkant
+pretendentus į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų
+vietas, įvertinamos kiekvieno pretendento profesinės žinios ir įgūdžiai,
+gebėjimas teorines žinias ir įgūdžius taikyti praktiškai, darbo teisėju arba
 kito teisinio darbo stažas, kiti kiekybiniai ir kokybiniai teisinės veiklos
 rodikliai, etikos reikalavimų laikymasis profesinėje ir kitoje veikloje,
 mokslinė ir pedagoginė veikla, papildomai gali būti atsižvelgiama į teismo,
 kuriame teisėjas dirba ir į kurį pretenduoja, teisėjų kolektyvų nuomonę.
-9. Jeigu nė
-vienas teisėjas, siekiantis būti perkeltas į kitą teismą šio Įstatymo 63
-straipsnio nustatyta tvarka, nepateikė rašytinio prašymo dalyvauti atrankoje
-arba nesutiko su pasiūlymu dirbti teisėju konkrečiame teisme, kuriame šio
-straipsnio numatytomis sąlygomis atsirado ar atsiras laisva teisėjo vieta, apie
-laisvą arba atsilaisvinsiančią apylinkės teismo teisėjo vietą ir numatomos
-atrankos vietą ir laiką Respublikos Prezidento kanceliarija registruotu laišku
-ir elektroninių ryšių priemonėmis praneša pretendentams į laisvas apylinkės
-teismo teisėjų vietas, kurių duomenys iki paskelbtos atrankos dienos buvo
-įtraukti į pretendentų į laisvas apylinkės teismo teisėjų vietas sąrašą, ir
-pasiūlo dalyvauti šioje atrankoje. Informaciją apie laisvas ir
-atsilaisvinsiančias apylinkės teismo teisėjų vietas ir numatomos atrankos vietą
-ir laiką Respublikos Prezidento kanceliarija paskelbia Nacionalinės teismų
-administracijos interneto tinklalapyje.
-10. Dalyvauti
-atrankoje kviečiami tik tie pretendentai į laisvas apylinkės teismo teisėjų
-vietas, kurių duomenys iki paskelbtos atrankos dienos buvo įtraukti į
-pretendentų į laisvas apylinkės teismo teisėjų vietas sąrašą ir kurie
-Respublikos Prezidento kanceliarijai pateikė rašytinius prašymus dalyvauti
-atrankoje.
-11. Respublikos
-Prezidento kanceliarija, organizuodama atranką:
-1) gauna iš
-Nacionalinės teismų administracijos pretendentų į laisvas apylinkės teismo
-teisėjų vietas dokumentus;
-2) įstatymų
-nustatyta tvarka pateikia reikiamus dokumentus kompetentingoms institucijoms,
-turinčioms pateikti išvadas dėl nepriekaištingos pretendentų į laisvas
-apylinkės teismo teisėjų vietas reputacijos;
-3) Respublikos
-Prezidento kanceliarijos interneto tinklalapyje skelbia pretendentų į laisvas
-apylinkės teismo teisėjų vietas pavardes, jų gyvenimo ir darbo aprašymus;
-4)
-gautus pretendentų į laisvas apylinkės teismo teisėjų vietas rašytinius
-prašymus dalyvauti atrankoje kartu su kitais dokumentais perduoda Atrankos
-komisijai.
-12. Atrankos
-metu Atrankos komisija išnagrinėja pretendentų į laisvas apylinkės teismo
-teisėjų vietas dokumentus, o po to atranka vyksta žodžiu (pokalbis). Pokalbio
-su kiekvienu atrankoje dalyvaujančiu pretendentu į laisvas apylinkės teismo
-teisėjų vietas metu Atrankos komisija nustato, kurie pretendentai į laisvas
-apylinkės teismo teisėjų vietas pagal moralines, dalykines ir kitas savybes ir
-gebėjimus, teisinio darbo patirtį ir profesinius įgūdžius yra tinkamiausi būti
-apylinkės teismo teisėjais, ir savo išvadą dėl pretendentų į laisvas apylinkės
-teismo teisėjų vietas pateikia Respublikos Prezidentui.
-13. Atrankos komisija savo išvadoje dėl pretendentų
-į laisvas apylinkės teismo teisėjų vietas Respublikos Prezidentui motyvuotai
-nurodo vieną ar kelis asmenis, tinkamiausius būti apylinkės teismo teisėjais.
-14. Atrankos komisijos išvados
-dėl pretendentų į laisvas teisėjų vietas Respublikos Prezidento nesaisto.
+8. Atrankos komisija savo išvadoje dėl pretendentų į
+laisvas arba
+atsilaisvinsiančias apylinkės teismo teisėjų vietas
+Respublikos Prezidentui motyvuotai nurodo vieną ar kelis asmenis, tinkamiausius
+būti apylinkės teismo teisėjais.
+9. Jeigu atrankoje į laisvas arba
+atsilaisvinsiančias apylinkės teismo teisėjų vietas dalyvavę pretendentai
+nesutinka su Atrankos komisijos išvadomis, jie turi teisę per 10 dienų po
+Atrankos komisijos posėdžio motyvuotu raštu informuoti Respublikos Prezidentą.
+10. Atrankos komisijos išvados
+dėl pretendentų į laisvas arba atsilaisvinsiančias teisėjų vietas Respublikos
+Prezidento nesaisto.
 Įstatymas
 papildytas straipsniu:
 [Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21, Žin., 2003, Nr. 17-700 (2003-02-19)
@@ -1273,6 +1248,8 @@ Straipsnio
 pakeitimai:
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 ANTRASIS SKIRSNIS
 TEISĖJŲ SKYRIMAS
@@ -1323,7 +1300,8 @@ nutraukti tik Lietuvos Respublikos Konstitucijoje numatytais teisėjo atleidimo
 ar pašalinimo iš pareigų atvejais.
 Straipsnio
 pakeitimai:
-[Nr. IX-1322](../../pakeitimai/2003/IX-1322.md), 2003-01-28, Žin., 2003, Nr. 12-440 (2003-01-31)
+[Nr. IX-1322](../../pakeitimai/2003/IX-1322.md), 2003-01-28,
+Žin., 2003, Nr. 12-440 (2003-01-31)
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-05-09, Žin., 2006, Nr. 51-1894 (2006-05-11)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
@@ -1372,9 +1350,9 @@ priesaikos tekstą pasirašo. Priesaikos tekstas laikomas teisėjo asmens byloje
 5. Po priesaikos
 Respublikos Prezidentas arba Seimo Pirmininkas teisėjui įteikia teisėjų
 valdžios simbolį – ženklą su Lietuvos valstybės herbu.
-6. Respublikos Prezidentui
-ar Seimui teisėjas prisiekia vieną kartą, jeigu teisėjo įgaliojimai nebuvo
-nutraukti.
+6. Respublikos
+Prezidentui ar Seimui teisėjas prisiekia vieną kartą, jeigu teisėjo įgaliojimai
+nebuvo nutraukti.
 Straipsnio
 pakeitimai:
 [Nr. X-414](../../pakeitimai/2005/X-414.md), 2005-11-22,
@@ -1385,9 +1363,9 @@ Konstitucinio Teismo, Aukščiausiojo
 Teismo teisėjo teisė būti paskirtam teisėju
 Buvęs Lietuvos
 Respublikos Konstitucinio Teismo, Aukščiausiojo Teismo teisėjas be egzamino ir
-atrankos gali būti paskirtas Aukščiausiojo Teismo, Apeliacinio teismo,
-Vyriausiojo administracinio teismo, apygardos teismo, apygardos administracinio
-teismo ar apylinkės teismo teisėju.
+atrankos gali būti paskirtas Aukščiausiojo Teismo, Apeliacinio teismo, Vyriausiojo
+administracinio teismo, apygardos teismo, apygardos administracinio teismo ar
+apylinkės teismo teisėju.
 
 61 straipsnis. Buvusio teisėjo skyrimo į
 teisėjo pareigas ypatumai
@@ -1398,8 +1376,8 @@ kitas pareigas arba jo sutikimu perkeltas į kitą darbą, be atrankos, laikanti
 tvarkos, gali būti paskirtas tos pačios ar bet kurio žemesnės pakopos teismo
 teisėju, jei nuo darbo teisėju pabaigos nepraėjo penkeri metai. Jei į tą pačią
 laisvą teisėjo vietą pageidauja būti paskirti keli buvę teisėjai ar teisėjai,
-skiriami pagal šio Įstatymo 64 straipsnį, sprendžiant paskyrimo klausimą taikoma
-šio Įstatymo 551 straipsnyje nustatyta atrankos tvarka.
+skiriami pagal šio Įstatymo 64 straipsnį, sprendžiant paskyrimo klausimą
+taikoma šio Įstatymo 551 straipsnyje nustatyta atrankos tvarka.
 Straipsnio pakeitimai:
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
 
@@ -1454,8 +1432,8 @@ aplinkybės.
 perkėlimo Respublikos Prezidentui motyvuotai pataria Teisėjų taryba.
 7. Teisėjas
 laikomas perkeltu į kitą tos pačios pakopos teismą arba į kitos jurisdikcijos
-tos pačios pakopos teismą nuo Respublikos Prezidento dekreto dėl teisėjo
-perkėlimo įsigaliojimo dienos.
+tos pačios pakopos teismą nuo Respublikos Prezidento dekreto dėl teisėjo perkėlimo
+įsigaliojimo dienos.
 Straipsnio
 pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
@@ -1487,26 +1465,32 @@ Straipsnio
 pakeitimai:
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
 
-65
-straipsnis. Teisėjų karjeros siekiančių asmenų registras
+65 straipsnis. Teisėjų karjeros siekiančių asmenų registras ir
+duomenų bazės
 1. Asmuo,
 siekiantis tapti aukštesnės pakopos teismo teisėju, įrašomas į teisėjų karjeros
-siekiančių asmenų registrą.
-2. Teisėjų
-karjeros siekiančių asmenų registrą, taip pat asmenų, siekiančių tapti aukštesnės
-pakopos teismo teisėjais, asmens bylas tvarko Nacionalinė teismų
-administracija.
+siekiančių asmenų registrą. Teisėjas, pageidaujantis būti perkeltas į
+kitą tos pačios pakopos teismą arba į kitos jurisdikcijos tos pačios pakopos
+teismą, įrašomas į teisėjų, pageidaujančių būti perkeltais į kitą tos pačios
+pakopos teismą arba į kitos jurisdikcijos tos pačios pakopos teismą, duomenų
+bazę. Teisėjas, siekiantis karjeros tos pačios pakopos teismuose, įrašomas į
+teisėjų, siekiančių karjeros tos pačios pakopos teismuose, duomenų bazę.
+2. Šio
+straipsnio 1 dalyje nurodytą registrą ir duomenų bazes, taip pat į juos įrašytų
+asmenų asmens bylas tvarko Nacionalinė teismų administracija.
 3. Asmenų
-įrašymo į teisėjų karjeros siekiančių asmenų registrą tvarką tvirtina Teisėjų
-taryba.
-4. Nacionalinė teismų
-administracija duomenis apie į teisėjų karjeros siekiančių asmenų registrą
-įrašytus asmenis perduoda Atrankos komisijai, Respublikos Prezidentui ir
-Teisėjų tarybai.
+įrašymo į šio straipsnio 1 dalyje nurodytą registrą ir duomenų bazes tvarką
+tvirtina Teisėjų taryba.
+4. Nacionalinė
+teismų administracija duomenis apie į šio straipsnio 1 dalyje nurodytą registrą
+ir duomenų bazes įrašytus asmenis perduoda Respublikos Prezidentui, Teisėjų
+tarybai ir Atrankos komisijai.
 Straipsnio
 pakeitimai:
 [Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21, Žin., 2003, Nr. 17-700 (2003-02-19)
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 66 straipsnis. Reikalavimai asmeniui, siekiančiam
 tapti apygardos administracinio teismo ar apygardos teismo teisėju
@@ -1549,9 +1533,9 @@ teisėju gali būti skiriamas:
 1) apygardos
 administracinio teismo, apygardos teismo teisėjas, turintis ne mažesnį kaip
 aštuonerių metų šių teismų teisėjo darbo stažą;
-2) Vyriausiojo administracinio
-teismo, Apeliacinio teismo teisėjas, turintis ne mažesnį kaip penkerių metų šių
-teismų teisėjo darbo stažą;
+2) Vyriausiojo
+administracinio teismo, Apeliacinio teismo teisėjas, turintis ne mažesnį kaip
+penkerių metų šių teismų teisėjo darbo stažą;
 3) teisės krypties
 socialinių mokslų daktaras ar habilituotas daktaras, turintis ne mažesnį kaip
 dešimties metų teisinio pedagoginio darbo stažą, pateikęs sveikatos pažymėjimą;
@@ -1630,7 +1614,8 @@ Straipsnio
 pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-05-09, Žin., 2006, Nr. 51-1894 (2006-05-11)
-[Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
+[Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23,
+Žin., 2006, Nr. 60-2121 (2006-05-27)
 
 72
 straipsnis. Apeliacinio teismo teisėjo skyrimas
@@ -1708,12 +1693,14 @@ Vyriausiojo
 administracinio teismo pirmininko, pirmininko pavaduotojo,
 skyriaus
 pirmininko skyrimo tvarka
-1. Kandidatūras į laisvas apylinkės
-teismo, apygardos administracinio teismo, apygardos teismo, Vyriausiojo
-administracinio teismo pirmininko, pirmininko pavaduotojo, skyriaus pirmininko
-vietas parenka ir teikia jas Respublikos Prezidentui šio Įstatymo 55(1)
-straipsnio 1 dalyje nurodyta Atrankos komisija. Kandidatūras į nurodytas
-pareigas Atrankos komisija atrenka pagal Teisėjų tarybos patvirtintus Teisėjų
+1. Kandidatūras
+į laisvas
+arba
+atsilaisvinsiančias
+apylinkės teismo, apygardos administracinio teismo, apygardos teismo,
+Vyriausiojo administracinio teismo pirmininko, pirmininko pavaduotojo, skyriaus
+pirmininko vietas parenka šio Įstatymo 551 straipsnio 1
+dalyje nurodyta Atrankos komisija pagal Teisėjų tarybos patvirtintus Teisėjų
 karjeros siekiančių asmenų atrankos nuostatus ir Teisėjų karjeros siekiančių
 asmenų vertinimo kriterijus.
 2. Kandidatūros
@@ -1728,6 +1715,8 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-05-09, Žin., 2006, Nr. 51-1894 (2006-05-11)
 [Nr. X-1099](../../pakeitimai/2007/X-1099.md), 2007-04-19, Žin., 2007, Nr. 46-1724 (2007-04-26)
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 77
 straipsnis. Apeliacinio teismo pirmininko, skyriaus pirmininko skyrimas
@@ -1751,11 +1740,12 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 78
 straipsnis. Apeliacinio teismo pirmininko, skyriaus pirmininko skyrimo tvarka
 1. Kandidatūras
-į laisvas Apeliacinio teismo pirmininko, skyriaus pirmininko vietas atrenka šio
-Įstatymo 55(1) straipsnio 1 dalyje nurodyta Atrankos komisija.
-Kandidatūras į nurodytas vietas Atrankos komisija atrenka pagal Teisėjų tarybos
-patvirtintus Teisėjų karjeros siekiančių asmenų atrankos nuostatus ir Teisėjų
-karjeros siekiančių asmenų vertinimo kriterijus.
+į laisvas arba
+atsilaisvinsiančias Apeliacinio teismo pirmininko, skyriaus pirmininko
+vietas atrenka šio Įstatymo 551 straipsnio 1 dalyje nurodyta
+Atrankos komisija pagal Teisėjų tarybos patvirtintus Teisėjų karjeros
+siekiančių asmenų atrankos nuostatus ir Teisėjų karjeros siekiančių asmenų
+vertinimo kriterijus.
 2. Kandidatūros
 į Apeliacinio teismo pirmininko, skyriaus pirmininko pareigas svarstomos
 Teisėjų taryboje šio Įstatymo 56 straipsnio 3, 4, 5 ir 6 dalyse nustatyta
@@ -1766,6 +1756,8 @@ pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-05-09, Žin., 2006, Nr. 51-1894 (2006-05-11)
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 79 straipsnis. Aukščiausiojo Teismo pirmininko, skyriaus
 pirmininko skyrimas
@@ -1785,7 +1777,8 @@ pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-05-09, Žin., 2006, Nr. 51-1894 (2006-05-11)
 [Nr. X-1099](../../pakeitimai/2007/X-1099.md), 2007-04-19, Žin., 2007, Nr. 46-1724 (2007-04-26)
-[Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
+[Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23,
+Žin., 2006, Nr. 60-2121 (2006-05-27)
 
 80 straipsnis. Teismo pirmininko, pirmininko
 pavaduotojo, skyriaus pirmininko
@@ -1797,8 +1790,8 @@ teisingumą, turi tokias pačias teises ir pareigas kaip ir kiti teisėjai.
 pirmininko, pirmininko pavaduotojo ir skyriaus pirmininko papildomas procesines
 teises ir pareigas nustato įstatymai.
 3. Teismo
-pirmininko, pirmininko pavaduotojo ir skyriaus pirmininko administracinius įgaliojimus
-nustato įstatymai ir kiti teisės aktai.
+pirmininko, pirmininko pavaduotojo ir skyriaus pirmininko administracinius
+įgaliojimus nustato įstatymai ir kiti teisės aktai.
 4. Teisėjas tos
 pačios pakopos teisme į tas pačias – teismo pirmininko, pirmininko pavaduotojo
 ar skyriaus pirmininko – pareigas gali būti skiriamas ne daugiau kaip dviem
@@ -1848,7 +1841,8 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. X-1099](../../pakeitimai/2007/X-1099.md), 2007-04-19, Žin., 2007, Nr. 46-1724 (2007-04-26)
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
-[Nr. XI-240](../../pakeitimai/2009/XI-240.md), 2009-04-28, Žin., 2009, Nr. 54-2138 (2009-05-12)
+[Nr. XI-240](../../pakeitimai/2009/XI-240.md), 2009-04-28,
+Žin., 2009, Nr. 54-2138 (2009-05-12)
 
 82 straipsnis. Aukščiausiojo Teismo, Apeliacinio
 teismo pirmininko, skyriaus
@@ -1898,9 +1892,9 @@ etikos kodekso reikalavimų pažeidimą;
 įstatymuose numatytų teisėjų darbinės ar politinės veiklos apribojimų
 nesilaikymą.
 3. Teisėjo vardą
-žeminantis poelgis – tai su teisėjo garbe nesuderinamas ir Teisėjų etikos kodekso
-reikalavimų neatitinkantis poelgis, kuriuo pažeminamas teisėjo vardas bei
-kenkiama teismo autoritetui. Teisėjo vardą žeminančiu poelgiu taip pat
+žeminantis poelgis – tai su teisėjo garbe nesuderinamas ir Teisėjų etikos
+kodekso reikalavimų neatitinkantis poelgis, kuriuo pažeminamas teisėjo vardas
+bei kenkiama teismo autoritetui. Teisėjo vardą žeminančiu poelgiu taip pat
 pripažįstamas bet koks pareiginis nusižengimas – aiškiai aplaidus konkrečios
 teisėjo pareigos atlikimas arba jos neatlikimas be pateisinamos priežasties.
 Straipsnio pakeitimai:
@@ -1962,9 +1956,19 @@ buvo taikytos drausminės nuobaudos.
 3. Teisėjų
 etikos ir drausmės komisijos sprendimas laikomas priimtu, kai už jį balsuoja ne
 mažiau kaip keturi komisijos nariai.
+
+4
+dalies redakcija iki 2012 m. sausio 1 d.:
 4. Teisėjų
 etikos ir drausmės komisijos veiklą reglamentuoja Teisėjų tarybos tvirtinami
 Teisėjų etikos ir drausmės komisijos nuostatai.
+4
+dalies redakcija nuo 2012 m. sausio 1 d.:
+4. Teisėjų
+etikos ir drausmės komisijos veiklą reglamentuoja Teisėjų tarybos tvirtinami
+Teisėjų etikos ir drausmės komisijos nuostatai. Teisėjų etikos ir drausmės
+komisijos narių, išskyrus teisėjus, darbo apmokėjimo tvarką nustato Vyriausybė.
+
 5. Teisėjų
 etikos ir drausmės komisijos nario įgaliojimai pasibaigia, kai:
 1) pasibaigia
@@ -1988,6 +1992,8 @@ Straipsnio
 pakeitimai:
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 86
 straipsnis. Teisėjų garbės teismo sprendimai
@@ -2164,10 +2170,16 @@ teisėjų veiklos vertinimas.
 teisėjo veikla vertinama praėjus trejiems metams nuo jo paskyrimo į teisėjo
 pareigas. Po to teisėjo veikla vertinama periodiškai kas penkeri metai.
 3. Neeilinis
-teisėjo veiklos vertinimas atliekamas sprendžiant teisėjo paaukštinimo ar
-teismo pirmininko, pirmininko pavaduotojo, skyriaus pirmininko skyrimo naujam
-įgaliojimų laikui klausimus, paties teisėjo prašymu arba kai  ne vieną kartą
-kartojasi teisėjo veiklos trūkumai.
+teisėjo veiklos vertinimas atliekamas paties teisėjo prašymu arba kai ne vieną
+kartą kartojasi teisėjo veiklos trūkumai. Neeilinis teisėjo veiklos vertinimas
+taip pat atliekamas sprendžiant teisėjo paaukštinimo ar teismo pirmininko,
+pirmininko pavaduotojo, skyriaus pirmininko skyrimo naujam įgaliojimų laikui
+klausimus, išskyrus atvejus, kai po paskutinio periodinio ar neeilinio teisėjo
+veiklos vertinimo praėjo mažiau nei treji metai.
+Straipsnio
+pakeitimai:
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 913
 straipsnis. Teisėjų veiklos vertinimo tvarka
@@ -2196,6 +2208,9 @@ veiklos vertinimo metodika, trukmė ir procedūra;
 veiklos vertinimo kriterijai;
 7) teisėjų
 veiklos vertinimui reikalingų duomenų gavimo būdai.
+
+4
+dalies redakcija iki 2012 m. sausio 1 d.:
 4. Teisėjų
 veiklos vertinimą atlieka Nuolatinė teisėjų veiklos vertinimo komisija prie Teisėjų tarybos (toliau – Vertinimo
 komisija). Vertinimo komisija sudaroma Teisėjų tarybos įgaliojimų laikui iš
@@ -2204,13 +2219,26 @@ iš teisėjų renka Teisėjų taryba, tris skiria Respublikos Prezidentas. Verti
 komisijos pirmininką iš paskirtų Vertinimo komisijos narių renka Teisėjų
 taryba. Vertinimo komisijos veiklą aptarnauja Nacionalinė teismų
 administracija.
+4
+dalies redakcija nuo 2012 m. sausio 1 d.:
+4. Teisėjų
+veiklos vertinimą atlieka Nuolatinė teisėjų veiklos vertinimo komisija prie Teisėjų tarybos (toliau – Vertinimo
+komisija). Vertinimo komisija sudaroma Teisėjų tarybos įgaliojimų laikui iš
+septynių narių: trys iš jų turi būti ne teisėjai. Keturis šios komisijos narius
+iš teisėjų renka Teisėjų taryba, tris skiria Respublikos Prezidentas. Vertinimo
+komisijos pirmininką iš paskirtų Vertinimo komisijos narių renka Teisėjų
+taryba. Vertinimo komisijos veiklą aptarnauja Nacionalinė teismų administracija.
+Vertinimo komisijos nariais
+negali būti skiriami Teisėjų tarybos nariai. Vertinimo komisijos narių,
+išskyrus teisėjus, darbo apmokėjimo tvarką nustato Vyriausybė.
+
 5. Teismo
-pirmininkas, pirmininko pavaduotojas ar skyriaus pirmininkas, inicijavęs
-neeilinį teisėjo veiklos vertinimą (toliau šiame straipsnyje – neeilinio
-vertinimo iniciatorius), jeigu jis yra Vertinimo komisijos narys, turi
-nusišalinti nuo šio teisėjo veiklos vertinimo. Neeilinio vertinimo iniciatorius
-ir vertinant šio teisėjo veiklą dalyvavęs Vertinimo komisijos narys negali
-priimti sprendimų dėl šio teisėjo karjeros.
+pirmininkas, pirmininko pavaduotojas ar skyriaus pirmininkas, inicijavęs neeilinį
+teisėjo veiklos vertinimą (toliau šiame straipsnyje – neeilinio vertinimo
+iniciatorius), jeigu jis yra Vertinimo komisijos narys, turi nusišalinti nuo
+šio teisėjo veiklos vertinimo. Neeilinio vertinimo iniciatorius ir vertinant
+šio teisėjo veiklą dalyvavęs Vertinimo komisijos narys negali priimti sprendimų
+dėl šio teisėjo karjeros.
 6. Vertinant
 teisėjų veiklą, turi būti atsižvelgiama į kiekybinius ir kokybinius teisėjo
 profesinės veiklos rodiklius, į dalykines ir asmenines teisėjo savybes, į
@@ -2228,10 +2256,14 @@ arba pats teismo pirmininko pavaduotojas;
 pirmininko – Teisėjų taryba, teismo, kuriame dirba vertintinas teisėjas,
 pirmininkas, jo pavaduotojas, aukštesnės pakopos teismo pirmininkas, jo
 pavaduotojas ar skyriaus pirmininkas arba pats skyriaus pirmininkas;
- 4) kitų teisėjų
+4) kitų teisėjų
 – Teisėjų taryba, teismo, kuriame dirba vertintinas teisėjas, pirmininkas, jo
 pavaduotojas ar skyriaus pirmininkas, aukštesnės pakopos teismo pirmininkas, jo
 pavaduotojas ar skyriaus pirmininkas arba pats teisėjas.
+Straipsnio
+pakeitimai:
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 914
 straipsnis. Teisėjų veiklos vertinimo rezultatų apskundimas
@@ -2345,8 +2377,7 @@ Straipsnio
 pakeitimai:
 [Nr. IX-1014](../../pakeitimai/2002/IX-1014.md), 2002-07-02, Žin., 2002, Nr. 73-3090 (2002-07-19)
 [Nr. IX-1450](../../pakeitimai/2003/IX-1450.md), 2003-04-03, Žin., 2003, Nr. 38-1695 (2003-04-24)
-[Nr. X-1772](../../pakeitimai/2008/X-1772.md), 2008-11-06,
-Žin., 2008, Nr. 131-5023 (2008-11-15)
+[Nr. X-1772](../../pakeitimai/2008/X-1772.md), 2008-11-06, Žin., 2008, Nr. 131-5023 (2008-11-15)
 
 98 straipsnis. Teisėjų
 atostogos
@@ -2373,14 +2404,19 @@ kvalifikacijai tobulinti teisėjas gali vieną kartą per penkerius metus.
 šio Įstatymo 63 ir 64 straipsniuose nustatyto perkėlimo į kitas pareigas kitoje
 gyvenamojoje vietovėje skiriama iki 5 darbo dienų persikėlimo atostogų. Už šį
 laikotarpį teisėjui mokamas jo vidutinis atlyginimas.
-6. Teismų
-pirmininkams atostogas suteikia Respublikos Prezidentas.
+6. Aukščiausiojo
+Teismo pirmininkui ir Vyriausiojo administracinio teismo pirmininkui
+atostogas suteikia Respublikos Prezidentas.
 7. Teismo
+pirmininkui, teismo
 pirmininko pavaduotojui, skyriaus pirmininkui ir kitiems teisėjams atostogas
-suteikia atitinkamo teismo pirmininkas.
+suteikia atitinkamo teismo pirmininkas. Apie teismo pirmininkui suteiktas
+atostogas informuojamas Respublikos Prezidentas.
 Straipsnio
 pakeitimai:
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559
+(2009-12-12)
 
 99
 straipsnis. Teisėjų valstybinis socialinis draudimas
@@ -2391,8 +2427,8 @@ draudimo įstatymo nustatyta tvarka.
 100
 straipsnis. Teisėjų pensinis aprūpinimas
 Teisėjų pensinį
-aprūpinimą nustato Valstybinių socialinio draudimo pensijų įstatymas, Valstybinių
-pensijų įstatymas bei Teisėjų valstybinių pensijų įstatymas.
+aprūpinimą nustato Valstybinių socialinio draudimo pensijų įstatymas,
+Valstybinių pensijų įstatymas bei Teisėjų valstybinių pensijų įstatymas.
 Straipsnio
 pakeitimai:
 [Nr. IX-1014](../../pakeitimai/2002/IX-1014.md), 2002-07-02, Žin., 2002, Nr. 73-3090 (2002-07-19)
@@ -2456,10 +2492,10 @@ pakeitimai:
 
 103 straipsnis. Vidinis teismo
 administravimas
-1. Teismo
-pirmininkas, pirmininko pavaduotojas ir skyriaus pirmininkas yra teismo
-pareigūnai, kurie šio ir kitų įstatymų bei teisės aktų nustatyta tvarka
-vadovauja teismo organizaciniam darbui.
+1. Teismo pirmininkas,
+pirmininko pavaduotojas ir skyriaus pirmininkas yra teismo pareigūnai, kurie
+šio ir kitų įstatymų bei teisės aktų nustatyta tvarka vadovauja teismo
+organizaciniam darbui.
 2. Teismo pirmininkas
 skiria teisėjus į teismo skyrius, nustato teisėjų specializaciją atskirų
 kategorijų byloms nagrinėti, paveda atlikti hipotekos teisėjo funkcijas,
@@ -2516,11 +2552,11 @@ pirmininko, šias pareigas eina atitinkamo teismo pirmininko pavaduotojas. Kai
 apygardos administraciniame teisme, kuriame yra du ar daugiau teismo pirmininko
 pavaduotojų, nėra apygardos administracinio teismo pirmininko, šias pareigas
 eina teismo pirmininko paskirtas jo pavaduotojas arba didesnį teisėjo darbo
-stažą tame teisme turintis teismo pirmininko pavaduotojas, jeigu teismo
-pirmininkas jį pavaduojančio asmens nepaskyrė. Jeigu apygardos
-administraciniame teisme, kuriame nėra teismo pirmininko pavaduotojo
-pareigybės, nėra teismo pirmininko, jo pareigas Vyriausiojo administracinio
-teismo pirmininkas paveda laikinai eiti vienam iš to teismo teisėjų.
+stažą tame teisme turintis teismo pirmininko pavaduotojas, jeigu teismo pirmininkas
+jį pavaduojančio asmens nepaskyrė. Jeigu apygardos administraciniame teisme,
+kuriame nėra teismo pirmininko pavaduotojo pareigybės, nėra teismo pirmininko,
+jo pareigas Vyriausiojo administracinio teismo pirmininkas paveda laikinai eiti
+vienam iš to teismo teisėjų.
 4. Kai nėra
 apylinkės teismo pirmininko, šias pareigas eina šio teismo pirmininko
 pavaduotojas. Kai apylinkės teisme, kuriame yra du ar daugiau teismo pirmininko
@@ -2539,16 +2575,8 @@ Skirsnio
 pavadinimas keistas:
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
 
-106
-straipsnio redakcija iki 2010 m. sausio 1 d.:
-106
-straipsnis. Teismo personalas
-Teismo personalą
-sudaro teismo tarnautojai (valstybės tarnautojai), užtikrinantys tinkamą teismo
-funkcionavimą ir padedantys teisėjams eiti pavestas pareigas.
-106
-straipsnio redakcija nuo 2010 m. sausio 1 d.:
-106 straipsnis. Teismo administravimas
+106 straipsnis.
+Teismo administravimas
 1. Teismo, kaip valstybės valdžios institucijos ir
 biudžetinės įstaigos, vadovas yra teismo pirmininkas.
 2. Teismo kancleris yra karjeros valstybės
@@ -2584,7 +2612,8 @@ kanclerio pareigybės aprašymą tvirtina teismo pirmininkas, vadovaudamasis
 Teisėjų tarybos patvirtintu pavyzdiniu teismo kanclerio pareigybės aprašymu.
 Straipsnio
 pakeitimai:
-[Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
+[Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03,
+Žin., 2008, Nr. 81-3186 (2008-07-17)
 
 107 straipsnis.
 Teismo administracijos struktūra
@@ -2604,12 +2633,11 @@ nustato Viešojo administravimo įstatymas ir Vyriausybės nutarimai.
 3. Teismo administracijos struktūrą tvirtina teismo kancleris,
 vadovaudamasis Teisėjų tarybos patvirtintais pavyzdinės teismų struktūros
 aprašymais.
-Pastaba.
-107 straipsnio 1 ir 2 dalys įsigalioja 2010 m. sausio 1 d.
 Straipsnio
 pakeitimai:
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
-[Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
+[Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03,
+Žin., 2008, Nr. 81-3186 (2008-07-17)
 
 108
 straipsnis. Teismo valstybės tarnautojai ir darbuotojai
@@ -2720,8 +2748,8 @@ Teisėjų etikos taisykles;
 3) renka ir
 atšaukia Teisėjų tarybos narius, kurie pagal pareigas nėra Teisėjų tarybos
 nariai;
-4) išklauso
-Teisėjų tarybos veiklos ataskaitą;
+4) išklauso Teisėjų
+tarybos veiklos ataskaitą;
 5) išklauso
 Teisėjų garbės teismo veiklos ataskaitą;
 6) svarsto ir
@@ -2828,8 +2856,8 @@ Teisėjų taryba:
 1) slaptu
 balsavimu renka Teisėjų tarybos pirmininką, pirmininko pavaduotoją ir
 sekretorių;
-2) tvirtina
-Teisėjų tarybos darbo reglamentą;
+2) tvirtina Teisėjų
+tarybos darbo reglamentą;
 3) motyvuotai
 pataria Respublikos Prezidentui dėl teisėjų skyrimo, paaukštinimo, perkėlimo ir
 atleidimo iš pareigų;
@@ -2971,10 +2999,10 @@ nagrinėjanti teismų savivaldos institucija.
 garbės teismas sudaromas ketveriems metams iš devynių narių. Po du narius iš
 Aukščiausiojo Teismo, Apeliacinio teismo ir Vyriausiojo administracinio teismo,
 tris narius iš visų apygardos administracinių teismų, apygardos teismų ir
-apylinkės teismų teisėjų į Teisėjų garbės teismą renka Teisėjų taryba. Paprastai
-į vieną Teisėjų garbės teismo nario vietą siūlomos ne mažiau kaip dviejų
-teisėjų kandidatūros. Teisėjų garbės teismo nariu negali būti renkamas Teisėjų
-tarybos narys,
+apylinkės teismų teisėjų į Teisėjų garbės teismą renka Teisėjų taryba.
+Paprastai į vieną Teisėjų garbės teismo nario vietą siūlomos ne mažiau kaip
+dviejų teisėjų kandidatūros. Teisėjų garbės teismo nariu negali būti renkamas
+Teisėjų tarybos narys,
 drausmės bylos iškėlimo iniciatyvos teisę turintis subjektas, Teisėjų etikos ir
 drausmės komisijos narys, taip pat teisėjas, kuriam buvo taikytos drausminės
 nuobaudos. Teisėjų garbės teismo nariai išsirenka šio teismo pirmininką ir
@@ -2991,13 +3019,13 @@ asmens privataus gyvenimo apsaugą. Teisėjų garbės teismo sprendimų, priimt�
 neviešai išnagrinėjus bylą, rezoliucinės dalys visais atvejais paskelbiamos
 viešai.
 5. Informacija apie Teisėjų garbės teismo
-posėdžiuose numatomus svarstyti klausimus skelbiama Nacionalinės teismų
-administracijos interneto tinklalapyje ne vėliau kaip prieš 3 darbo dienas iki
-posėdžio. Informacija apie Teisėjų garbės teismo priimtus sprendimus skelbiama
+posėdžiuose numatomus svarstyti klausimus skelbiama Nacionalinės teismų administracijos
+interneto tinklalapyje ne vėliau kaip prieš 3 darbo dienas iki posėdžio.
+Informacija apie Teisėjų garbės teismo priimtus sprendimus skelbiama
 Nacionalinės teismų administracijos interneto tinklalapyje per 10 dienų po
 posėdžio.
-6. Teisėjų
-garbės teismo nario įgaliojimai pasibaigia, kai:
+6. Teisėjų garbės
+teismo nario įgaliojimai pasibaigia, kai:
 1) pasibaigia
 jo, kaip teisėjo, įgaliojimai;
 2) pasibaigia
@@ -3006,8 +3034,8 @@ terminas, kuriam šis teisėjas buvo paskirtas Teisėjų garbės teismo nariu;
 atsistatydina iš Teisėjų garbės teismo nario pareigų;
 4) įsiteisėja
 Teisėjų garbės teismo sprendimas paskirti jam drausminę nuobaudą;
-5) jis atšaukiamas
-iš Teisėjų garbės teismo nario pareigų.
+5) jis
+atšaukiamas iš Teisėjų garbės teismo nario pareigų.
 7. Teisėjų
 garbės teismo narys atšaukiamas iš Teisėjų garbės teismo nario pareigų, jeigu
 Teisėjų taryba priima motyvuotą sprendimą, kad teisėjas netinkamai atlieka jam
@@ -3101,8 +3129,8 @@ pakeitimai:
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
 
-128 straipsnis.
-Teismų materialinis techninis aprūpinimas
+128 straipsnis. Teismų
+materialinis techninis aprūpinimas
 1. Teismo
 materialinį techninį aprūpinimą pagal patvirtintą išlaidų sąmatą organizuoja ir
 užtikrina teismo kancleris. Teismų centralizuotą aprūpinimą  reikiamu
@@ -3140,8 +3168,8 @@ pakeitimai:
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
 
-129 straipsnis. Teismų ūkinės finansinės
-veiklos tikrinimas
+129 straipsnis. Teismų ūkinės
+finansinės veiklos tikrinimas
 1. Finansinį ir
 veiklos auditą teismuose įstatymų nustatyta tvarka pagal savo įgaliojimus
 atlieka Valstybės kontrolė.
@@ -3411,8 +3439,8 @@ Lietuvos Respublikos Seimas,
 TEISMŲ ĮSTATYMO PAKEITIMO
 ĮSTATYMO ĮSIGALIOJIMO IR ĮGYVENDINIMO ĮSTATYMAS
 Teismų įstatymo pakeitimo įstatymas įsigalioja nuo 2002 m. gegužės 1 d., išskyrus šiame Įstatyme numatytas išimtis.
-Teismų įstatymo 94 ir 100
-straipsniai įsigalioja nuo 2003 m. sausio 1 d.
+Teismų įstatymo 94 ir 100 straipsniai
+įsigalioja nuo 2003 m. sausio 1 d.
 Iki šiame Įstatyme nurodytų
 Teismų įstatymo straipsnių įsigaliojimo taikomos atitinkamos Teismų įstatymo
 nuostatos, galiojusios iki Teismų įstatymo pakeitimo įstatymo įsigaliojimo.
@@ -3493,11 +3521,11 @@ TEISMŲ
 Įsigaliojus šiam įstatymui, Teismų tarybos pirmininko ir jos narių, išskyrus
 narius, kurie yra teisėjai, įgaliojimai nutrūksta.
 2.
-Įsigaliojus šiam įstatymui, Teismų tarybos nariai teisėjai laikinai tampa
-Teisėjų tarybos nariais. Pirmąjį šios tarybos posėdį ne vėliau kaip per
-septynias dienas sušaukia ir jam pirmininkauja vyriausias pagal amžių šios
-teisėjų tarybos narys teisėjas. Šiame posėdyje ne mažesne kaip pusės visų
-Teisėjų tarybos narių balsų dauguma išrenkamas Teisėjų tarybos pirmininkas, jo
+Įsigaliojus šiam įstatymui, Teismų tarybos nariai teisėjai laikinai tampa Teisėjų
+tarybos nariais. Pirmąjį šios tarybos posėdį ne vėliau kaip per septynias
+dienas sušaukia ir jam pirmininkauja vyriausias pagal amžių šios teisėjų
+tarybos narys teisėjas. Šiame posėdyje ne mažesne kaip pusės visų Teisėjų
+tarybos narių balsų dauguma išrenkamas Teisėjų tarybos pirmininkas, jo
 pavaduotojas ir sekretorius. Šios teisėjų tarybos įgaliojimai tęsiasi, kol šio
 įstatymo nustatyta tvarka bus sudaryta nauja Teisėjų taryba.
 3. Šio straipsnio 2 dalyje
@@ -3582,8 +3610,7 @@ pačias pareigas.
 36.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03,
-Žin., 2008, Nr. 81-3186 (2008-07-17)
+[Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
 TEISMŲ
 ĮSTATYMO 33, 34, 36, 38, 39, 42, 43, 47, 51, 55(1), 57, 61, 63, 64, 69(1), 81
 STRAIPSNIŲ, IX SKYRIAUS PAVADINIMO, 83, 84, 85, 86, 90, 98, 101, 103
@@ -3610,9 +3637,35 @@ TEISMŲ
 38.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-240](../../pakeitimai/2009/XI-240.md), 2009-04-28, Žin., 2009, Nr. 54-2138 (2009-05-12)
+[Nr. XI-240](../../pakeitimai/2009/XI-240.md), 2009-04-28,
+Žin., 2009, Nr. 54-2138 (2009-05-12)
 TEISMŲ
 ĮSTATYMO 77 IR 81 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+
+39.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-523](../../pakeitimai/2009/XI-523.md), 2009-12-03, Žin., 2009, Nr. 147-6559 (2009-12-12)
+TEISMŲ
+ĮSTATYMO 54, 55(1), 65, 76, 78, 85, 91(2), 91(3) IR 98 STRAIPSNIŲ PAKEITIMO
+ĮSTATYMAS
+Šis įstatymas, išskyrus šio įstatymo 1 straipsnyje išdėstyto
+Lietuvos Respublikos teismų įstatymo 54 straipsnio 4 dalį, šio
+įstatymo 2 straipsnyje išdėstyto Lietuvos Respublikos teismų įstatymo 551 straipsnio
+1 dalį, šio įstatymo 6 straipsnyje išdėstyto
+Lietuvos Respublikos teismų įstatymo 85 straipsnio 4 dalį ir šio
+įstatymo 8 straipsnyje išdėstyto Lietuvos
+Respublikos teismų įstatymo 913 straipsnio 4 dalį,
+įsigalioja 2010 m. sausio 1 d.
+Šio
+įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos teismų įstatymo 54 straipsnio
+4 dalis, šio įstatymo 2 straipsnyje išdėstyto Lietuvos Respublikos teismų
+įstatymo 551 straipsnio 1 dalis, šio įstatymo 6 straipsnyje
+išdėstyto Lietuvos Respublikos teismų įstatymo 85 straipsnio 4 dalis
+ir šio įstatymo 8 straipsnyje išdėstyto Lietuvos Respublikos teismų įstatymo 913 straipsnio 4 dalis įsigalioja 2012 m. sausio 1 d.
+
+***
+Pabaiga ***
 
 Konstitucinio Teismo nutarimai:
 1.
@@ -3653,6 +3706,6 @@ LIETUVOS RESPUBLIKOS TEISMŲ ĮSTATYMO 90 STRAIPSNIO 7 DALIAI (2002 M. SAUSIO 24
 Pabaiga ***
 
 Redagavo
-Aušra Bodin (2009-05-12)
+Aušrinė Trapinskienė (2009-12-16)
 
- aubodi@lrs.lt
+autrap@lrs.lt
