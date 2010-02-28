@@ -1,5 +1,8 @@
 Įstatymas paskelbtas: Žin. 2002, Nr. 91-3890; Žin. 2002, Nr.93-0; Žin. 2009, Nr.86-3637, i. k. 1021010ISTA0IX-1067
 
+Nauja redakcija nuo 2010-03-01:
+[Nr. XI-333](../../pakeitimai/2009/XI-333.md), 2009-07-14, Žin. 2009, Nr. 86-3637 (2009-07-21), i. k. 1091010ISTA00XI-333
+
 LIETUVOS RESPUBLIKOS
 NEPILNAMEČIŲ APSAUGOS NUO NEIGIAMO VIEŠOSIOS INFORMACIJOS POVEIKIO
 ĮSTATYMAS
@@ -9,164 +12,226 @@ Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis Įstatymas nustato viešosios informacijos, kuri daro neigiamą poveikį nepilnamečių fiziniam, protiniam ar doroviniam vystymuisi, kriterijus, jos skelbimo ir platinimo tvarką, taip pat šios informacijos rengėjų, platintojų ir jų savininkų, žurnalistų bei jų veiklą reglamentuojančių institucijų teises, pareigas ir atsakomybę.
+Šis įstatymas nustato viešosios informacijos, darančios neigiamą poveikį nepilnamečiams, kriterijus, jos skleidimo tvarką, taip pat šios informacijos rengėjų, skleidėjų ir jų dalyvių, žurnalistų ir jų veiklos priežiūrą atliekančių institucijų teises, pareigas ir atsakomybę. Šis įstatymas taikomas visai viešajai informacijai.
 
-2 straipsnis. Pagrindinės Įstatymo sąvokos
+Straipsnio pakeitimai:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-1. Nepilnametis – asmuo iki 18 metų.
+2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-2. Kitos šiame Įstatyme vartojamos pagrindinės sąvokos atitinka Visuomenės informavimo įstatymo 2 straipsnyje apibrėžtas sąvokas.
+1. Hipnozė – laikina psichinė būsena – sąmonės pakitimas ir stiprus susitelkimas į įtaigos ir (ar) savitaigos turinį, kurios metu pakinta žmogaus elgesys, savikontrolė ir savimonė.
+Straipsnio dalies pakeitimai:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-3 straipsnis. Pagrindiniai nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio principai
+2. Kompiuterinis žaidimas – pramoginė elektroninė programa, skirta kompiuteriams, elektroninių ryšių galiniams įrenginiams, laikoma ir platinama informacijos laikmenoje ir (ar) viešuosiuose kompiuterių tinkluose (internete).
 
-Nustatant nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio nuostatas bei atsakomybę už jų pažeidimus, vadovaujamasi:
+3. Nepilnametis – asmuo iki 18 metų.
 
-1) nepilnamečių ir visuomenės interesais;
+4. Paranormalus reiškinys – fizinę išraišką turintis, mokslo nepaaiškintas įvykis, nutikimas, reiškinys ar faktas, eksperimentiniais metodais neįrodyti asmenų gebėjimai.
 
-2) viešosios informacijos rengėjų, platintojų ir jų savininkų, žurnalistų ir jų profesinių organizacijų savikontrole bei įsipareigojimais;
+5. Skatinimas – kryptinga informacija, kuria nepilnamečiai raginami imtis konkrečių veiksmų, akstinami įgyti arba keisti įpročius, pažiūras, polinkius ar elgseną.
+Papildyta straipsnio dalimi:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-3) atsakomybės priemonių tinkamumo, efektyvumo ir proporcingumo principu.
+6. Kitos šiame įstatyme vartojamos pagrindinės sąvokos atitinka Visuomenės informavimo įstatymo 2 straipsnyje apibrėžtas sąvokas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
+
+3 straipsnis. Pagrindiniai nepilnamečių interesų visuomenės informavimo srityje apsaugos ir įgyvendinimo principai
+
+Pagrindiniai nepilnamečių interesų visuomenės informavimo srityje apsaugos ir įgyvendinimo principai yra:
+
+1) nepilnamečių, jų tėvų (globėjų, rūpintojų), visuomenės ir valstybės interesai;
+
+2) viešosios informacijos rengėjų, skleidėjų ir jų dalyvių, žurnalistų ir jų profesinių organizacijų savikontrolė ir įsipareigojimai;
+
+3) valstybės ir valstybės institucijų, viešosios informacijos rengėjų, skleidėjų ir jų dalyvių, žurnalistų ir jų profesinių organizacijų, taip pat nepilnamečių tėvų (globėjų, rūpintojų) pareigų ir atsakomybės už nepilnamečių interesų apsaugą derinimas;
+
+4) informacijos, kuri prisideda prie vaiko socialinės, dvasinės ir dorovinės gerovės ir skatina jo fizinį bei psichinį vystymąsi, sklaidos skatinimas;
+
+5) atsakomybės priemonių tinkamumo, veiksmingumo ir proporcingumo;
+
+6) protingumo, sąžiningumo ir teisingumo.
+
+Straipsnio pakeitimai:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
 4 straipsnis. Neigiamą poveikį nepilnamečių vystymuisi daranti viešoji informacija
 
-1. Darančia neigiamą poveikį nepilnamečių psichinei sveikatai, fiziniam, protiniam ar doroviniam vystymuisi laikoma viešoji informacija:
+1. Neigiamą poveikį nepilnamečiams darančia informacija laikoma tokia viešoji informacija, kuri gali būti žalinga nepilnamečių psichinei ar fizinei sveikatai, fiziniam, protiniam, dvasiniam ar doroviniam vystymuisi.
+Papildyta straipsnio dalimi:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-1) susijusi su fizinio ar psichinio smurto vaizdavimu arba vandalizmu: kai detaliai vaizduojamas žmonių, gyvūnų žudymas, žalojimas ar kankinimas, turto naikinimas ar gadinimas, taip pat teigiamai vertinamas smurtas, mėgavimasis prievarta ar žiaurumu;
+2. Neigiamą poveikį nepilnamečiams darančiai informacijai priskiriama ši viešoji informacija:
 
-2) kurioje rodomas mirusio arba žiauriai sužaloto žmogaus kūnas, išskyrus atvejus, kai toks rodymas reikalingas tapatybei nustatyti;
+1) smurtinio pobūdžio, skatinanti agresyvumą ir nepagarbą gyvybei;
 
-3) erotinio pobūdžio: kai skatinamas lytinis geismas, rodomas lytinis aktas, jo imitacija ar kitoks seksualinis pasitenkinimas, lytiniai organai, seksualiniai reikmenys;
+2) kai skatinamas turto naikinimas ar gadinimas;
 
-4) sukelianti baimę ar siaubą;
+3) kai stambiu planu rodomas mirusio, mirštančio arba žiauriai sužaloto žmogaus kūnas, išskyrus atvejus, kai toks rodymas reikalingas asmens tapatybei nustatyti;
 
-5) skatinanti azartinius lošimus;
+4) erotinio pobūdžio;
 
-6) kurioje palankiai vertinamas priklausomumas nuo narkotinių, toksinių, psichotropinių medžiagų, tabako ar alkoholio, skatinamas jų vartojimas, gamyba, platinimas ar įsigijimas;
+5) sukelianti baimę ar siaubą;
 
-7) skatinanti savęs žalojimą ar savižudybę;
+6) skatinanti lošti, raginanti, siūlanti dalyvauti azartiniuose lošimuose ir kituose žaidimuose, kuriuose sudaromas lengvo laimėjimo įspūdis;
 
-8) kurioje teigiamai vertinama nusikalstama veika ar idealizuojami nusikaltėliai;
+7) kuria palankiai vertinama priklausomybė nuo narkotinių, toksinių, psichotropinių medžiagų, tabako ar alkoholio, taip pat nuo kitų medžiagų, kurios vartojamos arba gali būti vartojamos svaiginimosi tikslais, ir kuria skatinamas jų vartojimas, gamyba, platinimas ar įsigijimas;
 
-9) susijusi su nusikalstamos veikos modeliavimu;
+8) skatinanti savęs žalojimą ar savižudybę, detalizuojanti savižudybės priemones ir aplinkybes;
 
-10) kurioje kurstoma diskriminacija dėl tautybės, rasės, lyties, kilmės, neįgalumo, lytinės orientacijos, religijos ar kitokios priklausomybės;
+9) kuria teigiamai vertinama nusikalstama veika ar idealizuojami nusikaltėliai;
 
-11) kurioje dažnai vartojami nešvankūs posakiai, žodžiai ar gestai;
+10) susijusi su nusikalstamos veikos modeliavimu;
 
-12) kurioje patariama, kaip pasigaminti, įsigyti ar naudoti sprogmenis, narkotines ar psichotropines medžiagas, taip pat kitus gyvybei ar sveikatai pavojingus dalykus;
+11) kuria skatinamas žmogaus orumą žeminantis elgesys;
 
-13) skatinami blogi mitybos, higienos ir fizinio pasyvumo įpročiai;
+12) kuria iš žmogaus ar žmonių grupės tyčiojamasi arba žmogus ar žmonių grupė niekinami dėl tautybės, rasės, lyties, kilmės, neįgalumo, seksualinės orientacijos, socialinės padėties, kalbos, tikėjimo, įsitikinimų, pažiūrų ar kitais panašiais pagrindais;
 
-14) kuri apibrėžta šio Įstatymo 5 straipsnio 1 dalyje.
+13) kai demonstruojami inscenizuoti paranormalūs reiškiniai, sudarant šių reiškinių tikrumo įspūdį;
 
-Straipsnio dalies pakeitimai:
-[Nr. X-951](../../pakeitimai/2006/X-951.md), 2006-12-05, Žin., 2006, Nr. 141-5393 (2006-12-28), i. k. 1061010ISTA000X-951
+14) kuria skatinama nepilnamečių seksualinė prievarta ir jų išnaudojimas, nepilnamečių lytiniai santykiai;
 
-2. Informacijos, atitinkančios bent vieną šio straipsnio 1 dalyje numatytų kriterijų, skelbimas ar (ir) platinimas gali būti draudžiamas arba ribojamas.
+15) kuria skatinami lytiniai santykiai;
 
-3. Išskyrus šio Įstatymo 7 straipsnyje numatytus atvejus, draudžiama skelbti ar platinti viešąją informaciją, kuri gali pakenkti nepilnamečių fiziniam, protiniam ar doroviniam vystymuisi, ypač pornografiją ir (ar) savitikslį smurto vaizdavimą.
+16) kuria niekinamos šeimos vertybės, skatinama kitokia, negu Lietuvos Respublikos Konstitucijoje ir Lietuvos Respublikos civiliniame kodekse įtvirtinta, santuokos sudarymo ir šeimos kūrimo samprata;
 
-5 straipsnis. Neigiamą poveikį nepilnamečių vystymuisi daranti viešoji informacija, susijusi su asmens duomenų paskelbimu
+17) kai vartojami nešvankūs posakiai, žodžiai ar nepadorūs gestai;
 
-1. Neigiamą poveikį nepilnamečio psichinei sveikatai, fiziniam, protiniam ar doroviniam vystymuisi darančia informacija taip pat laikoma viešoji informacija, kurioje:
+18) kai patariama, kaip pasigaminti, įsigyti ar naudoti sprogmenis, narkotines ar psichotropines medžiagas, taip pat kitus gyvybei ar sveikatai pavojingus dalykus;
 
-1) siejant su nusikalstama veika ar kitais teisės pažeidimais skelbiami nuo teisėsaugos institucijų ar teismo nesislapstančio įtariamojo padarius nusikaltimą, kaltinamojo, teisiamojo, nuteistojo ar nuo nusikalstamos veikos arba kitų teisės pažeidimų nukentėjusio nepilnamečio (aukos) asmens duomenys, pagal kuriuos galima nustatyti jo asmens tapatybę;
+19) kuria skatinami blogi mitybos, higienos ir fizinio pasyvumo įpročiai;
 
-2) skelbiami save sužalojusio ar mėginusio tai padaryti, nusižudžiusio ar mėginusio nusižudyti nepilnamečio asmens duomenys, pagal kuriuos galima nustatyti jo asmens tapatybę;
+20) kai demonstruojami masinės hipnozės seansai, kurių poveikio objektas yra visuomenės informavimo priemonės auditorija;
 
-3) pateikiant duomenis apie nepilnametį, žeminamas jo orumas ir (ar) pažeidžiami jo interesai;
-
-4) piktnaudžiaujant nepilnamečių pasitikėjimu ir nepatyrimu, neigiamų socialinių reiškinių kontekste pateikiamos nepilnamečių nuomonės ir vertinimai;
-
-5) neigiamų socialinių reiškinių kontekste pateikiamos nepilnamečių nuotraukos ar filmuota medžiaga apie juos, jei pagal tai galima nustatyti nepilnamečių asmens tapatybę.
+21) kuri apibrėžta šio įstatymo 6 straipsnyje.
 
 Straipsnio dalies pakeitimai:
-[Nr. X-951](../../pakeitimai/2006/X-951.md), 2006-12-05, Žin., 2006, Nr. 141-5393 (2006-12-28), i. k. 1061010ISTA000X-951
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-2. Viešai skelbti šio straipsnio 1 dalyje apibrėžtą informaciją yra draudžiama.
+3. Neigiamą poveikį nepilnamečiams darančios informacijos skleidimas draudžiamas arba ribojamas šio įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-6 straipsnis. Viešosios informacijos nepriskyrimas neigiamą poveikį nepilnamečių vystymuisi darančios informacijos kategorijai
+4. Draudžiama skleisti informaciją, atitinkančią šio straipsnio 2 dalies 12 punktą, ir kitais įstatymais uždraustą viešąją, ypač pornografinio turinio, informaciją, taip pat nepilnamečių seksualinę prievartą ir jų išnaudojimą skatinančią ir (ar) savitikslį smurtą pateikiančią informaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-Viešoji informacija gali būti nepriskirta neigiamą poveikį nepilnamečių psichinei sveikatai, fiziniam, protiniam ar doroviniam vystymuisi darančios informacijos kategorijai, jei ji atitinka šio Įstatymo 4 straipsnio 1 dalies 1–13 punktuose apibrėžtus kriterijus, tačiau:
+5 straipsnis. Ribojimų skleisti neigiamą poveikį nepilnamečiams darančią informaciją išimtys
+
+1. Neigiamą poveikį nepilnamečiams daranti informacija gali būti skleidžiama nesilaikant šio įstatymo 7 straipsnyje nustatytų ribojimų, jeigu:
 
 1) jos turinį sudaro tik informacija apie įvykius, politinius, socialinius, religinius įsitikinimus ar pasaulėžiūrą;
 
-2) ši informacija yra reikšminga moksliniu ar meniniu požiūriu arba reikalinga tyrimams ar mokymui;
+2) ši informacija yra reikšminga moksliniu ar meniniu požiūriu arba reikalinga tyrimams, švietimui ar ugdymui;
 
-3) yra viešas interesas ją skelbti;
+3) yra viešasis interesas ją skelbti;
 
-4) jos apimtis ir poveikis yra mažareikšmiai.
+4) jos mastas ir poveikis yra mažareikšmiai.
+
+2. Prieš programas, laidas ar jų dalis, kurioms taikomos šio straipsnio 1 dalyje numatytos išimtys, turi būti parodomas ar kitaip paskelbiamas pranešimas apie galimą tolesnės programos ar laidos arba jų dalių neigiamą poveikį nepilnamečiams.
 
 Straipsnio pakeitimai:
-[Nr. X-951](../../pakeitimai/2006/X-951.md), 2006-12-05, Žin., 2006, Nr. 141-5393 (2006-12-28), i. k. 1061010ISTA000X-951
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-7 straipsnis. Draudimas ir ribojimas skelbti bei platinti neigiamą poveikį darančią informaciją
+6 straipsnis. Draudimas skleisti neigiamą poveikį nepilnamečių vystymuisi darančią viešąją informaciją, susijusią su asmens duomenų paskelbimu
 
-1. Šio Įstatymo 4 straipsnio 1 dalies 1–13 punktuose apibrėžtą informaciją draudžiama tiesiogiai skelbti ar platinti nepilnamečiams – jiems siūlyti, perleisti ar kitaip leisti asmeniškai ja naudotis. Tokia viešoji informacija gali būti skelbiama tik vietose, į kurias nepilnamečiai negali patekti, ir (arba) tokiu laiku, kuriuo nepilnamečiai negalėtų ja naudotis, arba kai naudojant technines priemones yra sudaromos sąlygos atsakingiems už vaikų auklėjimą ir priežiūrą asmenims užtikrinti galimybę riboti tokios viešosios informacijos pasiūlą nepilnamečiams.
+Visuomenės informavimo priemonėse draudžiama skleisti neigiamą poveikį nepilnamečių vystymuisi darančią informaciją, susijusią su asmens duomenimis:
+
+1) kai siejant su nusikalstama veika ar kitais teisės pažeidimais skelbiami nuo teisėsaugos institucijų ar teismo nesislapstančio įtariamojo padarius nusikalstamą veiką, kaltinamojo, nuteistojo ar nuo nusikalstamos veikos arba kitų teisės pažeidimų nukentėjusio nepilnamečio (aukos) asmens duomenys, pagal kuriuos galima nustatyti jo asmens tapatybę;
+
+2) kai skelbiami save sužalojusio ar mėginusio tai padaryti, nusižudžiusio ar mėginusio nusižudyti nepilnamečio asmens duomenys, pagal kuriuos galima nustatyti jo asmens tapatybę;
+
+3) kuria, pateikiant duomenis apie nepilnametį, žeminamas jo orumas ir (ar) pažeidžiami jo interesai;
+
+4) kai piktnaudžiaujant nepilnamečių pasitikėjimu ir nepatyrimu, neigiamų socialinių reiškinių kontekste pateikiamos nepilnamečių nuomonės ir vertinimai;
+
+5) kai neigiamų socialinių reiškinių kontekste pateikiamos nepilnamečių nuotraukos ar filmuota medžiaga apie juos, jei pagal tai galima nustatyti jo asmens tapatybę.
+
+7 straipsnis. Ribojimas skleisti neigiamą poveikį nepilnamečių vystymuisi darančią informaciją
+
+1. Neigiamą poveikį nepilnamečiams darančią informaciją draudžiama tiesiogiai skleisti nepilnamečiams – jiems siūlyti, perleisti ar kitaip leisti asmeniškai ja naudotis. Tokia viešoji informacija gali būti skelbiama tik vietose, į kurias nepilnamečiai negali patekti, ir (arba) tokiu laiku, kuriuo nepilnamečiai negalėtų ja naudotis, arba kai naudojant technines priemones yra sudaromos sąlygos atsakingiems už vaikų auklėjimą ir priežiūrą asmenims užtikrinti galimybę riboti tokios viešosios informacijos pasiūlą nepilnamečiams.
 Straipsnio dalies pakeitimai:
-[Nr. X-951](../../pakeitimai/2006/X-951.md), 2006-12-05, Žin., 2006, Nr. 141-5393 (2006-12-28), i. k. 1061010ISTA000X-951
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-2. Programos ir laidos, atitinkančios šio Įstatymo 4 straipsnio 1 dalies 1–9 punktuose numatytus vieną ar kelis kriterijus ir priskirtos viešosios informacijos, kuri ribojama skelbti ar platinti, kategorijai, transliuojamos tik nuo 23 iki 6 valandos arba naudojamos techninės priemonės, sudarančios sąlygas atsakingiems už vaikų auklėjimą ir priežiūrą asmenims užtikrinti galimybę riboti tokių programų ir laidų pasiūlą nepilnamečiams. Jeigu tokios programos ir laidos transliuojamos nuo 23 iki 6 valandos nenaudojant minėtų techninių priemonių, apie jų transliavimą turi būti pranešinėjama garso ir (arba) vaizdo priemonėmis viso laidos transliavimo metu.
+2. Programos ir laidos, kuriose skleidžiama neigiamą poveikį nepilnamečiams daranti informacija, gali būti transliuojamos nenaudojant šio straipsnio 1 dalyje nurodytų techninių priemonių, jeigu jos pažymėtos indeksais ir transliuojamos atitinkamu laiku. Tokios programos ir laidos:
 
-3. Neigiamą poveikį nepilnamečių vystymuisi darančios informacijos, priskirtos viešosios informacijos, kuri ribojama skelbti ir platinti, kategorijai, skelbimo ir platinimo tvarką bei šiame straipsnyje numatytų garso ir vaizdo priemonių sistemą nustato Vyriausybė.
+1) turi būti pažymėtos indeksu „S“ ir transliuojamos nuo 23 iki 6 valandos, kai jose skleidžiama informacija daro neigiamą poveikį nepilnamečiams;
 
-8 straipsnis. Reklama ir anonsai (savireklama)
+2) turi būti pažymėtos indeksu „N-14“ ir transliuojamos nuo 21 iki 6 valandos, kai jose skleidžiama informacija daro neigiamą poveikį jaunesniems negu 14 metų nepilnamečiams;
 
-Apribojimai, nustatyti neigiamą poveikį nepilnamečių vystymuisi priskirtai viešajai informacijai, taikomi taip pat reklamai, savireklamai, anonsams, ir prekių ženklams.
+3) turi būti pažymėtos indeksu „N-7“, kai jose skleidžiama informacija daro neigiamą poveikį jaunesniems negu 7 metų nepilnamečiams.
 
-9 straipsnis. Institucijos, atsakingos už šio Įstatymo nuostatų įgyvendinimą
+Straipsnio dalies pakeitimai:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-1. Įstatymo nuostatų įgyvendinimo priežiūrą atlieka žurnalistų etikos inspektorius (toliau – inspektorius).
+3. Prieigos prie viešųjų kompiuterių tinklų (interneto) paslaugas teikiantys asmenys privalo užtikrinti Informacinės visuomenės plėtros komiteto prie Lietuvos Respublikos Vyriausybės (toliau – Informacinės visuomenės plėtros komitetas) aprobuotų žalingo interneto turinio, darančio neigiamą poveikį nepilnamečiams, filtravimo priemonių įdiegimą ir veikimą. Informacinės visuomenės plėtros komiteto teikimu Vyriausybė nustato prieigos prie viešųjų kompiuterių tinklų (interneto) vietose privalomų filtravimo priemonių naudojimo tvarką.
+
+4. Kompiuterinių žaidimų gamintojai ir (ar) platintojai privalo žymėti kompiuterinius žaidimus pagal vartotojų amžiaus cenzą Vyriausybės nustatyta tvarka.
+
+5. Kino filmai televizijos programose turi būti rodomi atsižvelgiant į šio įstatymo reikalavimus.
+
+6. Neigiamą poveikį nepilnamečių vystymuisi darančios viešosios informacijos žymėjimo ir skleidimo tvarką nustato Vyriausybė.
+
+8 straipsnis. Kita viešoji informacija, kurios skleidimui taikomi šio įstatymo apribojimai
+
+1. Apribojimai, nustatyti neigiamą poveikį nepilnamečių vystymuisi darančios viešosios informacijos skleidimui, taip pat taikomi reklamai, savireklamai (anonsams), prekių ženklams, kompiuteriniams žaidimams ir kitai viešajai informacijai.
+
+2. Prekių ir paslaugų, skirtų asmenims nuo 18 metų, nuo 14 metų ir nuo 7 metų, pristatymas ar reklama negali būti transliuojami programų dalyse, skirtose jaunesniems nei pristatomų ar reklamuojamų prekių ir paslaugų žiūrovams.
+
+9 straipsnis. Institucijos, atsakingos už šio įstatymo nuostatų įgyvendinimą
+
+1. Šio įstatymo nuostatų įgyvendinimo priežiūrą atlieka žurnalistų etikos inspektorius (toliau – Inspektorius).
 
 2. Inspektorius:
 
-1) rūpinasi šio Įstatymo nuostatų įgyvendinimu ir prižiūri, kaip jų laikomasi;
+1) rūpinasi šio įstatymo nuostatų įgyvendinimu ir prižiūri, kaip jų laikomasi;
 
-2) analizuoja šio Įstatymo taikymą;
+2) siekdamas užtikrinti šio įstatymo nuostatų įgyvendinimą, bendradarbiauja su valstybės ir savivaldybių institucijomis, nevyriausybinėmis ir kitomis organizacijomis;
 
-3) inicijuoja, kad viešosios informacijos rengėjai, platintojai, jų savininkai, žurnalistai prisiimtų savireguliacija paremtus savanoriškus įsipareigojimus dėl nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio;
-
-4) bendradarbiauja su visomis valstybinės ir savivaldybių institucijomis bei įstaigomis ir kitais juridiniais asmenimis, siekdamas užtikrinti šio Įstatymo nuostatų įgyvendinimą;
-
-5) teikia rekomendacijas viešosios informacijos rengėjams, platintojams, jų savininkams, žurnalistams ir kitiems suinteresuotiems asmenims dėl šio Įstatymo nuostatų taikymo;
-
-6) atsižvelgdamas į savireguliacijos institucijų bei ekspertų išvadas, parengia neigiamą poveikį nepilnamečių vystymuisi darančios viešosios informacijos žymėjimo, garso ir vaizdo priemonių sistemą;
-
-7) rengia ir teikia atsakingoms institucijoms teisės aktų, susijusių su šio Įstatymo nuostatų įgyvendinimu, projektus;
-
-8) nagrinėja skundus dėl šio Įstatymo nuostatų pažeidimų ar nesilaikymo;
-
-9) skelbia savo sprendimus „Valstybės žinių“ priede „Informaciniai pranešimai“;
-
-10) kasmet iki kovo 15 dienos skelbia savo veiklos ataskaitą ir kas dveji metai parengia analitinę medžiagą dėl šio Įstatymo nuostatų įgyvendinimo.
-
-3. Inspektorius, atlikdamas šio straipsnio 2 dalyje nurodytas funkcijas, turi teisę:
-
-1) įspėti viešosios informacijos rengėjus, platintojus, jų savininkus, žurnalistus bei kitus asmenis apie šio Įstatymo pažeidimus ir reikalauti laikytis šio Įstatymo bei su juo susijusių kitų teisės aktų nuostatų ir susitarimų;
-
-2) viešai paskelbti, kad konkretūs informacijos rengėjai, platintojai, jų savininkai, žurnalistai ar kiti asmenys nesilaiko šio Įstatymo nuostatų ar tarpusavio susitarimų;
-
-3) administracine tvarka nubausti viešosios informacijos rengėjus, platintojus, jų savininkus, žurnalistus bei kitus asmenis už šio Įstatymo pažeidimus;
-
-4) kreiptis į atitinkamas institucijas, kad jos pagal savo kompetenciją šio Įstatymo pažeidėjams taikytų atsakomybės priemones;
-
-5) esant nusikalstamų veikų, susijusių su šio Įstatymo nuostatomis, požymių, kreiptis į teisėsaugos institucijas, kad būtų pradėtas ikiteisminis tyrimas;
+3) viešosios informacijos rengėjų, skleidėjų, jų dalyvių, žurnalistų ir kitų suinteresuotų asmenų prašymu teikia jiems rekomendacijas dėl konkrečios jų ketinamos rengti ir (ar) skleisti viešosios informacijos priskyrimo neigiamą poveikį nepilnamečiams darančios informacijos kategorijai, jos žymėjimo ir taikytinų skleidimo apribojimų;
 Straipsnio punkto pakeitimai:
-[Nr. IX-1794](../../pakeitimai/2003/IX-1794.md), 2003-10-21, Žin., 2003, Nr. 108-4813 (2003-11-19), i. k. 1031010ISTA0IX-1794
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-6) nemokamai gauti iš viešosios informacijos rengėjų ir platintojų, valstybės ir savivaldybių institucijų bei įstaigų, už šio Įstatymo nuostatų įgyvendinimo priežiūrą atsakingų institucijų informaciją, būtiną inspektoriaus funkcijoms atlikti, taip pat naudotis Lietuvos radijo ir televizijos komisijos informacijos stebėsenos (monitoringo) duomenimis.
+4) parengia ir viešai skelbia šio įstatymo 4 ir 5 straipsniuose pateiktų kriterijų ir šio įstatymo 7 straipsnyje nustatytų ribojimų taikymo rekomendacinio pobūdžio gaires;
+Papildyta straipsnio punktu:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-4. Inspektoriaus sprendimai per 30 dienų gali būti skundžiami teismui.
+5) ne rečiau kaip kartą per metus rengia ir viešai skelbia Inspektoriaus, kitų už šio įstatymo nuostatų įgyvendinimo priežiūrą atsakingų institucijų veiklos ir teismų praktikos taikant šį įstatymą apibendrinimus;
+Papildyta straipsnio punktu:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-5. Į inspektorių su pranešimais ar skundais apie šio Įstatymo pažeidimus gali kreiptis visi suinteresuoti fiziniai ar juridiniai asmenys.
+6) rengia ir teikia atsakingoms institucijoms teisės aktų, susijusių su šio įstatymo nuostatų įgyvendinimu, projektus;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-6. Prie inspektoriaus veikia nepriekaištingos reputacijos, specialių žinių turinčių ekspertų grupė (iki 9 žmonių), kuri vertina viešosios informacijos poveikį nepilnamečiams ir teikia savo išvadas inspektoriui. Ekspertus skiria inspektorius, atsižvelgdamas į institucijų, išvardytų šio straipsnio 7 dalyje, nuomonę. Ekspertų grupė veikia rotacijos principu pagal pačių priimtą ir inspektoriaus patvirtintą veiklos reglamentą. Ekspertų veikla finansuojama iš valstybės biudžeto.
-Straipsnio dalies pakeitimai:
-[Nr. X-951](../../pakeitimai/2006/X-951.md), 2006-12-05, Žin., 2006, Nr. 141-5393 (2006-12-28), i. k. 1061010ISTA000X-951
+7) nagrinėja skundus (pareiškimus) dėl šio įstatymo nuostatų pažeidimų.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-7. Už šio Įstatymo nuostatų įgyvendinimo priežiūrą pagal savo kompetenciją taip pat yra atsakingos:
+3. Inspektorius, atlikdamas šio straipsnio 2 dalyje nurodytas funkcijas, turi teisę priimti sprendimą:
 
-1) Lietuvos radijo ir televizijos taryba;
+1) įspėti viešosios informacijos rengėjus, skleidėjus ir kitus už visuomenės informavimo priemonių turinį atsakingus asmenis dėl šio įstatymo pažeidimų ir reikalauti laikytis šio įstatymo ir su juo susijusių kitų teisės aktų nuostatų;
+
+2) viešai paskelbti, kad konkretūs viešosios informacijos rengėjai, skleidėjai ar kiti už visuomenės informavimo priemonių turinį atsakingi asmenys nesilaiko šio įstatymo nuostatų;
+
+3) pagal kompetenciją traukti administracinėn atsakomybėn viešosios informacijos rengėjus, skleidėjus ir kitus už visuomenės informavimo priemonių turinį atsakingus asmenis dėl šio įstatymo pažeidimų;
+
+4) kreiptis į atitinkamas institucijas, kad jos pagal savo kompetenciją šio įstatymo pažeidėjams taikytų atsakomybės priemones;
+
+5) esant nusikalstamos veikos, susijusios su šio įstatymo nuostatomis, požymių, kreiptis į teisėsaugos institucijas, kad būtų pradėtas ikiteisminis tyrimas;
+
+6) nemokamai gauti iš viešosios informacijos rengėjų, skleidėjų, valstybės ir savivaldybių institucijų bei įstaigų, už šio įstatymo nuostatų įgyvendinimo priežiūrą atsakingų institucijų informaciją, būtiną Inspektoriaus funkcijoms atlikti, taip pat naudotis Lietuvos radijo ir televizijos komisijos informacijos stebėsenos (monitoringo) duomenimis.
+
+4. Inspektoriaus sprendimai priimami, skelbiami ir skundžiami Visuomenės informavimo įstatymo nustatyta tvarka.
+
+5. Į Inspektorių su skundu (pareiškimu) dėl šio įstatymo pažeidimų gali kreiptis visi suinteresuoti asmenys.
+
+6. Prie Inspektoriaus veikia nepriekaištingos reputacijos, specialių žinių turinčių ekspertų grupė (iki 9 asmenų). Ji vertina viešosios informacijos poveikį nepilnamečiams ir teikia savo išvadas Inspektoriui. Ekspertus skiria Inspektorius, atsižvelgdamas į institucijų, išvardytų šio straipsnio 7 dalyje, siūlymus. Ekspertų grupė veikia rotacijos principu pagal Inspektoriaus patvirtintą veiklos reglamentą. Ekspertų veikla finansuojama iš Žurnalistų etikos inspektoriaus tarnybai skirtų valstybės biudžeto asignavimų.
+
+7. Už šio įstatymo nuostatų įgyvendinimo priežiūrą pagal savo kompetenciją taip pat yra atsakingos:
+
+1) Lietuvos nacionalinio radijo ir televizijos taryba;
 
 2) Lietuvos radijo ir televizijos komisija;
 
@@ -176,31 +241,33 @@ Straipsnio dalies pakeitimai:
 
 5) Vaiko teisių apsaugos kontrolieriaus įstaiga;
 
-6) savivaldybių vykdomosios institucijos.
-Papildyta straipsnio punktu:
-[Nr. IX-1794](../../pakeitimai/2003/IX-1794.md), 2003-10-21, Žin., 2003, Nr. 108-4813 (2003-11-19), i. k. 1031010ISTA0IX-1794
+6) savivaldybių vykdomosios institucijos;
 
-8. Šio straipsnio 7 dalyje išvardytos institucijos gali kreiptis į inspektorių dėl viešosios informacijos priskyrimo informacijos, kuri daro neigiamą poveikį nepilnamečių psichinei sveikatai, fiziniam, protiniam ar doroviniam vystymuisi, kategorijai, bendradarbiauja, keičiasi informacija ir pagal savo kompetenciją taiko atsakomybę šio Įstatymo nuostatų nesilaikantiems fiziniams ar juridiniams asmenims.
-Straipsnio dalies pakeitimai:
-[Nr. X-951](../../pakeitimai/2006/X-951.md), 2006-12-05, Žin., 2006, Nr. 141-5393 (2006-12-28), i. k. 1061010ISTA000X-951
+7) Informacinės visuomenės plėtros komitetas;
 
-10 straipsnis. Atsakomybė už šio Įstatymo nuostatų pažeidimus
+8) Policijos departamentas prie Vidaus reikalų ministerijos.
 
-Už šio Įstatymo nuostatų pažeidimus atsakomybė taikoma įstatymų nustatyta tvarka.
+8. Šio straipsnio 7 dalyje išvardytos institucijos gali kreiptis į Inspektorių dėl viešosios informacijos priskyrimo kategorijai informacijos, kuri daro neigiamą poveikį nepilnamečių vystymuisi, bendradarbiauti, keistis informacija ir pagal savo kompetenciją taikyti atsakomybę šio įstatymo nuostatų nesilaikantiems asmenims.
 
-11 straipsnis. Pasiūlymai Vyriausybei
+10 straipsnis. Atsakomybė už šio įstatymo nuostatų pažeidimus
 
-Vyriausybė iki 2002 m. lapkričio 1 d.:
-
-1) parengia šiam Įstatymui įgyvendinti būtinus Administracinių teisės pažeidimų kodekso papildymus;
-
-2) nustato neigiamą poveikį nepilnamečių vystymuisi darančios informacijos, priskirtos viešosios informacijos kategorijai, kuri ribojama skelbti ir platinti, skelbimo ir platinimo tvarką bei šio Įstatymo 7 straipsnio 2 dalyje numatytų garso ir vaizdo priemonių sistemą;
-
-3) priima kitus šio Įstatymo lydimuosius teisės aktus.
+Už šio įstatymo nuostatų pažeidimus atsakomybė taikoma įstatymų nustatyta tvarka.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+
+Lietuvos Respublikos nepilnamečių apsaugos
+nuo neigiamo viešosios informacijos poveikio
+įstatymo
+priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+1. 1989 m. spalio 3 d. Tarybos direktyva 89/552/EEB dėl valstybių narių įstatymuose ir kituose teisės aktuose išdėstytų nuostatų, susijusių su televizijos programų transliavimu, derinimo (OL 2004 m. specialusis leidimas, 6 skyrius, 1 tomas, p. 224) su paskutiniais pakeitimais, padarytais 2007 m. gruodžio 11 d. Europos Parlamento ir Tarybos direktyva 2007/65/EB (OL 2007 L 332, p. 27).
+
+Papildyta priedu:
+[Nr. XI-333](../../pakeitimai/2009/XI-333.md), 2009-07-14, Žin., 2009, Nr. 86-3637 (2009-07-21), i. k. 1091010ISTA00XI-333
 
 Pakeitimai:
 
@@ -213,3 +280,13 @@ Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-951](../../pakeitimai/2006/X-951.md), 2006-12-05, Žin., 2006, Nr. 141-5393 (2006-12-28), i. k. 1061010ISTA000X-951
 Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo 4, 5, 6, 7, 9 straipsnių pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-333](../../pakeitimai/2009/XI-333.md), 2009-07-14, Žin., 2009, Nr. 86-3637 (2009-07-21), i. k. 1091010ISTA00XI-333
+Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
+Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo 1, 2, 3, 4, 5, 7, 9 straipsnių pakeitimo ir papildymo įstatymas
