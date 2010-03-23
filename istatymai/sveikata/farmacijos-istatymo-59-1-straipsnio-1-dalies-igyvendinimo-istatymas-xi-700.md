@@ -1,0 +1,23 @@
+LIETUVOS RESPUBLIKOS FARMACIJOS ĮSTATYMO 591 STRAIPSNIO 1 DALIES
+ĮGYVENDINIMO ĮSTATYMAS
+
+LIETUVOS RESPUBLIKOS FARMACIJOS ĮSTATYMO 591 STRAIPSNIO 1 DALIES ĮGYVENDINIMO ĮSTATYMAS
+
+2010 m. kovo 23 d. Nr. XI-700
+Vilnius
+
+1 straipsnis. Lietuvos Respublikos farmacijos įstatymo 591 straipsnio 1 dalies įgyvendinimas
+
+1. Nekompensuojamojo vaistinio preparato rinkodaros teisės turėtojas ar lygiagretaus importo leidimo turėtojas privalo iki 2010 m. balandžio 10 d. sveikatos apsaugos ministro nustatyta tvarka deklaruoti nekompensuojamojo vaistinio preparato rinkodaros teisės turėtojo ar lygiagretaus importo leidimo turėtojo taikomą Lietuvos Respublikai nekompensuojamojo vaistinio preparato kainą, neįskaitant pridėtinės vertės mokesčio.
+
+2. Iki 2010 m. gegužės 1 d. nekompensuojamojo vaistinio preparato rinkodaros teisės turėtojo ar lygiagretaus importo leidimo turėtojo taikoma Lietuvos Respublikai nekompensuojamojo vaistinio preparato deklaruota kaina laikoma šio vaistinio preparato įsigijimo iš nekompensuojamojo vaistinio preparato rinkodaros teisės turėtojo ar lygiagretaus importo leidimo turėtojo kaina, neįskaitant pridėtinės vertės mokesčio.
+
+2 straipsnis. Įstatymo įsigaliojimas
+
+Šis įstatymas įsigalioja 2010 m. balandžio 1 d.
+
+Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
+
+RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+
+_________________
