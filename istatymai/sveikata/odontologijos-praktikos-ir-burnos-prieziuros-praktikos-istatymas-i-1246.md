@@ -136,7 +136,9 @@ ODONTOLOGIJOS PRAKTIKA
 
 3. Vadovaudamasi Odontologijos praktikos licencijavimo taisyklių nustatyta tvarka, licencijos galiojimą panaikina licencijas išduodanti institucija savo iniciatyva arba kai dėl to kreipiasi šio straipsnio 4 dalyje nurodytos institucijos šio straipsnio 1 dalyje nurodytais pagrindais.
 
-4. Dėl licencijų galiojimo panaikinimo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, apskrities gydytojas, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
+4. Dėl licencijos galiojimo panaikinimo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-713](../../pakeitimai/2010/XI-713.md), 2010-03-30, Žin., 2010, Nr. 41-1938 (2010-04-10), i. k. 1101010ISTA00XI-713
 
 5. Atsižvelgdamas į „Valstybės žinių“ priede „Informaciniai pranešimai“ paskelbtą licencijas išduodančios institucijos sprendimą panaikinti licencijos galiojimą, darbdavys privalo nutraukti darbo sutartį su odontologu be įspėjimo Lietuvos Respublikos darbo kodekso nustatyta tvarka.
 
@@ -170,7 +172,9 @@ ODONTOLOGIJOS PRAKTIKA
 
 5. Licencijos galiojimo sustabdymas panaikinamas Odontologijos praktikos licencijavimo taisyklių nustatyta tvarka.
 
-6. Dėl licencijos galiojimo sustabdymo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, apskrities gydytojas, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
+6. Dėl licencijos galiojimo sustabdymo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-713](../../pakeitimai/2010/XI-713.md), 2010-03-30, Žin., 2010, Nr. 41-1938 (2010-04-10), i. k. 1101010ISTA00XI-713
 
 TREČIASIS SKIRSNIS
 ODONTOLOGO PROFESINĖS TEISĖS, PAREIGOS IR ATSAKOMYBĖ.
@@ -266,3 +270,8 @@ Lietuvos Respublikos stomatologinės priežiūros (pagalbos) įstatymo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-298](../../pakeitimai/2005/X-298--odontologijos-praktikos-ir-burnos-prieziuros-praktikos-istatymas-i-1246.md), 2005-06-30, Žin., 2005, Nr. 85-3142 (2005-07-14), i. k. 1051010ISTA000X-298
 Lietuvos Respublikos medicinos praktikos įstatymo, Odontologijos praktikos įstatymo, Sveikatos sistemos įstatymo, Psichikos sveikatos priežiūros įstatymo, Narkologinės priežiūros įstatymo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-713](../../pakeitimai/2010/XI-713.md), 2010-03-30, Žin., 2010, Nr. 41-1938 (2010-04-10), i. k. 1101010ISTA00XI-713
+Lietuvos Respublikos odontologijos praktikos įstatymo 5 ir 7 straipsnių pakeitimo įstatymas
