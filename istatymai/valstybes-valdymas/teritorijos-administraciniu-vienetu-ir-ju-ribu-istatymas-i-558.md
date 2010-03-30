@@ -36,7 +36,9 @@ Savivaldybė yra Lietuvos Respublikos teritorijos administracinis vienetas, kur�
 Straipsnio dalies pakeitimai:
 [Nr. IX-2423](../../pakeitimai/2004/IX-2423.md), 2004-08-23, Žin., 2004, Nr. 135-4893 (2004-09-04), i. k. 1041010ISTA0IX-2423
 
-Apskritis yra Lietuvos Respublikos teritorijos aukštesnysis administracinis vienetas, kurio valdymą organizuoja Lietuvos Respublikos Vyriausybė pagal Lietuvos Respublikos apskrities valdymo įstatymą ir kitus įstatymus.
+Apskritis yra Lietuvos Respublikos teritorijos aukštesnysis administracinis vienetas, kuriame valdymą įstatymų nustatyta tvarka organizuoja Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XI-709](../../pakeitimai/2010/XI-709.md), 2010-03-30, Žin., 2010, Nr. 41-1934 (2010-04-10), i. k. 1101010ISTA00XI-709
 
 Apskritis sudaroma iš savivaldybių teritorijų, pasižyminčių socialinių, ekonominių ir etnokultūrinių interesų bendrumu.
 
