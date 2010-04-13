@@ -64,9 +64,10 @@ Seimo kontrolieriumi skiriamas nepriekaištingos reputacijos Lietuvos Respubliko
 Straipsnio dalies pakeitimai:
 [Nr. XI-667](../../pakeitimai/2010/XI-667.md), 2010-01-21, Žin., 2010, Nr. 15-700 (2010-02-04), i. k. 1101010ISTA00XI-667
 
-2. Seimas skiria vieną Seimo kontrolierių valstybės institucijų ir įstaigų pareigūnų veiklai tirti ir vieną Seimo kontrolierių apskričių viršininkų administracijų bei savivaldybių institucijų ir įstaigų pareigūnų veiklai tirti.
+2. Seimas skiria vieną Seimo kontrolierių valstybės institucijų ir įstaigų pareigūnų veiklai tirti ir vieną Seimo kontrolierių savivaldybių institucijų ir įstaigų pareigūnų veiklai tirti.
 Straipsnio dalies pakeitimai:
 [Nr. XI-667](../../pakeitimai/2010/XI-667.md), 2010-01-21, Žin., 2010, Nr. 15-700 (2010-02-04), i. k. 1101010ISTA00XI-667
+[Nr. XI-741](../../pakeitimai/2010/XI-741.md), 2010-04-13, Žin., 2010, Nr. 48-2291 (2010-04-27), i. k. 1101010ISTA00XI-741
 
 3. Jei Seimo kontrolieriaus įgaliojimai nutrūksta kadencijai nepasibaigus, Seimas skiria naują Seimo kontrolierių.
 
@@ -213,7 +214,9 @@ Skundas turi būti ištirtas ir pareiškėjui atsakyta per 3 mėnesius nuo skund
 
 5) dalyvauti Seimo, Vyriausybės, kitų valstybės bei savivaldybių institucijų ir įstaigų posėdžiuose, kai svarstomi klausimai, susiję su Seimo kontrolierių veikla ar Seimo kontrolieriaus tiriamu dalyku;
 
-6) pasitelkti Vyriausybės įstaigų, taip pat ministerijų, apskričių bei savivaldybių pareigūnus, apskričių viršininkų administracijų ir savivaldybių institucijų ir įstaigų pareigūnus bei ekspertus;
+6) pasitelkti Vyriausybės įstaigų, taip pat ministerijų, savivaldybių pareigūnus, savivaldybių institucijų ir įstaigų pareigūnus bei ekspertus;
+Straipsnio punkto pakeitimai:
+[Nr. XI-741](../../pakeitimai/2010/XI-741.md), 2010-04-13, Žin., 2010, Nr. 48-2291 (2010-04-27), i. k. 1101010ISTA00XI-741
 
 7) informuoti Seimą, Vyriausybę bei kitas valstybės institucijas ir įstaigas ar atitinkamos savivaldybės tarybą apie šiurkščius įstatymų pažeidimus arba įstatymų ar kitų teisės aktų trūkumus, prieštaravimus ar spragas;
 
@@ -411,3 +414,8 @@ Lietuvos Respublikos Seimo kontrolierių įstatymo 7, 25, 28 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-808](../../pakeitimai/2010/XI-808.md), 2010-05-13, Žin., 2010, Nr. 63-3087 (2010-05-31), i. k. 1101010ISTA00XI-808
 Lietuvos Respublikos Seimo kontrolierių įstatymo 21 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-741](../../pakeitimai/2010/XI-741.md), 2010-04-13, Žin., 2010, Nr. 48-2291 (2010-04-27), i. k. 1101010ISTA00XI-741
+Lietuvos Respublikos Seimo kontrolierių įstatymo 7 ir 19 straipsnių pakeitimo įstatymas
