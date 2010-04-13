@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1998, Nr. 66-1909, i. k. 0981010ISTAVIII-822
+
 LIETUVOS RESPUBLIKOS NEFORMALIOJO SUAUGUSIŲJŲ ŠVIETIMO ĮSTATYMAS
 
 1998 m. birželio 30 d. Nr. VIII-822
@@ -108,7 +110,9 @@ Neformaliojo suaugusiųjų švietimo vykdytojai privalo:
 
 4) rengti, tobulinti ir įgyvendinti neformaliojo suaugusiųjų švietimo programas, atsižvelgdami į dalyvių, steigėjų bei neformaliojo suaugusiųjų švietimo rėmėjų pageidavimus.
 
-13 straipsnis.       Ministerijų, kitų Vyriausybės institucijų, apskričių viršininkų ir savivaldybių funkcijos
+13 straipsnis. Ministerijų, kitų Vyriausybės institucijų ir savivaldybių funkcijos
+Pakeistas straipsnio pavadinimas:
+[Nr. XI-751](../../pakeitimai/2010/XI-751.md), 2010-04-13, Žin., 2010, Nr. 48-2301 (2010-04-27), i. k. 1101010ISTA00XI-751
 
 1. Švietimo ir mokslo ministerija:
 
@@ -134,7 +138,7 @@ Neformaliojo suaugusiųjų švietimo vykdytojai privalo:
 
 3) prireikus užsako ir remia neformaliojo suaugusiųjų švietimo, padedančio prisitaikyti prie darbo rinkos poreikių, mokslinius tyrimus.
 
-3. Kitos ministerijos, Vyriausybės institucijos, apskričių viršininkai, savivaldybės pagal savo kompetenciją:
+3. Kitos ministerijos, Vyriausybės institucijos, savivaldybės pagal savo kompetenciją:
 
 1) organizuoja ir koordinuoja savo reguliavimo sričiai priklausančių neformaliojo suaugusiųjų švietimo institucijų veiklą;
 
@@ -143,6 +147,9 @@ Neformaliojo suaugusiųjų švietimo vykdytojai privalo:
 3) prireikus užsako ir remia neformaliojo suaugusiųjų švietimo būklės mokslinius tyrimus;
 
 4) tiria neformaliojo suaugusiųjų švietimo poreikius.
+
+Straipsnio dalies pakeitimai:
+[Nr. XI-751](../../pakeitimai/2010/XI-751.md), 2010-04-13, Žin., 2010, Nr. 48-2301 (2010-04-27), i. k. 1101010ISTA00XI-751
 
 Ketvirtasis skirsnis
 DALYVAVIMO GARANTIJOS
@@ -197,3 +204,10 @@ Valstybės institucijoms ar savivaldybėms nuosavybės ar patikėjimo teise prik
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-751](../../pakeitimai/2010/XI-751.md), 2010-04-13, Žin., 2010, Nr. 48-2301 (2010-04-27), i. k. 1101010ISTA00XI-751
+Lietuvos Respublikos neformaliojo suaugusiųjų švietimo įstatymo 13 straipsnio pakeitimo įstatymas
