@@ -33,8 +33,8 @@ naujas darbo vietas.
 
             2
 straipsnis. Laisvoji ekonominė zona
-            1. Laisvoji ekonominė zona
-(toliau - zona) - tai ūkinei- komercinei ir finansinei veiklai skirta teritorija,
+            1. Laisvoji ekonominė zona (toliau
+- zona) - tai ūkinei- komercinei ir finansinei veiklai skirta teritorija,
 kurioje yra šio įstatymo nustatytos ūkio subjektams specialios ekonominės ir
 teisinės funkcionavimo sąlygos. Šioje teritorijoje neturi būti nuolatinių
 gyventojų.
@@ -93,7 +93,8 @@ Straipsnio
 pakeitimai:
 Nr.I-1268,
 96.04.02, Žin., 1996, Nr.35-871
-[Nr. IX-668](../../pakeitimai/2001/IX-668.md), 2001-12-18, Žin., 2001, Nr. 112-4084 (2001-12-30)
+[Nr. IX-668](../../pakeitimai/2001/IX-668.md), 2001-12-18,
+Žin., 2001, Nr. 112-4084 (2001-12-30)
 
             7
 straipsnis. Zonos įmonė
@@ -196,8 +197,8 @@ sergančių ypač pavojingomis ligomis, gydymas;
 darbo migracijos
 klausimų tvarkymas.
 2. Licencijuojamai veiklai turi
-būti gauta Lietuvos Respublikos Vyriausybės arba jos įgaliotos valstybės
-institucijos išduota licencija.
+būti gauta Lietuvos Respublikos Vyriausybės arba jos įgaliotos valstybės institucijos
+išduota licencija.
 3.
 Kapitalo investicija valstybiniams gamtos ištekliams eksploatuoti be koncesijos
 draudžiama.
@@ -213,21 +214,21 @@ LAISVOSIOS EKONOMINĖS ZONOS STEIGIMAS
 
             9
 straipsnis. Zonos steigimo tvarka
-            1. Zonos steigimo
-iniciatoriais gali būti Respublikos miestų ir rajonų savivaldybės ir apskritys,
-kurios Lietuvos Respublikos Vyriausybei pateikia pasiūlymą įsteigti zoną. Šiame
-siūlyme turi būti:
-            nurodyta zonos veiklos rūšis
-(rūšys);
-            zonos teritorinių ribų
-aprašymas ir jos teritorijos planas;
-            apskrities viršininko
-pritarimas išnuomoti zonai skiriamą teritoriją, suderintas su vietos
-savivaldybe;
-            žinios apie zonos
-funkcionavimui reikalingą infrastruktūrą, nurodant objektus, komunikacijas ir
-preliminarius jų įrengimo kaštus;
-            zonos įstatymo projektas.
+1. Zonos
+steigimo iniciatoriai gali būti savivaldybių tarybos ir Lietuvos Respublikos
+ūkio ministerija, kurios Lietuvos Respublikos Vyriausybei pateikia siūlymą
+įsteigti zoną. Šiame siūlyme turi būti:
+nurodyta zonos
+veiklos rūšis (rūšys);
+zonos
+teritorinių ribų aprašymas ir jos teritorijos planas;
+subjekto, kuriam
+valstybinė žemė yra perduota patikėjimo teise ar kuriam žemė priklauso
+nuosavybės teise, pritarimas išnuomoti zonai skiriamą teritoriją;
+žinios apie
+zonos funkcionavimui reikalingą infrastruktūrą, nurodant objektus,
+komunikacijas ir preliminarius jų įrengimo kaštus;
+zonos įstatymo projektas.
 2. Zona steigiama Lietuvos Respublikos įstatymu.
 Įstatyme turi būti nustatytos zonos teritorijos ribos (jei įstatyme nenustatyta
 kitaip), zonos veiklos rūšis (rūšys), zonos veiklos terminas, konkurso sąlygos
@@ -237,10 +238,10 @@ zonos valdymo bendrovės likvidavimo, nelikviduojant zonos, bei naujos bendrovė
 suformavimo tvarka, svarbių valstybės (savivaldybių) objektų santykių su zonos
 valdymo bendrove dėl šių objektų naudojimo zonai aptarnauti pagrindai,
 rinkliavų iš zonos įmonių bendriems zonos reikalams nustatymo tvarka.
-            3. Lietuvos Respublikos Seimui
-priėmus įstatymą dėl zonos steigimo, Lietuvos Respublikos Vyriausybė priima
-sprendimą dėl tarptautinio konkurso geriausiam zonos verslo planui ir zonos
-statutui parengti bei steigėjų grupei parinkti.
+            3. Lietuvos Respublikos
+Seimui priėmus įstatymą dėl zonos steigimo, Lietuvos Respublikos Vyriausybė
+priima sprendimą dėl tarptautinio konkurso geriausiam zonos verslo planui ir
+zonos statutui parengti bei steigėjų grupei parinkti.
             Tarptautinį konkursą
 organizuoja Lietuvos Respublikos Vyriausybės įgaliota institucija, o konkurso
 komisiją tvirtina Lietuvos Respublikos Vyriausybė.
@@ -264,6 +265,7 @@ VIII-320,
 97.06.26, Žin., 1997, Nr.65-1547 (97.07.09)
 [Nr. IX-668](../../pakeitimai/2001/IX-668.md), 2001-12-18, Žin., 2001, Nr. 112-4084 (2001-12-30)
 [Nr. IX-2014](../../pakeitimai/2004/IX-2014.md), 2004-02-12, Žin., 2004, Nr. 32-1006 (2004-02-28)
+[Nr. XI-737](../../pakeitimai/2010/XI-737.md), 2010-04-13, Žin., 2010, Nr. 48-2287 (2010-04-27)
 
 III SKYRIUS.
 LAISVOSIOS EKONOMINĖS ZONOS VALDYMAS
@@ -334,11 +336,11 @@ galiojančių Lietuvos Respublikos įstatymų ir teisės aktų, zonos statuto, z
 valdymo bendrovės įstatų;
 organizuoti
 zonos ūkinę veiklą;
-užtikrinti, kad zonoje registruoti
-ūkio subjektai laikytųsi zonos statuto, neužsiimtų veikla, draudžiama Lietuvos
-Respublikos įstatymų, veiktų pagal sutartyje nustatytas sąlygas, laikytųsi
-Lietuvos Respublikos aplinkos apsaugos įstatymo bei kitų teisės aktų aplinkos
-apsaugos srityje reikalavimų;
+užtikrinti, kad zonoje
+registruoti ūkio subjektai laikytųsi zonos statuto, neužsiimtų veikla,
+draudžiama Lietuvos Respublikos įstatymų, veiktų pagal sutartyje nustatytas
+sąlygas, laikytųsi Lietuvos Respublikos aplinkos apsaugos įstatymo bei kitų
+teisės aktų aplinkos apsaugos srityje reikalavimų;
 užtikrinti laisvųjų teritorijų ribų
 apsaugą ir sudaryti sąlygas Lietuvos Respublikos muitinės darbui laisvųjų teritorijų muitinės
 kontrolės postuose;
@@ -584,8 +586,8 @@ VII SKYRIUS.
 ATVYKIMAS Į LAISVĄJĄ EKONOMINĘ ZONĄ
 
             26
-straipsnis. (Neteko
-galios nuo 2004 m. gegužės 1 d.)
+straipsnis.
+Neteko galios nuo 2004 m. gegužės 1 d.
 Straipsnio
 pakeitimai:
 [Nr. IX-2014](../../pakeitimai/2004/IX-2014.md), 2004-02-12, Žin., 2004, Nr. 32-1006 (2004-02-28)
@@ -670,7 +672,7 @@ Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS PREZIDENTAS
 ALGIRDAS BRAZAUSKAS
 
-__________
+_____________
 
 Pakeitimai:
 
@@ -776,10 +778,17 @@ Respublikos Seimas, Įstatymas
 LAISVŲJŲ
 EKONOMINIŲ ZONŲ PAGRINDŲ ĮSTATYMO 15 IR 17 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
+13.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-737](../../pakeitimai/2010/XI-737.md), 2010-04-13, Žin., 2010, Nr. 48-2287 (2010-04-27)
+LAISVŲJŲ
+EKONOMINIŲ ZONŲ PAGRINDŲ ĮSTATYMO 9 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
-Redagavo:
-Aušrinė Trapinskienė (2004-11-30)
+Redagavo
+Aušrinė Trapinskienė (2010-04-27)
 
 autrap@lrs.lt
