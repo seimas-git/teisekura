@@ -97,7 +97,9 @@ MELIORACIJOS PROJEKTAVIMAS, STATYBA, EKSPERTIZĖ, MELIORUOTOS ŽEMĖS IR MELIORA
 
 2. Melioracijos statinių projektų, įrašytų į valstybės investicijų programą arba finansuojamų iš Europos Sąjungos struktūrinių ar kitų fondų, ekspertizė privaloma.
 
-3. Melioracijos statinių projektavimą, melioracijos statinių ir jų projektų ekspertizę (išskyrus avarinių gedimų šalinimo darbus), melioracijos statinių statybą turi teisę atlikti įmonė, turinti Žemės ūkio ministerijos išduotą ar pripažintą kvalifikacinį atestatą verstis konkrečia technine veikla.
+3. Melioracijos statinių projektavimą, melioracijos statinių ir jų projektų ekspertizę (išskyrus avarinių gedimų šalinimo darbus), melioracijos statinių statybą turi teisę atlikti Lietuvos Respublikos ar Europos Sąjungos valstybės narės ar kitos Europos ekonominės erdvės valstybės (toliau – valstybė narė) pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktų jam suteiktomis judėjimo valstybėse narėse teisėmis, arba Lietuvos Respublikoje ar valstybėje narėje įsteigtas juridinis asmuo ar kita organizacija, taip pat jų filialai, turintys Žemės ūkio ministerijos išduotą arba pripažintą kvalifikacinį atestatą verstis konkrečia technine veikla. Kvalifikacinis atestatas verstis konkrečia technine veikla išduodamas arba pripažįstamas Reglamentuojamų profesinių kvalifikacijų pripažinimo įstatyme nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XI-787](../../pakeitimai/2010/XI-787.md), 2010-04-27, Žin., 2010, Nr. 54-2650 (2010-05-11), i. k. 1101010ISTA00XI-787
 
 9 straipsnis. Melioruotos žemės ir melioracijos statinių apskaita
 
@@ -144,3 +146,8 @@ Lietuvos Respublikos melioracijos įstatymo 5 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2009](../../pakeitimai/2004/IX-2009.md), 2004-02-05, Žin., 2004, Nr. 28-877 (2004-02-21), i. k. 1041010ISTA0IX-2009
 Lietuvos Respublikos melioracijos įstatymo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-787](../../pakeitimai/2010/XI-787.md), 2010-04-27, Žin., 2010, Nr. 54-2650 (2010-05-11), i. k. 1101010ISTA00XI-787
+Lietuvos Respublikos melioracijos įstatymo 7 ir 8 straipsnių pakeitimo įstatymas
