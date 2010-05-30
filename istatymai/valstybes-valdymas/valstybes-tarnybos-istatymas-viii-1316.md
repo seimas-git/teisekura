@@ -1613,14 +1613,38 @@ buvimas tarnybos (darbo) metu neblaiviam
 ar apsvaigusiam nuo narkotinių ar toksinių medžiagų, jei valstybės tarnautojo
 elgesys įžeidžia žmogaus orumą ar diskredituoja valstybės ir savivaldybės institucijos
 ir įstaigos autoritetą;
+8 punkto
+redakcija iki 2010 m. liepos 1 d.
 8)
+kiti nusižengimai, kuriais šiurkščiai nusižengiama valstybės tarnautojo
+pareigoms ar valstybės tarnautojo etikos principams.
+6 dalis
+papildoma naujais 8 ir 9 punktais, buvęs 8 punktas laikomas 10 punktu nuo 2010
+m. liepos 1 d.:
+8)
+valstybės ar savivaldybės lėšų ir turto apskaitos pažeidimas, turėjęs
+reikšmingos įtakos valstybės ar savivaldybės institucijos ar įstaigos
+finansinių ir biudžeto vykdymo ataskaitų rinkinių, konsoliduotųjų ataskaitų
+rinkinių ir (ar) kitų ataskaitų duomenų teisingumui, ar reikšmingas valstybės
+ar savivaldybės lėšų ir turto valdymo, naudojimo ir disponavimo jais teisėtumo
+pažeidimas, nustatytas valstybės kontrolieriaus ar jo pavaduotojo arba
+savivaldybės kontrolieriaus sprendimu;
+9)
+įsiteisėjusių teismo sprendimų, susijusių su valstybės tarnautojo pareigomis ir
+jų atlikimu, nevykdymas;
+10)
 kiti nusižengimai, kuriais šiurkščiai nusižengiama valstybės tarnautojo
 pareigoms ar valstybės tarnautojo etikos principams.
 Straipsnio
 pakeitimai:
-[Nr. IX-1694](../../pakeitimai/2003/IX-1694.md), 2003-07-04, Žin., 2003, Nr. 73-3358 (2003-07-23)
+[Nr. IX-1694](../../pakeitimai/2003/IX-1694.md), 2003-07-04,
+Žin., 2003, Nr. 73-3358 (2003-07-23)
+[Nr. XI-811](../../pakeitimai/2010/XI-811.md), 2010-05-13, Žin., 2010, Nr.
+63-3090 (2010-05-31)
 
 30 straipsnis. Tarnybinių nuobaudų skyrimas
+1 dalies
+redakcija iki 2010 m. liepos 1 d.:
 1. Tarnybinė nuobauda turi būti paskirta ne
 vėliau kaip per vieną mėnesį nuo tarnybinio nusižengimo paaiškėjimo
 dienos, neįskaitant laiko, kurį valstybės tarnautojas nebuvo darbe dėl ligos,
@@ -1628,16 +1652,44 @@ buvo komandiruotėje arba atostogavo, o iškėlus baudžiamąją bylą arba atli
 tarnybinį ar kitą kompetentingos institucijos patikrinimą – ne vėliau kaip per
 du mėnesius nuo baudžiamosios bylos nutraukimo arba teismo nuosprendžio
 įsiteisėjimo dienos, tarnybinio ar kito kompetentingos institucijos patikrinimo
-užbaigimo dienos. Tarnybinio nusižengimo tyrimas pradedamas valstybės
-tarnautoją į pareigas priėmusio asmens arba, jeigu valstybės tarnautoją į
-pareigas priima Vyriausybė, savivaldybės taryba, – Ministro
-Pirmininko, savivaldybės mero iniciatyva arba kai jie gauna oficialią informaciją
+užbaigimo dienos. Tarnybinio nusižengimo tyrimas pradedamas valstybės tarnautoją
+į pareigas priėmusio asmens arba, jeigu valstybės tarnautoją į pareigas priima
+Vyriausybė, savivaldybės taryba, – Ministro Pirmininko,
+savivaldybės mero iniciatyva arba kai jie gauna oficialią informaciją
 apie valstybės tarnautojo tarnybinį nusižengimą. Negalima skirti tarnybinės
 nuobaudos, jei praėjo 6 mėnesiai nuo nusižengimo padarymo dienos, išskyrus
 atvejus, kai tarnybinis nusižengimas nustatomas atliekant auditą, piniginių ar
 kitokių vertybių reviziją (inventorizaciją) arba tarnybinį ar kitą
 kompetentingos institucijos patikrinimą. Šiais atvejais tarnybinė nuobauda turi
 būti skiriama ne vėliau kaip per trejus metus nuo nusižengimo padarymo dienos.
+1 dalies
+redakcija nuo 2010 m. liepos 1 d.:
+1. Tarnybinė
+nuobauda turi būti paskirta ne vėliau kaip per vieną mėnesį nuo tarnybinio
+nusižengimo paaiškėjimo dienos, neįskaitant laiko, kurį valstybės tarnautojas
+nebuvo darbe dėl ligos, buvo komandiruotėje arba atostogavo, o iškėlus
+baudžiamąją bylą arba Seimo kontrolieriui atliekant tyrimą, taip pat atliekant
+tarnybinį ar kitą kompetentingos institucijos patikrinimą – ne vėliau kaip per
+du mėnesius nuo baudžiamosios bylos nutraukimo arba teismo nuosprendžio
+įsiteisėjimo dienos, Seimo kontrolieriaus pažymos surašymo, tarnybinio ar kito
+kompetentingos institucijos patikrinimo užbaigimo dienos. Tarnybinio
+nusižengimo tyrimas pradedamas valstybės tarnautoją į pareigas priėmusio asmens
+arba, jeigu valstybės tarnautoją į pareigas priima Vyriausybė, savivaldybės
+taryba, – Ministro Pirmininko, savivaldybės mero iniciatyva arba kai jie gauna
+oficialią informaciją apie valstybės tarnautojo tarnybinį nusižengimą. Jeigu
+įsiteisėjusiame teismo sprendime konstatuota, kad valstybės ar savivaldybės
+institucija ar įstaiga pažeidė įstatymus ar kitus teisės aktus, šioje valstybės
+ar savivaldybės institucijoje ar įstaigoje turi būti pradėtas valstybės
+tarnautojų, dėl kurių galimos kaltės buvo padaryti įsiteisėjusiame teismo
+sprendime konstatuoti įstatymų ar kitų teisės aktų pažeidimai, tarnybinio
+nusižengimo tyrimas. Negalima skirti tarnybinės nuobaudos, jeigu nuo
+nusižengimo padarymo dienos praėjo 6 mėnesiai, išskyrus atvejus, kai tarnybinis
+nusižengimas nustatomas atliekant auditą, piniginių ar kitokių vertybių
+reviziją (inventorizaciją) arba kai Seimo kontrolierius atlieka tyrimą, taip
+pat kai atliekamas tarnybinis ar kitas kompetentingos institucijos
+patikrinimas. Šiais atvejais tarnybinė nuobauda turi būti skiriama ne vėliau
+kaip per trejus metus nuo nusižengimo padarymo dienos.
+
 2. (Neteko galios)
 3. Už vieną tarnybinį nusižengimą galima skirti tik vieną
 tarnybinę nuobaudą.
@@ -1661,6 +1713,8 @@ pakeitimai:
 [Nr. IX-2351](../../pakeitimai/2004/IX-2351.md), 2004-07-13, Žin., 2004, Nr. 116-4323 (2004-07-27)
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
+[Nr. XI-811](../../pakeitimai/2010/XI-811.md), 2010-05-13, Žin., 2010, Nr.
+63-3090 (2010-05-31)
 
 31 straipsnis. Tarnybinės nuobaudos išnykimas
 1. Valstybės tarnautojas laikomas nebaustu tarnybine
@@ -1669,6 +1723,10 @@ nuobauda, kai po tarnybinės nuobaudos paskyrimo datos praėjo vieneri metai.
 sprendimu gali būti panaikinta anksčiau, negu sueis šio straipsnio 1 dalyje
 nustatytas terminas arba kai valstybės tarnautojas gauna valstybės
 apdovanojimą.
+Straipsnio
+pakeitimai:
+[Nr. XI-811](../../pakeitimai/2010/XI-811.md), 2010-05-13, Žin., 2010, Nr.
+63-3090 (2010-05-31)
 
 31(1)
 straipsnis. Atsakomybė už neteisėtą sprendimą neleisti valstybės tarnautojui
@@ -1676,8 +1734,8 @@ dirbti kito darbo arba neteisėtą sprendimą leisti valstybės tarnautojui dirb
 kitą darbą
 1. Valstybės ar savivaldybės
 institucija ar įstaiga turi atlyginti valstybės tarnautojui neteisėtu sprendimu
-neleisti valstybės tarnautojui dirbti kito darbo padarytą žalą. Žala, atsiradusi dėl šio sprendimo, atlyginama Civilinio
-kodekso nustatyta tvarka.
+neleisti valstybės tarnautojui dirbti kito darbo padarytą žalą. Žala, atsiradusi dėl šio sprendimo, atlyginama
+Civilinio kodekso nustatyta tvarka.
 2. Sprendimą priėmusio asmens
 padarytą žalą atlyginusi valstybės ar savivaldybės institucija ar įstaiga turi
 regreso teisę reikalauti iš žalą padariusio sprendimą priėmusio asmens tokio
@@ -1702,8 +1760,8 @@ tiesioginę materialinę žalą.
 dalyje nurodytą žalą, jeigu ją padarė atlikdamas vidaus administravimo
 veiklą, tačiau atlygintinos žalos dydis negali viršyti 6 vidutinių valstybės
 tarnautojo darbo užmokesčių.
-3. Valstybės ir savivaldybės institucijai ir
-įstaigai padarytą žalą valstybės tarnautojas gali atlyginti savo noru.
+3. Valstybės ir savivaldybės institucijai ir įstaigai
+padarytą žalą valstybės tarnautojas gali atlyginti savo noru.
 4. Jei valstybės tarnautojas gera valia šalių susitarimu
 žalos neatlygino natūra ar pinigais, padarytos žalos atlyginimas gali būti tą
 valstybės tarnautoją į pareigas priėmusio asmens sprendimu išskaitomas iš
@@ -1725,6 +1783,9 @@ reikalavimo) teisė į žalą padariusį valstybės tarnautoją
 1. Žala, atsiradusi dėl valstybės ir savivaldybės institucijos ir
 įstaigos neteisėtų veiksmų, atlyginama Civilinio kodekso nustatyta
 tvarka.
+
+2 dalies
+redakcija iki 2010 m. liepos 1 d.:
 2. Valstybės
 tarnautojo padarytą žalą atlyginusi valstybės ar savivaldybės institucija
 ar įstaiga turi regreso teisę reikalauti iš žalą padariusio valstybės
@@ -1732,6 +1793,19 @@ tarnautojo tokio dydžio žalos atlyginimo, kiek ji sumokėjo, bet ne daugiau ka
 9 vidutinių valstybės tarnautojo darbo užmokesčių. Žalos atlyginimas išieškomas
 iš valstybės tarnautojo darbo užmokesčio ir negali viršyti 20 procentų
 valstybės tarnautojui priklausančio per mėnesį mokėti darbo užmokesčio.
+2 dalies
+redakcija nuo 2010 m. liepos 1 d.:
+2.
+Valstybės tarnautojo padarytą žalą atlyginusi valstybės ar savivaldybės
+institucija ar įstaiga turi regreso teisę reikalauti iš žalą padariusio
+valstybės tarnautojo tokio dydžio žalos atlyginimo, kiek ji sumokėjo, bet ne
+daugiau kaip 9 vidutinių valstybės tarnautojo darbo užmokesčių. Jeigu valstybės
+tarnautojas žalą padarė tyčia, valstybės ar savivaldybės institucija ar įstaiga
+į padariusį žalą valstybės tarnautoją turi tokio dydžio regreso teisę, kiek ji
+sumokėjo žalos atlyginimo. Žalos atlyginimas išieškomas iš valstybės tarnautojo
+darbo užmokesčio ir negali viršyti 20 procentų valstybės tarnautojui
+priklausančio per mėnesį mokėti darbo užmokesčio.
+
 3.
 Kolegialios valstybės ar savivaldybės institucijos vadovas ir nariai privalo
 solidariai atlyginti valstybės ir savivaldybės institucijai ir įstaigai žalą,
@@ -1739,10 +1813,10 @@ padarytą dėl kolegialios institucijos sprendimų, priimtų pažeidžiant Lietu
 Respublikos įstatymus ir kitus teisės aktus. Nuo pareigos atlyginti žalą
 atleidžiami tie asmenys, kurie balsavo prieš tokį sprendimą arba nedalyvavo
 posėdyje jį priimant ir per 7 dienas po to, kai sužinojo ar turėjo sužinoti
-apie tokį sprendimą, įteikė institucijos vadovui rašytinį pareiškimą. Kolegialios
-valstybės ar savivaldybės institucijos vadovo ir nario atsistatydinimas ar
-atšaukimas iš pareigų neatleidžia jų nuo padarytos dėl jų kaltės žalos
-atlyginimo. Ginčus dėl žalos atlyginimo sprendžia teismas.
+apie tokį sprendimą, įteikė institucijos vadovui rašytinį pareiškimą.
+Kolegialios valstybės ar savivaldybės institucijos vadovo ir nario
+atsistatydinimas ar atšaukimas iš pareigų neatleidžia jų nuo padarytos dėl jų kaltės
+žalos atlyginimo. Ginčus dėl žalos atlyginimo sprendžia teismas.
 
 34 straipsnis. Nušalinimas nuo pareigų
 1.
@@ -2077,8 +2151,8 @@ darbo užmokestis:
 sprendimu yra pasiųsti į šio Įstatymo nustatytą mokymą (išskyrus šio
 Įstatymo 43 straipsnio 6 dalyje nustatytą atvejį);
 2) kai valstybės tarnautojai yra išsiųsti į
-tarnybinę komandiruotę, – darbo dienomis komandiruotėje bei komandiruotės metu kelionėje
-išbūtą laiką;
+tarnybinę komandiruotę, – darbo dienomis komandiruotėje bei komandiruotės metu
+kelionėje išbūtą laiką;
 3) kai valstybės tarnautojai pagal kvietimą ar
 šaukimą yra išvykę į teismą arba į teisėsaugos ar kontrolės (priežiūros)
 funkcijas atliekančias institucijas;
@@ -2287,8 +2361,8 @@ formavimas. Pradėję eiti pareigas karjeros valstybės tarnautojai, kurie prie�
 tai nėra išklausę įvadinio mokymo programų, per metus nuo priėmimo į pareigas
 dienos privalo jas išklausyti;
 2) kvalifikacijos tobulinimas – tęstinės studijos,
-specialių profesinių žinių plėtimas, valstybės valdymo ir administravimo įgūdžių
-bei gebėjimų tobulinimas paties valstybės tarnautojo arba valstybės ar
+specialių profesinių žinių plėtimas, valstybės valdymo ir administravimo
+įgūdžių bei gebėjimų tobulinimas paties valstybės tarnautojo arba valstybės ar
 savivaldybės institucijos ar įstaigos iniciatyva per visą tarnybos einant
 pareigas arba siekiant aukštesnių valstybės tarnautojo pareigų laiką. Valstybės
 tarnautojai, pradėję eiti 18–20 kategorijų pareigas bei žemesnės kategorijos
@@ -4845,8 +4919,8 @@ valdybos viršininko pavaduotojas,
 eskadrilės vado pavaduotojas,
 dalinio
   vado pavaduotojas, skyriaus viršininkas
-(taikoma struktūriniam padaliniui, nesančiam
-  kitame struktūrinia-me padalinyje),
+(taikoma struktūriniam padaliniui,
+  nesančiam kitame struktūrinia-me padalinyje),
 komisariato
   viršininkas (taikoma ne įstaigos vadovui),
 biuro
@@ -5874,6 +5948,15 @@ STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas, išskyrus 4 straipsnį, įsigalioja 2009 m. gruodžio 28 d.
 
+51.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-811](../../pakeitimai/2010/XI-811.md), 2010-05-13, Žin., 2010, Nr.
+63-3090 (2010-05-31)
+VALSTYBĖS
+TARNYBOS ĮSTATYMO 29, 30, 33 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+Šis įstatymas, išskyrus 4 straipsnį,
+įsigalioja 2010 m. liepos 1 d.
+
 ***
 Pabaiga ***
 
@@ -5889,12 +5972,11 @@ Respublikos Konstitucinis Teismas, Nutarimas
 DĖL
 KAI KURIŲ TEISĖS AKTŲ, KURIAIS REGULIUOJAMI VALSTYBĖS TARNYBOS IR SU JA SUSIJĘ
 SANTYKIAI, ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI IR ĮSTATYMAMS
-Šio
-nutarimo atitaisymas skelbtas:
+Šio nutarimo atitaisymas skelbtas:
 Žin., 2011, Nr. 33 (2011-03-19)
 
 *** Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė (2009-12-29)
+Redagavo Aušrinė Trapinskienė (2010-06-01)
 
 autrap@lrs.lt
