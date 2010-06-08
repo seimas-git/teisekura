@@ -138,7 +138,9 @@ Straipsnio dalies pakeitimai:
 
 10. Atsisakymas išduoti licenciją turi būti motyvuotas ir negali būti grindžiamas praktikos netikslingumu.
 
-11. Licencijas išduodanti institucija savo sprendimus išduoti licenciją, sustabdyti licencijos galiojimą, panaikinti licencijos galiojimo sustabdymą, panaikinti licencijos galiojimą skelbia „Valstybės žinių“ priede „Informaciniai pranešimai“.
+11. Licencijas išduodanti institucija informaciją apie savo sprendimus išduoti licenciją, sustabdyti licencijos galiojimą, panaikinti licencijos galiojimo sustabdymą, panaikinti licencijos galiojimą skelbia savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-884](../../pakeitimai/2010/XI-884.md), 2010-06-08, Žin., 2010, Nr. 71-3556 (2010-06-19), i. k. 1101010ISTA00XI-884
 
 12. Licencijas išduodanti institucija apie priimtą sprendimą dėl licencijos išdavimo, atsisakymo išduoti, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ar licencijos galiojimo panaikinimo privalo pranešti registro tvarkytojui registro nuostatų nustatyta tvarka.
 
@@ -307,3 +309,8 @@ Lietuvos Respublikos medicinos praktikos įstatymo, Odontologijos praktikos įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1376](../../pakeitimai/2007/X-1376.md), 2007-12-13, Žin., 2007, Nr. 138-5642 (2007-12-29), i. k. 1071010ISTA00X-1376
 Lietuvos Respublikos medicinos praktikos įstatymo 1, 2, 3, 4 straipsnių ir priedo pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-884](../../pakeitimai/2010/XI-884.md), 2010-06-08, Žin., 2010, Nr. 71-3556 (2010-06-19), i. k. 1101010ISTA00XI-884
+Lietuvos Respublikos medicinos praktikos įstatymo 4 straipsnio pakeitimo įstatymas
