@@ -103,7 +103,9 @@ Papildyta straipsnio dalimi:
 
 7. Licencijavimo institucija duomenis apie licencijos išdavimą, atsisakymą išduoti licenciją, licencijos galiojimo sustabdymą, licencijos galiojimo sustabdymo panaikinimą, licencijos galiojimo panaikinimą, licencijos duomenų tikslinimą, dublikato išdavimą ir kitus su licencijuojama veikla susijusius duomenis įrašo į Sveikatos priežiūros ir farmacijos specialistų praktikos licencijų registro (toliau – Registras) duomenų bazę Registro nuostatų nustatyta tvarka.
 
-8. Licencijavimo institucija informaciją apie sprendimus išduoti licenciją, sustabdyti licencijos galiojimą, panaikinti licencijos galiojimo sustabdymą arba panaikinti licencijos galiojimą skelbia leidinio „Valstybės žinios“ priede „Informaciniai pranešimai“ ir interneto svetainėje.
+8. Licencijavimo institucija informaciją apie sprendimus išduoti licenciją, sustabdyti licencijos galiojimą, panaikinti licencijos galiojimo sustabdymą arba panaikinti licencijos galiojimą skelbia savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-885](../../pakeitimai/2010/XI-343.md), 2010-06-08, Žin., 2010, Nr. 71-3557 (2010-06-19), i. k. 1101010ISTA00XI-885
 
 9. Licencijavimo institucija motyvuotą sprendimą dėl licencijos išdavimo ar atsisakymo ją išduoti priima ne vėliau kaip per 30 dienų nuo visų dokumentų gavimo dienos.
 
