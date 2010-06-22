@@ -70,7 +70,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 2) žuvų ištekliams atkurti ir saugoti – įplaukos pagal 3 straipsnio 5, 6 ir 7 punktus;
 
-3) medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo priemonėms; medžioklėtvarkos projektams rengti; medžiojamųjų gyvūnų ir medžioklės moksliniams tyrimams; medžiojamųjų gyvūnų, saugomų pagal Europos Sąjungos teisės aktų reikalavimus, monitoringui; priemonėms prieš brakonieriavimą; medžioklės plėtrą skatinančioms bei medžioklės kultūrą ir tradicijas puoselėjančioms priemonėms; retų ir nykstančių rūšių laukinių gyvūnų ir medžiojamųjų gyvūnų, kurių medžioklė uždrausta ištisus metus, padarytai žalai žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams kompensuoti bei šių gyvūnų daromos žalos prevencijos priemonėms – įplaukos pagal 3 straipsnio 8 punktą;
+3) medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo priemonėms; medžioklėtvarkos projektams rengti; medžiojamųjų gyvūnų ir medžioklės moksliniams tyrimams; medžiojamųjų gyvūnų, saugomų pagal Europos Sąjungos teisės aktų reikalavimus, monitoringui; priemonėms prieš brakonieriavimą; medžioklės plėtrą skatinančioms bei medžioklės kultūrą ir tradicijas puoselėjančioms priemonėms; griežtai saugomų rūšių laukinių gyvūnų ir medžiojamųjų gyvūnų, kurių medžioklė uždrausta ištisus metus, padarytai žalai žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams kompensuoti bei šių gyvūnų daromos žalos prevencijos priemonėms – įplaukos pagal 3 straipsnio 8 punktą;
+Straipsnio punkto pakeitimai:
+[Nr. XI-922](../../pakeitimai/2010/XI-922.md), 2010-06-22, Žin., 2010, Nr. 81-4220 (2010-07-10), i. k. 1101010ISTA00XI-922
 
 4) aplinkos apsaugos, gamtos išteklių naudojimo ir jų gausinimo programoms, schemoms, planams, įstatymų ir kitų teisės aktų projektams rengti;
 
@@ -125,3 +127,8 @@ Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 3 ir 4 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1728](../../pakeitimai/2008/X-1728.md), 2008-09-22, Žin., 2008, Nr. 117-4444 (2008-10-11), i. k. 1081010ISTA00X-1728
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 3 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-922](../../pakeitimai/2010/XI-922.md), 2010-06-22, Žin., 2010, Nr. 81-4220 (2010-07-10), i. k. 1101010ISTA00XI-922
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 4 straipsnio pakeitimo įstatymas
