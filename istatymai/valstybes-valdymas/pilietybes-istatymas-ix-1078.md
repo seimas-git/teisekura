@@ -7,7 +7,7 @@ PILIETYBĖS
 2002 m. rugsėjo 17 d. Nr. IX-1078
 Vilnius
 Nauja įstatymo redakcija (galioja
-iki 2010 m. liepos 1 d.):
+iki 2011 m. sausio 1 d.):
 [Nr. X-1709](../../pakeitimai/2008/X-1709.md), 2008-07-15, Žin., 2008, Nr. 83-3293 (2008-07-22)
 I SKYRIUS
 BENDROSIOS NUOSTATOS
@@ -779,18 +779,26 @@ Respublikos Seimas, Įstatymas
 PILIETYBĖS
 ĮSTATYMO PAKEITIMO ĮSTATYMAS
 Nauja įstatymo redakcija
-Šis įstatymas galioja iki 2010 m. liepos
+Šis įstatymas galioja iki 2011 m. sausio
 1 d.
 Įstatymo galiojimas pakeistas:
+1.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-508](../../pakeitimai/2009/XI-508.md), 2009-12-01, Žin., 2009, Nr. 147-6551 (2009-12-12)
 PILIETYBĖS
 ĮSTATYMO PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+2.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-910](../../pakeitimai/2010/XI-910.md), 2010-06-18, Žin., 2010, Nr. 75-3794 (2010-06-29)
+PILIETYBĖS ĮSTATYMO PAKEITIMO
+ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 6.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-205](../../pakeitimai/2009/XI-205.md), 2009-03-19, Žin., 2009, Nr. 38-1444 (2009-04-04)
+[Nr. XI-205](../../pakeitimai/2009/XI-205.md), 2009-03-19,
+Žin., 2009, Nr. 38-1444 (2009-04-04)
 PILIETYBĖS ĮSTATYMO 15 STRAIPSNIO
 PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
@@ -809,9 +817,10 @@ DĖL
 TEISĖS AKTŲ, REGULIUOJANČIŲ LIETUVOS RESPUBLIKOS PILIETYBĖS SANTYKIUS, NUOSTATŲ
 ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 
-*** Pabaiga ***
+***
+Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė
-(2009-12-14)
+Redagavo
+Aušra Bodin (2010-06-29)
 
-autrap@lrs.lt
+aubodi@lrs.lt
