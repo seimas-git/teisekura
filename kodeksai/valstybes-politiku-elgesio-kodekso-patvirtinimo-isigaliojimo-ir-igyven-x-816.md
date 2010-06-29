@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2006, Nr. 102-3938, i. k. 1061010ISTA000X-816
+
 LIETUVOS RESPUBLIKOS VALSTYBĖS POLITIKŲ ELGESIO KODEKSO PATVIRTINIMO, ĮSIGALIOJIMO IR ĮGYVENDINIMO Į S T A T Y M A S
 
 2006 m. rugsėjo 19 d. Nr. X-816
@@ -68,7 +70,9 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS POLITIKŲ ELGESIO  KODEKSAS
 
 1. Šis kodeksas taikomas valstybės politikams, išskyrus Respublikos Prezidentą ir Europos Parlamento narius.
 
-2. Europos Parlamento nariams šis kodeksas yra taikomas tiek, kiek jų elgesio nereglamentuoja Europos Parlamento priimti teisės aktai ir Lietuvos Respublikos įstatymai bei kiti teisės aktai.
+2. Europos Parlamento nariams kaip valstybės politikams šis kodeksas yra taikomas tiek, kiek jų veiksmų nereglamentuoja Europos Sąjungos teisės aktai ir Lietuvos Respublikos įstatymai bei kiti teisės aktai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-900](../pakeitimai/2010/XI-900.md), 2010-06-15, Žin., 2010, Nr. 76-3866 (2010-06-30), i. k. 1101010ISTA00XI-900
 
 3. Kandidatams į valstybės politikus šis kodeksas yra taikomas tiek, kiek įstatymuose nustatyta pareiga deklaruoti savo privačius interesus.
 
@@ -209,3 +213,10 @@ Vyriausioji tarnybinės etikos komisija:
 4. Komisijos priimti sprendimai yra vieši ir turi būti skelbiami „Valstybės žinių“ priede „Informaciniai pranešimai“ ir institucijos, kurioje politikas eina pareigas, interneto tinklalapyje ir informaciniame leidinyje, jeigu toks leidinys yra leidžiamas.
 
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-900](../pakeitimai/2010/XI-900.md), 2010-06-15, Žin., 2010, Nr. 76-3866 (2010-06-30), i. k. 1101010ISTA00XI-900
+Lietuvos Respublikos valstybės politikų elgesio kodekso 3 straipsnio pakeitimo įstatymas
