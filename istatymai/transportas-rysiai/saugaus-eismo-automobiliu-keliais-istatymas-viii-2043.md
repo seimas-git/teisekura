@@ -7,9 +7,8 @@ SAUGAUS EISMO AUTOMOBILIŲ KELIAIS
 ĮSTATYMAS
 2000 m. spalio 12 d. Nr. VIII-2043
 Vilnius
-Nauja įstatymo redakcija nuo 2008 m. liepos 1 d. (25 straipsnio 6 dalis įsigalioja nuo 2009 m. liepos 1 d.):
-[Nr. X-1337](../../pakeitimai/2007/X-1337.md), 2007-11-22,
-Žin., 2007, Nr. 128-5213 (2007-12-07)
+Nauja įstatymo redakcija nuo 2008 m. liepos 1 d. (25 straipsnio 6 dalis įsigaliojo nuo 2009 m. liepos 1 d.):
+[Nr. X-1337](../../pakeitimai/2007/X-1337.md), 2007-11-22, Žin., 2007, Nr. 128-5213 (2007-12-07)
 
 PIRMASIS SKIRSNIS
 Bendrosios nuostatos
@@ -29,18 +28,14 @@ turtą, gerinti transporto ir pėsčiųjų eismo sąlygas.
 2.
 Reikalavimus keliams, jų projektavimui, tiesimui ir priežiūrai, kelio
 statiniams, įrenginiams, techninėms eismo reguliavimo priemonėms ir su tuo
-susijusias kelių savininkų bei kitų institucijų pareigas nustato Kelių įstatymas.
-
+susijusias kelių savininkų bei kitų institucijų pareigas nustato Kelių
+įstatymas.
 3.
 Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais
 šio įstatymo priede.
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
-1. Antikvarinė
-motorinė transporto priemonė – prieš 50 metų ar anksčiau
-sukurta transporto priemonė ar jos dalys, nesvarbu, kokia jų išliekamoji
-kultūrinė vertė.
-2.
+1.
 Automagistralė – specialiai motorinių transporto priemonių eismui suprojektuotas ir
 nutiestas kelias, kuris nėra skirtas įvažiuoti į šalia esančias teritorijas
 arba iš jų išvažiuoti ir kuris:
@@ -52,75 +47,79 @@ važiuoti nenumatyta skiriamąja juosta arba išimtiniais atvejais kitais būdai
 viename lygyje nekerta jokio kelio, geležinkelio bėgių arba pėsčiųjų tako;
 3) pažymėtas kelio
 ženklu „Automagistralė“.
-3.
+2.
 Automobilis – bet kokia motorinė transporto priemonė, skirta važiuoti keliu,
 vežti krovinius ir (ar) keleivius arba vilkti kitas transporto priemones. Prie
 automobilių taip pat priskiriami troleibusai, nebėginės elektrinės transporto
 priemonės, kurioms energija tiekiama elektros laidais. Prie automobilių
 nepriskiriami motociklai, lengvieji keturračiai motociklai, keturračiai
 motociklai, mopedai, traktoriai ir savaeigės mašinos.
-4. Automobilių
+3. Automobilių
 kelias – visas viešajam eismui naudojamo kelio ar gatvės ploto paviršius.
-5.
+4.
 Bėginė transporto priemonė – geležinkelių ar kita bėgiais judanti
 transporto priemonė.
-6.
+5.
 Blogas matomumas – meteorologinių ar kitų reiškinių lemiamas kelio
 matomumas mažesniu kaip 300 m atstumu, neatsižvelgiant į kelio parametrus.
-7.
+6.
 Didžiausioji leidžiamoji masė – visiškai sukomplektuotos transporto
-priemonės (ar transporto priemonių junginio) su vairuotoju, keleiviais ir kroviniu
-masė, kurią transporto priemonės gamintojas arba Vyriausybės įgaliotos
+priemonės (ar transporto priemonių junginio) su vairuotoju, keleiviais ir
+kroviniu masė, kurią transporto priemonės gamintojas arba Vyriausybės įgaliotos
 institucijos nustatė kaip didžiausią leidžiamą.
-8.
+7.
 Dviračių takas – dviračių eismui skirtas kelias arba kelio dalis, pažymėti
 kelio ženklu „Dviračių takas“, kuriuose motorinių transporto priemonių eismas
 draudžiamas. Dviračių takas privalo būti atskirtas nuo kelio ar jo dalių kelio
 ženklais arba kelio inžinerinėmis priemonėmis.
-9.
+8.
 Dviratis – ne mažiau kaip du ratus turinti transporto priemonė,
 varoma tik ja važiuojančio asmens raumenų jėga, naudojant pedalus ar rankenas.
 Neįgaliųjų vežimėliai prie dviračių nepriskiriami.
-10.
+9.
 Egzaminas – Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka
 atliekamas teisę vairuoti tam tikro tipo ir kategorijos transporto priemonę
 įgyti norinčio asmens teorinių žinių, praktinių transporto priemonės valdymo
 įgūdžių ir gebėjimų patikrinimas.
-11.
+10.
 Eismo dalyvis – kelių eisme dalyvaujantis asmuo (vairuotojas, pėsčiasis,
 keleivis).
-12.
+11.
 Eismo įvykis – įvykis kelyje, viešose arba privačiose teritorijose, kurio metu, judant
 transporto priemonei, žuvo ar buvo sužeista žmonių, sugadinta ar apgadinta bent
 viena transporto priemonė, krovinys, kelias, jo statiniai ar bet koks kitas
 įvykio vietoje buvęs turtas.
-13.
+12.
 Eismo juosta – Vyriausybės patvirtintose Kelių eismo taisyklėse (toliau – KET)
 nustatytomis kelių horizontaliojo ženklinimo linijomis (toliau –
 ženklinimo linijos) ir (arba) kelio ženklais pažymėta arba nepažymėta išilginė
-važiuojamosios kelio dalies juosta, kurios pločio pakanka automobiliams važiuoti
-viena eile.
-14.
+važiuojamosios kelio dalies juosta, kurios pločio pakanka automobiliams
+važiuoti viena eile.
+13.
 Eismo organizavimas – transporto priemonių ir eismo dalyvių judėjimo keliais
 reguliavimo teisinių ir techninių priemonių bei tvarkomųjų veiksmų kompleksas.
-15. Eismo saugumas – kelių eismo ypatybių visuma, rodanti, kiek eismo dalyviai yra
+14. Eismo saugumas – kelių eismo ypatybių visuma, rodanti, kiek eismo dalyviai yra
 apsaugoti nuo eismo įvykių ir jų padarinių.
-16. Eismo
+15. Eismo
 saugumo užtikrinimas –
 veikla, kuria siekiama užkirsti kelią eismo įvykiams, sušvelninti jų padarinius.
-17.
+16.
 Eismo tvarka – transporto priemonių, pėsčiųjų, kitų eismo dalyvių judėjimo,
 sustojimo ir stovėjimo tvarka keliuose, numatyta šiame ir kituose Lietuvos
 Respublikos įstatymuose, KET ir kituose teisės aktuose.
-18.
+17.
 Gyvenvietė – namų pristatyta teritorija, kurioje galioja papildomi kelių eismo
 reikalavimai ir kurios pradžioje keliai pažymėti ženklu „Gyvenvietės pradžia“,
 o pabaigoje – „Gyvenvietės pabaiga“.
-19. Greitkelis
+18. Greitkelis
 – motorinių transporto priemonių eismui skirtas ženklu „Automobilių kelias“
 pažymėtas kelias, į kurį įvažiuojama tik per skirtingo lygio ar reguliuojamas
 sankryžas ir kurio važiuojamojoje dalyje (važiuojamosiose dalyse) draudžiama
 sustoti ir stovėti.
+19. Istorinė
+motorinė transporto priemonė – prieš 30 metų ar anksčiau pagaminta
+transporto priemonė, kurios modelis nebegaminamas mažiausiai 15 metų ir kuri
+yra originali, tinkama eksploatuoti, bet nenaudojama kasdienėms reikmėms.
 20. Kelio
 saugumo auditas – nustatyta tvarka atliekamas išsamus techninis
 kelio projekto saugumo charakteristikų patikrinimas visais projekto
@@ -132,12 +131,12 @@ Kelio ženklas – KET nurodytas ženklas, kuriuo nustatoma eismo
 tvarka, įspėjami eismo dalyviai arba jiems suteikiama informacija.
 22.
 Kelyje dirbantis asmuo – asmuo, taisantis ar prižiūrintis kelią, technines
-eismo reguliavimo priemones, reguliuojantis ir kontroliuojantis eismą,
-šalinantis nuo kelio arba aptveriantis priverstinai sustojusią transporto
-priemonę ar kitokią kliūtį, likviduojantis eismo įvykio ar kito nelaimingo
-atsitikimo padarinius, atliekantis kitus gelbėjimo darbus, teikiantis medicinos
-pagalbą kelyje esančiam eismo įvykyje nukentėjusiam asmeniui ar kitam
-asmeniui, kuriam reikalinga medicinos pagalba.
+eismo reguliavimo priemones, reguliuojantis ir kontroliuojantis eismą, šalinantis
+nuo kelio arba aptveriantis priverstinai sustojusią transporto priemonę ar
+kitokią kliūtį, likviduojantis eismo įvykio ar kito nelaimingo atsitikimo
+padarinius, atliekantis kitus gelbėjimo darbus, teikiantis medicinos pagalbą
+kelyje esančiam eismo įvykyje nukentėjusiam asmeniui ar kitam asmeniui, kuriam
+reikalinga medicinos pagalba.
 23.
 Kelių eismo reguliuotojas (toliau – reguliuotojas) – asmuo, teisės
 aktų nustatyta tvarka įgaliotas reguliuoti kelių eismą, dėvintis uniformą ir
@@ -153,9 +152,9 @@ galia ne didesnė kaip15 kW.
 Lengvasis keturratis motociklas – keturratė motorinė transporto
 priemonė, kurios eksploatacinė masė (be akumuliatorių baterijų, jeigu tai
 elektros varikliu varoma transporto priemonė) ne didesnė kaip 350 kg, didžiausiasis konstrukcinis greitis ne didesnis 45 km/h ir kurios variklio cilindro darbinis tūris ne didesnis kaip 50 cm(3 )(esant kibirkštinio
-(priverstinio) uždegimo varikliui), didžiausioji naudingoji išėjimo galia ne
-didesnė kaip 4 kW (esant kitokio tipo vidaus degimo varikliui), didžiausioji
-tolygioji nominalioji galia ne didesnė kaip 4 kW (esant elektros varikliui).
+(priverstinio) uždegimo varikliui), didžiausioji naudingoji išėjimo galia ne didesnė
+kaip 4 kW (esant kitokio tipo vidaus degimo varikliui), didžiausioji tolygioji
+nominalioji galia ne didesnė kaip 4 kW (esant elektros varikliui).
 26.
 Maršrutinė transporto priemonė – viešojo transporto priemonės
 (autobusai, troleibusai, maršrutiniai taksi), kuriomis reguliariai vežami
@@ -195,10 +194,9 @@ dokumento išdavimą.
 33.
 Papildomas vairuotojų mokymas – mokymas nustatyta tvarka, organizuojamas ir
 vykdomas tik praktinio mokymo centruose pradedantiesiems vairuotojams, c1, C1E, C, CE, D1, D1E, D, DE
-kategorijų motorinių transporto priemonių vairuotojams, motorinių transporto
-priemonių vairuotojams, nuolat pažeidžiantiems KET reikalavimus ir už tai
-nubaustiems administracine tvarka, įkaitant specialiosios teisės vairuoti
-atėmimą.
+kategorijų motorinių transporto priemonių vairuotojams, motorinių transporto priemonių
+vairuotojams, nuolat pažeidžiantiems KET reikalavimus ir už tai nubaustiems
+administracine tvarka, įkaitant specialiosios teisės vairuoti atėmimą.
 34.
 Pėsčiasis – asmuo, esantis kelyje ne transporto priemonėje, taip pat
 važiuojantis neįgaliųjų vežimėliu, riedučiais, riedlente, paspirtuku, vedantis
@@ -243,10 +241,10 @@ taip, kad jos dalis remiasi į motorinę transporto priemonę ir dalis jos masė
 taip pat krovinio masės dalis tenka motorinei transporto priemonei.
 44. Sankryža
 – kelių susikirtimo, susijungimo arba atsišakojimo viename lygyje vieta,
-įskaitant atvirus plotus, kuriuos sudaro minėti kelių susikirtimai, susijungimai
-arba atsišakojimai. Sankryžomis nelaikomos vietos, kur išvažiuojama iš kelio į
-esančias šalia jo teritorijas arba įvažiuojama į kelią iš esančių šalia jo
-teritorijų.
+įskaitant atvirus plotus, kuriuos sudaro minėti kelių susikirtimai,
+susijungimai arba atsišakojimai. Sankryžomis nelaikomos vietos, kur
+išvažiuojama iš kelio į esančias šalia jo teritorijas arba įvažiuojama į kelią
+iš esančių šalia jo teritorijų.
 45. Skiriamoji
 kelio juosta (toliau – skiriamoji juosta) – konstrukcinis
 kelio elementas (apželdintas veja, želdiniais arba su kelio danga, kurioje
@@ -272,11 +270,11 @@ sprendimus dėl dokumentų, kuriais patvirtinamas privalomosios techninės
 apžiūros atlikimas, išdavimo.
 51. Tikrinantys
 pareigūnai – uniformuoti valstybės institucijų (policijos,
-muitinės, Valstybinės kelių transporto inspekcijos prie Susisiekimo ministerijos,
-Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos, aplinkos
-apsaugos valstybinės kontrolės) įgalioti pareigūnai, kuriems Lietuvos
-Respublikos įstatymų nustatyta tvarka suteikta teisė stabdyti transporto
-priemones.
+muitinės, Valstybinės kelių transporto inspekcijos prie Susisiekimo
+ministerijos, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų
+ministerijos, aplinkos apsaugos valstybinės kontrolės) įgalioti pareigūnai,
+kuriems Lietuvos Respublikos įstatymų nustatyta tvarka suteikta teisė stabdyti
+transporto priemones.
 52.
 Traktorius – ratinė arba vikšrinė ne mažiau kaip dviejų ašių transporto
 priemonė, kurios didžiausiasis projektinis greitis yra ne mažesnis kaip 6 km/h, o pagrindinė paskirtis – traukti, vilkti, stumti, vežti žemės ir miškų ūkio techniką arba
@@ -337,6 +335,8 @@ dalis transporto priemonėms važiuoti.
 67. Viešasis
 eismas – procesas, atsirandantis judant žmonėms ir kroviniams keliais
 transporto priemonėmis arba be jų kelių ribose.
+Straipsnio pakeitimai:
+[Nr. XI-760](../../pakeitimai/2010/XI-760.md), 2010-04-15, Žin., 2010, Nr. 48-2308 (2010-04-27)
 
 3 straipsnis. Eismo tvarka
 1.
@@ -445,8 +445,8 @@ saugumo užtikrinimo klausimus ir priima dėl jų sprendimus.
 pirmininkas ne rečiau kaip kartą per eilinę Seimo sesiją atsiskaito Seimui už
 Komisijos darbą.
 6. Komisija
-Vyriausybės nustatyta tvarka sudaro Eismo saugumo tarybą, konsultuojančią Komisiją
-eismo saugumo klausimais.
+Vyriausybės nustatyta tvarka sudaro Eismo saugumo tarybą, konsultuojančią
+Komisiją eismo saugumo klausimais.
 
 10 straipsnis. Eismo saugumo užtikrinimas
 1. Užtikrindama
@@ -506,20 +506,22 @@ tvirtina motorinių transporto priemonių ir jų priekabų kategorijas ir klases
 pagal konstrukciją;
 17)
 suderinusi su Vidaus reikalų ministerija, nustato motorinių transporto
-priemonių, priekabų, sugadintų eismo ar kitokio įvykio metu, kai jos negali judėti
-sava eiga, uždraudimo dalyvauti viešajame eisme tvarką, taip pat tokio draudimo
-panaikinimo tvarką;
+priemonių, priekabų, sugadintų eismo ar kitokio įvykio metu, kai jos negali
+judėti sava eiga, uždraudimo dalyvauti viešajame eisme tvarką, taip pat tokio
+draudimo panaikinimo tvarką;
 18)
 nustato motorinės transporto priemonės, priekabos, kurioms uždrausta dalyvauti
 viešajame eisme, remonto ir techninės ekspertizės reikalavimus ir atlikimo
 tvarką;
-19)
+19) nustato
+transporto priemonės pripažinimo istorine motorine transporto priemone tvarką;
+20)
 gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
 2. Užtikrindama
 eismo saugumą, Socialinės apsaugos ir darbo ministerija ar jos įgaliotos
-institucijos nustato asmenis, turinčius teisę naudoti skiriamąjį ženklą „Neįgalusis“,
-ir neįgalių asmenų automobilių statymo kortelės ir dokumento, patvirtinančio
-teisę naudoti skiriamąjį ženklą „Neįgalusis“, išdavimo tvarką.
+institucijos nustato asmenis, turinčius teisę naudoti skiriamąjį ženklą
+„Neįgalusis“, ir neįgalių asmenų automobilių statymo kortelės ir dokumento,
+patvirtinančio teisę naudoti skiriamąjį ženklą „Neįgalusis“, išdavimo tvarką.
 3.
 Užtikrindama eismo saugumą, Sveikatos apsaugos ministerija ar jos įgaliotos
 institucijos:
@@ -562,8 +564,8 @@ pažymėjimo išdavimo, atėmimo ir grąžinimo tvarką;
 6)
 nustato leidimo trumpalaikiam (vienos dienos) dalyvavimui eisme motorinei
 transporto priemonei išdavimo ir tokio dalyvavimo tvarką;
-7) gali
-atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
+7)
+gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
 6. Užtikrindama
 eismo saugumą, Žemės ūkio ministerija ar jos įgaliotos institucijos:
 1)
@@ -589,16 +591,13 @@ maksimalius leidžiamus transporto priemonių matmenis, ašių apkrovas ir bendr
 masę;
 7)
 gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
-7. Užtikrindamas
-eismo saugumą, apskrities viršininkas kontroliuoja Valstybinės eismo saugumo
-programos įgyvendinimą visoje apskrities teritorijoje.
-7 dalis netenka galios nuo
-2010 m. liepos 1 d.
-
+            7. Neteko
+galios nuo 2010 m. liepos 1 d.
 8. Užtikrindamas
 eismo saugumą, savivaldybės administracijos direktorius:
 1) vadovaudamasis
-Valstybine eismo saugumo programa, tvirtina savivaldybės eismo saugumo programą;
+Valstybine eismo saugumo programa, tvirtina savivaldybės eismo saugumo
+programą;
 2)
 iš savivaldybės administravimo subjektų ir valstybinio administravimo subjektų
 savivaldybėje, nevyriausybinių organizacijų atstovų sudaro savivaldybės eismo
@@ -610,9 +609,9 @@ sprendžia eismo organizavimo klausimus miestų ir kaimų gyvenamosiose vietovė
 vietinės reikšmės keliuose;
 4)
 rūpinasi vietinės reikšmės kelių ir gatvių priežiūra, transporto
-infrastruktūros objektų projektavimu, statyba, gatvių tiesimu, taisymu ir
-rekonstravimu bei organizuoja medicinos pagalbos teikimą eismo įvykiuose
-nukentėjusiems asmenims;
+infrastruktūros objektų projektavimu, statyba, gatvių tiesimu, taisymu ir rekonstravimu
+bei organizuoja medicinos pagalbos teikimą eismo įvykiuose nukentėjusiems
+asmenims;
 5)
 įgyvendina švietėjišką mokomąją veiklą eismo saugumo srityje;
 6)
@@ -627,9 +626,9 @@ nustatytos eismo tvarkos;
 2) reguliuoja eismą;
 3)
 tiria KET pažeidimus, atlieka ikiteisminį tyrimą eismo įvykių bylose, įstatymų
-nustatytais atvejais surašo administracinių teisės pažeidimų protokolus, nagrinėja
-administracinių teisės pažeidimų bylas ir priima nutarimus šiose bylose, taiko
-kitas įstatymų numatytas priemones;
+nustatytais atvejais surašo administracinių teisės pažeidimų protokolus,
+nagrinėja administracinių teisės pažeidimų bylas ir priima nutarimus šiose
+bylose, taiko kitas įstatymų numatytas priemones;
 4) kontroliuoja, ar
 neviršyti leistini transporto priemonių masė ir matmenys;
 5) kontroliuoja, kaip
@@ -649,8 +648,8 @@ be priežiūros turtui apsaugoti;
 10)
 eskortuoja ir lydi vadovybę, oficialius Lietuvos Respublikos svečius ir
 oficialias delegacijas, lydi didžiagabarites transporto priemones, kai jos gali
-kelti grėsmę eismo saugumui, ir transporto priemones, kuriomis vežami keleiviai,
-masinių ir kitokių renginių dalyviai;
+kelti grėsmę eismo saugumui, ir transporto priemones, kuriomis vežami
+keleiviai, masinių ir kitokių renginių dalyviai;
 11)
 gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
 10.
@@ -659,6 +658,7 @@ funkcijas, neturi kelti grėsmės eismo saugumui.
 Straipsnio pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
 [Nr. XI-717](../../pakeitimai/2010/XI-717.md), 2010-03-30, Žin., 2010, Nr. 41-1942 (2010-04-10)
+[Nr. XI-760](../../pakeitimai/2010/XI-760.md), 2010-04-15, Žin., 2010, Nr. 48-2308 (2010-04-27)
 
 TREČIASIS
 SKIRSNIS
@@ -676,9 +676,9 @@ funkcijas, užtikrina vietinės reikšmės keliuose ir gatvėse saugias eismo
 sąlygas, įgyvendindami juose eismo saugumo priemones.
 2.
 Eismo saugumo priemonės įgyvendinamos projektuojant, tiesiant, rekonstruojant,
-taisant (remontuojant) ir prižiūrint kelius, vadovaujantis Lietuvos kelių
-projektavimo normatyviniais dokumentais, Lietuvos Respublikos standartais ir
-kitais normatyviniais teisės aktais.
+taisant (remontuojant) ir prižiūrint kelius, vadovaujantis Lietuvos kelių projektavimo
+normatyviniais dokumentais, Lietuvos Respublikos standartais ir kitais
+normatyviniais teisės aktais.
 3.
 Vykdant kelių tiesimo ir rekonstrukcijos darbus, Vyriausybės arba jos įgaliotos
 institucijos nustatyta tvarka prieš tai turi būti atliekamas kelių saugumo
@@ -694,8 +694,8 @@ kelyje (gatvėje) ar šalia kelio (gatvės) būtų aptvertos ir pažymėtos reik
 kelio ženklais, atitvarais ir nukreipiamaisiais įtaisais, o tamsiuoju paros
 metu ar esant blogam matomumui, – ir šviesomis. Kelyje (gatvėje) dirbantys
 asmenys privalo vilkėti ryškiaspalvius darbo drabužius, įspėjamąsias liemenes
-arba uniformas. Taisomuose kelių (gatvių) ruožuose dirbantys asmenys nustatytais
-atvejais ir tvarka gali reguliuoti eismą.
+arba uniformas. Taisomuose kelių (gatvių) ruožuose dirbantys asmenys
+nustatytais atvejais ir tvarka gali reguliuoti eismą.
 6.
 Reklamos įrengimo keliuose, virš kelių, kelių juostose ir jų apsaugos zonose,
 taip pat gatvėse ar prie jų, reikalavimus ir ribojimus nustato Reklamos
@@ -754,11 +754,11 @@ privažiuoti prie priešgaisrinio hidranto ar kitos pastate įrengtos gelbėjimo
 įrangos, mėtyti iš transporto priemonės kokius nors daiktus, šiukšles, pilti
 tepalus ne specialiai tam skirtose vietose ar kitaip teršti aplinką.
 7.   Eismo
-dalyviai, sudarę ar pastebėję kliūtį kelyje, sukėlę ar pastebėję jame pavojų, privalo
-šią kliūtį ar pavojų pašalinti, o negalėdami to padaryti, – pranešti policijai,
-kelio savininkui ar kelią prižiūrinčiai įmonei, pažymėti kliūtį ar pavojingą
-vietą ir visais įmanomais būdais įspėti apie kliūtį ar pavojų kitus eismo
-dalyvius.
+dalyviai, sudarę ar pastebėję kliūtį kelyje, sukėlę ar pastebėję jame pavojų,
+privalo šią kliūtį ar pavojų pašalinti, o negalėdami to padaryti, – pranešti
+policijai, kelio savininkui ar kelią prižiūrinčiai įmonei, pažymėti kliūtį ar
+pavojingą vietą ir visais įmanomais būdais įspėti apie kliūtį ar pavojų kitus
+eismo dalyvius.
 8.   Gavęs
 policijos kvietimą, eismo dalyvis privalo nurodytu laiku atvykti į policijos
 įstaigą. Su savimi jis privalo turėti asmens tapatybę patvirtinantį dokumentą
@@ -785,17 +785,17 @@ Draudžiama vairuoti techniškai netvarkingą, transporto priemonėms keliamų
 techninių reikalavimų (toliau – techninių reikalavimų) neatitinkančią
 transporto priemonę. Prieš pradėdamas važiuoti, motorinės transporto priemonės,
 traktoriaus, savaeigės mašinos vairuotojas privalo įsitikinti, ar transporto
-priemonė tvarkinga, ar joje yra pirmosios pagalbos, priešgaisrinės, avarinio sustojimo
-vietos ženklinimo ir kitos atitinkamai transporto priemonės rūšiai privalomos
-priemonės, taip pat kelionės metu stebėti transporto priemonės techninę būklę.
-Tuo atveju, kai važiuojanti transporto priemonė sugenda ir dėl to ji neatitinka
-techninių reikalavimų, o gedimo pašalinti neįmanoma, vairuotojas, laikydamasis
-būtinų atsargumo priemonių, gali važiuoti iki stovėjimo ar remonto vietos,
-išskyrus KET nustatytus atvejus.
+priemonė tvarkinga, ar joje yra pirmosios pagalbos, priešgaisrinės, avarinio
+sustojimo vietos ženklinimo ir kitos atitinkamai transporto priemonės rūšiai
+privalomos priemonės, taip pat kelionės metu stebėti transporto priemonės
+techninę būklę. Tuo atveju, kai važiuojanti transporto priemonė sugenda ir dėl
+to ji neatitinka techninių reikalavimų, o gedimo pašalinti neįmanoma,
+vairuotojas, laikydamasis būtinų atsargumo priemonių, gali važiuoti iki
+stovėjimo ar remonto vietos, išskyrus KET nustatytus atvejus.
 3.
-Vairuotojas privalo imtis visų būtinų priemonių savo ir keleivių saugumui kelionės
-metu užtikrinti. Saugos diržų, šalmų, vaikiškų saugos sėdynių ir kitų saugumo
-priemonių naudojimo atvejus ir tvarką nustato KET.
+Vairuotojas privalo imtis visų būtinų priemonių savo ir keleivių saugumui
+kelionės metu užtikrinti. Saugos diržų, šalmų, vaikiškų saugos sėdynių ir kitų
+saugumo priemonių naudojimo atvejus ir tvarką nustato KET.
 4.
 Motorinės transporto priemonės, traktoriaus, savaeigės mašinos vairuotojas
 privalo mokėti suteikti pirmąją pagalbą eismo įvykyje nukentėjusiems asmenims.
@@ -808,26 +808,26 @@ formos dokumentą, patvirtinantį teisę vairuoti transporto priemonę, transpor
 priemonės registravimo, privalomos techninės apžiūros ir kitus Lietuvos
 Respublikos įstatymų bei KET nustatytus dokumentus, taip pat leisti jiems
 patikrinti vairavimo ir poilsio trukmei nustatyti įteisintų prietaisų rodmenis.
-Šioje dalyje nurodyto vairuotojo pažymėjimo nereikia asmenims, turintiems
-Europos Sąjungos valstybėse narėse ir Europos ekonominės erdvės Europos
-laisvosios prekybos asociacijos (EEE EFTA) šalyse išduotus vairuotojo
-pažymėjimus. 1926 metų Paryžiaus konvencijos dėl automobilių eismo, 1949 metų
-Ženevos konvencijos dėl kelių eismo ir 1968 metų Vienos konvencijos dėl kelių eismo
-reikalavimus atitinkantys nacionaliniai ir tarptautiniai vairuotojo pažymėjimai
-galioja, jei asmuo nėra nuolatinis Lietuvos Respublikos gyventojas.
+Šioje dalyje nurodyto vairuotojo pažymėjimo nereikia asmenims, turintiems Europos
+Sąjungos valstybėse narėse ir Europos ekonominės erdvės Europos laisvosios
+prekybos asociacijos (EEE EFTA) šalyse išduotus vairuotojo pažymėjimus. 1926
+metų Paryžiaus konvencijos dėl automobilių eismo, 1949 metų Ženevos konvencijos
+dėl kelių eismo ir 1968 metų Vienos konvencijos dėl kelių eismo reikalavimus
+atitinkantys nacionaliniai ir tarptautiniai vairuotojo pažymėjimai galioja, jei
+asmuo nėra nuolatinis Lietuvos Respublikos gyventojas.
 6.
 Policijos pareigūno reikalavimu vairuotojas privalo leistis Vyriausybės
 nustatyta tvarka patikrinamas, ar nėra neblaivus, apsvaigęs nuo psichiką
 veikiančių medžiagų.
 7.
 Transporto priemonių vairuotojai privalo vykdyti šiame įstatyme, Policijos
-veiklos įstatyme, kituose Lietuvos Respublikos teisės aktuose nustatytus
-teisėtus tikrinančių pareigūnų ir reguliuotojų nurodymus, laikytis KET
-nustatytos elgesio tvarkos, kai šių institucijų įgalioti pareigūnai,
-reguliuotojai, policijos, Valstybinės kelių transporto
+veiklos įstatyme, kituose Lietuvos Respublikos teisės aktuose nustatytus teisėtus
+tikrinančių pareigūnų ir reguliuotojų nurodymus, laikytis KET nustatytos
+elgesio tvarkos, kai šių institucijų įgalioti pareigūnai, reguliuotojai,
+policijos, Valstybinės kelių transporto
 inspekcijos prie Susisiekimo
-ministerijos, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos
-ar muitinės pareigūnai sustabdo.
+ministerijos, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų
+ministerijos ar muitinės pareigūnai sustabdo.
 8.
 Motorinių transporto priemonių, traktorių, savaeigių mašinų vairuotojai privalo
 užtikrinti, kad jų transporto priemonės neviršytų teisės aktuose nustatyto
@@ -1319,18 +1319,17 @@ eisme susijusius mokesčius.
 3. Motorinės transporto priemonės, priekabos, dalyvaujančios
 eisme, techninę būklę, registravimą ir civilinės atsakomybės privalomąjį
 draudimą užtikrina transporto priemonės valdytojas ir vairuotojas.
-4. Draudžiama dalyvauti viešajame eisme motorinėms transporto
-priemonėms, kurios pritaikytos eismui kairiąja kelio puse ir (ar) turi vairą
-dešinėje pusėje, išskyrus tas, kurios buvo įregistruotos Lietuvos Respublikoje
-iki 1993 m. gegužės 1 d. arba kurios pagal konstrukciją ir įrangą yra skirtos
-specialioms darbo funkcijoms atlikti. Šis draudimas netaikomas laikinai (iki 90
-dienų per metus) į Lietuvos Respubliką su užsienio valstybėje įregistruotomis
-transporto priemonėmis atvykusiems užsieniečiams, kurie neturi leidimo laikinai
+4. Draudžiama
+dalyvauti viešajame eisme motorinėms transporto priemonėms, kurios pritaikytos
+eismui kairiąja kelio puse ir (ar) turi vairą dešinėje pusėje, išskyrus tas,
+kurios buvo įregistruotos Lietuvos Respublikoje iki 1993 m. gegužės 1 d. arba kurios pagal konstrukciją ir įrangą yra skirtos specialioms darbo
+funkcijoms atlikti. Šis draudimas netaikomas laikinai (iki 90 dienų per metus)
+į Lietuvos Respubliką su užsienio valstybėje įregistruotomis transporto
+priemonėmis atvykusiems užsieniečiams, kurie neturi leidimo laikinai
 apsigyventi arba leidimo nuolat gyventi Lietuvos Respublikoje, taip pat
 Lietuvos Respublikos piliečiams, kurių nuolatinė gyvenamoji vieta yra užsienio
-valstybėje, taip pat transporto priemonėms, kurios Kilnojamųjų kultūros
-vertybių apsaugos įstatymo nustatyta tvarka priskirtos antikvarinių daiktų
-kategorijai.
+valstybėje, taip pat transporto priemonėms, kurios teisės aktų nustatyta tvarka
+priskirtos istorinių motorinių transporto priemonių kategorijai.
 5.
 Transporto priemonėje draudžiama įrengti greitį matuoti trukdančias priemones
 ir daiktus.
@@ -1342,6 +1341,8 @@ priekabos remonto, kurio metu visiškai atkuriamos kėbulo (rėmo), važiuoklės
 konstrukcijos ir jų stiprumas bei gamintojo įrengta saugos įranga, jos vėl gali
 dalyvauti viešajame eisme tik nustatyta tvarka atlikus techninę ekspertizę
 ekspertizių įmonėse ir panaikinus tokį draudimą.
+Straipsnio pakeitimai:
+[Nr. XI-760](../../pakeitimai/2010/XI-760.md), 2010-04-15, Žin., 2010, Nr. 48-2308 (2010-04-27)
 
 26 straipsnis. Transporto priemonių ir priekabų skiriamieji
 ženklai
@@ -1362,32 +1363,32 @@ tarptautinėmis sutartimis.
 ženklų ar ženklinimo reikalavimai neprivalomi skiriamuoju ženklu „Neįgalusis“
 pažymėtų transporto priemonių vairuotojams.
 
-27 straipsnis. Transporto priemonių registravimas
+27
+straipsnis. Transporto priemonių registravimas
 1.
 Lietuvos Respublikoje viešajame eisme dalyvauti leidžiama nustatyta tvarka
 įregistruotoms motorinėms transporto priemonėms, priekaboms. Reikalavimas
-įregistruoti motorinę transporto priemonę Lietuvos Respublikoje netaikomas laikinai
-(iki 90 dienų per metus) su užsienio valstybėje įregistruota motorine
+įregistruoti motorinę transporto priemonę Lietuvos Respublikoje netaikomas
+laikinai (iki 90 dienų per metus) su užsienio valstybėje įregistruota motorine
 transporto priemone į Lietuvos Respubliką atvykusiems užsieniečiams, kurie
 neturi leidimo laikinai gyventi ar leidimo nuolat gyventi Lietuvos Respublikoje
 arba kurie turi Europos Sąjungos valstybės narės piliečio leidimą gyventi, taip
 pat Lietuvos Respublikos piliečiams, kurių nuolatinė gyvenamoji vieta yra
 užsienio valstybėje.
-2.
-Motorinės transporto priemonės, priekabos, kurios dėl jų sugedimo ar
-susidėvėjimo baigtos eksploatuoti užsienyje, kai kompetentingos institucijos
-paima jų registravimo dokumentus, taip pat motorinės transporto priemonės,
-pritaikytos eismui kairiąja puse ir (ar) turinčios vairą dešinėje pusėje,
-išskyrus antikvarines ir skirtas specialioms darbo funkcijoms atlikti motorines
-transporto priemones, Lietuvos Respublikoje neregistruojamos.
-3.
-Transporto priemonės, priekabos registruojamos Lietuvos Respublikos motorinių
-transporto priemonių registre arba Lietuvos Respublikos traktorių, savaeigių ir
-žemės ūkio mašinų ir jų priekabų registre. Taktinės ir logistinės paskirties
-transporto priemonės registruojamos Lietuvos Respublikos taktinės ir logistinės
-paskirties transporto priemonių registre.
-4.
-Lietuvos Respublikos motorinių transporto priemonių ir jų priekabų registrą
+2. Motorinės
+transporto priemonės, priekabos, kurios dėl jų sugedimo ar susidėvėjimo baigtos
+eksploatuoti užsienyje, kai kompetentingos institucijos paima jų registravimo
+dokumentus, taip pat motorinės transporto priemonės, pritaikytos eismui
+kairiąja kelio puse ir (ar) turinčios vairą dešinėje pusėje, išskyrus istorines
+motorines transporto priemones ir skirtas specialioms darbo funkcijoms atlikti
+motorines transporto priemones, Lietuvos Respublikoje neregistruojamos.
+ 3. Transporto
+priemonės, priekabos registruojamos Lietuvos Respublikos kelių transporto
+priemonių registre arba Lietuvos Respublikos traktorių, savaeigių ir žemės ūkio
+mašinų ir jų priekabų registre. Taktinės ir logistinės paskirties transporto
+priemonės registruojamos Lietuvos Respublikos taktinės ir logistinės paskirties
+transporto priemonių registre.
+ 4. Lietuvos Respublikos kelių transporto priemonių registrą
 tvarko vadovaujančioji registro tvarkymo įstaiga – Vidaus reikalų ministerija
 ir registro tvarkymo įstaiga – valstybės įmonė „Regitra“. Lietuvos Respublikos
 traktorių, savaeigių ir žemės ūkio mašinų ir jų priekabų registrą tvarko
@@ -1395,14 +1396,15 @@ vadovaujančioji registro tvarkymo įstaiga – Žemės ūkio ministerija ir reg
 tvarkymo įstaigos – valstybės įmonė Žemės ūkio informacijos ir kaimo verslo
 centras ir savivaldybės. Lietuvos Respublikos taktinės ir logistinės paskirties
 transporto priemonių registrą tvarko vadovaujančioji registro tvarkymo įstaiga
-– Krašto apsaugos ministerija ir registro tvarkymo įstaiga – Lietuvos
-kariuomenė.
+– Krašto apsaugos ministerija ir registro tvarkymo įstaiga – Lietuvos kariuomenė.
+Straipsnio pakeitimai:
+[Nr. XI-760](../../pakeitimai/2010/XI-760.md), 2010-04-15, Žin., 2010, Nr. 48-2308 (2010-04-27)
 
 28 straipsnis. Motorinių transporto priemonių ir priekabų
 atitikties įvertinimas
-1. Atitikties
-įvertinimas Vyriausybės įgaliotos institucijos nustatyta tvarka atliekamas
-motorinėms transporto priemonėms ir jų priekaboms bei šių transporto priemonių
+1. Atitikties įvertinimas
+Vyriausybės įgaliotos institucijos nustatyta tvarka atliekamas motorinėms
+transporto priemonėms ir jų priekaboms bei šių transporto priemonių
 sudedamosios dalims.
 2. Motorinių
 transporto priemonių, priekabų ir šių transporto priemonių sudedamųjų dalių
@@ -1446,8 +1448,8 @@ eismo dalyviai (dalyvis), susiję (susijęs) su eismo įvykiu, privalo:
 (nedelsdamas) sustoti ir pažymėti eismo įvykio vietą KET
 nustatyta tvarka;
 2) pasilikti eismo
-įvykio vietoje ir apie įvykį pranešti policijai, išskyrus teisės aktuose nustatytus
-atvejus;
+įvykio vietoje ir apie įvykį pranešti policijai, išskyrus teisės aktuose
+nustatytus atvejus;
 3) imtis visų reikiamų priemonių, kad būtų suteikta pirmoji
 pagalba nukentėjusiesiems, iškviesti medicinos pagalbą ar prireikus nuvežti
 nukentėjusįjį į medicinos įstaigą, išskyrus atvejus, kai tai sukeltų pavojų
@@ -1488,16 +1490,16 @@ kitų teisės aktų reikalavimus.
 Priverstinai transporto priemonė gali būti nuvežama iš vietų, kur leidžiama
 transporto priemonėms stovėti, į kitą vietą, jei trukdo valstybės institucijoms
 ar tarnyboms atlikti gelbėjimo darbus arba likviduoti avarijos padarinius, ir
-iš vietų, kurios turi būti atlaisvintos dėl rengiamo oficialaus vizito. Šiuo atveju
-transporto priemonės savininkas ar valdytojas neatlygina išlaidų, susijusių su
-transporto priemonės priverstiniu nuvežimu.
+iš vietų, kurios turi būti atlaisvintos dėl rengiamo oficialaus vizito. Šiuo
+atveju transporto priemonės savininkas ar valdytojas neatlygina išlaidų,
+susijusių su transporto priemonės priverstiniu nuvežimu.
 3.
 Sprendimą dėl priverstinio transporto priemonės nuvežimo ar uždraudimo toliau
 važiuoti, jei yra šio straipsnio 1 dalyje nustatyti pagrindai, gali priimti
 policijos ir Valstybinės kelių transporto inspekcijos prie Susisiekimo
 ministerijos pareigūnai, o jei yra šio straipsnio 2 dalyje nustatyti pagrindai,
-– policijos ir Priešgaisrinės apsaugos ir gelbėjimo departamento prie Vidaus reikalų
-ministerijos pareigūnai.
+– policijos ir Priešgaisrinės apsaugos ir gelbėjimo departamento prie Vidaus
+reikalų ministerijos pareigūnai.
 4.
 Policijos pareigūnai, priėmę sprendimą dėl priverstinio transporto priemonės
 nuvežimo, praneša transporto priemonės savininkui (valdytojui) teisės aktų
@@ -1523,18 +1525,17 @@ ADAMKUS
 Saugaus eismo
 automobilių keliais įstatymas yra suderintas su:
 1) 1970 m. vasario 6 d. Tarybos direktyva 70/156/EEB dėl valstybių
-narių įstatymų, priimtų dėl transporto priemonių ir jų priekabų tipų
-patvirtinimo, derinimo (OL 2004 m. specialusis leidimas, 13 skyrius, 1 tomas,
-p. 44) su paskutiniais pakeitimais, padarytais 2007 m. birželio 31 d. Komisijos
-direktyva 2007/37/EB, iš dalies keičiančia Tarybos direktyvos 70/156/EEB dėl
-valstybių narių įstatymų, reglamentuojančių motorinių transporto priemonių ir
-jų priekabų tipo patvirtinimą, suderinimo I ir III priedus (OL 2007 L 161, p.
-60);
+narių įstatymų, priimtų dėl transporto priemonių ir jų priekabų tipų patvirtinimo,
+derinimo (OL 2004 m. specialusis leidimas, 13 skyrius, 1 tomas, p. 44) su
+paskutiniais pakeitimais, padarytais 2007 m. birželio 31 d. Komisijos direktyva
+2007/37/EB, iš dalies keičiančia Tarybos direktyvos 70/156/EEB dėl valstybių
+narių įstatymų, reglamentuojančių motorinių transporto priemonių ir jų priekabų
+tipo patvirtinimą, suderinimo I ir III priedus (OL 2007 L 161, p. 60);
 2)
 1991 m. liepos 29 d. Tarybos direktyva 91/439/EEB dėl vairuotojų pažymėjimų (OL
-2004 m. specialusis leidimas, 7 skyrius, 1 tomas, p. 317) su paskutiniais pakeitimais,
-padarytais 2006 m. gruodžio 20 d. Europos Parlamento ir Tarybos direktyva
-2006/126/EB dėl vairuotojo pažymėjimų (OL 2006 L 403, p. 18);
+2004 m. specialusis leidimas, 7 skyrius, 1 tomas, p. 317) su paskutiniais
+pakeitimais, padarytais 2006 m. gruodžio 20 d. Europos Parlamento ir Tarybos
+direktyva 2006/126/EB dėl vairuotojo pažymėjimų (OL 2006 L 403, p. 18);
 3)
 2002 m. kovo 18 d. Europos Parlamento ir Tarybos direktyva 2002/24/EB dėl
 dviračių arba triračių transporto priemonių tipo patvirtinimo ir Tarybos
@@ -1631,8 +1632,8 @@ Respublikos Seimas, Įstatymas
 Žin., 2006, Nr. 78-3060 (2006-07-18)
 SAUGAUS
 EISMO AUTOMOBILIŲ KELIAIS ĮSTATYMO 19 STRAIPSNIO PAKEITIMO ĮSTATYMAS
-Šis įstatymas įsigalioja nuo 2006 m.
-spalio 10 d.
+Šis įstatymas įsigalioja nuo 2006 m. spalio
+10 d.
 
 7.
 Lietuvos
@@ -1683,23 +1684,31 @@ SAUGAUS EISMO AUTOMOBILIŲ KELIAIS
 11.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
-SAUGAUS EISMO AUTOMOBILIŲ KELIAIS ĮSTATYMO
-10 STRAIPSNIO PAKEITIMO IR PRIEDO PAPILDYMO ĮSTATYMAS
+SAUGAUS EISMO AUTOMOBILIŲ KELIAIS
+ĮSTATYMO 10 STRAIPSNIO PAKEITIMO IR PRIEDO PAPILDYMO ĮSTATYMAS
 Šis įstatymas, išskyrus 3 straipsnio 2
 dalį, įsigalioja 2010 m. sausio 1 d.
 
 12.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-717](../../pakeitimai/2010/XI-717.md), 2010-03-30,
-Žin., 2010, Nr. 41-1942 (2010-04-10)
+[Nr. XI-717](../../pakeitimai/2010/XI-717.md), 2010-03-30, Žin., 2010, Nr. 41-1942 (2010-04-10)
 SAUGAUS EISMO
 AUTOMOBILIŲ KELIAIS ĮSTATYMO 10 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2010 m. liepos
 1 d.
 
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-760](../../pakeitimai/2010/XI-760.md), 2010-04-15, Žin., 2010, Nr. 48-2308 (2010-04-27)
+SAUGAUS EISMO
+AUTOMOBILIŲ KELIAIS ĮSTATYMO 2, 10, 25, 27 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
+ĮSTATYMAS
+Šis įstatymas, išskyrus šio straipsnio 2
+dalį, įsigalioja 2010 m. liepos 1 d.
+
 *** Pabaiga ***
 
 Redagavo Aušrinė Trapinskienė
-(2010-04-15)
+(2010-04-29)
 
 autrap@lrs.lt
