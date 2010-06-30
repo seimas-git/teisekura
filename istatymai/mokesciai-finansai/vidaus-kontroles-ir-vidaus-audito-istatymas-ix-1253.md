@@ -119,11 +119,12 @@ Straipsnio dalies pakeitimai:
 
 6 straipsnis. Vidaus audito tarnybos steigimas
 
-1. Vidaus audito tarnybos arba centralizuotos vidaus audito tarnybos turi būti įsteigtos Respublikos Prezidento institucijoje, Seimo kanceliarijoje, Ministro Pirmininko tarnyboje, ministerijose ir apskričių viršininkų administracijose. Savivaldybėse turi būti įsteigtos centralizuotos vidaus audito tarnybos.
+1. Vidaus audito tarnybos arba centralizuotos vidaus audito tarnybos turi būti įsteigtos Respublikos Prezidento institucijoje, Seimo kanceliarijoje, Ministro Pirmininko tarnyboje ir ministerijose. Savivaldybėse turi būti įsteigtos centralizuotos vidaus audito tarnybos.
 Straipsnio dalies pakeitimai:
 [Nr. IX-1766](../../pakeitimai/2003/IX-1766.md), 2003-10-14, Žin., 2003, Nr. 102-4584 (2003-10-31), i. k. 1031010ISTA0IX-1766
 [Nr. X-1293](../../pakeitimai/2007/X-1293.md), 2007-10-11, Žin., 2007, Nr. 110-4489 (2007-10-25), i. k. 1071010ISTA00X-1293
 [Nr. XI-326](../../pakeitimai/2009/XI-326.md), 2009-07-07, Žin., 2009, Nr. 85-3583 (2009-07-18), i. k. 1091010ISTA00XI-326
+[Nr. XI-707](../../pakeitimai/2010/XI-707.md), 2010-03-30, Žin., 2010, Nr. 41-1932 (2010-04-10), i. k. 1101010ISTA00XI-707
 
 2. Viešuosiuose juridiniuose asmenyse, išskyrus šio straipsnio 1 dalyje nurodytus viešuosius juridinius asmenis, vidaus audito tarnyba turi būti įsteigta, jeigu juose patvirtinta ne mažiau kaip 200 pareigybių (etatų), įskaitant jiems pavaldžių arba jų valdymo sričiai priskirtų viešųjų juridinių asmenų patvirtintas pareigybes (etatus).
 
@@ -319,4 +320,9 @@ Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatymo 2, 5, 6, 7, 8 
 6.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-326](../../pakeitimai/2009/XI-326.md), 2009-07-07, Žin., 2009, Nr. 85-3583 (2009-07-18), i. k. 1091010ISTA00XI-326
+Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatymo 6 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-707](../../pakeitimai/2010/XI-707.md), 2010-03-30, Žin., 2010, Nr. 41-1932 (2010-04-10), i. k. 1101010ISTA00XI-707
 Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatymo 6 straipsnio pakeitimo įstatymas
