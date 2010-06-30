@@ -51,9 +51,13 @@ TEATRŲ IR KONCERTINIŲ ĮSTAIGŲ KLASIFIKACIJA, SCENOS MENO RŪŠYS, VEIKLOS TE
 
 2. Pagal scenos meno rūšis teatrai gali būti skirstomi į dramos, muzikinius (operos, operetės, baleto bei kiti), lėlių (marionečių, šešėlių ir kiti), pantomimos, šokio ir kitus.
 
-3. Valstybės teatrai ar koncertinės įstaigos – tai teatrai ar koncertinės įstaigos, kurių teisinė forma yra biudžetinė ar viešoji įstaiga ir kurių steigėjai yra ministerijos, apskričių viršininkai.
+3. Valstybės teatrai ar koncertinės įstaigos – tai teatrai ar koncertinės įstaigos, kurių teisinė forma yra biudžetinė įstaiga (savininkė yra valstybė) arba viešoji įstaiga (steigėja ir savininkė yra valstybė).
+Straipsnio dalies pakeitimai:
+[Nr. XI-734](../../pakeitimai/2010/XI-734.md), 2010-04-08, Žin., 2010, Nr. 48-2284 (2010-04-27), i. k. 1101010ISTA00XI-734
 
-4. Savivaldybės teatrai ar koncertinės įstaigos – tai teatrai ar koncertinės įstaigos, kurių teisinė forma yra biudžetinė ar viešoji įstaiga ir kurių steigėjai yra savivaldybių tarybos.
+4. Savivaldybės teatrai ar koncertinės įstaigos – tai teatrai ar koncertinės įstaigos, kurių teisinė forma yra biudžetinė įstaiga (savininkė yra savivaldybė) arba viešoji įstaiga (steigėja ir savininkė yra savivaldybė).
+Straipsnio dalies pakeitimai:
+[Nr. XI-734](../../pakeitimai/2010/XI-734.md), 2010-04-08, Žin., 2010, Nr. 48-2284 (2010-04-27), i. k. 1101010ISTA00XI-734
 
 5. Kiti teatrai ar koncertinės įstaigos – tai teatrai ir koncertinės įstaigos, kurie yra privatūs juridiniai asmenys, taip pat viešieji juridiniai asmenys, kurių teisinė forma yra viešoji įstaiga ir kurių steigėjai nėra šio straipsnio 3 ir 4 dalyse nurodyti subjektai.
 
@@ -286,3 +290,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-558](../../pakeitimai/2006/X-558.md), 2006-04-13, Žin., 2006, Nr. 48-1698 (2006-04-29), i. k. 1061010ISTA000X-558
 Lietuvos Respublikos teatrų ir koncertinių įstaigų įstatymo 13 straipsnio pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-734](../../pakeitimai/2010/XI-734.md), 2010-04-08, Žin., 2010, Nr. 48-2284 (2010-04-27), i. k. 1101010ISTA00XI-734
+Lietuvos Respublikos teatrų ir koncertinių įstaigų įstatymo 3 straipsnio pakeitimo įstatymas
