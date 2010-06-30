@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2004, Nr. 120-4435, i. k. 1041010ISTA0IX-2395
+
 LIETUVOS RESPUBLIKOS
 KULTŪROS CENTRŲ
 Į S T A T Y M A S
@@ -51,7 +53,9 @@ Kultūros centrų steigimo teisinis pagrindas yra įstaigos steigimo aktas, kur�
 
 1. Kultūros centrai skirstomi į valstybės kultūros centrus, savivaldybių kultūros centrus ir kitus kultūros centrus.
 
-2. Valstybės kultūros centrai – tai kultūros centrai, kurių teisinės formos yra biudžetinė įstaiga ar viešoji įstaiga ir kurių steigėjas yra ministerija, apskrities viršininkas.
+2. Valstybės kultūros centrai – tai kultūros centrai, kurių teisinė forma yra biudžetinė įstaiga arba viešoji įstaiga ir kurių savininko ar atitinkamai dalininko (savininko) teises ir pareigas įgyvendina ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XI-732](../../pakeitimai/2010/XI-732.md), 2010-04-08, Žin., 2010, Nr. 48-2282 (2010-04-27), i. k. 1101010ISTA00XI-732
 
 3. Savivaldybių kultūros centrai – tai kultūros centrai, kurių teisinė forma yra biudžetinė įstaiga ar viešoji įstaiga ir kurių steigėjas yra savivaldybės taryba.
 
@@ -160,7 +164,9 @@ KULTŪROS CENTRŲ FINANSAVIMAS
 
 2. Kiti kultūros centrai finansuojami iš steigėjo lėšų.
 
-3. Kultūros centrai gali gauti valstybės ir savivaldybių biudžetų asignavimų, teisės aktų nustatyta tvarka dalyvaudami Kultūros ministerijos, apskričių, savivaldybių tarybų skelbiamuose konkursuose atitinkamoms kultūrinės veiklos programoms, finansuojamoms iš valstybės arba savivaldybių biudžetų, vykdyti.
+3. Kultūros centrai gali gauti valstybės ir savivaldybių biudžetų asignavimų, teisės aktų nustatyta tvarka dalyvaudami Kultūros ministerijos, savivaldybių tarybų skelbiamuose konkursuose atitinkamoms kultūrinės veiklos programoms, finansuojamoms iš valstybės arba savivaldybių biudžetų, vykdyti.
+Straipsnio dalies pakeitimai:
+[Nr. XI-732](../../pakeitimai/2010/XI-732.md), 2010-04-08, Žin., 2010, Nr. 48-2282 (2010-04-27), i. k. 1101010ISTA00XI-732
 
 4. Valstybė ir savivaldybės iš savo biudžeto lėšų gali papildomai finansuoti kultūros centrų veiklą organizuojant valstybines šventes.
 
@@ -183,7 +189,9 @@ Kultūros centrų darbuotojų darbo santykius reglamentuoja Darbo kodeksas ir ki
 
 1. Kultūros centrų darbuotojų darbo apmokėjimas nustatomas vadovaujantis Darbo kodekso ir kitų teisės aktų nustatyta tvarka.
 
-2. Valstybės ir savivaldybių kultūros centrų kultūros ir meno darbuotojus Kultūros ministerijos nustatyta tvarka atestuoja steigėjas. Į atestacijos komisijos sudėtį įeina ir Kultūros ministerijos arba apskrities atstovai.
+2. Valstybės ir savivaldybių kultūros centrų kultūros ir meno darbuotojus Kultūros ministerijos nustatyta tvarka atestuoja steigėjas. Į atestacijos komisijos sudėtį įeina ir Kultūros ministerijos atstovai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-732](../../pakeitimai/2010/XI-732.md), 2010-04-08, Žin., 2010, Nr. 48-2282 (2010-04-27), i. k. 1101010ISTA00XI-732
 
 PENKTASIS SKIRSNIS
 KULTŪROS CENTRŲ VEIKLOS VALSTYBINIS VALDYMAS
@@ -218,9 +226,9 @@ KULTŪROS CENTRŲ VEIKLOS VALSTYBINIS VALDYMAS
 
 12) rūpinasi mėgėjų meną populiarinančių renginių organizavimu.
 
-13 straipsnis. Kitų ministerijų ir apskrities viršininko įgaliojimai valstybės kultūros centrų veiklos reglamentavimo srityje
+13 straipsnis. Kitų ministerijų įgaliojimai valstybės kultūros centrų veiklos reglamentavimo srityje
 
-Kitos ministerijos ir apskrities viršininkas:
+Kitos ministerijos:
 
 1) įstatymų nustatyta tvarka steigia, reorganizuoja ir likviduoja valstybės kultūros centrus;
 
@@ -231,6 +239,9 @@ Kitos ministerijos ir apskrities viršininkas:
 4) teikia pasiūlymus Vyriausybei ir kitoms valstybės valdymo institucijoms valstybės kultūros centrų veiklos klausimais;
 
 5) suteikia valstybės kultūros centrams kategorijas.
+
+Straipsnio pakeitimai:
+[Nr. XI-732](../../pakeitimai/2010/XI-732.md), 2010-04-08, Žin., 2010, Nr. 48-2282 (2010-04-27), i. k. 1101010ISTA00XI-732
 
 14 straipsnis. Savivaldybės tarybos įgaliojimai savivaldybės kultūros centrų reglamentavimo srityje
 
@@ -284,3 +295,10 @@ Kultūros ministerija iki šio įstatymo įsigaliojimo dienos parengia ir patvir
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-732](../../pakeitimai/2010/XI-732.md), 2010-04-08, Žin., 2010, Nr. 48-2282 (2010-04-27), i. k. 1101010ISTA00XI-732
+Lietuvos Respublikos kultūros centrų įstatymo 4, 8, 11 ir 13 straipsnių pakeitimo įstatymas
