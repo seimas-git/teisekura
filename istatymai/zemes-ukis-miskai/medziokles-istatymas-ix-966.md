@@ -120,19 +120,25 @@ Straipsnio dalies pakeitimai:
 
 10) nustato Leidimų naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išdavimo konkurso organizavimo tvarką;
 
-11) atlieka kitas teisės aktų nustatytas funkcijas.
+11) sudaro Aplinkos ministerijos regionų aplinkos apsaugos departamentų teisės medžioti suteikimo ir panaikinimo komisijas;
+Papildyta straipsnio punktu:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
+
+12) atlieka kitas teisės aktų nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 3. Valstybinė maisto ir veterinarijos tarnyba kartu su Aplinkos ministerija nustato veterinarinės priežiūros medžioklėje reikalavimus.
 
-4. Apskrities viršininko administracija:
-
-1) sudaro apskrities teisės medžioti suteikimo ir panaikinimo komisiją;
-
-2) tvirtina medžioklės plotų vienetų sudarymo bei ribų keitimo projektus.
+4. Neteko galios nuo 2010-07-01
+Straipsnio dalies naikinimas:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin. 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 5. Savivaldybės:
 
-1) sudaro komisijas medžioklės plotų vienetams sudaryti bei jų riboms pakeisti ir organizuoja jų darbą;
+1) sudaro komisijas medžioklės plotų vienetams sudaryti bei jų riboms pakeisti ir organizuoja jų darbą, tvirtina šių komisijų parengtus medžioklės plotų vienetų sudarymo ir ribų keitimo projektus;
+Straipsnio punkto pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 2) per seniūnijas registruoja žemės, miško, vandens telkinių sklypų savininkų, valdytojų ir naudotojų pranešimus apie medžiojamųjų gyvūnų padarytą žalą;
 
@@ -156,7 +162,9 @@ Straipsnio dalies pakeitimai:
 
 7) turi teisę kasmet daryti žymas medžiotojų bilietuose apie duomenų medžiotojų sąvadui pateikimą;
 
-8) teikia apskrities teisės medžioti suteikimo ir panaikinimo komisijai siūlymus dėl asmenims suteiktos teisės medžioti panaikinimo.
+8) teikia Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijai siūlymus dėl asmenims suteiktos teisės medžioti panaikinimo.
+Straipsnio punkto pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 6 straipsnis. Medžioklės plėtros, medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo bei medžiojamųjų gyvūnų daromos žalos prevencijos priemonių finansavimas
 
@@ -205,7 +213,9 @@ MEDŽIOKLĖS PLOTŲ VIENETAI IR TEISĖS NAUDOTI JUOSE MEDŽIOJAMŲJŲ GYVŪNŲ I
 
 4) kai gaunamas atitinkamas medžioklėtvarkos projekto rengėjų siūlymas.
 
-3. Medžioklės plotų vienetų sudarymo ir jų ribų pakeitimo projektus kiekvienoje savivaldybėje rengia šios savivaldybės mero sudaryta komisija, susidedanti iš savivaldybės administracijos, aplinkos apsaugos, žemėtvarkos, valstybinių miškus prižiūrinčių institucijų, medžiotojų visuomeninių organizacijų, vienijančių medžiotojų klubus ir būrelius, žemės ir miško savininkų savivaldos organizacijų atstovų. Komisijos medžioklės plotų vienetams sudaryti bei jų riboms pakeisti nuostatus tvirtina Aplinkos ir Žemės ūkio ministerijos.
+3. Medžioklės plotų vienetų sudarymo ir jų ribų pakeitimo projektus kiekvienoje savivaldybėje rengia šios savivaldybės administracijos direktoriaus sudaryta komisija, susidedanti iš savivaldybės administracijos, aplinkos apsaugos, žemėtvarkos, valstybinių miškus prižiūrinčių institucijų, medžiotojų visuomeninių organizacijų, vienijančių medžiotojų klubus ir būrelius, žemės ir miško savininkų savivaldos organizacijų atstovų. Komisijos medžioklės plotų vienetams sudaryti bei jų riboms pakeisti nuostatus tvirtina Aplinkos ir Žemės ūkio ministerijos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 4. Medžioklės plotų vieneto sudarymo ar jo ribų pakeitimo etapai:
 
@@ -236,12 +246,14 @@ TAR pastaba. Pripažinti, kad Lietuvos Respublikos medžioklės įstatymo 8 stra
 Straipsnio dalies pakeitimai:
 2005-05-13, Žin., 2005, Nr. 63-2235 (2005-05-19), i. k. 1051000NUTARG053456
 
-10. Pasibaigus šio straipsnio 9 dalyje nustatytam terminui, komisija medžioklės plotų vienetams sudaryti bei jų riboms pakeisti, išnagrinėjusi gautus reikalavimus ar siūlymus ir įvertinusi, kad jie atitinka šio straipsnio 1 dalyje numatytus reikalavimus, priima sprendimą, ar tikslinga atsižvelgti į gautus siūlymus, prireikus koreguoja medžioklės plotų vieneto sudarymo ar ribų pakeitimo projektą, ir per 1 mėnesį šį projektą pateikia tvirtinti atitinkamos apskrities viršininkui. Neatsiejamos tvirtinamo medžioklės plotų vieneto sudarymo arba jo ribų pakeitimo projekto dalys yra medžioklės plotų vieneto planas su pažymėtomis teritorijomis, kuriose leidžiama medžioti ir kuriose medžioklė yra uždrausta, bei priedas apie medžioklės plotų dydį bei pasiskirstymą pagal tinkamumą medžiojamiesiems gyvūnams gyventi ir veistis.
-TAR pastaba. Pripažinti, kad Lietuvos Respublikos medžioklės įstatymo 8 straipsnio 10 dalis ta apimtimi, kuria nustatyta, jog komisija medžioklės plotų vienetams sudaryti bei jų riboms pakeisti gali ir neatsižvelgti į privačios žemės, miško, vandens telkinio savininko valią, kad jam nuosavybės teise priklausančiame žemės sklype, miške, vandens telkinyje nebūtų medžiojama, prieštarauja Lietuvos Respublikos Konstitucijos 23 straipsnio 1 ir 2 dalims.
+10. Pasibaigus šio straipsnio 9 dalyje nustatytam terminui, komisija medžioklės plotų vienetams sudaryti bei jų riboms pakeisti, išnagrinėjusi gautus reikalavimus ar siūlymus ir įvertinusi, kad jie atitinka šio straipsnio 1 dalyje numatytus reikalavimus, priima sprendimą, ar tikslinga atsižvelgti į gautus siūlymus, prireikus koreguoja medžioklės plotų vieneto sudarymo ar ribų pakeitimo projektą, ir per 1 mėnesį šį projektą pateikia tvirtinti atitinkamos savivaldybės administracijos direktoriui. Neatsiejamos tvirtinamo medžioklės plotų vieneto sudarymo arba jo ribų pakeitimo projekto dalys yra medžioklės plotų vieneto planas su pažymėtomis teritorijomis, kuriose leidžiama medžioti ir kuriose medžioklė yra uždrausta, bei priedas apie medžioklės plotų dydį bei pasiskirstymą pagal tinkamumą medžiojamiesiems gyvūnams gyventi ir veistis.
 Straipsnio dalies pakeitimai:
 2005-05-13, Žin., 2005, Nr. 63-2235 (2005-05-19), i. k. 1051000NUTARG053456
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
-11. Medžioklės plotų vienetų, siūlomų sudaryti daugiau kaip vienos savivaldybės teritorijoje, sudarymo projektai rengiami kartu su kitų savivaldybių atitinkamomis komisijomis. Jeigu medžioklės plotų vieneto ribos peržengia vienos apskrities ribas, tokio medžioklės plotų vieneto sudarymo projektas turi būti patvirtintas ir tose apskrityse, į kurių teritoriją jis įsiterpia.
+11. Medžioklės plotų vienetų, siūlomų sudaryti daugiau kaip vienos savivaldybės teritorijoje, sudarymo projektai rengiami kartu su kitų savivaldybių atitinkamomis komisijomis. Jeigu medžioklės plotų vieneto ribos peržengia vienos savivaldybės ribas, tokio medžioklės plotų vieneto sudarymo projektas turi būti patvirtintas visose savivaldybėse, į kurių teritoriją jis įsiterpia.
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 9 straipsnis. Medžioklėtvarkos projektas
 
@@ -379,13 +391,18 @@ TEISĖ MEDŽIOTI. MEDŽIOTOJO BILIETAS
 
 6) kitais teisės aktuose numatytais atvejais.
 
-3. Medžioklės egzaminą organizuoja ir teisę medžioti suteikia apskrities teisės medžioti suteikimo ir panaikinimo komisija, sudaryta apskrities viršininko. Į komisiją įtraukiami medžiotojai, turintys medžioklės trofėjų eksperto kvalifikaciją, specialų medžioklėtyros išsilavinimą arba ne trumpesnį kaip 5 metų medžioklės žinovo darbo stažą ar 5 metų darbo stažą aplinkosaugos, teisėsaugos, biologijos arba veterinarijos ir miškų ūkio srityse.
+3. Medžioklės egzaminą organizuoja ir teisę medžioti suteikia Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisija. Į komisiją įtraukiami medžiotojai, turintys medžioklės trofėjų eksperto kvalifikaciją, specialų medžioklėtyros išsilavinimą arba ne trumpesnį kaip 5 metų medžioklės žinovo darbo stažą ar 5 metų darbo stažą aplinkosaugos, teisėsaugos, biologijos arba veterinarijos ir miškų ūkio srityse.
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
-4. Apskrities teisės medžioti suteikimo ir panaikinimo komisija:
+4. Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisija:
 
 1) Medžioklės Lietuvos Respublikos teritorijoje taisyklių nustatyta tvarka išduoda medžiotojų bilietus;
 
 2) šio Įstatymo 16 straipsnyje nustatyta tvarka panaikina asmenims suteiktą teisę medžioti ir paima medžiotojo bilietą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 5. Medžiotojo teisės:
 
@@ -413,21 +430,30 @@ TEISĖ MEDŽIOTI. MEDŽIOTOJO BILIETAS
 
 2. Lietuvos medžiotojų ir žvejų draugija, kitos medžiotojų visuomeninės organizacijos, vienijančios medžiotojų klubus ir būrelius, biologinio profilio mokslo ir mokymo įstaigos pagal Aplinkos ministerijos patvirtintas mokymo programas ir tvarką ruošia medžiotojus selekcininkus, medžioklės trofėjų ekspertus, ekspertus kinologus ir suteikia atitinkamą kvalifikaciją.
 
-3. Informacija apie teisės medžioti asmenims suteikimą, medžiotojams suteiktas kvalifikacijas, skirtas nuobaudas arba teisės medžioti asmenims panaikinimą ir medžiotojo bilieto paėmimą kaupiama medžiotojų sąvade. Jį tvarko ir duomenų pateikimo šiam sąvadui bei sąvade sukauptos informacijos teikimo apskrities teisės medžioti suteikimo bei panaikinimo komisijai bei kitoms institucijoms tvarką nustato Aplinkos ministerija.
+3. Informacija apie teisės medžioti asmenims suteikimą, medžiotojams suteiktas kvalifikacijas, skirtas nuobaudas arba teisės medžioti asmenims panaikinimą ir medžiotojo bilieto paėmimą kaupiama medžiotojų sąvade. Jį tvarko ir duomenų pateikimo šiam sąvadui bei sąvade sukauptos informacijos teikimo Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijai bei kitoms institucijoms tvarką nustato Aplinkos ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 16 straipsnis. Teisės medžioti panaikinimas
 
-1. Teisę medžioti apskrities teisės medžioti suteikimo ir panaikinimo komisija panaikina:
+1. Teisę medžioti Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisija panaikina:
 
 1) asmenims, patekusiems į sveikatos priežiūros įstaigų įskaitą dėl alkoholizmo, narkomanijos ar psichinių susirgimų;
 
 2) asmenims, kuriems teisė medžioti buvo suteikta pažeidus šio Įstatymo reikalavimus.
 
-2. Apskrities teisės medžioti suteikimo ir panaikinimo komisijai pasiūlymą dėl teisės medžioti, suteiktos tam tikram asmeniui, panaikinimo gali pateikti Aplinkos ministerijos regionų aplinkos apsaugos departamentai, policija, atitinkamos gydymo įstaigos, Lietuvos medžiotojų ir žvejų draugija ir kitos medžiotojų visuomeninės organizacijos, kai paaiškėja šio straipsnio 1 dalyje nurodytos sąlygos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
+
+2. Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijai pasiūlymą dėl teisės medžioti, suteiktos tam tikram asmeniui, panaikinimo gali pateikti Aplinkos ministerijos regionų aplinkos apsaugos departamentai, policija, atitinkamos gydymo įstaigos, Lietuvos medžiotojų ir žvejų draugija ir kitos medžiotojų visuomeninės organizacijos, kai paaiškėja šio straipsnio 1 dalyje nurodytos sąlygos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 3. Administracinių teisės pažeidimų bylas dėl Medžioklės Lietuvos Respublikos teritorijoje taisyklių ir kitų medžioklę reglamentuojančių teisės aktų pažeidimo Administracinių teisės pažeidimų kodekso nustatyta tvarka nagrinėja ir teisę medžioti atima valstybiniai aplinkos apsaugos inspektoriai, valstybiniai miškų pareigūnai ir valstybiniai saugomų teritorijų pareigūnai.
 
-4. Apskrities teisės medžioti suteikimo ir panaikinimo komisija informaciją apie priimtus sprendimus panaikinti asmenims suteiktą teisę medžioti ir kitos institucijos informaciją apie medžiotojams skirtas nuobaudas privalo pateikti Aplinkos ministerijai ir medžiotojų visuomeninėms organizacijoms, kurių nariai yra šie asmenys.
+4. Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisija informaciją apie priimtus sprendimus panaikinti asmenims suteiktą teisę medžioti ir kitos institucijos informaciją apie medžiotojams skirtas nuobaudas privalo pateikti Aplinkos ministerijai ir medžiotojų visuomeninėms organizacijoms, kurių nariai yra šie asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
 KETVIRTASIS SKIRSNIS
 ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS IR MEDŽIOJAMŲJŲ GYVŪNŲ PADARYTOS ŽALOS ATLYGINIMAS
@@ -546,3 +572,8 @@ Dėl Lietuvos Respublikos medžioklės įstatymo 7 straipsnio 2 dalies, 8 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-327](../../pakeitimai/2009/XI-327.md), 2009-07-07, Žin., 2009, Nr. 85-3584 (2009-07-18), i. k. 1091010ISTA00XI-327
 Lietuvos Respublikos medžioklės įstatymo 4 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
+Lietuvos Respublikos medžioklės įstatymo 5, 8, 14, 15, 16 straipsnių pakeitimo ir papildymo įstatymas
