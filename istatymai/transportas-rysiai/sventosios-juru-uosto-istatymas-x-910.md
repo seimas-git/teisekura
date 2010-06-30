@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2006, Nr. 132-4987, i. k. 1061010ISTA000X-910
+
 LIETUVOS RESPUBLIKOS
 ŠVENTOSIOS VALSTYBINIO JŪRŲ UOSTO
 Į S T A T Y M A S
@@ -137,7 +139,10 @@ Uosto žemę, akvatoriją ir uosto infrastruktūrą patikėjimo teise valdo, nau
 
 9 straipsnis. Uosto plėtros taryba
 
-Uosto strategijai ir plėtros programoms parengti, santykiams tarp uosto direkcijos, Palangos miesto savivaldybės ir kitų valstybės institucijų palaikyti Lietuvos Respublikos Vyriausybės nutarimu sudaroma uosto plėtros taryba iš Susisiekimo ir kitų suinteresuotų ministerijų, Klaipėdos apskrities viršininko administracijos, Palangos miesto savivaldybės, Šventosios uosto direkcijos, mokslo įstaigų bei uosto naudotojų ir (ar) jų asociacijų atstovų. Uosto plėtros tarybos nuostatus tvirtina Lietuvos Respublikos Vyriausybė. Uosto plėtros tarybos personalinę sudėtį tvirtina susisiekimo ministras.
+Uosto strategijai ir plėtros programoms parengti, santykiams tarp uosto direkcijos, Palangos miesto savivaldybės ir kitų valstybės institucijų palaikyti Lietuvos Respublikos Vyriausybės nutarimu sudaroma uosto plėtros taryba iš Susisiekimo ir kitų suinteresuotų ministerijų, Palangos miesto savivaldybės, Šventosios uosto direkcijos, mokslo įstaigų bei uosto naudotojų ir (ar) jų asociacijų atstovų. Uosto plėtros tarybos nuostatus tvirtina Lietuvos Respublikos Vyriausybė. Uosto plėtros tarybos personalinę sudėtį tvirtina susisiekimo ministras.
+
+Straipsnio pakeitimai:
+[Nr. XI-716](../../pakeitimai/2010/XI-716.md), 2010-03-30, Žin., 2010, Nr. 41-1941 (2010-04-10), i. k. 1101010ISTA00XI-716
 
 10 straipsnis. Uosto kapitonas
 
@@ -358,3 +363,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-716](../../pakeitimai/2010/XI-716.md), 2010-03-30, Žin., 2010, Nr. 41-1941 (2010-04-10), i. k. 1101010ISTA00XI-716
+Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo 9 straipsnio pakeitimo įstatymas
