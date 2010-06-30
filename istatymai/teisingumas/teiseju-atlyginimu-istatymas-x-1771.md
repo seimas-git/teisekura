@@ -146,7 +146,7 @@ II. BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALG
  –
  11,56
 
-Priedėlio redakcija nuo 2011-01-01:
+Priedėlio redakcija nuo 2012-01-01:
 
 Lietuvos Respublikos
 teisėjų atlyginimų įstatymo
@@ -236,6 +236,8 @@ II. BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALG
 Priedo pakeitimai:
 [Nr. XI-235](../../pakeitimai/2009/XI-235.md), 2009-04-28, Žin., 2009, Nr. 49-1940 (2009-04-30), i. k. 1091010ISTA00XI-235
 [Nr. XI-362](../../pakeitimai/2009/XI-362.md), 2009-07-17, Žin., 2009, Nr. 91-3917 (2009-07-31), i. k. 1091010ISTA00XI-362
+[Nr. XI-952](../../pakeitimai/2010/XI-952.md), 2010-06-30, Žin., 2010, Nr. 82-4306 (2010-07-13), i. k. 1101010ISTA00XI-952
+[Nr. XI-953](../../pakeitimai/2010/XI-952.md), 2010-06-30, Žin., 2010, Nr. 82-4307 (2010-07-13), i. k. 1101010ISTA00XI-953
 
 Pakeitimai:
 
@@ -253,3 +255,13 @@ Lietuvos Respublikos teisėjų atlyginimų įstatymo priedėlio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-362](../../pakeitimai/2009/XI-362.md), 2009-07-17, Žin., 2009, Nr. 91-3917 (2009-07-31), i. k. 1091010ISTA00XI-362
 Lietuvos Respublikos teisėjų atlyginimų įstatymo priedėlio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-952](../../pakeitimai/2010/XI-952.md), 2010-06-30, Žin., 2010, Nr. 82-4306 (2010-07-13), i. k. 1101010ISTA00XI-952
+Lietuvos Respublikos teisėjų atlyginimų įstatymo priedėlio pakeitimo įstatymo 3 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-953](../../pakeitimai/2010/XI-952.md), 2010-06-30, Žin., 2010, Nr. 82-4307 (2010-07-13), i. k. 1101010ISTA00XI-953
+Lietuvos Respublikos teisėjų atlyginimų įstatymo priedėlio pakeitimo įstatymo 2 straipsnio pakeitimo įstatymas
