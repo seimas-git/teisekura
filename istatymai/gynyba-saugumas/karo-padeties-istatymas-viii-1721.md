@@ -121,7 +121,9 @@ Straipsnio pakeitimai:
 
 1. Asmenys, esantys Lietuvos Respublikoje, įvedus karo padėtį, neturi teisės be specialaus karo komendanto leidimo pakeisti savo nuolatinę gyvenamąją vietą, išskyrus atvejus, kai pasitraukiama iš kovos veiksmų teritorijos arba šie asmenys evakuojami.
 
-2. Specialaus karo komendanto leidimo nereikia Respublikos Prezidentui, Seimo nariams, Vyriausybės nariams, taip pat atitinkamoje teritorijoje savo įgaliojimus vykdantiems apskričių viršininkams, savivaldybių tarybų ir valdybų nariams, merams, savivaldybių kontrolieriams, seniūnams, teisėjams, vidaus reikalų sistemos ir prokuratūros pareigūnams, kariniams pareigūnams ir šioje teritorijoje veikiančių karinių vienetų kariams.
+2. Specialaus karo komendanto leidimo nereikia Respublikos Prezidentui, Seimo nariams, Vyriausybės nariams, taip pat atitinkamoje teritorijoje savo įgaliojimus vykdantiems savivaldybių tarybų nariams, savivaldybių administracijų direktoriams, savivaldybių kontrolieriams, seniūnams, teisėjams, vidaus reikalų sistemos ir prokuratūros pareigūnams, kariniams pareigūnams ir šioje teritorijoje veikiančių karinių vienetų kariams.
+Straipsnio dalies pakeitimai:
+[Nr. XI-757](../../pakeitimai/2010/XI-757.md), 2010-04-13, Žin., 2010, Nr. 48-2306 (2010-04-27), i. k. 1101010ISTA00XI-757
 
 3. Dėl vykstančių karo veiksmų tam tikrą teritoriją uždara teritorija gali paskelbti ginkluotųjų pajėgų vadas, lauko pajėgų vadas, šioje teritorijoje veikiančio kariuomenės dalinio ar junginio vadas, taip pat šios teritorijos karo komendantas. Patekti į uždarą teritoriją ir iš jos išvykti galima tik turint specialų karo komendanto leidimą. Tokio leidimo nereikia Valstybės gynimo tarybos nariams, šioje teritorijoje savo įgaliojimus vykdantiems kariniams pareigūnams ir veikiančių karinių vienetų kariams.
 
@@ -223,9 +225,9 @@ Straipsnio dalies pakeitimai:
 
 3. Kai vietos savivaldos institucijos negali veikti, jų funkcijų atlikimą organizuoja karo komendantai.
 
-23 straipsnis. Apskričių viršininkų ir jų administracijų funkcijų perėmimas
-
-Karo padėties metu Vyriausybė gali sustabdyti apskričių viršininkų įgaliojimus. Apskričių viršininkų ir jų administracijų funkcijas komendantūros teritorijoje atlieka karo komendantai.
+23 straipsnis. Neteko galios nuo 2010-07-01
+Straipsnio naikinimas:
+[Nr. XI-757](../../pakeitimai/2010/XI-757.md), 2010-04-13, Žin. 2010, Nr. 48-2306 (2010-04-27), i. k. 1101010ISTA00XI-757
 
 24 straipsnis. Karo komendantai
 
@@ -237,7 +239,10 @@ Straipsnio dalies pakeitimai:
 
 25 straipsnis. Karo komendantų veiklos priežiūra
 
-Karo komendantų veiklą, atliekant vietos savivaldos institucijų, taip pat apskričių viršininkų funkcijas, prižiūri ginkluotųjų pajėgų vadas.
+Karo komendantų veiklą atliekant vietos savivaldos institucijų funkcijas prižiūri ginkluotųjų pajėgų vadas.
+
+Straipsnio pakeitimai:
+[Nr. XI-757](../../pakeitimai/2010/XI-757.md), 2010-04-13, Žin., 2010, Nr. 48-2306 (2010-04-27), i. k. 1101010ISTA00XI-757
 
 26 straipsnis. Ikiteisminio tyrimo įstaigos
 
@@ -397,3 +402,8 @@ Lietuvos Respublikos karo padėties įstatymo 14 ir 24 straipsnių pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-2330](../../pakeitimai/2004/IX-2330.md), 2004-07-08, Žin., 2004, Nr. 115-4273 (2004-07-24), i. k. 1041010ISTA0IX-2330
 Lietuvos Respublikos karo padėties įstatymo 37 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-757](../../pakeitimai/2010/XI-757.md), 2010-04-13, Žin., 2010, Nr. 48-2306 (2010-04-27), i. k. 1101010ISTA00XI-757
+Lietuvos Respublikos karo padėties įstatymo 11, 25 straipsnių pakeitimo ir 23 straipsnio pripažinimo netekusiu galios įstatymas
