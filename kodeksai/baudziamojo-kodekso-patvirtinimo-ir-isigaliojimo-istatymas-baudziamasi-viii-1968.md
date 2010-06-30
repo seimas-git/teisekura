@@ -5746,17 +5746,31 @@ Straipsnio pakeitimai:
 
 266 straipsnis. Neteisėtas disponavimas pirmos
 kategorijos narkotinių ar psichotropinių medžiagų pirmtakais (prekursoriais)
-1. Tas, kas
-neteisėtai gamino, įgijo, laikė, gabeno, siuntė arba pardavė ar kitaip
+1.
+Tas, kas neteisėtai gamino, įgijo, laikė, gabeno, siuntė arba pardavė ar kitaip
 realizavo pirmos kategorijos narkotinių ar psichotropinių medžiagų pirmtakus
 (prekursorius),
-baudžiamas bauda
-arba areštu, arba laisvės atėmimu iki ketverių metų.
-2. Už šiame
-straipsnyje numatytas veikas atsako ir juridinis asmuo.
+baudžiamas
+bauda arba laisvės atėmimu iki trejų metų.
+2.
+Tas, kas neteisėtai gamino, įgijo, laikė, gabeno, siuntė arba pardavė ar kitaip
+realizavo didelį kiekį pirmos kategorijos narkotinių ar psichotropinių medžiagų
+pirmtakų (prekursorių),
+baudžiamas
+laisvės atėmimu nuo trejų iki šešerių metų.
+3.
+Tas, kas neteisėtai gamino, įgijo, laikė, gabeno, siuntė arba pardavė ar kitaip
+realizavo labai didelį kiekį pirmos kategorijos narkotinių ar psichotropinių
+medžiagų pirmtakų (prekursorių),
+baudžiamas
+laisvės atėmimu nuo šešerių iki dešimties metų.
+4. Už
+šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
 [Nr. X-711](../pakeitimai/2006/X-711.md), 2006-06-22,
 Žin., 2006, Nr. 77-2961 (2006-07-14)
+[Nr. XI-974](../pakeitimai/2010/XI-974.md), 2010-06-30, Žin., 2010, Nr.
+86-4527 (2010-07-20)
 
 267 straipsnis. Neteisėtas disponavimas
 stipriai veikiančiomis ar nuodingosiomis medžiagomis
@@ -5818,6 +5832,15 @@ narkotinių ir psichotropinių medžiagų sąrašus.
 Kokį narkotinių ar psichotropinių medžiagų kiekį laikyti nedideliu, kokį
 dideliu ir labai dideliu, nustatoma remiantis Lietuvos Respublikos sveikatos
 apsaugos ministerijos patvirtintomis rekomendacijomis.
+3. Kokį pirmos
+kategorijos narkotinių ir psichotropinių medžiagų pirmtakų (prekursorių) kiekį
+laikyti dideliu ir labai dideliu, nustatoma remiantis Lietuvos Respublikos
+Vyriausybės įgaliotos įstaigos, atsakingos už veiklos, susijusios su pirmos
+kategorijos narkotinių ir psichotropinių medžiagų pirmtakais (prekursoriais)
+licencijavimą, patvirtintomis rekomendacijomis.
+Straipsnio pakeitimai:
+[Nr. XI-974](../pakeitimai/2010/XI-974.md), 2010-06-30, Žin., 2010, Nr.
+86-4527 (2010-07-20)
 
 XXXVIII SKYRIUS
 NUSIKALTIMAI
@@ -5856,8 +5879,8 @@ Straipsnio pakeitimai:
 
 270(1)
 straipsnis. Neteisėta prekyba ozono sluoksnį ardančiomis medžiagomis
-1. Tas, kas
-neteisėtai pardavė ar kitaip realizavo ozono sluoksnį ardančias medžiagas,
+1. Tas, kas neteisėtai
+pardavė ar kitaip realizavo ozono sluoksnį ardančias medžiagas,
 baudžiamas bauda
 arba areštu, arba laisvės atėmimu iki dvejų metų.
 2. Už šiame
@@ -6027,8 +6050,8 @@ Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 užkrečiamosiomis ligomis taisyklių pažeidimas
 1.
 Tas, kas pažeidė teisės aktų dėl sveikatos apsaugos reikalavimus ar
-užkrečiamųjų ligų profilaktikos kontrolės taisykles, jeigu dėl to išplito
-susirgimas ar kilo epidemija,
+užkrečiamųjų ligų profilaktikos kontrolės taisykles, jeigu dėl to išplito susirgimas
+ar kilo epidemija,
 baudžiamas
 bauda arba areštu arba laisvės atėmimu iki trejų metų.
 2.
@@ -6056,10 +6079,10 @@ prieduose nurodytų saugomų rūšių laukiniai gyvūnai ir augalai;
 3) 1992 m. gegužės 21 d. Tarybos direktyvos 92/43/EEB dėl
 natūralių buveinių ir laukinės faunos bei floros apsaugos IV priede nurodytų
 saugomų rūšių laukiniai gyvūnai ir augalai;
-4)
-1979 m. balandžio 2 d. Tarybos direktyvos 79/409/EEB dėl laukinių paukščių
-apsaugos I priede nurodyti ir šios direktyvos 4 straipsnio 2 dalyje nurodyti
-laukiniai paukščiai.
+4) 1979
+m. balandžio 2 d. Tarybos direktyvos 79/409/EEB dėl laukinių paukščių apsaugos
+I priede nurodyti ir šios direktyvos 4 straipsnio 2 dalyje nurodyti laukiniai
+paukščiai.
 Įstatymas papildytas
 straipsniu:
 [Nr. XI-579](../pakeitimai/2009/XI-579.md), 2009-12-17, Žin., 2010, Nr. 1-1 (2010-01-05)
@@ -6081,9 +6104,8 @@ baudžiamas
 teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimu arba
 areštu, arba laisvės atėmimu iki penkerių metų.
 2.
-Tas, kas padarė šio straipsnio 1 dalyje numatytą veiką, jeigu dėl to žuvo
-žmogus arba buvo sunkiai sužaloti žmonės, arba padaryta labai didelės turtinės
-žalos,
+Tas, kas padarė šio straipsnio 1 dalyje numatytą veiką, jeigu dėl to žuvo žmogus
+arba buvo sunkiai sužaloti žmonės, arba padaryta labai didelės turtinės žalos,
 baudžiamas
 laisvės atėmimu nuo trejų iki aštuonerių metų.
 3.
@@ -6093,8 +6115,8 @@ baudžiamas
 teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimu arba
 bauda, arba areštu.
 4.
-Asmuo atsako pagal šio straipsnio 1 ir 2 dalis tik tais atvejais, kai jose numatytos
-veikos padarytos dėl neatsargumo.
+Asmuo atsako pagal šio straipsnio 1 ir 2 dalis tik tais atvejais, kai jose
+numatytos veikos padarytos dėl neatsargumo.
 5.
 Šio straipsnio 3 dalyje numatyta veika yra nusikalstama ir tais atvejais, kai
 ji padaryta dėl neatsargumo.
@@ -6147,14 +6169,14 @@ asmeniui padaryta didelės turtinės žalos,
 baudžiamas bauda arba areštu,
 arba laisvės atėmimu iki trejų metų.
 3.
-Tas, kas vairuodamas kelių transporto priemonę pažeidė kelių eismo saugumo ar transporto
-priemonės eksploatavimo taisykles, jeigu dėl to įvyko eismo įvykis, dėl kurio
-buvo sunkiai sutrikdyta kito žmogaus sveikata,
+Tas, kas vairuodamas kelių transporto priemonę pažeidė kelių eismo saugumo ar
+transporto priemonės eksploatavimo taisykles, jeigu dėl to įvyko eismo įvykis,
+dėl kurio buvo sunkiai sutrikdyta kito žmogaus sveikata,
 baudžiamas
 teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimu arba
 bauda, arba areštu, arba laisvės atėmimu iki penkerių metų.
-4.
-Tas, kas padarė šio straipsnio 3 dalyje numatytą veiką būdamas apsvaigęs nuo
+4. Tas,
+kas padarė šio straipsnio 3 dalyje numatytą veiką būdamas apsvaigęs nuo
 alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų,
 baudžiamas
 laisvės atėmimu iki šešerių metų.
@@ -6172,9 +6194,9 @@ laisvės atėmimu nuo trejų iki dešimties metų.
 7.
 Asmuo atsako pagal šio straipsnio 1–6 dalis tik tais atvejais, kai jose
 numatytos veikos yra padarytos dėl neatsargumo.
-8.
-Laikoma, kad asmuo yra apsvaigęs nuo alkoholio, kai jo kraujyje yra 0,4
-promilės ir daugiau alkoholio.
+8. Laikoma,
+kad asmuo yra apsvaigęs nuo alkoholio, kai jo kraujyje yra 0,4 promilės ir
+daugiau alkoholio.
 9.
 Šiame straipsnyje nurodytos kelių transporto priemonės yra visų rūšių
 automobiliai, traktoriai, kitos savaeigės mašinos, troleibusai, motociklai ir
@@ -6245,8 +6267,7 @@ baudžiamąjį nusižengimą ir
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu.
 Straipsnio pakeitimai:
-[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28,
-Žin., 2007, Nr. 81-3309 (2007-07-21)
+[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 
 XLI
 SKYRIUS
@@ -6398,8 +6419,8 @@ pagrobimas ar kitoks neteisėtas įgijimas
 Tas,
 kas pagrobė, pirko ar kitaip neteisėtai įgijo materialų objektą, kurio turinys
 ar informacija apie jį yra tarnybos paslaptis, ar perdavė taip įgytą objektą ar
-informaciją trečiajam asmeniui, jeigu nebuvo šnipinėjimo ar padėjimo užsienio valstybei
-veikti prieš Lietuvos Respubliką požymių,
+informaciją trečiajam asmeniui, jeigu nebuvo šnipinėjimo ar padėjimo užsienio
+valstybei veikti prieš Lietuvos Respubliką požymių,
 baudžiamas
 bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
 
@@ -6575,9 +6596,8 @@ valstybės kontrolinio prabavimo ženklo įspaudo pagrobimas, suklastojimas,
 realizavimas ar netikro įspaudo panaudojimas
 1.
 Tas, kas pagrobė, neteisėtai perdirbo, pagamino, panaudojo arba realizavo
-valstybinio kontrolinio prabavimo ženklo arba Lietuvos Respublikos
-tarptautinėje sutartyje numatyto ar užsienio valstybės kontrolinio prabavimo
-ženklo įspaudą,
+valstybinio kontrolinio prabavimo ženklo arba Lietuvos Respublikos tarptautinėje
+sutartyje numatyto ar užsienio valstybės kontrolinio prabavimo ženklo įspaudą,
 baudžiamas bauda
 arba areštu, arba laisvės atėmimu iki dvejų metų.
 2. Už šiame
@@ -6586,7 +6606,8 @@ Straipsnio pakeitimai:
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
 
 306(1) straipsnis. Transporto
-priemonės identifikavimo numerių suklastojimas, neteisėtas sunaikinimas ar pakeitimas
+priemonės identifikavimo numerių suklastojimas, neteisėtas sunaikinimas ar
+pakeitimas
 1. Tas, kas
 suklastojo, neteisėtai sunaikino ar pakeitė transporto priemonės identifikavimo
 numerius,
@@ -6630,8 +6651,7 @@ Straipsnio pakeitimai:
 1.
 Tas, kas įtraukė asmenį į prostituciją,
 baudžiamas
-bauda arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki trejų
-metų.
+bauda arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki trejų metų.
 2.
 Tas, kas įtraukė į prostituciją materialiai, dėl tarnybos ar kitaip priklausomą
 asmenį arba įtraukė į prostituciją asmenį panaudodamas fizinę ar psichinę
@@ -6654,8 +6674,7 @@ atėmimu arba bauda, arba laisvės atėmimu iki dvejų metų.
 straipsnyje numatytas veikas atsako ir juridinis asmuo.
 Kodeksas papildytas
 straipsniu:
-[Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23,
-Žin., 2005, Nr. 81-2945 (2005-06-30)
+[Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23, Žin., 2005, Nr. 81-2945 (2005-06-30)
 
 309 straipsnis. Disponavimas pornografinio turinio
 dalykais
@@ -6877,7 +6896,8 @@ laisvės atėmimu nuo ketverių iki aštuonerių metų.
 324 straipsnis. Krašto apsaugos turto praradimas
 Karys,
 dėl aplaidumo praradęs jam tarnybos reikalams patikėtą ginklą, šaudmenis,
-sprogmenis, sprogstamąsias medžiagas, transporto priemonę ar kitą karo techniką,
+sprogmenis, sprogstamąsias medžiagas, transporto priemonę ar kitą karo
+techniką,
 baudžiamas
 areštu arba laisvės atėmimu iki trejų metų.
 
@@ -6930,8 +6950,8 @@ Karys yra Lietuvos Respublikos pilietis, atliekantis privalomąją (pradinę ar
 aktyviajame rezerve), profesinę ar savanorių karo tarnybą.
 2.
 Šauktinis yra karo prievolininkas, Karo prievolės įstatymo nustatyta tvarka ir
-būdais iki nustatyto amžiaus neatlikęs privalomosios pradinės ar alternatyviosios
-tarnybos ir nuo jos neatleistas.
+būdais iki nustatyto amžiaus neatlikęs privalomosios pradinės ar
+alternatyviosios tarnybos ir nuo jos neatleistas.
 
                                                                                     Lietuvos
 Respublikos
@@ -6952,9 +6972,9 @@ ryšium su euro įvedimu (OL 2004 m. specialusis leidimas, 19 skyrius, 1
 tomas, p. 187).
 3. 2001
 m. gruodžio 6 d. Tarybos pagrindų sprendimas 2001/888/TVR, iš dalies keičiantis
-Tarybos pagrindų sprendimą 2000/383/TVR dėl apsaugos nuo padirbinėjimo griežtinimo
-kriminalinėmis bausmėmis ir kitokiomis sankcijomis ryšium su euro įvedimu (OL 2004
-m. specialusis leidimas, 19 skyrius, 4 tomas, p. 182).
+Tarybos pagrindų sprendimą 2000/383/TVR dėl apsaugos nuo padirbinėjimo
+griežtinimo kriminalinėmis bausmėmis ir kitokiomis sankcijomis ryšium su euro
+įvedimu (OL 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p. 182).
 4. 2001 m.
 gegužės 28 d. Tarybos pagrindų sprendimas 2001/413/TVR, skirtas kovai su
 sukčiavimu negrynosiomis mokėjimo priemonėmis ir jų klastojimu (OL 2004 m.
@@ -7177,7 +7197,8 @@ KODEKSO IR BAUDŽIAMOJO PROCESO KODEKSO PAKEITIMO ĮSTATYMAS
 15.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
+[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28,
+Žin., 2007, Nr. 81-3309 (2007-07-21)
 BAUDŽIAMOJO
 KODEKSO 7, 38, 47, 63, 66, 70, 75, 82, 93, 129, 166, 167, 172, 178, 180, 181,
 182, 183, 184, 185, 189, 194, 196, 197, 198, 198(1), 198(2), 199, 202, 213,
@@ -7263,9 +7284,16 @@ Lietuvos Respublikos Seimas, Įstatymas
 BAUDŽIAMOJO KODEKSO PAPILDYMO 271(1)
 STRAIPSNIU ĮSTATYMAS
 
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-974](../pakeitimai/2010/XI-974.md), 2010-06-30, Žin., 2010, Nr.
+86-4527 (2010-07-20)
+BAUDŽIAMOJO KODEKSO 266, 269 STRAIPSNIŲ
+PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+
 *** Pabaiga ***
 
 Redagavo Aušrinė Trapinskienė
-(2010-07-15)
+(2010-07-21)
 
 autrap@lrs.lt
