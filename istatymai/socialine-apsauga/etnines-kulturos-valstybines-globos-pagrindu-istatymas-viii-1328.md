@@ -101,11 +101,11 @@ Straipsnio punkto pakeitimai:
 
 3) regioninės etninės kultūros globos tarybos – regioniniai Etninės kultūros globos tarybos padaliniai, į kuriuos Etninės kultūros globos  tarybos nustatyta tvarka atstovus deleguoja etnografiniame regione veikiančios visuomeninės ir valstybės institucijos, susijusios su etninės kultūros globa;
 
-4) apskričių viršininkai;
-
-5) savivaldybių institucijos.
+4) savivaldybių institucijos.
 Straipsnio punkto pakeitimai:
 [Nr. IX-2531](../../pakeitimai/2004/IX-2531.md), 2004-11-02, Žin., 2004, Nr. 170-6237 (2004-11-25), i. k. 1041010ISTA0IX-2531
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
 2. Etninės kultūros valstybinės globos institucijų kompetencija:
 
@@ -115,11 +115,13 @@ Straipsnio punkto pakeitimai:
 
 2) Vyriausybė garantuoja reikiamą valstybės paramą etninei kultūrai; ministerijos pagal kompetenciją užtikrina etninės kultūros politikos įgyvendinimą, jų valdymo sričiai priskirtose institucijose sudaro sąlygas etninės kultūros veiklai;
 
-3) regioninės etninės kultūros globos tarybos padeda apskričių viršininkams ir savivaldos institucijoms spręsti etnografinio regiono etninės kultūros globos klausimus;
+3) regioninės etninės kultūros globos tarybos padeda savivaldybių institucijoms spręsti etnografinio regiono etninės kultūros globos klausimus;
+Straipsnio punkto pakeitimai:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
-4) apskričių viršininkai rūpinasi visų į apskrities teritoriją įeinančių etnografinių regionų etninės kultūros problemų sprendimu, išlaiko esamas ir steigia naujas etninės kultūros globai reikalingas etninės kultūros institucijas ir jų padalinius, darbuotojų etatus;
-
-5) savivaldybės rūpinasi vietos etninės kultūros išsaugojimu ir stiprinimu, išlaiko esamas ir (ar) steigia naujas etninės kultūros globai reikalingas institucijas ar padalinius, darbuotojų etatus, organizuoja etninės kultūros vertybių rinkimą, fiksavimą bei tyrinėjimą, bendradarbiaudamos su šalies mokslinio tyrimo ir metodinėmis institucijomis bei organizacijomis.
+4) savivaldybės rūpinasi vietos etninės kultūros išsaugojimu ir stiprinimu, išlaiko esamas ir (ar) steigia naujas etninės kultūros globai reikalingas institucijas ar padalinius, darbuotojų etatus, organizuoja etninės kultūros vertybių rinkimą, fiksavimą bei tyrinėjimą, bendradarbiaudamos su šalies mokslinio tyrimo ir metodinėmis institucijomis bei organizacijomis.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
 6 straipsnis. Etninės kultūros vertybių kaupimas, apsauga, tyrimas ir šios veiklos koordinavimas
 
@@ -183,7 +185,9 @@ Straipsnio dalies pakeitimai:
 
 1) kaupia informaciją apie etninės kultūros gyvosios tradicijos būklę ir apraiškas Lietuvoje bei lietuvių bendruomenėse užsienyje;
 
-2) teikia metodinę ir organizacinę paramą etninės kultūros srityje apskričių bei savivaldybių institucijoms;
+2) teikia metodinę ir organizacinę paramą etninės kultūros srityje savivaldybių institucijoms;
+Straipsnio punkto pakeitimai:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
 3) leidžia etninę kultūrą populiarinančius informacinius bei metodinius leidinius;
 
@@ -199,7 +203,9 @@ Straipsnio dalies pakeitimai:
 
 7. Valstybė remia nevyriausybines organizacijas (sąjungas, draugijas, klubus, ansamblius bei kitas folklorinės raiškos formas), kurios rūpinasi etnine kultūra, skatina ir koordinuoja jų pastangas pažinti, plėtoti ir propaguoti etninę kultūrą.
 
-8. Valstybės ir savivaldos institucijos įstatymų nustatyta tvarka panaudos pagrindais gali suteikti patalpas ar kitą turtą, reikalingą etninės kultūros subjektų veiklai.
+8. Valstybės ir savivaldybių institucijos įstatymų nustatyta tvarka panaudos pagrindais gali suteikti patalpas ar kitą turtą, reikalingą etninės kultūros subjektų veiklai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
 9. Lietuvos nacionalinio radijo ir televizijos taryba, nustatydama etninės kultūros laidų transliavimą (trukmę ir turinį), atsižvelgia į Etninės kultūros globos tarybos siūlymus.
 
@@ -238,15 +244,25 @@ Straipsnio dalies pakeitimai:
 
 2. Kultūros bei Švietimo ir mokslo ministerijos išlaiko jų valdymo sričiai priskirtas etninės kultūros institucijas, finansuoja etninės kultūros programas.
 
-3. Apskričių viršininkai ir savivaldybės išlaiko jų globai priskirtas etninės kultūros institucijas, finansuoja savo regiono etninės kultūros vertybių kaupimo, konservavimo, restauravimo, tyrimo bei populiarinimo programas.
+3. Savivaldybės išlaiko jų globai priskirtas etninės kultūros institucijas, finansuoja savivaldybių etninės kultūros vertybių kaupimo, konservavimo, restauravimo, tyrimo bei populiarinimo programas.
+Straipsnio dalies pakeitimai:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
 4. Kultūros bei Švietimo ir mokslo ministerijos finansuoja etninės kultūros tyrimams skirtus renginius (konferencijas, simpoziumus ir pan.), etninės kultūros tyrinėtojų studijas bei dalyvavimą moksliniuose renginiuose užsienyje.
 
 5. Kultūros bei Švietimo ir mokslo ministerijos, valstybės ir kiti mokslo bei kultūros fondai remia ekspertų aprobuotų etninės kultūros tęstinių leidinių, mokslo darbų, etninės kultūros reprezentavimui bei švietimui skirtų leidinių parengimą spaudai ir publikavimą, kino ir videofilmų, garso, vaizdo ir kompiuterinių įrašų rengimą, gamybą ir populiarinimą.
 
-6. Kultūros ministerija, apskričių administracijos ir savivaldybės finansuoja arba remia etnine kultūra pagrįstas regiono, miestų ir miestelių šventes, taip pat vietinius ir tarptautinius folkloro festivalius bei kitus etninės kultūros populiarinimui skirtus renginius.
+6. Kultūros ministerija finansuoja etnine kultūra pagrįstas etnografinių regionų šventes ir tarptautinius folkloro festivalius.
+Straipsnio dalies pakeitimai:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
-7. Spaudos, radijo ir televizijos rėmimo fondas, atsižvelgdamas į Etninės kultūros globos tarybos rekomendacijas, remia viešosios informacijos rengėjų programas, skirtas etninei kultūrai populiarinti, etninės kultūros periodinius leidinius.
+7. Savivaldybės finansuoja arba remia etnine kultūra pagrįstas miestų ir miestelių šventes, vietinius ir tarptautinius folkloro festivalius ir kitus etninės kultūros populiarinimui skirtus renginius.
+Papildyta straipsnio dalimi:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
+
+8. Spaudos, radijo ir televizijos rėmimo fondas, atsižvelgdamas į Etninės kultūros globos tarybos rekomendacijas, remia viešosios informacijos rengėjų programas, skirtas etninei kultūrai populiarinti, etninės kultūros periodinius leidinius.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
 
 11 straipsnis. Neteko galios nuo 2006-01-17
 Straipsnio naikinimas:
@@ -276,3 +292,8 @@ Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-484](../../pakeitimai/2006/X-484.md), 2006-01-09, Žin., 2006, Nr. 6-192 (2006-01-17), i. k. 1061010ISTA000X-484
 Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo 10 straipsnio pakeitimo ir 11 straipsnio bei IV skyriaus pripažinimo netekusiais galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-749](../../pakeitimai/2010/XI-749.md), 2010-04-13, Žin., 2010, Nr. 48-2299 (2010-04-27), i. k. 1101010ISTA00XI-749
+Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo 5, 8, 10 straipsnių pakeitimo ir papildymo įstatymas
