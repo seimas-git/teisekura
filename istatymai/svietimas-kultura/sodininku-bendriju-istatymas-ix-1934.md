@@ -108,6 +108,23 @@ Straipsnio dalies pakeitimai:
 [Nr. X-1795](../../pakeitimai/2008/X-1795.md), 2008-11-11, Žin., 2008, Nr. 135-5231 (2008-11-25), i. k. 1081010ISTA00X-1795
 [Nr. XI-996](../../pakeitimai/2010/XI-996.md), 2010-07-02, Žin., 2010, Nr. 84-4405 (2010-07-15), i. k. 1101010ISTA00XI-996
 
+7. Pastatai gali būti statomi, jeigu neviršijami šie rodikliai:
+
+1) sklypo užstatymo didžiausias tankumas – 30 proc.;
+
+2) gyvenamojo pastato ar sodo namo didžiausias aukštis – 8,5 m;
+
+3) priklausinio (pastato) didžiausias aukštis – 6 m;
+
+4) priklausinio (pastato), priskiriamo nesudėtingiems statiniams, didžiausias aukštis – 5 m.
+
+Papildyta straipsnio dalimi:
+[Nr. XI-996](../../pakeitimai/2010/XI-996.md), 2010-07-02, Žin., 2010, Nr. 84-4405 (2010-07-15), i. k. 1101010ISTA00XI-996
+
+8. Nauji gyvenamieji namai gali būti statomi ne mažesniame kaip 0,04 ha sodo sklype.
+Papildyta straipsnio dalimi:
+[Nr. XI-996](../../pakeitimai/2010/XI-996.md), 2010-07-02, Žin., 2010, Nr. 84-4405 (2010-07-15), i. k. 1101010ISTA00XI-996
+
 9. Šio straipsnio 7 dalyje nurodyti rodikliai gali būti viršyti tik tuo atveju, jeigu yra patvirtinti atitinkami teritorijų planavimo dokumentai.
 Papildyta straipsnio dalimi:
 [Nr. XI-996](../../pakeitimai/2010/XI-996.md), 2010-07-02, Žin., 2010, Nr. 84-4405 (2010-07-15), i. k. 1101010ISTA00XI-996
