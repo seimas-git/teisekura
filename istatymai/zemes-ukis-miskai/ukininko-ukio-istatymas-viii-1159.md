@@ -41,7 +41,9 @@ Straipsnio pakeitimai:
 
 2. Ūkininko statusą fizinis asmuo įgyja nuo ūkio įregistravimo Ūkininkų ūkių registre. Ūkininkas šio statuso netenka nuo ūkio išregistravimo iš Ūkininkų ūkių registro.
 
-3. Ūkininkas privalo turėti bent vieną sąskaitą Lietuvos Respublikoje įregistruotame banke ar kitoje kredito įstaigoje.
+3. Ūkininkas privalo turėti bent vieną sąskaitą Lietuvos Respublikoje, kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje įregistruotame banke arba kitoje kredito įstaigoje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1023](../../pakeitimai/2010/XI-1023.md), 2010-09-21, Žin., 2010, Nr. 118-5996 (2010-10-02), i. k. 1101010ISTA0XI-1023
 
 ANTRASIS SKIRSNIS
 ŪKININKO VEIKLOS PAGRINDAI
@@ -220,3 +222,8 @@ Lietuvos Respublikos ūkininko ūkio įstatymo 1, 2, 9 straipsnių pakeitimo ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-178](../../pakeitimai/2009/XI-178.md), 2009-02-19, Žin., 2009, Nr. 25-980 (2009-03-05), i. k. 1091010ISTA00XI-178
 Lietuvos Respublikos ūkininko ūkio įstatymo 10 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1023](../../pakeitimai/2010/XI-1023.md), 2010-09-21, Žin., 2010, Nr. 118-5996 (2010-10-02), i. k. 1101010ISTA0XI-1023
+Lietuvos Respublikos ūkininko ūkio įstatymo 3 straipsnio pakeitimo įstatymas
