@@ -288,6 +288,9 @@ Straipsnio dalies pakeitimai:
 
 6. Priemonės priešgaisrinei saugai užtikrinti visų rūšių įmonėse, įstaigose, organizacijose finansuojamos iš jų arba joms skirtų lėšų.
 
+7. Neteko galios nuo 2010-10-02
+Straipsnio dalies naikinimas:
+[Nr. XI-1018](../../pakeitimai/2010/XI-623.md), 2010-09-21, Žin. 2010, Nr. 118-5992 (2010-10-02), i. k. 1101010ISTA0XI-1018
 Straipsnio dalies pakeitimai:
 [Nr. XI-623](../../pakeitimai/2010/XI-623.md), 2009-12-22, Žin., 2010, Nr. 1-30 (2010-01-05), i. k. 1091010ISTA00XI-623
 
@@ -331,6 +334,10 @@ Papildyta straipsnio punktu:
 1) kontroliuojant objektų atitiktį priešgaisrinę saugą reglamentuojantiems teisės aktams;
 
 2) kontroliuojant, kaip įgyvendinti projektiniai ir techniniai sprendimai atitinka priešgaisrinę saugą reglamentuojančių teisės aktų reikalavimus, užtikrinančius objektų ir juose dirbančių arba esančių žmonių apsaugą nuo gaisrų;
+
+3) Neteko galios nuo 2010-10-02
+Straipsnio punkto naikinimas:
+[Nr. XI-1018](../../pakeitimai/2010/XI-623.md), 2010-09-21, Žin. 2010, Nr. 118-5992 (2010-10-02), i. k. 1101010ISTA0XI-1018
 
 4) vertinant produktų ir paslaugų atitiktį;
 
