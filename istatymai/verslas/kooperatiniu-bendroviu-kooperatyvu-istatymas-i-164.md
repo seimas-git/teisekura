@@ -21,7 +21,9 @@ Lietuvos valstybė palaiko kooperatinį judėjimą, pripažįsta kooperatinių b
 
 1. Kooperacija – įstatymu pagrįstas veiklos ir išteklių sutelkimas dalyvių bendriems tikslams įgyvendinti. Tuo tikslu gali būti steigiamos kooperatinės bendrovės.
 
-2. Kooperatinė bendrovė – įstatymų nustatyta tvarka fizinių ir (arba) juridinių asmenų įsteigta įmonė, skirta narių ekonominiams, socialiniams bei kultūriniams poreikiams tenkinti. Jos nariai įneša lėšas kapitalui sudaryti, tarpusavyje pasiskirsto riziką bei naudą pagal narių prekių ir paslaugų apyvartą su šia bendrove ir aktyviai dalyvauja kooperatinės bendrovės valdyme.
+2. Kooperatinė bendrovė – įstatymų nustatyta tvarka fizinių ir (arba) Lietuvos Respublikoje įsteigtų juridinių asmenų, kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje įsteigtų juridinių asmenų ar kitų organizacijų ir jų filialų (toliau – juridinis asmuo) įsteigta įmonė, skirta narių ekonominiams, socialiniams ir kultūriniams poreikiams tenkinti. Jos nariai įneša lėšas kapitalui sudaryti, tarpusavyje pasiskirsto riziką ir naudą pagal narių prekių ir paslaugų apyvartą su šia bendrove ir aktyviai dalyvauja kooperatinės bendrovės valdyme.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1021](../../pakeitimai/2010/XI-1021.md), 2010-09-21, Žin., 2010, Nr. 118-5994 (2010-10-02), i. k. 1101010ISTA0XI-1021
 
 3. Pajaus vardinis dokumentas – dokumentas, patvirtinantis asmens dalyvavimą sudarant kooperatinės bendrovės kapitalą ir šio Įstatymo nustatytus kooperatinės bendrovės įsipareigojimus kooperatinės bendrovės nariui. Kooperatinės bendrovės pajams Vertybinių popierių įstatymas netaikomas.
 Straipsnio dalies pakeitimai:
@@ -45,7 +47,9 @@ Straipsnio dalies pakeitimai:
 
 4. Kooperatinė bendrovė turi savo pavadinimą. Pavadinime turi būti žodžiai „kooperatinė bendrovė“ arba „kooperatyvas“.
 
-5. Kooperatinės bendrovės buveinė yra Lietuvos Respublikoje.
+5. Neteko galios nuo 2010-10-02
+Straipsnio dalies naikinimas:
+[Nr. XI-1021](../../pakeitimai/2010/XI-1021.md), 2010-09-21, Žin. 2010, Nr. 118-5994 (2010-10-02), i. k. 1101010ISTA0XI-1021
 
 31 straipsnis. Žemės ūkio kooperatinė bendrovė (kooperatyvas)
 
@@ -129,7 +133,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-604](../../pakeitimai/2009/XI-604.md), 2009-12-22, Žin., 2010, Nr. 1-15 (2010-01-05), i. k. 1091010ISTA00XI-604
 
-6. Kooperatinės bendrovės steigimo sutartis, sudaryta šiame straipsnyje nustatyta tvarka, suteikia teisę atidaryti kaupiamąją steigiamos kooperatinės bendrovės sąskaitą Lietuvos Respublikoje įregistruotame banke.
+6. Kooperatinės bendrovės steigimo sutartis, sudaryta šiame straipsnyje nustatyta tvarka, suteikia teisę atidaryti kaupiamąją steigiamos kooperatinės bendrovės sąskaitą banke arba kitoje kredito įstaigoje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1021](../../pakeitimai/2010/XI-1021.md), 2010-09-21, Žin., 2010, Nr. 118-5994 (2010-10-02), i. k. 1101010ISTA0XI-1021
 
 5 straipsnis. Įstatai
 
@@ -678,3 +684,8 @@ Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 3-1 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-604](../../pakeitimai/2009/XI-604.md), 2009-12-22, Žin., 2010, Nr. 1-15 (2010-01-05), i. k. 1091010ISTA00XI-604
 Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 4, 5 straipsnių pakeitimo ir papildymo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1021](../../pakeitimai/2010/XI-1021.md), 2010-09-21, Žin., 2010, Nr. 118-5994 (2010-10-02), i. k. 1101010ISTA0XI-1021
+Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo 2, 3 ir 4 straipsnių pakeitimo įstatymas
