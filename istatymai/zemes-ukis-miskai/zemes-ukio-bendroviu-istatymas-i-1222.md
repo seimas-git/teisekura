@@ -36,9 +36,11 @@ BENDROSIOS NUOSTATOS
 
 5. Bendrovė privalo turėti savo pavadinimą, pagal kurį ją būtų galima atskirti nuo kitų juridinių asmenų.
 
-6. Bendrovės buveinė turi būti Lietuvos Respublikoje.
+6. Bendrovės buveinė turi būti Lietuvos Respublikoje, kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje.
 Papildyta straipsnio dalimi:
 [Nr. XI-607](../../pakeitimai/2009/XI-607.md), 2009-12-22, Žin., 2010, Nr. 1-18 (2010-01-05), i. k. 1091010ISTA00XI-607
+Straipsnio dalies pakeitimai:
+[Nr. XI-1020](../../pakeitimai/2010/XI-1020.md), 2010-09-21, Žin., 2010, Nr. 118-5993 (2010-10-02), i. k. 1101010ISTA0XI-1020
 
 4 straipsnis. Bendrovės teisės ir pareigos
 
@@ -685,3 +687,8 @@ Lietuvos Respublikos garantinio fondo įstatymo, Įmonių bankroto įstatymo, La
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-607](../../pakeitimai/2009/XI-607.md), 2009-12-22, Žin., 2010, Nr. 1-18 (2010-01-05), i. k. 1091010ISTA00XI-607
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo 3, 7, 10 straipsnių pakeitimo ir papildymo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1020](../../pakeitimai/2010/XI-1020.md), 2010-09-21, Žin., 2010, Nr. 118-5993 (2010-10-02), i. k. 1101010ISTA0XI-1020
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo 3 straipsnio pakeitimo įstatymas
