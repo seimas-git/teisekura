@@ -33,7 +33,9 @@ Straipsnio pakeitimai:
 
 2. Tarnybinis pasas gali būti išduodamas kitiems asmenims, kurie atlikdami tarnybines pareigas vyksta į užsienį tarnybos tikslais. Šių asmenų pareigybių sąrašą nustato Vyriausybė.
 
-3. Tarnybinis pasas išduodamas šio straipsnio 1 ir 2 dalyse nurodytiems asmenims, turintiems asmens tapatybės kortelę.
+3. Tarnybinis pasas išduodamas šio straipsnio 1 ir 2 dalyse nurodytiems asmenims, turintiems asmens tapatybės kortelę, Lietuvos Respublikos išduotą pasą arba Lietuvos Respublikos piliečio pasą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1059](../../pakeitimai/2010/XI-1059.md), 2010-10-12, Žin., 2010, Nr. 125-6382 (2010-10-23), i. k. 1101010ISTA0XI-1059
 
 4. Tarnybinis pasas neišduodamas asmenims, kuriems pagal Diplomatinės tarnybos įstatymą gali būti išduotas diplomatinis pasas.
 
@@ -177,3 +179,8 @@ Lietuvos Respublikos tarnybinio paso įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-706](../../pakeitimai/2006/X-706.md), 2006-06-20, Žin., 2006, Nr. 77-2958 (2006-07-14), i. k. 1061010ISTA000X-706
 Lietuvos Respublikos tarnybinio paso įstatymo 1, 5 straipsnių pakeitimo ir papildymo bei Įstatymo papildymo priedu įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1059](../../pakeitimai/2010/XI-1059.md), 2010-10-12, Žin., 2010, Nr. 125-6382 (2010-10-23), i. k. 1101010ISTA0XI-1059
+Lietuvos Respublikos tarnybinio paso įstatymo 3 straipsnio pakeitimo įstatymas
