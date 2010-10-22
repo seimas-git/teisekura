@@ -246,7 +246,8 @@ Straipsnio pakeitimai:
 [Nr. X-1155](../../pakeitimai/2007/X-1155.md), 2007-05-24, Žin., 2007, Nr. 61-2343 (2007-06-02)
 [Nr. X-1277](../../pakeitimai/2007/X-1277.md), 2007-09-18, Žin., 2007, Nr. 101-4107 (2007-09-27)
 [Nr. X-1491](../../pakeitimai/2008/X-1491.md), 2008-04-15, Žin., 2008, Nr. 50-1840 (2008-04-30)
-[Nr. X-1811](../../pakeitimai/2008/X-1811.md), 2008-11-13, Žin., 2008, Nr. 135-5242 (2008-11-25)
+[Nr. X-1811](../../pakeitimai/2008/X-1811.md), 2008-11-13,
+Žin., 2008, Nr. 135-5242 (2008-11-25)
 
 61 straipsnis.
 Atleidimas nuo valstybės rinkliavos, kai yra sumokėtas konsulinis mokestis
@@ -279,10 +280,11 @@ Straipsnio pakeitimai:
 7 straipsnis. Valstybės
 rinkliavos lengvatos
 1. Valstybės
-rinkliavos už paso išdavimą, keitimą bendra tvarka Lietuvos Respublikos
-piliečiams, kuriems nesukako 18 metų, taip pat kuriems sukako senatvės pensijos
-amžius, nustatytas Lietuvos Respublikos valstybinių socialinio draudimo pensijų
-įstatyme, dydis sumažinamas 50 procentų.
+rinkliavos už paso, asmens tapatybės kortelės išdavimą, keitimą bendra tvarka
+Lietuvos Respublikos piliečiams, kuriems nesukako 18 metų, taip pat kuriems
+sukako senatvės pensijos amžius, nustatytas Lietuvos Respublikos valstybinių
+socialinio draudimo pensijų įstatyme, dydis sumažinamas 50 procentų jų
+pasirinkimu tik už vieno iš šių dokumentų išdavimą, keitimą bendra tvarka.
 2. Savivaldybės
 taryba turi teisę savo biudžeto sąskaita paskiriems valstybės rinkliavos
 mokėtojams sumažinti valstybės rinkliavos dydį arba iš viso nuo jos atleisti
@@ -290,6 +292,7 @@ tais atvejais, kai valstybės rinkliava įskaitoma į tos savivaldybės biudžet
 Straipsnio pakeitimai:
 [Nr. X-1277](../../pakeitimai/2007/X-1277.md), 2007-09-18, Žin., 2007, Nr. 101-4107 (2007-09-27)
 [Nr. X-1491](../../pakeitimai/2008/X-1491.md), 2008-04-15, Žin., 2008, Nr. 50-1840 (2008-04-30)
+[Nr. XI-1061](../../pakeitimai/2010/XI-1061.md), 2010-10-12, Žin., 2010, Nr. 125-6384 (2010-10-23)
 
 8
 straipsnis. Valstybės rinkliavos keitimas ar panaikinimas pariteto pagrindais
@@ -313,8 +316,8 @@ straipsnis. Valstybės rinkliavos grąžinimas
 valstybės rinkliava arba jos dalis grąžinama šiais atvejais:
 1) kai sumokėta
 daugiau negu Vyriausybės nustatytas rinkliavos dydis;
-2) jeigu paslaugos
-nesuteikiamos.
+2) jeigu
+paslaugos nesuteikiamos.
 2. Valstybės
 rinkliava grąžinama, jeigu prašymas dėl jos grąžinimo vietos mokesčio
 administratoriui pateiktas per Mokesčių administravimo įstatyme nustatytą
@@ -322,7 +325,8 @@ terminą.
 3. Valstybės
 rinkliavos grąžinimo tvarką nustato Vyriausybė.
 
-III SKYRIUS
+III
+SKYRIUS
 VIETINĖS
 RINKLIAVOS
 
@@ -578,7 +582,8 @@ RINKLIAVŲ
 11.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1301](../../pakeitimai/2007/X-1301.md), 2007-10-18, Žin., 2007, Nr. 114-4632 (2007-11-08)
+[Nr. X-1301](../../pakeitimai/2007/X-1301.md), 2007-10-18,
+Žin., 2007, Nr. 114-4632 (2007-11-08)
 RINKLIAVŲ
 ĮSTATYMO PAPILDYMO 6(1) STRAIPSNIU ĮSTATYMAS
 Šis
@@ -594,14 +599,21 @@ STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 13.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1811](../../pakeitimai/2008/X-1811.md), 2008-11-13, Žin., 2008, Nr. 135-5242 (2008-11-25)
+[Nr. X-1811](../../pakeitimai/2008/X-1811.md), 2008-11-13,
+Žin., 2008, Nr. 135-5242 (2008-11-25)
 RINKLIAVŲ
 ĮSTATYMO 6 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
-***
-Pabaiga ***
+14.
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. XI-1061](../../pakeitimai/2010/XI-1061.md), 2010-10-12, Žin., 2010, Nr. 125-6384 (2010-10-23)
+RINKLIAVŲ ĮSTATYMO 7 STRAIPSNIO
+PAKEITIMO ĮSTATYMAS
 
-Redagavo
-Aušrinė Trapinskienė (2008-11-25)
+*** Pabaiga ***
+
+Redagavo Aušrinė Trapinskienė
+(2010-10-25)
 
 autrap@lrs.lt
