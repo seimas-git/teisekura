@@ -115,7 +115,7 @@ ANTRASIS SKIRSNIS
 TREČIASIS SKIRSNIS
 PARAMA ŽEMĖS ŪKIUI, MAISTO ŪKIUI IR KAIMO PLĖTRAI
 
-6 straipsnis.         Žemės ūkio, maisto ūkio ir kaimo plėtros paramos įgyvendinimo principai
+6 straipsnis. Žemės ūkio, maisto ūkio ir kaimo plėtros paramos įgyvendinimo principai
 
 Parama žemės ūkiui, maisto ūkiui ir kaimo plėtrai teikiama vadovaujantis šiais principais:
 
@@ -131,7 +131,7 @@ Parama žemės ūkiui, maisto ūkiui ir kaimo plėtrai teikiama vadovaujantis š
 
 6) kitais principais, numatytais Lietuvos Respublikos įstatymuose, Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse.
 
-7 straipsnis.         Žemės ūkio, maisto ūkio ir kaimo plėtros paramos įgyvendinimo šaltiniai ir priemonės
+7 straipsnis. Žemės ūkio, maisto ūkio ir kaimo plėtros paramos įgyvendinimo šaltiniai ir priemonės
 
 1. Parama žemės ūkiui, maisto ūkiui ir kaimo plėtrai teikiama iš Lietuvos Respublikos valstybės biudžeto lėšų, Europos Sąjungos fondų lėšų ir kitų lėšų.
 
@@ -174,7 +174,10 @@ KETVIRTASIS SKIRSNIS
 
 10 straipsnis. Žemės ūkio, maisto ūkio oficialioji statistika
 
-Žemės ūkio, maisto ūkio oficialiąją statistiką, vadovaudamiesi Lietuvos Respublikos statistikos įstatymu, tvarko Statistikos departamentas prie Lietuvos Respublikos Vyriausybės, Žemės ūkio ministerija, Vyriausybės įgaliotos institucijos ir kiti Lietuvos Respublikos statistikos įstatyme nurodyti juridiniai asmenys.
+Žemės ūkio, maisto ūkio oficialiąją statistiką, vadovaudamiesi Lietuvos Respublikos statistikos įstatymu, tvarko Lietuvos statistikos departamentas, Žemės ūkio ministerija, Vyriausybės įgaliotos institucijos ir kiti Lietuvos Respublikos statistikos įstatyme nurodyti juridiniai asmenys.
+
+Straipsnio pakeitimai:
+[Nr. XI-1091](../../pakeitimai/2010/XI-1091.md), 2010-11-04, Žin., 2010, Nr. 137-6992 (2010-11-23), i. k. 1101010ISTA0XI-1091
 
 11 straipsnis. Lietuvos Respublikos žemės ūkio ir kaimo verslo registras
 
@@ -211,3 +214,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1663](../../pakeitimai/2008/X-1663.md), 2008-07-01, Žin., 2008, Nr. 81-3174 (2008-07-17), i. k. 1081010ISTA00X-1663
 Lietuvos Respublikos žemės ūkio ir kaimo plėtros įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1091](../../pakeitimai/2010/XI-1091.md), 2010-11-04, Žin., 2010, Nr. 137-6992 (2010-11-23), i. k. 1101010ISTA0XI-1091
+Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo 10 straipsnio pakeitimo įstatymas
