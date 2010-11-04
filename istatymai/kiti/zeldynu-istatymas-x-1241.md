@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2007, Nr. 80-3215, i. k. 1071010ISTA00X-1241
+
 LIETUVOS RESPUBLIKOS
 ŽELDYNŲ
 ĮSTATYMAS
@@ -242,7 +244,9 @@ III SKYRIUS
 
 14) teikia fiziniams ir juridiniams asmenims informaciją medžių ir krūmų sodinimo, kirtimo, genėjimo, perkėlimo klausimais;
 
-15) Aplinkos ministerijos patvirtinta tvarka (suderinta su Statistikos departamentu prie Lietuvos Respublikos Vyriausybės) teikia Statistikos departamentui prie Lietuvos Respublikos Vyriausybės metinę statistinę ataskaitą apie savivaldybės teritorijoje esamus, sutvarkytus, įkurtus naujus želdynus.
+15) Aplinkos ministerijos patvirtinta tvarka (suderinta su Lietuvos statistikos departamentu) teikia Lietuvos statistikos departamentui metinę statistinę ataskaitą apie savivaldybės teritorijoje esamus, sutvarkytus, įkurtus naujus želdynus.
+Straipsnio punkto pakeitimai:
+[Nr. XI-1089](../../pakeitimai/2010/XI-1089.md), 2010-11-04, Žin., 2010, Nr. 137-6990 (2010-11-23), i. k. 1101010ISTA0XI-1089
 
 2. Želdynų planavimo, kūrimo, apsaugos, tvarkymo ir priežiūros darbus savivaldybėje organizuoja vienas struktūrinis padalinys arba atsakingas savivaldybės tarnautojas.
 
@@ -477,3 +481,10 @@ Fiziniai ir juridiniai asmenys, padarę žalą želdynų ir želdinių savinink�
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1089](../../pakeitimai/2010/XI-1089.md), 2010-11-04, Žin., 2010, Nr. 137-6990 (2010-11-23), i. k. 1101010ISTA0XI-1089
+Lietuvos Respublikos želdynų įstatymo 10 straipsnio pakeitimo įstatymas
