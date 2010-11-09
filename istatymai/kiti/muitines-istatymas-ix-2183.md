@@ -767,11 +767,12 @@ MUITINĖS DEKLARACIJOS
 
 57 straipsnis. Asmenys, turintys teisę pateikti muitinės deklaraciją
 
-1. Deklarantas turi būti Bendrijos muitinės kodekso 64 straipsnyje nurodytas asmuo, muitinės įtrauktas į Muitinės prievolininkų registrą.
+1. Deklarantas, pateikiantis rašytinę muitinės deklaraciją arba muitinės deklaraciją, pateikiamą naudojantis duomenų apdorojimo techninėmis priemonėmis, turi būti Bendrijos muitinės kodekso 64 straipsnyje nurodytas asmuo, muitinės įtrauktas į Muitinės prievolininkų registrą arba turintis ekonominių operacijų vykdytojų registracijos ir identifikavimo kodą (EORI kodą), kurį vadovaudamasi Bendrijos muitinės kodekso įgyvendinimo nuostatų 4l straipsniu suteikė kitos Europos Sąjungos valstybės narės muitinė arba paskirtoji institucija.
 
-2. Deklarantas įtraukiamas į Muitinės prievolininkų registrą, kai jis pirmą kartą pateikia rašytinę muitinės deklaraciją arba muitinės deklaraciją, pateikiamą naudojantis duomenų apdorojimo techninėmis priemonėmis. Muitinės prievolininkų registrą, vadovaudamasis Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka, tvarko Muitinės departamentas arba Muitinės departamento generalinio direktoriaus įgaliota muitinės įstaiga.
+2. Muitinės departamentas arba Muitinės departamento generalinio direktoriaus įgaliotos muitinės įstaigos registruoja asmenis Muitinės prievolininkų registre, tvarko šį registrą ir įkelia jo duomenis į centrinę elektroninę informacijos ir ryšių sistemą, kurioje kaupiami visų Europos Sąjungos valstybių narių pateikti duomenys, Bendrijos muitinės kodekso įgyvendinimo nuostatų I dalies I antraštinės dalies 6 skyriuje ir Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
 
-3. Į Muitinės prievolininkų registrą privalomai netraukiami asmenys, nurodyti Bendrijos muitinės kodekso 64 straipsnio 2 dalies b punkte.
+Straipsnio pakeitimai:
+[Nr. XI-1099](../../pakeitimai/2010/XI-1099.md), 2010-11-09, Žin., 2010, Nr. 137-7000 (2010-11-23), i. k. 1101010ISTA0XI-1099
 
 58 straipsnis. Muitinės deklaracijos kopijos
 
@@ -1325,3 +1326,8 @@ Lietuvos Respublikos muitinės įstatymo 80 straipsnio pakeitimo ir priedo pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-575](../../pakeitimai/2009/XI-575.md), 2009-12-17, Žin., 2009, Nr. 154-6953 (2009-12-28), i. k. 1091010ISTA00XI-575
 Lietuvos Respublikos muitinės įstatymo 11, 13, 16, 30, 31, 39, 79, 107 straipsnių ir priedo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1099](../../pakeitimai/2010/XI-1099.md), 2010-11-09, Žin., 2010, Nr. 137-7000 (2010-11-23), i. k. 1101010ISTA0XI-1099
+Lietuvos Respublikos muitinės įstatymo 57 straipsnio pakeitimo įstatymas
