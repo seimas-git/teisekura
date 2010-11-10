@@ -9,7 +9,9 @@ Vilnius
 
 1 straipsnis. Tarnybos tęstinumas
 
-1. Pareigūnai, iki Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymo (toliau – Statuto patvirtinimo įstatymas) įsigaliojimo tarnavę vidaus reikalų sistemoje arba Lietuvos teisės universiteto (toliau – Universitetas) policijos fakultetuose, Tarnybos vidaus reikalų sistemoje statuto (Žin., 1991, Nr. 25-679; 1992, Nr. 7-205, Nr. 25-738; 1993, Nr. 56-1102; 1998, Nr. 44-1207; 1999, Nr. 21-592; 2000, Nr. 14-363) nustatyta tvarka laikomi vidaus tarnybos sistemos pareigūnais, tarnaujančiais Statuto patvirtinimo įstatymo nustatyta tvarka.
+1. Pareigūnai, iki Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymo (toliau – Statuto patvirtinimo įstatymas) įsigaliojimo tarnavę vidaus reikalų sistemoje arba Lietuvos teisės universiteto policijos fakultetuose (nuo 2004 m. lapkričio 10 d. – Mykolo Romerio universiteto policijos fakultetuose, nuo 2007 m. spalio 18 d. – Mykolo Romerio universiteto Viešojo saugumo fakultete), Tarnybos vidaus reikalų sistemoje statuto (Žin., 1991, Nr. 25-679; 1992, Nr. 7-205, Nr. 25-738; 1993, Nr. 56-1102; 1998, Nr. 44-1207; 1999, Nr. 21-592; 2000, Nr. 14-363) nustatyta tvarka laikomi vidaus tarnybos sistemos pareigūnais, tarnaujančiais Statuto patvirtinimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1075](../../pakeitimai/2010/XI-1075.md), 2010-10-26, Žin., 2010, Nr. 132-6719 (2010-11-11), i. k. 1101010ISTA0XI-1075
 
 2. Pareigūnai, kurie įsigaliojus Statuto patvirtinimo įstatymui eina pareigas vidaus reikalų sistemoje neturėdami reikiamo išsilavinimo, negali dalyvauti atrankoje aukštesnėms pareigoms eiti.
 
@@ -23,15 +25,18 @@ Straipsnio dalies pakeitimai:
 
 6. Pareigūnų buvimo Vidaus reikalų ministerijos kadrų rezerve pagal Statuto patvirtinimo įstatymu patvirtinto Vidaus tarnybos statuto 20 straipsnį terminas pradedamas skaičiuoti nuo Statuto patvirtinimo įstatymo įsigaliojimo.
 
-7. Universiteto policijos fakultetų (toliau – policijos fakultetai) pareigūnų tarnybiniams santykiams suderinti su aukštąjį mokslą reglamentuojančiais teisės aktais nustatomi šie reikalavimai:
+7. Mykolo Romerio universiteto (toliau – Universitetas) Viešojo saugumo fakulteto pareigūnų tarnybiniams santykiams suderinti su aukštąjį mokslą reglamentuojančiais teisės aktais nustatomi šie reikalavimai:
 
-1) vidaus tarnybos sistemos pareigūnai yra Universiteto policijos fakultetų darbuotojai, einantys tam tikras pareigas ir atliekantys specialaus vidaus tarnybos sistemos pareigūnų rengimo, apimančio žinių apie specialias veiklos priemones, būdus bei metodus ir įgūdžių formavimą (vidaus reikalų įstaigų valdymas, jų administracinė ir operatyvinė veikla, profesinė ir specialioji taktika, specialių darbo įgūdžių formavimas, šaudyba, specialus fizinis rengimas ir kt.);
+1) vidaus tarnybos sistemos pareigūnai yra Universiteto Viešojo saugumo fakulteto darbuotojai, einantys tam tikras pareigas ir atliekantys specialaus vidaus tarnybos sistemos pareigūnų rengimo, apimančio žinių apie specialias veiklos priemones, būdus bei metodus ir įgūdžių formavimą (vidaus reikalų įstaigų valdymas, jų administracinė ir operatyvinė veikla, profesinė ir specialioji taktika, specialių darbo įgūdžių formavimas, šaudyba, specialus fizinis rengimas ir kt.);
 
-2) policijos fakultetų pareigų, kurias gali eiti vidaus tarnybos sistemos pareigūnai, sąrašus Universiteto senato teikimu tvirtina Vyriausybė. Į šias pareigas asmenys priimami Universiteto statuto nustatyta tvarka, o vidaus tarnybos sistemos pareigūnų specialius nekarinius laipsnius jiems suteikia vidaus reikalų ministras Universiteto rektoriaus teikimu;
+2) Universiteto Viešojo saugumo fakulteto statutinių valstybės tarnautojų pareigybių sąrašą Universiteto senato teikimu tvirtina Vyriausybė. Į Universiteto Viešojo saugumo fakulteto statutinio valstybės tarnautojo pareigas asmenys priimami Universiteto statuto nustatyta tvarka. Specialiuosius nekarinius vidaus tarnybos ar policijos laipsnius jiems suteikia vidaus reikalų ministras Universiteto rektoriaus teikimu, o vidaus tarnybos pulkininko ar vyriausiojo komisaro laipsnį Universiteto rektoriaus ir vidaus reikalų ministro bendru teikimu suteikia Ministras Pirmininkas;
 
-3) policijos fakultetų pareigūnams darbo užmokestis, pensijos mokami ir kitos socialinės garantijos taikomos vadovaujantis Valstybės tarnybos įstatymu (Žin., 1999, Nr. 66-2130; 2002, Nr. 45-1708, Nr. 73-3103, Nr. 116-5192, Nr. 123-5541, Nr. 127-5750; 2003, Nr. 17-705) ir Statuto patvirtinimo įstatymo patvirtintu Vidaus tarnybos statutu;
+3) Universiteto Viešojo saugumo fakulteto pareigūnams darbo užmokestis, pensijos mokami ir kitos socialinės garantijos taikomos vadovaujantis Valstybės tarnybos įstatymu (Žin., 1999, Nr. 66-2130; 2002, Nr. 45-1708, Nr. 73-3103, Nr. 116-5192, Nr. 123-5541, Nr. 127-5750; 2003, Nr. 17-705) ir Statuto patvirtinimo įstatymo patvirtintu Vidaus tarnybos statutu;
 
-4) policijos fakultetų dieninių studijų, kuriose rengiami vidaus tarnybos sistemos pareigūnai, programų studentų gyvybė ir sveikata privalomai draudžiama valstybės biudžeto lėšomis nuo nelaimingų atsitikimų viešosios tvarkos palaikymo bei praktikos vidaus reikalų statutinėse įstaigose metu, taip pat tarnybinių ir specialaus rengimo užsiėmimų metu Vidaus tarnybos statute nustatytais dydžiais ir tvarka. Šiems studentams mokamos įstatymais ir Vyriausybės nutarimais nustatytos stipendijos ir jie nemokamai aprūpinami uniforma.
+4) Universiteto Viešojo saugumo fakulteto dieninių studijų, kuriose rengiami vidaus tarnybos sistemos pareigūnai, programų studentų gyvybė ir sveikata privalomai draudžiama valstybės biudžeto lėšomis nuo nelaimingų atsitikimų viešosios tvarkos palaikymo bei praktikos vidaus reikalų statutinėse įstaigose metu, taip pat tarnybinių ir specialaus rengimo užsiėmimų metu Vidaus tarnybos statute nustatytais dydžiais ir tvarka. Šiems studentams mokamos įstatymais ir Vyriausybės nutarimais nustatytos stipendijos ir jie nemokamai aprūpinami uniforma.
+
+Straipsnio dalies pakeitimai:
+[Nr. XI-1075](../../pakeitimai/2010/XI-1075.md), 2010-10-26, Žin., 2010, Nr. 132-6719 (2010-11-11), i. k. 1101010ISTA0XI-1075
 
 2 straipsnis. Kai kurių socialinių garantijų įgyvendinimas
 
@@ -166,3 +171,8 @@ Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymo įgyvendinim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-804](../../pakeitimai/2006/X-804--vidaus-tarnybos-statuto-patvirtinimo-istatymo-igyvendinimo-istatymas-ix-1539.md), 2006-07-19, Žin., 2006, Nr. 87-3412 (2006-08-08), i. k. 1061010ISTA000X-804
 Lietuvos Respublikos vidaus tarnybos statuto ir Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymo įgyvendinimo įstatymo pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1075](../../pakeitimai/2010/XI-1075.md), 2010-10-26, Žin., 2010, Nr. 132-6719 (2010-11-11), i. k. 1101010ISTA0XI-1075
+Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymo įgyvendinimo įstatymo 1 straipsnio pakeitimo įstatymas
