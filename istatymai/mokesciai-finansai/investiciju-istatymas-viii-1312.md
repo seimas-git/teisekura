@@ -217,7 +217,9 @@ Straipsnio punkto pakeitimai:
 
 5) dėl ne mažesnių kaip 200 mln. litų ir atitinkančių Lietuvos Respublikos Vyriausybės nustatytus kriterijus investicijų Vyriausybės ar jos įgaliotos institucijos iki 2001 m. rugsėjo 1 d. sudarytos su strateginiais investuotojais investicijų sutartys vykdomos pagal jose nustatytas specialias investavimo ir verslo sąlygas;
 
-6) dėl ne mažesnių kaip 20 mln. litų, o rajonuose, kur nedarbo lygis didesnis už šalies vidurkį, oficialiai skelbiamą Statistikos departamento prie Lietuvos Respublikos Vyriausybės, dėl ne mažesnių kaip 5 mln. litų kapitalo investicijų Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija Lietuvos Respublikos civilinio kodekso nustatyta tvarka sudaro su investuotojais investicijų sutartis, kuriose nustatomos specialios investavimo ir verslo sąlygos;
+6) dėl ne mažesnių kaip 20 mln. litų, o rajonuose, kuriuose nedarbo lygis didesnis už šalies vidurkį, oficialiai skelbiamą Lietuvos statistikos departamento, dėl ne mažesnių kaip 5 mln. litų kapitalo investicijų Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija Lietuvos Respublikos civilinio kodekso nustatyta tvarka sudaro su investuotojais investicijų sutartis, kuriose nustatomos specialios investavimo ir verslo sąlygos;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1116](../../pakeitimai/2010/XI-1116.md), 2010-11-12, Žin., 2010, Nr. 139-7100 (2010-11-27), i. k. 1101010ISTA0XI-1116
 
 7) investicijoms į savivaldybės infrastruktūrą, gamybos ar paslaugų sritį savivaldybė sudaro investicijų sutartis, atitinkančias savivaldybės tarybos nustatytus kriterijus. Specialios investavimo, verslo ar sklypo parinkimo sąlygos tokiose sutartyse nustatomos pagal savivaldybės kompetenciją;
 
@@ -400,3 +402,8 @@ Lietuvos Respublikos investicijų įstatymo 8 ir 13 straipsnių pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-299](../../pakeitimai/2009/XI-299.md), 2009-06-16, Žin., 2009, Nr. 77-3164 (2009-06-30), i. k. 1091010ISTA00XI-299
 Lietuvos Respublikos investicijų įstatymo 2, 4 straipsnių papildymo ir pakeitimo ir Įstatymo papildymo ketvirtuoju-1 skirsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1116](../../pakeitimai/2010/XI-1116.md), 2010-11-12, Žin., 2010, Nr. 139-7100 (2010-11-27), i. k. 1101010ISTA0XI-1116
+Lietuvos Respublikos investicijų įstatymo 13 straipsnio pakeitimo įstatymas
