@@ -1,4 +1,4 @@
-LIETUVOS RESPUBLIKOS FISKALINĖS DRAUSMĖS ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2007, Nr. 120-4881, i. k. 1071010ISTA00X-1316
 
 LIETUVOS RESPUBLIKOS  FISKALINĖS DRAUSMĖS  ĮSTATYMAS
 
@@ -25,7 +25,9 @@ Vilnius
 
 6. Valdžios sektoriaus balanso rodiklio pagerėjimas – kalendorinių metų valdžios sektoriaus balanso rodiklio ir prieš tai buvusių kalendorinių metų valdžios sektoriaus balanso rodiklio teigiamas skirtumas.
 
-7. Valdžios sektoriaus balanso rodiklis – valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas) pagal Europos sąskaitų sistemą ESS'95. Šis rodiklis yra skaičiuojamas kaip procentas nuo bendrojo vidaus produkto to meto kainomis ir apvalinimas vieno skaičiaus po kablelio tikslumu. Statistinis valdžios sektoriaus balanso rodiklis yra Statistikos departamento prie Lietuvos Respublikos Vyriausybės arba Europos Sąjungos statistikos agentūros (Eurostato) skelbiamas valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas).
+7. Valdžios sektoriaus balanso rodiklis – valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas) pagal Europos sąskaitų sistemą ESS’95. Šis rodiklis yra skaičiuojamas kaip procentas nuo bendrojo vidaus produkto to meto kainomis ir apvalinamas vieno skaičiaus po kablelio tikslumu. Statistinis valdžios sektoriaus balanso rodiklis yra Lietuvos statistikos departamento arba Europos Sąjungos statistikos agentūros (Eurostato) skelbiamas valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas).
+Straipsnio dalies pakeitimai:
+[Nr. XI-1115](../../pakeitimai/2010/XI-1115.md), 2010-11-12, Žin., 2010, Nr. 139-7099 (2010-11-27), i. k. 1101010ISTA0XI-1115
 
 8. Valdžios sektoriaus skola – suprantama kaip 1993 m. lapkričio 22 d. Tarybos reglamento (EB) Nr. 3605/93 dėl Europos bendrijos steigimo sutarties priede pateikto Protokolo dėl perviršinio deficito procedūros taikymo vartojama Vyriausybės skolos sąvoka.
 
@@ -47,7 +49,10 @@ Vilnius
 
 1) jeigu statistinis Lietuvos bendrojo vidaus produkto to meto kainomis metinis prieaugis procentais vertinant šiame punkte toliau nurodyta tvarka bent vieną kartą yra mažesnis už vidutinį paskutinių penkerių pasibaigusių kalendorinių metų statistinio Europos Sąjungos bendrojo vidaus produkto to meto kainomis metinį prieaugį procentais, padidintą 2 procentiniais punktais.
 
-Einamaisiais kalendoriniais metais nuo balandžio 1 dienos iki balandžio 8 dienos ir nuo rugpjūčio 23 dienos iki rugpjūčio 30 dienos Lietuvos Respublikos finansų ministerija įvertina Lietuvos ūkio statistinį metinį prieaugį, vadovaudamasi skaičiavimų metu žinomais Statistikos departamento prie Lietuvos Respublikos Vyriausybės duomenimis apie paskutinius keturis metų ketvirčius ir prieš juos buvusius keturis metų ketvirčius. Vertinimo rezultatai skelbiami Lietuvos Respublikos finansų ministerijos pranešime. Apskaičiuojant paskutinių penkerių kalendorinių metų statistinio Europos Sąjungos bendrojo vidaus produkto vidutinį metinį prieaugį procentais, vadovaujamasi skaičiavimų metu žinomais Europos Sąjungos statistikos agentūros (Eurostato) duomenimis apie metinį bendrąjį vidaus produktą eurais to meto kainomis;
+Einamaisiais kalendoriniais metais nuo balandžio 1 dienos iki balandžio 8 dienos ir nuo rugpjūčio 23 dienos iki rugpjūčio 30 dienos Lietuvos Respublikos finansų ministerija įvertina Lietuvos ūkio statistinį metinį prieaugį, vadovaudamasi skaičiavimų metu žinomais Lietuvos statistikos departamento duomenimis apie paskutinius keturis metų ketvirčius ir prieš juos buvusius keturis metų ketvirčius. Vertinimo rezultatai skelbiami Lietuvos Respublikos finansų ministerijos pranešime. Apskaičiuojant paskutinių penkerių kalendorinių metų statistinio Europos Sąjungos bendrojo vidaus produkto vidutinį metinį prieaugį procentais, vadovaujamasi skaičiavimų metu žinomais Europos Sąjungos statistikos agentūros (Eurostato) duomenimis apie metinį bendrąjį vidaus produktą eurais to meto kainomis;
+
+Straipsnio punkto pakeitimai:
+[Nr. XI-1115](../../pakeitimai/2010/XI-1115.md), 2010-11-12, Žin., 2010, Nr. 139-7099 (2010-11-27), i. k. 1101010ISTA0XI-1115
 
 2) jeigu suplanuoti valstybės biudžeto asignavimai ir pajamos užtikrins valdžios sektoriaus balanso rodiklio pagerėjimą, sudarantį ne mažiau kaip 1,0 procentinio punkto bendrojo vidaus produkto to meto kainomis;
 
@@ -79,3 +84,10 @@ priedas
 1. 1997 m. liepos 7 d. Tarybos reglamentas (EB) Nr. 1466/97 dėl biudžeto būklės priežiūros stiprinimo ir ekonominės politikos priežiūros bei koordinavimo (OL 2004 m. specialusis leidimas, 10 skyrius, 1 tomas, p. 84) su paskutiniais pakeitimais, padarytais 2005 m. birželio 27 d. Tarybos reglamentu (EB) Nr. 1055/2005 (OL 2005 L 174, p. 1).
 
 2. 1997 m. liepos 7 d. Tarybos reglamentas (EB) Nr. 1467/97 dėl perviršinio deficito procedūros įgyvendinimo paspartinimo ir paaiškinimo (OL 2004 m. specialusis leidimas, 10 skyrius, 1 tomas, p. 89) su paskutiniais pakeitimais, padarytais 2005 m. birželio 27 d. Tarybos reglamentu (EB) Nr. 1056/2005 (OL 2005 L 174, p. 5).
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1115](../../pakeitimai/2010/XI-1115.md), 2010-11-12, Žin., 2010, Nr. 139-7099 (2010-11-27), i. k. 1101010ISTA0XI-1115
+Lietuvos Respublikos fiskalinės drausmės įstatymo 2 ir 3 straipsnių pakeitimo įstatymas
