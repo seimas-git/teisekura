@@ -101,15 +101,15 @@ punktuose, gavėją ir valstybinę socialinio draudimo našlaičių pensiją, jo
 pasirinkimu skiriama ir mokama arba valstybinė našlaičių pensija, arba
 valstybinė socialinio draudimo našlaičių pensija.
 
-Kiekvienos šio
+*Kiekvienos šio
 įstatymo 1 straipsnio 1 dalies 1–5 punktuose nustatytos valstybinės pensijos
-dydis bei šios pensijos dydžio ir tam pačiam asmeniui paskirtų pagal šio
-straipsnio 1 dalį valstybinių pensijų ir valstybinių socialinio draudimo
-pensijų bendra suma vienam asmeniui negali viršyti užpraeito ketvirčio prieš tą
-mėnesį, už kurį mokama valstybinė pensija, Statistikos departamento prie
-Lietuvos Respublikos Vyriausybės paskelbto šalies ūkio vidutinio mėnesinio
-darbo užmokesčio 1,3 dydžio. Pensijos dydžio ribojimą taiko valstybinę
-pensiją mokanti institucija.
+dydis bei
+šios pensijos dydžio ir tam pačiam asmeniui paskirtų pagal šio straipsnio 1
+dalį valstybinių pensijų ir valstybinių socialinio draudimo pensijų bendra suma
+vienam asmeniui negali viršyti užpraeito ketvirčio prieš tą mėnesį, už kurį
+mokama valstybinė pensija, Statistikos departamento prie Lietuvos Respublikos
+Vyriausybės paskelbto šalies ūkio vidutinio mėnesinio darbo užmokesčio 1,3 dydžio.
+Pensijos dydžio ribojimą taiko valstybinę pensiją mokanti institucija.
 Susidarius
 valstybinės pensijos, kurios skyrimas ir (ar) mokėjimas siejamas su asmens
 draudžiamosiomis pajamomis, kaip jos apibrėžtos Lietuvos Respublikos
@@ -117,6 +117,22 @@ valstybinio socialinio draudimo įstatyme, permokai dėl to, kad valstybinės
 pensijos gavėjas turėjo draudžiamųjų pajamų už tą laikotarpį, per kurį jam buvo
 paskirta ir mokėta pensija, permoka valstybinę pensiją mokančios institucijos
 vadovo sprendimu išieškoma iš valstybinės pensijos gavėjo ne ginčo tvarka.
+
+*Pastaba. Pripažinti, kad Lietuvos Respublikos
+valstybinių pensijų įstatymo 3 straipsnio 3 dalies (2009 m. gruodžio 8
+d. redakcija) (Žin., 2009, Nr. 151-6778)
+nuostata „Kiekvienos šio įstatymo 1 straipsnio 1 dalies 1–5 punktuose
+nustatytos valstybinės <…> pensijos dydžio ir tam pačiam asmeniui
+paskirtų pagal šio straipsnio 1 dalį valstybinių pensijų ir valstybinių
+socialinio draudimo pensijų bendra suma vienam asmeniui negali viršyti
+užpraeito ketvirčio prieš tą mėnesį, už kurį mokama valstybinė pensija,
+Statistikos departamento prie Lietuvos Respublikos Vyriausybės paskelbto šalies
+ūkio vidutinio mėnesinio darbo užmokesčio 1,3 dydžio“ ta apimtimi,
+kuria formuluotė „kiekvienos šio įstatymo 1 straipsnio 1 dalies 1–5 punktuose
+nustatytos valstybinės pensijos“ apima šio įstatymo 1 straipsnio 1 dalies 5
+punkte nustatytas teisėjų valstybines pensijas, prieštarauja Lietuvos
+Respublikos Konstitucijos 109 straipsnio 2 daliai, konstituciniam teisinės
+valstybės principui.
 Straipsnio
 pakeitimai:
 Nr.
@@ -137,6 +153,10 @@ Respublikos Konstitucinis Teismas, Nutarimas
 Žin., 2006, Nr. 141-5404 (2006-12-28)
 [Nr. XI-531](../../pakeitimai/2009/XI-531.md), 2009-12-08, Žin., 2009, Nr. 151-6778 (2009-12-22)
 [Nr. XI-955](../../pakeitimai/2010/XI-955.md), 2010-06-30, Žin., 2010, Nr. 82-4309 (2010-07-13)
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+2010-06-29, Žin., 2010, Nr. 134-6860 (2010-11-16),
+nutarimo atitaisymas
+skelbtas: Žin., 2011, Nr. 33
 
 II. LIETUVOS
 RESPUBLIKOS PIRMOJO IR ANTROJO
@@ -356,13 +376,13 @@ Komisija
 nagrinėja Lietuvos Respublikos aukščiausiosios valdžios – Respublikos
 Prezidento, Seimo Pirmininko, Ministro Pirmininko ir valdymo institucijų, taip
 pat Lietuvos gyventojų genocido ir rezistencijos tyrimo centro pateiktus
-prašymus skirti pirmojo ar antrojo laipsnio valstybinę pensiją. Taip pat
-komisija nagrinėja savivaldybių administracijos teikimus skirti antrojo
-laipsnio valstybines pensijas motinoms, pagimdžiusioms (įvaikinusioms) ir
-išauginusioms iki 8 metų bei gerai išauklėjusioms 7 ir daugiau vaikų. Teikimai
-skirti pirmojo ar antrojo laipsnio valstybinę pensiją pateikiami Lietuvos
-Respublikos pirmojo ir antrojo laipsnių valstybinių pensijų skyrimo ir mokėjimo
-nuostatų nustatyta tvarka.
+prašymus skirti pirmojo ar antrojo laipsnio valstybinę pensiją. Taip pat komisija
+nagrinėja savivaldybių administracijos teikimus skirti antrojo laipsnio
+valstybines pensijas motinoms, pagimdžiusioms (įvaikinusioms) ir išauginusioms
+iki 8 metų bei gerai išauklėjusioms 7 ir daugiau vaikų. Teikimai skirti pirmojo
+ar antrojo laipsnio valstybinę pensiją pateikiami Lietuvos Respublikos pirmojo
+ir antrojo laipsnių valstybinių pensijų skyrimo ir mokėjimo nuostatų nustatyta
+tvarka.
 3
 dalies redakcija nuo 2012 m. sausio 1 d.:
 Komisija
@@ -386,23 +406,22 @@ Komisija turi
 teisę skirti antrojo laipsnio valstybinę pensiją savivaldybių administracijos
 teikimu motinoms, pagimdžiusioms (įvaikinusioms) ir išauginusioms iki 8 metų
 bei gerai išauklėjusioms 7 ir daugiau vaikų (toliau šiame straipsnyje –
-daugiavaikė motina), netaikydama šio įstatymo 5 straipsnio trečiojoje dalyje nurodytų
-apribojimų. Komisija taip pat turi teisę priimti sprendimą skirti nuo 2005 m.
-sausio 1 d. antrojo laipsnio valstybinę pensiją daugiavaikei motinai, jeigu
-daugiavaikė motina 2005 m. sausio 1 d. atitiko šios pensijos skyrimo sąlygas ir
-jeigu komisija gavo savivaldybės administracijos teikimą su visais būtinais
-nurodytai pensijai skirti dokumentais ne vėliau kaip iki 2005 m. liepos 1 d.
-Daugiavaikių motinų pagimdytų (įvaikintų) ir išaugintų vaikų gero išauklėjimo
-bei pačių motinų elgesio vertinimo kriterijų ir sąlygų teisei į antrojo
-laipsnio valstybinę pensiją nustatyti aprašą tvirtina Vyriausybė. Šiuo aprašu
-privalo vadovautis savivaldybių administracijos, teikdamos pasiūlymus dėl
-antrojo laipsnio valstybinių pensijų skyrimo daugiavaikėms motinoms, taip pat
-Komisija, priimdama sprendimus dėl šių motinų teisės gauti antrojo laipsnio
+daugiavaikė motina), netaikydama šio įstatymo 5 straipsnio trečiojoje dalyje
+nurodytų apribojimų. Komisija taip pat turi teisę priimti sprendimą skirti nuo
+2005 m. sausio 1 d. antrojo laipsnio valstybinę pensiją daugiavaikei motinai,
+jeigu daugiavaikė motina 2005 m. sausio 1 d. atitiko šios pensijos skyrimo
+sąlygas ir jeigu komisija gavo savivaldybės administracijos teikimą su visais
+būtinais nurodytai pensijai skirti dokumentais ne vėliau kaip iki 2005 m. liepos
+1 d. Daugiavaikių motinų pagimdytų (įvaikintų) ir išaugintų vaikų gero
+išauklėjimo bei pačių motinų elgesio vertinimo kriterijų ir sąlygų teisei į
+antrojo laipsnio valstybinę pensiją nustatyti aprašą tvirtina Vyriausybė. Šiuo
+aprašu privalo vadovautis savivaldybių administracijos, teikdamos pasiūlymus
+dėl antrojo laipsnio valstybinių pensijų skyrimo daugiavaikėms motinoms, taip
+pat Komisija, priimdama sprendimus dėl šių motinų teisės gauti antrojo laipsnio
 valstybinę pensiją. Savivaldybių administracijos, kurių teikimu šios pensijos
 buvo paskirtos motinoms, neatitinkančioms antrojo laipsnio valstybinių pensijų
 skyrimo sąlygų, įstatymų nustatyta tvarka privalo atlyginti Lietuvos
-Respublikos valstybės biudžetui žalą, padarytą iki šios pensijos mokėjimo
-nutraukimo.
+Respublikos valstybės biudžetui žalą, padarytą iki šios pensijos mokėjimo nutraukimo.
 5
 dalies redakcija nuo 2011 m. sausio 1 d. iki 2011 m. gruodžio 31 d.:
 Komisija turi
@@ -414,14 +433,13 @@ skirti dokumentais ne vėliau kaip iki 2005 m. liepos 1 d. Daugiavaikių motinų
 pagimdytų (įvaikintų) ir išaugintų vaikų gero išauklėjimo bei pačių motinų
 elgesio vertinimo kriterijų ir sąlygų teisei į antrojo laipsnio valstybinę
 pensiją nustatyti aprašą tvirtina Vyriausybė. Šiuo aprašu privalo vadovautis
-savivaldybių administracijos, teikdamos pasiūlymus dėl antrojo laipsnio
-valstybinių pensijų skyrimo daugiavaikėms motinoms, taip pat Komisija,
-priimdama sprendimus dėl šių motinų teisės gauti antrojo laipsnio valstybinę
-pensiją. Savivaldybių administracijos, kurių teikimu šios pensijos buvo
-paskirtos motinoms, neatitinkančioms antrojo laipsnio valstybinių pensijų
-skyrimo sąlygų, įstatymų nustatyta tvarka privalo atlyginti Lietuvos
-Respublikos valstybės biudžetui žalą, padarytą iki šios pensijos mokėjimo
-nutraukimo.
+savivaldybių administracijos, teikdamos pasiūlymus dėl antrojo laipsnio valstybinių
+pensijų skyrimo daugiavaikėms motinoms, taip pat Komisija, priimdama sprendimus
+dėl šių motinų teisės gauti antrojo laipsnio valstybinę pensiją. Savivaldybių
+administracijos, kurių teikimu šios pensijos buvo paskirtos motinoms,
+neatitinkančioms antrojo laipsnio valstybinių pensijų skyrimo sąlygų, įstatymų
+nustatyta tvarka privalo atlyginti Lietuvos Respublikos valstybės biudžetui
+žalą, padarytą iki šios pensijos mokėjimo nutraukimo.
 5
 dalies redakcija nuo 2012 m. sausio 1 d.:
 Komisija turi
@@ -431,16 +449,15 @@ sausio 1 d. atitiko šios pensijos skyrimo sąlygas ir jeigu Komisija gavo
 savivaldybės administracijos teikimą su visais būtinais nurodytai pensijai
 skirti dokumentais ne vėliau kaip iki 2005 m. liepos 1 d. Daugiavaikių motinų
 pagimdytų (įvaikintų) ir išaugintų vaikų gero išauklėjimo bei pačių motinų
-elgesio vertinimo kriterijų ir sąlygų teisei į antrojo laipsnio valstybinę
-pensiją nustatyti aprašą tvirtina Vyriausybė. Šiuo aprašu privalo vadovautis
+elgesio vertinimo kriterijų ir sąlygų teisei į antrojo laipsnio valstybinę pensiją
+nustatyti aprašą tvirtina Vyriausybė. Šiuo aprašu privalo vadovautis
 savivaldybių administracijos, teikdamos pasiūlymus dėl antrojo laipsnio
 valstybinių pensijų skyrimo daugiavaikėms motinoms, taip pat Komisija,
 priimdama sprendimus dėl šių motinų teisės gauti antrojo laipsnio valstybinę
 pensiją. Savivaldybių administracijos, kurių teikimu šios pensijos buvo
 paskirtos motinoms, neatitinkančioms antrojo laipsnio valstybinių pensijų
-skyrimo sąlygų, įstatymų nustatyta tvarka privalo atlyginti Lietuvos
-Respublikos valstybės biudžetui žalą, padarytą iki šios pensijos mokėjimo
-nutraukimo.
+skyrimo sąlygų, įstatymų nustatyta tvarka privalo atlyginti Lietuvos Respublikos
+valstybės biudžetui žalą, padarytą iki šios pensijos mokėjimo nutraukimo.
 
 Komisija taip
 pat turi teisę Lietuvos gyventojų genocido ir rezistencijos tyrimo centro
@@ -488,11 +505,11 @@ apribojimai.
 2
 dalis netenka galios nuo 2011 m. sausio 1 d.
 
-Šiame
-straipsnyje nurodytiems asmenims Lietuvos Respublikos valstybinės pensijos
-negali būti skiriamos, o paskirtosios turi būti panaikinamos, jei jie atleisti
-iš pareigų apkaltos tvarka arba po atleidimo iš pareigų buvo teisti už tyčinio
-nusikaltimo padarymą.
+Šiame straipsnyje
+nurodytiems asmenims Lietuvos Respublikos valstybinės pensijos negali būti
+skiriamos, o paskirtosios turi būti panaikinamos, jei jie atleisti iš pareigų
+apkaltos tvarka arba po atleidimo iš pareigų buvo teisti už tyčinio nusikaltimo
+padarymą.
 Straipsnio
 pakeitimai:
 Nr. VIII-1730,
@@ -501,8 +518,7 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2002-06-19, Žin., 2002, Nr. 62-2515 (2002-06-21)
 [Nr. X-208](../../pakeitimai/2005/X-208--valstybiniu-pensiju-istatymas-i-730.md), 2005-05-19,
 Žin., 2005, Nr. 71-2554 (2005-06-07)
-[Nr. X-1387](../../pakeitimai/2007/X-1387.md), 2007-12-18,
-Žin., 2007, Nr. 138-5646 (2007-12-29)
+[Nr. X-1387](../../pakeitimai/2007/X-1387.md), 2007-12-18, Žin., 2007, Nr. 138-5646 (2007-12-29)
 [Nr. XI-955](../../pakeitimai/2010/XI-955.md), 2010-06-30, Žin., 2010, Nr. 82-4309 (2010-07-13)
 
 8 straipsnis. Pirmojo ir antrojo
@@ -558,25 +574,25 @@ darbingumo (iki 2005 m. liepos 1 d. – I invalidumo grupė), jeigu šie vaikai
 (įvaikiai) buvo pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. –
 invalidais) iki jiems sukankant 18 metų.
 Jei nėra šio
-straipsnio 2 dalyje išvardytų asmenų, teisę gauti valstybinę našlių pensiją
-turi Civilinio kodekso nustatyta tvarka pripažintas globėju (rūpintoju) asmuo,
+straipsnio 2 dalyje išvardytų asmenų, teisę gauti valstybinę našlių pensiją turi
+Civilinio kodekso nustatyta tvarka pripažintas globėju (rūpintoju) asmuo,
 auginantis mirusio asmens vaikus (įvaikius) iki 18 metų (bendrojo lavinimo ir
 profesinių mokyklų dieninių skyrių moksleivius – iki šių mokyklų baigimo, bet
 ne ilgiau, negu kol jiems sukaks 19 metų), taip pat nustatyta tvarka
-pripažintas globėju asmuo, slaugantis namuose mirusiojo vaikus (įvaikius), kuriems
-nustatyta 75–100 procentų netekto darbingumo (iki 2005 m. liepos 1 d. – I
-invalidumo grupė), jeigu šie vaikai (įvaikiai) buvo pripažinti neįgaliaisiais
+pripažintas globėju asmuo, slaugantis namuose mirusiojo vaikus (įvaikius),
+kuriems nustatyta 75–100 procentų netekto darbingumo (iki 2005 m. liepos 1 d. –
+I invalidumo grupė), jeigu šie vaikai (įvaikiai) buvo pripažinti neįgaliaisiais
 (iki 2005 m. liepos 1 d. – invalidais) iki jiems sukankant 18 metų.
 Teisė gauti
 valstybinę našlių pensiją išlieka, kai po šios pensijos paskyrimo darbingais
-pripažinti našlė arba našlys vėl pripažįstami nedarbingais ar iš dalies
-darbingais nepraėjus 3 metams nuo dienos, kurią buvo nutrauktas valstybinės
-našlių pensijos mokėjimas, taip pat kai nedarbingu ar iš dalies darbingu (iki
-2005 m. liepos 1 d. – invalidu) pripažinti našlė arba našlys senatvės pensijos
-amžių sukanka valstybinės našlių pensijos gavimo laikotarpiu.
+pripažinti našlė arba našlys vėl pripažįstami nedarbingais ar iš dalies darbingais
+nepraėjus 3 metams nuo dienos, kurią buvo nutrauktas valstybinės našlių
+pensijos mokėjimas, taip pat kai nedarbingu ar iš dalies darbingu (iki 2005 m.
+liepos 1 d. – invalidu) pripažinti našlė arba našlys senatvės pensijos amžių
+sukanka valstybinės našlių pensijos gavimo laikotarpiu.
 Valstybinės
-našlių pensijos dydis yra 20 procentų mirusiam asmeniui priklausiusios valstybinės
-pensijos dydžio.
+našlių pensijos dydis yra 20 procentų mirusiam asmeniui priklausiusios
+valstybinės pensijos dydžio.
 Teisę gauti
 valstybinę našlaičių pensiją turi mirusiojo (arba nustatyta tvarka pripažinto
 mirusiu ar nežinia kur esančiu) vaikai (įvaikiai) iki 18 metų, vyresni kaip 18
@@ -601,14 +617,14 @@ mirusiajam priklausiusios valstybinės pensijos dydžio ir ne daugiau kaip 100
 procentų šios pensijos dydžio.
 Šio straipsnio
 nuostatos taip pat taikomos mirus asmeniui, kuris pagal šio įstatymo 7
-straipsnį būtų turėjęs teisę gauti valstybinę pensiją kaip sukakęs senatvės pensijos
-amžių.
+straipsnį būtų turėjęs teisę gauti valstybinę pensiją kaip sukakęs senatvės
+pensijos amžių.
 Našlė arba
 našlys, neturėję su mirusiu sutuoktiniu vaikų, turi teisę gauti valstybinę
 našlių pensiją tik tuo atveju, jei nuo santuokos įregistravimo nustatyta tvarka
-iki sutuoktinio mirties dienos praėjo ne mažiau kaip 5 metai. Našlei ar našliui,
-gaunančiam valstybinę našlių pensiją, šios pensijos mokėjimas nutraukiamas dar
-kartą susituokus.
+iki sutuoktinio mirties dienos praėjo ne mažiau kaip 5 metai. Našlei ar
+našliui, gaunančiam valstybinę našlių pensiją, šios pensijos mokėjimas
+nutraukiamas dar kartą susituokus.
 Kiti valstybinių
 našlių ir našlaičių pensijų skyrimo ir mokėjimo klausimai, nereglamentuoti
 šiame įstatyme, sprendžiami laikantis Valstybinių socialinio draudimo pensijų
@@ -685,8 +701,8 @@ Nr. VIII-493,
 97.11.04, Žin., 1997, Nr.104-2622 (97.11.19)
 [Nr. XI-955](../../pakeitimai/2010/XI-955.md), 2010-06-30, Žin., 2010, Nr. 82-4309 (2010-07-13)
 
-III.
-NUKENTĖJUSIŲJŲ ASMENŲ VALSTYBINĖS PENSIJOS
+III. NUKENTĖJUSIŲJŲ
+ASMENŲ VALSTYBINĖS PENSIJOS
 
 11
 straipsnis. Asmenys, turintys teisę gauti nukentėjusiųjų asmenų valstybines
@@ -751,9 +767,9 @@ asmens pažymėjimus.
 Nukentėjusiųjų
 asmenų valstybines pensijas šiame įstatyme nustatytomis sąlygomis taip pat turi
 teisę gauti tėvai, sutuoktiniai ir vaikai:
-1) asmenų,
-žuvusių dėl 1991 metų sausio 11 - 13 dienomis vykdytos agresijos ir po to
-buvusių įvykių;
+1) asmenų, žuvusių
+dėl 1991 metų sausio 11 - 13 dienomis vykdytos agresijos ir po to buvusių
+įvykių;
 2) asmenų,
 žuvusių pasipriešinimo 1940-1990 metų okupacijoms (rezistencijos) veiksmų metu,
 taip pat nužudytų ir mirusių neteisėto kalinimo ar tremties metu;
@@ -830,21 +846,22 @@ Respublikos Vyriausybė.
 4 dalies nuostata dėl nukentėjusiųjų asmenų valstybinių pensijų neskyrimo
 asmenims, tarnavusiems ar dirbusiems 4 dalyje išvardytose struktūrose bei
 ėjusiems Lietuvos Respublikos Vyriausybės patvirtintame sąraše nurodytas
-pareigas (šio straipsnio 5 dalis), Lietuvos Respublikos Vyriausybės ar jos
-įgaliotos institucijos nustatyta tvarka netaikoma asmenims, kurie tarnybos ar
-darbo nurodytose struktūrose metu ar vėliau dėl politinių motyvų buvo
-represuoti (įkalinti, nuteisti ar ištremti), taip pat tiems asmenims, kurie
-tarnaudami ar dirbdami nurodytose struktūrose bendradarbiavo su pasipriešinimo
+pareigas (šio straipsnio 5 dalis), Lietuvos Respublikos Vyriausybės ar jos įgaliotos
+institucijos nustatyta tvarka netaikoma asmenims, kurie tarnybos ar darbo
+nurodytose struktūrose metu ar vėliau dėl politinių motyvų buvo represuoti
+(įkalinti, nuteisti ar ištremti), taip pat tiems asmenims, kurie tarnaudami ar
+dirbdami nurodytose struktūrose bendradarbiavo su pasipriešinimo
 (rezistencijos), Atgimimo laikotarpio (nuo 1987 m. rugpjūčio 23 d. iki 1990 m.
 kovo 11 d.) bei atkurtos nepriklausomos Lietuvos Respublikos (po 1990 m. kovo
 11 d.) organizacijomis bei struktūromis ir vykdė specialias jų užduotis,
-siekdami atkurti Lietuvos nepriklausomybę ir veikdami Lietuvos Respublikos labui.
+siekdami atkurti Lietuvos nepriklausomybę ir veikdami Lietuvos Respublikos
+labui.
 
 *Pastaba.
 Pripažinti, kad
 Lietuvos Respublikos valstybinių pensijų įstatymo 7, 11, 15 straipsnių
-pakeitimo ir papildymo įstatymas ([Nr. VIII-1730](../../pakeitimai/2003/VIII-1730.md), 2000-06-13, Žin., 2000, Nr. 52-1487) prieštarauja
-Lietuvos Respublikos Konstitucijos 71 straipsnio 2 daliai.
+pakeitimo ir papildymo įstatymas ([Nr. VIII-1730](../../pakeitimai/2003/VIII-1730.md), 2000-06-13, Žin., 2000, Nr. 52-1487) prieštarauja Lietuvos Respublikos
+Konstitucijos 71 straipsnio 2 daliai.
 Straipsnio
 pakeitimai:
 Nr.
@@ -905,9 +922,10 @@ asmenų valstybinė pensija skiriama asmenų, žuvusių dėl 1991 metų sausio 1
 dienomis vykdytos agresijos ir po to buvusių įvykių, motinoms, sukakusioms 50
 metų arba pripažintoms nedarbingomis ar iš dalies darbingomis (iki 2005 m.
 liepos 1 d. - invalidėmis),
-taip pat tėvams, sukakusiems senatvės pensijos amžių arba pripažintiems nedarbingais
-ar iš dalies darbingais (iki 2005 m. liepos 1 d. - invalidais). Šiems asmenims mokama 8 valstybinių
-pensijų bazių dydžio nukentėjusiųjų asmenų valstybinė pensija.
+taip pat tėvams, sukakusiems senatvės pensijos amžių arba pripažintiems
+nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. - invalidais). Šiems asmenims
+mokama 8 valstybinių pensijų bazių dydžio nukentėjusiųjų asmenų valstybinė
+pensija.
 Lietuvos
 Respublikos nepriklausomybės gynėjams, sužalotiems 1991 metų sausio 11–13
 dienomis ir po to vykdytos SSRS agresijos metu, bet dėl to netapusiems
@@ -993,17 +1011,17 @@ pensiją.
 straipsnio pirmosios dalies 2 punkte išvardytiems asmenims, kurie kalėjo ar
 išbuvo tremtyje ne mažiau kaip 15 kalendorinių metų buvusios TSRS Tolimosios
 Šiaurės rajonuose ar jiems prilygintose vietovėse pagal Lietuvos Respublikos
-Vyriausybės patvirtintą buvusios TSRS Tolimosios Šiaurės rajonų ir jiems
-prilygintų vietovių sąrašą, valstybinių pensijų bazės dydžio nukentėjusiųjų
-asmenų valstybinė pensija skiriama ir mokama likus 5 metams iki senatvės
-pensijos amžiaus. Ši pensija skiriama ir mokama su sąlyga, kad asmeniui nėra
-mokama jokia Lietuvos Respublikos ar kitos valstybės pensija ar nuolatinė
-kompensacinė išmoka už ypatingas darbo sąlygas.
+Vyriausybės patvirtintą buvusios TSRS Tolimosios Šiaurės rajonų ir jiems prilygintų
+vietovių sąrašą, valstybinių pensijų bazės dydžio nukentėjusiųjų asmenų
+valstybinė pensija skiriama ir mokama likus 5 metams iki senatvės pensijos
+amžiaus. Ši pensija skiriama ir mokama su sąlyga, kad asmeniui nėra mokama
+jokia Lietuvos Respublikos ar kitos valstybės pensija ar nuolatinė kompensacinė
+išmoka už ypatingas darbo sąlygas.
 Nukentėjusiųjų
 asmenų valstybinės pensijos taip pat skiriamos bei mokamos šio įstatymo 11
-straipsnio antrosios dalies 2 ir 4 punktuose nurodytų asmenų tėvams,
-pripažintiems nedarbingais ar iš dalies darbingais, netekusiais 60 procentų ir
-daugiau darbingumo (iki 2005 m. liepos 1 d. -
+straipsnio antrosios dalies 2 ir 4 punktuose nurodytų asmenų tėvams, pripažintiems
+nedarbingais ar iš dalies darbingais, netekusiais 60 procentų ir daugiau
+darbingumo (iki 2005 m. liepos 1 d. -
 I ar II grupės invalidais) arba sukakusiems senatvės pensijos amžių, ir yra
 valstybinių pensijų bazės dydžio.
 Straipsnio
@@ -1074,8 +1092,8 @@ asmeniui, pripažintam nedarbingu ar iš dalies darbingu (iki 2005 m. liepos 1 d
 dienomis vykdytos agresijos ir po to buvusių įvykių (12 straipsnio pirmoji
 dalis);
 2) asmeniui
-žuvus pasipriešinimo 1940–1990 metų okupacijoms (rezistencijos) veiksmų metu, taip
-pat žuvus ar mirus neteisėto kalinimo ar tremties metu;
+žuvus pasipriešinimo 1940–1990 metų okupacijoms (rezistencijos) veiksmų metu,
+taip pat žuvus ar mirus neteisėto kalinimo ar tremties metu;
 3) asmeniui
 mirus dėl Černobylio atominės elektrinės avarijos padarinių likvidavimo darbų
 poveikio;
@@ -1156,28 +1174,28 @@ valstybinės pensijos skiriamos, mokamos ir ginčai dėl šių pensijų nagrinė
 Valstybinių socialinio draudimo pensijų įstatymo V skyriaus bei Valstybinių
 socialinio draudimo pensijų skyrimo ir mokėjimo nuostatų nustatyta valstybinėms
 socialinio draudimo pensijoms tvarka.
-*Nukentėjusių asmenų valstybinės pensijos
-asmenims, tapusiems invalidais dėl 1991 metų sausio 11-13 dienomis vykdytos
-agresijos ir po to buvusių įvykių, bei šio įstatymo nustatytais atvejais jų
-tėvams, sutuoktiniams ir vaikams skiriamos pateikus Lietuvos Respublikos
-generalinės prokuratūros pažymą, pasipriešinimo 1940-1990 metų okupacijoms
-(rezistencijos) veiksmų dalyviams bei šio įstatymo nustatytais atvejais jų
-tėvams, sutuoktiniams ir vaikams skiriamos pateikus Lietuvos gyventojų genocido
-ir rezistencijos tyrimo centro pažymą, o asmenims, Antrojo pasaulinio karo
-metais tarnavusiems antihitlerinės koalicijos valstybių veikiančiose armijose,
-partizanų būriuose ar junginiuose, taip pat tapusiems invalidais dalyvaujant
-karo veiksmuose, bei asmenims, tapusiems invalidais būtinosios karinės tarnybos
-ar karinių mokymų sovietinėje armijoje metu, taip pat žuvusiųjų (mirusiųjų)
-šios tarnybos ar mokymų metu atitinkamiems šeimos nariams pateikus Krašto
-apsaugos ministerijos pažymą. Jeigu nukentėjusiųjų asmenų
-valstybinę pensiją skiriančiam ar mokančiam Valstybinio socialinio draudimo
-fondo valdybos teritoriniam skyriui kilo abejonių, kad besikreipiantis šios
-pensijos arba ją jau gaunantis asmuo tarnavo ar dirbo šio įstatymo 11
-straipsnio 4 dalyje išvardytose struktūrose bei ėjo Lietuvos Respublikos Vyriausybės
-patvirtintame sąraše nurodytas pareigas (šio įstatymo 11 straipsnio 5 dalis),
-teritorinis skyrius kreipiasi į Lietuvos gyventojų genocido ir rezistencijos
-tyrimo centrą su prašymu išduoti pažymą apie asmens tarnybos ar darbo
-represinėse struktūrose faktą.
+*Nukentėjusių asmenų valstybinės
+pensijos asmenims, tapusiems invalidais dėl 1991 metų sausio 11-13 dienomis
+vykdytos agresijos ir po to buvusių įvykių, bei šio įstatymo nustatytais
+atvejais jų tėvams, sutuoktiniams ir vaikams skiriamos pateikus Lietuvos
+Respublikos generalinės prokuratūros pažymą, pasipriešinimo 1940-1990 metų
+okupacijoms (rezistencijos) veiksmų dalyviams bei šio įstatymo nustatytais
+atvejais jų tėvams, sutuoktiniams ir vaikams skiriamos pateikus Lietuvos
+gyventojų genocido ir rezistencijos tyrimo centro pažymą, o asmenims, Antrojo
+pasaulinio karo metais tarnavusiems antihitlerinės koalicijos valstybių
+veikiančiose armijose, partizanų būriuose ar junginiuose, taip pat tapusiems
+invalidais dalyvaujant karo veiksmuose, bei asmenims, tapusiems invalidais
+būtinosios karinės tarnybos ar karinių mokymų sovietinėje armijoje metu, taip
+pat žuvusiųjų (mirusiųjų) šios tarnybos ar mokymų metu atitinkamiems šeimos
+nariams pateikus Krašto apsaugos ministerijos pažymą. Jeigu
+nukentėjusiųjų asmenų valstybinę pensiją skiriančiam ar mokančiam Valstybinio
+socialinio draudimo fondo valdybos teritoriniam skyriui kilo abejonių, kad
+besikreipiantis šios pensijos arba ją jau gaunantis asmuo tarnavo ar dirbo šio
+įstatymo 11 straipsnio 4 dalyje išvardytose struktūrose bei ėjo Lietuvos
+Respublikos Vyriausybės patvirtintame sąraše nurodytas pareigas (šio įstatymo
+11 straipsnio 5 dalis), teritorinis skyrius kreipiasi į Lietuvos gyventojų
+genocido ir rezistencijos tyrimo centrą su prašymu išduoti pažymą apie asmens
+tarnybos ar darbo represinėse struktūrose faktą.
 Nukentėjusiųjų asmenų valstybinės pensijos mokamos,
 nepaisant nukentėjusiųjų asmenų kitų pajamų.
 Nukentėjusiųjų
@@ -1191,8 +1209,8 @@ pensijos už vieną mėnesį dydžio suma.
 *Pastaba.
 Pripažinti, kad
 Lietuvos Respublikos valstybinių pensijų įstatymo 7, 11, 15 straipsnių
-pakeitimo ir papildymo įstatymas ([Nr. VIII-1730](../../pakeitimai/2003/VIII-1730.md), 2000-06-13, Žin., 2000, Nr. 52-1487) prieštarauja
-Lietuvos Respublikos Konstitucijos 71 straipsnio 2 daliai.
+pakeitimo ir papildymo įstatymas ([Nr. VIII-1730](../../pakeitimai/2003/VIII-1730.md), 2000-06-13, Žin., 2000, Nr. 52-1487) prieštarauja Lietuvos Respublikos
+Konstitucijos 71 straipsnio 2 daliai.
 Straipsnio
 pakeitimai:
 Nr.
@@ -1204,12 +1222,13 @@ Nr. VIII-1730,
 2000.06.13, Žin., 2000, Nr. 52-1487 (2000.06.28)
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2002-06-19, Žin., 2002, Nr. 62-2515 (2002-06-21)
-[Nr. XI-531](../../pakeitimai/2009/XI-531.md), 2009-12-08, Žin., 2009, Nr. 151-6778 (2009-12-22)
+[Nr. XI-531](../../pakeitimai/2009/XI-531.md), 2009-12-08,
+Žin., 2009, Nr. 151-6778 (2009-12-22)
 
 16
 straipsnis. Įstatymo įsigaliojimas
-Šis įstatymas įsigalioja
-nuo 1995 metų sausio 1 dienos.
+Šis įstatymas
+įsigalioja nuo 1995 metų sausio 1 dienos.
 Šiame įstatyme
 nurodytos pensijos skiriamos nuo šio įstatymo įsigaliojimo. Valstybinės našlių
 ir našlaičių pensijos skiriamos tik už asmenis, mirusius po šio įstatymo
@@ -1227,8 +1246,8 @@ Nr.
 VIII-189,
 97.04.22, Žin., 1997, Nr.38-925 (97.05.02)
 
-Skelbiu šį
-Lietuvos Respublikos Seimo priimtą įstatymą.
+Skelbiu šį Lietuvos
+Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                              ALGIRDAS
 BRAZAUSKAS
@@ -1489,8 +1508,8 @@ Respublikos Seimas, Įstatymas
 [Nr. IX-2493](../../pakeitimai/2004/IX-2493.md), 2004-10-12, Žin., 2004, Nr. 158-5759 (2004-10-30)
 VALSTYBINIŲ
 PENSIJŲ ĮSTATYMO 11 IR 13 STRAIPSNIŲ PAPILDYMO ĮSTATYMAS
-Šis
-įstatymas įsigalioja nuo 2005 m. liepos 1 d.
+Šis įstatymas
+įsigalioja nuo 2005 m. liepos 1 d.
 
 26.
 Lietuvos
@@ -1511,8 +1530,8 @@ Respublikos Seimas, Įstatymas
 [Nr. X-75](../../pakeitimai/2005/X-75.md), 2005-01-12, Žin., 2005, Nr. 7-188 (2005-01-18)
 VALSTYBINIŲ
 PENSIJŲ ĮSTATYMO 11, 12 IR 14 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
-Šis įstatymas, išskyrus šio straipsnio
-2 dalyje nurodytą atvejį, įsigalioja nuo 2005 m. vasario 1 d.
+Šis įstatymas, išskyrus šio
+straipsnio 2 dalyje nurodytą atvejį, įsigalioja nuo 2005 m. vasario 1 d.
 Šio
 įstatymo nuostatos dėl Valstybinių pensijų įstatymo 11 straipsnio 1 dalies 1
 punkto pakeitimo bei 12 straipsnio papildymo 3 dalimi įsigalioja nuo 2005 m.
@@ -1620,8 +1639,7 @@ VALSTYBINIŲ PENSIJŲ ĮSTATYMO 4,
 2)
 Lietuvos Respublikos
 Seimas, Įstatymas
-[Nr. XI-532](../../pakeitimai/2009/XI-532.md), 2009-12-08,
-Žin., 2009, Nr. 151-6779 (2009-12-22)
+[Nr. XI-532](../../pakeitimai/2009/XI-532.md), 2009-12-08, Žin., 2009, Nr. 151-6779 (2009-12-22)
 VALSTYBINIŲ PENSIJŲ
 ĮSTATYMO 4, 5, 6 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMO 3 IR 4 STRAIPSNIŲ
 PAKEITIMO ĮSTATYMAS
@@ -1644,7 +1662,7 @@ PENSIJŲ ĮSTATYMO 3, 6, 8 IR 15 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šio
 įstatymo 2 straipsnis įsigalioja 2010 m. liepos 1 d.
 
-40.
+36.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-955](../../pakeitimai/2010/XI-955.md), 2010-06-30, Žin., 2010, Nr. 82-4309 (2010-07-13)
@@ -1655,8 +1673,8 @@ Iki
 laipsnių valstybinės pensijos už nuopelnus Lietuvai kuriant bei plėtojant jos
 valstybingumą, ūkį, kultūrą, mokslą, meną ir sportą, ginant valstybės
 nepriklausomybę, teritorijos vientisumą ir konstitucinę santvarką ir
-valstybinės našlaičių pensijos mokamos iki šio įstatymo įsigaliojimo
-nustatytomis sąlygomis ir tvarka.
+valstybinės našlaičių pensijos mokamos iki šio įstatymo įsigaliojimo nustatytomis
+sąlygomis ir tvarka.
 Šis
 įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2011 m. sausio 1 d.
 
@@ -1670,15 +1688,15 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 DĖL LIETUVOS RESPUBLIKOS VALSTYBINIŲ PENSIJŲ ĮSTATYMO 11
 STRAIPSNIO 4 DALIES, LIETUVOS RESPUBLIKOS ASMENŲ, NUKENTĖJUSIŲ NUO 1939-1990
 METŲ OKUPACIJŲ, TEISINIO STATUSO ĮSTATYMO 8 STRAIPSNIO 3 DALIES 2 PUNKTO
-ATITIKIMO LIETUVOS RESPUBLIKOS KONSTITUCIJAI IR LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
-1998 M. LIEPOS 3 D. NUTARIMU NR. 829 "DĖL 1939-1990 METŲ OKUPACIJŲ
-REPRESINIŲ STRUKTŪRŲ, TARNYBŲ IR PAREIGŲ, KURIAS ĖJUSIEMS ASMENIMS NESKIRIAMOS
-NUKENTĖJUSIŲJŲ ASMENŲ VALSTYBINĖS PENSIJOS, SĄRAŠO PATVIRTINIMO"
-PATVIRTINTO SĄRAŠO "1939-1990 METŲ OKUPACIJŲ REPRESINĖS STRUKTŪROS,
-TARNYBOS IR PAREIGOS, KURIAS ĖJUSIEMS ASMENIMS NESKIRIAMOS NUKENTĖJUSIŲJŲ
-ASMENŲ VALSTYBINĖS PENSIJOS" 9 BEI 12 PUNKTŲ ATITIKIMO LIETUVOS
-RESPUBLIKOS KONSTITUCIJAI IR LIETUVOS RESPUBLIKOS VALSTYBINIŲ PENSIJŲ ĮSTATYMO
-11 STRAIPSNIO 4 DALIAI
+ATITIKIMO LIETUVOS RESPUBLIKOS KONSTITUCIJAI IR LIETUVOS RESPUBLIKOS
+VYRIAUSYBĖS 1998 M. LIEPOS 3 D. NUTARIMU NR. 829 "DĖL 1939-1990 METŲ
+OKUPACIJŲ REPRESINIŲ STRUKTŪRŲ, TARNYBŲ IR PAREIGŲ, KURIAS ĖJUSIEMS ASMENIMS
+NESKIRIAMOS NUKENTĖJUSIŲJŲ ASMENŲ VALSTYBINĖS PENSIJOS, SĄRAŠO
+PATVIRTINIMO" PATVIRTINTO SĄRAŠO "1939-1990 METŲ OKUPACIJŲ REPRESINĖS
+STRUKTŪROS, TARNYBOS IR PAREIGOS, KURIAS ĖJUSIEMS ASMENIMS NESKIRIAMOS
+NUKENTĖJUSIŲJŲ ASMENŲ VALSTYBINĖS PENSIJOS" 9 BEI 12 PUNKTŲ ATITIKIMO
+LIETUVOS RESPUBLIKOS KONSTITUCIJAI IR LIETUVOS RESPUBLIKOS VALSTYBINIŲ PENSIJŲ
+ĮSTATYMO 11 STRAIPSNIO 4 DALIAI
 
 2.
 Lietuvos
@@ -1707,10 +1725,24 @@ SKYRIMO IR MOKĖJIMO NUOSTATŲ 84 PUNKTO ATITIKTIES LIETUVOS RESPUBLIKOS
 KONSTITUCIJAI IR LIETUVOS RESPUBLIKOS VALSTYBINIŲ SOCIALINIO DRAUDIMO PENSIJŲ
 ĮSTATYMO 45 STRAIPSNIO 4 DALIAI (1994 M. LIEPOS 18 D. REDAKCIJA)
 
+4.
+Lietuvos
+Respublikos Konstitucinis Teismas, Nutarimas
+2010-06-29,
+Žin., 2010, Nr. 134-6860 (2010-11-16)
+DĖL LIETUVOS RESPUBLIKOS TEISĖJŲ
+VALSTYBINIŲ PENSIJŲ ĮSTATYMO 5, 6 STRAIPSNIŲ, LIETUVOS RESPUBLIKOS VALSTYBINIŲ
+PENSIJŲ ĮSTATYMO 3 STRAIPSNIO 3 DALIES (2009 M. GRUODŽIO 8 D. REDAKCIJA),
+LIETUVOS RESPUBLIKOS SOCIALINIŲ IŠMOKŲ PERSKAIČIAVIMO IR MOKĖJIMO LAIKINOJO
+ĮSTATYMO 1 STRAIPSNIO 2 DALIES 1 PUNKTO, 16 STRAIPSNIO 4 DALIES ATITIKTIES
+LIETUVOS RESPUBLIKOS KONSTITUCIJAI
+Šio nutarimo atitaisymas
+skelbtas: Žin., 2011, Nr. 33 (2011-03-19)
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2010-07-13)
+Aušrinė Trapinskienė (2010-12-03)
 
 autrap@lrs.lt
