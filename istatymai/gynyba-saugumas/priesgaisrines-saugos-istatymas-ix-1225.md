@@ -417,7 +417,10 @@ GYVENTOJŲ ŠVIETIMAS PRIEŠGAISRINĖS SAUGOS SRITYJE
 
 19 straipsnis. Valstybinė gaisrų ir gelbėjimo darbų apskaita
 
-Priešgaisrinės apsaugos ir gelbėjimo departamentas tarnybos veiklos analizei renka bei apibendrina statistinius duomenis apie gaisrus ir gelbėjimo darbus, žuvusius bei traumuotus asmenis ir šiuos duomenis teisės aktų nustatyta tvarka teikia Statistikos departamentui prie Lietuvos Respublikos Vyriausybės.
+Priešgaisrinės apsaugos ir gelbėjimo departamentas tarnybos veiklos analizei renka ir apibendrina statistinius duomenis apie gaisrus ir gelbėjimo darbus, žuvusius ir traumuotus asmenis ir šiuos duomenis teisės aktų nustatyta tvarka teikia Lietuvos statistikos departamentui.
+
+Straipsnio pakeitimai:
+[Nr. XI-1095](../../pakeitimai/2010/XI-623.md), 2010-11-04, Žin., 2010, Nr. 137-6996 (2010-11-23), i. k. 1101010ISTA0XI-1095
 
 20 straipsnis. Švietimas priešgaisrinės saugos srityje
 
