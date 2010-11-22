@@ -150,7 +150,10 @@ PAŠARŲ GAMYBOS, TIEKIMO RINKAI IR ATSARGŲ STATISTINĖS ATSKAITOMYBĖS, VALSTY
 
 8 straipsnis. Atskaitomybė
 
-Pašarų gamybos, tiekimo rinkai ir atsargų statistinės atskaitomybės tvarką ir duomenų pateikimo periodiškumą nustato Statistikos departamentas prie Lietuvos Respublikos Vyriausybės, suderinęs su Lietuvos Respublikos žemės ūkio ministerija (toliau – Žemės ūkio ministerija).
+Pašarų gamybos, tiekimo rinkai ir atsargų statistinės atskaitomybės tvarką ir duomenų pateikimo periodiškumą nustato Lietuvos statistikos departamentas, suderinęs su Lietuvos Respublikos žemės ūkio ministerija (toliau – Žemės ūkio ministerija).
+
+Straipsnio pakeitimai:
+[Nr. XI-1094](../../pakeitimai/2010/XI-1094.md), 2010-11-04, Žin., 2010, Nr. 137-6995 (2010-11-23), i. k. 1101010ISTA0XI-1094
 
 9 straipsnis. Valstybinė pašarų kontrolė
 
@@ -284,3 +287,8 @@ Lietuvos Respublikos pašarų įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-654](../../pakeitimai/2010/XI-654.md), 2010-01-14, Žin., 2010, Nr. 12-560 (2010-01-30), i. k. 1101010ISTA00XI-654
 Lietuvos Respublikos pašarų įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1094](../../pakeitimai/2010/XI-1094.md), 2010-11-04, Žin., 2010, Nr. 137-6995 (2010-11-23), i. k. 1101010ISTA0XI-1094
+Lietuvos Respublikos pašarų įstatymo 8 straipsnio pakeitimo įstatymas
