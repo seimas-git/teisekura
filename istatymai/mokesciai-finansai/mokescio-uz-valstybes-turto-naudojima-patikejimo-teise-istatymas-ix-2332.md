@@ -19,7 +19,10 @@ Vilnius
 
 3 straipsnis. Mokesčio mokėtojai
 
-Mokestį moka valstybės įmonės.
+Mokestį moka valstybės įmonės, išskyrus valstybės įmonę Ignalinos atominę elektrinę.
+
+Straipsnio pakeitimai:
+[Nr. XI-1161](../../pakeitimai/2010/XI-1161.md), 2010-11-23, Žin., 2010, Nr. 145-7418 (2010-12-11), i. k. 1101010ISTA0XI-1161
 
 4 straipsnis. Mokesčio objektas
 
@@ -37,7 +40,9 @@ Taikomi šie mokesčio tarifai:
 
 2) valstybės įmonėms prie pataisos įstaigų – 0,1 procento;
 
-3) valstybės įmonei Ignalinos atominei elektrinei – 0,5 procento;
+3) Neteko galios nuo 2011-01-01
+Straipsnio punkto naikinimas:
+[Nr. XI-1161](../../pakeitimai/2010/XI-1161.md), 2010-11-23, Žin. 2010, Nr. 145-7418 (2010-12-11), i. k. 1101010ISTA0XI-1161
 
 4) kitoms valstybės įmonėms – 2 procentai, tačiau mokėtinas mokestis negali būti mažesnis negu 10 procentų praėjusio mokestinio laikotarpio apmokestinamojo pelno, apskaičiuoto pagal Lietuvos Respublikos pelno mokesčio įstatymo 11 straipsnį, sumos.
 
@@ -99,3 +104,8 @@ Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-81](../../pakeitimai/2008/XI-81.md), 2008-12-19, Žin., 2008, Nr. 149-6007 (2008-12-30), i. k. 1081010ISTA000XI-81
 Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise įstatymo 5 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1161](../../pakeitimai/2010/XI-1161.md), 2010-11-23, Žin., 2010, Nr. 145-7418 (2010-12-11), i. k. 1101010ISTA0XI-1161
+Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise įstatymo 3 ir 5 straipsnių pakeitimo įstatymas
