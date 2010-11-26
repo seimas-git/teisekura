@@ -29,7 +29,9 @@ Vilnius
 
 6) Lietuvos banke;
 
-7) Statistikos departamente prie Lietuvos Respublikos Vyriausybės;
+7) Lietuvos statistikos departamente;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1117](../../pakeitimai/2010/XI-1117.md), 2010-11-12, Žin., 2010, Nr. 139-7101 (2010-11-27), i. k. 1101010ISTA0XI-1117
 
 8) apskričių viršininkų administracijose;
 
@@ -67,3 +69,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-271](../../pakeitimai/2009/XI-271.md), 2009-05-21, Žin., 2009, Nr. 67-2689 (2009-06-06), i. k. 1091010ISTA00XI-271
 Lietuvos Respublikos juridinių asmenų registro įstatymo 3 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1117](../../pakeitimai/2010/XI-1117.md), 2010-11-12, Žin., 2010, Nr. 139-7101 (2010-11-27), i. k. 1101010ISTA0XI-1117
+Lietuvos Respublikos juridinių asmenų registro įstatymo 2 straipsnio pakeitimo įstatymas
