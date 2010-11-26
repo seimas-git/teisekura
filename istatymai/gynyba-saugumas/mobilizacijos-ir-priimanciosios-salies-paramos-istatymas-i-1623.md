@@ -240,7 +240,9 @@ Straipsnio dalies pakeitimai:
 
 4) organizuoja savo darbuotojų dalyvavimą mobilizaciniuose mokymuose;
 
-5) Krašto apsaugos ministerijos ir Statistikos departamento prie Lietuvos Respublikos Vyriausybės nustatyta tvarka teikia šioms institucijoms duomenis apie turimus materialinius, finansinius išteklius, gamybos pajėgumus ir kitus duomenis, reikalingus mobilizaciniams planams sudaryti.
+5) Krašto apsaugos ministerijos ir Lietuvos statistikos departamento nustatyta tvarka teikia šioms institucijoms duomenis apie turimus materialinius, finansinius išteklius, gamybos pajėgumus ir kitus duomenis, reikalingus mobilizaciniams planams sudaryti.
+Straipsnio punkto pakeitimai:
+[Nr. XI-1119](../../pakeitimai/2010/XI-1119.md), 2010-11-12, Žin., 2010, Nr. 139-7103 (2010-11-27), i. k. 1101010ISTA0XI-1119
 
 KETVIRTASIS SKIRSNIS
 MOBILIZACINIS REZERVAS
@@ -364,3 +366,8 @@ Lietuvos Respublikos mobilizacijos ir mobilizacinio rezervo rengimo įstatymo 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-756](../../pakeitimai/2010/XI-756.md), 2010-04-13, Žin., 2010, Nr. 48-2305 (2010-04-27), i. k. 1101010ISTA00XI-756
 Lietuvos Respublikos mobilizacijos ir mobilizacinio rezervo rengimo įstatymo 6, 12, 14, 15 straipsnių pakeitimo ir papildymo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1119](../../pakeitimai/2010/XI-1119.md), 2010-11-12, Žin., 2010, Nr. 139-7103 (2010-11-27), i. k. 1101010ISTA0XI-1119
+Lietuvos Respublikos mobilizacijos ir mobilizacinio rezervo rengimo įstatymo 7 straipsnio pakeitimo įstatymas
