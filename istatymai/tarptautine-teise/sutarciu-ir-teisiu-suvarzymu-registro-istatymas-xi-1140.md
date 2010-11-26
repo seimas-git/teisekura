@@ -137,4 +137,4 @@ Visi Sutarčių registro nuostatų nustatyta tvarka Sutarčių registre iki šio
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
