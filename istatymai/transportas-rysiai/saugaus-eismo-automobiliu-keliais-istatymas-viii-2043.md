@@ -191,15 +191,16 @@ veiksmai, apimantys motorinės transporto priemonės arba priekabos
 tapatumo nustatymą, jų duomenų įrašymą į Kelių transporto priemonių
 registrą, valstybinio numerio ženklų ir transporto priemonės registravimo
 dokumento išdavimą.
-[Dalies redakcija nuo
-2010-07-01 iki 2011-12-31]
+
+Dalies redakcija nuo
+2010-07-01 iki 2011-12-31:
 33.
 Papildomas vairuotojų mokymas – mokymas nustatyta tvarka, organizuojamas ir
 vykdomas motorinių transporto priemonių vairuotojams, kuriems teisė
 vairuoti buvo atimta dėl KET pažeidimų, taip pat specialiųjų
 transporto priemonių vairuotojams, naudojantiems mėlynus ir (ar) raudonus (arba
 tik mėlynus) žybčiojančius švyturėlius ir (arba) specialiuosius garso signalus.
-[Dalies redakcija nuo 2012-01-01]
+Dalies redakcija nuo 2012-01-01:
 33.
 Papildomas vairuotojų mokymas – mokymas nustatyta tvarka, organizuojamas ir
 vykdomas tik praktinio vairuotojų mokymo centruose pradedantiesiems
@@ -207,6 +208,7 @@ vairuotojams, motorinių transporto priemonių vairuotojams, kuriems teisė
 vairuoti buvo atimta dėl KET pažeidimų, taip pat specialiųjų
 transporto priemonių vairuotojams, naudojantiems mėlynus ir (ar) raudonus (arba
 tik mėlynus) žybčiojančius švyturėlius ir (arba) specialiuosius garso signalus.
+
 34.
 Pėsčiasis – asmuo, esantis kelyje ne transporto priemonėje, taip pat
 važiuojantis neįgaliųjų vežimėliu, riedučiais, riedlente, paspirtuku, vedantis
@@ -508,20 +510,22 @@ organizuoja eismo dalyvių švietimą eismo saugumo srityje;
 pirminio mokymo tvarką;
 10)
 nustato pradedančiųjų vairuotojų papildomo mokymo tvarką;
-[Punkto redakcija iki
-2011-01-01]
+
+Punkto redakcija iki
+2011-01-01:
 11)
 nustato c1, C1E, C, CE, D1, D1E, D, DE kategorijų
 motorinių transporto priemonių vairuotojų papildomo mokymo tvarką (jei šie
 mokymai susiję su pirminiu profesiniu, tęstiniu profesiniu ar neformaliuoju
 suaugusiųjų švietimu, tvarka turi būti suderinta su Švietimo ir mokslo
 ministerija);
-[Punkto redakcija nuo
-2011-01-01]
+Punkto redakcija nuo
+2011-01-01:
 11) suderinusi
 su Švietimo ir mokslo ministerija, nustato C1, C1E, C, CE, D1, D1E, D, DE
 kategorijų motorinių transporto priemonių vairuotojų mokymo pradinei profesinei
 kvalifikacijai įgyti bei vairuotojų periodinio profesinio mokymo tvarką;
+
 12) nustato
 motorinių transporto priemonių vairuotojų, kuriems teisė vairuoti buvo atimta
 dėl KET pažeidimų, papildomo vairuotojų mokymo tvarką;
@@ -1101,21 +1105,42 @@ transporto priemonių savininkams ir valdytojams
 1.
 Transporto priemonės savininkas ar valdytojas rūpinasi ir atsako už jam
 nuosavybės ar kita teise priklausančią transporto priemonę.
+
+2 dalies redakcija iki 2011
+m. sausio 1 d.:
 2. Policijos
-pareigūnui pareikalavus teisės pažeidimo išaiškinimo tikslu, transporto priemonės
-savininkas (valdytojas) turi nurodyti šiam pareigūnui duomenis apie asmenį
-(vardą, pavardę ir gyvenamąją vietą), kuris tam tikru metu valdė ar naudojosi
-transporto priemonės savininkui (valdytojui) priklausančia transporto priemone.
-Transporto priemonės savininkas (valdytojas), nepateikęs šioje dalyje nurodytų
-duomenų, atsako už transporto priemonės savininko (valdytojo) pareigų
-neatlikimą Administracinių teisės pažeidimų kodekso nustatyta tvarka.
+pareigūnui pareikalavus teisės pažeidimo išaiškinimo tikslu, transporto
+priemonės savininkas (valdytojas) turi nurodyti šiam pareigūnui duomenis apie
+asmenį (vardą, pavardę ir gyvenamąją vietą), kuris tam tikru metu valdė ar
+naudojosi transporto priemonės savininkui (valdytojui) priklausančia transporto
+priemone. Transporto priemonės savininkas (valdytojas), nepateikęs šioje dalyje
+nurodytų duomenų, atsako už transporto priemonės savininko (valdytojo) pareigų
+neatlikimą Administracinių teisės pažeidimų kodekso nustatyta tvarka. Transporto
+priemonės savininkui (valdytojui) atsakomybė už pareigų neatlikimą netaikoma,
+jei jis prarado transporto priemonę prieš savo valią.
+2 dalies redakcija nuo 2011
+m. sausio 1 d.:
+2.
+Policijos pareigūnui pareikalavus teisės pažeidimo išaiškinimo tikslu, transporto
+priemonės savininkas (valdytojas) turi nurodyti šiam pareigūnui duomenis apie
+asmenį (vardą, pavardę ir gyvenamąją vietą), kuris tam tikru metu valdė ar
+naudojosi transporto priemonės savininkui (valdytojui) priklausančia transporto
+priemone, o juridinio asmens vadovas privalo nurodyti šiam pareigūnui duomenis
+apie asmenį (vardą, pavardę ir gyvenamąją vietą), kuris tam tikru metu
+naudojosi juridiniam asmeniui priklausančia transporto priemone. Transporto
+priemonės savininkas (valdytojas) ar juridinio asmens vadovas, nepateikę šioje
+dalyje nurodytų duomenų, atsako už transporto priemonės savininko (valdytojo)
+pareigų neatlikimą Administracinių teisės pažeidimų kodekso nustatyta tvarka.
 Transporto priemonės savininkui (valdytojui) atsakomybė už pareigų neatlikimą
 netaikoma, jei jis prarado transporto priemonę prieš savo valią.
+
 3.
 Gavęs kvietimą, transporto priemonės savininkas (valdytojas) arba jo įgaliotas
 asmuo (jeigu savininkas – juridinis asmuo) privalo nurodytu laiku atvykti į
 policijos įstaigą ir turėti asmens tapatybę patvirtinantį dokumentą bei kitus
 kvietime nurodytus dokumentus.
+Straipsnio pakeitimai:
+[Nr. XI-1144](../../pakeitimai/2010/XI-1144.md), 2010-11-18, Žin., 2010, Nr. 142-7259 (2010-12-04)
 
 21 straipsnis. Mokymas vairuoti
 1. Mokyti vairuoti motorinę transporto priemonę, traktorių ar savaeigę mašiną automobilių
@@ -1133,10 +1158,10 @@ laikosi jų reikalavimų. Draudžiama mokytis vairuoti motorinę transporto
 priemonę, nedalyvaujant turinčiam teisę mokyti asmeniui.
 4.
 Pradėti mokyti vairuoti motorinę transporto priemonę, traktorių, savaeigę
-mašiną leidžiama tik nustatytus reikalavimus atitinkančioje aikštelėje arba teritorijoje.
-Keliuose mokyti vairuoti leidžiama tik tada, kai mokinys yra pakankamai įgudęs
-vairuoti. Mokyti vairuoti galima tik tuose keliuose, kuriuose to nėra uždraudęs
-kelio savininkas.
+mašiną leidžiama tik nustatytus reikalavimus atitinkančioje aikštelėje arba
+teritorijoje. Keliuose mokyti vairuoti leidžiama tik tada, kai mokinys yra
+pakankamai įgudęs vairuoti. Mokyti vairuoti galima tik tuose keliuose, kuriuose
+to nėra uždraudęs kelio savininkas.
 5.
 Kelyje mokomas vairuoti motorinę transporto priemonę, traktorių, savaeigę
 mašiną mokinys neturi būti jaunesnis daugiau kaip vienais metais negu
@@ -1163,10 +1188,10 @@ nesuteikiama, jei nėra pasibaigęs šios teisės atėmimo, įstatymų nustatyta
 tvarka paskirto asmeniui už KET pažeidimus, tarp jų ir už transporto priemonės
 vairavimą neturint tam teisės, terminas.
 3.
-Asmens teisę vairuoti tam tikrų kategorijų motorines transporto priemones patvirtina
-įrašas Kelių transporto priemonių vairuotojų registre ir valstybės įmonės
-„Regitra“ išduotas vairuotojo pažymėjimas, taip pat vairuotojų pažymėjimai,
-išduoti policijos įstaigų.
+Asmens teisę vairuoti tam tikrų kategorijų motorines transporto priemones
+patvirtina įrašas Kelių transporto priemonių vairuotojų registre ir valstybės
+įmonės „Regitra“ išduotas vairuotojo pažymėjimas, taip pat vairuotojų
+pažymėjimai, išduoti policijos įstaigų.
 4.
 Pradedantiesiems vairuotojams išduodamas 2 metus galiojantis vairuotojo
 pažymėjimas. Pradedantysis vairuotojas gali pakeisti šį pažymėjimą į 10 metų
@@ -1182,10 +1207,10 @@ vairuotojas privalo vykdyti vairuotojo pažymėjime nurodytas sąlygas (vairuoti
 tik su akiniais ar kontaktiniais lęšiais; tik transporto priemones su rankiniu
 valdymu, transporto priemones su automatine pavarų dėže ir pan.).
 7.
-Vairavimo praktinį egzaminą asmuo gali laikyti tik sukakęs šio įstatymo 23 straipsnyje
-nustatytą amžių, atsižvelgiant į motorinės transporto priemonės, traktoriaus ar
-savaeigės mašinos kategoriją, taip pat pasibaigus teisės vairuoti transporto
-priemones atėmimo terminui.
+Vairavimo praktinį egzaminą asmuo gali laikyti tik sukakęs šio įstatymo 23
+straipsnyje nustatytą amžių, atsižvelgiant į motorinės transporto priemonės,
+traktoriaus ar savaeigės mašinos kategoriją, taip pat pasibaigus teisės
+vairuoti transporto priemones atėmimo terminui.
 8.
 Asmenims, kurie neturi teisės vairuoti ar neturi teisės vairuoti atitinkamos
 kategorijos motorinių transporto priemonių, traktorių, savaeigių mašinų ir
@@ -1197,8 +1222,7 @@ padarymo dienos.
 Straipsnio pakeitimai:
 [Nr. XI-893](../../pakeitimai/2010/XI-893.md), 2010-06-10, Žin., 2010, Nr. 75-3791 (2010-06-29)
 
-23 straipsnis. Transporto priemonių kategorijos ir vairuotojų
-amžius
+23 straipsnis. Transporto priemonių kategorijos ir vairuotojų amžius
 1.
 Automobilių, jų junginių su priekabomis (puspriekabėmis), motociklų ir mopedų
 kategorijos:
@@ -1269,8 +1293,8 @@ A1 kategorija – 16 metų;
 kategorija – 18 metų (teisė vairuoti motociklus, kurių galia didesnė kaip 25 kW
 arba galios ir svorio santykis didesnis kaip 0,16 kW/kg, bei motociklus su
 šonine priekaba, kurių galios ir svorio santykis viršija 0,16 kW/kg, suteikiama
-tik turint ne trumpesnį kaip dvejų metų motociklų su žemesnėmis charakteristikomis
-vairavimo patirtį) arba 21 metai;
+tik turint ne trumpesnį kaip dvejų metų motociklų su žemesnėmis
+charakteristikomis vairavimo patirtį) arba 21 metai;
 4)
 B1 kategorija – 16 metų;
 5) B
@@ -1317,10 +1341,10 @@ Teisė vairuoti transporto priemones atimama:
 1)
 įstatymuose nustatytais atvejais;
 2)
-sutrikus elgesiui, asmenybei ir (ar) susirgus ligomis, įtrauktomis į patvirtintą
-sąrašą, kai dėl asmens sveikatos ar elgesio būklės asmuo negali tinkamai
-vairuoti transporto priemonių, teisė vairuoti transporto priemones atimama
-nustatyta tvarka;
+sutrikus elgesiui, asmenybei ir (ar) susirgus ligomis, įtrauktomis į
+patvirtintą sąrašą, kai dėl asmens sveikatos ar elgesio būklės asmuo negali
+tinkamai vairuoti transporto priemonių, teisė vairuoti transporto priemones
+atimama nustatyta tvarka;
 3)
 paaiškėjus, kad teisė vairuoti transporto priemones buvo suteikta pateikus
 neteisingus asmens, sveikatos būklės duomenis ar kitą neteisingą informaciją,
@@ -1358,12 +1382,12 @@ paženklintoms motorinėms transporto priemonėms, priekaboms, kurių savininkai
 atsakomybės privalomuoju draudimu ir sumokėję valstybės nustatytus su
 transporto priemone ar su dalyvavimu viešajame eisme susijusius mokesčius.
 2.
-Dalyvauti viešajame eisme Lietuvos Respublikoje leidžiama nustatyta tvarka
-įregistruotoms motorinėms transporto priemonėms, priekaboms, kurioms atlikta ir
-galioja privaloma techninė apžiūra ir kurių valdytojai yra apsidraudę
-transporto priemonių valdytojų civilinės atsakomybės privalomuoju draudimu ir
-sumokėję valstybės nustatytus su transporto priemone ar su dalyvavimu viešajame
-eisme susijusius mokesčius.
+Dalyvauti viešajame eisme Lietuvos Respublikoje leidžiama nustatyta tvarka įregistruotoms
+motorinėms transporto priemonėms, priekaboms, kurioms atlikta ir galioja
+privaloma techninė apžiūra ir kurių valdytojai yra apsidraudę transporto
+priemonių valdytojų civilinės atsakomybės privalomuoju draudimu ir sumokėję
+valstybės nustatytus su transporto priemone ar su dalyvavimu viešajame eisme
+susijusius mokesčius.
 3. Motorinės transporto priemonės, priekabos, dalyvaujančios
 eisme, techninę būklę, registravimą ir civilinės atsakomybės privalomąjį
 draudimą užtikrina transporto priemonės valdytojas ir vairuotojas.
@@ -1382,21 +1406,21 @@ priskirtos istorinių motorinių transporto priemonių kategorijai.
 Transporto priemonėje draudžiama įrengti greitį matuoti trukdančias priemones
 ir daiktus.
 6.
-Motorinėms transporto priemonėms, priekaboms, sugadintoms eismo ar kitokio
-įvykio metu, kai jos negali judėti sava eiga, nustatyta tvarka uždraudžiama
-dalyvauti viešajame eisme. Po atstatomojo motorinės transporto priemonės,
-priekabos remonto, kurio metu visiškai atkuriamos kėbulo (rėmo), važiuoklės
-konstrukcijos ir jų stiprumas bei gamintojo įrengta saugos įranga, jos vėl gali
-dalyvauti viešajame eisme tik nustatyta tvarka atlikus techninę ekspertizę
-ekspertizių įmonėse ir panaikinus tokį draudimą.
+Motorinėms transporto priemonėms, priekaboms, sugadintoms eismo ar kitokio įvykio
+metu, kai jos negali judėti sava eiga, nustatyta tvarka uždraudžiama dalyvauti
+viešajame eisme. Po atstatomojo motorinės transporto priemonės, priekabos
+remonto, kurio metu visiškai atkuriamos kėbulo (rėmo), važiuoklės konstrukcijos
+ir jų stiprumas bei gamintojo įrengta saugos įranga, jos vėl gali dalyvauti
+viešajame eisme tik nustatyta tvarka atlikus techninę ekspertizę ekspertizių
+įmonėse ir panaikinus tokį draudimą.
 Straipsnio pakeitimai:
 [Nr. XI-760](../../pakeitimai/2010/XI-760.md), 2010-04-15, Žin., 2010, Nr. 48-2308 (2010-04-27)
 
 26 straipsnis. Transporto priemonių ir priekabų skiriamieji
 ženklai
-1. Kiekviena
-motorinė transporto priemonė, priekaba turi būti su tam skirtoje vietoje
-vertikalioje plokštumoje pritvirtintais, registruojant jai priskirtais
+1.
+Kiekviena motorinė transporto priemonė, priekaba turi būti su tam skirtoje
+vietoje vertikalioje plokštumoje pritvirtintais, registruojant jai priskirtais
 valstybinio numerio ženklais.
 2. Valstybinio numerio ženklus draudžiama uždengti apsauginėmis
 medžiagomis, lankstyti ar kitaip keisti jų formą, jie neturi būti apgadinti,
@@ -1430,22 +1454,22 @@ dokumentus, taip pat motorinės transporto priemonės, pritaikytos eismui
 kairiąja kelio puse ir (ar) turinčios vairą dešinėje pusėje, išskyrus istorines
 motorines transporto priemones ir skirtas specialioms darbo funkcijoms atlikti
 motorines transporto priemones, Lietuvos Respublikoje neregistruojamos.
- 3. Transporto
+3. Transporto
 priemonės, priekabos registruojamos Lietuvos Respublikos kelių transporto
 priemonių registre arba Lietuvos Respublikos traktorių, savaeigių ir žemės ūkio
 mašinų ir jų priekabų registre. Taktinės ir logistinės paskirties transporto
 priemonės registruojamos Lietuvos Respublikos taktinės ir logistinės paskirties
 transporto priemonių registre.
- 4. Lietuvos Respublikos kelių transporto priemonių registrą
-tvarko vadovaujančioji registro tvarkymo įstaiga – Vidaus reikalų ministerija
-ir registro tvarkymo įstaiga – valstybės įmonė „Regitra“. Lietuvos Respublikos
-traktorių, savaeigių ir žemės ūkio mašinų ir jų priekabų registrą tvarko
-vadovaujančioji registro tvarkymo įstaiga – Žemės ūkio ministerija ir registro
-tvarkymo įstaigos – valstybės įmonė Žemės ūkio informacijos ir kaimo verslo centras
-ir savivaldybės. Lietuvos Respublikos taktinės ir logistinės paskirties
-transporto priemonių registrą tvarko vadovaujančioji registro tvarkymo įstaiga
-– Krašto apsaugos ministerija ir registro tvarkymo įstaiga – Lietuvos
-kariuomenė.
+4.
+Lietuvos Respublikos kelių transporto priemonių registrą tvarko vadovaujančioji
+registro tvarkymo įstaiga – Vidaus reikalų ministerija ir registro tvarkymo
+įstaiga – valstybės įmonė „Regitra“. Lietuvos Respublikos traktorių, savaeigių
+ir žemės ūkio mašinų ir jų priekabų registrą tvarko vadovaujančioji registro
+tvarkymo įstaiga – Žemės ūkio ministerija ir registro tvarkymo įstaigos –
+valstybės įmonė Žemės ūkio informacijos ir kaimo verslo centras ir
+savivaldybės. Lietuvos Respublikos taktinės ir logistinės paskirties transporto
+priemonių registrą tvarko vadovaujančioji registro tvarkymo įstaiga – Krašto
+apsaugos ministerija ir registro tvarkymo įstaiga – Lietuvos kariuomenė.
 Straipsnio pakeitimai:
 [Nr. XI-760](../../pakeitimai/2010/XI-760.md), 2010-04-15, Žin., 2010, Nr. 48-2308 (2010-04-27)
 
@@ -1472,11 +1496,11 @@ apžiūros.
 Šio įstatymo 25 straipsnio 6 dalyje nurodytais atvejais motorinių transporto
 priemonių, priekabų valdytojai privalo pateikti jas privalomai neeilinei
 techninei apžiūrai.
-4.
-Naujos motorinės transporto priemonės ir priekabos laikotarpiu nuo pirmos
-transporto priemonės registravimo datos iki pirmos techninės apžiūros dalyvauja
-viešajame eisme be privalomos techninės apžiūros (išskyrus vienetinės gamybos
-transporto priemones).
+4. Naujos
+motorinės transporto priemonės ir priekabos laikotarpiu nuo pirmos transporto
+priemonės registravimo datos iki pirmos techninės apžiūros dalyvauja viešajame
+eisme be privalomos techninės apžiūros (išskyrus vienetinės gamybos transporto
+priemones).
 5. Privalomas technines apžiūras atlieka įmonės, atitinkančios
 nustatytus reikalavimus ir gavusios leidimus verstis šia veikla.
 6.
@@ -1509,12 +1533,11 @@ atsisakyta tai atlikti.
 
 31 straipsnis. Gelbėjimo darbai
 Jeigu eismo įvykyje buvo sužeistas arba (ir) žuvo žmogus, jei dėl
-eismo įvykio susidarė transporto grūstis, jei eismo įvykyje dalyvauja
-transporto priemonė, kuri veža pavojingą krovinį arba krovinį, kurio išsipylė
-(išsiliejo) ant kelio, ir taip sudaro pavojų eismui, Vyriausybės įgaliotų
-institucijų tarnybos privalo nedelsdamos atvykti į eismo įvykio vietą,
-suteikti neatidėliotiną pagalbą nukentėjusiesiems, neutralizuoti įvykio
-padarinius.
+eismo įvykio susidarė transporto grūstis, jei eismo įvykyje dalyvauja transporto
+priemonė, kuri veža pavojingą krovinį arba krovinį, kurio išsipylė (išsiliejo)
+ant kelio, ir taip sudaro pavojų eismui, Vyriausybės įgaliotų institucijų
+tarnybos privalo nedelsdamos atvykti į eismo įvykio vietą, suteikti
+neatidėliotiną pagalbą nukentėjusiesiems, neutralizuoti įvykio padarinius.
 
 SEPTINTASIS SKIRSNIS
 ATSAKOMYBĖ
@@ -1532,8 +1555,8 @@ Priverstinai transporto priemonė gali būti nuvežama į ūkio subjekto, kuris
 teisės aktų nustatyta tvarka turi teisę verstis tokia ūkine komercine veikla,
 transporto priemonių stovėjimo aikštelę arba uždraudžiama važiuoti, jei
 transporto priemonės valdytojas, naudodamas transporto priemonę, sukelia grėsmę
-eismo dalyvių ar kitų asmenų sveikatai ar gyvybei arba trukdo saugiam
-transporto priemonių ar pėsčiųjų eismui ir pažeidžia KET ar
+eismo dalyvių ar kitų asmenų sveikatai ar gyvybei arba trukdo saugiam transporto
+priemonių ar pėsčiųjų eismui ir pažeidžia KET ar
 kitų teisės aktų reikalavimus.
 2.
 Priverstinai transporto priemonė gali būti nuvežama iš vietų, kur leidžiama
@@ -1632,8 +1655,8 @@ STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, PENKTOJO SKIRSNIO PAVADINIMO PAKEITIMO IR
 2.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1470](../../pakeitimai/2003/IX-1470.md), 2003-04-03,
-Žin., 2003, Nr. 38-1715 (2003-04-24)
+[Nr. IX-1470](../../pakeitimai/2003/IX-1470.md), 2003-04-03, Žin.,
+2003, Nr. 38-1715 (2003-04-24)
 SAUGAUS
 EISMO AUTOMOBILIŲ KELIAIS ĮSTATYMO 6 IR 25 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis Įstatymas įsigalioja kartu su Lietuvos Respublikos
@@ -1688,8 +1711,8 @@ spalio 10 d.
 7.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-973](../../pakeitimai/2006/X-973.md), 2006-12-12,
-Žin., 2006, Nr. 141-5403 (2006-12-28)
+[Nr. X-973](../../pakeitimai/2006/X-973.md), 2006-12-12, Žin.,
+2006, Nr. 141-5403 (2006-12-28)
 SAUGAUS
 EISMO AUTOMOBILIŲ KELIAIS ĮSTATYMO 2 IR 19 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO
 ĮSTATYMAS
@@ -1706,7 +1729,8 @@ EISMO AUTOMOBILIŲ KELIAIS ĮSTATYMO 16 STRAIPSNIO PAKEITIMO IR PAPILDYMO
 9.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1455](../../pakeitimai/2008/X-1455.md), 2008-03-13, Žin., 2008, Nr. 36-1274 (2008-03-29)
+[Nr. X-1455](../../pakeitimai/2008/X-1455.md), 2008-03-13,
+Žin., 2008, Nr. 36-1274 (2008-03-29)
 SAUGAUS
 EISMO AUTOMOBILIŲ KELIAIS ĮSTATYMO 23 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -1764,14 +1788,21 @@ SAUGAUS
 EISMO AUTOMOBILIŲ KELIAIS ĮSTATYMO 2, 7, 10, 19, 22 STRAIPSNIŲ PAKEITIMO IR
 PAPILDYMO ĮSTATYMAS
 Šis
-įstatymas įsigalioja 2010-07-01; 1 straipsnio 1 dalis įsigalioja 2010-07-01
-ir galioja iki 2011-12-31; 1 straipsnio 2 dalis įsigalioja 2012-01-01; 3
+įstatymas įsigalioja 2010-07-01; 1 straipsnio 1 dalis įsigalioja 2010-07-01 ir
+galioja iki 2011-12-31; 1 straipsnio 2 dalis įsigalioja 2012-01-01; 3
 straipsnio 1 dalis įsigalioja 2011-01-01.
 
-***
-Pabaiga ***
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1144](../../pakeitimai/2010/XI-1144.md), 2010-11-18, Žin., 2010, Nr. 142-7259 (2010-12-04)
+SAUGAUS EISMO
+AUTOMOBILIŲ KELIAIS ĮSTATYMO 20 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis įstatymas
+įsigalioja 2011 m. sausio 1 d.
 
-Redagavo
-Aušra Bodin (2010-06-29)
+*** Pabaiga ***
 
-aubodi@lrs.lt
+Redagavo Aušrinė Trapinskienė
+(2010-12-06)
+
+autrap@lrs.lt
