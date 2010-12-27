@@ -356,9 +356,14 @@ BAIGIAMOSIOS NUOSTATOS
 
 Šventosios valstybinis jūrų uostas gali būti reorganizuotas arba jo veikla nutraukta tik Lietuvos Respublikos įstatymu.
 
-27 straipsnis. Įstatymo įsigaliojimas
+27 straipsnis. Įstatymo įsigaliojimas ir įgyvendinimas
 
-Šis įstatymas įsigalioja nuo 2007 m. kovo 1 d.
+1. Šis įstatymas įsigalioja nuo 2007 m. kovo 1 d.
+
+2. Šiuo įstatymu valstybės įmonei Šventosios valstybinio jūrų uosto direkcijai pavestas funkcijas vykdo valstybės įmonė Klaipėdos valstybinio jūrų uosto direkcija.
+
+Straipsnio pakeitimai:
+[Nr. XI-1218](../../pakeitimai/2010/XI-1218.md), 2010-12-09, Žin., 2010, Nr. 153-7787 (2010-12-28), i. k. 1101010ISTA0XI-1218
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -370,3 +375,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-716](../../pakeitimai/2010/XI-716.md), 2010-03-30, Žin., 2010, Nr. 41-1941 (2010-04-10), i. k. 1101010ISTA00XI-716
 Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo 9 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1218](../../pakeitimai/2010/XI-1218.md), 2010-12-09, Žin., 2010, Nr. 153-7787 (2010-12-28), i. k. 1101010ISTA0XI-1218
+Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo 27 straipsnio pakeitimo įstatymas
