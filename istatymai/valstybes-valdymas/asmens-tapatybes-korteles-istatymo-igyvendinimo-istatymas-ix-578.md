@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2001, Nr. 97-3418, i. k. 1011010ISTA00IX-578
+
 LIETUVOS RESPUBLIKOS
 ASMENS TAPATYBĖS KORTELĖS ĮSTATYMO ĮGYVENDINIMO
 Į S T A T Y M A S
@@ -21,6 +23,10 @@ Pasiūlyti Vyriausybei iki 2002 m. rugsėjo 1 d. peržiūrėti galiojančius įs
 
 2. Iki Asmens tapatybės kortelės įstatymo įsigaliojimo dienos išduoti Lietuvos Respublikos piliečio pasai galioja iki juose nurodytos galiojimo datos.
 
+3. Praradusiam Lietuvos Respublikos piliečio pasą piliečiui gali būti išduodamas laikinasis pažymėjimas. Jo formą ir išdavimo tvarką nustato vidaus reikalų ministras.
+Papildyta straipsnio dalimi:
+[Nr. XI-1057](../../pakeitimai/2010/XI-1057.md), 2010-10-12, Žin., 2010, Nr. 125-6380 (2010-10-23), i. k. 1101010ISTA0XI-1057
+
 4 straipsnis. Netenkantys galios teisės aktai
 
 Įsigaliojus Lietuvos Respublikos asmens tapatybės kortelės įstatymui, netenka galios:
@@ -42,3 +48,10 @@ Pasiūlyti Vyriausybei iki 2002 m. rugsėjo 1 d. peržiūrėti galiojančius įs
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1057](../../pakeitimai/2010/XI-1057.md), 2010-10-12, Žin., 2010, Nr. 125-6380 (2010-10-23), i. k. 1101010ISTA0XI-1057
+Lietuvos Respublikos asmens tapatybės kortelės įstatymo įgyvendinimo įstatymo 3 straipsnio papildymo įstatymas
