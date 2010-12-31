@@ -307,7 +307,9 @@ Straipsnio dalies pakeitimai:
 
 9) kitais atvejais, kai notarinio veiksmo atlikimas prieštarauja teisės aktams ar neatitinka jų reikalavimų.
 
-6. Lietuvos Respublikos teismai ne vėliau kaip per 3 dienas nuo sprendimo, apribojančio fizinio asmens veiksnumą ar panaikinančio veiksnumo apribojimus, įsiteisėjimo privalo apie tokį sprendimą informuoti Lietuvos Respublikos užsienio reikalų ministeriją, o ši praneša konsuliniams pareigūnams apie ribotai veiksnius bei neveiksnius asmenis.
+6. Neteko galios nuo 2011-01-01
+Straipsnio dalies naikinimas:
+[Nr. XI-1034](../../pakeitimai/2006/X-619.md), 2010-09-23, Žin. 2010, Nr. 126-6459 (2010-10-26), i. k. 1101010ISTA0XI-1034
 
 33 straipsnis. Konsulinių pažymų išdavimas
 
