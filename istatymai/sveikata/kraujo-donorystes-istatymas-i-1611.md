@@ -34,9 +34,17 @@ Papildyta straipsnio dalimi:
 
 6. Kraujo preparatai – vaistiniai preparatai, pagaminti iš žmogaus kraujo ar plazmos.
 
-7. Recipientas – asmuo, kuriam gydymo tikslu atliekama kraujo ar kraujo komponentų transfuzija.
+7. Ligoninės kraujo bankas – ligoninės padalinys, laikantis ir skirstantis kraują ir jo komponentus, turintis teisę atlikti kraujo ir jo komponentų suderinamumo tyrimus ir vykdyti transfuzinę veiklą išimtinai ligoninės reikmėms tenkinti.
+Papildyta straipsnio dalimi:
+[Nr. XI-1147](../../pakeitimai/2010/XI-1147.md), 2010-11-18, Žin., 2010, Nr. 142-7262 (2010-12-04), i. k. 1101010ISTA0XI-1147
 
-8. Transfuzija – kraujo ar kraujo komponentų perpylimas į žmogaus organizmą gydymo tikslu.
+8. Recipientas – asmuo, kuriam gydymo tikslu atliekama kraujo ar kraujo komponentų transfuzija.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1147](../../pakeitimai/2010/XI-1147.md), 2010-11-18, Žin., 2010, Nr. 142-7262 (2010-12-04), i. k. 1101010ISTA0XI-1147
+
+9. Transfuzija – kraujo ar kraujo komponentų perpylimas į žmogaus organizmą gydymo tikslu.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1147](../../pakeitimai/2010/XI-1147.md), 2010-11-18, Žin., 2010, Nr. 142-7262 (2010-12-04), i. k. 1101010ISTA0XI-1147
 
 Straipsnio pakeitimai:
 [Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
@@ -197,3 +205,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1755](../../pakeitimai/2003/IX-1755.md), 2003-10-09, Žin., 2003, Nr. 101-4541 (2003-10-29), i. k. 1031010ISTA0IX-1755
 Lietuvos Respublikos kraujo donorystės įstatymo 1, 2, 7, 11, 16 straipsnių pakeitimo ir papildymo ir IV skyriaus bei 14 straipsnio pripažinimo netekusiais galios įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1147](../../pakeitimai/2010/XI-1147.md), 2010-11-18, Žin., 2010, Nr. 142-7262 (2010-12-04), i. k. 1101010ISTA0XI-1147
+Lietuvos Respublikos kraujo donorystės įstatymo 2, 3 straipsnių pakeitimo ir papildymo įstatymas
