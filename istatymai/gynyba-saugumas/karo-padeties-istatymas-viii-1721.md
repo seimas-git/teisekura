@@ -246,10 +246,11 @@ Straipsnio pakeitimai:
 
 26 straipsnis. Ikiteisminio tyrimo įstaigos
 
-Kai ikiteisminio tyrimo įstaigos negali atlikti joms Lietuvos Respublikos baudžiamojo proceso kodekso pavestų funkcijų, jas atlieka karo policija, Valstybės saugumo departamento ikiteisminio tyrimo padaliniai, o jei savo funkcijų atlikti negali, – karo komendanto paskirti asmenys. Teritorijoje, kurioje karo policija ir karinės komendantūros negali atlikti savo funkcijų, ikiteisminį tyrimą atlieka šioje teritorijoje veikiančio ar dislokuoto karinio dalinio ar kito karinio vieneto vado paskirti asmenys. Ikiteisminio tyrimo pareigūnais, esant galimybei, turi būti paskirti asmenys, turintys teisinį išsilavinimą.
+Kai ikiteisminio tyrimo įstaigos negali atlikti joms Lietuvos Respublikos baudžiamojo proceso kodekso pavestų funkcijų, jas atlieka karo policija, Valstybės saugumo departamento padaliniai, o jei savo funkcijų atlikti negali, – karo komendanto paskirti asmenys. Teritorijoje, kurioje karo policija ir karinės komendantūros negali atlikti savo funkcijų, ikiteisminį tyrimą atlieka šioje teritorijoje veikiančio ar dislokuoto karinio dalinio ar kito karinio vieneto vado paskirti asmenys. Ikiteisminio tyrimo pareigūnais, esant galimybei, turi būti paskirti asmenys, turintys teisinį išsilavinimą.
 
 Straipsnio pakeitimai:
 [Nr. IX-1422](../../pakeitimai/2003/IX-1422.md), 2003-04-03, Žin., 2003, Nr. 38-1667 (2003-04-24), i. k. 1031010ISTA0IX-1422
+[Nr. XI-1268](../../pakeitimai/2010/XI-1268.md), 2010-12-23, Žin., 2011, Nr. 2-41 (2011-01-06), i. k. 1101010ISTA0XI-1268
 
 27 straipsnis. Ikiteisminio tyrimo atlikimas
 
@@ -407,3 +408,8 @@ Lietuvos Respublikos karo padėties įstatymo 37 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-757](../../pakeitimai/2010/XI-757.md), 2010-04-13, Žin., 2010, Nr. 48-2306 (2010-04-27), i. k. 1101010ISTA00XI-757
 Lietuvos Respublikos karo padėties įstatymo 11, 25 straipsnių pakeitimo ir 23 straipsnio pripažinimo netekusiu galios įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1268](../../pakeitimai/2010/XI-1268.md), 2010-12-23, Žin., 2011, Nr. 2-41 (2011-01-06), i. k. 1101010ISTA0XI-1268
+Lietuvos Respublikos karo padėties įstatymo 26 straipsnio pakeitimo įstatymas
