@@ -448,9 +448,10 @@ Valstybės saugumo departamentas:
 Straipsnio punkto pakeitimai:
 [Nr. IX-1417](../../pakeitimai/2003/IX-1417.md), 2003-04-03, Žin., 2003, Nr. 38-1662 (2003-04-24), i. k. 1031010ISTA0IX-1417
 
-2) laikydamasis valstybės saugumo interesų, atlieka operatyvinius ir ikiteisminio tyrimo veiksmus nustatant ir tiriant veikas, kuriomis kėsinamasi į branduolinės energetikos objektus, branduolinius įrenginius bei įrengimus, taip pat branduolinės technologijos procesus;
+2) laikydamasis valstybės saugumo interesų, atlieka operatyvinius veiksmus nustatant veikas, kuriomis kėsinamasi į branduolinės energetikos objektus, branduolinius įrenginius bei įrengimus, taip pat branduolinės technologijos procesus;
 Straipsnio punkto pakeitimai:
 [Nr. IX-1417](../../pakeitimai/2003/IX-1417.md), 2003-04-03, Žin., 2003, Nr. 38-1662 (2003-04-24), i. k. 1031010ISTA0IX-1417
+[Nr. XI-1267](../../pakeitimai/2010/XI-1267.md), 2010-12-23, Žin., 2011, Nr. 2-40 (2011-01-06), i. k. 1101010ISTA0XI-1267
 
 3) sprendžia apie asmenų, įdarbinamų ir dirbančių branduolinės energetikos objektuose ar skiriamų transportuoti branduolines ir radioaktyviąsias medžiagas, patikimumą;
 Straipsnio punkto pakeitimai:
@@ -1150,3 +1151,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo 20, 21 ir 50 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-134](../../pakeitimai/2009/XI-134.md), 2009-01-12, Žin., 2009, Nr. 10-356 (2009-01-27), i. k. 1091010ISTA00XI-134
 Lietuvos Respublikos branduolinės energijos įstatymo 7, 9, 26, 29, 30, 37, 38, 71 ir 74 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1267](../../pakeitimai/2010/XI-1267.md), 2010-12-23, Žin., 2011, Nr. 2-40 (2011-01-06), i. k. 1101010ISTA0XI-1267
+Lietuvos Respublikos branduolinės energijos įstatymo 22 straipsnio pakeitimo įstatymas
