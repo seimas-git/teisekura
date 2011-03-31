@@ -270,7 +270,7 @@ Lietuvos Respublikos teritorijoje rastas ar gyvenantis vaikas, kurio abu tėvai 
 
 3. Dėl Lietuvos Respublikos pilietybės suteikimo išimties tvarka savaime neatsiranda teisinių pasekmių Lietuvos Respublikos pilietybę įgijusio asmens vaikui, sutuoktiniui, kitiems šeimos nariams.
 
-4. Lietuvos Respublikos pilietybė išimties tvarka neteikiama, jeigu yra šio įstatymo 22 straipsnyje nurodytų aplinkybių.
+4. Lietuvos Respublikos pilietybė išimties tvarka neteikiama, jeigu yra šio įstatymo  22 straipsnyje nurodytų aplinkybių.
 
 5. Asmeniui, netekusiam Lietuvos Respublikos pilietybės šio įstatymo 24 straipsnyje nustatytais pagrindais, Lietuvos Respublikos pilietybė išimties tvarka negali būti suteikta.
 
@@ -292,7 +292,7 @@ Lietuvos Respublikos teritorijoje rastas ar gyvenantis vaikas, kurio abu tėvai 
 
 3. Šio straipsnio 2 dalyje nurodytomis sąlygomis Lietuvos Respublikos pilietybė taip pat gali būti grąžinama Lietuvos Respublikos pilietybės netekusiam asmeniui, kuris buvo įgijęs Lietuvos Respublikos pilietybę iki jam sukako 18 metų dėl to, kad jo tėvai ar vienas iš tėvų buvo įgiję Lietuvos Respublikos pilietybę natūralizacijos tvarka.
 
-4. Asmeniui, kuris Lietuvos Respublikos pilietybę įgijo gimdamas, kuriam Lietuvos Respublikos pilietybė buvo atkurta arba suteikta supaprastinta tvarka ir kuris po to jos neteko, Lietuvos Respublikos pilietybė gali būti grąžinta, jeigu jis nėra kitos valstybės pilietis. Šis reikalavimas netaikomas asmeniui, kuris pagal šio įstatymo 7 straipsnio 1–4 punktus gali būti kartu Lietuvos Respublikos ir kitos valstybės pilietis.
+4. Asmeniui, kuris Lietuvos Respublikos pilietybę įgijo gimdamas, kuriam Lietuvos Respublikos pilietybė buvo atkurta arba suteikta supaprastinta tvarka ir kuris po to jos neteko, Lietuvos Respublikos pilietybė gali būti grąžinta, jeigu jis nėra kitos valstybės pilietis. Šis reikalavimas netaikomas asmeniui, kuris pagal šio įstatymo  7 straipsnio 1–4 punktus gali būti kartu Lietuvos Respublikos ir kitos valstybės pilietis.
 
 22 straipsnis. Aplinkybės, dėl kurių Lietuvos Respublikos pilietybė neteikiama ir negrąžinama
 
@@ -324,7 +324,7 @@ Lietuvos Respublikos pilietybė natūralizacijos tvarka, supaprastinta tvarka, i
 
 2) asmuo, kuris yra raštu pareiškęs savo valią atsisakyti turimos kitos valstybės pilietybės, kai jam bus suteikta ar grąžinta Lietuvos Respublikos pilietybė, turi prisiekti per 2 metus nuo dienos, kurią įsigalioja Respublikos Prezidento dekretas dėl Lietuvos Respublikos pilietybės suteikimo ar grąžinimo.
 
-5. Asmuo prisiekia Lietuvos Respublikos vidaus reikalų ministerijoje (toliau – Vidaus reikalų ministerija) arba Lietuvos Respublikos diplomatinėje atstovybėje ar konsulinėje įstaigoje. Asmens priesaiką Vidaus reikalų ministerijoje priima vidaus reikalų ministras ar jo įgaliotas viceministras, o diplomatinėje atstovybėje ar konsulinėje įstaigoje – diplomatinės atstovybės ar konsulinės įstaigos vadovas.
+5. Asmuo prisiekia Lietuvos Respublikos vidaus reikalų ministerijoje (toliau – Vidaus reikalų ministerija) arba Lietuvos Respublikos diplomatinėje atstovybėje ar konsulinėje įstaigoje. Asmens priesaiką Vidaus reikalų ministerijoje priima vidaus reikalų ministras ar jo įgaliotas viceministras, o diplomatinėje atstovybėje ar konsulinėje  įstaigoje – diplomatinės atstovybės ar konsulinės įstaigos vadovas.
 
 6. Asmuo prisiekia stovėdamas priešais priesaiką priimantį asmenį, skaito priesaikos tekstą padėjęs ranką ant Lietuvos Respublikos Konstitucijos. Baigęs skaityti priesaikos tekstą, asmuo pasirašo vardinį priesaikos lapą. Pasirašytas vardinis priesaikos lapas perduodamas priesaiką priėmusiam asmeniui.
 
@@ -514,7 +514,7 @@ PRAŠYMAI DĖL LIETUVOS RESPUBLIKOS PILIETYBĖS
 
 1. Prašymai dėl Lietuvos Respublikos pilietybės atkūrimo paduodami vidaus reikalų ministrui per šio įstatymo 37 straipsnio 2 dalyje nurodytas įstaigas.
 
-2. Asmuo, kuriam Lietuvos Respublikos Vyriausybės nustatyta tvarka nėra išduotas teisę atkurti Lietuvos Respublikos pilietybę patvirtinantis dokumentas, prie prašymo dėl Lietuvos Respublikos pilietybės atkūrimo prideda šiuos dokumentus:
+2.  Asmuo, kuriam Lietuvos Respublikos Vyriausybės nustatyta tvarka nėra išduotas teisę atkurti Lietuvos Respublikos pilietybę patvirtinantis dokumentas, prie prašymo dėl Lietuvos Respublikos pilietybės atkūrimo prideda šiuos dokumentus:
 
 1) asmens tapatybę patvirtinantį dokumentą;
 
@@ -540,7 +540,7 @@ PRAŠYMAI DĖL LIETUVOS RESPUBLIKOS PILIETYBĖS
 
 4. Dokumentai, patvirtinantys, kad asmuo iki 1940 m. birželio 15 d. turėjo Lietuvos pilietybę, yra:
 
-1) Lietuvos Respublikos vidaus ar užsienio pasai, išduoti iki 1940 m. birželio 15 d.;
+1) Lietuvos Respublikos vidaus ar užsienio pasai, išduoti iki 1940 m. birželio  15 d.;
 
 2) Lietuvos Respublikos užsienio pasai, išduoti Lietuvos Respublikos diplomatinių atstovybių ar konsulinių įstaigų po 1940 m. birželio 15 d.;
 
@@ -608,7 +608,7 @@ PRAŠYMAI DĖL LIETUVOS RESPUBLIKOS PILIETYBĖS
 
 3) sutuoktinio Lietuvos Respublikos pilietybę patvirtinantį dokumentą;
 
-4) dokumentą, patvirtinantį, kad asmuo yra tremtinys ar politinis kalinys, jeigu dėl Lietuvos Respublikos pilietybės suteikimo asmuo kreipiasi pagal šio įstatymo 19 straipsnio 2 dalį;
+4) dokumentą, patvirtinantį, kad asmuo yra tremtinys ar politinis kalinys, jeigu dėl Lietuvos Respublikos pilietybės suteikimo asmuo kreipiasi pagal šio įstatymo  19 straipsnio 2 dalį;
 
 5) sutuoktinio mirties liudijimą, jeigu dėl Lietuvos Respublikos pilietybės suteikimo asmuo kreipiasi pagal šio įstatymo 19 straipsnio 3 dalį;
 
@@ -701,7 +701,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 7. Asmenys, kuriems iki šio įstatymo įsigaliojimo yra išduoti teisės į Lietuvos Respublikos pilietybės išsaugojimą patvirtinantys dokumentai, turi teisę:
 
-1) jeigu jie atitinka šio įstatymo 9 straipsnyje nustatytas Lietuvos Respublikos pilietybės atkūrimo sąlygas, atkurti Lietuvos Respublikos pilietybę pateikę šio įstatymo 38 straipsnio 3 dalyje nurodytus prašymą ir dokumentus vidaus reikalų ministrui per šio įstatymo 37 straipsnio 2 dalyje nurodytas įstaigas. Asmeniui išduotas teisę į Lietuvos Respublikos pilietybės išsaugojimą patvirtinantis dokumentas prilyginamas šio įstatymo 38 straipsnio 3 dalies 2 punkte nurodytam teisę atkurti Lietuvos Respublikos pilietybę patvirtinančiam dokumentui;
+1) jeigu jie atitinka šio įstatymo 9 straipsnyje nustatytas Lietuvos Respublikos pilietybės atkūrimo sąlygas, atkurti Lietuvos Respublikos pilietybę pateikę šio įstatymo  38 straipsnio 3 dalyje nurodytus prašymą ir dokumentus vidaus reikalų ministrui per šio įstatymo 37 straipsnio 2 dalyje nurodytas įstaigas. Asmeniui išduotas teisę į Lietuvos Respublikos pilietybės išsaugojimą patvirtinantis dokumentas prilyginamas šio įstatymo 38 straipsnio 3 dalies 2 punkte nurodytam teisę atkurti Lietuvos Respublikos pilietybę patvirtinančiam dokumentui;
 
 2) jeigu jie atitinka šio įstatymo 10 straipsnyje nustatytas Lietuvos Respublikos pilietybės suteikimo supaprastinta tvarka sąlygas, įgyti Lietuvos Respublikos pilietybę supaprastinta tvarka pateikę šio įstatymo 39 straipsnio 3 dalyje nurodytus prašymą ir dokumentus Respublikos Prezidentui per šio įstatymo 37 straipsnio 2 dalyje nurodytas įstaigas. Asmeniui išduotas teisę į Lietuvos Respublikos pilietybės išsaugojimą patvirtinantis dokumentas prilyginamas šio įstatymo 39 straipsnio 3 dalies 2 punkte nurodytam lietuvių kilmę patvirtinančiam dokumentui.
 
@@ -725,4 +725,4 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
