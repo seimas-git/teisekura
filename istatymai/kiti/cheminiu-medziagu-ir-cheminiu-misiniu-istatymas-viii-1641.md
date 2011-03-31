@@ -325,8 +325,10 @@ CHEMINIŲ MEDŽIAGŲ IR PREPARATŲ TVARKYMO VALSTYBINĖ KONTROLĖ
 
 19 straipsnis. Cheminių medžiagų ir preparatų tvarkymo valstybinė kontrolė
 
-Cheminių medžiagų ir preparatų tvarkymo valstybinę kontrolę vykdo Sveikatos apsaugos ministerija, Žemės ūkio ministerija, Ūkio ministerija ir jų įgaliotos institucijos, Aplinkos ministerijos įgaliota institucija, Valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos, Narkotikų kontrolės departamentas prie Lietuvos Respublikos Vyriausybės ir Muitinės departamento prie Finansų ministerijos įgaliotos muitinės įstaigos pagal kompetenciją, atsižvelgdami į jiems teisės aktų nustatytą veiklos sritį.
-TAR pastaba. 19 straipsnio nuostata dėl Narkotikų kontrolės departamento prie Lietuvos Respublikos Vyriausybės kompetencijos cheminių medžiagų ir preparatų tvarkymo valstybinės kontrolės srityje įsigalioja 2008 m. spalio 1 d.
+Cheminių medžiagų ir preparatų tvarkymo valstybinę kontrolę vykdo Sveikatos apsaugos ministerija, Žemės ūkio ministerija, Ūkio ministerija ir jų įgaliotos institucijos, Aplinkos ministerijos įgaliota institucija, Valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos, Narkotikų, tabako ir alkoholio kontrolės departamentas ir Muitinės departamento prie Finansų ministerijos įgaliotos muitinės įstaigos pagal kompetenciją, atsižvelgdami į jiems teisės aktų nustatytą veiklos sritį.
+
+Straipsnio pakeitimai:
+[Nr. XI-1181](../../pakeitimai/2010/XI-1181.md), 2010-11-30, Žin., 2010, Nr. 145-7434 (2010-12-11), i. k. 1101010ISTA0XI-1181
 
 SEPTINTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
