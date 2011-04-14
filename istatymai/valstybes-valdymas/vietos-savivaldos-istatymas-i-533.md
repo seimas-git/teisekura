@@ -424,11 +424,8 @@ ar jų dalių ir butų, vykdymas;
 taisyklingumo kontrolė;
 14)
 savivaldybėms pagal teisės aktus priskirtų archyvinių dokumentų tvarkymas;
-15) dalyvavimas
-atrenkant šauktinius į karo tarnybą;
-15
-punktas netenka galios nuo 2011m. sausio 1 d.
-
+15) (neteko
+galios nuo 2011 m. sausio 1 d.);
 16) dalyvavimas
 rengiantis mobilizacijai;
 17) statistikos
@@ -438,8 +435,8 @@ rengiant ir įgyvendinant darbo rinkos politikos priemones ir gyventojų užimtu
 programas;
          19)
 dalyvavimas organizuojant įstatymų numatytus rinkimus ir referendumus;
-20) dalyvavimas rengiant gyventojų
-apklausas ir kitokias įstatymų numatytas pilietines (gyventojų) iniciatyvas;
+20) dalyvavimas rengiant gyventojų apklausas
+ir kitokias įstatymų numatytas pilietines (gyventojų) iniciatyvas;
 21) dalyvavimas
 atliekant gyventojų ir būstų, taip pat kitus visuotinius surašymus;
 22) vaikų ir
@@ -552,12 +549,9 @@ tarybos veiklos reglamente (toliau – reglamentas).
 Savivaldybės tarybos įgaliojimai prasideda, kai į pirmąjį posėdį susirenka
 išrinkti tarybos nariai, ir baigiasi, kai į pirmąjį posėdį susirenka naujai
 kadencijai išrinkti tarybos nariai.
-*5. Tarybos narys
+5. Tarybos narys
 visas valstybės politiko ir savivaldybės bendruomenės atstovo teises įgyja tik
 po to, kai prisiekia šio įstatymo nustatyta tvarka.
-Pastaba. 11 straipsnio 5 dalis
-įsigalioja nuo naujų eilinių savivaldybių tarybų rinkimų.
-
 6. Per du
 mėnesius nuo pirmojo išrinktos naujos savivaldybės tarybos posėdžio sušaukimo
 dienos turi būti išrinktas savivaldybės meras, paskirti mero pavaduotojas
@@ -584,12 +578,12 @@ reglamento nustatyta tvarka.
 straipsnis. Savivaldybės tarybos veiklos formos
 1. Savivaldybės
 taryba savo įgaliojimus įgyvendina kolegialiai savivaldybės tarybos
-posėdžiuose. Savivaldybės tarybos posėdžiams klausimus rengia savivaldybės tarybos
-komitetai (toliau – komitetai) ir komisijos savo posėdžiuose, savivaldybės
-tarybos narių frakcijos ir grupės pasitarimuose, tarybos nariai, savivaldybės
-kontrolierius, savivaldybės meras ir savivaldybės administracijos direktorius.
-Savivaldybės taryba svarstomais klausimais priima sprendimus ir kontroliuoja jų
-įgyvendinimą.
+posėdžiuose. Savivaldybės tarybos posėdžiams klausimus rengia savivaldybės
+tarybos komitetai (toliau – komitetai) ir komisijos savo posėdžiuose,
+savivaldybės tarybos narių frakcijos ir grupės pasitarimuose, tarybos nariai,
+savivaldybės kontrolierius, savivaldybės meras ir savivaldybės administracijos
+direktorius. Savivaldybės taryba svarstomais klausimais priima sprendimus ir
+kontroliuoja jų įgyvendinimą.
 2. Savivaldybės
 taryba ne rečiau kaip vieną kartą per metus reglamento nustatyta tvarka turi
 pateikti savivaldybės bendruomenei viešą savo veiklos ataskaitą. Ataskaitą
@@ -612,15 +606,15 @@ dienos, kuri nustatoma vadovaujantis Konstitucijos 119 straipsniu, o jeigu
 savivaldybės tarybos rinkimai vyko įsteigtoje naujoje savivaldybėje arba
 savivaldybėje, kurioje buvo įvestas tiesioginis valdymas ar buvo surengti
 pakartotiniai rinkimai Savivaldybių tarybų rinkimų įstatymo 86 straipsnyje
-numatytu atveju, – ne vėliau kaip per dvi savaites po rinkimų rezultatų paskelbimo.
-Šiam posėdžiui pirmininkauja apygardos rinkimų komisijos pirmininkas. Apie
-pirmojo posėdžio sušaukimo laiką ir vietą apygardos rinkimų komisijos
-pirmininkas ne vėliau kaip prieš 14 dienų paskelbia per visuomenės informavimo
-priemones. Jeigu apygardos rinkimų komisijos pirmininkas išrinktos naujos
-savivaldybės tarybos pirmojo posėdžio nesušaukia iki šioje dalyje nustatyto
-termino pabaigos, išrinktos naujos savivaldybės tarybos nariai renkasi patys
-kitą dieną pasibaigus šiam terminui. Šiuo atveju posėdžiui pirmininkauja
-vyriausias pagal amžių tarybos narys.
+numatytu atveju, – ne vėliau kaip per dvi savaites po rinkimų rezultatų
+paskelbimo. Šiam posėdžiui pirmininkauja apygardos rinkimų komisijos
+pirmininkas. Apie pirmojo posėdžio sušaukimo laiką ir vietą apygardos rinkimų
+komisijos pirmininkas ne vėliau kaip prieš 14 dienų paskelbia per visuomenės
+informavimo priemones. Jeigu apygardos rinkimų komisijos pirmininkas išrinktos
+naujos savivaldybės tarybos pirmojo posėdžio nesušaukia iki šioje dalyje
+nustatyto termino pabaigos, išrinktos naujos savivaldybės tarybos nariai
+renkasi patys kitą dieną pasibaigus šiam terminui. Šiuo atveju posėdžiui
+pirmininkauja vyriausias pagal amžių tarybos narys.
 3. Pirmajam ir
 kitiems išrinktos naujos savivaldybės tarybos posėdžiams, iki bus išrinktas
 savivaldybės meras, pirmininkauja šio straipsnio 2 dalyje nustatyti asmenys.
@@ -659,14 +653,14 @@ grupės, savivaldybės kontrolierius, savivaldybės administracijos direktorius.
 Savivaldybės tarybos posėdžiuose svarstomi tik tie klausimai, dėl kurių
 reglamento nustatyta tvarka yra pateikti sprendimų projektai. Pateikti
 sprendimų projektai yra registruojami reglamento nustatyta tvarka ir ne vėliau
-kaip artimiausią darbo dieną po registracijos paskelbiami savivaldybės interneto
-tinklalapyje.
+kaip artimiausią darbo dieną po registracijos paskelbiami savivaldybės
+interneto tinklalapyje.
 6. Savivaldybės
 tarybos posėdžio darbotvarkę sudaro meras. Ne vėliau kaip prieš 4 darbo dienas
 iki savivaldybės tarybos posėdžio svarstytinus klausimus kartu su
-įregistruotais sprendimų projektais meras privalo įtraukti į posėdžio darbotvarkę.
-Jei meras svarstytinų klausimų į posėdžio darbotvarkę neįtraukia, dėl jų
-įtraukimo į darbotvarkę sprendžia savivaldybės taryba.
+įregistruotais sprendimų projektais meras privalo įtraukti į posėdžio
+darbotvarkę. Jei meras svarstytinų klausimų į posėdžio darbotvarkę neįtraukia,
+dėl jų įtraukimo į darbotvarkę sprendžia savivaldybės taryba.
 7.
 Savivaldybės tarybos posėdžio darbotvarkė gali būti papildyta ar pakeista
 savivaldybės tarybos sprendimu komiteto, komisijos, frakcijos ar 1/3
@@ -710,6 +704,16 @@ kalbėti kviestiems asmenims. Kitiems posėdyje dalyvaujantiems asmenims
 leidžiama kalbėti reglamento nustatyta tvarka. Kai yra techninės galimybės,
 savivaldybės tarybos nustatyta tvarka jos posėdžiai transliuojami interneto
 tinklalapyje.
+11
+dalies redakcija nuo 2011 m. liepos 1 d.:
+11. Savivaldybės
+tarybos posėdžiai yra atviri. Posėdžio pirmininkas turi teisę leisti posėdyje
+kalbėti kviestiems asmenims. Jeigu savivaldybės tarybos posėdyje svarstomas
+klausimas yra susijęs su kitais posėdyje dalyvaujančiais asmenimis, jiems
+leidžiama užduoti klausimus pranešėjams ir kalbėti reglamento nustatyta tvarka.
+Kai yra techninės galimybės, savivaldybės tarybos nustatyta tvarka jos
+posėdžiai transliuojami interneto tinklalapyje.
+
 12.
 Kai posėdyje svarstomas su valstybės, tarnybos ar komercine paslaptimi susijęs
 klausimas, savivaldybės taryba gali nuspręsti jį nagrinėti uždarame posėdyje.
@@ -726,6 +730,7 @@ posėdžiui.
 Straipsnio
 pakeitimai:
 [Nr. XI-971](../../pakeitimai/2010/XI-971.md), 2010-06-30, Žin., 2010, Nr. 86-4525 (2010-07-20)
+[Nr. XI-1323](../../pakeitimai/2011/XI-1323.md), 2011-04-14, Žin., 2011, Nr. 52-2500 (2011-05-03)
 
 14
 straipsnis. Savivaldybės tarybos komitetai
@@ -747,9 +752,9 @@ dalį. Komitetų darbo tvarka nustatoma reglamente.
 išskyrus Kontrolės komitetą, pirmininkus ir jų pavaduotojus renka komitetų
 nariai. Kontrolės komiteto pirmininką savivaldybės tarybos mažumos (opozicijos)
 siūlymu, Kontrolės komiteto pirmininko pavaduotoją mero siūlymu skiria
-savivaldybės taryba reglamento nustatyta tvarka. Jeigu nėra paskelbta
-savivaldybės tarybos mažuma (opozicija), Kontrolės komiteto pirmininką ir
-pirmininko pavaduotoją skiria savivaldybės taryba mero siūlymu.
+savivaldybės taryba reglamento nustatyta tvarka. Jeigu nėra paskelbta savivaldybės
+tarybos mažuma (opozicija), Kontrolės komiteto pirmininką ir pirmininko
+pavaduotoją skiria savivaldybės taryba mero siūlymu.
 4. Kontrolės
 komitetas:
 1) teikia
@@ -771,8 +776,8 @@ išvadą dėl jų teikia savivaldybės tarybai;
 savivaldybės kontrolieriaus parengtą ataskaitą dėl jo (savivaldybės kontrolės
 ir audito tarnybos) veiklos plano įvykdymo, jos pagrindu rengia ir
 teikia savivaldybės tarybai išvadas dėl savivaldybės turto ir lėšų naudojimo
-teisėtumo, tikslingumo ir efektyvumo bei savivaldybės kontrolieriaus (savivaldybės
-kontrolės ir audito tarnybos) veiklos;
+teisėtumo, tikslingumo ir efektyvumo bei savivaldybės kontrolieriaus
+(savivaldybės kontrolės ir audito tarnybos) veiklos;
 6) siūlo
 savivaldybės tarybai atlikti nepriklausomą savivaldybės turto ir lėšų naudojimo
 bei savivaldybės veiklos auditą, teikia savo išvadas dėl audito rezultatų;
@@ -803,8 +808,8 @@ straipsnis. Savivaldybės tarybos komisijos
 taryba savo įgaliojimų laikui sudaro Administracinę komisiją ir Etikos
 komisiją. Savivaldybės taryba šių komisijų pirmininkus mero teikimu skiria iš
 tarybos narių. Jeigu yra paskelbta savivaldybės tarybos mažuma (opozicija),
-Etikos komisijos pirmininko kandidatūrą meras teikia savivaldybės tarybos mažumos
-(opozicijos) siūlymu reglamento nustatyta tvarka. Komisijų atsakingųjų
+Etikos komisijos pirmininko kandidatūrą meras teikia savivaldybės tarybos
+mažumos (opozicijos) siūlymu reglamento nustatyta tvarka. Komisijų atsakingųjų
 sekretorių pareigas atlieka savivaldybės administracijos direktoriaus paskirti
 valstybės tarnautojai, šios funkcijos įrašomos į jų pareigybės aprašymą.
 2.
@@ -853,8 +858,8 @@ Savivaldybės tarybos kompetencija yra išimtinė ir paprastoji.
 savivaldybės tarybos kompetencija:
 1) reglamento
 tvirtinimas. Reglamente, be kitų klausimų, turi būti numatytos pagrindinės
-bendravimo su gyventojais formos ir būdai, užtikrinantys vietos savivaldos principų
-ir teisės įgyvendinimą bendruomenės interesais;
+bendravimo su gyventojais formos ir būdai, užtikrinantys vietos savivaldos
+principų ir teisės įgyvendinimą bendruomenės interesais;
 2) mero
 rinkimai, jo atleidimas iš pareigų prieš terminą, mero darbo užmokesčio
 nustatymas;
@@ -876,14 +881,15 @@ komiteto pirmininko ir jo pavaduotojo skyrimas, Kontrolės komiteto veiklos
 programos tvirtinimas;
 8) pretendentų į
 savivaldybės kontrolieriaus pareigas atrankos komisijos sudarymas, sprendimų
-dėl savivaldybės kontrolieriaus priėmimo į pareigas ir atleidimo iš jų priėmimas,
-savivaldybės kontrolės ir audito tarnybos steigimas savivaldybės kontrolieriaus
-teikimu, didžiausio valstybės tarnautojų pareigybių ir darbuotojų, dirbančių
-pagal darbo sutartis, skaičiaus šioje tarnyboje nustatymas, savivaldybės
-kontrolieriaus (savivaldybės kontrolės ir audito tarnybos) metinės ataskaitos
-svarstymas ir sprendimo dėl jos priėmimas, įstatymų numatyto savivaldybės
-kontrolieriaus darbo užmokesčio nustatymas, savivaldybės kontrolieriaus
-(savivaldybės kontrolės ir audito tarnybos) nuostatų tvirtinimas;
+dėl savivaldybės kontrolieriaus priėmimo į pareigas ir atleidimo iš jų
+priėmimas, savivaldybės kontrolės ir audito tarnybos steigimas savivaldybės
+kontrolieriaus teikimu, didžiausio valstybės tarnautojų pareigybių ir
+darbuotojų, dirbančių pagal darbo sutartis, skaičiaus šioje tarnyboje
+nustatymas, savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito
+tarnybos) metinės ataskaitos svarstymas ir sprendimo dėl jos priėmimas,
+įstatymų numatyto savivaldybės kontrolieriaus darbo užmokesčio nustatymas,
+savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito tarnybos)
+nuostatų tvirtinimas;
 9)
 savivaldybės administracijos direktoriaus (savivaldybės administracijos
 direktoriaus pavaduotojo) priėmimas į pareigas ir atleidimas iš jų; sprendimų
@@ -1012,8 +1018,8 @@ rodiklių, aglomeracijų strateginių triukšmo žemėlapių, gyvenamųjų vieto
 teritorijų, kuriose būtina įgyvendinti triukšmo prevencijos ir mažinimo
 priemones (triukšmo prevencijos zonų), ir triukšmo prevencijos viešosiose
 vietose taisyklių tvirtinimas, tyliųjų zonų nustatymas. Savivaldybės
-vykdomosios institucijos, kitų pavaldžių viešojo administravimo subjektų
-funkcijų triukšmo valdymo srityje įgyvendinimo priežiūra;
+vykdomosios institucijos, kitų pavaldžių viešojo administravimo subjektų funkcijų
+triukšmo valdymo srityje įgyvendinimo priežiūra;
 36) taisyklių,
 už kurių pažeidimą atsiranda administracinė atsakomybė, ir kitų taisyklių
 tvirtinimas;
@@ -1056,10 +1062,9 @@ vietovės) garbės piliečio vardą;
 dėl partnerystės su privačiais subjektais tikslingumo priėmimas; gavus
 savivaldybės kontrolieriaus išvadą iki viešųjų pirkimų, reikalingų partnerystei
 su privačiais subjektais įgyvendinti, paskelbimo, viešųjų pirkimų sąlygų, būdo
-ir pagrindinių sutarties dėl partnerystės su privačiais subjektais sąlygų
-tvirtinimas; gavus savivaldybės kontrolieriaus išvadą, pritarimas galutiniam
-partnerystės su privačiais subjektais sutarties projektui iki tokios sutarties
-pasirašymo.
+ir pagrindinių sutarties dėl partnerystės su privačiais subjektais sąlygų tvirtinimas;
+gavus savivaldybės kontrolieriaus išvadą, pritarimas galutiniam partnerystės su
+privačiais subjektais sutarties projektui iki tokios sutarties pasirašymo.
 3. Paprastoji
 savivaldybės tarybos kompetencija;
 1) savivaldybės
@@ -1122,7 +1127,8 @@ jai perduotų įgaliojimų, šiuos įgaliojimus vykdo savivaldybės taryba.
 Straipsnio
 pakeitimai:
 [Nr. X-1830](../../pakeitimai/2008/X-1830.md), 2008-11-14, Žin., 2008, Nr. 137-5379 (2008-11-29)
-[Nr. XI-300](../../pakeitimai/2009/XI-300.md), 2009-06-16, Žin., 2009, Nr. 77-3165 (2009-06-30)
+[Nr. XI-300](../../pakeitimai/2009/XI-300.md), 2009-06-16,
+Žin., 2009, Nr. 77-3165 (2009-06-30)
 [Nr. XI-620](../../pakeitimai/2009/XI-620.md), 2009-12-22, Žin., 2009, Nr. 159-7206 (2009-12-31)
 [Nr. XI-682](../../pakeitimai/2010/XI-682.md), 2010-02-11, Žin., 2010, Nr. 25-1177 (2010-03-02)
 [Nr. XI-770](../../pakeitimai/2010/XI-770.md), 2010-04-20, Žin., 2010, Nr. 51-2480 (2010-05-04)
@@ -1169,8 +1175,8 @@ pagal kompetenciją priimtus teisės aktus gali sustabdyti ar panaikinti jis pat
 arba savivaldybės administracijos direktorius.
 2. Bet kuri šio
 straipsnio 1 dalyje nurodyta savivaldybės institucija, panaikinusi kito
-savivaldybės viešojo administravimo subjekto norminį administracinį teisės aktą,
-prireikus perduoda klausimą iš naujo nagrinėti tam pačiam administravimo
+savivaldybės viešojo administravimo subjekto norminį administracinį teisės
+aktą, prireikus perduoda klausimą iš naujo nagrinėti tam pačiam administravimo
 subjektui, kurio aktas panaikintas, arba pati jį išnagrinėja ir priima tuo
 klausimu norminį administracinį teisės aktą, arba pripažįsta, kad tokio akto
 priimti nereikia.
@@ -1237,11 +1243,11 @@ nepaskiriamas mero pavaduotoju arba prieš terminą netenka savo įgaliojimų
 (išskyrus atvejus, kai meras, mero pavaduotojas savo įgaliojimų netenka šio
 straipsnio 2 dalies 1 ir 3 punktų nustatyta tvarka), turi teisę Vyriausybės
 nustatyta tvarka grįžti į iki išrinkimo savivaldybės tarybos nariais eitas
-pareigas, o kai tokios galimybės nėra, – į kitas tos pačios ar žemesnės kategorijos
-pareigas, jeigu eitos pareigos pagal teisės aktus priskiriamos valstybės
-tarnautojų (išskyrus politinio (asmeninio) pasitikėjimo valstybės tarnautojo
-pareigas) pareigoms. Be to, šioje dalyje nustatytu atveju meras ir mero
-pavaduotojas turi teisę grįžti į iki išrinkimo savivaldybės tarybos nariais
+pareigas, o kai tokios galimybės nėra, – į kitas tos pačios ar žemesnės
+kategorijos pareigas, jeigu eitos pareigos pagal teisės aktus priskiriamos
+valstybės tarnautojų (išskyrus politinio (asmeninio) pasitikėjimo valstybės
+tarnautojo pareigas) pareigoms. Be to, šioje dalyje nustatytu atveju meras ir
+mero pavaduotojas turi teisę grįžti į iki išrinkimo savivaldybės tarybos nariais
 eitas pareigas, jeigu jie ėjo šias pareigas savivaldybės ar valstybės
 biudžetinėje ar viešojoje įstaigoje arba savivaldybės kontroliuojamoje įmonėje,
 o kai tokios galimybės nėra, – į kitas pareigas savivaldybės ar valstybės
@@ -1296,11 +1302,11 @@ sprendimų projektams rengti mero siūlymu gali būti steigiamas savivaldybės
 tarybos sekretoriatas (toliau – sekretoriatas). Sekretoriato finansinį, ūkinį
 ir materialinį aptarnavimą atlieka savivaldybės administracija. Savivaldybės
 taryba nustato atskirą sekretoriato išlaidų sąmatą. Sekretoriatas gali būti
-sudaromas iš mero politinio (asmeninio) pasitikėjimo valstybės tarnautojų,
-karjeros valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis.
-Jeigu sekretoriatas nesudaromas, savo įgaliojimų laikui meras gali turėti
-politinio (asmeninio) pasitikėjimo valstybės tarnautojų. Mero politinio
-(asmeninio) pasitikėjimo valstybės tarnautoju negali būti tos savivaldybės
+sudaromas iš mero politinio (asmeninio) pasitikėjimo valstybės
+tarnautojų, karjeros valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo
+sutartis. Jeigu sekretoriatas nesudaromas, savo įgaliojimų laikui meras gali
+turėti politinio (asmeninio) pasitikėjimo valstybės tarnautojų. Mero
+politinio (asmeninio) pasitikėjimo valstybės tarnautoju negali būti tos savivaldybės
 tarybos narys.
 Pastaba. 19 straipsnio 14 dalies
 nuostata dėl draudimo savivaldybės tarybos nariui dirbti mero politinio
@@ -1380,9 +1386,9 @@ valstybės institucijomis, kitomis savivaldybėmis ar užsienio institucijomis
 sutartis;
 13) kontroliuoja
 pasirengimą vietos gyventojų apklausai ir ją organizuoja;
-14) pagal savivaldybės
-tarybos nustatytą tvarką reprezentacijos reikmėms naudoja mero fondo lėšas ir
-už jas atsiskaito.
+14) pagal
+savivaldybės tarybos nustatytą tvarką reprezentacijos reikmėms naudoja mero
+fondo lėšas ir už jas atsiskaito.
 3. Meras
 rūpinasi, kad:
 1) savivaldybei
@@ -1404,8 +1410,8 @@ komitetų veikla;
 6)
 būtų deramai atstovaujama savivaldybės interesams bendradarbiaujant ir
 sprendžiant klausimus su valstybės valdžios ir valstybinio administravimo
-subjektais, teisėsaugos institucijomis, nevyriausybinėmis organizacijomis,
-užsienio valstybių savivaldybėmis.
+subjektais, teisėsaugos institucijomis, nevyriausybinėmis organizacijomis, užsienio
+valstybių savivaldybėmis.
 4. Mero
 sprendimai įforminami potvarkiais.
 5. Meras savo
@@ -1456,8 +1462,8 @@ tarybos narys turi teisę pasirinkti vieną iš šių priesaikos tekstų:
 1) „Aš, (vardas,
 pavardė), prisiekiu gerbti ir vykdyti Lietuvos Respublikos Konstituciją ir
 įstatymus, sąžiningai atlikti visas savivaldybės tarybos nario pareigas ir
-susilaikyti nuo veiksmų, pažeidžiančių gyventojų teises ir viešuosius
-interesus. Tepadeda man Dievas.“;
+susilaikyti nuo veiksmų, pažeidžiančių gyventojų teises ir viešuosius interesus.
+Tepadeda man Dievas.“;
 2) „Aš, (vardas,
 pavardė), prisiekiu gerbti ir vykdyti Lietuvos Respublikos Konstituciją ir
 įstatymus, sąžiningai atlikti visas savivaldybės tarybos nario pareigas ir
@@ -1646,9 +1652,9 @@ kontrolieriaus teikimu steigia (kai savivaldybės gyventojų skaičius yra
 mažesnis kaip 30 tūkstančių gyventojų, gali steigti) juridinį asmenį –
 savivaldybės kontrolės ir audito tarnybą. Šiai tarnybai vadovauja ir už jos
 veiklą atsako savivaldybės kontrolierius. Jei savivaldybės kontrolės ir audito
-tarnyba nesteigiama, plane numatytam išorės auditui atlikti gali būti pasitelkiami
-kitų savivaldybių kontrolieriai (kontrolės ir audito tarnybos valstybės
-tarnautojai).
+tarnyba nesteigiama, plane numatytam išorės auditui atlikti gali būti
+pasitelkiami kitų savivaldybių kontrolieriai (kontrolės ir audito tarnybos
+valstybės tarnautojai).
 3. Savivaldybės
 kontrolierius (savivaldybės kontrolės ir audito tarnyba) turi savo antspaudą su
 pavadinimu ir savivaldybės herbu. Savivaldybės kontrolierius yra atskaitingas
@@ -1692,8 +1698,8 @@ atleidžia valstybės tarnautojus ir Darbo kodekso nustatyta tvarka priima ir
 atleidžia darbuotojus, dirbančius pagal darbo sutartis, atlieka kitas
 savivaldybės kontrolės ir audito tarnybos personalo valdymo funkcijas;
 2) leidžia
-įsakymus, organizuoja savivaldybės kontrolės ir audito tarnybos darbą,
-valstybės tarnautojų mokymą ir jų kvalifikacijos tobulinimą;
+įsakymus, organizuoja savivaldybės kontrolės ir audito tarnybos darbą, valstybės
+tarnautojų mokymą ir jų kvalifikacijos tobulinimą;
 3) sudaro
 savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito tarnybos) veiklos
 plano projektą, gavęs savivaldybės tarybos Kontrolės komiteto pritarimą, su šio
@@ -1708,11 +1714,11 @@ per 10 dienų nuo jo patvirtinimo pateikia Valstybės kontrolei;
 5) turi teisę
 dalyvauti savivaldybės tarybos, komitetų, kolegijos (jei ji įsteigta), komisijų
 posėdžiuose ir pareikšti nuomonę savo kompetencijos klausimais;
-6) valstybės kontrolieriaus
-rašytiniu prašymu gali dalyvauti ar pavesti savivaldybės kontrolės ir audito
-tarnybos valstybės tarnautojams pagal jų kompetenciją dalyvauti Valstybės
-kontrolės pareigūnų atliekamuose savivaldybės administravimo subjektų
-finansiniuose ir veiklos audituose;
+6) valstybės
+kontrolieriaus rašytiniu prašymu gali dalyvauti ar pavesti savivaldybės
+kontrolės ir audito tarnybos valstybės tarnautojams pagal jų kompetenciją
+dalyvauti Valstybės kontrolės pareigūnų atliekamuose savivaldybės
+administravimo subjektų finansiniuose ir veiklos audituose;
 7)
 pats atlieka ir (arba) skiria savivaldybės kontrolės ir audito tarnybos
 valstybės tarnautojus atlikti išorės finansinį ir veiklos auditą, įgyvendina
@@ -1735,9 +1741,9 @@ kitas visuomenės informavimo priemones;
 10)
 kiekvienais metais reglamente nustatytais terminais ir tvarka teikia
 savivaldybės tarybai išvadą dėl savivaldybei nuosavybės teise priklausančio
-turto ir patikėjimo teise valdomo valstybės turto ataskaitos, dėl pateikto
-tvirtinti savivaldybės konsoliduotųjų ataskaitų rinkinio, savivaldybės
-biudžeto ir turto naudojimo;
+turto ir patikėjimo teise valdomo valstybės turto ataskaitos, dėl pateikto tvirtinti
+savivaldybės konsoliduotųjų ataskaitų rinkinio, savivaldybės biudžeto ir
+turto naudojimo;
 11)
 finansinio ir veiklos audito metu nustatęs nusikalstamos veikos požymių, apie
 tai praneša teisėsaugos institucijoms;
@@ -1766,9 +1772,9 @@ savivaldybės biudžeto vykdymo ir kitų piniginių išteklių naudojimo auditą
 įgaliojimų vykdymą, taip pat už nepagrįstos ir neteisingos audito išvados
 pateikimą;
 19)
-Administracinių teisės pažeidimų kodekso nustatytais atvejais surašo administracinių
-teisės pažeidimų protokolus ir įstatymų nustatyta tvarka juos teikia nagrinėti
-savivaldybės tarybos Administracinei komisijai;
+Administracinių teisės pažeidimų kodekso nustatytais atvejais surašo
+administracinių teisės pažeidimų protokolus ir įstatymų nustatyta tvarka juos
+teikia nagrinėti savivaldybės tarybos Administracinei komisijai;
 20) teikia
 informaciją Vyriausybės atstovui apie savivaldybės kontrolieriaus teiktas
 išvadas ir rekomendacijas.
@@ -1871,8 +1877,8 @@ Savivaldybės vykdomoji institucija (vykdomosios institucijos) – savivaldybės
 administracijos direktorius, savivaldybės administracijos direktoriaus
 pavaduotojas (pavaduotojai) (jeigu ši (šios) pareigybė (pareigybės) steigiama
 (steigiamos) ir jeigu šiai (šioms) pareigybei (pareigybėms) suteikiami
-vykdomosios institucijos įgaliojimai), turintys viešojo administravimo teises
-ir pareigas. Savivaldybės administracijos direktorius pavaldus savivaldybės
+vykdomosios institucijos įgaliojimai), turintys viešojo administravimo teises ir
+pareigas. Savivaldybės administracijos direktorius pavaldus savivaldybės
 tarybai, atskaitingas savivaldybės tarybai ir merui.
 2. Savivaldybės
 administracijos direktorius vadovauja savivaldybės administracijai. Jis yra
@@ -1889,21 +1895,21 @@ savivaldybės tarybos sprendimu politinio (asmeninio) pasitikėjimo pagrindu.
 Tarnybines nuobaudas savivaldybės administracijos direktoriui (direktoriaus
 pavaduotojui (pavaduotojams) už tarnybinius nusižengimus skiria savivaldybės
 taryba. Tarnybinės nuobaudos skyrimo procedūra pradedama mero iniciatyva arba
-remiantis jo gauta rašytine informacija apie savivaldybės administracijos direktoriaus
-(direktoriaus pavaduotojo (pavaduotojų) tarnybinius nusižengimus.
-4. Dėl
-savivaldybės administracijos direktoriaus pavaduotojo pareigybės (pavaduotojų
-pareigybių) steigimo ir savivaldybės administracijos direktoriaus pavadavimo
-sprendžia savivaldybės taryba. Didžiausias galimas savivaldybės administracijos
+remiantis jo gauta rašytine informacija apie savivaldybės administracijos
+direktoriaus (direktoriaus pavaduotojo (pavaduotojų) tarnybinius nusižengimus.
+4. Dėl savivaldybės
+administracijos direktoriaus pavaduotojo pareigybės (pavaduotojų pareigybių)
+steigimo ir savivaldybės administracijos direktoriaus pavadavimo sprendžia
+savivaldybės taryba. Didžiausias galimas savivaldybės administracijos
 direktoriaus pavaduotojų skaičius nustatomas atsižvelgiant į savivaldybės
 tarybos narių skaičių. Savivaldybėje, kurios taryboje Savivaldybių tarybų
 rinkimų įstatymo nustatyta tvarka yra 41 ir daugiau tarybos narių, gali būti
 steigiamos ne daugiau kaip trys savivaldybės administracijos direktoriaus
 pavaduotojo pareigybės, savivaldybėje, kurios taryboje Savivaldybių tarybų
 rinkimų įstatymo nustatyta tvarka yra 27–31 tarybos narys, gali būti steigiamos
-ne daugiau kaip dvi savivaldybės administracijos direktoriaus pavaduotojo
-pareigybės; kitose savivaldybėse gali būti steigiama ne daugiau kaip viena
-savivaldybės administracijos direktoriaus pavaduotojo pareigybė.
+ne daugiau kaip dvi savivaldybės administracijos direktoriaus pavaduotojo pareigybės;
+kitose savivaldybėse gali būti steigiama ne daugiau kaip viena savivaldybės
+administracijos direktoriaus pavaduotojo pareigybė.
 Pastaba. 29 straipsnio 4 dalies
 nuostata dėl savivaldybės administracijos direktoriaus pavaduotojų skaičiaus
 įsigalioja nuo naujų eilinių savivaldybių tarybų rinkimų.
@@ -1928,9 +1934,9 @@ atleidimą už tarnybinius nusižengimus, šie asmenys turi teisę Vyriausybės
 nustatyta tvarka grįžti į iki paskyrimo savivaldybės administracijos
 direktoriumi, direktoriaus pavaduotoju eitas pareigas, o kai tokios galimybės
 nėra, – į kitas tos pačios ar žemesnės kategorijos pareigas, jeigu eitos
-pareigos pagal teisės aktus priskiriamos valstybės tarnautojų (išskyrus politinio
-(asmeninio) pasitikėjimo valstybės tarnautojo pareigas) pareigoms. Be to, šioje
-dalyje nustatytu atveju savivaldybės administracijos direktorius,
+pareigos pagal teisės aktus priskiriamos valstybės tarnautojų (išskyrus
+politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas) pareigoms. Be
+to, šioje dalyje nustatytu atveju savivaldybės administracijos direktorius,
 administracijos direktoriaus pavaduotojas turi teisę grįžti į iki išrinkimo
 savivaldybės tarybos nariais eitas pareigas, jeigu jie ėjo šias pareigas
 savivaldybės ar valstybės biudžetinėje ar viešojoje įstaigoje arba savivaldybės
@@ -1957,13 +1963,13 @@ atleistas iš pareigų, išskyrus atleidimą už tarnybinius nusižengimus, iki 
 Vyriausybės nustatyta tvarka per 3 mėnesius nuo šio įstatymo įsigaliojimo.
 
 7. Savivaldybės
-administracijos direktorius jam įstatymų nustatytus ir savivaldybės tarybos perduotus
-įgaliojimus, išskyrus šio straipsnio 8 dalies 4 ir 5 punktuose nustatytus
-įgaliojimus, turi teisę, kiek ji neapribota savivaldybės tarybos sprendimu,
-pavesti vykdyti savivaldybės administracijos direktoriaus pavaduotojui
-(pavaduotojams). Savivaldybės administracijos direktoriaus pavaduotojas
-atsiskaito savivaldybės administracijos direktoriui, o prireikus – ir
-savivaldybės tarybai.
+administracijos direktorius jam įstatymų nustatytus ir savivaldybės tarybos
+perduotus įgaliojimus, išskyrus šio straipsnio 8 dalies 4 ir 5 punktuose
+nustatytus įgaliojimus, turi teisę, kiek ji neapribota savivaldybės tarybos
+sprendimu, pavesti vykdyti savivaldybės administracijos direktoriaus
+pavaduotojui (pavaduotojams). Savivaldybės administracijos direktoriaus
+pavaduotojas atsiskaito savivaldybės administracijos direktoriui, o prireikus –
+ir savivaldybės tarybai.
 8. Savivaldybės
 administracijos direktorius:
 1) tiesiogiai ir
@@ -1972,8 +1978,8 @@ asmeniškai atsako už įstatymų, Vyriausybės ir savivaldybės tarybos sprendi
 
 2)
 tiesiogiai įgyvendindamas įstatymus, Vyriausybės ir savivaldybės tarybos
-sprendimus, gali kreiptis į valstybinio administravimo subjektus, leisti įsakymus,
-privalomus savivaldybės administracijos struktūriniams padaliniams,
+sprendimus, gali kreiptis į valstybinio administravimo subjektus, leisti
+įsakymus, privalomus savivaldybės administracijos struktūriniams padaliniams,
 savivaldybės administracijos filialams – seniūnijoms ir į struktūrinius
 padalinius neįeinantiems valstybės tarnautojams, taip pat jam priskirtos
 kompetencijos klausimais – savivaldybės gyventojams ir kitiems savivaldybės
@@ -2030,12 +2036,12 @@ administracijos filialai – seniūnijos (savivaldybės administracijos
 struktūriniai teritoriniai padaliniai). Savivaldybės administracijos struktūrą,
 jos veiklos nuostatus ir darbo užmokesčio fondą, didžiausią leistiną valstybės
 tarnautojų pareigybių ir darbuotojų, dirbančių pagal darbo sutartis ir
-gaunančių užmokestį iš savivaldybės biudžeto, skaičių savivaldybės administracijos
-direktoriaus siūlymu mero teikimu tvirtina ir keičia savivaldybės taryba, o
-pareigybes tvirtina savivaldybės administracijos direktorius. Savivaldybės
-administracijos įgaliojimai nėra susiję su savivaldybės tarybos įgaliojimų
-pabaiga. Savivaldybės administracija turi herbinį antspaudą ir sąskaitų
-bankuose.
+gaunančių užmokestį iš savivaldybės biudžeto, skaičių savivaldybės
+administracijos direktoriaus siūlymu mero teikimu tvirtina ir keičia
+savivaldybės taryba, o pareigybes tvirtina savivaldybės administracijos
+direktorius. Savivaldybės administracijos įgaliojimai nėra susiję su
+savivaldybės tarybos įgaliojimų pabaiga. Savivaldybės administracija turi
+herbinį antspaudą ir sąskaitų bankuose.
 2. Savivaldybės
 administracija:
 1) savivaldybės
@@ -2056,8 +2062,8 @@ ir akcinių bendrovių valdymo organuose;
 6) rengia
 savivaldybės institucijų sprendimų ir potvarkių projektus;
 7) atlieka
-sekretoriato, mero, tarybos narių ir savivaldybės kontrolieriaus (savivaldybės
-kontrolės ir audito tarnybos) finansinį, ūkinį ir materialinį aptarnavimą.
+sekretoriato, mero, tarybos narių ir savivaldybės kontrolieriaus (savivaldybės kontrolės
+ir audito tarnybos) finansinį, ūkinį ir materialinį aptarnavimą.
 3.
 Savivaldybės administracijos valstybės tarnautojų tarnybos sąlygos ir tvarka
 nustatyta Valstybės tarnybos įstatyme. Savivaldybės administracijos valstybės
@@ -2071,13 +2077,14 @@ pakeitimai:
 
 31
 straipsnis. Seniūnija ir seniūnas
-1. Seniūnija yra savivaldybės administracijos
-filialas, veikiantis tam tikroje savivaldybės teritorijos dalyje. Seniūnijų
-skaičių, kiekvienos seniūnijos pavadinimą, aptarnaujamos teritorijos ribas ir
-seniūnijai perduodamas juridinio asmens (savivaldybės administracijos)
-funkcijas sprendimu nustato savivaldybės taryba. Jeigu savivaldybės taryba
-seniūnijų nesteigia, įstatymuose nustatytas seniūnijos ir seniūno funkcijas
-įgyvendina kiti savivaldybės administracijos struktūriniai padaliniai.
+1. Seniūnija yra savivaldybės
+administracijos filialas, veikiantis tam tikroje savivaldybės teritorijos
+dalyje. Seniūnijų skaičių, kiekvienos seniūnijos pavadinimą,
+aptarnaujamos teritorijos ribas ir seniūnijai perduodamas juridinio asmens
+(savivaldybės administracijos) funkcijas sprendimu nustato savivaldybės taryba.
+Jeigu savivaldybės taryba seniūnijų nesteigia, įstatymuose nustatytas
+seniūnijos ir seniūno funkcijas įgyvendina kiti savivaldybės
+administracijos struktūriniai padaliniai.
 2.
 Prireikus savivaldybės taryba seniūnijos aptarnaujamoje teritorijoje steigia
 viešąsias įstaigas ir savivaldybės įmones. Seniūnas gali būti paskirtas šių
@@ -2087,11 +2094,11 @@ turi sąskaitą banke. Seniūnas turi herbinius antspaudus su Vyčiu ir su
 gyvenamosios vietovės, kurioje yra seniūnijos buveinė, ar savivaldybės herbu.
 4. Seniūnas yra seniūnijos vadovas, seniūnijai skirtų
 asignavimų valdytojas. Jis yra karjeros valstybės tarnautojas. Seniūną į
-pareigas skiria ir iš jų atleidžia savivaldybės administracijos direktorius, vadovaudamasis
-šiuo ir Valstybės tarnybos įstatymais. Pretendentų į seniūno pareigas konkurso
-komisija sudaroma iš 7 narių; ne mažiau kaip 3 ir ne daugiau kaip 4 šios
-komisijos nariai turi būti tos seniūnijos aptarnaujamos teritorijos gyvenamųjų
-vietovių bendruomenių atstovai – seniūnaičiai.
+pareigas skiria ir iš jų atleidžia savivaldybės administracijos direktorius,
+vadovaudamasis šiuo ir Valstybės tarnybos įstatymais. Pretendentų į seniūno
+pareigas konkurso komisija sudaroma iš 7 narių; ne mažiau kaip 3 ir ne daugiau
+kaip 4 šios komisijos nariai turi būti tos seniūnijos aptarnaujamos teritorijos
+gyvenamųjų vietovių bendruomenių atstovai – seniūnaičiai.
 5. Seniūnų interesams atstovauti valstybės institucijose ir
 Lietuvos savivaldybių asociacijoje gali būti steigiama Lietuvos savivaldybių
 seniūnų asociacija.
@@ -2125,14 +2132,10 @@ probleminėmis šeimomis, kuriose auga vaikai arba kurioms apribotos tėvų teis
 4) kaimo
 vietovėse tvarko namų ūkio knygas;
 5) renka ir
-savivaldybės administracijos direktoriui teikia duomenis, reikalingus
-mokyklinio amžiaus vaikų apskaitai;
-6) renka ir
-savivaldybės administracijos direktoriui teikia duomenis apie šaukiamojo
-amžiaus jaunuolius, gyvenančius seniūnijos teritorijoje;
-6
-punktas netenka galios nuo 2011m. sausio 1 d.
-
+savivaldybės administracijos direktoriui teikia duomenis, reikalingus mokyklinio
+amžiaus vaikų apskaitai;
+6) (neteko galios
+nuo 2011 m. sausio 1 d.);
 7) kaimo
 vietovėse registruoja žemės, vandens telkinių, miško sklypų savininkų,
 valdytojų ir naudotojų pranešimus apie medžiojamųjų gyvūnų ir griežtai saugomų
@@ -2302,8 +2305,8 @@ seniūnaitijos gyventojų interesams seniūnijoje, savivaldybės institucijose i
 savivaldybės teritorijoje veikiančiose valstybės įstaigose;
 2) skatina
 seniūnaitijos gyventojus prižiūrėti gyvenamosios vietovės teritoriją (kelius,
-gatves, aikštes, kapines ir kitus infrastruktūros objektus), plėtoti ir organizuoti
-kaimo (miesto, miestelio) kultūrinį ir sportinį gyvenimą;
+gatves, aikštes, kapines ir kitus infrastruktūros objektus), plėtoti ir
+organizuoti kaimo (miesto, miestelio) kultūrinį ir sportinį gyvenimą;
 3) prireikus
 dalyvauja organizuojant gyventojų apklausas ir gyventojų susitikimus su tarybos
 nariais, seniūnu, savivaldybės administracijos direktoriumi arba šio įgaliotu
@@ -2336,13 +2339,14 @@ seniūnijos aptarnaujamos teritorijos gyvenamųjų vietovių bendruomenėms rūp
 klausimus svarsto ir sprendimus priima seniūnaičių sueigoje. Seniūnaičių
 sueigos nuostatus tvirtina savivaldybės taryba. Savivaldybė neatlygintinai
 suteikia patalpas seniūnaičių sueigai organizuoti. Seniūnaičiai į
-sueigą renkasi savo iniciatyva arba seniūno kvietimu. Seniūnaičių sueiga teisėta,
-jeigu joje dalyvauja daugiau kaip pusė seniūnaičių. Sueigai pirmininkauja
-sueigoje dalyvaujančių seniūnaičių išrinktas sueigos pirmininkas. Seniūnaičių
-sueigoje sprendimai priimami atviru balsavimu paprasta sueigoje dalyvaujančių
-seniūnaičių balsų dauguma. Jeigu balsai pasiskirsto po lygiai, lemia sueigos
-pirmininko balsas. Seniūnaičių sueigos sprendimai surašomi sueigos protokole.
-Kai seniūnaičiai į sueigą renkasi patys, kviečiamas atvykti ir seniūnas.
+sueigą renkasi savo iniciatyva arba seniūno kvietimu. Seniūnaičių sueiga
+teisėta, jeigu joje dalyvauja daugiau kaip pusė seniūnaičių. Sueigai
+pirmininkauja sueigoje dalyvaujančių seniūnaičių išrinktas sueigos pirmininkas.
+Seniūnaičių sueigoje sprendimai priimami atviru balsavimu paprasta sueigoje
+dalyvaujančių seniūnaičių balsų dauguma. Jeigu balsai pasiskirsto po lygiai,
+lemia sueigos pirmininko balsas. Seniūnaičių sueigos sprendimai surašomi
+sueigos protokole. Kai seniūnaičiai į sueigą renkasi patys, kviečiamas atvykti
+ir seniūnas.
 2.
 Sueigoje seniūnaičiai aptaria ir priima sprendimus dėl seniūnijos veiklos
 programų, metinės seniūno veiklos ataskaitos įvertinimo ir svarsto kitus jiems
@@ -2426,8 +2430,8 @@ paskelbimo iniciatyvos teisė priklauso savivaldybės gyventojams ir savivaldyb�
 tarybai.
 2. Gyventojai
 apklausos paskelbimo iniciatyvos teisę įgyvendina ne mažiau kaip 10 procentų
-apklausos teritorijos gyventojų, turinčių teisę rinkti šios savivaldybės
-tarybą, reikalavimu.
+apklausos teritorijos gyventojų, turinčių teisę rinkti šios savivaldybės tarybą,
+reikalavimu.
 3. Savivaldybės
 taryba apklausos paskelbimo iniciatyvos teisę įgyvendina ne mažiau kaip 1/4
 savivaldybės tarybos narių grupės reikalavimu reglamento nustatyta tvarka.
@@ -2460,9 +2464,9 @@ iniciatyvinę grupę ir ne vėliau kaip per 5 darbo dienas nuo jos įregistravim
 išduoda vidaus reikalų ministro patvirtintos formos gyventojų parašų dėl
 reikalavimo paskelbti apklausą rinkimo lapus.
 5. Gyventojų
-iniciatyvos paskelbti apklausą teisei įgyvendinti nustatomas vieno mėnesio
-laikotarpis. Jis skaičiuojamas nuo gyventojų parašų dėl reikalavimo paskelbti
-apklausą rinkimo lapų išdavimo dienos.
+iniciatyvos paskelbti apklausą teisei įgyvendinti nustatomas vieno mėnesio laikotarpis.
+Jis skaičiuojamas nuo gyventojų parašų dėl reikalavimo paskelbti apklausą
+rinkimo lapų išdavimo dienos.
 6. Jeigu per šio
 straipsnio 5 dalyje nustatytą terminą nesurenkamas reikiamas gyventojų parašų
 skaičius, savivaldybės administracijos direktorius tolesnį parašų rinkimą
@@ -2470,9 +2474,9 @@ nutraukia.
 7. Gyventojų
 reikalavimus dėl apklausos paskelbimo kaupia iniciatyvinė grupė. Per šio
 straipsnio 5 dalyje nustatytą terminą surinkusi reikiamą gyventojų parašų dėl
-reikalavimo paskelbti apklausą skaičių, iniciatyvinė grupė surašo parašų rinkimo
-baigiamąjį aktą ir jį kartu su gyventojų reikalavimais perduoda savivaldybės
-administracijos direktoriui.
+reikalavimo paskelbti apklausą skaičių, iniciatyvinė grupė surašo parašų
+rinkimo baigiamąjį aktą ir jį kartu su gyventojų reikalavimais perduoda
+savivaldybės administracijos direktoriui.
 
 42
 straipsnis. Sprendimo paskelbti apklausą priėmimas
@@ -2597,8 +2601,8 @@ telkinius, ir Vyriausybės nustatyta tvarka paskirsčius lėšas už parduotus n
 žemės ūkio paskirčiai valstybinės žemės sklypus;
 8) valstybės
 biudžeto dotacijos;
-9) kitos
-įstatymų nustatytos pajamos;
+9) kitos įstatymų
+nustatytos pajamos;
 10) negrąžintina
 finansinė parama (piniginės lėšos);
 11) paskolos.
@@ -2635,10 +2639,10 @@ savivaldybėms kaip specialioji tikslinė dotacija.
 51
 straipsnis. Savivaldybės biudžeto rengimas ir kontrolė
 1. Kiekviena
-savivaldybė turi savarankišką biudžetą. Savivaldybės biudžetas sudaromas ir tvirtinamas
-vieniems biudžetiniams metams. Savivaldybių biudžetų rengimo, svarstymo ir
-tvirtinimo procedūra nustatyta Biudžeto sandaros įstatyme ir Vyriausybės
-nutarimu patvirtintose taisyklėse.
+savivaldybė turi savarankišką biudžetą. Savivaldybės biudžetas sudaromas ir
+tvirtinamas vieniems biudžetiniams metams. Savivaldybių biudžetų rengimo,
+svarstymo ir tvirtinimo procedūra nustatyta Biudžeto sandaros įstatyme
+ir Vyriausybės nutarimu patvirtintose taisyklėse.
 2. Biudžetiniais
 metais savivaldybės taryba biudžetą gali tikslinti.
 3. Savivaldybės
@@ -2673,12 +2677,12 @@ santykiai su valstybės institucijomis ir įstaigomis grindžiami Konstitucija i
 2. Savivaldybės
 nėra pavaldžios valstybės institucijoms.
 3. Centriniai ir
-teritoriniai valstybinio administravimo subjektai, svarstydami su vienos savivaldybės
-ar visų savivaldybių interesais susijusius klausimus, apie tai praneša
-atitinkamos savivaldybės merui ar Lietuvos savivaldybių asociacijai.
-Savivaldybės tarybos ar Lietuvos savivaldybių asociacijos valdymo organų raštu
-pateiktus siūlymus valstybinio administravimo subjektai išnagrinėja (įvertina)
-ir pateikia atsakymą.
+teritoriniai valstybinio administravimo subjektai, svarstydami su vienos
+savivaldybės ar visų savivaldybių interesais susijusius klausimus, apie tai
+praneša atitinkamos savivaldybės merui ar Lietuvos savivaldybių asociacijai.
+Savivaldybės tarybos ar Lietuvos savivaldybių asociacijos valdymo organų raštu pateiktus
+siūlymus valstybinio administravimo subjektai išnagrinėja (įvertina) ir
+pateikia atsakymą.
 4. Sprendimų dėl
 valstybės teritorijos administracinių vienetų ir jų ribų pakeitimo projektai
 svarstomi su savivaldybėmis teisės aktų nustatyta tvarka.
@@ -3004,8 +3008,7 @@ VIETOS SAVIVALDOS ĮSTATYMO 8, 17,
 21.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-839](../../pakeitimai/2002/IX-839.md), 2002-04-09,
-Žin., 2002, Nr. 43-1604 (2002-04-26)
+[Nr. IX-839](../../pakeitimai/2002/IX-839.md), 2002-04-09, Žin., 2002, Nr. 43-1604 (2002-04-26)
 VIETOS
 SAVIVALDOS ĮSTATYMO 6, 17, 19 IR 26 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
@@ -3313,7 +3316,8 @@ sausio 1 d.
 56.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-682](../../pakeitimai/2010/XI-682.md), 2010-02-11, Žin., 2010, Nr. 25-1177 (2010-03-02)
+[Nr. XI-682](../../pakeitimai/2010/XI-682.md), 2010-02-11,
+Žin., 2010, Nr. 25-1177 (2010-03-02)
 VIETOS
 SAVIVALDOS ĮSTATYMO 6 IR 16 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2010 m. liepos 1 d.
@@ -3321,8 +3325,7 @@ SAVIVALDOS ĮSTATYMO 6 IR 16 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 57.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-770](../../pakeitimai/2010/XI-770.md), 2010-04-20,
-Žin., 2010, Nr. 51-2480 (2010-05-04)
+[Nr. XI-770](../../pakeitimai/2010/XI-770.md), 2010-04-20, Žin., 2010, Nr. 51-2480 (2010-05-04)
 VIETOS
 SAVIVALDOS ĮSTATYMO 16 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis
@@ -3367,6 +3370,17 @@ Lietuvos Respublikos Seimas,
 [Nr. XI-1174](../../pakeitimai/2010/XI-1174.md), 2010-11-25, Žin., 2010, Nr. 145-7429 (2010-12-11)
 VIETOS SAVIVALDOS ĮSTATYMO 7 IR
 32 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2011 m. sausio 1 d.
+
+63.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1323](../../pakeitimai/2011/XI-1323.md), 2011-04-14, Žin., 2011, Nr. 52-2500 (2011-05-03)
+VIETOS
+SAVIVALDOS ĮSTATYMO 13 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2011 m. liepos 1 d.
 
 ***
 Pabaiga ***
@@ -3391,8 +3405,7 @@ TAIKYMO TVARKOS KONSTITUCINIO ĮSTATYMO ĮRAŠYMO Į KONSTITUCINIŲ ĮSTATYMŲ S
 
 ***
 Pabaiga ***
-
 Redagavo
-Aušrinė Trapinskienė (2010-12-16)
+Aušrinė Trapinskienė (2011-05-03)
 
-autrap@lrs.lt
+ausrine.trapinskiene@lrs.lt
