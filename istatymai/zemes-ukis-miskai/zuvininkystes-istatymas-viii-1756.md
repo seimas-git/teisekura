@@ -260,7 +260,9 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Žvejojančių jūrų vandenyse laivų duomenų sistema
 
-1. Lietuvos Respublikos žvejybos laivai, žvejojantys jūrų vandenyse, turi būti įtraukti į žvejojančių jūrų vandenyse laivų duomenų sistemą, kuri yra Bendrijos žvejybos laivyno registro dalis. Įtraukimo į žvejojančių jūrų vandenyse laivų duomenų sistemą tvarką nustato Žemės ūkio ministerija ar jos įgaliota institucija.
+1. Lietuvos Respublikos žvejybos laivai, žvejojantys jūrų vandenyse, turi būti įtraukti į žvejojančių jūrų vandenyse laivų duomenų sistemą, kuri yra Bendrijos žvejybos laivyno registro dalis. Įtraukimo į žvejojančių jūrų vandenyse laivų duomenų sistemą tvarką nustato Žemės ūkio ministerija ar jos įgaliota institucija. Įtraukus laivą į žvejojančių jūrų vandenyse laivų duomenų sistemą, išduodamas Lietuvos Respublikos žvejybos laivo liudijimas. Už Lietuvos Respublikos žvejybos laivo liudijimo išdavimą imama valstybės rinkliava.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1408](../../pakeitimai/2011/XI-1408.md), 2011-05-24, Žin., 2011, Nr. 68-3227 (2011-06-04), i. k. 1111010ISTA0XI-1408
 
 2. Lietuvos Respublikos žvejybos laivai gali būti priskiriami žvejybos laivyno daliai. Lietuvos Respublikos žvejybos laivų priskyrimo žvejybos laivyno dalims tvarką nustato Žemės ūkio ministerija ar jos įgaliota institucija.
 
@@ -306,13 +308,17 @@ Straipsnio punkto pakeitimai:
 
 1. Verslinės žvejybos jūrų vandenyse tvarką nustato Žemės ūkio ministerija.
 
-2. Verslinės žvejybos leidimus žvejoti jūrų vandenyse išduoda ir panaikina Žemės ūkio ministerijos įgaliota institucija.
+2. Verslinės žvejybos jūrų vandenyse leidimus išduoda ir panaikina Žemės ūkio ministerijos įgaliota institucija. Už verslinės žvejybos jūrų vandenyse leidimų išdavimą, patikslinimą arba dublikato išdavimą imama valstybės rinkliava.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1408](../../pakeitimai/2011/XI-1408.md), 2011-05-24, Žin., 2011, Nr. 68-3227 (2011-06-04), i. k. 1111010ISTA0XI-1408
 
 3. Verslinės žvejybos Lietuvos Respublikos teritorinėje jūroje ir priekrantės žvejybos specialius reikalavimus nustato Žemės ūkio ministerija.
 
 4. Verslinės žvejybos vidaus vandenyse, išskyrus privačius žuvininkystės tvenkinius, tvarką nustato Aplinkos ministerija.
 
-5. Verslinės žvejybos leidimus vidaus vandenyse, išskyrus privačius žuvininkystės vandens telkinius, išduoda ir panaikina Aplinkos ministerijos įgaliotos institucijos.
+5. Verslinės žvejybos vidaus vandenyse leidimus, išskyrus privačius žuvininkystės vandens telkinius, išduoda ir panaikina Aplinkos ministerijos įgaliotos institucijos. Už verslinės žvejybos vidaus vandenyse leidimų, išskyrus privačius žuvininkystės vandens telkinius, išdavimą, patikslinimą arba dublikato išdavimą imama valstybės rinkliava.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1408](../../pakeitimai/2011/XI-1408.md), 2011-05-24, Žin., 2011, Nr. 68-3227 (2011-06-04), i. k. 1111010ISTA0XI-1408
 
 6. Privačiuose žuvininkystės vandens telkiniuose užsiimti versline žvejyba galima gavus šių telkinių savininkų rašytinį sutikimą.
 
@@ -331,9 +337,13 @@ Straipsnio pakeitimai:
 
 1. Specialiosios žvejybos tvarką jūrų vandenyse nustato Žemės ūkio ministerija, o vidaus vandenyse – Aplinkos ministerija. Už specialiosios žvejybos žuvivaisos tikslais metu sugautas žuvis žuvininkystės vandens telkinių savininkams ar žvejybos ploto naudotojams nustatyta tvarka kompensuoja asmenys, užsiimantys specialiąja žvejyba.
 
-2. Specialiosios žvejybos leidimus žvejoti jūrų vandenyse pagal Žemės ūkio ministerijos nustatytą specialiosios žvejybos tvarką jūrų vandenyse išduoda ir panaikina Žemės ūkio ministerijos įgaliota institucija. Specialiosios žvejybos leidimus žvejoti vidaus vandenyse pagal Aplinkos ministerijos nustatytą specialiosios žvejybos tvarką vidaus vandenyse išduoda ir panaikina Aplinkos ministerijos įgaliota institucija.
+2. Specialiosios žvejybos jūrų vandenyse leidimus pagal Žemės ūkio ministerijos nustatytą specialiosios žvejybos jūrų vandenyse tvarką išduoda ir panaikina Žemės ūkio ministerijos įgaliota institucija. Specialiosios žvejybos vidaus vandenyse leidimus pagal Aplinkos ministerijos nustatytą specialiosios žvejybos vidaus vandenyse tvarką išduoda ir panaikina Aplinkos ministerijos įgaliota institucija. Už specialiosios žvejybos jūrų vandenyse leidimo išdavimą, patikslinimą arba dublikato išdavimą imama valstybės rinkliava. Už specialiosios žvejybos vidaus vandenyse leidimo išdavimą, patikslinimą arba dublikato išdavimą imama valstybės rinkliava.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1408](../../pakeitimai/2011/XI-1408.md), 2011-05-24, Žin., 2011, Nr. 68-3227 (2011-06-04), i. k. 1111010ISTA0XI-1408
 
-3. Specialiosios žvejybos leidimai žvejoti žuvininkystės tvenkiniuose, privačiuose žuvininkystės vandens telkiniuose ar telkiniuose, į kuriuos išduoti leidimai naudoti žvejybos plotą, išduodami tik gavus šių vandens telkinių valdytojų ar žvejybos ploto naudotojų raštišką sutikimą.
+3. Specialiosios žvejybos leidimai žuvininkystės tvenkiniuose, privačiuose žuvininkystės vandens telkiniuose arba telkiniuose, į kuriuos išduoti leidimai naudoti žvejybos plotą, išduodami tik gavus šių vandens telkinių valdytojų arba žvejybos ploto naudotojų rašytinį sutikimą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1408](../../pakeitimai/2011/XI-1408.md), 2011-05-24, Žin., 2011, Nr. 68-3227 (2011-06-04), i. k. 1111010ISTA0XI-1408
 
 4. Be sutikimo specialiosios žvejybos leidimai gali būti išduodami tik ypatingos ekologinės situacijos atvejais (epizootijos židinys, nepageidaujamų gyvūnų rūšių atsiradimas ir kt.) ar pagal kompetenciją su Žemės ūkio ministerija arba Aplinkos ministerija suderintiems žuvininkystės moksliniams tyrimams atlikti.
 
@@ -563,7 +573,9 @@ PREKYBA žuvininkystės produktAIS iR parama žuvininkystei
 Straipsnio dalies pakeitimai:
 [Nr. XI-1141](../../pakeitimai/2010/XI-1141.md), 2010-11-16, Žin., 2010, Nr. 139-7116 (2010-11-27); Žin., 2010, Nr. 142-0 (2010-12-04), i. k. 1101010ISTA0XI-1141
 
-2. Pirminį žuvininkystės produktų supirkimą vykdo Žemės ūkio ministerijos ar jos įgaliotos institucijos registruoti pirminiai žuvininkystės produktų supirkėjai.
+2. Pirminį žuvininkystės produktų supirkimą vykdo Žemės ūkio ministerijos ar jos įgaliotos institucijos registruoti pirminiai žuvininkystės produktų supirkėjai. Už pirminio žuvininkystės produktų supirkėjo pažymėjimo išdavimą arba patikslinimą imama valstybės rinkliava.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1408](../../pakeitimai/2011/XI-1408.md), 2011-05-24, Žin., 2011, Nr. 68-3227 (2011-06-04), i. k. 1111010ISTA0XI-1408
 
 3. Pirminis žuvininkystės produktų pardavimas ir supirkimas vykdomas Žemės ūkio ministerijos nustatytose pirminio žuvininkystės produktų pardavimo vietose arba aukcionuose, išskyrus išimtis, kurias nustato Vyriausybė. Pirminio žuvininkystės produktų pardavimo aukciono nuostatus tvirtina Žemės ūkio ministerija.
 
@@ -1074,3 +1086,8 @@ Lietuvos Respublikos žuvininkystės įstatymo 2, 3, 4, 10, 12, 14, 18, 22, 23, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1351](../../pakeitimai/2011/XI-1351.md), 2011-04-21, Žin., 2011, Nr. 52-2525 (2011-05-03), i. k. 1111010ISTA0XI-1351
 Lietuvos Respublikos žuvininkystės įstatymo 17 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1408](../../pakeitimai/2011/XI-1408.md), 2011-05-24, Žin., 2011, Nr. 68-3227 (2011-06-04), i. k. 1111010ISTA0XI-1408
+Lietuvos Respublikos žuvininkystės įstatymo 4, 7, 9 ir 22 straipsnių pakeitimo įstatymas
