@@ -31,7 +31,9 @@ BENDROSIOS NUOSTATOS
 
 5. Šis įstatymas netaikomas pelno nesiekiantiems ribotos civilinės atsakomybės juridiniams asmenims. Jų finansinių ataskaitų sudarymo ir pateikimo tvarką nustato Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija, jeigu jų veiklą reglamentuojantys įstatymai nenustato kitaip.
 
-6. Finansų įstaigoms jų veiklą reglamentuojantys įstatymai ir kiti teisės aktai gali nustatyti papildomų reikalavimų dėl finansinių ataskaitų.
+6. Šio įstatymo reikalavimai finansų įstaigoms, reguliuojamos rinkos operatoriui ir Lietuvos centriniam vertybinių popierių depozitoriumui taikomi tiek, kiek jų veiklą reglamentuojantys įstatymai nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1403](../../pakeitimai/2011/XI-1403.md), 2011-05-24, Žin., 2011, Nr. 71-3365 (2011-06-11), i. k. 1111010ISTA0XI-1403
 
 7. Bankams ir kitoms kredito įstaigoms, draudimo įmonėms, perdraudimo įmonėms taikomi šio įstatymo 21 straipsnis, 25 straipsnio 1, 2, 3, 4 dalys ir 27 straipsnis.
 
@@ -400,3 +402,8 @@ Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo 15, 16, 24 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1633](../../pakeitimai/2008/X-1633.md), 2008-06-26, Žin., 2008, Nr. 79-3098 (2008-07-12), i. k. 1081010ISTA00X-1633
 Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1403](../../pakeitimai/2011/XI-1403.md), 2011-05-24, Žin., 2011, Nr. 71-3365 (2011-06-11), i. k. 1111010ISTA0XI-1403
+Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo 2 straipsnio pakeitimo įstatymas
