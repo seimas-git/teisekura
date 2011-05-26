@@ -302,7 +302,9 @@ Straipsnio punkto pakeitimai:
 
 10) transporto priemonių ir asmenų bei jų bagažo tikrinimas siekiant surasti ir paimti neteisėtai laikomus šaunamuosius ginklus, šaudmenis, sprogstamąsias, radioaktyviąsias, nuodingąsias ir kitokias pavojingas medžiagas bei priemones, nustatyti bei sulaikyti įstatymų pažeidėjus, užtikrinti viešąją tvarką ir visuomenės rimtį, apsaugoti gyventojų gyvybę, sveikatą ir turtą;
 
-11) Vyriausybės nustatyta tvarka transporto priemonių ar kito turto laikinas atlygintinas panaudojimas arba rekvizicija siekiant užkirsti kelią itin pavojingiems bei sunkiems padariniams arba jiems likviduoti, žmonių gyvybei, sveikatai ar turtui gelbėti;
+11) Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo nustatyta tvarka transporto priemonių ar kito turto laikinasis paėmimas arba rekvizicija siekiant užkirsti kelią itin pavojingiems ir sunkiems padariniams arba jiems likviduoti, žmonių gyvybei, sveikatai ar turtui gelbėti;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1418](../../pakeitimai/2011/XI-1418.md), 2011-05-26, Žin., 2011, Nr. 72-3469 (2011-06-14), i. k. 1111010ISTA0XI-1418
 
 12) nepaprastosios padėties metu teritorijoje įvedamas medicininis ar veterinarinis karantinas;
 
@@ -390,3 +392,8 @@ Lietuvos Respublikos nepaprastosios padėties įstatymo 28 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-755](../../pakeitimai/2010/XI-650.md), 2010-04-13, Žin., 2010, Nr. 48-2304 (2010-04-27), i. k. 1101010ISTA00XI-755
 Lietuvos Respublikos nepaprastosios padėties įstatymo 2, 13, 14, 15, 16, 21, 22 ir 27 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1418](../../pakeitimai/2011/XI-1418.md), 2011-05-26, Žin., 2011, Nr. 72-3469 (2011-06-14), i. k. 1111010ISTA0XI-1418
+Lietuvos Respublikos nepaprastosios padėties įstatymo 28 straipsnio pakeitimo įstatymas
