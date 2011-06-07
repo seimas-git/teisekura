@@ -226,9 +226,13 @@ TAR pastaba 8 straipsnio 3 dalies 4 punktas įsigalioja 2011 m. gruodžio 31 d.
 KETVIRTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
 
-10 straipsnis. Europos Komisijos informavimas ir bendradarbiavimas su Europos vertybinių popierių ir rinkų institucija
+10 straipsnis. Europos vertybinių popierių ir rinkų institucijos informavimas ir bendradarbiavimas 1. Lietuvos bankas privalo teikti Europos vertybinių popierių ir rinkų institucijai informaciją apie sistemas ir jų operatorius, šio įstatymo nustatyta tvarka įregistruotus Lietuvos banke, ir sistemas, kurių operatorius yra pats Lietuvos bankas, taip pat nurodyti, kad jis yra šiame įstatyme nurodyta atsakinga institucija Lietuvoje.
+Pakeistas straipsnio pavadinimas:
+[Nr. XI-1428](../../pakeitimai/2011/XI-1428.md), 2011-06-07, Žin., 2011, Nr. 74-3539 (2011-06-18), i. k. 1111010ISTA0XI-1428
 
-1. Lietuvos bankas privalo teikti Europos Komisijai informaciją apie sistemas ir jų operatorius, šio įstatymo nustatyta tvarka įregistruotus Lietuvos banke, ir sistemas, kurių operatorius yra pats Lietuvos bankas, taip pat nurodyti, kad jis yra šiame įstatyme nurodyta atsakinga institucija Lietuvoje.
+1. Lietuvos bankas privalo teikti Europos vertybinių popierių ir rinkų institucijai informaciją apie sistemas ir jų operatorius, šio įstatymo nustatyta tvarka įregistruotus Lietuvos banke, ir sistemas, kurių operatorius yra pats Lietuvos bankas, taip pat nurodyti, kad jis yra šiame įstatyme nurodyta atsakinga institucija Lietuvoje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1428](../../pakeitimai/2011/XI-1428.md), 2011-06-07, Žin., 2011, Nr. 74-3539 (2011-06-18), i. k. 1111010ISTA0XI-1428
 
 2. Šio įstatymo tikslais Lietuvos bankas bendradarbiauja su Europos vertybinių popierių ir rinkų institucija pagal Reglamentą (ES) 1095/2010.
 
