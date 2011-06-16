@@ -970,11 +970,15 @@ laikomas įsisteigusiu toje valstybėje narėje, kurioje didesnė jo visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų veikla užsiimančių
 darbuotojų dalis vykdo šių paslaugų teikimo veiklą. Jeigu didesnė visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų veikla užsiimančių
-darbuotojų dalis nevykdo veiklos nė vienoje iš tų valstybių narių, visuomenės
-informavimo audiovizualinėmis priemonėmis paslaugos teikėjas laikomas
-įsisteigusiu toje valstybėje narėje, kurioje jis pradėjo savo veiklą
-laikydamasis tos valstybės narės teisės, jeigu jis palaiko nuolatinius
-ir veiksmingus ekonominius ryšius su ta valstybe nare;
+darbuotojų dalis vykdo veiklą abiejose valstybėse narėse, visuomenės
+informavimo audiovizualinėmis priemonėmis paslaugų teikėjas laikomas
+įsisteigusiu Lietuvos Respublikoje. Jeigu didesnė visuomenės informavimo
+audiovizualinėmis priemonėmis paslaugų veikla užsiimančių darbuotojų dalis
+nevykdo veiklos nė vienoje iš tų valstybių narių, visuomenės informavimo
+audiovizualinėmis priemonėmis paslaugos teikėjas laikomas įsisteigusiu toje
+valstybėje narėje, kurioje jis pradėjo savo veiklą laikydamasis tos valstybės
+narės teisės, jeigu jis palaiko nuolatinius ir veiksmingus ekonominius
+ryšius su ta valstybe nare;
 3) visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų teikėjo pagrindinė buveinė
 yra Lietuvos Respublikoje, tačiau redakciniai sprendimai dėl visuomenės
@@ -1004,24 +1008,25 @@ informavimo audiovizualinėmis priemonėmis paslaugų teikėjas nesinaudoja
 Lietuvoje įrengta siuntimo stotimi, perduodančia signalus į palydovą, bet naudojasi
 Lietuvos Respublikai priklausančiais ryšio palydovo ištekliais.
 3. Jeigu pagal
-šio straipsnio 1 ir 2 dalis negalima nuspręsti, kurios valstybės narės
-jurisdikcijai priklauso visuomenės informavimo audiovizualinėmis priemonėmis paslaugų
+šio straipsnio 1 ir 2 dalis negalima nuspręsti, kurios valstybės narės jurisdikcijai
+priklauso visuomenės informavimo audiovizualinėmis priemonėmis paslaugų
 teikėjas, Lietuvos Respublika bus laikoma kompetentinga valstybe, jeigu visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugos teikėjas yra joje
 įsisteigęs pagal Sutarties dėl Europos Sąjungos veikimo 49–54 straipsnius (OL
 2008 C 115, p. 47).
 Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
+[Nr. XI-1454](../../pakeitimai/2011/XI-1453.md), 2011-06-16, Žin., 2011, Nr. 78-3797 (2011-06-30)
 
 26 straipsnis. Viešosios informacijos platinimas
 1.
 Informaciją visuomenei platina pats viešosios informacijos rengėjas arba kitas
 asmuo pagal sutartį su viešosios informacijos rengėju ar turėdamas šio leidimą.
 2. Užsienyje
-parengtas visuomenės informavimo priemones leidžiama platinti Lietuvos Respublikoje,
-jeigu jų turinys neprieštarauja šio ir kitų įstatymų nuostatoms ir Lietuvos
-Respublikos tarptautinėms sutartims. Užsienyje parengtas radijo ir (ar)
-televizijos programas ar atskiras programas leidžiama transliuoti ir
+parengtas visuomenės informavimo priemones leidžiama platinti Lietuvos
+Respublikoje, jeigu jų turinys neprieštarauja šio ir kitų įstatymų nuostatoms
+ir Lietuvos Respublikos tarptautinėms sutartims. Užsienyje parengtas radijo ir
+(ar) televizijos programas ar atskiras programas leidžiama transliuoti ir
 retransliuoti Lietuvos Respublikoje, nepažeidžiant šio ir kitų įstatymų
 nuostatų.
 3.
@@ -1067,12 +1072,11 @@ Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Vyriausybė ar jos
 paramos, skiriamos vienam leidėjui, dydį.
 2. Valstybės
 dalinė finansinė parama leidėjams skiriama per Fondą pagal paraiškas dėl
-pristatymo išlaidų kompensavimo ir pristatymo prenumeratoriams išlaidas
-patvirtinančius dokumentus.
+pristatymo išlaidų kompensavimo ir pristatymo prenumeratoriams išlaidas patvirtinančius
+dokumentus.
 Įstatymas
 papildytas straipsniu:
-[Nr. X-1696](../../pakeitimai/2008/X-1696.md), 2008-07-14,
-Žin., 2008, Nr. 87-3456 (2008-07-31)
+[Nr. X-1696](../../pakeitimai/2008/X-1696.md), 2008-07-14, Žin., 2008, Nr. 87-3456 (2008-07-31)
 Straipsnio pakeitimai:
 [Nr. XI-1048](../../pakeitimai/2010/XI-1048.md), 2010-09-30, Žin., 2010, Nr. 123-6262 (2010-10-18)
 
@@ -1112,15 +1116,15 @@ licencijas;
 palūkanos už bankuose saugomas Fondo lėšas;
 5)
 kitos teisėtai įgytos lėšos.
-4. Fondas
-pagal atskirą sąmatą skiria lėšas Žurnalistų ir leidėjų etikos komisijai
+4.
+Fondas pagal atskirą sąmatą skiria lėšas Žurnalistų ir leidėjų etikos komisijai
 įstatymų nustatytoms funkcijoms atlikti.
 5. Fondas
 konkurso būdu parenka laikraščių pristatymo paslaugų teikėjus ir skiria Fondo lėšas jų patirtoms
 laikraščių pristatymo išlaidoms iš dalies atlyginti.
 6. Fondas konkurso
-tvarka remia viešosios informacijos rengėjų kultūrinius ir šviečiamuosius
-projektus pagal 6 programas:
+tvarka remia viešosios informacijos rengėjų kultūrinius ir šviečiamuosius projektus
+pagal 6 programas:
 1) kultūros,
 meno leidinių;
 2) šviečiamojo
@@ -1177,28 +1181,28 @@ nacionalinio radijo ir televizijos įstatymą.
 
 31 straipsnis. Radijo ir (ar) televizijos programų
 transliavimo ir retransliavimo veiklos licencijavimas
-1. Lietuvos Respublikoje radijo
-ir (ar) televizijos programų transliavimo ir retransliavimo veikla yra
-licencijuojama, išskyrus radijo programų transliavimą elektroninių ryšių
-tinklais, kurių pagrindinė paskirtis nėra radijo ir (ar) televizijos programų
-transliavimas ir (ar) retransliavimas, taip pat fizinių asmenų nekomerciniais
-tikslais šiais tinklais atliekamą transliavimą. Asmenys, norintys verstis
-radijo ir (ar) televizijos programų transliavimo ir (ar) retransliavimo veikla,
-privalo gauti transliavimo ir (ar) retransliavimo licenciją. Transliavimo ir
-retransliavimo licencijas, suteikiančias teisę įrengti ir eksploatuoti savo
-elektroninių ryšių tinklus, teisę naudoti savo elektroninių ryšių tinklus
-radijo ir (ar) televizijos programoms transliuoti ir (ar) retransliuoti arba
-teisę naudotis trečiosios šalies teikiama siuntimo paslauga, išduoda Komisija.
-Transliavimo ir retransliavimo veiklos licencijavimo taisykles Komisijos
-teikimu tvirtina Vyriausybės įgaliota institucija visuomenės informavimo
-srityje.
+1. Lietuvos
+Respublikoje radijo ir (ar) televizijos programų transliavimo ir retransliavimo
+veikla yra licencijuojama, išskyrus radijo programų transliavimą ir
+retransliavimą elektroninių ryšių tinklais, kurių pagrindinė paskirtis nėra
+radijo ir (ar) televizijos programų transliavimas ir (ar) retransliavimas, taip
+pat fizinių asmenų nekomerciniais tikslais šiais tinklais atliekamą
+transliavimą. Asmenys, norintys verstis radijo ir (ar) televizijos programų
+transliavimo ir (ar) retransliavimo veikla, privalo gauti transliavimo ir (ar)
+retransliavimo licenciją. Transliavimo ir retransliavimo licencijas,
+suteikiančias teisę įrengti ir eksploatuoti savo elektroninių ryšių tinklus,
+teisę naudoti savo elektroninių ryšių tinklus radijo ir (ar) televizijos
+programoms transliuoti ir (ar) retransliuoti arba teisę naudotis trečiosios
+šalies teikiama siuntimo paslauga, išduoda Komisija. Transliavimo ir
+retransliavimo veiklos licencijavimo taisykles Komisijos teikimu tvirtina
+Vyriausybės įgaliota institucija visuomenės informavimo srityje.
 2. Informaciją apie
 sukoordinuotus radijo dažnius (kanalus), pagal Radijo dažnių skyrimo radijo ir
 televizijos programoms transliuoti ir siųsti strateginį planą nustatytus radijo
 ir (ar) televizijos programų transliuotojams ir (ar) retransliuotojams,
 turintiems Komisijos išduotas licencijas, suteikiančias teisę steigti ir
-eksploatuoti savo elektroninių ryšių tinklus, kartu su elektroninių ryšių tinklų
-pagrindinėmis veiklos sąlygomis, reikalingomis transliavimo ir (ar)
+eksploatuoti savo elektroninių ryšių tinklus, kartu su elektroninių ryšių
+tinklų pagrindinėmis veiklos sąlygomis, reikalingomis transliavimo ir (ar)
 retransliavimo licencijoms išduoti, Komisijai pateikia Ryšių reguliavimo
 tarnyba. Gavusi šioje dalyje nurodytą informaciją, Komisija šio įstatymo ir
 Transliavimo ir retransliavimo veiklos licencijavimo taisyklėse nustatyta
@@ -1256,29 +1260,29 @@ licencijos išduodamos konkurso būdu, išskyrus šio straipsnio 9 dalyje
 nustatytus atvejus. Komisija konkursą transliavimo ir (ar) retransliavimo
 licencijai gauti paskelbia ne vėliau kaip per 15 dienų nuo šio straipsnio 2
 dalyje nurodytos informacijos iš Ryšių reguliavimo tarnybos gavimo dienos.
-Komisijos sprendimai dėl konkursų paskelbimo skelbiami leidinio „Valstybės
-žinios“ priede „Informaciniai pranešimai“. Komisijos atsisakymas išduoti
-transliavimo ir (ar) retransliavimo licenciją turi būti motyvuotas ir konkurso
-dalyviui pateiktas raštu.
-9. Transliavimo ir retransliavimo
-licencijas Komisija be konkurso išduoda šiais atvejais:
+Komisijos sprendimai dėl konkursų paskelbimo skelbiami leidinio „Valstybės žinios“
+priede „Informaciniai pranešimai“. Komisijos atsisakymas išduoti transliavimo
+ir (ar) retransliavimo licenciją turi būti motyvuotas ir konkurso dalyviui
+pateiktas raštu.
+9. Transliavimo
+ir retransliavimo licencijas Komisija be konkurso išduoda šiais atvejais:
 1) mokslo ir
-studijų institucijoms arba švietimo įstaigoms –
-šviečiamosioms ir kultūrinėms radijo ir (ar) televizijos programoms transliuoti iki 20 W galios antžeminėmis radijo
-ir (ar) televizijos stotimis;
-2)
-televizijos programoms transliuoti ir (ar) retransliuoti kabelinės televizijos,
-radijo tinklais;
-3)
-televizijos programoms transliuoti ir (ar) retransliuoti elektroninių ryšių
-tinklais, kurių pagrindinė paskirtis nėra radijo ir (ar) televizijos programų ir
-(ar) programų transliavimas ir (ar) retransliavimas;
-4)
-televizijos programoms transliuoti ir (ar) retransliuoti per dirbtinį
+studijų institucijoms arba švietimo įstaigoms – šviečiamosioms ir kultūrinėms
+radijo ir (ar) televizijos programoms transliuoti iki 20 W galios antžeminėmis
+radijo ir (ar) televizijos stotimis;
+2) radijo ir
+(ar) televizijos programoms transliuoti ir (ar) retransliuoti kabelinės
+televizijos, radijo tinklais;
+3) televizijos
+programoms transliuoti ir (ar) retransliuoti elektroninių ryšių tinklais, kurių
+pagrindinė paskirtis nėra radijo ir (ar) televizijos programų ir (ar) programų
+transliavimas ir (ar) retransliavimas;
+4) radijo ir
+(ar) televizijos programoms transliuoti ir (ar) retransliuoti per dirbtinį
 Žemės palydovą (palydovus);
-5) kitais atvejais,
-kai tai numatyta Radijo dažnių skyrimo radijo ir televizijos programoms
-transliuoti ir siųsti strateginiame plane.
+5) kitais atvejais, kai tai
+numatyta Radijo dažnių skyrimo radijo ir televizijos programoms transliuoti ir
+siųsti strateginiame plane.
 10. Vyriausybės įgaliota
 institucija visuomenės informavimo srityje Komisijos teikimu tvirtina metinės
 įmokos už transliavimo ir retransliavimo licenciją (toliau – metinė įmoka už
@@ -1365,28 +1369,28 @@ licencijos galiojimo panaikinimo;
 10)
 pasibaigia leidimo naudoti radijo dažnį (kanalą) galiojimo terminas ir įstatymų
 nustatyta tvarka Ryšių reguliavimo tarnyba jo nepratęsia.
-15.
-Komisija, priimdama sprendimą dėl laikino licencijos galiojimo sustabdymo ar
-panaikinimo, nustato konkretų terminą, nuo kada sustabdomas ar panaikinamas
-licencijos galiojimas. Šis terminas negali būti trumpesnis, negu šio įstatymo
-nustatytas terminas apskųsti Komisijos sprendimus teismui. Licencijos turėtojas
-privalo sustabdyti (nutraukti) licencijuojamą veiklą nuo sprendime nurodytos
-dienos, išskyrus atvejus, kai apskundus teismui šį Komisijos sprendimą teismas
-laikinai sustabdo jo galiojimą. Teismui nepanaikinus Komisijos sprendimo dėl
-laikino transliavimo ar retransliavimo licencijos galiojimo sustabdymo ar
-panaikinimo, licencijos turėtojas privalo sustabdyti (nutraukti) licencijuojamą
-veiklą nuo teismo sprendimo įsiteisėjimo dienos. Komisijos sprendimą dėl laikino transliavimo ar
-retransliavimo licencijos galiojimo sustabdymo ar jos galiojimo panaikinimo
-turi sankcionuoti Vilniaus apygardos administracinis teismas. Prašyme
-sankcionuoti Komisijos sprendimą turi būti nurodytas Komisijos sprendimo
-priėmimo faktinis ir juridinis pagrindas ir jį patvirtinantys įrodymai. Kartu
-su prašymu turi būti pateiktas Komisijos sprendimas, jo faktinį ir juridinį pagrindą
-patvirtinančių dokumentų kopijos ir kita būtina medžiaga. Vilniaus apygardos
-administracinio teismo teisėjas turi išnagrinėti Komisijos prašymą ir priimti
-motyvuotą nutartį patenkinti arba atmesti prašymą ne vėliau kaip per 72
-valandas nuo prašymo pateikimo momento. Jeigu Komisija nesutinka su Vilniaus
-apygardos administracinio teismo teisėjo nutartimi atmesti prašymą, jos
-įgaliotas atstovas turi teisę per 7 dienas apskųsti teismo nutartį Lietuvos
+15. Komisija, priimdama sprendimą dėl laikino
+licencijos galiojimo sustabdymo ar panaikinimo, nustato konkretų terminą, nuo
+kada sustabdomas ar panaikinamas licencijos galiojimas. Šis terminas negali
+būti trumpesnis, negu šio įstatymo nustatytas terminas apskųsti Komisijos
+sprendimus teismui. Licencijos turėtojas privalo sustabdyti (nutraukti)
+licencijuojamą veiklą nuo sprendime nurodytos dienos, išskyrus atvejus, kai
+apskundus teismui šį Komisijos sprendimą teismas laikinai sustabdo jo
+galiojimą. Teismui nepanaikinus Komisijos sprendimo dėl laikino transliavimo ar
+retransliavimo licencijos galiojimo sustabdymo ar panaikinimo, licencijos
+turėtojas privalo sustabdyti (nutraukti) licencijuojamą veiklą nuo teismo
+sprendimo įsiteisėjimo dienos. Komisijos sprendimą dėl
+laikino transliavimo ar retransliavimo licencijos galiojimo sustabdymo ar jos
+galiojimo panaikinimo turi sankcionuoti Vilniaus apygardos administracinis
+teismas. Prašyme sankcionuoti Komisijos sprendimą turi būti nurodytas Komisijos
+sprendimo priėmimo faktinis ir juridinis pagrindas ir jį patvirtinantys
+įrodymai. Kartu su prašymu turi būti pateiktas Komisijos sprendimas, jo faktinį
+ir juridinį pagrindą patvirtinančių dokumentų kopijos ir kita būtina medžiaga.
+Vilniaus apygardos administracinio teismo teisėjas turi išnagrinėti Komisijos
+prašymą ir priimti motyvuotą nutartį patenkinti arba atmesti prašymą ne vėliau
+kaip per 72 valandas nuo prašymo pateikimo momento. Jeigu Komisija nesutinka su
+Vilniaus apygardos administracinio teismo teisėjo nutartimi atmesti prašymą,
+jos įgaliotas atstovas turi teisę per 7 dienas apskųsti teismo nutartį Lietuvos
 vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis
 teismas turi išnagrinėti skundą dėl Vilniaus apygardos administracinio teismo
 nutarties ne vėliau kaip per 7 dienas nuo skundo priėmimo dienos.
@@ -1407,11 +1411,12 @@ turi ne vėliau kaip per 30 dienų pranešti Komisijai apie tokius pasikeitimus.
 18. Licencijos turėtojas privalo
 ne vėliau kaip prieš 30 dienų pranešti Komisijai apie numatomą licencijuojamos
 radijo ir (ar) televizijos programų transliavimo veiklos nutraukimą. Licencijos
-turėtojas, gavęs Komisijos sutikimą, gali laikinai, bet ne ilgiau kaip 3
-mėnesiams, sustabdyti licencijuojamą radijo ir (ar) televizijos programų
-transliavimo veiklą.
+turėtojas, gavęs Komisijos sutikimą, gali laikinai, bet ne ilgiau kaip 3 mėnesiams,
+sustabdyti licencijuojamą radijo ir (ar) televizijos programų transliavimo
+veiklą.
 Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
+[Nr. XI-1454](../../pakeitimai/2011/XI-1453.md), 2011-06-16, Žin., 2011, Nr. 78-3797 (2011-06-30)
 
 32
 straipsnis. Apsauga nuo neteisėto transliavimo ir (ar) retransliavimo
@@ -1433,6 +1438,7 @@ Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18), atitaisymas
 skelbtas: Žin., 2010, Nr. 130
 
+33 straipsnio redakcija iki 2011 m. liepos 1 d.:
 33 straipsnis. Radijo ir (ar) televizijos programų
 retransliavimas ir bendrieji radijo ir (ar) televizijos programų priėmimo
 tinklai
@@ -1440,9 +1446,9 @@ tinklai
 Respublikos jurisdikcijai priklausantys televizijos programų retransliuotojai
 privalo retransliuoti vieną LRT televizijos programą ir visas nekoduotas
 Lietuvos nacionalinių transliuotojų antžeminio
-radijo ir (ar) televizijos programas. Transliavimo ir retransliavimo veiklos licencijavimo
-taisyklėse nustatytais atvejais ir tvarka Komisija gali nustatyti kitas
-privalomas retransliuoti televizijos programas ar atleisti nuo privalomų
+radijo ir (ar) televizijos programas. Transliavimo ir retransliavimo veiklos
+licencijavimo taisyklėse nustatytais atvejais ir tvarka Komisija gali nustatyti
+kitas privalomas retransliuoti televizijos programas ar atleisti nuo privalomų
 televizijos programų retransliavimo. Komisija nustato minimalų retransliuojamų
 televizijos programų skaičių ir pobūdį. Jeigu televizijos programoms
 retransliuoti naudojami riboti radijo dažnių (kanalų) ištekliai, Komisija,
@@ -1497,22 +1503,23 @@ nemoka.
 Retransliuojamas radijo ir (ar) televizijos programas ar atskiras programas
 keisti ar įterpti į jas bet kokią kitą informaciją draudžiama. Retransliuojamos
 televizijos programos pakeitimu nelaikomas specialių techninių priemonių
-naudojimas, siekiant užtikrinti nepilnamečių apsaugą nuo neigiamo viešosios
-informacijos poveikio jų psichikos sveikatai, fiziniam, protiniam ir doroviniam
-vystymuisi, pritaikyti neįgaliesiems ar užtikrinti kitų radijo ir (ar) televizijos transliuotojų išimtines teises į televizijos
-programas ar atskiras programas.
-5.
-Retransliavimo licencijose Komisija nustato konkrečias retransliuojamas
-televizijos programas, kalbas, kuriomis retransliuojamos ir (ar) rodomos su
-subtitrais televizijos programos, kitas retransliavimo sąlygas.
+naudojimas, siekiant užtikrinti nepilnamečių apsaugą nuo neigiamo viešosios informacijos
+poveikio jų psichikos sveikatai, fiziniam, protiniam ir doroviniam vystymuisi,
+pritaikyti neįgaliesiems ar užtikrinti kitų radijo
+ir (ar) televizijos transliuotojų
+išimtines teises į televizijos programas ar atskiras programas.
+5. Retransliavimo
+licencijose Komisija nustato konkrečias retransliuojamas televizijos programas,
+kalbas, kuriomis retransliuojamos ir (ar) rodomos su subtitrais televizijos
+programos, kitas retransliavimo sąlygas.
 6. Komisija,
 įvertinusi transliuojamos specialiosios televizijos programos kultūrinę ar
-visuomeninę vertę, gali transliuotojo prašymu jai suteikti privalomai retransliuojamos
-programos statusą ir numatyti, kad ją privalo nemokamai retransliuoti programų
-retransliuotojai. Privalomai retransliuojamomis televizijos programomis
-pripažįstamos tik specialiosios kultūros, švietimo, mokslo, žinių, sporto ar
-regioninės televizijos programos. Priimdama tokį sprendimą, Komisija apibrėžia
-retransliavimo mastą.
+visuomeninę vertę, gali transliuotojo prašymu jai suteikti privalomai
+retransliuojamos programos statusą ir numatyti, kad ją privalo nemokamai
+retransliuoti programų retransliuotojai. Privalomai retransliuojamomis
+televizijos programomis pripažįstamos tik specialiosios kultūros, švietimo,
+mokslo, žinių, sporto ar regioninės televizijos programos. Priimdama tokį
+sprendimą, Komisija apibrėžia retransliavimo mastą.
 Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
 [Nr. XI-1048](../../pakeitimai/2010/XI-1048.md), 2010-09-30, Žin., 2010, Nr. 123-6262 (2010-10-18)
@@ -1590,12 +1597,12 @@ konsultuojantis su televizijos programas transliuojančia valstybe ir Europos
 Komisija nepavyksta susitarti abipusiu sutarimu per 15 dienų nuo šios dalies 3
 punkte nurodyto įspėjimo ir tariami pažeidimai daromi toliau.
 4. Tais atvejais, kai Lietuvos
-Respublikos teisės aktuose nustatyti griežtesni ar išsamesni televizijos
-programų transliavimo reikalavimai, negu nustatyti Audiovizualinės
-žiniasklaidos paslaugų direktyvoje, o kitos Europos Sąjungos valstybės narės ar
-Europos ekonominės erdvės valstybės jurisdikcijai priklausantis televizijos
-programų transliuotojas transliuoja televizijos programą, kurios visa arba
-didžioji dalis skirta Lietuvos Respublikos teritorijai, Komisija kreipiasi į
+Respublikos teisės aktuose nustatyti griežtesni ar išsamesni televizijos programų
+transliavimo reikalavimai, negu nustatyti Audiovizualinės žiniasklaidos
+paslaugų direktyvoje, o kitos Europos Sąjungos valstybės narės ar Europos
+ekonominės erdvės valstybės jurisdikcijai priklausantis televizijos programų
+transliuotojas transliuoja televizijos programą, kurios visa arba didžioji
+dalis skirta Lietuvos Respublikos teritorijai, Komisija kreipiasi į
 jurisdikciją turinčios Europos Sąjungos valstybės narės ar Europos ekonominės
 erdvės valstybės atsakingą instituciją, kad būtų pasiektas abi valstybes
 tenkinantis bet kokios iškeltos problemos sprendimas.
@@ -1671,12 +1678,12 @@ priežastis, kodėl Komisija mano, kad tai yra skubus atvejis. Šios dalies
 reikalavimai taikomi tik imantis priemonių prieš visuomenės informavimo
 audiovizualinėmis priemonėmis paslaugų teikėją, kuris priklauso Europos
 Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės jurisdikcijai.
-11. Iš ne Europos Sąjungos valstybių narių, Europos ekonominės
-erdvės valstybių ir kitų Europos Tarybos konvenciją dėl televizijos be sienų
-ratifikavusių Europos valstybių televizijos programų ir (ar) atskirų programų,
-ir (ar) katalogų laisvas priėmimas Lietuvos Respublikoje gali būti sustabdytas
-Komisijos sprendimu, jeigu tokios valstybių televizijos programos ir (ar)
-atskiros programos, ir (ar) katalogai pažeidžia šio įstatymo 17 arba 19
+11. Iš ne Europos Sąjungos valstybių narių, Europos
+ekonominės erdvės valstybių ir kitų Europos Tarybos konvenciją dėl televizijos
+be sienų ratifikavusių Europos valstybių televizijos programų ir (ar) atskirų
+programų, ir (ar) katalogų laisvas priėmimas Lietuvos Respublikoje gali būti
+sustabdytas Komisijos sprendimu, jeigu tokios valstybių televizijos programos
+ir (ar) atskiros programos, ir (ar) katalogai pažeidžia šio įstatymo 17 arba 19
 straipsnių reikalavimus. Komisija savo sprendime nurodo, kokios priemonės ir
 nuo kada bus taikomos, siekiant sustabdyti minėtų televizijos programų ir (ar)
 atskirų programų, ir (ar) katalogų priėmimą Lietuvos Respublikos teritorijoje.
@@ -1697,8 +1704,8 @@ paslaugų gavėjams galimybę nesudėtingu būdu, tiesiogiai ir nuolat Komisijos
 nustatyta tvarka gauti šią informaciją:
 1) visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų teikėjo pavadinimą;
-2) buveinės adresą,
-kuriuo visuomenės
+2) buveinės
+adresą, kuriuo visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų teikėjas yra įsisteigęs;
 3) visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų teikėjo duomenis, įskaitant
@@ -1722,8 +1729,7 @@ visuomenės informavimo priemonėms, tačiau jų valdytojai turi Vyriausybės
 įgaliotos institucijos nustatyta tvarka, terminais ir apimtimi užtikrinti, kad
 informacija apie turinio tvarkymą bus saugoma iki vienų metų.
 Straipsnio pakeitimai:
-[Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30,
-Žin., 2010, Nr. 123-6260 (2010-10-18)
+[Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
 
 36 straipsnis. Leidiniams ir jų platinimui keliami reikalavimai
 1. Kiekviename
@@ -1760,10 +1766,10 @@ ne Europos Sąjungos valstybėse narėse, ne Europos ekonominės erdvės valstyb
 ar ne kitose Europos Tarybos konvenciją dėl televizijos be sienų
 ratifikavusiose valstybėse;
 2) sukurti
-trečiosiose valstybėse, tai yra ne Europos Sąjungos valstybėse narėse, ne
-Europos ekonominės erdvės valstybėse ar ne kitose Europos Tarybos konvenciją
-dėl televizijos be sienų ratifikavusiose valstybėse, jeigu jie sukurti vienoje
-ar keliose trečiosiose valstybėse įsisteigusių kūrėjų arba šiems kūrėjams
+trečiosiose valstybėse, tai yra ne Europos Sąjungos valstybėse narėse, ne Europos
+ekonominės erdvės valstybėse ar ne kitose Europos Tarybos konvenciją dėl
+televizijos be sienų ratifikavusiose valstybėse, jeigu jie sukurti vienoje ar
+keliose trečiosiose valstybėse įsisteigusių kūrėjų arba šiems kūrėjams
 bendradarbiaujant su kūrėjais, įsisteigusiais vienoje ar keliose Europos
 Sąjungos valstybėse narėse ir Lietuvos Respublikoje, tuo atveju, jeigu Europos
 Sąjunga ir Lietuvos Respublika yra sudariusios su šiomis trečiosiomis
@@ -1795,17 +1801,17 @@ Straipsnio pakeitimai:
 
 38
 straipsnis. Radijo ir televizijos programoms keliami reikalavimai
-1. Televizijos
-programų transliuotojai savo reguliariai transliuojamose programose turi teisę
-laisvai rengti ir rodyti trumpus (ne ilgesnius kaip 90 sekundžių) naujienų
-pranešimus apie visuomenei reikšmingus Lietuvos ir kitų šalių įvykius, apie
-kuriuos teikti informaciją visuomenei kiti televizijos programų transliuotojai
-yra įsigiję išimtinę teisę. Trumpi naujienų pranešimai turi būti transliuojami
-ne anksčiau kaip pasibaigus tiesioginei visuomenei reikšmingo įvykio
-transliacijai. Televizijos programų transliuotojai nemoka už trumpų naujienų
-pranešimų transliavimą televizijos programų transliuotojams, kurie yra įsigiję
-išimtinę teisę teikti informaciją apie visuomenei reikšmingą įvykį, išskyrus
-atvejus, kai prieigos prie visuomenei reikšmingų įvykių suteikimas pareikalauja
+1. Televizijos programų
+transliuotojai savo reguliariai transliuojamose programose turi teisę laisvai
+rengti ir rodyti trumpus (ne ilgesnius kaip 90 sekundžių) naujienų pranešimus
+apie visuomenei reikšmingus Lietuvos ir kitų šalių įvykius, apie kuriuos teikti
+informaciją visuomenei kiti televizijos programų transliuotojai yra įsigiję
+išimtinę teisę. Trumpi naujienų pranešimai turi būti transliuojami ne anksčiau
+kaip pasibaigus tiesioginei visuomenei reikšmingo įvykio transliacijai.
+Televizijos programų transliuotojai nemoka už trumpų naujienų pranešimų
+transliavimą televizijos programų transliuotojams, kurie yra įsigiję išimtinę
+teisę teikti informaciją apie visuomenei reikšmingą įvykį, išskyrus atvejus,
+kai prieigos prie visuomenei reikšmingų įvykių suteikimas pareikalauja
 papildomų sąnaudų iš prieigą suteikiančio televizijos programų transliuotojo.
 Užmokestis už prieigos prie visuomenei reikšmingų įvykių suteikimą negali būti
 didesnis už papildomas sąnaudas, tiesiogiai patirtas teikiant prieigą.
@@ -1814,8 +1820,8 @@ Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje įsiste
 televizijos programų transliuotojai, norintys parengti trumpus naujienų
 pranešimus, sąžiningomis, pagrįstomis ir nediskriminacinėmis sąlygomis turi
 teisę į prieigą prie visuomenei reikšmingų įvykių, kurie išskirtinėmis teisėmis
-transliuojami Lietuvos Respublikos jurisdikcijai priklausančio visuomenės informavimo
-audiovizualinėmis priemonėmis paslaugų teikėjo.
+transliuojami Lietuvos Respublikos jurisdikcijai priklausančio visuomenės
+informavimo audiovizualinėmis priemonėmis paslaugų teikėjo.
 3. Jeigu kitas
 televizijos programų
 transliuotojas, įsisteigęs toje pačioje valstybėje narėje kaip ir prieigos prie
@@ -1837,27 +1843,28 @@ informavimo audiovizualinėmis priemonėmis paslaugų teikėjas.
 televizijos programas, skirtas visuomenei reikšmingiems įvykiams, laikomasi šių
 reikalavimų:
 1) Lietuvos Respublikos
-jurisdikcijai priklausantys televizijos programų transliuotojai, įsigiję išimtines
-teises transliuoti programas, skirtas Lietuvoje ar už jos ribų vykstantiems
-visuomenei reikšmingiems įvykiams, negali šių programų transliuoti išimtinėmis
-sąlygomis tokiu būdu, kad didžioji Lietuvos gyventojų dalis negalėtų šių
-įvykių, transliuojamų tiesiogiai, matyti per nemokamas televizijos programas;
+jurisdikcijai priklausantys televizijos programų transliuotojai, įsigiję
+išimtines teises transliuoti programas, skirtas Lietuvoje ar už jos ribų
+vykstantiems visuomenei reikšmingiems įvykiams, negali šių programų transliuoti
+išimtinėmis sąlygomis tokiu būdu, kad didžioji Lietuvos gyventojų dalis
+negalėtų šių įvykių, transliuojamų tiesiogiai, matyti per nemokamas televizijos
+programas;
 2) Lietuvos
 Respublikos jurisdikcijai priklausantys televizijos programų transliuotojai
 negali naudotis šios dalies 1 punkte nurodytomis išimtinėmis teisėmis tokiu
 būdu, kad didžioji kitoje Europos Sąjungos valstybėje narėje, Europos
 ekonominės erdvės valstybėje ar kitoje Europos Tarybos konvenciją dėl
 televizijos be sienų ratifikavusioje valstybėje, gyvenančių žmonių dalis
-netektų galimybės stebėti Lietuvoje ar už jos ribų vykstančių įvykių, kurie šios
-valstybės teisės aktais įteisinti kaip visuomenei reikšmingi. Programos apie
-šiuos įvykius transliuojamos laikantis toje valstybėje nustatytos transliavimo
-tvarkos;
+netektų galimybės stebėti Lietuvoje ar už jos ribų vykstančių įvykių, kurie
+šios valstybės teisės aktais įteisinti kaip visuomenei reikšmingi. Programos
+apie šiuos įvykius transliuojamos laikantis toje valstybėje nustatytos
+transliavimo tvarkos;
 3) Lietuvos
-Respublikos jurisdikcijai priklausantys televizijos programų transliuotojai negali
-naudotis po 1997 m. liepos 30 d. nusipirktomis išskirtinėmis teisėmis taip, kad
-didžioji kitos Europos Sąjungos valstybės narės ar Europos ekonominės erdvės
-valstybės gyventojų dalis nebegalėtų nemokamai stebėti tos Europos Sąjungos
-valstybės narės ar Europos ekonominės erdvės valstybės visų ar dalies
+Respublikos jurisdikcijai priklausantys televizijos programų transliuotojai
+negali naudotis po 1997 m. liepos 30 d. nusipirktomis išskirtinėmis teisėmis
+taip, kad didžioji kitos Europos Sąjungos valstybės narės ar Europos ekonominės
+erdvės valstybės gyventojų dalis nebegalėtų nemokamai stebėti tos Europos
+Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės visų ar dalies
 tiesiogiai transliuojamų visuomenei reikšmingų įvykių arba dėl objektyvių
 priežasčių taip būtų geriau visuomenės labui, visų ar dalies vėliau
 transliuojamų nemokamų televizijos įrašų, kuriuos kitos Europos Sąjungos
@@ -1901,12 +1908,12 @@ Reklamai ir komerciniams audiovizualiniams pranešimams keliami reikalavimai
 1. Reklama, komerciniai
 audiovizualiniai pranešimai turi būti padorūs, teisingi ir aiškiai atpažįstami.
 Reklamoje, komerciniuose audiovizualiniuose pranešimuose draudžiama skelbti
-informaciją, kurioje žeminamas žmogaus orumas, diskriminuojama dėl rasės,
-lyties ar etninės kilmės, tautybės, pilietybės, religijos arba tikėjimo,
-negalios, amžiaus, taip pat neturi būti seksualinės orientacijos apraiškų arba
-skatinimo, įžeidžiami religiniai jausmai ar politiniai įsitikinimai, skatinamas
-sveikatai ar saugai pavojingas elgesys, taip pat aplinkos apsaugai ypač
-žalingas elgesys.
+informaciją, kurioje žeminamas žmogaus orumas, diskriminuojama ar skatinama
+diskriminuoti dėl rasės, lyties, seksualinės orientacijos ar etninės kilmės,
+tautybės, pilietybės, religijos arba tikėjimo, negalios, amžiaus, taip pat
+neturi būti įžeidžiami religiniai jausmai ar politiniai įsitikinimai,
+skatinamas sveikatai ar saugai pavojingas elgesys, taip pat aplinkos apsaugai
+ypač žalingas elgesys.
 2. Reklama,
 komerciniai audiovizualiniai pranešimai neturi klaidinti vartotojo ir jam
 kenkti.
@@ -1970,8 +1977,8 @@ astronominę transliavimo valandą turi sudaryti ne daugiau kaip 20 procentų. �
 punktas netaikomas paties televizijos programų transliuotojo transliuojamų
 programų ir su jomis tiesiogiai susijusių pagalbinių produktų anonsams, rėmimo
 pranešimams ir prekių rodymui;
-4) televitrinos mažiausia nepertraukiama trukmė turi būti ne
-trumpesnė kaip 15 minučių. Per dieną gali būti transliuojamos ne daugiau kaip 8
+4) televitrinos mažiausia nepertraukiama trukmė turi būti ne trumpesnė
+kaip 15 minučių. Per dieną gali būti transliuojamos ne daugiau kaip 8
 televitrinos, o jų bendra trukmė neturi viršyti trijų valandų per dieną.
 Televitrinos turi būti aiškiai atskiriamos optinėmis ir erdvinėmis priemonėmis
 nuo kitų programų;
@@ -1980,9 +1987,9 @@ kitų renginių, kuriuose daromos natūralios pertraukos, transliavimo metu tele
 intarpai turi būti rodomi tik per minėtų renginių natūralias pertraukas;
 6) transliuojant televizijos
 filmus (išskyrus kelių serijų filmus, serialus ir dokumentinius filmus),
-kinematografijos kūrinius ir žinių programas televizijos reklama ir (ar) teleparduotuvė
-gali būti rodomos vieną kartą per programoje nustatytą ne trumpesnį kaip 30
-minučių laikotarpį;
+kinematografijos kūrinius ir žinių programas televizijos reklama ir (ar)
+teleparduotuvė gali būti rodomos vieną kartą per programoje nustatytą ne
+trumpesnį kaip 30 minučių laikotarpį;
 7) transliuojant
 vaikams skirtas programas, televizijos reklama ir (ar) teleparduotuvė gali būti
 rodomos vieną kartą per kiekvieną programoje nustatytą ne trumpesnį kaip 30
@@ -2006,12 +2013,12 @@ programoms, skirtoms tik televizijos reklamai ir teleparduotuvėms, taip pat
 televizijos programoms, skirtoms tik savireklamai.
 15. Visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų teikėjai ar jų asociacijos
-turi parengti elgesio kodeksus dėl netinkamų komercinių audiovizualinių
-pranešimų, kurie įterpiami į vaikams skirtas programas arba yra įtraukti į
-tokias programas, apie maisto produktus ir gėrimus, kurių sudėtyje yra maistinių medžiagų ir maistiniu arba
-fiziologiniu poveikiu pasižyminčių medžiagų, ypač riebalų, riebalų rūgščių
-transizomerų, druskos arba natrio ir cukraus, kuriuos rekomenduojama vartoti
-saikingai.
+turi parengti elgesio kodeksus dėl netinkamų komercinių audiovizualinių pranešimų,
+kurie įterpiami į vaikams skirtas programas arba yra įtraukti į tokias
+programas, apie maisto produktus ir gėrimus, kurių sudėtyje
+yra maistinių medžiagų ir maistiniu arba fiziologiniu poveikiu pasižyminčių
+medžiagų, ypač riebalų, riebalų rūgščių transizomerų, druskos arba natrio ir
+cukraus, kuriuos rekomenduojama vartoti saikingai.
 16.
 Reikalavimus, keliamus politinei reklamai, jos skelbimo ir žymėjimo tvarką
 visuomenės informavimo priemonėse nustato Politinių partijų ir politinių
@@ -2021,6 +2028,7 @@ už klaidinančios ir neleidžiamos lyginamosios reklamos naudojimo ypatumus ir
 jos taikymo tvarką nustato Reklamos įstatymas.
 Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
+[Nr. XI-1454](../../pakeitimai/2011/XI-1453.md), 2011-06-16, Žin., 2011, Nr. 78-3797 (2011-06-30)
 
 40 straipsnis. Visuomenės informavimo
 audiovizualinėmis priemonėmis paslaugų, radijo programų ir (ar) atskirų
@@ -2072,8 +2080,8 @@ programos sukūrimui būtinos kitos prekės ar paslaugos.
 2. Programos, į
 kurias įtrauktas prekių rodymas, turi atitikti visus šiuos reikalavimus:
 1) jokiomis
-aplinkybėmis negalima daryti įtakos programos turiniui, programų transliavimo laikui,
-visuomenės
+aplinkybėmis negalima daryti įtakos programos turiniui, programų transliavimo
+laikui, visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų teikėjo redakcinei
 atsakomybei ir nepriklausomumui;
 2) jose negali
@@ -2083,26 +2091,27 @@ specialias reklamines nuorodas į šias prekes ar paslaugas;
 būti nepagrįstai didinama galimybė pastebėti konkretų produktą;
 4) žiūrovai turi
 būti aiškiai informuojami apie prekių rodymą. Kad žiūrovas nebūtų klaidinamas,
-apie prekių rodymą turi būti aiškiai informuojama programos pradžioje ir
-pabaigoje, taip pat atnaujinus programos rodymą po į ją įsiterpusios reklamos.
+apie prekių rodymą turi būti aiškiai informuojama programos pradžioje ir pabaigoje,
+taip pat atnaujinus programos rodymą po į ją įsiterpusios reklamos.
 3. Programose
 draudžiama rodyti šias prekes:
 1) tabako
 gaminius arba asmenų, kurių pagrindinė veikla yra tabako gaminių gamyba arba
 pardavimas, gaminamus produktus;
-2) konkrečius
-gydymo būdus ar vaistinius preparatus, kurie Europos Sąjungos valstybėje
-narėje, kurios jurisdikcijai priklauso visuomenės informavimo audiovizualinėmis
-priemonėmis paslaugų teikėjas, įsigyjami tik pagal receptus.
-4. Prekių rodymas draudžiamas vaikams
-skirtose programose, žinių programose.
+2) konkrečius gydymo
+būdus ar vaistinius preparatus, kurie Europos Sąjungos valstybėje narėje,
+kurios jurisdikcijai priklauso visuomenės informavimo audiovizualinėmis priemonėmis
+paslaugų teikėjas, įsigyjami tik pagal receptus.
+4. Prekių rodymas draudžiamas
+vaikams skirtose programose, žinių programose.
 *Pastaba. 401 straipsnio
-nuostatos taikomos programoms, sukurtoms po 2009 m. gruodžio 19 d.  401 straipsnio
-2 dalies 4 punktas taikomas visuomenės informavimo audiovizualinėmis
+2 dalies 4 punktas taikomas ne visuomenės informavimo audiovizualinėmis
 priemonėmis paslaugų teikėjo arba su juo susijusios bendrovės sukurtoms arba
 užsakytoms sukurti programoms nuo 2012 m. gruodžio 31 d.
 Įstatymas papildytas straipsniu:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
+Straipsnio taikymas keistas:
+[Nr. XI-1453](../../pakeitimai/2011/XI-1453.md), 2011-06-16, Žin., 2011, Nr. 78-3796 (2011-06-30)
 
 TREČIASIS
 SKIRSNIS
@@ -2202,8 +2211,8 @@ Pareiga teikti informaciją
 Viešosios informacijos rengėjai ir skleidėjai, valstybės ir savivaldybių
 institucijos bei įstaigos šio įstatymo V skyriuje numatytoms viešosios
 informacijos rengėjų ir skleidėjų veiklos reglamentavimo ir savitvarkos
-institucijoms turi neatlygintinai teikti informaciją (įskaitant transliuotų programų
-įrašus), būtiną jų funkcijoms atlikti.
+institucijoms turi neatlygintinai teikti informaciją (įskaitant transliuotų
+programų įrašus), būtiną jų funkcijoms atlikti.
 2.
 Šio straipsnio 1 dalyje nurodytoms reglamentavimo ir savitvarkos
 institucijoms teikiama informacija, susijusi su viešosios informacijos rengėjų
@@ -2254,8 +2263,8 @@ kurį šie duomenys buvo paskleisti, turi teisę surašyti paneigimą, kuriame t
 būti nurodyta, kokia paskelbta informacija neatitinka tikrovės, kada ir kur ji
 buvo paskelbta, kokie paskelbtos informacijos teiginiai žemina fizinio asmens
 garbę ir orumą ar pažeidžia juridinio asmens dalykinę reputaciją, ir
-pareikalauti, kad šią informaciją paskleidusi visuomenės informavimo priemonė tokį
-paneigimą paskelbtų.
+pareikalauti, kad šią informaciją paskleidusi visuomenės informavimo priemonė
+tokį paneigimą paskelbtų.
 3. Gavus šio straipsnio 2 dalyje nurodytą paneigimą, privaloma jį tokios pat apimties ir ta pačia forma, kokia buvo
 paskelbta per visuomenės informavimo priemonę
 tikrovės neatitinkanti, žeminanti fizinio asmens garbę ir orumą ar pažeidžianti
@@ -2277,10 +2286,11 @@ dalyje nurodytą paneigimą, nusprendžia neskelbti tokio paneigimo, ji privalo
 per dvi savaites nuo paneigimo gavimo dienos raštu atsakyti paneigimą
 pateikusiam asmeniui, nurodydama atsisakymo paskelbti paneigimą priežastis ir
 motyvus.
-5. Šio straipsnio 3 dalyje nurodytų reikalavimų turi būti laikomasi
-ir tais atvejais, kai visuomenės informavimo priemonė savo noru paskelbia
-tikrovės neatitinkančios informacijos, žeminančios fizinio asmens garbę ir
-orumą ar pažeidžiančios juridinio asmens dalykinę reputaciją, paneigimą.
+5. Šio straipsnio 3 dalyje nurodytų reikalavimų turi būti
+laikomasi ir tais atvejais, kai visuomenės informavimo priemonė savo noru
+paskelbia tikrovės neatitinkančios informacijos, žeminančios fizinio asmens
+garbę ir orumą ar pažeidžiančios juridinio asmens dalykinę reputaciją,
+paneigimą.
 6.
 Atsisakymas išspausdinti ar kitu būdu paskelbti šio straipsnio 2 dalyje
 nurodytą paneigimą šio straipsnio 3–5 dalyse nurodyta tvarka gali būti
@@ -2330,27 +2340,28 @@ informavimo srityje.
 3. Vyriausybės
 įgaliota institucija turi teisę gauti iš viešosios informacijos rengėjų ir
 skleidėjų asociacijų, viešosios informacijos rengėjų ir skleidėjų veiklos
-reglamentavimo ir savitvarkos institucijų, valstybės ir savivaldybių institucijų
-bei įstaigų informaciją, būtiną savo funkcijoms atlikti.
+reglamentavimo ir savitvarkos institucijų, valstybės ir savivaldybių
+institucijų bei įstaigų informaciją, būtiną savo funkcijoms atlikti.
 
 46 straipsnis. Žurnalistų ir leidėjų etikos komisija
 1. Žurnalistų ir
 leidėjų etikos komisija (toliau šiame straipsnyje – Komisija) – kolegiali
 viešosios informacijos rengėjų ir skleidėjų savitvarkos institucija.
 2.
-Komisiją sudaro 15 narių:
-po vieną atstovą deleguoja Lietuvos žmogaus teisių centras, Lietuvos psichiatrų
-asociacija, Lietuvos katalikų bažnyčios Vyskupų konferencija, Lietuvos
-periodinės spaudos leidėjų asociacija, Lietuvos radijo ir televizijos
-asociacija, Lietuvos kabelinės televizijos asociacija, Regioninių televizijų
-asociacija, Lietuvos žurnalistų sąjunga, Lietuvos žurnalistų draugija, Lietuvos
-žurnalistikos centras, LRT, Nacionalinė žurnalistų kūrėjų asociacija, Nacionalinė
-rajonų ir miestų laikraščių leidėjų asociacija, Komunikacijos ir reklamos
-agentūrų asociacija, Interneto žiniasklaidos asociacija. Komisijos nariai
-skiriami trejiems metams. Organizacijos, kurios deleguoja savo atstovus į
-Komisiją, ne rečiau kaip kartą per kalendorinius metus rengia susirinkimus,
-kuriuose dalyvauja ne mažiau kaip po tris delegatus iš kiekvienos šių
-organizacijų. Susirinkimas tvirtina Komisijos veiklos nuostatus.
+Komisiją sudaro 15
+narių: po vieną atstovą deleguoja Lietuvos žmogaus
+teisių centras, Lietuvos psichiatrų asociacija, Lietuvos katalikų bažnyčios
+Vyskupų konferencija, Lietuvos periodinės spaudos leidėjų asociacija, Lietuvos
+radijo ir televizijos asociacija, Lietuvos kabelinės televizijos asociacija,
+Regioninių televizijų asociacija, Lietuvos žurnalistų sąjunga, Lietuvos
+žurnalistų draugija, Lietuvos žurnalistikos centras, LRT, Nacionalinė
+žurnalistų kūrėjų asociacija, Nacionalinė rajonų ir miestų laikraščių leidėjų
+asociacija, Komunikacijos ir reklamos agentūrų asociacija, Interneto
+žiniasklaidos asociacija. Komisijos nariai skiriami trejiems metams.
+Organizacijos, kurios deleguoja savo atstovus į Komisiją, ne rečiau kaip kartą
+per kalendorinius metus rengia susirinkimus, kuriuose dalyvauja ne mažiau kaip
+po tris delegatus iš kiekvienos šių organizacijų. Susirinkimas tvirtina
+Komisijos veiklos nuostatus.
 3.
 Komisijos darbą organizuoja jos pirmininkas. Jį Komisija išsirenka iš savo
 narių vieniems metams.
@@ -2393,9 +2404,11 @@ aptarnavimo, Komisijos viešųjų renginių, Komisijos patalpų eksploatavimo ir
 kitų administracinių išlaidų finansavimą užtikrina Fondas.
 Straipsnio
 pakeitimai:
-[Nr. X-1696](../../pakeitimai/2008/X-1696.md), 2008-07-14, Žin., 2008, Nr. 87-3456 (2008-07-31)
+[Nr. X-1696](../../pakeitimai/2008/X-1696.md), 2008-07-14,
+Žin., 2008, Nr. 87-3456 (2008-07-31)
 [Nr. XI-348](../../pakeitimai/2009/XI-348.md), 2009-07-15, Žin., 2009, Nr. 89-3804 (2009-07-28)
-[Nr. XI-1049](../../pakeitimai/2010/XI-1049.md), 2010-09-30, Žin., 2010, Nr. 123-6263 (2010-10-18)
+[Nr. XI-1049](../../pakeitimai/2010/XI-1049.md), 2010-09-30,
+Žin., 2010, Nr. 123-6263 (2010-10-18)
 
 47 straipsnis. Lietuvos radijo ir televizijos komisija
 1. Komisija – nepriklausoma Seimui
@@ -2403,9 +2416,9 @@ atskaitinga Lietuvos Respublikos jurisdikcijai priklausančių radijo ir (ar)
 televizijos programų transliuotojų, retransliuotojų ir užsakomųjų visuomenės
 informavimo audiovizualinėmis priemonėmis paslaugų teikėjų veiklą reguliuojanti
 ir kontroliuojanti institucija. Komisija dalyvauja formuojant valstybės
-audiovizualinę politiką. Ji yra Seimo ir Vyriausybės ekspertė radijo,
-televizijos programų transliavimo ir retransliavimo bei užsakomųjų visuomenės
-informavimo audiovizualinėmis priemonėmis paslaugų klausimais.
+audiovizualinę politiką. Ji yra Seimo ir Vyriausybės ekspertė radijo, televizijos
+programų transliavimo ir retransliavimo bei užsakomųjų visuomenės informavimo
+audiovizualinėmis priemonėmis paslaugų klausimais.
 2. Komisija savo veikloje vadovaujasi
 Lietuvos Respublikos Konstitucija, šiuo ir kitais įstatymais bei teisės aktais,
 taip pat pačios pasitvirtintais nuostatais.
@@ -2458,17 +2471,16 @@ nario įgaliojimai pasibaigia, kai įsigalioja jį paskyrusios institucijos ar
 organizacijos valdymo organų sprendimas dėl naujo nario skyrimo.
 8. Komisijos nariais negali būti
 Seimo, Vyriausybės nariai, Lietuvos nacionalinio radijo ir televizijos tarybos
-nariai, politinio (asmeninio) pasitikėjimo valstybės tarnautojai, asmenys,
-susiję su radijo ir (ar) televizijos programų transliuotojais, retransliuotojais ar užsakomųjų
+nariai, politinio (asmeninio) pasitikėjimo valstybės tarnautojai, asmenys, susiję
+su radijo ir (ar) televizijos programų transliuotojais, retransliuotojais ar užsakomųjų
 visuomenės informavimo audiovizualinėmis priemonėmis paslaugų teikėjais darbo
 santykiais, taip pat radijo ir (ar) televizijos programų transliuotojų,
-retransliuotojų ir užsakomųjų visuomenės informavimo audiovizualinėmis priemonėmis
-paslaugų teikėjų dalyviai. Radijo ir (ar) televizijos programų
-transliuotojų, retransliuotojų ar užsakomųjų visuomenės informavimo
-audiovizualinėmis priemonėmis paslaugų teikėjų dalyviais negali būti ir
-Komisijos narių šeimos nariai. Politinių partijų nariai, išrinkti į Komisiją,
-sustabdo savo narystę politinėje partijoje ir dalyvavimą jos veikloje iki savo
-kadencijos Komisijoje pabaigos.
+retransliuotojų ir užsakomųjų visuomenės informavimo audiovizualinėmis
+priemonėmis paslaugų teikėjų dalyviai. Radijo ir (ar) televizijos programų transliuotojų, retransliuotojų ar užsakomųjų
+visuomenės informavimo audiovizualinėmis priemonėmis paslaugų teikėjų dalyviais
+negali būti ir Komisijos narių šeimos nariai. Politinių partijų nariai,
+išrinkti į Komisiją, sustabdo savo narystę politinėje partijoje ir dalyvavimą
+jos veikloje iki savo kadencijos Komisijoje pabaigos.
 9. Komisijos nariai visų
 Komisijos narių balsų dauguma dvejiems metams išsirenka Komisijos pirmininką.
 10. Pagrindinė
@@ -2483,9 +2495,9 @@ nagrinėjimas gali atskleisti valstybės, profesines ar komercines paslaptis.
 12. Komisijos
 posėdžiai laikomi teisėtais, jeigu juose dalyvauja ne mažiau kaip 2/3 Komisijos
 narių. Komisija priima sprendimus. Sprendimai priimami paprasta visų Komisijos
-narių balsų dauguma, išskyrus šiame įstatyme nustatytus atvejus. Sprendimai išduoti
-licenciją, atsisakyti ją išduoti, taip pat dėl nuobaudų skyrimo, licencijos
-sąlygų pakeitimo, konkursų sąlygų ir rezultatų, licencijos galiojimo
+narių balsų dauguma, išskyrus šiame įstatyme nustatytus atvejus. Sprendimai
+išduoti licenciją, atsisakyti ją išduoti, taip pat dėl nuobaudų skyrimo,
+licencijos sąlygų pakeitimo, konkursų sąlygų ir rezultatų, licencijos galiojimo
 sustabdymo, licencijos galiojimo panaikinimo priimami ne mažesne kaip 2/3 visų
 Komisijos narių balsų dauguma. Šie sprendimai, išskyrus sprendimus dėl
 licencijos sąlygų pakeitimo ir konkursų sąlygų, priimami slaptu balsavimu.
@@ -2500,14 +2512,14 @@ pačiuose sprendimuose nenustatyta vėlesnė jų įsigaliojimo data. Kiti Komisi
 priimti individualūs teisės aktai skelbiami Komisijos tinklalapyje – informacinės visuomenės informavimo priemonėje, kurios
 valdytoja yra Komisija, ir įsigalioja jų paskelbimo dieną, jeigu juose
 nenustatyta vėlesnė jų įsigaliojimo data. Komisijos sprendimai radijo ir (ar)
-televizijos programų transliuotojams ir retransliuotojams, užsakomųjų visuomenės
-informavimo audiovizualinėmis priemonėmis paslaugų teikėjams yra
+televizijos programų transliuotojams ir retransliuotojams, užsakomųjų
+visuomenės informavimo audiovizualinėmis priemonėmis paslaugų teikėjams yra
 privalomi, juos asmenys gali skųsti teismui per 30 dienų nuo Komisijos
 sprendimų įsigaliojimo dienos.
 14. Komisijos
-funkcijoms atlikti sudaroma Komisijos administracija. Jai vadovauja administracijos
-direktorius. Komisijos nariu negali būti
-administracijos darbuotojas. Komisija
+funkcijoms atlikti sudaroma Komisijos administracija. Jai vadovauja
+administracijos direktorius. Komisijos nariu negali
+būti administracijos darbuotojas. Komisija
 administracijos direktorių skiria konkurso
 tvarka. Direktorius už administracijos veiklą kasmet atsiskaito Komisijai.
 Administracijos sudėtį ir darbuotojų skaičių tvirtina Komisija. Administracijos
@@ -2581,12 +2593,12 @@ Komisijos priimtų sprendimų;
 7) nagrinėti vartotojų skundus
 dėl radijo ir
 (ar) televizijos programų transliuotojų, retransliuotojų, užsakomųjų visuomenės
-informavimo audiovizualinėmis priemonėmis paslaugų teikėjų, taip pat asmenų, vartotojams
-teikiančių prieigą prie ribotos prieigos sistemomis apsaugotų visuomenės
-informavimo audiovizualinėmis priemonėmis paslaugų;
+informavimo audiovizualinėmis priemonėmis paslaugų teikėjų, taip pat asmenų,
+vartotojams teikiančių prieigą prie ribotos prieigos sistemomis apsaugotų
+visuomenės informavimo audiovizualinėmis priemonėmis paslaugų;
 8) pagal savo
-kompetenciją atlikti Nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo nuostatų įgyvendinimo
-priežiūrą;
+kompetenciją atlikti Nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo nuostatų
+įgyvendinimo priežiūrą;
 9) nustatyti
 įstatymų ir Europos Sąjungos teisės aktų reikalavimų, keliamų radijo ir
 (ar) televizijos programų sandarai ir turiniui, komerciniams audiovizualiniams
@@ -2609,22 +2621,22 @@ straipsnyje nustatytų reikalavimų, keliamų prekių rodymui programose;
 11)
 kontroliuoti, kaip radijo ir (ar) televizijos programų transliuotojai,
 retransliuotojai, užsakomųjų visuomenės informavimo audiovizualinėmis
-priemonėmis paslaugų teikėjai, taip pat kiti asmenys, elektroninių ryšių
-tinklais transliuojantys ar retransliuojantys audiovizualinius ir (ar) garso
-kūrinius, laikosi šio ir kitų įstatymų nuostatų dėl radijo ir (ar) televizijos
-programų transliavimo, retransliavimo ir kitų įstatymų nustatytų viešosios
-informacijos ir jos skleidimo reikalavimų;
+priemonėmis paslaugų teikėjai, taip pat kiti asmenys, elektroninių ryšių tinklais
+transliuojantys ar retransliuojantys audiovizualinius ir (ar) garso kūrinius,
+laikosi šio ir kitų įstatymų nuostatų dėl radijo ir (ar) televizijos programų
+transliavimo, retransliavimo ir kitų įstatymų nustatytų viešosios informacijos
+ir jos skleidimo reikalavimų;
 12)
 kontroliuojant, kaip laikomasi įstatymų, Komisijos sprendimų, reglamentuojančių
 radijo ir (ar) televizijos programų transliuotojų, retransliuotojų ir
 užsakomųjų visuomenės informavimo audiovizualinėmis priemonėmis paslaugų
-teikėjų veiklą, ir licencijų sąlygų, vykdyti elektroninių ryšių tinklais transliuojamų
-ar retransliuojamų audiovizualinių kūrinių, radijo ir (ar) televizijos
-programų stebėseną;
+teikėjų veiklą, ir licencijų sąlygų, vykdyti elektroninių ryšių tinklais
+transliuojamų ar retransliuojamų audiovizualinių kūrinių, radijo ir (ar)
+televizijos programų stebėseną;
 13) radijo ir
-(ar) televizijos programų transliuotojams, retransliuotojams, užsakomųjų
-visuomenės informavimo audiovizualinėmis priemonėmis paslaugų teikėjams, taip
-pat kitiems asmenims, elektroninių ryšių tinklais
+(ar) televizijos programų transliuotojams, retransliuotojams, užsakomųjų visuomenės
+informavimo audiovizualinėmis priemonėmis paslaugų teikėjams, taip pat kitiems
+asmenims, elektroninių ryšių tinklais
 transliuojantiems ar retransliuojantiems audiovizualinius ir (ar) garso
 kūrinius, pažeidusiems Nepilnamečių apsaugos nuo neigiamo viešosios
 informacijos poveikio įstatymo, šio įstatymo reikalavimus ar licencijų sąlygas,
@@ -2648,9 +2660,9 @@ nustatyta tvarka sustabdyti užsienio valstybių visuomenės informavimo
 audiovizualinėmis priemonėmis paslaugų teikėjų parengtų paslaugų teikimą
 Lietuvos Respublikos teritorijoje;
 17) kaupti aktualią informaciją
-apie radijo ir (ar) televizijos programų transliuotojus, retransliuotojus ir
-užsakomųjų visuomenės informavimo audiovizualinėmis priemonėmis paslaugų
-teikėjus, analizuoti jų veiklą ir skelbti informaciją apie jų dalyvius, rengti
+apie radijo ir (ar) televizijos programų transliuotojus, retransliuotojus ir užsakomųjų
+visuomenės informavimo audiovizualinėmis priemonėmis paslaugų teikėjus,
+analizuoti jų veiklą ir skelbti informaciją apie jų dalyvius, rengti
 informacinę ir metodinę medžiagą šiais klausimais;
 18) konsultuotis
 ir keistis informacija su kompetentingomis užsienio valstybių ir tarptautinėmis
@@ -2669,8 +2681,8 @@ numatoma imtis trūkumams pašalinti;
 20)
 bendradarbiauti su Europos Sąjungos valstybių narių ir kitų užsienio valstybių
 tokias pačias funkcijas atliekančiomis
-institucijomis, pagal savo kompetenciją atstovauti Lietuvos Respublikai
-tarptautinėse organizacijose;
+institucijomis, pagal savo kompetenciją atstovauti Lietuvos Respublikai tarptautinėse
+organizacijose;
 21) nustatyti
 transliuojamų ir (ar) retransliuojamų radijo ir (ar) televizijos programų
 kodavimo tvarką;
@@ -2690,18 +2702,19 @@ prašomu klausimu.
 3.
 Komisija, vykdydama jai teisės aktais nustatytas funkcijas, turi teisę:
 1)
-neatlygintinai gauti iš radijo ir (ar) televizijos programų transliuotojų ir
-retransliuotojų, užsakomųjų visuomenės informavimo audiovizualinėmis
-priemonėmis paslaugų teikėjų, informacinės visuomenės informavimo priemonių valdytojų, valstybės ir savivaldybių institucijų
-bei įstaigų, kitų juridinių asmenų informaciją, taip pat ir tokią, kuri sudaro
-komercinę paslaptį, reikalingą Komisijos funkcijoms atlikti;
+neatlygintinai gauti iš radijo ir (ar) televizijos programų transliuotojų ir retransliuotojų,
+užsakomųjų visuomenės informavimo audiovizualinėmis priemonėmis paslaugų
+teikėjų, informacinės visuomenės informavimo priemonių
+valdytojų, valstybės ir savivaldybių institucijų bei įstaigų, kitų
+juridinių asmenų informaciją, taip pat ir tokią, kuri sudaro komercinę
+paslaptį, reikalingą Komisijos funkcijoms atlikti;
 2) gauti iš
 radijo ir (ar) televizijos programų transliuotojų, retransliuotojų, užsakomųjų
 visuomenės informavimo audiovizualinėmis priemonėmis paslaugų teikėjų,
-informacinės visuomenės informavimo priemonių valdytojų, valstybės ir savivaldybių
-institucijų bei įstaigų, kitų asmenų dokumentus ir kitą informaciją, reikalingą
-Komisijos kompetencijai priskirtų atitinkamų įstatymų pažeidimų tyrimams
-atlikti;
+informacinės visuomenės informavimo priemonių valdytojų, valstybės ir
+savivaldybių institucijų bei įstaigų, kitų asmenų dokumentus ir kitą
+informaciją, reikalingą Komisijos kompetencijai priskirtų atitinkamų įstatymų
+pažeidimų tyrimams atlikti;
 3)
 gavus teismo leidimą atlikti patikrinimus vietoje;
 4)
@@ -2724,8 +2737,8 @@ turėti kitas šio įstatymo, tiesiogiai taikomų
 Europos Sąjungos teisės aktų, reglamentuojančių transliavimo ir retransliavimo
 veiklą, ir 2004 m. spalio 27 d. Europos Parlamento ir Tarybos reglamento
 (EB) Nr. 2006/2004 dėl nacionalinių institucijų, atsakingų už vartotojų
-apsaugos teisės aktų vykdymą, bendradarbiavimo ir kitų
-teisės aktų nustatytas teises.
+apsaugos teisės aktų vykdymą, bendradarbiavimo ir
+kitų teisės aktų nustatytas teises.
 Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
 
@@ -2752,8 +2765,8 @@ negali dalyvauti politinėje veikloje.
 kitais įstatymais, ratifikuotomis Lietuvos Respublikos tarptautinėmis
 sutartimis, Europos Sąjungos teisės aktais, Lietuvos žurnalistų ir leidėjų
 etikos kodeksu ir kitais teisės aktais.
-6. Inspektoriaus veikla grindžiama teisėtumo, nešališkumo, nepriklausomumo,
-teisingumo ir viešumo principais.
+6. Inspektoriaus veikla grindžiama teisėtumo, nešališkumo,
+nepriklausomumo, teisingumo ir viešumo principais.
 7.
 Inspektorius negali eiti jokių kitų renkamų ar skiriamų pareigų, taip pat gauti
 jokio kito atlyginimo, išskyrus nustatytą pagal Valstybės politikų, teisėjų ir
@@ -2769,8 +2782,8 @@ atsistatydina;
 laikinojo nedarbingumo ilgiau kaip 120 kalendorinių dienų iš eilės arba ilgiau
 kaip 140 dienų per paskutinius 12 mėnesių, jei įstatymų nenustatyta, kad dėl
 tam tikros ligos pareigos paliekamos ilgesnį laiką, arba inspektorius pagal
-Neįgalumo ir darbingumo nustatymo tarnybos prie Socialinės apsaugos ir darbo ministerijos
-išvadą negali eiti šių pareigų;
+Neįgalumo ir darbingumo nustatymo tarnybos prie Socialinės apsaugos ir darbo
+ministerijos išvadą negali eiti šių pareigų;
 4) jam
 įsiteisėja apkaltinamasis teismo nuosprendis;
 5) daugiau kaip
@@ -2779,19 +2792,19 @@ pusė visų Seimo narių pareiškia nepasitikėjimą juo;
 9. Inspektorius,
 priimdamas sprendimą, gali pasitelkti ekspertų grupes (ekspertus), kurios
 teikia išvadas dėl spaudos leidinių, audiovizualinių kūrinių, radijo ir
-televizijos programų ar atskirų programų, interneto svetainių ar kitų
-visuomenės informavimo priemonių ir (ar) jų turinio priskyrimo erotinio,
-pornografinio ir (ar) smurtinio pobūdžio informacijos kategorijoms, taip pat
-išvadas apie tai, ar viešoji informacija skatina nesantaiką dėl lyties,
-seksualinės orientacijos, rasės, tautybės, kalbos, kilmės, socialinės padėties,
-tikėjimo, įsitikinimų ar pažiūrų. Ekspertų grupių (ekspertų) sudėtį ir skaičių
-tvirtina inspektorius. Ekspertų grupės (ekspertai) atsako už savo išvados
-(išvadų) teisingumą įstatymų nustatyta tvarka. Ekspertų grupės (ekspertai)
-veikia pagal inspektoriaus patvirtintą darbo reglamentą. Visuomenės informavimo
-priemonių priskyrimo erotinio ir (ar) smurtinio pobūdžio informacijos
-kategorijoms aprašą ir apmokestinimo už visuomenės informavimo priemonių
-priskyrimą erotinio, pornografinio ir (ar) smurtinio pobūdžio informacijos
-kategorijoms tvarką nustato Vyriausybė inspektoriaus teikimu.
+televizijos programų ar atskirų programų, interneto svetainių ar kitų visuomenės
+informavimo priemonių ir (ar) jų turinio priskyrimo erotinio, pornografinio ir
+(ar) smurtinio pobūdžio informacijos kategorijoms, taip pat išvadas apie tai,
+ar viešoji informacija skatina nesantaiką dėl lyties, seksualinės orientacijos,
+rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar
+pažiūrų. Ekspertų grupių (ekspertų) sudėtį ir skaičių tvirtina inspektorius.
+Ekspertų grupės (ekspertai) atsako už savo išvados (išvadų) teisingumą įstatymų
+nustatyta tvarka. Ekspertų grupės (ekspertai) veikia pagal inspektoriaus
+patvirtintą darbo reglamentą. Visuomenės informavimo priemonių priskyrimo
+erotinio ir (ar) smurtinio pobūdžio informacijos kategorijoms aprašą ir
+apmokestinimo už visuomenės informavimo priemonių priskyrimą erotinio, pornografinio
+ir (ar) smurtinio pobūdžio informacijos kategorijoms tvarką nustato Vyriausybė
+inspektoriaus teikimu.
 10.
 Inspektoriaus veiklą užtikrina Žurnalistų etikos inspektoriaus tarnyba.
 Žurnalistų etikos inspektoriaus tarnyba yra valstybės biudžetinė įstaiga, jai
@@ -2830,8 +2843,8 @@ ir orumo;
 suinteresuotų asmenų skundus (pareiškimus) dėl jų teisės į privataus gyvenimo
 apsaugą pažeidimo visuomenės informavimo priemonėse;
 3) nagrinėja
-suinteresuotų asmenų skundus (pareiškimus) dėl jų asmens duomenų tvarkymo
-pažeidimo visuomenės informavimo priemonėse;
+suinteresuotų asmenų skundus (pareiškimus) dėl jų asmens duomenų tvarkymo pažeidimo
+visuomenės informavimo priemonėse;
 4) pagal savo
 kompetenciją prižiūri, kaip įgyvendinamos Nepilnamečių apsaugos nuo neigiamo
 viešosios informacijos poveikio įstatymo nuostatos;
@@ -2907,9 +2920,9 @@ kituose įstatymuose nustatytoms funkcijoms atlikti pasitelkti ekspertų grupes
 sprendimą:
 1) įspėti
 viešosios informacijos rengėjus ir skleidėjus, už visuomenės informavimo
-priemonių turinį atsakingus (fizinius) asmenis apie pastebėtus šio Įstatymo ir kitų
-visuomenės informavimą reglamentuojančių teisės aktų pažeidimus ir reikalauti
-juos pašalinti;
+priemonių turinį atsakingus (fizinius) asmenis apie pastebėtus šio Įstatymo ir
+kitų visuomenės informavimą reglamentuojančių teisės aktų pažeidimus ir
+reikalauti juos pašalinti;
 2) reikalauti,
 kad viešosios informacijos rengėjas ar skleidėjas nustatyta tvarka paneigtų
 paskelbtą tikrovės neatitinkančią informaciją, žeminančią asmens garbę ir orumą
@@ -2937,8 +2950,8 @@ nagrinėti skundą (pareiškimą);
 4.
 Inspektoriui teikiamame skunde (pareiškime) turi būti
 nurodyta:
-1) skundą
-(pareiškimą) pateikusio asmens (pareiškėjo) vardas, pavardė ir adresas;
+1) skundą (pareiškimą)
+pateikusio asmens (pareiškėjo) vardas, pavardė ir adresas;
 2) konkreti
 visuomenės informavimo priemonė ir publikacija ar laida, kuriose buvo
 paskleista informacija, žeminanti skundą (pareiškimą) pateikusio asmens
@@ -2950,8 +2963,8 @@ privatumą, kaip pakenkta nepilnamečių interesams;
 4) prašymo
 inspektoriui turinys;
 5) skundo
-(pareiškimo) surašymo data ir skundą (pareiškimą) pateikusio asmens (pareiškėjo)
-parašas.
+(pareiškimo) surašymo data ir skundą (pareiškimą) pateikusio asmens
+(pareiškėjo) parašas.
 5.
 Skundas (pareiškimas), kuriame nėra bent vieno iš reikalavimų, numatytų šio
 straipsnio 4 dalyje, nenagrinėjamas, jei inspektorius nenusprendžia kitaip. Tuo
@@ -3043,14 +3056,14 @@ neatlygintinai skelbiami „Valstybės žinių“ priede „Informaciniai prane�
 Šiais atvejais rezoliucinė inspektoriaus sprendimo dalis turi būti nedelsiant
 paskelbta toje visuomenės informavimo priemonėje, kurioje inspektorius nustatė
 pažeidimą.
-17. Tais
-atvejais, kai viešai paskelbus inspektoriaus sprendimą gali būti pažeistos
-asmens teisės ir (ar) teisėti interesai arba kai sprendimo paskelbti neprašo
-skundą (pareiškimą) pateikęs asmuo (pareiškėjas), inspektoriaus sprendimas
-viešai neskelbiamas. Tokiais atvejais su inspektoriaus sprendimu supažindinamas
-tik skundą (pareiškimą) pateikęs asmuo (pareiškėjas) ir tas viešosios
-informacijos rengėjas ir (ar) skleidėjas, kurio valdomoje visuomenės
-informavimo priemonėje nustatytas pažeidimas.
+17. Tais atvejais,
+kai viešai paskelbus inspektoriaus sprendimą gali būti pažeistos asmens teisės
+ir (ar) teisėti interesai arba kai sprendimo paskelbti neprašo skundą
+(pareiškimą) pateikęs asmuo (pareiškėjas), inspektoriaus sprendimas viešai
+neskelbiamas. Tokiais atvejais su inspektoriaus sprendimu supažindinamas tik
+skundą (pareiškimą) pateikęs asmuo (pareiškėjas) ir tas viešosios informacijos
+rengėjas ir (ar) skleidėjas, kurio valdomoje visuomenės informavimo priemonėje
+nustatytas pažeidimas.
 18. Inspektoriaus sprendimai gali būti skundžiami teismui per
 30 dienų nuo jų paskelbimo arba, jeigu sprendimas neskelbiamas viešai, nuo
 pranešimo apie jo priėmimą gavimo dienos.
@@ -3297,7 +3310,8 @@ INFORMAVIMO ĮSTATYMO 37 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 13.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-953](../../pakeitimai/2002/IX-953.md), 2002-06-13, Žin., 2002, Nr. 68-2759 (2002-07-03)
+[Nr. IX-953](../../pakeitimai/2002/IX-953.md), 2002-06-13,
+Žin., 2002, Nr. 68-2759 (2002-07-03)
 VISUOMENĖS
 INFORMAVIMO ĮSTATYMO 34 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -3390,13 +3404,23 @@ VISUOMENĖS INFORMAVIMO ĮSTATYMO
 straipsnio nuostatos taikomos programoms, sukurtoms po 2009 m. gruodžio
 19 d.
 Šio
-įstatymo 19 straipsnyje išdėstyto Visuomenės informavimo įstatymo 401
-straipsnio 2 dalies 4 punktas taikomas visuomenės informavimo
-audiovizualinėmis priemonėmis paslaugų teikėjo arba su juo susijusios bendrovės
-sukurtoms arba užsakytoms sukurti programoms nuo 2012 m. gruodžio 31 d.
+įstatymo 19 straipsnyje išdėstyto Visuomenės informavimo įstatymo 401 straipsnio
+2 dalies 4 punktas taikomas ne visuomenės informavimo audiovizualinėmis
+priemonėmis paslaugų teikėjo arba su juo susijusios bendrovės sukurtoms arba
+užsakytoms sukurti programoms nuo 2012 m. gruodžio 31 d.
 Šio
 įstatymo atitaisymas
 skelbtas: Žin., 2010, Nr. 130 (2010-11-06)
+Šio įstatymo
+baigiamosios nuostatos pakeistos:
+Lietuvos Respublikos
+Seimas, Įstatymas
+[Nr. XI-1453](../../pakeitimai/2011/XI-1453.md), 2011-06-16, Žin., 2011, Nr. 78-3796 (2011-06-30)
+VISUOMENĖS
+INFORMAVIMO ĮSTATYMO 2, 5, 19, 22, 25, 26, 28, 31, 32, 33, 34, 35, 37, 38, 39,
+40, 41, 42, 44, 47, 48, 49, 50, 52, 54 STRAIPSNIŲ IR PRIEDO PAKEITIMO, ĮSTATYMO
+PAPILDYMO 34(1), 34(2), 40(1) STRAIPSNIAIS IR NAUJU TREČIUOJU SKIRSNIU ĮSTATYMO
+32 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 23.
 Lietuvos
@@ -3413,6 +3437,13 @@ Respublikos Seimas, Įstatymas
 [Nr. XI-1049](../../pakeitimai/2010/XI-1049.md), 2010-09-30, Žin., 2010, Nr. 123-6263 (2010-10-18)
 VISUOMENĖS
 INFORMAVIMO ĮSTATYMO 46 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
+25.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1454](../../pakeitimai/2011/XI-1453.md), 2011-06-16, Žin., 2011, Nr. 78-3797 (2011-06-30)
+VISUOMENĖS
+INFORMAVIMO ĮSTATYMO 25, 31 IR 39 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
 ***
 Pabaiga ***
@@ -3432,6 +3463,6 @@ STRAIPSNIO 3 DALIES ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2010-10-20)
+Aušrinė Trapinskienė (2011-06-30)
 
-autrap@lrs.lt
+ausrine.trapinskiene@lrs.lt
