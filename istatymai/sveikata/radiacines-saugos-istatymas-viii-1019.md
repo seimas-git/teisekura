@@ -254,7 +254,9 @@ Straipsnio dalies pakeitimai:
 
 1) verstis veikla su jonizuojančiosios spinduliuotės šaltiniais, kuriems taikomi nereguliuojamosios veiklos kriterijai;
 
-2) prekiauti, vežti ir saugoti jonizuojančiosios spinduliuotės generatorius;
+2) vežti ir saugoti jonizuojančiosios spinduliuotės generatorius;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1540](../../pakeitimai/2011/XI-1540.md), 2011-06-28, Žin., 2011, Nr. 91-4317 (2011-07-19), i. k. 1111010ISTA0XI-1540
 
 3) vežti radioaktyviąsias medžiagas nekontroliuojamose pakuotėse, nurodytose Lietuvos Respublikos tarptautinėse sutartyse, reglamentuojančiose pavojingų krovinių vežimą.
 
