@@ -97,13 +97,17 @@ Straipsnio dalies pakeitimai:
 
 1. Seimo priimti teisės aktai, išskyrus įstatymus, įsigalioja kitą dieną po jų paskelbimo „Valstybės žiniose“, jeigu pačiuose aktuose nenustatyta kita įsigaliojimo tvarka.
 
-2. Seimo nutarimas, kuriuo įvedama karo ar nepaprastoji padėtis, įsigalioja po to, kai jį pasirašo Seimo Pirmininkas ir jis oficialiai paskelbiamas visuomenės informavimo priemonėse.
+2. Seimo nutarimas, kuriuo skelbiama mobilizacija ar demobilizacija, įvedama karo ar nepaprastoji padėtis, įsigalioja po to, kai jį pasirašo Seimo Pirmininkas ir jis oficialiai paskelbiamas visuomenės informavimo priemonėse.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1420](../../pakeitimai/2011/XI-1420.md), 2011-05-26, Žin., 2011, Nr. 72-3471 (2011-06-14), i. k. 1111010ISTA0XI-1420
 
 8 straipsnis. Respublikos Prezidento dekretų įsigaliojimas
 
 1. Respublikos Prezidento dekretai įsigalioja kitą dieną po jų paskelbimo „Valstybės žiniose“, jeigu pačiuose dekretuose nenustatyta kita jų įsigaliojimo data.
 
-2. Respublikos Prezidento dekretas dėl karo ar nepaprastosios padėties įvedimo įsigalioja po jo paskelbimo visuomenės informavimo priemonėse.
+2. Respublikos Prezidento dekretas dėl mobilizacijos paskelbimo, karo ar nepaprastosios padėties įvedimo įsigalioja po jo paskelbimo visuomenės informavimo priemonėse.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1420](../../pakeitimai/2011/XI-1420.md), 2011-05-26, Žin., 2011, Nr. 72-3471 (2011-06-14), i. k. 1111010ISTA0XI-1420
 
 3. Respublikos Prezidento dekretas dėl Respublikos Prezidento pavadavimo įsigalioja nuo jo oficialaus paskelbimo „Valstybės žiniose“ ar kitose visuomenės informavimo priemonėse.
 Papildyta straipsnio dalimi:
@@ -367,3 +371,8 @@ Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-748](../../pakeitimai/2010/XI-748.md), 2010-04-13, Žin., 2010, Nr. 48-2298 (2010-04-27), i. k. 1101010ISTA00XI-748
 Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos įstatymo 12 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1420](../../pakeitimai/2011/XI-1420.md), 2011-05-26, Žin., 2011, Nr. 72-3471 (2011-06-14), i. k. 1111010ISTA0XI-1420
+Lietuvos Respublikos įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos įstatymo 7 ir 8 straipsnių pakeitimo įstatymas
