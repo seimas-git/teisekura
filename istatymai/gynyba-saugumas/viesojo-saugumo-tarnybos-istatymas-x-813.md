@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2006, Nr. 102-3935, i. k. 1061010ISTA000X-813
+
 LIETUVOS RESPUBLIKOS VIEŠOJO SAUGUMO TARNYBOS Į S T A T Y M A S
 2006 m. rugsėjo 19 d. Nr. X-813 Vilnius
 
@@ -10,7 +12,9 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Ekstremali situacija – padėtis, kuri atsiranda dėl gamtinių, techninių, ekologinių ar socialinių priežasčių ar karo veiksmų ir sukelia staigų didelį pavojų žmonių gyvybei ar sveikatai, turtui, gamtai arba lemia žmonių žūtį, sužalojimą ar didelius turtinius nuostolius.
+1. Ekstremalioji situacija – kaip ši sąvoka apibrėžta Lietuvos Respublikos civilinės saugos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 2. Ypatinga situacija – riaušės, masiniai neramumai, grupiniai veiksmai, kuriais pažeidžiama viešoji tvarka ar priešinamasi teisėsaugos pareigūnams, riaušės laisvės atėmimo vietoje ar grupinis pasipriešinimas laisvės atėmimo vietos administracijai, kai jų metu vyksta pogromai, padegimai, įkaitų grobimai ir kitokie tyčiniai veiksmai, taip pat laisvės atėmimo vietoje laikomų asmenų pabėgimas, įkaitų paėmimas ar kitokie tyčiniai veiksmai, šiurkščiai pažeidžiantys laisvės atėmimo vietų vidaus tvarką.
 
@@ -22,9 +26,15 @@ BENDROSIOS NUOSTATOS
 
 6. Sulaikymas – Tarnybos funkcijas atliekančio Tarnybos pareigūno veiksmai, kuriais fiziškai apribojama nusikalstamos veikos padarymu įtariamo asmens ar ją padariusio asmens, pabėgusio iš laisvės atėmimo vietos ar konvojavimo metu, taip pat atsisakančio įvykdyti teisėtą reikalavimą padėti ginklą ar kitą daiktą, kuriuo galima sužaloti žmogų, laisvė siekiant nutraukti neteisėtus veiksmus ir perduoti tą asmenį policijos ar kitų kompetentingų įstaigų pareigūnams.
 
+7. Tarnybos teritorija – valstybinės žemės sklypai, kuriuose įrengta stacionari kovinio mokymo ir pratybų infrastruktūra, vykdomas Tarnybos pareigūnų specialusis rengimas atkurti ir (ar) užtikrinti viešąją tvarką ypatingų ir ekstremaliųjų situacijų atvejais ir pratybos ginkluotųjų pajėgų sudėtyje ginti valstybę (krašto apsaugos tikslais).
+Papildyta straipsnio dalimi:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
+
 3 straipsnis. Tarnybos teisinė forma ir veiklos teisiniai pagrindai
 
-1. Tarnyba – Lietuvos Respublikos vidaus reikalų ministrui atskaitinga nuolatinės specialiosios parengties valstybės įstaiga, kurios paskirtis – atkurti ir (ar) užtikrinti viešąją tvarką ypatingų ir ekstremalių situacijų atvejais, o karo metu ginkluotųjų pajėgų sudėtyje ginti valstybę, taip pat atlikti kitas šio ir kitų įstatymų nustatytas funkcijas.
+1. Tarnyba – Lietuvos Respublikos vidaus reikalų ministrui atskaitinga nuolatinės specialiosios parengties valstybės įstaiga, kurios paskirtis – atkurti ir (ar) užtikrinti viešąją tvarką ypatingų ir ekstremaliųjų situacijų atvejais, o karo metu ginkluotųjų pajėgų sudėtyje ginti valstybę, taip pat atlikti kitas šio ir kitų įstatymų nustatytas funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 2. Tarnyba yra viešasis juridinis asmuo, turi antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
 
@@ -47,9 +57,13 @@ TARNYBOS UŽDAVINIAI IR FUNKCIJOS
 
 Tarnybos uždaviniai:
 
-1) atkurti ir (ar) užtikrinti viešąją tvarką ypatingų ir ekstremalių situacijų atvejais;
+1) atkurti ir (ar) užtikrinti viešąją tvarką ypatingų ir ekstremaliųjų situacijų atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
-2) pagal savo kompetenciją likviduoti pavojus žmonių gyvybei ar sveikatai, turtui ypatingų ir ekstremalių situacijų atvejais;
+2) pagal savo kompetenciją likviduoti pavojus žmonių gyvybei ar sveikatai, turtui ypatingų ir ekstremaliųjų situacijų atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 3) užtikrinti sulaikytųjų, suimtųjų ir nuteistųjų konvojavimo organizavimą ir vykdymą;
 
@@ -69,7 +83,9 @@ Tarnyba, įgyvendindama jai pavestus uždavinius:
 
 1) slopina riaušes, masinius neramumus, grupinius veiksmus, kuriais pažeidžiama viešoji tvarka ar priešinamasi teisėsaugos pareigūnams, riaušes laisvės atėmimo vietose ar grupinius pasipriešinimus laisvės atėmimo vietų administracijai, taip pat kitokius tyčinius veiksmus, šiurkščiai pažeidžiančius laisvės atėmimo vietų vidaus tvarką, išlaisvina įkaitus;
 
-2) ypatingų ir ekstremalių situacijų atvejais užkerta kelią veiksmams, keliantiems pavojų žmonių gyvybei ar sveikatai, turtui, gamtai arba šiurkščiai pažeidžiantiems viešąją tvarką ar laisvės atėmimo vietos vidaus tvarką;
+2) ypatingų ir ekstremaliųjų situacijų atvejais užkerta kelią veiksmams, keliantiems pavojų žmonių gyvybei ar sveikatai, turtui, gamtai arba šiurkščiai pažeidžiantiems viešąją tvarką ar laisvės atėmimo vietos vidaus tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 3) konvojuoja suimtuosius ir nuteistuosius į laisvės atėmimo vietas, iš vienos laisvės atėmimo vietos į kitą;
 
@@ -85,9 +101,13 @@ Tarnyba, įgyvendindama jai pavestus uždavinius:
 
 9) ginkluotųjų pajėgų sudėtyje gina valstybę karo metu;
 
-10) padeda likviduoti ekstremalias situacijas ir jų padarinius;
+10) padeda likviduoti ekstremaliąsias situacijas ir jų padarinius;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
-11) dalyvauja Jungtinių Tautų ir kitų tarptautinių organizacijų pajėgų misijose;
+11) dalyvauja Jungtinių Tautų, kitų tarptautinių organizacijų, Europos Sąjungos, užsienio valstybių operacijose ir misijose Lietuvos Respublikos Vyriausybės nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 12) bendradarbiauja su Lietuvos Respublikos ir užsienio valstybių teisėsaugos ir kitomis institucijomis ir įstaigomis, tarptautinėmis organizacijomis Tarnybos kompetencijos klausimais;
 
@@ -104,7 +124,9 @@ TARNYBOS STRUKTŪRA IR VALDYMAS
 
 2. Tarnybos struktūrą nustato vidaus reikalų ministras Tarnybos vado teikimu. Tarnybos struktūra turi būti tokia, kad būtų užtikrintas greitas ir tikslus Tarnybai pavestų funkcijų atlikimas.
 
-3. Tarnybos padalinius steigia, reorganizuoja, pertvarko ar likviduoja vidaus reikalų ministras Tarnybos vado teikimu. Tarnybos padaliniai turi būti dislokuoti taip, kad būtų užtikrintas Tarnybos pareigūnų atvykimas į ypatingos ar ekstremalios situacijos vietą ne vėliau kaip per 2 valandas nuo vidaus reikalų ministro įsakymo dėl Tarnybos pareigūnų panaudojimo ypatingai ar ekstremaliai situacijai likviduoti priėmimo momento.
+3. Tarnybos padalinius steigia, reorganizuoja, pertvarko ar likviduoja vidaus reikalų ministras Tarnybos vado teikimu. Tarnybos padaliniai turi būti dislokuoti taip, kad būtų užtikrintas Tarnybos pareigūnų atvykimas į ypatingos ar ekstremaliosios situacijos vietą ne vėliau kaip per 2 valandas nuo vidaus reikalų ministro įsakymo dėl Tarnybos pareigūnų panaudojimo ypatingai ar ekstremaliajai situacijai likviduoti priėmimo momento.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 9 straipsnis. Tarnybos vadovai
 
@@ -138,7 +160,9 @@ IV SKYRIUS  TARNYBOS PAREIGŪNŲ TEISĖS IR PAREIGOS
 
 9) apžiūrėti asmenį, jeigu pagrįstai mano, kad jis turi daiktų, kuriais gali susižaloti, sužaloti kitą asmenį ar Tarnybos pareigūną;
 
-10) persekiodamas konvojavimo metu ar iš laisvės atėmimo vietos pabėgusį asmenį arba nusikalstamos veikos padarymu įtariamą asmenį, taip pat siekdamas užkirsti kelią daromai nusikalstamai veikai, bet kuriuo paros laiku įeiti į fiziniams ir juridiniams asmenims priklausančias gyvenamąsias ar negyvenamąsias patalpas, teritorijas, sustabdyti ir patekti į transporto priemones. Atsisakius paklusti, Tarnybos pareigūnas turi teisę visomis įmanomomis priemonėmis atidaryti patalpas ir transporto priemones. Ši teisė taip pat suteikiama ekstremalių situacijų atvejais. Apie tokius veiksmus per 24 valandas turi būti pranešta prokurorui;
+10) persekiodamas konvojavimo metu ar iš laisvės atėmimo vietos pabėgusį asmenį arba nusikalstamos veikos padarymu įtariamą asmenį, taip pat siekdamas užkirsti kelią daromai nusikalstamai veikai, bet kuriuo paros laiku įeiti į fiziniams ir juridiniams asmenims priklausančias gyvenamąsias ar negyvenamąsias patalpas, teritorijas, sustabdyti ir patekti į transporto priemones. Atsisakius paklusti, Tarnybos pareigūnas turi teisę visomis įmanomomis priemonėmis atidaryti patalpas ir transporto priemones. Ši teisė taip pat suteikiama ekstremaliųjų situacijų atvejais. Apie tokius veiksmus per 24 valandas turi būti pranešta prokurorui;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 11) persekiodamas konvojavimo metu ar iš laisvės atėmimo vietos pabėgusį asmenį arba administracinio teisės pažeidimo ar nusikalstamos veikos padarymu įtariamą asmenį, veždamas asmenį, kuriam būtina neatidėliotina medicinos pagalba, į sveikatos priežiūros įstaigą ar kitais neatidėliotinais atvejais nekliudomai naudotis visomis transporto priemonėmis, priklausančiomis fiziniams ar juridiniams asmenims, išskyrus diplomatinių ir konsulinių įstaigų transporto priemones;
 
@@ -156,7 +180,9 @@ IV SKYRIUS  TARNYBOS PAREIGŪNŲ TEISĖS IR PAREIGOS
 
 3) suteikti neatidėliotiną medicinos ar kitą būtiną pagalbą nukentėjusiam ar bejėgiškos būklės asmeniui;
 
-4) imtis visų galimų priemonių žmonėms, turtui ir gamtai gelbėti ypatingų ir ekstremalių situacijų atvejais;
+4) imtis visų galimų priemonių žmonėms, turtui ir gamtai gelbėti ypatingų ir ekstremaliųjų situacijų atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 5) laikyti paslaptyje konfidencialaus pobūdžio informaciją, jeigu kitko nereikalauja tarnybinės pareigos.
 
@@ -256,17 +282,23 @@ V SKYRIUS
 3. Tarnybos pareigūnas turi teisę panaudoti psichinę ar fizinę prievartą, specialiąsias priemones, jeigu sulaikomas ar sulaikytas asmuo bando panaudoti prievartą arba artinasi prie Tarnybos pareigūno ir neklauso jo reikalavimo laikytis nurodyto atstumo, arba kėsinasi atimti iš Tarnybos pareigūno šaunamąjį ginklą. Jeigu panaudotos prievartos priemonės yra neveiksmingos arba jas panaudoti neįmanoma dėl asmens intensyviai daromų veiksmų, o delsimas kelia grėsmę Tarnybos pareigūno gyvybei, Tarnybos pareigūnas gali panaudoti šaunamąjį ginklą.
 
 VI SKYRIUS
-TARNYBOS VEIKLOS ORGANIZAVIMAS YPATINGŲ IR EKSTREMALIŲ SITUACIJŲ METU
+TARNYBOS VEIKLOS ORGANIZAVIMAS YPATINGŲ IR EKSTREMALIŲJŲ SITUACIJŲ METU
 
-17 straipsnis. Tarnybos veiklos organizavimas ypatingų ir ekstremalių situacijų metu
+Pakeistas skyriaus pavadinimas:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
-1. Tarnybos pareigūnai gali būti siunčiami ypatingos ar ekstremalios situacijos likviduoti tik vidaus reikalų ministro įsakymu.
+17 straipsnis. Tarnybos pajėgų panaudojimas ir siuntimas likviduoti ypatingos situacijos
 
-2. Ypatingos ar ekstremalios situacijos metu Tarnybos pareigūnams, pasiųstiems į ypatingos ar ekstremalios situacijos vietą (toliau – Tarnybos pajėgos), tiesiogiai vadovauja Tarnybos vadas arba jo įgaliotas Tarnybos pareigūnas (toliau – operacijos vadovas).
+Tarnybos pajėgos gali būti siunčiamos likviduoti ypatingos situacijos tik vidaus reikalų ministro įsakymu ir jos panaudojamos ypatingai situacijai likviduoti vidaus reikalų ministro nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 18 straipsnis. Vadovavimas ypatingos situacijos likvidavimui
 
-1. Operacijos vadovas tiesiogiai vadovauja Tarnybos pajėgoms, dalyvaujančioms likviduojant ypatingą situaciją. Operacijos vadovas nustato ypatingos situacijos likvidavimo tvarką, būdus, priemones, veiksmų mastą.
+1. Tarnybos pajėgoms, dalyvaujančioms likviduojant ypatingą situaciją, vadovauja Tarnybos vadas arba jo įgaliotas Tarnybos pareigūnas (toliau – operacijos vadovas). Operacijos vadovas nustato ypatingos situacijos likvidavimo tvarką, būdus, priemones, veiksmų mastą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 2. Operacijos vadovo ir kitų Tarnybos pareigūnų nurodymai ypatingos situacijos metu yra privalomi. Duodamas nurodymus, operacijos vadovas privalo atsižvelgti į jo vadovaujamų pajėgų kompetenciją ir veiklos specifiką. Ypatingos situacijos metu niekas negali trukdyti operacijos vadovo ar kitų Tarnybos pareigūnų veiksmams. Operacijos vadovo nurodymus turi teisę atšaukti tik pats operacijos vadovas, Tarnybos vadas ar vidaus reikalų ministras.
 
@@ -274,18 +306,34 @@ TARNYBOS VEIKLOS ORGANIZAVIMAS YPATINGŲ IR EKSTREMALIŲ SITUACIJŲ METU
 
 4. Operacijos vadovas atsako už ypatingos situacijos likvidavimą ir už Tarnybos pareigūnų saugumą.
 
-19 straipsnis. Tarnybos pajėgų pasitelkimas ekstremalių situacijų metu
+19 straipsnis. Tarnybos pajėgų pasitelkimas ekstremaliųjų situacijų metu
 
-Tarnybos pajėgų pasitelkimą ekstremalių situacijų metu reglamentuoja įstatymai ir kiti teisės aktai.
+Tarnybos pajėgų pasitelkimą ekstremaliųjų situacijų metu reglamentuoja įstatymai ir kiti teisės aktai.
+
+Straipsnio pakeitimai:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 VII SKYRIUS
 TARNYBOS FINANSAVIMAS, MATERIALINIS APRŪPINIMAS IR VEIKLOS KONTROLĖ
 
-20 straipsnis. Tarnybos finansavimas
+20 straipsnis. Tarnybos finansavimas ir materialinis aprūpinimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 1. Tarnyba finansuojama iš Lietuvos Respublikos valstybės biudžeto.
 
 2. Tarnybai finansuoti gali būti naudojamos ir kitos teisės aktų nustatyta tvarka gautos lėšos.
+
+3. Tarnyba aprūpinama materialinėmis ir techninėmis priemonėmis iš jai finansuoti skirtų asignavimų.
+Papildyta straipsnio dalimi:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
+
+201 straipsnis. Tarnybos teritorija
+
+Valstybinės žemės sklypų, sudarančių Tarnybos teritoriją, plotus ir jų ribas tvirtina Vyriausybė, o patekimo į Tarnybos teritoriją ir buvimo joje vidaus tvarką nustato Tarnybos vadas.
+
+Papildyta straipsniu:
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
 
 21 straipsnis. Tarnybos veiklos kontrolė
 
@@ -319,3 +367,10 @@ Vyriausybė per 6 mėnesius nuo šio įstatymo įsigaliojimo:
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1504](../../pakeitimai/2011/XI-1504.md), 2011-06-22, Žin., 2011, Nr. 86-4146 (2011-07-13), i. k. 1111010ISTA0XI-1504
+Lietuvos Respublikos viešojo saugumo tarnybos įstatymo 2, 3, 6, 7, 8, 10, 11, 17, 18, 19, 20 straipsnių pakeitimo ir papildymo, VI skyriaus pavadinimo pakeitimo ir Įstatymo papildymo 20-1 straipsniu įstatymas
