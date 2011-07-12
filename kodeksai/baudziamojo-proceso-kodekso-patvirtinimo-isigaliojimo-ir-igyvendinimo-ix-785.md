@@ -650,6 +650,8 @@ straipsnis. Teismas
 1.
 Teismai yra Lietuvos Aukščiausiasis Teismas, Lietuvos apeliacinis teismas, apygardos
 teismas, apylinkės teismas.
+2 dalies
+redakcija iki 2011-10-01
 2.
 Teismas yra: apylinkės teismo teisėjas ar apylinkės teismo teisėjų kolegija,
 apygardos teismo teisėjas ar apygardos teismo Baudžiamųjų bylų skyriaus teisėjų
@@ -660,10 +662,27 @@ Aukščiausiojo Teismo Baudžiamųjų bylų skyriaus plenarinė sesija, nagrinė
 ir priimantys sprendimus šiame Kodekse numatytais klausimais. Bylos teisėjams
 paskirstomos ir teisėjų kolegijos sudaromos laikantis nustatytos bylų
 paskirstymo ir teisėjų kolegijų sudarymo tvarkos.
+2 dalies
+redakcija nuo 2011-10-01
+2. Teismas
+yra: apylinkės teismo teisėjas ar apylinkės teismo teisėjų kolegija, apygardos
+teismo teisėjas ar apygardos teismo Baudžiamųjų bylų skyriaus teisėjų kolegija,
+Lietuvos apeliacinio teismo teisėjas ar šio teismo Baudžiamųjų bylų skyriaus
+teisėjų kolegija, apygardos teismo ar Lietuvos apeliacinio teismo mišri
+Baudžiamųjų bylų skyriaus ir Civilinių bylų skyriaus trijų teisėjų kolegija,
+Lietuvos Aukščiausiojo Teismo Baudžiamųjų bylų skyriaus trijų ar išplėstinė
+septynių teisėjų kolegija arba Lietuvos Aukščiausiojo Teismo Baudžiamųjų bylų
+skyriaus plenarinė sesija, arba mišri Lietuvos Aukščiausiojo Teismo Baudžiamųjų
+bylų skyriaus ir Civilinių bylų skyriaus trijų ar išplėstinė septynių teisėjų
+kolegija, arba Lietuvos Aukščiausiojo Teismo plenarinė sesija, nagrinėjantys ir
+priimantys sprendimus šiame Kodekse numatytais klausimais. Bylos teisėjams
+paskirstomos ir teisėjų kolegijos sudaromos laikantis nustatytos bylų
+paskirstymo ir teisėjų kolegijų sudarymo tvarkos.
 Straipsnio
 pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 [Nr. XI-1478](../pakeitimai/2011/XI-1478.md), 2011-06-21, Žin., 2011, Nr. 81-3965 (2011-07-05)
+[Nr. XI-1481](../pakeitimai/2011/XI-1481.md), 2011-06-21, Žin., 2011, Nr. 85-4127 (2011-07-13)
 
 41
 straipsnis. Teismo baudžiamasis įsakymas
@@ -730,9 +749,9 @@ kol jo kaltumas neįrodytas šio Kodekso nustatyta tvarka ir nepripažintas
 7. Kiekvienas
 nusikalstamos veikos padarymu įtariamas ar kaltinamas asmuo turi teisę, kad jam
 suprantama kalba būtų skubiai ir nuodugniai pranešta apie jam pareikšto
-kaltinimo pobūdį bei pagrindą, turėti pakankamai laiko bei galimybių
-pasirengti gynybai, pats apklausti liudytojus arba prašyti, kad liudytojai būtų
-apklausti, nemokamai naudotis vertėjo paslaugomis, jeigu nesupranta ar nekalba
+kaltinimo pobūdį bei pagrindą, turėti pakankamai laiko bei galimybių pasirengti
+gynybai, pats apklausti liudytojus arba prašyti, kad liudytojai būtų apklausti,
+nemokamai naudotis vertėjo paslaugomis, jeigu nesupranta ar nekalba
 lietuviškai.
 8. Kiekvienas
 nusikalstamos veikos padarymu įtariamas ar kaltinamas asmuo gali gintis pats
@@ -794,9 +813,10 @@ jeigu vieno iš jų gynybos interesai prieštarauja kito gynybos interesams.
 pavedimu gynėju gali būti advokato padėjėjas, jeigu tam neprieštarauja
 ginamasis. Advokato padėjėjas negali būti gynėju nagrinėjant teisme bylą dėl
 sunkaus ar labai sunkaus nusikaltimo.
-3. Vienas asmuo gali turėti kelis gynėjus. Tais
-atvejais, kai įtariamasis ar kaltinamasis turi kelis gynėjus ir bent vienas iš
-jų atvyksta dalyvauti procese, procesas gali vykti.
+3. Vienas asmuo
+gali turėti kelis gynėjus. Tais atvejais, kai įtariamasis ar kaltinamasis turi
+kelis gynėjus ir bent vienas iš jų atvyksta
+dalyvauti procese, procesas gali vykti.
 
 48
 straipsnis. Gynėjo teisės ir pareigos
@@ -807,8 +827,8 @@ su įtariamojo sulaikymo protokolu;
 2) dalyvauti
 įtariamojo apklausose;
 3) matytis su
-sulaikytu arba suimtu įtariamuoju be pašaliečių. Šių pasimatymų skaičius ir
-trukmė neribojami;
+sulaikytu arba suimtu įtariamuoju be
+pašaliečių. Šių pasimatymų skaičius ir trukmė neribojami;
 4) dalyvauti
 veiksmuose, kurie atliekami su įtariamuoju, taip pat įtariamojo arba jo gynėjo
 prašymu atliekamuose veiksmuose;
@@ -817,11 +837,11 @@ tyrimo pareigūno, prokuroro ar teisėjo leidimu dalyvauti bet kokiuose kituose
 įrodymų rinkimo veiksmuose;
 6)
 savarankiškai rinkti gynybai reikalingus duomenis, kuriuos gynėjas gali gauti
-nesinaudodamas procesinėmis prievartos
-priemonėmis: gauti iš įmonių, įstaigų ir organizacijų bei asmenų gynybai
-reikalingus dokumentus ir daiktus, kalbėtis su asmenimis apie jiems žinomas
-įvykio aplinkybes, apžiūrėti ir fotografuoti įvykio vietą, transporto priemones ar kitaip fiksuoti gynybai reikalingą
-informaciją;
+nesinaudodamas procesinėmis prievartos priemonėmis: gauti iš įmonių, įstaigų ir
+organizacijų bei asmenų gynybai reikalingus
+dokumentus ir daiktus, kalbėtis su asmenimis apie jiems žinomas įvykio
+aplinkybes, apžiūrėti ir fotografuoti įvykio vietą, transporto priemones ar
+kitaip fiksuoti gynybai reikalingą informaciją;
 7) ikiteisminio
 tyrimo metu susipažinti su proceso veiksmų dokumentais šio Kodekso nustatytais
 atvejais ir tvarka;
@@ -844,8 +864,7 @@ teismui; be svarbios priežasties neatvykusiam gynėjui gali būti skiriama šio
 Kodekso 163 straipsnyje numatyta bauda;
 3) laikytis
 įstatymų nustatytos proceso veiksmų ir teismo posėdžio tvarkos, vykdyti
-teisėtus ikiteisminio tyrimo pareigūno, prokuroro, teisėjo ir teismo
-reikalavimus;
+teisėtus ikiteisminio tyrimo pareigūno, prokuroro, teisėjo ir teismo reikalavimus;
 4) saugoti
 profesinę paslaptį; advokatas ir jo padėjėjas neturi teisės paskelbti žinių,
 kurias sužinojo vykdydami gynėjo pareigas;
@@ -879,8 +898,9 @@ teismas privalo išaiškinti įtariamajam ir kaltinamajam jo teisę turėti gyn�
 nuo sulaikymo ar pirmosios apklausos momento ir suteikti galimybę šia teise
 pasinaudoti. Dėl įtariamojo ar kaltinamojo prašymo turėti gynėją arba dėl
 gynėjo atsisakymo surašomas protokolas.
-2. Įtariamasis, kaltinamasis ir nuteistasis turi teisę
-pasirinkti ir pasikviesti sau tinkamą gynėją. Įtariamojo, kaltinamojo ar
+2. Įtariamasis,
+kaltinamasis ir nuteistasis turi teisę pasirinkti ir pasikviesti sau tinkamą
+gynėją. Įtariamojo, kaltinamojo ar
 nuteistojo pavedimu gynėją gali pakviesti jų atstovai pagal įstatymą arba kiti
 asmenys, kuriems įtariamasis, kaltinamasis ar nuteistasis tai paveda.
 3. Jei
@@ -894,15 +914,15 @@ atvejais, kai įtariamojo, kaltinamojo ar nuteistojo pasirinktas gynėjas daugia
 kaip tris dienas iš eilės negali dalyvauti procese, ikiteisminio tyrimo
 pareigūnas, prokuroras ir teisėjas turi teisę pasiūlyti įtariamajam,
 kaltinamajam ar nuteistajam pasikviesti kitą gynėją, o jei šie to nepadaro,
-privalo šio straipsnio 3 dalyje nustatyta tvarka paskirti gynėją. Jeigu įtariamojo,
-kaltinamojo ar nuteistojo pasirinktas gynėjas negali per šešias valandas
-atvykti dalyvauti pirmojoje apklausoje arba apklausoje dėl suėmimo pagrįstumo,
-ikiteisminio tyrimo pareigūnas, prokuroras ar teismas turi teisę pasiūlyti
-įtariamajam, kaltinamajam ar nuteistajam į šią apklausą pasikviesti kitą
-gynėją, o jei šie to nepadaro, privalo šio straipsnio 3 dalyje nustatyta tvarka
-paskirti gynėją. Pagal šią dalį gynėjas yra paskiriamas neatsižvelgiant į
-ginamojo norus turėti konkretų advokatą. Naujo gynėjo paskyrimas netrukdo bylos
-procese dalyvauti asmens anksčiau pasirinktam gynėjui.
+privalo šio straipsnio 3 dalyje nustatyta tvarka paskirti gynėją. Jeigu
+įtariamojo, kaltinamojo ar nuteistojo pasirinktas gynėjas negali per šešias
+valandas atvykti dalyvauti pirmojoje apklausoje arba apklausoje dėl suėmimo
+pagrįstumo, ikiteisminio tyrimo pareigūnas, prokuroras ar teismas turi teisę
+pasiūlyti įtariamajam, kaltinamajam ar nuteistajam į šią apklausą pasikviesti
+kitą gynėją, o jei šie to nepadaro, privalo šio straipsnio 3 dalyje nustatyta
+tvarka paskirti gynėją. Pagal šią dalį gynėjas yra paskiriamas neatsižvelgiant
+į ginamojo norus turėti konkretų advokatą. Naujo gynėjo paskyrimas netrukdo
+bylos procese dalyvauti asmens anksčiau pasirinktam gynėjui.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 [Nr. X-81](../pakeitimai/2005/X-81.md), 2005-01-20,
@@ -978,16 +998,16 @@ kuriuo proceso metu vėl turėti gynėją.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 
-TREČIASIS
-SKIRSNIS
+TREČIASIS SKIRSNIS
 Atstovavimas
 
 53
 straipsnis. Atstovai pagal įstatymą
 1. Įtariamojo,
-kaltinamojo, nuteistojo arba nukentėjusiojo atstovai pagal įstatymą gali dalyvauti procese ir ginti savo atstovaujamų proceso
-dalyvių interesus, jeigu šie yra nepilnamečiai arba nustatyta tvarka pripažinti
-neveiksniais, išskyrus atvejus, kai tai prieštarautų nepilnamečio ar
+kaltinamojo, nuteistojo arba nukentėjusiojo atstovai pagal įstatymą gali
+dalyvauti procese ir ginti savo atstovaujamų proceso dalyvių interesus, jeigu
+šie yra nepilnamečiai arba nustatyta tvarka
+pripažinti neveiksniais, išskyrus atvejus, kai tai prieštarautų nepilnamečio ar
 neveiksnaus asmens interesams.
 2. Atstovais
 pagal įstatymą gali būti nepilnamečio arba neveiksnaus įtariamojo, kaltinamojo,
@@ -1018,21 +1038,21 @@ Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
 54
-straipsnis. Atstovo pagal įstatymą teisės ir pareigos
+straipsnis. Atstovo pagal įstatymą teisės ir
+pareigos
 1. Atstovas
 pagal įstatymą turi teisę dalyvauti atliekant proceso veiksmus, kuriuose
-dalyvauja jo atstovaujamas asmuo, ir padėti šiam asmeniui pasinaudoti įstatymų
-suteiktomis teisėmis. Jeigu atstovaujamas asmuo yra suimtas, atstovas pagal
-įstatymą gali su juo pasimatyti ikiteisminio
+dalyvauja jo atstovaujamas asmuo, ir padėti
+šiam asmeniui pasinaudoti įstatymų suteiktomis teisėmis. Jeigu atstovaujamas
+asmuo yra suimtas, atstovas pagal įstatymą gali su juo pasimatyti ikiteisminio
 tyrimo pareigūno, prokuroro, teisėjo leidimu.
 2. Atstovas
-pagal įstatymą šaukiamas privalo atvykti pas ikiteisminio tyrimo pareigūną,
-prokurorą, teisėją ir į teismą, ikiteisminio tyrimo ir nagrinėjimo teisme metu
-laikytis nustatytos tvarkos.
+pagal įstatymą šaukiamas privalo atvykti pas
+ikiteisminio tyrimo pareigūną, prokurorą, teisėją ir į teismą, ikiteisminio
+tyrimo ir nagrinėjimo teisme metu laikytis nustatytos tvarkos.
 3. Atstovas
-pagal įstatymą gali būti apklaustas kaip liudytojas, taip pat įtraukiamas į
-procesą kaip civilinis atsakovas. Šiais atvejais jis turi ir liudytojo ar
-civilinio atsakovo teises bei pareigas.
+pagal įstatymą gali būti apklaustas kaip liudytojas, taip pat įtraukiamas į procesą kaip civilinis atsakovas. Šiais
+atvejais jis turi ir liudytojo ar civilinio atsakovo teises bei pareigas.
 
 55 straipsnis.
 Įgaliotieji atstovai
@@ -1068,9 +1088,9 @@ Straipsnio pakeitimai:
 straipsnis. Atstovo teisės ir pareigos
 1. Įgaliotasis atstovas
 turi tas pačias teises kaip jo atstovaujamas proceso dalyvis.
-2.
-Nukentėjusiojo atstovas turi teisę dalyvauti nukentėjusiojo apklausose bei
-visuose nukentėjusiojo prašymu atliekamuose proceso veiksmuose.
+2. Nukentėjusiojo
+atstovas turi teisę dalyvauti nukentėjusiojo apklausose bei visuose
+nukentėjusiojo prašymu atliekamuose proceso veiksmuose.
 3. Įgaliotasis
 atstovas privalo teikti atstovaujamam asmeniui teisinę pagalbą, atstovauti jo
 teisėms ir teisėtiems interesams; šaukiamas atvykti pas ikiteisminio tyrimo
@@ -1118,8 +1138,9 @@ teisėjas negali dalyvauti procese ar pakartotinai nagrinėti tą pačią bylą:
 tame procese dalyvavo kaip ikiteisminio tyrimo pareigūnas, prokuroras ar
 gynėjas;
 2) jeigu jis
-sprendė įtariamojo suėmimo ar suėmimo pratęsimo klausimą, sankcionavo procesinių prievartos priemonių taikymą arba
-nagrinėjo proceso dalyvių skundus toje pačioje byloje;
+sprendė įtariamojo suėmimo ar suėmimo pratęsimo klausimą, sankcionavo
+procesinių prievartos priemonių taikymą arba nagrinėjo proceso dalyvių skundus
+toje pačioje byloje;
 3) jeigu jis
 priėmė nuosprendį pirmosios instancijos teisme, negali nagrinėti tą pačią bylą
 apeliacine tvarka ir kasacine tvarka, taip pat iš naujo nagrinėti tą bylą
@@ -1162,9 +1183,8 @@ tvarka tokia:
 pareikštą nušalinimą šiam nedalyvaujant svarsto kiti teisėjai. Jeigu balsai
 pasidalija pusiau, teisėjas laikomas nušalintu;
 2) dėl keliems
-teisėjams ar visai teisėjų kolegijai
-pareikšto nušalinimo nusprendžia tą bylą nagrinėjanti teisėjų kolegija paprasta
-balsų dauguma;
+teisėjams ar visai teisėjų kolegijai pareikšto nušalinimo nusprendžia tą bylą
+nagrinėjanti teisėjų kolegija paprasta balsų dauguma;
 3) teisėjai,
 kuriems pareikštas nušalinimas, turi teisę viešai pasisakyti dėl šio
 nušalinimo;
@@ -1195,8 +1215,7 @@ raštu.
 3. Dėl vertėjo, eksperto ar specialisto nušalinimo
 nusprendžia ikiteisminį tyrimą atliekantis ikiteisminio tyrimo pareigūnas ar
 prokuroras. Dėl nušalinimo nusprendžiama per įmanomai trumpiausią laiką. Jeigu
-nušalinimas atmetamas, priimamas nutarimas, kuris pareiškėjui paskelbiamas
-pasirašytinai.
+nušalinimas atmetamas, priimamas nutarimas, kuris pareiškėjui paskelbiamas pasirašytinai.
 4. Dėl
 ikiteisminio tyrimo pareigūno nušalinimo nusprendžia prokuroras. Dėl prokuroro
 nušalinimo nusprendžia ikiteisminio tyrimo teisėjas. Ikiteisminio tyrimo
@@ -1207,8 +1226,8 @@ dienas išspręsti pareikšto nušalinimo klausimą. Jeigu nušalinimas atmetama
 prokuroras priima nutarimą, o ikiteisminio tyrimo teisėjas – nutartį.
 Šie dokumentai pareiškėjui paskelbiami pasirašytinai.
 5. Dėl
-ikiteisminio tyrimo teisėjo nušalinimo nusprendžia apylinkės teismo pirmininkas šio straipsnio 4 dalyje nustatyta
-tvarka.
+ikiteisminio tyrimo teisėjo nušalinimo nusprendžia apylinkės teismo pirmininkas
+šio straipsnio 4 dalyje nustatyta tvarka.
 6. Pareiškimo
 dėl nušalinimo padavimas proceso nesustabdo.
 
@@ -1245,15 +1264,14 @@ straipsnyje nustatyta tvarka.
 ikiteisminio tyrimo pareigūną, dėl kurio proceso veiksmų ar nutarimų
 skundžiamasi. Skundai gali būti tiek rašytiniai, tiek žodiniai. Dėl žodinių
 skundų ikiteisminio tyrimo pareigūnas ar prokuroras surašo protokolą. Jį
-pasirašo pareiškėjas ir skundą priėmęs ikiteisminio tyrimo pareigūnas ar
-prokuroras.
+pasirašo pareiškėjas ir skundą priėmęs ikiteisminio tyrimo pareigūnas ar prokuroras.
 3. Ikiteisminio
 tyrimo pareigūnas gautą skundą kartu su savo paaiškinimais privalo per vieną
 dieną nuo skundo gavimo perduoti prokurorui.
-4. Skundo padavimas
-iki jo išsprendimo nesustabdo skundžiamo veiksmo ar nutarimo vykdymo, išskyrus
-atvejus, jeigu tai padaryti pripažįsta esant reikalinga pats ikiteisminio
-tyrimo pareigūnas arba prokuroras.
+4. Skundo
+padavimas iki jo išsprendimo nesustabdo skundžiamo veiksmo ar nutarimo vykdymo,
+išskyrus atvejus, jeigu tai padaryti pripažįsta esant reikalinga pats
+ikiteisminio tyrimo pareigūnas arba prokuroras.
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
@@ -1261,15 +1279,14 @@ Straipsnio pakeitimai:
 straipsnis. Prokuroro proceso veiksmų ir nutarimų apskundimas
 1. Prokuroro
 proceso veiksmus ir nutarimus proceso dalyviai arba asmenys, kuriems taikytos
-procesinės prievartos priemonės, gali
-apskųsti aukštesniajam prokurorui. Jei aukštesnysis prokuroras atsisako
-patenkinti skundą, šis jo nutarimas gali būti skundžiamas ikiteisminio tyrimo
-teisėjui.
+procesinės prievartos priemonės, gali apskųsti aukštesniajam prokurorui. Jei
+aukštesnysis prokuroras atsisako patenkinti
+skundą, šis jo nutarimas gali būti skundžiamas ikiteisminio tyrimo teisėjui.
 2. Skundas
-paduodamas aukštesniajam prokurorui tiesiogiai arba per prokurorą, dėl kurio veiksmų ar nutarimų
-skundžiamasi. Skundai gali būti tiek rašytiniai, tiek žodiniai. Dėl žodinių
-skundų prokuroras surašo protokolą. Jį pasirašo pareiškėjas ir skundą priėmęs
-prokuroras.
+paduodamas aukštesniajam prokurorui tiesiogiai arba per prokurorą, dėl kurio
+veiksmų ar nutarimų skundžiamasi. Skundai gali būti tiek rašytiniai, tiek
+žodiniai. Dėl žodinių skundų prokuroras
+surašo protokolą. Jį pasirašo pareiškėjas ir skundą priėmęs prokuroras.
 3. Skundo
 padavimas iki jo išsprendimo nesustabdo skundžiamo veiksmo ar nutarimo vykdymo,
 išskyrus atvejus, jeigu tai padaryti pripažįsta esant reikalinga prokuroras.
@@ -1290,10 +1307,10 @@ Straipsnio pakeitimai:
 
 64 straipsnis. Skundų dėl ikiteisminio
 tyrimo pareigūno ar prokuroro proceso veiksmų ir nutarimų išsprendimas
-1. Skundai dėl ikiteisminio
-tyrimo pareigūno ar prokuroro proceso veiksmų ir nutarimų gali būti
-paduodami, kol vyksta ikiteisminis tyrimas, išskyrus šiame Kodekse numatytus
-atvejus.
+1. Skundai dėl
+ikiteisminio tyrimo pareigūno ar prokuroro proceso veiksmų ir nutarimų
+gali būti paduodami, kol vyksta ikiteisminis tyrimas, išskyrus šiame Kodekse
+numatytus atvejus.
 
 Dalies redakcija
 iki  2011-09-01
@@ -1308,15 +1325,16 @@ Dalies redakcija
 nuo 2011-09-01
 2.
 Prokuroras ir ikiteisminio tyrimo teisėjas per dešimt dienų nuo skundo ir jam išnagrinėti reikiamos medžiagos
-gavimo privalo skundą išnagrinėti ir priimti
-nutarimą ar nutartį. Jei skundas patenkinamas, nutarime ar nutartyje nurodomi
+gavimo privalo skundą išnagrinėti ir priimti nutarimą ar nutartį. Jei skundas
+patenkinamas, nutarime ar nutartyje nurodomi
 ikiteisminio tyrimo pareigūno ar prokuroro padaryti pažeidimai ir pasiūloma
-juos pašalinti, jei skundas atmetamas, – motyvai, dėl kurių skundas pripažintas nepagrįstu ir atmestas.
+juos pašalinti, jei skundas atmetamas, – motyvai, dėl kurių skundas pripažintas
+nepagrįstu ir atmestas.
 
 3. Nagrinėdami
-skundą, prokuroras ir ikiteisminio tyrimo teisėjas turi teisę susipažinti su
-ikiteisminio tyrimo dokumentais ir pareikalauti ikiteisminio tyrimo pareigūno
-ar prokuroro paaiškinimų, jeigu jie nebuvo
+skundą, prokuroras ir ikiteisminio tyrimo teisėjas
+turi teisę susipažinti su ikiteisminio tyrimo dokumentais ir pareikalauti
+ikiteisminio tyrimo pareigūno ar prokuroro paaiškinimų, jeigu jie nebuvo
 pateikti anksčiau.
 4. Ikiteisminio
 tyrimo teisėjui nagrinėjant skundą, gali būti rengiamas posėdis, į kurį turi
@@ -1365,10 +1383,10 @@ užsienio valstybių įstaigomis ir tarptautinėmis organizacijomis
 teismų ir prokuratūros susižinojimo su užsienio valstybių įstaigomis ir
 tarptautinėmis organizacijomis tvarka
 1. Lietuvos
-Respublikos teismų ir prokuratūros susižinojimo su užsienio valstybių įstaigomis
-ir tarptautinėmis organizacijomis tvarką, taip pat šių įstaigų ir organizacijų
-prašymų vykdymo tvarką nustato šis Kodeksas ir Lietuvos Respublikos
-tarptautinės sutartys.
+Respublikos teismų ir prokuratūros susižinojimo su užsienio valstybių
+įstaigomis ir tarptautinėmis organizacijomis tvarką, taip pat šių įstaigų ir
+organizacijų prašymų vykdymo tvarką nustato šis Kodeksas ir Lietuvos
+Respublikos tarptautinės sutartys.
 2. Lietuvos
 Respublikos teismai ir prokuratūra prašymus užsienio valstybių įstaigoms ir
 tarptautinėms organizacijoms siunčia per Lietuvos Respublikos teisingumo
@@ -1447,22 +1465,25 @@ Respublikos generalinė prokuratūra arba Lietuvos Respublikos teisingumo
 ministerija kreipiasi į užsienio valstybės įstaigą prašydama išduoti Lietuvos
 Respublikos pilietį arba kitą asmenį, jeigu pradėtas jo baudžiamasis
 persekiojimas arba priimtas apkaltinamasis nuosprendis.
-2. Lietuvos Respublikos prašyme išduoti asmenį nurodoma:
-įtariamojo (kaltinamojo, nuteistojo) pavardė, vardas, gimimo metai, asmens
-kodas, pilietybė; padarytos nusikalstamos veikos aplinkybės; Lietuvos
-Respublikos baudžiamojo kodekso straipsnio, numatančio padarytą nusikalstamą veiką, tekstas; įtariamojo
-(kaltinamojo, nuteistojo) išorės požymiai. Prie prašymo pridedama prašomo
-išduoti asmens nuotrauka, į užsienio kalbą išverstas ir reikiamai patvirtintas
-nuosprendžio nuorašas, taip pat kiti Lietuvos Respublikos tarptautinėse sutartyse numatyti dokumentai.
+2. Lietuvos
+Respublikos prašyme išduoti asmenį nurodoma: įtariamojo (kaltinamojo,
+nuteistojo) pavardė, vardas, gimimo metai,
+asmens kodas, pilietybė; padarytos nusikalstamos veikos aplinkybės; Lietuvos
+Respublikos baudžiamojo kodekso straipsnio, numatančio padarytą nusikalstamą
+veiką, tekstas; įtariamojo (kaltinamojo, nuteistojo) išorės požymiai. Prie
+prašymo pridedama prašomo išduoti asmens
+nuotrauka, į užsienio kalbą išverstas ir reikiamai patvirtintas nuosprendžio
+nuorašas, taip pat kiti Lietuvos Respublikos tarptautinėse sutartyse numatyti
+dokumentai.
 
 69(1) straipsnis. Europos
 arešto orderio išdavimas dėl asmens perdavimo Lietuvos Respublikai
 1. Siekdama iš Europos Sąjungos valstybės narės
-perimti Lietuvos Respublikos pilietį arba kitą asmenį, kurio baudžiamasis persekiojimas
-yra pradėtas Lietuvos Respublikoje, Lietuvos Respublikos generalinė
-prokuratūra, gavusi teismo nutartį suimti asmenį, išduoda Europos arešto orderį
-ir kreipiasi į kompetentingą Europos Sąjungos valstybės narės instituciją, kad
-ši perduotų Europos arešto orderyje nurodytą asmenį.
+perimti Lietuvos Respublikos pilietį arba kitą asmenį, kurio baudžiamasis
+persekiojimas yra pradėtas Lietuvos Respublikoje, Lietuvos Respublikos
+generalinė prokuratūra, gavusi teismo nutartį suimti asmenį, išduoda Europos
+arešto orderį ir kreipiasi į kompetentingą Europos Sąjungos valstybės narės
+instituciją, kad ši perduotų Europos arešto orderyje nurodytą asmenį.
 2. Dėl Lietuvos
 Respublikos piliečio ar kito asmens, kuris Lietuvos Respublikoje įsiteisėjusiu
 apkaltinamuoju nuosprendžiu nuteistas laisvės atėmimo bausme, tačiau nuo
@@ -1536,7 +1557,8 @@ išduotas ar perduotas trečiajai valstybei už nusikalstamas veikas, padarytas
 iki jo perdavimo Lietuvos Respublikai, jis išduodamas (perduodamas) trečiajai
 valstybei šio Kodekso 75 straipsnyje nustatyta tvarka.
 Straipsnio pakeitimai:
-[Nr. IX-2170](../pakeitimai/2004/IX-2170.md), 2004-04-27, Žin., 2004, Nr. 72-2493 (2004-04-30)
+[Nr. IX-2170](../pakeitimai/2004/IX-2170.md), 2004-04-27,
+Žin., 2004, Nr. 72-2493 (2004-04-30)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
 71 straipsnis. Asmenų išdavimas iš
@@ -1587,11 +1609,12 @@ valstybėje įtariamas padaręs nusikalstamą veiką arba neatlikęs šioje vals
 paskirtos su laisvės atėmimu susijusios bausmės, Lietuvos Respublikos
 baudžiamojo kodekso 9(1) straipsnyje numatytais pagrindais ir
 sąlygomis perduodamas Europos arešto orderį išdavusiai valstybei.
-2. Asmuo Europos arešto orderį išdavusiai valstybei
-perduodamas šio Kodekso 72–77 straipsniuose nustatyta tvarka. Jeigu asmuo
-sutiko būti perduotas Europos arešto orderį išdavusiai valstybei, sprendimas
-dėl jo perdavimo turi būti priimtas ne vėliau kaip per dešimt dienų nuo jo rašytinio sutikimo dienos. Kitais atvejais sprendimas
-dėl asmens perdavimo turi būti priimtas ne vėliau kaip per šešiasdešimt dienų
+2. Asmuo Europos
+arešto orderį išdavusiai valstybei perduodamas šio Kodekso 72–77 straipsniuose
+nustatyta tvarka. Jeigu asmuo sutiko būti
+perduotas Europos arešto orderį išdavusiai valstybei, sprendimas dėl jo
+perdavimo turi būti priimtas ne vėliau kaip per dešimt dienų nuo jo rašytinio
+sutikimo dienos. Kitais atvejais sprendimas dėl asmens perdavimo turi būti priimtas ne vėliau kaip per šešiasdešimt dienų
 nuo jo suėmimo dienos.
 3. Išimtiniais
 atvejais šio straipsnio 2 dalyje nustatyti terminai gali būti pratęsti iki
@@ -1607,8 +1630,8 @@ institucijos leidimo patraukti baudžiamojon atsakomybėn asmenį, kai šis
 leidimas pagal įstatymus būtinas, šio straipsnio 2 ir 3 dalyse nurodyti
 terminai prasideda nuo to laiko, kada šis asmuo prarado imunitetą ar kada
 gautas kompetentingos institucijos leidimas. Lietuvos Respublikos generalinė
-prokuratūra privalo kreiptis į kompetentingą Lietuvos Respublikos instituciją
-dėl tokio leidimo suteikimo ar imuniteto panaikinimo.
+prokuratūra privalo kreiptis į kompetentingą Lietuvos Respublikos instituciją dėl
+tokio leidimo suteikimo ar imuniteto panaikinimo.
 5. Asmuo Europos
 arešto orderį išdavusiai valstybei perduodamas tik dėl baudžiamojo persekiojimo
 už tame orderyje nurodytą nusikalstamą veiką ar paskirtos bausmės vykdymo.
@@ -1675,17 +1698,15 @@ kitos šiame Kodekse numatytos kardomosios priemonės, jeigu jų pakanka
 užtikrinti, kad asmuo nepabėgtų (nepasislėptų) nuo Lietuvos Respublikos
 teisėsaugos institucijų.
 Straipsnio pakeitimai:
-[Nr. IX-2170](../pakeitimai/2004/IX-2170.md), 2004-04-27,
-Žin., 2004, Nr. 72-2493 (2004-04-30)
+[Nr. IX-2170](../pakeitimai/2004/IX-2170.md), 2004-04-27, Žin., 2004, Nr. 72-2493 (2004-04-30)
 
 73
 straipsnis. Asmenų išdavimo (perdavimo) iš Lietuvos Respublikos tvarka
 1. Remdamasis Lietuvos
 Respublikos tarptautine sutartimi ar išduotu Europos arešto orderiu Lietuvos
-Respublikos generalinės prokuratūros prokuroras
-su pareiškimu dėl asmens išdavimo iš Lietuvos Respublikos arba perdavimo
-Tarptautiniam baudžiamajam teismui ar pagal Europos arešto orderį kreipiasi į
-Vilniaus apygardos teismą.
+Respublikos generalinės prokuratūros prokuroras su pareiškimu dėl asmens
+išdavimo iš Lietuvos Respublikos arba perdavimo Tarptautiniam baudžiamajam teismui ar pagal Europos arešto orderį
+kreipiasi į Vilniaus apygardos teismą.
 2. Vilniaus
 apygardos teismo teisėjas per septynias dienas turi surengti posėdį, kuriame
 privalo dalyvauti išduotinas (perduotinas) asmuo, jo gynėjas ir prokuroras.
@@ -1735,35 +1756,37 @@ Respublikos arba perduoti Tarptautiniam baudžiamajam teismui ar pagal Europos
 arešto orderį, turi teisę per septynias dienas nuo nutarties priėmimo dienos
 paduoti skundą Lietuvos apeliaciniam teismui.
 2. Lietuvos
-apeliacinio teismo teisėjas privalo išnagrinėti skundą ne vėliau kaip per
-keturiolika dienų nuo jo padavimo dienos. Skundui nagrinėti gali būti surengtas
-posėdis, į kurį šaukiami išduotinas
+apeliacinio teismo teisėjas privalo
+išnagrinėti skundą ne vėliau kaip per keturiolika dienų nuo jo padavimo dienos.
+Skundui nagrinėti gali būti surengtas posėdis, į kurį šaukiami išduotinas
 (perduotinas) asmuo ir jo gynėjas arba tik gynėjas. Prokuroro dalyvavimas
-tokiame posėdyje būtinas. Lietuvos apeliacinio teismo teisėjas gali priimti
-nutartį panaikinti Vilniaus apygardos teismo nutartį arba palikti ją galioti.
+tokiame posėdyje būtinas. Lietuvos
+apeliacinio teismo teisėjas gali priimti nutartį panaikinti Vilniaus apygardos
+teismo nutartį arba palikti ją galioti.
 3. Lietuvos
-apeliacinio teismo teisėjo nutartis yra
-galutinė ir kasacine tvarka neskundžiama.
+apeliacinio teismo teisėjo nutartis yra galutinė ir kasacine tvarka
+neskundžiama.
 4. Paduotas skundas dėl Vilniaus apygardos teismo
 teisėjo nutarties sustabdo šios nutarties vykdymą.
 Straipsnio pakeitimai:
 [Nr. IX-2170](../pakeitimai/2004/IX-2170.md), 2004-04-27, Žin., 2004, Nr. 72-2493 (2004-04-30)
 
-75 straipsnis. Supaprastinta asmenų
-išdavimo (perdavimo) iš Lietuvos Respublikos tvarka
+75 straipsnis. Supaprastinta asmenų išdavimo
+(perdavimo) iš Lietuvos Respublikos tvarka
 1. Lietuvos
 Respublikos tarptautinėje sutartyje numatytais atvejais arba gavus Europos
 arešto orderį gali būti taikoma supaprastinta asmens išdavimo (perdavimo) iš
 Lietuvos Respublikos tvarka.
 2. Supaprastinta
 asmens išdavimo (perdavimo) iš Lietuvos Respublikos tvarka taikoma tik tuo
-atveju, kai yra rašytinis išduotino (perduotino) asmens sutikimas, o ekstradicijos
-atvejais – ir Lietuvos Respublikos generalinės prokuratūros pritarimas. Pagal
-Europos arešto orderį prašomas perduoti asmuo taip pat gali raštu sutikti būti
-perduodamas ir dėl kitų nusikalstamų veikų, dėl kurių nebuvo išduotas Europos
-arešto orderis. Gavęs asmens rašytinį sutikimą, Lietuvos Respublikos
-generalinės prokuratūros prokuroras su pareiškimu dėl asmens išdavimo
-(perdavimo) iš Lietuvos Respublikos kreipiasi į Vilniaus apygardos teismą.
+atveju, kai yra rašytinis išduotino (perduotino) asmens sutikimas, o
+ekstradicijos atvejais – ir Lietuvos Respublikos generalinės prokuratūros
+pritarimas. Pagal Europos arešto orderį prašomas perduoti asmuo taip pat gali
+raštu sutikti būti perduodamas ir dėl kitų nusikalstamų veikų, dėl kurių nebuvo
+išduotas Europos arešto orderis. Gavęs asmens rašytinį sutikimą, Lietuvos
+Respublikos generalinės prokuratūros prokuroras su pareiškimu dėl asmens
+išdavimo (perdavimo) iš Lietuvos Respublikos kreipiasi į Vilniaus apygardos
+teismą.
 3. Vilniaus apygardos teismo teisėjas per tris dienas
 turi surengti posėdį, kuriame privalo dalyvauti išduotinas (perduotinas) asmuo,
 jo gynėjas ir prokuroras. Posėdžio metu teisėjas patikrina, ar išduotinas
@@ -1829,8 +1852,8 @@ numatytais atvejais ir tvarka suimtas arba nuteistas asmuo gali būti laikinai
 perduotas kitai valstybei ar Tarptautiniam baudžiamajam teismui proceso
 veiksmams atlikti.
 2. Sprendimą dėl suimto arba nuteisto asmens laikino
-perdavimo kitai valstybei ir šio perdavimo sąlygų priima Lietuvos Respublikos generalinė
-prokuratūra.
+perdavimo kitai valstybei ir šio perdavimo sąlygų priima Lietuvos Respublikos
+generalinė prokuratūra.
 
 77(1) straipsnis. Suimtų
 asmenų vežimas tranzitu per Lietuvos Respublikos teritoriją
@@ -1912,21 +1935,21 @@ baudžiamajam procesui;
 įrodymų arešto aktas išduotas daiktams, dokumentams ar kitam turtui, į kuriuos
 jau laikinai apribota nuosavybės teisė arba jie paimti šio Kodekso nustatyta
 tvarka.
-6. Nutarimas pripažinti
-turto ar įrodymų arešto aktą arba nutarimas atsisakyti pripažinti turto ar
-įrodymų arešto aktą, arba nutarimas laikinai atidėti jo vykdymą paprastai
-priimamas ne vėliau kaip per 24 valandas nuo turto ar įrodymų arešto akto
-gavimo. Apie priimtą sprendimą ir jo motyvus nedelsiant raštu informuojama
+6. Nutarimas
+pripažinti turto ar įrodymų arešto aktą arba nutarimas atsisakyti pripažinti
+turto ar įrodymų arešto aktą, arba nutarimas laikinai atidėti jo vykdymą
+paprastai priimamas ne vėliau kaip per 24 valandas nuo turto ar įrodymų arešto
+akto gavimo. Apie priimtą sprendimą ir jo motyvus nedelsiant raštu informuojama
 turto ar įrodymų arešto aktą išdavusi institucija. Išnykus priežastims, dėl
 kurių buvo atidėtas turto ar įrodymų arešto akto vykdymas, Lietuvos Respublikos
 generalinė prokuratūra savarankiškai imasi veiksmų vykdyti turto ar įrodymų
 arešto aktą, apie tai raštu informuodama jį išdavusią instituciją.
 7. Priėmęs
 nutarimą pripažinti turto ar įrodymų arešto aktą, Lietuvos Respublikos
-generalinės prokuratūros prokuroras jį vykdo laikinai apribodamas asmens nuosavybės
-teisę į turto ar įrodymų arešto akte nurodytą turtą, darydamas kratą ar poėmį
-arba imdamasis kitų šiame Kodekse numatytų proceso veiksmų. Turto ar įrodymų
-arešto akto vykdymo veiksmai gali būti pavedami atlikti teritorinėms
+generalinės prokuratūros prokuroras jį vykdo laikinai apribodamas asmens
+nuosavybės teisę į turto ar įrodymų arešto akte nurodytą turtą, darydamas kratą
+ar poėmį arba imdamasis kitų šiame Kodekse numatytų proceso veiksmų. Turto ar
+įrodymų arešto akto vykdymo veiksmai gali būti pavedami atlikti teritorinėms
 prokuratūroms ar ikiteisminio tyrimo įstaigoms. Jeigu turto ar įrodymų arešto
 akto neįmanoma įvykdyti dėl to, kad jame nurodyti daiktai, dokumentai ar kitas
 turtas yra dingę, sunaikinti arba jų negalima rasti nurodytoje vietoje,
@@ -1949,10 +1972,10 @@ Laikinas nuosavybės teisės apribojimas ar kitoks daiktų, dokumentų ar kito
 turto, dėl kurių buvo išduotas turto ar įrodymų arešto aktas, paėmimas taikomas
 tol, kol šio straipsnio 9 dalyje nustatyta tvarka bus nuspręsta dėl jų
 perdavimo prašančiajai valstybei ar jų konfiskavimo arba kol turto ar įrodymų
-arešto aktą išdavusi institucija informuos apie turto ar įrodymų arešto akto
-atšaukimą, arba kol sueis procesinių prievartos priemonių taikymo maksimalūs
-terminai, kuriuos analogiškais atvejais nustato šis Kodeksas. Apie būsimą
-laikino nuosavybės teisės apribojimo panaikinimą ar kitus veiksmus, kuriais
+arešto aktą išdavusi institucija informuos apie turto ar įrodymų arešto akto atšaukimą,
+arba kol sueis procesinių prievartos priemonių taikymo maksimalūs terminai,
+kuriuos analogiškais atvejais nustato šis Kodeksas. Apie būsimą laikino
+nuosavybės teisės apribojimo panaikinimą ar kitus veiksmus, kuriais
 nutraukiamas turto ar įrodymų arešto akto vykdymas, iš anksto raštu
 informuojama jį išdavusi institucija.
 Kodeksas
@@ -1993,9 +2016,9 @@ išskyrus atvejus, kai jis sutinka duoti tokius parodymus, taikant šio Kodekso
 2) teisėjas –
 apie teismo pasitarimų kambario paslaptį;
 3) įtariamojo,
-kaltinamojo, išteisintojo ar nuteistojo gynėjas, nukentėjusiojo, civilinio ieškovo,
-civilinio atsakovo atstovai – dėl aplinkybių, kurias jie sužinojo atlikdami
-gynėjo arba atstovo pareigas;
+kaltinamojo, išteisintojo ar nuteistojo gynėjas, nukentėjusiojo, civilinio
+ieškovo, civilinio atsakovo atstovai – dėl aplinkybių, kurias jie sužinojo
+atlikdami gynėjo arba atstovo pareigas;
 4) dvasininkai –
 dėl to, kas jiems buvo patikėta per išpažintį;
 5) viešosios
@@ -2124,8 +2147,8 @@ ekspertas surašo aktą, kad negalima pateikti išvados.
 
 87
 straipsnis. Eksperto pareigos ir atsakomybė
-1. Ekspertas privalo
-šaukiamas atvykti į teismą ir pateikti nešališką išvadą jam pateiktais
+1. Ekspertas
+privalo šaukiamas atvykti į teismą ir pateikti nešališką išvadą jam pateiktais
 klausimais.
 2. Ekspertui,
 kuris be svarbios priežasties neatvyksta į teismą arba be teisėto pagrindo
@@ -2304,21 +2327,21 @@ proceso stadijose – bylą nagrinėjantis teismas.
 išspręstas Lietuvos Respublikos baudžiamojo kodekso 72 ar 723
 straipsnyje nurodyto turto konfiskavimo klausimas, ikiteisminis tyrimas
 nutraukiamas ikiteisminio tyrimo teisėjo sprendimu, kuriuo patvirtinamas
-prokuroro nutarimas nutraukti ikiteisminį tyrimą. Sprendžiant turto
-konfiskavimo arba išplėstinio turto konfiskavimo klausimą, rengiamas posėdis, į
-kurį turi būti kviečiamas prokuroras, asmuo, dėl kurio turto konfiskavimo
-priimtas nutarimas, šio asmens atstovas. Ikiteisminio tyrimo teisėjo sprendimu
-į posėdį gali būti kviečiami ir kiti asmenys. Prokuroro ir asmens, dėl kurio
-turto konfiskavimo priimtas nutarimas, atstovo dalyvavimas tokiame posėdyje
-būtinas. Ikiteisminio tyrimo teisėjo sprendimas gali būti skundžiamas šio
-Kodekso X dalyje nustatyta tvarka.
+prokuroro nutarimas nutraukti ikiteisminį tyrimą. Sprendžiant turto konfiskavimo
+arba išplėstinio turto konfiskavimo klausimą, rengiamas posėdis, į kurį turi
+būti kviečiamas prokuroras, asmuo, dėl kurio turto konfiskavimo priimtas
+nutarimas, šio asmens atstovas. Ikiteisminio tyrimo teisėjo sprendimu į posėdį
+gali būti kviečiami ir kiti asmenys. Prokuroro ir asmens, dėl kurio turto
+konfiskavimo priimtas nutarimas, atstovo dalyvavimas tokiame posėdyje būtinas.
+Ikiteisminio tyrimo teisėjo sprendimas gali būti skundžiamas šio Kodekso X
+dalyje nustatyta tvarka.
 4. Lietuvos Respublikos tarptautinėje sutartyje
 numatytais pagrindais ir tvarka, kai yra užsienio valstybės įstaigos prašymas,
 teismas gali nuspręsti, kad po nuosprendžio įsiteisėjimo daiktai ir vertybės,
 įgyti nusikalstamu būdu, gali būti perduoti užsienio valstybės įstaigai, kad ji
 grąžintų teisėtiems savininkams, jeigu šie yra nustatyti ir jeigu tai
-nepažeidžia kitų asmenų teisėtų interesų. Užsienio valstybės įstaigai neperduodami
-daiktai, kurių apyvarta yra uždrausta.
+nepažeidžia kitų asmenų teisėtų interesų. Užsienio valstybės įstaigai
+neperduodami daiktai, kurių apyvarta yra uždrausta.
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. XI-1200](../pakeitimai/2010/XI-1200.md), 2010-12-02, Žin., 2010, Nr. 145-7440 (2010-12-11)
@@ -2427,9 +2450,9 @@ pailginti.
 
 102
 straipsnis. Praleisto termino atnaujinimas
-1. Dėl svarbių
-priežasčių praleistas terminas gali būti ikiteisminio tyrimo pareigūno,
-prokuroro nutarimu arba teismo nutartimi atnaujintas.
+1. Dėl svarbių priežasčių
+praleistas terminas gali būti ikiteisminio tyrimo pareigūno, prokuroro nutarimu
+arba teismo nutartimi atnaujintas.
 2. Suinteresuoto
 asmens prašymu sprendimo, kuris apskųstas praleidus nustatytą terminą, vykdymas
 gali būti sustabdytas šiame Kodekse numatytais atvejais iki to laiko, kai bus
@@ -2492,9 +2515,9 @@ išlaidas, išskyrus išlaidas, skirtas mokėti vertėjui.
 teisę nuspręsti išieškoti proceso išlaidas ir iš kaltinamojo, kuris pripažintas
 kaltu, bet nuo bausmės atleistas arba kuriam bausmė nepaskirta.
 3. Jeigu byloje
-pripažinti kaltais keli kaltinamieji, teismas, atsižvelgdamas į šių asmenų kaltę,
-jų atsakomybės dydį ir pobūdį, nusprendžia, kiek proceso išlaidų turi būti
-išieškota iš kiekvieno.
+pripažinti kaltais keli kaltinamieji, teismas, atsižvelgdamas į šių asmenų
+kaltę, jų atsakomybės dydį ir pobūdį, nusprendžia, kiek proceso išlaidų turi
+būti išieškota iš kiekvieno.
 4. Išlaidos,
 atsiradusios dėl tyrimo ar nagrinėjimo atidėjimo, nes kas nors iš proceso
 dalyvių be svarbios priežasties neatvyko, išieškomos iš neatvykusio proceso
@@ -2503,10 +2526,11 @@ dalyvio.
 nutraukiamas ar kaltinamasis išteisinamas, taip pat kai asmuo, iš kurio turi
 būti išieškotos proceso išlaidos, neišgali mokėti, proceso išlaidos apmokamos
 iš valstybės lėšų teisės aktų nustatyta tvarka.
-6. Kai kaltinamasis
-išteisinamas baudžiamojoje byloje, pradėtoje tik pagal nukentėjusiojo
-pareiškimą, teismas turi teisę nuspręsti, kad visas proceso išlaidas ar jų dalį
-apmoka asmuo, pagal kurio pareiškimą buvo pradėtas procesas.
+6. Kai
+kaltinamasis išteisinamas baudžiamojoje byloje, pradėtoje tik pagal
+nukentėjusiojo pareiškimą, teismas turi teisę nuspręsti, kad visas proceso
+išlaidas ar jų dalį apmoka asmuo, pagal kurio pareiškimą buvo pradėtas
+procesas.
 7. Kai procesas
 nutraukiamas, nes nukentėjusysis susitaikė su įtariamuoju ar kaltinamuoju,
 prokuroras ar teismas turi teisę nuspręsti, kad proceso išlaidas turi sumokėti
@@ -2542,16 +2566,16 @@ straipsnis. Savanoriškas žalos atlyginimas
 Įtariamasis ar kaltinamasis arba už jo veikas
 materialiai atsakingas asmuo gali bet kuriuo proceso metu savanoriškai
 atlyginti nukentėjusiajam nusikalstama veika padarytą žalą. Kai gaunamas
-pareiškimas, kad nusikalstama veika padaryta žala atlyginta, procesas dėl civilinio
-ieškinio baudžiamojoje byloje nepradedamas, o pradėtas nutraukiamas ir dėl to
-paskirtas laikinas nuosavybės teisių apribojimas panaikinamas.
+pareiškimas, kad nusikalstama veika padaryta žala atlyginta, procesas dėl
+civilinio ieškinio baudžiamojoje byloje nepradedamas, o pradėtas nutraukiamas
+ir dėl to paskirtas laikinas nuosavybės teisių apribojimas panaikinamas.
 
 108
 straipsnis. Daiktų ir vertybių grąžinimas
 1. Teismas,
 įsitikinęs, kad proceso metu rasti ir paimti daiktai ar vertybės priklauso
-nukentėjusiajam ar kitam asmeniui, nusprendžia šiuos daiktus ar vertybes po
-nuosprendžio įsiteisėjimo grąžinti jų savininkui.
+nukentėjusiajam ar kitam asmeniui, nusprendžia šiuos daiktus ar vertybes po nuosprendžio
+įsiteisėjimo grąžinti jų savininkui.
 2. Šio
 straipsnio 1 dalyje nurodytus daiktus ar vertybes savininkui jo prašymu gali
 grąžinti ir prokuroras ar ikiteisminio tyrimo pareigūnas dar nesibaigus
@@ -2583,10 +2607,10 @@ Straipsnio pakeitimai:
 
 110
 straipsnis. Civilinis ieškovas
-1. Civiliniu
-ieškovu pripažįstamas fizinis arba juridinis asmuo, kuris baudžiamojoje byloje
-reikalauja atlyginti dėl įtariamojo arba kaltinamojo nusikalstamos veikos patirtą
-turtinę ar neturtinę žalą. Asmuo pripažįstamas civiliniu ieškovu ikiteisminio
+1. Civiliniu ieškovu
+pripažįstamas fizinis arba juridinis asmuo, kuris baudžiamojoje byloje
+reikalauja atlyginti dėl įtariamojo arba kaltinamojo nusikalstamos veikos
+patirtą turtinę ar neturtinę žalą. Asmuo pripažįstamas civiliniu ieškovu ikiteisminio
 tyrimo pareigūno, prokuroro nutarimu ar teismo nutartimi.
 2. Civilinis
 ieškovas turi teisę:
@@ -2753,11 +2777,13 @@ nukentėjusiojo, užstatas, dokumentų paėmimas, įpareigojimas periodiškai
 registruotis policijos įstaigoje, rašytinis pasižadėjimas neišvykti.
 2. Kariui kaip
 kardomoji priemonė gali būti skiriamas karinio dalinio, kuriame jis tarnauja,
-vadovybės stebėjimas, o nepilnamečiui – atidavimas tėvams, rūpintojams arba
-kitiems fiziniams ar juridiniams asmenims, kurie rūpinasi vaikais, prižiūrėti.
+vadovybės stebėjimas, o nepilnamečiui –
+atidavimas tėvams, rūpintojams arba kitiems fiziniams ar juridiniams asmenims,
+kurie rūpinasi vaikais, prižiūrėti.
 Straipsnio
 pakeitimai:
-[Nr. IX-2553](../pakeitimai/2004/IX-2553.md), 2004-11-09, Žin., 2004, Nr. 171-6307 (2004-11-26)
+[Nr. IX-2553](../pakeitimai/2004/IX-2553.md), 2004-11-09,
+Žin., 2004, Nr. 171-6307 (2004-11-26)
 
 121
 straipsnis. Kardomųjų priemonių skyrimo bendrosios nuostatos
@@ -2783,8 +2809,8 @@ tyrimo pareigūnas, prokuroras, teisėjas ar teismas, spręsdamas, ar reikia
 skirti kardomąją priemonę, ir parinkdamas jos rūšį, turi atsižvelgti į
 įtariamojo nusikalstamos veikos sunkumą, įtariamojo asmenybę, į tai, ar jis
 turi nuolatinę gyvenamąją vietą ir darbą ar kitokį legalų pragyvenimo šaltinį,
-į įtariamojo amžių, sveikatos būklę, šeiminę padėtį ir kitas aplinkybes,
-galinčias turėti reikšmės sprendžiant dėl kardomosios priemonės.
+į įtariamojo amžių, sveikatos būklę, šeiminę padėtį ir kitas aplinkybes, galinčias
+turėti reikšmės sprendžiant dėl kardomosios priemonės.
 5. Kardomoji
 priemonė taip pat gali būti skiriama kaltinamajam ir nuteistajam.
 Straipsnio
@@ -2821,11 +2847,10 @@ manoma, kad įtariamasis darys naujus nusikaltimus, suėmimas gali būti
 paskirtas, jei yra duomenų, jog asmuo, įtariamas padaręs vieną ar kelis labai
 sunkius ar sunkius nusikaltimus arba Lietuvos Respublikos baudžiamojo kodekso
 178 straipsnio 2 dalyje, 180 straipsnio 1 dalyje, 181 straipsnio 1 dalyje, 187
-straipsnio 2 dalyje numatytus apysunkius nusikaltimus, iki nuosprendžio
-priėmimo gali padaryti naujų labai sunkių, sunkių ar šioje dalyje nurodytų
-apysunkių nusikaltimų, taip pat jei yra duomenų, kad būdamas laisvėje
-asmuo, įtariamas grasinimu ar pasikėsinimu padaryti nusikaltimą, gali tą
-nusikaltimą padaryti.
+straipsnio 2 dalyje numatytus apysunkius nusikaltimus, iki nuosprendžio priėmimo
+gali padaryti naujų labai sunkių, sunkių ar šioje dalyje nurodytų apysunkių nusikaltimų,
+taip pat jei yra duomenų, kad būdamas laisvėje asmuo, įtariamas grasinimu ar
+pasikėsinimu padaryti nusikaltimą, gali tą nusikaltimą padaryti.
 5. Be to,
 suėmimo pagrindas yra prašymas išduoti asmenį užsienio valstybei arba perduoti
 Tarptautiniam baudžiamajam teismui ar pagal Europos arešto orderį, taip pat
@@ -2851,10 +2876,10 @@ sulaikytas šio Kodekso 140 straipsnyje nustatyta tvarka.
 2. Prokuroras,
 manydamas, kad įtariamajam, kuris nėra sulaikytas, būtina skirti suėmimą,
 kreipiasi su pareiškimu į tyrimo atlikimo vietos apylinkės teismo ikiteisminio
-tyrimo teisėją. Prokuroro pareiškime turi būti nurodyti šio Kodekso 125
-straipsnio 2 dalyje nustatyti duomenys. Teisėjas, nusprendęs patenkinti
-prokuroro pareiškimą, priima nutartį skirti suėmimą, nusprendęs atsisakyti
-pareiškimą patenkinti, – nutartį atsisakyti skirti suėmimą.
+tyrimo teisėją. Prokuroro pareiškime turi būti nurodyti šio Kodekso 125 straipsnio
+2 dalyje nustatyti duomenys. Teisėjas, nusprendęs patenkinti prokuroro
+pareiškimą, priima nutartį skirti suėmimą, nusprendęs atsisakyti pareiškimą
+patenkinti, – nutartį atsisakyti skirti suėmimą.
 3. Remiantis šio
 straipsnio 2 dalyje nurodyta nutartimi suimtą asmenį ne vėliau kaip per
 keturiasdešimt aštuonias valandas nuo suėmimo momento prokuroras pristato
@@ -2886,17 +2911,18 @@ arba pakeisti jį kita kardomąja priemone gali teismas, kurio žinioje yra byla
 vadovaudamasis šio Kodekso 122 straipsnio reikalavimais.
 7. Teisėjui
 nagrinėjant suėmimo skyrimo klausimą, rašomas posėdžio protokolas. Jame
-užrašomi pristatyto teisėjui asmens paaiškinimai, prokuroro ir gynėjo pareiškimai bei pastabos.
+užrašomi pristatyto teisėjui asmens paaiškinimai, prokuroro ir gynėjo
+pareiškimai bei pastabos.
 
 124 straipsnis. Suimto asmens
 pristatymas kitos apylinkės teismo ikiteisminio tyrimo teisėjui
 1. Suimtas
 asmuo, kurio per keturiasdešimt aštuonias valandas nuo suėmimo neįmanoma
 pristatyti suėmimą paskyrusiam ikiteisminio tyrimo teisėjui arba kitam tos
-pačios apylinkės teismo ikiteisminio tyrimo teisėjui, pristatomas kitos
-apylinkės teismo ikiteisminio tyrimo teisėjui. Apklausęs suimtą asmenį,
-teisėjas palieka nutartį skirti suėmimą galioti ir nustato konkretų suėmimo
-terminą arba priima nutartį pakeisti šią kardomąją priemonę ar ją panaikinti.
+pačios apylinkės teismo ikiteisminio tyrimo teisėjui, pristatomas kitos apylinkės
+teismo ikiteisminio tyrimo teisėjui. Apklausęs suimtą asmenį, teisėjas
+palieka nutartį skirti suėmimą galioti ir nustato konkretų suėmimo terminą arba
+priima nutartį pakeisti šią kardomąją priemonę ar ją panaikinti.
 2. Jeigu suimto asmens apklausoje negali
 dalyvauti gynėjas arba teismui negali būti pateikta visa suėmimo klausimui
 išspręsti reikalinga medžiaga, o teisėjas nemano, kad reikia šią kardomąją
@@ -2927,8 +2953,7 @@ nustatyti suėmimo skyrimo pagrindai ir motyvai.
 nutartis skirti kardomąją priemonę paskelbiami įtariamajam pasirašytinai.
 Straipsnio
 pakeitimai:
-[Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21,
-Žin., 2010, Nr. 113-5742 (2010-09-25)
+[Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
 
 126 straipsnis. Nutarties atsisakyti
 skirti suėmimą, namų areštą ar įpareigojimą gyventi skyrium nuo nukentėjusiojo
@@ -3021,9 +3046,9 @@ suėmimas paskirtas kitos valstybės piliečiui, prokuroras nedelsdamas praneša
 Lietuvos Respublikos užsienio reikalų ministerijai ir, jeigu suimtasis
 pageidauja, – jo valstybės diplomatinei atstovybei ar konsulinei įstaigai.
 4. Apie įtariamojo suėmimą prokuroras arba
-ikiteisminio tyrimo pareigūnas privalo pranešti nukentėjusiajam ir išsiaiškinti,
-ar nukentėjusysis pageidauja, kad jam būtų pranešta apie būsimą įtariamojo
-paleidimą į laisvę. Pranešti apie įtariamojo suėmimą nebūtina, jeigu
+ikiteisminio tyrimo pareigūnas privalo pranešti nukentėjusiajam ir
+išsiaiškinti, ar nukentėjusysis pageidauja, kad jam būtų pranešta apie būsimą
+įtariamojo paleidimą į laisvę. Pranešti apie įtariamojo suėmimą nebūtina, jeigu
 nukentėjusiojo gyvenamoji vieta nežinoma. Jeigu nukentėjusiųjų yra daug, apie
 įtariamojo suėmimą pakanka pranešti jų interesams atstovaujančiam asmeniui
 (asmenims). Dėl pranešimo
@@ -3070,12 +3095,11 @@ medžiagą. Jei skundas paduotas nagrinėjant bylą teisme, teismas, kurio nutar
 apskųsta, privalo aukštesniajam teismui perduoti skundui nagrinėti reikalingą
 bylos medžiagą.
 2. Aukštesniojo
-teismo teisėjo priimta nutartis yra galutinė
-ir neskundžiama.
+teismo teisėjo priimta nutartis yra galutinė ir neskundžiama.
 3. Jei suėmimas
-paskiriamas ar jo terminas pratęsiamas nagrinėjant bylą Lietuvos apeliaciniame
-teisme, skundus dėl suėmimo paskyrimo ir pratęsimo nagrinėja Lietuvos
-apeliacinio teismo trijų teisėjų kolegija, į
+paskiriamas ar jo terminas pratęsiamas
+nagrinėjant bylą Lietuvos apeliaciniame teisme, skundus dėl suėmimo paskyrimo
+ir pratęsimo nagrinėja Lietuvos apeliacinio teismo trijų teisėjų kolegija, į
 kurios sudėtį negali įeiti tą bylą nagrinėjantys teisėjai.
 Straipsnio
 pakeitimai:
@@ -3084,18 +3108,18 @@ pakeitimai:
 131
 straipsnis. Prokuroro teisė apskųsti teisėjo nutartį
 1. Prokuroras
-ikiteisminio tyrimo arba bylos nagrinėjimo teisme metu ne vėliau kaip per tris
-dienas nuo atitinkamos nutarties priėmimo turi teisę aukštesniajam teismui
-paduoti skundą dėl suėmimo nepaskyrimo arba suimtojo paleidimo į laisvę, arba suėmimo termino nepratęsimo. Skundas
-paduodamas per suėmimo nepaskyrusį, suimtąjį paleidusį arba suėmimo termino
-nepratęsusį teismą, o šis privalo nedelsdamas perduoti skundą aukštesniajam
-teismui. Aukštesniojo teismo teisėjas privalo išnagrinėti skundą ne vėliau kaip per septynias dienas nuo jo
-gavimo dienos. Skundui nagrinėti rengiamas posėdis; į jį šaukiami įtariamasis
-ar kaltinamasis ir gynėjas. Šių asmenų neatvykimas netrukdo teismui nagrinėti
-skundą. Prokuroro dalyvavimas tokiame posėdyje būtinas. Prokuroras turi pateikti aukštesniajam teismui skundui nagrinėti
-reikalingą ikiteisminio tyrimo medžiagą. Jei skundas paduotas nagrinėjant bylą
-teisme, teismas, kurio nutartis apskųsta, privalo aukštesniajam teismui
-perduoti skundui nagrinėti reikalingą bylos
+ikiteisminio tyrimo arba bylos nagrinėjimo teisme metu ne vėliau kaip per tris dienas nuo atitinkamos nutarties priėmimo
+turi teisę aukštesniajam teismui paduoti skundą dėl suėmimo nepaskyrimo arba
+suimtojo paleidimo į laisvę, arba suėmimo termino nepratęsimo. Skundas
+paduodamas per suėmimo nepaskyrusį, suimtąjį paleidusį arba suėmimo termino nepratęsusį teismą, o šis
+privalo nedelsdamas perduoti skundą aukštesniajam teismui. Aukštesniojo teismo
+teisėjas privalo išnagrinėti skundą ne vėliau kaip per septynias dienas nuo jo
+gavimo dienos. Skundui nagrinėti rengiamas posėdis; į jį šaukiami įtariamasis ar kaltinamasis ir gynėjas. Šių asmenų
+neatvykimas netrukdo teismui nagrinėti skundą. Prokuroro dalyvavimas tokiame
+posėdyje būtinas. Prokuroras turi pateikti aukštesniajam teismui skundui
+nagrinėti reikalingą ikiteisminio tyrimo medžiagą.
+Jei skundas paduotas nagrinėjant bylą teisme, teismas, kurio nutartis apskųsta,
+privalo aukštesniajam teismui perduoti skundui nagrinėti reikalingą bylos
 medžiagą.
 2. Aukštesniojo
 teismo teisėjo priimta nutartis yra galutinė ir neskundžiama.
@@ -3150,8 +3174,8 @@ gali būti įpareigojamas nebendrauti ir neieškoti ryšių su nukentėjusiuoju 
 kartu su juo gyvenančiais asmenimis, taip pat nesilankyti nurodytose vietose,
 kuriose būna nukentėjusysis ar kartu su juo gyvenantys asmenys.
 2. Ikiteisminio
-tyrimo metu įpareigojimą gyventi skyrium nuo nukentėjusiojo prokuroro prašymu skiria
-ikiteisminio tyrimo teisėjas nutartimi.
+tyrimo metu įpareigojimą gyventi skyrium nuo nukentėjusiojo prokuroro prašymu
+skiria ikiteisminio tyrimo teisėjas nutartimi.
 3. Skiriant
 kardomąją priemonę – įpareigojimą gyventi skyrium nuo nukentėjusiojo,
 įtariamasis įspėjamas, kad už šio įpareigojimo nesilaikymą jam gali būti
@@ -3163,10 +3187,10 @@ papildytas straipsniu:
 133
 straipsnis. Užstatas
 1. Užstatas –
-tai piniginė įmoka, kurią į prokuratūros ar teismo depozitinę sąskaitą sumoka įtariamasis,
-jo šeimos nariai ar giminaičiai, taip pat kiti asmenys, įmonės ar
-organizacijos ir kuri skiriama šio Kodekso 119 straipsnyje nurodytiems
-tikslams.
+tai piniginė įmoka, kurią į prokuratūros ar teismo depozitinę sąskaitą sumoka
+įtariamasis, jo šeimos nariai ar giminaičiai, taip pat kiti asmenys,
+įmonės ar organizacijos ir kuri skiriama šio Kodekso 119 straipsnyje
+nurodytiems tikslams.
 2. Užstato dydį nustato šią kardomąją priemonę
 skiriantis pareigūnas ar teismas, atsižvelgdamas į nusikalstamą veiką,
 įtariamajam gresiančios bausmės dydį, įtariamojo ir užstato davėjo turtinę
@@ -3181,10 +3205,10 @@ prokurorą, teisėją ar į teismą, nekliudyti proceso eigos, nedaryti naujų
 nusikalstamų veikų ir kad jis pasižada šią pareigą vykdyti, o užstato davėjas
 įspėtas, kad jei įtariamasis nevykdys šios pareigos, užstatas pereis valstybei.
 Be to, nutarime ar nutartyje pažymima, kokioje banko įstaigoje įtariamasis ar
-užstato davėjas sumokėjo nustatyto dydžio piniginę įmoką, ir nurodomas įmokos dokumento
-(kvito) numeris. Įmokos dokumentas (kvitas) pridedamas prie baudžiamosios
-bylos. Įtariamajam ir užstato davėjui pasirašytinai įteikiami nutarimo ar
-nutarties skirti kardomąją priemonę – užstatą nuorašas.
+užstato davėjas sumokėjo nustatyto dydžio piniginę įmoką, ir nurodomas įmokos
+dokumento (kvito) numeris. Įmokos dokumentas (kvitas) pridedamas prie
+baudžiamosios bylos. Įtariamajam ir užstato davėjui pasirašytinai įteikiami
+nutarimo ar nutarties skirti kardomąją priemonę – užstatą nuorašas.
 5. Jei
 įtariamasis pažeidžia kardomąją priemonę – užstatą, jam kaip kardomoji priemonė
 skiriamas suėmimas, kai tam yra pagrindas, o užstatas pereina valstybei. Dėl
@@ -3212,12 +3236,12 @@ pakeitimai:
 135 straipsnis. Įtariamojo įpareigojimas
 periodiškai registruotis policijos įstaigoje
 1.
-Prokuroro nutarimu ar teismo nutartimi, o neatidėliotinais atvejais –
-ikiteisminio tyrimo pareigūno nutarimu įtariamasis gali būti įpareigotas
-registruotis policijos įstaigoje. Nutarime ar nutartyje turi būti nurodytas įstaigos adresas, kokiomis savaitės ar
-mėnesio dienomis ir kokią valandą įtariamasis privalo atvykti į policijos
-įstaigą registruotis. Jei įtariamasis nustatytu laiku neatvyksta registruotis,
-policijos įstaigos pareigūnas privalo nedelsdamas pranešti prokurorui ir imtis priemonių įtariamojo buvimo vietai nustatyti.
+Prokuroro nutarimu ar teismo nutartimi, o neatidėliotinais atvejais – ikiteisminio tyrimo pareigūno nutarimu
+įtariamasis gali būti įpareigotas registruotis policijos įstaigoje. Nutarime ar
+nutartyje turi būti nurodytas įstaigos adresas, kokiomis savaitės ar mėnesio
+dienomis ir kokią valandą įtariamasis privalo atvykti į policijos įstaigą registruotis. Jei įtariamasis nustatytu laiku
+neatvyksta registruotis, policijos įstaigos pareigūnas privalo nedelsdamas
+pranešti prokurorui ir imtis priemonių įtariamojo buvimo vietai nustatyti.
 2. Pažeidusiam įpareigojimą periodiškai registruotis
 policijos įstaigoje įtariamajam gali būti paskirta griežtesnė kardomoji
 priemonė.
@@ -3236,8 +3260,8 @@ pat gali būti įpareigotas nesilankyti tam tikrose vietose ir nebendrauti bei
 neieškoti ryšių su tam tikrais asmenimis.
 3. Įtariamajam, kuris rašytinį pasižadėjimą neišvykti
 pažeidžia, gali būti skiriama griežtesnė kardomoji priemonė. Priimant rašytinį
-pasižadėjimą, įtariamasis turi būti įspėjamas apie galimą griežtesnės kardomosios
-priemonės paskyrimą.
+pasižadėjimą, įtariamasis turi būti įspėjamas apie galimą griežtesnės
+kardomosios priemonės paskyrimą.
 Straipsnio
 pakeitimai:
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
@@ -3250,8 +3274,8 @@ Respublikos kariuomenės statutuose numatytos priemonės, skirtos užtikrinti, k
 įtariamasis deramai elgtųsi ir šaukiamas atvyktų pas ikiteisminio tyrimo
 pareigūną, prokurorą, ikiteisminio tyrimo teisėją ar į teismą.
 2. Nutarimas
-arba nutartis skirti šio straipsnio 1 dalyje nurodytą kardomąją priemonę
-siunčiami karinio dalinio vadovybei.
+arba nutartis skirti šio straipsnio 1 dalyje nurodytą kardomąją priemonę siunčiami
+karinio dalinio vadovybei.
 3.
 Apie stebėjimo vykdymą karinio dalinio vadovybė raštu praneša ikiteisminio
 tyrimo pareigūnui, prokurorui ar teismui, paskyrusiems šią kardomąją priemonę.
@@ -3279,8 +3303,9 @@ lygių (MGL) dydžio bauda.
 
 139
 straipsnis. Kardomosios priemonės panaikinimas ar pakeitimas
-1. Paskirta kardomoji priemonė panaikinama, kai ji tampa
-nebereikalinga, arba pakeičiama griežtesne ar švelnesne, kai to reikalauja
+1. Paskirta
+kardomoji priemonė panaikinama, kai ji tampa nebereikalinga, arba pakeičiama
+griežtesne ar švelnesne, kai to reikalauja
 bylos aplinkybės. Kardomąją priemonę panaikina arba pakeičia prokuroras
 nutarimu arba teismas nutartimi.
 2. Jeigu
@@ -3414,9 +3439,9 @@ straipsnis. Asmens apžiūra
 tyrimo pareigūnas ar prokuroras turi teisę atlikti įtariamojo, nukentėjusiojo
 ar kito asmens kūno apžiūrą, prireikus nustatyti, ar ant jo kūno yra
 nusikalstamos veikos pėdsakų arba ypatingų žymių.
-2. Jeigu asmuo nesutinka,
-kad būtų atlikta jo kūno apžiūra, ikiteisminio tyrimo pareigūnas ar prokuroras
-priima nutarimą, kuris tam asmeniui privalomas.
+2. Jeigu asmuo
+nesutinka, kad būtų atlikta jo kūno apžiūra, ikiteisminio tyrimo pareigūnas ar
+prokuroras priima nutarimą, kuris tam asmeniui privalomas.
 3. Jeigu apžiūra
 yra susijusi su asmens kūno apnuoginimu, ją atlieka tos pačios lyties
 ikiteisminio tyrimo pareigūnas ar prokuroras arba gydytojas.
@@ -3456,27 +3481,26 @@ motyvuota ikiteisminio tyrimo teisėjo nutartimi. Nutartyje turi būti nurodyta,
 kokių iš šio straipsnio 1 ir 2 dalyse nurodytų objektų bus ieškoma.
 Neatidėliotinais atvejais krata gali būti daroma ir ikiteisminio tyrimo
 pareigūno ar prokuroro nutarimu, tačiau šiuo atveju per tris dienas nuo kratos
-atlikimo turi būti gaunamas ikiteisminio tyrimo teisėjo patvirtinimas dėl
-kratos darymo teisėtumo. Jei ikiteisminio tyrimo teisėjo patvirtinimas per šį
-terminą negautas, visi kratos metu paimti daiktai, vertybės ir dokumentai turi
-būti grąžinami asmenims, iš kurių jie paimti, o kratos rezultatais tolesniame
+atlikimo turi būti gaunamas ikiteisminio tyrimo teisėjo patvirtinimas dėl kratos
+darymo teisėtumo. Jei ikiteisminio tyrimo teisėjo patvirtinimas per šį terminą
+negautas, visi kratos metu paimti daiktai, vertybės ir dokumentai turi būti
+grąžinami asmenims, iš kurių jie paimti, o kratos rezultatais tolesniame
 procese negali būti remiamasi kaip įtariamojo ar kaltinamojo kaltumą
 pagrindžiančiais duomenimis.
 Dalies redakcija
 nuo  2011-09-01
 3. Krata daroma
-motyvuota ikiteisminio tyrimo teisėjo
-nutartimi. Nutartyje turi būti nurodyta, kokių iš šio straipsnio 1 ir 2 dalyse
-nurodytų objektų bus ieškoma.
+motyvuota ikiteisminio tyrimo teisėjo nutartimi. Nutartyje turi būti nurodyta,
+kokių iš šio straipsnio 1 ir 2 dalyse nurodytų objektų bus ieškoma.
 
 4. Darant
 kratą, turi dalyvauti buto, namo ar kitų patalpų, kuriose daroma krata,
-savininkas, nuomotojas, valdytojas, pilnametis jų šeimos narys ar artimasis giminaitis, o darant kratą įmonėje, įstaigoje ar
-organizacijoje, – tos įmonės, įstaigos ar organizacijos atstovas. Kai nėra
+savininkas, nuomotojas, valdytojas, pilnametis jų šeimos narys ar artimasis
+giminaitis, o darant kratą įmonėje, įstaigoje ar organizacijoje, – tos įmonės,
+įstaigos ar organizacijos atstovas. Kai nėra
 galimybės užtikrinti šių asmenų dalyvavimą, krata daroma kviestinio ar
-savivaldybės institucijos atstovo akivaizdoje.
-Prireikus kviestiniai gali būti kviečiami dalyvauti atliekant kratą ir kitais
-atvejais.
+savivaldybės institucijos atstovo akivaizdoje. Prireikus kviestiniai gali būti
+kviečiami dalyvauti atliekant kratą ir kitais atvejais.
 5. Krata žemėje,
 miške, vandens telkiniuose gali būti daroma ir nedalyvaujant savininkui,
 nuomotojui ar valdytojui, tačiau šiems asmenims vėliau pranešama raštu apie
@@ -3568,9 +3592,9 @@ vieta, kur daroma krata ar poėmis, gali būti pareigūnų apsupta.
 5. Daryti kratas
 ar poėmius nakties metu, išskyrus neatidėliotinus atvejus, draudžiama.
 6. Darantis
-kratą ar poėmį pareigūnas turi teisę paimti tik tuos daiktus ir dokumentus, kurie gali turėti reikšmės tyrimui. Daiktai ir dokumentai,
-kurių apyvarta įstatymų uždrausta, turi būti paimami neatsižvelgiant į jų ryšį
-su tyrimu.
+kratą ar poėmį pareigūnas turi teisę paimti tik tuos daiktus ir dokumentus, kurie gali
+turėti reikšmės tyrimui. Daiktai ir dokumentai, kurių apyvarta įstatymų uždrausta, turi būti paimami neatsižvelgiant į jų ryšį su
+tyrimu.
 7. Visi
 paimtieji daiktai ir dokumentai parodomi dalyvaujantiems asmenims ir
 išvardijami kratos ar poėmio protokole arba prie protokolo pridedamame
@@ -3613,10 +3637,9 @@ su poėmiu ar krata.
 2. Juridinio
 asmens nuosavybės teisė gali būti laikinai apribota prokuroro nutarimu, kai:
 1) siekiama
-užtikrinti galimą turto konfiskavimą
-Lietuvos Respublikos baudžiamojo kodekso 72 straipsnyje numatytais atvejais ir
-galimą išplėstinį turto konfiskavimą Lietuvos Respublikos baudžiamojo kodekso
-723 straipsnyje numatytais atvejais;
+užtikrinti galimą turto konfiskavimą Lietuvos Respublikos baudžiamojo kodekso
+72 straipsnyje numatytais atvejais ir galimą išplėstinį
+turto konfiskavimą Lietuvos Respublikos baudžiamojo kodekso 723 straipsnyje numatytais atvejais;
 2) siekiama
 užtikrinti civilinį ieškinį, jei yra pakankamas pagrindas juridinį asmenį
 įtraukti civiliniu atsakovu.
@@ -3648,14 +3671,13 @@ dienos. Ikiteisminio tyrimo teisėjo nutartis skundžiama aukštesniajam teismui
 6. Prokuroro
 nutarimu paskirtas laikinas nuosavybės teisės apribojimas negali trukti ilgiau
 kaip šešis mėnesius. Šis terminas ikiteisminio tyrimo teisėjo nutartimi gali
-būti pratęstas, tačiau ne daugiau kaip du kartus po tris mėnesius. Nutartis,
-kuria pratęsiamas laikinas nuosavybės teisės apribojimas, ir
-ikiteisminio tyrimo teisėjo atsisakymas pratęsti laikino nuosavybės teisės
-apribojimo terminą skundžiami šio Kodekso X dalyje nustatyta tvarka. Kai
-byla perduota į teismą, dėl laikino nuosavybės teisės apribojimo paskyrimo ar
-jo taikymo termino pratęsimo priimdamas nutartį nusprendžia teismas, kurio
-žinioje yra byla. Teismo nutartis skundžiama šio Kodekso X dalyje nustatyta
-tvarka.
+būti pratęstas, tačiau ne daugiau kaip du kartus po tris mėnesius. Nutartis, kuria
+pratęsiamas laikinas nuosavybės teisės apribojimas, ir ikiteisminio tyrimo
+teisėjo atsisakymas pratęsti laikino nuosavybės teisės apribojimo terminą
+skundžiami šio Kodekso X dalyje nustatyta tvarka. Kai byla perduota į
+teismą, dėl laikino nuosavybės teisės apribojimo paskyrimo ar jo taikymo
+termino pratęsimo priimdamas nutartį nusprendžia teismas, kurio žinioje yra
+byla. Teismo nutartis skundžiama šio Kodekso X dalyje nustatyta tvarka.
 7.
 Baudžiamosiose bylose dėl sunkių ar labai sunkių nusikaltimų arba kai
 įtariamasis yra pasislėpęs laikino nuosavybės teisės apribojimo termino
@@ -3708,8 +3730,8 @@ saugotojas ar administratorius (fizinio asmens vardas, pavardė, asmens kodas,
 gyvenamoji vieta; juridinio asmens pavadinimas, buveinės adresas, kodas);
 10) nutarimo
 vykdymo tvarka;
-11) nutarimo
-apskundimo tvarka.
+11) nutarimo apskundimo
+tvarka.
 Nuo 2011-09-01
 dalis papildyta nauju 9 punktu, buvusius 9-11 punktus laikant atitinkamai 10-12
 punktais
@@ -3756,13 +3778,11 @@ pakeitimai:
 153 straipsnis. Dokumentų dėl laikino
 nuosavybės teisės apribojimo perdavimas bankroto bylą nagrinėjančiam teismui
 1. Jeigu
-baudžiamojoje byloje, užtikrinant civilinį
-ieškinį, šio Kodekso 151 straipsnyje nustatyta tvarka laikinai apribota įmonės,
-kuriai iškelta bankroto byla, nuosavybės teisė, visi su laikinu nuosavybės
-teisės apribojimu susiję dokumentai gali būti perduoti bankroto bylą
-nagrinėjančiam teismui. Bankroto bylą
-nagrinėjantis teismas sprendžia visus su apribota nuosavybės teise susijusius
-klausimus.
+baudžiamojoje byloje, užtikrinant civilinį ieškinį, šio Kodekso 151 straipsnyje
+nustatyta tvarka laikinai apribota įmonės, kuriai iškelta bankroto byla, nuosavybės teisė, visi su laikinu
+nuosavybės teisės apribojimu susiję dokumentai gali būti perduoti bankroto bylą
+nagrinėjančiam teismui. Bankroto bylą nagrinėjantis teismas sprendžia visus su
+apribota nuosavybės teise susijusius klausimus.
 2. Baudžiamojoje
 byloje paskirtam turto saugotojui ar administratoriui išlieka visos teisės ir
 pareigos, kol laikinas nuosavybės teisės apribojimas bus panaikintas.
@@ -3788,8 +3808,8 @@ prokuroro nutarimu. Šiuo atveju per tris dienas nuo tokių veiksmų pradžios t
 būti gautas ikiteisminio tyrimo teisėjo sutikimas. Jei toks sutikimas
 negaunamas, pradėti veiksmai turi būti nutraukti, o visi įrašai nedelsiant
 sunaikinami.
-Dalies  redakcija
-nuo  2011-09-01
+Dalies
+redakcija nuo  2011-09-01
 1. Kai pagal prokuroro prašymą yra priimta
 ikiteisminio tyrimo teisėjo nutartis, ikiteisminio tyrimo pareigūnas gali
 klausytis asmenų pokalbių, perduodamų elektroninių ryšių tinklais, daryti jų
@@ -3888,13 +3908,14 @@ ją fiksuoti ir kaupti.
 tinklais, ar kitos elektroninių ryšių tinklais perduodamos informacijos turinio
 kontrolės fakto ikiteisminio tyrimo pareigūno surašytame protokole išdėstomas
 tik tyrimui reikšmingas duomenų bei garso įrašo turinys. Tyrimui reikšmės
-neturintys duomenys ir garso įrašai, kurie nėra bendroje laikmenoje su reikšmingais
-bylai duomenimis ir įrašais, prie bylos nepridedami ir tuoj pat prokuroro
-nutarimu sunaikinami surašius atitinkamą aktą.
+neturintys duomenys ir garso įrašai, kurie nėra bendroje laikmenoje su
+reikšmingais bylai duomenimis ir įrašais, prie bylos nepridedami ir tuoj pat
+prokuroro nutarimu sunaikinami surašius atitinkamą aktą.
 Straipsnio
 pakeitimai:
 [Nr. IX-1993](../pakeitimai/2004/IX-1993.md), 2004-01-29, Žin., 2004, Nr. 25-761 (2004-02-14)
-[Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
+[Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08,
+Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 [Nr. XI-1478](../pakeitimai/2011/XI-1478.md), 2011-06-21, Žin., 2011, Nr. 81-3965 (2011-07-05)
 
@@ -3911,9 +3932,8 @@ reikalinga tiriant nusikalstamą veiką.
 atsisakantys pateikti prokurorui reikalaujamą informaciją ar dokumentus, gali
 būti remiantis šio Kodekso 163 straipsniu nubausti bauda.
 3. Prokuroras
-šio straipsnio 1 dalyje nustatyta tvarka gautą informaciją gali panaudoti tik
-nusikalstamai veikai tirti. Nusikalstamos veikos tyrimui nereikalingą
-informaciją prokuroras privalo nedelsdamas sunaikinti.
+šio straipsnio 1 dalyje nustatyta tvarka gautą informaciją gali panaudoti tik nusikalstamai veikai tirti. Nusikalstamos veikos
+tyrimui nereikalingą informaciją prokuroras privalo nedelsdamas sunaikinti.
 4. Prokuroro
 pavedimu susipažinti su informacija šiame straipsnyje nustatyta tvarka gali ir
 ikiteisminio tyrimo pareigūnas.
@@ -3938,13 +3958,11 @@ prokuroro nutarimas.
 157 straipsnis. Laikinas nušalinimas nuo
 pareigų ar laikinas teisės užsiimti tam tikra veikla sustabdymas
 1.
-Nusikalstamos veikos tyrimo metu ikiteisminio
-tyrimo teisėjas, gavęs prokuroro prašymą, nutartimi turi teisę laikinai
-nušalinti įtariamąjį nuo pareigų ar laikinai sustabdyti teisę užsiimti tam
-tikra veikla, jei tai būtina, kad būtų greičiau ir nešališkiau ištirta
-nusikalstama veika ar užkirsta įtariamajam
-galimybė daryti naujas nusikalstamas veikas. Nutartis laikinai nušalinti
-įtariamąjį nuo pareigų siunčiama įtariamojo darbdaviui vykdyti.
+Nusikalstamos veikos tyrimo metu ikiteisminio tyrimo teisėjas, gavęs prokuroro
+prašymą, nutartimi turi teisę laikinai nušalinti įtariamąjį nuo pareigų ar laikinai sustabdyti teisę užsiimti
+tam tikra veikla, jei tai būtina, kad būtų greičiau ir nešališkiau ištirta
+nusikalstama veika ar užkirsta įtariamajam galimybė daryti naujas nusikalstamas
+veikas. Nutartis laikinai nušalinti įtariamąjį nuo pareigų siunčiama įtariamojo darbdaviui vykdyti.
 2. Laikinas nušalinimas nuo pareigų ar laikinas teisės
 užsiimti tam tikra veikla sustabdymas negali trukti ilgiau kaip
 šešis mėnesius. Prireikus šios priemonės taikymas gali būti pratęstas dar iki
@@ -3971,13 +3989,13 @@ neatskleidžiančių ikiteisminio tyrimo pareigūnų veiksmai
 Dalies redakcija
 iki  2011-09-01
 1. Tiriant labai sunkius ir sunkius nusikaltimus, taip
-pat Lietuvos Respublikos baudžiamojo kodekso XXVIII ir XXXVII skyriuose numatytus
-apysunkius nusikaltimus, be to, nusikaltimus, numatytus Lietuvos Respublikos
-baudžiamojo kodekso 225 straipsnio 1 ir 2 dalyse, 226 straipsnio 1 dalyje, 227
-straipsnio 1 ir 2 dalyse, 228 straipsnyje, ikiteisminio tyrimo pareigūnai
-tyrimą gali atlikti, neatskleisdami savo tapatybės. Šie pareigūnai šio Kodekso
-159 straipsnyje nustatyta tvarka gali atlikti nusikalstamą veiką imituojančius
-veiksmus.
+pat Lietuvos Respublikos baudžiamojo kodekso XXVIII ir XXXVII skyriuose
+numatytus apysunkius nusikaltimus, be to, nusikaltimus, numatytus Lietuvos
+Respublikos baudžiamojo kodekso 225 straipsnio 1 ir 2 dalyse, 226 straipsnio 1
+dalyje, 227 straipsnio 1 ir 2 dalyse, 228 straipsnyje, ikiteisminio tyrimo
+pareigūnai tyrimą gali atlikti, neatskleisdami savo tapatybės. Šie pareigūnai
+šio Kodekso 159 straipsnyje nustatyta tvarka gali atlikti nusikalstamą veiką
+imituojančius veiksmus.
 Dalies redakcija
 nuo  2011-09-01
 1. Tiriant nusikaltimus, ikiteisminio tyrimo
@@ -3985,9 +4003,9 @@ pareigūnai tyrimą gali atlikti, neatskleisdami savo tapatybės. Šie pareigūn
 šio Kodekso 159 straipsnyje nustatyta tvarka gali atlikti nusikalstamą veiką
 imituojančius veiksmus. Jeigu savo tapatybės neatskleidžiančių ikiteisminio
 tyrimo pareigūnų atliekamais veiksmais gali būti varžoma būsto neliečiamybė,
-susirašinėjimo ar kitokio susižinojimo ne elektroninių ryšių tinklais
-slaptumas, tokie veiksmai gali būti atliekami tiriant tik labai sunkius,
-sunkius ir apysunkius nusikaltimus.
+susirašinėjimo ar kitokio susižinojimo ne elektroninių ryšių tinklais slaptumas,
+tokie veiksmai gali būti atliekami tiriant tik labai sunkius, sunkius ir
+apysunkius nusikaltimus.
 
 Dalies redakcija
 iki  2011-09-01
@@ -4027,8 +4045,8 @@ padaryti nusikalstamą veiką.
 5. Ikiteisminio
 tyrimo pareigūnai, atlikdami tyrimą šiame straipsnyje nustatyta tvarka, negali
 taikyti procesinių prievartos priemonių, jeigu dėl to šio Kodekso III dalyje
-nustatyta tvarka nepriimtas atskiras nutarimas ar nutartis, išskyrus šiame Kodekse
-numatytus neatidėliotinus atvejus.
+nustatyta tvarka nepriimtas atskiras nutarimas ar nutartis, išskyrus šiame
+Kodekse numatytus neatidėliotinus atvejus.
 6. Ypatingais
 atvejais, kai nėra kitų galimybių nustatyti nusikaltimus darančius asmenis,
 šiame straipsnyje nustatyta tvarka tyrimą gali atlikti ir asmenys, kurie nėra
@@ -4106,8 +4124,8 @@ nuo 2011-09-01
 1. Ikiteisminio
 tyrimo teisėjas, gavęs prokuroro prašymą, gali paskirti asmens ar transporto
 priemonės arba objekto sekimą. Ikiteisminio tyrimo teisėjo nutartyje,
-ikiteisminio tyrimo pareigūno ar prokuroro nutarime paskirti asmens ar
-transporto priemonės arba objekto sekimą turi būti nurodyta:
+ikiteisminio tyrimo pareigūno ar prokuroro nutarime paskirti asmens ar transporto
+priemonės arba objekto sekimą turi būti nurodyta:
 1) asmuo ar
 transporto priemonė arba objektas, kuris bus sekamas;
 2) duomenys,
@@ -4209,10 +4227,11 @@ dėl tokios informacijos sunaikinimo priima prokuroras pasibaigus šio Kodekso
 apskundimo terminui arba išnagrinėjus proceso dalyvių skundus dėl ikiteisminio
 tyrimo nutraukimo.
 
-3. Šio straipsnio
-2 dalyje nustatyta tvarka turi būti sunaikinama ir tam tikra informacija, kai
-nusprendžiama, kad ji ar jos dalis baudžiamajame procese nebus naudojama kaip
-neturinti su juo ryšio, nors baudžiamasis procesas ir nenutraukiamas.
+3. Šio
+straipsnio 2 dalyje nustatyta tvarka turi būti sunaikinama ir tam tikra
+informacija, kai nusprendžiama, kad ji ar jos dalis baudžiamajame procese nebus
+naudojama kaip neturinti su juo ryšio, nors baudžiamasis procesas ir
+nenutraukiamas.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -4223,21 +4242,21 @@ redakcija iki  2011-09-01
 162
 straipsnis. Informacijos panaudojimas kitose baudžiamosiose bylose
 Vienoje
-baudžiamojoje byloje taikant šiame Kodekse
-numatytas procesinės prievartos priemones surinkta informacija apie privatų
-asmens gyvenimą gali būti panaudota kitoje baudžiamojoje byloje tik
-ikiteisminio tyrimo teisėjo ar teismo sutikimu.
+baudžiamojoje byloje taikant šiame Kodekse numatytas procesinės prievartos
+priemones surinkta informacija apie privatų asmens gyvenimą gali būti panaudota kitoje baudžiamojoje byloje tik ikiteisminio
+tyrimo teisėjo ar teismo sutikimu.
 Straipsnio
 redakcija nuo  2011-09-01
 162 straipsnis. Informacijos panaudojimas kitose
 baudžiamosiose bylose
 Vienoje
-baudžiamojoje byloje taikant šiame Kodekse numatytas procesines prievartos
-priemones surinkta informacija apie privatų asmens gyvenimą ikiteisminio
-tyrimo metu gali būti panaudota kitoje baudžiamojoje
-byloje tik aukštesniojo prokuroro nutarimu. Jeigu baudžiamoji byla yra teismo
-žinioje, sprendimas dėl informacijos panaudojimo kitoje baudžiamojoje byloje
-priimamas ikiteisminio tyrimo teisėjo ar teismo nutartimi.
+baudžiamojoje byloje taikant šiame Kodekse
+numatytas procesines prievartos priemones surinkta informacija apie privatų
+asmens gyvenimą ikiteisminio tyrimo metu gali būti panaudota kitoje
+baudžiamojoje byloje tik aukštesniojo prokuroro nutarimu. Jeigu baudžiamoji
+byla yra teismo žinioje, sprendimas dėl
+informacijos panaudojimo kitoje baudžiamojoje byloje priimamas ikiteisminio
+tyrimo teisėjo ar teismo nutartimi.
 Straipsnio
 pakeitimai:
 [Nr. XI-1478](../pakeitimai/2011/XI-1478.md), 2011-06-21, Žin., 2011, Nr. 81-3965 (2011-07-05)
@@ -4327,12 +4346,13 @@ straipsnis. Ikiteisminio tyrimo pradžia
 tyrimas pradedamas:
 1) gavus skundą,
 pareiškimą ar pranešimą apie nusikalstamą veiką;
-2) prokurorui ar ikiteisminio tyrimo pareigūnui patiems nustačius
-nusikalstamos veikos požymius.
+2) prokurorui ar ikiteisminio tyrimo
+pareigūnui patiems nustačius nusikalstamos veikos požymius.
 2. Šio Kodekso
-nustatytais atvejais ikiteisminis tyrimas pradedamas tik tuo atveju, kai yra nukentėjusiojo skundas.
-3. Kiekvienas ikiteisminio tyrimo pradžios atvejis
-užregistruojamas Lietuvos Respublikos generalinio prokuroro nustatyta tvarka.
+nustatytais atvejais ikiteisminis tyrimas pradedamas tik tuo atveju, kai yra
+nukentėjusiojo skundas.
+3. Kiekvienas ikiteisminio tyrimo pradžios atvejis užregistruojamas
+Lietuvos Respublikos generalinio prokuroro nustatyta tvarka.
 4. Apie
 pradėtą ikiteisminį tyrimą pranešama skundą, pareiškimą arba pranešimą
 padavusiam asmeniui.
@@ -4342,11 +4362,11 @@ Straipsnio pakeitimai:
 167 straipsnis. Ikiteisminio tyrimo
 pradžia tik pagal nukentėjusiojo skundą ar jo teisėto atstovo pareiškimą, ar
 prokuroro reikalavimą
-1. Dėl nusikalstamų veikų, numatytų Lietuvos
-Respublikos baudžiamojo kodekso 145 straipsnyje, 149 straipsnio 1 dalyje, 150
-straipsnio 1 dalyje, 151 straipsnio 1 dalyje, 178 straipsnio 1 ir 4 dalyse, 179
-straipsnio 1 ir 3 dalyse, 182 straipsnio 1 ir 3 dalyse, 183 straipsnio 1 ir 3
-dalyse, 184 straipsnio 1 ir 3 dalyse, 186 straipsnyje, 294 straipsnio 1 dalyje,
+1. Dėl nusikalstamų veikų, numatytų Lietuvos Respublikos
+baudžiamojo kodekso 145 straipsnyje, 149 straipsnio 1 dalyje, 150 straipsnio 1
+dalyje, 151 straipsnio 1 dalyje, 178 straipsnio 1 ir 4 dalyse, 179 straipsnio 1
+ir 3 dalyse, 182 straipsnio 1 ir 3 dalyse, 183 straipsnio 1 ir 3 dalyse, 184
+straipsnio 1 ir 3 dalyse, 186 straipsnyje, 294 straipsnio 1 dalyje,
 ikiteisminis tyrimas pradedamas tik tuo atveju, kai yra nukentėjusiojo skundas
 ar jo teisėto atstovo pareiškimas. Šiais atvejais procesas vyksta bendra
 tvarka.
@@ -4374,9 +4394,9 @@ nusikalstamą veiką yra akivaizdžiai neteisingi ar yra aiškios šio Kodekso 3
 straipsnio 1 dalyje nurodytos aplinkybės. Gauto skundo, pareiškimo ar pranešimo
 duomenų patikslinimui gali būti atlikta įvykio vietos apžiūra, įvykio liudytojų
 apklausos, taip pat iš valstybės ar savivaldybės įmonių, įstaigų, organizacijų,
-pareiškėjo ar asmens, kurio interesais pateiktas skundas, pareiškimas ar pranešimas,
-reikalaujami duomenys ar dokumentai, atliktos pareiškėjo ar asmens, kurio
-interesais pateiktas skundas, pareiškimas ar pranešimas, apklausos. Tokie
+pareiškėjo ar asmens, kurio interesais pateiktas skundas, pareiškimas ar
+pranešimas, reikalaujami duomenys ar dokumentai, atliktos pareiškėjo ar asmens,
+kurio interesais pateiktas skundas, pareiškimas ar pranešimas, apklausos. Tokie
 proceso veiksmai turi būti atlikti per kuo trumpesnius terminus.
 2. Atsisakydamas pradėti
 ikiteisminį tyrimą, prokuroras ar ikiteisminio tyrimo pareigūnas surašo
@@ -4417,9 +4437,8 @@ pakeitimai:
 169
 straipsnis. Prokuroro veiksmai pradedant ikiteisminį tyrimą
 1. Gavęs
-skundą, pareiškimą ar pranešimą apie padarytą nusikalstamą veiką arba pats
-nustatęs nusikalstamos veikos požymius, prokuroras tuoj pat pradeda ikiteisminį
-tyrimą.
+skundą, pareiškimą ar pranešimą apie padarytą nusikalstamą veiką arba pats nustatęs nusikalstamos veikos požymius,
+prokuroras tuoj pat pradeda ikiteisminį tyrimą.
 2. Pradėjęs
 ikiteisminį tyrimą, prokuroras arba pats atlieka visus reikalingus ikiteisminio
 tyrimo veiksmus, arba tai padaryti paveda ikiteisminio tyrimo įstaigai.
@@ -4450,24 +4469,22 @@ užbaigimo ir kaltinamojo akto surašymo.
 
 Dalies redakcija
 iki  2011-09-01
-5. Tik
-prokuroras gali kreiptis į ikiteisminio tyrimo teisėją dėl šio teisėjo
-kompetencijai priskirtų veiksmų atlikimo. Šio Kodekso 214 ir 217 straipsniuose numatytais atvejais prokuroro nutarimus dėl
-ikiteisminio tyrimo nutraukimo ir dėl nutraukto ikiteisminio tyrimo atnaujinimo
-turi patvirtinti ikiteisminio tyrimo teisėjas.
+5. Tik prokuroras gali kreiptis į ikiteisminio
+tyrimo teisėją dėl šio teisėjo kompetencijai priskirtų veiksmų atlikimo. Šio
+Kodekso 214 ir 217 straipsniuose numatytais atvejais prokuroro nutarimus dėl
+ikiteisminio tyrimo nutraukimo ir dėl nutraukto ikiteisminio tyrimo atnaujinimo turi patvirtinti
+ikiteisminio tyrimo teisėjas.
 Nuo 2011-09-01
 straipsnis papildomas nauja 5 dalimi, buvusi 5 dalis laikoma 6 dalimi
 5. Aukštesnysis
 prokuroras nustato prokurorų padarytus proceso įstatymų pažeidimus, panaikina
-neteisėtus ar nepagrįstus jų nutarimus ir duoda prokurorams privalomus
-nurodymus, išskyrus nurodymą, kokį proceso sprendimą priimti.
+neteisėtus ar nepagrįstus jų nutarimus ir
+duoda prokurorams privalomus nurodymus, išskyrus nurodymą, kokį proceso sprendimą priimti.
 6. Tik
-prokuroras gali kreiptis į ikiteisminio
-tyrimo teisėją dėl šio teisėjo kompetencijai priskirtų veiksmų atlikimo. Šio
-Kodekso 214 ir 217 straipsniuose numatytais atvejais prokuroro nutarimus dėl
+prokuroras gali kreiptis į ikiteisminio tyrimo teisėją dėl šio teisėjo
+kompetencijai priskirtų veiksmų atlikimo. Šio Kodekso 214 ir 217 straipsniuose numatytais atvejais prokuroro nutarimus dėl
 ikiteisminio tyrimo nutraukimo ir dėl nutraukto ikiteisminio tyrimo atnaujinimo
-turi patvirtinti ikiteisminio tyrimo
-teisėjas.
+turi patvirtinti ikiteisminio tyrimo teisėjas.
 Straipsnio
 pakeitimai:
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
@@ -4626,9 +4643,9 @@ dėl sunkių ir labai sunkių nusikaltimų – per devynis mėnesius.
 Dėl bylos sudėtingumo, didelės apimties ar kitų svarbių aplinkybių šio
 straipsnio 1 dalyje numatytus terminus ikiteisminiam tyrimui
 vadovaujančio prokuroro prašymu gali pratęsti aukštesnysis prokuroras
-rezoliucija. Ikiteisminis tyrimas turi būti prioritetinis bylose, kuriose
-įtariamieji yra suimti, taip pat bylose, kuriose įtariamieji ar nukentėjusieji
-yra nepilnamečiai.
+rezoliucija. Ikiteisminis tyrimas turi būti prioritetinis bylose, kuriose įtariamieji
+yra suimti, taip pat bylose, kuriose įtariamieji ar nukentėjusieji yra
+nepilnamečiai.
 3. Jeigu ikiteisminis tyrimas tęsiasi per ilgai, ikiteisminio tyrimo
 teisėjas, gavęs įtariamojo ar jo gynėjo skundą, gali priimti šio Kodekso 215
 straipsnyje numatytus sprendimus.
@@ -4639,9 +4656,9 @@ pakeitimai:
 177
 straipsnis. Ikiteisminio tyrimo duomenų neskelbtinumas
 1. Ikiteisminio
-tyrimo duomenys neskelbtini. Šie duomenys iki bylos nagrinėjimo teisme gali
-būti paskelbti tik prokuroro leidimu ir tik tiek, kiek pripažįstama leistina.
-Draudžiama skelbti duomenis apie
+tyrimo duomenys neskelbtini. Šie duomenys
+iki bylos nagrinėjimo teisme gali būti paskelbti tik prokuroro leidimu ir tik
+tiek, kiek pripažįstama leistina. Draudžiama skelbti duomenis apie
 nepilnamečius įtariamuosius ir nukentėjusiuosius.
 2. Reikiamais
 atvejais prokuroras ar ikiteisminio tyrimo pareigūnas įspėja proceso dalyvius
@@ -4754,10 +4771,10 @@ medžiagos.
 
 3. Protokolą
 pasirašo atlikęs tyrimo veiksmą asmuo, protokolą surašęs asmuo ir visi kiti
-asmenys, dalyvavę atliekant tyrimo veiksmą. Apie tai, kad dalyvavęs atliekant
-tyrimo veiksmą asmuo atsisako pasirašyti tyrimo veiksmo protokolą arba dėl
-fizinių trūkumų ar kitokių priežasčių negali jo pasirašyti, pažymima protokole
-ir tyrimo veiksmą atlikęs asmuo tai patvirtina parašu.
+asmenys, dalyvavę atliekant tyrimo veiksmą. Apie tai, kad dalyvavęs atliekant tyrimo
+veiksmą asmuo atsisako pasirašyti tyrimo veiksmo protokolą arba dėl fizinių
+trūkumų ar kitokių priežasčių negali jo pasirašyti, pažymima protokole ir
+tyrimo veiksmą atlikęs asmuo tai patvirtina parašu.
 4. Protokole
 daromi pakeitimai, pataisymai ir papildymai turi būti aptariami.
 5. Nuotraukos,
@@ -4778,19 +4795,19 @@ prieš tyrimo veiksmo pradžią įsitikinama jo asmens tapatybe ir kompetentingu
 išsiaiškinami jo santykiai su įtariamuoju ir nukentėjusiuoju, patikrinama, ar
 nėra pagrindo specialistą nušalinti. Prieš pradėdamas vykdyti savo pareigas,
 toks specialistas pasirašo rašytinį pasižadėjimą sąžiningai atlikti jam
-pavedamas užduotis; be to, jis įspėjamas dėl atsakomybės pagal Lietuvos
-Respublikos baudžiamojo kodekso 235 straipsnį už melagingos išvados ar
-paaiškinimo pateikimą.
+pavedamas užduotis; be to, jis įspėjamas dėl atsakomybės pagal Lietuvos Respublikos
+baudžiamojo kodekso 235 straipsnį už melagingos išvados ar paaiškinimo
+pateikimą.
 
 Straipsnio
 redakcija iki  2011-09-01
 181 straipsnis. Įtariamojo ir jo gynėjo,
 nukentėjusiojo ir jo atstovo teisė susipažinti su ikiteisminio
 tyrimo duomenimis
-1.
-Įtariamasis ir jo gynėjas, nukentėjusysis ir jo atstovas ikiteisminio tyrimo
-metu bet kuriuo momentu turi teisę susipažinti su ikiteisminio tyrimo duomenimis,
-taip pat daryti ikiteisminio tyrimo medžiagos kopijas ar išrašus. Prašymas
+1. Įtariamasis
+ir jo gynėjas, nukentėjusysis ir jo atstovas ikiteisminio tyrimo metu bet
+kuriuo momentu turi teisę susipažinti su ikiteisminio tyrimo duomenimis, taip
+pat daryti ikiteisminio tyrimo medžiagos kopijas ar išrašus. Prašymas
 susipažinti su ikiteisminio tyrimo medžiaga ar daryti ikiteisminio tyrimo
 medžiagos kopijas ar išrašus pateikiamas prokurorui. Prokuroras turi teisę
 neleisti susipažinti su visais ikiteisminio tyrimo duomenimis ar jų dalimi, jei
@@ -4799,9 +4816,9 @@ sėkmei. Atsisakydamas leisti susipažinti su visais ikiteisminio tyrimo
 duomenimis ar jų dalimi, taip pat atsisakydamas leisti daryti ikiteisminio
 tyrimo medžiagos kopijas ar išrašus, prokuroras privalo surašyti motyvuotą nutarimą.
 Šis nutarimas per septynias dienas gali būti apskųstas ikiteisminio tyrimo
-teisėjui. Ikiteisminio tyrimo teisėjas privalo tokį skundą išnagrinėti per septynias
-dienas nuo jo gavimo ir priimti nutartį. Ikiteisminio tyrimo teisėjo priimta
-nutartis neskundžiama.
+teisėjui. Ikiteisminio tyrimo teisėjas privalo tokį skundą išnagrinėti per
+septynias dienas nuo jo gavimo ir priimti nutartį. Ikiteisminio tyrimo teisėjo
+priimta nutartis neskundžiama.
 2. Prokuroras
 neturi teisės neleisti susipažinti su visais ikiteisminio tyrimo duomenimis ar
 daryti ikiteisminio tyrimo medžiagos kopijas ar išrašus, jei ikiteisminis
@@ -4835,13 +4852,13 @@ prašymui išnagrinėti reikalinga ikiteisminio tyrimo medžiaga, – per septyn
 Prokuroras turi teisę neleisti susipažinti su visais ikiteisminio tyrimo
 duomenimis ar jų dalimi, taip pat neleisti daryti ikiteisminio tyrimo medžiagos
 kopijas ar išrašus, jei toks susipažinimas, prokuroro manymu, galėtų pakenkti
-ikiteisminio tyrimo sėkmei. Atsisakydamas leisti susipažinti su visais ikiteisminio
-tyrimo duomenimis ar jų dalimi, taip pat atsisakydamas leisti daryti
-ikiteisminio tyrimo medžiagos kopijas ar išrašus, prokuroras privalo surašyti
-motyvuotą nutarimą. Šis nutarimas per septynias dienas nuo jo nuorašo gavimo
-dienos gali būti apskųstas ikiteisminio tyrimo teisėjui. Ikiteisminio tyrimo
-teisėjas privalo tokį skundą išnagrinėti per septynias dienas nuo jo
-gavimo ir priimti nutartį. Ikiteisminio tyrimo teisėjo priimta nutartis
+ikiteisminio tyrimo sėkmei. Atsisakydamas leisti susipažinti su visais
+ikiteisminio tyrimo duomenimis ar jų dalimi, taip pat atsisakydamas leisti
+daryti ikiteisminio tyrimo medžiagos kopijas ar išrašus, prokuroras privalo
+surašyti motyvuotą nutarimą. Šis nutarimas per septynias dienas nuo jo nuorašo
+gavimo dienos gali būti apskųstas ikiteisminio tyrimo teisėjui. Ikiteisminio
+tyrimo teisėjas privalo tokį skundą išnagrinėti per septynias dienas nuo
+jo gavimo ir priimti nutartį. Ikiteisminio tyrimo teisėjo priimta nutartis
 neskundžiama.
 2. Prokuroras
 neturi teisės neleisti susipažinti su visais ikiteisminio tyrimo duomenimis,
@@ -4854,12 +4871,12 @@ daryti ikiteisminio tyrimo medžiagos kopijas ar išrašus.
 įtariamasis yra suimtas, teisę susipažinti su ikiteisminio tyrimo duomenimis ir
 teisę daryti ikiteisminio tyrimo medžiagos kopijas ar išrašus turi jo gynėjas,
 o atsisakius gynėjo – įtariamasis.
-4. Jeigu įtariamasis
-– užsienio valstybės pilietis yra ne Lietuvos Respublikos teritorijoje, teisę
-susipažinti su ikiteisminio tyrimo dėl nusikaltimo, už kurį numatyta atsakomybė
-Lietuvos Respublikos tarptautinių sutarčių ir Baudžiamojo kodekso 7 straipsnio
-pagrindais, duomenimis ir teisę daryti ikiteisminio tyrimo medžiagos kopijas ar
-išrašus turi jo gynėjas.
+4. Jeigu
+įtariamasis – užsienio valstybės pilietis yra ne Lietuvos Respublikos
+teritorijoje, teisę susipažinti su ikiteisminio tyrimo dėl nusikaltimo, už kurį
+numatyta atsakomybė Lietuvos Respublikos tarptautinių sutarčių ir Baudžiamojo
+kodekso 7 straipsnio pagrindais, duomenimis ir teisę daryti ikiteisminio tyrimo
+medžiagos kopijas ar išrašus turi jo gynėjas.
 5. Turintys
 teisę paduoti skundą dėl sprendimo nutraukti ikiteisminį tyrimą asmenys,
 nurodyti šio Kodekso 214 straipsnio 3 dalyje, turi teisę šio straipsnio 1 ir 6 dalyse nustatyta tvarka susipažinti su visa
@@ -4867,8 +4884,8 @@ nutraukto ikiteisminio tyrimo medžiaga ar jos dalimi.
 6. Susipažinimo su ikiteisminio
 tyrimo medžiaga metu draudžiama daryti ikiteisminio tyrimo medžiagos kopijas,
 kai duomenys yra:
-1) apie nepilnamečius įtariamuosius
-ir nukentėjusiuosius;
+1) apie nepilnamečius
+įtariamuosius ir nukentėjusiuosius;
 2) apie privatų proceso dalyvių
 gyvenimą;
 3) dėl nusikalstamų veikų žmogaus
@@ -4912,25 +4929,26 @@ atsakomybės pagal Lietuvos Respublikos baudžiamojo kodekso 235 straipsnį už
 melagingų parodymų davimą. Visa tai pažymima protokole ir patvirtina liudytojas
 savo parašu.
 2. Apklausa
-pradedama pasiūlymu liudytojui papasakoti visa, kas jam žinoma apie aplinkybes, turinčias reikšmės bylai išspręsti. Po to
-liudytojui gali būti užduodami klausimai. Draudžiama užduoti atsakymą menančius
-klausimus.
+pradedama pasiūlymu liudytojui papasakoti visa, kas jam žinoma apie aplinkybes,
+turinčias reikšmės bylai išspręsti. Po to liudytojui gali būti užduodami
+klausimai. Draudžiama užduoti atsakymą
+menančius klausimus.
 
 Dalies redakcija
 iki  2011-09-01
 3. Liudytojo
-apklausos protokolas surašomas laikantis šio Kodekso 179 straipsnyje numatytų reikalavimų. Liudytojo parodymai
-užrašomi pirmuoju asmeniu ir kiek galima pažodžiui. Jeigu reikia, nurodomi
-liudytojui užduoti klausimai ir jo atsakymai.
+apklausos protokolas surašomas laikantis šio Kodekso 179 straipsnyje numatytų
+reikalavimų. Liudytojo parodymai užrašomi pirmuoju asmeniu ir kiek galima
+pažodžiui. Jeigu reikia, nurodomi liudytojui
+užduoti klausimai ir jo atsakymai.
 Dalies redakcija
 nuo  2011-09-01
 3. Liudytojo
-apklausos protokolas surašomas laikantis šio Kodekso
-179 straipsnyje numatytų reikalavimų. Liudytojo parodymai užrašomi pirmuoju
-asmeniu ir kiek galima pažodžiui. Jeigu reikia, nurodomi liudytojui užduoti
-klausimai ir jo atsakymai. Liudytojo asmens duomenys (išskyrus vardą, pavardę
-ir gimimo metus) saugomi atskirai nuo kitos
-ikiteisminio tyrimo medžiagos.
+apklausos protokolas surašomas laikantis šio Kodekso 179 straipsnyje numatytų
+reikalavimų. Liudytojo parodymai užrašomi pirmuoju asmeniu ir kiek galima pažodžiui. Jeigu reikia, nurodomi liudytojui
+užduoti klausimai ir jo atsakymai. Liudytojo asmens duomenys (išskyrus vardą,
+pavardę ir gimimo metus) saugomi atskirai nuo kitos ikiteisminio tyrimo
+medžiagos.
 
 4. Liudytojas, kuriam įstatymų nustatyta tvarka
 taikomos apsaugos nuo nusikalstamo poveikio priemonės, gali būti apklausiamas
@@ -4982,14 +5000,14 @@ kaip aštuoniolikos metų liudytoją ar nukentėjusįjį apklausia ikiteisminio
 tyrimo teisėjas šio Kodekso 184 straipsnio 3, 4, 5 dalyse nustatyta tvarka, kai
 vaiko interesais to prašo jo atstovas, prokuroras ar gynėjas arba šio Kodekso
 184 straipsnio 1 dalyje numatytais atvejais.
-2. Jaunesni kaip aštuoniolikos metų liudytojas ar nukentėjusysis
-ikiteisminio tyrimo metu paprastai apklausiami ne daugiau kaip vieną kartą. Jų
-apklausos metu gali būti daromas vaizdo ir garso įrašas. Jeigu jaunesnių kaip
-aštuoniolikos metų liudytojo ar nukentėjusiojo apklausoje dalyvauja įtariamasis
-ar jo gynėjas, ikiteisminio tyrimo teisėjas privalo užtikrinti, kad tokiam
-liudytojui ar nukentėjusiajam nebūtų daromas neleistinas poveikis. Jaunesni
-kaip aštuoniolikos metų liudytojas ir nukentėjusysis į teisiamąjį posėdį
-kviečiami tik išimtiniais atvejais.
+2. Jaunesni kaip aštuoniolikos metų liudytojas ar
+nukentėjusysis ikiteisminio tyrimo metu paprastai apklausiami ne daugiau kaip
+vieną kartą. Jų apklausos metu gali būti daromas vaizdo ir garso įrašas. Jeigu
+jaunesnių kaip aštuoniolikos metų liudytojo ar nukentėjusiojo apklausoje
+dalyvauja įtariamasis ar jo gynėjas, ikiteisminio tyrimo teisėjas privalo
+užtikrinti, kad tokiam liudytojui ar nukentėjusiajam nebūtų daromas neleistinas
+poveikis. Jaunesni kaip aštuoniolikos metų liudytojas ir nukentėjusysis į
+teisiamąjį posėdį kviečiami tik išimtiniais atvejais.
 3. Jei
 jaunesniam kaip aštuoniolikos metų liudytojui ar nukentėjusiajam įtariamasis
 gali daryti poveikį, ikiteisminio tyrimo teisėjas nutartimi įtariamajam
@@ -5011,13 +5029,13 @@ vaizdo įrašas tuoj po apklausos parodomas įtariamajam ir kitiems proceso
 dalyviams, kurie per ikiteisminio tyrimo teisėją turi teisę užduoti
 apklausiamam asmeniui klausimus.
 5. Jaunesnio
-kaip aštuoniolikos metų liudytojo ar nukentėjusiojo apklausoje turi teisę
-dalyvauti jo atstovas. Proceso dalyvių prašymu arba ikiteisminio tyrimo
-pareigūno, prokuroro ar ikiteisminio tyrimo teisėjo iniciatyva į jaunesnių kaip aštuoniolikos metų liudytojo arba
-nukentėjusiojo apklausą privalo būti kviečiamas valstybinės vaiko
+kaip aštuoniolikos metų liudytojo ar nukentėjusiojo
+apklausoje turi teisę dalyvauti jo atstovas. Proceso dalyvių prašymu arba
+ikiteisminio tyrimo pareigūno, prokuroro ar ikiteisminio tyrimo teisėjo
+iniciatyva į jaunesnių kaip aštuoniolikos metų liudytojo arba nukentėjusiojo
+apklausą privalo būti kviečiamas valstybinės vaiko
 teisių apsaugos institucijos atstovas arba psichologas, kurie padeda apklausti
-nepilnametį, atsižvelgdami į jo socialinę ir
-psichologinę brandą.
+nepilnametį, atsižvelgdami į jo socialinę ir psichologinę brandą.
 Straipsnio
 pakeitimai:
 [Nr. IX-1637](../pakeitimai/2003/IX-1637.md), 2003-06-19, Žin., 2003, Nr. 68-3070 (2003-07-09)
@@ -5034,8 +5052,8 @@ numatytais atvejais negali būti išduotas ar perduotas Lietuvos Respublikai, pr
 prašymu jis įtariamuoju pripažįstamas ikiteisminio tyrimo teisėjo nutartimi.
 Pranešime apie įtarimą, prokuroro nutarime ar ikiteisminio tyrimo teisėjo
 nutartyje pripažinti įtariamuoju turi būti nurodyta nusikalstama veika
-(padarymo vieta, laikas, kitos aplinkybės) ir baudžiamasis įstatymas,
-numatantis tą nusikalstamą veiką, taip pat išvardytos įtariamojo teisės.
+(padarymo vieta, laikas, kitos aplinkybės) ir baudžiamasis įstatymas, numatantis
+tą nusikalstamą veiką, taip pat išvardytos įtariamojo teisės.
 2. Prieš kitas
 apklausas naujas pranešimas apie įtarimą turi būti įteiktas tik tuo atveju, kai
 keičiasi įtarimo turinys.
@@ -5043,8 +5061,8 @@ keičiasi įtarimo turinys.
 tyrimo teisėjo nutartis pripažinti įtariamuoju užsienio valstybės pilietį dėl
 nusikaltimo, už kurį numatyta atsakomybė Lietuvos Respublikos tarptautinių
 sutarčių ir Baudžiamojo kodekso 7 straipsnio pagrindais, siunčiamas Lietuvos
-Respublikos tarptautinėse sutartyse numatytoms centrinėms susižinojimo
-įstaigoms užsienio valstybėje.
+Respublikos tarptautinėse sutartyse numatytoms centrinėms susižinojimo įstaigoms
+užsienio valstybėje.
 Straipsnio
 pakeitimai:
 [Nr. XI-1269](../pakeitimai/2010/XI-1269.md), 2010-12-23, Žin., 2010, Nr. 157-7981 (2010-12-31)
@@ -5059,10 +5077,11 @@ visada apklausiamas prieš jam skiriant kardomąją priemonę.
 pradžioje įtariamojo paklausiama, ar jis prisipažįsta padaręs nusikalstamą
 veiką, kurios padarymu įtariamas. Po to pasiūloma duoti parodymus apie įtarimo
 esmę. Vėliau įtariamajam gali būti užduodami klausimai.
-4. Įtariamojo apklausos protokolas surašomas laikantis šio Kodekso 179 straipsnyje
-nustatytų reikalavimų. Įtariamojo parodymai protokole užrašomi pirmuoju asmeniu
-ir kiek galima pažodžiui. Jeigu reikia, nurodomi įtariamajam užduoti klausimai
-ir jo atsakymai.
+4. Įtariamojo apklausos protokolas
+surašomas laikantis šio Kodekso 179 straipsnyje nustatytų reikalavimų.
+Įtariamojo parodymai protokole užrašomi
+pirmuoju asmeniu ir kiek galima pažodžiui. Jeigu reikia, nurodomi įtariamajam
+užduoti klausimai ir jo atsakymai.
 5. Proceso
 dalyvių prašymu arba ikiteisminio tyrimo pareigūno, prokuroro ar ikiteisminio
 tyrimo teisėjo iniciatyva į jaunesnio kaip aštuoniolikos metų įtariamojo
@@ -5147,18 +5166,19 @@ pagal išorę kuo panašesniais į atpažintiną. Parodymo atpažinti protokole
 nurodoma visų parodomų atpažinti asmenų pavardės, vardai, gimimo metai, ūgis,
 kūno sudėjimas, gyvenamoji vieta, drabužiai, kuriais jie apsirengę.
 2. Parodomų
-atpažinti asmenų turi būti ne mažiau kaip trys. Ši taisyklė netaikoma lavono atpažinimo
-atvejais.
+atpažinti asmenų turi būti ne mažiau kaip trys. Ši taisyklė netaikoma lavono
+atpažinimo atvejais.
 3. Parodymo
 atpažinti pradžioje atpažintinam asmeniui pasiūloma užimti bet kokią vietą tarp
 parodomų asmenų. Tai pažymima protokole.
 4. Parodomų
 asmenų grupė nufotografuojama arba kitaip vizualiai užfiksuojama.
 5. Jeigu
-parodyti asmens negalima, atpažinimas gali
-būti daromas pagal jo nuotrauką. Ji parodoma kartu su ne mažiau kaip trimis
-kitų asmenų nuotraukomis. Pagal nuotraukas asmuo gali būti parodomas atpažinti
-ir tais atvejais, kai to reikia liudytojo ar nukentėjusiojo asmens saugumui užtikrinti.
+parodyti asmens negalima, atpažinimas gali būti daromas pagal jo nuotrauką. Ji
+parodoma kartu su ne mažiau kaip trimis kitų
+asmenų nuotraukomis. Pagal nuotraukas asmuo gali būti parodomas atpažinti ir
+tais atvejais, kai to reikia liudytojo ar nukentėjusiojo asmens saugumui
+užtikrinti.
 6. Asmuo gali
 būti parodomas atpažinti ir iš vaizdo įrašo, padaryto laikantis šio straipsnio
 1 ir 2 dalyse nustatytų taisyklių.
@@ -5183,9 +5203,9 @@ suvokiamus požymius.
 194
 straipsnis. Parodymas atpažinti iš kolekcijų ir kartotekų
 1. Siekiant
-nustatyti nežinomą įtariamąjį, daiktą ar kitą objektą, liudytojui ar nukentėjusiajam
-gali būti parodomos ikiteisminio tyrimo įstaigoje surinktos asmenų nuotraukų ar
-vaizdo įrašų kartotekos, daiktų ar kitų objektų kolekcijos.
+nustatyti nežinomą įtariamąjį, daiktą ar kitą objektą, liudytojui ar
+nukentėjusiajam gali būti parodomos ikiteisminio tyrimo įstaigoje surinktos
+asmenų nuotraukų ar vaizdo įrašų kartotekos, daiktų ar kitų objektų kolekcijos.
 2. Parodymo
 atpažinti iš kolekcijų ir kartotekų pradžioje atpažįstantis asmuo turi būti
 apklaustas apie aplinkybes, kuriomis jis matė ar kitaip įsidėmėjo atpažintiną
@@ -5195,9 +5215,9 @@ jis gali atpažinti tą asmenį, daiktą ar kitą objektą.
 atpažinti iš kolekcijų ir kartotekų eiga turi būti fotografuojama arba kitaip
 vizualiai fiksuojama.
 4. Jeigu
-atpažįstantis asmuo parodo vieną iš kartotekoje užfiksuotų asmenų, daiktų ar
-kitų objektų, jam pasiūloma paaiškinti, pagal kokias žymes ar ypatybes jis
-pažino tą asmenį, daiktą ar kitą objektą.
+atpažįstantis asmuo parodo vieną iš kartotekoje
+užfiksuotų asmenų, daiktų ar kitų objektų, jam pasiūloma paaiškinti, pagal
+kokias žymes ar ypatybes jis pažino tą asmenį, daiktą ar kitą objektą.
 
 195
 straipsnis. Apklausa parodymo atpažinti metu
@@ -5233,12 +5253,12 @@ aplinkybėmis vietoje ir atsako į užduodamus klausimus. Parodymų tikrinimo
 vietoje metu turi būti laikomasi šiame Kodekse numatytų bendrųjų liudytojo ir
 įtariamojo apklausos taisyklių.
 3. Pagal
-apklausiamo asmens parodymus gali būti atkuriama įvykio situacija ir šis asmuo
-gali pademonstruoti parodymuose minimus veiksmus.
+apklausiamo asmens parodymus gali būti atkuriama įvykio situacija ir šis asmuo gali pademonstruoti parodymuose
+minimus veiksmus.
 4. Jeigu
-tikrinant parodymus vietoje randama kokių nors objektų, galinčių turėti reikšmės
-nusikalstamai veikai ištirti, jie turi būti paimami ir šis faktas nurodomas
-parodymų patikrinimo vietoje protokole.
+tikrinant parodymus vietoje randama kokių nors objektų, galinčių turėti
+reikšmės nusikalstamai veikai ištirti, jie turi būti paimami ir šis faktas
+nurodomas parodymų patikrinimo vietoje protokole.
 
 197
 straipsnis. Eksperimentas
@@ -5255,8 +5275,8 @@ anonimiškumas, ypatumai
 198 straipsnis. Nukentėjusiojo ar
 liudytojo teisė prašyti taikyti anonimiškumą
 1.
-Nukentėjusysis ar liudytojas šio Kodekso nustatyta tvarka gali prašyti
-prokurorą ar ikiteisminio tyrimo pareigūną taikyti jam anonimiškumą.
+Nukentėjusysis ar liudytojas šio Kodekso nustatyta tvarka gali prašyti prokurorą
+ar ikiteisminio tyrimo pareigūną taikyti jam anonimiškumą.
 2. Prokuroras ar
 ikiteisminio tyrimo pareigūnas, kai tam yra pagrindas, taiko nukentėjusiajam ar
 liudytojui anonimiškumą, taip pat imasi šiame Kodekse nustatytų priemonių
@@ -5272,12 +5292,12 @@ pakeitimai:
 
 199 straipsnis. Anonimiškumo taikymo
 nukentėjusiajam ir liudytojui pagrindai
-1.
-Nukentėjusiajam ir liudytojui anonimiškumas gali būti taikomas, jeigu:
+1. Nukentėjusiajam
+ir liudytojui anonimiškumas gali būti taikomas, jeigu:
 1)
-gresia realus pavojus nukentėjusiojo, liudytojo ar jų šeimos narių arba artimųjų
-giminaičių gyvybei, sveikatai, laisvei ar turtui, taip pat tarnybos, verslo ar
-kitiems teisėtiems interesams;
+gresia realus pavojus nukentėjusiojo, liudytojo ar jų šeimos narių arba
+artimųjų giminaičių gyvybei, sveikatai, laisvei ar turtui, taip pat tarnybos,
+verslo ar kitiems teisėtiems interesams;
 2) nukentėjusiojo ar liudytojo parodymai yra svarbūs
 baudžiamajame procese;
 3) nukentėjusysis ar liudytojas dalyvauja procese dėl
@@ -5322,9 +5342,8 @@ papildytas straipsniu :
 
 200 straipsnis. Nukentėjusiojo ar
 liudytojo anonimiškumo nustatymo tvarka
-1.
-Nukentėjusysis ar liudytojas prieš apklausą gali prašyti taikyti
-anonimiškumą.
+1. Nukentėjusysis
+ar liudytojas prieš apklausą gali prašyti taikyti anonimiškumą.
 2. Nustatęs, kad
 yra pagrindas taikyti anonimiškumą, prokuroras ar ikiteisminio tyrimo
 pareigūnas dar turi patikrinti, ar nukentėjusysis bei liudytojas:
@@ -5338,8 +5357,9 @@ asmeninių arba savanaudiškų motyvų gali duoti melagingus parodymus prieš
 įtariamąjį.
 3. Jeigu yra
 pagrindas taikyti anonimiškumą ir nėra šio straipsnio 2 dalyje numatytų
-aplinkybių, prokuroras ar ikiteisminio tyrimo pareigūnas priima motyvuotą nutarimą taikyti anonimiškumą.
-Ikiteisminio tyrimo pareigūno nutarimą turi patvirtinti prokuroras.
+aplinkybių, prokuroras ar ikiteisminio tyrimo pareigūnas priima motyvuotą
+nutarimą taikyti anonimiškumą. Ikiteisminio tyrimo pareigūno nutarimą turi
+patvirtinti prokuroras.
 4. Nutarimas
 taikyti anonimiškumą laikomas atskirai nuo bylos ir saugomas šio Kodekso 201
 straipsnio 2 dalyje nustatyta tvarka.
@@ -5350,9 +5370,9 @@ anonimiškumas
 1.
 Nukentėjusysis ir liudytojas, kuriems taikomas anonimiškumas, tyrimo veiksmų ir
 kituose bylos dokumentuose įvardijamas numeriu.
-2. Tikrieji asmens
-tapatybės duomenys surašomi specialiame tyrimo veiksmo protokolo priede. Šis
-priedas laikomas voke. Prokuroras ar ikiteisminio tyrimo pareigūnas voką
+2. Tikrieji
+asmens tapatybės duomenys surašomi specialiame tyrimo veiksmo protokolo priede.
+Šis priedas laikomas voke. Prokuroras ar ikiteisminio tyrimo pareigūnas voką
 užantspauduoja, pasirašo ir saugo atskirai nuo baudžiamosios bylos. Su voke
 esančiu specialiu tyrimo veiksmo protokolo priedu gali susipažinti prokuroras
 ar ikiteisminio tyrimo pareigūnas, ar ikiteisminio tyrimo teisėjas. Susipažinę
@@ -5362,12 +5382,12 @@ saugomas pas prokurorą ar bylą tiriančioje ikiteisminio tyrimo įstaigoje.
 Teismui pareikalavus, vokas perduodamas tiesiogiai teisėjui.
 4. Anonimiškumo
 taikymo atvejais tyrimo veiksmo protokolą, nutarimą ar kitokį bylos dokumentą
-surašo ir jį pasirašo tą veiksmą atlikęs, nutarimą ar kitokį bylos dokumentą surašęs
-prokuroras ar ikiteisminio tyrimo pareigūnas, ar ikiteisminio tyrimo teisėjas.
-Po kiekvieno tyrimo veiksmo atlikimo ar nutarimo priėmimo šio straipsnio
-2 dalyje nurodytame specialiame protokolo priede pažymima, kad nukentėjusysis
-ar liudytojas susipažino su tyrimo veiksmo protokolu ir nutarimu. Tai jie
-patvirtina savo parašais.
+surašo ir jį pasirašo tą veiksmą atlikęs, nutarimą ar kitokį bylos dokumentą
+surašęs prokuroras ar ikiteisminio tyrimo pareigūnas, ar ikiteisminio tyrimo
+teisėjas. Po kiekvieno tyrimo veiksmo atlikimo ar nutarimo priėmimo šio
+straipsnio 2 dalyje nurodytame specialiame protokolo priede pažymima, kad
+nukentėjusysis ar liudytojas susipažino su tyrimo veiksmo protokolu ir
+nutarimu. Tai jie patvirtina savo parašais.
 5. Tyrimo
 veiksmų protokoluose, nutarimuose, nutartyse bei kituose bylos dokumentuose
 nerašoma informacija, iš kurios būtų galima nustatyti tyrimo veiksme
@@ -5378,11 +5398,11 @@ taikomas anonimiškumas, asmens tapatybę.
 nukentėjusiajam ar liudytojui taikomo anonimiškumo atskleidimą
 Nukentėjusiojo
 ir liudytojo asmens tapatybę nurodantys duomenys, įforminti ir įslaptinti šio
-Kodekso 201 straipsnyje nustatyta tvarka, sudaro valstybės paslaptį.
-Susipažinti su tapatybę nurodančiais duomenimis turi teisę tik byloje
-dalyvaujantis prokuroras, ikiteisminio tyrimo pareigūnas ir teisėjas. Už
-įslaptintų duomenų paskelbimą jie atsako pagal Lietuvos Respublikos baudžiamojo
-kodekso 125 straipsnį.
+Kodekso 201 straipsnyje nustatyta tvarka, sudaro valstybės paslaptį. Susipažinti
+su tapatybę nurodančiais duomenimis turi teisę tik byloje dalyvaujantis
+prokuroras, ikiteisminio tyrimo pareigūnas ir teisėjas. Už įslaptintų duomenų
+paskelbimą jie atsako pagal Lietuvos Respublikos baudžiamojo kodekso 125
+straipsnį.
 
 203 straipsnis. Ikiteisminio tyrimo
 teisėjo atliekama nukentėjusiojo ar liudytojo, kuriems taikomas anonimiškumas,
@@ -5401,16 +5421,17 @@ tyrimo teisėjas gali pripažinti, kad apklausa turi būti atliekama gynėjui ir
 tyrimo teisėjas, apklausęs asmenį, su gautais parodymais supažindina gynėją ir
 įtariamąjį. Po to gynėjas ir įtariamasis turi teisę per ikiteisminio tyrimo
 teisėją užduoti klausimus nukentėjusiajam ar liudytojui. Jeigu iš užduotų
-klausimų būtų galima atskleisti apklausiamo asmens anonimiškumą, ikiteisminio
-tyrimo teisėjas turi teisę klausimų nepateikti arba juos performuluoti.
-Atsakymai į gynėjo ir įtariamojo klausimus įrašomi į apklausos
-protokolą. Su juo po apklausos gynėjas turi teisę susipažinti.
+klausimų būtų galima atskleisti apklausiamo asmens anonimiškumą, ikiteisminio tyrimo
+teisėjas turi teisę klausimų nepateikti arba juos performuluoti. Atsakymai į
+gynėjo ir įtariamojo klausimus įrašomi į apklausos protokolą. Su juo po
+apklausos gynėjas turi teisę susipažinti.
 4. Nukentėjusiojo
 ar liudytojo, kuriems taikomas anonimiškumas, apklausoje gali dalyvauti
 prokuroras.
 
 204 straipsnis. Nukentėjusiojo ar
-liudytojo, kuriems taikomas anonimiškumas, parodymo atpažinti ir akistatos ypatumai
+liudytojo, kuriems taikomas anonimiškumas, parodymo atpažinti ir akistatos
+ypatumai
 1. Jeigu
 atpažįstantysis yra asmuo, kuriam taikomas anonimiškumas, parodymas atpažinti
 atliekamas sudarant akustines ir vizualines kliūtis, trukdančias nustatyti
@@ -5426,10 +5447,10 @@ Objektų tyrimas IR APŽIŪRA
 205
 straipsnis. Objektų tyrimo tvarka
 1. Siekiant
-surasti nusikalstamos veikos pėdsakus ir kitus objektus, turinčius reikšmės tyrimui,
-nustatyti įvykio situaciją ir kitas reikšmingas bylai aplinkybes, atliekamas
-įvykio vietos, žmogaus kūno, lavono, vietovės, patalpų, dokumentų ir kitokių
-objektų tyrimas.
+surasti nusikalstamos veikos pėdsakus ir kitus objektus, turinčius reikšmės
+tyrimui, nustatyti įvykio situaciją ir kitas reikšmingas bylai aplinkybes,
+atliekamas įvykio vietos, žmogaus kūno, lavono, vietovės, patalpų, dokumentų ir
+kitokių objektų tyrimas.
 2. Daiktai,
 dokumentai ir kitokie objektai tiriami jų radimo vietoje. Daiktai, dokumentai
 ar kitokie objektai, kuriems ištirti reikia daug laiko arba kuriuos būtina
@@ -5446,11 +5467,11 @@ ir lavono tyrimą atlieka teismo medikas ar kitas gydytojas.
 2. Asmens
 psichinės būklės tyrimą atlieka teismo psichiatras, teismo psichologas.
 3. Oficialiai
-palaidotas lavonas gali būti iškastas (ekshumuotas) tik tuo atveju, kai yra
-priimta ikiteisminio tyrimo teisėjo nutartis. Ekshumuotą lavoną turi atpažinti
-jį pažinoję asmenys arba kitaip nustatoma jo
-tapatybė. Ekshumacijoje turi teisę dalyvauti mirusiojo šeimos nariai ar
-artimieji giminaičiai.
+palaidotas lavonas gali būti iškastas
+(ekshumuotas) tik tuo atveju, kai yra priimta ikiteisminio tyrimo teisėjo
+nutartis. Ekshumuotą lavoną turi atpažinti jį pažinoję asmenys arba kitaip
+nustatoma jo tapatybė. Ekshumacijoje turi teisę dalyvauti mirusiojo šeimos
+nariai ar artimieji giminaičiai.
 4. Asmens būsto ar tarnybinių patalpų, kurios nėra
 įvykio vieta, tyrimas gali būti atliekamas tik būsto savininko ar įmonės,
 įstaigos, organizacijos atstovo sutikimu arba ikiteisminio tyrimo teisėjo
@@ -5460,10 +5481,8 @@ jo šeimos narys arba įmonės, įstaigos, organizacijos atstovas.
 207
 straipsnis. Apžiūra
 1. Turinčius
-reikšmės nusikalstamai veikai ištirti
-daiktus ar kitus objektus, kurių nereikia tirti šio Kodekso 205 straipsnyje
-nustatyta tvarka, apžiūri prokuroras, ikiteisminio tyrimo pareigūnas ar
-specialistas.
+reikšmės nusikalstamai veikai ištirti daiktus ar kitus objektus, kurių nereikia
+tirti šio Kodekso 205 straipsnyje nustatyta tvarka, apžiūri prokuroras, ikiteisminio tyrimo pareigūnas ar specialistas.
 2. Dėl apžiūros
 surašomas protokolas. Apžiūros protokole smulkiai aprašomi apžiūrėti objektai,
 nurodomi jų požymiai, turintys reikšmės nusikalstamos veikos aplinkybėms
@@ -5511,15 +5530,14 @@ pasiūlytą asmenį, įsitikina jo asmens tapatybe, specialybe ir kompetentingum
 išsiaiškina jo santykius su įtariamuoju ir kitais proceso dalyviais, taip pat
 patikrina, ar nėra pagrindo ekspertą nušalinti.
 2. Į ekspertų
-sąrašą neįtraukti asmenys šaukiami ekspertais tik savanoriško susitarimo
-pagrindu.
+sąrašą neįtraukti asmenys šaukiami ekspertais tik savanoriško susitarimo pagrindu.
 3. Prieš
 skirdamas ekspertizę, ikiteisminio tyrimo teisėjas išaiškina asmeniui,
 neįtrauktam į ekspertų sąrašą, eksperto teises ir pareigas, priima jo priesaiką
 ir įspėja jį dėl atsakomybės pagal Lietuvos Respublikos baudžiamojo kodekso 235
 straipsnį už melagingos išvados pateikimą. Asmuo, skiriamas ekspertu, prisiekia
-ir po priesaikos tekstu pasirašo. Prisiekiantis asmuo turi teisę pasirinkti vieną
-iš šių priesaikos tekstų:
+ir po priesaikos tekstu pasirašo. Prisiekiantis asmuo turi teisę pasirinkti
+vieną iš šių priesaikos tekstų:
 1) „Aš,
 (vardas, pavardė), prisiekiu sąžiningai atlikti eksperto pareigas. Tepadeda man
 Dievas.“;
@@ -5570,9 +5588,10 @@ nusikalstama veika yra mažareikšmė;
 5) kai
 įtariamasis ir nukentėjusysis susitaiko Lietuvos Respublikos baudžiamojo
 kodekso 38 straipsnyje numatytais atvejais;
-6) kai įtariamasis
-perduodamas asmeniui, kuris vertas teismo pasitikėjimo, pagal laidavimą
-Lietuvos Respublikos baudžiamojo kodekso 40 straipsnyje numatytais atvejais;
+6) kai
+įtariamasis perduodamas asmeniui, kuris vertas teismo pasitikėjimo, pagal
+laidavimą Lietuvos Respublikos baudžiamojo kodekso 40 straipsnyje numatytais
+atvejais;
 7) kai
 įtariamasis Lietuvos Respublikos baudžiamojo kodekso 39(1)
 straipsnyje nurodytomis sąlygomis padeda atskleisti organizuotos grupės ar
@@ -5622,10 +5641,10 @@ ikiteisminio tyrimo nutraukimą ar ikiteisminio tyrimo teisėjo sprendimą
 nepatvirtinti prokuroro nutarimo dėl ikiteisminio tyrimo nutraukimo pranešama
 įtariamajam, jo atstovui, gynėjui, nukentėjusiajam ir civiliniam ieškovui bei
 jų atstovams išsiunčiant sprendimų nuorašus.
-4. Šio
-straipsnio 1 dalyje numatytas nutarimas gali būti skundžiamas aukštesniajam
-prokurorui. Jei aukštesnysis prokuroras atsisako patenkinti skundą, šis jo nutarimas
-gali būti skundžiamas ikiteisminio tyrimo teisėjui. Ikiteisminio
+4. Šio straipsnio
+1 dalyje numatytas nutarimas gali būti skundžiamas aukštesniajam prokurorui.
+Jei aukštesnysis prokuroras atsisako patenkinti skundą, šis jo nutarimas gali
+būti skundžiamas ikiteisminio tyrimo teisėjui. Ikiteisminio
 tyrimo teisėjo sprendimas dėl skundo, taip pat šio straipsnio 2 dalyje
 numatytas ikiteisminio tyrimo teisėjo sprendimas gali būti skundžiami šio
 Kodekso X dalyje nustatyta tvarka.
@@ -5648,10 +5667,10 @@ civiliniam atsakovui ir jų atstovams išsiunčiant sprendimų nuorašus.
 Šio straipsnio 1 dalyje numatytas nutarimas gali būti skundžiamas aukštesniajam
 prokurorui, kuris privalo išnagrinėti skundą ne vėliau kaip per dvidešimt dienų
 nuo jo gavimo. Jei aukštesnysis prokuroras atsisako patenkinti skundą,
-šis jo nutarimas gali būti skundžiamas ikiteisminio tyrimo teisėjui.
-Ikiteisminio tyrimo teisėjo sprendimas dėl skundo, taip pat šio straipsnio 2
-dalyje numatytas ikiteisminio tyrimo teisėjo sprendimas gali būti skundžiami
-šio Kodekso X dalyje nustatyta tvarka.
+šis jo nutarimas gali būti skundžiamas ikiteisminio tyrimo teisėjui. Ikiteisminio
+tyrimo teisėjo sprendimas dėl skundo, taip pat šio straipsnio 2 dalyje
+numatytas ikiteisminio tyrimo teisėjo sprendimas gali būti skundžiami šio
+Kodekso X dalyje nustatyta tvarka.
 5. Skundai dėl prokuroro nutarimo gali būti paduodami per
 dvidešimt dienų nuo nutarimo ar nutarties nuorašo gavimo dienos. Turintys teisę
 paduoti skundą asmenys, kurie dėl svarbių priežasčių praleido apskundimo
@@ -5686,7 +5705,8 @@ nagrinėti ikiteisminio tyrimo teisėjas surengia posėdį, į kurį kviečiami
 įtariamasis ar jo gynėjas ir prokuroras.
 3. Išnagrinėjęs skundą, ikiteisminio tyrimo teisėjas
 priima vieną iš šių nutarčių:
-1) skundą atmesti;
+1) skundą
+atmesti;
 2) įpareigoti
 prokurorą užbaigti ikiteisminį tyrimą per nustatytą terminą;
 3) ikiteisminį
@@ -5731,13 +5751,13 @@ tyrimo teisėjas patvirtina prokuroro nutarimą atnaujinti nutrauktą ikiteismin
 tyrimą. Ikiteisminio tyrimo teisėjo nutartis atsisakyti patvirtinti
 prokuroro nutarimą atnaujinti ikiteisminį tyrimą gali būti skundžiama šio
 Kodekso X dalyje nustatyta tvarka.
-2. Jei
-įtariamasis, dėl kurio padarytos veikos ikiteisminis tyrimas buvo nutrauktas
-šio Kodekso 212 straipsnio 5 punkte numatytu atveju, per vienerius metus nuo
-ikiteisminio tyrimo nutraukimo padaro naują nusikalstamą veiką, prokuroras
-Lietuvos Respublikos baudžiamojo kodekso 38 straipsnio 3 dalyje nurodytomis
-sąlygomis gali, o to paties straipsnio 4 dalyje nurodytomis sąlygomis privalo
-priimti nutarimą atnaujinti nutrauktą ikiteisminį tyrimą.
+2. Jei įtariamasis,
+dėl kurio padarytos veikos ikiteisminis tyrimas buvo nutrauktas šio Kodekso 212
+straipsnio 5 punkte numatytu atveju, per vienerius metus nuo ikiteisminio
+tyrimo nutraukimo padaro naują nusikalstamą veiką, prokuroras Lietuvos
+Respublikos baudžiamojo kodekso 38 straipsnio 3 dalyje nurodytomis sąlygomis
+gali, o to paties straipsnio 4 dalyje nurodytomis sąlygomis privalo priimti
+nutarimą atnaujinti nutrauktą ikiteisminį tyrimą.
 3. Jei
 įtariamasis, dėl kurio padarytos veikos ikiteisminis tyrimas buvo nutrauktas
 šio Kodekso 212 straipsnio 6 punkte numatytu atveju, kol nesibaigė laidavimo
@@ -5746,11 +5766,11 @@ laidavimo, prokuroras Lietuvos Respublikos baudžiamojo kodekso 40 straipsnio 6
 ir 7 dalyse nurodytomis sąlygomis gali, o to paties straipsnio 8 dalyje
 nurodytomis sąlygomis privalo priimti nutarimą atnaujinti nutrauktą ikiteisminį
 tyrimą.
-4. Jei įtariamasis,
-dėl kurio padarytos veikos ikiteisminis tyrimas buvo nutrauktas šio Kodekso 212
-straipsnio 7 punkte numatytu atveju, tolesnio proceso metu vengia duoti
-parodymus, prokuroras gali priimti nutarimą atnaujinti nutrauktą ikiteisminį
-tyrimą.
+4. Jei
+įtariamasis, dėl kurio padarytos veikos ikiteisminis tyrimas buvo nutrauktas
+šio Kodekso 212 straipsnio 7 punkte numatytu atveju, tolesnio proceso metu
+vengia duoti parodymus, prokuroras gali priimti nutarimą atnaujinti nutrauktą
+ikiteisminį tyrimą.
 5. Apie
 ikiteisminio tyrimo atnaujinimą pranešama įtariamajam, jo atstovui, gynėjui,
 nukentėjusiajam ir civiliniam ieškovui bei jų atstovams. Šie asmenys turi teisę
@@ -5788,8 +5808,8 @@ nutrauktas šio Kodekso 212 straipsnio 6 punkte numatytu atveju, kol nesibaigė
 laidavimo terminas, padaro naują nusikalstamą veiką arba jeigu laiduotojas
 atsisako laidavimo, prokuroras Lietuvos Respublikos baudžiamojo kodekso 40
 straipsnio 6 ir 7 dalyse nurodytomis sąlygomis gali, o to paties straipsnio 8
-dalyje nurodytomis sąlygomis privalo priimti nutarimą atnaujinti nutrauktą
-ikiteisminį tyrimą.
+dalyje nurodytomis sąlygomis privalo priimti nutarimą atnaujinti nutrauktą ikiteisminį
+tyrimą.
 6.
 Jeigu įtariamasis, dėl kurio padarytos veikos ikiteisminis tyrimas buvo
 nutrauktas šio Kodekso 212 straipsnio 7 punkte numatytu atveju, tolesnio
@@ -5870,8 +5890,8 @@ gauta atlikus papildomus proceso veiksmus. Prokuroro nutarimas atmesti prašymą
 papildyti ikiteisminį tyrimą neskundžiamas.
 
 5. Ikiteisminio
-tyrimo pareigūnas pateikia trumpą rašytinę atliktų ikiteisminio tyrimo veiksmų ataskaitą,
-jeigu prokuroras nenurodo kitaip.
+tyrimo pareigūnas pateikia trumpą rašytinę atliktų ikiteisminio tyrimo veiksmų
+ataskaitą, jeigu prokuroras nenurodo kitaip.
 6. Atlikus šiame
 straipsnyje numatytus veiksmus, prokuroras surašo kaltinamąjį aktą.
 7. Jeigu
@@ -5979,7 +5999,8 @@ teisėjas. Atsarginis teisėjas būna teisiamojo posėdžio salėje nuo bylos
 nagrinėjimo pradžios ir, kai procese negali dalyvauti bylą nagrinėjantis
 teisėjas, šį pakeičia.
 2. Jeigu
-atsarginis teisėjas, stojęs į pasitraukusiojo vietą trijų teisėjų kolegijoje, nereikalauja kartoti teismo veiksmų arba
+atsarginis teisėjas, stojęs į pasitraukusiojo vietą trijų teisėjų kolegijoje,
+nereikalauja kartoti teismo veiksmų arba
 vieno teisėjo nagrinėjamoje byloje to nenusprendžia pats, byla nagrinėjama
 toliau.
 
@@ -6002,11 +6023,11 @@ straipsnis. Apygardos teismui teismingos baudžiamosios bylos
 1. Apygardos teismui teismingos baudžiamosios bylos,
 kuriose asmenys kaltinami padarę sunkius ir labai sunkius nusikaltimus,
 išskyrus bylas, kuriose asmenys kaltinami padarę nusikal­timus, numatytus
-Lietuvos Respublikos baudžiamojo kodekso 135 straipsnio 1 dalyje, 149 straipsnio
-1, 2 ir 3 dalyse, 150 straipsnio 1, 2 ir 3 dalyse, 178 straipsnio 3 dalyje, 180
-straipsnio 2 ir 3 dalyse, 182 straipsnio 2 dalyje ir 260 straipsnio 1 ir 2
-dalyse, taip pat bylos, kuriose kaltinamieji nusikalstamos veikos padarymo metu
-buvo Respublikos Prezidentu, Seimo ar Vyriausybės nariais, Konsti­tucinio
+Lietuvos Respublikos baudžiamojo kodekso 135 straipsnio 1 dalyje, 149
+straipsnio 1, 2 ir 3 dalyse, 150 straipsnio 1, 2 ir 3 dalyse, 178 straipsnio 3
+dalyje, 180 straipsnio 2 ir 3 dalyse, 182 straipsnio 2 dalyje ir 260 straipsnio
+1 ir 2 dalyse, taip pat bylos, kuriose kaltinamieji nusikalstamos veikos
+padarymo metu buvo Respublikos Prezidentu, Seimo ar Vyriausybės nariais, Konsti­tucinio
 Teismo teisėjais, teisėjais ar prokurorais.
 2. Baudžiamąsias bylas, kuriose asmenys kaltinami padarę
 labai sunkius nusikaltimus, už kuriuos numatyta laisvės atėmimo iki gyvos
@@ -6077,9 +6098,9 @@ ji nepradėta nagrinėti teisiamajame posėdyje.
 2. Klausimą dėl
 bylos perdavimo iš vieno teismo kitam teismui išsprendžia:
 1) apygardos
-teismo, kurio veiklos teritorijoje yra šie teismai, pirmininkas ar šio
-apygardos teismo Baudžiamųjų bylų skyriaus pirmininkas, – kai byla perduodama
-iš vieno apylinkės teismo kitam apylinkės teismui;
+teismo, kurio veiklos teritorijoje yra šie teismai, pirmininkas ar šio apygardos
+teismo Baudžiamųjų bylų skyriaus pirmininkas, – kai byla perduodama iš vieno
+apylinkės teismo kitam apylinkės teismui;
 2) Lietuvos
 apeliacinio teismo pirmininkas ar šio teismo Baudžiamųjų bylų skyriaus
 pirmininkas, – kai byla perduodama iš vienos apygardos apylinkės teismo kitos
@@ -6131,8 +6152,7 @@ veiksmą ar organizuoti šio proceso veiksmo atlikimą;
 7) nutraukti
 bylą.
 Straipsnio pakeitimai:
-[Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10,
-Žin., 2003, Nr. 38-1734 (2003-04-24)
+[Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
@@ -6141,9 +6161,9 @@ straipsnis. Bylos perdavimas nagrinėti teisiamajame posėdyje
 1. Teisėjas,
 susipažinęs su byla ir nustatęs, kad nėra kliūčių nagrinėti bylą teisme, bylą
 perduoda nagrinėti teisiamajame posėdyje.
-2. Perduodant bylą
-nagrinėti teisiamajame posėdyje, ta pačia nutartimi gali būti išspręstas bylos
-išskyrimo ar bylų sujungimo klausimas.
+2. Perduodant
+bylą nagrinėti teisiamajame posėdyje, ta pačia nutartimi gali būti išspręstas
+bylos išskyrimo ar bylų sujungimo klausimas.
 3. Teisėjas, perduodamas bylą nagrinėti
 teisiamajame posėdyje,
 nutartyje suformuluoja sprendimą bylą perduoti nagrinėti teisiamajame posėdyje, nurodo kaltinamojo vardą ir pavardę,
@@ -6216,10 +6236,9 @@ prievartos priemonių taikymas, suimtas kaltinamasis nedelsiant paleidžiamas i�
 kardomojo kalinimo vietos, taip pat nusprendžiama dėl daiktinių įrodymų.
 2. Bylos
 nutraukimo klausimai nagrinėjami teismo posėdyje. Šiame posėdyje dalyvauja
-prokuroras, kaltinamasis, gynėjas,
-nukentėjusysis ir jo atstovas. Jeigu kaltinamasis neturi pasirinkęs gynėjo, jį
-paskiria teisėjas. Jeigu bylą teisiamajame posėdyje turėtų nagrinėti trijų
-teisėjų kolegija, bylos nutraukimo klausimą turi spręsti ši kolegija.
+prokuroras, kaltinamasis, gynėjas, nukentėjusysis ir jo atstovas. Jeigu kaltinamasis neturi pasirinkęs gynėjo, jį paskiria
+teisėjas. Jeigu bylą teisiamajame posėdyje turėtų nagrinėti trijų teisėjų
+kolegija, bylos nutraukimo klausimą turi spręsti ši kolegija.
 3. Teismo posėdyje
 teisėjas padaro pranešimą svarstomu klausimu. Po to kalba prokuroras ir
 gynėjas. Teisę kalbėti šiame posėdyje taip pat turi kiti jame dalyvaujantys
@@ -6230,7 +6249,8 @@ kambaryje. Posėdžio metu teismo posėdžio sekretorius rašo protokolą.
 straipsnis. Šaukimai į teisiamąjį posėdį
 1. Nagrinėjimo
 teisme dalyviai, taip pat liudytojai, ekspertai, specialistai ir vertėjai į
-teisiamąjį posėdį iškviečiami šaukimu. Šaukimo į teisiamąjį posėdį turinį nustato šio Kodekso 182 straipsnis.
+teisiamąjį posėdį iškviečiami šaukimu. Šaukimo į teisiamąjį posėdį turinį nustato šio Kodekso 182
+straipsnis.
 2. Jeigu byloje
 daug nukentėjusiųjų ar civilinių ieškovų, apie bylos nagrinėjimo teisme laiką jiems gali būti pranešama per spaudą.
 3. Jeigu
@@ -6285,8 +6305,7 @@ gaunami. Jeigu prašymai atmetami, dėl to priimama motyvuota nutartis.
 kurie buvo atmesti, palikti nenagrinėti dėl motyvų nebuvimo ar gauti
 pavėluotai, gali būti pakartoti teisiamajame posėdyje.
 3. Jeigu bylos
-perdavimo nagrinėti teisiamajame posėdyje ar
-pasirengimo nagrinėti teisme metu patenkinamas prašymas apklausti liudytoją,
+perdavimo nagrinėti teisiamajame posėdyje ar pasirengimo nagrinėti teisme metu patenkinamas prašymas apklausti liudytoją,
 kuriam reikėtų taikyti anonimiškumą, tai šiam liudytojui taikomas anonimiškumas
 ir jį apklausia ikiteisminio tyrimo teisėjas, laikydamasis šio Kodekso 201–204
 straipsniuose nustatytų taisyklių. Dėl šių
@@ -6315,10 +6334,10 @@ jaunesnį kaip aštuoniolikos metų liudytoją ar nukentėjusįjį, jeigu dėl
 apklausos teisiamajame posėdyje jam gali būti psichinė trauma ar kitokių sunkių
 pasekmių;
 3) atlieka šio
-Kodekso XIV skyriaus antrajame, trečiajame, ketvirtajame ir penktajame
-skirsniuose numatytą proceso veiksmą ar organizuoja šio proceso veiksmo
-atlikimą, jeigu šių veiksmų atlikti teisme dėl
-kokių nors priežasčių neįmanoma arba tai labai apsunkintų bylos nagrinėjimą.
+Kodekso XIV skyriaus antrajame, trečiajame, ketvirtajame ir penktajame skirsniuose
+numatytą proceso veiksmą ar organizuoja šio proceso veiksmo atlikimą, jeigu
+šių veiksmų atlikti teisme dėl kokių nors priežasčių neįmanoma arba tai labai
+apsunkintų bylos nagrinėjimą.
 2. Šio straipsnio 1 dalyje nurodytos apklausos
 atliekamos pagal šio Kodekso 184 ir 186 straipsniuose nustatytas taisykles.
 Straipsnio pakeitimai:
@@ -6338,7 +6357,8 @@ pirmininkas, atsižvelgdamas į bylos didelę apimtį ir sudėtingumą, šio
 straipsnio 1 ir 2 dalyse nustatytus terminus gali pratęsti, tačiau ne daugiau
 kaip trisdešimt dienų.
 Straipsnio pakeitimai:
-[Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
+[Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08,
+Žin., 2004, Nr. 115-4276 (2004-07-24)
 
 XIX skyrius
 Bendrosios nagrinėjimo teisme nuostatos
@@ -6346,10 +6366,10 @@ Bendrosios nagrinėjimo teisme nuostatos
 241
 straipsnis. Vadovavimas nagrinėjimui teisme
 1. Bylos
-nagrinėjimui teisme vadovauja teisiamojo posėdžio pirmininkas. Jį kolegialiai nagrinėjamoms
-byloms skiria teismo pirmininkas arba Baudžiamųjų bylų skyriaus pirmininkas.
-Teisėjas, kuris bylą nagrinėja vienas, turi visas teisiamojo posėdžio
-pirmininko teises ir pareigas.
+nagrinėjimui teisme vadovauja teisiamojo posėdžio pirmininkas. Jį kolegialiai
+nagrinėjamoms byloms skiria teismo pirmininkas arba Baudžiamųjų bylų skyriaus
+pirmininkas. Teisėjas, kuris bylą nagrinėja vienas, turi visas teisiamojo
+posėdžio pirmininko teises ir pareigas.
 2. Teisiamojo
 posėdžio pirmininkas imasi visų įstatymų numatytų priemonių, kad būtų išsamiai
 ir nešališkai ištirtos bylos aplinkybės. Jis šalina iš nagrinėjimo
@@ -6374,10 +6394,10 @@ galima tik išimtiniais įstatymų numatytais atvejais.
 
 243
 straipsnis. Nagrinėjimo teisme pertraukos
-Teisiamasis posėdis
-iki bylos išnagrinėjimo negali būti pertrauktas, išskyrus poilsiui, neatvykusių
-į posėdį asmenų pakartotiniam iškvietimui, naujų įrodymų išreikalavimui arba
-dėl kitų svarbių priežasčių daromas pertraukas.
+Teisiamasis
+posėdis iki bylos išnagrinėjimo negali būti pertrauktas, išskyrus poilsiui,
+neatvykusių į posėdį asmenų pakartotiniam iškvietimui, naujų įrodymų
+išreikalavimui arba dėl kitų svarbių priežasčių daromas pertraukas.
 
 244
 straipsnis. Bylos nagrinėjimo atidėjimas
@@ -6400,8 +6420,7 @@ straipsnis. Asmenys, dalyvaujantys bylą nagrinėjant teisme
 1. Bylos
 nagrinėjimas teisme vyksta posėdyje dalyvaujant teismo iškviestiems prokurorui,
 nukentėjusiajam ir jo atstovui, kaltinamajam, jo atstovui pagal įstatymą ir
-gynėjui, civiliniam ieškovui, civiliniam
-atsakovui bei jų atstovams.
+gynėjui, civiliniam ieškovui, civiliniam atsakovui bei jų atstovams.
 2. Nagrinėjant
 bylą teisme, gali dalyvauti keli prokurorai, vieną kaltinamąjį gali ginti keli
 gynėjai.
@@ -6449,8 +6468,8 @@ teismas turi teisę taikyti šio Kodekso 247 straipsnyje numatytas priemones.
 249 straipsnis. Nepilnamečio kaltinamojo
 atstovo pagal įstatymą neatvykimo pasekmės
 Nepilnamečio
-kaltinamojo atstovo pagal įstatymą neatvykimas nesustabdo bylos nagrinėjimo,
-jeigu teismas nepripažįsta, kad jo dalyvavimas būtinas.
+kaltinamojo atstovo pagal įstatymą neatvykimas nesustabdo bylos nagrinėjimo, jeigu
+teismas nepripažįsta, kad jo dalyvavimas būtinas.
 
 250
 straipsnis. Prokuroro ar gynėjo neatvykimo pasekmės
@@ -6507,13 +6526,16 @@ atidedamas.
 
 Dalies redakcija
 iki  2011-09-01
-3. Jeigu nagrinėjimo teisme metu nustatoma, kad surašytas iš esmės šio Kodekso 219 straipsnio reikalavimų neatitinkantis
-kaltinamasis aktas, ir tai trukdo nagrinėti bylą, byla perduodama prokurorui.
-Byla gali būti perduota prokurorui ir tuo atveju, jeigu yra jo prašymas papildyti
-ikiteisminį tyrimą. Teismas, perduodamas bylą proku­rorui, nustato konkretų terminą pažeidimams pašalinti ar ikiteisminiam
-tyrimui papildyti. Pašalinęs pažeidimus ar papildęs ikiteisminį tyrimą, prokuroras bylą teismui
-perduoda šio Kodekso 218 ir 220
-straipsniuose nustatyta tvarka.
+3. Jeigu nagrinėjimo teisme metu nustatoma, kad surašytas iš esmės šio Kodekso 219 straipsnio reikalavimų
+neatitinkantis kaltinamasis aktas,
+ir tai trukdo nagrinėti bylą, byla
+perduodama prokurorui. Byla gali būti perduota prokurorui ir tuo atveju, jeigu
+yra jo prašymas papildyti ikiteisminį tyrimą. Teismas, perduodamas bylą
+proku­rorui, nustato konkretų terminą
+pažeidimams pašalinti ar ikiteisminiam tyrimui papildyti. Pašalinęs pažeidimus
+ar papildęs ikiteisminį tyrimą,
+prokuroras bylą teismui perduoda šio Kodekso
+218 ir 220 straipsniuose nustatyta tvarka.
 Dalies redakcija
 nuo  2011-09-01
 3. Jeigu nagrinėjimo teisme metu nustatoma, kad surašytas iš esmės šio Kodekso 219 straipsnio reikalavimų
@@ -6529,9 +6551,9 @@ nutraukti ikiteisminį tyrimą. Prokuroras gali šio Kodekso 215 straipsnio 5
 dalyje nustatyta tvarka kreiptis į ikiteisminio tyrimo teisėją su prašymu
 pratęsti ikiteisminiam tyrimui užbaigti nustatytą terminą.
 
-4. Nagrinėjimo
-teisme metu, kai nustatomos šio Kodekso 3 straipsnio 1 dalies 2–9 punktuose
-numatytos aplinkybės, byla nutraukiama teismo nutartimi.
+4.
+Nagrinėjimo teisme metu, kai nustatomos šio Kodekso 3 straipsnio 1 dalies 2–9
+punktuose numatytos aplinkybės, byla nutraukiama teismo nutartimi.
 5. Nagrinėjimo teisme metu, kai nustatomi
 Lietuvos Respublikos
 baudžiamojo kodekso 36–40,
@@ -6582,8 +6604,8 @@ Išnagrinėjus baudžiamąją bylą, kaltinamasis gali būti pripažintas kaltu 
 remiantis kaltinamajame akte pateiktu veikos kvalifikavimu.
 3. Šio
 straipsnio 1 ir 2 dalyse nurodytais atvejais teismas praneša kaltinamajam ir jo
-gynėjui apie teisę prašyti pertraukos pasirengti gynybai. Patenkinęs tokį
-prašymą, teismas nustato konkretų pertraukos laiką.
+gynėjui apie teisę prašyti pertraukos pasirengti gynybai. Patenkinęs tokį prašymą,
+teismas nustato konkretų pertraukos laiką.
 4. Šio
 straipsnio 2 ir 3 dalių nuostatos netaikomos, kai kaltinime nurodyta veika
 perkvalifikuojama pagal baudžiamąjį įstatymą, numatantį lengvesnį nusikaltimą
@@ -6636,10 +6658,10 @@ pakartotinai pažeidę posėdžio tvarką ar parodę nepagarbą teismui, gali b�
 pašalinti iš posėdžių salės teismo nutartimi, o byloje nedalyvaujantys asmenys
 – teisiamojo posėdžio pirmininko patvarkymu.
 4. Nagrinėjimo
-teisme dalyviai ar nedalyvaujantys byloje asmenys, kurie nepaklūsta teismui arba
-teisiamojo posėdžio pirmininko sprendimui juos nušalinti nuo bylos nagrinėjimo
-arba pašalinti iš posėdžių salės arba nors ir paklūsta, tačiau tai daro
-triukšmaudami ar rodydami kitokią nepagarbą teismui, gali būti tuoj pat
+teisme dalyviai ar nedalyvaujantys byloje asmenys, kurie nepaklūsta teismui
+arba teisiamojo posėdžio pirmininko sprendimui juos nušalinti nuo bylos
+nagrinėjimo arba pašalinti iš posėdžių salės arba nors ir paklūsta, tačiau tai
+daro triukšmaudami ar rodydami kitokią nepagarbą teismui, gali būti tuoj pat
 nubausti bauda arba areštu remiantis šio Kodekso 163 straipsniu. Areštas negali
 būti paskirtas prokurorui ir gynėjui.
 
@@ -6663,24 +6685,24 @@ straipsnio 4 dalyje numatytos nuobaudos.
 261
 straipsnis. Teisiamojo posėdžio protokolas
 1. Teisiamojo
-posėdžio protokole turi būti nurodoma: posėdžio vieta ir laikas (kada jis buvo pradėtas ir baigtas); teismo pavadinimas
-ir sudėtis, sekretorius, vertėjas, nagrinėjimo teisme dalyviai ir kiti teismo
+posėdžio protokole turi būti nurodoma: posėdžio vieta ir laikas (kada jis buvo
+pradėtas ir baigtas); teismo pavadinimas ir
+sudėtis, sekretorius, vertėjas, nagrinėjimo teisme dalyviai ir kiti teismo
 pašaukti asmenys; nagrinėjama byla; kaltinamajam paskirta kardomoji priemonė;
 kaltinamojo asmens duomenys; teismo veiksmai iš eilės, kaip jie buvo atliekami; nagrinėjimo teisme dalyvių, liudytojų,
 ekspertų ir kitų asmenų pareiškimai bei prašymai; nutartys, teismo priimtos
 pačioje posėdžių salėje; nuoroda apie nutarčių priėmimą pasitarimų kambaryje;
-kad kaltinamajam ir kitiems bylos
-nagrinėjimo teisme dalyviams išaiškintos jų teisės ir pareigos; kaltinamųjų,
-nukentėjusiųjų ir liudytojų parodymų turinys, šių asmenų pavardės, vardai ir
-gimimo metai, taip pat ekspertų ir specialistų išvadų turinys; teisiamajame
-posėdyje atliktų apžiūrų ir kitų įrodymų
-rinkimo bei tyrimo veiksmų rezultatai; turinys viso to, ką nagrinėjimo teisme
-dalyviai prašė įrašyti į protokolą; buvę teisiamojo posėdžio salėje tvarkos
-pažeidimo faktai ir pažeidėjai, taip pat teisiamojo posėdžio pirmininko
-patvarkymai pagal šio Kodekso 259 straipsnio
-3 dalį; trumpas nagrinėjimo teisme dalyvių baigiamųjų kalbų turinys; trumpas
-kaltinamojo paskutinio žodžio turinys; nuoroda apie nuosprendžio paskelbimą ir
-nuosprendžio apskundimo tvarkos bei termino išaiškinimą.
+kad kaltinamajam ir kitiems bylos nagrinėjimo teisme dalyviams išaiškintos jų teisės ir pareigos; kaltinamųjų, nukentėjusiųjų ir
+liudytojų parodymų turinys, šių asmenų pavardės, vardai ir gimimo metai, taip
+pat ekspertų ir specialistų išvadų turinys; teisiamajame posėdyje atliktų
+apžiūrų ir kitų įrodymų rinkimo bei tyrimo
+veiksmų rezultatai; turinys viso to, ką nagrinėjimo teisme dalyviai prašė
+įrašyti į protokolą; buvę teisiamojo posėdžio salėje tvarkos pažeidimo faktai
+ir pažeidėjai, taip pat teisiamojo posėdžio pirmininko patvarkymai pagal šio
+Kodekso 259 straipsnio 3 dalį; trumpas
+nagrinėjimo teisme dalyvių baigiamųjų kalbų turinys; trumpas kaltinamojo
+paskutinio žodžio turinys; nuoroda apie nuosprendžio paskelbimą ir nuosprendžio
+apskundimo tvarkos bei termino išaiškinimą.
 2. Nagrinėjimo
 teisme dalyvių prašymu asmenų parodymai, paaiškinimai arba pareiškimai ištisai
 arba atskiros jų dalys posėdžio pirmininko patvarkymu į teisiamojo posėdžio
@@ -6702,13 +6724,13 @@ pasirašo teisiamojo posėdžio pirmininkas ir sekretorius.
 dienas po teisiamojo posėdžio protokolo pasirašymo nagrinėjimo teisme dalyviai gali su juo susipažinti ir pateikti savo
 pastabas, taip pat nurodyti jo neteisingumą ar neišsamumą. Pateiktas pastabas
 išnagrinėja teisiamojo posėdžio pirmininkas ir, jeigu su jomis sutinka,
-patvirtina jų teisingumą bei prideda prie
-teisiamojo posėdžio protokolo.
+patvirtina jų teisingumą bei prideda prie teisiamojo posėdžio protokolo.
 7. Jeigu
 teisiamojo posėdžio pirmininkas nesutinka su pastabomis, jos pateikiamos
 nagrinėti teismo posėdyje, pastabos dėl trijų teisėjų kolegijos išnagrinėtų
-bylų – tiems patiems teisėjams, kurie nagrinėjo bylą. Jeigu ta pati teismo sudėtis negalima, du teisėjai privalo
-būti iš bylą nagrinėjusiųjų. Į šį teismo posėdį kviečiami pastabas pateikę
+bylų – tiems patiems teisėjams, kurie nagrinėjo bylą. Jeigu ta pati teismo
+sudėtis negalima, du teisėjai privalo būti
+iš bylą nagrinėjusiųjų. Į šį teismo posėdį kviečiami pastabas pateikę
 nagrinėjimo teisme dalyviai.
 8. Išnagrinėjęs
 pastabas, teismas priima motyvuotą nutartį patvirtinti jų teisingumą arba jas
@@ -6865,10 +6887,10 @@ atsakymą.
 272
 straipsnis. Kaltinamojo apklausa
 1. Po kaltinamojo atsakymų dėl kaltinimo teisiamojo
-posėdžio pirmininkas išaiškina jam teisę duoti paaiškinimus, atsakyti į
-klausimus ar atsisakyti tai daryti. Be to, pirmininkas paaiškina, kad
-kaltinamasis posėdyje turi teisę užduoti klausimų apklausiamiems asmenims ir
-duoti paaiškinimus dėl tiriamų įrodymų.
+posėdžio pirmininkas išaiškina jam teisę duoti paaiškinimus, atsakyti į klausimus
+ar atsisakyti tai daryti. Be to, pirmininkas paaiškina, kad kaltinamasis
+posėdyje turi teisę užduoti klausimų apklausiamiems asmenims ir duoti
+paaiškinimus dėl tiriamų įrodymų.
 2. Jeigu
 nagrinėjant bylą teisme dalyvauja keli kaltinamieji ir jie pageidauja duoti
 parodymus, parodymų davimo eilę nustato teismas, atsiklausęs kaltinamųjų ir jų
@@ -6886,8 +6908,8 @@ nepilnametį atsižvelgdami į jo socialinę ir psichologinę brandą.
 straipsnis. Sutrumpintas įrodymų tyrimas
 1. Jeigu
 kaltinamasis, kuris nėra kaltinamas padaręs labai sunkų ar sunkų nusikaltimą,
-po kaltinamojo akto paskelbimo teismui pareiškė, kad prisipažįsta esąs kaltas
-ir pageidauja tuojau pat duoti parodymus bei sutinka, kad kiti įrodymai nebūtų
+po kaltinamojo akto paskelbimo teismui pareiškė, kad prisipažįsta esąs kaltas ir
+pageidauja tuojau pat duoti parodymus bei sutinka, kad kiti įrodymai nebūtų
 tiriami, įrodymų tyrimas apklausus kaltinamąjį ir įvykdžius šio Kodekso 291
 straipsnio reikalavimus gali būti nutrauktas, jei nusikalstamos veikos padarymo
 aplinkybės nekelia abejonių ir su tokiu sutrumpintu įrodymų tyrimu sutinka
@@ -6904,9 +6926,8 @@ pakankamas pagrindas manyti, kad kaltinamojo dalyvavimas kliudys kitam
 kaltinamajam, nukentėjusiajam ar liudytojui duoti teisingus parodymus, teismo
 nutartimi šis kaltinamasis gali būti laikinai pašalintas iš posėdžio salės.
 Šiuo atveju, kai kaltinamasis grįžta į teisiamojo posėdžio salę, teisiamojo
-posėdžio pirmininkas jam praneša duotų parodymų turinį ir suteikia galimybę
-užduoti klausimus apklaustiems asmenims, taip pat dėl parodymų duoti savo
-paaiškinimus.
+posėdžio pirmininkas jam praneša duotų parodymų turinį ir suteikia galimybę užduoti
+klausimus apklaustiems asmenims, taip pat dėl parodymų duoti savo paaiškinimus.
 
 275
 straipsnis. Klausimų uždavimas teisiamajame posėdyje
@@ -6915,17 +6936,20 @@ klausimus teisme apklausiamiems kaltinamiesiems, nukentėjusiesiems,
 liudytojams, ekspertams ir specialistams
 turi teisę prokuroras, nukentėjusysis, civilinis ieškovas, civilinis atsakovas
 ir jų atstovai, gynėjas, kaltinamojo atstovas pagal įstatymą ir kaltinamasis.
-Teismo leidimu kaltinamiesiems, nukentėjusiesiems, liudytojams klausimus gali užduoti ir ekspertas bei specialistas.
+Teismo leidimu kaltinamiesiems, nukentėjusiesiems, liudytojams klausimus gali
+užduoti ir ekspertas bei specialistas.
 Draudžiama užduoti atsakymą menančius klausimus.
 2. Jeigu
 liudytojas yra pašauktas į teisiamąjį posėdį vieno iš nagrinėjimo teisme
 dalyvio prašymu, šis dalyvis tam liudytojui klausimus užduoda pirmas.
-3. Teisėjai apklausiamiems asmenims turi teisę užduoti
+3. Teisėjai
+apklausiamiems asmenims turi teisę užduoti
 klausimus bet kuriuo įrodymų tyrimo metu.
 4. Teisėjai ir
 teisiamojo posėdžio pirmininko leidimu nagrinėjimo teisme dalyviai klausimus
-apklausiamiems asmenims užduoda tiesiogiai. Nagrinėjimo teisme dalyviams, kurie piktnaudžiauja šia teise, pirmininkas gali ją
-atimti ir leisti užduoti klausimus tik per jį.
+apklausiamiems asmenims užduoda tiesiogiai. Nagrinėjimo teisme dalyviams, kurie
+piktnaudžiauja šia teise, pirmininkas gali
+ją atimti ir leisti užduoti klausimus tik per jį.
 5. Jaunesniems kaip aštuoniolikos metų
 nukentėjusiesiems ir liudytojams klausimai užduodami tik per teisiamojo
 posėdžio pirmininką, o prireikus – per atstovą.
@@ -7101,15 +7125,15 @@ dalyviams nustatyti apklausiamo asmens tapatybę.
 posėdžių salėje nėra galimybių sudaryti šio straipsnio 2 dalyje numatytas
 akustines ir vizualines kliūtis, liudytojas, kuriam taikomas anonimiškumas,
 apklausiamas ne teismo posėdžių salėje, o kitoje vietoje kitiems nagrinėjimo
-teisme dalyviams nedalyvaujant. Prieš tokio asmens apklausą kiti nagrinėjimo
-teisme dalyviai teisiamojo posėdžio pirmininkui raštu pateikia klausimus,
-kuriuos jie nori užduoti tam liudytojui. Taip apklausto liudytojo parodymus
-teisiamojo posėdžio protokole užrašo teisiamojo posėdžio pirmininkas arba
-vienas iš teisėjų. Šiuos parodymus teisiamojo posėdžio pirmininkas arba vienas
-iš teisėjų balsu perskaito teisiamajame posėdyje. Kitų nagrinėjimo teisme
-dalyvių pakartotiniai ir papildomi klausimai, kuriuos šie nori užduoti po to,
-kai apklausto liudytojo parodymus teisiamojo posėdžio pirmininkas arba vienas
-iš teisėjų balsu perskaitė teisiamajame posėdyje, užduodami ir į juos atsakoma
+teisme dalyviams nedalyvaujant. Prieš tokio asmens apklausą kiti nagrinėjimo teisme
+dalyviai teisiamojo posėdžio pirmininkui raštu pateikia klausimus, kuriuos jie
+nori užduoti tam liudytojui. Taip apklausto liudytojo parodymus teisiamojo
+posėdžio protokole užrašo teisiamojo posėdžio pirmininkas arba vienas iš
+teisėjų. Šiuos parodymus teisiamojo posėdžio pirmininkas arba vienas iš teisėjų
+balsu perskaito teisiamajame posėdyje. Kitų nagrinėjimo teisme dalyvių
+pakartotiniai ir papildomi klausimai, kuriuos šie nori užduoti po to, kai
+apklausto liudytojo parodymus teisiamojo posėdžio pirmininkas arba vienas iš
+teisėjų balsu perskaitė teisiamajame posėdyje, užduodami ir į juos atsakoma
 šioje dalyje nustatyta tvarka.
 4. Atskirais
 atvejais, kai liudytojo, kuriam taikomas anonimiškumas, atvykimas į teismą
@@ -7132,9 +7156,9 @@ perskaitymą.
 kaip aštuoniolikos metų nukentėjusiojo apklausoje turi dalyvauti jo atstovas.
 Tokio amžiaus nukentėjusysis ir jo atstovas teismo nutartimi gali dalyvauti ne
 visą bylos nagrinėjimo laiką. Jei jaunesniam kaip aštuoniolikos metų
-nukentėjusiajam dėl apklausos teisme gali būti psichinė trauma ar kitokių sunkių
-pasekmių, nukentėjusysis teisiamajame posėdyje gali būti neapklausiamas. Šiuo
-atveju teisme turi būti balsu perskaitomi parodymai, nukentėjusiojo duoti
+nukentėjusiajam dėl apklausos teisme gali būti psichinė trauma ar kitokių
+sunkių pasekmių, nukentėjusysis teisiamajame posėdyje gali būti neapklausiamas.
+Šiuo atveju teisme turi būti balsu perskaitomi parodymai, nukentėjusiojo duoti
 ikiteisminio tyrimo teisėjui.
 4. Nukentėjusysis, kuriam taikomas anonimiškumas,
 apklausiamas laikantis šio Kodekso 282 straipsnyje nustatytų taisyklių.
@@ -7148,8 +7172,8 @@ pakeitimai:
 284 straipsnis. Specialisto dalyvavimas
 nagrinėjant bylą teisme ir specialisto apklausa
 1. Jeigu ikiteisminio tyrimo metu pateikta
-specialisto išvada yra pakankamai aiški ir išsami, ji teismo posėdyje
-paskelbiama specialistui nedalyvaujant.
+specialisto išvada yra pakankamai aiški ir išsami, ji teismo posėdyje paskelbiama
+specialistui nedalyvaujant.
 2. Specialistas į teismo posėdį šaukiamas apklausai
 tik tuo atveju, kai teismas nusprendžia, kad jo parodymai būtini specialisto
 išvadai paaiškinti ar papildyti.
@@ -7197,9 +7221,8 @@ nebuvo pateikta klausimų, turi teisę nurodyti jas ekspertizės akte.
 aktą arba eksperto aktą, kad negalima pateikti išvados, dalyvaujantis bylą
 nagrinėjant teisme ekspertas perskaito balsu teismo posėdyje ir ekspertizės
 aktas arba eksperto aktas pridedamas prie bylos. Nagrinėjimo teisme dalyviai
-gali žodžiu užduoti ekspertui klausimų norėdami išsiaiškinti ar papildyti
-ekspertizės aktą arba išsiaiškinti eksperto aktą, kad negalima pateikti
-išvados.
+gali žodžiu užduoti ekspertui klausimų norėdami išsiaiškinti ar papildyti ekspertizės
+aktą arba išsiaiškinti eksperto aktą, kad negalima pateikti išvados.
 6. Ekspertizės
 įstaiga ar nedalyvaujantis bylą nagrinėjant teisme ekspertas ekspertizės aktą
 arba eksperto aktą, kad negalima pateikti išvados, nusiunčia teismui. Teisme
@@ -7238,10 +7261,10 @@ straipsnis. Daiktinių įrodymų apžiūra
 1. Teisme
 apžiūrimi tie daiktiniai įrodymai, kuriuos būtina apžiūrėti teismo nuomone ar
 proceso dalyvių prašymu. Daiktinius įrodymus apžiūri teismas, taip pat
-jie parodomi nagrinėjimo teisme dalyviams. Prireikus daiktiniai įrodymai gali
-būti parodyti ir liudytojams ar ekspertui. Daiktinių įrodymų apžiūra tiek
-teismo iniciatyva, tiek nagrinėjimo teisme dalyvių prašymu gali būti atliekama
-bet kuriuo įrodymų tyrimo metu. Asmenys, kuriems parodomi daiktiniai įrodymai, turi
+jie parodomi nagrinėjimo teisme dalyviams. Prireikus daiktiniai įrodymai gali būti
+parodyti ir liudytojams ar ekspertui. Daiktinių įrodymų apžiūra tiek teismo
+iniciatyva, tiek nagrinėjimo teisme dalyvių prašymu gali būti atliekama bet
+kuriuo įrodymų tyrimo metu. Asmenys, kuriems parodomi daiktiniai įrodymai, turi
 teisę atkreipti teismo dėmesį į bet kokias su apžiūra susijusias aplinkybes.
 Tai nurodoma teisiamojo posėdžio protokole.
 2. Daiktinius įrodymus, kurių negalima pristatyti į
@@ -7294,15 +7317,15 @@ straipsnis. Baigiamosios kalbos
 1. Baigęs
 įrodymų tyrimą, teismas pradeda klausyti baigiamųjų kalbų.
 2. Baigiamosios kalbos yra teisiamajame posėdyje
-dalyvaujančio byloje prokuroro, nukentėjusiojo arba jo atstovo, civilinio ieškovo,
-civilinio atsakovo arba jų atstovų, gynėjo arba gynėjo neturinčio kaltinamojo
-pasakytos kalbos.
+dalyvaujančio byloje prokuroro, nukentėjusiojo arba jo atstovo, civilinio
+ieškovo, civilinio atsakovo arba jų atstovų, gynėjo arba gynėjo neturinčio
+kaltinamojo pasakytos kalbos.
 3. Jeigu
 privataus kaltinimo byloje yra sujungti priešpriešiniai kaltinimai, baigiamųjų
 kalbų eiliškumą nustato teismas.
 4. Baigiamojoje
-kalboje negalima remtis įrodymais, kurie
-nebuvo ištirti teisiamajame posėdyje.
+kalboje negalima remtis įrodymais, kurie nebuvo
+ištirti teisiamajame posėdyje.
 5. Po to, kai
 nagrinėjimo teisme dalyviai pasako baigiamąsias kalbas, jie turi teisę pasakyti
 atsikirtimus ir pastabas dėl to, kas pasakyta pirmiau baigiamosiose kalbose.
@@ -7372,9 +7395,8 @@ veikos kvalifikavimo, bausmės skyrimo ir kitų klausimų. Teisiamojo posėdžio
 pirmininkas spręstinus klausimus suformuluoja taip, kad į juos būtų galima
 atsakyti tik arba teigiamai, arba neigiamai.
 3. Pirmas
-balsuoja mažiausią teisėjo darbo stažą turintis teisėjas. Teisiamojo posėdžio
-pirmininkas, nesvarbu, koks jo turimas teisėjo darbo stažas, balsuoja
-paskutinis.
+balsuoja mažiausią teisėjo darbo stažą turintis teisėjas. Teisiamojo posėdžio pirmininkas,
+nesvarbu, koks jo turimas teisėjo darbo stažas, balsuoja paskutinis.
 4. Teisėjas,
 balsavęs prieš kaltinamojo pripažinimą kaltu, turi teisę susilaikyti nuo
 balsavimo dėl bausmės skyrimo. Tokiu atveju šio teisėjo balsas priskiriamas
@@ -7456,11 +7478,11 @@ priima išteisinamąjį nuosprendį, jeigu:
 veika, turinti nusikaltimo ar baudžiamojo nusižengimo požymių;
 2) neįrodyta,
 kad kaltinamasis dalyvavo padarant nusikalstamą veiką.
-6. Jeigu išteisinamasis
-nuosprendis priimtas remiantis šio straipsnio 5 dalies 2 punktu, o nusikalstamą
-veiką padaręs asmuo lieka nenustatytas, teismas po nuosprendžio įsiteisėjimo
-bylą perduoda prokurorui, kad šis imtųsi priemonių tą nusikalstamą veiką
-padariusiam asmeniui nustatyti.
+6. Jeigu
+išteisinamasis nuosprendis priimtas remiantis šio straipsnio 5 dalies 2 punktu,
+o nusikalstamą veiką padaręs asmuo lieka nenustatytas, teismas po nuosprendžio
+įsiteisėjimo bylą perduoda prokurorui, kad šis imtųsi priemonių tą nusikalstamą
+veiką padariusiam asmeniui nustatyti.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -7470,8 +7492,8 @@ Straipsnio pakeitimai:
 straipsnis. Įžanginė nuosprendžio dalis
 Įžanginėje
 nuosprendžio dalyje nurodoma:
-1) kad nuosprendis
-priimtas Lietuvos Respublikos vardu;
+1) kad
+nuosprendis priimtas Lietuvos Respublikos vardu;
 2) nuosprendžio
 priėmimo laikas ir vieta;
 3) nuosprendį
@@ -7491,9 +7513,8 @@ straipsnis. Aprašomoji nuosprendžio dalis
 1. Apkaltinamojo
 nuosprendžio aprašomojoje dalyje išdėstoma:
 1) įrodyta
-pripažintos nusikalstamos veikos aplinkybės,
-t. y. nurodoma jos padarymo vieta, laikas, būdas, padariniai ir kitos svarbios
-aplinkybės;
+pripažintos nusikalstamos veikos aplinkybės, t. y. nurodoma jos padarymo vieta, laikas, būdas, padariniai ir kitos
+svarbios aplinkybės;
 2) įrodymai,
 kuriais grindžiamos teismo išvados, ir motyvai, kuriais vadovaudamasis teismas
 atmetė kitus įrodymus;
@@ -7525,7 +7546,8 @@ Nuosprendžio, kuriuo baudžiamoji byla nutraukiama, aprašomojoje dalyje
 nurodomos šio straipsnio 1 dalies 1 ir 2
 punktuose numatytos aplinkybės, nusikalstamos veikos kvalifikavimas, taip pat
 atleidimo nuo baudžiamosios atsakomybės pagrindai ir motyvai. Jeigu nutraukiant
-baudžiamąją bylą skiriama baudžiamojo poveikio priemonė ar auklėjamojo poveikio priemonė, nuosprendžio aprašomojoje dalyje
+baudžiamąją bylą skiriama baudžiamojo poveikio priemonė ar auklėjamojo poveikio
+priemonė, nuosprendžio aprašomojoje dalyje
 nurodomi tos priemonės skyrimo motyvai.
 5. Aprašomojoje
 nuosprendžio dalyje turi būti nurodyti motyvai, pagrindžiantys sprendimą dėl
@@ -7624,14 +7646,14 @@ paskelbęs nuosprendį, išaiškina nagrinėjimo
 teisme dalyviams nuosprendžio apskundimo tvarką ir terminus, o kaltinamajam –
 dar ir paskirtų bausmių vykdymo ypatumus.
 5. Kai nuosprendžiu nuteistajam
-paskiriama reali arešto arba laisvės atėmimo bausmė, teisiamojo posėdžio pirmininkas
-privalo išsiaiškinti, ar nukentėjusysis pageidauja, kad jam būtų pranešta apie
-būsimą nuteistojo paleidimą į laisvę. Jeigu nukentėjusysis nedalyvavo teismo
-posėdyje, ši informacija turi būti išsiaiškinta per penkias dienas po
-nuosprendžio paskelbimo. Išsiaiškinti nebūtina, jeigu nukentėjusiojo gyvenamoji
-vieta nežinoma. Jeigu nukentėjusiųjų yra daug, pakanka šią informaciją
-išsiaiškinti per jų interesams atstovaujantį asmenį (asmenis). Jeigu
-nukentėjusysis pageidauja, kad jam būtų pranešta apie būsimą nuteistojo
+paskiriama reali arešto arba laisvės atėmimo bausmė, teisiamojo posėdžio
+pirmininkas privalo išsiaiškinti, ar nukentėjusysis pageidauja, kad jam būtų
+pranešta apie būsimą nuteistojo paleidimą į laisvę. Jeigu nukentėjusysis
+nedalyvavo teismo posėdyje, ši informacija turi būti išsiaiškinta per penkias
+dienas po nuosprendžio paskelbimo. Išsiaiškinti nebūtina, jeigu nukentėjusiojo
+gyvenamoji vieta nežinoma. Jeigu nukentėjusiųjų yra daug, pakanka šią
+informaciją išsiaiškinti per jų interesams atstovaujantį asmenį (asmenis).
+Jeigu nukentėjusysis pageidauja, kad jam būtų pranešta apie būsimą nuteistojo
 paleidimą į laisvę, teisiamojo posėdžio pirmininkas surašo pažymą.
 Įsiteisėjus nuosprendžiui, ši pažyma kartu su nuosprendžio nuorašu šio Kodekso
 342 straipsnio nustatyta tvarka išsiunčiama bausmės vykdymo institucijai.
@@ -7668,8 +7690,8 @@ areštą, atliekamą poilsio dienomis;
 7) atideda
 nuosprendžio ar bausmės vykdymą.
 2. Suimtą kaltinamąjį teismas nedelsdamas paleidžia iš
-suėmimo teismo posėdžių salėje taip pat tuo atveju, kai priimama nutartis
-nutraukti baudžiamąją bylą.
+suėmimo teismo posėdžių salėje taip pat tuo atveju, kai priimama nutartis nutraukti
+baudžiamąją bylą.
 3. Iš suėmimo
 nepaleidžiamas asmuo, kuriam kardomoji priemonė – suėmimas paskirta kitoje
 byloje.
@@ -7727,9 +7749,9 @@ motyvais ir pagrindu.
 3. Civilinis
 ieškovas, civilinis atsakovas ir jų atstovai turi teisę paduoti apeliacinius
 skundus dėl nuosprendžio dalies, kuri yra susijusi su civiliniu ieškiniu.
-4. Užstato davėjas,
-asmuo, kurio turtas ar jo vertę atitinkanti pinigų suma konfiskuoti, jų
-atstovas gali apskųsti nuosprendį tik dėl šio sprendimo.
+4. Užstato
+davėjas, asmuo, kurio turtas ar jo vertę atitinkanti pinigų suma konfiskuoti,
+jų atstovas gali apskųsti nuosprendį tik dėl šio sprendimo.
 5. Nuteistojo,
 išteisintojo ar asmens, kuriam byla nutraukta, gynėjai turi teisę paduoti
 apeliacinį skundą tik tuo atveju, kai tai neprieštarauja raštu išreikštai
@@ -7760,9 +7782,9 @@ teismą.
 3. Apeliacinis
 skundas dėl teismo nuosprendžio gali būti paduodamas per dvidešimt dienų nuo
 nuosprendžio paskelbimo dienos.
-4. Suimtam
-nuteistajam terminas apeliaciniam skundui paduoti skaičiuojamas nuo
-nuosprendžio nuorašo įteikimo jam dienos.
+4. Suimtam nuteistajam
+terminas apeliaciniam skundui paduoti skaičiuojamas nuo nuosprendžio nuorašo
+įteikimo jam dienos.
 5. Teisiamajame posėdyje nedalyvavusiam kaltinamajam
 terminas apeliaciniam skundui paduoti skaičiuojamas nuo nuosprendžio nuorašo
 jam išsiuntimo dienos.
@@ -7774,15 +7796,14 @@ byla.
 terminą paduotas apeliacinis skundas grąžinamas apeliantui.
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
-[Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28,
-Žin., 2007, Nr. 81-3312 (2007-07-21)
+[Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
 314 straipsnis. Nuosprendžio apskundimo
 termino atnaujinimo tvarka
 1. Turintys
 teisę paduoti apeliacinį skundą asmenys, kurie dėl svarbių priežasčių praleido
-apskundimo terminą, turi teisę prašyti priėmusį nuosprendį teismą atnaujinti
-praleistą terminą.
+apskundimo terminą, turi teisę prašyti priėmusį nuosprendį teismą atnaujinti praleistą
+terminą.
 2. Dėl praleisto
 termino atnaujinimo teismas ar teisėjas nusprendžia posėdyje. Į šį posėdį gali
 būti šaukiamas prašantis atnaujinti terminą asmuo paaiškinimams duoti.
@@ -7860,8 +7881,8 @@ straipsnyje nurodyti proceso dalyviai, o teismo nutartį, kuria išspręstas
 priverčiamųjų medicinos priemonių taikymo klausimas, – šio Kodekso 404
 straipsnyje nurodyti proceso dalyviai.
 3. Šio
-straipsnio 1 dalyje nurodytos teismo nutartys skundžiamos šio Kodekso 313
-straipsnyje nustatyta tvarka ir terminais.
+straipsnio 1 dalyje nurodytos teismo nutartys skundžiamos šio Kodekso 313 straipsnyje
+nustatyta tvarka ir terminais.
 4. Apeliaciniame skunde dėl nuosprendžio ar dėl
 nutarties, nurodytos šio straipsnio 1 dalyje, taip pat gali būti nurodyti
 prieštaravimai pirmosios instancijos teismo nutartims dėl bylos perdavimo
@@ -7872,8 +7893,7 @@ nagrinėjimo, dėl pastabų teisiamojo posėdžio protokole bei tvarkos palaikym
 teisiamojo posėdžio metu.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
-[Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28,
-Žin., 2007, Nr. 81-3312 (2007-07-21)
+[Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
 319 straipsnis. Bylos su gautu
 apeliaciniu skundu išsiuntimas bei pranešimas apie bylos nagrinėjimo vietą ir
@@ -7884,13 +7904,15 @@ gautais skundais ir atsikirtimais į juos apeliacinės instancijos teismui.
 Praėjus šiam terminui gauti atsikirtimai išsiunčiami apeliacinės instancijos
 teismui papildomai.
 2. Pirmosios
-instancijos teismas turi pranešti proceso dalyviams apie bylos nagrinėjimo apeliacine tvarka vietą ir laiką. Jei
+instancijos teismas turi pranešti proceso dalyviams apie bylos nagrinėjimo
+apeliacine tvarka vietą ir laiką. Jei
 apeliacinis skundas paduotas remiantis nuteistojo padėtį bloginančiais
 pagrindais, teismas išsiunčia reikalavimą pristatyti suimtą nuteistąjį į
-apeliacinės instancijos teismą. Laisvėje esančiam nuteistajam, išteisintajam ar asmeniui, kuriam byla nutraukta,
-išsiunčiami šaukimai. Jei nuteistasis, išteisintasis ar asmuo, kuriam byla
-nutraukta, laikinai išvykęs, šaukimas jam perduoti įteikiamas pasirašytinai kam
-nors iš kartu su juo gyvenančių pilnamečių asmenų arba nuteistojo, išteisintojo ar asmens, kuriam byla nutraukta, darbovietės
+apeliacinės instancijos teismą. Laisvėje esančiam nuteistajam, išteisintajam ar
+asmeniui, kuriam byla nutraukta, išsiunčiami
+šaukimai. Jei nuteistasis, išteisintasis ar asmuo, kuriam byla nutraukta,
+laikinai išvykęs, šaukimas jam perduoti įteikiamas pasirašytinai kam nors iš
+kartu su juo gyvenančių pilnamečių asmenų arba nuteistojo, išteisintojo ar asmens, kuriam byla nutraukta, darbovietės
 administracijai.
 3. Jeigu byloje
 yra daug nukentėjusiųjų ar civilinių ieškovų, apie bylos nagrinėjimo
@@ -7909,15 +7931,23 @@ straipsnis. Bylų apeliacinio nagrinėjimo bendrosios nuostatos
 1. Bylos
 apeliacine tvarka nagrinėjamos tik tais atvejais, kai yra apeliacinių skundų,
 paduotų šio Kodekso 313 straipsnyje nustatyta tvarka ir terminais.
+2 dalies
+redakcija iki 2011-10-01
 2. Bylas
 apeliacine tvarka teismo posėdyje nagrinėja trijų teisėjų kolegija.
+2 dalies
+redakcija nuo 2011-10-01
+2. Bylas apeliacine
+tvarka teismo posėdyje nagrinėja trijų teisėjų kolegija arba apygardos teismo
+ar Lietuvos apeliacinio teismo mišri Baudžiamųjų bylų skyriaus ir Civilinių
+bylų skyriaus trijų teisėjų kolegija.
 3. Teismas
 patikrina bylą tiek, kiek to prašoma apeliaciniuose skunduose, ir tik dėl tų
 asmenų, kurie padavė apeliacinius skundus ar dėl kurių tokie skundai buvo
 paduoti. Tačiau jeigu teismas, nagrinėdamas bylą, nustato esminių šio Kodekso
-pažeidimų, jis, nepaisydamas to, ar gautas dėl jų skundas, patikrina, ar tai turėjo
-neigiamos įtakos ne tik asmeniui, dėl kurio skundo nagrinėjama byla, bet ir
-kitiems skundų nepadavusiems nuteistiesiems.
+pažeidimų, jis, nepaisydamas to, ar gautas dėl jų skundas, patikrina, ar tai
+turėjo neigiamos įtakos ne tik asmeniui, dėl kurio skundo nagrinėjama byla, bet
+ir kitiems skundų nepadavusiems nuteistiesiems.
 4. Pabloginti
 nuteistojo ar išteisintojo, taip pat asmens, kuriam byla nutraukta, padėtį
 apeliacinės instancijos teismas gali tik tuo atveju, kai dėl to yra prokuroro,
@@ -7938,6 +7968,7 @@ skyriuje numatytus ypatumus.
 bylą apeliacine tvarka, rašomas teismo posėdžio protokolas.
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
+[Nr. XI-1481](../pakeitimai/2011/XI-1481.md), 2011-06-21, Žin., 2011, Nr. 85-4127 (2011-07-13)
 
 321
 straipsnis. Bylos nagrinėjimo terminai
@@ -7962,12 +7993,12 @@ bylą apeliacine tvarka, teismo posėdyje dalyvauja prokuroras ir gynėjas.
 2. Šiame
 posėdyje turi teisę dalyvauti nuteistasis, išteisintasis, asmuo, kuriam
 paskirtos ar nepaskirtos priverčiamosios medicinos priemonės, jų
-atstovai pagal įstatymą, nukentėjusysis, privatus kaltintojas, civilinis
-ieškovas, civilinis atsakovas ir jų atstovai. Šių asmenų, jeigu jiems buvo
-laiku pranešta apie bylos nagrinėjimo laiką, neatvykimas nekliudo nagrinėti
-bylą.
+atstovai pagal įstatymą, nukentėjusysis, privatus kaltintojas, civilinis ieškovas,
+civilinis atsakovas ir jų atstovai. Šių asmenų, jeigu jiems buvo laiku pranešta
+apie bylos nagrinėjimo laiką, neatvykimas nekliudo nagrinėti bylą.
 Straipsnio pakeitimai:
-[Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
+[Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10,
+Žin., 2003, Nr. 38-1734 (2003-04-24)
 
 323
 straipsnis. Bylos parengimas nagrinėti teismo posėdyje
@@ -7977,10 +8008,9 @@ bylų skyriaus pirmininkas, gavę apeliacinį skundą, atsikirtimus į jį ir
 baudžiamąją bylą, ne vėliau kaip per tris dienas nuo skundo gavimo dienos
 patikrina, ar skundas atitinka šio Kodekso nustatytus reikalavimus. Apeliacinis
 skundas, surašytas nesilaikant nustatytų reikalavimų, grąžinamas apeliantui.
-2. Jeigu
-apeliacinis skundas atitinka nustatytus reikalavimus, skundą gavusio teismo
-pirmininkas ar to teismo Baudžiamųjų bylų skyriaus pirmininkas paskiria
-pranešėją.
+2. Jeigu apeliacinis
+skundas atitinka nustatytus reikalavimus, skundą gavusio teismo pirmininkas ar
+to teismo Baudžiamųjų bylų skyriaus pirmininkas paskiria pranešėją.
 3. Pranešėjas
 susipažįsta su apeliaciniu skundu, atsikirtimais į jį ir byla, jeigu reikia,
 nurodo šaukti į teismo posėdį liudytojus, nukentėjusiuosius, ekspertus,
@@ -7988,14 +8018,30 @@ specialistus, išreikalauja papildomą medžiagą. Jeigu pranešėjas mano, kad
 nuteistojo ar išteisintojo dalyvavimas teismo posėdyje būtinas, apeliacinės
 instancijos teismas išsiunčia reikalavimą pristatyti suimtą nuteistąjį į
 teismą, o išteisintajam ar laisvėje esančiam nuteistajam – šaukimą.
+4 dalies
+redakcija iki 2011-10-01
 4. Kai
 pranešėjas parengia bylą posėdžiui, Lietuvos apeliacinio teismo pirmininkas,
 apygardos teismo pirmininkas arba Baudžiamųjų bylų skyriaus pirmininkas sudaro
 Baudžiamųjų bylų skyriaus trijų teisėjų kolegiją ir vieną iš šių teisėjų
 patvirtina kolegijos pirmininku. Kolegijos teisėjai susipažįsta su apeliaciniu
 skundu, atsikirtimais į jį ir byla.
+4 dalies
+redakcija nuo 2011-10-01
+4. Kai
+pranešėjas parengia bylą posėdžiui, Lietuvos apeliacinio teismo pirmininkas,
+apygardos teismo pirmininkas arba Baudžiamųjų bylų skyriaus pirmininkas sudaro
+Baudžiamųjų bylų skyriaus trijų teisėjų kolegiją ir vieną iš šių teisėjų
+patvirtina kolegijos pirmininku. Kolegijos teisėjai susipažįsta su apeliaciniu
+skundu, atsikirtimais į jį ir byla. Bylą nagrinėjančio teismo siūlymu
+apeliacinės instancijos teismo pirmininkas bylai nagrinėti gali sudaryti mišrią
+Baudžiamųjų bylų skyriaus ir Civilinių bylų skyriaus trijų teisėjų kolegiją.
+Tokia kolegija sudaroma ir bylos joje nagrinėjamos taikant šiame Kodekse
+nustatytas apeliacinės instancijos teismo kolegijų sudarymo ir bylų jose
+nagrinėjimo taisykles.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
+[Nr. XI-1481](../pakeitimai/2011/XI-1481.md), 2011-06-21, Žin., 2011, Nr. 85-4127 (2011-07-13)
 
 324 straipsnis.
 Bylos nagrinėjimas apeliacinės instancijos teismo posėdyje
@@ -8005,17 +8051,19 @@ ir dėl kokio teismo nuosprendžio nagrinėjama. Po to kolegijos pirmininkas
 patikrina, kas atvyko į posėdį, ar apie bylos nagrinėjimo laiką buvo pranešta
 asmenims, nurodytiems šio Kodekso 322 straipsnyje. Atvykę liudytojai iš teismo
 posėdžių salės pašalinami. Po to kolegijos pirmininkas paskelbia bylą
-nagrinėjančių teisėjų, dalyvaujančių posėdyje prokurorų, gynėjų, atstovų,
-ekspertų, specialistų, vertėjų ir posėdžio sekretoriaus vardus ir pavardes ir
-paklausia į posėdį atvykusius asmenis, ar šie turi pareiškimų dėl nušalinimo.
-Tokius pareiškimus teismas išnagrinėja šio Kodekso 57–59 ir 61 straipsniuose
-nustatyta tvarka. Teismas nusprendžia, ar galima nagrinėti bylą, jei kas nors
-iš proceso dalyvių neatvyko. Šis sprendimas priimamas vadovaujantis šio Kodekso
-266 straipsnyje nustatytomis taisyklėmis.
+nagrinėjančių teisėjų, dalyvaujančių posėdyje prokurorų, gynėjų, atstovų, ekspertų,
+specialistų, vertėjų ir posėdžio sekretoriaus vardus ir pavardes ir paklausia į
+posėdį atvykusius asmenis, ar šie turi pareiškimų dėl nušalinimo. Tokius
+pareiškimus teismas išnagrinėja šio Kodekso 57–59 ir 61 straipsniuose nustatyta
+tvarka. Teismas nusprendžia, ar galima nagrinėti bylą, jei kas nors iš proceso
+dalyvių neatvyko. Šis sprendimas priimamas vadovaujantis šio Kodekso 266
+straipsnyje nustatytomis taisyklėmis.
 2. Kolegijos
-pirmininkas atvykusiems į posėdį asmenims išaiškina jų teises ir pareigas ir paklausia,
-ar jie turi prašymų. Šie asmenys gali prašyti, kad teismas pakviestų į posėdį
-liudytojus, nukentėjusiuosius, ekspertus, specialistus ar išreikalautų bylai nagrinėti
+pirmininkas atvykusiems į posėdį asmenims išaiškina jų teises ir pareigas ir
+paklausia, ar jie turi prašymų. Šie asmenys gali prašyti, kad teismas pakviestų
+į posėdį liudytojus, nukentėjusiuosius, ekspertus, specialistus ar išreikalautų
+bylai
+nagrinėti
 reikalingą medžiagą. Dėl pareikštų prašymų teismas priima motyvuotą nutartį.
 Jeigu prašymui patenkinti reikia papildomai laiko, teismas gali padaryti bylos
 nagrinėjimo pertrauką.
@@ -8050,14 +8098,14 @@ pertrauka.
 kalbos prasideda apeliantų kalbomis. Jeigu yra prokuroro, privataus kaltintojo,
 nukentėjusiojo ar jo atstovo skundas, pirmiausia kalba šie asmenys, pirmas iš
 jų – padavęs skundą. Kitais atvejais pirmiausia kalba nuteistasis,
-išteisintasis, asmuo, kuriam byla nutraukta, jo gynėjas ir atstovas pagal įstatymą,
-pirmas iš jų – padavęs skundą. Po to baigiamąsias kalbas pasako kiti proceso
-dalyviai. Baigiamąsias kalbas pasakę proceso dalyviai turi teisę atsikirsti ir
-pasakyti pastabas dėl to, kas buvo pasakyta per pirmesnes kalbas. Paskutinis
-atsikerta ir pasako pastabas nuteistasis, išteisintasis, asmuo, kuriam byla
-nutraukta, arba jo gynėjas ar atstovas pagal įstatymą. Po baigiamųjų kalbų
-nuteistajam, išteisintajam ar asmeniui, kuriam byla nutraukta, suteikiamas
-paskutinis žodis.
+išteisintasis, asmuo, kuriam byla nutraukta, jo gynėjas ir atstovas pagal
+įstatymą, pirmas iš jų – padavęs skundą. Po to baigiamąsias kalbas pasako kiti
+proceso dalyviai. Baigiamąsias kalbas pasakę proceso dalyviai turi teisę
+atsikirsti ir pasakyti pastabas dėl to, kas buvo pasakyta per pirmesnes kalbas.
+Paskutinis atsikerta ir pasako pastabas nuteistasis, išteisintasis, asmuo,
+kuriam byla nutraukta, arba jo gynėjas ar atstovas pagal įstatymą. Po
+baigiamųjų kalbų nuteistajam, išteisintajam ar asmeniui, kuriam byla nutraukta,
+suteikiamas paskutinis žodis.
 9. Po baigiamųjų
 kalbų ir paskutinio žodžio teismas, nutaręs vietoje arba pasitarimų kambaryje,
 praneša apie nuosprendžio ar nutarties paskelbimo laiką ir vietą.
@@ -8114,10 +8162,10 @@ nuosprendį šio Kodekso 328 straipsnio 3 ir 4 punktuose numatytais pagrindais;
 4) panaikinti
 nuosprendį ir perduoti bylą iš naujo nagrinėti teismui, jeigu bylą išnagrinėjo
 šališkas pirmosios instancijos teismas arba byla išnagrinėta pažeidžiant šio
-Kodekso 224 ir 225 straipsniuose nustatytas teismingumo taisykles, arba kai
-apeliacinės instancijos teisme paaiškėja, kad nuteistasis veikos padarymo metu
-sirgo ar iki nuosprendžio priėmimo pirmosios instancijos teisme susirgo
-psichikos liga ir jam turėjo būti taikomos priverčiamosios medicinos priemonės;
+Kodekso 224 ir 225 straipsniuose nustatytas teismingumo taisykles, arba kai apeliacinės
+instancijos teisme paaiškėja, kad nuteistasis veikos padarymo metu sirgo ar iki
+nuosprendžio priėmimo pirmosios instancijos teisme susirgo psichikos liga ir
+jam turėjo būti taikomos priverčiamosios medicinos priemonės;
 5) panaikinti
 nuosprendį ir perduoti bylą prokurorui, kai ikiteisminio tyrimo metu buvo
 surašytas iš esmės šio Kodekso 219 straipsnio reikalavimų neatitinkantis
@@ -8194,9 +8242,9 @@ ir naujo nuosprendžio priėmimo pagrindai
 Pirmosios
 instancijos teismo nuosprendis panaikinamas ir priimamas naujas nuosprendis,
 jeigu:
-1) pirmosios instancijos
-teismas priėmė apkaltinamąjį nuosprendį, o apeliacinės instancijos teismas
-teismo posėdyje padarė išvadą, jog neįrodyta, kad kaltinamasis dalyvavo
+1) pirmosios
+instancijos teismas priėmė apkaltinamąjį nuosprendį, o apeliacinės instancijos
+teismas teismo posėdyje padarė išvadą, jog neįrodyta, kad kaltinamasis dalyvavo
 padarant nusikalstamą veiką, arba nepadaryta veika, turinti nusikaltimo ar
 baudžiamojo nusižengimo požymių;
 2) pirmosios
@@ -8204,8 +8252,8 @@ instancijos teismas priėmė išteisinamąjį nuosprendį, o apeliacinės instan
 teismas teismo posėdyje padarė išvadą, jog reikia priimti apkaltinamąjį
 nuosprendį;
 3) pirmosios
-instancijos teismas nuosprendžiu nutraukė baudžiamąją bylą, o apeliacinės instancijos teismas teismo posėdyje
-padarė išvadą, kad reikia priimti apkaltinamąjį arba išteisinamąjį nuosprendį;
+instancijos teismas nuosprendžiu nutraukė baudžiamąją bylą, o apeliacinės instancijos teismas teismo posėdyje padarė išvadą,
+kad reikia priimti apkaltinamąjį arba išteisinamąjį nuosprendį;
 4) pirmosios
 instancijos teismas padarė šio Kodekso 369 straipsnio 3 dalyje numatytą esminį
 šio Kodekso pažeidimą, išskyrus pažeidimus, numatytus šio Kodekso 326
@@ -8287,8 +8335,8 @@ straipsnio 1 dalies 4 punkte numatytas pažeidimas, kurį turi ištaisyti
 pirmosios instancijos teismas.
 9. Jeigu
 apeliacinės instancijos teismas panaikina pirmosios instancijos teismo
-nuosprendį ir perduoda bylą prokurorui, nutartyje turi būti nurodyti motyvai, kodėl
-nuosprendis yra naikinamas, taip pat šio Kodekso 234 straipsnio 2 dalyje
+nuosprendį ir perduoda bylą prokurorui, nutartyje turi būti nurodyti motyvai,
+kodėl nuosprendis yra naikinamas, taip pat šio Kodekso 234 straipsnio 2 dalyje
 numatytas pažeidimas, kurį turi pašalinti prokuroras.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
@@ -8313,7 +8361,8 @@ apeliacinės instancijos teismo nuosprendžio įvykdymą.
 instancijos teismo nuosprendžio ar nutarties nuorašas turi būti patvirtintas
 vieno iš bylą nagrinėjusių teisėjų parašu ir teismo antspaudu.
 Straipsnio pakeitimai:
-[Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
+[Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28,
+Žin., 2007, Nr. 81-3312 (2007-07-21)
 
 334 straipsnis. Apeliacinės instancijos
 teismo nuosprendžio ar nutarties išsiuntimas Lietuvos Respublikos generalinei
@@ -8336,8 +8385,8 @@ vykdyti ir vykdomas tik įsiteisėjęs teismo nuosprendis.
 336
 straipsnis. Nuosprendžio įsiteisėjimas
 1. Pirmosios
-instancijos teismo nuosprendis įsiteisėja, jei pasibaigus apeliacinio skundo padavimo
-terminui jis nėra apskųstas.
+instancijos teismo nuosprendis įsiteisėja, jei pasibaigus apeliacinio skundo
+padavimo terminui jis nėra apskųstas.
 2. Jei paduotas
 apeliacinis skundas, pirmosios instancijos teismo nuosprendis įsiteisėja nuo
 apeliacinės instancijos teismo sprendimo paskelbimo dienos.
@@ -8442,8 +8491,8 @@ dienomis atliekamo arešto bausmės – areštinėms pagal Kalėjimų departamen
 Lietuvos Respublikos teisingumo ministerijos patvirtintą tvarką;
 5) dėl arešto,
 terminuoto laisvės atėmimo ir laisvės atėmimo iki gyvos galvos bausmių –
-laisvės atėmimo vietai, kurioje laikomas nuteistasis, arba policijos įstaigai,
-kurios teritorijoje yra nuteistojo gyvenamoji vieta, jeigu nuteistajam iki
+laisvės atėmimo vietai, kurioje laikomas nuteistasis, arba policijos įstaigai, kurios
+teritorijoje yra nuteistojo gyvenamoji vieta, jeigu nuteistajam iki
 nuosprendžio įsiteisėjimo nebuvo paskirta kardomoji priemonė – suėmimas;
 6) dėl
 baudžiamojo poveikio priemonių – turto konfiskavimo ir išplėstinio turto
@@ -8478,8 +8527,8 @@ turtas, į kurį gali būti nukreiptas išieškojimas, yra kitoje Europos Sąjun
 valstybėje narėje, teismas savo iniciatyva arba bausmę (baudžiamojo poveikio
 priemonę) vykdančios institucijos teikimu gali šią bausmę ar baudžiamojo
 poveikio priemonę perduoti vykdyti Europos Sąjungos valstybės narės
-kompetentingai institucijai. Lietuvos Respublikos teismų paskirtų piniginių sankcijų
-perdavimo vykdyti kitoms Europos Sąjungos valstybėms narėms taisykles
+kompetentingai institucijai. Lietuvos Respublikos teismų paskirtų piniginių
+sankcijų perdavimo vykdyti kitoms Europos Sąjungos valstybėms narėms taisykles
 patvirtina Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10,
@@ -8543,10 +8592,10 @@ Straipsnio pakeitimai:
 straipsnis. Kelių neįvykdytų nuosprendžių vykdymas
 Kai nuteistajam
 yra kitų visiškai ar iš dalies neįvykdytų nuosprendžių, apie kuriuos nežinojo
-vėliausią nuosprendį priėmęs teismas, šis teismas pats ar kitas tos pačios
-pakopos arba aukštesnysis teismas pagal vėliausiojo nuosprendžio vykdymo vietą
-privalo priimti sprendimą, kokia tvarka bus vykdomos bausmės, numatytos
-visiškai ar iš dalies neįvykdytuose nuosprendžiuose.
+vėliausią nuosprendį priėmęs teismas, šis teismas pats ar kitas tos pačios pakopos
+arba aukštesnysis teismas pagal vėliausiojo nuosprendžio vykdymo vietą privalo
+priimti sprendimą, kokia tvarka bus vykdomos bausmės, numatytos visiškai
+ar iš dalies neįvykdytuose nuosprendžiuose.
 
 348
 straipsnis. Nuosprendžio vykdymo bendroji tvarka
@@ -8606,8 +8655,9 @@ terminą, per kurį turi būti savanoriškai sumokėta bauda.
 2. Jeigu bauda
 nesumokama savanoriškai, ją priverstinai išieško antstolis pagal nuosprendį
 priėmusio teismo išduotą vykdomąjį raštą.
-3. Teismas baudą gali pakeisti kita bausme Lietuvos
-Respublikos baudžiamojo kodekso 47 straipsnyje numatytais atvejais.
+3. Teismas
+baudą gali pakeisti kita bausme Lietuvos Respublikos baudžiamojo kodekso 47
+straipsnyje numatytais atvejais.
 4. Bauda kita
 bausme pakeičiama šio Kodekso 362 straipsnyje nustatyta tvarka.
 
@@ -8634,8 +8684,8 @@ atlikimo tvarką, sąlygas bei jo teises ir pareigas.
 arešto atlikimo tvarką gali keisti Lietuvos Respublikos baudžiamojo kodekso 49
 straipsnyje numatytais atvejais.
 3. Arešto
-atlikimo tvarka pakeičiama šio Kodekso 362 straipsnyje
-nustatyta tvarka.
+atlikimo tvarka pakeičiama šio Kodekso 362
+straipsnyje nustatyta tvarka.
 
 355 straipsnis. Nuosprendžio, kuriuo
 paskirtas terminuotas laisvės atėmimas, vykdymas
@@ -8658,18 +8708,18 @@ terminą, jos atlikimo tvarką ir sąlygas, nuteistojo teises ir pareigas.
 2. Nuosprendį
 paskelbęs teismas apie viešųjų teisių nuteistajam atėmimą po nuosprendžio
 įsiteisėjimo paskelbia specialiame interneto tinklalapyje.
-3. Jeigu
-uždraudimas naudotis specialia teise arba teisės dirbti tam tikrą darbą arba
-užsiimti tam tikra veikla atėmimas, arba viešųjų teisių atėmimas paskirtas
-kartu su laisvės atėmimo arba arešto bausme, šios baudžiamojo poveikio
-priemonės pradedamos vykdyti, kai nuteistasis atliko bausmę arba lygtinai
-atleidžiamas nuo laisvės atėmimo bausmės prieš terminą, arba lygtinai
-paleidžiamas iš pataisos įstaigos, arba kai laisvės atėmimo bausmė pakeičiama
-švelnesne bausme. Pataisos įstaigos arba areštinės administracija ne vėliau kaip
-per 3 darbo dienas išsiunčia pranešimą apie nuteistojo paleidimą iš pataisos
-įstaigos arba areštinės uždraudimą naudotis specialia teise arba teisės dirbti
-tam tikrą darbą arba užsiimti tam tikra veikla atėmimą, arba viešųjų teisių
-atėmimą vykdančiai institucijai pagal nuteistojo gyvenamąją vietą.
+3. Jeigu uždraudimas
+naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam
+tikra veikla atėmimas, arba viešųjų teisių atėmimas paskirtas kartu su laisvės
+atėmimo arba arešto bausme, šios baudžiamojo poveikio priemonės pradedamos
+vykdyti, kai nuteistasis atliko bausmę arba lygtinai atleidžiamas nuo laisvės
+atėmimo bausmės prieš terminą, arba lygtinai paleidžiamas iš pataisos įstaigos,
+arba kai laisvės atėmimo bausmė pakeičiama švelnesne bausme. Pataisos įstaigos
+arba areštinės administracija ne vėliau kaip per 3 darbo dienas išsiunčia
+pranešimą apie nuteistojo paleidimą iš pataisos įstaigos arba areštinės
+uždraudimą naudotis specialia teise arba teisės dirbti tam tikrą darbą arba
+užsiimti tam tikra veikla atėmimą, arba viešųjų teisių atėmimą vykdančiai
+institucijai pagal nuteistojo gyvenamąją vietą.
 4. Jeigu
 panaikinamas bausmės vykdymo atidėjimas arba lygtinis atleidimas nuo laisvės
 atėmimo bausmės prieš terminą, arba laisvės atėmimo bausmės pakeitimas
@@ -8748,9 +8798,9 @@ straipsnis. Nuteistojo atleidimas nuo bausmės atlikimo dėl ligos
 Respublikos baudžiamojo kodekso 76 straipsnyje numatytais atvejais nuteistąjį
 nuo bausmės atlikimo dėl ligos atleidžia teismas bausmę vykdančios institucijos
 teikimu, remdamasis gydytojų komisijos išvada.
-2. Teikimas
-atleisti nuteistąjį nuo bausmės atlikimo dėl ligos nagrinėjamas teismo posėdyje
-šio Kodekso 362 straipsnyje nustatyta tvarka.
+2. Teikimas atleisti
+nuteistąjį nuo bausmės atlikimo dėl ligos nagrinėjamas teismo posėdyje šio
+Kodekso 362 straipsnyje nustatyta tvarka.
 3. Jeigu asmuo
 susirgo psichine liga ir gali prireikti jam skirti priverčiamąsias medicinos
 priemones, teikimas nagrinėjamas šio Kodekso 402 ir 403 straipsniuose nustatyta
@@ -8776,9 +8826,8 @@ nuteistojo gyvenamosios vietos apylinkės teismas pataisos inspekcijos teikimu.
 4. Dėl lygtinio
 atleidimo nuo laisvės atėmimo bausmės prieš terminą, dėl neatliktos laisvės
 atėmimo bausmės dalies pakeitimo švelnesne bausme, dėl lygtinio paleidimo iš
-laisvės atėmimo vietos ir dėl lygtinio paleidimo iš laisvės atėmimo vietos
-panaikinimo
-teismas nusprendžia šio Kodekso 362 straipsnyje nustatyta tvarka.
+laisvės atėmimo vietos ir dėl lygtinio paleidimo iš laisvės atėmimo vietos panaikinimo teismas
+nusprendžia šio Kodekso 362 straipsnyje nustatyta tvarka.
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 
@@ -8813,9 +8862,9 @@ biografijos duomenų, taip pat rašybos ir aritmetinių klaidų ištaisymo ir
 kitokių netikslumų.
 3. Teismas gali
 pašalinti po nuosprendžio priėmimo atsiradusius neaiškumus, jei pasikeitė
-aplinkybės iki jo įvykdymo. Teismas gali priimti sprendimą: dėl papildomai
-rasto nuteistojo iki nuosprendžio priėmimo įgyto turto, kurį pagal įstatymus
-reikia konfiskuoti, konfiskavimo; dėl daiktų ir reikmenų, kuriuos pagal teismo
+aplinkybės iki jo įvykdymo. Teismas gali priimti sprendimą: dėl papildomai rasto
+nuteistojo iki nuosprendžio priėmimo įgyto turto, kurį pagal įstatymus reikia
+konfiskuoti, konfiskavimo; dėl daiktų ir reikmenų, kuriuos pagal teismo
 nuosprendį reikia konfiskuoti, sąrašo patikslinimo, jeigu nuosprendyje
 nurodyta, kad konfiskuojama nuteistajam priklausančio turto dalis, bei dėl
 kitokių neaiškumų.
@@ -8861,9 +8910,9 @@ išsprendžia nuosprendį priėmęs teismas. Į teismo posėdį reikiamais atvej
 teismas šaukia prokurorą, gynėją ir kitus proceso dalyvius, tačiau šių asmenų
 neatvykimas klausimo sprendimo nesustabdo.
 4. Šiame
-straipsnyje numatytais atvejais klausimo nagrinėjimas
-pradedamas posėdžio pirmininko pranešimu. Po to teismas išklauso į posėdį
-atvykusius asmenis.
+straipsnyje numatytais atvejais klausimo
+nagrinėjimas pradedamas posėdžio pirmininko pranešimu. Po to teismas išklauso į
+posėdį atvykusius asmenis.
 5. Nutartį
 teismas priima pasitarimų kambaryje.
 Straipsnio pakeitimai:
@@ -8950,15 +8999,15 @@ atitinkamam teismui.
 padavimas sustabdo teismo nutarčių atidėti nuosprendžio vykdymą, atleisti
 nuteistąjį nuo bausmės atlikimo dėl ligos, lygtinai atleisti nuo laisvės
 atėmimo bausmės prieš terminą ir pakeisti neatliktą laisvės atėmimo bausmės
-dalį švelnesne bausme bei lygtinai paleisti nuteistąjį iš laisvės atėmimo
-vietos vykdymą.
+dalį švelnesne bausme bei lygtinai paleisti nuteistąjį iš laisvės atėmimo vietos
+vykdymą.
 5. Skundas turi
 būti išnagrinėtas apygardos teismo ar Lietuvos apeliacinio teismo Baudžiamųjų
 bylų skyriaus trijų teisėjų kolegijos posėdyje per septynias dienas nuo skundo
 gavimo apygardos teisme ar Lietuvos apeliaciniame teisme dienos.
-6. Nagrinėjant skundą,
-teismo posėdyje gali dalyvauti prokuroras, skundą padavęs asmuo, taip pat
-nuteistasis ir jo gynėjas. Šių asmenų, jeigu jiems buvo laiku pranešta apie
+6. Nagrinėjant
+skundą, teismo posėdyje gali dalyvauti prokuroras, skundą padavęs asmuo, taip
+pat nuteistasis ir jo gynėjas. Šių asmenų, jeigu jiems buvo laiku pranešta apie
 teismo posėdžio dieną, neatvykimas nesustabdo skundo nagrinėjimo. Jeigu skundu
 siekiama pabloginti nuteistojo padėtį, reikiamais atvejais suimtas nuteistasis
 pristatomas į teismą.
@@ -8983,8 +9032,8 @@ Straipsnio pakeitimai:
 365 straipsnis. Užsienio valstybių
 teismų nuosprendžių ir Tarptautinio baudžiamojo teismo sprendimų vykdymas
 1. Užsienio
-valstybių teismų nuosprendžiai ir Tarptautinio baudžiamojo teismo sprendimai Lietuvos
-Respublikoje vykdomi pagal šio Kodekso VII dalies taisykles.
+valstybių teismų nuosprendžiai ir Tarptautinio baudžiamojo teismo sprendimai
+Lietuvos Respublikoje vykdomi pagal šio Kodekso VII dalies taisykles.
 2. Lietuvos
 Respublikos tarptautinėje sutartyje numatytais atvejais užsienio valstybės
 teismo nuosprendžiu paskirtą bausmę suderina su Lietuvos Respublikos
@@ -8993,25 +9042,25 @@ apylinkės teismas bausmę vykdančios institucijos teikimu šio Kodekso 362
 straipsnyje nustatyta tvarka.
 
 3651 straipsnis. Europos
-Sąjungos valstybės narės kompetentingos institucijos paskirtos piniginės
-sankcijos pripažinimas Lietuvos Respublikoje
+Sąjungos valstybės narės kompetentingos institucijos paskirtos piniginės sankcijos
+pripažinimas Lietuvos Respublikoje
 1. Europos
 Sąjungos valstybės narės kompetentingos institucijos paskirtą piniginę sankciją
 pripažįsta pinigine sankcija nubausto fizinio asmens gyvenamosios vietos ar
 juridinio asmens buveinės vietos apylinkės teismas. Jeigu nubaustas fizinis
 asmuo neturi gyvenamosios vietos Lietuvos Respublikoje arba juridinis asmuo
 neturi buveinės Lietuvos Respublikoje, tada piniginę sankciją pripažįsta turto
-ar pagrindinės jo dalies, į kurią gali būti nukreiptas išieškojimas, buvimo vietos
-apylinkės teismas.
+ar pagrindinės jo dalies, į kurią gali būti nukreiptas išieškojimas, buvimo
+vietos apylinkės teismas.
 2. Gavęs Europos
 Sąjungos valstybės narės kompetentingos institucijos sprendimą, kuriuo paskirta
 piniginė sankcija, apylinkės teismas per septynias dienas nuo sprendimo gavimo
 dienos rengia teismo posėdį. Į posėdį teismas šaukia nubaustą asmenį, jo gynėją
 ir prokurorą, tačiau šių asmenų neatvykimas klausimo nagrinėjimo nesustabdo.
 Klausimo nagrinėjimas pradedamas posėdžio pirmininko pranešimu. Po to teismas
-išklauso į posėdį atvykusius asmenis ir priima nutartį pripažinti piniginę sankciją
-arba nutartį atsisakyti pripažinti piniginę sankciją. Nutartį teismas priima
-pasitarimų kambaryje.
+išklauso į posėdį atvykusius asmenis ir priima nutartį pripažinti piniginę
+sankciją arba nutartį atsisakyti pripažinti piniginę sankciją. Nutartį teismas
+priima pasitarimų kambaryje.
 3. Teismas
 atsisako pripažinti piniginę sankciją, jeigu:
         1)
@@ -9058,13 +9107,13 @@ neišsamus, arba aiškiai neatitinka dėl nubausto asmens priimto sprendimo;
 dokumentai nėra išversti į lietuvių arba anglų kalbas.
 4. Šio
 straipsnio 3 dalies 1, 4, 7, 8, 10 ir 11 punktuose numatytais atvejais teismas
-kreipiasi į Europos Sąjungos valstybės narės kompetentingą instituciją su
-prašymu per teismo nustatytą terminą pateikti papildomą informaciją. Tokiu
-atveju teismas daro posėdžio pertrauką. Jeigu per nustatytą terminą reikalinga
+kreipiasi į Europos Sąjungos valstybės narės kompetentingą instituciją su prašymu
+per teismo nustatytą terminą pateikti papildomą informaciją. Tokiu atveju
+teismas daro posėdžio pertrauką. Jeigu per nustatytą terminą reikalinga
 informacija nėra gaunama, teismas priima nutartį atsisakyti pripažinti piniginę
 sankciją.
-5. Prireikus
-mokėtina suma teismo nutartimi konvertuojama pagal Lietuvos banko nustatytą
+5. Prireikus mokėtina
+suma teismo nutartimi konvertuojama pagal Lietuvos banko nustatytą
 konvertuojamos valiutos ir lito santykį, kuris galiojo piniginės sankcijos
 paskyrimo metu. Tais atvejais, kai Europos Sąjungos valstybės narės
 kompetentinga institucija paskyrė piniginę sankciją dėl veikos, padarytos ne
@@ -9130,7 +9179,8 @@ piniginės sankcijos įvykdymą, apie visišką ar dalinį neįvykdymą, jos pak
 Europos Sąjungos valstybės narės kompetentinga institucija.
 Kodeksas
 papildytas straipsniu:
-[Nr. X-1368](../pakeitimai/2007/X-1368.md), 2007-12-13, Žin., 2007, Nr. 140-5748 (2007-12-29)
+[Nr. X-1368](../pakeitimai/2007/X-1368.md), 2007-12-13,
+Žin., 2007, Nr. 140-5748 (2007-12-29)
 
 VIII
 dalis
@@ -9145,10 +9195,24 @@ straipsnis. Kasacinės instancijos teismas
 1. Lietuvos Aukščiausiasis Teismas kasacine tvarka
 nagrinėja bylas dėl įsiteisėjusių nuosprendžių ar nutarčių, priimtų pirmosios
 instancijos teismuose ir apeliacinės instancijos teismuose apeliacine tvarka.
+2 dalies
+redakcija iki 2011-10-01
 2. Kasacines
 bylas teismo posėdyje nagrinėja Lietuvos Aukščiausiojo Teismo Baudžiamųjų bylų
 skyriaus trijų ar išplėstinė septynių teisėjų kolegija arba Lietuvos
 Aukščiausiojo Teismo Baudžiamųjų bylų skyriaus plenarinė sesija.
+2 dalies
+redakcija nuo 2011-10-01
+2. Kasacines
+bylas teismo posėdyje nagrinėja Lietuvos Aukščiausiojo Teismo Baudžiamųjų bylų
+skyriaus trijų ar išplėstinė septynių teisėjų kolegija arba Lietuvos
+Aukščiausiojo Teismo Baudžiamųjų bylų skyriaus plenarinė sesija, arba mišri
+Lietuvos Aukščiausiojo Teismo Baudžiamųjų bylų skyriaus ir Civilinių bylų
+skyriaus trijų ar išplėstinė septynių teisėjų kolegija, arba Lietuvos
+Aukščiausiojo Teismo plenarinė sesija.
+Straipsnio
+pakeitimai:
+[Nr. XI-1481](../pakeitimai/2011/XI-1481.md), 2011-06-21, Žin., 2011, Nr. 85-4127 (2011-07-13)
 
 367 straipsnis.
 Teisė apskųsti teismo nuosprendį ar nutartį kasacine tvarka
@@ -9167,8 +9231,8 @@ kasacinį skundą tik tuo atveju, kai tai neprieštarauja raštu pareikštai
 ginamojo valiai. Asmens, kuris dėl fizinių ar psichinių trūkumų negali pats
 pasinaudoti teise į gynybą, ir nepilnamečio gynėjai gali paduoti kasacinį
 skundą nepaisydami ginamojo valios. Civilinis ieškovas, civilinis atsakovas ir
-jų atstovai turi teisę apskųsti nuosprendį ar nutartį tik dėl civilinio ieškinio.
-Užstato
+jų atstovai turi teisę apskųsti nuosprendį ar nutartį tik dėl civilinio
+ieškinio. Užstato
 davėjas, asmuo, kurio turtas ar jo vertę atitinkanti pinigų suma konfiskuoti,
 jų atstovas
 gali apskųsti nuosprendį ar nutartį tik dėl šio sprendimo.
@@ -9243,10 +9307,10 @@ leidžiama per tris mėnesius nuo jų įsiteisėjimo dienos.
 2. Šio Kodekso
 367 straipsnio 1 dalyje ir 404 straipsnyje nurodytiems asmenims, praleidusiems
 kasacinio skundo padavimo terminą dėl priežasčių, kurias teismas pripažįsta
-svarbiomis, praleistas terminas gali būti atnaujintas. Pareiškimas dėl praleisto
-kasacinio skundo padavimo termino atnaujinimo negali būti paduodamas praėjus
-daugiau negu vieneriems metams po nutarties ar nuosprendžio įsiteisėjimo. Dėl
-termino atnaujinimo sprendžia atrankos kolegija.
+svarbiomis, praleistas terminas gali būti atnaujintas. Pareiškimas dėl
+praleisto kasacinio skundo padavimo termino atnaujinimo negali būti paduodamas
+praėjus daugiau negu vieneriems metams po nutarties ar nuosprendžio
+įsiteisėjimo. Dėl termino atnaujinimo sprendžia atrankos kolegija.
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -9266,10 +9330,10 @@ patikrina, ar skundas nėra pakartotinis, ar jis paduotas nepraleidus šio
 Kodekso 370 straipsnio 1 dalyje numatyto termino, ar nėra draudimo skųsti
 teismo nuosprendį ar nutartį, numatyto šio Kodekso 367 straipsnio 3 dalyje, ar
 nutartis skundžiama kasacine tvarka pagal šio Kodekso 367 straipsnio 4 dalį.
-Pakartotinis kasacinis skundas, skundas, paduotas praleidus kasacinio skundo padavimo
-terminą, taip pat skundas, paduotas dėl nuosprendžio ar nutarties, kurie negali
-būti skundžiami kasacine tvarka, grąžinamas kasatoriui. Kasatoriui taip pat
-grąžinamas nepasirašytas kasacinis skundas.
+Pakartotinis kasacinis skundas, skundas, paduotas praleidus kasacinio skundo
+padavimo terminą, taip pat skundas, paduotas dėl nuosprendžio ar nutarties,
+kurie negali būti skundžiami kasacine tvarka, grąžinamas kasatoriui. Kasatoriui
+taip pat grąžinamas nepasirašytas kasacinis skundas.
 2. Jeigu nėra
 šio straipsnio 1 dalyje numatyto pagrindo grąžinti skundą kasatoriui,
 išreikalaujama byla, kuri kartu su skundu perduodama Lietuvos
@@ -9304,9 +9368,9 @@ tokio sprendimo motyvai. Nepriimtas kasacinis skundas grąžinamas jį padavusia
 asmeniui.
 6. Jeigu
 kasacinį skundą atsisakoma priimti šio straipsnio 4 dalies 3, 4 punktuose
-nurodytais pagrindais, kasatorius, ištaisęs trūkumus, turi teisę iš naujo paduoti
-kasacinį skundą, nepažeisdamas šio Kodekso 370 straipsnio 1 dalyje nustatyto
-termino. Toks kasacinis skundas nelaikomas pakartotiniu.
+nurodytais pagrindais, kasatorius, ištaisęs trūkumus, turi teisę iš naujo
+paduoti kasacinį skundą, nepažeisdamas šio Kodekso 370 straipsnio 1 dalyje
+nustatyto termino. Toks kasacinis skundas nelaikomas pakartotiniu.
 7. Išsprendus
 kasacinio skundo priėmimo klausimą, kasacinio skundo papildyti ar pakeisti
 negalima.
@@ -9345,14 +9409,23 @@ kuriam byla nutraukta, nusiunčiamas kasacinio skundo nuorašas.
 4. Šio Kodekso 378 straipsnio 4 dalyje numatytu atveju
 Lietuvos Aukščiausiojo Teismo pirmininkas ar Baudžiamųjų bylų skyriaus
 pirmininkas, kai atrankos kolegija priima kasacinį skundą, gali nuspręsti
-perduoti jį nagrinėti išplėstinei septynių teisėjų kolegijai ar Lietuvos
-Aukščiausiojo Teismo Baudžiamųjų bylų skyriaus plenarinei sesijai.
+perduoti jį nagrinėti išplėstinei septynių teisėjų kolegijai ar Lietuvos Aukščiausiojo
+Teismo Baudžiamųjų bylų skyriaus plenarinei sesijai.
+Papildyta 5 dalimi
+nuo 2011-10-01
+5. Atrankos kolegijos arba bylą nagrinėjančio teismo
+siūlymu Lietuvos Aukščiausiojo Teismo pirmininkas bylai nagrinėti gali sudaryti
+mišrią Baudžiamųjų bylų skyriaus ir Civilinių bylų skyriaus trijų ar išplėstinę
+septynių teisėjų kolegiją arba teismo plenarinę sesiją. Tokia kolegija sudaroma
+ir bylos joje nagrinėjamos taikant šiame Kodekse nustatytas kasacinės
+instancijos teismo kolegijų sudarymo ir bylų jose nagrinėjimo taisykles.
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 [Nr. XI-1478](../pakeitimai/2011/XI-1478.md), 2011-06-21, Žin., 2011, Nr. 81-3965 (2011-07-05)
+[Nr. XI-1481](../pakeitimai/2011/XI-1481.md), 2011-06-21, Žin., 2011, Nr. 85-4127 (2011-07-13)(papildyta 5 dalimi)
 
-374 straipsnis. Teismo nuosprendžio ir nutarties vykdymo
-sustabdymas
+374 straipsnis. Teismo nuosprendžio ir nutarties
+vykdymo sustabdymas
 Atrankos
 kolegija, priėmusi kasacinį skundą nagrinėti, arba teisėjų kolegija, kuriai
 pavesta nagrinėti kasacinę bylą, arba Lietuvos Aukščiausiojo Teismo pirmininko
@@ -9499,8 +9572,8 @@ posėdį, ar apie bylos nagrinėjimo laiką buvo pranešta šio Kodekso 375
 straipsnyje nurodytiems asmenims. Kolegijos pirmininkas paskelbia bylą
 nagrinėjančių teisėjų ir dalyvaujančių posėdyje prokurorų, gynėjų, atstovų,
 vertėjų bei posėdžio sekretoriaus vardus ir pavardes ir paklausia į posėdį
-atvykusius asmenis, ar šie turi pareiškimų dėl nušalinimo. Tokius pareiškimus
-teismas išnagrinėja šio Kodekso 57–59 ir 61 straipsniuose nustatyta tvarka.
+atvykusius asmenis, ar šie turi pareiškimų dėl nušalinimo. Tokius pareiškimus teismas
+išnagrinėja šio Kodekso 57–59 ir 61 straipsniuose nustatyta tvarka.
 4. Kolegijos
 pirmininkas paklausia atvykusius į posėdį asmenis, ar šie turi prašymų.
 Dėl pareikštų prašymų teismas priima nutartį.
@@ -9532,8 +9605,8 @@ Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 Lietuvos Respublikos
 Konstitucinis Teismas, Nutarimas
-2006-09-21, Žin., 2006, Nr.
-102-3957 (2006-09-26)
+2006-09-21, Žin., 2006, Nr. 102-3957
+(2006-09-26)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
 378 straipsnis. Bylos perdavimas
@@ -9559,8 +9632,8 @@ Baudžiamųjų bylų skyriaus pirmininkas gali perduoti bylą nagrinėti išplė
 septynių teisėjų kolegijai ar Aukščiausiojo Teismo Baudžiamųjų bylų
 skyriaus plenarinei sesijai, kai šio Kodekso 373 straipsnyje nustatyta
 tvarka pranešėju paskirtas teisėjas, susipažinęs su kasaciniu skundu ir bylos
-medžiaga, numato, kad nagrinėjant kasacinę bylą gali būti priimti šio straipsnio
-1 ir 2 dalyse numatyti sprendimai.
+medžiaga, numato, kad nagrinėjant kasacinę bylą gali būti priimti šio
+straipsnio 1 ir 2 dalyse numatyti sprendimai.
 
 379 straipsnis. Bylos nagrinėjimas
 išplėstinės septynių teisėjų kolegijos posėdyje
@@ -9612,11 +9685,12 @@ Teismas šiuo klausimu priima nutartį.
 posėdyje teismas pripažįsta būtinu, dėl ligos ar dėl kitos svarbios priežasties
 neatvyko į teismo posėdį, kasacinės bylos nagrinėjimas atidedamas.
 3. Kasacinės bylos nagrinėjimas taip pat atidedamas, jei prireikia
-kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar įstatymas arba kitas teisės aktas
+kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar
+įstatymas arba kitas teisės aktas
 neprieštarauja Lietuvos Respublikos Konstitucijai, arba jei prireikia kreiptis į kompetentingą Europos Sąjungos teisminę instituciją
-preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu.
-Straipsnio
-pakeitimai:
+preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo
+klausimu.
+Straipsnio pakeitimai:
 [Nr. IX-1490](../pakeitimai/2003/IX-1490--teismu-istatymas-i-480.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
@@ -9676,8 +9750,8 @@ kasacinis skundas atmetamas, nutartyje turi būti nurodyti motyvai,
 paaiškinantys, kodėl kasacinis skundas laikomas nepagrįstu, o apskųstas
 nuosprendis ar nutartis pripažįstami teisėtais.
 6. Jeigu
-nuosprendis ar nutartis panaikinami ir byla nutraukiama, nutartyje turi būti
-nurodytas bylos nutraukimo pagrindas.
+nuosprendis ar nutartis panaikinami ir byla nutraukiama, nutartyje turi būti nurodytas
+bylos nutraukimo pagrindas.
 7. Jeigu
 nuosprendis ar nutartis panaikinami ir byla perduodama iš naujo nagrinėti
 teisme, nutartyje turi būti nurodyti konkretūs esminiai šio Kodekso pažeidimai
@@ -9719,13 +9793,11 @@ panaikintas pirmosios instancijos teismo nuosprendis arba
 apeliacinės instancijos teismo nuosprendis ar nutartis
 1. Jei
 kasacinės instancijos teismas panaikino pirmosios instancijos teismo nuosprendį
-arba apeliacinės instancijos teismo nuosprendį
-ar nutartį, byla turi būti nagrinėjama bendra tvarka.
+arba apeliacinės instancijos teismo nuosprendį ar nutartį, byla turi būti nagrinėjama bendra tvarka.
 2. Kasacinės
 instancijos teismo nurodymai yra privalomi teisme iš naujo nagrinėjant bylą.
 Tačiau kasacinės instancijos teismas neturi teisės iš anksto nustatyti išvadų,
-kurias gali padaryti teismas iš naujo
-nagrinėdamas bylą.
+kurias gali padaryti teismas iš naujo nagrinėdamas bylą.
 3. Iš naujo
 nagrinėdamas bylą, pirmosios instancijos teismas ar apeliacinės instancijos
 teismas turi teisę sugriežtinti bausmę ar pritaikyti sunkesnę nusikalstamą
@@ -9755,10 +9827,10 @@ bendrosios taisyklės su šio skyriaus straipsniuose numatytomis išimtimis.
 2. Jeigu
 procesas dėl nusikalstamų veikų buvo pradėtas atskirai juridiniam asmeniui ir
 fiziniam asmeniui, tokios veikos turi būti tiriamos kartu. Šiais atvejais
-proceso veiksmai atliekami ir sprendimai dėl juridinio asmens priimami
-vadovaujantis šio Kodekso bendrosiomis taisyklėmis ir išimtimis, kurias nustato
-šio skyriaus straipsniai, o dėl fizinio asmens – vadovaujantis šio Kodekso
-bendrosiomis taisyklėmis.
+proceso veiksmai atliekami ir sprendimai dėl juridinio asmens priimami vadovaujantis
+šio Kodekso bendrosiomis taisyklėmis ir išimtimis, kurias nustato šio skyriaus
+straipsniai, o dėl fizinio asmens – vadovaujantis šio Kodekso bendrosiomis
+taisyklėmis.
 
 388
 straipsnis. Trauktino baudžiamojon atsakomybėn juridinio asmens atstovas
@@ -9773,10 +9845,9 @@ priima nutarimą pripažinti asmenį juridinio asmens atstovu.
 juridinis asmuo paskiria atstovu netinkamą asmenį arba visai atstovo
 nepaskiria, ikiteisminio tyrimo pareigūnas turi teisę nutarimu paskirti
 juridinio asmens atstovą.
-4. Juridinio
-asmens atstovas procese naudojasi visomis teisėmis, kurias šis Kodeksas
-suteikia įtariamajam ir kaltinamajam, taip pat atlieka šių proceso dalyvių
-pareigas.
+4. Juridinio asmens
+atstovas procese naudojasi visomis teisėmis, kurias šis Kodeksas suteikia
+įtariamajam ir kaltinamajam, taip pat atlieka šių proceso dalyvių pareigas.
 
 389 straipsnis. Laikinos procesinės
 prievartos priemonės, taikomos juridiniam asmeniui
@@ -9789,27 +9860,24 @@ asmens veiklą laikinai sustabdo ar laikinai apriboja prokuroro prašymu ikiteis
 3. Laikinas
 juridinio asmens veiklos sustabdymas ar laikinas juridinio asmens veiklos
 apribojimas skiriamas tuo atveju, jeigu trauktino baudžiamojon atsakomybėn
-juridinio asmens veikla gali sukliudyti
-netrukdomą baudžiamosios bylos procesą, taip pat gali pažeisti ūkininkavimo
-tvarką, padaryti žalos finansams, gamtai, visuomenės saugumui bei intelektinei
+juridinio asmens veikla gali sukliudyti netrukdomą baudžiamosios bylos procesą, taip pat gali pažeisti ūkininkavimo tvarką,
+padaryti žalos finansams, gamtai, visuomenės saugumui bei intelektinei
 nuosavybei.
 4. Nutartyje
-laikinai sustabdyti juridinio asmens veiklą juridinis asmuo įpareigojamas laikinai nutraukti visą steigimo
+laikinai sustabdyti juridinio asmens veiklą juridinis asmuo įpareigojamas
+laikinai nutraukti visą steigimo
 dokumentuose numatytą ūkinę, komercinę, finansinę ar profesinę veiklą ir
 uždaryti visus padalinius. Nutartyje nurodomas laikino juridinio asmens veiklos
-sustabdymo terminas. Prokuroro prašymu ikiteisminio tyrimo teisėjo ar teismo nutartimi šis terminas gali būti
-pratęstas.
+sustabdymo terminas. Prokuroro prašymu ikiteisminio tyrimo teisėjo ar teismo
+nutartimi šis terminas gali būti pratęstas.
 5. Nutartyje
 laikinai apriboti juridinio asmens veiklą uždraudžiama juridiniam asmeniui
 užsiimti tam tikra steigimo dokumentuose numatyta veikla ir įpareigojama
-uždaryti tam tikrą juridinio asmens
-padalinį. Nutartyje nurodomas laikino juridinio asmens veiklos apribojimo
-terminas.
+uždaryti tam tikrą juridinio asmens padalinį. Nutartyje nurodomas laikino juridinio asmens veiklos apribojimo terminas.
 6. Nutartis,
 kuria laikinai sustabdoma juridinio asmens veikla ar laikinai apribojama
 juridinio asmens veikla, siunčiama antstoliui vykdyti.
-7. Nutartis juridinio asmens atstovui paskelbiama
-pasirašytinai.
+7. Nutartis juridinio asmens atstovui paskelbiama pasirašytinai.
 8. Juridinio asmens
 atstovas ikiteisminio tyrimo teisėjo ar teismo nutartis laikinai sustabdyti
 juridinio asmens veiklą ar laikinai apriboti juridinio asmens veiklą gali
@@ -9830,10 +9898,10 @@ byloje, kurioje patraukti baudžiamojon atsakomybėn ir teisiami juridinis asmuo
 ir fizinis asmuo, teismas priima vieną nuosprendį. Šio nuosprendžio
 rezoliucinėje dalyje atskirai išdėstomi teismo sprendimai dėl juridinio asmens
 ir dėl fizinio asmens.
-2. Nuosprendį
-apeliacine tvarka turi teisę apskųsti nuteisto juridinio asmens atstovas ir
-nuteistas fizinis asmuo, taip pat kiti nagrinėjimo teisme dalyviai šio Kodekso
-313 straipsnyje nustatyta tvarka.
+2. Nuosprendį apeliacine
+tvarka turi teisę apskųsti nuteisto juridinio asmens atstovas ir nuteistas
+fizinis asmuo, taip pat kiti nagrinėjimo teisme dalyviai šio Kodekso 313 straipsnyje
+nustatyta tvarka.
 
 391 straipsnis. Nuosprendžio, kuriuo
 juridinio asmens veikla apribojama ar juridinis asmuo likviduojamas, vykdymas
@@ -9848,10 +9916,10 @@ Priverčiamųjų medicinos priemonių taikymo procesas
 priemonių taikymo pagrindai
 1. Lietuvos
 Respublikos baudžiamojo kodekso 98 straipsnyje nustatytas priverčiamąsias
-medicinos priemones teismas taiko asmenims, teismo pripažintiems
-nepakaltinamais, taip pat asmenims, kuriems po nusikalstamos veikos padarymo ar
-bausmės paskyrimo sutriko psichika ir dėl to jie negali suvokti savo veiksmų
-esmės ar jų valdyti.
+medicinos priemones teismas taiko asmenims, teismo pripažintiems nepakaltinamais,
+taip pat asmenims, kuriems po nusikalstamos veikos padarymo ar bausmės
+paskyrimo sutriko psichika ir dėl to jie negali suvokti savo veiksmų esmės ar
+jų valdyti.
 2.
 Priverčiamosios medicinos priemonės gali būti taikomos asmenims, teismo
 pripažintiems ribotai pakaltinamais, Lietuvos Respublikos baudžiamojo kodekso
@@ -9884,14 +9952,14 @@ prokuroras užrašo rezoliuciją pradėti procesą taikyti priverčiamąsias
 medicinos priemones ir paveda ikiteisminio tyrimo įstaigai atlikti ikiteisminį
 tyrimą arba pats jį atlieka;
 2) bylos
-nagrinėjimo teisme metu teisėjas ar teismas priima nutartį pradėti procesą taikyti
-priverčiamąsias medicinos priemones.
+nagrinėjimo teisme metu teisėjas ar teismas priima nutartį pradėti procesą
+taikyti priverčiamąsias medicinos priemones.
 2. Jeigu šio
 Kodekso 393 straipsnio 1 dalyje nurodytos aplinkybės nustatomos po bausmės
 paskyrimo, teismas priima šiuos sprendimus:
 1) kol
-nuosprendis neįsiteisėjęs ir nepradėtas vykdyti, teismas perima bylą savo žinion
-ir nutaria pradėti procesą taikyti priverčiamąsias medicinos priemones;
+nuosprendis neįsiteisėjęs ir nepradėtas vykdyti, teismas perima bylą savo
+žinion ir nutaria pradėti procesą taikyti priverčiamąsias medicinos priemones;
 2) kai
 nuosprendis jau vykdomas, bausmę vykdančios institucijos teikimu bausmės
 atlikimo vietos teismas, išreikalavęs baudžiamąją bylą, nutaria pradėti procesą
@@ -9922,9 +9990,9 @@ veikos padarymą, tiek ir po to;
 396
 straipsnis. Ikiteisminio tyrimo tvarka
 1. Pasiųsti
-asmenį teismo psichiatrijos ekspertizės leidžiama tik tuo atveju, kai yra
-pakankamai duomenų, rodančių, kad kaip tik šis asmuo padarė baudžiamojo
-įstatymo uždraustą veiką, dėl kurios atliekamas tyrimas.
+asmenį teismo psichiatrijos ekspertizės leidžiama tik tuo atveju, kai yra pakankamai
+duomenų, rodančių, kad kaip tik šis asmuo padarė baudžiamojo įstatymo uždraustą
+veiką, dėl kurios atliekamas tyrimas.
 2. Jeigu dėl
 baudžiamojo įstatymo uždraustą veiką padariusio asmens psichikos būklės
 negalima atlikti proceso veiksmų, kuriuose jis dalyvautų, ikiteisminio tyrimo
@@ -9987,9 +10055,9 @@ bendra tvarka.
 2. Teisiamajame
 posėdyje turi būti apklausti nukentėjusieji bei liudytojai, patikrinti kitokie
 įrodymai, kad tas asmuo yra padaręs baudžiamojo įstatymo uždraustą veiką,
-išklausyta eksperto išvada dėl nepakaltinamumo ar riboto pakaltinamumo ir patikrintos
-kitos aplinkybės, turinčios esminės reikšmės sprendžiant dėl priverčiamųjų
-medicinos priemonių taikymo.
+išklausyta eksperto išvada dėl nepakaltinamumo ar riboto pakaltinamumo ir
+patikrintos kitos aplinkybės, turinčios esminės reikšmės sprendžiant dėl
+priverčiamųjų medicinos priemonių taikymo.
 
 401
 straipsnis. Bylos išsprendimas teisme
@@ -10044,20 +10112,20 @@ nutarčių:
 1) taikyti
 asmeniui priverčiamąją medicinos priemonę, – jeigu įrodyta, kad jis padarė
 baudžiamojo įstatymo uždraustą veiką būdamas nepakaltinamas;
-2) atleisti
-asmenį nuo baudžiamosios atsakomybės ir taikyti jam priverčiamąją medicinos
-priemonę, – jeigu įrodyta, kad jis padarė baudžiamojo įstatymo uždraustą veiką
-būdamas ribotai pakaltinamas Lietuvos Respublikos baudžiamojo kodekso 18
-straipsnyje nurodytu atveju;
+2) atleisti asmenį
+nuo baudžiamosios atsakomybės ir taikyti jam priverčiamąją medicinos priemonę,
+– jeigu įrodyta, kad jis padarė baudžiamojo įstatymo uždraustą veiką būdamas
+ribotai pakaltinamas Lietuvos Respublikos baudžiamojo kodekso 18 straipsnyje
+nurodytu atveju;
 3) bylos
 nagrinėjimą ar bausmės vykdymą sustabdyti ir taikyti priverčiamąją medicinos
 priemonę, – jeigu įrodyta, kad po nusikalstamos veikos padarymo ar bausmės
 paskyrimo sutriko asmens psichika ir dėl to jis negali suvokti savo veiksmų
 esmės ar jų valdyti;
-4) nutraukti
-bylą ir netaikyti priverčiamosios medicinos priemonės, – jeigu įrodyta, kad
-pagal padarytos veikos pobūdį ir patologinę būseną asmuo nėra pavojingas
-visuomenei ir jam nereikia priverčiamojo gydymo;
+4) nutraukti bylą ir netaikyti priverčiamosios
+medicinos priemonės, – jeigu įrodyta, kad pagal padarytos veikos pobūdį ir
+patologinę būseną asmuo nėra pavojingas visuomenei ir jam nereikia
+priverčiamojo gydymo;
 5) perduoti bylą
 iš naujo tirti, – jeigu nenustatyta, kad asmuo nepakaltinamas, arba jeigu
 psichikos sutrikimas nėra toks, dėl kurio nebūtų galima skirti bausmės;
@@ -10104,9 +10172,10 @@ medicinos priemonės taikymo pratęsimas, jos rūšies pakeitimas ar panaikinima
 priverčiamąją medicinos priemonę, teismas nenustato jos taikymo laiko. Ji
 taikoma, kol asmuo pasveiksta arba pagerėja jo psichikos būklė bei išnyksta
 jo pavojingumas.
-2. Teismas ne rečiau kaip kartą per šešis mėnesius
-privalo spręsti dėl priverčiamosios medicinos priemonės taikymo pratęsimo,
-rūšies pakeitimo ar panaikinimo.
+2. Teismas ne
+rečiau kaip kartą per šešis mėnesius privalo
+spręsti dėl priverčiamosios medicinos priemonės taikymo pratęsimo, rūšies
+pakeitimo ar panaikinimo.
 3. Teismas
 išnagrinėja ir išsprendžia priverčiamosios medicinos priemonės taikymo
 pratęsimo, rūšies pakeitimo ar panaikinimo klausimus pagal sveikatos priežiūros
@@ -10121,13 +10190,14 @@ sveikatos būklė pasikeitė;
 taikytą priverčiamąją medicinos priemonę, – jeigu asmuo pasveiko ir išnyksta
 reikalas tokią priemonę taikyti.
 4. Dėl
-priverčiamosios medicinos priemonės pratęsimo, rūšies pakeitimo ar panaikinimo sprendžia teismas pagal šios
-priemonės taikymo vietą. Sprendžiant šį klausimą, teismo posėdyje turi
-dalyvauti išvadą apie asmens sveikatos būklę pateikusios sveikatos priežiūros
-įstaigos atstovas. Teisėjas turi teisę reikalauti, kad į posėdį būtų pristatytas asmuo, kuriam pratęsiama,
-keičiama ar panaikinama priverčiamoji medicinos priemonė, jeigu pagal gydytojų
-komisijos išvadą tam nekliudo jo ligos pobūdis. Apie posėdžio vietą ir laiką
-teismas privalo pranešti šio Kodekso 404 straipsnyje nurodytiems asmenims. Šių asmenų neatvykimas nagrinėti klausimą
+priverčiamosios medicinos priemonės pratęsimo, rūšies pakeitimo ar panaikinimo
+sprendžia teismas pagal šios priemonės
+taikymo vietą. Sprendžiant šį klausimą, teismo posėdyje turi dalyvauti išvadą
+apie asmens sveikatos būklę pateikusios sveikatos priežiūros įstaigos atstovas.
+Teisėjas turi teisę reikalauti, kad į posėdį būtų pristatytas asmuo, kuriam pratęsiama, keičiama ar panaikinama
+priverčiamoji medicinos priemonė, jeigu pagal gydytojų komisijos išvadą tam
+nekliudo jo ligos pobūdis. Apie posėdžio vietą ir laiką teismas privalo
+pranešti šio Kodekso 404 straipsnyje nurodytiems asmenims. Šių asmenų neatvykimas nagrinėti klausimą
 nekliudo.
 5. Priverčiamųjų
 medicinos priemonių taikymas pratęsiamas, jos pakeičiamos ar panaikinamos
@@ -10225,23 +10295,23 @@ Privataus
 kaltinimo tvarka nagrinėjamose bylose asmenys, nukentėję nuo kaltinamojo
 nusikalstamų veikų, kurios susijusios su jau pareikštu privačiu kaltinimu, turi
 teisę iki įrodymų tyrimo teisme pradžios prisidėti prie jau nagrinėjamo
-kaltinimo. Jeigu tokie asmenys nesusitaiko, kaltinimai nagrinėjami vienoje
-byloje.
+kaltinimo. Jeigu tokie asmenys nesusitaiko, kaltinimai nagrinėjami vienoje byloje.
 
 412
 straipsnis. Nukentėjusiojo skundo ar teisėto atstovo pareiškimo turinys
 1. Skundas ar
 pareiškimas privataus kaltinimo tvarka paduodamas raštu.
 2. Skunde ar
-pareiškime turi būti nurodyta: teismo, kuriam teisminga byla, pavadinimas;
-nusikalstamos veikos, kuria kaltinamas asmuo, padarymo vieta, laikas,
-padariniai ir kitos esminės aplinkybės; duomenys, kurie patvirtina skunde ar
-pareiškime išdėstytas aplinkybes; nukentėjusiojo, nusikalstamos veikos padarymu
-įtariamo asmens bei liudytojų vardai, pavardės ir gyvenamoji vieta. Skundas
-turi būti pasirašytas nukentėjusiojo, o 408 straipsnio 2 dalyje numatytu atveju
-pareiškimas – nukentėjusiojo teisėto atstovo.
+pareiškime turi būti nurodyta: teismo, kuriam teisminga byla,
+pavadinimas; nusikalstamos veikos, kuria kaltinamas asmuo, padarymo vieta,
+laikas, padariniai ir kitos esminės aplinkybės; duomenys, kurie patvirtina
+skunde ar pareiškime išdėstytas aplinkybes; nukentėjusiojo, nusikalstamos
+veikos padarymu įtariamo asmens bei liudytojų vardai, pavardės ir gyvenamoji
+vieta. Skundas turi būti pasirašytas nukentėjusiojo, o 408 straipsnio 2 dalyje
+numatytu atveju pareiškimas – nukentėjusiojo teisėto atstovo.
 3. Šio
-straipsnio reikalavimų neatitinkantis skundas nepriimamas ir grąžinamas jį padavusiam asmeniui.
+straipsnio reikalavimų neatitinkantis skundas nepriimamas ir grąžinamas jį
+padavusiam asmeniui.
 4. Šio
 straipsnio 2 dalyje nurodyti reikalavimai taikomi ir nukentėjusiojo teisėto
 atstovo pareiškimui.
@@ -10269,24 +10339,24 @@ papildytas straipsniu:
 413
 straipsnis. Taikinamasis posėdis
 1. Jeigu nėra šio Kodekso 412(1) straipsnio 1 dalyje numatytų pagrindų
-atsisakyti pradėti privataus kaltinimo bylų procesą, nukentėjusysis ir (ar) jo teisėtas atstovas, ir nusikalstamos veikos padarymu
-kaltinamas asmuo šaukiami pas teisėją sutaikinti. Nusikalstamos veikos padarymu
-kaltinamam asmeniui kartu su šaukimu išsiunčiamas ir skundo nuorašas.
+atsisakyti pradėti privataus kaltinimo bylų procesą, nukentėjusysis ir (ar) jo teisėtas atstovas, ir
+nusikalstamos veikos padarymu kaltinamas
+asmuo šaukiami pas teisėją sutaikinti. Nusikalstamos veikos padarymu kaltinamam
+asmeniui kartu su šaukimu išsiunčiamas ir skundo nuorašas.
 2. Taikinamasis
-posėdis prasideda teisėjo pranešimu apie nukentėjusiojo
-skundo ar jo teisėto atstovo pareiškimo turinį ir kvietimu susitaikyti. Po to
-pasisako nukentėjusysis ir (ar) jo teisėtas atstovas, ir nusikalstamos veikos
-padarymu kaltinamas asmuo. Jeigu šie asmenys susitaiko, procesas dėl skundo
-nutraukiamas.
+posėdis prasideda teisėjo pranešimu apie nukentėjusiojo skundo ar jo teisėto atstovo pareiškimo turinį ir kvietimu
+susitaikyti. Po to pasisako nukentėjusysis ir (ar) jo teisėtas atstovas, ir
+nusikalstamos veikos padarymu kaltinamas asmuo. Jeigu šie asmenys susitaiko,
+procesas dėl skundo nutraukiamas.
 3.
-Nukentėjusysis ir (ar) jo teisėtas atstovas, ir nusikalstamos veikos padarymu
-kaltinamas asmuo susitaikydami gali sudaryti sutartį dėl žalos atlyginimo.
-Pagal sutartį dėl žalos atlyginimo vėliau gali būti išduotas vykdomasis
-dokumentas.
-4. Tiek pareikštas
-nuomones dėl susitaikymo, tiek sutartį dėl žalos atlyginimo taikinamojo
-posėdžio protokole pasirašo nukentėjusysis ir (ar) jo teisėtas atstovas, ir
-nusikalstamos veikos padarymu kaltinamas asmuo.
+Nukentėjusysis ir (ar) jo teisėtas atstovas,
+ir nusikalstamos veikos padarymu kaltinamas asmuo susitaikydami gali sudaryti
+sutartį dėl žalos atlyginimo. Pagal sutartį dėl žalos atlyginimo vėliau gali
+būti išduotas vykdomasis dokumentas.
+4. Tiek
+pareikštas nuomones dėl susitaikymo, tiek sutartį dėl žalos atlyginimo
+taikinamojo posėdžio protokole pasirašo nukentėjusysis ir (ar) jo teisėtas
+atstovas, ir  nusikalstamos veikos padarymu kaltinamas asmuo.
 5. Jeigu
 nukentėjusysis ir (ar) jo teisėtas atstovas, ir nusikalstamos veikos padarymu
 kaltinamas asmuo nesusitaiko, teisėjas priima nutartį nukentėjusiojo skundą
@@ -10297,8 +10367,9 @@ svarbios priežasties, laikoma, kad privatus kaltintojas kaltinimo atsisakė.
 Tokiu atveju procesas dėl skundo nutraukiamas.
 7. Jeigu be
 svarbios priežasties į taikinamąjį posėdį neatvyksta nusikalstamos veikos
-padarymu kaltinamas asmuo, teisėjas nukentėjusiojo skundą ar jo teisėto atstovo pareiškimą perduoda nagrinėti
-teisiamajame posėdyje.
+padarymu kaltinamas asmuo, teisėjas nukentėjusiojo skundą ar jo teisėto atstovo
+pareiškimą perduoda nagrinėti teisiamajame
+posėdyje.
 Straipsnio
 pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -10336,9 +10407,9 @@ kaltinimo bylų nagrinėjimas teisme vyksta pagal šio Kodekso V dalyje nustatyt
 taisykles su šio Kodekso 415–417 straipsniuose numatytomis išimtimis.
 2. Privatus
 kaltintojas turi šio Kodekso 34 straipsnyje numatytas teises.
-3. Privataus kaltinimo
-bylose įrodymų tyrimas pradedamas nukentėjusiojo skundo ar jo teisėto atstovo
-pareiškimo paskelbimu. Jį balsu perskaito privatus kaltintojas arba jo
+3. Privataus
+kaltinimo bylose įrodymų tyrimas pradedamas nukentėjusiojo skundo ar jo teisėto
+atstovo pareiškimo paskelbimu. Jį balsu perskaito privatus kaltintojas arba jo
 atstovas.
 
 416
@@ -10362,14 +10433,12 @@ išaiškina nukentėjusiajam šio teisę kreiptis į teismą privataus kaltinimo
 tvarka. Dėl šios nusikalstamos veikos bendra tvarka pradėtas ikiteisminis
 tyrimas nutraukiamas.
 2. Bylą
-nagrinėjant teisme, kai yra pagrindas
-manyti, kad kaltinamojo veika gali būti perkvalifikuota iš nusikalstamos
-veikos, nagrinėjamos valstybinio kaltinimo tvarka, į nusikalstamą veiką,
-nagrinėjamą privataus kaltinimo tvarka, teisiamojo posėdžio pirmininkas iki
-įrodymų tyrimo pabaigos paklausia
-nukentėjusįjį, ar šis nesusitaikytų su kaltinamuoju, jei veika būtų
-perkvalifikuota pagal šio Kodekso 407 straipsnyje nurodytus Lietuvos
-Respublikos baudžiamojo kodekso straipsnius.
+nagrinėjant teisme, kai yra pagrindas manyti, kad kaltinamojo veika gali būti perkvalifikuota iš nusikalstamos veikos,
+nagrinėjamos valstybinio kaltinimo tvarka, į nusikalstamą veiką, nagrinėjamą
+privataus kaltinimo tvarka, teisiamojo posėdžio pirmininkas iki įrodymų tyrimo
+pabaigos paklausia nukentėjusįjį, ar šis
+nesusitaikytų su kaltinamuoju, jei veika būtų perkvalifikuota pagal šio Kodekso
+407 straipsnyje nurodytus Lietuvos Respublikos baudžiamojo kodekso straipsnius.
 3. Kai yra
 galimybė perkvalifikuoti nusikalstamą veiką ir nukentėjusysis reikalauja, kad
 kaltinamasis būtų nuteistas už nusikalstamą veiką, nagrinėjamą privataus
@@ -10387,7 +10456,8 @@ nuspręsti užbaigti procesą baudžiamuoju įsakymu
 Dalies redakcija
 iki  2011-09-01
 1. Dėl
-nusikalstamų veikų, už kurių padarymą gali būti skiriama tik bauda arba ši bausmė yra numatyta kaip alternatyvinė,
+nusikalstamų veikų, už kurių padarymą gali būti skiriama tik bauda arba ši
+bausmė yra numatyta kaip alternatyvinė,
 nagrinėjimo teisme gali nebūti, o bausmė paskiriama teismo baudžiamuoju įsakymu. Teismo
 baudžiamojo įsakymo priėmimo procesas taikomas tik tais atvejais, kai
 kaltininkas atlygina ar pašalina padarytą žalą, jeigu žala buvo padaryta, arba įsipareigoja tokią žalą atlyginti ar
@@ -10406,18 +10476,17 @@ padaryta, arba įsipareigoja tokią žalą atlyginti ar pašalinti.
 2. Teisę
 surašyti baudžiamąjį įsakymą turi teisėjas, gavęs prokuroro pareiškimą dėl
 proceso užbaigimo teismo baudžiamuoju įsakymu.
-3. Jei
-prokuroras ikiteisminio tyrimo metu nusprendžia kreiptis į teisėją dėl proceso
-užbaigimo teismo baudžiamuoju įsakymu ir kaltinamasis tam neprieštarauja,
-kaltinamasis aktas nerašomas. Šiuo atveju prokuroras surašo pareiškimą, kurį
-kartu su ikiteisminio tyrimo metu surinkta medžiaga išsiunčia teismui pagal
-teismingumą.
+3. Jei prokuroras
+ikiteisminio tyrimo metu nusprendžia kreiptis į teisėją dėl proceso užbaigimo
+teismo baudžiamuoju įsakymu ir kaltinamasis tam neprieštarauja, kaltinamasis
+aktas nerašomas. Šiuo atveju prokuroras surašo pareiškimą, kurį kartu su
+ikiteisminio tyrimo metu surinkta medžiaga išsiunčia teismui pagal teismingumą.
 4.
 Prokuroras, priėmęs sprendimą užbaigti procesą teismo baudžiamuoju įsakymu,
 privalo apie tai pranešti nukentėjusiajam. Nukentėjusysis per septynias dienas
-nuo tokio pranešimo gavimo gali prokuroro
-sprendimą apskųsti ikiteisminio tyrimo teisėjui. Skundas nagrinėjamas šio
-Kodekso 64 straipsnyje nustatyta tvarka.
+nuo tokio pranešimo gavimo gali prokuroro sprendimą
+apskųsti ikiteisminio tyrimo teisėjui. Skundas nagrinėjamas šio Kodekso 64
+straipsnyje nustatyta tvarka.
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
@@ -10483,11 +10552,11 @@ nuo 2011-09-01
 3) nurodyta
 kaltinamajam skiriamos bausmės rūšis ir dydis;
 
-4) nurodyti sprendimai
-dėl turto konfiskavimo, dėl išplėstinio turto konfiskavimo, dėl uždraudimo
-naudotis specialia teise, dėl kardomosios priemonės kaltinamajam, kol įsiteisės
-teismo baudžiamasis įsakymas, dėl nusikalstama veika padarytos žalos
-atlyginimo, dėl daiktinių įrodymų likimo, dėl proceso išlaidų atlyginimo;
+4) nurodyti
+sprendimai dėl turto konfiskavimo, dėl išplėstinio turto konfiskavimo, dėl
+uždraudimo naudotis specialia teise, dėl kardomosios priemonės kaltinamajam,
+kol įsiteisės teismo baudžiamasis įsakymas, dėl nusikalstama veika padarytos
+žalos atlyginimo, dėl daiktinių įrodymų likimo, dėl proceso išlaidų atlyginimo;
 5)
 pateiktas kaltinamojo teisės reikalauti bylą nagrinėti teisme išaiškinimas.
 Straipsnio pakeitimai:
@@ -10521,18 +10590,20 @@ baudžiamąjį įsakymą, prašymą reikalaudamas surengti bylos nagrinėjimą t
 
 2. Jei
 kaltinamasis paduoda prašymą reikalaudamas surengti bylos nagrinėjimą teisme,
-teismo baudžiamasis įsakymas neįgyja teisinės galios. Jei kaltinamasis šia teise
-nepasinaudoja, teismo baudžiamasis įsakymas įsiteisėja ir vykdomas šio Kodekso
-nustatyta tvarka. Įsiteisėjęs teismo baudžiamasis įsakymas yra neskundžiamas.
+teismo baudžiamasis įsakymas neįgyja teisinės galios. Jei kaltinamasis šia
+teise nepasinaudoja, teismo baudžiamasis įsakymas įsiteisėja ir vykdomas šio
+Kodekso nustatyta tvarka. Įsiteisėjęs teismo baudžiamasis įsakymas yra
+neskundžiamas.
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. XI-1478](../pakeitimai/2011/XI-1478.md), 2011-06-21, Žin., 2011, Nr. 81-3965 (2011-07-05)
 
 423
 straipsnis. Bylos perdavimas nagrinėti teisme teisėjo iniciatyva
-1. Nutartį perduoti bylą nagrinėti teisme teisėjas priima
-tuo atveju, kai bylos aplinkybės nėra pakankamai aiškios ir kilusias abejones
-galima pašalinti tik nagrinėjimo teisme metu.
+1. Nutartį
+perduoti bylą nagrinėti teisme teisėjas
+priima tuo atveju, kai bylos aplinkybės nėra pakankamai aiškios ir kilusias
+abejones galima pašalinti tik nagrinėjimo teisme metu.
 2. Priėmęs šio
 straipsnio 1 dalyje nurodytą nutartį, teisėjas privalo prokuroro pareiškimo dėl
 proceso užbaigimo teismo baudžiamuoju įsakymu nuorašą išsiųsti kaltinamajam.
@@ -10545,11 +10616,10 @@ privalo pranešti kaltinamajam, nukentėjusiajam ir prokurorui. Prokuroras ir
 nukentėjusysis turi teisę per septynias dienas nuo pranešimo apie nutarties
 priėmimą gavimo apskųsti teisėjo nutartį nutraukti procesą aukštesniajam
 teismui.
-2. Jei
-aukštesnysis teismas, išnagrinėjęs skundą, panaikina nutartį nutraukti procesą,
-kitas to paties teismo, kurio priimta nutartis panaikinta, teisėjas privalo
-priimti vieną iš šio Kodekso 420 straipsnio 1 dalies 1 ir 2 punktuose numatytų
-sprendimų.
+2. Jei aukštesnysis teismas, išnagrinėjęs skundą,
+panaikina nutartį nutraukti procesą, kitas to paties teismo, kurio priimta
+nutartis panaikinta, teisėjas privalo priimti vieną iš šio Kodekso 420
+straipsnio 1 dalies 1 ir 2 punktuose numatytų sprendimų.
 
 425 straipsnis. Bylos nagrinėjimas
 teisme kaltinamojo reikalavimu ar teisėjo iniciatyva
@@ -10560,11 +10630,10 @@ prašymo gavimo dienos. Bylos nagrinėjimas teisme teisėjo iniciatyva turi
 būti surengtas praėjus ne mažiau kaip trims dienoms ir ne daugiau kaip
 dešimčiai dienų nuo prokuroro pareiškimo dėl proceso užbaigimo teismo baudžiamuoju
 įsakymu nuorašo įteikimo kaltinamajam.
-2. Kaltinamojo
-reikalavimu ar teisėjo iniciatyva surengtas nagrinėjimas teisme vyksta pagal šio
-Kodekso V dalyje nustatytas taisykles, išskyrus tai, kad nagrinėjimo teisme
-metu vietoj kaltinamojo akto skaitymo kaltinimo esmę prokuroras išdėsto remdamasis pareiškimu dėl proceso
-užbaigimo teismo baudžiamuoju įsakymu.
+2. Kaltinamojo reikalavimu ar teisėjo iniciatyva surengtas
+nagrinėjimas teisme vyksta pagal šio Kodekso V dalyje nustatytas taisykles,
+išskyrus tai, kad nagrinėjimo teisme metu vietoj kaltinamojo akto skaitymo
+kaltinimo esmę prokuroras išdėsto remdamasis pareiškimu dėl proceso užbaigimo teismo baudžiamuoju įsakymu.
 3. Bylą
 nagrinėja tas pats teismas, kuriam prokuroras buvo išsiuntęs pareiškimą dėl
 proceso užbaigimo teismo baudžiamuoju įsakymu, tačiau jei bylos
@@ -10572,14 +10641,14 @@ nagrinėjimas teisme buvo surengtas kaltinamojo reikalavimu, nagrinėjant bylą
 negali dalyvauti teismo baudžiamąjį įsakymą surašęs teisėjas.
 4. Teismas,
 išnagrinėjęs bylą ir pripažinęs kaltinamąjį kaltu, gali paskirti kitos rūšies
-ar dydžio bausmę, negu buvo paskirta teismo baudžiamuoju įsakymu. Jeigu
-baudžiamasis įstatymas tai numato, gali būti paskirta ir laisvės atėmimo
-bausmė. Jeigu netinkamas baudžiamojo įstatymo pritaikymas ir esminiai šio
-Kodekso pažeidimai galėjo turėti įtakos ir kitiems kaltinamiesiems,
-nepadavusiems prašymų, teismas patikrina, ar pagrįstas ir teisėtas baudžiamasis
-įsakymas ir dėl šių kaltinamųjų. Vadovaujantis šios dalies nuostatomis,
-nepadavusių prašymų surengti bylos nagrinėjimą teisme kaltinamųjų teisinė
-padėtis negali būti pasunkinama.
+ar dydžio bausmę, negu buvo paskirta teismo baudžiamuoju įsakymu. Jeigu baudžiamasis
+įstatymas tai numato, gali būti paskirta ir laisvės atėmimo bausmė. Jeigu
+netinkamas baudžiamojo įstatymo pritaikymas ir esminiai šio Kodekso pažeidimai
+galėjo turėti įtakos ir kitiems kaltinamiesiems, nepadavusiems prašymų, teismas
+patikrina, ar pagrįstas ir teisėtas baudžiamasis įsakymas ir dėl šių
+kaltinamųjų. Vadovaujantis šios dalies nuostatomis, nepadavusių prašymų
+surengti bylos nagrinėjimą teisme kaltinamųjų teisinė padėtis negali būti
+pasunkinama.
 5. Teismo
 priimtas nuosprendis gali būti apskųstas bendra tvarka.
 Straipsnio pakeitimai:
@@ -10614,8 +10683,8 @@ nuo  2011-09-01
 teismui nepateikti jokios ikiteisminio tyrimo medžiagos. Įteikti pareiškimo dėl
 bylos nagrinėjimo pagreitinto proceso tvarka į teismą prokuroras privalo
 atvykti per šio straipsnio 1 dalyje nurodytą terminą. Prokuroras kartu su
-ikiteisminio tyrimo įstaiga privalo užtikrinti kaltinamojo, visų reikalingų
-liudytojų ir kitų proceso dalyvių atvykimą.
+ikiteisminio tyrimo įstaiga privalo užtikrinti kaltinamojo, visų reikalingų liudytojų
+ir kitų proceso dalyvių atvykimą.
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. XI-1478](../pakeitimai/2011/XI-1478.md), 2011-06-21, Žin., 2011, Nr. 81-3965 (2011-07-05)
@@ -10642,8 +10711,8 @@ atvyksta į apylinkės teismą, teisme tuoj pat rengiamas posėdis. Šio posėd�
 pradžioje prokuroras paskelbia savo pareiškimą. Po to teisėjas paklausia
 kaltinamojo, ar jis supranta prokuroro pareikštą kaltinimą ir ar sutinka būti
 tuoj pat teisiamas, ar nori, kad bylos nagrinėjimas teisme vyktų vėliau.
-Prašymą bylos nagrinėjimą teisme surengti vėliau kaltinamasis gali motyvuoti tik
-tuo, kad jam reikia laiko pasirengti gynybai. Pateikdamas tokį prašymą,
+Prašymą bylos nagrinėjimą teisme surengti vėliau kaltinamasis gali motyvuoti
+tik tuo, kad jam reikia laiko pasirengti gynybai. Pateikdamas tokį prašymą,
 kaltinamasis turi nurodyti, kiek jam reikia laiko pasirengti gynybai.
 2. Išklausęs
 prokuroro, nukentėjusiojo, kaltinamojo, gynėjo nuomones, teisėjas priima vieną
@@ -10686,15 +10755,15 @@ redakcija nuo  2011-09-01
 429 straipsnis. Prokuroro pareiškimo dėl
 bylos nagrinėjimo pagreitinto proceso tvarka atmetimas
 1. Teisėjas
-sprendimą atmesti prokuroro pareiškimą dėl bylos nagrinėjimo pagreitinto proceso
-tvarka priima šiais atvejais:
+sprendimą atmesti prokuroro pareiškimą dėl bylos nagrinėjimo pagreitinto
+proceso tvarka priima šiais atvejais:
 1) kai nustato,
 kad yra praleistas šio Kodekso 426 straipsnyje numatytas terminas;
 2) kai nustato,
 kad byla yra teisminga apygardos teismui;
 3) kai
-prokuroras per šio Kodekso 426 straipsnio 1 dalyje nustatytą terminą neužtikrina
-kaltinamojo atvykimo į teismą.
+prokuroras per šio Kodekso 426 straipsnio 1 dalyje nustatytą terminą
+neužtikrina kaltinamojo atvykimo į teismą.
 2. Kai
 šio straipsnio 1 dalyje nurodytais atvejais prokuroro pareiškimas dėl bylos
 nagrinėjimo pagreitinto proceso tvarka atmestas, toliau ikiteisminis tyrimas
@@ -10732,14 +10801,14 @@ bylą nagrinėjant teisme, teisėjas turi įteikti šaukimus.
 431
 straipsnis. Gynėjo dalyvavimo pagreitintame procese ypatumai
 Jeigu iki
-atvykimo į teismą nusikalstamos veikos padarymu įtariamas asmuo neturėjo
-pasikvietęs gynėjo ar gynėjas jam nebuvo pakviestas arba jeigu gynėjas, kurį
-buvo pasikvietęs nusikalstamos veikos padarymu įtariamas asmuo ar kurį šiam
-asmeniui buvo pakvietęs ikiteisminio tyrimo pareigūnas ar prokuroras, dėl
-užimtumo ar kitų svarbių priežasčių negali atvykti į teismą, kaltinamąjį gina
-teismo paskirtas gynėjas. Tokiam gynėjui turi būti sudarytos sąlygos iki
-teismo posėdžio pradžios susitikti su ginamuoju ir susipažinti su teismui
-pateikta medžiaga.
+atvykimo į teismą nusikalstamos veikos padarymu įtariamas asmuo neturėjo pasikvietęs
+gynėjo ar gynėjas jam nebuvo pakviestas arba jeigu gynėjas, kurį buvo
+pasikvietęs nusikalstamos veikos padarymu įtariamas asmuo ar kurį šiam asmeniui
+buvo pakvietęs ikiteisminio tyrimo pareigūnas ar prokuroras, dėl užimtumo ar
+kitų svarbių priežasčių negali atvykti į teismą, kaltinamąjį gina teismo
+paskirtas gynėjas. Tokiam gynėjui turi būti sudarytos sąlygos iki teismo
+posėdžio pradžios susitikti su ginamuoju ir susipažinti su teismui pateikta
+medžiaga.
 Straipsnio pakeitimai:
 [Nr. X-81](../pakeitimai/2005/X-81.md), 2005-01-20,
 Žin., 2005, Nr. 18-575 (2005-02-08)
@@ -10780,8 +10849,7 @@ taisyklių su šiame skyriuje numatytomis išimtimis.
 435
 straipsnis. Kaltinamojo teisės į gynybą užtikrinimas
 Nagrinėjant
-bylą kaltinamajam nedalyvaujant, visais
-atvejais gynėjo dalyvavimas būtinas. Bylos nagrinėjimo teisme metu kaltinamojo
+bylą kaltinamajam nedalyvaujant, visais atvejais gynėjo dalyvavimas būtinas. Bylos nagrinėjimo teisme metu kaltinamojo
 interesus gina teismo paskirtas gynėjas, jei kaltinamasis nėra iš anksto
 pasirinkęs gynėjo ar gynėjo nepakviečia kaltinamojo artimieji giminaičiai ar
 šeimos nariai.
@@ -10825,19 +10893,18 @@ vykdyti, turintis teisę apeliacine tvarka nagrinėti tą bylą teismas savo
 iniciatyva ar nuteistojo arba jo gynėjo prašymu gali priimti nutartį sustabdyti
 nuosprendžio vykdymą.
 2. Jei šio
-straipsnio 1 dalyje numatytą skundą padavęs nuteistasis, kuris yra laisvas, be svarbios priežasties neatvyksta į bylos
+straipsnio 1 dalyje numatytą skundą padavęs nuteistasis, kuris yra laisvas, be
+svarbios priežasties neatvyksta į bylos
 nagrinėjimą apeliacine tvarka, apeliacinės instancijos teismas gali nagrinėti
 bylą nuteistajam nedalyvaujant arba apeliacinį procesą nutraukti.
 3. Apeliacinės
 instancijos teismas, gavęs nuteistojo, kuris nedalyvavo nagrinėjant bylą pirmosios instancijos teisme, skundą, privalo
 pakartotinai atlikti tuos pirmosios instancijos teisme atliktus įrodymų tyrimo
 veiksmus, kurių metu nagrinėtais įrodymais buvo grindžiamas apkaltinamasis
-nuosprendis, jei nuteistasis apeliaciniame
-skunde nesutinka su tų įrodymų vertinimu. Pakartotinai šie įrodymų tyrimo
-veiksmai turi būti atliekami nepaisant to, ar byla jau buvo nagrinėjama pagal
-kitų proceso dalyvių skundus. Pagal nuteistojo skundą pradėto apeliacinio
-proceso metu priimtas nuosprendis ar
-nutartis kasacine tvarka gali būti skundžiami bendra tvarka.
+nuosprendis, jei nuteistasis apeliaciniame skunde nesutinka su tų įrodymų vertinimu. Pakartotinai šie įrodymų
+tyrimo veiksmai turi būti atliekami nepaisant to, ar byla jau buvo nagrinėjama
+pagal kitų proceso dalyvių skundus. Pagal nuteistojo skundą pradėto apeliacinio
+proceso metu priimtas nuosprendis ar nutartis kasacine tvarka gali būti skundžiami bendra tvarka.
 4. Kiti proceso
 dalyviai nuosprendį ir nutartis gali apskųsti šio Kodekso 313 straipsnyje
 nustatyta tvarka.
@@ -10897,8 +10964,8 @@ teismo arba Lietuvos apeliacinio teismo vienas teisėjas; jeigu nutartį
 apygardos teisme priėmė teisėjų kolegija, skundą nagrinėja Lietuvos apeliacinio
 teismo Baudžiamųjų bylų skyriaus trijų teisėjų kolegija.
 2.
-Aukštesniajame teisme skundas turi būti išnagrinėtas per septynias dienas nuo skundo
-gavimo šiame teisme dienos.
+Aukštesniajame teisme skundas turi būti išnagrinėtas per septynias dienas nuo
+skundo gavimo šiame teisme dienos.
 3.
 Skundas nagrinėjamas teismo posėdyje, kuriame gali dalyvauti prokuroras ir
 skundą padavęs asmuo. Jeigu skundą paduoda suimtas kaltinamasis ar
@@ -10916,8 +10983,8 @@ skundą, aukštesniojo teismo teisėjas ar teisėjų kolegija pasitarimų kambar
 priima vieną iš šių nutarčių:
 1) atmesti
 skundą ir palikti galioti teismo nutartį;
-2) panaikinti
-teismo nutartį ir priimti dėl skundo naują sprendimą;
+2) panaikinti teismo
+nutartį ir priimti dėl skundo naują sprendimą;
 3) pakeisti
 teismo nutartį.
 2. Apygardos teismo ar Lietuvos apeliacinio teismo
@@ -10949,8 +11016,8 @@ nutartį ir atnaujinti baudžiamąją bylą, yra šios:
 parodymų arba ekspertizės akto melagingumas, taip pat kitų įrodymų, kuriais
 paremtas nuosprendis ar nutartis, netikrumas;
 2)
-įsiteisėjusiu teismo nuosprendžiu nustatyta, kad nagrinėdami bylą teisėjai
-nusikalstamai piktnaudžiavo;
+įsiteisėjusiu teismo nuosprendžiu nustatyta, kad nagrinėdami bylą teisėjai nusikalstamai
+piktnaudžiavo;
 3)
 įsiteisėjusiu teismo nuosprendžiu nustatyta, kad atlikdami ikiteisminį tyrimą
 pareigūnai nusikalstamai piktnaudžiavo ir dėl to buvo priimtas neteisėtas ir
@@ -10976,10 +11043,10 @@ vienerius metus nuo naujų aplinkybių paaiškėjimo dienos.
 
 446
 straipsnis. Proceso dėl naujai paaiškėjusių aplinkybių pradžia
-1.
-Pareiškimą dėl naujai paaiškėjusių aplinkybių prokurorui gali paduoti
-nuteistasis, išteisintasis, jų gynėjai ir atstovai pagal įstatymą,
-nukentėjusysis, civilinis ieškovas, civilinis atsakovas ir jų atstovai.
+1. Pareiškimą
+dėl naujai paaiškėjusių aplinkybių prokurorui gali paduoti nuteistasis,
+išteisintasis, jų gynėjai ir atstovai pagal įstatymą, nukentėjusysis, civilinis
+ieškovas, civilinis atsakovas ir jų atstovai.
 2. Su
 apylinkių teismų įsiteisėjusiais nuosprendžiais susijusius asmenų pareiškimus
 dėl naujai paaiškėjusių aplinkybių nagrinėja apylinkės vyriausiasis prokuroras,
@@ -11011,14 +11078,14 @@ Teismo pirmininkui.
 2. Jeigu nėra
 pagrindo atnaujinti bylą, prokuroras savo nutarimu procesą nutraukia. Apie šį
 nutarimą pranešama suinteresuotiems asmenims, taip pat jiems išaiškinama teisė
-apskųsti prokuroro nutarimą. Prokuroro nutarimas per penkias dienas nuo
-pranešimo apie jį gavimo gali būti apskųstas aukštesniajam prokurorui, o
-aukštesniojo prokuroro nutarimas per tris dienas – apylinkės teismui, jeigu
-skundą nagrinėjo apygardos vyriausiasis prokuroras, arba Vilniaus apygardos
-teismui, jeigu skundą nagrinėjo Lietuvos Respublikos generalinis prokuroras.
-Teismas skundą nagrinėja atitinkamai taikydamas šio Kodekso 64 straipsnio
-nuostatas. Išnagrinėjusio skundą teismo nutartis gali būti skundžiama šio
-Kodekso X dalyje nustatyta tvarka.
+apskųsti prokuroro nutarimą. Prokuroro nutarimas per penkias dienas nuo pranešimo
+apie jį gavimo gali būti apskųstas aukštesniajam prokurorui, o aukštesniojo
+prokuroro nutarimas per tris dienas – apylinkės teismui, jeigu skundą nagrinėjo
+apygardos vyriausiasis prokuroras, arba Vilniaus apygardos teismui, jeigu
+skundą nagrinėjo Lietuvos Respublikos generalinis prokuroras. Teismas skundą
+nagrinėja atitinkamai taikydamas šio Kodekso 64 straipsnio nuostatas.
+Išnagrinėjusio skundą teismo nutartis gali būti skundžiama šio Kodekso X dalyje
+nustatyta tvarka.
 Straipsnio
 pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -11034,14 +11101,12 @@ kolegiją sudaro Lietuvos Aukščiausiojo Teismo pirmininkas arba Baudžiamųjų
 skyriaus pirmininkas. Jis paskiria pranešėją ir vieną iš teisėjų
 patvirtina kolegijos pirmininku.
 2. Teisėjų
-kolegija teismo posėdyje nagrinėja prokuroro
-išvadą ir tyrimo medžiagą. Prireikus gali būti išreikalauta byla, kurioje
+kolegija teismo posėdyje nagrinėja prokuroro išvadą ir tyrimo medžiagą. Prireikus gali būti išreikalauta byla, kurioje
 priimtas naikintinas nuosprendis ar nutartis.
 3. Teismo
 posėdyje dalyvauja prokuroras. Šio Kodekso 446 straipsnio 1 dalyje nurodytam
-asmeniui, padavusiam pareiškimą dėl naujai
-paaiškėjusių aplinkybių, pranešama apie teismo posėdžio vietą ir laiką, tačiau
-jo neatvykimas nekliudo nagrinėti bylą.
+asmeniui, padavusiam pareiškimą dėl naujai paaiškėjusių aplinkybių, pranešama apie teismo posėdžio vietą ir laiką, tačiau jo
+neatvykimas nekliudo nagrinėti bylą.
 4. Paskirtu
 laiku kolegijos pirmininkas pradeda teismo posėdį, paskelbia, kokia prokuroro
 išvada ir dėl kokio teismo nuosprendžio ar nutarties ji turi būti nagrinėjama.
@@ -11067,8 +11132,8 @@ Straipsnio
 pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
-449 straipsnis. Teismo nutartys dėl
-prokuroro išvados baudžiamajai bylai atnaujinti
+449 straipsnis. Teismo nutartys dėl prokuroro
+išvados baudžiamajai bylai atnaujinti
 1. Teismas,
 išnagrinėjęs prokuroro išvadą ir tyrimo medžiagą, gali priimti vieną iš šių
 nutarčių:
@@ -11111,9 +11176,9 @@ nutraukti;
 nusikalstamą veiką perkvalifikuoti pagal kitą Lietuvos Respublikos baudžiamojo
 kodekso specialiosios dalies straipsnį, jo dalį ar punktą, numatantį lengvesnę
 nusikalstamą veiką;
-3) ištaisius
-padarytus Lietuvos Respublikos baudžiamojo kodekso 63–65 straipsnių
-taikymo pažeidimus, sumažinti nuteistajam paskirtą subendrintą bausmę;
+3) ištaisius padarytus
+Lietuvos Respublikos baudžiamojo kodekso 63–65 straipsnių taikymo
+pažeidimus, sumažinti nuteistajam paskirtą subendrintą bausmę;
 4) nuteistąjį
 atleisti nuo bausmės, nes suėjo senaties terminas;
 5) ištaisius
@@ -11194,8 +11259,8 @@ suteikiamas pareiškimą padavusiam asmeniui.
 5.
 Teismas, išklausęs kalbas, nutaręs vietoje arba pasitarimų kambaryje, praneša
 apie nutarties paskelbimo laiką ir vietą. Nutartis priimama ir paskelbiama
-vadovaujantis šio Kodekso 297–299, 302 ir 308 straipsniuose numatytomis
-atitinkamomis nuostatomis.
+vadovaujantis šio Kodekso 297–299, 302 ir 308 straipsniuose numatytomis atitinkamomis
+nuostatomis.
 6. Jeigu
 nuteistasis turi būti paleistas iš laisvės atėmimo vietos, visa nutartis turi
 būti surašyta ir perduota vykdyti jos paskelbimo dieną.
@@ -11257,9 +11322,9 @@ straipsnis. Teisė kreiptis dėl baudžiamosios bylos atnaujinimo
 1. Prašymą atnaujinti baudžiamąją bylą šio Kodekso 456
 straipsnyje numatytu pagrindu gali pateikti asmuo, kurio atžvilgiu byloje buvo
 padaryta Tarptautinio pilietinių ir politinių teisių pakto ar jo papildomų
-protokolų arba Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos
-ar jos papildomų protokolų pažeidimų, jo teisių perėmėjas, šių asmenų įgaliotas
-atstovas ar Lietuvos Respublikos generalinis prokuroras.
+protokolų arba Žmogaus teisių ir pagrindinių laisvių apsaugos
+konvencijos ar jos papildomų protokolų pažeidimų, jo teisių perėmėjas, šių
+asmenų įgaliotas atstovas ar Lietuvos Respublikos generalinis prokuroras.
 2. Lietuvos
 Aukščiausiojo Teismo pirmininkas teikimu gali reikalauti atnaujinti bylą ir tuo
 atveju, kai nėra šio straipsnio 1 dalyje nurodyto prašymo.
@@ -11273,10 +11338,10 @@ Prašymas ar teikimas atnaujinti baudžiamąją bylą kartu su Jungtinių Tautų
 žmogaus teisių komiteto sprendimu arba Europos žmogaus teisių teismo
 galutiniu sprendimu ir jų vertimais į lietuvių kalbą paduodami Lietuvos
 Aukščiausiajam Teismui.
-2. Prašymas
-ar teikimas paduodamas per šešis mėnesius nuo tos dienos, kai priimtas Jungtinių
-Tautų žmogaus teisių komiteto sprendimas arba Europos žmogaus teisių
-teismo sprendimas yra ar tampa galutinis.
+2.
+Prašymas ar teikimas paduodamas per šešis mėnesius nuo tos dienos, kai priimtas
+Jungtinių Tautų žmogaus teisių komiteto sprendimas arba Europos žmogaus
+teisių teismo sprendimas yra ar tampa galutinis.
 3.
 Pakartotinis prašymas ar teikimas dėl to paties asmens ir tuo pačiu pagrindu
 negali būti paduodamas ir nagrinėjamas.
@@ -11338,11 +11403,11 @@ atnaujintos bylos nagrinėjimo vietą ir laiką, neatvykimas nekliudo išnagrin�
 bylą.
 3. Bylos
 nagrinėjimo pradžioje pranešėju paskirtas teisėjas išdėsto bylos esmę, teismų
-sprendimų, prašymo ar teikimo atnaujinti baudžiamąją bylą turinį. Po teisėjo pranešimo
-žodis suteikiamas prašymą atnaujinti baudžiamąją bylą padavusiam asmeniui. Po
-to teismas žodį suteikia kitiems nagrinėjant bylą dalyvaujantiems asmenims.
-Prašymą atnaujinti bylą pateikęs asmuo turi teisę paskutinis duoti papildomus
-paaiškinimus.
+sprendimų, prašymo ar teikimo atnaujinti baudžiamąją bylą turinį. Po teisėjo
+pranešimo žodis suteikiamas prašymą atnaujinti baudžiamąją bylą padavusiam
+asmeniui. Po to teismas žodį suteikia kitiems nagrinėjant bylą dalyvaujantiems
+asmenims. Prašymą atnaujinti bylą pateikęs asmuo turi teisę paskutinis duoti
+papildomus paaiškinimus.
 4. Teismas, išklausęs nagrinėjant bylą
 dalyvaujančių asmenų kalbas ir papildomus paaiškinimus, nutaręs vietoje arba
 pasitarimų kambaryje, praneša apie nutarties paskelbimo laiką ir vietą.
@@ -11525,7 +11590,8 @@ Lietuvos Respublikos Seimas,
 [Nr. X-636](../pakeitimai/2006/X-636--baudziamojo-proceso-kodekso-patvirtinimo-isigaliojimo-ir-igyvendinimo-ix-785.md), 2006-06-01,
 Žin., 2006, Nr. 68-2494 (2006-06-17)
 BAUDŽIAMOJO PROCESO KODEKSO,
-BAUSMIŲ VYKDYMO KODEKSO IR KARDOMOJO KALINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+BAUSMIŲ VYKDYMO KODEKSO IR KARDOMOJO KALINIMO ĮSTATYMO PAKEITIMO IR PAPILDYMO
+ĮSTATYMAS
 Šis įstatymas, išskyrus šio
 skirsnio 2 straipsnį, įsigalioja nuo 2006 m. liepos 1 d.
 
@@ -11564,8 +11630,8 @@ kodekso pakeitimo ir papildymo įstatymo 3, 4, 5, 14, 16, 33, 37, 74, 91, 94
 straipsniai įsigalioja nuo šio įstatymo paskelbimo dienos;
 2)       Baudžiamojo proceso
 kodekso pakeitimo ir papildymo įstatymo 1, 75–90 straipsniai įsigalioja nuo 2008 m. sausio 1 d.;
-3)       Baudžiamojo proceso
-kodekso pakeitimo ir papildymo įstatymo 41 straipsnis įsigalioja nuo 2009 m. sausio 1 d.
+3)       Baudžiamojo proceso kodekso
+pakeitimo ir papildymo įstatymo 41 straipsnis įsigalioja nuo 2009 m. sausio 1 d.
 
 14.
 Lietuvos Respublikos Seimas,
@@ -11652,6 +11718,15 @@ PAPILDYMO 3(2), 160(1) STRAIPSNIAIS ĮSTATYMAS
 įstatymas, išskyrus 4, 31, 32, 33, 34 ir 41 straipsnius, įsigalioja 2011 m.
 rugsėjo 1 d.
 
+26.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1481](../pakeitimai/2011/XI-1481.md), 2011-06-21, Žin., 2011, Nr. 85-4127 (2011-07-13)
+BAUDŽIAMOJO PROCESO KODEKSO 40,
+320, 323, 366 IR 373 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2011-10-01.
+
 Konstitucinio Teismo nutarimai:
 
 1
@@ -11659,8 +11734,8 @@ Lietuvos Respublikos
 Konstitucinis Teismas, Nutarimas
 2006-09-21, Žin., 2006, Nr.
 102-3957 (2006-09-26)
-DĖL LIETUVOS RESPUBLIKOS ADMINISTRACINIŲ
-BYLŲ TEISENOS ĮSTATYMO 85 STRAIPSNIO 3 DALIES (2000 M. RUGSĖJO 19 D. REDAKCIJA), 139 STRAIPSNIO 2, 3 DALIŲ (2000 M. RUGSĖJO 19 D. RED.), LIETUVOS RESPUBLIKOS BAUDŽIAMOJO PROCESO KODEKSO 306 STRAIPSNIO (2004 M. LIEPOS 8 D. RED.), 308 STRAIPSNIO (2006 M. BIRŽELIO 1 D. RED.) 2 DALIES (2002 M. KOVO 14 D. RED.), 324 STRAIPSNIO 12, 13 DALIŲ (2002 M. KOVO 14 D. RED.), 377 STRAIPSNIO (2004 M. LIEPOS 8 D. RED.) 9 DALIES (2002 M. KOVO 14 D. RED.), 448 STRAIPSNIO 7 DALIES (2002 M. KOVO 14 D. RED.), 454 STRAIPSNIO 5, 6 DALIŲ (2002 M. KOVO 14 D. RED.), 460 STRAIPSNIO 4, 5
+DĖL LIETUVOS RESPUBLIKOS
+ADMINISTRACINIŲ BYLŲ TEISENOS ĮSTATYMO 85 STRAIPSNIO 3 DALIES (2000 M. RUGSĖJO 19 D. REDAKCIJA), 139 STRAIPSNIO 2, 3 DALIŲ (2000 M. RUGSĖJO 19 D. RED.), LIETUVOS RESPUBLIKOS BAUDŽIAMOJO PROCESO KODEKSO 306 STRAIPSNIO (2004 M. LIEPOS 8 D. RED.), 308 STRAIPSNIO (2006 M. BIRŽELIO 1 D. RED.) 2 DALIES (2002 M. KOVO 14 D. RED.), 324 STRAIPSNIO 12, 13 DALIŲ (2002 M. KOVO 14 D. RED.), 377 STRAIPSNIO (2004 M. LIEPOS 8 D. RED.) 9 DALIES (2002 M. KOVO 14 D. RED.), 448 STRAIPSNIO 7 DALIES (2002 M. KOVO 14 D. RED.), 454 STRAIPSNIO 5, 6 DALIŲ (2002 M. KOVO 14 D. RED.), 460 STRAIPSNIO 4, 5
 DALIŲ (2002 M. KOVO 14 D. RED.), LIETUVOS RESPUBLIKOS CIVILINIO PROCESO KODEKSO
 268 STRAIPSNIO 3 DALIES (2002 M. VASARIO 28 D. RED.), 285 STRAIPSNIO 2, 5 DALIŲ
 (2002 M. VASARIO 28 D. RED.), 286 STRAIPSNIO 1 DALIES (2002 M. VASARIO 28 D. RED.), 288 STRAIPSNIO 4 DALIES (2002 M. VASARIO 28 D. RED.), 289 STRAIPSNIO 2
@@ -11679,6 +11754,6 @@ LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 Pabaiga ***
 
 Redagavo
-Aušra Bodin (2011-07-07)
+Aušra Bodin (2011-07-14)
 
 aubodi@lrs.lt
