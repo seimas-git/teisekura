@@ -4505,15 +4505,22 @@ sprendimus
 nesilaikė šio įstatymo reikalavimų ir tuo pažeidė ar pažeis jo teisėtus
 interesus, šiame skyriuje nustatyta tvarka gali kreiptis į apygardos teismą,
 kaip pirmosios instancijos teismą, dėl:
+
+1 punkto redakcija iki 2011-10-01
 1) laikinųjų apsaugos priemonių
 taikymo, įskaitant pirkimo procedūros sustabdymą ar perkančiosios organizacijos
 priimto sprendimo vykdymo sustabdymą;
+1 punkto redakcija nuo 2011-10-01
+1) neteko galios nuo 2011-10-01;
+
 2) perkančiosios organizacijos
 sprendimų, kurie neatitinka šio įstatymo reikalavimų, panaikinimo ar pakeitimo;
 3) žalos atlyginimo;
 4) pirkimo sutarties pripažinimo
 negaliojančia;
 5) alternatyvių sankcijų taikymo.
+
+2 dalies redakcija iki 2011-10-01
 2. Tiekėjas, norėdamas iki pirkimo sutarties
 sudarymo ginčyti perkančiosios organizacijos sprendimus ar veiksmus, pirmiausia
 turi pateikti pretenziją perkančiajai organizacijai šiame skyriuje nustatyta
@@ -4521,10 +4528,23 @@ tvarka. Pretenzija turi būti pateikta raštu šio įstatymo 17 straipsnyje
 nurodytomis priemonėmis. Perkančiosios organizacijos sprendimas, priimtas
 išnagrinėjus tiekėjo pretenziją, gali būti skundžiamas teismui šiame skyriuje
 nustatyta tvarka.
+Nuo 2011-10-01 straipsnis papildytas nauja 2 dalimi, buvusi 2 dalis
+laikoma 3 dalimi
+2. Tiekėjas gali pateikti prašymą teismui dėl
+laikinųjų apsaugos priemonių taikymo Lietuvos Respublikos civilinio proceso
+kodekso nustatyta tvarka.
+3. Tiekėjas, norėdamas iki pirkimo sutarties
+sudarymo ginčyti perkančiosios organizacijos sprendimus ar veiksmus, pirmiausia
+turi pateikti pretenziją perkančiajai organizacijai šiame skyriuje nustatyta
+tvarka. Pretenzija turi būti pateikta faksu, elektroninėmis priemonėmis ar
+pasirašytinai per kurjerį. Perkančiosios organizacijos sprendimas, priimtas
+išnagrinėjus tiekėjo pretenziją, gali būti skundžiamas teismui šiame skyriuje
+nustatyta tvarka.
 Straipsnio
 pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
+[Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)(papildyta nauja 2 dalimi)
 
 94 straipsnis. Pretenzijos pateikimo perkančiajai
 organizacijai, prašymo pateikimo ar ieškinio pareiškimo teismui terminai
@@ -4539,14 +4559,24 @@ sprendimą išsiuntimo tiekėjams dienos;
 per 10 dienų (supaprastintų pirkimų atveju – per 5 darbo dienas) nuo paskelbimo apie perkančiosios organizacijos
 priimtą sprendimą dienos, jeigu šiame įstatyme nėra reikalavimo raštu
 informuoti tiekėjus apie perkančiosios organizacijos priimtus sprendimus.
+
+2 dalies redakcija iki 2011-10-01
 2. Jeigu perkančioji organizacija per nustatytą
 terminą neišnagrinėja jai pateiktos pretenzijos, tiekėjas turi teisę pareikšti
 ieškinį teismui per 15 dienų nuo tos dienos, kurią perkančioji organizacija
 turėjo raštu pranešti apie priimtą sprendimą pretenziją pateikusiam tiekėjui,
 suinteresuotiems kandidatams ir suinteresuotiems dalyviams.
-3.
-Tiekėjas turi teisę pareikšti ieškinį dėl pirkimo sutarties pripažinimo
-negaliojančia per 6 mėnesius nuo pirkimo sutarties sudarymo dienos.
+2 dalies redakcija nuo 2011-10-01
+2. Jeigu perkančioji organizacija per nustatytą
+terminą neišnagrinėja jai pateiktos pretenzijos, tiekėjas turi teisę pateikti
+prašymą ar pareikšti ieškinį teismui per 15 dienų nuo tos dienos, kurią
+perkančioji organizacija turėjo raštu pranešti apie priimtą sprendimą
+pretenziją pateikusiam tiekėjui, suinteresuotiems kandidatams ir
+suinteresuotiems dalyviams
+
+3. Tiekėjas turi teisę pareikšti ieškinį
+dėl pirkimo sutarties pripažinimo negaliojančia per 6 mėnesius nuo pirkimo
+sutarties sudarymo dienos.
 4. Tais atvejais, kai tiekėjui padaryta žala kildinama
 iš neteisėtų perkančiosios organizacijos veiksmų ar sprendimų, tačiau šiame
 įstatyme nenustatyta pareiga perkančiajai organizacijai raštu informuoti
@@ -4560,6 +4590,7 @@ Straipsnio
 pakeitimai:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
+[Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)
 
 941 straipsnis. Pretenzijos
 nagrinėjimas perkančiojoje organizacijoje
@@ -4581,6 +4612,7 @@ pirkimo procedūros terminų pasikeitimą.
 papildytas straipsniu:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 
+Straipsnio redakcija iki 2011-10-01
 95 straipsnis.
 Prašymo ar ieškinio nagrinėjimas teisme
 1. Tiekėjas, pateikęs prašymą ar pareiškęs ieškinį
@@ -4619,11 +4651,39 @@ vėliau kaip per 45 dienas nuo jo priėmimo dienos.
 7. Perkančioji organizacija, sužinojusi apie teismo
 sprendimą dėl tiekėjo prašymo ar ieškinio, nedelsdama raštu informuoja suinteresuotus kandidatus ir suinteresuotus dalyvius
 apie teismo priimtus sprendimus.
+Straipsnio redakcija nuo 2011-10-01
+95 straipsnis.
+Prašymo ar ieškinio nagrinėjimas teisme
+1. Tiekėjas, pateikęs prašymą ar pareiškęs ieškinį
+teismui, privalo nedelsdamas, bet ne vėliau kaip per 3 darbo dienas faksu,
+elektroninėmis priemonėmis ar pasirašytinai per kurjerį pateikti perkančiajai
+organizacijai prašymo ar ieškinio kopiją su gavimo teisme įrodymais.
+2. Perkančioji organizacija, gavusi tiekėjo prašymo ar
+ieškinio teismui kopiją, negali sudaryti pirkimo sutarties, kol nesibaigė
+atidėjimo terminas ar šio įstatymo 941 straipsnio 2 dalyje, 951
+straipsnio 3 dalies 3 punkte ir 951 straipsnio 4 dalies 3 punkte
+nurodyti terminai ir kol perkančioji organizacija negavo teismo pranešimo apie:
+1) motyvuotą teismo nutartį, kuria atsisakoma priimti
+ieškinį;
+2) motyvuotą teismo nutartį dėl tiekėjo prašymo
+taikyti laikinąsias apsaugos priemones atmetimo, kai šis prašymas teisme buvo
+gautas iki ieškinio pareiškimo;
+3) teismo rezoliuciją priimti ieškinį netaikant
+laikinųjų apsaugos priemonių.
+3. Jeigu dėl tiekėjo prašymo pateikimo ar ieškinio
+pareiškimo teismui pratęsiami anksčiau tiekėjams pranešti pirkimo procedūrų
+terminai, apie tai perkančioji organizacija išsiunčia tiekėjams pranešimus ir
+nurodo terminų pratęsimo priežastis.
+4. Perkančioji organizacija, sužinojusi apie
+teismo sprendimą dėl tiekėjo prašymo ar ieškinio, nedelsdama raštu informuoja
+suinteresuotus kandidatus ir suinteresuotus dalyvius apie teismo priimtus
+sprendimus
 Straipsnio pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008,
 Nr. 81-3179 (2008-07-17)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr.
 25-1174 (2010-03-02)
+[Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)
 
 951
 straipsnis. Pirkimo sutarties pripažinimas negaliojančia
@@ -4645,9 +4705,16 @@ perkančioji organizacija, atlikdama tarptautinės vertės pirkimą, pažeidė �
 įstatymo 63 straipsnio 9 dalies 2 punkto ar 64 straipsnio 5, 6 ir 7 dalių
 nuostatas ir, sudarydama pirkimo sutartį, pasinaudojo išimtimi, leidžiančia
 netaikyti atidėjimo termino.
+
+2 dalies redakcija iki 2011-10-01
 2.
 Teismas gali pripažinti pirkimo sutartį negaliojančia ir kitų, šio straipsnio 1
 dalyje nenurodytų, šio įstatymo imperatyvių nuostatų pažeidimo atvejais.
+2 dalies redakcija nuo 2011-10-01
+2. Teismas gali pripažinti pirkimo sutartį
+negaliojančia ir kitų, šio straipsnio
+1 dalyje nenurodytų, šio įstatymo nuostatų pažeidimo atvejais
+
 3. Teismas negali pripažinti pirkimo
 sutarties negaliojančia pagal šio straipsnio
 1 dalies 1 punktą, jeigu yra visos šios sąlygos:
@@ -4686,6 +4753,7 @@ papildytas straipsniu:
 Straipsnio
 pakeitimai:
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
+[Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)
 
 952
 straipsnis. Alternatyvios sankcijos ir jų taikymas
@@ -4695,6 +4763,8 @@ perkančioji organizacija pažeidė šio įstatymo 941 straipsnio 2
 dalies, 95 straipsnio 2 dalies ar 18 straipsnio 9 dalies reikalavimus, tačiau
 nėra kitų šio įstatymo 951 straipsnio 1 dalies 2 punkte nurodytų
 aplinkybių.
+
+2 dalies redakcija iki 2011-10-01
 2.
 Teismas gali nepripažinti pirkimo sutarties negaliojančia ir taikyti
 alternatyvias sankcijas pagal šio straipsnio 4 dalį, nors pirkimo sutartis buvo
@@ -4706,12 +4776,24 @@ pasekmes. Tiesiogiai su pirkimo sutartimi susiję ekonominiai interesai apima in
 alia išlaidas, susidariusias dėl vėlavimo vykdyti pirkimo sutartį, naujos
 pirkimo procedūros pradėjimo, pirkimo sutartį vykdančio tiekėjo pakeitimo,
 teisinių pareigų, kurios atsirado pripažinus pirkimo sutartį negaliojančia.
+2 dalies redakcija nuo 2011-10-01
+2. Teismas gali nepripažinti pirkimo sutarties
+negaliojančia ir taikyti alternatyvias sankcijas pagal šio straipsnio 4 dalį,
+nors pirkimo sutartis buvo sudaryta neteisėtai pagal šio įstatymo 951
+straipsnio 1 ir 2 dalių nuostatas, jeigu dėl viešojo intereso, įskaitant su
+pirkimo sutartimi nesusijusius ekonominius interesus, dėl kurių pirkimo
+sutarties pripažinimas negaliojančia turėtų neproporcingų pasekmių, būtina
+išsaugoti pirkimo sutarties pasekmes. Tiesiogiai su pirkimo sutartimi susiję
+ekonominiai interesai apima inter alia išlaidas, susidariusias dėl
+vėlavimo vykdyti pirkimo sutartį, naujos pirkimo procedūros pradėjimo, pirkimo
+sutartį vykdančio tiekėjo pakeitimo, teisinių pareigų, kurios atsirado
+pripažinus pirkimo sutartį negaliojančia
+
 3.
 Teismas, pripažindamas pirkimo sutartį negaliojančia tik nuo jo sprendimo
 įsiteisėjimo, papildomai turi taikyti alternatyvias sankcijas pagal šio
 straipsnio 4 dalies
-2 punktą, atsižvelgdamas į likusius neįvykdytus pirkimo sutarties
-įsipareigojimus.
+2 punktą, atsižvelgdamas į likusius neįvykdytus pirkimo sutarties įsipareigojimus.
 4. Teismo skiriamos alternatyvios
 sankcijos turi būti veiksmingos, proporcingos ir atgrasančios. Teismo taikomos
 alternatyvios sankcijos:
@@ -4721,15 +4803,16 @@ sutrumpinimas arba
 bauda, kuri turi būti ne didesnė negu 10 procentų pirkimo sutarties vertės,
 arba šio straipsnio 3 dalyje nurodytu atveju – nuo įvykdytos pirkimo sutarties
 dalies vertės.
-5. Teismas, skirdamas alternatyvias sankcijas, turi atsižvelgti
-į visus reikšmingus aspektus, įskaitant pažeidimo rimtumą, perkančiosios
-organizacijos elgesį ir šio straipsnio 3 dalyje nurodytais atvejais – į
-likusius neįvykdytus pirkimo sutarties įsipareigojimus. Teismo skirta
-alternatyvi sankcija, įskaitant perkančiajai organizacijai skirtos baudos dydį,
-turi būti motyvuojama teismo sprendime.
+5. Teismas, skirdamas alternatyvias sankcijas, turi
+atsižvelgti į visus reikšmingus aspektus, įskaitant pažeidimo rimtumą,
+perkančiosios organizacijos elgesį ir šio straipsnio 3 dalyje nurodytais
+atvejais – į likusius neįvykdytus pirkimo sutarties įsipareigojimus. Teismo
+skirta alternatyvi sankcija, įskaitant perkančiajai organizacijai skirtos
+baudos dydį, turi būti motyvuojama teismo sprendime.
 Įstatymas
 papildytas straipsniu:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
+[Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)
 
 96 straipsnis.
 Žalos atlyginimas
@@ -4806,8 +4889,8 @@ pakeitimai:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 
 99 straipsnis. Neteko galios nuo 2010 m. kovo 2 d.
-Straipsnio
-numeracijos pakeitimas:
+Straipsnio numeracijos
+pakeitimas:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 Straipsnio
 pakeitimai:
@@ -4959,8 +5042,8 @@ nėra
   statybos darbus) (žr. 45.23)
 – pastatų įrengimo (žr. 45.3)
 – pastatų apdailos (žr. 45.4)
-– architektūrinės ir inžinerinės
-  veik­los (žr. 74.20)
+– architektūrinės ir inžinerinės veik­los
+  (žr. 74.20)
 – statybos projektų valdymo
 (žr. 74.20)
 
@@ -5231,10 +5314,10 @@ Kiti statybos
 Ši klasė apima:
 – privačių baseinų
   įrengimą
-– pastatų valymą
-  garais, smėliasraučiu ir panašius pastatų išorės darbus
-– kitus pastatų apdailos
-  ir užbaigimo darbus
+– pastatų valymą garais,
+  smėliasraučiu ir panašius pastatų išorės darbus
+– kitus pastatų
+  apdailos ir užbaigimo darbus
 
 Ši klasė neapima:
 – pastatų ir kitų
@@ -5303,8 +5386,8 @@ Priežiūros ir
 
 Nuo 50100000-6 iki
   50884000-5 (išskyrus nuo 50310000-1 iki 50324200-4 ir 50116510-9,
-50190000-3, 50229000-6,
-  50243000-0) ir nuo 51000000-9 iki 51900000-1
+50190000-3,
+  50229000-6, 50243000-0) ir nuo 51000000-9 iki 51900000-1
 
 2.
 
@@ -5360,7 +5443,8 @@ nuo 72700000-7 iki
 
 Finansinės
   paslaugos:
-a) draudimo paslaugos;
+a) draudimo
+  paslaugos;
 b) bankų ir
   investavimo paslaugos3
 
@@ -5494,12 +5578,11 @@ Nuo 90400000-1 iki
   90743200-9 (išskyrus 90712200-3),
 nuo 90910000-9 iki
   90920000-2 ir
-50190000-3,
-  50229000-6
+50190000-3, 50229000-6
 50243000-0
 
-1CPC naudojamas Viešųjų pirkimų įstatymo reglamentuojamai
-paslaugų sričiai nustatyti.
+1CPC naudojamas Viešųjų pirkimų įstatymo
+reglamentuojamai paslaugų sričiai nustatyti.
 2Išskyrus 18 kategorijai priskirtas geležinkelių transporto paslaugas.
 3Išskyrus finansines paslaugas, susijusias su pinigų,
 valiutų keitimo kurso, valstybės skolos valdymo, iždo agento, užsienio atsargų
@@ -5512,8 +5595,8 @@ sudarant, sudarant arba sudarius bet kokios formos žemės, esamų pastatų arba
 kitų nekilnojamųjų daiktų, arba teisių į juos įsigijimo ar nuomos sutartis,
 nepaisant jų formos, patenka į šio įstatymo taikymo sritį.
 4Išskyrus sutartis dėl mokslinių tyrimų ir plėtros
-paslaugų, tačiau ne tokių, kurios naudingos tik perkančiajai organizacijai ir
-už kurias visiškai atlygina perkančioji organizacija.
+paslaugų, tačiau ne tokių, kurios naudingos tik perkančiajai organizacijai ir už
+kurias visiškai atlygina perkančioji organizacija.
 5Išskyrus arbitražo ir taikinimo paslaugas.
 
 B PASLAUGOS
@@ -5620,8 +5703,8 @@ Sveikatos ir socialinės paslaugos
 93
 
 79611000-0, ir nuo
-  85000000-9 iki 85323000-9 (išskyrus
-  85321000-5 ir 85322000-2
+  85000000-9 iki 85323000-9 (išskyrus 85321000-5
+  ir 85322000-2
 
 26.
 
@@ -5798,8 +5881,8 @@ dėl viešųjų pirkimų (OL 2005 L 257, p. 127).
 8. 2005 m. rugsėjo 7 d. Komisijos reglamentas (EB) Nr.
 1564/2005, nustatantis standartines formas, naudojamas skelbiant su viešųjų
 pirkimų procedūromis susijusius pranešimus, pagal Europos Parlamento ir Tarybos
-direktyvas 2004/17/EB ir 2004/18/EB (OL 2005 L 257, p. 1) su paskutiniais pakeitimais, padarytais 2009 m. lapkričio 10 d. Komisijos reglamentu (EB) Nr. 1150/2009
-(OL 2009 L 313, p. 3).
+direktyvas 2004/17/EB ir 2004/18/EB (OL 2005 L 257, p. 1) su paskutiniais pakeitimais, padarytais 2009 m. lapkričio 10 d. Komisijos reglamentu (EB) Nr.
+1150/2009 (OL 2009 L 313, p. 3).
 9. 2005 m. lapkričio 16 d. Europos Parlamento ir Tarybos direktyva 2005/75/EB, pataisanti Direktyvą
 2004/18/EB dėl viešojo darbų, prekių ir paslaugų pirkimo sutarčių sudarymo
 tvarkos derinimo (OL 2005 L 323, p. 55).
@@ -5872,8 +5955,7 @@ VIEŠŲJŲ PIRKIMŲ ĮSTATYMO 1, 2, 5,
 7.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1173](../../pakeitimai/2002/IX-1173.md), 2002-11-05,
-Žin., 2002, Nr. 112-4977 (2002-11-22)
+[Nr. IX-1173](../../pakeitimai/2002/IX-1173.md), 2002-11-05, Žin., 2002, Nr. 112-4977 (2002-11-22)
 VIEŠŲJŲ
 PIRKIMŲ ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -5990,8 +6072,8 @@ VIEŠŲJŲ
 PIRKIMŲ ĮSTATYMO PAKEITIMO ĮSTATYMAS
 Nauja
 įstatymo redakcija
-Šis įstatymas,
-išskyrus jo 3 straipsnį, įsigalioja nuo 2006 m. sausio 31 d.
+Šis įstatymas, išskyrus
+jo 3 straipsnį, įsigalioja nuo 2006 m. sausio 31 d.
 Įsigaliojus šiam
 įstatymui, iki jo įsigaliojimo paskelbti (kvietimas paskelbtas spaudoje arba
 išsiųstas tiekėjams) pirkimai atliekami ir su šiais pirkimais susiję skundai
@@ -6038,8 +6120,8 @@ nuostatas, įsigalioja 2009 m. rugsėjo 1 d.
 Šio įstatymo 4 straipsnio 1
 dalis įsigalioja 2010 m. sausio 1 d.
 Šio įstatymo 6 straipsnis, 12
-straipsnio 2 ir 3 dalys, 13 straipsnio 3 dalis, 15 straipsnio  1 dalis ir 27
-straipsnio 2 dalis įsigalioja 2012 m. sausio 1 d.
+straipsnio 2 ir 3 dalys, 13 straipsnio 3 dalis, 15 straipsnio  1 dalis ir 27 straipsnio
+2 dalis įsigalioja 2012 m. sausio 1 d.
 Šis įstatymas ir jo įsigaliojimas
 keistas:
 1)
@@ -6109,7 +6191,17 @@ pagal Lietuvos Respublikos viešųjų pirkimų įstatymo (Žin., 1996, Nr. 84-20
 2006, Nr. 4-102)
 nuostatas.
 
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)
+VIEŠŲJŲ PIRKIMŲ
+ĮSTATYMO 93, 94, 95, 95(1) IR 95(2) STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+Šis įstatymas įsigalioja 2011-10-01.
+Pastaba: Viešųjų pirkimų bylos, pradėtos nagrinėti iki šio įstatymo
+įsigaliojimo, baigiamos nagrinėti pagal iki šio įstatymo įsigaliojimo
+galiojusias nuostatas.
+
 *** Pabaiga ***
-Redagavo Aušrinė
-Trapinskienė (2011-01-07)
-                  autrap@lrs.lt
+
+Redagavo Aušra Bodin (2011-07-15)
+                  aubodi@lrs.lt
