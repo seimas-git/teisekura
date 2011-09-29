@@ -355,8 +355,8 @@ Nr. 81-3179 (2008-07-17)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr.
 2-36 (2011-01-06)
 
-7 straipsnis. Pirkimų
-planavimas. Pirkimo pradžia ir pabaiga
+7 straipsnis. Pirkimų planavimas. Pirkimo
+pradžia ir pabaiga
 1.
 Perkančioji organizacija, išskyrus Lietuvos Respublikos diplomatines
 atstovybes, konsulines įstaigas užsienyje ir Lietuvos Respublikos atstovybes
@@ -404,11 +404,75 @@ metu iki pirkimo sutarties sudarymo turi teisę nutraukti pirkimo procedūras,
 jeigu atsirado aplinkybių, kurių nebuvo galima numatyti. Viešųjų pirkimų
 tarnybos sutikimas nereikalingas nutraukiant šio įstatymo IV skyriuje
 reglamentuojamo pirkimo procedūras.
+7 straipsnio redakcija nuo 2012-01-01:
+7 straipsnis. Pirkimų planavimas. Pirkimo
+pradžia ir pabaiga
+1. Perkančioji organizacija, išskyrus Lietuvos
+Respublikos diplomatines atstovybes ir konsulines įstaigas užsienyje ir
+Lietuvos Respublikos atstovybes prie tarptautinių organizacijų, rengia ir
+tvirtina planuojamų atlikti einamaisiais biudžetiniais metais viešųjų pirkimų
+planus ir kiekvienais metais, ne vėliau kaip iki kovo 15 dienos, o šiuos planus
+patikslinusi – nedelsdama Centrinėje viešųjų pirkimų informacinėje sistemoje ir
+savo tinklalapyje, jeigu toks yra, skelbia tais metais planuojamų atlikti
+viešųjų pirkimų suvestinę, kurioje nurodo perkančiosios organizacijos
+pavadinimą, adresą, kontaktinius duomenis, pirkimo objekto pavadinimą ir kodą,
+numatomą kiekį ar apimtį (jeigu įmanoma), numatomą pirkimo pradžią, pirkimo
+būdą, ketinamos sudaryti pirkimo sutarties trukmę, taip pat iš anksto skelbia
+pirkimų, išskyrus mažos vertės pirkimus, techninių specifikacijų projektus.
+Viešųjų pirkimų suvestinė ir techninių specifikacijų projektai skelbiami ir dėl
+šių projektų gautos pastabos ir pasiūlymai įvertinami Viešųjų pirkimų tarnybos
+nustatyta tvarka.
+2. Pirkimas
+prasideda, kai Viešųjų pirkimų tarnyba gauna perkančiosios organizacijos
+pateiktą skelbimą apie pirkimą arba perkančiosios organizacijos, veikiančios vandentvarkos, energetikos, transporto ar pašto
+paslaugų srityje, pateiktą
+išankstinį skelbimą apie numatomą pirkimą, kuriuo jau kviečiama varžytis dėl
+pirkimo sutarties; kai pirkimas atliekamas neskelbiamų derybų būdu – pateikus
+kandidatui (kandidatams) kvietimą dalyvauti derybose; atliekant šio įstatymo IV
+skyriuje reglamentuojamą pirkimą, apie kurį neskelbiama, – kai
+perkančioji organizacija kreipiasi į tiekėją (tiekėjus) prašydama pateikti
+pasiūlymą (pasiūlymus).
+3. Perkančioji organizacija apie pradedamą bet kurį pirkimą (išskyrus
+mažos vertės pirkimus), taip pat nustatytą laimėtoją ir ketinamą sudaryti bei
+sudarytą sutartį nedelsdama informuoja savo tinklalapyje ir leidinio „Valstybės
+žinios“ priede „Informaciniai pranešimai“, nurodydama:
+1) apie pradedamą pirkimą – pirkimo objektą, pirkimo būdą ir jo
+pasirinkimo priežastis;
+2) apie nustatytą laimėtoją ir ketinamą sudaryti
+sutartį – numatomą sutarties kainą, laimėjusio dalyvio pavadinimą, jo
+pasirinkimo priežastis ir, jeigu žinoma, pirkimo sutarties ar preliminariosios
+sutarties įsipareigojimų dalį, kuriai laimėtojas ketina pasitelkti trečiuosius
+asmenis kaip subrangovus;
+3) taip pat kitą Viešųjų pirkimų tarnybos nustatytą
+informaciją.
+4. Pirkimas
+(ar atskiros dalies pirkimas) pasibaigia, kai:
+1) sudaroma
+pirkimo sutartis (preliminarioji sutartis) arba nustatomas projekto konkurso
+laimėtojas;
+2) atmetamos
+visos paraiškos ar pasiūlymai;
+3) nutraukiamos
+pirkimo procedūros;
+4) per
+nustatytą terminą nepateikiama nė viena paraiška ar pasiūlymas;
+5)
+pasibaigia pasiūlymų galiojimo laikas ir pirkimo sutartis nesudaroma dėl
+priežasčių, kurios priklauso nuo tiekėjų;
+6) visi
+tiekėjai atsiima pasiūlymus ar atsisako sudaryti pirkimo sutartį.
+5.
+Perkančioji organizacija, gavusi Viešųjų pirkimų tarnybos sutikimą, bet kuriuo
+metu iki pirkimo sutarties sudarymo turi teisę nutraukti pirkimo procedūras,
+jeigu atsirado aplinkybių, kurių nebuvo galima numatyti. Viešųjų pirkimų
+tarnybos sutikimas nereikalingas nutraukiant mažos vertės pirkimo
+procedūras.
 Straipsnio
 pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 [Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22, Žin., 2009, Nr. 93-3986 (2009-08-04)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 8 straipsnis. Viešųjų
 pirkimų tarnyba
@@ -447,8 +511,8 @@ analizuoti ir vertinti pirkimų sistemą, rengti pasiūlymus, kaip ją tobulinti
 organizuoti perkančiųjų organizacijų valstybės tarnautojų ar darbuotojų,
 atsakingų už pirkimus, mokymą, juos mokyti;
 8)
-konsultuoti perkančiąsias organizacijas ir tiekėjus ar organizuoti jų konsultavimą
-pirkimo klausimais;
+konsultuoti perkančiąsias organizacijas ir tiekėjus ar organizuoti jų
+konsultavimą pirkimo klausimais;
 9)
 sprendžiant pirkimo klausimus, palaikyti ryšius su atitinkamomis užsienio
 valstybių institucijomis ir tarptautinėmis organizacijomis;
@@ -515,6 +579,29 @@ taikymo.
 4. Viešųjų
 pirkimų tarnyba priima sprendimus savarankiškai ir nešališkai. Viešųjų pirkimų
 tarnyba atsako už savo neteisėtus sprendimus.
+8 straipsnio redakcija nuo 2012-01-01:
+8
+straipsnis. Viešųjų pirkimų tarnyba
+1. Viešųjų pirkimų tarnyba – viešųjų
+pirkimų politiką įgyvendinanti ir prižiūrinti, kaip laikomasi šio įstatymo ir
+su jo įgyvendinimu susijusių teisės aktų, valstybės biudžetinė įstaiga,
+veikianti pagal šį ir kitus Lietuvos Respublikos įstatymus, teisės aktus,
+tarptautinius įsipareigojimus, savo nuostatus ir finansuojama iš valstybės
+biudžeto.
+2. Viešųjų pirkimų tarnyba yra viešasis
+juridinis asmuo, turintis sąskaitą banke ir antspaudą su Lietuvos valstybės
+herbu ir savo pavadinimu. Viešųjų
+pirkimų tarnybos administracijos struktūrą tvirtina Lietuvos Respublikos
+Vyriausybė arba paveda ją tvirtinti Viešųjų pirkimų tarnybos direktoriui. Viešųjų pirkimų tarnybos nuostatus tvirtina Lietuvos
+Respublikos Vyriausybė.
+3. Viešųjų pirkimų tarnybos darbo tvarką nustato
+Viešųjų pirkimų tarnybos darbo reglamentas, kurį tvirtina Viešųjų pirkimų
+tarnybos direktorius.
+4. Kiekvienų kalendorinių metų pabaigoje Viešųjų
+pirkimų tarnyba per 4 mėnesius parengia metinę veiklos ataskaitą, ją pateikia
+Lietuvos Respublikos Seimui, Lietuvos Respublikos Vyriausybei ir paskelbia
+viešai. Viešųjų pirkimų tarnybos finansinį ir veiklos auditą atlieka Lietuvos
+Respublikos valstybės kontrolė.
 Straipsnio
 pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008,
@@ -525,6 +612,145 @@ Nr. 93-3986 (2009-08-04)
 25-1174 (2010-03-02)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr.
 2-36 (2011-01-06)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
+
+Įstatymas
+papildomas 81 straipsniu nuo
+2012-01-01:
+81
+straipsnis. Viešųjų pirkimų tarnybos direktorius
+1. Viešųjų pirkimų tarnybai vadovauja direktorius. Viešųjų pirkimų tarnybos direktorius – valstybės pareigūnas,
+kurį Lietuvos Respublikos Ministro Pirmininko teikimu 4 metams į pareigas priima ir iš jų atleidžia Respublikos Prezidentas. Viešųjų pirkimų tarnybos
+direktorius pareigas gali eiti ne daugiau kaip dvi kadencijas iš eilės.
+2. Viešųjų pirkimų tarnybos direktorius gali turėti pavaduotojų.
+Pavaduotojus skiria Viešųjų pirkimų tarnybos direktorius
+Valstybės tarnybos įstatymo nustatyta tvarka. Kai direktoriaus nėra, jį
+laikinai pavaduoja vienas iš jo pavaduotojų.
+3. Viešųjų pirkimų tarnybos direktoriumi
+gali būti nepriekaištingos
+reputacijos Lietuvos Respublikos pilietis, turintis magistro kvalifikacinį
+laipsnį arba vienpakopį universitetinį išsilavinimą.
+4. Viešųjų pirkimų tarnybos
+direktorius atleidžiamas iš pareigų šiais pagrindais:
+1) savo noru;
+2) kai pasibaigia jo kadencija;
+3) kai jis išrenkamas arba paskiriamas į kitas
+pareigas;
+4) kai įsiteisėja apkaltinamasis teismo nuosprendis;
+5) kai paaiškėja, kad jis šiurkščiai pažeidė savo
+pareigas;
+6) jeigu savo poelgiu jis pažemino valstybės pareigūno
+vardą;
+7) dėl sveikatos būklės;
+8) jeigu jis neatitinka nepriekaištingos reputacijos
+reikalavimų;
+9) kai jis netenka Lietuvos Respublikos pilietybės.
+5. Pasibaigus kadencijai, Viešųjų pirkimų
+tarnybos direktorius eina pareigas tol, kol į pareigas bus priimtas
+naujas direktorius.
+6. Viešųjų pirkimų tarnybos direktorius ir jo
+pavaduotojai negali eiti kitų renkamų ar skiriamų pareigų, dirbti verslo ar
+kitose privačiose įstaigose ar įmonėse, išskyrus pedagoginę ar kūrybinę veiklą.
+Įstatymas
+papildytas straipsniu:
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
+
+Įstatymas
+papildomas 82 straipsniu nuo
+2012-01-01:
+82
+straipsnis. Viešųjų pirkimų tarnybos kompetencija
+1. Viešųjų pirkimų tarnybos funkcijos:
+1) pagal kompetenciją rengti ir (ar) priimti pirkimus
+reglamentuojančius teisės aktus;
+2) vykdyti šio įstatymo ir kitų su jo įgyvendinimu
+susijusių teisės aktų pažeidimų prevenciją, kontroliuoti, kaip laikomasi šių
+teisės aktų reikalavimų ir sudarytų pirkimo sutarčių sąlygų įsigyjant
+reikalingų prekių, paslaugų ar darbų ir kaip užtikrinamas tinkamas pirkimų
+planavimas, pirkimo sutarčių vykdymas, taip pat vertinti pirkimo sutarčių
+įvykdymo rezultatus;
+3) nagrinėti administracinių teisės pažeidimų bylas
+pagal savo kompetenciją;
+4) teikti metodinę pagalbą, rengti šiam įstatymui
+įgyvendinti reikalingas rekomendacijas, nustatyti šio įstatymo taikymo gaires;
+5) rinkti, kaupti ir analizuoti informaciją apie
+numatomus ir atliekamus pirkimus, sudarytas pirkimų sutartis ir sutarčių
+įvykdymo rezultatus, taip pat nustatytus viešųjų pirkimų tvarkos pažeidimus, jų
+pobūdį ir su jais susijusius sprendimus ir bausmes. Šią informaciją, išskyrus
+konfidencialią, teikti valstybės ir savivaldybių institucijoms, įstaigoms ir skelbti
+viešai;
+6) analizuoti ir vertinti pirkimų sistemą, rengti
+pasiūlymus, kaip ją tobulinti;
+7) organizuoti perkančiųjų organizacijų valstybės
+tarnautojų ar darbuotojų, atsakingų už pirkimus, mokymą, juos mokyti;
+8) konsultuoti perkančiąsias organizacijas ir tiekėjus
+arba organizuoti jų konsultavimą pirkimų klausimais;
+9) sprendžiant pirkimų klausimus, palaikyti ryšius su
+atitinkamomis užsienio valstybių institucijomis ir tarptautinėmis
+organizacijomis;
+10) tvirtinti supaprastintų pirkimų skelbimų formas ir
+nustatyti skelbimų teikimo reikalavimus;
+11) tvirtinti pirkimo vertės apskaičiavimo metodiką;
+12) tvirtinti pirkimų ataskaitų formas ir nustatyti
+ataskaitų teikimo reikalavimus;
+13) rengti ir teikti Europos Komisijai jos nustatytais
+terminais ir forma statistines prekių, paslaugų ir darbų pirkimo metines
+ataskaitas ir kitą jos prašomą informaciją;
+14) persiųsti Europos Sąjungos oficialiųjų leidinių
+biurui skelbti perkančiųjų organizacijų skelbimus ir užtikrinti perkančiųjų
+organizacijų perduodamų kitų pranešimų ir informacijos persiuntimą;
+15) teikti Europos Komisijai šio įstatymo 97
+straipsnyje nurodytą informaciją apie Europos Sąjungos teisės pažeidimą;
+16) teikti Europos Komisijai šio įstatymo 951
+straipsnio 5 dalyje nurodytą informaciją apie teismo priimtus sprendimus;
+17) administruoti Centrinę viešųjų pirkimų informacinę
+sistemą;
+18) atlikti kitų teisės aktų nustatytas funkcijas.
+2. Viešųjų pirkimų tarnybos teisės:
+1) savarankiškai pasirinkti tikrinimo
+objektą, būdą, mastą ir laiką;
+2) gauti iš perkančiosios organizacijos ar
+kitų asmenų su pirkimais ir pirkimo sutarties vykdymu susijusią informaciją ir
+dokumentus, reikalingus Viešųjų pirkimų tarnybos funkcijoms atlikti, taip pat
+laikinai, ne ilgiau kaip 30 dienų, paimti iš perkančiosios organizacijos ar
+kitų asmenų šių dokumentų originalus, įforminusi tai dokumentų poėmio aktu;
+3) jeigu yra pagrindas
+manyti, kad su pirkimais ar pirkimo sutarties vykdymu susiję dokumentai yra
+suklastoti, šių dokumentų originalus perduoti
+teisėsaugos institucijoms;
+4) gauti perkančiosios organizacijos, Viešojo
+pirkimo komisijos ar jos narių, pirkimo procedūrose dalyvaujančių ekspertų, kitų asmenų su pirkimu susijusių veiksmų ir
+sprendimų paaiškinimus;
+5) pateikti pirkimo dokumentus ir tiekėjų pasiūlymus
+papildomai ekspertizei;
+6) įtarusi šio įstatymo ir kitų su jo įgyvendinimu
+susijusių teisės aktų pažeidimus ir vadovaudamasi teisingumo ir protingumo
+kriterijais, įpareigoti perkančiąją organizaciją sustabdyti pirkimo procedūras
+tol, kol Viešųjų pirkimų tarnyba pateiks perkančiosios organizacijos pateiktų
+dokumentų ir sprendimų vertinimą, o nustačiusi šiuos pažeidimus, – įpareigoti
+perkančiąją organizaciją nutraukti pirkimo procedūras, pakeisti ar panaikinti
+neteisėtus sprendimus ar veiksmus;
+7) šiame įstatyme nustatytais atvejais duoti sutikimą
+perkančiajai organizacijai nutraukti pirkimo procedūras, pakeisti pirkimo
+sutarties sąlygas, atlikti pirkimą neskelbiamų derybų būdu arba šio įstatymo 10
+straipsnio 5 dalyje nustatytu būdu;
+8) Lietuvos Respublikos įstatymų nustatyta tvarka
+traukti administracinėn atsakomybėn šį įstatymą pažeidusius ir Viešųjų pirkimų
+tarnybos reikalavimų ar sprendimų nevykdančius asmenis;
+9) nustačiusi šio
+įstatymo pažeidimus ar galimus Lietuvos Respublikos konkurencijos įstatymo
+pažeidimus, galimas korupcijos apraiškas, medžiagą tolesniam tyrimui perduoti
+teisėsaugos institucijoms ar kitoms valstybės institucijoms nagrinėti pagal
+kompetenciją;
+10) nustačiusi šio įstatymo ir kitų su jo įgyvendinimu
+susijusių teisės aktų pažeidimus, gindama viešąjį interesą, kreiptis į teismą
+dėl pirkimo sutarties pripažinimo negaliojančia ir (ar) alternatyvių sankcijų
+taikymo.
+3. Viešųjų
+pirkimų tarnyba priima sprendimus savarankiškai ir nešališkai.
+Įstatymas
+papildytas straipsniu:
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 9 straipsnis. Numatomo pirkimo vertės skaičiavimas
 1. Numatomo pirkimo vertė yra perkančiosios
@@ -572,9 +798,9 @@ atitinkamos vertės prekių ar paslaugų pirkimui taikomo įstatymo reikalavimo.
 
 9. Jeigu
 numatomoje sudaryti pirkimo sutartyje yra nustatyta pirkimo sutarties pratęsimo
-galimybė, pirkimo vertė skaičiuojama pagal didžiausius pirkimo sutartyje numatomų
-įsigyti prekių ar paslaugų kiekius, įskaitant tuos kiekius, kurie bus nupirkti
-pratęsus pirkimo sutartį.
+galimybė, pirkimo vertė skaičiuojama pagal didžiausius pirkimo sutartyje
+numatomų įsigyti prekių ar paslaugų kiekius, įskaitant tuos kiekius, kurie bus
+nupirkti pratęsus pirkimo sutartį.
 10. Prekių
 nuomos, lizingo (finansinės nuomos), pirkimo išsimokėtinai pirkimo vertė
 skaičiuojama:
@@ -606,16 +832,16 @@ sutarties, kuri vėliau gali būti sudaroma neskelbiamų derybų būdu pagal ši
 įstatymo 56 straipsnio 3 dalį, išskyrus tuos atvejus, kai perkančioji
 organizacija skelbime apie pirkimą nurodo, kad tokia pirkimo sutartis nebus
 sudaroma.
-12. Jeigu numatytoje sudaryti paslaugų pirkimo
-sutartyje nebus nurodoma visa kaina (nurodomos tik kainodaros taisyklės),
-pirkimo vertė skaičiuojama:
+12. Jeigu numatytoje sudaryti paslaugų pirkimo sutartyje
+nebus nurodoma visa kaina (nurodomos tik kainodaros taisyklės), pirkimo vertė
+skaičiuojama:
 1)
 terminuotų sutarčių, kurių trukmė yra 48 ar mažiau mėnesių, atveju – bendra
 numatomos sudaryti pirkimo sutarties vertė;
 2)
-neterminuotų sutarčių atveju arba tada, kai numatomos sudaryti pirkimo sutarties
-trukmė yra daugiau kaip 48 mėnesiai, – numatomos sudaryti pirkimo sutarties
-mėnesio vertė padauginama iš 48.
+neterminuotų sutarčių atveju arba tada, kai numatomos sudaryti pirkimo
+sutarties trukmė yra daugiau kaip 48 mėnesiai, – numatomos sudaryti pirkimo
+sutarties mėnesio vertė padauginama iš 48.
 13.
 Nustatant darbų pirkimo vertę, įskaitomos ir numatomo darbų atlikimo bei
 projektavimo (tuo atveju, kai kartu atliekami ir projektuojami darbai), ir
@@ -648,27 +874,10 @@ pakeitimai:
 10 straipsnis. Atvejai, kai šio įstatymo reikalavimai netaikomi
 1. Šio
 įstatymo reikalavimai netaikomi:
-
-1 punkto redakcija iki 2011-08-21
-1) pirkimams, susijusiems su įstatymų nustatyta
-valstybės ar tarnybos paslaptimi, kai prekių tiekimui, paslaugų teikimui ar
-darbų atlikimui taikomi įstatymuose ar Lietuvos Respublikos Vyriausybės teisės
-aktuose nustatyti specialūs saugumo reikalavimai, taip pat pirkimams, kai
-būtina apsaugoti esminius valstybės saugumo interesus arba Lietuvos Respublikai
-perduotą užsienio valstybių, Europos Sąjungos ar tarptautinių organizacijų
-įslaptintą informaciją. Šių pirkimų tvarką nustato Lietuvos Respublikos
-Vyriausybė, vadovaudamasi
-šio ir kitų įstatymų, Lietuvos Respublikos tarptautinių sutarčių ir šiomis
-sutartimis grindžiamų bei jas įgyvendinančių tarptautinių organizacijų
-sprendimų, Europos Sąjungos teisės aktų principinėmis nuostatomis,
-užtikrinančiomis valstybės ir tarnybos paslapčių bei kitų valstybės interesų
-apsaugą;
-1 punkto redakcija nuo 2011-08-21
-1) pirkimams, kuriems turi
-būti taikomi specialūs informacijos apsaugos reikalavimai, nustatyti Lietuvos
-Respublikos įstatymuose ar
-Lietuvos Respublikos Vyriausybės teisės aktuose;“
-
+1) pirkimams,
+kuriems turi būti taikomi
+specialūs informacijos apsaugos reikalavimai, nustatyti Lietuvos Respublikos įstatymuose ar Lietuvos Respublikos
+Vyriausybės teisės aktuose;“
 2) pirkimams, atliekamiems pagal kitas procedūrines
 taisykles, vadovaujantis tarptautiniu susitarimu, sudarytu laikantis principų,
 nustatytų Sutartyje dėl Europos Sąjungos veikimo tarp Lietuvos Respublikos ir
@@ -680,24 +889,17 @@ nustatytas pirkimo procedūras, dėl kurių taikymo susitarta perkančiosios
 organizacijos sudarytoje sutartyje su šios šalies institucija dėl prekių,
 paslaugų ar darbų, skirtų bendram susitarimą pasirašiusių šalių projektui
 įgyvendinti ar naudoti;
-
-4 punkto redakcija iki 2011-08-21
-4) pirkimams, susijusiems su Lietuvos kariuomenės
-karinių vienetų dislokavimu užsienio valstybėse pagal tarptautinį susitarimą.
-Šių pirkimų tvarką nustato Lietuvos Respublikos Vyriausybė;
-4 punkto redakcija nuo 2011-08-21
 4) pirkimams, susijusiems su Lietuvos kariuomenės
 karinių vienetų dislokavimu užsienio valstybėse pagal tarptautinį susitarimą;
-
 5) pirkimams pagal tarptautinių organizacijų
 specialiąsias pirkimo procedūras;
 6) žemės, esamų pastatų ar kitų nekilnojamųjų daiktų
 pirkimams arba nuomai ar teisių į šiuos daiktus įsigijimui bet kokiomis
 finansinėmis priemonėmis, tačiau šio įstatymo reikalavimai taikomi finansinių
 paslaugų sandoriams, atliekamiems tuo pačiu metu, prieš arba po įsigijimo ir
-nuomos sutarčių sudarymo. Žemės, esamų pastatų ar kitų nekilnojamųjų daiktų
-pirkimų arba nuomos ar teisių į šiuos daiktus įsigijimų tvarką nustato Lietuvos
-Respublikos Vyriausybė;
+nuomos sutarčių sudarymo. Žemės, esamų pastatų ar kitų nekilnojamųjų
+daiktų pirkimų arba nuomos ar teisių į šiuos daiktus įsigijimų tvarką nustato
+Lietuvos Respublikos Vyriausybė;
 7) pirkimams, kurių pagrindinis tikslas yra sudaryti galimybę perkančiosioms
 organizacijoms teikti ir eksploatuoti viešuosius ryšių tinklus arba teikti
 visuomenei vieną ar kelias elektroninių ryšių paslaugas. Šiame punkte
@@ -705,18 +907,9 @@ vartojamos sąvokos „viešasis ryšių tinklas“ ir „elektroninių ryšių 
 bei su jomis susijusios sąvokos „tinklo galinis taškas“ ir „viešoji
 elektroninių ryšių paslauga“ suprantamos taip, kaip jos apibrėžtos Lietuvos
 Respublikos elektroninių ryšių įstatyme;
-
-8 punkto redakcija iki 2011-08-21
-8) pirkimams
-pagal Sutarties dėl Europos Sąjungos veikimo 346 straipsnio nuostatas. Šių
-pirkimų tvarką, taip pat kompensavimo tvarką perkant ginklus, šaudmenis,
-sprogmenis ar kitas karinės paskirties prekes nustato Lietuvos
-Respublikos Vyriausybė.
-8 punkto redakcija nuo 2011-08-21
 8) pirkimams, kuriems taikomas Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje,
 įstatymas ir kuriems Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje,
 įstatymas netaikomas vadovaujantis jo 3 straipsnio nuostatomis.
-
 2. Perkant
 paslaugas šio įstatymo reikalavimai netaikomi:
 1) darbo sutartims;
@@ -734,20 +927,20 @@ ir taikinimo paslaugų pirkimams;
 6) radijo ir televizijos programų sukūrimo, jų parengimo transliuoti
 paslaugų, jau parengtų programų bei radijo ir televizijos laidų transliavimo
 eteryje laiko pirkimams, kai juos atlieka šio įstatymo 4 straipsnio 1 dalies 1,
-2 ar 3 punktuose nurodytai perkančiajai organizacijai nustatytus reikalavimus
-atitinkantis transliuotojas. Šiame įstatyme vartojama sąvoka „transliuotojas“
-suprantama taip, kaip ji apibrėžta Lietuvos Respublikos visuomenės informavimo
-įstatyme. Šių pirkimų tvarką nustato Lietuvos Respublikos Vyriausybė;
+2 ar 3 punktuose nurodytai perkančiajai organizacijai nustatytus reikalavimus atitinkantis
+transliuotojas. Šiame įstatyme vartojama sąvoka „transliuotojas“ suprantama
+taip, kaip ji apibrėžta Lietuvos Respublikos visuomenės informavimo įstatyme.
+Šių pirkimų tvarką nustato Lietuvos Respublikos Vyriausybė;
 7) mokslinių tyrimų
 ir plėtros paslaugų, išskyrus tas mokslinių
 tyrimų ir plėtros paslaugas, iš kurių gauta nauda yra naudojama tik
 perkančiosios organizacijos veiklos poreikiams tenkinti ir už kurias viską
 sumoka perkančioji organizacija, pirkimams. Šių pirkimų tvarką nustato Lietuvos
 Respublikos Vyriausybė ar jos įgaliota institucija;
-8) paslaugų pirkimams, kai juos perkančioji organizacija
-atlieka iš kitos perkančiosios organizacijos arba iš perkančiųjų organizacijų
-asociacijos, turinčių tokioms paslaugoms teikti išimtinę teisę, suteiktą teisės
-akto, atitinkančio Europos Sąjungos steigiamąsias sutartis.
+8) paslaugų pirkimams, kai juos perkančioji
+organizacija atlieka iš kitos perkančiosios organizacijos arba iš perkančiųjų
+organizacijų asociacijos, turinčių tokioms paslaugoms teikti išimtinę teisę, suteiktą
+teisės akto, atitinkančio Europos Sąjungos steigiamąsias sutartis.
 3. Šio įstatymo reikalavimai taip pat netaikomi
 vandentvarkos, energetikos, transporto ar pašto paslaugų srityje veikiančių
 perkančiųjų organizacijų pirkimams:
@@ -770,8 +963,8 @@ galios nuo 2009 m. rugsėjo 1 d.);
 galios nuo 2009 m. rugsėjo 1 d.);
 5)
 atliekamiems vandentvarkos srityje veikiančių perkančiųjų organizacijų ir
-skirtiems vandeniui, kuris reikalingas geriamajam vandeniui gaminti,
-paskirstyti ar tiekti, įsigyti;
+skirtiems vandeniui, kuris reikalingas geriamajam vandeniui gaminti, paskirstyti
+ar tiekti, įsigyti;
 6) atliekamiems energetikos srityje veikiančių
 perkančiųjų organizacijų ir skirtiems energijai ar kurui, reikalingam energijai
 gaminti, įsigyti. Lietuvos Respublikos Vyriausybė nustato šių pirkimų tvarką,
@@ -805,6 +998,35 @@ planuojamus vykdyti šioje dalyje nurodytus pirkimus, o per 30 dienų nuo
 ataskaitinių kalendorinių metų pabaigos Viešųjų pirkimų tarnybai jos nustatyta
 tvarka pateikia visų per kalendorinius metus atliktų šioje dalyje nurodytų
 pirkimų ataskaitas.
+5 dalies
+redakcija nuo 2012-01-01:
+5. Šio įstatymo reikalavimai netaikomi
+pirkimams, jeigu perkančioji organizacija sudaro sutartį su atskirą juridinio
+asmens statusą turinčiu subjektu, kurį ji kontroliuoja kaip savo pačios tarnybą
+ar struktūrinį padalinį ir kuriame ji yra vienintelė dalyvė (arba įgyvendina
+valstybės ar savivaldybės, kaip vienintelės dalyvės, teises ir pareigas), ir
+jeigu kontroliuojamas subjektas ne mažiau kaip 90 procentų pardavimo pajamų per
+paskutinius finansinius metus (arba per laiką nuo subjekto įsteigimo dienos,
+jeigu subjektas vykdė veiklą mažiau kaip vienus finansinius metus) gauna iš
+veiklos, skirtos perkančiosios organizacijos poreikiams tenkinti ar
+perkančiosios organizacijos funkcijoms atlikti. Pirkimas šioje dalyje nurodytu būdu gali būti
+pradedamas tik gavus Viešųjų pirkimų tarnybos sutikimą. Viešųjų pirkimų tarnyba
+sprendimą dėl sutikimo priima ne vėliau kaip per 20 darbo dienų nuo
+perkančiosios organizacijos motyvuoto kreipimosi gavimo Viešųjų pirkimų
+tarnyboje dienos dėl sutikimo pirkimą atlikti šioje dalyje nurodytu būdu.
+Viešųjų pirkimų tarnybos direktorius sprendimo dėl sutikimo priėmimo terminą
+gali pratęsti dar 20 darbo dienų. Jeigu per šioje dalyje nustatytą terminą
+Viešųjų pirkimų tarnyba nepateikia jokio atsakymo, laikoma, kad sutikimas
+gautas. Kreipimosi dėl sutikimo pirkimą atlikti šioje dalyje nurodytu būdu
+tvarką nustato Viešųjų pirkimų tarnyba. Siekiant
+užtikrinti tokių pirkimų kontrolę, perkančioji organizacija, tvirtindama šio įstatymo
+7 straipsnio 1 dalyje nurodytus einamaisiais biudžetiniais metais planuojamų
+atlikti viešųjų pirkimų planus, juose pateikia informaciją apie planuojamus
+atlikti šioje dalyje nurodytus pirkimus, o per 30 dienų nuo ataskaitinių
+kalendorinių metų pabaigos Viešųjų pirkimų tarnybai jos nustatyta tvarka
+pateikia visų per kalendorinius metus atliktų šioje dalyje nurodytų pirkimų
+ataskaitas.
+
 6.
 Perkančioji organizacija Europos Komisijos prašymu turi pranešti jai apie bet
 kokias veiklos ar produktų kategorijas, kurioms taikomos šio straipsnio 3
@@ -820,6 +1042,7 @@ Nr. 93-3986 (2009-08-04)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr.
 2-36 (2011-01-06)
 [Nr. XI-1494](../../pakeitimai/2011/XI-1494.md), 2011-06-21, Žin., 2011, Nr. 85-4137 (2011-07-13)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 11 straipsnis. Tarptautinio pirkimo vertės ribos
 1. Tarptautinio
@@ -836,7 +1059,7 @@ pirkimus.
 apie patikslintas tarptautinio pirkimo vertės ribas Viešųjų pirkimų tarnyba
 skelbia „Valstybės žinių“ priede „Informaciniai pranešimai“ ir Centrinėje
 viešųjų pirkimų informacinėje sistemoje.
-2 dalies redakcija nuo 2012 m. sausio 1 d.:
+2 dalies redakcija nuo 2012-01-01:
 2.
 Tarptautinio pirkimo vertės ribas ir informaciją apie patikslintas tarptautinio
 pirkimo vertės ribas Viešųjų pirkimų tarnyba skelbia Centrinėje viešųjų pirkimų
@@ -877,14 +1100,15 @@ paslaugų vertės, visos tokios paslaugos turi būti perkamos vadovaujantis šiu
 įstatymu, neatsižvelgiant į tai, ar pirkimą atlieka vienas ar keli dotuojami
 ūkio subjektai, ar pati perkančioji organizacija šių ūkio subjektų naudai ar jų
 vardu. Šis reikalavimas taikomas neatsižvelgiant į pirkimo vertę.
-5. Jei pirkimas gali būti reglamentuotas
-ir šio įstatymo II ir III skyriaus nuostatomis, o pirkimo objektas negali būti
-suskaidytas, toks pirkimas reglamentuojamas šio įstatymo II arba III skyriaus
-nuostatomis, atsižvelgiant į tai, kuri pirkimo objekto panaudojimo sritis yra
-pagrindinė. Šio reikalavimo perkančioji organizacija privalo laikytis
-neatsižvelgdama į tai, ar sudaroma viena, ar kelios pirkimo sutartys. Tačiau
-pasirinkimo sudaryti vieną ar kelias atskiras pirkimo sutartis negali nulemti
-siekis išvengti šio įstatymo nustatytos pirkimų tvarkos.
+5. Jei pirkimas gali būti
+reglamentuotas ir šio įstatymo II ir III skyriaus nuostatomis, o pirkimo
+objektas negali būti suskaidytas, toks pirkimas reglamentuojamas šio įstatymo
+II arba III skyriaus nuostatomis, atsižvelgiant į tai, kuri pirkimo objekto
+panaudojimo sritis yra pagrindinė. Šio reikalavimo perkančioji
+organizacija privalo laikytis neatsižvelgdama į tai, ar sudaroma viena, ar
+kelios pirkimo sutartys. Tačiau pasirinkimo sudaryti vieną ar kelias atskiras
+pirkimo sutartis negali nulemti siekis išvengti šio įstatymo nustatytos pirkimų
+tvarkos.
 6. Jei
 pirkimas gali būti reglamentuotas šio įstatymo II ir III skyrių nuostatomis ir
 jei objektyviai neįmanoma nustatyti, kuri pirkimo objekto panaudojimo sritis
@@ -937,9 +1161,9 @@ Pirkimų įgaliojimų suteikimas kitai perkančiajai organizacijai
 1.
 Perkančioji organizacija pirkimams organizuoti ir pirkimo procedūroms iki
 pirkimo sutarties sudarymo atlikti gali įgalioti kitą perkančiąją organizaciją
-(toliau – įgaliotoji organizacija). Tam ji privalo įgaliotajai organizacijai nustatyti
-užduotis ir suteikti visus įgaliojimus toms užduotims vykdyti. Įgaliojimai
-įforminami Lietuvos Respublikos civilinio kodekso nustatyta tvarka.
+(toliau – įgaliotoji organizacija). Tam ji privalo įgaliotajai organizacijai
+nustatyti užduotis ir suteikti visus įgaliojimus toms užduotims vykdyti.
+Įgaliojimai įforminami Lietuvos Respublikos civilinio kodekso nustatyta tvarka.
 2. Už
 perkančiosios organizacijos įgaliotajai organizacijai nustatytas užduotis
 atsako perkančioji organizacija, o už šių užduočių įvykdymą – įgaliotoji
@@ -974,9 +1198,9 @@ organizacija, išskyrus Lietuvos Respublikos diplomatines atstovybes, konsulines
 organizacijų, turi užtikrinti, kad prekių, paslaugų ir darbų viešieji pirkimai,
 atliekami Centrinės viešųjų pirkimų informacinės sistemos priemonėmis (kai
 pirkimo atveju elektroninėmis priemonėmis pateikiamas skelbimas apie pirkimą
-(neskelbiamų pirkimų atveju – kvietimas), kiti pirkimo dokumentai ir priimami tiekėjų
-pasiūlymai) kiekvienais kalendoriniais metais sudarytų ne mažiau kaip 50
-procentų perkančiosios organizacijos viešųjų pirkimų bendrosios vertės.
+(neskelbiamų pirkimų atveju – kvietimas), kiti pirkimo dokumentai ir priimami
+tiekėjų pasiūlymai) kiekvienais kalendoriniais metais sudarytų ne mažiau kaip
+50 procentų perkančiosios organizacijos viešųjų pirkimų bendrosios vertės.
 Papildyta
 straipsniu:
 [Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22, Žin., 2009,
@@ -1054,14 +1278,13 @@ priimti, taikomi šie reikalavimai:
 1) suinteresuotoms šalims turi būti prieinama
 informacija apie reikalavimus, būtinus paraiškoms ir pasiūlymams pateikti
 elektroniniu būdu, įskaitant ir kodavimą. Be to, prietaisai paraiškoms ir
-pasiūlymams priimti elektroniniu būdu turi atitikti šio straipsnio 7 dalies
-reikalavimus;
+pasiūlymams priimti elektroniniu būdu turi atitikti šio straipsnio 7 dalies reikalavimus;
 2) elektroninis pasiūlymas turi būti pateiktas su
 saugiu elektroniniu parašu, atitinkančiu teisės aktų reikalavimus;
 3) dalyviai ar kandidatai įsipareigoja iki pasiūlymų
-ar paraiškų pateikimo termino pabaigos pateikti šio įstatymo 33–38
-straipsniuose nurodytus dokumentus, sertifikatus ir deklaracijas, kurių elektroninės
-formos neturi.
+ar paraiškų pateikimo termino pabaigos pateikti šio įstatymo 33–38 straipsniuose
+nurodytus dokumentus, sertifikatus ir deklaracijas, kurių elektroninės formos
+neturi.
 6. Siekiant kelti elektroninių prietaisų sertifikavimo
 paslaugų lygį, gali būti diegiamos ir remiamos savanoriškos elektroninių
 prietaisų akreditavimo sistemos.
@@ -1143,8 +1366,8 @@ nustatyta:
 2) perkamos prekės, paslaugos ar darbai, jeigu
 įmanoma, – tikslūs jų kiekiai;
 3) kaina arba kainodaros taisyklės, nustatytos
-pagal Lietuvos Respublikos Vyriausybės arba jos įgaliotos institucijos
-patvirtintą metodiką;
+pagal Lietuvos Respublikos Vyriausybės arba jos įgaliotos institucijos patvirtintą
+metodiką;
 4) atsiskaitymų ir mokėjimo tvarka;
 5) prievolių įvykdymo terminai;
 6) prievolių įvykdymo užtikrinimas;
@@ -1156,8 +1379,8 @@ būdingos nuostatos;
 11) subrangovai, subtiekėjai ar subteikėjai, jeigu
 vykdant sutartį jie pasitelkiami, ir jų keitimo tvarka.
 7. Pirkimo sutarčių, sudaromų ilgiau kaip 3 metams,
-terminų nustatymo kriterijus ir atvejus, kuriais gali būti sudaromos tokios
-sutartys, nustato Lietuvos Respublikos Vyriausybė.
+terminų nustatymo kriterijus ir atvejus, kuriais gali būti sudaromos tokios sutartys,
+nustato Lietuvos Respublikos Vyriausybė.
 8. Pirkimo sutarties sąlygos sutarties galiojimo
 laikotarpiu negali būti keičiamos, išskyrus tokias pirkimo sutarties sąlygas,
 kurias pakeitus nebūtų pažeisti šio įstatymo 3 straipsnyje nustatyti principai
@@ -1177,9 +1400,9 @@ pirkimo
 sutartis sudaroma dinaminės pirkimo sistemos pagrindu arba šio įstatymo 4
 straipsnio 1 dalies 1, 2 ar 3 punktuose nurodyta perkančioji organizacija
 pirkimo sutartį sudaro preliminariosios sutarties pagrindu;
-3)
-supaprastintų pirkimų atveju pirkimo sutarties vertė mažesnė kaip 10 000 Lt (be
-pridėtinės vertės mokesčio).
+3) supaprastintų
+pirkimų atveju pirkimo sutarties vertė mažesnė kaip 10 000 Lt (be pridėtinės
+vertės mokesčio).
 10. Perkančioji organizacija, tvirtindama šio įstatymo
 85 straipsnyje nurodytas taisykles, jose gali nustatyti, kad pirkimo sutartis
 gali būti sudaroma žodžiu, kai atliekami supaprastinti pirkimai, kurių
@@ -1223,8 +1446,8 @@ kaip subrangovus;
 8) jeigu nebuvo sudaryta pirkimo sutartis ar
 preliminarioji sutartis arba nebuvo sukurta dinaminė pirkimo sistema, – to
 priežastys;
-9) kita
-Viešųjų pirkimų tarnybos nustatyta informacija.
+9) kita Viešųjų
+pirkimų tarnybos nustatyta informacija.
 2. Jeigu pirkimas atliekamas elektroninėmis
 priemonėmis, perkančioji organizacija turi dokumentais pagrįsti atliekamo
 pirkimo eigą.
@@ -1237,23 +1460,24 @@ Perkančioji organizacija privalo Viešųjų pirkimų tarnybai raštu pateikti v
 per kalendorinius metus atliktų pirkimų, kai pagal preliminariąsias pirkimo
 sutartis sudaromos pagrindinės sutartys, ir visų per kalendorinius metus
 atliktų mažos vertės pirkimų ataskaitą. Šioje ataskaitoje
-perkančioji organizacija taip pat privalo pateikti duomenis apie visus per
-kalendorinius metus atliktus pirkimus pagal šio įstatymo 91 straipsnio
-reikalavimus. Ataskaitos pateikiamos per 30 dienų, pasibaigus ataskaitiniams
-kalendoriniams metams.
+perkančioji organizacija taip pat privalo pateikti duomenis apie visus per kalendorinius
+metus atliktus pirkimus pagal šio įstatymo 91 straipsnio reikalavimus.
+Ataskaitos pateikiamos per 30 dienų, pasibaigus ataskaitiniams kalendoriniams
+metams.
 5.
 Perkančioji organizacija privalo Viešųjų pirkimų tarnybai raštu pateikti
-kiekvienos įvykdytos ar nutrauktos pirkimo sutarties (preliminariosios sutarties)
-ataskaitą, išskyrus ataskaitą, sudarytą atliekant mažos vertės pirkimus ar
-atliekant pirkimus pagal sudarytą preliminariąją sutartį, ne vėliau kaip per 14
-dienų, įvykdžius ar nutraukus pirkimo sutartį (preliminariąją sutartį).
+kiekvienos įvykdytos ar nutrauktos pirkimo sutarties (preliminariosios
+sutarties) ataskaitą, išskyrus ataskaitą, sudarytą atliekant mažos vertės
+pirkimus ar atliekant pirkimus pagal sudarytą preliminariąją sutartį, ne vėliau
+kaip per 14 dienų, įvykdžius ar nutraukus pirkimo sutartį (preliminariąją
+sutartį).
 6. Šio
 straipsnio 1 dalyje nurodyta ataskaita turi būti pateikta ir tuo atveju, kai
 perkamos šio įstatymo 2 priedėlio B paslaugų sąraše nurodytos paslaugos.
 7. (Neteko
 galios nuo 2009 m. rugsėjo 1 d.)
-8. (Neteko
-galios nuo 2009 m. rugsėjo 1 d.)
+8. (Neteko galios
+nuo 2009 m. rugsėjo 1 d.)
 9. Pirkimo
 procedūrų ataskaita, pirkimų ataskaita, įvykdytos ar nutrauktos pirkimo
 sutarties (preliminariosios sutarties) ataskaita rengiamos ir elektroninėmis
@@ -1378,6 +1602,13 @@ nesudarytą pirkimo sutartį, pasibaigus pirkimui šio įstatymo 7 straipsnio 3
 dalies 2–6 punktuose nurodytais atvejais, ne vėliau kaip per 48 dienas po
 sprendimo nesudaryti pirkimo sutarties priėmimo. Šis reikalavimas netaikomas,
 kai pirkimas atliekamas neskelbiamų derybų būdu.
+3 dalies 3
+punkto redakcija nuo 2012-01-01:
+3) nesudarytą pirkimo sutartį, pasibaigus pirkimui šio
+įstatymo 7 straipsnio 4 dalies 2–6 punktuose nurodytais atvejais, ne vėliau
+kaip per 48 dienas po sprendimo nesudaryti pirkimo sutarties priėmimo. Šis
+reikalavimas netaikomas, kai pirkimas atliekamas neskelbiamų derybų būdu.
+
 4. (Neteko galios nuo 2008 m. rugsėjo 15 d.)
 5. Perkančioji
 organizacija, vykdydama tarptautinės vertės pirkimą, apie kurį, jos manymu,
@@ -1406,20 +1637,27 @@ Tarybos direktyvas 2004/17/EB ir 2004/18/EB ir 2009 m. lapkričio 10 d.
 Komisijos reglamente (EB) Nr. 1150/2009, kuriuo iš dalies keičiamos Reglamento
 (EB) Nr. 1564/2005 nuostatos dėl pagal Tarybos direktyvas 89/665/EEB ir
 92/13/EEB skelbiamų viešųjų pirkimų skelbimų standartinių formų.
-Straipsnio
-pakeitimai:
+7 dalies
+redakcija nuo 2012-01-01:
+7. Informacija, kuri turi būti nurodyta skelbimuose,
+skelbimų standartinės formos ir skelbimų reikalavimai nustatyti 2011 m.
+rugpjūčio 19 d. Komisijos įgyvendinimo reglamente (ES) Nr. 842/2011, kuriuo
+nustatomos standartinės formos, naudojamos skelbiant su viešaisiais pirkimais
+susijusius pranešimus, ir panaikinamas Reglamentas (EB) Nr. 1564/2005.
+Straipsnio pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 [Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22, Žin., 2009, Nr. 93-3986 (2009-08-04)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 23 straipsnis. Skelbimų
 rengimas ir skelbimas
 1. Skelbimai
 (išankstiniai skelbimai apie numatomus pirkimus, skelbimai apie pirkimus,
 skelbimai apie pirkimo sutarties sudarymą, skelbimai apie projekto konkurso
-rezultatus, pranešimai dėl savanoriško ex ante skaidrumo) skelbiami Europos
-Sąjungos oficialiajame leidinyje, leidinio „Valstybės žinios“ priede
+rezultatus, pranešimai dėl savanoriško ex ante skaidrumo) skelbiami
+Europos Sąjungos oficialiajame leidinyje, leidinio „Valstybės žinios“ priede
 „Informaciniai pranešimai“ ir Centrinėje viešųjų pirkimų informacinėje
 sistemoje. Skelbimas apie iš anksto numatomus pirkimus gali būti skelbiamas
 perkančiosios organizacijos tinklalapyje specialiai tam skirtoje dalyje (toliau
@@ -1427,7 +1665,7 @@ perkančiosios organizacijos tinklalapyje specialiai tam skirtoje dalyje (toliau
 skelbiamas tik išsiuntus Europos Komisijai pranešimą apie ketinimą jį skelbti
 tokia forma. Dalyje „pirkėjo profilis“ paskelbtame skelbime turi būti nurodyta
 pranešimo išsiuntimo Europos Komisijai data.
-1 dalies redakcija nuo 2012 m. sausio 1 d.:
+1 dalies redakcija nuo 2012-01-01:
 1. Skelbimai
 (išankstiniai skelbimai apie numatomus pirkimus, skelbimai apie pirkimus,
 skelbimai apie pirkimo sutarties sudarymą, skelbimai apie projekto konkurso
@@ -1451,7 +1689,7 @@ skelbimus privalo per 3 darbo dienas išsiųsti spausdinti šio straipsnio 1
 dalyje nurodytuose leidiniuose ir paskelbti Centrinėje viešųjų pirkimų
 informacinėje sistemoje. Skelbimo išsiuntimo iš Viešųjų pirkimų tarnybos diena
 yra pirkimo išankstinio paskelbimo ar pirkimo paskelbimo data.
-3 dalies redakcija nuo 2012 m. sausio 1 d.:
+3 dalies redakcija nuo 2012-01-01:
 3. Visus
 skelbimus, skirtus skelbti šio straipsnio 1 dalyje nurodytame leidinyje ir Centrinėje
 viešųjų pirkimų informacinėje sistemoje, perkančioji organizacija pateikia
@@ -1480,9 +1718,9 @@ laikomas autentišku. Europos Sąjungos oficialiųjų leidinių biuras taip pat
 parengia ir spausdina kiekvieno skelbimo svarbių elementų santrauką kitomis
 oficialiosiomis Europos Sąjungos kalbomis. Skelbimų, kuriuos skelbia
 Europos Komisija, išlaidas padengia Europos Sąjunga. Skelbimų, kuriuos skelbia
-valstybės įmonė Seimo leidykla „Valstybės žinios“, išlaidas padengia perkančioji
-organizacija.
-8 dalies redakcija nuo 2012 m. sausio 1 d.:
+valstybės įmonė Seimo leidykla „Valstybės žinios“, išlaidas padengia
+perkančioji organizacija.
+8 dalies redakcija nuo 2012-01-01:
 8. Skelbimas
 skelbiamas perkančiosios organizacijos pasirinkta kuria nors oficialiąja
 Europos Sąjungos kalba ir tik šis tekstas laikomas autentišku. Europos Sąjungos
@@ -1504,8 +1742,8 @@ Nr. 93-3986 (2009-08-04)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr.
 25-1174 (2010-03-02)
 [Nr. XI-1256](../../pakeitimai/2010/XI-1256.md), 2010-12-23, Žin., 2010, Nr. 158-8018 (2010-12-31)
-[Nr. XI-1257](../../pakeitimai/2010/XI-1257.md), 2010-12-23, Žin., 2010, Nr. 158-8019
-(2010-12-31)
+[Nr. XI-1257](../../pakeitimai/2010/XI-1257.md), 2010-12-23, Žin., 2010, Nr.
+158-8019 (2010-12-31)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr.
 2-36 (2011-01-06)
 
@@ -1586,14 +1824,18 @@ nustatyti reikalavimai;
 „Valstybės žinių“ priede „Informaciniai pranešimai“ ir Europos Sąjungos
 oficialiajame leidinyje, kituose leidiniuose bei internete, jeigu apie pirkimą
 buvo skelbta iš anksto;
-22 punkto redakcija nuo 2012 m. sausio 1 d.:
+22 punkto redakcija nuo 2012-01-01:
 22) nuorodos
 į išankstinį numatomo pirkimo paskelbimą Europos Sąjungos oficialiajame
 leidinyje, Centrinėje viešųjų pirkimų informacinėje sistemoje, kituose
 leidiniuose ir internete, jeigu apie pirkimą buvo skelbta iš anksto;
 
 23) informacija apie atidėjimo termino taikymą, ginčų
-nagrinėjimo tvarką.
+nagrinėjimo tvarką;
+2 dalis
+papildoma 24 punktu nuo 2012-01-01:
+24) informacija apie numatomą skelbti pranešimą dėl
+savanoriško ex ante skaidrumo.
 3. Perkančioji organizacija, pirkdama prekes,
 paslaugas ar darbus, pirkimo dokumentuose turi nustatyti energijos vartojimo
 efektyvumo ir aplinkos apsaugos reikalavimus ir (ar) kriterijus Lietuvos
@@ -1614,13 +1856,13 @@ numatomos sudaryti pirkimo sutarties įvykdymo.
 nurodyti įstaigą ar įstaigas, iš kurių kandidatas ar dalyvis gali gauti
 atitinkamą informaciją apie šalyje ar pirkimo atlikimo vietoje galiojančius
 reikalavimus, susijusius su mokesčiais, aplinkos apsauga, darbų sauga ir darbo
-sąlygomis, kurie bus taikomi atliekamiems darbams ar paslaugoms, teikiamoms
-sutarties vykdymo metu. Šiuo atveju perkančioji organizacija prašo
-kandidatų ar dalyvių, kad jie rengdami pasiūlymą nurodytų, jog atsižvelgė į
-darbų saugos ir darbo sąlygų reikalavimus, galiojančius ten, kur bus atliekami
-darbai ar teikiamos paslaugos. Ši nuostata netrukdo perkančiajai organizacijai
-taikyti šio įstatymo 40 straipsnio reikalavimų dėl pasiūlymų, susijusių su
-neįprastai maža kaina, nagrinėjimo.
+sąlygomis, kurie bus taikomi atliekamiems darbams ar paslaugoms, teikiamoms sutarties
+vykdymo metu. Šiuo atveju perkančioji organizacija prašo kandidatų ar
+dalyvių, kad jie rengdami pasiūlymą nurodytų, jog atsižvelgė į darbų saugos ir
+darbo sąlygų reikalavimus, galiojančius ten, kur bus atliekami darbai ar
+teikiamos paslaugos. Ši nuostata netrukdo perkančiajai organizacijai taikyti
+šio įstatymo 40 straipsnio reikalavimų dėl pasiūlymų, susijusių su neįprastai
+maža kaina, nagrinėjimo.
 7. Pirkimo dokumentų sudėtinė dalis yra išankstinis
 skelbimas apie numatomus pirkimus ir skelbimas apie pirkimą. Perkančioji
 organizacija skelbimuose esančios informacijos vėliau papildomai gali neteikti,
@@ -1648,6 +1890,17 @@ apibūdinamos pirkimo dokumentuose pateikiamoje techninėje specifikacijoje. Kai
 kurių techninių specifikacijų sąvokos apibrėžtos šio įstatymo 3 priedėlyje. Visais įmanomais atvejais šios techninės specifikacijos
 turėtų būti apibrėžtos taip, kad jose būtų atsižvelgta į neįgaliųjų kriterijus
 arba į visiems naudotojams tinkamą projektą.
+1 dalies
+redakcija nuo 2012-01-01:
+1. Perkamų prekių, paslaugų ar darbų savybės
+apibūdinamos pirkimo dokumentuose pateikiamoje techninėje specifikacijoje. Kai
+kurių techninių specifikacijų sąvokos apibrėžtos šio įstatymo 3 priedėlyje.
+Visais įmanomais atvejais šios techninės specifikacijos turėtų būti apibrėžtos
+taip, kad jose būtų atsižvelgta į neįgaliųjų kriterijus arba į visiems
+naudotojams tinkamą projektą. Viešųjų pirkimų tarnyba turi teisę patvirtinti
+techninėms specifikacijoms taikomus reikalavimus. Šie reikalavimai
+perkančiosioms organizacijoms yra privalomi.
+
 2. Techninė specifikacija turi užtikrinti konkurenciją
 ir nediskriminuoti tiekėjų.
 3. Nepažeidžiant privalomų nacionalinių techninių reikalavimų tiek,
@@ -1698,8 +1951,8 @@ funkcinius reikalavimus.
 apsaugos charakteristikas, nurodydama šio straipsnio 3 dalies 2 punkte minėtus
 rezultato apibūdinimo ar funkcinius reikalavimus, ji gali:
 1) naudoti išsamias specifikacijas arba prireikus jų
-dalis, apibrėžtas Europos ar nacionaliniuose (daugianacionaliniuose)
-ekologiniuose ženkluose arba bet kokiame kitame ekologiniame ženkle, jeigu: tos
+dalis, apibrėžtas Europos ar nacionaliniuose (daugianacionaliniuose) ekologiniuose
+ženkluose arba bet kokiame kitame ekologiniame ženkle, jeigu: tos
 specifikacijos yra tinkamos prekių ar paslaugų, kurios yra pirkimo objektas,
 ypatybėms apibrėžti; reikalavimai ekologiniam ženklui yra parengti remiantis
 moksline informacija; ekologiniai ženklai yra patvirtinti dalyvaujant valstybės
@@ -1710,24 +1963,24 @@ ekologiniais ženklais, laikomos atitinkančiomis technines specifikacijas,
 nustatytas pirkimo dokumentuose. Tokiu atveju ji privalo priimti bet kurias
 kitas tinkamas įrodymo priemones, pavyzdžiui, gamintojo techninius dokumentus
 arba paskelbtosios (notifikuotos) įstaigos atlikto bandymo protokolą.
-7. Šio straipsnio 4 ir
-5 dalyse nurodytos tinkamos priemonės gali būti gamintojo techniniai dokumentai
-arba paskelbtosios (notifikuotos) įstaigos atlikto bandymo protokolas.
-Paskelbtąja (notifikuota) įstaiga laikoma Europos standartus atitinkanti
+7. Šio straipsnio 4
+ir 5 dalyse nurodytos tinkamos priemonės gali būti gamintojo techniniai
+dokumentai arba paskelbtosios (notifikuotos) įstaigos atlikto bandymo
+protokolas. Paskelbtąja (notifikuota) įstaiga laikoma Europos standartus atitinkanti
 bandymų ir kalibravimo laboratorija, sertifikavimo ir inspektavimo institucija.
 Perkančioji organizacija turi priimti kitose Europos Sąjungos šalyse įsteigtų
 paskelbtųjų (notifikuotų) įstaigų sertifikatus.
-8. Apibūdinant pirkimo objektą, techninėje
-specifikacijoje negali būti nurodytas konkretus modelis ar šaltinis, konkretus
-procesas ar prekės ženklas, patentas, tipai, konkreti kilmė ar gamyba, dėl
-kurių tam tikroms įmonėms ar tam tikriems produktams būtų sudarytos palankesnės
-sąlygos arba jie būtų atmesti. Toks nurodymas yra leistinas išimties tvarka,
-kai pirkimo objekto yra neįmanoma tiksliai ir suprantamai apibūdinti pagal šio
+8. Apibūdinant pirkimo objektą, techninėje specifikacijoje
+negali būti nurodytas konkretus modelis ar šaltinis, konkretus procesas ar
+prekės ženklas, patentas, tipai, konkreti kilmė ar gamyba, dėl kurių tam
+tikroms įmonėms ar tam tikriems produktams būtų sudarytos palankesnės sąlygos
+arba jie būtų atmesti. Toks nurodymas yra leistinas išimties tvarka, kai
+pirkimo objekto yra neįmanoma tiksliai ir suprantamai apibūdinti pagal šio
 straipsnio 3 ir 4 dalių reikalavimus. Šiuo atveju nurodymas pateikiamas įrašant
 žodžius „arba lygiavertis“.
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 26 straipsnis. Alternatyvūs pasiūlymai
 
@@ -1820,7 +2073,7 @@ skelbimo apie pirkimą išsiuntimo išspausdinti iš Viešųjų pirkimų tarnybo
 Europos Sąjungos oficialiajam leidiniui, „Valstybės žinių“ priedui
 „Informaciniai pranešimai“ ar nuo kvietimo pateikti pasiūlymus išsiuntimo
 kandidatams dienos.
-2 dalies redakcija nuo 2012 m. sausio 1 d.:
+2 dalies redakcija nuo 2012-01-01:
 2. Šio
 įstatymo nustatyti mažiausi paraiškų ir pasiūlymų pateikimo terminai
 skaičiuojami (išskyrus šio įstatymo IV skyriuje reglamentuojamus pirkimus) nuo
@@ -1865,9 +2118,9 @@ Reikalavimai pasiūlymą ar jo dalis pateikti vokuose, pasiūlymą sunumeruoti,
 susiūti, paskutinio lapo antrojoje pusėje patvirtinti tiekėjo ar jo įgalioto
 asmens parašu, nurodyti tiekėjo ar jo įgalioto asmens vardą, pavardę, pareigas
 (jei yra) ir pasiūlymą sudarančių lapų skaičių, kartu su kitais pasiūlymo
-lapais įsiūti ir sunumeruoti pasiūlymo galiojimo užtikrinimą patvirtinančio dokumento
-kopiją netaikomi, jeigu perkančioji organizacija priima elektroninėmis
-priemonėmis pateiktus pasiūlymus.
+lapais įsiūti ir sunumeruoti pasiūlymo galiojimo užtikrinimą patvirtinančio
+dokumento kopiją netaikomi, jeigu perkančioji organizacija priima
+elektroninėmis priemonėmis pateiktus pasiūlymus.
 6. Šio
 straipsnio 5 dalies reikalavimas pateikti pasiūlymą dviejuose vokuose
 netaikomas pirkimą atliekant derybų būdu. Perkančioji organizacija pirkimo
@@ -1888,8 +2141,7 @@ kai pirkimo dokumentuose leidžiama pateikti alternatyvius pasiūlymus.
 Straipsnio
 pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
-[Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22,
-Žin., 2009, Nr. 93-3986 (2009-08-04)
+[Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22, Žin., 2009, Nr. 93-3986 (2009-08-04)
 
 29 straipsnis. Pasiūlymų galiojimo terminai, jų
 keitimas ir atšaukimas
@@ -1918,11 +2170,11 @@ organizacija jį gavo prieš pasiūlymų pateikimo terminą.
 užtikrinimas
 1.
 Perkančioji organizacija gali pareikalauti, kad pasiūlymų galiojimas būtų
-užtikrinamas, ir privalo pareikalauti, kad pirkimo sutarties įvykdymas būtų
-užtikrinamas Lietuvos Respublikos civilinio kodekso nustatytais prievolių
-įvykdymo užtikrinimo būdais. Perkančioji organizacija, atlikdama viešąjį
-pirkimą elektroninėmis priemonėmis, gali nustatyti, kad pasiūlymo galiojimo ir
-pirkimo sutarties įvykdymo užtikrinimas pateikiamas elektroniniu būdu.
+užtikrinamas, ir privalo pareikalauti, kad pirkimo sutarties įvykdymas būtų užtikrinamas
+Lietuvos Respublikos civilinio kodekso nustatytais prievolių įvykdymo
+užtikrinimo būdais. Perkančioji organizacija, atlikdama viešąjį pirkimą
+elektroninėmis priemonėmis, gali nustatyti, kad pasiūlymo galiojimo ir pirkimo
+sutarties įvykdymo užtikrinimas pateikiamas elektroniniu būdu.
 2. Perkančioji organizacija negali atmesti pasiūlymo
 galiojimo užtikrinimo ir pirkimo sutarties įvykdymo užtikrinimo remdamasi tuo,
 kad šiuos užtikrinimus suteikė ne Lietuvos Respublikos ūkio subjektas, jeigu
@@ -1944,44 +2196,43 @@ vykdė.
 Straipsnio
 pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
-[Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22,
-Žin., 2009, Nr. 93-3986 (2009-08-04)
+[Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22, Žin., 2009, Nr. 93-3986 (2009-08-04)
 
 31 straipsnis. Vokų su pasiūlymais atplėšimas
-1. Vokai su
-pasiūlymais atplėšiami Komisijos posėdyje. Posėdis vyksta pirkimo dokumentuose
-nurodytoje vietoje, prasideda nurodytą dieną, valandą ir minutę. Pradinis susipažinimas
-su elektroninėmis priemonėmis gautais pasiūlymais pagal šį įstatymą
-prilyginamas vokų atplėšimui. Posėdžio diena ir valanda turi sutapti su
-pasiūlymų pateikimo termino pabaiga. Pakeitus terminą, atitinkamai turi būti
-pakeistas ir vokų su pasiūlymais atplėšimo laikas. Nustatytu laiku turi būti
-atplėšti visi vokai su pasiūlymais, gauti nepasibaigus jų pateikimo terminui.
-Vokų atplėšimo procedūroje, išskyrus atvejus, kai pirkimas atliekamas derybų ar
-konkurencinio dialogo būdu, turi teisę dalyvauti visi pasiūlymus pateikę
-tiekėjai arba jų atstovai. Derybų atveju vokų su galutinėmis tiekėjų siūlomomis
-kainomis ir galutiniais techniniais duomenimis atplėšimo procedūroje turi teisę
-dalyvauti visi derybose dalyvavę tiekėjai arba jų atstovai.
-2. Jeigu perkančioji
-organizacija pasiūlymus vertina pagal ekonomiškai naudingiausio pasiūlymo
-vertinimo kriterijų, vokai su pasiūlymais (išskyrus derybų atvejį) turi būti
-atplėšiami dviejuose Komisijos posėdžiuose. Pirmame posėdyje atplėšiami tik tie
-vokai, kuriuose yra pateikti techniniai pasiūlymo duomenys ir kita informacija
-bei dokumentai, antrame posėdyje – vokai, kuriuose nurodytos kainos. Antras
-posėdis gali įvykti tik tada, kai perkančioji organizacija patikrina, ar
-pateiktų pasiūlymų techniniai duomenys ir tiekėjų kvalifikacija atitinka
-pirkimo dokumentuose keliamus reikalavimus, ir pagal pirkimo dokumentuose
-nustatytus reikalavimus įvertina pasiūlymų techninius duomenis, o šio įstatymo
-nustatytais atvejais – ir tiekėjų kvalifikaciją. Apie šio patikrinimo ir
-įvertinimo rezultatus perkančioji organizacija privalo raštu pranešti visiems
-tiekėjams, kartu nurodyti antro vokų su pasiūlymais atplėšimo posėdžio laiką ir
-vietą. Jeigu perkančioji organizacija, patikrinusi ir įvertinusi pirmame voke
-tiekėjo pateiktus duomenis, atmeta jo pasiūlymą, neatplėštas vokas su pasiūlyta
-kaina saugomas kartu su kitais tiekėjo pateiktais dokumentais šio įstatymo 21
-straipsnyje nustatyta tvarka.
+1. Vokai su pasiūlymais
+atplėšiami Komisijos posėdyje. Posėdis vyksta pirkimo dokumentuose nurodytoje
+vietoje, prasideda nurodytą dieną, valandą ir minutę. Pradinis susipažinimas su
+elektroninėmis priemonėmis gautais pasiūlymais pagal šį įstatymą prilyginamas
+vokų atplėšimui. Posėdžio diena ir valanda turi sutapti su pasiūlymų pateikimo
+termino pabaiga. Pakeitus terminą, atitinkamai turi būti pakeistas ir vokų su
+pasiūlymais atplėšimo laikas. Nustatytu laiku turi būti atplėšti visi vokai su
+pasiūlymais, gauti nepasibaigus jų pateikimo terminui. Vokų atplėšimo
+procedūroje, išskyrus atvejus, kai pirkimas atliekamas derybų ar konkurencinio
+dialogo būdu, turi teisę dalyvauti visi pasiūlymus pateikę tiekėjai arba jų
+atstovai. Derybų atveju vokų su galutinėmis tiekėjų siūlomomis kainomis ir
+galutiniais techniniais duomenimis atplėšimo procedūroje turi teisę dalyvauti
+visi derybose dalyvavę tiekėjai arba jų atstovai.
+2. Jeigu
+perkančioji organizacija pasiūlymus vertina pagal ekonomiškai naudingiausio
+pasiūlymo vertinimo kriterijų, vokai su pasiūlymais (išskyrus derybų atvejį)
+turi būti atplėšiami dviejuose Komisijos posėdžiuose. Pirmame posėdyje
+atplėšiami tik tie vokai, kuriuose yra pateikti techniniai pasiūlymo duomenys
+ir kita informacija bei dokumentai, antrame posėdyje – vokai, kuriuose
+nurodytos kainos. Antras posėdis gali įvykti tik tada, kai perkančioji
+organizacija patikrina, ar pateiktų pasiūlymų techniniai duomenys ir tiekėjų
+kvalifikacija atitinka pirkimo dokumentuose keliamus reikalavimus, ir pagal
+pirkimo dokumentuose nustatytus reikalavimus įvertina pasiūlymų techninius
+duomenis, o šio įstatymo nustatytais atvejais – ir tiekėjų kvalifikaciją. Apie
+šio patikrinimo ir įvertinimo rezultatus perkančioji organizacija privalo raštu
+pranešti visiems tiekėjams, kartu nurodyti antro vokų su pasiūlymais atplėšimo
+posėdžio laiką ir vietą. Jeigu perkančioji organizacija, patikrinusi ir
+įvertinusi pirmame voke tiekėjo pateiktus duomenis, atmeta jo pasiūlymą,
+neatplėštas vokas su pasiūlyta kaina saugomas kartu su kitais tiekėjo pateiktais
+dokumentais šio įstatymo 21 straipsnyje nustatyta tvarka.
 3. Vokus
-atplėšia vienas iš Komisijos narių pasiūlymus pateikusių ir dalyvaujančių Komisijos
-posėdyje tiekėjų ar jų atstovų akivaizdoje. Vokai atplėšiami ir tuo atveju, jei
-į šį posėdį tiekėjas ar jo atstovas neatvyksta.
+atplėšia vienas iš Komisijos narių pasiūlymus pateikusių ir dalyvaujančių
+Komisijos posėdyje tiekėjų ar jų atstovų akivaizdoje. Vokai atplėšiami ir tuo
+atveju, jei į šį posėdį tiekėjas ar jo atstovas neatvyksta.
 4. Atplėšus
 voką, pasiūlymo paskutinio lapo antrojoje pusėje pasirašo posėdyje
 dalyvaujantys Komisijos nariai. Ši nuostata netaikoma, kai pasiūlymas
@@ -2012,10 +2263,10 @@ mažiausios kainos kriterijų, vokų su pasiūlymais atplėšimo procedūroje
 dalyvaujantiems tiekėjams ar jų atstovams skelbiamas pasiūlymą pateikusio
 tiekėjo pavadinimas, pasiūlyme nurodyta kaina ir pranešama, ar yra pateiktas
 pasiūlymo galiojimo užtikrinimas (jei jo reikalaujama), ar pateiktas
-pasiūlymas yra susiūtas, sunumeruotas ir paskutinio lapo antrojoje pusėje patvirtintas
-tiekėjo ar jo įgalioto asmens parašu, ar nurodytas įgalioto asmens vardas,
-pavardė, pareigos ir pasiūlymą sudarančių lapų skaičius. Tuo atveju, kai
-pasiūlyme nurodyta kaina, išreikšta skaičiais, neatitinka kainos, nurodytos
+pasiūlymas yra susiūtas, sunumeruotas ir paskutinio lapo antrojoje pusėje
+patvirtintas tiekėjo ar jo įgalioto asmens parašu, ar nurodytas įgalioto asmens
+vardas, pavardė, pareigos ir pasiūlymą sudarančių lapų skaičius. Tuo atveju,
+kai pasiūlyme nurodyta kaina, išreikšta skaičiais, neatitinka kainos, nurodytos
 žodžiais, teisinga laikoma kaina, nurodyta žodžiais.
 9. Jeigu
 pirkimas susideda iš atskirų dalių, vokų su pasiūlymais, kuriuose nurodomos
@@ -2112,9 +2363,9 @@ straipsnis. Sąlygos, draudžiančios ir ribojančios tiekėjų dalyvavimą pirk
 1. Perkančioji organizacija atmeta paraiškas ir
 pasiūlymus, jei tiekėjas, kuris yra fizinis asmuo, arba tiekėjo, kuris yra
 juridinis asmuo, vadovas ar ūkinės bendrijos tikrasis narys (nariai), turintis
-(turintys) teisę juridinio asmens vardu sudaryti sandorį, ar buhalteris
-(buhalteriai) ar kitas (kiti) asmuo (asmenys), turintis (turintys) teisę
-surašyti ir pasirašyti tiekėjo apskaitos dokumentus, turi neišnykusį ar nepanaikintą
+(turintys) teisę juridinio asmens vardu sudaryti sandorį, ar buhalteris (buhalteriai)
+ar kitas (kiti) asmuo (asmenys), turintis (turintys) teisę surašyti ir
+pasirašyti tiekėjo apskaitos dokumentus, turi neišnykusį ar nepanaikintą
 teistumą arba dėl tiekėjo (juridinio asmens) per pastaruosius 5 metus buvo
 priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už dalyvavimą
 nusikalstamame susivienijime, jo organizavimą ar vadovavimą jam, už
@@ -2147,38 +2398,21 @@ nuosavybei, turtinėms teisėms ir turtiniams interesams, intelektinei ar
 pramoninei nuosavybei, ekonomikai ir verslo tvarkai, finansų sistemai,
 valstybės tarnybai ir viešiesiems interesams, išskyrus šio straipsnio 1 dalyje
 išvardytas veikas;
-
-4 punkto redakcija iki 2011-08-21
-4) yra
-padaręs rimtą profesinį pažeidimą, kurį perkančioji organizacija gali įrodyti
-bet kokiomis teisėtomis priemonėmis. Šiame punkte vartojama sąvoka „profesinis
-pažeidimas“ suprantama kaip konkurencijos, darbo, darbuotojų saugos ir
-sveikatos, aplinkosaugos teisės aktų pažeidimas, už kurį tiekėjui, kuris yra
-fizinis asmuo, yra paskirta administracinė nuobauda, o tiekėjui, kuris yra
-juridinis asmuo, – ekonominė sankcija, nustatyta Lietuvos Respublikos
-įstatymuose, kai nuo sprendimo, kuriuo buvo paskirta ši sankcija, įsiteisėjimo
-dienos praėjo mažiau kaip vieni metai. Jeigu pirkime dalyvaujantis tiekėjas,
-kuris yra juridinis asmuo, pažeidė Lietuvos Respublikos konkurencijos įstatymo
-5 straipsnį, toks pažeidimas pagal šį punktą laikomas profesiniu, jeigu nuo
-sprendimo paskirti Lietuvos Respublikos konkurencijos įstatyme nustatytą ekonominę
-sankciją įsiteisėjimo dienos praėjo mažiau kaip 3 metai;
-4 punkto redakcija nuo 2011-08-21
 4) yra
 padaręs rimtą profesinį pažeidimą, kurį perkančioji organizacija gali įrodyti
 bet kokiomis teisėtomis priemonėmis. Šiame punkte vartojama sąvoka „profesinis
 pažeidimas“ suprantama kaip profesinės etikos pažeidimas, kai nuo tiekėjo
 pripažinimo nesilaikančiu profesinės etikos normų momento praėjo mažiau kaip
 vieni metai, arba kaip konkurencijos, darbo, darbuotojų saugos ir sveikatos,
-aplinkosaugos teisės aktų pažeidimas, už kurį tiekėjui, kuris yra fizinis
-asmuo, yra paskirta administracinė nuobauda, o tiekėjui, kuris yra juridinis
-asmuo, – ekonominė sankcija, nustatyta Lietuvos Respublikos įstatymuose, kai
-nuo sprendimo, kuriuo buvo paskirta ši sankcija, įsiteisėjimo dienos praėjo
-mažiau kaip vieni metai. Jeigu pirkime dalyvaujantis tiekėjas, kuris yra
-juridinis asmuo, pažeidė Lietuvos Respublikos konkurencijos įstatymo 5
-straipsnį, toks pažeidimas pagal šį punktą laikomas profesiniu, jeigu nuo
-sprendimo paskirti Lietuvos Respublikos konkurencijos įstatyme nustatytą
-ekonominę sankciją įsiteisėjimo dienos praėjo mažiau kaip 3 metai;
-
+aplinkosaugos teisės aktų pažeidimas, už kurį tiekėjui, kuris yra fizinis asmuo,
+yra paskirta administracinė nuobauda, o tiekėjui, kuris yra juridinis asmuo, –
+ekonominė sankcija, nustatyta Lietuvos Respublikos įstatymuose, kai nuo
+sprendimo, kuriuo buvo paskirta ši sankcija, įsiteisėjimo dienos praėjo mažiau
+kaip vieni metai. Jeigu pirkime dalyvaujantis tiekėjas, kuris yra juridinis
+asmuo, pažeidė Lietuvos Respublikos konkurencijos įstatymo 5 straipsnį, toks
+pažeidimas pagal šį punktą laikomas profesiniu, jeigu nuo sprendimo paskirti
+Lietuvos Respublikos konkurencijos įstatyme nustatytą ekonominę sankciją
+įsiteisėjimo dienos praėjo mažiau kaip 3 metai;
 5) nėra įvykdęs įsipareigojimų, susijusių su
 socialinio draudimo įmokų mokėjimu pagal šalies, kurioje jis registruotas, ar
 šalies, kurioje yra perkančioji organizacija, reikalavimus;
@@ -2187,15 +2421,12 @@ mokėjimu pagal šalies, kurioje jis registruotas, ar šalies, kurioje yra
 perkančioji organizacija, reikalavimus;
 7) apie nustatytų reikalavimų atitikimą yra pateikęs
 melagingą informaciją, kurią perkančioji organizacija gali įrodyti bet kokiomis
-teisėtomis priemonėmis.
-
-Papildyta 8 punktu nuo 2011-08-01
+teisėtomis priemonėmis;
 8) yra baustas už leidimą dirbti nelegalų darbą, jeigu
 nuo administracinės nuobaudos paskyrimo praėjo mažiau kaip vieni metai, arba
 tiekėjas, kuris yra fizinis asmuo, turi neišnykusį ar nepanaikintą teistumą,
 arba dėl tiekėjo, kuris yra juridinis asmuo, per pastaruosius 5 metus yra
 įsiteisėjęs apkaltinamasis teismo nuosprendis.
-
 3. Perkančioji organizacija pirkimo dokumentuose
 reikalaudama, kad tiekėjas įrodytų, jog šio straipsnio 1 dalyje ir 2 dalies 1,
 2, 3, 5 ir 6 punktuose nustatytų aplinkybių nėra, kaip pakankamą įrodymą priima
@@ -2209,23 +2440,6 @@ tiekėjo tinkamumo, ji turi teisę kreiptis į kompetentingas institucijas, kad
 gautų visą reikiamą informaciją. Jei reikalinga informacija yra susijusi su
 tiekėju iš kitos valstybės narės nei perkančioji organizacija, ji gali kreiptis
 į atitinkamas tos valstybės narės kompetentingas institucijas.
-
-5 dalies redakcija iki 2011-08-01
-5. Jeigu
-tiekėjas negali pateikti šio straipsnio 3 dalyje nurodytų dokumentų, nes
-atitinkamoje šalyje tokie dokumentai neišduodami arba toje šalyje išduodami
-dokumentai neapima visų šio straipsnio 1 dalyje ir 2 dalies 1, 2 ar 3
-punkte keliamų klausimų, jie gali būti pakeisti priesaikos deklaracija arba
-šalyse, kuriose ji netaikoma, – oficialia tiekėjo deklaracija, kurią jis yra
-pateikęs kompetentingai teisinei arba administracinei institucijai, notarui
-arba kompetentingai profesinei ar prekybos organizacijai savo kilmės šalyje
-arba šalyje, iš kurios jis atvyko, o šio straipsnio 2 dalies
-1 punkte nurodytais atvejais, kai tiekėjas su kreditoriais nėra sudaręs
-taikos sutarties, sustabdęs ar apribojęs veiklos, šio straipsnio 2 dalies 2
-punkte nurodytu atveju, kai nesiekiama priverstinio likvidavimo procedūros ar
-susitarimo su kreditoriais, ir šio straipsnio 2 dalies 4 punkte nurodytu atveju
-– ir laisvos formos tiekėjo deklaracija.
-5 dalies redakcija nuo 2011-08-01
 5. Jeigu
 tiekėjas negali pateikti šio straipsnio 3 dalyje nurodytų dokumentų, nes
 atitinkamoje šalyje tokie dokumentai neišduodami arba toje šalyje išduodami
@@ -2240,7 +2454,6 @@ taikos sutarties, sustabdęs ar apribojęs veiklos, šio straipsnio 2 dalies 2
 punkte nurodytu atveju, kai nesiekiama priverstinio likvidavimo procedūros ar
 susitarimo su kreditoriais, ir šio straipsnio 2 dalies 4 ir 8 punktuose
 nurodytais atvejais – ir laisvos formos tiekėjo deklaracija.
-
 6. Viešųjų pirkimų tarnyba privalo sudaryti Lietuvos
 Respublikos įmonių ir institucijų, kompetentingų išduoti šio straipsnio 3
 dalyje nurodytus dokumentus, sąrašą ir pateikti Europos Komisijai. Viešųjų
@@ -2251,8 +2464,7 @@ pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 [Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22, Žin., 2009, Nr. 93-3986 (2009-08-04)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
-[Nr. XI-1494](../../pakeitimai/2011/XI-1494.md), 2011-06-21,
-Žin., 2011, Nr. 85-4137 (2011-07-13)
+[Nr. XI-1494](../../pakeitimai/2011/XI-1494.md), 2011-06-21, Žin., 2011, Nr. 85-4137 (2011-07-13)
 
 34 straipsnis. Kandidatų ir dalyvių teisė verstis veikla
 1. Perkančioji organizacija turi teisę pirkimo
@@ -2274,12 +2486,12 @@ dokumentuose nustatyti kandidatų ir dalyvių ekonominės ir finansinės būklė
 reikalavimus ir prašyti pateikti šiuos (vieną ar kelis) ekonominę ir finansinę
 kandidato ar dalyvio būklę apibūdinančius dokumentus:
 1)
-atitinkamas banko pažymas arba, jei reikia, atitinkamus įrodymus, kad kandidatas
-ar dalyvis yra apsidraudęs nuo profesinės rizikos;
+atitinkamas banko pažymas arba, jei reikia, atitinkamus įrodymus, kad
+kandidatas ar dalyvis yra apsidraudęs nuo profesinės rizikos;
 2) paskutinių finansinių metų įmonės balansą ar jo
 išrašą, jei šalyje, kurioje registruotas ūkio subjektas, įstatymai reikalauja skelbti balansą;
-3) daugiausia paskutinių 3 finansinių metų, o jeigu įmonė
-įregistruota ar veiklą atitinkamoje srityje pradėjo vėliau, – nuo įmonės
+3) daugiausia paskutinių 3 finansinių metų, o jeigu
+įmonė įregistruota ar veiklą atitinkamoje srityje pradėjo vėliau, – nuo įmonės
 įregistravimo ar veiklos su pirkimu susijusioje srityje pradžios kandidato ar
 dalyvio įmonės pažymą apie visos veiklos pajamas ar, jei reikia, pažymą
 apie pajamas, gautas iš konkrečios veiklos, su kuria susijęs atliekamas
@@ -2293,8 +2505,8 @@ organizacijos keliamus reikalavimus.
 3. Jeigu
 kandidatas ar dalyvis dėl pateisinamų priežasčių negali pateikti perkančiosios
 organizacijos pirkimo dokumentuose nurodytų dokumentų, jis turi teisę pateikti
-kitokius perkančiajai organizacijai priimtinus dokumentus, kurie patvirtintų,
-kad jo ekonominė ar finansinė būklė atitinka keliamus reikalavimus.
+kitokius perkančiajai organizacijai priimtinus dokumentus, kurie patvirtintų, kad
+jo ekonominė ar finansinė būklė atitinka keliamus reikalavimus.
 
 36 straipsnis. Kandidatų ir dalyvių techninis ir
 profesinis pajėgumas
@@ -2328,11 +2540,11 @@ ir priemonių, naudojamų kokybei
 užtikrinti, ir galimybių atlikti studijas ir tyrimus aprašymą;
 5) jeigu reikalingos prekės ar paslaugos yra
 sudėtingos arba jeigu jos išimtiniais atvejais skirtos ypatingiems tikslams, –
-patikrinti kandidato ar dalyvio prekių gamybos pajėgumų ar paslaugų teikimo
-technines galimybes ir, jei reikia, galimybes atlikti mokslo darbus ir
-mokslinius tyrimus bei jo turimas priemones kokybei įvertinti, kuriomis jis
-naudosis. Tikrina perkančioji organizacija arba jos vardu šalies, kurioje
-registruotas kandidatas ar dalyvis, kompetentinga oficiali institucija;
+patikrinti kandidato ar dalyvio prekių gamybos pajėgumų ar paslaugų teikimo technines
+galimybes ir, jei reikia, galimybes atlikti mokslo darbus ir mokslinius tyrimus
+bei jo turimas priemones kokybei įvertinti, kuriomis jis naudosis. Tikrina
+perkančioji organizacija arba jos vardu šalies, kurioje registruotas kandidatas
+ar dalyvis, kompetentinga oficiali institucija;
 6) paslaugų teikėjo ar rangovo personalo ir (ar) jų vadovaujančio personalo, ypač asmenų,
 atsakingų už paslaugų teikimą ar darbų atlikimą, išsilavinimo
 ir profesinės kvalifikacijos apibūdinimą;
@@ -2349,15 +2561,15 @@ paslaugų teikėjas ketina pasitelkti subteikėjus;
 11) prekių
 pavyzdžius, aprašymus, nuotraukas, kurių autentiškumą perkančiosios
 organizacijos pageidavimu kandidatas ar dalyvis turi patvirtinti;
-12) oficialių kokybės kontrolės institucijų ar pripažintą
-kompetenciją turinčių agentūrų išduotas pažymas, kurios liudija, kad prekių
-kokybė tiksliai atitinka nurodytas specifikacijas ir standartus. Perkančioji
+12) oficialių kokybės kontrolės institucijų ar
+pripažintą kompetenciją turinčių agentūrų išduotas pažymas, kurios liudija, kad
+prekių kokybė tiksliai atitinka nurodytas specifikacijas ir standartus. Perkančioji
 organizacija turi pripažinti valstybėse narėse akredituotų kompetentingų
 įstaigų išduotas prekių, paslaugų ar darbų kokybę patvirtinančias pažymas.
 2. Perkant prekes, kurias numatoma atvežti į vietą ir
 įrengti, tiekėjo sugebėjimai suteikti tokias paslaugas arba atlikti įrengimo
-bei kitus darbus gali būti įvertinti atsižvelgiant pirmiausia į jo kvalifikaciją,
-našumą, patirtį ir patikimumą.
+bei kitus darbus gali būti įvertinti atsižvelgiant pirmiausia į jo
+kvalifikaciją, našumą, patirtį ir patikimumą.
 
 37 straipsnis. Kokybės vadybos ir aplinkos apsaugos
 vadybos standartai
@@ -2390,13 +2602,13 @@ pakeitimai:
 
 38
 straipsnis. Oficialūs patvirtintų tiekėjų sąrašai
-1. Siekiant operatyviau įvertinti, ar tiekėjų
-kvalifikacija atitinka nustatytus reikalavimus, gali būti sudaryti oficialūs
-patvirtintų prekių tiekėjų, paslaugų teikėjų ar rangovų, atitinkančių
-kvalifikacijos reikalavimus, sąrašai. Oficialius patvirtintų tiekėjų sąrašus
-sudaro Lietuvos Respublikos Vyriausybės paskirta kompetentinga institucija
-(institucijos). Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija
-tvirtina tiekėjų įrašymo į oficialius sąrašus taisykles.
+1. Siekiant operatyviau įvertinti, ar tiekėjų kvalifikacija
+atitinka nustatytus reikalavimus, gali būti sudaryti oficialūs patvirtintų
+prekių tiekėjų, paslaugų teikėjų ar rangovų, atitinkančių kvalifikacijos
+reikalavimus, sąrašai. Oficialius patvirtintų tiekėjų sąrašus sudaro Lietuvos
+Respublikos Vyriausybės paskirta kompetentinga institucija (institucijos).
+Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija tvirtina tiekėjų
+įrašymo į oficialius sąrašus taisykles.
 2. Tiekėjų įregistravimo į
 oficialius patvirtintų tiekėjų sąrašus reikalavimai nustatomi vadovaujantis šio
 įstatymo 33 straipsnio 1 dalies, 33 straipsnio 2 dalies 1–4 ir 7 punktų, 34,
@@ -2427,10 +2639,10 @@ pirkimo procedūrose, būtų registruoti oficialiuose sąrašuose. Perkančioji
 organizacija pripažįsta kompetentingos institucijos išduotą pažymą, taip pat
 kitų valstybių narių kompetentingų institucijų išduotas lygiavertes pažymas ir
 be pagrindo negali jomis abejoti. Tiekėjas taip pat gali pateikti ir kitus
-dokumentus, įrodančius, kad jo kvalifikacija atitinka perkančiosios organizacijos
-nustatytus reikalavimus.
-7. Šio straipsnio 1 dalyje nurodytos institucijos
-praneša savo adresus Europos Komisijai ir valstybėms narėms.
+dokumentus, įrodančius, kad jo kvalifikacija atitinka perkančiosios
+organizacijos nustatytus reikalavimus.
+7. Šio straipsnio 1 dalyje nurodytos institucijos praneša
+savo adresus Europos Komisijai ir valstybėms narėms.
 Straipsnio
 pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008,
@@ -2441,23 +2653,23 @@ Nr. 81-3179 (2008-07-17)
 39 straipsnis.
 Pasiūlymų vertinimas ir palyginimas
 1. Perkančioji organizacija gali prašyti, kad dalyviai
-paaiškintų savo pasiūlymus, tačiau ji negali prašyti, siūlyti arba leisti
-pakeisti pasiūlymo, pateikto atviro ar riboto konkurso metu, ar galutinio
-pasiūlymo, pateikto konkurencinio dialogo metu, esmės – pakeisti kainą arba
-padaryti kitų pakeitimų, dėl kurių pirkimo dokumentų reikalavimų neatitinkantis
-pasiūlymas taptų atitinkantis pirkimo dokumentų reikalavimus. Perkančioji
-organizacija, pasiūlymų vertinimo metu radusi pasiūlyme nurodytos kainos
-apskaičiavimo klaidų, privalo paprašyti dalyvių per jos nurodytą terminą
-ištaisyti pasiūlyme pastebėtas aritmetines klaidas, nekeičiant vokų su
-pasiūlymais atplėšimo posėdžio metu paskelbtos kainos. Taisydamas pasiūlyme
-nurodytas aritmetines klaidas, dalyvis neturi teisės atsisakyti kainos
-sudedamųjų dalių arba papildyti kainą naujomis dalimis. Jei dalyvis per
-perkančiosios organizacijos nurodytą terminą neištaiso aritmetinių klaidų ir
-(ar) nepaaiškina pasiūlymo, jo pasiūlymas atmetamas kaip neatitinkantis pirkimo
-dokumentuose nustatytų reikalavimų. Atliekant pirkimą derybų būdu,
-galima derėtis dėl kainos ir kitų pasiūlymo sąlygų, tačiau negalima keisti
-galutinio derybų rezultato, užfiksuoto derybų protokoluose ar po derybų
-pateiktuose galutiniuose pasiūlymuose.
+paaiškintų savo pasiūlymus, tačiau ji negali prašyti, siūlyti arba leisti pakeisti
+pasiūlymo, pateikto atviro ar riboto konkurso metu, ar galutinio pasiūlymo,
+pateikto konkurencinio dialogo metu, esmės – pakeisti kainą arba padaryti kitų
+pakeitimų, dėl kurių pirkimo dokumentų reikalavimų neatitinkantis pasiūlymas
+taptų atitinkantis pirkimo dokumentų reikalavimus. Perkančioji organizacija,
+pasiūlymų vertinimo metu radusi pasiūlyme nurodytos kainos apskaičiavimo
+klaidų, privalo paprašyti dalyvių per jos nurodytą terminą ištaisyti pasiūlyme
+pastebėtas aritmetines klaidas, nekeičiant vokų su pasiūlymais atplėšimo
+posėdžio metu paskelbtos kainos. Taisydamas pasiūlyme nurodytas aritmetines
+klaidas, dalyvis neturi teisės atsisakyti kainos sudedamųjų dalių arba
+papildyti kainą naujomis dalimis. Jei dalyvis per perkančiosios organizacijos nurodytą
+terminą neištaiso aritmetinių klaidų ir (ar) nepaaiškina pasiūlymo, jo
+pasiūlymas atmetamas kaip neatitinkantis pirkimo dokumentuose nustatytų
+reikalavimų. Atliekant pirkimą derybų būdu, galima derėtis dėl kainos ir
+kitų pasiūlymo sąlygų, tačiau negalima keisti galutinio derybų rezultato,
+užfiksuoto derybų protokoluose ar po derybų pateiktuose galutiniuose
+pasiūlymuose.
 2. Perkančioji organizacija pasiūlymą turi atmesti,
 jeigu:
 1) paraišką arba pasiūlymą pateikęs tiekėjas
@@ -2484,11 +2696,11 @@ datos, pristatymo laiko arba užbaigimo laiko, arba
 2) mažiausios kainos.
 5. Šio
 straipsnio 4 dalies 1 punkte nurodytu atveju perkančioji organizacija nurodo
-pirkimo dokumentuose kiekvienam ekonomiškai
-naudingiausiam pasiūlymui nustatyti pasirinkto kriterijaus lyginamąjį svorį.
+pirkimo dokumentuose kiekvienam ekonomiškai naudingiausiam pasiūlymui nustatyti
+pasirinkto kriterijaus lyginamąjį svorį.
 Kriterijų lyginamasis svoris gali būti išreikštas konkrečiu dydžiu arba
-nustatant intervalą, į kurį patenka kiekviena kriterijui priskiriama reikšmė. Tais atvejais, kai dėl pirkimo objekto ypatybių
-neįmanoma nustatyti kriterijų lyginamojo svorio, perkančioji organizacija turi
+nustatant intervalą, į kurį patenka kiekviena kriterijui priskiriama reikšmė.
+Tais atvejais, kai dėl pirkimo objekto ypatybių neįmanoma nustatyti kriterijų lyginamojo svorio, perkančioji organizacija turi
 nurodyti pirkimo dokumentuose taikomų kriterijų svarbos eiliškumą mažėjančia
 tvarka.
 6. Jeigu perkančioji organizacija pasiūlymus vertina
@@ -2499,18 +2711,18 @@ atsižvelgdama į pasiūlymo kainą, atlikti bendrą pasiūlymo įvertinimą.
 7. Perkančioji organizacija, norėdama priimti sprendimą sudaryti
 pirkimo sutartį, turi pagal pirkimo dokumentuose nustatytus vertinimo
 kriterijus ir tvarką nedelsdama įvertinti pateiktus dalyvių pasiūlymus, šio
-įstatymo 32 straipsnio 8 dalyje nustatytu atveju patikrinti tiekėjo, kurio
-pasiūlymas pagal vertinimo rezultatus gali būti pripažintas laimėjusiu,
-atitiktį minimaliems kvalifikaciniams reikalavimams, nustatyti pasiūlymų eilę
-(išskyrus atvejus, kai pasiūlymą pateikti kviečiamas tik vienas tiekėjas arba
-pasiūlymą pateikia tik vienas tiekėjas) ir laimėjusį pasiūlymą. Pasiūlymų eilė
-nustatoma ekonominio naudingumo mažėjimo arba kainų didėjimo tvarka. Tais
-atvejais, kai taikomas ekonomiškai naudingiausio pasiūlymo vertinimo kriterijus
-ir kelių tiekėjų pasiūlymų ekonominis naudingumas yra vienodas arba kai
-pasiūlymų vertinimo kriterijus yra pasiūlyta mažiausia kaina ir keli pasiūlymai
-pateikiami vienodomis kainomis, sudarant pasiūlymų eilę pirmesnis į šią eilę įrašomas
-tiekėjas, kurio vokas su pasiūlymais įregistruotas ar pasiūlymas elektroninėmis
-priemonėmis pateiktas anksčiausiai.
+įstatymo 32 straipsnio 8 dalyje nustatytu atveju patikrinti tiekėjo, kurio pasiūlymas
+pagal vertinimo rezultatus gali būti pripažintas laimėjusiu, atitiktį
+minimaliems kvalifikaciniams reikalavimams, nustatyti pasiūlymų eilę (išskyrus
+atvejus, kai pasiūlymą pateikti kviečiamas tik vienas tiekėjas arba pasiūlymą
+pateikia tik vienas tiekėjas) ir laimėjusį pasiūlymą. Pasiūlymų eilė nustatoma
+ekonominio naudingumo mažėjimo arba kainų didėjimo tvarka. Tais atvejais, kai
+taikomas ekonomiškai naudingiausio pasiūlymo vertinimo kriterijus ir kelių
+tiekėjų pasiūlymų ekonominis naudingumas yra vienodas arba kai pasiūlymų
+vertinimo kriterijus yra pasiūlyta mažiausia kaina ir keli pasiūlymai
+pateikiami vienodomis kainomis, sudarant pasiūlymų eilę pirmesnis į šią eilę
+įrašomas tiekėjas, kurio vokas su pasiūlymais įregistruotas ar pasiūlymas
+elektroninėmis priemonėmis pateiktas anksčiausiai.
 8. Perkančioji organizacija, vadovaudamasi šio straipsnio 4 dalyje
 nurodytais pasiūlymų vertinimo kriterijais ir atsižvelgdama į šio įstatymo 26,
 40 straipsnių reikalavimus, laimėjusiu pripažįsta pasiūlymą iš tų pasiūlymų,
@@ -2531,11 +2743,11 @@ Nr. 93-3986 (2009-08-04)
 40 straipsnis. Neįprastai maža pasiūlyta kaina
 1. Jeigu
 pateiktame pasiūlyme nurodyta prekių, paslaugų ar darbų kaina yra neįprastai
-maža, perkančioji organizacija privalo pareikalauti, kad dalyvis pagrįstų siūlomą
-kainą, o jeigu dalyvis nepateikia tinkamų kainos pagrįstumo įrodymų, pasiūlymą
-privalo atmesti. Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija
-turi teisę apibrėžti pasiūlyme nurodytos prekių, paslaugų ar darbų neįprastai
-mažos kainos sąvoką.
+maža, perkančioji organizacija privalo pareikalauti, kad dalyvis pagrįstų
+siūlomą kainą, o jeigu dalyvis nepateikia tinkamų kainos pagrįstumo įrodymų,
+pasiūlymą privalo atmesti. Lietuvos Respublikos Vyriausybė ar jos įgaliota
+institucija turi teisę apibrėžti pasiūlyme nurodytos prekių, paslaugų ar darbų
+neįprastai mažos kainos sąvoką.
 2. Perkančioji organizacija, siekdama, kad neįprastai
 mažos kainos būtų pagrįstos, raštu kreipiasi į tokią kainą pasiūliusį
 dalyvį ir prašo pateikti, jos manymu, reikalingas pasiūlymo detales, kainos
@@ -2576,9 +2788,9 @@ sprendimą dėl leidimo dalyvauti dinaminėje pirkimo sistemoje, pateikia šio
 straipsnio 2 dalyje nurodytos atitinkamos informacijos, kuri dar nebuvo
 pateikta pirkimo procedūros metu, santrauką ir nurodo nustatytą pasiūlymų eilę,
 laimėjusį pasiūlymą, tikslų atidėjimo terminą. Perkančioji organizacija taip
-pat turi nurodyti priežastis, dėl kurių buvo priimtas sprendimas nesudaryti
-pirkimo sutarties ar preliminariosios sutarties, pradėti pirkimą ar dinaminę
-pirkimų sistemą iš naujo.
+pat turi nurodyti priežastis, dėl kurių buvo priimtas sprendimas nesudaryti pirkimo
+sutarties ar preliminariosios sutarties, pradėti pirkimą ar dinaminę pirkimų
+sistemą iš naujo.
 2. Perkančioji organizacija, gavusi kandidato ar
 dalyvio raštu pateiktą prašymą, turi nedelsdama, ne vėliau kaip per 15 dienų
 nuo prašymo gavimo dienos, nurodyti:
@@ -2758,8 +2970,8 @@ kiek mažiausia ir, jei reikia, kiek daugiausia kandidatų bus pakviesta pateikt
 pasiūlymus ir kokie yra kandidatų kvalifikacinės atrankos kriterijai ir tvarka.
 2.
 Perkančioji organizacija, nustatydama atrenkamų kandidatų skaičių,
-kvalifikacinės atrankos kriterijus ar tvarką, privalo laikytis visų šių
-reikalavimų:
+kvalifikacinės atrankos kriterijus ar tvarką, privalo laikytis visų šių reikalavimų:
+
 1) turi būti
 užtikrinta reali konkurencija;
 2)
@@ -2843,8 +3055,8 @@ dialogas
 50 straipsnis. Konkurencinio dialogo sąlygos
 1. Jeigu
 perkančioji organizacija mano, kad ypač sudėtingų pirkimų neįmanoma atlikti
-atviro arba riboto konkurso būdu, tokiems pirkimams atlikti ji gali taikyti
-konkurencinį dialogą, kai yra bent viena iš šių sąlygų:
+atviro arba riboto konkurso būdu, tokiems pirkimams atlikti ji gali taikyti konkurencinį
+dialogą, kai yra bent viena iš šių sąlygų:
 1) pagal šio įstatymo 25 straipsnio 3 dalies 2, 3 ir 4
 punktų nuostatas negalima objektyviai nustatyti pirkimo objekto techninių
 reikalavimų, kurie tenkintų perkančiosios organizacijos poreikius arba tikslus;
@@ -2895,8 +3107,8 @@ dokumente, ir pasirenka ekonomiškai naudingiausią pasiūlymą. Perkančioji
 organizacija gali prašyti ekonomiškai naudingiausią pasiūlymą pateikusio
 tiekėjo paaiškinti pasiūlymo aspektus arba patvirtinti pasiūlyme pateiktus
 įsipareigojimus su sąlyga, kad dėl to nebus pakeisti esminiai pasiūlymo ar
-kvietimo pateikti pasiūlymą reikalavimai ir tai nesukels pavojaus iškreipti konkurenciją
-ar neturės įtakos diskriminacijai atsirasti.
+kvietimo pateikti pasiūlymą reikalavimai ir tai nesukels pavojaus iškreipti
+konkurenciją ar neturės įtakos diskriminacijai atsirasti.
 7.
 Perkančioji organizacija, vesdama dialogą, turi laikytis šių sąlygų:
 1) dialogą
@@ -2935,10 +3147,10 @@ nuostatomis.
 2. Jei yra
 pakankamai tinkamų kandidatų, perkančioji organizacija turi teisę apriboti
 kandidatų, kuriuos ji pakvies konkurencinio dialogo, skaičių. Perkančioji
-organizacija skelbime apie pirkimą nurodo objektyvius ir
-nediskriminacinius kriterijus ir taisykles, kurias ji ketina taikyti atrinkdama
-kandidatus, mažiausią kviečiamų dialogo kandidatų skaičių, kuris negali būti
-mažesnis kaip 3 kandidatai, ir, jei reikia, didžiausią jų skaičių.
+organizacija skelbime apie pirkimą nurodo objektyvius ir nediskriminacinius
+kriterijus ir taisykles, kurias ji ketina taikyti atrinkdama kandidatus,
+mažiausią kviečiamų dialogo kandidatų skaičių, kuris negali būti mažesnis kaip
+3 kandidatai, ir, jei reikia, didžiausią jų skaičių.
 3. Perkančioji organizacija dialogo turi kviesti ne
 mažiau kandidatų, negu perkančiosios organizacijos nustatytas mažiausias jų
 skaičius. Jei minimalius kvalifikacijos reikalavimus atitinkančių kandidatų
@@ -2949,8 +3161,8 @@ kandidatus. Šios procedūros metu perkančioji organizacija negali kviesti
 dalyvauti pirkime kitų, paraiškų nepateikusių tiekėjų arba kandidatų, kurie
 neatitinka minimalių kvalifikacijos reikalavimų.
 
-54 straipsnis. Kvietimas
-dalyvauti konkurenciniame dialoge
+54 straipsnis.
+Kvietimas dalyvauti konkurenciniame dialoge
 1. Perkančioji organizacija šio įstatymo 53
 straipsnyje nustatyta tvarka atrinktus kandidatus raštu ir vienu metu kviečia
 konkurencinio dialogo.
@@ -2966,9 +3178,9 @@ metu vartojama kalba ar kalbos;
 3) kokius perkančiosios organizacijos nustatytus
 kvalifikaciją įrodančius dokumentus turi pateikti tiekėjai;
 4) pasiūlymų vertinimo tvarka, vertinimo kriterijai,
-vertinimo kriterijų lyginamasis svoris ir, jei reikia, šių kriterijų
-reikšmingumas mažėjančia tvarka, jei jie nebuvo nurodyti skelbime apie pirkimą
-ar aprašomajame dokumente;
+vertinimo kriterijų lyginamasis svoris ir, jei reikia, šių kriterijų reikšmingumas
+mažėjančia tvarka, jei jie nebuvo nurodyti skelbime apie pirkimą ar
+aprašomajame dokumente;
 5) kita, perkančiosios organizacijos nuomone,
 reikalinga informacija.
 3. Kai pirkimo dokumentus turi ne perkančioji
@@ -3036,9 +3248,9 @@ Neskelbiamų derybų būdu prekės taip pat gali būti perkamos esant bent viena
 tyrimų, eksperimentų, studijų ar plėtros tikslais ir jeigu nesiekiama įsigyjamų
 prekių masine gamyba sustiprinti komercinio pajėgumo arba padengti mokslinio
 tyrimo ir plėtros išlaidų;
-2) jeigu perkančioji organizacija pagal ankstesnę pirkimo
-sutartį iš kokio nors tiekėjo pirko prekių ir nustatė, kad iš jo verta pirkti
-papildomai, siekiant iš dalies pakeisti turimas ir įprastines prekes ar
+2) jeigu perkančioji organizacija pagal ankstesnę
+pirkimo sutartį iš kokio nors tiekėjo pirko prekių ir nustatė, kad iš jo verta
+pirkti papildomai, siekiant iš dalies pakeisti turimas ir įprastines prekes ar
 įrenginius arba padidinti turimų prekių kiekius ar įrenginius, kai, pakeitus
 tiekėją, perkančiajai organizacijai reikėtų įsigyti medžiagų, turinčių kitokias
 technines charakteristikas, ir dėl to atsirastų nesuderinamumas arba per
@@ -3054,18 +3266,18 @@ su kreditoriais sudaręs taikos sutartį, arba taikomos panašios procedūros pa
 būti perkamos po projekto konkurso, vykdyto laikantis šio įstatymo nustatytų
 reikalavimų, iš konkurso laimėtojo arba vieno iš jų. Pastaruoju atveju į
 derybas kviečiami visi laimėtojai.
-4. Neskelbiamų derybų būdu paslaugos ir darbai taip
-pat gali būti perkami esant bent vienai iš šių sąlygų:
+4. Neskelbiamų derybų būdu paslaugos ir darbai taip pat
+gali būti perkami esant bent vienai iš šių sąlygų:
 1) kai dėl aplinkybių, kurių nebuvo galima numatyti,
 paaiškėja, kad yra reikalingi papildomi darbai arba paslaugos, kurie nebuvo
 įrašyti į pradinį projektą ar sudarytą pirkimo sutartį ir kurių techniškai ar
-ekonomiškai neįmanoma atskirti nuo pradinės pirkimo sutarties, nesukeliant didelių
-nepatogumų perkančiajai organizacijai, arba kai tokie darbai ar paslaugos, nors
-ir gali būti atskirti nuo pradinės pirkimo sutarties, yra būtinai reikalingi
-jai užbaigti. Tokia papildomų darbų ar paslaugų pirkimo sutartis gali būti
-sudaroma tik su tuo tiekėju, su kuriuo buvo sudaryta pradinė pirkimo sutartis,
-o visų kitų papildomai sudarytų pirkimo sutarčių kaina neturi viršyti 50
-procentų pagrindinės pirkimo sutarties vertės;
+ekonomiškai neįmanoma atskirti nuo pradinės pirkimo sutarties, nesukeliant
+didelių nepatogumų perkančiajai organizacijai, arba kai tokie darbai ar
+paslaugos, nors ir gali būti atskirti nuo pradinės pirkimo sutarties, yra
+būtinai reikalingi jai užbaigti. Tokia papildomų darbų ar paslaugų pirkimo
+sutartis gali būti sudaroma tik su tuo tiekėju, su kuriuo buvo sudaryta pradinė
+pirkimo sutartis, o visų kitų papildomai sudarytų pirkimo sutarčių kaina neturi
+viršyti 50 procentų pagrindinės pirkimo sutarties vertės;
 2) perkant iš to paties tiekėjo naujas paslaugas ar
 darbus, panašius į tuos, kokie buvo pirkti pagal ankstesnę pirkimo sutartį, su
 sąlyga, kad ankstesnioji pirkimo sutartis buvo sudaryta atviro ar riboto
@@ -3074,9 +3286,27 @@ apie galimybę pirkti papildomai buvo nurodyta skelbime apie pirkimą, o visi
 minimi pirkimai yra skirti tam pačiam projektui vykdyti. Papildomų pirkimų metu
 sudaromų pirkimo sutarčių trukmė negali būti ilgesnė kaip 3 metai skaičiuojant
 nuo pradinės pirkimo sutarties sudarymo momento.
-Straipsnio pakeitimai:
+Straipsnis
+papildomas 5 dalimi nuo 2012-01-01:
+5. Pirkimas neskelbiamų derybų būdu gali būti
+pradedamas tik gavus Viešųjų pirkimų tarnybos sutikimą dėl tokio pirkimo būdo
+pasirinkimo. Viešųjų pirkimų tarnyba sprendimą dėl sutikimo priima ne vėliau
+kaip per 20 darbo dienų nuo perkančiosios organizacijos motyvuoto kreipimosi
+dėl sutikimo pirkimą atlikti neskelbiamų derybų būdu ir jį paskelbia
+elektroninėmis priemonėmis per Centrinę viešųjų pirkimų informacinę sistemą.
+Kreipimosi dėl sutikimo pirkimą atlikti neskelbiamų derybų būdu tvarką nustato
+Viešųjų pirkimų tarnyba. Viešųjų pirkimų tarnybos sutikimas nereikalingas,
+jeigu perkančioji organizacija numato paskelbti pranešimą dėl savanoriško ex
+ante skaidrumo ir informaciją apie tai nurodo pirkimo dokumentuose arba
+jeigu pirkimas atliekamas pagal šio straipsnio 1 dalies 4 punktą. Šiuo atveju
+perkančioji organizacija, priėmusi sprendimą dėl pirkimo būdo pasirinkimo,
+nedelsdama turi raštu Viešųjų pirkimų tarnybai pateikti motyvus,
+pagrindžiančius šios išimties taikymą.
+Straipsnio
+pakeitimai:
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr.
 2-36 (2011-01-06)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 57 straipsnis. Skelbiamų ir neskelbiamų derybų vykdymas
 1. Perkančioji organizacija skelbiamas derybas vykdo
@@ -3090,11 +3320,11 @@ ir atlieka kandidatų kvalifikacinę atranką, jeigu tokia atranka numatyta
 pirkimo dokumentuose;
 3) kviečia kandidatus pateikti pasiūlymus ir pagal šio
 įstatymo 58 straipsnyje nustatytas sąlygas derasi su kiekvienu iš jų, siekdama
-geriausio rezultato pagal pirkimo dokumentuose keliamus reikalavimus.
-Perkančioji organizacija gali nustatyti derybų pakopas, kad būtų galima,
-vadovaujantis pirkimo dokumentuose nustatytais kriterijais, mažinti pasiūlymų,
-dėl kurių būtų deramasi, skaičių. Skelbime ar kituose pirkimo dokumentuose turi
-būti nurodyta, ar perkančioji organizacija numato taikyti derybų pakopas;
+geriausio rezultato pagal pirkimo dokumentuose keliamus reikalavimus. Perkančioji
+organizacija gali nustatyti derybų pakopas, kad būtų galima, vadovaujantis
+pirkimo dokumentuose nustatytais kriterijais, mažinti pasiūlymų, dėl kurių būtų
+deramasi, skaičių. Skelbime ar kituose pirkimo dokumentuose turi būti nurodyta,
+ar perkančioji organizacija numato taikyti derybų pakopas;
 4)
 vadovaudamasi pirkimo dokumentuose nustatyta pasiūlymų vertinimo tvarka ir
 kriterijais, pagal derybų rezultatus, užfiksuotus pasiūlymuose ir derybų
@@ -3111,8 +3341,8 @@ kviečia jose dalyvauti tik vieną kandidatą, patikrina, ar kandidato
 kvalifikacija atitinka keliamus reikalavimus, derasi su juo siekdama geriausio
 rezultato. Neskelbiamų derybų atveju, kai į derybas kviečiamas tik vienas
 kandidatas, perkančioji organizacija šiam kandidatui turi teisę pateikti ne
-visą šio įstatymo 24 straipsnyje nurodytą informaciją, jeigu mano, kad kita informacija
-yra nereikalinga.
+visą šio įstatymo 24 straipsnyje nurodytą informaciją, jeigu mano, kad kita
+informacija yra nereikalinga.
 3. Vertinant pasiūlymus, kuriuose nurodytos
 galutinės tiekėjų siūlomos kainos, taip pat galutiniai techniniai duomenys,
 kurie vertinami pagal ekonomiškai naudingiausio pasiūlymo vertinimo kriterijus,
@@ -3162,8 +3392,8 @@ Nr. 81-3179 (2008-07-17)
 59 straipsnis. Skelbiamų derybų paraiškų ir pasiūlymų pateikimo
 terminai
 1.
-Perkančioji organizacija paraiškų ir pasiūlymų pateikimo terminus nustato vadovaudamasi
-šio įstatymo 28 straipsnio nuostatomis.
+Perkančioji organizacija paraiškų ir pasiūlymų pateikimo terminus nustato
+vadovaudamasi šio įstatymo 28 straipsnio nuostatomis.
 2. Paraiškų
 dalyvauti pirkime pateikimo terminas negali būti trumpesnis kaip 37 dienos nuo
 skelbimo išsiuntimo iš Viešųjų pirkimų tarnybos dienos. Šis terminas
@@ -3223,8 +3453,8 @@ dokumentus;
 3) pasiūlymų pateikimo terminas, adresas, kuriuo
 pateikiami pasiūlymai, ir kalba ar kalbos, kuriomis pasiūlymai turi būti
 parengti, jei ši informacija nebuvo pateikta;
-4) kokius
-kvalifikaciją patvirtinančius papildomus dokumentus turi pateikti tiekėjai;
+4) kokius kvalifikaciją
+patvirtinančius papildomus dokumentus turi pateikti tiekėjai;
 5) pasiūlymų vertinimo tvarka, vertinimo kriterijai,
 vertinimo kriterijų lyginamieji laipsniai arba prireikus šių kriterijų
 reikšmingumas mažėjančia tvarka, jei jie nebuvo pateikti skelbime apie pirkimą
@@ -3265,8 +3495,7 @@ sąlygų pakeitimų.
 ilgesniam kaip 4 metų laikotarpiui, išskyrus pagrįstus atvejus, kurie
 nurodomi skelbime apie pirkimą.
 6. Perkančioji organizacija negali vykdyti preliminariosios sutarties
-nesąžiningai ar siekdama užkirsti kelią konkurencijai, ją apriboti ar
-iškreipti.
+nesąžiningai ar siekdama užkirsti kelią konkurencijai, ją apriboti ar iškreipti.
 7. Jei preliminarioji sutartis yra sudaryta su
 vienu tiekėju, šios sutarties pagrindu sudarydama pirkimo sutartį perkančioji
 organizacija gali raštu kreiptis į tiekėją, su kuriuo sudaryta preliminarioji
@@ -3292,8 +3521,8 @@ pasiūlymų pateikimo termino raštu pateikti pasiūlymus;
 2) nustato kiekvieno pirkimo atveju pakankamą terminą
 pasiūlymams pateikti, atsižvelgdama į pirkimo objekto sudėtingumą, taip pat į
 kitus svarbius dalykus ir į laiką, kurio reikia pasiūlymams pateikti;
-3) užtikrina, kad pasiūlymai išliktų konfidencialūs
-iki jų pateikimo termino pabaigos;
+3) užtikrina, kad pasiūlymai išliktų konfidencialūs iki
+jų pateikimo termino pabaigos;
 4) išrenka geriausią pasiūlymą pateikusį tiekėją,
 vadovaudamasi preliminariojoje sutartyje nustatytais kriterijais, ir su šį
 pasiūlymą pateikusiu tiekėju sudaro pirkimo sutartį.
@@ -3318,13 +3547,13 @@ per dinaminės pirkimo sistemos galiojimo laiką, su sąlyga, kad jis ir toliau
 atitiktų pirkimo dokumentuose nustatytus reikalavimus.
 3. Taikydama dinaminę pirkimo sistemą, perkančioji
 organizacija:
-1) skelbia apie pirkimą šio įstatymo 22 ir 23
-straipsniuose nustatyta tvarka, skelbime nurodydama, kad bus taikoma dinaminė
-pirkimo sistema;
+1) skelbia apie pirkimą šio įstatymo 22 ir 23 straipsniuose
+nustatyta tvarka, skelbime nurodydama, kad bus taikoma dinaminė pirkimo
+sistema;
 2) be kitų dalykų, pirkimo dokumentuose nurodo
-numatomą pirkimo objektą pagal šią sistemą ir būtiną informaciją apie pirkimo sistemą,
-naudojamą elektroninę įrangą, techninio prisijungimo priemones ir jų
-specifikacijas;
+numatomą pirkimo objektą pagal šią sistemą ir būtiną informaciją apie pirkimo
+sistemą, naudojamą elektroninę įrangą, techninio prisijungimo priemones
+ir jų specifikacijas;
 3) skelbime apie pirkimą nurodo interneto adresą,
 kuriuo iki dinaminės sistemos pabaigos elektroninėmis priemonėmis nevaržomai,
 tiesiogiai ir be apribojimų galima susipažinti su pirkimo dokumentais.
@@ -3404,10 +3633,9 @@ kiekvieno jų reikšmingumą;
 dalyvius, kurie yra pateikę priimtinus pasiūlymus, pateikti naujas kainas ir
 (arba) naujas reikšmes. Kvietime nurodoma visa svarbi informacija, kaip
 dalyviui prisijungti prie elektroninės įrangos, ir elektroninio aukciono
-pradžios data ir laikas. Elektroninis aukcionas gali būti vykdomas keliais
-vienas po kito einančiais etapais. Elektroninis aukcionas negali prasidėti
-anksčiau kaip po 2 darbo dienų nuo tos dienos, kurią buvo išsiųsti kvietimai.
-
+pradžios data ir laikas. Elektroninis aukcionas gali būti vykdomas keliais vienas
+po kito einančiais etapais. Elektroninis aukcionas negali prasidėti anksčiau
+kaip po 2 darbo dienų nuo tos dienos, kurią buvo išsiųsti kvietimai.
 5. Kai pasiūlymas vertinamas pagal ekonomiškai
 naudingiausio pasiūlymo kriterijų, kartu su kvietimu pateikiami atitinkamo
 dalyvio išsamaus pasiūlymo savybių vertinimo reikšmių rezultatai. Kvietime taip
@@ -3586,12 +3814,12 @@ projektų įgyvendinimo metu pagaminamo vandens tiekiama kaip geriamasis vanduo;
 paskirstymu susijusi nuotekų
 šalinimo arba valymo veikla;
 4) tinklų,
-skirtų teikti visuomenei geležinkelio, automatinių transporto sistemų, tramvajų,
-troleibusų, autobusų ar funikulierių transporto paslaugas, teikimas naudoti ir
-eksploatavimas. Transporto paslaugų srityje tinklu laikoma, kai paslauga yra
-teikiama pagal kompetentingos institucijos nustatytas veiklos sąlygas, tokias
-kaip paslaugos teikimo maršrutai, dažnumas, privalomi pervežimų kiekiai.
-Autobusų transporto paslaugų teikimas nėra laikomas šio įstatymo
+skirtų teikti visuomenei geležinkelio, automatinių transporto sistemų,
+tramvajų, troleibusų, autobusų ar funikulierių transporto paslaugas, teikimas
+naudoti ir eksploatavimas. Transporto paslaugų srityje tinklu laikoma, kai
+paslauga yra teikiama pagal kompetentingos institucijos nustatytas veiklos
+sąlygas, tokias kaip paslaugos teikimo maršrutai, dažnumas, privalomi pervežimų
+kiekiai. Autobusų transporto paslaugų teikimas nėra laikomas šio įstatymo
 reglamentuojama veikla, jeigu bet kuris ūkio subjektas gali laisvai teikti
 tokias pat paslaugas tiek bet kurioje vietoje, tiek apibrėžtoje geografinėje
 teritorijoje pagal tokias pat sąlygas, kurios yra taikomos perkančiajai
@@ -3628,10 +3856,10 @@ veikla, kai ją atlieka šio straipsnio 1 dalies 2, 3 ir 4 punktuose nurodytos
 perkančiosios organizacijos, jeigu į viešosioms paslaugoms teikti skirtus
 stacionariuosius tinklus perduodama:
 1) dujos ar
-šiluma, jeigu jų gamybą lemia kita veikla, negu nurodyta šio straipsnio 2 dalyje,
-ir į viešąjį tinklą tiekiama tik siekiant ekonomiškumo, o tiekimo kiekiai
-neviršija 20 procentų įmonės vidutinių pardavimo pajamų per paskutinius 3
-metus, įskaitant ir einamuosius metus;
+šiluma, jeigu jų gamybą lemia kita veikla, negu nurodyta šio straipsnio 2
+dalyje, ir į viešąjį tinklą tiekiama tik siekiant ekonomiškumo, o tiekimo
+kiekiai neviršija 20 procentų įmonės vidutinių pardavimo pajamų per paskutinius
+3 metus, įskaitant ir einamuosius metus;
 2) elektros
 energija, jeigu jos gamybą lemia kita veikla, negu nurodyta šio straipsnio 2
 dalyje, o tiekimo į viešąjį tinklą kiekiai priklauso nuo sunaudojimo savo
@@ -3649,8 +3877,8 @@ pakeitimai:
 Nr. 81-3179 (2008-07-17)
 
 71
-straipsnis. Nustatymo, ar konkrečią veiklą tiesiogiai veikia konkurencija,
-procedūra
+straipsnis. Nustatymo, ar konkrečią veiklą tiesiogiai veikia
+konkurencija, procedūra
 1. Šio įstatymo reikalavimai netaikomi pirkimams,
 skirtiems šio įstatymo 70 straipsnyje nurodytai veiklai vykdyti, jei šią veiklą
 tiesiogiai veikia konkurencija rinkose, į kurias patekti nėra jokių apribojimų.
@@ -3670,12 +3898,13 @@ facto ir de jure.
 4. Prašymą
 dėl šio straipsnio 1 dalies taikymo Europos Komisijai gali pateikti pati
 perkančioji organizacija ar įgaliotos valstybės institucijos pagal savo
-kompetenciją. Prašymas pateikiamas laikantis tvarkos, kuri yra nustatyta 2005 m. sausio 7 d. Europos Komisijos sprendime Nr. 2005/15/EB dėl Europos Parlamento ir Tarybos direktyvos
-2004/17/EB, numatančios pirkimų tvarkos derinimą vandentvarkos, energetikos,
-transporto ir pašto paslaugų sektoriuose, 30 straipsnyje numatytos procedūros
-taikymo būdų. Europos Komisija taip pat gali pradėti sprendimo, nustatančio šio
-straipsnio 1 dalies taikymą konkrečiai veiklai, priėmimo procedūrą savo
-iniciatyva. Tokiu atveju Europos Komisija nedelsdama informuoja valstybę narę.
+kompetenciją. Prašymas pateikiamas laikantis tvarkos, kuri yra nustatyta 2005 m. sausio 7 d. Europos Komisijos sprendime Nr. 2005/15/EB dėl Europos Parlamento ir Tarybos
+direktyvos 2004/17/EB, numatančios pirkimų tvarkos derinimą vandentvarkos,
+energetikos, transporto ir pašto paslaugų sektoriuose, 30 straipsnyje numatytos
+procedūros taikymo būdų. Europos Komisija taip pat gali pradėti sprendimo,
+nustatančio šio straipsnio 1 dalies taikymą konkrečiai veiklai, priėmimo
+procedūrą savo iniciatyva. Tokiu atveju Europos Komisija nedelsdama informuoja
+valstybę narę.
 Straipsnio
 pakeitimai:
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr.
@@ -3694,8 +3923,8 @@ konkurso;
 2.
 Perkančioji organizacija pirkimą atviro, riboto konkurso ar skelbiamų derybų
 būdu gali atlikti visais atvejais, jei skelbimas apie pirkimą buvo paskelbtas
-pagal šio įstatymo 74 straipsnyje nustatytus reikalavimus.
-
+pagal šio įstatymo 74 straipsnyje nustatytus
+reikalavimus.
 3. Pirkimas
 neskelbiamų derybų būdu gali būti atliekamas, kai yra sąlygos, nustatytos šio
 įstatymo 73 straipsnyje.
@@ -3735,8 +3964,8 @@ konkretus tiekėjas;
 4) tiek,
 kiek tai neišvengiamai būtina pirkimą atlikti ypač skubiai dėl įvykio, kurio
 perkančioji organizacija negalėjo numatyti, kai tokio pirkimo neįmanoma atlikti
-atviro, riboto konkurso ar skelbiamų derybų būdais šiame įstatyme nustatytais terminais;
-
+atviro, riboto konkurso ar skelbiamų derybų būdais šiame įstatyme nustatytais
+terminais;
 5) pirkimai
 atliekami pagal šio įstatymo nustatyta tvarka sudarytą preliminariąją sutartį.
 
@@ -3747,19 +3976,18 @@ Neskelbiamų derybų būdu prekės taip pat gali būti perkamos esant bent viena
 pirkimo sutartį iš kokio nors tiekėjo pirko prekių ir nustatė, kad iš jo
 tikslinga pirkti papildomai siekiant iš dalies pakeisti turimas ir įprastines
 prekes arba įrenginius arba padidinti turimų prekių kiekius arba įrenginius,
-kai, pakeitus tiekėją, perkančiajai organizacijai reikėtų įsigyti medžiagų,
-turinčių kitokias technines charakteristikas, ir dėl to atsirastų
-nesuderinamumas arba per didelių techninių eksploatacijos ir priežiūros
-sunkumų;
+kai, pakeitus tiekėją, perkančiajai organizacijai reikėtų įsigyti medžiagų, turinčių
+kitokias technines charakteristikas, ir dėl to atsirastų nesuderinamumas arba
+per didelių techninių eksploatacijos ir priežiūros sunkumų;
 2) jeigu
 perkamos prekių biržoje kotiruotos prekės;
 3) jeigu yra
 trumpalaikės ypač palankios sąlygos, leidžiančios reikalingas prekes įsigyti už
 daug mažesnę negu rinkos kainą;
 4) jeigu ypač palankiomis sąlygomis perkama iš tiekėjo, kuris yra
-likviduojamas, restruktūrizuojamas, bankrutuojantis, bankrutavęs ar su kreditoriais
-sudaręs taikos sutartį, arba taikomos panašios procedūros pagal šalies, kurioje
-jis registruotas, teisės aktus.
+likviduojamas, restruktūrizuojamas, bankrutuojantis, bankrutavęs ar su
+kreditoriais sudaręs taikos sutartį, arba taikomos panašios procedūros pagal
+šalies, kurioje jis registruotas, teisės aktus.
 3.
 Neskelbiamų derybų būdu paslaugos taip pat gali būti perkamos po projekto
 konkurso iš konkurso laimėtojo arba vieno iš jų. Pastaruoju
@@ -3806,19 +4034,19 @@ orientaciniu skelbimu arba
 kad yra kvalifikacinė sistema, arba
 3) skelbimu
 apie pirkimą.
-4. Kai
-reguliariu orientaciniu skelbimu apie numatomą pirkimą jau kviečiama varžytis
-dėl pirkimo sutarties, jis skelbiamas ne anksčiau kaip prieš 12 mėnesių iki
-datos, kada turėtų būti siunčiamas kvietimas vadovaujantis šio įstatymo 78
-straipsniu, ir jame turi būti nurodyta, kad nebus atskiro šio pirkimo skelbimo.
-Be to, perkančioji organizacija turi laikytis šio įstatymo 75 straipsnyje
-nustatytų paraiškų ir pasiūlymų pateikimo terminų.
+4. Kai reguliariu
+orientaciniu skelbimu apie numatomą pirkimą jau kviečiama varžytis dėl pirkimo
+sutarties, jis skelbiamas ne anksčiau kaip prieš 12 mėnesių iki datos, kada
+turėtų būti siunčiamas kvietimas vadovaujantis šio įstatymo 78 straipsniu, ir
+jame turi būti nurodyta, kad nebus atskiro šio pirkimo skelbimo. Be to,
+perkančioji organizacija turi laikytis šio įstatymo 75 straipsnyje nustatytų
+paraiškų ir pasiūlymų pateikimo terminų.
 5.
-Perkančioji organizacija, nusprendusi taikyti kvalifikacinę sistemą, kaip
-nustatyta šio įstatymo 77 straipsnyje, privalo apie tai paskelbti skelbime,
-nurodydama kvalifikacinės sistemos tikslą ir reikalavimus. Kai kvalifikacinė
-sistema numatoma taikyti ilgiau kaip 3 metus, skelbiama kasmet, o kai trumpiau
-– skelbiama vieną kartą.
+Perkančioji organizacija, nusprendusi taikyti kvalifikacinę sistemą, kaip nustatyta
+šio įstatymo 77 straipsnyje, privalo apie tai paskelbti skelbime, nurodydama
+kvalifikacinės sistemos tikslą ir reikalavimus. Kai kvalifikacinė sistema
+numatoma taikyti ilgiau kaip 3 metus, skelbiama kasmet, o kai trumpiau –
+skelbiama vieną kartą.
 6. Dinaminės
 pirkimo sistemos atveju dalyvauti sistemos procedūrose kviečiama skelbimu apie
 pirkimą, nurodytu šio straipsnio 3 dalies 3 punkte, o varžytis dėl konkretaus
@@ -3833,9 +4061,8 @@ organizacija apie tai neprivalo skelbti tais atvejais, kai ji sudaro pirkimo
 sutartis preliminariosios sutarties pagrindu;
 2) apie
 sudarytą sutartį taikant dinaminę pirkimų sistemą – ne vėliau kaip per 2
-mėnesius po kiekvienos sutarties sudarymo, arba ji gali sugrupuotus skelbimus
-paskelbti kartą per ketvirtį – per 2 mėnesius kiekvienam ketvirčiui pasibaigus.
-
+mėnesius po kiekvienos sutarties sudarymo, arba ji gali sugrupuotus skelbimus paskelbti
+kartą per ketvirtį – per 2 mėnesius kiekvienam ketvirčiui pasibaigus.
 8.
 Perkančioji organizacija įvykdyto projekto konkurso rezultatus paskelbia per 2
 mėnesius nuo projekto konkurso rezultatų patvirtinimo.
@@ -3848,10 +4075,9 @@ paprastesne forma statistikos tikslais.
 10. Kai perkančioji organizacija sudaro paslaugų,
 skirtų moksliniams tyrimams ir technologijų plėtrai, sutartį, skelbime apie
 sudarytą pirkimo sutartį:
-1) gali apriboti teikiamą informaciją apie paslaugų
-pobūdį ir kiekį ir vietoj jos nurodyti, kad tai yra „mokslinių tyrimų ir
-technologijų plėtros paslaugos“, kai pirkimas atliekamas neskelbiamų derybų
-būdu;
+1) gali apriboti teikiamą informaciją apie paslaugų pobūdį
+ir kiekį ir vietoj jos nurodyti, kad tai yra „mokslinių tyrimų ir technologijų
+plėtros paslaugos“, kai pirkimas atliekamas neskelbiamų derybų būdu;
 2) gali apriboti teikiamą informaciją apie
 paslaugų pobūdį ir kiekį, remdamasi komercine paslaptimi, kai mokslinių tyrimų
 ir technologijų plėtros paslaugų pirkimas atliekamas kitu pirkimo būdu nei
@@ -3866,10 +4092,18 @@ Perkančioji organizacija apie nesudarytą pirkimo sutartį pasibaigus pirkimui
 šio įstatymo 7 straipsnio 3 dalies 2–6 punktuose nurodytais atvejais paskelbia
 per 48 dienas po sprendimo nesudaryti pirkimo sutarties priėmimo. Šis
 reikalavimas netaikomas, kai pirkimas atliekamas neskelbiamų derybų būdu.
+11 dalies
+redakcija nuo 2012-01-01:
+11. Perkančioji organizacija apie nesudarytą pirkimo
+sutartį pasibaigus pirkimui šio įstatymo 7 straipsnio 4 dalies 2–6 punktuose
+nurodytais atvejais paskelbia per 48 dienas po sprendimo nesudaryti pirkimo
+sutarties priėmimo. Šis reikalavimas netaikomas, kai pirkimas atliekamas
+neskelbiamų derybų būdu.
 Straipsnio
 pakeitimai:
 [Nr. XI-395](../../pakeitimai/2009/XI-395.md), 2009-07-22, Žin., 2009,
 Nr. 93-3986 (2009-08-04)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 75 straipsnis.
 Paraiškų ir pasiūlymų pateikimo terminai
@@ -3879,9 +4113,9 @@ nustato vadovaudamasi šio įstatymo 28 straipsnio nuostatomis, atsižvelgdama �
 pirkimo sudėtingumą ir laiką, reikalingą paraiškoms ir pasiūlymams parengti, ir
 nepažeisdama šiame straipsnyje nustatytų minimalių paraiškų ir pasiūlymų
 pateikimo terminų.
-2. Atliekant pirkimą atviro konkurso būdu, pasiūlymų
-pateikimo terminas – 52 dienos nuo skelbimo, nurodyto šio įstatymo 74
-straipsnio 3 dalyje, išsiuntimo iš Viešųjų pirkimų tarnybos dienos.
+2. Atliekant pirkimą atviro konkurso būdu, pasiūlymų pateikimo
+terminas – 52 dienos nuo skelbimo, nurodyto šio įstatymo 74 straipsnio 3
+dalyje, išsiuntimo iš Viešųjų pirkimų tarnybos dienos.
 3. Atliekant pirkimą riboto konkurso ar skelbiamų
 derybų būdu, jeigu apie pirkimą buvo skelbta šio įstatymo 74 straipsnio 3
 dalies 3 punkte nustatyta tvarka arba išsiųstas kvietimas, nurodytas šio
@@ -3911,17 +4145,18 @@ organizacija negalėjo numatyti iš anksto, terminas gali būti ir trumpesnis ka
 pirkimų tarnybos dienos.
 6. Kai pranešimai yra parengiami ir perduodami
 elektroninėmis priemonėmis, laikantis šio įstatymo nustatytų reikalavimų,
-paraiškų priėmimo terminai riboto konkurso ir skelbiamų derybų atveju ir pasiūlymų
-priėmimo terminai atviro konkurso atveju gali būti sutrumpinti 7 dienomis.
+paraiškų priėmimo terminai riboto konkurso ir skelbiamų derybų atveju ir
+pasiūlymų priėmimo terminai atviro konkurso atveju gali būti sutrumpinti 7
+dienomis.
 7. Kai perkančioji organizacija nuo skelbimo
 apie pirkimą paskelbimo dienos suteikia galimybę elektroniniu būdu nevaržomai
 ir tiesiogiai susipažinti su visais pirkimo dokumentais ir bet kuriais
 papildomais dokumentais, pasiūlymų pateikimo terminai atviro, riboto konkursų
 ir skelbiamų derybų atvejais gali būti sutrumpinti dar 5 dienomis, išskyrus
-atvejus, kai atliekant pirkimą riboto konkurso ar skelbiamų derybų būdu pasiūlymų
-pateikimo terminas nustatomas perkančiosios organizacijos ir atrinktų kandidatų
-susitarimu. Skelbime turi būti nurodytas interneto adresas, kuriuo galima
-susipažinti su šiais dokumentais.
+atvejus, kai atliekant pirkimą riboto konkurso ar skelbiamų derybų būdu
+pasiūlymų pateikimo terminas nustatomas perkančiosios organizacijos ir atrinktų
+kandidatų susitarimu. Skelbime turi būti nurodytas interneto adresas, kuriuo
+galima susipažinti su šiais dokumentais.
 8. Vykdant atvirą konkursą, dėl visų šio straipsnio 5,
 6 ir 7 dalyse nurodytų sutrumpinimų pasiūlymų pateikimo terminas jokiu būdu
 negali būti trumpesnis kaip 15 dienų nuo skelbimo išsiuntimo dienos. Tačiau
@@ -3965,8 +4200,8 @@ organizacija, atlikdama pirkimą riboto konkurso arba derybų būdu, atsirenka
 kandidatus pagal nustatytus kvalifikacinės atrankos kriterijus ir reikalavimus.
 Perkančioji organizacija turi teisę apriboti kandidatų skaičių tiek, kad
 tokį skaičiaus sumažinimą būtų galima pateisinti pusiausvyra tarp pirkimo
-procedūrų ypatumų ir išteklių, kurių reikia tokiai procedūrai taikyti, tačiau atrinktų
-kandidatų skaičius turi būti pakankamas konkurencijai užtikrinti.
+procedūrų ypatumų ir išteklių, kurių reikia tokiai procedūrai taikyti, tačiau
+atrinktų kandidatų skaičius turi būti pakankamas konkurencijai užtikrinti.
 3. Perkančioji organizacija, atlikdama pirkimą, gali
 sukurti ar naudotis kitų perkančiųjų organizacijų sukurta kvalifikacine
 sistema, kaip nustatyta šio įstatymo 77 straipsnyje.
@@ -3990,10 +4225,10 @@ organizacija priima per 6 mėnesius nuo prašymo pateikimo dienos.
 2. Tiekėjų
 kvalifikacija sudarant kvalifikacinę sistemą gali būti kelių kvalifikacijos
 vertinimo pakopų.
-3. Kvalifikacinė
-sistema sudaroma taikant perkančiosios organizacijos nustatytus kriterijus ir
-taisykles. Kai į šiuos kriterijus įtraukiamos techninės specifikacijos,
-vadovaujamasi ir šio įstatymo 25 straipsnio reikalavimais.
+3.
+Kvalifikacinė sistema sudaroma taikant perkančiosios organizacijos nustatytus
+kriterijus ir taisykles. Kai į šiuos kriterijus įtraukiamos techninės
+specifikacijos, vadovaujamasi ir šio įstatymo 25 straipsnio reikalavimais.
 4. Į
 kvalifikacijos vertinimo kriterijus turi būti įrašyti atmetimo kriterijai,
 išvardyti šio įstatymo 33 straipsnyje, laikantis tame straipsnyje nurodytų
@@ -4035,8 +4270,9 @@ straipsnio reikalavimų, atrinkdama dalyvius ribotam konkursui ir deryboms,
 priimdama sprendimą dėl kvalifikacijos arba atnaujindama kriterijus ir
 taisykles.
 9. Perkančioji organizacija gali išbraukti tiekėją iš
-kvalifikuotų tiekėjų sąrašų tik tais atvejais, kai tiekėjo kvalifikacija neatitinka
-perkančiosios organizacijos nustatytų kvalifikacinės sistemos kriterijų.
+kvalifikuotų tiekėjų sąrašų tik tais atvejais, kai tiekėjo kvalifikacija
+neatitinka perkančiosios organizacijos nustatytų kvalifikacinės sistemos
+kriterijų.
 
 78 straipsnis.
 Kvietimai pateikti pasiūlymą ar dalyvauti derybose
@@ -4064,8 +4300,8 @@ parengtas prašymas;
 pirkimo sutartis, adresas ir būtina informacija techninėms specifikacijoms bei
 kitiems dokumentams gauti;
 6) ekonominės ir techninės sąlygos, pasiūlymų ir (ar)
-pirkimo sutarties užtikrinimo būdai ir informacija, kurią turi pateikti
-tiekėjai;
+pirkimo sutarties užtikrinimo būdai ir informacija, kurią turi pateikti tiekėjai;
+
 7) (neteko galios nuo 2010 m. kovo 2 d.);
 8) pirkimo sutarties forma: prekių pirkimas, nuoma,
 lizingas (finansinė nuoma), pirkimas, numatant jas įsigyti ar to nenumatant,
@@ -4091,13 +4327,13 @@ per 6 mėnesius. Jei sprendimo priėmimas truks ilgiau kaip 4 mėnesius nuo
 tiekėjo prašymo pateikimo, perkančioji organizacija tiekėjui per 2 mėnesius nuo
 prašymo pateikimo dienos praneša apie priežastis, kuriomis pateisinama ilgesnė
 trukmė, ir datą, iki kurios jo prašymas bus patenkintas arba atmestas.
-3.
-Tiekėjams, kurių kvalifikacijos duomenys neatitinka perkančiosios organizacijos
-nustatytų kvalifikacinės sistemos reikalavimų, perkančioji organizacija,
-nedelsdama, bet ne vėliau kaip per 15 dienų nuo sprendimo priėmimo dienos,
-praneša apie sprendimą ir prašymo atmetimo priežastis. Priežastys turi būti
-pagrįstos tiekėjų kvalifikacijos vertinimo kriterijais, nurodytais šio įstatymo
-77 straipsnio 2 ir 3 dalyse.
+3. Tiekėjams,
+kurių kvalifikacijos duomenys neatitinka perkančiosios organizacijos nustatytų
+kvalifikacinės sistemos reikalavimų, perkančioji organizacija, nedelsdama, bet
+ne vėliau kaip per 15 dienų nuo sprendimo priėmimo dienos, praneša apie
+sprendimą ir prašymo atmetimo priežastis. Priežastys turi būti pagrįstos
+tiekėjų kvalifikacijos vertinimo kriterijais, nurodytais šio įstatymo 77
+straipsnio 2 ir 3 dalyse.
 4. Apie
 ketinimą išbraukti iš kvalifikuotų tiekėjų sąrašų ūkio subjektas įspėjamas
 raštu iš anksto, likus ne mažiau kaip 15 dienų iki išbraukimo, kartu nurodant
@@ -4179,8 +4415,8 @@ Komisijai.
 2. Perkančiosios organizacijos ir tiekėjai
 informuoja Lietuvos Respublikos socialinės apsaugos ir darbo ministeriją apie
 visus teisinius ir praktinius sunkumus, su kuriais jie susiduria siekdami
-sudaryti pirkimo sutartis trečiosiose šalyse ir kurie iškyla dėl to, kad nesilaikoma
-šių tarptautinės darbo organizacijos teisės aktų normų:
+sudaryti pirkimo sutartis trečiosiose šalyse ir kurie iškyla dėl to, kad
+nesilaikoma šių tarptautinės darbo organizacijos teisės aktų normų:
 1) Konvencijos Nr. 87 dėl asociacijų laisvės ir teisės
 jungtis į organizacijas gynimo;
 2) Konvencijos Nr. 98 dėl teisės jungtis į
@@ -4224,18 +4460,6 @@ pirkimai.
 
 85 straipsnis. Supaprastintų pirkimų atlikimo
 tvarka
-1 dalies redakcija iki 2011-08-21
-1. Perkančioji organizacija, išskyrus šio straipsnio 5
-dalyje nurodytas organizacijas, atlikdama supaprastintus pirkimus,
-privalo vadovautis šio įstatymo I skyriaus, 24 straipsnio
-2 dalies 5, 9, 23 punktų,
-3 ir 5 dalių (išskyrus neskelbiamą pirkimą, kai pateikti pasiūlymą kviečiamas
-tik vienas tiekėjas, jeigu perkančioji organizacija mano, kad tokia informacija
-yra nereikalinga), 27 straipsnio
-1 dalies, 40 straipsnio, 41 straipsnio 1 dalies, IV ir V skyrių reikalavimais (atlikdama mažos
-vertės pirkimus, neprivalo vadovautis šio įstatymo 17 straipsnio 1, 2, 5, 7, 8 dalių, 18 straipsnio 1, 2,
-3, 6 dalių, 24 straipsnio 2 dalies 5, 9, 23 punktų, 3 ir 5 dalių, 27 straipsnio 1 dalies reikalavimais).
-1 dalies redakcija nuo 2011-08-21
 1. Perkančioji organizacija, išskyrus šio straipsnio 5
 dalyje nurodytas organizacijas, atlikdama supaprastintus pirkimus,
 privalo vadovautis šio įstatymo I skyriaus, 24 straipsnio 2 dalies 5, 9, 23 punktų,
@@ -4246,7 +4470,6 @@ yra nereikalinga), 27 straipsnio 1 dalies, 40 straipsnio, 41 straipsnio
 neprivalo vadovautis šio įstatymo 17 straipsnio 1, 2, 5, 7, 8 dalių, 18
 straipsnio 1, 2, 3, 6 dalių, 24 straipsnio 2 dalies 5, 9, 23 punktų, 3 ir
 5 dalių, 27 straipsnio 1 dalies, 40 straipsnio reikalavimais).
-
 2. Perkančioji organizacija, išskyrus nurodytas šio
 straipsnio 5 dalyje, supaprastintus pirkimus atlieka pagal pasitvirtintas
 taisykles, kurias ne vėliau kaip
@@ -4288,18 +4511,18 @@ pagal šį įstatymą ir (ar) pasitvirtintas taisykles numatyta paskelbti vieša
 skelbia leidinio „Valstybės žinios“ priede „Informaciniai pranešimai“ ir
 Centrinėje viešųjų pirkimų informacinėje sistemoje, o pranešimus dėl
 savanoriško ex ante skaidrumo – ir Europos Sąjungos oficialiajame
-leidinyje. Apie mažos vertės pirkimą, kurį perkančioji organizacija pagal
-pasitvirtintas taisykles numato skelbti viešai, skelbiama Centrinėje viešųjų
-pirkimų informacinėje sistemoje. Skelbimai, informaciniai pranešimai ir
-pranešimai dėl savanoriško ex ante skaidrumo gali būti papildomai
-skelbiami perkančiosios organizacijos tinklalapyje, kitur internete,
-leidiniuose ar kitomis priemonėmis. Skelbimo ar informacinio pranešimo
-paskelbimo diena yra skelbimo paskelbimo data leidinio „Valstybės žinios“
-priede „Informaciniai pranešimai“, pranešimo dėl savanoriško ex ante
-skaidrumo paskelbimo diena yra pranešimo paskelbimo data Europos Sąjungos
-oficialiajame leidinyje, mažos vertės pirkimų atveju – Centrinėje viešųjų
-pirkimų informacinėje sistemoje.
-1 dalies redakcija nuo 2012 m. sausio 1 d.:
+leidinyje. Apie mažos vertės pirkimą, kurį perkančioji organizacija pagal pasitvirtintas
+taisykles numato skelbti viešai, skelbiama Centrinėje viešųjų pirkimų
+informacinėje sistemoje. Skelbimai, informaciniai pranešimai ir pranešimai dėl
+savanoriško ex ante skaidrumo gali būti papildomai skelbiami
+perkančiosios organizacijos tinklalapyje, kitur internete, leidiniuose ar
+kitomis priemonėmis. Skelbimo ar informacinio pranešimo paskelbimo diena yra
+skelbimo paskelbimo data leidinio „Valstybės žinios“ priede „Informaciniai
+pranešimai“, pranešimo dėl savanoriško ex ante skaidrumo paskelbimo
+diena yra pranešimo paskelbimo data Europos Sąjungos oficialiajame leidinyje,
+mažos vertės pirkimų atveju – Centrinėje viešųjų pirkimų informacinėje
+sistemoje.
+1 dalies redakcija nuo 2012-01-01:
 1.
 Perkančioji organizacija skelbimą apie supaprastintą pirkimą, šio įstatymo
 92 straipsnio 2 dalyje nurodytą informacinį pranešimą ir šio straipsnio 3
@@ -4319,10 +4542,10 @@ oficialiajame leidinyje.
 pranešimai“, Centrinėje viešųjų pirkimų informacinėje sistemoje ir Europos Sąjungos oficialiajame leidinyje skelbiamus skelbimus, informacinius
 pranešimus, pranešimus dėl savanoriško ex ante skaidrumo perkančiosios
 organizacijos privalo pateikti Viešųjų pirkimų tarnybai, o ši per
-3 darbo dienas išsiunčia juos spausdinti leidinio „Valstybės žinios“ priede
-„Informaciniai pranešimai“, Europos
-Sąjungos oficialiajame leidinyje
-ir paskelbia Centrinėje viešųjų pirkimų informacinėje sistemoje. Skelbimai,
+3 darbo dienas išsiunčia juos spausdinti leidinio „Valstybės žinios“ priede „Informaciniai
+pranešimai“, Europos Sąjungos
+oficialiajame leidinyje ir
+paskelbia Centrinėje viešųjų pirkimų informacinėje sistemoje. Skelbimai,
 informaciniai pranešimai, pranešimai dėl savanoriško ex ante skaidrumo perkančiosios
 organizacijos tinklalapyje, kitur internete, leidiniuose ar kitomis priemonėmis
 negali būti skelbiami anksčiau negu leidinio „Valstybės žinios“ priede
@@ -4330,7 +4553,7 @@ negali būti skelbiami anksčiau negu leidinio „Valstybės žinios“ priede
 vertės pirkimų atveju – Centrinėje viešųjų pirkimų informacinėje sistemoje.
 To paties skelbimo, informacinio pranešimo, pranešimo dėl savanoriško ex
 ante skaidrumo turinys visur turi būti tapatus.
-2 dalies redakcija nuo 2012 m. sausio 1 d.:
+2 dalies redakcija nuo 2012-01-01:
 2. Centrinėje viešųjų pirkimų informacinėje sistemoje
 ir Europos Sąjungos oficialiajame leidinyje skelbiamus skelbimus, informacinius pranešimus,  pranešimus dėl
 savanoriško ex ante skaidrumo
@@ -4396,7 +4619,7 @@ Perkančioji organizacija, skelbdama apie supaprastintą
 pirkimą, privalo nustatyti pakankamą paraiškų ar pasiūlymų pateikimo terminą,
 kuris negali būti trumpesnis kaip 7 darbo dienos nuo skelbimo apie pirkimą
 paskelbimo „Valstybės žinių“ priede „Informaciniai pranešimai“ dienos.
-89 straipsnio redakcija nuo 2012 m. sausio 1 d.:
+Straipsnio redakcija nuo 2012-01-01:
 89 straipsnis.
 Supaprastinto pirkimo pasiūlymų pateikimo terminai
 Perkančioji
@@ -4411,8 +4634,8 @@ Nr. 93-3986 (2009-08-04)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr.
 25-1174 (2010-03-02)
 
-90 straipsnis. Pasiūlymų
-vertinimas
+90 straipsnis.
+Pasiūlymų vertinimas
 Prekės, paslaugos ar darbai perkami iš to tiekėjo,
 kuris pateikė ekonomiškai naudingiausią pasiūlymą arba pasiūlė mažiausią kainą
 pagal šio įstatymo 39 straipsnio 7 dalyje nurodyta tvarka atlikto pasiūlymų
@@ -4471,41 +4694,27 @@ pakeitimai:
 92 straipsnis. Supaprastintų pirkimų ypatumai
 1.
 Perkančioji organizacija šio įstatymo 86 straipsnyje nustatyta tvarka privalo
-paskelbti apie kiekvieną supaprastintą pirkimą, išskyrus šio straipsnio 2 dalyje
-nustatytus atvejus.
-
-2 dalies redakcija iki 2011-08-21
-2. Perkančioji
-organizacija apie supaprastintą pirkimą gali neskelbti, jeigu yra bent viena iš
-šio straipsnio 3–7 dalyse nurodytų sąlygų. Tokiu atveju (išskyrus šio straipsnio 3 dalies
-3, 4 punktuose, 4 dalies 2, 3 punktuose, 5
-dalies 3 punkte, 6 dalies 2–5 punktuose, 7 dalies 2 punkte
-nurodytus pirkimus) perkančioji organizacija, priėmusi sprendimą pirkti prekių,
-paslaugų ar darbų neskelbdama apie pirkimą, apie tai privalo paskelbti
-informacinį pranešimą šio įstatymo 86
-straipsnyje nustatyta tvarka, o pirkimo sutartį sudaryti ne anksčiau kaip po 5
-darbo dienų nuo informacinio pranešimo paskelbimo dienos.
-2 dalies redakcija nuo 2011-08-21
+paskelbti apie kiekvieną supaprastintą pirkimą, išskyrus šio straipsnio 2
+dalyje nustatytus atvejus.
 2. Perkančioji organizacija apie supaprastintą pirkimą
 gali neskelbti, jeigu yra bent viena iš šio straipsnio 3–7 dalyse
 nurodytų sąlygų. Atlikdama supaprastintą neskelbiamą pirkimą šio straipsnio 3
 dalies 1, 2, 6 punktuose, 4 dalies 1 punkte, 5 dalies 1, 2, 4, 5 punktuose, 6
-dalies 1, 5 punktuose, 7 dalies 1 punkte nurodytais atvejais ir priėmusi
-sprendimą dėl laimėjusio pasiūlymo, perkančioji organizacija privalo paskelbti
+dalies 1, 5 punktuose, 7 dalies 1 punkte nurodytais atvejais ir priėmusi sprendimą
+dėl laimėjusio pasiūlymo, perkančioji organizacija privalo paskelbti
 informacinį pranešimą šio įstatymo 86 straipsnyje nustatyta tvarka, o pirkimo
 sutartį sudaryti ne anksčiau kaip po 5 darbo dienų nuo informacinio pranešimo
 paskelbimo dienos.
-
-3. Neskelbiant apie pirkimą gali būti
-perkamos prekės, paslaugos ar darbai, kai:
+3. Neskelbiant
+apie pirkimą gali būti perkamos prekės, paslaugos ar darbai, kai:
 1) pirkimas, apie kurį buvo skelbta, neįvyko, nes
 nebuvo gauta paraiškų ar pasiūlymų;
 2) atliekant
 pirkimą, apie kurį buvo skelbta, visi gauti pasiūlymai neatitiko pirkimo
 dokumentų reikalavimų arba buvo pasiūlytos per didelės perkančiajai
 organizacijai nepriimtinos kainos, o pirkimo sąlygos iš esmės nekeičiamos ir į
-neskelbiamą pirkimą kviečiami visi pasiūlymus pateikę tiekėjai, atitinkantys perkančiosios
-organizacijos nustatytus minimalius kvalifikacijos reikalavimus;
+neskelbiamą pirkimą kviečiami visi pasiūlymus pateikę tiekėjai, atitinkantys
+perkančiosios organizacijos nustatytus minimalius kvalifikacijos reikalavimus;
 3) dėl įvykių, kurių perkančioji organizacija negalėjo
 iš anksto numatyti, būtina skubiai įsigyti reikalingų prekių, paslaugų ar
 darbų. Aplinkybės, kuriomis grindžiama ypatinga skuba, negali priklausyti nuo
@@ -4525,15 +4734,15 @@ ir paslaugos:
 1) kai perkančioji organizacija pagal ankstesnę
 sutartį iš tam tikro tiekėjo pirko prekių arba paslaugų ir nustatė, kad iš jo
 tikslinga pirkti papildomai, techniniu požiūriu derinant su jau turimomis
-prekėmis ir suteiktomis paslaugomis, ir jeigu ankstesnieji pirkimai buvo efektyvūs,
-iš esmės nesikeičia prekių ar paslaugų kainos ir kitos sąlygos, o alternatyvūs
-pirkimai dėl techninio nesuderinamumo su ankstesniaisiais būtų nepriimtini, nes
-perkančiajai organizacijai įsigijus skirtingų techninių charakteristikų prekių
-ar paslaugų, ji negalėtų naudotis anksčiau pirktomis prekėmis ar paslaugomis
-ar patirtų didelių nuostolių. Jeigu papildomai perkamų prekių ar paslaugų
-kaina viršija 30 procentų ankstesnės pirkimų kainos, turi būti atliekama
-ekspertizė dėl papildomai perkamų prekių ar paslaugų techninių charakteristikų
-suderinamumo;
+prekėmis ir suteiktomis paslaugomis, ir jeigu ankstesnieji pirkimai buvo
+efektyvūs, iš esmės nesikeičia prekių ar paslaugų kainos ir kitos sąlygos, o
+alternatyvūs pirkimai dėl techninio nesuderinamumo su ankstesniaisiais būtų
+nepriimtini, nes perkančiajai organizacijai įsigijus skirtingų techninių
+charakteristikų prekių ar paslaugų, ji negalėtų naudotis anksčiau pirktomis
+prekėmis ar paslaugomis ar patirtų didelių nuostolių. Jeigu papildomai
+perkamų prekių ar paslaugų kaina viršija 30 procentų ankstesnės pirkimų kainos,
+turi būti atliekama ekspertizė dėl papildomai perkamų prekių ar paslaugų
+techninių charakteristikų suderinamumo;
 2) prekių ir paslaugų, skirtų Lietuvos Respublikos
 diplomatinėms atstovybėms, konsulinėms įstaigoms užsienyje ir Lietuvos
 Respublikos atstovybėms prie tarptautinių organizacijų, kariniams atstovams ir
@@ -4574,8 +4783,9 @@ perkamos paslaugos ir darbai, kai:
 paaiškėja, kad reikia papildomų darbų arba paslaugų, neįrašytų į sudarytą
 pirkimo sutartį, tačiau be kurių negalima užbaigti sutarties vykdymo. Tokia
 pirkimo sutartis gali būti sudaroma tik su tuo tiekėju, su kuriuo buvo sudaryta
-pradinė pirkimo sutartis, o jos ir visų kitų papildomai sudarytų pirkimo sutarčių
-kaina neturi viršyti 30 procentų pradinės pirkimo sutarties kainos;
+pradinė pirkimo sutartis, o jos ir visų kitų papildomai sudarytų pirkimo
+sutarčių kaina neturi viršyti 30 procentų pradinės pirkimo sutarties
+kainos;
 2) perkant iš esamo tiekėjo naujas paslaugas ar
 darbus, tokius pat, kokie buvo pirkti pagal ankstesnę pirkimo sutartį, su
 sąlyga, kad ankstesnioji sutartis buvo sudaryta skelbiant apie pirkimą ir kurį
@@ -4601,59 +4811,33 @@ keistas:
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr.
 2-36 (2011-01-06)
 
-93
-straipsnis. Teisė ginčyti perkančiosios organizacijos veiksmus ar priimtus
-sprendimus
+93 straipsnis.
+Teisė ginčyti perkančiosios organizacijos veiksmus ar priimtus sprendimus
 1. Tiekėjas, kuris mano, kad perkančioji organizacija
 nesilaikė šio įstatymo reikalavimų ir tuo pažeidė ar pažeis jo teisėtus
 interesus, šiame skyriuje nustatyta tvarka gali kreiptis į apygardos teismą,
 kaip pirmosios instancijos teismą, dėl:
-
-1 punkto redakcija iki 2011-10-01
-1) laikinųjų apsaugos priemonių
-taikymo, įskaitant pirkimo procedūros sustabdymą ar perkančiosios organizacijos
-priimto sprendimo vykdymo sustabdymą;
-1 punkto redakcija nuo 2011-10-01
 1) (neteko galios nuo 2011-10-01);
-
 2) perkančiosios organizacijos
 sprendimų, kurie neatitinka šio įstatymo reikalavimų, panaikinimo ar pakeitimo;
 3) žalos atlyginimo;
 4) pirkimo sutarties pripažinimo
 negaliojančia;
 5) alternatyvių sankcijų taikymo.
-
-2 dalies redakcija iki 2011-08-21
-2. Tiekėjas, norėdamas iki pirkimo sutarties
-sudarymo ginčyti perkančiosios organizacijos sprendimus ar veiksmus, pirmiausia
-turi pateikti pretenziją perkančiajai organizacijai šiame skyriuje nustatyta
-tvarka. Pretenzija turi būti pateikta raštu šio įstatymo 17 straipsnyje
-nurodytomis priemonėmis. Perkančiosios organizacijos sprendimas, priimtas
-išnagrinėjus tiekėjo pretenziją, gali būti skundžiamas teismui šiame skyriuje
-nustatyta tvarka.
-2 dalies redakcija nuo 2011-08-21 iki 2011-10-01
-2. Tiekėjas, norėdamas iki pirkimo sutarties
-sudarymo ginčyti perkančiosios organizacijos sprendimus ar veiksmus, pirmiausia
-turi pateikti pretenziją perkančiajai organizacijai šiame skyriuje nustatyta
-tvarka. Pretenzija turi būti pateikta faksu, elektroninėmis priemonėmis ar
-pasirašytinai per kurjerį. Perkančiosios organizacijos sprendimas, priimtas
-išnagrinėjus tiekėjo pretenziją, gali būti skundžiamas teismui šiame skyriuje
-nustatyta tvarka.
-Nuo 2011-10-01 straipsnis papildytas nauja 2 dalimi, buvusi 2 dalis
-laikoma 3 dalimi
 2. Tiekėjas gali pateikti prašymą teismui dėl
 laikinųjų apsaugos priemonių taikymo Lietuvos Respublikos civilinio proceso
 kodekso nustatyta tvarka.
-3. Tiekėjas, norėdamas iki pirkimo sutarties
-sudarymo ginčyti perkančiosios organizacijos sprendimus ar veiksmus, pirmiausia
-turi pateikti pretenziją perkančiajai organizacijai šiame skyriuje nustatyta
-tvarka. Pretenzija turi būti pateikta faksu, elektroninėmis priemonėmis ar
+3. Tiekėjas, norėdamas iki pirkimo sutarties sudarymo
+ginčyti perkančiosios organizacijos sprendimus ar veiksmus, pirmiausia turi
+pateikti pretenziją perkančiajai organizacijai šiame skyriuje nustatyta tvarka.
+Pretenzija turi būti pateikta faksu, elektroninėmis priemonėmis ar
 pasirašytinai per kurjerį. Perkančiosios organizacijos sprendimas, priimtas
 išnagrinėjus tiekėjo pretenziją, gali būti skundžiamas teismui šiame skyriuje
 nustatyta tvarka.
 Straipsnio
 pakeitimai:
-[Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
+[Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03,
+Žin., 2008, Nr. 81-3179 (2008-07-17)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 [Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)(papildyta nauja 2 dalimi)
 [Nr. XI-1494](../../pakeitimai/2011/XI-1494.md), 2011-06-21, Žin., 2011, Nr. 85-4137 (2011-07-13)
@@ -4671,24 +4855,15 @@ sprendimą išsiuntimo tiekėjams dienos;
 per 10 dienų (supaprastintų pirkimų atveju – per 5 darbo dienas) nuo paskelbimo apie perkančiosios organizacijos
 priimtą sprendimą dienos, jeigu šiame įstatyme nėra reikalavimo raštu
 informuoti tiekėjus apie perkančiosios organizacijos priimtus sprendimus.
-
-2 dalies redakcija iki 2011-10-01
-2. Jeigu perkančioji organizacija per nustatytą
-terminą neišnagrinėja jai pateiktos pretenzijos, tiekėjas turi teisę pareikšti
-ieškinį teismui per 15 dienų nuo tos dienos, kurią perkančioji organizacija
-turėjo raštu pranešti apie priimtą sprendimą pretenziją pateikusiam tiekėjui,
-suinteresuotiems kandidatams ir suinteresuotiems dalyviams.
-2 dalies redakcija nuo 2011-10-01
 2. Jeigu perkančioji organizacija per nustatytą
 terminą neišnagrinėja jai pateiktos pretenzijos, tiekėjas turi teisę pateikti
 prašymą ar pareikšti ieškinį teismui per 15 dienų nuo tos dienos, kurią
 perkančioji organizacija turėjo raštu pranešti apie priimtą sprendimą
 pretenziją pateikusiam tiekėjui, suinteresuotiems kandidatams ir
 suinteresuotiems dalyviams
-
-3. Tiekėjas turi teisę pareikšti ieškinį
-dėl pirkimo sutarties pripažinimo negaliojančia per 6 mėnesius nuo pirkimo
-sutarties sudarymo dienos.
+3.
+Tiekėjas turi teisę pareikšti ieškinį dėl pirkimo sutarties pripažinimo
+negaliojančia per 6 mėnesius nuo pirkimo sutarties sudarymo dienos.
 4. Tais atvejais, kai tiekėjui padaryta žala kildinama
 iš neteisėtų perkančiosios organizacijos veiksmų ar sprendimų, tačiau šiame
 įstatyme nenustatyta pareiga perkančiajai organizacijai raštu informuoti
@@ -4697,8 +4872,7 @@ Respublikos civiliniame kodekse nustatyti ieškinio pareiškimo senaties
 terminai.
 Straipsnio
 numeracijos pakeitimas:
-[Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03,
-Žin., 2008, Nr. 81-3179 (2008-07-17)
+[Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 Straipsnio
 pakeitimai:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
@@ -4725,48 +4899,7 @@ pirkimo procedūros terminų pasikeitimą.
 papildytas straipsniu:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 
-Straipsnio redakcija iki 2011-10-01
-95 straipsnis.
-Prašymo ar ieškinio nagrinėjimas teisme
-1. Tiekėjas, pateikęs prašymą ar pareiškęs ieškinį
-teismui, privalo nedelsdamas, bet ne vėliau kaip per 3 darbo dienas faksu,
-elektroninėmis priemonėmis ar pasirašytinai per kurjerį pateikti perkančiajai
-organizacijai prašymo ar ieškinio kopiją su priėmimo žyma ar kitais gavimo
-teisme įrodymais.
-2. Perkančioji organizacija, gavusi tiekėjo prašymo ar
-ieškinio teismui kopiją, negali sudaryti pirkimo sutarties, kol nesibaigė
-atidėjimo terminas ar šio įstatymo 941 straipsnio 2 dalyje, 951
-straipsnio 3 dalies 3 punkte ir 951 straipsnio 4 dalies 3 punkte
-nurodyti terminai ir kol perkančioji organizacija negavo teismo pranešimo apie:
-1) motyvuotą teismo nutartį, kuria atsisakoma priimti
-ieškinį;
-2) motyvuotą teismo nutartį dėl tiekėjo prašymo
-taikyti laikinąsias apsaugos priemones atmetimo, kai šis prašymas teisme buvo
-gautas iki ieškinio pareiškimo;
-3) teismo rezoliuciją priimti ieškinį netaikant
-laikinųjų apsaugos priemonių.
-3. Teismas, nedelsdamas, bet ne vėliau kaip per 3 dienas, informuoja
-perkančiąją organizaciją ir prašymą pateikusį ar ieškinį pareiškusį tiekėją
-apie motyvuotą nutartį ar rezoliuciją, priimtą pagal šio straipsnio 2 dalį.
-4. Jeigu dėl tiekėjo prašymo pateikimo ar ieškinio
-pareiškimo teismui pratęsiami anksčiau tiekėjams pranešti pirkimo procedūrų
-terminai, apie tai perkančioji organizacija išsiunčia tiekėjams pranešimus ir
-nurodo terminų pratęsimo priežastis.
-5. Teismas priima motyvuotą nutartį dėl laikinųjų
-apsaugos priemonių taikymo, vadovaudamasis ekonomiškumo ir efektyvumo
-principais bei viešuoju interesu. Teismas gali nuspręsti netaikyti laikinųjų
-apsaugos priemonių, jeigu jų neigiamos pasekmės galėtų viršyti jų teikiamą
-naudą.
-6. Teismui pareikštas ieškinys turi būti išnagrinėtas šiame įstatyme ir
-Lietuvos Respublikos civilinio proceso kodekse nustatyta rašytinio arba žodinio
-proceso tvarka. Ieškinys ar apeliacinis skundas turi būti išnagrinėtas ne vėliau
-kaip per 45 dienas nuo jo priėmimo dienos.
-7. Perkančioji organizacija, sužinojusi apie teismo
-sprendimą dėl tiekėjo prašymo ar ieškinio, nedelsdama raštu informuoja suinteresuotus kandidatus ir suinteresuotus dalyvius
-apie teismo priimtus sprendimus.
-Straipsnio redakcija nuo 2011-10-01
-95 straipsnis.
-Prašymo ar ieškinio nagrinėjimas teisme
+95 straipsnis. Prašymo ar ieškinio nagrinėjimas teisme
 1. Tiekėjas, pateikęs prašymą ar pareiškęs ieškinį
 teismui, privalo nedelsdamas, bet ne vėliau kaip per 3 darbo dienas faksu,
 elektroninėmis priemonėmis ar pasirašytinai per kurjerį pateikti perkančiajai
@@ -4785,8 +4918,8 @@ gautas iki ieškinio pareiškimo;
 laikinųjų apsaugos priemonių.
 3. Jeigu dėl tiekėjo prašymo pateikimo ar ieškinio
 pareiškimo teismui pratęsiami anksčiau tiekėjams pranešti pirkimo procedūrų
-terminai, apie tai perkančioji organizacija išsiunčia tiekėjams pranešimus ir
-nurodo terminų pratęsimo priežastis.
+terminai, apie tai perkančioji organizacija išsiunčia tiekėjams pranešimus ir nurodo
+terminų pratęsimo priežastis.
 4. Perkančioji organizacija, sužinojusi apie
 teismo sprendimą dėl tiekėjo prašymo ar ieškinio, nedelsdama raštu informuoja
 suinteresuotus kandidatus ir suinteresuotus dalyvius apie teismo priimtus
@@ -4818,16 +4951,9 @@ perkančioji organizacija, atlikdama tarptautinės vertės pirkimą, pažeidė �
 įstatymo 63 straipsnio 9 dalies 2 punkto ar 64 straipsnio 5, 6 ir 7 dalių
 nuostatas ir, sudarydama pirkimo sutartį, pasinaudojo išimtimi, leidžiančia
 netaikyti atidėjimo termino.
-
-2 dalies redakcija iki 2011-10-01
-2.
-Teismas gali pripažinti pirkimo sutartį negaliojančia ir kitų, šio straipsnio 1
-dalyje nenurodytų, šio įstatymo imperatyvių nuostatų pažeidimo atvejais.
-2 dalies redakcija nuo 2011-10-01
 2. Teismas gali pripažinti pirkimo sutartį
 negaliojančia ir kitų, šio straipsnio
 1 dalyje nenurodytų, šio įstatymo nuostatų pažeidimo atvejais
-
 3. Teismas negali pripažinti pirkimo
 sutarties negaliojančia pagal šio straipsnio
 1 dalies 1 punktą, jeigu yra visos šios sąlygos:
@@ -4876,20 +5002,6 @@ perkančioji organizacija pažeidė šio įstatymo 941 straipsnio 2
 dalies, 95 straipsnio 2 dalies ar 18 straipsnio 9 dalies reikalavimus, tačiau
 nėra kitų šio įstatymo 951 straipsnio 1 dalies 2 punkte nurodytų
 aplinkybių.
-
-2 dalies redakcija iki 2011-10-01
-2.
-Teismas gali nepripažinti pirkimo sutarties negaliojančia ir taikyti
-alternatyvias sankcijas pagal šio straipsnio 4 dalį, nors pirkimo sutartis buvo
-sudaryta neteisėtai pagal šio įstatymo 951 straipsnio 1 dalies
-nuostatas, jeigu dėl viešojo intereso, įskaitant su pirkimo sutartimi
-nesusijusius ekonominius interesus, dėl kurių pirkimo sutarties pripažinimas
-negaliojančia turėtų neproporcingų pasekmių, būtina išsaugoti pirkimo sutarties
-pasekmes. Tiesiogiai su pirkimo sutartimi susiję ekonominiai interesai apima inter
-alia išlaidas, susidariusias dėl vėlavimo vykdyti pirkimo sutartį, naujos
-pirkimo procedūros pradėjimo, pirkimo sutartį vykdančio tiekėjo pakeitimo,
-teisinių pareigų, kurios atsirado pripažinus pirkimo sutartį negaliojančia.
-2 dalies redakcija nuo 2011-10-01
 2. Teismas gali nepripažinti pirkimo sutarties
 negaliojančia ir taikyti alternatyvias sankcijas pagal šio straipsnio 4 dalį,
 nors pirkimo sutartis buvo sudaryta neteisėtai pagal šio įstatymo 951
@@ -4901,12 +5013,12 @@ ekonominiai interesai apima inter alia išlaidas, susidariusias dėl
 vėlavimo vykdyti pirkimo sutartį, naujos pirkimo procedūros pradėjimo, pirkimo
 sutartį vykdančio tiekėjo pakeitimo, teisinių pareigų, kurios atsirado
 pripažinus pirkimo sutartį negaliojančia
-
 3.
 Teismas, pripažindamas pirkimo sutartį negaliojančia tik nuo jo sprendimo
 įsiteisėjimo, papildomai turi taikyti alternatyvias sankcijas pagal šio
 straipsnio 4 dalies
-2 punktą, atsižvelgdamas į likusius neįvykdytus pirkimo sutarties įsipareigojimus.
+2 punktą, atsižvelgdamas į likusius neįvykdytus pirkimo sutarties
+įsipareigojimus.
 4. Teismo skiriamos alternatyvios
 sankcijos turi būti veiksmingos, proporcingos ir atgrasančios. Teismo taikomos
 alternatyvios sankcijos:
@@ -4931,12 +5043,11 @@ papildytas straipsniu:
 Žalos atlyginimas
 1.
 Teismas tenkina tiekėjo
-reikalavimą tik dėl žalos atlyginimo, jeigu pirkimo sutartis jau sudaryta, o
-perkančioji organizacija pirkimo procedūros metu laikėsi šio įstatymo 18
-straipsnio 1 ir 9 dalių, 32 straipsnio 7 dalies, 39 straipsnio 7 dalies, 41
-straipsnio 1 dalies, 94 straipsnio, 941 straipsnio 2 dalies, 95
-straipsnio 2 dalies, 951 straipsnio 1–4 dalių, 952
-straipsnio reikalavimų.
+reikalavimą tik dėl žalos atlyginimo, jeigu pirkimo sutartis jau sudaryta, o perkančioji
+organizacija pirkimo procedūros metu laikėsi šio įstatymo 18 straipsnio 1 ir 9
+dalių, 32 straipsnio 7 dalies, 39 straipsnio 7 dalies, 41 straipsnio 1 dalies,
+94 straipsnio, 941 straipsnio 2 dalies, 95 straipsnio 2 dalies, 951
+straipsnio 1–4 dalių, 952 straipsnio reikalavimų.
 2. Kai reikalaujama atlyginti žalą, kuri yra tokio pat
 dydžio kaip pasiūlymo parengimo arba dalyvavimo pirkimo procedūroje išlaidos,
 žalos atlyginimo reikalaujantis tiekėjas turi įrodyti žalos dydį, taip pat kad
@@ -5002,8 +5113,8 @@ pakeitimai:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 
 99 straipsnis. Neteko galios nuo 2010 m. kovo 2 d.
-Straipsnio numeracijos
-pakeitimas:
+Straipsnio
+numeracijos pakeitimas:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 Straipsnio
 pakeitimai:
@@ -5113,8 +5224,7 @@ atrinkimą statybinėms, geofizinėms, geologinėms ar panašioms reikmėms
 – vandens gręžinių gręžimo
 (žr. 45.25)
 – šachtų įrengimo (žr. 45.25)
-– naftos ir gamtinių dujų
-  telkinių
+– naftos ir gamtinių dujų telkinių
 žvalgymo, geofizinių, geologinių
   ir seisminių matavimų (žr. 74.20)
 
@@ -5360,9 +5470,9 @@ Staliaus dirbinių
 Ši klasė apima:
 – ne savos gamybos
   durų, langų,
-  durų ir langų rėmų, sumontuo­jamų
-  virtuvių, laiptinių, parduotuvių
-  armatūros ir pan. iš medžio
+  durų ir langų rėmų, sumontuo­jamų virtuvių,
+  laiptinių, parduotuvių armatūros ir
+  pan. iš medžio
 arba kitų medžiagų įrengimą
 – vidaus apdailos
   darbus, pavyzdžiui, lubų, medinių sienų
@@ -5691,7 +5801,8 @@ Nuo 90400000-1 iki
   90743200-9 (išskyrus 90712200-3),
 nuo 90910000-9 iki
   90920000-2 ir
-50190000-3, 50229000-6
+50190000-3,
+  50229000-6
 50243000-0
 
 1CPC naudojamas Viešųjų pirkimų įstatymo
@@ -5718,8 +5829,8 @@ Kate-gorijos Nr.
 
 Paslaugų pavadinimas
 
-Kodai pagal Laikinąjį svarbiausią produktų
-   klasifikatorių (CPC)
+Kodai pagal Laikinąjį svarbiausią produktų klasifikatorių
+   (CPC)
 
 Kodai pagal Bendrąjį viešųjų pirkimų žodyną
 (CPV)
@@ -5860,8 +5971,8 @@ KURIŲ TECHNINIŲ SPECIFIKACIJŲ APIBRĖŽIMAS
 reikšmėmis:
 1) darbų pirkimo atveju techninė specifikacija –
 pirkimo dokumentuose pateikta techninių reikalavimų visuma, nustatanti
-medžiagų, produktų bei tiekimų duomenis, kuriuos naudojant galima būtų
-medžiagą, produktą ir tiekimą apibūdinti tokiu būdu, kad būtų nustatyta jų ir
+medžiagų, produktų bei tiekimų duomenis, kuriuos naudojant galima būtų medžiagą,
+produktą ir tiekimą apibūdinti tokiu būdu, kad būtų nustatyta jų ir
 perkančiosios organizacijos reikmių atitiktis. Šie duomenys apima poveikio
 aplinkai rodiklius, visų reikalavimų pritaikymą (taip pat ir galimybę naudotis
 neįgaliesiems) ir jų atitikties įvertinimą, eksploatacines savybes, saugos
@@ -5900,8 +6011,8 @@ kuriuos statant numatoma šiuos produktus naudoti, esminius reikalavimus ir
 nustatantis techninius produkto reikalavimus;
 5) bendroji techninė
 specifikacija – techninė specifikacija, sudaryta laikantis valstybių narių
-pripažintos procedūros, paskelbta Europos Sąjungos oficialiajame leidinyje, siekiant
-užtikrinti jos vienodą taikymą visose valstybėse narėse;
+pripažintos procedūros, paskelbta Europos Sąjungos oficialiajame leidinyje,
+siekiant užtikrinti jos vienodą taikymą visose valstybėse narėse;
 6) techninis etalonas – bet kuris Europos
 standartų organizacijos paskelbtas produktas, išskyrus oficialius standartus,
 priimtas pagal procedūras, pritaikytas kintantiems rinkos poreikiams.
@@ -6007,14 +6118,22 @@ Nr. 213/2008, iš dalies keičiantis Europos Parlamento ir Tarybos reglamentą
 (EB) Nr. 2195/2002 dėl bendro viešųjų pirkimų žodyno (BVPŽ) (šiame įstatyme –
 CPV) ir Europos Parlamento ir Tarybos direktyvas 2004/17/EB ir 2004/18/EB dėl
 viešųjų pirkimų tvarkos, kad CPV būtų atnaujintas (tekstas svarbus EEE ) (OL 2008 L 74, p. 1).
-12. 2009 m. balandžio 23 d. Europos Parlamento ir
-Tarybos direktyva 2009/33/EB dėl skatinimo naudoti netaršias ir efektyviai
-energiją vartojančias kelių transporto priemones (OL 2009 L 120, p. 5).
+12. 2009 m. balandžio 23 d. Europos Parlamento ir Tarybos
+direktyva 2009/33/EB dėl skatinimo naudoti netaršias ir efektyviai energiją
+vartojančias kelių transporto priemones (OL 2009 L 120, p. 5).
+Priedas
+papildomas 13 punktu nuo 2012-01-01:
+13. 2011 m. rugpjūčio 19 d. Komisijos
+įgyvendinimo reglamentas (ES) Nr. 842/2011, kuriuo nustatomos standartinės
+formos, naudojamos skelbiant su viešaisiais pirkimais susijusius pranešimus, ir
+panaikinamas Reglamentas (EB) Nr. 1564/2005 (OL 2011 L 222,
+p. 1).
 Priedo
 pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
 
 __________________
 
@@ -6090,18 +6209,18 @@ veiklos vykdymo trečiojoje šalyje, kai tam fiziškai nenaudojami Europos
 Bendrijos tinklai bei geografinė erdvė, 3 dalies 3 punkto nuostatos dėl
 paslaugų apyvartos Europos Bendrijoje, 4 dalies nuostata dėl informacijos
 perdavimo Europos Komisijai bei 5 dalies ir 16 straipsnio 2 dalies nuostata dėl
-informacijos perdavimo Europos Komisijai, 19 straipsnio 1 dalies nuostata dėl
-spausdinimo Europos Bendrijų oficialių leidinių tarnybos specialiame leidinyje,
-5, 6 bei 7 dalys, 20 straipsnio 2 dalies 21 punkto nuostata dėl nuorodos į
-paskelbimą Europos Bendrijų oficialių leidinių tarnybos specialiame leidinyje,
-23 straipsnio 2 dalies nuostata dėl terminų skaičiavimo nuo skelbimo apie
-pirkimą išspausdinti išsiuntimo Europos Bendrijų oficialių leidinių tarnybos
-specialiam leidiniui, 29 straipsnio 4 dalies nuostata dėl kompetentingų
-institucijų sąrašo pateikimo šalims Europos Sąjungos narėms bei Europos
-Komisijai, 34 straipsnio 4 dalis, 45 straipsnio 1 dalies 2 punkto nuostata dėl
-Europos Komisijos informavimo, 104 straipsnis, 105 straipsnis ir 106 straipsnio
-1 dalies nuostata dėl Europos Bendrijų teisės aktų reikalavimų įsigalioja nuo
-Lietuvos Respublikos narystės Europos Sąjungoje dienos.
+informacijos perdavimo Europos Komisijai, 19 straipsnio 1 dalies nuostata dėl spausdinimo
+Europos Bendrijų oficialių leidinių tarnybos specialiame leidinyje, 5, 6 bei 7
+dalys, 20 straipsnio 2 dalies 21 punkto nuostata dėl nuorodos į paskelbimą
+Europos Bendrijų oficialių leidinių tarnybos specialiame leidinyje, 23
+straipsnio 2 dalies nuostata dėl terminų skaičiavimo nuo skelbimo apie pirkimą
+išspausdinti išsiuntimo Europos Bendrijų oficialių leidinių tarnybos specialiam
+leidiniui, 29 straipsnio 4 dalies nuostata dėl kompetentingų institucijų sąrašo
+pateikimo šalims Europos Sąjungos narėms bei Europos Komisijai, 34 straipsnio 4
+dalis, 45 straipsnio 1 dalies 2 punkto nuostata dėl Europos Komisijos
+informavimo, 104 straipsnis, 105 straipsnis ir 106 straipsnio 1 dalies nuostata
+dėl Europos Bendrijų teisės aktų reikalavimų įsigalioja nuo Lietuvos
+Respublikos narystės Europos Sąjungoje dienos.
 Įsigaliojus šiam Įstatymui, iki jo
 įsigaliojimo paskelbti (kvietimą paskelbus spaudoje arba jį išsiuntus tiekėjams
 (rangovams) pirkimai atliekami ir gauti skundai nagrinėjami pagal 1999 m. birželio 3 d. priimto Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. VIII-1210 (Žin.,
@@ -6322,7 +6441,18 @@ VIEŠŲJŲ PIRKIMŲ
 Šis įstatymas, išskyrus 2 straipsnio 2 ir 3
 dalis, įsigalioja 2011-08-21; 2 straipsnio 2 ir 3 dalys įsigalioja 2011-08-01.
 
+23.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1605](../../pakeitimai/2011/XI-1605.md), 2011-09-29, Žin., 2011, Nr. 123-5813 (2011-10-13)
+VIEŠŲJŲ PIRKIMŲ ĮSTATYMO 7, 8, 10, 22, 24, 25, 56, 74 STRAIPSNIŲ
+PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 8(1), 8(2) STRAIPSNIAIS ĮSTATYMAS
+Šis
+įstatymas, išskyrus šio straipsnio 2 ir 3 dalis, įsigalioja 2012 m.
+sausio 1 d.
+
 *** Pabaiga ***
 
-Redagavo Aušra Bodin (2011-07-15)
-                  aubodi@lrs.lt
+Redagavo Aušrinė
+Trapinskienė (2011-10-14)
+                  ausrine.trapinskiene@lrs.lt
