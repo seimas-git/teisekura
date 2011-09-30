@@ -1308,13 +1308,13 @@ Vaiko teisių apsaugos kontrolierius
 
 7.
 
-7 punkto redakcija iki 2011 m. kovo 1
+7 punkto redakcija iki 2012 m. kovo 1
   d.:
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Valstybinės
-  lošimų priežiūros komisijos, Vertybinių popierių komisijos, Vyriausiosios
-  rinkimų komisijos ir Vyriausiosios tarnybinės etikos komisijos:
+  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Vertybinių
+  popierių komisijos, Vyriausiosios rinkimų komisijos ir Vyriausiosios
+  tarnybinės etikos komisijos:
 
 7.1.
 
@@ -1336,7 +1336,7 @@ nariai
 
 7.
 
-7 punkto redakcija nuo 2011 m. kovo 1
+7 punkto redakcija nuo 2012 m. kovo 1
   d.:
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
@@ -1480,7 +1480,8 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. IX-1918](../../pakeitimai/2003/IX-1918.md), 2003-12-18, Žin., 2003, Nr. 123-5589 (2003-12-30)
 [Nr. X-128](../../pakeitimai/2005/X-128.md), 2005-02-15,
 Žin., 2005, Nr. 28-877 (2005-02-26)
-[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904.md), 2006-07-19, Žin., 2006, Nr. 87-3400 (2006-08-08)
+[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904.md), 2006-07-19,
+Žin., 2006, Nr. 87-3400 (2006-08-08)
 [Nr. X-1253](../../pakeitimai/2007/X-1253.md), 2007-07-03, Žin., 2007, Nr. 80-3223 (2007-07-19)
 [Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18, Žin., 2007, Nr. 140-5757 (2007-12-29)
 [Nr. X-1688](../../pakeitimai/2008/X-1688.md), 2008-07-03, Žin., 2008, Nr. 81-3188 (2008-07-17)
@@ -1492,9 +1493,9 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-865](../../pakeitimai/2010/XI-865.md), 2010-06-03, Žin., 2010, Nr. 71-3543 (2010-06-19)
 [Nr. XI-866](../../pakeitimai/2010/XI-866.md), 2010-06-03, Žin., 2010, Nr. 71-3544 (2010-06-19)
 [Nr. XI-951](../../pakeitimai/2010/XI-951.md), 2010-06-30, Žin., 2010, Nr. 82-4305 (2010-07-13)
-[Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02,
-Žin., 2010, Nr. 86-4531 (2010-07-20)
+[Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02, Žin., 2010, Nr. 86-4531 (2010-07-20)
 [Nr. XI-1581](../../pakeitimai/2011/XI-1581.md), 2011-09-15, Žin., 2011, Nr. 119-5614 (2011-10-01)
+[Nr. XI-1582](../../pakeitimai/2011/XI-1582.md), 2011-09-15, Žin., 2011, Nr. 119-5615 (2011-10-01)
 
 ________________
 
@@ -1617,8 +1618,7 @@ STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 5(1) STRAIPSNIU IR
 14.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03,
-Žin., 2003, Nr. 59-2639 (2003-06-20)
+[Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03, Žin., 2003, Nr. 59-2639 (2003-06-20)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 4
 STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
@@ -1661,8 +1661,7 @@ APMOKĖJIMO ĮSTATYMO PAKEITIMO ĮSTATYMAS
 19.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1253](../../pakeitimai/2007/X-1253.md), 2007-07-03,
-Žin., 2007, Nr. 80-3223 (2007-07-19)
+[Nr. X-1253](../../pakeitimai/2007/X-1253.md), 2007-07-03, Žin., 2007, Nr. 80-3223 (2007-07-19)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV
 SKIRSNIO PAPILDYMO ĮSTATYMAS
@@ -1758,21 +1757,30 @@ POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEI
 Šio
 įstatymo 2 straipsnis įsigalioja 2012 m. sausio 1 d.
 Šio
-įstatymo pakeitimas:
+įstatymo pakeitimai:
+1)
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-866](../../pakeitimai/2010/XI-866.md), 2010-06-03, Žin., 2010, Nr. 71-3544 (2010-06-19)
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
 ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+2)
 Įstatymo Nr. XI-224 galiojimas
 pakeistas:
-Lietuvos
-Respublikos Seimas, Įstatymas
+Lietuvos Respublikos
+Seimas, Įstatymas
 [Nr. XI-951](../../pakeitimai/2010/XI-951.md), 2010-06-30, Žin., 2010, Nr. 82-4305 (2010-07-13)
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
 ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+3)
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1582](../../pakeitimai/2011/XI-1582.md), 2011-09-15, Žin., 2011, Nr. 119-5615 (2011-10-01)
+VALSTYBĖS
+POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
+ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 28.
 Lietuvos
@@ -1781,8 +1789,8 @@ Respublikos Seimas, Įstatymas
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
 ĮSTATYMAS
-Šis įstatymas įsigalioja 2009 m. rugpjūčio 1 d. ir galioja
-iki 2011 m. gruodžio 31 d.
+Šis įstatymas įsigalioja 2009 m. rugpjūčio 1 d. ir
+galioja iki 2011 m. gruodžio 31 d.
 Įstatymo
 galiojimas keistas:
 Lietuvos
