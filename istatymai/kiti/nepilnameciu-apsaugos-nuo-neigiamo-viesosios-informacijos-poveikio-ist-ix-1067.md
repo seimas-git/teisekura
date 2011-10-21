@@ -165,7 +165,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 
-3. Prieigos prie viešųjų kompiuterių tinklų (interneto) paslaugas teikiantys asmenys privalo užtikrinti Informacinės visuomenės plėtros komiteto prie Lietuvos Respublikos Vyriausybės (toliau – Informacinės visuomenės plėtros komitetas) aprobuotų žalingo interneto turinio, darančio neigiamą poveikį nepilnamečiams, filtravimo priemonių įdiegimą ir veikimą. Informacinės visuomenės plėtros komiteto teikimu Vyriausybė nustato prieigos prie viešųjų kompiuterių tinklų (interneto) vietose privalomų filtravimo priemonių naudojimo tvarką.
+3. Prieigos prie viešųjų kompiuterių tinklų (interneto) paslaugas teikiantys asmenys privalo užtikrinti Lietuvos Respublikos ryšių reguliavimo tarnybos (toliau – Ryšių reguliavimo tarnyba) aprobuotų žalingo interneto turinio, darančio neigiamą poveikį nepilnamečiams, filtravimo priemonių įdiegimą ir veikimą. Ryšių reguliavimo tarnybos teikimu Vyriausybė nustato prieigos prie viešųjų kompiuterių tinklų (interneto) vietose privalomų filtravimo priemonių naudojimo tvarką. Ryšių reguliavimo tarnyba atsakinga už šios dalies nuostatų įgyvendinimo priežiūrą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1624](../../pakeitimai/2011/XI-1624.md), 2011-10-21, Žin., 2011, Nr. 132-6277 (2011-11-05), i. k. 1111010ISTA0XI-1624
 
 4. Kompiuterinių žaidimų gamintojai ir (ar) platintojai privalo žymėti kompiuterinius žaidimus pagal vartotojų amžiaus cenzą Vyriausybės nustatyta tvarka.
 
@@ -243,7 +245,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 6) savivaldybių vykdomosios institucijos;
 
-7) Informacinės visuomenės plėtros komitetas;
+7) Ryšių reguliavimo tarnyba;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1624](../../pakeitimai/2011/XI-1624.md), 2011-10-21, Žin., 2011, Nr. 132-6277 (2011-11-05), i. k. 1111010ISTA0XI-1624
 
 8) Policijos departamentas prie Vidaus reikalų ministerijos.
 
@@ -290,3 +294,8 @@ Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-594](../../pakeitimai/2009/XI-333.md), 2009-12-22, Žin., 2009, Nr. 154-6959 (2009-12-28), i. k. 1091010ISTA00XI-594
 Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo 1, 2, 3, 4, 5, 7, 9 straipsnių pakeitimo ir papildymo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1624](../../pakeitimai/2011/XI-1624.md), 2011-10-21, Žin., 2011, Nr. 132-6277 (2011-11-05), i. k. 1111010ISTA0XI-1624
+Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo 7 ir 9 straipsnių pakeitimo įstatymas
