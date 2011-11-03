@@ -179,7 +179,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 1. Lietuvos Respublikos Konstitucijos 47 straipsnio 3 dalies įgyvendinimo konstitucinio įstatymo trečiasis skirsnis galioja iki Lietuvos Respublikos įstojimo į Europos Sąjungą dienos. Lietuvos Respublikos Konstitucijos 47 straipsnio 3 dalies įgyvendinimo konstitucinio įstatymo antrasis skirsnis įsigalioja nuo Lietuvos Respublikos įstojimo į Europos Sąjungą dienos, išskyrus šio straipsnio 2 dalyje nustatytą išimtį dėl žemės ūkio paskirties ir miškų ūkio paskirties žemės įsigijimo.
 
-2. Šio Įstatymo 4 straipsnyje nustatytus kriterijus atitinkantys užsienio subjektai, išskyrus tuos užsieniečius, kurie ne mažiau kaip 3 metus Lietuvoje nuolat gyveno ir vertėsi žemės ūkio veikla, ir užsienio juridinius asmenis bei kitas užsienio organizacijas, įsteigusius Lietuvoje atstovybes ar filialus, negali įsigyti žemės ūkio paskirties ir miškų ūkio paskirties žemės iki Lietuvos Respublikos stojimo į Europos Sąjungą sutartyje apibrėžto 7 metų pereinamojo laikotarpio pabaigos.
+2. Šio Įstatymo 4 straipsnyje nustatytus kriterijus atitinkantys užsienio subjektai, išskyrus tuos užsieniečius, kurie ne mažiau kaip 3 metus Lietuvoje nuolat gyveno ir vertėsi žemės ūkio veikla, ir užsienio juridinius asmenis bei kitas užsienio organizacijas, įsteigusius Lietuvoje atstovybes ar filialus, negali įsigyti žemės ūkio paskirties ir miškų ūkio paskirties žemės iki 2014 m. balandžio 30 d.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1626](../pakeitimai/2011/XI-1626.md), 2011-11-03, Žin., 2011, Nr. 135-6404 (2011-11-12), i. k. 1111010ISTA0XI-1626
 
 3. Nuo tos dienos, kurią Lietuvos Respublika taps Europos Sąjungos nare, galios tik tos šio Įstatymo nuostatos, kurios neprieštaraus Lietuvos Respublikos stojimo į Europos Sąjungą sutarčiai.
 
@@ -193,3 +195,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1381](../pakeitimai/2003/IX-1381.md), 2003-03-20, Žin., 2003, Nr. 34-1418 (2003-04-09), i. k. 1031010ISTA0IX-1381
 Lietuvos Respublikos Konstitucijos 47 straipsnio antrojoje dalyje numatyto žemės sklypų įsigijimo nuosavybėn subjektų, tvarkos, sąlygų ir apribojimų konstitucinio įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XI-1626](../pakeitimai/2011/XI-1626.md), 2011-11-03, Žin., 2011, Nr. 135-6404 (2011-11-12), i. k. 1111010ISTA0XI-1626
+Lietuvos Respublikos Konstitucijos 47 straipsnio 3 dalies įgyvendinimo konstitucinio įstatymo 17 straipsnio pakeitimo konstitucinis įstatymas
