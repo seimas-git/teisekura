@@ -374,14 +374,6 @@ Straipsnio pakeitimai:
 
 10
 straipsnis. Draudimo išmokos mokėjimo tvarka
-1 dalies
-redakcija iki 2010 m. gruodžio 31 d.:
-1.
-Draudimo išmokos išmokamos litais per 3 mėnesius nuo draudžiamojo įvykio
-dienos. Draudimo įmonės taryba gali pratęsti šį terminą ne ilgiau kaip 3
-mėnesiams (indėlių draudimo atveju – ne daugiau kaip du kartus po 3 mėnesius).
-1 dalies
-redakcija nuo 2010 m. gruodžio 31 d.:
 1.
 Draudimo išmokos indėlininkams išmokamos litais per 20 darbo dienų nuo
 draudžiamojo įvykio dienos. Draudimo įmonės taryba, esant išskirtinėms
@@ -389,10 +381,9 @@ aplinkybėms, suderinusi su priežiūros institucija, gali pratęsti šį termin
 ilgiau kaip 10 darbo dienų. Draudimo išmokos investuotojams išmokamos litais
 per 3 mėnesius nuo draudžiamojo įvykio dienos. Draudimo įmonės taryba gali
 pratęsti šį terminą ne ilgiau kaip 3 mėnesiams.
-
-2.
-Indėlininko ar investuotojo teisė gauti draudimo išmoką galioja 5 metus nuo
-draudžiamojo įvykio dienos.
+2. Indėlininko
+ar investuotojo teisė gauti draudimo išmoką galioja 5 metus nuo draudžiamojo
+įvykio dienos.
 3.
 Draudimo išmoką apskaičiuoja ir moka draudimo įmonė, remdamasi draudėjo
 draudžiamojo įvykio dienos duomenimis apie indėlininkus ar investuotojus, jų
@@ -451,10 +442,10 @@ sugyventiniams, tėvams ir įtėviams;
 banko, kredito unijos ar įmonės paskolos gavėjams, jeigu indėliai ar
 įsipareigojimai investuotojui ne didesni už jų įsipareigojimus (negrąžintas
 paskolas su palūkanomis). Jeigu banko, kredito unijos ar įmonės paskolos gavėjo
-indėlis ar įsipareigojimai investuotojui yra didesni už šio gavėjo įsipareigojimus
-(negrąžintas paskolas su palūkanomis), draudimo suma skaičiuojama iš indėlio ar
-įsipareigojimų investuotojui atimant gavėjo įsipareigojimus, bet negali būti
-didesnė, negu nurodyta šio Įstatymo 9 straipsnio 3 dalyje;
+indėlis ar įsipareigojimai investuotojui yra didesni už šio gavėjo
+įsipareigojimus (negrąžintas paskolas su palūkanomis), draudimo suma skaičiuojama
+iš indėlio ar įsipareigojimų investuotojui atimant gavėjo įsipareigojimus, bet
+negali būti didesnė, negu nurodyta šio Įstatymo 9 straipsnio 3 dalyje;
 5) už
 anoniminėse ir koduotose sąskaitose laikomus indėlius;
 6) už
@@ -470,7 +461,43 @@ Straipsnio pakeitimai:
 [Nr. X-84](../../pakeitimai/2005/X-84.md), 2005-01-20,
 Žin., 2005, Nr. 18-578 (2005-02-08)
 [Nr. X-1429](../../pakeitimai/2008/X-1429.md), 2008-01-18, Žin., 2008, Nr. 15-512 (2008-02-05)
- KETVIRTASIS SKIRSNISINFORMAVIMAS APIE DRAUDIMĄ IR DRAUDIMO NUTRAUKIMAS
+
+121 straipsnis. Banko turto,
+teisių, sandorių ir įsipareigojimų perdavimo finansavimas
+1. Draudimo
+įmonė, iš priežiūros institucijos gavusi informaciją apie pagal Lietuvos
+Respublikos bankų įstatymo 761 straipsnio nuostatas numatomą vykdyti
+banko turto, teisių, sandorių ir įsipareigojimų perdavimą kitam bankui,
+sprendžia klausimą dėl dalyvavimo banko turto, teisių ir įsipareigojimų
+perdavimo finansavime.
+2. Draudimo
+įmonė dalyvauja banko turto, teisių, sandorių ir įsipareigojimų perdavimo
+finansavime vienu ar abiem šiais būdais:
+1) apmokėdama
+pagal Lietuvos Respublikos finansinio tvarumo įstatymo 71 straipsnio
+nuostatas steigiamo laikinojo banko akcijas;
+2) pervesdama
+lėšas laikinajam bankui ar kitam bankui, kuris pagal Lietuvos Respublikos bankų
+įstatymo 761 straipsnio nuostatas perima banko turtą, teises ir
+įsipareigojimus, tam, kad būtų padengta perduodamų įsipareigojimų vertės ir
+kartu perduodamo turto, teisių ir sandorių vertės skirtumo suma.
+3. Jeigu
+draudimo įmonė dalyvauja banko turto, teisių, sandorių ir įsipareigojimų
+perdavimo finansavime, bendra draudimo įmonės mokama suma neturi viršyti sumos,
+kurią, įvykus draudžiamajam įvykiui, draudimo įmonė pagal šį Įstatymą privalėtų
+išmokėti banko, kurio turtas, teisės ir įsipareigojimai perduodami,
+indėlininkams ir investuotojams.
+4. Draudimo
+įmonės dalyvavimas banko turto, teisių, sandorių ir įsipareigojimų perdavimo
+finansavime šio straipsnio 2 dalies 2 punkte nurodytu būdu prilyginamas
+draudimo išmokos banko indėlininkams ir investuotojams išmokėjimui, ir bankas,
+kurio turtas, teisės ir įsipareigojimai perduodami, panaudota finansavimui suma
+privalo padidinti įsipareigojimus draudimo įmonei.
+Įstatymas
+papildytas straipsniu:
+[Nr. XI-1712](../../pakeitimai/2011/XI-1712.md), 2011-11-17, Žin., 2011, Nr. 139-6552 (2011-11-18)
+
+KETVIRTASIS SKIRSNISINFORMAVIMAS APIE DRAUDIMĄ IR DRAUDIMO NUTRAUKIMAS
 13
 straipsnis. Informavimas apie draudimą
 1.
@@ -588,8 +615,7 @@ draudimo įmonės veiklos užtikrinimu.
 Straipsnio pakeitimai:
 [Nr. X-84](../../pakeitimai/2005/X-84.md), 2005-01-20,
 Žin., 2005, Nr. 18-578 (2005-02-08)
-[Nr. XI-376](../../pakeitimai/2009/X-1749--2009-08-04.md), 2009-07-21,
-Žin., 2009, Nr. 93-3969 (2009-08-04)
+[Nr. XI-376](../../pakeitimai/2009/X-1749--2009-08-04.md), 2009-07-21, Žin., 2009, Nr. 93-3969 (2009-08-04)
 
 19
 straipsnis. Draudimo įmonės veiklos tikslai
@@ -620,8 +646,8 @@ tikrinti, ar teisingai apskaičiuotos ir mokamos draudėjų draudimo įmokos;
 6) gauti
 iš draudėjo informaciją, reikalingą funkcijoms atlikti;
 7)
-tikrinti, ar draudėjai yra pasirengę pateikti draudimo įmonei duomenis,
-reikalingus draudimo išmokoms apskaičiuoti;
+tikrinti, ar draudėjai yra pasirengę pateikti draudimo įmonei duomenis, reikalingus
+draudimo išmokoms apskaičiuoti;
 8) gauti
 iš draudėjų priežiūros institucijų šią informaciją: apie draudėjams pritaikytas
 poveikio priemones; apie nustatytas problemas, galinčias sukelti draudžiamąjį
@@ -637,13 +663,11 @@ turto dalį;
 11)
 sudaryti turto vertinimo sutartis su asmenimis, turinčiais teisę vertinti
 vertybinius popierius;
-12)
-įstatymų nustatytais atvejais ir tvarka priimti sprendimą paimti banko akcijas
-iš banko akcininkų visuomenės poreikiams, taip pat teisės aktų nustatyta tvarka
-patikėjimo teise valdyti, naudoti ir disponuoti paimtomis akcijomis;
-13) jei
-priimamas sprendimas paimti banko akcijas iš banko akcininkų visuomenės
-poreikiams, gauti iš Centrinio depozitoriumo banko akcijų savininkų sąrašą;
+12) šio
+Įstatymo 121 straipsnyje nustatytais būdais ir sąlygomis dalyvauti
+banko turto, teisių, sandorių ir įsipareigojimų perdavimo finansavime;
+13) (neteko
+galios nuo 2011-11-18);
 14)
 verstis kita draudimo įmonės įstatuose nurodyta veikla.
 2.
@@ -659,6 +683,7 @@ Straipsnio pakeitimai:
 [Nr. X-84](../../pakeitimai/2005/X-84.md), 2005-01-20,
 Žin., 2005, Nr. 18-578 (2005-02-08)
 [Nr. XI-376](../../pakeitimai/2009/X-1749--2009-08-04.md), 2009-07-21, Žin., 2009, Nr. 93-3969 (2009-08-04)
+[Nr. XI-1712](../../pakeitimai/2011/XI-1712.md), 2011-11-17, Žin., 2011, Nr. 139-6552 (2011-11-18)
 
 21
 straipsnis. Draudimo įmonės organai
@@ -708,12 +733,11 @@ indėlių ar įsipareigojimų investuotojams papildomo draudimo tvarką;
 9) teikia
 draudimo įmonės savininko teises ir pareigas įgyvendinančiai institucijai savo
 veiklos metinę ataskaitą;
-10) įstatymų
-nustatytais atvejais ir tvarka, suderinusi su draudimo įmonės savininko
-teises ir pareigas įgyvendinančia institucija, priima sprendimą paimti
-banko akcijas iš banko akcininkų visuomenės poreikiams ir sprendžia dėl šių
-akcijų apmokėjimo, nustato lėšų, skiriamų banko veiklos saugumui ir patikimumui
-atkurti, dydį;
+10) suderinusi
+su draudimo įmonės savininko teises ir pareigas įgyvendinančia
+institucija, priima sprendimą šio Įstatymo 121 straipsnyje
+nustatytais būdais ir sąlygomis dalyvauti banko turto, teisių, sandorių ir
+įsipareigojimų perdavimo finansavime;
 11) atlieka
 kitas šiame Įstatyme ir įstatuose nustatytas funkcijas.
 6. Draudimo
@@ -725,6 +749,7 @@ Straipsnio pakeitimai:
 Žin., 2005, Nr. 18-578 (2005-02-08)
 [Nr. X-1429](../../pakeitimai/2008/X-1429.md), 2008-01-18, Žin., 2008, Nr. 15-512 (2008-02-05)
 [Nr. XI-376](../../pakeitimai/2009/X-1749--2009-08-04.md), 2009-07-21, Žin., 2009, Nr. 93-3969 (2009-08-04)
+[Nr. XI-1712](../../pakeitimai/2011/XI-1712.md), 2011-11-17, Žin., 2011, Nr. 139-6552 (2011-11-18)
 
 22
 straipsnis. Draudimo įmonės komercinių paslapčių saugojimas
@@ -756,8 +781,8 @@ fondo.
 atveju, kai draudimo išmokoms mokėti viename iš fondų trūksta pinigų, o kitame
 jų yra, draudimo išmokos gali būti mokamos iš fondo, kuriame yra lėšų, tačiau
 prieš naudojant kitą fondą, visų pirma panaudojamas privalomasis rezervas. Po
-to draudimo įmokos, mokamos į fondą, kuriame trūko lėšų draudimo išmokoms
-išmokėti, pirmiausia naudojamos lėšoms grąžinti į kitą fondą.
+to draudimo įmokos, mokamos į fondą, kuriame trūko lėšų draudimo išmokoms išmokėti,
+pirmiausia naudojamos lėšoms grąžinti į kitą fondą.
 Straipsnio pakeitimai:
 [Nr. IX-2068](../../pakeitimai/2004/IX-2068.md), 2004-03-23, Žin., 2004, Nr. 54-1829 (2004-04-15)
 [Nr. X-84](../../pakeitimai/2005/X-84.md), 2005-01-20,
@@ -792,19 +817,13 @@ Straipsnio pakeitimai:
 
 25 straipsnis. Indėlių draudimo fondo ir
 Įsipareigojimų investuotojams draudimo fondo pajamos ir sąnaudos
-1. Indėlių draudimo
-fondo ir Įsipareigojimų investuotojams draudimo fondo pajamas sudaro draudimo
-įmokos, sumos, įstatymų nustatyta tvarka išieškotos iš likviduojamo draudėjo,
-pajamos iš Indėlių draudimo fondo ir Įsipareigojimų investuotojams draudimo
-fondo investicijų, lėšos, gautos pardavus banko, kurio akcijos iš akcininkų
-paimtos visuomenės poreikiams, akcijas ar turtą, taip pat kitos sumos.
-2. Indėlių
-draudimo fondo ir Įsipareigojimų investuotojams draudimo fondo sąnaudas sudaro
-draudimo išmokos, Indėlių draudimo fondo ir Įsipareigojimų investuotojams
-draudimo fondo administravimo sąnaudos, sumos paimtoms banko akcijoms iš banko
-akcininkų visuomenės poreikiams apmokėti, taip pat sumos, skirtos banko, kurio
-akcijos iš akcininkų paimtos visuomenės poreikiams, veiklos saugumui ir
-patikimumui atkurti.
+1. Indėlių
+draudimo fondo ir Įsipareigojimų investuotojams draudimo fondo pajamas sudaro
+draudimo įmokos, sumos, įstatymų nustatyta tvarka išieškotos iš likviduojamo
+draudėjo, pajamos iš Indėlių draudimo fondo ir Įsipareigojimų investuotojams
+draudimo fondo investicijų, lėšos, gautos pardavus laikinojo banko akcijas ar po
+laikinojo banko likvidavimo likusį turtą, taip pat kitos sumos.
+2. Indėlių draudimo fondo ir Įsipareigojimų investuotojams draudimo fondo sąnaudas sudaro draudimo išmokos, Indėlių draudimo fondo ir Įsipareigojimų investuotojams draudimo fondo administravimo sąnaudos, sumos, skirtos dalyvauti banko turto, teisių, sandorių ir įsipareigojimų perdavimo finansavime.
 3. Indėlių
 draudimo fondo ir Įsipareigojimų investuotojams draudimo fondo administravimo
 sąnaudų dydį, įvertinusi kiekvieno iš fondų laukiamas administravimo sąnaudas
@@ -814,6 +833,7 @@ sąmatą.
 Straipsnio pakeitimai:
 [Nr. IX-2068](../../pakeitimai/2004/IX-2068.md), 2004-03-23, Žin., 2004, Nr. 54-1829 (2004-04-15)
 [Nr. X-1429](../../pakeitimai/2008/X-1429.md), 2008-01-18, Žin., 2008, Nr. 15-512 (2008-02-05)
+[Nr. XI-1712](../../pakeitimai/2011/XI-1712.md), 2011-11-17, Žin., 2011, Nr. 139-6552 (2011-11-18)
 
 25(1) straipsnis. Draudimo įmonės pajamos ir sąnaudos
 1.
@@ -855,8 +875,7 @@ Straipsnio pakeitimai:
 [Nr. IX-2068](../../pakeitimai/2004/IX-2068.md), 2004-03-23, Žin., 2004, Nr. 54-1829 (2004-04-15)
 [Nr. X-84](../../pakeitimai/2005/X-84.md), 2005-01-20,
 Žin., 2005, Nr. 18-578 (2005-02-08)
-[Nr. XI-376](../../pakeitimai/2009/X-1749--2009-08-04.md), 2009-07-21,
-Žin., 2009, Nr. 93-3969 (2009-08-04)
+[Nr. XI-376](../../pakeitimai/2009/X-1749--2009-08-04.md), 2009-07-21, Žin., 2009, Nr. 93-3969 (2009-08-04)
 
 26(1)
 straipsnis. Draudimo įmonės pelno paskirstymas ir privalomasis rezervas
@@ -1014,8 +1033,7 @@ kiti rezervai pervedami į privalomąjį rezervą.
 3.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. X-1429](../../pakeitimai/2008/X-1429.md), 2008-01-18,
-Žin., 2008, Nr. 15-512 (2008-02-05)
+[Nr. X-1429](../../pakeitimai/2008/X-1429.md), 2008-01-18, Žin., 2008, Nr. 15-512 (2008-02-05)
 INDĖLIŲ IR ĮSIPAREIGOJIMŲ
 INVESTUOTOJAMS DRAUDIMO ĮSTATYMO 1, 2, 3, 4, 5, 7, 8, 9, 10, 12, 14, 15, 21,
 24, 25 STRAIPSNIŲ IR PRIEDO PAKEITIMO BEI PAPILDYMO ĮSTATYMAS
@@ -1040,10 +1058,17 @@ NETEKUSIU GALIOS ĮSTATYMAS
 Šio įstatymo 6 straipsnio 1 dalis įsigalioja 2010 m. gruodžio 31
 d.
 
-***
-Pabaiga ***
+6.
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. XI-1712](../../pakeitimai/2011/XI-1712.md), 2011-11-17, Žin., 2011, Nr. 139-6552 (2011-11-18)
+INDĖLIŲ IR ĮSIPAREIGOJIMŲ
+INVESTUOTOJAMS DRAUDIMO ĮSTATYMO 20, 21, 25 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO
+PAPILDYMO 12(1) STRAIPSNIU ĮSTATYMAS
 
-Redagavo
-Aušra Bodin (2009-08-04)
+*** Pabaiga ***
 
-         aubodi@lrs.lt
+Redagavo Aušrinė Trapinskienė
+(2011-11-18)
+
+ausrine.trapinskiene@lrs.lt
