@@ -1,4 +1,4 @@
-LIETUVOS RESPUBLIKOS FINANSINIO TVARUMO ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2009, Nr. 93-3985, i. k. 1091010ISTA00XI-393
 
 LIETUVOS RESPUBLIKOS
 FINANSINIO TVARUMO
@@ -35,7 +35,13 @@ BENDROSIOS NUOSTATOS
 
 3) valstybės dalyvavimas banko kapitale;
 
-4) banko akcijų paėmimas visuomenės poreikiams.
+4) banko, kurio visos akcijos nuosavybės teise priklauso valstybei ir kurio tikslas – laikinai vykdyti veiklą, susijusią su iš banko, dėl kurio finansinės būklės kyla grėsmė bankų sistemos stabilumui ir patikimumui, perimtu turtu, teisėmis ir įsipareigojimais, (toliau – laikinasis bankas) įsteigimas;
+Papildyta straipsnio punktu:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
+
+5) banko akcijų paėmimas visuomenės poreikiams.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
 2. Finansinio stabilumo stiprinimo priemones įstatymų ir kitų teisės aktų nustatyta tvarka taiko Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė) ar jos įgaliota institucija. Lietuvos bankas dalyvauja stiprinant bankų sistemos stabilumą ir taikant finansinio stabilumo stiprinimo priemones jo veiklą reglamentuojančių teisės aktų ir šio įstatymo nustatyta tvarka.
 
@@ -69,7 +75,9 @@ BENDROSIOS NUOSTATOS
 
 4 straipsnis. Finansinio stabilumo stiprinimo priemonių taikymo sąlygos
 
-1. Kai Vyriausybė ar jos įgaliota institucija priima sprendimą dėl finansinio stabilumo stiprinimo priemonės taikymo, išskyrus nutarimą paimti banko akcijas visuomenės poreikiams, kartu nustatomos finansinio stabilumo stiprinimo priemonės taikymo sąlygos, kurias finansinio stabilumo stiprinimo priemonės taikymo laikotarpiu turi vykdyti bankas ir (arba) banką kontroliuojantys akcininkai (užsienio banko filialą įsteigęs asmuo).
+1. Kai Vyriausybė ar jos įgaliota institucija priima sprendimą dėl finansinio stabilumo stiprinimo priemonės taikymo, išskyrus nutarimą įsteigti laikinąjį banką arba nutarimą paimti banko akcijas visuomenės poreikiams, kartu nustatomos finansinio stabilumo stiprinimo priemonės taikymo sąlygos, kurias finansinio stabilumo stiprinimo priemonės taikymo laikotarpiu turi vykdyti bankas ir (arba) banką kontroliuojantys akcininkai (užsienio banko filialą įsteigęs asmuo).
+Straipsnio dalies pakeitimai:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
 2. Finansinio stabilumo stiprinimo priemonės taikomos Vyriausybės nustatytą ribotą terminą.
 
@@ -89,9 +97,13 @@ BENDROSIOS NUOSTATOS
 
 6) draudimai netinkamai naudoti finansinio stabilumo stiprinimo priemones, įskaitant draudimą naudoti informaciją apie finansinio stabilumo stiprinimo priemones banko rinkodaros ar banko veiklos plėtros tikslais.
 
-5. Priėmus sprendimą bankui taikyti finansinio stabilumo stiprinimo priemonę, bankas ir (arba) banko akcininkai (užsienio banko filialą įsteigęs asmuo) apie tai informuojami raštu. Rašte nurodoma finansinio stabilumo stiprinimo priemonė ir jos taikymo sąlygos. Bankas ir (arba) banką kontroliuojantys akcininkai (užsienio banko filialą įsteigęs asmuo) gautame rašte nustatytais terminais privalo sprendimą dėl finansinio stabilumo stiprinimo priemonės taikymo bankui priėmusią instituciją informuoti, ar sutinka su pasiūlytomis finansinio stabilumo stiprinimo priemonės taikymo sąlygomis.
+5. Priėmus sprendimą bankui taikyti finansinio stabulumo stiprinimo priemonę, išskyrus laikinojo banko įsteigimą arba banko akcijų paėmimą visuomenės poreikiams, bankas ir (arba) banko akcininkai (užsienio banko filialą įsteigęs asmuo) apie tai informuojami raštu. Rašte nurodoma finansinio stabilumo stiprinimo priemonė ir jos taikymo sąlygos. Bankas ir (arba) banką kontroliuojantys akcininkai (užsienio banko filialą įsteigęs asmuo) gautame rašte nustatytais terminais privalo sprendimą dėl finansinio stabilumo stiprinimo priemonės taikymo bankui priėmusią instituciją informuoti, ar sutinka su pasiūlytomis finansinio stabilumo stiprinimo priemonės taikymo sąlygomis.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
-6. Finansinio stabilumo stiprinimo priemonė taikoma tik su banku ir (arba) banką kontroliuojančiais akcininkais sudarius sutartį. Šioje sutartyje numatomi banko ir (arba) banką kontroliuojančių akcininkų įsipareigojimai vykdyti finansinio stabilumo stiprinimo priemonės taikymo sąlygas, išskyrus atvejus, kai banko akcijos paimamos visuomenės poreikiams.
+6. Finansinio stabilumo stiprinimo priemonė, išskyrus laikinojo banko įsteigimą arba banko akcijų paėmimą visuomenės poreikiams, taikoma tik su banku ir (arba) banką kontroliuojančiais akcininkais sudarius sutartį. Šioje sutartyje numatomi banko ir (arba) banką kontroliuojančių akcininkų įsipareigojimai vykdyti finansinio stabilumo stiprinimo priemonės taikymo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
 7. Bankas ir (arba) banką kontroliuojantys akcininkai (užsienio banko filialą įsteigęs asmuo), prašantys taikyti finansinio stabilumo stiprinimo priemonę, privalo Vyriausybei ar jos įgaliotai institucijai jų nurodytais terminais pateikti informaciją, reikalingą sprendimui dėl finansinio stabilumo stiprinimo priemonės priimti, ir, sudarius sutartį dėl finansinio stabilumo stiprinimo priemonės taikymo, sutartyje nustatyta tvarka ir terminais teikti informaciją, reikalingą kontroliuoti, kaip vykdomos finansinio stabilumo stiprinimo priemonės taikymo sąlygos.
 
@@ -117,7 +129,10 @@ VALSTYBĖS GARANTIJOS IR BANKO TURTO IŠPIRKIMAS
 3. Iš banko išpirktas turtas patikėjimo teise perduodamas Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme nurodytiems subjektams.
 
 TREČIASIS SKIRSNIS
-VALSTYBĖS DALYVAVIMAS BANKO KAPITALE
+VALSTYBĖS DALYVAVIMAS BANKO KAPITALE IR LAIKINOJO BANKO ĮSTEIGIMAS
+
+Pakeistas skirsnio pavadinimas:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
 7 straipsnis. Valstybės dalyvavimo banko kapitale būdai
 
@@ -136,6 +151,27 @@ VALSTYBĖS DALYVAVIMAS BANKO KAPITALE
 4. Valstybės suteiktos pasitikėtinės (subordinuotos) paskolos sutartyje privalo būti nustatyta galimybė keisti pasitikėtinę (subordinuotą) paskolą į banko akcijas.
 
 5. Banko akcijoms perėjus valstybės nuosavybėn, prireikus bankui taikomos kitos šio įstatymo nustatytos finansinio stabilumo stiprinimo priemonės ir (arba) įstatymų nustatyta tvarka imamasi kitų veiksmų, reikalingų bankų sistemos stabilumui ir patikimumui užtikrinti.
+
+71 straipsnis. Laikinojo banko įsteigimas
+
+1. Laikinasis bankas gali būti įsteigtas tuo atveju, kai Lietuvos bankas pateikia išvadą, kad įsteigti laikinąjį banką būtina tam, kad laikinajam bankui galėtų būti perduoti banko, dėl kurio finansinės būklės kyla grėsmė bankų sistemos stabilumui ir patikimumui, turtas, teisės, sandoriai ir įsipareigojimai.
+
+2. Nutarimą įsteigti laikinąjį banką priima Vyriausybė. Laikinojo banko akcijas teisės aktų nustatyta tvarka patikėjimo teise valdo, naudoja ir jomis disponuoja Vyriausybės įgaliota institucija ar kitas Vyriausybės įgaliotas juridinis asmuo.
+
+3. Steigiamo laikinojo banko akcijos apmokamos pinigais arba Vyriausybės vertybiniais popieriais iš valstybės įmonės „Indėlių ir investicijų draudimas“ administruojamų fondų arba iš šio įstatymo 9 straipsnio 1 dalyje nurodytų finansavimo šaltinių.
+
+4. Laikinojo banko įsteigimą, licencijavimą, veiklą ir jos priežiūrą reglamentuoja Lietuvos Respublikos bankų įstatymas (toliau – Bankų įstatymas) ir kiti teisės aktai. Steigiant laikinąjį banką, Bankų įstatymo 8 straipsnyje nustatytas leidimas įsteigti laikinąjį banką neišduodamas. Ar laikinasis bankas atitinka reikalavimus, kurie nustatyti leidimui įsteigti banką gauti, įvertinama Lietuvos bankui sprendžiant klausimą dėl banko licencijos išdavimo laikinajam bankui.
+
+5. Lietuvos bankas, spręsdamas klausimą dėl banko licencijos išdavimo laikinajam bankui ir vertindamas, ar laikinasis bankas atitinka reikalavimus, kurie nustatyti leidimui įsteigti banką ir banko licencijai gauti, atsižvelgia į laikinojo banko steigimo tikslus ir kitas laikinojo banko įsteigimo ir numatomos veiklos aplinkybes. Prireikus Lietuvos bankas, išduodamas banko licenciją laikinajam bankui, turi teisę nustatyti ne ilgesnį kaip  3 mėnesių terminą, per kurį laikinasis bankas privalo įvykdyti visus leidimui įsteigti banką ir banko licencijai gauti nustatytus reikalavimus.
+
+6. Laikinajam bankui gali būti taikomos ir kitos šio įstatymo nustatytos finansinio stabilumo stiprinimo priemonės.
+
+7. Laikinojo banko valdymo organai banko veiklą turi organizuoti taip, kad laikinojo banko akcijos arba turtas, teisės, sandoriai ir įsipareigojimai būtų kaip galima greičiau perleisti kitiems asmenims. Perleidžiant laikinojo banko turtą, teises, sandorius ir įsipareigojimus kitam bankui, mutatis mutandis taikomos Bankų įstatymo 761 straipsnio nuostatos.
+
+8. Jeigu per 2 metus nuo kito banko turto, teisių, sandorių ir įsipareigojimų perdavimo laikinajam bankui dienos, o kai laikinajam bankui perduodami ne vieno banko turtas, teisės ir įsipareigojimai, – per 2 metus nuo paskutinio banko turto, teisių, sandorių ir įsipareigojimų perdavimo laikinajam bankui dienos laikinojo banko akcijos arba turtas, teisės, sandoriai ir įsipareigojimai neperleidžiami kitiems asmenims, laikinasis bankas įstatymų nustatyta tvarka likviduojamas. Dėl svarbių priežasčių Vyriausybė, suderinusi su Lietuvos banku, turi teisę pratęsti šioje dalyje nustatytą 2 metų terminą, tačiau ne daugiau kaip 3 kartus, kiekvieną kartą pratęsdama ne ilgiau kaip vieniems metams.
+
+Papildyta straipsniu:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
 KETVIRTASIS SKIRSNIS
 BANKO AKCIJŲ PAĖMIMAS VISUOMENĖS POREIKIAMS
@@ -188,7 +224,10 @@ BAIGIAMOSIOS NUOSTATOS
 
 11 straipsnis. Banko akcijų pardavimas
 
-Pagal šį įstatymą valstybės įsigytos ar paimtos banko akcijos parduodamos nedelsiant, kai banko finansinė būklė nebekelia grėsmės bankų sistemos stabilumui ir patikimumui ar kitu, atsižvelgiant į situaciją Lietuvos Respublikos finansų sektoriuje ir pasaulio finansų rinkose bei kitas reikšmingas aplinkybes, Vyriausybės nustatytu metu Lietuvos Respublikos teisės aktų nustatyta tvarka.
+Pagal šį įstatymą valstybės įsigytos ar paimtos banko akcijos, išskyrus turimas laikinojo banko akcijas, parduodamos nedelsiant, kai banko finansinė būklė nebekelia grėsmės bankų sistemos stabilumui ir patikimumui ar kitu, atsižvelgiant į situaciją Lietuvos Respublikos finansų sektoriuje ir pasaulio finansų rinkose bei kitas reikšmingas aplinkybes, Vyriausybės nustatytu metu Lietuvos Respublikos teisės aktų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
 12 straipsnis. Informacijos apsauga
 
@@ -202,13 +241,26 @@ Visa informacija, kurią pagal šį įstatymą Vyriausybei ar kitiems jos įgali
 
 3. Lietuvos bankas turi teisę bankui duoti rašytinį nurodymą nevykdyti pranešime nurodytų prievolių ar nurodymų, kai yra Bankų įstatymo 67 straipsnyje nustatyti pagrindai.
 
+131 straipsnis. Su finansinio stabilumo stiprinimo priemonių taikymu susijusių administracinių ir civilinių bylų nagrinėjimo teismuose ypatumai
+
+1. Bylose, kuriose nagrinėjami ieškiniai ar skundai (prašymai) dėl Vyriausybės, jos įgaliotos institucijos, Lietuvos banko ar kitų institucijų ar subjektų veiksmų (aktų), susijusių su šiame įstatyme nustatytų finansinio stabilumo stiprinimo priemonių taikymu, negali būti taikomos Lietuvos Respublikos civilinio proceso kodekso 145 straipsnio 1 dalies 6, 7, 12 ir 13 punktuose numatytos ar kitos laikinosios apsaugos priemonės, kurios ribotų su finansinio stabilumo stiprinimo priemonių taikymu susijusių veiksmų atlikimą (kai byla nagrinėjama Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka), arba Lietuvos Respublikos administracinių bylų teisenos įstatymo 71 straipsnio 3 dalies 1 ir 3 punktuose numatytos reikalavimo užtikrinimo priemonės (kai byla nagrinėjama Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka).
+
+2. Teismas, išnagrinėjęs ieškinį ar skundą (prašymą) dėl Vyriausybės, jos įgaliotos institucijos, Lietuvos banko ar kitų institucijų ar subjektų veiksmų (aktų), susijusių su šiame įstatyme nustatytų finansinio stabilumo stiprinimo priemonių taikymu, turi teisę, kai yra šiame įstatyme nustatytos sąlygos, priteisti atlyginti žalą, tačiau neturi teisės tenkindamas ieškinį ar skundą (prašymą) panaikinti skundžiamą veiksmą (aktą), įpareigoti atlikti veiksmus, dėl kurių būtų sustabdomas ar panaikinamas skundžiamo veiksmo (akto) galiojimas arba kitaip atkuriama buvusi iki ginčijamo veiksmo (akto) priėmimo padėtis.
+
+Papildyta straipsniu:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
+
 14 straipsnis. Kitų Lietuvos Respublikos įstatymų taikymas
 
 1. Pranešimas apie banko visuotinį akcininkų susirinkimą, kurio darbotvarkėje numatyti su finansinio stabilumo stiprinimo priemonių taikymu susiję klausimai, viešai skelbiamas ne vėliau kaip prieš 10 dienų iki susirinkimo dienos, o paskelbtas susirinkimo darbotvarkės projektas netikslinamas. Šiuo atveju Akcinių bendrovių įstatymo 25 straipsnio 3 ir 5 dalių, 26 straipsnio 3 dalies nuostatos netaikomos. Be to, banko visuotiniame akcininkų susirinkime, kurio darbotvarkėje numatytas klausimas dėl banko įstatinio kapitalo padidinimo papildomais valstybės įnašais ar kiti su finansinio stabilumo stiprinimo priemonių taikymu susiję klausimai, turi teisę dalyvauti ir kalbėti Vyriausybės ar jos įgaliotos institucijos atstovas. Šis atstovas taip pat turi Akcinių bendrovių įstatymo 25 straipsnio 4 dalyje nustatytas teises.
 
-2. Kai valstybė įsigyja naujai išleistas banko akcijas, Akcinių bendrovių įstatymo 45 straipsnio 5 dalies, 50 straipsnio 2 dalies nuostatos netaikomos.
+2. Kai valstybė steigia laikinąjį banką ar įsigyja naujai išleistas banko akcijas, Akcinių bendrovių įstatymo 8 straipsnio 8, 9, 10 dalių, 45 straipsnio 5 dalies, 50 straipsnio 2 dalies nuostatos netaikomos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
-3. Kai valstybė įsigyja banko akcijas ar jas paima visuomenės poreikiams, Bankų įstatymo 5 straipsnio 2–8 dalių, 23 straipsnio 1 dalies, 24, 25 straipsnių ir 41 straipsnio 4 ir 8 dalių nuostatos netaikomos.
+3. Kai valstybė steigia laikinąjį banką, įsigyja banko akcijas ar jas paima visuomenės poreikiams, Bankų įstatymo 5 straipsnio 2–8 dalių, 6 straipsnio 3 dalies, 8 straipsnio, 23 straipsnio 1 dalies, 24, 25 straipsnių ir 41 straipsnio 3, 4 ir 8 dalių nuostatos netaikomos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
 
 4. Kai valstybė įsigyja banko akcijas, Vertybinių popierių įstatymo ketvirtojo skirsnio nuostatos netaikomos.
 
@@ -233,3 +285,10 @@ Vyriausybė ar jos įgaliota institucija priima šio įstatymo įgyvendinamuosiu
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1713](../../pakeitimai/2011/XI-1713.md), 2011-11-17, Žin., 2011, Nr. 139-6553 (2011-11-18), i. k. 1111010ISTA0XI-1713
+Lietuvos Respublikos finansinio tvarumo įstatymo 2, 4, 11, 14 straipsnių, trečiojo skirsnio pavadinimo pakeitimo ir papildymo ir Įstatymo papildymo 7-1 ir 13-1 straipsniais įstatymas
