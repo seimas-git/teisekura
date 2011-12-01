@@ -73,7 +73,9 @@ Papildyta straipsnio punktu:
 
 1. Šio įstatymo nustatytos šalpos išmokos mokamos iš valstybės biudžeto lėšų.
 
-2. Šalpos išmokoms administruoti skiriama iki 4 procentų šioms išmokoms mokėti skirtų lėšų.
+2. Šalpos išmokoms administruoti skiriama iki 4 procentų šioms išmokoms mokėti skirtų lėšų, iš jų socialinį darbą dirbančių darbuotojų darbo užmokesčiui padidinti – 1 procentą šalpos išmokoms mokėti skirtų lėšų. Konkretų šalpos išmokoms administruoti skiriamų lėšų procento dydį iki biudžetinių metų pradžios nustato socialinės apsaugos ir darbo ministras. Šalpos išmokoms administruoti panaudojama ne didesnė lėšų suma negu šalpos išmokoms administruoti nustatytas skiriamų lėšų procento dydis nuo panaudotų lėšų išmokoms mokėti.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1768](../../pakeitimai/2011/XI-1768.md), 2011-12-01, Žin., 2011, Nr. 155-7351 (2011-12-20), i. k. 1111010ISTA0XI-1768
 
 3. Valstybės biudžeto lėšų šalpos išmokoms administruoti paskirstymo, pervedimo, naudojimo, atsiskaitymo ir kontrolės tvarką nustato socialinės apsaugos ir darbo ministras.
 
@@ -519,3 +521,8 @@ Lietuvos Respublikos valstybinių šalpos išmokų įstatymo 22 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1648](../../pakeitimai/2011/XI-1648.md), 2011-11-10, Žin., 2011, Nr. 144-6757 (2011-11-29), i. k. 1111010ISTA0XI-1648
 Lietuvos Respublikos valstybinių šalpos išmokų įstatymo 8, 22, 24 ir 26 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1768](../../pakeitimai/2011/XI-1768.md), 2011-12-01, Žin., 2011, Nr. 155-7351 (2011-12-20), i. k. 1111010ISTA0XI-1768
+Lietuvos Respublikos valstybinių šalpos išmokų įstatymo 4 straipsnio pakeitimo įstatymas
