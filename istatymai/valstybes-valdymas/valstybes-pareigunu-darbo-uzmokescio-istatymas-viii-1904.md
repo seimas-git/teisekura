@@ -839,32 +839,6 @@ Pastaba. Komisijų ir
 tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis
 apskaičiuojamas proporcingai dirbtam laikui.
 
-„7.
-
-Seimo, Seimo Pirmininko, Respublikos
-  Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Valstybinės
-  lošimų priežiūros komisijos, Vyriausiosios rinkimų komisijos ir Vyriausiosios
-  tarnybinės etikos komisijos:
-
-7.1.
-
-pirmininkai
-
-10,10
-
-7.2.
-
-pavaduotojai
-
-9,44
-
-7.3.
-
-nariai
-
-8,57.“
-
 Priedėlio
 redakcija nuo 2013 m. sausio 1 d. :
 Lietuvos
@@ -1488,6 +1462,7 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-1727](../../pakeitimai/2011/XI-1726.md), 2011-11-22, Žin., 2011, Nr. 150-7042 (2011-12-08)
 [Nr. XI-1788](../../pakeitimai/2011/XI-1788.md), 2011-12-09, Žin., 2011, Nr. 156-7385 (2011-12-22)
 [Nr. XI-1789](../../pakeitimai/2011/XI-1789.md), 2011-12-09, Žin., 2011, Nr. 156-7386 (2011-12-22)
+[Nr. XI-1790](../../pakeitimai/2011/XI-1790.md), 2011-12-09, Žin., 2011, Nr. 156-7387 (2011-12-22)
 
 ________________
 
@@ -1540,8 +1515,7 @@ PAPILDYMO ĮSTATYMAS
 6.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-811](../../pakeitimai/2002/IX-811.md), 2002-03-26,
-Žin., 2002, Nr. 38-1358 (2002-04-10)
+[Nr. IX-811](../../pakeitimai/2002/IX-811.md), 2002-03-26, Žin., 2002, Nr. 38-1358 (2002-04-10)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 3 STRAIPSNIO
 PAPILDYMO ĮSTATYMAS
@@ -1603,8 +1577,8 @@ Respublikos Seimas, Įstatymas
 [Nr. IX-1520](../../pakeitimai/2003/IX-1520.md), 2003-04-22, Žin., 2003, Nr. 42-1920 (2003-05-01)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 3
-STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 5(1) STRAIPSNIU IR
-ĮSTATYMO PRIEDĖLIO III SKIRSNIO PAKEITIMO ĮSTATYMAS
+STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 5(1) STRAIPSNIU IR ĮSTATYMO
+PRIEDĖLIO III SKIRSNIO PAKEITIMO ĮSTATYMAS
 Šis
 Įstatymas įsigalioja nuo 2003 m. gegužės 1 d.
 
@@ -1662,7 +1636,8 @@ SKIRSNIO PAPILDYMO ĮSTATYMAS
 20.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1254](../../pakeitimai/2007/X-1254.md), 2007-07-03, Žin., 2007, Nr. 81-3318 (2007-07-21)
+[Nr. X-1254](../../pakeitimai/2007/X-1254.md), 2007-07-03,
+Žin., 2007, Nr. 81-3318 (2007-07-21)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 3, 5 IR 5(1)
 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
@@ -1804,8 +1779,7 @@ galiojimas keistas:
 1)
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02,
-Žin., 2010, Nr. 86-4531 (2010-07-20)
+[Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02, Žin., 2010, Nr. 86-4531 (2010-07-20)
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
 ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
@@ -1834,8 +1808,12 @@ Lietuvos Respublikos Seimas, Įstatymas
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV SKIRSNIO
 PAKEITIMO ĮSTATYMAS
-Šis įstatymas įsigalioja 2012 m. kovo 1
-d.
+Šis įstatymas
+neteko galios nuo 2011-12-22:
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1790](../../pakeitimai/2011/XI-1790.md), 2011-12-09, Žin., 2011, Nr. 156-7387 (2011-12-22)
+VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
+PRIEDĖLIO IV SKIRSNIO PAKEITIMO ĮSTATYMO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 
 31.
 Lietuvos
