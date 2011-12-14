@@ -117,9 +117,10 @@ reikia deklaruoti turtą (įskaitant gautas pajamas);
 nuolatiniai Lietuvos gyventojai, taip pat sulaukę 18 metų ir vyresni asmenys,
 Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ nustatyta
 tvarka įgiję teisę nuolat gyventi Lietuvoje;
-27)
-asmenys, ketinantys suteikti auką politinei partijai ar politinės kampanijos
-dalyviui, ir jų šeimos nariai;
+27) asmenys,
+suteikę auką politinės kampanijos dalyviui, ir jų šeimos nariai, išskyrus asmenis,
+kurių aukos savarankiškam politinės kampanijos dalyviui per politinę kampaniją neviršijo
+40 litų;
 28)
 gyventojai, pageidaujantys gauti valstybės paramą būstui įsigyti ar
 išsinuomoti pagal Valstybės paramos būstui įsigyti ar išsinuomoti ir
@@ -152,12 +153,14 @@ pakeitimai:
 [Nr. XI-684](../../pakeitimai/2010/IX-1911--2010-03-02.md), 2010-02-11, Žin., 2010, Nr. 25-1178 (2010-03-02)
 [Nr. XI-819](../../pakeitimai/2010/XI-819.md), 2010-05-18, Žin., 2010, Nr. 63-3097 (2010-05-31)
 [Nr. XI-1052](../../pakeitimai/2010/XI-1052.md), 2010-10-12, Žin., 2010, Nr. 125-6377 (2010-10-23)
-[Nr. XI-1278](../../pakeitimai/2011/XI-1278.md), 2011-03-15, Žin., 2011, Nr. 37-1757 (2011-03-29)
+[Nr. XI-1278](../../pakeitimai/2011/XI-1278.md), 2011-03-15,
+Žin., 2011, Nr. 37-1757 (2011-03-29)
+[Nr. XI-1780](../../pakeitimai/2011/XI-1780.md), 2011-12-06, Žin., 2011, Nr. 153-7208 (2011-12-15)
 
 3 straipsnis. Deklaruojamas
 turtas
-1. Šio Įstatymo 2 straipsnio 1 dalies 1–25 ir 27
-punktuose nurodyti gyventojai privalo deklaruoti šį savo turimą turtą:
+1. Šio Įstatymo 2 straipsnio 1 dalies 1–25 ir 27 punktuose
+nurodyti gyventojai privalo deklaruoti šį savo turimą turtą:
 1) nekilnojamąjį daiktą, įskaitant nebaigtą statyti
 statinį;
 2) kilnojamąjį daiktą, jeigu šios rūšies daiktui pagal
@@ -184,8 +187,8 @@ teisės nėra įregistruotos Lietuvos Respublikos nekilnojamojo turto registre;
 lėšas, turimas ne Lietuvos Respublikos bankuose ir kitose kredito įstaigose,
 jeigu jų bendra suma viršija 5 000 litų;
 3)
-meno kūrinius, brangakmenius, juvelyrinius dirbinius, tauriuosius metalus, kurių
-vieneto vertė viršija 5 000 litų;
+meno kūrinius, brangakmenius, juvelyrinius dirbinius, tauriuosius metalus,
+kurių vieneto vertė viršija 5 000 litų;
 4)
 šio straipsnio 1 dalies 4, 5 ir 7 punktuose nurodytą turtą.
 3.
@@ -316,18 +319,18 @@ kreipdamiesi dėl valstybės garantuojamos teisinės pagalbos suteikimo.
 pageidaujantys gauti valstybės garantuojamą teisinę pagalbą, deklaruoja
 mėnesio, einančio prieš mėnesį, kuriuo pateikiamas prašymas gauti valstybės
 garantuojamą teisinę pagalbą, paskutinę dieną turimą turtą ir gautas pajamas už
-vienerius metus (12 paskutinių mėnesių) iki prašymo gauti valstybės
-garantuojamą teisinę pagalbą pateikimo dienos. Tais atvejais, kai gyventojas,
-pageidaujantis gauti valstybės garantuojamą teisinę pagalbą, yra deklaravęs
-turimą turtą ir gautas pajamas už vienerius metus (12 paskutinių mėnesių) trijų
-mėnesių, einančių prieš mėnesį, kurį pateikiamas prašymas gauti valstybės
-garantuojamą teisinę pagalbą, laikotarpiu, turimo turto ir gautų pajamų už
-vienerius metus (12 mėnesių) tam gyventojui deklaruoti nereikia. Jeigu
-valstybės garantuojama teisinė pagalba teikiama ilgiau kaip vienerius metus,
-praėjus vieneriems metams po sprendimo suteikti valstybės garantuojamą teisinę
-pagalbą priėmimo dienos, vietos mokesčio administratoriui turi būti pateikiama
-kitų metų (12 mėnesių) deklaracija, pradedant skaičiuoti nuo to mėnesio, kurį
-buvo pateikta ankstesnė deklaracija.
+vienerius metus (12 paskutinių mėnesių) iki prašymo gauti valstybės garantuojamą
+teisinę pagalbą pateikimo dienos. Tais atvejais, kai gyventojas, pageidaujantis
+gauti valstybės garantuojamą teisinę pagalbą, yra deklaravęs turimą turtą ir
+gautas pajamas už vienerius metus (12 paskutinių mėnesių) trijų mėnesių,
+einančių prieš mėnesį, kurį pateikiamas prašymas gauti valstybės garantuojamą
+teisinę pagalbą, laikotarpiu, turimo turto ir gautų pajamų už vienerius metus
+(12 mėnesių) tam gyventojui deklaruoti nereikia. Jeigu valstybės garantuojama
+teisinė pagalba teikiama ilgiau kaip vienerius metus, praėjus vieneriems metams
+po sprendimo suteikti valstybės garantuojamą teisinę pagalbą priėmimo dienos,
+vietos mokesčio administratoriui turi būti pateikiama kitų metų (12 mėnesių)
+deklaracija, pradedant skaičiuoti nuo to mėnesio, kurį buvo pateikta ankstesnė
+deklaracija.
 3. Gyventojai,
 pageidaujantys gauti piniginę socialinę paramą, ir jų šeimos nariai privalo
 savo turtą (įskaitant gautas pajamas) deklaruoti savivaldybei pareikalavus.
@@ -336,11 +339,11 @@ pageidaujantys gauti piniginę socialinę paramą, ir jų šeimos nariai deklaru
 mėnesio, einančio prieš mėnesį, kuriuo kreipiamasi dėl piniginės socialinės
 paramos, paskutinę dieną turimą turtą ir gautas pajamas už praėjusius 12
 mėnesių iki kreipimosi dėl piniginės socialinės paramos.
-5. Gyventojai,
-pageidaujantys gauti valstybės paramą būstui įsigyti ar išsinuomoti, ir jų
-šeimos nariai privalo turimą turtą ir gautas pajamas deklaruoti Lietuvos
-Respublikos valstybės paramos būstui įsigyti ar išsinuomoti ir daugiabučiams
-namams atnaujinti (modernizuoti) įstatyme nustatytais atvejais.
+5. Gyventojai, pageidaujantys
+gauti valstybės paramą būstui įsigyti ar išsinuomoti, ir jų šeimos nariai
+privalo turimą turtą ir gautas pajamas deklaruoti Lietuvos Respublikos
+valstybės paramos būstui įsigyti ar išsinuomoti ir daugiabučiams namams
+atnaujinti (modernizuoti) įstatyme nustatytais atvejais.
 6. Gyventojai,
 pageidaujantys gauti valstybės paramą būstui įsigyti ar išsinuomoti, ir jų
 šeimos nariai deklaruoja mėnesio, einančio prieš mėnesį, kuriuo pateikiamas
@@ -351,14 +354,14 @@ socialinės paramos nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims
 suteikti valstybės paramą būstui įsigyti ar išsinuomoti pateikimo dienos.
 7. Gyventojai,
 pageidaujantys gauti valstybės garantuojamą teisinę pagalbą, gyventojai,
-pageidaujantys gauti piniginę socialinę paramą, taip pat gyventojai, pageidaujantys
-gauti valstybės paramą būstui įsigyti ar išsinuomoti, ir jų šeimos nariai
-deklaruoja turtą (įskaitant gautas pajamas) pateikdami mokesčio
-administratoriui du deklaracijos egzempliorius. Vietos mokesčio
-administratorius per 7 darbo dienas nuo deklaracijos pateikimo dienos grąžina
-vieną deklaracijos egzempliorių su žyma, kad deklaracija yra pateikta. Šį
-deklaracijos egzempliorių gyventojai pateikia arba institucijai (pareigūnui),
-priimančiai (priimančiam) sprendimą dėl valstybės garantuojamos teisinės pagalbos
+pageidaujantys gauti piniginę socialinę paramą, taip pat gyventojai,
+pageidaujantys gauti valstybės paramą būstui įsigyti ar išsinuomoti, ir jų
+šeimos nariai deklaruoja turtą (įskaitant gautas pajamas) pateikdami mokesčio
+administratoriui du deklaracijos egzempliorius. Vietos mokesčio administratorius
+per 7 darbo dienas nuo deklaracijos pateikimo dienos grąžina vieną deklaracijos
+egzempliorių su žyma, kad deklaracija yra pateikta. Šį deklaracijos
+egzempliorių gyventojai pateikia arba institucijai (pareigūnui), priimančiai
+(priimančiam) sprendimą dėl valstybės garantuojamos teisinės pagalbos
 suteikimo, arba savivaldybei – kai kreipiamasi dėl piniginės socialinės paramos
 skyrimo ar valstybės paramos būstui įsigyti ar išsinuomoti teikimo.
 8. Šiame
@@ -370,8 +373,7 @@ Straipsnio
 pakeitimai:
 [Nr. X-83](../../pakeitimai/2005/X-83.md), 2005-01-20, Žin., 2005, Nr. 18-577 (2005-02-08)
 [Nr. X-1496](../../pakeitimai/2008/X-1496.md), 2008-04-15, Žin., 2008, Nr. 50-1845 (2008-04-30)
-[Nr. XI-1052](../../pakeitimai/2010/XI-1052.md), 2010-10-12,
-Žin., 2010, Nr. 125-6377 (2010-10-23)
+[Nr. XI-1052](../../pakeitimai/2010/XI-1052.md), 2010-10-12, Žin., 2010, Nr. 125-6377 (2010-10-23)
 
 71 straipsnis. Atskaitinis turto
 deklaravimas
@@ -399,33 +401,23 @@ Straipsnio
 pakeitimai:
 [Nr. XI-1278](../../pakeitimai/2011/XI-1278.md), 2011-03-15, Žin., 2011, Nr. 37-1757 (2011-03-29)
 
-72 straipsnis. Asmenų, ketinančių
-suteikti auką politinei partijai ar politinės kampanijos dalyviui, ir jų šeimos
-narių turto (įskaitant gautas pajamas) deklaravimas
-1. Asmenys,
-ketinantys suteikti auką politinei partijai ar politinės kampanijos dalyviui,
-privalo turimą turtą (įskaitant gautas pajamas) deklaruoti prieš suteikdami
-auką.
-2. Asmenys, ketinantys suteikti auką
-politinei partijai ar politinės kampanijos dalyviui, ir jų šeimos nariai
-deklaruoja mėnesio, einančio prieš mėnesį, kurį ketinama suteikti auką,
-paskutinę dieną turimą turtą ir gautas pajamas už praėjusius 12 mėnesių iki
-aukos suteikimo. Tais atvejais, kai asmuo, ketinantis suteikti auką, yra deklaravęs turimą turtą ir gautas pajamas už
-vienus metus (12 paskutinių mėnesių) trijų mėnesių, einančių prieš
-mėnesį, kurį suteikiama auka, laikotarpiu,
-turimo turto ir gautų pajamų už vienus
-metus (12 mėnesių) tam asmeniui deklaruoti nereikia.
-3. Gyventojai, ketinantys suteikti auką
-politinei partijai ar politinės kampanijos dalyviui, ir jų šeimos nariai
-deklaruoja turtą (įskaitant gautas pajamas) pateikdami mokesčio
-administratoriui du deklaracijos egzempliorius. Vietos mokesčio
-administratorius per 7 darbo dienas nuo deklaracijos pateikimo dienos grąžina
-vieną deklaracijos egzempliorių su žyma, kad deklaracija yra pateikta. Šį
-deklaracijos egzempliorių gyventojai pateikia politinės partijos finansininkui
-ar politinės kampanijos iždininkui.
+72 straipsnis.
+Asmenų, suteikusių auką politinės kampanijos dalyviui, ir jų šeimos narių turto
+(įskaitant gautas pajamas) deklaravimas
+1. Asmenys, suteikę auką politinės kampanijos dalyviui, ir
+jų šeimos nariai privalo deklaruoti kalendorinių metų, kuriais jie suteikė auką
+politinės kampanijos dalyviui, gruodžio 31 dieną turimą turtą ir pajamas
+pateikdami mokesčio administratoriui vieną deklaracijos egzempliorių. Šių
+gyventojų pageidavimu gali būti pateikiami du deklaracijos egzemplioriai.
+Vienas iš jų su žyma, kad deklaracija yra pateikta, grąžinamas deklaraciją
+pateikusiam gyventojui.
+2. Deklaracija
+pateikiama iki kalendorinių metų, einančių po kalendorinių metų, už kuriuos
+deklaruojamas turimas turtas, gegužės 1 dienos.
 Įstatymas
 papildytas straipsniu:
 [Nr. XI-819](../../pakeitimai/2010/XI-819.md), 2010-05-18, Žin., 2010, Nr. 63-3097 (2010-05-31)
+[Nr. XI-1780](../../pakeitimai/2011/XI-1780.md), 2011-12-06, Žin., 2011, Nr. 153-7208 (2011-12-15)
 
 III SKYRIUS
 BAIGIAMOSIOS
@@ -478,35 +470,34 @@ Pirmininko kanclerio pavaduotojų, Ministro Pirmininko tarnybos departamentų
 direktorių, Ministro Pirmininko patarėjų, viceministrų, savivaldybių tarybų
 narių, ministerijų kanclerių, Lietuvos Respublikos teismų pirmininkų, teismų
 pirmininkų pavaduotojų, teismų skyrių pirmininkų, teisėjų, Mokestinių ginčų
-komisijos prie Lietuvos Respublikos Vyriausybės narių, Vyriausiosios
-administracinių ginčų komisijos narių, generalinio prokuroro, generalinio
-prokuroro pavaduotojų, Generalinės prokuratūros struktūrinių padalinių, taip
-pat apygardų ir apylinkių prokuratūrų vadovų, valstybės kontrolieriaus,
-valstybės kontrolieriaus pavaduotojų, Valstybės kontrolės valstybės tarnautojų,
-Lietuvos Respublikos Vyriausybės įstaigų (departamentų, agentūrų, tarnybų,
-inspekcijų), prie ministerijų įsteigtų departamentų, tarnybų, inspekcijų, kitų
-valstybės valdymo institucijų vadovų (generalinių direktorių, direktorių,
-viršininkų) ir vadovų pavaduotojų, Lietuvos banko valdybos pirmininko ir
-valdybos pirmininko pavaduotojų, Muitinės departamento prie Finansų
-ministerijos ir teritorinių muitinių valstybės tarnautojų, Valstybinės mokesčių
-inspekcijos prie Finansų ministerijos ir teritorinių mokesčių inspekcijų
-valstybės tarnautojų, Vidaus reikalų ministerijos valdymo srities statutinių
-įstaigų valstybės tarnautojų, Seimo kontrolierių, valstybės saugumo sistemos
-valstybės tarnautojų ir jų šeimos narių deklaracijų duomenys, išskyrus
-operatyvinės veiklos subjektų teises turinčių valstybės institucijų valstybės
-tarnautojų ir pareigūnų, kurių veiklą reglamentuoja Operatyvinės veiklos
-įstatymas, ir jų šeimos narių deklaracijų duomenis, yra skelbiami be šių
-gyventojų rašytinio sutikimo.
+komisijos prie Lietuvos Respublikos Vyriausybės narių, Vyriausiosios administracinių
+ginčų komisijos narių, generalinio prokuroro, generalinio prokuroro
+pavaduotojų, Generalinės prokuratūros struktūrinių padalinių, taip pat apygardų
+ir apylinkių prokuratūrų vadovų, valstybės kontrolieriaus, valstybės
+kontrolieriaus pavaduotojų, Valstybės kontrolės valstybės tarnautojų, Lietuvos
+Respublikos Vyriausybės įstaigų (departamentų, agentūrų, tarnybų, inspekcijų),
+prie ministerijų įsteigtų departamentų, tarnybų, inspekcijų, kitų valstybės
+valdymo institucijų vadovų (generalinių direktorių, direktorių, viršininkų) ir
+vadovų pavaduotojų, Lietuvos banko valdybos pirmininko ir valdybos pirmininko
+pavaduotojų, Muitinės departamento prie Finansų ministerijos ir teritorinių
+muitinių valstybės tarnautojų, Valstybinės mokesčių inspekcijos prie Finansų
+ministerijos ir teritorinių mokesčių inspekcijų valstybės tarnautojų, Vidaus
+reikalų ministerijos valdymo srities statutinių įstaigų valstybės tarnautojų,
+Seimo kontrolierių, valstybės saugumo sistemos valstybės tarnautojų ir jų
+šeimos narių deklaracijų duomenys, išskyrus operatyvinės veiklos subjektų
+teises turinčių valstybės institucijų valstybės tarnautojų ir pareigūnų, kurių
+veiklą reglamentuoja Operatyvinės veiklos įstatymas, ir jų šeimos narių
+deklaracijų duomenis, yra skelbiami be šių gyventojų rašytinio sutikimo.
 3. Centrinis
 mokesčio administratorius šio straipsnio 2 dalyje išvardytų gyventojų
 deklaracijų duomenis skelbia „Valstybės žinių“ specialiame priede. Pagrindinių
-deklaracijos duomenų išrašą nustato Lietuvos Respublikos Vyriausybė arba jos
-įgaliota institucija. Šių gyventojų deklaracijų, taip pat patikslintų
-paskutinių kalendorinių metų pagrindinių deklaracijos duomenų išrašus
-„Valstybės žinių“ redakcijai kasmet iki rugsėjo 1 dienos pateikia centrinis
-mokesčio administratorius. „Valstybės žinios“ deklaracijų išrašų duomenis,
-įskaitant paskutinių kalendorinių metų deklaracijų patikslintus duomenis,
-kasmet paskelbia iki spalio 1 dienos.
+deklaracijos duomenų išrašą nustato Lietuvos Respublikos Vyriausybė arba jos įgaliota
+institucija. Šių gyventojų deklaracijų, taip pat patikslintų paskutinių
+kalendorinių metų pagrindinių deklaracijos duomenų išrašus „Valstybės žinių“
+redakcijai kasmet iki rugsėjo 1 dienos pateikia centrinis mokesčio
+administratorius. „Valstybės žinios“ deklaracijų išrašų duomenis, įskaitant
+paskutinių kalendorinių metų deklaracijų patikslintus duomenis, kasmet
+paskelbia iki spalio 1 dienos.
 4. Kiti
 valstybės tarnautojai ir jų šeimos nariai gali skelbti ,,Valstybės žinių“
 specialiame priede savo deklaracijų duomenis valstybės lėšomis. Patvirtintą
@@ -702,7 +693,8 @@ TURTO DEKLARAVIMO ĮSTATYMO 10 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 19.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. XI-684](../../pakeitimai/2010/IX-1911--2010-03-02.md), 2010-02-11, Žin., 2010, Nr. 25-1178 (2010-03-02)
+[Nr. XI-684](../../pakeitimai/2010/IX-1911--2010-03-02.md), 2010-02-11,
+Žin., 2010, Nr. 25-1178 (2010-03-02)
 GYVENTOJŲ TURTO DEKLARAVIMO
 ĮSTATYMO 2, 3, 5, 9 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO
 7(1) STRAIPSNIU ĮSTATYMAS
@@ -756,10 +748,17 @@ Respublikos Seimas, Įstatymas
 GYVENTOJŲ TURTO DEKLARAVIMO
 ĮSTATYMO 2, 3, 5, 7(1), 9 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
+24.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1780](../../pakeitimai/2011/XI-1780.md), 2011-12-06, Žin., 2011, Nr. 153-7208 (2011-12-15)
+GYVENTOJŲ
+TURTO DEKLARAVIMO ĮSTATYMO 2 IR 7(2) STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2011-03-29)
+Aušra Bodin (2011-12-15)
 
-ausrine.trapinskiene@lrs.lt
+aubodi@lrs.lt
