@@ -445,6 +445,10 @@ Atlyginimo už daiktinių teisių į nekilnojamąjį daiktą, šių teisių suva
 3) teismams bei teisėsaugos institucijoms;
 
 4) asmenims, turintiems teisę paveldėti mirusio asmens daiktines teises į nekilnojamąjį daiktą.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos nekilnojamojo turto registro įstatymo (2001 m. birželio 21 d. redakcija, Žin., 2001, Nr. 55-1948) 42 straipsnis tiek, kiek jame nenustatyta, kad advokatai, pateikę motyvuotą prašymą, turi teisę gauti Nekilnojamojo turto registre esančią informaciją, būtiną asmens teisei į teisminę gynybą veiksmingai įgyvendinti, prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, 31 straipsnio 6 daliai, konstituciniam teisinės valstybės principui.
+
+Straipsnio pakeitimai:
+2011-06-09, Žin., 2011, Nr. 156-7405 (2011-12-22), i. k. 1111000NUTARG117405
 
 43 straipsnis. Atlyginimas už naudojimąsi nekilnojamojo turto registro duomenimis
 
@@ -505,3 +509,8 @@ Lietuvos Respublikos nekilnojamojo turto registro įstatymo 36 ir 45 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1239](../../pakeitimai/2007/X-1239.md), 2007-06-28, Žin., 2007, Nr. 81-3314 (2007-07-21), i. k. 1071010ISTA00X-1239
 Lietuvos Respublikos nekilnojamojo turto registro įstatymo 5 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+2011-06-09, Žin., 2011, Nr. 156-7405 (2011-12-22), i. k. 1111000NUTARG117405
+Dėl Lietuvos Respublikos nekilnojamojo turto registro įstatymo (2001 m. birželio 21 d. redakcija) 42 straipsnio atitikties Lietuvos Respublikos Konstitucijai ir Lietuvos Respublikos Vyriausybės 2002 m. liepos 12 d. nutarimu Nr. 1129 "Dėl Nekilnojamojo turto registro nuostatų patvirtinimo" patvirtintų Nekilnojamojo turto registro nuostatų 88 punkto (2007 m. vasario 27 d. redakcija), 97 punkto (2007 m. vasario 27 d., 2008 m. spalio 22 d., 2010 m. kovo 3 d., 2011 m. gegužės 4 d. redakcijos) atitikties Lietuvos Respublikos Konstitucijai
