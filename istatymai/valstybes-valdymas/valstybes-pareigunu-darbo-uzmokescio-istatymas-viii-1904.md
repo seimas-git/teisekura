@@ -634,6 +634,158 @@ Prokuroras
 Pastaba. ONKT –
 Organizuotų nusikaltimų ir korupcijos tyrimas.
 
+III
+skirsnio redakcija nuo 2012 m. gegužės 1 d. iki 2012 m.  gruodžio 31 d.:
+
+III. Prokurorų pareiginės algos
+(Baziniais
+dydžiais)
+
+Eil. Nr.
+
+Pareigų
+   pavadinimas
+
+Pareiginės
+   algos koeficientas
+
+1.
+
+Generalinė prokuratūra
+
+1.1.
+
+Generalinis prokuroras
+
+13,60
+
+1.2.
+
+Generalinio prokuroro pavaduotojas
+
+12,38
+
+1.3.
+
+Departamento vyriausiasis prokuroras
+
+11,97
+
+1.4.
+
+Skyriaus vyriausiasis prokuroras
+
+11,80
+
+1.5.
+
+Departamento vyriausiojo prokuroro
+  pavaduotojas, departamento skyriaus vyriausiasis prokuroras
+
+11,64
+
+1.6.
+
+Skyriaus vyriausiojo prokuroro
+  pavaduotojas
+
+11,47
+
+1.7.
+
+Departamento skyriaus vyriausiojo
+  prokuroro pavaduotojas
+
+11,39
+
+1.8.
+
+ONKT prokuroras
+
+11,23
+
+1.9.
+
+Departamento prokuroras, departamento
+  skyriaus prokuroras, skyriaus prokuroras, prokuroras
+
+10,67
+
+2.
+
+Apygardų prokuratūros
+
+2.1.
+
+Vyriausiasis prokuroras
+
+11,97
+
+2.2.
+
+Vyriausiojo prokuroro pavaduotojas
+
+11,64
+
+2.3.
+
+Specializuoto skyriaus vyriausiasis
+  prokuroras
+
+9,72
+
+2.4.
+
+Specializuoto skyriaus vyriausiojo
+  prokuroro pavaduotojas
+
+9,54
+
+2.5.
+
+Specializuoto skyriaus prokuroras
+
+9,45
+
+3.
+
+Apygardų
+  prokuratūrų apylinkių prokuratūros
+
+3.1.
+
+Vyriausiasis prokuroras
+
+9,72
+
+3.2.
+
+Vyriausiojo prokuroro pavaduotojas
+
+9,54
+
+3.3.
+
+Skyriaus vyriausiasis prokuroras
+
+9,45
+
+3.4.
+
+Skyriaus vyriausiojo prokuroro
+  pavaduotojas
+
+9,30
+
+3.5.
+
+Prokuroras
+
+9,03
+
+Pastaba. ONKT –
+Organizuotų nusikaltimų ir korupcijos tyrimas.
+
 IV. VALSTYBĖS
 PAREIGŪNŲ PAREIGINĖS ALGOS
 (Baziniais dydžiais)
@@ -781,8 +933,9 @@ pareigūnai
 
 10.
 
-Mokestinių ginčų komisijos prie Lietuvos
-  Respublikos Vyriausybės, Vyriausiosios administracinių ginčų komisijos:
+Mokestinių ginčų komisijos prie
+  Lietuvos Respublikos Vyriausybės, Vyriausiosios administracinių ginčų
+  komisijos:
 
 10.1.
 
@@ -1463,6 +1616,7 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-1788](../../pakeitimai/2011/XI-1788.md), 2011-12-09, Žin., 2011, Nr. 156-7385 (2011-12-22)
 [Nr. XI-1789](../../pakeitimai/2011/XI-1789.md), 2011-12-09, Žin., 2011, Nr. 156-7386 (2011-12-22)
 [Nr. XI-1790](../../pakeitimai/2011/XI-1790.md), 2011-12-09, Žin., 2011, Nr. 156-7387 (2011-12-22)
+[Nr. XI-1834](../../pakeitimai/2011/XI-1834.md), 2011-12-21, Žin., 2011, Nr. 163-7747 (2011-12-31)
 
 ________________
 
@@ -1577,8 +1731,8 @@ Respublikos Seimas, Įstatymas
 [Nr. IX-1520](../../pakeitimai/2003/IX-1520.md), 2003-04-22, Žin., 2003, Nr. 42-1920 (2003-05-01)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 3
-STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 5(1) STRAIPSNIU IR ĮSTATYMO
-PRIEDĖLIO III SKIRSNIO PAKEITIMO ĮSTATYMAS
+STRAIPSNIŲ PAKEITIMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO 5(1) STRAIPSNIU IR
+ĮSTATYMO PRIEDĖLIO III SKIRSNIO PAKEITIMO ĮSTATYMAS
 Šis
 Įstatymas įsigalioja nuo 2003 m. gegužės 1 d.
 
@@ -1636,8 +1790,7 @@ SKIRSNIO PAPILDYMO ĮSTATYMAS
 20.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1254](../../pakeitimai/2007/X-1254.md), 2007-07-03,
-Žin., 2007, Nr. 81-3318 (2007-07-21)
+[Nr. X-1254](../../pakeitimai/2007/X-1254.md), 2007-07-03, Žin., 2007, Nr. 81-3318 (2007-07-21)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 3, 5 IR 5(1)
 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
@@ -1779,7 +1932,8 @@ galiojimas keistas:
 1)
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02, Žin., 2010, Nr. 86-4531 (2010-07-20)
+[Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02,
+Žin., 2010, Nr. 86-4531 (2010-07-20)
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
 ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
@@ -1825,6 +1979,16 @@ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTA
 Šio įstatymo 2
 straipsnis įsigalioja 2012 m. kovo 1 d.
 
+32.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1834](../../pakeitimai/2011/XI-1834.md), 2011-12-21, Žin., 2011, Nr. 163-7747 (2011-12-31)
+VALSTYBĖS POLITIKŲ
+IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO III SKIRSNIO
+PAKEITIMO ĮSTATYMAS
+Šis įstatymas įsigalioja 2012 m. gegužės
+1 d. ir galioja iki 2012 m. gruodžio 31 d.
+
 ***Pabaiga***
 
 Konstitucinio
@@ -1842,9 +2006,9 @@ STRAIPSNIO 1 IR 3 DALIŲ, 7 STRAIPSNIO 3 DALIES 1 PUNKTO, 4, 5 IR 6 DALIŲ, ŠIO
 BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 6
 PRIEDĖLIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ
 BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9
-STRAIPSNIO, LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499 "DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR
-TEISĖSAUGOS ORGANŲ VADOVŲ BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO
-APMOKĖJIMO TVARKOS", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS
+STRAIPSNIO, LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499 "DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS
+ORGANŲ VADOVŲ BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO
+TVARKOS", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS
 SISTEMOS IR LIETUVOS RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI
 KITŲ DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS INSTITUCIJŲ
 VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO APMOKĖJIMO" DALINIO
@@ -1853,6 +2017,6 @@ PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 *** Pabaiga ***
 
 Redagavo Aušrinė
-Trapinskienė (2011-12-23)
+Trapinskienė (2012-01-02)
 
 ausrine.trapinskiene@lrs.lt
