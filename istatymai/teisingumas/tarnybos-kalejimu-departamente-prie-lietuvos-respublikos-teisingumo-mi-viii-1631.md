@@ -146,10 +146,10 @@ PAREIGŪNAI, KITI VALSTYBĖS TARNAUTOJAI IR
 DARBUOTOJAI, DIRBANTYS PAGAL DARBO SUTARTIS IR
 GAUNANTYS DARBO UŽMOKESTĮ IŠ VALSTYBĖS BIUDŽETO IR VALSTYBĖS PINIGŲ FONDŲ
 
- 8
-straipsnis. Pareigūnai, kiti valstybės tarnautojai ir darbuotojai, dirbantys
-pagal darbo sutartis ir gaunantys darbo užmokestį iš valstybės biudžeto ir
-valstybės pinigų fondų
+8 straipsnis. Pareigūnai, kiti valstybės tarnautojai
+ir darbuotojai,
+dirbantys pagal darbo sutartis ir gaunantys darbo užmokestį iš valstybės
+biudžeto ir valstybės pinigų fondų
 1. Kalėjimų
 departamente ir jam pavaldžiose įstaigose dirba pareigūnai, kiti valstybės
 tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis ir gaunantys darbo
@@ -208,6 +208,42 @@ darbuotojų pareigybių skaičiaus.
 6. Kalėjimų departamento pareigūnų pareigybių aprašymus
 tvirtina šio departamento direktorius, Kalėjimų departamentui pavaldžios
 įstaigos pareigūnų pareigybių aprašymus tvirtina šios įstaigos direktorius.
+Straipsnio
+redakcija nuo 2012-03-01:
+9
+straipsnis. Kalėjimų departamento ir jam pavaldžių įstaigų struktūra
+1. Kalėjimų
+departamento struktūrą, valstybės tarnautojų ir darbuotojų pareigybių sąrašus,
+vadovaudamasis Viešojo administravimo įstatymu, tvirtina šio departamento
+direktorius, neviršydamas darbo užmokesčiui nustatytų lėšų ir teisingumo
+ministro patvirtinto didžiausio leistino valstybės tarnautojų ir darbuotojų
+pareigybių skaičiaus.
+2. Kalėjimų
+departamentui pavaldžios įstaigos struktūrą tvirtina šios įstaigos direktorius,
+suderinęs su Kalėjimų departamento direktoriumi.
+3. Kalėjimų
+departamento ir jam pavaldžių įstaigų pareigūnų pareigybių sąrašus,
+neviršydamas darbo užmokesčiui nustatytų lėšų ir teisingumo ministro patvirtinto
+didžiausio leistino valstybės tarnautojų ir darbuotojų pareigybių skaičiaus,
+tvirtina šio departamento direktorius.
+4. Kalėjimų
+departamentui pavaldžios įstaigos direktorius, neviršydamas darbo užmokesčiui
+nustatytų lėšų ir teisingumo ministro patvirtinto didžiausio leistino
+valstybės tarnautojų ir darbuotojų pareigybių
+skaičiaus, tvirtina šios įstaigos valstybės tarnautojų ir darbuotojų pareigybių
+sąrašus.
+5. Kiekvienos
+Kalėjimų departamentui pavaldžios įstaigos konkretų valstybės tarnautojų ir
+darbuotojų pareigybių skaičių tvirtina šio departamento direktorius,
+neviršydamas Kalėjimų departamentui pavaldžiai įstaigai teisingumo ministro patvirtinto
+didžiausio leistino valstybės tarnautojų ir darbuotojų pareigybių skaičiaus.
+6.
+Kalėjimų departamento pareigūnų pareigybių aprašymus tvirtina šio departamento
+direktorius, Kalėjimų departamentui pavaldžios įstaigos pareigūnų pareigybių
+aprašymus tvirtina šios įstaigos direktorius.
+Straipsnio pakeitimai:
+[Nr. XI-1837](../../pakeitimai/2011/XI-1837.md), 2011-12-21,
+Žin., 2011, Nr. 163-7748 (2011-12-31)
 
 TREČIASIS
 SKIRSNIS
@@ -295,16 +331,15 @@ neatleistas, laikoma, kad jo tarnyba įvertinta teigiamai ir tęsiasi. Įvadinio
 mokymo, atostogų ir laikinojo nedarbingumo laikas į išbandymo terminą
 neįskaitomas.
 2. Priimamas į
-tarnybą asmuo priėmimo dieną turi būti pasirašytinai supažindintas su
-pareigybės, į kurią priimtas, aprašymu.
+tarnybą asmuo priėmimo dieną turi būti pasirašytinai supažindintas su pareigybės,
+į kurią priimtas, aprašymu.
 3. Jeigu į
 pareigas paskyręs pareigūną vadovas pripažįsta, kad išbandymo rezultatai yra
 nepatenkinami, pareigūnas iki išbandymo termino pabaigos atleidžiamas iš
 tarnybos vadovaujantis šio statuto 31 straipsnio 2 dalies 6 punktu. Atleisti
 pareigūną iš tarnybos pagal šio statuto 31 straipsnio 2 dalies 6 punktą galima
 išbandymo terminui nepasibaigus. Šioje dalyje numatytais atvejais pareigūnas
-atleidžiamas iš tarnybos raštu įspėjus apie atleidimą ne vėliau kaip prieš 3
-dienas.
+atleidžiamas iš tarnybos raštu įspėjus apie atleidimą ne vėliau kaip prieš 3 dienas.
 4. Į Kalėjimų
 departamento direktoriaus, direktoriaus pavaduotojų ir šiam departamentui
 pavaldžios įstaigos direktoriaus pareigas asmenis skiria ir iš jų atleidžia
@@ -326,9 +361,9 @@ pareigūnų pareigas konkurso būdu taisykles tvirtina teisingumo ministras.
 7. Pakaitiniais
 pareigūnais asmenys skiriami į laikinai negalinčių eiti pareigų pareigūnų
 pareigas ir jas eina tol, kol sugrįžta negalėjęs eiti pareigų pareigūnas, bet
-ne ilgiau kaip 3 metus. Be to, pakaitinis pareigūnas pareigas gali eiti ne ilgiau,
-negu jam sukanka Valstybinių socialinio draudimo pensijų įstatymo nustatytas
-senatvės pensijos amžius.
+ne ilgiau kaip 3 metus. Be to, pakaitinis pareigūnas pareigas gali eiti ne
+ilgiau, negu jam sukanka Valstybinių socialinio draudimo pensijų įstatymo
+nustatytas senatvės pensijos amžius.
 8. Į šio
 straipsnio 6 dalyje nenurodytas pareigūnų pareigas ir pakaitinių pareigūnų
 pareigas skiriama atrankos būdu. Skyrimo į šias pareigūnų pareigas atrankos
@@ -389,15 +424,15 @@ centre taisykles nustato šio departamento direktorius.
 
 15
 straipsnis. Pareigūnų atestacija
-1. Pareigūnų
-sugebėjimai, profesinė veikla, asmeninės savybės, taip pat ar jie tinka eiti
-šias pareigas, įvertinami atestacijos metu.
+1. Pareigūnų sugebėjimai,
+profesinė veikla, asmeninės savybės, taip pat ar jie tinka eiti šias pareigas,
+įvertinami atestacijos metu.
 2. Pareigūnai
 pirmą kartą atestuojami po priėmimo į tarnybą praėjus ne mažiau kaip 6
 mėnesiams, neįskaitant išbandymo termino. Vėliau jie atestuojami kas 4 metai.
-3. Perkeliant pareigūną
-į aukštesnes pareigas arba kvalifikacijos vertinimo komisijos siūlymu pareigūno
-neeilinę atestaciją inicijuoja:
+3. Perkeliant
+pareigūną į aukštesnes pareigas arba kvalifikacijos vertinimo komisijos siūlymu
+pareigūno neeilinę atestaciją inicijuoja:
 1) Kalėjimų
 departamento direktoriaus, direktoriaus pavaduotojų ir šiam departamentui
 pavaldžios įstaigos direktoriaus – teisingumo ministras;
@@ -468,8 +503,8 @@ jaunesniojo pareigūno I rangas.
 grandies rangai yra:
 1) pataisos
 pareigūno III rangas;
-2) pataisos pareigūno
-II rangas;
+2) pataisos
+pareigūno II rangas;
 3) pataisos
 pareigūno I rangas.
 4. Vyresniųjų
@@ -502,8 +537,8 @@ pareigūnų grandies pareigas, suteikiamas pataisos pareigūno III rangas, o
 pareigūnui, turinčiam aukštąjį universitetinį ar jam prilygintą išsilavinimą, –
 pataisos pareigūno II rangas;
 3) eiti
-vyresniųjų pareigūnų grandies pareigas, suteikiamas pataisos vyresniojo
-pareigūno III rangas;
+vyresniųjų pareigūnų grandies pareigas, suteikiamas pataisos vyresniojo pareigūno
+III rangas;
 4) eiti
 vyriausiųjų pareigūnų grandies pareigas, suteikiamas pataisos vyriausiojo
 pareigūno rangas.
@@ -517,8 +552,8 @@ jaunesniojo pareigūno II rangą – ne mažiau kaip 3 metus.
 3. Aukštesnis
 pareigūnų grandies rangas, atsižvelgiant į nuopelnus, suteikiamas pareigūnui,
 turinčiam atitinkamą rangą ir ištarnavusiam:
-1) pataisos pareigūno
-III rangą – ne mažiau kaip 2 metus;
+1) pataisos
+pareigūno III rangą – ne mažiau kaip 2 metus;
 2) pataisos
 pareigūno II rangą – ne mažiau kaip 2 metus.
 4. Aukštesnis
@@ -711,12 +746,11 @@ už tarnybinius nusižengimus gali būti skiriamos šios tarnybinės nuobaudos:
 papeikimas;
 4) atleidimas iš
 tarnybos.
-3. Tarnybinės nuobaudos
-galioja vienus metus nuo jų paskyrimo dienos.
+3. Tarnybinės
+nuobaudos galioja vienus metus nuo jų paskyrimo dienos.
 4. Tarnybinė
 nuobauda – atleidimas iš tarnybos gali būti skiriama tik šio statuto 31
-straipsnio 1 dalyje, išskyrus šios dalies 3, 4 ir 7 punktus, nurodytais
-pagrindais.
+straipsnio 1 dalyje, išskyrus šios dalies 3, 4 ir 7 punktus, nurodytais pagrindais.
 5. Pareigūnai už
 padarytus tarnybinius nusižengimus tarnybinėn atsakomybėn traukiami
 neatsižvelgiant į tai, ar taikoma baudžiamoji ar administracinė atsakomybė.
@@ -775,9 +809,9 @@ teisės pažeidimo teisenos pabaigos. Tarnybinio nusižengimo tyrimas
 atnaujinamas nuo atitinkamo sprendimo įsiteisėjimo dienos.
 4. Jeigu
 pareigūno veikoje yra savarankiško tarnybinio nusižengimo požymių,
-neatitinkančių nusikalstamos veikos ar administracinio teisės pažeidimo požymių,
-tarnybinio nusižengimo tyrimas tęsiamas neatsižvelgiant į baudžiamojo proceso
-ar bylos dėl administracinio teisės pažeidimo teisenos eigą.
+neatitinkančių nusikalstamos veikos ar administracinio teisės pažeidimo
+požymių, tarnybinio nusižengimo tyrimas tęsiamas neatsižvelgiant į baudžiamojo
+proceso ar bylos dėl administracinio teisės pažeidimo teisenos eigą.
 5. Tarnybinio
 nusižengimo tyrimo metu, prieš skiriant tarnybinę nuobaudą, turi būti raštu
 pareikalauta, kad pareigūnas per 3 darbo dienas raštu pasiaiškintų dėl
@@ -875,8 +909,8 @@ išmokamas vidutinis darbo užmokestis.
 
 DEVINTASIS
 SKIRSNIS
-PAREIGŪNŲ
-ATLEIDIMAS IŠ TARNYBOS
+PAREIGŪNŲ ATLEIDIMAS
+IŠ TARNYBOS
 
 31
 straipsnis. Pareigūnų atleidimo iš tarnybos pagrindai
@@ -944,13 +978,13 @@ tarnybą Kalėjimų departamente arba jam pavaldžiose įstaigose negali būti
 priimtas ir kurios asmens priėmimo į tarnybą metu nebuvo žinomos;
 10) kai
 paaiškėjo, kad priimant į tarnybą buvo pateikti suklastoti dokumentai;
-11) kai paaiškėjo,
-kad priimant į tarnybą buvo nuslėpti ar pateikti neatitinkantys tikrovės
-duomenys, dėl kurių asmuo negalėjo būti priimtas į tarnybą;
+11) kai
+paaiškėjo, kad priimant į tarnybą buvo nuslėpti ar pateikti neatitinkantys
+tikrovės duomenys, dėl kurių asmuo negalėjo būti priimtas į tarnybą;
 12) kai po
-atleidimo iš privalomosios pradinės karo tarnybos arba
-alternatyviosios krašto apsaugos tarnybos per ilgesnį negu 2 mėnesių terminą
-negrįžta į eitas pareigas;
+atleidimo iš privalomosios pradinės karo tarnybos arba alternatyviosios
+krašto apsaugos tarnybos per ilgesnį negu 2 mėnesių terminą negrįžta į eitas
+pareigas;
 13) kai jam
 sukanka Valstybinių socialinio draudimo pensijų įstatymo nustatytas senatvės
 pensijos amžius;
@@ -991,9 +1025,9 @@ skiriant į pareigas nustatomas ne ilgesnis kaip 3 metai, tačiau šio pareigūn
 tarnybos laikas negali tęstis ilgiau, negu jam sukanka Valstybinių socialinio
 draudimo pensijų įstatymo nustatytas senatvės pensijos amžius. Iki tol,
 kol pareigūnui baigsis šioje dalyje nurodyta tvarka nustatytas tarnybos laikas
-arba kol baigsis šioje dalyje nurodyta tvarka nustatytas jo tarnybos pratęsimo terminas,
-tarnybos laikas gali būti pratęsiamas šio
-straipsnio 1 dalyje nustatyta tvarka.
+arba kol baigsis šioje dalyje nurodyta tvarka nustatytas jo tarnybos pratęsimo
+terminas, tarnybos laikas gali būti pratęsiamas
+šio straipsnio 1 dalyje nustatyta tvarka.
 3. Šio
 straipsnio 1 ir 2 dalių nuostatos netaikomos pakaitiniams pareigūnams.
 
@@ -1063,8 +1097,8 @@ reikalų departamente prie Vidaus reikalų ministerijos arba jam pavaldžioje
 inspekcijoje) arba jam pavaldžioje įstaigoje ar valstybės įmonėje taip pat
 įskaitomas laikas, kurį pareigūnas šio statuto 34 straipsnio 3 dalyje ir 38
 straipsnyje nustatytais atvejais buvo perkeltas į kitas pareigas, ir laikas,
-kurį pareigūnas teisės aktų nustatyta tvarka buvo paskirtas į kitas pareigas konkurso
-(atrankos) tvarka (būdu):
+kurį pareigūnas teisės aktų nustatyta tvarka buvo paskirtas į kitas pareigas
+konkurso (atrankos) tvarka (būdu):
 1) iki 5 metų –
 2 mėnesių vidutinio darbo užmokesčio dydžio;
 2) nuo 5 iki 10
@@ -1134,9 +1168,10 @@ pačios grandies pareigūnų pareigas toje pačioje įstaigoje savo įsakymais g
 šių įstaigų direktoriai, kurie turi teisę skirti šiuos pareigūnus į pareigas.
 8. Pareigūno
 laikinas perkėlimas į kitas pareigas per 5 jo tarnybos metus negali trukti
-ilgiau negu vienus metus. Laikino perkėlimo metu pareigūnui mokamas darbo užmokestis,
-gautas iki laikino perkėlimo, o kai perkeliama į aukštesnes pareigas, – mokamas
-darbo užmokestis pagal tas pareigas, į kurias pareigūnas perkeltas.
+ilgiau negu vienus metus. Laikino perkėlimo metu pareigūnui mokamas darbo
+užmokestis, gautas iki laikino perkėlimo, o kai perkeliama į aukštesnes
+pareigas, – mokamas darbo užmokestis pagal tas pareigas, į kurias pareigūnas
+perkeltas.
 9. Draudžiama
 pareigūną perkelti ar laikinai perkelti į kitas pareigas, jeigu įstaigoje, į
 kurią perkeliamas pareigūnas, pareigas eina jo sutuoktinis, artimasis
@@ -1186,8 +1221,6 @@ departamento direktorius.
 
 41
 straipsnis. Pareigūnų darbo užmokestis
-1 ir 2 dalių redakcija galioja 2012 m.
-gruodžio 31 d.:
 1. Pareigūnų
 darbo užmokestį sudaro pareiginė alga, priedai už tarnybos Lietuvos valstybei
 stažą, turimą rangą, kvalifikacinę kategoriją, apmokėjimas už darbą poilsio ir
@@ -1196,16 +1229,16 @@ pareiginės algos dydžio vienkartinis priedas ir priemokos.
 2. Kalėjimų
 departamento arba jam pavaldžios įstaigos pareigūno pareiginė alga, priedai ir
 priemokos, taip pat už darbą poilsio ir švenčių dienomis, nakties bei
-viršvalandinį darbą ir budėjimą mokama Valstybės tarnybos įstatymo ir šio
-statuto nustatyta tvarka.
+viršvalandinį darbą ir budėjimą mokama Valstybės tarnybos įstatymo ir šio statuto
+nustatyta tvarka.
+1 ir 2 dalių redakcija galioja iki 2012
+m. gruodžio 31 d.
 
-3 dalies redakcija iki 2012 m. gruodžio
-31 d.:
 3. Pareigūnams
 nustatomi tokie pareiginės algos priedų už turimus rangus apskaičiavimo pagal
 pareiginės algos bazinį dydį (toliau – bazinis dydis) koeficientai:
-1) už pataisos
-jaunesniojo pareigūno III rangą – 0,1 bazinio dydžio;
+1) už pataisos jaunesniojo
+pareigūno III rangą – 0,1 bazinio dydžio;
 2) už pataisos
 jaunesniojo pareigūno II rangą – 0,15 bazinio dydžio;
 3) už pataisos
@@ -1254,8 +1287,6 @@ vyriausiojo pareigūno rangą – 0,9 bazinio dydžio;
 11) už pataisos
 generalinio pareigūno rangą – 1 bazinio dydžio.
 
-4 dalies redakcija iki 2012 m. gruodžio
-31 d.:
 4.
 Pareigūnams nustatomi tokie pareiginės algos priedai už kvalifikacines
 kategorijas:
@@ -1301,9 +1332,9 @@ išmokami įstatymų nustatyto dydžio delspinigiai.
 straipsnis. Pareigūnų kvalifikacinės kategorijos ir jų suteikimo tvarka
 1. Pareigūnams,
 atsižvelgiant į jų tarnybinės veiklos rezultatus, dalykines savybes,
-profesinius įgūdžius ir administracinius gebėjimus, gali būti suteiktos kvalifikacinės
-kategorijos. Kvalifikacinės kategorijos yra trys: aukščiausia yra 1
-kvalifikacinė kategorija, žemiausia – 3 kvalifikacinė kategorija.
+profesinius įgūdžius ir administracinius gebėjimus, gali būti suteiktos
+kvalifikacinės kategorijos. Kvalifikacinės kategorijos yra trys: aukščiausia
+yra 1 kvalifikacinė kategorija, žemiausia – 3 kvalifikacinė kategorija.
 2.
 Kvalifikacines kategorijas, atsižvelgdami į kvalifikacijos vertinimo komisijos
 siūlymą, gali suteikti:
@@ -1326,8 +1357,8 @@ kategorija, jos, atsižvelgiant į asmens kvalifikaciją, profesinius įgūdžiu
 darbo patirtį, gali būti atitinkamai prilyginamos Kalėjimų departamento arba
 jam pavaldžios įstaigos pareigūnams suteikiamoms kvalifikacinėms kategorijoms,
 jeigu nuo asmens atleidimo iš buvusios tarnybos dienos iki skyrimo į Kalėjimų
-departamento arba jam pavaldžios įstaigos pareigūno pareigas dienos nepraėjo
-daugiau kaip 2 mėnesiai.
+departamento arba jam pavaldžios įstaigos pareigūno pareigas dienos nepraėjo daugiau
+kaip 2 mėnesiai.
 5. Šio
 straipsnio 3 ir 4 dalyse numatytais atvejais pareigūnui kvalifikacinę
 kategoriją gali suteikti (palikti) šį pareigūną į pareigas skiriantis
@@ -1374,10 +1405,10 @@ dydžio vienkartinį priedą.
 11. Pareigūno,
 kurio tarnybinę veiklą kvalifikacijos vertinimo komisija įvertino gerai, iki
 vertinimo turėta teisinė padėtis nesikeičia.
-12. Kvalifikacijos
-vertinimo komisija, įvertinusi pareigūno tarnybinę veiklą patenkinamai,
-teisingumo ministrui, Kalėjimų departamento direktoriui ar jam pavaldžios
-įstaigos direktoriui siūlo:
+12.
+Kvalifikacijos vertinimo komisija, įvertinusi pareigūno tarnybinę veiklą
+patenkinamai, teisingumo ministrui, Kalėjimų departamento direktoriui ar jam
+pavaldžios įstaigos direktoriui siūlo:
 1) suteikti
 pareigūnui nuosekliai žemesnę kvalifikacinę kategoriją arba panaikinti jo
 turimą 3 kvalifikacinę kategoriją ir tobulinti pareigūno kvalifikaciją;
@@ -1391,8 +1422,8 @@ departamentui pavaldžios įstaigos direktoriui siūlo:
 pareigūno turimą kvalifikacinę kategoriją ir tobulinti jo kvalifikaciją;
 2) tobulinti
 pareigūno, neturinčio kvalifikacinės kategorijos, kvalifikaciją;
-3) atlikti pareigūno
-neeilinę atestaciją.
+3) atlikti
+pareigūno neeilinę atestaciją.
 14.
 Kvalifikacijos vertinimo komisija, įvertinusi pakaitinio pareigūno tarnybinę
 veiklą labai gerai, teisingumo ministrui, Kalėjimų departamento direktoriui ar
@@ -1407,11 +1438,10 @@ Kvalifikacijos vertinimo komisija nėščių ir krūtimi maitinančių pareigūn
 pareigūnų, išėjusių vaiko priežiūros atostogų, iki vaikui sueis 3 metai,
 tarnybinę veiklą vertina tik jų prašymu.
 16. Pareigūnai
-sprendimus, priimtus pagal kvalifikacijos vertinimo komisijos pasiūlymus, ir
-sprendimus dėl kvalifikacinių kategorijų, nurodytus šio straipsnio 5 dalyje,
-per vieną mėnesį nuo supažindinimo su šiais sprendimais dienos gali apskųsti
-teismui Administracinių bylų teisenos įstatymo
-nustatyta tvarka.
+sprendimus, priimtus pagal kvalifikacijos vertinimo komisijos pasiūlymus, ir sprendimus
+dėl kvalifikacinių kategorijų, nurodytus šio straipsnio 5 dalyje, per vieną
+mėnesį nuo supažindinimo su šiais sprendimais dienos gali apskųsti teismui Administracinių bylų teisenos įstatymo nustatyta
+tvarka.
 17. Pareigūnų
 kvalifikacinių kategorijų suteikimo taisykles, taip pat konkrečius reikalavimus
 kvalifikacinėms kategorijoms gauti nustato ir kvalifikacijos vertinimo
@@ -1453,9 +1483,9 @@ išdirbtam laikui.
 dirbantiems laisvės atėmimo vietų gydymo įstaigose, kuriose laikomi asmenys,
 sergantys infekcinėmis ligomis, kasmetinių atostogų trukmė, nustatyta šio
 straipsnio 1 dalyje, pailginama 10 kalendorinių dienų.
-5. Nemokamos atostogos
-iki 3 mėnesių dėl šeiminių ar kitų svarbių aplinkybių gali būti suteikiamos pareigūną į pareigas paskyrusio vadovo ir pareigūno
-susitarimu.
+5. Nemokamos
+atostogos iki 3 mėnesių dėl šeiminių ar kitų svarbių aplinkybių gali būti
+suteikiamos pareigūną į pareigas paskyrusio vadovo ir pareigūno susitarimu.
 6. Nemokamos
 atostogos dėl dalyvavimo Seimo, Europos Parlamento, Respublikos Prezidento ar
 savivaldybių tarybų rinkimuose suteikiamos įstatymų nustatyta tvarka.
@@ -1477,11 +1507,11 @@ laikant jo priėmimo į tarnybą datą, į tarnybos stažą papildomai įskaitan
 jų ir laikotarpius, buvusius iki 1990 m. kovo 11 d.):
 1) faktinį
 tarnybos vidaus reikalų, krašto apsaugos, valstybės saugumo, prokuratūros
-sistemose, Specialiųjų tyrimų tarnyboje, Kalėjimų departamente (Pataisos
-reikalų departamente prie Vidaus reikalų ministerijos ir jam pavaldžiose
-įstaigose ir valstybės įmonėse), jam pavaldžiose įstaigose ir valstybės įmonėse
-ir Lietuvos muitinėje laiką nuo paskyrimo į pareigūno pareigas ar kario statuso
-įgijimo dienos;
+sistemose, Specialiųjų tyrimų tarnyboje, Kalėjimų departamente (Pataisos reikalų
+departamente prie Vidaus reikalų ministerijos ir jam pavaldžiose įstaigose ir
+valstybės įmonėse), jam pavaldžiose įstaigose ir valstybės įmonėse ir Lietuvos
+muitinėje laiką nuo paskyrimo į pareigūno pareigas ar kario statuso įgijimo
+dienos;
 2) darbo įstaigose ir organizacijose laiką, jeigu
 pareigūnas buvo nusiųstas dirbti į jas būdamas įtrauktas į Vidaus reikalų
 ministerijos, Krašto apsaugos ministerijos kadrų rezervą, Valstybės saugumo
@@ -1504,17 +1534,16 @@ vėliau tos pareigos priskirtos pareigūno pareigoms;
 dirbtą profesionaliosios priešgaisrinės apsaugos padalinio vadovu, gaisrininku,
 gaisrininku vairuotoju Darbo sutarties įstatymo pagrindais, jeigu vėliau šis
 darbuotojas buvo paskirtas statutiniu priešgaisrinės apsaugos pareigūnu;
-7) vieną
-tarnybos ar darbo dieną Lietuvos Respublikos krašto apsaugos departamento
+7) vieną tarnybos
+ar darbo dieną Lietuvos Respublikos krašto apsaugos departamento
 struktūriniuose padaliniuose nuo 1990 m. balandžio 25 d. iki 1991 m. rugpjūčio 23 d., Valstybės saugumo departamento prie Lietuvos Respublikos Vyriausybės
 sistemoje nuo 1990 m. kovo 26 d. iki 1991 m. rugpjūčio 23 d. ir Lietuvos Respublikos Aukščiausiosios Tarybos Apsaugos skyriuje nuo 1990 m. birželio 8 d. iki 1991 m. rugpjūčio 23 d. – kaip 3 tarnybos dienas;
 8) asmeniui,
 pradėjusiam tarnauti ar dirbti Lietuvos Respublikos krašto apsaugos sistemoje,
-ir asmeniui, pradėjusiam tarnauti ar dirbti Lietuvos Respublikos Aukščiausiosios
-Tarybos Apsaugos skyriuje iki 1991 m. gruodžio 31 d., taip pat Valstybės
-saugumo departamente prie Lietuvos Respublikos Vyriausybės nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir Lietuvos Respublikos nacionalinio saugumo tarnyboje
-nuo 1991 m. gruodžio 2 d. iki 1991 m. gruodžio 31 d., – 80 procentų iki šio
-laiko turėto darbo stažo;
+ir asmeniui, pradėjusiam tarnauti ar dirbti Lietuvos Respublikos
+Aukščiausiosios Tarybos Apsaugos skyriuje iki 1991 m. gruodžio 31 d., taip pat Valstybės saugumo departamente prie Lietuvos Respublikos Vyriausybės
+nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir Lietuvos Respublikos
+nacionalinio saugumo tarnyboje nuo 1991 m. gruodžio 2 d. iki 1991 m. gruodžio 31 d., – 80 procentų iki šio laiko turėto darbo stažo;
 9) mokymosi
 vidaus reikalų profesinio mokymo įstaigose, aukštosiose, specialiosiose
 vidurinėse, aukštesniosiose Lietuvos Respublikos policijos (vidaus reikalų),
@@ -1606,8 +1635,7 @@ ministerijos.
 8. Pareigūnams
 kompensuojama padaryta materialinė žala, kurią jie patyrė dėl tarnybos ir kuri
 yra nustatyta įgalioto pareigūno ar valstybės institucijos tyrimo metu. Ši
-kompensacija išmokama Vyriausybės arba jos įgaliotos institucijos nustatyta
-tvarka.
+kompensacija išmokama Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
 
 49 straipsnis.
 Kompensacijų nemokėjimas
@@ -1626,8 +1654,7 @@ priemonę, kai neturėjo teisės ją vairuoti, arba perdavė ją vairuoti asmeni
 apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar kitokių medžiagų arba
 neturinčiam teisės ją vairuoti;
 5) pareigūno
-sveikata sutriko ar jis mirė dėl ligos ir tai nesusiję su tarnybinių pareigų
-ėjimu.
+sveikata sutriko ar jis mirė dėl ligos ir tai nesusiję su tarnybinių pareigų ėjimu.
 
 50
 straipsnis.
@@ -1648,8 +1675,6 @@ mirties, stichinės nelaimės ar turto netekimo, gali būti skiriama iki 5 MMA
 dydžio pašalpa. Pašalpą skiria įstaigos, kurioje pareigūnas tarnauja,
 direktorius iš įstaigai skirtų lėšų. Įstaigos direktoriui pašalpa skiriama iš
 jo vadovaujamai įstaigai skirtų lėšų.
-3 dalies redakcija iki 2012 m. gruodžio
-31 d.:
 3. Pareigūnui,
 kuris pagal tarnybos pobūdį važinėja keleiviniu ar asmeniniu transportu
 tarnybos tikslais, kompensuojamos važiavimo išlaidos, išskyrus išlaidas taksi.
@@ -1659,10 +1684,10 @@ išlaidų kompensacijos dydį nustato Vyriausybė arba jos įgaliota institucija
 d.:
 3. Pareigūnui,
 kuris pagal tarnybos pobūdį važinėja keleiviniu ar asmeniniu transportu
-tarnybos tikslais, taip pat vyksta į tarnybos vietą ir iš jos, kompensuojamos važiavimo
-išlaidos, išskyrus išlaidas taksi. Pareigūnų važiavimo išlaidų kompensavimo
-taisykles ir maksimalų važiavimo išlaidų kompensacijos dydį nustato Vyriausybė
-arba jos įgaliota institucija.
+tarnybos tikslais, taip pat vyksta į tarnybos vietą ir iš jos, kompensuojamos
+važiavimo išlaidos, išskyrus išlaidas taksi. Pareigūnų važiavimo išlaidų
+kompensavimo taisykles ir maksimalų važiavimo išlaidų kompensacijos dydį
+nustato Vyriausybė arba jos įgaliota institucija.
 
 4. Pareigūnai
 gali būti vežami į tarnybos vietą tarnybiniu transportu. Pareigūnų vežimo į
@@ -1721,19 +1746,19 @@ Kalėjimų departamente ar jam pavaldžioje įstaigoje, kai viršijama nustatyta
 darbo laiko trukmė, arba iš anksto aptartoje vietoje per artimiausias 10 dienų
 privalo būti suteikiamas poilsio laikas tokios pat trukmės kaip budėjimas
 Kalėjimų departamente ar jam pavaldžioje įstaigoje arba darbo laikui
-prilygintas budėjimo laikas (kai budima iš anksto aptartoje vietoje) arba
-pareigūno pageidavimu šis poilsio laikas gali būti pridedamas prie kasmetinių
-atostogų, arba už tai apmokama kaip už užduočių, atliekamų viršijant nustatytą
-darbo trukmę, atlikimą.
+prilygintas budėjimo laikas (kai budima iš anksto aptartoje vietoje) arba pareigūno
+pageidavimu šis poilsio laikas gali būti pridedamas prie kasmetinių atostogų,
+arba už tai apmokama kaip už užduočių, atliekamų viršijant nustatytą darbo
+trukmę, atlikimą.
 4. Nėščia
 pareigūnė, pareigūnas, auginantis vaiką (vaikus) iki 3 metų, ir pareigūnas,
 vienas auginantis vaiką (vaikus) iki 14 metų arba neįgalų vaiką (vaikus) iki 18
 metų, pareigūnas, slaugantis neįgalųjį, budėti iš anksto aptartoje vietoje gali
 būti skiriami tik jų sutikimu.
 5. Kalėjimų
-departamento pareigūnų darbo laiko ir poilsio laiko režimą nustato šio departamento
-direktorius, o Kalėjimų departamentui pavaldžių įstaigų pareigūnų – šių įstaigų
-direktoriai.
+departamento pareigūnų darbo laiko ir poilsio laiko režimą nustato šio
+departamento direktorius, o Kalėjimų departamentui pavaldžių įstaigų pareigūnų
+– šių įstaigų direktoriai.
 6. Kitus
 pareigūnų darbo ir poilsio laiko klausimus, kurių nereglamentuoja šis
 straipsnis, reglamentuoja Darbo kodeksas ir kiti teisės aktai.
@@ -1744,48 +1769,18 @@ Kitos pareigūnų socialinės garantijos
 taikomos Valstybinio socialinio draudimo įstatymo nustatytos socialinės
 garantijos.
 2. Laikinojo
-nedarbingumo bei nėštumo ir gimdymo atostogų laikotarpiu pareigūnams mokamas
-Vyriausybės nustatyta tvarka apskaičiuotas vidutinis jų darbo užmokestis. Vaiko
-priežiūros atostogų laikotarpiu už kiekvieną vaiką, kol vaikui sueis vieni
-metai, pareigūnams mokama 100 procentų, o kol vaikui sueis 2 metai, – 85
-procentai vidutinio jų darbo užmokesčio.
-
-2 dalies nuostatos dėl laikinojo
-nedarbingumo laikotarpiu pareigūnams mokamų išmokų įsigalioja 2010 m. rugpjūčio
-1 d., nuostatos dėl nėštumo ir gimdymo atostogų, tėvystės atostogų ir vaiko
-priežiūros atostogų laikotarpiais pareigūnams mokamų išmokų įsigalioja 2011 m.
-liepos 1 d.:
-2. Laikinojo
-nedarbingumo, nėštumo ir gimdymo atostogų, tėvystės atostogų ir vaiko
-priežiūros atostogų laikotarpiais pareigūnams mokamas Vyriausybės nustatyta
-tvarka apskaičiuotas vidutinis jų darbo užmokestis arba jo dalis. Mokamo vidutinio darbo užmokesčio ar jo dalies
+nedarbingumo, nėštumo ir gimdymo atostogų, tėvystės atostogų ir vaiko priežiūros
+atostogų laikotarpiais pareigūnams mokamas Vyriausybės nustatyta tvarka
+apskaičiuotas vidutinis jų darbo užmokestis arba jo dalis. Mokamo vidutinio darbo užmokesčio ar jo dalies
 dydis, maksimalus kompensuojamojo uždarbio dydis ir mokėjimo trukmė nustatomi
 vadovaujantis Lietuvos Respublikos ligos ir motinystės socialinio draudimo
 įstatymo nuostatomis.
-
-3. Jeigu
-pareigūnui gimsta du ar daugiau vaikų ir šiam pareigūnui yra suteiktos šių
-vaikų priežiūros atostogos, vidutinis darbo užmokestis, mokamas pareigūnui šio
-straipsnio 2 dalyje nustatyta tvarka, didinamas atsižvelgiant į vienu metu
-gimusių vaikų skaičių (gimus dvynukams – 2 kartus, gimus trynukams – 3 kartus
-ir t. t.). Išmoka už nėštumo ir gimdymo laikotarpį didinama tokia pat tvarka.
-Kai pareigūnei, gaunančiai išmoką vaiko priežiūros atostogų laikotarpiu,
-suteikiamos nėštumo ir gimdymo atostogos ir ji įgyja teisę gauti išmoką nėštumo
-ir gimdymo atostogų laikotarpiu, jai mokamos abi šios išmokos.
-3 dalis netenka galios nuo 2011 m.
-liepos 1 d.
-4. Jeigu pareigūnas, kuriam buvo ar yra suteiktos vaiko
-priežiūros atostogos, kol vaikui sueis 2 metai, gauna darbo užmokestį, kuris
-yra mažesnis už vidutinį darbo užmokestį, nurodytą šio straipsnio 2 ir 3
-dalyse, laikotarpiu, kol vaikui sueis 2 metai, jam mokamas šio vidutinio darbo
-užmokesčio ir gaunamo atitinkamo mėnesio darbo užmokesčio skirtumas.
-4 dalis netenka galios nuo 2011 m.
-liepos 1 d.
-5. Tėvystės atostogų
-laikotarpiu pareigūnui mokamas Vyriausybės nustatyta tvarka apskaičiuotas
-vidutinis jo darbo užmokestis, jeigu jis pripažino tėvystę.
-5 dalis netenka galios nuo 2011 m.
-liepos 1 d.
+3. Neteko galios
+nuo 2011 m. liepos 1 d.
+4. Neteko galios
+nuo 2011 m. liepos 1 d.
+5. Neteko galios
+nuo 2011 m. liepos 1 d.
 Straipsnio pakeitimai:
 [Nr. XI-987](../../pakeitimai/2010/XI-987.md), 2010-07-02, Žin., 2010, Nr. 86-4538 (2010-07-20)
 
@@ -1900,13 +1895,16 @@ TARNYBOS
 KALĖJIMŲ DEPARTAMENTE PRIE LIETUVOS RESPUBLIKOS TEISINGUMO MINISTERIJOS STATUTO
 54 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2008 m. sausio 1 d.
-Įsigaliojus šiam įstatymui, pareigūnams iki tol mokamas vidutinis darbo užmokestis pagal Lietuvos Respublikos tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerijos statuto 54 straipsnį, vadovaujantis šio įstatymo nuostatomis, atitinkamai perskaičiuojamas, padidinamas ir (ar) pratęsiamas jo mokėjimo laikotarpis.
-Pareigūnams,
-esantiems vaiko priežiūros atostogose (nepaisant to, ar vaiko priežiūros
-atostogos tęsiamos, ar suteikiamos iš naujo), kuriems vidutinio darbo
-užmokesčio mokėjimo laikas buvo pasibaigęs, nes vaikui (vaikams) suėjo vieni
-metai, nuo 2008 m. sausio 1 d. mokėjimas tęsiamas, jeigu vaikui (vaikams) dar
-nėra suėję dveji metai.
+Įsigaliojus šiam įstatymui,
+pareigūnams iki tol mokamas vidutinis darbo užmokestis pagal Lietuvos
+Respublikos tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo
+ministerijos statuto 54 straipsnį, vadovaujantis šio įstatymo
+nuostatomis, atitinkamai perskaičiuojamas, padidinamas ir (ar) pratęsiamas jo
+mokėjimo laikotarpis.
+Pareigūnams, esantiems
+vaiko priežiūros atostogose (nepaisant to, ar vaiko priežiūros atostogos
+tęsiamos, ar suteikiamos iš naujo), kuriems vidutinio darbo užmokesčio mokėjimo
+laikas buvo pasibaigęs, nes vaikui (vaikams) suėjo vieni metai, nuo 2008 m. sausio 1 d. mokėjimas tęsiamas, jeigu vaikui (vaikams) dar nėra suėję dveji metai.
 
 7.
 Lietuvos
@@ -2007,8 +2005,7 @@ PAKEITIMO ĮSTATYMO 5 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 10.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-987](../../pakeitimai/2010/XI-987.md), 2010-07-02,
-Žin., 2010, Nr. 86-4538 (2010-07-20)
+[Nr. XI-987](../../pakeitimai/2010/XI-987.md), 2010-07-02, Žin., 2010, Nr. 86-4538 (2010-07-20)
 TARNYBOS
 KALĖJIMŲ DEPARTAMENTE PRIE LIETUVOS RESPUBLIKOS TEISINGUMO MINISTERIJOS STATUTO
 53 STRAIPSNIO PAKEITIMO ĮSTATYMAS
@@ -2021,10 +2018,20 @@ nedarbingumo laikotarpiu pareigūnams mokamų išmokų įsigalioja 2010 m. rugpj
 Šio įstatymo nuostatos taikomos po šio
 įstatymo įsigaliojimo skiriamoms išmokoms.
 
+11.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1837](../../pakeitimai/2011/XI-1837.md), 2011-12-21, Žin., 2011, Nr. 163-7748 (2011-12-31)
+TARNYBOS
+KALĖJIMŲ DEPARTAMENTE PRIE LIETUVOS RESPUBLIKOS TEISINGUMO MINISTERIJOS STATUTO
+9 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2012 m. kovo 1 d.
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušra Bodin (2011-12-13)
+Aušrinė Trapinskienė (2012-01-05)
 
-aubodi@lrs.lt
+ausrine.trapinskiene@lrs.lt
