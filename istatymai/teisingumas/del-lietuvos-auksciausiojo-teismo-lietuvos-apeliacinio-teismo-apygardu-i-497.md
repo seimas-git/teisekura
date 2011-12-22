@@ -73,14 +73,15 @@ Straipsnio dalies pakeitimai:
 [Nr. I-634](../../pakeitimai/1994/I-634.md), 1994-11-08, Žin., 1994, Nr. 89-1710 (1994-11-18), i. k. 0941010ISTA000I-634
 
 Nustatomos šios apygardų teismų veiklos teritorijos:
-Vilniaus apygardos teismo veiklos teritorija apima: Vilniaus, Druskininkų ir Visagino miestų apylinkių teismų veiklos teritorijas, Ignalinos, Molėtų, Šalčininkų, Širvintų, Švenčionių, Trakų, Ukmergės, Varėnos, Vilniaus ir Zarasų rajonų apylinkių teismų veiklos teritorijas;
-Kauno apygardos teismo veiklos teritorija apima: Kauno miesto apylinkės teismo veiklos teritoriją, Alytaus, Jonavos, Jurbarko, Kaišiadorių, Kauno, Lazdijų, Marijampolės, Prienų, Šakių ir Vilkaviškio rajonų apylinkių teismų veiklos teritorijas;
+Vilniaus apygardos teismo veiklos teritorija apima: Vilniaus miesto apylinkių teismų veiklos teritorijas, Šalčininkų, Širvintų, Švenčionių, Trakų, Ukmergės ir Vilniaus rajonų apylinkių teismų veiklos teritorijas;
+Kauno apygardos teismo veiklos teritorija apima: Kauno ir Druskininkų miestų apylinkių teismų veiklos teritorijas, Alytaus, Jonavos, Jurbarko, Kaišiadorių, Kėdainių, Kauno, Lazdijų, Marijampolės, Prienų, Šakių, Varėnos ir Vilkaviškio rajonų apylinkių teismų veiklos teritorijas;
 Klaipėdos apygardos teismo veiklos teritorija apima: Klaipėdos ir Palangos miestų apylinkių teismų veiklos teritorijas, Klaipėdos, Kretingos, Plungės, Skuodo, Šilalės, Šilutės ir Tauragės rajonų apylinkių teismų veiklos teritorijas;
 Šiaulių apygardos teismo veiklos teritorija apima: Šiaulių miesto apylinkės teismo veiklos teritoriją, Akmenės, Joniškio, Kelmės, Mažeikių, Pakruojo, Radviliškio, Raseinių, Šiaulių ir Telšių rajonų apylinkių teismų veiklos teritorijas;
-Panevėžio apygardos teismo veiklos teritorija apima: Panevėžio miesto apylinkės teismo veiklos teritoriją, Anykščių, Biržų, Kėdainių, Kupiškio, Pasvalio, Rokiškio ir Utenos rajonų apylinkių teismų veiklos teritorijas.
+Panevėžio apygardos teismo veiklos teritorija apima: Panevėžio ir Visagino miestų apylinkių teismų veiklos teritorijas, Anykščių, Biržų, Ignalinos, Molėtų, Kupiškio, Pasvalio, Rokiškio, Utenos ir Zarasų rajonų apylinkių teismų veiklos teritorijas.
 Straipsnio dalies pakeitimai:
 [Nr. I-688](../../pakeitimai/1994/I-688.md), 1994-12-08, Žin., 1994, Nr. 96-1881 (1994-12-14), i. k. 0941010ISTA000I-688
 [Nr. VIII-1719](../../pakeitimai/2000/VIII-1719.md), 2000-06-08, Žin., 2000, Nr. 52-1480 (2000-06-28), i. k. 1001010ISTAIII-1719
+[Nr. XI-1899](../../pakeitimai/2011/XI-1899.md), 2011-12-22, Žin., 2012, Nr. 5-139 (2012-01-07), i. k. 1111010ISTA0XI-1899
 
 7 straipsnis
 
@@ -156,3 +157,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos Aukščiausiojo Teismo, Lietuvos a
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-868](../../pakeitimai/2006/X-868.md), 2006-10-19, Žin., 2006, Nr. 118-4454 (2006-11-04), i. k. 1061010ISTA000X-868
 Lietuvos Respublikos įstatymo "Dėl Lietuvos Aukščiausiojo Teismo, Lietuvos apeliacinio teismo, apygardų teismų įsteigimo, apygardų ir apylinkių teismų veiklos teritorijų nustatymo bei Lietuvos Respublikos prokuratūros reformavimo" 7 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1899](../../pakeitimai/2011/XI-1899.md), 2011-12-22, Žin., 2012, Nr. 5-139 (2012-01-07), i. k. 1111010ISTA0XI-1899
+Lietuvos Respublikos įstatymo "Dėl Lietuvos Aukščiausiojo Teismo, Lietuvos apeliacinio teismo, apygardų teismų įsteigimo, apygardų ir apylinkių teismų veiklos teritorijų nustatymo bei Lietuvos Respublikos prokuratūros reformavimo" 6 straipsnio pakeitimo įstatymas
