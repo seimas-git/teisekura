@@ -4,9 +4,8 @@ Redagavo: Ramunė Lūžaitė (1998
 paskelbtas: Žin., 1997, Nr. 64-1502
 Neoficialus
 įstatymo tekstas
-
 Aktuali
-redakcija nuo 2012-01-01
+įstatymo redakcija nuo 2012-01-01
 
 LIETUVOS
 RESPUBLIKOS
@@ -69,14 +68,15 @@ veikiančių valdymo ir vadovavimo organų ir nepriklausantis valdomai finansų
 grupei.
 7. Finansų įstaigos – Lietuvos
 Respublikos finansų įstaigų įstatyme apibrėžtos kredito įstaigos ir finansų
-įmonės, Lietuvos Respublikos mokėjimo įstaigų įstatyme apibrėžtos mokėjimo
-įstaigos,
-taip pat investicinės kintamojo kapitalo bendrovės.
+įmonės, Lietuvos Respublikos mokėjimų įstatyme apibrėžtos elektroninių pinigų
+įstaigos ir mokėjimo įstaigos, taip pat investicinės kintamojo kapitalo
+bendrovės.
 8. Įtartina
 piniginė operacija ar sandoris – piniginė operacija ar sandoris,
-atitinkantys bent vieną iš Lietuvos Respublikos Vyriausybės nustatytų kriterijų,
-kuriais vadovaujantis laikoma, kad piniginė operacija ar sandoris yra įtartini,
-ir kurie gali būti susiję su pinigų plovimu ir (ar) teroristų finansavimu.
+atitinkantys bent vieną iš Lietuvos Respublikos Vyriausybės nustatytų
+kriterijų, kuriais vadovaujantis laikoma, kad piniginė operacija ar sandoris
+yra įtartini, ir kurie gali būti susiję su pinigų plovimu ir (ar) teroristų
+finansavimu.
 9. Kiti subjektai:
 1) auditoriai;
 2) draudimo
@@ -115,8 +115,8 @@ investicinės bendrovės.
 10. Klientas – asmuo,
 atliekantis pinigines operacijas arba sudarantis sandorius su finansų įstaiga
 ar kitu subjektu, išskyrus valstybės ir savivaldybių institucijas, kitas
-biudžetines įstaigas, Lietuvos banką, valstybės ar savivaldybių fondus, užsienio
-valstybių diplomatines atstovybes ar konsulines įstaigas.
+biudžetines įstaigas, Lietuvos banką, valstybės ar savivaldybių fondus,
+užsienio valstybių diplomatines atstovybes ar konsulines įstaigas.
 11. Naudos
 gavėjas – fizinis asmuo, kuris yra kliento (juridinio asmens ar užsienio
 valstybės įmonės) savininkas arba kontroliuoja klientą, ir (arba) fizinis
@@ -246,6 +246,7 @@ pakeitimai:
 [Nr. XI-1348](../../pakeitimai/2011/X-1419--2011-05-03.md), 2011-04-21, Žin., 2011, Nr. 52-2523 (2011-05-03)
 [Nr. XI-1349](../../pakeitimai/2011/XI-1349.md), 2011-04-21, Žin., 2011, Nr. 52-2524 (2011-05-03)
 [Nr. XI-1384](../../pakeitimai/2011/XI-1384.md), 2011-05-19, Žin., 2011, Nr. 68-3215 (2011-06-04)
+[Nr. XI-1877](../../pakeitimai/2011/XI-1877.md), 2011-12-22, Žin., 2011, Nr. 163-7768 (2011-12-31)
 
 ANTRASIS
 SKIRSNIS
@@ -275,14 +276,15 @@ pakeitimai:
 straipsnis. Už pinigų plovimo ir (ar) teroristų finansavimo prevenciją
 atsakingų institucijų pareigos
 1. Lietuvos
-bankas patvirtina kredito, mokėjimo įstaigoms, draudimo įmonėms, vykdančioms
-gyvybės draudimo veiklą, draudimo brokerių įmonėms, vykdančioms su gyvybės
-draudimu susijusią draudimo tarpininkavimo veiklą, finansų maklerio įmonėms,
-valdymo įmonėms, investicinėms bendrovėms ir depozitoriumui skirtus nurodymus,
-kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui,
-prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų
-finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus
-minėtų nurodymų įgyvendinimo klausimais.
+bankas patvirtina kredito, elektroninių pinigų įstaigoms ir mokėjimo
+įstaigoms, draudimo įmonėms, vykdančioms gyvybės draudimo veiklą, draudimo
+brokerių įmonėms, vykdančioms su gyvybės draudimu susijusią draudimo
+tarpininkavimo veiklą, finansų maklerio įmonėms, valdymo įmonėms, investicinėms
+bendrovėms ir depozitoriumui skirtus nurodymus, kuriais siekiama užkirsti kelią
+pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą,
+susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių
+įgyvendinimu, konsultuoja šiuos subjektus minėtų nurodymų įgyvendinimo
+klausimais.
 2. Kultūros
 paveldo departamentas patvirtina asmenims, kurie verčiasi ūkine komercine
 veikla, susijusia su prekyba kilnojamosiomis kultūros vertybėmis ir (ar)
@@ -291,60 +293,60 @@ pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų vei
 susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių
 įgyvendinimu, konsultuoja šiuos subjektus minėtų nurodymų įgyvendinimo
 klausimais.
-*3. Valstybinė
+3. Valstybinė
 lošimų priežiūros komisija priima azartinius lošimus organizuojančioms
 bendrovėms skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui
 ir (ar) teroristų finansavimui, prižiūri šių bendrovių veiklą, susijusią su
 pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių
 įgyvendinimu, konsultuoja šias bendroves minėtų nurodymų įgyvendinimo
 klausimais.
-*4. Lietuvos advokatūra patvirtina
+4. Lietuvos advokatūra patvirtina
 advokatams ir advokatų padėjėjams skirtus nurodymus, kuriais siekiama užkirsti
 kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri advokatų ir
 advokatų padėjėjų veiklą, susijusią su pinigų plovimo ir (ar) teroristų
 finansavimo prevencijos priemonių įgyvendinimu, konsultuoja advokatus ir
 advokatų padėjėjus minėtų nurodymų įgyvendinimo klausimais.
-*5. Notarų rūmai
+5. Notarų rūmai
 patvirtina notarams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų
 plovimui ir (ar) teroristų finansavimui, prižiūri notarų veiklą, susijusią su
 pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių
 įgyvendinimu, konsultuoja notarus minėtų nurodymų įgyvendinimo klausimais.
-*6. Auditorių
+6. Auditorių
 rūmai patvirtina auditoriams skirtus nurodymus, kuriais siekiama užkirsti kelią
 pinigų plovimui ir (ar) teroristų finansavimui, prižiūri auditorių veiklą,
 susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių
 įgyvendinimu, konsultuoja auditorius minėtų nurodymų įgyvendinimo klausimais.
-*7. Lietuvos
+7. Lietuvos
 antstolių rūmai patvirtina antstoliams arba teisę atlikti antstolių veiksmus
 turintiems asmenims skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų
 plovimui ir (ar) teroristų finansavimui, prižiūri antstolių arba teisę atlikti
 antstolių veiksmus turinčių asmenų veiklą, susijusią su pinigų plovimo ir (ar)
-teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja antstolius
-arba teisę atlikti antstolių veiksmus turinčius asmenis minėtų nurodymų
-įgyvendinimo klausimais.
-*8. Lietuvos
+teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja
+antstolius arba teisę atlikti antstolių veiksmus turinčius asmenis minėtų
+nurodymų įgyvendinimo klausimais.
+8. Lietuvos
 prabavimo rūmai patvirtina asmenims, kurie verčiasi ūkine komercine veikla,
 susijusia su prekyba brangakmeniais ir (ar) tauriaisiais metalais, skirtus
 nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų
 finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar)
 teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos
 subjektus minėtų nurodymų įgyvendinimo klausimais.
-*9. Finansinių
+9. Finansinių
 nusikaltimų tyrimo tarnyba patvirtina kitiems subjektams, nenurodytiems šio
 straipsnio 1–8 dalyse, skirtus nurodymus, kuriais siekiama užkirsti kelią
 pinigų plovimui ir (ar) teroristų finansavimui, prižiūri
 finansų įstaigų ir kitų subjektų veiklą, susijusią su pinigų plovimo ir (ar)
 teroristų finansavimo prevencija, teikia jiems metodinę pagalbą.
-*10. Šio
+10. Šio
 straipsnio 1–8 dalyse nurodytos institucijos privalo paskirti vadovaujančius
 darbuotojus, kurie organizuotų šiame įstatyme nustatytų pinigų plovimo ir (ar)
 teroristų finansavimo prevencijos priemonių įgyvendinimą ir palaikytų ryšius su
 Finansinių nusikaltimų tyrimo tarnyba.
-*11. Apie šio
+11. Apie šio
 straipsnio 12 dalyje nustatytų darbuotojų paskyrimą, taip pat apie šių
 darbuotojų pakeitimą ne vėliau kaip per 7 darbo dienas turi būti raštu pranešta
 Finansinių nusikaltimų tyrimo tarnybai.
-*12. Šio
+12. Šio
 straipsnio 1–8 dalyse nurodytos institucijos ir Finansinių nusikaltimų tyrimo
 tarnyba tarpusavyje nustatyta tvarka bendradarbiauja ir keičiasi informacija
 apie atliktų subjektų veiklos, susijusios su pinigų plovimo ir (ar) teroristų
@@ -354,9 +356,7 @@ pakeitimas:
 [Nr. XI-559](../../pakeitimai/2009/XI-559.md), 2009-12-10, Žin., 2009, Nr. 153-6897 (2009-12-28)
 [Nr. XI-1348](../../pakeitimai/2011/X-1419--2011-05-03.md), 2011-04-21, Žin., 2011, Nr. 52-2523 (2011-05-03)
 [Nr. XI-1687](../../pakeitimai/2011/XI-1687.md), 2011-11-17, Žin., 2011, Nr. 146-6833 (2011-12-01)
-*Pastaba:
-4 straipsnio 3,4
-dalys neteko galios; buvusios 5-14 dalys tapo 3-12 dalimis
+[Nr. XI-1877](../../pakeitimai/2011/XI-1877.md), 2011-12-22, Žin., 2011, Nr. 163-7768 (2011-12-31)
 
 5 straipsnis. Finansinių nusikaltimų tyrimo tarnybos
 funkcijos įgyvendinant pinigų plovimo ir (ar) teroristų finansavimo prevencijos
@@ -370,8 +370,8 @@ sandorius;
 2) kaupia, analizuoja ir teisės aktų
 nustatyta tvarka skelbia informaciją, susijusią su pinigų plovimo ir (ar) teroristų
 finansavimo prevencijos priemonių įgyvendinimu ir pinigų plovimo ir (ar) teroristų
-finansavimo prevencijos sistemos veiksmingumu (taip pat ir informaciją,
-nurodytą 2005
+finansavimo prevencijos sistemos veiksmingumu (taip pat ir informaciją, nurodytą
+2005
  m.
 spalio 26 d. Europos Parlamento ir Tarybos direktyvos 2005/60/EB dėl finansų
 sistemos apsaugos nuo jos panaudojimo pinigų plovimui ir teroristų finansavimui
@@ -383,9 +383,9 @@ institucijoms informaciją apie kliento pinigines operacijas ir sandorius;
 atlieka ikiteisminį tyrimą dėl nusikalstamu būdu įgytų pinigų ar turto
 legalizavimo;
 5)
-bendradarbiauja ir keičiasi informacija su užsienio valstybių institucijomis,
-tarptautinėmis organizacijomis, įgyvendinančiomis pinigų plovimo ir (ar) teroristų
-finansavimo prevencijos priemones;
+bendradarbiauja ir keičiasi informacija su užsienio valstybių institucijomis, tarptautinėmis
+organizacijomis, įgyvendinančiomis pinigų plovimo ir (ar) teroristų finansavimo
+prevencijos priemones;
 6)
 teikia finansų įstaigoms ir kitiems subjektams informaciją apie galimo pinigų
 plovimo ir (ar) teroristų finansavimo bei įtartinų ar neįprastų piniginių
@@ -404,8 +404,8 @@ finansavimo požymius ar šio įstatymo pažeidimus, analizės ir tyrimų rezult
 įgyvendinant teroristų finansavimo prevencijos priemones
 1. Valstybės
 saugumo departamentas:
-1) renka ir analizuoja
-žvalgybos informaciją, susijusią su teroristų finansavimu;
+1) renka ir
+analizuoja žvalgybos informaciją, susijusią su teroristų finansavimu;
 2)
 bendradarbiauja su užsienio valstybių institucijomis, tarptautinėmis
 organizacijomis, renkančiomis informaciją apie teroristų finansavimą;
@@ -414,8 +414,8 @@ organizacijomis, renkančiomis informaciją apie teroristų finansavimą;
 teroristų finansavimo atpažinimo kriterijus.
 2. Valstybės
 saugumo departamentas ir Finansinių nusikaltimų tyrimo tarnyba bendradarbiauja
-ir Vyriausybės nustatyta tvarka keičiasi informacija įgyvendinant teroristų finansavimo
-prevencijos priemones.
+ir Vyriausybės nustatyta tvarka keičiasi informacija įgyvendinant teroristų
+finansavimo prevencijos priemones.
 
 7 straipsnis.
 Finansinių nusikaltimų tyrimo tarnybos teisės įgyvendinant pinigų plovimo ir (ar) teroristų
@@ -491,14 +491,14 @@ prieš keičiant grynuosius pinigus, jeigu keičiamų grynųjų pinigų suma vir
 vidaus ir tarptautinių pašto perlaidų paslaugas, kai siunčiamų ar gaunamų
 pinigų suma viršija 600 eurų ar ją atitinkančią sumą užsienio valiuta;
 5) vykdydami ir
-priimdami pinigų pervedimus – vadovaudamiesi 2006 m. lapkričio 15 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1781/2006 dėl mokėtojo
-informacijos, pateikiamos pervedant lėšas, nuostatomis;
+priimdami pinigų pervedimus – vadovaudamiesi 2006 m. lapkričio 15 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1781/2006 dėl mokėtojo informacijos,
+pateikiamos pervedant lėšas, nuostatomis;
 6) kai kyla
 abejonių dėl anksčiau gautų kliento ir naudos gavėjo tapatybės duomenų
 teisingumo ar autentiškumo;
 7) bet kuriuo
-kitu atveju, kai kyla įtarimas, kad yra, buvo ar bus vykdoma pinigų plovimo ir
-(ar) teroristų finansavimo veika.
+kitu atveju, kai kyla įtarimas, kad yra, buvo ar bus vykdoma pinigų plovimo ir (ar)
+teroristų finansavimo veika.
 2. Jeigu
 piniginės operacijos atlikimo metu galutinė piniginės operacijos suma nėra
 žinoma, finansų įstaigos ir kiti subjektai turi nustatyti kliento tapatybę iš
@@ -536,17 +536,18 @@ tapatybei nustatyti, arba pateiktų duomenų tam neužtenka.
 atvejais, kai yra nustatoma kliento ir naudos gavėjo tapatybė, finansų įstaigos
 ir kiti subjektai privalo iš kliento gauti informaciją apie kliento dalykinių
 santykių tikslą ir numatomą pobūdį.
-8. Visais
-atvejais, kai yra nustatoma kliento ir naudos gavėjo tapatybė, finansų įstaigos
-ir kiti subjektai privalo tikrinti kliento ir naudos gavėjo tapatybę remdamiesi
+8. Visais atvejais,
+kai yra nustatoma kliento ir naudos gavėjo tapatybė, finansų įstaigos ir kiti
+subjektai privalo tikrinti kliento ir naudos gavėjo tapatybę remdamiesi
 dokumentais, duomenimis ar informacija, gauta iš patikimo ir nepriklausomo
 šaltinio.
-9. Finansų
-įstaigos ir kiti subjektai visais atvejais privalo vykdyti nuolatinę kliento
-dalykinių santykių stebėseną, įskaitant sandorių, kurie buvo sudaryti tokių santykių metu,
-tyrimą, siekiant užtikrinti, kad vykdomi sandoriai atitiktų finansų įstaigų ar
-kitų subjektų turimas žinias apie klientą, jo verslą ir rizikos pobūdį,
-prireikus – žinias apie lėšų šaltinį.
+9. Finansų įstaigos
+ir kiti subjektai visais atvejais privalo vykdyti nuolatinę kliento dalykinių
+santykių stebėseną,
+įskaitant sandorių, kurie buvo sudaryti tokių santykių metu, tyrimą, siekiant
+užtikrinti, kad vykdomi sandoriai atitiktų finansų įstaigų ar kitų subjektų
+turimas žinias apie klientą, jo verslą ir rizikos pobūdį, prireikus – žinias
+apie lėšų šaltinį.
 10. Duomenys apie kliento ir naudos gavėjo tapatybę privalo
 būti nuolatos peržiūrimi ir atnaujinami.
 11.
@@ -571,8 +572,8 @@ pakeitimai:
 
 10
 straipsnis. Supaprastintas kliento tapatybės nustatymas
-1.
-Supaprastintas kliento tapatybės nustatymas atliekamas:
+1. Supaprastintas
+kliento tapatybės nustatymas atliekamas:
 1) bendrovėms,
 kurių vertybiniais popieriais leista prekiauti vienos ar kelių Europos Sąjungos valstybių narių
 reguliuojamose rinkose, ir kitoms užsienio valstybių bendrovėms, kurių
@@ -603,12 +604,12 @@ reglamentuojantys teisės aktai neleidžia kitam asmeniui perduoti tokios
 sistemos nario dalies, atvejais;
 6) elektroninių
 pinigų atveju, kai elektroninės laikmenos negali būti papildytos, o didžiausia
-laikmenose saugoma suma neviršija 150 eurų arba ją atitinkančios sumos užsienio
+laikmenose saugoma suma neviršija 250 eurų arba ją atitinkančios sumos užsienio
 valiuta, arba kai elektroninės laikmenos gali būti papildytos, tačiau bendrai
 per kalendorinius metus sudaromų sandorių vertei taikoma 2 500 eurų arba ją
 atitinkančios sumos užsienio valiuta riba, išskyrus atvejus, kai tais pačiais
 kalendoriniais metais elektroninės laikmenos turėtojas pasiima 1 000 eurų arba
-ją atitinkančią sumą užsienio valiuta ar didesnę sumą.
+ją atitinkančią sumą užsienio valiuta ar didesnę sumą;
 7)
 klientui, jei klientas yra finansų įstaiga, kuriai taikomas šis įstatymas, arba
 finansų įstaiga, registruota kitoje Europos Sąjungos valstybėje narėje arba
@@ -622,10 +623,11 @@ atlikti supaprastintą kliento tapatybės nustatymą, jei dėl to yra priimtas
 atskiras Europos Komisijos sprendimas.
 3. Supaprastinto
 kliento tapatybės nustatymo tvarką bei kriterijus, kuriais vadovaujantis
-klientas laikomas keliančiu mažą pinigų plovimo ir (ar) teroristų finansavimo grėsmę,
-nustato Vyriausybė.
+klientas laikomas keliančiu mažą pinigų plovimo ir (ar) teroristų finansavimo
+grėsmę, nustato Vyriausybė.
 Straipsnio pakeitimai:
 [Nr. XI-1384](../../pakeitimai/2011/XI-1384.md), 2011-05-19, Žin., 2011, Nr. 68-3215 (2011-06-04)
+[Nr. XI-1877](../../pakeitimai/2011/XI-1877.md), 2011-12-22, Žin., 2011, Nr. 163-7768 (2011-12-31)
 
 11
 straipsnis. Sustiprintas kliento tapatybės nustatymas
@@ -653,8 +655,8 @@ taikyti vieną ar kelias papildomas priemones:
 tapatybei nustatyti panaudoti papildomus duomenis, dokumentus ar informaciją;
 2) panaudoti
 papildomas priemones, kuriomis siekiama patikrinti ar patvirtinti pateiktus
-dokumentus arba kuriomis reikalaujama iš finansų įstaigos duomenis patvirtinančio
-pažymėjimo;
+dokumentus arba kuriomis reikalaujama iš finansų įstaigos duomenis
+patvirtinančio pažymėjimo;
 3) užtikrinti,
 kad pirmas mokėjimas būtų atliekamas per sąskaitą, kliento vardu atidarytą
 kredito įstaigoje.
@@ -688,9 +690,9 @@ ar dalykiniai santykiai atliekami su politikoje dalyvaujančiais fiziniais
 asmenimis, finansų įstaigos ir kiti subjektai privalo:
 1) gauti
 įgalioto vadovo pritarimą dalykiniams santykiams su tokiais klientais užmegzti;
-2) imtis
-atitinkamų priemonių turto ir lėšų, susijusių su dalykiniais santykiais arba
-sandoriu, šaltiniui nustatyti;
+2) imtis atitinkamų
+priemonių turto ir lėšų, susijusių su dalykiniais santykiais arba sandoriu,
+šaltiniui nustatyti;
 3) vykdyti
 sustiprintą nuolatinę dalykinių santykių su
 politikoje dalyvaujančiais fiziniais asmenimis stebėseną.
@@ -701,7 +703,6 @@ ir (ar) teroristų finansavimo grėsmės lygį, jo gali nelaikyti politikoje
 dalyvaujančiu fiziniu asmeniu. Finansų įstaigos ir kiti subjektai privalo
 nustatyti vidines procedūras, kurių pagrindu nustatoma, ar klientas ir naudos
 gavėjas yra politikoje dalyvaujantis fizinis asmuo.
-
 6.
 Kredito įstaigoms draudžiama pradėti ir
 tęsti korespondentinės
@@ -799,10 +800,12 @@ piniginės operacijos ar sandoriai gali būti atnaujinami.
 5. Finansų
 įstaigos ir kiti subjektai, išskyrus notarus ar asmenis, turinčius teisę
 atlikti notarinius veiksmus, advokatus ar advokatų padėjėjus, antstolius ar
-teisę atlikti antstolių veiksmus turinčius asmenis, gavę iš Finansinių nusikaltimų tyrimo tarnybos rašytinį nurodymą
-sustabdyti kliento atliekamas
-įtartinas ar neįprastas pinigines operacijas arba įtartinus ar neįprastus sandorius, privalo nuo jame nurodyto laiko ar konkrečių aplinkybių
-atsiradimo momento iki 5 darbo dienų sustabdyti šias operacijas ar sandorius.
+teisę atlikti antstolių veiksmus turinčius asmenis, gavę iš Finansinių nusikaltimų tyrimo tarnybos rašytinį nurodymą sustabdyti
+kliento atliekamas įtartinas ar neįprastas pinigines
+operacijas arba įtartinus ar
+neįprastus sandorius, privalo nuo jame
+nurodyto laiko ar konkrečių aplinkybių atsiradimo momento iki 5 darbo
+dienų sustabdyti šias operacijas ar sandorius.
 6. Jeigu finansų
 įstaigos ir kiti subjektai per 5 darbo dienas nuo pranešimo pateikimo ar
 nurodymo gavimo nėra įpareigojami vykdyti laikino nuosavybės teisių apribojimo
@@ -820,7 +823,7 @@ atlikti įtartiną ar neįprastą piniginę operaciją ar sandorį, privalo nede
 informuoti Finansinių
 nusikaltimų tyrimo tarnybą, o advokatai ar advokatų padėjėjai – Lietuvos
 advokatūrą.
-9. (neteko galios nuo 2011-07-01).
+9. (Neteko galios nuo 2011-07-01).
 10. Lietuvos advokatūra ne vėliau kaip per 3 darbo
 valandas nuo šio straipsnio 2 ir 8 dalyse nurodytos informacijos gavimo privalo
 ją perduoti Finansinių nusikaltimų tyrimo tarnybai.
@@ -828,7 +831,6 @@ ją perduoti Finansinių nusikaltimų tyrimo tarnybai.
 straipsnio 2 ir 8 dalys netaikomos advokatams ir advokatų padėjėjams tuo metu,
 kai jie vertina savo kliento teisinę padėtį arba gina savo klientą, arba
 atstovauja jam teismo procese arba dėl jo, įskaitant teikiamas konsultacijas dėl teismo proceso pradėjimo arba jo vengimo.
-
 12. Kai piniginė
 operacija arba sandoris gali būti susiję su teroristų finansavimu, Finansinių
 nusikaltimų tyrimo tarnyba informaciją apie piniginę operaciją arba sandorį ne
@@ -861,9 +863,9 @@ sandorius.
 kuriais vadovaujantis piniginė
 operacija ar sandoris laikomi įtartinais ar neįprastais, nustato Vyriausybė.
 17. Šiame
-straipsnyje nurodytų įtartinų piniginių operacijų ir sandorių sustabdymo ir
-informacijos apie įtartinas ar neįprastas pinigines operacijas ar sandorius
-pateikimo Finansinių nusikaltimų tyrimo tarnybai tvarką nustato Vyriausybė.
+straipsnyje nurodytų įtartinų piniginių operacijų ir sandorių sustabdymo ir informacijos
+apie įtartinas ar neįprastas pinigines operacijas ar sandorius pateikimo
+Finansinių nusikaltimų tyrimo tarnybai tvarką nustato Vyriausybė.
 Straipsnio pakeitimai:
 [Nr. XI-1349](../../pakeitimai/2011/XI-1349.md), 2011-04-21, Žin., 2011, Nr. 52-2524 (2011-05-03)
 
@@ -909,8 +911,8 @@ klientų įtartinų ir neįprastų sandorių registracijos žurnalą.
 įstaigos ir kiti subjektai privalo tvarkyti klientų, su kuriais sandoriai ar
 dalykiniai santykiai buvo nutraukti šio įstatymo 15 straipsnyje nurodytomis
 aplinkybėmis ar kitomis su pinigų plovimo ir (ar) teroristų finansavimo
-prevencijos tvarkos pažeidimais susijusiomis aplinkybėmis, registracijos
-žurnalą.
+prevencijos tvarkos pažeidimais susijusiomis aplinkybėmis, registracijos žurnalą.
+
 8.
 Registracijos žurnalų duomenys saugomi 10 metų nuo sandorių ar dalykinių
 santykių su klientu pabaigos dienos. Registracijos žurnalų tvarkymo taisykles
@@ -1013,9 +1015,9 @@ viršija 10 000 eurų ar ją atitinkančią sumą užsienio valiuta.
 Sąjungą per Lietuvos Respubliką iš trečiųjų šalių įvežamų ir iš Europos
 Sąjungos per Lietuvos Respubliką į trečiąsias šalis išvežamų grynųjų pinigų
 sumų kontrolę vadovaudamosi Reglamento (EB) Nr. 1889/2005 nuostatomis;
-2) į kitas
-Europos Sąjungos valstybes nares iš Lietuvos Respublikos išvežamų ir iš kitų
-Europos Sąjungos valstybių narių į Lietuvos Respubliką įvežamų ar per Lietuvos
+2) į kitas Europos
+Sąjungos valstybes nares iš Lietuvos Respublikos išvežamų ir iš kitų Europos
+Sąjungos valstybių narių į Lietuvos Respubliką įvežamų ar per Lietuvos
 Respubliką į kitas Europos Sąjungos valstybes nares ir iš kitų Europos Sąjungos
 valstybių narių gabenamų grynųjų pinigų, kurių vienkartinė suma viršija 10 000
 eurų ar ją atitinkančią sumą užsienio valiuta, kontrolę.
@@ -1060,9 +1062,9 @@ saugojimu, rizikos įvertinimu, rizikos (atsižvelgiant į kliento, dalykinių
 santykių, produkto ar sandorio tipą ir pan.) valdymu, reikalavimų vykdymo
 valdymu ir komunikacija, kurios užkirstų kelią su pinigų plovimu ir (ar)
 teroristų finansavimu susijusioms piniginėms operacijoms ir sandoriams, ir
-užtikrinti, kad finansų įstaigų ir kitų subjektų darbuotojai būtų tinkamai
-pasirengę ir supažindinti su pinigų plovimo ir (ar) teroristų finansavimo
-prevencijos priemonėmis, nurodytomis šiame įstatyme ir kituose teisės aktuose.
+užtikrinti, kad finansų įstaigų ir kitų subjektų darbuotojai būtų tinkamai pasirengę
+ir supažindinti su pinigų plovimo ir (ar) teroristų finansavimo prevencijos
+priemonėmis, nurodytomis šiame įstatyme ir kituose teisės aktuose.
 2. Finansų
 įstaigos ir kiti subjektai, išskyrus advokatus ar advokatų padėjėjus, privalo
 paskirti vadovaujančius darbuotojus, kurie organizuotų šiame įstatyme nustatytų
@@ -1111,24 +1113,24 @@ kontrolės ar teisėsaugos institucijoms, kitiems asmenims, išskyrus šio ir ki
 2.
 Asmenys, pažeidę šiame įstatyme nurodytos informacijos saugojimo ir naudojimo
 tvarką, atsako įstatymų nustatyta tvarka.
-3. Šio įstatymo
-4 straipsnio 1–8 dalyse nurodytoms institucijoms, jų darbuotojams, finansų
-įstaigoms ir jų darbuotojams, kitiems subjektams ir jų darbuotojams draudžiama
-pranešti klientui ar kitiems asmenims, kad informacija apie kliento atliekamas
-pinigines operacijas arba sudaromus sandorius, arba dėl jų atliekamą tyrimą
-pateikta Finansinių nusikaltimų tyrimo tarnybai. Šioje dalyje nustatytas
+3. Šio
+įstatymo 4 straipsnio 1–8 dalyse nurodytoms institucijoms, jų darbuotojams,
+finansų įstaigoms ir jų darbuotojams, kitiems subjektams ir jų darbuotojams
+draudžiama pranešti klientui ar kitiems asmenims, kad informacija apie kliento
+atliekamas pinigines operacijas arba sudaromus sandorius, arba dėl jų atliekamą
+tyrimą pateikta Finansinių nusikaltimų tyrimo tarnybai. Šioje dalyje nustatytas
 draudimas netaikomas advokatams ir advokatų padėjėjams, kai jie siekia įtikinti
 klientą neužsiimti neteisėta veikla.
 4. Šio
 straipsnio 3 dalyje nustatytas draudimas nedraudžia:
 1)
 keistis informacija tarp kredito įstaigų, draudimo įmonių, vykdančių gyvybės
-draudimo veiklą, ir draudimo brokerių įmonių, vykdančių su gyvybės draudimu
-susijusią draudimo tarpininkavimo veiklą, ir investicinių kintamojo kapitalo
-bendrovių, registruotų Europos Sąjungos valstybių narių teritorijoje, taip pat
-registruotų trečiųjų valstybių teritorijoje, kurioms galioja šiam įstatymui
-lygiaverčiai reikalavimai, jeigu  šie subjektai  priklauso vienai grupei,
-sudarytai iš patronuojančios įmonės, jos dukterinių  įmonių ir įmonių, kuriose
+draudimo veiklą, ir draudimo brokerių įmonių, vykdančių su gyvybės draudimu susijusią
+draudimo tarpininkavimo veiklą, ir investicinių kintamojo kapitalo bendrovių,
+registruotų Europos Sąjungos valstybių narių teritorijoje, taip pat registruotų
+trečiųjų valstybių teritorijoje, kurioms galioja šiam įstatymui lygiaverčiai
+reikalavimai, jeigu  šie subjektai  priklauso vienai grupei, sudarytai iš
+patronuojančios įmonės, jos dukterinių  įmonių ir įmonių, kuriose
 patronuojanti įmonė arba jos dukterinės  įmonės turi kapitalo dalį, taip pat
 įmonės, sudarančios įmonių grupės konsoliduotųjų finansinių ataskaitų rinkinį
 ir įmonių grupės metinių konsoliduotųjų finansinių ataskaitų rinkinį;
@@ -1155,10 +1157,10 @@ paslapties ir asmens duomenų saugojimo pareigas.
 straipsnio 4 dalyje nurodytais atvejais keistis informacija leidžiama tik
 siekiant užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui.
 6. Šio
-straipsnio 4 dalyje nustatytos išimtys dėl informacijos perdavimo negalioja, jei
-dėl to yra priimtas atskiras Europos Komisijos sprendimas dėl finansų įstaigų
-ir kitų subjektų, kuriems taikomas šis įstatymas, bei finansų įstaigų ir kitų
-subjektų iš Europos Sąjungos valstybių narių ar susijusios trečiosios
+straipsnio 4 dalyje nustatytos išimtys dėl informacijos perdavimo negalioja,
+jei dėl to yra priimtas atskiras Europos Komisijos sprendimas dėl finansų
+įstaigų ir kitų subjektų, kuriems taikomas šis įstatymas, bei finansų įstaigų
+ir kitų subjektų iš Europos Sąjungos valstybių narių ar susijusios trečiosios
 valstybės.
 7. Šio
 straipsnio 4 dalyje nurodytais atvejais, kai keičiantis informacija su
@@ -1236,7 +1238,8 @@ nustatytų reikalavimų;
 4) trečioji
 valstybė tenkina šio įstatymo 20 straipsnio 4 dalyje nustatytus reikalavimus.
 Straipsnio pakeitimai:
-[Nr. XI-1349](../../pakeitimai/2011/XI-1349.md), 2011-04-21, Žin., 2011, Nr. 52-2524 (2011-05-03)
+[Nr. XI-1349](../../pakeitimai/2011/XI-1349.md), 2011-04-21,
+Žin., 2011, Nr. 52-2524 (2011-05-03)
 
 24 straipsnis. Finansinių nusikaltimų tyrimo
 tarnybos pareigūnų veiksmų apskundimas
@@ -1282,13 +1285,19 @@ procedūroms taikomus techninius kriterijus bei išimtis, suteikiamas dėl to, k
 finansine veikla verčiamasi retai arba labai ribotai (OL 2006, L 214, p. 29).
 4. 2006 m. lapkričio 15 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1781/2006 dėl mokėtojo
 informacijos, pateikiamos pervedant lėšas (OL 2006, L 345, p. 1).
-5. 2007 m. lapkričio
-13 d. Europos Parlamento ir Tarybos direktyva 2007/64/EB dėl mokėjimo paslaugų
-vidaus rinkoje, iš dalies keičianti direktyvas 97/7/EB, 2002/65/EB, 2005/60/EB
-ir 2006/48/EB ir panaikinanti Direktyvą 97/5/EB (OL 2007 L 319, p. 1).
+5. 2007 m.
+lapkričio 13 d. Europos Parlamento ir Tarybos direktyva 2007/64/EB dėl mokėjimo
+paslaugų vidaus rinkoje, iš dalies keičianti direktyvas 97/7/EB, 2002/65/EB,
+2005/60/EB ir 2006/48/EB ir panaikinanti Direktyvą 97/5/EB (OL 2007 L 319, p. 1).
+6. 2009 m. rugsėjo
+16 d. Europos Parlamento ir Tarybos direktyva 2009/110/EB dėl elektroninių
+pinigų įstaigų steigimosi, veiklos ir riziką ribojančios priežiūros, iš dalies
+keičianti direktyvas 2005/60/EB ir 2006/48/EB ir panaikinanti Direktyvą
+2006/46/EB (OL 2009 L 267, p. 7).
 Priedo
-pakeitimas:
+pakeitimai:
 [Nr. XI-559](../../pakeitimai/2009/XI-559.md), 2009-12-10, Žin., 2009, Nr. 153-6897 (2009-12-28)
+[Nr. XI-1877](../../pakeitimai/2011/XI-1877.md), 2011-12-22, Žin., 2011, Nr. 163-7768 (2011-12-31)
 
 __________________
 
@@ -1323,7 +1332,8 @@ PLOVIMO PREVENCIJOS ĮSTATYMO 2, 12 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMA
 4.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-660](../../pakeitimai/2001/IX-660.md), 2001-12-17, Žin., 2001, Nr. 112-4079 (2001-12-30)
+[Nr. IX-660](../../pakeitimai/2001/IX-660.md), 2001-12-17,
+Žin., 2001, Nr. 112-4079 (2001-12-30)
 PINIGŲ
 PLOVIMO PREVENCIJOS ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Įstatymas
@@ -1449,10 +1459,20 @@ PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas įsigalioja 2012-01-01.
 
+17.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1877](../../pakeitimai/2011/XI-1877.md), 2011-12-22, Žin., 2011, Nr. 163-7768 (2011-12-31)
+PINIGŲ
+PLOVIMO IR TERORISTŲ FINANSAVIMO PREVENCIJOS ĮSTATYMO 2, 4, 10 STRAIPSNIŲ
+PAKEITIMO IR PRIEDO PAPILDYMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2012 m. sausio 1 d.
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušra Bodin (2011-12-14)
+Aušrinė Trapinskienė (2012-01-11)
 
-aubodi@lrs.lt
+ausrine.trapinskiene@lrs.lt
