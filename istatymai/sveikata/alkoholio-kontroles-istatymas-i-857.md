@@ -5,6 +5,8 @@ paskelbtas: Žin., 1995, Nr. 44-1073
 Neoficialus
 įstatymo tekstas
 
+Aktuali redakcija nuo 2011-12-31
+
 LIETUVOS
 RESPUBLIKOS
 ALKOHOLIO
@@ -101,13 +103,13 @@ nenurodytų Europos Bendrijos steigimo sutarties 1 priede.
 14. Orlaivių
 ir laivų atsargos – alkoholiniai gėrimai, skirti keleiviams naudoti
 (vartoti) orlaiviuose ir (arba) laivuose.
-15. Specializuota
-alkoholinių gėrimų prekybos įmonė (prekybos įmonės specializuotas alkoholinių
-gėrimų prekybos skyrius) – prekybos įmonė (prekybos įmonės skyrius), kurios
-(kurio) prekių asortimentą sudaro tik alkoholiniai gėrimai arba alkoholiniai
-gėrimai ir lydimojo asortimento prekės (nealkoholiniai gėrimai, sultys, butelių
-atidarymo ir uždarymo įrankiai, pakuotės buteliams, taurės, stiklinės, tabako
-gaminiai, degtukai ir žiebtuvėliai).
+15.
+Specializuota alkoholinių gėrimų prekybos įmonė (prekybos įmonės specializuotas
+alkoholinių gėrimų prekybos skyrius) – prekybos įmonė (prekybos įmonės
+skyrius), kurios (kurio) prekių asortimentą sudaro tik alkoholiniai gėrimai arba
+alkoholiniai gėrimai ir lydimojo asortimento prekės (nealkoholiniai gėrimai,
+sultys, butelių atidarymo ir uždarymo įrankiai, pakuotės buteliams, taurės,
+stiklinės, tabako gaminiai, degtukai ir žiebtuvėliai).
 16. Partija
 – vienodomis sąlygomis pagaminto arba supakuoto parduoti skirtų alkoholio
 produkto vienetų grupė, kuriai taikomi tie patys produkto saugos ir atitikties
@@ -119,9 +121,9 @@ maitinimo veikla), kaip nekilnojamajam turtui, Lietuvos Respublikos įstatymai
 ir kiti teisės aktai nustato teisinę registraciją.
 18. Ugdymo
 įstaigos – formaliojo ir neformaliojo švietimo įstaigos.
-19. Žemės
-ūkio kilmės etilo alkoholis – etilo alkoholis, pagamintas iš žemės ūkio
-kilmės produktų, nurodytų Europos Bendrijos steigimo sutarties 1 priede.
+19. Žemės ūkio
+kilmės etilo alkoholis – etilo alkoholis, pagamintas iš žemės ūkio kilmės
+produktų, nurodytų Europos Bendrijos steigimo sutarties 1 priede.
 Straipsnio
 pakeitimai:
 [Nr. IX-2542](../../pakeitimai/2004/IX-2542.md), 2004-11-04, Žin., 2004, Nr. 168-6174 (2004-11-20)
@@ -148,9 +150,9 @@ priemones, skatinančias jaunimą pirkti ir vartoti alkoholinius gėrimus;
 6) skatinti
 juridinius asmenis, kurie verčiasi alkoholio verslu, prisidėti įgyvendinant
 valstybės alkoholio kontrolės politiką;
-7) didinti
-visuomenės informuotumą alkoholio vartojimo daromos socialinės ir ekonominės
-žalos sveikatai ir ūkiui klausimais;
+7) didinti visuomenės
+informuotumą alkoholio vartojimo daromos socialinės ir ekonominės žalos
+sveikatai ir ūkiui klausimais;
 8) remti
 sveikatos ir blaivybės organizacijų veiklos programas ir tuo didinti
 alkoholinių gėrimų nevartojančių gyventojų skaičių;
@@ -188,8 +190,8 @@ sektorių reglamentuojančių Europos Sąjungos teisės aktų reikalavimų
 įgyvendinimo užtikrinimą atsako Žemės ūkio ministerija ir Valstybinė maisto ir
 veterinarijos tarnyba.
 
-5 straipsnis. Produktų, kuriuose yra
-etilo alkoholio, gamybos, prekybos, įvežimo,
+5 straipsnis. Produktų, kuriuose yra etilo
+alkoholio, gamybos, prekybos, įvežimo,
 importo ir
 vartojimo valstybinio reglamentavimo ypatumai
 1. Jei skysčiai
@@ -263,12 +265,12 @@ PRODUKTŲ GAMYBOS VALSTYBINIS REGLAMENTAVIMAS
 
 10 straipsnis.
 Namų gamybos alkoholinių gėrimų gamybos valstybinis reglamentavimas
-Lietuvos Respublikoje
-draudžiama gaminti namų gamybos alkoholinius gėrimus, išskyrus fizinių asmenų
-asmeniniam naudojimui (t.y. ne parduoti, o tik savo ar šeimos poreikiams
-tenkinti) gaminamus natūralios fermentacijos alkoholinius gėrimus, kurių tūrinė
-etilo alkoholio koncentracija ne didesnė kaip 18 procentų (alaus – ne didesnė
-kaip 9,5 procento).
+Lietuvos
+Respublikoje draudžiama gaminti namų gamybos alkoholinius gėrimus, išskyrus
+fizinių asmenų asmeniniam naudojimui (t.y. ne parduoti, o tik savo ar šeimos
+poreikiams tenkinti) gaminamus natūralios fermentacijos alkoholinius gėrimus,
+kurių tūrinė etilo alkoholio koncentracija ne didesnė kaip 18 procentų (alaus –
+ne didesnė kaip 9,5 procento).
 
 11
 straipsnis. Alkoholio produktų gamybos Lietuvos Respublikoje valstybinio
@@ -281,18 +283,17 @@ nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 2. Kiekviena
 Lietuvos Respublikoje pagaminta alkoholio produktų partija privalo turėti šių
 produktų atitiktį patvirtinantį dokumentą. Valstybinė maisto ir veterinarijos
-tarnyba, suderinusi su Žemės ūkio ministerija, patvirtina laboratorijų,
-turinčių teisę išduoti tokius dokumentus, sąrašą. Šio įstatymo 12 straipsnio 2
-dalyje nurodytos alaus gamybos įmonės ir įmonės, gaminančios natūralios
-fermentacijos midų ir vaisių vyną, kurios pagal sutartį naudojasi nustatyta
-tvarka atestuotų kitų institucijų ar įmonių maisto produktų kokybės tyrimo
-laboratorijų paslaugomis, remdamosi šių laboratorijų išduotais alaus, midaus ar
-vaisių vyno tyrimo protokolais, gali išduoti savo gaminamo alaus, midaus ar
-vaisių vyno atitikties deklaraciją.
+tarnyba, suderinusi su Žemės ūkio ministerija, patvirtina laboratorijų, turinčių
+teisę išduoti tokius dokumentus, sąrašą. Šio įstatymo 12 straipsnio 2 dalyje
+nurodytos alaus gamybos įmonės ir įmonės, gaminančios natūralios fermentacijos
+midų ir vaisių vyną, kurios pagal sutartį naudojasi nustatyta tvarka atestuotų
+kitų institucijų ar įmonių maisto produktų kokybės tyrimo laboratorijų
+paslaugomis, remdamosi šių laboratorijų išduotais alaus, midaus ar vaisių vyno
+tyrimo protokolais, gali išduoti savo gaminamo alaus, midaus ar vaisių vyno
+atitikties deklaraciją.
 Straipsnio pakeitimai:
 [Nr. X-1198](../../pakeitimai/2007/X-1198.md), 2007-06-21, Žin., 2007, Nr. 77-3041 (2007-07-12)
-[Nr. XI-1406](../../pakeitimai/2011/XI-1406.md), 2011-05-24, Žin., 2011, Nr. 65-3049
-(2011-05-28)
+[Nr. XI-1406](../../pakeitimai/2011/XI-1406.md), 2011-05-24, Žin., 2011, Nr. 65-3049 (2011-05-28)
 
 12 straipsnis.
 Teisės gaminti alkoholio produktus suteikimas
@@ -315,16 +316,15 @@ midaus ar vaisių vyno ir neturinčios galimybės įsirengti nuosavos
 laboratorijos, pagal sutartis naudojasi nustatyta tvarka atestuotų kitų
 institucijų ar įmonių maisto produktų kokybės tyrimo laboratorijų paslaugomis.
 3. Alkoholio
-produktų gamybos licencijavimo taisykles, remdamasi šiuo Įstatymu, Lietuvos Respublikos
-civiliniu kodeksu (toliau – Civilinis kodeksas) ir Europos Sąjungos teisės
-reikalavimais, tvirtina Lietuvos Respublikos Vyriausybė.
+produktų gamybos licencijavimo taisykles, remdamasi šiuo Įstatymu, Lietuvos
+Respublikos civiliniu kodeksu (toliau – Civilinis kodeksas) ir Europos Sąjungos
+teisės reikalavimais, tvirtina Lietuvos Respublikos Vyriausybė.
 Straipsnio
 pakeitimai:
 [Nr. X-1198](../../pakeitimai/2007/X-1198.md), 2007-06-21, Žin., 2007, Nr. 77-3041 (2007-07-12)
 [Nr. X-1750](../../pakeitimai/2008/X-1750.md), 2008-10-14, Žin., 2008, Nr. 123-4660 (2008-10-25)
 [Nr. XI-1179](../../pakeitimai/2010/XI-1179.md), 2010-11-30, Žin., 2010, Nr. 145-7432 (2010-12-11)
-[Nr. XI-1406](../../pakeitimai/2011/XI-1406.md), 2011-05-24, Žin., 2011, Nr. 65-3049
-(2011-05-28)
+[Nr. XI-1406](../../pakeitimai/2011/XI-1406.md), 2011-05-24, Žin., 2011, Nr. 65-3049 (2011-05-28)
 
 ANTRASIS
 SKIRSNIS
@@ -341,19 +341,19 @@ institucijos išduotą importo licenciją.
 šio straipsnio 1 dalyje nenurodytus kitus alkoholio produktus leidžiama
 tik įmonėms, Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos
 nustatyta tvarka informavusioms apie tai Lietuvos Respublikos Vyriausybės
-įgaliotą instituciją. Importavusios alkoholio produktus, įmonės privalo laikytis
-šio Įstatymo III skyriaus trečiajame skirsnyje nustatytų realizavimo, laikymo,
-gabenimo reikalavimų.
+įgaliotą instituciją. Importavusios alkoholio produktus, įmonės privalo
+laikytis šio Įstatymo III skyriaus trečiajame skirsnyje nustatytų realizavimo,
+laikymo, gabenimo reikalavimų.
 3. Importuoti
 alkoholio produktus įmonėms leidžiama tik tuo atveju, kai jos turi užsienio
 valstybės kompetentingos institucijos pripažintų subjektų (laboratorijos, kitos
 institucijos ar alkoholio produktų gamintojo) išduotus alkoholio produktų
 atitiktį patvirtinančius dokumentus, kuriuose taip pat privalo būti pateikti ir
-deklaruojami kokybės bei nekenksmingumo rodikliai, o importuojant vyno produktus
-– jų gabenimo dokumentą ir dokumentą, nurodantį vyno produktų analizės
-duomenis. Atvejai, kada importuojant vyno produktus nereikalaujama turėti šių
-dokumentų, nustatyti Lietuvos Respublikoje galiojančiuose teisės aktuose.
-
+deklaruojami kokybės bei nekenksmingumo rodikliai, o importuojant vyno
+produktus – jų gabenimo dokumentą ir dokumentą, nurodantį vyno produktų
+analizės duomenis. Atvejai, kada importuojant vyno produktus nereikalaujama
+turėti šių dokumentų, nustatyti Lietuvos Respublikoje galiojančiuose teisės
+aktuose.
 4. Įvežti
 alkoholio produktus leidžiama juridiniams asmenims ir užsienio juridinių asmenų
 filialams bei atstovybėms. Įvežę alkoholio produktus, juridiniai asmenys ir
@@ -440,8 +440,7 @@ Straipsnio
 pakeitimai:
 [Nr. X-1198](../../pakeitimai/2007/X-1198.md), 2007-06-21, Žin., 2007, Nr. 77-3041 (2007-07-12)
 [Nr. X-1750](../../pakeitimai/2008/X-1750.md), 2008-10-14, Žin., 2008, Nr. 123-4660 (2008-10-25)
-[Nr. XI-1179](../../pakeitimai/2010/XI-1179.md), 2010-11-30,
-Žin., 2010, Nr. 145-7432 (2010-12-11)
+[Nr. XI-1179](../../pakeitimai/2010/XI-1179.md), 2010-11-30, Žin., 2010, Nr. 145-7432 (2010-12-11)
 
 17 straipsnis. Alkoholio produktų pardavimo, laikymo
 ir gabenimo reikalavimai
@@ -450,10 +449,10 @@ Respublikoje parduoti draudžiama:
 1) alkoholio
 produktus be Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos
 nustatyta tvarka išduotų alkoholio produktų atitiktį patvirtinančių dokumentų;
-2) alkoholio
-produktus, kurie neįrašyti į licencijas juos gaminti, importuoti, parduoti, ir
-alkoholio produktus neturint juridinę galią turinčių privalomų tų produktų
-įsigijimo arba gabenimo dokumentų;
+2) alkoholio produktus,
+kurie neįrašyti į licencijas juos gaminti, importuoti, parduoti, ir alkoholio
+produktus neturint juridinę galią turinčių privalomų tų produktų įsigijimo arba
+gabenimo dokumentų;
 3) alkoholinius
 gėrimus (išskyrus alų, alaus mišinius su nealkoholiniais gėrimais ir
 natūralios fermentacijos sidrą, kurio tūrinė etilo alkoholio koncentracija
@@ -473,12 +472,13 @@ alkoholio produktus;
 alkoholinius gėrimus;
 9) etilo
 alkoholį fiziniams asmenims, išskyrus nedenatūruotą žemės ūkio kilmės etilo
-alkoholį, parduodamą fiziniams asmenims vaistinėse Sveikatos apsaugos
-ministerijos nustatyta tvarka;
+alkoholį, parduodamą fiziniams asmenims vaistinėse Sveikatos apsaugos ministerijos
+nustatyta tvarka;
 10)
 kontrabandinius alkoholio produktus;
 11) alkoholio
-produktus neturint Lietuvos Respublikos Vyriausybės nustatyta tvarka išduotos licencijos;
+produktus neturint Lietuvos Respublikos Vyriausybės nustatyta tvarka išduotos
+licencijos;
 12) alkoholio
 produktus neturint prekybos (sandėliavimo) vietoje juridinę galią turinčių
 privalomų tų produktų įsigijimo arba gabenimo dokumentų egzemplioriaus.
@@ -508,10 +508,10 @@ alkoholio produktus;
 alkoholinius gėrimus;
 8)
 kontrabandinius alkoholio produktus;
-9) alkoholio produktus,
-neturint Lietuvos Respublikos Vyriausybės nustatyta tvarka išduotos alkoholio
-produktų gamybos, importo, didmeninės ar mažmeninės prekybos licencijos,
-išskyrus šio straipsnio 3 dalyje nustatytus atvejus;
+9) alkoholio
+produktus, neturint Lietuvos Respublikos Vyriausybės nustatyta tvarka išduotos
+alkoholio produktų gamybos, importo, didmeninės ar mažmeninės prekybos
+licencijos, išskyrus šio straipsnio 3 dalyje nustatytus atvejus;
 10) alkoholio
 produktus neturint prekybos (sandėliavimo) vietoje ir (ar) jų gabenimo metu
 juridinę galią turinčių privalomų tų produktų įsigijimo arba gabenimo dokumentų
@@ -534,10 +534,10 @@ kurias laiko ir gabena įmonės, turinčios licencijas gaminti alkoholio
 produktus, įmonės, turinčios teisę importuoti žaliavas, taip pat įmonės,
 naudojančios sidro, vynuogių, vaisių ir uogų vyno žaliavas actui gaminti;
 4) alkoholiniams
-tirpalams, kuriuos laiko ir gabena įmonės, turinčios teisę importuoti alkoholinius
-tirpalus, įmonės, naudojančios alkoholinius tirpalus gamybos reikmėms, taip pat
-įmonės, kurios verčiasi mažmenine prekyba alkoholiniais tirpalais, supilstytais
-į ne didesnę negu 20 mililitrų vienkartinę tarą;
+tirpalams, kuriuos laiko ir gabena įmonės, turinčios teisę importuoti
+alkoholinius tirpalus, įmonės, naudojančios alkoholinius tirpalus gamybos
+reikmėms, taip pat įmonės, kurios verčiasi mažmenine prekyba alkoholiniais
+tirpalais, supilstytais į ne didesnę negu 20 mililitrų vienkartinę tarą;
 5) alkoholio
 produktams, kuriuos, turėdami juridinę galią turinčius privalomus tų produktų
 įsigijimo arba gabenimo dokumentus, laiko ar gabena transportavimo paslaugas
@@ -560,8 +560,8 @@ nustatyta tvarka išduotus leidimus, išskyrus Lietuvos Respublikos Vyriausybės
 nustatytus atvejus, kai leidimai nėra privalomi.
 4. Fiziniams
 asmenims draudžiama vartoti, laikyti ir gabenti alkoholio produktus atidarytoje
-pakuotėje automobilių salonuose, išskyrus autotransporto priemones, kurių
-salonas yra stacionariai atskirtas nuo vairuotojo vietos. Fiziniams asmenims,
+pakuotėje automobilių salonuose, išskyrus autotransporto priemones, kurių salonas
+yra stacionariai atskirtas nuo vairuotojo vietos. Fiziniams asmenims,
 turintiems verslo liudijimą, suteikiantį teisę verstis išvežiojamąja prekyba
 maisto produktais, ir vykdantiems verslo liudijime numatytą veiklą, draudžiama
 jų darbo metu specialiai šiai prekybai pritaikytuose
@@ -589,8 +589,8 @@ kaip atsargas savo laivams ar orlaiviams, vežantiems keleivius tarptautiniais
 maršrutais, kitų Europos ekonominei erdvei priklausančių valstybių, Turkijos
 ūkio subjektams ir užsienio valstybių diplomatinėms atstovybėms, konsulinėms
 įstaigoms bei tarptautinių organizacijų atstovybėms, akredituotoms Lietuvos
-Respublikos užsienio reikalų ministerijoje. Įmonėms, turinčioms licencijas verstis
-didmenine prekyba alkoholiniais gėrimais, Lietuvos Respublikoje
+Respublikos užsienio reikalų ministerijoje. Įmonėms, turinčioms licencijas
+verstis didmenine prekyba alkoholiniais gėrimais, Lietuvos Respublikoje
 reprezentacinėms reikmėms taip pat leidžiama iš įmonių, turinčių licencijas
 verstis mažmenine prekyba alkoholiniais gėrimais, įsigyti tų grupių alkoholinių
 gėrimų, kuriais prekiauti joms teisės nesuteikia jų turima licencija.
@@ -600,14 +600,14 @@ Lietuvos Respublikoje leidžiama juos įsigyti tik iš įmonių, turinčių lice
 gaminti alkoholinius gėrimus arba licencijas verstis didmenine prekyba jais, o
 parduoti – fiziniams asmenims, taip pat Lietuvos Respublikos Vyriausybės ar jos
 įgaliotos institucijos nustatyta tvarka juridiniams asmenims, užsienio
-juridinių asmenų filialams bei atstovybėms, perkantiems alkoholinius gėrimus reprezentacinėms
-reikmėms, ir užsienio valstybių diplomatinėms atstovybėms, konsulinėms
-įstaigoms bei tarptautinių organizacijų atstovybėms, akredituotoms Lietuvos
-Respublikos užsienio reikalų ministerijoje. Įmonėms, turinčioms licencijas
-verstis mažmenine prekyba alkoholiniais gėrimais, taip pat leidžiama Lietuvos
-Respublikoje reprezentacinėms reikmėms iš įmonių, turinčių licencijas verstis
-mažmenine prekyba alkoholiniais gėrimais, įsigyti tų grupių alkoholinių gėrimų,
-kuriais prekiauti joms teisės nesuteikia jų turima licencija.
+juridinių asmenų filialams bei atstovybėms, perkantiems alkoholinius gėrimus
+reprezentacinėms reikmėms, ir užsienio valstybių diplomatinėms atstovybėms,
+konsulinėms įstaigoms bei tarptautinių organizacijų atstovybėms, akredituotoms
+Lietuvos Respublikos užsienio reikalų ministerijoje. Įmonėms, turinčioms
+licencijas verstis mažmenine prekyba alkoholiniais gėrimais, taip pat leidžiama
+Lietuvos Respublikoje reprezentacinėms reikmėms iš įmonių, turinčių licencijas
+verstis mažmenine prekyba alkoholiniais gėrimais, įsigyti tų grupių alkoholinių
+gėrimų, kuriais prekiauti joms teisės nesuteikia jų turima licencija.
 8. Įmonėms,
 turinčioms licencijas gaminti alkoholinius gėrimus, leidžiama juos parduoti:
 1) įmonėms,
@@ -631,8 +631,8 @@ tarptautiniais maršrutais.
 9. Įmonėms,
 turinčioms licencijas gaminti etilo alkoholį arba verstis didmenine prekyba
 juo, leidžiama jį parduoti:
-1) Lietuvos
-Respublikos Vyriausybės nustatyta tvarka įmonėms, įstaigoms ir organizacijoms,
+1) Lietuvos Respublikos
+Vyriausybės nustatyta tvarka įmonėms, įstaigoms ir organizacijoms,
 naudojančioms etilo alkoholį gamybos, techninėms, medicinos, veterinarijos
 reikmėms, mokslo ir tyrimo darbuose;
 2) įmonėms,
@@ -640,9 +640,9 @@ turinčioms licencijas verstis didmenine prekyba juo ir licencijas eksportuoti
 žemės ūkio kilmės etilo alkoholį;
 3) kitų Europos
 ekonominei erdvei priklausančių valstybių ir Turkijos ūkio subjektams.
-10. Įmonėms, turinčioms
-licencijas gaminti žaliavas arba verstis didmenine prekyba jomis, leidžiama jas
-parduoti:
+10. Įmonėms,
+turinčioms licencijas gaminti žaliavas arba verstis didmenine prekyba jomis,
+leidžiama jas parduoti:
 1) įmonėms,
 turinčioms licencijas gaminti alkoholio produktus, licencijas verstis didmenine
 prekyba žaliavomis ir licencijas eksportuoti vyno produktus;
@@ -660,11 +660,11 @@ naudojančioms alkoholinius tirpalus gamybos reikmėms;
 turinčioms licencijas verstis didmenine prekyba alkoholiniais tirpalais;
 3) kitų Europos
 ekonominei erdvei priklausančių valstybių ir Turkijos ūkio subjektams.
-12. Įmonėms,
-turinčioms licencijas gaminti alkoholio produktus ir licencijas verstis
-didmenine prekyba jais taip pat leidžiama šiuos produktus ir eksportuoti
-(eksportuoti vyną, vynuogių misą ir žemės ūkio kilmės etilo alkoholį leidžiama
-tik turint eksporto licenciją).
+12. Įmonėms, turinčioms
+licencijas gaminti alkoholio produktus ir licencijas verstis didmenine prekyba
+jais taip pat leidžiama šiuos produktus ir eksportuoti (eksportuoti vyną,
+vynuogių misą ir žemės ūkio kilmės etilo alkoholį leidžiama tik turint eksporto
+licenciją).
 13. Įmonėms,
 įstaigoms ir organizacijoms, nustatyta tvarka įsigijusioms etilo alkoholio
 gamybos, techninėms, medicinos, veterinarijos reikmėms arba mokslo ir tyrimo
@@ -686,14 +686,14 @@ maitinimo
 Respublikoje prekiauti leidžiama:
 1) alkoholiniais
 gėrimais – stacionariose specializuotose alkoholinių gėrimų prekybos įmonėse,
-stacionarių prekybos įmonių specializuotuose alkoholinių gėrimų prekybos skyriuose,
-stacionariose viešojo maitinimo įmonėse, stacionarių degalinių ir kaimo
-gyvenamosiose vietovėse esančių stacionarių prekybos įmonių nespecializuotuose
-skyriuose, tarptautinio susisiekimo traukiniuose, siaurojo geležinkelio
-traukiniuose ir laivuose, kuriuose yra atskirai įrengtos viešojo maitinimo
-vietos, orlaiviuose, vežančiuose keleivius tarptautiniais maršrutais, parodose
-bei mugėse, vykstančiose stacionariuose pastatuose, viešbučių kambariuose
-įrengtuose minibaruose;
+stacionarių prekybos įmonių specializuotuose alkoholinių gėrimų prekybos
+skyriuose, stacionariose viešojo maitinimo įmonėse, stacionarių degalinių ir
+kaimo gyvenamosiose vietovėse esančių stacionarių prekybos įmonių
+nespecializuotuose skyriuose, tarptautinio susisiekimo traukiniuose, siaurojo
+geležinkelio traukiniuose ir laivuose, kuriuose yra atskirai įrengtos viešojo
+maitinimo vietos, orlaiviuose, vežančiuose keleivius tarptautiniais maršrutais,
+parodose bei mugėse, vykstančiose stacionariuose pastatuose, viešbučių
+kambariuose įrengtuose minibaruose;
 2) gamyklų
 supilstytais į tarą natūralios fermentacijos sidru (kurio tūrinė etilo
 alkoholio koncentracija neviršija 8,5 procento), alumi ir alaus mišiniais su
@@ -742,17 +742,17 @@ vykstančiose stacionariuose pastatuose, viešbučių kambariuose įrengtuose
 minibaruose, taip pat šio straipsnio 1 dalies 2–4 punktuose nurodytais
 atvejais;
 7) mažmeninės
-prekybos, viešojo maitinimo įmonėse ir kioskuose, įrengtuose didmeninės
-prekybos įmonių bei importuotojų sandėliuose, kuriuose verčiamasi didmenine
-prekyba alkoholiniais gėrimais;
+prekybos, viešojo maitinimo įmonėse ir kioskuose, įrengtuose didmeninės prekybos
+įmonių bei importuotojų sandėliuose, kuriuose verčiamasi didmenine prekyba
+alkoholiniais gėrimais;
 8) mažmeninės
 prekybos įmonėse, kurios nėra visiškai izoliuotos nuo gyvenamųjų ar kitų
 patalpų, nesusijusių su prekių pardavimo organizavimu ar jų sandėliavimu;
 9) sporto
 varžybų metu. Šis draudimas netaikomas alkoholiniams gėrimams, kurių tūrinė
 etilo alkoholio koncentracija neviršija 6 procentų;
-10) kiekvienų metų
-rugsėjo 1 dieną, išskyrus viešojo maitinimo įmones. Šis draudimas
+10) kiekvienų
+metų rugsėjo 1 dieną, išskyrus viešojo maitinimo įmones. Šis draudimas
 netaikomas alkoholiniams gėrimams, parduodamiems tarptautinio susisiekimo
 traukiniuose, laivuose, orlaiviuose, vežančiuose keleivius tarptautiniais
 maršrutais, viešbučių kambariuose įrengtuose minibaruose, taip pat
@@ -769,17 +769,17 @@ Lietuvos Respublikos išvykstantiems keleiviams.
 4. Lietuvos
 Respublikoje draudžiama parduoti:
 1) pilstomus
-alkoholinius gėrimus. Šis draudimas netaikomas alkoholiniams gėrimams, parduodamiems
-stacionariose viešojo maitinimo įmonėse, stacionariuose pastatuose vykstančiose
-parodose bei mugėse, tarptautinio susisiekimo traukiniuose, siaurojo
-geležinkelio traukiniuose ir laivuose, kuriuose yra atskirai įrengtos viešojo
-maitinimo vietos, orlaiviuose, vežančiuose keleivius tarptautiniais maršrutais,
-alkoholiniams gėrimams (kurių tūrinė etilo alkoholio koncentracija neviršija 22
-procentų), parduodamiems nestacionariose viešojo maitinimo įmonėse savivaldybės
-tarybos nustatyto kurortinio, poilsio bei turizmo sezono laikotarpiu, taip pat
-pilstomiems alui,
-alaus mišiniams su nealkoholiniais gėrimais ir natūralios fermentacijos sidrui,
-parduodamiems firminėse gamybos įmonių parduotuvėse, pilstomiems alui, alaus mišiniams
+alkoholinius gėrimus. Šis draudimas netaikomas alkoholiniams gėrimams,
+parduodamiems stacionariose viešojo maitinimo įmonėse, stacionariuose
+pastatuose vykstančiose parodose bei mugėse, tarptautinio susisiekimo
+traukiniuose, siaurojo geležinkelio traukiniuose ir laivuose, kuriuose yra
+atskirai įrengtos viešojo maitinimo vietos, orlaiviuose, vežančiuose keleivius
+tarptautiniais maršrutais, alkoholiniams gėrimams (kurių tūrinė etilo alkoholio
+koncentracija neviršija 22 procentų), parduodamiems nestacionariose viešojo
+maitinimo įmonėse savivaldybės tarybos nustatyto kurortinio, poilsio bei
+turizmo sezono laikotarpiu, taip pat pilstomiems alui, alaus mišiniams
+su nealkoholiniais gėrimais ir natūralios fermentacijos sidrui, parduodamiems
+firminėse gamybos įmonių parduotuvėse, pilstomiems alui, alaus mišiniams
 su nealkoholiniais gėrimais ir natūralios fermentacijos sidrui (kurių tūrinė
 etilo alkoholio koncentracija neviršija 6 procentų), parduodamiems masiniuose
 renginiuose, parodose bei mugėse;
@@ -790,9 +790,9 @@ gėrimus asmenims, jaunesniems kaip 18 metų.
 5. Alkoholinių
 gėrimų pardavėjai turi teisę, o kai kyla abejonių, kad asmuo yra jaunesnis negu
 18 metų, privalo iš perkančio alkoholinius gėrimus asmens reikalauti pateikti
-asmens amžių liudijantį dokumentą. Jeigu toks asmuo nepateikia amžių liudijančio
-dokumento, alkoholinių gėrimų pardavėjai privalo atsisakyti parduoti jam
-alkoholinius gėrimus.
+asmens amžių liudijantį dokumentą. Jeigu toks asmuo nepateikia amžių
+liudijančio dokumento, alkoholinių gėrimų pardavėjai privalo atsisakyti
+parduoti jam alkoholinius gėrimus.
 6. Alkoholinių
 gėrimų pirkėjai turi teisę pardavimo vietoje gauti išsamią, teisingą, tikslią
 ir aiškią informaciją apie perkamą prekę.
@@ -864,10 +864,10 @@ jų vadovams ar kitiems darbuotojams (jeigu jie veikė įmonės vardu ar dėl jo
 interesų) yra įsiteisėjęs apkaltinamasis teismo nuosprendis, įsiteisėjęs teismo
 nutarimas, sprendimas, įsiteisėjęs muitinės, Valstybinės mokesčių inspekcijos,
 policijos, Valstybinės maisto ir veterinarijos tarnybos ar Narkotikų, tabako ir
-alkoholio kontrolės departamento nutarimas dėl bausmės ar nuobaudos skyrimo už alkoholio
-produktų kontrabandą, alkoholinių gėrimų be banderolių neteisėtą laikymą,
-gabenimą ar pardavimą, taip pat falsifikuotų alkoholio produktų pardavimą,
-gabenimą ar laikymą (licencijos apskritai neišduodamos);
+alkoholio kontrolės departamento nutarimas dėl bausmės ar nuobaudos skyrimo už
+alkoholio produktų kontrabandą, alkoholinių gėrimų be banderolių neteisėtą
+laikymą, gabenimą ar pardavimą, taip pat falsifikuotų alkoholio produktų
+pardavimą, gabenimą ar laikymą (licencijos apskritai neišduodamos);
 8) norinčių
 įsigyti licencijas įmonių steigėjai ar vadovai yra ar buvo įmonių, kuriose
 nustatyta atvejų, kai buvo gaminami, parduodami ir (ar) laikomi, gabenami
@@ -924,10 +924,10 @@ licencijos galiojimo panaikinimo dienos);
 Įstatymo 181 straipsnyje nustatytų atvejų, licencijos verstis
 mažmenine prekyba alkoholiniais gėrimais neišduodamos ir šiais atvejais:
 1) įmonei buvo
-panaikintas licencijos verstis mažmenine prekyba alkoholiniais gėrimais
-galiojimas pagal šio Įstatymo 34 straipsnio 20 dalies 1, 2 ir (ar) 5 punktuose
-nustatytus reikalavimus (licencijos neišduodamos vienerius metus nuo anksčiau
-turėtos licencijos galiojimo panaikinimo dienos);
+panaikintas licencijos verstis mažmenine prekyba alkoholiniais gėrimais galiojimas
+pagal šio Įstatymo 34 straipsnio 20 dalies 1, 2 ir (ar) 5 punktuose nustatytus
+reikalavimus (licencijos neišduodamos vienerius metus nuo anksčiau turėtos
+licencijos galiojimo panaikinimo dienos);
 2) įmonei buvo
 panaikintas licencijos verstis mažmenine prekyba alkoholiniais gėrimais
 galiojimas pagal šio Įstatymo 34 straipsnio 17, 19 dalyse ir (ar) 20 dalies 3
@@ -948,8 +948,8 @@ mažmenine prekyba alkoholiniais gėrimais neapmuitinamose parduotuvėse);
 5) kai
 savivaldybės taryba, atsižvelgdama į prekybos alkoholiniais gėrimais vietą,
 gyventojų, bendrijų, bendruomenių ar jų atstovų, visuomeninių organizacijų ar
-kitų institucijų raštu pareikštą nuomonę, policijos komisariatų pasiūlymus, priima
-motyvuotą sprendimą neišduoti licencijos.
+kitų institucijų raštu pareikštą nuomonę, policijos komisariatų pasiūlymus,
+priima motyvuotą sprendimą neišduoti licencijos.
 Straipsnio
 pakeitimai:
 [Nr. XI-909](../../pakeitimai/2010/XI-909.md), 2010-06-17, Žin., 2010, Nr. 76-3868 (2010-06-30)(papildyta 3 dalies 5 punktu)
@@ -1022,8 +1022,8 @@ Straipsnio pakeitimai:
 skelbtas: Žin.,
 2008, Nr. 126
 
-23 straipsnis. Visuomenės informavimas apie
-alkoholį, jo vartojimo daromą žalą sveikatai ir ūkiui
+23 straipsnis. Visuomenės informavimas apie alkoholį,
+jo vartojimo daromą žalą sveikatai ir ūkiui
 1. Švietimo ir
 mokslo ministerija privalo parengti sveikatos ugdymo visose bendrojo lavinimo
 mokyklose bei kitose švietimo įstaigose programas ir įtraukti sveikatos ugdymo
@@ -1031,8 +1031,8 @@ klausimus į naujai leidžiamus vadovėlius.
 2. Visos
 švietimo įstaigos, suderinusios su Sveikatos apsaugos ministerija, privalo į
 ugdymo programas įtraukti informaciją apie alkoholinius gėrimus, jų daromą žalą
-sveikatai ir ūkiui, taip pat sveikatai palankios aplinkos, užkertančios kelią
-alkoholio vartojimo daromai žalai, kūrimą bei sveikos gyvensenos puoselėjimą.
+sveikatai ir ūkiui, taip pat sveikatai palankios aplinkos, užkertančios kelią alkoholio
+vartojimo daromai žalai, kūrimą bei sveikos gyvensenos puoselėjimą.
 3. Lietuvos
 nacionalinio radijo ir televizijos laidose ne rečiau kaip du kartus per savaitę
 ir ne mažiau kaip po 5 minutes nuo 18 valandos iki 22 valandų 30 minučių turi
@@ -1047,8 +1047,8 @@ kontrolės programą.
 2. Valstybės
 alkoholio kontrolės programos įgyvendinimo priemonės finansuojamos iš valstybės
 biudžete ir Valstybės investicijų programoje atitinkamoms ministerijoms,
-valstybės institucijoms ir kitiems ūkio subjektams, atsakingiems už programos
-vykdymą, patvirtintų bendrųjų asignavimų ir kitų lėšų.
+valstybės institucijoms ir kitiems ūkio subjektams, atsakingiems už programos vykdymą,
+patvirtintų bendrųjų asignavimų ir kitų lėšų.
 3. Savivaldybės
 rengia, tvirtina, finansuoja ir įgyvendina savivaldybių alkoholio
 kontrolės programas.
@@ -1079,9 +1079,9 @@ straipsnis. Asmenų neblaivumo (girtumo) kontrolės tvarka
 1. Asmenys,
 vairuojantys transporto priemones Lietuvos Respublikoje, gali būti tikrinami
 dėl neblaivumo (girtumo) ir alkoholio kiekio kraujyje arba iškvepiamame ore.
-Darbdaviai privalo užtikrinti, kad prieš reisą būtų tikrinama, ar jų darbuotojai,
-vairuojantys įmonių, įstaigų, organizacijų transporto priemones, yra blaivūs
-(negirti).
+Darbdaviai privalo užtikrinti, kad prieš reisą būtų tikrinama, ar jų
+darbuotojai, vairuojantys įmonių, įstaigų, organizacijų transporto priemones,
+yra blaivūs (negirti).
 2. Transporto
 priemones vairuojančių ir kitų asmenų neblaivumo (girtumo) kontrolės tvarką,
 vairavimo metu leidžiamą maksimalią etilo alkoholio koncentraciją asmenų,
@@ -1103,8 +1103,8 @@ detoksikuojami asmens sveikatos priežiūros įstaigose. Šiuos asmenis policija
 gali priverstinai pristatyti į asmens sveikatos priežiūros įstaigas tik tuo
 atveju, kai jie savo veiksmais (ar neveikimu) gali padaryti esminės žalos savo
 ar aplinkinių sveikatai, gyvybei.
-3. Įstatymų
-nustatytais atvejais ir tvarka gali būti apribotas asmenų, kuriems pasireiškia
+3. Įstatymų nustatytais
+atvejais ir tvarka gali būti apribotas asmenų, kuriems pasireiškia
 priklausomybės nuo alkoholio sindromas, veiksnumas.
 
 TREČIASIS
@@ -1185,8 +1185,8 @@ pateikiamas renginį remiančios ir alkoholinius gėrimus, kuriais leidžiama
 prekiauti masiniuose renginiuose, gaminančios arba jais prekiaujančios įmonės
 pavadinimas ir (ar) prekės ženklas, pagal turinį ir formą neprieštaraujantys
 teisės aktų reikalavimams;
-5) švietimo, mokslo
-ir ugdymo įstaigose;
+5) švietimo,
+mokslo ir ugdymo įstaigose;
 6) visose
 sveikatos priežiūros įstaigose;
 7) visuomeninio
@@ -1195,32 +1195,6 @@ transporto priemonių viduje ir išorėje;
 jų teritorijose, išskyrus jose esančias alkoholinių gėrimų prekybos vietas;
 9) ant
 atvirlaiškių, vokų ir pašto ženklų.
-2
-dalies redakcija nuo 2012 m. sausio 1 d.:
-2. Alkoholio
-reklama draudžiama:
-1) visuomenės
-informavimo priemonėse;
-2) koncertų,
-cirko, diskotekų, jaunimo sporto ir laisvalaikio renginių, kitų masinių
-renginių, teatro spektaklių, kino ir videofilmų demonstravimo vietose, išskyrus
-šių renginių vietose esančias prekybos vietas. Masiniuose renginiuose (išskyrus
-vaikams ir paaugliams iki 18 metų skirtus renginius) gali būti pateikiamas
-renginį remiančios ir alkoholinius gėrimus, kuriais leidžiama prekiauti masiniuose
-renginiuose, gaminančios arba jais prekiaujančios įmonės pavadinimas ir (ar)
-prekės ženklas, pagal turinį ir formą neprieštaraujantys teisės aktų
-reikalavimams;
-3) švietimo,
-mokslo ir ugdymo įstaigose;
-4) visose
-sveikatos priežiūros įstaigose;
-5) visuomeninio
-transporto priemonių viduje ir išorėje;
-6) degalinėse ir
-jų teritorijose, išskyrus jose esančias alkoholinių gėrimų prekybos vietas;
-7) ant
-atvirlaiškių, vokų ir pašto ženklų.
-
 3. Loterijose,
 žaidimuose, konkursuose draudžiama teikti alkoholinius gėrimus kaip prizus arba
 kartu su jais.
@@ -1228,11 +1202,6 @@ kartu su jais.
 Respublikoje draudžiama išorinė alkoholio reklama, išskyrus alaus, alaus mišinių su
 nealkoholiniais gėrimais bei natūralios fermentacijos vyno ir
 sidro išorinę reklamą.
-4
-dalies redakcija nuo 2012 m. sausio 1 d.:
-4. Lietuvos Respublikoje išorinė
-alkoholio reklama yra draudžiama.
-
 5. Alaus, alaus mišinių su
 nealkoholiniais gėrimais bei natūralios
 fermentacijos vyno ir sidro išorinėje reklamoje (išskyrus tuos atvejus, kai
@@ -1240,9 +1209,6 @@ išorinėje reklamoje pateikiami tik alkoholinius gėrimus gaminančių arba jai
 prekiaujančių įmonių pavadinimai ir (ar) jų prekių ženklai) turi būti
 įspėjamasis tekstas apie žalingą alkoholio poveikį sveikatai. Šio teksto formą,
 turinį ir jo vietą reklamoje nustato Sveikatos apsaugos ministerija.
-5
-dalis netenka galios nuo 2012 m. sausio 1 d.
-
 6. Reklama
 nelaikoma informacija apie alkoholinius gėrimus informaciniuose pranešimuose,
 kurie skirti tik alkoholio verslo specialistams, taip pat alkoholinius gėrimus
@@ -1264,6 +1230,7 @@ Straipsnio
 pakeitimai:
 [Nr. X-1198](../../pakeitimai/2007/X-1198.md), 2007-06-21, Žin., 2007, Nr. 77-3041 (2007-07-12)
 [Nr. X-1508](../../pakeitimai/2008/X-1508.md), 2008-04-18, Žin., 2008, Nr. 48-1771 (2008-04-26)
+[Nr. XI-1779](../../pakeitimai/2011/XI-1779.md), 2011-12-06, Žin., 2011, Nr. 153-7207 (2011-12-15)
 [Nr. X-1750](../../pakeitimai/2008/X-1750.md), 2008-10-14, Žin., 2008, Nr. 123-4660 (2008-10-25)
 [Nr. XI-1179](../../pakeitimai/2010/XI-1179.md), 2010-11-30, Žin., 2010, Nr. 145-7432 (2010-12-11)
 
@@ -1291,7 +1258,8 @@ policija, sveikatos priežiūros įstaigos. Jų kompetenciją alkoholio kontrol�
 srityje nustato šis ir kiti įstatymai bei teisės aktai.
 Straipsnio
 pakeitimai:
-[Nr. XI-1179](../../pakeitimai/2010/XI-1179.md), 2010-11-30, Žin., 2010, Nr. 145-7432 (2010-12-11)
+[Nr. XI-1179](../../pakeitimai/2010/XI-1179.md), 2010-11-30,
+Žin., 2010, Nr. 145-7432 (2010-12-11)
 
 32 straipsnis. Narkotikų, tabako ir
 alkoholio kontrolės departamentas
@@ -1308,8 +1276,8 @@ VI SKYRIUS
 ATSAKOMYBĖS UŽ
 ŠIO ĮSTATYMO PAŽEIDIMUS TAIKYMO TVARKA IR BYLŲ NAGRINĖJIMO PROCESAS
 
-33 straipsnis. Administracinės atsakomybės
-už Įstatymo pažeidimus taikymo tvarka
+33 straipsnis. Administracinės
+atsakomybės už Įstatymo pažeidimus taikymo tvarka
 1. Fiziniams
 asmenims už šio Įstatymo pažeidimus taikoma įstatymų nustatyta administracinė
 atsakomybė.
@@ -1322,8 +1290,8 @@ neatitinka Lietuvos Respublikoje galiojančių kokybės reikalavimų ar kurių
 Respublikos administracinių teisės pažeidimų kodekso (toliau – Administracinių
 teisės pažeidimų kodeksas) nustatyta tvarka konfiskuojami.
 3. Konfiskuoti
-alkoholio produktai sunaikinami arba panaudojami biodegalų gamybai Lietuvos Respublikos
-Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+alkoholio produktai sunaikinami arba panaudojami biodegalų gamybai Lietuvos
+Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 Straipsnio
 pakeitimai:
 [Nr. X-1198](../../pakeitimai/2007/X-1198.md), 2007-06-21, Žin., 2007, Nr. 77-3041 (2007-07-12)
@@ -1331,12 +1299,12 @@ pakeitimai:
 34
 straipsnis. Ekonominių sankcijų už Įstatymo pažeidimus taikymas
 1. Už šio
-Įstatymo pažeidimus baudas juridiniams asmenims ir užsienio juridinių asmenų
-filialams bei atstovybėms pagal savo kompetenciją turi teisę skirti Narkotikų,
-tabako ir alkoholio kontrolės departamentas, Valstybinė maisto ir veterinarijos
-tarnyba, Valstybinė mokesčių inspekcija, institucija, Lietuvos Respublikos
-Vyriausybės įgaliota išduoti vyno produktų ir žemės ūkio kilmės etilo alkoholio
-importo ir eksporto licencijas, Lietuvos Respublikos Vyriausybės įgaliota institucija,
+Įstatymo pažeidimus baudas juridiniams asmenims ir užsienio juridinių asmenų filialams
+bei atstovybėms pagal savo kompetenciją turi teisę skirti Narkotikų, tabako ir
+alkoholio kontrolės departamentas, Valstybinė maisto ir veterinarijos tarnyba,
+Valstybinė mokesčių inspekcija, institucija, Lietuvos Respublikos Vyriausybės
+įgaliota išduoti vyno produktų ir žemės ūkio kilmės etilo alkoholio importo ir
+eksporto licencijas, Lietuvos Respublikos Vyriausybės įgaliota institucija,
 kuri turi būti informuojama apie alkoholio produktų (išskyrus vyno produktus ir
 žemės ūkio kilmės etilo alkoholį) importą, savivaldybių institucijos ir
 policija.
@@ -1368,7 +1336,8 @@ baudžiamos nuo vieno tūkstančio litų iki trijų tūkstančių litų bauda.
 Įstatymo 28 straipsnio reikalavimų nesilaikymą įmonės baudžiamos nuo vieno
 tūkstančio litų iki dešimties tūkstančių litų bauda, už kiekvieną to paties
 reikalavimo pakartotinį pažeidimą, padarytą per dvejus metus nuo baudos
-paskyrimo, – nuo dešimties tūkstančių litų iki dvidešimties tūkstančių litų bauda.
+paskyrimo, – nuo dešimties tūkstančių litų iki dvidešimties tūkstančių litų
+bauda.
 6. Už šio
 Įstatymo 29 straipsnio reikalavimų nesilaikymą juridiniai asmenys ir užsienio
 juridinių asmenų filialai bei atstovybės baudžiami nuo dešimties tūkstančių
@@ -1379,11 +1348,11 @@ bauda.
 7. Konkretus
 skiriamos baudos dydis nustatomas atsižvelgiant į pažeidimo pobūdį ir šio
 straipsnio 8 ir 9 dalyse nurodytas atsakomybę lengvinančias ar sunkinančias
-aplinkybes. Jeigu yra atsakomybę lengvinančių aplinkybių, baudos dydis
-mažinamas nuo vidurkio iki minimumo, o jeigu yra atsakomybę sunkinančių
-aplinkybių, baudos dydis didinamas nuo vidurkio iki maksimumo. Jeigu yra
-atsakomybę lengvinančių ir sunkinančių aplinkybių, bauda skiriama atsižvelgiant
-į jų kiekį ir reikšmingumą. Baudos dydžio mažinimas ar didinimas motyvuojamas
+aplinkybes. Jeigu yra atsakomybę lengvinančių aplinkybių, baudos dydis mažinamas
+nuo vidurkio iki minimumo, o jeigu yra atsakomybę sunkinančių aplinkybių,
+baudos dydis didinamas nuo vidurkio iki maksimumo. Jeigu yra atsakomybę
+lengvinančių ir sunkinančių aplinkybių, bauda skiriama atsižvelgiant į jų kiekį
+ir reikšmingumą. Baudos dydžio mažinimas ar didinimas motyvuojamas
 institucijos, skiriančios baudą už šiame Įstatyme nustatytų reikalavimų
 nesilaikymą, nutarime. Skundą nagrinėjantis teismas, atsižvelgdamas į
 atsakomybę lengvinančias ir kitas aplinkybes (dėl kurių atitinkama piniginė
@@ -1400,8 +1369,8 @@ institucija gali pripažinti atsakomybę lengvinančiomis aplinkybėmis ir kitas
 šioje dalyje nenurodytas aplinkybes.
 9. Atsakomybę
 sunkinančiomis aplinkybėmis laikoma tai, kad padarę pažeidimą juridiniai
-asmenys ir užsienio juridinių asmenų filialai bei atstovybės kliudė vykdyti tyrimą,
-slėpė padarytą pažeidimą, toliau pažeidinėjo šio Įstatymo reikalavimus
+asmenys ir užsienio juridinių asmenų filialai bei atstovybės kliudė vykdyti
+tyrimą, slėpė padarytą pažeidimą, toliau pažeidinėjo šio Įstatymo reikalavimus
 nepaisydami kompetentingos institucijos nurodymo nutraukti neteisėtus veiksmus.
 
 10. Baudas už
@@ -1509,8 +1478,8 @@ maisto tvarkymo subjekto patvirtinimo pažymėjimo galiojimas, o alkoholio
 produktų gamybos ir didmeninės prekybos licencijose išbraukiami tie padaliniai,
 kuriems panaikintas maisto tvarkymo subjekto patvirtinimo pažymėjimo
 galiojimas);
-7) įmonė pateikia
-paraišką panaikinti licencijos galiojimą;
+7) įmonė
+pateikia paraišką panaikinti licencijos galiojimą;
 8) įmonė
 likviduojama ar reorganizuojama, baigdama veiklą kaip savarankiškas juridinis
 asmuo;
@@ -1547,12 +1516,13 @@ Respublikos Vyriausybės patvirtintose Alkoholio produktų gamybos licencijavimo
 taisyklėse nustatytais atvejais ir tvarka.
 Įstatymas
 papildytas straipsniu:
-[Nr. X-1750](../../pakeitimai/2008/X-1750.md), 2008-10-14, Žin., 2008, Nr. 123-4660 (2008-10-25)
+[Nr. X-1750](../../pakeitimai/2008/X-1750.md), 2008-10-14,
+Žin., 2008, Nr. 123-4660 (2008-10-25)
 
 35
 straipsnis. Įstatymo pažeidimų protokolas ir bylų nagrinėjimo terminai
-1. Šio Įstatymo 34
-straipsnio 1 dalyje nurodytų kontrolės institucijų tam įgalioti darbuotojai
+1. Šio Įstatymo
+34 straipsnio 1 dalyje nurodytų kontrolės institucijų tam įgalioti darbuotojai
 (pareigūnai), nustatę, kad šio Įstatymo reikalavimai pažeisti, surašo
 Administracinių teisės pažeidimų kodekse nustatyto turinio protokolą.
 2. Šio Įstatymo
@@ -1654,17 +1624,17 @@ nutarimų dėl ekonominių sankcijų taikymo vykdymą.
 Respublikos alkoholio kontrolės įstatymo 41 straipsnis (2004 m. kovo 9 d. redakcija; Žin., 2004, Nr. 47-1548) ta apimtimi, kuria nėra numatyta
 galimybės įmonėms, kurioms už šio įstatymo 34 straipsnio 17 dalyje (2004 m. kovo 9 d., 2006 m. balandžio 25 d., 2007 m. birželio 21 d. redakcijos) nurodytus teisės
 pažeidimus buvo panaikintas licencijos galiojimas, apskųsti teismui sprendimus
-dėl minėtos sankcijos skyrimo, prieštarauja Lietuvos Respublikos Konstitucijos
-30 straipsnio 1 daliai, konstituciniams teisingumo, teisinės valstybės
-principams, o ta apimtimi, kuria nėra numatyta galimybės teismui,
+dėl minėtos sankcijos skyrimo, prieštarauja Lietuvos Respublikos
+Konstitucijos 30 straipsnio 1 daliai, konstituciniams teisingumo, teisinės
+valstybės principams, o ta apimtimi, kuria nėra numatyta galimybės teismui,
 atsižvelgiant į teisės pažeidimo pobūdį, jo mastą, atsakomybę lengvinančias bei
 kitas reikšmingas aplinkybes ir vadovaujantis teisingumo, protingumo
 kriterijais, nuspręsti, kad ši sankcija – licencijos galiojimo panaikinimas
-įmonei už šio įstatymo 34 straipsnio 17 dalyje (2004 m. kovo 9 d., 2006 m. balandžio 25 d., 2007 m. birželio 21 d. redakcijos) nurodytus teisės pažeidimus
-neturi būti taikoma, nes dėl tam tikrų itin svarbių aplinkybių yra akivaizdžiai
-neproporcinga (neadekvati) padarytam teisės pažeidimui ir dėl to neteisinga, prieštarauja
-Lietuvos Respublikos Konstitucijos 109 straipsnio 1 daliai, konstituciniams teisingumo,
-teisinės valstybės principams.
+įmonei už šio įstatymo 34 straipsnio 17 dalyje (2004 m. kovo 9 d., 2006 m. balandžio 25 d., 2007 m. birželio 21 d. redakcijos) nurodytus teisės
+pažeidimus neturi būti taikoma, nes dėl tam tikrų itin svarbių aplinkybių yra
+akivaizdžiai neproporcinga (neadekvati) padarytam teisės pažeidimui ir dėl to
+neteisinga, prieštarauja Lietuvos Respublikos Konstitucijos 109 straipsnio 1
+daliai, konstituciniams teisingumo, teisinės valstybės principams.
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2008-01-21, Žin., 2008, Nr. 10-349 (2008-01-24)
 
@@ -1907,8 +1877,7 @@ Nauja
 23.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-2542](../../pakeitimai/2004/IX-2542.md), 2004-11-04,
-Žin., 2004, Nr. 168-6174 (2004-11-20)
+[Nr. IX-2542](../../pakeitimai/2004/IX-2542.md), 2004-11-04, Žin., 2004, Nr. 168-6174 (2004-11-20)
 ALKOHOLIO
 KONTROLĖS ĮSTATYMO 2, 17, 18 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 
@@ -1944,8 +1913,13 @@ Respublikos Seimas, Įstatymas
 [Nr. X-1508](../../pakeitimai/2008/X-1508.md), 2008-04-18, Žin., 2008, Nr. 48-1771 (2008-04-26)
 ALKOHOLIO
 KONTROLĖS ĮSTATYMO 18, 29 IR 34 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
-Šio
-įstatymo 2 straipsnio 2, 3 ir 4 dalys įsigalioja 2012 m. sausio 1 d.
+Šio įstatymo įsigaliojimo pakeitimai:
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1779](../../pakeitimai/2011/XI-1779.md), 2011-12-06, Žin., 2011, Nr. 153-7207 (2011-12-15)
+ALKOHOLIO
+KONTROLĖS ĮSTATYMO 18, 29 IR 34 STRAIPSNIŲ PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO
+IR 4 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 
 28.
 Lietuvos
@@ -2045,10 +2019,7 @@ TAISYKLIŲ 51 PUNKTO (2007 M. GEGUŽĖS 2 D. REDAKCIJA) ATITIKTIES LIETUVOS
 RESPUBLIKOS KONSTITUCIJAI, LIETUVOS RESPUBLIKOS ALKOHOLIO KONTROLĖS ĮSTATYMO 34
 STRAIPSNIO 17 DALIAI (2006 M. BALANDŽIO 25 D., 2007 M. BIRŽELIO 21 D. REDAKCIJOS)
 
-***
-Pabaiga ***
+*** Pabaiga ***
 
-Redagavo
-Aušrinė Trapinskienė (2011-05-30)
-
-ausrine.trapinskiene@lrs.lt
+Redagavo Aušra Bodin (2011-12-15)
+                  aubodi@lrs.lt
