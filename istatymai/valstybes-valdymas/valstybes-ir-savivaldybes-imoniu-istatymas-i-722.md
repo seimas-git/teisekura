@@ -77,7 +77,9 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
-6) tvirtina įmonės metinę finansinę atskaitomybę ir pelno (nuostolių) paskirstymą;
+6) tvirtina įmonės metinių finansinių ataskaitų rinkinį ir pelno (nuostolių) paskirstymą;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 
@@ -227,7 +229,9 @@ Trečiasis skirsnis
 
 3) nustato įmonės veiklos rodiklius, jei šiuos rodiklius nustatyti įstatuose nėra priskirta įmonės savininko teises ir pareigas įgyvendinančios institucijos kompetencijai;
 
-4) pritaria įmonės metinės finansinės atskaitomybės projektui bei įmonės paskirstytinojo pelno (nuostolių) paskirstymo projektui;
+4) pritaria įmonės metinių finansinių ataskaitų rinkinio projektui bei įmonės paskirstytinojo pelno (nuostolių) paskirstymo projektui;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 5) tvirtina įmonės metinius turto įsigijimo ir skolinimosi planus;
 
@@ -261,7 +265,9 @@ Trečiasis skirsnis
 
 2) pranešimą įmonės savininko teises ir pareigas įgyvendinančiai institucijai apie įvykius, turinčius esminės reikšmės įmonės veiklai;
 
-3) įmonės metinės finansinės atskaitomybės sudarymą ir jos pateikimą kartu su auditoriaus išvada bei audito ataskaita įmonės savininko teises ir pareigas įgyvendinančiai institucijai per 3 mėnesius nuo finansinių metų pabaigos;
+3) įmonės metinių finansinių ataskaitų rinkinio sudarymą ir jo pateikimą kartu su auditoriaus išvada bei audito ataskaita įmonės savininko teises ir pareigas įgyvendinančiai institucijai per 3 mėnesius nuo finansinių metų pabaigos;
+Straipsnio punkto pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 4) įmonės veiklos ataskaitos pateikimą įmonės savininko teises ir pareigas įgyvendinančiai institucijai;
 
@@ -332,81 +338,119 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
 
-6. Kiti rezervai sudaromi įstatuose nustatyta tvarka iš įmonės paskirstytinojo pelno, naudojami įmonės įstatuose nustatytiems tikslams ir naikinami įmonės įstatuose nustatyta tvarka.
+6. Kiti rezervai sudaromi įstatuose nustatyta tvarka iš įmonės paskirstytinojo pelno, naudojami įmonės įstatuose nustatytiems tikslams ir naikinami įmonės įstatuose nustatyta tvarka. Šie rezervai gali būti sudaromi tik po to, kai yra atliktas šio straipsnio 4 dalyje nustatyto dydžio atskaitymas į privalomąjį rezervą. Skirstant finansinių metų pelną kiti nepanaudoti rezervai gali būti pervedami į paskirstytinąjį pelną (nuostolius).
 Straipsnio dalies pakeitimai:
 [Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
+
+7. Įmonės turto vertės padidėjimas savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo dalyje registruojamas:
+
+1) iš įmonės lėšų, tai yra iš nepaskirstytojo pelno (nuostolių) ir kitų rezervų (išskyrus privalomąjį rezervą) sukurto turto verte;
+
+2) iš įmonės savininko turtui įsigyti, sukurti ar jo vertei padidinti skirtų lėšų sukurto turto verte;
+
+3) įmonės savininko perduoto turto verte.
+
+Papildyta straipsnio dalimi:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 13 straipsnis. Įmonės turtas
 
 1. Įmonei įmonės savininko perduotas ir įmonės įgytas turtas nuosavybės teise priklauso įmonės savininkui.
 
-2. Įmonei gali būti perduodamas bet koks įmonės savininko turtas, kurį pagal Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymą galima perduoti įmonei patikėjimo teise valdyti, naudoti ir juo disponuoti. Turtas perduodamas teisės aktų nustatyta tvarka, turto perdavimo akte nurodant jo balansinę vertę. Įmonės savininko perduotą turtą įmonė valdo, naudoja ir juo disponuoja patikėjimo teise įmonės įstatuose nustatyta tvarka ir sąlygomis, nepažeisdama šio bei kitų įstatymų ir kitų asmenų teisių bei interesų.
+2. Įmonei gali būti perduodamas bet koks įmonės savininko turtas, kurį pagal Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymą galima perduoti įmonei patikėjimo teise valdyti, naudoti ir juo disponuoti. Turtas perduodamas teisės aktų nustatyta tvarka, turto perdavimo akte nurodant jo balansinę vertę. Įmonės savininko perduotą turtą įmonė valdo, naudoja ir juo disponuoja patikėjimo teise įmonės įstatuose nustatyta tvarka ir sąlygomis, nepažeisdama šio ir kitų įstatymų bei kitų asmenų teisių ir interesų.
 
-3. Sprendime įmonei perduoti įmonės savininko turtą patikėjimo teise turi būti nurodyta, kurioje nuosavo kapitalo dalyje – įmonės savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo – turi būti registruojamas įmonės turto vertės padidėjimas. Ši nuostata netaikoma, kai įmonei perduodamas turtas yra dotacija.
-Papildyta straipsnio dalimi:
-[Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
+3. Įmonei įstatymų nustatytais pagrindais ir tvarka gali būti skiriamos lėšos įmonės savininko teises ir pareigas įgyvendinančios institucijos sprendimu. Sprendimą iš įmonės lėšų arba iš įmonei skirtų lėšų sukurto turto verte registruoti įmonės savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo dalies padidėjimą priima Vyriausybė arba savivaldybės taryba, vadovaudamasi Vyriausybės nustatyta tvarka.
 
-4. Dalis įmonės turto Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo nustatytais atvejais ir tvarka gali būti perduota kitiems asmenims nuosavybės ar patikėjimo teise, jeigu įmonės įsipareigojimai po įmonės turto sumažėjimo neviršytų 1/3 likusio įmonės savininko kapitalo. Vyriausybės ar savivaldybės tarybos sprendime perduoti įmonės turto dalį kitiems asmenims turi būti nurodyta, kurioje nuosavo kapitalo dalyje – įmonės savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo – turi būti registruojamas įmonės turto vertės sumažėjimas.
-Straipsnio dalies pakeitimai:
-[Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
+4. Iš įmonei skirtų lėšų sukurtas turtas laikomas dotacija, kai lėšos skiriamos infrastruktūrai įsigyti ar sukurti, taip pat įmonės valdomos infrastruktūros vertei padidinti, jeigu infrastruktūra, kuri būtų įsigyta, sukurta ar kurios vertė būtų padidinta, priskirtina turtui, kuris pagal įstatymus gali būti tik valstybės nuosavybė.
 
-5. Apie Vyriausybės ar savivaldybės tarybos sprendimą perduoti įmonės turto dalį įmonės vadovas per 30 dienų nuo sprendimo priėmimo turi viešai paskelbti įmonės įstatuose nurodytame dienraštyje arba raštu pranešti kiekvienam įmonės kreditoriui. Įmonė privalo suteikti papildomą prievolių įvykdymo užtikrinimą to pareikalavusiam kreditoriui, jei yra pagrindas manyti, kad prievolę įvykdyti bus sunkiau. Kreditorius reikalavimus gali pateikti ne vėliau kaip per 2 mėnesius nuo viešo paskelbimo apie sprendimą perduoti įmonės turto dalį dienos arba nuo raštiško pranešimo įteikimo jam dienos.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
+5. Sprendime įmonei perduoti įmonės savininko turtą patikėjimo teise, jeigu perduodamas turtas nėra dotacija, turi būti nurodyta, kurioje nuosavo kapitalo dalyje – įmonės savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo – turi būti registruojamas įmonės turto vertės padidėjimas. Įmonei perduodamas patikėjimo teise valdyti turtas laikytinas dotacija, jeigu šis turtas yra trumpalaikis. Sprendime dėl turto perdavimo patikėjimo teise turi būti nurodyta, kad turtas yra dotacija.
 
-6. Atlikus turto vertinimą, įmonės turtas apskaitoje turi būti registruojamas pagal turto būklę jo vertinimo dieną turto vertinimo ataskaitoje nurodyta verte.
-Papildyta straipsnio dalimi:
-[Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
+6. Dalis įmonės turto Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo nustatytais atvejais ir tvarka gali būti perduota kitiems asmenims nuosavybės ar patikėjimo teise, jeigu įmonės įsipareigojimai po įmonės turto sumažėjimo neviršytų 1/3 likusio įmonės savininko kapitalo. Vyriausybės ar savivaldybės tarybos sprendime perduoti įmonės turto dalį kitiems asmenims turi būti nurodyta, kurioje nuosavo kapitalo dalyje – įmonės savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo – turi būti registruojamas įmonės turto vertės sumažėjimas.
 
-14 straipsnis. Įmonės finansinė atskaitomybė
+7. Apie Vyriausybės ar savivaldybės tarybos sprendimą perduoti įmonės turto dalį įmonės vadovas per 30 dienų nuo sprendimo priėmimo turi viešai paskelbti įmonės įstatuose nurodytame dienraštyje arba raštu pranešti kiekvienam įmonės kreditoriui. Įmonė privalo suteikti papildomą prievolių įvykdymo užtikrinimą to pareikalavusiam kreditoriui, jeigu yra pagrindas manyti, kad prievolę įvykdyti bus sunkiau. Kreditorius reikalavimus gali pateikti ne vėliau kaip per 2 mėnesius nuo viešo paskelbimo apie sprendimą perduoti įmonės turto dalį dienos arba nuo rašytinio pranešimo įteikimo jam dienos.
 
-1. Įmonės finansinė atskaitomybė sudaroma buhalterinę apskaitą ir finansinę atskaitomybę reglamentuojančių teisės aktų nustatyta tvarka.
+8. Atlikus turto vertinimą, įmonės turtas apskaitoje turi būti registruojamas pagal turto būklę jo vertinimo dieną turto vertinimo ataskaitoje nurodyta verte.
 
-2. Įmonės metinę finansinę atskaitomybę ne vėliau kaip per 4 mėnesius, pasibaigus įmonės finansiniams metams, turi patvirtinti įmonės savininko teises ir pareigas įgyvendinanti institucija.
+Straipsnio pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
-3. Tvirtinama tik audituota įmonės metinė finansinė atskaitomybė.
+14 straipsnis. Įmonės finansinių ataskaitų rinkinys
 
-4. Patvirtinta įmonės metinė finansinė atskaitomybė per 30 dienų nuo jos patvirtinimo kartu su auditoriaus išvada ir audito ataskaita turi būti pateikta juridinių asmenų registrui.
+1. Įmonės finansinių ataskaitų rinkinys sudaromas buhalterinę apskaitą ir finansinę atskaitomybę reglamentuojančių teisės aktų nustatyta tvarka.
 
-5. Įmonės tarpinė finansinė atskaitomybė turi būti sudaroma per 30 dienų, pasibaigus įmonės finansinių metų ketvirčiui. Įmonės tarpinę finansinę atskaitomybę įmonės vadovas pateikia valdybai ir įmonės savininko teises ir pareigas įgyvendinančiai institucijai jų pareikalavimu.
+2. Įmonės metinių finansinių ataskaitų rinkinį ne vėliau kaip per 4 mėnesius, pasibaigus įmonės finansiniams metams, turi patvirtinti įmonės savininko teises ir pareigas įgyvendinanti institucija.
+
+3. Tvirtinamas tik audituotas metinių finansinių ataskaitų rinkinys.
+
+4. Patvirtintas metinių finansinių ataskaitų rinkinys per 30 dienų nuo jo patvirtinimo dienos kartu su auditoriaus išvada ir audito ataskaita turi būti pateiktas Juridinių asmenų registrui.
+
+5. Įmonės tarpinių finansinių ataskaitų rinkinys turi būti sudaromas per 25 dienas, pasibaigus įmonės finansinių metų ketvirčiui. Įmonės tarpinių finansinių ataskaitų rinkinius įmonės vadovas pateikia valdybai ir įmonės savininko teises ir pareigas įgyvendinančiai institucijai.
+
+Straipsnio pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 15 straipsnis. Pelno (nuostolių) paskirstymas
 
 1. Įmonės paskirstytinasis pelnas (nuostoliai) turi būti paskirstytas (paskirstyti) ne vėliau kaip per 4 mėnesius, pasibaigus įmonės finansiniams metams.
 
-2. Įmonės vadovas turi parengti ir kartu su įmonės metine finansine atskaitomybe pateikti įmonės savininko teises ir pareigas įgyvendinančiai institucijai tvirtinti sprendimo dėl įmonės paskirstytinojo pelno (nuostolių) paskirstymo projektą. Projekte turi būti nurodyta:
+2. Įmonės vadovas turi parengti ir kartu su įmonės metinių finansinių ataskaitų rinkiniu pateikti įmonės savininko teises ir pareigas įgyvendinančiai institucijai tvirtinti sprendimo dėl įmonės paskirstytinojo pelno (nuostolių) paskirstymo projektą. Projekte turi būti nurodyta:
 
-1) nepaskirstytasis pelnas (nuostoliai) ataskaitinių finansinių metų pradžioje;
+1) ankstesnių finansinių metų nepaskirstytasis pelnas (nuostoliai) ataskaitinių finansinių metų pabaigoje;
 
 2) ataskaitinių finansinių metų grynasis pelnas (nuostoliai);
 
-3) paskirstytinasis pelnas (nuostoliai) ataskaitinių finansinių metų pabaigoje;
+3) pelno (nuostolių) ataskaitoje nepripažintas ataskaitinių finansinių metų pelnas (nuostoliai);
 
-4) pervedimai iš rezervų;
+4) paskirstytinasis pelnas (nuostoliai) ataskaitinių finansinių metų pabaigoje;
 
-5) paskirstytinasis pelnas (nuostoliai);
+5) pervedimai iš rezervų;
 
-6) pelno dalis, skiriama į privalomąjį rezervą;
+6) paskirstytinasis pelnas (nuostoliai);
 
-7) pelno dalis, skiriama į rezervus, naudojamus darbuotojų premijoms, socialiniams, kultūriniams ir panašiems tikslams;
+7) pelno dalis, skiriama į privalomąjį rezervą;
 
-8) pelno dalis, skiriama į kitus rezervus;
+8) pelno dalis, skiriama į rezervus, naudojamus darbuotojų premijoms, socialiniams, kultūriniams ir panašiems tikslams;
 
-9) nepaskirstytasis pelnas (nuostoliai), perkeliamas (perkeliami) į kitus finansinius metus.
+9) pelno dalis, skiriama į kitus rezervus;
 
-Straipsnio dalies pakeitimai:
-[Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
+10) į valstybės ar savivaldybės biudžetą įmokama įmonės pelno įmoka;
 
-3. Į rezervus darbuotojų premijoms, socialiniams, kultūriniams ir panašiems tikslams gali būti skiriama ne daugiau kaip 1/5 paskirstytinojo pelno.
-Papildyta straipsnio dalimi:
-[Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
+11) nepaskirstytasis pelnas (nuostoliai), perkeliamas (perkeliami) į kitus finansinius metus.
+
+3. Į rezervus darbuotojų premijoms, socialiniams, kultūriniams ir panašiems tikslams gali būti skiriama ne daugiau kaip 1/10 paskirstytinojo pelno.
+
+4. Įmonės paskirstytinąjį pelną (nuostolius) sudaro ataskaitinių finansinių metų pelno (nuostolių) ir ankstesnių finansinių metų nepaskirstytojo pelno (nuostolių) ataskaitinių finansinių metų pabaigoje bei pervedimų iš rezervų suma.
+
+5. Įmonės savininko teises ir pareigas įgyvendinanti institucija negali tvirtinti jai pateikto šio straipsnio 2 dalyje nurodyto sprendimo dėl įmonės paskirstytinojo pelno (nuostolių) paskirstymo projekto, kuriame numatyta į valstybės ar savivaldybės biudžetą mokama įmonės pelno įmoka, jeigu tenkinama bent viena iš šių sąlygų:
+
+1) įmonė yra nemoki ar po į valstybės ar savivaldybės biudžetą sumokėtos pelno įmokos taptų nemoki;
+
+2) paskirstytinojo pelno (nuostolių) suma yra neigiama (gauta nuostolių);
+
+3) įmonės nuosavas kapitalas yra mažesnis arba įmokėjus į valstybės ar savivaldybės biudžetą ne mažesnę negu šio straipsnio 6 dalyje nustatyto dydžio įmonės pelno įmoką taptų mažesnis už įmonės savininko kapitalo, privalomojo rezervo, perkainojimo rezervo sumą;
+
+4) įmonės pajamų ir sąnaudų struktūrą ir pelno paskirstymą tiesiogiai reglamentuoja Europos Sąjungos teisės aktai.
+
+6. Įmonės savininko teises ir pareigas įgyvendinanti institucija privalo užtikrinti, kad iš įmonės paskirstytinojo pelno į valstybės ar savivaldybės biudžetą įmokama įmonės pelno įmoka būtų 50 procentų įmonės ataskaitinių finansinių metų pelno. Vyriausybė ar savivaldybės taryba jų nustatyta tvarka gali nustatyti mažesnę įmonės pelno įmoką, jeigu:
+
+1) įmonės įgyvendina arba dalyvauja įgyvendinant Vyriausybės sprendimu pripažintą valstybei svarbų ekonominį projektą;
+
+2) įmonės nuosavas kapitalas po į valstybės ar savivaldybės biudžetą sumokėtos įmonės pelno įmokos taptų mažesnis už įmonės savininko kapitalo, privalomojo rezervo ir perkainojimo rezervo sumą.
+
+7. Įmonė pelno įmoką į valstybės ar savivaldybės biudžetą turi pervesti ne vėliau kaip per vieną mėnesį nuo sprendimo paskirstyti pelną priėmimo dienos.
+
+Straipsnio pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 Penktasis skirsnis
 ĮMONĖS VEIKLOS KONTROLĖ
 
 16 straipsnis. Įmonės veiklos ataskaita
 
-1. Įmonės vadovas turi parengti ir kartu su įmonės metine finansine atskaitomybe pateikti įmonės savininko teises ir pareigas įgyvendinančiai institucijai ataskaitinių finansinių metų įmonės veiklos ataskaitą.
+1. Įmonės vadovas turi parengti ir kartu su įmonės metinių finansinių ataskaitų rinkiniu pateikti įmonės savininko teises ir pareigas įgyvendinančiai institucijai ataskaitinių finansinių metų įmonės veiklos ataskaitą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 2. Įmonės veiklos ataskaitoje turi būti pateikiama įmonės veiklos per ataskaitinius finansinius metus apžvalga, informacija apie darbuotojų skaičiaus įmonėje pasikeitimą (naujų darbo vietų sukūrimą), apie įmonės turto padidėjimą arba sumažėjimą, nurodytos šio turto padidėjimo arba sumažėjimo priežastys, įmonės nuosavo kapitalo dydis ataskaitinių finansinių metų pradžioje ir pabaigoje, taip pat informacija apie įmonės filialus ir atstovybes bei svarbiausius įvykius įmonėje ataskaitiniais finansiniais metais.
 
@@ -414,15 +458,18 @@ Penktasis skirsnis
 
 17 straipsnis. Įmonės auditas
 
-1. Valstybės įmonės metinę finansinę atskaitomybę turi patikrinti įmonės savininko teises ir pareigas įgyvendinančios institucijos parinkta audito įmonė. Audito įmonė parenkama Viešųjų pirkimų įstatymo nustatyta tvarka. Įmonės vardu sutartį su audito įmone sudaro įmonės savininko teises ir pareigas įgyvendinanti institucija. Audito paslaugas apmoka įmonė.
+1. Valstybės įmonės metinių finansinių ataskaitų rinkinį turi patikrinti įmonės savininko teises ir pareigas įgyvendinančios institucijos parinktas auditorius ar audito įmonė. Auditorius ar audito įmonė parenkama Viešųjų pirkimų įstatymo nustatyta tvarka. Sutartis sudaroma tarp auditoriaus ar audito įmonės, įmonės ir įmonės savininko teises ir pareigas įgyvendinančios institucijos. Audito paslaugas apmoka įmonė.
 
-2. Savivaldybės įmonės metinę finansinę atskaitomybę turi patikrinti savivaldybės kontrolės ir audito institucija. Savivaldybės taryba gali priimti sprendimą atlikti tam tikros veiklos nepriklausomą auditą. Audito įmonė parenkama Viešųjų pirkimų įstatymo nustatyta tvarka. Įmonės vardu sutartį su audito įmone sudaro savivaldybės vykdomoji institucija. Audito paslaugas apmoka įmonė.
+2. Savivaldybės įmonės metinių finansinių ataskaitų rinkinį turi patikrinti savivaldybės kontrolės ir audito institucija. Savivaldybės taryba gali priimti sprendimą atlikti tam tikros veiklos nepriklausomą auditą. Auditorius ar audito įmonė parenkama Viešųjų pirkimų įstatymo nustatyta tvarka. Sutartis sudaroma tarp auditoriaus ar audito įmonės, įmonės ir savivaldybės vykdomosios institucijos. Audito paslaugas apmoka įmonė.
 
-3. Atliekant įmonės metinės finansinės atskaitomybės auditą, kartu patikrinama, ar įmonės veiklos ataskaitos duomenys atitinka metinės finansinės atskaitomybės duomenis. Atlikus auditą, įmonei pateikiama auditoriaus išvada ir audito ataskaita.
+3. Atlikus auditą, įmonei pateikiama auditoriaus išvada ir audito ataskaita.
 
 4. Įmonės valstybinis veiklos auditas atliekamas įstatymų nustatytais atvejais ir tvarka.
 
 5. Įmonės vidaus auditas atliekamas vadovaujantis vidaus auditą reglamentuojančiais teisės aktais.
+
+Straipsnio pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 ŠEŠTASIS SKIRSNIS
 ĮMONĖS REORGANIZAVIMAS, PERTVARKYMAS IR LIKVIDAVIMAS
@@ -481,7 +528,9 @@ Straipsnio punkto pakeitimai:
 
 5) juridinio asmens, į kurį pertvarkoma įmonė, teisinė forma;
 
-6) kur ir nuo kada galima susipažinti su juridinio asmens, kuris veiks po pertvarkymo, steigimo dokumentais ir pertvarkomos įmonės praėjusių 3 finansinių metų metinėmis finansinėmis atskaitomybėmis.
+6) kur ir nuo kada galima susipažinti su juridinio asmens, kuris veiks po pertvarkymo, steigimo dokumentais ir pertvarkomos įmonės praėjusių 3 finansinių metų metinių finansinių ataskaitų rinkiniais.
+Straipsnio punkto pakeitimai:
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
 
 5. Nuo sprendimo pertvarkyti įmonę priėmimo dienos įmonė įgyja pertvarkomos įmonės statusą.
 
@@ -689,3 +738,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 4, 11, 12, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-605](../../pakeitimai/2009/XI-605.md), 2009-12-22, Žin., 2010, Nr. 1-16 (2010-01-05), i. k. 1091010ISTA00XI-605
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 4, 5, 6, 8 straipsnių pakeitimo ir papildymo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 4, 10, 11, 12, 13, 14, 15, 16, 17 ir 19 straipsnių pakeitimo įstatymas
