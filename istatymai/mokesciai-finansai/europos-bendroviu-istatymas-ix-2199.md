@@ -35,7 +35,9 @@ Straipsnio dalies pakeitimai:
 
 7. Teisingumo ministerija Vyriausybės nustatyta tvarka turi teisę prieštarauti Europos bendrovės buveinės perkėlimui į kitą valstybę, jei toks bendrovės buveinės perkėlimas pažeistų viešuosius interesus. Ginčai dėl buveinės perkėlimo į kitą valstybę sprendžiami teismo tvarka.
 
-8. Lietuvos Respublikos vertybinių popierių komisija arba Lietuvos bankas jų veiklą reglamentuojančių teisės aktų nustatyta tvarka turi teisę prieštarauti Europos bendrovės buveinės perkėlimui į kitą valstybę, jeigu Europos bendrovės vykdoma veikla priskirta šių institucijų priežiūrai.
+8. Lietuvos bankas jo veiklą reglamentuojančių teisės aktų nustatyta tvarka turi teisę prieštarauti Europos bendrovės buveinės perkėlimui į kitą valstybę, jeigu Europos bendrovės vykdoma veikla priskirta Lietuvos banko priežiūrai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1694](../../pakeitimai/2011/XI-1694.md), 2011-11-17, Žin., 2011, Nr. 146-6840 (2011-12-01), i. k. 1111010ISTA0XI-1694
 
 3 straipsnis. Europos bendrovės steigimas
 
@@ -140,3 +142,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-565](../../pakeitimai/2009/XI-565.md), 2009-12-15, Žin., 2009, Nr. 154-6946 (2009-12-28), i. k. 1091010ISTA00XI-565
 Lietuvos Respublikos Europos bendrovių įstatymo 2, 3 ir 5 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1694](../../pakeitimai/2011/XI-1694.md), 2011-11-17, Žin., 2011, Nr. 146-6840 (2011-12-01), i. k. 1111010ISTA0XI-1694
+Lietuvos Respublikos Europos bendrovių įstatymo 2 straipsnio pakeitimo įstatymas
