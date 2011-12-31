@@ -139,16 +139,14 @@ Hipotekinių obligacijų išpirkimui užtikrinti įkeistos reikalavimo teisės p
 
 11 straipsnis. Kredito įstaigų priežiūra
 
-1. Kredito įstaigų veiklą prižiūri Lietuvos bankas.
+Kredito įstaigų veiklą, hipotekinių obligacijų leidimą, informacijos atskleidimą jas įsigyjantiems investuotojams, šių obligacijų viešąją antrinę apyvartą ir jų apskaitą Lietuvos centriniame vertybinių popierių depozitoriume ir vertybinių popierių viešosios apyvartos tarpininkų veiklą prižiūri Lietuvos bankas.
 
-2. Hipotekinių obligacijų leidimą, informacijos atskleidimą jas įsigyjantiems investuotojams, šių obligacijų viešąją antrinę apyvartą bei jų apskaitą Lietuvos centriniame vertybinių popierių depozitoriume ir vertybinių popierių viešosios apyvartos tarpininkų veiklą prižiūri Lietuvos Respublikos vertybinių popierių komisija.
+Straipsnio pakeitimai:
+[Nr. XI-1683](../../pakeitimai/2012/XI-1683.md), 2011-11-17, Žin., 2011, Nr. 146-6829 (2011-12-01), i. k. 1111010ISTA0XI-1683
 
-PENKTASIS SKIRSNIS
-BAIGIAMOSIOS NUOSTATOS
-
-12 straipsnis.       Pasiūlymai Lietuvos bankui ir Lietuvos Respublikos vertybinių popierių komisijai
-
-Pasiūlyti Lietuvos bankui ir Lietuvos Respublikos vertybinių popierių komisijai per 3 mėnesius nuo šio Įstatymo įsigaliojimo dienos parengti įstatymų lydimuosius teisės aktus, kurių reikia šiam Įstatymui įgyvendinti.
+5 skirsnis. Neteko galios nuo 2012-01-01
+Skirsnio naikinimas:
+[Nr. XI-1683](../../pakeitimai/2012/XI-1683.md), 2011-11-17, Žin. 2011, Nr. 146-6829 (2011-12-01), i. k. 1111010ISTA0XI-1683
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -160,3 +158,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1584](../../pakeitimai/2008/X-1584.md), 2008-06-05, Žin., 2008, Nr. 71-2710 (2008-06-21), i. k. 1081010ISTA00X-1584
 Lietuvos Respublikos hipotekinių obligacijų ir hipotekinio kreditavimo įstatymo 3 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1683](../../pakeitimai/2012/XI-1683.md), 2011-11-17, Žin., 2011, Nr. 146-6829 (2011-12-01), i. k. 1111010ISTA0XI-1683
+Lietuvos Respublikos hipotekinių obligacijų ir hipotekinio kreditavimo įstatymo 11 straipsnio pakeitimo ir penktojo skirsnio pripažinimo netekusiu galios įstatymas
