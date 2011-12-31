@@ -5,10 +5,17 @@ paskelbtas: Žin., 1991, Nr. 30-804
 Neoficialus
 įstatymo tekstas
 
+Aktuali
+redakcija nuo 2012-01-01
+
 LIETUVOS RESPUBLIKOS
 TRANSPORTO
 VEIKLOS PAGRINDŲ
 Į S T A T Y M A S
+
+Vilnius, 1991 m.
+spalio 8 d.
+Nr. I-1863
 
 Nauja
 įstatymo redakcija:
@@ -20,24 +27,16 @@ NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 1.
-Šis Įstatymas nustato Lietuvos Respublikos transporto viešojo
-administravimo, vežėjų (operatorių) ir transporto infrastruktūros valdytojų
-veiklos, valstybės pagalbos plėtojant transporto infrastruktūrą ir jos valdymo
-bendruosius principus, transporto infrastruktūros valdytojų teisinį statusą, jų
-santykius su transporto infrastruktūros savininkais bei naudotojais, visuomenės
-aptarnavimo įsipareigojimų, saugaus eismo užtikrinimo ir kitų su transporto
+Šis Įstatymas nustato Lietuvos Respublikos transporto viešojo administravimo,
+vežėjų (operatorių) ir transporto infrastruktūros valdytojų veiklos, valstybės
+pagalbos plėtojant transporto infrastruktūrą ir jos valdymo bendruosius
+principus, transporto infrastruktūros valdytojų teisinį statusą, jų santykius
+su transporto infrastruktūros savininkais bei naudotojais, viešųjų keleivinio
+transporto paslaugų teikimo, saugaus eismo užtikrinimo ir kitų su transporto
 veikla susijusių santykių reglamentavimo pagrindus.
 2. Šis
 Įstatymas nereglamentuoja karinio, bevariklio ir vamzdynų transporto veiklos,
 jeigu kiti įstatymai nenustato ko kita.
-
-3
-dalies redakcija iki 2006 m. rugsėjo 1 d.:
-3.
-Šio Įstatymo nuostatos suderintos su Europos Sąjungos teisės aktu, nurodytu šio
-Įstatymo priede.
-3
-dalies redakcija nuo 2006 m. rugsėjo 1 d.:
 3.
 Šio Įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais
 šio Įstatymo priede.
@@ -46,6 +45,8 @@ Straipsnio pakeitimai:
 Žin., 2005, Nr. 71-2560 (2005-06-07)
 [Nr. X-747](../../pakeitimai/2006/X-747.md), 2006-07-04,
 Žin., 2006, Nr. 82-3250 (2006-07-27)
+[Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29,
+Žin., 2011, Nr. 150-7049 (2011-12-08)
 
 2 straipsnis. Pagrindinės Įstatymo sąvokos
 1. Rinkliava
@@ -98,22 +99,19 @@ Respublikos įstatymų nustatytas sąlygas bei reikalavimus.
 Viešoji transporto infrastruktūra - transporto infrastruktūra,
 nuosavybės teise priklausanti valstybei ar savivaldybėms ir skirta visuomenės
 poreikiams tenkinti vežti keleivius, bagažą, krovinius.
-13. Visuomenės
-aptarnavimo įsipareigojimai - įsipareigojimai organizuoti
-darbą, vežti ir laikytis nustatytų tarifų, kurių vežėjas (operatorius), atsižvelgdamas į komercinius interesus, neprisiimtų arba
-neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis; įsipareigojimas
-organizuoti darbą - įsipareigojimas nustatytas vežėjui (operatoriui), kuris turi teisę dirbti pagal licenciją ar leidimą bet
-kokio maršruto ar įrangos atžvilgiu, kad būtų užtikrintas transporto paslaugų
-teikimo nenutrūkstamumas, reguliarumas ir atitinkamas mastas; įpareigojimas
-vežti - įpareigojimas, nustatytas vežėjui (operatoriui) priimti ir vežti keleivius ar krovinius, taikant
-konkrečius tarifus ir pagal nustatytas sąlygas; įsipareigojimas dėl tarifų -
-įpareigojimas, nustatytas vežėjui (operatoriui), kad
-jis tam tikroms keleivių kategorijoms, tam tikros kategorijos kroviniams arba
-atitinkamiems maršrutams taikytų valstybės ar savivaldybių institucijų
-patvirtintus tarifus, kurie neatitinka vežėjo (operatoriaus)  komercinių interesų.
+13. Kitos
+šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos 2007 m.
+spalio 23 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1370/2007 dėl
+keleivinio geležinkelių ir kelių transporto viešųjų paslaugų ir panaikinančiame
+Tarybos reglamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70 (toliau –
+Reglamentas (EB) Nr. 1370/2007) ir 2008 m. rugsėjo 24 d. Europos Parlamento
+ir Tarybos reglamente (EB) Nr. 1008/2008 dėl oro susisiekimo paslaugų teikimo
+Bendrijoje bendrųjų taisyklių (toliau – Reglamentas
+(EB) Nr. 1008/2008).
 Straipsnio pakeitimai:
 [Nr. X-214](../../pakeitimai/2005/X-214.md), 2005-05-19,
 Žin., 2005, Nr. 71-2560 (2005-06-07)
+[Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29, Žin., 2011, Nr. 150-7049 (2011-12-08)
 
 3 straipsnis. Transporto veiklos užtikrinimas
 Valstybė
@@ -186,13 +184,13 @@ atstovybėms.
 Viešojo naudojimo geležinkeliai, valstybinės reikšmės keliai, tarptautinių oro
 uostų infrastruktūra, skrydžių valdymo sistemos įrenginiai, valstybinės
 reikšmės vidaus vandenų keliai, valstybinių jūrų uostų infrastruktūra yra Lietuvos valstybės nuosavybė.
-3. Viešosios
-transporto infrastruktūros objektais negali būti užtikrinami trečiųjų asmenų
-įsipareigojimai. Į juos negali būti nukreipti išieškojimai pagal kreditorių
-reikalavimus.
+3.
+Viešosios transporto infrastruktūros objektais negali būti užtikrinami trečiųjų
+asmenų įsipareigojimai. Į juos negali būti nukreipti išieškojimai pagal
+kreditorių reikalavimus.
 4.
-Viešosios transporto infrastruktūros objektus, žemę, akvatoriją (vandens plotus),
-kitą priskirtą ar sukurtą turtą viešosios transporto infrastruktūros valdytojas
+Viešosios transporto infrastruktūros objektus, žemę, akvatoriją (vandens
+plotus), kitą priskirtą ar sukurtą turtą viešosios transporto infrastruktūros valdytojas
 valdo, naudoja bei disponuoja turto patikėjimo teisėmis vadovaudamasis šiuo ir
 kitais įstatymais, administraciniu aktu ar sutartimi.
 Straipsnio
@@ -296,25 +294,32 @@ kelių transporto priemonėmis.
 Vyriausybė gali nustatyti kombinuotų vežimų konkurencingumą  skatinančias
 priemones.
 
-13 straipsnis. Visuomenės aptarnavimo organizavimas
-1. Vyriausybė ar jos įgaliota institucija ir (ar) savivaldybių
-institucijos užtikrina socialiai būtinų transporto paslaugų teikimą visuomenei.
-Patiriami dėl šių paslaugų teikimo nuostoliai vežėjams (operatoriams) yra
-kompensuojami Vyriausybės ar jos įgaliotos institucijos ir (ar) savivaldybių.
-Šiems visuomenės aptarnavimo įsipareigojimams vykdyti vežėjai (operatoriai) parenkami
-konkurso tvarka.
+13 straipsnis. Viešųjų keleivinio transporto paslaugų teikimas
+1.
+Vyriausybė ar jos įgaliota institucija ir (ar) savivaldybių institucijos,
+vadovaudamosi Reglamentu (EB) Nr. 1370/2007 ir Reglamentu (EB) Nr. 1008/2008,
+užtikrina visuomenės interesus tenkinančių viešųjų keleivinio transporto
+paslaugų teikimą. Vyriausybė ar jos įgaliota institucija ir (ar) savivaldybių
+institucijos vežėją (operatorių) viešosioms keleivinio transporto paslaugoms
+teikti pagal viešųjų paslaugų įsipareigojimus parenka konkurso būdu,
+vadovaudamosi Reglamento (EB) Nr. 1370/2007 3, 4, 5 straipsniais, Reglamento
+(EB) 1008/2008 17 straipsniu, arba tiesiogiai sudarydamos sutartis pagal
+Reglamento (EB) Nr. 1370/2007 5 straipsnyje nurodytas sąlygas.
 2.
-Konkurso organizavimo bei visuomenės aptarnavimo sutarčių sudarymo ir
-nutraukimo tvarką nustato Vyriausybė. Su konkurso nugalėtoju Vyriausybė ar jos
-įgaliota institucija ir (ar) savivaldybės institucija sudaro visuomenės
-aptarnavimo sutartis, kuriose nustatomos keleivių vežimo sąlygos (paslaugų
-kokybė, veiklos nenutrūkstamumas, reguliarumas, mastas ir kiti reikalavimai),
-taip pat atlyginimo už suteikiamas paslaugas dydis ir tvarka. Visuomenės
-aptarnavimo sutarties galiojimo terminas – iki 5 metų.
+Viešųjų paslaugų sutarčių turinį, trukmę, jų sudarymo sąlygas ir tvarką, vežėjo
+(operatoriaus) nuostolių, patirtų vykdant viešųjų paslaugų įsipareigojimus,
+kompensavimo tvarką nustato Reglamentas (EB) Nr. 1370/2007 ir Reglamentas (EB)
+Nr. 1008/2008.
 3.
+Nuostolių, patirtų vykdant viešųjų paslaugų įsipareigojimą, kompensacijos
+apskaičiavimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+4.
 Vyriausybė ar jos įgaliota institucija ir (ar) savivaldybės institucija,
-priėmusi sprendimą nutraukti visuomenės aptarnavimo sutartį, privalo sudaryti
-galimybę visuomenei naudotis alternatyvia transporto paslauga.
+priėmusi sprendimą nutraukti viešųjų paslaugų sutartį, privalo sudaryti galimybę
+visuomenei naudotis alternatyvia transporto paslauga.
+Straipsnio
+pakeitimai:
+[Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29, Žin., 2011, Nr. 150-7049 (2011-12-08)
 
 ANTRASIS
 SKIRSNIS
@@ -400,8 +405,8 @@ vežant užsieniečius
 1.
 Jeigu asmuo, kuris nėra Europos Sąjungos valstybės narės pilietis (toliau –
 užsienietis), neįleidžiamas į Lietuvos Respubliką arba vežėjas, kuris verčiasi
-keleivių vežimu, įsipareigojęs nuvežti užsienietį tranzitu per Lietuvos Respubliką
-į paskirties valstybę, atsisako jį vežti, arba paskirties valstybės
+keleivių vežimu, įsipareigojęs nuvežti užsienietį tranzitu per Lietuvos
+Respubliką į paskirties valstybę, atsisako jį vežti, arba paskirties valstybės
 institucijos neleidžia užsieniečiui, važiavusiam per Lietuvos Respubliką
 tranzitu, įvažiuoti ir išsiunčia jį į Lietuvos Respubliką, vežėjas, kuris
 verčiasi keleivių vežimu, atvežęs užsienietį iki Lietuvos Respublikos valstybės
@@ -424,15 +429,13 @@ Jeigu vežėjas, kuris verčiasi keleivių vežimu, negali užsieniečio sugrą�
 užsienio valstybę, jis privalo nedelsdamas rasti tiesioginio transporto
 priemones ir padengti su jomis susijusias išlaidas arba, jei tokios galimybės
 nėra, prisiimti atsakomybę už lėšų, susijusių su užsieniečio buvimu pasienio
-kontrolės punkte ir sugrąžinimu į šio straipsnio 2 dalies 1–3 punktuose
-išvardytas valstybes, padengimą.
+kontrolės punkte ir sugrąžinimu į šio straipsnio 2 dalies 1–3 punktuose išvardytas
+valstybes, padengimą.
 4.
 Vyriausybė arba jos įgaliota institucija nustato lėšų, susijusių su užsieniečio
 buvimu pasienio kontrolės punkte ir sugrąžinimu į užsienio valstybę, padengimo
 tvarką ir šių lėšų dydį.
 
-Įstatymas papildomas 19(1)
-straipsniu nuo 2006 m. rugsėjo 1 d.:
 19(1) straipsnis.
 Vežėjų pareiga teikti informaciją
 1.
@@ -480,12 +483,12 @@ nurodytos informacijos pateikimo ir tvarkymo taisykles.
 20 straipsnis. Vežėjų atsakomybė
 1.
 Vežėjai, kurie verčiasi keleivių vežimu oro ar jūros keliais arba kurie
-tarptautinio susisiekimo maršrutais autobusais sausuma veža keleivių grupes
-specialiais bei užsakomaisiais reisais, įveždami užsieniečius į Lietuvos
-Respublikos teritoriją per valstybės sieną, privalo užtikrinti, kad šie turėtų
-kelionės dokumentus, kurie reikalingi įvažiuoti į Lietuvos Respubliką. Vežėjai
-turi teisę tikrinti keleivių kelionės dokumentus, kad įsitikintų, ar keleivis
-turi kelionės dokumentus, reikalingus įvažiuoti į Lietuvos Respubliką.
+tarptautinio susisiekimo maršrutais autobusais sausuma veža keleivių grupes specialiais
+bei užsakomaisiais reisais, įveždami užsieniečius į Lietuvos Respublikos
+teritoriją per valstybės sieną, privalo užtikrinti, kad šie turėtų kelionės
+dokumentus, kurie reikalingi įvažiuoti į Lietuvos Respubliką. Vežėjai turi
+teisę tikrinti keleivių kelionės dokumentus, kad įsitikintų, ar keleivis turi
+kelionės dokumentus, reikalingus įvažiuoti į Lietuvos Respubliką.
 2.
 Jeigu Valstybės sienos apsaugos tarnyba nustato, kad šio straipsnio 1 dalyje
 nurodyto vežėjo vežamas užsienietis neturi kelionės dokumentų, kurie reikalingi
@@ -503,9 +506,6 @@ vežėjas įrodo, kad priimdamas užsienietį į transporto priemonę įsitikino
 3)
 Valstybės sienos apsaugos tarnyba nustato, kad užsieniečio kelionės dokumentas,
 kuris reikalingas įvažiuoti į Lietuvos Respubliką, yra suklastotas.
-
-20
-straipsnis papildomas 4 dalimi nuo 2006 m. rugsėjo 1 d.:
 4.
 Jeigu Valstybės sienos apsaugos tarnyba nustato, kad šio Įstatymo 19(1)
 straipsnio 1 dalyje nurodytas vežėjas Vyriausybės ar jos įgaliotos institucijos
@@ -513,8 +513,8 @@ nustatyta tvarka nepateikė arba pateikė ne visą ar neteisingą šio Įstatymo
 straipsnio 2 dalyje nurodytą informaciją, tokiam vežėjui skiriama nuo
 vienuolikos tūkstančių iki aštuoniolikos tūkstančių litų bauda už kiekvieną
 reisą, kuriuo buvo vežami užsieniečiai, apie kuriuos vežėjas nepateikė šio
-Įstatymo 19(1) straipsnio 2 dalyje nurodytos informacijos arba pateikė
-ne visą ar neteisingą informaciją.
+Įstatymo 19(1) straipsnio 2 dalyje nurodytos informacijos arba
+pateikė ne visą ar neteisingą informaciją.
 Straipsnio pakeitimai:
 [Nr. X-747](../../pakeitimai/2006/X-747.md), 2006-07-04,
 Žin., 2006, Nr. 82-3250 (2006-07-27)
@@ -522,19 +522,6 @@ Straipsnio pakeitimai:
 21 straipsnis. Įstatymo pažeidimo
 protokolas ir bylų nagrinėjimo terminai
 
-1
-dalies redakcija iki 2006 m. rugsėjo 1 d.:
-1.
-Valstybės sienos apsaugos tarnybos įgalioti darbuotojai (pareigūnai), nustatę,
-kad pažeisti šio Įstatymo 20 straipsnio 1 dalies reikalavimai, surašo įstatymo
-pažeidimo protokolą. Protokole nurodoma jo surašymo data ir vieta, protokolą
-surašiusio asmens pareigos, pavardė, vardas, žinios apie šį Įstatymą pažeidusį
-asmenį, šio Įstatymo pažeidimo padarymo vieta, laikas ir esmė, šio Įstatymo
-straipsnis, straipsnio dalis, kurios reikalavimus pažeidė asmuo, liudytojų ir
-nukentėjusiųjų, jeigu jų yra, pavardės, adresai, šį Įstatymą pažeidusio asmens
-paaiškinimas, kitokios žinios, būtinos bylai išspręsti.
-1
-dalies redakcija nuo 2006 m. rugsėjo 1 d.:
 1.
 Valstybės sienos apsaugos tarnybos įgalioti darbuotojai (pareigūnai), nustatę,
 kad pažeisti šio Įstatymo 19(1) straipsnio 1 dalies arba 20
@@ -545,7 +532,6 @@ pareigos, pavardė, vardas, žinios apie šį Įstatymą pažeidusį asmenį, š
 straipsnio dalis, kurios reikalavimus pažeidė asmuo, liudytojų ir
 nukentėjusiųjų, jeigu jų yra, pavardės, adresai, šį Įstatymą pažeidusio asmens
 paaiškinimas, kitokios žinios, būtinos bylai išspręsti.
-
 2.
 Valstybės sienos apsaugos tarnyba bylas nagrinėja ir baudas skiria ne vėliau
 kaip per mėnesį nuo pažeidimo nustatymo dienos.
@@ -556,22 +542,6 @@ Straipsnio pakeitimai:
 22
 straipsnis. Bylos nagrinėjimo proceso dalyviai
 
-1
-dalies redakcija iki 2006 m. rugsėjo 1 d.:
-1. Nagrinėjant
-bylas dėl šio Įstatymo 20 straipsnio 1 dalyje numatytų pažeidimų, dalyvauja šie
-proceso dalyviai:
-1) šį Įstatymą
-pažeidęs asmuo;
-2) Valstybės
-sienos apsaugos tarnybos sprendimu – kiti asmenys, su kurių interesais
-tiesiogiai susijusi nagrinėjama byla;
-3) valstybės ir
-savivaldybių institucijų atstovai – šių institucijų prašymu;
-4) Valstybės
-sienos apsaugos tarnybos sprendimu – ekspertai, specialistai bei kiti asmenys.
-1
-dalies redakcija nuo 2006 m. rugsėjo 1 d.:
 1. Nagrinėjant
 bylas dėl šio Įstatymo 19(1) straipsnio 1 dalyje arba 20 straipsnio
 1 dalyje numatytų pažeidimų, dalyvauja šie proceso dalyviai:
@@ -584,7 +554,6 @@ tiesiogiai susijusi nagrinėjama byla;
 savivaldybių institucijų atstovai – šių institucijų prašymu;
 4) Valstybės
 sienos apsaugos tarnybos sprendimu – ekspertai, specialistai bei kiti asmenys.
-
 2. Asmenys,
 nurodyti šio straipsnio 1 dalies 1 ir 2 punktuose, toliau šiame Įstatyme
 vadinami proceso šalimis.
@@ -595,20 +564,7 @@ Straipsnio pakeitimai:
 Žin., 2006, Nr. 82-3250 (2006-07-27)
 
 23
-straipsnio redakcija iki 2006 m. rugsėjo 1 d.:
-23 straipsnis. Pranešimas apie
-bylos nagrinėjimą
-Proceso
-šalims ne vėliau kaip prieš 5 darbo dienas iki bylos nagrinėjimo raštu
-pranešama apie nustatytus šio Įstatymo 20 straipsnio 1 dalyje numatytus
-pažeidimus, bylos nagrinėjimo vietą ir laiką, taip pat pasiūloma susipažinti su
-bylos medžiaga, raštu pateikti paaiškinimus. Apie bylos nagrinėjimo vietą ir
-laiką kitiems proceso dalyviams pranešama raštu ne vėliau kaip prieš 3 darbo
-dienas iki bylos nagrinėjimo.
-23
-straipsnio redakcija nuo 2006 m. rugsėjo 1 d.:
-23 straipsnis. Pranešimas apie
-bylos nagrinėjimą
+straipsnis. Pranešimas apie bylos nagrinėjimą
 Proceso
 šalims ne vėliau kaip prieš 5 darbo dienas iki bylos nagrinėjimo raštu
 pranešama apie nustatytus šio Įstatymo 19(1) straipsnio 1 dalyje
@@ -640,26 +596,17 @@ priimami išnagrinėjus bylą
 sienos apsaugos tarnyba, išnagrinėjusi bylą, turi teisę priimti sprendimą:
 1) skirti šio
 Įstatymo nustatytą baudą;
-
-1
-dalies 2 punkto redakcija iki 2006 m. rugsėjo 1 d.:
-2) atsisakyti
-skirti baudą ir bylą nutraukti, kai nėra šio Įstatymo 20 straipsnio 1 dalyje
-numatyto pažeidimo.
-1
-dalies 2 punkto redakcija nuo 2006 m. rugsėjo 1 d.:
 2)
 atsisakyti skirti baudą ir bylą nutraukti, kai nėra šio Įstatymo 19(1)
 straipsnio 1 dalyje arba 20 straipsnio 1 dalyje numatyto pažeidimo.
-
 2. Išnagrinėjus bylą, surašomas
 nutarimas. Jame turi būti nurodyta sprendimą priėmusios institucijos
 pavadinimas, bylos nagrinėjimo data ir vieta, priimtas sprendimas, jo
 apskundimo terminai ir tvarka. Jei priimamas šio straipsnio 1 dalies 1 punkte
 nurodytas sprendimas, papildomai nurodomi duomenys apie pažeidėją, pažeidimo
 padarymo aplinkybės, pažeidėjo kaltės įrodymai, kuriais grindžiamas sprendimas,
-šio Įstatymo straipsnis, nustatantis atsakomybę už pažeidimą, pažeidėjo paaiškinimai
-ir jų įvertinimas.
+šio Įstatymo straipsnis, nustatantis atsakomybę už pažeidimą, pažeidėjo
+paaiškinimai ir jų įvertinimas.
 3. Valstybės sienos apsaugos
 tarnybos nutarimas per 2 dienas nuo jo priėmimo išsiunčiamas šį Įstatymą
 pažeidusiam asmeniui.
@@ -718,35 +665,38 @@ AUKŠČIAUSIOSIOS TARYBOS
 PIRMININKO PAVADUOTOJAS                                                       KAZIMIERAS
 MOTIEKA
 
-Vilnius, 1991 m. spalio 8 d.
-Nr. I-1863
-
-Lietuvos
-Respublikos
-transporto
-veiklos
-pagrindų
-įstatymo
+Lietuvos Respublikos
+transporto veiklos
+pagrindų įstatymo
 priedas
 
 ĮGYVENDINAMI
 EUROPOS SĄJUNGOS TEISĖS AKTAI
 
 1.
-2001 m. birželio 28 d. Tarybos direktyva 2001/51/EB dėl Konvencijos,
-įgyvendinančios 1985 m. birželio 14 d. Šengeno susitarimą, 26 straipsnio
-nuostatų papildymo (OL 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p.
-160).
+2001 m. birželio 28 d. Tarybos direktyva 2001/51/EB, papildanti Konvencijos dėl
+1985 m. birželio 14 d. Šengeno susitarimo įgyvendinimo 26 straipsnio nuostatas
+(OL 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p. 160).
 2. 2004 m.
 balandžio 29 d. Tarybos direktyva 2004/82/EB dėl vežėjų įpareigojimo perduoti
-keleivių duomenis (OL 2004 m. specialusis leidimas, 19 skyrius, 7 tomas, p.
-74).
+keleivių duomenis (OL 2004 m. specialusis leidimas, 19 skyrius, 7 tomas,
+p. 74).
+3. 2007 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentas
+(EB) Nr. 1370/2007 dėl keleivinio geležinkelių ir kelių transporto viešųjų
+paslaugų ir panaikinantis Tarybos reglamentus (EEB) Nr. 1191/69 ir (EEB) Nr.
+1107/70 (OL 2007 L 315, p. 1).
+4. 2008 m.
+rugsėjo 24 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1008/2008 dėl
+oro susisiekimo paslaugų teikimo Bendrijoje bendrųjų taisyklių (nauja
+redakcija) (OL 2008 L 293, p. 3).
 Įstatymas papildytas priedu:
 [Nr. X-214](../../pakeitimai/2005/X-214.md), 2005-05-19,
 Žin., 2005, Nr. 71-2560 (2005-06-07)
 Priedo pakeitimai:
 [Nr. X-747](../../pakeitimai/2006/X-747.md), 2006-07-04,
 Žin., 2006, Nr. 82-3250 (2006-07-27)
+[Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29,
+Žin., 2011, Nr. 150-7049 (2011-12-08)
 
 ________________
 
@@ -811,8 +761,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. X-214](../../pakeitimai/2005/X-214.md), 2005-05-19, Žin., 2005, Nr. 71-2560 (2005-06-07)
 TRANSPORTO
-VEIKLOS PAGRINDŲ ĮSTATYMO 1 IR 2 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO
-TREČIUOJU SKIRSNIU BEI PRIEDU ĮSTATYMAS
+VEIKLOS PAGRINDŲ ĮSTATYMO 1 IR 2 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO TREČIUOJU
+SKIRSNIU BEI PRIEDU ĮSTATYMAS
 
 8.
 Lietuvos
@@ -826,10 +776,20 @@ VEIKLOS PAGRINDŲ ĮSTATYMO 1 STRAIPSNIO, TREČIOJO SKIRSNIO PAVADINIMO, 20, 21,
 įstatymas,
 išskyrus 11 straipsnį, įsigalioja nuo 2006 m. rugsėjo 1 d.
 
+9.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29, Žin., 2011, Nr. 150-7049 (2011-12-08)
+TRANSPORTO
+VEIKLOS PAGRINDŲ ĮSTATYMO 1, 2, 13 STRAIPSNIŲ IR ĮSTATYMO PRIEDO PAKEITIMO
+ĮSTATYMAS
+Šis
+įstatymas, išskyrus 6 straipsnį, įsigalioja 2012 m. sausio 1 d.
+
 ***
 Pabaiga ***
 
-Redagavo:
-Aušrinė Trapinskienė (2006-09-04)
+Redagavo
+Aušra Bodin (2011-12-14)
 
-autrap@lrs.lt
+aubodi@lrs.lt
