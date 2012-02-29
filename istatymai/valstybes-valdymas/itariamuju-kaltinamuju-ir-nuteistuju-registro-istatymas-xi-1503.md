@@ -62,7 +62,7 @@ Registras reorganizuojamas ir likviduojamas Lietuvos Respublikos valstybės regi
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
 
 Lietuvos Respublikos įtariamųjų, kaltinamųjų
 ir nuteistųjų registro įstatymo
