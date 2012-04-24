@@ -1,7 +1,6 @@
 Įstatymas skelbtas: Žin., 2001,
 Nr. 31-1010
 Neoficialus įstatymo tekstas
-Aktuali įstatymo redakcija nuo 2012-03-01
 
 LIETUVOS RESPUBLIKOS
 ĮMONIŲ BANKROTO
@@ -58,10 +57,10 @@ teismo tvarka.
 – teismo, o kai bankroto procesas vyksta ne teismo tvarka, – kreditorių
 susirinkimo pripažinta bankrutavusia ir dėl to likviduojama įmonė.
 6.
-Bankrutuojančios ir bankrutavusios įmonės turto valdymas –
-administratoriaus veikla: bankrutuojančios ir bankrutavusios įmonės turto
-išsaugojimo, turto iš skolininkų išieškojimo, turto pardavimo, kreditorių
-reikalavimų tenkinimo, likusio turto perdavimo organizavimas.
+Bankrutuojančios ir bankrutavusios įmonės turto valdymas – administratoriaus
+veikla: bankrutuojančios ir bankrutavusios įmonės turto išsaugojimo, turto iš
+skolininkų išieškojimo, turto pardavimo, kreditorių reikalavimų tenkinimo,
+likusio turto perdavimo organizavimas.
 7.
 Įkeitimu ir(arba) hipoteka užtikrinti kreditoriaus reikalavimai – pagal
 įkeitimo sutartį arba įregistruotą
@@ -77,10 +76,10 @@ redakcija nuo 2012-07-01:
 Įkeitimu ir (arba) hipoteka užtikrinti kreditoriaus reikalavimai – pagal
 hipotekos (įkeitimo) sandorį ar priverstinės hipotekos (įkeitimo) pagrindu kreditoriaus
 (įkaito turėtojo, hipotekos kreditoriaus) įgyta teisė, jeigu įmonė neįvykdė
-įkeitimu ir (arba) hipoteka užtikrintos prievolės, šio įstatymo nustatyta
-tvarka reikalauti įkeistą turtą parduoti ir iš gautų lėšų pirmiausia tenkinti
-jo reikalavimus, o jeigu įkeisto turto parduoti nepavyksta, perduoti šį turtą
-jo nuosavybėn.
+įkeitimu ir (arba) hipoteka užtikrintos prievolės, šio įstatymo nustatyta tvarka
+reikalauti įkeistą turtą parduoti ir iš gautų lėšų pirmiausia tenkinti jo
+reikalavimus, o jeigu įkeisto turto parduoti nepavyksta, perduoti šį turtą jo
+nuosavybėn.
 
 8.
 Įmonės nemokumas – įmonės būsena, kai įmonė nevykdo įsipareigojimų
@@ -91,8 +90,8 @@ balansą įrašyto turto vertės.
 (savininkai) – įmonės dalyvis (dalyviai): akcininkas ar akcininkų
 grupė, kuriam (kuriems) priklausančios akcijos suteikia ne mažiau kaip 1/10
 visų balsų, individualios įmonės savininkas, dalininkas (dalininkai), narys
-(nariai) ir valstybės, savivaldybės įmonės savininko teises ir pareigas įgyvendinanti
-institucija.
+(nariai) ir valstybės, savivaldybės įmonės savininko teises ir pareigas
+įgyvendinanti institucija.
 10. Neteko galios
 nuo 2008 m. liepos 1 d.
 11. Taikos sutartis –
@@ -122,8 +121,8 @@ institucijos, įpareigotos juos surinkti;
 atsiradusios žalos neatlyginimo atveju – įmonės darbuotojai (jų įpėdiniai);
 3) žalos atlyginimo prievolės dėl nelaimingų
 atsitikimų darbe ar susirgimų profesine liga perėjimo valstybei Žalos
-atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga
-laikinojo įstatymo nustatytais atvejais – Vyriausybės įgaliota institucija;
+atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga laikinojo
+įstatymo nustatytais atvejais – Vyriausybės įgaliota institucija;
 4) paskolų, suteiktų iš valstybės vardu pasiskolintų
 lėšų, ir paskolų, gautų su valstybės garantija, negrąžinimo atveju – Finansų
 ministerija;
@@ -225,7 +224,8 @@ pateikti įmonei.
 5. Pareiškimo teismui galima atsisakyti, iki teismas
 priima nutartį iškelti bankroto bylą.
 Straipsnio pakeitimai:
-[Nr. IX-1200](../../pakeitimai/2002/IX-1200.md), 2002-11-19, Žin., 2002, Nr. 116-5193 (2002-12-06)
+[Nr. IX-1200](../../pakeitimai/2002/IX-1200.md), 2002-11-19,
+Žin., 2002, Nr. 116-5193 (2002-12-06)
 [Nr. X-1557](../../pakeitimai/2008/X-1557.md), 2008-05-22, Žin., 2008, Nr. 65-2456 (2008-06-07)
 [Nr. XI-1867](../../pakeitimai/2011/XI-1867.md), 2011-12-22, Žin., 2012, Nr. 4-112 (2012-01-06)
 
@@ -330,8 +330,8 @@ finansinės būklės duomenis;
 suinteresuoto asmens iniciatyva taikyti laikinąsias apsaugos priemones
 Civilinio proceso kodekso nustatyta tvarka, galiosiančias iki nutarties iškelti
 bankroto bylą ar atsisakyti ją kelti įsiteisėjimo;
-6) nustatyti
-kitas aplinkybes, kurios turi reikšmės bylos nagrinėjimui.
+6) nustatyti kitas
+aplinkybes, kurios turi reikšmės bylos nagrinėjimui.
 3. Teismui
 priėmus pareiškimą dėl bankroto bylos iškėlimo, jeigu dėl įmonės buvo priimti
 teismų ir kitų institucijų sprendimai ir pagal juos išduoti vykdomieji
@@ -341,11 +341,10 @@ išskyrus šio įstatymo 33 straipsnio 4 dalyje nustatytus atvejus. Jeigu teisma
 atsisako iškelti įmonei bankroto bylą, išieškojimas ir turto realizavimas
 atnaujinamas, taikytos laikinosios apsaugos priemonės panaikinamos. Informaciją
 apie priimtą pareiškimą dėl bankroto bylos iškėlimo, taip pat informaciją apie
-atsisakymą iškelti bankroto bylą teismas privalo paskelbti ne vėliau kaip kitą
-darbo dieną po teisėjo rezoliucijos priimti pareiškimą dėl bankroto bylos
-iškėlimo, taip pat po teismo nutarties dėl atsisakymo iškelti bankroto bylą
-įsiteisėjimo. Ši informacija skelbiama viešai specialiame interneto
-tinklalapyje.
+atsisakymą iškelti bankroto bylą teismas privalo paskelbti ne vėliau kaip kitą darbo
+dieną po teisėjo rezoliucijos priimti pareiškimą dėl bankroto bylos iškėlimo,
+taip pat po teismo nutarties dėl atsisakymo iškelti bankroto bylą įsiteisėjimo.
+Ši informacija skelbiama viešai specialiame interneto tinklalapyje.
 4. Nuostoliai, atsiradę dėl nesąžiningai ir nepagrįstai pateikto
 pareiškimo dėl bankroto bylos iškėlimo, atlyginami Civilinio kodekso nustatyta
 tvarka.
@@ -364,9 +363,9 @@ vienas. Skirdamas parengiamąjį teismo posėdį teismas privalo laikytis šioje
 dalyje nurodytos nutarties iškelti bankroto bylą ar atsisakyti ją iškelti
 priėmimo terminų. Jeigu pareiškimo iškelti bankroto bylą nagrinėjimo metu yra
 gautas pareiškimas iškelti restruktūrizavimo bylą ir teismo nutartis iškelti
-bankroto bylą dar nepriimta, pareiškimo iškelti bankroto bylą nagrinėjimas
-atidedamas tol, kol bus priimta teismo nutartis iškelti restruktūrizavimo bylą
-ar atsisakyti ją iškelti.
+bankroto bylą dar nepriimta, pareiškimo iškelti bankroto bylą nagrinėjimas atidedamas
+tol, kol bus priimta teismo nutartis iškelti restruktūrizavimo bylą ar
+atsisakyti ją iškelti.
 7. Bankroto byla
 iškeliama, jeigu teismas nustatė, kad yra bent viena iš šių sąlygų:
 1) įmonė yra
@@ -412,36 +411,36 @@ areštą, galiojantį iki nutarties iškelti bankroto bylą įsiteisėjimo dieno
 iškeltą bankroto bylą juridinių asmenų registrui, šio įstatymo 11 straipsnio 10
 dalyje nurodytai Vyriausybės įgaliotai institucijai, įmonei (kai nutartis
 priimta rašytinio proceso tvarka, – ir kreditoriams bei administratoriui),
-Lietuvos bankui, jei bankroto byla iškelta įmonei, kuri yra Lietuvos banko pagal
-Atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose
-įstatymą skelbiamame sistemų dalyvių sąraše, taip pat jei bankroto byla iškelta
-draudimo įmonei, perdraudimo įmonei, finansų maklerio įmonei, valdymo įmonei,
-investicinei bendrovei arba akcinei bendrovei, kuri laikoma vertybinių popierių
-emitentu pagal Vertybinių popierių įstatymą, ne vėliau kaip kitą darbo dieną
-nuo teismo nutarties iškelti bankroto bylą įsiteisėjimo dienos juridinių asmenų
-registrui ir per 10 dienų nuo teismo nutarties iškelti bankroto bylą
-įsiteisėjimo dienos: kreditoriams, visiems asmenims, išsinuomojusiems,
-pasiskolinusiems, saugantiems arba kitais pagrindais naudojantiems ar
-valdantiems įmonės turtą, Finansų ministerijai, jei įmonė yra paskolos iš valstybės
-vardu pasiskolintų lėšų arba paskolos, kuriai suteikta valstybės garantija,
-gavėja, mokesčių, valstybinio socialinio draudimo ir privalomojo sveikatos
-draudimo administratoriams, kredito įstaigoms, finansų maklerio įmonėms ir
-draudimo įmonėms, aptarnaujančioms šią įmonę, valstybės, savivaldybės
-bankrutuojančios įmonės savininko teises ir pareigas įgyvendinančiai
-institucijai;
+Lietuvos bankui, jei bankroto byla iškelta įmonei, kuri yra Lietuvos banko
+pagal Atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo
+sistemose įstatymą skelbiamame sistemų dalyvių sąraše, taip pat jei bankroto
+byla iškelta draudimo įmonei, perdraudimo įmonei, finansų maklerio įmonei,
+valdymo įmonei, investicinei bendrovei arba akcinei bendrovei, kuri laikoma
+vertybinių popierių emitentu pagal Vertybinių popierių įstatymą, ne vėliau kaip
+kitą darbo dieną nuo teismo nutarties iškelti bankroto bylą įsiteisėjimo dienos
+juridinių asmenų registrui ir per 10 dienų nuo teismo nutarties iškelti
+bankroto bylą įsiteisėjimo dienos: kreditoriams, visiems asmenims,
+išsinuomojusiems, pasiskolinusiems, saugantiems arba kitais pagrindais
+naudojantiems ar valdantiems įmonės turtą, Finansų ministerijai, jei įmonė yra
+paskolos iš valstybės vardu pasiskolintų lėšų arba paskolos, kuriai suteikta
+valstybės garantija, gavėja, mokesčių, valstybinio socialinio draudimo ir
+privalomojo sveikatos draudimo administratoriams, kredito įstaigoms, finansų
+maklerio įmonėms ir draudimo įmonėms, aptarnaujančioms šią įmonę, valstybės,
+savivaldybės bankrutuojančios įmonės savininko teises ir pareigas
+įgyvendinančiai institucijai;
 4) pranešti
 kitiems teismams, nagrinėjantiems bylas, kuriose šiai įmonei pareikšti
 turtiniai reikalavimai, tarp jų ir susiję su darbo santykiais, apie bankroto
 bylos iškėlimą ir proceso įstatymo nustatytais atvejais perimti šių bylų
 nagrinėjimą. Pranešti ikiteisminio tyrimo įstaigoms, prokuratūrai ar teismams,
-jeigu baudžiamosiose bylose pareikšti bankrutuojančios įmonės kreditorių civiliniai
-ieškiniai, ir proceso įstatymo nustatytais atvejais perimti nagrinėti visus su
-šiais ieškiniais susijusius dokumentus. Pranešti ikiteisminio tyrimo įstaigoms,
-prokuratūrai ar teismams, jeigu baudžiamosiose bylose areštuotas
-bankrutuojančios įmonės turtas, ir proceso įstatymo nustatytais atvejais
-perimti turto arešto dokumentus. Pranešti antstolių kontoroms, kurioms yra
-pateikti vykdomieji dokumentai dėl išieškojimo iš šios įmonės ar dėl jos turto
-arešto;
+jeigu baudžiamosiose bylose pareikšti bankrutuojančios įmonės kreditorių
+civiliniai ieškiniai, ir proceso įstatymo nustatytais atvejais perimti
+nagrinėti visus su šiais ieškiniais susijusius dokumentus. Pranešti
+ikiteisminio tyrimo įstaigoms, prokuratūrai ar teismams, jeigu baudžiamosiose
+bylose areštuotas bankrutuojančios įmonės turtas, ir proceso įstatymo
+nustatytais atvejais perimti turto arešto dokumentus. Pranešti antstolių
+kontoroms, kurioms yra pateikti vykdomieji dokumentai dėl išieškojimo iš šios
+įmonės ar dėl jos turto arešto;
 5)
 nustatyti ne ilgesnį kaip 45 dienų laikotarpį nuo teismo nutarties iškelti
 bankroto bylą įsiteisėjimo dienos, per kurį kreditoriai turi teisę pareikšti
@@ -452,12 +451,12 @@ dienos, per kurį įmonės valdymo organai privalo perduoti administratoriui
 įmonės turtą pagal balansą, sudarytą nutarties iškelti bankroto bylą
 įsiteisėjimo dienos duomenimis, ir visus dokumentus;
 7) pagal
-administratoriaus pateiktą sąmatą patvirtinti lėšų sumą, kurią
-administratorius turi teisę naudoti bankrutuojančios įmonės administravimo
-išlaidoms apmokėti, kol kreditorių susirinkimas patvirtins
-administravimo išlaidų sąmatą. Administratorius šiame punkte nurodytą sąmatą
-turi pateikti ne vėliau kaip per 20 darbo dienų nuo nutarties iškelti bankroto
-bylą įsiteisėjimo dienos.
+administratoriaus pateiktą sąmatą patvirtinti lėšų sumą, kurią administratorius
+turi teisę naudoti bankrutuojančios įmonės administravimo išlaidoms
+apmokėti, kol kreditorių susirinkimas patvirtins administravimo
+išlaidų sąmatą. Administratorius šiame punkte nurodytą sąmatą turi pateikti ne
+vėliau kaip per 20 darbo dienų nuo nutarties iškelti bankroto bylą įsiteisėjimo
+dienos.
 5. Tais
 atvejais, kai bankroto bylą nagrinėjančiam teismui perduodami kreditoriaus
 civiliniai ieškiniai Baudžiamojo proceso kodekso nustatyta tvarka, laikoma, kad
@@ -501,18 +500,18 @@ už išmokų, susijusių su darbo santykiais, pavėluotą mokėjimą, skaičiavi
 Negali būti nustatoma priverstinė hipoteka. Įmonės kolektyvinės sutarties
 galiojimas ribojamas kreditorių susirinkimo nustatyta tvarka;
 4) jeigu per 30
-dienų nuo teismo nutarties iškelti bankroto bylą įsiteisėjimo dienos administratorius
-pranešė suinteresuotiems asmenims, kad įmonės sudarytų sutarčių, kurių vykdymo
-terminas dar nepasibaigė, nevykdys, šios sutartys (tarp jų nuomos, panaudos),
-išskyrus darbo sutartis ir sutartis, iš kurių kyla bankrutuojančios įmonės
-reikalavimo teisės, laikomos pasibaigusiomis, o dėl šios priežasties atsiradę
-reikalavimai yra tenkinami šio įstatymo 35 straipsnyje nustatyta tvarka. Jeigu
-įmonės valdymo organai administratoriui perdavė ne visus duomenis apie įmonės
-sudarytas sutartis, prisiimtus įsipareigojimus ir su įmonės sudarytomis
-sutartimis susijusius dokumentus, šiame punkte nustatytas pranešimo
-suinteresuotiems asmenims apie tokių sutarčių nevykdymą terminas pradedamas
-skaičiuoti nuo duomenų apie šias sutartis ar įsipareigojimus ir dokumentų gavimo
-dienos;
+dienų nuo teismo nutarties iškelti bankroto bylą įsiteisėjimo dienos
+administratorius pranešė suinteresuotiems asmenims, kad įmonės sudarytų
+sutarčių, kurių vykdymo terminas dar nepasibaigė, nevykdys, šios sutartys (tarp
+jų nuomos, panaudos), išskyrus darbo sutartis ir sutartis, iš kurių kyla
+bankrutuojančios įmonės reikalavimo teisės, laikomos pasibaigusiomis, o dėl šios
+priežasties atsiradę reikalavimai yra tenkinami šio įstatymo 35 straipsnyje
+nustatyta tvarka. Jeigu įmonės valdymo organai administratoriui perdavė ne
+visus duomenis apie įmonės sudarytas sutartis, prisiimtus įsipareigojimus ir su
+įmonės sudarytomis sutartimis susijusius dokumentus, šiame punkte nustatytas
+pranešimo suinteresuotiems asmenims apie tokių sutarčių nevykdymą terminas
+pradedamas skaičiuoti nuo duomenų apie šias sutartis ar įsipareigojimus ir
+dokumentų gavimo dienos;
 5)
 įmonė turi teisę verstis ūkine komercine veikla, jeigu ji mažina dėl bankroto
 patiriamus kreditorių nuostolius, ir iš šios veiklos gautas pajamas naudoti su
@@ -520,8 +519,8 @@ patiriamus kreditorių nuostolius, ir iš šios veiklos gautas pajamas naudoti s
 atsiranda mokesčių ir kitų privalomųjų įmokų įstatymuose numatytų apmokestinamų
 objektų, įmonė mokesčius ir kitas privalomąsias įmokas moka vadovaudamasi
 įstatymais. Jeigu dėl ūkinės komercinės veiklos atsiranda reikalavimai dėl
-neįvykdytų prievolių ir įsipareigojimų, jie yra tenkinami šio įstatymo 35
-straipsnyje nustatyta tvarka;
+neįvykdytų prievolių ir įsipareigojimų, jie yra tenkinami šio įstatymo 35 straipsnyje
+nustatyta tvarka;
 6) teismas kreditorių
 prašymu gali nustatyti įmonės ūkinės komercinės veiklos ir disponavimo
 įmonės turtu, kurį be teismo leidimo draudžiama parduoti, išnuomoti, įkeisti,
@@ -545,9 +544,9 @@ dienos finansinių ataskaitų rinkinio, informacijos apie įmonei teismuose
 iškeltas bylas ir išieškojimus ne ginčo tvarka, įkeistą turtą ir kitus
 įsipareigojimus kopijomis arba tą pačią dieną išsiunčia administratoriui
 nurodytus dokumentus registruotu laišku arba per kurjerius. Administratorius ne
-vėliau kaip kitą darbo dieną po nurodytų dokumentų gavimo dienos privalo atvykti
-į bankrutuojančios įmonės buveinę, nurodytą teismo nutartyje iškelti įmonei
-bankroto bylą, ir organizuoti įmonės turto bei jos dokumentų perėmimą ir
+vėliau kaip kitą darbo dieną po nurodytų dokumentų gavimo dienos privalo
+atvykti į bankrutuojančios įmonės buveinę, nurodytą teismo nutartyje iškelti
+įmonei bankroto bylą, ir organizuoti įmonės turto bei jos dokumentų perėmimą ir
 apsaugą. Jeigu administratorių, pateikusį įsiteisėjusios nutarties iškelti
 įmonei bankroto bylą nuorašą ir asmens tapatybę patvirtinantį dokumentą,
 atsisakoma įleisti į įmonės buveinę ir (ar) kitas įmonei nuosavybės teise ir
@@ -560,12 +559,11 @@ atvykti. Teismas arba teisėjas asmeniui, trukdžiusiam administratoriui atlikti
 skundas dėl nutarties iškelti bankroto bylą, paskirti, laikinai pavaduoti arba
 atstatydinti administratorių Lietuvos apeliaciniame teisme turi būti
 išnagrinėtas ne vėliau kaip per 14 dienų nuo bylos medžiagos gavimo Lietuvos
-apeliaciniame teisme dienos. Atsiliepimai į atskiruosius skundus gali būti
-paduoti per 7 darbo dienas nuo atskirojo skundo kopijos išsiuntimo
-dalyvaujantiems byloje asmenims dienos. Lietuvos apeliacinis teismas,
-panaikinęs nutartį, kuria atsisakyta kelti bankroto bylą, negali priimti nutarties
-ją iškelti. Lietuvos apeliacinio teismo nutartis yra galutinė ir kasacine
-tvarka neskundžiama.
+apeliaciniame teisme dienos. Atsiliepimai į atskiruosius skundus gali būti paduoti
+per 7 darbo dienas nuo atskirojo skundo kopijos išsiuntimo dalyvaujantiems
+byloje asmenims dienos. Lietuvos apeliacinis teismas, panaikinęs nutartį, kuria
+atsisakyta kelti bankroto bylą, negali priimti nutarties ją iškelti. Lietuvos
+apeliacinio teismo nutartis yra galutinė ir kasacine tvarka neskundžiama.
 9. Teismas turi teisę priimti
 tvirtinti kreditorių reikalavimus, kurie buvo pateikti pažeidus šio straipsnio
 4 dalies 5 punkte nustatytus terminus, jeigu termino praleidimo priežastis
@@ -582,24 +580,24 @@ sąskaitą teismo nustatytą sumą. Ši suma negali būti didesnė kaip dešimt
 tūkstančių litų. Jeigu nurodytas asmuo teismo nustatytu laiku įmoka teismo
 nustatytą sumą, bankroto byla gali būti keliama ir nagrinėjama supaprastinto
 bankroto proceso tvarka. Įmokėta į teismo depozitinę sąskaitą pinigų suma yra
-naudojama teisėjo, nagrinėjančio bankroto bylą, nurodymu teismo ir administravimo
-išlaidoms apmokėti.
+naudojama teisėjo, nagrinėjančio bankroto bylą, nurodymu teismo ir
+administravimo išlaidoms apmokėti.
 11.
 Kreditorius, įmokėjęs pagal šio straipsnio 10 dalies nuostatas numatytą sumą,
 turi teisę kreiptis į teismą, prašydamas priteisti įmokėtą sumą iš įmonės
-vadovo, savininko (savininkų) dėl to, kad šis (šie) įmonei tapus nemokia nepateikė
-pareiškimo teismui dėl bankroto bylos iškėlimo įmonei. Įmonės vadovas,
-savininkas (savininkai) kreditoriui atsako solidariai.
+vadovo, savininko (savininkų) dėl to, kad šis (šie) įmonei tapus nemokia
+nepateikė pareiškimo teismui dėl bankroto bylos iškėlimo įmonei. Įmonės
+vadovas, savininkas (savininkai) kreditoriui atsako solidariai.
 12. Kai
 kreditorius pareiškimą teikia dėl neįvykdytų reikalavimų, susijusių su darbo
-santykiais, reikalavimų atlyginti žalą dėl suluošinimo ar kitokio kūno
-sužalojimo, susirgimo profesine liga arba dėl mirties nuo nelaimingo atsitikimo
-darbe ir teismas daro pakankamai pagrįstą prielaidą, kad įmonė neturi turto ar
-jo nepakanka teismo ir administravimo išlaidoms apmokėti, bankroto byla keliama
-ir nagrinėjama supaprastinto bankroto proceso tvarka. Teismas nustato teismo ir
+santykiais, reikalavimų atlyginti žalą dėl suluošinimo ar kitokio kūno sužalojimo,
+susirgimo profesine liga arba dėl mirties nuo nelaimingo atsitikimo darbe ir
+teismas daro pakankamai pagrįstą prielaidą, kad įmonė neturi turto ar jo
+nepakanka teismo ir administravimo išlaidoms apmokėti, bankroto byla keliama ir
+nagrinėjama supaprastinto bankroto proceso tvarka. Teismas nustato teismo ir
 administravimo išlaidų sumą, kuri negali būti didesnė negu šio straipsnio 10
-dalyje nustatyta suma. Dėl šios sumos išieškojimo iš šio straipsnio 11 dalyje nurodytų
-asmenų į teismą kreipiasi administratorius.
+dalyje nustatyta suma. Dėl šios sumos išieškojimo iš šio straipsnio 11 dalyje
+nurodytų asmenų į teismą kreipiasi administratorius.
 13. Nutartis
 iškelti bankroto bylą ar atsisakyti ją kelti, priimta rašytinio proceso tvarka,
 įsiteisėja per 10 dienų nuo jos priėmimo dienos, jeigu ji nebuvo apskųsta.
@@ -613,16 +611,16 @@ trukdė procedūroms. Teismas informaciją apie tai, kad asmeniui apribota teis�
 šioje dalyje nurodytas pareigas, ne vėliau kaip kitą darbo dieną nuo sprendimo
 (nutarties) apriboti šią teisę įsiteisėjimo dienos turi pateikti šio įstatymo
 11 straipsnio 10 dalyje nurodytai Vyriausybės įgaliotai institucijai. Ši
-institucija turi sudaryti fizinių asmenų, kuriems draudžiama dėl šioje dalyje nurodytos
-priežasties eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigas ar
-būti kolegialaus valdymo organo nariu, sąrašą. Į šį sąrašą asmenys įrašomi ne
-vėliau kaip per 2 darbo dienas nuo teismo informacijos gavimo dienos. Šiame
-sąraše turi būti nurodyti tokie duomenys: fizinio asmens vardas, pavardė,
-teismo sprendimo (nutarties) priėmimo data, terminas, per kurį šis asmuo neturi
-teisės eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigų ar būti
-kolegialaus valdymo organo nariu. Šis sąrašas turi būti skelbiamas viešai šio
-įstatymo 11 straipsnio 10 dalyje nurodytos Vyriausybės įgaliotos institucijos
-interneto svetainėje.
+institucija turi sudaryti fizinių asmenų, kuriems draudžiama dėl šioje dalyje
+nurodytos priežasties eiti viešojo ir (ar) privataus juridinio asmens vadovo
+pareigas ar būti kolegialaus valdymo organo nariu, sąrašą. Į šį sąrašą asmenys
+įrašomi ne vėliau kaip per 2 darbo dienas nuo teismo informacijos gavimo
+dienos. Šiame sąraše turi būti nurodyti tokie duomenys: fizinio asmens vardas,
+pavardė, teismo sprendimo (nutarties) priėmimo data, terminas, per kurį šis
+asmuo neturi teisės eiti viešojo ir (ar) privataus juridinio asmens vadovo
+pareigų ar būti kolegialaus valdymo organo nariu. Šis sąrašas turi būti skelbiamas
+viešai šio įstatymo 11 straipsnio 10 dalyje nurodytos Vyriausybės įgaliotos
+institucijos interneto svetainėje.
 Straipsnio pakeitimai:
 [Nr. IX-1200](../../pakeitimai/2002/IX-1200.md), 2002-11-19, Žin., 2002, Nr. 116-5193 (2002-12-06)
 [Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28, Žin., 2003, Nr. 17-708 (2003-02-19)
@@ -653,9 +651,9 @@ paslaugas, negali atlikti įmonių bankroto procedūrų nuo nurodytos teisės
 netekimo dienos.
 2.
 Asmuo, pateikdamas pareiškimą teismui dėl bankroto bylos iškėlimo įmonei,
-pasiūlo teismui administratoriaus kandidatūrą. Tuo atveju, kai pareiškimą
-teismui dėl bankroto bylos iškėlimo įmonei teikia įmonės darbuotojai ir jie
-nepasiūlo administratoriaus kandidatūros, administratoriaus kandidatūrą
+pasiūlo teismui administratoriaus kandidatūrą. Tuo atveju, kai
+pareiškimą teismui dėl bankroto bylos iškėlimo įmonei teikia įmonės darbuotojai
+ir jie nepasiūlo administratoriaus kandidatūros, administratoriaus kandidatūrą
 Vyriausybės nustatyta tvarka turi pasiūlyti šio straipsnio 10 dalyje nurodyta
 Vyriausybės įgaliota institucija. Administratoriaus kandidatūrą gali
 pasiūlyti ir kiti šio įstatymo 5 straipsnyje išvardyti asmenys. Teismas
@@ -667,17 +665,17 @@ Vyriausybės nustatyta tvarka privalo suderinti su šio straipsnio 10 dalyje
 nurodyta Vyriausybės įgaliota institucija. Administratoriaus – fizinio asmens
 mirties atveju kito skiriamo administratoriaus kandidatūrą ne vėliau kaip per 3
 darbo dienas nuo sužinojimo apie administratoriaus mirtį dienos teismui pasiūlo
-šio straipsnio 10 dalyje nurodyta Vyriausybės įgaliota institucija, kurios
-atstovai ir įmonės kreditorių susirinkimo pirmininkas, jeigu jis išrinktas,
-dalyvauja naujam paskirtam administratoriui perimant įmonės turtą ir
-dokumentus. Šiuo atveju teismas priima nutartį dėl administratoriaus paskyrimo
-ne vėliau kaip per 3 darbo dienas nuo Vyriausybės įgaliotos institucijos
-pasiūlymo gavimo dienos ir ši teismo nutartis įsiteisėja jos priėmimo dieną.
+šio straipsnio 10 dalyje nurodyta Vyriausybės įgaliota institucija, kurios atstovai
+ir įmonės kreditorių susirinkimo pirmininkas, jeigu jis išrinktas, dalyvauja
+naujam paskirtam administratoriui perimant įmonės turtą ir dokumentus. Šiuo
+atveju teismas priima nutartį dėl administratoriaus paskyrimo ne vėliau kaip
+per 3 darbo dienas nuo Vyriausybės įgaliotos institucijos pasiūlymo gavimo
+dienos ir ši teismo nutartis įsiteisėja jos priėmimo dieną.
 3.
 Administratorius:
 1)
-teisės aktų nustatyta tvarka juridinių asmenų registrui pateikia duomenų ir dokumentų
-pakeitimus apie bankrutuojančią įmonę;
+teisės aktų nustatyta tvarka juridinių asmenų registrui pateikia duomenų ir
+dokumentų pakeitimus apie bankrutuojančią įmonę;
 2)
 perduoda šio straipsnio 10 dalyje nurodytai Vyriausybės įgaliotai institucijai
 duomenis apie įmonės bankroto procesą;
@@ -694,8 +692,8 @@ susirinkimo sprendimas pradėti bankroto procesą ne teismo tvarka;
 6)
 vadovauja bankrutuojančios įmonės ūkinei komercinei veiklai;
 7)
-sudaro terminuotas įmonės turto nuomos sutartis, kuriose nuomos sutarties
-pabaigos diena turi būti šio turto pardavimo, perdavimo ar grąžinimo diena;
+sudaro terminuotas įmonės turto nuomos sutartis, kuriose nuomos sutarties pabaigos
+diena turi būti šio turto pardavimo, perdavimo ar grąžinimo diena;
 8)
 ne vėliau kaip per 6 mėnesius nuo dokumentų apie įmonės sandorių sudarymą
 gavimo dienos patikrina bankrutuojančios įmonės sandorius, sudarytus per ne
@@ -712,15 +710,15 @@ laikotarpiui;
 arba įgalioja kitą asmenį atstovauti bankrutuojančiai įmonei teisme, kreditorių
 susirinkime ir sudarant sandorius, kai bankrutuojanti įmonė tęsia ūkinę
 komercinę veiklą;
-10) pagal
-kreditorių pareikštus reikalavimus, patikslintus pagal įmonės apskaitos
-dokumentus, sudaro šių įmonės kreditorių bei jų reikalavimų sąrašą ir ne vėliau
-kaip per mėnesį nuo teismo nustatyto termino, iki kada kreditoriai turi teisę
-pareikšti savo reikalavimus, pabaigos pateikia jį teismui tvirtinti, kreditorių
-susirinkime ir teisme ginčija nepagrįstus kreditorių reikalavimus. Teismas
-administratoriaus prašymu gali pratęsti šiame punkte nurodytą terminą;
-11) priima ir atleidžia
-darbuotojus Darbo kodekso ir šio įstatymo nustatyta tvarka;
+10) pagal kreditorių
+pareikštus reikalavimus, patikslintus pagal įmonės apskaitos dokumentus, sudaro
+šių įmonės kreditorių bei jų reikalavimų sąrašą ir ne vėliau kaip per mėnesį
+nuo teismo nustatyto termino, iki kada kreditoriai turi teisę pareikšti savo
+reikalavimus, pabaigos pateikia jį teismui tvirtinti, kreditorių susirinkime ir
+teisme ginčija nepagrįstus kreditorių reikalavimus. Teismas administratoriaus
+prašymu gali pratęsti šiame punkte nurodytą terminą;
+11) priima ir
+atleidžia darbuotojus Darbo kodekso ir šio įstatymo nustatyta tvarka;
 12) teisės aktų
 nustatyta tvarka pateikia dokumentus Garantinio fondo administratoriui
 dėl Garantinio fondo lėšų skyrimo darbuotojų reikalavimams, susijusiems su
@@ -742,13 +740,13 @@ institucijai, Lietuvos statistikos departamentui (pagal šio departamento
 nustatytas ataskaitų formas), teismui, taip pat kreditorių susirinkimo
 nustatyta tvarka kreditoriams, savininkui (savininkams);
 16) organizuoja
-ir kontroliuoja pajamų, gautų valdant, naudojant ir disponuojant bankrutuojančios
-įmonės turtu, ir sąnaudų apskaitą, taip pat įmonės bankroto proceso metu teisės
-aktų nustatyta tvarka sudaro ir teikia metines finansines ataskaitas (balansą
-ir pelno (nuostolių) ataskaitą). Tais atvejais, kai įmonė nėra pateikusi
-mokesčių deklaracijų ir kitų dokumentų, administratorius privalo suteikti
-galimybę atitinkamoms institucijoms atlikti dokumentų patikrinimus ir revizijas
-duomenims, teiktiniems nepateiktose mokesčių deklaracijose ar kituose
+ir kontroliuoja pajamų, gautų valdant, naudojant ir disponuojant
+bankrutuojančios įmonės turtu, ir sąnaudų apskaitą, taip pat įmonės bankroto
+proceso metu teisės aktų nustatyta tvarka sudaro ir teikia metines finansines
+ataskaitas (balansą ir pelno (nuostolių) ataskaitą). Tais atvejais, kai įmonė
+nėra pateikusi mokesčių deklaracijų ir kitų dokumentų, administratorius privalo
+suteikti galimybę atitinkamoms institucijoms atlikti dokumentų patikrinimus ir
+revizijas duomenims, teiktiniems nepateiktose mokesčių deklaracijose ar kituose
 dokumentuose, nustatyti;
 17) šaukia
 kreditorių susirinkimus;
@@ -760,12 +758,12 @@ gauti iš Valstybinės mokesčių inspekcijos, Valstybinio socialinio draudimo
 fondo administravimo įstaigų, Lietuvos statistikos departamento, valstybės
 įmonės Registrų centro bei kitų fizinių ir juridinių asmenų, tarp jų iš bankų
 ir kitų kredito įstaigų, finansų ir draudimo įmonių, teisės aktų nustatyta
-tvarka reikalingus duomenis apie jo administruojamos bankrutuojančios ar bankrutavusios
-įmonės vykdytą ir vykdomą veiklą, buvusius ir esamus darbuotojus, turėtą ir
-turimą turtą ir pan., taip pat iš šiame punkte nurodytų asmenų gauti šios
-įmonės dokumentų, teiktų ataskaitų, informacijos, tikrinimo aktų ir pan.
-nuorašus. Tais atvejais, kai įmonė yra neribotos civilinės atsakomybės, turi
-teisę neatlygintinai gauti duomenis iš institucijų, kurios teisės aktų
+tvarka reikalingus duomenis apie jo administruojamos bankrutuojančios ar
+bankrutavusios įmonės vykdytą ir vykdomą veiklą, buvusius ir esamus
+darbuotojus, turėtą ir turimą turtą ir pan., taip pat iš šiame punkte nurodytų
+asmenų gauti šios įmonės dokumentų, teiktų ataskaitų, informacijos, tikrinimo
+aktų ir pan. nuorašus. Tais atvejais, kai įmonė yra neribotos civilinės atsakomybės,
+turi teisę neatlygintinai gauti duomenis iš institucijų, kurios teisės aktų
 nustatyta tvarka registruoja turtą (vertybinius popierius), apie jos savininko
 (savininkų) vardu registruotą turtą (vertybinius popierius), iš bankų, kitų
 kredito įstaigų ir draudimo įmonių – apie jų turimas arba priklausančias gauti
@@ -787,11 +785,11 @@ kurios pagal mokesčių įstatymuose nustatytas mokesčio permokos (skirtumo)
 įskaitymo nuostatas pateiktas prašymas įskaityti priešpriešinius vienarūšius
 reikalavimus;
 24)
-pateikia prašymą teismui (teismams) dėl jo atstatydinimo iš visų jo administruojamų
-įmonių administratoriaus pareigų ne vėliau kaip kitą darbo dieną po tos dienos,
-kai sužinojo apie teisės teikti įmonių bankroto administravimo paslaugas
-netekimą. Tą pačią dieną šio prašymo kopiją pateikia visiems jo administruojamų
-įmonių kreditorių susirinkimo pirmininkams;
+pateikia prašymą teismui (teismams) dėl jo atstatydinimo iš visų jo
+administruojamų įmonių administratoriaus pareigų ne vėliau kaip kitą darbo
+dieną po tos dienos, kai sužinojo apie teisės teikti įmonių bankroto
+administravimo paslaugas netekimą. Tą pačią dieną šio prašymo kopiją pateikia
+visiems jo administruojamų įmonių kreditorių susirinkimo pirmininkams;
 25) teikia tvirtinti savo veiklos
 ataskaitą pirmajam kreditorių susirinkimui ir kreditorių susirinkimui
 pareikalavus – kitas savo veiklos ataskaitas. Pirmajam kreditorių susirinkimui
@@ -820,17 +818,17 @@ teisės aktus neturi teisės būti vadovu, įmonės ar šios įmonės patronuoja
 arba dukterinės įmonės savininkas, jos valdymo organų narys, vadovas, jo
 pavaduotojai (direktoriai), vyriausiasis buhalteris (buhalteris), įmonės
 apskaitos struktūrinio padalinio vadovas, akcininkas, nuosavybės teise turintis
-arba turėjęs per paskutiniuosius 36 mėnesius iki bankroto bylos iškėlimo
-daugiau kaip 10 procentų bankrutuojančios ir bankrutavusios įmonės arba šios
-įmonės patronuojančios ar dukterinės įmonės akcijų. Šie apribojimai taikomi ir
-šioje dalyje nurodytiems asmenims, kurie dirbo bankrutuojančioje ir
-bankrutavusioje įmonėje ir buvo atleisti iš pareigų per paskutinius 36 mėnesius
-iki bankroto bylos iškėlimo. Administratorius negali turėti teisinio
-suinteresuotumo bylos baigtimi. Juridinio asmens, turinčio teisę teikti
-bankroto administravimo paslaugas, vadovui, jo pavaduotojams (direktoriams),
-vyriausiajam buhalteriui (buhalteriui), įmonės apskaitos struktūrinio padalinio
-vadovui, juridinio asmens organo nariams, juridinio asmens dalyviams taikomi
-šioje dalyje administratoriui nustatyti apribojimai.
+arba turėjęs per paskutiniuosius 36 mėnesius iki bankroto bylos iškėlimo daugiau
+kaip 10 procentų bankrutuojančios ir bankrutavusios įmonės arba šios įmonės
+patronuojančios ar dukterinės įmonės akcijų. Šie apribojimai taikomi ir šioje
+dalyje nurodytiems asmenims, kurie dirbo bankrutuojančioje ir bankrutavusioje
+įmonėje ir buvo atleisti iš pareigų per paskutinius 36 mėnesius iki bankroto
+bylos iškėlimo. Administratorius negali turėti teisinio suinteresuotumo bylos
+baigtimi. Juridinio asmens, turinčio teisę teikti bankroto administravimo
+paslaugas, vadovui, jo pavaduotojams (direktoriams), vyriausiajam buhalteriui
+(buhalteriui), įmonės apskaitos struktūrinio padalinio vadovui, juridinio
+asmens organo nariams, juridinio asmens dalyviams taikomi šioje dalyje
+administratoriui nustatyti apribojimai.
 5.
 Kreditorių susirinkimas įgalioja kreditorių susirinkimo pirmininką įmonės vardu
 sudaryti su administratoriumi pavedimo sutartį.
@@ -858,13 +856,13 @@ administratoriaus atstatydinimo ir, jeigu administratorius atstatydinamas, šio
 įstatymo nustatyta tvarka paskiria kitą administratorių. Teismas netenkina
 prašymo dėl administratoriaus atstatydinimo, jeigu nustato, kad kreditorių
 susirinkimo (komiteto) sprendimas atstatydinti administratorių buvo priimtas
-pažeidžiant įstatyme nustatytą kreditorių susirinkimo (komiteto) sprendimų priėmimo
-tvarką, ar prašymą dėl administratoriaus pakeitimo pateikęs kreditorius
-(kreditoriai) neatitinka šio įstatymo 21 straipsnio 2 dalies 4 punkte
-nustatytos sąlygos arba jeigu patenkinus prašymą būtų pažeisti kreditorių
-susirinkimo (komiteto) sprendimui nepritarusių, kreditorių susirinkime
-(komitete) nedalyvavusių ar prašymo neteikusių kreditorių interesai ar viešasis
-interesas. Kreditoriaus prašymu teismas gali pripažinti nutartį dėl
+pažeidžiant įstatyme nustatytą kreditorių susirinkimo (komiteto) sprendimų
+priėmimo tvarką, ar prašymą dėl administratoriaus pakeitimo pateikęs
+kreditorius (kreditoriai) neatitinka šio įstatymo 21 straipsnio 2 dalies 4
+punkte nustatytos sąlygos arba jeigu patenkinus prašymą būtų pažeisti
+kreditorių susirinkimo (komiteto) sprendimui nepritarusių, kreditorių
+susirinkime (komitete) nedalyvavusių ar prašymo neteikusių kreditorių interesai
+ar viešasis interesas. Kreditoriaus prašymu teismas gali pripažinti nutartį dėl
 administratoriaus atstatydinimo ir naujo administratoriaus paskyrimo skubiai
 vykdytina;
 3)
@@ -877,8 +875,8 @@ kitų šaltinių teismas gauna informaciją, kad administratorius neteko teisės
 teikti įmonių bankroto administravimo paslaugas. Teismas ne vėliau kaip per 15
 dienų nuo informacijos gavimo dienos priima nutartį dėl administratoriaus
 atstatydinimo iš visų jo administruojamų įmonių, į kurias šis teismas jį buvo
-paskyręs, ir šio įstatymo nustatyta tvarka paskiria kitą (kitus) administratorių
-(administratorius).
+paskyręs, ir šio įstatymo nustatyta tvarka paskiria kitą (kitus)
+administratorių (administratorius).
  9.
 Teismas, atstatydinęs administratorių ir paskyręs kitą administratorių, nurodo
 terminą, per kurį buvęs administratorius privalo perduoti naujai paskirtam
@@ -909,11 +907,10 @@ Administratoriaus profesinė civilinė atsakomybė už atliekant bankrutuojanči
 bankrutavusių įmonių bankroto procedūras fiziniams ar juridiniams asmenims
 padarytą žalą draudžiama privalomuoju draudimu.
 14.
-Administratoriaus profesinės civilinės atsakomybės privalomojo draudimo
-objektas yra administratoriaus civilinė atsakomybė už draudimo sutarties
-galiojimo metu administratoriaus ir (ar) jo darbuotojų neteisėtais
-veiksmais, atliekant bankrutuojančių ir bankrutavusių įmonių bankroto procedūras,
-padarytą žalą.
+Administratoriaus profesinės civilinės atsakomybės privalomojo draudimo objektas
+yra administratoriaus civilinė atsakomybė už draudimo sutarties galiojimo metu
+administratoriaus ir (ar) jo darbuotojų neteisėtais veiksmais, atliekant
+bankrutuojančių ir bankrutavusių įmonių bankroto procedūras, padarytą žalą.
 15.
 Draudžiamuoju įvykiu laikomi draudimo sutarties galiojimo metu
 administratoriaus ir (ar) jo darbuotojų atlikti neteisėti veiksmai
@@ -923,16 +920,16 @@ atsakomybei, ir reikalavimo, kuris atitinka administratoriaus profesinės
 civilinės atsakomybės privalomojo draudimo taisyklėse numatytas sąlygas,
 atlyginti žalą pateikimas.
 16.
-Administratorius profesinės civilinės atsakomybės privalomuoju draudimu
-draudžiamas sudarant administratoriaus profesinės civilinės atsakomybės
-draudimo sutartį. Administratoriaus profesinės civilinės atsakomybės
-privalomojo draudimo draudėjas yra administratorius. Administratoriaus profesinės
-civilinės atsakomybės privalomojo draudimo minimali draudimo suma yra 200 000
-litų vienam draudžiamajam įvykiui ir 500 000 litų visiems draudžiamiesiems
-įvykiams per metus. Dėl draudžiamojo įvykio išmokėjus
-draudimo išmoką ir sumažėjus šio straipsnio nustatytai minimaliai draudimo
-sumai, administratorius privalo per vieną mėnesį apsidrausti civilinę
-atsakomybę, kad būtų atkurta privalomoji minimali draudimo suma.
+Administratorius profesinės civilinės atsakomybės privalomuoju draudimu draudžiamas
+sudarant administratoriaus profesinės civilinės atsakomybės draudimo sutartį.
+Administratoriaus profesinės civilinės atsakomybės privalomojo draudimo
+draudėjas yra administratorius. Administratoriaus profesinės civilinės
+atsakomybės privalomojo draudimo minimali draudimo suma yra 200 000 litų vienam
+draudžiamajam įvykiui ir 500 000 litų visiems draudžiamiesiems įvykiams per
+metus. Dėl draudžiamojo įvykio išmokėjus draudimo
+išmoką ir sumažėjus šio straipsnio nustatytai minimaliai draudimo sumai, administratorius
+privalo per vieną mėnesį apsidrausti civilinę atsakomybę, kad būtų atkurta
+privalomoji minimali draudimo suma.
 17.
 Administratorius gali pats papildomai draustis administratoriaus profesinės
 civilinės atsakomybės draudimu už vykdant bankrutuojančių ir bankrutavusių
@@ -959,10 +956,11 @@ draudimo sumos neviršijančią draudimo išmoką. Jeigu draudimo išmokos nepak
 visai žalai atlyginti, žalą padaręs administratorius atlygina faktinės žalos
 dydžio ir draudimo išmokos skirtumą.
 Straipsnio pakeitimai:
-Nr. IX-665,
-2001-12-17, Žin., 2001, Nr. 110-3991 (2001-12-29)
+Nr. IX-665, 2001-12-17,
+Žin., 2001, Nr. 110-3991 (2001-12-29)
 [Nr. IX-1200](../../pakeitimai/2002/IX-1200.md), 2002-11-19, Žin., 2002, Nr. 116-5193 (2002-12-06)
-[Nr. IX-1272](../../pakeitimai/2002/IX-1272.md), 2002-12-10, Žin., 2002, Nr. 124-5627 (2002-12-27)
+[Nr. IX-1272](../../pakeitimai/2002/IX-1272.md), 2002-12-10,
+Žin., 2002, Nr. 124-5627 (2002-12-27)
 [Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28, Žin., 2003, Nr. 17-708 (2003-02-19)
 [Nr. X-1557](../../pakeitimai/2008/X-1557.md), 2008-05-22, Žin., 2008, Nr. 65-2456 (2008-06-07)
 [Nr. XI-1087](../../pakeitimai/2010/XI-1087.md), 2010-11-04, Žin., 2010, Nr. 137-6988 (2010-11-23)
@@ -1045,18 +1043,18 @@ asmuo yra ūkinė bendrija), turėtų bankroto administratoriaus pažymėjimą.
 
 113 straipsnis. Kvalifikacijos egzaminas
 Kvalifikacijos
-egzaminą – fizinio asmens, siekiančio įgyti teisę teikti įmonių bankroto
-administravimo paslaugas ar teisę dirbti administratoriaus padėjėju, žinių
-patikrinimą – rengia Bankroto ir restruktūrizavimo administratorių atestavimo
-komisija (toliau – Komisija). Kvalifikacijos egzaminas rengiamas pagal
-Komisijos patvirtintas administratorių ir administratorių padėjėjų atestavimo
-programas. Fizinis asmuo, neišlaikęs kvalifikacijos egzamino arba neatvykęs jo
-laikyti, gali jį dar kartą laikyti ne anksčiau kaip po 3 mėnesių. Fizinis
-asmuo, dėl pateisinamų priežasčių (ligos ar kitų dokumentais įrodomų faktų ir
-aplinkybių, kurių fizinis asmuo negalėjo numatyti) neatvykęs laikyti egzamino,
-pateikęs paaiškinimą apie nedalyvavimo egzamine priežastis ir prašymą leisti
-laikyti egzaminą, gali laikyti egzaminą anksčiau negu nustatytas 3 mėnesių
-terminas. Kvalifikacijos egzamino perlaikymų skaičius neribojamas.
+egzaminą – fizinio asmens, siekiančio įgyti teisę teikti įmonių bankroto administravimo
+paslaugas ar teisę dirbti administratoriaus padėjėju, žinių patikrinimą –
+rengia Bankroto ir restruktūrizavimo administratorių atestavimo komisija
+(toliau – Komisija). Kvalifikacijos egzaminas rengiamas pagal Komisijos
+patvirtintas administratorių ir administratorių padėjėjų atestavimo programas.
+Fizinis asmuo, neišlaikęs kvalifikacijos egzamino arba neatvykęs jo laikyti,
+gali jį dar kartą laikyti ne anksčiau kaip po 3 mėnesių. Fizinis asmuo, dėl
+pateisinamų priežasčių (ligos ar kitų dokumentais įrodomų faktų ir aplinkybių,
+kurių fizinis asmuo negalėjo numatyti) neatvykęs laikyti egzamino, pateikęs
+paaiškinimą apie nedalyvavimo egzamine priežastis ir prašymą leisti laikyti
+egzaminą, gali laikyti egzaminą anksčiau negu nustatytas 3 mėnesių terminas. Kvalifikacijos
+egzamino perlaikymų skaičius neribojamas.
 
 114 straipsnis. Komisija
 1.
@@ -1078,8 +1076,8 @@ Komisijos personalinę sudėtį tvirtina ūkio ministras. Komisija sudaroma
 penkeriems metams. Komisija sudaroma ir veikia Vyriausybės ar jos įgaliotos
 institucijos nustatyta tvarka.
 4.
-Komisija turi teisę gauti iš valstybės ir savivaldybių institucijų dokumentus ir
-kitą informaciją, susijusią su savo funkcijų įgyvendinimu.
+Komisija turi teisę gauti iš valstybės ir savivaldybių institucijų dokumentus
+ir kitą informaciją, susijusią su savo funkcijų įgyvendinimu.
 
 115 straipsnis. Bankroto
 administratoriaus pažymėjimo ir bankroto administratoriaus padėjėjo pažymėjimo
@@ -1088,9 +1086,9 @@ išdavimas ir jų galiojimo panaikinimas
 administratoriaus pažymėjimas ir bankroto administratoriaus padėjėjo
 pažymėjimas išduodami Lietuvos Respublikos, kitos Europos Sąjungos valstybės
 narės ar Europos ekonominės erdvės valstybės (toliau – valstybė narė)
-piliečiui, kitam fiziniam asmeniui, kuris naudojasi Europos Sąjungos teisės aktuose
-jam suteiktomis judėjimo valstybėse narėse teisėmis, atitinkančiam šio įstatymo
-112 straipsnio 1 ar 2 dalies reikalavimus. Bankroto
+piliečiui, kitam fiziniam asmeniui, kuris naudojasi Europos Sąjungos teisės
+aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, atitinkančiam šio
+įstatymo 112 straipsnio 1 ar 2 dalies reikalavimus. Bankroto
 administratoriaus pažymėjimu patvirtinama asmens, kaip bankroto
 administratoriaus, kvalifikacija. Bankroto administratoriaus padėjėjo
 pažymėjimas suteikia teisę dirbti administratoriaus padėjėju.
@@ -1113,8 +1111,8 @@ administratoriaus pažymėjimo galiojimas panaikinamas, kai:
 1) to prašo pats
 administratorius;
 2) paaiškėja,
-kad bankroto administratoriaus pažymėjimui gauti buvo pateikti neteisingi duomenys;
-
+kad bankroto administratoriaus pažymėjimui gauti buvo pateikti neteisingi
+duomenys;
 3) administratorius
 nuobaudos už šio įstatymo 117 straipsnio 1 dalyje nurodytus
 pažeidimus galiojimo laikotarpiu pakartotinai padaro šio įstatymo 117 straipsnio
@@ -1176,8 +1174,8 @@ straipsnio 10 dalyje nurodyta Vyriausybės įgaliota institucija šio straipsnio
 dalyje nurodytus asmenis išbraukia iš Sąrašo, kai:
 1) to prašo pats
 juridinis ar fizinis asmuo;
-2) panaikinamas fizinio
-asmens bankroto administratoriaus pažymėjimo galiojimas;
+2) panaikinamas
+fizinio asmens bankroto administratoriaus pažymėjimo galiojimas;
 3) juridiniam
 asmeniui iškeliama bankroto byla ar bankroto procedūros vykdomos ne teismo
 tvarka, iškeliama restruktūrizavimo byla ar jis yra likviduojamas;
@@ -1243,8 +1241,8 @@ institucijų išduotus vykdomuosius dokumentus.
 Jei įmonė negali ir negalės atsiskaityti su kreditoriumi (kreditoriais), įmonės
 vadovas, savininkas (savininkai), numatę siekti kreditorių sutikimo, kad
 bankroto procesas vyktų ne teismo tvarka, siūlymą bankroto procedūras vykdyti
-ne teismo tvarka privalo pranešti raštu kiekvienam kreditoriui, kartu nurodydami
-kreditorių susirinkimo datą ir vietą.
+ne teismo tvarka privalo pranešti raštu kiekvienam kreditoriui, kartu
+nurodydami kreditorių susirinkimo datą ir vietą.
 3. Kreditorių
 susirinkimas šaukiamas ne vėliau kaip per 20 dienų nuo šio straipsnio 2 dalyje
 nurodyto siūlymo išsiuntimo kreditoriams dienos.
@@ -1282,12 +1280,13 @@ teisme tvarkos ir sąlygų.
 Administratorius per 3 darbo dienas nuo kreditorių susirinkimo, kuriame
 kreditoriai nutarė įmonės bankroto procedūras vykdyti ne teismo tvarka, dienos
 raštu įspėja įmonės darbuotojus apie būsimą darbo sutarties nutraukimą ir po 15
-darbo dienų nuo tokio įspėjimo nutraukia su jais darbo sutartis. Apie būsimą darbuotojų
-atleidimą administratorius ne vėliau kaip per 3 darbo dienas nuo šioje dalyje
-nurodyto kreditorių susirinkimo dienos praneša teritorinei darbo biržai,
-savivaldybės institucijai ir įmonės darbuotojų atstovams. Atleistam darbuotojui
-išmokama šio įstatymo 19 straipsnio 2 dalyje nustatyto dydžio išeitinė išmoka,
-su juo atsiskaitoma šio įstatymo 35 straipsnyje nustatyta tvarka.
+darbo dienų nuo tokio įspėjimo nutraukia su jais darbo sutartis. Apie būsimą
+darbuotojų atleidimą administratorius ne vėliau kaip per 3 darbo dienas nuo
+šioje dalyje nurodyto kreditorių susirinkimo dienos praneša teritorinei darbo
+biržai, savivaldybės institucijai ir įmonės darbuotojų atstovams. Atleistam
+darbuotojui išmokama šio įstatymo 19 straipsnio 2 dalyje nustatyto dydžio
+išeitinė išmoka, su juo atsiskaitoma šio įstatymo 35 straipsnyje nustatyta
+tvarka.
 5.
 Kai bankroto procesas vyksta ne teismo tvarka, atsiranda šio įstatymo 10
 straipsnio
@@ -1340,9 +1339,9 @@ pavesti atlikti įmonės administratoriui.
 Pavedimo sutartis su administratoriumi nesudaroma. Įsiteisėjusi teismo nutartis
 taikyti įmonei supaprastintą bankroto procesą yra pagrindas administratoriui
 atlikti įmonės bankroto procedūras. Administravimo išlaidų sąmatą ir
-administravimo išlaidoms skirtų lėšų naudojimo tvarką tvirtina ir keičia
-teismas. Teismas taip pat tvirtina įmonės bankroto proceso metu sudarytas
-metines finansines ataskaitas (balansą ir pelno (nuostolių) ataskaitą).
+administravimo išlaidoms skirtų lėšų naudojimo tvarką tvirtina ir keičia teismas.
+Teismas taip pat tvirtina įmonės bankroto proceso metu sudarytas metines
+finansines ataskaitas (balansą ir pelno (nuostolių) ataskaitą).
 5.
 Pardavus turtą ir reikalavimų teises gautos lėšos skiriamos teismo ir
 administravimo išlaidoms. Jeigu pradėjus supaprastintą bankroto procesą
@@ -1476,9 +1475,8 @@ teismo nutarties iškelti bankroto bylą įsiteisėjimo dienos perduodami bankro
 bylą nagrinėjančiam teismui ir apie tai pranešama turto saugotojui.
 3.
 Klausimus, susijusius su šio straipsnio 1 ir 2 dalyse nurodyto turto areštu,
-sprendžia bankroto bylą nagrinėjantis teismas. Turto saugotojas iki turto
-arešto panaikinimo turi visas su šio turto apsauga susijusias teises ir
-pareigas.
+sprendžia bankroto bylą nagrinėjantis teismas. Turto saugotojas iki turto arešto
+panaikinimo turi visas su šio turto apsauga susijusias teises ir pareigas.
 Straipsnio pakeitimai:
 [Nr. IX-1463](../../pakeitimai/2003/IX-1463.md), 2003-04-03, Žin., 2003, Nr. 38-1708 (2003-04-24)
 [Nr. X-1557](../../pakeitimai/2008/X-1557.md), 2008-05-22, Žin., 2008, Nr. 65-2456 (2008-06-07)
@@ -1505,7 +1503,8 @@ Darbuotojų, su kuriais bus sudarytos terminuotos darbo sutartys dirbti įmonės
 bankroto proceso metu, skaičių pagal pareigybes nustato kreditorių
 susirinkimas. Šių darbuotojų sąrašą sudaro administratorius.
 Straipsnio pakeitimai:
-[Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28, Žin., 2003, Nr. 17-708 (2003-02-19)
+[Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28,
+Žin., 2003, Nr. 17-708 (2003-02-19)
 
 20 straipsnis. Tyčinis bankrotas
 Jeigu įmonės bankroto bylą
@@ -1546,8 +1545,8 @@ bet kuriuo bankroto proceso metu atlikti priešpriešinių vienarūšių reikala
 įskaitymą pagal mokesčių įstatymuose nustatytas mokesčio permokos (skirtumo)
 įskaitymo nuostatas.
 3.
-Šio įstatymo 3 straipsnio 1, 3, 4 ir 6 punktuose nurodytoms institucijoms
-bankroto bylose ir kreditorių susirinkimuose atstovauja jų įgalioti asmenys.
+Šio įstatymo 3 straipsnio 1, 3, 4 ir 6 punktuose nurodytoms institucijoms bankroto
+bylose ir kreditorių susirinkimuose atstovauja jų įgalioti asmenys.
 Straipsnio pakeitimai:
 [Nr. X-1557](../../pakeitimai/2008/X-1557.md), 2008-05-22, Žin., 2008, Nr. 65-2456 (2008-06-07)
 [Nr. XI-1867](../../pakeitimai/2011/XI-1867.md), 2011-12-22, Žin., 2012, Nr. 4-112 (2012-01-06)
@@ -1562,14 +1561,15 @@ išrenkamas, kreditorių susirinkimui pirmininkauja administratorius. Kreditori�
 susirinkimo pirmininku laikomas išrinktas asmuo, už kurį balsavo kreditoriai,
 kurių teismo (kai bankroto procesas vyksta ne teismo tvarka, – kreditorių
 susirinkimo) patvirtintų reikalavimų suma vertine išraiška sudaro daugiau kaip
-pusę visų susirinkime dalyvaujančių kreditorių teismo (kai bankroto procesas
-vyksta ne teismo tvarka, – kreditorių susirinkimo) patvirtintų reikalavimų
-sumos. Kai kreditorių susirinkimo pirmininkas renkamas iš kelių asmenų,
-kreditorių susirinkimo pirmininku laikomas išrinktas asmuo, už kurį balsavusių
-kreditorių teismo (kai bankroto procesas vyksta ne teismo tvarka, – kreditorių
+pusę visų susirinkime dalyvaujančių kreditorių teismo (kai bankroto procesas vyksta
+ne teismo tvarka, – kreditorių susirinkimo) patvirtintų reikalavimų sumos. Kai
+kreditorių susirinkimo pirmininkas renkamas iš kelių asmenų, kreditorių
+susirinkimo pirmininku laikomas išrinktas asmuo, už kurį balsavusių kreditorių
+teismo (kai bankroto procesas vyksta ne teismo tvarka, – kreditorių
 susirinkimo) patvirtintų reikalavimų suma yra didžiausia, palyginti su
-balsavusių už kitas kandidatūras kreditorių teismo (kai bankroto procesas vyksta
-ne teismo tvarka, – kreditorių susirinkimo) patvirtintų reikalavimų suma.
+balsavusių už kitas kandidatūras kreditorių teismo (kai bankroto procesas
+vyksta ne teismo tvarka, – kreditorių susirinkimo) patvirtintų reikalavimų
+suma.
 2.
 Iškėlus bankroto bylą, pirmąjį kreditorių susirinkimą sušaukia teismas ar jo
 pavedimu – administratorius.
@@ -1617,10 +1617,10 @@ reikalauti, kad administratorius pateiktų savo veiklos ataskaitas, ir jas
 tvirtinti. Jei kreditorių susirinkimas administratoriaus ataskaitos
 nepatvirtina, ją gali tvirtinti teismas;
 5)
-tvirtinti administravimo išlaidų sąmatą, ją keisti, nustatyti administravimo
-išlaidų mokėjimo eilę ir tvarką, taip pat tvirtinti įmonės turto pardavimo
-kainą ir įmonės bankroto proceso metu sudarytas metines finansines ataskaitas
-(balansą ir pelno (nuostolių) ataskaitą);
+tvirtinti administravimo išlaidų sąmatą, ją keisti, nustatyti administravimo išlaidų
+mokėjimo eilę ir tvarką, taip pat tvirtinti įmonės turto pardavimo kainą ir
+įmonės bankroto proceso metu sudarytas metines finansines ataskaitas (balansą
+ir pelno (nuostolių) ataskaitą);
 6)
 spręsti klausimus dėl ūkinės komercinės veiklos (jos tęstinumo, atnaujinimo,
 apribojimo, nutraukimo, sąmatos tvirtinimo ir pan.), teikti teismui pasiūlymus
@@ -1657,9 +1657,9 @@ nustatyta tvarka sužinojęs, kad administratorius prarado teisę teikti įmoni�
 bankroto administravimo paslaugas ir pagal šio įstatymo 11 straipsnio 3 dalies
 24 punkto nuostatas nesikreipė į teismą dėl jo atstatydinimo, kreditorių
 susirinkimo pirmininkas per šiame punkte nurodytą terminą turi kreiptis į
-teismą dėl šio administratoriaus atstatydinimo ir pasiūlyti kito administratoriaus
-kandidatūrą. Siūlomai kito administratoriaus kandidatūrai turi pritarti
-kreditorių susirinkimas;
+teismą dėl šio administratoriaus atstatydinimo ir pasiūlyti kito
+administratoriaus kandidatūrą. Siūlomai kito administratoriaus kandidatūrai turi
+pritarti kreditorių susirinkimas;
 14) išrinkti asmenį
 pirmininkauti kreditorių susirinkimui, jeigu susirinkime nedalyvauja kreditorių
 susirinkimo pirmininkas;
@@ -1714,13 +1714,13 @@ nutarimo priėmimą.
 komitetas
 1.
 Kreditorių komitetą gali rinkti pirmasis arba kiti kreditorių susirinkimai.
-Kreditorių susirinkimo pirmininkas yra ir kreditorių komiteto pirmininkas.
-Kreditorių komiteto nariu turi būti išrinktas bent vienas asmuo, kuris yra
-įgaliotas ginti su darbo santykiais susijusius reikalavimus, jeigu įmonė turi
-tenkinti darbuotojų reikalavimus, susijusius su darbo santykiais, reikalavimus
-atlyginti žalą dėl suluošinimo ar kitokio kūno sužalojimo, susirgimo profesine
-liga arba dėl mirties nuo nelaimingo atsitikimo darbe. Kreditorių komitetą turi
-sudaryti ne mažiau kaip 5 nariai.
+Kreditorių susirinkimo pirmininkas yra ir kreditorių komiteto pirmininkas. Kreditorių
+komiteto nariu turi būti išrinktas bent vienas asmuo, kuris yra įgaliotas ginti
+su darbo santykiais susijusius reikalavimus, jeigu įmonė turi tenkinti
+darbuotojų reikalavimus, susijusius su darbo santykiais, reikalavimus atlyginti
+žalą dėl suluošinimo ar kitokio kūno sužalojimo, susirgimo profesine liga arba
+dėl mirties nuo nelaimingo atsitikimo darbe. Kreditorių komitetą turi sudaryti
+ne mažiau kaip 5 nariai.
 2.
 Kreditorių komitetas kontroliuoja, kaip vyksta bankroto procesas,
 administratoriaus veiklą, gina kreditorių interesus laikotarpiais tarp
@@ -1731,11 +1731,12 @@ Kreditorių komiteto teises nustato kreditorių susirinkimas.
 Kreditorių komiteto nutarimai yra teisėti, jeigu jo posėdžiuose dalyvauja
 daugiau kaip pusė narių. Vienas kreditorių komiteto narys turi vieną balsą.
 Kreditorių komitetas priima nutarimus paprasta balsų dauguma, o jeigu balsai
-pasiskirsto po lygiai, sprendžiamasis yra pirmininko balsas. Apie priimtus nutarimus
-kreditorių komitetas privalo kreditorių susirinkimo nustatyta tvarka informuoti
-visus kreditorius. Tuo atveju, kai bankroto byla iškelta teisme, kreditorių
-komiteto pirmininkas ne vėliau kaip per 5 darbo dienas nuo nutarimo priėmimo
-dienos privalo kreditorių komiteto posėdžio protokolo kopiją pateikti teismui.
+pasiskirsto po lygiai, sprendžiamasis yra pirmininko balsas. Apie priimtus
+nutarimus kreditorių komitetas privalo kreditorių susirinkimo nustatyta tvarka
+informuoti visus kreditorius. Tuo atveju, kai bankroto byla iškelta teisme,
+kreditorių komiteto pirmininkas ne vėliau kaip per 5 darbo dienas nuo nutarimo
+priėmimo dienos privalo kreditorių komiteto posėdžio protokolo kopiją pateikti
+teismui.
 
 26 straipsnis. Kreditorių
 reikalavimų tvirtinimas
@@ -1764,8 +1765,8 @@ sumažinti reikalavimai.
 Nutartis dėl kreditorių reikalavimų tvirtinimo teismas priima rašytinio proceso
 tvarka. Suinteresuotų asmenų prašymu gali būti skiriamas žodinis bylos
 nagrinėjimas. Administratoriaus ginčijamų kreditorių reikalavimų tvirtinimo
-klausimą teismas sprendžia teismo posėdyje, pranešęs administratoriui ir asmenims,
-kurių reikalavimai yra ginčijami.
+klausimą teismas sprendžia teismo posėdyje, pranešęs administratoriui ir
+asmenims, kurių reikalavimai yra ginčijami.
 6.
 Nutartis dėl kreditorių reikalavimų tvirtinimo ar atsisakymo juos tvirtinti
 atskiruoju skundu gali skųsti tik administratorius ir kreditoriai, kuriems jos
@@ -1793,12 +1794,12 @@ pasirašoma taikos sutartis ir teismas ją patvirtina.
 2. (Neteko
 galios nuo 2004 m. lapkričio 17 d.)
 3. Nutraukus
-įmonės bankroto bylą, visi mokesčiai ir privalomosios įmokos, taip pat
-palūkanos ir netesybos skaičiuojami nuo teismo nutarties nutraukti šią bylą
-įsiteisėjimo dienos ir atnaujinamas ribojamos kolektyvinės sutarties
-galiojimas.
+įmonės bankroto bylą, visi mokesčiai ir privalomosios įmokos, taip pat palūkanos
+ir netesybos skaičiuojami nuo teismo nutarties nutraukti šią bylą įsiteisėjimo
+dienos ir atnaujinamas ribojamos kolektyvinės sutarties galiojimas.
 Straipsnio pakeitimai:
-[Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28, Žin., 2003, Nr. 17-708 (2003-02-19)
+[Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28,
+Žin., 2003, Nr. 17-708 (2003-02-19)
 [Nr. IX-2523](../../pakeitimai/2004/IX-2523.md), 2004-11-02, Žin., 2004, Nr. 167-6102 (2004-11-17)
 
 ŠEŠTASIS SKIRSNIS
@@ -1810,11 +1811,11 @@ sutarties sudarymas
 sudaryti taikos sutartį gali pateikti kreditoriai, administratorius, įmonės
 savininkas (savininkai).
 2.
-Taikos sutartį pasirašo visi kreditoriai, kurių reikalavimai bankroto proceso metu
-iki taikos sutarties pasirašymo dienos liko nepatenkinti, arba jų įgaliotas
-atstovas ir administratorius, gavęs įmonės savininko (savininkų), valdymo
-organo, kuris turi teisę priimti nutarimą reorganizuoti ar likviduoti įmonę,
-raštišką sutikimą.
+Taikos sutartį pasirašo visi kreditoriai, kurių reikalavimai bankroto proceso
+metu iki taikos sutarties pasirašymo dienos liko nepatenkinti, arba jų
+įgaliotas atstovas ir administratorius, gavęs įmonės savininko (savininkų),
+valdymo organo, kuris turi teisę priimti nutarimą reorganizuoti ar likviduoti
+įmonę, raštišką sutikimą.
 3.
 Taikos sutartis gali būti sudaroma bet kuriuo bankroto proceso metu iki
 nutarties likviduoti įmonę dėl bankroto įsiteisėjimo dienos.
@@ -1833,9 +1834,8 @@ kreditorių reikalavimų patenkinimo būdai ir terminai;
 įmonės atsakomybė už taikos sutarties nevykdymą.
 2.
 Taikos sutartį tvirtina teismas. Jeigu bankroto byla iškelta akcinei ar
-uždarajai akcinei bendrovei, teismas nutartyje dėl taikos sutarties
-patvirtinimo nurodo asmenį, kuriam paveda sušaukti visuotinį akcininkų
-susirinkimą.
+uždarajai akcinei bendrovei, teismas nutartyje dėl taikos sutarties patvirtinimo
+nurodo asmenį, kuriam paveda sušaukti visuotinį akcininkų susirinkimą.
 3.
 Teismas netvirtina taikos sutarties, jeigu joje numatyti veiksmai prieštarauja
 įstatymams arba pažeidžia kieno nors teises ir įstatymų saugomus interesus.
@@ -1877,13 +1877,13 @@ Teismas, išnagrinėjęs bankroto bylą ir pripažinęs įmonę bankrutavusia, p
 nutartį likviduoti įmonę dėl bankroto.
 2. Teismas pripažįsta įmonę bankrutavusia ir priima
 nutartį įmonę likviduoti, jei per 3 mėnesius nuo nutarties patvirtinti
-kreditorių reikalavimus įsiteisėjimo dienos nebuvo priimta nutartis dėl taikos
-sutarties sudarymo ir jei teismas šio termino nepratęsė. Pratęsti šį terminą
-teismas gali tik tuo atveju, kai to prašo kreditorių susirinkimas. Teismas,
-gavęs įmonės kreditorių susirinkimo siūlymą taikyti įmonei likvidavimo
-procedūrą anksčiau nei per 3 mėnesius nuo nutarties patvirtinti kreditorių
-reikalavimus įsiteisėjimo dienos, turi nedelsdamas spręsti klausimą dėl įmonės
-pripažinimo bankrutavusia ir jos likvidavimo.
+kreditorių reikalavimus įsiteisėjimo dienos nebuvo priimta nutartis dėl taikos sutarties
+sudarymo ir jei teismas šio termino nepratęsė. Pratęsti šį terminą teismas gali
+tik tuo atveju, kai to prašo kreditorių susirinkimas. Teismas, gavęs įmonės
+kreditorių susirinkimo siūlymą taikyti įmonei likvidavimo procedūrą anksčiau
+nei per 3 mėnesius nuo nutarties patvirtinti kreditorių reikalavimus
+įsiteisėjimo dienos, turi nedelsdamas spręsti klausimą dėl įmonės pripažinimo
+bankrutavusia ir jos likvidavimo.
 3.
 Teismas, pripažinęs įmonę bankrutavusia ir priėmęs nutartį likviduoti ją dėl
 bankroto, patvirtina kiekvieno kreditoriaus patikslintų reikalavimų sumą,
@@ -1936,22 +1936,22 @@ dėl bankroto įsiteisėjimo dienos.
 Administratorius ne vėliau kaip per 5 darbo dienas nuo teismo nutarties
 likviduoti įmonę dėl bankroto įsiteisėjimo dienos privalo pateikti šio įstatymo
 11 straipsnio 10 dalyje nurodytai Vyriausybės įgaliotai institucijai duomenis
-apie bankrutavusią įmonę, pateikti dokumentus juridinių asmenų registrui,
-pranešti apie priimtą nutartį bankrutavusios įmonės savininkui (savininkams),
-įmonei paslaugas teikiančioms kredito įstaigoms, mokesčių, valstybinio
-socialinio draudimo ir privalomojo sveikatos draudimo administratoriams,
-Finansų ministerijai, jeigu įmonė yra paskolos iš valstybės vardu pasiskolintų
-lėšų arba paskolos, kuriai suteikta valstybės garantija, gavėja, darbo biržai,
-taip pat Lietuvos bankui, jeigu likviduojama finansų maklerio įmonė, valdymo
-įmonė, investicinė bendrovė arba akcinė bendrovė, kuri laikoma vertybinių
+apie bankrutavusią įmonę, pateikti dokumentus juridinių asmenų registrui, pranešti
+apie priimtą nutartį bankrutavusios įmonės savininkui (savininkams), įmonei
+paslaugas teikiančioms kredito įstaigoms, mokesčių, valstybinio socialinio
+draudimo ir privalomojo sveikatos draudimo administratoriams, Finansų
+ministerijai, jeigu įmonė yra paskolos iš valstybės vardu pasiskolintų lėšų
+arba paskolos, kuriai suteikta valstybės garantija, gavėja, darbo biržai, taip
+pat Lietuvos bankui, jeigu likviduojama finansų maklerio įmonė, valdymo įmonė,
+investicinė bendrovė arba akcinė bendrovė, kuri laikoma vertybinių
 popierių emitentu pagal Vertybinių popierių įstatymą.
 3. (Neteko galios nuo 2003
 m. sausio 1 d.)
 4.
-Po to, kai administratorius pateikia šio įstatymo 31 straipsnio 8 punkte nustatytus
-dokumentus ir Aplinkos ministerijos regiono aplinkos apsaugos departamento
-pažymą, teismas, nagrinėjantis įmonės bankroto bylą, priima sprendimą dėl
-įmonės pabaigos.
+Po to, kai administratorius pateikia šio įstatymo 31 straipsnio 8 punkte
+nustatytus dokumentus ir Aplinkos ministerijos regiono aplinkos apsaugos
+departamento pažymą, teismas, nagrinėjantis įmonės bankroto bylą, priima
+sprendimą dėl įmonės pabaigos.
 5.
 Administratorius ne vėliau kaip per 5 darbo dienas nuo teismo sprendimo dėl
 įmonės pabaigos įsiteisėjimo dienos arba nuo kreditorių susirinkimo sprendimo
@@ -1966,9 +1966,9 @@ adresus.
 asmenų registras ne vėliau kaip per 5 darbo dienas nuo teismo
 sprendimo dėl įmonės pabaigos gavimo dienos ją išregistruoja ir apie tai
 praneša mokesčių, valstybinio socialinio draudimo ir privalomojo sveikatos
-draudimo administratoriams bei bankams ir kitoms kredito įstaigoms,
-aptarnavusioms įmonę, ir šio įstatymo 11 straipsnio 10 dalyje nurodytai
-Vyriausybės įgaliotai institucijai.
+draudimo administratoriams bei bankams ir kitoms kredito įstaigoms, aptarnavusioms
+įmonę, ir šio įstatymo 11 straipsnio 10 dalyje nurodytai Vyriausybės įgaliotai
+institucijai.
 Straipsnio pakeitimai:
 [Nr. IX-1200](../../pakeitimai/2002/IX-1200.md), 2002-11-19, Žin., 2002, Nr. 116-5193 (2002-12-06)
 [Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28, Žin., 2003, Nr. 17-708 (2003-02-19)
@@ -2007,9 +2007,9 @@ parduodamas šios dalies 2 punkte nurodyta tvarka.
 2.
 Neparduotas turtas gali būti perduodamas kreditoriams. Turto perdavimo aktą
 tvirtina administratorius.
-3. Turto pirkimo–pardavimo
-sutartis arba perdavimo aktas yra prilyginami notaro patvirtintai sutarčiai ir
-yra nuosavybės teisę patvirtinantys dokumentai.
+3. Turto
+pirkimo–pardavimo sutartis arba perdavimo aktas yra prilyginami notaro
+patvirtintai sutarčiai ir yra nuosavybės teisę patvirtinantys dokumentai.
 4.
 Jeigu apie įkeisto turto pardavimą paskelbta iki bankroto bylos iškėlimo
 dienos, antstolis baigia vykdyti turto pardavimą Civilinio proceso kodekso
@@ -2023,9 +2023,34 @@ Uždarųjų akcinių bendrovių akcijos parduodamos kreditorių susirinkimo nust
 tvarka. Uždarosios akcinės bendrovės, kurios akcijos yra parduodamos,
 akcininkai turi teisę akcijas įsigyti pirmumo tvarka. Akcijos parduodamos
 asmeniui, pasiūliusiam didžiausią kainą.
-5 dalies
+6. Įkeistas
+turtas parduodamas iš varžytynių Vyriausybės nustatyta tvarka, pranešus apie
+tai įkaito turėtojui, hipotekos kreditoriui. Įkaito turėtojas, hipotekos
+kreditorius ne vėliau kaip per 20 dienų nuo varžytynių dienos gali kreiptis į
+kreditorių susirinkimą su pasiūlymu perimti šiose varžytynėse neparduotą
+įkeistą turtą už šiose varžytynėse nustatytą pradinę pardavimo kainą, kai
+varžytynės neįvyko dėl to, kad pirkėjas per nustatytą terminą nesumoka visos
+sumos, – už tą kainą, kuria jis buvo perkamas paskelbtose neįvykusiose
+varžytynėse. Jei perimamo turto kaina yra didesnė nei įkaito turėtojo ir (ar)
+hipotekos kreditoriaus teismo patvirtinti reikalavimai, susidaręs skirtumas
+turi būti įmokėtas į bankrutuojančios įmonės sąskaitą ne vėliau kaip per 10
+dienų nuo šio turto perdavimo dienos. Nepardavus dvejose varžytynėse įkeisto
+turto ir šio turto neperėmus įkaito turėtojui, hipotekos kreditoriui, jo
+vertinimo ir pardavimo tvarką nustato kreditorių susirinkimas. Kai pirkėjas
+sumoka visą kainą už nupirktą įkeistą turtą, įkaito turėtojui, hipotekos
+kreditoriui priklausanti suma, atskaičius administravimo išlaidoms apmokėti
+kreditorių susirinkimo patvirtintą sumą, ne vėliau kaip per 10 dienų nuo šios kainos
+gavimo dienos turi būti pervesta į įkaito turėtojo, hipotekos kreditoriaus
+nurodytą sąskaitą. Visais atvejais, kai administratorius perduoda neparduotą
+įkeistą turtą įkaito turėtojui, hipotekos kreditoriui, šie ne vėliau kaip per
+10 dienų nuo turto perdavimo dienos sumoka administratoriui šio turto
+administravimo išlaidas, nustatytas kreditorių susirinkimo patvirtintoje
+administravimo išlaidų sąmatoje. Hipotekos teisėjas, gavęs įkeisto turto
+pirkimo–pardavimo sutartį arba jo perdavimo aktą, per 3 darbo dienas nuo šių
+dokumentų gavimo priima nutartį baigti hipoteką ar įkeitimą.
+6 dalies
 redakcija nuo 2012-07-01:
-5. Įkeistas
+6. Įkeistas
 turtas parduodamas iš varžytynių Vyriausybės nustatyta tvarka, pranešus apie
 tai įkaito turėtojui, hipotekos kreditoriui. Įkaito turėtojas, hipotekos
 kreditorius ne vėliau kaip per 20 dienų nuo varžytynių dienos gali kreiptis į
@@ -2047,36 +2072,10 @@ kreditoriaus nurodytą sąskaitą. Visais atvejais, kai administratorius perduod
 neparduotą įkeistą turtą įkaito turėtojui, hipotekos kreditoriui, šie ne vėliau
 kaip per 10 dienų nuo turto perdavimo dienos sumoka administratoriui šio turto
 administravimo išlaidas, nustatytas kreditorių susirinkimo patvirtintoje
-administravimo išlaidų sąmatoje. Pardavus įkeistą turtą, hipoteka (įkeitimas)
-pasibaigia. Administratorius įstatymų nustatyta tvarka perduoda notarui ar
-teismui (priverstinės hipotekos atveju) duomenis apie hipotekos (įkeitimo)
-pabaigą.
+administravimo išlaidų sąmatoje. Pardavus įkeistą turtą, hipoteka (įkeitimas) pasibaigia.
+Administratorius įstatymų nustatyta tvarka perduoda notarui ar teismui
+(priverstinės hipotekos atveju) duomenis apie hipotekos (įkeitimo) pabaigą.
 
-6. Įkeistas
-turtas parduodamas iš varžytynių Vyriausybės nustatyta tvarka, pranešus apie
-tai įkaito turėtojui, hipotekos kreditoriui. Įkaito turėtojas, hipotekos
-kreditorius ne vėliau kaip per 20 dienų nuo varžytynių dienos gali kreiptis į
-kreditorių susirinkimą su pasiūlymu perimti šiose varžytynėse neparduotą
-įkeistą turtą už šiose varžytynėse nustatytą pradinę pardavimo kainą, kai
-varžytynės neįvyko dėl to, kad pirkėjas per nustatytą terminą nesumoka visos
-sumos, – už tą kainą, kuria jis buvo perkamas paskelbtose neįvykusiose
-varžytynėse. Jei perimamo turto kaina yra didesnė nei įkaito turėtojo ir (ar)
-hipotekos kreditoriaus teismo patvirtinti reikalavimai, susidaręs skirtumas
-turi būti įmokėtas į bankrutuojančios įmonės sąskaitą ne vėliau kaip per 10
-dienų nuo šio turto perdavimo dienos. Nepardavus dvejose varžytynėse įkeisto
-turto ir šio turto neperėmus įkaito turėtojui, hipotekos kreditoriui, jo
-vertinimo ir pardavimo tvarką nustato kreditorių susirinkimas. Kai pirkėjas
-sumoka visą kainą už nupirktą įkeistą turtą, įkaito turėtojui, hipotekos
-kreditoriui priklausanti suma, atskaičius administravimo išlaidoms apmokėti
-kreditorių susirinkimo patvirtintą sumą, ne vėliau kaip per 10 dienų nuo šios
-kainos gavimo dienos turi būti pervesta į įkaito turėtojo, hipotekos
-kreditoriaus nurodytą sąskaitą. Visais atvejais, kai administratorius perduoda
-neparduotą įkeistą turtą įkaito turėtojui, hipotekos kreditoriui, šie ne vėliau
-kaip per 10 dienų nuo turto perdavimo dienos sumoka administratoriui šio turto
-administravimo išlaidas, nustatytas kreditorių susirinkimo patvirtintoje
-administravimo išlaidų sąmatoje. Hipotekos teisėjas, gavęs įkeisto turto
-pirkimo–pardavimo sutartį arba jo perdavimo aktą, per 3 darbo dienas nuo šių
-dokumentų gavimo priima nutartį baigti hipoteką ar įkeitimą.
 7.
 Jeigu per 24 mėnesius nuo teismo nutarties pripažinti įmonę bankrutavusia
 įsiteisėjimo dienos lieka neparduoto ir kreditoriams neperduoto bankrutavusios
@@ -2099,6 +2098,7 @@ Straipsnio pakeitimai:
 [Nr. X-1557](../../pakeitimai/2008/X-1557.md), 2008-05-22, Žin., 2008, Nr. 65-2456 (2008-06-07)
 [Nr. XI-1867](../../pakeitimai/2011/XI-1867.md), 2011-12-22, Žin., 2012, Nr. 4-112 (2012-01-06)
 [Nr. XI-1850](../../pakeitimai/2011/XI-1850.md), 2011-12-22, Žin., 2012, Nr. 6-186 (2012-01-10)
+[Nr. XI-1986](../../pakeitimai/2012/XI-1986.md), 2012-04-24, Žin., 2012, Nr. 51-2530 (2012-05-03)
 
 34 straipsnis. Įkeitimu
 ir(arba) hipoteka užtikrintų kreditoriaus reikalavimų
@@ -2126,9 +2126,8 @@ reikalavimai apmokėti už perdirbti supirktą žemės ūkio produkciją.
 reikalavimai dėl mokesčių ir kitų įmokų į biudžetą ir dėl privalomojo
 valstybinio socialinio draudimo bei privalomojo sveikatos draudimo įmokų; dėl
 paskolų, suteiktų iš valstybės vardu pasiskolintų lėšų, ir paskolų, gautų su
-valstybės ar garantijų institucijos, už kurios įsipareigojimų vykdymą
-garantuoja valstybė, garantija, dėl paramos, suteiktos iš Europos
-Sąjungos lėšų.
+valstybės ar garantijų institucijos, už kurios įsipareigojimų vykdymą garantuoja
+valstybė, garantija, dėl paramos, suteiktos iš Europos Sąjungos lėšų.
 4. Trečiąja eile tenkinami
 visi likusieji kreditorių reikalavimai.
 5. Pirmąja eile tenkinamiems
@@ -2167,10 +2166,10 @@ reikalavimai mažinami iš nurodytų fondų sumokėtos sumos dydžiu.
 kreditoriaus priešpriešinių vienarūšių reikalavimų įskaitymo atveju
 kreditoriaus reikalavimai mažinami įskaitytos sumos dydžiu kartu su
 priskaičiuotomis palūkanomis ir netesybomis. Jeigu įskaitomos sumos neužtenka
-visiems kreditoriaus reikalavimams tenkinti, pirmiausia tenkinama reikalavimo
-dalis be palūkanų ir netesybų, likusi reikalavimų dalis tenkinama šiame
-straipsnyje nustatyta tvarka, atsižvelgiant į šio straipsnio 1 dalyje nustatytą
-reikalavimų tenkinimą dviem etapais.
+visiems kreditoriaus reikalavimams tenkinti, pirmiausia tenkinama reikalavimo dalis
+be palūkanų ir netesybų, likusi reikalavimų dalis tenkinama šiame straipsnyje
+nustatyta tvarka, atsižvelgiant į šio straipsnio 1 dalyje nustatytą reikalavimų
+tenkinimą dviem etapais.
 Straipsnio pakeitimai:
 [Nr. IX-1200](../../pakeitimai/2002/IX-1200.md), 2002-11-19, Žin., 2002, Nr. 116-5193 (2002-12-06)
 [Nr. IX-2538](../../pakeitimai/2004/IX-2538--imoniu-bankroto-istatymas-ix-216.md), 2004-11-04, Žin., 2004, Nr. 171-6298 (2004-11-26)
@@ -2192,17 +2191,18 @@ nustato kreditorių susirinkimas.
 3. Bankroto
 administravimo išlaidas sudaro atlyginimas administratoriui, atlyginimas
 administratoriaus padėjėjui (padėjėjams), su darbo santykiais susijusios
-išmokos įmonės darbuotojams, kuriems būtina dalyvauti bankroto procese,
-išskyrus dalyvaujančius ūkinėje komercinėje veikloje, išlaidos įmonės auditui,
-turto įvertinimo, pardavimo, atliekų, užteršto dirvožemio ir grunto sutvarkymo
-bei kitos kreditorių susirinkimo patvirtintos išlaidos. Prie bankroto
+išmokos įmonės darbuotojams, kuriems būtina dalyvauti bankroto procese, išskyrus
+dalyvaujančius ūkinėje komercinėje veikloje, išlaidos įmonės auditui, turto
+įvertinimo, pardavimo, atliekų, užteršto dirvožemio ir grunto sutvarkymo bei
+kitos kreditorių susirinkimo patvirtintos išlaidos. Prie bankroto
 administravimo išlaidų negali būti priskiriamos išlaidos, susijusios su ūkine
 komercine veikla.
 4. Pirmasis kreditorių
 susirinkimas privalo nustatyti sumą, kuri turi būti sumokėta administratoriui
 už įmonės administravimą bankroto proceso metu, įskaitant laikotarpį nuo teismo
-nutarties iškelti įmonei bankroto bylą įsiteisėjimo dienos iki pavedimo sutarties
-su juo sudarymo dienos arba iki pirmojo kreditorių susirinkimo dienos.
+nutarties iškelti įmonei bankroto bylą įsiteisėjimo dienos iki pavedimo
+sutarties su juo sudarymo dienos arba iki pirmojo kreditorių susirinkimo
+dienos.
 5. Administratoriaus
 atlyginimo suma (atsižvelgiant į tai, ar bankrutuojanti ir (arba) bankrutavusi
 įmonė tęsia (vykdo) veiklą, į parduodamo įmonės turto rūšį bei jo kiekį, taip
@@ -2330,16 +2330,14 @@ PAPILDYMO ĮSTATYMAS
 4.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28,
-Žin., 2003, Nr. 17-708 (2003-02-19)
+[Nr. IX-1332](../../pakeitimai/2003/IX-1332.md), 2003-01-28, Žin., 2003, Nr. 17-708 (2003-02-19)
 ĮMONIŲ BANKROTO ĮSTATYMO 10, 11,
 13, 19, 23, 27, 32 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 5.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. IX-1463](../../pakeitimai/2003/IX-1463.md), 2003-04-03,
-Žin., 2003, Nr. 38-1708 (2003-04-24)
+[Nr. IX-1463](../../pakeitimai/2003/IX-1463.md), 2003-04-03, Žin., 2003, Nr. 38-1708 (2003-04-24)
 ĮMONIŲ BANKROTO ĮSTATYMO 4, 10 IR
 18 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis Įstatymas įsigalioja kartu su
@@ -2364,7 +2362,8 @@ Lietuvos Respublikos Seimas, Įstatymas
 ĮSTATYMAS
 
 8.
-Lietuvos Respublikos Seimas, Įstatymas
+Lietuvos Respublikos Seimas,
+Įstatymas
 [Nr. IX-2129](../../pakeitimai/2004/IX-2129.md), 2004-04-15, Žin., 2004, Nr. 61-2185 (2004-04-27)
 ĮMONIŲ BANKROTO ĮSTATYMO 10 IR 14
 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
@@ -2473,16 +2472,21 @@ pradedamos šiam įstatymui įsigaliojus.
 17.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-1850](../../pakeitimai/2011/XI-1850.md), 2011-12-22, Žin., 2012, Nr. 6-186 (2012-01-10)
+[Nr. XI-1850](../../pakeitimai/2011/XI-1850.md), 2011-12-22,
+Žin., 2012, Nr. 6-186 (2012-01-10)
 ĮMONIŲ
 BANKROTO ĮSTATYMO 2 IR 33 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas įsigalioja 2012 m. liepos 1 d.
+Šis įstatymas keistas:
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1986](../../pakeitimai/2012/XI-1986.md), 2012-04-24, Žin., 2012, Nr. 51-2530 (2012-05-03)
+ĮMONIŲ BANKROTO
+ĮSTATYMO 2 IR 33 STRAIPSNIŲ PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
-***
-Pabaiga ***
+*** Pabaiga ***
 
-Redagavo
-Aušrinė Trapinskienė (2012-01-23)
-
-ausrine.trapinskiene@lrs.lt
+Redagavo Aušrinė
+Trapinskienė (2012-05-03)
+                  ausrine.trapinskiene@lrs.lt
