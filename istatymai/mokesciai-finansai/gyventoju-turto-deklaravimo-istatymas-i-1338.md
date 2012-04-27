@@ -132,12 +132,14 @@ administracijų vadovų pavaduotojai ir jų šeimos nariai;
 viešosios informacijos rengėjo ir (ar) skleidėjo tarybų ir (ar) valdybų nariai,
 vadovai, jų pavaduotojai, vyriausieji redaktoriai, jų pavaduotojai,
 redaktoriai, jų pavaduotojai ir jų šeimos nariai.
-*2.
+2.
+Šio straipsnio 1 dalies 1–23, 29 ir 30 punktuose nurodyti asmenys privalo
+deklaruoti turtą tik tuo atveju, jeigu jie yra nuolatiniai Lietuvos gyventojai.
 Šio straipsnio 1 dalies 1–24, 27, 28, 29 ir 30 punktuose nurodytais
 šeimos nariais laikomi sutuoktiniai ir kartu gyvenantys vaikai (įvaikiai) iki
 18 metų, kurie privalo deklaruoti turtą tik tuo atveju, jeigu jie yra
-nuolatiniai Lietuvos gyventojai. Nuolatinis Lietuvos gyventojas yra fizinis
-asmuo, kuris laikomas nuolatiniu Lietuvos gyventoju pagal Lietuvos Respublikos
+nuolatiniai Lietuvos gyventojai. Nuolatinis Lietuvos gyventojas yra fizinis asmuo,
+kuris laikomas nuolatiniu Lietuvos gyventoju pagal Lietuvos Respublikos
 gyventojų pajamų mokesčio įstatymą. Šio straipsnio 1 dalies 28 punkte nurodytų
 gyventojų šeimos nariais taip pat laikomi nedirbantys asmenys nuo 18 iki 24
 metų, kurie mokosi dieninėse bendrojo ugdymo mokyklose ir kitų formaliojo
@@ -166,6 +168,7 @@ pakeitimai:
 punktais)
 *Pastaba: šio įstatymo nuostatos taikomos
 apskaičiuojant ir deklaruojant 2011 metų ir vėlesnių metų turtą.
+[Nr. XI-1992](../../pakeitimai/2012/XI-1992.md), 2012-04-26, Žin., 2012, Nr. 50-2446 (2012-04-28)
 
 3 straipsnis. Deklaruojamas
 turtas
@@ -213,8 +216,7 @@ ir gautas pajamas.
 Straipsnio
 pakeitimai:
 [Nr. XI-684](../../pakeitimai/2010/IX-1911--2010-03-02.md), 2010-02-11, Žin., 2010, Nr. 25-1178 (2010-03-02)
-[Nr. XI-819](../../pakeitimai/2010/XI-819.md), 2010-05-18,
-Žin., 2010, Nr. 63-3097 (2010-05-31)
+[Nr. XI-819](../../pakeitimai/2010/XI-819.md), 2010-05-18, Žin., 2010, Nr. 63-3097 (2010-05-31)
 [Nr. XI-1052](../../pakeitimai/2010/XI-1052.md), 2010-10-12, Žin., 2010, Nr. 125-6377 (2010-10-23)
 [Nr. XI-1278](../../pakeitimai/2011/XI-1278.md), 2011-03-15, Žin., 2011, Nr. 37-1757 (2011-03-29)
 
@@ -254,8 +256,8 @@ kuriuos deklaruojamas turimas turtas, gegužės 1 dienos, išskyrus šio Įstaty
 6, 7 ir 71 straipsniuose nustatytus atvejus.
 3. Gali būti
 tikslinami penkerių praėjusių kalendorinių metų deklaracijų duomenys, pradedant
-skaičiuoti nuo kalendorinių metų, buvusių prieš tuos kalendorinius metus,
-kuriais tikslinama.
+skaičiuoti nuo kalendorinių metų, buvusių prieš tuos kalendorinius metus, kuriais
+tikslinama.
 4. Deklaracijos
 formą, jos pildymo ir pateikimo tvarką nustato centrinis mokesčio
 administratorius. Gyventojai, pagal šį Įstatymą deklaruojantys turtą,
@@ -268,8 +270,7 @@ arba jos įgaliotos institucijos nustatytais terminais ir tvarka.
 Straipsnio
 pakeitimai:
 [Nr. XI-684](../../pakeitimai/2010/IX-1911--2010-03-02.md), 2010-02-11, Žin., 2010, Nr. 25-1178 (2010-03-02)
-[Nr. XI-1278](../../pakeitimai/2011/XI-1278.md), 2011-03-15,
-Žin., 2011, Nr. 37-1757 (2011-03-29)
+[Nr. XI-1278](../../pakeitimai/2011/XI-1278.md), 2011-03-15, Žin., 2011, Nr. 37-1757 (2011-03-29)
 [Nr. XI-1785](../../pakeitimai/2011/XI-1785.md), 2011-12-06, Žin., 2011, Nr. 153-7210 (2011-12-15)
 *Pastaba: šio įstatymo nuostatos taikomos
 apskaičiuojant ir deklaruojant 2011 metų ir vėlesnių metų turtą.
@@ -289,27 +290,27 @@ išduoda Vyriausiosios rinkimų komisijos patvirtintos formos pagrindinių
 deklaracijos duomenų išrašus, kuriuos jie privalo pateikti Vyriausiajai rinkimų
 komisijai ar apygardos rinkimų komisijai.
 2. Išrinkti arba
-paskirti į pareigas valstybės politikai bei Europos Parlamento nariai ir jų
-šeimos nariai, taip pat priimti arba paskirti į pareigas valstybės tarnautojai
-ir jų šeimos nariai, išskyrus tuos, kurie yra deklaravę kalendorinių metų,
+paskirti į pareigas valstybės politikai bei Europos Parlamento nariai ir jų šeimos
+nariai, taip pat priimti arba paskirti į pareigas valstybės tarnautojai ir jų
+šeimos nariai, išskyrus tuos, kurie yra deklaravę kalendorinių metų, einančių
+prieš kalendorinius metus, kuriais valstybės politikai ar Europos Parlamento
+nariai buvo išrinkti arba paskirti į pareigas ar valstybės tarnautojai buvo
+priimti arba paskirti į pareigas, gruodžio 31 dieną turimą turtą, privalo
+deklaruoti kalendorinių metų, einančių prieš kalendorinius metus, kuriais
+valstybės politikai ar Europos Parlamento nariai buvo išrinkti arba paskirti į
+pareigas ar valstybės tarnautojai buvo priimti arba paskirti į pareigas,
+gruodžio 31 dieną turimą turtą. Deklaracijos pateikiamos per 30 dienų nuo
+išrinkimo, paskyrimo arba priėmimo į pareigas pradžios. Išrinktiems arba paskirtiems
+į pareigas valstybės politikams bei Europos Parlamento nariams ir jų šeimos
+nariams, taip pat priimtiems arba paskirtiems į pareigas valstybės tarnautojams
+ir jų šeimos nariams, deklaravusiems turtą, vietos mokesčio administratorius
+per 15 darbo dienų nuo deklaracijos pateikimo dienos išduoda pažymas apie
+deklaracijų pateikimą, išskyrus tuos, kurie yra deklaravę kalendorinių metų,
 einančių prieš kalendorinius metus, kuriais valstybės politikai ar Europos
 Parlamento nariai buvo išrinkti arba paskirti į pareigas ar valstybės
 tarnautojai buvo priimti arba paskirti į pareigas, gruodžio 31 dieną turimą
-turtą, privalo deklaruoti kalendorinių metų, einančių prieš kalendorinius
-metus, kuriais valstybės politikai ar Europos Parlamento nariai buvo išrinkti
-arba paskirti į pareigas ar valstybės tarnautojai buvo priimti arba paskirti į
-pareigas, gruodžio 31 dieną turimą turtą. Deklaracijos pateikiamos per 30 dienų
-nuo išrinkimo, paskyrimo arba priėmimo į pareigas pradžios. Išrinktiems arba
-paskirtiems į pareigas valstybės politikams bei Europos Parlamento nariams ir
-jų šeimos nariams, taip pat priimtiems arba paskirtiems į pareigas valstybės
-tarnautojams ir jų šeimos nariams, deklaravusiems turtą, vietos mokesčio
-administratorius per 15 darbo dienų nuo deklaracijos pateikimo dienos išduoda
-pažymas apie deklaracijų pateikimą, išskyrus tuos, kurie yra deklaravę
-kalendorinių metų, einančių prieš kalendorinius metus, kuriais valstybės
-politikai ar Europos Parlamento nariai buvo išrinkti arba paskirti į pareigas
-ar valstybės tarnautojai buvo priimti arba paskirti į pareigas, gruodžio 31
-dieną turimą turtą ir kuriems vietos mokesčio administratorius per 5 darbo
-dienas išduoda pažymas apie deklaracijų pateikimą.
+turtą ir kuriems vietos mokesčio administratorius per 5 darbo dienas išduoda
+pažymas apie deklaracijų pateikimą.
 *3. Nustoję eiti
 pareigas valstybės politikai bei Europos Parlamento nariai ir jų šeimos nariai,
 taip pat iš pareigų atleisti valstybės tarnautojai, antstoliai, notarai,
@@ -792,10 +793,17 @@ TURTO DEKLARAVIMO ĮSTATYMO 2, 5, 6 IR 9 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
 nuostatos taikomos apskaičiuojant ir deklaruojant 2011 metų ir vėlesnių metų
 turtą.
 
+26.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-1992](../../pakeitimai/2012/XI-1992.md), 2012-04-26, Žin., 2012, Nr. 50-2446 (2012-04-28)
+GYVENTOJŲ
+TURTO DEKLARAVIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušra Bodin (2011-12-15)
+Aušrinė Trapinskienė (2012-04-30)
 
-aubodi@lrs.lt
+ausrine.trapinskiene@lrs.lt
