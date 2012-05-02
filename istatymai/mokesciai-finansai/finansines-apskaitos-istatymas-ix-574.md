@@ -25,19 +25,22 @@ nuolatinę bazę Lietuvos Respublikoje), užsienio juridinių asmenų filialų i
 atstovybių, esančių Lietuvos Respublikoje, (toliau – ūkio subjektai) turto,
 nuosavo kapitalo, finansavimo sumų, įsipareigojimų buhalterinę apskaitą, jos
 organizavimą ir tvarkymą.
+1 dalies redakcija
+nuo 2013-01-01:
+1. Šis įstatymas nustato ribotos civilinės
+atsakomybės juridinių asmenų ir neribotos civilinės atsakomybės juridinių
+asmenų, išteklių ir mokesčių fondų, ūkininkų ūkių, gyventojų, kurie verčiasi
+individualia veikla (nuolatinių Lietuvos gyventojų, kurie verčiasi individualia
+veikla, ir nenuolatinių Lietuvos gyventojų, veikiančių per nuolatinę bazę
+Lietuvos Respublikoje), užsienio juridinių asmenų filialų ir atstovybių,
+esančių Lietuvos Respublikoje, (toliau – ūkio subjektai) turto, nuosavo
+kapitalo, finansavimo sumų, įsipareigojimų buhalterinę apskaitą, jos
+organizavimą ir tvarkymą. Šis įstatymas netaikomas šeimynoms.
+
 2. Ūkininkų ūkių, gyventojų, kurie
 verčiasi individualia veikla, pelno nesiekiančių ribotos civilinės atsakomybės
 juridinių asmenų buhalterinės apskaitos tvarką nustato Vyriausybė arba jos
 įgaliota institucija tiek, kiek šis Įstatymas nenustato kitaip.
-3. Lietuvos banko, kitų kredito įstaigų, mokėjimo
-įstaigų, finansų maklerio įmonių, investicinių kintamojo kapitalo bendrovių ir
-jų valdymo įmonių, uždaro tipo investicinių bendrovių ir jų valdymo įmonių,
-pensijų fondų ir jų valdymo įmonių, investicinių fondų valdymo įmonių, reguliuojamos
-rinkos operatoriaus, Lietuvos centrinio vertybinių popierių depozitoriumo,
-draudimo įmonių buhalterinės apskaitos tvarkymą ir organizavimą nustato šis
-įstatymas, jei kiti Lietuvos Respublikos įstatymai nenustato kitaip.
-3 dalies
-redakcija nuo 2012-01-01:
 3. Lietuvos banko, kitų kredito įstaigų, mokėjimo
 įstaigų, elektroninių pinigų įstaigų, finansų maklerio įmonių, investicinių
 kintamojo kapitalo bendrovių ir jų valdymo įmonių, uždaro tipo investicinių
@@ -46,6 +49,16 @@ investicinių fondų valdymo įmonių, reguliuojamos rinkos operatoriaus, Lietuv
 centrinio vertybinių popierių depozitoriumo, draudimo įmonių buhalterinės
 apskaitos tvarkymą ir organizavimą nustato šis įstatymas, jei kiti Lietuvos
 Respublikos įstatymai nenustato kitaip.
+3 dalies
+redakcija nuo 2013-01-01:
+3. Lietuvos banko, kitų kredito įstaigų, mokėjimo
+įstaigų, elektroninių pinigų įstaigų, finansų maklerio įmonių, investicinių
+kintamojo kapitalo bendrovių ir jų valdymo įmonių, uždaro tipo investicinių
+bendrovių ir jų valdymo įmonių, pensijų fondų ir jų valdymo įmonių,
+investicinių fondų ir jų valdymo įmonių, reguliuojamos rinkos
+operatoriaus, Lietuvos centrinio vertybinių popierių depozitoriumo, draudimo
+įmonių buhalterinės apskaitos tvarkymą ir organizavimą nustato šis įstatymas,
+jei kiti Lietuvos Respublikos įstatymai nenustato kitaip.
 
 4. Šio Įstatymo nuostatos suderintos su šio Įstatymo
 priede nurodytais Europos Sąjungos teisės aktais.
@@ -62,6 +75,7 @@ pakeitimai:
 [Nr. XI-724](../../pakeitimai/2010/XI-724.md), 2010-04-01, Žin., 2010, Nr. 41-1944 (2010-04-10)
 [Nr. XI-1405](../../pakeitimai/2011/XI-1405.md), 2011-05-24, Žin., 2011, Nr. 71-3367 (2011-06-11)
 [Nr. XI-1870](../../pakeitimai/2011/XI-1870.md), 2011-12-22, Žin., 2011, Nr. 163-7761 (2011-12-31)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 2 straipsnis.
 Pagrindinės Įstatymo sąvokos
@@ -141,12 +155,98 @@ buhalterinę apskaitą.
 25. Kitos šiame įstatyme vartojamos sąvokos
 suprantamos taip, kaip jos vartojamos Įmonių finansinės atskaitomybės įstatyme,
 Viešojo sektoriaus atskaitomybės įstatyme ir kituose teisės aktuose.
+Straipsnio redakcija
+nuo 2013-01-01:
+2 straipsnis.
+Pagrindinės šio įstatymo sąvokos
+1. Apskaitos dokumentas – popierinis arba elektroninis
+liudijimas, patvirtinantis ūkinę operaciją arba ūkinį įvykį ir turintis
+rekvizitus, pagal kuriuos galima nustatyti ūkinės operacijos arba ūkinio įvykio
+tapatumą, taip pat šio įstatymo 13 straipsnio 7 dalyje nurodytas
+dokumentas.
+2. Apskaitos politika – apskaitos
+principai, apskaitos metodai ir taisyklės, skirti ūkio subjekto apskaitai
+tvarkyti ir finansinėms ataskaitoms sudaryti.
+3. Apskaitos registras –
+remiantis apskaitos dokumentais parengta ūkinių operacijų ir ūkinių įvykių
+suvestinė, kurioje apibendrinti jų duomenys.
+4. Buhalterinė apskaita (toliau – apskaita) – ūkinių operacijų ir
+ūkinių įvykių, išreikštų pinigais, registravimo, grupavimo ir apibendrinimo
+sistema, skirta informacijai, reikalingai priimant ekonominius sprendimus,
+gauti ir (arba) finansinių ataskaitų rinkiniui (toliau – finansinės
+ataskaitos) sudaryti.
+5. Buhalterinė sąskaita (toliau – sąskaita)
+– informacijos kaupimo ir grupavimo būdas ūkio subjekto turtui, nuosavam
+kapitalui, finansavimo sumoms, įsipareigojimams, pajamoms ir sąnaudoms
+nustatyti per ataskaitinį laikotarpį.
+6. Buhalterių profesionalų etikos kodeksas –
+Tarptautinės buhalterių federacijos Tarptautinių etikos normų buhalteriams
+valdybos parengti ir patvirtinti profesinės etikos principai.
+7. Dvejybinis įrašas – ūkinių
+operacijų ir ūkinių įvykių registravimo būdas, kai kiekvienos ūkinės operacijos
+arba kiekvieno ūkinio įvykio vertė įrašoma į sąskaitos (sąskaitų) debetą, o jai
+lygi suma – į kitos sąskaitos (sąskaitų) kreditą.
+8. Įsipareigojimas – prievolė, atsirandanti dėl atliktų ūkinių operacijų ir
+ūkinių įvykių, už kuriuos ūkio subjektas privalės ateityje atsiskaityti turtu
+ir kurių dydį galima objektyviai nustatyti.
+9. Nuosavas kapitalas – ūkio subjekto turto
+dalis, likusi iš viso turto atėmus visus įsipareigojimus.
+10. Paprastasis įrašas – ūkinių operacijų ir
+ūkinių įvykių registravimo būdas, kai nedaromas dvejybinis įrašas.
+11. Pinigų apskaitos dokumentas – popierinis
+liudijimas, kuriame nurodomos grynųjų pinigų mokėjimo ar jų pervedimo
+operacijos, kai įvykdomas vieno ūkio subjekto įsipareigojimas kitam ūkio
+subjektui.
+12. Sąskaitų planas –
+sąskaitų, kuriose sukaupiama informacija, parodanti ūkio subjekto turtą,
+nuosavą kapitalą, finansavimo sumas, įsipareigojimus, pajamas ir sąnaudas,
+sąrašas.
+13. Supaprastinta apskaita – apskaita, tvarkoma
+darant paprastąjį įrašą.
+14. Tarptautiniai
+apskaitos standartai – kaip jie apibrėžti 2002 m. liepos 19 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1606/2002 dėl tarptautinių
+apskaitos standartų taikymo.
+15. Tarptautiniai viešojo
+sektoriaus apskaitos standartai – Tarptautinės buhalterių federacijos
+Viešojo sektoriaus apskaitos standartų valdybos patvirtintos viešojo sektoriaus
+subjektų ūkinių operacijų ir ūkinių įvykių registravimo apskaitoje ir
+finansinių ataskaitų sudarymo taisyklės.
+16. Turtas –
+materialiosios, nematerialiosios ir finansinės vertybės, kurias valdo ir
+naudoja ir (arba) kuriomis disponuoja ūkio subjektas, ir kurias naudojant
+tikimasi gauti ekonominės naudos.
+17. Ūkinė operacija – ūkio subjekto veikla,
+keičianti turto ir (arba) nuosavo kapitalo, finansavimo sumų bei
+įsipareigojimų dydį ir (arba) struktūrą.
+18. Ūkinis įvykis –
+nuo ūkio subjekto nepriklausantis faktas, keičiantis turto ir (arba) nuosavo
+kapitalo, finansavimo sumų bei įsipareigojimų dydį ir (arba) struktūrą.
+19. Ūkio subjekto vadovas – juridinio asmens
+vadovas arba jo administracijos vadovas, arba išteklių ar mokesčių fondą
+administruojančio (jį tvarkančio) subjekto vadovas, arba ūkio subjekto, kuris
+neturi vadovo, savininkas, arba kolektyvinio investavimo subjekto ir
+pensijų fondo valdymo įmonės vadovas. Ūkinėje bendrijoje ūkio subjekto vadovu
+laikytinas tikrasis narys, kuris paskirtas vykdyti Lietuvos Respublikos
+civilinio kodekso 2.82 straipsnio 3 dalyje nurodytas valdymo organo pareigas.
+20. Valdymo (vidaus) apskaita
+– informacijos, reikalingos ūkio subjektui valdyti, rinkimas, sisteminimas,
+įvertinimas ir pateikimas.
+21. Vyriausiasis
+buhalteris (buhalteris) – fizinis asmuo, tvarkantis ūkio subjekto
+buhalterinę apskaitą, arba struktūrinio buhalterinės apskaitos padalinio
+vadovas.
+22. Kitos šiame įstatyme vartojamos sąvokos
+suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos įmonių finansinės
+atskaitomybės įstatyme (toliau – Įmonių finansinės atskaitomybės įstatymas),
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme (toliau –
+Viešojo sektoriaus atskaitomybės įstatymas) ir kituose teisės aktuose.
 Straipsnio pakeitimai:
 [Nr. IX-1668](../../pakeitimai/2003/IX-1668.md), 2003-07-01, Žin., 2003, Nr. 73-3347 (2003-07-23)
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
 [Nr. X-1822](../../pakeitimai/2008/X-1822.md), 2008-11-14, Žin., 2008, Nr. 137-5371 (2008-11-29)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 3 straipsnis. Bendrieji apskaitos tvarkymo reikalavimai
 1. Apskaita
@@ -158,6 +258,17 @@ apskaitos standartus, atlieka Finansų ministerija.
 3. Ūkio subjektai, kurių
 vertybiniais popieriais prekiaujama reguliuojamoje rinkoje, apskaitą tvarko
 pagal tarptautinius apskaitos standartus.
+3 dalies
+redakcija nuo 2013-01-01:
+3. Pagal
+tarptautinius apskaitos standartus apskaitą tvarko ūkio subjektai, kurių
+vertybiniais popieriais prekiaujama reguliuojamoje rinkoje, finansų maklerio
+įmonės, reguliuojamos rinkos operatorius, Lietuvos
+centrinis vertybinių popierių depozitoriumas, valdymo įmonės, veikiančios pagal
+Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą, ir valdymo
+įmonės, veikiančios pagal Lietuvos Respublikos papildomo savanoriško pensijų
+kaupimo įstatymą, kredito įstaigos, išskyrus kredito unijas.
+
 4. Ribotos civilinės atsakomybės juridiniai asmenys,
 savo veikla siekiantys pelno, išskyrus šio straipsnio 3 dalyje nurodytus ūkio
 subjektus, tvarkydami apskaitą, vadovaujasi verslo apskaitos standartais arba
@@ -188,6 +299,25 @@ standartais. Neribotos civilinės atsakomybės juridiniai asmenys, tvarkydami
 apskaitą, vadovaujasi verslo apskaitos standartais
 tuo atveju, kai savo nuožiūra nusprendžia sudaryti finansines ataskaitas arba
 kai Įmonių finansinės atskaitomybės įstatymas įpareigoja jas sudaryti.
+4 dalies
+redakcija nuo 2013-01-01:
+*4. Ribotos civilinės atsakomybės juridiniai asmenys,
+savo veikla siekiantys pelno, išskyrus šio straipsnio 3 dalyje nurodytus ūkio
+subjektus, tvarkydami apskaitą, vadovaujasi verslo apskaitos standartais arba
+tarptautiniais apskaitos standartais. Verslo apskaitos standartus rengia,
+tvirtina ir „Valstybės žiniose“ skelbia Lietuvos Respublikos Vyriausybės
+įgaliota įstaiga. Verslo
+apskaitos standartų rengimo klausimais įstaigoje sudaromas kolegialus
+patariamasis organas – Apskaitos standartų komitetas. Verslo apskaitos
+standartai turi būti parengti vadovaujantis Europos Sąjungos teise ir
+tarptautiniais apskaitos standartais. Neribotos civilinės atsakomybės
+juridiniai asmenys, tvarkydami apskaitą, vadovaujasi verslo apskaitos standartais tuo atveju, kai savo nuožiūra
+nusprendžia sudaryti finansines ataskaitas arba kai Įmonių finansinės
+atskaitomybės įstatymas įpareigoja jas sudaryti.
+*Pastaba. 3
+straipsnio 4 dalis dėl Verslo apskaitos standartų rengimo klausimais įstaigoje
+sudaromo kolegialaus patariamojo organo – Apskaitos standartų komiteto –
+įsigalioja 2012 m. gegužės 1 d.
 
 5. Viešojo
 sektoriaus subjektai, tvarkydami apskaitą, vadovaujasi viešojo sektoriaus
@@ -199,8 +329,8 @@ federacijos Viešojo sektoriaus apskaitos standartų valdybos rengiamą metodik�
 (nurodymus, studijas).
 6. Audito ir apskaitos tarnyba – įstatymų nustatyta
 tvarka įsteigta viešoji įstaiga. Jos steigėja ir savininkė – valstybė. Audito
-ir apskaitos tarnybos savininko teises ir pareigas įgyvendina ir nuostatus
-tvirtina Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija.
+ir apskaitos tarnybos savininko teises ir pareigas įgyvendina ir nuostatus tvirtina
+Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija.
 6 dalis netenka
 galios nuo 2012-05-01.
 
@@ -216,17 +346,22 @@ teisės akto galios ir išreiškia verslo apskaitos standartų rengėjų nuomon�
 8. Viešojo sektoriaus apskaitos ir finansinės
 atskaitomybės standartų paaiškinimus teikia ir apskaitos tvarką taikantiems
 šiuos standartus viešojo sektoriaus subjektams nustato Finansų ministerija.
+8 dalies
+redakcija nuo 2013-01-01:
+8. Viešojo sektoriaus apskaitos ir finansinės
+atskaitomybės standartų paaiškinimus teikia Finansų ministerija.
 Straipsnio pakeitimai:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
 [Nr. X-1823](../../pakeitimai/2008/X-1823.md), 2008-11-14, Žin., 2008, Nr. 137-5372 (2008-11-29)
 [Nr. XI-1601](../../pakeitimai/2011/XI-1601.md), 2011-09-22, Žin., 2011, Nr. 121-5707 (2011-10-08)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 4 straipsnis.
 Reikalavimai apskaitos informacijai
-Ūkio subjektai apskaitą tvarko taip, kad apskaitos
-informacija būtų:
+Ūkio subjektai apskaitą tvarko taip, kad apskaitos informacija
+būtų:
 1) tinkama, objektyvi ir palyginama;
 2) pateikiama laiku;
 3) išsami ir naudinga vidaus ir išorės informacijos
@@ -235,13 +370,23 @@ vartotojams.
 5 straipsnis.
 Piniginis matas
 1. Apskaita
-tvarkoma ir apskaitos dokumentai surašomi naudojant Lietuvos Respublikos
-piniginį vienetą – litą, o prireikus – ir litą, ir užsienio valiutą.
+tvarkoma ir apskaitos dokumentai surašomi naudojant Lietuvos Respublikos piniginį
+vienetą – litą, o prireikus – ir litą, ir užsienio valiutą.
 2. Ūkiniai įvykiai ir ūkinės operacijos, kurių buvimas
 ir atlikimas ar rezultatų įforminimas Lietuvos Respublikos teisės aktų
 nustatyta tvarka susijęs su užsienio valiuta, apskaitoje perskaičiuojami į
 litus pagal Lietuvos banko nustatytą lito ir užsienio valiutos santykį,
 galiojantį ūkinio įvykio arba ūkinės operacijos atlikimo dieną.
+2 dalies
+redakcija nuo 2013-01-01:
+2. Ūkiniai įvykiai ir ūkinės operacijos, kurių buvimas
+ir atlikimas ar rezultatų įforminimas Lietuvos Respublikos teisės aktų
+nustatyta tvarka susijęs su užsienio valiuta, apskaitoje perskaičiuojami į
+litus pagal Lietuvos banko nustatytą lito ir užsienio valiutos santykį,
+galiojantį ūkinio įvykio arba ūkinės operacijos atlikimo dieną, arba pagal
+vadovaujantis kitais teisės aktais nustatytą lito ir užsienio valiutos santykį.
+Straipsnio pakeitimai:
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 ANTRASIS
 SKIRSNIS
@@ -259,9 +404,9 @@ visas ūkines operacijas ir ūkinius įvykius, susijusius su turto, nuosavo
 kapitalo, įsipareigojimų dydžio arba struktūros pasikeitimu.
 3. Ūkio subjektai, tvarkydami
 apskaitą, daro dvejybinį įrašą. Gyventojai, kurie verčiasi individualia veikla,
-neribotos civilinės atsakomybės juridiniai asmenys, kurie nėra pridėtinės vertės
-mokesčio mokėtojai ir neturi samdomų darbuotojų ataskaitiniais ir praėjusiais
-ataskaitiniais metais, gali pasirinkti supaprastintą apskaitą.
+neribotos civilinės atsakomybės juridiniai asmenys, kurie nėra pridėtinės
+vertės mokesčio mokėtojai ir neturi samdomų darbuotojų ataskaitiniais ir
+praėjusiais ataskaitiniais metais, gali pasirinkti supaprastintą apskaitą.
 4. Apskaitos dokumentai surašomi
 ir apskaitos registrai sudaromi lietuvių kalba, o prireikus – ir lietuvių, ir
 užsienio kalba. Gauti dokumentai, kurie surašyti užsienio kalba, prireikus turi
@@ -276,10 +421,40 @@ subjektams, ir Lietuvos banką, nustato Vyriausybė.
 turto nusidėvėjimo minimalius ir maksimalius ekonominius normatyvus
 viešojo sektoriaus subjektams, išskyrus įmones, priskiriamas viešojo sektoriaus
 subjektams, ir Lietuvos banką, nustato Vyriausybė.
+Straipsnio redakcija
+nuo 2013-01-01:
+6 straipsnis. Apskaitos tvarkymo nustatymas ir
+parinkimas
+1. Apskaitos
+metodų visumą, nustatytą teisės aktuose, kuriais reglamentuojamas apskaitos
+tvarkymas ir finansinių ataskaitų sudarymas, lemia ūkio subjekto teisinė forma,
+ūkio subjekto dydis, veiklos pobūdis ir nuosavybės forma.
+2. Į apskaitą
+privaloma įtraukti visas ūkines operacijas ir ūkinius įvykius, susijusius su
+turto, nuosavo kapitalo, finansavimo sumų, įsipareigojimų dydžio arba struktūros
+pasikeitimu.
+3. Ūkio subjektai apskaitai tvarkyti taiko
+dvejybinio įrašo būdą. Gyventojai, kurie verčiasi individualia veikla,
+neribotos civilinės atsakomybės juridiniai asmenys, kurie nėra pridėtinės
+vertės mokesčio mokėtojai ir neturi samdomų darbuotojų ataskaitiniais ir
+praėjusiais ataskaitiniais metais, gali pasirinkti supaprastintą apskaitą.
+4. Apskaitos dokumentai ir apskaitos registrai
+sudaromi lietuvių kalba, o prireikus – ir lietuvių, ir užsienio kalbomis. Gauti
+dokumentai, sudaryti užsienio kalba, prireikus turi būti išversti į lietuvių
+kalbą.
+5. Grynųjų
+pinigų priėmimo, išmokėjimo, jų apskaitos ir laikymo tvarką nustato Vyriausybė
+arba jos įgaliota institucija.
+6. Minimalią ilgalaikio materialiojo turto vertę
+viešojo sektoriaus subjektams nustato Vyriausybė.
+7. Ilgalaikio turto nusidėvėjimo minimalius ir
+maksimalius ekonominius normatyvus viešojo sektoriaus subjektams nustato
+Vyriausybė.
 Straipsnio pakeitimai:
 [Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10, Žin., 2002, Nr. 123-5548 (2002-12-24)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 7 straipsnis.
 Sąskaitų planas
@@ -297,13 +472,22 @@ viešojo sektoriaus subjektams, ir Lietuvos banką, privalomąjį bendrąjį
 sąskaitų planą, kitiems pelno nesiekiantiems ribotos civilinės atsakomybės
 juridiniams asmenims pavyzdinį sąskaitų planą rengia, tvirtina ir „Valstybės
 žiniose“ skelbia Finansų ministerija.
+2 dalies
+redakcija nuo 2013-01-01:
+2. Viešojo sektoriaus subjektams privalomąjį bendrąjį
+sąskaitų planą, kitiems pelno nesiekiantiems ribotos civilinės atsakomybės
+juridiniams asmenims pavyzdinį sąskaitų planą rengia, tvirtina ir „Valstybės
+žiniose“ skelbia Finansų ministerija.
+
 3. Ūkio subjektas susidaro savo
 sąskaitų planą. Jį tvirtina to ūkio subjekto vadovas.
 Straipsnio pakeitimai:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
-[Nr. XI-1601](../../pakeitimai/2011/XI-1601.md), 2011-09-22, Žin., 2011, Nr. 121-5707 (2011-10-08)
+[Nr. XI-1601](../../pakeitimai/2011/XI-1601.md), 2011-09-22,
+Žin., 2011, Nr. 121-5707 (2011-10-08)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 8 straipsnis.
 Valdymo (vidaus) apskaita
@@ -312,7 +496,8 @@ subjektai pasirenka savarankiškai.
 Straipsnio pakeitimai:
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
 
-9 straipsnis. Apskaitos politika
+9 straipsnis.
+Apskaitos politika
 1. Apskaitos politika – apskaitos principai, apskaitos
 metodai ir taisyklės, skirti ūkio subjekto apskaitai tvarkyti ir finansinėms
 ataskaitoms sudaryti.
@@ -321,10 +506,31 @@ parinkti apskaitos politiką ir ją įgyvendinti, atsižvelgdamas į konkrečias
 sąlygas, veiklos pobūdį ir vadovaudamasis arba verslo apskaitos standartais,
 arba tarptautiniais apskaitos standartais, arba viešojo sektoriaus apskaitos ir
 finansinės atskaitomybės standartais, arba kitais teisės aktais.
+Straipsnio
+redakcija nuo 2013-01-01:
+9 straipsnis.
+Apskaitos politika
+1. Ūkio subjekto vadovas
+turi parinkti apskaitos politiką ir ją įgyvendinti, atsižvelgdamas į konkrečias
+sąlygas, veiklos pobūdį ir vadovaudamasis arba verslo apskaitos standartais,
+arba tarptautiniais apskaitos standartais, arba viešojo sektoriaus apskaitos ir
+finansinės atskaitomybės standartais, arba kitais teisės aktais,
+reglamentuojančiais apskaitą ir finansinę atskaitomybę.
+2. Ūkio subjekto vadovo patvirtintoje
+apskaitos politikoje turi būti nurodoma:
+1) ūkio subjekto apskaitai taikomi apskaitos
+standartai ar kiti teisės aktai, reglamentuojantys apskaitą ir finansinę
+atskaitomybę;
+2) finansinių ataskaitų rinkinio sudėtis ir finansinėms ataskaitoms sudaryti taikomi apskaitos
+principai;
+3) apskaitos metodai ir taisyklės,
+kuriais vadovaujamasi registruojant ūkio subjekto turtą, nuosavą kapitalą,
+finansavimo sumas, įsipareigojimus, pajamas, sąnaudas ir (ar) pinigų srautus.
 Straipsnio pakeitimai:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 10 straipsnis.
 Apskaitos tvarkymas
@@ -349,6 +555,37 @@ apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti pats
 apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti pats
 gyventojas.
 Straipsnio
+redakcija nuo 2013-01-01:
+10 straipsnis.
+Apskaitos tvarkymas
+1. Ūkio subjekto apskaitą tvarko:
+1) vyriausiasis buhalteris (buhalteris);
+2) pagal sutartį apskaitos paslaugas teikianti įmonė
+arba apskaitos paslaugas savarankiškai teikiantis asmuo.
+2. Ūkio subjekto apskaitos tvarkyti negali ūkio
+subjekto vadovas, išskyrus šio straipsnio 6 dalyje nustatytą atvejį.
+3. Šio straipsnio 1 dalyje nurodyti fiziniai asmenys
+ir pagal sutartį apskaitos paslaugas teikiančios įmonės darbuotojai, teikiantys
+vyriausiojo buhalterio (buhalterio) pareigas atitinkančias paslaugas, turi
+atitikti šio įstatymo 101 straipsnyje nustatytus reikalavimus.
+Pastaba.
+Straipsnis papildomas nauja 3 dalimi nuo 2016-01-01.
+
+4. Šio straipsnio 1 dalies 2 punkte nurodyti asmenys
+turi atitikti šio įstatymo 102 straipsnyje nustatytus reikalavimus.
+5. Biudžetinių
+įstaigų apskaita tvarkoma šio straipsnio 1 dalies 1 punkte nustatyta tvarka
+arba centralizuotai.
+6. Individualios
+įmonės apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti
+tos įmonės savininkas.
+7. Ūkininko ūkio
+apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti pats
+ūkininkas arba ūkininko partneriai.
+8. Gyventojo, kuris verčiasi individualia veikla,
+apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti pats
+gyventojas.
+Straipsnio
 pakeitimai:
 [Nr. IX-1159](../../pakeitimai/2002/IX-1159.md), 2002-10-29, Žin., 2002, Nr. 112-4967 (2002-11-22)
 [Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10, Žin., 2002, Nr. 123-5548 (2002-12-24)
@@ -357,6 +594,70 @@ pakeitimai:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
+
+Įstatymas
+papildomas 101 straipsniu nuo 2016-01-01:
+101
+straipsnis. Reikalavimai asmenims, atliekantiems vyriausiojo buhalterio
+(buhalterio) pareigas arba teikiantiems vyriausiojo buhalterio (buhalterio)
+pareigas atitinkančias paslaugas
+1. Šio įstatymo 10 straipsnio 1 dalyje nurodyti
+fiziniai asmenys ir pagal sutartį apskaitos paslaugas teikiančios įmonės
+darbuotojai, teikiantys vyriausiojo buhalterio (buhalterio) pareigas
+atitinkančias paslaugas, turi atitikti šiuos reikalavimus:
+1) laikytis Buhalterių profesionalų etikos kodekse
+nustatytų profesinės etikos principų;
+2) būti išlaikęs profesinius buhalterinės apskaitos ir
+finansinės atskaitomybės egzaminą ir mokesčių egzaminą, kaip nurodyta šio
+straipsnio 2 dalyje.
+2. Ūkio subjektų organizuoti buhalterinės apskaitos ir
+finansinės atskaitomybės bei mokesčių egzaminai pripažįstami pagal Vyriausybės
+arba jos įgaliotos institucijos parengtą egzaminų pripažinimo tvarką.
+3. Vyriausybė arba jos įgaliota institucija atlieka
+šio straipsnio 1 dalies 2 punkte nustatytam reikalavimui įgyvendinti būtinas
+funkcijas:
+1) tvirtina šio straipsnio 1 dalies 2 punkte nurodytų
+egzaminų programas;
+2) tvirtina reikalavimus ūkio subjektams, turintiems
+teisę organizuoti šio straipsnio 1 dalies 2 punkte nurodytus egzaminus,
+tvirtina tokių ūkio subjektų sąrašą, įtraukimo į jį ir išbraukimo iš jo tvarką;
+3) nustato šio straipsnio 1 dalies 2 punkte nurodytų
+egzaminų organizavimo tvarką, vertinimo metodiką ir apeliacijų nagrinėjimo
+tvarką;
+4) nustato apmokėjimo už šio straipsnio 1 dalies 2
+punkte nurodytus egzaminus viešojo sektoriaus subjektų darbuotojams tvarką;
+5) vykdo šio straipsnio 1 dalies 2 punkte nurodytų
+egzaminų organizavimo ir vertinimo priežiūrą;
+6) tvarko asmenų, išlaikiusių šio straipsnio 1 dalies
+2 punkte nurodytus egzaminus, sąrašą ir nustato įrašymo į šį sąrašą ir
+išbraukimo iš jo tvarką;
+7) nustato Lietuvos Respublikos ir užsienio ūkio
+subjektų organizuotų buhalterinės apskaitos ir finansinės atskaitomybės bei
+mokesčių egzaminų pripažinimo tvarką.
+Įstatymas
+papildytas straipsniu :
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
+
+Įstatymas
+papildomas 102 straipsniu nuo 2013-01-01:
+102
+straipsnis. Apskaitos paslaugas teikiančios įmonės arba apskaitos paslaugas
+savarankiškai teikiančio asmens civilinės atsakomybės draudimas
+1. Apskaitos paslaugas teikianti įmonė arba apskaitos
+paslaugas savarankiškai teikiantis asmuo privalo apdrausti savo civilinę
+atsakomybę bendrosios civilinės atsakomybės draudimu. Bendrosios civilinės
+atsakomybės draudimo sutartis sudaroma Lietuvos Respublikos teisės aktų
+nustatyta tvarka.
+2. Metinė bendrosios civilinės atsakomybės draudimo
+suma turi būti ne mažesnė kaip
+10 000 Lt.
+3. Apskaitos paslaugas teikianti įmonė arba apskaitos
+paslaugas savarankiškai teikiantis asmuo privalo būti apsidraudę bendrosios
+civilinės atsakomybės draudimu visą apskaitos paslaugų teikimo laikotarpį.
+Įstatymas
+papildytas straipsniu :
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 11 straipsnis. Atsakomybė už
 buhalterinių įrašų teisingumą
@@ -372,15 +673,37 @@ paslaugas teikiančios įmonės arba centralizuotai tvarkančios apskaitą
 biudžetinės įstaigos atsakomybė nustatoma rašytinėje sutartyje, sudarytoje su
 užsakovu.
 Straipsnio
+redakcija nuo 2013-01-01:
+11 straipsnis. Atsakomybė už
+buhalterinių įrašų teisingumą
+1. Už
+buhalterinių įrašų teisingumą Lietuvos Respublikos teisės aktų nustatyta tvarka
+atsako vyriausiasis buhalteris (buhalteris) arba kiti šio įstatymo 10
+straipsnyje nurodyti asmenys, kurie tvarko ūkio subjekto apskaitą.
+2. Apskaitos
+paslaugas teikiančios įmonės arba apskaitos paslaugas savarankiškai teikiančio
+asmens, arba centralizuotai tvarkančios apskaitą biudžetinės įstaigos atsakomybė
+nustatoma rašytinėje sutartyje, sudaromoje su užsakovu. Prie sutarties pridedama apskaitos paslaugas teikiančios įmonės arba apskaitos
+paslaugas savarankiškai teikiančio asmens bendrosios
+civilinės atsakomybės draudimo sutartis.
+Straipsnio
 pakeitimai:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 TREČIASIS
 SKIRSNIS
 APSKAITOS
 DOKUMENTAI IR REGISTRAI.
 KLAIDŲ TAISYMAS
+Skirsnio
+pavadinimo redakcija nuo 2013-01-01:
+APSKAITOS
+DOKUMENTAI IR APSKAITOS REGISTRAI.
+KLAIDŲ TAISYMAS
+Skirsnio pavadinimas keistas:
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 12 straipsnis. Ūkinių operacijų ir ūkinių
 įvykių įforminimas ir registravimas
@@ -392,6 +715,14 @@ operacijos ir ūkinio įvykio metu arba jiems pasibaigus ar įvykus.
 operacijos ir ūkiniai įvykiai, kurie negali būti pagrįsti apskaitos
 dokumentais, pagrindžiami su jais susijusių ūkinių operacijų ir ūkinių įvykių
 apskaitos dokumentais.
+2 dalies
+redakcija nuo 2013-01-01:
+2. Ūkinės
+operacijos ir ūkiniai įvykiai, kurie negali būti pagrįsti apskaitos
+dokumentais, pagrindžiami su jais susijusių ūkinių operacijų ir ūkinių įvykių
+apskaitos dokumentais, surašant buhalterinę pažymą, kuri turi šio įstatymo 13
+straipsnio 1 dalyje nurodytus rekvizitus.
+
 3. Nuolatinių ir ilgalaikių paslaugų (energijos, dujų,
 ryšių, nuomos ir kitų) teikimo pagal sutartis arba paslaugų, įgytų naudojantis
 telekomunikacijų įranga, praėjusio laikotarpio, kuris negali būti ilgesnis negu
@@ -404,9 +735,16 @@ nuolatinių ir ilgalaikių paslaugų teikimo apskaitos dokumentai.
 registruose ūkinių operacijų ir ūkinių įvykių duomenys užregistruojami ūkinės
 operacijos arba ūkinio įvykio dieną arba iškart po to, kai yra galimybė tai
 padaryti.
+4 dalies
+redakcija nuo 2013-01-01:
+4. Apskaitos
+registruose ūkinių operacijų ir ūkinių įvykių duomenys užregistruojami ūkinės
+operacijos arba ūkinio įvykio dieną, arba iškart po to, kai yra galimybė tai
+padaryti, bet ne vėliau kaip per 4 mėnesius.
 Straipsnio pakeitimai:
 [Nr. IX-1668](../../pakeitimai/2003/IX-1668.md), 2003-07-01, Žin., 2003, Nr. 73-3347 (2003-07-23)
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 13 straipsnis.
 Apskaitos dokumentų rekvizitai
@@ -471,8 +809,7 @@ Straipsnio
 pakeitimai:
 [Nr. IX-679](../../pakeitimai/2001/IX-679.md), 2001-12-21, Žin., 2001, Nr. 110-3995 (2001-12-29)
 [Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10, Žin., 2002, Nr. 123-5548 (2002-12-24)
-[Nr. IX-1668](../../pakeitimai/2003/IX-1668.md), 2003-07-01,
-Žin., 2003, Nr. 73-3347 (2003-07-23)
+[Nr. IX-1668](../../pakeitimai/2003/IX-1668.md), 2003-07-01, Žin., 2003, Nr. 73-3347 (2003-07-23)
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 
 14 straipsnis.
@@ -480,16 +817,36 @@ Apskaitos dokumentų pasirašymas
 1. Ūkio
 subjekto vadovas patvirtina asmenų, kurie turi teisę surašyti ir pasirašyti
 arba tik pasirašyti apskaitos dokumentus, sąrašą ir jų parašų pavyzdžius.
-Apskaitos dokumentai pasirašomi asmeniškai arba Elektroninio parašo įstatymo
-nustatyta tvarka. Kai pagal sutartį apskaitą tvarko apskaitos paslaugas
-teikianti įmonė arba centralizuotai tvarkanti apskaitą biudžetinė įstaiga,
-dokumentų pasirašymo tvarka nustatoma sutartyje, sudarytoje su užsakovu.
+Apskaitos dokumentai pasirašomi asmeniškai arba Elektroninio parašo įstatymo nustatyta
+tvarka. Kai pagal sutartį apskaitą tvarko apskaitos paslaugas teikianti įmonė
+arba centralizuotai tvarkanti apskaitą biudžetinė įstaiga, dokumentų pasirašymo
+tvarka nustatoma sutartyje, sudarytoje su užsakovu.
 2. Už apskaitos dokumentų surašymą laiku ir teisingai,
 už juose esančių duomenų tikrumą ir ūkinių operacijų teisėtumą atsako apskaitos
 dokumentus surašę ir pasirašę asmenys.
 Straipsnio
+redakcija nuo 2013-01-01:
+14 straipsnis.
+Apskaitos dokumentų pasirašymas
+1. Ūkio
+subjekto vadovas nustato apskaitos dokumentų pasirašymo tvarką ir asmenų, kurie
+turi teisę surašyti ir pasirašyti arba tik pasirašyti apskaitos dokumentus,
+sąrašą. Apskaitos dokumentai pasirašomi asmeniškai arba Lietuvos Respublikos elektroninio
+parašo įstatymo nustatyta tvarka. Kai pagal sutartį apskaitą tvarko apskaitos
+paslaugas teikianti įmonė arba apskaitos paslaugas savarankiškai teikiantis
+asmuo, arba centralizuotai tvarkanti apskaitą biudžetinė įstaiga, dokumentų
+pasirašymo tvarka nustatoma sutartyje, sudaromoje su užsakovu.
+2. Už apskaitos dokumentų surašymą laiku ir teisingai,
+už juose esančių duomenų tikrumą ir ūkinių operacijų teisėtumą atsako apskaitos
+dokumentus surašę ir pasirašę asmenys. Ūkio subjekto vadovas atsako už
+teisingos, tikslios, išsamios ir laiku pateiktos informacijos apie ūkinius
+įvykius ir ūkines operacijas pateikimą vyriausiajam buhalteriui (buhalteriui)
+arba apskaitos paslaugas teikiančiai įmonei, arba apskaitos paslaugas
+savarankiškai teikiančiam asmeniui.
+Straipsnio
 pakeitimai:
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 15 straipsnis.
 Patikslinamieji apskaitos dokumentai
@@ -509,23 +866,70 @@ surašytame patikslinamajame apskaitos dokumente nurodomas nuolaidos teikimo
 laikotarpis ir to laikotarpio apyvartos suma, nuo kurios teikiama nuolaida, o
 tikslinamo dokumento pavadinimas ir jo surašymo data nenurodomi.
 Straipsnio
+redakcija nuo 2013-01-01:
+15 straipsnis.
+Patikslinamieji apskaitos dokumentai
+1. Kai prekės grąžinamos, nukainojamos, parduodamos su
+nuolaida, kai suteikiamos apyvartos nuolaidos, taip pat kai taisomos apskaitos
+dokumentų, kuriais įforminamos pirkimo–pardavimo operacijos, išrašymo metu
+padarytos, bet vėliau pastebėtos klaidos ir kitais atvejais rašomi
+patikslinamieji apskaitos dokumentai. Patikslinamieji pinigų apskaitos
+dokumentai nesurašomi. Patikslinamąjį apskaitos dokumentą surašo ūkio
+subjektas, kuris surašė apskaitos dokumentą, kurį reikia tikslinti, arba šalių
+susitarimu ūkio subjektas, kuris gavo šį apskaitos dokumentą.
+2. Patikslinamajame apskaitos dokumente, be šio
+įstatymo 13 straipsnio 1 ir 2 dalyse nurodytų rekvizitų, nurodomas tikslinamo
+dokumento pavadinimas ir jo surašymo data. Apyvartos nuolaidos
+suteikimo atveju surašytame patikslinamajame apskaitos dokumente nurodomas
+nuolaidos teikimo laikotarpis ir to laikotarpio apyvartos suma, nuo kurios
+teikiama nuolaida, o tikslinamo dokumento pavadinimas ir jo
+surašymo data nenurodomi.
+Straipsnio
 pakeitimai:
 [Nr. XI-1188](../../pakeitimai/2010/XI-1188.md), 2010-11-30, Žin., 2010, Nr. 145-7438 (2010-12-11)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 16 straipsnis.
 Apskaitos registrai
-1. Ūkinių operacijų ir ūkinių įvykių duomenys registruojami
-apskaitos registruose.
+1. Ūkinių operacijų ir ūkinių įvykių duomenys
+registruojami apskaitos registruose.
 2. Apskaitos registrų formą, turinį ir skaičių
 nusistato ūkio subjektas pagal savo poreikius.
 3. Apskaitos registruose ūkinės operacijos ir ūkiniai
-įvykiai registruojami pagal apskaitos dokumentus chronologine, sistemine, chronologine-sistemine
-arba kita tvarka. Apskaitos registrą pasirašo jį sudaręs asmuo.
+įvykiai registruojami pagal apskaitos dokumentus chronologine, sistemine,
+chronologine-sistemine arba kita tvarka. Apskaitos registrą pasirašo jį sudaręs
+asmuo.
 4. Apskaitos registrai gali būti rašomi ranka arba
 techninėmis priemonėmis. Apskaitos duomenis kompiuterinėse laikmenose galima
 saugoti tik tuo atveju, kai yra atspausdinti apskaitos registrai. Pasibaigus
 finansiniams metams, apskaitos registrai susiuvami (įrišami), jų lapai
 sunumeruojami, paskutiniame lape nurodomas lapų skaičius.
+Straipsnio
+redakcija nuo 2013-01-01:
+16 straipsnis.
+Apskaitos registrai
+1. Ūkinių operacijų ir ūkinių įvykių duomenys
+registruojami apskaitos registruose.
+2. Apskaitos registrų formą, turinį ir skaičių
+nusistato ūkio subjektas pagal savo poreikius.
+3. Apskaitos registruose ūkinės operacijos ir ūkiniai
+įvykiai registruojami pagal apskaitos dokumentus chronologine, sistemine,
+chronologine-sistemine tvarka. Apskaitos registrą pasirašo jį sudaręs asmuo
+asmeniškai arba saugiu kvalifikuotu elektroniniu parašu.
+4. Apskaitos registrai gali būti sudaromi rankiniu
+būdu arba techninėmis priemonėmis.
+5. Vyriausybės arba jos įgaliotos institucijos
+nustatyta tvarka ir atvejais viešojo sektoriaus subjektai ir ūkio subjektai,
+sudarydami apskaitos registrus techninėmis priemonėmis, vadovaujasi Vyriausybės
+arba jos įgaliotos institucijos parengta standartinės apskaitos duomenų
+rinkmenos technine specifikacija ir techniniais reikalavimais, pagal kuriuos vidaus
+ir išorės apskaitos dokumentų informacijos naudotojams apskaitos dokumentų
+duomenys būtų teikiami standartinėje apskaitos duomenų rinkmenoje.
+Pastaba. 5 dalis
+įsigalioja 2016-01-01.
+Straipsnio
+pakeitimai:
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 17 straipsnis. Finansinės ataskaitos
 Finansinės ataskaitos sudaromos
@@ -540,6 +944,12 @@ pakeitimai:
 Klaidų taisymas
 1. Pinigų apskaitos dokumentus taisyti draudžiama. Jei
 padaryta klaida, pinigų apskaitos dokumentas anuliuojamas ir surašomas naujas.
+1 dalies
+redakcija nuo 2013-01-01:
+1. Pinigų apskaitos dokumentus taisyti draudžiama.
+Jeigu padaryta klaida, pinigų apskaitos dokumentas anuliuojamas ir laikomas
+negaliojančiu, po to surašomas naujas pinigų apskaitos dokumentas.
+
 2. Visuose apskaitos dokumentuose draudžiama taisyti
 dokumento surašymo datą.
 3. Apskaitos dokumentuose galima taisyti kiekį, sumą
@@ -557,9 +967,21 @@ pažymą. Šalia ištaisyto įrašo pasirašo taisomą dokumentą pasirašę asm
 nurodoma taisymo data. Klaidos apskaitos registruose, pastebėtos po metinių
 finansinių ataskaitų sudarymo ir patvirtinimo, taisomos tik surašant
 buhalterinę pažymą.
+4 dalies
+redakcija nuo 2013-01-01:
+4. Klaidos apskaitos registruose, pastebėtos iki
+metinių finansinių ataskaitų sudarymo ir patvirtinimo, gali būti taisomos
+perbraukiant klaidingą tekstą ir skaičių taip, kad būtų galima juos
+perskaityti, ir įrašant teisingą skaičių ar tekstą arba surašant buhalterinę
+pažymą. Šalia ištaisyto įrašo pasirašo taisomą dokumentą pasirašę asmenys ir
+nurodoma taisymo data. Klaidos apskaitos registruose, pastebėtos po metinių
+finansinių ataskaitų sudarymo ir patvirtinimo, taisomos tik einamaisiais
+finansiniais metais surašant buhalterinę pažymą, kuri turi šio įstatymo 13
+straipsnio 1 dalyje nurodytus rekvizitus.
 Straipsnio pakeitimai:
 [Nr. IX-1668](../../pakeitimai/2003/IX-1668.md), 2003-07-01, Žin., 2003, Nr. 73-3347 (2003-07-23)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 KETVIRTASIS
 SKIRSNIS
@@ -575,17 +997,35 @@ tvarka, kuri turi numatyti priemones, užtikrinančias dokumentų saugumą.
 dokumentai ir apskaitos registrai saugomi ūkio subjekto vadovo nustatyta
 tvarka, laikantis Archyvų departamento prie Lietuvos Respublikos Vyriausybės
 nustatytų dokumentų saugojimo terminų.
+2 dalies
+redakcija nuo 2013-01-01:
+2. Patvirtinus finansines ataskaitas, apskaitos
+dokumentai ir apskaitos registrai saugomi ūkio subjekto vadovo nustatyta tvarka
+vadovaujantis Lietuvos Respublikos dokumentų ir archyvų įstatymo (toliau –
+Dokumentų ir archyvų įstatymas) nuostatomis.
+
 3. Likviduotų ūkio subjektų apskaitos dokumentai ir
 apskaitos registrai saugomi Dokumentų ir archyvų įstatymo nustatyta tvarka.
 4. Jei pasikeičia ūkio subjekto vadovas, apskaitos
 dokumentus, apskaitos registrus, finansines ataskaitas ir metinius pranešimus arba veiklos ataskaitas
 perima paskirtas naujas ūkio subjekto vadovas.
 5. Neteko galios nuo 2008 m. lapkričio 29 d.
+5 dalies
+redakcija nuo 2013-01-01:
+5. Jeigu pasikeičia ūkio subjekto vyriausiasis
+buhalteris (buhalteris) arba apskaitos paslaugas teikianti įmonė, arba
+apskaitos paslaugas savarankiškai teikiantis asmuo, ūkio subjekto vadovo
+nustatyta tvarka ir per nustatytą laikotarpį ūkio subjekto vyriausiasis
+buhalteris (buhalteris) arba apskaitos paslaugas teikianti įmonė, arba
+apskaitos paslaugas savarankiškai teikiantis asmuo apskaitos dokumentus,
+apskaitos registrus ir sudarytas finansines
+ataskaitas perduoda tvarkyti ūkio subjekto vadovo paskirtam asmeniui.
 Straipsnio
 pakeitimai:
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
 [Nr. X-1822](../../pakeitimai/2008/X-1822.md), 2008-11-14, Žin., 2008, Nr. 137-5371 (2008-11-29)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 20
 straipsnis. Apskaitos dokumentų, apskaitos registrų dingimo ir paėmimo
@@ -598,19 +1038,46 @@ priima sprendimą dėl jų atkūrimo Vyriausybės nustatyta tvarka.
 įstaigos, turinčios teisę įstatymų nustatyta tvarka paimti ūkio subjektų
 apskaitos dokumentus, gali juos paimti jų veiklą reglamentuojančių įstatymų
 nustatyta tvarka, surašiusios apskaitos dokumentų paėmimo aktą.
+2 dalies
+redakcija nuo 2013-01-01:
+2. Valstybės institucijos ir
+įstaigos, turinčios teisę įstatymų nustatyta tvarka paimti ūkio subjektų
+apskaitos dokumentus ir apskaitos registrus, gali juos paimti jų veiklą
+reglamentuojančių įstatymų nustatyta tvarka, surašiusios dokumentų paėmimo
+aktą.
+Straipsnio
+pakeitimai:
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 PENKTASIS SKIRSNIS
 ATSAKOMYBĖ UŽ
 APSKAITOS ORGANIZAVIMĄ IR APSKAITOS DOKUMENTŲ IŠSAUGOJIMĄ. KOMERCINĖ PASLAPTIS
+Skirsnio
+pavadinimo redakcija nuo 2013-01-01:
+ATSAKOMYBĖ UŽ APSKAITOS ORGANIZAVIMĄ, APSKAITOS
+DOKUMENTŲ IR APSKAITOS REGISTRŲ IŠSAUGOJIMĄ.
+KOMERCINĖ PASLAPTIS
 
-21
-straipsnis. Atsakomybė už apskaitos organizavimą ir apskaitos dokumentų
+21 straipsnis.
+Atsakomybė už apskaitos organizavimą ir apskaitos dokumentų
 išsaugojimą
 
 1. Už apskaitos organizavimą pagal šio Įstatymo
 reikalavimus atsako ūkio subjekto vadovas.
 2. Už apskaitos dokumentų išsaugojimą įstatymų
 nustatyta tvarka atsako ūkio subjekto vadovas.
+Straipsnio redakcija
+nuo 2013-01-01:
+21
+straipsnis. Atsakomybė už apskaitos organizavimą, apskaitos dokumentų ir
+apskaitos registrų išsaugojimą
+1. Už apskaitos organizavimą pagal šio įstatymo
+reikalavimus atsako ūkio subjekto vadovas.
+2. Už apskaitos dokumentų ir apskaitos registrų
+išsaugojimą įstatymų nustatyta tvarka atsako ūkio subjekto vadovas.
+Straipsnio
+pakeitimai:
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 22 straipsnis. Komercinė paslaptis
 Apskaitos informacija, kuri nenurodoma finansinėse
@@ -670,8 +1137,7 @@ Vyriausybės ir Finansų ministerijos išleisti teisės aktai, reglamentuojantys
 buhalterinės apskaitos tvarkymą.
 Straipsnio
 pakeitimai:
-[Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18,
-Žin., 2003, Nr. 123-5586 (2003-12-30)
+[Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą
 įstatymą.
@@ -697,12 +1163,19 @@ reglamentas (EB) Nr. 1606/2002 dėl tarptautinių apskaitos standartų taikymo (
 apskaitos standartus pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr.
 1606/2002 (OL 2004 m. specialusis leidimas, 13 skyrius, 32 tomas,
 p. 4).
+3 punkto redakcija
+nuo 2013-01-01:
+3. 2008 m. lapkričio 3 d. Komisijos
+reglamentas (EB) Nr. 1126/2008, priimantis tam tikrus tarptautinius apskaitos
+standartus pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1606/2002
+(OL 2008 L 320, p. 1).
 Įstatymas
 papildytas priedu:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 Priedo
 pakeitimai:
 [Nr. X-1679](../../pakeitimai/2008/X-1679.md), 2008-07-03, Žin., 2008, Nr. 82-3236 (2008-07-19)
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
 
 _______________
 
@@ -727,8 +1200,7 @@ APSKAITOS ĮSTATYMO 1 IR 10 STRAIPSNIŲ PAPILDYMO ĮSTATYMAS
 Įstatymas neteko galios nuo 2003 m. sausio 1 d. Tai nusako:
 Lietuvos Respublikos
 Seimas, Įstatymas
-[Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10,
-Žin., 2002, Nr. 123-5548 (2002-12-24)
+[Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10, Žin., 2002, Nr. 123-5548 (2002-12-24)
 BUHALTERINĖS APSKAITOS
 ĮSTATYMO 1 IR 10 STRAIPSNIŲ PAPILDYMO ĮSTATYMO PRIPAŽINIMO NETEKUSIU GALIOS IR
 BUHALTERINĖS APSKAITOS ĮSTATYMO 1, 6, 10 IR 13 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
@@ -868,8 +1340,8 @@ APSKAITOS ĮSTATYMO 15 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-1405](../../pakeitimai/2011/XI-1405.md), 2011-05-24, Žin., 2011, Nr. 71-3367 (2011-06-11)
-BUHALTERINĖS
-APSKAITOS ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+BUHALTERINĖS APSKAITOS
+ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 16.
 Lietuvos
@@ -887,7 +1359,26 @@ BUHALTERINĖS APSKAITOS ĮSTATYMO 1 STRAIPSNIO
 PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2012 m. sausio 1 d.
 
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1988](../../pakeitimai/2012/XI-1988.md), 2012-04-24, Žin., 2012, Nr. 51-2531 (2012-05-03)
+BUHALTERINĖS
+APSKAITOS ĮSTATYMO 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21
+STRAIPSNIŲ, TREČIOJO, PENKTOJO SKIRSNIŲ PAVADINIMŲ IR PRIEDO PAKEITIMO IR
+PAPILDYMO IR ĮSTATYMO PAPILDYMO 10(1) IR 10(2) STRAIPSNIAIS ĮSTATYMAS
+Šis įstatymas,
+išskyrus šio straipsnio 2 dalyje nustatytą atvejį, šio įstatymo 8 straipsnio 3
+dalį, 9 straipsnį ir šio įstatymo 16 straipsniu keičiamo 16 straipsnio 5 dalį,
+įsigalioja 2013 m. sausio 1 d.
+Šio įstatymo 3
+straipsnio 2 dalis dėl Verslo apskaitos standartų rengimo klausimais įstaigoje
+sudaromo kolegialaus patariamojo organo – Apskaitos standartų komiteto –
+įsigalioja 2012 m. gegužės 1 d.
+Šio įstatymo 8
+straipsnio 3 dalis, 9 straipsnis ir šio įstatymo 16 straipsniu keičiamo 16
+straipsnio 5 dalis įsigalioja 2016 m. sausio 1 d.
+
 *** Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė (2012-01-06)
+Redagavo Aušrinė Trapinskienė (2012-05-07)
                   ausrine.trapinskiene@lrs.lt
