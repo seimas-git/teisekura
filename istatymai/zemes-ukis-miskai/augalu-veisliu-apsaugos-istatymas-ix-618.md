@@ -14,7 +14,9 @@ BENDROSIOS NUOSTATOS
 
 1. Įstatymas reglamentuoja fizinių ir juridinių asmenų santykius, susijusius su augalų veislių teisine apsauga ir naudojimu.
 
-2. Įstatymas taikomas žemės ūkio ministro patvirtinto augalų genčių ir rūšių sąrašo veislėms.
+2. Įstatymas taikomas visų žemės ūkio, daržo, sodo ir dekoratyvių augalų genčių ir rūšių veislėms.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
 3. Šiuo Įstatymu įgyvendinamas Europos Sąjungos teisės aktas, nurodytas Įstatymo priede.
 Papildyta straipsnio dalimi:
@@ -36,19 +38,29 @@ Papildyta straipsnio dalimi:
 
 3) laikoma atskiru vienetu dėl gebėjimo dauginantis išlaikyti visus tos veislės augalams būdingus požymius nepakitusius.
 
-5. Augalų genčių ir rūšių sąrašas – žemės ūkio ministro tvirtinamas augalų genčių ir rūšių, kurių veislėms šiuo Įstatymu suteikiama teisinė apsauga, sąrašas.
+5. Augalų taksonas – bet kuri taksonominė augalų grupė (klasė, eilė, šeima, gentis, rūšis, porūšis, varietetas, forma).
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-6. Augalų taksonas – bet kuri taksonominė augalų grupė (klasė, eilė, šeima, gentis, rūšis, porūšis, varietetas, forma).
+6. Dauginamoji medžiaga – sėkla, visas augalas ar vegetatyvinė augalo dalis (skiepūgliai, poskiepiai, ūgliai, šakniastiebių dalys, stiebagumbiai ir kt.), skirti tam tikros veislės augalams dauginti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-7. Dauginamoji medžiaga – sėkla, visas augalas ar vegetatyvinė augalo dalis (skiepūgliai, poskiepiai, ūgliai, šakniastiebių dalys, stiebagumbiai ir kt.), skirti tam tikros veislės augalams dauginti.
+7. Genotipas – organizmo paveldimumo veiksnių visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-8. Genotipas – organizmo paveldimumo veiksnių visuma.
+8. Licencinė sutartis – raštiškas selekcininko susitarimas su fiziniais ar juridiniais asmenimis ar Lietuvos Respublikoje įsteigtais Europos Sąjungos valstybėse narėse ir kitose Europos ekonominės erdvės valstybėse įsteigtų įmonių filialais, kuriuo šiems asmenims suteikiama teisė nurodytoje teritorijoje sutartomis sąlygomis dauginti ir tiekti rinkai veislės, kuriai suteikta teisinė apsauga, dauginamąją medžiagą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-9. Licencinė sutartis – raštiškas selekcininko susitarimas su fiziniais ar juridiniais asmenimis ar Lietuvos Respublikoje įsteigtais Europos Sąjungos valstybėse narėse ir kitose Europos ekonominės erdvės valstybėse įsteigtų įmonių filialais, kuriuo šiems asmenims suteikiama teisė nurodytoje teritorijoje sutartomis sąlygomis dauginti ir tiekti rinkai veislės, kuriai suteikta teisinė apsauga, dauginamąją medžiagą.
+9. Licencinis užmokestis – pagal licencinę sutartį mokamas užmokestis.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-10. Licencinis užmokestis – pagal licencinę sutartį mokamas užmokestis.
-
-11. Selekcininkas:
+10. Selekcininkas:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
 1) vienas ar keli fiziniai asmenys, sukūrę ar atradę ir išskyrę naują augalo veislę;
 
@@ -60,13 +72,21 @@ Straipsnio punkto pakeitimai:
 
 4) teisių perėmėjas, įgijęs turtines teises į veislę iš šios dalies 1-3 punktuose nurodytų asmenų.
 
-12. Selekcinis užmokestis – ūkininko ar kito žemės naudotojo selekcininkui mokamas užmokestis už savo ūkyje užaugintą ir toliau sėjai savo ūkyje naudojamą saugomos veislės dauginamąją medžiagą.
+11. Selekcinis užmokestis – ūkininko ar kito žemės naudotojo selekcininkui mokamas užmokestis už savo ūkyje užaugintą ir toliau sėjai savo ūkyje naudojamą saugomos veislės dauginamąją medžiagą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-13. Valstybės ūkiui svarbi saugoma veislė – veislė, reikalinga tam tikrų savybių turinčios dauginamosios medžiagos tiekimui rinkai užtikrinti.
+12. Valstybės ūkiui svarbi saugoma veislė – veislė, reikalinga tam tikrų savybių turinčios dauginamosios medžiagos tiekimui rinkai užtikrinti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-14. Veislės teisinės apsaugos paraiška – Lietuvos Respublikoje saugomų augalų veislių sąrašo tvarkytojui pateikiamas raštiškas prašymas suteikti veislei teisinę apsaugą.
+13. Veislės teisinės apsaugos paraiška – Lietuvos Respublikoje saugomų augalų veislių sąrašo tvarkytojui pateikiamas raštiškas prašymas suteikti veislei teisinę apsaugą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
-15. Visuotinai žinoma veislė – veislė, kuri tampa visuotinai žinoma nuo paraiškos pateikimo bet kurioje valstybėje dienos, sudarius galimybę suteikti veislei teisinę apsaugą arba įrašyti ją į oficialų veislių sąrašą.
+14. Visuotinai žinoma veislė – veislė, kuri tampa visuotinai žinoma nuo paraiškos pateikimo bet kurioje valstybėje dienos, sudarius galimybę suteikti veislei teisinę apsaugą arba įrašyti ją į oficialų veislių sąrašą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
 
 Straipsnio pakeitimai:
 [Nr. X-862](../../pakeitimai/2006/X-862.md), 2006-10-19, Žin., 2006, Nr. 118-4453 (2006-11-04), i. k. 1061010ISTA000X-862
@@ -651,3 +671,8 @@ Lietuvos Respublikos augalų veislių apsaugos įstatymo 1, 2, 4, 5, 18, 19, 24,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1022](../../pakeitimai/2010/XI-1022.md), 2010-09-21, Žin., 2010, Nr. 118-5995 (2010-10-02), i. k. 1101010ISTA0XI-1022
 Lietuvos Respublikos augalų veislių apsaugos įstatymo 2 ir 9 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1994](../../pakeitimai/2012/XI-1994.md), 2012-04-26, Žin., 2012, Nr. 53-2643 (2012-05-08), i. k. 1121010ISTA0XI-1994
+Lietuvos Respublikos augalų veislių apsaugos įstatymo 1 ir 2 straipsnių pakeitimo įstatymas
