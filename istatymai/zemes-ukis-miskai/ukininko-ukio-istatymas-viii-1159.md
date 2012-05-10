@@ -66,7 +66,9 @@ ANTRASIS SKIRSNIS
 
 2. Ūkininkas su partneriais, nurodytais Ūkininkų ūkių registre, ir talkininkais darbo sutarčių nesudaro.
 
-3. Ūkininko ir jo partnerių turto valdymą ir naudojimą nustato Civilinis kodeksas.
+3. Ūkininko ir jo partnerių turto valdymą, naudojimą ir disponavimą juo nustato Lietuvos Respublikos civilinis kodeksas. Ūkininko bankroto proceso metu ūkininko turto valdymui, naudojimui ir disponavimui juo taikomas ir Lietuvos Respublikos fizinių asmenų bankroto įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2004](../../pakeitimai/2012/XI-2004.md), 2012-05-10, Žin., 2012, Nr. 57-2827 (2012-05-19), i. k. 1121010ISTA0XI-2004
 
 TREČIASIS SKIRSNIS
 ŪKININKO ŪKIO REGISTRAVIMAS
@@ -234,3 +236,8 @@ Lietuvos Respublikos ūkininko ūkio įstatymo 3 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1510](../../pakeitimai/2011/XI-1510.md), 2011-06-23, Žin., 2011, Nr. 86-4152 (2011-07-13), i. k. 1111010ISTA0XI-1510
 Lietuvos Respublikos ūkininko ūkio įstatymo 10 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2004](../../pakeitimai/2012/XI-2004.md), 2012-05-10, Žin., 2012, Nr. 57-2827 (2012-05-19), i. k. 1121010ISTA0XI-2004
+Lietuvos Respublikos ūkininko ūkio įstatymo 5 straipsnio pakeitimo įstatymas
