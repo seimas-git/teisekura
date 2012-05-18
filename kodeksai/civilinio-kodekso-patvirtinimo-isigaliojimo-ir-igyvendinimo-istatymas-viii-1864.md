@@ -568,8 +568,7 @@ Skelbiu
 šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                           VALDAS ADAMKUS
-
-                                                                                    PATVIRTINTAS
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                     PATVIRTINTAS
                                                                                                 2000 m. liepos 18 d.
                                                                                                 įstatymu
 Nr. VIII-1864
@@ -810,8 +809,9 @@ aiškinimą, jos taikymo praktiką ir doktriną atitinkamoje užsienio valstybė
 pateikia ginčo šalis, kuri remiasi užsienio teise. Ginčo šalies prašymu teismas
 gali padėti jai surinkti informaciją apie taikytiną užsienio teisę.
 3. Jeigu teismui
-ar ginčo šaliai, kuri remiasi užsienio teise, nepavyksta įvykdyti šio straipsnio
-1 ir 2 dalyse numatytos pareigos, taikoma Lietuvos Respublikos teisė.
+ar ginčo šaliai, kuri remiasi užsienio teise, nepavyksta įvykdyti šio
+straipsnio 1 ir 2 dalyse numatytos pareigos, taikoma Lietuvos Respublikos
+teisė.
 4. Išimtiniais
 atvejais, kai būtina imtis skubių laikinų asmens teisių ar jo turto apsaugos
 priemonių, kol bus nustatyta ginčui taikytina teisė ir jos turinys, teismas
@@ -1604,10 +1604,10 @@ numatytais atvejais.
 
 1.65
 straipsnis. Valios išreiškimas viešu skelbimu
-1. Įstatymų ar
-sutarties nustatytais atvejais asmuo turi teisę išreikšti savo valią viešu
-skelbimu šio straipsnio nustatyta tvarka (viešas įgaliojimas, viešas įgaliojimo
-panaikinimas ir kt.).
+1. Įstatymų ar sutarties
+nustatytais atvejais asmuo turi teisę išreikšti savo valią viešu skelbimu šio
+straipsnio nustatyta tvarka (viešas įgaliojimas, viešas įgaliojimo panaikinimas
+ir kt.).
 2. Viešas
 skelbimas skelbiamas paskutinės žinomos kitos sandorio šalies gyvenamosios ar
 verslo vietos arba viešai išreiškiančio savo valią asmens gyvenamosios ar
@@ -1641,9 +1641,9 @@ laikomas sudarytu su naikinamąja sąlyga, jeigu šalys sandoriu nustatomų teis
 ir pareigų pasibaigimą padarė priklausomą nuo aplinkybės, kurios buvimas ar
 nebuvimas nežinomas.
 4. Jeigu teisių
-ar pareigų atsiradimą, pasikeitimą ar pabaigą šalys padarė priklausomus nuo neteisėtos
-arba viešajai tvarkai ar gerai moralei prieštaraujančios sąlygos įvykdymo arba
-nuo neteisėtų veiksmų atlikimo, tai toks sandoris yra niekinis.
+ar pareigų atsiradimą, pasikeitimą ar pabaigą šalys padarė priklausomus nuo
+neteisėtos arba viešajai tvarkai ar gerai moralei prieštaraujančios sąlygos
+įvykdymo arba nuo neteisėtų veiksmų atlikimo, tai toks sandoris yra niekinis.
 
 1.67 straipsnis.
 Nesąžiningo sukliudymo ar padėjimo sąlygai atsirasti pasekmės
@@ -1690,8 +1690,7 @@ asmenys sandorius sudaro patys arba per atstovus. Neleidžiama sudaryti sandorio
 per atstovą, jeigu to pobūdžio sandorį kaip to sandorio šalis gali sudaryti tik
 asmeniškai pats fizinis asmuo, taip pat įstatymų numatytų kitų sandorių.
 2. Juridinių
-asmenų vardu sandorius sudaro jų steigimo dokumentuose numatyti organai arba
-atstovai.
+asmenų vardu sandorius sudaro jų steigimo dokumentuose numatyti organai arba atstovai.
 
 1.71
 straipsnis. Sandorių forma
@@ -1746,22 +1745,36 @@ faksimilinio ryšio ar kitokiais telekomunikacijų galiniais įrenginiais, jeigu
 yra užtikrinta teksto apsauga ir galima identifikuoti parašą.
 3. Šalys
 susitarimu gali nustatyti papildomų rašytinės sandorio formos reikalavimų (tam
-tikrų asmenų parašų buvimas, dokumento antspaudavimas, specialios formos
-dokumento surašymas ir t. t.) bei numatyti tokių papildomų reikalavimų
-nesilaikymo teisines pasekmes. Kai šalys šių reikalavimų nesilaiko, sandoris
-laikomas nesudarytu, jeigu šalių susitarimu nenustatyta ko kita.
+tikrų asmenų parašų buvimas, dokumento antspaudavimas, specialios formos dokumento
+surašymas ir t. t.) bei numatyti tokių papildomų reikalavimų nesilaikymo
+teisines pasekmes. Kai šalys šių reikalavimų nesilaiko, sandoris laikomas
+nesudarytu, jeigu šalių susitarimu nenustatyta ko kita.
 
 1.74
 straipsnis. Notarinė sandorių forma
 1. Notarine
 forma turi būti sudaromi:
+
+Dalies redakcija
+iki 2013-03-01
 1) daiktinių
 teisių į nekilnojamąjį daiktą perleidimo ir daiktinių teisių bei nekilnojamojo
 daikto suvaržymo sandoriai;
+Dalies redakcija
+nuo 2013-03-01
+1) daiktinių
+teisių į nekilnojamąjį daiktą perleidimo ir daiktinių teisių bei nekilnojamojo
+daikto suvaržymo sandoriai, išskyrus bankroto proceso metu sudaromus
+nekilnojamojo daikto perleidimo sandorius, jeigu šiame kodekse nenustatyta
+kitaip;
+
 2) vedybų
 sutartys (ikivedybinė ir povedybinė);
 3) kiti
 sandoriai, kuriems šis kodeksas nustato privalomą notarinę formą.
+Straipsnio
+pakeitimai:
+[Nr. XI-2001](../pakeitimai/2012/XI-2001.md), 2012-05-10, Žin., 2012, Nr. 57-2824 (2012-05-19)
 
 1.75
 straipsnis. Teisinė sandorių registracija
@@ -1778,9 +1791,9 @@ trečiuosius asmenis ir įrodinėti savo teisių prieš trečiuosius asmenis
 remdamosi kitais įrodymais.
 3. Jeigu tą patį
 daiktą ar daiktines teises įgijo keli asmenys, tačiau vienas asmuo sandorį
-įregistravo, o kiti ne, tai laikoma, kad daiktą ar daiktines teises įgijo
-sandorį įregistravęs asmuo. Jeigu nė vienas asmuo sandorio neįregistravo,
-laikoma, kad teises įgijo pirmasis sandorį sudaręs asmuo.
+įregistravo, o kiti ne, tai laikoma, kad daiktą ar daiktines teises įgijo sandorį
+įregistravęs asmuo. Jeigu nė vienas asmuo sandorio neįregistravo, laikoma, kad
+teises įgijo pirmasis sandorį sudaręs asmuo.
 4. Jeigu tas
 pačias teises į daiktą ar daiktines teises įregistravo keli asmenys, tai
 laikoma, kad teises įgijo pirmasis sandorį įregistravęs asmuo.
@@ -1870,9 +1883,9 @@ sandorio negaliojimo pasekmių.
 3. Restitucijos
 taisykles nustato šio kodekso šeštosios knygos normos.
 4. Turtas, buvęs
-pripažinto negaliojančiu sandorio dalyku, negali būti išreikalautas iš jį sąžiningai
-įgijusio trečiojo asmens, išskyrus šio kodekso 4.96 straipsnio 1, 2 ir 3 dalyse
-numatytus atvejus.
+pripažinto negaliojančiu sandorio dalyku, negali būti išreikalautas iš jį
+sąžiningai įgijusio trečiojo asmens, išskyrus šio kodekso 4.96 straipsnio 1, 2
+ir 3 dalyse numatytus atvejus.
 
 1.81
 straipsnis. Viešajai tvarkai ar gerai moralei prieštaraujančio sandorio
@@ -1908,9 +1921,9 @@ būti pripažįstami negaliojančiais.
 sandorio pripažinimo negaliojančiu šiame straipsnyje numatytais pagrindais turi
 teisę pareikšti pats juridinis asmuo, jo steigėjas (steigėjai) arba juridinio
 asmens dalyvis (dalyviai). Įstatymai gali nustatyti ir kitus asmenis, turinčius
-teisę pareikšti tokį ieškinį, arba specialius reikalavimus, kuriuos turi atitikti
-tą ieškinį reiškiantys asmenys (pvz., tam tikro akcijų (balsų) skaičiaus
-turėjimas).
+teisę pareikšti tokį ieškinį, arba specialius reikalavimus, kuriuos turi
+atitikti tą ieškinį reiškiantys asmenys (pvz., tam tikro akcijų (balsų)
+skaičiaus turėjimas).
 4. Tokiems
 sandoriams yra taikomos šio kodekso 1.80 straipsnio 2 dalies nuostatos.
 
@@ -1971,9 +1984,9 @@ sandoriams taikomos šio kodekso 1.80 straipsnio 2 dalies nuostatos.
 
 1.87
 straipsnis. Apsimestinio sandorio negaliojimas
-1. Jeigu sandoris
-sudarytas kitam sandoriui pridengti, taikomos sandoriui, kurį šalys iš tikrųjų
-turėjo galvoje, taikytinos taisyklės.
+1. Jeigu
+sandoris sudarytas kitam sandoriui pridengti, taikomos sandoriui, kurį šalys iš
+tikrųjų turėjo galvoje, taikytinos taisyklės.
 2. Jeigu
 apsimestiniu sandoriu yra pažeistos trečiųjų asmenų teisės ar teisėti
 interesai, šie asmenys, gindami savo teises, gali panaudoti apsimetimo faktą
@@ -1983,9 +1996,9 @@ sandorio šalys apsimestinio sandorio sudarymo fakto negali panaudoti prieš
 trečiuosius asmenis, kurie sąžiningai įgijo teises apsimestinio sandorio
 pagrindu.
 
-1.88 straipsnis. Nepilnamečio
-nuo keturiolikos iki aštuoniolikos metų sudaryto sandorio pripažinimas
-negaliojančiu
+1.88 straipsnis.
+Nepilnamečio nuo keturiolikos iki aštuoniolikos metų sudaryto sandorio
+pripažinimas negaliojančiu
 1. Nepilnamečio
 nuo keturiolikos iki aštuoniolikos metų be tėvų ar rūpintojų sutikimo sudarytą
 sandorį, išskyrus sandorius, kuriuos toks nepilnametis pagal šį kodeksą ar
@@ -2001,11 +2014,10 @@ jeigu sandoris naudingas nepilnamečiui.
 1.89 straipsnis. Savo
 veiksmų reikšmės negalėjusio suprasti fizinio asmens sudaryto sandorio
 pripažinimas negaliojančiu
-1. Fizinio
-asmens, kuris nors ir būdamas veiksnus, sandorio sudarymo metu buvo tokios
-būsenos, kad negalėjo suprasti savo veiksmų reikšmės ar jų valdyti, sudarytas
-sandoris gali būti teismo tvarka pripažintas negaliojančiu pagal šio fizinio
-asmens ieškinį.
+1. Fizinio asmens,
+kuris nors ir būdamas veiksnus, sandorio sudarymo metu buvo tokios būsenos, kad
+negalėjo suprasti savo veiksmų reikšmės ar jų valdyti, sudarytas sandoris gali
+būti teismo tvarka pripažintas negaliojančiu pagal šio fizinio asmens ieškinį.
 2. Jeigu šio
 straipsnio 1 dalyje nurodytas sandoris pripažįstamas negaliojančiu, tai, be šio
 kodekso 1.80 straipsnio 2 dalyje numatytų pasekmių šaliai, kuri sandorio
@@ -2016,9 +2028,9 @@ sudaręs asmuo buvo tokios būsenos.
 
 1.90
 straipsnis. Dėl suklydimo sudaryto sandorio pripažinimas negaliojančiu
-1. Iš esmės
-suklydus sudarytas sandoris gali būti teismo tvarka pripažintas negaliojančiu
-pagal klydusios šalies ieškinį.
+1. Iš esmės suklydus
+sudarytas sandoris gali būti teismo tvarka pripažintas negaliojančiu pagal
+klydusios šalies ieškinį.
 2. Suklydimu
 laikoma klaidinga prielaida apie egzistavusius esminius sandorio faktus
 sandorio sudarymo metu.
@@ -2081,12 +2093,12 @@ giminaičius, arba jų turtą ar reputaciją nukreiptus veiksmus, kurie duoda
 pagrindą manyti, kad gali būti padaryta žalos šiems asmenims, jų turtui ar
 reputacijai, ir šaliai nelieka kitos protingumo kriterijus atitinkančios
 alternatyvos, kaip tik sudaryti sutartį. Realiu grasinimu taip pat laikoma
-kitos sandorio šalies ar trečiojo asmens grasinimas panaudoti ekonominio spaudimo
-priemones ekonomiškai silpnesnę ar iš esmės ekonomiškai priklausomą sandorio
-šalį priversti, kad ši sudarytų jai ypač ekonomiškai nenaudingą sandorį.
-Nustatydamas, buvo ar ne realaus grasinimo faktas, teismas turi atsižvelgti į
-šalies, kuriai buvo grasinta, amžių, finansinę bei ekonominę būklę, lytį,
-veiksmų pobūdį ir kitas turinčias reikšmės bylai aplinkybes.
+kitos sandorio šalies ar trečiojo asmens grasinimas panaudoti ekonominio
+spaudimo priemones ekonomiškai silpnesnę ar iš esmės ekonomiškai priklausomą
+sandorio šalį priversti, kad ši sudarytų jai ypač ekonomiškai nenaudingą
+sandorį. Nustatydamas, buvo ar ne realaus grasinimo faktas, teismas turi
+atsižvelgti į šalies, kuriai buvo grasinta, amžių, finansinę bei ekonominę
+būklę, lytį, veiksmų pobūdį ir kitas turinčias reikšmės bylai aplinkybes.
 5. Apgaulė taip
 pat gali būti sandorio šalies tylėjimas, t. y. aplinkybių, kurias žinodama kita
 sandorio šalis nebūtų sudariusi sandorio, nuslėpimas, jeigu, vadovaujantis
@@ -2142,9 +2154,9 @@ kaltės;
 į sandorio sudarymo aplinkybes, objektyviai nebuvo įmanoma sandorio įforminti
 raštu;
 4) atsižvelgiant
-į šalių tarpusavio santykius, sandorio prigimtį bei kitas svarbias bylai
-aplinkybes, draudimas panaudoti liudytojų parodymus prieštarautų sąžiningumo,
-teisingumo ir protingumo principams.
+į šalių tarpusavio santykius, sandorio prigimtį bei kitas svarbias bylai aplinkybes,
+draudimas panaudoti liudytojų parodymus prieštarautų sąžiningumo, teisingumo ir
+protingumo principams.
 
 1.94 straipsnis.
 Reikalavimo teisiškai įregistruoti sandorį nesilaikymo teisinės pasekmės
@@ -2154,8 +2166,9 @@ nedaro negaliojančio, išskyrus šio kodekso numatytus atvejus.
 
 1.95 straipsnis. Momentas, nuo kurio
 pripažintas negaliojančiu sandoris laikomas negaliojančiu
-1. Pripažintas negaliojančiu
-sandoris laikomas negaliojančiu ab initio (nuo jo sudarymo momento).
+1. Pripažintas
+negaliojančiu sandoris laikomas negaliojančiu ab initio (nuo jo sudarymo
+momento).
 2. Jeigu pagal
 turinį pripažinti sandorio negaliojančiu ab initio negalima, jis gali
 būti pripažintas negaliojančiu tik nuo teismo sprendimo įsiteisėjimo.
@@ -2183,8 +2196,8 @@ veiksmų rezultatai, taip pat kitos turtinės ir neturtinės vertybės.
 2. Daiktai ir
 turtas, kurių apyvarta yra ribota, gali būti civilinių teisių objektai tik
 įstatymų numatytais atvejais. Daiktai, kurie yra išimti iš civilinės apyvartos
-ar kurių apyvarta yra ribota, turi būti įsakmiai nurodyti įstatymuose.
-Priešingu atveju laikoma, jog tų daiktų ar turto civilinė apyvarta neapribota.
+ar kurių apyvarta yra ribota, turi būti įsakmiai nurodyti įstatymuose. Priešingu
+atveju laikoma, jog tų daiktų ar turto civilinė apyvarta neapribota.
 
 1.98
 straipsnis. Daiktai, kaip civilinių teisių objektai
@@ -2224,18 +2237,18 @@ bilietai, monetos ir lėšos sąskaitose, esantys teisėta atsiskaitymo priemon�
 101 straipsnis. Vertybiniai popieriai
 Vertybinis
 popierius, kaip civilinių teisių objektas, – tai dokumentas, patvirtinantis jį
-išleidusio asmens (emitento) įsipareigojimus šio dokumento turėtojui. Vertybinis
-popierius gali patvirtinti dokumento turėtojo teisę gauti iš emitento palūkanų,
-dividendų, dalį likviduojamos įmonės turto ar emitentui paskolintų lėšų
-(akcijų, obligacijų ir kt.), teisę ar pareigą atlygintinai ar neatlygintinai
-įsigyti ar perleisti kitus vertybinius popierius (pasirašymo teises,
-būsimuosius sandorius, opcionus, konvertuojamas obligacijas ir kt.), teisę
-gauti tam tikras pajamas ar pareigą sumokėti, pasikeitus vertybinių popierių
-rinkos kainoms (indeksui ir kt.). Vertybiniu popieriumi taip pat laikomas
-dokumentas, kuriuo tiesiogiai pavedama bankui išmokėti tam tikrą pinigų sumą
-(čekiai) ar kuris patvirtina pareigą sumokėti tam tikrą pinigų sumą šiame
-dokumente nurodytam asmeniui (vekseliai) arba kuris įrodo nuosavybės teisę į
-prekes (prekiniai vertybiniai popieriai), taip pat dokumentas, patvirtinantis
+išleidusio asmens (emitento) įsipareigojimus šio dokumento turėtojui.
+Vertybinis popierius gali patvirtinti dokumento turėtojo teisę gauti iš
+emitento palūkanų, dividendų, dalį likviduojamos įmonės turto ar emitentui
+paskolintų lėšų (akcijų, obligacijų ir kt.), teisę ar pareigą atlygintinai ar
+neatlygintinai įsigyti ar perleisti kitus vertybinius popierius (pasirašymo
+teises, būsimuosius sandorius, opcionus, konvertuojamas obligacijas ir kt.),
+teisę gauti tam tikras pajamas ar pareigą sumokėti, pasikeitus vertybinių
+popierių rinkos kainoms (indeksui ir kt.). Vertybiniu popieriumi taip pat
+laikomas dokumentas, kuriuo tiesiogiai pavedama bankui išmokėti tam tikrą
+pinigų sumą (čekiai) ar kuris patvirtina pareigą sumokėti tam tikrą pinigų sumą
+šiame dokumente nurodytam asmeniui (vekseliai) arba kuris įrodo nuosavybės
+teisę į prekes (prekiniai vertybiniai popieriai), taip pat dokumentas, patvirtinantis
 teisę ar pareigą įsigyti ar perleisti prekinius vertybinius popierius
 (išvestinis prekinis vertybinis popierius). Įstatymų numatytais atvejais
 leidžiami nematerialūs vertybiniai popieriai, kurie yra pažymimi (įtraukiami į
@@ -2468,9 +2481,9 @@ skaičiuojamas laikas.
 būti apibrėžiamas taip pat ir nurodant įvykį, kuris neišvengiamai turi įvykti.
 3. Terminai gali
 būti atnaujinamieji, įgyjamieji ir naikinamieji.
-4. Atnaujinamasis
-terminas yra toks terminas, kuriam pasibaigus teismas gali jį atnaujinti, jeigu
-terminas buvo praleistas dėl svarbių priežasčių.
+4.
+Atnaujinamasis terminas yra toks terminas, kuriam pasibaigus teismas gali jį
+atnaujinti, jeigu terminas buvo praleistas dėl svarbių priežasčių.
 5. Įgyjamasis
 terminas yra toks terminas, kuriam pasibaigus atsiranda (įgyjama) tam tikra
 civilinė teisė ar pareiga.
@@ -2490,9 +2503,9 @@ apibrėžto momento.
 
 1.119
 straipsnis. Metais ir mėnesiais skaičiuojamo termino pabaiga
-1. Metais
-skaičiuojamas terminas pasibaigia atitinkamą paskutinių termino metų mėnesį ir
-dieną dvidešimt ketvirtą valandą nulis minučių.
+1. Metais skaičiuojamas
+terminas pasibaigia atitinkamą paskutinių termino metų mėnesį ir dieną
+dvidešimt ketvirtą valandą nulis minučių.
 2. Mėnesiais
 skaičiuojamas terminas pasibaigia atitinkamą termino paskutinio mėnesio dieną
 dvidešimt ketvirtą valandą nulis minučių.
@@ -2520,8 +2533,8 @@ straipsnis. Veiksmų atlikimas paskutinę termino dieną
 nors veiksmui atlikti yra nustatytas terminas, tai šis veiksmas turi būti
 atliktas iki paskutinės termino dienos dvidešimt ketvirtos valandos nulis
 minučių. Tačiau jeigu veiksmas turi būti atliktas organizacijoje, terminas
-baigiasi tą valandą, kurią šioje organizacijoje pagal nustatytas taisykles
-baigiasi darbo laikas.
+baigiasi tą valandą, kurią šioje organizacijoje pagal nustatytas taisykles baigiasi
+darbo laikas.
 2. Visi
 rašytiniai pareiškimai ir pranešimai, įteikti paštui ar telegrafui arba
 perduoti kitomis ryšio priemonėmis iki paskutinės termino dienos dvidešimt
@@ -2643,9 +2656,9 @@ jeigu įstatymai nenustato ko kita.
 straipsnis. Ieškinio senaties termino sustabdymas
 1. Ieškinio
 senaties terminas sustabdomas:
-1) jeigu pareikšti
-ieškinį kliudė nepaprastas įvykis, kuriam tomis sąlygomis nebuvo galima
-užkirsti kelio (nenugalima jėga);
+1) jeigu
+pareikšti ieškinį kliudė nepaprastas įvykis, kuriam tomis sąlygomis nebuvo
+galima užkirsti kelio (nenugalima jėga);
 2) jeigu
 Vyriausybė nustato, kad prievolių vykdymas atidedamas (moratoriumas);
 3) jeigu
@@ -2741,10 +2754,10 @@ pakeitimai:
 
 1.135
 straipsnis. Ieškinio senaties taikymas papildomiems reikalavimams
-Pasibaigus pagrindiniam
-reikalavimui nustatytam ieškinio senaties terminui, pasibaigia ir papildomiems
-reikalavimams nustatyti ieškinio senaties terminai (netesybos, įkeitimas,
-laidavimas ir kt.), nors jų senaties terminas dar nebūtų pasibaigęs.
+Pasibaigus pagrindiniam reikalavimui
+nustatytam ieškinio senaties terminui, pasibaigia ir papildomiems reikalavimams
+nustatyti ieškinio senaties terminai (netesybos, įkeitimas, laidavimas ir kt.),
+nors jų senaties terminas dar nebūtų pasibaigęs.
 
 V dalis
 CIVILINIŲ TEISIŲ
@@ -2770,8 +2783,8 @@ kodekso ir kitų įstatymų numatytų sutarčių ir kitokių sandorių, taip pat
 sprendimų;
 3) iš
 administracinių aktų, turinčių civilines teisines pasekmes;
-4) kaip
-intelektinės veiklos rezultatai;
+4) kaip intelektinės
+veiklos rezultatai;
 5) dėl žalos
 padarymo, taip pat dėl nepagrįsto praturtėjimo ar turto gavimo;
 6) dėl įvykių ar
@@ -2833,7 +2846,8 @@ atvejais;
 1.139
 straipsnis. Savigyna
 1. Panaudoti
-savigyną ginant savo civilines teises leidžiama tik šio kodekso numatytais atvejais.
+savigyną ginant savo civilines teises leidžiama tik šio kodekso numatytais
+atvejais.
 2. Savigynos
 būdai ir priemonės turi atitikti teisės pažeidimo pobūdį ir kiekvienu konkrečiu
 atveju neperžengti savigynos ribų.
@@ -2848,8 +2862,8 @@ I dalis
 FIZINIAI ASMENYS
 
 I skyrius
-FIZINIŲ ASMENŲ
-CIVILINIS TEISNUMAS IR VEIKSNUMAS
+FIZINIŲ ASMENŲ CIVILINIS
+TEISNUMAS IR VEIKSNUMAS
 
 Pirmasis skirsnis
 Teisnumas
@@ -2892,29 +2906,29 @@ straipsnis. Fizinių asmenų civilinio teisnumo turinys
 1. Fiziniai
 asmenys vadovaujantis įstatymais gali turėti turtą, kaip privačios nuosavybės
 objektą, teisę verstis ūkine komercine veikla, steigti įmones ar kitokius
-juridinius asmenis, paveldėti turtą ir palikti jį testamentu, pasirinkti
-veiklos rūšį ir gyvenamąją vietą, turėti išradimo, pramoninio pavyzdžio
-autoriaus teises, taip pat turėti kitokias turtines ir civilinės teisės
-saugomas asmenines neturtines teises.
+juridinius asmenis, paveldėti turtą ir palikti jį testamentu, pasirinkti veiklos
+rūšį ir gyvenamąją vietą, turėti išradimo, pramoninio pavyzdžio autoriaus
+teises, taip pat turėti kitokias turtines ir civilinės teisės saugomas
+asmenines neturtines teises.
 2. Fiziniai
 asmenys, kurie įstatymų nustatyta tvarka verčiasi ūkine komercine veikla,
 laikomi verslininkais.
 3. Kiekvienas
 asmuo, kuris verčiasi verslu ar profesine veikla, privalo tvarkyti savo turtą
-ir visa kita, kas susiję su jo verslu ar profesine veikla, taip pat saugoti dokumentus
-ir kitą informaciją apie savo turtą, verslą ar profesinę veiklą taip, kad
-kiekvienas turintis teisinį interesą asmuo bet kada galėtų gauti visapusišką
-informaciją apie to asmens turtines teises ir pareigas.
+ir visa kita, kas susiję su jo verslu ar profesine veikla, taip pat saugoti
+dokumentus ir kitą informaciją apie savo turtą, verslą ar profesinę veiklą
+taip, kad kiekvienas turintis teisinį interesą asmuo bet kada galėtų gauti
+visapusišką informaciją apie to asmens turtines teises ir pareigas.
 
 Antrasis skirsnis
 Veiksnumas
 
 2.5
 straipsnis. Fizinių asmenų civilinis veiksnumas
-1. Fizinio
-asmens galėjimas savo veiksmais įgyti civilines teises ir susikurti civilines
-pareigas (civilinis veiksnumas) atsiranda visiškai, kai asmuo sulaukia
-pilnametystės, t. y. kai jam sueina aštuoniolika metų.
+1. Fizinio asmens
+galėjimas savo veiksmais įgyti civilines teises ir susikurti civilines pareigas
+(civilinis veiksnumas) atsiranda visiškai, kai asmuo sulaukia pilnametystės, t.
+y. kai jam sueina aštuoniolika metų.
 2. Tais
 atvejais, kai įstatymai leidžia fiziniam asmeniui sudaryti santuoką anksčiau,
 nei sueis aštuoniolika metų, asmuo, kuriam nėra suėjęs šis amžius, įgyja
@@ -2948,9 +2962,9 @@ sandorius, sandorius, susijusius su asmeninės naudos gavimu neatlygintinai,
 taip pat sandorius, susijusius su savo uždirbtų lėšų, atstovų pagal įstatymą ar
 kitų asmenų suteiktų lėšų panaudojimu, jeigu šiems sandoriams nėra nustatyta
 notarinė ar kita speciali forma.
-4. Pagal
-nepilnamečio iki keturiolikos metų sutartines prievoles atsako jo atstovai
-pagal įstatymą, jeigu neįrodo, kad prievolė buvo pažeista ne dėl jų kaltės.
+4. Pagal nepilnamečio
+iki keturiolikos metų sutartines prievoles atsako jo atstovai pagal įstatymą,
+jeigu neįrodo, kad prievolė buvo pažeista ne dėl jų kaltės.
 5. Jeigu
 nepilnamečio iki keturiolikos metų sudarytas sandoris nepripažintas
 negaliojančiu, tai, šiam asmeniui tapus visiškai veiksniam, kita sandorio šalis
@@ -2963,10 +2977,10 @@ netvirtina, laikoma, kad jis sandorį patvirtino.
 straipsnis. Nepilnamečių nuo keturiolikos iki aštuoniolikos metų civilinis
 veiksnumas
 1. Nepilnamečiai
-nuo keturiolikos iki aštuoniolikos metų sandorius sudaro, turėdami tėvų arba
-rūpintojų sutikimą. Sutikimo forma turi atitikti sudaromo sandorio formą.
-Sandoriai, sudaryti be atstovų pagal įstatymą sutikimo, galioja, jeigu tokį
-sutikimą atstovas pagal įstatymą duoda po sandorio sudarymo.
+nuo keturiolikos iki aštuoniolikos metų sandorius sudaro, turėdami tėvų arba rūpintojų
+sutikimą. Sutikimo forma turi atitikti sudaromo sandorio formą. Sandoriai,
+sudaryti be atstovų pagal įstatymą sutikimo, galioja, jeigu tokį sutikimą
+atstovas pagal įstatymą duoda po sandorio sudarymo.
 2. Nepilnamečiai
 nuo keturiolikos iki aštuoniolikos metų, be šio kodekso 2.7 straipsnio 3 dalyje
 numatytų teisių, turi teisę savarankiškai disponuoti savo pajamomis bei turtu,
@@ -2975,8 +2989,8 @@ pramoninį dizainą, taip pat sudaryti smulkius buitinius sandorius.
 3. Esant
 pakankamam pagrindui, teismas gali vaikų globos (rūpybos) institucijos ar kitų
 suinteresuotų asmenų pareiškimu apriboti ar atimti iš nepilnamečio nuo
-keturiolikos iki aštuoniolikos metų teisę savarankiškai disponuoti savo
-pajamomis bei turtu.
+keturiolikos iki aštuoniolikos metų teisę savarankiškai disponuoti savo pajamomis
+bei turtu.
 4. Nepilnamečių
 nuo keturiolikos iki aštuoniolikos metų teisę padėti į kredito įstaigas
 indėlius ir jais disponuoti nustato teisės aktai.
@@ -3074,12 +3088,12 @@ kodekso trečiosios knygos VII dalies straipsniai.
 veiksnių asmenų registras
 1. Neveiksnių
 ir ribotai veiksnių asmenų registre registruojami asmenys, kurie teismo tvarka
-pripažinti neveiksniais arba kurių civilinis veiksnumas apribotas, nepilnamečiai
-nuo keturiolikos iki aštuoniolikos metų šio kodekso 2.8 straipsnio 3 dalyje
-nustatytais atvejais, šių asmenų globėjai ir rūpintojai ir tvarkomi dėl jų
-teismo priimtų sprendimų duomenys apie veiksnumo ar veiksnumo apribojimo
-nustatymą ir panaikinimą. Neveiksnių ir ribotai veiksnių asmenų registras yra
-neviešas valstybės registras.
+pripažinti neveiksniais arba kurių civilinis veiksnumas apribotas,
+nepilnamečiai nuo keturiolikos iki aštuoniolikos metų šio kodekso 2.8
+straipsnio 3 dalyje nustatytais atvejais, šių asmenų globėjai ir rūpintojai ir
+tvarkomi dėl jų teismo priimtų sprendimų duomenys apie veiksnumo ar veiksnumo
+apribojimo nustatymą ir panaikinimą. Neveiksnių ir ribotai veiksnių asmenų
+registras yra neviešas valstybės registras.
 2.
 Vadovaujančioji neveiksnių ir ribotai veiksnių asmenų registro tvarkymo įstaiga
 yra Lietuvos Respublikos teisingumo ministerija, šio registro tvarkymo įstaiga
@@ -3092,8 +3106,7 @@ teisės aktų nustatytą teisę šiuos duomenis gauti duomenų gavėjams jų
 tiesioginėms funkcijoms atlikti.
 Įstatymas
 papildytas straipsniu:
-[Nr. XI-1031](../pakeitimai/2010/IX-1327--civilinio-kodekso-patvirtinimo-isigaliojimo-ir-igyvendinimo-istatymas-viii-1864.md), 2010-09-23,
-Žin., 2010, Nr. 126-6456 (2010-10-26)
+[Nr. XI-1031](../pakeitimai/2010/IX-1327--civilinio-kodekso-patvirtinimo-isigaliojimo-ir-igyvendinimo-istatymas-viii-1864.md), 2010-09-23, Žin., 2010, Nr. 126-6456 (2010-10-26)
 
 Ketvirtasis skirsnis
 Fizinio asmens nuolatinė gyvenamoji vieta
@@ -3119,8 +3132,8 @@ remiantis kitais kriterijais.
 gali turėti tik vieną nuolatinę gyvenamąją vietą. Fizinio asmens įpareigojimas
 atlikti laikiną viešą prievolę nepakeičia jo nuolatinės gyvenamosios vietos.
 4. Fizinio
-asmens nuolatinė gyvenamoji vieta laikoma nepasikeitusia tol, kol jis įgyja kitą
-nuolatinę gyvenamąją vietą.
+asmens nuolatinė gyvenamoji vieta laikoma nepasikeitusia tol, kol jis įgyja
+kitą nuolatinę gyvenamąją vietą.
 5. Susituokusio
 asmens nuolatinė gyvenamoji vieta nepriklauso nuo jo sutuoktinio nuolatinės
 gyvenamosios vietos, tačiau vieno iš sutuoktinių nuolatinė gyvenamoji vieta yra
@@ -3137,8 +3150,8 @@ neveiksnus fizinis asmuo gyvena kitoje valstybėje negu jo globėjas ir toje
 valstybėje yra neveiksnaus asmens asmeninių, socialinių ir ekonominių interesų
 centras, laikoma, kad jo nuolatinė gyvenamoji vieta yra toje valstybėje.
 
-2.14 straipsnis. Nepilnamečių fizinių asmenų
-nuolatinė gyvenamoji vieta
+2.14 straipsnis. Nepilnamečių fizinių asmenų nuolatinė
+gyvenamoji vieta
 1. Nepilnamečių
 fizinių asmenų nuolatine gyvenamąja vieta laikoma jų tėvų ar globėjų
 (rūpintojų) nuolatinė gyvenamoji vieta.
@@ -3196,8 +3209,7 @@ Civilinės būklės aktai
 registracija
 Valstybė
 privalomai registruoja šiuos civilinės būklės aktus:
-1) asmens
-gimimą;
+1) asmens gimimą;
 2) asmens mirtį;
 3) santuokos
 sudarymą;
@@ -3288,18 +3300,18 @@ veiksmai.
 3. Draudžiama
 rinkti informaciją apie privatų asmens gyvenimą pažeidžiant įstatymus. Asmuo
 turi teisę susipažinti su apie jį surinkta informacija, išskyrus įstatymų
-nustatytas išimtis. Draudžiama skleisti surinktą informaciją apie asmens privatų
-gyvenimą, nebent, atsižvelgiant į asmens einamas pareigas ar padėtį
+nustatytas išimtis. Draudžiama skleisti surinktą informaciją apie asmens
+privatų gyvenimą, nebent, atsižvelgiant į asmens einamas pareigas ar padėtį
 visuomenėje, tokios informacijos skleidimas atitinka teisėtą ir pagrįstą
 visuomenės interesą tokią informaciją žinoti.
 4. Privataus
 asmens gyvenimo duomenų, nors ir atitinkančių tikrovę, paskelbimas, taip pat
 asmeninio susirašinėjimo paskelbimas pažeidžiant šio straipsnio 1 ir 3 dalyse
 nustatytą tvarką, taip pat įėjimas į asmens gyvenamąjį būstą be jo sutikimo,
-išskyrus įstatymų numatytas išimtis, asmens privataus gyvenimo stebėjimas ar informacijos
-rinkimas apie jį pažeidžiant įstatymą bei kiti neteisėti veiksmai, kuriais
-pažeidžiama teisė į privatų gyvenimą, yra pagrindas pareikšti ieškinį dėl
-tokiais veiksmais padarytos turtinės ir neturtinės žalos atlyginimo.
+išskyrus įstatymų numatytas išimtis, asmens privataus gyvenimo stebėjimas ar
+informacijos rinkimas apie jį pažeidžiant įstatymą bei kiti neteisėti veiksmai,
+kuriais pažeidžiama teisė į privatų gyvenimą, yra pagrindas pareikšti ieškinį
+dėl tokiais veiksmais padarytos turtinės ir neturtinės žalos atlyginimo.
 5. Šio
 straipsnio 1 ir 3 dalyse numatyti apribojimai, susiję su informacijos apie
 asmenį skelbimu ir rinkimu, netaikomi, kai tai daroma motyvuotu teismo
@@ -3310,17 +3322,17 @@ sprendimu.
 teisę reikalauti teismo tvarka paneigti paskleistus duomenis, žeminančius jo
 garbę ir orumą ir neatitinkančius tikrovės, taip pat atlyginti tokių duomenų
 paskleidimu jam padarytą turtinę ir neturtinę žalą. Po asmens mirties tokią
-teisę turi jo sutuoktinis, tėvai ir vaikai, jeigu tikrovės neatitinkančių duomenų
-apie mirusįjį paskleidimas kartu žemina ir jų garbę bei orumą. Preziumuojama,
-jog paskleisti duomenys neatitinka tikrovės, kol juos paskleidęs asmuo neįrodo
-priešingai.
+teisę turi jo sutuoktinis, tėvai ir vaikai, jeigu tikrovės neatitinkančių
+duomenų apie mirusįjį paskleidimas kartu žemina ir jų garbę bei orumą.
+Preziumuojama, jog paskleisti duomenys neatitinka tikrovės, kol juos paskleidęs
+asmuo neįrodo priešingai.
 2. Jeigu
-tikrovės neatitinkantys duomenys buvo paskleisti per visuomenės informavimo priemonę
-(spaudoje, televizijoje, radijuje ir pan.), asmuo, apie kurį šie duomenys buvo
-paskleisti, turi teisę surašyti paneigimą ir pareikalauti, kad ta visuomenės
-informavimo priemonė šį paneigimą nemokamai išspausdintų ar kitaip paskelbtų.
-Visuomenės informavimo priemonė šį paneigimą privalo išspausdinti ar kitaip
-paskelbti per dvi savaites nuo jo gavimo dienos. Visuomenės informavimo
+tikrovės neatitinkantys duomenys buvo paskleisti per visuomenės informavimo
+priemonę (spaudoje, televizijoje, radijuje ir pan.), asmuo, apie kurį šie
+duomenys buvo paskleisti, turi teisę surašyti paneigimą ir pareikalauti, kad ta
+visuomenės informavimo priemonė šį paneigimą nemokamai išspausdintų ar kitaip
+paskelbtų. Visuomenės informavimo priemonė šį paneigimą privalo išspausdinti ar
+kitaip paskelbti per dvi savaites nuo jo gavimo dienos. Visuomenės informavimo
 priemonė turi teisę atsisakyti spausdinti ar paskelbti paneigimą tik tuo
 atveju, jeigu paneigimo turinys prieštarauja gerai moralei.
 3. Reikalavimą
@@ -3353,8 +3365,8 @@ iš atsakovo baudą už kiekvieną teismo sprendimo nevykdymo dieną. Baudos dyd
 nustato teismas. Ji yra išieškoma ieškovo naudai, nepaisant neturtinės žalos
 atlyginimo.
 8. Šio
-straipsnio taisyklės taip pat yra taikomos ginant pažeistą juridinio asmens dalykinę
-reputaciją.
+straipsnio taisyklės taip pat yra taikomos ginant pažeistą juridinio asmens
+dalykinę reputaciją.
 9. Šio
 straipsnio taisyklės netaikomos teismo proceso dalyviams, kurie už teismo
 posėdžio metu pasakytas kalbas bei teismo dokumentuose paskelbtus duomenis
@@ -3367,14 +3379,14 @@ neliečiamas. Be paties asmens (o asmeniui esant neveiksniam – be jo atstovo
 pagal įstatymą) valios ir laisvo sutikimo su juo negali būti atliekami jokie
 moksliniai, medicinos bandymai ar tyrimai. Toks sutikimas turi būti išreikštas
 raštu.
-2. Atlikti intervenciją
-į žmogaus kūną, pašalinti jo kūno dalis ar organus galima tik asmens sutikimu.
-Sutikimas chirurginei operacijai turi būti išreikštas raštu. Jeigu asmuo yra
-neveiksnus, tokį sutikimą gali duoti jo globėjas, tačiau neveiksniam asmeniui
-kastruoti, sterilizuoti, jo nėštumui nutraukti, jį operuoti, jo organui
-pašalinti būtinas teismo leidimas. Toks sutikimas nereikalingas būtino
-reikalingumo atvejais, siekiant išgelbėti asmens gyvybę, kai jai gresia realus
-pavojus, o pats asmuo negali išreikšti savo valios.
+2. Atlikti
+intervenciją į žmogaus kūną, pašalinti jo kūno dalis ar organus galima tik
+asmens sutikimu. Sutikimas chirurginei operacijai turi būti išreikštas raštu.
+Jeigu asmuo yra neveiksnus, tokį sutikimą gali duoti jo globėjas, tačiau
+neveiksniam asmeniui kastruoti, sterilizuoti, jo nėštumui nutraukti, jį
+operuoti, jo organui pašalinti būtinas teismo leidimas. Toks sutikimas
+nereikalingas būtino reikalingumo atvejais, siekiant išgelbėti asmens gyvybę,
+kai jai gresia realus pavojus, o pats asmuo negali išreikšti savo valios.
 3. Asmuo raštu
 gali nustatyti savo kūno panaudojimo būdą po mirties, laidojimo tvarką ir būdą.
 4. Žmogaus
@@ -3438,14 +3450,13 @@ nežinia kur buvimo pradžia laikoma ateinančių metų sausio pirmoji diena.
 2.29 straipsnis. Nežinia kur esančio fizinio asmens
 turto apsauga
 1. Suinteresuotų
-asmenų arba prokuroro pareiškimu teismas skiria asmens, kurio buvimo vieta
-nežinoma, turto laikinąjį administratorių. Laikinuoju administratoriumi gali
-būti skiriamas asmens sutuoktinis, artimieji giminaičiai arba asmenys,
-suinteresuoti išsaugoti jo turtą. Laikinasis administratorius privalo
-inventorizuoti turtą ir imtis priemonių turtui išsaugoti. Administratoriaus
-atlyginimą nustato teismas, išskyrus atvejus, kai laikinuoju administratoriumi
-paskirtas asmens sutuoktinis ar artimasis giminaitis. Jie šias funkcijas
-atlieka neatlygintinai.
+asmenų arba prokuroro pareiškimu teismas skiria asmens, kurio buvimo vieta nežinoma,
+turto laikinąjį administratorių. Laikinuoju administratoriumi gali būti
+skiriamas asmens sutuoktinis, artimieji giminaičiai arba asmenys, suinteresuoti
+išsaugoti jo turtą. Laikinasis administratorius privalo inventorizuoti turtą ir
+imtis priemonių turtui išsaugoti. Administratoriaus atlyginimą nustato teismas,
+išskyrus atvejus, kai laikinuoju administratoriumi paskirtas asmens sutuoktinis
+ar artimasis giminaitis. Jie šias funkcijas atlieka neatlygintinai.
 2. Laikinasis
 administratorius valdo turtą, iš to turto išlaiko asmenis, kuriuos nežinia kur
 esantysis privalo išlaikyti, apmoka nežinia kur esančio asmens skolas.
@@ -3526,9 +3537,9 @@ BENDROSIOS NUOSTATOS
 asmuo yra savo pavadinimą turinti įmonė, įstaiga ar organizacija, kuri gali
 savo vardu įgyti ir turėti teises bei pareigas, būti ieškovu ar atsakovu
 teisme.
-2. Šios knygos II
-dalies normos taikomos atskiroms juridinių asmenų teisinėms formoms, išskyrus,
-jeigu šio kodekso normos numato kitaip.
+2. Šios knygos
+II dalies normos taikomos atskiroms juridinių asmenų teisinėms formoms,
+išskyrus, jeigu šio kodekso normos numato kitaip.
 3. Juridinių
 asmenų, nurodytų Strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir
 įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatyme,
@@ -3560,8 +3571,8 @@ juridiniams asmenims šios knygos IX skyrius netaikomas.
 1. Valstybė ir
 savivaldybės yra juridiniai asmenys.
 2. Valstybės ir
-savivaldybių institucijos, kurių buvimą numato Lietuvos Respublikos
-Konstitucija, yra juridiniai asmenys įstatymų nustatytais atvejais.
+savivaldybių institucijos, kurių buvimą numato Lietuvos Respublikos Konstitucija,
+yra juridiniai asmenys įstatymų nustatytais atvejais.
 3. Valstybei ir
 savivaldybėms netaikomos šios knygos II dalies normos, išskyrus šio kodekso
 2.36, 2.74, 2.76, 2.80, 2.84, 2.85 straipsnius.
@@ -3674,8 +3685,8 @@ juridinio asmens pavadinimas įtraukiamas į juridinių asmenų registrą šeši
 mėnesiams ir šiam terminui pasibaigus išbraukiamas nepranešus apie tai
 juridinio asmens steigėjams.
 
-2.42
-straipsnis. Teisė į juridinio asmens pavadinimą
+2.42 straipsnis.
+Teisė į juridinio asmens pavadinimą
 1. Neleidžiama
 įgyti teisių ir pareigų prisidengiant kito juridinio asmens pavadinimu arba
 naudoti kito juridinio asmens pavadinimą be jo sutikimo.
@@ -3723,9 +3734,9 @@ asmens buveinė;
 asmens kodas;
 5) registras,
 kuriame kaupiami ir saugomi duomenys apie tą juridinį asmenį.
-2. Jeigu
-juridinis asmuo yra bankrutuojantis ar likviduojamas, apie tai taip pat turi
-būti pažymima šio straipsnio 1 dalyje nurodytuose dokumentuose.
+2. Jeigu juridinis
+asmuo yra bankrutuojantis ar likviduojamas, apie tai taip pat turi būti
+pažymima šio straipsnio 1 dalyje nurodytuose dokumentuose.
 3. Neteko galios
 nuo 2012-04-14
 4. Jei šio
@@ -3756,8 +3767,8 @@ dokumentų normos galioja tiek, kiek jos neprieštarauja imperatyviosioms
 juridiniai asmenys gali veikti pagal įstatymus ar, jei įstatymai numato, pagal
 valstybės ar savivaldybių institucijos priimtą teisės aktą dėl viešojo
 juridinio asmens steigimo, jei toks teisės aktas nenumato, kad viešasis
-juridinis asmuo veikia pagal valstybės ar savivaldybių institucijos patvirtintus
-įstatus.
+juridinis asmuo veikia pagal valstybės ar savivaldybių institucijos
+patvirtintus įstatus.
 4. Juridinio
 asmens steigimo dokumentai netenka galios, jeigu jie nebuvo pateikti juridinių
 asmenų registrui per šešis mėnesius nuo steigimo dokumentų sudarymo, jeigu kiti
@@ -3821,8 +3832,8 @@ nuolatinio valdymo organo buvimo vietą turi teisę laikyti juridinio asmens
 buveine.
 3. Visas
 susirašinėjimas su juridiniu asmeniu yra laikomas tinkamu, kai jis vyksta
-juridinio asmens buveinės adresu, taip pat atsižvelgiant į šio straipsnio 2
-dalį, jeigu juridinis asmuo aiškiai nenurodė kitaip.
+juridinio asmens buveinės adresu, taip pat atsižvelgiant į šio straipsnio 2 dalį,
+jeigu juridinis asmuo aiškiai nenurodė kitaip.
 4. Sprendimą dėl
 juridinio asmens buveinės priima steigėjai. Sprendimas dėl juridinio asmens
 buveinės pakeitimo priimamas juridinio asmens steigimo dokumentų nustatyta
@@ -3848,9 +3859,8 @@ turtu subsidiariai.
 4. Juridiniai
 asmenys skirstomi į ribotos ir neribotos civilinės atsakomybės asmenis. Jeigu
 prievolėms įvykdyti neužtenka neribotos civilinės atsakomybės juridinio asmens
-turto, už jo prievoles atsako juridinio asmens dalyvis. Neribotos civilinės
-atsakomybės juridiniai asmenys yra individuali (personalinė) įmonė ir ūkinė
-bendrija.
+turto, už jo prievoles atsako juridinio asmens dalyvis. Neribotos civilinės atsakomybės
+juridiniai asmenys yra individuali (personalinė) įmonė ir ūkinė bendrija.
 
 2.51 straipsnis. Juridinio asmens veiklos
 laikotarpis
@@ -3942,7 +3952,8 @@ pakeitimai:
 Nr.
 IX-2172,
 2004-04-27, Žin., 2004, Nr. 72-2495 (2004-04-30)
-[Nr. XI-595](../pakeitimai/2009/XI-595.md), 2009-12-22, Žin., 2009, Nr. 159-7202 (2009-12-31)
+[Nr. XI-595](../pakeitimai/2009/XI-595.md), 2009-12-22,
+Žin., 2009, Nr. 159-7202 (2009-12-31)
 
 2.56 straipsnis. Juridinio asmens atstovybė
 1. Juridinio asmens atstovybė yra juridinio asmens
@@ -4020,8 +4031,7 @@ gali numatyti atvejus, kai viešajai tvarkai apsaugoti arba taikant atsakomąsia
 priemones, tam tikrų juridinių asmenų steigėju ar dalyviu negali būti užsienio
 juridinis asmuo ar kita organizacija arba užsienietis.
 
-2.61 straipsnis. Sandoriai iki juridinio asmens
-įsteigimo
+2.61 straipsnis. Sandoriai iki juridinio asmens įsteigimo
 1. Tam
 tikras juridinio asmens valdymo organas ar kitas steigimo dokumente nustatytas
 organas gali patvirtinti sandorius, kuriuos juridinio asmens vardu ir dėl jo
@@ -4063,10 +4073,10 @@ pakeitimai:
 asmuo laikomas įsteigtu nuo jo įregistravimo juridinių asmenų registre.
 2. Įstatymas ar
 įstatymų numatytais atvejais kitas teisės aktas, kuriuo yra įsteigtas viešasis
-juridinis asmuo, gali nustatyti, kad juridinis asmuo laikomas įsteigtu nuo teisės
-akto dėl jo įsteigimo įsigaliojimo. Tokiu atveju tame teisės akte turi būti
-pateikti šio kodekso 2.66 straipsnyje nurodyti duomenys, o toks teisės aktas
-privalo būti viešai paskelbtas bei perduotas juridinių asmenų registrui.
+juridinis asmuo, gali nustatyti, kad juridinis asmuo laikomas įsteigtu nuo
+teisės akto dėl jo įsteigimo įsigaliojimo. Tokiu atveju tame teisės akte turi
+būti pateikti šio kodekso 2.66 straipsnyje nurodyti duomenys, o toks teisės
+aktas privalo būti viešai paskelbtas bei perduotas juridinių asmenų registrui.
 
 2.64 straipsnis. Juridinių asmenų registravimas
 1. Juridinis
@@ -4085,10 +4095,10 @@ jei pagal įstatymus licencija turi būti išduota iki juridinio asmens įsteigi
 4) dokumentai,
 patvirtinantys registrui pateikiamų duomenų tikrumą ir steigimo dokumentų
 atitikimą įstatymų reikalavimams, taip pat dokumentai, patvirtinantys, kad
-juridinį asmenį registruoti galima, nes įstatymuose ar steigimo sandoryje nustatytos
-prievolės yra įvykdytos ir atsirado įstatymuose ar steigimo dokumentuose
-numatytos aplinkybės. Šiuos dokumentus surašo ar tvirtina notaras, išskyrus
-juridinių asmenų registro nuostatų numatytais atvejais;
+juridinį asmenį registruoti galima, nes įstatymuose ar steigimo sandoryje
+nustatytos prievolės yra įvykdytos ir atsirado įstatymuose ar steigimo
+dokumentuose numatytos aplinkybės. Šiuos dokumentus surašo ar tvirtina notaras,
+išskyrus juridinių asmenų registro nuostatų numatytais atvejais;
 5) (neteko
 galios nuo 2010 m. sausio 1 d.);
 6) kiti įstatymų
@@ -4123,8 +4133,8 @@ pakeitimai:
 asmenų registre turi būti nurodyti:
 1) juridinio
 asmens pavadinimas;
-2) juridinio
-asmens teisinė forma;
+2) juridinio asmens
+teisinė forma;
 3) juridinio
 asmens kodas;
 4) juridinio
@@ -4156,14 +4166,14 @@ juridinius asmenis, kurių dalyviai atsako pagal juridinio asmens prievoles,
 papildomai turi būti nurodomi juridinio asmens dalyvio fizinio asmens vardas,
 pavardė, asmens kodas, gyvenamoji vieta arba juridinio asmens pavadinimas,
 teisinė forma, kodas, buveinė.
-3. Kai pasikeičia
-šio straipsnio 1 ir 2 dalyse nurodyti duomenys, taip pat kai pakeičiami
-steigimo dokumentai ar kiti šio straipsnio 1 ir 2 dalyse nurodyti duomenys,
-juridinis asmuo privalo pateikti nustatytos formos prašymą įregistruoti
-pakeitimus juridinių asmenų registre per trisdešimt dienų nuo pakeitimų
-padarymo dienos. Kartu su prašymu įregistruoti pakeitimą turi būti pateikti
-dokumentai, nurodyti šio kodekso 2.64 straipsnio 2 dalies 4 punkte ir visas
-pakeisto dokumento tekstas, jei dokumentas keičiamas.
+3. Kai
+pasikeičia šio straipsnio 1 ir 2 dalyse nurodyti duomenys, taip pat kai
+pakeičiami steigimo dokumentai ar kiti šio straipsnio 1 ir 2 dalyse nurodyti
+duomenys, juridinis asmuo privalo pateikti nustatytos formos prašymą
+įregistruoti pakeitimus juridinių asmenų registre per trisdešimt dienų nuo
+pakeitimų padarymo dienos. Kartu su prašymu įregistruoti pakeitimą turi būti
+pateikti dokumentai, nurodyti šio kodekso 2.64 straipsnio 2 dalies 4 punkte ir
+visas pakeisto dokumento tekstas, jei dokumentas keičiamas.
 4. Juridinių
 asmenų registrui pateikiamas įmonės metinių finansinių ataskaitų rinkinys
 (konsoliduotųjų finansinių ataskaitų rinkinys) ir metinis pranešimas
@@ -4179,10 +4189,10 @@ pakeitimai:
 
 2.67 straipsnis. Asmenys, atsakingi už
 juridinio asmens dokumentų ir registro duomenų pateikimą registro tvarkytojui
-Už juridinio asmens
-dokumentų, duomenų bei kitos juridinių asmenų registrui teiktinos informacijos
-pateikimą laiku juridinių asmenų registrui atsako juridinio asmens valdymo
-organas, jei įstatymuose ar steigimo dokumentuose nenurodyta kitaip.
+Už juridinio
+asmens dokumentų, duomenų bei kitos juridinių asmenų registrui teiktinos
+informacijos pateikimą laiku juridinių asmenų registrui atsako juridinio asmens
+valdymo organas, jei įstatymuose ar steigimo dokumentuose nenurodyta kitaip.
 
 2.68 straipsnis. Atsisakymas registruoti
 1. Registro
@@ -4194,9 +4204,8 @@ dokumentų pakeitimus, išbraukti duomenis) neatitinka nustatytos formos arba
 pateikti ne visi dokumentai, nurodyti šio kodekso 2.63 ir 2.64 straipsniuose;
 2) praleisti šio
 kodekso 2.46 straipsnio 4 dalyje nurodyti terminai;
-3) pateikti
-registrui duomenys ir dokumentai neatitinka vieni kitų, yra neaiškūs arba
-klaidinantys;
+3) pateikti registrui
+duomenys ir dokumentai neatitinka vieni kitų, yra neaiškūs arba klaidinantys;
 4) dokumentų
 forma ar turinys prieštarauja įstatymams.
 2. Jeigu yra
@@ -4243,10 +4252,10 @@ ilgiau nei šešis mėnesius negalima surasti juridinio asmens buveinėje ir jų
 adresais, nurodytais juridinių asmenų registre, tai registro tvarkytojas turi
 teisę inicijuoti juridinio asmens likvidavimą.
 2. Juridinių
-asmenų registro tvarkytojas turi išsiųsti pranešimą apie numatomą juridinio
-asmens likvidavimą į juridinio asmens buveinę ir juridinių asmenų registre
-nurodytais valdymo organo narių adresais bei šį pranešimą paskelbti juridinių
-asmenų registro nuostatuose nustatytame šaltinyje.
+asmenų registro tvarkytojas turi išsiųsti pranešimą apie numatomą juridinio asmens
+likvidavimą į juridinio asmens buveinę ir juridinių asmenų registre nurodytais
+valdymo organo narių adresais bei šį pranešimą paskelbti juridinių asmenų
+registro nuostatuose nustatytame šaltinyje.
 3. Jeigu per
 tris mėnesius nuo pranešimo apie numatomą juridinio asmens likvidavimą
 paskelbimo juridinių asmenų registro tvarkytojas negauna prieštaravimo dėl
@@ -4269,13 +4278,13 @@ registrui pateikti dokumentai, jų kopijos, duomenys bei kita informacija,
 susijusi su tuo juridiniu asmeniu.
 3. Registro
 teikiami rašytinės formos registro duomenų ir informacijos išrašai turi turėti
-žymą „išrašas tikras“, o dokumentų kopijos – žymą „kopija tikra“, išskyrus
-atvejus, kai tokios žymos asmuo, kuris kreipiasi, nereikalauja. Registro
-teikiami elektroninės formos registro duomenų ir informacijos išrašai ir
-dokumentų kopijos netvirtinamos žymomis „išrašas tikras“ („kopija tikra“),
-išskyrus atvejus, kai tokios žymos asmuo, kuris kreipiasi, reikalauja.
-Juridinių asmenų registro tvarkytojo išduodami registro duomenų ir informacijos
-išrašai, dokumentų kopijos turi prima facie galią.
+žymą „išrašas tikras“, o dokumentų kopijos – žymą „kopija tikra“, išskyrus atvejus,
+kai tokios žymos asmuo, kuris kreipiasi, nereikalauja. Registro teikiami
+elektroninės formos registro duomenų ir informacijos išrašai ir dokumentų
+kopijos netvirtinamos žymomis „išrašas tikras“ („kopija tikra“), išskyrus
+atvejus, kai tokios žymos asmuo, kuris kreipiasi, reikalauja. Juridinių asmenų
+registro tvarkytojo išduodami registro duomenų ir informacijos išrašai,
+dokumentų kopijos turi prima facie galią.
 4. Kiekvienas asmuo juridinių asmenų registro
 nuostatų nustatyta tvarka turi teisę nedelsiant nemokamai gauti informaciją
 žodžiu apie juridinio asmens teisinį statusą ir veiklos apribojimus.
@@ -4379,8 +4388,8 @@ licencijuojama veikla;
 išduodanti institucija ir jos įgaliojimai;
 3) licencijai
 gauti reikalingi dokumentai;
-4) pateiktų dokumentų
-nagrinėjimo tvarka ir terminai;
+4) pateiktų
+dokumentų nagrinėjimo tvarka ir terminai;
 5) licencijų
 rūšys ir jų išdavimo sąlygos, pakartotinis licencijos išdavimas;
 6) licencijos
@@ -4452,9 +4461,9 @@ steigimo dokumentų nustatytais atvejais juridinis asmuo gali įgyti civilines
 teises ir pareigas per savo dalyvius.
 3. Juridinio
 asmens dalyviai turi teisę kreiptis į teismą su ieškiniu, prašydami uždrausti
-juridinio asmens valdymo organams ateityje sudaryti sandorius,
-prieštaraujančius juridinio asmens veiklos tikslams ar peržengiančius juridinio
-asmens valdymo organo kompetenciją.
+juridinio asmens valdymo organams ateityje sudaryti sandorius, prieštaraujančius
+juridinio asmens veiklos tikslams ar peržengiančius juridinio asmens valdymo
+organo kompetenciją.
 4. Juridinio
 asmens valdymo organų nariais gali būti tik fiziniai asmenys, o kitų organų
 nariais – ir fiziniai, ir juridiniai asmenys.
@@ -4544,8 +4553,8 @@ valdymo organo nariai turi vienodas teises ir pareigas, išskyrus šio kodekso
 2.87 straipsnis. Juridinio asmens organų narių
 pareigos
 1. Juridinio
-asmens valdymo organo narys juridinio asmens ir kitų juridinio asmens organų
-narių atžvilgiu turi veikti sąžiningai ir protingai.
+asmens valdymo organo narys juridinio asmens ir kitų juridinio asmens organų narių
+atžvilgiu turi veikti sąžiningai ir protingai.
 2. Juridinio
 asmens valdymo organo narys turi būti lojalus juridiniam asmeniui ir laikytis
 konfidencialumo.
@@ -4569,11 +4578,11 @@ narys jis yra. Apie tokį sandorį jis privalo nedelsdamas pranešti kitiems
 juridinio asmens organams šio straipsnio 5 dalyje nustatyta tvarka arba
 juridinio asmens dalyviams, jei juridinio asmens steigimo dokumentai aiškiai
 nenustato kitos informavimo tvarkos.
-7. Juridinio asmens
-valdymo organo narys, nevykdantis arba netinkamai vykdantis pareigas, nurodytas
-šiame straipsnyje ar steigimo dokumentuose, privalo padarytą žalą atlyginti
-juridiniam asmeniui visiškai, jei įstatymai, steigimo dokumentai ar sutartis
-nenumato kitaip.
+7. Juridinio
+asmens valdymo organo narys, nevykdantis arba netinkamai vykdantis pareigas,
+nurodytas šiame straipsnyje ar steigimo dokumentuose, privalo padarytą žalą
+atlyginti juridiniam asmeniui visiškai, jei įstatymai, steigimo dokumentai ar
+sutartis nenumato kitaip.
 
 2.88 straipsnis. Juridinio asmens dalyvių balsavimo
 sutartys
@@ -4625,8 +4634,8 @@ balsavimo teises asmens atžvilgiu.
 teisės perleidimo sutartis negali būti sudaryta ilgesniam nei dešimties metų
 terminui.
 5. Balsavimo
-teisės perleidimo sutartimi gali būti perleidžiamos ir kitos juridinio asmens
-dalyvio turimos neturtinės teisės.
+teisės perleidimo sutartimi gali būti perleidžiamos ir kitos juridinio asmens dalyvio
+turimos neturtinės teisės.
 
 2.90 straipsnis. Protokolas
 1. Juridinio
@@ -4699,12 +4708,12 @@ asmenis, jeigu kitaip nenumatyta juridinio asmens steigimo dokumentuose.
 asmens kolegialaus organo posėdžio (susirinkimo) pirmininko sprendimas dėl
 balsavimo rezultatų turi lemiamą reikšmę, išskyrus atvejus, kai balsuojama
 raštu arba sudaroma balsų skaičiavimo komisija. Tokiu atveju balsavimo
-komisijos sprendimas yra galutinis. Kai posėdžio pirmininkui arba balsų
-skaičiavimo komisijai paskelbus balsavimo rezultatus abejojama dėl balsavimo
-teisėtumo, turi įvykti pakartotinis balsavimas, jeigu to reikalauja dauguma
-kolegialaus organo narių. Jeigu balsavimas vyko neskaičiuojant konkrečių balsų,
-turi būti perbalsuota, jeigu bent vienas narys to reikalauja. Perbalsavus
-pirmasis balsavimo rezultatas netenka galios.
+komisijos sprendimas yra galutinis. Kai posėdžio pirmininkui arba balsų skaičiavimo
+komisijai paskelbus balsavimo rezultatus abejojama dėl balsavimo teisėtumo,
+turi įvykti pakartotinis balsavimas, jeigu to reikalauja dauguma kolegialaus
+organo narių. Jeigu balsavimas vyko neskaičiuojant konkrečių balsų, turi būti
+perbalsuota, jeigu bent vienas narys to reikalauja. Perbalsavus pirmasis
+balsavimo rezultatas netenka galios.
 7. Įstatymai ir
 juridinio asmens steigimo dokumentai gali numatyti kitokią balsavimo tvarką.
 8. Šio
@@ -4766,11 +4775,11 @@ pateikiama tarpinė finansinė atskaitomybė. Ji neturi būti sudaryta anksčiau
 likus trims mėnesiams iki reorganizavimo sąlygų sudarymo. Kiekvienas juridinio
 asmens dalyvis turi teisę gauti visų išvardytų dokumentų kopijas.
 5. Juridinių
-asmenų valdymo organai privalo juridinių asmenų dalyviams pranešti apie visus esminius
-pasikeitimus, įvykusius po reorganizavimo sąlygų sudarymo ir iki sprendimo dėl
-reorganizavimo priėmimo, ir šį rašytinį pranešimą pridėti prie šio straipsnio 4
-dalyje nurodytų dokumentų bei pranešti žodžiu apie esminius pasikeitimus
-juridinių asmenų dalyvių susirinkime.
+asmenų valdymo organai privalo juridinių asmenų dalyviams pranešti apie visus
+esminius pasikeitimus, įvykusius po reorganizavimo sąlygų sudarymo ir iki
+sprendimo dėl reorganizavimo priėmimo, ir šį rašytinį pranešimą pridėti prie
+šio straipsnio 4 dalyje nurodytų dokumentų bei pranešti žodžiu apie esminius
+pasikeitimus juridinių asmenų dalyvių susirinkime.
 
 2.97 straipsnis. Juridinių asmenų reorganizavimo
 būdai
@@ -4798,8 +4807,8 @@ reorganizuoti likviduojamo juridinio asmens, kuris likviduojamas ne juridinio
 asmens dalyvių sprendimu, arba kai bent vienam juridinio asmens dalyviui yra
 perduota dalis likviduojamo juridinio asmens turto.
 9. Atskirų
-juridinių asmenų reorganizavimo ypatumus gali nustatyti įstatymai,
-reglamentuojantys atskiras juridinių asmenų teisines formas.
+juridinių asmenų reorganizavimo ypatumus gali nustatyti įstatymai, reglamentuojantys
+atskiras juridinių asmenų teisines formas.
 
 2.98 straipsnis. Skirtingos teisinės
 formos juridinių asmenų reorganizavimas
@@ -4857,10 +4866,10 @@ straipsnis. Reorganizavimo sąlygų įvertinimas
 asmenų reorganizavimo sąlygas įvertina turintys reikiamą kvalifikaciją
 nepriklausomi ekspertai, jeigu tai nustatyta atskirų juridinių asmenų veiklą
 reglamentuojančiuose įstatymuose.
-2. Nepriklausomus ekspertus skiria
-kiekvienas reorganizavime dalyvaujantis juridinis asmuo. Jei norima paskirti
-visiems reorganizuojamiems juridiniams asmenims bendrą ekspertą, tokiam
-ekspertui turi pritarti juridinių asmenų registro tvarkytojas.
+2. Nepriklausomus ekspertus
+skiria kiekvienas reorganizavime dalyvaujantis juridinis asmuo. Jei norima
+paskirti visiems reorganizuojamiems juridiniams asmenims bendrą ekspertą,
+tokiam ekspertui turi pritarti juridinių asmenų registro tvarkytojas.
 Straipsnio
 pakeitimai:
 [Nr. XI-595](../pakeitimai/2009/XI-595.md), 2009-12-22, Žin., 2009, Nr. 159-7202 (2009-12-31)
@@ -5020,8 +5029,8 @@ kitam asmeniui.
 2.109 straipsnis. Juridinio asmens likvidatoriaus
 atšaukimas
 1. Juridinio
-asmens dalyvių paskirtas juridinio asmens likvidatorius gali būti atšauktas paprasta
-juridinio asmens dalyvių, dalyvaujančių susirinkime, balsų dauguma.
+asmens dalyvių paskirtas juridinio asmens likvidatorius gali būti atšauktas
+paprasta juridinio asmens dalyvių, dalyvaujančių susirinkime, balsų dauguma.
 2. Juridinio
 asmens dalyviai, kurių balsai sudaro ne mažiau kaip 1/10 visų balsų,
 kreditorius, turintis ne mažesnę kaip penkiasdešimt tūkstančių litų vertės
@@ -5111,8 +5120,8 @@ asmens steigimo dokumentuose nenurodytas jo pavadinimas, tikslai, įstatinio
 kapitalo ar dalyvių asmeninių įnašų dydis, jei to reikalauja atskiras juridinių
 asmenų teisines formas reglamentuojančių įstatymų imperatyviosios normos.
 2. Kai teismas
-pripažįsta juridinio asmens įsteigimą neteisėtu, juridinis asmuo turi būti
-likviduojamas įstatymų nustatyta tvarka.
+pripažįsta juridinio asmens įsteigimą neteisėtu, juridinis asmuo turi būti likviduojamas
+įstatymų nustatyta tvarka.
 3. Jei įmanoma,
 teismas privalo suteikti protingumo kriterijų atitinkantį laiko tarpą ištaisyti
 klaidoms, dėl kurių juridinio asmens įsteigimas pripažintinas neteisėtu.
@@ -5128,7 +5137,8 @@ pakeitimai:
 [Nr. XI-595](../pakeitimai/2009/XI-595.md), 2009-12-22, Žin., 2009, Nr. 159-7202 (2009-12-31)
 
 IX SKYRIUS
-PRIVERSTINIS AKCIJŲ (DALIŲ, PAJŲ) PARDAVIMAS
+PRIVERSTINIS AKCIJŲ (DALIŲ, PAJŲ)
+PARDAVIMAS
 
 2.115 straipsnis. Priverstinio akcijų (dalių, pajų)
 pardavimo turinys
@@ -5286,8 +5296,8 @@ kodekso 2.116 straipsnyje išvardyti juridinio asmens dalyviai negali tinkamai
 asmens dalyvio veiksmų ir negalima pagrįstai manyti, kad tokie veiksmai
 ateityje pasibaigs, jie gali pareikšti teismui ieškinį reikalaudami, kad
 juridinio asmens dalyvis, dėl kurio veiksmų negalima tinkamai įgyvendinti
-teisių, nupirktų iš jų akcijas (dalis, pajus). Šiuo atveju šio kodekso 2.115
-straipsnio 2 ir 3 dalys ir 2.116–2.121 straipsniai taikomi mutatis mutandis.
+teisių, nupirktų iš jų akcijas (dalis, pajus). Šiuo atveju šio kodekso 2.115 straipsnio
+2 ir 3 dalys ir 2.116–2.121 straipsniai taikomi mutatis mutandis.
 2. Juridinio asmens dalyvis, iš kurio reikalaujama,
 kad jis nupirktų ieškovo akcijas (dalis, pajus), privalo kreiptis į kitus
 juridinio asmens dalyvius ir siūlyti būti bendraatsakoviais.
@@ -5313,8 +5323,8 @@ kaip 1/10 įstatinio kapitalo;
 2) vienas ar
 keli ūkinės bendrijos nariai, kurių dalys sudaro ne mažiau kaip 1/10 visų
 dalių;
-3) vienas ar
-keli žemės ūkio bendrovės ar kooperatinės bendrovės (kooperatyvo) nariai, kurių
+3) vienas ar keli
+žemės ūkio bendrovės ar kooperatinės bendrovės (kooperatyvo) nariai, kurių
 pajai sudaro ne mažiau kaip 1/10 visų pajų;
 4) juridinio
 asmens dalyviai, išskyrus šio kodekso 2.35 ir 2.37 straipsniuose nurodytų
@@ -5346,8 +5356,8 @@ prokuroras, gindamas viešą interesą.
 4. Teismas,
 gavęs pareiškimą ir išklausęs šalių paaiškinimus, priima nutartį dėl juridinio
 asmens veiklos tyrimo, jei yra pagrindas manyti, kad gali būti šio kodekso
-2.124 straipsnyje, 2.125 straipsnio 2 ar 3 dalyse nurodytos aplinkybės, arba pareiškimą
-atmeta.
+2.124 straipsnyje, 2.125 straipsnio 2 ar 3 dalyse nurodytos aplinkybės, arba
+pareiškimą atmeta.
 
 2.127 straipsnis. Ekspertų paskyrimas
 1. Teismas gali paskirti ekspertais bet kuriuos nepriklausomus asmenis,
@@ -5392,8 +5402,8 @@ dydžio. Šią sumą pareiškėjas turi sumokėti į teismo specialiąją sąska
 2. Jei pareiškėjas nesumoka teismo nurodytos sumos į teismo specialiąją
 sąskaitą, teismas pareiškimą palieka nenagrinėtą. Tokiu atveju kitos bylos
 šalys turi teisę į teismo išlaidų atlyginimą.
-3. Jei teismas su ekspertų siūlomu darbo apmokėjimu ir išlaidų atlyginimu
-nesutinka, išklausęs šalių nuomones, jis skiria naujus ekspertus.
+3. Jei teismas su ekspertų siūlomu darbo apmokėjimu ir išlaidų
+atlyginimu nesutinka, išklausęs šalių nuomones, jis skiria naujus ekspertus.
 
 2.130 straipsnis. Ekspertų ataskaitos ir
 rekomendacijų platinimas
@@ -5618,8 +5628,7 @@ tvarka patvirtintų įgaliojimų registro nuostatų nustatyta tvarka.
 papildytas straipsniu:
 [Nr. XI-1031](../pakeitimai/2010/IX-1327--civilinio-kodekso-patvirtinimo-isigaliojimo-ir-igyvendinimo-istatymas-viii-1864.md), 2010-09-23, Žin., 2010, Nr. 126-6456 (2010-10-26)
 
-2.139 straipsnis. Supaprastintas įgaliojimo
-patvirtinimas
+2.139 straipsnis. Supaprastintas įgaliojimo patvirtinimas
 Įgaliojimą, kurį
 fizinis asmuo duoda korespondencijai (konkrečiai – siunčiamiems pinigams ir
 pašto siuntiniams) gauti, taip pat darbo užmokesčiui ir kitoms su darbo
@@ -5701,9 +5710,9 @@ straipsnis. Teisė panaikinti įgaliojimą bei perįgaliojimą ir teisė jų
 atsisakyti
 1. Įgaliotojas
 turi teisę bet kada panaikinti įgaliojimą, o įgaliotinis – įgaliojimo
-atsisakyti. Perįgaliojimą gali bet kada panaikinti tiek įgaliotojas, tiek ir įgaliotinis.
-Savo ruožtu ir asmuo, kuriam įgaliojimas duotas perįgaliojant, gali bet kada jo
-atsisakyti.
+atsisakyti. Perįgaliojimą gali bet kada panaikinti tiek įgaliotojas, tiek ir
+įgaliotinis. Savo ruožtu ir asmuo, kuriam įgaliojimas duotas perįgaliojant,
+gali bet kada jo atsisakyti.
 2. Įstatymai
 arba šalių sutartis gali nustatyti atvejus, kuriais išduodamas neatšaukiamas
 įgaliojimas.
@@ -5902,14 +5911,14 @@ jeigu tas sandoris buvo sudarytas pasibaigus atstovavimo santykiams.
 gali būti numatyta, kad prekybos agento atlyginimas priklauso nuo
 atstovaujamojo pavedimo įvykdymo kokybės arba kad prekybos agentas atlyginimą
 gauna tik tada, kai trečiasis asmuo įvykdo sudarytą sutartį. Atlyginimas
-prekybos agentui taip pat mokamas už iš trečiųjų asmenų atstovaujamojo naudai išieškotas
-pinigų sumas.
+prekybos agentui taip pat mokamas už iš trečiųjų asmenų atstovaujamojo naudai
+išieškotas pinigų sumas.
 3. Jeigu
 prekybos agentas garantuoja atstovaujamajam, kad kita tam tikro sandorio šalis
 tinkamai įvykdys sutartį, tai prekybos agentas turi teisę gauti papildomą
-atlyginimą (del credere). Šalių susitarimas panaikinti tokią prekybos agento
-teisę negalioja. Teisė į papildomą atlyginimą (del credere) atsiranda
-nuo sandorio tinkamo įvykdymo.
+atlyginimą (del credere). Šalių susitarimas panaikinti tokią prekybos
+agento teisę negalioja. Teisė į papildomą atlyginimą (del credere)
+atsiranda nuo sandorio tinkamo įvykdymo.
 4. Jeigu
 prekybos agento atlyginimas sutartyje neaptartas, prekybos agentui turi būti
 mokamas atlyginimas, kuris mokamas prekybos agentams, paskirtiems tokio agento
@@ -5937,8 +5946,8 @@ straipsnis. Prekybos agento atlyginimo mokėjimo tvarka
 1. Prekybos
 agentas įgyja teisę į atlyginimą nuo sandorio sudarymo, jeigu atstovaujamasis
 įvykdė sandorį ar turėjo pagal su trečiąja šalimi pasirašytą sutartį įvykdyti
-sandorį, ar trečioji šalis įvykdė sandorį, tačiau visais atvejais vėliausiai tada,
-kai trečioji šalis įvykdė savo sutarties dalį ar būtų tai padariusi, jei
+sandorį, ar trečioji šalis įvykdė sandorį, tačiau visais atvejais vėliausiai
+tada, kai trečioji šalis įvykdė savo sutarties dalį ar būtų tai padariusi, jei
 atstovaujamasis būtų įvykdęs savąją.
 2. Jeigu
 sutartyje numatyta, kad prekybos agentui atlyginimas mokamas tik tada, kai
@@ -6072,7 +6081,8 @@ negalioja.
 straipsnis. Neapibrėžtam terminui sudarytos sutarties nutraukimas
 1. Neapibrėžtam
 terminui sudaryta sutartis gali būti bet kurios šalies iniciatyva nutraukta,
-jeigu apie sutarties nutraukimą iš anksto pranešta kitai šaliai per šiuos terminus:
+jeigu apie sutarties nutraukimą iš anksto pranešta kitai šaliai per šiuos
+terminus:
 1) prieš vieną
 mėnesį – jeigu sutartis tęsėsi ne ilgiau kaip vienerius metus;
 2) prieš du
@@ -6138,10 +6148,10 @@ sutarties pasibaigimo nepraneša atstovaujamajam apie ketinimą šią teisę
 įgyvendinti.
 5. Prekybos
 agentas neturi teisės į kompensaciją, jeigu:
-1) sutartis nutraukta
-prekybos agento iniciatyva, išskyrus atvejus, kai prekybos agentas sutartį
-nutraukia dėl neteisėtų atstovaujamojo veiksmų arba dėl savo ligos, amžiaus ar
-negalios, dėl kurių jis negali tinkamai atlikti savo pareigų;
+1) sutartis
+nutraukta prekybos agento iniciatyva, išskyrus atvejus, kai prekybos agentas
+sutartį nutraukia dėl neteisėtų atstovaujamojo veiksmų arba dėl savo ligos,
+amžiaus ar negalios, dėl kurių jis negali tinkamai atlikti savo pareigų;
 2) sutartis
 nutraukta atstovaujamojo iniciatyva dėl prekybos agento kaltės;
 3) prekybos
@@ -6277,9 +6287,9 @@ atstovaujamasis patvirtino atstovo veiksmus, bet tą padarė ne per protingumo
 kriterijų atitinkantį terminą, trečiasis asmuo gali atsisakyti sandorio apie
 tai nedelsiant pranešdamas atstovaujamajam.
 3. Jeigu
-trečiasis asmuo sandorio metu žinojo ar turėjo žinoti, kad atstovas neturi teisių
-ar jas viršija, tai trečiasis asmuo negali atsisakyti sandorio nei iki atstovo
-veiksmų patvirtinimo, nei po to.
+trečiasis asmuo sandorio metu žinojo ar turėjo žinoti, kad atstovas neturi
+teisių ar jas viršija, tai trečiasis asmuo negali atsisakyti sandorio nei iki
+atstovo veiksmų patvirtinimo, nei po to.
 4. Trečiasis
 asmuo visais atvejais gali atsisakyti priimti tik dalinį atstovo veiksmų
 patvirtinimą.
@@ -6328,10 +6338,10 @@ Prokūra
 
 2.176
 straipsnis. Prokūros samprata
-1. Prokūra yra įgaliojimas,
-kuriuo juridinis asmuo (verslininkas) suteikia teisę savo darbuotojui ar kitam
-asmeniui atstovaujamojo vardu ir dėl jo interesų atlikti visus teisinius
-veiksmus, susijusius su juridinio asmens (verslininko) verslu.
+1. Prokūra yra
+įgaliojimas, kuriuo juridinis asmuo (verslininkas) suteikia teisę savo
+darbuotojui ar kitam asmeniui atstovaujamojo vardu ir dėl jo interesų atlikti
+visus teisinius veiksmus, susijusius su juridinio asmens (verslininko) verslu.
 2. Be to,
 prokūra suteikia teisę atstovaujamojo vardu ir dėl jo interesų atlikti
 teisinius veiksmus teisme ir kitose ne teismo institucijose.
@@ -6675,9 +6685,9 @@ Trečiasis skirsnis
 Santuokos sudarymas
 
 3.18 straipsnis. Prašymas įregistruoti santuoką
-Asmenys, norintys
-susituokti, paduoda prašymą įregistruoti santuoką šio kodekso 3.299 straipsnio
-nustatyta tvarka.
+Asmenys,
+norintys susituokti, paduoda prašymą įregistruoti santuoką šio kodekso 3.299
+straipsnio nustatyta tvarka.
 
 3.19 straipsnis. Prašymo įregistruoti santuoką
 viešas skelbimas
@@ -6722,10 +6732,10 @@ dienas pateikti rašytinius prašyme nurodytų faktų įrodymus. Jeigu asmuo per
 tris dienas tokių įrodymų nepateikia, santuoka registruojama bendra tvarka.
 3. Jeigu
 pateikiami rašytiniai įrodymai apie esančias kliūtis sudaryti santuoką,
-civilinės metrikacijos įstaigos pareigūnas sustabdo santuokos registravimą ir, jei
-kyla ginčas, išaiškina norintiems tuoktis asmenims jų teisę kreiptis į teismą
-dėl tokio prašymo paneigimo. Tokiais atvejais santuoka registruojama tik tada,
-kai norintys tuoktis asmenys pateikia civilinės metrikacijos įstaigai
+civilinės metrikacijos įstaigos pareigūnas sustabdo santuokos registravimą ir,
+jei kyla ginčas, išaiškina norintiems tuoktis asmenims jų teisę kreiptis į
+teismą dėl tokio prašymo paneigimo. Tokiais atvejais santuoka registruojama tik
+tada, kai norintys tuoktis asmenys pateikia civilinės metrikacijos įstaigai
 įsiteisėjusį teismo sprendimą, kuriuo prašymas dėl kliūčių sudaryti santuoką
 yra paneigtas kaip nepagrįstas.
 4. Jeigu teismas
@@ -6761,8 +6771,8 @@ religinių organizacijų kanonų nustatytą procedūrą;
 sudarymas bažnyčios (konfesijų) nustatyta tvarka buvo įtrauktas į apskaitą
 civilinės metrikacijos įstaigoje šios knygos nustatyta tvarka.
 
-3.25 straipsnis. Bažnyčios (konfesijų) nustatyta
-tvarka sudarytų santuokų oficiali apskaita
+3.25 straipsnis. Bažnyčios (konfesijų)
+nustatyta tvarka sudarytų santuokų oficiali apskaita
 Bažnyčios
 (konfesijų) nustatyta tvarka sudarytos santuokos įtraukiamos į oficialią
 apskaitą šio kodekso 3.304 straipsnio nustatyta tvarka.
@@ -6805,8 +6815,8 @@ imperatyvių šio kodekso normų.
 Sutuoktiniai
 privalo išlaikyti ir auklėti savo nepilnamečius vaikus, rūpintis jų švietimu,
 sveikata, užtikrinti vaiko teisę į asmeninį gyvenimą, asmens neliečiamybę ir
-laisvę, vaiko turtines, socialines ir kitokias teises, numatytas vidaus ir
-tarptautinės teisės.
+laisvę, vaiko turtines, socialines ir kitokias teises, numatytas vidaus ir tarptautinės
+teisės.
 
 3.31 straipsnis. Sutuoktinių pavardė
 Abu sutuoktiniai
@@ -7008,16 +7018,16 @@ jiems gimė bendras vaikas, arba jie laukiasi bendro vaiko.
 kuris sudarė santuoką neturėdamas aštuoniolikos metų, gali reikalauti
 pripažinti santuoką negaliojančia per vienerių metų ieškinio senaties terminą,
 skaičiuojamą nuo pilnametystės dienos.
-2. Reikalauti pripažinti
-negaliojančia santuoką, sudarytą neišreiškus tikrosios valios, galima per
-vienerių metų ieškinio senaties terminą, skaičiuojamą nuo aplinkybių,
-sudarančių pagrindą santuoką pripažinti negaliojančia, išnykimo arba
-paaiškėjimo dienos.
-3. Reikalauti pripažinti
-fiktyvią santuoką negaliojančia galima per vienerius metus nuo tokios santuokos
-sudarymo dienos. Šio kodekso 3.39 straipsnio nustatytu pagrindu prokuroras
-ieškinį dėl santuokos pripažinimo negaliojančia gali pareikšti per penkerius
-metus nuo santuokos sudarymo.
+2. Reikalauti
+pripažinti negaliojančia santuoką, sudarytą neišreiškus tikrosios valios,
+galima per vienerių metų ieškinio senaties terminą, skaičiuojamą nuo
+aplinkybių, sudarančių pagrindą santuoką pripažinti negaliojančia, išnykimo
+arba paaiškėjimo dienos.
+3. Reikalauti
+pripažinti fiktyvią santuoką negaliojančia galima per vienerius metus nuo
+tokios santuokos sudarymo dienos. Šio kodekso 3.39 straipsnio nustatytu
+pagrindu prokuroras ieškinį dėl santuokos pripažinimo negaliojančia gali
+pareikšti per penkerius metus nuo santuokos sudarymo.
 4. Reikalavimams
 pripažinti santuoką negaliojančia kitais pagrindais ieškinio senatis netaikoma.
 
@@ -7047,9 +7057,9 @@ laikomi santuokiniais.
 2. Jeigu abu
 sutuoktiniai buvo sąžiningi, t. y. nežinojo ir negalėjo žinoti, kad yra kliūčių
 sudaryti santuoką, tai santuoka, nors ir pripažinta negaliojančia, sukelia
-jiems tokias pat teisines pasekmes, kaip ir galiojanti santuoka, išskyrus paveldėjimo
-teisę. Aplinkybės, patvirtinančios sutuoktinio sąžiningumą, turi būti nurodytos
-teismo sprendime.
+jiems tokias pat teisines pasekmes, kaip ir galiojanti santuoka, išskyrus
+paveldėjimo teisę. Aplinkybės, patvirtinančios sutuoktinio sąžiningumą, turi
+būti nurodytos teismo sprendime.
 
 3.46 straipsnis. Santuokos pripažinimo
 negaliojančia teisinės pasekmės, kai vienas arba abu sutuoktiniai buvo
@@ -7161,8 +7171,8 @@ aplinkybėms (vieno buvusio sutuoktinio liga, nedarbingumas ir kt.), buvę
 sutuoktiniai arba vienas iš jų gali kreiptis į teismą dėl santuokos nutraukimo
 pasekmių sutarties sąlygų pakeitimo.
 4. Jeigu
-sutartis dėl santuokos nutraukimo pasekmių prieštarauja viešajai tvarkai ar iš
-esmės pažeidžia sutuoktinių nepilnamečių vaikų ar vieno sutuoktinio teises ir
+sutartis dėl santuokos nutraukimo pasekmių prieštarauja viešajai tvarkai ar iš esmės
+pažeidžia sutuoktinių nepilnamečių vaikų ar vieno sutuoktinio teises ir
 teisėtus interesus, teismas sutarties netvirtina, o bylą dėl santuokos
 nutraukimo sustabdo, kol sutuoktiniai sudarys naują sutartį. Jeigu per šešis
 mėnesius nuo bylos sustabdymo dienos sutuoktiniai neįvykdo teismo nurodymų dėl
@@ -7482,12 +7492,12 @@ palikimo priėmimo būdą.
 13. Kai buvęs
 sutuoktinis, kuriam priteistas išlaikymas, miršta arba sudaroma nauja santuoka,
 išlaikymo mokėjimas nutraukiamas. Mirties atveju teisė reikalauti įsiskolinimo
-ar dar nesumokėto išlaikymo pereina mirusiojo įpėdiniams. Nutraukus naują
-santuoką, įgyjama teisė reikalauti atnaujinti išlaikymo mokėjimą, jeigu
-išlaikymo reikalingas sutuoktinis augina vaiką iš ankstesnės santuokos arba
-prižiūri invalidą vaiką iš ankstesnės santuokos. Visais kitais atvejais
-sutuoktinio iš vėlesnės santuokos pareiga išlaikyti kitą sutuoktinį atsiranda
-pirmiau nei tokia sutuoktinio iš ankstesnės santuokos pareiga.
+ar dar nesumokėto išlaikymo pereina mirusiojo įpėdiniams. Nutraukus naują santuoką,
+įgyjama teisė reikalauti atnaujinti išlaikymo mokėjimą, jeigu išlaikymo
+reikalingas sutuoktinis augina vaiką iš ankstesnės santuokos arba prižiūri
+invalidą vaiką iš ankstesnės santuokos. Visais kitais atvejais sutuoktinio iš
+vėlesnės santuokos pareiga išlaikyti kitą sutuoktinį atsiranda pirmiau nei
+tokia sutuoktinio iš ankstesnės santuokos pareiga.
 
 V skyrius
  SUTUOKTINIŲ
@@ -8182,8 +8192,8 @@ susijusios su turto, įsigyto sutuoktinių bendrojon nuosavybėn, suvaržymais,
 buvusiais iki šio turto įsigijimo momento arba atsiradusias po jo įsigijimo;
 2) prievolės,
 susijusios su bendro turto tvarkymo išlaidomis;
-3) prievolės,
-susijusios su šeimos namų ūkio išlaikymu;
+3) prievolės, susijusios
+su šeimos namų ūkio išlaikymu;
 4) prievolės,
 susijusios su teismo išlaidų atlyginimu, jeigu byla buvo susijusi su
 sutuoktinių bendru turtu arba šeimos interesais;
@@ -8194,11 +8204,12 @@ atsiradusios iš sandorių, kuriems sudaryti kito sutuoktinio sutikimo nereikėj
 jeigu jie buvo sudaryti šeimos interesais;
 6) solidariosios
 sutuoktinių prievolės.
-2. Kiekvienas sutuoktinis
-turi teisę sudaryti sandorius, būtinus išlaikyti šeimos namų ūkį ir užtikrinti
-vaikų auklėjimą bei švietimą. Pagal prievoles, kylančias iš tokių sandorių,
-sutuoktiniai atsako solidariai, nesvarbu, koks jų turto teisinis režimas,
-išskyrus atvejus, kai sandorio kaina yra aiškiai per didelė ir neprotinga.
+2. Kiekvienas
+sutuoktinis turi teisę sudaryti sandorius, būtinus išlaikyti šeimos namų ūkį ir
+užtikrinti vaikų auklėjimą bei švietimą. Pagal prievoles, kylančias iš tokių
+sandorių, sutuoktiniai atsako solidariai, nesvarbu, koks jų turto teisinis
+režimas, išskyrus atvejus, kai sandorio kaina yra aiškiai per didelė ir
+neprotinga.
 3. Solidarioji
 sutuoktinių prievolė neatsiranda, jeigu vienas sutuoktinis be kito sutuoktinio
 sutikimo ima paskolą ar perka prekių išsimokėtinai, kai tai nėra būtina
@@ -8299,8 +8310,8 @@ penktosios knygos normų nustatytas taisykles.
 
 3.118 straipsnis. Turto balanso sudarymas
 1. Dalijant
-sutuoktinių bendrąją jungtinę nuosavybę, pirmiausia nustatomas bendras sutuoktinių
-turtas ir vieno ir kito asmeninis turtas.
+sutuoktinių bendrąją jungtinę nuosavybę, pirmiausia nustatomas bendras
+sutuoktinių turtas ir vieno ir kito asmeninis turtas.
 2. Iš bendro
 sutuoktinių turto pirmiausia turi būti sumokamos (priteisiamos) iš šio turto
 mokėtinos skolos, kurių mokėjimo terminas yra suėjęs. Jeigu iš bendro
@@ -8369,9 +8380,9 @@ dydžio vienkartine pinigų suma ar priteisiamas tam tikras turtas.
 3. Jeigu ne
 daugiau kaip prieš metus iki turto padalijimo bylos iškėlimo vienas sutuoktinis
 be kito sutuoktinio sutikimo sumažino turto, kuris yra bendroji jungtinė
-nuosavybė, vertę, dalį jo padovanodamas arba juo padidindamas savo asmeninę
-nuosavybę, tai, nustatant sutuoktinių bendro turto dalis, tokio sutuoktinio
-dalis gali būti mažinama prarasto bendro turto verte.
+nuosavybė, vertę, dalį jo padovanodamas arba juo padidindamas savo asmeninę nuosavybę,
+tai, nustatant sutuoktinių bendro turto dalis, tokio sutuoktinio dalis gali
+būti mažinama prarasto bendro turto verte.
 4. Vieno
 sutuoktinio dalis iš bendro turto taip pat gali būti sumažinama šeimos negautų
 pajamų suma, kurių šeima negavo dėl sutuoktinio aplaidumo arba kurias jis
@@ -8507,8 +8518,8 @@ X skyrius
 Vaiko kilmės nustatymas
 
 Pirmasis skirsnis
-Bendrieji vaiko kilmės
-nustatymo pagrindai
+Bendrieji vaiko kilmės nustatymo
+pagrindai
 
 3.137 straipsnis. Vaiko kilmė
 1. Vaiko kilmė
@@ -8801,8 +8812,8 @@ nepilnamečiams vaikams atstovauja pateikę vaiko gimimo liudijimą.
 veiksnūs tėvai turi visas asmenines teises ir pareigas savo vaikams.
 2. Nepilnamečiai
 neveiksnūs ar ribotai veiksnūs tėvai turi teisę kartu su savo vaiku gyventi ir
-dalyvauti jį auklėjant. Tokiais atvejais vaikui yra skiriamas globėjas (rūpintojas)
-šios knygos nustatyta tvarka.
+dalyvauti jį auklėjant. Tokiais atvejais vaikui yra skiriamas globėjas
+(rūpintojas) šios knygos nustatyta tvarka.
 3. Sulaukę
 pilnametystės ar tapę veiksnūs, tėvai įgyja vaikams visas teises ir pareigas.
 
@@ -8943,8 +8954,8 @@ aplinkybėms ar vienam iš tėvų, su kuriuo buvo nustatyta vaiko gyvenamoji vie
 atidavus vaiką auginti ir gyventi kartu su kitais asmenimis, antrasis iš tėvų
 gali reikšti pakartotinį ieškinį dėl vaiko gyvenamosios vietos nustatymo.
 
-3.170 straipsnis. Skyrium gyvenančio tėvo
-ar motinos teisė bendrauti su vaiku ir dalyvauti jį auklėjant
+3.170 straipsnis. Skyrium gyvenančio
+tėvo ar motinos teisė bendrauti su vaiku ir dalyvauti jį auklėjant
 1. Tėvas ar
 motina, negyvenantys kartu su vaiku, turi teisę ir pareigą bendrauti su vaiku
 ir dalyvauti jį auklėjant.
@@ -8977,9 +8988,9 @@ dalyvauja jį auklėjant įstatymų nustatyta tvarka.
 
 3.172 straipsnis. Kitų giminaičių bendravimas su
 vaiku
-Tėvai (jei jų
-nėra – globėjai (rūpintojai) turi sudaryti sąlygas vaikams bendrauti su
-artimaisiais vaiko giminaičiais, jeigu tai atitinka vaiko interesus.
+Tėvai (jei jų nėra
+– globėjai (rūpintojai) turi sudaryti sąlygas vaikams bendrauti su artimaisiais
+vaiko giminaičiais, jeigu tai atitinka vaiko interesus.
 
 Ketvirtasis skirsnis
 Ginčai dėl vaikų
@@ -9072,11 +9083,11 @@ tiek, kiek tai įmanoma negyvenant kartu su vaiku.
 
 3.180 straipsnis. Tėvų valdžios apribojimo sąlygos,
 būdai ir pasekmės
-1. Kai tėvai
-(tėvas ar motina) vengia atlikti savo pareigas auklėti vaikus, piktnaudžiauja
-tėvų valdžia, žiauriai elgiasi su vaikais, daro žalingą įtaką vaikams savo
-amoraliu elgesiu arba nesirūpina vaikais, teismas gali priimti sprendimą dėl
-laikino ar neterminuoto tėvų (tėvo ar motinos) valdžios apribojimo.
+1. Kai tėvai (tėvas
+ar motina) vengia atlikti savo pareigas auklėti vaikus, piktnaudžiauja tėvų
+valdžia, žiauriai elgiasi su vaikais, daro žalingą įtaką vaikams savo amoraliu
+elgesiu arba nesirūpina vaikais, teismas gali priimti sprendimą dėl laikino ar
+neterminuoto tėvų (tėvo ar motinos) valdžios apribojimo.
 2. Laikiną ar
 neterminuotą tėvų (tėvo ar motinos) valdžios apribojimą teismas taiko
 atsižvelgdamas į konkrečias aplinkybes, dėl kurių prašoma apriboti tėvų
@@ -9151,8 +9162,8 @@ ir vaiko interesus.
 išklauso vaiko, galinčio suformuluoti savo pažiūras, nuomonę ir į tai
 atsižvelgia.
 4. Priėmęs
-sprendimą apriboti tėvų valdžią, teismas tuo pačiu sprendimu skiria vaikui globą
-(rūpybą) ir nustato jo gyvenamąją vietą.
+sprendimą apriboti tėvų valdžią, teismas tuo pačiu sprendimu skiria vaikui
+globą (rūpybą) ir nustato jo gyvenamąją vietą.
 
 3.184 straipsnis. Privalomas valstybinės
 vaikų teisių apsaugos institucijos dalyvavimas
@@ -9267,10 +9278,10 @@ uzufrukto teise tvarko tik šis tėvas arba motina. Ištuokos ar gyvenimo skyriu
 atveju turto tvarkymo teisė priklauso tam iš tėvų, su kuriuo lieka gyventi
 vaikas.
 2. Jei
-nepilnamečio vaiko tėvas (motina) sudaro naują santuoką, jis (ji) išsaugo uzufrukto
-teisę į nepilnamečio vaiko turtą, tačiau privalo pervesti į vaiko sąskaitą
-visas turto duodamas pajamas ir atskirai sutvarkyti vaisių apskaitą, kurie
-viršija išlaidas vaiko ugdymui (auklėjimui, lavinimui, materialiniam
+nepilnamečio vaiko tėvas (motina) sudaro naują santuoką, jis (ji) išsaugo
+uzufrukto teisę į nepilnamečio vaiko turtą, tačiau privalo pervesti į vaiko
+sąskaitą visas turto duodamas pajamas ir atskirai sutvarkyti vaisių apskaitą,
+kurie viršija išlaidas vaiko ugdymui (auklėjimui, lavinimui, materialiniam
 aprūpinimui). Jeigu naujas vaiko tėvo (motinos) sutuoktinis vaiką įvaikina, tai
 jis taip pat įgyja turto tvarkymo teisę.
 
@@ -9581,9 +9592,9 @@ kurių šeimoje auklėjamas ir išlaikomas vaikas, kurį norima įvaikinti.
 
 3.211
 straipsnis. Amžiaus skirtumas tarp įvaikintojo ir įvaikinamo vaiko
-1. Amžiaus skirtumas
-tarp įvaikintojo ir įvaikinamo vaiko turi būti ne mažesnis kaip aštuoniolika
-metų.
+1. Amžiaus
+skirtumas tarp įvaikintojo ir įvaikinamo vaiko turi būti ne mažesnis kaip
+aštuoniolika metų.
 2. Įvaikinant
 savo sutuoktinio vaikus arba įvaikius, amžiaus skirtumas, nustatytas šio
 straipsnio 1 dalyje, teismo gali būti sumažintas iki penkiolikos metų.
@@ -9754,8 +9765,8 @@ vaiką į šeimą įsiteisėjimo. Teismas tai pažymi teismo sprendime.
 straipsnis. Pirmenybė įvaikinti
 1. Jeigu
 įvaikinti tą patį vaiką nori keli asmenys, pirmenybė suteikiama tokia eile:
-1) asmenims, įvaikinantiems
-savo sutuoktinio vaikus ir įvaikius;
+1) asmenims,
+įvaikinantiems savo sutuoktinio vaikus ir įvaikius;
 2) giminaičiams;
 3) asmenims,
 įvaikinantiems seseris ir brolius kartu;
@@ -9959,10 +9970,10 @@ nuosavybės taisykles.
 3.235
 straipsnis. Teisė naudotis gyvenamąja patalpa
 1. Teismas,
-atsižvelgdamas į bendro gyvenimo trukmę, sugyventinių nepilnamečių vaikų
-interesus, sugyventinių amžių, sveikatą, turtinę padėtį bei kitas svarbias
-aplinkybes, turi teisę palikti naudotis nuomojama gyvenamąja patalpa tam
-sugyventiniui, kuriam ta gyvenamoji patalpa reikalingesnė.
+atsižvelgdamas į bendro gyvenimo trukmę, sugyventinių nepilnamečių vaikų interesus,
+sugyventinių amžių, sveikatą, turtinę padėtį bei kitas svarbias aplinkybes,
+turi teisę palikti naudotis nuomojama gyvenamąja patalpa tam sugyventiniui,
+kuriam ta gyvenamoji patalpa reikalingesnė.
 2. Teismas,
 atsižvelgdamas į bylos aplinkybes, gali įpareigoti sugyventinį, kuriam palikta
 teisė naudotis nuomojama gyvenamąja patalpa, išmokėti kitam sugyventiniui
@@ -10361,8 +10372,8 @@ institucijoje, kai nėra galimybės jo globoti šeimoje arba šeimynoje.
 straipsnis. Vaiko laikinosios globos (rūpybos) nustatymas
 1. Vaiko
 laikinoji globa (rūpyba) nustatoma nuo prašymo įregistravimo dienos rajono
-(miesto) savivaldybėje jos valdybos (mero) sprendimu (potvarkiu) pagal valstybinės
-vaiko teisių apsaugos institucijos teikimą.
+(miesto) savivaldybėje jos valdybos (mero) sprendimu (potvarkiu) pagal
+valstybinės vaiko teisių apsaugos institucijos teikimą.
 2. Vaikų
 laikinoji globa (rūpyba) organizuojama pagal vaikų laikinosios globos (rūpybos)
 nuostatus, kuriuos tvirtina Vyriausybė ar jos įgaliota valstybės institucija.
@@ -10375,13 +10386,13 @@ vaiko teisių apsaugos institucijos arba prokuroro pareiškimą.
 
 3.264
 straipsnis. Vaiko globėjo (rūpintojo) skyrimas
-1. Jeigu
-nustatoma vaiko laikinoji globa (rūpyba), vaiko globėjas (rūpintojas) skiriamas
-rajono (miesto) savivaldybės valdybos (mero) sprendimu (potvarkiu) pagal to
-rajono (miesto) valstybinės vaiko teisių apsaugos institucijos teikimą.
-Rekomendacijas dėl globėjo skyrimo valstybinei vaiko teisių apsaugos
-institucijai gali pateikti valstybinės ir nevalstybinės organizacijos,
-susijusios su vaiko teisių apsauga.
+1. Jeigu nustatoma
+vaiko laikinoji globa (rūpyba), vaiko globėjas (rūpintojas) skiriamas rajono
+(miesto) savivaldybės valdybos (mero) sprendimu (potvarkiu) pagal to rajono
+(miesto) valstybinės vaiko teisių apsaugos institucijos teikimą. Rekomendacijas
+dėl globėjo skyrimo valstybinei vaiko teisių apsaugos institucijai gali
+pateikti valstybinės ir nevalstybinės organizacijos, susijusios su vaiko teisių
+apsauga.
 2. Rajono
 (miesto) savivaldybės valdybos (mero) sprendime (potvarkyje) dėl vaiko globėjo
 skyrimo nurodoma: institucijos, priėmusios sprendimą, pavadinimas, sprendimo
@@ -10442,8 +10453,8 @@ tėvų globos vaiku bei vaiko interesus.
 norintis tapti vaiko globėju (rūpintoju), rajono (miesto) valstybinei vaiko
 teisių apsaugos institucijai pateikia tokius dokumentus:
 1) prašymą,
-kuriame nurodoma pageidaujamų globoti ir auklėti vaikų skaičius, jų amžius, globos
-rūšis;
+kuriame nurodoma pageidaujamų globoti ir auklėti vaikų skaičius, jų amžius,
+globos rūšis;
 2) Vyriausybės
 įgaliotos institucijos nustatytos formos sveikatos pažymėjimą;
 3) kartu
@@ -10511,8 +10522,8 @@ valstybėje.
 3.272
 straipsnis. Vaiko globėjo (rūpintojo) teisės
 1. Vaiko
-globėjas (rūpintojas) yra vaiko atstovas pagal įstatymą ir gina jo teises ir
-teisėtus interesus.
+globėjas (rūpintojas) yra vaiko atstovas pagal įstatymą ir gina jo teises ir teisėtus
+interesus.
 2. Vaiko
 globėjas (rūpintojas) turi teisę teismo tvarka reikalauti grąžinti jam vaiką iš
 bet kurių asmenų, laikančių jį pas save neteisėtai.
@@ -10542,9 +10553,9 @@ turto administravimą, nustatyta tvarka.
 straipsnis. Globojamo vaiko ir globėjo (rūpintojo) turtiniai santykiai
 1. Globojamas
 vaikas neįgyja turtinių teisių į savo globėjo (rūpintojo) turtą.
-2. Vaiko
-globėjas (rūpintojas) neįgyja turtinių teisių į globojamam vaikui nuosavybės
-teise priklausantį turtą.
+2. Vaiko globėjas
+(rūpintojas) neįgyja turtinių teisių į globojamam vaikui nuosavybės teise
+priklausantį turtą.
 
 XIX skyrius
  PILNAMEČIŲ
@@ -10717,11 +10728,11 @@ PRIPAŽINIMO IR TĖVYSTĖS NUSTATYMO REGISTRAVIMAS
 3.293
 straipsnis. Tėvystės pripažinimo registravimas
 1. Tėvystės
-pripažinimas registruojamas vaiko motinos gyvenamosios vietos civilinės metrikacijos
-įstaigoje remiantis motinos ir tėvo prašymais dėl tėvystės pripažinimo. Jeigu
-tėvystė pripažįstama po to, kai vaiko gimimas buvo įregistruotas, tėvystės
-pripažinimas registruojamas vaiko gimimą įregistravusioje civilinės
-metrikacijos įstaigoje.
+pripažinimas registruojamas vaiko motinos gyvenamosios vietos civilinės
+metrikacijos įstaigoje remiantis motinos ir tėvo prašymais dėl tėvystės
+pripažinimo. Jeigu tėvystė pripažįstama po to, kai vaiko gimimas buvo
+įregistruotas, tėvystės pripažinimas registruojamas vaiko gimimą
+įregistravusioje civilinės metrikacijos įstaigoje.
 2. Šio kodekso
 3.140 straipsnio 5 dalyje ir 3.144 straipsnyje numatytais atvejais tėvystės
 pripažinimas registruojamas pateikus teismo patvirtintą prašymą dėl tėvystės
@@ -10843,8 +10854,8 @@ civilinės metrikacijos įstaigai Teisingumo ministerijos nustatytos formos
 pranešimą apie santuokos įregistravimą bažnyčios (konfesijų) nustatyta tvarka.
 2. Civilinės
 metrikacijos įstaiga, gavusi pranešimą apie santuokos sudarymą bažnyčios
-nustatyta tvarka, įrašo santuokos įrašą ir išduoda santuokos liudijimą pagal
-šio kodekso 3.303 straipsnio 2, 3 ir 4 dalyse nustatytas taisykles tuo atveju,
+nustatyta tvarka, įrašo santuokos įrašą ir išduoda santuokos liudijimą pagal šio
+kodekso 3.303 straipsnio 2, 3 ir 4 dalyse nustatytas taisykles tuo atveju,
 jeigu yra laikytasi šio kodekso 3.12–3.17 straipsnių reikalavimų. Tokiu atveju
 santuoka laikoma sudaryta nuo jos įregistravimo bažnyčios nustatyta tvarka
 dienos.
@@ -11082,8 +11093,8 @@ pagerinti, tiek ir gaunamoms iš daikto pajamoms padidinti.
 1. Daiktai pagal
 vertę skirstomi į įprastinę vertę turinčius daiktus, į ypatingą vertę turinčius
 daiktus ir į asmeniniais tikslais pagrįstą vertę turinčius daiktus.
- 2. Įprastinė
-daikto vertė priklauso nuo naudos, kurią paprastai galima gauti iš daikto.
+ 2. Įprastinė daikto
+vertė priklauso nuo naudos, kurią paprastai galima gauti iš daikto.
 3. Ypatingoji
 daikto vertė priklauso nuo naudos, kurią asmuo gauna pats valdydamas daiktą,
 juo naudodamasis ar disponuodamas.
@@ -11169,9 +11180,9 @@ tai absoliuti teisė, pasireiškianti teisės turėtojo galimybe įgyvendinti
 valdymo, naudojimo ir disponavimo teises ar tik kai kurias iš šių teisių.
 
 4.21 straipsnis. Daiktinių teisių teisinis režimas
-Daiktinėms
-teisėms į nekilnojamuosius daiktus taikomas nekilnojamiesiems daiktams
-nustatytas teisinis režimas, o daiktinėms teisėms į kilnojamuosius daiktus –
+Daiktinėms teisėms
+į nekilnojamuosius daiktus taikomas nekilnojamiesiems daiktams nustatytas
+teisinis režimas, o daiktinėms teisėms į kilnojamuosius daiktus –
 kilnojamiesiems daiktams nustatytas teisinis režimas, jeigu įstatymai nenustato
 kitaip.
 
@@ -11286,8 +11297,8 @@ asmeniui.
 
 4.30 straipsnis. Faktinis daikto valdymas per kitą
 asmenį
-Valdytojas gali valdyti
-daiktą per kitą asmenį, kuris privalo laikytis valdytojo nurodymų.
+Valdytojas gali
+valdyti daiktą per kitą asmenį, kuris privalo laikytis valdytojo nurodymų.
 
 Trečiasis skirsnis
 Valdymo pabaigoS pagrindai
@@ -11437,9 +11448,9 @@ ir į vaisius, gautus nuo kaimyniniame žemės sklype augančių kitų augalų s
 1. Savininkas
 žemės sklypo, netekusio susisiekimo su viešuoju keliu, būtinu sklypui naudoti
 pagal paskirtį, gali reikalauti iš kaimyninių sklypų savininkų ar naudotojų,
-kad šie susisiekimo tikslui leistų jam naudotis savo žemės sklypais, kol bus
-pašalinta kliūtis, dėl kurios nutrūko susisiekimas. Ginčus dėl laikino kelio
-krypties ir teisių juo naudotis, jeigu būtina, sprendžia teismas.
+kad šie susisiekimo tikslui leistų jam naudotis savo žemės sklypais, kol bus pašalinta
+kliūtis, dėl kurios nutrūko susisiekimas. Ginčus dėl laikino kelio krypties ir
+teisių juo naudotis, jeigu būtina, sprendžia teismas.
 2. Kaimyninių
 žemės sklypų, kuriais nutiestas laikinas kelias, savininkams iš anksto turi
 būti atlyginti dėl kelio nutiesimo atsiradę nuostoliai.
@@ -11476,14 +11487,14 @@ nustatyti, kad šie objektai priklauso vienam konkrečiam savininkui.
 kuris bendrai naudojasi jo žemės sklypo ribas žyminčiais nekilnojamaisiais
 daiktais, turi teisę naudotis jais pagal paskirtį tiek, kiek toks naudojimasis
 netrukdo kaimyninio sklypo savininkui. Išlaidas minėtiems objektams išlaikyti
-ir išsaugoti kaimyninių sklypų savininkai apmoka lygiomis dalimis, jeigu nesusitaria
-kitaip.
+ir išsaugoti kaimyninių sklypų savininkai apmoka lygiomis dalimis, jeigu
+nesusitaria kitaip.
 3. Sklypų ribas
 žyminčių bendrai naudojamų nekilnojamųjų daiktų vienas sklypo savininkas negali
 pašalinti arba pakeisti be kito savininko sutikimo.
 4. Kitus
-teisinius kaimyninių sklypų savininkų santykius dėl sklypų ribas žyminčių
-nekilnojamųjų daiktų nustato bendrosios nuosavybės teisės nuostatos.
+teisinius kaimyninių sklypų savininkų santykius dėl sklypų ribas žyminčių nekilnojamųjų
+daiktų nustato bendrosios nuosavybės teisės nuostatos.
 
 Antrasis skirsnis
 Nuosavybės teisės įgijimo ir praradimo pagrindai
@@ -11555,11 +11566,11 @@ perdavimas.
 
 4.51 straipsnis. Turinčių ypatingą reikšmę daiktų
 įgijimas
-Daiktus,
-turinčius ypatingą reikšmę Lietuvos Respublikos ūkiui, visuomenės ar valstybės
-saugumui, arba dėl kitų priežasčių (ginklai, smarkiai veikiantys nuodai ir kt.)
-galima įsigyti tiktai pagal specialius leidimus. Tokius daiktus ir leidimų
-jiems įsigyti išdavimo tvarką nustato įstatymai.
+Daiktus, turinčius
+ypatingą reikšmę Lietuvos Respublikos ūkiui, visuomenės ar valstybės saugumui,
+arba dėl kitų priežasčių (ginklai, smarkiai veikiantys nuodai ir kt.) galima
+įsigyti tiktai pagal specialius leidimus. Tokius daiktus ir leidimų jiems
+įsigyti išdavimo tvarką nustato įstatymai.
 
 4.52 straipsnis. Perleidžiamo daikto atsitiktinio
 žuvimo ar sugedimo rizika
@@ -11599,9 +11610,9 @@ pirminę būklę, tai daroma sujungusiojo asmens lėšomis.
 medžiagos
 1. Asmuo,
 pagaminęs naują daiktą iš svetimos medžiagos, tampa daikto savininku, jeigu
-darbo vertė yra didesnė už medžiagos vertę ir jeigu, be to, šis asmuo nežinojo ir
-neturėjo žinoti, kad medžiaga priklauso kitam. Šiuo atveju pasinaudojęs svetima
-medžiaga asmuo privalo atlyginti medžiagos savininkui jos vertę.
+darbo vertė yra didesnė už medžiagos vertę ir jeigu, be to, šis asmuo nežinojo
+ir neturėjo žinoti, kad medžiaga priklauso kitam. Šiuo atveju pasinaudojęs
+svetima medžiaga asmuo privalo atlyginti medžiagos savininkui jos vertę.
 2. Jeigu
 medžiagos vertė yra didesnė už daikto pagaminimo vertę, daikto savininku
 pripažįstamas medžiagos savininkas. Jam suteikiama teisė arba pasilikti daiktą
@@ -11610,18 +11621,18 @@ asmens naudai ir išieškoti iš šio nuostolius.
 
 4.56 straipsnis. Daikto pagaminimas iš savos ir iš
 svetimos medžiagos
-1. Asmuo, pagaminęs
-naują daiktą iš savos ir iš svetimos medžiagos, tampa daikto savininku, jeigu
-darbo vertė ir savos medžiagos vertė yra didesnė už svetimos medžiagos vertę ir
-jeigu, be to, šis asmuo nežinojo ir neturėjo žinoti, kad medžiaga priklauso
-kitam. Šiuo atveju pasinaudojęs svetima medžiaga asmuo privalo atlyginti
-medžiagos savininkui jos vertę.
+1. Asmuo,
+pagaminęs naują daiktą iš savos ir iš svetimos medžiagos, tampa daikto
+savininku, jeigu darbo vertė ir savos medžiagos vertė yra didesnė už svetimos
+medžiagos vertę ir jeigu, be to, šis asmuo nežinojo ir neturėjo žinoti, kad
+medžiaga priklauso kitam. Šiuo atveju pasinaudojęs svetima medžiaga asmuo
+privalo atlyginti medžiagos savininkui jos vertę.
 2. Jeigu
 svetimos medžiagos vertė yra didesnė už darbo vertę ir savos medžiagos vertę,
-daikto savininku pripažįstamas svetimos medžiagos savininkas. Jam suteikiama teisė
-arba pasilikti daiktą sau ir apmokėti jo pagaminimo vertę bei pagaminusiam
-daiktą asmeniui priklausančios medžiagos vertę arba atsisakyti daikto jį
-pagaminusio asmens naudai ir išieškoti iš jo nuostolius.
+daikto savininku pripažįstamas svetimos medžiagos savininkas. Jam suteikiama
+teisė arba pasilikti daiktą sau ir apmokėti jo pagaminimo vertę bei
+pagaminusiam daiktą asmeniui priklausančios medžiagos vertę arba atsisakyti
+daikto jį pagaminusio asmens naudai ir išieškoti iš jo nuostolius.
 
 4.57 straipsnis. Bešeimininkis daiktas
 1. Bešeimininkiu
@@ -11916,8 +11927,8 @@ išsaugoti, mokesčiams, rinkliavoms ir kitoms įmokoms. Jeigu vienas iš
 bendraturčių nevykdo savo pareigos tvarkyti ir išlaikyti bendrą daiktą (turtą),
 tai kiti bendraturčiai turi teisę į nuostolių, kuriuos jie turėjo, atlyginimą.
 
-4.77 straipsnis. Bendraturčių teisių pasikeitimas
-padidinus bendrąją dalinę nuosavybę
+4.77 straipsnis. Bendraturčių teisių
+pasikeitimas padidinus bendrąją dalinę nuosavybę
 1. Jeigu
 bendraturtis, turėdamas kitų bendraturčių sutikimą ir laikydamasis įstatymų
 nustatytų taisyklių, savo lėšomis padidina bendrąjį daiktą ar jo vertę, tai šio
@@ -11966,8 +11977,9 @@ daikto dalimi, įvykdymą kitiems bendraturčiams.
 
 4.80 straipsnis. Atidalijimas iš bendrosios dalinės
 nuosavybės
-1. Kiekvienas bendraturtis
-turi teisę reikalauti atidalyti jo dalį iš bendrosios dalinės nuosavybės.
+1. Kiekvienas
+bendraturtis turi teisę reikalauti atidalyti jo dalį iš bendrosios dalinės
+nuosavybės.
 2. Jeigu
 nesusitariama dėl atidalijimo būdo, tai pagal bet kurio bendraturčio ieškinį
 daiktas padalijamas natūra kiek galima be neproporcingos žalos jo paskirčiai;
@@ -12054,12 +12066,12 @@ patalpų savininkai (naudotojai) bendrojo naudojimo objektus privalo valdyti,
 tinkamai prižiūrėti, remontuoti ar kitaip tvarkyti. Daugiabučio namo bendrojo
 naudojimo objektams valdyti butų ir kitų patalpų savininkai steigia butų ir
 kitų patalpų savininkų bendriją arba sudaro jungtinės veiklos sutartį.
-4. Buto ir kitų patalpų
-savininkas (naudotojas) neprivalo apmokėti išlaidų, dėl kurių jis nėra davęs
-sutikimo ir kurios nesusijusios su įstatymų ir kitų teisės aktų nustatytais
-privalomaisiais statinių naudojimo ir priežiūros reikalavimais arba dėl kurių
-nėra priimta administratoriaus ar butų ir kitų patalpų savininkų susirinkimo
-sprendimo šio kodekso 4.84 ir 4.85 straipsniuose nustatyta tvarka.
+4. Buto ir kitų
+patalpų savininkas (naudotojas) neprivalo apmokėti išlaidų, dėl kurių jis nėra
+davęs sutikimo ir kurios nesusijusios su įstatymų ir kitų teisės aktų
+nustatytais privalomaisiais statinių naudojimo ir priežiūros reikalavimais arba
+dėl kurių nėra priimta administratoriaus ar butų ir kitų patalpų savininkų
+susirinkimo sprendimo šio kodekso 4.84 ir 4.85 straipsniuose nustatyta tvarka.
 5. Buto ir kitų
 patalpų savininkas (naudotojas) privalo leisti įgaliotiems asmenims remontuoti
 ar kitaip tvarkyti jo bute ir kitose patalpose esančią bendrojo naudojimo
@@ -12230,9 +12242,9 @@ prieš savininko valią
 1. Visuomenės
 poreikiams įstatymų numatytais atvejais leidžiama laikinai pasinaudoti daiktu
 prieš savininko valią.
-2. Savininkui
-turi būti atlygintos išlaidos bei žala, kurios atsirado laikinai naudojantis
-daiktu šio straipsnio 1 dalyje numatytais atvejais.
+2. Savininkui turi
+būti atlygintos išlaidos bei žala, kurios atsirado laikinai naudojantis daiktu
+šio straipsnio 1 dalyje numatytais atvejais.
 
 4.95 straipsnis. Savininko teisė
 išreikalauti savo daiktą iš svetimo neteisėto valdymo
@@ -12327,9 +12339,9 @@ Straipsnio
 pakeitimai:
 [Nr. XI-1312](../pakeitimai/2011/XI-1312.md), 2011-04-12, Žin., 2011, Nr. 49-2367 (2011-04-28)
 
-4.101 straipsnis. Asmenų, kuriems nuosavybės
-teise priklausantys statiniais užstatyti žemės sklypai paimami visuomenės
-poreikiams, nuosavybės teisių apsauga
+4.101 straipsnis. Asmenų, kuriems
+nuosavybės teise priklausantys statiniais užstatyti žemės sklypai paimami
+visuomenės poreikiams, nuosavybės teisių apsauga
 1. Jeigu
 asmenims nuosavybės teise priklausantis ir statiniais užstatomas ar užstatytas
 žemės sklypas paimamas visuomenės poreikiams, tai už žemės sklypą, ant jo
@@ -12533,17 +12545,16 @@ kitaip tinkamai išlaikyti tarnaujantįjį daiktą, servituto turėtojas privalo
 visa tai atlikti tinkamai ir laiku, jeigu sutartyje nenustatyta kitaip.
 2. Tais
 atvejais, kai servituto turinį sudarančiomis teisėmis naudojasi ir pats
-tarnaujančiojo daikto savininkas, pareiga tinkamai išlaikyti tarnaujantįjį
-daiktą tenka abiem subjektams proporcingai naudojimuisi daiktu, jeigu sutartyje
+tarnaujančiojo daikto savininkas, pareiga tinkamai išlaikyti tarnaujantįjį daiktą
+tenka abiem subjektams proporcingai naudojimuisi daiktu, jeigu sutartyje
 nenustatyta kitaip.
 
 4.115 straipsnis. Servituto išlikimas padalijus
 tarnaujantįjį daiktą
 Padalijus
-tarnaujantįjį daiktą, anksčiau nustatytas servitutas lieka galioti visoms
-tarnaujančiojo daikto dalims, išskyrus atvejus, kai daikto padalijimo metu
-servitutas galiojo ar buvo nustatytas tik konkrečiai tarnaujančiojo daikto
-daliai.
+tarnaujantįjį daiktą, anksčiau nustatytas servitutas lieka galioti visoms tarnaujančiojo
+daikto dalims, išskyrus atvejus, kai daikto padalijimo metu servitutas galiojo
+ar buvo nustatytas tik konkrečiai tarnaujančiojo daikto daliai.
 
 4.116 straipsnis. Servituto išlikimas padalijus
 viešpataujantįjį daiktą
@@ -12622,10 +12633,10 @@ Gali būti
 nustatomas statinių servitutas, suteikiantis teisę atremti viešpataujantįjį
 statinį į tarnaujantįjį daiktą arba pritvirtinti prie jo, įtvirtinti į
 tarnaujančiojo statinio sieną (konstrukciją) kablius ir kitokius pritvirtinimo
-dalykus bei naudotis jais, statyti ar montuoti statinių dalis, pakibusias virš
-tarnaujančiojo sklypo ar statinio, uždrausti tarnaujančiojo sklypo savininkui
-statyti statinius, kurie užstotų šviesą ar esamą vietovaizdį, taip pat atlikti
-kitus įstatymų neuždraustus veiksmus ar reikalauti iš tarnaujančiojo daikto
+dalykus bei naudotis jais, statyti ar montuoti statinių dalis, pakibusias virš tarnaujančiojo
+sklypo ar statinio, uždrausti tarnaujančiojo sklypo savininkui statyti
+statinius, kurie užstotų šviesą ar esamą vietovaizdį, taip pat atlikti kitus
+įstatymų neuždraustus veiksmus ar reikalauti iš tarnaujančiojo daikto
 savininko, kad jis susilaikytų nuo konkrečių veiksmų atlikimo.
 
 4.123 straipsnis. Kiti servitutai
@@ -12733,8 +12744,8 @@ gali pasibaigti tik šio straipsnio 1 dalyje numatytais pagrindais.
 pasibaigimo momentu laikomas jo išregistravimo momentas, išskyrus šio
 straipsnio 1 dalies 2 ir 3 punktuose numatytus atvejus.
 4. Dėl servituto
-pabaigos į viešą registrą gali kreiptis tarnaujančiojo ar viešpataujančiojo daikto
-savininkas.
+pabaigos į viešą registrą gali kreiptis tarnaujančiojo ar viešpataujančiojo
+daikto savininkas.
 
 4.131 straipsnis. Servituto atsisakymas
 1.
@@ -12748,9 +12759,9 @@ viešpataujantysis daiktas priklauso keliems asmenims, servituto atsisakymas
 galioja tik tuo atveju, jeigu yra bendras visų asmenų sutikimas.
 4. Turimo
 servituto atsisakymas turi būti įformintas raštu.
-5. Apie
-servituto atsisakymą viešpataujančiojo daikto savininkas privalo įspėti
-tarnaujančiojo daikto savininką ne vėliau kaip prieš šešis mėnesius, taip pat
+5. Apie servituto
+atsisakymą viešpataujančiojo daikto savininkas privalo įspėti tarnaujančiojo
+daikto savininką ne vėliau kaip prieš šešis mėnesius, taip pat
 viešpataujančiojo daikto savininkas privalo atlyginti tarnaujančiojo daikto
 savininkui dėl servituto nutraukimo atsiradusius nuostolius.
 
@@ -12895,8 +12906,8 @@ uzufruktą į pagrindinį daiktą, uzufruktorius įgyja uzufruktą ir į antraei
 daiktus, jeigu sutartis ar įstatymai nenustato kitaip.
 3. Uzufrukto
 objektas perduodamas uzufruktoriui pagal aprašą.
-4. Pasikeitus daikto,
-į kurį nustatytas uzufruktas, savininkui, uzufruktas išlieka.
+4. Pasikeitus
+daikto, į kurį nustatytas uzufruktas, savininkui, uzufruktas išlieka.
 
 4.143 straipsnis. Uzufrukto turinys
 1. Uzufruktorius
@@ -13054,8 +13065,8 @@ mirus uzufruktoriui, likvidavus juridinį asmenį ar praėjus trisdešimčiai me
 nuo uzufrukto nustatymo juridiniam asmeniui
 1. Uzufruktoriui
 mirus, uzufruktas baigiasi nepaisant to, ar jis buvo nustatytas apibrėžtam
-terminui, ar konkretaus asmens gyvenimo trukmei. Uzufruktui pasibaigus dėl uzufruktoriaus
-mirties, jo teisių perėmėjai privalo grąžinti daiktą savininkui.
+terminui, ar konkretaus asmens gyvenimo trukmei. Uzufruktui pasibaigus dėl
+uzufruktoriaus mirties, jo teisių perėmėjai privalo grąžinti daiktą savininkui.
 2. Juridinio
 asmens, kaip uzufruktoriaus, turėtas daiktas turi būti grąžintas savininkui,
 priėmus sprendimą likviduoti juridinį asmenį arba praėjus trisdešimčiai metų
@@ -13101,8 +13112,8 @@ uzufrukto paskirtį, uzufruktas baigiasi.
 objekto pablogėjimo pasibaigęs uzufruktas atnaujinamas, jeigu uzufrukto
 objektas atgauna savybes, dėl kurių jis vėl gali atlikti tokio objekto
 funkcijas. Šiuo atveju neturi reikšmės netgi tai, kad per laiką, kurį
-pablogėjęs uzufrukto objektas negalėjo būti naudojamas pagal nustatyto
-uzufrukto paskirtį, uzufruktas būtų pasibaigęs suėjus senaties terminui.
+pablogėjęs uzufrukto objektas negalėjo būti naudojamas pagal nustatyto uzufrukto
+paskirtį, uzufruktas būtų pasibaigęs suėjus senaties terminui.
 3. Sprendimą dėl
 uzufrukto pabaigos bei atnaujinimo priima uzufrukto objekto savininkas ir
 uzufruktorius tarpusavio susitarimu, o esant ginčui, – teismas.
@@ -13230,8 +13241,8 @@ nuoma gali būti terminuota ar neterminuota. Ilgalaikės nuomos terminas negali
 būti trumpesnis kaip dešimt metų.
 3. Pasikeitus
 nuomotojui ar nuomininkui, ilgalaikė nuoma išlieka, jeigu nuomininko teisių
-perėmėjai tinkamai naudoja išnuomotą nekilnojamąjį daiktą ir vykdo kitus ilgalaikę
-nuomą nustatančiame akte nustatytus įsipareigojimus.
+perėmėjai tinkamai naudoja išnuomotą nekilnojamąjį daiktą ir vykdo kitus
+ilgalaikę nuomą nustatančiame akte nustatytus įsipareigojimus.
 
 4.166 straipsnis. Ilgalaikės nuomos atlygintinumas
 Ilgalaikę nuomą
@@ -13258,8 +13269,8 @@ nenustatyta kitaip, nuomininkui priklauso išnuomoto nekilnojamojo daikto
 duodami vaisiai.
 4. Ilgalaikę
 nuomą nustatančiame akte gali būti nurodyta, kad nuomininkas be nuomotojo
-sutikimo savo teisių negali perleisti kitam asmeniui arba padalyti ilgalaikės nuomos
-teisės.
+sutikimo savo teisių negali perleisti kitam asmeniui arba padalyti ilgalaikės
+nuomos teisės.
 5. Jeigu
 ilgalaikę nuomą nustatančiame akte nenumatyta kitaip, nuomininkas turi teisę
 subnuomoti. Subnuomininkas neturi daugiau teisių už nuomininką. Ilgalaikei
@@ -13372,8 +13383,8 @@ naudoti pagal paskirtį reikalingi kilnojamieji daiktai, įskaitant ir tuos,
 kurie taps įkaito davėjo nuosavybe ateityje, jeigu kitaip dėl kilnojamųjų
 daiktų įkeitimo (neįkeitimo) nebuvo nustatyta hipotekos sutartyje ar įkeičiamo
 nekilnojamojo daikto savininko vienašaliame pareiškime įkeisti daiktą.
-4. Įkeičiamas
-gali būti tik apdraustas daiktas, išskyrus žemę.
+4. Įkeičiamas gali
+būti tik apdraustas daiktas, išskyrus žemę.
 5. Nekilnojamojo
 daikto hipoteka apima ir šio daikto draudimo atlyginimą.
 6. Norint
@@ -13443,9 +13454,9 @@ išskyrus normalų daikto nusidėvėjimą, tenka įkeisto daikto savininkui.
 Hipotekos sandoryje gali būti nustatytos kitokios šioje dalyje numatytos
 rizikos ar jos pasekmių paskirstymo taisyklės.
 9. Hipoteka
-įkeistą daiktą, kurį nustojo valdyti įkaito turėtojas, įkaito davėjas ar jį valdęs
-trečiasis asmuo gali išreikalauti ir įkaito turėtojas ar trečiasis asmuo pagal
-šio kodekso 4.95, 4.96 ir 4.97 straipsnius.
+įkeistą daiktą, kurį nustojo valdyti įkaito turėtojas, įkaito davėjas ar jį
+valdęs trečiasis asmuo gali išreikalauti ir įkaito turėtojas ar trečiasis asmuo
+pagal šio kodekso 4.95, 4.96 ir 4.97 straipsnius.
 10. Prekybinės
 laivybos įstatyme gali būti numatytos kitos taisyklės negu nustatyta šiame
 kodekse.
@@ -13551,10 +13562,9 @@ būti priverstinė ir sutartinė.
 2. Sutartinė
 hipoteka atsiranda sutarties arba vienašalio sandorio (pareiškimo) pagrindu.
 Sutartinė hipoteka, kuri atsiranda įkeičiamo daikto savininko vienašalio
-sandorio (pareiškimo) pagrindu, vadinama pareikštine hipoteka. Pareikštine
-hipoteka įkeisto daikto savininko pareiga kreditoriui nepriklauso nuo
-pagrindinės prievolės, kurios įvykdymui užtikrinti yra nustatyta pareikštinė
-hipoteka.
+sandorio (pareiškimo) pagrindu, vadinama pareikštine hipoteka. Pareikštine hipoteka
+įkeisto daikto savininko pareiga kreditoriui nepriklauso nuo pagrindinės
+prievolės, kurios įvykdymui užtikrinti yra nustatyta pareikštinė hipoteka.
 3. Hipoteka yra
 priverstinė, kai įstatymų nustatytais atvejais prieš savininko valią nustatomas
 jam priklausančio nekilnojamojo daikto įkeitimas siekiant užtikrinti
@@ -13576,8 +13586,8 @@ hipotekos nustatymo tvarką reglamentuoja Civilinio proceso kodeksas. Dėl
 įstatymų pagrindu atsiradusios priverstinės hipotekos nustatymo suinteresuoti
 asmenys kreipiasi į notarą. Priverstinė hipoteka gali būti nustatoma jau
 įkeistam nekilnojamajam daiktui.
-5. Sutartinės
-hipotekos rūšys:
+5. Sutartinės hipotekos
+rūšys:
 1) įmonės
 hipoteka;
 2) paprastoji
@@ -13810,9 +13820,9 @@ jeigu susitariama, kad hipoteka įsigalios nuo sutartyje numatytos sąlygos
 įvykdymo momento arba kad hipoteka galios tik iki to momento, kol bus vykdoma
 sutartyje numatyta sąlyga. Sąlyga gali būti nustatoma tiek kreditoriui, tiek
 skolininkui.
-2. Kol sąlyga, lemianti
-hipotekos įsigaliojimą, neįvykdyta, hipoteką suinteresuotos šalies prašymu gali
-bet kuriuo momentu hipotekos teisėjas panaikinti.
+2. Kol sąlyga,
+lemianti hipotekos įsigaliojimą, neįvykdyta, hipoteką suinteresuotos šalies
+prašymu gali bet kuriuo momentu hipotekos teisėjas panaikinti.
 3. Jeigu sąlyga,
 lemianti hipotekos pasibaigimą, nebevykdoma, suinteresuota šalis turi teisę
 kreiptis į hipotekos teisėją ir reikalauti, kad hipoteka būtų baigta.
@@ -13829,8 +13839,7 @@ skolininkui.
 hipoteka gali būti įkeičiamas būsimas nekilnojamasis daiktas, kuris bus
 sukurtas ateityje arba kurio savininku įkaito davėjas taps ateityje. Ši
 sąlyginė hipoteka įsigalioja nuo to momento, kai hipotekos objektu esantis
-daiktas įregistruojamas nekilnojamojo turto registre kaip įkaito davėjo
-nuosavybė.
+daiktas įregistruojamas nekilnojamojo turto registre kaip įkaito davėjo nuosavybė.
 Straipsnio
 pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
@@ -13867,8 +13876,8 @@ redakcija nuo 2012-07-01:
 sandoris turi būti notarinės formos.
 2. Hipotekos
 sandoris gali būti sudaromas kaip atskiras sandoris arba susitarimas dėl
-hipotekos gali būti įtrauktas į sutartį, iš kurios atsiranda pagrindinė
-prievolė.
+hipotekos gali būti įtrauktas į sutartį, iš kurios atsiranda pagrindinė prievolė.
+
 3. Hipotekos
 sandorio šalys yra skolininkas, kreditorius ir įkaito davėjas. Kai daiktas
 įkeičiamas vienašaliu jo savininko pareiškimu, hipotekos sandorio šalis yra tik
@@ -13914,16 +13923,16 @@ hipotekos lakštu.
 Straipsnio
 redakcija nuo 2012-07-01:
 4.186 straipsnis. Hipotekos sandorio turinys
-1. Hipotekos
-sandoryje turi būti nurodyta: sandorio sudarymo vieta, data ir laikas,
-skolininkas, kreditorius ir įkaito davėjas (kai skolininkas ir įkaito davėjas
-ne tas pats asmuo), jų gyvenamoji vieta (buveinė), hipotekos objektas, hipoteka
-užtikrinta prievolė (prievolės) ir jos (jų) konkretus ar maksimalus dydis,
-prievolės įvykdymo terminas, hipotekos sandorio originalo egzempliorių skaičius
-ir subjektai, kuriems sandorio sudarymo metu perduodami originalo
-egzemplioriai. Įmonės hipotekos, sąlyginės hipotekos ir maksimaliosios
-hipotekos sandoriuose privalo būti nurodyta hipotekos rūšis. Sąlyginės
-hipotekos sandoryje nurodoma sąlyga, su kuria siejamas hipotekos galiojimas.
+1. Hipotekos sandoryje
+turi būti nurodyta: sandorio sudarymo vieta, data ir laikas, skolininkas,
+kreditorius ir įkaito davėjas (kai skolininkas ir įkaito davėjas ne tas pats
+asmuo), jų gyvenamoji vieta (buveinė), hipotekos objektas, hipoteka užtikrinta
+prievolė (prievolės) ir jos (jų) konkretus ar maksimalus dydis, prievolės
+įvykdymo terminas, hipotekos sandorio originalo egzempliorių skaičius ir
+subjektai, kuriems sandorio sudarymo metu perduodami originalo egzemplioriai.
+Įmonės hipotekos, sąlyginės hipotekos ir maksimaliosios hipotekos sandoriuose
+privalo būti nurodyta hipotekos rūšis. Sąlyginės hipotekos sandoryje nurodoma
+sąlyga, su kuria siejamas hipotekos galiojimas.
 2. Hipotekos
 sandoriams netaikomi specialūs sandorių turinio reikalavimai, išskyrus įstatymų
 nustatytus atvejus.
@@ -13935,9 +13944,9 @@ perduodamas hipotekos kreditoriui.
 4. Tais
 atvejais, kai keliems kreditoriams atstovauja vienas atstovas, kreditorių
 susitarimu arba vienašaliu įkeičiamo daikto savininko pareiškimu hipotekos
-sandoryje gali būti nustatyta, kad Hipotekos registre kaip kreditorius nurodomas
-tik kreditorių atstovas. Šiuo atveju Hipotekos registre turi būti nurodytas
-atstovavimo pagrindas.
+sandoryje gali būti nustatyta, kad Hipotekos registre kaip kreditorius
+nurodomas tik kreditorių atstovas. Šiuo atveju Hipotekos registre turi būti
+nurodytas atstovavimo pagrindas.
 5. Hipotekos
 sandoryje, kurį vienašališkai surašo įkeičiamo daikto savininkas, kreditorius
 gali būti nenurodytas. Prieš sąžiningus trečiuosius asmenis pareikštinę
@@ -13954,9 +13963,9 @@ Straipsnio
 redakcija nuo 2012-07-01:
 4.187 straipsnis. Hipotekos įsigaliojimo
 momentas
-1. Sutartinė
-hipoteka šalims galioja nuo hipotekos sandorio sudarymo momento, jeigu
-hipotekos sandoryje nenustatyta kitaip.
+1. Sutartinė hipoteka
+šalims galioja nuo hipotekos sandorio sudarymo momento, jeigu hipotekos
+sandoryje nenustatyta kitaip.
 2. Prieš
 sąžiningus trečiuosius asmenis hipotekos sandoris gali būti naudojamas tik tuo
 atveju, kai hipoteka Hipotekos registro nuostatų nustatyta tvarka įregistruota
@@ -14034,8 +14043,7 @@ užtikrinto reikalavimo ar jo dalies perleidimas, hipotekos teisės perleidimas,
 hipotekos sandorio indosamentas gali būti panaudoti prieš sąžiningus
 trečiuosius asmenis įregistravus Hipotekos registre Hipotekos registro nuostatų
 nustatyta tvarka.
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
 
 4.190 straipsnis. Hipotekos kreditoriaus
@@ -14119,8 +14127,8 @@ gali kreiptis į notarą dėl notaro vykdomojo įrašo atlikimo. Notarų vykdom�
 hipoteka užtikrintą reikalavimo teisę turintis kreditorius gali kreiptis į
 notarą dėl vykdomojo įrašo atlikimo laikydamasis teismo sprendime arba notaro
 nustatytų terminų. Skolos išieškojimas iš priverstine hipoteka įkeisto turto
-pagal įgaliotos institucijos (pareigūno) sprendimą vykdomas teisės aktų
-nustatyta tvarka.
+pagal įgaliotos institucijos (pareigūno) sprendimą vykdomas teisės aktų nustatyta
+tvarka.
 3. Prašyme
 atlikti vykdomąjį įrašą hipotekos kreditorius nurodo hipotekos kodą Hipotekos
 registre, negrąžintos skolos dydį, skolininką, įkaito davėją ir jų adresus
@@ -14136,12 +14144,12 @@ skolininkui išsiuntimo dienos sumokėti kreditoriui skolą ir apie prievolės
 kreditoriaus reikalavimo nepagrįstumo. Atsižvelgdamas į kreditoriaus ir
 skolininko pateiktus duomenis, notaras atlieka vykdomąjį įrašą arba motyvuotai
 atsisako jį atlikti. Vykdomuoju įrašu notaras siūlo išieškoti iš skolininko
-hipotekos kreditoriaus nurodytą per hipotekos sandoryje nustatytą terminą
-nesumokėtą hipoteka užtikrinto skolinio įsipareigojimo sumą arba nesumokėtos
-skolos dalį su priklausančiomis palūkanomis. Apie vykdomojo įrašo atlikimo
-faktą notaras nedelsdamas praneša Hipotekos registrui ir vykdomojo įrašo kopiją
-išsiunčia skolininkui ir įkaito davėjui. Nuo vykdomojo įrašo įregistravimo
-Hipotekos registre dienos skolininkas neturi teisės disponuoti įkeistu turtu be
+hipotekos kreditoriaus nurodytą per hipotekos sandoryje nustatytą terminą nesumokėtą
+hipoteka užtikrinto skolinio įsipareigojimo sumą arba nesumokėtos skolos dalį
+su priklausančiomis palūkanomis. Apie vykdomojo įrašo atlikimo faktą notaras
+nedelsdamas praneša Hipotekos registrui ir vykdomojo įrašo kopiją išsiunčia
+skolininkui ir įkaito davėjui. Nuo vykdomojo įrašo įregistravimo Hipotekos
+registre dienos skolininkas neturi teisės disponuoti įkeistu turtu be
 kreditoriaus sutikimo.
 5. Notaro
 vykdomasis įrašas yra vykdytinas ir vykdomasis dokumentas, pateikiamas vykdyti
@@ -14171,8 +14179,7 @@ tik visų kreditorių sutikimu.
 pagal maksimaliąją hipoteką, notaras vykdomąjį įrašą atlieka nesvarbu, ar
 skolos dydis yra užfiksuotas. Jeigu maksimaliosios hipotekos skolos dydis nėra
 užfiksuotas, notaras tai pažymi vykdomajame įraše.
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
 
 Kodeksas
@@ -14244,10 +14251,10 @@ bendra įstatymų nustatyta tvarka.
 hipotekos įregistravimo Hipotekos registre laiką eilės tvarka.
 3. Jeigu daiktas
 įkeistas kelis kartus, bet kuris iš hipotekos kreditorių turi teisę kreiptis į
-notarą dėl vykdomojo įrašo atlikimo ir pateikti vykdomąjį įrašą vykdyti antstoliui.
-Antstolis, kuriam pateikiamas vykdomasis įrašas, Civilinio proceso kodekso
-nustatyta tvarka praneša kitiems hipotekos kreditoriams apie vykdomojo įrašo
-pateikimą vykdyti.
+notarą dėl vykdomojo įrašo atlikimo ir pateikti vykdomąjį įrašą vykdyti
+antstoliui. Antstolis, kuriam pateikiamas vykdomasis įrašas, Civilinio proceso
+kodekso nustatyta tvarka praneša kitiems hipotekos kreditoriams apie vykdomojo
+įrašo pateikimą vykdyti.
 4. Jeigu daiktas
 įkeistas kelis kartus, priverstinis išieškojimas negali būti pradėtas be
 pirmesnių eilėje hipotekos kreditorių rašytinio sutikimo.
@@ -14324,8 +14331,8 @@ papildytas straipsniu:
 
 4.195 straipsnis. Skolos išieškojimas
 pardavus svetimo daikto hipoteka įkeistą daiktą
-1. Įkeisto
-daikto savininkas atsako už skolininko įsipareigojimo įvykdymą tik įkeistu savo
+1. Įkeisto daikto
+savininkas atsako už skolininko įsipareigojimo įvykdymą tik įkeistu savo
 daiktu.
 2. Jeigu įkeisto
 daikto savininkas įvykdė skolininko įsipareigojimą arba jeigu jo daiktas buvo
@@ -14502,8 +14509,8 @@ Straipsnio
 redakcija nuo 2012-07-01:
 4.198 straipsnis. Įkeitimo sąvoka
 1. Įkeitimas –
-daiktinė teisė į svetimą kilnojamąjį turtą ir turtines teises, kuria užtikrinamas
-esamo ar būsimo turtinio įsipareigojimo įvykdymas.
+daiktinė teisė į svetimą kilnojamąjį turtą ir turtines teises, kuria
+užtikrinamas esamo ar būsimo turtinio įsipareigojimo įvykdymas.
 2. Įkeitimo
 objektas gali būti perduodamas kreditoriui, trečiajam asmeniui arba paliekamas
 valdyti įkaito davėjui. Įkeitimo objekto perdavimu taip pat laikomas prekinio
@@ -14570,9 +14577,9 @@ redakcija nuo 2012-07-01:
 reikalavimai
 1. Įkeitimu gali
 būti užtikrintas bet kurios esamos ar būsimos turtinės prievolės įvykdymas.
-2. Įkeitimu užtikrinamas pagrindinio reikalavimo
-įvykdymas ir iš šio reikalavimo atsirandančių palūkanų išieškojimas. Įkeitimo
-sandorio šalys įkeitimo sandoryje gali susitarti, kad netesybos ir kreditoriaus
+2. Įkeitimu užtikrinamas pagrindinio reikalavimo įvykdymas
+ir iš šio reikalavimo atsirandančių palūkanų išieškojimas. Įkeitimo sandorio
+šalys įkeitimo sandoryje gali susitarti, kad netesybos ir kreditoriaus
 nuostoliai, patirti dėl įkeitimu užtikrintos prievolės įvykdymo termino
 praleidimo, užtikrinami maksimaliuoju įkeitimu.
 Straipsnio
@@ -14606,11 +14613,10 @@ redakcija nuo 2012-07-01:
 1. Įkeitimo
 objektu gali būti bet koks esamas ar būsimas kilnojamasis turtas ir turtinės
 teisės.
-2. Įkeitimo
-objektu negali būti tokie daiktai, į kuriuos pagal galiojančius įstatymus
-negali būti nukreipiamas išieškojimas, taip pat kilnojamieji daiktai, įkeisti
-kartu su nekilnojamuoju daiktu šio kodekso 4.171 straipsnio 1 dalyje nustatyta
-tvarka.
+2. Įkeitimo objektu
+negali būti tokie daiktai, į kuriuos pagal galiojančius įstatymus negali būti
+nukreipiamas išieškojimas, taip pat kilnojamieji daiktai, įkeisti kartu su
+nekilnojamuoju daiktu šio kodekso 4.171 straipsnio 1 dalyje nustatyta tvarka.
 3. Jeigu
 įstatymuose ar įkeitimo sandoryje nenustatyta kitaip, daikto įkeitimas apima ir
 daikto priklausinius ir neatskirtus vaisius.
@@ -14632,8 +14638,8 @@ atsargų sudėtį ir formą su sąlyga, kad nemažės bendra jų vertė. Kai įk
 prekės parduodamos įkaito davėjui vykdant jo steigimo dokumentuose nustatytą
 veiklą, prekių įkeitimas išnyksta, o įkaito davėjo įsigytos naujos prekių
 atsargos tampa įkeitimo objektu šių prekių įsigijimo nuosavybėn momentu.
-Straipsnio
-redakcija nuo 2012-07-01:
+Straipsnio redakcija
+nuo 2012-07-01:
 4.202 straipsnis. Turtinių kompleksų įkeitimas
 1. Įkeitimo
 sandoriu gali būti įkeičiamas turtinis kompleksas, sudarytas iš kilnojamojo
@@ -14652,8 +14658,7 @@ iš turtinio komplekso mutatis mutandis taikomos nuostatos,
 reglamentuojančios išieškojimą iš įmonės hipoteka įkeisto turto.
 Straipsnio
 pakeitimai:
-[Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22,
-Žin., 2012, Nr. 6-178 (2012-01-10)
+[Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
 
 4.203 straipsnis. Įkeisto daikto pakeitimas
 1. Įkaito
@@ -14787,9 +14792,9 @@ sutartį (lakštą) pasirašo įkaito davėjas, skolininkas, kreditorius ir asmu
 kuriam perduotas įkeitimo objektas. Jeigu įkeitimo objektas įkeičiamas
 vienašaliu jo savininko pareiškimu, įkeitimo lakštą pasirašo tik įkaito
 davėjas.
-5. Daiktų įkeitimas
-gali būti atliekamas perduodant kreditoriui dokumentus, suteikiančius teisę į
-tą daiktą (konosamentus ir kt.).
+5. Daiktų
+įkeitimas gali būti atliekamas perduodant kreditoriui dokumentus, suteikiančius
+teisę į tą daiktą (konosamentus ir kt.).
 Straipsnio
 redakcija nuo 2012-07-01:
 4.209 straipsnis. Įkeitimo sandorio forma
@@ -14807,8 +14812,7 @@ pagrindinė prievolė.
 sandorio šalys yra įkaito davėjas, skolininkas, kreditorius ir asmuo, kuriam
 perduotas įkeitimo objektas. Kai įkeitimo objektas įkeičiamas vienašaliu jo
 savininko pareiškimu, įkeitimo sandorio šalis yra tik įkaito davėjas.
-Straipsnio
-pakeitimai:
+Straipsnio pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
 
 4.210 straipsnis. Įkeitimo sutarties (lakšto)
@@ -14906,8 +14910,8 @@ Straipsnio
 redakcija nuo 2012-07-01:
 4.213 straipsnis. Įkeitimo įsigaliojimas
 1. Įkeitimas
-tarp šalių įsigalioja nuo įkeitimo sandorio sudarymo momento, jeigu įkeitimo sandoryje
-nenustatyta kitaip.
+tarp šalių įsigalioja nuo įkeitimo sandorio sudarymo momento, jeigu įkeitimo
+sandoryje nenustatyta kitaip.
 2. Kai įkeitimo
 objektas perduodamas trečiajam asmeniui arba paliekamas įkaito davėjui, prieš
 sąžiningus trečiuosius asmenis įkeitimas gali būti panaudotas tik tuo atveju,
@@ -14951,16 +14955,16 @@ prievolės įvykdymo terminui, prievolė nėra įvykdyta, tačiau ne anksčiau k
 praėjus dvidešimčiai dienų po prievolės įvykdymo termino pabaigos. Šalių
 susitarimu gali būti nustatytas kitoks, tačiau ne trumpesnis kaip dešimties
 dienų, lengvatinis terminas.
-2. Kreditorius turi
-teisę reikalauti, kad įkeitimu užtikrinta prievolė būtų įvykdyta prieš terminą,
-jeigu: į įkeistąjį daiktą nukreipia išieškojimą kitas asmuo; miršta įkaito
-davėjas arba pradedama įkaito davėjo (juridinio asmens) likvidavimo procedūra;
-įkeistas daiktas žuvo arba daugiau kaip trisdešimčia procentų sumažėjo jo vertė
-dėl priežasčių, nepriklausančių nuo įkaito davėjo; įkaito davėjas trukdo
-kreditoriui tikrinti įkeisto daikto būklę; pažeidžiamos sutarties sąlygos dėl
-paskesnio įkeitimo arba jeigu įkaito davėjas pažeidė kitas sutarties sąlygas ar
-atliko veiksmus, dėl kurių gali sumažėti įkeisto daikto vertė ar išieškojimas
-gali tapti neįmanomas.
+2. Kreditorius
+turi teisę reikalauti, kad įkeitimu užtikrinta prievolė būtų įvykdyta prieš
+terminą, jeigu: į įkeistąjį daiktą nukreipia išieškojimą kitas asmuo; miršta
+įkaito davėjas arba pradedama įkaito davėjo (juridinio asmens) likvidavimo
+procedūra; įkeistas daiktas žuvo arba daugiau kaip trisdešimčia procentų
+sumažėjo jo vertė dėl priežasčių, nepriklausančių nuo įkaito davėjo; įkaito
+davėjas trukdo kreditoriui tikrinti įkeisto daikto būklę; pažeidžiamos
+sutarties sąlygos dėl paskesnio įkeitimo arba jeigu įkaito davėjas pažeidė
+kitas sutarties sąlygas ar atliko veiksmus, dėl kurių gali sumažėti įkeisto
+daikto vertė ar išieškojimas gali tapti neįmanomas.
 Straipsnio
 redakcija nuo 2012-07-01:
 4.216 straipsnis. Teisės nukreipti išieškojimą į
@@ -14983,8 +14987,8 @@ pakeitimai:
 4.217 straipsnis.
 Išieškojimo nukreipimas į įkeitimo objektą, susidedantį iš dviejų ar daugiau
 daiktų (turtinių teisių)
-Jeigu įkeitimo
-objektą sudaro du ar daugiau daiktų (turtinių teisių), išieškojimas gali būti
+Jeigu įkeitimo objektą
+sudaro du ar daugiau daiktų (turtinių teisių), išieškojimas gali būti
 nukreipiamas į visus šiuos daiktus (turtines teises) arba į kiekvieną iš jų
 atskirai. Pasirinkimo teisė priklauso įkaito turėtojui iki visiško savo
 reikalavimo patenkinimo.
@@ -15010,13 +15014,13 @@ per hipotekos įstaigą, kuri privalo apie tai informuoti kitus hipotekos
 registre įrašytus asmenis, turinčius teisę į daiktą, į kurį nukreipiamas
 išieškojimas.
 3. Įkaito
-davėjas, gavęs įspėjimą dėl daikto išieškojimo, neturi teisės jo parduoti, išnuomoti
-ar kitaip suvaržyti teisės į jį. Įkeistas daiktas turi būti perduotas
+davėjas, gavęs įspėjimą dėl daikto išieškojimo, neturi teisės jo parduoti,
+išnuomoti ar kitaip suvaržyti teisės į jį. Įkeistas daiktas turi būti perduotas
 kreditoriui. Šiuo atveju kreditoriui taikoma 4.215 straipsnyje nustatyta
 tvarka.
 4. Jeigu įkaito
-davėjas neperduoda kreditoriui įkeisto daikto, kreditorius gali kreiptis į
-hipotekos teisėją su prašymu areštuoti įkeistą daiktą ir perduoti jam.
+davėjas neperduoda kreditoriui įkeisto daikto, kreditorius gali kreiptis į hipotekos
+teisėją su prašymu areštuoti įkeistą daiktą ir perduoti jam.
 5. Kreditorius
 parduoda įkeistą daiktą kreditoriaus, skolininko ir įkaito davėjo (kai įkaito
 davėjas yra ne skolininkas) sutartu būdu arba bendru sutarimu įkeistas daiktas
@@ -15125,8 +15129,8 @@ realizavus įkeistą daiktą gauta suma viršija kreditoriaus reikalavimą,
 skirtumas privalo būti išmokėtas įkaito davėjui.
 2. Jeigu dėl
 kreditoriaus kaltės įkeistas daiktas buvo realizuotas mažesne kaina, įkaito
-davėjas turi teisę iš kreditoriaus reikalauti daikto realios rinkos vertės ir
-kainos, už kurią daiktas buvo parduotas, skirtumo.
+davėjas turi teisę iš kreditoriaus reikalauti daikto realios rinkos vertės ir kainos,
+už kurią daiktas buvo parduotas, skirtumo.
 
 4.223 straipsnis. Įkeitimu užtikrinto
 reikalavimo ar iš įkeitimo atsiradusios reikalavimo teisės perleidimas
@@ -15151,8 +15155,7 @@ teisės perleidimas gali būti panaudotas prieš trečiuosius asmenis nuo įkeit
 objekto valdymo perleidimo naujajam kreditoriui.
 Straipsnio
 pakeitimai:
-[Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22,
-Žin., 2012, Nr. 6-178 (2012-01-10)
+[Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
 
 4.224 straipsnis. Įkeitimo teisės pabaiga
 1. Įkeitimo
@@ -15222,9 +15225,10 @@ veiksmų teisėtumą ieškinio teisenos tvarka. Ieškinio padavimas nesustabdo
 išieškojimo veiksmų. Išieškojimas gali būti sustabdytas tik įstatymų
 nustatytais atvejais teismui pritaikius laikinąsias apsaugos priemones.
 7. Kai turtas
-įkeistas svetimo turto įkeitimu, įkaito davėjas tampa su skolininku subsidiariai
-atsakingas nuo įkeitimu užtikrintos prievolės neįvykdymo dienos. Svetimo turto
-įkeitimu įkeistam turtui negali būti nustatomas turto administravimas.
+įkeistas svetimo turto įkeitimu, įkaito davėjas tampa su skolininku
+subsidiariai atsakingas nuo įkeitimu užtikrintos prievolės neįvykdymo dienos.
+Svetimo turto įkeitimu įkeistam turtui negali būti nustatomas turto
+administravimas.
 Straipsnio
 pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
@@ -15354,9 +15358,10 @@ sritis
 normos reglamentuoja kiekvieno asmens, kuris administruoja kitam asmeniui
 nuosavybės teise priklausantį turtą, veiklą, išskyrus atvejus, kai šis kodeksas
 arba kiti įstatymai nustato kitokį turto administravimo būdą.
-2. Administravimas
-nustatomas teismo nutartimi, įstatymu arba sandoriu. Šio kodekso numatytais
-atvejais administravimas gali būti nustatomas administraciniu aktu.
+2.
+Administravimas nustatomas teismo nutartimi, įstatymu arba sandoriu. Šio
+kodekso numatytais atvejais administravimas gali būti nustatomas
+administraciniu aktu.
 3. Nekilnojamojo daikto administravimo faktas
 registruojamas viešame registre ir nurodomas jo administratorius.
 
@@ -15376,14 +15381,14 @@ nemokamas. Jeigu akte, nustatančiame administravimą, atlyginimo dydis
 nenustatytas, jį nustato teismas, atsižvelgdamas į administratoriaus teikiamų
 paslaugų rinkos vertę.
 2. Jeigu su
-administratoriumi laiku neatsiskaitoma, jis turi teisę iš naudos gavėjui
-grąžintinų lėšų pasilikti sau sumą, kaip užmokestį už atliktas administravimo
-paslaugas, arba, kol bus su juo atsiskaityta, turi teisę sulaikyti turtą.
+administratoriumi laiku neatsiskaitoma, jis turi teisę iš naudos gavėjui grąžintinų
+lėšų pasilikti sau sumą, kaip užmokestį už atliktas administravimo paslaugas,
+arba, kol bus su juo atsiskaityta, turi teisę sulaikyti turtą.
 3. Jeigu yra
 keli naudos gavėjai, jie dėl atlyginimo išmokėjimo administratoriui atsako
 solidariai.
-4. Asmuo, administruojantis
-turtą be teisinio pagrindo, neturi teisės į atlyginimą.
+4. Asmuo,
+administruojantis turtą be teisinio pagrindo, neturi teisės į atlyginimą.
 
 4.239 straipsnis. Turto administravimo rūšys
 1. Skiriami
@@ -15456,8 +15461,8 @@ naudos gavėjui.
 2.
 Administratorius neturi teisės sujungti ar sumaišyti administruojamo turto su
 savo turtu, naudoti administruojamo turto ar informacijos, susijusios su turto
-administravimu, savo interesams, išskyrus atvejus, kai tai leidžia daryti
-naudos gavėjas ar administravimą nustatęs aktas.
+administravimu, savo interesams, išskyrus atvejus, kai tai leidžia daryti naudos
+gavėjas ar administravimą nustatęs aktas.
 3.
 Administratorius neturi teisės perleisti administruojamo turto neatlygintinai
 kitiems asmenims, taip pat negali atsisakyti teisių, kurias naudos gavėjas turi
@@ -15515,10 +15520,10 @@ suinteresuotas asmuo turi teisę ginčyti turto aprašą ir reikalauti atlikti
 turto inventorizaciją iš naujo.
 
 4.246 straipsnis. Bendras turto administravimas
-1. Kai turtą administruoja
-keli administratoriai, visus su turto administravimu susijusius sprendimus
-priima administratorių dauguma, jeigu pagal įstatymą ar administravimo
-nustatymo aktą nereikia visų administratorių bendro sprendimo.
+1. Kai turtą
+administruoja keli administratoriai, visus su turto administravimu susijusius
+sprendimus priima administratorių dauguma, jeigu pagal įstatymą ar
+administravimo nustatymo aktą nereikia visų administratorių bendro sprendimo.
 2. Jeigu keli
 administratoriai vengia priimti sprendimą, kiti gali kreiptis į teismą leidimo
 veikti pavieniui ar pakeisti sprendimų priėmimo tvarką.
@@ -15575,15 +15580,15 @@ draudimo įmokas, susijusias su administruojamu turtu;
 turto remonto ir išlaikymo išlaidas;
 3) sumokėti
 turto mokesčius;
-4) panaudoti
-dalį turto amortizaciniams atskaitymams;
+4) panaudoti dalį
+turto amortizaciniams atskaitymams;
 5) vykdyti kitas
 su turto administravimu susijusias prievoles.
 2.
 Administratorius privalo tvarkyti pajamų ir išlaidų apskaitą. Pasibaigus
-kalendoriniams metams, administratorius privalo pateikti detalią savo veiklos
-ataskaitą. Jeigu yra keli turto administratoriai, jie privalo parengti bendrą
-ataskaitą, išskyrus atvejus, kai jų teisės buvo padalytos.
+kalendoriniams metams, administratorius privalo pateikti detalią savo veiklos ataskaitą.
+Jeigu yra keli turto administratoriai, jie privalo parengti bendrą ataskaitą,
+išskyrus atvejus, kai jų teisės buvo padalytos.
 3.
 Administratorius privalo leisti naudos gavėjui tikrinti sąskaitas ir kitus
 finansinės atskaitomybės dokumentus. Kiekvienas suinteresuotas asmuo gali
@@ -15601,8 +15606,8 @@ akte;
 3) išnykus
 priežastims, dėl kurių buvo nustatymas administravimas, arba pasiekus tikslą,
 kuriam buvo nustatytas administravimas;
-4) panaikinus turto
-administravimą.
+4) panaikinus
+turto administravimą.
 
 4.251 straipsnis. Turto administratoriaus įgaliojimų
 pabaiga
@@ -15694,8 +15699,8 @@ išnykimo faktas.
 4.255 straipsnis. Juridinių faktų
 registravimo viešame registre teisiniai pagrindai
 Juridinių faktų
-įvykimą patvirtinantys dokumentai, kuriais remiantis šie juridiniai faktai
-registruojami viešame registre, yra:
+įvykimą patvirtinantys dokumentai, kuriais remiantis šie juridiniai faktai registruojami
+viešame registre, yra:
 1) valstybės
 valdžios ar valdymo institucijos sprendimas;
 2) teismo
@@ -15902,8 +15907,8 @@ palikėjo vaikai, gimę po jo mirties, taip pat Lietuvos valstybė;
 pagal testamentą – fiziniai asmenys, kurie buvo gyvi palikėjo mirties momentu,
 taip pat kurie buvo pradėti jam esant gyvam ir gimė po jo mirties; testamente
 įvardyti dar nepradėti asmenys, jiems gimus;
-3) paveldint pagal
-testamentą – juridiniai asmenys, kurie yra palikėjo mirties momentu arba
+3) paveldint
+pagal testamentą – juridiniai asmenys, kurie yra palikėjo mirties momentu arba
 steigiami vykdant palikėjo testamente išreikštą valią.
 2. Įpėdiniais
 pagal testamentą taip pat gali būti valstybė, savivaldybės.
@@ -15926,9 +15931,9 @@ grasinimais, prievarta privertė palikėją sudaryti, pakeisti arba panaikinti
 sudarytą testamentą, privertė įpėdinį atsisakyti palikimo;
 4) slėpė,
 klastojo ar sunaikino testamentą.
-2. Įpėdinis
-nepraranda teisės paveldėti pagal šio straipsnio 1 dalies 3 ir 4 punktus, jeigu
-iki palikimo atsiradimo momento testamentas ar jo atitinkamos atskiros dalys
+2. Įpėdinis nepraranda
+teisės paveldėti pagal šio straipsnio 1 dalies 3 ir 4 punktus, jeigu iki
+palikimo atsiradimo momento testamentas ar jo atitinkamos atskiros dalys
 nustojo galioti nepaisant įpėdinio veiksmų.
 3. Nepaveldi
 pagal įstatymą tėvai po savo vaikų mirties, jeigu teismo sprendimu jų valdžia
@@ -15995,7 +16000,8 @@ pagal įstatymą įpėdiniai lygiomis dalimis yra:
 2) antros eilės
 – palikėjo tėvai (įtėviai), vaikaičiai;
 3) trečios eilės
-– palikėjo seneliai tiek iš tėvo, tiek iš motinos pusės, palikėjo provaikaičiai;
+– palikėjo seneliai tiek iš tėvo, tiek iš motinos pusės, palikėjo
+provaikaičiai;
 4) ketvirtos
 eilės – palikėjo broliai ir seserys, proseneliai ir prosenelės tiek iš tėvo,
 tiek iš motinos pusės;
@@ -16073,8 +16079,9 @@ turinys neteisėtas ar nesuprantamas.
 2. Testamentas
 gali būti pripažintas negaliojančiu ir kitais sandorių pripažinimo
 negaliojančiais pagrindais.
-3. Neišlikęs testamentas
-neturi galios. Tokio testamento turinio negalima nustatyti teismo tvarka.
+3. Neišlikęs
+testamentas neturi galios. Tokio testamento turinio negalima nustatyti teismo
+tvarka.
 4. Testatorius
 neturi teisės pavesti kitam asmeniui po testatoriaus mirties nustatyti ar
 keisti testamento turinį.
@@ -16186,8 +16193,8 @@ išskirtinės gavėjas turi teisę testamentinę išskirtinę priimti per tris
 mėnesius nuo tos dienos, kai sužinojo arba turėjo sužinoti, kad jis turi teisę
 į testamentinę išskirtinę.
 2. Apie
-testamentinės išskirtinės priėmimą gavėjas praneša testamento vykdytojui (palikimo
-valdytojui), įpėdiniui, priėmusiam palikimą ir įpareigotam įvykdyti
+testamentinės išskirtinės priėmimą gavėjas praneša testamento vykdytojui
+(palikimo valdytojui), įpėdiniui, priėmusiam palikimą ir įpareigotam įvykdyti
 testamentinę išskirtinę, arba palikimo atsiradimo vietos notarui. Jeigu
 testamentinė išskirtinė yra susijusi su teise į nekilnojamąjį daiktą, prašymas
 visais atvejais paduodamas notarui. Notaras išduoda paveldėjimo teisės
@@ -16306,13 +16313,13 @@ testamento. Liudytojai taip pat turi pasirašyti testamente.
 
 5.30 straipsnis. Asmeninis testamentas
 1. Asmeninis
-testamentas – tai testatoriaus ranka surašytas testamentas, kuriame nurodyta
-testatoriaus vardas, pavardė, testamento sudarymo data (metai, mėnuo, diena),
-vieta ir kuris išreiškia testatoriaus valią ir yra jo pasirašytas. Asmeninis
-testamentas gali būti surašytas bet kokia kalba. Testamento sudarymo datos ir
-vietos nenurodymas daro testamentą negaliojantį tik tuo atveju, jeigu
-testamento sudarymo datos ir vietos negalima nustatyti kitais būdais arba jos
-nėra aiškios iš kitų aplinkybių.
+testamentas – tai testatoriaus ranka surašytas testamentas, kuriame nurodyta testatoriaus
+vardas, pavardė, testamento sudarymo data (metai, mėnuo, diena), vieta ir kuris
+išreiškia testatoriaus valią ir yra jo pasirašytas. Asmeninis testamentas gali
+būti surašytas bet kokia kalba. Testamento sudarymo datos ir vietos nenurodymas
+daro testamentą negaliojantį tik tuo atveju, jeigu testamento sudarymo datos ir
+vietos negalima nustatyti kitais būdais arba jos nėra aiškios iš kitų
+aplinkybių.
 2. Testatoriaus
 ranka padaryti pataisymai, jo aptarti išbraukimai nedaro testamento
 negaliojančio. Galioja sąlygos, kurias per klaidą testatorius išbraukė, o
@@ -16477,8 +16484,8 @@ norą, turi teisę dalyvauti sudarant turto apyrašą.
 2. Testamento
 vykdytojas ar palikimo administratorius savo nuožiūra turi teisę, o įpėdinio
 reikalavimu privalo prašyti antstolio sudaryti palikimo apyrašą. Testamento
-vykdytojas ar palikimo administratorius į antstolį kreipiasi, gavęs notaro išduotą
-vykdomąjį pavedimą dėl palikimo apyrašo sudarymo.
+vykdytojas ar palikimo administratorius į antstolį kreipiasi, gavęs notaro
+išduotą vykdomąjį pavedimą dėl palikimo apyrašo sudarymo.
 3. Palikimo
 apyrašo sudarymo išlaidos padengiamos iš palikimo lėšų.
 Straipsnio
@@ -16568,7 +16575,8 @@ Testamentą
 patvirtinusi ar jį sauganti įstaiga testamentą gali išduoti tik abiejų
 sutuoktinių reikalavimu.
 
-5.48 straipsnis. Bendrojo sutuoktinių testamento paskelbimas
+5.48 straipsnis. Bendrojo sutuoktinių testamento
+paskelbimas
 Mirus vienam
 sutuoktiniui, suinteresuotiems įpėdiniams šio kodekso 5.33 straipsnio nustatyta
 tvarka skelbiama tik šio sutuoktinio valia, kito sutuoktinio valia neskelbiama.
@@ -16591,8 +16599,8 @@ teisės paveldėti pagal bendrąjį sutuoktinių testamentą.
 
 VI
 SKYRIUS
-PALIKIMO PRIĖMIMAS
-IR ATSAKOMYBĖ UŽ PALIKĖJO SKOLAS
+PALIKIMO
+PRIĖMIMAS IR ATSAKOMYBĖ UŽ PALIKĖJO SKOLAS
 
 5.50 straipsnis. Palikimo priėmimas
 1. Kad įgytų
@@ -16666,9 +16674,9 @@ Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Notaro išduot�
 vykdomąjį pavedimą dėl turto apyrašo sudarymo įpėdinis ne vėliau kaip per dvi
 savaites pateikia bet kuriam palikimo atsiradimo vietos apylinkės teismo
 veiklos teritorijoje veikiančiam antstoliui. Per dvi savaites nuo išdavimo
-antstoliui nepateiktas vykdomasis pavedimas dėl turto apyrašo sudarymo negalioja
-ir bet kuris įpėdinis turi teisę kreiptis į notarą dėl naujo vykdomojo pavedimo
-išdavimo.“
+antstoliui nepateiktas vykdomasis pavedimas dėl turto apyrašo sudarymo
+negalioja ir bet kuris įpėdinis turi teisę kreiptis į notarą dėl naujo
+vykdomojo pavedimo išdavimo.“
 3. Turto apyrašą
 antstolis sudaro ne vėliau kaip per vieną mėnesį nuo šio straipsnio 2 dalyje
 nurodytų dokumentų gavimo. Tais atvejais, kai paveldimas turtas yra keliose
@@ -16825,9 +16833,9 @@ pakeitimai:
 [Nr. XI-1484](../pakeitimai/2011/XI-1484.md), 2011-06-21, Žin., 2011, Nr. 85-4130 (2011-07-13)
 
 5.61 straipsnis. Paveldėjimo dalių padidėjimas
-1. Jeigu
-įpėdinis pagal įstatymą ar įpėdinis pagal testamentą nepriėmė palikimo arba
-jeigu testatorius atėmė iš įpėdinio paveldėjimo teisę, tai palikimo dalis,
+1. Jeigu įpėdinis
+pagal įstatymą ar įpėdinis pagal testamentą nepriėmė palikimo arba jeigu
+testatorius atėmė iš įpėdinio paveldėjimo teisę, tai palikimo dalis,
 priklausiusi tam įpėdiniui, atitenka įpėdiniams pagal įstatymą ir padalijama
 jiems lygiomis dalimis.
 2. Jeigu palikėjas
@@ -16841,8 +16849,8 @@ nepriėmusiam palikimo įpėdiniui yra paskirtas antrinis įpėdinis.
 5.62 straipsnis. Palikimo perėjimas valstybei
 1. Paveldimas
 turtas paveldėjimo teise pereina valstybei, jeigu:
-1) turtas testamentu
-paliktas valstybei;
+1) turtas
+testamentu paliktas valstybei;
 2) palikėjas
 neturi įpėdinių nei pagal įstatymą, nei pagal testamentą;
 3) nė vienas
@@ -16888,8 +16896,8 @@ reikalingų priemonių palikimui apsaugoti, jeigu:
 palikimo atsiradimo vietoje;
 3) įpėdiniai
 nenori ar negali priimti palikimo;
-4) nors vienas
-įpėdinių yra neveiksnus;
+4) nors vienas įpėdinių
+yra neveiksnus;
 5) žinoma, kad
 palikėjas turi didelių skolų;
 6) yra kitų
@@ -16924,10 +16932,10 @@ išdavimo terminas
 teisės liudijimas įpėdiniams išduodamas suėjus trims mėnesiams nuo palikimo
 atsiradimo dienos.
 2. Paveldint
-tiek pagal įstatymą, tiek pagal testamentą, paveldėjimo teisės liudijimas
-fiziniams asmenims gali būti išduodamas ir prieš sueinant trims mėnesiams nuo
-palikimo atsiradimo dienos, jeigu notaras turi duomenų, kad, be asmenų,
-prašančių išduoti paveldėjimo teisės liudijimą, daugiau įpėdinių nėra.
+tiek pagal įstatymą, tiek pagal testamentą, paveldėjimo teisės liudijimas fiziniams
+asmenims gali būti išduodamas ir prieš sueinant trims mėnesiams nuo palikimo
+atsiradimo dienos, jeigu notaras turi duomenų, kad, be asmenų, prašančių
+išduoti paveldėjimo teisės liudijimą, daugiau įpėdinių nėra.
 
 VII SKYRIUS
  ĮPĖDINIŲ SAVITARPIO SANTYKIAI
@@ -16968,8 +16976,8 @@ palikimą arba atskirus daiktus bendru įpėdinių sutarimu parduoti aukcione ir
 gautą sumą pasidalyti arba tarp įpėdinių surengti varžytynes dėl atskirų daiktų
 ir daiktą perduoti tam, kuris iš įpėdinių pasiūlys už jį didžiausią kainą.
 4. Pavienių
-daiktų perdavimo konkrečiam įpėdiniui klausimas bendru sutarimu gali būti išspręstas
-burtais.
+daiktų perdavimo konkrečiam įpėdiniui klausimas bendru sutarimu gali būti
+išspręstas burtais.
 
 5.71 straipsnis. Ūkininko ūkio paveldėjimas
 Tais atvejais,
@@ -16990,11 +16998,12 @@ taip pat atsižvelgiama į gaunančio įmonę natūra galimybę atsiskaityti su 
 
 5.73
 straipsnis. Kitų įpėdinių pirmenybės teisė pirkti paveldėtą ūkininko ūkį
-Jeigu įpėdinis šio kodekso 5.71 straipsnio nustatyta tvarka paveldėtą ūkininko
-ūkį parduoda nepraėjus dešimčiai metų nuo ūkio paveldėjimo, kiti įpėdiniai turi
-pirmenybės teisę pirkti ūkį, jeigu jiems nebuvo išmokėta visa kompensacija,
-numatyta šio kodekso 5.71 straipsnyje. Pardavus ūkį, kiti įpėdiniai įgyja teisę
-reikalauti, kad jiems nedelsiant būtų išmokėta likusi kompensacijos dalis.
+Jeigu įpėdinis šio kodekso 5.71 straipsnio nustatyta tvarka paveldėtą
+ūkininko ūkį parduoda nepraėjus dešimčiai metų nuo ūkio paveldėjimo, kiti
+įpėdiniai turi pirmenybės teisę pirkti ūkį, jeigu jiems nebuvo išmokėta visa
+kompensacija, numatyta šio kodekso 5.71 straipsnyje. Pardavus ūkį, kiti
+įpėdiniai įgyja teisę reikalauti, kad jiems nedelsiant būtų išmokėta likusi
+kompensacijos dalis.
 
 5.74 straipsnis. Dokumentai
 1. Jeigu
@@ -17071,8 +17080,8 @@ tas, kuris bus sukurtas ateityje, apibūdintas pagal rūšį ar kiekį arba kur�
 galima apibūdinti pagal kitus kriterijus.
 3. Prievolės dalykas gali turėti piniginę arba nepiniginę išraišką,
 tačiau jis turi atitikti prievolės dalykui keliamus reikalavimus.
-4. Prievolės dalyku
-negali būti tai, kas neįvykdoma.
+4. Prievolės
+dalyku negali būti tai, kas neįvykdoma.
 
 6.4
 straipsnis. Prievolės šalių pareigos
@@ -17135,8 +17144,8 @@ bendrus visiems skolininkams, tiek ir asmeninius atsikirtimus. Tačiau
 skolininkas neturi teisės atsikirsti kreditoriaus reikalavimui, kai
 atsikirtimas pagrįstas tokiais kitų bendraskolių teisiniais santykiais,
 kuriuose tas skolininkas nedalyvauja, taip pat negali naudoti prieš kreditorių
-tokių gynybos priemonių, kurias gali panaudoti tik asmeniškai vienas ar keli
-kiti bendraskoliai.
+tokių gynybos priemonių, kurias gali panaudoti tik asmeniškai vienas ar keli kiti
+bendraskoliai.
 
 6.8
 straipsnis. Kitos bendraskolių teisės ir pareigos
@@ -17161,9 +17170,9 @@ straipsnis. Bendraskolių tarpusavio atgręžtiniai reikalavimai
 pareigą įvykdęs skolininkas turi teisę regreso tvarka reikalauti iš visų kitų
 bendraskolių lygiomis dalimis to, ką jis įvykdė, atskaičius jam pačiam
 tenkančią dalį, jeigu ko kita nenumato įstatymai ar sutartis. Tai, ko vienas iš
-bendraskolių dėl savo nemokumo nesumoka solidariąją pareigą įvykdžiusiam skolininkui,
-turi padengti lygiomis dalimis kiti bendraskoliai, išskyrus atvejus, kai jų
-skolos dalys nelygios.
+bendraskolių dėl savo nemokumo nesumoka solidariąją pareigą įvykdžiusiam
+skolininkui, turi padengti lygiomis dalimis kiti bendraskoliai, išskyrus
+atvejus, kai jų skolos dalys nelygios.
 2. Jeigu
 solidarioji prievolė yra nepiniginė, atgręžtinio reikalavimo atveju
 įvykdžiusiam solidariąją prievolę skolininkui kiti bendraskoliai išmoka
@@ -17212,8 +17221,8 @@ reikalavimo teisę, toks pripažinimas taikomas ir kitiems kreditoriams.
 6.13 straipsnis. Skolininko ir kreditoriaus
 sutapimas
 1. Jeigu pareiga
-yra solidarioji, o skolininkas ir kreditorius tas pats, kitų bendraskolių prievolė
-šio skolininko dalyje pasibaigia.
+yra solidarioji, o skolininkas ir kreditorius tas pats, kitų bendraskolių
+prievolė šio skolininko dalyje pasibaigia.
 2. Šio
 straipsnio 1 dalyje nustatyta taisyklė taikoma ir kai yra solidarioji
 reikalavimo teisė.
@@ -17248,9 +17257,9 @@ prievolės ar dėl kurių kaltės praleistas jos įvykdymo terminas.
 6.16 straipsnis. Senatis solidariosios prievolės
 atveju
 1. Veiksmai,
-kuriais nutraukiamas ieškinio senaties terminas kreditoriaus ir vieno iš
-bendraskolių santykiams, turi tokią pat reikšmę to kreditoriaus santykiams su
-kitais bendraskoliais. Ši taisyklė taikoma ir tuo atveju, kai yra solidarioji
+kuriais nutraukiamas ieškinio senaties terminas kreditoriaus ir vieno iš bendraskolių
+santykiams, turi tokią pat reikšmę to kreditoriaus santykiams su kitais
+bendraskoliais. Ši taisyklė taikoma ir tuo atveju, kai yra solidarioji
 reikalavimo teisė.
 2. Ieškinio
 senaties termino sustabdymas vienam iš bendraskolių neturi įtakos kitiems
@@ -17260,11 +17269,11 @@ atgręžtinio reikalavimo teisę bendraskoliams, kurių pareiga pasibaigė dėl
 ieškinio senaties termino pabaigos.
 3. Vieno iš
 skolininkų pareikštas atsisakymas reikalauti taikyti ieškinio senatį neturi
-įtakos kitiems bendraskoliams. Jeigu toks atsisakymas pareiškiamas tik dėl vieno
-iš kreditorių, turinčių solidariąją reikalavimo teisę, jis yra taikomas ir
-kitiems kreditoriams. Bendraskolis, kuris atsisakė reikalauti taikyti ieškinio
-senatį, netenka atgręžtinio reikalavimo teisės į kitus bendraskolius, kurių
-pareiga pasibaigė suėjus ieškinio senaties terminui.
+įtakos kitiems bendraskoliams. Jeigu toks atsisakymas pareiškiamas tik dėl
+vieno iš kreditorių, turinčių solidariąją reikalavimo teisę, jis yra taikomas
+ir kitiems kreditoriams. Bendraskolis, kuris atsisakė reikalauti taikyti
+ieškinio senatį, netenka atgręžtinio reikalavimo teisės į kitus bendraskolius,
+kurių pareiga pasibaigė suėjus ieškinio senaties terminui.
 
 6.17 straipsnis. Kreditorių daugetas
 Jeigu
@@ -17283,8 +17292,8 @@ neturi teisės pareikšti vieno iš kreditorių solidariajam reikalavimui
 atsikirtimų, pagrįstų tokiais skolininko teisiniais santykiais, kuriuose tas
 kreditorius nedalyvauja.
 3. Visos
-pareigos įvykdymas vienam iš kreditorių, turinčių solidariąją reikalavimo
-teisę, atleidžia skolininką nuo pareigos įvykdymo kitiems kreditoriams.
+pareigos įvykdymas vienam iš kreditorių, turinčių solidariąją reikalavimo teisę,
+atleidžia skolininką nuo pareigos įvykdymo kitiems kreditoriams.
 4. Gavęs iš
 skolininko įvykdymą, kreditorius privalo kitiems kreditoriams atlyginti jiems
 priklausančias dalis, jeigu ko kita nelemia jų tarpusavio santykiai.
@@ -17332,8 +17341,8 @@ išimčių pripažįsta, kad vienas iš bendraskolių sumokėjo savo dalį;
 2) pareiškia
 ieškinį skolininkui tik dėl šio skolininko dalies išieškojimo, o skolininkas
 pripažįsta tokį ieškinį arba teismas tokį ieškinį patenkina.
-3. Kai kreditorius
-atsisako solidariojo reikalavimo vienam iš bendraskolių, o kitas iš
+3. Kai
+kreditorius atsisako solidariojo reikalavimo vienam iš bendraskolių, o kitas iš
 bendraskolių tapo nemokus, nemokaus bendraskolio dalis paskirstoma kitiems
 bendraskoliams, išskyrus bendraskolio, dėl kurio buvo atsisakyta solidariojo
 reikalavimo, dalį.
@@ -17463,9 +17472,9 @@ fakultatyvioji, jeigu ji turi tik vieną pagrindinį dalyką (įvykdymo būdą),
 tačiau kai negalima prievolės įvykdyti pagrindiniu būdu, ją galima įvykdyti ir
 kitu pagrindiniam įvykdymo būdui neprieštaraujančiu būdu.
 2. Skolininkas
-yra atleidžiamas nuo pareigos įvykdyti prievolę, jeigu ne dėl jo kaltės įvykdyti
-pagrindiniu būdu prievolę tampa neįmanoma ir negalima įvykdyti prievolės kitu
-būdu, neprieštaraujančiu pagrindiniam įvykdymo būdui.
+yra atleidžiamas nuo pareigos įvykdyti prievolę, jeigu ne dėl jo kaltės
+įvykdyti pagrindiniu būdu prievolę tampa neįmanoma ir negalima įvykdyti
+prievolės kitu būdu, neprieštaraujančiu pagrindiniam įvykdymo būdui.
 
 Ketvirtasis skirsnis
 Sąlyginės prievolės
@@ -17584,16 +17593,16 @@ užsienio valiuta arba Lietuvos Respublikos nacionaline valiuta pagal valiutų
 kursą, galiojantį mokėjimo dieną.
 4. Jeigu
 piniginė prievolė išreikšta valiuta, kuri negali būti teisėta atsiskaitymo
-priemone, tai skolininkas privalo apmokėti prievolę ta valiuta, kuri yra
-teisėta atsiskaitymo priemonė, pagal valiutų kursą, galiojantį mokėjimo metu
-prievolės įvykdymo vietoje.
+priemone, tai skolininkas privalo apmokėti prievolę ta valiuta, kuri yra teisėta
+atsiskaitymo priemonė, pagal valiutų kursą, galiojantį mokėjimo metu prievolės
+įvykdymo vietoje.
 5. Jeigu
 skolininkas praleido prievolės įvykdymo terminą, o po šio termino pabaigos dėl
 valiutų kursų pasikeitimo valiuta, kuria turi būti mokama, nuvertėjo, tai
 skolininkas privalo sumokėti kreditoriui valiutos kurso, buvusio prievolės
-įvykdymo termino suėjimo metu, ir mokėjimo metu esančio kurso skirtumą. Ši taisyklė
-netaikoma, jeigu skolininkas prievolės neįvykdė laiku dėl kreditoriaus kaltės.
-Šią aplinkybę privalo įrodyti skolininkas.
+įvykdymo termino suėjimo metu, ir mokėjimo metu esančio kurso skirtumą. Ši
+taisyklė netaikoma, jeigu skolininkas prievolės neįvykdė laiku dėl kreditoriaus
+kaltės. Šią aplinkybę privalo įrodyti skolininkas.
 6. Šio
 straipsnio 5 dalies nuostatos netaikomos, jeigu buvo pažeista šio straipsnio 1
 dalies taisyklė.
@@ -17605,8 +17614,8 @@ pagal prievoles gali nustatyti įstatymai arba šalių susitarimai.
 taip pat privalo mokėti įstatymų nustatyto dydžio palūkanas už priteistą sumą
 nuo bylos iškėlimo teisme iki teismo sprendimo visiško įvykdymo.
 3. Kai palūkanų
-dydį nustato įstatymai, šalys gali raštu susitarti ir dėl didesnių palūkanų,
-jeigu toks susitarimas neprieštarauja įstatymams ir sąžiningumo bei protingumo
+dydį nustato įstatymai, šalys gali raštu susitarti ir dėl didesnių palūkanų, jeigu
+toks susitarimas neprieštarauja įstatymams ir sąžiningumo bei protingumo
 principams. Rašytinės formos nesilaikymas yra pagrindas taikyti įstatymų
 nustatytą palūkanų dydį.
 4. Palūkanos už
@@ -17652,10 +17661,10 @@ metu, jeigu įstatymai, sutartis ar prievolės esmė nenumato ko kita.
 1. Kreditorius
 turi teisę nepriimti prievolės įvykdymo dalimis, jeigu ko kita nenumato
 įstatymai ar sutartis.
-2. Jeigu
-kreditorius ginčija dalį prievolės, tai jis turi priimti neginčijamos prievolės
-dalies įvykdymą. Tačiau kreditoriui ir po to išlieka teisė reikalauti įvykdyti
-likusią prievolės dalį.
+2. Jeigu kreditorius
+ginčija dalį prievolės, tai jis turi priimti neginčijamos prievolės dalies
+įvykdymą. Tačiau kreditoriui ir po to išlieka teisė reikalauti įvykdyti likusią
+prievolės dalį.
 
 6.41 straipsnis. Prievolės įvykdymo kokybė
 1. Kai prievolės dalykas
@@ -17682,9 +17691,9 @@ saugoti tą daiktą iki jo perdavimo, jeigu sutartis nenumato ko kita.
 6.44 straipsnis. Asmuo, kuriam turi būti įvykdyta
 prievolė
 1. Prievolė turi
-būti įvykdyta kreditoriui arba jo atstovui, taip pat kreditoriaus paskirtam
-asmeniui arba asmeniui, kuris įstatymų ar teismo yra įpareigotas priimti
-prievolės įvykdymą.
+būti įvykdyta kreditoriui arba jo atstovui, taip pat kreditoriaus paskirtam asmeniui
+arba asmeniui, kuris įstatymų ar teismo yra įpareigotas priimti prievolės
+įvykdymą.
 2. Prievolės įvykdymas
 asmeniui, neturinčiam teisės priimti jos įvykdymą, laikomas tinkamu prievolės
 įvykdymu, jeigu kreditorius patvirtina tokį įvykdymą arba faktiškai gauna visą
@@ -17809,12 +17818,13 @@ termino suėjimo momentu.
 
 6.53 straipsnis.
 Prievolių įvykdymo terminas
-1. Jeigu prievolės
-įvykdymo terminas nenustatytas arba apibrėžtas reikalavimo ją įvykdyti momentu,
-tai kreditorius turi teisę bet kada pareikalauti ją įvykdyti, o skolininkas
-turi teisę bet kada ją įvykdyti. Tačiau jeigu prievolės prigimtis, jos įvykdymo
-būdas ar įvykdymo vieta reikalauja tam tikro termino, tokios prievolės įvykdymo
-terminą gali nustatyti teismas vienos iš šalių reikalavimu.
+1. Jeigu
+prievolės įvykdymo terminas nenustatytas arba apibrėžtas reikalavimo ją
+įvykdyti momentu, tai kreditorius turi teisę bet kada pareikalauti ją įvykdyti,
+o skolininkas turi teisę bet kada ją įvykdyti. Tačiau jeigu prievolės
+prigimtis, jos įvykdymo būdas ar įvykdymo vieta reikalauja tam tikro termino,
+tokios prievolės įvykdymo terminą gali nustatyti teismas vienos iš šalių
+reikalavimu.
 2. Prievolę,
 kurios įvykdymo terminas neapibrėžtas, skolininkas privalo įvykdyti per
 septynias dienas nuo tos dienos, kurią kreditorius pareikalavo prievolę
@@ -17937,8 +17947,8 @@ teisės sustabdyti prievolės vykdymą, jeigu kita prievolės šalis:
 1) pateikė adekvatų savo
 prievolės įvykdymo užtikrinimą ir tai nepagrįstai neužvilkins prievolės
 įvykdymo;
-2) negali savo pareigos
-įvykdyti ne dėl nuo jos priklausančių aplinkybių;
+2) negali savo
+pareigos įvykdyti ne dėl nuo jos priklausančių aplinkybių;
 3) negali pareigos įvykdyti
 dėl priešingos šalies kaltės.
 3. Jeigu
@@ -18008,9 +18018,9 @@ dvišalę sutartį neįvykdymą
 1. Jeigu viena
 šalis nebegali įvykdyti prievolės pagal dvišalę sutartį dėl tokios aplinkybės,
 už kurią neatsako nė viena iš šalių, o kitko nenumato įstatymai ar sutartis,
-tai nė viena iš šalių neturi teisės reikalauti, kad kita šalis įvykdytų sutartį.
-Šiuo atveju abi šalys turi teisę reikalauti grąžinti visa, ką jos įvykdė be
-atitinkamo priešpriešinio įvykdymo.
+tai nė viena iš šalių neturi teisės reikalauti, kad kita šalis įvykdytų
+sutartį. Šiuo atveju abi šalys turi teisę reikalauti grąžinti visa, ką jos
+įvykdė be atitinkamo priešpriešinio įvykdymo.
 2. Jeigu viena
 šalis prievolės pagal dvišalę sutartį nebegali įvykdyti dėl tokios aplinkybės,
 už kurią ji atsako, o kitko nenumato įstatymai ar sutartis, antra šalis turi
@@ -18088,10 +18098,10 @@ visišką ar dalinį prievolės įvykdymą, jeigu sutartis nenumato ko kita.
 skolininkas yra kreditoriui išdavęs prievolei patvirtinti skolos dokumentą, tai
 kreditorius, priimdamas visą prievolės įvykdymą, privalo tą dokumentą
 skolininkui grąžinti, o kai tokios galimybės nėra, – nurodyti tai pakvitavime.
-Pakvitavimui prilygsta įrašas apie prievolės įvykdymą gražinamame skolos dokumente.
-Jeigu įvykdoma ne visa prievolė arba skolos dokumentas reikalingas kreditoriui
-kitoms teisėms įgyvendinti, jis turi teisę pasilikti skolos dokumentą, tačiau
-privalo skolininkui duoti pakvitavimą.
+Pakvitavimui prilygsta įrašas apie prievolės įvykdymą gražinamame skolos
+dokumente. Jeigu įvykdoma ne visa prievolė arba skolos dokumentas reikalingas
+kreditoriui kitoms teisėms įgyvendinti, jis turi teisę pasilikti skolos
+dokumentą, tačiau privalo skolininkui duoti pakvitavimą.
 3. Jeigu
 kreditorius atsisako duoti pakvitavimą, grąžinti skolos dokumentą arba pažymėti
 pakvitavime, kad negali šio dokumento grąžinti, tai skolininkas turi teisę
@@ -18126,10 +18136,10 @@ buvo nesąžiningas, t. y. žinojo arba turėjo žinoti, kad sandoris pažeidži
 skolininko kreditoriaus teises. Neatlygintinis sandoris gali būti pripažintas
 negaliojančiu nepaisant trečiojo asmens sąžiningumo ar nesąžiningumo.
 3. Šio
-straipsnio 1 dalyje numatytu pagrindu ieškinį dėl sandorio pripažinimo
-negaliojančiu kreditorius turi teisę pareikšti per vienerių metų ieškinio
-senaties terminą. Šis terminas pradedamas skaičiuoti nuo tos dienos, kurią
-kreditorius sužinojo arba turėjo sužinoti apie jo teises pažeidžiantį sandorį.
+straipsnio 1 dalyje numatytu pagrindu ieškinį dėl sandorio pripažinimo negaliojančiu
+kreditorius turi teisę pareikšti per vienerių metų ieškinio senaties terminą.
+Šis terminas pradedamas skaičiuoti nuo tos dienos, kurią kreditorius sužinojo
+arba turėjo sužinoti apie jo teises pažeidžiantį sandorį.
 4. Sandorio
 pripažinimas negaliojančiu sukelia teisines pasekmes tik ieškinį dėl sandorio
 pripažinimo negaliojančiu pareiškusiam kreditoriui ir tik tiek, kiek būtina
@@ -18233,8 +18243,8 @@ privalo sumokėti kreditoriui, jeigu prievolė neįvykdyta arba netinkamai
 gali būti nurodytos konkrečia pinigų suma arba užtikrinamosios prievolės sumos
 procentu.
 3. Už prievolės
-įvykdymo termino praleidimą gali būti nustatomos netesybos, skaičiuojamos už
-kiekvieną termino praleidimo dieną, savaitę, mėnesį ir t. t.
+įvykdymo termino praleidimą gali būti nustatomos netesybos, skaičiuojamos už kiekvieną
+termino praleidimo dieną, savaitę, mėnesį ir t. t.
 
 6.72 straipsnis. Susitarimo dėl netesybų forma
 Susitarimas dėl
@@ -18334,16 +18344,17 @@ netaikomos, jeigu pagrindinio skolininko ir laiduotojo atsakomybė kreditoriui
 yra solidarioji (šio kodekso 6.81 straipsnio 1 dalis).
 
 6.81 straipsnis. Laiduotojo atsakomybė
-1. Kai prievolė
-neįvykdyta, skolininkas ir laiduotojas atsako kreditoriui kaip solidariąją
-prievolę turintys bendraskoliai, jeigu ko kita nenustato laidavimo sutartis.
+1. Kai
+prievolė neįvykdyta, skolininkas ir laiduotojas atsako kreditoriui kaip
+solidariąją prievolę turintys bendraskoliai, jeigu ko kita nenustato laidavimo
+sutartis.
 2. Laiduotojas
 atsako tiek pat kaip ir skolininkas (už palūkanų sumokėjimą, už nuostolių
 atlyginimą, už netesybų sumokėjimą), jeigu ko kita nenustato laidavimo
 sutartis.
-3. Bendrai
-laidavę asmenys atsako kreditoriui solidariai, jeigu ko kita nenustato
-laidavimo sutartis.
+3. Bendrai laidavę
+asmenys atsako kreditoriui solidariai, jeigu ko kita nenustato laidavimo
+sutartis.
 
 6.82 straipsnis. Laiduotojo, kuriam pareikštas
 ieškinys, teisės ir pareigos
@@ -18373,9 +18384,9 @@ prievolę.
 laidavimas atsirado skolininko prašymu ar sutikimu, tai prievolę įvykdęs
 laiduotojas turi teisę papildomai reikalauti iš pagrindinio skolininko
 atlyginti visus su laidavimu susijusius nuostolius, taip pat reikalauti
-palūkanų už kreditoriui sumokėtą sumą, nors pagrindinė prievolė palūkanų ir nenumato.
-Jeigu laidavimas atsirado be skolininko žinios, laiduotojas turi teisę
-reikalauti tik to, ką skolininkas būtų privalėjęs sumokėti be laidavimo,
+palūkanų už kreditoriui sumokėtą sumą, nors pagrindinė prievolė palūkanų ir
+nenumato. Jeigu laidavimas atsirado be skolininko žinios, laiduotojas turi
+teisę reikalauti tik to, ką skolininkas būtų privalėjęs sumokėti be laidavimo,
 įskaitant nuostolius.
 3. Kiekvienas iš
 kelių laiduotojų turi teisę atgręžtinio reikalavimo būdu reikalauti iš
@@ -18389,10 +18400,10 @@ prievolę laiduotojas nepraneša apie tai pagrindiniam skolininkui ir šis,
 nežinodamas apie prievolės įvykdymą, ją įvykdo pakartotinai, tai laiduotojas
 neturi atgręžtinio reikalavimo pagrindiniam skolininkui. Tokios pat pasekmės
 atsiranda ir tuo atveju, kai laiduotojas, nepranešęs pagrindiniam skolininkui,
-įvykdo prievolę tuo metu, kai pagrindinis skolininkas jau gali gintis nuo
-kreditoriaus reikalavimo, įrodinėdamas, kad prievolė jau pasibaigusi. Tačiau
-abiem šiais atvejais laiduotojas išsaugo savo teisę reikalauti, kad kreditorius
-grąžintų be pagrindo gautas sumas.
+įvykdo prievolę tuo metu, kai pagrindinis skolininkas jau gali gintis nuo kreditoriaus
+reikalavimo, įrodinėdamas, kad prievolė jau pasibaigusi. Tačiau abiem šiais
+atvejais laiduotojas išsaugo savo teisę reikalauti, kad kreditorius grąžintų be
+pagrindo gautas sumas.
 
 6.84 straipsnis. Įvykdžiusio prievolę
 laiduotojo reikalavimai kitiems laiduotojams
@@ -18406,9 +18417,9 @@ skolininko.
 apie prievolės įvykdymą
 Įvykdęs
 laidavimu užtikrintą prievolę skolininkas privalo tuoj pat pranešti apie tai
-laiduotojui. Priešingu atveju laiduotojui, savo ruožtu įvykdžiusiam prievolę,
-paliekama atgręžtinio reikalavimo skolininkui teisė. Šiuo atveju skolininkas
-turi teisę išieškoti iš kreditoriaus tik tai, ką šis be pagrindo gavo.
+laiduotojui. Priešingu atveju laiduotojui, savo ruožtu įvykdžiusiam prievolę, paliekama
+atgręžtinio reikalavimo skolininkui teisė. Šiuo atveju skolininkas turi teisę
+išieškoti iš kreditoriaus tik tai, ką šis be pagrindo gavo.
 
 6.86 straipsnis. Laiduotojo atleidimas nuo
 atsakomybės
@@ -18469,8 +18480,8 @@ Garantija
 laikomas vienašalis garanto įsipareigojimas garantijoje nurodyta suma visiškai
 ar iš dalies atsakyti kitam asmeniui – kreditoriui, jeigu asmuo – skolininkas
 prievolės neįvykdys ar ją įvykdys netinkamai, ir atlyginti kreditoriui
-nuostolius tam tikromis sąlygomis (skolininkui tapus nemokiam ir kitais
-atvejais). Garanto atsakomybė yra subsidiari.
+nuostolius tam tikromis sąlygomis (skolininkui tapus nemokiam ir kitais atvejais).
+Garanto atsakomybė yra subsidiari.
 2. Garanto
 prievolė kreditoriui nepriklauso nuo pagrindinės prievolės, kurios įvykdymui
 užtikrinti išduota garantija, net ir tais atvejais, kai garantijoje ta prievolė
@@ -18489,10 +18500,10 @@ prievolė yra subsidiari ir ją riboja garantijoje nustatyta suma.
 garantas neįvykdo ar netinkamai įvykdo savo prievolę pagal garantijos sutartį,
 jo atsakomybės kreditoriui už šio patirtus nuostolius dėl garantijos pažeidimo
 neriboja garantijoje nustatyta suma.
-3. Gavęs
-kreditoriaus reikalavimą įvykdyti prievolę garantas privalo nedelsdamas apie
-tai pranešti skolininkui ir perduoti jam kreditoriaus reikalavimo ir prie jo
-pridėtų dokumentų kopijas.
+3. Gavęs kreditoriaus
+reikalavimą įvykdyti prievolę garantas privalo nedelsdamas apie tai pranešti
+skolininkui ir perduoti jam kreditoriaus reikalavimo ir prie jo pridėtų
+dokumentų kopijas.
 4. Garantas turi
 teisę atsisakyti tenkinti kreditoriaus reikalavimą, jeigu reikalavimas ar prie
 jo pridėti dokumentai neatitinka garantijos sąlygų arba pateikti pasibaigus
@@ -18517,8 +18528,8 @@ nustatytą atlyginimą.
 garantija įsigalioja nuo jos suteikimo, jeigu garantijoje nenumatyta ko kita.
 4. Kreditoriaus
 reikalavimas įvykdyti sutartį bankui turi būti pateiktas raštu ir prie jo
-pridėti visi reikalingi dokumentai. Reikalavime turi būti nurodyta, kaip skolininkas
-pažeidė garantija užtikrintą pagrindinę prievolę.
+pridėti visi reikalingi dokumentai. Reikalavime turi būti nurodyta, kaip
+skolininkas pažeidė garantija užtikrintą pagrindinę prievolę.
 
 6.94 straipsnis. Banko garantijos neatšaukiamumas
 Bankas negali
@@ -18575,8 +18586,8 @@ formos nesilaikymas susitarimą dėl rankpinigių daro negaliojantį.
 sutarties neįvykdymo pasekmės
 1. Jeigu už
 sutarties neįvykdymą atsako davusi rankpinigius šalis, rankpinigiai lieka
-antrajai šaliai. Jeigu už sutarties neįvykdymą atsako gavusi rankpinigius šalis,
-ji privalo sumokėti antrajai šaliai dvigubą rankpinigių sumą.
+antrajai šaliai. Jeigu už sutarties neįvykdymą atsako gavusi rankpinigius
+šalis, ji privalo sumokėti antrajai šaliai dvigubą rankpinigių sumą.
 2. Be to, šalis,
 kuri atsako už sutarties neįvykdymą, privalo atlyginti antrajai šaliai
 nuostolius, įskaitant rankpinigius, jeigu sutartyje nenumatyta ko kita.
@@ -18617,8 +18628,8 @@ skolininkui turi esminės reikšmės.
 
 6.102 straipsnis. Atvejai, kuriais draudžiama
 perleisti reikalavimą
-1. Draudžiama perleisti
-tokį reikalavimą, kurio atžvilgiu negalimas išieškojimas.
+1. Draudžiama
+perleisti tokį reikalavimą, kurio atžvilgiu negalimas išieškojimas.
 2. Draudžiama
 perleisti reikalavimą teisėjui, prokurorui ar advokatui, kurie dėl šio
 reikalavimo iškeltoje byloje atlieka savo tarnybines pareigas.
@@ -18660,26 +18671,28 @@ pateikusiam asmeniui. Šiuo atveju skolininkas taip pat negali reikšti jokių
 prieštaravimų ir atsikirtimų, išskyrus reikalavimą pripažinti pareikštinį
 skolos dokumentą negaliojančiu.
 6. Kreditorius,
-kuris pareikštinį skolos dokumentą prarado prieš savo valią, uždrausti skolininkui
-įvykdyti prievolę tą dokumentą pateikusiam asmeniui gali tik pareikšdamas
-ieškinį teisme.
+kuris pareikštinį skolos dokumentą prarado prieš savo valią, uždrausti
+skolininkui įvykdyti prievolę tą dokumentą pateikusiam asmeniui gali tik
+pareikšdamas ieškinį teisme.
 
 6.105 straipsnis. Perleidusio reikalavimą
 kreditoriaus atsakomybė
 1. Pradinis
-kreditorius atsako naujajam kreditoriui už šiam perduoto reikalavimo negaliojimą,
-bet neatsako už tai, kad skolininkas šio reikalavimo neįvykdo, išskyrus
-atvejus, kai pradinis kreditorius laiduoja naujajam kreditoriui už skolininką.
+kreditorius atsako naujajam kreditoriui už šiam perduoto reikalavimo
+negaliojimą, bet neatsako už tai, kad skolininkas šio reikalavimo neįvykdo,
+išskyrus atvejus, kai pradinis kreditorius laiduoja naujajam kreditoriui už
+skolininką.
 2. Jeigu reikalavimo teisė
-perleidžiama neatlygintinai, laikoma, kad reikalavimo teisę perleidęs kreditorius
-patvirtina, jog reikalavimo teisė egzistuoja ir priklauso jam, nors sutartyje
-toks patvirtinimas nenurodytas (garantija pagal įstatymą), išskyrus atvejus,
-kai naujasis kreditorius įgyja reikalavimo teisę savo rizika arba reikalavimo
-teisės perleidimo metu žinojo arba turėjo žinoti apie neapibrėžtą reikalavimo
-teisės pobūdį.
+perleidžiama neatlygintinai, laikoma, kad reikalavimo teisę perleidęs
+kreditorius patvirtina, jog reikalavimo teisė egzistuoja ir priklauso jam, nors
+sutartyje toks patvirtinimas nenurodytas (garantija pagal įstatymą), išskyrus
+atvejus, kai naujasis kreditorius įgyja reikalavimo teisę savo rizika arba
+reikalavimo teisės perleidimo metu žinojo arba turėjo žinoti apie neapibrėžtą
+reikalavimo teisės pobūdį.
 3. Jeigu reikalavimo teisė
 perleidžiama atlygintinai, tai pradinis kreditorius atsako tik už perleidimo
-metu buvusį skolininko nemokumą ir tik tiek, kokio dydžio sumą gavo už perleidimą.
+metu buvusį skolininko nemokumą ir tik tiek, kokio dydžio sumą gavo už
+perleidimą.
 
 6.106 straipsnis. Prievolės įvykdymas
 pradiniam kreditoriui, kai skolininkui nepranešta apie reikalavimo perleidimą
@@ -18692,9 +18705,9 @@ tinkamu.
 ginčas, kam priklauso reikalavimas, skolininkas turi teisę atsisakyti mokėti
 konkrečiam kreditoriui ir gali prievolę įvykdyti įmokėdamas sumą į notaro,
 banko ar kitos kredito įstaigos depozitinę sąskaitą.
-3. Jeigu
-skolininkas moka skolą žinodamas apie šio straipsnio 2 dalyje nurodytą ginčą,
-tą jis daro savo rizika.
+3. Jeigu skolininkas
+moka skolą žinodamas apie šio straipsnio 2 dalyje nurodytą ginčą, tą jis daro
+savo rizika.
 
 6.107 straipsnis. Skolininko atsikirtimai naujojo
 kreditoriaus reikalavimams
@@ -18708,12 +18721,12 @@ dokumentas perduotas, skolininkas neturi teisės atsikirsti naujajam kreditoriui
 motyvuodamas tuo, kad prievolė buvo apsimestinė ar fiktyvi arba kad perleidimas
 draudžiamas, jeigu naujasis kreditorius reikalavimo perleidimo metu nežinojo ir
 negalėjo žinoti apie šias aplinkybes.
-3. Jeigu po
-reikalavimo perleidimo skolininkas pareiškia ieškinį pradiniam kreditoriui dėl
-juridinio fakto, iš kurio atsirado prievolė, pripažinimo negaliojančiu,
-skolininkas apie tai privalo pranešti naujajam kreditoriui, išskyrus atvejus,
-kai to juridinio fakto pripažinimas negaliojančiu negali būti panaudotas prieš
-naująjį kreditorių.
+3. Jeigu po reikalavimo
+perleidimo skolininkas pareiškia ieškinį pradiniam kreditoriui dėl juridinio
+fakto, iš kurio atsirado prievolė, pripažinimo negaliojančiu, skolininkas apie
+tai privalo pranešti naujajam kreditoriui, išskyrus atvejus, kai to juridinio
+fakto pripažinimas negaliojančiu negali būti panaudotas prieš naująjį
+kreditorių.
 
 6.108 straipsnis. Naujojo kreditoriaus reikalavimų
 įskaitymas
@@ -18768,8 +18781,8 @@ PERĖJIMAS TREČIAJAM ASMENIUI REGRESO
 TVARKA
 (SUBROGACIJA)
 
-6.111 straipsnis. Reikalavimo perėjimo regreso tvarka
-pagrindai
+6.111 straipsnis. Reikalavimo perėjimo regreso
+tvarka pagrindai
 Regreso tvarka
 reikalavimas gali pereiti trečiajam asmeniui rašytinės sutarties arba įstatymų
 pagrindu.
@@ -18794,9 +18807,9 @@ pranešta.
 
 6.113 straipsnis. Reikalavimo perėjimo regreso
 tvarka įgyjamos teisės
-Trečiasis
-asmuo, kuriam pereina reikalavimo teisė, negali įgyti daugiau teisių, negu jų
-turėjo pradinis kreditorius.
+Trečiasis asmuo,
+kuriam pereina reikalavimo teisė, negali įgyti daugiau teisių, negu jų turėjo
+pradinis kreditorius.
 
 6.114 straipsnis. Reikalavimo perėjimas regreso
 tvarka pagal įstatymus
@@ -18806,8 +18819,8 @@ reikalavimas pagal įstatymus pereina trečiajam asmeniui šiais atvejais:
 kreditorius sumoka skolą kitam skolininko kreditoriui, kurio reikalavimas buvo
 užtikrintas įkeitimu (hipoteka) arba buvo pirmesnės eilės, – kreditoriui;
 2) kai turto
-įgijėjas įvykdo prievolę kreditoriui, kurio reikalavimas buvo užtikrintas to
-turto įkeitimu (hipoteka), – turto įgijėjui;
+įgijėjas įvykdo prievolę kreditoriui, kurio reikalavimas buvo užtikrintas to turto
+įkeitimu (hipoteka), – turto įgijėjui;
 3) kai asmuo
 įvykdo prievolę, kurią jis turėjo vykdyti su kitais skolininkais arba kurią
 įvykdyti buvo pagrįstai suinteresuotas, – šiam asmeniui;
@@ -18942,8 +18955,8 @@ baigiasi, prievolė atsinaujina, jeigu nėra pasibaigusi kitais pagrindais.
 3. Prievolės
 šalių sutapimas neturi įtakos trečiųjų asmenų teisėms.
 4. Šalių
-sutapimu prievolė negali baigtis, jeigu reikalavimas ir skola susiję su
-skirtingu ir vienas nuo kito atskirtu turtu.
+sutapimu prievolė negali baigtis, jeigu reikalavimas ir skola susiję su skirtingu
+ir vienas nuo kito atskirtu turtu.
 5. Laidavimo
 atveju, kai kreditorius ir skolininkas sutampa, laidavimas pasibaigia.
 6. Laiduotojo ir
@@ -18965,8 +18978,8 @@ baigiasi, kai jos įvykdyti neįmanoma dėl nenugalimos jėgos, už kurią
 skolininkas neatsako. Šiuo pagrindu prievolė baigiasi tik tuo atveju, jeigu
 nenugalima jėga atsirado iki tol, kol skolininkas nepažeidė prievolės.
 Nenugalimos jėgos faktą turi įrodyti skolininkas. Jeigu nebeįmanoma įvykdyti
-tik dalies prievolės, prievolė baigiasi, kai skolininkas įvykdo tą prievolės dalį,
-kurią įvykdyti dar įmanoma.
+tik dalies prievolės, prievolė baigiasi, kai skolininkas įvykdo tą prievolės
+dalį, kurią įvykdyti dar įmanoma.
 2. Šio
 straipsnio 1 dalyje nurodytu atveju dvišalės sutarties skolininkas privalo
 grąžinti kitai šaliai visa, ką buvo iš jos gavęs, ir netenka teisės reikalauti
@@ -18981,9 +18994,9 @@ arba jeigu kreditorius dar nėra praradęs intereso.
 6.128 straipsnis. Prievolės pabaiga
 mirus fiziniam asmeniui arba likvidavus juridinį asmenį
 1. Kai
-skolininkas miršta, prievolė baigiasi, jeigu ji negali būti įvykdyta nedalyvaujant
-pačiam skolininkui arba kitokiu būdu yra neatsiejamai susijusi su skolininko
-asmeniu.
+skolininkas miršta, prievolė baigiasi, jeigu ji negali būti įvykdyta
+nedalyvaujant pačiam skolininkui arba kitokiu būdu yra neatsiejamai susijusi su
+skolininko asmeniu.
 2. Kai
 kreditorius miršta, prievolė baigiasi, jeigu ji turėjo būti įvykdyta asmeniškai
 jam arba kitokiu būdu yra neatsiejamai susijusi su kreditoriaus asmeniu.
@@ -19071,8 +19084,7 @@ nebuvo įvykdyta sutartoje vietoje.
 1) reikalavimus,
 kurie ginčijami teisme;
 2) reikalavimus,
-atsiradusius iš sutarties dėl turto perleidimo su sąlyga išlaikyti iki gyvos
-galvos;
+atsiradusius iš sutarties dėl turto perleidimo su sąlyga išlaikyti iki gyvos galvos;
 3) reikalavimus,
 kurių įvykdymas susijęs su konkretaus kreditoriaus asmeniu;
 4) dėl sveikatos
@@ -19101,8 +19113,8 @@ atveju
 Kai reikalavimas
 perleistas, skolininkas turi teisę įskaityti naujojo kreditoriaus reikalavimui
 patenkinti savo reikalavimą, turimą ankstesniam kreditoriui, jeigu skolininko
-reikalavimo terminas suėjo iki pranešimo apie reikalavimo perleidimą gavimo arba
-jeigu tas terminas nenurodytas ar apibūdintas pagal pareikalavimo momentą,
+reikalavimo terminas suėjo iki pranešimo apie reikalavimo perleidimą gavimo
+arba jeigu tas terminas nenurodytas ar apibūdintas pagal pareikalavimo momentą,
 išskyrus šio kodekso 6.108 straipsnyje nustatytas išimtis.
 
 6.137 straipsnis. Įskaitymas, kai yra keli
@@ -19141,10 +19153,10 @@ Novacija
 baigiasi, jeigu šalys vietoj esamos prievolės savo susitarimu sukuria pradinę
 prievolę pakeičiančią naują prievolę, turinčią skirtingą negu ankstesnioji
 prievolė dalyką ar skirtingą įvykdymo būdą (novacija). Novacija taip pat
-laikoma pradinio skolininko pakeitimas nauju, kai pradinį skolininką
-kreditorius atleidžia nuo prievolės įvykdymo. Šiuo atveju novacija galima be
-pradinio skolininko sutikimo. Novacija laikomi ir tie veiksmai, kai pagal naują
-sutartį naujas kreditorius pakeičia ankstesnįjį, o skolininkas atleidžiamas nuo
+laikoma pradinio skolininko pakeitimas nauju, kai pradinį skolininką kreditorius
+atleidžia nuo prievolės įvykdymo. Šiuo atveju novacija galima be pradinio
+skolininko sutikimo. Novacija laikomi ir tie veiksmai, kai pagal naują sutartį
+naujas kreditorius pakeičia ankstesnįjį, o skolininkas atleidžiamas nuo
 prievolės įvykdymo ankstesniam kreditoriui.
 2. Novacija
 nepreziumuojama, todėl visais atvejais turi būti aiškiai ir neabejotinai
@@ -19239,8 +19251,8 @@ arba perduoti kreditoriui jau gautą kompensaciją už sunaikintą turtą.
 2. Kai
 skolininkas yra nesąžiningas arba restitucija taikoma dėl jo kaltės, jis
 privalo grąžinti turto vertę, apskaičiuojamą pagal šio kodekso 6.147 straipsnio
-2 dalies taisykles, išskyrus atvejus, kai skolininkas įrodo, kad turtas būtų
-sunaikintas net tuo atveju, jeigu jį būtų valdęs kreditorius.
+2 dalies taisykles, išskyrus atvejus, kai skolininkas įrodo, kad turtas būtų sunaikintas
+net tuo atveju, jeigu jį būtų valdęs kreditorius.
 
 6.149 straipsnis. Dalinis turto sunaikinimas
 Jeigu turtas
@@ -19264,8 +19276,8 @@ gauti vaisiai ir pajamos priklauso privalančiam grąžinti turtą asmeniui. Vis
 privalantis grąžinti turtą asmuo yra nesąžiningas arba restitucija taikoma dėl
 jo kaltės, tai jis privalo grąžinti iš turto gautus vaisius ir pajamas ir
 kompensuoti kreditoriui bet kokią kitą iš to turto gautą naudą. Tačiau
-kreditorius turi atlyginti tokiam asmeniui šio turėtas vaisiams ir pajamoms gauti
-būtinas išlaidas.
+kreditorius turi atlyginti tokiam asmeniui šio turėtas vaisiams ir pajamoms
+gauti būtinas išlaidas.
 
 6.152 straipsnis. Restitucijos išlaidos
 1. Restitucijos
@@ -19283,8 +19295,8 @@ turtą, gali panaudoti šį sandorį prieš asmenį, kuris reikalauja restitucij
 tretieji asmenys, pagal neatlygintinį sandorį įgiję nuosavybės teise grąžintiną
 turtą, negali šio sandorio panaudoti prieš asmenį, kuris reikalauja
 restitucijos, jeigu pastarasis nėra praleidęs ieškinio senaties termino.
-3. Bet kokie kiti
-veiksmai sąžiningo trečiojo asmens naudai gali būti panaudoti prieš
+3. Bet kokie
+kiti veiksmai sąžiningo trečiojo asmens naudai gali būti panaudoti prieš
 restitucijos reikalaujantį asmenį.
 
 II dalis
@@ -19297,15 +19309,16 @@ NUOSTATOS
 
 6.154 straipsnis. Sutarties samprata
 1. Sutartis yra dviejų ar daugiau asmenų susitarimas sukurti, pakeisti
-ar nutraukti civilinius teisinius santykius, kai vienas ar keli asmenys
-įsipareigoja kitam asmeniui ar asmenims atlikti tam tikrus veiksmus (ar
-susilaikyti nuo tam tikrų veiksmų atlikimo), o pastarieji įgyja reikalavimo
-teisę.
-2. Sutartims taikomos
-šio kodekso normos, reglamentuojančios dvišalius ir daugiašalius sandorius.
+ar nutraukti civilinius teisinius santykius, kai vienas ar keli asmenys įsipareigoja
+kitam asmeniui ar asmenims atlikti tam tikrus veiksmus (ar susilaikyti nuo tam
+tikrų veiksmų atlikimo), o pastarieji įgyja reikalavimo teisę.
+2. Sutartims
+taikomos šio kodekso normos, reglamentuojančios dvišalius ir daugiašalius
+sandorius.
 3. Sutartims
 taikomos šios knygos I dalies normos, reglamentuojančios bendruosius prievolių
-teisės klausimus, jeigu sutartinių santykių normos nenustato išimčių iš bendrų taisyklių.
+teisės klausimus, jeigu sutartinių santykių normos nenustato išimčių iš bendrų
+taisyklių.
 
 6.155 straipsnis. Taikymo ribos
 1. Šiame
@@ -19353,9 +19366,9 @@ sąlygoms.
 praktika
 1. Kiekviena
 sutarties šalis turėdama sutartinių santykių, privalo elgtis sąžiningai.
-2. Šio straipsnio
-1 dalyje nustatytos pareigos šalys savo susitarimu negali pakeisti ar
-panaikinti.
+2. Šio
+straipsnio 1 dalyje nustatytos pareigos šalys savo susitarimu negali pakeisti
+ar panaikinti.
 
 6.159 straipsnis. Sutarties elementai
 Sutarties
@@ -19367,8 +19380,8 @@ o įstatymų nustatytais atvejais – ir sutarties forma.
 būti dvišalės ir vienašalės; atlygintinės ir neatlygintinės; konsensualinės ir
 realinės; vienkartinio įvykdymo sutartys ir tęstinio vykdymo sutartys;
 vartojimo sutartys ir kitos.
-2. Pagal sudarymo
-būdą sutartys skirstomos į abipusėmis derybomis sudaromas sutartis ir
+2. Pagal
+sudarymo būdą sutartys skirstomos į abipusėmis derybomis sudaromas sutartis ir
 prisijungiant sudaromas sutartis.
 3. Pagal
 gaunamos naudos apibrėžtumą sutartys skirstomos į rizikos sutartis (jose
@@ -19413,9 +19426,9 @@ sudaroma pateikiant pasiūlymą (oferta) ir priimant pasiūlymą (akceptas) arba
 kitais šalių susitarimą pakankamai įrodančiais veiksmais.
 2. Kai šalys
 susitaria dėl visų esminių sutarties sąlygų, sutartis galioja, nors susitarimas
-dėl antraeilių sąlygų ir atidėtas. Kai šalys dėl antraeilių sutarties sąlygų nesusitaria,
-ginčas gali būti sprendžiamas teisme atsižvelgiant į sutarties pobūdį,
-dispozityviąsias teisės normas, papročius, teisingumo, protingumo bei
+dėl antraeilių sąlygų ir atidėtas. Kai šalys dėl antraeilių sutarties sąlygų
+nesusitaria, ginčas gali būti sprendžiamas teisme atsižvelgiant į sutarties
+pobūdį, dispozityviąsias teisės normas, papročius, teisingumo, protingumo bei
 sąžiningumo kriterijus.
 
 6.163 straipsnis. Šalių pareigos esant
@@ -19446,12 +19459,12 @@ nuostoliai tokiais atvejais yra tokio dydžio, kokia yra gauta nauda, išreikšt
 pinigais.
 
 6.165 straipsnis. Preliminarioji sutartis
-1.
-Preliminariąja sutartimi laikomas šalių susitarimas, pagal kurį jame aptartomis
-sąlygomis šalys įsipareigoja ateityje sudaryti kitą – pagrindinę – sutartį.
-2. Preliminarioji
-sutartis turi būti rašytinė. Formos reikalavimų nesilaikymas preliminariąją
-sutartį daro negaliojančią.
+1. Preliminariąja
+sutartimi laikomas šalių susitarimas, pagal kurį jame aptartomis sąlygomis
+šalys įsipareigoja ateityje sudaryti kitą – pagrindinę – sutartį.
+2.
+Preliminarioji sutartis turi būti rašytinė. Formos reikalavimų nesilaikymas
+preliminariąją sutartį daro negaliojančią.
 3.
 Preliminariojoje sutartyje šalys turi nurodyti terminą pagrindinei sutarčiai
 sudaryti. Jeigu šis terminas nenurodytas, pagrindinė sutartis turi būti
@@ -19531,9 +19544,8 @@ sukelia teisines pasekmes nuo to momento, kai jį gauna oferentas.
 3. Jeigu
 ofertoje numatyta galimybė ją akceptuoti nepranešant apie tai oferentui
 (tylėjimu ar konkliudentiniais veiksmais) arba tokia išvada darytina
-atsižvelgiant į egzistuojančius šalių santykius arba papročius, tai akceptas
-sukelia teisines pasekmes nuo atitinkamų akceptanto valią reiškiančių veiksmų
-atlikimo.
+atsižvelgiant į egzistuojančius šalių santykius arba papročius, tai akceptas sukelia
+teisines pasekmes nuo atitinkamų akceptanto valią reiškiančių veiksmų atlikimo.
 
 6.174 straipsnis. Akceptavimo terminas
 1. Oferta turi
@@ -19608,10 +19620,10 @@ nenumatyta ko kita.
 sudarymo vieta laikoma oferento gyvenamoji ar verslo vieta, jeigu įstatymuose
 ar sutartyje nenumatyta ko kita.
 3. Jeigu derybų
-metu viena iš šalių pareiškia, kad sutarties ji nelaikys sudaryta tol, kol
-nebus susitarta dėl tam tikrų sąlygų, arba tol, kol susitarimas nebus
-atitinkamai įformintas, sutartis laikoma nesudaryta tol, kol šalys dėl tų
-sąlygų nesusitaria arba savo susitarimo atitinkamai neįformina.
+metu viena iš šalių pareiškia, kad sutarties ji nelaikys sudaryta tol, kol nebus
+susitarta dėl tam tikrų sąlygų, arba tol, kol susitarimas nebus atitinkamai
+įformintas, sutartis laikoma nesudaryta tol, kol šalys dėl tų sąlygų
+nesusitaria arba savo susitarimo atitinkamai neįformina.
 4. Jeigu pagal
 įstatymus sutartis turi būti tam tikros formos, ji laikoma sudaryta nuo to
 momento, kai šalių susitarimas pareikštas įstatymų reikalaujama forma.
@@ -19659,10 +19671,10 @@ apie sutikimą su protokole nurodytomis sąlygomis arba apie atsisakymą tas
 sąlygas priimti. Kai nesutarimų protokolą gavusi šalis nesutinka su jo
 sąlygomis arba į jį per nustatytą terminą neatsako, nesutarimų protokolą
 išsiuntusi šalis turi teisę kreiptis į teismą dėl ginčo išsprendimo.
-4. Jeigu privalanti
-sudaryti sutartį šalis vengia tai padaryti, kita šalis turi teisę kreiptis į
-teismą ir prašyti įpareigoti šalį sutartį sudaryti bei atlyginti dėl vengimo
-patirtus nuostolius.
+4. Jeigu
+privalanti sudaryti sutartį šalis vengia tai padaryti, kita šalis turi teisę
+kreiptis į teismą ir prašyti įpareigoti šalį sutartį sudaryti bei atlyginti dėl
+vengimo patirtus nuostolius.
 5. Šio
 straipsnio 1, 2 ir 3 dalyse numatyti terminai taikomi, kai įstatymai arba šalių
 susitarimas nenustato kitokių terminų.
@@ -19731,10 +19743,10 @@ arba apriboja vartotojo teises, susijusias su pardavėju, paslaugų teikėju ar
 kita šalimi tuo atveju, kai pardavėjas ar paslaugų teikėjas visiškai ar iš
 dalies neįvykdo ar netinkamai įvykdo bet kokius sutartyje numatytus
 įsipareigojimus;
-3) numato, kad
-vartotojas privalo vykdyti sutarties sąlygas, o pardavėjo ar paslaugų teikėjo
-pareiga vykdyti šią sutartį priklauso nuo kitų sąlygų, ir jos įvykdomos tik
-paties pardavėjo ar paslaugų teikėjo valia;
+3) numato, kad vartotojas
+privalo vykdyti sutarties sąlygas, o pardavėjo ar paslaugų teikėjo pareiga
+vykdyti šią sutartį priklauso nuo kitų sąlygų, ir jos įvykdomos tik paties
+pardavėjo ar paslaugų teikėjo valia;
 4) suteikia
 teisę pardavėjui ar paslaugų teikėjui negrąžinti vartotojui iš šio gautų sumų,
 kai vartotojas nusprendžia nesudaryti sutarties ar jos nevykdyti, ir nenumato
@@ -19775,8 +19787,9 @@ vartotojo teisės atsisakyti sutarties, jeigu galutinė kaina yra didesnė už
 sutartyje nustatytąją. Ši nuostata netaikoma sutartims dėl vertybinių popierių,
 kitų finansinių dokumentų, taip pat daiktų perleidimo ir paslaugų teikimo, kai
 kaina yra susijusi su biržų kursų ar indeksų svyravimais ir jos nekontroliuoja
-pardavėjas ar paslaugų teikėjas, bei užsienio valiutos, kelionės čekių ar užsienio
-valiuta išreikštų tarptautinių pašto perlaidų pirkimo–pardavimo sutartims;
+pardavėjas ar paslaugų teikėjas, bei užsienio valiutos, kelionės čekių ar
+užsienio valiuta išreikštų tarptautinių pašto perlaidų pirkimo–pardavimo
+sutartims;
 13) suteikia
 teisę pardavėjui ar paslaugų teikėjui vienašališkai spręsti, ar pateikti
 daiktai arba suteiktos paslaugos atitinka sutarties reikalavimus;
@@ -19820,8 +19833,8 @@ suprantamai.
 sutarties rašytinė sąlyga turi būti išreikšta aiškiai ir suprantamai. Jei kyla
 abejonių dėl sutarties sąlygų, taikoma šio kodekso 6.193 straipsnio 4 dalyje
 nustatyta sutarčių aiškinimo taisyklė. Ši taisyklė nėra taikoma kolektyvinio
-vartotojų interesų gynimo atveju, kai siekiama parengtas standartines sutarčių
-sąlygas uždrausti tolesniam jų naudojimui.
+vartotojų interesų gynimo atveju, kai siekiama parengtas standartines sutarčių sąlygas
+uždrausti tolesniam jų naudojimui.
 7. Kai teismas sutarties
 sąlygą (sąlygas) pripažįsta nesąžininga, ji negalioja nuo sutarties sudarymo, o
 likusios sutarties sąlygos šalims lieka privalomos, jeigu tolesnis sutarties
@@ -19992,7 +20005,8 @@ kriterijais.
 6.199 straipsnis. Sutartis neapibrėžtam terminui
 Neapibrėžtam
 terminui sudarytą sutartį bet kuri šalis gali nutraukti apie tai per protingą
-terminą iš anksto įspėjusi kitą šalį, jeigu įstatymai ar sutartis nenumato ko kita.
+terminą iš anksto įspėjusi kitą šalį, jeigu įstatymai ar sutartis nenumato ko
+kita.
 
 XVI skyrius
 SUTARČIŲ
@@ -20039,8 +20053,8 @@ nustatytą terminą, o kai toks terminas nenustatytas, – per protingą termin�
 privalomas leidimas nepaisant šalies būtinų pastangų negaunamas, bet ir nėra
 atsisakyta jį išduoti, tai abi sutarties šalys turi teisę nutraukti sutartį.
 2. Jeigu
-privalomas leidimas susijęs tik su kai kuriomis sutarties sąlygomis, tai šio straipsnio
-1 dalis netaikoma, kai protinga palikti galioti sutarties sąlygas.
+privalomas leidimas susijęs tik su kai kuriomis sutarties sąlygomis, tai šio
+straipsnio 1 dalis netaikoma, kai protinga palikti galioti sutarties sąlygas.
 3. Atsisakymas
 išduoti sutarties galiojimui įtakos turintį leidimą daro sutartį negaliojančią.
 Kai atsisakymas išduoti leidimą daro negaliojančias tik kai kurias sutarties
@@ -20055,8 +20069,8 @@ privalo vykdyti sutartį atsižvelgiant į kitose šio straipsnio dalyse nustaty
 tvarką.
 2. Sutarties vykdymo
 suvaržymu laikomos aplinkybės, kurios iš esmės pakeičia sutartinių prievolių
-pusiausvyrą, t. y. arba iš esmės padidėja įvykdymo kaina, arba iš esmės sumažėja
-gaunamas įvykdymas, jeigu:
+pusiausvyrą, t. y. arba iš esmės padidėja įvykdymo kaina, arba iš esmės
+sumažėja gaunamas įvykdymas, jeigu:
 1) tos
 aplinkybės atsiranda arba nukentėjusiai šaliai tampa žinomos po sutarties
 sudarymo;
@@ -20187,10 +20201,10 @@ atleidžiama nuo atsakomybės tik tokiam laikotarpiui, kuris yra protingas
 atsižvelgiant į tos aplinkybės įtaką sutarties įvykdymui.
 3. Sutarties
 neįvykdžiusi šalis privalo pranešti kitai šaliai apie šio straipsnio 1 dalyje
-nurodytos aplinkybės atsiradimą bei jos įtaką sutarties įvykdymui. Jeigu šio pranešimo
-kita šalis negauna per protingą laiką po to, kai sutarties neįvykdžiusi šalis
-sužinojo ar turėjo sužinoti apie tą aplinkybę, tai pastaroji šalis privalo
-atlyginti dėl pranešimo negavimo atsiradusius nuostolius.
+nurodytos aplinkybės atsiradimą bei jos įtaką sutarties įvykdymui. Jeigu šio
+pranešimo kita šalis negauna per protingą laiką po to, kai sutarties
+neįvykdžiusi šalis sužinojo ar turėjo sužinoti apie tą aplinkybę, tai pastaroji
+šalis privalo atlyginti dėl pranešimo negavimo atsiradusius nuostolius.
 4. Šio
 straipsnio nuostatos neatima iš kitos šalies teisės nutraukti sutartį arba
 sustabdyti jos įvykdymą, arba reikalauti sumokėti palūkanas.
@@ -20227,10 +20241,9 @@ taisykles.
 1. Jeigu
 skolininkas nevykdo teismo sprendimo, įpareigojančio įvykdyti sutartinę
 prievolę natūra, teismas skiria skolininkui baudą.
-2. Baudos dydį
-teismas nustato atsižvelgdamas į konkrečias bylos aplinkybes. Bauda gali būti
-nurodyta konkrečia pinigų suma arba nustatyta procentais už kiekvieną praleistą
-dieną.
+2. Baudos dydį teismas
+nustato atsižvelgdamas į konkrečias bylos aplinkybes. Bauda gali būti nurodyta
+konkrečia pinigų suma arba nustatyta procentais už kiekvieną praleistą dieną.
 3. Bauda
 išieškoma kreditoriaus naudai. Baudos išieškojimas neatleidžia skolininko nuo
 pareigos atlyginti nuostolius.
@@ -20316,8 +20329,8 @@ nutraukimas nepanaikina teisės reikalauti atlyginti nuostolius, atsiradusius
 dėl sutarties neįvykdymo, bei netesybas.
 3. Sutarties
 nutraukimas neturi įtakos ginčų nagrinėjimo tvarką nustatančių sutarties sąlygų
-ir kitų sutarties sąlygų galiojimui, jeigu šios sąlygos pagal savo esmę lieka galioti
-ir po sutarties nutraukimo.
+ir kitų sutarties sąlygų galiojimui, jeigu šios sąlygos pagal savo esmę lieka
+galioti ir po sutarties nutraukimo.
 
 6.222 straipsnis. Restitucija
 1. Kai sutartis
@@ -20327,9 +20340,9 @@ ką buvo iš pastarosios gavusi. Kai grąžinimas natūra neįmanomas ar šalims
 nepriimtinas dėl sutarties dalyko pasikeitimo, atlyginama pagal to, kas buvo
 gauta, vertę pinigais, jeigu toks atlyginimas neprieštarauja protingumo,
 sąžiningumo ir teisingumo kriterijams.
-2. Jeigu sutarties
-vykdymas yra tęstinis ir dalus, tai galima reikalauti grąžinti tik tai, kas
-buvo gauta po sutarties nutraukimo.
+2. Jeigu
+sutarties vykdymas yra tęstinis ir dalus, tai galima reikalauti grąžinti tik
+tai, kas buvo gauta po sutarties nutraukimo.
 3. Restitucija
 neturi įtakos sąžiningų trečiųjų asmenų teisėms ir pareigoms, išskyrus šio
 kodekso nustatytas išimtis.
@@ -20354,8 +20367,8 @@ numatytais atvejais.
 
 6.224 straipsnis. Sutarties negaliojimas
 Sutartis gali būti
-pripažinta negaliojančia šio kodekso pirmosios knygos numatytais sandorių negaliojimo
-pagrindais, taip pat kitais įstatymų nustatytais pagrindais.
+pripažinta negaliojančia šio kodekso pirmosios knygos numatytais sandorių
+negaliojimo pagrindais, taip pat kitais įstatymų nustatytais pagrindais.
 
 6.225 straipsnis. Absoliutus ir santykinis sutarties
 negaliojimas
@@ -20408,9 +20421,10 @@ neinformuota, nepatyrusi, veikia neapdairiai, neturi derybų patirties, taip pat
 atsižvelgiant į sutarties prigimtį ir tikslą.
 2. Teisę
 atsisakyti sutarties ar atskiros jos sąlygos šio straipsnio 1 dalyje numatytais
-pagrindais turinčios šalies prašymu teismas turi teisę išnagrinėti sutartį ar atskirą
-jos sąlygą ir jas atitinkamai pakeisti, kad sutartis ar atskira jos sąlyga
-atitiktų sąžiningumo ir protingus sąžiningos verslo praktikos reikalavimus.
+pagrindais turinčios šalies prašymu teismas turi teisę išnagrinėti sutartį ar
+atskirą jos sąlygą ir jas atitinkamai pakeisti, kad sutartis ar atskira jos
+sąlyga atitiktų sąžiningumo ir protingus sąžiningos verslo praktikos
+reikalavimus.
 3. Teismas gali
 pakeisti sutartį ar atskiras jos sąlygas ir šalies, gavusios pranešimą apie
 sutarties atsisakymą, prašymu, jeigu ši šalis po pranešimo gavimo nedelsdama
@@ -20527,8 +20541,8 @@ asmeniui turi būti perduotos ir iš šio sandorio atsirandančios teisės.
 3. Jeigu
 sandorį kito asmens interesais reikalus tvarkęs asmuo sudarė savo vardu, tai
 pagal tokį sandorį tretiesiems asmenims atsako reikalus tvarkęs asmuo. Tačiau
-ši taisyklė neturi įtakos, kai įgyvendinamos reikalus tvarkiusio asmens ir
-trečiųjų asmenų teisės, susijusios su asmeniu, kurio reikalai buvo tvarkomi.
+ši taisyklė neturi įtakos, kai įgyvendinamos reikalus tvarkiusio asmens ir trečiųjų
+asmenų teisės, susijusios su asmeniu, kurio reikalai buvo tvarkomi.
 
 6.236 straipsnis. Tariamas kito asmens reikalų
 tvarkymas
@@ -20550,8 +20564,7 @@ asmeniui, kurio sąskaita tai buvo įgyta, išskyrus šio kodekso nustatytas
 išimtis.
 2. Šio
 straipsnio 1 dalyje nurodyta pareiga atsiranda, jeigu pagrindas, kuriuo įgytas
-turtas, išnyksta paskiau, išskyrus šio kodekso 6.241 straipsnyje numatytus
-atvejus.
+turtas, išnyksta paskiau, išskyrus šio kodekso 6.241 straipsnyje numatytus atvejus.
 3. Įgytas turtas
 turi būti grąžintas natūra, o jeigu jis žuvęs ar sužalotas, atlyginama pinigais
 jo tikroji vertė, buvusi turto įgijimo metu, ir nuostoliai, atsiradę dėl
@@ -20601,8 +20614,9 @@ netenka teisės, jeigu turintis teisę išreikalauti turtą asmuo šios teisės
 atsisako ir palieka turtą nepagrįstai jį gavusiam asmeniui.
 3. Be teisinio
 pagrindo gavęs turto ir neužtikrinęs jo priežiūros tiek, kiek ją būtų
-užtikrinęs protingas skolininkas, asmuo turi atlyginti už turto sumažėjimą, buvusį
-po to, kai tas asmuo sužinojo ar turėjo sužinoti, kad turtą privalo grąžinti.
+užtikrinęs protingas skolininkas, asmuo turi atlyginti už turto sumažėjimą,
+buvusį po to, kai tas asmuo sužinojo ar turėjo sužinoti, kad turtą privalo
+grąžinti.
 4. Kai to, kas
 buvo įgyta be teisinio pagrindo, neįmanoma grąžinti, turi būti grąžinama to,
 kas buvo įgyta ar atlikta, vertė, buvusi gavimo ar atlikimo metu, jeigu gavėjas
@@ -20644,8 +20658,9 @@ trečiajam asmeniui.
 pagrindo nesąžiningai praturtėjęs kito asmens sąskaita asmuo privalo atlyginti
 pastarajam tokio dydžio nuostolius, koks yra nepagrįstas praturtėjimas.
 2. Į
-praturtėjimo sumažėjimą, jeigu tai įvyko dėl priežasčių, už kurias nepagrįstai praturtėjęs
-asmuo neatsako, gali būti atsižvelgta ir atitinkamai sumažinta grąžintina suma.
+praturtėjimo sumažėjimą, jeigu tai įvyko dėl priežasčių, už kurias nepagrįstai
+praturtėjęs asmuo neatsako, gali būti atsižvelgta ir atitinkamai sumažinta
+grąžintina suma.
 3. Praturtėjimas
 nelaikomas nepagrįstu ir nesąžiningu, jeigu jis atsirado dėl tokio prievolės
 įvykdymo, kai nuostolių patyrusi prievolės šalis dėl savo pačios kaltės
@@ -20692,8 +20707,8 @@ loterijos ar kitokio žaidimo organizatorius atsisako juos surengti nurodytu
 laiku, tai loterijos ar kitokio žaidimo dalyviai turi teisę reikalauti iš
 organizatoriaus atlyginti dėl loterijos ar kitokio žaidimo panaikinimo ar
 surengimo termino perkėlimo patirtus realius nuostolius.
-4. Asmenims, kurie
-pagal loterijos ar kitokio žaidimo taisykles pripažįstami laimėtojais,
+4. Asmenims,
+kurie pagal loterijos ar kitokio žaidimo taisykles pripažįstami laimėtojais,
 organizatorius privalo išmokėti taisyklėse nustatyto dydžio ir formos (pinigais
 arba natūra) laimėjimą. Laimėjimas turi būti išmokėtas per taisyklėse nurodytą
 terminą, o jeigu toks terminas nenurodytas, – per mėnesį nuo loterijos ar
@@ -20732,8 +20747,8 @@ iki pareikšdamas reikalavimus asmeniui, kuris pagal įstatymus ar sutartį atsa
 (subsidiarioji atsakomybė), turi pagrindiniam skolininkui pareikšti reikalavimą
 dėl nuostolių atlyginimo. Jeigu pagrindinis skolininkas atsisakė atlyginti
 nuostolius arba kreditorius per protingą terminą iš skolininko negavo atsakymo
-į pareikštą reikalavimą, tai kreditorius gali pareikšti reikalavimą dėl nuostolių
-atlyginimo subsidiariai atsakingam skolininkui.
+į pareikštą reikalavimą, tai kreditorius gali pareikšti reikalavimą dėl
+nuostolių atlyginimo subsidiariai atsakingam skolininkui.
 6. Kreditorius
 neturi teisės reikalauti atlyginti nuostolius iš subsidiariai atsakingo
 skolininko, jeigu kreditorius savo reikalavimą gali patenkinti įskaitydamas
@@ -20741,16 +20756,16 @@ priešpriešinį pagrindinio skolininko reikalavimą. Subsidiariai atsakingas
 skolininkas, prieš atlygindamas kreditoriui nuostolius, privalo apie tai įspėti
 pagrindinį skolininką. Jeigu subsidiariai atsakingam skolininkui pareikštas
 ieškinys dėl nuostolių atlyginimo, tai jis turi patraukti dalyvauti byloje ir
-pagrindinį skolininką. Priešingu atveju pagrindinis skolininkas regresiniam
-subsidiaraus skolininko reikalavimui turi teisę pareikšti visus atsikirtimus,
-kuriuos jis būtų turėjęs teisę reikšti kreditoriui.
+pagrindinį skolininką. Priešingu atveju pagrindinis skolininkas regresiniam subsidiaraus
+skolininko reikalavimui turi teisę pareikšti visus atsikirtimus, kuriuos jis
+būtų turėjęs teisę reikšti kreditoriui.
 
 6.246 straipsnis. Neteisėti veiksmai
 1.Civilinė
-atsakomybė atsiranda neįvykdžius įstatymuose ar sutartyje nustatytos pareigos
-(neteisėtas neveikimas) arba atlikus veiksmus, kuriuos įstatymai ar sutartis
-draudžia atlikti (neteisėtas veikimas), arba pažeidus bendro pobūdžio pareigą
-elgtis atidžiai ir rūpestingai.
+atsakomybė atsiranda neįvykdžius įstatymuose ar sutartyje nustatytos pareigos (neteisėtas
+neveikimas) arba atlikus veiksmus, kuriuos įstatymai ar sutartis draudžia
+atlikti (neteisėtas veikimas), arba pažeidus bendro pobūdžio pareigą elgtis
+atidžiai ir rūpestingai.
 2. Įstatymai
 gali nustatyti, kad žalą privalo atlyginti asmuo, kuris tos žalos nepadarė, bet
 yra atsakingas už žalą padariusio asmens veiksmus (netiesioginė civilinė
@@ -20759,8 +20774,8 @@ atsakomybė).
 veiksmais padaryta žala turi būti atlyginama tik įstatymų nustatytais atvejais.
 
 6.247 straipsnis. Priežastinis ryšys
-Atlyginami tik
-tie nuostoliai, kurie susiję su veiksmais (veikimu, neveikimu), nulėmusiais
+Atlyginami tik tie
+nuostoliai, kurie susiję su veiksmais (veikimu, neveikimu), nulėmusiais
 skolininko civilinę atsakomybę tokiu būdu, kad nuostoliai pagal jų ir civilinės
 atsakomybės prigimtį gali būti laikomi skolininko veiksmų (veikimo, neveikimo)
 rezultatu.
@@ -20804,10 +20819,10 @@ išlaidos, skirtos žalos prevencijai ar jai sumažinti;
 išlaidos, susijusios su civilinės atsakomybės ir žalos įvertinimu;
 3) protingos
 išlaidos, susijusios su nuostolių išieškojimu ne teismo tvarka.
-5. Žala
-apskaičiuojama pagal kainas, galiojančias teismo sprendimo priėmimo dieną,
-jeigu įstatymai ar prievolės esmė nereikalauja taikyti kainų, buvusių žalos
-padarymo ar ieškinio pareiškimo dieną.
+5. Žala apskaičiuojama
+pagal kainas, galiojančias teismo sprendimo priėmimo dieną, jeigu įstatymai ar
+prievolės esmė nereikalauja taikyti kainų, buvusių žalos padarymo ar ieškinio
+pareiškimo dieną.
 6. Kai dėl to
 paties veiksmo atsirado ir žala, ir nauda nukentėjusiam asmeniui, tai gauta
 nauda nepažeidžiant protingumo, sąžiningumo ir teisingumo kriterijų gali būti
@@ -20840,11 +20855,11 @@ skolininko civilinė atsakomybė buvo ar turėjo būti privalomai apdrausta.
 
 6.252 straipsnis. Šalių susitarimai dėl
 civilinės atsakomybės netaikymo ar jos apribojimo
-1. Šalių
-susitarimas dėl civilinės atsakomybės už nuostolius (žalą), padarytus dėl
-skolininko tyčios ar didelio neatsargumo, netaikymo ar jos dydžio apribojimo
-negalioja. Draudžiama apriboti ar panaikinti civilinę atsakomybę už sveikatos
-sužalojimą, gyvybės atėmimą ar neturtinę žalą.
+1. Šalių susitarimas
+dėl civilinės atsakomybės už nuostolius (žalą), padarytus dėl skolininko tyčios
+ar didelio neatsargumo, netaikymo ar jos dydžio apribojimo negalioja.
+Draudžiama apriboti ar panaikinti civilinę atsakomybę už sveikatos sužalojimą,
+gyvybės atėmimą ar neturtinę žalą.
 2. Šalys savo
 susitarimu negali pakeisti imperatyviųjų teisės normų, nustatančių civilinę
 atsakomybę, jos formą ar dydį.
@@ -20858,7 +20873,8 @@ veiksmų, trečiojo asmens veiksmų, nukentėjusio asmens veiksmų, būtinojo
 reikalingumo, būtinosios ginties, savigynos.
 2. Nenugalima
 jėga yra neišvengiamos ir skolininko nekontroliuojamos bei nepašalinamos
-aplinkybės, kurios nebuvo ir negalėjo būti numatytos (šio kodekso 6.212 straipsnis).
+aplinkybės, kurios nebuvo ir negalėjo būti numatytos (šio kodekso 6.212
+straipsnis).
 3. Valstybės
 veiksmai – tai privalomi ir nenumatyti valstybės institucijų veiksmai (aktai),
 dėl kurių įvykdyti prievolę neįmanoma ir kurių šalys neturėjo teisės ginčyti.
@@ -20873,15 +20889,14 @@ nukentėjusio asmens sutikimas gali būti pagrindas atleisti nuo civilinės
 atsakomybės tik tuo atveju, kai toks sutikimas ir žalos padarymas
 neprieštarauja imperatyviosioms teisės normoms, viešajai tvarkai, gerai
 moralei, sąžiningumo, protingumo ir teisingumo kriterijams.
-6. Būtinasis
-reikalingumas – tai veiksmai, kuriais asmuo priverstas padaryti žalos dėl to,
-kad siekia pašalinti jam pačiam, kitiems asmenims ar jų teisėms, visuomenės ar
-valstybės interesams gresiantį pavojų, išvengdamas gresiančios didesnės žalos
-atsiradimo žalą patyrusiam ar kitam asmeniui, jeigu žalos padarymas tomis
-aplinkybėmis buvo vienintelis būdas išvengti didesnės žalos. Teismas,
-atsižvelgdamas į bylos aplinkybes bei sąžiningumo ir teisingumo kriterijus,
-gali įpareigoti atlyginti žalą asmenį, kurio interesais veikė žalą padaręs
-asmuo.
+6. Būtinasis reikalingumas
+– tai veiksmai, kuriais asmuo priverstas padaryti žalos dėl to, kad siekia
+pašalinti jam pačiam, kitiems asmenims ar jų teisėms, visuomenės ar valstybės
+interesams gresiantį pavojų, išvengdamas gresiančios didesnės žalos atsiradimo
+žalą patyrusiam ar kitam asmeniui, jeigu žalos padarymas tomis aplinkybėmis
+buvo vienintelis būdas išvengti didesnės žalos. Teismas, atsižvelgdamas į bylos
+aplinkybes bei sąžiningumo ir teisingumo kriterijus, gali įpareigoti atlyginti
+žalą asmenį, kurio interesais veikė žalą padaręs asmuo.
 7. Būtinoji
 gintis – tai veiksmai, kuriais siekiama gintis arba ginti kitą asmenį,
 nuosavybę, būsto neliečiamybę, kitas teises, visuomenės ar valstybės interesus
@@ -20956,9 +20971,9 @@ kaltoji šalis privalo sumokėti netesybas (baudą, delspinigius).
 2. Jeigu
 nustatytos netesybos, tai kreditorius negali reikalauti iš skolininko kartu ir
 netesybų, ir realiai įvykdyti prievolę, išskyrus atvejus, kai skolininkas
-praleidžia prievolės įvykdymo terminą. Kitokias taisykles numatantis šalių
-susitarimas negalioja. Kai pareiškiamas reikalavimas dėl nuostolių atlyginimo,
-netesybos įskaitomos į nuostolius.
+praleidžia prievolės įvykdymo terminą. Kitokias taisykles numatantis šalių susitarimas
+negalioja. Kai pareiškiamas reikalavimas dėl nuostolių atlyginimo, netesybos
+įskaitomos į nuostolius.
 3. Jeigu
 netesybos (bauda, delspinigiai) neprotingai didelės, taip pat jeigu skolininkas
 įvykdė dalį prievolės, teismas gali netesybas sumažinti, tačiau jos negali būti
@@ -20991,8 +21006,8 @@ skolininko atsakomybė atitinkamai gali būti sumažinta arba jis gali būti
 visiškai atleistas nuo atsakomybės.
 2. Šio
 straipsnio 1 dalies taisyklė taikoma ir tais atvejais, kai kreditorius tyčia ar
-dėl neatsargumo prisidėjo prie prievolės neįvykdymo ar dėl netinkamo jos įvykdymo
-padarytų nuostolių padidėjimo, taip pat kai kreditorius tyčia arba dėl
+dėl neatsargumo prisidėjo prie prievolės neįvykdymo ar dėl netinkamo jos
+įvykdymo padarytų nuostolių padidėjimo, taip pat kai kreditorius tyčia arba dėl
 neatsargumo nesiėmė priemonių nuostoliams sumažinti.
 3. Šiame
 straipsnyje nustatytos taisyklės atitinkamai taikomos ir tais atvejais, kai
@@ -21027,17 +21042,17 @@ teisę ir į jų atlyginimą.
 6.262 straipsnis. Kreditoriaus praleisto termino
 pasekmės
 1. Laikoma, kad
-kreditorius praleido įvykdymo terminą, jeigu jis atsisakė priimti skolininko pasiūlytą
-tinkamą prievolės įvykdymą ar neatliko veiksmų, iki kurių atlikimo skolininkas
-negalėjo įvykdyti savo prievolės.
+kreditorius praleido įvykdymo terminą, jeigu jis atsisakė priimti skolininko
+pasiūlytą tinkamą prievolės įvykdymą ar neatliko veiksmų, iki kurių atlikimo
+skolininkas negalėjo įvykdyti savo prievolės.
 2. Kai
 kreditorius praleidžia terminą, skolininkas įgyja teisę į dėl termino
 praleidimo padarytų nuostolių atlyginimą, jeigu kreditorius neįrodo, kad
 terminas praleistas ne dėl jo paties kaltės ar ne dėl tų asmenų, kurie pagal
 įstatymus ar kreditoriaus pavedimą buvo įpareigoti priimti įvykdymą, kaltės.
 3. Pagal
-piniginę prievolę skolininkas neprivalo mokėti palūkanų už kreditoriaus praleisto
-termino laiką.
+piniginę prievolę skolininkas neprivalo mokėti palūkanų už kreditoriaus
+praleisto termino laiką.
 
 Trečiasis skirsnis
 Deliktinė atsakomybė
@@ -21105,10 +21120,10 @@ veiksmų reikšmės ar jų valdyti, už padarytą žalą neatsako. Tačiau jis
 neatleidžiamas nuo atsakomybės, jeigu tokios būsenos pats tapo vartodamas
 alkoholinius gėrimus, narkotines ar psichotropines medžiagas arba kitokiu būdu.
 2. Jeigu žala
-buvo padaryta asmens sveikatai ar gyvybei, tai teismas, atsižvelgdamas į
-nukentėjusio asmens ir žalą padariusio asmens turtinę padėtį, sąžiningumo ir
-protingumo kriterijus bei kitas turinčias reikšmės bylai aplinkybes, gali
-priteisti visišką ar dalinį žalos atlyginimą iš žalą padariusio asmens.
+buvo padaryta asmens sveikatai ar gyvybei, tai teismas, atsižvelgdamas į nukentėjusio
+asmens ir žalą padariusio asmens turtinę padėtį, sąžiningumo ir protingumo
+kriterijus bei kitas turinčias reikšmės bylai aplinkybes, gali priteisti
+visišką ar dalinį žalos atlyginimą iš žalą padariusio asmens.
 3. Asmens,
 pripažinto ribotai veiksniu dėl piktnaudžiavimo alkoholiu arba narkotinėmis ar
 psichotropinėmis medžiagomis, padaryta žala atlyginama bendrais pagrindais.
@@ -21122,8 +21137,8 @@ būklę, tačiau nesiėmė priemonių, kad tas asmuo būtų pripažintas neveiks
 6.269 straipsnis. Dėl būtinosios ginties ar
 savigynos padaryta žala
 1. Asmuo,
-padaręs žalos teisėtai gindamasis ar gindamas kitą asmenį, neatsako už užpuolikui
-padarytą žalą.
+padaręs žalos teisėtai gindamasis ar gindamas kitą asmenį, neatsako už
+užpuolikui padarytą žalą.
 2. Nukentėjęs
 asmuo šio straipsnio 1 dalyje nurodytu atveju gali reikalauti žalos atlyginimo
 iš asmens, nuo kurio neteisėtų veiksmų buvo ginamasi.
@@ -21142,12 +21157,13 @@ valdantis šį šaltinį nuosavybės, patikėjimo teise ar kitokiu teisėtu pagr
 (panaudos, nuomos ar kitokios sutarties pagrindu, pagal įgaliojimą ir t. t.).
 3. Didesnio
 pavojaus šaltinio valdytojas už padarytą žalą neatsako, jeigu įrodo, kad
-galimybę valdyti didesnio pavojaus šaltinį jis prarado dėl kitų asmenų neteisėtų
-veiksmų. Šiuo atveju už padarytą žalą atsako asmuo ar asmenys, neteisėtai
-užvaldę didesnio pavojaus šaltinį. Jeigu dėl valdymo netekimo yra ir valdytojo
-kaltės, tai šis ir didesnio pavojaus šaltinį neteisėtai užvaldęs asmuo atsako
-solidariai. Atlyginęs žalą valdytojas įgyja regreso teisę reikalauti sumokėtų
-sumų iš neteisėtai didesnio pavojaus šaltinį užvaldžiusio asmens.
+galimybę valdyti didesnio pavojaus šaltinį jis prarado dėl kitų asmenų
+neteisėtų veiksmų. Šiuo atveju už padarytą žalą atsako asmuo ar asmenys,
+neteisėtai užvaldę didesnio pavojaus šaltinį. Jeigu dėl valdymo netekimo yra ir
+valdytojo kaltės, tai šis ir didesnio pavojaus šaltinį neteisėtai užvaldęs
+asmuo atsako solidariai. Atlyginęs žalą valdytojas įgyja regreso teisę
+reikalauti sumokėtų sumų iš neteisėtai didesnio pavojaus šaltinį užvaldžiusio
+asmens.
 4. Jeigu žala
 trečiajam asmeniu padaryta dėl kelių didesnio pavojaus šaltinių sąveikos, tai
 šių didesnio pavojaus šaltinių valdytojai atsako solidariai.
@@ -21183,9 +21199,9 @@ jų darbuotojai privalėjo veikti.
 6.272 straipsnis. Atsakomybė už žalą,
 atsiradusią dėl ikiteisminio tyrimo pareigūnų, prokuroro, teisėjo ir teismo
 neteisėtų veiksmų
-1. Žalą,
-atsiradusią dėl neteisėto nuteisimo, neteisėto suėmimo kardomosios priemonės
-taikymo tvarka, neteisėto sulaikymo, neteisėto procesinės prievartos priemonių
+1. Žalą, atsiradusią
+dėl neteisėto nuteisimo, neteisėto suėmimo kardomosios priemonės taikymo
+tvarka, neteisėto sulaikymo, neteisėto procesinės prievartos priemonių
 pritaikymo, neteisėto administracinės nuobaudos – arešto – paskyrimo, atlygina
 valstybė visiškai, nepaisant ikiteisminio tyrimo pareigūnų, prokuratūros
 pareigūnų ir teismo kaltės.
@@ -21211,8 +21227,8 @@ Vyriausybė arba jos įgaliota institucija.
 atstovauja savivaldybės institucija, dėl kurios neteisėtų veiksmų atsirado
 žala.
 
-6.274 straipsnis. Atsakomybė už žalą, atsiradusią
-dėl būtinojo reikalingumo
+6.274 straipsnis. Atsakomybė už žalą, atsiradusią dėl
+būtinojo reikalingumo
 Teismas,
 atsižvelgdamas į žalos atsiradimo aplinkybes ir kitas aplinkybes, numatytas šio
 kodekso 6.253 straipsnio 6 dalyje, gali įpareigoti asmenį, kurio interesais
@@ -21233,7 +21249,8 @@ kaltės.
 6.276 straipsnis. Atsakomybė už
 nepilnamečio nuo keturiolikos iki aštuoniolikos metų padarytą žalą
 1. Nepilnametis
-nuo keturiolikos iki aštuoniolikos metų už savo padarytą žalą atsako bendrais pagrindais.
+nuo keturiolikos iki aštuoniolikos metų už savo padarytą žalą atsako bendrais
+pagrindais.
 2. Tais
 atvejais, kai nepilnametis nuo keturiolikos iki aštuoniolikos metų neturi turto
 ar uždarbio, kurio pakaktų jo padarytai žalai atlyginti, atitinkamą žalos dalį
@@ -21254,8 +21271,8 @@ atsako bendrais pagrindais, jeigu nepilnamečių vaikų veiksmai yra netinkamo
 tėvų valdžios įgyvendinimo pasekmė, išskyrus atvejus, kai nepilnamečiui yra
 paskirtas globėjas ar rūpintojas.
 
-6.278 straipsnis. Atsakomybė už
-pripažinto neveiksniu fizinio asmens padarytą žalą
+6.278 straipsnis. Atsakomybė už pripažinto
+neveiksniu fizinio asmens padarytą žalą
 1. Už pripažinto
 neveiksniu fizinio asmens padarytą žalą atsako jo globėjas arba jį prižiūrėti
 privalanti institucija, jeigu neįrodo, kad žala atsirado ne dėl jų kaltės.
@@ -21373,14 +21390,13 @@ atveju
 1. Jeigu fizinis
 asmuo, kuriam nėra suėję keturiolikos metų ir kuris neturi savarankiškų pajamų,
 suluošintas arba kitaip sužalota jo sveikata, tai atsakingas už žalą asmuo
-privalo atlyginti išlaidas, susijusias su nukentėjusio asmens sveikatos sužalojimu,
-ir neturtinę žalą.
+privalo atlyginti išlaidas, susijusias su nukentėjusio asmens sveikatos
+sužalojimu, ir neturtinę žalą.
 2. Kai
 nukentėjusiam asmeniui sueina keturiolika metų, atsakingas už žalą asmuo taip
 pat privalo atlyginti jam žalą, susijusią su darbingumo netekimu ar sumažėjimu,
 atsižvelgiant į iki sužalojimo nepilnamečio turėtus sugebėjimus, jo tėvų bei
-žalą padariusio asmens turtinę padėtį ir kitas bylai turinčias reikšmės
-aplinkybes.
+žalą padariusio asmens turtinę padėtį ir kitas bylai turinčias reikšmės aplinkybes.
 3. Jeigu fizinis
 asmuo, kuriam nėra suėję keturiolikos metų, sveikatos sužalojimo metu turėjo
 savarankiškų pajamų, tai jam turi būti atlyginama tokio dydžio žala, kiek
@@ -21395,8 +21411,8 @@ sveikatos sužalojimo paskiau sumažėjo palyginti su tuo darbingumu, kuris jam
 buvo likęs tuo metu, kai priteistas žalos atlyginimas, išskyrus atvejus, kai
 žala buvo atlyginta priteisiant konkrečią vienkartinę pinigų sumą.
 
-6.287 straipsnis. Atlyginimo dydžio
-pakeitimas asmenų, iš kurių priteistas žalos atlyginimas, reikalavimu
+6.287 straipsnis. Atlyginimo dydžio pakeitimas
+asmenų, iš kurių priteistas žalos atlyginimas, reikalavimu
 Asmuo, iš kurio
 priteistas dėl suluošinimo ar kitokio sveikatos sužalojimo atsiradusios žalos
 atlyginimas, turi teisę reikalauti atitinkamai sumažinti priteistą atlyginimą,
@@ -21435,8 +21451,7 @@ atėmimo atsiradusią žalą juridinis asmuo likviduojamas, žalos atlyginimo su
 kaupiamos įstatymų nustatyta tvarka išieškant konkrečią sumą iš karto arba
 sudarant draudimo sutartį.
 
-6.290 straipsnis. Socialinio draudimo išmokų
-įskaitymas
+6.290 straipsnis. Socialinio draudimo išmokų įskaitymas
 1. Socialinio
 draudimo išmokos, mokamos sveikatos sužalojimo ar gyvybės atėmimo atvejais, yra
 įskaitomos į atlygintinos žalos dydį.
@@ -21542,8 +21557,8 @@ bylos aplinkybes.
 6.298 straipsnis. Atleidimas nuo atsakomybės
 1. Gamintojas
 atleidžiamas nuo atsakomybės, jeigu įrodo, kad:
-1) ne jis
-išleido produktą į apyvartą;
+1) ne jis išleido
+produktą į apyvartą;
 2) atsižvelgiant
 į aplinkybes, yra pagrindas manyti, kad produktas išleidimo į apyvartą metu
 nebuvo netinkamos kokybės arba kad kokybė pablogėjo vėliau;
@@ -21754,8 +21769,8 @@ daiktą
 1. Asmuo, kuriam pavesta
 parduoti kito asmens daiktą, neturi teisės to daikto pirkti nei tiesiogiai, nei
 per tarpininkus, išskyrus įstatymų nustatytas išimtis. Šis draudimas taikomas
-ir asmeniui, administruojančiam kito asmens turtą pagal šio kodekso ketvirtosios
-knygos nuostatas.
+ir asmeniui, administruojančiam kito asmens turtą pagal šio kodekso
+ketvirtosios knygos nuostatas.
 2. Asmuo, administruojantis
 kito asmens turtą, neturi teisės parduoti savo turto, jeigu šio turto kaina
 apmokama iš jo administruojamo turto.
@@ -21886,10 +21901,10 @@ kurią daiktai faktiškai perduodami pirkėjui arba jam grąžinama sumokėta ka
 straipsnis. Daiktų draudimas
 1. Pirkimo-pardavimo
 sutartis gali nustatyti pardavėjo arba pirkėjo pareigą apdrausti daiktus.
-2. Jeigu apdrausti
-daiktus privalanti sutarties šalis šios pareigos nevykdo, kita šalis turi teisę
-apdrausti daiktus ir pareikalauti atlyginti jų draudimo išlaidas arba
-atsisakyti vykdyti sutartį.
+2. Jeigu
+apdrausti daiktus privalanti sutarties šalis šios pareigos nevykdo, kita šalis
+turi teisę apdrausti daiktus ir pareikalauti atlyginti jų draudimo išlaidas
+arba atsisakyti vykdyti sutartį.
 
 Antrasis skirsnis
 Bendrosios pardavėjo pareigos ir teisės
@@ -21910,8 +21925,8 @@ priklausiniais ir priedais tokios būklės, kokia buvo pirkimo–pardavimo
 sutarties sudarymo metu.
 4. Laikoma, kad
 pardavėjo pareiga perduoti daiktus įvykdyta, kai pardavėjas perduoda daiktus
-pirkėjui valdyti arba sutinka, kad pirkėjas pradėtų daiktus valdyti, ir pašalintos
-bet kokios pirkėjo valdymo teisės kliūtys.
+pirkėjui valdyti arba sutinka, kad pirkėjas pradėtų daiktus valdyti, ir
+pašalintos bet kokios pirkėjo valdymo teisės kliūtys.
 5. Daiktų
 perdavimo išlaidos tenka pardavėjui, jeigu sutartis nenumato ko kita.
 6. Jeigu pirkimo-pardavimo
@@ -21933,10 +21948,10 @@ perdavimu laikoma:
 pirkimo–pardavimo sutartis numato daiktų gabenimą, – daiktų įteikimas pirmam
 vežėjui, kad šis juos perduotų pirkėjui, jeigu sutartyje nenumatyta ko kita;
 2) kai šios
-dalies 1 punkte nenurodytais atvejais daiktus reikia paimti iš tam tikrų
-atsargų arba pagaminti ir šalys sutarties sudarymo metu apie tai žinojo, –
-daiktų pateikimas pirkėjui ar jo nurodytam asmeniui disponuoti daiktų atsargų
-buvimo arba gaminimo vietoje;
+dalies 1 punkte nenurodytais atvejais daiktus reikia paimti iš tam tikrų atsargų
+arba pagaminti ir šalys sutarties sudarymo metu apie tai žinojo, – daiktų
+pateikimas pirkėjui ar jo nurodytam asmeniui disponuoti daiktų atsargų buvimo
+arba gaminimo vietoje;
 3) šios dalies 1
 ir 2 punktuose nenurodytais atvejais – daiktų pateikimas pirkėjui toje vietoje,
 kurioje sutarties sudarymo metu buvo pardavėjo verslo ar gyvenamoji vieta arba
@@ -21965,16 +21980,16 @@ kita nenumatyta pirkimo–pardavimo sutartyje, daiktų atsitiktinio žuvimo ar j
 sugedimo rizika pereina pirkėjui nuo to momento, nuo kurio pagal įstatymus ar
 sutartį pardavėjas laikomas tinkamai įvykdžiusiu savo pareigą perduoti daiktus,
 neatsižvelgiant į nuosavybės teisės perėjimo momentą.
-2. Daiktų,
-parduotų juos gabenant, atsitiktinio žuvimo ar sugedimo rizika pereina pirkėjui
-nuo pirkimo–pardavimo sutarties sudarymo, jeigu sutartis ar prekybos papročiai
+2. Daiktų, parduotų
+juos gabenant, atsitiktinio žuvimo ar sugedimo rizika pereina pirkėjui nuo
+pirkimo–pardavimo sutarties sudarymo, jeigu sutartis ar prekybos papročiai
 nenumato ko kita.
 3. Sutarties
 sąlyga, kad daiktų atsitiktinio žuvimo ar sugedimo rizika pereina pirkėjui nuo
 daiktų perdavimo pirmam vežėjui, pirkėjo reikalavimu gali būti pripažinta
-negaliojančia, jeigu pirkimo–pardavimo sutarties sudarymo metu pardavėjas žinojo
-ar turėjo žinoti, kad daiktai prarasti ar sugedę, tačiau apie tai pirkėjui
-nepranešė.
+negaliojančia, jeigu pirkimo–pardavimo sutarties sudarymo metu pardavėjas
+žinojo ar turėjo žinoti, kad daiktai prarasti ar sugedę, tačiau apie tai
+pirkėjui nepranešė.
 4. Jeigu daiktas
 po jo perdavimo žuvo ar sugedo ne dėl pardavėjo kaltės, pirkėjas privalo
 sumokėti kainą pardavėjui. Ši taisyklė taikoma ir tais atvejais, kai pardavėjas
@@ -21986,8 +22001,8 @@ daiktų ar kitaip pažeidžia sutartį, jų atsitiktinio žuvimo ar sugedimo riz
 pereina pirkėjui nuo to momento, kai pardavėjas konkrečiai įvardija
 (individualizuoja) daiktus ir apie tai praneša pirkėjui.
 6. Jeigu
-pirkėjas pareiškia pagrįstą ieškinį dėl sutarties pripažinimo negaliojančia arba
-daikto pakeitimo, tai daiktų atsitiktinio žuvimo ar sugedimo rizika tenka
+pirkėjas pareiškia pagrįstą ieškinį dėl sutarties pripažinimo negaliojančia
+arba daikto pakeitimo, tai daiktų atsitiktinio žuvimo ar sugedimo rizika tenka
 pardavėjui.
 7. Jeigu daiktų
 atsitiktinio žuvimo ar sugedimo rizika tenka pardavėjui ir po jų perdavimo
@@ -22017,8 +22032,8 @@ daikto pardavėjas privalo patvirtinti pirkėjui, kad nėra jokių viešosios te
 pažeidimų ar apribojimų, kurie galėtų turėti įtakos pirkėjo nuosavybės teisei į
 tą daiktą.
 5. Tais
-atvejais, kai pardavėjas tinkamai pranešė pirkėjui apie trečiųjų asmenų teises į
-perduodamus daiktus ar šių teisių suvaržymą sutarties sudarymo metu, taip pat
+atvejais, kai pardavėjas tinkamai pranešė pirkėjui apie trečiųjų asmenų teises
+į perduodamus daiktus ar šių teisių suvaržymą sutarties sudarymo metu, taip pat
 kai trečiųjų asmenų teisės ar jų suvaržymas buvo įregistruoti viešame registre,
 pirkėjas negali remtis aplinkybe, kad pardavėjas pažeidė savo pareigas.
 6. Kai
@@ -22032,8 +22047,7 @@ pareigos, kai trečiasis asmuo pareiškia ieškinį dėl daikto paėmimo
 1. Jeigu
 trečiasis asmuo iki pirkimo–pardavimo sutarties įvykdymo atsiradusiu pagrindu
 pareiškia pirkėjui ieškinį dėl daikto paėmimo, tai pirkėjas privalo patraukti
-pardavėją dalyvauti byloje, o pardavėjas privalo įstoti į tą bylą pirkėjo
-pusėje.
+pardavėją dalyvauti byloje, o pardavėjas privalo įstoti į tą bylą pirkėjo pusėje.
 2. Kai pirkėjas
 nepatraukia pardavėjo dalyvauti byloje, pardavėjas atleidžiamas nuo atsakomybės
 pirkėjui, jeigu įrodo, kad dalyvaudamas byloje jis būtų galėjęs užkirsti kelią
@@ -22042,8 +22056,8 @@ parduoto daikto paėmimui iš pirkėjo.
 kuris buvo pirkėjo patrauktas dalyvauti byloje, bet joje nedalyvavo, netenka
 teisės įrodinėti, kad pirkėjas netinkamai atliko procesinius veiksmus.
 
-6.323 straipsnis. Pardavėjo atsakomybė, kai
-parduotas daiktas atiteisiamas iš pirkėjo
+6.323 straipsnis. Pardavėjo atsakomybė,
+kai parduotas daiktas atiteisiamas iš pirkėjo
 1. Kai parduotą
 daiktą teismas dėl pagrindų, atsiradusių iki sutarties įvykdymo, atiteisia iš
 pirkėjo, tai pardavėjas privalo pirkėjui grąžinti sumokėtą kainą ir atlyginti
@@ -22093,8 +22107,8 @@ daiktų kokybė, kiekis ir kiti kriterijai turi atitikti sutarties sąlygas, o
 jeigu sutartyje nėra nurodymų, – įprastus reikalavimus.
 2. Pardavėjas
 neatsako pagal šio straipsnio 1 dalies reikalavimus už bet kokį daiktų
-neatitikimą, jeigu sutarties sudarymo metu pirkėjas žinojo arba negalėjo
-nežinoti apie tokį neatitikimą.
+neatitikimą, jeigu sutarties sudarymo metu pirkėjas žinojo arba negalėjo nežinoti
+apie tokį neatitikimą.
 3. Pardavėjas
 pagal sutartį ir šį kodeksą atsako už bet kokį neatitikimą, kuris buvo
 nuosavybės teisės perėjimo pirkėjui momentu, net jeigu tas neatitikimas
@@ -22137,11 +22151,11 @@ perduotinų daiktų kiekio, laikoma, kad sutartis nesudaryta.
 6.330 straipsnis. Sutarties sąlygos dėl
 daiktų kiekio pažeidimo teisinės pasekmės
 1. Kai
-pardavėjas, pažeisdamas sutartį, perduoda pirkėjui mažesnį, negu nurodyta
-pirkimo–pardavimo sutartyje, daiktų kiekį, pirkėjas turi teisę, jeigu kas kita
-nenumatyta sutartyje, arba reikalauti perduoti jam trūkstamus daiktus, arba
-atsisakyti priimti daiktus ir sumokėti kainą, o jei kaina jau sumokėta, –
-reikalauti ją grąžinti ir atlyginti nuostolius.
+pardavėjas, pažeisdamas sutartį, perduoda pirkėjui mažesnį, negu nurodyta pirkimo–pardavimo
+sutartyje, daiktų kiekį, pirkėjas turi teisę, jeigu kas kita nenumatyta
+sutartyje, arba reikalauti perduoti jam trūkstamus daiktus, arba atsisakyti
+priimti daiktus ir sumokėti kainą, o jei kaina jau sumokėta, – reikalauti ją
+grąžinti ir atlyginti nuostolius.
 2. Jeigu
 pardavėjas perduoda pirkėjui daugiau, negu sutartyje nurodyta, daiktų, pirkėjas
 privalo apie tai pranešti pardavėjui per įstatymuose ar sutartyje numatytą
@@ -22179,8 +22193,8 @@ jei sutartis nenumato ko kita.
 pardavėjas kartu perduoda pirkėjui ir daiktus, kurie atitinka asortimentą, ir
 daiktų, kurie neatitinka asortimento, pirkėjas savo pasirinkimu turi teisę:
 1) priimti
-asortimentą atitinkančius daiktus ir atsisakyti priimti asortimento neatitinkančius
-daiktus;
+asortimentą atitinkančius daiktus ir atsisakyti priimti asortimento
+neatitinkančius daiktus;
 2) atsisakyti
 priimti visus daiktus;
 3) pareikalauti
@@ -22220,17 +22234,17 @@ apie tuos trūkumus žinodamas, arba apskritai nebūtų to daikto pirkęs, arba
 nebūtų už jį tiek mokėjęs. Tačiau pardavėjas neprivalo garantuoti, kad nėra
 paslėptų trūkumų, jeigu apie juos pirkėjas žino arba jie yra tiek akivaizdūs,
 kad bet koks atidus pirkėjas būtų juos pastebėjęs be jokio specialaus tyrimo.
-3. Kai pardavėjas
-garantuoja daiktų kokybę, jis atsako už daiktų trūkumus, jeigu neįrodo, kad šie
-atsirado po daiktų perdavimo pirkėjui dėl to, kad pirkėjas pažeidė daikto
-naudojimo ar saugojimo taisykles, arba dėl trečiųjų asmenų kaltės ar
-nenugalimos jėgos.
-4. Jeigu daiktų
-kokybė sutartyje neaptarta, pardavėjas privalo perduoti pirkėjui tokios kokybės
-daiktus, kad juos būtų galima naudoti tam, kam jie paprastai naudojami. Tačiau
-jeigu sutarties sudarymo metu pirkėjas pranešė pardavėjui apie konkretų tikslą,
-kuriam jis perka daiktus, tai pardavėjas privalo perduoti pirkėjui tokios
-kokybės daiktus, kad jie tiktų tam konkrečiam tikslui.
+3. Kai
+pardavėjas garantuoja daiktų kokybę, jis atsako už daiktų trūkumus, jeigu
+neįrodo, kad šie atsirado po daiktų perdavimo pirkėjui dėl to, kad pirkėjas
+pažeidė daikto naudojimo ar saugojimo taisykles, arba dėl trečiųjų asmenų
+kaltės ar nenugalimos jėgos.
+4. Jeigu
+daiktų kokybė sutartyje neaptarta, pardavėjas privalo perduoti pirkėjui tokios
+kokybės daiktus, kad juos būtų galima naudoti tam, kam jie paprastai naudojami.
+Tačiau jeigu sutarties sudarymo metu pirkėjas pranešė pardavėjui apie konkretų
+tikslą, kuriam jis perka daiktus, tai pardavėjas privalo perduoti pirkėjui
+tokios kokybės daiktus, kad jie tiktų tam konkrečiam tikslui.
 5. Kai sutartis
 sudaryta pagal pavyzdį, modelį ar aprašymą, pardavėjas privalo perduoti
 pirkėjui daiktus, kurie atitinka pavyzdį, modelį ar aprašymą, išskyrus
@@ -22253,8 +22267,8 @@ parduodamos paveldėjimo teisės nenurodant konkretaus turto, pardavėjas prival
 garantuoti tik tai, kad jis yra įpėdinis.
 10. Šio
 straipsnio 2 dalyje numatytą daikto kokybės garantiją taip pat privalo duoti
-daiktų gamintojas, platintojas, tiekėjas, importuotojas ar bet koks kitas asmuo,
-savo vardu skirstantis daiktus.
+daiktų gamintojas, platintojas, tiekėjas, importuotojas ar bet koks kitas
+asmuo, savo vardu skirstantis daiktus.
 
 6.334
 straipsnis. Netinkamos kokybės daiktą nusipirkusio pirkėjo teisės
@@ -22370,8 +22384,8 @@ komplektuojamajai detalei taikomas trumpesnis negu pagrindinio gaminio kokybės
 garantijos terminas, tai reikalavimas dėl komplektuojamosios detalės trūkumų
 gali būti pareikštas per pagrindinio gaminio kokybės garantijos terminą. Jeigu
 komplektuojamajai detalei taikomas ilgesnis negu pagrindinio gaminio kokybės
-garantijos terminas, tai reikalavimas dėl komplektuojamosios detalės trūkumų,
-kurie pastebėti per garantijos terminą, gali būti pareikštas nepaisant to, kad
+garantijos terminas, tai reikalavimas dėl komplektuojamosios detalės trūkumų, kurie
+pastebėti per garantijos terminą, gali būti pareikštas nepaisant to, kad
 pagrindinio gaminio kokybės garantijos terminas pasibaigęs.
 4. Reikalavimus
 dėl daikto, kuriam nustatytas tinkamumo naudoti terminas, trūkumų pirkėjas gali
@@ -22397,9 +22411,9 @@ reiškiamus reikalavimus.
 straipsnis. Daiktų komplektas
 1. Jeigu
 pirkimo–pardavimo sutartis numato pardavėjo pareigą perduoti pirkėjui tam tikrą
-daiktų rinkinį, sudarantį komplektą (daiktų komplektas), laikoma, kad
-pardavėjas įvykdė savo prievolę tik tais atvejais, kai jis perduoda visus
-daiktus, įeinančius į komplektą.
+daiktų rinkinį, sudarantį komplektą (daiktų komplektas), laikoma, kad pardavėjas
+įvykdė savo prievolę tik tais atvejais, kai jis perduoda visus daiktus,
+įeinančius į komplektą.
 2. Pardavėjas
 privalo perduoti pirkėjui visus daiktus, įeinančias į komplektą, vienu metu,
 jeigu pagal sutartį ar prievolės pobūdį sutartis negali būti vykdoma kitaip.
@@ -22430,8 +22444,8 @@ atvejus, kai pagal sutartį ar prievolės pobūdį jų negalima taikyti.
 straipsnis. Daiktų tara ir pakuotė
 1. Jeigu ko kita
 nenumato sutartis ar nelemia prievolės prigimtis, pardavėjas privalo perduoti
-pirkėjui daiktus taroje ir supakuotus, išskyrus atvejus, kai daiktų dėl jų
-pobūdžio nereikia perduoti taroje ar supakuotų.
+pirkėjui daiktus taroje ir supakuotus, išskyrus atvejus, kai daiktų dėl jų pobūdžio
+nereikia perduoti taroje ar supakuotų.
 2. Kai sutartis
 nenumato reikalavimų dėl daiktų taros ir pakuotės, perduodami daiktai turi būti
 supakuoti taip, kaip tokiems daiktams įprasta, o jei tara ar pakuotė gali būti
@@ -22449,8 +22463,8 @@ taros ir pakuotės pažeidimo teisinės pasekmės
 pardavėjas pažeidžia savo pareigą ir perduoda pirkėjui daiktus nesupakuotus ar
 be taros arba netinkamai supakuotus ar netinkamoje taroje, tai pirkėjas turi
 atsisakyti juos priimti ir reikalauti, kad pardavėjas daiktus supakuotų ar
-pateiktų juos taroje arba pateiktų pakuotę ar tarą, jeigu ko kita nenumato
-sutartis arba nelemia prievolės ir prekių pobūdis.
+pateiktų juos taroje arba pateiktų pakuotę ar tarą, jeigu ko kita nenumato sutartis
+arba nelemia prievolės ir prekių pobūdis.
 2. Šio
 straipsnio 1 dalyje nurodytais atvejais pirkėjas vietoj šio straipsnio 1 dalyje
 nustatytų reikalavimų gali pareikšti pardavėjui šio kodekso 6.334 straipsnyje
@@ -22461,9 +22475,9 @@ Bendrosios pirkėjo pareigos ir teisės
 
 6.344
 straipsnis. Pirkėjo pareiga sumokėti kainą ir kitas išlaidas
-1. Pirkėjas privalo sumokėti
-daiktų kainą per sutartyje ar įstatymuose nustatytus terminus ir nustatytoje
-vietoje.
+1. Pirkėjas privalo
+sumokėti daiktų kainą per sutartyje ar įstatymuose nustatytus terminus ir
+nustatytoje vietoje.
 2. Už pavėlavimą sumokėti
 kainą pirkėjas privalo mokėti palūkanas, kurios pradedamos skaičiuoti nuo
 daikto perdavimo ar šalių sutarto termino, jeigu sutartis ar įstatymai nenumato
@@ -22639,8 +22653,8 @@ vieneto kaina gali būti nenurodoma:
 daiktų, kurių kaina nepriklauso nuo jų svorio ar tūrio;
 2)
 jeigu ji sutampa su pardavimo kaina;
-3) daiktams ar daiktų
-grupėms, kurių sąrašą tvirtina Vyriausybė ar jos įgaliota institucija.
+3) daiktams ar daiktų grupėms,
+kurių sąrašą tvirtina Vyriausybė ar jos įgaliota institucija.
 5. Daiktams, kurie nėra
 supakuoti ir kurių kiekis nustatomas vartotojo akivaizdoje, turi būti nurodyta
 tik daikto standartinio vieneto kaina.
@@ -22673,8 +22687,8 @@ ar jos įgaliota institucija.
 6.354
 straipsnis. Sutarties sudarymo išlaidos
 Vartojimo
-pirkimo–pardavimo sutarties sudarymo išlaidos tenka pirkėjui tik tuo atveju, jeigu
-sutarties sudarymo metu pardavėjas jas specialiai ir atskirai aptarė arba
+pirkimo–pardavimo sutarties sudarymo išlaidos tenka pirkėjui tik tuo atveju,
+jeigu sutarties sudarymo metu pardavėjas jas specialiai ir atskirai aptarė arba
 nurodė jų apskaičiavimo kriterijus.
 
 6.355 straipsnis. Daiktų pardavimas su
@@ -22721,9 +22735,8 @@ prekybai skirtose patalpose taisykles tvirtina Vyriausybė ar jos įgaliota
 institucija.
 3. Šis straipsnis
 netaikomas sutartims:
-1) dėl maisto produktų ar
-kitų kasdieniam vartojimui skirtų daiktų pirkimo–pardavimo ir (arba)
-pristatymo;
+1) dėl maisto produktų ar kitų
+kasdieniam vartojimui skirtų daiktų pirkimo–pardavimo ir (arba) pristatymo;
 2) dėl daiktų
 pirkimo–pardavimo ar paslaugų teikimo, kai pardavėjas ar paslaugų teikėjas
 atvyksta pagal aiškiai pareikštą vartotojo prašymą, išskyrus atveju, jeigu
@@ -22738,8 +22751,8 @@ turi mokėti ne daugiau kaip du šimtus litų;
 6) kai buvo
 sudaryta notarinės formos sutartis.
 4. Pardavėjas, parduodamas
-daiktą ne prekybai skirtose patalpose, privalo įteikti pirkėjui dokumentą, kuriame
-turi būti nurodyta:
+daiktą ne prekybai skirtose patalpose, privalo įteikti pirkėjui dokumentą,
+kuriame turi būti nurodyta:
 1) dokumento įteikimo
 vartotojui data;
 2) daikto pavadinimas;
@@ -22776,16 +22789,16 @@ nepasibaigus šio straipsnio 6 dalyje nurodytam terminui.
 9. Pardavėjas, gavęs šio
 straipsnio 6 dalyje numatytą pranešimą apie sutarties nutraukimą, per
 penkiolika dienų privalo atsiimti pirkėjo grąžintą daiktą ir grąžinti pirkėjui
-už daiktą sumokėtą pinigų sumą. Šalys savo prievoles šiuo atveju privalo
-įvykdyti kartu.
+už daiktą sumokėtą pinigų sumą. Šalys savo prievoles šiuo atveju privalo įvykdyti
+kartu.
 10. Jeigu
 pirkėjas šio straipsnio 6 dalyje numatyta tvarka atsisakė sutarties, bet
 daiktas negali būti grąžintas, nes jis žuvo ar sugedo dėl pirkėjo kaltės, tai
-pirkėjas turi grąžinti jo vertę ar vertės sumažėjimą. Kai pažeidžiant šio
-straipsnio 4 dalies reikalavimus pirkėjui nebuvo tinkamai pranešta apie jo
-teisę atsisakyti sutarties, pirkėjas privalo grąžinti žuvusio ar sugadinto
-daikto vertę arba jos sumažėjimą tik tuo atveju, jeigu jis nebuvo tiek
-rūpestingas, koks būtų buvęs rūpestingas turto saugotojas.
+pirkėjas turi grąžinti jo vertę ar vertės sumažėjimą. Kai pažeidžiant šio straipsnio
+4 dalies reikalavimus pirkėjui nebuvo tinkamai pranešta apie jo teisę
+atsisakyti sutarties, pirkėjas privalo grąžinti žuvusio ar sugadinto daikto
+vertę arba jos sumažėjimą tik tuo atveju, jeigu jis nebuvo tiek rūpestingas,
+koks būtų buvęs rūpestingas turto saugotojas.
 11. Už daikto
 naudojimą bei kitas paslaugas, suteiktas iki teisės atsisakyti sutarties
 įgyvendinimo momento, pirkėjas turi sumokėti pagal jų vertę. Tačiau pirkėjas
@@ -22841,8 +22854,8 @@ draudžiama vienašališkai didinti daikto kainą po sutarties sudarymo. Jeigu
 pardavėjas po sutarties sudarymo vienašališkai padidina kainą, tai pirkėjas
 turi teisę atsisakyti sutarties raštu apie tai pranešdamas pardavėjui, išskyrus
 atvejus, kai sutartis numato, kad daiktai bus perduoti pirkėjui praėjus daugiau
-kaip trims mėnesiams po sutarties sudarymo, o pardavėjas turi teisę vienašališkai
-per šį terminą padidinti daikto kainą.
+kaip trims mėnesiams po sutarties sudarymo, o pardavėjas turi teisę
+vienašališkai per šį terminą padidinti daikto kainą.
 3. Kai
 pirkimo–pardavimo sutartis numato išankstinį mokėjimą už daiktus, o pirkėjas
 per sutartyje nustatytą terminą nesumoka kainos, laikoma, kad pirkėjas atsisakė
@@ -22895,8 +22908,8 @@ teisės aktai. Laikoma, kad pardavėjas visais atvejais garantuoja daiktų kokyb
 2. Parduodamas
 daiktas turi būti tinkamos kokybės, t. y. daikto savybės neturi būti blogesnės,
 nei numatyta tam daiktui taikomame techniniame reglamente (jeigu jis yra) ir
-daikto pirkimo–pardavimo sutartyje. Draudžiama parduoti daiktus, kurių
-tinkamumo naudoti terminas pasibaigęs.
+daikto pirkimo–pardavimo sutartyje. Draudžiama parduoti daiktus, kurių tinkamumo
+naudoti terminas pasibaigęs.
 3. Daikto
 savybės atitinka pirkimo–pardavimo sąlygas, jeigu:
 1) daiktas
@@ -22929,8 +22942,8 @@ prekės kokybei nustatyti reikalavimai iš esmės pažeisti.
 7. Jeigu daikto
 trūkumų negalima pašalinti dėl daikto savybių (maisto prekės, buitinės chemijos
 prekės ir kt.), tai pirkėjas savo pasirinkimu turi teisę reikalauti pakeisti
-tokį netinkamos kokybės daiktą tinkamos kokybės daiktu arba atitinkamai
-sumažinti daikto kainą.
+tokį netinkamos kokybės daiktą tinkamos kokybės daiktu arba atitinkamai sumažinti
+daikto kainą.
 8. Pirkėjas
 vietoj šio straipsnio 4–7 dalyse numatytų reikalavimų gali vienašališkai
 nutraukti sutartį ir pareikalauti grąžinti sumokėtą kainą. Šiuo atveju
@@ -22959,8 +22972,8 @@ netinkamos kokybės daiktas keičiamas kitu analogišku, kuris skiriasi pagal
 matmenis, modelį, rūšį ar kitus požymius, pirkėjas turi atlyginti sutartyje
 numatytos kainos ir naujo daikto kainos, galiojusios keitimo momentu, skirtumą.
 Jeigu pirkėjas kainų skirtumo neatlygina, tai kainų skirtumas nustatomas pagal
-teismo arba kitokios institucijos sprendimo pakeisti prekę priėmimo metu
-galiojusias kainas.
+teismo arba kitokios institucijos sprendimo pakeisti prekę priėmimo metu galiojusias
+kainas.
 3. Kai pirkėjas
 reikalauja atitinkamai sumažinti netinkamos kokybės daikto kainą, atsižvelgiama
 į daikto kainą šio reikalavimo pareiškimo momentu, o jeigu pardavėjas pirkėjo
@@ -22975,9 +22988,9 @@ institucijos sprendimo priėmimo momentu, skirtumą.
 6.365
 straipsnis. Pardavėjo atsakomybė ir prievolės įvykdymas natūra
 Jeigu pardavėjas
-neįvykdo savo prievolės pagal vartojimo pirkimo–pardavimo sutartį, tai
-nuostolių atlyginimas ar netesybų sumokėjimas neatleidžia pardavėjo nuo
-prievolės įvykdymo natūra.
+neįvykdo savo prievolės pagal vartojimo pirkimo–pardavimo sutartį, tai nuostolių
+atlyginimas ar netesybų sumokėjimas neatleidžia pardavėjo nuo prievolės
+įvykdymo natūra.
 
 6.366 straipsnis. Daiktų pardavimas pagal sutartis,
 sudaromas naudojant ryšio priemones
@@ -23034,9 +23047,9 @@ pasiūlymas ir kaina galioja;
 9) mažiausia sutarties
 trukmė, kai yra sudaroma sutartis dėl nuolatinio daiktų tiekimo.
 6. Šio straipsnio 5
-dalyje nurodytos informacijos komercinis pobūdis turi būti aiškiai ir suprantamai
-išreikštas ir atitikti naudojamas ryšio priemones. Jeigu kalbama telefonu,
-pardavėjas privalo aiškiai išdėstyti komercinį pokalbio tikslą.
+dalyje nurodytos informacijos komercinis pobūdis turi būti aiškiai ir
+suprantamai išreikštas ir atitikti naudojamas ryšio priemones. Jeigu kalbama
+telefonu, pardavėjas privalo aiškiai išdėstyti komercinį pokalbio tikslą.
 7. Be pirkėjo
 išankstinio sutikimo pardavėjas negali naudoti automatinių telefoninio ryšio
 priemonių, kuriomis naudojantis nebūtinas asmens dalyvavimas, telefakso. Ryšio
@@ -23092,8 +23105,8 @@ turi teisę atsisakyti sutarties per tris mėnesius nuo daikto pristatymo dienos
 kai parduodamas daiktas, arba sutarties sudarymo dienos, kai teikiamos
 paslaugos. Jeigu šio kodekso 6.366 straipsnio 8 dalyje nurodyta informacija
 suteikiama pirkėjui per tris mėnesius nuo daikto pristatymo dienos, kai
-parduodamas daiktas, arba sutarties sudarymo dienos, kai teikiamos paslaugos, jis
-turi teisę atsisakyti sutarties per septynias darbo dienas nuo minėtos
+parduodamas daiktas, arba sutarties sudarymo dienos, kai teikiamos paslaugos,
+jis turi teisę atsisakyti sutarties per septynias darbo dienas nuo minėtos
 informacijos pateikimo dienos.
 3. Draudžiama šiame
 straipsnyje numatytą pirkėjo teisę atsisakyti sutarties suvaržyti papildomais
@@ -23130,8 +23143,9 @@ sumokama pagal tam tikslui pardavėjo ir pirkėjo arba pardavėjo ir trečiojo
 asmens sudarytą vartojimo kredito sutartį, tai ta vartojimo kredito sutartis
 turi būti nutraukiama be jokių papildomų įsipareigojimų pirkėjui.
 7. Pardavėjas, gavęs šio
-straipsnio 1 dalyje nurodytą pranešimą apie sutarties atsisakymą, per penkiolika
-dienų privalo atsiimti daiktą ir grąžinti pirkėjui už daiktą sumokėtus pinigus.
+straipsnio 1 dalyje nurodytą pranešimą apie sutarties atsisakymą, per
+penkiolika dienų privalo atsiimti daiktą ir grąžinti pirkėjui už daiktą
+sumokėtus pinigus.
 Straipsnio
 pakeitimai:
 [Nr. XI-1619](../pakeitimai/2011/XI-1619.md), 2011-10-13, Žin., 2011, Nr. 129-6108 (2011-10-27)
@@ -23144,9 +23158,9 @@ daiktus vartotojui be jo sutikimo, jeigu už juos reikalaujama mokėti.
 daiktai be vartotojo sutikimo, vartotojas gali jais naudotis savo nuožiūra
 neatlygintinai.
 
-6.369 straipsnis.
-Pakaitinio naudojimosi patalpomis, ilgalaikio atostogų produkto, perpardavimo
-arba keitimosi sutartys
+6.369
+straipsnis. Pakaitinio naudojimosi patalpomis, ilgalaikio atostogų produkto,
+perpardavimo arba keitimosi sutartys
 1. Pakaitinio
 naudojimosi patalpomis, ilgalaikio atostogų produkto, perpardavimo arba
 keitimosi sutarčių šalys yra pardavėjas – asmuo, veikiantis su verslu
@@ -23174,8 +23188,8 @@ pakaitinio naudojimosi patalpomis teisę arba ilgalaikį atostogų produktą.
 keitimosi sutartį, pirkėjas už atlygį prisijungia prie keitimosi sistemos,
 pagal kurią įgyja galimybę naudotis nakvynei skirtomis gyvenamosiomis
 patalpomis ar kitomis paslaugomis ir mainais pats suteikia laikiną galimybę
-kitiems asmenims naudotis pakaitinio naudojimosi patalpomis sutartyje nustatytomis
-teisėmis.
+kitiems asmenims naudotis pakaitinio naudojimosi patalpomis sutartyje
+nustatytomis teisėmis.
 6. Nustatant
 pakaitinio naudojimosi patalpomis arba ilgalaikio atostogų produkto sutarties
 galiojimo terminą, atsižvelgiama ir į numanomas sutarties sąlygas dėl jos
@@ -23196,16 +23210,16 @@ pateikiama šio
 straipsnio 8 dalyje nurodyta informacija yra sudedamoji sutarties
 dalis ir negali būti keičiama, nebent šalys aiškiai susitartų kitaip.
 Pardavėjas vienašališkai pakeisti šio straipsnio 8 dalyje nurodytą informaciją
-turi teisę tik tuo atveju, kai pakeitimai daromi dėl nuo pardavėjo valios
-nepriklausančių aplinkybių, kurių pardavėjas negalėjo numatyti ir kurių
-pasekmių nebuvo galima išvengti net ir imantis visų rūpestingumo priemonių. Be
-šio straipsnio 8 dalyje nurodytos informacijos, sutartyje taip pat nurodoma
-kiekvienos šalies tapatybė, gyvenamoji vieta (buveinė), sutarties sudarymo data
-ir vieta ir sutartis šalių turi būti pasirašyta. Visais atvejais iki sutarties
-sudarymo sutarties sąlygos ir šioje dalyje nurodyti galimi jų pakeitimai
-pirkėjui turi būti pateikiami jam prieinamoje patvariojoje laikmenoje ir apie
-sutarties pakeitimus aiškiai nurodoma sutartyje. Pardavėjas privalo sutarties
-sudarymo metu perduoti pirkėjui vieną sutarties egzempliorių.
+turi teisę tik tuo atveju, kai pakeitimai daromi dėl nuo pardavėjo valios nepriklausančių
+aplinkybių, kurių pardavėjas negalėjo numatyti ir kurių pasekmių nebuvo galima
+išvengti net ir imantis visų rūpestingumo priemonių. Be šio straipsnio 8 dalyje
+nurodytos informacijos, sutartyje taip pat nurodoma kiekvienos šalies tapatybė,
+gyvenamoji vieta (buveinė), sutarties sudarymo data ir vieta ir sutartis šalių
+turi būti pasirašyta. Visais atvejais iki sutarties sudarymo sutarties sąlygos
+ir šioje dalyje nurodyti galimi jų pakeitimai pirkėjui turi būti pateikiami jam
+prieinamoje patvariojoje laikmenoje ir apie sutarties pakeitimus aiškiai
+nurodoma sutartyje. Pardavėjas privalo sutarties sudarymo metu perduoti
+pirkėjui vieną sutarties egzempliorių.
 10. Iki
 sutarties sudarymo pardavėjas privalo aiškiai informuoti pirkėją apie teisę
 atsisakyti sutarties, šio kodekso 6.370 straipsnio 1, 2 ir 3 dalyse nustatytus
@@ -23273,11 +23287,11 @@ privalomų duomenų, pirkėjas turi teisę vienašališkai atsisakyti sutarties 
 tris mėnesius ir keturiolika dienų nuo sutarties, įskaitant ir preliminariąją
 sutartį, sudarymo dienos arba nuo tokios sutarties gavimo dienos, jeigu ši data
 yra vėlesnė, šio straipsnio 1 dalyje nustatyta tvarka. Jeigu informacija apie
-sutarties sąlygas, kurioje yra visi privalomi duomenys, įteikiama per tris mėnesius
-nuo sutarties, įskaitant ir preliminariąją sutartį, sudarymo dienos arba nuo
-tokios sutarties gavimo dienos, jeigu ši data yra vėlesnė, tai pirkėjas turi
-teisę atsisakyti sutarties, įskaitant ir preliminariąją sutartį, per
-keturiolika dienų nuo informacijos apie sutarties sąlygas įteikimo dienos.
+sutarties sąlygas, kurioje yra visi privalomi duomenys, įteikiama per tris
+mėnesius nuo sutarties, įskaitant ir preliminariąją sutartį, sudarymo dienos
+arba nuo tokios sutarties gavimo dienos, jeigu ši data yra vėlesnė, tai
+pirkėjas turi teisę atsisakyti sutarties, įskaitant ir preliminariąją sutartį,
+per keturiolika dienų nuo informacijos apie sutarties sąlygas įteikimo dienos.
 3. Jeigu
 sutarties sudarymo metu pirkėjui nebuvo pateikiama teisės aktų nustatyta
 sutarties atsisakymo forma, pirkėjas turi teisę vienašališkai atsisakyti
@@ -23306,8 +23320,8 @@ arba tretieji asmenys pagal susitarimą su pardavėju. Pirkėjas negali būti
 pasibaigimo.
 6. Pirkėjui pasinaudojus šiame straipsnyje nustatyta
 teise atsisakyti sutarties, šalių pareigos vykdyti sutartį pasibaigia ir
-pirkėjas neturi patirti jokių išlaidų ar sumokėti už paslaugas,
-kurios buvo suteiktos iki sutarties atsisakymo dienos.
+pirkėjas neturi patirti jokių išlaidų ar sumokėti už paslaugas, kurios buvo
+suteiktos iki sutarties atsisakymo dienos.
 7. Draudžiama
 šiame straipsnyje nustatytą pirkėjo teisę atsisakyti sutarties suvaržyti
 papildomais įsipareigojimais ar įmokomis arba bet kokiu kitu būdu apriboti ar
@@ -23320,9 +23334,9 @@ trečiajam asmeniui draudžiama iš pirkėjo priimti bet kokį išankstinį mok�
 Išankstiniu mokėjimu laikomas pirkėjo garantijos suteikimas, pinigų sumos banko
 sąskaitoje rezervavimas, skolos pripažinimas ir bet kokios pinigų sumos
 pardavėjui ar trečiajam asmeniui sumokėjimas.
-9. Jeigu sudaryta
-ilgalaikio atostogų produkto sutartis, pirkėjas po antros
-ar vėlesnės įmokos sumokėjimo ir vėliau turi teisę nutraukti sutartį, apie tai
+9. Jeigu sudaryta ilgalaikio
+atostogų produkto sutartis, pirkėjas po antros ar
+vėlesnės įmokos sumokėjimo ir vėliau turi teisę nutraukti sutartį, apie tai
 pranešdamas pardavėjui ne vėliau kaip per keturiolika dienų nuo pranešimo apie
 įmokos sumokėjimą gavimo dienos, nemokėdamas baudos ir nepatirdamas kitų
 papildomų išlaidų.
@@ -23490,15 +23504,15 @@ tiekimo tinklą sutartyje numatytos rūšies energijos kiekį, o abonentas
 numatyto jos vartojimo režimo, užtikrinti jam priklausančių energijos tiekimo
 tinklų eksploatavimo saugumą bei naudojamų prietaisų ir įrenginių tvarkingumą.
 2. Energijos
-pirkimo–pardavimo sutartis sudaroma su abonentu tik tuo atveju, kai jis turi energiją
-naudojančius įrenginius ar nustatytus techninius reikalavimus atitinkančius
-vidaus tinklus, kurie yra prijungti prie energijos tiekimo tinklų, ir kai
-įrengti energijos apskaitos prietaisai. Kai tiesiami nauji energijos tiekimo
-tinklai, sudaromoms išankstinėms energijos pirkimo–pardavimo sutartims šios
-dalies reikalavimai netaikomi. Šilumos energijos, karšto ir šalto vandens
-pirkimo–pardavimo sutartis su buitiniu vartotoju gali būti sudaroma ir tuo
-atveju, kai nėra tiesioginės šių energijos išteklių apskaitos tarp energijos
-tiekėjo ir vartotojo.
+pirkimo–pardavimo sutartis sudaroma su abonentu tik tuo atveju, kai jis turi
+energiją naudojančius įrenginius ar nustatytus techninius reikalavimus
+atitinkančius vidaus tinklus, kurie yra prijungti prie energijos tiekimo
+tinklų, ir kai įrengti energijos apskaitos prietaisai. Kai tiesiami nauji
+energijos tiekimo tinklai, sudaromoms išankstinėms energijos pirkimo–pardavimo
+sutartims šios dalies reikalavimai netaikomi. Šilumos energijos, karšto ir
+šalto vandens pirkimo–pardavimo sutartis su buitiniu vartotoju gali būti
+sudaroma ir tuo atveju, kai nėra tiesioginės šių energijos išteklių apskaitos
+tarp energijos tiekėjo ir vartotojo.
 3. Energijos
 pirkimo–pardavimo sutartis yra viešoji sutartis (šio kodekso 6.161 straipsnis).
 4. Kai energijos
@@ -23643,10 +23657,19 @@ skirsnio normos (6.402–6.410 straipsniai) nenustato ko kita.
 
 6.393
 straipsnis. Sutarties forma
+
+Dalies redakcija
+iki 2013-03-01
 1. Nekilnojamojo
 daikto pirkimo–pardavimo sutartis turi būti notarinės formos.
-2. Formos reikalavimų
-nesilaikymas sutartį daro negaliojančią.
+Dalies redakcija
+nuo 2013-03-01
+1. Nekilnojamojo
+daikto pirkimo–pardavimo sutartis turi būti notarinės formos, išskyrus bankroto
+proceso metu sudaromas nekilnojamojo daikto pirkimo–pardavimo sutartis.
+
+2. Formos
+reikalavimų nesilaikymas sutartį daro negaliojančią.
 3. Prieš
 trečiuosius asmenis nekilnojamojo daikto pirkimo–pardavimo sutartis gali būti
 panaudota ir jiems sukelia teisines pasekmes tik tuo atveju, jei ji įstatymų
@@ -23659,6 +23682,9 @@ prašymu teismas gali priimti sprendimą dėl sutarties įregistravimo. Šiuo at
 sutartis registruojama teismo sprendimo pagrindu. Šalis, nepagrįstai vengusi
 įregistruoti nuosavybės teisės perėjimą, turi atlyginti kitai šaliai dėl to
 patirtus nuostolius.
+Straipsnio
+pakeitimai:
+[Nr. XI-2001](../pakeitimai/2012/XI-2001.md), 2012-05-10, Žin., 2012, Nr. 57-2824 (2012-05-19)
 
 6.394
 straipsnis.Teisės į žemės sklypą
@@ -24065,9 +24091,9 @@ sumokėjimo.
 6.416 straipsnis. Daiktų
 pirkimo–pardavimo išsimokėtinai ypatumai, kai pirkėjas yra vartotojas
 Jeigu pirkėjas
-yra vartotojas, tai daiktų pirkimo–pardavimo išsimokėtinai sutarčiai
-atitinkamai taikomas šio kodekso 6.188 straipsnis ir kitos vartotojų teises
-ginančios teisės normos.
+yra vartotojas, tai daiktų pirkimo–pardavimo išsimokėtinai sutarčiai atitinkamai
+taikomas šio kodekso 6.188 straipsnis ir kitos vartotojų teises ginančios
+teisės normos.
 
 Vienuoliktasis skirsnis
 Pirkimas–pardavimas su atpirkimo teise
@@ -24079,11 +24105,10 @@ pirkimo–pardavimo su atpirkimo teise sutartį pardavėjas įsipareigoja parduo
 daiktą pirkėjui kartu įgydamas teisę parduotą daiktą atpirkti, o pirkėjas
 įsipareigoja daiktą valdyti, naudoti ir juo disponuoti taip, kad pardavėjas
 galėtų įgyvendinti atpirkimo teisę.
-2.
-Pirkimo–pardavimo su atpirkimo teise sutartis, kai neregistruojami daiktai
-perkami paslaugoms teikti arba įmonės verslui, gali būti panaudota prieš
-trečiuosius asmenis tik tuo atveju, jeigu ji įstatymų nustatyta tvarka
-įregistruota viešame registre.
+2. Pirkimo–pardavimo
+su atpirkimo teise sutartis, kai neregistruojami daiktai perkami paslaugoms
+teikti arba įmonės verslui, gali būti panaudota prieš trečiuosius asmenis tik
+tuo atveju, jeigu ji įstatymų nustatyta tvarka įregistruota viešame registre.
 3. Pardavėjas
 atpirkimo teisę turi ne ilgiau kaip penkerius metus. Jeigu sutartis numato
 ilgesnį šios teisės terminą, jis sutrumpinamas iki penkerių metų.
@@ -24094,10 +24119,10 @@ straipsnis. Atpirkimo teisės įgyvendinimas
 norėdamas pasinaudoti atpirkimo teise, turi apie tai pranešti pirkėjui arba bet
 kuriam kitam asmeniui, iš kurio jis žada atpirkti. Toks pranešimas turi būti
 viešai paskelbtas ne vėliau kaip prieš dvidešimt dienų iki pasinaudojimo
-atpirkimo teise dienos, jei daiktas yra kilnojamasis, ir ne vėliau kaip prieš
-šešiasdešimt dienų, – jei daiktas nekilnojamasis. Jeigu sutartis buvo
-įregistruota, apie pageidavimą pasinaudoti atpirkimo teise turi būti pranešta
-ir viešo registro tvarkytojui.
+atpirkimo teise dienos, jei daiktas yra kilnojamasis, ir ne vėliau kaip prieš šešiasdešimt
+dienų, – jei daiktas nekilnojamasis. Jeigu sutartis buvo įregistruota, apie
+pageidavimą pasinaudoti atpirkimo teise turi būti pranešta ir viešo registro
+tvarkytojui.
 2. Pardavėjas,
 įgyvendindamas atpirkimo teisę, daiktą atsiima be jokių teisės į tą daiktą
 suvaržymų ir apribojimų ar papildomų įmokų ir atlyginimo pirkėjui, jeigu
@@ -24197,11 +24222,11 @@ atsiimti bet kada, jeigu skelbiamas specialus aukcionas.
 
 6.424
 straipsnis. Pirkėjo teisių apsauga
-Kai daiktas, kurį
-pirkėjas įsigijo aukciono būdu, yra areštuojamas pagal pardavėjo kreditorių
-reikalavimą, pirkėjas turi teisę atsisakyti sutarties ir reikalauti, kad
-pardavėjas jam grąžintų sumokėtą kainą bei atlygintų nuostolius, jeigu pirkėjas
-apie kreditorių pretenzijas dėl turto nežinojo ir negalėjo žinoti.
+Kai daiktas,
+kurį pirkėjas įsigijo aukciono būdu, yra areštuojamas pagal pardavėjo
+kreditorių reikalavimą, pirkėjas turi teisę atsisakyti sutarties ir reikalauti,
+kad pardavėjas jam grąžintų sumokėtą kainą bei atlygintų nuostolius, jeigu
+pirkėjas apie kreditorių pretenzijas dėl turto nežinojo ir negalėjo žinoti.
 
 Tryliktasis skirsnis
 Teisių pirkimas–pardavimas
@@ -24274,10 +24299,10 @@ straipsnis. Pirkimo–pardavimo sutarčių sudarymas biržoje
 1.
 Pirkimo–pardavimo sutarčių sudarymą prekių ar vertybinių popierių biržoje
 reglamentuoja biržų veiklą nustatantys įstatymai ir prekybos biržose taisyklės.
-2. Šiame skyriuje
-numatytos bendrosios pirkimo–pardavimo sutarčių sudarymo taisyklės biržoje
-sudaromoms pirkimo–pardavimo sutartims taikomos tiek, kiek jos neprieštarauja
-biržų veiklą reglamentuojantiems įstatymams ar sutarties esmei.
+2. Šiame
+skyriuje numatytos bendrosios pirkimo–pardavimo sutarčių sudarymo taisyklės
+biržoje sudaromoms pirkimo–pardavimo sutartims taikomos tiek, kiek jos
+neprieštarauja biržų veiklą reglamentuojantiems įstatymams ar sutarties esmei.
 
 6.431
 straipsnis. Pirkimo–pardavimo sutartis su išlyga dėl nuosavybės teisės
@@ -24391,10 +24416,10 @@ BendrOSIOS nuostatOS
 6.439
 straipsnis. Rentos sutarties samprata
 1. Pagal rentos
-sutartį viena šalis – rentos mokėtojas (skolininkas) įsipareigoja
-neatlygintinai arba mainais už kapitalo perdavimą jam nuosavybės teise
-periodiškai mokėti kitai šaliai – rentos gavėjui sutartyje numatytą pinigų sumą
-(rentą) arba kitaip išlaikyti rentos gavėją.
+sutartį viena šalis – rentos mokėtojas (skolininkas) įsipareigoja neatlygintinai
+arba mainais už kapitalo perdavimą jam nuosavybės teise periodiškai mokėti
+kitai šaliai – rentos gavėjui sutartyje numatytą pinigų sumą (rentą) arba
+kitaip išlaikyti rentos gavėją.
 2. Pareigą
 mokėti rentą gali nustatyti ne tik sutartis, bet ir įstatymai, teismo
 sprendimas ar testamentas. Tokiais atvejais rentos mokėjimui atitinkamai
@@ -24505,9 +24530,9 @@ galioja tik dėl tos rentos dalies, kuri būtina rentos gavėjui išlaikyti.
 6.448
 straipsnis. Rentos mokėtojo pakeitimas
 1. Rentos
-mokėtojas turi teisę perduoti savo pareigą mokėti rentą draudimo įmonei,
-turinčiai teisę verstis tokia veikla, sumokėdamas jai rentos vertę. Šiuo atveju
-draudimo įmonei pereina visos rentos mokėtojo teisės ir pareigos.
+mokėtojas turi teisę perduoti savo pareigą mokėti rentą draudimo įmonei, turinčiai
+teisę verstis tokia veikla, sumokėdamas jai rentos vertę. Šiuo atveju draudimo
+įmonei pereina visos rentos mokėtojo teisės ir pareigos.
 2. Rentos gavėjo
 sutikimas šio straipsnio 1 dalyje nurodytam rentos mokėtojo pakeitimui
 nereikalingas, tačiau rentos gavėjas turi teisę reikalauti, kad pareiga mokėti
@@ -24593,9 +24618,9 @@ išpirkimo kaina sutartyje nenurodyta, tai turtas, kuris buvo atlygintinai
 perduotas kaip neterminuota (nuolatinė) renta, išperkamas tokia kaina, kuri
 lygi metinei rentos sumai.
 3. Jeigu
-rentos sutartyje nenurodyta jos išpirkimo kaina, tai turtas, kuris buvo perduotas
-neatlygintinai kaip renta, išperkamas kaina, kuri lygi metinės rentos ir
-perduoto turto vertės sumai.
+rentos sutartyje nenurodyta jos išpirkimo kaina, tai turtas, kuris buvo
+perduotas neatlygintinai kaip renta, išperkamas kaina, kuri lygi metinės rentos
+ir perduoto turto vertės sumai.
 
 6.455 straipsnis. Nustatant neterminuotą
 (nuolatinę) rentą perduoto turto atsitiktinio žuvimo ar sugedimo rizika
@@ -24642,9 +24667,9 @@ ateinančio mėnesio pirmos dienos.
 6.458 straipsnis. Rentos iki gyvos
 galvos sutarties nutraukimas rentos gavėjo reikalavimu
 1. Jeigu rentos
-iki gyvos galvos mokėtojas iš esmės pažeidžia rentos sutartį, tai rentos gavėjas
-turi teisę reikalauti, kad rentos mokėtojas išpirktų rentą šio kodekso 6.454
-straipsnyje numatytomis sąlygomis, arba reikalauti nutraukti sutartį ir
+iki gyvos galvos mokėtojas iš esmės pažeidžia rentos sutartį, tai rentos
+gavėjas turi teisę reikalauti, kad rentos mokėtojas išpirktų rentą šio kodekso
+6.454 straipsnyje numatytomis sąlygomis, arba reikalauti nutraukti sutartį ir
 atlyginti nuostolius.
 2. Jeigu už
 rentą iki gyvos galvos butas, gyvenamasis namas ar kitas turtas perleistas
@@ -24677,9 +24702,9 @@ ko kita.
 straipsnis. Pareiga išlaikyti iki gyvos galvos
 1. Į rentos
 mokėtojo pareigą išlaikyti iki gyvos galvos įeina rentos gavėjo aprūpinimas
-gyvenamąja patalpa, drabužiais bei kitokia apranga, maitinimas, o jeigu rentos gavėjo
-sveikatos būklė reikalauja, – ir jo priežiūra. Sutartyje gali būti numatyta
-rentos mokėtojo pareiga apmokėti rentos gavėjo laidojimo išlaidas.
+gyvenamąja patalpa, drabužiais bei kitokia apranga, maitinimas, o jeigu rentos
+gavėjo sveikatos būklė reikalauja, – ir jo priežiūra. Sutartyje gali būti
+numatyta rentos mokėtojo pareiga apmokėti rentos gavėjo laidojimo išlaidas.
 2. Šalys
 išlaikymo iki gyvos galvos sutartyje gali nustatyti viso išlaikymo vertę. Šiuo
 atveju vieno mėnesio trukmės išlaikymo vertė negali būti mažesnė už vieną
@@ -24688,8 +24713,8 @@ minimalią mėnesinę algą.
 spręsdamas šalių ginčą dėl išlaikymo turinio ir dydžio, turi vadovautis
 sąžiningumo, protingumo ir teisingumo kriterijais.
 
-6.462 straipsnis. Išlaikymo iki gyvos galvos
-pakeitimas periodinėmis įmokomis
+6.462 straipsnis. Išlaikymo iki gyvos
+galvos pakeitimas periodinėmis įmokomis
 Šalys sutartyje
 gali numatyti galimybę išlaikymą iki gyvos galvos natūra pakeisti periodinėmis
 piniginėmis įmokomis. Šios įmokos mokamos iki rentos gavėjo gyvos galvos.
@@ -24721,9 +24746,9 @@ Dovanojimas
 
 6.465
 straipsnis. Dovanojimo sutarties samprata
-1. Pagal
-dovanojimo sutartį viena šalis (dovanotojas) neatlygintinai perduoda turtą ar
-turtinę teisę (reikalavimą) kitai šaliai (apdovanotajam) nuosavybės teise arba
+1. Pagal dovanojimo
+sutartį viena šalis (dovanotojas) neatlygintinai perduoda turtą ar turtinę
+teisę (reikalavimą) kitai šaliai (apdovanotajam) nuosavybės teise arba
 atleidžia apdovanotąjį nuo turtinės pareigos dovanotojui ar trečiajam asmeniui.
 2. Pažadas
 padovanoti turtą ar turtinę teisę arba atleisti nuo turtinės pareigos ateityje
@@ -24877,8 +24902,8 @@ straipsnis. Dovanotojo pareigos
 pagal sutartį privalo perduoti dovanojamą turtą be sutartyje nenumatytų teisės
 į jį suvaržymų, kurie trukdytų apdovanotajam naudotis ar disponuoti turtu arba
 jį valdyti.
-2. Dovanotojas gali
-perduoti tik tas su dovanojamu turtu susijusias teises, kurias jis turi.
+2. Dovanotojas
+gali perduoti tik tas su dovanojamu turtu susijusias teises, kurias jis turi.
 3. Dovanotojas
 neatsako už paslėptus dovanojamo turto trūkumus, jeigu apie juos jis nežinojo
 ar neturėjo žinoti.
@@ -24942,11 +24967,11 @@ mokėti nuomos mokestį.
 2. Nuomos
 sutarties dalykas gali būti bet kokie nesunaudojamieji daiktai. Įstatymai gali
 nustatyti daiktų, kurių nuoma draudžiama arba ribojama, rūšis.
-3. Nuomos
-sutartyje turi būti nurodytas daiktas ar jo požymiai, leidžiantys nustatyti
-daiktą, kurį nuomotojas privalo perduoti nuomininkui. Jeigu tokie požymiai
-sutartyje nenurodyti ir nuomos sutarties dalyko negalima nustatyti remiantis
-kitais požymiais, tai nuomos sutartis laikoma nesudaryta.
+3. Nuomos sutartyje
+turi būti nurodytas daiktas ar jo požymiai, leidžiantys nustatyti daiktą, kurį
+nuomotojas privalo perduoti nuomininkui. Jeigu tokie požymiai sutartyje
+nenurodyti ir nuomos sutarties dalyko negalima nustatyti remiantis kitais
+požymiais, tai nuomos sutartis laikoma nesudaryta.
 4. Nuomotojas
 gali būti išnuomojamo daikto savininkas arba asmenys, kuriems teisę išnuomoti
 svetimą daiktą suteikia įstatymai ar to daikto savininkas.
@@ -25094,8 +25119,8 @@ nepriklausomus ekspertus nuomos mokesčio dydžiui nustatyti.
 mokestis šalių susitarimu gali būti nustatytas tokiais būdais:
 1) konkrečia
 pinigų suma, kuri turi būti mokama iš karto arba periodiškai;
-2) iš išnuomoto daikto
-gaunamos produkcijos, vaisių ar pajamų dalimi;
+2) iš išnuomoto
+daikto gaunamos produkcijos, vaisių ar pajamų dalimi;
 3) nuomininko
 teikiamomis nuomotojui tam tikromis paslaugomis;
 4) nuomininko
@@ -25176,9 +25201,10 @@ turi teisę perleisti savo teises ir pareigas, atsiradusias iš nuomos sutarties
 įkeisti nuomos teisę ar perduoti ją kaip turtinį įnašą ar kitaip ją suvaržyti
 tik gavęs išankstinį rašytinį nuomotojo sutikimą, jeigu ko kita nenustato
 nuomos sutartis.
-2. Jeigu nuomininkas
-šio straipsnio 1 dalies nustatyta tvarka perleido savo teises ir pareigas kitam
-asmeniui, nuomininko prievolės nuomotojui pagal nuomos sutartį baigiasi.
+2. Jeigu
+nuomininkas šio straipsnio 1 dalies nustatyta tvarka perleido savo teises ir
+pareigas kitam asmeniui, nuomininko prievolės nuomotojui pagal nuomos sutartį
+baigiasi.
 
 6.492 straipsnis. Nuomotojo pareiga
 daryti išnuomoto daikto kapitalinį remontą
@@ -25220,9 +25246,8 @@ apie tai pranešti nuomotojui.
 nuomotojas, gavęs nuomininko pranešimą, daikto trūkumų nepašalina, nuomininkas
 turi teisę pradėti būtinus daikto remonto darbus ir be teismo leidimo, kai tai
 būtina daiktui išsaugoti, apie tai pranešti nuomotojui ir vėliau pateikti
-atliktų darbų vertę patvirtinančius dokumentus bei pakeistas daikto dalis.
-Prireikus nuomininkas būtiną daikto remontą gali atlikti nuomos mokesčio
-sąskaita.
+atliktų darbų vertę patvirtinančius dokumentus bei pakeistas daikto dalis. Prireikus
+nuomininkas būtiną daikto remontą gali atlikti nuomos mokesčio sąskaita.
 
 6.494 straipsnis. Sutarties galiojimas
 daikto perėjimo kitam savininkui ar nuomininko mirties atvejais
@@ -25241,9 +25266,9 @@ sutarčiai pasibaigti, jeigu to reikalauja nuomininkas.
 nuomininkas – fizinis asmuo, išsinuomavęs nekilnojamąjį daiktą, miršta, jo
 teisės ir pareigos pereina įpėdiniams, jeigu įstatymai ar nuomos sutartis
 nenustato ko kita. Šiais atvejais nuomotojas neturi teisės neleisti mirusio
-nuomininko įpėdiniui perimti nuomininko teises ir pareigas likusiam nuomos
-terminui, išskyrus atvejus, kai nuomos sutarties sudarymas buvo nulemtas
-nuomininko asmeninių savybių.
+nuomininko įpėdiniui perimti nuomininko teises ir pareigas likusiam nuomos terminui,
+išskyrus atvejus, kai nuomos sutarties sudarymas buvo nulemtas nuomininko
+asmeninių savybių.
 5. Daikto paėmimo
 visuomenės poreikiais (ekspropriacijos) atveju nuomos sutartis baigiasi nuo to
 momento, kai eksproprijuotą daiktą pradeda valdyti naujas jo savininkas
@@ -25435,9 +25460,9 @@ straipsnis. Nuomos mokestis
 mokestis nustatomas sutartyje pinigų suma, kuri sumokama iš karto arba
 periodiškai per kelis kartus.
 2. Jeigu
-nuomininkas daiktą grąžina nuomotojui prieš terminą, tai nuomotojas turi
-grąžinti nuomininkui atitinkamą gauto nuomos mokesčio dalį, apskaičiuotą nuo
-dienos, einančios po faktiško daikto grąžinimo dienos.
+nuomininkas daiktą grąžina nuomotojui prieš terminą, tai nuomotojas turi grąžinti
+nuomininkui atitinkamą gauto nuomos mokesčio dalį, apskaičiuotą nuo dienos,
+einančios po faktiško daikto grąžinimo dienos.
 3. Nuomotojas
 neturi teisės vienašališkai padidinti nuomos mokestį po sutarties sudarymo.
 
@@ -25446,8 +25471,8 @@ straipsnis. Nuomininko teisių apribojimai
 Nuomininkas
 pagal vartojimo nuomos sutartį neturi teisės išnuomoto daikto subnuomoti,
 perduoti savo teises ir pareigas pagal nuomos sutartį kitam asmeniui, sudaryti
-daikto panaudos sutartį, įkeisti teises pagal nuomos sutartį ar perduoti jas
-kaip turtinį įnašą.
+daikto panaudos sutartį, įkeisti teises pagal nuomos sutartį ar perduoti jas kaip
+turtinį įnašą.
 
 Penktasis skirsnis
 Transporto priemonių nuoma teikiant vairavimo
@@ -25485,10 +25510,10 @@ privalo teikti transporto priemonės vairavimo ir techninės priežiūros
 paslaugas, kurios leistų užtikrinti jos normalų ir saugų eksploatavimą pagal
 nuomos sutarties sąlygas. Nuomos sutartyje šalys gali numatyti, kad nuomotojas
 teikia nuomininkui ir kitokias paslaugas.
-2. Nuomotojas privalo
-užtikrinti, kad transporto priemonę vairuojančio asmens ar asmenų kvalifikacija
-bei kiti jiems keliami reikalavimai atitiktų įstatymų ir nuomos sutarties
-nustatytus kriterijus.
+2. Nuomotojas
+privalo užtikrinti, kad transporto priemonę vairuojančio asmens ar asmenų
+kvalifikacija bei kiti jiems keliami reikalavimai atitiktų įstatymų ir nuomos
+sutarties nustatytus kriterijus.
 3. Asmenys,
 vairuojantys išnuomotą transporto priemonę, yra nuomotojo darbuotojai. Jie
 vykdo su transporto priemonės technine priežiūra susijusius nuomotojo nurodymus
@@ -25602,9 +25627,9 @@ nuomininkas.
 6.529 straipsnis. Atskirų rūšių
 transporto priemonių nuomos neteikiant vairavimo ir techninės priežiūros
 paslaugų ypatumai
-Atskirų transporto
-rūšių kodeksai gali nustatyti tam tikrų rūšių transporto priemonių nuomos
-neteikiant vairavimo ir techninės priežiūros paslaugų ypatumus.
+Atskirų
+transporto rūšių kodeksai gali nustatyti tam tikrų rūšių transporto priemonių
+nuomos neteikiant vairavimo ir techninės priežiūros paslaugų ypatumus.
 
 Septintasis skirsnis
 Pastatų, statinių ar įrenginių nuoma
@@ -25614,7 +25639,8 @@ straipsnis. Pastatų, statinių ar įrenginių nuomos sutarties samprata
 1. Pagal
 pastatų, statinių ar įrenginių nuomos sutartį nuomotojas įsipareigoja už
 užmokestį perduoti nuomininkui laikinai valdyti ir naudoti arba laikinai
-naudoti pastatą, statinį ar įrenginį, o nuomininkas įsipareigoja mokėti nuomos mokestį.
+naudoti pastatą, statinį ar įrenginį, o nuomininkas įsipareigoja mokėti nuomos
+mokestį.
 2. Šio
 skirsnio taisyklės taikomos įmonių nuomai tiek, kiek tai neprieštarauja šio
 skyriaus aštuntojo skirsnio normoms.
@@ -25639,10 +25665,10 @@ nuomotojas, tai nuomininkui žemės sklypas suteikiamas naudotis nuomos ar
 kitokia teise, numatyta pastatų, statinių ar įrenginių nuomos sutartyje.
 3. Jeigu
 pastatų, statinių ar įrenginių nuomos sutartyje nuomininko teisės į pastatų,
-statinių ar įrenginių užimamą žemės sklypą neaptartos, tai laikoma, kad nuomininkui
-visam nuomos laikotarpiui suteikiama neatlygintina teisė naudotis ta žemės
-sklypo dalimi, kuri būtina pastatams, statiniams ar įrenginiams naudoti pagal
-paskirtį.
+statinių ar įrenginių užimamą žemės sklypą neaptartos, tai laikoma, kad
+nuomininkui visam nuomos laikotarpiui suteikiama neatlygintina teisė naudotis
+ta žemės sklypo dalimi, kuri būtina pastatams, statiniams ar įrenginiams
+naudoti pagal paskirtį.
 4. Jeigu žemės
 sklypas, kuriame yra išnuomoti pastatai, statiniai ar įrenginiai, nuosavybės
 teise nuomotojui nepriklauso, tai tokių pastatų, statinių ar įrenginių nuoma be
@@ -25670,8 +25696,8 @@ kuriame yra išnuomoti pastatai, statiniai ar įrenginiai, jeigu įstatymai ar
 nuomos sutartis nenumato ko kita.
 3. Jeigu
 nuomos mokestis nustatytas už pastato, statinio ar įrenginio ploto vienetą ar
-kitokį jų dydžio matą, tai nuomos mokestis apskaičiuojamas atsižvelgiant į
-faktinį išnuomoto pastato, statinio ar įrenginio dydį.
+kitokį jų dydžio matą, tai nuomos mokestis apskaičiuojamas atsižvelgiant į faktinį
+išnuomoto pastato, statinio ar įrenginio dydį.
 
 6.535
 straipsnis. Pastato, statinio ar įrenginio perdavimas
@@ -25701,10 +25727,10 @@ straipsnis. Įmonės nuomos sutarties samprata
 nuomos sutartį nuomotojas įsipareigoja už užmokestį perduoti nuomininkui
 laikinai valdyti ir naudoti įmonę kaip turtinį kompleksą, naudojamą verslui, o
 nuomininkas įsipareigoja mokėti nuomos mokestį. Kartu su įmone kaip turtiniu
-kompleksu nuomininkui perduodamas žemės sklypas, pastatai, statiniai, įrengimai,
-mechanizmai bei kitos sutartyje numatytos gamybos priemonės, žaliavos,
-atsargos, apyvartinės lėšos, teisės naudotis žeme, vandeniu ir kitais gamtos
-ištekliais, pastatais, statiniais ar įrenginiais, kitos su įmone susijusios
+kompleksu nuomininkui perduodamas žemės sklypas, pastatai, statiniai,
+įrengimai, mechanizmai bei kitos sutartyje numatytos gamybos priemonės,
+žaliavos, atsargos, apyvartinės lėšos, teisės naudotis žeme, vandeniu ir kitais
+gamtos ištekliais, pastatais, statiniais ar įrenginiais, kitos su įmone susijusios
 nuomotojo turtinės teisės, teisė į prekių ar paslaugų ženklą bei firmos vardą
 ir kitos išimtinės teisės, taip pat perleidžiamos reikalavimo teisės ir
 perkeliamos skolos, numatytos nuomos sutartyje. Teisė valdyti turtą, kuris yra
@@ -25760,10 +25786,10 @@ nenumato ko kita.
 straipsnis. Išnuomotos įmonės turto naudojimas
 1. Jeigu ko kita
 nenumato įmonės nuomos sutartis, nuomininkas turi teisę be nuomotojo sutikimo
-parduoti, keisti, perduoti laikinai naudotis į išnuomotos įmonės turtą
-įeinančias žaliavas, atsargas, pagamintą produkciją, taip pat jas subnuomoti ir
-perduoti savo teises ir pareigas į šias vertybes pagal nuomos sutartį, kai tai
-nepažeis įmonės nuomos sutarties sąlygų ir nesumažins įmonės vertės.
+parduoti, keisti, perduoti laikinai naudotis į išnuomotos įmonės turtą įeinančias
+žaliavas, atsargas, pagamintą produkciją, taip pat jas subnuomoti ir perduoti
+savo teises ir pareigas į šias vertybes pagal nuomos sutartį, kai tai nepažeis
+įmonės nuomos sutarties sąlygų ir nesumažins įmonės vertės.
 2. Jeigu ko kita
 nenumato įmonės nuomos sutartis, nuomininkas neturi teisės be nuomotojo
 sutikimo keisti išnuomotos įmonės kaip turtinio komplekso, rekonstruoti,
@@ -25788,9 +25814,9 @@ gautas nuomotojo sutikimas tokiam pagerinimui atlikti, išskyrus atvejus, kai
 įmonės nuomos sutartis nenumato ko kita.
 2. Nuomotojas
 gali būti atleistas nuo šio straipsnio 1 dalyje numatytų išlaidų atlyginimo,
-jeigu įrodo, kad dėl nuomininko išlaidų įmonės vertė padidėja neproporcingai
-atsižvelgiant į jos kokybės ir (arba) eksploatacinių savybių pagerėjimą arba
-kad atliekant pagerinimus buvo pažeisti sąžiningumo ir protingumo kriterijai.
+jeigu įrodo, kad dėl nuomininko išlaidų įmonės vertė padidėja neproporcingai atsižvelgiant
+į jos kokybės ir (arba) eksploatacinių savybių pagerėjimą arba kad atliekant
+pagerinimus buvo pažeisti sąžiningumo ir protingumo kriterijai.
 
 6.543 straipsnis. Sandorių negaliojimo
 ir kitokių teisinių pasekmių atsiradimas įmonės nuomos sutartims
@@ -25805,8 +25831,8 @@ tvarkai.
 straipsnis. Išnuomotos įmonės grąžinimas
 Kai įmonės
 nuomos sutartis pasibaigia, nuomininkas privalo grąžinti įmonę nuomotojui pagal
-šio kodekso 6.536, 6.537 ir 6.539 straipsnių nustatytas taisykles. Paruošti įmonę
-perdavimui, parengti jos perdavimo–priėmimo aktą privalo nuomininkas savo
+šio kodekso 6.536, 6.537 ir 6.539 straipsnių nustatytas taisykles. Paruošti
+įmonę perdavimui, parengti jos perdavimo–priėmimo aktą privalo nuomininkas savo
 lėšomis, jeigu įmonės nuomos sutartis nenumato ko kita.
 
 XXIX skyrius
@@ -25852,9 +25878,9 @@ straipsnis. Žemės nuomotojas ir žemės nuomininkas
 2. Valstybinės
 žemės nuomos sutartis pagal savo kompetenciją sudaro valstybinės žemės
 valdytojo funkcijas atliekanti institucija.
-3. Keliems asmenims
-bendrosios nuosavybės teise priklausantis žemės sklypas gali būti išnuomojamas,
-jeigu visi bendraturčiai raštu sutinka.
+3. Keliems
+asmenims bendrosios nuosavybės teise priklausantis žemės sklypas gali būti
+išnuomojamas, jeigu visi bendraturčiai raštu sutinka.
 4. Žemės
 nuomininku gali būti Lietuvos Respublikos ir užsienio valstybių fiziniai ir
 juridiniai asmenys.
@@ -25884,8 +25910,7 @@ straipsnis. Žemės nuomos sutarties turinys
 sutartyje turi būti nurodyta:
 1) žemės
 nuomotojas;
-2) žemės
-nuomininkas;
+2) žemės nuomininkas;
 3) žemės nuomos
 objekto duomenys, įrašyti žemės kadastre bei viešame registre;
 4) žemės nuomos
@@ -25893,11 +25918,10 @@ terminas;
 5) pagrindinė
 tikslinė žemės naudojimo paskirtis;
 6) išnuomojamoje
-žemėje esančių žemės savininkui ar kitiems asmenims nuosavybės teise
-priklausančių statinių ir įrenginių naudojimo sąlygos bei naujų pastatų,
-statinių statybos, kelių tiesimo, vandens telkinių įrengimo ir kitos sąlygos,
-taip pat kam pastatai ar įrenginiai bus naudojami pasibaigus žemės nuomos
-terminui;
+žemėje esančių žemės savininkui ar kitiems asmenims nuosavybės teise priklausančių
+statinių ir įrenginių naudojimo sąlygos bei naujų pastatų, statinių statybos,
+kelių tiesimo, vandens telkinių įrengimo ir kitos sąlygos, taip pat kam
+pastatai ar įrenginiai bus naudojami pasibaigus žemės nuomos terminui;
 7) išnuomojamoje
 žemėje esančių požeminio bei paviršinio vandens, naudingųjų iškasenų (išskyrus
 gintarą, naftą, dujas ir kvarcinį smėlį) naudojimo sąlygos, neprieštaraujančios
@@ -25993,8 +26017,8 @@ savo lėšomis atlikti nuomotojui priklausančių melioracijos įrenginių, keli
 tiltų, kitų inžinerinių įrenginių smulkius priežiūros darbus įstatymų nustatyta
 tvarka, saugoti apsauginius ir kitus ženklus, taip pat užtikrinti teritorijos
 aplinkosaugos reikalavimus, jeigu žemės nuomos sutartyje nenumatyta ko kita.
-Jeigu nuomininkas šių pareigų nevykdo, nuomotojas turi teisę iš nuomininko
-išieškoti lėšas nurodytiems darbams atlikti bei nuostolius, patirtus dėl šiame
+Jeigu nuomininkas šių pareigų nevykdo, nuomotojas turi teisę iš nuomininko išieškoti
+lėšas nurodytiems darbams atlikti bei nuostolius, patirtus dėl šiame
 straipsnyje nurodytų pareigų nevykdymo, ir nutraukti žemės nuomos sutartį.
 2. Jeigu žemės
 nuomininkas žemės ūkio naudmenas naudoja netinkamai ir dėl to pablogėja jų
@@ -26021,9 +26045,9 @@ dokumentų nustatytus reikalavimus, ir įteisinami įstatymų nustatyta tvarka.
 galiojimas pasikeitus žemės nuomininkui
 1. Po žemės
 nuomininko mirties su nuomos sutartimi susijusios teisės ir pareigos pereina jo
-įpėdiniams, jeigu šie jų neatsisako. Jeigu žemės nuomininko įpėdiniai žemės nuomos
-sutarties atsisako, tai jie turi atlyginti nuomotojui dėl to atsiradusius
-nuostolius.
+įpėdiniams, jeigu šie jų neatsisako. Jeigu žemės nuomininko įpėdiniai žemės
+nuomos sutarties atsisako, tai jie turi atlyginti nuomotojui dėl to
+atsiradusius nuostolius.
 2. Jeigu žemės
 nuomininkas yra juridinis asmuo ir jis reorganizuojamas, tai jo pagal sutartį
 turėtos teisės ir pareigos pereina naujam juridiniam asmeniui.
@@ -26039,11 +26063,11 @@ registre.
 
 6.560
 straipsnis. Nuomotojo pareiga pranešti apie nuomos sutartį
-Prieš
-parduodamas ar kitaip perleisdamas nuomojamą žemės sklypą arba jį įkeisdamas ar
-kitaip teises į jį suvaržydamas, nuomotojas privalo pranešti žemės sklypo
-įgijėjui ir būsimam įkaito turėtojui apie nuomos sutartį, o nuomininkui – apie
-numatomą žemės sklypo perleidimą, įkeitimą ar kitokį teisių į jį suvaržymą.
+Prieš parduodamas
+ar kitaip perleisdamas nuomojamą žemės sklypą arba jį įkeisdamas ar kitaip
+teises į jį suvaržydamas, nuomotojas privalo pranešti žemės sklypo įgijėjui ir
+būsimam įkaito turėtojui apie nuomos sutartį, o nuomininkui – apie numatomą
+žemės sklypo perleidimą, įkeitimą ar kitokį teisių į jį suvaržymą.
 
 6.561
 straipsnis. Draudimas išnuomoti įkeistą žemę
@@ -26066,8 +26090,8 @@ asmuo, kuris buvo žemės nuomininkas, likviduojamas;
 4) kai nuomojama
 žemė parduodama, padovanojama ar kitaip perleidžiama nuomininkui;
 5) kai žemės
-nuomos sutartis nutraukiama šio kodekso 6.563, 6.564 ir 6.565 straipsniuose
-numatytais pagrindais;
+nuomos sutartis nutraukiama šio kodekso 6.563, 6.564 ir 6.565 straipsniuose numatytais
+pagrindais;
 6) šalių susitarimu.
 
 6.563 straipsnis. Žemės nuomos sutarties
@@ -26203,10 +26227,10 @@ nutraukti sutartį ir atlyginti nuostolius.
 
 6.572
 straipsnis. Lizingo sutarties įtaka tretiesiems asmenims
-1. Lizingo davėjas
-savo nuosavybės teisę į lizingo sutarties dalyką, kuris nėra registruojamas
-daiktas, gali panaudoti prieš trečiuosius asmenis tik tuo atveju, jeigu lizingo
-sutartis buvo įregistruota įstatymų nustatyta tvarka.
+1. Lizingo
+davėjas savo nuosavybės teisę į lizingo sutarties dalyką, kuris nėra
+registruojamas daiktas, gali panaudoti prieš trečiuosius asmenis tik tuo
+atveju, jeigu lizingo sutartis buvo įregistruota įstatymų nustatyta tvarka.
 2. Lizingo
 gavėjo bankroto atveju lizingo davėjas gali panaudoti savo teises prieš lizingo
 gavėjo kreditorius ir administratorių tik tuo atveju, jeigu lizingo sutartis
@@ -26220,10 +26244,10 @@ gavėjas.
 
 6.573
 straipsnis. Pardavėjo atsakomybė
-1. Lizingo
-gavėjas turi teisę pareikšti tiesiogiai pardavėjui visus reikalavimus,
-atsirandančius iš lizingo dalyko pirkimo–pardavimo sutarties (dėl turto kokybės
-ir komplektiškumo, perdavimo terminų ir kt.). Lizingo gavėjas turi visas šioje
+1. Lizingo gavėjas
+turi teisę pareikšti tiesiogiai pardavėjui visus reikalavimus, atsirandančius
+iš lizingo dalyko pirkimo–pardavimo sutarties (dėl turto kokybės ir
+komplektiškumo, perdavimo terminų ir kt.). Lizingo gavėjas turi visas šioje
 knygoje numatytas pirkėjo teises ir pareigas, išskyrus pareigą sumokėti už
 įsigytą turtą, taip, kaip jis jas turėtų, jeigu būtų pirkimo–pardavimo
 sutarties šalis. Tačiau lizingo gavėjas neturi teisės nutraukti
@@ -26249,8 +26273,8 @@ lizingo gavėjas to nepadaro, lizingo davėjas turi teisę reikalauti sumokėti
 periodines įmokas prieš terminą arba nutraukti lizingo sutartį. Kai lizingo
 sutartis nutraukta, lizingo davėjas turi teisę reikalauti grąžinti jam
 sutarties dalyką bei išieškoti iš lizingo gavėjo tokio dydžio nuostolius, kad
-jie lizingo davėją grąžintų į tokią padėtį, kokia būtų buvusi, jeigu lizingo
-gavėjas būtų tinkamai įvykdęs sutartį.
+jie lizingo davėją grąžintų į tokią padėtį, kokia būtų buvusi, jeigu lizingo gavėjas
+būtų tinkamai įvykdęs sutartį.
 
 XXXI skyrius
 Gyvenamosios patalpos nuoma
@@ -26405,8 +26429,8 @@ straipsnis. Gyvenamosios patalpos nuomos mokestis
 gyvenamosios patalpos nuomą nuomininkas moka nuomos mokestį (buto
 nuompinigius).
 2. Gyvenamosios
-patalpos nuomos mokestį nuomininkas turi sumokėti kas mėnesį, ne vėliau kaip iki
-kito, po išgyventojo, mėnesio dvidešimtos kalendorinės dienos, jeigu šalių
+patalpos nuomos mokestį nuomininkas turi sumokėti kas mėnesį, ne vėliau kaip
+iki kito, po išgyventojo, mėnesio dvidešimtos kalendorinės dienos, jeigu šalių
 susitarimu nenustatytas kitas terminas. Valstybės ir savivaldybių gyvenamųjų
 patalpų nuomos mokestis apskaičiuojamas Vyriausybės nustatyta tvarka.
 3. Įmonių,
@@ -26426,13 +26450,12 @@ mokestį už pirmąjį nuomos mėnesį.
 6. Gyvenamosios
 patalpos nuomos sutartyje gali būti numatyta, kad šalių susitarimu nuomos
 mokestis gali būti perskaičiuojamas, bet ne daugiau kaip vieną kartą per metus.
-Nuomos sutarties sąlygos, suteikiančios teisę nuomotojui vienašališkai
-perskaičiuoti nuomos mokestį arba reikalauti jo perskaičiavimo nepraėjus
-dvylikai mėnesių po nuomos sutarties sudarymo ar daugiau kaip vieną kartą per
-metus, negalioja.
+Nuomos sutarties sąlygos, suteikiančios teisę nuomotojui vienašališkai perskaičiuoti
+nuomos mokestį arba reikalauti jo perskaičiavimo nepraėjus dvylikai mėnesių po
+nuomos sutarties sudarymo ar daugiau kaip vieną kartą per metus, negalioja.
 7. Kilus tarp
-šalių ginčui, nuomininkas turi teisę nuomos mokestį sumokėti į depozitinę
-sąskaitą šio kodekso 6.56 straipsnio nustatyta tvarka.
+šalių ginčui, nuomininkas turi teisę nuomos mokestį sumokėti į depozitinę sąskaitą
+šio kodekso 6.56 straipsnio nustatyta tvarka.
 
 6.584
 straipsnis. Mokestis už vandenį, energiją ir komunalines paslaugas
@@ -26485,8 +26508,8 @@ išskyrus šio straipsnio 4 dalyje numatytą atvejį.
 savivaldybės gyvenamosios patalpos nuomos sutartį pripažinus negaliojančia dėl
 to, kad pažeistos kitų asmenų pagrįstos teisės į šią gyvenamąją patalpą, bet
 nuomininkas nežinojo ir negalėjo to žinoti, nuomininkas ir visi su juo
-gyvenantys asmenys iškeldinami suteikiant kitą gyvenamąją patalpą. Kitais
-atvejais nuomininkas turi teisę tik į jo patirtų nuostolių atlyginimą.
+gyvenantys asmenys iškeldinami suteikiant kitą gyvenamąją patalpą. Kitais atvejais
+nuomininkas turi teisę tik į jo patirtų nuostolių atlyginimą.
 5. Gyvenamosios
 patalpos nuomos sutartis gali būti pripažinta negaliojančia per trejų metų
 ieškinio senaties terminą. Šis terminas skaičiuojamas nuo sutarties sudarymo
@@ -26497,8 +26520,8 @@ straipsnis. Gyvenamosios patalpos nuomotojo pareigos
 1. Gyvenamosios
 patalpos nuomotojas privalo perduoti nuomininkui laisvą, tinkamą gyventi
 gyvenamąją patalpą, nurodytą sutartyje. Patalpa laikoma netinkama gyventi,
-jeigu yra tokios būklės, kad gyvenimas joje keltų grėsmę nuomininko ar jo šeimos
-narių sveikatai ar saugumui, ar visuomenės saugumui ir sveikatai.
+jeigu yra tokios būklės, kad gyvenimas joje keltų grėsmę nuomininko ar jo
+šeimos narių sveikatai ar saugumui, ar visuomenės saugumui ir sveikatai.
 2. Nuomotojas
 neturi teisės atsisakyti sudaryti gyvenamosios patalpos nuomos sutartį arba ją
 pratęsti ar nustatyti sunkesnes nuomos sąlygas vien tuo pagrindu, kad
@@ -26535,9 +26558,9 @@ vaikai, jų sutuoktiniai (sugyventiniai) ir nuomininko vaikaičiai priskiriami
 prie šeimos narių, jei jie su nuomininku turi bendrą ūkį.
 3. Globėjai ir
 globotiniai, apsigyvenę globėjo arba globotinio gyvenamojoje patalpoje, neįgyja
-globėjo ar globotinio šeimos narių teisių. Jeigu globai pasibaigus jie toliau kartu
-gyvena ir bendrai tvarko namų ūkį, tai bet kurio iš jų reikalavimu šeimos nariu
-gali būti pripažinti teismo tvarka.
+globėjo ar globotinio šeimos narių teisių. Jeigu globai pasibaigus jie toliau
+kartu gyvena ir bendrai tvarko namų ūkį, tai bet kurio iš jų reikalavimu šeimos
+nariu gali būti pripažinti teismo tvarka.
 4. Artimieji
 giminaičiai, kiti išlaikytiniai, kartu su nuomininku, jo šeimos nariais ar
 vienu iš jų išgyvenę ne mažiau kaip vienerius metus ir su jais bendrai tvarkę
@@ -26581,8 +26604,8 @@ Nepilnamečiams vaikams apgyvendinti pas jų tėvus šio sutikimo nereikia. Įmo
 komercinėmis sąlygomis, nuomininkas apgyvendinti šioje dalyje nurodytus asmenis
 turi teisę tik nuomotojo leidimu. Tokio leidimo nereikia apgyvendinti
 nuomininko ar jo šeimos nario sutuoktiniui (sugyventiniui) ir nepilnamečiams jų
-vaikams. Gyvenamosios patalpos nuomos sutartyje gali būti numatomos ir kitos
-šeimos narių apgyvendinimo sąlygos.
+vaikams. Gyvenamosios patalpos nuomos sutartyje gali būti numatomos ir kitos šeimos
+narių apgyvendinimo sąlygos.
 3.
 Apgyvendintas šeimos narys įgyja lygias su kitais nuomininko šeimos nariais ir
 buvusiais šeimos nariais teises į nuomojamą gyvenamąją patalpą ir pareigas, jei
@@ -26656,13 +26679,13 @@ nuomininkas, jo šeimos narys ar visi nuomininko šeimos nariai išvyksta į kit
 vietovę ar užsienį ilgiau kaip šešiems mėnesiams, jo nuomojama valstybės ar
 savivaldybės gyvenamoji patalpa gali būti rezervuojama. Gyvenamoji patalpa
 rezervuojama su sąlyga, jeigu bus mokamas nuomos mokestis ir mokestis už
-komunalines paslaugas. Sprendimą rezervuoti priima atitinkama valstybės ar savivaldybės
-institucija. Atsisakymas rezervuoti gali būti ginčijamas teismo tvarka.
-Gyvenamosios patalpos rezervavimas įforminamas rašytine atitinkamos valstybės
-ar savivaldos institucijos ir išvykstančiųjų sutartimi, jeigu pasiliekantys
-šeimos nariai sutinka. Savo sutikimą pasiliekantieji duoda pasirašydami
-rezervavimo sutartyje. Atsisakymas duoti sutikimą gali būti ginčijamas teismo
-tvarka.
+komunalines paslaugas. Sprendimą rezervuoti priima atitinkama valstybės ar
+savivaldybės institucija. Atsisakymas rezervuoti gali būti ginčijamas teismo
+tvarka. Gyvenamosios patalpos rezervavimas įforminamas rašytine atitinkamos
+valstybės ar savivaldos institucijos ir išvykstančiųjų sutartimi, jeigu
+pasiliekantys šeimos nariai sutinka. Savo sutikimą pasiliekantieji duoda
+pasirašydami rezervavimo sutartyje. Atsisakymas duoti sutikimą gali būti
+ginčijamas teismo tvarka.
 
 6.594 straipsnis. Naudojimasis
 rezervuota valstybės ar savivaldybės gyvenamąja patalpa
@@ -26674,12 +26697,12 @@ subnuomos sutartį kitiems asmenims arba apgyvendinti joje laikinus gyventojus.
 Rezervavimo sutartyje gali būti numatoma, jog valstybė ar savivaldybė išnuomos
 gyvenamąją patalpą pagal terminuotą nuomos sutartį.
 2. Sugrįžus
-rezervuotos gyvenamosios patalpos nuomininkui ar jo šeimos nariui, jų reikalavimu
-asmenys, apgyvendinti toje gyvenamojoje patalpoje, turi tuoj pat ją patuštinti,
-nepaisant rezervavimo termino pasibaigimo.
+rezervuotos gyvenamosios patalpos nuomininkui ar jo šeimos nariui, jų
+reikalavimu asmenys, apgyvendinti toje gyvenamojoje patalpoje, turi tuoj pat ją
+patuštinti, nepaisant rezervavimo termino pasibaigimo.
 3. Asmenys,
-nepatuštinę rezervuotos gyvenamosios patalpos, be jokio išankstinio įspėjimo
-iškeldinami ir kita gyvenamoji patalpa jiems nesuteikiama.
+nepatuštinę rezervuotos gyvenamosios patalpos, be jokio išankstinio įspėjimo iškeldinami
+ir kita gyvenamoji patalpa jiems nesuteikiama.
 
 6.595
 straipsnis. Gyvenamosios patalpos subnuoma
@@ -26698,9 +26721,8 @@ Jeigu subnuomos sutartis sudaryta nenurodant termino, nuomininkas privalo prieš
 tris mėnesius įspėti subnuomininką apie subnuomos sutarties nutraukimą. Jeigu
 subnuomininkas atsisako patuštinti gyvenamąją patalpą, jis turi būti teismo
 tvarka iškeldintas ir kita gyvenamoji patalpa jam nesuteikiama.
-4. Sudarius
-subnuomos sutartį, atsakingu pagal nuomos sutartį nuomotojui ir toliau lieka
-nuomininkas.
+4. Sudarius subnuomos
+sutartį, atsakingu pagal nuomos sutartį nuomotojui ir toliau lieka nuomininkas.
 
 6.596
 straipsnis. Laikini gyventojai
@@ -26725,8 +26747,8 @@ laikinų gyventojų iškeldinimas pasibaigus gyvenamosios patalpos nuomos
 sutarčiai
 1. Pasibaigus
 gyvenamosios patalpos nuomos sutarčiai, kartu pasibaigia ir subnuomos sutartis.
-Subnuomininkas, taip pat laikini gyventojai, atsisakę išsikelti iš patalpos,
-iškeldinami per teismą ir kita gyvenamoji patalpa jiems nesuteikiama.
+Subnuomininkas, taip pat laikini gyventojai, atsisakę išsikelti iš patalpos, iškeldinami
+per teismą ir kita gyvenamoji patalpa jiems nesuteikiama.
 2. Subnuomos
 sutarčiai netaikomos taisyklės, nustatančios nuomininko pirmenybės teisę
 pratęsti nuomos sutartį naujam terminui.
@@ -26759,29 +26781,29 @@ nuomininko šeimos narys ir buvęs šeimos narys turi teisę sudaryti atskirą
 gyvenamosios patalpos nuomos sutartį (padalyti butą), jeigu su tuo sutinka
 nuomotojas, nuomininkas ir kiti pilnamečiai šeimos nariai. Tokiam šeimos
 nariui, atsižvelgiant į jam tenkančią gyvenamojo ploto dalį, gali būti
-išnuomojama atskira izoliuota gyvenamoji patalpa. Tokiu atveju su kiekvienu nuomininku
-sudaromos atskiros gyvenamųjų patalpų nuomos sutartys. Nuomininkas, pilnamečiai
-šeimos nariai ar buvę šeimos nariai gali nustatyti nuomojamos gyvenamosios
-patalpos naudojimosi tvarką ir sąlygas nekeisdami nuomos sutarties.
+išnuomojama atskira izoliuota gyvenamoji patalpa. Tokiu atveju su kiekvienu
+nuomininku sudaromos atskiros gyvenamųjų patalpų nuomos sutartys. Nuomininkas,
+pilnamečiai šeimos nariai ar buvę šeimos nariai gali nustatyti nuomojamos
+gyvenamosios patalpos naudojimosi tvarką ir sąlygas nekeisdami nuomos sutarties.
 2. Ginčai,
 kylantys dėl buto padalijimo, nuomojamos gyvenamosios patalpos naudojimosi
 tvarkos ir sąlygų nustatymo, sprendžiami teismo tvarka.
 
 6.600 straipsnis. Sutarties pakeitimas,
 kai viena gyvenamoji patalpa keičiama į kelias
-1. Valstybė ar
-savivaldybė, turėdama galimybių, ir nuomininkui, jo šeimos nariams bei
-buvusiems šeimos nariams sutikus, jų nuomojamą gyvenamąją patalpą gali pakeisti
-į kelias. Šiuo atveju kiekvienam šeimos nariui suteikiama ne daugiau kaip
-dešimt kvadratinių metrų sutartinio gyvenamosios patalpos ploto, o turėta
-gyvenamoji patalpa paliekama savivaldybei. Jeigu nuomininkas, pilnamečiai
-šeimos nariai ar buvę šeimos nariai pageidauja, viena savivaldybės gyvenamosios
-patalpos nuomos sutartis gali būti pakeista į kelias. Ginčus dėl sutarties
-pakeitimo, kai viena gyvenamoji patalpa pakeičiama į kelias, sprendžia teismas.
+1. Valstybė ar savivaldybė,
+turėdama galimybių, ir nuomininkui, jo šeimos nariams bei buvusiems šeimos
+nariams sutikus, jų nuomojamą gyvenamąją patalpą gali pakeisti į kelias. Šiuo
+atveju kiekvienam šeimos nariui suteikiama ne daugiau kaip dešimt kvadratinių
+metrų sutartinio gyvenamosios patalpos ploto, o turėta gyvenamoji patalpa
+paliekama savivaldybei. Jeigu nuomininkas, pilnamečiai šeimos nariai ar buvę
+šeimos nariai pageidauja, viena savivaldybės gyvenamosios patalpos nuomos
+sutartis gali būti pakeista į kelias. Ginčus dėl sutarties pakeitimo, kai viena
+gyvenamoji patalpa pakeičiama į kelias, sprendžia teismas.
 2. Naujas
 sutartis sudarę nuomininkai ir jų šeimų nariai, iki sutarties pakeitimo
-neturėję teisės į valstybės paramą, šią teisę gali įgyti praėjus penkeriems
-metams po sutarties pakeitimo.
+neturėję teisės į valstybės paramą, šią teisę gali įgyti praėjus penkeriems metams
+po sutarties pakeitimo.
 
 6.601 straipsnis. Sutarties pakeitimas
 nuomininkams susijungus į vieną šeimą
@@ -26799,10 +26821,10 @@ dėl kito šeimos nario pripažinimo nuomininku
 1. Nuomininko ir
 jo šeimos narių susitarimu pirminis nuomininkas gali būti pakeistas kitu.
 2. Nuomininko
-šeimos narių susitarimu gyvenamosios patalpos nuomos sutartis pakeičiama nuomininkui
-mirus, jeigu nuomininko šeimos nariai ir toliau gyvena nuomojamoje gyvenamojoje
-patalpoje ir per du mėnesius po nuomininko mirties informuoja apie tai
-nuomotoją.
+šeimos narių susitarimu gyvenamosios patalpos nuomos sutartis pakeičiama
+nuomininkui mirus, jeigu nuomininko šeimos nariai ir toliau gyvena nuomojamoje
+gyvenamojoje patalpoje ir per du mėnesius po nuomininko mirties informuoja apie
+tai nuomotoją.
 3. Ginčai,
 kylantys dėl šeimos nario pripažinimo nuomininku, sprendžiami teismo tvarka.
 
@@ -26863,25 +26885,25 @@ persikelti į kitą gyvenamąją patalpą. Pasiūlyta gyvenamoji patalpa turi
 atitikti sanitarinius ir techninius reikalavimus. Jeigu nuomininkas atsisako
 persikelti į pasiūlytą patalpą, nuomotojas gali reikalauti perkeldinti jį
 teismo tvarka.
-2. Tais
-atvejais, jei nuomojama gyvenamoji patalpa po kapitalinio remonto ar
-rekonstrukcijos padidėtų ar sumažėtų, nuomininkas turi teisę pasirinkti,
-nuomoti tą patalpą ar ne. Jeigu nuomininkas sutinka nuomoti po remonto ar
-rekonstrukcijos padidėjusią ar sumažėjusią gyvenamąją patalpą, šio straipsnio 1
-dalyje nustatyta tvarka jis persikelia arba perkeldinamas remonto ar
-rekonstrukcijos laikui į kitą gyvenamąją patalpą.
+2. Tais atvejais,
+jei nuomojama gyvenamoji patalpa po kapitalinio remonto ar rekonstrukcijos
+padidėtų ar sumažėtų, nuomininkas turi teisę pasirinkti, nuomoti tą patalpą ar
+ne. Jeigu nuomininkas sutinka nuomoti po remonto ar rekonstrukcijos padidėjusią
+ar sumažėjusią gyvenamąją patalpą, šio straipsnio 1 dalyje nustatyta tvarka jis
+persikelia arba perkeldinamas remonto ar rekonstrukcijos laikui į kitą
+gyvenamąją patalpą.
 3. Per
 kapitalinio remonto ar rekonstrukcijos laiką gyvenamosios patalpos nuomos
 sutartis nenutrūksta, tačiau buto nuompinigius nuomininkas turi teisę mokėti už
 laikinai suteiktą gyvenamąją patalpą.
 4. Į
 suremontuotą gyvenamąją patalpą nuomininkas turi teisę persikelti pasibaigus
-kapitaliniam remontui ar rekonstrukcijai. Jei nuomininkas nesutinka nuomoti
-padidėjusią ar sumažėjusią gyvenamąją patalpą, taip pat kai dėl kapitalinio
-remonto ar rekonstrukcijos nuomojamoji patalpa neišlieka, nuomininkui
-suteikiama kita tinkamai įrengta gyvenamoji patalpa. Jeigu nuomininkas atsisako
-persikelti į suteikiamą kitą tinkamai įrengtą gyvenamąją patalpą, nuomotojas
-gali jį perkeldinti teismo tvarka.
+kapitaliniam remontui ar rekonstrukcijai. Jei nuomininkas nesutinka nuomoti padidėjusią
+ar sumažėjusią gyvenamąją patalpą, taip pat kai dėl kapitalinio remonto ar
+rekonstrukcijos nuomojamoji patalpa neišlieka, nuomininkui suteikiama kita
+tinkamai įrengta gyvenamoji patalpa. Jeigu nuomininkas atsisako persikelti į
+suteikiamą kitą tinkamai įrengtą gyvenamąją patalpą, nuomotojas gali jį
+perkeldinti teismo tvarka.
 5. Įmonių,
 įstaigų, organizacijų ir fizinių asmenų komercinėmis sąlygomis nuomojamų
 gyvenamųjų patalpų patuštinimo kapitalinio remonto ar rekonstrukcijos laikui
@@ -26972,9 +26994,9 @@ straipsnis. Nuomininko teisė nutraukti sutartį
 patalpos nuomininkas turi teisę nutraukti nuomos sutartį, prieš mėnesį raštu
 įspėjęs nuomotoją. Jeigu nuomininkas neįvykdo šio reikalavimo, nuomotojas turi
 teisę į susidariusių nuostolių atlyginimą.
-2. Iki įspėjimo termino
-pabaigos nuomininkas gali atšaukti įspėjimą, jei nuomotojas su kitu nuomininku
-nėra sudaręs tos gyvenamosios patalpos nuomos sutarties.
+2. Iki įspėjimo
+termino pabaigos nuomininkas gali atšaukti įspėjimą, jei nuomotojas su kitu
+nuomininku nėra sudaręs tos gyvenamosios patalpos nuomos sutarties.
 3. Kai
 nuomininkas, jo šeimos nariai ir buvę šeimos nariai išvyksta gyventi kitur,
 gyvenamosios patalpos nuomos sutartis laikoma nutraukta nuo išvykimo dienos.
@@ -27116,10 +27138,10 @@ jeigu įstatymai nenustato kitaip.
 2. Tarnybinių
 gyvenamųjų patalpų naudojimo ir apskaitos tvarką nustato Vyriausybė arba jos
 įgaliota institucija.
-3. Tarnybinėmis
-gyvenamosiomis patalpomis naudojamasi laikantis šio kodekso 6.581–6.587, 6.590
-straipsnio 1 dalyje, 6.605 ir 6.606 straipsniuose nustatytų gyvenamosios
-patalpos nuomos sutarties taisyklių.
+3. Tarnybinėmis gyvenamosiomis
+patalpomis naudojamasi laikantis šio kodekso 6.581–6.587, 6.590 straipsnio 1
+dalyje, 6.605 ir 6.606 straipsniuose nustatytų gyvenamosios patalpos nuomos
+sutarties taisyklių.
 
 6.620
 straipsnis. Iškeldinimas iš tarnybinių gyvenamųjų patalpų
@@ -27137,14 +27159,14 @@ gyvenamųjų patalpų iškeldinamiems fiziniams asmenims suteikiama kita gyvenam
 patalpa šio kodekso 6.616 straipsnyje numatytais atvejais, taip pat kai
 iškeldinami asmenys yra:
 1) darbuotojai
-(tarnautojai), atleisti iš darbo (tarnybos) dėl to, kad tapo I ar II grupės
-invalidais dėl su darbu (tarnyba) susijusių priežasčių;
+(tarnautojai), atleisti iš darbo (tarnybos) dėl to, kad tapo I ar II grupės invalidais
+dėl su darbu (tarnyba) susijusių priežasčių;
 2) dėl su darbu
 (tarnyba) susijusių priežasčių žuvusio ar dingusio be žinios darbuotojo
 (tarnautojo) tarnybinės gyvenamosios patalpos nuomininko šeimos nariai.
 
-6.622 straipsnis. Kitos gyvenamosios
-patalpos suteikimas iškeldinamiems fiziniams asmenims
+6.622 straipsnis. Kitos gyvenamosios patalpos
+suteikimas iškeldinamiems fiziniams asmenims
 Kita gyvenamoji
 patalpa, suteikiama iškeldinamiems fiziniams asmenims, turi būti toje pat
 gyvenamojoje vietovėje ir turi atitikti sanitarinius bei techninius
@@ -27306,11 +27328,11 @@ perdavimas naudotis neatlygintinai nėra pagrindas pasikeisti ar pasibaigti
 trečiųjų asmenų teisėms į tą daiktą, jeigu tos teisės buvo įregistruotos
 įstatymų nustatyta tvarka viešame registre, išskyrus atvejus, kai pagal
 įstatymus tų teisių registruoti nereikia.
-2. Sudarant daikto
-perdavimo naudotis neatlygintinai sutartį, panaudos davėjas privalo įspėti
-panaudos gavėją apie trečiųjų asmenų teises į perduodamą daiktą. Jeigu ši
-pareiga neįvykdoma, panaudos gavėjas turi teisę reikalauti nutraukti sutartį ir
-atlyginti tiesioginius nuostolius.
+2. Sudarant
+daikto perdavimo naudotis neatlygintinai sutartį, panaudos davėjas privalo
+įspėti panaudos gavėją apie trečiųjų asmenų teises į perduodamą daiktą. Jeigu
+ši pareiga neįvykdoma, panaudos gavėjas turi teisę reikalauti nutraukti sutartį
+ir atlyginti tiesioginius nuostolius.
 
 6.636
 straipsnis. Panaudos gavėjo pareiga išlaikyti ir saugoti daiktą
@@ -27324,9 +27346,9 @@ straipsnis. Panaudos gavėjo pareiga naudoti daiktą pagal paskirtį
 1. Panaudos
 gavėjas privalo naudoti jam perduotą daiktą tik pagal sutartyje numatytą
 paskirtį.
-2. Be
-išankstinio rašytinio panaudos davėjo sutikimo panaudos gavėjas neturi teisės
-duoti gautąjį daiktą naudotis trečiajam asmeniui.
+2. Be išankstinio
+rašytinio panaudos davėjo sutikimo panaudos gavėjas neturi teisės duoti gautąjį
+daiktą naudotis trečiajam asmeniui.
 
 6.638
 straipsnis. Daikto atsitiktinio žuvimo ar sugedimo rizika
@@ -27344,8 +27366,8 @@ sunaikinti nuosavą daiktą, tai jis turi teisę reikalauti iš panaudos davėjo
 kompensuoti padarytas būtinas ir neatidėliotinas išlaidas perduotam daiktui
 išsaugoti.
 3. Panaudos
-gavėjas neatsako už atsitiktinį daikto žuvimą ar sugedimą jo normalaus naudojimo
-pagal sutartyje numatytą paskirtį metu.
+gavėjas neatsako už atsitiktinį daikto žuvimą ar sugedimą jo normalaus
+naudojimo pagal sutartyje numatytą paskirtį metu.
 
 6.639
 straipsnis. Atsakomybė už žalą, padarytą tretiesiems asmenims
@@ -27410,10 +27432,10 @@ straipsnis. Šalių pasikeitimas daikto neatlygintinio naudojimo sutartyje
 1. Panaudos
 davėjas turi teisę daiktą parduoti ar perduoti jį atlygintinai naudotis
 trečiajam asmeniui. Tokiu atveju naujam daikto savininkui ar naudotojui pereina
-teisės ir pareigos pagal anksčiau sudarytą panaudos sutartį, jeigu registruotina
-panaudos sutartis buvo įstatymų nustatyta tvarka įregistruota viešame registre
-arba apie ją naujasis savininkas ir naudotojas sutarties sudarymo metu žinojo
-arba turėjo žinoti.
+teisės ir pareigos pagal anksčiau sudarytą panaudos sutartį, jeigu
+registruotina panaudos sutartis buvo įstatymų nustatyta tvarka įregistruota
+viešame registre arba apie ją naujasis savininkas ir naudotojas sutarties
+sudarymo metu žinojo arba turėjo žinoti.
 2. Panaudos
 davėjui mirus ar jį reorganizavus, jo teisės ir pareigos pereina jo teisių
 perėmėjams.
@@ -27520,12 +27542,12 @@ straipsnis. Generalinis rangovas ir subrangovas
 1. Rangovas turi
 teisę pasitelkti savo prievolėms įvykdyti kitus asmenis (subrangovus), jeigu
 įstatymai ar rangos sutartis nenustato, kad užduotį privalo įvykdyti pats
-rangovas. Jeigu užduočiai vykdyti yra pasitelkti subrangovai, tai rangovas
-tampa generaliniu rangovu.
-2. Jeigu rangovas
-sutarčiai įvykdyti pasitelkė subrangovus pažeisdamas įstatymų ar sutarties
-nustatytas taisykles, jis atsako užsakovui už nuostolius, kuriuos padarė
-vykdydami sutartį subrangovai.
+rangovas. Jeigu užduočiai vykdyti yra pasitelkti subrangovai, tai rangovas tampa
+generaliniu rangovu.
+2. Jeigu
+rangovas sutarčiai įvykdyti pasitelkė subrangovus pažeisdamas įstatymų ar
+sutarties nustatytas taisykles, jis atsako užsakovui už nuostolius, kuriuos
+padarė vykdydami sutartį subrangovai.
 3. Generalinis
 rangovas atsako užsakovui už subrangovų prievolių neįvykdymą ar netinkamą
 įvykdymą, o subrangovams – už užsakovo prievolių neįvykdymą ar netinkamą
@@ -27595,9 +27617,9 @@ viso darbų kiekio arba visų darbams atlikti būtinų išlaidų.
 6. Kai rangovo
 tiekiamų medžiagų ar įrenginių kaina arba paslaugų, kurias rangovui teikia
 tretieji asmenys, kaina padidėja iš esmės ir šio kainų padidėjimo rangovas
-negalėjo numatyti rangos sutarties sudarymo momentu, rangovas turi teisę reikalauti
-padidinti darbų kainą arba nutraukti sutartį pagal šio kodekso 6.204 straipsnio
-nustatytas taisykles.
+negalėjo numatyti rangos sutarties sudarymo momentu, rangovas turi teisę
+reikalauti padidinti darbų kainą arba nutraukti sutartį pagal šio kodekso 6.204
+straipsnio nustatytas taisykles.
 
 6.654
 straipsnis. Rangovo ekonomija
@@ -27622,10 +27644,10 @@ numatytais atvejais.
 
 6.656
 straipsnis. Rangovo teisė išieškoti jam priklausantį atlyginimą
-Jeigu užsakovas
-nevykdo savo įsipareigojimo sumokėti rangos sutartyje nustatytą atlyginimą arba
-kitokią sutarties šalių sutartą sumą, rangovas turi teisę išieškoti jam pagal
-sutartį priklausančias sumas už atliktą darbą iš užsakovui priklausančių
+Jeigu
+užsakovas nevykdo savo įsipareigojimo sumokėti rangos sutartyje nustatytą
+atlyginimą arba kitokią sutarties šalių sutartą sumą, rangovas turi teisę
+išieškoti jam pagal sutartį priklausančias sumas už atliktą darbą iš užsakovui priklausančių
 įrenginių, likusių medžiagų ir kito užsakovui priklausančio turto, kol
 užsakovas visiškai su juo neatsiskaitys, arba gali sulaikyti darbų rezultatą
 tol, kol užsakovas tinkamai neįvykdys savo prievolės.
@@ -27652,9 +27674,9 @@ per nustatytą terminą šio reikalavimo neįvykdo, – atsisakyti sutarties ir 
 reikalauti atlyginti nuostolius, arba pavesti trečiajam asmeniui darbą
 pataisyti rangovo sąskaita.
 4. Jei yra
-svarbių priežasčių, užsakovas turi teisę bet kada, kol darbas nebaigtas,
-atsisakyti sutarties kartu sumokėdamas rangovui atlyginimą už atliktą darbo
-dalį ir atlygindamas nuotolius, padarytus dėl sutarties nutraukimo, įskaitant į
+svarbių priežasčių, užsakovas turi teisę bet kada, kol darbas nebaigtas, atsisakyti
+sutarties kartu sumokėdamas rangovui atlyginimą už atliktą darbo dalį ir
+atlygindamas nuotolius, padarytus dėl sutarties nutraukimo, įskaitant į
 nuostolius tai, ką rangovas sutaupo dėl sutarties nutraukimo.
 5. Jeigu darbų
 priėmimo metu nustatomi darbo trūkumai, užsakovas turi teisę atskaityti iš
@@ -27683,11 +27705,11 @@ nustatytą terminą, o jeigu jis nenustatytas, – per protingą terminą, arba,
 jeigu neįvykdo laiku gautų užsakovo nurodymų, neturi teisės remtis šio
 straipsnio 1 dalyje nurodytomis aplinkybėmis ir atsako už daikto trūkumus.
 3. Jeigu
-užsakovas nepaiso laiku padaryto ir pagrįsto rangovo įspėjimo apie šio
-straipsnio 1 dalyje numatytas aplinkybes ir per protingą terminą nepakeičia
-netinkamos ar blogos kokybės medžiagų, kito turto ar dokumentų, nepakeičia savo
-nurodymų dėl darbo atlikimo būdo arba nepašalina kitų aplinkybių, sudarančių
-grėsmę atliekamo darbo tinkamumui ar tvirtumui, rangovas turi teisę atsisakyti
+užsakovas nepaiso laiku padaryto ir pagrįsto rangovo įspėjimo apie šio straipsnio
+1 dalyje numatytas aplinkybes ir per protingą terminą nepakeičia netinkamos ar
+blogos kokybės medžiagų, kito turto ar dokumentų, nepakeičia savo nurodymų dėl
+darbo atlikimo būdo arba nepašalina kitų aplinkybių, sudarančių grėsmę
+atliekamo darbo tinkamumui ar tvirtumui, rangovas turi teisę atsisakyti
 sutarties ir reikalauti atlyginti nuostolius.
 
 6.660
@@ -27742,9 +27764,9 @@ paslėpti, privalo apie juos pranešti rangovui per protingą terminą po jų
 nustatymo.
 5. Jeigu tarp
 rangovo ir užsakovo kyla ginčas dėl darbo trūkumų, kiekviena šalis turi teisę
-reikalauti skirti ekspertizę. Ekspertizės išlaidos tenka rangovui, išskyrus atvejus,
-kai ekspertizė nenustato, kad rangovas būtų pažeidęs sutartį arba kad yra
-priežastinis ryšys tarp rangovo veiksmų ir darbų trūkumų. Tokiais atvejais
+reikalauti skirti ekspertizę. Ekspertizės išlaidos tenka rangovui, išskyrus
+atvejus, kai ekspertizė nenustato, kad rangovas būtų pažeidęs sutartį arba kad
+yra priežastinis ryšys tarp rangovo veiksmų ir darbų trūkumų. Tokiais atvejais
 ekspertizės išlaidas apmoka ta šalis, kuri reikalavo skirti ekspertizę, o jeigu
 ji buvo paskirta abiejų šalių susitarimu, – abi šalys lygiomis dalimis.
 6. Jeigu rangos
@@ -27800,8 +27822,8 @@ neatlygintinai pašalinti trūkumus per protingą terminą;
 2) atitinkamai
 sumažinti darbų kainą;
 3) atlyginti
-trūkumų šalinimo išlaidas, jeigu užsakovo teisė pašalinti trūkumus buvo
-numatyta rangos sutartyje.
+trūkumų šalinimo išlaidas, jeigu užsakovo teisė pašalinti trūkumus buvo numatyta
+rangos sutartyje.
 2. Rangovas
 vietoj trūkumų pašalinimo turi teisę neatlygintinai atlikti darbą iš naujo ir
 atlyginti užsakovui dėl sutarties įvykdymo termino praleidimo padarytus
@@ -27827,8 +27849,8 @@ reikalavimus dėl darbų rezultato trūkumų su sąlyga, jei jie buvo nustatyti 
 šiame straipsnyje nustatytus terminus.
 2. Kai nėra
 nustatytas garantinis terminas, darbų rezultato trūkumai turi būti nustatyti
-per protingą terminą, bet ne ilgesnį kaip dveji metai nuo darbų rezultato perdavimo,
-jeigu įstatymas ar rangos sutartis nenustato kitokio termino.
+per protingą terminą, bet ne ilgesnį kaip dveji metai nuo darbų rezultato
+perdavimo, jeigu įstatymas ar rangos sutartis nenustato kitokio termino.
 3. Užsakovas
 turi teisę pareikšti reikalavimus dėl darbų rezultato trūkumų, kurie buvo
 nustatyti per garantinį terminą.
@@ -27852,8 +27874,8 @@ straipsnis. Senaties terminas
 Reikalavimams, kylantiems dėl atliktų darbų trūkumų, nustatomas vienerių metų
 ieškinio senaties terminas, išskyrus šio kodekso nustatytas išimtis.
 2. Jeigu pagal
-rangos sutartį darbų rezultatas buvo priimtas dalimis, ieškinio senaties
-terminas prasideda priėmus visą darbų rezultatą.
+rangos sutartį darbų rezultatas buvo priimtas dalimis, ieškinio senaties terminas
+prasideda priėmus visą darbų rezultatą.
 3. Kai įstatymas
 ar rangos sutartis nustato garantinį terminą ir apie trūkumus buvo pareikšta
 per šį garantinį terminą, ieškinio senaties terminas prasideda nuo pareiškimo
@@ -27910,10 +27932,10 @@ gynimo ir kiti su šių teisių gynimu susiję įstatymai.
 
 6.673
 straipsnis. Užsakovo garantijos
-1. Rangovas
-neturi teisės reikalauti, kad į vartojimo rangos sutartį būtų įtraukti
-papildomas darbas ar paslaugos. Užsakovas turi teisę atsisakyti apmokėti darbus
-ar paslaugas, kurie nebuvo numatyti sutartyje.
+1. Rangovas neturi
+teisės reikalauti, kad į vartojimo rangos sutartį būtų įtraukti papildomas
+darbas ar paslaugos. Užsakovas turi teisę atsisakyti apmokėti darbus ar
+paslaugas, kurie nebuvo numatyti sutartyje.
 2. Užsakovas bet kada iki
 darbo rezultato priėmimo gali nutraukti sutartį, sumokėdamas dalį nustatytos
 kainos, proporcingą atliktam darbui.
@@ -27964,12 +27986,12 @@ ir kitiems asmenims.
 
 6.678
 straipsnis. Darbų trūkumų nustatymo teisinės pasekmės
-1. Darbų rezultato
-priėmimo metu arba jo naudojimo metu nustačius darbų rezultato trūkumus,
-užsakovas turi per šio kodekso 6.666 straipsnyje nustatytus terminus savo
-pasirinkimu pareikšti vieną iš šio kodekso 6.665 straipsnyje numatytų
-reikalavimų arba reikalauti pakartotinai ir neatlygintinai atlikti darbus arba
-atlyginti trūkumų šalinimo išlaidas.
+1. Darbų
+rezultato priėmimo metu arba jo naudojimo metu nustačius darbų rezultato
+trūkumus, užsakovas turi per šio kodekso 6.666 straipsnyje nustatytus terminus
+savo pasirinkimu pareikšti vieną iš šio kodekso 6.665 straipsnyje numatytų reikalavimų
+arba reikalauti pakartotinai ir neatlygintinai atlikti darbus arba atlyginti
+trūkumų šalinimo išlaidas.
 2. Reikalavimą
 dėl neatlygintino trūkumų pašalinimo, kai trūkumai gali kelti grėsmę užsakovo
 ar kitų asmenų gyvybei ar sveikatai, užsakovas ar jo teisių perėmėjai turi
@@ -28011,8 +28033,8 @@ straipsnis. Statybos rangos sutarties samprata
 1. Statybos
 rangos sutartimi rangovas įsipareigoja per sutartyje nustatytą terminą
 pastatyti pagal užsakovo užduotį statinį arba atlikti kitus statybos darbus, o
-užsakovas įsipareigoja sudaryti rangovui būtinas statybos darbams atlikti sąlygas,
-priimti darbų rezultatą ir sumokėti sutartyje nustatytą kainą.
+užsakovas įsipareigoja sudaryti rangovui būtinas statybos darbams atlikti
+sąlygas, priimti darbų rezultatą ir sumokėti sutartyje nustatytą kainą.
 2. Statybos
 rangos sutartis sudaroma įmonių, pastatų, gyvenamųjų namų ir kitokių statinių
 statybai ar rekonstrukcijai, taip pat montavimo, paleidimo ar kitokiems darbams
@@ -28169,10 +28191,9 @@ institucijų dalyvavimas užsakovui vykdant savo pareigas ir įgyvendinant teise
 1. Užsakovui vykdant savo
 pareigas bei įgyvendinant teises, susijusias su statybos priežiūra ir kontrole,
 taip pat dalyvauja projektuotojas ir kitos institucijos (inžinierius,
-konstruktorius, konsultantas ir kt.). Projektuotojo teisės ir pareigos,
-susijusios su statybos priežiūra ir kontrole, nustatomos užsakovo ir
-projektuotojo bei kitų institucijų sudarytoje sutartyje, taip pat statybos
-rangos sutartyje.
+konstruktorius, konsultantas ir kt.). Projektuotojo teisės ir pareigos, susijusios
+su statybos priežiūra ir kontrole, nustatomos užsakovo ir projektuotojo bei
+kitų institucijų sudarytoje sutartyje, taip pat statybos rangos sutartyje.
 2. Statinių
 sąrašą, kurių autorinę statybos priežiūrą privalo vykdyti projektuotojai,
 nustato normatyviniai statybos dokumentai.
@@ -28237,10 +28258,10 @@ statybos rangos sutarties numatytais atvejais, taip pat kai to reikalauja darbų
 pobūdis, prieš priimant darbų rezultatą turi būti atlikti bandymai bei
 kontroliniai matavimai. Tokiais atvejais darbai gali būti priimami tik esant
 teigiamiems bandymų bei kontrolinių matavimų rezultatams.
-6. Užsakovas turi teisę
-atsisakyti priimti darbų rezultatą, jeigu nustatomi trūkumai, dėl kurių jo
-neįmanoma naudoti pagal statybos rangos sutartyje numatytą paskirtį ir jeigu
-šių trūkumų rangovas ar užsakovas negali pašalinti.
+6. Užsakovas turi teisę atsisakyti
+priimti darbų rezultatą, jeigu nustatomi trūkumai, dėl kurių jo neįmanoma
+naudoti pagal statybos rangos sutartyje numatytą paskirtį ir jeigu šių trūkumų
+rangovas ar užsakovas negali pašalinti.
 
 6.695
 straipsnis. Rangovo atsakomybė už darbų kokybę
@@ -28268,9 +28289,9 @@ atsakomybės, jeigu jie įrodo, kad objektas sugriuvo ne dėl jo projektavimo ar
 konstrukcinių defektų arba ne dėl nepakankamos statybos darbų priežiūros ar
 kontrolės, o dėl rangovo ar užsakovo kaltų veiksmų.
 3. Rangovas gali
-būti atleistas nuo atsakomybės, jeigu įrodo, kad objektas sugriuvo dėl
-projektuotojo ar statybos techninio prižiūrėtojo, kuriuos pasirinko užsakovas,
-kaltės arba dėl užsakovo kaltų veiksmų.
+būti atleistas nuo atsakomybės, jeigu įrodo, kad objektas sugriuvo dėl projektuotojo
+ar statybos techninio prižiūrėtojo, kuriuos pasirinko užsakovas, kaltės arba
+dėl užsakovo kaltų veiksmų.
 4. Jeigu
 negalima nustatyti, dėl kurių konkrečiai iš šio straipsnio 1 dalyje numatytų
 asmenų kaltės statinys sugriuvo, jie visi atsako solidariai.
@@ -28299,9 +28320,9 @@ jų nustatymo pareikšti pretenziją rangovui.
 
 6.698
 straipsnis. Garantiniai terminai
-1. Rangovas, projektuotojas
-ar statybos techninis prižiūrėtojas atsako už objekto sugriuvimą ar defektus,
-jeigu objektas sugriuvo ar defektai buvo nustatyti per:
+1. Rangovas,
+projektuotojas ar statybos techninis prižiūrėtojas atsako už objekto sugriuvimą
+ar defektus, jeigu objektas sugriuvo ar defektai buvo nustatyti per:
 1) penkerius
 metus;
 2) dešimt metų –
@@ -28396,8 +28417,8 @@ projektavimo ir tyrinėjimo darbų rangos sutartį privalo:
 1) sumokėti
 rangovui sutartyje nustatytą kainą užbaigus visus darbus iš karto arba dalimis
 už sutartyje numatytus ir atliktus darbų etapus;
-2) iš rangovo
-gautą darbų rezultatą naudoti tik sutartyje numatytais tikslais, neperduoti jo
+2) iš rangovo gautą
+darbų rezultatą naudoti tik sutartyje numatytais tikslais, neperduoti jo
 tretiesiems asmenims ir be rangovo sutikimo neskelbti darbų rezultato duomenų;
 3) atliekant
 darbus ir derinant parengtus techninius dokumentus, bendradarbiauti su rangovu;
@@ -28427,10 +28448,10 @@ kodekso normos, jeigu kiti įstatymai nenustato ko kita.
 
 6.706
 straipsnis. Konkurso tvarka sudaromos rangos sutarties turinys
-Jeigu rangos sutartis
-buvo sudaryta konkurso tvarka, sutarties turinys nustatomas pagal paskelbtas
-konkurso sąlygas ir konkurso metu pateiktus rangovo, laimėjusio konkursą,
-pasiūlymus.
+Jeigu rangos
+sutartis buvo sudaryta konkurso tvarka, sutarties turinys nustatomas pagal
+paskelbtas konkurso sąlygas ir konkurso metu pateiktus rangovo, laimėjusio
+konkursą, pasiūlymus.
 
 XXXIV skyrius
 MokslINIo tYrimO, bandomIEJI, konstrAVIMO
@@ -28463,7 +28484,8 @@ užsakovo rašytinį sutikimą.
 2. Atlikdamas
 bandomuosius, konstravimo ar technologinius darbus, vykdytojas turi teisę
 pasitelkti trečiuosius asmenis, jeigu sutartis nenustato ko kita. Vykdytojo
-santykiams su trečiaisiais asmenimis atitinkamai taikomas šio kodekso 6.650 straipsnis.
+santykiams su trečiaisiais asmenimis atitinkamai taikomas šio kodekso 6.650
+straipsnis.
 
 6.709
 straipsnis. Informacijos konfidencialumas
@@ -28633,11 +28655,11 @@ straipsnis. Paslaugų kaina ir apmokėjimas
 1. Paslaugų
 kaina nustatoma šalių susitarimu ir po sutarties sudarymo gali būti keičiama
 tik sutartyje nustatyta tvarka ir atvejais.
-2. Klientas
-privalo apmokėti padidėjusią paslaugų kainą, viršijančią nustatytąją sutarties
-sudarymo momentu, tik tuo atveju, jeigu paslaugų teikėjas įrodo, kad kainą
-padidinti buvo neišvengiama norint tinkamai įvykdyti sutartį ir kad tai
-negalėjo būti numatyta sutarties sudarymo momentu.
+2. Klientas privalo
+apmokėti padidėjusią paslaugų kainą, viršijančią nustatytąją sutarties sudarymo
+momentu, tik tuo atveju, jeigu paslaugų teikėjas įrodo, kad kainą padidinti
+buvo neišvengiama norint tinkamai įvykdyti sutartį ir kad tai negalėjo būti
+numatyta sutarties sudarymo momentu.
 3. Suteikiamas
 paslaugas klientas apmoka sutartyje nustatytu laiku ir tvarka. Jeigu sutartis
 nenustato ko kita, klientas privalo sumokėti visą kainą, kai visos paslaugos
@@ -28702,17 +28724,16 @@ imtis jam prieinamų adekvačių priemonių, kad apsaugotų kliento interesus.
 2. Paslaugų
 teikėjo mirtis ar neveiksnumas nutraukia paslaugų sutartį, išskyrus atvejus,
 kai analogiškas paslaugas turi teisę ir gali taip pat kvalifikuotai teikti
-paslaugų teikėjo teisių perėmėjai. Paslaugų teikėjo įpėdiniai, žinantys apie
-užsakymą, privalo imtis jiems prieinamų adekvačių priemonių kliento interesams
-apsaugoti.
+paslaugų teikėjo teisių perėmėjai. Paslaugų teikėjo įpėdiniai, žinantys apie užsakymą,
+privalo imtis jiems prieinamų adekvačių priemonių kliento interesams apsaugoti.
 
 6.724 straipsnis. Subsidiarus kitų šio
 kodekso normų taikymas paslaugų sutartims
 Šios knygos
-normos, nustatančios bendrąsias rangos sutarties nuostatas (6.644–6.671
-straipsniai) bei reglamentuojančios vartojimo rangą (6.672–6.680 straipsniai),
-paslaugų sutartims taikomos tiek, kiek tai neprieštarauja šio kodekso
-6.716–6.723 straipsniams ir paslaugų sutarties dalyko ypatumams.
+normos, nustatančios bendrąsias rangos sutarties nuostatas (6.644–6.671 straipsniai)
+bei reglamentuojančios vartojimo rangą (6.672–6.680 straipsniai), paslaugų
+sutartims taikomos tiek, kiek tai neprieštarauja šio kodekso 6.716–6.723
+straipsniams ir paslaugų sutarties dalyko ypatumams.
 
 Antrasis skirsnis
 ASMENS
@@ -28733,9 +28754,9 @@ priežiūros paslaugų gavėjas). Šiuo atveju sutartį sudaręs asmuo yra užsa
 straipsnio 1 dalyje vartojama sąvoka „asmens sveikatos priežiūros paslaugos“
 yra veikla, įskaitant tyrimus ir su asmeniu tiesiogiai susijusius patarimus,
 kuria stengiamasi asmenį išgydyti, apsaugoti nuo susirgimo ar įvertinti jo
-sveikatos būklę. Ši sąvoka taip pat apima paciento slaugą ir su ja susijusią
-priežiūrą bei tiesioginį paciento materialinį aprūpinimą, kuris yra reikalingas
-asmens sveikatos priežiūros veiklai vykdyti, išskyrus farmacinę veiklą.
+sveikatos būklę. Ši sąvoka taip pat apima paciento slaugą ir su ja susijusią priežiūrą
+bei tiesioginį paciento materialinį aprūpinimą, kuris yra reikalingas asmens
+sveikatos priežiūros veiklai vykdyti, išskyrus farmacinę veiklą.
 3. Šio skirsnio
 taisyklės netaikomos: veiklai, kuria siekiama nustatyti asmens sveikatos būklę
 arba suteikti sveikatos priežiūrą asmeniui, kuriam teikiantysis tokią priežiūrą
@@ -28764,10 +28785,10 @@ gali numatyti atvejus, kai asmens sveikatos priežiūros paslaugų sutarties
 6.727
 straipsnis. Informacijos suteikimas pacientui
 1. Asmens
-sveikatos priežiūros paslaugų teikėjas privalo informuoti pacientą jam suprantama
-forma, paaiškindamas specialius terminus, apie jo sveikatos būklę, ligos
-diagnozę, galimus gydymo būdus, gydymo prognozę bei kitas aplinkybes, kurios
-gali turėti įtakos paciento apsisprendimui sutikti ar atsisakyti siūlomo
+sveikatos priežiūros paslaugų teikėjas privalo informuoti pacientą jam
+suprantama forma, paaiškindamas specialius terminus, apie jo sveikatos būklę,
+ligos diagnozę, galimus gydymo būdus, gydymo prognozę bei kitas aplinkybes,
+kurios gali turėti įtakos paciento apsisprendimui sutikti ar atsisakyti siūlomo
 gydymo, taip pat apie pasekmes, jeigu siūlomo gydymo atsisakytų.
 2. Asmens
 sveikatos priežiūros paslaugų teikėjas turi teisę šio straipsnio 1 dalyje
@@ -28871,14 +28892,14 @@ gydymu ar slauga nesusijusius duomenis.
 
 6.736
 straipsnis. Informacijos teikimas
-1. Asmens
-sveikatos priežiūros paslaugų teikėjas negali jokiems kitiems asmenims be
-paciento sutikimo suteikti informacijos apie pacientą arba sudaryti sąlygų
-gauti oficialių dokumentų, nurodytų šio kodekso 6.733 straipsnyje, kopijas.
-Jeigu informacija kitiems asmenims vis tiek teikiama, ji gali būti teikiama
-tiek, kiek tai nedaro žalos paciento ar kito asmens privataus gyvenimo
-interesams. Informacija apie pacientą turi būti teikiama, jeigu tai yra
-privaloma pagal įstatymus.
+1. Asmens sveikatos
+priežiūros paslaugų teikėjas negali jokiems kitiems asmenims be paciento
+sutikimo suteikti informacijos apie pacientą arba sudaryti sąlygų gauti
+oficialių dokumentų, nurodytų šio kodekso 6.733 straipsnyje, kopijas. Jeigu
+informacija kitiems asmenims vis tiek teikiama, ji gali būti teikiama tiek,
+kiek tai nedaro žalos paciento ar kito asmens privataus gyvenimo interesams.
+Informacija apie pacientą turi būti teikiama, jeigu tai yra privaloma pagal
+įstatymus.
 2. Kitais
 asmenimis nėra laikomi asmenys, kurie tiesiogiai dalyvauja vykdant medicinos
 paslaugų teikimo sutartį, taip pat asmuo, kuris veikia kaip sveikatos priežiūrą
@@ -28891,8 +28912,8 @@ ir 6.744 straipsnius. Tačiau tokiu atveju, kai asmens sveikatos priežiūros
 paslaugų teikėjas, suteikdamas informaciją apie pacientą ar sudarydamas sąlygas
 gauti tokią informaciją ar paciento dokumentų kopijas, negali būti laikomas
 atitinkančiu rūpestingumo laipsnį, kokio tikimasi iš sąžiningo asmens sveikatos
-priežiūros paslaugų teikėjo, asmens sveikatos priežiūros paslaugų teikėjas
-neturi atlikti tokių veiksmų.
+priežiūros paslaugų teikėjo, asmens sveikatos priežiūros paslaugų teikėjas neturi
+atlikti tokių veiksmų.
 
 6.737
 straipsnis. Moksliniai tyrimai
@@ -29186,12 +29207,11 @@ straipsnis. Sutarties šalių pasikeitimas
 1. Turistas turi
 teisę perleisti savo teisę į kelionę trečiajam asmeniui, kuris vykdys visas
 sutarties sąlygas.
-2. Toks
-perleidimas turi būti įformintas sutartimi su trečiuoju asmeniu, o turistas
-apie tai raštu privalo pranešti kelionės organizatoriui. Teisę į kelionę
-perleidžiantis asmuo ir trečiasis asmuo atsako solidariai kelionės
-organizatoriui už kelionės kainos ir išlaidų, susijusių su teisės į kelionę perleidimu,
-sumokėjimą.
+2. Toks perleidimas
+turi būti įformintas sutartimi su trečiuoju asmeniu, o turistas apie tai raštu
+privalo pranešti kelionės organizatoriui. Teisę į kelionę perleidžiantis asmuo
+ir trečiasis asmuo atsako solidariai kelionės organizatoriui už kelionės kainos
+ir išlaidų, susijusių su teisės į kelionę perleidimu, sumokėjimą.
 3. Jeigu
 kelionės organizatorius dėl savo nemokumo ar kitų priežasčių negali tinkamai
 įvykdyti sutarties, jis privalo imtis priemonių, kad jo pareigas perimtų kitas
@@ -29257,10 +29277,10 @@ pakeitimas:
 
 6.755
 straipsnis. Draudimas panaikinti ar riboti civilinę atsakomybę
-1. Kelionės organizatorius neturi teisės riboti
-ar panaikinti savo civilinę atsakomybę už žalą, atsiradusią dėl turisto mirties
-ar jo sveikatos sužalojimo. Tokios sutarties sąlygos dėl atsakomybės už minėtą
-žalą ribojimo ar panaikinimo negalioja.
+1. Kelionės organizatorius neturi teisės
+riboti ar panaikinti savo civilinę atsakomybę už žalą, atsiradusią dėl turisto
+mirties ar jo sveikatos sužalojimo. Tokios sutarties sąlygos dėl atsakomybės už
+minėtą žalą ribojimo ar panaikinimo negalioja.
 2. Jeigu paslaugų pagal
 sutartį teikimas susijęs su tam tikros Lietuvos Respublikos tarptautinės
 sutarties galiojimu ir taikymu, kelionės organizatorius gali remtis
@@ -29297,8 +29317,8 @@ susijusius su įgaliotojo gynimu, įgaliotojo viso ar dalies turto
 administravimu, procesinių veiksmų atlikimu įgaliotojo vardu teismo ir kitose
 institucijose, bei kitokius teisinius veiksmus.
 2. Asmens
-sutikimas priimti jam duotą pavedimą gali būti išreikštas aiškiai arba,
-atsižvelgiant į konkrečias aplinkybes, – tylėjimu.
+sutikimas priimti jam duotą pavedimą gali būti išreikštas aiškiai arba, atsižvelgiant
+į konkrečias aplinkybes, – tylėjimu.
 
 6.758
 straipsnis. Įgaliotinio atlyginimas
@@ -29310,16 +29330,16 @@ sutartis yra neatlygintinė, išskyrus atvejus, kai įgaliotinio kito asmens var
 atliekami teisiniai veiksmai yra įgaliotinio profesinė ar verslo veikla. Kai
 viena arba abi pavedimo sutarties šalys yra verslininkai, preziumuojama, kad
 sutartis yra atlygintinė.
-3. Jeigu
-sutartis yra atlygintinė, tai įgaliotinio atlyginimo dydį nustato pavedimo
-sutartis ar įstatymas. Jeigu atlyginimo dydis nei sutartyje, nei įstatyme
-nenustatytas, atlyginimas nustatomas atsižvelgiant į papročius, rinkos kainas,
-suteiktų paslaugų pobūdį ir trukmę, atitinkamas paslaugas teikiančių asmenų
-profesinių susivienijimų rekomendacijas ir kitas aplinkybes.
+3. Jeigu sutartis
+yra atlygintinė, tai įgaliotinio atlyginimo dydį nustato pavedimo sutartis ar
+įstatymas. Jeigu atlyginimo dydis nei sutartyje, nei įstatyme nenustatytas,
+atlyginimas nustatomas atsižvelgiant į papročius, rinkos kainas, suteiktų
+paslaugų pobūdį ir trukmę, atitinkamas paslaugas teikiančių asmenų profesinių
+susivienijimų rekomendacijas ir kitas aplinkybes.
 4. Jeigu
 įgaliotinis veikia kaip įgaliotojo komercinis atstovas, jis turi teisę
-sulaikyti privalomus perduoti įgaliotojui daiktus, kol įgaliotojas su juo
-visiškai atsiskaitys.
+sulaikyti privalomus perduoti įgaliotojui daiktus, kol įgaliotojas su juo visiškai
+atsiskaitys.
 
 6.759
 straipsnis. Pavedimo vykdymas pagal įgaliotojo nurodymus
@@ -29352,9 +29372,9 @@ pavedimą, įgaliotinis privalo įgaliotojo reikalavimu, o atsižvelgiant į
 konkrečias aplinkybes, – ir be reikalavimo, suteikti įgaliotojui visą
 informaciją apie pavedimo vykdymo eigą.
 4. Įvykdęs
-pavedimą, įgaliotinis privalo tuojau pat apie tai pranešti įgaliotojui ir pateikti
-ataskaitą, prie kurios turi pridėti pateisinamuosius dokumentus, bei grąžinti
-įgaliojimą, jeigu sutartis nenustato ko kita.
+pavedimą, įgaliotinis privalo tuojau pat apie tai pranešti įgaliotojui ir
+pateikti ataskaitą, prie kurios turi pridėti pateisinamuosius dokumentus, bei
+grąžinti įgaliojimą, jeigu sutartis nenustato ko kita.
 5. Visa, ką gavo
 vykdydamas pavedimą, įgaliotinis privalo tuojau pat perduoti įgaliotojui.
 6. Jeigu
@@ -29431,10 +29451,10 @@ to reikalauja įgaliotojo ar viešas interesas.
 straipsnis. Pavedimo sutarties pabaigos teisinės pasekmės
 1. Jeigu
 įgaliotojas nutraukia pavedimo sutartį iki pavedimo visiško įvykdymo, jis
-privalo atlyginti įgaliotiniui šio turėtas vykdant pavedimą išlaidas bei
-išmokėti jam atlyginimą, atsižvelgiant į pavedimo dalies įvykdymą, išskyrus
-atvejus, kai sutartis nutraukta dėl svarbių priežasčių arba įgaliotinis įvykdė
-pavedimą po to, kai sužinojo ar turėjo sužinoti, kad sutartis baigėsi.
+privalo atlyginti įgaliotiniui šio turėtas vykdant pavedimą išlaidas bei išmokėti
+jam atlyginimą, atsižvelgiant į pavedimo dalies įvykdymą, išskyrus atvejus, kai
+sutartis nutraukta dėl svarbių priežasčių arba įgaliotinis įvykdė pavedimą po
+to, kai sužinojo ar turėjo sužinoti, kad sutartis baigėsi.
 2. Įgaliotinis
 atsako už žalą, kurią patiria įgaliotojas dėl to, kad įgaliotinis atsisakė
 įgaliojimo be svarbių priežasčių ar netinkamu laiku.
@@ -29449,10 +29469,10 @@ yra jo veiklos būtina pasekmė, kad būtų išvengta nuostolių padarymo
 
 6.765
 straipsnis. Įgaliotinio įpėdinių ir likvidatoriaus pareigos
-1. Mirus įgaliotiniui,
-jo įpėdiniai privalo pranešti įgaliotojui apie sutarties pabaigą ir imtis
-priemonių, būtinų įgaliotojo turtui ar dokumentams apsaugoti, o vėliau perduoti
-šį turtą bei dokumentus įgaliotojui.
+1. Mirus
+įgaliotiniui, jo įpėdiniai privalo pranešti įgaliotojui apie sutarties pabaigą
+ir imtis priemonių, būtinų įgaliotojo turtui ar dokumentams apsaugoti, o vėliau
+perduoti šį turtą bei dokumentus įgaliotojui.
 2. Pareigas,
 numatytas šio straipsnio 1 dalyje, taip pat turi ir įgaliotiniu esančio
 likviduojamo juridinio asmens likvidatorius.
@@ -29471,8 +29491,8 @@ sutartimi viena šalis (teisių turėtojas) įsipareigoja perduoti už atlyginim
 kitai šaliai (naudotojui) tam tikram terminui arba neterminuotai teisę naudotis
 verslo tikslais išimtinių teisių, priklausančių teisių turėtojui, visuma (teise
 į firmos vardą, teise į prekių ar paslaugų ženklą, teise į saugomą komercinę
-(gamybinę) informaciją ir kt.), o kita šalis įsipareigoja už tai mokėti
-sutartyje nustatytą atlyginimą.
+(gamybinę) informaciją ir kt.), o kita šalis įsipareigoja už tai mokėti sutartyje
+nustatytą atlyginimą.
 2. Franšizės
 sutartis numato teisių turėtojo išimtinių teisių visumos, dalykinės reputacijos
 ir komercinės patirties panaudojimą tam tikru mastu (nustatant minimalų ar
@@ -29497,18 +29517,19 @@ juridinių asmenų registre, kuriame įregistruotas naudotojas.
 3. Jeigu
 franšizės sutarties dalykas yra pramoninės nuosavybės teise saugomas objektas,
 franšizės sutarties sudarymo faktas taip pat turi būti įregistruotas įstatymų
-nustatyta tvarka atitinkamoje institucijoje, registruojančioje pramoninės nuosavybės
-teisės objektus ir teises į juos.
+nustatyta tvarka atitinkamoje institucijoje, registruojančioje pramoninės
+nuosavybės teisės objektus ir teises į juos.
 
 6.768
 straipsnis. Subfranšizės sutartis
 1. Franšizės
 sutartis gali numatyti naudotojo teisę leisti kitiems asmenims naudotis visomis
-jam suteiktomis išimtinėmis teisėmis ar kai kuriomis iš jų subfranšizės sąlygomis.
-Subfranšizės sutarties sąlygos turi būti iš anksto aptartos franšizės sutartyje
-arba vėliau suderintos su teisių turėtoju. Franšizės sutartis taip pat gali
-numatyti naudotojo pareigą po sutarties sudarymo suteikti kitiems asmenims
-teisę naudotis tam tikrą laiką tomis teisėmis subfranšizės sąlygomis.
+jam suteiktomis išimtinėmis teisėmis ar kai kuriomis iš jų subfranšizės
+sąlygomis. Subfranšizės sutarties sąlygos turi būti iš anksto aptartos
+franšizės sutartyje arba vėliau suderintos su teisių turėtoju. Franšizės
+sutartis taip pat gali numatyti naudotojo pareigą po sutarties sudarymo
+suteikti kitiems asmenims teisę naudotis tam tikrą laiką tomis teisėmis
+subfranšizės sąlygomis.
 2. Subfranšizės
 sutartis negali būti sudaryta ilgesniam terminui nei franšizės sutartis.
 3. Jeigu
@@ -29531,8 +29552,8 @@ straipsnis. Atlyginimas pagal franšizės sutartį
 1. Naudotojas
 turi mokėti teisių turėtojui sutartyje nustatytą atlyginimą.
 2. Atlyginimas
-gali būti nustatomas vienkartinis fiksuotas ir (arba) mokamas periodiškai, darant
-sutartyje nustatyto dydžio atskaitymus iš naudotojo gaunamų pajamų, arba
+gali būti nustatomas vienkartinis fiksuotas ir (arba) mokamas periodiškai,
+darant sutartyje nustatyto dydžio atskaitymus iš naudotojo gaunamų pajamų, arba
 apskaičiuojamas kitu sutartyje nustatytu būdu.
 
 6.770
@@ -29590,8 +29611,8 @@ simbolį.
 6.772
 straipsnis. Šalių teisių apribojimai
 1. Sutarties
-šalys gali sutartyje numatyti tik tokias konkurenciją ribojančias sąlygas,
-kurių nedraudžia konkurencijos teisė.
+šalys gali sutartyje numatyti tik tokias konkurenciją ribojančias sąlygas, kurių
+nedraudžia konkurencijos teisė.
 2. Jeigu
 įvykdytas šio straipsnio 1 dalies reikalavimas, franšizės sutartis gali
 numatyti šiuos šalių teisių apribojimus:
@@ -29667,9 +29688,8 @@ straipsnio 2 dalies nustatyta tvarka.
 3. Jeigu teisių
 turėtojas netenka teisės į firmos ar į prekių (paslaugų) ženklą ir vietoj jos
 neįgyja naujos analogiškos teisės, franšizės sutartis baigiasi.
-4. Franšizės
-sutartis baigiasi, jeigu teisių turėtojui ar naudotojui iškeliama bankroto
-byla.
+4. Franšizės sutartis
+baigiasi, jeigu teisių turėtojui ar naudotojui iškeliama bankroto byla.
 
 6.777
 straipsnis. Šalių pasikeitimas
@@ -29704,8 +29724,8 @@ terminas arba ši teisė baigiasi kitais pagrindais, franšizės sutartis galioj
 išskyrus tas jos sąlygas, kurios susijusios su pasibaigusia teise, o
 naudotojas, jeigu ko kita nenustato sutartis, turi teisę reikalauti atitinkamai
 sumažinti teisių turėtojui priklausantį atlyginimą.
-2. Pasibaigus
-vienai iš išimtinių teisių, franšizės sutarties sudarymo faktas turi būti
+2. Pasibaigus vienai
+iš išimtinių teisių, franšizės sutarties sudarymo faktas turi būti
 perregistruotas, jeigu naudotojas nereikalauja sutarties nutraukti ir atlyginti
 nuostolių.
 
@@ -29737,7 +29757,8 @@ dalykas.
 gali nustatyti atskirų komiso sutarčių rūšių ypatumus.
 7. Kai komiso
 sutarties šalys yra įmonės (verslininkai), komiso sutartyje gali būti numatytos
-tik tokios konkurenciją ribojančios sąlygos, kurių nedraudžia konkurencijos teisė.
+tik tokios konkurenciją ribojančios sąlygos, kurių nedraudžia konkurencijos
+teisė.
 
 6.781
 straipsnis. Komisinis atlyginimas
@@ -29836,8 +29857,8 @@ Komisionierius turi teisę sulaikyti turimus daiktus, kuriuos jis privalo
 perduoti komitentui ar jo nurodytam asmeniui, jeigu komitentas nevykdo savo
 prievolių komisionieriui.
 3. Jeigu komitentas tampa
-nemokus (jam iškeliama bankroto byla), komisionierius netenka sulaikymo teisės ir
-įgyja įkeitimo teisę į tą daiktą (priverstinis įkeitimas), o jo reikalavimai
+nemokus (jam iškeliama bankroto byla), komisionierius netenka sulaikymo teisės
+ir įgyja įkeitimo teisę į tą daiktą (priverstinis įkeitimas), o jo reikalavimai
 dėl daikto, kurį komisionierius buvo sulaikęs, vertės dydžio tenkinami kartu su
 įkeitimu užtikrintais reikalavimais.
 
@@ -29859,8 +29880,8 @@ komisionierius, priimdamas daiktą, kurį jam perduoda komitentas arba kurį
 komisionierius gauna komitentui, išoriškai apžiūrėdamas daiktą pastebi, kad
 jame yra sužalojimų ar trūkumų, taip pat jeigu kas nors padaro žalos esančiam
 pas komisionierių komitento daiktui, komisionierius privalo imtis priemonių
-apsaugoti komitento teises, surinkti reikiamus įrodymus ir apie tai tuojau
-pranešti komitentui.
+apsaugoti komitento teises, surinkti reikiamus įrodymus ir apie tai tuojau pranešti
+komitentui.
 3. Komisionierius,
 neapdraudęs esančio pas jį komitento daikto, už šį daiktą atsako tik tais
 atvejais, kai komitentas buvo jį įpareigojęs tą daiktą apdrausti komitento
@@ -29876,8 +29897,8 @@ visas teises, kurias komitentas įgijo trečiajam asmeniui, kylančias iš
 komisionieriaus sudaryto sandorio.
 2. Jeigu komitentas
 ataskaitai prieštarauja, jis privalo pranešti apie tai komisionieriui per tris
-mėnesius nuo ataskaitos gavimo dienos. Priešingu atveju, jeigu nėra kitokio
-susitarimo, ataskaita laikoma priimta.
+mėnesius nuo ataskaitos gavimo dienos. Priešingu atveju, jeigu nėra kitokio susitarimo,
+ataskaita laikoma priimta.
 
 6.790
 straipsnis. Komitento pareiga priimti pavedimo įvykdymą
@@ -29911,9 +29932,9 @@ atsisako komiso sutarties;
 2)
 komisionierius atsisako komiso sutarties įstatymo ar sutarties numatytais
 atvejais;
-3) komisionierius
-miršta, pripažįstamas neveiksniu, ribotai veiksniu ar nežinia kur esančiu,
-likviduojamas arba tampa nemokus (iškeliama bankroto byla).
+3)
+komisionierius miršta, pripažįstamas neveiksniu, ribotai veiksniu ar nežinia
+kur esančiu, likviduojamas arba tampa nemokus (iškeliama bankroto byla).
 2. Jeigu
 komisionieriui iškeliama bankroto byla, visos teisės ir pareigos pagal
 komitento nurodymu sudarytą sandorį pereina komitentui.
@@ -29976,8 +29997,8 @@ distribucija (Paskirstymas)
 straipsnis. Distribucijos (paskirstymo) sutarties samprata
 1. Distribucijos
 sutartimi viena šalis – distributorius – įsipareigoja tam tikrą laiką ar
-neterminuotai savo vardu ir lėšomis pirkti iš kitos šalies – gamintojo (tiekėjo)
-– prekes (paslaugas) ir parduoti jas galutiniam vartotojui ar kitiems
+neterminuotai savo vardu ir lėšomis pirkti iš kitos šalies – gamintojo
+(tiekėjo) – prekes (paslaugas) ir parduoti jas galutiniam vartotojui ar kitiems
 distributoriams bei atlikti kitus su prekių (paslaugų) perpardavimu susijusius
 darbus, o gamintojas (tiekėjas) įsipareigoja parduoti prekes (paslaugas)
 distributoriui bei atlikti kitus su prekių (paslaugų) paskirstymu susijusius
@@ -30160,8 +30181,8 @@ teisės aktai.
 6.808
 straipsnis. Krovinio vežimo sutartis
 1. Pagal
-krovinio vežimo sutartį vežėjas įsipareigoja siuntėjo jam perduotą krovinį nugabenti
-į paskirties punktą ir išduoti turinčiam teisę gauti krovinį asmeniui
+krovinio vežimo sutartį vežėjas įsipareigoja siuntėjo jam perduotą krovinį
+nugabenti į paskirties punktą ir išduoti turinčiam teisę gauti krovinį asmeniui
 (gavėjui), o siuntėjas (gavėjas) įsipareigoja už krovinio vežimą sumokėti
 nustatytą užmokestį.
 2. Vežimo
@@ -30220,8 +30241,8 @@ reglamentuojančių taisyklių.
 6.813
 straipsnis. Vežimo užmokestis
 1. Už krovinių,
-keleivių ir bagažo vežimą imamas užmokestis, kurį nustato šalys susitarimu, jeigu
-įstatymas nenustato ko kita.
+keleivių ir bagažo vežimą imamas užmokestis, kurį nustato šalys susitarimu,
+jeigu įstatymas nenustato ko kita.
 2. Vežimo
 užmokestis už krovinių, keleivių ir bagažo vežimą viešuoju transportu
 nustatomas pagal įstatymų nustatyta tvarka patvirtintus tarifus.
@@ -30262,8 +30283,8 @@ teisės aktų nustatytą terminą.
 straipsnis. Krovinių, keleivių ir bagažo pristatymo terminai
 Vežėjas privalo
 pristatyti į paskirties punktą krovinius, keleivius ar bagažą per sutartyje,
-įstatyme ar kituose teisės aktuose nustatytus terminus, o jeigu jie
-nenustatyti, – per protingą terminą.
+įstatyme ar kituose teisės aktuose nustatytus terminus, o jeigu jie nenustatyti,
+– per protingą terminą.
 
 6.817
 straipsnis. Atsakomybė už vežimo sutarties pažeidimą
@@ -30299,8 +30320,8 @@ keleivius transporto priemonė nustatytu laiku neišvyksta arba pavėluoja atvyk
 į paskyrimo vietą (išskyrus miesto ir priemiestinio susisiekimo transporto
 priemones), vežėjas moka keleiviui transporto įstatymuose nustatytas netesybas,
 jeigu neįrodo, kad tai įvyko dėl nenugalimos jėgos, transporto priemonės
-gedimo, gresiančio keleivių sveikatai ar gyvybei, šalinimo arba kitokių nuo
-vežėjo nepriklausančių aplinkybių.
+gedimo, gresiančio keleivių sveikatai ar gyvybei, šalinimo arba kitokių nuo vežėjo
+nepriklausančių aplinkybių.
 2. Jeigu dėl
 transporto priemonės vėlavimo keleivis atsisako vežimo sutarties, vežėjas
 privalo grąžinti keleiviui jo sumokėtą vežimo mokestį.
@@ -30321,10 +30342,10 @@ pat privalo grąžinti siuntėjui (gavėjui) krovinio, bagažo vežimo užmokest
 jeigu jis krovinio ar bagažo neišsaugojo ir jeigu vežimo mokestis nėra
 įskaitomas į krovinio ar bagažo vertę.
 4. Vežėjo
-vienašališkai surašyti dokumentai apie krovinio ar bagažo neišsaugojimo ar
-sužalojimo priežastis gali būti ginčijami teismo tvarka ir turi būti vertinami
-teismo kartu su kitais byloje esančiais įrodymais, patvirtinančiais vežėjo
-atsakomybės pagrindus.
+vienašališkai surašyti dokumentai apie krovinio ar bagažo neišsaugojimo ar sužalojimo
+priežastis gali būti ginčijami teismo tvarka ir turi būti vertinami teismo
+kartu su kitais byloje esančiais įrodymais, patvirtinančiais vežėjo atsakomybės
+pagrindus.
 
 6.821
 straipsnis. Pretenzijos vežėjui
@@ -30474,9 +30495,9 @@ asmens steigimo dokumentai gali numatyti saugotojo pareigą priimti iš davėjo
 daiktą sutartyje nustatytu terminu.
 4. Pasaugos
 sutartis laikoma sudaryta nuo daikto perdavimo saugotojui momento.
-5. Šio skirsnio
-taisyklės taikomos specialioms pasaugos rūšims tiek, kiek kitų šio skyriaus
-skirsnių normos nenustato ko kita.
+5. Šio
+skirsnio taisyklės taikomos specialioms pasaugos rūšims tiek, kiek kitų šio
+skyriaus skirsnių normos nenustato ko kita.
 
 6.831
 straipsnis. Pasaugos sutarties forma
@@ -30637,11 +30658,11 @@ kaip už vieną periodą, saugotojas turi teisę atsisakyti sutarties ir
 pareikalauti, kad davėjas nedelsdamas atsiimtų daiktą.
 3. Jeigu
 pasaugos sutartis baigiasi prieš joje nustatytą terminą dėl aplinkybių, už
-kurias saugotojas neatsako, jis turi teisę į atlyginimo dalį, kuri atitinka
-saugojimo trukmę, o šio kodekso 6.838 straipsnio 1 dalyje numatytais atvejais –
-į visą atlyginimą. Kai pasaugos sutartis baigiasi dėl aplinkybių, už kurias
-saugotojas atsako, jis neturi teisės reikalauti atlyginimo, o jau sumokėtas
-sumas privalo grąžinti davėjui.
+kurias saugotojas neatsako, jis turi teisę į atlyginimo dalį, kuri atitinka saugojimo
+trukmę, o šio kodekso 6.838 straipsnio 1 dalyje numatytais atvejais – į visą
+atlyginimą. Kai pasaugos sutartis baigiasi dėl aplinkybių, už kurias saugotojas
+atsako, jis neturi teisės reikalauti atlyginimo, o jau sumokėtas sumas privalo
+grąžinti davėjui.
 4. Jeigu
 pasibaigus pasaugos sutarties terminui davėjas neatsiima daikto, jis privalo
 mokėti atitinkamą atlyginimą už tolesnį daikto saugojimą. Ši taisyklė taikoma
@@ -30693,8 +30714,8 @@ perduotą daiktą.
 2. Jeigu davėjas
 neatsiima daikto, saugotojas turi teisę, jeigu ko kita nenustato pasaugos
 sutartis, raštu įspėjęs davėją savarankiškai parduoti saugomą daiktą už
-saugojimo vietovės rinkos kainą. Jeigu saugomo daikto vertė didesnė nei du
-tūkstančiai litų, saugotojas turi teisę jį parduoti tik aukciono būdu.
+saugojimo vietovės rinkos kainą. Jeigu saugomo daikto vertė didesnė nei du tūkstančiai
+litų, saugotojas turi teisę jį parduoti tik aukciono būdu.
 3. Pardavus
 daiktą gauta suma, atskaičius saugotojui priklausančias sumas, perduodama
 davėjui.
@@ -30779,11 +30800,11 @@ savo turtą saugoti kitam asmeniui.
 pasaugos atveju saugotojas gali atsisakyti priimti daiktą saugoti tik esant
 svarbioms priežastims.
 3. Būtinos
-pasaugos atveju saugotojas atsako taip pat kaip ir saugotojas pagal
-neatlygintinę pasaugos sutartį.
-4. Preziumuojama,
-kad ligonio daiktų atidavimas sveikatos priežiūros ar globos (rūpybos)
-institucijai yra būtina pasauga.
+pasaugos atveju saugotojas atsako taip pat kaip ir saugotojas pagal neatlygintinę
+pasaugos sutartį.
+4.
+Preziumuojama, kad ligonio daiktų atidavimas sveikatos priežiūros ar globos
+(rūpybos) institucijai yra būtina pasauga.
 
 6.850
 straipsnis. Pasauga pagal įstatymą
@@ -30811,7 +30832,8 @@ sandėliavimo sutartis įforminama sandėliavimo dokumentu.
 straipsnis. Bendrojo naudojimo sandėlis
 1. Sandėlis
 pripažįstamas bendrojo naudojimo sandėliu, jeigu jis pagal įstatymą ar savo
-veiklos dokumentus privalo priimti prekes saugoti iš bet kurio prekių savininko.
+veiklos dokumentus privalo priimti prekes saugoti iš bet kurio prekių
+savininko.
 2. Prekių
 sandėliavimo bendrojo naudojimo sandėlyje sutartis pripažįstama viešąja
 sutartimi.
@@ -30882,8 +30904,8 @@ būti įkeistos įkeičiant atitinkamą liudijimą.
 straipsnis. Dvigubas sandėliavimo liudijimas ir jo turinys
 1. Kiekvienoje
 dvigubo sandėliavimo liudijimo dalyje turi būti nurodoma:
-1) prekių
-sandėlio pavadinimas ir vieta;
+1) prekių sandėlio
+pavadinimas ir vieta;
 2) sandėliavimo
 liudijimo numeris;
 3) prekių
@@ -30916,8 +30938,8 @@ prekėmis, tačiau neturi teisės atsiimti jų iš prekių sandėlio tol, kol ne
 grąžintas kreditas, kurio grąžinimas užtikrintas įkeitimo liudijimu.
 3. Įkeitimo
 liudijimo turėtojas turi įkeitimo teisę į prekes tokios vertės, kokia atitinka
-pagal įkeitimo liudijimą išduoto kredito ir palūkanų už jį dydį. Įkeičiant prekes,
-apie tai pažymima sandėliavimo liudijime.
+pagal įkeitimo liudijimą išduoto kredito ir palūkanų už jį dydį. Įkeičiant
+prekes, apie tai pažymima sandėliavimo liudijime.
 
 6.859
 straipsnis. Sandėliavimo ir įkeitimo liudijimo perdavimas
@@ -31057,10 +31079,10 @@ būtų tinkamai supakuoti ir pažymėti.
 viešbutyje asmuo privalo nedelsdamas pranešti viešbučio administracijai apie
 savo daiktų dingimą, trūkumą, sugadinimą ar žuvimą. Priešingu atveju viešbutis
 atleidžiamas nuo atsakomybės už daiktų neišsaugojimą.
-8. Viešbutis neatsako,
-jeigu daiktai buvo neišsaugoti dėl daiktų savininko, jį lydinčių ar pasikviestų
-į viešbutį asmenų kaltės, nenugalimos jėgos arba dėl paties daikto savybių.
-Viešbutis taip pat neatsako už viešbutyje gyvenančių asmenų transporto
+8. Viešbutis
+neatsako, jeigu daiktai buvo neišsaugoti dėl daiktų savininko, jį lydinčių ar
+pasikviestų į viešbutį asmenų kaltės, nenugalimos jėgos arba dėl paties daikto
+savybių. Viešbutis taip pat neatsako už viešbutyje gyvenančių asmenų transporto
 priemonių, paliktų ne viešbučio saugomoje teritorijoje, juose esančių daiktų
 bei gyvūnų neišsaugojimą.
 9. Šalių
@@ -31471,18 +31493,18 @@ straipsnis. Banko indėlio sutarties forma
 sutartis turi būti rašytinė.
 2. Rašytine
 sutarties forma pripažįstama indėlininko knygelė, depozito sertifikatas arba
-kitoks banko ar kitos kredito įstaigos išduotas dokumentas, atitinkantis
-nustatytas bankų ar kitų kredito įstaigų veiklos taisykles.
+kitoks banko ar kitos kredito įstaigos išduotas dokumentas, atitinkantis nustatytas
+bankų ar kitų kredito įstaigų veiklos taisykles.
 3. Jeigu
 rašytinės formos nesilaikoma, banko indėlio sutartis negalioja.
 
 6.895
 straipsnis. Indėlių rūšys
 1. Banko indėlio
-sutartis gali būti sudaryta nustatant banko ar kitos kredito įstaigos pareigą
-išmokėti indėlį pagal pirmą pareikalavimą (indėlis iki pareikalavimo) arba
-nustatant banko ar kitos kredito įstaigos pareigą išmokėti indėlį praėjus tam
-tikram terminui (terminuotas indėlis).
+sutartis gali būti sudaryta nustatant banko ar kitos kredito įstaigos pareigą išmokėti
+indėlį pagal pirmą pareikalavimą (indėlis iki pareikalavimo) arba nustatant
+banko ar kitos kredito įstaigos pareigą išmokėti indėlį praėjus tam tikram
+terminui (terminuotas indėlis).
 2. Bankų ar kitų
 kreditų įstaigų veiklą reglamentuojantys teisės aktai bei šalys susitarimu gali
 nustatyti ir kitokias indėlių rūšis.
@@ -31510,9 +31532,9 @@ dydis gali būti diferencijuojamas pagal indėlio rūšį. Draudžiama nustatyti
 palūkanų dydį pagal indėlininko asmenines, tarnybines ar kitas savybes,
 nesusijusias su indėlio suma, rūšimi ar terminu.
 3. Jeigu
-palūkanų dydis sutartyje neaptartas, bankas ar kita kredito įstaiga moka
-vidutinę palūkanų normą, galiojusią sutarties sudarymo dieną sutarties sudarymo
-vietoje.
+palūkanų dydis sutartyje neaptartas, bankas ar kita kredito įstaiga moka vidutinę
+palūkanų normą, galiojusią sutarties sudarymo dieną sutarties sudarymo vietoje.
+
 4. Jeigu
 sutartis nenustato ko kita, bankas ar kita kredito įstaiga turi teisę
 vienašališkai keisti palūkanų, mokamų už indėlius iki pareikalavimo, dydį.
@@ -31580,8 +31602,9 @@ indėlininko teisėmis tik iki to momento, kol trečiasis asmuo nepareiškia sav
 ketinimo pasinaudoti indėlininko teisėmis.
 5. Normos,
 reglamentuojančios sutartį trečiojo asmens naudai, banko ar kitos kredito
-įstaigos indėlio sutarčiai trečiojo asmens naudai taikomos tiek, kiek tai neprieštarauja
-šio straipsnio nustatytoms taisyklėms ir banko indėlio sutarties esmei.
+įstaigos indėlio sutarčiai trečiojo asmens naudai taikomos tiek, kiek tai
+neprieštarauja šio straipsnio nustatytoms taisyklėms ir banko indėlio sutarties
+esmei.
 
 6.901
 straipsnis. Indėlininko knygelė
@@ -31633,17 +31656,17 @@ sutartis gali būti ilgalaikė arba sudaroma atskiram atvejui.
 
 6.904
 straipsnis. Finansuotojas
-Finansuotoju
-pagal faktoringo sutartį gali būti tik bankas arba kitas pelno siekiantis
-juridinis asmuo, įstatymų nustatyta tvarka turintys teisę vykdyti faktoringo
-veiklą.
+Finansuotoju pagal
+faktoringo sutartį gali būti tik bankas arba kitas pelno siekiantis juridinis
+asmuo, įstatymų nustatyta tvarka turintys teisę vykdyti faktoringo veiklą.
 
 6.905
 straipsnis. Faktoringo sutarties dalykas
 1. Faktoringo
-sutarties dalyku, kuriam teikiamas finansavimas, gali būti piniginis reikalavimas,
-pagal kurį jau yra suėjęs mokėjimo terminas (esamas reikalavimas), taip pat
-atsirasianti teisė gauti pinigines sumas (būsimas reikalavimas).
+sutarties dalyku, kuriam teikiamas finansavimas, gali būti piniginis
+reikalavimas, pagal kurį jau yra suėjęs mokėjimo terminas (esamas
+reikalavimas), taip pat atsirasianti teisė gauti pinigines sumas (būsimas
+reikalavimas).
 2. Faktoringo
 sutarties dalyku esantis piniginis reikalavimas privalo būti apibrėžtas
 finansuotojo ir kliento sudarytoje sutartyje taip, kad faktoringo sutarties
@@ -31776,8 +31799,8 @@ atidarymo sąlygas, turinčias atitikti įstatymų ir bankų veiklą nustatanči
 teisės aktų reikalavimus.
 3. Bankas neturi
 teisės atsisakyti atidaryti sąskaitą, jeigu jos atidarymo galimybė yra
-nustatyta įstatyme, banko veiklos dokumentuose arba bankui išduotoje licencijoje,
-išskyrus atvejus, kai tokį atsisakymą leidžia įstatymai.
+nustatyta įstatyme, banko veiklos dokumentuose arba bankui išduotoje
+licencijoje, išskyrus atvejus, kai tokį atsisakymą leidžia įstatymai.
 
 6.915 straipsnis. Teisės disponuoti
 sąskaitoje esančiomis lėšomis patvirtinimas
@@ -31786,10 +31809,9 @@ turinčių teisę kliento vardu disponuoti sąskaitoje esančiomis lėšomis, te
 patvirtinamos įstatyme ar kitame teisės akte ir banko sąskaitos sutartyje
 numatytais dokumentais, kurie nustatyta tvarka turi būti pateikti bankui.
 2. Klientas turi
-teisę nurodyti bankui nurašyti iš sąskaitos lėšas pagal trečiųjų asmenų
-reikalavimą. Tokius nurodymus bankas priima, jeigu klientas raštu nurodo
-būtinus duomenis, leidžiančius identifikuoti asmenį, turintį teisę nurašyti iš
-sąskaitos lėšas.
+teisę nurodyti bankui nurašyti iš sąskaitos lėšas pagal trečiųjų asmenų reikalavimą.
+Tokius nurodymus bankas priima, jeigu klientas raštu nurodo būtinus duomenis,
+leidžiančius identifikuoti asmenį, turintį teisę nurašyti iš sąskaitos lėšas.
 3. Banko
 sąskaitos sutartyje gali būti numatyta, kad teisė disponuoti sąskaitoje
 esančiomis lėšomis patvirtinama elektroninėmis mokėjimo priemonėmis panaudojant
@@ -31941,8 +31963,8 @@ vėliau kaip per penkias darbo dienas nuo atitinkamo rašytinio kliento
 pareiškimo gavimo dienos. Jeigu klientas nedavė nurodymo pervesti lėšas į kitą
 sąskaitą, bankas lėšas perveda į banko vidines sąskaitas.
 4. Banko
-sąskaitos sutarties nutraukimas yra pagrindas sąskaitą uždaryti. Banko sąskaitos
-sutartis galioja iki sąskaitos uždarymo.
+sąskaitos sutarties nutraukimas yra pagrindas sąskaitą uždaryti. Banko
+sąskaitos sutartis galioja iki sąskaitos uždarymo.
 
 6.928
 straipsnis. Bankų sąskaitos
@@ -31964,8 +31986,8 @@ būti atliekami grynaisiais pinigais, neribojant sumos, arba negrynaisiais
 pinigais.
 2. Atsiskaitymai
 tarp juridinių asmenų, taip pat atsiskaitymai dalyvaujant fiziniams asmenims,
-užsiimantiems ūkine komercine veikla, vykdomi negrynaisiais pinigais, o
-įstatymų nustatytais atvejais ir tvarka – ir grynaisiais pinigais.
+užsiimantiems ūkine komercine veikla, vykdomi negrynaisiais pinigais, o įstatymų
+nustatytais atvejais ir tvarka – ir grynaisiais pinigais.
 3. Atsiskaitymas
 negrynaisiais pinigais atliekamas per bankus, kuriuose yra atidarytos
 atitinkamos sąskaitos, jeigu ko kita nenustatyta įstatyme arba ko neriboja
@@ -31976,8 +31998,8 @@ vekseliais atitinkamai reglamentuoja čekių ir vekselių įstatymai.
 6.930
 straipsnis. Atsiskaitymų negrynaisiais pinigais priemonės
 1. Atsiskaitymai
-negrynaisiais pinigais atliekami naudojant mokėjimo pavedimus, akredityvus,
-čekius, vekselius, inkaso ir kitas įstatymų nustatytas atsiskaitymų priemones.
+negrynaisiais pinigais atliekami naudojant mokėjimo pavedimus, akredityvus, čekius,
+vekselius, inkaso ir kitas įstatymų nustatytas atsiskaitymų priemones.
 2. Šalys turi
 teisę pasirinkti ir nustatyti bet kurią tarpusavio atsiskaitymų priemonę,
 nustatytą šio straipsnio 1 dalyje.
@@ -32008,13 +32030,13 @@ forma turi atitikti įstatymų ir banko veiklos taisyklių nustatytus
 reikalavimus.
 2. Jeigu
 mokėjimo pavedimas neatitinka šio straipsnio 1 dalyje nurodytų reikalavimų,
-bankas gali pareikalauti patikslinti mokėjimo pavedimo rekvizitus. Tokį pareikalavimą
-bankas privalo nusiųsti mokėtojui nedelsdamas po to, kai gaunamas mokėtojo
-pavedimas. Jeigu per įstatymų ar bankų veiklos taisyklių nustatytą terminą, o
-jeigu jis nenustatytas, – per protingą terminą bankas negauna atsakymo į savo
-pareikalavimą, tai jis turi teisę nevykdyti mokėjimo pavedimo ir grąžinti jį
-mokėtojui, jeigu ko kita nenustato įstatymas, banko veiklos taisyklės ar banko
-ir mokėtojo sudaryta sutartis.
+bankas gali pareikalauti patikslinti mokėjimo pavedimo rekvizitus. Tokį
+pareikalavimą bankas privalo nusiųsti mokėtojui nedelsdamas po to, kai gaunamas
+mokėtojo pavedimas. Jeigu per įstatymų ar bankų veiklos taisyklių nustatytą
+terminą, o jeigu jis nenustatytas, – per protingą terminą bankas negauna
+atsakymo į savo pareikalavimą, tai jis turi teisę nevykdyti mokėjimo pavedimo
+ir grąžinti jį mokėtojui, jeigu ko kita nenustato įstatymas, banko veiklos
+taisyklės ar banko ir mokėtojo sudaryta sutartis.
 3. Mokėtojo
 pavedimą bankas vykdo, jeigu mokėtojo sąskaitoje yra pinigų, jeigu ko kita
 nenustato banko ir mokėtojo sudaryta sutartis. Mokėjimo pavedimai vykdomi
@@ -32055,10 +32077,10 @@ Akredityvas
 6.935
 straipsnis. Bendrosios nuostatos
 1. Atsiskaitant
-akredityvais, bankas, atidaręs akredityvą ir veikiantis mokėtojo prašymu bei
-nurodymu arba savo vardu (bankas emitentas), įsipareigoja sumokėti pinigus lėšų
-gavėjui arba akceptuoti ir apmokėti įsakomąjį vekselį, išrašytą lėšų gavėjo,
-arba įgalioja kitą banką (vykdantįjį banką) sumokėti pinigus lėšų gavėjui arba
+akredityvais, bankas, atidaręs akredityvą ir veikiantis mokėtojo prašymu bei nurodymu
+arba savo vardu (bankas emitentas), įsipareigoja sumokėti pinigus lėšų gavėjui
+arba akceptuoti ir apmokėti įsakomąjį vekselį, išrašytą lėšų gavėjo, arba
+įgalioja kitą banką (vykdantįjį banką) sumokėti pinigus lėšų gavėjui arba
 akceptuoti ir suėjus mokėjimo terminui apmokėti įsakomąjį vekselį, arba
 įgalioja kitą banką pirkti dokumentus (negocijuoti), jeigu pateikti dokumentai
 atitinka akredityvo sąlygas.
@@ -32091,9 +32113,9 @@ banko emitento, tvirtinančiojo banko (jei toks yra) ir lėšų gavėjo sutikimo
 2. Banko
 emitento prašymu kitas bankas, atliekantis akredityvines operacijas, gali
 patvirtinti neatšaukiamą akredityvą (patvirtintas akredityvas). Toks
-patvirtinimas reiškia, kad tvirtinantysis bankas papildomai šalia banko
-emitento prievolės įsipareigoja atlikti mokėjimą ar kitas operacijas pagal
-akredityvo sąlygas.
+patvirtinimas reiškia, kad tvirtinantysis bankas papildomai šalia banko emitento
+prievolės įsipareigoja atlikti mokėjimą ar kitas operacijas pagal akredityvo
+sąlygas.
 3. Neatšaukiamas
 akredityvas, kurį patvirtina tvirtinantysis bankas, negali būti pakeistas ar
 panaikintas be tvirtinančiojo banko sutikimo.
@@ -32137,8 +32159,9 @@ tvirtinantysis bankas (jei toks yra) ir (arba) vykdantysis bankas, išskyrus ši
 straipsnio nustatytas išimtis.
 2. Jeigu bankas
 emitentas ar tvirtinantysis bankas (jei toks yra), ar jų vardu veikiantis
-vykdantysis bankas nepagrįstai atsisako išmokėti lėšas po to, kai gavėjas pateikia
-akredityvo sąlygas atitinkančius dokumentus, tai jis atsako lėšų gavėjui.
+vykdantysis bankas nepagrįstai atsisako išmokėti lėšas po to, kai gavėjas
+pateikia akredityvo sąlygas atitinkančius dokumentus, tai jis atsako lėšų
+gavėjui.
 3. Jeigu
 tvirtinantysis bankas (jei toks yra) ir (arba) vykdantysis bankas neteisingai
 išmoka lėšas pagal akredityvą, pažeisdamas akredityvo sąlygas, tai mokėtojui
@@ -32189,13 +32212,14 @@ pavedimą.
 2. Mokėtojui
 pateikiami dokumentai tokios formos, kurios jie buvo gauti, išskyrus banko
 žymas ir įrašus, kurie būtini inkaso operacijai įforminti.
-3. Jeigu
-dokumentai apmokami juos pateikus, inkasuojantis bankas turi pateikti juos
-apmokėti nedelsdamas po to, kai gauna inkaso pavedimą.
+3. Jeigu dokumentai
+apmokami juos pateikus, inkasuojantis bankas turi pateikti juos apmokėti
+nedelsdamas po to, kai gauna inkaso pavedimą.
 4. Jeigu
 dokumentai apmokami per tam tikrą laiką, inkasuojantis bankas turi pateikti
-dokumentus mokėtojo akceptui nedelsdamas po to, kai gavo inkaso pavedimą, o reikalavimą
-apmokėti turi pareikšti ne vėliau kaip per dokumente nurodytą mokėjimo terminą.
+dokumentus mokėtojo akceptui nedelsdamas po to, kai gavo inkaso pavedimą, o
+reikalavimą apmokėti turi pareikšti ne vėliau kaip per dokumente nurodytą
+mokėjimo terminą.
 5. Dalinės
 įmokos gali būti priimamos tik įstatymų arba inkaso pavedime nustatytais
 atvejais.
@@ -32254,8 +32278,8 @@ ginčą sprendžia teismas.
 6.946
 straipsnis. Viešo pažadėjimo sumokėti atlyginimą atšaukimas
 1. Asmuo, viešai
-pažadėjęs sumokėti atlyginimą, turi teisę jį tokiu pat būdu, kokiu jis buvo paskelbtas,
-atšaukti, išskyrus atvejus, kai:
+pažadėjęs sumokėti atlyginimą, turi teisę jį tokiu pat būdu, kokiu jis buvo
+paskelbtas, atšaukti, išskyrus atvejus, kai:
 1) pačiame
 skelbime buvo nurodyta, kad pažadas yra neatšaukiamas;
 2) pagal savo
@@ -32298,8 +32322,8 @@ konkurse skiriamas visiems norintiems jame dalyvauti ir paskelbiamas spaudoje
 ar kitose visuomenės informavimo priemonėse, arba uždaras, kai pasiūlymas
 dalyvauti konkurse siunčiamas tik tam tikriems asmenims konkurso
 organizatoriaus pasirinkimu.
-5. Atviro viešo konkurso
-sąlygos gali nustatyti tam tikrus jo dalyvių kvalifikacijos reikalavimus, jeigu
+5. Atviro viešo konkurso sąlygos
+gali nustatyti tam tikrus jo dalyvių kvalifikacijos reikalavimus, jeigu
 konkurso organizatorius daro išankstinę asmenų, pareiškiančių norą dalyvauti
 konkurse, atranką.
 
@@ -32479,8 +32503,8 @@ perdavimas kitam asmeniui patikėjimo teise neatima iš įkaito turėtojo teisė
 išieškoti iš to turto.
 2. Patikėtiniui
 privalo būti pranešta, kad jam perduodamas patikėjimo teise turtas yra
-įkeistas. Jeigu patikėtinis apie turto įkeitimą nežinojo ar negalėjo žinoti, jis
-turi teisę reikalauti nutraukti turto patikėjimo sutartį ir sumokėti jam
+įkeistas. Jeigu patikėtinis apie turto įkeitimą nežinojo ar negalėjo žinoti,
+jis turi teisę reikalauti nutraukti turto patikėjimo sutartį ir sumokėti jam
 priklausantį atlyginimą bei atlyginti nuostolius.
 
 6.963
@@ -32614,8 +32638,9 @@ produkcija, pajamos ir vaisiai yra visų partnerių bendroji dalinė nuosavybė,
 jeigu ko kita nenustato įstatymas ar jungtinės veiklos sutartis.
 2. Jeigu įneštas
 turtas nebuvo partnerio nuosavybė, o juo partneris naudojasi kitokiu pagrindu,
-šis turtas yra naudojamas visų partnerių interesais ir taip pat yra pripažįstamas
-bendrai visų partnerių naudojamu turtu, jeigu įstatymas nenustato ko kita.
+šis turtas yra naudojamas visų partnerių interesais ir taip pat yra
+pripažįstamas bendrai visų partnerių naudojamu turtu, jeigu įstatymas nenustato
+ko kita.
 3. Už bendro
 turto apskaitą atsakingas vienas iš partnerių, paskirtas visų partnerių bendru
 sutarimu.
@@ -32715,8 +32740,8 @@ išimtis;
 3) vienam iš
 partnerių mirus ar jį likvidavus, ar reorganizavus, jeigu jungtinės veiklos
 sutartis ar vėlesnis likusių partnerių susitarimas nenustato išsaugoti
-jungtinės veiklos sutartį tarp likusių partnerių arba pakeisti mirusį
-(likviduotą ar reorganizuotą) partnerį jo teisių perėmėjais;
+jungtinės veiklos sutartį tarp likusių partnerių arba pakeisti mirusį (likviduotą
+ar reorganizuotą) partnerį jo teisių perėmėjais;
 4) vienam iš
 partnerių atsisakius toliau būti neterminuotos jungtinės veiklos sutarties
 dalyviu, išskyrus šios dalies 1 punkte nustatytas išimtis;
@@ -32762,8 +32787,8 @@ ar sudarytą tam tikram tikslui jungtinės veiklos sutartį, jeigu:
 partneriai ją iš esmės pažeidžia;
 2) norintis
 sutartį nutraukti dėl svarbių priežasčių nebegali jos vykdyti.
-2. Partneris, nutraukęs sutartį,
-turi atlyginti kitiems partneriams dėl sutarties nutraukimo padarytus
+2. Partneris, nutraukęs
+sutartį, turi atlyginti kitiems partneriams dėl sutarties nutraukimo padarytus
 tiesioginius nuostolius.
 3. Vienam iš
 partnerių sutartį nutraukus, sutartis lieka galioti kitiems partneriams,
@@ -32785,10 +32810,10 @@ veiklos sutartis gali numatyti, kad partneris (partneriai) negali būti
 atskleistas tretiesiems asmenims (nevieša partnerystė). Tokiai sutarčiai
 taikomos šio skyriaus taisyklės, išskyrus sutarties ir šio straipsnio
 nustatytas išimtis.
-2. Esant
-santykiams su trečiaisiais asmenimis, kiekvienas iš neviešų partnerių atsako
-visu savo turtu pagal visus sandorius, kuriuos jis savo vardu sudarė visų
-partnerių interesais.
+2. Esant santykiams
+su trečiaisiais asmenimis, kiekvienas iš neviešų partnerių atsako visu savo
+turtu pagal visus sandorius, kuriuos jis savo vardu sudarė visų partnerių
+interesais.
 3. Visos prievolės,
 atsiradusios tarp partnerių, jiems bendrai veikiant, yra dalinės.
 
@@ -32801,8 +32826,9 @@ straipsnis. Taikos sutarties samprata
 sutartimi šalys tarpusavio nuolaidomis išsprendžia kilusį teisminį ginčą,
 užkerta kelią kilti teisminiam ginčui ateityje, išsprendžia teismo sprendimo
 įvykdymo klausimą arba kitus ginčytinus klausimus.
-2. Taikos sutarties
-pagrindu atsiradusi šalių prievolė jos dalyko atžvilgiu pripažįstama nedalia.
+2. Taikos
+sutarties pagrindu atsiradusi šalių prievolė jos dalyko atžvilgiu pripažįstama
+nedalia.
 3. Taikos
 sutartis turi būti rašytinė. Šio reikalavimo nesilaikymas sutartį daro
 negaliojančią.
@@ -32911,8 +32937,8 @@ rūšis;
 9) draudimo
 sutarties galiojimo terminas;
 10) įrašas, kad
-draudėjas yra supažindintas su draudimo rūšies taisyklėmis ir jam yra įteikta
-jų kopija;
+draudėjas yra supažindintas su draudimo rūšies taisyklėmis ir jam yra įteikta jų
+kopija;
 11) draudiko
 įgalioto sudaryti draudimo sutartį asmens parašas ir draudiko antspaudas ar jų
 faksimilės;
@@ -32920,10 +32946,10 @@ faksimilės;
 liudijimo (poliso) išdavimo data.
 2. Draudimo
 liudijimų (polisų) registracijos ir apsaugos tvarką nustato įstatymai.
-3. Jeigu
-draudimo liudijimas (polisas) neatitinka draudėjo rašytinio prašymo turinio, o
-sutartis buvo sudaryta akceptuojant draudėjo pasiūlymą sudaryti sutartį,
-pirmenybė suteikiama draudėjo rašytiniam prašymui.
+3. Jeigu draudimo
+liudijimas (polisas) neatitinka draudėjo rašytinio prašymo turinio, o sutartis
+buvo sudaryta akceptuojant draudėjo pasiūlymą sudaryti sutartį, pirmenybė
+suteikiama draudėjo rašytiniam prašymui.
 
 6.992
 straipsnis. Draudimo sutarties sudarymas pagal standartines sąlygas
@@ -32952,12 +32978,12 @@ draudėjas neatsako į raštu pateiktą draudiko paklausimą apie tam tikras
 aplinkybes, o draudikas, neatsižvelgdamas į tai, sudarė draudimo sutartį, tai
 draudikas netenka teisės reikalauti nutraukti draudimo sutartį ar pripažinti ją
 negaliojančia remdamasis tuo, kad draudėjas jam nepateikė informacijos.
-4. Jeigu po draudimo
-sutarties sudarymo nustatoma, kad draudėjas suteikė draudikui žinomai melagingą
-informaciją apie aplinkybes, numatytas šio straipsnio 1 dalyje, tai draudikas
-turi teisę reikalauti pripažinti draudimo sutartį negaliojančia, išskyrus
-atvejus, kai aplinkybės, kurias draudėjas nuslėpė, išnyko iki draudiminio
-įvykio ar neturėjo įtakos draudiminiam įvykiui.
+4. Jeigu po
+draudimo sutarties sudarymo nustatoma, kad draudėjas suteikė draudikui žinomai
+melagingą informaciją apie aplinkybes, numatytas šio straipsnio 1 dalyje, tai
+draudikas turi teisę reikalauti pripažinti draudimo sutartį negaliojančia,
+išskyrus atvejus, kai aplinkybės, kurias draudėjas nuslėpė, išnyko iki
+draudiminio įvykio ar neturėjo įtakos draudiminiam įvykiui.
 5. Jeigu po
 draudimo sutarties sudarymo nustatoma, kad draudėjas dėl neatsargumo nepateikė
 šio straipsnio 1 dalyje nustatytos informacijos, tai draudikas privalo ne
@@ -32980,8 +33006,8 @@ informacijos dėl neatsargumo, turi teisę reikalauti nutraukti draudimo sutart�
 Įvykus draudiminiam įvykiui, draudikas turi teisę atsisakyti išmokėti draudimo
 išmoką tik įrodęs, kad nė vienas draudikas, žinodamas aplinkybes, kurių
 draudėjas nenurodė dėl neatsargumo, nebūtų sudaręs draudimo sutarties.
-8. Sudarant draudimo
-sutartį ir jos galiojimo metu draudikas privalo suteikti draudėjui šią
+8. Sudarant
+draudimo sutartį ir jos galiojimo metu draudikas privalo suteikti draudėjui šią
 informaciją: draudiko pavadinimą, draudiko įmonės rūšį, adresą, draudiko
 padalinio ar draudiko atstovo adresą (jei draudimo sutartis sudaroma ne
 draudiko buveinėje), iš draudimo sutarties kylančių ar su ja susijusių ginčų
@@ -33059,8 +33085,8 @@ bet ne didesnė už draudimo vertę.
 6.1000
 straipsnis. Papildomas draudimas
 Jeigu ne gyvybės
-draudimo sutartyje, išskyrus įstatymų numatytus atvejus, yra apdrausta tik
-dalis turto ar rizikos (draudimo) vertės, draudėjas (naudos gavėjas) turi teisę
+draudimo sutartyje, išskyrus įstatymų numatytus atvejus, yra apdrausta tik dalis
+turto ar rizikos (draudimo) vertės, draudėjas (naudos gavėjas) turi teisę
 papildomai juos apdrausti, sudarydamas papildomą draudimo sutartį su tuo pačiu
 ar kitu draudiku. Tačiau šiais atvejais bendra draudimo suma pagal visas
 draudimo sutartis negali viršyti draudimo vertės.
@@ -33069,14 +33095,14 @@ draudimo sutartis negali viršyti draudimo vertės.
 straipsnis. Draudimo, viršijančio draudimo vertę, teisinės pasekmės
 1. Jeigu
 draudimo suma, nurodyta draudimo sutartyje, viršija draudimo vertę, tai
-draudimo sutartis negalioja dėl tos draudimo sumos dalies, kuri viršija
-draudimo vertę. Tačiau išmokėta draudimo vertę viršijanti draudimo išmoka
-negali būti išieškota.
+draudimo sutartis negalioja dėl tos draudimo sumos dalies, kuri viršija draudimo
+vertę. Tačiau išmokėta draudimo vertę viršijanti draudimo išmoka negali būti
+išieškota.
 2. Jeigu
 draudimo įmokos (premija) mokamos periodiškai ir, nustačius šio straipsnio 1
-dalyje numatytas aplinkybes, draudimo įmoka (premija) dar nėra visiškai
-sumokėta, likusi mokėti draudimo įmokos (premijos) suma sumažinama proporcingai
-draudimo sumos sumažinimo dydžiui.
+dalyje numatytas aplinkybes, draudimo įmoka (premija) dar nėra visiškai sumokėta,
+likusi mokėti draudimo įmokos (premijos) suma sumažinama proporcingai draudimo
+sumos sumažinimo dydžiui.
 3. Jeigu
 draudimo suma buvo padidinta dėl draudėjo apgaulės, draudikas turi teisę
 reikalauti draudimo sutartį pripažinti negaliojančia ir atlyginti jam padarytus
@@ -33163,8 +33189,8 @@ turi teisę perleisti savo teises ir pareigas pagal draudimo sutartį kitam ar
 kitiems draudikams draudimo sutartyje nustatyta tvarka, gavęs atitinkamos
 valstybės institucijos, vykdančios draudimo priežiūrą, leidimą.
 2. Apie
-ketinimą perleisti teises ir pareigas draudikas privalo informuoti draudėją prieš
-du mėnesius, jeigu draudimo sutartis nenustato ilgesnio termino.
+ketinimą perleisti teises ir pareigas draudikas privalo informuoti draudėją
+prieš du mėnesius, jeigu draudimo sutartis nenustato ilgesnio termino.
 
 6.1009
 straipsnis. Draudimo sutarties nutraukimas prieš terminą
@@ -33174,8 +33200,8 @@ po sutarties įsigaliojimo išnyko galimybės įvykti draudiminiam įvykiui arba
 draudiminė rizika išnyko dėl aplinkybių, nesusijusių su draudiminiu įvykiu
 (draudimo objektas žuvo dėl priežasčių, nesusijusių su draudiminiu įvykiu ir
 kt.).
-2. Draudėjas
-turi teisę nutraukti draudimo sutartį bet kokiu atveju.
+2. Draudėjas turi
+teisę nutraukti draudimo sutartį bet kokiu atveju.
 3. Jeigu
 draudimo sutartis nutraukiama šio straipsnio 1 dalyje nustatytu pagrindu,
 draudikas turi teisę į dalį draudimo įmokos (premijos), kuri yra proporcinga
@@ -33204,13 +33230,13 @@ teisę reikalauti nutraukti sutartį ir atlyginti nuostolius tiek, kiek jų
 nepadengia gautos draudimo įmokos (premija). Tačiau draudikas neturi teisės
 reikalauti nutraukti draudimo sutartį, jeigu išnyko aplinkybės, galėjusios
 sukelti draudimo rizikos padidėjimą.
-4. Jeigu
-draudimo sutarties galiojimo metu iš esmės pasikeičia draudimo sutartyje
-nustatytos aplinkybės, dėl kurių sumažėja ar gali sumažėti draudimo rizika,
-draudėjas dėl draudimo rizikos sumažėjimo turi teisę reikalauti pakeisti
-draudimo sutarties sąlygas arba sumažinti draudimo įmoką (premiją). Jeigu draudikas
-tokiu atveju nesutinka pakeisti draudimo sutarties sąlygų ar mokėti sumažintos
-draudimo įmokos (premijos), draudėjas turi teisę kreiptis į teismą dėl draudimo
+4. Jeigu draudimo
+sutarties galiojimo metu iš esmės pasikeičia draudimo sutartyje nustatytos
+aplinkybės, dėl kurių sumažėja ar gali sumažėti draudimo rizika, draudėjas dėl
+draudimo rizikos sumažėjimo turi teisę reikalauti pakeisti draudimo sutarties
+sąlygas arba sumažinti draudimo įmoką (premiją). Jeigu draudikas tokiu atveju
+nesutinka pakeisti draudimo sutarties sąlygų ar mokėti sumažintos draudimo
+įmokos (premijos), draudėjas turi teisę kreiptis į teismą dėl draudimo
 sutarties nutraukimo ar pakeitimo iš esmės pasikeitus aplinkybėms (šio kodekso
 6.204 straipsnis).
 
@@ -33238,8 +33264,8 @@ draudėjas (naudos gavėjas) neįvykdo šio straipsnio 1 dalyje nustatytos
 pareigos, draudikas turi teisę atsisakyti išmokėti draudimo išmoką arba ją
 sumažinti, atsižvelgdamas į tai, ar draudėjas savo pareigos neįvykdė tyčia ar
 dėl neatsargumo, išskyrus atvejus, kai įrodoma, kad apie draudiminį įvykį
-draudikas sužinojo laiku arba kai nepranešimas apie draudiminį įvykį neturi įtakos
-draudiko pareigai išmokėti draudimo išmoką.
+draudikas sužinojo laiku arba kai nepranešimas apie draudiminį įvykį neturi
+įtakos draudiko pareigai išmokėti draudimo išmoką.
 
 6.1013
 straipsnis. Pareiga imtis priemonių žalai sumažinti
@@ -33305,8 +33331,8 @@ draudimo atveju, taip pat kitais įstatymų numatytais atvejais.
 teisė, perėjusi draudikui, įgyvendinama laikantis taisyklių, kurios nustato
 draudėjo (naudos gavėjo) ir už žalą atsakingo asmens santykius.
 3. Draudėjas
-(naudos gavėjas) privalo perduoti draudikui visą informaciją, kuri yra būtina, kad
-draudikas tinkamai įgyvendintų jam perėjusią reikalavimo teisę.
+(naudos gavėjas) privalo perduoti draudikui visą informaciją, kuri yra būtina,
+kad draudikas tinkamai įgyvendintų jam perėjusią reikalavimo teisę.
 4. Jeigu
 draudėjas (naudos gavėjas) atsisakė savo reikalavimo teisės arba ją įgyvendinti
 tapo negalima dėl draudėjo (naudos gavėjo) kaltės, tai draudikas atleidžiamas
@@ -33366,8 +33392,8 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas,
 Įstatymas
-Nr. IX-2172,
-2004-04-27, Žin., 2004, Nr. 72-2495 (2004-04-30)
+Nr. IX-2172, 2004-04-27,
+Žin., 2004, Nr. 72-2495 (2004-04-30)
 CIVILINIO KODEKSO 1.3, 2.55,
 2.61, 2.72, 2.79, 2.112, 2.152, 2.160, 2.167, 4.176, 6.292, 6.298, 6.299,
 6.747, 6.748, 6.751, 6.753 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
@@ -33452,15 +33478,15 @@ STRAIPSNIO PAKEITIMO ĮSTATYMAS
 12.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. XI-881](../pakeitimai/2010/XI-881.md), 2010-06-04,
-Žin., 2010, Nr. 71-3554 (2010-06-19)
+[Nr. XI-881](../pakeitimai/2010/XI-881.md), 2010-06-04, Žin., 2010, Nr. 71-3554 (2010-06-19)
 CIVILINIO KODEKSO 2.38 STRAIPSNIO
 PAKEITIMO ĮSTATYMAS
 
 13.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-937](../pakeitimai/2010/XI-937.md), 2010-06-22, Žin., 2010, Nr. 76-3873 (2010-06-30)
+[Nr. XI-937](../pakeitimai/2010/XI-937.md), 2010-06-22,
+Žin., 2010, Nr. 76-3873 (2010-06-30)
 CIVILINIO
 KODEKSO 3.14 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -33501,7 +33527,8 @@ CIVILINIO KODEKSO 4.100
 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 18.
-Lietuvos Respublikos Seimas, Įstatymas
+Lietuvos Respublikos Seimas,
+Įstatymas
 [Nr. XI-1441](../pakeitimai/2011/XI-1441.md), 2011-06-09, Žin., 2011, Nr. 74-3545 (2011-06-18)
 CIVILINIO KODEKSO 1.134
 STRAIPSNIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
@@ -33519,8 +33546,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-1484](../pakeitimai/2011/XI-1484.md), 2011-06-21, Žin., 2011, Nr. 85-4130 (2011-07-13)
 CIVILINIO
-KODEKSO 1.3, 1.65, 2.139, 5.39, 5.50, 5.52, 5.53, 5.54, 5.60 STRAIPSNIŲ
-PAKEITIMO ĮSTATYMAS
+KODEKSO 1.3, 1.65, 2.139, 5.39, 5.50, 5.52, 5.53, 5.54, 5.60 STRAIPSNIŲ PAKEITIMO
+ĮSTATYMAS
 Šis įstatymas, išskyrus 4, 5, 6, 7, 8, 9 straipsnius
 ir šio straipsnio 3 dalį, įsigalioja 2011 m. spalio 1 d.
 Šio
@@ -33567,7 +33594,14 @@ Respublikos Seimas, Įstatymas
 CIVILINIO
 KODEKSO 2.44 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
-*** Pabaiga ***
+26.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-2001](../pakeitimai/2012/XI-2001.md), 2012-05-10, Žin., 2012, Nr. 57-2824 (2012-05-19)
+CIVILINIO KODEKSO 1.74 IR 6.393
+STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2013 m. kovo 1 d.
 
 Konstitucinio
 Teismo nutarimai:
@@ -33584,6 +33618,6 @@ CIVILINIO KODEKSO 3.194 STRAIPSNIO 3 DALIES (2004 M. LAPKRIČIO 11 D. REDAKCIJA)
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2012-04-16)
+Aušra Bodin (2012-05-22)
 
-ausrine.trapinskiene@lrs.lt
+aubodi@lrs.lt
