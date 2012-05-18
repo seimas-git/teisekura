@@ -202,7 +202,11 @@ h) nukentėję ar persekioti už okupacinių režimų persekiojamų nepilnameči
 
 i) kurie būtinosios karinės tarnybos ar karinių mokymų sovietinėje armijoje metu atliko tarnybą Afganistane;
 
-j) kurie dalyvavo likviduojant Černobylio atominės elektrinės avarijos padarinius ir statant Slavutičiaus miestą Ukrainoje.
+j) kurie dalyvavo likviduojant Černobylio atominės elektrinės avarijos padarinius ir statant Slavutičiaus miestą Ukrainoje;
+
+k) kurie nuo 1990 m. kovo 11 d. atsisakė prievartinės tarnybos sovietų armijoje (pasitraukė iš jos arba boikotavo šaukimą tarnauti joje) ir dėl to buvo prievarta paimti į sovietų armijos dalinius arba iki 1991 m. rugsėjo 7 d. priversti grįžti tęsti (išvykti atlikti) tarnybą juose.
+Papildyta papunkčiu:
+[Nr. XI-2006](../../pakeitimai/2012/XI-2006.md), 2012-05-10, Žin., 2012, Nr. 57-2829 (2012-05-19), i. k. 1121010ISTA0XI-2006
 
 Straipsnio dalies pakeitimai:
 [Nr. XI-260](../../pakeitimai/2009/XI-260.md), 2009-05-14, Žin., 2009, Nr. 64-2546 (2009-05-30), i. k. 1091010ISTA00XI-260
@@ -282,3 +286,8 @@ Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, t
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-260](../../pakeitimai/2009/XI-260.md), 2009-05-14, Žin., 2009, Nr. 64-2546 (2009-05-30), i. k. 1091010ISTA00XI-260
 Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso įstatymo 5, 7, 7-1, 9 straipsnių pakeitimo ir papildymo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2006](../../pakeitimai/2012/XI-2006.md), 2012-05-10, Žin., 2012, Nr. 57-2829 (2012-05-19), i. k. 1121010ISTA0XI-2006
+Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso įstatymo 7 straipsnio papildymo įstatymas
