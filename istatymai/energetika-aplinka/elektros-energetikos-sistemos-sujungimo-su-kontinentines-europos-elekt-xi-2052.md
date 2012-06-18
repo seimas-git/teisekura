@@ -100,4 +100,4 @@ Asmenys, įgalioti priimti su šio įstatymo įgyvendinimu susijusius sprendimus
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
