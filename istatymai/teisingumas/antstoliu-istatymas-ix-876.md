@@ -123,10 +123,13 @@ Straipsnio dalies pakeitimai:
 
 10 straipsnis. Antstolio veiklos apribojimas
 
-Antstolis, vykdydamas šiame Įstatyme numatytą veiklą, negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus darbą antstolių savivaldos institucijose ir mokslinę, kūrybinę ar pedagoginę veiklą, taip pat negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu.
+1. Antstolis, vykdydamas šiame Įstatyme numatytą veiklą, negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus darbą antstolių savivaldos institucijose ir mokslinę, kūrybinę ar pedagoginę veiklą, darbą visų lygių rinkimų ir referendumo komisijose, taip pat negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu.
+
+2. Antstolis gali būti arbitru, kai ginčai sprendžiami arbitraže, ir gauti už tai atlygį. Atlikdamas arbitro funkcijas, antstolis privalo vengti interesų konflikto ar kitų aplinkybių, kurios galėtų kelti abejonių jo objektyvumu ir nešališkumu atliekant įstatymų nustatytas funkcijas. Antstolis negali būti arbitru ginčuose, kylančiuose iš santykių, dėl kurių jis jau yra atlikęs įstatymų nustatytas funkcijas. Be to, antstolis negali atlikti įstatymų nustatytų funkcijų dėl tų santykių, iš kurių kilusiame ginče jis buvo arbitru.
 
 Straipsnio pakeitimai:
 [Nr. X-1837](../../pakeitimai/2008/X-1837.md), 2008-11-14, Žin., 2008, Nr. 138-5444 (2008-12-02), i. k. 1081010ISTA00X-1837
+[Nr. XI-2094](../../pakeitimai/2012/XI-2094.md), 2012-06-21, Žin., 2012, Nr. 76-3937 (2012-06-30), i. k. 1121010ISTA0XI-2094
 
 11 straipsnis. Antstolio įgaliojimų sustabdymas
 
@@ -469,10 +472,13 @@ Papildyta straipsnio dalimi:
 
 32 straipsnis. Antstolio padėjėjo veiklos apribojimas
 
-Antstolio padėjėjas negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus mokslinę, kūrybinę ar pedagoginę veiklą, taip pat negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu.
+1. Antstolio padėjėjas negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus mokslinę, kūrybinę ar pedagoginę veiklą, darbą visų lygių rinkimų ir referendumo komisijose, taip pat negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu.
+
+2. Antstolio padėjėjas gali būti arbitru, kai ginčai sprendžiami arbitraže, ir gauti už tai atlygį. Atlikdamas arbitro funkcijas, antstolio padėjėjas privalo vengti interesų konflikto ar kitų aplinkybių, kurios galėtų kelti abejonių jo objektyvumu ir nešališkumu atliekant įstatymų nustatytas funkcijas. Antstolio padėjėjas negali būti arbitru ginčuose, kylančiuose iš tų santykių, dėl kurių jis jau yra atlikęs įstatymų nustatytas funkcijas. Be to, antstolio padėjėjas negali atlikti įstatymų nustatytų funkcijų dėl tų santykių, iš kurių kilusiame ginče jis buvo arbitru.
 
 Straipsnio pakeitimai:
 [Nr. X-1837](../../pakeitimai/2008/X-1837.md), 2008-11-14, Žin., 2008, Nr. 138-5444 (2008-12-02), i. k. 1081010ISTA00X-1837
+[Nr. XI-2094](../../pakeitimai/2012/XI-2094.md), 2012-06-21, Žin., 2012, Nr. 76-3937 (2012-06-30), i. k. 1121010ISTA0XI-2094
 
 33 straipsnis. Antstolių padėjėjų mokymas ir kvalifikacijos kėlimas
 
@@ -755,3 +761,8 @@ Lietuvos Respublikos antstolių įstatymo 17 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1978](../../pakeitimai/2012/XI-1978.md), 2012-04-19, Žin., 2012, Nr. 50-2443 (2012-04-28), i. k. 1121010ISTA0XI-1978
 Lietuvos Respublikos antstolių įstatymo 12 ir 21 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2094](../../pakeitimai/2012/XI-2094.md), 2012-06-21, Žin., 2012, Nr. 76-3937 (2012-06-30), i. k. 1121010ISTA0XI-2094
+Lietuvos Respublikos antstolių įstatymo 10, 32 straipsnių pakeitimo ir papildymo įstatymas
