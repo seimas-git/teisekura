@@ -1670,6 +1670,10 @@ Iki elektros biržos operatoriaus veiklos pradžios, kaip nurodyta šio įstatym
 
 2. Šio įstatymo 53 straipsnio 1 dalis taikoma perdavimo sistemos operatoriaus veiklos atskyrimui iki visiško perdavimo sistemos operatoriaus atskyrimo nuo vertikaliai integruotos įmonės šio įstatymo 53 straipsnio 2 ir 3 dalyse nustatytomis sąlygomis.
 
+3. Naujos branduolinės (atominės) elektrinės, nurodytos Branduolinės (atominės) elektrinės įstatyme, projektą ir su juo susijusius klausimus reglamentuoja Branduolinės (atominės) elektrinės įstatymas. Šio įstatymo normos santykiams, susijusiems su naujos branduolinės (atominės) elektrinės projektu ir su juo susijusiais klausimais, taikomos tiek, kiek jų nereglamentuoja Branduolinės (atominės) elektrinės įstatymas.
+Papildyta straipsnio dalimi:
+[Nr. XI-2086](../../pakeitimai/2012/XI-2086.md), 2012-06-21, Žin., 2012, Nr. 76-3930 (2012-06-30), i. k. 1121010ISTA0XI-2086
+
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
@@ -1742,3 +1746,8 @@ Dėl Lietuvos Respublikos elektros energetikos įstatymo pakeitimo įstatymo, Li
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1919](../../pakeitimai/2012/XI-1919.md), 2012-01-17, Žin., 2012, Nr. 17-752 (2012-02-07), i. k. 1121010ISTA0XI-1919
 Lietuvos Respublikos elektros energetikos įstatymo pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2086](../../pakeitimai/2012/XI-2086.md), 2012-06-21, Žin., 2012, Nr. 76-3930 (2012-06-30), i. k. 1121010ISTA0XI-2086
+Lietuvos Respublikos elektros energetikos įstatymo 85 straipsnio papildymo įstatymas
