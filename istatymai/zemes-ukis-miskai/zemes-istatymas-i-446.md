@@ -688,12 +688,17 @@ asmenų nuosavybėn.
 valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms tvarką bei sąlygas
 nustato Žemės sklypų perleidimo ir nuomos užsienio valstybių diplomatinėms
 atstovybėms ir konsulinėms įstaigoms tvarkos bei sąlygų įstatymas.
+12. Valstybinių žemės sklypų, reikalingų naujos
+branduolinės (atominės) elektrinės, nurodytos Branduolinės (atominės)
+elektrinės įstatyme, projekto įgyvendinimui, perleidimo tvarką ir sąlygas
+nustato Branduolinės (atominės) elektrinės įstatymas.
 Straipsnio
 pakeitimai:
 [Nr. X-773](../../pakeitimai/2006/X-773.md), 2006-07-18, Žin., 2006, Nr. 87-3399 (2006-08-08)
 [Nr. X-1797](../../pakeitimai/2008/X-1797.md), 2008-11-11, Žin., 2008, Nr. 135-5233 (2008-11-25)
 [Nr. XI-301](../../pakeitimai/2009/XI-301.md), 2009-06-16, Žin., 2009, Nr. 77-3166 (2009-06-30)
 [Nr. XI-912](../../pakeitimai/2010/XI-912.md), 2010-06-18, Žin., 2010, Nr. 72-3616 (2010-06-22)
+[Nr. XI-2119](../../pakeitimai/2012/XI-2119.md), 2012-06-26, Žin., 2012, Nr. 76-3943 (2012-06-30)(papildyta 12 dalimi)
 
 11 Straipsnis. Neteko galios nuo 2007 m. sausio 1 d.
 Straipsnio
@@ -740,8 +745,7 @@ nustatytą pagrindinę žemės naudojimo paskirtį (kelių tiesimas, melioracijo
 rekonstrukcija ir kiti darbai).
 Straipsnio
 pakeitimai:
-[Nr. XI-912](../../pakeitimai/2010/XI-912.md), 2010-06-18,
-Žin., 2010, Nr. 72-3616 (2010-06-22)
+[Nr. XI-912](../../pakeitimai/2010/XI-912.md), 2010-06-18, Žin., 2010, Nr. 72-3616 (2010-06-22)
 
 III skyrius
 Savivaldybių žemė
@@ -791,8 +795,8 @@ savivaldybėms naujai priskirtoms funkcijoms atlikti perduodami
 nuosavybėn tuose žemės sklypuose esantys statiniai ar įrenginiai.
 2. Valstybinės
 žemės sklypai savivaldybių nuosavybėn perduodami neatlygintinai Vyriausybės
-nutarimais Vyriausybės nustatyta tvarka. Perduoto žemės sklypo
-perdavimo–priėmimo aktą valstybės vardu pasirašo Vyriausybės įgaliotas asmuo.
+nutarimais Vyriausybės nustatyta tvarka. Perduoto žemės sklypo perdavimo–priėmimo
+aktą valstybės vardu pasirašo Vyriausybės įgaliotas asmuo.
 3. Savivaldybė
 turi atlyginti valstybei už perduodamų žemės sklypų įrengimą (sutvarkymą).
 Straipsnio
@@ -841,12 +845,12 @@ straipsnyje nurodytiems subjektams, kuriems savivaldybės turtas (statiniai ar
 įrenginiai) panaudos pagrindais perduotas neatlygintinai naudotis, gali būti
 perduodami panaudos pagrindais laikinai neatlygintinai naudotis žemės sklypai,
 reikalingi šiems statiniams ar įrenginiams eksploatuoti.
-2. Sprendimą savivaldybei
-nuosavybės teise priklausantį žemės sklypą perduoti neatlygintinai naudotis
-priima savivaldybės taryba. Sprendimo priėmimo ir žemės panaudos sutarties
-pasirašymo tvarką nustato savivaldybės taryba. Sprendime turi būti nurodytas
-žemės panaudos sutarties terminas, taip pat gali būti nurodytos kitos panaudos
-sąlygos. Šios sąlygos turi būti įrašytos į žemės panaudos sutartį.
+2. Sprendimą
+savivaldybei nuosavybės teise priklausantį žemės sklypą perduoti neatlygintinai
+naudotis priima savivaldybės taryba. Sprendimo priėmimo ir žemės panaudos
+sutarties pasirašymo tvarką nustato savivaldybės taryba. Sprendime turi būti
+nurodytas žemės panaudos sutarties terminas, taip pat gali būti nurodytos kitos
+panaudos sąlygos. Šios sąlygos turi būti įrašytos į žemės panaudos sutartį.
 Tuo atveju, jeigu panaudos pagrindais perduodamas žemės sklypas yra reikalingas
 panaudos pagrindais perduotiems statiniams ar įrenginiams eksploatuoti, žemės
 panaudos sutarties terminas negali būti ilgesnis už statinių ar įrenginių
@@ -854,9 +858,9 @@ panaudos sutarties terminą.
 3. Savivaldybių
 žemė šio Įstatymo 8 straipsnio 1 dalyje nurodytiems subjektams, išskyrus
 tradicines religines bendruomenes ir bendrijas, perduodama neatlygintinai
-naudotis tik valstybės ir savivaldybių funkcijoms atlikti. Jeigu perduotas
-naudotis žemės sklypas naudojamas ne pagal panaudos sutartyje nurodytas sąlygas
-arba panaudos gavėjas nebesiverčia veikla, dėl kurios buvo perduotas
+naudotis tik valstybės ir savivaldybių funkcijoms atlikti. Jeigu perduotas naudotis
+žemės sklypas naudojamas ne pagal panaudos sutartyje nurodytas sąlygas arba
+panaudos gavėjas nebesiverčia veikla, dėl kurios buvo perduotas
 savivaldybės žemės sklypas, laikoma, kad perduotas neatlygintinai naudotis
 žemės sklypas naudojamas ne pagal paskirtį, ir panaudos davėjas turi nutraukti
 panaudos sutartį prieš terminą.
@@ -945,9 +949,9 @@ naudoti ir tausoti žemę, mišką, vandenį, įstatymų nustatyta tvarka leista
 eksploatuoti naudingąsias iškasenas ir kitus gamtos bei rekreacinius išteklius;
 
 4) įgyvendinti
-teisės aktų nustatytas žemės, miško ir vandenų apsaugos nuo užteršimo, dirvožemio
-apsaugos nuo erozijos ir nualinimo, aplinkos apsaugos priemones, kad neblogėtų
-aplinkos ekologinė būklė;
+teisės aktų nustatytas žemės, miško ir vandenų apsaugos nuo užteršimo,
+dirvožemio apsaugos nuo erozijos ir nualinimo, aplinkos apsaugos priemones, kad
+neblogėtų aplinkos ekologinė būklė;
 5) laikytis
 teisės aktų nustatytų melioracijos statinių ir kelių priežiūros bei
 eksploatavimo reikalavimų;
@@ -1026,13 +1030,13 @@ Nekilnojamojo turto registro tvarkytojui pranešimą, kurio pagrindu jis žemės
 sklypo registro įraše padaro atitinkamą žymą apie taikomas ar panaikintas
 specialiąsias žemės naudojimo sąlygas. Jeigu, formuojant naują žemės sklypą
 (teritorijose, kuriose iki teritorijų planavimo dokumentų patvirtinimo nebuvo
-suformuoti žemės sklypai), tam žemės sklypui taikytinos specialiosios žemės naudojimo
-sąlygos nekilnojamojo daikto kadastro duomenų byloje nebuvo nurodytos ir (ar)
-įrašytos į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą,
-keičiami to žemės sklypo kadastro duomenys. Žemės sklypo kadastro duomenys
-keičiami ir jų pakeitimai įrašomi į Nekilnojamojo turto kadastrą ir
-Nekilnojamojo turto registrą Vyriausybės patvirtintų Nekilnojamojo turto
-kadastro nuostatų nustatyta tvarka.
+suformuoti žemės sklypai), tam žemės sklypui taikytinos specialiosios žemės
+naudojimo sąlygos nekilnojamojo daikto kadastro duomenų byloje nebuvo nurodytos
+ir (ar) įrašytos į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto
+registrą, keičiami to žemės sklypo kadastro duomenys. Žemės sklypo kadastro
+duomenys keičiami ir jų pakeitimai įrašomi į Nekilnojamojo turto kadastrą ir
+Nekilnojamojo turto registrą Vyriausybės patvirtintų Nekilnojamojo turto kadastro
+nuostatų nustatyta tvarka.
 6. Ginčai dėl
 teritorijų planavimo dokumento ar jo patikslinimo, pagal kurį žemės sklypui
 turi būti taikomos specialiosios žemės naudojimo sąlygos ar panaikinamos
@@ -1144,9 +1148,9 @@ sprendimą, kuriuo žemės sklypui nustatomas servitutas.
 Administraciniu aktu nustatytus servitutus Nekilnojamojo turto registre
 registruoja viešpataujančiuoju tampančio daikto savininkas ar patikėtinis, taip
 pat valstybės ar savivaldybės institucija, atsakinga už gamtos ir kultūros
-paveldo teritorinių kompleksų ir objektų, įrašytų į Vyriausybės įgaliotos institucijos
-patvirtintą sąrašą, apsaugą – kai yra nustatytas servitutas prieiti ar
-privažiuoti prie šių kompleksų ir objektų.
+paveldo teritorinių kompleksų ir objektų, įrašytų į Vyriausybės įgaliotos
+institucijos patvirtintą sąrašą, apsaugą – kai yra nustatytas servitutas
+prieiti ar privažiuoti prie šių kompleksų ir objektų.
 7. Žemės
 savininkams ir valstybinės žemės patikėtiniams nuostoliai dėl nustatytų
 servitutų (išskyrus nuostolius žemės savininkams dėl servitutų, nustatytų
@@ -1256,13 +1260,14 @@ sodininkystės, gėlininkystės, šiltnamių, medelynų ir kitų specializuotų 
 naudojimo žemės sklypus;
 4) kitus žemės
 ūkio paskirties žemės sklypus.
-3. Žemės ūkio paskirties
-žemė, atsižvelgiant į žemės savininkų, kitų naudotojų ir visuomenės interesus,
-tvarkoma pagal patvirtintus teritorijų planavimo dokumentus: tikslinamos esamų
-ūkių žemės valdų ribos; formuojamos naujos ūkių žemės valdos; statomos ūkininkų
-sodybos ir žemės ūkio veiklai reikalingi ūkiniai statiniai, tiesiami keliai su
-tvirta danga; įrengiami tvenkiniai; sodinamas miškas; žemės ūkio naudmenomis
-paverčiami miškai, pelkės ir krūmai bei kitos ne žemės ūkio naudmenos.
+3. Žemės ūkio
+paskirties žemė, atsižvelgiant į žemės savininkų, kitų naudotojų ir visuomenės
+interesus, tvarkoma pagal patvirtintus teritorijų planavimo dokumentus:
+tikslinamos esamų ūkių žemės valdų ribos; formuojamos naujos ūkių žemės valdos;
+statomos ūkininkų sodybos ir žemės ūkio veiklai reikalingi ūkiniai statiniai,
+tiesiami keliai su tvirta danga; įrengiami tvenkiniai; sodinamas miškas; žemės
+ūkio naudmenomis paverčiami miškai, pelkės ir krūmai bei kitos ne žemės ūkio
+naudmenos.
 4. Maksimalų
 valstybinės žemės ūkio paskirties žemės plotą, kuris gali būti perleidžiamas
 privačion nuosavybėn, taip pat maksimalų vienam asmeniui galimos įsigyti
@@ -1295,9 +1300,9 @@ numatyta įveisti mišką;
 5) miško valdose
 įsiterpusios kitos žemės naudmenos, tarp jų atskirais žemės sklypais
 nesuformuotos žemės ūkio naudmenos.
-2. Pagal teritorijų
-planavimo dokumentuose nustatytą naudojimo būdą miškų ūkio paskirties žemės
-sklypai skirstomi į:
+2. Pagal
+teritorijų planavimo dokumentuose nustatytą naudojimo būdą miškų ūkio
+paskirties žemės sklypai skirstomi į:
 1) ekosistemų
 apsaugos miškų sklypus;
 2) rekreacinių
@@ -1333,8 +1338,8 @@ veiklai naudojamus vandens telkinius;
 vandens telkinius;
 3) ekosistemas
 saugančius vandens telkinius;
-4) bendrojo naudojimo
-vandens telkinius.
+4) bendrojo
+naudojimo vandens telkinius.
 3. Vandens
 telkinių naudojimą nustato Vandens įstatymas ir Jūros apsaugos įstatymas.
 
@@ -1347,14 +1352,14 @@ apyrubės, sudarantys tiek savarankiškas saugomas teritorijas, tiek esančias
 valstybinių parkų ar biosferos stebėsenos (monitoringo) teritorijų rezervatinių
 zonų sudėtyje;
 2) valstybės ir savivaldybių
-saugomų gamtos ir kultūros paveldo objektų žemės sklypai, kuriuose draudžiama ūkinė
-veikla, nesusijusi su šių objektų ir jų užimtų teritorijų specialia priežiūra,
-tvarkymu ir apsauga.
+saugomų gamtos ir kultūros paveldo objektų žemės sklypai, kuriuose draudžiama
+ūkinė veikla, nesusijusi su šių objektų ir jų užimtų teritorijų specialia
+priežiūra, tvarkymu ir apsauga.
 2. Konservacinės
 paskirties žemei priskiriami žemės sklypai pagal teritorijų planavimo
 dokumentuose nustatytą naudojimo būdą skirstomi į:
-1) gamtinių rezervatų
-žemės sklypus;
+1) gamtinių
+rezervatų žemės sklypus;
 2) kultūros
 paveldo objektų žemės sklypus.
 3. Konservacinės
@@ -1417,10 +1422,11 @@ kurio pagrindu šis žemės sklypas buvo suformuotas.
 sujungiami, padalijami, atidalijami ar atliekamas jų perdalijimas sudarant
 notariškai tvirtinamą sutartį, išskyrus atvejus, kai pertvarkomas vienam
 asmeniui priklausantis žemės sklypas (sklypai), laikantis Civilinio kodekso,
-šio ir kitų įstatymų reikalavimų ir apribojimų. Sujungiant žemės sklypus, padalijant
-žemės sklypą, atidalijant žemės sklypo dalį natūra, taip pat atliekant žemės
-sklypų perdalijimą, prie sutarties turi būti pridedami suformuotų žemės sklypų
-planai, parengti Vyriausybės įgaliotos institucijos nustatyta tvarka.
+šio ir kitų įstatymų reikalavimų ir apribojimų. Sujungiant žemės sklypus,
+padalijant žemės sklypą, atidalijant žemės sklypo dalį natūra, taip pat
+atliekant žemės sklypų perdalijimą, prie sutarties turi būti pridedami
+suformuotų žemės sklypų planai, parengti Vyriausybės įgaliotos institucijos
+nustatyta tvarka.
 4. Kai žemės
 savininkas perleidžia dalį žemės sklypo, prieš sudarant perleidimo sutartį
 žemės sklypas gali būti padalijamas, perleidžiama žemės sklypo dalis
@@ -1486,8 +1492,8 @@ savivaldybė ir kiti asmenys, kurių žemės sklypai priskirti žemės konsolida
 projekto teritorijai, turi pirmumo teisę pirkti šioje teritorijoje esantį
 parduodamą privačios žemės sklypą ta kaina, kuria jis parduodamas, ir kitomis
 vienodomis sąlygomis, išskyrus atvejus, kai žemė parduodama iš viešųjų
-varžytynių. Šios pirmumo teisės įgyvendinimo tvarką nustato Žemės konsolidacijos
-projektų rengimo ir įgyvendinimo taisyklės.
+varžytynių. Šios pirmumo teisės įgyvendinimo tvarką nustato Žemės
+konsolidacijos projektų rengimo ir įgyvendinimo taisyklės.
 3. Parduodant
 privačią žemę valstybinių parkų konservacinio, ekologinės apsaugos ir
 rekreacinio prioriteto zonose, valstybiniuose draustiniuose bei kitose
@@ -1578,15 +1584,15 @@ duomenims apie šalies žemės fondo būklę rengti, žemės informacinei sistem
 tvarkyti;
 3) parduoda
 valstybinės žemės sklypus, išskyrus valstybinės žemės sklypus, priskirtus
-privatizuotiems ir (ar) privatizuojamiems statiniams ir įrenginiams, valstybinės
-žemės sklypus, naudojamus akcinių ir uždarųjų akcinių bendrovių, kurių
-valstybei nuosavybės teise priklausę kontroliniai akcijų paketai buvo
+privatizuotiems ir (ar) privatizuojamiems statiniams ir įrenginiams,
+valstybinės žemės sklypus, naudojamus akcinių ir uždarųjų akcinių bendrovių,
+kurių valstybei nuosavybės teise priklausę kontroliniai akcijų paketai buvo
 privatizuoti, valstybinės žemės sklypus, priskirtus valstybės nekilnojamajam
 turtui, kuris teisės aktų nustatyta tvarka įtrauktas į Vyriausybės patvirtintą
-Atnaujinamo valstybės nekilnojamojo turto sąrašą ir perduotas Valstybės ir
-savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme nustatytam
-valstybės nekilnojamojo turto atnaujinimo organizatoriui patikėjimo teise, ir
-žemės sklypus, perduodamus neatlygintinai savivaldybių nuosavybėn;
+Atnaujinamo valstybės nekilnojamojo turto sąrašą ir perduotas Valstybės ir savivaldybių
+turto valdymo, naudojimo ir disponavimo juo įstatyme nustatytam valstybės
+nekilnojamojo turto atnaujinimo organizatoriui patikėjimo teise, ir žemės
+sklypus, perduodamus neatlygintinai savivaldybių nuosavybėn;
 4) perduoda
 neatlygintinai naudotis arba išnuomoja valstybinės žemės sklypus, išskyrus
 žemės sklypus, kuriuos šio ir kitų įstatymų nustatytais atvejais ir tvarka turi
@@ -1599,8 +1605,8 @@ naudojimo ir disponavimo juo įstatyme nustatytas valstybės nekilnojamojo turto
 atnaujinimo organizatorius veikia valstybės vardu įsigyjant privačią žemę
 valstybės nuosavybėn, kai privati žemė įsigyjama valstybės nekilnojamojo turto
 atnaujinimo tikslais, ir šio Įstatymo nustatytus atvejus, kai valstybės vardu
-paveldint ar kitaip įsigyjant privačią žemę valstybės nuosavybėn valstybės
-vardu veikia Valstybės žemės fondas;
+paveldint ar kitaip įsigyjant privačią žemę valstybės nuosavybėn valstybės vardu
+veikia Valstybės žemės fondas;
 6) įstatymų ir
 kitų teisės aktų nustatyta tvarka organizuoja regiono lygmens žemėtvarkos
 schemų, žemės reformos žemėtvarkos ir valstybinės žemės sklypų formavimo ir
@@ -1694,7 +1700,8 @@ pakeitimai:
 [Nr. X-773](../../pakeitimai/2006/X-773.md), 2006-07-18, Žin., 2006, Nr. 87-3399 (2006-08-08)
 [Nr. X-950](../../pakeitimai/2006/X-950--zemes-istatymas-i-446.md), 2006-12-05,
 Žin., 2006, Nr. 141-5392 (2006-12-28)
-[Nr. XI-912](../../pakeitimai/2010/XI-912.md), 2010-06-18, Žin., 2010, Nr. 72-3616 (2010-06-22)
+[Nr. XI-912](../../pakeitimai/2010/XI-912.md), 2010-06-18,
+Žin., 2010, Nr. 72-3616 (2010-06-22)
 [Nr. XI-1313](../../pakeitimai/2011/XI-1313.md), 2011-04-12, Žin., 2011, Nr. 49-2368 (2011-04-28)
 
 33
@@ -1705,18 +1712,17 @@ straipsnis. Žemės administravimo tikslai
 Lietuvos Respublikos žemės fondo naudojimą ir spręsti dėl administracinių
 vienetų ribų patikslinimo, suderinant su bendrųjų planų sprendiniais;
 2) planuoti ir
-įgyvendinti teritorijų tvarkymo priemones, sudarant palankias sąlygas
-konkurencingų ūkių kūrimui, kaimo infrastruktūros plėtrai, racionaliam žemės
-ūkio naudmenų, miškų, kitų gamtos išteklių naudojimui;
+įgyvendinti teritorijų tvarkymo priemones, sudarant palankias sąlygas konkurencingų
+ūkių kūrimui, kaimo infrastruktūros plėtrai, racionaliam žemės ūkio naudmenų,
+miškų, kitų gamtos išteklių naudojimui;
 3) planuoti ir
 įgyvendinti priemones aplinkos apsaugai ir kraštovaizdžio ekologiniam
 stabilumui užtikrinti.
-2. Sprendimai dėl žemės
-administravimo priimami ir įgyvendinami pagal teritorijų planavimo dokumentus.
+2. Sprendimai dėl žemės administravimo
+priimami ir įgyvendinami pagal teritorijų planavimo dokumentus.
 3. Su žemėtvarkos planavimo
 dokumentų sprendiniais Vyriausybės nustatyta tvarka derinamas planuojamų
-statinių ir įrenginių išdėstymas kaimo vietovėje bei žemės naudmenų sudėties
-pakeitimas.
+statinių ir įrenginių išdėstymas kaimo vietovėje bei žemės naudmenų sudėties pakeitimas.
 
 34
 straipsnis. Žemės informacinė sistema
@@ -1828,8 +1834,8 @@ projektus įstatyme nustatytais atvejais ir tvarka.
 8. Žemės konsolidacijos
 projektai rengiami ir įgyvendinami šio Įstatymo IX skyriuje nustatytais
 atvejais ir tvarka.
-9. Žemės konsolidacijos projektų ir žemės paėmimo visuomenės
-poreikiams projektų rengimo ir įgyvendinimo taisykles tvirtina Vyriausybė. Kitų
+9. Žemės konsolidacijos projektų ir žemės paėmimo visuomenės poreikiams
+projektų rengimo ir įgyvendinimo taisykles tvirtina Vyriausybė. Kitų
 žemėtvarkos projektų rengimo ir įgyvendinimo taisykles tvirtina Žemės ūkio
 ministerija.
 Ypatingos valstybinės svarbos žemės paėmimo visuomenės poreikiams projektai
@@ -1888,8 +1894,8 @@ tvarka, išskyrus atvejus, kai šių projektų rengimą organizuoja privačios �
 savininkai.
 3. Kaimo plėtros
 žemėtvarkos projekte numatoma:
-1)
-kraštovaizdžio formavimo priemonės;
+1) kraštovaizdžio
+formavimo priemonės;
 2) žemės ūkio
 naudmenų dirvožemių apsaugos ir gerinimo priemonės;
 3) žemės ūkio
@@ -1935,13 +1941,14 @@ pakeitimai:
 Žemės sklypų formavimo ir pertvarkymo projektai
 1. Žemės sklypų
 formavimo ir pertvarkymo projektų rengimą organizuoja privačios žemės sklypų
-savininkai, Nacionalinė žemės tarnyba, kai formuojami ir pertvarkomi valstybinės
-žemės sklypai, o savivaldybei nuosavybės teise priklausančių žemės sklypų –
-savivaldybės taryba ar jos įgaliotas savivaldybės administracijos
-direktorius. Prašymus leisti rengti žemės sklypų pertvarkymo projektus ir gauti
-planavimo sąlygas projektų organizatoriai paduoda Nacionalinės žemės tarnybos
-teritorinio padalinio pagal žemės sklypo buvimo vietą vadovui. Šis priima
-sprendimą dėl leidimo rengti žemės sklypų pertvarkymo projektą.
+savininkai, Nacionalinė žemės tarnyba, kai formuojami ir pertvarkomi
+valstybinės žemės sklypai, o savivaldybei nuosavybės teise priklausančių žemės
+sklypų – savivaldybės taryba ar jos įgaliotas savivaldybės
+administracijos direktorius. Prašymus leisti rengti žemės sklypų pertvarkymo
+projektus ir gauti planavimo sąlygas projektų organizatoriai paduoda
+Nacionalinės žemės tarnybos teritorinio padalinio pagal žemės sklypo buvimo
+vietą vadovui. Šis priima sprendimą dėl leidimo rengti žemės sklypų pertvarkymo
+projektą.
 2. Formuojant
 arba pertvarkant žemės sklypus, laikomasi šių reikalavimų:
 1) prie
@@ -2006,32 +2013,29 @@ jiems suteiktomis judėjimo valstybėse narėse teisėmis, valstybėje narėje
 narių piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės
 aktų jiems suteiktomis judėjimo teisėmis, gali rengti žemėtvarkos planavimo
 dokumentus turėdami jiems nustatyta tvarka išduotus kvalifikacijos pažymėjimus
-žemėtvarkos planavimo dokumentams rengti (toliau – kvalifikacijos pažymėjimas) arba kitos valstybės
-narės išduotus kvalifikacijos pažymėjimus ar kitus dokumentus, įrodančius, kad
-jie turi teisę rengti žemėtvarkos planavimo dokumentus. Valstybėse
+žemėtvarkos planavimo dokumentams rengti (toliau – kvalifikacijos pažymėjimas) arba kitos
+valstybės narės išduotus kvalifikacijos pažymėjimus ar kitus dokumentus,
+įrodančius, kad jie turi teisę rengti žemėtvarkos planavimo dokumentus. Valstybėse
 narėse įsteigti juridiniai asmenys ar kitos organizacijos, ar jų padaliniai
 gali rengti žemėtvarkos planavimo dokumentus, kai jų specialistas, dirbantis pagal
 darbo ar civilinę sutartį
 ir rengiantis žemėtvarkos planavimo dokumentus, turi jam nustatyta tvarka
 išduotą kvalifikacijos pažymėjimą arba kitos valstybės narės išduotą
 kvalifikacijos pažymėjimą ar kitą dokumentą, įrodantį, kad jis turi teisę
-rengti žemėtvarkos planavimo dokumentus. Tuo atveju, jeigu valstybės narės
-pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktų jam
-suteiktomis judėjimo valstybėse narėse teisėmis, arba valstybėse narėse įsteigtų
-juridinių asmenų ar kitos organizacijos, ar jų padalinių specialistas (toliau
-šiame straipsnyje – asmenys) turi kitos valstybės narės kompetentingos
-institucijos išduotą kvalifikacijos pažymėjimą arba kitą dokumentą, įrodantį,
-kad jis turi teisę rengti žemėtvarkos planavimo dokumentus, reikalavimas tokį
-pažymėjimą gauti iš naujo netaikomas.
-2.
-Kvalifikacijos pažymėjimų išdavimo taisykles tvirtina Vyriausybė.
-Kvalifikacijos pažymėjimai išduodami ne vėliau kaip per 30 kalendorinių dienų nuo
-visų dokumentų kvalifikacijos pažymėjimui gauti pateikimo dienos. Jeigu į
-tinkamai pateiktą prašymą išduoti kvalifikacijos
-pažymėjimą kartu su visais jam išduoti
-reikalingais dokumentais neatsakoma per šioje
-dalyje nustatytą terminą, laikoma, kad toks pažymėjimas
-yra išduotas.
+rengti žemėtvarkos planavimo dokumentus. Tuo atveju, jeigu valstybės narės pilietis,
+kitas fizinis asmuo, kuris
+naudojasi Europos Sąjungos teisės aktų jam suteiktomis judėjimo valstybėse
+narėse teisėmis,
+arba valstybėse narėse
+įsteigtų juridinių asmenų ar kitos organizacijos, ar jų padalinių specialistas
+(toliau šiame straipsnyje – asmenys) turi kitos valstybės narės
+kompetentingos institucijos išduotą kvalifikacijos pažymėjimą arba kitą
+dokumentą, įrodantį, kad jis turi teisę rengti žemėtvarkos planavimo
+dokumentus, reikalavimas tokį pažymėjimą gauti iš naujo netaikomas.
+2. Kvalifikacijos
+pažymėjimų išdavimo taisykles tvirtina Vyriausybė. Kvalifikacijos pažymėjimai
+išduodami ne vėliau kaip per 30 kalendorinių dienų nuo visų dokumentų
+kvalifikacijos pažymėjimui gauti pateikimo dienos. Jeigu į tinkamai pateiktą prašymą išduoti kvalifikacijos pažymėjimą kartu su visais jam išduoti reikalingais dokumentais neatsakoma per šioje dalyje nustatytą terminą, laikoma, kad toks pažymėjimas yra išduotas.
 3.
 Kvalifikacijos pažymėjimai išduodami neterminuotam
 laikui šio straipsnio 1 dalyje nurodytiems asmenims, atitinkantiems šiuos
@@ -2103,8 +2107,8 @@ kvalifikacijos pažymėjimo turėtojas po kvalifikacijos galiojimo sustabdymo pe
 nustatytą terminą nepašalino nustatytų pažeidimų, dėl kurių kvalifikacijos
 pažymėjimas buvo sustabdytas;
 5) asmuo per
-nustatytą terminą nepateikė prašomų dokumentų ir (ar) duomenų, kurių reikia informacijai
-apie jo padarytus pažeidimus ištirti;
+nustatytą terminą nepateikė prašomų dokumentų ir (ar) duomenų, kurių reikia
+informacijai apie jo padarytus pažeidimus ištirti;
 6)
 kvalifikacijos pažymėjimo turėtojas netobulino kvalifikacijos šio straipsnio 6
 dalyje nustatyta tvarka;
@@ -2122,8 +2126,8 @@ kvalifikacijos pažymėjimo galiojimą, šio straipsnio 1 dalyje nurodyti asmeny
 dėl naujo kvalifikacijos pažymėjimo išdavimo gali
 kreiptis ne anksčiau kaip po 2 metų,
 išskyrus šio straipsnio 10 dalies 8 punkte nurodytą atvejį, kai prašymas
-išduoti kvalifikacijos pažymėjimą gali būti teikiamas nesuėjus 2 metų laikotarpiui.
-
+išduoti kvalifikacijos pažymėjimą gali būti teikiamas nesuėjus 2 metų
+laikotarpiui.
 13. Žemės valdos
 projektus įgyvendina asmenys, turintys Nekilnojamojo turto kadastro įstatymo
 nustatyta tvarka išduotus matininko ar matininko eksperto kvalifikacijos
@@ -2132,15 +2136,14 @@ pažymėjimus.
 planavimo dokumentus rengiantys ir įgyvendinantys asmenys turi teisę:
 1) pranešę žemės
 savininkui ir kitam naudotojui, vaikščioti, važinėti nedarant žalos, matuoti,
-prireikus statyti riboženklius, tyrinėti dirvožemį teritorijose, kurioms
-rengiami žemėtvarkos planavimo dokumentai, kai to reikia kartografinei
-medžiagai ir žemės informacinės sistemos duomenims parengti arba patikslinti,
-žemės sklypų kadastriniams matavimams atlikti. Apie numatomus žemėtvarkos
-darbus ir jų atlikimo laiką žemės savininkams ir kitiems naudotojams pranešama
-raštu prieš 5 darbo dienas iki numatytų darbų pradžios, o privačioje žemėje šie
-darbai gali būti atliekami tik gavus žemės savininko ir kito naudotojo
-sutikimą. Rengiant žemės paėmimo visuomenės poreikiams projektus, šis sutikimas
-nereikalingas;
+prireikus statyti riboženklius, tyrinėti dirvožemį teritorijose, kurioms rengiami
+žemėtvarkos planavimo dokumentai, kai to reikia kartografinei medžiagai ir
+žemės informacinės sistemos duomenims parengti arba patikslinti, žemės sklypų
+kadastriniams matavimams atlikti. Apie numatomus žemėtvarkos darbus ir jų
+atlikimo laiką žemės savininkams ir kitiems naudotojams pranešama raštu prieš 5
+darbo dienas iki numatytų darbų pradžios, o privačioje žemėje šie darbai gali
+būti atliekami tik gavus žemės savininko ir kito naudotojo sutikimą. Rengiant
+žemės paėmimo visuomenės poreikiams projektus, šis sutikimas nereikalingas;
 2) teisės aktų
 nustatyta tvarka gauti iš valstybės įmonių bei valstybės ir savivaldybių
 institucijų projektavimo darbams reikiamus teritorijų planavimo dokumentus ir
@@ -2256,7 +2259,8 @@ atliekų tvarkymo objektams (sąvartynams) statyti (įrengti) ir eksploatuoti;
 8) kapinėms ir
 jų priežiūrai užtikrinti reikalingų objektų statybai ir eksploatacijai;
 9) gamtos ir
-kultūros paveldo teritorinių kompleksų ir objektų (vertybių) apsaugos reikalams;
+kultūros paveldo teritorinių kompleksų ir objektų (vertybių) apsaugos
+reikalams;
 10) valstybei
 svarbiems ekonominiams projektams, kurių svarbą visuomenės poreikiams savo
 sprendimu pripažįsta Seimas arba Vyriausybė, įgyvendinti.
@@ -2278,10 +2282,10 @@ valstybės sienos apsaugai;
 3) tarptautiniams
 oro uostams, valstybiniams aerodromams, valstybiniams uostams ir jų
 įrenginiams;
-4) viešosios geležinkelių
-infrastruktūros objektams, keliams, magistraliniams vamzdynams, aukštos įtampos
-elektros linijoms tiesti, taip pat jiems eksploatuoti reikalingiems visuomenės
-reikmėms skirtiems inžineriniams statiniams;
+4) viešosios
+geležinkelių infrastruktūros objektams, keliams, magistraliniams vamzdynams,
+aukštos įtampos elektros linijoms tiesti, taip pat jiems eksploatuoti
+reikalingiems visuomenės reikmėms skirtiems inžineriniams statiniams;
 5) socialinei
 infrastruktūrai plėsti – švietimo ir mokslo, kultūros, sveikatos apsaugos ir
 priežiūros, aplinkos apsaugos, socialinės apsaugos, viešosios tvarkos
@@ -2341,8 +2345,8 @@ visuomenės poreikiams tvarka
 institucija ar savivaldybės taryba, pateikdama Nacionalinės žemės tarnybos
 teritoriniam padaliniui pagal žemės sklypo buvimo vietą prašymą paimti žemę
 visuomenės poreikiams, kartu raštu praneša žemės savininkui apie tokio prašymo
-pateikimą ir nurodo konkrečius tikslus, kuriems numatoma panaudoti paimamą visuomenės
-poreikiams žemę. Nacionalinės žemės tarnybos teritoriniam padaliniui
+pateikimą ir nurodo konkrečius tikslus, kuriems numatoma panaudoti paimamą
+visuomenės poreikiams žemę. Nacionalinės žemės tarnybos teritoriniam padaliniui
 išnagrinėjus valstybės institucijos ar savivaldybės tarybos prašymą paimti žemę
 visuomenės poreikiams, priimamas Nacionalinės žemės tarnybos vadovo motyvuotas
 sprendimas pradėti žemės paėmimo visuomenės poreikiams procedūrą arba
@@ -2393,9 +2397,9 @@ privačios žemės savininkams ir kitiems žemės naudotojams atlygina prašymą
 paimti žemę visuomenės poreikiams pateikusi institucija tarpusavio sutartyje
 nustatytomis sąlygomis ir terminais. Sutartis pridedama prie sprendimo paimti
 žemę visuomenės poreikiams. Joje nustatytų nuostolių, patirtų dėl žemės sklypo
-ir ant jo statomų ar jau pastatytų statinių, žemės sklype esančių sodinių paėmimo
-visuomenės poreikiams, taip pat kitų atlyginamų nuostolių dydis negali būti
-didesnis negu apskaičiuotas šio Įstatymo 47 straipsnyje nustatyta tvarka,
+ir ant jo statomų ar jau pastatytų statinių, žemės sklype esančių sodinių
+paėmimo visuomenės poreikiams, taip pat kitų atlyginamų nuostolių dydis negali
+būti didesnis negu apskaičiuotas šio Įstatymo 47 straipsnyje nustatyta tvarka,
 išskyrus atvejus, kai privačios žemės savininkas ar kitas žemės naudotojas
 pateikia Turto ir verslo vertinimo pagrindų įstatymo nustatyta tvarka pagal šio
 Įstatymo 47 straipsnio 1 dalyje nustatytus reikalavimus parengtą ataskaitą,
@@ -2403,12 +2407,13 @@ kurioje nuostolių, patirtų dėl žemės sklypo ir ant jo statomų ar jau pasta
 statinių, dėl žemės sklype esančių sodinių paėmimo visuomenės poreikiams, ir
 kitų nuostolių dydis viršija žemės paėmimo visuomenės poreikiams projekte
 esančioje vertinimo ataskaitoje nurodytą tokių nuostolių dydį. Tokiais atvejais
-sutartyje gali būti nurodomi žemės paėmimo visuomenės poreikiams projekte esančioje
-vertinimo ataskaitoje ir žemės savininko ar kito naudotojo pateiktoje vertinimo
-ataskaitoje nurodyti atlyginamų nuostolių dydžiai, o atlyginimo būdas turi būti
-nurodomas – kompensacija pinigais. Sutartyje taip pat turi būti aptartas
-klausimas dėl daiktinių teisių, nustatytų į paimamą visuomenės poreikiams žemės
-sklypą, panaikinimo ir atsiskaitymo su daiktinių teisių turėtojais.
+sutartyje gali būti nurodomi žemės paėmimo visuomenės poreikiams projekte
+esančioje vertinimo ataskaitoje ir žemės savininko ar kito naudotojo pateiktoje
+vertinimo ataskaitoje nurodyti atlyginamų nuostolių dydžiai, o atlyginimo būdas
+turi būti nurodomas – kompensacija pinigais. Sutartyje taip pat turi būti
+aptartas klausimas dėl daiktinių teisių, nustatytų į paimamą visuomenės
+poreikiams žemės sklypą, panaikinimo ir atsiskaitymo su daiktinių teisių
+turėtojais.
 7. Kai sutartyje dėl atlyginimo
 būdo ir dydžio nurodomi žemės paėmimo visuomenės poreikiams projekte esančioje
 vertinimo ataskaitoje ir žemės savininko ar kito naudotojo pateiktoje vertinimo
@@ -2452,11 +2457,11 @@ visuomenės poreikiams susijusių nuostolių vertinimu padarytos žalos atlygini
 9. Jeigu žemės
 savininkas ar kitas žemės naudotojas nesusitaria su prašymą pateikusia
 institucija dėl atlyginimo už paimamą visuomenės poreikiams žemę būdo ir
-dydžio, sprendimas paimti žemę visuomenės poreikiams priimamas pagal
-patvirtintą žemės paėmimo visuomenės poreikiams projektą. Jame nustatoma
-paimamo žemės sklypo vertė ir su žemės paėmimu susiję nuostoliai, apskaičiuoti
-šio Įstatymo 47 straipsnio nustatyta tvarka, nurodomas atlyginimo būdas –
-kompensacija pinigais.
+dydžio, sprendimas paimti žemę visuomenės poreikiams priimamas pagal patvirtintą
+žemės paėmimo visuomenės poreikiams projektą. Jame nustatoma paimamo žemės
+sklypo vertė ir su žemės paėmimu susiję nuostoliai, apskaičiuoti šio Įstatymo
+47 straipsnio nustatyta tvarka, nurodomas atlyginimo būdas – kompensacija
+pinigais.
 10. Ginčai dėl
 žemės paėmimo visuomenės poreikiams nagrinėjami teisme.
 46
@@ -2474,10 +2479,10 @@ poreikiams suinteresuota institucija, siekdama pagrįsti tiek konkretaus
 visuomenės poreikio objektyvų egzistavimą, tiek tam poreikiui patenkinti
 reikalingo konkretaus žemės sklypo paėmimo visuomenės poreikiams būtinumą,
 Vyriausybės nustatyta tvarka turi atlikti sąnaudų ir naudos analizę. Prašymas
-paimti žemę visuomenės poreikiams turi būti pagrįstas šios analizės
-rezultatais, taip pat visuomeninės naudos, efektyvumo ir racionalumo principais.
-Valstybės institucija ar savivaldybės taryba, pateikdamos prašymą paimti žemę
-visuomenės poreikiams, taip pat raštu praneša žemės savininkui ir (ar) kitam naudotojui
+paimti žemę visuomenės poreikiams turi būti pagrįstas šios analizės rezultatais,
+taip pat visuomeninės naudos, efektyvumo ir racionalumo principais. Valstybės
+institucija ar savivaldybės taryba, pateikdamos prašymą paimti žemę visuomenės
+poreikiams, taip pat raštu praneša žemės savininkui ir (ar) kitam naudotojui
 apie tokio prašymo pateikimą ir nurodo konkrečius tikslus, kuriems numatoma
 panaudoti paimamą visuomenės poreikiams žemę.
 2. Kai
@@ -2529,19 +2534,19 @@ tarnybos teritorinis padalinys įsitikina, kad registruoto laiško nepavyksta
 įteikti žemės savininkui ir (ar) kitam naudotojui, apie sprendimą
 pradėti žemės paėmimo visuomenės poreikiams procedūrą viešai paskelbiama
 viename iš nacionalinių ir viename iš žemės sklypo buvimo vietos laikraščių (jeigu toks
-leidžiamas). Šis informavimo būdas taip pat taikomas, kai nežinoma žemės
-sklypo, kurį numatoma paimti visuomenės poreikiams, savininko ir (ar) kito
-naudotojo gyvenamoji vieta. Informacija apie sprendimą pradėti žemės paėmimo
-visuomenės poreikiams procedūrą taip pat skelbiama Nacionalinės žemės tarnybos
-interneto tinklalapyje. Skelbiamoje informacijoje nurodoma: Nacionalinės žemės
-tarnybos vadovo sprendimo pradėti žemės paėmimo visuomenės poreikiams procedūrą
-data ir numeris; žemės sklypo, kurį arba kurio dalį numatoma paimti visuomenės
+leidžiamas). Šis informavimo būdas taip pat taikomas, kai nežinoma žemės sklypo,
+kurį numatoma paimti visuomenės poreikiams, savininko ir (ar) kito naudotojo
+gyvenamoji vieta. Informacija apie sprendimą pradėti žemės paėmimo visuomenės
+poreikiams procedūrą taip pat skelbiama Nacionalinės žemės tarnybos interneto
+tinklalapyje. Skelbiamoje informacijoje nurodoma: Nacionalinės žemės tarnybos
+vadovo sprendimo pradėti žemės paėmimo visuomenės poreikiams procedūrą data ir
+numeris; žemės sklypo, kurį arba kurio dalį numatoma paimti visuomenės
 poreikiams, kadastro numeris; adresas: savivaldybė, miestas ar kaimas, gatvė,
 numeris; žemės sklypo savininkas (bendraturčiai) ir (ar) kiti naudotojai,
 daiktinių teisių turėtojai (jeigu jų yra). Jeigu apie sprendimą pradėti žemės
-paėmimo visuomenės poreikiams procedūrą viešai paskelbiama viename iš
-nacionalinių ir viename iš žemės sklypo buvimo vietos laikraščių, laikoma, kad
-žemės savininkui ir (ar) kitam naudotojui apie sprendimą pradėti žemės paėmimo
+paėmimo visuomenės poreikiams procedūrą viešai paskelbiama viename iš nacionalinių
+ir viename iš žemės sklypo buvimo vietos laikraščių, laikoma, kad žemės
+savininkui ir (ar) kitam naudotojui apie sprendimą pradėti žemės paėmimo
 visuomenės poreikiams procedūrą pranešta skelbimo išspausdinimo viename iš
 nacionalinių laikraščių dieną. Apie sprendimą pradėti žemės paėmimo
 visuomenės poreikiams procedūrą nedelsiant, bet ne vėliau kaip kitą darbo
@@ -2550,24 +2555,24 @@ turto registro nuostatų nustatyta tvarka Nekilnojamojo turto registre
 įregistruoja šį juridinį faktą. Nuo sprendimo pradėti žemės sklypo paėmimo
 visuomenės poreikiams procedūrą įregistravimo Nekilnojamojo turto registre
 žemės sklypo savininkas neturi teisės jo perleisti, įkeisti ar kitaip suvaržyti
-daiktinių teisių į šį žemės sklypą, taip pat neturi teisės šio žemės sklypo pertvarkyti
-(atidalyti, padalyti, perdalyti, sujungti).
+daiktinių teisių į šį žemės sklypą, taip pat neturi teisės šio žemės sklypo
+pertvarkyti (atidalyti, padalyti, perdalyti, sujungti).
 6. Nacionalinės
 žemės tarnybos vadovo sprendimas pradėti žemės paėmimo visuomenės poreikiams
 procedūrą ar jos nepradėti gali būti skundžiamas administraciniam teismui
 Administracinių bylų teisenos įstatymo nustatyta tvarka. Toks skundas turi būti
 išnagrinėtas per 45 kalendorines dienas nuo skundo priėmimo dienos, o
-apeliacinis skundas dėl pirmosios instancijos administracinio teismo sprendimo
-– per 45 kalendorines dienas nuo apeliacinio skundo priėmimo dienos. Kai yra
-keli skundai dėl to paties sprendimo pradėti žemės paėmimo visuomenės
-poreikiams procedūrą ar jos nepradėti, teismas privalo visus skundus sujungti į
-vieną bylą ir tokią bylą išnagrinėti per 45 kalendorines dienas nuo skundų
-sujungimo. Teismui priėmus sprendimą, kad konkretus visuomenės poreikis
-objektyviai egzistuoja ir kad jis negalės būti patenkintas, jeigu nebus paimtas
-konkretus žemės sklypas ar jo dalis, arba per nustatytą terminą neapskundus
-sprendimo pradėti žemės paėmimo visuomenės poreikiams procedūros, konkretaus
-visuomenės poreikio egzistavimas negali būti ginčijamas vėlesniais žemės
-paėmimo visuomenės poreikiams procedūros etapais.
+apeliacinis skundas dėl pirmosios instancijos administracinio teismo sprendimo –
+per 45 kalendorines dienas nuo apeliacinio skundo priėmimo dienos. Kai yra keli
+skundai dėl to paties sprendimo pradėti žemės paėmimo visuomenės poreikiams
+procedūrą ar jos nepradėti, teismas privalo visus skundus sujungti į vieną bylą
+ir tokią bylą išnagrinėti per 45 kalendorines dienas nuo skundų sujungimo.
+Teismui priėmus sprendimą, kad konkretus visuomenės poreikis objektyviai
+egzistuoja ir kad jis negalės būti patenkintas, jeigu nebus paimtas konkretus
+žemės sklypas ar jo dalis, arba per nustatytą terminą neapskundus sprendimo
+pradėti žemės paėmimo visuomenės poreikiams procedūros, konkretaus visuomenės
+poreikio egzistavimas negali būti ginčijamas vėlesniais žemės paėmimo
+visuomenės poreikiams procedūros etapais.
 7. Kai Nacionalinės
 žemės tarnybos vadovas priima sprendimą pradėti žemės paėmimo visuomenės
 poreikiams procedūrą ir pasibaigia šio sprendimo apskundimo terminas, o jeigu
@@ -2578,19 +2583,19 @@ atvejais ir tvarka rengiamas žemės paėmimo visuomenės poreikiams projektas a
 paimamo visuomenės poreikiams žemės sklypo planas ir šio Įstatymo 47 straipsnio
 1 dalyje nustatyta tvarka atliekamas visuomenės poreikiams planuojamos paimti
 žemės ir kito turto vertinimas ir parengiama turto vertinimo ataskaita. Į žemės
-paėmimo visuomenės poreikiams projekto teritoriją privalomai įtraukiamas
-laisvos valstybinės žemės, kuri ribojasi su paimamu privačios žemės sklypu,
-plotas, kuriame pagal teisės aktus vietoj paimamo visuomenės poreikiams žemės
-sklypo gali būti formuojamas suteikiamas nuosavybėn kitas žemės sklypas. Jeigu
-reikia, projekto rengimo metu atliekamas privačios ir (ar) valstybinės žemės
+paėmimo visuomenės poreikiams projekto teritoriją privalomai įtraukiamas laisvos
+valstybinės žemės, kuri ribojasi su paimamu privačios žemės sklypu, plotas,
+kuriame pagal teisės aktus vietoj paimamo visuomenės poreikiams žemės sklypo
+gali būti formuojamas suteikiamas nuosavybėn kitas žemės sklypas. Jeigu reikia,
+projekto rengimo metu atliekamas privačios ir (ar) valstybinės žemės
 padalijimas suformuojant atskirą žemės sklypą, paimamą visuomenės poreikiams.
 Šie žemėtvarkos darbai atliekami šio Įstatymo 48 straipsnyje nustatyta tvarka.
 Duomenis apie po padalijimo suformuotus žemės sklypus Nekilnojamojo turto
 registro tvarkytojui pateikia Nacionalinės žemės tarnybos teritorinis padalinys
 po to, kai apie tai registruotu laišku, įteikiamu pasirašytinai, praneša žemės
-sklypo savininkui ir (ar) kitam naudotojui, o jeigu registruoto laiško
-nepavyksta įteikti žemės sklypo, kurį numatoma paimti visuomenės
-poreikiams, savininkui ir (ar) kitam naudotojui, per 5 darbo dienas nuo to, kai Nacionalinės žemės tarnybos teritorinis padalinys
+sklypo savininkui ir (ar) kitam naudotojui, o jeigu registruoto laiško nepavyksta
+įteikti žemės sklypo, kurį numatoma paimti visuomenės poreikiams,
+savininkui ir (ar) kitam naudotojui, per 5 darbo dienas nuo to, kai Nacionalinės žemės tarnybos teritorinis padalinys
 įsitikina, kad registruoto laiško nepavyksta įteikti žemės savininkui ir (ar)
 kitam naudotojui, arba tuo atveju, kai nežinoma žemės savininko ir (ar)
 kito naudotojo gyvenamoji vieta, duomenis apie padalijimo suformuotus žemės
@@ -2637,13 +2642,14 @@ naudotojo gyvenamoji vieta. Skelbiamoje informacijoje nurodoma: Nacionalinės
 žemės tarnybos vadovo sprendimo paimti žemę visuomenės poreikiams data ir
 numeris; žemės sklypo, kuris arba kurio dalis paimama visuomenės poreikiams,
 kadastro numeris, plotas (jeigu paimama žemės sklypo dalis, – po žemės sklypo
-pertvarkymo suformuoto paimamo žemės sklypo plotas); adresas: savivaldybė, miestas
-arba kaimas, gatvė, numeris; žemės sklypo savininkas (bendraturčiai), kiti
-naudotojai, daiktinių teisių turėtojai (jeigu jų yra). Jeigu apie sprendimą
-paimti žemę visuomenės poreikiams viešai paskelbiama viename iš nacionalinių ir
-viename iš žemės sklypo buvimo vietos laikraščių, laikoma, kad žemės savininkui
-ir (ar) kitam naudotojui apie sprendimą paimti žemę visuomenės poreikiams
-pranešta skelbimo išspausdinimo viename iš nacionalinių laikraščių dieną.
+pertvarkymo suformuoto paimamo žemės sklypo plotas); adresas: savivaldybė,
+miestas arba kaimas, gatvė, numeris; žemės sklypo savininkas (bendraturčiai),
+kiti naudotojai, daiktinių teisių turėtojai (jeigu jų yra). Jeigu apie
+sprendimą paimti žemę visuomenės poreikiams viešai paskelbiama viename iš
+nacionalinių ir viename iš žemės sklypo buvimo vietos laikraščių, laikoma, kad
+žemės savininkui ir (ar) kitam naudotojui apie sprendimą paimti žemę visuomenės
+poreikiams pranešta skelbimo išspausdinimo viename iš nacionalinių laikraščių
+dieną.
 9. Ginčai dėl žemės
 paėmimo visuomenės poreikiams projekto arba paimamo visuomenės poreikiams žemės
 sklypo plano rengimo ir tvirtinimo, taip pat dėl atlyginimo už paimamą visuomenės
@@ -2666,32 +2672,32 @@ pakeitimai:
 straipsnio redakcija iki 2011 m. liepos 1 d.:
 47
 straipsnis. Atlyginimas už žemę, paimamą visuomenės poreikiams
-1. Paimant privačios
-žemės sklypą visuomenės poreikiams, žemės savininkui turi būti teisingai
-atlyginama pinigais rinkos kaina arba šalių susitarimu suteikiamas lygiavertis
-žemės sklypas tos pačios apskrities teritorijoje, taip pat žemės savininkui ar
-kitam naudotojui atlyginama paimamoje visuomenės poreikiams žemėje esančių
-sodinių, miško medynų tūrio, negauto derliaus bei įdėtų lėšų žemės ūkio
-produkcijos ir miško auginimui vertė. Paimamo žemės sklypo rinkos vertė, šiame
-žemės sklype esančių sodinių, miško medynų tūrio, negauto derliaus bei įdėtų
-lėšų žemės ūkio produkcijos ir miško auginimui vertė ir suteikiamo lygiaverčio
-žemės sklypo vertė apskaičiuojama pagal Turto ir verslo vertinimo pagrindų
-įstatymo nustatytą lyginamosios vertės metodą, išskyrus paimamo ir vietoj jo
-suteikiamo lygiaverčio žemės ūkio paskirties žemės sklypo vertes, kurioms
-apskaičiuoti taikomas naudojimo pajamų vertės metodas. Paimamo žemės sklypo
-vertė apskaičiuojama pagal pagrindinę žemės naudojimo paskirtį, naudojimo būdą
-ir pobūdį, nustatytus iki sprendimo paimti žemę visuomenės poreikiams. Jeigu
-visuomenės poreikiams paimamas statiniais užstatomas ar užstatytas žemės
-sklypas, tai už jau pastatytus ar statomus žemės sklype asmenims nuosavybės
-teise priklausančius statinius turi būti atlyginama pinigais rinkos kaina, kuri
-apskaičiuojama pagal Turto ir verslo vertinimo pagrindų įstatymo nustatytą
-lyginamosios vertės metodą.
+1. Paimant
+privačios žemės sklypą visuomenės poreikiams, žemės savininkui turi būti
+teisingai atlyginama pinigais rinkos kaina arba šalių susitarimu suteikiamas
+lygiavertis žemės sklypas tos pačios apskrities teritorijoje, taip pat žemės
+savininkui ar kitam naudotojui atlyginama paimamoje visuomenės poreikiams
+žemėje esančių sodinių, miško medynų tūrio, negauto derliaus bei įdėtų lėšų
+žemės ūkio produkcijos ir miško auginimui vertė. Paimamo žemės sklypo rinkos
+vertė, šiame žemės sklype esančių sodinių, miško medynų tūrio, negauto derliaus
+bei įdėtų lėšų žemės ūkio produkcijos ir miško auginimui vertė ir suteikiamo
+lygiaverčio žemės sklypo vertė apskaičiuojama pagal Turto ir verslo vertinimo
+pagrindų įstatymo nustatytą lyginamosios vertės metodą, išskyrus paimamo ir
+vietoj jo suteikiamo lygiaverčio žemės ūkio paskirties žemės sklypo vertes,
+kurioms apskaičiuoti taikomas naudojimo pajamų vertės metodas. Paimamo žemės
+sklypo vertė apskaičiuojama pagal pagrindinę žemės naudojimo paskirtį,
+naudojimo būdą ir pobūdį, nustatytus iki sprendimo paimti žemę visuomenės
+poreikiams. Jeigu visuomenės poreikiams paimamas statiniais užstatomas ar
+užstatytas žemės sklypas, tai už jau pastatytus ar statomus žemės sklype asmenims
+nuosavybės teise priklausančius statinius turi būti atlyginama pinigais rinkos
+kaina, kuri apskaičiuojama pagal Turto ir verslo vertinimo pagrindų įstatymo
+nustatytą lyginamosios vertės metodą.
 2. Sprendimas
 suteikti lygiavertį žemės sklypą priimamas kartu su sprendimu paimti
 žemę visuomenės poreikiams.
-3. Jeigu sprendimas
-paimti žemę visuomenės poreikiams priimtas ne sutarties, nurodytos šio Įstatymo
-46 straipsnio 6 dalyje, pagrindu, laikoma, kad tarp žemės paėmimu
+3. Jeigu
+sprendimas paimti žemę visuomenės poreikiams priimtas ne sutarties, nurodytos
+šio Įstatymo 46 straipsnio 6 dalyje, pagrindu, laikoma, kad tarp žemės paėmimu
 suinteresuotos institucijos ir žemės savininko ar kito naudotojo yra ginčas, ir
 institucija, pateikusi prašymą paimti žemę visuomenės poreikiams, per 3
 mėnesius nuo sprendimo paimti žemę visuomenės poreikiams gavimo dienos turi
@@ -2699,14 +2705,14 @@ kreiptis į teismą dėl sprendimo paimti žemę visuomenės poreikiams teisėtu
 atlyginimo už paimamą visuomenės poreikiams žemę dydžio nustatymo bei daiktinių
 teisių, nustatytų į paimamą visuomenės poreikiams žemės sklypą, panaikinimo ir
 atsiskaitymo su tokių daiktinių teisių turėtojais. Kai sprendimas paimti žemę
-visuomenės poreikiams priimtas sutarties, kurioje kartu su žemės paėmimo visuomenės
-poreikiams projekte esančioje ataskaitoje nurodytu nuostolių atlyginimo dydžiu
-nurodytas žemės sklypo savininko ar kito naudotojo pateiktoje vertinimo
-ataskaitoje nurodytas atlyginimo dydis, pagrindu, žemės paėmimu suinteresuota
-institucija turi teisę per 3 mėnesius nuo sprendimo paimti žemę visuomenės
-poreikiams gavimo dienos kreiptis į teismą dėl atlyginimo už paimamą visuomenės
-poreikiams žemės sklypą dydžio nustatymo, jeigu sutartyje nurodytas žemės
-savininko ar kito naudotojo pateiktoje vertinimo ataskaitoje nurodytas
+visuomenės poreikiams priimtas sutarties, kurioje kartu su žemės paėmimo
+visuomenės poreikiams projekte esančioje ataskaitoje nurodytu nuostolių
+atlyginimo dydžiu nurodytas žemės sklypo savininko ar kito naudotojo pateiktoje
+vertinimo ataskaitoje nurodytas atlyginimo dydis, pagrindu, žemės paėmimu
+suinteresuota institucija turi teisę per 3 mėnesius nuo sprendimo paimti žemę
+visuomenės poreikiams gavimo dienos kreiptis į teismą dėl atlyginimo už paimamą
+visuomenės poreikiams žemės sklypą dydžio nustatymo, jeigu sutartyje nurodytas
+žemės savininko ar kito naudotojo pateiktoje vertinimo ataskaitoje nurodytas
 nuostolių atlyginimo dydis daugiau kaip 20 procentų viršija žemės paėmimo visuomenės
 poreikiams projekte esančioje vertinimo ataskaitoje nurodytą nuostolių
 atlyginimo dydį.
@@ -2714,18 +2720,18 @@ atlyginimo dydį.
 išsprendęs klausimą dėl sprendimo paimti žemę visuomenės poreikiams teisėtumo
 ir nustatęs, kad sprendimas priimtas teisėtai, bet neišsprendęs ginčo dėl
 atlyginimo dydžio, pagal žemės paėmimu suinteresuoto asmens prašymą ir
-atsižvelgdamas į paimto visuomenės poreikiams žemės sklypo neatidėliotino panaudojimo
-šiems poreikiams svarbą, pasibaigus teismo sprendimo dėl sprendimo paimti žemę
-visuomenės poreikiams teisėtumo apskundimo terminui, gali leisti žemės paėmimu
-suinteresuotai institucijai iki ginčo dėl atlyginimo dydžio išsprendimo
-pervesti sprendime paimti žemę visuomenės poreikiams nurodytą pinigų sumą į
-žemės savininko ar kito naudotojo vardu atidarytą sąskaitą arba, jeigu tokia
-sąskaita nežinoma ir žemės paėmimu suinteresuotas asmuo negali atidaryti kitos
-sąskaitos paimamo žemės sklypo savininko ar kito naudotojo vardu, į notaro,
-banko ar kitos kredito įstaigos depozitinę sąskaitą, įregistruoti paimtą
-visuomenės poreikiams žemės sklypą Nekilnojamojo turto registre valstybės vardu
-bei pradėti šį žemės sklypą naudoti sprendime paimti žemę visuomenės poreikiams
-nurodytiems tikslams.
+atsižvelgdamas į paimto visuomenės poreikiams žemės sklypo neatidėliotino
+panaudojimo šiems poreikiams svarbą, pasibaigus teismo sprendimo dėl sprendimo
+paimti žemę visuomenės poreikiams teisėtumo apskundimo terminui, gali leisti
+žemės paėmimu suinteresuotai institucijai iki ginčo dėl atlyginimo dydžio
+išsprendimo pervesti sprendime paimti žemę visuomenės poreikiams nurodytą
+pinigų sumą į žemės savininko ar kito naudotojo vardu atidarytą sąskaitą arba,
+jeigu tokia sąskaita nežinoma ir žemės paėmimu suinteresuotas asmuo negali
+atidaryti kitos sąskaitos paimamo žemės sklypo savininko ar kito naudotojo
+vardu, į notaro, banko ar kitos kredito įstaigos depozitinę sąskaitą,
+įregistruoti paimtą visuomenės poreikiams žemės sklypą Nekilnojamojo turto
+registre valstybės vardu bei pradėti šį žemės sklypą naudoti sprendime paimti
+žemę visuomenės poreikiams nurodytiems tikslams.
 5. Jei teismas
 nustato kitą paimamo žemės sklypo, statinių bei sodinių vertę bei patirtų
 nuostolių dydį, nei nurodyta sprendime paimti žemę visuomenės poreikiams, už
@@ -2736,14 +2742,14 @@ sprendime nurodytomis sąlygomis.
 paimti žemę visuomenės poreikiams pateikusiai institucijai atsiskaičius su
 paimamos žemės savininku ar kitu naudotoju pagal sutartį dėl atlyginimo būdo ir
 dydžio už žemę, Nacionalinės žemės tarnybos teritorinio padalinio vadovas
-paimamą visuomenės poreikiams žemės sklypą įregistruoja Nekilnojamojo turto
-registre kaip valstybinę žemę. Jeigu ginčas dėl sprendimo paimti žemę
-visuomenės poreikiams teisėtumo ir atlyginimo dydžio nagrinėjamas teisme
-(išskyrus atvejus, kai į teismą dėl atlyginimo dydžio nustatymo kreipėsi žemės
-paėmimu suinteresuota institucija, kai sutartyje kartu su žemės paėmimo
-visuomenės poreikiams projekte esančioje ataskaitoje nurodytu nuostolių
-atlyginimo dydžiu nurodytas žemės sklypo savininko ar kito naudotojo pateiktoje
-vertinimo ataskaitoje nurodytas atlyginimo dydis), Nacionalinės žemės tarnybos
+paimamą visuomenės poreikiams žemės sklypą įregistruoja Nekilnojamojo turto registre
+kaip valstybinę žemę. Jeigu ginčas dėl sprendimo paimti žemę visuomenės
+poreikiams teisėtumo ir atlyginimo dydžio nagrinėjamas teisme (išskyrus
+atvejus, kai į teismą dėl atlyginimo dydžio nustatymo kreipėsi žemės paėmimu
+suinteresuota institucija, kai sutartyje kartu su žemės paėmimo visuomenės
+poreikiams projekte esančioje ataskaitoje nurodytu nuostolių atlyginimo dydžiu
+nurodytas žemės sklypo savininko ar kito naudotojo pateiktoje vertinimo
+ataskaitoje nurodytas atlyginimo dydis), Nacionalinės žemės tarnybos
 teritorinio padalinio vadovas paimamą visuomenės poreikiams žemės sklypą
 Nekilnojamojo turto registre kaip valstybinę žemę gali įregistruoti tik po to,
 kai prašymą paimti žemę visuomenės poreikiams pateikusi institucija teismo
@@ -2765,15 +2771,15 @@ naudoti visuomenės poreikiams, valstybinės žemės nuomos ar panaudos sutartis
 nutraukiama prieš terminą, žemės sklype esančių statinių bei sodinių vertė ir
 dėl žemės paėmimo visuomenės poreikiams patirti nuostoliai žemės nuomininkams
 ar kitiems naudotojams atlyginami pagal šį straipsnį. Valstybinės žemės nuomos
-ar panaudos sutartis nutraukiama tik šio straipsnio nustatyta tvarka
-atsiskaičius su žemės nuomininku ar kitu naudotoju.
-9. Tais atvejais,
-kai paimant žemės sklypą visuomenės poreikiams žemės savininkui buvo atlyginta
-pinigais ir nuo sprendimo paimti žemę visuomenės poreikiams priėmimo dienos
-praėjus ne daugiau kaip 10 metų pagal Teritorijų planavimo įstatymo nustatyta
-tvarka naujai parengtus arba pakeistus teritorijų planavimo dokumentus
-(specialiuosius ar detaliuosius planus) žemės sklypo nenumatoma naudoti toms
-reikmėms, kurioms šis žemės sklypas buvo paimtas visuomenės poreikiams,
+ar panaudos sutartis nutraukiama tik šio straipsnio nustatyta tvarka atsiskaičius
+su žemės nuomininku ar kitu naudotoju.
+9. Tais
+atvejais, kai paimant žemės sklypą visuomenės poreikiams žemės savininkui buvo
+atlyginta pinigais ir nuo sprendimo paimti žemę visuomenės poreikiams priėmimo
+dienos praėjus ne daugiau kaip 10 metų pagal Teritorijų planavimo įstatymo
+nustatyta tvarka naujai parengtus arba pakeistus teritorijų planavimo
+dokumentus (specialiuosius ar detaliuosius planus) žemės sklypo nenumatoma
+naudoti toms reikmėms, kurioms šis žemės sklypas buvo paimtas visuomenės poreikiams,
 Nacionalinė žemės tarnyba privalo raštu pasiūlyti žemės savininkui, iš kurio
 šis žemės sklypas buvo paimtas visuomenės poreikiams, išpirkti šį žemės sklypą
 už tą kainą, kuri žemės savininkui buvo išmokėta pagal sutartį dėl atlyginimo
@@ -2783,10 +2789,10 @@ būdo ir dydžio arba teismo sprendimą. Apie sutikimą išpirkti žemės sklyp�
 gavimo dienos. Žemės sklypo išpirkimas įforminamas įstatymų nustatyta tvarka
 sudaroma žemės sklypo pirkimo–pardavimo sutartimi. Kai buvęs žemės savininkas
 atsisako išpirkti žemės sklypą arba per nustatytą terminą nepraneša apie
-sutikimą išpirkti žemės sklypą, taip pat kai nuo sprendimo paimti žemę
-visuomenės poreikiams priėmimo dienos praėjo daugiau kaip 10 metų, žemės
-sklypas valdomas, naudojamas ir juo disponuojama įstatymų nustatyta tvarka,
-netaikant šio straipsnio 7 dalyje nustatyto apribojimo.
+sutikimą išpirkti žemės sklypą, taip pat kai nuo sprendimo paimti žemę visuomenės
+poreikiams priėmimo dienos praėjo daugiau kaip 10 metų, žemės sklypas valdomas,
+naudojamas ir juo disponuojama įstatymų nustatyta tvarka, netaikant šio
+straipsnio 7 dalyje nustatyto apribojimo.
 47
 straipsnio redakcija nuo 2011 m. liepos 1 d.:
 47
@@ -2824,24 +2830,24 @@ visuomenės poreikiams žemės sklype nutraukimu ar apribojimu ir kurių dydis
 apskaičiuojamas taikant Turto ir verslo vertinimo pagrindų įstatyme nustatytą
 individualų turto vertinimą, o apskaičiavimo metodas parenkamas atsižvelgiant į
 Vyriausybės nustatytus kriterijus. Apskaičiuojant visuomenės poreikiams paimamo
-žemės sklypo, jame esančių statinių ir įrenginių rinkos vertę, turi būti atsižvelgiama
-į tą pačią žemės verčių zoną žemės verčių žemėlapiuose patenkančių žemės
-sklypų, statinių ir įrenginių sandoriuose, sudarytuose nuo teritorijų planavimo
-dokumento, kuriame numatytas konkretus visuomenės poreikis, patvirtinimo iki
-turto vertinimo ataskaitos parengimo, nurodytų tokių nekilnojamųjų daiktų kainų
-pokytį. Visuomenės poreikiams paimamo turto vertinimą užsako ir už turto
-vertinimo darbus sumoka žemės paėmimu visuomenės poreikiams suinteresuota
-institucija.
+žemės sklypo, jame esančių statinių ir įrenginių rinkos vertę, turi būti
+atsižvelgiama į tą pačią žemės verčių zoną žemės verčių žemėlapiuose
+patenkančių žemės sklypų, statinių ir įrenginių sandoriuose, sudarytuose nuo
+teritorijų planavimo dokumento, kuriame numatytas konkretus visuomenės
+poreikis, patvirtinimo iki turto vertinimo ataskaitos parengimo, nurodytų tokių
+nekilnojamųjų daiktų kainų pokytį. Visuomenės poreikiams paimamo turto
+vertinimą užsako ir už turto vertinimo darbus sumoka žemės paėmimu visuomenės
+poreikiams suinteresuota institucija.
 2. Kai parengiama
 turto vertinimo ataskaita, ne vėliau kaip per 5 darbo dienas nuo jos parengimo
 žemės paėmimu visuomenės poreikiams suinteresuota institucija paimamo žemės
 sklypo savininkui ir (ar) kitam naudotojui registruotu laišku, įteikiamu
 pasirašytinai, siunčia sutarties dėl žemės paėmimo visuomenės poreikiams ir
 atlyginimo už ją projektą, kuriame nurodomas siūlomas atlyginimo būdas, paimamo
-visuomenės poreikiams žemės sklypo ir kito turto rinkos vertė, kitų su žemės
-sklypo paėmimu visuomenės poreikiams susijusių nuostolių dydis ir atlyginimo
-terminai bei tvarka, ir pasiūlymą sudaryti šią sutartį. Šiame pasiūlyme taip
-pat nurodoma, kur galima susipažinti su visuomenės poreikiams paimamo turto
+visuomenės poreikiams žemės sklypo ir kito turto rinkos vertė, kitų su žemės sklypo
+paėmimu visuomenės poreikiams susijusių nuostolių dydis ir atlyginimo terminai
+bei tvarka, ir pasiūlymą sudaryti šią sutartį. Šiame pasiūlyme taip pat
+nurodoma, kur galima susipažinti su visuomenės poreikiams paimamo turto
 vertinimo ataskaita. Jeigu registruoto laiško nepavyksta įteikti paimamo
 visuomenės poreikiams žemės sklypo savininkui ir (ar) kitam žemės naudotojui,
 per 5 darbo dienas nuo to, kai žemės paėmimu visuomenės poreikiams
@@ -2916,8 +2922,8 @@ sklypo, kuris ribojasi su paimamu visuomenės poreikiams žemės sklypu, formavi
 etapu žemės savininkui nesutikus su formuojamo žemės sklypo dydžiu ir (ar)
 ribomis, žemės sklypo formavimo procedūra nutraukiama. Tokiu atveju, jeigu
 žemės savininkas sutinka, kad jam už paimamą visuomenės poreikiams žemės sklypą
-būtų atlyginama pinigais, sudaroma sutartis dėl žemės paėmimo visuomenės poreikiams
-ir atlyginimo už ją.
+būtų atlyginama pinigais, sudaroma sutartis dėl žemės paėmimo visuomenės
+poreikiams ir atlyginimo už ją.
 5. Jeigu
 sutartis dėl žemės paėmimo visuomenės poreikiams ir atlyginimo už ją
 nesudaroma, laikoma, kad tarp žemės paėmimu suinteresuotos institucijos ir
@@ -2958,11 +2964,11 @@ visuomenės poreikiams nurodytos pinigų sumos nėra pervedusi į notaro, banko 
 kitos kredito įstaigos depozitinę sąskaitą.
 7. Kai
 įsiteisėja teismo nutartis leisti įregistruoti paimtą visuomenės poreikiams
-žemės sklypą valstybės vardu ir pradėti šį žemės sklypą naudoti sprendime paimti
-žemę visuomenės poreikiams nurodytiems tikslams, žemės savininkas tampa pinigų
-sumos, kurią žemės paėmimu visuomenės poreikiams suinteresuota institucija
-pervedė į notaro, banko ar kitos kredito įstaigos depozitinę sąskaitą,
-savininku ir įgyja teisę šia pinigų suma neribotai disponuoti.
+žemės sklypą valstybės vardu ir pradėti šį žemės sklypą naudoti sprendime
+paimti žemę visuomenės poreikiams nurodytiems tikslams, žemės savininkas tampa
+pinigų sumos, kurią žemės paėmimu visuomenės poreikiams suinteresuota
+institucija pervedė į notaro, banko ar kitos kredito įstaigos depozitinę
+sąskaitą, savininku ir įgyja teisę šia pinigų suma neribotai disponuoti.
 8. Priėmęs šio
 straipsnio 6 dalyje nurodytą nutartį, teismas toliau nagrinėja ginčą iš esmės.
 Jeigu teismas nustato kitą paimamo žemės sklypo ar kito turto vertę ir jo
@@ -2979,28 +2985,29 @@ patirti nuostoliai žemės nuomininkams ar kitiems naudotojams atlyginami pagal
 10. Kai žemės
 paėmimu visuomenės poreikiams suinteresuota institucija atsiskaito su paimamos
 žemės savininku ir (ar) kitu naudotoju pagal sutartį dėl žemės paėmimo
-visuomenės poreikiams ir atlyginimo už ją, Nacionalinės žemės tarnybos teritorinis
-padalinys paimamą visuomenės poreikiams žemės sklypą įregistruoja Nekilnojamojo
-turto registre kaip valstybinę žemę, o valstybės nuosavybės teisę į statinius
-ir įrenginius, esančius paimtame visuomenės poreikiams žemės sklype,
-Nekilnojamojo turto registre įregistruoja žemės paėmimu visuomenės poreikiams
-suinteresuota institucija. Jeigu ginčas dėl žemės paėmimo visuomenės poreikiams
-projekto rengimo ir tvirtinimo ar atlyginimo dydžio nagrinėjamas teisme,
-Nacionalinės žemės tarnybos teritorinis padalinys paimamą visuomenės poreikiams
-žemės sklypą įregistruoja Nekilnojamojo turto registre kaip valstybinę žemę, o
-žemės paėmimu visuomenės poreikiams suinteresuota institucija statinius ir
-įrenginius, esančius paimamame visuomenės poreikiams žemės sklype, gali
-įregistruoti tik po to, kai žemės paėmimu suinteresuota institucija teismo
-sprendime nurodytomis sąlygomis atsiskaito su paimamo visuomenės poreikiams
-žemės sklypo savininku ir (ar) kitu naudotoju, išskyrus atvejus, kai teismo
-nutartimi leidžiama paimtą visuomenės poreikiams žemės sklypą įregistruoti
-Nekilnojamojo turto registre kaip valstybinę žemę iki ginčo dėl žemės paėmimo
-visuomenės poreikiams projekto rengimo ir tvirtinimo ar dėl atlyginimo dydžio
-už paimamą visuomenės poreikiams žemę išsprendimo. Nuosavybės teisė į paimamą
-visuomenės poreikiams žemę, statinius ir įrenginius pereina valstybei nuo žemės
-sklypo, statinių ir įrenginių įregistravimo Nekilnojamojo turto registre kaip
-valstybės nuosavybės momento. Įregistravus valstybės nuosavybę, žyma apie
-juridinį faktą, nurodytą šio Įstatymo 46 straipsnio 5 dalyje, panaikinama.
+visuomenės poreikiams ir atlyginimo už ją, Nacionalinės žemės tarnybos
+teritorinis padalinys paimamą visuomenės poreikiams žemės sklypą įregistruoja
+Nekilnojamojo turto registre kaip valstybinę žemę, o valstybės nuosavybės teisę
+į statinius ir įrenginius, esančius paimtame visuomenės poreikiams žemės
+sklype, Nekilnojamojo turto registre įregistruoja žemės paėmimu visuomenės
+poreikiams suinteresuota institucija. Jeigu ginčas dėl žemės paėmimo visuomenės
+poreikiams projekto rengimo ir tvirtinimo ar atlyginimo dydžio nagrinėjamas
+teisme, Nacionalinės žemės tarnybos teritorinis padalinys paimamą visuomenės
+poreikiams žemės sklypą įregistruoja Nekilnojamojo turto registre kaip
+valstybinę žemę, o žemės paėmimu visuomenės poreikiams suinteresuota
+institucija statinius ir įrenginius, esančius paimamame visuomenės poreikiams
+žemės sklype, gali įregistruoti tik po to, kai žemės paėmimu suinteresuota
+institucija teismo sprendime nurodytomis sąlygomis atsiskaito su paimamo
+visuomenės poreikiams žemės sklypo savininku ir (ar) kitu naudotoju, išskyrus
+atvejus, kai teismo nutartimi leidžiama paimtą visuomenės poreikiams žemės
+sklypą įregistruoti Nekilnojamojo turto registre kaip valstybinę žemę iki ginčo
+dėl žemės paėmimo visuomenės poreikiams projekto rengimo ir tvirtinimo ar dėl
+atlyginimo dydžio už paimamą visuomenės poreikiams žemę išsprendimo. Nuosavybės
+teisė į paimamą visuomenės poreikiams žemę, statinius ir įrenginius pereina
+valstybei nuo žemės sklypo, statinių ir įrenginių įregistravimo Nekilnojamojo
+turto registre kaip valstybės nuosavybės momento. Įregistravus valstybės
+nuosavybę, žyma apie juridinį faktą, nurodytą šio Įstatymo 46 straipsnio 5
+dalyje, panaikinama.
 11. Paimtas
 visuomenės poreikiams žemės sklypas, Nekilnojamojo turto registre įregistruotas
 kaip valstybinė žemė, perduodamas patikėjimo teise, perduodamas neatlygintinai
@@ -3050,8 +3057,8 @@ suformuotas detaliajame arba specialiajame teritorijų planavimo dokumente.
 ir savivaldybių institucijos, gavusios Nacionalinės žemės tarnybos teritorinio
 padalinio išduotas planavimo sąlygas žemės paėmimo visuomenės poreikiams
 projektui rengti, Viešųjų pirkimų įstatymo nustatyta tvarka parenka žemės
-paėmimo visuomenės poreikiams projekto rengėją ir su juo sudaro sutartį dėl
-žemės paėmimo visuomenės poreikiams projekto rengimo.
+paėmimo visuomenės poreikiams projekto rengėją ir su juo sudaro sutartį dėl žemės
+paėmimo visuomenės poreikiams projekto rengimo.
 3. Žemės paėmimo
 visuomenės poreikiams projekte, jeigu tai nebuvo numatyta detaliajame
 arba specialiajame teritorijų planavimo dokumente, nustatomos numatomo paimti
@@ -3127,8 +3134,8 @@ siūlomų žemės servitutų projektavimas.
 5. Žemės paėmimo
 visuomenės poreikiams projektus Nacionalinės žemės tarnybos vadovas ar jo
 įgaliotas teritorinio padalinio vadovas tvirtina po to, kai juos nustatyta
-tvarka patikrina valstybinę žemėtvarkos planavimo dokumentų priežiūrą atliekanti
-institucija.
+tvarka patikrina valstybinę žemėtvarkos planavimo dokumentų priežiūrą
+atliekanti institucija.
 6. Pagal
 žemės paėmimo visuomenės poreikiams projektą suformuotų ir pertvarkytų žemės
 sklypų kadastro duomenys įrašomi į Nekilnojamojo turto kadastrą Nekilnojamojo
@@ -3145,9 +3152,10 @@ IX skyrius
 projektų parengiamieji darbai
 1. Žemės
 konsolidacijos projektai rengiami tik kaimo gyvenamosiose vietovėse. Žemės
-konsolidacijos projektų rengimą organizuoja Valstybės žemės fondas. Žemės konsolidacijos
-projektas gali būti rengiamas tik tose kadastro vietovėse, kurias apima
-patvirtintas savivaldybės ar jos dalies teritorijos bendrasis planas.
+konsolidacijos projektų rengimą organizuoja Valstybės žemės fondas. Žemės
+konsolidacijos projektas gali būti rengiamas tik tose kadastro vietovėse,
+kurias apima patvirtintas savivaldybės ar jos dalies teritorijos bendrasis
+planas.
 2. Prašymus rengti
 žemės konsolidacijos projektą žemės savininkai, savivaldybės taryba,
 valstybinės žemės patikėtiniai paduoda Valstybės žemės fondui. Nustatęs, kad
@@ -3155,9 +3163,9 @@ rengti projektą pageidauja ne mažiau kaip 5 žemės sklypų, esančių vienoje
 keliose bendrą ribą turinčiose kadastro vietovėse, ne mažiau kaip 5 savininkai,
 savivaldybės taryba ar valstybinės žemės patikėtiniai, Valstybės žemės fondas
 numato preliminarią teritoriją žemės konsolidacijos projektui rengti, nustato
-šioje teritorijoje esančių žemės sklypų savininkus, valstybinės žemės
-patikėtinius bei kitus naudotojus ir organizuoja šios vietovės žemės savininkų
-bei savivaldybės tarybos ir valstybinės žemės patikėtinių susirinkimą. Į
+šioje teritorijoje esančių žemės sklypų savininkus, valstybinės žemės patikėtinius
+bei kitus naudotojus ir organizuoja šios vietovės žemės savininkų bei
+savivaldybės tarybos ir valstybinės žemės patikėtinių susirinkimą. Į
 susirinkimą žemės savininkai, savivaldybės tarybos ir valstybinės žemės
 patikėtinių įgalioti asmenys kviečiami raštu ne vėliau kaip prieš 10 dienų iki
 susirinkimo dienos. Konsoliduojami tik tie valstybinės žemės sklypai, kurie
@@ -3183,9 +3191,9 @@ sprendimai teisėti, kai jame dalyvauja ne mažiau kaip du trečdaliai žemės
 sklypų, numatomų įtraukti į teritoriją žemės konsolidacijos projektui rengti,
 savininkų ir šiems sprendimams pritaria ne mažiau kaip pusė susirinkime
 dalyvavusių žemės savininkų. Žemės sklypo bendraturčiai balsuodami susirinkime
-turi vieną balsą. Žemės savininkas, turintis kelis žemės sklypus, priklausančius
-nuosavybės teise jam vienam ir (ar) kartu su kitais bendraturčiais, balsuodamas
-susirinkime turi vieną balsą.
+turi vieną balsą. Žemės savininkas, turintis kelis žemės sklypus,
+priklausančius nuosavybės teise jam vienam ir (ar) kartu su kitais
+bendraturčiais, balsuodamas susirinkime turi vieną balsą.
 4. Kai kartu su
 privačios žemės sklypais į teritoriją žemės konsolidacijos projektui rengti
 numatoma įtraukti valstybinės ir savivaldybės žemės sklypus, susirinkimo
@@ -3243,20 +3251,20 @@ sklypus, turi būti ne mažesnė kaip 100 ha.
 konsoliduojami ir žemės konsolidacijos sutarties objektu negali būti areštuoti
 žemės sklypai arba žemės sklypai, esantys teisminio ginčo, tiesiogiai susijusio
 su žemės sklypu ir teisėmis į jį, objektu.
-9. Numatomų
-konsoliduoti privačios žemės sklypų savininkai, savivaldybės taryba, jeigu
-numatoma konsoliduoti savivaldybės žemės sklypus, arba valstybinės žemės
-patikėtiniai, jeigu numatoma konsoliduoti valstybinės žemės sklypus, apie žemės
-sklypų konsolidaciją privalo registruotu laišku (įteikiant) pranešti
-tretiesiems asmenims, turintiems teises į šiuos žemės sklypus, įregistruotus
-Nekilnojamojo turto registre. Konsoliduojami gali būti tik tie žemės sklypai, į
-kuriuos tretieji asmenys turi daiktines teises, įregistruotas Nekilnojamojo
-turto registre, jeigu tretieji asmenys duoda rašytinius sutikimus dėl žemės
-sklypų konsolidacijos. Trečiojo asmens, turinčio daiktines teises, išskyrus
-servitutą ir hipoteką, į numatomą konsoliduoti žemės sklypą, sutikime
-papildomai turi būti nurodyta, kad asmuo sutinka iki žemės konsolidacijos
-sutarties sudarymo su konsoliduojamo žemės sklypo savininku išspręsti klausimą
-dėl daiktinių teisių į konsoliduojamą žemės sklypą pasibaigimo.
+9. Numatomų konsoliduoti
+privačios žemės sklypų savininkai, savivaldybės taryba, jeigu numatoma
+konsoliduoti savivaldybės žemės sklypus, arba valstybinės žemės patikėtiniai,
+jeigu numatoma konsoliduoti valstybinės žemės sklypus, apie žemės sklypų
+konsolidaciją privalo registruotu laišku (įteikiant) pranešti tretiesiems
+asmenims, turintiems teises į šiuos žemės sklypus, įregistruotus Nekilnojamojo
+turto registre. Konsoliduojami gali būti tik tie žemės sklypai, į kuriuos
+tretieji asmenys turi daiktines teises, įregistruotas Nekilnojamojo turto
+registre, jeigu tretieji asmenys duoda rašytinius sutikimus dėl žemės sklypų
+konsolidacijos. Trečiojo asmens, turinčio daiktines teises, išskyrus servitutą
+ir hipoteką, į numatomą konsoliduoti žemės sklypą, sutikime papildomai turi būti
+nurodyta, kad asmuo sutinka iki žemės konsolidacijos sutarties sudarymo su
+konsoliduojamo žemės sklypo savininku išspręsti klausimą dėl daiktinių teisių į
+konsoliduojamą žemės sklypą pasibaigimo.
 10. Valstybės žemės
 fondas tvirtina teritorijos žemės konsolidacijos projektui rengti ribas ir su
 Nacionalinės žemės tarnybos teritoriniu padaliniu suderintas planavimo sąlygas,
@@ -3265,22 +3273,21 @@ konsolidacijos projekto teritorijai priskiriama žemė, dėl kurios Valstybės
 žemės fondui pateikti sutikimai dalyvauti žemės konsolidacijos projekte,
 valstybinės žemės sklypai, kuriuos Valstybės žemės fondui perdavė Nacionalinė
 žemės tarnyba ir kurių patikėtinis yra Valstybės žemės fondas, taip pat privati
-žemė, kurios savininkai nepateikė sutikimų dalyvauti žemės konsolidacijos projekte,
-bet pageidauja parduoti žemės sklypus (jų dalis) žemės konsolidacijos projekto
-rengimo metu.
+žemė, kurios savininkai nepateikė sutikimų dalyvauti žemės konsolidacijos
+projekte, bet pageidauja parduoti žemės sklypus (jų dalis) žemės konsolidacijos
+projekto rengimo metu.
 11. Jeigu sutikimą
-dalyvauti žemės konsolidacijos projekte pateikęs asmuo perleidžia jam
-priklausantį žemės sklypą (jo dalį), priskirtą žemės konsolidacijos projekto
-teritorijai, kitiems asmenims, tokio žemės sklypo (jo dalies) perleidimo
-sutartyje turi būti nurodyta, kad žemės sklypą (jo dalį) įsigyjantis asmuo
-sutinka dalyvauti žemės konsolidacijos projekte ir kad žemės sklypą (jo dalį)
-perleidęs asmuo privalo per vieną mėnesį nuo žemės sklypo (jo dalies)
-perleidimo apie tai raštu pranešti Valstybės žemės fondui. Jeigu žemės sklypą
-perleidęs asmuo per nustatytą terminą nepraneša Valstybės žemės fondui apie
-žemės sklypo (jo dalies) savininko pasikeitimą ir jo sutikimą dalyvauti
-konsolidacijos projekte, žemės savininkas, pateikęs sutikimą, nurodytą šio
-straipsnio 6 dalyje, laikomas nepagrįstai atsisakiusiu dalyvauti žemės
-konsolidacijos projekte.
+dalyvauti žemės konsolidacijos projekte pateikęs asmuo perleidžia jam priklausantį
+žemės sklypą (jo dalį), priskirtą žemės konsolidacijos projekto teritorijai,
+kitiems asmenims, tokio žemės sklypo (jo dalies) perleidimo sutartyje turi būti
+nurodyta, kad žemės sklypą (jo dalį) įsigyjantis asmuo sutinka dalyvauti žemės
+konsolidacijos projekte ir kad žemės sklypą (jo dalį) perleidęs asmuo privalo
+per vieną mėnesį nuo žemės sklypo (jo dalies) perleidimo apie tai raštu
+pranešti Valstybės žemės fondui. Jeigu žemės sklypą perleidęs asmuo per
+nustatytą terminą nepraneša Valstybės žemės fondui apie žemės sklypo (jo
+dalies) savininko pasikeitimą ir jo sutikimą dalyvauti konsolidacijos projekte,
+žemės savininkas, pateikęs sutikimą, nurodytą šio straipsnio 6 dalyje, laikomas
+nepagrįstai atsisakiusiu dalyvauti žemės konsolidacijos projekte.
 12. Iki sprendimo
 pritarti žemės konsolidacijos projekto žemės vertinimo planui teritorijos žemės
 konsolidacijos projektui rengti ribos keičiamos ir nauji žemės sklypai
@@ -3300,10 +3307,10 @@ teritorijos ribas turi būti suderintas su Nacionaline žemės tarnyba.
 14. Valstybės žemės
 fondas per 5 darbo dienas nuo sprendimo patvirtinti arba pakeisti teritoriją
 žemės konsolidacijos projektui rengti priėmimo Nekilnojamojo turto registro
-tvarkytojui pateikia prašymą kiekvieno žemės sklypo, nurodyto sprendime
-patvirtinti ar pakeisti teritoriją žemės konsolidacijos projektui rengti,
-registro įraše padaryti žymą apie juridinio fakto – žemės sklypo priskyrimo
-teritorijai žemės sklypo konsolidacijos projektui rengti – įregistravimą.
+tvarkytojui pateikia prašymą kiekvieno žemės sklypo, nurodyto sprendime patvirtinti
+ar pakeisti teritoriją žemės konsolidacijos projektui rengti, registro įraše
+padaryti žymą apie juridinio fakto – žemės sklypo priskyrimo teritorijai žemės
+sklypo konsolidacijos projektui rengti – įregistravimą.
 15. Žemės
 konsolidacijos projekto rengėjas parenkamas Viešųjų pirkimų įstatymo nustatyta
 tvarka.
@@ -3329,10 +3336,10 @@ savininkų sutarimu pasirinktą vieną iš Turto ir verslo vertinimo pagrindų
 įstatyme nustatytų turto vertinimo būdų, jeigu konsoliduojami tik privačios
 žemės sklypai. Kai pagal žemės konsolidacijos projektą konsoliduojami
 valstybinės ir savivaldybės žemės sklypai, visi esami ir žemės konsolidacijos
-projekte suprojektuoti žemės sklypai įvertinami taikant Turto ir verslo vertinimo
-pagrindų įstatyme nustatytus individualų turto vertinimo būdą ir turto
-vertinimo metodus. Visais atvejais žemės sklypai turi būti vertinami tuo pačiu
-metodu.
+projekte suprojektuoti žemės sklypai įvertinami taikant Turto ir verslo
+vertinimo pagrindų įstatyme nustatytus individualų turto vertinimo būdą ir
+turto vertinimo metodus. Visais atvejais žemės sklypai turi būti vertinami tuo
+pačiu metodu.
 4. Žemės
 vertinimo planui turi pritarti visi vertinamoje teritorijoje esančių ir
 numatomų konsoliduoti žemės sklypų savininkai, savivaldybės tarybos įgaliotas
@@ -3340,8 +3347,8 @@ asmuo, kai konsoliduojami savivaldybės žemės sklypai, ir valstybinės žemės
 patikėtinių įgalioti asmenys, kai konsoliduojami valstybinės žemės sklypai. Kai
 konsoliduojami valstybinės žemės sklypai, žemės vertinimo planui visais
 atvejais turi pritarti Valstybės žemės fondo įgaliotas asmuo, neatsižvelgiant į
-tai, kad Valstybės žemės fondas nėra konsoliduojamų valstybinės žemės sklypų
-patikėtinis. Ginčai dėl žemės vertinimo sprendžiami teismo tvarka.
+tai, kad Valstybės žemės fondas nėra konsoliduojamų valstybinės žemės sklypų patikėtinis.
+Ginčai dėl žemės vertinimo sprendžiami teismo tvarka.
 Straipsnio
 pakeitimai:
 [Nr. XI-660](../../pakeitimai/2010/XI-660.md), 2010-01-19, Žin., 2010, Nr. 13-623 (2010-02-02)
@@ -3388,11 +3395,12 @@ pradžios;
 teritorijos tvarkymo darbų įgyvendinant projekto sprendinius;
 6) kitais su
 projekto rengimu susijusiais klausimais.
-2. Žemės konsolidacijos
-projekto rengimo metu teritorija kompleksiškai pertvarkoma numatant žemės
-sklypų vietos ir (ar) ribų pakeitimą, pagrindinės žemės naudojimo paskirties,
-žemės sklypų naudojimo būdo ir pobūdžio nustatymą ir pakeitimą, specialiųjų
-žemės naudojimo sąlygų nustatymą ir pakeitimą, kelių išdėstymą.
+2. Žemės
+konsolidacijos projekto rengimo metu teritorija kompleksiškai pertvarkoma
+numatant žemės sklypų vietos ir (ar) ribų pakeitimą, pagrindinės žemės
+naudojimo paskirties, žemės sklypų naudojimo būdo ir pobūdžio nustatymą ir
+pakeitimą, specialiųjų žemės naudojimo sąlygų nustatymą ir pakeitimą, kelių
+išdėstymą.
 3. Žemės
 konsolidacijos projektų rengimo ir įgyvendinimo taisykles nustato Vyriausybė.
 4. Žemės
@@ -3414,11 +3422,11 @@ dalyvauti, Valstybės žemės fondo vadovas priima sprendimą pakeisti žemės
 konsolidacijos projekto teritorijos ribas, išbraukiant žemės sklypus,
 priklausančius žemės konsolidacijos projekte atsisakiusiems dalyvauti asmenims,
 ir patikslinti žemės konsolidacijos projektą. Tokiais atvejais taikomas šio
-Įstatymo 49 straipsnio 7 dalies reikalavimas, kad teritorija žemės
-konsolidacijos projektui rengti, apimanti numatomus konsoliduoti žemės sklypus,
-turi būti ne mažesnė kaip 100 ha, o 49 straipsnio 12 dalyje nustatyta sąlyga,
-kad teritorijos žemės konsolidacijos projektui rengti ribos gali būti keičiamos
-iki sprendimo pritarti žemės konsolidacijos projekto žemės vertinimo planui,
+Įstatymo 49 straipsnio 7 dalies reikalavimas, kad teritorija žemės konsolidacijos
+projektui rengti, apimanti numatomus konsoliduoti žemės sklypus, turi būti ne
+mažesnė kaip 100 ha, o 49 straipsnio 12 dalyje nustatyta sąlyga, kad
+teritorijos žemės konsolidacijos projektui rengti ribos gali būti keičiamos iki
+sprendimo pritarti žemės konsolidacijos projekto žemės vertinimo planui,
 netaikoma. Valstybės žemės fondas per 5 darbo dienas nuo sprendimo
 pakeisti teritoriją žemės konsolidacijos projektui rengti priėmimo
 Nekilnojamojo turto registro tvarkytojui pateikia prašymą išregistruoti
@@ -3442,15 +3450,15 @@ atstovauja ir sutartį pasirašo Valstybės žemės fondo vadovas ar jo įgaliot
 asmuo arba kitų valstybinės žemės patikėtinių įgalioti asmenys, jeigu
 pertvarkomų valstybinės žemės sklypų patikėtinis yra ne Valstybės žemės fondas,
 o savivaldybei – savivaldybės tarybos įgaliotas asmuo.
-3. Pagal žemės konsolidacijos
-sutartį Nekilnojamojo turto registre įregistruoti valstybinės, savivaldybės ir
-privačios žemės sklypai, įtraukti į žemės konsolidacijos projekto teritoriją,
-konsoliduojami – kompleksiškai pertvarkomi (padalijami, atidalijami,
-sujungiami, atliekamas jų perdalijimas) į žemės sklypus, suformuotus pagal
-patvirtintą žemės konsolidacijos projektą. Žemės konsolidacijos sutartis
-tvirtinama notaro. Prie žemės konsolidacijos sutarties turi būti pridedami
-pagal žemės konsolidacijos projektą konsoliduotų žemės sklypų planai, parengti
-Vyriausybės įgaliotos institucijos nustatyta tvarka.
+3. Pagal žemės
+konsolidacijos sutartį Nekilnojamojo turto registre įregistruoti valstybinės,
+savivaldybės ir privačios žemės sklypai, įtraukti į žemės konsolidacijos
+projekto teritoriją, konsoliduojami – kompleksiškai pertvarkomi (padalijami,
+atidalijami, sujungiami, atliekamas jų perdalijimas) į žemės sklypus,
+suformuotus pagal patvirtintą žemės konsolidacijos projektą. Žemės
+konsolidacijos sutartis tvirtinama notaro. Prie žemės konsolidacijos sutarties
+turi būti pridedami pagal žemės konsolidacijos projektą konsoliduotų žemės
+sklypų planai, parengti Vyriausybės įgaliotos institucijos nustatyta tvarka.
 4. Žemės
 konsolidacijos sutartyje turi būti nurodomi:
 1) Nekilnojamojo
@@ -3463,10 +3471,10 @@ iki konsolidacijos turėtų žemės sklypų, ir konsoliduotų žemės sklypų ka
 duomenys. Iki konsolidacijos buvusių valstybinės ir savivaldybės žemės sklypų
 bei konsoliduotų (pertvarkytų) žemės sklypų vertė negali skirtis daugiau kaip 5
 procentais;
-3)
-įsipareigojimai dėl žemės sklypų vertės skirtumo atlyginimo. Iki konsolidacijos
-buvusių valstybinės ir savivaldybės žemės sklypų ir pagal žemės konsolidacijos
-projektą konsoliduotų žemės sklypų vertės skirtumas atlyginamas pinigais;
+3) įsipareigojimai
+dėl žemės sklypų vertės skirtumo atlyginimo. Iki konsolidacijos buvusių
+valstybinės ir savivaldybės žemės sklypų ir pagal žemės konsolidacijos projektą
+konsoliduotų žemės sklypų vertės skirtumas atlyginamas pinigais;
 4) sąlyga, kad į
 konsoliduojamus žemės sklypus tretieji asmenys neturi jokių teisių arba kad
 sutarties šalys sutinka, kad į konsoliduotus pagal žemės konsolidacijos
@@ -3531,22 +3539,22 @@ projektą konsoliduoti žemės sklypai ir teisės į juos, šių teisių
 suvaržymai ir juridiniai faktai.
 11. Pertvarkius
 pagal žemės konsolidacijos projektą įkeistą (įkeistus) žemės sklypą (sklypus),
-hipoteka apima žemės savininkui pagal žemės konsolidacijos sutartį perduotą
-(perduotus) vietoj turėto įkeisto (įkeistų) žemės sklypo (sklypų) žemės
-konsolidacijos projekte konsoliduotą (konsoliduotus) žemės sklypą (sklypus).
-Nekilnojamojo turto registro tvarkytojas apie įkeisto žemės sklypo
-konsolidaciją ir jo naujus kadastro bei unikalius numerius praneša Lietuvos
-Respublikos hipotekos registrui per 3 darbo dienas nuo perduoto pagal žemės
-konsolidacijos sutartį žemės sklypo, teisių į jį, šių teisių suvaržymų ir
-juridinių faktų įregistravimo Nekilnojamojo turto registre.
+hipoteka apima žemės savininkui pagal žemės konsolidacijos sutartį perduotą (perduotus)
+vietoj turėto įkeisto (įkeistų) žemės sklypo (sklypų) žemės konsolidacijos
+projekte konsoliduotą (konsoliduotus) žemės sklypą (sklypus). Nekilnojamojo
+turto registro tvarkytojas apie įkeisto žemės sklypo konsolidaciją ir jo naujus
+kadastro bei unikalius numerius praneša Lietuvos Respublikos hipotekos
+registrui per 3 darbo dienas nuo perduoto pagal žemės konsolidacijos sutartį
+žemės sklypo, teisių į jį, šių teisių suvaržymų ir juridinių faktų
+įregistravimo Nekilnojamojo turto registre.
 12. Pertvarkius
 pagal žemės konsolidacijos projektą žemės sklypą (sklypus), kuriam (kuriems)
 buvo nustatytas servitutas, servitutas lieka galioti žemės sklypui (sklypams),
 suformuotam (suformuotiems) pagal žemės konsolidacijos projektą buvusio žemės
-sklypo (sklypų) ribose, išskyrus atvejus, kai servitutas baigiasi Civilinio kodekso
-nustatytais pagrindais. Nauji servitutai konsoliduotam žemės sklypui nustatomi
-administraciniu aktu – apskrities viršininko sprendimu šio Įstatymo 23
-straipsnio ir Vyriausybės nustatyta tvarka.
+sklypo (sklypų) ribose, išskyrus atvejus, kai servitutas baigiasi Civilinio
+kodekso nustatytais pagrindais. Nauji servitutai konsoliduotam žemės sklypui
+nustatomi administraciniu aktu – apskrities viršininko sprendimu šio Įstatymo
+23 straipsnio ir Vyriausybės nustatyta tvarka.
 13. Žemės
 sklypų, priskirtų žemės konsolidacijos projekto teritorijai, savininkai,
 pageidaujantys parduoti žemės sklypus (jų dalis) žemės konsolidacijos projekto
@@ -3670,8 +3678,7 @@ Respublikos Seimas, Įstatymas
 9.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1136](../../pakeitimai/2002/IX-1136.md), 2002-10-15,
-Žin., 2002, Nr. 102-4551 (2002-10-25)
+[Nr. IX-1136](../../pakeitimai/2002/IX-1136.md), 2002-10-15, Žin., 2002, Nr. 102-4551 (2002-10-25)
 ŽEMĖS
 ĮSTATYMO 31 STRAIPSNIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 Šis
@@ -3688,8 +3695,7 @@ Nauja įstatymo redakcija
 11.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-2325](../../pakeitimai/2004/IX-2325.md), 2004-07-08,
-Žin., 2004, Nr. 117-4368 (2004-07-29)
+[Nr. IX-2325](../../pakeitimai/2004/IX-2325.md), 2004-07-08, Žin., 2004, Nr. 117-4368 (2004-07-29)
 ŽEMĖS
 ĮSTATYMO 9 IR 21 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
@@ -3759,8 +3765,8 @@ Respublikos Seimas, Įstatymas
 [Nr. XI-301](../../pakeitimai/2009/XI-301.md), 2009-06-16, Žin., 2009, Nr. 77-3166 (2009-06-30)
 ŽEMĖS
 ĮSTATYMO 9 STRAIPSNIO PAPILDYMO ĮSTATYMAS
-Šis
-įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2010 m. sausio 1 d.
+Šis įstatymas,
+išskyrus šio straipsnio 2 dalį, įsigalioja 2010 m. sausio 1 d.
 
 21.
 Lietuvos
@@ -3806,10 +3812,17 @@ Respublikos Seimas, Įstatymas
 įstatymas, išskyrus 1 straipsnio 7 dalį ir šio straipsnio 2 dalį, įsigalioja
 2011 m. liepos 1 d.
 
+26.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-2119](../../pakeitimai/2012/XI-2119.md), 2012-06-26, Žin., 2012, Nr. 76-3943 (2012-06-30)
+ŽEMĖS
+ĮSTATYMO 10 STRAIPSNIO PAPILDYMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2011-05-03)
+Aušra Bodin (2012-07-02)
 
-ausrine.trapinskiene@lrs.lt
+aubodi@lrs.lt
