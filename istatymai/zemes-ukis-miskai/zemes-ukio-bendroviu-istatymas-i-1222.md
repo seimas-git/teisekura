@@ -493,6 +493,10 @@ BENDROVĖS REORGANIZAVIMAS, PERTVARKYMAS IR LIKVIDAVIMAS
 
 6. Bendrovės teisinė forma keičiama ją pertvarkant pagal Civilinio kodekso reikalavimus.
 
+7. Į mažąją bendriją gali būti pertvarkoma bendrovė, kurios visi nariai ir pajininkai yra fiziniai asmenys ir jų yra ne daugiau kaip 10.
+Papildyta straipsnio dalimi:
+[Nr. XI-2162](../../pakeitimai/2012/XI-2162.md), 2012-06-29, Žin., 2012, Nr. 83-4336 (2012-07-14), i. k. 1121010ISTA0XI-2162
+
 30 straipsnis. Bendrovės likvidavimas
 
 1. Bendrovė gali būti likviduojama Lietuvos Respublikos civilinio kodekso 2.106 straipsnyje nustatytais pagrindais.
@@ -692,3 +696,8 @@ Lietuvos Respublikos žemės ūkio bendrovių įstatymo 3, 7, 10 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1020](../../pakeitimai/2010/XI-1020.md), 2010-09-21, Žin., 2010, Nr. 118-5993 (2010-10-02), i. k. 1101010ISTA0XI-1020
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo 3 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2162](../../pakeitimai/2012/XI-2162.md), 2012-06-29, Žin., 2012, Nr. 83-4336 (2012-07-14), i. k. 1121010ISTA0XI-2162
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo 29 straipsnio papildymo įstatymas
