@@ -205,7 +205,9 @@ Straipsnio dalies pakeitimai:
 
 11 straipsnis. Individualios įmonės pertvarkymas
 
-1. Individuali įmonė gali būti pertvarkoma į akcinę bendrovę, uždarąją akcinę bendrovę, taip pat į viešąją įstaigą.
+1. Individuali įmonė gali būti pertvarkoma į akcinę bendrovę, uždarąją akcinę bendrovę, mažąją bendriją, taip pat į viešąją įstaigą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2160](../../pakeitimai/2012/XI-2160.md), 2012-06-29, Žin., 2012, Nr. 83-4334 (2012-07-14), i. k. 1121010ISTA0XI-2160
 
 2. Kai individualios įmonės savininkas priima sprendimą pertvarkyti įmonę, kartu turi būti priimami naujos teisinės formos juridinio asmens steigimo dokumentai, kurie turi atitikti šio juridinio asmens teisinę formą nustatančių įstatymų reikalavimus.
 
@@ -273,7 +275,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
 
 Pakeitimai:
 
@@ -286,3 +288,8 @@ Lietuvos Respublikos individualių įmonių įstatymo 4, 6, 7, 9, 11 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-614](../../pakeitimai/2009/XI-614.md), 2009-12-22, Žin., 2010, Nr. 1-25 (2010-01-05), i. k. 1091010ISTA00XI-614
 Lietuvos Respublikos individualių įmonių įstatymo 4, 5, 6 straipsnių pakeitimo ir papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2160](../../pakeitimai/2012/XI-2160.md), 2012-06-29, Žin., 2012, Nr. 83-4334 (2012-07-14), i. k. 1121010ISTA0XI-2160
+Lietuvos Respublikos individualių įmonių įstatymo 11 straipsnio pakeitimo įstatymas
