@@ -1,6 +1,7 @@
 Įstatymas
 skelbtas: Žin., 2000, Nr. 75-2271
 Neoficialus įstatymo tekstas
+
 LIETUVOS RESPUBLIKOS
 VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO
 ĮSTATYMAS
@@ -422,228 +423,6 @@ dydžiais)
 Eil. Nr.
 
 Pareigų
-  pavadinimas
-
-Pareiginės
-  algos koeficientas
-
-1.
-
-Generalinė
-  prokuratūra
-
-1.1.
-
-Generalinis prokuroras
-
-13,60
-
-1.2.
-
-Generalinio prokuroro pavaduotojas
-
-12,38
-
-1.3.
-
-Departamento vyriausiasis prokuroras
-
-11,97
-
-1.4.
-
-Skyriaus vyriausiasis prokuroras
-
-11,80
-
-1.5.
-
-Departamento vyriausiojo prokuroro
-  pavaduotojas
-
-11,64
-
-1.6.
-
-Skyriaus vyriausiojo prokuroro
-  pavaduotojas
-
-11,47
-
-1.7.
-
-ONKT departamento prokuroras
-
-11,23
-
-1.8.
-
-Departamento prokuroras
-
-10,67
-
-1.9.
-
-Skyriaus prokuroras
-
-10,58
-
-1.10.
-
-Prokuroras
-
-10,50
-
-2.
-
-Apygardų
-  prokuratūros
-
-2.1.
-
-Vyriausiasis prokuroras
-
-10,92
-
-2.2.
-
-Vyriausiojo prokuroro pavaduotojas
-
-10,10
-
-2.3.
-
-Skyriaus vyriausiasis prokuroras
-
-9,72
-
-2.4.
-
-Skyriaus vyriausiojo prokuroro
-  pavaduotojas
-
-9,54
-
-2.5.
-
-ONKT prokuroras
-
-9,45
-
-2.6.
-
-Prokuroras
-
-9,03
-
-3.
-
-Vilniaus, Kauno ir Klaipėdos miestų
-  apylinkių prokuratūros
-
-3.1.
-
-Vyriausiasis prokuroras
-
-9,26
-
-3.2.
-
-Vyriausiojo prokuroro pavaduotojas
-
-8,88
-
-3.3.
-
-Skyriaus vyriausiasis prokuroras
-
-8,20
-
-3.4.
-
-Skyriaus vyriausiojo prokuroro
-  pavaduotojas
-
-8,11
-
-3.5.
-
-Prokuroras
-
-8,01
-
-4.
-
-Šiaulių ir Panevėžio miestų apylinkių
-  prokuratūros
-
-4.1.
-
-Vyriausiasis prokuroras
-
-9,22
-
-4.2.
-
-Vyriausiojo prokuroro pavaduotojas
-
-8,79
-
-4.3.
-
-Skyriaus vyriausiasis prokuroras
-
-8,20
-
-4.4.
-
-Skyriaus vyriausiojo prokuroro
-  pavaduotojas
-
-8,11
-
-4.5.
-
-Prokuroras
-
-8,01
-
-5.
-
-Kitų rajonų (miestų) apylinkių
-  prokuratūros
-
-5.1.
-
-Vyriausiasis prokuroras
-
-8,88
-
-5.2.
-
-Vyriausiojo prokuroro pavaduotojas
-
-8,45
-
-5.3.
-
-Prokuroras
-
-7,76
-
-Pastaba. ONKT –
-Organizuotų nusikaltimų ir korupcijos tyrimas.
-
-III
-skirsnio redakcija nuo 2012 m. gegužės 1 d.:
-
-III. Prokurorų pareiginės algos
-(Baziniais
-dydžiais)
-
-Eil. Nr.
-
-Pareigų
    pavadinimas
 
 Pareiginės
@@ -857,26 +636,24 @@ Vaiko teisių apsaugos kontrolierius
 
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Valstybinės
-  lošimų priežiūros komisijos, Vertybinių popierių komisijos, Vyriausiosios
-  rinkimų komisijos ir Vyriausiosios tarnybinės etikos komisijos:
-Redakcija nuo 2012-01-01:
-Seimo, Seimo Pirmininko, Respublikos
-  Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Valstybinės
-  lošimų priežiūros komisijos, Vyriausiosios rinkimų komisijos ir Vyriausiosios
-  tarnybinės etikos komisijos:
-Redakcija nuo 2012-03-01:
-Seimo, Seimo Pirmininko, Respublikos
-  Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
   tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Vyriausiosios
   rinkimų komisijos ir Vyriausiosios tarnybinės etikos komisijos:
+Redakcija nuo 2012-08-01:
+Seimo, Seimo Pirmininko, Respublikos
+  Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
+  tarybos, Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės
+  kainų ir energetikos kontrolės komisijos, Vyriausiosios rinkimų komisijos ir
+  Vyriausiosios tarnybinės etikos komisijos:
 
 7.1.
 
 pirmininkai
+Redakcija nuo 2012-08-01:
+pirmininkai ar direktoriai
 
 10,10
+
+12,3
 
 7.2.
 
@@ -951,28 +728,7 @@ nariai
 
 11.
 
-Lietuvos Respublikos draudimo
-  priežiūros komisijos:
-11 punktas netenka galios nuo
-  2012-01-01
-
-11.1.
-
-pirmininkas
-
-10,10
-
-11.2.
-
-pavaduotojai
-
-9,44
-
-11.3.
-
-nariai
-
-8,57
+Neteko galios nuo 2012-01-01
 
 12.
 
@@ -1498,9 +1254,11 @@ Nr. IX-312, 2001 05 08, Žin., 2001, Nr.
 Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 48-1661 (2001 06 06)
 [Nr. IX-841](../../pakeitimai/2002/IX-841.md), 2002-04-09, Žin., 2002, Nr. 43-1606 (2002-04-26)
-[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
+[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02,
+Žin., 2002, Nr. 72-3018 (2002-07-17)
 [Nr. IX-1045](../../pakeitimai/2002/IX-1045.md), 2002-07-05, Žin., 2002, Nr. 73-3104 (2002-07-19)
-[Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28, Žin., 2003, Nr. 17-703 (2003-02-19)
+[Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28,
+Žin., 2003, Nr. 17-703 (2003-02-19)
 [Nr. IX-1390](../../pakeitimai/2003/IX-1390.md), 2003-03-25, Žin., 2003, Nr. 35-1464 (2003-04-11)
 [Nr. IX-1520](../../pakeitimai/2003/IX-1520.md), 2003-04-22, Žin., 2003, Nr. 42-1920 (2003-05-01)
 [Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03, Žin., 2003, Nr. 59-2639 (2003-06-20)
@@ -1530,8 +1288,7 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-1790](../../pakeitimai/2011/XI-1790.md), 2011-12-09, Žin., 2011, Nr. 156-7387 (2011-12-22)
 [Nr. XI-1834](../../pakeitimai/2011/XI-1834.md), 2011-12-21, Žin., 2011, Nr. 163-7747 (2011-12-31)
 [Nr. XI-1840](../../pakeitimai/2011/XI-1840.md), 2011-12-21, Žin., 2011, Nr. 163-7750 (2011-12-31)
-
-________________
+[Nr. XI-2180](../../pakeitimai/2012/XI-2180.md), 2012-06-29, Žin., 2012, Nr. 82-4266 (2012-07-13)
 
 Pakeitimai:
 
@@ -1553,8 +1310,8 @@ VALSTYBĖS POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO
 APMOKĖJIMO ĮSTATYMO 7 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 3.
-Lietuvos
-Respublikos Seimas, Įstatymas
+Lietuvos Respublikos
+Seimas, Įstatymas
 Nr. IX-312, 2001 05 08, Žin., 2001, Nr.
 43-1492 (2001 05 23)
 VALSTYBĖS POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO
@@ -1695,8 +1452,7 @@ APMOKĖJIMO ĮSTATYMO PAKEITIMO ĮSTATYMAS
 19.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1253](../../pakeitimai/2007/X-1253.md), 2007-07-03,
-Žin., 2007, Nr. 80-3223 (2007-07-19)
+[Nr. X-1253](../../pakeitimai/2007/X-1253.md), 2007-07-03, Žin., 2007, Nr. 80-3223 (2007-07-19)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV
 SKIRSNIO PAPILDYMO ĮSTATYMAS
@@ -1714,7 +1470,8 @@ STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 21.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18, Žin., 2007, Nr. 140-5757 (2007-12-29)
+[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18,
+Žin., 2007, Nr. 140-5757 (2007-12-29)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV
 SKIRSNIO PAKEITIMO ĮSTATYMAS
@@ -1917,6 +1674,16 @@ PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2012 m. gegužės
 1 d. ir galioja iki 2012 m. gruodžio 31 d.
 
+33.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-2180](../../pakeitimai/2012/XI-2180.md), 2012-06-29, Žin., 2012, Nr. 82-4266 (2012-07-13)
+VALSTYBĖS POLITIKŲ
+IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV SKIRSNIO
+PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2012 m. rugpjūčio 1 d.
+
 ***Pabaiga***
 
 Konstitucinio
@@ -1942,9 +1709,6 @@ KITŲ DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. 
 VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO APMOKĖJIMO" DALINIO
 PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 
-*** Pabaiga ***
-
 Redagavo Aušrinė
-Trapinskienė (2012-01-02)
-
-ausrine.trapinskiene@lrs.lt
+Trapinskienė (2012-07-13)
+                  ausrine.trapinskiene@lrs.lt
