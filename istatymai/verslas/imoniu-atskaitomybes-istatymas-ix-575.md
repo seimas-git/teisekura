@@ -292,6 +292,13 @@ Kiekvienos finansinės ataskaitos pradžioje turi būti nurodyta:
 
 6. Sutrumpintų finansinių ataskaitų reikalavimus nustato verslo apskaitos standartai.
 
+241 straipsnis. Mažųjų bendrijų finansinės ataskaitos
+
+Mažųjų bendrijų finansinių ataskaitų rinkinio sudėties ir sudarymo reikalavimus nustato verslo apskaitos standartai.
+
+Papildyta straipsniu:
+[Nr. XI-2164](../../pakeitimai/2012/XI-1949.md), 2012-06-29, Žin., 2012, Nr. 83-4338 (2012-07-14), i. k. 1121010ISTA0XI-2164
+
 PENKTASIS SKIRSNIS
 METINIS PRANEŠIMAS
 
@@ -426,3 +433,13 @@ Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo 2 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1799](../../pakeitimai/2011/XI-1799.md), 2011-12-15, Žin., 2011, Nr. 160-7566 (2011-12-28), i. k. 1111010ISTA0XI-1799
 Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo 15, 18, 20, 21 straipsnių pakeitimo ir papildymo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-1949](../../pakeitimai/2012/XI-1949.md), 2012-03-29, Žin., 2012, Nr. 44-2142 (2012-04-14), i. k. 1121010ISTA0XI-1949
+Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo 2, 15, 19, 22 straipsnių ir priedo pakeitimo ir papildymo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2164](../../pakeitimai/2012/XI-1949.md), 2012-06-29, Žin., 2012, Nr. 83-4338 (2012-07-14), i. k. 1121010ISTA0XI-2164
+Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo papildymo 24-1 straipsniu įstatymas
