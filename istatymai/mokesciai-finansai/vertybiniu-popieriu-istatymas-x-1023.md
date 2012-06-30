@@ -46,14 +46,15 @@ išduotų akcijų pakvitavimų.
 3.
 Antrinė vertybinių popierių apyvarta – siūlymas įsigyti vertybinių
 popierių ir jų perleidimas pasibaigus pirminei vertybinių popierių apyvartai.
-4. Atviro
+4.
+Atvirojo
 tipo kolektyvinio investavimo subjektas – investicinis
 fondas ar investicinė bendrovė, kurių:
-1) sudarymo vienintelis tikslas – viešai platinant
-investicinius vienetus ar akcijas, sukaupti asmenų lėšas ir jas kolektyviai
-investuoti į vertybinius popierius ir (arba) kitą Lietuvos Respublikos
-kolektyvinio investavimo subjektų įstatyme (toliau – Kolektyvinio investavimo
-subjektų įstatymas) nurodytą turtą taip padalijant riziką;
+1) tikslas –
+viešai platinant investicinius vienetus ar akcijas, kaupti asmenų lėšas ir
+padalijant riziką jas kolektyviai investuoti į vertybinius popierius ir
+(arba) kitą Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme (toliau – Kolektyvinio investavimo subjektų įstatymas)
+nurodytą turtą;
 2)
 vertybiniai popieriai (investiciniai vienetai arba akcijos) patvirtina jų
 turėtojo teisę bet kada pareikalauti juos išpirkti.
@@ -73,8 +74,8 @@ išduotas akcijų pakvitavimas – vertybinis popierius, patvirtinantis jo
 turėtojo teisę iš emitento gauti pajamas, kurių dydis priklauso nuo emitento
 pajamų iš kito emitento akcijų, ir teisę pakeisti pakvitavimą į akcijas.
 10. Elektroninės priemonės – elektroninė įranga duomenims apdoroti (įskaitant
-skaitmeninį glaudinimą), jiems laikyti ir perduoti laidinėmis, radijo, optinėmis
-ar kitomis elektromagnetinėmis priemonėmis.
+skaitmeninį glaudinimą), jiems laikyti ir perduoti laidinėmis, radijo,
+optinėmis ar kitomis elektromagnetinėmis priemonėmis.
 11. Esminis
 įvykis – su emitentu susijęs ir jam žinomas ar privalomas žinoti įvykis,
 informacijos apie kurį atskleidimas gali turėti didelį poveikį jo išleistų
@@ -126,8 +127,8 @@ konsoliduotosios finansinės atskaitomybės įstatyme (toliau – Įmonių grupi
 konsoliduotosios finansinės atskaitomybės įstatymas).
 21. Kontroliuojama
 įmonė – įmonė:
-1) kurioje fizinis ar juridinis asmuo turi daugiau kaip
-pusę visų įmonės balsavimo teisių arba
+1) kurioje fizinis ar juridinis asmuo turi daugiau kaip pusę
+visų įmonės balsavimo teisių arba
 2) kurioje fizinis ar juridinis asmuo, būdamas įmonės
 dalyvis, turi teisę skirti arba atšaukti jos vadovą, daugumą valdybos arba
 stebėtojų tarybos narių. Asmens balsavimo teisėmis, suteikiančiomis teisę
@@ -144,28 +145,29 @@ daugiau kaip pusę visų balsavimo teisių dalyvių susirinkime, arba
 23. Mažos ir
 vidutinės įmonės – juridiniai asmenys, kurie pagal jų paskutinį metinių
 finansinių ataskaitų rinkinį (toliau – metinės finansinės ataskaitos) arba
-metinių konsoliduotųjų finansinių ataskaitų rinkinį (toliau – metinės
-konsoliduotosios finansinės ataskaitos) atitinka bent du iš šių kriterijų:
+metinių konsoliduotųjų finansinių ataskaitų rinkinį (toliau – metinės konsoliduotosios
+finansinės ataskaitos) atitinka bent du iš šių kriterijų:
 1) vidutinis
 sąraše esantis darbuotojų skaičius per finansinius metus nesiekia 250;
 2) balanse
 nurodyto turto vertė neviršija 43 milijonų eurų;
-3) pardavimo grynosios
-pajamos per finansinius metus neviršija 50 milijonų eurų.
+3) pardavimo
+grynosios pajamos per finansinius metus neviršija 50 milijonų eurų.
 24. Metinis
 pranešimas – kaip tai apibrėžta Lietuvos Respublikos įmonių finansinės
 atskaitomybės įstatyme.
 25. Ne nuosavybės
 vertybiniai popieriai –
-obligacijos arba kiti įsiskolinimą patvirtinantys
-perleidžiamieji vertybiniai popieriai, išskyrus vertybinius popierius, kurie
-yra lygiaverčiai akcinių bendrovių akcijoms arba kurie, atlikus jų konvertavimą
-ar suteiktų teisių realizavimą, suteikia teisę įsigyti akcijas arba joms
-lygiaverčius vertybinius popierius.
+obligacijos arba kiti įsiskolinimą
+patvirtinantys perleidžiamieji vertybiniai popieriai, išskyrus vertybinius
+popierius, kurie yra lygiaverčiai akcinių bendrovių akcijoms arba kurie,
+atlikus jų konvertavimą ar suteiktų teisių realizavimą, suteikia teisę įsigyti
+akcijas arba joms lygiaverčius vertybinius popierius.
 26. Nuolat ar
 pakartotinai leidžiami vertybiniai popieriai – nuolat vykdoma tos pačios
 rūšies ir (arba) klasės vertybinių popierių emisija arba mažiausiai dvi
-atskiros panašios rūšies ir (arba) klasės vertybinių popierių emisijos per 12 mėnesių.
+atskiros panašios rūšies ir (arba) klasės vertybinių popierių emisijos per 12
+mėnesių.
 27. Nuosavybės
 vertybiniai popieriai – vertybiniai popieriai, kurie yra:
 1) akcinių
@@ -213,21 +215,21 @@ akcijų, suteikiančių daugiau kaip 1/3 balsų bendrovės, dėl kurios akcijų
 teikiamas oficialus siūlymas, visuotiniame akcininkų susirinkime, vertybinių
 popierių savininkams teikiamas privalomas viešas siūlymas supirkti likusius
 balsavimo teisę suteikiančius tos bendrovės išleistus vertybinius popierius ir
-vertybinius popierius, patvirtinančius teisę įsigyti balsavimo teisę
-suteikiančius vertybinius popierius.
+vertybinius popierius, patvirtinančius teisę įsigyti balsavimo teisę suteikiančius
+vertybinius popierius.
 37. Profesionalieji
 investuotojai – investuotojai, kurie yra:
 1) juridiniai
-asmenys, kurie turi licenciją veikti finansų rinkose arba veikia jose be
-licencijos ir kurių veiklą prižiūri kompetentingos finansų rinkų priežiūros
+asmenys, kurie turi licenciją veikti finansų rinkose arba kurie veikia jose be
+licencijos, o jų veiklą prižiūri kompetentingos finansų rinkų priežiūros
 institucijos. Profesionaliaisiais investuotojais laikomos kredito įstaigos,
 vertybinių popierių viešosios apyvartos tarpininkai, kitos licencijuojama ar
-prižiūrima veikla besiverčiančios finansų įstaigos, draudimo įmonės, investicinių
-fondų valdymo įmonės, investicinės kintamojo kapitalo bendrovės ir jų valdymo
-įmonės, pensijų fondai ir jų valdymo įmonės, prekiautojai reguliuojamos rinkos
-operatoriaus prekėmis, taip pat kitos įmonės, kurių veikla nėra licencijuojama
-ar prižiūrima ir kurių vienintelis tikslas yra investuoti į vertybinius
-popierius;
+prižiūrima veikla besiverčiančios finansų įstaigos, draudimo įmonės,
+investicinių fondų valdymo įmonės, investicinės kintamojo kapitalo bendrovės ir
+jų valdymo įmonės, pensijų fondai ir jų valdymo įmonės, prekiautojai
+reguliuojamos rinkos operatoriaus prekėmis, taip pat kitos įmonės, kurių veikla
+nėra licencijuojama ar prižiūrima ir kurių vienintelis tikslas yra investuoti į
+vertybinius popierius;
 2) valstybių
 centrinės ir regioninės valdžios institucijos, centriniai bankai, tarptautinės
 ir tarpvalstybinės organizacijos, įskaitant Tarptautinį valiutos fondą, Europos
@@ -299,9 +301,9 @@ visuotiniame akcininkų susirinkime, arba sužlugdyti sėkmingą oficialaus siū
 rezultatą. Kito asmens kontroliuojami asmenys, sutartinai veikiantys su tuo
 kitu asmeniu, taip pat laikomi sutartinai veikiančiais vienas su kitu. Laikoma,
 kad šio įstatymo 24 straipsnyje nustatytais atvejais asmenys veikia sutartinai.
-48. Valdymo
-įmonė –
-kaip tai apibrėžta Kolektyvinio investavimo subjektų įstatyme.
+48. Kolektyvinio
+investavimo subjekto valdymo įmonė (toliau – valdymo įmonė) – kaip
+tai apibrėžta Kolektyvinio investavimo subjektų įstatyme.
 49. Valstybė
 narė – Europos Sąjungos valstybė narė, taip pat Europos ekonominės erdvės
 valstybė.
@@ -329,11 +331,11 @@ prekybą reguliuojamoje rinkoje, arba
 jeigu jo išleisti vertybiniai popieriai yra siūlomi viešai. Laikoma, kad
 emitento vertybiniai popieriai siūlomi viešai, jeigu nuo 2002 m. sausio 1 d.
 emitentas į viešąją apyvartą išleido bent vieną vertybinių popierių emisiją ir
-jo visuotinis akcininkų susirinkimas per 6 mėnesius nuo šio įstatymo
-įsigaliojimo nusprendė toliau siūlyti vertybinius popierius viešai. Jeigu per 6
-mėnesius sprendimą ir toliau viešai siūlyti vertybinius popierius
-patvirtinantys dokumentai nepateikiami priežiūros institucijai, šis Lietuvos
-Respublikoje įsteigtas juridinis asmuo pagal šį įstatymą nebelaikomas emitentu.
+jo visuotinis akcininkų susirinkimas per 6 mėnesius nuo šio įstatymo įsigaliojimo
+nusprendė toliau siūlyti vertybinius popierius viešai. Jeigu per 6 mėnesius
+sprendimą ir toliau viešai siūlyti vertybinius popierius patvirtinantys
+dokumentai nepateikiami priežiūros institucijai, šis Lietuvos Respublikoje
+įsteigtas juridinis asmuo pagal šį įstatymą nebelaikomas emitentu.
 53. Vertybinių popierių emitento vadovas – įmonės stebėtojų tarybos narys, valdybos narys, vadovas.
 54. Vertybinių
 popierių rinka – vieta, kurioje vyksta organizuota prekyba vertybiniais
@@ -367,6 +369,7 @@ Straipsnio
 pakeitimai:
 [Nr. XI-1882](../../pakeitimai/2011/XI-1882.md), 2011-12-22, Žin.,
 2011, Nr. 163-7771 (2011-12-31)
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
 
 3 straipsnis. Įstatymo taikymas
 vertybiniams popieriams
@@ -374,11 +377,14 @@ vertybiniams popieriams
 popieriais šiame įstatyme yra laikomi perleidžiamieji vertybiniai popieriai,
 kaip jie  apibrėžti Finansinių priemonių rinkų įstatyme.
 2. Šio
-įstatymo antrasis skirsnis taip pat taikomas uždaro tipo kolektyvinio
+įstatymo antrasis skirsnis taip pat taikomas uždarojo tipo kolektyvinio
 investavimo subjektų investiciniams vienetams ar akcijoms. Šio įstatymo
-trečiasis skirsnis taip pat taikomas uždaro tipo kolektyvinio investavimo
+trečiasis skirsnis taip pat taikomas uždarojo tipo kolektyvinio investavimo
 subjektų investiciniams vienetams ar akcijoms, kuriomis leista prekiauti
 reguliuojamoje rinkoje.
+Straipsnio
+pakeitimai:
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
 
 ANTRASIS SKIRSNIS
 VERTYBINIŲ
@@ -399,13 +405,13 @@ Lietuvos Respublikoje įsteigtas juridinis asmuo, ketinantis leisti ar
 leidžiantis savo vertybinius popierius.
 2. Šiame
 skirsnyje nustatyti reikalavimai netaikomi:
-1) atviro tipo
-kolektyvinio investavimo subjektų leidžiamiems (išleistiems) vertybiniams
+1) atvirojo tipo
+kolektyvinio investavimo subjektų  leidžiamiems (išleistiems) vertybiniams
 popieriams;
 2) ne nuosavybės vertybiniams popieriams, kuriuos
 leidžia (išleido) valstybė narė, jos regioninės valdžios institucijos, Europos
-centrinis bankas, valstybių narių centriniai bankai, taip pat viešosios
-tarptautinės organizacijos, kurių narė yra bent viena valstybė narė;
+centrinis bankas, valstybių narių centriniai bankai, taip pat viešosios tarptautinės
+organizacijos, kurių narė yra bent viena valstybė narė;
 3) valstybių
 narių centrinių bankų akcijoms;
 4) vertybiniams
@@ -461,8 +467,10 @@ emitento, vertybinių popierių siūlytojo ar asmens, kuris kreipiasi dėl
 įtraukimo į prekybą reguliuojamoje rinkoje, pasirinkimu. Ta pačia tvarka
 taikoma ir ne eurais įvertintiems ne nuosavybės vertybiniams popieriams, jeigu
 šių vertybinių popierių vieno vieneto minimali nominalioji vertė ne mažesnė
-kaip
-1 000 eurų.
+kaip 1 000 eurų.
+Straipsnio
+pakeitimai:
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
 
 5 straipsnis. Pareiga paskelbti prospektą
 1. Vertybiniai
@@ -528,9 +536,9 @@ popieriai įtraukiami į prekybą reguliuojamoje rinkoje, kuri veikia Lietuvos
 Respublikoje, gali būti tik po to, kai asmuo, siekiantis vertybinius popierius
 įtraukti į prekybą reguliuojamoje rinkoje, šio skirsnio nustatyta tvarka
 paskelbia prospektą.
-6. Pareiga paskelbti
-prospektą netaikoma, kai į prekybą reguliuojamoje rinkoje įtraukiami tokie
-vertybiniai popieriai:
+6. Pareiga
+paskelbti prospektą netaikoma, kai į prekybą reguliuojamoje rinkoje įtraukiami
+tokie vertybiniai popieriai:
 1) akcijos,
 kurių skaičius per 12 mėnesių sudaro mažiau kaip 10 procentų į prekybą toje
 pačioje reguliuojamoje rinkoje įtrauktų tos pačios klasės akcijų skaičiaus;
@@ -618,8 +626,8 @@ analizuoti.
 2. Jeigu
 galutinė siūlymo kaina ir vertybinių popierių, kurie bus viešai siūlomi, kiekis
 negali būti nurodyti prospekte, tai:
-1) prospekte turi
-būti nurodyti kriterijai ir (arba) sąlygos, pagal kuriuos bus nustatomi
+1) prospekte
+turi būti nurodyti kriterijai ir (arba) sąlygos, pagal kuriuos bus nustatomi
 vertybinių popierių kiekis ir kaina arba maksimali kaina, arba
 2) investuotojas
 turi teisę, paprasta rašytine forma pateikdamas pareiškimą prospekte specialiai
@@ -641,17 +649,17 @@ vertybinių popierių siūlytoją, taip pat vertybinių popierių, dėl kurių
 rengiamas prospektas, suteikiamas teises, arba
 3) tokia
 informacija yra nereikšminga konkretaus siūlymo ar įtraukimo į prekybą
-reguliuojamoje rinkoje atveju ir negali turėti įtakos emitento, garanto ar
-vertybinių popierių siūlytojo finansinės padėties ir perspektyvų vertinimui.
+reguliuojamoje rinkoje atveju ir negali turėti įtakos emitento, garanto ar vertybinių
+popierių siūlytojo finansinės padėties ir perspektyvų vertinimui.
 4. Emitento,
 vertybinių popierių siūlytojo arba asmens, kuris kreipiasi dėl įtraukimo į
 prekybą reguliuojamoje rinkoje, pasirinkimu prospektą gali sudaryti vienas
 dokumentas arba keletas atskirų dokumentų. Prospekte, kurį sudaro vienas
 dokumentas, privalo būti glaustai ir suprantamai nurodomi pagrindiniai
-duomenys, apibūdinantys emitentą, kiekvieną garantą, vertybinių popierių charakteristikas
-ir su tuo susijusias rizikas. Prospekte, sudarytame iš atskirų dokumentų, turi
-būti registravimo dokumentas, vertybinių popierių raštas ir santraukos raštas.
-Informacija prospekte gali būti pateikiama nuorodų būdu.
+duomenys, apibūdinantys emitentą, kiekvieną garantą, vertybinių popierių
+charakteristikas ir su tuo susijusias rizikas. Prospekte, sudarytame iš atskirų
+dokumentų, turi būti registravimo dokumentas, vertybinių popierių raštas ir
+santraukos raštas. Informacija prospekte gali būti pateikiama nuorodų būdu.
 5. Prospektų, jų sudedamųjų dalių formą, turinį ir sudarymo
 tvarką nustato priežiūros institucija.
 
@@ -670,12 +678,11 @@ informacija atitinka tikrovę ir kad jokia svarbi informacija nėra praleista.
 2.
 Investuotojas, patyręs žalos dėl prospekte pateiktos neteisingos ar neišsamios
 informacijos, turi teisę Lietuvos Respublikos civilinio kodekso (toliau –
-Civilinis kodeksas) nustatyta tvarka iš atsakingų asmenų reikalauti žalos
-atlyginimo, tačiau šie asmenys neatsako civiline tvarka, jeigu investicinis
-sprendimas buvo priimtas vadovaujantis vien tik santraukoje (įskaitant ir
-santraukos vertimą) pateikta informacija, išskyrus atvejus, kai santrauka,
-skaitoma kartu su kitomis prospekto dalimis, yra klaidinanti, neteisinga arba
-prieštaringa.
+Civilinis kodeksas) nustatyta tvarka iš atsakingų asmenų reikalauti žalos atlyginimo,
+tačiau šie asmenys neatsako civiline tvarka, jeigu investicinis sprendimas buvo
+priimtas vadovaujantis vien tik santraukoje (įskaitant ir santraukos vertimą)
+pateikta informacija, išskyrus atvejus, kai santrauka, skaitoma kartu su
+kitomis prospekto dalimis, yra klaidinanti, neteisinga arba prieštaringa.
 3. Priežiūros
 institucija turi teisę reikalauti, kad emitentas, vertybinių popierių
 siūlytojas ar asmuo, kuris kreipiasi dėl prospekto patvirtinimo, kai emitento
@@ -737,9 +744,9 @@ pateiktų informaciją, būtiną investuotojų interesų apsaugai;
 2) reikalauti,
 kad emitentas, vertybinių popierių siūlytojas ar asmuo, kuris kreipiasi dėl
 vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje, taip pat jų
-kontroliuojami ar juos kontroliuojantys asmenys pateiktų priežiūros institucijai
-papildomą informaciją ir dokumentus, reikalingus sprendimui dėl prospekto
-patvirtinimo priimti;
+kontroliuojami ar juos kontroliuojantys asmenys pateiktų priežiūros
+institucijai papildomą informaciją ir dokumentus, reikalingus sprendimui dėl
+prospekto patvirtinimo priimti;
 3) reikalauti,
 kad emitento, vertybinių popierių siūlytojo ar asmens, kuris kreipiasi dėl
 vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje, vadovai ir
@@ -759,14 +766,13 @@ investuotojams.
 1) emitentas pateikė informaciją prospekte ne pagal šiame įstatyme
 ir kituose teisės aktuose nustatytas informacijos pateikimo taisykles;
 2) emitentas nepateikė priežiūros institucijos patvirtintose
-taisyklėse nustatytų dokumentų ar paaiškinimų arba paaiškėjo, kad jie yra
-neteisingi;
+taisyklėse nustatytų dokumentų ar paaiškinimų arba paaiškėjo, kad jie yra neteisingi;
 3) emitento vertybiniai popieriai viešai siūlomi nesilaikant
 Lietuvos Respublikos įstatymų ar priežiūros institucijos nutarimų.
 Straipsnio
 pakeitimai:
-[Nr. XI-1882](../../pakeitimai/2011/XI-1882.md), 2011-12-22, Žin.,
-2011, Nr. 163-7771 (2011-12-31)
+[Nr. XI-1882](../../pakeitimai/2011/XI-1882.md), 2011-12-22, Žin., 2011,
+Nr. 163-7771 (2011-12-31)
 
 9 straipsnis. Prospekto paskelbimas
 1. Emitentas,
@@ -774,9 +780,9 @@ vertybinių popierių siūlytojas ar asmuo, kuris kreipiasi dėl vertybinių
 popierių įtraukimo į prekybą reguliuojamoje rinkoje, patvirtintą prospektą
 pateikia priežiūros institucijai ir jį viešai paskelbia nedelsdamas, ne vėliau
 kaip iki vertybinių popierių viešo siūlymo pradžios ar įtraukimo į prekybą
-reguliuojamoje rinkoje. Emitentas, vertybinių popierių siūlytojas ar asmuo, kuris
-kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje,
-viešai paskelbę prospektą, turi jį iš karto šio įstatymo 28 straipsnio
+reguliuojamoje rinkoje. Emitentas, vertybinių popierių siūlytojas ar asmuo,
+kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje
+rinkoje, viešai paskelbę prospektą, turi jį iš karto šio įstatymo 28 straipsnio
 nustatyta tvarka įdėti į Centrinę reglamentuojamos informacijos bazę.
 2. Prospektas
 laikomas viešai paskelbtu, jeigu jis paskelbiamas:
@@ -856,8 +862,8 @@ straipsnis. Vertybinių popierių reklama
 1. Bet kokios
 rūšies reklama, susijusi su vertybinių popierių viešu siūlymu ar įtraukimu į
 prekybą reguliuojamoje rinkoje, galima tik laikantis šio straipsnio 2–6 dalyse
-nustatytų reikalavimų. Šio straipsnio 2–5 dalyse nustatytų reikalavimų privaloma
-laikytis tais atvejais, kai paskelbti prospektą privaloma.
+nustatytų reikalavimų. Šio straipsnio 2–5 dalyse nustatytų reikalavimų
+privaloma laikytis tais atvejais, kai paskelbti prospektą privaloma.
 2. Reklama turi
 būti aiškiai atpažįstama kaip reklama. Reklamoje turi būti patvirtinama, kad
 prospektas yra arba bus paskelbtas, ir nurodoma, kur investuotojai jį gali arba
@@ -870,8 +876,8 @@ bus paskelbtas vėliau).
 4. Žodine ar
 rašytine forma atskleista informacija, susijusi su viešu siūlymu ar vertybinių
 popierių įtraukimu į prekybą reguliuojamoje rinkoje, turi atitikti prospekte
-esančią informaciją, neatsižvelgiant į tai, ar informacija buvo paskelbta reklamos
-tikslais.
+esančią informaciją, neatsižvelgiant į tai, ar informacija buvo paskelbta
+reklamos tikslais.
 5. Kai emitentas
 arba vertybinių popierių siūlytojas teikia svarbią informaciją
 profesionaliesiems investuotojams ar specialioms investuotojų kategorijoms
@@ -905,10 +911,10 @@ dienas nuo prašymo gavimo, kai prašymas pateikiamas kartu su patvirtintu
 prospektu, arba ne vėliau kaip kitą darbo dieną po prospekto patvirtinimo, kai
 prašymas pateikiamas kartu su prospekto projektu, perduoda priimančiosios
 valstybės narės kompetentingai institucijai prospekto kopiją, taip pat jai ir
-Europos vertybinių popierių ir rinkų institucijai prospekto patvirtinimo pažymą,
-liudijančią, kad prospektas parengtas laikantis teisės aktų reikalavimų. Jeigu
-priimančiosios valstybės narės teisės aktuose nustatyta, kad turi būti
-pateikiamas prospekto santraukos vertimas, priežiūros institucija
+Europos vertybinių popierių ir rinkų institucijai prospekto patvirtinimo
+pažymą, liudijančią, kad prospektas parengtas laikantis teisės aktų
+reikalavimų. Jeigu priimančiosios valstybės narės teisės aktuose nustatyta, kad
+turi būti pateikiamas prospekto santraukos vertimas, priežiūros institucija
 priimančiosios valstybės narės kompetentingai institucijai papildomai perduoda
 emitento ar kito už prospekto parengimą atsakingo asmens parengtą prospekto
 santraukos vertimą, taip pat prospekto priedą, kai pagal šį įstatymą privaloma
@@ -951,18 +957,17 @@ arba jeigu paaiškėja, kad pritaikytos poveikio priemonės buvo nepakankamos,
 priežiūros institucija, prieš tai informavusi buveinės valstybės narės
 kompetentingą instituciją ir Europos vertybinių popierių ir rinkų instituciją,
 imasi visų būtinų priemonių investuotojų interesams apsaugoti. Priežiūros
-institucija nedelsdama informuoja Europos Komisiją ir Europos vertybinių popierių
-ir rinkų instituciją apie priemones, kurių buvo imtasi.
+institucija nedelsdama informuoja Europos Komisiją ir Europos vertybinių
+popierių ir rinkų instituciją apie priemones, kurių buvo imtasi.
 4. Priežiūros
 institucija savo interneto svetainėje skelbia pagal šį straipsnį gautų
 prospektų ir visų jų priedų patvirtinimo pažymų sąrašą, taip pat, jei taikoma,
-interneto nuorodą į šiuos dokumentus, paskelbtus buveinės valstybės narės
-kompetentingos institucijos, emitento arba reguliuojamos rinkos interneto
-svetainėje. Paskelbtas prospektų ir jų priedų patvirtinimo pažymų sąrašas
-nuolat atnaujinamas ir kiekvienas įrašas interneto svetainėje laikomas ne
-trumpiau kaip vienus metus.
-Straipsnio
-pakeitimai:
+interneto nuorodą į šiuos dokumentus, paskelbtus buveinės valstybės narės kompetentingos
+institucijos, emitento arba reguliuojamos rinkos interneto svetainėje.
+Paskelbtas prospektų ir jų priedų patvirtinimo pažymų sąrašas nuolat
+atnaujinamas ir kiekvienas įrašas interneto svetainėje laikomas ne trumpiau
+kaip vienus metus.
+Straipsnio pakeitimai:
 [Nr. XI-1882](../../pakeitimai/2011/XI-1882.md), 2011-12-22, Žin.,
 2011, Nr. 163-7771 (2011-12-31)
 
@@ -972,8 +977,8 @@ straipsnis. Ne valstybėse narėse įsteigti emitentai
 institucija turi teisę patvirtinti emitento, kurio buveinė yra ne valstybėje
 narėje, o buveinės valstybė narė pagal šio įstatymo 4 straipsnio 4 dalį yra
 Lietuvos Respublika, prospektą dėl vertybinių popierių viešo siūlymo ar
-įtraukimo į prekybą reguliuojamoje rinkoje, jeigu prospektas parengtas pagal
-valstybės, kurioje yra emitento buveinė, teisės aktų reikalavimus ir jeigu:
+įtraukimo į prekybą reguliuojamoje rinkoje, jeigu prospektas parengtas pagal valstybės,
+kurioje yra emitento buveinė, teisės aktų reikalavimus ir jeigu:
 1) prospektas
 parengtas pagal vertybinių popierių komisijų tarptautinių organizacijų
 patvirtintus tarptautinius standartus, įskaitant Tarptautinės vertybinių
@@ -981,11 +986,12 @@ popierių komisijų organizacijos (IOSCO) patvirtintus Atskleidimo standartus;
 2) pateikiamai
 informacijai keliami reikalavimai (įskaitant finansinio pobūdžio informaciją)
 atitinka šiame įstatyme keliamus reikalavimus.
-2. Jeigu vertybiniai
-popieriai, kuriuos išleido šio straipsnio 1 dalyje nurodytas emitentas, viešai
-siūlomi arba įtraukiami į prekybą reguliuojamoje rinkoje vienoje ar keliose
-valstybėse narėse arba vienoje ar keliose valstybėse narėse, išskyrus Lietuvos
-Respubliką, turi būti laikomasi šio įstatymo 12 ir 15 straipsnių reikalavimų.
+2. Jeigu
+vertybiniai popieriai, kuriuos išleido šio straipsnio 1 dalyje nurodytas
+emitentas, viešai siūlomi arba įtraukiami į prekybą reguliuojamoje rinkoje
+vienoje ar keliose valstybėse narėse arba vienoje ar keliose valstybėse narėse,
+išskyrus Lietuvos Respubliką, turi būti laikomasi šio įstatymo 12 ir 15 straipsnių
+reikalavimų.
 
 15 straipsnis. Prospekto kalba, kai
 emitento buveinės valstybė narė yra Lietuvos Respublika
@@ -1029,11 +1035,11 @@ papildomai turi būti parengta prospekto santrauka lietuvių kalba.
 
 16
 straipsnis. Pirminė vertybinių popierių apyvarta
-1. Pirminė vertybinių
-popierių apyvarta gali vykti, kai emitentas platina vertybinius popierius savo
-jėgomis ar pagal sutartis su tarpininkais. Platinti galima ir reguliuojamos
-rinkos operatoriaus ir (arba) atsiskaitymų sistemos techninėmis organizacinėmis
-priemonėmis pagal priežiūros institucijos patvirtintas taisykles.
+1. Pirminė
+vertybinių popierių apyvarta gali vykti, kai emitentas platina vertybinius
+popierius savo jėgomis ar pagal sutartis su tarpininkais. Platinti galima ir
+reguliuojamos rinkos operatoriaus ir (arba) atsiskaitymų sistemos techninėmis
+organizacinėmis priemonėmis pagal priežiūros institucijos patvirtintas taisykles.
 2. Pirminės
 vertybinių popierių apyvartos metu visiems asmenims, priklausantiems tai pačiai
 turinčių teisę įsigyti vertybinių popierių investuotojų grupei, turi būti
@@ -1041,10 +1047,10 @@ užtikrintos vienodos vertybinių popierių įsigijimo sąlygos. Kiekvienam
 investuotojui turi būti sudarytos sąlygos susipažinti su šiame skirsnyje
 nustatyta tvarka parengtu, patvirtintu ir paskelbtu prospektu.
 3. Prospekte
-nurodyta vertybinių popierių platinimo tvarka, apmokėjimo tvarka ir terminai
-platinimo metu gali būti pakeisti tik priežiūros institucijos išduotu leidimu.
-Tokiu atveju šio įstatymo 10 straipsnio 2 dalyje nustatyta tvarka turi būti
-patvirtintas ir paskelbtas prospekto priedas. Draudžiama keisti vertybinių
+nurodyta vertybinių popierių platinimo tvarka, apmokėjimo tvarka ir
+terminai platinimo metu gali būti pakeisti tik priežiūros institucijos išduotu
+leidimu. Tokiu atveju šio įstatymo 10 straipsnio 2 dalyje nustatyta tvarka turi
+būti patvirtintas ir paskelbtas prospekto priedas. Draudžiama keisti vertybinių
 popierių emisijos kainą, nominaliąją vertę, klasę ar rūšį.
 4. Visi pirminės
 vertybinių popierių apyvartos reikalavimai yra taikomi ir tuo atveju, kai
@@ -1072,13 +1078,12 @@ straipsnis. Informacijos apie esminius įvykius skelbimas
 1. Emitentas,
 kurio vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje Lietuvos
 Respublikoje, priežiūros institucijos nustatyta tvarka nedelsdamas turi
-pateikti reguliuojamos rinkos, kurioje prekiaujama jo išleistais vertybiniais
-popieriais, operatoriui, priežiūros institucijai ir šio įstatymo 28 straipsnio
-nustatyta tvarka viešai paskelbti, įdėti į Centrinę reglamentuojamos
-informacijos bazę, paskelbti savo interneto svetainėje informacinį pranešimą
-apie kiekvieną esminį įvykį, išskyrus šio straipsnio 2 dalyje numatytą atvejį.
-Informaciniame pranešime turi būti atskleistas esminio įvykio pobūdis ir
-trumpas turinys.
+pateikti reguliuojamos rinkos, kurioje prekiaujama jo išleistais vertybiniais popieriais,
+operatoriui, priežiūros institucijai ir šio įstatymo 28 straipsnio nustatyta
+tvarka viešai paskelbti, įdėti į Centrinę reglamentuojamos informacijos bazę,
+paskelbti savo interneto svetainėje informacinį pranešimą apie kiekvieną esminį
+įvykį, išskyrus šio straipsnio 2 dalyje numatytą atvejį. Informaciniame
+pranešime turi būti atskleistas esminio įvykio pobūdis ir trumpas turinys.
 2. Jeigu dėl šio
 straipsnio 1 dalyje nurodyto informacijos apie esminį įvykį paskelbimo
 emitentas gali patirti finansinės ar konkurencinės žalos, o informacijos
@@ -1149,11 +1154,13 @@ laikomi lygiaverčiais šiame skirsnyje nustatytiems reikalavimams. Tokiu atveju
 priežiūros institucija apie pritaikytą išimtį informuoja Europos vertybinių
 popierių ir rinkų instituciją.
 4.
-Šiame skirsnyje nustatyti reikalavimai netaikomi atviro tipo kolektyvinio
-investavimo subjektų leidžiamiems (išleistiems) vertybiniams popieriams.
-Straipsnio pakeitimai:
+Šiame skirsnyje nustatyti reikalavimai netaikomi atvirojo tipo kolektyvinio
+investavimo subjektų  leidžiamiems (išleistiems) vertybiniams popieriams.
+Straipsnio
+pakeitimai:
 [Nr. XI-1882](../../pakeitimai/2011/XI-1882.md), 2011-12-22, Žin.,
 2011, Nr. 163-7771 (2011-12-31)
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
 
 20
 straipsnis. Periodinės informacijos atskleidimas
@@ -1183,12 +1190,12 @@ ne mažesnė kaip 50 tūkstančių eurų;
 narė, jos regioninės valdžios institucijos, Europos centrinis bankas, valstybių
 narių centriniai bankai ir viešosios tarptautinės organizacijos, kurių narė yra
 bent viena valstybė narė.
-5. Šio straipsnio
-1 dalyje nustatytos pareigos parengti tarpinę informaciją neturi kredito
-įstaigos, kurių akcijomis neprekiaujama reguliuojamoje rinkoje ir kurios nuolat
-arba pakartotinai leidžia tik ne nuosavybės vertybinius popierius, jeigu šių
-vertybinių popierių bendra nominalioji vertė nesiekia 100 milijonų eurų ir
-nebuvo skelbtas prospektas.
+5. Šio
+straipsnio 1 dalyje nustatytos pareigos parengti tarpinę informaciją neturi
+kredito įstaigos, kurių akcijomis neprekiaujama reguliuojamoje rinkoje ir
+kurios nuolat arba pakartotinai leidžia tik ne nuosavybės vertybinius
+popierius, jeigu šių vertybinių popierių bendra nominalioji vertė nesiekia 100
+milijonų eurų ir nebuvo skelbtas prospektas.
 6. Už šio
 straipsnio 1 dalyje nurodytos periodinės informacijos teisingumą ir išsamumą
 yra atsakingas emitentas, emitento vadovas, valdymo ar priežiūros organai. Be
@@ -1220,10 +1227,10 @@ nurodyta verslo plėtros ir veiklos apžvalga, emitento ir įmonių grupės būk
 kartu su pagrindinių rizikų ir neapibrėžtumų, su kuriais susiduriama, aprašymu.
 Jeigu emitentas privalo sudaryti metines konsoliduotąsias finansines
 ataskaitas, į metinės informacijos sudėtį taip pat įeina patronuojančios įmonės
-audituotos metinės finansinės ataskaitos su pridėtu atsakingų asmenų patvirtinimu
-ir patronuojančios įmonės metinis pranešimas. Rengiant konsoliduotąjį metinį
-pranešimą, patronuojančios įmonės metinis pranešimas gali būti sujungtas su
-konsoliduotuoju metiniu pranešimu.
+audituotos metinės finansinės ataskaitos su pridėtu atsakingų asmenų
+patvirtinimu ir patronuojančios įmonės metinis pranešimas. Rengiant
+konsoliduotąjį metinį pranešimą, patronuojančios įmonės metinis pranešimas gali
+būti sujungtas su konsoliduotuoju metiniu pranešimu.
 3. Emitento,
 kurio išleisti vertybiniai popieriai yra įtraukti į prekybą reguliuojamoje
 rinkoje Lietuvos Respublikoje, metiniame pranešime turi būti nurodyta, kaip jis
@@ -1308,10 +1315,10 @@ Valstybėse narėse įsteigtų emitentų tarpinės finansinės ataskaitos ir tar
 konsoliduotosios finansinės ataskaitos turi būti sudarytos vadovaujantis
 valstybės narės, kurioje įsteigtas emitentas, nacionalinės teisės aktų
 reikalavimais. Ne valstybėse narėse įsteigtų emitentų tarpinės finansinės
-ataskaitos ir tarpinės konsoliduotosios finansinės ataskaitos turi būti sudarytos
-vadovaujantis tarptautiniais apskaitos standartais arba bendrai priimtais
-apskaitos principais. Tuo atveju, kai tarpinės finansinės ataskaitos ir
-tarpinės konsoliduotosios finansinės ataskaitos sudarytos vadovaujantis ne
+ataskaitos ir tarpinės konsoliduotosios finansinės ataskaitos turi būti
+sudarytos vadovaujantis tarptautiniais apskaitos standartais arba bendrai
+priimtais apskaitos principais. Tuo atveju, kai tarpinės finansinės ataskaitos
+ir tarpinės konsoliduotosios finansinės ataskaitos sudarytos vadovaujantis ne
 tarptautiniais apskaitos standartais, tarpines finansines ataskaitas ir
 tarpines konsoliduotąsias finansines ataskaitas turi sudaryti bent jau
 sutrumpintas balansas, sutrumpinta pelno (nuostolių) ataskaita ir aiškinamasis
@@ -1320,10 +1327,10 @@ raštas.
 institucija turi teisę detalizuoti šiame įstatyme ir kituose teisės aktuose
 nustatytus reikalavimus, taikomus emitentų tarpiniam ir konsoliduotajam
 tarpiniam pranešimui, nustatyti minimalų tarpinių finansinių ataskaitų ir
-tarpinių konsoliduotųjų finansinių ataskaitų, rengiamų vadovaujantis ne tarptautiniais
-apskaitos standartais, turinį, kitus reikalavimus, tikslinti šiame straipsnyje
-nurodytos informacijos viešo paskelbimo ir pateikimo priežiūros institucijai
-tvarką.
+tarpinių konsoliduotųjų finansinių ataskaitų, rengiamų vadovaujantis ne
+tarptautiniais apskaitos standartais, turinį, kitus reikalavimus, tikslinti
+šiame straipsnyje nurodytos informacijos viešo paskelbimo ir pateikimo
+priežiūros institucijai tvarką.
 
 23
 straipsnis. Pareiga pranešti apie akcijų paketo įsigijimą ar jo netekimą
@@ -1559,14 +1566,20 @@ informacijos kalba
 1. Jeigu
 vertybiniais popieriais leidžiama prekiauti reguliuojamoje rinkoje tik Lietuvos
 Respublikoje, kuri yra emitento buveinės valstybė narė, reglamentuojama
-informacija turi būti viešai paskelbta lietuvių ir anglų kalbomis. Jeigu
-emitento, kurio vertybiniais popieriais leidžiama prekiauti reguliuojamoje
-rinkoje tik Lietuvos Respublikoje, buveinės valstybė narė yra ne Lietuvos
-Respublika, reglamentuojama informacija emitento pasirinkimu turi būti viešai
-paskelbta lietuvių ir anglų kalbomis arba anglų kalba. Jeigu vertybiniai
-popieriai viešai siūlomi tik Lietuvos Respublikoje, reglamentuojama informacija
-turi būti viešai paskelbta lietuvių kalba.
-2. Jeigu
+informacija turi būti viešai paskelbta lietuvių ir anglų kalbomis.
+Reglamentuojamą informaciją skelbti tik anglų kalba gali pasirinkti:
+1)
+ne valstybėje narėje įsteigti emitentai, kurių vertybiniais popieriais
+leidžiama prekiauti reguliuojamoje rinkoje tik Lietuvos Respublikoje ir kurių
+buveinės valstybė narė yra Lietuvos Respublika;
+2)
+valstybėje narėje įsteigti emitentai, kurių vertybiniais popieriais leidžiama
+prekiauti reguliuojamoje rinkoje tik Lietuvos Respublikoje ir kurių buveinės
+valstybė narė yra ne Lietuvos Respublika.
+2.
+Jeigu vertybiniai popieriai viešai siūlomi tik Lietuvos Respublikoje,
+reglamentuojama informacija turi būti viešai paskelbta lietuvių kalba.
+3. Jeigu
 vertybiniai popieriai viešai siūlomi arba jais leidžiama prekiauti
 reguliuojamoje rinkoje Lietuvos Respublikoje, kuri yra emitento buveinės
 valstybė narė, ir vienoje ar keliose kitose valstybėse narėse, reglamentuojama
@@ -1581,36 +1594,39 @@ narių kompetentingoms institucijoms priimtina kalba arba anglų kalba bei
 buveinės valstybės narės kompetentingai institucijai priimtina kalba, jeigu
 vertybiniai popieriai viešai siūlomi arba jais leidžiama prekiauti
 reguliuojamoje rinkoje emitento buveinės valstybėje narėje.
-3. Jeigu
+4. Jeigu
 vertybiniai popieriai viešai siūlomi arba jais leidžiama prekiauti
 reguliuojamoje rinkoje vienoje ar keliose valstybėse narėse, išskyrus Lietuvos
 Respubliką, kuri yra emitento buveinės valstybė narė, reglamentuojama
 informacija emitento pasirinkimu turi būti viešai paskelbta priimančiųjų
 valstybių narių kompetentingoms institucijoms priimtina kalba arba anglų kalba.
-4. Jeigu
+5. Jeigu
 vertybiniais popieriais reguliuojamoje rinkoje leidžiama prekiauti be emitento
-sutikimo, šio straipsnio 1–3 dalyse nustatytų reikalavimų privalo laikytis
-asmuo, kuris kreipėsi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje
-rinkoje be emitento sutikimo ir tais vertybiniais popieriais buvo leista
-prekiauti.
-5. Emitento
+sutikimo, šio straipsnio 1–4 dalyse nustatytų reikalavimų privalo laikytis
+asmuo, kuris kreipėsi dėl vertybinių popierių įtraukimo į prekybą
+reguliuojamoje rinkoje be emitento sutikimo ir tais vertybiniais popieriais
+buvo leista prekiauti.
+6. Emitento
 akcininkai ir šio įstatymo 23 ir 24 straipsniuose nurodyti asmenys
 reglamentuojamą informaciją turi teisę pateikti tik anglų kalba.
-6. Jeigu vertybiniais popieriais, kurių vieno vieneto
+7. Jeigu vertybiniais popieriais, kurių vieno vieneto
 nominalioji vertė yra ne mažesnė kaip 50 tūkstančių eurų, leidžiama prekiauti
 reguliuojamoje rinkoje vienoje ar keliose valstybėse narėse, reglamentuojama
-informacija emitento arba asmens, kuris kreipėsi dėl vertybinių popierių įtraukimo
-į prekybą reguliuojamoje rinkoje be emitento sutikimo, pasirinkimu turi būti
-pateikta buveinės valstybės narės ir priimančiųjų valstybių narių
+informacija emitento arba asmens, kuris kreipėsi dėl vertybinių popierių
+įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, pasirinkimu
+turi būti pateikta buveinės valstybės narės ir priimančiųjų valstybių narių
 kompetentingoms institucijoms priimtina kalba arba anglų kalba.
+Straipsnio
+pakeitimai:
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
 
-28 straipsnis. Reglamentuojamos informacijos
-skelbimas ir saugojimas
+28 straipsnis. Reglamentuojamos
+informacijos skelbimas ir saugojimas
 1.
 Emitentas arba asmuo, kuris kreipėsi dėl vertybinių popierių įtraukimo į
 prekybą reguliuojamoje rinkoje be emitento sutikimo, privalo šio įstatymo
-nustatytais terminais ir priežiūros institucijos nustatyta tvarka viešai paskelbti
-reglamentuojamą informaciją.
+nustatytais terminais ir priežiūros institucijos nustatyta tvarka viešai
+paskelbti reglamentuojamą informaciją.
 2.
 Emitentas, kurio vertybiniais popieriais leista prekiauti reguliuojamoje
 rinkoje vienoje ar keliose valstybėse narėse, arba asmuo, kuris kreipėsi dėl
@@ -1641,9 +1657,9 @@ informacijos bazė atitiktų saugos, informacijos šaltinio tikrumo, laiko įra�
 ir galutiniams vartotojams patogios prieigos kokybės standartus,
 nediskriminacinę, neatlygintiną ir greitą prieigą prie saugomos informacijos.
 Šiuo tikslu reguliuojamos rinkos operatorius nustato ir su priežiūros
-institucija suderina detalią informacijos teikimo, saugojimo ir naudojimo
-tvarką ir užtikrina, kad šios tvarkos būtų laikomasi. Informacijos skelbimo ir saugojimo
-priežiūrą atlieka priežiūros institucija.
+institucija suderina detalią informacijos teikimo, saugojimo ir naudojimo tvarką
+ir užtikrina, kad šios tvarkos būtų laikomasi. Informacijos skelbimo ir
+saugojimo priežiūrą atlieka priežiūros institucija.
 
 KETVIRTASIS SKIRSNIS
 OFICIALUS SIŪLYMAS
@@ -1688,10 +1704,10 @@ valdymo organai privalo veikti atsižvelgdami į visos bendrovės interesus ir
 neatimti iš vertybinių popierių savininkų galimybės spręsti oficialaus siūlymo
 naudingumo klausimus;
 5) bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas,
-oficialaus siūlymo teikėjo ar kitų su oficialiu siūlymu susijusių bendrovių
-išleistiems vertybiniams popieriams neturi būti dirbtinai kuriamos rinkos, dėl
-kurių nenatūraliai didėtų ar mažėtų vertybinių popierių kainos ir būtų
-iškreiptas normalus rinkų veikimas;
+oficialaus siūlymo teikėjo ar kitų su oficialiu siūlymu susijusių bendrovių išleistiems
+vertybiniams popieriams neturi būti dirbtinai kuriamos rinkos, dėl kurių
+nenatūraliai didėtų ar mažėtų vertybinių popierių kainos ir būtų iškreiptas
+normalus rinkų veikimas;
 6) oficialaus siūlymo teikėjas oficialų siūlymą turi teikti tik
 įsitikinęs, kad galės visiškai atsiskaityti pinigais, ir tik tada, kai bus
 ėmęsis visų pagrįstų priemonių dėl atsiskaitymo įvykdymo bet kokiu kitu būdu;
@@ -1740,16 +1756,16 @@ dalyje nustatyto viešo paskelbimo apie ketinimą teikti privalomą oficialų
 siūlymą privalo pateikti priežiūros institucijai cirkuliarą, kuriame nurodoma
 pagrindinė informacija apie oficialų siūlymą. Cirkuliarus tvirtina priežiūros
 institucija.
-6. Savarankiškai veikiantis asmuo ar sutartinai veikiantys asmenys,
-peržengę šio straipsnio 1 dalyje nurodytą balsų ribą, netenka visų balsų
-bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas, visuotiniame
+6. Savarankiškai veikiantis asmuo ar sutartinai veikiantys
+asmenys, peržengę šio straipsnio 1 dalyje nurodytą balsų ribą, netenka visų
+balsų bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas, visuotiniame
 akcininkų susirinkime. Balsavimo teisė vėl įgyjama tą dieną, kai:
 1) priežiūros institucija patvirtina privalomo oficialaus siūlymo
 cirkuliarą arba
 2) perleidžiamos akcijos, viršijančios 1/3 balsų ribą, ir šio
-straipsnio 3 dalyje nurodytu būdu ir nurodytiems subjektams pateikiama
-informacija apie šią ribą viršijančių akcijų perleidimo faktą ar kai dėl kitų
-priežasčių turimas balsų kiekis sumažėja ir neviršija 1/3 balsų ribos.
+straipsnio 3 dalyje nurodytu būdu ir nurodytiems subjektams pateikiama informacija
+apie šią ribą viršijančių akcijų perleidimo faktą ar kai dėl kitų priežasčių
+turimas balsų kiekis sumažėja ir neviršija 1/3 balsų ribos.
 7. Asmuo,
 nusprendęs teikti savanorišką oficialų siūlymą, privalo nedelsdamas apie tai
 viešai paskelbti bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas,
@@ -1849,8 +1865,8 @@ vertybiniais popieriais nebuvo prekiaujama nei reguliuojamoje rinkoje, nei
 daugiašalėje prekybos sistemoje, privalomo oficialaus
 siūlymo būdu superkamų vertybinių popierių kaina nustatoma atsižvelgiant į
 turto vertintojo ne mažiau kaip dviem požiūriais nustatytą vertybinių popierių
-vertę. Oficialaus siūlymo teikėjo pasirinktą turto vertintoją tvirtina
-priežiūros institucija. Priežiūros institucija turi teisę nepatvirtinti turto vertintojo,
+vertę. Oficialaus siūlymo teikėjo pasirinktą turto vertintoją tvirtina priežiūros
+institucija. Priežiūros institucija turi teisę nepatvirtinti turto vertintojo,
 jeigu jis yra susijęs su oficialaus siūlymo teikėju ar kitais asmenimis,
 turinčiais turtinių interesų dėl bendrovės, dėl kurios akcijų teikiamas
 oficialus siūlymas, vertybinių popierių.
@@ -1897,9 +1913,9 @@ kainą negu privalomo oficialaus siūlymo kaina, jis privalo sumokėti kainų
 skirtumą į privalomą oficialų siūlymą atsiliepusiems asmenims.
 7. Bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas,
 akcininkas turi teisę kreiptis į teismą dėl šio straipsnio nustatyta tvarka
-nustatytos privalomo oficialaus siūlymo kainos atitikties teisingumo
-reikalavimams. Tokiu atveju mutatis mutandis taikomi Civilinio kodekso
-2.118, 2.119 ir 2.127–2.130 straipsniai.
+nustatytos privalomo oficialaus siūlymo kainos atitikties teisingumo reikalavimams.
+Tokiu atveju mutatis mutandis taikomi Civilinio kodekso 2.118, 2.119 ir
+2.127–2.130 straipsniai.
 8.
 Šio straipsnio reikalavimai dėl privalomo oficialaus siūlymo kainos nustatymo mutatis
 mutandis taikomi bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas
@@ -1941,13 +1957,13 @@ akcijų teikiamas oficialus siūlymas, interneto svetainėje.
 valdymo ar priežiūros organams draudžiama atlikti veiksmus, kurie labai
 pablogintų šios bendrovės finansinę būklę ar kitaip kliudytų įgyvendinti
 oficialų siūlymą.
-5. Šio straipsnio 4 dalyje nustatytas draudimas kliudyti
-įgyvendinti oficialų siūlymą netaikomas, jeigu tokiems veiksmams pritaria
-bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas ir kuri įsteigta
-Lietuvos Respublikoje, visuotinis akcininkų susirinkimas. Bendrovės, dėl kurios
-akcijų teikiamas oficialus siūlymas, valdymo ar priežiūros organas, prieš
-imdamasis veiksmų, kurie gali sužlugdyti sėkmingą oficialaus siūlymo rezultatą,
-išskyrus alternatyvių siūlymų ieškojimą, taip pat prieš išleisdamas vertybinius
+5. Šio straipsnio 4 dalyje nustatytas draudimas kliudyti įgyvendinti
+oficialų siūlymą netaikomas, jeigu tokiems veiksmams pritaria bendrovės, dėl
+kurios akcijų teikiamas oficialus siūlymas ir kuri įsteigta Lietuvos
+Respublikoje, visuotinis akcininkų susirinkimas. Bendrovės, dėl kurios akcijų
+teikiamas oficialus siūlymas, valdymo ar priežiūros organas, prieš imdamasis
+veiksmų, kurie gali sužlugdyti sėkmingą oficialaus siūlymo rezultatą, išskyrus
+alternatyvių siūlymų ieškojimą, taip pat prieš išleisdamas vertybinius
 popierius, dėl kurių atsirastų ilgalaikė kliūtis oficialaus siūlymo teikėjui
 įgyti daugiau kaip 1/3 balsų bendrovės, dėl kurios akcijų teikiamas oficialus
 siūlymas, visuotiniame akcininkų susirinkime, privalo gauti išankstinį
@@ -1956,8 +1972,8 @@ visuotinio akcininkų susirinkimo pritarimą.
 akcininkų susirinkimo pritarimas turi būti gautas dėl valdymo ar priežiūros
 organų veiksmų, atliekamų nuo šio įstatymo 31 straipsnio 3 dalyje nurodyto
 viešo pranešimo apie 1/3 balsų ribos peržengimą arba šio įstatymo 31 straipsnio
-7 dalyje nurodyto pranešimo apie ketinimą teikti savanorišką oficialų siūlymą iki
-oficialaus siūlymo galiojimo pabaigos.
+7 dalyje nurodyto pranešimo apie ketinimą teikti savanorišką oficialų siūlymą
+iki oficialaus siūlymo galiojimo pabaigos.
 7. Kai bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas,
 valdymo ar priežiūros organų sprendimai, priimti iki šio straipsnio 6 dalyje
 nustatyto laikotarpio, nėra nei visiškai, nei iš dalies įvykdyti, visuotinis
@@ -2013,10 +2029,10 @@ pardavimas ir pirkimas
 1. Nuosavybės vertybinių popierių emitento akcininkas,
 veikdamas savarankiškai ar kartu su kitais sutartinai veikiančiais asmenimis,
 įsigijęs akcijų, sudarančių ne mažiau kaip 95 procentus balsavimo teises
-suteikiančio kapitalo ir ne mažiau kaip 95 procentus visų balsų emitento
-visuotiniame akcininkų susirinkime, turi teisę reikalauti, kad visi kiti
-emitento akcininkai parduotų jiems priklausančias balso teisę suteikiančias
-akcijas, ir šie privalo jas parduoti šio įstatymo nustatyta tvarka.
+suteikiančio kapitalo ir ne mažiau kaip 95 procentus visų balsų emitento visuotiniame
+akcininkų susirinkime, turi teisę reikalauti, kad visi kiti emitento akcininkai
+parduotų jiems priklausančias balso teisę suteikiančias akcijas, ir šie privalo
+jas parduoti šio įstatymo nustatyta tvarka.
 2. Akcininko, veikiančio savarankiškai ar kartu su kitais
 sutartinai veikiančiais asmenimis, balsai skaičiuojami pagal šio įstatymo 24
 straipsnį. Jeigu emitentas yra išleidęs skirtingų klasių akcijų, balsai
@@ -2061,10 +2077,9 @@ galutinės kainos suderinimo dienos.
 sutartinai veikiančiais asmenimis, siekdamas išpirkti visas emitento akcijas,
 privalo pateikti emitentui pranešimą apie akcijų išpirkimą. Šiame pranešime
 turi būti nurodyta:
-1) duomenys apie akcijas išperkantį akcininką, veikiantį
-savarankiškai ar kartu su kitais sutartinai veikiančiais asmenimis (fizinio asmens
-vardas, pavardė, gyvenamoji vieta; juridinio asmens pavadinimas, buveinės
-adresas);
+1) duomenys apie akcijas išperkantį akcininką, veikiantį savarankiškai
+ar kartu su kitais sutartinai veikiančiais asmenimis (fizinio asmens vardas,
+pavardė, gyvenamoji vieta; juridinio asmens pavadinimas, buveinės adresas);
 2) akcijas išperkančio akcininko, veikiančio savarankiškai ar
 kartu su kitais sutartinai veikiančiais asmenimis, turimų akcijų kiekis pagal
 klases ir jų suteikiami balsai;
@@ -2080,8 +2095,8 @@ pridedami dokumentai, pagrindžiantys akcijų kainos nustatymą:
 1) šio straipsnio 4 dalies 1 ir 2 punktuose nurodytais atvejais –
 cirkuliaras ir oficialaus siūlymo įgyvendinimo ataskaita;
 2) šio straipsnio 4 dalies 3 punkte nurodytu atveju – kiti
-dokumentai, pagrindžiantys nustatytą akcijų kainą pagal pasirinktą jos
-nustatymo būdą.
+dokumentai, pagrindžiantys nustatytą akcijų kainą pagal pasirinktą jos nustatymo
+būdą.
 8.
 Gavęs akcijas išperkančio akcininko, veikiančio savarankiškai ar kartu su
 kitais sutartinai veikiančiais asmenimis, pranešimą, emitentas privalo ne
@@ -2106,15 +2121,15 @@ straipsnio 7 dalį.
 9. Per
 90 dienų nuo šio straipsnio 8 dalyje reikalaujamo viešo paskelbimo įstatuose
 nurodytame šaltinyje visi akcininkai turi parduoti savo akcijas pranešime apie
-akcijų išpirkimą nurodytam akcininkui, veikiančiam savarankiškai ar kartu su
-kitais sutartinai veikiančiais asmenimis, arba užginčyti šiame pranešime nurodytą
-už akcijas siūlomą kainą šio straipsnio 13 dalyje nustatyta tvarka.
+akcijų išpirkimą nurodytam akcininkui, veikiančiam savarankiškai ar kartu su kitais
+sutartinai veikiančiais asmenimis, arba užginčyti šiame pranešime nurodytą už
+akcijas siūlomą kainą šio straipsnio 13 dalyje nustatyta tvarka.
 10. Jeigu akcininkas per šiame straipsnyje nustatytą terminą
 akcijų nepardavė, laikoma, kad paskutinę šio straipsnio 9 dalyje nustatyto
 termino dieną akcijas išperkantis akcininkas įgijo teisę ne vėliau kaip per 30
 dienų kreiptis į teismą ir pateikti dokumentus, įrodančius, kad akcijų
-nepardavusiam akcininkui atliktas mokėjimas į depozitinę sąskaitą Civilinio
-kodekso 6.56 straipsnyje nustatyta tvarka ar kitu būdu, ir reikalauti įpareigoti
+nepardavusiam akcininkui atliktas mokėjimas į depozitinę sąskaitą Civilinio kodekso
+6.56 straipsnyje nustatyta tvarka ar kitu būdu, ir reikalauti įpareigoti
 sąskaitų tvarkytojus padaryti įrašus vertybinių popierių sąskaitose apie akcijų
 nuosavybės teisės perėjimą akcijas superkančiam akcininkui. Teismo sprendimas
 padaryti įrašus vertybinių popierių sąskaitose laikomas teisėtu pagrindu,
@@ -2152,7 +2167,8 @@ kad akcininkas, kuris, veikdamas savarankiškai ar kartu su kitais sutartinai
 veikiančiais asmenimis, įsigijo akcijų, sudarančių ne mažiau kaip 95 procentus
 balsavimo teises suteikiančio kapitalo ir ne mažiau kaip 95 procentus visų
 balsų emitento visuotiniame akcininkų susirinkime, nupirktų jam priklausančias
-akcijas, mutatis mutandis taikomos šio straipsnio 2–10, 12, 13 dalių nuostatos.
+akcijas, mutatis mutandis taikomos šio straipsnio 2–10, 12, 13 dalių
+nuostatos.
 16. Jeigu akcininkas per šio straipsnio 9 dalyje nustatytą terminą
 neįvykdo prievolės privalomai nupirkti akcijas ir neužginčija akcijų kainos,
 jis privalo sumokėti 10 procentų metinių palūkanų nuo sumos, kurios mokėjimo
@@ -2168,10 +2184,10 @@ suteikiamų balsų dauguma. Priėmus sprendimą išbraukti emitento akcijas iš
 prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje, turi būti
 pateiktas ir įgyvendintas oficialus siūlymas supirkti emitento akcijas,
 įtrauktas į prekybą Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje.
-2. Tais atvejais, kai sprendimas išbraukti emitento akcijas iš
-prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje priimamas ne
-emitento iniciatyva, pareigos teikti oficialų siūlymą nėra. Reguliuojamos
-rinkos operatorius turi teisę išbraukti emitento akcijas iš prekybos Lietuvos
+2. Tais atvejais, kai sprendimas išbraukti emitento akcijas iš prekybos
+Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje priimamas ne emitento
+iniciatyva, pareigos teikti oficialų siūlymą nėra. Reguliuojamos rinkos
+operatorius turi teisę išbraukti emitento akcijas iš prekybos Lietuvos
 Respublikoje veikiančioje reguliuojamoje rinkoje, kai tolesnis emitento akcijų
 buvimas Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje kelia grėsmę
 investuotojų interesams ar tinkamam vertybinių popierių rinkos veikimui.
@@ -2188,17 +2204,17 @@ nebalsavę.
 4.
 Privalomo oficialaus siūlymo kaina turi būti ne mažesnė už vidutinę svertinę
 emitento akcijų rinkos kainą reguliuojamoje rinkoje ir daugiašalėje prekybos
-sistemoje per 6 mėnesius iki viešo paskelbimo apie ketinimą išbraukti emitento
-akcijas iš prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje
-dienos. Jeigu emitento akcininkas, veikdamas savarankiškai ar kartu su kitais
-sutartinai veikiančiais asmenimis, ne anksčiau kaip prieš 3 mėnesius iki
+sistemoje per 6 mėnesius iki viešo paskelbimo apie ketinimą išbraukti
+emitento akcijas iš prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje
+rinkoje dienos. Jeigu emitento akcininkas, veikdamas savarankiškai ar kartu su
+kitais sutartinai veikiančiais asmenimis, ne anksčiau kaip prieš 3 mėnesius iki
 visuotinio akcininkų susirinkimo sprendimo išbraukti emitento akcijas iš
 prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje teikė ir
 įgyvendino privalomą oficialų siūlymą, kaina nustatoma tokia, kokia buvo mokama
 jam įsigyjant akcijas šiuo būdu.
-5. Emitento valdymo organas ne vėliau kaip prieš 30 dienų iki
-visuotinio akcininkų susirinkimo, kuriame numatoma svarstyti klausimą dėl
-akcijų išbraukimo iš prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje
+5. Emitento valdymo organas ne vėliau kaip prieš 21 dieną iki visuotinio
+akcininkų susirinkimo, kuriame numatoma svarstyti klausimą dėl akcijų
+išbraukimo iš prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje
 rinkoje, privalo parengti ir viešai paskelbti pranešimą apie ketinimą išbraukti
 akcijas iš prekybos Lietuvos Respublikoje veikiančioje reguliuojamoje rinkoje.
 Šiame pranešime turi būti nurodyta:
@@ -2214,6 +2230,9 @@ teisėms ir interesams apsaugoti;
 pateikti priežiūros institucijai ir Lietuvos Respublikos reguliuojamos rinkos
 operatoriui ir paskelbti emitento įstatuose nurodytame šaltinyje, kuriame
 skelbiami vieši pranešimai.
+Straipsnio
+pakeitimai:
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
 
 39 straipsnis. Priežiūros institucijos
 kompetencija
@@ -2243,10 +2262,10 @@ priežiūros institucijai.
 2. Bendrovė savo sprendimus, priimtus šio straipsnio 1 dalies 5
 punkte nurodytu atveju, turi viešai paskelbti įstatuose
 nurodytame šaltinyje. Pirmą prekybos dieną bendrovė
-apie savo sprendimą, priimtą šio straipsnio 1 dalies 5 punkte nurodytu atveju,
-privalo pranešti priežiūros institucijai, reguliuojamos rinkos operatoriui,
-taip pat kitų valstybių narių kompetentingoms institucijoms ir reguliuojamų
-rinkų operatoriams.
+apie savo sprendimą, priimtą šio straipsnio 1 dalies 5 punkte nurodytu atveju, privalo
+pranešti priežiūros institucijai, reguliuojamos rinkos operatoriui, taip pat
+kitų valstybių narių kompetentingoms institucijoms ir reguliuojamų rinkų
+operatoriams.
 3. Priežiūros institucija bendradarbiauja su kitų valstybių narių
 kompetentingomis institucijomis ir turi teisę teikti joms visą reikiamą
 informaciją, ypač tą, kuri būtina šio straipsnio 1 dalies 3, 4, 5 punktų
@@ -2264,10 +2283,10 @@ darbuotojams, su bendrovių teise, ypač su balsavimo teisių, kurias įgijus tu
 būti teikiamas oficialus siūlymas, procentinės dalies, pareigos pateikti
 oficialų siūlymą išimtimis, taip pat su sąlygomis, kurioms esant bendrovės, dėl
 kurios akcijų teikiamas oficialus siūlymas, valdymo organai gali imtis
-priemonių oficialaus siūlymo įgyvendinimo procedūrai sukliudyti, taikoma tos
-valstybės narės, kurioje bendrovė, dėl kurios akcijų teikiamas oficialus
-siūlymas, buvo įsteigta, teisė ir šiuos klausimus prižiūri atitinkama tos
-valstybės narės kompetentinga institucija.
+priemonių oficialaus siūlymo įgyvendinimo procedūrai sukliudyti, taikoma tos valstybės
+narės, kurioje bendrovė, dėl kurios akcijų teikiamas oficialus siūlymas, buvo
+įsteigta, teisė ir šiuos klausimus prižiūri atitinkama tos valstybės narės
+kompetentinga institucija.
 
 PENKTASIS SKIRSNIS
 ĮSTATYMO
@@ -2316,20 +2335,19 @@ pažeidusiems šį įstatymą ir priežiūros institucijos nutarimus;
 narių kompetentingomis ir užsienio priežiūros institucijomis, keičiasi su jomis
 priežiūrai reikalinga informacija;
 9) pagal Reglamentą (ES) Nr. 1095/2010 bendradarbiauja
-su Europos vertybinių popierių ir rinkų institucija ir nedelsdama teikia jai visą
-jos užduotims vykdyti būtiną informaciją;
+su Europos vertybinių popierių ir rinkų institucija ir nedelsdama teikia jai
+visą jos užduotims vykdyti būtiną informaciją;
 10) atlieka kitas šiame ir
 kituose Lietuvos Respublikos įstatymuose nustatytas funkcijas.
 2. Priežiūros institucija, įgyvendindama jai pavestas funkcijas, turi teisę:
 1)
-reikalauti, kad asmenys paskelbtų šio įstatymo reikalaujamą paskelbti
-informaciją, pateiktų susijusius dokumentus. Jeigu asmenys vengia paskelbti
-informaciją, priežiūros institucija turi teisę pati viešai paskelbti tokią
-informaciją;
+reikalauti, kad asmenys paskelbtų šio įstatymo reikalaujamą paskelbti informaciją,
+pateiktų susijusius dokumentus. Jeigu asmenys vengia paskelbti informaciją,
+priežiūros institucija turi teisę pati viešai paskelbti tokią informaciją;
 2)
 reikalauti
-iš asmenų pateikti bet kokią kitą jų turimą informaciją, o prireikus asmenis
-iškviesti ir reikalauti pateikti paaiškinimus;
+iš asmenų pateikti bet kokią kitą jų turimą informaciją, o prireikus asmenis iškviesti
+ir reikalauti pateikti paaiškinimus;
 3)
 reikalauti,
 kad emitentų auditoriai pateiktų informaciją, reikalingą priežiūros
@@ -2398,13 +2416,13 @@ perduoti konfidencialią informaciją Finansinių priemonių rinkų įstatymo 76
 šio įstatymo nustatytas funkcijas.
 3. Šio straipsnio 1 dalies
 nuostatos nekliudo priežiūros institucijai perduoti konfidencialią informaciją
-Europos vertybinių popierių ir rinkų institucijai arba Europos sisteminės
-rizikos valdybai, atsižvelgiant į apribojimus,
-susijusius su konkrečios įmonės informacija ir poveikiu trečiosioms šalims,
-kaip atitinkamai numatyta Reglamente (ES) Nr. 1095/2010 ir 2010 m.
-lapkričio 24 d. Europos Parlamento ir Tarybos reglamente (ES)
-Nr. 1092/2010 dėl Europos Sąjungos finansų sistemos makrolygio rizikos
-ribojimo priežiūros ir Europos sisteminės rizikos valdybos įsteigimo.
+Europos vertybinių popierių ir rinkų institucijai arba Europos sisteminės rizikos
+valdybai, atsižvelgiant į apribojimus, susijusius su
+konkrečios įmonės informacija ir poveikiu trečiosioms šalims, kaip atitinkamai
+numatyta Reglamente (ES) Nr. 1095/2010 ir 2010 m. lapkričio 24 d. Europos
+Parlamento ir Tarybos reglamente (ES) Nr. 1092/2010 dėl Europos Sąjungos
+finansų sistemos makrolygio rizikos ribojimo priežiūros ir Europos sisteminės
+rizikos valdybos įsteigimo.
 Straipsnio
 pakeitimai:
 [Nr. XI-1882](../../pakeitimai/2011/XI-1882.md), 2011-12-22, Žin.,
@@ -2413,8 +2431,7 @@ pakeitimai:
 44
 straipsnis. Atsargumo priemonės, kurių gali imtis priežiūros institucija dėl
 emitento, kurio buveinės valstybė narė yra ne Lietuvos Respublika, tačiau jo
-vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje Lietuvos
-Respublikoje
+vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje Lietuvos Respublikoje
 1. Priežiūros institucija,
 turėdama pagrindą įtarti, kad emitentas, kurio buveinės valstybė narė pagal šio
 įstatymo 19 straipsnio 2 dalį yra ne Lietuvos Respublika, tačiau jo
@@ -2452,10 +2469,9 @@ institucija gali pasitelkti policijos pareigūnus.
 46
 straipsnis. Atsakomybė už šio įstatymo pažeidimus
 1. Priežiūros
-institucija asmenims, pažeidusiems šį įstatymą ar šio įstatymo pagrindu
-priimtus priežiūros institucijos nutarimus ir nevykdantiems priežiūros
-institucijos duotų nurodymų ar įpareigojimų, gali taikyti šias poveikio
-priemones:
+institucija asmenims, pažeidusiems šį įstatymą ar šio įstatymo pagrindu priimtus
+priežiūros institucijos nutarimus ir nevykdantiems priežiūros institucijos
+duotų nurodymų ar įpareigojimų, gali taikyti šias poveikio priemones:
 1)      įspėti
 dėl veiklos trūkumų ir pažeidimų bei nustatyti jų pašalinimo terminus;
 2)      skirti
@@ -2479,8 +2495,8 @@ reguliuojamoje rinkoje yra uždrausti arba sustabdyti, – iki viešai siūlytų
 prekybą reguliuojamoje rinkoje įtrauktų vertybinių popierių bendros
 nominaliosios vertės dydžio;
 2) asmenims,
-atsakingiems už prospekte pateiktos informacijos teisingumą ir išsamumą,
-prospekte pateikusiems ne visą, neišsamią ar klaidinančią informaciją ir taip
+atsakingiems už prospekte pateiktos informacijos teisingumą ir išsamumą, prospekte
+pateikusiems ne visą, neišsamią ar klaidinančią informaciją ir taip
 nesilaikantiems šio įstatymo 6 straipsnyje nustatytų reikalavimų, – iki 100
 tūkstančių litų;
 3) asmenims,
@@ -2504,13 +2520,24 @@ straipsniuose nustatytų reikalavimų, – iki 100 tūkstančių litų;
 nesilaikantiems šio įstatymo 10, 15, 25, 26, 27 straipsniuose nustatytų
 reikalavimų, – iki 50 tūkstančių litų;
 8) asmenims,
-nevykdantiems priežiūros institucijos nurodymų, neteikiantiems priežiūros
-institucijai šiame ir kituose įstatymuose nurodytos informacijos arba
-trukdantiems priežiūros institucijai ar jos įgaliotiems asmenims atlikti
-tyrimus ar patikrinimus, – iki 100 tūkstančių litų;
+nevykdantiems priežiūros institucijos nurodymų, neteikiantiems priežiūros institucijai
+šiame ir kituose įstatymuose nurodytos informacijos arba trukdantiems
+priežiūros institucijai ar jos įgaliotiems asmenims atlikti tyrimus ar
+patikrinimus, – iki 100 tūkstančių litų;
 9) asmenims,
 nesilaikantiems kitų šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose
 nustatytų reikalavimų, – iki 100 tūkstančių litų.
+
+471 straipsnis. Priežiūros institucijos
+sprendimų vykdymo tvarka
+1. Piniginės baudos į valstybės
+biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo dienos, kai asmuo gavo
+priežiūros institucijos sprendimą skirti baudą.
+2. Savanoriškai
+neįvykdytas priežiūros institucijos sprendimas vykdomas Civilinio proceso
+kodekso nustatyta tvarka.
+Papildyta straipsniu:
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
 
 ŠEŠTASIS SKIRSNIS
 BAIGIAMOSIOS
@@ -2549,15 +2576,15 @@ dalyvaujančių akcininkų akcijų suteikiamų balsų, nusprendė nebesiūlyti a
 viešai. Tokiu atveju bendrovėje turi būti pateiktas ir įgyvendintas oficialus
 siūlymas supirkti bendrovės akcijas. Šiam oficialiam siūlymui taikomos
 privalomus oficialius siūlymus reglamentuojančios šio įstatymo nuostatos.
-Oficialų siūlymą teikia akcininkai, kurie balsavo už sprendimą nebesiūlyti akcijų
-viešai. Šią prievolę už kitus akcininkus turi teisę įvykdyti vienas ar keli
-akcininkai. Oficialaus siūlymo metu parduoti akcijas turi teisę akcininkai,
-sprendimo priėmimo metu balsavę „prieš“ ar nebalsavę. Jeigu emitento akcijos
-buvo įtrauktos į prekybą reguliuojamoje rinkoje Lietuvos Respublikoje ir
-visuotinis akcininkų susirinkimas sprendimą nebesiūlyti akcijų viešai priėmė
-kartu su sprendimu išbraukti akcijas iš prekybos reguliuojamoje rinkoje,
-pakanka vieną kartą pateikti ir įgyvendinti oficialų siūlymą šio įstatymo 38
-straipsnyje nustatyta tvarka.
+Oficialų siūlymą teikia akcininkai, kurie balsavo už sprendimą nebesiūlyti
+akcijų viešai. Šią prievolę už kitus akcininkus turi teisę įvykdyti vienas ar
+keli akcininkai. Oficialaus siūlymo metu parduoti akcijas turi teisę
+akcininkai, sprendimo priėmimo metu balsavę „prieš“ ar nebalsavę. Jeigu
+emitento akcijos buvo įtrauktos į prekybą reguliuojamoje rinkoje Lietuvos
+Respublikoje ir visuotinis akcininkų susirinkimas sprendimą nebesiūlyti akcijų
+viešai priėmė kartu su sprendimu išbraukti akcijas iš prekybos reguliuojamoje
+rinkoje, pakanka vieną kartą pateikti ir įgyvendinti oficialų siūlymą šio
+įstatymo 38 straipsnyje nustatyta tvarka.
 5. Sprendimą
 nebelaikyti Lietuvos Respublikoje įsteigto juridinio asmens emitentu priima
 priežiūros institucija. Emitento statuso norintis atsisakyti juridinis asmuo
@@ -2629,8 +2656,6 @@ pakeitimai:
 [Nr. XI-1882](../../pakeitimai/2011/XI-1882.md), 2011-12-22, Žin.,
 2011, Nr. 163-7771 (2011-12-31)
 
-________________
-
 Pakeitimai:
 
 1.
@@ -2699,10 +2724,18 @@ VERTYBINIŲ POPIERIŲ
 Šis įstatymas įsigalioja
 2012 m. sausio 1 d.
 
+6.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-2123](../../pakeitimai/2012/XI-2123.md), 2012-06-26, Žin., 2012, Nr. 77-3978 (2012-07-01)
+VERTYBINIŲ POPIERIŲ ĮSTATYMO 2, 3,
+4, 19, 27, 38 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 47(1)
+STRAIPSNIU ĮSTATYMAS
+
 ***
 Pabaiga ***
 
-Redagavo:
-Aušrinė Trapinskienė (2012-01-16)
+Redagavo
+Aušra Bodin (2012-07-03)
 
-ausrine.trapinskiene@lrs.lt
+aubodi@lrs.lt
