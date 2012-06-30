@@ -488,7 +488,9 @@ Elektros energetikos sektorių sudaro elektros energijos vartotojai, gamintojai,
 
 1) tinklų operatoriui patvirtinus gamintojo elektros įrenginių prijungimo prie perdavimo ar skirstomųjų tinklų galimybę arba pareiškėjui pateikus dokumentus, pagrindžiančius planuojamą prisijungimą prie veikiančios tiesioginės linijos, ar kartu pateikiant prašymą leidimui tiesti tiesioginę liniją gauti;
 
-2) nuosavybės teise turintiems ar kitais teisėtais pagrindais valdantiems žemės sklypą teritorijoje, kurioje numatoma verstis šiame įstatyme nustatyta leidimais reguliuojama veikla.
+2) nuosavybės teise turintiems ar kitais teisėtais pagrindais valdantiems žemės sklypą teritorijoje, kurioje numatoma verstis šiame įstatyme nustatyta leidimais reguliuojama veikla, arba turintiems pastato bendraturčių ar savininko sutikimą dėl elektrinės statybos ir jos eksploatavimo, kai elektros energijos gamybos įrenginius planuojama įrengti ant pastato ar jo konstrukcijos dalies.
+Straipsnio punkto pakeitimai:
+[Nr. XI-2095](../../pakeitimai/2012/XI-2095.md), 2012-06-21, Žin., 2012, Nr. 76-3938 (2012-06-30), i. k. 1121010ISTA0XI-2095
 
 10. Asmenims, numatantiems plėsti (įrengti) elektros energijos gamybos pajėgumus, kurių įrengtoji suminė (elektrinė ir šiluminė) galia neviršija 30 kW, leidimas plėtoti elektros energijos gamybos pajėgumus išduodamas supaprastinta tvarka pagal Vyriausybės ar jos įgaliotos institucijos patvirtintas Veiklos elektros energetikos sektoriuje leidimų išdavimo taisykles.
 
@@ -1751,3 +1753,8 @@ Lietuvos Respublikos elektros energetikos įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2086](../../pakeitimai/2012/XI-2086.md), 2012-06-21, Žin., 2012, Nr. 76-3930 (2012-06-30), i. k. 1121010ISTA0XI-2086
 Lietuvos Respublikos elektros energetikos įstatymo 85 straipsnio papildymo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2095](../../pakeitimai/2012/XI-2095.md), 2012-06-21, Žin., 2012, Nr. 76-3938 (2012-06-30), i. k. 1121010ISTA0XI-2095
+Lietuvos Respublikos elektros energetikos įstatymo 16 straipsnio pakeitimo įstatymas
