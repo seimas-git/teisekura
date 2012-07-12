@@ -611,8 +611,7 @@ Seimo kontrolieriai
 
 3.
 
-(neteko galios nuo 2009 m. vasario 1
-  d.)
+(neteko galios nuo 2009-02-01)
 
 4.
 
@@ -728,7 +727,7 @@ nariai
 
 11.
 
-Neteko galios nuo 2012-01-01
+(neteko galios nuo 2012-01-01)
 
 12.
 
@@ -749,7 +748,7 @@ tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis
 apskaičiuojamas proporcingai dirbtam laikui.
 
 Priedėlio
-redakcija nuo 2013 m. sausio 1 d. :
+redakcija nuo 2013 m. sausio 1 d.:
                                                                                     Lietuvos
 Respublikos
                                                                                                 valstybės
@@ -1143,14 +1142,15 @@ Vaiko teisių apsaugos kontrolierius
 
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Valstybinės kainų ir energetikos kontrolės komisijos, Vyriausiosios
-  rinkimų komisijos ir Vyriausiosios tarnybinės etikos komisijos:
+  tarybos, Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės
+  kainų ir energetikos kontrolės komisijos, Vyriausiosios rinkimų komisijos ir
+  Vyriausiosios tarnybinės etikos komisijos:
 
 7.1.
 
-pirmininkai
+pirmininkai ar direktoriai
 
-12
+12,3
 
 7.2.
 
@@ -1254,11 +1254,9 @@ Nr. IX-312, 2001 05 08, Žin., 2001, Nr.
 Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 48-1661 (2001 06 06)
 [Nr. IX-841](../../pakeitimai/2002/IX-841.md), 2002-04-09, Žin., 2002, Nr. 43-1606 (2002-04-26)
-[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02,
-Žin., 2002, Nr. 72-3018 (2002-07-17)
+[Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
 [Nr. IX-1045](../../pakeitimai/2002/IX-1045.md), 2002-07-05, Žin., 2002, Nr. 73-3104 (2002-07-19)
-[Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28,
-Žin., 2003, Nr. 17-703 (2003-02-19)
+[Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28, Žin., 2003, Nr. 17-703 (2003-02-19)
 [Nr. IX-1390](../../pakeitimai/2003/IX-1390.md), 2003-03-25, Žin., 2003, Nr. 35-1464 (2003-04-11)
 [Nr. IX-1520](../../pakeitimai/2003/IX-1520.md), 2003-04-22, Žin., 2003, Nr. 42-1920 (2003-05-01)
 [Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03, Žin., 2003, Nr. 59-2639 (2003-06-20)
@@ -1277,7 +1275,8 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-361](../../pakeitimai/2009/XI-361.md), 2009-07-17, Žin., 2009, Nr. 91-3916 (2009-07-31)
 [Nr. XI-865](../../pakeitimai/2010/XI-865.md), 2010-06-03, Žin., 2010, Nr. 71-3543 (2010-06-19)
 [Nr. XI-866](../../pakeitimai/2010/XI-866.md), 2010-06-03, Žin., 2010, Nr. 71-3544 (2010-06-19)
-[Nr. XI-951](../../pakeitimai/2010/XI-951.md), 2010-06-30, Žin., 2010, Nr. 82-4305 (2010-07-13)
+[Nr. XI-951](../../pakeitimai/2010/XI-951.md), 2010-06-30,
+Žin., 2010, Nr. 82-4305 (2010-07-13)
 [Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02, Žin., 2010, Nr. 86-4531 (2010-07-20)
 [Nr. XI-1581](../../pakeitimai/2011/XI-1581.md), 2011-09-15, Žin., 2011, Nr. 119-5614 (2011-10-01)
 [Nr. XI-1582](../../pakeitimai/2011/XI-1582.md), 2011-09-15, Žin., 2011, Nr. 119-5615 (2011-10-01)
@@ -1289,6 +1288,7 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-1834](../../pakeitimai/2011/XI-1834.md), 2011-12-21, Žin., 2011, Nr. 163-7747 (2011-12-31)
 [Nr. XI-1840](../../pakeitimai/2011/XI-1840.md), 2011-12-21, Žin., 2011, Nr. 163-7750 (2011-12-31)
 [Nr. XI-2180](../../pakeitimai/2012/XI-2180.md), 2012-06-29, Žin., 2012, Nr. 82-4266 (2012-07-13)
+[Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
 
 Pakeitimai:
 
@@ -1310,8 +1310,8 @@ VALSTYBĖS POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO
 APMOKĖJIMO ĮSTATYMO 7 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 3.
-Lietuvos Respublikos
-Seimas, Įstatymas
+Lietuvos
+Respublikos Seimas, Įstatymas
 Nr. IX-312, 2001 05 08, Žin., 2001, Nr.
 43-1492 (2001 05 23)
 VALSTYBĖS POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO
@@ -1470,8 +1470,7 @@ STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 21.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18,
-Žin., 2007, Nr. 140-5757 (2007-12-29)
+[Nr. X-1385](../../pakeitimai/2007/X-1385.md), 2007-12-18, Žin., 2007, Nr. 140-5757 (2007-12-29)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV
 SKIRSNIO PAKEITIMO ĮSTATYMAS
@@ -1684,6 +1683,14 @@ PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas įsigalioja 2012 m. rugpjūčio 1 d.
 
+34.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
+VALSTYBĖS POLITIKŲ
+IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMO 2
+STRAIPSNIO PAKEITIMO ĮSTATYMAS
+
 ***Pabaiga***
 
 Konstitucinio
@@ -1703,11 +1710,13 @@ PRIEDĖLIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBI�
 BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9
 STRAIPSNIO, LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499 "DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR
 TEISĖSAUGOS ORGANŲ VADOVŲ BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO
-APMOKĖJIMO TVARKOS", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS
-SISTEMOS IR LIETUVOS RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI
-KITŲ DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS INSTITUCIJŲ
+APMOKĖJIMO TVARKOS", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS SISTEMOS
+IR LIETUVOS RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI KITŲ
+DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS INSTITUCIJŲ
 VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO APMOKĖJIMO" DALINIO
 PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
+
+*** Pabaiga ***
 
 Redagavo Aušrinė
 Trapinskienė (2012-07-13)
