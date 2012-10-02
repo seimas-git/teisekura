@@ -66,9 +66,10 @@ Specialiųjų tyrimų tarnyba saugo ir gina asmenį, visuomenę, valstybę nuo k
 
 Specialiųjų tyrimų tarnyba:
 
-1) vykdo operatyvinę veiklą siekdama atskleisti korupcinio pobūdžio nusikalstamas veikas ir užkirsti joms kelią;
+1) vykdo kriminalinę žvalgybą siekdama atskleisti korupcinio pobūdžio nusikalstamas veikas ir užkirsti joms kelią;
 Straipsnio punkto pakeitimai:
 [Nr. IX-1410](../../pakeitimai/2003/IX-1410.md), 2003-04-01, Žin., 2003, Nr. 38-1657 (2003-04-24), i. k. 1031010ISTA0IX-1410
+[Nr. XI-2259](../../pakeitimai/2012/XI-2259.md), 2012-10-02, Žin., 2012, Nr. 122-6118 (2012-10-20), i. k. 1121010ISTA0XI-2259
 
 2) atlieka ikiteisminį tyrimą dėl korupcinio pobūdžio nusikalstamų veikų;
 Straipsnio punkto pakeitimai:
@@ -234,7 +235,9 @@ SPECIALIŲJŲ TYRIMŲ TARNYBOS PAREIGŪNŲ TEISINĖ APSAUGA
 
 1. Specialiųjų tyrimų tarnybos pareigūnai, eidami tarnybines pareigas ir vykdydami vadovybės užduotis, vadovaujasi įstatymais ir kitais teisės aktais.
 
-2. Valstybės institucijoms ir įstaigoms ar jų tarnautojams, politinėms partijoms, visuomeninėms organizacijoms ir judėjimams, visuomenės informavimo priemonėms, kitiems fiziniams ir juridiniams asmenims draudžiama kištis į Specialiųjų tyrimų tarnybos pareigūnų operatyvinę ar kitą tarnybinę veiklą.
+2. Valstybės institucijoms ir įstaigoms ar jų tarnautojams, politinėms partijoms, visuomeninėms organizacijoms ir judėjimams, visuomenės informavimo priemonėms, kitiems fiziniams ir juridiniams asmenims draudžiama kištis į Specialiųjų tyrimų tarnybos pareigūnų vykdomą kriminalinę žvalgybą ar kitą tarnybinę veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2259](../../pakeitimai/2012/XI-2259.md), 2012-10-02, Žin., 2012, Nr. 122-6118 (2012-10-20), i. k. 1121010ISTA0XI-2259
 
 3. Mitingai, piketai bei kitokios akcijos Specialiųjų tyrimų tarnybos patalpose, taip pat prie Specialiųjų tyrimų tarnybos pastatų arčiau negu 25 metrai yra draudžiami.
 
@@ -252,7 +255,9 @@ Straipsnio dalies pakeitimai:
 
 3. Informacija apie Tarnybos pareigūnus, atliekančius (atlikusius) specialias užduotis, yra valstybės paslaptis ir gali būti naudojama ir išslaptinama Lietuvos Respublikos įstatymų nustatytais atvejais ir tvarka.
 
-4. Tarnybos pareigūnų ir jų šeimos narių apsaugai gali būti taikomos priemonės, numatytos Baudžiamojo proceso bei operatyvinės veiklos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio įstatyme.
+4. Tarnybos pareigūnų ir jų šeimos narių apsaugai gali būti taikomos priemonės, numatytos Baudžiamojo proceso bei kriminalinės žvalgybos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2259](../../pakeitimai/2012/XI-2259.md), 2012-10-02, Žin., 2012, Nr. 122-6118 (2012-10-20), i. k. 1121010ISTA0XI-2259
 
 5. Duomenys apie Specialiųjų tyrimų tarnybos pareigūnus Valstybės tarnautojų registrui neteikiami.
 Papildyta straipsnio dalimi:
@@ -290,7 +295,9 @@ SPECIALIŲJŲ TYRIMŲ TARNYBOS FINANSAVIMAS, MATERIALINIS APRŪPINIMAS IR VEIKLO
 
 1. Specialiųjų tyrimų tarnyba finansuojama iš Lietuvos valstybės biudžeto ir yra asignavimų valdytoja.
 
-2. Specialiųjų tyrimų tarnyba gali turėti specialiųjų lėšų operatyvinei veiklai užtikrinti.
+2. Specialiųjų tyrimų tarnyba gali turėti specialiųjų lėšų kriminalinei žvalgybai užtikrinti.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2259](../../pakeitimai/2012/XI-2259.md), 2012-10-02, Žin., 2012, Nr. 122-6118 (2012-10-20), i. k. 1121010ISTA0XI-2259
 
 3. Specialiųjų tyrimų tarnyba šiame įstatyme nustatytiems uždaviniams ir funkcijoms įgyvendinti turi teisę įstatymų nustatyta tvarka gauti paramą iš užsienio valstybių institucijų bei įstaigų ir tarptautinių organizacijų.
 Papildyta straipsnio dalimi:
@@ -369,3 +376,8 @@ Lietuvos Respublikos specialiųjų tyrimų tarnybos įstatymo 2 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1390](../../pakeitimai/2011/XI-1390.md), 2011-05-19, Žin., 2011, Nr. 68-3221 (2011-06-04), i. k. 1111010ISTA0XI-1390
 Lietuvos Respublikos specialiųjų tyrimų tarnybos įstatymo 11 straipsnio pakeitimo ir įstatymo papildymo 11-1 straipsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2259](../../pakeitimai/2012/XI-2259.md), 2012-10-02, Žin., 2012, Nr. 122-6118 (2012-10-20), i. k. 1121010ISTA0XI-2259
+Lietuvos Respublikos specialiųjų tyrimų tarnybos įstatymo 8, 16, 17 ir 20 straipsnių pakeitimo įstatymas
