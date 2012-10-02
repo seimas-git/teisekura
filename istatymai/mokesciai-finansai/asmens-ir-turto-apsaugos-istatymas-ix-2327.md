@@ -83,7 +83,9 @@ ASMENS IR TURTO SAUGA
 
 3) asmuo, teismo pripažintas nepakaltinamu ar ribotai pakaltinamu;
 
-4) asmuo, įrašytas į operatyvinės veiklos subjektų operatyvinę įskaitą;
+4) Neteko galios nuo 2013-01-01
+Straipsnio punkto naikinimas:
+[Nr. XI-2236](../../pakeitimai/2012/XI-2236.md), 2012-10-02, Žin. 2012, Nr. 122-6095 (2012-10-20), i. k. 1121010ISTA0XI-2236
 
 5) asmuo, kuriam Lietuvos Respublikos organizuoto nusikalstamumo užkardymo įstatymo nustatyta tvarka taikomi teismo įpareigojimai;
 
@@ -299,3 +301,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1533](../../pakeitimai/2011/XI-1533.md), 2011-06-23, Žin., 2011, Nr. 86-4172 (2011-07-13), i. k. 1111010ISTA0XI-1533
 Lietuvos Respublikos asmens ir turto saugos įstatymo 12, 15 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2236](../../pakeitimai/2012/XI-2236.md), 2012-10-02, Žin., 2012, Nr. 122-6095 (2012-10-20), i. k. 1121010ISTA0XI-2236
+Lietuvos Respublikos asmens ir turto saugos įstatymo 6 straipsnio pakeitimo įstatymas
