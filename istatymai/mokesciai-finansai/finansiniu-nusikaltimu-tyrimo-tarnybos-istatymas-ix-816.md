@@ -68,7 +68,9 @@ Tarnybos funkcijos:
 
 3) įstatymų nustatyta tvarka ir pagrindais atskleisti ir tirti nusikalstamas veikas bei kitus teisės pažeidimus, susijusius su Europos Sąjungos ir užsienio valstybių finansinės paramos lėšų gavimu ir panaudojimu;
 
-4) įstatymų nustatyta tvarka vykdyti operatyvinę veiklą, atlikti ikiteisminį tyrimą, ūkinės finansinės veiklos tyrimą;
+4) įstatymų nustatyta tvarka vykdyti kriminalinę žvalgybą, atlikti ikiteisminį tyrimą, ūkinės finansinės veiklos tyrimą;
+Straipsnio punkto pakeitimai:
+[Nr. XI-2245](../../pakeitimai/2012/XI-2245.md), 2012-10-02, Žin., 2012, Nr. 122-6104 (2012-10-20), i. k. 1121010ISTA0XI-2245
 
 5) įstatymų nustatyta tvarka ir pagrindais atliekant šiame straipsnyje numatytas Tarnybos funkcijas, neperžengiant savo kompetencijos ribų, raštu teikti informaciją dėl valstybės turto privatizavime dalyvaujančių asmenų patikimumo;
 
@@ -137,7 +139,9 @@ TARNYBOS PAREIGŪNO TEISĖS IR PAREIGOS
 
 8) nepažeisdamas įstatymų garantuojamo asmens privataus gyvenimo neliečiamumo, fotografuoti, daryti garso ar vaizdo įrašus;
 
-9) pagal savo kompetenciją vykdyti operatyvinę veiklą, gauti iš kitų operatyvinės veiklos subjektų reikiamą operatyvinę informaciją bei ja naudotis;
+9) pagal savo kompetenciją vykdyti kriminalinę žvalgybą, gauti iš kitų kriminalinės žvalgybos subjektų reikiamą kriminalinės žvalgybos informaciją ir ja naudotis;
+Straipsnio punkto pakeitimai:
+[Nr. XI-2245](../../pakeitimai/2012/XI-2245.md), 2012-10-02, Žin., 2012, Nr. 122-6104 (2012-10-20), i. k. 1121010ISTA0XI-2245
 
 10) turėdamas duomenų apie rengiamą, daromą ar padarytą nusikaltimą ar kitą teisės pažeidimą finansų sistemai, duoti Valstybinei mokesčių inspekcijai prie Finansų ministerijos privalomą nurodymą sustabdyti mokesčio grąžinimą (įskaitymą);
 
@@ -340,3 +344,8 @@ Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo 7 ir 22 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1754](../../pakeitimai/2003/IX-1754.md), 2003-10-09, Žin., 2003, Nr. 101-4540 (2003-10-29), i. k. 1031010ISTA0IX-1754
 Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo 6, 7 straipsnių pakeitimo ir papildymo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2245](../../pakeitimai/2012/XI-2245.md), 2012-10-02, Žin., 2012, Nr. 122-6104 (2012-10-20), i. k. 1121010ISTA0XI-2245
+Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo 7 ir 11 straipsnių pakeitimo įstatymas
