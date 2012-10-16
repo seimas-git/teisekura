@@ -62,13 +62,17 @@ Straipsnio punkto pakeitimai:
 
 1) einamųjų metų valstybės biudžeto viršplaninėmis pajamomis mažinamas patvirtinto valstybės biudžeto deficitas;
 
-2) Lietuvos Respublikos Vyriausybė, teikdama Lietuvos Respublikos Seimui atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą arba jo pakeitimo įstatymo projektą, pateikia išvadas dėl finansinių rodiklių atitikties paskutinėms galiojančioms Europos Sąjungos Ministrų Tarybos rekomendacijoms ir nuomonei dėl Lietuvos vidutinio laikotarpio ekonominės programos ir galimų papildomų priemonių, būtinų visiškai atsižvelgti į Europos Sąjungos Ministrų Tarybos rekomendacijas ir nuomonę. Lietuvos Respublikos Seimas, priimdamas atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymą arba jo pakeitimo įstatymą, atsižvelgia į paskutines galiojančias Europos Sąjungos Ministrų Tarybos rekomendacijas ir nuomonę dėl Lietuvos vidutinio laikotarpio ekonominės programos.
+2) Neteko galios nuo 2013-07-01
+Straipsnio punkto naikinimas:
+[Nr. XI-2276](../../pakeitimai/2012/XI-2276.md), 2012-10-16, Žin. 2012, Nr. 126-6324 (2012-10-31), i. k. 1121010ISTA0XI-2276
 
 4 straipsnis. Šio įstatymo įsigaliojimas ir taikymas
 
 1. Šis įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja nuo 2008 m. sausio 1 d.
 
-2. 2008 m. valdžios sektoriaus deficitas negali būti didesnis kaip 0,5 procento bendrojo vidaus produkto.
+2. Neteko galios nuo 2013-07-01
+Straipsnio dalies naikinimas:
+[Nr. XI-2276](../../pakeitimai/2012/XI-2276.md), 2012-10-16, Žin. 2012, Nr. 126-6324 (2012-10-31), i. k. 1121010ISTA0XI-2276
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -91,3 +95,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1115](../../pakeitimai/2010/XI-1115.md), 2010-11-12, Žin., 2010, Nr. 139-7099 (2010-11-27), i. k. 1101010ISTA0XI-1115
 Lietuvos Respublikos fiskalinės drausmės įstatymo 2 ir 3 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2276](../../pakeitimai/2012/XI-2276.md), 2012-10-16, Žin., 2012, Nr. 126-6324 (2012-10-31), i. k. 1121010ISTA0XI-2276
+Lietuvos Respublikos fiskalinės drausmės įstatymo 3 ir 4 straipsnių pakeitimo įstatymas
