@@ -51,7 +51,27 @@ VALSTYBĖS GYNIMO TARYBOS VEIKLA
 
 9) svarsto kitus valstybės gynimo klausimus;
 
-10) svarsto ir teikia pasiūlymus dėl krašto apsaugos sistemos finansavimo.
+10) svarsto ir teikia pasiūlymus dėl krašto apsaugos sistemos finansavimo;
+
+11) tvirtina žvalgybos informacijos poreikius ir prioritetus;
+Papildyta straipsnio punktu:
+[Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
+
+12) tvirtina žvalgybos institucijų veiklos strategijas;
+Papildyta straipsnio punktu:
+[Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
+
+13) vertina žvalgybos institucijų metines veiklos ataskaitas;
+Papildyta straipsnio punktu:
+[Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
+
+14) vertina žvalgybos informacijos atitiktį žvalgybos informacijos poreikiams ir prioritetams;
+Papildyta straipsnio punktu:
+[Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
+
+15) nustato žvalgybos institucijų tarptautinio bendradarbiavimo su užsienio valstybių žvalgybos ir saugumo tarnybomis bei tarptautinėmis organizacijomis ir institucijomis gaires.
+Papildyta straipsnio punktu:
+[Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
 
 Straipsnio dalies pakeitimai:
 [Nr. VIII-1779](../../pakeitimai/2000/VIII-1779.md), 2000-06-29, Žin., 2000, Nr. 58-1711 (2000-07-19), i. k. 1001010ISTAIII-1779
@@ -158,4 +178,9 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. VIII-1779](../../pakeitimai/2000/VIII-1779.md), 2000-06-29, Žin., 2000, Nr. 58-1711 (2000-07-19), i. k. 1001010ISTAIII-1779
+Lietuvos Respublikos valstybės gynimo tarybos įstatymo 4 straipsnio papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
 Lietuvos Respublikos valstybės gynimo tarybos įstatymo 4 straipsnio papildymo įstatymas
