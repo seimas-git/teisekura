@@ -50,7 +50,9 @@ BENDROSIOS NUOSTATOS
 
 7. Statutinių tarnautojų pareigybių sąrašą tvirtina Vyriausybė. Statutinių tarnautojų ribinius skaičius nustato Seimas.
 
-8. Civilinės krašto apsaugos tarnybos atlikimo Antrajame operatyvinių tarnybų departamente prie Krašto apsaugos ministerijos ypatumus reglamentuoja tarnybos šiame departamente statutas.
+8. Netenka galios 2013-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2294](../../pakeitimai/2012/XI-2294.md), 2012-10-17, Žin., 2012, Nr. 129-6468 (2012-11-08), i. k. 1121010ISTA0XI-2294
 
 II SKYRIUS
 CIVILINĖS KRAŠTO APSAUGOS TARNYBOS ATLIKIMO SĄLYGOS
@@ -430,3 +432,8 @@ Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 20 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-120](../../pakeitimai/2012/XII-120.md), 2012-12-20, Žin., 2012, Nr. 155-7998 (2012-12-31), i. k. 1121010ISTA0XII-120
 Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 20 straipsnio pakeitimo įstatymo 3 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2294](../../pakeitimai/2012/XI-2294.md), 2012-10-17, Žin., 2012, Nr. 129-6468 (2012-11-08), i. k. 1121010ISTA0XI-2294
+Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 2 straipsnio pakeitimo įstatymas
