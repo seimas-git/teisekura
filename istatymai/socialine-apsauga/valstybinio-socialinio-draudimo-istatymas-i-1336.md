@@ -195,17 +195,43 @@ užmokestį ir nuo jo socialinio draudimo įmokas moka asmenį delegavusi Lietuv
 Respublikos deleguojančioji institucija (toliau – deleguoti asmenys), taip pat
 gaunantys darbo užmokestį Seimo, Seimo Pirmininko, Respublikos Prezidento ar
 Ministro Pirmininko skiriami į pareigas asmenys.
+2 punkto redakcija nuo 2013-01-01:
+2) Valstybės politikų ir valstybės
+pareigūnų darbo apmokėjimo įstatyme, Teisėjų atlyginimų įstatyme ir
+Valstybės tarnybos įstatyme nurodyti valstybės politikai, teisėjai, valstybės
+pareigūnai, valstybės tarnautojai (išskyrus valstybės tarnautojus, nurodytus
+šio straipsnio 2 dalyje), Asmenų delegavimo į tarptautines ir Europos Sąjungos
+institucijas ar užsienio valstybių institucijas įstatyme nurodyti asmenys,
+kuriems darbo užmokestį ir nuo jo socialinio draudimo įmokas moka asmenį
+delegavusi Lietuvos Respublikos deleguojančioji institucija (toliau – deleguoti
+asmenys), gaunantys darbo užmokestį Seimo, Seimo Pirmininko, Respublikos Prezidento
+ar Ministro Pirmininko skiriami į pareigas asmenys, Valstybės saugumo
+departamento pareigūnai, Antrojo operatyvinių tarnybų departamento prie Krašto
+apsaugos ministerijos pareigūnai.
+
 2. Šio įstatymo 3 straipsnio 1 ir 3
 punktuose nustatytų rūšių socialiniu draudimu privalomai draudžiami:
+
 1) vidaus tarnybos sistemos pareigūnai,
 Valstybės saugumo departamento sistemos, Specialiųjų tyrimų tarnybos ir
 Kalėjimų departamento prie Lietuvos Respublikos teisingumo ministerijos bei jam
 pavaldžių įstaigų ir įmonių pareigūnai;
+1 punkto redakcija nuo 2013-01-01:
+1) vidaus tarnybos sistemos pareigūnai, Specialiųjų
+tyrimų tarnybos ir Kalėjimų departamento prie Lietuvos Respublikos teisingumo
+ministerijos bei jam pavaldžių įstaigų ir įmonių pareigūnai;
+
 2) krašto apsaugos sistemos profesinės karo tarnybos
 kariai, taip pat kariai savanoriai, kiti aktyviojo rezervo kariai, parengtojo
 rezervo kariai, pašaukti į pratybas, mokymus ar vykdyti tarnybos užduočių, ir
 Antrajame operatyvinių tarnybų departamente prie Krašto apsaugos ministerijos
 civilinę krašto apsaugos tarnybą atliekantys statutiniai tarnautojai;
+2 punkto redakcija nuo 2013-01-01:
+2) krašto apsaugos sistemos profesinės
+karo tarnybos kariai, taip pat kariai savanoriai, kiti aktyviojo rezervo
+kariai, parengtojo rezervo kariai, pašaukti į pratybas, mokymus ar vykdyti
+tarnybos užduočių;
+
 3) nesukakę senatvės pensijos amžiaus ir
 negaunantys pajamų, susijusių su darbo santykiais, valstybės tarnautojų ir
 profesinės karo tarnybos karių bei deleguotų asmenų sutuoktiniai – tuo
@@ -263,12 +289,12 @@ jie apibrėžti Gyventojų pajamų mokesčio įstatyme (toliau šioje dalyje –
 nuolatiniai Lietuvos gyventojai), kurie nėra išvardyti šio straipsnio 1
 dalies 1 punkte ir gauna pajamas pagal autorines sutartis iš draudėjo –
 Lietuvos vieneto, kaip ši sąvoka apibrėžta Gyventojų pajamų mokesčio įstatyme
-(toliau šioje dalyje – Lietuvos vienetas), privalomai draudžiami pensijų socialiniu
-draudimu pagrindinei ir papildomai pensijos dalims (šio įstatymo 3 straipsnio 1
-punktas), ligos ir motinystės socialiniu draudimu (šio įstatymo 3 straipsnio 2
-punktas) ir sveikatos draudimu (šio įstatymo 3 straipsnio 5 punktas), išskyrus
-atvejus, kai tokios pajamos gaunamos verčiantis individualia veikla.
-Nuolatiniai Lietuvos gyventojai, gaunantys pajamas iš sporto veiklos ar
+(toliau šioje dalyje – Lietuvos vienetas), privalomai draudžiami pensijų
+socialiniu draudimu pagrindinei ir papildomai pensijos dalims (šio įstatymo 3
+straipsnio 1 punktas), ligos ir motinystės socialiniu draudimu (šio įstatymo 3
+straipsnio 2 punktas) ir sveikatos draudimu (šio įstatymo 3 straipsnio 5
+punktas), išskyrus atvejus, kai tokios pajamos gaunamos verčiantis individualia
+veikla. Nuolatiniai Lietuvos gyventojai, gaunantys pajamas iš sporto veiklos ar
 atlikėjo veiklos, kaip šios sąvokos apibrėžtos Gyventojų pajamų mokesčio
 įstatyme, iš draudėjo – Lietuvos vieneto, su kuriuo jie nesusiję darbo
 santykiais arba jų esmę atitinkančiais santykiais taip, kaip šie santykiai
@@ -333,7 +359,8 @@ pensijų socialiniu draudimu pagrindinei ir papildomai pensijos dalims, išskyru
 sukakusius senatvės pensijos amžių asmenis, turi teisę jų pačių pasirinkimu
 kaupti pensijų socialinio draudimo įmokos dalį pensijų kaupimo bendrovėse pagal
 Pensijų sistemos reformos įstatymą ir Pensijų kaupimo įstatymą. Pensijų įmokos
-už asmenis, draudžiamus valstybės biudžeto lėšomis, neskaičiuojamos ir nemokamos.
+už asmenis, draudžiamus valstybės biudžeto lėšomis, neskaičiuojamos ir
+nemokamos.
 
 9. Asmenys, nurodyti šio straipsnio 2
 dalies 1 ir 2 punktuose, privalomai draudžiami ir šio įstatymo 3 straipsnio 5
@@ -378,7 +405,8 @@ Straipsnio pakeitimai:
 Žin., 2008, Nr. 149-6019 (2008-12-30)
 [Nr. XI-170](../../pakeitimai/2009/XI-170.md), 2009-02-17, Žin., 2009, Nr. 25-972 (2009-03-05)
 [Nr. XI-389](../../pakeitimai/2009/XI-389.md), 2009-07-22, Žin., 2009, Nr. 93-3981 (2009-08-04)
-[Nr. XI-638](../../pakeitimai/2009/XI-638.md), 2009-12-22, Žin., 2009, Nr. 159-7209 (2009-12-31)
+[Nr. XI-638](../../pakeitimai/2009/XI-638.md), 2009-12-22,
+Žin., 2009, Nr. 159-7209 (2009-12-31)
 [Nr. XI-637](../../pakeitimai/2009/XI-637.md), 2009-12-22, Žin., 2009, Nr. 159-7208 (2009-12-31)
 [Nr. XI-903](../../pakeitimai/2010/XI-903.md), 2010-06-17, Žin., 2010, Nr. 76-3867 (2010-06-30)
 [Nr. XI-959](../../pakeitimai/2010/XI-959.md), 2010-06-30, Žin., 2010, Nr. 86-4517 (2010-07-20)
@@ -387,6 +415,8 @@ Straipsnio pakeitimai:
 [Nr. XI-1793](../../pakeitimai/2011/XI-1792.md), 2011-12-13, Žin., 2011, Nr. 160-7562 (2011-12-28)
 [Nr. XI-1794](../../pakeitimai/2011/XI-1793.md), 2011-12-13, Žin., 2011, Nr. 160-7563 (2011-12-28)
 [Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
+[Nr. XI-2298](../../pakeitimai/2012/XI-2298.md), 2012-10-17,
+Žin., 2012, Nr. 129-6472 (2012-11-08)
 
 ANTRASIS
 SKIRSNIS
@@ -414,25 +444,25 @@ pagal delegavimo sutartį deleguoto asmens 0,5 darbo užmokesčio, arba
 Respublikos Prezidento 0,5 darbo užmokesčio. Asmenys, nurodyti šio įstatymo 4
 straipsnio 2 dalies 4, 5, 6 punktuose, Valstybinio socialinio draudimo fondo
 biudžeto sudarymo ir vykdymo taisyklėse nustatyta tvarka draudžiami valstybės
-lėšomis pagrindinei ir papildomai socialinio draudimo pensijos dalims ir
-nedarbo socialiniu draudimu, skaičiuojant pensijų ir nedarbo socialinio
-draudimo įmokas nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
-Meno kūrėjo statusą turintys darbingo amžiaus asmenys draudžiami pensijų
+lėšomis pagrindinei ir papildomai socialinio draudimo pensijos dalims ir nedarbo
+socialiniu draudimu, skaičiuojant pensijų ir nedarbo socialinio draudimo įmokas
+nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos. Meno kūrėjo statusą
+turintys darbingo amžiaus asmenys draudžiami pensijų socialiniu draudimu
+pagrindinei ir papildomai pensijos dalims (šio įstatymo 3 straipsnio 1
+punktas), ligos ir motinystės socialiniu draudimu (šio įstatymo 3 straipsnio 2
+punktas) valstybės lėšomis nuo Vyriausybės patvirtintos minimaliosios mėnesinės
+algos tuo atveju, jeigu jie neturi draudžiamųjų pajamų. Meno kūrėjo statusą
+turintys asmenys privalomuoju sveikatos draudimu draudžiami Sveikatos draudimo
+įstatymo nustatyta tvarka. Meno kūrėjo statusą turintys darbingo amžiaus
+asmenys, kurių draudžiamųjų pajamų suma per kalendorinius metus mažesnė už atitinkamų
+metų 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų, draudžiami pensijų
 socialiniu draudimu pagrindinei ir papildomai pensijos dalims (šio įstatymo 3
 straipsnio 1 punktas), ligos ir motinystės socialiniu draudimu (šio įstatymo 3
-straipsnio 2 punktas) valstybės lėšomis nuo Vyriausybės patvirtintos minimaliosios
-mėnesinės algos tuo atveju, jeigu jie neturi draudžiamųjų pajamų. Meno kūrėjo
-statusą turintys asmenys privalomuoju sveikatos draudimu draudžiami Sveikatos
-draudimo įstatymo nustatyta tvarka. Meno kūrėjo statusą turintys darbingo
-amžiaus asmenys, kurių draudžiamųjų pajamų suma per kalendorinius metus mažesnė
-už atitinkamų metų 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų,
-draudžiami pensijų socialiniu draudimu pagrindinei ir papildomai pensijos
-dalims (šio įstatymo 3 straipsnio 1 punktas), ligos ir motinystės socialiniu
-draudimu (šio įstatymo 3 straipsnio 2 punktas) nuo Vyriausybės patvirtintos
-minimaliosios mėnesinės algos, sumokant valstybės lėšomis trūkstamą iki 12
-Vyriausybės patvirtintų minimaliųjų mėnesinių algų socialinio draudimo įmokų
-sumą. Draudžiant valstybės lėšomis, įmokas moka valstybės biudžeto asignavimų
-valdytojas pagal patvirtintus draudėjo ir apdraustojo tarifus.
+straipsnio 2 punktas) nuo Vyriausybės patvirtintos minimaliosios mėnesinės
+algos, sumokant valstybės lėšomis trūkstamą iki 12 Vyriausybės patvirtintų
+minimaliųjų mėnesinių algų socialinio draudimo įmokų sumą. Draudžiant valstybės
+lėšomis, įmokas moka valstybės biudžeto asignavimų valdytojas pagal
+patvirtintus draudėjo ir apdraustojo tarifus.
 3 dalies redakcija nuo 2013-01-01:
 3. Asmenys, nurodyti šio įstatymo 4 straipsnio 4
 dalies 3 punkte, pagrindinei socialinio draudimo pensijos daliai draudžiami
@@ -448,31 +478,30 @@ biudžeto sudarymo ir vykdymo taisyklėse nustatyta tvarka draudžiami valstybė
 lėšomis pagrindinei ir papildomai socialinio draudimo pensijos dalims ir
 nedarbo socialiniu draudimu, skaičiuojant pensijų ir nedarbo socialinio
 draudimo įmokas nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
-Meno kūrėjo statusą turintys darbingo amžiaus asmenys draudžiami pensijų socialiniu
-draudimu pagrindinei ir papildomai pensijos dalims (šio įstatymo 3 straipsnio 1
+Meno kūrėjo statusą turintys darbingo amžiaus asmenys draudžiami pensijų
+socialiniu draudimu pagrindinei ir papildomai pensijos dalims (šio įstatymo 3
+straipsnio 1 punktas), ligos ir motinystės socialiniu draudimu (šio įstatymo 3
+straipsnio 2 punktas) valstybės lėšomis nuo Vyriausybės patvirtintos
+minimaliosios mėnesinės algos tuo atveju, jeigu jie neturi draudžiamųjų pajamų.
+Meno kūrėjo statusą turintys darbingo amžiaus asmenys, kurių draudžiamųjų
+pajamų suma per kalendorinius metus mažesnė už atitinkamų metų 12 Vyriausybės
+patvirtintų minimaliųjų mėnesinių algų, draudžiami pensijų socialiniu draudimu
+pagrindinei ir papildomai pensijos dalims (šio įstatymo 3 straipsnio 1
 punktas), ligos ir motinystės socialiniu draudimu (šio įstatymo 3 straipsnio 2
-punktas) valstybės lėšomis nuo Vyriausybės patvirtintos minimaliosios mėnesinės
-algos tuo atveju, jeigu jie neturi draudžiamųjų pajamų. Meno kūrėjo statusą
-turintys darbingo amžiaus asmenys, kurių draudžiamųjų pajamų suma per
-kalendorinius metus mažesnė už atitinkamų metų 12 Vyriausybės patvirtintų
-minimaliųjų mėnesinių algų, draudžiami pensijų socialiniu draudimu pagrindinei
-ir papildomai pensijos dalims (šio įstatymo 3 straipsnio 1 punktas), ligos ir
-motinystės socialiniu draudimu (šio įstatymo 3 straipsnio 2 punktas) nuo
-Vyriausybės patvirtintos minimaliosios mėnesinės algos, sumokant valstybės
-lėšomis trūkstamą iki 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų
-socialinio draudimo įmokų sumą. Draudžiant valstybės lėšomis, įmokas moka
+punktas) nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos, sumokant
+valstybės lėšomis trūkstamą iki 12 Vyriausybės patvirtintų minimaliųjų mėnesinių
+algų socialinio draudimo įmokų sumą. Draudžiant valstybės lėšomis, įmokas moka
 valstybės biudžeto asignavimų valdytojas pagal patvirtintus draudėjo ir
 apdraustojo tarifus.
 
 4. Neteko galios nuo 2009 m. sausio 1 d.
-5. Asmenys, nurodyti šio įstatymo 4
-straipsnio 6 dalies 1 punkte, Valstybinio socialinio draudimo fondo biudžeto
-sudarymo ir vykdymo taisyklėse nustatyta tvarka draudžiami valstybės lėšomis,
-skaičiuojant nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo
-įmokas nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos. Asmenų,
-nurodytų šio įstatymo 4 straipsnio 6 dalies 2 ir 3 punktuose, nelaimingų
-atsitikimų darbe ir profesinių ligų socialinio draudimo įmokas privalo mokėti
-draudėjai.
+5. Asmenys, nurodyti šio įstatymo 4 straipsnio
+6 dalies 1 punkte, Valstybinio socialinio draudimo fondo biudžeto sudarymo ir
+vykdymo taisyklėse nustatyta tvarka draudžiami valstybės lėšomis, skaičiuojant
+nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įmokas nuo
+Vyriausybės patvirtintos minimaliosios mėnesinės algos. Asmenų, nurodytų šio
+įstatymo 4 straipsnio 6 dalies 2 ir 3 punktuose, nelaimingų atsitikimų
+darbe ir profesinių ligų socialinio draudimo įmokas privalo mokėti draudėjai.
 6. Socialinio draudimo įmokų tarifai bei
 jų dydžiai (jų dalys) atskirų rūšių socialiniam draudimui tvirtinami
 Valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu.
@@ -549,8 +578,8 @@ apskaičiuotas pinigines kompensacijas už nepanaudotas kasmetines atostogas ar
 už prastovos laiką;
 6) premijas, pašalpas ir kitas išmokas
 (išskyrus šio įstatymo 8 straipsnyje nurodytas išmokas);
-7) apdraustajam apskaičiuotą atlygį, premijas, pašalpas
-ir kitas išmokas (išskyrus šio įstatymo 8 straipsnyje nurodytas išmokas),
+7) apdraustajam apskaičiuotą atlygį, premijas,
+pašalpas ir kitas išmokas (išskyrus šio įstatymo 8 straipsnyje nurodytas išmokas),
 mokamus operatyvinės veiklos slaptajam dalyviui, su kuriuo sudaryta rašytinė
 slapto bendradarbiavimo sutartis, operatyvinės veiklos subjektų pagrindinių
 institucijų vadovų nustatyta tvarka;
@@ -560,13 +589,15 @@ institucijos, jeigu nuo jų nebuvo skaičiuojamos socialinio draudimo įmokos
 pagal teisės aktus, pagal kuriuos šios išmokos mokamos.
 2. Šio įstatymo 4 straipsnio 3 dalyje nurodytų asmenų
 socialinio draudimo įmokos skaičiuojamos taip:
+1 punkto redakcija nuo
+2012-09-01 iki 2013-12-31:
 1) individualios įmonės savininko, mažosios
 bendrijos nario, taip pat ūkinės bendrijos tikrojo nario socialinio draudimo
 įmokų bazę sudaro individualios įmonės, mažosios bendrijos ar ūkinės bendrijos
 išsiimama individualios įmonės savininko, mažosios bendrijos nario ar ūkinės
 bendrijos tikrojo nario asmeniniams poreikiams lėšų suma, kuri deklaruojama
-Valstybinei mokesčių inspekcijai kaip su darbo santykiais ar jų esmę
-atitinkančiais santykiais susijusios pajamos;
+Valstybinei mokesčių inspekcijai kaip su darbo santykiais ar jų esmę atitinkančiais
+santykiais susijusios pajamos;
 1 punkto redakcija nuo
 2014-01-01:
 1) individualios įmonės savininko, mažosios bendrijos
@@ -577,9 +608,9 @@ tvarka deklaruoto ir su Fondo valdybos teritoriniu skyriumi bei teritorine
 valstybine mokesčių inspekcija suderinto dydžio lėšų suma, kuri kalendoriniais
 metais išsiimama individualios įmonės savininko, mažosios bendrijos nario ar
 ūkinės bendrijos tikrojo nario asmeniniams poreikiams ir kuri kalendorinių metų
-mėnesį negali būti mažesnė kaip minimalioji mėnesinė alga. Šios nuostatos netaikomos,
-jeigu individuali įmonė, mažoji bendrija ar ūkinė bendrija veiklos laikinai
-nevykdo ir yra tai deklaravusi Mokesčių administravimo įstatymo ir jo
+mėnesį negali būti mažesnė kaip minimalioji mėnesinė alga. Šios nuostatos
+netaikomos, jeigu individuali įmonė, mažoji bendrija ar ūkinė bendrija veiklos
+laikinai nevykdo ir yra tai deklaravusi Mokesčių administravimo įstatymo ir jo
 įgyvendinamųjų teisės aktų nustatyta tvarka;
 
 2) asmenų, kurie verčiasi individualia
@@ -589,15 +620,15 @@ pajamų (neatėmus privalomojo sveikatos draudimo ir valstybinio socialinio
 draudimo įmokų) suma. Ūkininkų ir jų partnerių, kurių pajamos mokestiniu
 laikotarpiu apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų
 mokesčio įstatymo nuostatas, socialinio draudimo įmokų bazę sudaro kiekvieno
-asmens žemės ūkio veiklos apmokestinamųjų pajamų (neatėmus privalomojo sveikatos
-draudimo ir valstybinio socialinio draudimo įmokų) suma, tačiau ne mažesnė negu
-12 minimaliųjų mėnesinių algų ir ne didesnė negu 12 Lietuvos Respublikos
-Vyriausybės patvirtintų einamųjų metų draudžiamųjų pajamų dydžių suma. Ūkininkų
-ir jų partnerių, kurių pajamos mokestiniu laikotarpiu nėra apmokestinamos
-gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymo nuostatas,
-socialinio draudimo įmokų baze laikoma 12 minimaliųjų mėnesinių algų suma.
-Šeimynos dalyvių socialinio draudimo įmokų bazę sudaro šeimynos dalyvio
-išlaikymo pajamos, numatytos Šeimynų įstatyme.
+asmens žemės ūkio veiklos apmokestinamųjų pajamų (neatėmus privalomojo
+sveikatos draudimo ir valstybinio socialinio draudimo įmokų) suma, tačiau ne
+mažesnė negu 12 minimaliųjų mėnesinių algų ir ne didesnė negu 12 Lietuvos
+Respublikos Vyriausybės patvirtintų einamųjų metų draudžiamųjų pajamų dydžių
+suma. Ūkininkų ir jų partnerių, kurių pajamos mokestiniu laikotarpiu nėra
+apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio
+įstatymo nuostatas, socialinio draudimo įmokų baze laikoma 12 minimaliųjų
+mėnesinių algų suma. Šeimynos dalyvių socialinio draudimo įmokų bazę sudaro
+šeimynos dalyvio išlaikymo pajamos, numatytos Šeimynų įstatyme.
 3. Apdraustųjų asmenų, nurodytų šio
 įstatymo 4 straipsnio 1 dalies 1 punkte ir 4 straipsnio 5 dalyje,
 socialinio draudimo įmokos apskaičiuojamos ir privalomai sumokamos nuo pajamų,
@@ -621,17 +652,17 @@ veiklos vykdymo laikotarpiui, kai individualios įmonės, mažosios bendrijos,
 ūkinės bendrijos ar savarankiškai dirbantys asmenys vykdė veiklą ne visus
 mokestinius metus.
 Straipsnio pakeitimai:
-[Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20, Žin., 2007, Nr. 138-5651 (2007-12-29)
+[Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20,
+Žin., 2007, Nr. 138-5651 (2007-12-29)
 [Nr. X-1775](../../pakeitimai/2008/X-1775.md), 2008-11-06, Žin., 2008, Nr. 131-5025 (2008-11-15)
-[Nr. XI-93](../../pakeitimai/2008/XI-93.md), 2008-12-19, Žin., 2008, Nr. 149-6019 (2008-12-30)
+[Nr. XI-93](../../pakeitimai/2008/XI-93.md), 2008-12-19,
+Žin., 2008, Nr. 149-6019 (2008-12-30)
 [Nr. XI-170](../../pakeitimai/2009/XI-170.md), 2009-02-17, Žin., 2009, Nr. 25-972 (2009-03-05)
 [Nr. XI-389](../../pakeitimai/2009/XI-389.md), 2009-07-22, Žin., 2009, Nr. 93-3981 (2009-08-04)
 [Nr. XI-638](../../pakeitimai/2009/XI-638.md), 2009-12-22, Žin., 2009, Nr. 159-7209 (2009-12-31)
-[Nr. XI-903](../../pakeitimai/2010/XI-903.md), 2010-06-17,
-Žin., 2010, Nr. 76-3867 (2010-06-30)
+[Nr. XI-903](../../pakeitimai/2010/XI-903.md), 2010-06-17, Žin., 2010, Nr. 76-3867 (2010-06-30)
 [Nr. XI-959](../../pakeitimai/2010/XI-959.md), 2010-06-30, Žin., 2010, Nr. 86-4517 (2010-07-20)
-[Nr. XI-1102](../../pakeitimai/2010/XI-1102.md), 2010-11-09,
-Žin., 2010, Nr. 137-7003 (2010-11-23)
+[Nr. XI-1102](../../pakeitimai/2010/XI-1102.md), 2010-11-09, Žin., 2010, Nr. 137-7003 (2010-11-23)
 [Nr. XI-1167](../../pakeitimai/2010/XI-1166.md), 2010-11-23, Žin., 2010, Nr. 145-7424 (2010-12-11)
 [Nr. XI-1792](../../pakeitimai/2011/XI-1792.md), 2011-12-13, Žin., 2011, Nr. 160-7561 (2011-12-28)
 [Nr. XI-1794](../../pakeitimai/2011/XI-1793.md), 2011-12-13, Žin., 2011, Nr. 160-7563 (2011-12-28)
@@ -640,8 +671,8 @@ Straipsnio pakeitimai:
 
 8 straipsnis.
 Pajamos ir atvejai, kada socialinio draudimo įmokos neskaičiuojamos
-1. Socialinio draudimo įmokos
-neskaičiuojamos nuo:
+1. Socialinio draudimo įmokos neskaičiuojamos
+nuo:
 1) pašalpos, kurią apdraustajam asmeniui
 išmoka darbdavys mirus šio apdraustojo asmens sutuoktiniui, vaikams
 (įvaikiams), tėvams (įtėviams), taip pat stichinių nelaimių, gaisrų ir sprogimų
@@ -695,8 +726,8 @@ gavėjo šiems vienetams atliktais arba numatomais atlikti darbais, suteiktomis
 arba numatomomis suteikti paslaugomis;
 13) kompensacijų, mokamų priimant arba
 perkeliant darbuotoją į kitoje vietovėje esantį darbą;
-14) kompensacijų už darbuotojams
-priklausančių įrankių, darbo drabužių nusidėvėjimą;
+14) kompensacijų už darbuotojams priklausančių
+įrankių, darbo drabužių nusidėvėjimą;
 15) kompensacijų, mokamų valstybės tarnautojų,
 deleguotų asmenų ar profesinės karo tarnybos karių sutuoktiniams ir vaikams
 (įvaikiams), išvykusiems į užsienį kartu su minėtaisiais asmenimis, išlaikyti;
@@ -742,8 +773,8 @@ objektų panaudojimą pagal suteiktas licencijas panaudoti kūrinius ar gretutin
 teisių objektus, taip pat nuo autoriams ir gretutinių teisių subjektams mokamo
 kompensacinio atlyginimo už knygų panaudą bibliotekose, kūrinių atgaminimą
 reprografijos būdu ir kūrinių bei gretutinių teisių objektų atgaminimą
-asmeniniais tikslais, pajamų, gautų už perduotą ar pagal licencinę sutartį suteiktą
-teisę naudotis pramoninės nuosavybės objektu.
+asmeniniais tikslais, pajamų, gautų už perduotą ar pagal licencinę sutartį
+suteiktą teisę naudotis pramoninės nuosavybės objektu.
 28) apskaičiuotos pardavimo
 pridėtinės vertės mokesčio sumos už patiektas prekes ir suteiktas paslaugas;
 29) (neteko galios nuo 2012-08-01.
@@ -790,7 +821,8 @@ Straipsnio pakeitimai:
 [Nr. XI-170](../../pakeitimai/2009/XI-170.md), 2009-02-17, Žin., 2009, Nr. 25-972 (2009-03-05)
 [Nr. XI-389](../../pakeitimai/2009/XI-389.md), 2009-07-22, Žin., 2009, Nr. 93-3981 (2009-08-04)
 [Nr. XI-637](../../pakeitimai/2009/XI-637.md), 2009-12-22, Žin., 2009, Nr. 159-7208 (2009-12-31)
-[Nr. XI-959](../../pakeitimai/2010/XI-959.md), 2010-06-30, Žin., 2010, Nr. 86-4517 (2010-07-20)
+[Nr. XI-959](../../pakeitimai/2010/XI-959.md), 2010-06-30,
+Žin., 2010, Nr. 86-4517 (2010-07-20)
 [Nr. XI-1167](../../pakeitimai/2010/XI-1166.md), 2010-11-23, Žin., 2010, Nr. 145-7424 (2010-12-11)
 [Nr. XI-1792](../../pakeitimai/2011/XI-1792.md), 2011-12-13, Žin., 2011, Nr. 160-7561 (2011-12-28)
 
@@ -804,14 +836,14 @@ straipsnio 2 dalies 3 punkte, socialinio draudimo įmokas sumoka valstybės
 institucija, perkėlusi ar išsiuntusi valstybės tarnautoją į pareigas Lietuvos
 Respublikos diplomatinėje atstovybėje, konsulinėje įstaigoje, Lietuvos
 Respublikos atstovybėje prie tarptautinės organizacijos, tarptautinėje ar
-Europos Sąjungos institucijoje arba užsienio valstybės institucijoje, pasiuntusi
-dirbti į specialiąją misiją ar paskyrusi profesinės karo tarnybos karį atlikti
-karo tarnybą Lietuvos Respublikos diplomatinėje atstovybėje, konsulinėje
-įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės organizacijos,
-užsienio valstybės ar tarptautinėje karinėje arba gynybos institucijoje, taip
-pat asmenį delegavusi Lietuvos Respublikos deleguojančioji institucija,
-Respublikos Prezidento kanceliarija. Socialinio draudimo įmokos mokamos iš
-institucijoms patvirtintų Lietuvos Respublikos valstybės biudžeto asignavimų.
+Europos Sąjungos institucijoje arba užsienio valstybės institucijoje,
+pasiuntusi dirbti į specialiąją misiją ar paskyrusi profesinės karo tarnybos
+karį atlikti karo tarnybą Lietuvos Respublikos diplomatinėje atstovybėje,
+konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės
+organizacijos, užsienio valstybės ar tarptautinėje karinėje arba gynybos
+institucijoje, taip pat asmenį delegavusi Lietuvos Respublikos deleguojančioji
+institucija, Respublikos Prezidento kanceliarija. Socialinio draudimo įmokos
+mokamos iš institucijoms patvirtintų Lietuvos Respublikos valstybės biudžeto asignavimų.
 Už asmenis, gaunančius pajamas pagal autorines sutartis, taip pat už asmenis,
 gaunančius pajamas iš sporto ir (ar) atlikėjo veiklos (šio įstatymo 4
 straipsnio 1 dalies 1 punktas ir 5 dalis), draudėjo ir apdraustojo socialinio
@@ -848,9 +880,9 @@ už verslo liudijimo galiojimo laiką.
 bendrijų narių, ūkinių bendrijų tikrųjų narių, ūkininkų ir jų partnerių bei
 šeimynos dalyvių socialinio draudimo įmokos mokamos kartą per mėnesį ne vėliau
 kaip iki einamojo mėnesio paskutinės dienos. Kiti šio įstatymo 4 straipsnio 3
-dalyje nurodyti asmenys turi teisę skaičiuoti ir mokėti socialinio draudimo įmokas
-avansu ir mokėti jas kartą per mėnesį ne vėliau kaip iki einamojo mėnesio
-paskutinės dienos. Ūkininkų ir jų partnerių, kurių pajamos mokestiniu
+dalyje nurodyti asmenys turi teisę skaičiuoti ir mokėti socialinio draudimo
+įmokas avansu ir mokėti jas kartą per mėnesį ne vėliau kaip iki einamojo
+mėnesio paskutinės dienos. Ūkininkų ir jų partnerių, kurių pajamos mokestiniu
 laikotarpiu nėra apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų
 pajamų mokesčio įstatymo nuostatas, mėnesio socialinio draudimo įmokos
 apskaičiuojamos ir privalomai sumokamos nuo minimaliosios mėnesinės algos. Ūkininkų
@@ -905,9 +937,11 @@ Straipsnio pakeitimai:
 Žin., 2008, Nr. 149-6018 (2008-12-30)
 [Nr. XI-93](../../pakeitimai/2008/XI-93.md), 2008-12-19, Žin., 2008, Nr. 149-6019 (2008-12-30)
 [Nr. XI-170](../../pakeitimai/2009/XI-170.md), 2009-02-17, Žin., 2009, Nr. 25-972 (2009-03-05)
-[Nr. XI-389](../../pakeitimai/2009/XI-389.md), 2009-07-22, Žin., 2009, Nr. 93-3981 (2009-08-04)
+[Nr. XI-389](../../pakeitimai/2009/XI-389.md), 2009-07-22,
+Žin., 2009, Nr. 93-3981 (2009-08-04)
 [Nr. XI-638](../../pakeitimai/2009/XI-638.md), 2009-12-22, Žin., 2009, Nr. 159-7209 (2009-12-31)
-[Nr. XI-637](../../pakeitimai/2009/XI-637.md), 2009-12-22, Žin., 2009, Nr. 159-7208 (2009-12-31)
+[Nr. XI-637](../../pakeitimai/2009/XI-637.md), 2009-12-22,
+Žin., 2009, Nr. 159-7208 (2009-12-31)
 [Nr. XI-903](../../pakeitimai/2010/XI-903.md), 2010-06-17, Žin., 2010, Nr. 76-3867 (2010-06-30)
 [Nr. XI-1102](../../pakeitimai/2010/XI-1102.md), 2010-11-09, Žin., 2010, Nr. 137-7003 (2010-11-23)
 [Nr. XI-1166](../../pakeitimai/2010/XI-1166.md), 2010-11-23, Žin., 2010, Nr. 145-7423 (2010-12-11)
@@ -1028,8 +1062,9 @@ draudėjas pastebėjo, kad priskaičiavo per mažas socialinio draudimo įmokas,
 iki datos, nurodytos pavedime patikrinti draudėją (jei pavedimo nėra, – iki
 tikrinimo pradžios), klaidas savanoriškai ištaisė, sumokėjo trūkstamą
 socialinio draudimo įmokų sumą, pristatė patikslintas ataskaitas ir informavo
-apie apdraustųjų asmenų draudžiamąsias pajamas, bauda už padarytą pažeidimą neskiriama.
-Šiuo atveju delspinigiai skaičiuojami šio straipsnio 1 dalyje nustatyta tvarka.
+apie apdraustųjų asmenų draudžiamąsias pajamas, bauda už padarytą pažeidimą
+neskiriama. Šiuo atveju delspinigiai skaičiuojami šio straipsnio 1 dalyje
+nustatyta tvarka.
 3. Fondo valdyba, o šio įstatymo 31 straipsnio 17
 punkte numatytais atvejais jos teritorinis skyrius Valstybinio socialinio
 draudimo fondo biudžeto sudarymo ir vykdymo taisyklėse nustatyta tvarka gali
@@ -1079,8 +1114,8 @@ lygus delspinigių už laiku nesumokėtas įmokas dydžiui.
 ir baudas atsiranda nuo kitos dienos, kai socialinio draudimo įmokos,
 delspinigiai ir baudos turėjo būti sumokėtos. Priverstinio išieškojimo senaties
 terminas pradedamas skaičiuoti nuo teisės priverstinai išieškoti laiku
-nesumokėtas socialinio draudimo įmokas, baudas ir delspinigius atsiradimo dienos.
-Priverstinio išieškojimo senaties terminas taikomas tik nuo 2005 m. sausio 1 d. atsiradusioms socialinio draudimo įmokų, baudų ir delspinigių skoloms.
+nesumokėtas socialinio draudimo įmokas, baudas ir delspinigius atsiradimo
+dienos. Priverstinio išieškojimo senaties terminas taikomas tik nuo 2005 m. sausio 1 d. atsiradusioms socialinio draudimo įmokų, baudų ir delspinigių skoloms.
 8 dalies redakcija nuo 2013-01-01:
 8. Teisė priverstinai išieškoti įmokas, delspinigius,
 palūkanas ir baudas atsiranda nuo kitos dienos, kai socialinio draudimo įmokos,
@@ -1105,8 +1140,8 @@ senaties terminas.
 pradėjus laiku nesumokėtų socialinio draudimo įmokų, delspinigių ir baudų
 priverstinio išieškojimo procedūras, jos užbaigiamos, o priverstinio
 išieškojimo senaties terminas nutraukiamas. Nutrauktas priverstinio išieškojimo
-senaties terminas prasideda iš naujo nuo to momento, kai išnyko aplinkybės,
-kurios buvo pagrindas priverstinio išieškojimo senaties terminui nutraukti. Iki
+senaties terminas prasideda iš naujo nuo to momento, kai išnyko aplinkybės, kurios
+buvo pagrindas priverstinio išieškojimo senaties terminui nutraukti. Iki
 senaties termino nutraukimo praėjęs laikas į naują terminą neįskaičiuojamas.
 10 dalies redakcija nuo 2013-01-01:
 10. Šio įstatymo 17 straipsnyje nurodytais būdais
@@ -1146,28 +1181,28 @@ Straipsnio pakeitimai:
 
 17 straipsnis. Socialinio draudimo įmokų, baudų ir
 delspinigių priverstinio išieškojimo būdai
-1. Fondo valdybos teritoriniai skyriai
-laiku nesumokėtas socialinio draudimo įmokas, delspinigius ir baudas gali
-išieškoti priverstine tvarka tokiais būdais:
+1. Fondo valdybos teritoriniai skyriai laiku
+nesumokėtas socialinio draudimo įmokas, delspinigius ir baudas gali išieškoti
+priverstine tvarka tokiais būdais:
 1) duodami nurodymą kredito įstaigai
-nesumokėtas socialinio draudimo įmokas, delspinigius ir baudas nurašyti iš draudėjo
-sąskaitos kredito įstaigoje Civilinio proceso kodekso 754 straipsnyje nustatyta
-tvarka;
+nesumokėtas socialinio draudimo įmokas, delspinigius ir baudas nurašyti iš
+draudėjo sąskaitos kredito įstaigoje Civilinio proceso kodekso 754 straipsnyje
+nustatyta tvarka;
 2) duodami nurodymą skolininko
 darbdaviui, pensijos, stipendijos ar pašalpos mokėtojui išieškoti nesumokėtas
 socialinio draudimo įmokas, delspinigius ir baudas į Fondą;
-3) duodami
-nurodymą kredito įstaigai laiku nesumokėtas socialinio draudimo įmokas, delspinigius ir baudas nurašyti iš draudėjo
-indėlių kredito įstaigoje ir priklausančių palūkanų;
+3) duodami nurodymą
+kredito įstaigai laiku nesumokėtas socialinio
+draudimo įmokas, delspinigius ir baudas nurašyti iš draudėjo indėlių
+kredito įstaigoje ir priklausančių palūkanų;
 4) inicijuodami bankroto bylų iškėlimą.
 2. Fondo valdybos teritoriniai skyriai
 skolos išieškojimui užtikrinti gali:
 1) duoti nurodymus Lietuvos Respublikos
 kredito įstaigoms nutraukti pinigų išdavimą bei pervedimą iš draudėjų sąskaitų,
 jeigu jie skolingi ir nemoka socialinio draudimo įmokų ilgiau kaip 3 mėnesius;
-2) kreiptis dėl draudėjo turto
-priverstinės hipotekos ar įkeitimo įregistravimo Civilinio proceso kodekso
-nustatyta tvarka;
+2) kreiptis dėl draudėjo turto priverstinės
+hipotekos ar įkeitimo įregistravimo Civilinio proceso kodekso nustatyta tvarka;
 3) areštuoti draudėjo turtą, jeigu
 Fondui nesumokėtos socialinio draudimo įmokos, baudos ir (ar) delspinigiai.
 3. Fondo valdybos teritoriniai skyriai
@@ -1291,20 +1326,20 @@ indėlininko pareikalavimą arba suėjus indėlio terminui. Fondo administravimo
 įstaigos nurodymas nurašyti iš šioje kredito įstaigoje atidarytos asmens
 sąskaitos nesumokėtas socialinio draudimo įmokas, delspinigius ir baudas turi
 būti priimamas bei vykdomas ir tada, kai draudėjo sąskaitoje nėra pinigų ar yra
-mažesnė negu nurašytina pinigų suma. Tokiu atveju nurašymas turi būti
-atliekamas dalimis tol, kol iš draudėjo sąskaitos bus nurašyta visa nurodyta
-suma. Fondo administravimo įstaigos nurodymas nurašyti iš šioje kredito
-įstaigoje esančio asmens indėlio su priklausančiomis palūkanomis laiku
-nesumokėtas socialinio draudimo įmokas, delspinigius ir baudas turi būti priimamas
-bei vykdomas ir tada, kai draudėjo indėlio suma yra mažesnė negu nurašytina
-pinigų suma. Tokiu atveju nurodymas nurašyti laiku nesumokėtas socialinio
-draudimo įmokas, delspinigius ir baudas įvykdomas tokia dalimi, kokio dydžio
-yra asmens indėlis kartu su priklausančiomis palūkanomis. Fondo administravimo
-įstaigos sumažina nurodyme, kuris jau pateiktas kredito įstaigai, numatytą
-nurašyti sumą, jei laiku nesumokėtos socialinio draudimo įmokos, neginčytini
-delspinigiai ir neginčijamos baudos iš dalies padengiami kitokiu būdu. Šiuo
-atveju Fondo administravimo įstaigos apie reikalavimo sumažinimą nedelsdamos
-praneša kredito įstaigai, o ši pateiktą nurodymą vykdo patikslindama sumas.
+mažesnė negu nurašytina pinigų suma. Tokiu atveju nurašymas turi būti atliekamas
+dalimis tol, kol iš draudėjo sąskaitos bus nurašyta visa nurodyta suma. Fondo
+administravimo įstaigos nurodymas nurašyti iš šioje kredito įstaigoje esančio
+asmens indėlio su priklausančiomis palūkanomis laiku nesumokėtas socialinio
+draudimo įmokas, delspinigius ir baudas turi būti priimamas bei vykdomas ir
+tada, kai draudėjo indėlio suma yra mažesnė negu nurašytina pinigų suma. Tokiu
+atveju nurodymas nurašyti laiku nesumokėtas socialinio draudimo įmokas,
+delspinigius ir baudas įvykdomas tokia dalimi, kokio dydžio yra asmens indėlis
+kartu su priklausančiomis palūkanomis. Fondo administravimo įstaigos sumažina
+nurodyme, kuris jau pateiktas kredito įstaigai, numatytą nurašyti sumą, jei
+laiku nesumokėtos socialinio draudimo įmokos, neginčytini delspinigiai ir
+neginčijamos baudos iš dalies padengiami kitokiu būdu. Šiuo atveju Fondo
+administravimo įstaigos apie reikalavimo sumažinimą nedelsdamos praneša kredito
+įstaigai, o ši pateiktą nurodymą vykdo patikslindama sumas.
 3. Jei kredito įstaigai yra pateiktas Fondo
 administravimo įstaigos nurodymas priverstine tvarka nurašyti nesumokėtas
 socialinio draudimo įmokas, delspinigius ir baudas iš draudėjo sąskaitos ir
@@ -1360,10 +1395,10 @@ sąskaitos ir atitinkamas antstolių patvarkymas ar kitos valstybinės
 institucijos sprendimas dėl priverstinio išieškojimo, o draudėjo sąskaitoje
 nėra pakankamai lėšų visiems minėtiems sprendimams ar nurodymams patenkinti,
 kredito įstaiga privalo vykdyti Fondo administravimo įstaigos nurodymą,
-atsižvelgdama į Civilinio proceso kodekso 754 straipsnyje nustatytą lėšų
-nurašymo eilę ir minėtų dokumentų pateikimo datą. Jeigu šio straipsnio 2 dalyje
-numatytu atveju Fondo administravimo įstaiga patikslina nurašytiną sumą,
-nurodymo pateikimo data nesikeičia.
+atsižvelgdama į Civilinio proceso kodekso 754 straipsnyje nustatytą lėšų nurašymo
+eilę ir minėtų dokumentų pateikimo datą. Jeigu šio straipsnio 2 dalyje numatytu
+atveju Fondo administravimo įstaiga patikslina nurašytiną sumą, nurodymo
+pateikimo data nesikeičia.
 Straipsnio pakeitimai:
 [Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20, Žin., 2007, Nr. 138-5651 (2007-12-29)
 [Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
@@ -1540,8 +1575,8 @@ delspinigių, viršijančių 100 tūkst. Lt, mokėjimą;
 5) svarsto ir pateikia išvadą Fondo valdybai bei
 Socialinės apsaugos ir darbo ministerijai dėl Fondo biudžeto projekto;
 6) svarsto metinių Fondo konsoliduotųjų
-ataskaitų rinkinį kartu su valstybinio audito išvada ir audito ataskaita bei
-teikia nuomonę Socialinės apsaugos ir darbo ministerijai dėl Fondo metinių konsoliduotųjų ataskaitų rinkinio. Ši nuomonė įforminama Fondo tarybos nutarimu;
+ataskaitų rinkinį kartu su valstybinio audito išvada ir audito ataskaita bei teikia
+nuomonę Socialinės apsaugos ir darbo ministerijai dėl Fondo metinių konsoliduotųjų ataskaitų rinkinio. Ši nuomonė įforminama Fondo tarybos nutarimu;
 7) pagal savo patvirtintą metodiką
 tvirtina praeitų metų draudžiamąsias pajamas ir nustato einamųjų metų
 draudžiamąsias pajamas; nustatyta tvarka jas tvirtina Vyriausybė;
@@ -1561,8 +1596,8 @@ išvadas Socialinės apsaugos ir darbo ministerijai apie tai, kaip įgyvendinami
 socialinį draudimą reglamentuojantys teisės aktai ir kaip vykdoma Fondo
 valdybos veikla;
 2) teikia pasiūlymus ir išvadas
-Socialinės apsaugos ir darbo ministerijai dėl socialinį draudimą
-reglamentuojančių įstatymų projektų;
+Socialinės apsaugos ir darbo ministerijai dėl socialinį draudimą reglamentuojančių
+įstatymų projektų;
 3) teikia siūlymus Socialinės apsaugos
 ir darbo ministerijai dėl socialinio draudimo įmokų tarifų, asignavimų iš
 valstybės biudžeto skyrimo, Fondo rezervo sudarymo;
@@ -1681,9 +1716,9 @@ pakeitimo;
 18) teikia nurodymus Fondo
 administravimo įstaigoms dėl išmokų skyrimą ir mokėjimą reglamentuojančių
 teisės aktų taikymo;
-19) teikia Valstybinei mokesčių
-inspekcijai informaciją, reikalingą socialinio draudimo įmokų apskaičiavimo
-kontrolei užtikrinti;
+19) teikia Valstybinei mokesčių inspekcijai
+informaciją, reikalingą socialinio draudimo įmokų apskaičiavimo kontrolei
+užtikrinti;
 20) Tarybos reglamento 1408/71/EEB ir
 Tarybos reglamento 574/72/EEB bei kitais Lietuvos Respublikos sudarytų
 tarptautinių sutarčių dėl socialinės apsaugos nustatytais atvejais veikia kaip
@@ -1709,18 +1744,18 @@ vykdymu arba padedančias jas vykdyti, bei tvirtinti jų nuostatus;
 6)
 Fondo tarybos pritarimu atsisakyti arba Fondo valdybos nustatyta tvarka
 perleisti visus ar dalį kreditorinių finansinių reikalavimų;
-7) suderinusi su Fondo taryba įgyvendinti
-priemones papildomoms pajamoms gauti;
+7) suderinusi su Fondo taryba
+įgyvendinti priemones papildomoms pajamoms gauti;
 8) atidėti socialinio draudimo įmokų už
 apdraustuosius asmenis įsiskolinimo mokėjimą iki vienų metų ir priskaičiuotų
 delspinigių nuo pavėluotai pervestų socialinio draudimo įmokų už apdraustuosius
 asmenis išieškojimo laiką, atleisti nuo delspinigių ir baudų mokėjimo;
 9) pripažinti socialinio draudimo įmokų, delspinigių
 ir baudų skolas beviltiškomis, jeigu jų neįmanoma išieškoti dėl objektyvių
-priežasčių arba jas priverstinai išieškoti netikslinga socialiniu ir (arba) ekonominiu
-požiūriu, kai: nerasta socialinio draudimo įmokų mokėtojo turto arba rastas
-turtas yra nelikvidus (mažai likvidus); priverstinio išieškojimo išlaidos
-didesnės už mokestinę nepriemoką; netikslinga priverstinai išieškoti
+priežasčių arba jas priverstinai išieškoti netikslinga socialiniu ir (arba)
+ekonominiu požiūriu, kai: nerasta socialinio draudimo įmokų mokėtojo turto arba
+rastas turtas yra nelikvidus (mažai likvidus); priverstinio išieškojimo
+išlaidos didesnės už mokestinę nepriemoką; netikslinga priverstinai išieškoti
 nepriemoką, kadangi sunki fizinio asmens ekonominė (socialinė) padėtis:
 fiziniam asmeniui reikia valstybės paramos (asmuo yra pensinio amžiaus,
 neįgalusis (iki 2005 m. liepos 1 d. – invalidas), asmeniui reikalingas gydymas,
@@ -1743,7 +1778,8 @@ Straipsnio pakeitimai:
 [Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20, Žin., 2007, Nr. 138-5651 (2007-12-29)
 [Nr. XI-93](../../pakeitimai/2008/XI-93.md), 2008-12-19, Žin., 2008, Nr. 149-6019 (2008-12-30)
 [Nr. XI-844](../../pakeitimai/2010/XI-844.md), 2010-05-25, Žin., 2010, Nr. 67-3343 (2010-06-10)
-[Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
+[Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17,
+Žin., 2012, Nr. 127-6391 (2012-11-03)
 
 30 straipsnis.
 Fondo valdybos teritoriniai skyriai ir kitos įstaigos
@@ -1752,9 +1788,9 @@ yra Fondo valdybos steigiamos teritorinės įstaigos, kurių pagrindinis uždavi
 – operatyvus Fondo lėšų tvarkymas užtikrinant priskaičiuotų socialinio draudimo
 įmokų surinkimą ir išieškojimą į Fondą laiku ir teisingą socialinio draudimo
 išmokų paskyrimą ir mokėjimą gavėjams. Fondo valdybos teritoriniai skyriai
-pavaldūs ir atskaitingi Fondo valdybai. Fondo valdybos teritoriniam skyriui vadovauja
-direktorius. Jį skiria į pareigas ir atleidžia iš jų Fondo valdybos direktorius
-Valstybės tarnybos įstatymo nustatyta tvarka.
+pavaldūs ir atskaitingi Fondo valdybai. Fondo valdybos teritoriniam skyriui
+vadovauja direktorius. Jį skiria į pareigas ir atleidžia iš jų Fondo valdybos
+direktorius Valstybės tarnybos įstatymo nustatyta tvarka.
 2. Fondo valdybos teritoriniai skyriai
 yra išlaikomi iš Fondo lėšų ir veikia pagal šį įstatymą ir Fondo valdybos
 tvirtinamus Valstybinio socialinio draudimo fondo valdybos teritorinių skyrių
@@ -1770,10 +1806,10 @@ patvirtinta simbolika, atsiskaitomąsias ir specialiųjų lėšų sąskaitas Lie
 Respublikoje registruotose kredito įstaigose ir sudarančios Fondo valdybos
 atitinkamo teritorinio skyriaus finansinių ir biudžeto vykdymo ataskaitų
 rinkinius.
-5. Kitų Fondo įstaigų veiklą reglamentuoja
-jų nuostatai, tvirtinami Fondo valdybos direktoriaus. Šių įstaigų nuostatuose
-nustatomi įstaigų uždaviniai, funkcijos, teisės, darbo organizavimas,
-finansavimas, valdymas, veiklos kontrolė ir kt.
+5. Kitų Fondo įstaigų veiklą
+reglamentuoja jų nuostatai, tvirtinami Fondo valdybos direktoriaus. Šių įstaigų
+nuostatuose nustatomi įstaigų uždaviniai, funkcijos, teisės, darbo
+organizavimas, finansavimas, valdymas, veiklos kontrolė ir kt.
 Straipsnio pakeitimai:
 [Nr. XI-844](../../pakeitimai/2010/XI-844.md), 2010-05-25, Žin., 2010, Nr. 67-3343 (2010-06-10)
 
@@ -1791,12 +1827,12 @@ priverstinį išieškojimą;
 
 2) priima prašymus gauti pensiją,
 pašalpą ar kitą išmoką ir ją skiria;
-3) tvarko apdraustųjų asmenų įskaitą ir
-kontroliuoja duomenų keitimo apdraustųjų asmenų įskaitoje pagrįstumą bei
-išduoda asmenims nustatytos formos valstybinio socialinio draudimo pažymėjimus;
+3) tvarko apdraustųjų asmenų įskaitą ir kontroliuoja
+duomenų keitimo apdraustųjų asmenų įskaitoje pagrįstumą bei išduoda asmenims
+nustatytos formos valstybinio socialinio draudimo pažymėjimus;
 4) analizuoja socialinio draudimo
-rodiklius ir įgyvendina priemones šiems rodikliams pagerinti, teikia
-atitinkamus pasiūlymus Fondo valdybai;
+rodiklius ir įgyvendina priemones šiems rodikliams pagerinti, teikia atitinkamus
+pasiūlymus Fondo valdybai;
 5) Fondo valdybos nustatyta tvarka
 atlieka socialinio draudimo lėšų apskaitą;
 
@@ -1911,8 +1947,7 @@ nustatytoms užimtumo rėmimo priemonėms
 įgyvendinti ir vykdo jų panaudojimo kontrolę.
 Straipsnio pakeitimai:
 [Nr. XI-307](../../pakeitimai/2009/XI-307.md), 2009-06-18, Žin., 2009, Nr. 77-3171 (2009-06-30)
-[Nr. XI-2303](../../pakeitimai/2012/XI-2303.md), 2012-10-17,
-Žin., 2012, Nr. 127-6392 (2012-11-03)
+[Nr. XI-2303](../../pakeitimai/2012/XI-2303.md), 2012-10-17, Žin., 2012, Nr. 127-6392 (2012-11-03)
 
 34 straipsnis.
 Valstybinės ligonių kasos funkcijos socialinio draudimo sistemoje
@@ -1944,9 +1979,8 @@ Fondo administravimo įstaigų teisės
 ir Fondo valdybos teritoriniai skyriai turi teisę tikrinti dokumentus, kuriais
 grindžiamos jų administruojamos socialinio draudimo įmokos ir socialinio
 draudimo išmokos.
-2. Fondo administravimo įstaigų
-valstybės tarnautojai, atlikdami šio įstatymo jiems pavestas funkcijas, turi
-teisę:
+2. Fondo administravimo įstaigų valstybės
+tarnautojai, atlikdami šio įstatymo jiems pavestas funkcijas, turi teisę:
 
 1) neatlygintinai gauti iš įmonių,
 įstaigų bei organizacijų ir kitų asmenų, įskaitant kredito įstaigas, pareigoms
@@ -1969,10 +2003,10 @@ skaičiuojamos socialinio draudimo įmokos, taip pat socialinio draudimo išmoko
 iš Fondo lėšų, palikus dokumentų paėmimo aktą (šiuo atveju draudėjui turi būti
 leidžiama pasidaryti paimamų dokumentų kopijas);
 4) laikinai – iki 30 kalendorinių dienų
-– užantspauduoti dokumentų, vertybinių popierių, pinigų ir materialinių vertybių
-saugojimo vietas (jei įmanoma, netrukdant draudėjo veiklai), daryti dokumentų
-kopijas arba išrašus, žymas ant draudėjo dokumentų, kad būtų išvengta jų
-klastojimo;
+– užantspauduoti dokumentų, vertybinių popierių, pinigų ir materialinių
+vertybių saugojimo vietas (jei įmanoma, netrukdant draudėjo veiklai), daryti
+dokumentų kopijas arba išrašus, žymas ant draudėjo dokumentų, kad būtų išvengta
+jų klastojimo;
 5) duoti draudėjui privalomus vykdyti
 nurodymus socialinio draudimo klausimais;
 6) vadovaudamiesi Administracinių teisės
@@ -2034,8 +2068,8 @@ neįmanoma išieškoti dėl objektyvių priežasčių, arba ją išieškoti neti
 socialiniu ir (arba) ekonominiu požiūriu, kai: nerasta asmens turto arba rastas
 turtas yra nelikvidus (mažai likvidus); išieškojimo išlaidos didesnės už
 išmokos permoką; netikslinga išieškoti išmokos permoką, kadangi sunki fizinio
-asmens ekonominė (socialinė) padėtis: fiziniam asmeniui reikia valstybės
-paramos (asmuo yra pensinio amžiaus, neįgalusis (iki 2005 m. liepos 1 d. – invalidas), asmeniui reikalingas gydymas, medicininė profilaktika ir
+asmens ekonominė (socialinė) padėtis: fiziniam asmeniui reikia valstybės paramos
+(asmuo yra pensinio amžiaus, neįgalusis (iki 2005 m. liepos 1 d. – invalidas), asmeniui reikalingas gydymas, medicininė profilaktika ir
 reabilitacija, asmuo yra bedarbis, gauna socialinę pašalpą) arba tokia parama
 jau teikiama.
 5. Šio straipsnio 4 dalies 1 punkte numatytais
@@ -2058,8 +2092,7 @@ teises ir eidami pareigas, atliekamus veiksmus įformina dokumentais. Jų formas
 nustato Fondo valdyba.
 Straipsnio pakeitimai:
 [Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20, Žin., 2007, Nr. 138-5651 (2007-12-29)
-[Nr. XI-1844](../../pakeitimai/2011/XI-1844.md), 2011-12-22,
-Žin., 2012, Nr. 6-180 (2012-01-10)
+[Nr. XI-1844](../../pakeitimai/2011/XI-1844.md), 2011-12-22, Žin., 2012, Nr. 6-180 (2012-01-10)
 [Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
 
 37 straipsnis. Fondo administravimo įstaigų sprendimų ir veiksmų apskundimas
@@ -2078,9 +2111,9 @@ kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo
 veiksmo atlikimą (neatlikimą) ar sprendimo priėmimą, o skundai dėl nepriimto
 sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti
 nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl
-svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo valdybos
-direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas. Skundų
-nagrinėjimo tvarką Fondo valdyboje nustato Fondo valdybos direktorius.
+svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo
+valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas.
+Skundų nagrinėjimo tvarką Fondo valdyboje nustato Fondo valdybos direktorius.
 3. Šio straipsnio 2 dalyje nustatytais terminais
 pateiktas skundas Fondo valdyboje turi būti išnagrinėtas ir sprendimas dėl jo
 priimtas ne vėliau kaip per 20 darbo dienų nuo skundo gavimo dienos. Šis
@@ -2305,8 +2338,8 @@ RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO
 Lietuvos Respublikos Seimas, Įstatymas
 Nr. VIII-1573, 00.03.16, Žin., 2000,
 Nr.28-763 (00.04.05)
-VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 4, 7, 17, 26, 34, 35, 44 STRAIPSNIŲ
-PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 4, 7, 17, 26, 34, 35, 44
+STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 20.
 Lietuvos Respublikos Seimas, Įstatymas
@@ -2347,7 +2380,8 @@ Lietuvos Respublikos Seimas, Įstatymas
 Nr. IX-98, 2000 12 20, Žin., 2000, Nr.
 111-3570 (2000 12 29)
 VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 3
-STRAIPSNIO PAKEITIMO IR 26, 27 STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS ĮSTATYMAS
+STRAIPSNIO PAKEITIMO IR 26, 27 STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS
+ĮSTATYMAS
 Šis įstatymas
 įsigalioja nuo 2001 m. sausio 1 d.
 
@@ -2379,10 +2413,9 @@ draudimo fondo biudžetą faktiškai sumokėtas sumas.
 valstybinio socialinio draudimo įmokų, delspinigių ir baudų mokėjimo už
 laikotarpį nuo 2000 m. sausio 1 d. iki 2001 m. kovo 1 d.
 3. Individualių (personalinių)
-įmonių savininkai, ūkininkai bei patentus įsigiję asmenys, sukakę senatvės
-pensijos amžių ir gaunantys šalpos (socialinę) pensiją, atleidžiami nuo
-nesumokėtų valstybinio socialinio draudimo įmokų, delspinigių ir baudų
-mokėjimo.
+įmonių savininkai, ūkininkai bei patentus įsigiję asmenys, sukakę senatvės pensijos
+amžių ir gaunantys šalpos (socialinę) pensiją, atleidžiami nuo nesumokėtų
+valstybinio socialinio draudimo įmokų, delspinigių ir baudų mokėjimo.
 
 26.
 Lietuvos Respublikos Seimas,
@@ -2409,8 +2442,7 @@ nuo 2004 m. sausio 1 d. Valstybinio socialinio draudimo įstatymo 44 straipsnio
 Pakeitimai:
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1229](../../pakeitimai/2002/IX-1229.md), 2002-12-10,
-Žin., 2002, Nr. 123-5521 (2002-12-24)
+[Nr. IX-1229](../../pakeitimai/2002/IX-1229.md), 2002-12-10, Žin., 2002, Nr. 123-5521 (2002-12-24)
 VALSTYBINIO SOCIALINIO DRAUDIMO
 ĮSTATYMO 1, 2, 34, 36, 37(1), 38, 42, 43, 44, 45, 46 STRAIPSNIŲ PAKEITIMO IR
 PAPILDYMO ĮSTATYMO 11, 12, 13 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
@@ -2582,8 +2614,8 @@ STRAIPSNIŲ PRIPAŽINIMO NEGALIOJANČIAIS IR 6 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 44.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1068](../../pakeitimai/2007/X-1068.md), 2007-04-03, Žin., 2007, Nr. 43-1630 (2007-04-19)
-VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 8 STRAIPSNIO
-PAPILDYMO ĮSTATYMAS
+VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 8
+STRAIPSNIO PAPILDYMO ĮSTATYMAS
 Šis įstatymas įsigalioja nuo 2007 m. liepos 1 d.
 
 45.
@@ -2616,8 +2648,8 @@ Lietuvos Respublikos Seimas,
 [Nr. XI-92](../../pakeitimai/2008/XI-92.md), 2008-12-19,
 Žin., 2008, Nr. 149-6018 (2008-12-30)
 VALSTYBINIO SOCIALINIO DRAUDIMO
-ĮSTATYMO 4, 5 IR 9 STRAIPSNIŲ PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PRIPAŽINIMO NETEKUSIU
-GALIOS ĮSTATYMAS
+ĮSTATYMO 4, 5 IR 9 STRAIPSNIŲ PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PRIPAŽINIMO
+NETEKUSIU GALIOS ĮSTATYMAS
 
 48.
 Lietuvos
@@ -2719,7 +2751,8 @@ sausio 1 d.
 53.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. XI-637](../../pakeitimai/2009/XI-637.md), 2009-12-22, Žin., 2009, Nr. 159-7208 (2009-12-31)
+[Nr. XI-637](../../pakeitimai/2009/XI-637.md), 2009-12-22,
+Žin., 2009, Nr. 159-7208 (2009-12-31)
 VALSTYBINIO
 SOCIALINIO DRAUDIMO ĮSTATYMO 2, 4, 8, 9, 10, 16 STRAIPSNIŲ PAKEITIMO IR
 PAPILDYMO ĮSTATYMAS
@@ -2815,8 +2848,7 @@ SOCIALINIO DRAUDIMO ĮSTATYMO 5, 7 IR 9 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 įstatymas, išskyrus 5 straipsnį, įsigalioja 2011 m. sausio 1 d.
 
 59.
-Lietuvos Respublikos Seimas,
-Įstatymas
+Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1167](../../pakeitimai/2010/XI-1166.md), 2010-11-23, Žin., 2010, Nr. 145-7424 (2010-12-11)
 VALSTYBINIO
 SOCIALINIO DRAUDIMO ĮSTATYMO 2, 7, 8, 9 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
@@ -2842,7 +2874,8 @@ VALSTYBINIO SOCIALINIO DRAUDIMO
 
 62.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-1792](../../pakeitimai/2011/XI-1792.md), 2011-12-13, Žin., 2011, Nr. 160-7561 (2011-12-28)
+[Nr. XI-1792](../../pakeitimai/2011/XI-1792.md), 2011-12-13,
+Žin., 2011, Nr. 160-7561 (2011-12-28)
 VALSTYBINIO SOCIALINIO DRAUDIMO
 ĮSTATYMO 4, 7, 8, 16, 19 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šis
@@ -2854,8 +2887,8 @@ galioja iki 2012 m. liepos 31 d.
 rugpjūčio 1 d.
 Šio įstatymo 2 straipsnio 2 dalis
 galioja iki 2013 m. gruodžio 31 d.
-Šio įstatymo 2 straipsnio 3 dalis įsigalioja 2014 m.
-sausio 1 d.
+Šio įstatymo 2 straipsnio 3 dalis įsigalioja 2014 m. sausio
+1 d.
 Šis
 įstatymas keistas:
 Lietuvos
@@ -2890,8 +2923,17 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
 VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 2, 3, 4, 5, 16, 17,
 21, 22, 25, 26, 27, 29, 31, 36 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+Šis įstatymas, išskyrus 15 straipsnio 2 dalį, įsigalioja
+2013-01-01.
+
+66.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2298](../../pakeitimai/2012/XI-2298.md), 2012-10-17, Žin., 2012, Nr. 129-6472 (2012-11-08)
+VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 4 STRAIPSNIO
+PAKEITIMO ĮSTATYMAS
+Šis įstatymas įsigalioja 2013-01-01.
 
 *** Pabaiga ***
 
-Redagavo Aušra Bodin (2012-11-05)
+Redagavo Aušra Bodin (2012-11-08)
                   aubodi@lrs.lt
