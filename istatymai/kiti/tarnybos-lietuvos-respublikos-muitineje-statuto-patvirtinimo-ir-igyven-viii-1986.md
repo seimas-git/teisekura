@@ -203,7 +203,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-2261](../../pakeitimai/2012/XI-2261.md), 2012-10-02, Žin., 2012, Nr. 122-6120 (2012-10-20), i. k. 1121010ISTA0XI-2261
 
-2. Konkursas į muitinės pareigūno pareigas skelbiamas oficialaus leidinio „Valstybės žinios“ priede „Informaciniai pranešimai“.
+2. Konkursas į muitinės pareigūno pareigas skelbiamas Muitinės departamento interneto svetainėje. Konkursas į Muitinės departamento generalinio direktoriaus pareigas skelbiamas ir Finansų ministerijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2345](../../pakeitimai/2012/XI-2345.md), 2012-11-06, Žin., 2012, Nr. 132-6673 (2012-11-15), i. k. 1121010ISTA0XI-2345
 
 3. Konkurso ir atrankos organizavimo tvarką tvirtina finansų ministras.
 
@@ -1135,3 +1137,8 @@ Lietuvos Respublikos tarnybos Lietuvos Respublikos muitinėje statuto 4, 6, 11, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-455](../../pakeitimai/2013/XII-455.md), 2013-07-02, Žin., 2013, Nr. 78-3934 (2013-07-20), i. k. 1131010ISTA0XII-455
 Lietuvos Respublikos tarnybos Lietuvos Respublikos muitinėje statuto 40, 49 straipsnių pakeitimo ir 41, 43 straipsnių pripažinimo netekusiais galios įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2345](../../pakeitimai/2012/XI-2345.md), 2012-11-06, Žin., 2012, Nr. 132-6673 (2012-11-15), i. k. 1121010ISTA0XI-2345
+Lietuvos Respublikos tarnybos Lietuvos Respublikos muitinėje statuto patvirtinimo ir įgyvendinimo įstatymo 11 straipsnio pakeitimo įstatymas
