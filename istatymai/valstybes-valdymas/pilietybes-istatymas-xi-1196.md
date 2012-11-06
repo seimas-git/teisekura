@@ -501,9 +501,10 @@ Valstybės ir savivaldybių institucijos ir įstaigos pagal savo kompetenciją p
 
 36 straipsnis. Sprendimų dėl Lietuvos Respublikos pilietybės skelbimas
 
-1. Respublikos Prezidento dekretai dėl Lietuvos Respublikos pilietybės suteikimo ir Lietuvos Respublikos pilietybės grąžinimo įstatymų nustatyta tvarka skelbiami oficialiame leidinyje „Valstybės žinios“.
+Respublikos Prezidento dekretai dėl Lietuvos Respublikos pilietybės suteikimo ir Lietuvos Respublikos pilietybės grąžinimo, vidaus reikalų ministro įsakymai dėl Lietuvos Respublikos pilietybės atkūrimo ir Lietuvos Respublikos pilietybės netekimo, taip pat galutiniai ir neskundžiami administracinių teismų sprendimai dėl Lietuvos Respublikos pilietybės netekimo įstatymų nustatyta tvarka skelbiami Teisės aktų registre.
 
-2. Vidaus reikalų ministro įsakymai dėl Lietuvos Respublikos pilietybės atkūrimo ir Lietuvos Respublikos pilietybės netekimo, taip pat galutiniai ir neskundžiami administracinių teismų sprendimai dėl Lietuvos Respublikos pilietybės netekimo skelbiami oficialaus leidinio „Valstybės žinios“ priede „Informaciniai pranešimai“.
+Straipsnio pakeitimai:
+[Nr. XI-2333](../../pakeitimai/2013/XI-2333.md), 2012-11-06, Žin., 2012, Nr. 132-6661 (2012-11-15), i. k. 1121010ISTA0XI-2333
 
 VII SKYRIUS
 PRAŠYMAI DĖL LIETUVOS RESPUBLIKOS PILIETYBĖS
