@@ -148,7 +148,9 @@ Straipsnio pakeitimai:
 
 5. Asmuo, kurio prašymas per šio straipsnio 4 dalyje nustatytą terminą nepatenkinamas, turi teisę įstatymų nustatyta tvarka kreiptis į teismą.
 
-6. Duomenys apie teismo ekspertus, įrašytus į Lietuvos Respublikos teismo ekspertų sąrašą ar iš jo išbrauktus, skelbiami „Valstybės žinių“ priede „Informaciniai pranešimai“.
+6. Duomenys apie teismo ekspertus, įrašytus į Lietuvos Respublikos teismo ekspertų sąrašą ar iš jo išbrauktus, skelbiami Teisingumo ministerijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2347](../../pakeitimai/2013/XI-2347.md), 2012-11-06, Žin., 2012, Nr. 132-6675 (2012-11-15), i. k. 1121010ISTA0XI-2347
 
 9 straipsnis. Išbraukimas iš Lietuvos Respublikos teismo ekspertų sąrašo
 
