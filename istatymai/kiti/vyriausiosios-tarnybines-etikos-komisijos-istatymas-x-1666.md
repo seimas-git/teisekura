@@ -180,7 +180,9 @@ VTEK:
 
 10) siekdama kuo plačiau įtraukti visuomenę į demokratinius valstybės valdymo kontrolės mechanizmus, periodiškai informuoja visuomenę, valstybės ir savivaldybių institucijas apie valstybinėje tarnyboje dirbančių asmenų tarnybinės etikos ir elgesio normų bei jas reglamentuojančių teisės aktų reikšmę ir svarbą valstybės valdymui;
 
-11) informuoja visuomenę apie savo veiklą VTEK interneto tinklalapyje. VTEK sprendimai ir rezoliucijos gali būti skelbiami leidinyje „Valstybės žinios“ ir kituose informacinio pobūdžio leidiniuose.
+11) informuoja visuomenę apie savo veiklą VTEK interneto svetainėje. VTEK sprendimai ir rezoliucijos gali būti skelbiami informacinio pobūdžio leidiniuose.
+Straipsnio punkto pakeitimai:
+[Nr. XI-2357](../../pakeitimai/2012/XI-2357.md), 2012-11-06, Žin., 2012, Nr. 132-6685 (2012-11-15), i. k. 1121010ISTA0XI-2357
 
 18 straipsnis. VTEK teisės
 
@@ -224,7 +226,9 @@ VTEK:
 
 1. VTEK iki kiekvienų metų kovo 1 dienos pateikia Seimui rašytinę praėjusių kalendorinių metų veiklos ataskaitą.
 
-2. VTEK veiklos ataskaita paskelbiama VTEK interneto tinklalapyje.
+2. VTEK veiklos ataskaita paskelbiama VTEK interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2357](../../pakeitimai/2012/XI-2357.md), 2012-11-06, Žin., 2012, Nr. 132-6685 (2012-11-15), i. k. 1121010ISTA0XI-2357
 
 KETVIRTASIS SKIRSNIS
 PRANEŠIMŲ, SKUNDŲ ARBA PRAŠYMŲ PRIĖMIMAS IR TYRIMAS, VYRIAUSIOSIOS TARNYBINĖS ETIKOS KOMISIJOS SPRENDIMŲ PRIĖMIMAS
@@ -392,3 +396,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1777](../../pakeitimai/2008/X-1777.md), 2008-11-06, Žin., 2008, Nr. 131-5027 (2008-11-15), i. k. 1081010ISTA00X-1777
 Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo 16 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2357](../../pakeitimai/2012/XI-2357.md), 2012-11-06, Žin., 2012, Nr. 132-6685 (2012-11-15), i. k. 1121010ISTA0XI-2357
+Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo 17 ir 19 straipsnių pakeitimo įstatymas
