@@ -156,9 +156,10 @@ Straipsnio dalies pakeitimai:
 
 3. Vadovaudamasi Odontologijos praktikos licencijavimo taisyklių nustatyta tvarka, licencijos galiojimą panaikina licencijas išduodanti institucija savo iniciatyva arba kai dėl to kreipiasi šio straipsnio 4 dalyje nurodytos institucijos šio straipsnio 1 dalyje nurodytais pagrindais.
 
-4. Dėl licencijos galiojimo panaikinimo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
+4. Dėl licencijos galiojimo panaikinimo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
 Straipsnio dalies pakeitimai:
 [Nr. XI-713](../../pakeitimai/2010/XI-713.md), 2010-03-30, Žin., 2010, Nr. 41-1938 (2010-04-10), i. k. 1101010ISTA00XI-713
+[Nr. XI-2372](../../pakeitimai/2012/XI-2372.md), 2012-11-06, Žin., 2012, Nr. 135-6863 (2012-11-22), i. k. 1121010ISTA0XI-2372
 
 5. Atsižvelgdamas į interneto tinklalapyje paskelbtą licencijas išduodančios institucijos sprendimą panaikinti licencijos galiojimą, darbdavys privalo nutraukti darbo sutartį su odontologu be įspėjimo Lietuvos Respublikos darbo kodekso nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -194,9 +195,10 @@ Straipsnio dalies pakeitimai:
 
 5. Licencijos galiojimo sustabdymas panaikinamas Odontologijos praktikos licencijavimo taisyklių nustatyta tvarka.
 
-6. Dėl licencijos galiojimo sustabdymo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
+6. Dėl licencijos galiojimo sustabdymo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, savivaldybės gydytojas, asmens sveikatos priežiūros įstaigos vadovas, atitinkamos odontologų profesinės organizacijos, pacientų teises ginančios organizacijos.
 Straipsnio dalies pakeitimai:
 [Nr. XI-713](../../pakeitimai/2010/XI-713.md), 2010-03-30, Žin., 2010, Nr. 41-1938 (2010-04-10), i. k. 1101010ISTA00XI-713
+[Nr. XI-2372](../../pakeitimai/2012/XI-2372.md), 2012-11-06, Žin., 2012, Nr. 135-6863 (2012-11-22), i. k. 1121010ISTA0XI-2372
 
 TREČIASIS SKIRSNIS
 ODONTOLOGO PROFESINĖS TEISĖS, PAREIGOS IR ATSAKOMYBĖ.
@@ -302,3 +304,8 @@ Lietuvos Respublikos odontologijos praktikos įstatymo 2, 3, 4 straipsnių ir pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-887](../../pakeitimai/2010/XI-498.md), 2010-06-08, Žin., 2010, Nr. 71-3559 (2010-06-19), i. k. 1101010ISTA00XI-887
 Lietuvos Respublikos odontologijos praktikos įstatymo 4 ir 5 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2372](../../pakeitimai/2012/XI-2372.md), 2012-11-06, Žin., 2012, Nr. 135-6863 (2012-11-22), i. k. 1121010ISTA0XI-2372
+Lietuvos Respublikos odontologijos praktikos įstatymo 5 ir 7 straipsnių pakeitimo įstatymas
