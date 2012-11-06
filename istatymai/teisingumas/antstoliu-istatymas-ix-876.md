@@ -93,7 +93,9 @@ Straipsnio dalies pakeitimai:
 
 4. Antstoliu paskirtas asmuo, prisiekęs šio Įstatymo nustatyta tvarka, įrašomas į Lietuvos antstolių sąrašą, jam išduodamas liudijimas, patvirtinantis teisę vykdyti antstolio veiklą, ir antstolio pažymėjimas bei ženklas.
 
-5. Lietuvos antstolių sąrašą sudaro ir tvarko Teisingumo ministerija. Teisingumo ministras Lietuvos antstolių sąrašą skelbia „Valstybės žiniose“.
+5. Lietuvos antstolių sąrašą sudaro ir tvarko Teisingumo ministerija. Teisingumo ministras Lietuvos antstolių sąrašą skelbia Teisingumo ministerijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2317](../../pakeitimai/2012/XI-2317.md), 2012-11-06, Žin., 2012, Nr. 132-6645 (2012-11-15), i. k. 1121010ISTA0XI-2317
 
 6. Teisingumo ministro įsakymas dėl asmens skyrimo antstoliu ar atsisakymas skirti antstoliu Administracinių bylų teisenos įstatymo nustatyta tvarka gali būti skundžiamas teismui.
 
@@ -698,7 +700,9 @@ ANTSTOLIŲ SAVIVALDA
 
 4) tvirtina Lietuvos antstolių rūmų prezidiumo darbo reglamentą;
 
-5) priima Lietuvos antstolių rūmų įstatus, Antstolių profesinės etikos kodeksą; teisingumo ministras juos skelbia „Valstybės žiniose“;
+5) priima Lietuvos antstolių rūmų įstatus, Antstolių profesinės etikos kodeksą; teisingumo ministras juos skelbia Teisės aktų registre;
+Straipsnio punkto pakeitimai:
+[Nr. XI-2317](../../pakeitimai/2012/XI-2317.md), 2012-11-06, Žin., 2012, Nr. 132-6645 (2012-11-15), i. k. 1121010ISTA0XI-2317
 
 6) Lietuvos antstolių rūmų prezidiumo teikimu tvirtina įmokų Lietuvos antstolių rūmams dydį;
 
@@ -788,3 +792,8 @@ Lietuvos Respublikos antstolių įstatymo 10, 32 straipsnių pakeitimo ir papild
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1483](../../pakeitimai/2011/XI-1483.md), 2011-06-21, Žin., 2011, Nr. 85-4129 (2011-07-13), i. k. 1111010ISTA0XI-1483
 Lietuvos Respublikos antstolių įstatymo papildymo 43-1 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2317](../../pakeitimai/2012/XI-2317.md), 2012-11-06, Žin., 2012, Nr. 132-6645 (2012-11-15), i. k. 1121010ISTA0XI-2317
+Lietuvos Respublikos antstolių įstatymo 8 ir 47 straipsnių pakeitimo įstatymas
