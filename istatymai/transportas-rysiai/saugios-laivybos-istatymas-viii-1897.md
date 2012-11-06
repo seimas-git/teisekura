@@ -143,7 +143,9 @@ SAUGIOS LAIVYBOS VALSTYBINIO ADMINISTRAVIMO ORGANIZAVIMAS
 
 3. Įgaliotų klasifikacinių bendrovių teisės ir pareigos, Lietuvos Respublikos vardu atliekant laivų techninę priežiūrą bei apžiūrą ir išduodant laivams atitinkamus dokumentus, nustatomos pagal sutartis, sudarytas tarp Administracijos ir įgaliotų klasifikacinių bendrovių. Tokios sutartys sudaromos pagal susisiekimo ministro patvirtintas standartines sutarčių sąlygas.
 
-4. Administracija atlieka įgaliotų klasifikacinių bendrovių veiklos priežiūrą, skelbia „Valstybės žiniose“ informaciją apie naujas įgaliotas klasifikacines bendroves ir apie įgaliotas klasifikacines bendroves, kurių teisė Lietuvos Respublikos vardu vykdyti techninę priežiūrą sustabdyta susisiekimo ministro nustatyta tvarka.
+4. Administracija atlieka įgaliotų klasifikacinių bendrovių veiklos priežiūrą, skelbia interneto svetainėje informaciją apie naujas įgaliotas klasifikacines bendroves ir apie įgaliotas klasifikacines bendroves, kurių teisė Lietuvos Respublikos vardu vykdyti techninę priežiūrą sustabdyta susisiekimo ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2337](../../pakeitimai/2013/XI-2337.md), 2012-11-06, Žin., 2012, Nr. 132-6665 (2012-11-15), i. k. 1121010ISTA0XI-2337
 
 5 straipsnis. Lietuvos saugios laivybos administracija
 
