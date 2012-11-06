@@ -178,7 +178,9 @@ Straipsnio dalies pakeitimai:
 
 2. Panaikinus licencijos galiojimą remiantis šio straipsnio 1 dalies 4, 6 ar 7 punktu, panaikinamas visų turimų licencijų, suteikiančių teisę verstis medicinos gydytojo, šeimos gydytojo ar gydytojo specialisto praktika, galiojimas.
 
-3. Licencijos galiojimą, vadovaudamasi Medicinos praktikos licencijavimo taisyklių nustatyta tvarka, panaikina licencijas išduodanti institucija savo iniciatyva arba kai dėl to kreipiasi šiame straipsnyje nurodytos institucijos šio straipsnio 1 dalyje nurodytais pagrindais, vadovaudamasi Medicinos praktikos licencijavimo taisyklių nustatyta tvarka. Dėl licencijų galiojimo panaikinimo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, asmens sveikatos priežiūros įstaigų steigėjai ar jų įgaliotų institucijų vadovai, asmens sveikatos priežiūros įstaigos vadovas, gydytojų profesinės organizacijos, pacientų teises ginančios organizacijos.
+3. Licencijos galiojimą, vadovaudamasi Medicinos praktikos licencijavimo taisyklių nustatyta tvarka, panaikina licencijas išduodanti institucija savo iniciatyva arba kai dėl to kreipiasi šiame straipsnyje nurodytos institucijos šio straipsnio 1 dalyje nurodytais pagrindais, vadovaudamasi Medicinos praktikos licencijavimo taisyklių nustatyta tvarka. Dėl licencijų galiojimo panaikinimo į licencijas išduodančią instituciją turi teisę kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, asmens sveikatos priežiūros įstaigų steigėjai ar jų įgaliotų institucijų vadovai, asmens sveikatos priežiūros įstaigos vadovas, gydytojų profesinės organizacijos, pacientų teises ginančios organizacijos.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2371](../../pakeitimai/2012/XI-2371.md), 2012-11-06, Žin., 2012, Nr. 135-6862 (2012-11-22), i. k. 1121010ISTA0XI-2371
 
 4. Licencijas išduodanti institucija apie sprendimą panaikinti licencijos galiojimą praneša įstaigos, kurioje gydytojas dirbo, vadovui arba jo įgaliotam atstovui.
 
@@ -314,3 +316,8 @@ Lietuvos Respublikos medicinos praktikos įstatymo 1, 2, 3, 4 straipsnių ir pri
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-884](../../pakeitimai/2010/XI-884.md), 2010-06-08, Žin., 2010, Nr. 71-3556 (2010-06-19), i. k. 1101010ISTA00XI-884
 Lietuvos Respublikos medicinos praktikos įstatymo 4 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2371](../../pakeitimai/2012/XI-2371.md), 2012-11-06, Žin., 2012, Nr. 135-6862 (2012-11-22), i. k. 1121010ISTA0XI-2371
+Lietuvos Respublikos medicinos praktikos įstatymo 6 straipsnio pakeitimo įstatymas
