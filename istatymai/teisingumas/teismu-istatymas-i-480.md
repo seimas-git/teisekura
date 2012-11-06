@@ -248,15 +248,27 @@ SKIRSNIS
 APYLINKIŲ
 TEISMAI
 
-14 straipsnis. Apylinkės
-teismas
+14 straipsnis. Apylinkės teismas
 Apylinkės
 teismas susideda iš šio teismo pirmininko, pirmininko pavaduotojo (-ų) ir kitų
 teisėjų. Teismo pirmininko pavaduotojas gali būti skiriamas teisme, kuriame yra
 ne mažiau kaip dešimt teisėjų. Apylinkės teisme, kuriame yra daugiau kaip
 dvidešimt teisėjų, gali būti skiriami du pirmininko pavaduotojai.
+Straipsnio
+redakcija nuo 2013-01-01:
+14
+straipsnis. Apylinkės teismas
+Apylinkės
+teismas susideda iš šio teismo pirmininko, pirmininko pavaduotojo (pavaduotojų)
+ir kitų teisėjų. Teismo pirmininko pavaduotojas gali būti skiriamas apylinkės
+teisme, kuriame yra ne mažiau kaip dešimt teisėjų. Apylinkės teisme, kuriame
+yra daugiau kaip dvidešimt teisėjų, gali būti skiriami du teismo pirmininko
+pavaduotojai, apylinkės teisme, kuriame yra daugiau kaip penkiasdešimt teisėjų,
+– trys teismo pirmininko pavaduotojai, apylinkės teisme, kuriame yra daugiau
+kaip aštuoniasdešimt teisėjų, – keturi teismo pirmininko pavaduotojai.
 Straipsnio pakeitimai:
 [Nr. XI-1845](../../pakeitimai/2011/XI-1845.md), 2011-12-22, Žin., 2012, Nr. 6-181 (2012-01-10)
+[Nr. XI-2313](../../pakeitimai/2012/XI-2313.md), 2012-11-06, Žin., 2012, Nr. 132-6641 (2012-11-15)
 
 15
 straipsnis. Apylinkės teismo kompetencija
@@ -318,8 +330,8 @@ instancija civilinėms byloms, įstatymų priskirtoms jo kompetencijai;
 2) yra pirmoji
 instancija baudžiamosioms byloms, įstatymų priskirtoms jo kompetencijai;
 3)
-yra apeliacinė instancija byloms dėl apylinkių teismų sprendimų, nuosprendžių, nutarčių,
-nutarimų ir įsakymų;
+yra apeliacinė instancija byloms dėl apylinkių teismų sprendimų, nuosprendžių,
+nutarčių, nutarimų ir įsakymų;
 4) atlieka kitas
 jo kompetencijai įstatymų priskirtas funkcijas.
 
@@ -331,8 +343,8 @@ APELIACINIS TEISMAS
 20
 straipsnis. Lietuvos apeliacinis teismas
 1. Lietuvos
-apeliacinis teismas (toliau – Apeliacinis teismas) susideda iš šio teismo
-pirmininko, skyrių pirmininkų ir kitų teisėjų.
+apeliacinis teismas (toliau – Apeliacinis teismas) susideda iš šio teismo pirmininko,
+skyrių pirmininkų ir kitų teisėjų.
 2. Apeliaciniame
 teisme yra Civilinių bylų skyrius ir Baudžiamųjų bylų skyrius.
 3. Teisėjus į Apeliacinio teismo Civilinių bylų ir Baudžiamųjų bylų
@@ -406,8 +418,7 @@ tvarka
 Civilinių bylų ir Baudžiamųjų bylų skyrių pirmininkai, taip pat po septynis
 Civilinių bylų skyriaus ir Baudžiamųjų bylų skyriaus didžiausią Aukščiausiojo
 Teismo teisėjo darbo stažą turinčius teisėjus.
-2. Aukščiausiojo Teismo senato pirmininkas yra Aukščiausiojo Teismo
-pirmininkas.
+2. Aukščiausiojo Teismo senato pirmininkas yra Aukščiausiojo Teismo pirmininkas.
 3. Aukščiausiojo Teismo senatas iš savo narių ketveriems metams išrenka
 Senato sekretorių.
 
@@ -417,8 +428,8 @@ Aukščiausiojo Teismo senatas:
 atskirų kategorijų bylose apibendrinimo apžvalgas ir teikia rekomendacinius
 išaiškinimus;
 2) svarsto medžiagos paskelbimo Aukščiausiojo Teismo biuletenyje
-būtinumą, išskyrus šio Įstatymo 23 straipsnio 2 dalies 1 ir 2 punktuose numatytus
-atvejus;
+būtinumą, išskyrus šio Įstatymo 23 straipsnio 2 dalies 1 ir 2 punktuose
+numatytus atvejus;
 3) sprendžia kitus Senato kompetencijai įstatymų priskirtus klausimus;
 4) Aukščiausiojo Teismo pirmininko teikimu sprendžia kitus šio teismo
 veiklos klausimus.
@@ -438,8 +449,8 @@ generalinio prokuroro pavaduotojas, Advokatų tarybos pirmininko pavaduotojas.
 4. Aukščiausiojo Teismo senato posėdžiuose gali dalyvauti kitų teismų
 pirmininkai, jų pavaduotojai, skyrių pirmininkai ir kiti teisėjai.
 5. Aukščiausiojo Teismo senato posėdžio darbotvarkė ne
-vėliau kaip prieš dešimt dienų iki Senato posėdžio pranešama, dokumentų nuorašai
-ir projektai išsiunčiami Senato nariams, kitiems Aukščiausiojo Teismo
+vėliau kaip prieš dešimt dienų iki Senato posėdžio pranešama, dokumentų
+nuorašai ir projektai išsiunčiami Senato nariams, kitiems Aukščiausiojo Teismo
 teisėjams, Apeliacinio teismo, Lietuvos vyriausiojo administracinio teismo,
 apygardų teismų, apygardų administracinių teismų ir apylinkių teismų
 pirmininkams, Seimo Teisės ir teisėtvarkos komiteto pirmininkui, teisingumo
@@ -625,15 +636,15 @@ Straipsnio pakeitimai:
 35 straipsnis. Teismo posėdžių
 salės simbolika ir teismo posėdžio dalyvių skiriamieji
 ženklai
-1. Teismo posėdžių salėje turi būti Lietuvos valstybės vėliava ir Lietuvos
-valstybės herbas.
+1. Teismo posėdžių salėje turi būti Lietuvos valstybės vėliava ir
+Lietuvos valstybės herbas.
 2. Teisėjai bylas nagrinėja dėvėdami mantijas ir ženklus su Lietuvos
 valstybės herbu.
 3. Teismo posėdžio metu advokatai ir prokurorai dėvi mantijas.
 
 36 straipsnis. Teismo sudėtis
-1. Apylinkės teisme bylas nagrinėja vienas teisėjas, turintis visus
-proceso įstatymuose numatytus teismo įgaliojimus. Įstatymų nustatytais atvejais
+1. Apylinkės teisme bylas nagrinėja vienas teisėjas, turintis visus proceso
+įstatymuose numatytus teismo įgaliojimus. Įstatymų nustatytais atvejais
 apylinkės teisme bylas gali nagrinėti trijų teisėjų kolegija.
 2. Apygardos
 administraciniame teisme, apygardos teisme bylas nagrinėja trijų teisėjų
@@ -645,8 +656,8 @@ teisėjų kolegija.
 kolegija, išplėstinė penkių teisėjų kolegija arba Vyriausiojo administracinio
 teismo plenarinė sesija.
 4. Apeliaciniame
-teisme bylas nagrinėja trijų teisėjų kolegija. Įstatymų nustatytais atvejais bylą
-Apeliaciniame teisme gali nagrinėti mišri Civilinių bylų skyriaus ir
+teisme bylas nagrinėja trijų teisėjų kolegija. Įstatymų nustatytais atvejais
+bylą Apeliaciniame teisme gali nagrinėti mišri Civilinių bylų skyriaus ir
 Baudžiamųjų bylų skyriaus trijų teisėjų kolegija.
 5.
 Aukščiausiajame Teisme bylas nagrinėja trijų teisėjų kolegija, išplėstinė
@@ -669,17 +680,17 @@ balsas.
 8. Aukščiausiojo Teismo skyriaus plenarinei sesijai
 pirmininkauja Aukščiausiojo Teismo pirmininkas, o jei jis skyriaus plenarinės
 sesijos posėdyje nedalyvauja, – pirmininko paskirtas skyriaus, kuriame
-nagrinėjama byla, pirmininkas. Jei Aukščiausiojo Teismo pirmininkas ir skyriaus,
-kuriame nagrinėjama byla, pirmininkas skyriaus plenarinės sesijos posėdyje
-nedalyvauja, skyriaus plenarinei sesijai pirmininkauja Aukščiausiojo Teismo
-pirmininko paskirtas vienas skyriaus, kuriame nagrinėjama byla, teisėjas.
-Aukščiausiojo Teismo skyriaus plenarinės sesijos posėdis yra teisėtas, jeigu
-jame dalyvauja ne mažiau kaip du trečdaliai skyriaus teisėjų. Aukščiausiojo
-Teismo skyriaus plenarinėje sesijoje, nagrinėjančioje bylą, kurios procesas
-atnaujintas, Aukščiausiojo Teismo pirmininko patvarkymu gali dalyvauti kito
-skyriaus teisėjai. Sprendimas priimamas plenarinės sesijos posėdyje
-dalyvaujančių teisėjų balsų dauguma. Jei balsai pasiskirsto po lygiai, lemia
-sesijos posėdžio pirmininko balsas.
+nagrinėjama byla, pirmininkas. Jei Aukščiausiojo Teismo pirmininkas ir
+skyriaus, kuriame nagrinėjama byla, pirmininkas skyriaus plenarinės sesijos
+posėdyje nedalyvauja, skyriaus plenarinei sesijai pirmininkauja Aukščiausiojo
+Teismo pirmininko paskirtas vienas skyriaus, kuriame nagrinėjama byla,
+teisėjas. Aukščiausiojo Teismo skyriaus plenarinės sesijos posėdis yra
+teisėtas, jeigu jame dalyvauja ne mažiau kaip du trečdaliai skyriaus teisėjų.
+Aukščiausiojo Teismo skyriaus plenarinėje sesijoje, nagrinėjančioje bylą,
+kurios procesas atnaujintas, Aukščiausiojo Teismo pirmininko patvarkymu gali
+dalyvauti kito skyriaus teisėjai. Sprendimas priimamas plenarinės sesijos
+posėdyje dalyvaujančių teisėjų balsų dauguma. Jei balsai pasiskirsto po lygiai,
+lemia sesijos posėdžio pirmininko balsas.
 9. Teisėjams ir teisėjų kolegijoms bylos visais atvejais paskirstomos
 taip, kad būtų užtikrinta proceso šalių ir proceso dalyvių teisė į nepriklausomą ir
 nešališką teismą.
@@ -691,9 +702,9 @@ turi užtikrinti, kad bylos teisėjams būtų paskirstomos ir teisėjų kolegijo
 būtų sudaromos atsižvelgiant į teisėjų specializaciją, darbo krūvio tolygumą,
 bylų sudėtingumą, teisėjų kolegijų sudėties rotaciją, tos pačios sudėties
 teisėjų kolegijos maksimalią veiklos trukmę, įstatymuose numatytus draudimus
-teisėjui nagrinėti konkrečią bylą, teisėjo ar teisėjų kolegijos sudėties
-pakeitimą, teisėjų nušalinimo ar nusišalinimo aplinkybes, laikinojo
-nedarbingumo, atostogų ar komandiruotės atvejus.
+teisėjui nagrinėti konkrečią bylą, teisėjo ar teisėjų kolegijos sudėties pakeitimą,
+teisėjų nušalinimo ar nusišalinimo aplinkybes, laikinojo nedarbingumo, atostogų
+ar komandiruotės atvejus.
 Straipsnio pakeitimai:
 [Nr. IX-1508](../../pakeitimai/2003/IX-1508.md), 2003-04-17, Žin., 2003, Nr. 42-1914 (2003-05-01)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
@@ -715,8 +726,8 @@ ar administracinis) byloje vyrauja.
 kyla abejonių dėl bylos rūšinio teismingumo bendrosios kompetencijos ar
 administraciniam teismui, šiuos klausimus rašytinio proceso tvarka išsprendžia
 speciali teisėjų kolegija, į kurią įeina Aukščiausiojo Teismo Civilinių bylų
-skyriaus pirmininkas, Vyriausiojo administracinio teismo pirmininko
-pavaduotojas ir po vieną šių teismų pirmininkų paskirtą teisėją.
+skyriaus pirmininkas, Vyriausiojo administracinio teismo pirmininko pavaduotojas
+ir po vieną šių teismų pirmininkų paskirtą teisėją.
 4. Šio
 straipsnio 3 dalyje numatytais atvejais bendrosios kompetencijos teismas
 motyvuotą nutartį dėl bylos rūšinio teismingumo klausimų sprendimo paduoda per
@@ -742,8 +753,8 @@ konstatuoja bylos rūšinio teismingumo taisyklių pažeidimą, žemesnės insta
 teismų procesiniai sprendimai, kuriais ginčas išspręstas iš esmės, netenka
 teisinės galios ir byla pagal rūšinį teismingumą perduodama nagrinėti
 atitinkamos kompetencijos teismui.
-8. Kai byla bendrosios
-kompetencijos teismui perduodama iš administracinio teismo arba
+8. Kai byla
+bendrosios kompetencijos teismui perduodama iš administracinio teismo arba
 administraciniam teismui – iš bendrosios kompetencijos teismo, teismas nustato
 dalyvaujančių byloje asmenų procesinę padėtį ir prireikus imasi priemonių
 procesinių dokumentų trūkumams pašalinti.
@@ -760,18 +771,18 @@ proceso bylomis susiję elektroniniai duomenys teismuose yra tvarkomi,
 technologijas Teisėjų tarybos nustatyta tvarka, suderinta su Lietuvos
 vyriausiuoju archyvaru. Bylos dėl teismo įsakymo išdavimo, taip pat kitos
 Teisėjų tarybos nustatytos bylos ir su teismo procesu susijusi informacija gali
-būti tvarkomos vien elektronine forma. Kai vedama elektroninė byla, teismų
-gaunama ir siunčiama rašytinės formos informacija yra skaitmeninama šio
-straipsnio 6 dalyje nustatyta tvarka, o rašytiniai dokumentai tvarkomi, saugomi
-ir sunaikinami Teisėjų tarybos nustatyta tvarka, suderinta su Lietuvos
+būti tvarkomos vien elektronine forma. Kai vedama elektroninė byla, teismų gaunama
+ir siunčiama rašytinės formos informacija yra skaitmeninama šio straipsnio 6
+dalyje nustatyta tvarka, o rašytiniai dokumentai tvarkomi, saugomi ir
+sunaikinami Teisėjų tarybos nustatyta tvarka, suderinta su Lietuvos
 vyriausiuoju archyvaru.
-2. Proceso
-dalyviai teisingumo ministro nustatyta tvarka turi teisę susipažinti su
-elektronine byla ir gauti joje esančių dokumentų kopijas. Be to, įstatymų
-nustatyta tvarka asmenys turi teisę susipažinti su teismų išnagrinėtomis
-bylomis. Teismuose sudaromos reikiamos techninės sąlygos šioms teisėms
-įgyvendinti; be to, turi būti sudaromos sąlygos susipažinti su elektroninėmis
-bylomis ir gauti jų kopijas nuotoliniu būdu.
+2. Proceso dalyviai
+teisingumo ministro nustatyta tvarka turi teisę susipažinti su elektronine byla
+ir gauti joje esančių dokumentų kopijas. Be to, įstatymų nustatyta tvarka
+asmenys turi teisę susipažinti su teismų išnagrinėtomis bylomis. Teismuose
+sudaromos reikiamos techninės sąlygos šioms teisėms įgyvendinti; be to, turi
+būti sudaromos sąlygos susipažinti su elektroninėmis bylomis ir gauti jų
+kopijas nuotoliniu būdu.
 3. Proceso
 dalyviai turi teisę visus procesinius dokumentus ir su teismo procesu susijusią
 informaciją teismams teikti elektroninės formos, teisingumo ministro nustatyta
@@ -781,10 +792,10 @@ elektroniniu parašu arba savo asmens tapatybę patvirtinti kitais būdais (per
 elektroninės bankininkystės sistemas ir pan.), arba užsiregistruoti teismų
 informacinėje sistemoje. Asmens tapatybės patvirtinimo reikalavimus ir būdus
 nustato teisingumo ministras.
-4. Įstatymų nustatytais
-atvejais teismai praneša proceso dalyviams apie procesinius veiksmus ar
-procesinius sprendimus, teisingumo ministro nustatyta tvarka naudodami
-elektroninių ryšių priemones.
+4. Įstatymų
+nustatytais atvejais teismai praneša proceso dalyviams apie procesinius
+veiksmus ar procesinius sprendimus, teisingumo ministro nustatyta tvarka
+naudodami elektroninių ryšių priemones.
 5. Teismuose
 sudaromos reikiamos techninės sąlygos teismų procesinius sprendimus,
 vykdomuosius raštus ir kitus su teismo procesu susijusius dokumentus ir jų
@@ -832,9 +843,8 @@ Straipsnio pakeitimai:
 Teismų sprendimų oficialus skelbimas
 1. Teismų baigiamieji aktai, atskirosios
 nutartys ir metinės Aukščiausiojo Teismo ir Vyriausiojo administracinio teismo
-praktikos apžvalgos skelbiami Nacionalinės teismų administracijos interneto
-tinklalapyje Teisėjų tarybos nustatyta tvarka, išskyrus įstatymuose nustatytus
-atvejus.
+praktikos apžvalgos skelbiami Nacionalinės teismų administracijos interneto tinklalapyje
+Teisėjų tarybos nustatyta tvarka, išskyrus įstatymuose nustatytus atvejus.
 1
 dalies redakcija nuo 2013-03-01:
 1.
@@ -842,10 +852,10 @@ Teismų baigiamieji aktai, atskirosios nutartys ir metinės Aukščiausiojo Teis
 ir Vyriausiojo administracinio teismo praktikos apžvalgos skelbiami
 Nacionalinės teismų administracijos interneto tinklalapyje Teisėjų tarybos
 nustatyta tvarka, išskyrus įstatymuose nustatytus atvejus. Be to, visi
-Aukščiausiojo Teismo ir Vyriausiojo administracinio teismo sprendimai, nutartys,
-nutarimai, taip pat visi įsiteisėję administracinių teismų sprendimai dėl
-norminių administracinių aktų teisėtumo registruojami ir skelbiami Teisės aktų
-registre.
+Aukščiausiojo Teismo ir Vyriausiojo administracinio teismo sprendimai,
+nutartys, nutarimai, taip pat visi įsiteisėję administracinių teismų sprendimai
+dėl norminių administracinių aktų teisėtumo registruojami ir skelbiami Teisės
+aktų registre.
 
 2. Viešai
 skelbiamame teismo baigiamajame akte turi būti išdėstyti visi argumentai,
@@ -857,16 +867,16 @@ metinės teismų praktikos apžvalgos skelbiami nepažeidžiant asmens duomenų
 apsaugos, valstybės, tarnybos, komercinės, profesinės ir kitų įstatymų saugomų
 paslapčių apsaugos reikalavimų, taip pat laikantis kitų įstatymuose numatytų
 apribojimų ir draudimų.
-4. Šio straipsnio
-1 dalyje nurodytame interneto tinklalapyje taip pat skelbiami lietuvių kalba
-surašyti arba į lietuvių kalbą išversti Europos žmogaus teisių teismo, Europos
-Sąjungos teisminių institucijų ir kitų tarptautinių teisminių institucijų
-sprendimai, prejudiciniai sprendimai, išvados bylose, kuriose dalyvaujantys
-asmenys yra Lietuvos Respublikos piliečiai, nuolatiniai gyventojai, Lietuvos
-Respublikos juridiniai asmenys arba Lietuvos valstybė, kiti šioje dalyje
-nurodytų institucijų procesiniai sprendimai, kurių skelbimo būtinumą pripažįsta
-Aukščiausiasis Teismas arba Vyriausiasis administracinis teismas, o Teisėjų
-tarybos nustatyta tvarka – ir kita medžiaga.
+4. Šio
+straipsnio 1 dalyje nurodytame interneto tinklalapyje taip pat skelbiami
+lietuvių kalba surašyti arba į lietuvių kalbą išversti Europos žmogaus teisių
+teismo, Europos Sąjungos teisminių institucijų ir kitų tarptautinių teisminių
+institucijų sprendimai, prejudiciniai sprendimai, išvados bylose, kuriose
+dalyvaujantys asmenys yra Lietuvos Respublikos piliečiai, nuolatiniai
+gyventojai, Lietuvos Respublikos juridiniai asmenys arba Lietuvos valstybė,
+kiti šioje dalyje nurodytų institucijų procesiniai sprendimai, kurių skelbimo
+būtinumą pripažįsta Aukščiausiasis Teismas arba Vyriausiasis administracinis
+teismas, o Teisėjų tarybos nustatyta tvarka – ir kita medžiaga.
 5. Prieiga prie
 šio straipsnio nustatyta tvarka internete skelbiamos informacijos yra vieša ir
 nemokama. Duomenų bazės turi būti aprūpintos elektroninėmis paieškos
@@ -881,10 +891,9 @@ pakeitimai:
 40 straipsnis. Teismų susižinojimas dėl teisinės
 pagalbos
 Lietuvos Respublikos teismai, kuriems byloms nagrinėti reikalinga
-informacija ar teisinė pagalba iš kitos valstybės, su užsienio teismais ar
-kitomis įstaigomis, ar tarptautinėmis organizacijomis susižino Lietuvos
-Respublikos įstatymų ir Lietuvos Respublikos tarptautinių sutarčių nustatyta
-tvarka.
+informacija ar teisinė pagalba iš kitos valstybės, su užsienio teismais ar kitomis
+įstaigomis, ar tarptautinėmis organizacijomis susižino Lietuvos Respublikos
+įstatymų ir Lietuvos Respublikos tarptautinių sutarčių nustatyta tvarka.
 
 40(1)
 straipsnis. Teismų kreipimasis į Europos Sąjungos teismines institucijas
@@ -1082,8 +1091,8 @@ pirmininkui. Teisės aktų nustatyta tvarka teisėjas gali atstovauti Lietuvos
 valstybei tarptautinėse organizacijose.
 4. Teisėjas negali gauti jokio kito atlyginimo, išskyrus teisėjo
 atlyginimą bei užmokestį už pedagoginę ar kūrybinę veiklą.
-5. Teisėjas negali dalyvauti politinių partijų, kitų politinių
-organizacijų veikloje.
+5. Teisėjas negali dalyvauti politinių partijų, kitų politinių organizacijų
+veikloje.
 6. Teisėjas nešaukiamas į privalomąją karo tarnybą.
 
 49 straipsnis. Teisėjo, teisėjo šeimos narių ir jų
@@ -1245,10 +1254,10 @@ kad pateikti dokumentai patvirtina, kad pretendentas į teisėjus atitinka šio
 straipsnio 1 dalyje nurodytus reikalavimus, Nacionalinė teismų administracija:
 1) pretendento į
 teisėjus, kuris yra teisės krypties socialinių mokslų daktaras arba
-habilituotas daktaras, arba asmuo, turintis ne mažesnį kaip penkerių metų teisėjo
-darbo stažą, jeigu nuo darbo teisėju pabaigos praėjo ne daugiau kaip penkeri
-metai, duomenis įtraukia į pretendentų į laisvas apylinkės teismo teisėjų
-vietas sąrašą ir pretendento į teisėjus pateiktus dokumentus perduoda
+habilituotas daktaras, arba asmuo, turintis ne mažesnį kaip penkerių metų
+teisėjo darbo stažą, jeigu nuo darbo teisėju pabaigos praėjo ne daugiau kaip
+penkeri metai, duomenis įtraukia į pretendentų į laisvas apylinkės teismo
+teisėjų vietas sąrašą ir pretendento į teisėjus pateiktus dokumentus perduoda
 Respublikos Prezidentui;
 2) pretendentui
 į teisėjus, neatitinkančiam šios dalies 1 punkto reikalavimų, leidžia laikyti
@@ -1259,13 +1268,13 @@ komisijos nutarimą
 perduoda Respublikos Prezidentui.
 4. Nustačiusi,
 kad pateikti dokumentai nepatvirtina, kad pretendentas į teisėjus atitinka šio
-Įstatymo 51 straipsnio 1 dalyje nurodytus reikalavimus, arba jei Valstybės
-saugumo departamentas pateikia išvadą, kad pretendentas į teisėjus neatitinka
+Įstatymo 51 straipsnio 1 dalyje nurodytus reikalavimus, arba jei Valstybės saugumo
+departamentas pateikia išvadą, kad pretendentas į teisėjus neatitinka
 reikalavimų, būtinų išduodant asmens patikimumo pažymėjimą arba leidimą dirbti
-ar susipažinti su įslaptinta informacija, Nacionalinė teismų administracija motyvuotu
-sprendimu grąžina šiuos dokumentus juos pateikusiam pretendentui į teisėjus.
-Šis Nacionalinės teismų administracijos sprendimas gali būti skundžiamas
-teismui Administracinių bylų teisenos įstatymo nustatyta tvarka.
+ar susipažinti su įslaptinta informacija, Nacionalinė teismų administracija
+motyvuotu sprendimu grąžina šiuos dokumentus juos pateikusiam pretendentui į
+teisėjus. Šis Nacionalinės teismų administracijos sprendimas gali būti
+skundžiamas teismui Administracinių bylų teisenos įstatymo nustatyta tvarka.
 Įstatymas
 papildytas straipsniu:
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
@@ -1333,8 +1342,8 @@ Komisijos pirmininką. Atrankos komisijos nariais negali būti skiriami Teisėj�
 tarybos nariai. Atrankos komisijos
 narių, išskyrus teisėjus, darbo apmokėjimo tvarką nustato Vyriausybė.
 2. Atrankos
-komisijos posėdis yra teisėtas, jeigu jame dalyvauja ne mažiau kaip penki Komisijos
-nariai. Sprendimai priimami visų Komisijos narių balsų dauguma.
+komisijos posėdis yra teisėtas, jeigu jame dalyvauja ne mažiau kaip penki
+Komisijos nariai. Sprendimai priimami visų Komisijos narių balsų dauguma.
 3. Pretendentų į
 laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas atranką
 skelbia ir organizuoja Respublikos Prezidento kanceliarija ir Nacionalinė
@@ -1387,7 +1396,8 @@ dėl pretendentų į laisvas arba atsilaisvinsiančias teisėjų vietas Respubli
 Prezidento nesaisto.
 Įstatymas
 papildytas straipsniu:
-[Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21, Žin., 2003, Nr. 17-700 (2003-02-19)
+[Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21,
+Žin., 2003, Nr. 17-700 (2003-02-19)
 Straipsnio
 pakeitimai:
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
@@ -1435,9 +1445,8 @@ teisėjo pareigas skiriamas iki 65 metų amžiaus. Kai teisėjui sukanka 65 meta
 jo įgaliojimai baigiasi. Jeigu teisėjo įgaliojimų laikas pasibaigia bylos
 nagrinėjimo metu, jo įgaliojimai gali būti pratęsiami tol, kol byla bus baigta
 nagrinėti arba jos nagrinėjimas bus atidėtas.
-2. Dėl teisėjo
-įgaliojimų pratęsimo Respublikos Prezidentui motyvuotai pataria Teisėjų taryba.
-
+2. Dėl teisėjo įgaliojimų
+pratęsimo Respublikos Prezidentui motyvuotai pataria Teisėjų taryba.
 3. Kol nesuėjęs
 šio straipsnio 1 dalyje nustatytas terminas, teisėjo įgaliojimai gali būti
 nutraukti tik Lietuvos Respublikos Konstitucijoje numatytais teisėjo atleidimo
@@ -1494,13 +1503,13 @@ pakeitimai:
 [Nr. X-414](../../pakeitimai/2005/X-414.md), 2005-11-22,
 Žin., 2005, Nr. 143-5176 (2005-12-08)
 
-60 straipsnis. Buvusio Lietuvos Respublikos
-Konstitucinio Teismo, Aukščiausiojo Teismo teisėjo teisė būti paskirtam teisėju
+60 straipsnis. Buvusio Lietuvos Respublikos Konstitucinio
+Teismo, Aukščiausiojo Teismo teisėjo teisė būti paskirtam teisėju
 Buvęs Lietuvos
 Respublikos Konstitucinio Teismo, Aukščiausiojo Teismo teisėjas be egzamino ir
-atrankos gali būti paskirtas Aukščiausiojo Teismo, Apeliacinio teismo, Vyriausiojo
-administracinio teismo, apygardos teismo, apygardos administracinio teismo ar
-apylinkės teismo teisėju.
+atrankos gali būti paskirtas Aukščiausiojo Teismo, Apeliacinio teismo,
+Vyriausiojo administracinio teismo, apygardos teismo, apygardos administracinio
+teismo ar apylinkės teismo teisėju.
 
 61 straipsnis. Buvusio teisėjo skyrimo į
 teisėjo pareigas ypatumai
@@ -1508,11 +1517,11 @@ Buvęs bet kurio
 aukštesnės pakopos teismo teisėjas, atleistas iš pareigų savo noru, išrinktas į
 kitas pareigas arba jo sutikimu perkeltas į kitą darbą, be atrankos, laikantis
 šiame Įstatyme nustatytos teisėjo skyrimo į pareigas ir atleidimo iš pareigų
-tvarkos, gali būti paskirtas tos pačios ar bet kurio žemesnės pakopos teismo teisėju,
-jei nuo darbo teisėju pabaigos nepraėjo penkeri metai. Jei į tą pačią laisvą
-teisėjo vietą pageidauja būti paskirti keli buvę teisėjai ar teisėjai, skiriami
-pagal šio Įstatymo 64 straipsnį, sprendžiant paskyrimo klausimą taikoma šio
-Įstatymo 551 straipsnyje nustatyta atrankos tvarka.
+tvarkos, gali būti paskirtas tos pačios ar bet kurio žemesnės pakopos teismo
+teisėju, jei nuo darbo teisėju pabaigos nepraėjo penkeri metai. Jei į tą pačią
+laisvą teisėjo vietą pageidauja būti paskirti keli buvę teisėjai ar teisėjai,
+skiriami pagal šio Įstatymo 64 straipsnį, sprendžiant paskyrimo klausimą
+taikoma šio Įstatymo 551 straipsnyje nustatyta atrankos tvarka.
 Straipsnio pakeitimai:
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
 
@@ -1558,11 +1567,12 @@ kurie pareiškė pageidavimą dėl perkėlimo ar paskyrimo į atitinkamą teism�
 4. Teisėjų
 tarybai konstatavus poreikį, apylinkės teismo, apygardos administracinio teismo
 ar apygardos teismo teisėjas jo sutikimu gali būti nuolat perkeltas teisėju į
-kitą tos pačios pakopos arba į kitos jurisdikcijos tos pačios pakopos teismą. Jeigu
-šioje dalyje numatytu atveju į vieną teisėjo vietą pageidauja būti perkelti du
-ar daugiau teisėjų, sprendžiant perkėlimo klausimą, taikoma šio Įstatymo 551
-straipsnyje nustatyta atrankos tvarka. Atrankoje dalyvauja tik tie teisėjai,
-kurie pageidauja būti perkelti į kitą teismą šioje dalyje nustatyta tvarka.
+kitą tos pačios pakopos arba į kitos jurisdikcijos tos pačios pakopos teismą.
+Jeigu šioje dalyje numatytu atveju į vieną teisėjo vietą pageidauja būti
+perkelti du ar daugiau teisėjų, sprendžiant perkėlimo klausimą, taikoma šio
+Įstatymo 551 straipsnyje nustatyta atrankos tvarka. Atrankoje
+dalyvauja tik tie teisėjai, kurie pageidauja būti perkelti į kitą teismą šioje
+dalyje nustatyta tvarka.
 5. Teisėjų
 tarybai konstatavus esminį darbo krūvio skirtumą teismuose, apylinkės
 teismo, apygardos administracinio teismo ar apygardos teismo teisėjas gali būti
@@ -1590,10 +1600,10 @@ teismą Respublikos Prezidento dekretu netaikant šio Įstatymo 551
 straipsnyje nustatytos atrankos tvarkos.
 8. Sprendžiant
 dėl teisėjo perkėlimo šio straipsnio 6 dalyje numatytais atvejais,
-įvertinamas perkeliamo teisėjo darbo stažas, specializacija, šeiminė padėtis, atstumas
-iki vietovės, kurios teritorijoje esančiame teisme yra laisva teisėjo vieta,
-teisėjo nuomonė ir argumentai dėl galimo perkėlimo, taip pat kitos esminės
-aplinkybės.
+įvertinamas perkeliamo teisėjo darbo stažas, specializacija, šeiminė padėtis,
+atstumas iki vietovės, kurios teritorijoje esančiame teisme yra laisva teisėjo
+vieta, teisėjo nuomonė ir argumentai dėl galimo perkėlimo, taip pat kitos
+esminės aplinkybės.
 9. Dėl
 teisėjo perkėlimo Respublikos Prezidentui motyvuotai pataria Teisėjų taryba.
 10. Teisėjas
@@ -1611,9 +1621,9 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 straipsnis. Teisėjo paskyrimas kito žemesnės pakopos teismo teisėju
 1. Teisėjas jo
 pageidavimu gali būti paskirtas bet kokio žemesnės pakopos teismo teisėju.
-2. Apygardos
-administracinio teismo ar apygardos teismo teisėjas jo pageidavimu gali būti
-paskirtas apylinkės teismo teisėju.
+2. Apygardos administracinio
+teismo ar apygardos teismo teisėjas jo pageidavimu gali būti paskirtas
+apylinkės teismo teisėju.
 3. Vyriausiojo
 administracinio teismo ar Apeliacinio teismo teisėjas jo pageidavimu gali būti
 paskirtas apygardos teismo, apygardos administracinio teismo, taip pat
@@ -1659,12 +1669,12 @@ pakeitimai:
 
 66 straipsnis. Reikalavimai asmeniui, siekiančiam
 tapti apygardos administracinio teismo ar apygardos teismo teisėju
-Apygardos administracinio
-teismo ar apygardos teismo teisėju gali būti skiriamas teisėjų karjeros
-siekiančių asmenų registre įrašytas teisėjas, turintis ne mažesnį kaip penkerių
-metų apylinkės teismo teisėjo darbo stažą, teisės krypties socialinių mokslų
-daktaras ar habilituotas daktaras, turintis ne mažesnį kaip penkerių metų
-teisinio pedagoginio darbo stažą, pateikę sveikatos pažymėjimą.
+Apygardos
+administracinio teismo ar apygardos teismo teisėju gali būti skiriamas teisėjų
+karjeros siekiančių asmenų registre įrašytas teisėjas, turintis ne mažesnį kaip
+penkerių metų apylinkės teismo teisėjo darbo stažą, teisės krypties socialinių
+mokslų daktaras ar habilituotas daktaras, turintis ne mažesnį kaip penkerių
+metų teisinio pedagoginio darbo stažą, pateikę sveikatos pažymėjimą.
 Straipsnio
 pakeitimai:
 [Nr. IX-2240](../../pakeitimai/2004/IX-2240.md), 2004-05-18, Žin., 2004, Nr. 84-3042 (2004-05-25)
@@ -1691,8 +1701,8 @@ pakeitimai:
 [Nr. IX-2240](../../pakeitimai/2004/IX-2240.md), 2004-05-18, Žin., 2004, Nr. 84-3042 (2004-05-25)
 [Nr. X-635](../../pakeitimai/2006/X-635.md), 2006-06-01, Žin., 2006, Nr. 68-2493 (2006-06-17)
 
-68 straipsnis. Reikalavimai asmeniui, siekiančiam tapti
-Aukščiausiojo Teismo teisėju
+68 straipsnis. Reikalavimai asmeniui, siekiančiam tapti Aukščiausiojo
+Teismo teisėju
 Aukščiausiojo Teismo
 teisėju gali būti skiriamas:
 1) apygardos
@@ -1746,7 +1756,8 @@ dalyje nurodyta Atrankos komisija. Teisėjų karjeros siekiančių asmenų atran
 taikomi šio Įstatymo 551 straipsnio reikalavimai.
 Įstatymas
 papildytas straipsniu:
-[Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21, Žin., 2003, Nr. 17-700 (2003-02-19)
+[Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21,
+Žin., 2003, Nr. 17-700 (2003-02-19)
 Straipsnio
 pakeitimai:
 [Nr. IX-2240](../../pakeitimai/2004/IX-2240.md), 2004-05-18, Žin., 2004, Nr. 84-3042 (2004-05-25)
@@ -3975,6 +3986,15 @@ Respublikos Seimas, Įstatymas
 TEISMŲ
 ĮSTATYMO 119 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
+50.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-2313](../../pakeitimai/2012/XI-2313.md), 2012-11-06, Žin., 2012, Nr. 132-6641 (2012-11-15)
+TEISMŲ
+ĮSTATYMO 14 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2013 m. sausio 1 d.
+
 ***
 Pabaiga ***
 
@@ -4014,10 +4034,10 @@ TAIP PAT DĖL BYLOS DALIES PAGAL PAREIŠKĖJO - LIETUVOS APELIACINIO TEISMO
 PRAŠYMĄ IŠTIRTI LIETUVOS RESPUBLIKOS PREZIDENTO 2004 M. LIEPOS 1 D. DEKRETO NR. 140 "DĖL APYGARDOS TEISMO TEISĖJO ATLEIDIMO" ATITIKTĮ
 LIETUVOS RESPUBLIKOS TEISMŲ ĮSTATYMO 90 STRAIPSNIO 7 DALIAI (2002 M. SAUSIO 24 D. REDAKCIJA) NUTRAUKIMO
 
+*** Pabaiga
 ***
-Pabaiga ***
 
 Redagavo
-Aušra Bodin (2012-11-08)
+Aušrinė Trapinskienė (2012-11-15)
 
-aubodi@lrs.lt
+ausrine.trapinskiene@lrs.lt
