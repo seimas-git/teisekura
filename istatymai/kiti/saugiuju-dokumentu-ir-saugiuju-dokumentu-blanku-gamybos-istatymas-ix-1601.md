@@ -21,7 +21,9 @@ BENDROSIOS NUOSTATOS
 
 2. Dokumento blankas – Lietuvos Respublikos valstybės ar savivaldybės institucijos arba įstaigos ar Europos Sąjungos teisės aktu nustatytos formos blankas, skirtas pildyti ir naudoti kaip dokumentas, išskyrus blanką, kuris užpildytas gali būti teikiamas elektroniniu būdu.
 
-3. Keleivinio transporto bilietas – dokumentas, kuriuo suteikiama teisė vykti keleiviniu transportu, išskyrus tarptautinio susisiekimo ir oro transporto bilietus bei bilietą – kasos aparato kvitą.
+3. Keleivinio transporto bilietas – dokumentas, kuriuo suteikiama teisė vykti keleiviniu transportu, išskyrus tarptautinio susisiekimo, oro transporto ir elektroninį keleivinio transporto bilietą bei bilietą – kasos aparato kvitą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2383](../../pakeitimai/2012/XI-2383.md), 2012-11-08, Žin., 2012, Nr. 136-6954 (2012-11-24), i. k. 1121010ISTA0XI-2383
 
 4. Neteisėta saugiojo dokumento ar saugiojo dokumento blanko gamyba – saugiojo dokumento ar saugiojo dokumento blanko gamyba įmonėje arba užsienio valstybės įmonės filiale, neturinčiuose teisės verstis saugiųjų dokumentų ir saugiųjų dokumentų blankų gamyba.
 
@@ -370,3 +372,8 @@ Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, ofi
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1328](../../pakeitimai/2007/X-1328.md), 2007-11-15, Žin., 2007, Nr. 125-5094 (2007-12-01), i. k. 1071010ISTA00X-1328
 Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, oficialių žymėjimo ženklų gamybos įstatymo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2383](../../pakeitimai/2012/XI-2383.md), 2012-11-08, Žin., 2012, Nr. 136-6954 (2012-11-24), i. k. 1121010ISTA0XI-2383
+Lietuvos Respublikos saugiųjų dokumentų ir saugiųjų dokumentų blankų gamybos įstatymo 2 straipsnio pakeitimo įstatymas
