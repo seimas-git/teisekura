@@ -145,7 +145,9 @@ Straipsnio dalies pakeitimai:
 
 5. Licencijavimo institucija apie priimtą sprendimą sustabdyti licencijos galiojimą nedelsdama raštu praneša licencijos turėtojui ir slaugos ar akušerijos paslaugas teikiančio juridinio asmens, su kuriuo licencijos turėtojas yra susijęs darbo santykiais, vadovui arba jo įgaliotam atstovui, nurodydama priežastis.
 
-6. Licencijavimo institucija, vadovaudamasi Taisyklėmis, sustabdo licencijos galiojimą savo iniciatyva arba kai dėl to kreipiasi licencijos turėtojas, teisėsaugos institucijos, Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, juridinių asmenų, turinčių asmens sveikatos priežiūros licenciją atitinkamoms slaugos ar akušerijos paslaugoms teikti, vadovai.
+6. Licencijavimo institucija, vadovaudamasi Taisyklėmis, sustabdo licencijos galiojimą savo iniciatyva arba kai dėl to kreipiasi licencijos turėtojas, teisėsaugos institucijos, Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, juridinių asmenų, turinčių asmens sveikatos priežiūros licenciją atitinkamoms slaugos ir akušerijos paslaugoms teikti, vadovai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2373](../../pakeitimai/2010/XI-343.md), 2012-11-06, Žin., 2012, Nr. 135-6864 (2012-11-22), i. k. 1121010ISTA0XI-2373
 
 7. Licencijos galiojimo sustabdymas panaikinamas Taisyklių nustatyta tvarka.
 
@@ -169,7 +171,9 @@ Straipsnio dalies pakeitimai:
 
 8) licencijos turėtojui mirus.
 
-2. Licencijos galiojimą, vadovaudamasi Taisyklėmis, Licencijavimo institucija panaikina savo iniciatyva arba kai dėl to kreipiasi licencijos turėtojas, teisėsaugos institucijos, Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė medicininio audito inspekcija prie Sveikatos apsaugos ministerijos, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, juridinių asmenų, turinčių asmens sveikatos priežiūros licenciją atitinkamoms slaugos ar akušerijos paslaugoms teikti, vadovai.
+2. Licencijos galiojimą, vadovaudamasi Taisyklėmis, Licencijavimo institucija panaikina savo iniciatyva arba kai dėl to kreipiasi licencijos turėtojas, teisėsaugos institucijos, Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, juridinių asmenų, turinčių asmens sveikatos priežiūros licenciją atitinkamoms slaugos ir akušerijos paslaugoms teikti, vadovai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2373](../../pakeitimai/2010/XI-343.md), 2012-11-06, Žin., 2012, Nr. 135-6864 (2012-11-22), i. k. 1121010ISTA0XI-2373
 
 3. Licencijavimo institucija apie priimtą sprendimą panaikinti licencijos galiojimą nedelsdama raštu praneša licencijos turėtojui ir slaugos ar akušerijos paslaugas teikiančio juridinio asmens, su kuriuo licencijos turėtojas yra susijęs darbo santykiais, vadovui arba jo įgaliotam atstovui, nurodydama priežastis, išskyrus šio straipsnio 1 dalies 8 punkte nurodytą atvejį.
 
