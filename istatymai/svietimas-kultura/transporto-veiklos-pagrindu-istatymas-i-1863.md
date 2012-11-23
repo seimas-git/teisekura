@@ -4,8 +4,6 @@ Redagavo: Ramun? L??ait? (1997
 paskelbtas: Žin., 1991, Nr. 30-804
 Neoficialus
 įstatymo tekstas
-Aktuali
-įstatymo redakcija nuo 2012-01-01
 
 LIETUVOS RESPUBLIKOS
 TRANSPORTO
@@ -45,95 +43,95 @@ Straipsnio pakeitimai:
 
 2
 straipsnis. Pagrindinės šio Įstatymo sąvokos
-1.
-Intelektinės transporto
-sistemos – informacinėmis ir
-elektroninių ryšių technologijomis grindžiamos sistemos, skirtos geležinkelių,
-kelių, jūrų, oro ir vidaus vandenų transporto eismui, įskaitant infrastruktūrą,
-transporto priemones ir naudotojus, elektroninį keleivinio transporto bilietą,
-valdyti, taip pat sąsajoms tarp šių transporto rūšių užtikrinti.
-2.
-Intelektinių transporto sistemų
-paslauga – intelektinių transporto
-sistemų prietaikos veikimo užtikrinimas tinkamai parengtoje organizacinėje ir
-operacinėje sistemoje, siekiant padidinti naudotojo saugumą ir patogumą ir
-(arba) palengvinti transporto ir kelionių operacijas, padidinti jų veiksmingumą
-arba padėti jas atlikti.
-3.
-Intelektinių transporto sistemų
-prietaika – intelektinių transporto
-sistemų taikymo operacinė priemonė.
-4. Kelionių duomenys – viešojo transporto
+1. Elektroninis
+keleivinio transporto bilietas – skaitmeninėje duomenų
+bazėje saugomas įrašas, patvirtinantis, kad yra sumokėta už vežimo
+paslaugą.
+2. Intelektinės transporto sistemos –
+informacinėmis ir elektroninių ryšių technologijomis grindžiamos sistemos,
+skirtos geležinkelių, kelių, jūrų, oro ir vidaus vandenų transporto eismui,
+įskaitant infrastruktūrą, transporto priemones ir naudotojus, elektroninį
+keleivinio transporto bilietą, valdyti, taip pat sąsajoms tarp šių transporto
+rūšių užtikrinti.
+3. Intelektinių transporto sistemų paslauga –
+intelektinių transporto sistemų prietaikos veikimo užtikrinimas tinkamai
+parengtoje organizacinėje ir operacinėje sistemoje, siekiant padidinti
+naudotojo saugumą ir patogumą ir (arba) palengvinti transporto ir kelionių
+operacijas, padidinti jų veiksmingumą arba padėti jas atlikti.
+4. Intelektinių transporto sistemų prietaika –
+intelektinių transporto sistemų taikymo operacinė priemonė.
+5. Kelionių duomenys – viešojo transporto
 tvarkaraščiai, tarifai ir kiti duomenys, būtini informacijai apie keliones
 daugiarūšiu transportu teikti prieš keliones ir jų metu, siekiant sudaryti
 palankesnes kelionių planavimo, užsakymo ir pritaikymo sąlygas.
-5. Rinkliava
+6. Rinkliava
 už naudojimąsi transporto infrastruktūros objektu (toliau – rinkliava)
 – už naudojimąsi transporto infrastruktūros objektu jo savininko nustatytas
 užmokestis, kurį to objekto naudotojas moka jo valdytojui ar savininkui.
-6. Transportas
+7. Transportas
 – sudėtinė Lietuvos Respublikos ūkio dalis, skirta viešiesiems ir ūkio
 subjektų poreikiams tenkinti – keleiviams, bagažui ir (arba) kroviniams vežti.
-7. Transporto
+8. Transporto
 infrastruktūra – sausumos ir vandens, oro kelių, eismo valdymo sistemų, su
 jais susijusių statinių, specialiai įrengtų teritorijų, įrenginių ir
 konstrukcijų visuma, skirta transporto veiklai užtikrinti.
-8. Transporto
+9. Transporto
 infrastruktūros objektas – atskiras transporto infrastruktūros elementas,
 kuris gali savarankiškai funkcionuoti.
-9. Transporto
-infrastruktūros objekto naudotojas – transporto priemonių savininkas arba
-valdytojas, taip pat ūkio subjektas, kurio veikla galima tik naudojantis
-transporto infrastruktūros objektu.
-10. Transporto
-infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo
-ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo),
-teisėtai valdantys transporto infrastruktūros objektą.
+10.
+Transporto infrastruktūros objekto naudotojas – transporto priemonių
+savininkas arba valdytojas, taip pat ūkio subjektas, kurio veikla galima tik
+naudojantis transporto infrastruktūros objektu.
 11. Transporto
+infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo
+ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis
+asmuo), teisėtai valdantys transporto infrastruktūros objektą.
+12. Transporto
 objektai – transporto infrastruktūra, transporto priemonės ir kitos su
 transporto veikla susijusios priemonės.
-12. Transporto
+13. Transporto
 priemonė – bet koks savaeigis mechanizmas ar mechanizmų junginys
 keleiviams, bagažui ir (arba) kroviniams vežti.
-13. Transporto
+14. Transporto
 priemonės valstybinė techninė apžiūra (priežiūra) – Lietuvos Respublikoje
 įregistruotos transporto priemonės privalomas periodinis techninės būklės
 patikrinimas Lietuvos Respublikos teisės aktų nustatyta tvarka.
-14.
+15.
 Transporto veikla – keleivių, bagažo ir (arba) krovinių vežimas transporto
 priemonėmis, geležinkelių, kelių, oro ir vandens transporto infrastruktūros
 valdymas, plėtra ir priežiūra, kelių tiesimas ir priežiūra, taip pat kita
 veikla, tiesiogiai susijusi su transporto infrastruktūra, keleivių, bagažo ir
 (arba) krovinių vežimu.
-15. Vežėjas
+16. Vežėjas
 – fizinis arba juridinis asmuo, kuris verčiasi keleivių, bagažo ir (arba)
 krovinių vežimu ir atitinka Lietuvos Respublikos įstatymų nustatytas sąlygas
 bei reikalavimus.
-16. Viešasis transportas –
+17. Viešasis transportas –
 keleivių, bagažo ir (arba) krovinių vežimo nustatytais maršrutais nustatytu
 laiku paslauga, teikiama visiems, kurie kreipiasi.
-17. Viešoji
+18. Viešoji
 transporto infrastruktūra – transporto infrastruktūra, nuosavybės teise
 priklausanti valstybei ar savivaldybėms ir skirta keleiviams, bagažui ir (arba)
 kroviniams vežti.
-18. Visuomenės aptarnavimo
-įsipareigojimai – įsipareigojimai organizuoti darbą, vežti ir laikytis
-nustatytų tarifų, kurių vežėjas, atsižvelgdamas į komercinius interesus,
-neprisiimtų arba neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis;
-įsipareigojimas organizuoti darbą – įsipareigojimas, nustatytas vežėjui, kuris
-turi teisę dirbti pagal licenciją ar leidimą bet kokio maršruto ar įrangos atžvilgiu,
-kad būtų užtikrintas transporto paslaugų teikimo nenutrūkstamumas, reguliarumas
-ir atitinkamas mastas; įpareigojimas vežti – įpareigojimas, nustatytas vežėjui
-priimti ir vežti keleivius ar krovinius, taikant konkrečius tarifus ir pagal
-nustatytas sąlygas; įsipareigojimas dėl tarifų – įpareigojimas, nustatytas
-vežėjui, kad jis tam tikroms keleivių kategorijoms, tam tikros kategorijos
-kroviniams arba atitinkamiems maršrutams taikytų valstybės ar savivaldybių
-institucijų patvirtintus tarifus, kurie neatitinka vežėjo komercinių interesų.
+19. Visuomenės aptarnavimo įsipareigojimai
+– įsipareigojimai organizuoti darbą, vežti ir laikytis nustatytų tarifų, kurių
+vežėjas, atsižvelgdamas į komercinius interesus, neprisiimtų arba neprisiimtų
+tokiu mastu ar tokiomis pačiomis sąlygomis; įsipareigojimas organizuoti darbą –
+įsipareigojimas, nustatytas vežėjui, kuris turi teisę dirbti pagal licenciją ar
+leidimą bet kokio maršruto ar įrangos atžvilgiu, kad būtų užtikrintas
+transporto paslaugų teikimo nenutrūkstamumas, reguliarumas ir atitinkamas
+mastas; įpareigojimas vežti – įpareigojimas, nustatytas vežėjui priimti ir
+vežti keleivius ar krovinius, taikant konkrečius tarifus ir pagal nustatytas
+sąlygas; įsipareigojimas dėl tarifų – įpareigojimas, nustatytas vežėjui, kad
+jis tam tikroms keleivių kategorijoms, tam tikros kategorijos kroviniams arba
+atitinkamiems maršrutams taikytų valstybės ar savivaldybių institucijų
+patvirtintus tarifus, kurie neatitinka vežėjo komercinių interesų.
 Straipsnio pakeitimai:
 [Nr. X-214](../../pakeitimai/2005/X-214.md), 2005-05-19,
 Žin., 2005, Nr. 71-2560 (2005-06-07)
 [Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29, Žin., 2011, Nr. 150-7049 (2011-12-08)
 [Nr. XI-1832](../../pakeitimai/2011/XI-1832.md), 2011-12-21, Žin., 2011, Nr. 163-7746 (2011-12-31)
+[Nr. XI-2384](../../pakeitimai/2012/XI-2384.md), 2012-11-08, Žin., 2012, Nr. 136-6955 (2012-11-24)
 
 3 straipsnis. Transporto veiklos užtikrinimas
 Valstybė
@@ -162,15 +160,15 @@ Straipsnio pakeitimai:
 Transporto viešąjį administravimą vykdo Vyriausybė, Susisiekimo ministerija bei
 savivaldybių institucijos.
 2. (Neteko
-galios nuo 2012-01-01)
+galios nuo 2012-01-01).
 3.
 Susisiekimo ministerija:
 1) formuoja valstybės transporto
 politiką, organizuoja, koordinuoja ir kontroliuoja jos įgyvendinimą;
-2)
-organizuoja strateginių transporto sistemos plėtojimo programų rengimą, tarp jų
-– viešosios transporto infrastruktūros plėtojimo, modernizavimo, eismo saugos
-ir aplinkosaugos, ir užtikrina jų įgyvendinimą;
+2) organizuoja
+strateginių transporto sistemos plėtojimo programų rengimą, tarp jų – viešosios
+transporto infrastruktūros plėtojimo, modernizavimo, eismo saugos ir
+aplinkosaugos, ir užtikrina jų įgyvendinimą;
 3)
 dalyvauja rengiant tarptautinius transporto infrastruktūros projektus bei
 programas ir juos įgyvendinant;
@@ -225,8 +223,8 @@ pakeitimai:
 Transporto teisinius santykius reglamentuoja Lietuvos Respublikos tarptautinės
 sutartys, šis Įstatymas, specialieji transporto rūšių įstatymai ir kodeksai
 bei kiti teisės aktai. Jeigu specialiuosiuose transporto rūšių įstatymuose ir
-kodeksuose numatytos kitokios nuostatos negu šiame Įstatyme, taikomos specialiųjų
-transporto rūšių įstatymų ir kodeksų nuostatos.
+kodeksuose numatytos kitokios nuostatos negu šiame Įstatyme, taikomos
+specialiųjų transporto rūšių įstatymų ir kodeksų nuostatos.
 2.
 Jeigu Lietuvos Respublikos tarptautinės sutartys nustato kitokias taisykles
 negu šis Įstatymas, taikomos tarptautinių sutarčių nuostatos.
@@ -247,9 +245,9 @@ rūšies  ypatumus.
 
 9 straipsnis. Tarifai, kainos, rinkliavos
 1.
-Transporto veiklos paslaugų tarifai ir kainos grindžiamos laisvosios rinkos kainodaros
-principais ir nustatomi sutartyse tarp šalių, jeigu kiti įstatymai nenustato ko
-kita.
+Transporto veiklos paslaugų tarifai ir kainos grindžiamos laisvosios rinkos
+kainodaros principais ir nustatomi sutartyse tarp šalių, jeigu kiti įstatymai
+nenustato ko kita.
 2.
 Visi transporto infrastruktūros naudotojai už naudojimąsi transporto
 infrastruktūra privalo mokėti transporto infrastruktūros objekto valdytojui
@@ -272,12 +270,13 @@ tarptautinės sutartys, įstatymai ir kiti teisės aktai.
 3. Transporto priemonių  valstybinės techninės
 apžiūros (priežiūros) taisykles nustato ir jų vykdymą kontroliuoja Vyriausybė
 arba jos įgaliota institucija. Transporto priemonių valstybinę techninę apžiūrą
-(priežiūrą) vykdančių įmonių skaičių, jų išdėstymą šalies teritorijoje, atsižvelgiant
-į transporto priemonių valstybinės techninės apžiūros (priežiūros) poreikį,
-nustato Vyriausybės įgaliota institucija pagal jos patvirtintą metodiką. Įmonės
-gali atlikti transporto priemonių valstybinę techninę apžiūrą (priežiūrą) tik
-turėdamos įgaliotos institucijos suteiktus įgaliojimus (leidimus). Įgaliojimai
-(leidimai) suteikiami sutartimi arba administraciniu aktu.
+(priežiūrą) vykdančių įmonių skaičių, jų išdėstymą šalies teritorijoje,
+atsižvelgiant į transporto priemonių valstybinės techninės apžiūros
+(priežiūros) poreikį, nustato Vyriausybės įgaliota institucija pagal jos
+patvirtintą metodiką. Įmonės gali atlikti transporto priemonių valstybinę
+techninę apžiūrą (priežiūrą) tik turėdamos įgaliotos institucijos suteiktus
+įgaliojimus (leidimus). Įgaliojimai (leidimai) suteikiami sutartimi arba
+administraciniu aktu.
 4. Transporto priemonių registravimo tvarką nustato,
 jos vykdymą kontroliuoja Vyriausybė arba jos įgaliota institucija. Transporto
 priemonių registraciją vykdančių įmonių skaičių, atsižvelgiant į transporto
@@ -292,25 +291,13 @@ pilotuoti) transporto priemonę suteikimo dokumentų, išduotų kitose valstybė
 pripažinimo Lietuvos Respublikoje tvarką nustato specialieji transporto rūšių
 įstatymai ir kodeksai arba Vyriausybė ar jos įgaliota institucija.
 
-11 straipsnis. Aplinkosaugos ir kiti reikalavimai
-1. Transporto
-veiklos subjektai privalo vykdyti aplinkosaugos, pavojingų krovinių gabenimo,
-saugos darbe, darbo ir poilsio režimo, higienos reikalavimus, nustatytus
-Lietuvos Respublikos tarptautinėse sutartyse, įstatymuose ir kituose teisės
-aktuose. Už šių reikalavimų nesilaikymą pažeidėjai atsako įstatymų nustatyta
-tvarka.
-2.
-Viešojo transporto objektai, skirti keleiviams aptarnauti, turi būti nuosekliai
-pritaikomi patogiai ir saugiai jais naudotis neįgaliesiems.
-Straipsnio redakcija nuo 2012-02-27:
-11 straipsnis.
-Aplinkosauginiai ir kiti reikalavimai
+11
+straipsnis. Aplinkosauginiai ir kiti reikalavimai
 1. Transporto veiklos subjektai privalo
 vykdyti aplinkosaugos, pavojingųjų krovinių gabenimo, saugos darbe, darbo ir
 poilsio režimo, higienos reikalavimus, nustatytus Lietuvos Respublikos
-tarptautinėse sutartyse, įstatymuose ir kituose teisės aktuose. Už šių
-reikalavimų nesilaikymą pažeidėjai atsako Lietuvos Respublikos įstatymų
-nustatyta tvarka.
+tarptautinėse sutartyse, įstatymuose ir kituose teisės aktuose. Už šių reikalavimų
+nesilaikymą pažeidėjai atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
 2. Viešojo
 transporto objektai, skirti keleiviams aptarnauti, turi būti nuosekliai
 pritaikomi patogiai ir saugiai jais naudotis neįgaliesiems.
@@ -366,7 +353,6 @@ pakeitimai:
 [Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29, Žin., 2011, Nr. 150-7049 (2011-12-08)
 [Nr. XI-1832](../../pakeitimai/2011/XI-1832.md), 2011-12-21, Žin., 2011, Nr. 163-7746 (2011-12-31)
 
-Įstatymas papildomas straipsniu nuo 2012-02-27:
 131
 straipsnis. Intelektinių transporto sistemų koordinavimas
 1. Susisiekimo ministerija koordinuoja
@@ -468,14 +454,15 @@ skirsnio pavadinimas keistas:
 19 straipsnis. Vežėjų pareigos
 vežant užsieniečius
 1.
-Jeigu asmuo, kuris nėra Europos Sąjungos valstybės narės pilietis (toliau – užsienietis),
-neįleidžiamas į Lietuvos Respubliką arba vežėjas, kuris verčiasi keleivių
-vežimu, įsipareigojęs nuvežti užsienietį tranzitu per Lietuvos Respubliką į
-paskirties valstybę, atsisako jį vežti, arba paskirties valstybės institucijos
-neleidžia užsieniečiui, važiavusiam per Lietuvos Respubliką tranzitu, įvažiuoti
-ir išsiunčia jį į Lietuvos Respubliką, vežėjas, kuris verčiasi keleivių vežimu,
-atvežęs užsienietį iki Lietuvos Respublikos valstybės sienos, privalo
-nedelsdamas įvykdyti šio straipsnio 2 arba 3 dalyje numatytus reikalavimus.
+Jeigu asmuo, kuris nėra Europos Sąjungos valstybės narės pilietis (toliau –
+užsienietis), neįleidžiamas į Lietuvos Respubliką arba vežėjas, kuris verčiasi
+keleivių vežimu, įsipareigojęs nuvežti užsienietį tranzitu per Lietuvos
+Respubliką į paskirties valstybę, atsisako jį vežti, arba paskirties valstybės
+institucijos neleidžia užsieniečiui, važiavusiam per Lietuvos Respubliką
+tranzitu, įvažiuoti ir išsiunčia jį į Lietuvos Respubliką, vežėjas, kuris
+verčiasi keleivių vežimu, atvežęs užsienietį iki Lietuvos Respublikos valstybės
+sienos, privalo nedelsdamas įvykdyti šio straipsnio 2 arba 3 dalyje numatytus
+reikalavimus.
 2.
 Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos (toliau –
 Valstybės sienos apsaugos tarnyba) reikalavimu vežėjas privalo įvykdyti vieną
@@ -589,12 +576,12 @@ protokolas ir bylų nagrinėjimo terminai
 Valstybės sienos apsaugos tarnybos įgalioti darbuotojai (pareigūnai), nustatę,
 kad pažeisti šio Įstatymo 19(1) straipsnio 1 dalies arba 20
 straipsnio 1 dalies reikalavimai, surašo įstatymo pažeidimo protokolą.
-Protokole nurodoma jo surašymo data ir vieta, protokolą surašiusio asmens
-pareigos, pavardė, vardas, žinios apie šį Įstatymą pažeidusį asmenį, šio
-Įstatymo pažeidimo padarymo vieta, laikas ir esmė, šio Įstatymo straipsnis,
-straipsnio dalis, kurios reikalavimus pažeidė asmuo, liudytojų ir
-nukentėjusiųjų, jeigu jų yra, pavardės, adresai, šį Įstatymą pažeidusio asmens
-paaiškinimas, kitokios žinios, būtinos bylai išspręsti.
+Protokole nurodoma jo surašymo data ir vieta, protokolą surašiusio asmens pareigos,
+pavardė, vardas, žinios apie šį Įstatymą pažeidusį asmenį, šio Įstatymo
+pažeidimo padarymo vieta, laikas ir esmė, šio Įstatymo straipsnis, straipsnio
+dalis, kurios reikalavimus pažeidė asmuo, liudytojų ir nukentėjusiųjų, jeigu jų
+yra, pavardės, adresai, šį Įstatymą pažeidusio asmens paaiškinimas, kitokios
+žinios, būtinos bylai išspręsti.
 2.
 Valstybės sienos apsaugos tarnyba bylas nagrinėja ir baudas skiria ne vėliau
 kaip per mėnesį nuo pažeidimo nustatymo dienos.
@@ -761,8 +748,6 @@ Priedo pakeitimai:
 [Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29, Žin., 2011, Nr. 150-7049 (2011-12-08)
 [Nr. XI-1832](../../pakeitimai/2011/XI-1832.md), 2011-12-21, Žin., 2011, Nr. 163-7746 (2011-12-31)
 
-________________
-
 Pakeitimai:
 
 1.
@@ -854,18 +839,24 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-1832](../../pakeitimai/2011/XI-1832.md), 2011-12-21, Žin., 2011, Nr. 163-7746 (2011-12-31)
 TRANSPORTO
-VEIKLOS PAGRINDŲ ĮSTATYMO 1, 2, 3, 4, 6, 11, 13, 15 STRAIPSNIŲ PAKEITIMO IR
-PAPILDYMO, ĮSTATYMO PAPILDYMO 13(1) STRAIPSNIU IR ĮSTATYMO PRIEDO PAPILDYMO
-ĮSTATYMAS
+VEIKLOS PAGRINDŲ ĮSTATYMO 1, 2, 3, 4, 6, 11, 13, 15 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO,
+ĮSTATYMO PAPILDYMO 13(1) STRAIPSNIU IR ĮSTATYMO PRIEDO PAPILDYMO ĮSTATYMAS
 Šis įstatymas,
 išskyrus 6, 8, 10 ir 12 straipsnius, įsigalioja 2012 m. sausio 1 d.
 Šio įstatymo 6, 8 ir 10 straipsniai įsigalioja 2012 m. vasario 27
 d.
 
+11.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XI-2384](../../pakeitimai/2012/XI-2384.md), 2012-11-08, Žin., 2012, Nr. 136-6955 (2012-11-24)
+TRANSPORTO
+VEIKLOS PAGRINDŲ ĮSTATYMO 2 STRAIPSNIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2012-01-11)
+Aušrinė Trapinskienė (2012-11-26)
 
 ausrine.trapinskiene@lrs.lt
