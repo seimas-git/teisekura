@@ -337,7 +337,7 @@ DARBO UŽMOKESTIS IR DARBO TRUKMĖ,  SOCIALINĖS IR KITOS GARANTIJOS
 3) už trečiąją kvalifikacinę kategoriją – 20 procentų pareiginės algos;
 4) už ketvirtąją kvalifikacinę kategoriją – 25 procentai pareiginės algos;
 5) už penktąją kvalifikacinę kategoriją – 30 procentų pareiginės algos.
-3 dalies redakcija nuo 2013-01-01:
+3 dalies redakcija nuo 2014-01-01:
 
 3. Statutiniams tarnautojams nustatomi šie priedai už kvalifikacinę kategoriją:
 1) už pirmąją kvalifikacinę kategoriją – 15 procentų pareiginės algos;
@@ -349,6 +349,7 @@ DARBO UŽMOKESTIS IR DARBO TRUKMĖ,  SOCIALINĖS IR KITOS GARANTIJOS
 Straipsnio dalies pakeitimai:
 [Nr. XI-946](../../pakeitimai/2010/XI-946.md), 2010-06-30, Žin., 2010, Nr. 82-4300 (2010-07-13), i. k. 1101010ISTA00XI-946
 [Nr. XI-1717](../../pakeitimai/2011/XI-1717.md), 2011-11-22, Žin., 2011, Nr. 150-7032 (2011-12-08), i. k. 1111010ISTA0XI-1717
+[Nr. XII-120](../../pakeitimai/2012/XII-120.md), 2012-12-20, Žin., 2012, Nr. 155-7998 (2012-12-31), i. k. 1121010ISTA0XII-120
 
 4. Statutiniams tarnautojams mokamos Valstybės tarnybos įstatymo nustatytos priemokos už darbą poilsio ir švenčių dienomis, nakties metu, kenksmingomis, labai kenksmingomis ir pavojingomis darbo sąlygomis, taip pat už įprastą darbo krūvį viršijančią veiklą ar papildomų užduočių, atliekamų viršijant nustatytą darbo trukmę, atlikimą. Papildomos užduotys statutiniam tarnautojui turi būti suformuluotos raštu. Priemokos už šioje dalyje nurodytas sąlygas negali viršyti 60 procentų pareiginės algos.
 
@@ -423,4 +424,9 @@ Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 3 straipsnio p
 6.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1717](../../pakeitimai/2011/XI-1717.md), 2011-11-22, Žin., 2011, Nr. 150-7032 (2011-12-08), i. k. 1111010ISTA0XI-1717
+Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 20 straipsnio pakeitimo įstatymo 3 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-120](../../pakeitimai/2012/XII-120.md), 2012-12-20, Žin., 2012, Nr. 155-7998 (2012-12-31), i. k. 1121010ISTA0XII-120
 Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 20 straipsnio pakeitimo įstatymo 3 straipsnio pakeitimo įstatymas
