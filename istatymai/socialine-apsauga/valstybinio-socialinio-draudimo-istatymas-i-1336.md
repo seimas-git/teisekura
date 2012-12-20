@@ -1418,24 +1418,35 @@ Valstybinio socialinio draudimo fondo biudžeto sudarymo ir vykdymo taisyklėse
 nustatytais terminais ir tvarka perveda į Užimtumo fondo sąskaitą.
 1 dalies redakcija nuo 2013-01-01:
 1. Fondo valdyba nedarbo socialinio
-draudimo lėšas Užimtumo rėmimo įstatymo nustatytoms aktyvios darbo rinkos
-politikos priemonėms įgyvendinti Vyriausybės ar jos įgaliotos institucijos
+draudimo lėšas Užimtumo rėmimo įstatymo nustatytoms užimtumo rėmimo priemonėms
+įgyvendinti, darbo rinkos paslaugoms teikti ir užimtumo rėmimo politiką
+įgyvendinančioms įstaigoms išlaikyti Vyriausybės ar jos įgaliotos institucijos
 nustatytais terminais ir tvarka perveda Socialinės apsaugos ir darbo
 ministerijai Užimtumo fondui sudaryti. Nedarbo socialinio draudimo lėšų
+Užimtumo rėmimo įstatymo nustatytoms užimtumo rėmimo priemonėms įgyvendinti,
+darbo rinkos paslaugoms teikti ir užimtumo rėmimo politiką įgyvendinančioms
+įstaigoms išlaikyti dydis nustatomas Valstybinio socialinio draudimo fondo
+biudžeto atitinkamų metų rodiklių patvirtinimo įstatymu.
+1 dalies redakcija nuo 2014-01-01:
+1. Fondo valdyba nedarbo socialinio draudimo lėšas
 Užimtumo rėmimo įstatymo nustatytoms aktyvios darbo rinkos politikos priemonėms
-įgyvendinti dydis nustatomas Valstybinio socialinio draudimo fondo biudžeto
-atitinkamų metų rodiklių patvirtinimo įstatymu.
+įgyvendinti Vyriausybės ar jos įgaliotos institucijos nustatytais terminais ir
+tvarka perveda Socialinės apsaugos ir darbo ministerijai Užimtumo fondui
+sudaryti. Nedarbo socialinio draudimo lėšų Užimtumo rėmimo įstatymo nustatytoms
+aktyvios darbo rinkos politikos priemonėms įgyvendinti dydis nustatomas
+Valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių
+patvirtinimo įstatymu.
 
 2. Fondo valdyba Sveikatos
 draudimo įstatymo nustatytas ir gautas privalomojo sveikatos draudimo
 įmokas, taip pat papildomai išieškotas privalomajam sveikatos draudimui
 priklausančias draudimo įmokas Sveikatos draudimo įstatymo
-nustatyta tvarka perveda į Valstybinės ligonių kasos Privalomojo sveikatos
-draudimo fondo biudžeto sąskaitą. Fondo valdyba atsiskaitymus su Privalomojo
-sveikatos draudimo fondo biudžetu gali vykdyti Sveikatos
-draudimo įstatymo nustatyto dydžio privalomojo sveikatos draudimo įmokų ir
-iš Privalomojo sveikatos draudimo fondo biudžeto finansuojamų sveikatos
-priežiūros įstaigų socialinio draudimo įmokų tarpusavio įskaitymais.
+nustatyta tvarka perveda į Valstybinės ligonių kasos Privalomojo sveikatos draudimo
+fondo biudžeto sąskaitą. Fondo valdyba atsiskaitymus su Privalomojo sveikatos
+draudimo fondo biudžetu gali vykdyti Sveikatos draudimo
+įstatymo nustatyto dydžio privalomojo sveikatos draudimo įmokų ir iš
+Privalomojo sveikatos draudimo fondo biudžeto finansuojamų sveikatos priežiūros
+įstaigų socialinio draudimo įmokų tarpusavio įskaitymais.
 3. Fondo valdyba kaupiamąsias pensijų
 įmokas pensijų kaupimo bendrovių valdomiems pensijų fondams perveda Pensijų
 kaupimo įstatymo nustatytais terminais ir tvarka.
@@ -1445,6 +1456,7 @@ pakeitimai:
 Žin., 2005, Nr. 144-5236 (2005-12-10)
 [Nr. XI-307](../../pakeitimai/2009/XI-307.md), 2009-06-18, Žin., 2009, Nr. 77-3171 (2009-06-30)
 [Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
+[Nr. XII-126](../../pakeitimai/2012/XII-126.md), 2012-12-20, Žin., 2012, Nr. 154-7932 (2012-12-29)
 
 23 straipsnis.
 Fondo administravimo įstaigų delspinigiai
@@ -1508,9 +1520,9 @@ valdybos nuostatus ir kitus teisės aktus;
 7) teikia Vyriausybei Fondo biudžeto
 projektą ir Fondo metinių konsoliduotųjų ataskaitų rinkinį.
 7 punkto redakcija nuo 2013-01-01:
-7) teikia Vyriausybei Fondo biudžeto
-projektą, Fondo metinių konsoliduotųjų ataskaitų rinkinį, išvadas ir pasiūlymus
-dėl Vyriausybės patvirtintų Valstybinio socialinio draudimo ir pensijų sistemos
+7) teikia Vyriausybei Fondo biudžeto projektą,
+Fondo metinių konsoliduotųjų ataskaitų rinkinį, išvadas ir pasiūlymus dėl
+Vyriausybės patvirtintų Valstybinio socialinio draudimo ir pensijų sistemos
 pertvarkos gairių įgyvendinimo priemonių vykdymo ir laukiamų rezultatų.
 Straipsnio pakeitimai:
 [Nr. XI-844](../../pakeitimai/2010/XI-844.md), 2010-05-25, Žin., 2010, Nr. 67-3343 (2010-06-10)
@@ -1536,8 +1548,8 @@ narių balsų dauguma. Esant vienodam balsų skaičiui, Fondo tarybos pirmininko
 balsas yra lemiamas.
 7. Fondo taryba veikia pagal savo
 patvirtintą reglamentą.
-8. Fondo tarybos darbą techniškai
-aptarnauja Fondo valdyba.
+8. Fondo tarybos darbą techniškai aptarnauja
+Fondo valdyba.
 
 9. Fondo taryba gali turėti visuomeninių
 patarėjų. Jų skaičių nustato Fondo tarybos reglamentas.
@@ -1579,8 +1591,8 @@ valstybės biudžeto skyrimo, Fondo rezervo sudarymo;
 4) nagrinėja ir teikia pasiūlymus Fondo
 valdybai dėl draudėjų prašymų atidėti socialinio draudimo įmokų skolų ar
 delspinigių, viršijančių 100 tūkst. Lt, mokėjimą;
-5) svarsto ir pateikia išvadą Fondo valdybai bei Socialinės
-apsaugos ir darbo ministerijai dėl Fondo biudžeto projekto;
+5) svarsto ir pateikia išvadą Fondo valdybai bei
+Socialinės apsaugos ir darbo ministerijai dėl Fondo biudžeto projekto;
 6) svarsto metinių Fondo konsoliduotųjų
 ataskaitų rinkinį kartu su valstybinio audito išvada ir audito ataskaita bei
 teikia nuomonę Socialinės apsaugos ir darbo ministerijai dėl Fondo metinių konsoliduotųjų ataskaitų rinkinio. Ši nuomonė įforminama Fondo tarybos nutarimu;
@@ -1597,7 +1609,7 @@ rezultatams klausimus.
 2013-01-01:
 27
 straipsnis. Fondo tarybos kompetencija
- Fondo taryba:
+Fondo taryba:
 1) nagrinėja ir teikia pasiūlymus ir
 išvadas Socialinės apsaugos ir darbo ministerijai apie tai, kaip įgyvendinami
 socialinį draudimą reglamentuojantys teisės aktai ir kaip vykdoma Fondo
@@ -1646,16 +1658,16 @@ Fondo valdyba
 administravimo įstaiga, organizuojanti socialinį draudimą ir vykdanti operatyvų
 Fondo lėšų tvarkymą ir apskaitą, užtikrindama priskaičiuotų socialinio draudimo
 įmokų sumų, baudų, delspinigių surinkimą į Fondą ir išieškojimą, teisingą
-duomenų apie apdraustuosius asmenis tvarkymą bei įstatymuose nustatytų socialinio
-draudimo išmokų paskyrimą ir mokėjimą gavėjams. Fondo valdyba yra biudžetinė
-įstaiga, turinti antspaudą su savo pavadinimu ir Lietuvos valstybės herbu,
-spaudą su savo pavadinimu ir įstatymų nustatyta tvarka patvirtinta simbolika,
-atsiskaitomąsias ir specialiųjų lėšų sąskaitas Lietuvos Respublikoje
+duomenų apie apdraustuosius asmenis tvarkymą bei įstatymuose nustatytų
+socialinio draudimo išmokų paskyrimą ir mokėjimą gavėjams. Fondo valdyba yra
+biudžetinė įstaiga, turinti antspaudą su savo pavadinimu ir Lietuvos valstybės
+herbu, spaudą su savo pavadinimu ir įstatymų nustatyta tvarka patvirtinta
+simbolika, atsiskaitomąsias ir specialiųjų lėšų sąskaitas Lietuvos Respublikoje
 registruotose kredito įstaigose ir sudaranti Fondo konsoliduotųjų ataskaitų
 rinkinį.
 2. Fondo valdyba steigiama Vyriausybės
-ar jos įgaliotos institucijos ir yra išlaikoma iš Fondo lėšų bei veikia pagal šį
-įstatymą ir socialinės apsaugos ir darbo ministro tvirtinamus Valstybinio
+ar jos įgaliotos institucijos ir yra išlaikoma iš Fondo lėšų bei veikia pagal
+šį įstatymą ir socialinės apsaugos ir darbo ministro tvirtinamus Valstybinio
 socialinio draudimo fondo valdybos nuostatus.
 3. Fondą administruoja Fondo valdyba,
 vadovaujama direktoriaus. Šį konkurso tvarka skiria į pareigas ir atleidžia iš
@@ -1667,8 +1679,7 @@ Valstybinio socialinio draudimo fondo valdybos nuostatais ir kitais teisės
 aktais, socialinio draudimo funkcijoms vykdyti steigia Fondo valdybos
 teritorinius skyrius bei kitas įstaigas ir tvirtina jų nuostatus.
 Straipsnio pakeitimai:
-[Nr. XI-844](../../pakeitimai/2010/XI-844.md), 2010-05-25,
-Žin., 2010, Nr. 67-3343 (2010-06-10)
+[Nr. XI-844](../../pakeitimai/2010/XI-844.md), 2010-05-25, Žin., 2010, Nr. 67-3343 (2010-06-10)
 
 29 straipsnis.
 Fondo valdybos funkcijos ir teisės
@@ -1775,8 +1786,8 @@ priežasties, atsiradimo laiko ir termino nustatymo teisingumą;
 11) vykdant savo funkcijas, įstatymų nustatyta tvarka
 gauti reikalingą informaciją ir duomenis;
 12) perleisti įmonės, kuriai iškelta bankroto ar
-restruktūrizavimo byla, mokestinės nepriemokos reikalavimo teisę AB Turto
-bankui abipusio susitarimo pagrindu.
+restruktūrizavimo byla, mokestinės nepriemokos reikalavimo teisę AB Turto bankui
+abipusio susitarimo pagrindu;
 Papildyta 13 punktu nuo 2013-01-01:
 13) Fondo valdybos direktoriaus nustatyta tvarka,
 suderinta su Finansų ministerija, skolintis iš kredito įstaigų.
@@ -1811,8 +1822,7 @@ yra biudžetinės įstaigos, turinčios antspaudą su savo pavadinimu ir Lietuvo
 valstybės herbu, spaudą su savo pavadinimu ir įstatymų nustatyta tvarka
 patvirtinta simbolika, atsiskaitomąsias ir specialiųjų lėšų sąskaitas Lietuvos
 Respublikoje registruotose kredito įstaigose ir sudarančios Fondo valdybos
-atitinkamo teritorinio skyriaus finansinių ir biudžeto vykdymo ataskaitų
-rinkinius.
+atitinkamo teritorinio skyriaus finansinių ir biudžeto vykdymo ataskaitų rinkinius.
 5. Kitų Fondo įstaigų veiklą
 reglamentuoja jų nuostatai, tvirtinami Fondo valdybos direktoriaus. Šių įstaigų
 nuostatuose nustatomi įstaigų uždaviniai, funkcijos, teisės, darbo
@@ -1835,8 +1845,8 @@ priverstinį išieškojimą;
 2) priima prašymus gauti pensiją,
 pašalpą ar kitą išmoką ir ją skiria;
 3) tvarko apdraustųjų asmenų įskaitą ir
-kontroliuoja duomenų keitimo apdraustųjų asmenų įskaitoje pagrįstumą bei išduoda
-asmenims nustatytos formos valstybinio socialinio draudimo pažymėjimus;
+kontroliuoja duomenų keitimo apdraustųjų asmenų įskaitoje pagrįstumą bei
+išduoda asmenims nustatytos formos valstybinio socialinio draudimo pažymėjimus;
 4) analizuoja socialinio draudimo
 rodiklius ir įgyvendina priemones šiems rodikliams pagerinti, teikia
 atitinkamus pasiūlymus Fondo valdybai;
@@ -1854,8 +1864,8 @@ draudėjų lėšas, jų išmokėtas iš Fondo pažeidžiant nustatytą tvarką;
 pensijų, pašalpų ir kitų išmokų sumas;
 9) įformina ir saugo pensijų, pašalpų ar
 kitų išmokų gavėjų bylas, išduoda jiems nustatytos formos pažymėjimus;
-10) moka pensijas, pašalpas ar kitas išmokas
-ir tvarko jų apskaitą;
+10) moka pensijas, pašalpas ar kitas
+išmokas ir tvarko jų apskaitą;
 11) nagrinėja pareiškimus ir skundus
 socialinio draudimo klausimais, ypatingais atvejais padeda pareiškėjams gauti
 pensijai arba pašalpai skirti reikalingus dokumentus;
@@ -1873,8 +1883,8 @@ ir pagrįstumą);
 netekimo), jo priežasties, atsiradimo laiko ir termino nustatymo pagrįstumą ir
 teisingumą;
 16) Fondo valdybos nustatyta tvarka
-kaupia duomenis apie nesukakusių senatvės pensijos amžiaus asmenų įgytą
-socialinio draudimo ir jam prilyginamą stažą bei turėtas draudžiamąsias ir joms
+kaupia duomenis apie nesukakusių senatvės pensijos amžiaus asmenų įgytą socialinio
+draudimo ir jam prilyginamą stažą bei turėtas draudžiamąsias ir joms
 prilyginamas pajamas;
 17) atideda baudų
 (išskyrus baudas, skiriamas vadovaujantis Administracinių teisės pažeidimų
@@ -1898,7 +1908,8 @@ Straipsnio pakeitimai:
 [Nr. X-211](../../pakeitimai/2005/X-211--valstybinio-socialinio-draudimo-istatymas-i-1336.md), 2005-05-19,
 Žin., 2005, Nr. 71-2557 (2005-06-07)
 [Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20, Žin., 2007, Nr. 138-5651 (2007-12-29)
-[Nr. XI-93](../../pakeitimai/2008/XI-93.md), 2008-12-19, Žin., 2008, Nr. 149-6019 (2008-12-30)
+[Nr. XI-93](../../pakeitimai/2008/XI-93.md), 2008-12-19,
+Žin., 2008, Nr. 149-6019 (2008-12-30)
 [Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
 
 32 straipsnis.
@@ -1949,10 +1960,10 @@ darbo biržos funkcijos socialinio draudimo sistemoje
 Lietuvos darbo birža prie Socialinės apsaugos ir darbo
 ministerijos disponuoja įstatymų ir
 socialinės apsaugos ir darbo ministro nustatyta tvarka iš Fondo gautomis
-lėšomis, skirsto jas teritorinėms darbo biržoms Užimtumo rėmimo įstatymo
-nustatytoms užimtumo rėmimo priemonėms įgyvendinti, darbo rinkos paslaugoms
-teikti ir užimtumo rėmimo politiką įgyvendinančioms įstaigoms išlaikyti ir
-vykdo jų panaudojimo kontrolę.
+lėšomis, skirsto jas teritorinėms darbo biržoms Užimtumo rėmimo įstatymo nustatytoms
+užimtumo rėmimo priemonėms įgyvendinti, darbo rinkos paslaugoms teikti ir
+užimtumo rėmimo politiką įgyvendinančioms įstaigoms išlaikyti ir vykdo jų
+panaudojimo kontrolę.
 33
 straipsnio redakcija nuo 2014-01-01:
 33 straipsnis. Lietuvos
@@ -2112,8 +2123,7 @@ nustato Fondo valdyba.
 Straipsnio pakeitimai:
 [Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20, Žin., 2007, Nr. 138-5651 (2007-12-29)
 [Nr. XI-1844](../../pakeitimai/2011/XI-1844.md), 2011-12-22, Žin., 2012, Nr. 6-180 (2012-01-10)
-[Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17,
-Žin., 2012, Nr. 127-6391 (2012-11-03)
+[Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
 
 37 straipsnis. Fondo administravimo įstaigų sprendimų ir veiksmų apskundimas
 1. Draudėjai,
@@ -2121,7 +2131,8 @@ apdraustieji asmenys ir kiti suinteresuoti asmenys (toliau šiame straipsnyje �
 suinteresuoti asmenys) turi teisę apskųsti Fondo valdybos teritorinių skyrių ir
 kitų Fondo įstaigų, susijusių su Valstybinio socialinio draudimo fondo
 administravimu, sprendimus ir veiksmus (neveikimą) Fondo valdybai. Fondo
-valdyba yra privaloma išankstinio ginčų nagrinėjimo ne teismo tvarka institucija.
+valdyba yra privaloma išankstinio ginčų nagrinėjimo ne teismo tvarka
+institucija.
 2. Skundai Fondo
 valdybai dėl Fondo valdybos teritorinių skyrių ir kitų Fondo įstaigų, susijusių
 su Valstybinio socialinio draudimo fondo administravimu, sprendimų ir veiksmų
@@ -2133,7 +2144,7 @@ nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl
 svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo
 valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas.
 Skundų nagrinėjimo tvarką Fondo valdyboje nustato Fondo valdybos direktorius.
-3
+2
 dalies redakcija nuo 2013-01-01:
 2. Skundai Fondo valdybai dėl Fondo valdybos
 teritorinių skyrių ir kitų Fondo įstaigų, susijusių su Valstybinio socialinio
@@ -2168,9 +2179,9 @@ skundžiamas teismui.
 administracinių ginčų komisijai arba teismui Administracinių bylų teisenos
 įstatymo nustatyta tvarka.
 6. Skundai dėl Fondo valdybos teritorinių skyrių
-sprendimų pensijų klausimais paduodami ir nagrinėjami Valstybinių socialinio
-draudimo pensijų įstatymo ir Valstybinių socialinio draudimo pensijų skyrimo ir
-mokėjimo nuostatų nustatyta tvarka.
+sprendimų pensijų klausimais paduodami ir nagrinėjami Valstybinių socialinio draudimo
+pensijų įstatymo ir Valstybinių socialinio draudimo pensijų skyrimo ir mokėjimo
+nuostatų nustatyta tvarka.
 6
 dalis netenka galios nuo 2013-01-01.
 
@@ -2184,7 +2195,8 @@ draudžiamųjų ir joms prilyginamų pajamų nagrinėja teismas.
 žyminio mokesčio mokėjimo visais atvejais, kai jos vykdo įstatymų ir kitų
 teisės aktų joms priskirtas funkcijas.
 Straipsnio pakeitimai:
-[Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20, Žin., 2007, Nr. 138-5651 (2007-12-29)
+[Nr. X-1396](../../pakeitimai/2007/X-1396.md), 2007-12-20,
+Žin., 2007, Nr. 138-5651 (2007-12-29)
 [Nr. XII-88](../../pakeitimai/2012/XII-88.md), 2012-12-20, Žin., 2012, Nr. 154-7926 (2012-12-29)
 
 LIETUVOS RESPUBLIKOS
@@ -2371,16 +2383,15 @@ RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO
 Lietuvos Respublikos Seimas, Įstatymas
 Nr. VIII-1383, 99.11.04, Žin., 1999,
 Nr.99-2844 (99.11.24)
-LIETUVOS
-RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO
-ĮSTATYMO 45 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+LIETUVOS RESPUBLIKOS VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 45
+STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 19.
 Lietuvos Respublikos Seimas, Įstatymas
 Nr. VIII-1573, 00.03.16, Žin., 2000,
 Nr.28-763 (00.04.05)
-VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 4, 7, 17, 26, 34, 35, 44 STRAIPSNIŲ
-PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 4, 7, 17, 26, 34, 35, 44
+STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 20.
 Lietuvos Respublikos Seimas, Įstatymas
@@ -2432,9 +2443,9 @@ Nr. IX-113, 2000 12 21, Žin., 2000, Nr.
 111-3577 (2000 12 29)
 VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 3
 STRAIPSNIO PAKEITIMO IR 20, 21 STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS
-ĮSTATYMO PANAIKINIMO IR VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 2, 3, 4
-STRAIPSNIŲ PAKEITIMO IR 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 21, 22
-STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS ĮSTATYMAS
+ĮSTATYMO PANAIKINIMO IR VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 2, 3, 4 STRAIPSNIŲ
+PAKEITIMO IR 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 20, 21, 22 STRAIPSNIŲ
+PRIPAŽINIMO NETEKUSIAIS GALIOS ĮSTATYMAS
 Šis įstatymas
 įsigalioja nuo 2001 m. sausio 1 d.
 
@@ -2489,7 +2500,7 @@ VALSTYBINIO SOCIALINIO DRAUDIMO
 ĮSTATYMO 1, 2, 34, 36, 37(1), 38, 42, 43, 44, 45, 46 STRAIPSNIŲ PAKEITIMO IR
 PAPILDYMO ĮSTATYMO 11, 12, 13 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šis įstatymas
-neteko galios nuo 2004 m. sausio 1 d. Tai nusako įstatymas Nr. IX-1831
+neteko galios nuo 2004 m. sausio 1 d. Tai nusako įstatymas Nr. IX-1831.
 
 28.
 Lietuvos Respublikos Seimas,
@@ -2565,10 +2576,11 @@ PAKEITIMO ĮSTATYMAS
 36.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. IX-1831](../../pakeitimai/2003/IX-1748--valstybinio-socialinio-draudimo-istatymas-i-1336.md), 2003-11-18, Žin., 2003, Nr. 113-5056 (2003-12-03)
+[Nr. IX-1831](../../pakeitimai/2003/IX-1748--valstybinio-socialinio-draudimo-istatymas-i-1336.md), 2003-11-18,
+Žin., 2003, Nr. 113-5056 (2003-12-03)
 VALSTYBINIO SOCIALINIO DRAUDIMO
-ĮSTATYMO 1, 2, 34, 36, 38, 44, 45, 46 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO
-33 STRAIPSNIU ĮSTATYMAS
+ĮSTATYMO 1, 2, 34, 36, 38, 44, 45, 46 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO
+PAPILDYMO 33 STRAIPSNIU ĮSTATYMAS
 Šis Įstatymas, išskyrus 10
 straipsnį, įsigalioja nuo 2004 m. sausio 1 d.
 Iki šio
@@ -2656,8 +2668,8 @@ STRAIPSNIŲ PRIPAŽINIMO NEGALIOJANČIAIS IR 6 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 44.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1068](../../pakeitimai/2007/X-1068.md), 2007-04-03, Žin., 2007, Nr. 43-1630 (2007-04-19)
-VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 8 STRAIPSNIO
-PAPILDYMO ĮSTATYMAS
+VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 8
+STRAIPSNIO PAPILDYMO ĮSTATYMAS
 Šis įstatymas įsigalioja nuo 2007 m. liepos 1 d.
 
 45.
@@ -2779,8 +2791,8 @@ SOCIALINIO DRAUDIMO ĮSTATYMO 2, 4, 7, 8, 9 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
 ĮSTATYMAS
 Šio
 įstatymo 2, 3, 4, 5 straipsniai įsigalioja 2010 m. sausio 1 d. ir taikomi
-apskaičiuojant ir mokant valstybinio socialinio draudimo įmokas už 2010 ir vėlesnius
-metus.
+apskaičiuojant ir mokant valstybinio socialinio draudimo įmokas už 2010 ir
+vėlesnius metus.
 Šio
 įstatymo 1 straipsnis taikomas apskaičiuojant ir mokant valstybinio socialinio
 draudimo įmokas už 2009 ir vėlesnius metus.
@@ -2975,8 +2987,20 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2302](../../pakeitimai/2012/XI-2302.md), 2012-10-17, Žin., 2012, Nr. 127-6391 (2012-11-03)
 VALSTYBINIO SOCIALINIO DRAUDIMO ĮSTATYMO 2, 3, 4, 5, 16, 17,
 21, 22, 25, 26, 27, 29, 31, 36 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
-Šis įstatymas, išskyrus 15 straipsnio 2 dalį, įsigalioja
-2013-01-01.
+Šis
+įstatymas, išskyrus 8 straipsnio 1 dalį ir šio straipsnio 4 dalį, įsigalioja
+2013 m. sausio 1 d.
+Šio
+įstatymo 8 straipsnio 1 dalis įsigalioja 2014 m. sausio 1 d.
+Šio įstatymo
+8 straipsnio 2 dalis galioja iki 2013 m. gruodžio 31 d.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XII-126](../../pakeitimai/2012/XII-126.md), 2012-12-20, Žin., 2012, Nr. 154-7932 (2012-12-29)
+VALSTYBINIO
+SOCIALINIO DRAUDIMO ĮSTATYMO 2, 3, 4, 5, 16, 17, 21, 22, 25, 26, 27, 29, 31, 36
+STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMO 8 IR 15 STRAIPSNIŲ PAKEITIMO IR
+PAPILDYMO ĮSTATYMAS
 
 66.
 Lietuvos Respublikos Seimas, Įstatymas
