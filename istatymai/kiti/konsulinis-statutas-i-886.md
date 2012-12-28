@@ -208,11 +208,9 @@ KITOS KONSULINĖS FUNKCIJOS
 
 2. Konsulinis pareigūnas yra atsakingas už vizų ar joms prilyginamų dokumentų išdavimo teisėtumą, o jo sprendimas atsisakyti išduoti vizą ar jai prilyginamą dokumentą negali būti skundžiamas administracine tvarka.
 
-24 straipsnis. Asmens be pilietybės kelionės dokumento galiojimo termino pratęsimas
-
-1. Konsulinis pareigūnas Lietuvos Respublikos vidaus reikalų ministro nustatyta ir su Lietuvos Respublikos užsienio reikalų ministru suderinta tvarka pratęsia Lietuvos Respublikoje nuolat gyvenančių asmenų be pilietybės kelionės dokumentų galiojimo laiką.
-
-2. Asmens be pilietybės kelionės dokumento galiojimo laikas gali būti pratęstas iki šešių mėnesių nuo sprendimo pratęsti kelionės dokumento galiojimo laiką priėmimo dienos, bet ne ilgiau, negu galioja asmens be pilietybės turimas galiojantis leidimas gyventi.
+24 straipsnis. Neteko galios nuo 2012-12-29
+Straipsnio naikinimas:
+[Nr. XII-75](../../pakeitimai/2006/X-619.md), 2012-12-20, Žin. 2012, Nr. 154-7923 (2012-12-29), i. k. 1121010ISTA00XII-75
 
 25 straipsnis. Pasų išdavimas, keitimas ir pilietybės klausimai
 
@@ -253,9 +251,9 @@ Konsulinis pareigūnas priima gyvenamosios vietos deklaracijas iš užsienio val
 Straipsnio pakeitimai:
 [Nr. XI-467](../../pakeitimai/2006/X-619.md), 2009-11-12, Žin., 2009, Nr. 141-6190 (2009-11-28), i. k. 1091010ISTA00XI-467
 
-29 straipsnis. Lietuvos Respublikos piliečių tikrosios karo ir alternatyviosios tarnybos įskaitos tvarkymas
-
-Konsulinis pareigūnas tvarko Lietuvos Respublikos piliečių tikrosios karo ir alternatyviosios tarnybos įskaitą su Lietuvos Respublikos krašto apsaugos ministru suderinta Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka.
+29 straipsnis. Neteko galios nuo 2012-12-29
+Straipsnio naikinimas:
+[Nr. XII-75](../../pakeitimai/2006/X-619.md), 2012-12-20, Žin. 2012, Nr. 154-7923 (2012-12-29), i. k. 1121010ISTA00XII-75
 
 30 straipsnis. Dokumentų legalizavimas ir tvirtinimas pažyma (Apostille)
 
