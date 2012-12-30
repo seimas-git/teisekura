@@ -1361,6 +1361,7 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02, Žin., 2010, Nr. 86-4531 (2010-07-20)
 [Nr. XI-1726](../../pakeitimai/2011/XI-1726.md), 2011-11-22, Žin., 2011, Nr. 150-7041 (2011-12-08)
 [Nr. XI-1840](../../pakeitimai/2011/XI-1840.md), 2011-12-21, Žin., 2011, Nr. 163-7750 (2011-12-31)
+[Nr. XII-110](../../pakeitimai/2012/XI-1839--2012-12-31.md), 2012-12-20, Žin., 2012, Nr. 155-7988 (2012-12-31)
 [Nr. XI-865](../../pakeitimai/2010/XI-865.md), 2010-06-03, Žin., 2010, Nr. 71-3543 (2010-06-19)
 [Nr. XI-1581](../../pakeitimai/2011/XI-1581.md), 2011-09-15, Žin., 2011, Nr. 119-5614 (2011-10-01)
 [Nr. XI-1790](../../pakeitimai/2011/XI-1790.md), 2011-12-09, Žin., 2011, Nr. 156-7387 (2011-12-22)
@@ -1437,16 +1438,16 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
 VALSTYBĖS
-POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 7
-STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 7 STRAIPSNIŲ
+IR ĮSTATYMO PRIEDĖLIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 9.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. IX-1045](../../pakeitimai/2002/IX-1045.md), 2002-07-05, Žin., 2002, Nr. 73-3104 (2002-07-19)
 VALSTYBĖS
-POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 3, 6 STRAIPSNIŲ
-IR ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2, 3, 6
+STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS
 Šis
 Įstatymas įsigalioja nuo 2002 m. rugpjūčio 1 d.
 
@@ -1515,8 +1516,7 @@ IR PRIEDĖLIO I BEI IV SKIRSNIŲ PAKEITIMO ĮSTATYMAS
 17.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-128](../../pakeitimai/2005/X-128.md), 2005-02-15,
-Žin., 2005, Nr. 28-877 (2005-02-26)
+[Nr. X-128](../../pakeitimai/2005/X-128.md), 2005-02-15, Žin., 2005, Nr. 28-877 (2005-02-26)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO I
 SKIRSNIO PAPILDYMO ĮSTATYMAS
@@ -1574,8 +1574,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. X-1773](../../pakeitimai/2008/X-1773.md), 2008-11-06, Žin., 2008, Nr. 131-5021 (2008-11-15)
 VALSTYBĖS
-POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PAVADINIMO,
-1, 2, 3, 4, 5, 7 STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PAVADINIMO, 1,
+2, 3, 4, 5, 7 STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS
 Šio
 įstatymo 9 straipsnis įsigalioja 2009 m. sausio 1 d.
 Keistas įstatymo pavadinimas
@@ -1639,9 +1639,9 @@ POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEI
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-951](../../pakeitimai/2010/XI-951.md), 2010-06-30, Žin., 2010, Nr. 82-4305 (2010-07-13)
-VALSTYBĖS POLITIKŲ
-IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMO 3
-STRAIPSNIO PAKEITIMO ĮSTATYMAS
+VALSTYBĖS
+POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
+ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 3)
 Lietuvos
 Respublikos Seimas, Įstatymas
@@ -1682,9 +1682,9 @@ VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
 ĮSTATYMAS
 Šis įstatymas įsigalioja 2009 m.
-rugpjūčio 1 d. ir galioja iki 2012 m. gruodžio 31 d., išskyrus 1 straipsnyje
-išdėstytą Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo
-apmokėjimo įstatymo priedėlio III skirsnį.
+rugpjūčio 1 d. ir galioja iki 2013 m. gruodžio 31 d., išskyrus 1
+straipsnyje išdėstytą Lietuvos Respublikos valstybės politikų ir valstybės
+pareigūnų darbo apmokėjimo įstatymo priedėlio III skirsnį.
 Šio įstatymo 1
 straipsnyje išdėstytas Lietuvos Respublikos valstybės politikų ir valstybės
 pareigūnų darbo apmokėjimo įstatymo priedėlio III skirsnis įsigalioja 2009 m.
@@ -1709,6 +1709,11 @@ POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEI
 3)
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1840](../../pakeitimai/2011/XI-1840.md), 2011-12-21, Žin., 2011, Nr. 163-7750 (2011-12-31)
+VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
+PRIEDĖLIO PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+4)
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-110](../../pakeitimai/2012/XI-1839--2012-12-31.md), 2012-12-20, Žin., 2012, Nr. 155-7988 (2012-12-31)
 VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
 PRIEDĖLIO PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -1766,8 +1771,8 @@ PAKEITIMO ĮSTATYMAS
 įstatymas įsigalioja 2012 m. rugpjūčio 1 d.
 
 34.
-Lietuvos Respublikos
-Seimas, Įstatymas
+Lietuvos
+Respublikos Seimas, Įstatymas
 [Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
 VALSTYBĖS POLITIKŲ
 IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMO 2
