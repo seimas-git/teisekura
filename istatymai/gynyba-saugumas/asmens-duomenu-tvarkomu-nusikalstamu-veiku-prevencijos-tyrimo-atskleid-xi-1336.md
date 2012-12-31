@@ -1,5 +1,4 @@
-LIETUVOS RESPUBLIKOS ASMENS DUOMENŲ, TVARKOMŲ VYKDANT POLICIJOS IR
-TEISMINĮ BENDRADARBIAVIMĄ BAUDŽIAMOSIOSE BYLOSE, TEISINĖS APSAUGOS ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2011, Nr. 52-2511, i. k. 1111010ISTA0XI-1336
 
 LIETUVOS RESPUBLIKOS
 ASMENS DUOMENŲ, TVARKOMŲ VYKDANT POLICIJOS IR TEISMINĮ  BENDRADARBIAVIMĄ BAUDŽIAMOSIOSE BYLOSE, TEISINĖS APSAUGOS
@@ -25,7 +24,9 @@ BENDROSIOS NUOSTATOS
 
 2. Asmens duomenų blokavimas – saugomų asmens duomenų tvarkymo ribojimas, juos ženklinant tam tikru būdu.
 
-3. Lietuvos kompetentingos institucijos – operatyvinės veiklos subjektų pagrindinės institucijos, ikiteisminio tyrimo įstaigos, Lietuvos Respublikos prokuratūra ir teismai.
+3. Lietuvos kompetentingos institucijos – kriminalinės žvalgybos pagrindinės institucijos, ikiteisminio tyrimo įstaigos, Lietuvos Respublikos prokuratūra ir teismai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2237](../../pakeitimai/2012/XI-2237.md), 2012-10-02, Žin., 2012, Nr. 122-6096 (2012-10-20), i. k. 1121010ISTA0XI-2237
 
 4. Valstybės narės kompetentingos institucijos – valstybės narės, išskyrus Lietuvos Respubliką, institucijos, įsteigtos pagal Tarybos teisės aktus, priimtus remiantis Sutarties dėl Europos Sąjungos veikimo trečiosios dalies V antraštine dalimi, taip pat valstybių narių policija, muitinė, teismai ir kitos kompetentingos institucijos, pagal nacionalinę teisę įgaliotos tvarkyti asmens duomenis taikant 2008 m. lapkričio 27 d. Tarybos pamatinį sprendimą 2008/977/TVR dėl asmens duomenų, tvarkomų vykdant policijos ir teisminį bendradarbiavimą baudžiamosiose bylose, apsaugos.
 
@@ -229,3 +230,10 @@ priedas
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
 2008 m. lapkričio 27 d. Tarybos pamatinis sprendimas 2008/977/TVR dėl asmens duomenų, tvarkomų vykdant policijos ir teisminį bendradarbiavimą baudžiamosiose bylose, apsaugos (OL 2008 L 350, p. 60).
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2237](../../pakeitimai/2012/XI-2237.md), 2012-10-02, Žin., 2012, Nr. 122-6096 (2012-10-20), i. k. 1121010ISTA0XI-2237
+Lietuvos Respublikos asmens duomenų, tvarkomų vykdant policijos ir teisminį bendradarbiavimą baudžiamosiose bylose, teisinės apsaugos įstatymo 2 straipsnio pakeitimo įstatymas
