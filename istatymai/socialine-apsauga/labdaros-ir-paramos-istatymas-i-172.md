@@ -27,11 +27,14 @@ Straipsnio pakeitimai:
 
 3 straipsnis. Labdaros ir paramos tikslai
 
-1. Labdaros dalykai šiame įstatyme nurodytiems labdaros gavėjams teikiami jų minimaliems socialiai priimtiniems poreikiams tenkinti, sveikatos priežiūrai užtikrinti, padėti likviduoti karo ir gaivalinių nelaimių, gaisrų, ekologinių katastrofų, užkrečiamųjų ligų protrūkių bei epidemijų pasekmes.
+1. Labdaros tikslas – šiame įstatyme nurodytų labdaros gavėjų minimalių socialiai priimtinų poreikių tenkinimas, sveikatos priežiūros užtikrinimas, pagalba likviduojant karo ir gaivalines nelaimes, gaisrus, ekologines katastrofas, užkrečiamųjų ligų protrūkius ir epidemijų padarinius.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
-2. Paramos dalykai šiame įstatyme nurodytiems paramos gavėjams teikiami jų įstatuose ar nuostatuose arba religinių bendruomenių, bendrijų ir centrų kanonuose, statutuose ir kitose normose numatytiems šio straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams, o biudžetinėms įstaigoms – jų nuostatuose nustatytiems uždaviniams ir funkcijoms įgyvendinti.
+2. Paramos tikslas – teikti paramos dalykus šiame įstatyme nurodytiems paramos gavėjams jų įstatuose ar nuostatuose arba religinių bendruomenių, bendrijų ir centrų kanonuose, statutuose ir kitose normose numatytiems šio straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams.
 Straipsnio dalies pakeitimai:
 [Nr. IX-854](../../pakeitimai/2002/IX-680.md), 2002-04-18, Žin., 2002, Nr. 45-1707 (2002-05-04), i. k. 1021010ISTA00IX-854
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 3. Visuomenei naudingais tikslais šiame įstatyme laikoma veikla tarptautinio bendradarbiavimo, žmogaus teisių apsaugos, mažumų integracijos, kultūros, religinių ir etinių vertybių puoselėjimo, švietimo, mokslo ir profesinio tobulinimo, neformalaus ir pilietinio ugdymo, sporto, socialinės apsaugos ir darbo, sveikatos priežiūros, nacionalinio saugumo ir gynybos, teisėtvarkos, nusikalstamumo prevencijos, gyvenamosios aplinkos pritaikymo ir būsto plėtros, autorių teisių ir gretutinių teisių apsaugos, aplinkos apsaugos ir kitose visuomenei naudingomis ir nesavanaudiškomis pripažįstamose srityse.
 
@@ -45,7 +48,9 @@ Straipsnio dalies pakeitimai:
 
 3) suteiktos paslaugos.
 
-2. Labdaros ir paramos dalyku negali būti Lietuvos Respublikos valstybės ir savivaldybių, Valstybinio socialinio draudimo fondo, Sveikatos draudimo fondo biudžetų, Privatizavimo fondo ir kitų valstybės pinigų fondų, Lietuvos banko ir kitos valstybės ir savivaldybių piniginės lėšos, taip pat tabakas ir tabako gaminiai, etilo alkoholis ir alkoholiniai gėrimai bei ribotai apyvartoje esantys daiktai.
+2. Labdaros ir paramos dalyku negali būti Lietuvos Respublikos valstybės ir savivaldybių, Valstybinio socialinio draudimo fondo, Privalomojo sveikatos draudimo fondo biudžetų, Privatizavimo fondo ir kitų valstybės pinigų fondų, Lietuvos banko ir kitos valstybės ir savivaldybių piniginės lėšos, taip pat tabakas ir tabako gaminiai, etilo alkoholis ir alkoholiniai gėrimai bei ribotai apyvartoje esantys daiktai.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 5 straipsnis. Labdaros ir paramos teikėjai
 
@@ -115,7 +120,24 @@ TAR pastaba. Straipsnio dalis (reikalavimas paramos gavėjui turėti paramos gav
 
 8 straipsnis. Paramos gavėjo įsipareigojimai
 
-Teikiant paramą leidžiami tam tikri paramos gavėjo įsipareigojimai paramos teikėjui Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+1. Teikiant paramą leidžiami šie paramos gavėjo įsipareigojimai paramos teikėjui:
+
+1) viešinti informaciją apie paramos teikėją;
+
+2) teikti ataskaitas paramos teikėjui apie gautos paramos panaudojimą, paramos gavėjo veiklą;
+
+3) panaudoti paramos dalyką paramos teikėjo nurodyta tvarka.
+
+2. Išlaidų, kurias patiria paramos gavėjas, viešindamas informaciją apie paramos teikėją, suma neturi viršyti 10 procentų šio paramos teikėjo suteiktos paramos vertės. Jeigu viešindamas informaciją paramos gavėjas patiria išlaidų, viršijančių šiame punkte nurodytą ribą, šios minėtą ribą viršijančios išlaidos laikomos parama, panaudota ne pagal paramos paskirtį.
+
+3. Paramos gavėjui viešinant informaciją apie paramos teikėją, mutatis mutandis taikomos teisės aktų, reglamentuojančių reklamą, nuostatos.
+
+4. Įsipareigojimas panaudoti paramos dalyką paramos teikėjo nurodyta tvarka negali prieštarauti šio įstatymo nuostatoms dėl paramos panaudojimo.
+
+5. Paramos gavėjo prisiimami įsipareigojimai paramos teikėjui turi būti nurodyti sutartyje, kuria įforminamas paramos teikimas.
+
+Straipsnio pakeitimai:
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 9 straipsnis. Labdaros ir paramos teikimo būdai
 
@@ -131,9 +153,10 @@ Labdara ir parama teikiama:
 
 10 straipsnis. Paramos panaudojimas
 
-1. Paramos gavėjai pagal šį įstatymą gautą paramą gali naudoti savo įstatuose ar nuostatuose arba religinių bendruomenių, bendrijų ir centrų kanonuose, statutuose ir kitose normose numatytiems šio įstatymo 3 straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams, labdarai (jeigu jie pagal šį įstatymą turi teisę teikti labdarą), o biudžetinės įstaigos – nuostatuose nustatytiems uždaviniams ir funkcijoms įgyvendinti.
+1. Paramos gavėjai pagal šį įstatymą gautą paramą gali naudoti savo įstatuose ar nuostatuose arba religinių bendruomenių, bendrijų ir centrų kanonuose, statutuose ir kitose normose numatytiems šio įstatymo 3 straipsnio 3 dalyje nurodytiems visuomenei naudingiems tikslams, labdarai (jeigu jie pagal šį įstatymą turi teisę teikti labdarą).
 Straipsnio dalies pakeitimai:
 [Nr. IX-854](../../pakeitimai/2002/IX-680.md), 2002-04-18, Žin., 2002, Nr. 45-1707 (2002-05-04), i. k. 1021010ISTA00IX-854
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 2. Pagal šį įstatymą kaip parama gautos lėšos ir kitas turtas negali būti:
 
@@ -161,9 +184,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. X-461](../../pakeitimai/2006/X-461.md), 2005-12-20, Žin., 2006, Nr. 4-96 (2006-01-12), i. k. 1051010ISTA000X-461
 
-2. Juridiniai asmenys, kurie pagal šio įstatymo nuostatas turi teisę gauti paramą, privalo atskirai tvarkyti pagal šį įstatymą gaunamos paramos apskaitą (joje nurodyti gautos paramos teikėjus, jei parama nebuvo gauta anonimiškai, taip pat paramos vertę ir kaip ši parama buvo panaudota, t. y. įvardyti konkrečius gavėjus, jeigu lėšos ar turtas, gauti kaip parama, perduoti kitam asmeniui) bei pačių teikiamos paramos ir (arba) labdaros apskaitą (joje nurodyti duomenis apie konkrečius paramos ir (arba) labdaros gavėjus, paramos ir (arba) labdaros dalyką ir jo vertę) ir Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais privalo pateikti Valstybinei mokesčių inspekcijai mėnesio ir metinę ataskaitas apie gautą paramą ir jos panaudojimą, apie pačių suteiktą paramą ir (arba) labdarą, taip pat apie savo veiklą, susijusią su šio įstatymo 3 straipsnio 3 dalyje nurodytų visuomenei naudingų tikslų įgyvendinimu. Juridiniai asmenys mėnesio ataskaitą teikia tais atvejais, kai nuo kalendorinių metų pradžios iš vieno paramos teikėjo gautos paramos arba šių juridinių asmenų vienam paramos ir (arba) labdaros gavėjui suteiktos paramos ir (arba) labdaros suma viršija 50 000 Lt. Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija taip pat nustato anonimiškai gautos paramos apskaitos tvarką.
+2. Juridiniai asmenys, kurie pagal šio įstatymo nuostatas turi teisę gauti paramą, išskyrus šeimynas, privalo atskirai tvarkyti pagal šį įstatymą gaunamos paramos apskaitą (joje nurodyti gautos paramos teikėjus, jei parama nebuvo gauta anonimiškai, taip pat paramos vertę ir kaip ši parama buvo panaudota, t. y. įvardyti konkrečius gavėjus, jeigu lėšos ar turtas, gauti kaip parama, perduoti kitam asmeniui) bei pačių teikiamos paramos ir (arba) labdaros apskaitą (joje nurodyti duomenis apie konkrečius paramos ir (arba) labdaros gavėjus, paramos ir (arba) labdaros dalyką ir jo vertę) ir Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais privalo pateikti Valstybinei mokesčių inspekcijai mėnesio ir metinę ataskaitas apie gautą paramą ir jos panaudojimą, apie pačių suteiktą paramą ir (arba) labdarą, taip pat apie savo veiklą, susijusią su šio įstatymo 3 straipsnio 3 dalyje nurodytų visuomenei naudingų tikslų įgyvendinimu. Juridiniai asmenys mėnesio ataskaitą teikia tais atvejais, kai nuo kalendorinių metų pradžios iš vieno paramos teikėjo gautos paramos arba šių juridinių asmenų vienam paramos ir (arba) labdaros gavėjui suteiktos paramos ir (arba) labdaros suma viršija 50 000 Lt. Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija taip pat nustato anonimiškai gautos paramos apskaitos tvarką.
 Straipsnio dalies pakeitimai:
 [Nr. X-461](../../pakeitimai/2006/X-461.md), 2005-12-20, Žin., 2006, Nr. 4-96 (2006-01-12), i. k. 1051010ISTA000X-461
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 3. Valstybinė mokesčių inspekcija šio straipsnio 1 ir 2 dalyse nurodytose ataskaitose pateiktą informaciją Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais pateikia Lietuvos statistikos departamentui.
 Straipsnio dalies pakeitimai:
@@ -178,29 +202,33 @@ Straipsnio pakeitimai:
 
 13 straipsnis. Labdaros ir paramos kontrolė
 
-1. Valstybinė mokesčių inspekcija kontroliuoja labdaros ir paramos teikimą, gavimą ir naudojimą, kiek tai susiję su mokesčių lengvatų taikymu.
+1. Valstybinė mokesčių inspekcija kontroliuoja labdaros ir paramos teikimą, gavimą ir naudojimą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 2. Kitos valstybės ir savivaldybių institucijos bei įstaigos kontroliuoja labdaros ir paramos teikimą, gavimą ir naudojimą pagal savo kompetenciją, jeigu tai numato įstatymai ir kiti teisės aktai.
 
 3. Nustačiusios labdaros ir paramos teikimo, gavimo arba naudojimo pažeidimus, kontrolės institucijos (valstybinė mokesčių inspekcija ir (arba) muitinė) panaikina mokesčių lengvatas ir taiko įstatymų nustatytas sankcijas.
 
-14 straipsnis. Paramai skirto turto importas ir eksportas
-
-1. Importuojant paramai skirtą turtą, kartu su muitinės deklaracija muitiniam tikrinimui turi būti pateiktas paramos teikėjo raštas, liudijantis, kad importuojamas turtas skirtas paramai. Kai yra importuojami vaistai ar medicinos gaminiai, turi būti Sveikatos apsaugos ministerijos nustatyta tvarka pateikti papildomi dokumentai.
-
-2. Turtas eksportuojamas kaip parama tik tuo atveju, jeigu jis, vadovaujantis šiuo įstatymu, skirtas Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos patvirtintame sąraše nurodytoms užsienyje esančioms lietuvių bendruomenėms, kitoms lietuviškoms įstaigoms ar organizacijoms ir tarptautinėms labdaros organizacijoms.
+14 straipsnis. Neteko galios nuo 2013-01-01
+Straipsnio naikinimas:
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin. 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 15 straipsnis. Paramos gavėjo statusas
 
 1. Šio įstatymo 7 straipsnio 1 dalyje nurodyti asmenys gali kreiptis į juridinių asmenų registro tvarkytoją dėl paramos gavėjo statuso suteikimo. Paramos gavėjo statusas privalo būti suteiktas, jeigu šių asmenų įstatuose (nuostatuose) numatyta:
 
-1) šio įstatymo 3 straipsnio 3 dalyje nurodyta visuomenei naudinga veikla (šis reikalavimas netaikomas biudžetinėms įstaigoms);
+1) šio įstatymo 3 straipsnio 3 dalyje nurodyta visuomenei naudinga veikla;
+Straipsnio punkto pakeitimai:
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 2) Neteko galios nuo 2006-01-12
 Straipsnio punkto naikinimas:
 [Nr. X-461](../../pakeitimai/2006/X-461.md), 2005-12-20, Žin. 2006, Nr. 4-96 (2006-01-12), i. k. 1051010ISTA000X-461
 
-2. Paramos gavėjo statuso suteikimo, įskaitant pakartotinį šio statuso suteikimą, tvarką nustato Lietuvos Respublikos Vyriausybė.
+2. Paramos gavėjo statuso suteikimo, įskaitant pakartotinį šio statuso suteikimą, ir panaikinimo tvarka nustatoma Juridinių asmenų registro nuostatuose, kuriuos tvirtina Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 
 3. Juridinių asmenų registro tvarkytojas paramos gavėjo statusą panaikina kontrolės institucijos teikimu arba paties paramos gavėjo prašymu. Į juridinių asmenų registro tvarkytoją dėl juridiniam asmeniui suteikto paramos gavėjo statuso panaikinimo kreipiasi institucija, pagal savo kompetenciją nustačiusi, kad:
 
