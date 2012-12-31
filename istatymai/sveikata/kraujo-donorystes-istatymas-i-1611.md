@@ -28,7 +28,9 @@ Papildyta straipsnio dalimi:
 
 3. Kraujo donorystė – priemonių visuma, apimanti visuomenės telkimą duoti kraujo, donorų atranką, kraujo ar jo sudėtinių dalių paėmimo, paruošimo transfuzijai ar toliau perdirbti, saugojimo bei transfuzijos veiklą.
 
-4. Kraujo donorystės įstaiga – sveikatos priežiūros įstaiga ar jos padalinys, licencijuoti visai kraujo donorystės veiklai arba daliai šios veiklos.
+4. Kraujo donorystės įstaiga – Lietuvos Respublikos teisės aktų nustatyta tvarka licencijuota viešoji asmens sveikatos priežiūros įstaiga ar jos padalinys, atsakingi už kraujo ar jo komponentų surinkimą ir ištyrimą, neatsižvelgiant į tai, kokiam tikslui bus naudojamas kraujas ar jo komponentai, ir už kraujo ir jo komponentų surinkimą, ištyrimą, perdirbimą, laikymą ir paskirstymą, jeigu kraujas ir jo komponentai naudojami transfuzijai, arba Lietuvos Respublikos teisės aktų nustatyta tvarka licencijuota įmonė, atsakinga už plazmos surinkimą ir ištyrimą, jeigu plazma yra išimtinai pradinė medžiaga vaistinių preparatų gamybai. Ši sąvoka neapima ligoninių kraujo bankų.
+Straipsnio dalies pakeitimai:
+[Nr. XI-1147](../../pakeitimai/2010/XI-1147.md), 2010-11-18, Žin., 2010, Nr. 142-7262 (2010-12-04), i. k. 1101010ISTA0XI-1147
 
 5. Kraujo komponentai – terapiniam naudojimui skirtos sudėtinės kraujo dalys (eritrocitai, leukocitai, trombocitai, plazma), kurios gali būti paruoštos įvairiais būdais.
 
@@ -53,9 +55,12 @@ II SKYRIUS
 KRAUJO DONORYSTĖS ĮGYVENDINIMO TVARKA,
 SĄLYGOS IR PRINCIPAI. DONORŲ TEISĖS IR PAREIGOS
 
-3 straipsnis. Kraujo davimo principai
+3 straipsnis. Kraujo donorystės veiklos principai
 
-Kraujas duodamas vadovaujantis savanoriškumo, anonimiškumo ir neatlygintinumo principais.
+Kraujo donorystė remiasi donorystės savanoriškumo, donoro anonimiškumo, neatlygintinumo ir kraujo donorystės įstaigų pelno nesiekimo principais. Pelno nesiekimo principas netaikomas įmonėms, atsakingoms už plazmos surinkimą ir ištyrimą, jeigu plazma yra išimtinai pradinė medžiaga vaistinių preparatų gamybai. Donoro neatlygintinumo principas netaikomas šiose įmonėse duodantiems plazmą donorams.
+
+Straipsnio pakeitimai:
+[Nr. XI-1147](../../pakeitimai/2010/XI-1147.md), 2010-11-18, Žin., 2010, Nr. 142-7262 (2010-12-04), i. k. 1101010ISTA0XI-1147
 
 4 straipsnis. Donorų atranka
 
