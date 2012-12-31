@@ -214,11 +214,15 @@ Straipsnio naikinimas:
 
 25 straipsnis. Pasų išdavimas, keitimas ir pilietybės klausimai
 
-1. Konsulinis pareigūnas Lietuvos Respublikos pilietybės įstatymo ir kitų teisės aktų nustatyta tvarka priima asmenų prašymus dėl Lietuvos Respublikos pilietybės ir dėl teisės į Lietuvos Respublikos pilietybę išsaugojimo ir perduoda juos bei susijusius dokumentus Lietuvos Respublikos vidaus reikalų ministrui ar jo įgaliotai institucijai, ar kitai Lietuvos Respublikos institucijai, kuri pagal įstatymą turi kompetenciją nagrinėti ir spręsti Lietuvos Respublikos pilietybės klausimus.
+1. Konsulinis pareigūnas Lietuvos Respublikos pilietybės įstatymo ir kitų teisės aktų nustatyta tvarka priima asmenų prašymus dėl Lietuvos Respublikos pilietybės ir dėl lietuvių kilmę ar teisę atkurti Lietuvos Respublikos pilietybę patvirtinančių dokumentų išdavimo ir perduoda juos bei susijusius dokumentus Lietuvos Respublikos vidaus reikalų ministrui ar jo įgaliotai institucijai, ar kitai Lietuvos Respublikos institucijai, kuri pagal įstatymą turi kompetenciją nagrinėti ir spręsti Lietuvos Respublikos pilietybės klausimus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-75](../../pakeitimai/2006/X-619.md), 2012-12-20, Žin., 2012, Nr. 154-7923 (2012-12-29), i. k. 1121010ISTA00XII-75
 
 2. Konsulinis pareigūnas Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka priima Lietuvos Respublikos piliečių prašymus ir kitus reikalingus dokumentus dėl paso išdavimo ar keitimo ir perduoda juos Lietuvos Respublikos vidaus reikalų ministro įgaliotai institucijai, o jeigu prašyme išduoti (pakeisti) pasą nurodyti piliečio duomenys, kurie įrašomi į pasą, sutampa su duomenimis, esančiais Lietuvos Respublikos gyventojų registro duomenų centrinėje bazėje, ir abejonių dėl piliečio duomenų ir tapatybės nekyla, – išduoda arba keičia pasą.
 
-3. Konsulinis pareigūnas, gavęs asmens tapatybę ir pilietybę patvirtinančius dokumentus ar teisės į Lietuvos Respublikos pilietybę išsaugojimo pažymėjimus, Lietuvos Respublikos teisės aktų nustatyta tvarka įteikia juos jų prašiusiam asmeniui ar jo įgaliotam atstovui.
+3. Konsulinis pareigūnas, gavęs asmens tapatybę ir pilietybę patvirtinančius dokumentus ar lietuvių kilmę ar teisę atkurti Lietuvos Respublikos pilietybę patvirtinančius dokumentus, Lietuvos Respublikos teisės aktų nustatyta tvarka įteikia juos jų prašiusiam asmeniui ar jo įgaliotam atstovui.
+Straipsnio dalies pakeitimai:
+[Nr. XII-75](../../pakeitimai/2006/X-619.md), 2012-12-20, Žin., 2012, Nr. 154-7923 (2012-12-29), i. k. 1121010ISTA00XII-75
 
 4. Konsulinis pareigūnas Lietuvos Respublikos teisės aktų nustatyta tvarka priima iš Lietuvos Respublikos piliečių pranešimus apie prarastus asmens tapatybę ir pilietybę patvirtinančius dokumentus, šiuos dokumentus paskelbia negaliojančiais arba Lietuvos Respublikos piliečių pranešimus perduoda kompetentingoms Lietuvos Respublikos institucijoms.
 
