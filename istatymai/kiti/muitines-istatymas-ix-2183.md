@@ -105,7 +105,9 @@ MUITINĖS VEIKLA
 
 4) atlikti muitų teisės aktų pažeidimų prevenciją ir tyrimą;
 
-5) taikyti Lietuvos Respublikos operatyvinės veiklos įstatymo nustatytus operatyvinius veiksmus bei naudoti operatyvinės veiklos priemones su muitinės veikla susijusioms nusikalstamoms veikoms nustatyti ir atlikti šių veikų ikiteisminį tyrimą;
+5) vykdyti kriminalinę žvalgybą su muitinės veikla susijusioms nusikalstamoms veikoms nustatyti ir atlikti šių veikų ikiteisminį tyrimą;
+Straipsnio punkto pakeitimai:
+[Nr. XI-2252](../../pakeitimai/2012/XI-2252.md), 2012-10-02, Žin., 2012, Nr. 122-6111 (2012-10-20), i. k. 1121010ISTA0XI-2252
 
 6) tvarkyti prekių importo ir eksporto bei prekybos su kitomis Europos Sąjungos valstybėmis narėmis statistiką;
 
@@ -210,7 +212,9 @@ Muitinę sudaro:
 
 11) organizuoja ir atlieka muitų teisės aktų pažeidimų prevenciją, išaiškinimą ir tyrimą;
 
-12) taiko Lietuvos Respublikos operatyvinės veiklos įstatymo numatytus operatyvinius veiksmus ir priemones su muitinės veikla susijusių nusikalstamų veikų faktams išaiškinti bei organizuoja muitinės įstaigų, turinčių teisę taikyti šiuos metodus ir priemones, veiklą šioje srityje;
+12) vykdo kriminalinę žvalgybą su muitinės veikla susijusių nusikalstamų veikų faktams išaiškinti ir organizuoja muitinės įstaigų, vykdančių kriminalinę žvalgybą, veiklą šioje srityje;
+Straipsnio punkto pakeitimai:
+[Nr. XI-2252](../../pakeitimai/2012/XI-2252.md), 2012-10-02, Žin., 2012, Nr. 122-6111 (2012-10-20), i. k. 1121010ISTA0XI-2252
 
 13) organizuoja ir koordinuoja muitų teisės aktų pažeidimų ir kitų teisės aktų pažeidimų, susijusių su muitinės prižiūrimų prekių vežimu, laikymu ir vartojimu, rizikos valdymą ir suteikia įgaliojimus asmenims naudotis rizikai valdyti reikalinga informacija;
 Straipsnio punkto pakeitimai:
@@ -371,9 +375,11 @@ MUITINĖS PAREIGŪNŲ ĮGALIOJIMAI, TEISĖS IR PAREIGOS
 
 7) vykdyti kitas teisės aktų nustatytas pareigas.
 
-21 straipsnis.       Muitinės pareigūnų, turinčių įgaliojimus vykdyti operatyvinę veiklą ir (arba) atlikti ikiteisminį tyrimą, teisės ir pareigos
+21 straipsnis.        Muitinės pareigūnų, turinčių įgaliojimus vykdyti kriminalinę žvalgybą ir (arba) atlikti ikiteisminį tyrimą, teisės ir pareigos
+Pakeistas straipsnio pavadinimas:
+[Nr. XI-2252](../../pakeitimai/2012/XI-2252.md), 2012-10-02, Žin., 2012, Nr. 122-6111 (2012-10-20), i. k. 1121010ISTA0XI-2252
 
-1. Muitinės pareigūnas, turintis įgaliojimus vykdyti operatyvinę veiklą ir (arba) atlikti ikiteisminį tyrimą, be teisių, išvardytų 20 straipsnio 3 dalyje, turi teisę:
+1. Muitinės pareigūnas, turintis įgaliojimus vykdyti kriminalinę žvalgybą ir (arba) atlikti ikiteisminį tyrimą, be teisių, išvardytų 20 straipsnio 3 dalyje, turi teisę:
 
 1) įtardamas, kad asmenys daro arba yra padarę muitų teisės aktų pažeidimus, tokius asmenis persekioti, sulaikyti, pristatyti į muitinės ar teisėsaugos institucijų patalpas jų asmenybėms nustatyti, protokolams, aktams ar kitiems dokumentams surašyti ar jų turimiems daiktams apžiūrėti;
 
@@ -385,13 +391,16 @@ MUITINĖS PAREIGŪNŲ ĮGALIOJIMAI, TEISĖS IR PAREIGOS
 
 5) laikinai apriboti asmenų teises patekti į tam tikrą teritoriją, patalpą ar transporto priemonę, sustabdyti vykdomus darbus, jeigu tai trukdo atlikti tiesiogines muitinės pareigūno funkcijas;
 
-6) atlikdamas muitinės funkcijas ir laikydamasis Lietuvos Respublikos baudžiamojo proceso kodekso bei Lietuvos Respublikos operatyvinės veiklos įstatymo nustatytos tvarkos pagal savo kompetenciją vykdyti operatyvinę veiklą ir ikiteisminį tyrimą;
+6) atlikdamas muitinės funkcijas ir laikydamasis Lietuvos Respublikos baudžiamojo proceso kodekso bei Lietuvos Respublikos kriminalinės žvalgybos įstatymo nustatytos tvarkos pagal savo kompetenciją vykdyti kriminalinę žvalgybą ir ikiteisminį tyrimą;
 
 7) vykdamas į nusikalstamos veikos padarymo vietą, persekiodamas įtariamą padarius nusikalstamą veiką asmenį, gabendamas asmenį, kuriam būtina skubi medicinos pagalba, į gydymo įstaigą, nekliudomas naudotis visiems asmenims, išskyrus užsienio valstybių diplomatines arba konsulines atstovybes, priklausančiomis visų rūšių transporto arba ryšių priemonėmis. Transporto arba ryšių priemonės savininko arba valdytojo dėl to patirti nuostoliai ar materialinė žala kompensuojami teisės aktų nustatyta tvarka;
 
-8) nustatydamas asmenis, susijusius su neteisėtu prekių, kurioms taikomi draudimai arba apribojimai, gabenimu, muitų teisės aktų ir (arba) Lietuvos Respublikos operatyvinės veiklos įstatymo nustatyta tvarka taikyti kontroliuojamojo gabenimo metodą;
+8) nustatydamas asmenis, susijusius su neteisėtu prekių, kurioms taikomi draudimai arba apribojimai, gabenimu, muitų teisės aktų ir (arba) Lietuvos Respublikos kriminalinės žvalgybos įstatymo nustatyta tvarka taikyti kontroliuojamąjį gabenimą;
 
 9) naudotis kitomis teisės aktų nustatytomis teisėmis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XI-2252](../../pakeitimai/2012/XI-2252.md), 2012-10-02, Žin., 2012, Nr. 122-6111 (2012-10-20), i. k. 1121010ISTA0XI-2252
 
 2. Šio straipsnio 1 dalyje nurodytas muitinės pareigūnas, tirdamas nusikalstamas veikas, be pareigų, išvardytų šio Įstatymo 20 straipsnio 4 dalyje, privalo:
 
@@ -412,11 +421,15 @@ MUITINĖS PAREIGŪNŲ TEISINĖ APSAUGA
 
 2. Lietuvos Respublikos institucijoms ir įstaigoms, jų pareigūnams ir tarnautojams, politinėms partijoms ir politikams, visuomeninėms organizacijoms ir visuomenės informavimo priemonėms, kitiems Lietuvos Respublikos ir užsienio asmenims draudžiama duoti muitinės pareigūnams, valstybės tarnautojams ir kitiems darbuotojams teisės aktuose nenumatytų pavedimų ar įpareigojimų arba kitaip kištis į muitinės veiklą.
 
-23 straipsnis.       Muitinės pareigūnų, vykdančių operatyvinę veiklą ir (arba) atliekančių ikiteisminį tyrimą, garantijos
+23 straipsnis.        Muitinės pareigūnų, vykdančių kriminalinę žvalgybą ir (arba) atliekančių ikiteisminį tyrimą, garantijos
+Pakeistas straipsnio pavadinimas:
+[Nr. XI-2252](../../pakeitimai/2012/XI-2252.md), 2012-10-02, Žin., 2012, Nr. 122-6111 (2012-10-20), i. k. 1121010ISTA0XI-2252
 
 1. Informacija apie muitinės pareigūnus, atliekančius (atlikusius) specialias užduotis, yra valstybės paslaptis ir gali būti naudojama ir išslaptinama Lietuvos Respublikos teisės aktų nustatyta tvarka.
 
-2. Vykdančių operatyvinę veiklą ir (arba) atliekančių ikiteisminį tyrimą muitinės pareigūnų ir jų šeimos narių apsaugai gali būti taikomos Lietuvos Respublikos Baudžiamojo proceso kodekse bei Operatyvinės veiklos įstatyme numatytos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio operatyvinės veiklos priemonės.
+2. Kriminalinę žvalgybą vykdančių ir (arba) ikiteisminį tyrimą atliekančių muitinės pareigūnų ir jų šeimos narių apsaugai gali būti taikomos Lietuvos Respublikos baudžiamojo proceso kodekse ir Lietuvos Respublikos kriminalinės žvalgybos įstatyme numatytos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio priemonės.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2252](../../pakeitimai/2012/XI-2252.md), 2012-10-02, Žin., 2012, Nr. 122-6111 (2012-10-20), i. k. 1121010ISTA0XI-2252
 
 ŠEŠTASIS SKIRSNIS
 ŠAUNAMOJO GINKLO, FIZINĖS IR KITOKIOS PRIEVARTOS NAUDOJIMAS
@@ -1331,3 +1344,8 @@ Lietuvos Respublikos muitinės įstatymo 11, 13, 16, 30, 31, 39, 79, 107 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1099](../../pakeitimai/2010/XI-1099.md), 2010-11-09, Žin., 2010, Nr. 137-7000 (2010-11-23), i. k. 1101010ISTA0XI-1099
 Lietuvos Respublikos muitinės įstatymo 57 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2252](../../pakeitimai/2012/XI-2252.md), 2012-10-02, Žin., 2012, Nr. 122-6111 (2012-10-20), i. k. 1121010ISTA0XI-2252
+Lietuvos Respublikos muitinės įstatymo 9, 16, 21 ir 23 straipsnių pakeitimo įstatymas
