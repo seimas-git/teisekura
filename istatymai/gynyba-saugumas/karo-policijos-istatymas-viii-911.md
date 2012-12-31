@@ -121,7 +121,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-1635](../../pakeitimai/2011/XI-1635.md), 2011-11-08, Žin., 2011, Nr. 143-6703 (2011-11-26), i. k. 1111010ISTA0XI-1635
 
-2. Vykdydama šio straipsnio 1 dalyje numatytas funkcijas, karo policija bendradarbiauja su operatyvinės veiklos subjektais, policija ir kitomis Lietuvos Respublikos teisėsaugos institucijomis bei palaiko profesinius ryšius su kitų valstybių karo policija ar analogiškomis institucijomis.
+2. Vykdydama šio straipsnio 1 dalyje numatytas funkcijas, karo policija bendradarbiauja su kriminalinės žvalgybos subjektais, žvalgybos institucijomis ir kitomis Lietuvos Respublikos teisėsaugos institucijomis ir palaiko profesinius ryšius su kitų valstybių karo policija ar analogiškomis institucijomis.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2249](../../pakeitimai/2012/XI-2249.md), 2012-10-02, Žin., 2012, Nr. 122-6108 (2012-10-20), i. k. 1121010ISTA0XI-2249
 
 TREČIASIS SKIRSNIS
 KARO POLICIJOS ORGANIZAVIMAS
@@ -292,3 +294,8 @@ Lietuvos Respublikos karo policijos įstatymo 6 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1635](../../pakeitimai/2011/XI-1635.md), 2011-11-08, Žin., 2011, Nr. 143-6703 (2011-11-26), i. k. 1111010ISTA0XI-1635
 Lietuvos Respublikos karo policijos įstatymo 2, 5, 9, 10, 11, 12, 13, 14, 15, 20, 21 straipsnių pakeitimo ir penktojo skirsnio pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2249](../../pakeitimai/2012/XI-2249.md), 2012-10-02, Žin., 2012, Nr. 122-6108 (2012-10-20), i. k. 1121010ISTA0XI-2249
+Lietuvos Respublikos karo policijos įstatymo 10 straipsnio pakeitimo įstatymas
