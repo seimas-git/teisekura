@@ -123,15 +123,21 @@ Straipsnio punkto pakeitimai:
 
 1) asmens kodas;
 
-2) vardas (vardai);
+2) vardas (vardai) ir jo (jų) pakeitimo data (datos);
+Straipsnio punkto pakeitimai:
+[Nr. XI-2138](../../pakeitimai/2012/XI-2138.md), 2012-06-28, Žin., 2012, Nr. 80-4142 (2012-07-10), i. k. 1121010ISTA0XI-2138
 
-3) pavardė (pavardės);
+3) pavardė (pavardės) ir jos (jų) pakeitimo data (datos);
+Straipsnio punkto pakeitimai:
+[Nr. XI-2138](../../pakeitimai/2012/XI-2138.md), 2012-06-28, Žin., 2012, Nr. 80-4142 (2012-07-10), i. k. 1121010ISTA0XI-2138
 
 4) lytis;
 
 5) gimimo data;
 
-6) pilietybė (pilietybės);
+6) pilietybė (pilietybės), jos (jų) įgijimo ir netekimo data (datos);
+Straipsnio punkto pakeitimai:
+[Nr. XI-2138](../../pakeitimai/2012/XI-2138.md), 2012-06-28, Žin., 2012, Nr. 80-4142 (2012-07-10), i. k. 1121010ISTA0XI-2138
 
 7) gimimo vieta;
 
