@@ -19,10 +19,9 @@ BENDROSIOS
 NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
-Šis Įstatymas nustato pagrindinius
-valstybės tarnybos principus, valstybės tarnautojo statusą, atsakomybę, darbo
-užmokestį, socialines ir kitas garantijas, valstybės tarnybos valdymo teisinius
-pagrindus.
+Šis Įstatymas nustato pagrindinius valstybės tarnybos principus,
+valstybės tarnautojo statusą, atsakomybę, darbo užmokestį, socialines ir kitas
+garantijas, valstybės tarnybos valdymo teisinius pagrindus.
 
 2 straipsnis. Pagrindinės Įstatymo sąvokos
 1. Valstybės tarnyba – teisinių santykių,
@@ -222,21 +221,6 @@ straipsnis, 311 straipsnis, 32 straipsnis, 33 straipsnis, 381 straipsnis,
 19 ir 20 punktai ir šio Įstatymo VI skyrius taikomi be išlygų. Kitos šio
 Įstatymo nuostatos statutiniams valstybės tarnautojams taikomos tiek, kiek jų
 statuso nereglamentuoja jų statutai ar Diplomatinės tarnybos įstatymas.
-
-3.
-Seimo ar Respublikos Prezidento paskirtiems valstybės institucijų ir įstaigų
-vadovams, kitiems Seimo ar Respublikos Prezidento paskirtiems valstybės
-pareigūnams, Vyriausybės įstaigų vadovams ir Vyriausybės priimamiems kitiems
-šių įstaigų pareigūnams taikoma šio Įstatymo 33 straipsnio 3 dalis. Šiems
-valstybės pareigūnams, išskyrus tuos, kurių kasmetines atostogas reglamentuoja
-specialūs įstatymai, taip pat taikomas šio Įstatymo 36 straipsnis. Valstybės
-saugumo departamento generaliniam direktoriui, jo pavaduotojams, Specialiųjų
-tyrimų tarnybos direktoriui ir jo pavaduotojams bei policijos generaliniam
-komisarui taikomos šio Įstatymo VI skyriaus nuostatos. Respublikos Prezidento
-kanceliarijos kancleriui šis Įstatymas taikomas be išlygų, o Seimo kancleriui –
-su Seimo statute numatytomis taisyklėmis.
-3 dalies
-redakcija nuo 2013-01-01:
 3.
 Seimo ar Respublikos Prezidento paskirtiems valstybės institucijų ir įstaigų
 vadovams, kitiems Seimo ar Respublikos Prezidento paskirtiems valstybės
@@ -248,15 +232,14 @@ tyrimų tarnybos direktoriui ir jo pavaduotojams, policijos generaliniam
 komisarui taikomos šio Įstatymo VI skyriaus nuostatos. Respublikos Prezidento
 kanceliarijos kancleriui šis Įstatymas taikomas be išlygų, o Seimo kancleriui –
 su Seimo statute numatytomis taisyklėmis.
-
 4.
 Seimo ar Respublikos Prezidento paskirtiems valstybinių (nuolatinių) komisijų
 ir tarybų pirmininkams, jų pavaduotojams ir nariams, taip pat pagal specialius
 įstatymus įsteigtų komisijų, tarybų, fondų valdybų pirmininkams ir nariams,
 taikoma tik šio Įstatymo 33 straipsnio 3 dalis. Šiems valstybės pareigūnams,
 išskyrus tuos, kurie tik periodiškai dalyvauja šioje dalyje nurodytų komisijų,
-tarybų, fondų valdybų posėdžiuose, taip pat taikomas šio Įstatymo 36 straipsnis.
-
+tarybų, fondų valdybų posėdžiuose, taip pat taikomas šio Įstatymo 36
+straipsnis.
 5. Šis Įstatymas netaikomas:
 1) valstybės politikams;
 2) Lietuvos Respublikos Konstitucinio Teismo,
@@ -271,15 +254,13 @@ darbuotojams;
 7) darbuotojams, dirbantiems pagal darbo
 sutartis ir gaunantiems darbo užmokestį iš valstybės ir savivaldybių biudžetų ir
 valstybės pinigų fondų;
-5 dalis papildyta
-8 punktu nuo 2013-01-01:
 8) žvalgybos pareigūnams.
 Straipsnio pakeitimai:
 [Nr. IX-1044](../../pakeitimai/2002/IX-1044.md), 2002-07-05, Žin., 2002, Nr. 73-3103 (2002-07-19)
 [Nr. IX-1694](../../pakeitimai/2003/IX-1694.md), 2003-07-04, Žin., 2003, Nr. 73-3358 (2003-07-23)
-[Nr. IX-1926](../../pakeitimai/2003/IX-1926.md), 2003-12-18,
-Žin., 2004, Nr. 4-32 (2004-01-07)
-[Nr. IX-2351](../../pakeitimai/2004/IX-2351.md), 2004-07-13, Žin., 2004, Nr. 116-4323 (2004-07-27)
+[Nr. IX-1926](../../pakeitimai/2003/IX-1926.md), 2003-12-18, Žin., 2004, Nr. 4-32 (2004-01-07)
+[Nr. IX-2351](../../pakeitimai/2004/IX-2351.md), 2004-07-13,
+Žin., 2004, Nr. 116-4323 (2004-07-27)
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
 [Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
@@ -378,13 +359,13 @@ valstybės ar savivaldybių institucija ar įstaiga. Kriterijus, kuriais
 vadovaujantis valstybės ir savivaldybių institucijos ir įstaigos skirstomos į
 grupes, nustato šis Įstatymas (2 priedas).
 4. Seimas, atsižvelgdamas į šio Įstatymo (2 priede)
-nustatytus kriterijus, nutarimu tvirtina Seimo, Seimo kanceliarijos ir Seimui
-atskaitingų institucijų, Respublikos Prezidento institucijos ir Respublikos
-Prezidentui atskaitingų institucijų, Nacionalinės teismų administracijos,
-teismų, prokuratūros bei savivaldybių institucijų ir įstaigų sąrašą pagal
-grupes. Vyriausybė, atsižvelgdama į šio Įstatymo (2 priede) nustatytus
-kriterijus, tvirtina šioje dalyje nenurodytų valstybės institucijų ir įstaigų
-sąrašą pagal grupes.
+nustatytus kriterijus, nutarimu tvirtina Seimo, Seimo kanceliarijos ir Seimui atskaitingų
+institucijų, Respublikos Prezidento institucijos ir Respublikos Prezidentui
+atskaitingų institucijų, Nacionalinės teismų administracijos, teismų,
+prokuratūros bei savivaldybių institucijų ir įstaigų sąrašą pagal grupes.
+Vyriausybė, atsižvelgdama į šio Įstatymo (2 priede) nustatytus kriterijus,
+tvirtina šioje dalyje nenurodytų valstybės institucijų ir įstaigų sąrašą pagal
+grupes.
 5. Didžiausią leistiną valstybės
 tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo
 užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus
@@ -398,12 +379,12 @@ institucijose; Vyriausybė – Ministro Pirmininko tarnyboje, ministerijose,
 Vyriausybės įstaigose, Vyriausybės atstovų tarnybose, ministrų valdymo sritims
 nepriskirtose valstybės institucijose ir įstaigose ir bendrą didžiausią
 leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir
-gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus
-darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš
-Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir
-tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas),
-pareigybių skaičių atitinkamo ministro valdymo sritims priskirtose įstaigose
-prie ministerijos bei kitose priskirtose valstybės institucijose ir įstaigose;
+gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų
+(išskyrus darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo
+užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės
+paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos
+lėšas), pareigybių skaičių atitinkamo ministro valdymo sritims priskirtose
+įstaigose prie ministerijos bei kitose priskirtose valstybės institucijose ir įstaigose;
 ministrai – jų valdymo sritims priskirtose atskirose įstaigose prie ministerijų
 bei kitose priskirtose valstybės institucijose ir įstaigose. Ministrai,
 tvirtindami didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių
@@ -413,24 +394,65 @@ ir gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Eur
 Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus
 techninės paramos lėšas), pareigybių skaičių jų valdymo sritims priskirtose
 atskirose įstaigose prie ministerijų bei kitose priskirtose valstybės
-institucijose ir įstaigose, negali viršyti Vyriausybės patvirtinto bendro
-didžiausio leistino valstybės tarnautojų ir darbuotojų pareigybių skaičiaus
-atitinkamų ministrų valdymo sritims priskirtose įstaigose prie ministerijos bei
-kitose priskirtose valstybės institucijose ir įstaigose. Didžiausią leistiną
-valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių
-darbo užmokestį iš savivaldybės biudžeto (išskyrus darbuotojus, dirbančius pagal
+institucijose ir įstaigose, negali viršyti Vyriausybės patvirtinto bendro didžiausio
+leistino valstybės tarnautojų ir darbuotojų pareigybių skaičiaus atitinkamų
+ministrų valdymo sritims priskirtose įstaigose prie ministerijos bei kitose
+priskirtose valstybės institucijose ir įstaigose. Didžiausią leistiną valstybės
+tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo
+užmokestį iš savivaldybės biudžeto (išskyrus darbuotojus, dirbančius pagal
 darbo sutartis ir gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės,
 kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos
 lėšų (išskyrus techninės paramos lėšas), pareigybių skaičių savivaldybės
 institucijose ir įstaigose tvirtina savivaldybės taryba.
+5 dalies redakcija nuo 2013-05-01:
+5. Didžiausią leistiną valstybės
+tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo
+užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus
+darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš
+Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir
+tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas),
+pareigybių skaičių tvirtina: Seimo valdyba – Seimo kanceliarijoje ir Seimui
+atskaitingose institucijose; Respublikos Prezidentas ar jo įgaliotas asmuo –
+Respublikos Prezidento institucijoje ir Respublikos Prezidentui atskaitingose
+institucijose; Vyriausybė – Vyriausybės kanceliarijoje, ministerijose,
+Vyriausybės įstaigose, Vyriausybės atstovų tarnybose, ministrų valdymo sritims
+nepriskirtose valstybės institucijose ir įstaigose ir bendrą didžiausią
+leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir
+gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų
+(išskyrus darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo
+užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės
+paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos
+lėšas), pareigybių skaičių atitinkamo ministro valdymo sritims priskirtose
+įstaigose prie ministerijos bei kitose priskirtose valstybės institucijose ir
+įstaigose; ministrai – jų valdymo sritims priskirtose atskirose įstaigose prie
+ministerijų bei kitose priskirtose valstybės institucijose ir įstaigose.
+Ministrai, tvirtindami didžiausią leistiną valstybės tarnautojų ir darbuotojų,
+dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės
+biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, dirbančius pagal
+darbo sutartis ir gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės,
+kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos
+lėšų (išskyrus techninės paramos lėšas), pareigybių skaičių jų valdymo sritims
+priskirtose atskirose įstaigose prie ministerijų bei kitose priskirtose
+valstybės institucijose ir įstaigose, negali viršyti Vyriausybės patvirtinto
+bendro didžiausio leistino valstybės tarnautojų ir darbuotojų pareigybių
+skaičiaus atitinkamų ministrų valdymo sritims priskirtose įstaigose prie
+ministerijos bei kitose priskirtose valstybės institucijose ir įstaigose.
+Didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo
+sutartis ir gaunančių darbo užmokestį iš savivaldybės biudžeto (išskyrus
+darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš
+Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir
+tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas),
+pareigybių skaičių savivaldybės institucijose ir įstaigose tvirtina
+savivaldybės taryba.
+
 6. Didžiausio leistino
 valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių
 darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų ar savivaldybės
 biudžeto (išskyrus
 darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš
 Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir
-tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), pareigybių skaičiaus nustatymo kriterijus ir tvarką
-Vyriausybės teikimu nustato Seimas.
+tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), pareigybių skaičiaus nustatymo kriterijus ir
+tvarką Vyriausybės teikimu nustato Seimas.
 7.
 Valstybės tarnautojų pareigybės aprašomos ir vertinamos vadovaujantis
 Vyriausybės tvirtinama Valstybės tarnautojų pareigybių aprašymo ir vertinimo
@@ -485,6 +507,8 @@ pakeitimai:
 [Nr. XI-849](../../pakeitimai/2010/XI-849.md), 2010-05-25, Žin., 2010, Nr. 67-3346 (2010-06-10)
 [Nr. XI-1836](../../pakeitimai/2011/XI-1836.md), 2011-12-21, Žin., 2011, Nr. 164-7794 (2011-12-31)
 [Nr. XI-1904](../../pakeitimai/2011/XI-944.md), 2011-12-23, Žin., 2011, Nr. 163-7780 (2011-12-31)
+[Nr. XII-154](../../pakeitimai/2013/XII-154.md), 2013-01-17,
+Žin., 2013, Nr. 11-498 (2013-01-30)
 
 III SKYRIUS
 PRIĖMIMAS Į
@@ -530,11 +554,11 @@ reikalų ministro nustatyta tvarka. Už asmenų, skiriamų į politinio (asmenin
 pasitikėjimo valstybės tarnautojo pareigas ar į įstaigos vadovo pareigas
 politinio (asmeninio) pasitikėjimo pagrindu arba priimamų pakaitiniais
 valstybės tarnautojais į politinio (asmeninio) pasitikėjimo valstybės
-tarnautojo pareigas, būtinų bendrųjų gebėjimų ir nustatytais atvejais
-vadovavimo gebėjimų turėjimą, taip pat tarnybai reikalingos užsienio kalbos
-mokėjimą atsako valstybės politikas, kurio pasitikėjimo pagrindu priimamas
-valstybės tarnautojas, arba kolegialios valstybės ar savivaldybės institucijos,
-kurios pasitikėjimo pagrindu priimamas valstybės tarnautojas, vadovas.
+tarnautojo pareigas, būtinų bendrųjų gebėjimų ir nustatytais atvejais vadovavimo
+gebėjimų turėjimą, taip pat tarnybai reikalingos užsienio kalbos mokėjimą
+atsako valstybės politikas, kurio pasitikėjimo pagrindu priimamas valstybės
+tarnautojas, arba kolegialios valstybės ar savivaldybės institucijos, kurios
+pasitikėjimo pagrindu priimamas valstybės tarnautojas, vadovas.
 
 3. Į valstybės tarnautojo pareigas negali būti priimtas
 asmuo:
@@ -570,24 +594,24 @@ asmenys turi atitikti specialius reikalavimus, nustatytus pareigybės aprašyme.
 5 dalies redakcija
 nuo 2013-06-01:
 5.
-Be to, į valstybės tarnautojo pareigas priimami asmenys turi atitikti specialiuosius
-reikalavimus, nustatytus pareigybės aprašyme. Pareigybės
-aprašyme negali būti nustatyti tokie specialieji reikalavimai, kurie nebūtini
-pareigybės aprašyme nustatytoms funkcijoms atlikti. Į karjeros valstybės
-tarnautojo pareigas priimamam asmeniui nėra privalomas reikalavimas turėti
-valstybės tarnybos stažą, išskyrus įstatymų nustatytus atvejus.
+Be to, į valstybės tarnautojo pareigas priimami asmenys turi atitikti
+specialiuosius reikalavimus, nustatytus pareigybės aprašyme. Pareigybės aprašyme negali būti nustatyti tokie
+specialieji reikalavimai, kurie nebūtini pareigybės aprašyme nustatytoms
+funkcijoms atlikti. Į karjeros valstybės tarnautojo pareigas priimamam asmeniui
+nėra privalomas reikalavimas turėti valstybės tarnybos stažą, išskyrus įstatymų
+nustatytus atvejus.
 
 6. Jei valstybės tarnautojo pareigybės aprašyme yra
 nustatytas specialus reikalavimas atitikti teisės aktuose nustatytus
 reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą
 dirbti ar susipažinti su įslaptinta informacija, kandidatūra teisės aktų
-nustatyta tvarka patikrinama iki asmens, pripažinto laimėjusiu konkursą,
-priėmimo į valstybės tarnautojo pareigas arba iki asmens priėmimo į valstybės
-tarnautojo pareigas, į kurias šio Įstatymo nustatyta tvarka priimama be
-konkurso. Į valstybės tarnautojo pareigas asmuo yra priimamas gavus
-kompetentingos valstybės institucijos išvadą, kad šiam asmeniui gali būti
-išduotas asmens patikimumo pažymėjimas arba leidimas dirbti ar susipažinti su
-įslaptinta informacija.
+nustatyta tvarka patikrinama iki asmens, pripažinto laimėjusiu konkursą, priėmimo
+į valstybės tarnautojo pareigas arba iki asmens priėmimo į valstybės tarnautojo
+pareigas, į kurias šio Įstatymo nustatyta tvarka priimama be konkurso. Į
+valstybės tarnautojo pareigas asmuo yra priimamas gavus kompetentingos
+valstybės institucijos išvadą, kad šiam asmeniui gali būti išduotas asmens
+patikimumo pažymėjimas arba leidimas dirbti ar susipažinti su įslaptinta
+informacija.
 Straipsnio
 pakeitimai:
 [Nr. IX-1426](../../pakeitimai/2003/IX-1426.md), 2003-04-03, Žin., 2003, Nr. 38-1671 (2003-04-24)
@@ -620,7 +644,8 @@ kanclerį – teismo pirmininkas;
 
 6) kituose teismuose – teismo
 pirmininkas;
-6 punktas netenka galios nuo 2015-01-01.
+6 punktas netenka galios nuo
+2015-01-01.
 
 7) Lietuvos
 Respublikos muitinės sistemoje – Muitinės departamento prie Lietuvos
@@ -636,6 +661,12 @@ administracijos direktorių – įstatymo įgaliota institucija ar asmuo;
 5)
 valstybės institucijose ir įstaigose – aukštesnių pagal pavaldumą valstybės institucijų ir įstaigų
 vadovai, Ministro Pirmininko tarnyboje – Ministras Pirmininkas;
+5 punkto redakcija nuo 2013-05-01:
+5)
+valstybės institucijose ir įstaigose –
+aukštesnių pagal pavaldumą valstybės institucijų ir įstaigų vadovai, Vyriausybės kanceliarijoje – Ministras
+Pirmininkas;
+
 6) savivaldybės
 administracijos direktorių (direktoriaus pavaduotoją) ir savivaldybės
 kontrolierių – savivaldybės taryba.
@@ -688,11 +719,11 @@ Valstybės tarnautoją į pareigas priimantis asmuo organizuoja konkursą į
 karjeros valstybės tarnautojo ar įstaigos vadovo (išskyrus įstaigos vadovą,
 priimamą į pareigas politinio (asmeninio) pasitikėjimo pagrindu) pareigas,
 paskelbus apie konkursą „Valstybės žinių“ priede „Informaciniai pranešimai“
-(nustatytos formos skelbimu) ir valstybės
-tarnybos tvarkymo funkcijas atliekančios įstaigos interneto tinklalapyje.
-Paskelbus apie konkursą valstybės tarnybos tvarkymo funkcijas atliekančios
-įstaigos tinklalapyje, valstybės tarnautoją į pareigas priimantis asmuo apie šį
-konkursą papildomai skelbia savo įstaigos interneto tinklalapyje.
+(nustatytos formos skelbimu) ir valstybės tarnybos
+tvarkymo funkcijas atliekančios įstaigos interneto tinklalapyje. Paskelbus apie
+konkursą valstybės tarnybos tvarkymo funkcijas atliekančios įstaigos
+tinklalapyje, valstybės tarnautoją į pareigas priimantis asmuo apie šį konkursą
+papildomai skelbia savo įstaigos interneto tinklalapyje.
 9. Priėmimo į valstybės tarnautojo pareigas tvarką
 nustato šis Įstatymas, statutai, Diplomatinės
 tarnybos įstatymas ir Vyriausybės
@@ -715,6 +746,7 @@ Straipsnio pakeitimai:
 [Nr. XI-849](../../pakeitimai/2010/XI-849.md), 2010-05-25, Žin., 2010, Nr. 67-3346 (2010-06-10)
 [Nr. XI-864](../../pakeitimai/2010/XI-864.md), 2010-06-03, Žin., 2010, Nr. 71-3542 (2010-06-19)
 [Nr. XI-1904](../../pakeitimai/2011/XI-944.md), 2011-12-23, Žin., 2011, Nr. 163-7780 (2011-12-31)
+[Nr. XII-154](../../pakeitimai/2013/XII-154.md), 2013-01-17, Žin., 2013, Nr. 11-498 (2013-01-30)
 
 11 straipsnis. Priėmimas į
 karjeros valstybės tarnautojų pareigas
@@ -726,9 +758,9 @@ pareigas, egzaminuojamas raštu (testas ir (ar) praktinė užduotis) ir žodžiu
 (pokalbis ir (ar) praktinė užduotis). Egzaminas laikomas valstybine – lietuvių
 kalba, privalomai
 darant egzamino žodžiu (pokalbio ir (ar)
-praktinės užduoties) skaitmeninį garso įrašą, kuris pridedamas prie
-konkurso protokolo ir saugomas konkursą organizavusioje įstaigoje teisės aktų
-nustatyta tvarka. Egzamino metu patikrinami asmens gebėjimai atlikti
+praktinės užduoties) skaitmeninį garso įrašą, kuris pridedamas prie konkurso
+protokolo ir saugomas konkursą organizavusioje įstaigoje teisės aktų nustatyta
+tvarka. Egzamino metu patikrinami asmens gebėjimai atlikti
 valstybės tarnautojo pareigybės aprašyme nustatytas funkcijas, taip pat kitų
 kalbų, privalomų tokioms funkcijoms atlikti, mokėjimas. Jeigu keli konkurse į karjeros valstybės tarnautojo pareigas dalyvavę
 pretendentai surinko vienodą balų skaičių, pirmenybė būti priimtam į tas
@@ -801,8 +833,8 @@ jeigu veikia kelios tokios sąjungos, kelių profesinių sąjungų atstovai ir k
 visuomenės atstovai.
 2 dalies redakcija
 nuo 2013-06-01:
-2. Konkurse gali dalyvauti asmenys, atitinkantys šio
-Įstatymo 9 straipsnyje nustatytus reikalavimus. Konkurso metu tikrinamas asmens tinkamumas eiti įstaigos vadovo
+2. Konkurse gali dalyvauti asmenys, atitinkantys šio Įstatymo
+9 straipsnyje nustatytus reikalavimus. Konkurso metu tikrinamas asmens tinkamumas eiti įstaigos vadovo
 pareigas. Jeigu keli konkurse į įstaigos vadovo pareigas dalyvavę pretendentai
 buvo įvertinti vienodai, pirmenybė būti priimtam į tas pareigas teikiama
 pretendentui, atlikusiam nuolatinę privalomąją pradinę karo tarnybą arba
@@ -833,25 +865,26 @@ pareigas priimami šio Įstatymo 12 straipsnyje nustatyta tvarka.
 2. Pakaitiniai
 valstybės tarnautojai priimami į pareigas po
 konkurso į karjeros valstybės tarnautojo pareigas paskelbimo, iki šio Įstatymo
-nustatyta tvarka į jas bus priimtas karjeros valstybės tarnautojas, bet ne
-ilgesniam negu 3 mėnesių laikotarpiui, taip pat į laikinai negalinčio
-eiti karjeros arba politinio (asmeninio) pasitikėjimo valstybės tarnautojo
-pareigas, iki sugrįžta negalėjęs eiti pareigų karjeros arba politinio
-(asmeninio) pasitikėjimo valstybės tarnautojas, bet ne ilgesniam negu trejų
-metų laikotarpiui, išskyrus, kai kiti įstatymai, tarptautinės sutartys ar
-Europos Sąjungos teisės aktai nustato galimybę karjeros valstybės tarnautoją, į
-kurio pareigas priimtas pakaitinis valstybės tarnautojas, ilgesniam laikui
-perkelti į kitą darbą.
+nustatyta tvarka į jas bus priimtas karjeros valstybės tarnautojas, bet ne ilgesniam
+negu 3 mėnesių laikotarpiui, taip pat į laikinai negalinčio eiti
+karjeros arba politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas,
+iki sugrįžta negalėjęs eiti pareigų karjeros arba politinio (asmeninio)
+pasitikėjimo valstybės tarnautojas, bet ne ilgesniam negu trejų metų
+laikotarpiui, išskyrus, kai kiti įstatymai, tarptautinės sutartys ar Europos
+Sąjungos teisės aktai nustato galimybę karjeros valstybės tarnautoją, į kurio
+pareigas priimtas pakaitinis valstybės tarnautojas, ilgesniam laikui perkelti į
+kitą darbą.
 3.
 Asmenys į pakaitinių karjeros valstybės tarnautojų pareigas priimami iš asmenų,
 turinčių teisę atkurti karjeros valstybės tarnautojo ar įstaigos vadovo
-statusą, ir iš buvusių karjeros valstybės tarnautojų ar įstaigų vadovų,
-atleistų iš pareigų dėl pareigybės panaikinimo ar sudarius šalių susitarimą dėl atleidimo (kai mokama kompensacija šio
-Įstatymo 41 straipsnio 6 dalies 2 punkte nustatytu būdu). Nepriėmus į
-pakaitinio karjeros valstybės tarnautojo pareigas iš šių asmenų, pakaitiniu
-valstybės tarnautoju gali būti priimamas kitas asmuo, kuris atitinka
-bendruosius reikalavimus, keliamus asmeniui, priimamam į valstybės tarnautojo
-pareigas, ir pareigybės aprašyme nustatytus specialiuosius reikalavimus. Asmuo į pakaitinio karjeros valstybės tarnautojo pareigas
+statusą, ir iš buvusių karjeros valstybės tarnautojų ar įstaigų vadovų, atleistų
+iš pareigų dėl pareigybės panaikinimo ar sudarius
+šalių susitarimą dėl atleidimo (kai mokama kompensacija šio Įstatymo 41
+straipsnio 6 dalies 2 punkte nustatytu būdu). Nepriėmus į pakaitinio
+karjeros valstybės tarnautojo pareigas iš šių asmenų, pakaitiniu valstybės
+tarnautoju gali būti priimamas kitas asmuo, kuris atitinka bendruosius
+reikalavimus, keliamus asmeniui, priimamam į valstybės tarnautojo pareigas, ir
+pareigybės aprašyme nustatytus specialiuosius reikalavimus. Asmuo į pakaitinio karjeros valstybės tarnautojo pareigas
 priimamas Vyriausybės nustatyta tvarka patikrinus jo gebėjimus atlikti
 pareigybės aprašyme nustatytas funkcijas.
 3 dalies redakcija
@@ -939,9 +972,8 @@ Straipsnio pakeitimai:
 
 16 straipsnis. Valstybės tarnautojų teisės
 1. Valstybės tarnautojai turi teisę:
-1) į karjerą valstybės tarnyboje
-pagal turimą kvalifikaciją. Ši teisė garantuojama tik karjeros valstybės
-tarnautojams;
+1) į karjerą valstybės tarnyboje pagal turimą kvalifikaciją. Ši teisė
+garantuojama tik karjeros valstybės tarnautojams;
 2) gauti įstatymų ir kitų teisės aktų nustatytą darbo
 užmokestį, taip pat gauti įstatymų ir kitų teisės aktų pagrindu nustatytą atlyginimą:
 a)
@@ -1009,8 +1041,8 @@ pareigas savo noru atsistatydino iš karjeros valstybės tarnautojo arba įstaig
 vadovo pareigų, – per 3 mėnesius po paskyrimo (išrinkimo) į šias pareigas
 laikotarpio pabaigos ar kitaip nutrūkus jų įgaliojimams; tokios teisės neturi
 asmenys, kurių įgaliojimai eiti šiame punkte nurodytas pareigas nutrūko dėl priežasčių, susijusių su netinkamu
-pareigų vykdymu, nepatenkinamais tarnybinės
-veiklos rezultatais, ar už tarnybinius nusižengimus;
+pareigų vykdymu, nepatenkinamais tarnybinės veiklos
+rezultatais, ar už tarnybinius nusižengimus;
 2) dėl darbo viešojo administravimo srityje tarptautinėje organizacijoje ar institucijoje,
 Europos Sąjungos institucijoje ar įstaigoje, Europos Komisijos ar Tarybos
 įsteigtoje institucijoje, Europos Komisijos ir Europos Sąjungos valstybių narių
@@ -1038,25 +1070,26 @@ institucijoje ar įstaigoje – ir teisę atkurti įstaigos vadovo (išskyrus
 (asmeninio) pasitikėjimo pagrindu ar įstatymo nustatytai kadencijai) statusą – Vyriausybės nustatyta tvarka grįžti į
 eitas arba, jeigu nėra galimybės, kitas tos
 pačios kategorijos įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į
-pareigas politinio (asmeninio) pasitikėjimo
-pagrindu ar įstatymo nustatytai kadencijai) pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje –
-turi diplomatų sutuoktiniai, kurie atsistatydino savo noru iš karjeros
-valstybės tarnautojo arba įstaigos vadovo pareigų dėl išvykimo kartu su sutuoktiniu, paskirtu dirbti užsienyje. Šie
-asmenys turi teisę atkurti karjeros valstybės tarnautojo statusą arba įstaigos
-vadovo statusą per 3 mėnesius po sutuoktinio perkėlimo laikotarpio pabaigos
-arba per 3 mėnesius nuo prašymo atkurti karjeros valstybės tarnautojo
-statusą arba įstaigos vadovo statusą
-pateikimo dienos, jeigu toks prašymas pateikiamas nepasibaigus
-sutuoktinio perkėlimo laikotarpiui.
+pareigas politinio (asmeninio) pasitikėjimo pagrindu
+ar įstatymo nustatytai kadencijai)
+pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje – turi
+diplomatų sutuoktiniai, kurie atsistatydino savo noru iš karjeros valstybės
+tarnautojo arba įstaigos vadovo pareigų dėl išvykimo kartu
+su sutuoktiniu, paskirtu dirbti užsienyje. Šie asmenys turi teisę
+atkurti karjeros valstybės tarnautojo statusą arba įstaigos vadovo statusą per
+3 mėnesius po sutuoktinio perkėlimo laikotarpio pabaigos arba per 3 mėnesius
+nuo prašymo atkurti karjeros valstybės tarnautojo statusą arba įstaigos vadovo statusą pateikimo dienos,
+jeigu toks prašymas pateikiamas nepasibaigus sutuoktinio perkėlimo
+laikotarpiui.
 4. Teisę atkurti statutinio valstybės tarnautojo statusą –
 Vyriausybės ar jos įgaliotų institucijų nustatyta tvarka grįžti į eitas arba,
 jeigu nėra galimybės, kitas statutinio valstybės tarnautojo pareigas toje
 pačioje arba kitoje valstybės institucijoje ar įstaigoje, kurioje pareigas
-einančių statutinių valstybės tarnautojų statusą reglamentuoja atitinkamas
-statutas arba Diplomatinės tarnybos įstatymas, – turi buvę statutiniai
-valstybės tarnautojai, statuto arba Diplomatinės tarnybos įstatymo nustatyta
-tvarka atsistatydinę savo noru ir paskirti dirbti tarptautinėje institucijoje
-arba užsienio valstybės institucijoje, taip pat buvę statutiniai valstybės
+einančių statutinių valstybės tarnautojų statusą reglamentuoja atitinkamas statutas
+arba Diplomatinės tarnybos įstatymas, – turi buvę statutiniai valstybės
+tarnautojai, statuto arba Diplomatinės tarnybos įstatymo nustatyta tvarka
+atsistatydinę savo noru ir paskirti dirbti tarptautinėje institucijoje arba
+užsienio valstybės institucijoje, taip pat buvę statutiniai valstybės
 tarnautojai, atsistatydinę savo noru iš pareigų ir išvykę kartu su
 sutuoktiniais, perkeltais, paskirtais arba išrinktais
 darbui užsienyje. Jei statutai ar Diplomatinės tarnybos įstatymas
@@ -1085,8 +1118,7 @@ jiems siūlomos pareigybės aprašyme nustatytus specialiuosius reikalavimus.
 Asmenys, siekiantys atkurti įstaigos vadovo ar karjeros valstybės tarnautojo
 statusą, gali būti priimti į šias pareigas Vyriausybės nustatyta tvarka
 valstybės ar savivaldybės institucijoje ar įstaigoje, kurioje siūlomos
-pareigos, patikrinus jų gebėjimus atlikti pareigybės aprašyme nustatytas
-funkcijas.
+pareigos, patikrinus jų gebėjimus atlikti pareigybės aprašyme nustatytas funkcijas.
 6 dalies redakcija
 nuo 2013-06-01:
 6.
@@ -1127,11 +1159,11 @@ Straipsnio pakeitimai:
 dirbti įmonėse, įstaigose, organizacijose, nepaisant jų nuosavybės formos,
 teisinės formos, rūšies bei veiklos pobūdžio, ir gauti už šį darbą darbo
 užmokestį ar atlyginimą (toliau – dirbti kitą darbą), jeigu tai nesukelia
-viešųjų ir privačių interesų konflikto valstybės tarnyboje, nesudaro prielaidų
-valstybės tarnybą panaudoti asmeniniais interesais, nediskredituoja valstybės
-tarnybos autoriteto, nekliudo asmeniui, einančiam pareigas valstybės tarnyboje,
-tinkamai atlikti jo pareigybės aprašyme nustatytas funkcijas, taip pat kai tai
-nėra darbas tose įmonėse, įstaigose, organizacijose, kurių atžvilgiu valstybės
+viešųjų ir privačių interesų konflikto valstybės tarnyboje, nesudaro prielaidų valstybės
+tarnybą panaudoti asmeniniais interesais, nediskredituoja valstybės tarnybos
+autoriteto, nekliudo asmeniui, einančiam pareigas valstybės tarnyboje, tinkamai
+atlikti jo pareigybės aprašyme nustatytas funkcijas, taip pat kai tai nėra
+darbas tose įmonėse, įstaigose, organizacijose, kurių atžvilgiu valstybės
 tarnautojas turi valdingus įgaliojimus arba kontroliuoja, prižiūri jų veiklą
 arba priima kokius nors kitus sprendimus dėl tos įmonės, įstaigos ar
 organizacijos, ir kai nėra kitų aplinkybių, dėl kurių valstybės tarnautojai
@@ -1144,8 +1176,8 @@ ar jos įgaliotos institucijos nustatyta tvarka.
 3. Sprendimas dėl leidimo valstybės tarnautojui dirbti kitą darbą pagal
 darbo sutartį galioja vienerius metus nuo
 sprendimo priėmimo dienos. Jeigu toks sprendimas priimtas dėl valstybės
-tarnautojo kito darbo Europos Sąjungos, tarptautinių organizacijų, užsienio
-valstybių finansuojamuose paramos teikimo arba Lietuvos vystomojo
+tarnautojo kito darbo Europos Sąjungos, tarptautinių organizacijų,
+užsienio valstybių finansuojamuose paramos teikimo arba Lietuvos vystomojo
 bendradarbiavimo ir paramos demokratijai projektuose, leidimas galioja iki projekto pabaigos. Valstybės tarnautoją perkėlus į
 kitas pareigas, pasikeitus jo pareigybės aprašyme nustatytoms funkcijoms,
 valstybės tarnautojas privalo pateikti naują prašymą leisti dirbti kitą darbą pagal
@@ -1175,10 +1207,10 @@ jis yra išrinktas ar paskirtas valstybės ar savivaldybės institucijos ar
 įstaigos įgaliojimu, taip pat gauti atlyginimą ar kitas išmokas už įmonės
 organo nario veiklą, išskyrus įstatymų nustatytus atvejus. Valstybės
 tarnautojui, kuris yra išrinktas (paskirtas) įmonės organo nariu, už šią veiklą
-skirtas atlyginimas ar kitos išmokos pervedami į valstybės biudžetą, kai
-valstybės tarnautojui darbo užmokestis mokamas iš valstybės biudžeto, arba į
-savivaldybės biudžetą, – kai valstybės tarnautojui darbo užmokestis mokamas iš
-savivaldybės biudžeto;
+skirtas atlyginimas ar kitos išmokos pervedami į valstybės biudžetą, kai valstybės
+tarnautojui darbo užmokestis mokamas iš valstybės biudžeto, arba į savivaldybės
+biudžetą, – kai valstybės tarnautojui darbo užmokestis mokamas iš savivaldybės
+biudžeto;
 2) valstybės ar savivaldybės institucijos ar įstaigos,
 kurioje jis eina pareigas, vardu sudaryti sandorius su individualiomis
 (personalinėmis) įmonėmis, ūkinėmis bendrijomis, kurių savininkas, tikrasis
@@ -1289,9 +1321,9 @@ kitas karjeros valstybės tarnautojo pareigas kitoje valstybės ar savivaldybės
 institucijoje ar įstaigoje, esančioje toje pačioje arba kitoje gyvenamojoje
 vietovėje, kai yra tarnybinė būtinybė ir institucijų ar įstaigų vadovai šį
 klausimą suderina.
-7. Kai yra tarnybinė
-būtinybė, karjeros valstybės tarnautojas gali būti laikinai perkeltas į
-įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo
+7. Kai yra
+tarnybinė būtinybė, karjeros valstybės tarnautojas gali būti laikinai perkeltas
+į įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo
 pagrindu) pareigas toje pačioje valstybės ar
 savivaldybės institucijoje ar įstaigoje į šias pareigas priimančio asmens
 sprendimu.
@@ -1329,9 +1361,9 @@ Straipsnio pakeitimai:
 tarnautojų laikinas perkėlimas į kitas valstybės tarnautojų pareigas
 1. Statutinį valstybės tarnautoją į
 pareigas priėmęs asmuo turi teisę jį laikinai perkelti į kitas valstybės
-tarnautojo pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje,
-esančioje toje pačioje arba kitoje gyvenamojoje vietovėje, kai yra tarnybinė
-būtinybė ir institucijų ar įstaigų vadovai šį klausimą suderina.
+tarnautojo pareigas kitoje valstybės ar savivaldybės institucijoje ar
+įstaigoje, esančioje toje pačioje arba kitoje gyvenamojoje vietovėje, kai yra
+tarnybinė būtinybė ir institucijų ar įstaigų vadovai šį klausimą suderina.
 2. Statutinį
 valstybės tarnautoją laikinai perkelti į kitas pareigas galima tik jo rašytiniu
 sutikimu, išskyrus karo padėties, nepaprastosios padėties ar ypatingų situacijų
@@ -1340,10 +1372,10 @@ atvejus.
 valstybės tarnautojas šiame straipsnyje nurodytais atvejais ir sąlygomis į
 pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas
 atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens
-patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta
-informacija, perkeliamas tik tada, kai yra kompetentingos valstybės
-institucijos išvada, kad šiam asmeniui gali būti išduotas asmens patikimumo
-pažymėjimas arba leidimas dirbti ar susipažinti su įslaptinta informacija.
+patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija,
+perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad
+šiam asmeniui gali būti išduotas asmens patikimumo pažymėjimas arba leidimas
+dirbti ar susipažinti su įslaptinta informacija.
 4.
 Laikinai perkeltam į kitas pareigas statutiniam valstybės tarnautojui mokamas
 ne mažesnis kaip iki perkėlimo nustatytas darbo užmokestis.
@@ -1419,13 +1451,13 @@ nustatytai kadencijai) jo prašymu gali būti perkeltas į kitas laisvas tos
 pačios ar žemesnės kategorijos karjeros valstybės tarnautojo pareigas toje
 pačioje ar kitoje valstybės ar savivaldybės institucijoje ar įstaigoje, jeigu
 jis atitinka pareigybės aprašyme nustatytus specialius reikalavimus.
-5. Karjeros
-valstybės tarnautojas ir įstaigos vadovas į šio straipsnio 1, 2 ir 4 dalyse
-nurodytas pareigas, kurių pareigybės aprašyme
-yra nustatytas specialus reikalavimas atitikti teisės aktuose nustatytus
-reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą
-dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada,
-kai yra kompetentingos valstybės institucijos
+5.
+Karjeros valstybės tarnautojas ir įstaigos vadovas į šio straipsnio 1, 2 ir 4
+dalyse nurodytas pareigas, kurių pareigybės
+aprašyme yra nustatytas specialus reikalavimas atitikti teisės aktuose
+nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba
+leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik
+tada, kai yra kompetentingos valstybės institucijos
 išvada, kad šiam asmeniui gali būti išduotas asmens patikimumo pažymėjimas arba
 leidimas dirbti ar susipažinti su įslaptinta informacija.
 6. Valstybės tarnautojo perkėlimo tarnybinio kaitumo būdu į
@@ -1447,8 +1479,7 @@ terminas.
 Straipsnio pakeitimai:
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
-[Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07,
-Žin., 2007, Nr. 69-2723 (2007-06-23)
+[Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
 
 22 straipsnis. Valstybės tarnautojų
 tarnybinės veiklos vertinimas
@@ -1462,9 +1493,10 @@ vadovo ir karjeros valstybės tarnautojo, einančio valstybės ar savivaldybės
 institucijos ar įstaigos administracijos ar struktūrinio padalinio vadovo
 (toliau – įstaigos padalinio vadovas) pareigas, tarnybinės veiklos vertinimo
 tikslas – kiekvienais metais nustatyta tvarka įvertinti jo kvalifikaciją ir
-gebėjimus atlikti pareigybės aprašyme nustatytas funkcijas ir pasiektus rezultatus,
-vykdant atitinkamai jo vadovaujamai valstybės ar savivaldybės institucijai ar
-įstaigai arba vadovaujamam įstaigos padaliniui suformuluotas užduotis.
+gebėjimus atlikti pareigybės aprašyme nustatytas funkcijas ir pasiektus
+rezultatus, vykdant atitinkamai jo vadovaujamai valstybės ar savivaldybės
+institucijai ar įstaigai arba vadovaujamam įstaigos padaliniui suformuluotas
+užduotis.
 3. Karjeros
 valstybės tarnautojo (išskyrus įstaigos padalinio vadovą) tarnybinės veiklos ir
 pakaitinio valstybės tarnautojo tarnybinės veiklos vertinimo tikslas –
@@ -1514,12 +1546,12 @@ vertinimo komisijai teikia valstybės tarnautojo tarnybinės veiklos vertinimo
 išvadą su vienu iš šio straipsnio 17 dalyje nurodytų siūlymų.
 11. Tiesioginis
 vadovas, įvertinęs įstaigos vadovo ar karjeros valstybės tarnautojo tarnybinę
-veiklą nepatenkinamai, vertinimo komisijai teikia valstybės tarnautojo tarnybinės
-veiklos vertinimo išvadą su vienu iš šio straipsnio 18 dalyje nurodytų siūlymų.
-Tiesioginis vadovas, įvertinęs pakaitinio valstybės tarnautojo tarnybinę veiklą
-nepatenkinamai, vertinimo komisijai teikia valstybės tarnautojo tarnybinės
-veiklos vertinimo išvadą su siūlymu atleisti pakaitinį valstybės tarnautoją iš
-pareigų.
+veiklą nepatenkinamai, vertinimo komisijai teikia valstybės tarnautojo
+tarnybinės veiklos vertinimo išvadą su vienu iš šio straipsnio 18 dalyje
+nurodytų siūlymų. Tiesioginis vadovas, įvertinęs pakaitinio valstybės
+tarnautojo tarnybinę veiklą nepatenkinamai, vertinimo komisijai teikia
+valstybės tarnautojo tarnybinės veiklos vertinimo išvadą su siūlymu atleisti
+pakaitinį valstybės tarnautoją iš pareigų.
 12. Valstybės
 tarnautoją į pareigas priimantis asmuo ar įstaigos vadovą į pareigas
 priimančios kolegialios institucijos vadovas apie būsimą valstybės tarnautojo
@@ -1536,9 +1568,9 @@ nepatenkinamai.
 14. Vertinimo
 komisija, įvertinusi įstaigos vadovo ar karjeros valstybės tarnautojo tarnybinę
 veiklą labai gerai, valstybės tarnautoją į pareigas priimančiam asmeniui siūlo:
-1) suteikti įstaigos
-vadovui ar karjeros valstybės tarnautojui trečią arba nuosekliai aukštesnę
-kvalifikacinę klasę arba
+1) suteikti
+įstaigos vadovui ar karjeros valstybės tarnautojui trečią arba nuosekliai
+aukštesnę kvalifikacinę klasę arba
 2) perkelti
 karjeros valstybės tarnautoją į toje pačioje valstybės ar savivaldybės
 institucijoje ar įstaigoje aukštesnes karjeros valstybės tarnautojo pareigas,
@@ -1561,9 +1593,8 @@ pakaitiniam valstybės tarnautojui trečią kvalifikacinę klasę arba
 2) palikti
 pakaitiniam valstybės tarnautojui turimą kvalifikacinę klasę ir skirti jam
 pareiginės algos dydžio vienkartinį priedą, arba
-3) taikyti šio
-Įstatymo 27 straipsnio 2 dalies 1 ir 2 punktuose nustatytas skatinimo
-priemones.
+3) taikyti šio Įstatymo
+27 straipsnio 2 dalies 1 ir 2 punktuose nustatytas skatinimo priemones.
 16. Vertinimo
 komisija, įvertinusi valstybės tarnautojo tarnybinę veiklą gerai, valstybės
 tarnautoją į pareigas priimančiam asmeniui gali siūlyti taikyti šio Įstatymo 27
@@ -1588,9 +1619,9 @@ valstybės tarnautojui, neturinčiam kvalifikacinės klasės, – tobulinti jo
 kvalifikaciją;
 2) perkelti
 įstaigos vadovą (išskyrus įstaigos vadovą, priimamą į pareigas politinio
-(asmeninio) pasitikėjimo pagrindu ar nustatytai kadencijai) ar karjeros
-valstybės tarnautoją į toje pačioje valstybės ar savivaldybės institucijoje ar
-įstaigoje žemesnes karjeros valstybės tarnautojo pareigas;
+(asmeninio) pasitikėjimo pagrindu ar nustatytai kadencijai) ar karjeros valstybės
+tarnautoją į toje pačioje valstybės ar savivaldybės institucijoje ar įstaigoje
+žemesnes karjeros valstybės tarnautojo pareigas;
 3) perkelti
 karjeros valstybės tarnautoją į toje pačioje valstybės ar savivaldybės
 institucijoje ar įstaigoje žemesnes karjeros valstybės tarnautojo pareigas ir
@@ -1633,8 +1664,8 @@ kolegiali institucija, – šios institucijos vadovo rašytinis motyvuotas siūl
 suteikti įstaigos vadovui kvalifikacinę klasę.
 22. Karjeros
 valstybės tarnautojo tiesioginio vadovo rašytiniu motyvuotu siūlymu ir
-valstybės tarnautoją į pareigas priimančio asmens sprendimu atliekamas neeilinis
-karjeros valstybės tarnautojo tarnybinės veiklos vertinimas, kai:
+valstybės tarnautoją į pareigas priimančio asmens sprendimu atliekamas
+neeilinis karjeros valstybės tarnautojo tarnybinės veiklos vertinimas, kai:
 1) iškyla
 abejonių dėl įstaigos padalinio vadovo gebėjimų atlikti pareigybės aprašyme
 nustatytas funkcijas ar jo veiklos vykdant jo vadovaujamam įstaigos padaliniui
@@ -1658,9 +1689,9 @@ valstybės tarnautojo rašytinis prašymas perkelti jį į aukštesnes karjeros
 valstybės tarnautojo pareigas ir tiesioginio vadovo rašytinis motyvuotas
 siūlymas suteikti šiam valstybės tarnautojui ne aukštesnę negu turėtą
 kvalifikacinę klasę.
-23. Valstybės
-tarnautoją į pareigas priimančio asmens sprendimu atliekamas neeilinis
-pakaitinio valstybės tarnautojo tarnybinės veiklos vertinimas, kai:
+23. Valstybės tarnautoją
+į pareigas priimančio asmens sprendimu atliekamas neeilinis pakaitinio
+valstybės tarnautojo tarnybinės veiklos vertinimas, kai:
 1) yra
 pakaitinio valstybės tarnautojo tiesioginio vadovo rašytinis motyvuotas
 siūlymas suteikti šiam valstybės tarnautojui trečią kvalifikacinę klasę arba
@@ -1684,12 +1715,12 @@ vertinama jo tarnybinė veikla.
 26. Valstybės
 tarnautoją į pareigas priimantis asmuo priima sprendimą dėl vertinimo komisijos
 siūlymo ar tarnybinės veiklos vertinimo išvados dėl valstybės tarnautojo, kurio
-veikla kasmetinio tarnybinės veiklos vertinimo metu buvo įvertinta
-nepatenkinamai, įgyvendinimo. Jeigu valstybės tarnautoją į pareigas priimantis
-asmuo priima motyvuotą sprendimą neįgyvendinti vertinimo komisijos siūlymo ar
-tarnybinės veiklos vertinimo išvados dėl valstybės tarnautojo, kurio veikla
-kasmetinio tarnybinės veiklos vertinimo metu buvo įvertinta nepatenkinamai,
-valstybės tarnautojo iki vertinimo buvusi teisinė padėtis nesikeičia.
+veikla kasmetinio tarnybinės veiklos vertinimo metu buvo įvertinta nepatenkinamai,
+įgyvendinimo. Jeigu valstybės tarnautoją į pareigas priimantis asmuo priima
+motyvuotą sprendimą neįgyvendinti vertinimo komisijos siūlymo ar tarnybinės
+veiklos vertinimo išvados dėl valstybės tarnautojo, kurio veikla kasmetinio
+tarnybinės veiklos vertinimo metu buvo įvertinta nepatenkinamai, valstybės
+tarnautojo iki vertinimo buvusi teisinė padėtis nesikeičia.
 27. Nėščių ar
 krūtimi maitinančių moterų valstybės tarnautojų tarnybinę veiklą vertinimo
 komisija vertina tik jų prašymu.
@@ -1701,8 +1732,8 @@ pareigas toje valstybės ar savivaldybės institucijoje ar įstaigoje, kurioje
 būtų vertinama jo tarnybinė veikla.
 29. Valstybės
 tarnautojų kvalifikacinių klasių suteikimo tvarką, taip pat valstybės
-tarnautojų tarnybinės veiklos vertinimo tvarką ir valstybės tarnautojų
-tarnybinės veiklos vertinimo kriterijus nustato Vyriausybė.
+tarnautojų tarnybinės veiklos vertinimo tvarką ir valstybės tarnautojų tarnybinės
+veiklos vertinimo kriterijus nustato Vyriausybė.
 Straipsnio pakeitimai:
 [Nr. IX-1254](../../pakeitimai/2002/IX-1254.md), 2002-12-10, Žin., 2002, Nr. 123-5541 (2002-12-24)
 [Nr. IX-1328](../../pakeitimai/2003/IX-1328.md), 2003-01-28, Žin., 2003, Nr. 17-705 (2003-02-19)
@@ -1711,8 +1742,7 @@ Straipsnio pakeitimai:
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
 [Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
-[Nr. XI-2041](../../pakeitimai/2012/XI-2041.md), 2012-06-05,
-Žin., 2012, Nr. 69-3523 (2012-06-21)
+[Nr. XI-2041](../../pakeitimai/2012/XI-2041.md), 2012-06-05, Žin., 2012, Nr. 69-3523 (2012-06-21)
 
 22(1) straipsnis. Vertinimo komisijos
 1.
@@ -1768,8 +1798,8 @@ budėjimą.
 2.
 Priedų ir priemokų suma negali viršyti 70 procentų pareiginės algos. Į šią sumą
 neįskaitomas šio straipsnio 1 dalies 4 punkte nustatytas apmokėjimas už darbą
-poilsio ir švenčių dienomis, nakties bei viršvalandinį darbą ir budėjimą bei
-šio įstatymo 25 straipsnio 1 dalies 1 ir 5 punktuose nustatyti priedai.
+poilsio ir švenčių dienomis, nakties bei viršvalandinį darbą ir budėjimą bei šio
+įstatymo 25 straipsnio 1 dalies 1 ir 5 punktuose nustatyti priedai.
 3.
 Valstybės tarnautojui už dalyvavimą Europos Sąjungos, tarptautinių organizacijų,
 užsienio valstybių finansuojamuose paramos teikimo arba Lietuvos vystomojo
@@ -1799,15 +1829,15 @@ koeficientas taikomas kiekvienos kategorijos pareigybėms, nustato šis Įstatym
 (1 priedas). Pareiginės algos koeficiento vienetas yra valstybės tarnautojų
 pareiginės algos bazinis dydis (toliau – bazinis dydis). Ateinančių finansinių
 metų bazinis dydis, atsižvelgiant į praėjusių metų vidutinę metinę infliaciją
-(skaičiuojant nacionalinį vartotojų kainų indeksą) ir kitų vidutinio darbo
-užmokesčio viešajame sektoriuje dydžiui ir kitimui poveikį turinčių veiksnių
-įtaką, nustatomas nacionalinėje kolektyvinėje sutartyje. Nacionalinėje
-kolektyvinėje sutartyje sulygtą bazinį dydį tvirtina Lietuvos Respublikos
-Seimas iki Seimo pavasario sesijos pabaigos. Tvirtinamas naujas bazinis dydis
-negali būti mažesnis už esamą bazinį dydį, išskyrus atvejus, kai iš esmės
-pablogėja valstybės ekonominė ir finansinė būklė. Pareiginės algos dydis
-apskaičiuojamas atitinkamą pareiginės algos koeficientą dauginant iš bazinio
-dydžio. Pareiginė alga apvalinama taip, kad paskutinis skaitmuo būtų 0 arba 5.
+(skaičiuojant nacionalinį vartotojų kainų indeksą) ir kitų vidutinio darbo užmokesčio
+viešajame sektoriuje dydžiui ir kitimui poveikį turinčių veiksnių įtaką,
+nustatomas nacionalinėje kolektyvinėje sutartyje. Nacionalinėje kolektyvinėje
+sutartyje sulygtą bazinį dydį tvirtina Lietuvos Respublikos Seimas iki Seimo
+pavasario sesijos pabaigos. Tvirtinamas naujas bazinis dydis negali būti
+mažesnis už esamą bazinį dydį, išskyrus atvejus, kai iš esmės pablogėja
+valstybės ekonominė ir finansinė būklė. Pareiginės algos dydis apskaičiuojamas
+atitinkamą pareiginės algos koeficientą dauginant iš bazinio dydžio. Pareiginė
+alga apvalinama taip, kad paskutinis skaitmuo būtų 0 arba 5.
 3.
 Jei nacionalinė kolektyvinė sutartis nėra sudaryta arba pakeista iki einamųjų
 metų birželio 1 d., tai ateinančių finansinių metų bazinį dydį Vyriausybės
@@ -1843,11 +1873,11 @@ už laipsnį arba tarnybinį rangą;
 4) už diplomatinį rangą;
 5) pareiginės algos dydžio vienkartinis priedas.
 2. Valstybės tarnautojams priedą už tarnybos stažą sudaro
-3 procentai pareiginės algos už kiekvienus trejus tarnybos Lietuvos valstybei metus.
-Šio priedo suma negali viršyti 30 procentų pareiginės algos.
-3. Priedas už trečią kvalifikacinę klasę sudaro 10
-procentų pareiginės algos, už antrą kvalifikacinę klasę – 20 procentų
-pareiginės algos, už pirmą kvalifikacinę klasę – 30 procentų pareiginės algos.
+3 procentai pareiginės algos už kiekvienus trejus tarnybos Lietuvos valstybei
+metus. Šio priedo suma negali viršyti 30 procentų pareiginės algos.
+3. Priedas už trečią kvalifikacinę klasę sudaro 10 procentų
+pareiginės algos, už antrą kvalifikacinę klasę – 20 procentų pareiginės algos,
+už pirmą kvalifikacinę klasę – 30 procentų pareiginės algos.
 3 dalies redakcija nuo 2014-01-01:
 3. Priedas už trečią kvalifikacinę klasę sudaro 15
 procentų pareiginės algos, už antrą kvalifikacinę klasę – 30 procentų
@@ -1891,9 +1921,9 @@ būti mokamos ilgiau kaip vienerius metus nuo jų paskyrimo, išskyrus politinio
 (asmeninio) pasitikėjimo valstybės tarnautojus. Jei
 valstybės tarnautojui ilgiau negu vienerius metus tenka dirbti šio straipsnio 1
 dalies 1 ir 2 punktuose nurodytomis sąlygomis, laikoma, kad jos įgavo nuolatinį
-pobūdį. Šiuo atveju papildomas valstybės tarnautojo pareigybės aprašymas, taikoma
-Valstybės tarnybos įstatymo 43 straipsnio 12 dalyje nustatyta garantija ir gali
-būti patikslinami struktūrinio padalinio uždaviniai ir funkcijos.
+pobūdį. Šiuo atveju papildomas valstybės tarnautojo pareigybės aprašymas,
+taikoma Valstybės tarnybos įstatymo 43 straipsnio 12 dalyje nustatyta garantija
+ir gali būti patikslinami struktūrinio padalinio uždaviniai ir funkcijos.
 3. Priemokų dydį nustato valstybės tarnautoją į pareigas
 priimantis asmuo. Šio straipsnio 1 dalies 1 ir 2 punktuose nurodytų priemokų suma negali viršyti 60 procentų pareiginės algos, o 1 dalies 3 ir 4 punktuose
 nurodytos priemokos dydis negali viršyti 20 procentų pareiginės algos.
@@ -1929,10 +1959,10 @@ TARNAUTOJŲ SKATINIMAS IR ATSAKOMYBĖ
 
 27 straipsnis. Skatinimas ir apdovanojimas
 1. Už
-nepriekaištingą tarnybinių pareigų atlikimą valstybės tarnautojus į pareigas priėmęs
-asmuo, o kai jį į pareigas priima Vyriausybė, savivaldybės taryba, – Vyriausybė
-atitinkamos valdymo srities ministro teikimu, savivaldybės meras gali skatinti
-šio Įstatymo ir kitų teisės aktų nustatyta tvarka.
+nepriekaištingą tarnybinių pareigų atlikimą valstybės tarnautojus į pareigas
+priėmęs asmuo, o kai jį į pareigas priima Vyriausybė, savivaldybės taryba, –
+Vyriausybė atitinkamos valdymo srities ministro teikimu, savivaldybės meras
+gali skatinti šio Įstatymo ir kitų teisės aktų nustatyta tvarka.
 2. Valstybės tarnautojai skatinami:
 1) padėka;
 2) vardine dovana;
@@ -1960,23 +1990,11 @@ nustatytos tarnybinės nuobaudos.
 Tarnybinė nuobauda skiriama atsižvelgiant į kaltę, tarnybinio nusižengimo
 padarymo priežastis, aplinkybes ir padarinius, į valstybės tarnautojo veiklą
 iki tarnybinio nusižengimo padarymo, tarnybinę atsakomybę lengvinančias ir
-sunkinančias aplinkybes, į Korupcijos prevencijos įstatymo ar į Operatyvinės
-veiklos įstatymo nustatytais atvejais ir tvarka pateiktą informaciją. Pagal
-Korupcijos prevencijos įstatymą gauta informacija gali būti panaudota skiriant
-valstybės tarnautojui tarnybinę nuobaudą tik tuo atveju, kai ši informacija yra
-išslaptinama teisės aktų nustatyta tvarka.
-2 dalies
-redakcija nuo 2013-01-01:
-2.
-Tarnybinė nuobauda skiriama atsižvelgiant į kaltę, tarnybinio nusižengimo
-padarymo priežastis, aplinkybes ir padarinius, į valstybės tarnautojo veiklą
-iki tarnybinio nusižengimo padarymo, tarnybinę atsakomybę lengvinančias ir
 sunkinančias aplinkybes, į Korupcijos prevencijos įstatymo ar į Kriminalinės
 žvalgybos įstatymo nustatytais atvejais ir tvarka pateiktą informaciją. Pagal
 Korupcijos prevencijos įstatymą gauta informacija gali būti panaudota skiriant
 valstybės tarnautojui tarnybinę nuobaudą tik tuo atveju, kai ši informacija yra
 išslaptinama teisės aktų nustatyta tvarka.
-
 3. Už tarnybinius nusižengimus valstybės tarnautojui gali
 būti skiriama viena iš šių tarnybinių nuobaudų:
 1) pastaba;
@@ -2041,33 +2059,34 @@ Straipsnio pakeitimai:
 30
 straipsnis. Tarnybinių nuobaudų skyrimas
 1. Tarnybinė nuobauda turi būti paskirta ne vėliau
-kaip per vieną mėnesį nuo tarnybinio nusižengimo paaiškėjimo dienos,
-neįskaitant laiko, kurį valstybės tarnautojas nebuvo darbe dėl ligos, buvo
-komandiruotėje arba atostogavo, o iškėlus baudžiamąją bylą arba Seimo
-kontrolieriui atliekant tyrimą, taip pat atliekant tarnybinį ar kitą
-kompetentingos institucijos patikrinimą, tarnybinio nusižengimo tyrimą šio
-straipsnio 2 dalies 1 punkte numatytu atveju – ne vėliau kaip per du mėnesius
-nuo baudžiamosios bylos nutraukimo arba teismo nuosprendžio įsiteisėjimo
-dienos, Seimo kontrolieriaus pažymos surašymo, tarnybinio ar kito
-kompetentingos institucijos patikrinimo užbaigimo, motyvuotos išvados apie tyrimo rezultatus šio straipsnio 2 dalies 1 punkte numatytu atveju
-surašymo dienos. Tarnybinio nusižengimo tyrimas pradedamas valstybės tarnautoją
-į pareigas priėmusio asmens arba, jeigu valstybės tarnautoją į pareigas priima
-Seimas, Vyriausybė, savivaldybės taryba, – Seimo Pirmininko, Ministro
-Pirmininko, savivaldybės mero iniciatyva arba kai jie gauna oficialią
-informaciją apie valstybės tarnautojo tarnybinį nusižengimą. Jeigu
-įsiteisėjusiame teismo sprendime konstatuota, kad valstybės ar savivaldybės
-institucija ar įstaiga pažeidė įstatymus ar kitus teisės aktus, šioje valstybės
-ar savivaldybės institucijoje ar įstaigoje turi būti pradėtas valstybės
-tarnautojų, dėl kurių galimos kaltės buvo padaryti įsiteisėjusiame teismo
-sprendime konstatuoti įstatymų ar kitų teisės aktų pažeidimai, tarnybinio
-nusižengimo tyrimas. Tarnybinė nuobauda neskiriama, jeigu nuo nusižengimo
-padarymo dienos praėjo 6 mėnesiai, išskyrus atvejus, kai tarnybinis
+kaip per vieną mėnesį nuo tarnybinio nusižengimo paaiškėjimo dienos, neįskaitant
+laiko, kurį valstybės tarnautojas nebuvo darbe dėl ligos, buvo komandiruotėje
+arba atostogavo, o iškėlus baudžiamąją bylą arba Seimo kontrolieriui atliekant
+tyrimą, taip pat atliekant tarnybinį ar kitą kompetentingos institucijos
+patikrinimą, tarnybinio nusižengimo tyrimą šio straipsnio 2 dalies 1 punkte
+numatytu atveju – ne vėliau kaip per du mėnesius nuo baudžiamosios bylos
+nutraukimo arba teismo nuosprendžio įsiteisėjimo dienos, Seimo kontrolieriaus
+pažymos surašymo, tarnybinio ar kito kompetentingos institucijos patikrinimo
+užbaigimo, motyvuotos išvados apie tyrimo
+rezultatus šio straipsnio 2 dalies 1
+punkte numatytu atveju surašymo dienos. Tarnybinio nusižengimo tyrimas
+pradedamas valstybės tarnautoją į pareigas priėmusio asmens arba, jeigu
+valstybės tarnautoją į pareigas priima Seimas, Vyriausybė, savivaldybės taryba,
+– Seimo Pirmininko, Ministro Pirmininko, savivaldybės mero iniciatyva arba kai
+jie gauna oficialią informaciją apie valstybės tarnautojo tarnybinį
+nusižengimą. Jeigu įsiteisėjusiame teismo sprendime konstatuota, kad valstybės
+ar savivaldybės institucija ar įstaiga pažeidė įstatymus ar kitus teisės aktus,
+šioje valstybės ar savivaldybės institucijoje ar įstaigoje turi būti pradėtas
+valstybės tarnautojų, dėl kurių galimos kaltės buvo padaryti įsiteisėjusiame
+teismo sprendime konstatuoti įstatymų ar kitų teisės aktų pažeidimai,
+tarnybinio nusižengimo tyrimas. Tarnybinė nuobauda neskiriama, jeigu nuo
+nusižengimo padarymo dienos praėjo 6 mėnesiai, išskyrus atvejus, kai tarnybinis
 nusižengimas nustatomas atliekant auditą, piniginių ar kitokių vertybių
 reviziją (inventorizaciją) arba kai Seimo kontrolierius atlieka tyrimą, taip
 pat kai atliekamas tarnybinis ar kitas kompetentingos institucijos
-patikrinimas, tiriamas tarnybinis nusižengimas šio straipsnio 2 dalyje numatytais
-atvejais. Šiais atvejais tarnybinė nuobauda skiriama ne vėliau kaip per trejus
-metus nuo nusižengimo padarymo dienos.
+patikrinimas, tiriamas tarnybinis nusižengimas šio straipsnio 2 dalyje
+numatytais atvejais. Šiais atvejais tarnybinė nuobauda skiriama ne vėliau kaip
+per trejus metus nuo nusižengimo padarymo dienos.
 2. Tarnybinio nusižengimo tyrimas, gavus oficialią
 informaciją apie galimą valstybės tarnautojo tarnybinį nusižengimą, pradedamas,
 o pradėtas tarnybinio nusižengimo tyrimas tęsiamas ir atitinkamas sprendimas
@@ -2174,11 +2193,12 @@ aplinkybių.
 [Nr. XI-1369](../../pakeitimai/2011/XI-1369.md), 2011-04-28, Žin., 2011, Nr. 57-2705 (2011-05-12)
 
 31 straipsnis. Tarnybinės nuobaudos išnykimas
-1. Valstybės tarnautojas laikomas nebaustu tarnybine
-nuobauda, kai po tarnybinės nuobaudos paskyrimo datos praėjo vieneri metai.
+1. Valstybės tarnautojas laikomas nebaustu tarnybine nuobauda,
+kai po tarnybinės nuobaudos paskyrimo datos praėjo vieneri metai.
 2. Tarnybinė nuobauda ją paskyrusio asmens motyvuotu
 sprendimu gali būti panaikinta anksčiau, negu sueis šio straipsnio 1 dalyje
-nustatytas terminas arba kai valstybės tarnautojas gauna valstybės apdovanojimą.
+nustatytas terminas arba kai valstybės tarnautojas gauna valstybės
+apdovanojimą.
 
 311
 straipsnis. Atsakomybė už neteisėtą sprendimą neleisti valstybės
@@ -2198,9 +2218,9 @@ priėmusio asmens darbo užmokesčio ir negali viršyti 20 procentų jam
 priklausančio per mėnesį mokėti darbo užmokesčio. Ginčus dėl žalos atlyginimo
 sprendžia teismas.
 3.
-Įstaigos vadovą į pareigas priėmęs asmuo turi teisę reikalauti panaikinti neteisėtą
-sprendimą leisti valstybės tarnautojui dirbti kitą darbą pagal darbo sutartį ir
-spręsti įstaigos vadovo atsakomybės klausimą.
+Įstaigos vadovą į pareigas priėmęs asmuo turi teisę reikalauti panaikinti
+neteisėtą sprendimą leisti valstybės tarnautojui dirbti kitą darbą pagal darbo
+sutartį ir spręsti įstaigos vadovo atsakomybės klausimą.
 Įstatymas papildytas straipsniu:
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
@@ -2225,8 +2245,8 @@ tarnautojas gali atlyginti savo noru.
 valstybės tarnautoją į pareigas priėmusio asmens sprendimu išskaitomas iš
 valstybės tarnautojo darbo užmokesčio neviršijant vidutinio darbo užmokesčio.
 Sprendimas dėl žalos atlyginimo turi būti priimtas ne vėliau kaip per vieną
-mėnesį nuo žalos paaiškėjimo dienos. Neatlyginta žalos dalis išieškoma pareiškus
-ieškinį teisme.
+mėnesį nuo žalos paaiškėjimo dienos. Neatlyginta žalos dalis išieškoma
+pareiškus ieškinį teisme.
 5. Atlyginant žalą išieškoma suma negali viršyti 20
 procentų valstybės tarnautojui priklausančio per mėnesį mokėti darbo
 užmokesčio.
@@ -2235,8 +2255,7 @@ priėmusio asmens sprendimu dėl valstybės ir savivaldybės institucijai ir
 įstaigai padarytos žalos atlyginimo, turi teisę kreiptis į teismą.
 Kreipimasis į teismą sustabdo žalos atlyginimo išieškojimą.
 Straipsnio pakeitimai:
-[Nr. XI-2041](../../pakeitimai/2012/XI-2041.md), 2012-06-05,
-Žin., 2012, Nr. 69-3523 (2012-06-21)
+[Nr. XI-2041](../../pakeitimai/2012/XI-2041.md), 2012-06-05, Žin., 2012, Nr. 69-3523 (2012-06-21)
 
 33 straipsnis. Valstybės ir savivaldybių institucijų ir
 įstaigų regreso (atgręžtinio
@@ -2254,14 +2273,14 @@ tarnautojas žalą padarė tyčia, valstybės ar savivaldybės institucija ar į
 sumokėjo žalos atlyginimo. Žalos atlyginimas išieškomas iš valstybės tarnautojo
 darbo užmokesčio ir negali viršyti 20 procentų valstybės tarnautojui
 priklausančio per mėnesį mokėti darbo užmokesčio.
-3.
-Kolegialios valstybės ar savivaldybės institucijos vadovas ir nariai privalo
-solidariai atlyginti valstybės ir savivaldybės institucijai ir įstaigai žalą,
-padarytą dėl kolegialios institucijos sprendimų, priimtų pažeidžiant Lietuvos
-Respublikos įstatymus ir kitus teisės aktus. Nuo pareigos atlyginti žalą
-atleidžiami tie asmenys, kurie balsavo prieš tokį sprendimą arba nedalyvavo
-posėdyje jį priimant ir per 7 dienas po to, kai sužinojo ar turėjo sužinoti
-apie tokį sprendimą, įteikė institucijos vadovui rašytinį pareiškimą. Kolegialios
+3. Kolegialios
+valstybės ar savivaldybės institucijos vadovas ir nariai privalo solidariai
+atlyginti valstybės ir savivaldybės institucijai ir įstaigai žalą, padarytą dėl
+kolegialios institucijos sprendimų, priimtų pažeidžiant Lietuvos Respublikos
+įstatymus ir kitus teisės aktus. Nuo pareigos atlyginti žalą atleidžiami tie
+asmenys, kurie balsavo prieš tokį sprendimą arba nedalyvavo posėdyje jį
+priimant ir per 7 dienas po to, kai sužinojo ar turėjo sužinoti apie tokį
+sprendimą, įteikė institucijos vadovui rašytinį pareiškimą. Kolegialios
 valstybės ar savivaldybės institucijos vadovo ir nario atsistatydinimas ar
 atšaukimas iš pareigų neatleidžia jų nuo padarytos dėl jų kaltės žalos
 atlyginimo. Ginčus dėl žalos atlyginimo sprendžia teismas.
@@ -2311,10 +2330,10 @@ VALSTYBĖS TARNAUTOJŲ SOCIALINĖS IR KITOS GARANTIJOS
 35 straipsnis. Valstybės tarnautojų atostogos
 1. Valstybės tarnautojai turi teisę į šio Įstatymo
 nustatytų rūšių ir trukmės kasmetines atostogas.
-2. Valstybės tarnautojai turi teisę į šio Įstatymo nustatytas
-atostogas. Valstybės tarnautojai taip pat turi teisę į Darbo kodekso nustatytas
-nėštumo ir gimdymo atostogas, tėvystės atostogas, atostogas vaikui prižiūrėti,
-iki jam sueis treji metai, ir mokymosi atostogas.
+2. Valstybės tarnautojai turi teisę į šio Įstatymo
+nustatytas atostogas. Valstybės tarnautojai taip pat turi teisę į Darbo kodekso
+nustatytas nėštumo ir gimdymo atostogas, tėvystės atostogas, atostogas vaikui
+prižiūrėti, iki jam sueis treji metai, ir mokymosi atostogas.
 Straipsnio pakeitimai:
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
@@ -2329,8 +2348,7 @@ suteikiamos 35 kalendorinių dienų kasmetinės minimalios atostogos.
 2. Valstybės tarnautojui, turinčiam didesnį
 kaip penkerių metų tarnybos stažą, už kiekvienų paskesnių trejų metų tarnybos
 stažą suteikiamos 3 kalendorinės dienos kasmetinių papildomų atostogų, tačiau
-bendra kasmetinių atostogų trukmė negali būti ilgesnė kaip 42 kalendorinės
-dienos.
+bendra kasmetinių atostogų trukmė negali būti ilgesnė kaip 42 kalendorinės dienos.
 3. Valstybės tarnautojui už pirmuosius tarnybos metus
 kasmetinės atostogos paprastai suteikiamos po 6 tarnybos mėnesių toje valstybės
 ar savivaldybės institucijoje ar įstaigoje.
@@ -2375,19 +2393,18 @@ valstybės ar savivaldybės institucijos ar įstaigos misija ir strateginiais
 tikslais nesusijusi veikla užsienio valstybėje.
 Įstatymas
 papildytas straipsniu:
-[Nr. XI-936](../../pakeitimai/2010/XI-936.md), 2010-06-22,
-Žin., 2010, Nr. 81-4230 (2010-07-10)
+[Nr. XI-936](../../pakeitimai/2010/XI-936.md), 2010-06-22, Žin., 2010, Nr. 81-4230 (2010-07-10)
 
 39
 straipsnis. Atostogos dėl valstybės tarnautojo perkėlimo į kitas pareigas
 1. Karjeros
 valstybės tarnautojui dėl šio Įstatymo 18 straipsnyje (išskyrus šio Įstatymo 18
 straipsnio 1 ir 2 dalyse nustatytą perkėlimą) nustatyto perkėlimo į kitas
-pareigas kitoje gyvenamojoje vietovėje ir dėl 19 straipsnyje nustatyto
-perkėlimo į kitas pareigas Lietuvos Respublikos diplomatinėse atstovybėse,
-konsulinėse įstaigose ir atstovybėse prie tarptautinių organizacijų, dėl perkėlimo
-dirbti į specialiąsias misijas, taip pat dėl karjeros valstybės tarnautojo ir
-statutinio valstybės tarnautojo laikino perkėlimo dirbti į tarptautinę
+pareigas kitoje gyvenamojoje vietovėje ir dėl 19 straipsnyje nustatyto perkėlimo
+į kitas pareigas Lietuvos Respublikos diplomatinėse atstovybėse, konsulinėse
+įstaigose ir atstovybėse prie tarptautinių organizacijų, dėl perkėlimo dirbti į
+specialiąsias misijas, taip pat dėl karjeros valstybės tarnautojo ir statutinio
+valstybės tarnautojo laikino perkėlimo dirbti į tarptautinę
 instituciją ar užsienio valstybės instituciją skiriama iki 5 darbo dienų
 persikėlimo atostogų. Už šį laikotarpį valstybės tarnautojui mokamas jo
 vidutinis mėnesinis darbo užmokestis, apskaičiuotas Vyriausybės nustatyta
@@ -2446,8 +2463,8 @@ Pastaba. 1 dalis
 taikoma valstybės tarnautojams, atleistiems iš darbo po įstatymo Nr. XI-1703 įsigaliojimo.
 
 2. Pagal šio Įstatymo 44 straipsnio 1 dalies 9 punktą
-atleidžiamam iš pareigų valstybės tarnautojui išmokama iki pareigybės panaikinimo
-jo gauto vidutinio darbo užmokesčio dydžio išeitinė išmoka,
+atleidžiamam iš pareigų valstybės tarnautojui išmokama iki pareigybės
+panaikinimo jo gauto vidutinio darbo užmokesčio dydžio išeitinė išmoka,
 atsižvelgiant į valstybės tarnautojo tarnybos valstybės ar savivaldybės
 institucijoje ar įstaigoje stažą (į tarnybos stažą valstybės ar
 savivaldybės institucijoje ar įstaigoje taip pat įskaitomas laikas, kurį
@@ -2472,9 +2489,9 @@ ar priimamas į darbą valstybės ar savivaldybės įstaigoje, išlaikomoje iš
 valstybės ar savivaldybės biudžeto, Valstybinio socialinio draudimo fondo
 biudžeto ar iš kitų valstybės įsteigtų fondų lėšų, valstybės ar savivaldybės
 įmonėje, viešojoje įstaigoje, kurių savininkė yra valstybė arba savivaldybė, ar
-Lietuvos banke. Jeigu asmuo pradeda eiti valstybės
-tarnautojo pareigas ne pirmą mėnesio dieną, išeitinė išmoka mokama tik už to
-mėnesio dienas iki priėmimo į valstybės tarnautojo pareigas ar priėmimo į darbą
+Lietuvos banke. Jeigu asmuo pradeda eiti valstybės tarnautojo
+pareigas ne pirmą mėnesio dieną, išeitinė išmoka mokama tik už to mėnesio
+dienas iki priėmimo į valstybės tarnautojo pareigas ar priėmimo į darbą
 valstybės ar savivaldybės įstaigoje, išlaikomoje iš valstybės ar savivaldybės
 biudžeto, Valstybinio socialinio draudimo fondo biudžeto ar iš kitų valstybės
 įsteigtų fondų lėšų, valstybės ar savivaldybės įmonėje, viešojoje įstaigoje,
@@ -2487,9 +2504,8 @@ taikoma valstybės tarnautojams, atleistiems iš darbo po įstatymo Nr. XI-1703 
 straipsnio 2 dalį ar 20 straipsnį perkeliamam į kitą valstybės ar savivaldybės
 instituciją ar įstaigą valstybės tarnautojui jo atleidimo (perkėlimo) iš
 pareigų dieną išmokamos visos jam priklausančios pinigų sumos, išskyrus šio
-straipsnio 1 dalyje nurodytą išeitinę išmoką, mokamą politinio (asmeninio)
-pasitikėjimo valstybės tarnautojams, ir šio straipsnio 2 dalyje nurodytą
-išeitinę išmoką.
+straipsnio 1 dalyje nurodytą išeitinę išmoką, mokamą politinio (asmeninio) pasitikėjimo
+valstybės tarnautojams, ir šio straipsnio 2 dalyje nurodytą išeitinę išmoką.
 Pastaba.
 5 dalies nuostatos taikomos asmenims, paskirtiems į politinio (asmeninio)
 pasitikėjimo valstybės tarnautojų pareigas po įstatymo Nr. X-1175 įsigaliojimo
@@ -2543,12 +2559,12 @@ nebuvo meru ir mero pavaduotoju), metų skaičius. Tarnybos stažas skaičiuojam
 nuo valstybės tarnautojo tarnybos (darbo) valstybės ir savivaldybių
 institucijose ir įstaigose pradžios arba nuo paskyrimo (išrinkimo) į pareigas
 valstybės tarnyboje šio ir kitų įstatymų nustatyta tvarka dienos. Tarnybos
-(darbo) ne vienu laikotarpiu einant valstybės tarnautojo pareigas valstybės ir savivaldybių
-institucijose ir įstaigose stažas sudedamas. Į tarnybos stažą taip pat
-įskaitomas kasmetinių, nėštumo ir gimdymo atostogų, tėvystės atostogų, atostogų
-vaikui prižiūrėti, iki jam sueis treji metai, atleidimo nuo tarnybinių
-pareigų dalyvauti Seimo, Respublikos Prezidento, Europos Parlamento ar
-savivaldybių tarybų rinkimuose pagal šio
+(darbo) ne vienu laikotarpiu einant valstybės tarnautojo pareigas valstybės ir
+savivaldybių institucijose ir įstaigose stažas sudedamas. Į tarnybos stažą taip
+pat įskaitomas kasmetinių, nėštumo ir gimdymo atostogų, tėvystės atostogų,
+atostogų vaikui prižiūrėti, iki jam sueis treji metai, atleidimo nuo
+tarnybinių pareigų dalyvauti Seimo, Respublikos Prezidento, Europos Parlamento
+ar savivaldybių tarybų rinkimuose pagal šio
 Įstatymo 16 straipsnio 1 dalies 8 punktą, perkėlimo į pareigas
 tarptautinėje institucijoje ar užsienio valstybės institucijoje pagal šio
 Įstatymo 19 straipsnio 2 dalį, darbo tarptautinėje institucijoje ar užsienio
@@ -2586,34 +2602,17 @@ savivaldybės institucija ar įstaiga likviduojama), moteriai ir (ar) vyrui,
 auginantiems vaikus (vaiką) iki 14 metų, asmeniui, kuriam iki teisės gauti visą
 senatvės pensiją liko ne daugiau kaip penkeri metai, apie pareigybės
 panaikinimą turi būti pranešta raštu prieš 4 mėnesius.
-2. Buvusiam karjeros valstybės tarnautojui (išskyrus
-karjeros valstybės tarnautojus, kuriems suėjo 65 metai), atleistam iš pareigų
-dėl pareigybės panaikinimo ar sudarius šalių susitarimą dėl karjeros valstybės
-tarnautojo atleidimo (kai mokama kompensacija šio Įstatymo 41 straipsnio 6
-dalies 2 punkte nustatytu būdu), taip pat buvusiam pakaitiniam valstybės
-tarnautojui (išskyrus pakaitinius valstybės tarnautojus, kuriems suėjo 65
-metai), pareigas nepertraukiamai ėjusiam ne mažiau kaip dvejus metus ir
-atleistam iš pareigų dėl negalėjusio eiti pareigų karjeros valstybės tarnautojo
-sugrįžimo, 6 mėnesius nuo atleidimo iš pareigų dienos Vyriausybės nustatyta
-tvarka siūlomos tos pačios ar žemesnės kategorijos karjeros valstybės
-tarnautojo pareigos. Šis asmuo priimamas į šias pareigas, jeigu jis atitinka
-bendruosius reikalavimus, keliamus į valstybės tarnautojo pareigas priimamam
-asmeniui, ir jam siūlomos pareigybės aprašyme nustatytus specialiuosius
-reikalavimus valstybės ar savivaldybės institucijoje ar įstaigoje, kurioje
-siūlomos pareigos, Vyriausybės nustatyta tvarka patikrinus jo gebėjimus atlikti
-pareigybės aprašyme nustatytas funkcijas.
-2 dalies redakcija nuo 2013-01-01:
 2.
 Buvusiam karjeros valstybės tarnautojui
 (išskyrus karjeros valstybės tarnautojus, kuriems suėjo 65 metai), atleistam iš
 pareigų dėl pareigybės panaikinimo ar sudarius šalių susitarimą dėl karjeros
 valstybės tarnautojo atleidimo (kai mokama kompensacija šio Įstatymo 41
-straipsnio 6 dalies 2 punkte nustatytu būdu), taip pat buvusiam pakaitiniam valstybės
-tarnautojui (išskyrus pakaitinius valstybės tarnautojus, kuriems suėjo 65
-metai), pareigas nepertraukiamai ėjusiam ne mažiau kaip dvejus metus ir
-atleistam iš pareigų dėl negalėjusio eiti pareigų karjeros valstybės tarnautojo
-sugrįžimo, 6 mėnesius nuo atleidimo iš pareigų dienos Vyriausybės nustatyta
-tvarka siūlomos tos pačios ar žemesnės kategorijos karjeros valstybės
+straipsnio 6 dalies 2 punkte nustatytu būdu), taip pat buvusiam pakaitiniam
+valstybės tarnautojui (išskyrus pakaitinius valstybės tarnautojus, kuriems
+suėjo 65 metai), pareigas nepertraukiamai ėjusiam ne mažiau kaip dvejus metus
+ir atleistam iš pareigų dėl negalėjusio eiti pareigų karjeros valstybės
+tarnautojo sugrįžimo, 6 mėnesius nuo atleidimo iš pareigų dienos Vyriausybės
+nustatyta tvarka siūlomos tos pačios ar žemesnės kategorijos karjeros valstybės
 tarnautojo pareigos. Šis asmuo priimamas į šias pareigas, jeigu jis atitinka
 bendruosius reikalavimus, keliamus į valstybės tarnautojo pareigas priimamam
 asmeniui, ir jam siūlomos pareigybės aprašyme nustatytus specialiuosius
@@ -2622,7 +2621,6 @@ siūlomos pareigos, Vyriausybės nustatyta tvarka patikrinus jo gebėjimus atlik
 pareigybės aprašyme nustatytas funkcijas. Šie asmenys nėra tikrinami dėl
 atitikimo šio Įstatymo 9 straipsnio 1 dalies 5 punkte nustatytiems
 reikalavimams.
-
 3. Buvusiam
 įstaigos vadovui (išskyrus įstaigos vadovą, priimtą į pareigas politinio (asmeninio) pasitikėjimo pagrindu, taip pat
 įstaigos vadovą, kuriam suėjo 65 metai), atleistam iš pareigų dėl pareigybės
@@ -2651,10 +2649,11 @@ jo gebėjimus atlikti pareigybės aprašyme nustatytas funkcijas.
 3. Buvusiam
 įstaigos vadovui (išskyrus įstaigos vadovą, priimtą į pareigas politinio (asmeninio) pasitikėjimo pagrindu, taip pat
 įstaigos vadovą, kuriam suėjo 65 metai), atleistam iš pareigų dėl pareigybės
-panaikinimo ar sudarius šalių
-susitarimą dėl valstybės tarnautojo atleidimo (kai mokama kompensacija šio
-Įstatymo 41 straipsnio 6 dalies 2 punkte nustatytu būdu), 6 mėnesius nuo atleidimo iš pareigų dienos Vyriausybės
-nustatyta tvarka siūlomos tos pačios ar žemesnės kategorijos įstaigos vadovo (išskyrus
+panaikinimo ar sudarius šalių susitarimą
+dėl valstybės tarnautojo atleidimo (kai mokama kompensacija šio Įstatymo 41
+straipsnio 6 dalies 2 punkte nustatytu būdu),
+6 mėnesius nuo atleidimo iš pareigų dienos Vyriausybės nustatyta tvarka
+siūlomos tos pačios ar žemesnės kategorijos įstaigos vadovo (išskyrus
 įstaigos vadovą, priimamą į pareigas politinio
 (asmeninio) pasitikėjimo pagrindu ar įstatymo nustatytai kadencijai) pareigos,
 jeigu asmuo atitinka bendruosius reikalavimus, keliamus į valstybės
@@ -2669,9 +2668,9 @@ siūlomos tos pačios ar žemesnės kategorijos karjeros valstybės
 tarnautojo pareigos. Šis asmuo priimamas į šias pareigas, jeigu jis
 atitinka bendruosius reikalavimus, keliamus į valstybės tarnautojo pareigas
 priimamam asmeniui, ir jam siūlomos pareigybės aprašyme nustatytus
-specialiuosius reikalavimus valstybės ar savivaldybės institucijoje ar įstaigoje,
-kurioje siūlomos pareigos, Vyriausybės nustatyta tvarka patikrinus jo gebėjimus
-atlikti pareigybės aprašyme nustatytas funkcijas. Šis asmuo nėra tikrinamas dėl atitikimo šio Įstatymo 9
+specialiuosius reikalavimus valstybės ar savivaldybės institucijoje ar
+įstaigoje, kurioje siūlomos pareigos, Vyriausybės nustatyta tvarka patikrinus
+jo gebėjimus atlikti pareigybės aprašyme nustatytas funkcijas. Šis asmuo nėra tikrinamas dėl atitikimo šio Įstatymo 9
 straipsnio 1 dalies 5 punkte nustatytiems reikalavimams.
 
 4. Žuvęs atlikdamas tarnybines pareigas arba miręs dėl
@@ -2694,11 +2693,11 @@ palaikų pervežimo į Lietuvą išlaidas apmoka valstybė Vyriausybės nustatyt
 tvarka. Paramos teikimo valstybės tarnautojo, žuvusio ar mirusio užsienyje dėl
 priežasčių, nesusijusių su tarnybinių pareigų atlikimu, paramos suteikimo
 palaikams pervežti į Lietuvą tvarką nustato Vyriausybė. Žuvusio atliekant
-tarnybines pareigas arba mirusio dėl priežasčių, susijusių su tarnybinių
-pareigų atlikimu, valstybės tarnautojo (išskyrus valstybės tarnautojus,
-Vyriausybės nustatyta tvarka apdraustus valstybės lėšomis) šeimos nariams
-(sutuoktiniui, nepilnamečiams vaikams (įvaikiams), kol jiems sukaks 18 metų,
-taip pat vyresniems vaikams (įvaikiams), jeigu jie mokosi pagal bendrojo ugdymo
+tarnybines pareigas arba mirusio dėl priežasčių, susijusių su tarnybinių pareigų
+atlikimu, valstybės tarnautojo (išskyrus valstybės tarnautojus, Vyriausybės
+nustatyta tvarka apdraustus valstybės lėšomis) šeimos nariams (sutuoktiniui,
+nepilnamečiams vaikams (įvaikiams), kol jiems sukaks 18 metų, taip pat
+vyresniems vaikams (įvaikiams), jeigu jie mokosi pagal bendrojo ugdymo
 programą, pagal formaliojo profesinio mokymo programą pirmajai kvalifikacijai
 įgyti ar studijuoja aukštojoje mokykloje pagal dieninės studijų formos
 nuosekliųjų studijų programą ar nuolatinės studijų formos programą (įskaitant
@@ -2727,13 +2726,13 @@ kompensaciją valstybės ar savivaldybės institucija ar įstaiga įgyja reikala
 (regreso) teisę iš žalą padariusių juridinių ir fizinių asmenų. Kompensacija
 įskaitoma į atlygintinos žalos dydį. Tais atvejais, kai žalos dydis yra
 mažesnis negu išmokėta kompensacija, valstybės ar savivaldybės institucija ar
-įstaiga regreso tvarka iš kalto dėl žalos asmens gali reikalauti tos
-kompensacijos dalies, kuria atlyginta žala. Mirusio,
-išskyrus žuvusį atliekant tarnybines pareigas arba mirusį dėl priežasčių,
-susijusių su tarnybinių pareigų atlikimu, valstybės tarnautojo šeimos nariams
-išmokama vieno mėnesio jo gauto vidutinio darbo užmokesčio dydžio kompensacija.
-Šios kompensacijos mokamos neatsižvelgiant į kitų įstatymų nustatytas ir
-išmokėtas išmokas ir pašalpas.
+įstaiga regreso tvarka iš kalto dėl žalos asmens gali reikalauti tos kompensacijos
+dalies, kuria atlyginta žala. Mirusio, išskyrus
+žuvusį atliekant tarnybines pareigas arba mirusį dėl priežasčių, susijusių su
+tarnybinių pareigų atlikimu, valstybės tarnautojo šeimos nariams išmokama vieno
+mėnesio jo gauto vidutinio darbo užmokesčio dydžio kompensacija. Šios
+kompensacijos mokamos neatsižvelgiant į kitų įstatymų nustatytas ir išmokėtas
+išmokas ir pašalpas.
 5. Valstybės tarnautojams yra
 garantuojama einamos pareigos ir nustatytas
 darbo užmokestis:
@@ -2760,8 +2759,8 @@ teisės aktų nustatyta tvarka turi būti atleidžiami nuo tarnybos;
 8) kai valstybės tarnautojai, gavę tiesioginio
 vadovo sutikimą, yra išvykę į sveikatos priežiūros įstaigą ir valstybės ar savivaldybės instituciją ar įstaigą, – iki
 vienos darbo dienos;
-9) kai valstybės tarnautojai pagal šio Įstatymo
-19 straipsnio 2 dalį yra laikinai perkelti į pareigas tarptautinėse
+9) kai valstybės tarnautojai pagal šio
+Įstatymo 19 straipsnio 2 dalį yra laikinai perkelti į pareigas tarptautinėse
 institucijose ar užsienio valstybių institucijose. Nustatytas darbo užmokestis
 valstybės tarnautojui nemokamas, jeigu darbo užmokestį jam moka institucija,
 įstaiga ar organizacija, į kurią eiti pareigas jis perkeltas.
@@ -2786,13 +2785,13 @@ Europos Sąjungos, tarptautinės organizacijos finansuojamuose
 projektuose užsienio valstybės institucijoje (taip pat atostogų dėl dalyvavimo
 Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių finansuojamuose paramos teikimo arba
 Lietuvos vystomojo bendradarbiavimo ir paramos demokratijai projektuose)
-arba dėl dalyvavimo tarptautinėje operacijoje,
-teisės aktų nustatyta tvarka sudarius civilinės krašto apsaugos tarnybos
-sutartį, negali eiti pareigų, taip pat
-karjeros valstybės tarnautojui, kai jis dėl atostogų kvalifikacijai tobulinti,
-nėštumo ir gimdymo atostogų ar atostogų vaikui prižiūrėti, iki jam sueis treji
-metai, dėl laikino perkėlimo į kitas pareigas pagal šio Įstatymo 18 straipsnį
-negali eiti pareigų.
+arba dėl dalyvavimo tarptautinėje
+operacijoje, teisės aktų nustatyta tvarka sudarius civilinės krašto
+apsaugos tarnybos sutartį, negali eiti
+pareigų, taip pat karjeros valstybės tarnautojui, kai jis dėl atostogų
+kvalifikacijai tobulinti, nėštumo ir gimdymo atostogų ar atostogų vaikui
+prižiūrėti, iki jam sueis treji metai, dėl laikino perkėlimo į kitas pareigas
+pagal šio Įstatymo 18 straipsnį negali eiti pareigų.
 9. Valstybės tarnautojas turi teisę Vyriausybės nustatyta tvarka gauti
 išmokas už mokymosi ir
 komandiruotės išlaidas.
@@ -2803,8 +2802,8 @@ tarnautojo tarnybą gali pratęsti jį į pareigas priėmęs asmuo. Apie būsim�
 tarnybos pratęsimą jis privalo pranešti valstybės tarnybos tvarkymo funkciją
 atliekančiai įstaigai ne vėliau kaip prieš 10 kalendorinių dienų iki tarnybos
 pratęsimo dienos. Įstaigos vadovo ar karjeros valstybės tarnautojo tarnybos
-laikas pratęsiamas iki vienerių metų ir bendras pratęstas tarnybos laikas negali
-viršyti penkerių metų.
+laikas pratęsiamas iki vienerių metų ir bendras pratęstas tarnybos laikas
+negali viršyti penkerių metų.
 11. Valstybės tarnautojams, kurių materialinė būklė sunki dėl jų pačių
 ligos, šeimos narių ligos ar mirties, stichinės nelaimės ar turto netekimo,
 gali būti skiriama iki 5 MMA dydžio pašalpa. Pašalpą skiria valstybės
@@ -2976,8 +2975,7 @@ Straipsnio pakeitimai:
 [Nr. IX-1284](../../pakeitimai/2002/IX-1284.md), 2002-12-10, Žin., 2002, Nr. 127-5750 (2002-12-31)
 [Nr. IX-1426](../../pakeitimai/2003/IX-1426.md), 2003-04-03, Žin., 2003, Nr. 38-1671 (2003-04-24)
 [Nr. IX-1747](../../pakeitimai/2003/IX-1747.md), 2003-10-07, Žin., 2003, Nr. 101-4534 (2003-10-29)
-[Nr. IX-1856](../../pakeitimai/2003/IX-1856.md), 2003-11-25,
-Žin., 2003, Nr. 116-5258 (2003-12-12)
+[Nr. IX-1856](../../pakeitimai/2003/IX-1856.md), 2003-11-25, Žin., 2003, Nr. 116-5258 (2003-12-12)
 [Nr. IX-1926](../../pakeitimai/2003/IX-1926.md), 2003-12-18, Žin., 2004, Nr. 4-32 (2004-01-07)
 [Nr. IX-2286](../../pakeitimai/2004/IX-2286.md), 2004-06-17, Žin., 2004, Nr. 104-3827 (2004-07-03)
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
@@ -3002,17 +3000,17 @@ specialių profesinių žinių plėtimas, valstybės valdymo ir administravimo
 įgūdžių bei gebėjimų tobulinimas paties valstybės tarnautojo arba valstybės ar
 savivaldybės institucijos ar įstaigos iniciatyva per visą tarnybos einant
 pareigas arba siekiant aukštesnių valstybės tarnautojo pareigų laiką. Valstybės
-tarnautojai, pradėję eiti 18–20 kategorijų pareigas bei žemesnės kategorijos
-įstaigų vadovų pareigas, per dvejus metus nuo priėmimo į šias pareigas dienos
-privalo išklausyti patvirtintas 18–20 kategorijų valstybės tarnautojų ar
-žemesnės kategorijos įstaigų vadovų mokymo programas.
+tarnautojai, pradėję eiti 18–20 kategorijų pareigas bei žemesnės kategorijos įstaigų
+vadovų pareigas, per dvejus metus nuo priėmimo į šias pareigas dienos privalo
+išklausyti patvirtintas 18–20 kategorijų valstybės tarnautojų ar žemesnės
+kategorijos įstaigų vadovų mokymo programas.
 2. Valstybės tarnautojų mokymo programos rengiamos pagal vidaus reikalų
 ministro nustatytus mokymo programų turinio reikalavimus. Mokymo programas
 rengia ir pagal jas valstybės tarnautojus turi teisę mokyti vidaus reikalų
-ministro nustatyta tvarka patvirtinti asmenys. Kvalifikacijos tobulinimo bendrąsias
-programas integracijos į Europos Sąjungą srityje, 18–20 kategorijų valstybės
-tarnautojų bendrąsias mokymo programas rengia ir pagal patvirtintas bendrąsias
-programas valstybės tarnautojus moko Lietuvos viešojo administravimo
+ministro nustatyta tvarka patvirtinti asmenys. Kvalifikacijos tobulinimo
+bendrąsias programas integracijos į Europos Sąjungą srityje, 18–20 kategorijų
+valstybės tarnautojų bendrąsias mokymo programas rengia ir pagal patvirtintas
+bendrąsias programas valstybės tarnautojus moko Lietuvos viešojo administravimo
 institutas.
 3.
 Valstybės tarnautojai gali būti siunčiami tobulinti kvalifikaciją kitose
@@ -3064,9 +3062,6 @@ strategija.
 2. Valstybės tarnautojų mokymą valstybės ir savivaldybių
 institucijose ir įstaigose organizuoja ir už jį atsako valstybės
 tarnautojus į pareigas priimantys asmenys.
-3. Valstybės tarnautojų mokymo organizavimo tvarką
-nustato vidaus reikalų ministras.
-3 dalies redakcija nuo 2013-01-01:
 3. Valstybės tarnautojų mokymo organizavimo tvarką nustato
 Vyriausybė.
 Straipsnio pakeitimai:
@@ -3077,23 +3072,6 @@ SKYRIUS
 VALSTYBĖS TARNYBOS VALDYMAS
 
 48 straipsnis. Valstybės tarnybos bendrasis valdymas
-1. Valstybės tarnybos bendrąjį valdymą atlieka:
-1) Vyriausybė;
-2) vidaus reikalų ministras.
-2. Vyriausybė:
-1) įgyvendina valstybės tarnybos politiką;
-2) atlieka kitas šio Įstatymo ir kitų teisės aktų
-nustatytas valstybės tarnybos bendrojo valdymo funkcijas.
-3. Vidaus reikalų ministras:
-1) teikia Vyriausybei su valstybės tarnyba susijusių
-teisės aktų projektus;
-2) koordinuoja šio Įstatymo ir su juo susijusių teisės aktų
-įgyvendinimo kontrolę;
-3) atlieka kitas šio Įstatymo ir kitų teisės aktų
-nustatytas valstybės tarnybos bendrojo valdymo funkcijas.
-48 straipsnio redakcija nuo 2013-01-01:
-48 straipsnis.
-Valstybės tarnybos bendrasis valdymas
 1. Valstybės
 tarnybos bendrąjį valdymą atlieka:
 1) Vyriausybė;
@@ -3105,8 +3083,8 @@ tarnybos departamentas.
 1) nustato
 valstybės tarnybos politiką;
 2) vidaus
-reikalų ministro teikimu priima į pareigas ir atleidžia iš jų Valstybės
-tarnybos departamento direktorių;
+reikalų ministro teikimu priima į pareigas ir atleidžia iš jų Valstybės tarnybos
+departamento direktorių;
 3) atlieka kitas
 šio Įstatymo ir kitų teisės aktų nustatytas valstybės tarnybos bendrojo valdymo
 funkcijas.
@@ -3123,10 +3101,9 @@ Straipsnio pakeitimai:
 
 48(1) straipsnis. Personalo valdymas valstybės ir savivaldybių
 institucijose ir įstaigose
-1. Valstybės ir savivaldybių institucijose ir įstaigose
-personalą valdo šių institucijų ir įstaigų vadovai arba įstatymų nustatytais
-atvejais valstybės ar savivaldybių institucijų ar įstaigų vadovų įgalioti
-asmenys.
+1. Valstybės ir savivaldybių institucijose ir įstaigose personalą
+valdo šių institucijų ir įstaigų vadovai arba įstatymų nustatytais atvejais
+valstybės ar savivaldybių institucijų ar įstaigų vadovų įgalioti asmenys.
 2. Valstybės ir savivaldybių institucijų ir įstaigų
 vadovams valdyti personalą padeda valstybės ir savivaldybių institucijų ir
 įstaigų struktūriniai padaliniai arba valstybės tarnautojai, atliekantys
@@ -3137,57 +3114,10 @@ pavyzdinius nuostatus tvirtina Vyriausybė.
 Įstatymas papildytas straipsniu:
 [Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
 
-49 straipsnis. Valstybės tarnybos tvarkymo funkcijas atliekanti įstaiga
-1. Valstybės
-tarnybos tvarkymo funkcijas atliekanti įstaiga yra įstaiga prie ministerijos.
-2. Valstybės
-tarnybos tvarkymo funkcijas atliekanti įstaiga:
-1)
-kontroliuoja šio Įstatymo ir su juo susijusių teisės aktų įgyvendinimą vidaus reikalų ministro nustatyta tvarka;
-2) tvarko
-valstybės tarnautojų registrą ir valstybės
-tarnybos valdymo informacinę sistemą;
-3) rengia su
-valstybės tarnyba susijusių teisės aktų projektus;
-4) užtikrina
-vientisą valstybės tarnybos personalo valdymo ir valstybės tarnautojų karjeros
-planavimo sistemą;
-5) tvirtina valstybės tarnautojų mokymo programas ir vykdo
-jų įgyvendinimo kokybės priežiūrą;
-6)
-vertina asmenis, siekiančius mokyti valstybės tarnautojus, ir teikia vidaus
-reikalų ministrui pasiūlymus dėl šių asmenų tvirtinimo;
-7) koordinuoja
-valstybės tarnautojų mokymo strategijos įgyvendinimą;
-8) nagrinėja su valstybės tarnautojų statusu susijusius skundus;
-9) teikia valstybės ir savivaldybių institucijoms ir įstaigoms
-rekomendacijas dėl šio Įstatymo ir su juo susijusių teisės aktų taikymo;
-10) rengia ir
-valstybės ir savivaldybių institucijoms ir įstaigoms teikia informaciją apie
-valstybės tarnybą;
-11) atlieka
-kitas šio Įstatymo ir kitų teisės aktų nustatytas
-funkcijas.
-3. Atlikdama
-pavestas funkcijas, valstybės tarnybos tvarkymo funkcijas atliekanti įstaiga:
-1) nustačiusi,
-kad pažeisti šis Įstatymas ir su juo susiję teisės aktai, valstybės
-institucijoms ir įstaigoms turi teisę raštu teikti privalomus vykdyti nurodymus
-dėl šio pažeidimo pašalinimo, o jeigu šios institucijos ar įstaigos pažeidimo
-nepašalina per jos nustatytą laiką, praneša apie tai aukštesnės pagal pavaldumą
-valstybės institucijos ar įstaigos vadovui;
-2) nustačiusi,
-kad savivaldybių institucijos ir įstaigos pažeidė šį Įstatymą ir su juo
-susijusius teisės aktus, informaciją apie tai teikia atitinkamos savivaldybės
-administracinę priežiūrą atliekančiam Vyriausybės atstovui ir atitinkamai
-savivaldybės institucijai ar įstaigai.
-49 straipsnio redakcija nuo 2013-01-01:
-49 straipsnis. Valstybės tarnybos
-departamentas
-1. Valstybės tarnybos departamentas yra
-valstybės tarnybos tvarkymo funkcijas atliekanti Vyriausybės įstaiga,
-dalyvaujanti formuojant valstybės politiką valstybės tarnybos srityje ir ją
-įgyvendinanti.
+49 straipsnis. Valstybės tarnybos departamentas
+1. Valstybės tarnybos departamentas yra valstybės
+tarnybos tvarkymo funkcijas atliekanti Vyriausybės įstaiga, dalyvaujanti
+formuojant valstybės politiką valstybės tarnybos srityje ir ją įgyvendinanti.
 2. Valstybės tarnybos departamentui vadovauja
 direktorius – valstybės pareigūnas, priimamas į pareigas ketveriems metams. Jis
 gali būti skiriamas eiti šias pareigas ne daugiau kaip dvi kadencijas iš eilės.
@@ -3248,8 +3178,9 @@ suėjo 65 metai), kurie pareigas nepertraukiamai ėjo ne mažiau kaip dvejus met
 ir kurie atleisti iš pareigų dėl negalėjusio eiti pareigų karjeros valstybės
 tarnautojo sugrįžimo; nustatyta tvarka organizuoja valstybės tarnautojų
 kaitumą;
-7) tvarko šio
-Įstatymo 50 straipsnyje nurodytą valstybės registrą ir valstybės tarnybos valdymo informacinę sistemą;
+7) tvarko šio Įstatymo
+50 straipsnyje nurodytą valstybės registrą ir
+valstybės tarnybos valdymo informacinę sistemą;
 8) koordinuoja
 valstybės tarnautojų mokymo strategijos įgyvendinimą;
 9) teisės aktų
@@ -3257,10 +3188,10 @@ nustatyta tvarka tvirtina fizinius ir
 juridinius asmenis, siekiančius mokyti valstybės tarnautojus, tvirtina ir registruoja valstybės tarnautojų mokymo
 programas, atlieka jų įgyvendinimo kokybės priežiūrą;
 10) analizuoja
-valstybės tarnautojų mokymo ir karjeros poreikius ir teikia valstybės ir savivaldybių
-institucijoms ir įstaigoms pasiūlymus dėl įgyvendinimo, imasi priemonių
-pritraukti gabius asmenis į valstybės tarnybą ir skatinti jų veiksmingą
-panaudojimą valstybės tarnyboje;
+valstybės tarnautojų mokymo ir karjeros poreikius ir teikia valstybės ir
+savivaldybių institucijoms ir įstaigoms pasiūlymus dėl įgyvendinimo, imasi
+priemonių pritraukti gabius asmenis į valstybės tarnybą ir skatinti jų
+veiksmingą panaudojimą valstybės tarnyboje;
 11) vykdo
 valstybės tarnybos valdymo gerosios patirties sklaidą;
 12) teikia
@@ -3316,8 +3247,8 @@ valstybės, savivaldybių biudžetų ir valstybės pinigų fondų, pareigas;
 2)
 valstybės tarnautojus bei jų darbo užmokestį;
 3)
-darbuotojus, dirbančius valstybės ir savivaldybių institucijose ir įstaigose
-pagal darbo sutartis ir gaunančius darbo
+darbuotojus, dirbančius valstybės ir savivaldybių institucijose ir
+įstaigose pagal darbo sutartis ir gaunančius darbo
 užmokestį iš valstybės, savivaldybių biudžetų ir valstybės pinigų fondų,
 bei jų darbo užmokestį;
 4)
@@ -3364,22 +3295,21 @@ tvarko duomenis šio straipsnio 1 dalyje nurodytame valstybės registre.
 Straipsnio pakeitimai:
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
-[Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07,
-Žin., 2007, Nr. 69-2723 (2007-06-23)
+[Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
 [Nr. XI-2041](../../pakeitimai/2012/XI-2041.md), 2012-06-05, Žin., 2012, Nr. 69-3523 (2012-06-21)
-[Nr. XII-27](../../pakeitimai/2012/XII-27.md), 2012-12-04,
-Žin., 2012, Nr. 143-7378 (2012-12-11)
+[Nr. XII-27](../../pakeitimai/2012/XII-27.md), 2012-12-04, Žin., 2012, Nr. 143-7378 (2012-12-11)
 
-50(1) straipsnis. Valstybės tarnybos
-valdymo informacinė sistema
-1. Valstybės tarnybos valdymo informacinė sistema skirta valstybės tarnybos, valstybės ir
-savivaldybių institucijų ir įstaigų personalo valdymo sprendimams priimti,
-kitoms šiame Įstatyme ir su juo susijusiuose teisės aktuose nurodytoms
-funkcijoms įgyvendinti.
+50(1) straipsnis. Valstybės tarnybos valdymo informacinė
+sistema
+1. Valstybės
+tarnybos valdymo informacinė sistema skirta valstybės tarnybos, valstybės ir savivaldybių institucijų
+ir įstaigų personalo valdymo sprendimams priimti, kitoms šiame Įstatyme ir su
+juo susijusiuose teisės aktuose nurodytoms funkcijoms įgyvendinti.
 2. Valstybės
 tarnybos valdymo informacinės sistemos nuostatai tvirtinami Vyriausybės
 nustatyta tvarka.
-Įstatymas papildytas straipsniu:
+Įstatymas
+papildytas straipsniu:
 [Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
 
 51
@@ -3621,7 +3551,8 @@ pakeitimai:
 [Nr. XI-227](../../pakeitimai/2009/XI-227.md), 2009-04-23, Žin., 2009, Nr. 49-1937 (2009-04-30)
 [Nr. XI-943](../../pakeitimai/2010/XI-363--2010-07-13.md), 2010-06-30, Žin., 2010, Nr. 82-4297 (2010-07-13)
 [Nr. XI-1723](../../pakeitimai/2011/XI-943--2011-12-08.md), 2011-11-22, Žin., 2011, Nr. 150-7038 (2011-12-08)
-[Nr. XII-115](../../pakeitimai/2012/XII-115.md), 2012-12-20, Žin., 2012, Nr. 155-7993 (2012-12-31)
+[Nr. XII-115](../../pakeitimai/2012/XII-115.md), 2012-12-20,
+Žin., 2012, Nr. 155-7993 (2012-12-31)
 [Nr. XI-363](../../pakeitimai/2009/XI-363.md), 2009-07-17, Žin., 2009, Nr. 91-3918 (2009-07-31)
 [Nr. XI-944](../../pakeitimai/2010/XI-363--2010-07-13.md), 2010-06-30, Žin., 2010, Nr. 82-4298 (2010-07-13)
 [Nr. XI-1721](../../pakeitimai/2010/XI-943.md), 2011-11-22, Žin., 2011, Nr. 150-7036 (2011-12-08)
@@ -3999,8 +3930,8 @@ III grupė, jeigu įstaiga įvertinta 60
 
 I
   grupė, jeigu įstaiga įvertinta 260 arba daugiau balų (x>=260);
-II grupė, jeigu įstaiga įvertinta nuo
-  200 iki 260 balų (260>x>=200);
+II grupė, jeigu įstaiga įvertinta nuo 200
+  iki 260 balų (260>x>=200);
 III grupė, jeigu įstaiga įvertinta nuo
   150 iki 200 balų (200>x>=150);
 IV grupė, jeigu įstaiga įvertinta nuo
@@ -4139,6 +4070,11 @@ viceministras,
   savivaldybės administracijos direktorius,
 Ministro
   Pirmininko kancleris
+Skilties
+  redakcija nuo 2013-05-01:
+Respublikos
+  Prezidento vyriausiasis patarėjas, viceministras, savivaldybės
+  administracijos direktorius, Vyriausybės kancleris
 
 direktorius
   (taikoma įstaigos vadovui),
@@ -4185,6 +4121,17 @@ Respublikos
   savivaldybės administracijos direktoriaus pavaduotojas,
 Ministro
   Pirmininko kanclerio pirmasis pavaduotojas
+Skilties
+  redakcija nuo 2013-05-01:
+Respublikos
+  Prezidento atstovas ypatingiems pavedimams,
+  Respublikos Prezidento patarėjas,
+  Seimo Pirmininko sekretoriato vadovas,
+  Seimo Pirmininko vyresnysis patarėjas,
+  Ministro Pirmininko sekretoriato vadovas,
+  Ministro Pirmininko patarėjas,
+  savivaldybės administracijos direktoriaus pavaduotojas, Vyriausybės kanclerio
+  pirmasis pavaduotojas
 
 direktoriaus
   pavaduotojas (taikoma įstaigos vadovo pavaduotojui),
@@ -4224,6 +4171,14 @@ Seimo
   mero patarėjas,
 Ministro
   Pirmininko tarnybos departamento direktorius
+Skilties
+  redakcija nuo 2013-05-01:
+Seimo
+  Pirmininko sekretoriato vadovo pavaduotojas,
+  Seimo Pirmininko patarėjas,
+  ministro patarėjas,
+  mero patarėjas,
+  Vyriausybės įgaliotinis
 
 departamento
   direktorius, valdybos direktorius,
@@ -4273,8 +4228,8 @@ Seimo
 
 departamento
   direktoriaus pavaduotojas, valdybos direktoriaus pavaduotojas,
-  komisijos ar tarybos sekretoriato vadovas, Seimo posėdžių
-  sekretoriato vedėjas,
+  komisijos ar tarybos sekretoriato vadovas, Seimo
+  posėdžių sekretoriato vedėjas,
 skyriaus vedėjas (taikoma
   struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje), Seimo
   kanceliarijos biuro vedėjas,
@@ -4611,14 +4566,14 @@ Seimo
   nario padėjėjas-sekretorius,
   mero padėjėjas
 
-vyresnysis specialistas,
+vyresnysis
+  specialistas,
   prokuroro padėjėjas
 
 būrio vadas,
 vyresnysis
   specialistas,
-vyresnysis
-  inspektorius
+vyresnysis inspektorius
 
 B
   6–11
@@ -6159,8 +6114,7 @@ sargybos
   vyresnysis budėtojas,
 vyresnysis
   dispečeris,
-vyresnysis
-  instruktorius
+vyresnysis instruktorius
 
 B
   8–9
@@ -6302,8 +6256,8 @@ C
 
  C 1–3“
 
-Įstatymas
-papildytas 3 priedu:
+Įstatymas papildytas
+3 priedu:
 [Nr. X-1349](../../pakeitimai/2007/X-1349.md), 2007-12-04, Žin., 2007, Nr. 135-5453 (2007-12-21)
 3 priedo pakeitimai:
 [Nr. X-1742](../../pakeitimai/2008/X-1742.md), 2008-10-06, Žin., 2008, Nr. 120-4549 (2008-10-18)
@@ -6323,6 +6277,7 @@ papildytas 3 priedu:
 [Nr. XI-1554](../../pakeitimai/2011/XI-1554.md), 2011-06-28, Žin., 2011, Nr. 91-4329 (2011-07-19)
 [Nr. XI-2297](../../pakeitimai/2012/XI-2297.md), 2012-10-17, Žin., 2012, Nr. 129-6471 (2012-11-08)
 [Nr. XI-2381](../../pakeitimai/2012/XI-2381.md), 2012-11-08, Žin., 2012, Nr. 135-6869 (2012-11-22)
+[Nr. XII-154](../../pakeitimai/2013/XII-154.md), 2013-01-17, Žin., 2013, Nr. 11-498 (2013-01-30)
 
 Pakeitimai:
 
@@ -6562,7 +6517,8 @@ PAPILDYMO ĮSTATYMAS
 31.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-2502](../../pakeitimai/2004/IX-2502.md), 2004-10-26, Žin., 2004, Nr. 163-5940 (2004-11-09)
+[Nr. IX-2502](../../pakeitimai/2004/IX-2502.md), 2004-10-26,
+Žin., 2004, Nr. 163-5940 (2004-11-09)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 43 STRAIPSNIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 
@@ -6666,7 +6622,8 @@ vėlesnių metų pareiginės algos bazinį dydį
 39.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1689](../../pakeitimai/2008/X-1689.md), 2008-07-03, Žin., 2008, Nr. 81-3189 (2008-07-17)
+[Nr. X-1689](../../pakeitimai/2008/X-1689.md), 2008-07-03,
+Žin., 2008, Nr. 81-3189 (2008-07-17)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 8, 10 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šio įstatymo 1
@@ -6759,7 +6716,8 @@ PAKEITIMO ĮSTATYMAS
 Šio įstatymo pakeitimas:
                 Lietuvos Respublikos
 Seimas, Įstatymas
-                [Nr. XI-321](../../pakeitimai/2009/XI-320.md), 2009-07-07, Žin., 2009, Nr.85-3578 (2009-07-18)
+                [Nr. XI-321](../../pakeitimai/2009/XI-320.md), 2009-07-07,
+Žin., 2009, Nr.85-3578 (2009-07-18)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 2 IR 3 STRAIPSNIŲ PAKEITIMO
 ĮSTATYMAS
@@ -6776,38 +6734,34 @@ PRIEDO PAKEITIMO ĮSTATYMO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 45.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-227](../../pakeitimai/2009/XI-227.md), 2009-04-23, Žin., 2009, Nr. 49-1937 (2009-04-30)
-VALSTYBĖS TARNYBOS ĮSTATYMO 1 PRIEDO
-PAKEITIMO ĮSTATYMAS
+VALSTYBĖS TARNYBOS ĮSTATYMO 1 PRIEDO PAKEITIMO
+ĮSTATYMAS
 Šio įstatymo 1 straipsnis įsigalioja 2009 m. gegužės 1 d.
-Šio įstatymo 2 straipsnis įsigalioja 2014
-m. sausio 1 d.
+Šio įstatymo 2 straipsnis įsigalioja
+2014 m. sausio 1 d.
 Šio įstatymo įsigaliojimas keistas:
 1)
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-943](../../pakeitimai/2010/XI-363--2010-07-13.md), 2010-06-30,
-Žin., 2010, Nr. 82-4297 (2010-07-13)
+[Nr. XI-943](../../pakeitimai/2010/XI-363--2010-07-13.md), 2010-06-30, Žin., 2010, Nr. 82-4297 (2010-07-13)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 1 PRIEDO PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 2)
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-1723](../../pakeitimai/2011/XI-943--2011-12-08.md), 2011-11-22,
-Žin., 2011, Nr. 150-7038 (2011-12-08)
+[Nr. XI-1723](../../pakeitimai/2011/XI-943--2011-12-08.md), 2011-11-22, Žin., 2011, Nr. 150-7038 (2011-12-08)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 1 PRIEDO PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 3)
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XII-115](../../pakeitimai/2012/XII-115.md), 2012-12-20,
-Žin., 2012, Nr. 155-7993 (2012-12-31)
+[Nr. XII-115](../../pakeitimai/2012/XII-115.md), 2012-12-20, Žin., 2012, Nr. 155-7993 (2012-12-31)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 1 PRIEDO PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 46.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-286](../../pakeitimai/2009/XI-286.md), 2009-06-11,
-Žin., 2009, Nr. 75-3065 (2009-06-25)
+[Nr. XI-286](../../pakeitimai/2009/XI-286.md), 2009-06-11, Žin., 2009, Nr. 75-3065 (2009-06-25)
 VALSTYBĖS TARNYBOS ĮSTATYMO 2, 3 IR 15
 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
@@ -6850,8 +6804,8 @@ VALSTYBĖS
 TARNYBOS ĮSTATYMO 25 STRAIPSNIO IR 1 PRIEDO PAKEITIMO ĮSTATYMO 4 STRAIPSNIO
 PAKEITIMO ĮSTATYMAS
 3)
-Lietuvos
-Respublikos Seimas, Įstatymas
+Lietuvos Respublikos
+Seimas, Įstatymas
 [Nr. XII-114](../../pakeitimai/2012/XII-114.md), 2012-12-20, Žin., 2012, Nr. 155-7992 (2012-12-31)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 25 STRAIPSNIO IR 1 PRIEDO PAKEITIMO ĮSTATYMO 4 STRAIPSNIO
@@ -6876,7 +6830,7 @@ aukštesnė valstybės tarnautojo pareigybės kategorija, sprendimas dėl aukšt
 valstybės tarnautojo pareigybės kategorijos nustatymo turi įsigalioti kartu su
 atitinkamų metų valstybės tarnautojų suvienodintų pareigybių sąrašu.
 Šis įstatymas ir jo galiojimas
-keitas:
+keistas:
 1)
 Lietuvos
 Respublikos Seimas, Įstatymas
@@ -6909,8 +6863,8 @@ VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1, 2 IR 3 STRAIPSNIŲ PAKEITIMO
 ĮSTATYMAS
 5)
-Lietuvos
-Respublikos Seimas, Įstatymas
+Lietuvos Respublikos
+Seimas, Įstatymas
 [Nr. XII-116](../../pakeitimai/2012/XII-116.md), 2012-12-20, Žin., 2012, Nr. 155-7994 (2012-12-31)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1, 2 IR 3 STRAIPSNIŲ PAKEITIMO
@@ -7021,12 +6975,11 @@ TARNYBOS ĮSTATYMO 3(1), 4, 9, 11, 13, 14, 15, 16, 16(1), 17, 22, 29, 30, 31(1),
 Šio įstatymo 4 straipsnio 1 dalis, 5
 straipsnio 1 dalis, 12 straipsnis, 16 straipsnis įsigalioja 2012 m. rugpjūčio 1
 d.
-Šio įstatymo 4 straipsnio 3 dalis, 5
-straipsnio 3 dalis, 6 straipsnio 1 dalis, 7 straipsnis, 8 straipsnio 1, 2 ir 3
-dalys, 9 straipsnis, 10 straipsnis, 11 straipsnis, 14 straipsnis, 15
-straipsnis, 17 straipsnis, 18 straipsnio 1 ir 3 dalys, 19 straipsnio 2, 3, 4, 5
-ir 6 dalys, 20 straipsnis, 25 straipsnio 2 dalis įsigalioja 2012 m. rugsėjo 1
-d.
+Šio įstatymo 4 straipsnio 3 dalis, 5 straipsnio
+3 dalis, 6 straipsnio 1 dalis, 7 straipsnis, 8 straipsnio 1, 2 ir 3 dalys, 9
+straipsnis, 10 straipsnis, 11 straipsnis, 14 straipsnis, 15 straipsnis, 17
+straipsnis, 18 straipsnio 1 ir 3 dalys, 19 straipsnio 2, 3, 4, 5 ir 6 dalys, 20
+straipsnis, 25 straipsnio 2 dalis įsigalioja 2012 m. rugsėjo 1 d.
 Šio įstatymo 1 straipsnis, 2 straipsnis,
 3 straipsnio 3 dalis, 13 straipsnis, 19 straipsnio 1 dalis, 24 straipsnio 1 ir
 2 dalys įsigalioja 2012 m. lapkričio 1 d.
@@ -7065,6 +7018,15 @@ Respublikos Seimas, Įstatymas
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMAS
 
+65.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XII-154](../../pakeitimai/2013/XII-154.md), 2013-01-17, Žin., 2013, Nr. 11-498 (2013-01-30)
+VALSTYBĖS
+TARNYBOS ĮSTATYMO 8, 10 STRAIPSNIŲ IR 3 PRIEDO PAKEITIMO ĮSTATYMAS
+Šis įstatymas
+įsigalioja 2013 m. gegužės 1 d.
+
 ***
 Pabaiga ***
 
@@ -7087,6 +7049,6 @@ skelbtas: Žin., 2011, Nr. 33 (2011-03-19)
 Pabaiga ***
 
 Redagavo
-Aušrinė Trapinskienė (2013-01-04)
+Aušrinė Trapinskienė (2013-01-30)
 
 ausrine.trapinskiene@lrs.lt
