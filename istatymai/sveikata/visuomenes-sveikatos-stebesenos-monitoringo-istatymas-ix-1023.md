@@ -176,14 +176,9 @@ Straipsnio punkto naikinimas:
 
 6) naudoja duomenis valdymo sprendimams įvertinti ir pagrįsti.
 
-11 straipsnis. Ūkio subjektų visuomenės sveikatos stebėsena
-
-1. Ūkio subjektai, kurie verčiasi ekonomine veikla, keliančia pavojų ar darančia žalą visuomenės sveikatai, vykdo visuomenės sveikatos stebėseną. Ūkio subjektų visuomenės sveikatos stebėsenos programas rengia, tvirtina ir įgyvendina pats ūkio subjektas, suderinęs su Sveikatos apsaugos ministerijos įgaliota institucija. Duomenis apie ūkinės veiklos poveikį sveikatai ir stebėjimo duomenis šie subjektai teikia valstybės ir savivaldybių institucijoms ir visuomenei.
-
-2. Sveikatos apsaugos ministerija nustato ūkio subjektų visuomenės sveikatos stebėsenos programų rengimo, tvirtinimo, įgyvendinimo ir duomenų teikimo tvarką, sudaro ekonominės veiklos ir kriterijų, kuriems esant visuomenės sveikatos stebėsena yra privaloma, sąrašą. Šį sąrašą tvirtina Vyriausybė.
-
-3. Ūkio subjektų visuomenės sveikatos stebėseną finansuoja juridiniai ir fiziniai asmenys savo lėšomis.
-
+11 straipsnis. Neteko galios nuo 2014-01-01
+Straipsnio naikinimas:
+[Nr. XII-300](../../pakeitimai/2013/XII-133.md), 2013-05-14, Žin. 2013, Nr. 57-2844 (2013-06-01), i. k. 1131010ISTA0XII-300
 Straipsnio pakeitimai:
 [Nr. XI-1300](../../pakeitimai/2011/XI-1300.md), 2011-03-24, Žin., 2011, Nr. 40-1920 (2011-04-05), i. k. 1111010ISTA0XI-1300
 
@@ -191,9 +186,10 @@ Straipsnio pakeitimai:
 
 1. Valstybės visuomenės sveikatos stebėsena finansuojama valstybės biudžeto lėšomis.
 
-2. Savivaldybės visuomenės sveikatos stebėsena finansuojama valstybės biudžeto, savivaldybės biudžeto, savivaldybių visuomenės sveikatos rėmimo specialiosios programos, Privalomojo sveikatos draudimo fondo bei kitomis teisėtai įgytomis lėšomis.
+2. Savivaldybės visuomenės sveikatos stebėsena finansuojama valstybės biudžeto, savivaldybės biudžeto, savivaldybių visuomenės sveikatos rėmimo specialiosios programos ir kitomis teisėtai įgytomis lėšomis.
 Straipsnio dalies pakeitimai:
 [Nr. X-1152](../../pakeitimai/2007/X-1152.md), 2007-05-24, Žin., 2007, Nr. 64-2457 (2007-06-09), i. k. 1071010ISTA00X-1152
+[Nr. XII-133](../../pakeitimai/2013/XII-133.md), 2012-12-20, Žin., 2012, Nr. 154-7939 (2012-12-29), i. k. 1121010ISTA0XII-133
 
 3. Neteko galios nuo 2011-07-01
 Straipsnio dalies naikinimas:
@@ -203,11 +199,12 @@ Straipsnio dalies naikinimas:
 
 13 straipsnis. Visuomenės sveikatos stebėsenos kontrolė
 
-Valstybės, savivaldybių, atskirų visuomenės sveikatos sričių ir ūkio subjektų visuomenės sveikatos stebėsenų vykdymą, duomenų ir informacijos kokybę, ar jie atitinka teisės aktus, kontroliuoja Sveikatos apsaugos ministerija arba jos įgaliota institucija.
+Valstybės, savivaldybių, atskirų visuomenės sveikatos sričių visuomenės sveikatos stebėsenų vykdymą, duomenų ir informacijos kokybę, ar jie atitinka teisės aktus, kontroliuoja Sveikatos apsaugos ministerija arba jos įgaliota institucija.
 
 Straipsnio pakeitimai:
 [Nr. X-1152](../../pakeitimai/2007/X-1152.md), 2007-05-24, Žin., 2007, Nr. 64-2457 (2007-06-09), i. k. 1071010ISTA00X-1152
 [Nr. XI-1300](../../pakeitimai/2011/XI-1300.md), 2011-03-24, Žin., 2011, Nr. 40-1920 (2011-04-05), i. k. 1111010ISTA0XI-1300
+[Nr. XII-300](../../pakeitimai/2013/XII-133.md), 2013-05-14, Žin., 2013, Nr. 57-2844 (2013-06-01), i. k. 1131010ISTA0XII-300
 
 14 straipsnis. Visuomenės sveikatos stebėsenos duomenų kokybės užtikrinimas
 
@@ -302,3 +299,13 @@ Lietuvos Respublikos visuomenės sveikatos stebėsenos (monitoringo) įstatymo 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1300](../../pakeitimai/2011/XI-1300.md), 2011-03-24, Žin., 2011, Nr. 40-1920 (2011-04-05), i. k. 1111010ISTA0XI-1300
 Lietuvos Respublikos visuomenės sveikatos stebėsenos (monitoringo) įstatymo 2, 4, 5, 6, 7, 9, 10, 11, 12, 13 ir 16 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-133](../../pakeitimai/2013/XII-133.md), 2012-12-20, Žin., 2012, Nr. 154-7939 (2012-12-29), i. k. 1121010ISTA0XII-133
+Lietuvos Respublikos visuomenės sveikatos stebėsenos (monitoringo) įstatymo 12 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-300](../../pakeitimai/2013/XII-133.md), 2013-05-14, Žin., 2013, Nr. 57-2844 (2013-06-01), i. k. 1131010ISTA0XII-300
+Lietuvos Respublikos visuomenės sveikatos stebėsenos (monitoringo) įstatymo 11 straipsnio pripažinimo netekusiu galios ir 13 straipsnio pakeitimo įstatymas
