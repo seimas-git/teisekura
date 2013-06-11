@@ -2075,8 +2075,8 @@ ir sistemos yra tokios, kad sandoriams sudaryti šioje rinkoje būtinas
 tiesioginis fizinis dalyvavimas.
 2. Šio
 straipsnio 1 dalies nuostatos mutatis mutandis taikomos bet kuriai
-Lietuvos Respublikoje įsteigtai finansų maklerio įmonei, ketinančiai tapti
-kitoje valstybėje narėje veikiančios reguliuojamos rinkos nare.
+Lietuvos Respublikoje įsteigtai finansų maklerio įmonei, ketinančiai tapti kitoje
+valstybėje narėje veikiančios reguliuojamos rinkos nare.
 3. Šio
 straipsnio 1 dalies nuostatos mutatis mutandis taikomos licencijuotoms
 kredito įstaigoms.
@@ -3185,10 +3185,11 @@ reguliuojamų rinkų ir jų narių, Centrinio depozitoriumo ir sąskaitų tvarky
 veiklą;
 5) atlieka
 kompetentingai institucijai priskirtas funkcijas, nustatytas Reglamente (EB)
-Nr. 1060/2009;
-6) taiko šiame
-ir kituose Lietuvos Respublikos įstatymuose nustatytas sankcijas asmenims,
-pažeidusiems šį įstatymą ir priežiūros institucijos nutarimus;
+Nr. 1060/2009 ir 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente
+(ES) Nr. 648/2012 (toliau – Reglamentas (ES) Nr. 648/2012);
+6) taiko šiame ir kituose Lietuvos
+Respublikos įstatymuose nustatytas sankcijas asmenims, pažeidusiems šį
+įstatymą, Reglamentą (ES) Nr. 648/2012 ir priežiūros institucijos nutarimus;
 7) rengia ar dalyvauja rengiant leidinius apie
 finansinių priemonių rinkų veikimą ir reguliavimą;
 8) rengia egzaminus ir atestacijas finansų maklerių žinioms ir
@@ -3219,6 +3220,7 @@ Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
 Straipsnio
 pakeitimai:
 [Nr. XI-1881](../../pakeitimai/2011/XI-1881.md), 2011-12-22, Žin., 2011, Nr. 163-7770 (2011-12-31)
+[Nr. XII-339](../../pakeitimai/2013/XII-339.md), 2013-05-28, Žin., 2013, Nr. 62-3054 (2013-06-12)
  71 straipsnis. Priežiūros institucijos teisės atliekant jai pavestas funkcijas
 1. Priežiūros
 institucija, atlikdama jai pavestas funkcijas, turi teisę:
@@ -3242,8 +3244,8 @@ paslaugų naudotojus, su jais susijusius srauto duomenis ir elektroninių ryši�
 tinklais perduodamos informacijos turinį iš elektroninių ryšių tinklo ir (arba)
 paslaugų teikėjų;
 6) reikalauti
-nutraukti bet kokią veiklą, kuri pažeidžia šio įstatymo ar jį detalizuojančių
-teisės aktų nuostatas;
+nutraukti bet kokią veiklą, kuri pažeidžia šio įstatymo, jį detalizuojančių
+teisės aktų ar Reglamento (ES) Nr. 648/2012 nuostatas;
 7) kreiptis į
 teismą dėl uždraudimo atlikti operacijas su turtu arba dėl arešto turtui
 uždėjimo;
@@ -3269,6 +3271,9 @@ straipsnio 1 dalies 5 punkte nurodyta teisė gali būti įgyvendinta tik turint
 teismo leidimą. Teismo leidimas gaunamas šio įstatymo 81 straipsnio 4 dalyje
 nustatyta tvarka.
 3. Šio straipsnio 1 dalyje numatytomis teisėmis priežiūros institucija naudojasi:1) tiesiogiai;2) bendradarbiaudama su kitomis priežiūros institucijomis;3) pasitelkdama kitus asmenis tam tikriems veiksmams atlikti;4) pasitelkdama teisėsaugos institucijas. 4. Šio straipsnio nuostatos licencijuotoms kredito įstaigoms taikomos mutatis mutandis.
+Straipsnio
+pakeitimai:
+[Nr. XII-339](../../pakeitimai/2013/XII-339.md), 2013-05-28, Žin., 2013, Nr. 62-3054 (2013-06-12)
 
 72 straipsnis. Apribojimai prekiauti
 finansinėmis priemonėmis priežiūros institucijos valdybos nariams ir tarnautojams
@@ -3344,9 +3349,9 @@ imasi priemonių, palengvinančių toje valstybėje narėje įsteigtų subjektų
 reguliuojamoje rinkoje, šio straipsnio 2 dalies nuostatos taikomos mutatis
 mutandis.
 4. Priežiūros
-institucija bendradarbiauja ir teikia kitokią pagalbą kitų valstybių narių
-priežiūros institucijoms net ir tais atvejais, kai tiriamas elgesys nėra laikomas
-teisės aktų pažeidimu Lietuvos Respublikoje.
+institucija bendradarbiauja ir teikia kitokią pagalbą kitų valstybių narių priežiūros
+institucijoms net ir tais atvejais, kai tiriamas elgesys nėra laikomas teisės
+aktų pažeidimu Lietuvos Respublikoje.
 5. Jeigu yra
 pagrindas įtarti, kad asmenų, kurių priežiūra nėra priskirta priežiūros
 institucijai, veiksmai ar neveikimas kitoje valstybėje narėje pažeidžia kitos
@@ -3372,16 +3377,15 @@ pakeitimai:
 75 straipsnis. Bendradarbiavimas
 atliekant priežiūrą, tyrimus ir patikrinimus vietoje
 1. Priežiūros
-institucija, atlikdama priežiūros funkcijas ir tyrimus bei patikrinimus
-vietoje, bendradarbiauja su kitų valstybių narių priežiūros institucijomis. Šiuo
-tikslu priežiūros institucija turi teisę kreiptis į kitų valstybių narių
-priežiūros institucijas su prašymu suteikti informaciją ar kitokio pobūdžio
-pagalbą.
+institucija, atlikdama priežiūros funkcijas ir tyrimus bei patikrinimus vietoje,
+bendradarbiauja su kitų valstybių narių priežiūros institucijomis. Šiuo tikslu
+priežiūros institucija turi teisę kreiptis į kitų valstybių narių priežiūros
+institucijas su prašymu suteikti informaciją ar kitokio pobūdžio pagalbą.
 2. Jeigu kitoje
-valstybėje narėje įsteigta finansų maklerio įmonė yra Lietuvos Respublikoje veikiančios
-reguliuojamos rinkos nutolęs narys, priežiūros institucija turi teisę atlikti
-reguliuojamos rinkos priežiūros funkcijas tiesiogiai kreipdamasi į finansų
-maklerio įmonę. Tokiu atveju įmonės priežiūros institucija turi būti
+valstybėje narėje įsteigta finansų maklerio įmonė yra Lietuvos Respublikoje
+veikiančios reguliuojamos rinkos nutolęs narys, priežiūros institucija turi
+teisę atlikti reguliuojamos rinkos priežiūros funkcijas tiesiogiai kreipdamasi
+į finansų maklerio įmonę. Tokiu atveju įmonės priežiūros institucija turi būti
 informuojama apie tai, kokių veiksmų buvo imtasi dėl nutolusio reguliuojamos
 rinkos nario.
 3. Kitos
@@ -3402,15 +3406,15 @@ apribojimas turi būti numatytas informacijos perdavimo metu. Priežiūros
 institucija, duodama sutikimą perduoti informaciją tretiesiems asmenims,
 privalo nurodyti, kokiais tikslais gali būti naudojama perduota informacija.
 3. Priežiūros
-institucija turi teisę iš kitų valstybių narių ar trečiųjų šalių priežiūros institucijų
-gautą informaciją perduoti kitiems fiziniams ar juridiniams asmenims tik
-turėdama išankstinį kitos valstybės narės ar trečiosios šalies priežiūros
-institucijos sutikimą perduoti suteiktą informaciją ir tik jame nurodytais
-tikslais, nebent informacijos perdavimas nesant tokio sutikimo ar kitais negu
-nurodyti tikslais būtų pateisinamas atsižvelgiant į susiklosčiusias aplinkybes
-– pastaruoju atveju priežiūros institucija nedelsdama apie tai informuoja
-pranešimą pateikusią kitos valstybės narės ar trečiosios šalies priežiūros
-instituciją.
+institucija turi teisę iš kitų valstybių narių ar trečiųjų šalių priežiūros
+institucijų gautą informaciją perduoti kitiems fiziniams ar juridiniams
+asmenims tik turėdama išankstinį kitos valstybės narės ar trečiosios šalies
+priežiūros institucijos sutikimą perduoti suteiktą informaciją ir tik jame
+nurodytais tikslais, nebent informacijos perdavimas nesant tokio sutikimo ar
+kitais negu nurodyti tikslais būtų pateisinamas atsižvelgiant į susiklosčiusias
+aplinkybes – pastaruoju atveju priežiūros institucija nedelsdama apie tai
+informuoja pranešimą pateikusią kitos valstybės narės ar trečiosios šalies
+priežiūros instituciją.
 4. Priežiūros
 institucija ir kiti šio straipsnio 3 dalyje nurodyti asmenys turi teisę naudoti
 šiame straipsnyje nustatyta tvarka gautą konfidencialią informaciją tik jų
@@ -3436,9 +3440,9 @@ institucijose.
 73 ir 78 straipsnių bei šio straipsnio nuostatos neužkerta kelio priežiūros
 institucijai perduoti konfidencialią informaciją Europos vertybinių popierių ir
 rinkų institucijai, Europos sisteminės rizikos valdybai, Europos centrinių
-bankų sistemos centriniams bankams ir kitoms analogiškas funkcijas
-atliekančioms institucijoms, kai ši informacija reikalinga teisės aktuose nustatytoms
-jų funkcijoms (įskaitant pinigų politikos vykdymą ir likvidumo užtikrinimą,
+bankų sistemos centriniams bankams ir kitoms analogiškas funkcijas atliekančioms
+institucijoms, kai ši informacija reikalinga teisės aktuose nustatytoms jų
+funkcijoms (įskaitant pinigų politikos vykdymą ir likvidumo užtikrinimą,
 mokėjimo, tarpuskaitos ir atsiskaitymo sistemų priežiūrą ir finansinės sistemos
 stabilumo užtikrinimą) atlikti, taip pat Lietuvos Respublikos finansų
 ministerijai ir kitų valstybių narių centrinės valdžios institucijoms,
@@ -3487,8 +3491,8 @@ pakeitimai:
 
 78
 straipsnis. Keitimasis informacija su trečiųjų šalių priežiūros institucijomis
-1. Priežiūros institucija,
-atlikdama jai pavestas priežiūros funkcijas, turi teisę sudaryti
+1. Priežiūros
+institucija, atlikdama jai pavestas priežiūros funkcijas, turi teisę sudaryti
 bendradarbiavimo susitarimus dėl keitimosi informacija su trečiųjų šalių
 priežiūros institucijomis, jeigu perduodamai informacijai trečiojoje šalyje yra
 taikomi ne mažiau griežti konfidencialios informacijos saugojimo reikalavimai,
@@ -3579,9 +3583,9 @@ PRIEMONIŲ RINKŲ PRIEŽIŪRA
 81 straipsnis. Priežiūros institucijos
 teisės nagrinėjant finansinių priemonių rinkų veikimą reglamentuojančių
 norminių teisės aktų pažeidimus
-1. Priežiūros institucija turi teisę organizuoti ir
-atlikti patikrinimus, kad nustatytų, ar laikomasi šio įstatymo ir jo pagrindu
-priimtų teisės aktų.
+1. Priežiūros institucija turi teisę
+organizuoti ir atlikti patikrinimus, kad nustatytų, ar laikomasi šio įstatymo,
+jo pagrindu priimtų teisės aktų ir Reglamento (ES) Nr. 648/2012.
 2. Atlikdami patikrinimą, priežiūros institucijos
 tarnautojai turi teisę:
 1) gauti
@@ -3623,34 +3627,32 @@ kitų ūkio subjektų, taip pat iš valstybės ir savivaldybės institucijų.
 veiksmai, nurodyti šio straipsnio 2 dalies 3 punkte, gali būti atliekami tik
 turint teismo leidimą.
 4. Priežiūros
-institucijai priėmus sprendimą dėl veiksmų, numatytų 71 straipsnio
-1 dalies 5 punkte, 81 straipsnio 2 dalies 3 punkte, 81
-straipsnio 6 dalies 1 punkte, jos įgaliotas tarnautojas pateikia teismui
-prašymą dėl teismo leidimo atlikti šiuos veiksmus. Prašymas pateikiamas
-Vilniaus apygardos administraciniam teismui. Prašyme turi būti nurodytas
-juridinio asmens pavadinimas, įtariamų pažeidimų pobūdis ir numatomi tyrimo
-veiksmai.
-Prie prašymo turi būti pridėti įrodymai, patvirtinantys įtariamus pažeidimus. Prašymą
+institucijai priėmus sprendimą dėl veiksmų, numatytų 71 straipsnio 1 dalies 5
+punkte, 81 straipsnio 2 dalies 3 punkte, 81 straipsnio 6
+dalies 1 punkte, jos įgaliotas tarnautojas pateikia teismui prašymą dėl teismo
+leidimo atlikti šiuos veiksmus. Prašymas pateikiamas Vilniaus apygardos
+administraciniam teismui. Prašyme turi būti nurodytas juridinio asmens
+pavadinimas, įtariamų pažeidimų pobūdis ir numatomi tyrimo veiksmai. Prie
+prašymo turi būti pridėti įrodymai, patvirtinantys įtariamus pažeidimus. Prašymą
 dėl teismo leidimo išdavimo rašytinio proceso tvarka nagrinėja Vilniaus
 apygardos administracinio teismo teisėjas ir priima motyvuotą nutartį
 patenkinti prašymą arba jį atmesti. Prašymas turi būti išnagrinėtas ir priimta
-nutartis ne vėliau kaip per
-72 valandas nuo prašymo pateikimo momento. Jeigu priežiūros institucija
-nesutinka su Vilniaus apygardos administracinio teismo teisėjo sprendimu
-atmesti prašymą, ji turi teisę per 7 dienas apskųsti teisėjo nutartį Lietuvos
-vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis
-teismas turi išnagrinėti skundą dėl Vilniaus apygardos administracinio teismo
-teisėjo nutarties ne vėliau kaip per 7 dienas. Priežiūros institucijos atstovai
-turi teisę dalyvauti nagrinėjant skundą. Teismai, nagrinėdami prašymus ir
-skundus dėl teismo leidimo išdavimo, privalo užtikrinti pateiktos informacijos
-ir planuojamų veiksmų slaptumą.
+nutartis ne vėliau kaip per 72 valandas nuo prašymo pateikimo momento. Jeigu
+priežiūros institucija nesutinka su Vilniaus apygardos administracinio teismo
+teisėjo sprendimu atmesti prašymą, ji turi teisę per 7 dienas apskųsti teisėjo
+nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis
+administracinis teismas turi išnagrinėti skundą dėl Vilniaus apygardos
+administracinio teismo teisėjo nutarties ne vėliau kaip per 7 dienas.
+Priežiūros institucijos atstovai turi teisę dalyvauti nagrinėjant skundą.
+Teismai, nagrinėdami prašymus ir skundus dėl teismo leidimo išdavimo, privalo
+užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
 5. Šio
 straipsnio 2 dalyje nustatytoms teisėms įgyvendinti priežiūros institucija gali
 pasitelkti policijos pareigūnus.
-6. Priežiūros institucija, turėdama pagrindą įtarti,
-kad buvo pažeistos šio įstatymo ar jo pagrindu priimtų priežiūros institucijos
-nutarimų nuostatos, ir siekdama išvengti esminės žalos ar nepataisomų pasekmių
-investuotojų interesams, turi teisę:
+6. Priežiūros institucija, turėdama pagrindą
+įtarti, kad buvo pažeistos šio įstatymo ar jo pagrindu priimtų priežiūros
+institucijos nutarimų nuostatos, ir siekdama išvengti esminės žalos ar
+nepataisomų pasekmių investuotojų interesams, turi teisę:
 1) įpareigoti nutraukti tokią veiklą, kol bus atliktas tyrimas ir
 priimtas priežiūros institucijos sprendimas dėl įtariamo pažeidimo;
 2) uždrausti arba laikinai sustabdyti prekybą reguliuojamoje rinkoje ar
@@ -3703,6 +3705,7 @@ patikrinime šios valstybės narės teritorijoje arba jį atmeta.
 Straipsnio
 pakeitimai:
 [Nr. XI-1881](../../pakeitimai/2011/XI-1881.md), 2011-12-22, Žin., 2011, Nr. 163-7770 (2011-12-31)
+[Nr. XII-339](../../pakeitimai/2013/XII-339.md), 2013-05-28, Žin., 2013, Nr. 62-3054 (2013-06-12)
 
 82 straipsnis. Priežiūros institucijos
 tyrimo ar patikrinimo medžiagos slaptumas
@@ -3760,8 +3763,8 @@ straipsnis. Poveikio priemonių taikymo pagrindai
 iš šių pagrindų:
 1) finansų
 maklerio įmonė pateikė priežiūros institucijai neteisingą informaciją;
-2) priežiūros institucijai nepateikta būtina priežiūrai atlikti informacija
-ar dokumentai;
+2) priežiūros institucijai nepateikta būtina priežiūrai atlikti
+informacija ar dokumentai;
 3)
 nebetenkinamos sąlygos, kuriomis remiantis licencija buvo išduota;
 4) pažeisti
@@ -3773,8 +3776,8 @@ duomenų, kad nesugebės to padaryti ateityje.
 praėjo ne daugiau kaip 2 metai nuo pažeidimo įvykdymo dienos, o kai pažeidimas
 yra tęstinis ar trunkamasis, – nuo paskutinių tęstinio pažeidimo veiksmų
 atlikimo dienos ar trunkamojo pažeidimo paaiškėjimo dienos.
-3. Šio straipsnio nuostatos
-licencijuotoms kredito įstaigoms taikomos mutatis mutandis.
+3. Šio straipsnio nuostatos licencijuotoms
+kredito įstaigoms taikomos mutatis mutandis.
 
 85 straipsnis. Laikinasis
 atstovas veiklai prižiūrėti
@@ -3790,8 +3793,8 @@ su įmonės veikla susijusio sprendimo.
 atstovas atšaukiamas, kai:
 1) nustatoma,
 kad finansų maklerio įmonė gali patikimai veikti;
-2) finansų maklerio įmonei iškeliama
-bankroto byla.
+2) finansų maklerio įmonei
+iškeliama bankroto byla.
 
 86
 straipsnis. Finansų maklerio įmonės reorganizavimas
@@ -3821,9 +3824,9 @@ tvarkytojui.
 straipsnis. Jungtinė (konsoliduota) priežiūra
 1. Priežiūros
 institucija atlieka finansinės grupės jungtinę (konsoliduotą) priežiūrą, jeigu:
-1) finansinės grupės
-patronuojanti įmonė yra finansų maklerio įmonė ar valdymo įmonė, turinčios
-priežiūros institucijos išduotą licenciją;
+1) finansinės grupės patronuojanti
+įmonė yra finansų maklerio įmonė ar valdymo įmonė, turinčios priežiūros
+institucijos išduotą licenciją;
 2) finansų maklerio
 įmonės ar valdymo įmonės, turinčių priežiūros institucijos išduotą licenciją,
 patronuojanti įmonė yra patronuojanti finansų kontroliuojančioji (holdingo)
@@ -3838,11 +3841,11 @@ filialams, įsteigtiems Lietuvos Respublikoje
 institucija turi teisę reikalauti, kad finansų maklerio įmonė, įsteigusi
 filialą Lietuvos Respublikoje, reguliariai teiktų statistinius duomenis apie
 filialo veiklą Lietuvos Respublikoje.
-2. Atlikdama
-šiame įstatyme nustatytas priežiūros funkcijas, priežiūros institucija turi
-teisę nurodyti finansų maklerio įmonės filialui pateikti visą informaciją,
-reikalingą įvertinti, ar filialas laikosi šio įstatymo 40 straipsnio pagrindu
-nustatytų filialų veiklos reikalavimų.
+2. Atlikdama šiame
+įstatyme nustatytas priežiūros funkcijas, priežiūros institucija turi teisę
+nurodyti finansų maklerio įmonės filialui pateikti visą informaciją, reikalingą
+įvertinti, ar filialas laikosi šio įstatymo 40 straipsnio pagrindu nustatytų
+filialų veiklos reikalavimų.
 3. Šio
 straipsnio 2 dalyje nustatyti priežiūros institucijos nurodymai negali būti
 griežtesni negu tie, kurie taikomi atliekant Lietuvos Respublikoje įsteigtų
@@ -3882,8 +3885,8 @@ nepaisydama finansų maklerio įmonės priežiūros institucijos pritaikytų pov
 priemonių arba dėl to, kad pritaikytos poveikio priemonės yra nepakankamos,
 finansų maklerio įmonė ir toliau nesilaiko šiame įstatyme nustatytų reikalavimų
 ir pažeidžia Lietuvos Respublikos investuotojų interesus arba kelia grėsmę
-sklandžiam finansinių priemonių rinkų veikimui, priežiūros institucija, prieš tai
-pranešusi finansų maklerio įmonės priežiūros institucijai, turi teisę imtis visų reikalingų priemonių
+sklandžiam finansinių priemonių rinkų veikimui, priežiūros institucija, prieš
+tai pranešusi finansų maklerio įmonės priežiūros institucijai, turi teisę imtis visų reikalingų priemonių
 investuotojų interesams apsaugoti ir sklandžiam rinkų veikimui užtikrinti.
 Priežiūros institucija turi teisę imtis priemonių, užkertančių galimybę finansų
 maklerio įmonėms, pažeidžiančioms teisės aktų reikalavimus, sudaryti sandorius
@@ -3898,22 +3901,22 @@ priežiūros institucija nustato, kad kitoje valstybėje narėje licencijuota
 finansų maklerio įmonė, veikdama per filialą Lietuvos Respublikoje, pažeidžia
 šiame įstatyme nustatytus reikalavimus, kurių priežiūrą atlieka priežiūros
 institucija, ji nurodo finansų maklerio įmonei nutraukti teisės aktų
-reikalavimus pažeidžiančius veiksmus. Jeigu finansų maklerio įmonė ir toliau
-pažeidinėja teisės aktų reikalavimus, priežiūros institucija turi teisę imtis
-visų reikalingų poveikio priemonių daromiems pažeidimams nutraukti. Priežiūros
+reikalavimus pažeidžiančius veiksmus. Jeigu finansų maklerio įmonė ir toliau pažeidinėja
+teisės aktų reikalavimus, priežiūros institucija turi teisę imtis visų
+reikalingų poveikio priemonių daromiems pažeidimams nutraukti. Priežiūros
 institucija praneša finansų maklerio įmonės priežiūros institucijai apie
 priemones, kurių buvo imtasi.
 5. Jeigu,
 nepaisydama priežiūros institucijos pritaikytų poveikio priemonių, finansų
-maklerio įmonė toliau pažeidinėja Lietuvos Respublikos teisės aktų reikalavimus,
-priežiūros institucija turi teisę, prieš tai pranešusi finansų maklerio įmonės
-priežiūros institucijai, imtis visų reikalingų priemonių investuotojų
-interesams apsaugoti ir sklandžiam rinkų veikimui užtikrinti. Apie priemones,
-kurių buvo imtasi, priežiūros institucija nedelsdama praneša Europos Komisijai
-ir Europos vertybinių popierių ir rinkų institucijai. Priežiūros institucija
-taip pat gali perduoti šį klausimą Europos vertybinių popierių ir rinkų
-institucijai, kuri gali imtis veiksmų pagal Reglamentu (ES) Nr. 1095/2010
-jai suteiktus įgaliojimus.
+maklerio įmonė toliau pažeidinėja Lietuvos Respublikos teisės aktų
+reikalavimus, priežiūros institucija turi teisę, prieš tai pranešusi finansų
+maklerio įmonės priežiūros institucijai, imtis visų reikalingų priemonių
+investuotojų interesams apsaugoti ir sklandžiam rinkų veikimui užtikrinti. Apie
+priemones, kurių buvo imtasi, priežiūros institucija nedelsdama praneša Europos
+Komisijai ir Europos vertybinių popierių ir rinkų institucijai. Priežiūros
+institucija taip pat gali perduoti šį klausimą Europos vertybinių popierių ir
+rinkų institucijai, kuri gali imtis veiksmų pagal Reglamentu (ES)
+Nr. 1095/2010 jai suteiktus įgaliojimus.
 6. Jeigu
 priežiūros institucija turi pagrindą įtarti, kad šiame įstatyme nustatytus
 reikalavimus pažeidžia kitoje valstybėje narėje veikiančią reguliuojamą rinką
@@ -3937,9 +3940,9 @@ siekiama sudaryti galimybę Lietuvos Respublikoje įsteigtiems subjektams tapti
 tos reguliuojamos rinkos ar daugiašalės prekybos sistemos nariais arba
 palengvinti prekybą joje. Apie priemones, kurių buvo imtasi, priežiūros
 institucija nedelsdama praneša Europos Komisijai ir Europos vertybinių popierių
-ir rinkų institucijai. Priežiūros institucija taip pat gali perduoti šį klausimą
-Europos vertybinių popierių ir rinkų institucijai, kuri gali imtis veiksmų
-pagal Reglamentu (ES) Nr. 1095/2010 jai suteiktus įgaliojimus.
+ir rinkų institucijai. Priežiūros institucija taip pat gali perduoti šį
+klausimą Europos vertybinių popierių ir rinkų institucijai, kuri gali imtis
+veiksmų pagal Reglamentu (ES) Nr. 1095/2010 jai suteiktus įgaliojimus.
 7. Visos
 poveikio priemonės, kurių priežiūros institucija gali imtis šiame straipsnyje
 nurodytais atvejais, turi būti pagrįstos ir motyvuotos, o apie pritaikytas
@@ -3955,9 +3958,9 @@ trečiosiose šalyse priežiūra
 1. Priežiūros institucija prižiūri, kaip trečiojoje šalyje
 investicines paslaugas teikiančios Lietuvos Respublikos finansų maklerio įmonės
 laikosi riziką ribojančių reikalavimų. Jeigu trečiosios šalies priežiūros
-institucija praneša apie finansų maklerio įmonės padarytus pažeidimus, priežiūros
-institucija turi taikyti poveikio priemones ir apie tai pranešti trečiosios
-šalies priežiūros institucijai.
+institucija praneša apie finansų maklerio įmonės padarytus pažeidimus,
+priežiūros institucija turi taikyti poveikio priemones ir apie tai pranešti
+trečiosios šalies priežiūros institucijai.
 2. Priežiūros institucija turi teisę paprašyti, kad
 trečiosios šalies priežiūros institucija atliktų finansų maklerio įmonės
 filialo veiklos patikrinimą, arba pati surengti patikrinimą apie tai iš anksto
@@ -3979,13 +3982,13 @@ Asmenys, pažeidę
 1) vykdyti
 priežiūros institucijos nurodymus nutraukti veiksmus, atkurti ankstesnę padėtį,
 atlikti kitus įpareigojimus;
-2) atlyginti
-padarytą žalą;
+2) atlyginti padarytą
+žalą;
 3) vykdyti šiame
 įstatyme nustatytas priežiūros institucijos paskirtas sankcijas.
 
 93
-straipsnis. Piniginės baudos už šio įstatymo pažeidimus
+straipsnis. Piniginės baudos
 1. Priežiūros
 institucija turi teisę skirti pinigines baudas:
 1) juridiniams asmenims, teikiantiems investicines
@@ -4023,20 +4026,26 @@ arba trukdantiems priežiūros institucijai ar jos įgaliotiems asmenims atlikti
 tyrimus ar patikrinimus, – iki 100 tūkstančių litų;
 11)
 juridiniams asmenims, nesilaikantiems Reglamento (EB) Nr. 1060/2009
-4 straipsnio 1 dalyje nustatytų reikalavimų, – iki 200 tūkstančių litų.
+4 straipsnio 1 dalyje nustatytų reikalavimų, – iki 200 tūkstančių litų;
+12) juridiniams
+asmenims, nesilaikantiems Reglamento (ES) Nr. 648/2012 4, 5, 7–11 straipsniuose nustatytų
+reikalavimų, – iki 200 tūkstančių litų.
 2.
-Jeigu dėl šio straipsnio 1 dalies 1–8 punktuose išvardytų pažeidimų buvo
-neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta nuostolių ar
-padaryta žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar
-žalos dydis viršijo minėtuose punktuose nurodytų baudų dydžius, priežiūros
-institucija turi teisę skirti baudą iki dvigubo neteisėtai gautų pajamų,
-kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
-3. Šio
-straipsnio 1 dalyje nustatytų sankcijų taikymas juridiniams asmenims
-neatleidžia jų vadovų ar darbuotojų nuo įstatymų nustatytos civilinės,
-administracinės ir baudžiamosios atsakomybės, taip pat neužkerta kelio
-priežiūros institucijai svarstyti klausimą dėl jos išduotų licencijų galiojimo
-sustabdymo ar panaikinimo.
+Jeigu dėl šio straipsnio 1 dalies 1–8 ir 12 punktuose išvardytų
+pažeidimų buvo neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta
+nuostolių ar padaryta žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų
+nuostolių ar žalos dydis viršijo minėtuose punktuose nurodytų baudų dydžius,
+priežiūros institucija turi teisę skirti baudą iki dvigubo neteisėtai gautų
+pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
+3. Šio straipsnio
+1 dalyje nustatytų sankcijų taikymas juridiniams asmenims neatleidžia jų vadovų
+ar darbuotojų nuo įstatymų nustatytos civilinės, administracinės ir
+baudžiamosios atsakomybės, taip pat neužkerta kelio priežiūros institucijai
+svarstyti klausimą dėl jos išduotų licencijų galiojimo sustabdymo ar
+panaikinimo.
+Straipsnio
+pakeitimai:
+[Nr. XII-339](../../pakeitimai/2013/XII-339.md), 2013-05-28, Žin., 2013, Nr. 62-3054 (2013-06-12)
 
 94
 straipsnis. Poveikio priemonių skyrimo tvarka
@@ -4044,17 +4053,17 @@ straipsnis. Poveikio priemonių skyrimo tvarka
 spręsdama šio įstatymo nustatytų poveikio priemonių skyrimo klausimą,
 priežiūros institucija nustato ne trumpesnį kaip 5 dienų terminą paaiškinimams
 pateikti ir apie tai praneša juridiniam asmeniui, dėl kurio veiksmų atliekamas
-tyrimas. Jeigu per nurodytą laiką paaiškinimų negaunama, laikoma, kad juos
-pateikti atsisakyta.
+tyrimas. Jeigu per nurodytą laiką paaiškinimų negaunama, laikoma, kad juos pateikti
+atsisakyta.
 2. Apie posėdžio, kuriame bus svarstomas poveikio priemonės
 skyrimo klausimas, datą ir laiką priežiūros institucija registruotu laišku
 praneša asmeniui, dėl kurio veiksmų atliekamas tyrimas. Jo atstovai ir
 advokatai turi teisę dalyvauti nagrinėjant šį klausimą posėdyje. Asmens, dėl
-kurio veiksmų atliekamas tyrimas, atstovo neatvykimas netrukdo svarstyti poveikio
-priemonės skyrimo klausimo, jeigu asmeniui apie svarstymą buvo pranešta.
-3. Asmens atstovai turi teisę susipažinti su pažeidimą
-įrodančia medžiaga, duoti paaiškinimus, pateikti įrodymus, naudotis advokato
-paslaugomis.
+kurio veiksmų atliekamas tyrimas, atstovo neatvykimas netrukdo svarstyti
+poveikio priemonės skyrimo klausimo, jeigu asmeniui apie svarstymą buvo
+pranešta.
+3. Asmens atstovai turi teisę susipažinti su pažeidimą įrodančia
+medžiaga, duoti paaiškinimus, pateikti įrodymus, naudotis advokato paslaugomis.
 4. Išnagrinėjusi
 visą turimą medžiagą, susijusią su įtariamu pažeidimu, priežiūros institucija
 turi teisę:
@@ -4100,8 +4109,8 @@ Priežiūros
 institucija, svarstydama šiame įstatyme nustatytų poveikio priemonių skyrimo
 klausimą, atsižvelgdama į šio įstatymo 94 straipsnio 5, 6 dalyse nurodytas
 aplinkybes ir kai nėra 94 straipsnio 7 dalyje nurodytų aplinkybių,
-vadovaudamasi teisingumo ir protingumo kriterijais, gali neskirti poveikio
-priemonės, jeigu tenkinami visi šie reikalavimai:
+vadovaudamasi teisingumo ir protingumo kriterijais, gali neskirti poveikio priemonės,
+jeigu tenkinami visi šie reikalavimai:
 1)
 juridinis asmuo įrodo, kad dėjo visas įmanomas pastangas, kad išvengtų
 pažeidimo;
@@ -4121,8 +4130,7 @@ sprendimo, kuriuo atmestas skundas, įsiteisėjimo dienos. Jeigu bauda nebuvo
 savanoriškai sumokėta, priežiūros institucijos sprendimas skirti baudą vykdomas
 Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
 
-VII
-SKYRIUS
+VII SKYRIUS
 BAIGIAMOSIOS
 NUOSTATOS
 
@@ -4132,8 +4140,8 @@ straipsnis. Baigiamosios nuostatos
 maklerio įmonė, kuri turi iki 2007 m. vasario 8 d. priežiūros
 institucijos išduotą finansų maklerio įmonės licenciją ir atitinka šio įstatymo
 9–13 straipsniuose ir 16 straipsnyje nustatytus reikalavimus, turi teisę teikti
-investicines paslaugas ir naudojasi kitomis šiame įstatyme nustatytomis teisėmis.
-
+investicines paslaugas ir naudojasi kitomis šiame įstatyme nustatytomis
+teisėmis.
 2. Finansų
 maklerio įmonei, kuri turi iki 2007 m. vasario 8 d. priežiūros
 institucijos išduotą finansų maklerio įmonės licenciją, bet neatitinka šio
@@ -4163,20 +4171,20 @@ procedūros.
 
 98
 straipsnis. Įstatymo nuostatų taikymas
-Šio įstatymo
-nuostatos, nustatančios naujus reikalavimus investicines paslaugas teikiantiems
-asmenims ir (arba) reguliuojamoms rinkoms ir jų operatoriams, kurie nebuvo
-nustatyti galiojusiame Vertybinių popierių rinkos įstatyme, taikomos nuo 2007
-m. lapkričio 1 d. Nuo 2007 m. vasario 8 d. nuorodos į Vertybinių
-popierių rinkos įstatymą, atsižvelgiant į šio įstatymo reglamentuojamą sritį, laikomos
+Šio įstatymo nuostatos,
+nustatančios naujus reikalavimus investicines paslaugas teikiantiems asmenims
+ir (arba) reguliuojamoms rinkoms ir jų operatoriams, kurie nebuvo nustatyti
+galiojusiame Vertybinių popierių rinkos įstatyme, taikomos nuo 2007 m.
+lapkričio 1 d. Nuo 2007 m. vasario 8 d. nuorodos į Vertybinių popierių
+rinkos įstatymą, atsižvelgiant į šio įstatymo reglamentuojamą sritį, laikomos
 nuorodomis į šį įstatymą, o nuorodos į Vertybinių popierių rinkos įstatyme
 pateiktas apibrėžtis laikomos nuorodomis į atitinkamas šiame įstatyme pateiktas
 apibrėžtis, išskyrus nuorodas į Vertybinių popierių rinkos įstatymą, kurios,
 atsižvelgiant į Vertybinių popierių įstatymo reglamentuojamą sritį, laikytinos
-nuorodomis į Vertybinių popierių įstatymą, taip pat nuorodas į Vertybinių
-popierių rinkos įstatyme pateiktas apibrėžtis, kurios, atsižvelgiant į
-Vertybinių popierių įstatymo reglamentuojamą sritį, laikytinos nuorodomis į
-Vertybinių popierių įstatymą.
+nuorodomis į Vertybinių popierių įstatymą, taip pat nuorodas į Vertybinių popierių
+rinkos įstatyme pateiktas apibrėžtis, kurios, atsižvelgiant į Vertybinių
+popierių įstatymo reglamentuojamą sritį, laikytinos nuorodomis į Vertybinių
+popierių įstatymą.
 
 Skelbiu
 šį Lietuvos Respublikos Seimo priimtą įstatymą.
@@ -4231,11 +4239,15 @@ rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl
 kredito reitingų agentūrų (OL 2009 L 302, p. 1), su paskutiniais pakeitimais,
 padarytais 2011 m. gegužės 11 d. Europos Parlamento ir Tarybos reglamentu (ES)
 Nr. 513/2011 (OL 2011 L 145, p. 30).
-Straipsnio
+8. 2012 m.
+liepos 4 d. Europos
+Parlamento ir Tarybos reglamentas (ES) Nr. 648/2012 dėl ne biržos
+išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų
+saugyklų (OL 2012 L 201, p. 1).
+Priedo
 pakeitimai:
 [Nr. XI-1881](../../pakeitimai/2011/XI-1881.md), 2011-12-22, Žin., 2011, Nr. 163-7770 (2011-12-31)
-
-________________
+[Nr. XII-339](../../pakeitimai/2013/XII-339.md), 2013-05-28, Žin., 2013, Nr. 62-3054 (2013-06-12)
 
 Pakeitimai:
 
@@ -4243,8 +4255,8 @@ Pakeitimai:
 Lietuvos
 Respublikos Seimas, Įstatymas
 Nr.
-X-1776,
-2008-11-06, Žin., 2008, Nr. 131-5026 (2008-11-15)
+X-1776, 2008-11-06,
+Žin., 2008, Nr. 131-5026 (2008-11-15)
 FINANSINIŲ
 PRIEMONIŲ RINKŲ ĮSTATYMO 70 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -4304,11 +4316,18 @@ FINANSINIŲ PRIEMONIŲ
 RINKŲ ĮSTATYMO PAKEITIMO ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2012 m.
 sausio 1 d.
+6.
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. XII-339](../../pakeitimai/2013/XII-339.md), 2013-05-28, Žin.,
+2013, Nr. 62-3054 (2013-06-12)
+FINANSINIŲ PRIEMONIŲ RINKŲ
+ĮSTATYMO 70, 71, 81, 93 STRAIPSNIŲ IR PRIEDO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 ***
 Pabaiga ***
 
-Redagavo:
-Aušrinė Trapinskienė (2012-01-16)
+Redagavo
+Aušrinė Trapinskienė (2013-06-12)
 
 ausrine.trapinskiene@lrs.lt
