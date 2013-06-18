@@ -81,7 +81,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 2) žuvų ištekliams atkurti ir saugoti – įplaukos pagal šio įstatymo 3 straipsnio 5, 6 ir 7 punktus;
 
-3) medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo priemonėms; medžioklėtvarkos projektams rengti; medžiojamųjų gyvūnų ir medžioklės moksliniams tyrimams; medžiojamųjų gyvūnų, saugomų pagal Europos Sąjungos teisės aktų reikalavimus, monitoringui; priemonėms prieš brakonieriavimą; medžioklės plėtrą skatinančioms bei medžioklės kultūrą ir tradicijas puoselėjančioms priemonėms; griežtai saugomų rūšių laukinių gyvūnų ir medžiojamųjų gyvūnų, kurių medžioklė uždrausta ištisus metus, padarytai žalai žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams kompensuoti bei šių gyvūnų daromos žalos prevencijos priemonėms – įplaukos pagal šio įstatymo 3 straipsnio 8 punktą;
+3) medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo priemonėms; medžioklėtvarkos projektams rengti; medžiojamųjų gyvūnų ir medžioklės moksliniams tyrimams; medžiojamųjų gyvūnų, saugomų pagal Europos Sąjungos teisės aktų reikalavimus, monitoringui; priemonėms prieš brakonieriavimą; medžioklės plėtrą skatinančioms bei medžioklės kultūrą ir tradicijas puoselėjančioms priemonėms; griežtai saugomų rūšių laukinių gyvūnų ir medžiojamųjų gyvūnų, kurių medžioklė uždrausta ištisus metus, padarytai žalai žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams kompensuoti bei šių gyvūnų daromos žalos prevencijos priemonėms; Lietuvos Respublikos medžioklės įstatymo 22 straipsnyje nustatytoms kompensacijoms medžioklės plotų naudotojams ir privačių žemės sklypų savininkams mokėti – įplaukos pagal 3 straipsnio 8 punktą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-373](../../pakeitimai/2013/XII-373.md), 2013-06-18, Žin., 2013, Nr. 67-3336 (2013-06-26), i. k. 1131010ISTA0XII-373
 
 4) aplinkos apsaugos, gamtos išteklių naudojimo ir jų gausinimo programoms, schemoms, planams, įstatymų ir kitų teisės aktų projektams rengti (neįskaitant įplaukų pagal šio įstatymo 3 straipsnio 11 ir 12 punktus);
 
@@ -147,3 +149,8 @@ Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 4 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1000](../../pakeitimai/2010/XI-1000.md), 2010-07-02, Žin., 2010, Nr. 84-4409 (2010-07-15), i. k. 1101010ISTA0XI-1000
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 2, 3, 4 straipsnių pakeitimo ir papildymo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-373](../../pakeitimai/2013/XII-373.md), 2013-06-18, Žin., 2013, Nr. 67-3336 (2013-06-26), i. k. 1131010ISTA0XII-373
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 4 straipsnio pakeitimo įstatymas
