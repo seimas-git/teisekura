@@ -351,7 +351,7 @@ Straipsnio punkto pakeitimai:
 
 6) Mokesčių už valstybinius gamtos išteklius įstatymo ir kitų teisės aktų nustatyta tvarka mokėti mokesčius už medžiojamųjų gyvūnų išteklių naudojimą;
 
-7) užtikrinti privačios žemės sklypo savininko teisę, numatytą šio Įstatymo 13 straipsnio 1 dalyje.
+7) užtikrinti privačios žemės sklypo savininko teisę, numatytą šio Įstatymo 13 straipsnio 1 dalyje;
 
 13 straipsnis. Žemės sklypų savininkų teisės, susijusios su medžioklės plotų vienetų sudarymu ir medžiojamųjų gyvūnų išteklių naudojimu juose
 
@@ -466,7 +466,9 @@ Fiziniai ir juridiniai asmenys, pažeidę šio Įstatymo reikalavimus, atsako ci
 
 1. Laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams šio straipsnio 3 ir 4 dalyse nurodytais atvejais atlygina medžioklės plotų naudotojai arba valstybės vardu šio straipsnio 4 dalyje nurodytos institucijos, jeigu neįrodoma, kad žala atsirado dėl nenugalimos jėgos, nukentėjusio asmens tyčios ir kitų Civilinio kodekso 6.253 straipsnyje nurodytų veiksmų.
 
-2. Laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą pagal Aplinkos ir Žemės ūkio ministerijų patvirtintą Medžiojamųjų gyvūnų padarytos žalos žemės ūkio pasėliams ir miškui apskaičiavimo metodiką apskaičiuoja atitinkamos savivaldybės mero sudaryta nuostolių skaičiavimo komisija.
+2. Laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą pagal Aplinkos ir Žemės ūkio ministerijų patvirtintą Medžiojamųjų gyvūnų padarytos žalos žemės ūkio pasėliams, ūkiniams gyvūnams ir miškui apskaičiavimo metodiką apskaičiuoja atitinkamos savivaldybės administracijos direktoriaus sudaryta nuostolių skaičiavimo komisija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
 
 3. Laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams dėl žemės ūkio pasėlių, miško ir hidrotechnikos įrenginių pakenkimo atlygina medžioklės plotų naudotojas šiais atvejais, kai:
 
@@ -474,9 +476,10 @@ Fiziniai ir juridiniai asmenys, pažeidę šio Įstatymo reikalavimus, atsako ci
 
 2) kanopiniai žvėrys ar bebrai padaro žalos miškui, jeigu juos medžioti nėra uždrausta ištisus metus ir jeigu pagal Aplinkos ir Žemės ūkio ministerijų patvirtintą Medžiojamųjų gyvūnų padarytos žalos žemės ūkio pasėliams ir miškui apskaičiavimo metodiką apskaičiuota stipriai pažeistų bei žuvusių tikslinės rūšies medelių jaunuolynuose dalis viršija 20 procentų arba vyresnio amžiaus medynuose stipriai pažeistų perspektyvių tikslinės rūšies medžių dalis viršija 10 procentų ir jeigu neįvykdomi žvėrių, kurių sumedžiojimas yra limituojamas, sumedžiojimo limitai.
 
-4. Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka valstybės vardu šiuose teisės aktuose nurodytos institucijos atlygina laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams, kai pakenkdami žemės ūkio pasėliams, miškui ir hidrotechnikos įrenginiams ją padarė medžiojamieji gyvūnai, kuriuos medžioti yra uždrausta ištisus metus.
+4. Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka valstybės vardu šiuose teisės aktuose nurodytos institucijos atlygina laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams, kai pakenkdami žemės ūkio pasėliams, miškui ir hidrotechnikos įrenginiams ją padarė medžiojamieji gyvūnai, kuriuos medžioti yra uždrausta ištisus metus, arba kai žalą ūkiniams gyvūnams padarė vilkai.
 Straipsnio dalies pakeitimai:
 [Nr. IX-1612](../../pakeitimai/2003/IX-1612.md), 2003-06-10, Žin., 2003, Nr. 61-2765 (2003-06-27), i. k. 1031010ISTA0IX-1612
+[Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
 
 5. Žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkai, valdytojai ir naudotojai apie laisvėje gyvenančių medžiojamųjų gyvūnų padarytą žalą nedelsdami privalo pranešti atitinkamai seniūnijai, ne vėliau kaip per 3 darbo dienas nuo žalos pastebėjimo išsiųsdami rašytinį prašymą dėl žalos įvertinimo ir atlyginimo. Seniūnijos seniūnas, gavęs pranešimą apie padarytą žalą, privalo tą pačią dieną pranešti medžioklės plotų naudotojui ir per 7 dienas organizuoti žalos įvertinimą, išskyrus atvejus, kai dėl žalos pobūdžio jos dydį įmanoma nustatyti tik praėjus daugiau negu 7 dienoms.
 
@@ -577,3 +580,8 @@ Lietuvos Respublikos medžioklės įstatymo 4 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 Lietuvos Respublikos medžioklės įstatymo 5, 8, 14, 15, 16 straipsnių pakeitimo ir papildymo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
+Lietuvos Respublikos medžioklės įstatymo 7, 8, 9, 11, 12, 13, 14, 18, 22 straipsnių pakeitimo ir papildymo įstatymas
