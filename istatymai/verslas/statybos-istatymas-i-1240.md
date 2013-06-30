@@ -34,24 +34,28 @@ statinių naudojimo ir priežiūros, nugriovimo ir visos šios veiklos priežiū
 tvarką, statybos dalyvių, viešojo administravimo subjektų, statinių savininkų
 (ar naudotojų) ir kitų juridinių ir fizinių asmenų veiklos šioje srityje
 principus ir atsakomybę.
-2. Šis Įstatymas
-netaikomas nustatant:
-1)
-žemės gelmių naudojimo (kaip apibrėžta Žemės gelmių įstatyme) paskirties
-statinių reikalavimus, išskyrus nustatytus šio Įstatymo 4 straipsnio 1 dalyje;
+2. Šis Įstatymas netaikomas nustatant:
+1) žemės gelmių naudojimo (kaip apibrėžta Žemės gelmių
+įstatyme) paskirties statinių reikalavimus, išskyrus esminius statinių reikalavimus,
+nustatytus 2011 m. kovo 9 d. Europos Parlamento ir Tarybos reglamente (ES)
+Nr. 305/2011, kuriuo nustatomos suderintos statybos produktų rinkodaros sąlygos
+ir panaikinama Tarybos direktyva 89/106/EEB (OL 2011 L 88, p. 5–43) (toliau –
+Reglamentas (ES) Nr. 305/2011);
 2) nekilnojamojo kultūros paveldo tyrimų ir kultūros
-paveldo statinių tvarkomųjų paveldosaugos darbų bei su jais susijusių procedūrų
+paveldo statinių tvarkomųjų paveldosaugos darbų ir su jais susijusių procedūrų
 reikalavimus, kuriuos nustato Nekilnojamojo kultūros paveldo apsaugos
-įstatymas, išskyrus reikalavimus, nustatytus šio Įstatymo 4 straipsnio 1 dalyje
-ir 13 straipsnio 1 dalyje;
-3)
-naudojamame statinyje vykdomos ūkinės komercinės ar kitos veiklos reikalavimus.
+įstatymas, išskyrus Reglamente (ES) Nr. 305/2011 nustatytus esminius
+statinių reikalavimus ir šio Įstatymo 13 straipsnio 1 dalyje nustatytus
+reikalavimus;
+3) naudojamame statinyje vykdomos
+ūkinės komercinės ar kitos veiklos reikalavimus.
 3. Šio Įstatymo
 normos santykiams, susijusiems su naujos branduolinės (atominės) elektrinės
 projektu ir su juo susijusiais klausimais, taikomos tiek, kiek jų
 nereglamentuoja Branduolinės (atominės) elektrinės įstatymas.
-4. Įstatymas yra
-suderintas su šio Įstatymo priede nurodytais Europos Sąjungos teisės aktais.
+4.
+Įstatymas yra suderintas su šio Įstatymo 2 priede nurodytais Europos Sąjungos
+teisės aktais.
 Straipsnio
 pakeitimai:
 [Nr. IX-1780](../../pakeitimai/2003/IX-1780.md), 2003-10-16, Žin., 2003, Nr. 104-4649 (2003-11-05)
@@ -60,6 +64,7 @@ pakeitimai:
 Žin., 2006, Nr. 116-4402 (2006-10-31)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
 [Nr. XI-2118](../../pakeitimai/2012/XI-2118.md), 2012-06-26, Žin., 2012, Nr. 76-3942 (2012-06-30)(papildyta nauja 3 dalimi)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 2
 straipsnis. Pagrindinės šio Įstatymo sąvokos
@@ -101,20 +106,20 @@ techninius parametrus nustato normatyviniai statybos techniniai dokumentai.
 7. Pastatas – apdengtas stogu statinys, kurio didžiausią
 dalį sudaro patalpos.
 8. Viešojo
-naudojimo pastatas – viešbutis ar kitas trumpalaikio apgyvendinimo
-pastatas; įstaigos pastatas; didmeninės ir mažmeninės prekybos pastatas; oro
-uosto, geležinkelio, autobusų keleivių stoties pastatas; pramoginių renginių
-pastatas; švietimo ar gydymo ir slaugos įstaigos pastatas; maldos namų ir
-kitokios religinės veiklos pastatas.
+naudojimo pastatas – viešbutis ar kitas trumpalaikio apgyvendinimo pastatas;
+įstaigos pastatas; didmeninės ir mažmeninės prekybos pastatas; oro uosto,
+geležinkelio, autobusų keleivių stoties pastatas; pramoginių renginių pastatas;
+švietimo ar gydymo ir slaugos įstaigos pastatas; maldos namų ir kitokios
+religinės veiklos pastatas.
 9.
 Inžineriniai statiniai – susisiekimo komunikacijos, inžineriniai
 tinklai, kanalai, taip pat visi kiti statiniai, kurie nėra pastatai.
-10.
-Inžineriniai tinklai – statinio statybos sklype (išskyrus statinio vidų)
-ir už jo ribų nutiesti komunaliniai ar vietiniai vandentiekio, nuotėkų
-šalinimo, šilumos, dujų, naftos ar kito kuro, technologiniai vamzdynai,
-elektros perdavimo, energijos bei nuotolinio ryšio (telekomunikacijų) linijos
-su jų maitinimo šaltiniais ir įrenginiais.
+10. Inžineriniai
+tinklai – statinio statybos sklype (išskyrus statinio vidų) ir už jo ribų
+nutiesti komunaliniai ar vietiniai vandentiekio, nuotekų šalinimo, šilumos,
+dujų, naftos ar kito kuro, technologiniai vamzdynai, elektros perdavimo,
+energijos bei elektroninių ryšių tinklai su jų maitinimo šaltiniais ir
+įrenginiais.
 11.
 Susisiekimo komunikacijos – visų rūšių transporto (biotransporto, geležinkelio,
 automobilių, jūrų, vidaus vandenų, oro, miestų elektrinio
@@ -124,10 +129,10 @@ paveldo statinys – vertingųjų savybių turintys pastatas, jo dalis,
 inžinerinis statinys ar jo išlikusi dalis, monumentalūs nekilnojamieji dailės
 kūriniai.
 13. Statyba
-– veikla, kurios tikslas – pastatyti (sumontuoti, nutiesti) naują, rekonstruoti,
-remontuoti ar griauti esamą statinį. Ši sąvoka taip pat apima kultūros paveldo
-statinių tvarkomuosius statybos darbus ar statinių statybą kultūros paveldo
-objektų teritorijose.
+– veikla, kurios tikslas – pastatyti (sumontuoti, nutiesti) naują,
+rekonstruoti, remontuoti ar griauti esamą statinį. Ši sąvoka taip pat apima
+kultūros paveldo statinių tvarkomuosius statybos darbus ar statinių statybą
+kultūros paveldo objektų teritorijose.
 14.
 Statinio statybos valdymas – statinio statybos organizavimo būdas, kai
 statybą ir su ja susijusių kitų statybos techninės veiklos pagrindinių sričių
@@ -139,8 +144,8 @@ Statybos darbai – visi darbai, atliekami statant arba griaunant statinį
 (žemės kasimo, mūrijimo, betonavimo, montavimo, pamatų ir stogų įrengimo,
 stalių, apdailos, įrenginių paleidimo ir derinimo). Statybos darbai skirstomi į
 bendruosius (žemės darbai, statybinių konstrukcijų statybos ir montavimo
-darbai) ir specialiuosius (kiti statybos darbai). Specialiųjų darbų
-rūšys nustatomos normatyviniuose statybos techniniuose dokumentuose.
+darbai) ir specialiuosius (kiti statybos darbai). Specialiųjų darbų rūšys
+nustatomos normatyviniuose statybos techniniuose dokumentuose.
 16.
 Statyba
 ūkio būdu
@@ -154,8 +159,8 @@ statinio statyba – statybos rūšis, kurios tikslas – statinių neužimtame
 sunaikintą, nugriautą statinį.
 18. Statinio
 rekonstravimas – statybos rūšis, kurios tikslas – perstatyti statinį
-(pakeisti statinio laikančiąsias konstrukcijas, pakeičiant statinio išorės matmenis
-– ilgį, plotį, aukštį ir pan.).
+(pakeisti statinio laikančiąsias konstrukcijas, pakeičiant statinio išorės
+matmenis – ilgį, plotį, aukštį ir pan.).
 19. Statinio
 remontas – statinio kapitalinis ar paprastasis remontas.
 20. Statinio
@@ -239,13 +244,14 @@ atvejais nurodomi pagrindiniai šio statinio techniniai ir ekonominiai
 rodikliai, aplinkos ir kraštovaizdžio reikalavimai.
 35.
 Statinio projekto ekspertizė – įvertinimas, kaip statinio projekte
-įgyvendinti šio Įstatymo 4 straipsnio 1 dalyje nurodyti esminiai statinio
+yra įgyvendinti Reglamente (ES) Nr. 305/2011 nustatyti esminiai statinių
 reikalavimai, taip pat kitų įstatymų ir teisės aktų, normatyvinių statybos
-techninių dokumentų bei privalomųjų statinio projekto rengimo dokumentų reikalavimai.
+techninių dokumentų ir privalomųjų statinio projekto rengimo dokumentų
+reikalavimai.
 36.
 Statinio ekspertizė – esamo ar statomo statinio techninės būklės
-įvertinimas turint tikslą nustatyti, ar statinys atitinka šio Įstatymo 4
-straipsnio 1 dalyje nurodytus esminius statinio reikalavimus.
+įvertinimas turint tikslą nustatyti, ar statinys atitinka Reglamente
+(ES) Nr. 305/2011 nustatytus esminius statinių reikalavimus.
 37.
 Statinio projekto vykdymo priežiūra – statytojo (užsakovo) organizuota
 projektuotojo atliekama statybos priežiūra, kurios tikslas – kontroliuoti, kad
@@ -278,11 +284,11 @@ projektuotojas – fizinis asmuo, juridinis asmuo, kita užsienio
 organizacija, turintys šio įstatymo nustatytą teisę užsiimti statinio
 projektavimu.
 44. Statinio
-projekto vadovas – architektas ar statybos inžinierius, kuris,
-atstovaudamas statytojo interesams, normatyvinių statybos techninių dokumentų
-nustatyta tvarka organizuoja statinio projekto rengimą, koordinuoja statinio
-projekto dalių sprendinius bei statinio projekto dalių vadovų veiklą, prižiūri
-ir atsako, kad statinio projekte būtų įgyvendinti įstatymų, kitų teisės aktų,
+projekto vadovas – architektas ar statybos inžinierius, kuris, atstovaudamas
+statytojo interesams, normatyvinių statybos techninių dokumentų nustatyta
+tvarka organizuoja statinio projekto rengimą, koordinuoja statinio projekto
+dalių sprendinius bei statinio projekto dalių vadovų veiklą, prižiūri ir
+atsako, kad statinio projekte būtų įgyvendinti įstatymų, kitų teisės aktų,
 normatyvinių statybos techninių dokumentų ir normatyvinių statinio saugos ir
 paskirties dokumentų, privalomųjų statinio projekto rengimo dokumentų
 reikalavimai.
@@ -303,10 +309,10 @@ vadovas arba vienas rengia statinio projekto dalį, vadovaujamas kito šios
 projekto dalies vadovo. Statinio projekto dalies rengėju gali būti ir fizinių
 asmenų grupė, sudaryta iš architektų ir statybos inžinierių.
 48. Statinio
-projekto valdytojas – fizinis asmuo, juridinis asmuo, kita užsienio
-organizacija, veikiantis (veikianti) kaip įgaliotojo – statytojo (užsakovo)
-įgaliotinis, valdantis statinio projektavimą, organizuojantis statinio projektavimo
-ir su juo susijusių kitų statybos techninės veiklos pagrindinių sričių darbus,
+projekto valdytojas – fizinis asmuo, juridinis asmuo, kita užsienio organizacija,
+veikiantis (veikianti) kaip įgaliotojo – statytojo (užsakovo) įgaliotinis,
+valdantis statinio projektavimą, organizuojantis statinio projektavimo ir su
+juo susijusių kitų statybos techninės veiklos pagrindinių sričių darbus,
 kuriuos atlieka jo pasamdytas šią teisę turintis fizinis asmuo, juridinis
 asmuo, kita užsienio organizacija.
 49. Statinio
@@ -324,10 +330,10 @@ atitiktį statinio projektui ir statinio normatyvinę kokybę.
 51. Statinio
 statybos techninis prižiūrėtojas – architektas ar statybos inžinierius,
 kuris, atstovaudamas statytojui (užsakovui), vadovauja konkretaus statinio
-statybos techninei priežiūrai, atlieka statinio statybos (bendrųjų statybos
-darbų) bendrosios techninės priežiūros vadovo funkcijas, koordinuoja
-specialiąją statinio statybos priežiūrą, jos vadovų veiklą ir pagal kompetenciją
-atsako už pastatyto statinio normatyvinę kokybę.
+statybos techninei priežiūrai, atlieka statinio statybos (bendrųjų statybos darbų)
+bendrosios techninės priežiūros vadovo funkcijas, koordinuoja specialiąją
+statinio statybos priežiūrą, jos vadovų veiklą ir pagal kompetenciją atsako už
+pastatyto statinio normatyvinę kokybę.
 52. Statinio
 statybos valdytojas – fizinis asmuo, juridinis asmuo, kita užsienio
 organizacija, veikiantys kaip įgaliotojo – statytojo (užsakovo) įgaliotinis,
@@ -335,79 +341,76 @@ valdantis statinio statybą, organizuojantis statinio statybos ir su ja
 susijusių kitų statybos techninės veiklos pagrindinių sričių darbus, kuriuos
 atlieka jo pasamdytas šią teisę turintis fizinis asmuo, juridinis asmuo, kita
 užsienio organizacija.
-53. Tiekėjas
-– fizinis asmuo, juridinis asmuo, kita užsienio organizacija, kuris (kuri) yra
-statybos produktų gamintojas (jo atstovas), platintojas, importuotojas,
-paslaugų organizatorius ir pan.
+53. (neteko
+galios). [Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 54. Normatyvinis
 statybos techninis dokumentas – dokumentas, kuris nustato statinio
 projektavimo, statybos, statybos užbaigimo, statinio naudojimo, priežiūros ir
 nugriovimo reikalavimus, taisykles, bendruosius principus ir charakteristikas.
 Tai statybos techniniai reglamentai, statybos bei statinių naudojimo ir
-priežiūros taisyklės, standartai, techniniai liudijimai, metodiniai nurodymai,
+priežiūros taisyklės, standartai, techniniai įvertinimai, metodiniai nurodymai,
 rekomendacijos.
-55.
-Normatyviniai statinio saugos ir paskirties dokumentai – dokumentai,
-kurie kitų įstatymų ar teisės aktų pagrindu nustato statinio apsaugos ir
-saugos, žmonių, kurie juo naudojasi, apsaugos ir saugos, statinio aplinkos
-apsaugos ir saugos reikalavimus pagal šio Įstatymo 6 straipsnio 1 dalyje
-nurodytas sritis, atsižvelgiant į statinio paskirtį (statinio tipą) ir jame
-planuojamą veiklą. Šie dokumentai taip pat nustato statinio paskirties
-reikalavimus: statinio matmenų (priklausančių nuo statinio paskirties)
-apskaičiavimo, funkcinių ryšių tarp statinio dalių (patalpų) ir statinių,
-technologinių ir energetikos įrenginių, technologinių inžinerinių sistemų,
-technologijos ir energetikos procesų patikimumo, efektyvumo ir saugos;
-inžineriniais tinklais tiekiamų ir statinio inžinerinėse sistemose naudojamų
-vandens, nuotėkų, energijos nešiklių ir pan.; žemės ūkio melioracijos sistemų
-reguliuojamo dirvožemio drėgmės režimo ir agrotechnikos.
+55. Normatyviniai
+statinio saugos ir paskirties dokumentai – dokumentai, kurie kitų įstatymų
+ar teisės aktų pagrindu nustato statinio apsaugos ir saugos, žmonių, kurie juo
+naudojasi, apsaugos ir saugos, statinio aplinkos apsaugos ir saugos
+reikalavimus pagal šio Įstatymo 6 straipsnio 1 dalyje nurodytas sritis,
+atsižvelgiant į statinio paskirtį (statinio tipą) ir jame planuojamą veiklą.
+Šie dokumentai taip pat nustato statinio paskirties reikalavimus: statinio
+matmenų (priklausančių nuo statinio paskirties) apskaičiavimo, funkcinių ryšių
+tarp statinio dalių (patalpų) ir statinių, technologinių ir energetikos
+įrenginių, technologinių inžinerinių sistemų, technologijos ir energetikos
+procesų patikimumo, efektyvumo ir saugos; inžineriniais tinklais tiekiamų ir
+statinio inžinerinėse sistemose naudojamų vandens, nuotekų, energijos nešiklių
+ir pan.; žemės ūkio melioracijos sistemų reguliuojamo dirvožemio drėgmės režimo
+ir agrotechnikos.
 56.
 Statinio saugos ir paskirties reikalavimų valstybinės priežiūros
 institucijos – valstybės institucijos, turinčios valdymo įgaliojimus ir
 vykdančios įstatymų ar Vyriausybės nutarimų nustatytą tam tikros srities veiklą
-ar atliekančios statybos darbų, kurie yra susiję su statinio saugos ir paskirties
-reikalavimais, valstybinę priežiūrą.
-57.
-CE – ženklas, patvirtinantis, kad statybos produktas atitinka
-galiojančių Europos Sąjungos teisės aktų nustatytus reikalavimus.
-58.
-Statybos produktas – pagamintas produktas, numatomas ilgam laikui
-įkonstruoti, įmontuoti, įdėti ar instaliuoti į pastatą ar inžinerinį statinį.
-59.
-Techninis liudijimas – bet kuris dokumentas, patvirtinantis statybos
-produkto tinkamumo naudoti techninį įvertinimą pagal statinio, kuriame numatoma
-šį produktą naudoti, esminius reikalavimus ir nustatantis techninius statybos
-produkto reikalavimus.
-60.
-Techninė specifikacija – dokumentas (dokumento dalis), kuriame pateiktus
+ar atliekančios statybos darbų, kurie yra susiję su statinio saugos ir
+paskirties reikalavimais, valstybinę priežiūrą.
+57. Ženklas
+„CE“ – kaip apibrėžta 2008 m. liepos 9
+d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 765/2008, nustatančiame su
+gaminių prekyba susijusius akreditavimo ir rinkos priežiūros reikalavimus ir
+panaikinančiame Reglamentą (EEB) Nr. 339/93 (OL 2008 L 218, p. 30).
+58. Statybos
+produktas – kaip apibrėžta Reglamente (ES)
+Nr. 305/2011.
+59. Techninis įvertinimas – techninio vertinimo
+įstaigos parengtas ir išduotas statybos produkto eksploatacinių savybių
+vertinimo, atsižvelgiant į jo esmines charakteristikas, dokumentas.
+60. Techninė
+specifikacija – dokumentas (dokumento atskira dalis), kuriame pateiktus
 techninius reikalavimus turi atitikti apibūdinamas produktas, procesas ar
-paslauga. Statybos produktų techninės specifikacijos yra standartai ir
-techniniai liudijimai.
-61.
-Statinio inžinerinės sistemos – statinio patalpų inžinerinės sistemos
-(jų dalys, stovai), skirtos statinio naudojimo ir priežiūros tikslams,
-statinyje gyvenančių, dirbančių ar jį kitaip naudojančių žmonių poreikiams
-tenkinti: vandentiekio, nuotėkų šalinimo, šildymo, vėdinimo, oro
-kondicionavimo, dujų, elektros, nuotolinio ryšio (telekomunikacijų), gaisrinės
-saugos ir gaisro aptikimo, pranešimo apie jį bei gesinimo, šiukšlių šalinimo,
-žmonėms vežti skirtų liftų ir kitos sistemos bei jų reguliavimo, valdymo,
-automatizavimo ir signalizacijos sistemos.
+paslauga. Statybos produktų techninės specifikacijos yra standartai, Europos
+vertinimo dokumentai ir nacionaliniai techniniai įvertinimai.
+61. Statinio inžinerinės sistemos
+– statinio patalpų inžinerinės sistemos (jų dalys, stovai), skirtos
+statinio naudojimo ir priežiūros tikslams, statinyje gyvenančių, dirbančių ar
+jį kitaip naudojančių žmonių poreikiams tenkinti: vandentiekio, nuotekų
+šalinimo, šildymo, vėdinimo, oro kondicionavimo, dujų, elektros, elektroninių
+ryšių, gaisrinės saugos ir gaisro aptikimo, pranešimo apie jį bei gesinimo,
+šiukšlių šalinimo, žmonėms vežti skirtų liftų ir kitos sistemos bei jų
+reguliavimo, valdymo, automatizavimo ir signalizacijos sistemos.
+
 62.
 Bendrosios statinio inžinerinės sistemos – viso pastato (visų pastato
-patalpų) inžinerinės sistemos, užtikrinančios šių patalpų funkcionavimą ir tenkinančios
-jų naudotojų poreikius.
+patalpų) inžinerinės sistemos, užtikrinančios šių patalpų funkcionavimą ir
+tenkinančios jų naudotojų poreikius.
 63.
 Atskirosios statinio inžinerinės sistemos – nepriklausomos nuo kitų
 vienos ar kelių pastato patalpų inžinerinės sistemos (nesusietos su
 bendrosiomis pastato inžinerinėmis sistemomis), užtikrinančios šių patalpų
 funkcionavimą ir tenkinančios jų naudotojų poreikius.
-64.
-Technologinės inžinerinės sistemos – gamybinės paskirties sistemos
-statinyje vykstantiems technologijos procesams ir technologinių įrenginių
-normaliam darbui užtikrinti. Tai technologinėms reikmėms skirtos vandentiekio,
-nuotėkų šalinimo, šildymo, vėdinimo, oro kondicionavimo, dujų, kuro tiekimo,
-elektros, nuotolinio ryšio (telekomunikacijų) bei informacijos, gaisrinės
-saugos ir gaisro aptikimo, pranešimo apie jį bei gesinimo, dūmų, buitinių
-atliekų šalinimo, krovininių liftų bei kitos sistemos.
+64. Technologinės
+inžinerinės sistemos – gamybinės paskirties sistemos statinyje vykstantiems
+technologijos procesams ir technologinių įrenginių normaliam darbui užtikrinti.
+Tai technologinėms reikmėms skirtos vandentiekio, nuotekų šalinimo, šildymo,
+vėdinimo, oro kondicionavimo, dujų, kuro tiekimo, elektros, elektroninių ryšių
+bei informacijos, gaisrinės saugos ir gaisro aptikimo, pranešimo apie jį bei
+gesinimo, dūmų, buitinių atliekų šalinimo, krovininių liftų bei kitos sistemos.
 65.
 Komunaliniai inžineriniai tinklai – inžineriniai tinklai, skirti miesto,
 miestelio, kaimo (ar atskirų jų dalių, zonų) vartotojų poreikiams tenkinti, su
@@ -428,19 +431,18 @@ konstrukcijos, paslėptos vėliau sumontuotų kitų konstrukcijų, ar statybos
 darbai, paslėpti vėliau atliktų darbų.
 70.
 Ekonomiškai pagrįsta statinio naudojimo trukmė – laikotarpis, per kurį
-tikslinga naudoti statinį palaikant jo naudojimo savybes, atitinkančias
-esminius statinio reikalavimus, atsižvelgiant į visus tarpusavyje susijusius
-aspektus: projektavimo, statybos, naudojimo bei naudojamo statinio draudimo
-išlaidas, išlaidas naudojimo sutrikimams išvengti; statinio griūties riziką ir
-pasekmes jo naudojimo laikotarpiu; planuojamą dalinį atnaujinimą; valymo,
-techninio aptarnavimo, priežiūros bei remonto išlaidas.
+tikslinga naudoti statinį palaikant jo naudojimo savybes, atitinkančias esminius statinių reikalavimus, atsižvelgiant į visus
+tarpusavyje susijusius aspektus: projektavimo, statybos, naudojimo bei
+naudojamo statinio draudimo išlaidas, išlaidas naudojimo sutrikimams išvengti;
+statinio griūties riziką ir pasekmes jo naudojimo laikotarpiu; planuojamą
+dalinį atnaujinimą; valymo, techninio aptarnavimo, priežiūros bei remonto išlaidas.
 71. Savavališka
 statyba – statinio ar jo dalies statyba be galiojančio statybą leidžiančio
 dokumento arba turint galiojantį statybą leidžiantį dokumentą, tačiau
 pažeidžiant esminius statinio projekto sprendinius.
-72. Statinio
-naudojimas – esminių statinio reikalavimų pagrindu sukurto statinio savybių
-panaudojimas naudotojo poreikiams tenkinti.
+72.
+Statinio naudojimas – esminių statinių reikalavimų pagrindu sukurto
+statinio savybių panaudojimas naudotojo poreikiams tenkinti.
 73. Statinio
 naudotojas – statinio savininkas arba kitas fizinis
 ar juridinis asmuo, kuris naudoja statinį (jo dalį) Lietuvos Respublikos
@@ -449,10 +451,10 @@ ar juridinis asmuo, kuris naudoja statinį (jo dalį) Lietuvos Respublikos
 priežiūra – šio ir kitų įstatymų bei kitų teisės aktų nustatytų techninių,
 organizacinių ir viešojo administravimo priemonių visuma vykdant statinio
 techninę priežiūrą ir statinio naudojimo priežiūrą.
-75. Statinio
-techninė priežiūra – statinio naudotojo organizuojama šio ir kitų įstatymų
-bei kitų teisės aktų nustatytų techninių, organizacinių priemonių visuma,
-užtikrinanti šio Įstatymo 4 straipsnio 1 dalyje nustatytus statinio esminius
+75.
+Statinio techninė priežiūra – statinio naudotojo organizuojama šio ir kitų
+įstatymų bei kitų teisės aktų nustatytų techninių, organizacinių priemonių
+visuma, užtikrinanti Reglamente (ES) Nr. 305/2011 nustatytus esminius statinių
 reikalavimus per visą statinio ekonomiškai pagrįstą naudojimo trukmę.
 76. Statinio
 naudojimo priežiūra – viešojo administravimo subjekto atliekama kontrolė,
@@ -544,6 +546,45 @@ kapitaliniam remontui priskirtinus statybos darbus).
 96.
 Patalpa – sienomis ir kitomis atitvaromis apribota nustatytos paskirties
 pastato erdvė.
+97.
+Gamintojas – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
+98.
+Importuotojas – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
+99.
+Platintojas – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
+100.
+Įgaliotasis atstovas – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
+101.
+Darnioji techninė specifikacija – kaip apibrėžta Reglamente (ES)
+Nr. 305/2011.
+102.
+Tiekimas rinkai – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
+103.
+Pateikimas į rinką – kaip apibrėžta Reglamente (ES)
+Nr. 305/2011.
+104.
+Esminės charakteristikos – kaip apibrėžta Reglamente (ES)
+Nr. 305/2011.
+105.
+Darnusis standartas – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
+106.
+Europos vertinimo dokumentas – kaip apibrėžta Reglamente (ES)
+Nr. 305/2011.
+107.
+Europos techninis įvertinimas – kaip apibrėžta Reglamente (ES)
+Nr. 305/2011.
+108.
+Paskirtoji įstaiga – įstaiga, Aplinkos ministerijos įgaliota atlikti
+trečiosios šalies užduotis vertinant ir tikrinant statybos produktų
+eksploatacinių savybių pastovumą.
+109.
+Nacionalinis techninis įvertinimas – techninio vertinimo įstaigos
+Lietuvos Respublikos teisės aktų nustatyta tvarka parengtas ir išduotas
+statybos produkto eksploatacinių savybių vertinimo, atsižvelgiant į jo esmines
+charakteristikas, dokumentas.
+110.
+Statybos produkto eksploatacinės savybės – kaip apibrėžta Reglamente (ES)
+Nr. 305/2011.
 Straipsnio
 pakeitimai:
 [Nr. IX-1269](../../pakeitimai/2002/IX-1269.md), 2002-12-10, Žin., 2002, Nr. 124-5625 (2002-12-27)
@@ -558,6 +599,7 @@ pakeitimai:
 [Nr. XI-421](../../pakeitimai/2009/XI-421.md), 2009-09-22, Žin., 2009, Nr. 117-4993 (2009-10-01)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 3 straipsnis. Teisė būti statytoju ir šios teisės įgyvendinimas
 1. Teisę būti
@@ -587,60 +629,18 @@ pakeitimai:
 Žin., 2006, Nr. 116-4402 (2006-10-31)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
 
-4
-straipsnis. Esminiai statinio reikalavimai
+4 straipsnis. Esminiai statinių reikalavimai
 1.
-Statinys (jo dalis) turi būti suprojektuotas ir pastatytas iš tokių statybos
-produktų, kurių savybės per ekonomiškai pagrįstą statinio naudojimo trukmę užtikrintų
-šiuos esminius statinio reikalavimus:
-1)
-mechaninio atsparumo ir pastovumo, t. y. kad apkrovos, galinčios statinį veikti
-statybos ir naudojimo metu, nesukeltų šių pasekmių: viso statinio ar jo dalies
-griūties, didesnių deformacijų nei leistinos, žalos kitoms statinio dalims,
-įrenginiams ar sumontuotai įrangai; žalos dėl aplinkybių, kurių be didelių
-sunkumų ir išlaidų galima išvengti ar jas apriboti (sprogimas, smūgis,
-perkrova, žmonių padarytos klaidos);
-2)
-gaisrinės saugos, t. y. kad kilus gaisrui statinio laikančiosios konstrukcijos
-tam tikrą laiką galėtų išlaikyti jas veikusias ir dėl gaisro atsiradusias
-apkrovas; būtų apribota: gaisro kilimo galimybė ir ugnies bei dūmų plitimas
-statinyje, gaisro išplitimas į gretimus statinius; statinyje esantys žmonės
-galėtų saugiai išeiti iš jo ar būtų galima juos išgelbėti kitomis priemonėmis;
-veiktų žmonių įspėjimo ir gaisro gesinimo sistemos; gelbėtojai (ugniagesiai)
-galėtų saugiai dirbti;
-3)
-higienos, sveikatos ir aplinkos apsaugos, t. y. kad būtų nepažeistos statinyje
-ar prie jo esančių žmonių higienos sąlygos ir nekiltų grėsmė žmonių sveikatai
-dėl šių priežasčių: kenksmingų dujų išsiskyrimo, pavojingų kietųjų dalelių ar
-dujų atsiradimo ore, pavojingos spinduliuotės, vandens ar dirvožemio taršos,
-nuotėkų, dūmų, kietųjų ar skystųjų atliekų netinkamo šalinimo, statinių
-konstrukcijų ar statinių vidaus drėgmės;
-4)
-saugaus naudojimo, t. y. kad statinį naudojant ar prižiūrint būtų išvengta
-nelaimingų atsitikimų (paslydimo, kritimo, susidūrimo, nudegimo, sužeidimo ar
-sužalojimo elektros srove, sprogimo) rizikos;
-5)
-apsaugos nuo triukšmo, t. y. kad statinyje ar prie jo būnančių žmonių girdimas
-triukšmas nekeltų grėsmės jų sveikatai, leistų miegoti, ilsėtis bei dirbti
-normaliomis sąlygomis;
-6)
-energijos taupymo ir šilumos išsaugojimo, t. y. kad naudojamas šiluminės
-energijos kiekis, atsižvelgiant į vietovės klimato sąlygas ir gyventojų
-poreikius, nebūtų didesnis už reikiamą (t. y. apskaičiuotą pagal higienos normų
-ir pastato ar jo patalpų paskirties reikalavimus).
-2. Šio
-straipsnio 1 dalyje išvardytus esminius statinio reikalavimus (vieną, kelis ar
-visus) ir statinio techninius parametrus pagal statinių ar statybos produktų
-charakteristikų lygius ir klases nustato pagal Vyriausybės nustatytą
-kompetenciją Vyriausybės įgaliotų institucijų teisės aktai.
-
-3.
-Statinių klasifikavimas pagal jų naudojimo paskirtį ir jų gyvavimo trukmė
-(atsižvelgiant į statybos produktus, iš kurių jie pastatyti, klimato sąlygas ir
-naudojimo paskirtį) nustatomi normatyviniuose statybos techniniuose
-dokumentuose.
-[3 dalies redakcija nuo
-2012-09-01]
+Statinys (jo dalis) turi būti suprojektuotas ir pastatytas taip, kad per
+ekonomiškai pagrįstą statinio naudojimo trukmę pagal jo naudojimo paskirtį
+atitiktų Reglamente (ES) Nr. 305/2011 nustatytus esminius statinių
+reikalavimus.
+2.
+Reglamente (ES) Nr. 305/2011 nustatytus esminius statinių reikalavimus
+(vieną, kelis ar visus) išsamiai apibrėžia ir statinio techninius parametrus
+pagal statinių ar statybos produktų charakteristikų lygius ir klases nustato
+pagal Vyriausybės nustatytą kompetenciją Vyriausybės įgaliotų institucijų
+teisės aktai.
 3.
 Statinių klasifikavimą pagal jų naudojimo paskirtį, naujų
 nekilnojamojo turto kadastro objektų formavimo (kaip atskirus nekilnojamojo turto objektus suformuojant patalpas statinyje, statinius ir (ar) patalpas
@@ -650,14 +650,15 @@ Straipsnio
 pakeitimai:
 [Nr. X-1111](../../pakeitimai/2007/X-1111.md), 2007-05-03, Žin., 2007, Nr. 55-2127 (2007-05-19)
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 5
 straipsnis. Esminiai statinio architektūros reikalavimai
 Statinio
 architektūra turi būti tokia, kad:
 1)
-neprieštarautų statinio esminiams reikalavimams, išdėstytiems šio Įstatymo 4
-straipsnyje;
+neprieštarautų esminiams statinių reikalavimams, nustatytiems Reglamente (ES)
+Nr. 305/2011;
 2) statinys
 derėtų prie kraštovaizdžio;
 3)
@@ -673,6 +674,7 @@ Straipsnio
 pakeitimai:
 [Nr. IX-1924](../../pakeitimai/2003/IX-1924.md), 2003-12-18, Žin., 2003, Nr. 123-5592 (2003-12-30)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 6 straipsnis. Aplinkos,
 kraštovaizdžio, nekilnojamųjų kultūros paveldo vertybių ir kita
@@ -701,9 +703,9 @@ potencialiai pavojingų įrenginių priežiūrą;
 statinio priežiūrą.
 2.
 Normuojamus atstumus tarp statinių, tarp statinių ir sklypo ribų, atsižvelgdama
-į šio Įstatymo 4 straipsnio 1 dalies ir šio straipsnio 1 dalies reikalavimus,
-nustato Vyriausybės įgaliota institucija normatyviniuose statybos techniniuose
-dokumentuose.
+į Reglamente (ES) Nr. 305/2011 nustatytus esminius statinių ir šio
+straipsnio 1 dalies reikalavimus, nustato Vyriausybės įgaliota institucija
+normatyviniuose statybos techniniuose dokumentuose.
 3.
 Projektuojant, statant, rekonstruojant ar kapitališkai remontuojant pastatus
 (išskyrus atnaujinamus (modernizuojamus) daugiabučius namus) ir inžinerinius
@@ -742,6 +744,7 @@ pakeitimai:
 [Nr. IX-1780](../../pakeitimai/2003/IX-1780.md), 2003-10-16, Žin., 2003, Nr. 104-4649 (2003-11-05)
 [Nr. XI-421](../../pakeitimai/2009/XI-421.md), 2009-09-22, Žin., 2009, Nr. 117-4993 (2009-10-01)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 ANTRASIS SKIRSNIS
 STATYBOS
@@ -777,10 +780,15 @@ pripažintos nacionalinės standartizacijos institucijos nustatyta tvarka
 parengti ir priimti statybos srityje taikomi Lietuvos standartai, taip pat kaip
 Lietuvos standartai perimti Europos ir tarptautiniai standartai;
 4)
-techniniai liudijimai – Vyriausybės įgaliotos institucijos nustatyta tvarka
-parengti ir priimti statybos produktų tinkamumo naudoti nustatymo dokumentai.
-Jie rengiami, kai nėra parengtų atitinkamų Lietuvos ar Europos standartų arba
-kai neplanuojama šių standartų rengti;
+techniniai įvertinimai – Reglamente (ES) Nr. 305/2011 nustatytais atvejais ir
+tvarka parengti ir išduoti Europos techniniai įvertinimai arba
+Aplinkos ministerijos nustatyta tvarka parengti ir išduoti nacionaliniai
+techniniai įvertinimai. Pastarieji rengiami, kai nėra parengtų atitinkamų Lietuvos ar
+tarptautinių, Europos standartų, neplanuojama šių standartų rengti, taip pat
+kai juose numatytas vertinimo metodas yra netinkamas bent vienos esminės
+statybos produkto charakteristikos atžvilgiu arba kai atitinkamame standarte
+nenumatomas vertinimo metodas bent vienos esminės statybos produkto
+charakteristikos atžvilgiu;
 5) metodiniai nurodymai, rekomendacijos – projektavimo ir
 statybos įmonių, valstybės, mokslo, studijų ir kitų institucijų paskelbti
 savanoriškai taikomi dokumentai, kurie nurodo būdus ir metodus, kaip įgyvendinti statybos techninius
@@ -794,10 +802,10 @@ subjektams, inžinerinių tinklų ir susisiekimo komunikacijų savininkams
 veiklą reglamentuoja šis Įstatymas.
 3. Statybos
 taisyklės, statinių naudojimo ir techninės priežiūros taisyklės, Lietuvos
-standartai ir techniniai liudijimai taikomi savanoriškai, išskyrus atvejus, kai
-statybos techniniuose reglamentuose ar kituose teisės aktuose nurodoma, kad
-minėtas taisykles, standartus, liudijimus taikyti privaloma. Statybos
-taisyklės, Lietuvos standartai ir techniniai liudijimai, į kuriuos pateikiamos
+standartai ir techniniai įvertinimai taikomi savanoriškai, išskyrus atvejus,
+kai statybos techniniuose reglamentuose ar kituose teisės aktuose nurodoma, kad
+minėtas taisykles, standartus, įvertinimus taikyti privaloma. Statybos
+taisyklės, Lietuvos standartai, techniniai įvertinimai, į kuriuos pateikiamos
 nuorodos projektavimo ar rangos sutartyse, privalomi sutartį sudariusioms
 šalims.
 4.
@@ -805,25 +813,40 @@ nuorodos projektavimo ar rangos sutartyse, privalomi sutartį sudariusioms
 ir paskirties dokumentų reikalavimai, nurodyti šio Įstatymo 2 straipsnio 55 dalyje,
 išreiškiant juos techniniais parametrais arba nuorodomis į normatyvinius
 statinio saugos ir paskirties dokumentus.
-5. Normatyvinių statybos techninių dokumentų rengimo ir
-tvirtinimo tvarką (išskyrus statyboje taikomus
-Lietuvos standartus ir šio straipsnio 1 dalies 6 punkte nurodytus teisės aktus)
-nustato Vyriausybės įgaliota institucija įstatymų ir kitų teisės aktų nustatyta
-tvarka. Normatyvinius statinio saugos ir paskirties dokumentus tvirtina juos parengusi pagal
-kompetenciją valstybės
-institucija, o šio straipsnio 1 dalies 6 punkte
-nurodytus teisės aktus – pagal Vyriausybės nustatytą kompetenciją Vyriausybės įgaliota institucija, suderinusios su
-Vyriausybės įgaliota institucija, kuriai pavesta tvirtinti statybos techninius
-reglamentus. Normatyvinių statinio saugos ir paskirties dokumentų normavimo sričių
-paskirstymą tarp valstybės institucijų nustato Vyriausybė.
+5.
+Normatyvinių statybos techninių dokumentų rengimo ir tvirtinimo tvarką
+(išskyrus statyboje taikomus Lietuvos standartus, Europos techninius
+įvertinimus ir šio straipsnio 1 dalies 6 punkte nurodytus teisės aktus) nustato
+Vyriausybės įgaliota institucija įstatymų ir kitų teisės aktų nustatyta tvarka.
+Normatyvinius statinio saugos ir paskirties dokumentus tvirtina juos parengusi
+pagal kompetenciją valstybės institucija, o šio straipsnio 1 dalies 6 punkte
+nurodytus teisės aktus – pagal Vyriausybės nustatytą kompetenciją Vyriausybės
+įgaliota institucija, suderinusios su Vyriausybės įgaliota institucija, kuriai pavesta
+tvirtinti statybos techninius reglamentus. Normatyvinių statinio saugos ir
+paskirties dokumentų normavimo sričių paskirstymą tarp valstybės institucijų
+nustato Vyriausybė.
 6.
 Statybos techniniai reglamentai rengiami valstybės biudžeto lėšomis.
+7.
+Teisę Lietuvos Respublikoje rengti ir išduoti Europos techninius įvertinimus
+turi Reglamente (ES) Nr. 305/2011 nustatytus reikalavimus atitinkančios ir
+Aplinkos ministerijos nustatyta tvarka paskirtos ir paskelbtos techninio
+vertinimo įstaigos.
+8.
+Teisę rengti ir išduoti nacionalinius techninius įvertinimus turi Aplinkos
+ministerijos nustatyta tvarka paskirtos techninio vertinimo įstaigos, kurios
+yra Lietuvos Respublikoje įsisteigę juridiniai asmenys, atitinkantys Aplinkos
+ministerijos nustatytus nepriklausomumo, nešališkumo, darbuotojų kompetencijos,
+bendros administracinės tvarkos, turėtinų priemonių ir įrenginių, būtinų
+vertinti statybos produktų eksploatacines savybes tose produktų srityse,
+kurioms paskirta įstaiga, reikalavimus.
 Straipsnio
 pakeitimai:
 [Nr. IX-1780](../../pakeitimai/2003/IX-1780.md), 2003-10-16, Žin., 2003, Nr. 104-4649 (2003-11-05)
 [Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
 [Nr. X-1111](../../pakeitimai/2007/X-1111.md), 2007-05-03, Žin., 2007, Nr. 55-2127 (2007-05-19)
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 9 straipsnis.
 Tarptautinių, Europos organizacijų ir užsienio valstybių normatyvinių statybos
@@ -840,34 +863,31 @@ nustatyti šio straipsnio 1 dalyje nurodytų dokumentų tiesioginio taikymo,
 neperėmus jų Lietuvos Respublikos normatyviniais statybos techniniais
 dokumentais, Lietuvos Respublikoje tvarką šiais atvejais:
 1) kai reikia nustatyti Lietuvos Respublikoje retai
-pasitaikančių statinių techninius reikalavimus ir todėl netikslinga rengti
-normatyvinius statybos techninius dokumentus;
+pasitaikančių statinių techninius reikalavimus ir todėl netikslinga rengti normatyvinius
+statybos techninius dokumentus;
 2) kai dėl investicijų į statybą panaudojimo trumpų
 terminų nėra galimybės perimti šio straipsnio 1 dalyje nurodytų normatyvinių
 statybos techninių dokumentų;
-3) kai Lietuvos Respublikoje nėra kai kurių
-paskirčių statinių techninius reikalavimus nustatančių normatyvinių statybos
-techninių dokumentų – iki tų dokumentų parengimo ir patvirtinimo.
+3) kai Lietuvos Respublikoje nėra kai kurių paskirčių
+statinių techninius reikalavimus nustatančių normatyvinių statybos techninių
+dokumentų – iki tų dokumentų parengimo ir patvirtinimo.
 Straipsnio
 pakeitimai:
 [Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
 
-Įstatymas papildomas 91 straipsniu nuo 2013-01-01:
 91 straipsnis. Statybos srities gaminių
 kontaktinis centras
-*1. Reglamente (ES) Nr.
-305/2011 numatytas Statybos srities gaminių kontaktinio centro (toliau –
-kontaktinis centras) funkcijas Lietuvos Respublikoje atlieka Vyriausybės
-įgaliotas viešasis juridinis asmuo.
+1. Reglamente (ES) Nr. 305/2011
+numatytas Statybos srities gaminių kontaktinio centro (toliau – kontaktinis
+centras) funkcijas Lietuvos Respublikoje atlieka Vyriausybės įgaliotas viešasis
+juridinis asmuo.
 2. Lėšos kontaktinio centro funkcijoms atlikti skiriamos ir
 administruojamos Biudžeto sandaros įstatymo nustatyta tvarka.
 Šios lėšos skiriamos iš Lietuvos Respublikos ūkio ministerijai numatytų
 bendrųjų valstybės biudžeto asignavimų.
-*Pastaba. Straipsnio 1 dalis įsigalioja 2013-07-01.
 Įstatymas papildytas straipsniu:
 [Nr. XI-2031](../../pakeitimai/2012/XI-2031.md), 2012-05-22, Žin., 2012, Nr. 63-3170 (2012-06-05)
 
-Įstatymas papildomas 92 straipsniu nuo 2013-07-01:
 92 straipsnis. Kontaktinio centro ir
 valstybės institucijų bendradarbiavimas
 1. Atlikdamas savo funkcijas, kontaktinis centras bendradarbiauja su
@@ -912,8 +932,8 @@ vadovas, statinio projekto vykdymo priežiūros dalies vadovas, statinio statybo
 vadovas, statinio statybos specialiųjų darbų vadovas, statinio statybos
 techninės priežiūros vadovas (bendrosios statinio statybos techninės priežiūros
 vadovas, specialiosios statinio statybos techninės priežiūros vadovas),
-statinio projekto ekspertizės vadovas, statinio projekto ekspertizės dalies
-vadovas, statinio ekspertizės vadovas. Šių vadovų pareigas pagal savo profesinę
+statinio projekto ekspertizės vadovas, statinio projekto ekspertizės dalies vadovas,
+statinio ekspertizės vadovas. Šių vadovų pareigas pagal savo profesinę
 kvalifikaciją gali eiti architektas ar statybos inžinierius. Vadovų
 kvalifikacinius reikalavimus nustato Vyriausybės įgaliota institucija.
 3. Eiti ypatingų
@@ -947,8 +967,8 @@ atlieka Lietuvos architektų rūmai.
 techninės veiklos pagrindinių sričių vadovų pareigas ir teises nustato
 Vyriausybės įgaliota institucija.
 6. Architekto
-diplomų, pažymėjimų ir kitų oficialią kvalifikaciją patvirtinančių dokumentų,
-įgytų Europos Sąjungos valstybėje narėje, Šveicarijos Konfederacijoje arba
+diplomų, pažymėjimų ir kitų oficialią kvalifikaciją patvirtinančių dokumentų, įgytų
+Europos Sąjungos valstybėje narėje, Šveicarijos Konfederacijoje arba
 valstybėje, pasirašiusioje Europos ekonominės erdvės sutartį, taip pat bet
 kurioje kitoje valstybėje pripažinimo, įskaitant priemones, padedančias
 veiksmingai naudotis įsisteigimo teise ir laisve teikti paslaugas, Lietuvos
@@ -1006,10 +1026,10 @@ atliekančiai organizacijai Vyriausybės įgaliotos institucijos nustatytą įmo
 atestato galiojimą 6 mėnesiams šiais atvejais:
 1) kai paaiškėja, kad kvalifikacijos atestato turėtojas neatitinka
 nustatytų kvalifikacinių reikalavimų;
-2) kai nustatoma, kad asmuo, vykdydamas kvalifikacijos atestate
-nurodytą veiklą, pažeidė normatyvinių statybos techninių dokumentų, statinio
-saugos ir paskirties dokumentų reikalavimus, kurie nesusiję su esminių projekto
-sprendinių reikalavimais arba esminiais statinio reikalavimais;
+2) kai nustatoma, kad asmuo, vykdydamas kvalifikacijos
+atestate nurodytą veiklą, pažeidė normatyvinių statybos techninių dokumentų,
+statinio saugos ir paskirties dokumentų reikalavimus, kurie nesusiję su esminių
+projekto sprendinių reikalavimais arba esminiais statinių reikalavimais;
 3) kai asmuo, turintis kvalifikacijos atestatą, netobulino savo
 kvalifikacijos pagal šio straipsnio 13 dalies reikalavimus;
 4) kai teisė, kuri asmeniui buvo pripažinta išduodant teisės
@@ -1018,11 +1038,11 @@ ypatingų statinių statybos techninės veiklos pagrindinių sričių vadovų pa
 pripažinimo atveju).
 16. Atestavimą atliekanti organizacija gali panaikinti kvalifikacijos
 atestato galiojimą šiais atvejais:
-1) už Lietuvos Respublikos įstatymų, normatyvinių statybos techninių
-dokumentų, statinio saugos ir paskirties dokumentų reikalavimų šiurkščius
-pažeidimus. Šiurkščiais pažeidimais
-laikomi įstatymų, kitų teisės aktų pažeidimai, susiję su esminių projekto sprendinių reikalavimais arba esminiais
-statinio reikalavimais, dėl kurių atsirado ar galėjo atsirasti žala tretiesiems
+1) už Lietuvos Respublikos įstatymų, normatyvinių statybos
+techninių dokumentų, statinio saugos ir paskirties dokumentų reikalavimų
+šiurkščius pažeidimus. Šiurkščiais pažeidimais laikomi įstatymų, kitų teisės
+aktų pažeidimai, susiję su esminių projekto sprendinių reikalavimais arba
+esminiais statinių reikalavimais, dėl kurių atsirado ar galėjo atsirasti žala tretiesiems
 asmenims ar jų turtui;
 2) kai paaiškėjo, kad buvo pateikti melagingi duomenys kvalifikacijos
 atestatui gauti;
@@ -1048,10 +1068,10 @@ straipsnio 16 dalies 3 punkte nurodytą atvejį, kai prašymas išduoti
 kvalifikacijos atestatą gali būti teikiamas nepraėjus vienų metų laikotarpiui.
 18. Atestavimą atliekanti organizacija gali pareikšti kvalifikacijos
 atestato turėtojui įspėjimą, kai kvalifikacijos atestato turėtojas padaro
-neesminių (nenurodytų šio straipsnio 15 ir 16 dalyse) pažeidimų. Jeigu
-kvalifikacijos atestato turėtojui per kalendorinius metus pareiškiami du
-įspėjimai, atestavimą atliekanti organizacija gali sustabdyti kvalifikacijos
-atestato galiojimą šio straipsnio 15 dalyje nurodytam laikotarpiui.
+neesminių (nenurodytų šio straipsnio 15 ir 16 dalyse) pažeidimų. Jeigu kvalifikacijos
+atestato turėtojui per kalendorinius metus pareiškiami du įspėjimai, atestavimą
+atliekanti organizacija gali sustabdyti kvalifikacijos atestato galiojimą šio
+straipsnio 15 dalyje nurodytam laikotarpiui.
 19. Eiti
 branduolinės energetikos objektų statinių statybos techninės veiklos
 pagrindinių sričių vadovų pareigas, nurodytas šio straipsnio 2 dalyje, turi
@@ -1065,8 +1085,10 @@ Vyriausybės įgaliota institucija, laikydamasi šio straipsnio 11, 12, 13, 14,
 įgaliota institucija.
 Straipsnio
 pakeitimai:
-[Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26, Žin., 2011, Nr. 72-3476 (2011-06-14)
+[Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26,
+Žin., 2011, Nr. 72-3476 (2011-06-14)
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 KETVIRTASIS SKIRSNIS
 STATYBOS
@@ -1084,12 +1106,16 @@ projektuotojas;
 4) rangovas;
 5) statinio
 statybos techninis prižiūrėtojas;
-6) tiekėjas.
+6)
+statybos produktų gamintojas, importuotojas, platintojas, įgaliotasis atstovas.
 2. Statybos
 dalyviai taip pat yra statinio projektavimo valdytojas, kai statytojas
 (užsakovas) pasirenka statinio projektavimo valdymą kaip projektavimo
 organizavimo būdą, ir statinio statybos valdytojas, kai statytojas (užsakovas)
 pasirenka statinio statybos valdymą kaip statybos organizavimo būdą.
+Straipsnio
+pakeitimai:
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 12
 straipsnis. Statytojo (užsakovo) pareigos ir teisės
@@ -1165,22 +1191,23 @@ atliekant rangos, dalį – ūkio būdu), statinio statybos valdymo ar kitus bū
 kurie neprieštarautų įstatymams ir kitiems teisės aktams;
 3)
 pasirinkti statinio projektuotojus, statinio projektavimo valdytojus, rangovus,
-statinio statybos valdytojus bei tiekėjus savo nuožiūra ar konkurso tvarka (jei
-teisės aktai nenumato kitaip), o statinio projektavimo ir statybos darbams,
-kurių viešasis pirkimas yra privalomas – Viešųjų pirkimų įstatymo nustatyta
-tvarka.
+statinio statybos valdytojus ir statybos produktų gamintojus, importuotojus,
+platintojus savo nuožiūra ar konkurso tvarka (jeigu teisės aktuose nenumatyta
+kitaip), o statinio projektavimo ir statybos darbams, kurių viešasis pirkimas
+yra privalomas, – Viešųjų pirkimų įstatymo nustatyta tvarka.
 3. Statytojas
 (užsakovas) turi ir kitų teisių bei pareigų, kurios yra numatytos Civiliniame
 kodekse ir kituose įstatymuose.
 4. Statytojas
 (užsakovas) už šiame straipsnyje nustatytų pareigų nevykdymą ar nepatenkinamą
-vykdymą atsako pagal Civilinį kodeksą ir Administracinių teisės pažeidimų
-kodeksą.
+vykdymą atsako pagal Civilinį kodeksą ir Administracinių teisės pažeidimų kodeksą.
+
 Straipsnio
 pakeitimai:
 [Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
 [Nr. XI-501](../../pakeitimai/2009/XI-501.md), 2009-11-19, Žin., 2009, Nr. 144-6352 (2009-12-05)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 13 straipsnis.
 Teisė būti tyrinėtoju. Tyrinėtojo pareigos ir teisės
@@ -1234,8 +1261,8 @@ susijusi mokslo ir studijų institucija;
 3) užsienio
 valstybėje įsteigtas juridinis asmuo ar kita užsienio organizacija, juridinio
 asmens ar kitos užsienio organizacijos padaliniai (tarp jų – statybos,
-architektūros ar kita su šiomis sritimis susijusi mokslo ir studijų
-institucija), kurie pagal šios valstybės teisės aktus turi teisę savo šalyje užsiimti
+architektūros ar kita su šiomis sritimis susijusi mokslo ir studijų institucija),
+kurie pagal šios valstybės teisės aktus turi teisę savo šalyje užsiimti
 projektavimu;
 4) architektas
 ar statybos inžinierius.
@@ -1302,9 +1329,9 @@ laikomasi statinio projekto sprendinių, ir apie tai įrašyti į statybos darb�
 žurnalą;
 2) jeigu statybos darbai atliekami
 pažeidžiant statinio projektą arba nustatoma avarijos grėsmė, iš rangovo (jei
-statyba vykdoma rangos būdu) ar statytojo (jei statyba vykdoma ūkio būdu) reikalauti
-šiuos darbus sustabdyti ir pranešti apie tai Valstybinei teritorijų planavimo
-ir statybos inspekcijai prie Aplinkos ministerijos;
+statyba vykdoma rangos būdu) ar statytojo (jei statyba vykdoma ūkio būdu)
+reikalauti šiuos darbus sustabdyti ir pranešti apie tai Valstybinei teritorijų
+planavimo ir statybos inspekcijai prie Aplinkos ministerijos;
 3)
 atlikti kitų statybos dalyvių funkcijas, išskyrus paties parengto statinio
 projekto ir pagal jį pastatyto ar statomo statinio ekspertizę.
@@ -1319,8 +1346,7 @@ pakeitimai:
 [Nr. IX-1269](../../pakeitimai/2002/IX-1269.md), 2002-12-10, Žin., 2002, Nr. 124-5625 (2002-12-27)
 [Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
 [Nr. XI-501](../../pakeitimai/2009/XI-501.md), 2009-11-19, Žin., 2009, Nr. 144-6352 (2009-12-05)
-[Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26,
-Žin., 2011, Nr. 72-3476 (2011-06-14)
+[Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26, Žin., 2011, Nr. 72-3476 (2011-06-14)
 
 15 straipsnis.
 Teisė būti rangovu. Rangovo pareigos ir teisės
@@ -1347,15 +1373,15 @@ ypatingų statinių statybai (eiti statinio statybos vadovo ir statinio
 specialiųjų darbų vadovo pareigas) turi teisę statybos inžinieriai,
 atitinkantys šio įstatymo 10 straipsnio 3 ir 4 dalyse nustatytus reikalavimus.
 4. Šio
-straipsnio 2 dalyje nurodytiems juridiniams asmenims, kitoms užsienio
-organizacijoms
-ir jų padaliniams taikomus kvalifikacinius reikalavimus, kvalifikacijos
-atestatų ir kilmės valstybėje turimos teisės pripažinimo tvarką, išduoto teisės
-pripažinimo dokumento papildymo, patikslinimo, galiojimo sustabdymo, galiojimo
-sustabdymo panaikinimo ir teisės pripažinimo dokumento panaikinimo tvarką
-nustato Vyriausybės įgaliota institucija, laikydamasi šio įstatymo 181
-straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka
-valstybės įmonė Statybos produkcijos sertifikavimo centras.
+straipsnio 2 dalyje nurodytiems juridiniams asmenims, kitoms užsienio organizacijoms ir jų
+padaliniams taikomus
+kvalifikacinius reikalavimus, kvalifikacijos atestatų ir kilmės valstybėje
+turimos teisės pripažinimo tvarką, išduoto teisės pripažinimo dokumento
+papildymo, patikslinimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo
+ir teisės pripažinimo dokumento panaikinimo tvarką nustato Vyriausybės įgaliota
+institucija, laikydamasi šio įstatymo 181 straipsnyje nustatytų
+reikalavimų. Atestavimą ir teisės pripažinimą atlieka valstybės įmonė Statybos
+produkcijos sertifikavimo centras.
 5. Branduolinės
 energetikos objektų statinių statybos rangovams taikomus kvalifikacinius
 reikalavimus, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės
@@ -1454,10 +1480,11 @@ Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka.
 statybos techninis prižiūrėtojas privalo:
 1)
 tikrinti, kad statyba būtų atliekama pagal statinio projektą, kontroliuoti
-statybos metu naudojamų statybos produktų bei įrenginių kokybę ir neleisti jų
-naudoti, jeigu jie neatitinka statinio projekto, normatyvinių statybos techninių
-dokumentų, normatyvinių statinio saugos ir paskirties dokumentų, taip pat jei
-nepateikti statybos produktų kokybę patvirtinantys dokumentai;
+statybos metu naudojamų statybos produktų bei įrenginių kokybę ir neleisti jų naudoti,
+jeigu jie neatitinka statinio projekto, normatyvinių statybos techninių
+dokumentų, normatyvinių statinio saugos ir paskirties dokumentų, taip pat jeigu
+nepateikti statybos produktų pateikimo į Lietuvos Respublikos rinką ar tiekimo
+jai reikalavimus nustatančiuose teisės aktuose nurodyti dokumentai;
 2)
 tikrinti atliktų statybos darbų kokybę ir mastą, informuoti statytoją
 (užsakovą) apie atliktus statybos darbus, kurie neatitinka statinio
@@ -1476,8 +1503,10 @@ darbų) statinio statybos techninę priežiūrą ir jos vadovų veiklą.
 Statinio statybos techninis prižiūrėtojas turi teisę reikalauti (įrašydamas į
 statybos darbų žurnalą), kad rangovas:
 1)
-pateiktų atliktų statybos ir montavimo darbų, panaudotų statybos produktų bei
-įrenginių kokybę patvirtinančius dokumentus;
+pateiktų atliktų statybos ir montavimo darbų, panaudotų statybos produktų
+pateikimo į Lietuvos Respublikos rinką ar tiekimo jai reikalavimus
+nustatančiuose teisės aktuose nurodytus dokumentus ir įrenginių kokybę
+patvirtinančius dokumentus;
 2)
 pašalintų statinio projekto, normatyvinių statybos techninių dokumentų ir
 normatyvinių statinio saugos ir paskirties dokumentų pažeidimus;
@@ -1508,6 +1537,7 @@ pakeitimai:
 [Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
 [Nr. XI-501](../../pakeitimai/2009/XI-501.md), 2009-11-19, Žin., 2009, Nr. 144-6352 (2009-12-05)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 17 straipsnis. Teisė būti statinio projektavimo
 valdytoju ir statinio statybos
@@ -1566,61 +1596,138 @@ pakeitimai:
 [Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
 [Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26, Žin., 2011, Nr. 72-3476 (2011-06-14)
 
-18
-straipsnis. Statybos produktų tiekėjo pareigos ir teisės
-1. Statybos
-produktų tiekėju turi teisę būti:
-1)
-Lietuvos Respublikoje įsteigtas juridinis asmuo;
-2) užsienio
-valstybėje įsteigtas
-juridinis asmuo ar kita užsienio organizacija;
-3) fizinis
-asmuo.
+18 straipsnis.
+Statybos produktų gamintojo, importuotojo, platintojo ir įgaliotojo atstovo
+teisės ir pareigos
+1. Statybos produktų, turinčių darniąsias technines
+specifikacijas, gamintojas, importuotojas, platintojas ir įgaliotasis atstovas
+šiuos statybos produktus pateikia į Lietuvos Respublikos rinką ar tiekia jai
+Reglamente (ES) Nr. 305/2011 nustatyta tvarka.
 2. Statybos
-produktų tiekėjas privalo tiekti saugius ir tinkamus naudoti pagal paskirtį
-statybos produktus. Produktas laikomas tinkamu naudoti, jeigu jis atitinka
-Produktų saugos įstatymo nustatytus reikalavimus.
-3. Kiekvienas
-statybos produktas, įvežtas iš Europos Sąjungos valstybės narės, iš
+produktų, neturinčių darniųjų techninių specifikacijų, gamintojas,
+importuotojas, platintojas ar įgaliotasis atstovas šiuos statybos produktus
+pateikia į Lietuvos Respublikos rinką ar tiekia jai Vyriausybės įgaliotos
+institucijos nustatyta tvarka. Šių statybos produktų gamintojas, importuotojas,
+platintojas ar įgaliotasis atstovas pateikia į Lietuvos Respublikos rinką ar
+tiekia jai statybos produktus, atitinkančius teisės aktų nuostatas, kuriomis
+siekiama užtikrinti esminių statinių reikalavimų įgyvendinimą.
+3. Gamintojas, tiekdamas Lietuvos
+Respublikos rinkai statybos produktą, neturintį darniųjų techninių
+specifikacijų, Vyriausybės įgaliotos institucijos nustatyta tvarka ir atvejais
+dalyvaujant paskirtajai įstaigai, atlieka statybos produkto eksploatacinių
+savybių pastovumo vertinimą bei tikrinimą ir parengia: techninius dokumentus,
+kuriuose apibūdinami visi elementai, susiję su reikalaujama statybos produkto
+eksploatacinių savybių pastovumo vertinimo ir tikrinimo sistema; statybos
+produkto eksploatacinių savybių deklaraciją, kuria prisiima atsakomybę už
+statybos produkto atitiktį deklaruotoms jo eksploatacinėms savybėms; montavimo,
+instaliavimo, surinkimo ar naudojimo instrukcijas ir saugos informaciją.
+4. Statybos
+produktų, neturinčių darniųjų techninių specifikacijų, gamintojai šio
+straipsnio 3 dalyje nurodytus techninius dokumentus ir eksploatacinių savybių
+deklaracijas saugo per statybos produkto garantinį laikotarpį, tačiau ne
+trumpiau kaip 10 metų po statybos produkto pateikimo į Lietuvos Respublikos
+rinką dienos.
+5. Lietuvos rinkai
+tiekiamų statybos produktų, neturinčių darniųjų techninių
+specifikacijų, gamintojas
+užtikrina, kad ant šių statybos produktų būtų nurodyti jiems taikomoje techninėje
+specifikacijoje numatyti pateikti duomenys ir (ar) šių statybos produktų
+naudojimo paskirtis, eksploatacinių savybių deklaracijos numeris, joje
+deklaruotų eksploatacinių savybių lygiai arba klasės, nuoroda į taikomą
+techninę specifikaciją, paskirtosios įstaigos pavadinimas (jeigu taikoma). Ant
+statybos produktų, neturinčių darniųjų techninių specifikacijų, taip pat turi
+būti nurodyti tipo, partijos ar serijos numeriai ar kiti duomenys, pagal
+kuriuos būtų galima identifikuoti produktą. Jeigu dėl statybos produkto dydžio
+ar pobūdžio šioje dalyje nurodytos informacijos ant paties statybos produkto
+nurodyti nėra galimybių, gamintojas užtikrina, kad ši informacija būtų nurodyta
+ant statybos produkto pakuotės arba kartu su juo teikiamame dokumente.
+6. Gamintojas ant Lietuvos Respublikos rinkai tiekiamo
+statybos produkto, neturinčio darniųjų techninių specifikacijų, nurodo savo
+pavadinimą, registruotą komercinį pavadinimą arba registruotą prekės ženklą ir
+savo adresą. Jeigu šios informacijos nurodyti ant statybos produkto nėra
+galimybių, ji nurodoma ant statybos produkto pakuotės arba kartu su juo
+teikiamame dokumente.
+7. Importuotojas, pateikdamas į Lietuvos Respublikos rinką
+statybos produktą, neturintį darniųjų techninių specifikacijų, užtikrina, kad
+jo gamintojas būtų įvertinęs ir patikrinęs statybos produkto eksploatacinių
+savybių pastovumą, parengęs ir kartu su juo pateikęs šio straipsnio 3 dalyje
+nurodytus dokumentus.
+8. Importuotojas ant į Lietuvos Respublikos rinką
+pateikiamo statybos produkto, neturinčio darniųjų techninių specifikacijų,
+nurodo savo pavadinimą, registruotą komercinį pavadinimą arba registruotą
+prekės ženklą ir savo adresą. Jeigu šios informacijos nurodyti ant statybos
+produkto nėra galimybių, ji nurodoma ant statybos produkto pakuotės arba kartu
+su juo teikiamame dokumente.
+9. Statybos produkto, neturinčio darniųjų techninių
+specifikacijų, importuotojas užtikrina, kad laikotarpiu, per kurį jis atsako už
+šį į Lietuvos Respublikos rinką pateikiamą produktą, šio statybos produkto
+saugojimo arba transportavimo sąlygos nekeltų pavojaus jo atitikčiai statybos
+produkto eksploatacinių savybių deklaracijai ir kitiems nustatytiems
+reikalavimams.
+10. Statybos produkto, neturinčio darniųjų techninių
+specifikacijų, importuotojas šio statybos produkto eksploatacinių savybių
+deklaracijos kopiją saugo per statybos produkto garantinį laikotarpį, tačiau ne
+trumpiau kaip 10 metų po jo pateikimo į Lietuvos Respublikos rinką dienos.
+11. Platintojas, Lietuvos Respublikos rinkai tiekdamas
+statybos produktą, neturintį darniųjų techninių specifikacijų, užtikrina, kad
+prie statybos produkto būtų pridėta jo eksploatacinių savybių deklaracija,
+montavimo, instaliavimo, surinkimo ar naudojimo instrukcijos ir saugos
+informacija.
+12. Statybos produkto, neturinčio darniųjų techninių specifikacijų, platintojas šio
+straipsnio 4 dalyje nurodytu laikotarpiu rinkos priežiūrą vykdančios
+institucijos prašymu pateikia jo eksploatacinių savybių deklaraciją ir atitiktį
+jai įrodančius dokumentus.
+13. Statybos produkto, neturinčio darniųjų techninių
+specifikacijų, platintojas užtikrina, kad laikotarpiu, per kurį jis atsako už
+šį Lietuvos rinkai tiekiamą statybos produktą, šio statybos produkto saugojimo
+arba transportavimo sąlygos nekeltų pavojaus jo atitikčiai statybos produkto
+eksploatacinių savybių deklaracijai ir kitiems nustatytiems reikalavimams.
+14. Statybos produktų, neturinčių darniųjų techninių
+specifikacijų, importuotojas arba platintojas laikomas gamintoju ir jam
+taikomos šio straipsnio 3, 4, 5, 6 ir 16 dalyse nurodytos gamintojo pareigos,
+jeigu jis į Lietuvos rinką pateikia statybos produktą naudodamas savo
+pavadinimą ar prekės ženklą arba taip pakeičia jau į rinką pateiktą statybos
+produktą, kad tai gali turėti įtakos to statybos produkto atitikčiai
+deklaruotoms jo eksploatacinėms savybėms.
+15. Lietuvos Respublikoje veikiantys įgaliotieji atstovai
+turi teisę vykdyti tik gamintojo rašytiniame įgaliojime nurodytas užduotis.
+Pagal statybos produktų, neturinčių darniųjų techninių specifikacijų, gamintojų
+įgaliojimus Lietuvos Respublikoje veikiantys įgaliotieji atstovai turi saugoti
+šio straipsnio 3 dalyje nurodytus techninius dokumentus ir eksploatacinių
+savybių deklaracijas šio straipsnio 4 dalyje nurodytą laikotarpį.
+16. Pateikdami į Lietuvos Respublikos rinką ar tiekdami jai
+statybos produktą, gamintojai, importuotojai ir platintojai užtikrina, kad
+statybos produkto eksploatacinių savybių deklaracija, prie produkto pridedamos
+montavimo, instaliavimo, surinkimo ar naudojimo instrukcijos ir saugos
+informacija būtų parengtos Lietuvos Respublikos valstybine kalba.
+17. Kiekvienas statybos produktas, kuris neturi darniųjų
+techninių specifikacijų, įvežtas iš Europos Sąjungos valstybės narės, iš
 valstybės, pasirašiusios Europos ekonominės erdvės sutartį, arba iš Turkijos,
 gali būti be apribojimų tiekiamas į Lietuvos Respublikos rinką, jeigu jis buvo
 pagamintas Europos Sąjungos valstybėje narėje, valstybėje, pasirašiusioje
 Europos ekonominės erdvės sutartį, arba Turkijoje, teisėtais būdais arba
 teisėtai importuotas į šias valstybes iš trečiųjų šalių ir jį leidžiama tiekti
-į rinką toje valstybėje. Laisvo statybos produkto judėjimo apribojimai
+į rinką toje valstybėje. Šio statybos produkto laisvo judėjimo apribojimai
 pateisinami, jeigu neužtikrinamas lygiavertis jo apsaugos lygis arba visuomenės
 dorovės, viešosios tvarkos ar visuomenės saugumo, žmonių, gyvūnų ar augalų
-sveikatos bei gyvybės apsaugos, nacionalinių meno, istorijos ar archeologijos
+sveikatos ir gyvybės apsaugos, nacionalinių meno, istorijos ar archeologijos
 vertybių apsaugos bei pramoninės ir komercinės nuosavybės apsaugos sumetimais.
-4. Statybos
-produktų tiekėjas (gamintojas arba jo atstovas) turi atlikti atitikties
-įvertinimo veiksmus ir kartu su produktu pateikti tai įrodančius dokumentus ir
-techninę informaciją apie produkto paskirtį bei naudojimo ypatybes.
-5. Statybos
-produktų tiekėjas gali tiekti į Lietuvos ir bendrą Europos Sąjungos rinką
-statybos produktus, atitinkančius šio straipsnio 2 ir 3 dalyje nurodytus
-reikalavimus ir paženklintus „CE“ ženklu ir (arba) kitais Vyriausybės įgaliotų
-institucijų nustatytais ženklais.
-6.
-Statybos produktų tiekėjas neturi teisės ženklinti tiekiamų produktų ar jų
-pakuočių jokiais kitais klaidinančiais ženklais, kurie panašūs į šio straipsnio
-2 dalyje nurodytus atitikties ženklus.
-7.
-Statybos produktų tiekėjas turi atsižvelgti ir į kitų įstatymų reikalavimus
-statybos produktams, jei tokie yra nustatyti.
-8.
-Statybos produktų tiekėjas turi ir kitų teisių bei pareigų, kurios atitinka
-tiekėjo teises ir pareigas, numatytas Civiliniame kodekse ir kituose
-įstatymuose.
-9.
-Už šiame straipsnyje nurodytų pareigų nevykdymą ar nepatenkinamą vykdymą statybos
-produktų tiekėjas atsako pagal Civilinį kodeksą ir Administracinių teisės
+18. Gamintojų, importuotojų, platintojų ir įgaliotųjų
+atstovų pateikiamų į rinką ar tiekiamų jai statybos produktų rinkos priežiūrą
+vykdo Vyriausybės įgaliota institucija.
+19. Statybos produktų gamintojas, importuotojas,
+platintojas ir įgaliotasis atstovas turi ir kitų teisių ir pareigų, nustatytų
+kituose įstatymuose.
+20. Už šiame
+straipsnyje nurodytų pareigų nevykdymą ar netinkamą
+vykdymą statybos produktų gamintojas, importuotojas, platintojas ir
+įgaliotasis atstovas atsako pagal Civilinį kodeksą ir Administracinių teisės
 pažeidimų kodeksą.
 Straipsnio
 pakeitimai:
 [Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
 [Nr. X-1111](../../pakeitimai/2007/X-1111.md), 2007-05-03, Žin., 2007, Nr. 55-2127 (2007-05-19)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 181 straipsnis. Ypatingų statinių
 statybos rangovo, statinio projekto ekspertizės ir statinio ekspertizės rangovų
@@ -1632,8 +1739,8 @@ institucijos nustatytus kvalifikacinius reikalavimus, pateikti Vyriausybės
 atestavimą atliekančiai organizacijai.
 2. Europos Sąjungos valstybės narės, Šveicarijos Konfederacijos arba
 valstybės, pasirašiusios Europos ekonominės erdvės sutartį, juridinis asmuo ar
-kita organizacija, juridinio asmens ar
-kitos užsienio organizacijos padaliniai, pageidaujantys
+kita organizacija, juridinio asmens ar kitos
+užsienio organizacijos padaliniai, pageidaujantys
 gauti arba pakeisti teisės pripažinimo dokumentą, patvirtinantį jų kilmės
 valstybėje turimos teisės pripažinimą, turi pateikti Vyriausybės įgaliotos
 institucijos nustatytos formos prašymą, kilmės valstybėje galiojantį dokumentą
@@ -1646,15 +1753,15 @@ pripažinimo dokumento turėtojas nurodytais terminais turi pateikti atestavimą
 atliekančiai organizacijai jos prašomus peržiūrai reikalingus dokumentus.
 4. Juridinis asmuo ar kita užsienio organizacija, pageidaujantys gauti
 arba pakeisti kvalifikacijos atestatą ar teisės pripažinimo dokumentą, už
-atestavimo ir teisės pripažinimo paslaugas turi sumokėti atestavimą
-atliekančiai organizacijai Vyriausybės įgaliotos institucijos nustatytą įmoką.
+atestavimo ir teisės pripažinimo paslaugas turi sumokėti atestavimą atliekančiai
+organizacijai Vyriausybės įgaliotos institucijos nustatytą įmoką.
 5. Atestavimą atliekanti organizacija gali sustabdyti kvalifikacijos
 atestato ar teisės pripažinimo dokumento galiojimą 6 mėnesiams šiais atvejais:
-1) kai nustatoma, kad asmuo, vykdydamas kvalifikacijos atestate ar
-teisės pripažinimo dokumente nurodytą veiklą, pažeidė normatyvinių statybos
-techninių dokumentų, statinio saugos ir paskirties dokumentų reikalavimus,
-kurie nesusiję su esminių projekto sprendinių reikalavimais arba esminiais
-statinio reikalavimais;
+1) kai nustatoma, kad asmuo, vykdydamas kvalifikacijos
+atestate ar teisės pripažinimo dokumente nurodytą veiklą, pažeidė normatyvinių
+statybos techninių dokumentų, statinio saugos ir paskirties dokumentų
+reikalavimus, kurie nesusiję su esminių projekto sprendinių reikalavimais arba
+esminiais statinių reikalavimais;
 2) už statybos defektų, paaiškėjusių statinio garantiniu laikotarpiu,
 nepašalinimą (ypatingo statinio statybos rangovo atveju);
 3) jeigu ekspertizė atlikta pažeidžiant ekspertizės atlikimo tvarkos
@@ -1676,11 +1783,11 @@ pripažinimo atveju);
 principų pažeidimai.
 6. Atestavimą atliekanti organizacija gali panaikinti kvalifikacijos
 atestato ar teisės pripažinimo dokumento galiojimą šiais atvejais:
-1) už Lietuvos Respublikos įstatymų, normatyvinių statybos techninių
-dokumentų, statinio saugos ir paskirties dokumentų reikalavimų šiurkščius
-pažeidimus. Šiurkščiais pažeidimais
-laikomi įstatymų, kitų teisės aktų pažeidimai, susiję su esminių projekto sprendinių reikalavimais arba esminiais
-statinio reikalavimais, dėl kurių atsirado ar galėjo atsirasti žala tretiesiems
+1) už Lietuvos Respublikos įstatymų, normatyvinių statybos
+techninių dokumentų, statinio saugos ir paskirties dokumentų reikalavimų
+šiurkščius pažeidimus. Šiurkščiais pažeidimais laikomi įstatymų, kitų teisės
+aktų pažeidimai, susiję su esminių projekto sprendinių reikalavimais arba
+esminiais statinių reikalavimais, dėl kurių atsirado ar galėjo atsirasti žala tretiesiems
 asmenims ar jų turtui;
 2) kai paaiškėja, kad buvo pateikti melagingi duomenys kvalifikacijos
 atestatui gauti;
@@ -1690,8 +1797,8 @@ kurių buvo sustabdytas kvalifikacijos atestato galiojimas;
 4) kai teisė, kuri buvo pripažinta išduodant teisės pripažinimo
 dokumentą, panaikinta asmens, gavusio teisės pripažinimo dokumentą, kilmės
 valstybėje (turimos teisės užsiimti ypatingo statinio statybos rangovo,
-statinio projekto ekspertizės ar statinio ekspertizės rangovo veikla pripažinimo
-atveju);
+statinio projekto ekspertizės ar statinio ekspertizės rangovo veikla
+pripažinimo atveju);
 5) kai to prašo kvalifikacijos atestato ar teisės pripažinimo
 dokumento turėtojas.
 7. Panaikinus kvalifikacijos atestato ar teisės pripažinimo dokumento
@@ -1702,15 +1809,18 @@ prašymas išduoti atestatą gali būti teikiamas nepraėjus vienų metų
 laikotarpiui.
 8. Atestavimą
 atliekanti organizacija gali pareikšti įspėjimą, kai kvalifikacijos atestato ar
-teisės pripažinimo dokumento turėtojas padaro neesminių (nenurodytų šio
-straipsnio 5 ir 6 dalyse) pažeidimų. Jeigu kvalifikacijos atestato ar teisės
-pripažinimo dokumento turėtojui per kalendorinius metus pareiškiami du
-įspėjimai, atestavimą atliekanti organizacija gali sustabdyti kvalifikacijos
-atestato ar teisės pripažinimo dokumento galiojimą šio straipsnio 5 dalyje
-nustatytam laikotarpiui.
+teisės pripažinimo dokumento turėtojas padaro neesminių (nenurodytų šio straipsnio
+5 ir 6 dalyse) pažeidimų. Jeigu kvalifikacijos atestato ar teisės pripažinimo
+dokumento turėtojui per kalendorinius metus pareiškiami du įspėjimai,
+atestavimą atliekanti organizacija gali sustabdyti kvalifikacijos atestato ar
+teisės pripažinimo dokumento galiojimą šio straipsnio 5 dalyje nustatytam
+laikotarpiui.
 Įstatymas
 papildytas straipsniu:
 [Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26, Žin., 2011, Nr. 72-3476 (2011-06-14)
+Straipsnio
+pakeitimai:
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 PENKTASIS SKIRSNIS
 STATYBINIAI
@@ -1752,8 +1862,7 @@ pritaikytus konkretiems atnaujinamiems (modernizuojamiems) pastatams, arba
 pagal projektus, parengtus naudojant Aplinkos ministerijos ar jos įgaliotos
 institucijos patvirtintus tipinius konstrukcinius elementus;
 4)
-kapitalinio remonto projektas – ypatingo ar neypatingo statinio kapitaliniam
-remontui;
+kapitalinio remonto projektas – ypatingo ar neypatingo statinio kapitaliniam remontui;
 5)
 paprastojo remonto projektas – ypatingo ir neypatingo statinio paprastajam
 remontui Aplinkos ministerijos ar Kultūros ministerijos nustatytais atvejais;
@@ -1803,9 +1912,9 @@ konkrečiam kultūros paveldo statiniui, statiniui, esančiam kultūros paveldo
 objekto teritorijoje ar kultūros paveldo vietovėje;
 3)
 saugomos teritorijos direkcijos išduotais specialiaisiais saugomos teritorijos
-tvarkymo ir apsaugos reikalavimais, taikomais konkrečiam projektuojamam statiniui,
-sklypui ar teritorijai konservacinės apsaugos prioriteto teritorijoje ar
-kompleksinėje saugomoje teritorijoje.
+tvarkymo ir apsaugos reikalavimais, taikomais konkrečiam projektuojamam
+statiniui, sklypui ar teritorijai konservacinės apsaugos prioriteto
+teritorijoje ar kompleksinėje saugomoje teritorijoje.
 4.
 Statytojas (užsakovas) turi teisę pasirinkti paslaugų teikėją – inžinerinių
 tinklų ir susisiekimo komunikacijų savininką ar naudotoją.
@@ -1831,8 +1940,8 @@ išduoti šias sąlygas gavimo dienos. Jeigu prisijungimo sąlygos per nustatyt�
 terminą neišduodamos, statytojas (užsakovas) turi teisę kreiptis į Valstybinę
 teritorijų planavimo ir statybos inspekciją prie Aplinkos ministerijos, kuri
 Administracinių teisės pažeidimų kodekso nustatyta tvarka atsakingiems už šių
-sąlygų išdavimą asmenims surašo administracinių teisės pažeidimų protokolus ir
-siunčia šiuos protokolus teismui. Išduotų prisijungimo sąlygų neteisėtumą arba
+sąlygų išdavimą asmenims surašo administracinių teisės pažeidimų protokolus ir siunčia
+šiuos protokolus teismui. Išduotų prisijungimo sąlygų neteisėtumą arba
 atsisakymą išduoti šias sąlygas statytojas (užsakovas) teisės aktų nustatyta
 tvarka gali apskųsti teismui.
 9.
@@ -1853,10 +1962,12 @@ Už statinio projekto sprendinių atitiktį nustatytiems reikalavimams atsako
 statinio projektą pasirašę asmenys teisės aktų nustatyta tvarka.
 Straipsnio
 pakeitimai:
-[Nr. IX-1924](../../pakeitimai/2003/IX-1924.md), 2003-12-18, Žin., 2003, Nr. 123-5592 (2003-12-30)
+[Nr. IX-1924](../../pakeitimai/2003/IX-1924.md), 2003-12-18,
+Žin., 2003, Nr. 123-5592 (2003-12-30)
 [Nr. X-857](../../pakeitimai/2006/X-857.md), 2006-10-17,
 Žin., 2006, Nr. 116-4402 (2006-10-31)
-[Nr. X-1111](../../pakeitimai/2007/X-1111.md), 2007-05-03, Žin., 2007, Nr. 55-2127 (2007-05-19)
+[Nr. X-1111](../../pakeitimai/2007/X-1111.md), 2007-05-03,
+Žin., 2007, Nr. 55-2127 (2007-05-19)
 [Nr. XI-421](../../pakeitimai/2009/XI-421.md), 2009-09-22, Žin., 2009, Nr. 117-4993 (2009-10-01)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
 
@@ -1887,14 +1998,14 @@ pakeitimai:
 statinio, įrašyto į Valstybės investicijų
 programą,
 projekto tvirtinimas
-1. Ypatingo
-statinio projektas ar statinio, įrašyto į Valstybės investicijų programą,
-projektas iki gaunant statybos leidimą turi būti statytojo (užsakovo)
-patvirtintas (tik kai yra projekto ekspertizės aktas, kuriame nurodyta, kad
-galima projektą tvirtinti).
-2. Šio
-straipsnio 1 dalyje nurodytų projektų tvirtinimo tvarką nustato Vyriausybės
-įgaliota institucija.
+1. Ypatingo statinio
+projektas ar statinio, įrašyto į Valstybės investicijų programą, projektas iki
+gaunant statybos leidimą turi būti statytojo (užsakovo) patvirtintas (tik kai
+yra projekto ekspertizės aktas, kuriame nurodyta, kad galima projektą
+tvirtinti).
+2. Šio straipsnio
+1 dalyje nurodytų projektų tvirtinimo tvarką nustato Vyriausybės įgaliota
+institucija.
 Straipsnio
 pakeitimai:
 [Nr. XI-501](../../pakeitimai/2009/XI-501.md), 2009-11-19, Žin., 2009, Nr. 144-6352 (2009-12-05)
@@ -1910,8 +2021,9 @@ Statybą leidžiantys dokumentai yra:
 1)
 naujo ypatingo ir neypatingo statinio statybos atveju – leidimas statyti naują
 statinį;
-2) ypatingo
-ir neypatingo statinio rekonstravimo atveju – leidimas rekonstruoti statinį;
+2)
+ypatingo ir neypatingo statinio rekonstravimo atveju – leidimas rekonstruoti
+statinį;
 3)
 pastato atnaujinimo (modernizavimo) atveju – leidimas atnaujinti (modernizuoti)
 pastatą;
@@ -1997,13 +2109,13 @@ statinio kadastro duomenų byla;
 5)
 statinio bendraturčių sutikimas;
 6)
-žemės sklypo bendraturčių sutikimas, jeigu žemės sklypas jiems priklauso
-bendrosios nuosavybės teise;
+žemės sklypo bendraturčių sutikimas, jeigu žemės sklypas jiems priklauso bendrosios
+nuosavybės teise;
 7)
 jeigu inžinerinius tinklus ar susisiekimo komunikacijas numatoma tiesti kitame
 žemės sklype (teritorijoje), taip pat jeigu kitą žemės sklypą (teritoriją)
-numatoma laikinai naudoti statybos metu, – sutartis su šio žemės sklypo
-(teritorijos) savininku, valdytoju ar naudotoju;
+numatoma laikinai naudoti statybos metu, – sutartis su šio žemės sklypo (teritorijos)
+savininku, valdytoju ar naudotoju;
 8)
 dokumentas, patvirtinantis šio Įstatymo 1 priede nurodytos įmokos už
 savavališkos statybos įteisinimą sumokėjimą, ir dokumentai, pagrindžiantys šios
@@ -2020,8 +2132,9 @@ projekto įrašu arba tik kompiuterinė laikmena su statybos projekto įrašu, j
 3)
 pastato kadastro duomenų byla;
 4)
-pastato bendraturčių sutikimas dėl pastato atnaujinimo (modernizavimo), priimamas
-Civilinio kodekso 4.75 ar 4.85 straipsnio nustatyta sprendimų priėmimo tvarka;
+pastato bendraturčių sutikimas dėl pastato atnaujinimo (modernizavimo),
+priimamas Civilinio kodekso 4.75 ar 4.85 straipsnio nustatyta sprendimų
+priėmimo tvarka;
 5)
 žemės sklypo bendraturčių sutikimas, jeigu žemės sklypas jiems priklauso
 bendrosios nuosavybės teise;
@@ -2132,8 +2245,8 @@ naudotojai.
 Pastato atnaujinimo (modernizavimo) projekto sprendinių atitiktį nustatytiems
 reikalavimams pagal kompetenciją tikrina:
 1)
-savivaldybės administracijos direktoriaus įgaliotas valstybės tarnautojas, vykdantis
-savivaldybės vyriausiojo architekto funkcijas, – visais atvejais;
+savivaldybės administracijos direktoriaus įgaliotas valstybės tarnautojas,
+vykdantis savivaldybės vyriausiojo architekto funkcijas, – visais atvejais;
 2)
 saugomos teritorijos direkcijos įgaliotas valstybės tarnautojas – statybos
 saugomoje teritorijoje, kurioje yra įsteigta saugomos teritorijos direkcija,
@@ -2256,12 +2369,6 @@ Statybą leidžiančių dokumentų apskaitą ir statistines ataskaitas tvarko š
 dokumentus išduodančios institucijos. Leidimų statyti, rekonstruoti, atlikti
 kapitalinį remontą ar griauti branduolinės energetikos objektus apskaita ir
 sąrašas tvarkomas Vyriausybės įgaliotos institucijos nustatyta tvarka.
-
-28.
-Statyba be galiojančio statybą leidžiančio dokumento, kai jis yra privalomas,
-draudžiama.
-[28 dalies redakcija nuo
-2012-09-01]
 28. Statyba be
 galiojančio statybą leidžiančio dokumento, kai jis yra privalomas, draudžiama.
 Leidimas statyti naują statinį ir leidimas rekonstruoti statinį galioja 10
@@ -2274,7 +2381,6 @@ būti pratęsti Aplinkos ministerijos nustatyta tvarka, bet ne ilgiau kaip
 3 metams. Pasibaigus šiems terminams, naujas leidimas statyti naują
 statinį ar naujas leidimas rekonstruoti statinį išduodami šiame straipsnyje
 nustatyta tvarka.
-
 29.
 Statybą leidžiančio dokumento galiojimas panaikinamas teismo sprendimu:
 1)
@@ -2397,8 +2503,6 @@ planavimo ir statybos inspekcija prie Aplinkos ministerijos, Kultūros paveldo
 departamentas prie Kultūros ministerijos, saugomų teritorijų direkcijos ar
 statinio saugos ir paskirties valstybinės priežiūros institucijos pagal
 kompetenciją.
-Straipsnis
-papildomas 7 ir 8 dalimis nuo 2013-01-09:
 7. Pastatytą naują ypatingą ar
 neypatingą statinį galima naudoti tik įvykdžius šio straipsnio 1 dalies
 reikalavimus.
@@ -2430,8 +2534,8 @@ straipsnis. Statinio avarija
 Statinio avarija (toliau – avarija) yra statinio ar jo dalies, konstrukcijų
 elementų, pertvarų ar ramsčių nevaldoma griūtis, taip pat žemės nuošliaužos
 statinio pagrindą ribojančiuose šlaituose, statybų iškasose ar pylimuose.
-Įrenginių avarijos sąvoką apibrėžia konkrečių įrenginių reikalavimus nustatančios
-Vyriausybės įgaliotos institucijos.
+Įrenginių avarijos sąvoką apibrėžia konkrečių įrenginių reikalavimus
+nustatančios Vyriausybės įgaliotos institucijos.
 2.
 Kai avarija įvyksta statinį statant, rekonstruojant, remontuojant ar griaunant,
 statybos rangovas (kai statyba vykdoma ūkio būdu – statytojas (užsakovas), o
@@ -2448,15 +2552,15 @@ užtikrinti statinio avarijos vietos apsaugą nuo poveikio, galinčio trukdyti
 tirti avarijos priežastis;
 5) pranešti apie
 avariją savivaldybės administracijos direktoriui (jo įgaliotam savivaldybės
-administracijos valstybės tarnautojui), Valstybinei teritorijų planavimo ir
-statybos inspekcijai prie Aplinkos ministerijos, viešojo administravimo
-subjektui, atliekančiam statinio naudojimo priežiūrą; jei avarija įvyko
-statybos metu, – taip pat statytojui (užsakovui), statinio statybos techninės
-priežiūros vykdytojui ir statinio projektuotojui. Jeigu avarija įvyksta
-kultūros paveldo statinyje, kultūros paveldo objekto teritorijoje, apie avariją
-taip pat turi būti pranešta už nekilnojamojo kultūros paveldo apsaugą
-atsakingai institucijai, o jeigu įvyksta avarija, dėl kurios buvo (gali būti)
-užteršta aplinka, – už aplinkos apsaugą atsakingai institucijai;
+administracijos valstybės tarnautojui), Valstybinei teritorijų planavimo ir statybos
+inspekcijai prie Aplinkos ministerijos, viešojo administravimo subjektui,
+atliekančiam statinio naudojimo priežiūrą; jei avarija įvyko statybos metu, –
+taip pat statytojui (užsakovui), statinio statybos techninės priežiūros
+vykdytojui ir statinio projektuotojui. Jeigu avarija įvyksta kultūros paveldo
+statinyje, kultūros paveldo objekto teritorijoje, apie avariją taip pat turi
+būti pranešta už nekilnojamojo kultūros paveldo apsaugą atsakingai
+institucijai, o jeigu įvyksta avarija, dėl kurios buvo (gali būti) užteršta
+aplinka, – už aplinkos apsaugą atsakingai institucijai;
 6)
 jei statinio avarija įvyko dėl energetikos ar potencialiai pavojingų įrenginių
 avarijos arba jei dėl statinio avarijos buvo pažeisti šie įrenginiai, taip pat
@@ -2464,8 +2568,7 @@ apie tai pranešti atitinkamoms valstybinės priežiūros bei kontrolės
 institucijoms, o branduolinės energetikos objektų avarijos atveju – taip pat
 Valstybinei atominės energetikos saugos inspekcijai;
 7)
-aprašyti statinio būklę po avarijos, statinio pakitimus ir jų atsiradimo
-vietas.
+aprašyti statinio būklę po avarijos, statinio pakitimus ir jų atsiradimo vietas.
 3.
 Avarijos tyrimo ir likvidavimo tvarką nustato Vyriausybės įgaliota institucija
 (avarijos, susijusios su įrenginiais, – valstybinės priežiūros institucijos
@@ -2500,8 +2603,8 @@ ministerijos:
 1)
 tikrina, ar statybą leidžiantys dokumentai išduoti teisėtai;
 2)
-tikrina visų naujai statomų ir rekonstruojamų ypatingų statinių statybos
-teisėtumą; kitais atvejais statybos teisėtumą tikrina pasirinktinai;
+tikrina visų naujai statomų ir rekonstruojamų ypatingų statinių statybos teisėtumą;
+kitais atvejais statybos teisėtumą tikrina pasirinktinai;
 3)
 šio Įstatymo nustatytais atvejais sustabdo statybą;
 4)
@@ -2618,9 +2721,10 @@ aplinką, ir įteikia statytojui (užsakovui) ar kitam šiame punkte nurodytam
 asmeniui savavališkos statybos aktą pasirašytinai, registruotu laišku arba kitu
 tinkamu būdu teisės aktų nustatyta tvarka;
 2)
-Administracinių teisės pažeidimų kodekso nustatyta tvarka surašo administracinio
-teisės pažeidimo protokolą ir nagrinėja administracinio teisės pažeidimo bylą
-dėl administracinės nuobaudos skyrimo arba siunčia šį protokolą teismui;
+Administracinių teisės pažeidimų kodekso nustatyta tvarka surašo
+administracinio teisės pažeidimo protokolą ir nagrinėja administracinio teisės
+pažeidimo bylą dėl administracinės nuobaudos skyrimo arba siunčia šį protokolą
+teismui;
 3)
 ne vėliau kaip per 3 darbo dienas nuo savavališkos statybos akto surašymo
 dienos jį pateikia Valstybinės teritorijų planavimo ir statybos inspekcijos
@@ -2658,19 +2762,19 @@ dalies nuostatas – projektinės dokumentacijos pakeitimo ir kitų reikalingų
 dokumentų gavimo ar pertvarkymo), kurių trukmei asmuo negali daryti įtakos.
 *4.
 Asmuo, kuriam pateikti šio straipsnio 2 dalies 1 ar 2 punkte nurodyti
-reikalavimai, turi teisę parengti projektinę dokumentaciją teisės aktų nustatyta
-tvarka ir, sumokėjęs šio Įstatymo 1 priede nustatytą įmoką už savavališkos
-statybos įteisinimą, gauti statybą leidžiantį dokumentą tais atvejais, kai
-žemės sklype (teritorijoje), kuriame nustatyta savavališka statyba, tokios
-paskirties naujo statinio statyba yra galima arba tokie šio statinio
-rekonstravimo ar remonto darbai yra galimi pagal galiojančius detaliuosius
-teritorijų planavimo ar kitus įstatymais jiems prilygintus teritorijų planavimo
-dokumentus (jeigu jie privalomi), taip pat bendruosius ar specialiuosius
-teritorijų planavimo dokumentus ir tokia statyba neprieštarauja imperatyviems
-aplinkos apsaugos, paveldosaugos, saugomų teritorijų apsaugos teisės aktų
-reikalavimams. Įmoka už savavališkos statybos įteisinimą nemokama šio Įstatymo
-23 straipsnio 1 dalies 5 punkte nurodyto statybą leidžiančio dokumento gavimo
-atveju.
+reikalavimai, turi teisę parengti projektinę dokumentaciją teisės aktų
+nustatyta tvarka ir, sumokėjęs šio Įstatymo 1 priede nustatytą įmoką už
+savavališkos statybos įteisinimą, gauti statybą leidžiantį dokumentą tais
+atvejais, kai žemės sklype (teritorijoje), kuriame nustatyta savavališka
+statyba, tokios paskirties naujo statinio statyba yra galima arba tokie šio
+statinio rekonstravimo ar remonto darbai yra galimi pagal galiojančius
+detaliuosius teritorijų planavimo ar kitus įstatymais jiems prilygintus
+teritorijų planavimo dokumentus (jeigu jie privalomi), taip pat bendruosius ar
+specialiuosius teritorijų planavimo dokumentus ir tokia statyba neprieštarauja
+imperatyviems aplinkos apsaugos, paveldosaugos, saugomų teritorijų apsaugos
+teisės aktų reikalavimams. Įmoka už savavališkos statybos įteisinimą nemokama
+šio Įstatymo 23 straipsnio 1 dalies 5 punkte nurodyto statybą leidžiančio
+dokumento gavimo atveju.
 5.
 Jeigu asmuo per nustatytą reikalavimo įvykdymo terminą gauna statybą leidžiantį
 dokumentą, šio dokumento teisės aktų nustatyta tvarka patvirtintą kopiją jis
@@ -2705,9 +2809,9 @@ neprieštarauja imperatyviems aplinkos apsaugos, paveldosaugos, saugomų
 teritorijų apsaugos teisės aktų reikalavimams; arba
 2)
 nugriauti statinį ir sutvarkyti statybvietę;
-3) išardyti
-savavališkai perstatytas ar pertvarkytas statinio dalis ir, jeigu būtina,
-sutvarkyti statybvietę;
+3)
+išardyti savavališkai perstatytas ar pertvarkytas statinio dalis ir, jeigu
+būtina, sutvarkyti statybvietę;
 4)
 atstatyti (atkurti) nugriautą kultūros paveldo statinį (jo dalį) arba statinį
 (jo dalį), dėl kurio nugriovimo buvo pažeistas viešasis interesas, ir, jeigu
@@ -2796,10 +2900,10 @@ atliktų procedūrų.
 Teismas, spręsdamas klausimą, ar įpareigoti statytoją (užsakovą) ar kitą šio
 Įstatymo 28 straipsnio 1 dalies 1 punkte nurodytą asmenį nugriauti statinį ar
 jo nenugriauti, atsižvelgia į statybos pagal neteisėtai išduotus statybą
-leidžiančius dokumentus sukeltų padarinių aplinkai ir visuomenės interesams mastą,
-statybos pagal neteisėtai išduotus statybą leidžiančius dokumentus padarinių
-šalinimo pasekmes ir galimybes atkurti iki statybos pagal neteisėtai išduotus
-statybą leidžiančius dokumentus buvusią padėtį, taip pat įvertina
+leidžiančius dokumentus sukeltų padarinių aplinkai ir visuomenės interesams
+mastą, statybos pagal neteisėtai išduotus statybą leidžiančius dokumentus
+padarinių šalinimo pasekmes ir galimybes atkurti iki statybos pagal neteisėtai
+išduotus statybą leidžiančius dokumentus buvusią padėtį, taip pat įvertina
 administracinių aktų pagrindu turtines teises įgijusių asmenų sąžiningumą.
 4.
 Priimdamas vieną iš šio straipsnio 2 dalyje nurodytų sprendimų, teismas savo
@@ -2846,9 +2950,9 @@ tvarkomųjų statybos darbų projektų ekspertizė yra privaloma, nustato
 Vyriausybės įgaliota institucija kartu su Kultūros ministerija. Kitus statinio
 projekto ar atskirų statinio projekto dalių ekspertizės privalomumo atvejus
 nustato Vyriausybės įgaliota institucija.
-2. Šio
-straipsnio 1 dalyje nurodytų statinių projektų ekspertizė atliekama naujų
-statinių statybos, statinių rekonstravimo ir kapitalinio remonto atvejais.
+2. Šio straipsnio
+1 dalyje nurodytų statinių projektų ekspertizė atliekama naujų statinių
+statybos, statinių rekonstravimo ir kapitalinio remonto atvejais.
 3. Būti statinio
 projekto ekspertizės rangovu ir statinio ekspertizės rangovu turi teisę:
 1) nustatyta
@@ -2870,10 +2974,9 @@ tik tais atvejais, kai:
 įvyko statinio avarija ar yra nustatyta jos grėsmė, pastebėtos statinio
 deformacijos;
 2)
-gautas statytojo (užsakovo) ar statinio naudotojo skundas, kad statinys
-neatitinka esminių reikalavimų, nustatytų šio Įstatymo 4 straipsnio 1 dalyje, arba kai yra
-prielaidų, kad šie reikalavimai yra pažeisti stichinių nelaimių ar kitų
-ekstremalių situacijų metu.
+gautas statytojo (užsakovo) ar statinio naudotojo skundas arba yra prielaidų,
+kad statinys neatitinka esminių statinių reikalavimų, nustatytų Reglamente (ES)
+Nr. 305/2011.
 6. Statinio
 projekto ekspertizės, statinio ekspertizės rūšis ir atlikimo tvarką nustato
 Vyriausybės įgaliota institucija, o kultūros paveldo statinio tvarkomųjų
@@ -2906,6 +3009,7 @@ pakeitimai:
 [Nr. X-1111](../../pakeitimai/2007/X-1111.md), 2007-05-03, Žin., 2007, Nr. 55-2127 (2007-05-19)
 [Nr. XI-421](../../pakeitimai/2009/XI-421.md), 2009-09-22, Žin., 2009, Nr. 117-4993 (2009-10-01)
 [Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26, Žin., 2011, Nr. 72-3476 (2011-06-14)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 30
 straipsnis. Statinio statybos techninė priežiūra
@@ -2941,9 +3045,8 @@ Vyriausybės įgaliotos institucijos), statytojas (užsakovas) turi teisę
 nutraukti statinio projekto vykdymo priežiūros sutartį ar pasirinkti kitą
 projektuotoją (neprojektavusį statomo statinio) šiai priežiūrai atlikti.
 4.
-Statinio projekto vykdymo priežiūros vadovą samdo (skiria) statytojas
-(užsakovas) arba projektuotojas (tas, kas skyrė ar pasamdė statinio projekto
-vadovą).
+Statinio projekto vykdymo priežiūros vadovą samdo (skiria) statytojas (užsakovas)
+arba projektuotojas (tas, kas skyrė ar pasamdė statinio projekto vadovą).
 5. Statinio
 projekto vykdymo priežiūros tvarką nustato Vyriausybės įgaliota institucija, o
 kai atliekami kultūros paveldo statinio tvarkomieji statybos darbai ar statinio
@@ -2956,21 +3059,10 @@ pakeitimai:
 Žin., 2006, Nr. 116-4402 (2006-10-31)
 [Nr. XI-421](../../pakeitimai/2009/XI-421.md), 2009-09-22, Žin., 2009, Nr. 117-4993 (2009-10-01)
 
-32 straipsnis. Visuomenės informavimas apie
-visuomenei svarbių statinių statybos
+32
+straipsnis. Visuomenės informavimas apie visuomenei svarbių statinių projektavimo
 pradžią
-ir jo padariniai
-1. Statytojas
-(užsakovas) privalo informuoti visuomenę apie visuomenei svarbių statinių
-projektavimo pradžią. Šių statinių sąrašus (nurodant statinių paskirtį) ir
-informavimo tvarką nustato Vyriausybės įgaliota institucija.
-2. Neteko galios
-nuo 2010 m. sausio 1 d.
-[32 straipsnio redakcija nuo
-2012-09-01]
-32 straipsnis. Visuomenės informavimas
-apie visuomenei svarbių statinių projektavimo pradžią ir visuomenės
-dalyvavimas svarstant šių statinių projektus
+ir visuomenės dalyvavimas svarstant šių statinių projektus
 Savivaldybės administracijos direktorius (jo įgaliotas
 savivaldybės administracijos valstybės tarnautojas) privalo informuoti visuomenę apie visuomenei svarbių
 statinių projektavimo pradžią. Šių statinių sąrašus (nurodant statinių
@@ -2983,9 +3075,9 @@ pakeitimai:
 
 33
 straipsnis. Statinio statybos sustabdymas
-1. Valstybinė teritorijų
-planavimo ir statybos inspekcija prie Aplinkos ministerijos turi teisę
-sustabdyti statinio statybą savo iniciatyva arba kai reikalauja:
+1. Valstybinė
+teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos turi
+teisę sustabdyti statinio statybą savo iniciatyva arba kai reikalauja:
 1) savivaldybės
 administracijos direktorius;
 2) Vyriausybės
@@ -3062,8 +3154,8 @@ perregistruotas statybos leidimas, statinį įsigijęs fizinis ar juridinis asmu
 turi pateikti savivaldybės administracijos direktoriui (jo įgaliotam
 savivaldybės administracijos valstybės tarnautojui) dokumentus, nurodytus šio
 Įstatymo 23 straipsnio 6 dalies 2, 3, 8 punktuose (kitus šioje dalyje nurodytus
-dokumentus privaloma pateikti tik tuo atveju, kai keičiamas statinio projektas),
-statinio perleidimo sutartį, nurodytą šio straipsnio 1 dalyje.
+dokumentus privaloma pateikti tik tuo atveju, kai keičiamas statinio
+projektas), statinio perleidimo sutartį, nurodytą šio straipsnio 1 dalyje.
 4. Kai
 perleidžiama nebaigto statyti, rekonstruoti ar kapitališkai remontuojamo
 statinio dalis, statybos leidimas neperregistruojamas. Perleistos dalies
@@ -3118,7 +3210,8 @@ pakeitimai:
 [Nr. X-857](../../pakeitimai/2006/X-857.md), 2006-10-17,
 Žin., 2006, Nr. 116-4402 (2006-10-31)
 [Nr. XI-501](../../pakeitimai/2009/XI-501.md), 2009-11-19, Žin., 2009, Nr. 144-6352 (2009-12-05)
-[Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
+[Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02,
+Žin., 2010, Nr. 84-4401 (2010-07-15)
 
 DEŠIMTASIS SKIRSNIS
 STATINIO
@@ -3142,18 +3235,11 @@ garantinį terminą nustatytus defektus.
 Garantinis terminas sustabdomas tam laikui, kurį statinys negalėjo būti
 naudojamas dėl nustatytų defektų, už kuriuos atsako rangovas.
 4.
-Statinyje naudojamų statybos produktų ir įrenginių, kurie nesusiję su šio
-Įstatymo 4 straipsnio 1 dalies reikalavimais (išskyrus statybos produktus ir
-įrenginius, kurie yra paslėptose statinio konstrukcijose), garantinis terminas
-nustatomas tiekėjo išduodamuose dokumentuose.
+(neteko galios). [Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
+Straipsnio
+pakeitimai:
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
-VIENUOLIKTASIS SKIRSNIS
-STATINIO
-PROJEKTUOTOJO IR
-RANGOVO
-CIVILINĖS ATSAKOMYBĖS DRAUDIMAS
-[Skirsnio pavadinimo redakcija
-nuo 2012-09-01]
 VIENUOLIKTASIS
 SKIRSNIS
 STATINIO
@@ -3163,58 +3249,8 @@ Skirsnio
 pavadinimo pakeitimai:
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
 
-37 straipsnis.
-Draudimo objektas ir draudimo sutartys
-1.
-Statinio projektuotojo ir rangovo civilinė atsakomybė draudžiama privalomuoju
-draudimu, neatsižvelgiant į projektavimo ir statybos finansavimo šaltinius,
-statinio nuosavybės formą bei statinio projektuotojo, rangovo ir statytojo
-(užsakovo) juridinį statusą.
-2.
-Draudimo objektas yra statinio projektuotojo ir rangovo civilinė atsakomybė už
-jų padarytą žalą statytojui (užsakovui) ir tretiesiems asmenims. Statinio
-projektuotojo ir rangovo civilinės atsakomybės draudimas apima taip pat jų
-subrangovų civilinės atsakomybės draudimą.
-3.
-Tuo atveju, kai statytojas (užsakovas) nesudaro su projektuotoju projektavimo
-sutarties visam statinio projektui parengti, bet sudaro sutartis su skirtingais
-projektuotojais statinio projekto atskiroms dalims parengti, kiekvieno
-projektuotojo civilinė atsakomybė draudžiama atskirai.
-4.
-Tuo atveju, kai statytojas (užsakovas) nesudaro su rangovu rangos sutarties
-visiems statinio statybos darbams vykdyti, bet sudaro sutartis su skirtingais
-rangovais atskiriems statybos darbams vykdyti, kiekvieno rangovo civilinė
-atsakomybė draudžiama atskirai.
-5. Draudimo
-sutarties šalys yra draudėjas (statinio projektuotojas ar rangovas) ir draudikas,
-kuris teisės aktų nustatyta tvarka turi teisę vykdyti statinio
-projektuotojo ir rangovo civilinės atsakomybės
-privalomąjį draudimą.
-6. Projektuojant
-ir statant nesudėtingus statinius ir atliekant statinio paprastąjį remontą,
-draustis privalomuoju statinio projektuotojo ir rangovo civilinės atsakomybės
-draudimu nebūtina. Taip pat neprivaloma draustis juridiniams ir fiziniams
-asmenims, atliekantiems statybos darbus ūkio būdu.
-7. Draudimo
-galiojimo terminai nustatomi Lietuvos banko tvirtinamose Statinio
-projektuotojo civilinės atsakomybės privalomojo
-draudimo taisyklėse ir Rangovo civilinės atsakomybės privalomojo draudimo taisyklėse.
-8. Statinio
-projektuotojo ir rangovo civilinės atsakomybės privalomojo draudimo sutartys
-sudaromos pagal Lietuvos
-banko
-patvirtintas Statinio projektuotojo civilinės atsakomybės privalomojo draudimo
-taisykles ir Rangovo civilinės atsakomybės privalomojo draudimo taisykles.
-9.
-Jei
-draudimo sutartis buvo nutraukta ar pasibaigė anksčiau, negu nurodyta draudimo
-liudijime (polise), draudėjas privalo sudaryti naują draudimo sutartį.
-10.
-Statinio projektuotojo civilinės atsakomybės privalomojo draudimo ir rangovo
-civilinės atsakomybės privalomojo draudimo įmokų dydžiai nustatomi draudimo
-sutartyse.
-[37 straipsnio redakcija nuo 2012-09-01]
-37 straipsnis. Draudimo objektas ir draudimo sutartys
+37 straipsnis. Draudimo
+objektas ir draudimo sutartys
 1.
 Statinio projektuotojo, statinio statybos techninio prižiūrėtojo
 ir rangovo civilinė atsakomybė draudžiama privalomuoju draudimu,
@@ -3224,9 +3260,9 @@ statybos techninio prižiūrėtojo, rangovo ir
 statytojo (užsakovo) juridinį statusą.
 2.
 Draudimo objektas yra statinio projektuotojo, statinio
-statybos techninio prižiūrėtojo ir rangovo civilinė
-atsakomybė už jų padarytą žalą statytojui (užsakovui) ir tretiesiems asmenims.
-Statinio projektuotojo, statinio statybos techninio prižiūrėtojo
+statybos techninio prižiūrėtojo ir rangovo
+civilinė atsakomybė už jų padarytą žalą statytojui (užsakovui) ir tretiesiems
+asmenims. Statinio projektuotojo, statinio statybos techninio prižiūrėtojo
 ir rangovo civilinės atsakomybės draudimas apima taip pat jų subrangovų
 civilinės atsakomybės draudimą.
 3.
@@ -3238,9 +3274,9 @@ projektuotojo civilinė atsakomybė draudžiama atskirai.
 Tuo atveju, kai statytojas (užsakovas) nesudaro su statinio
 statybos techniniu prižiūrėtoju sutarties viso
 statinio statybos techninei priežiūrai vykdyti, bet
-sudaro sutartis su skirtingais statinio statybos techniniais prižiūrėtojais atskirų statybos darbų ar statinio
-dalių statybos techninei priežiūrai vykdyti,
-kiekvieno statinio statybos techninio prižiūrėtojo civilinė atsakomybė draudžiama atskirai.
+sudaro sutartis su skirtingais statinio statybos techniniais
+prižiūrėtojais atskirų statybos darbų ar statinio dalių statybos techninei priežiūrai vykdyti, kiekvieno statinio statybos techninio
+prižiūrėtojo civilinė atsakomybė draudžiama atskirai.
 5.
 Tuo atveju, kai statytojas (užsakovas) nesudaro su rangovu rangos sutarties
 visiems statinio statybos darbams vykdyti, bet sudaro sutartis su skirtingais
@@ -3256,8 +3292,8 @@ privalomąjį draudimą.
 7.
 Projektuojant ir statant nesudėtingus statinius ir atliekant statinio
 paprastąjį remontą, draustis privalomuoju statinio projektuotojo, statinio statybos techninio prižiūrėtojo ir rangovo
-civilinės atsakomybės draudimu nebūtina, taip pat neprivaloma draustis juridiniams
-ir fiziniams asmenims, atliekantiems statybos darbus ūkio būdu.
+civilinės atsakomybės draudimu nebūtina, taip pat neprivaloma draustis
+juridiniams ir fiziniams asmenims, atliekantiems statybos darbus ūkio būdu.
 8. Draudimo
 galiojimo terminai nustatomi draudimo veiklos priežiūros institucijos tvirtinamose
 statinio projektuotojo civilinės atsakomybės
@@ -3287,29 +3323,8 @@ pakeitimai:
 [Nr. XI-1699](../../pakeitimai/2011/XI-1699.md), 2011-11-17, Žin., 2011, Nr. 146-6845 (2011-12-01)
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
 
-38 straipsnis. Statinio
-projektuotojo civilinės atsakomybės privalomasis draudimas
-1.
-Kai draudėjas yra statinio projektuotojas, draudikas pagal privalomąjį
-civilinės atsakomybės draudimą atlygina draudimo išmokomis statytojui
-(užsakovui) ir tretiesiems asmenims draudėjo padarytą žalą asmens sveikatai
-arba žalą, atsiradusią dėl gyvybės atėmimo, bei žalą turtui.
-2.
-Draudimo išmokos mokamos tik atsitikus draudiminiam įvykiui, remiantis šį įvykį
-patvirtinančiais oficialiais dokumentais.
-3.
-Draudiminius ir nedraudiminius įvykius nustato statinio projektuotojo civilinės
-atsakomybės privalomojo draudimo taisyklės.
-4.
-Draudėjas civilinę atsakomybę turi apdrausti pagal kiekvieną statinio projektą
-atskirai arba pagal projektavimo įmonės projektavimo darbų mastą per metus.
-5. Draudėjo
-privalomojo civilinės atsakomybės draudimo minimalios sumos nustatomos
-projektuotojo civilinės atsakomybės privalomojo draudimo taisyklėse.
-[38 straipsnio redakcija nuo
-2012-09-01]
-38
-straipsnis. Statinio projektuotojo civilinės atsakomybės privalomasis draudimas
+38 straipsnis. Statinio projektuotojo
+civilinės atsakomybės privalomasis draudimas
 1.
 Pagal statinio projektuotojo civilinės atsakomybės privalomąjį draudimą draudikas atlygina
 statytojui (užsakovui) ir tretiesiems asmenims draudėjo padarytą žalą asmens
@@ -3324,22 +3339,20 @@ draudimo taisyklėse.
 4.
 Draudėjas civilinę atsakomybę turi apdrausti pagal kiekvieną statinio projektą
 atskirai arba pagal projektavimo įmonės projektavimo darbų mastą per metus.
-5. Draudėjo privalomojo
-civilinės atsakomybės draudimo minimalios sumos nustatomos projektuotojo
-civilinės atsakomybės privalomojo draudimo taisyklėse.
+5. Draudėjo
+privalomojo civilinės atsakomybės draudimo minimalios sumos nustatomos
+projektuotojo civilinės atsakomybės privalomojo draudimo taisyklėse.
 Straipsnio
 pakeitimai:
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
 
-[Papildyta 381 straipsniu
-nuo 2012-09-01]
 381
 straipsnis. Statinio statybos techninio prižiūrėtojo civilinės atsakomybės privalomasis draudimas
 1.
-Pagal statinio statybos techninio prižiūrėtojo civilinės atsakomybės privalomąjį
-draudimą draudikas atlygina statytojui (užsakovui) ir tretiesiems asmenims
-draudėjo padarytą žalą asmens sveikatai arba žalą, atsiradusią dėl gyvybės
-atėmimo, ir žalą turtui.
+Pagal statinio statybos techninio prižiūrėtojo civilinės atsakomybės
+privalomąjį draudimą draudikas atlygina statytojui (užsakovui) ir tretiesiems
+asmenims draudėjo padarytą žalą asmens sveikatai arba žalą, atsiradusią dėl
+gyvybės atėmimo, ir žalą turtui.
 2.
 Draudimo išmokos mokamos tik atsitikus draudžiamajam įvykiui, remiantis šį
 įvykį patvirtinančiais oficialiais dokumentais.
@@ -3353,36 +3366,13 @@ kurio statybos
 techninę priežiūrą atlieka.
 5. Draudėjo
 civilinės atsakomybės privalomojo draudimo minimalios sumos nustatomos statinio
-statybos techninio prižiūrėtojo civilinės atsakomybės privalomojo draudimo
-taisyklėse.
+statybos techninio prižiūrėtojo civilinės atsakomybės privalomojo draudimo taisyklėse.
 Papildyta
 straipsniu:
 [Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
 
-39 straipsnis.
-Rangovo civilinės atsakomybės privalomasis draudimas
-1.
-Kai draudėjas yra rangovas, draudikas pagal privalomąjį civilinės atsakomybės
-draudimą atlygina draudimo išmokomis statytojui (užsakovui) ir tretiesiems
-asmenims draudėjo padarytą žalą asmens sveikatai arba žalą, atsiradusią dėl
-gyvybės atėmimo, bei žalą turtui. Tuo atveju, kai draudėjas pats atlygina
-padarytą žalą, draudikas išmoka draudimo išmokas draudėjui.
-2.
-Draudimo išmokos mokamos tik atsitikus draudiminiam įvykiui, remiantis šį įvykį
-patvirtinančiais oficialiais dokumentais.
-3.
-Draudiminius ir nedraudiminius įvykius nustato rangovo civilinės atsakomybės
-privalomojo draudimo taisyklės.
-4.
-Draudėjas civilinę atsakomybę turi atskirai apdrausti dėl kiekvieno statomo
-statinio, dėl kurio sudaryta rangos sutartis.
-5. Draudėjo
-privalomojo civilinės atsakomybės draudimo minimalios sumos nustatomos rangovo
-civilinės atsakomybės privalomojo draudimo taisyklėse.
-[39 straipsnio redakcija nuo
-2012-09-01]
-39
-straipsnis. Rangovo civilinės atsakomybės privalomasis draudimas
+39 straipsnis. Rangovo civilinės
+atsakomybės privalomasis draudimas
 1.
 Pagal rangovo civilinės
 atsakomybės privalomąjį draudimą draudikas atlygina statytojui (užsakovui)
@@ -3391,10 +3381,8 @@ atsiradusią dėl gyvybės atėmimo, ir žalą turtui.
 2.
 Draudimo išmokos mokamos tik atsitikus draudžiamajam
 įvykiui, remiantis šį įvykį patvirtinančiais oficialiais dokumentais.
-3.
-Draudžiamieji ir nedraudžiamieji
-įvykiai nustatomi statinio projektuotojo civilinės atsakomybės privalomojo
-draudimo taisyklėse.
+3. Draudžiamieji ir nedraudžiamieji įvykiai nustatomi rangovo civilinės
+atsakomybės privalomojo draudimo taisyklėse.
 4.
 Draudėjas civilinę atsakomybę turi atskirai apdrausti dėl kiekvieno statomo
 statinio, dėl kurio sudaryta rangos sutartis.
@@ -3403,8 +3391,8 @@ privalomojo civilinės atsakomybės draudimo minimalios sumos nustatomos rangovo
 civilinės atsakomybės privalomojo draudimo taisyklėse.
 Straipsnio
 pakeitimai:
-[Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12,
-Žin., 2012, Nr. 76-3921 (2012-06-30)
+[Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 Įstatymas
 papildytas nauju dvyliktuoju skirsniu:
@@ -3422,12 +3410,12 @@ naudotojai privalo:
 statinį (jo patalpas) pagal paskirtį, išskyrus Vyriausybės nustatytus atvejus
 ir tvarką;
 2) (neteko galios nuo 2010 m. spalio 1 d.);
-3) laikytis
-normatyviniuose statybos techniniuose dokumentuose ar normatyviniuose statinio
-saugos ir paskirties dokumentuose nustatytų statinio naudojimo ir priežiūros
-reikalavimų, kad būtų išlaikytos statinio (jo dalių, inžinerinių sistemų)
-savybės, atitinkančios esminius statinio reikalavimus pagal šio Įstatymo 4
-straipsnį;
+3)
+laikytis normatyviniuose statybos techniniuose dokumentuose ar normatyviniuose
+statinio saugos ir paskirties dokumentuose nustatytų statinio naudojimo ir
+priežiūros reikalavimų, kad būtų išlaikytos statinio (jo dalių, inžinerinių
+sistemų) savybės, atitinkančios Reglamente (ES) Nr. 305/2011 nustatytus
+esminius statinių reikalavimus;
 4) šio ir kitų
 įstatymų nustatyta tvarka organizuoti ir (ar) atlikti statinio techninę
 priežiūrą;
@@ -3444,9 +3432,9 @@ Straipsnio
 pakeitimai:
 [Nr. X-1111](../../pakeitimai/2007/X-1111.md), 2007-05-03, Žin., 2007, Nr. 55-2127 (2007-05-19)
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
-[Nr. XI-1376](../../pakeitimai/2011/XI-1376.md), 2011-05-12,
-Žin., 2011, Nr. 62-2937 (2011-05-24)
+[Nr. XI-1376](../../pakeitimai/2011/XI-1376.md), 2011-05-12, Žin., 2011, Nr. 62-2937 (2011-05-24)
 [Nr. XI-1465](../../pakeitimai/2011/XI-1465.md), 2011-06-20, Žin., 2011, Nr. 78-3802 (2011-06-30)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 41
 straipsnis. Statinių techninė priežiūra ir techninės priežiūros taisyklės
@@ -3457,14 +3445,15 @@ prižiūrėtoją. Statinio techninis prižiūrėtojas gali būti paskirtas ir ki
 2. Nesudėtingų
 statinių, taip pat 1–2 butų gyvenamųjų namų ir jų priklausinių bei statinių,
 esančių kaimo namų valdoje, taip pat įrašytų į Vyriausybės įgaliotos
-institucijos patvirtintą sąrašą žemės ūkio paskirties pastatų techninę
-priežiūrą gali atlikti patys naudotojai, nepaskirdami pastato techninio
-prižiūrėtojo. Minėtiems naudotojams kvalifikaciniai reikalavimai nekeliami.
-3. Statinio
-techninis prižiūrėtojas, atlikdamas konkretaus statinio techninę priežiūrą,
-vykdo organizacines ir technines priemones statinio techninei būklei palaikyti,
-kad būtų užtikrinti šio Įstatymo 4 straipsnio 1 dalyje nustatyti statinio
-esminiai reikalavimai per ekonomiškai pagrįstą statinio naudojimo trukmę.
+institucijos patvirtintą sąrašą žemės ūkio paskirties pastatų techninę priežiūrą
+gali atlikti patys naudotojai, nepaskirdami pastato techninio prižiūrėtojo.
+Minėtiems naudotojams kvalifikaciniai reikalavimai nekeliami.
+3.
+Statinio techninis prižiūrėtojas, atlikdamas konkretaus statinio techninę
+priežiūrą, vykdo organizacines ir technines priemones statinio techninei būklei
+palaikyti, kad būtų užtikrinti Reglamente (ES) Nr. 305/2011 nustatyti
+esminiai statinių reikalavimai per ekonomiškai pagrįstą statinio naudojimo
+trukmę.
 4. Statinių
 techninės priežiūros taisykles ir kvalifikacinius reikalavimus statinio
 techniniam prižiūrėtojui nustato Vyriausybės įgaliotos institucijos,
@@ -3472,8 +3461,8 @@ atsižvelgdamos į statinių paskirtį ir jų konstrukcijos sudėtingumą.
 5. Statinio
 techninę priežiūrą sudaro:
 1) nuolatinis
-statinio būklės stebėjimas, kurio tikslas – nustatyti vizualiai pastebimus statinio
-būklės pokyčius statinio naudojimo metu;
+statinio būklės stebėjimas, kurio tikslas – nustatyti vizualiai pastebimus
+statinio būklės pokyčius statinio naudojimo metu;
 2) statinio
 periodinės ir specializuotos apžiūros, kurių tikslas – nustatyti statinio
 techninės būklės pokyčius per tam tikrą laiką arba kitais atvejais, jeigu
@@ -3489,6 +3478,9 @@ gyvybei ar aplinkai, atsižvelgdamas į grėsmės pobūdį ar įvykus statinio
 avarijai, statinio naudotojas ir (ar) statinio techninis prižiūrėtojas privalo
 imtis priemonių žmonėms apsaugoti ir kitų šio Įstatymo 25 straipsnio 2 dalyje
 nurodytų priemonių.
+Straipsnio
+pakeitimai:
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 42
 straipsnis. Statinių naudojimo priežiūra
@@ -3506,10 +3498,10 @@ straipsnio 1 dalies 2 punkte, – savivaldybių administracijos;
 4) statinių įrangos ir paskirties
 reikalavimų įgyvendinimo priežiūrą atlieka saugos ir paskirties reikalavimų
 valstybinės priežiūros institucijos.
-2. Statinių naudojimo priežiūrą atliekantys
-viešojo administravimo subjektai tikrina, kaip statinių naudotojai vykdo šio
-Įstatymo ir kitų įstatymų bei teisės aktų nustatytus statinių techninės
-priežiūros ir naudojimo bei statinių saugos reikalavimus.
+2. Statinių naudojimo priežiūrą
+atliekantys viešojo administravimo subjektai tikrina, kaip statinių naudotojai
+vykdo šio Įstatymo ir kitų įstatymų bei teisės aktų nustatytus statinių
+techninės priežiūros ir naudojimo bei statinių saugos reikalavimus.
 3. Viešojo administravimo subjektas,
 atliekantis statinio naudojimo priežiūrą, turi teisę:
 1) paaiškėjus, kad statinio būklė
@@ -3529,9 +3521,9 @@ eismas, jei kyla pavojus aplinkai, viešajai tvarkai, asmens ar valstybės
 saugumui;
 4) Administracinių teisės pažeidimų
 kodekso nustatytais atvejais ir tvarka surašyti administracinių teisės
-pažeidimų protokolus, nagrinėti administracinių teisės pažeidimų bylas ir
-skirti administracines nuobaudas arba teikti administracinių teisės pažeidimų
-bylas teismui;
+pažeidimų protokolus, nagrinėti administracinių teisės pažeidimų bylas ir skirti
+administracines nuobaudas arba teikti administracinių teisės pažeidimų bylas
+teismui;
 5) savo funkcijoms atlikti netrukdomai patekti į
 naudojamą statinį, išskyrus butus ir kitas gyvenamąsias patalpas, apžiūrėti jį,
 gauti su statinio naudojimu ir jo technine priežiūra susijusius dokumentus;
@@ -3559,8 +3551,7 @@ jiems pavestas kitas statinio naudojimo priežiūros funkcijas.
 5.
 Statinių naudojimo priežiūrą atliekantys subjektai informaciją apie statinių
 naudojimo priežiūros vykdymą Aplinkos ministerijos nustatyta tvarka teikia
-Valstybinei teritorijų planavimo ir statybos inspekcijai prie Aplinkos
-ministerijos.
+Valstybinei teritorijų planavimo ir statybos inspekcijai prie Aplinkos ministerijos.
 6. Statinių naudojimo
 priežiūros atlikimo tvarką nustato Aplinkos ministerija.
 7. Viešojo
@@ -3601,22 +3592,9 @@ nustato normatyviniai statybos ir specialieji techniniai dokumentai, kuriuos,
 atsižvelgdamos į statinio paskirtį ir jo konstrukcijos sudėtingumą, tvirtina
 Vyriausybės įgaliotos institucijos.
 
-43(1) straipsnis. Minimalūs pastatų
-energinio naudingumo reikalavimai ir pastatų energinio naudingumo
+431 straipsnis. Minimalūs
+pastatų energinio naudingumo reikalavimai ir pastatų energinio naudingumo
 sertifikavimas
-1. Minimalūs
-pastatų energinio naudingumo reikalavimai privalomi:
-1) naujai
-statomiems pastatams;
-2) rekonstruojamiems ar kapitališkai remontuojamiems
-pastatams, kurių bendras naudingasis vidaus patalpų plotas didesnis kaip 1000
-kvadratinių metrų ir kurių rekonstravimo ar kapitalinio remonto metu atliekamų
-darbų, susijusių su pastato energinio efektyvumo pagerinimu, kaina sudaro
-daugiau kaip 25 procentus pastato vertės, neįskaitant žemės sklypo, ant kurio
-stovi pastatas, vertės. Šio punkto reikalavimai taikomi tiek, kiek tai
-techniškai, funkciniu požiūriu ir ekonomiškai įmanoma.
-1
-dalies redakcija nuo 2013-01-09:
 1. Minimalūs
 pastatų energinio naudingumo reikalavimai privalomi:
 1) naujiems
@@ -3627,7 +3605,6 @@ sistemų fizinės ir energinės savybės, kaina sudaro daugiau kaip 25 procentus
 neįskaitant žemės sklypo, ant kurio stovi pastatas, vertės. Šio punkto
 reikalavimai taikomi tiek, kiek tai techniškai, funkciniu požiūriu ir
 ekonomiškai įmanoma.
-
 2. Minimalūs privalomi pastatų energinio naudingumo
 reikalavimai nenustatomi:
 1) pastatams,
@@ -3648,28 +3625,6 @@ poilsio paskirties, sodų paskirties pastatams, naudojamiems ne ilgiau kaip
 keturis mėnesius per metus;
 7) nešildomiems
 pastatams.
-*3. Pastatų energinio naudingumo
-sertifikavimas privalomas:
-1) statant,
-parduodant ar išnuomojant pastatus. Pastato statytojas (užsakovas) ar
-savininkas pirkėjui ar nuomininkui šių pageidavimu pateikia pastato energinio
-naudingumo sertifikatą, kurio galiojimo laikas turi būti ne ilgesnis kaip 10
-metų. Šio punkto nuostatos taikomos ir parduodant ar išnuomojant pastato dalis
-(butus, kitos paskirties atskiro naudojimo patalpas); šiuo atveju pastato
-dalies energinio naudingumo sertifikatas gali būti išduodamas vadovaujantis
-viso pastato su bendra šildymo sistema sertifikatu arba tokio paties buto tame
-pačiame daugiabučiame pastate sertifikatu;
-2) didesniems
-kaip 1000 kvadratinių metrų naudingojo vidaus patalpų ploto viešbučių,
-administracinės, prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo,
-gydymo ir poilsio paskirties pastatams. Šiuose pastatuose gerai matomoje
-vietoje turi būti iškabintas žmonėms gerai įžiūrimas ne senesnis kaip 10 metų
-pastato energinio naudingumo sertifikatas.
-*Pastaba. 43(1) straipsnio 3 dalyje nurodytais
-atvejais pastatai sertifikuojami nuo 2009 m. sausio 1 d., išskyrus naujai
-statomus pastatus, kurie privalo būti sertifikuojami nuo 2007 m. sausio 1 d.
-3
-dalies redakcija nuo 2013-01-09:
 3. Pastatų
 energinio naudingumo sertifikavimas privalomas:
 1) užbaigus
@@ -3701,8 +3656,8 @@ energinio naudingumo sertifikatas – tokio paties buto tame pačiame
 daugiabučiame pastate energinio naudingumo sertifikatu arba tipiniu Vyriausybės
 įgaliotos institucijos parengtu ir paskelbtu energinio naudingumo sertifikatu,
 priskiriant žemiausią energinio naudingumo klasę;
-4) didesniems kaip
-500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesniems kaip 250
+4) didesniems
+kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesniems kaip 250
 kvadratinių metrų) naudingojo vidaus patalpų ploto viešbučių, administracinės,
 prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo, sporto, gydymo ir
 poilsio paskirties pastatams. Šiuose pastatuose gerai matomoje vietoje turi
@@ -3712,15 +3667,9 @@ ir pastatams, kurių didesnę kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9
 – didesnę kaip 250 kvadratinių metrų) naudingojo vidaus patalpų ploto dalį
 sudaro viešbučių, administracinės, prekybos, paslaugų, maitinimo, transporto,
 kultūros, mokslo, sporto, gydymo ir poilsio paskirties patalpos.
-
 4. Energinio
 naudingumo sertifikavimas neprivalomas šio straipsnio 2 dalyje išvardytiems
 pastatams.
-5. Minimalius privalomus pastatų
-energinio naudingumo reikalavimus ir pastatų energinio naudingumo sertifikavimo
-tvarką ir sąlygas nustato Vyriausybė ar jos įgaliota institucija.
-5
-dalies redakcija nuo 2013-01-09:
 5. Pastato energinio naudingumo sertifikatas galioja ne ilgiau kaip 10
 metų. Minimalius
 privalomus pastatų energinio naudingumo reikalavimus, pastatų energinio
@@ -3729,13 +3678,11 @@ sertifikavimo priežiūros tvarką nustato Vyriausybė arba jos įgaliota
 institucija. Po 2018 m.
 gruodžio 31 d. valstybės ir savivaldybių institucijų, įstaigų ir įmonių statomi
 nauji, o po 2020 m. gruodžio 31 d. visi statomi nauji pastatai turi būti
-energijos beveik nevartojantys pastatai, kaip jie suprantami pagal Lietuvos
-Respublikos atsinaujinančių išteklių energetikos įstatymą. Reikalavimus
-energijos beveik nevartojantiems pastatams nustato Vyriausybė arba jos
-įgaliotos institucijos. Pastatų
-energinio naudingumo sertifikavimą prižiūrinčias institucijas ir jų funkcijas
-sertifikavimo priežiūros srityje nustato Aplinkos ministerija.
-
+energijos beveik nevartojantys pastatai, kaip jie suprantami pagal Lietuvos Respublikos
+atsinaujinančių išteklių energetikos įstatymą. Reikalavimus energijos beveik
+nevartojantiems pastatams nustato Vyriausybė arba jos įgaliotos institucijos. Pastatų energinio naudingumo
+sertifikavimą prižiūrinčias institucijas ir jų funkcijas sertifikavimo
+priežiūros srityje nustato Aplinkos ministerija.
 6.
 Pastatų energinio naudingumo sertifikavimą atlieka atestuoti fiziniai asmenys –
 pastatų energinio naudingumo sertifikavimo ekspertai. Pastatų energinio
@@ -3779,10 +3726,10 @@ Atestavimą atliekanti organizacija gali sustabdyti kvalifikacijos atestato
 galiojimą 6 mėnesiams šiais atvejais:
 1) kai paaiškėja, kad kvalifikacijos atestato turėtojas neatitinka
 nustatytų kvalifikacinių reikalavimų;
-2) kai nustatoma, kad asmuo, vykdydamas atestate nurodytą veiklą,
-pažeidė normatyvinių statybos techninių dokumentų, statinio saugos ir
+2) kai nustatoma, kad asmuo, vykdydamas atestate nurodytą
+veiklą, pažeidė normatyvinių statybos techninių dokumentų, statinio saugos ir
 paskirties dokumentų reikalavimus, kurie nesusiję su esminių projekto
-sprendinių reikalavimais arba esminiais statinio reikalavimais;
+sprendinių reikalavimais arba esminiais statinių reikalavimais;
 3) kai asmuo, turintis kvalifikacijos atestatą, netobulino savo
 kvalifikacijos pagal šio straipsnio 8 dalies reikalavimus arba nevykdė kitų šio
 straipsnio 8 dalyje nustatytų reikalavimų.
@@ -3790,9 +3737,9 @@ straipsnio 8 dalyje nustatytų reikalavimų.
 atestato galiojimą šiais atvejais:
 1) už Lietuvos Respublikos įstatymų, normatyvinių statybos techninių
 dokumentų, statinio saugos ir paskirties dokumentų reikalavimų šiurkščius
-pažeidimus. Šiurkščiais pažeidimais
-laikomi įstatymų, kitų teisės aktų pažeidimai, dėl kurių atsirado ar galėjo atsirasti žala tretiesiems asmenims ar jų
-turtui;
+pažeidimus. Šiurkščiais pažeidimais laikomi
+įstatymų, kitų teisės aktų pažeidimai,
+dėl kurių atsirado ar galėjo atsirasti žala tretiesiems asmenims ar jų turtui;
 2) kai paaiškėja, kad buvo pateikti melagingi duomenys kvalifikacijos
 atestatui gauti;
 3) kai to prašo kvalifikacijos atestato turėtojas;
@@ -3825,8 +3772,8 @@ papildytas straipsniu:
 Straipsnio
 pakeitimai:
 [Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26, Žin., 2011, Nr. 72-3476 (2011-06-14)
-[Nr. XI-2031](../../pakeitimai/2012/XI-2031.md), 2012-05-22,
-Žin., 2012, Nr. 63-3170 (2012-06-05)
+[Nr. XI-2031](../../pakeitimai/2012/XI-2031.md), 2012-05-22, Žin., 2012, Nr. 63-3170 (2012-06-05)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 TRYLIKTASIS
 SKIRSNIS
@@ -3858,7 +3805,8 @@ pakeitimai:
 
 Įstatymas
 papildytas skirsniu:
-[Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
+[Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02,
+Žin., 2010, Nr. 84-4401 (2010-07-15)
 KETURIOLIKTASIS SKIRSNIS
 JURIDINIŲ
 ASMENŲ ATSAKOMYBĖ UŽ ĮSTATYMO PAŽEIDIMUS
@@ -3877,33 +3825,35 @@ Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šio
 straipsnio 1 dalyje numatytus pažeidimus, skiriama bauda nuo penkiolikos
 tūkstančių iki trisdešimties tūkstančių litų.
 
-47 straipsnis. Juridinių asmenų
-atsakomybė už teisės aktų, nustatančių statinio projektavimui, statinio
-projekto ekspertizei ir statinio ekspertizei taikomus reikalavimus, pažeidimus
-1.
-Už statinio projekto, kurio sprendiniai prieštarauja esminiams su statinio sauga
-susijusiems statinio reikalavimams ar teritorijų planavimo dokumentų
+47 straipsnis.
+Juridinių asmenų atsakomybė už teisės aktų, nustatančių statinio projektavimui,
+statinio projekto ekspertizei ir statinio ekspertizei taikomus reikalavimus,
+pažeidimus
+1. Už statinio projekto, kurio sprendiniai prieštarauja
+esminiams su statinio sauga susijusiems statinių reikalavimams ar teritorijų planavimo dokumentų
 sprendiniams, pateikimą statinio projekto užsakovui skiriama bauda statinio
 projektuotojams nuo trijų tūkstančių iki penkiolikos tūkstančių litų. Už tokius
 pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje dalyje
 numatytus pažeidimus, skiriama bauda nuo šešių tūkstančių iki trisdešimties
 tūkstančių litų.
-2.
-Už statinio projekto, kurio sprendiniai prieštarauja esminiams su statinio
-sauga susijusiems statinio reikalavimams ar teritorijų planavimo dokumentų
+ 2. Už statinio projekto, kurio sprendiniai prieštarauja
+esminiams su statinio sauga susijusiems statinių reikalavimams ar teritorijų planavimo dokumentų
 sprendiniams, ekspertizės akto su teigiamu statinio projekto įvertinimu
 pateikimą statinio projekto ekspertizės užsakovui skiriama bauda statinio
-projekto ekspertizės rangovams nuo dešimties tūkstančių iki dvidešimties tūkstančių
-litų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už
-šio straipsnio 3 dalyje numatytus pažeidimus, skiriama bauda nuo dvidešimties
-tūkstančių iki keturiasdešimties tūkstančių litų.
-3.
-Už statinio ekspertizės akto, neatitinkančio teisės aktų nustatytų reikalavimų,
+projekto ekspertizės rangovams nuo dešimties tūkstančių iki dvidešimties
+tūkstančių litų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto
+bauda už šio straipsnio 3 dalyje numatytus pažeidimus, skiriama bauda nuo
+dvidešimties tūkstančių iki keturiasdešimties tūkstančių litų.
+3. Už
+statinio ekspertizės akto, neatitinkančio teisės aktų nustatytų reikalavimų,
 pateikimą statinio ekspertizės užsakovui skiriama bauda statinio ekspertizės
 rangovams nuo keturių tūkstančių iki penkiolikos tūkstančių litų. Už tokius
 pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje dalyje
 numatytus pažeidimus, skiriama bauda nuo dešimties tūkstančių iki trisdešimties
 tūkstančių litų.
+Straipsnio
+pakeitimai:
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 48 straipsnis. Juridinių asmenų atsakomybė už savavališką statybą
 1.
@@ -3924,11 +3874,11 @@ penkių tūkstančių iki penkiolikos tūkstančių litų. Už tokius pačius ve
 padarytus juridinio asmens, bausto bauda už šioje dalyje numatytus pažeidimus,
 skiriama bauda nuo dešimties tūkstančių iki trisdešimties tūkstančių litų.
 4.
-Už naujo neypatingo statinio savavališką statybą saugomoje teritorijoje skiriama
-bauda statytojams nuo dešimties tūkstančių iki dvidešimties tūkstančių litų. Už
-tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje
-dalyje numatytus pažeidimus, skiriama bauda nuo penkiolikos tūkstančių iki
-trisdešimties tūkstančių litų.
+Už naujo neypatingo statinio savavališką statybą saugomoje teritorijoje
+skiriama bauda statytojams nuo dešimties tūkstančių iki dvidešimties tūkstančių
+litų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už
+šioje dalyje numatytus pažeidimus, skiriama bauda nuo penkiolikos tūkstančių
+iki trisdešimties tūkstančių litų.
 5.
 Už naujo nesudėtingo statinio savavališką statybą skiriama bauda statytojams
 nuo vieno tūkstančio iki dviejų tūkstančių litų. Už tokius pačius veiksmus,
@@ -4016,8 +3966,8 @@ skiriama bauda nuo dviejų tūkstančių iki keturių tūkstančių litų.
 20.
 Už ypatingo statinio savavališką paprastąjį remontą saugomoje teritorijoje
 skiriama bauda statytojams nuo dviejų tūkstančių iki keturių tūkstančių litų.
-Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje dalyje
-numatytus pažeidimus, skiriama bauda nuo trijų tūkstančių iki šešių tūkstančių
+Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje
+dalyje numatytus pažeidimus, skiriama bauda nuo trijų tūkstančių iki šešių tūkstančių
 litų.
 21.
 Už neypatingo statinio savavališką paprastąjį remontą skiriama bauda
@@ -4100,8 +4050,8 @@ Už
 statinio statybą pažeidžiant statinio projekto sprendinius, išskyrus esminius
 statinio projekto sprendinius, skiriama bauda nuo dviejų šimtų iki penkių šimtų
 litų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už
-šiame straipsnyje numatytą pažeidimą, skiriama bauda nuo keturių šimtų iki vieno
-tūkstančio litų.
+šiame straipsnyje numatytą pažeidimą, skiriama bauda nuo keturių šimtų iki
+vieno tūkstančio litų.
 
 51
 straipsnis. Juridinių asmenų atsakomybė už statinio (jo patalpų)
@@ -4120,13 +4070,13 @@ straipsnis. Juridinių asmenų atsakomybė už statinio (jo patalpų)
 naudojimą pažeidžiant nustatytus reikalavimus ir (ar) naudojimą ne pagal
 paskirtį
 Už statinio (jo
-patalpų) naudojimą pažeidžiant šiame ir kituose įstatymuose nustatytus
-reikalavimus ir (ar) naudojimą ne pagal paskirtį, išskyrus atvejus, kai
-statinys (jo patalpos) Vyriausybės nustatytais atvejais ir tvarka naudojamas
-(naudojamos) ne pagal paskirtį, skiriama bauda nuo penkių tūkstančių iki
-dvidešimt penkių tūkstančių litų. Už tokius pačius veiksmus, padarytus
-juridinio asmens, bausto bauda už šiame straipsnyje numatytą pažeidimą,
-skiriama bauda nuo dešimties tūkstančių iki trisdešimties tūkstančių litų.
+patalpų) naudojimą pažeidžiant šiame ir kituose įstatymuose nustatytus reikalavimus
+ir (ar) naudojimą ne pagal paskirtį, išskyrus atvejus, kai statinys (jo
+patalpos) Vyriausybės nustatytais atvejais ir tvarka naudojamas (naudojamos) ne
+pagal paskirtį, skiriama bauda nuo penkių tūkstančių iki dvidešimt penkių
+tūkstančių litų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto
+bauda už šiame straipsnyje numatytą pažeidimą, skiriama bauda nuo dešimties
+tūkstančių iki trisdešimties tūkstančių litų.
 Straipsnio
 pakeitimai:
 [Nr. XI-2031](../../pakeitimai/2012/XI-2031.md), 2012-05-22, Žin., 2012, Nr. 63-3170 (2012-06-05)
@@ -4179,59 +4129,6 @@ Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS PREZIDENTAS
 ALGIRDAS BRAZAUSKAS
 
-Priedo
-redakcija iki 2013 m. sausio 1 d.:
-
-                                                                                                Lietuvos
-Respublikos
-                                                                                                            statybos
-įstatymo
-                                                                                                            priedas
-
-ĮGYVENDINAMI
-EUROPOS SĄJUNGOS TEISĖS AKTAI
-
-1. 1985 m.
-birželio 10 d. Tarybos direktyva 85/384/EEB dėl architekto diplomų, pažymėjimų
-ir kitų oficialią kvalifikaciją patvirtinančių dokumentų abipusio pripažinimo,
-įskaitant priemones, padedančias veiksmingai naudotis įsisteigimo teise ir
-laisve teikti paslaugas.
-2. 1988 m.
-gruodžio 21 d. Tarybos direktyva 89/48/EEB dėl bendrosios aukštojo mokslo
-diplomų, išduotų bent po trejų metų profesinio mokymo ir lavinimo, pripažinimo
-sistemos (su papildymais, padarytais 1992 m. birželio 18 d. Tarybos direktyva
-92/51/EEB).
-3. 1992 m.
-birželio 24 d. Tarybos direktyva 92/57/EEB dėl būtiniausių saugos ir sveikatos
-reikalavimų laikinosiose arba kilnojamosiose statybvietėse įgyvendinimo
-(aštuntoji atskira direktyva, kaip numatyta Direktyvos 89/391/EEB 16 straipsnio
-1 dalyje).
-4. 1998 m.
-gruodžio 21 d. Europos Tarybos direktyva 89/106/EEB, nustatanti valstybių narių
-įstatymų, kitų teisės aktų ir administracinių nuostatų, susijusių su statybos
-produktais, derinimą.
-5. 2001 m. gegužės
-14 d. Europos Parlamento ir Tarybos direktyva 2001/19/EB, iš dalies keičianti
-Tarybos direktyvas 89/48/EEB ir 92/51/EEB dėl profesinių kvalifikacijų
-pripažinimo bendrosios sistemos ir Tarybos direktyvas 77/452/EEB, 77/453/EEB,
-78/686/EEB, 78/687/EEB, 78/1026/EEB, 78/1027/EEB, 80/154/EEB, 80/155/EEB,
-85/384/EEB, 85/432/EEB, 85/433/EEB ir 93/16/EEB dėl bendrosios praktikos
-slaugytojo, dantų gydytojo, veterinarijos gydytojo, akušerio, architekto,
-vaistininko ir gydytojo profesijų.
-6. 2002 m.
-gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 2002/91/EB dėl pastatų
-energinio naudingumo.
-Įstatymas
-papildytas priedu:
-[Nr. IX-1780](../../pakeitimai/2003/IX-1780.md), 2003-10-16, Žin., 2003, Nr. 104-4649 (2003-11-05)
-Priedo
-pakeitimai:
-[Nr. IX-2215](../../pakeitimai/2004/IX-2215.md), 2004-04-29, Žin., 2004, Nr. 73-2545 (2004-04-30)
-[Nr. X-404](../../pakeitimai/2005/X-404.md), 2005-11-17,
-Žin., 2005, Nr. 143-5175 (2005-12-08)
-
-Įstatymas
-papildomas nauju 1 priedu nuo 2013 m. sausio 1 d.:
 Lietuvos Respublikos
                                                                                     statybos
 įstatymo
@@ -4249,11 +4146,11 @@ PRINCIPAI
 sklypų (jų dalių) savininkai, valdytojai, naudotojai, įgyvendinantys šio
 Įstatymo numatytą galimybę gauti statybą leidžiantį dokumentą savavališkos
 statybos atveju.
-2.
-Įmokos dydis kinta priklausomai nuo savavališkai atliktų statybos darbų,
-įskaitant panaudotus statybos produktus, sąnaudų vertės, tačiau įmoka negali
-būti mažesnė kaip 300 litų ir didesnė kaip 500 000 litų. Įmokos dydis
-apskaičiuojamas pagal formulę Į = V2/1 mln. Lt, čia:
+2. Įmokos
+dydis kinta priklausomai nuo savavališkai atliktų statybos darbų, įskaitant
+panaudotus statybos produktus, sąnaudų vertės, tačiau įmoka negali būti mažesnė
+kaip 300 litų ir didesnė kaip 500 000 litų. Įmokos dydis apskaičiuojamas pagal
+formulę Į = V2/1 mln. Lt, čia:
 1) Į
 – įmokos dydis;
 2) V
@@ -4293,14 +4190,12 @@ tvarka grąžinama įmoką sumokėjusiam asmeniui.
 papildytas nauju 1 priedu:
 [Nr. XI-992](../../pakeitimai/2010/IX-1780--2010-10-01.md), 2010-07-02, Žin., 2010, Nr. 84-4401 (2010-07-15)
 
-Buvęs
-Įstatymo priedas laikomas 2 priedu nuo 2013 m. sausio
-1 d.:
                                                                                                 Lietuvos
 Respublikos
                                                                                                             statybos
 įstatymo
-                                                                                                            2
+
+                                                                                                          2
 priedas
 
 ĮGYVENDINAMI
@@ -4336,14 +4231,15 @@ architekto, vaistininko ir gydytojo profesijų.
 6. 2002 m.
 gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 2002/91/EB dėl pastatų
 energinio naudingumo.
-Priedas
-papildomas 7 punktu nuo 2013-01-09:
-7. 2010 m.
+7. 2008 m.
+liepos 9 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 765/2008,
+nustatantis su gaminių prekyba susijusius akreditavimo ir rinkos priežiūros
+reikalavimus ir panaikinantis Reglamentą (EEB) Nr. 339/93 (OL 2008 L 218, p.
+30).
+8. 2010 m.
 gegužės 19 d. Europos Parlamento ir Tarybos direktyva 2010/31/ES dėl pastatų
 energinio naudingumo (OL 2010 L 153, p. 13).
-Priedas
-papildomas 8 punktu nuo 2013-07-01:
-8. 2011 m. kovo
+9. 2011 m. kovo
 9 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 305/2011, kuriuo
 nustatomos suderintos statybos produktų rinkodaros sąlygos ir panaikinama
 Tarybos direktyva 89/106/EEB (OL 2011 L 88, p. 5).
@@ -4361,6 +4257,7 @@ numeracijos pakeitimas:
 Priedo
 pakeitimai:
 [Nr. XI-2031](../../pakeitimai/2012/XI-2031.md), 2012-05-22, Žin., 2012, Nr. 63-3170 (2012-06-05)
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
 
 Pakeitimai:
 1.
@@ -4490,15 +4387,13 @@ statomus pastatus, kurie privalo būti sertifikuojami nuo 2007 m. sausio 1 d.
 12.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-857](../../pakeitimai/2006/X-857.md), 2006-10-17,
-Žin., 2006, Nr. 116-4402 (2006-10-31)
+[Nr. X-857](../../pakeitimai/2006/X-857.md), 2006-10-17, Žin., 2006, Nr. 116-4402 (2006-10-31)
 STATYBOS
 ĮSTATYMO 1, 2, 3, 20, 23, 24, 25, 27, 28, 29, 31, 33, 34 IR 35 STRAIPSNIŲ
 PAKEITIMO ĮSTATYMAS
 Iki
 šio įstatymo įsigaliojimo dėl savavališkų statybų priimti administraciniai
-sprendimai vykdomi pagal šių sprendimų surašymo metu galiojusių teisės aktų
-nuostatas.
+sprendimai vykdomi pagal šių sprendimų surašymo metu galiojusių teisės aktų nuostatas.
 
 13.
 Lietuvos
@@ -4530,7 +4425,8 @@ STRAIPSNIU ĮSTATYMAS
 16.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-501](../../pakeitimai/2009/XI-501.md), 2009-11-19, Žin., 2009, Nr. 144-6352 (2009-12-05)
+[Nr. XI-501](../../pakeitimai/2009/XI-501.md), 2009-11-19,
+Žin., 2009, Nr. 144-6352 (2009-12-05)
 STATYBOS ĮSTATYMO 12, 14, 15, 16,
 22, 23, 23(1), 25, 27, 28, 32, 33, 34, 35, 42 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
 IR ĮSTATYMO PAPILDYMO 45 STRAIPSNIU ĮSTATYMAS
@@ -4546,12 +4442,12 @@ STATYBOS ĮSTATYMO 1, 2, 3, 5, 6,
 PAPILDYMO, ŠEŠTOJO SKIRSNIO PAVADINIMO PAKEITIMO, 23(1) STRAIPSNIO PRIPAŽINIMO
 NETEKUSIU GALIOS IR ĮSTATYMO PAPILDYMO 28(1) STRAIPSNIU, KETURIOLIKTUOJU
 SKIRSNIU IR 1 PRIEDU ĮSTATYMAS
-Šio įstatymo 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
-16, 17, 18, 19, 20, 21, 22, 24 straipsniai, išskyrus 11 straipsnyje išdėstyto
-Lietuvos Respublikos statybos įstatymo 23 straipsnio 7, 8 ir 10 dalių, šio
-įstatymo 15 straipsnyje išdėstyto Lietuvos Respublikos statybos įstatymo 28
-straipsnio 4 ir 7 dalių nuostatas dėl Lietuvos Respublikos statybos įstatymo 1
-priede nurodytų įmokų ir šio įstatymo 26 straipsnį, įsigalioja 2010 m. spalio 1 d.
+Šio įstatymo 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+17, 18, 19, 20, 21, 22, 24 straipsniai, išskyrus 11 straipsnyje išdėstyto Lietuvos Respublikos statybos
+įstatymo 23 straipsnio 7, 8 ir 10 dalių, šio įstatymo 15 straipsnyje išdėstyto
+Lietuvos Respublikos statybos įstatymo 28 straipsnio 4 ir 7 dalių nuostatas dėl
+Lietuvos Respublikos statybos įstatymo 1 priede nurodytų įmokų ir šio įstatymo
+26 straipsnį, įsigalioja 2010 m. spalio 1 d.
 Iki 2010 m. spalio 1 d. vietoj šio įstatymo 13 straipsnyje
 vartojamos sąvokos „statybos užbaigimo aktas“ vartojama sąvoka „statinio
 pripažinimo tinkamu naudoti aktas“, vietoj šio įstatymo 13, 14 ir 15
@@ -4560,10 +4456,10 @@ sąvoka „statybos leidimas“ (nesudėtingo statinio atveju – „normatyvini
 statybos techniniuose dokumentuose nurodytas privalomasis dokumentas“).
 Šio įstatymo 11
 straipsnyje išdėstyto Lietuvos Respublikos statybos įstatymo 23 straipsnio
-7, 8 ir 10 dalių, šio įstatymo 15 straipsnyje išdėstyto Lietuvos Respublikos
-statybos įstatymo 28 straipsnio 4 ir 7 dalių nuostatos dėl Lietuvos
-Respublikos statybos įstatymo 1 priede nurodytų įmokų ir šio įstatymo 23
-straipsnis įsigalioja 2013 m. sausio 1 d.
+7, 8 ir 10 dalių, šio įstatymo 15 straipsnyje išdėstyto Lietuvos
+Respublikos statybos įstatymo 28 straipsnio 4 ir 7 dalių nuostatos dėl
+Lietuvos Respublikos statybos įstatymo 1 priede nurodytų įmokų ir šio įstatymo
+23 straipsnis įsigalioja 2013 m. sausio 1 d.
 
 18.
 Lietuvos
@@ -4579,8 +4475,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-1427](../../pakeitimai/2011/XI-1427.md), 2011-05-26, Žin., 2011, Nr. 72-3476 (2011-06-14)
 STATYBOS ĮSTATYMO 10, 14, 15, 17,
-29, 43(1) STRAIPSNIŲ PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 18(1) STRAIPSNIU
-ĮSTATYMAS
+29, 43(1) STRAIPSNIŲ PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 18(1)
+STRAIPSNIU ĮSTATYMAS
 Šis
 įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2012 m. sausio 1 d.
 
@@ -4638,10 +4534,12 @@ Respublikos statybos įstatymo 91 straipsnio 2 dalis įsigalioja
 25.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12, Žin., 2012, Nr. 76-3921 (2012-06-30)
+[Nr. XI-2064](../../pakeitimai/2012/XI-2064.md), 2012-06-12,
+Žin., 2012, Nr. 76-3921 (2012-06-30)
 STATYBOS
 ĮSTATYMO 2, 4, 8, 10, 23, 32, 37, 38, 39, 51 STRAIPSNIŲ, VIENUOLIKTOJO SKIRSNIO
-PAVADINIMO PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 38(1) STRAIPSNIU ĮSTATYMAS
+PAVADINIMO PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 38(1) STRAIPSNIU
+ĮSTATYMAS
 Šio
 įstatymo 2 straipsnis, 5 straipsnio 2 dalis, 6, 7, 8, 9, 10 ir 11 straipsniai
 įsigalioja 2012-09-01; 12 straipsnio 2 dalis įsigalioja 2013 -01-09.
@@ -4653,10 +4551,44 @@ Respublikos Seimas, Įstatymas
 STATYBOS
 ĮSTATYMO 1 STRAIPSNIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 
+27.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XII-383](../../pakeitimai/2013/XII-383.md), 2013-06-18, Žin., 2013, Nr. 68-3415 (2013-06-28)
+STATYBOS
+ĮSTATYMO 1, 2, 4, 5, 6, 8, 10, 11, 12, 16, 18, 18(1), 29, 36, 39, 40, 41,
+43(1), 47 STRAIPSNIŲ IR 2 PRIEDO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+Šis
+įstatymas, išskyrus 22 straipsnį, įsigalioja 2013 m. liepos 1 d.
+Pastabos:
+
+1.
+Iki šio įstatymo įsigaliojimo dienos galiojusia tvarka į Lietuvos Respublikos
+rinką pateikti statybos produktai, neturintys darniųjų techninių specifikacijų,
+laikomi tinkamai pateiktais į rinką.
+2.
+Rengiant statybos produkto, neturinčio darniųjų techninių specifikacijų, eksploatacinių
+savybių deklaraciją, gali būti naudojami duomenys, kurie buvo nurodomi rengiant
+jo atitikties sertifikatą arba atitikties deklaraciją iki šio įstatymo įsigaliojimo
+dienos.
+3.
+Iki 2013 m. liepos 1 d. į Lietuvos Respublikos rinką pateiktiems statybos
+produktams, turintiems darniąsias technines specifikacijas, taikomos 2011 m.
+kovo 9 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 305/2011, kuriuo
+nustatomos suderintos statybos produktų rinkodaros sąlygos ir panaikinama
+Tarybos direktyva 89/106/EEB (toliau –
+Reglamentas (ES) Nr. 305/2011) nustatytos pereinamojo laikotarpio nuostatos.
+4.
+Iki šio įstatymo įsigaliojimo dienos išduoti nacionaliniai techniniai
+liudijimai galioja iki juose nurodytos galiojimo datos.
+5.
+Iki 2013 m. liepos 1 d. išduotiems Europos techniniams liudijimams taikomos
+Reglamente (ES) Nr. 305/2011 nustatytos pereinamojo laikotarpio nuostatos.
+
 ***
 Pabaiga ***
 
 Redagavo
-Aušra Bodin (2012-07-02)
+Aušra Bodin (2013-07-01)
 
 aubodi@lrs.lt
