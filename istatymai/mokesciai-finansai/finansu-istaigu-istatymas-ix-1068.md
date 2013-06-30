@@ -354,9 +354,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XI-1373](../../pakeitimai/2011/XI-1373.md), 2011-05-12, Žin., 2011, Nr. 62-2935 (2011-05-24), i. k. 1111010ISTA0XI-1373
 [Nr. XI-1872](../../pakeitimai/2011/XI-1675.md), 2011-12-22, Žin., 2011, Nr. 163-7763 (2011-12-31), i. k. 1111010ISTA0XI-1872
 
-2. Neteko galios nuo 2004-05-01.
+2. Finansų įstaigomis nelaikomi informuotiesiems investuotojams skirti kolektyvinio investavimo subjektai ir tik šiuos subjektus valdančios valdymo įmonės.
 Straipsnio dalies pakeitimai:
 [Nr. IX-2067](../../pakeitimai/2004/IX-2067.md), 2004-03-23, Žin., 2004, Nr. 54-1828 (2004-04-15), i. k. 1041010ISTA0IX-2067
+[Nr. XII-377](../../pakeitimai/2013/XII-377.md), 2013-06-18, Žin., 2013, Nr. 68-3411 (2013-06-28), i. k. 1131010ISTA0XII-377
 
 3. Finansų įstaigos, kuri verčiasi licencinių finansinių paslaugų teikimu, veiklą prižiūri Lietuvos bankas (toliau – priežiūros institucija).
 Straipsnio dalies pakeitimai:
@@ -1319,3 +1320,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo 4, 33 straipsnių ir dvyliktoj
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1872](../../pakeitimai/2011/XI-1675.md), 2011-12-22, Žin., 2011, Nr. 163-7763 (2011-12-31), i. k. 1111010ISTA0XI-1872
 Lietuvos Respublikos finansų įstaigų įstatymo 2, 3 ir 4 straipsnių pakeitimo ir priedo papildymo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-377](../../pakeitimai/2013/XII-377.md), 2013-06-18, Žin., 2013, Nr. 68-3411 (2013-06-28), i. k. 1131010ISTA0XII-377
+Lietuvos Respublikos finansų įstaigų įstatymo 4 straipsnio papildymo įstatymas
