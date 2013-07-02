@@ -1202,7 +1202,8 @@ Vaiko teisių apsaugos kontrolierius
 
 6.
 
-Žurnalistų etikos inspektorius
+Žurnalistų
+  etikos inspektorius, akademinės etikos ir procedūrų kontrolierius
 
 12
 
@@ -1210,8 +1211,9 @@ Vaiko teisių apsaugos kontrolierius
 
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės
-  kainų ir energetikos kontrolės komisijos, Vyriausiosios rinkimų komisijos ir
+  tarybos, Lietuvos radijo ir televizijos komisijos, Lietuvos kultūros tarybos,
+  Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės kainų ir
+  energetikos kontrolės komisijos, Vyriausiosios rinkimų komisijos ir
   Vyriausiosios tarnybinės etikos komisijos:
 
 7.1.
@@ -1396,27 +1398,29 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. X-1816](../../pakeitimai/2008/X-1816.md), 2008-11-13, Žin., 2008, Nr. 135-5245 (2008-11-25)
 [Nr. XI-157](../../pakeitimai/2009/XI-157.md), 2009-01-20, Žin., 2009, Nr. 11-398 (2009-01-29)\
 [Nr. XI-224](../../pakeitimai/2009/XI-224.md), 2009-04-23, Žin., 2009, Nr. 49-1935 (2009-04-30)
-[Nr. XI-866](../../pakeitimai/2010/XI-866.md), 2010-06-03,
-Žin., 2010, Nr. 71-3544 (2010-06-19)
+[Nr. XI-866](../../pakeitimai/2010/XI-866.md), 2010-06-03, Žin., 2010, Nr. 71-3544 (2010-06-19)
 [Nr. XI-951](../../pakeitimai/2010/XI-951.md), 2010-06-30, Žin., 2010, Nr. 82-4305 (2010-07-13)
 [Nr. XI-1582](../../pakeitimai/2011/XI-1582.md), 2011-09-15, Žin., 2011, Nr. 119-5615 (2011-10-01)
 [Nr. XI-1727](../../pakeitimai/2011/XI-1726.md), 2011-11-22, Žin., 2011, Nr. 150-7042 (2011-12-08)
 [Nr. XI-1789](../../pakeitimai/2011/XI-1789.md), 2011-12-09, Žin., 2011, Nr. 156-7386 (2011-12-22)
 [Nr. XI-1839](../../pakeitimai/2011/XI-1839.md), 2011-12-21, Žin., 2011, Nr. 163-7749 (2011-12-31)
+[Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
 [Nr. XII-109](../../pakeitimai/2012/XI-1839--2012-12-31.md), 2012-12-20, Žin., 2012, Nr. 155-7987 (2012-12-31)
+[Nr. XII-443](../../pakeitimai/2013/XII-443.md), 2013-07-02, Žin., 2013, Nr. 79-3978 (2013-07-23)
 [Nr. XI-361](../../pakeitimai/2009/XI-361.md), 2009-07-17, Žin., 2009, Nr. 91-3916 (2009-07-31)
 [Nr. XI-980](../../pakeitimai/2010/XI-980.md), 2010-07-02, Žin., 2010, Nr. 86-4531 (2010-07-20)
 [Nr. XI-1726](../../pakeitimai/2011/XI-1726.md), 2011-11-22, Žin., 2011, Nr. 150-7041 (2011-12-08)
 [Nr. XI-1840](../../pakeitimai/2011/XI-1840.md), 2011-12-21, Žin., 2011, Nr. 163-7750 (2011-12-31)
 [Nr. XII-110](../../pakeitimai/2012/XI-1839--2012-12-31.md), 2012-12-20, Žin., 2012, Nr. 155-7988 (2012-12-31)
 [Nr. XI-865](../../pakeitimai/2010/XI-865.md), 2010-06-03, Žin., 2010, Nr. 71-3543 (2010-06-19)
-[Nr. XI-1581](../../pakeitimai/2011/XI-1581.md), 2011-09-15, Žin., 2011, Nr. 119-5614 (2011-10-01)
+[Nr. XI-1581](../../pakeitimai/2011/XI-1581.md), 2011-09-15,
+Žin., 2011, Nr. 119-5614 (2011-10-01)
 [Nr. XI-1790](../../pakeitimai/2011/XI-1790.md), 2011-12-09, Žin., 2011, Nr. 156-7387 (2011-12-22)
-[Nr. XI-1788](../../pakeitimai/2011/XI-1788.md), 2011-12-09, Žin., 2011, Nr. 156-7385 (2011-12-22)
+[Nr. XI-1788](../../pakeitimai/2011/XI-1788.md), 2011-12-09,
+Žin., 2011, Nr. 156-7385 (2011-12-22)
 [Nr. XI-1834](../../pakeitimai/2011/XI-1834.md), 2011-12-21, Žin., 2011, Nr. 163-7747 (2011-12-31)
 [Nr. XII-111](../../pakeitimai/2012/XI-1839--2012-12-31.md), 2012-12-20, Žin., 2012, Nr. 155-7989 (2012-12-31)
 [Nr. XI-2180](../../pakeitimai/2012/XI-2180.md), 2012-06-29, Žin., 2012, Nr. 82-4266 (2012-07-13)
-[Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
 [Nr. XI-2296](../../pakeitimai/2012/XI-2296.md), 2012-10-17, Žin., 2012, Nr. 129-6470 (2012-11-08)
 [Nr. XII-122](../../pakeitimai/2012/XII-111.md), 2012-12-20, Žin., 2012, Nr. 155-8000 (2012-12-31)
 [Nr. XII-443](../../pakeitimai/2013/XII-443.md), 2013-07-02, Žin., 2013, Nr. 79-3978 (2013-07-23)
@@ -1470,7 +1474,8 @@ PAPILDYMO ĮSTATYMAS
 6.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-811](../../pakeitimai/2002/IX-811.md), 2002-03-26, Žin., 2002, Nr. 38-1358 (2002-04-10)
+[Nr. IX-811](../../pakeitimai/2002/IX-811.md), 2002-03-26,
+Žin., 2002, Nr. 38-1358 (2002-04-10)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 3 STRAIPSNIO
 PAPILDYMO ĮSTATYMAS
@@ -1504,7 +1509,8 @@ STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS
 10.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1240](../../pakeitimai/2002/IX-1240.md), 2002-12-10, Žin., 2002, Nr. 123-5532 (2002-12-24)
+[Nr. IX-1240](../../pakeitimai/2002/IX-1240.md), 2002-12-10,
+Žin., 2002, Nr. 123-5532 (2002-12-24)
 VALSTYBĖS
 POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 7 STRAIPSNIO
 PAKEITIMO ĮSTATYMAS
@@ -1550,8 +1556,8 @@ Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. IX-1738](../../pakeitimai/2003/IX-1738.md), 2003-09-18, Žin., 2003, Nr. 94-4247 (2003-10-08)
 VALSTYBĖS
-POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAPILDYMO
-ĮSTATYMAS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO
+PAPILDYMO ĮSTATYMAS
 
 16.
 Lietuvos
@@ -1655,8 +1661,10 @@ Respublikos Seimas, Įstatymas
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO I SKIRSNIO
 PAKEITIMO ĮSTATYMAS
-Šis įstatymas įsigalioja 2009 m. vasario 1 d.
-Šis įstatymas galioja iki 2009 m. gruodžio 31 d.
+Šis įstatymas įsigalioja 2009 m. vasario
+1 d.
+Šis įstatymas galioja iki 2009 m.
+gruodžio 31 d.
 Šis įstatymas neteko galios nuo 2009 m. gegužės 1 d.:
 Lietuvos
 Respublikos Seimas, Įstatymas
@@ -1715,14 +1723,24 @@ PRIEDĖLIO PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 6)
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1839](../../pakeitimai/2011/XI-1839.md), 2011-12-21, Žin., 2011, Nr. 163-7749 (2011-12-31)
-VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
-PRIEDĖLIO PAKEITIMO ĮSTATYMO 1 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS, 2 IR 3
-STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
+VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO
+PAKEITIMO ĮSTATYMO 1 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS, 2 IR 3 STRAIPSNIŲ
+PAKEITIMO ĮSTATYMAS
 7)
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
+VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
+PRIEDĖLIO PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+8)
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-109](../../pakeitimai/2012/XI-1839--2012-12-31.md), 2012-12-20, Žin., 2012, Nr. 155-7987 (2012-12-31)
 VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
 PRIEDĖLIO PAKEITIMO ĮSTATYMO 3 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+9)
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-444](../../pakeitimai/2013/XII-443--2013-07-23.md), 2013-07-02, Žin., 2013, Nr. 79-3978 (2013-07-23)
+VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
+PRIEDĖLIO PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 28.
 Lietuvos
@@ -1754,8 +1772,8 @@ Respublikos Seimas, Įstatymas
 [Nr. XI-1726](../../pakeitimai/2011/XI-1726.md), 2011-11-22,
 Žin., 2011, Nr. 150-7041 (2011-12-08)
 VALSTYBĖS
-POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO
-ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMO
+2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 3)
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1840](../../pakeitimai/2011/XI-1840.md), 2011-12-21, Žin., 2011, Nr. 163-7750 (2011-12-31)
@@ -1783,8 +1801,8 @@ Lietuvos Respublikos Seimas, Įstatymas
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV SKIRSNIO
 PAKEITIMO ĮSTATYMAS
-Šis įstatymas
-neteko galios nuo 2011-12-22:
+Šis įstatymas neteko
+galios nuo 2011-12-22:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1790](../../pakeitimai/2011/XI-1790.md), 2011-12-09, Žin., 2011, Nr. 156-7387 (2011-12-22)
 VALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO
@@ -1796,7 +1814,8 @@ Respublikos Seimas, Įstatymas
 [Nr. XI-1788](../../pakeitimai/2011/XI-1788.md), 2011-12-09, Žin., 2011, Nr. 156-7385 (2011-12-22)
 VALSTYBĖS POLITIKŲ
 IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS
-Šio įstatymo 1 straipsnis įsigalioja 2012 m. sausio 1 d.
+Šio įstatymo 1 straipsnis įsigalioja
+2012 m. sausio 1 d.
 Šio įstatymo 2
 straipsnis įsigalioja 2012 m. kovo 1 d.
 
@@ -1828,14 +1847,6 @@ PAKEITIMO ĮSTATYMAS
 34.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
-VALSTYBĖS POLITIKŲ
-IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMO 2
-STRAIPSNIO PAKEITIMO ĮSTATYMAS
-
-35.
-Lietuvos
-Respublikos Seimas, Įstatymas
 [Nr. XI-2296](../../pakeitimai/2012/XI-2296.md), 2012-10-17, Žin., 2012, Nr. 129-6470 (2012-11-08)
 VALSTYBĖS POLITIKŲ
 IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2 IR 3 STRAIPSNIŲ PAKEITIMO IR
@@ -1857,7 +1868,7 @@ straipsnis galioja iki 2013 m. gruodžio 31 d.
 Šio įstatymo 2
 straipsnis įsigalioja 2014 m. sausio 1 d.
 
-36.
+35.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XII-443](../../pakeitimai/2013/XII-443.md), 2013-07-02, Žin., 2013, Nr. 79-3978 (2013-07-23)
@@ -1881,16 +1892,19 @@ STRAIPSNIO 1 IR 3 DALIŲ, 7 STRAIPSNIO 3 DALIES 1 PUNKTO, 4, 5 IR 6 DALIŲ, ŠIO
 ĮSTATYMO PRIEDĖLIO II SKIRSNIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS
 BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 6
 PRIEDĖLIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ
-BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9 STRAIPSNIO,
-LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499
-"DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS ORGANŲ VADOVŲ
-BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO TVARKOS",
+BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9
+STRAIPSNIO, LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO
+NR. 499 "DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS ORGANŲ
+VADOVŲ BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO TVARKOS",
 LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666
 "DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS SISTEMOS IR
 LIETUVOS RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI KITŲ
-DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS INSTITUCIJŲ
-VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO APMOKĖJIMO" DALINIO
-PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
+DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M.
+GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
+1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR
+KONTROLĖS INSTITUCIJŲ VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO
+APMOKĖJIMO" DALINIO PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS
+KONSTITUCIJAI
 
 *** Pabaiga ***
 
