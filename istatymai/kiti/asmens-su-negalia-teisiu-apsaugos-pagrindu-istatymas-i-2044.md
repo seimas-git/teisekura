@@ -212,7 +212,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto naikinimas:
 [Nr. XI-791](../../pakeitimai/2010/XI-791.md), 2010-04-29, Žin. 2010, Nr. 60-2958 (2010-05-25), i. k. 1101010ISTA00XI-791
 
-5) savivaldybės. Jos rengia ir įgyvendina savivaldybės neįgaliųjų socialinės integracijos programas, atsako už neįgaliųjų specialiųjų poreikių tenkinimą teikiant bendrąsias ir specialiąsias socialines paslaugas, sąlygų neįgaliesiems integruotis į bendruomenę sudarymą, bendradarbiavimą su neįgaliųjų asociacijomis;
+5) savivaldybės. Jos savo veiklą neįgaliųjų socialinės integracijos, neįgaliųjų specialiųjų poreikių tenkinimo teikiant bendrąsias ir specialiąsias socialines paslaugas, sąlygų neįgaliesiems integruotis į bendruomenę sudarymo ir bendradarbiavimo su neįgaliųjų asociacijomis srityse planuoja savivaldybės strateginiame plėtros ir (ar) savivaldybės strateginiame veiklos planuose;
+Straipsnio punkto pakeitimai:
+[Nr. XII-471](../../pakeitimai/2013/XII-471.md), 2013-07-02, Žin., 2013, Nr. 79-3992 (2013-07-23), i. k. 1131010ISTA0XII-471
 
 6) neįgaliųjų asociacijos. Jos atstovauja neįgaliųjų interesams, padeda įgyvendinti neįgaliųjų socialinės integracijos priemones: organizuoja socialinių paslaugų teikimą neįgaliesiems, neįgaliųjų poilsį, sportą, turizmą, kultūrinę veiklą, tarptautinį bendradarbiavimą. Organizuodamos savo veiklą, neįgaliųjų asociacijos bendradarbiauja su valstybės ir savivaldybių institucijomis ir įstaigomis, gali gauti šių institucijų ir įstaigų finansinę paramą. Neįgaliųjų asociacijos dalyvauja formuojant ir vykdant šalies socialinę politiką.
 Straipsnio punkto pakeitimai:
@@ -598,3 +600,8 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo 1, 9 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-355](../../pakeitimai/2013/XII-355.md), 2013-06-11, Žin., 2013, Nr. 68-3400 (2013-06-28), i. k. 1131010ISTA0XII-355
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo 19, 20 straipsnių ir priedo papildymo ir pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-471](../../pakeitimai/2013/XII-471.md), 2013-07-02, Žin., 2013, Nr. 79-3992 (2013-07-23), i. k. 1131010ISTA0XII-471
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo 16 straipsnio pakeitimo įstatymas
