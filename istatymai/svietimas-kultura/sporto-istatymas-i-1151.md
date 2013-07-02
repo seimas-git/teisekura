@@ -249,7 +249,9 @@ Straipsnio naikinimas:
 
 4. Savivaldybės administracijos direktorius arba jo įgaliotas kitas savivaldybės administracijos padalinys ar savivaldybės įstaiga, įgyvendindami kūno kultūros ir sporto politiką savivaldybės teritorijoje:
 
-1) rengia ir įgyvendina kūno kultūros ir sporto plėtojimo savivaldybėje programas;
+1) įgyvendina kūno kultūros ir sporto plėtojimo savivaldybėje priemones, numatytas savivaldybės tarybos patvirtintuose savivaldybės strateginiame plėtros ir (ar) savivaldybės strateginiame veiklos planuose;
+Straipsnio punkto pakeitimai:
+[Nr. XII-476](../../pakeitimai/2013/XII-476.md), 2013-07-02, Žin., 2013, Nr. 79-3997 (2013-07-23), i. k. 1131010ISTA0XII-476
 
 2) įgyvendina sporto bazių plėtros strategiją savivaldybėje, užtikrina jų prieinamumą gyventojams;
 
@@ -781,3 +783,8 @@ Lietuvos Respublikos kūno kultūros ir sporto įstatymo 41 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-699](../../pakeitimai/2013/XII-699.md), 2013-12-19, Žin., 2013, Nr. 140-7072 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00380
 Lietuvos Respublikos kūno kultūros ir sporto įstatymo 41 straipsnio pakeitimo ĮSTATYMAS
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-476](../../pakeitimai/2013/XII-476.md), 2013-07-02, Žin., 2013, Nr. 79-3997 (2013-07-23), i. k. 1131010ISTA0XII-476
+Lietuvos Respublikos kūno kultūros ir sporto įstatymo 12 straipsnio pakeitimo įstatymas
