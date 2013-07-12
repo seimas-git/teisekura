@@ -1654,21 +1654,6 @@ laisvės atėmimas iki gyvos galvos.
 Straipsnio pakeitimai:
 [Nr. XI-1861](../pakeitimai/2011/XI-1861.md), 2011-12-22, Žin., 2012, Nr. 5-138 (2012-01-07)
 
-641
-straipsnis. Bausmės skyrimas bylą išnagrinėjus supaprastinto proceso tvarka ar
-atlikus sutrumpintą įrodymų tyrimą
-1. Baudžiamąją
-bylą išnagrinėjus pagreitinto proceso tvarka ar atlikus sutrumpintą įrodymų
-tyrimą, taip pat kai baudžiamoji byla baigiama teismo baudžiamuoju įsakymu,
-nuteistajam skiriama bausmė, kuri tuo pačiu nuosprendžiu sumažinama vienu
-trečdaliu.
-2. Šio
-straipsnio 1 dalyje nustatyta taisyklė taikoma tik tais atvejais, kai asmuo
-prisipažįsta esąs kaltas.
-Kodeksas papildytas
-straipsniu:
-[Nr. XII-499](../pakeitimai/2013/XII-497.md), 2013-07-02, Žin., 2013, Nr. 75-3770 (2013-07-13)
-
 65 straipsnis. Bausmių sudėjimo ir keitimo taisyklės
 1.
 Paskirtos bausmės sudedamos, taip pat vienos bausmės keičiamos kitomis
@@ -1681,8 +1666,8 @@ b)
 dviem laisvės apribojimo dienoms (1:2);
 2)
 viena arešto para prilyginama:
-a) dviejų
-MGL dydžio baudai (1:2);
+a)
+dviejų MGL dydžio baudai (1:2);
 b)
 šešioms viešųjų darbų valandoms (1:6);
 c)
@@ -1700,7 +1685,8 @@ Teismas, subendrindamas bausmes šio kodekso 63 ir 64 straipsniuose numatytais
 atvejais, švelnesnę bausmę keičia griežtesne bausme. Bauda nekeičiama ir
 skiriama kartu su kita bausme. Draudžiamas dvigubas bausmių keitimas.
 Straipsnio pakeitimai:
-[Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
+[Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10,
+Žin., 2003, Nr. 38-1733 (2003-04-24)
 
 66 straipsnis. Kardomojo kalinimo įskaitymas į paskirtą bausmę
 1.
@@ -1712,8 +1698,7 @@ Kardomasis kalinimas (suėmimas) į paskirtą bausmę įskaitomas pagal šio kod
 prilyginant vienai laisvės atėmimo ar arešto parai, dviejų MGL dydžio baudai,
 šešioms viešųjų darbų valandoms, dviem laisvės apribojimo dienoms.
 Straipsnio pakeitimai:
-[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28,
-Žin., 2007, Nr. 81-3309 (2007-07-21)
+[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 
 IX SKYRIUS
 BAUDŽIAMOJO
@@ -1774,8 +1759,8 @@ Straipsnio pakeitimai:
 1. Teismas gali
 uždrausti asmeniui naudotis specialiomis teisėmis (teise vairuoti kelių, oro ar
 vandens transporto priemones, teise laikyti ir nešioti ginklą, teise medžioti,
-teise žvejoti ir pan.) tais atvejais, kai naudodamasis šiomis teisėmis asmuo
-padarė nusikalstamą veiką.
+teise žvejoti ir pan.) tais atvejais, kai naudodamasis šiomis teisėmis asmuo padarė
+nusikalstamą veiką.
 2.
 Teismas uždraudžia naudotis specialiomis teisėmis nuo vienerių iki trejų metų.
 Šis terminas skaičiuojamas metais, mėnesiais ir dienomis.
@@ -1818,11 +1803,11 @@ papildytas straipsniu:
 682 straipsnis.
 Teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimas
 1. Teisės dirbti tam
-tikrą darbą arba užsiimti tam tikra veikla atėmimą teismas skiria tais atvejais,
-kai asmuo nusikalstamą veiką padaro darbinės ar profesinės veiklos srityje arba
-kai teismas, atsižvelgdamas į padarytos nusikalstamos veikos pobūdį, padaro
-išvadą, kad asmeniui negalima palikti teisės dirbti tam tikrą darbą arba
-užsiimti tam tikra veikla.
+tikrą darbą arba užsiimti tam tikra veikla atėmimą teismas skiria tais
+atvejais, kai asmuo nusikalstamą veiką padaro darbinės ar profesinės veiklos
+srityje arba kai teismas, atsižvelgdamas į padarytos nusikalstamos veikos
+pobūdį, padaro išvadą, kad asmeniui negalima palikti teisės dirbti tam tikrą
+darbą arba užsiimti tam tikra veikla.
 2. Teisė dirbti tam
 tikrą darbą arba užsiimti tam tikra veikla gali būti atimama nuo vienerių iki
 penkerių metų. Teismas, skirdamas teisės dirbti tam tikrą darbą arba užsiimti
@@ -1880,8 +1865,8 @@ pavidalo turtas.
 Kaltininkui priklausantis konfiskuotinas turtas privalo būti konfiskuojamas
 visais atvejais.
 4. Kitam
-fiziniam ar juridiniam asmeniui priklausantis konfiskuotinas turtas konfiskuojamas, nepaisant to, ar tas asmuo nuteistas
-už šio kodekso uždraustos veikos padarymą, ar ne, jeigu:
+fiziniam ar juridiniam asmeniui priklausantis konfiskuotinas turtas konfiskuojamas, nepaisant to, ar tas asmuo
+nuteistas už šio kodekso uždraustos veikos padarymą, ar ne, jeigu:
 1) perleisdamas
 turtą kaltininkui ar kitiems asmenims, jis žinojo arba turėjo ir galėjo žinoti,
 kad šis turtas bus naudojamas šio kodekso uždraustai veikai daryti;
@@ -1897,8 +1882,8 @@ artimieji giminaičiai;
 5) įgydamas šį
 turtą, jis arba juridiniame asmenyje vadovaujančias pareigas ėję ir teisę jam
 atstovauti, juridinio asmens vardu priimti sprendimus ar kontroliuoti juridinio
-asmens veiklą turėję asmenys žinojo arba turėjo ir galėjo žinoti, kad šis
-turtas yra šio kodekso uždraustos veikos įrankis, priemonė ar rezultatas.
+asmens veiklą turėję asmenys žinojo arba turėjo ir galėjo žinoti, kad šis turtas
+yra šio kodekso uždraustos veikos įrankis, priemonė ar rezultatas.
 5. Kai
 konfiskuotinas turtas yra paslėptas, suvartotas, priklauso tretiesiems asmenims
 ar jo negalima paimti dėl kitų priežasčių arba šį turtą konfiskuoti būtų
@@ -1963,10 +1948,10 @@ pajamų, ir šis skirtumas viršija 250 MGL dydžio sumą, arba per šiame punkt
 nurodytą laikotarpį kitiems asmenims yra perleidęs tokio turto;
 3) baudžiamojo
 proceso metu kaltininkas nepagrindžia šio turto įsigijimo teisėtumo.
-3. Šio
-straipsnio 2 dalyje nurodytas konfiskuotinas turtas, perleistas kitam fiziniam
-ar juridiniam asmeniui, iš šio asmens konfiskuojamas, jeigu yra bent vienas iš
-šių pagrindų:
+3. Šio straipsnio
+2 dalyje nurodytas konfiskuotinas turtas, perleistas kitam fiziniam ar
+juridiniam asmeniui, iš šio asmens konfiskuojamas, jeigu yra bent vienas iš šių
+pagrindų:
 1) turtas
 perleistas sudarius apsimestinį sandorį;
 2) turtas
@@ -2095,12 +2080,12 @@ atsižvelgia į padarytos nusikalstamos veikos sunkumą, nuteistojo asmenybę, j
 elgesį bausmės atlikimo metu, ligos pobūdį ir atliktos bausmės laiką.
 3.
 Asmuo, kuriam po nusikalstamos veikos padarymo ar bausmės paskyrimo sutrinka
-psichika ir dėl to jis negali suvokti savo veiksmų esmės ar jų valdyti,
-atleidžiamas nuo tolesnio bausmės atlikimo. Atleisdamas tokį asmenį nuo
-bausmės, teismas nusprendžia dėl priverčiamųjų medicinos priemonių skyrimo.
-Jeigu toks asmuo pasveiksta, jis gali būti siunčiamas toliau atlikti bausmę.
-Tokiu atveju laikas, kurį buvo taikomos priverčiamosios medicinos priemonės,
-įskaitomas į laisvės atėmimo laiką diena už dieną.
+psichika ir dėl to jis negali suvokti savo veiksmų esmės ar jų valdyti, atleidžiamas
+nuo tolesnio bausmės atlikimo. Atleisdamas tokį asmenį nuo bausmės, teismas
+nusprendžia dėl priverčiamųjų medicinos priemonių skyrimo. Jeigu toks asmuo
+pasveiksta, jis gali būti siunčiamas toliau atlikti bausmę. Tokiu atveju
+laikas, kurį buvo taikomos priverčiamosios medicinos priemonės, įskaitomas į
+laisvės atėmimo laiką diena už dieną.
 
 77 straipsnis. Neteko galios nuo
 2012-07-01.
@@ -2129,8 +2114,7 @@ BAUDŽIAMOSIOS ATSAKOMYBĖS YPATumai
 paskirtis
 Nepilnamečių
 baudžiamosios atsakomybės ypatumų, numatytų šiame skyriuje ir šio kodekso 13
-straipsnio 2, 3 dalyse, 27 straipsnio 4 dalyje ir 97 straipsnio 4 dalyje,
-paskirtis:
+straipsnio 2, 3 dalyse, 27 straipsnio 4 dalyje ir 97 straipsnio 4 dalyje, paskirtis:
 1) užtikrinti, kad
 atsakomybė atitiktų šių asmenų amžių ir socialinę brandą;
 2) riboti laisvės
@@ -2182,11 +2166,10 @@ auklėjamojo poveikio priemones.
 3. (neteko
 galios).
 Straipsnio pakeitimai:
-[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05,
-Žin., 2004, Nr. 108-4030 (2004-07-13)
-[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
-[Nr. XI-1861](../pakeitimai/2011/XI-1861.md), 2011-12-22,
-Žin., 2012, Nr. 5-138 (2012-01-07)
+[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
+[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28,
+Žin., 2007, Nr. 81-3309 (2007-07-21)
+[Nr. XI-1861](../pakeitimai/2011/XI-1861.md), 2011-12-22, Žin., 2012, Nr. 5-138 (2012-01-07)
 
 83 straipsnis. Įspėjimas
 1.
@@ -2335,11 +2318,10 @@ atėmimas.
 2.
 Nepilnamečiams negali būti paskirta daugiau nei 240 valandų viešųjų darbų.
 3. Bauda gali būti
-skiriama tik dirbančiam ar savo turto turinčiam nepilnamečiui. Nepilnamečiui gali
-būti skiriama iki 50 MGL dydžio bauda.
+skiriama tik dirbančiam ar savo turto turinčiam nepilnamečiui. Nepilnamečiui
+gali būti skiriama iki 50 MGL dydžio bauda.
 4.
-Nepilnamečiui gali būti skiriama nuo penkių iki keturiasdešimt penkių parų
-arešto.
+Nepilnamečiui gali būti skiriama nuo penkių iki keturiasdešimt penkių parų arešto.
 5.
 Laisvės atėmimo bausmė nepilnamečiui negali viršyti dešimties metų.
 Straipsnio pakeitimai:
@@ -2363,11 +2345,11 @@ anksčiau taikytas poveikio priemones ir jų veiksmingumą;
 nepilnamečio elgesį po nusikalstamos veikos padarymo.
 3.
 Terminuotą laisvės atėmimą nepilnamečiui teismas gali skirti, jeigu yra
-pagrindas manyti, kad kitos rūšies bausmių nepilnamečio nusikalstamiems
-polinkiams pakeisti nepakanka, arba jeigu nepilnametis padarė sunkų ar labai
-sunkų nusikaltimą. Kai skiriama laisvės atėmimo bausmė nepilnamečiui, jos
-minimumą sudaro pusė minimalios bausmės, numatytos šio kodekso straipsnio,
-pagal kurį teisiamas nepilnametis, sankcijoje.
+pagrindas manyti, kad kitos rūšies bausmių nepilnamečio nusikalstamiems polinkiams
+pakeisti nepakanka, arba jeigu nepilnametis padarė sunkų ar labai sunkų
+nusikaltimą. Kai skiriama laisvės atėmimo bausmė nepilnamečiui, jos minimumą
+sudaro pusė minimalios bausmės, numatytos šio kodekso straipsnio, pagal kurį
+teisiamas nepilnametis, sankcijoje.
 Straipsnio pakeitimai:
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
 
@@ -2386,16 +2368,14 @@ auklėjamojo poveikio priemones, išskyrus atidavimą į specialią auklėjimo
 įstaigą. Kartu teismas nustato laiką, per kurį nepilnametis turi
 įvykdyti auklėjamojo poveikio priemones.
 3.
-Bausmės vykdymo atidėjimo nepilnamečiams vykdymo tvarką ir
-sąlygas nustato Lietuvos Respublikos probacijos
-įstatymas.
+Bausmės vykdymo atidėjimo nepilnamečiams vykdymo tvarką ir sąlygas
+nustato Lietuvos Respublikos probacijos įstatymas.
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
 [Nr. XI-1861](../pakeitimai/2011/XI-1861.md), 2011-12-22, Žin., 2012, Nr. 5-138 (2012-01-07)
 
-93 straipsnis. Nepilnamečio atleidimas nuo baudžiamosios
-atsakomybės
+93 straipsnis. Nepilnamečio atleidimas nuo baudžiamosios atsakomybės
 1. Nepilnametis,
 pirmą kartą padaręs baudžiamąjį nusižengimą ar neatsargų arba nesunkų ar
 apysunkį tyčinį nusikaltimą, teismo gali būti atleistas nuo baudžiamosios
@@ -2418,7 +2398,8 @@ Straipsnio pakeitimai:
 94 straipsnis. Neteko galios nuo
 2012-07-01.
 Straipsnio pakeitimai:
-[Nr. XI-1861](../pakeitimai/2011/XI-1861.md), 2011-12-22, Žin., 2012, Nr. 5-138 (2012-01-07)
+[Nr. XI-1861](../pakeitimai/2011/XI-1861.md), 2011-12-22,
+Žin., 2012, Nr. 5-138 (2012-01-07)
 
 XII SKYRIUS
 Baudžiamosios atsakomybės senatis
@@ -2483,11 +2464,11 @@ susipažinti su bylos medžiaga.
 straipsnio 5 dalyje numatytais atvejais apkaltinamasis nuosprendis negali būti
 priimtas, jeigu nuo senaties termino pradžios praėjo penkeriais metais ilgesnis
 terminas, negu numatyta šio straipsnio 1 dalyje.
-7. Jeigu asmuo iki
-šiame straipsnyje nurodytų terminų pabaigos padaro naują tyčinę  nusikalstamą
-veiką, senaties eiga nutrūksta. Šiuo atveju senaties eiga už pirmą nusikalstamą
-veiką pradedama skaičiuoti nuo tos dienos, kurią buvo padarytas naujas tyčinis
-nusikaltimas ar baudžiamasis nusižengimas.
+7. Jeigu asmuo
+iki šiame straipsnyje nurodytų terminų pabaigos padaro naują tyčinę
+nusikalstamą veiką, senaties eiga nutrūksta. Šiuo atveju senaties eiga už pirmą
+nusikalstamą veiką pradedama skaičiuoti nuo tos dienos, kurią buvo padarytas
+naujas tyčinis nusikaltimas ar baudžiamasis nusižengimas.
 8. Nėra senaties
 šiems nusikaltimams, numatytiems šiame kodekse:
 1) genocidui (99
@@ -2518,7 +2499,8 @@ vado pareigų vykdymui (1131 straipsnis).
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24), atitaisymas skelbtas:
 Žin., 2003, Nr. 39
-[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
+[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05,
+Žin., 2004, Nr. 108-4030 (2004-07-13)
 [Nr. XI-901](../pakeitimai/2010/XI-901.md), 2010-06-15, Žin., 2010, Nr. 75-3792 (2010-06-29)
 [Nr. XI-1291](../pakeitimai/2011/XI-1291.md), 2011-03-22, Žin., 2011, Nr. 38-1805 (2011-03-31)
 
@@ -2545,8 +2527,8 @@ paskirtas laisvės atėmimas iki gyvos galvos, ir
 per šio straipsnio 1 dalies 1 punkte nustatytą laiką nuteistasis nevengia
 atlikti paskirtos bausmės ir nepadaro naujos nusikalstamos veikos.
 2.
-Apkaltinamojo nuosprendžio vykdymo senaties terminas skaičiuojamas nuo nuosprendžio
-įsiteisėjimo dienos iki nuosprendžio vykdymo pradžios.
+Apkaltinamojo nuosprendžio vykdymo senaties terminas skaičiuojamas nuo
+nuosprendžio įsiteisėjimo dienos iki nuosprendžio vykdymo pradžios.
 3.
 Jeigu nuteistasis po nuosprendžio įsiteisėjimo vengia atlikti bausmę, senaties
 eiga sustoja. Šiuo atveju ji atsinaujina nuo tos dienos, kurią nuteistasis pats
@@ -2612,9 +2594,9 @@ skaičiuoti nuo bausmės už naują nusikaltimą ar baudžiamąjį nusižengimą
 atlikimo. Asmuo laikomas teistu už kiekvieną nusikalstamą veiką tol, kol
 išnyksta teistumas už sunkiausią iš jų.
 Straipsnio pakeitimai:
-[Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10,
-Žin., 2003, Nr. 38-1733 (2003-04-24)
-[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
+[Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
+[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05,
+Žin., 2004, Nr. 108-4030 (2004-07-13)
 
 XIV skyrius
 Priverčiamosios medicinos priemonės
@@ -2715,9 +2697,9 @@ straipsnis. Tarptautinės humanitarinės teisės saugomų asmenų žudymas
 Tas, kas karo,
 ginkluoto konflikto, agresijos, okupacijos ar aneksijos metu įsakė, kurstė ar
 organizavo žudyti ar žudė tarptautinės humanitarinės teisės saugomus asmenis,
-baudžiamas
-laisvės atėmimu nuo dešimties iki dvidešimties metų arba laisvės atėmimu iki
-gyvos galvos.
+baudžiamas laisvės
+atėmimu nuo dešimties iki dvidešimties metų arba laisvės atėmimu iki gyvos
+galvos.
 Straipsnio pakeitimai:
 [Nr. XI-1291](../pakeitimai/2011/XI-1291.md), 2011-03-22, Žin., 2011, Nr. 38-1805 (2011-03-31)
 
@@ -2822,9 +2804,9 @@ baudžiamas
 laisvės atėmimu iki trejų metų arba bauda.
 
 109 straipsnis. Neteisėtas Raudonojo Kryžiaus,
-Raudonojo Pusmėnulio, Raudonojo Kristalo, Jungtinių Tautų Organizacijos emblemos
-ar kitos tarptautinės humanitarinės teisės saugomos emblemos (ženklo), ar
-pavadinimo panaudojimas
+Raudonojo Pusmėnulio, Raudonojo Kristalo, Jungtinių Tautų Organizacijos
+emblemos ar kitos tarptautinės humanitarinės teisės saugomos emblemos (ženklo),
+ar pavadinimo panaudojimas
 Tas, kas
 ginkluoto konflikto metu neteisėtai panaudojo Raudonojo Kryžiaus, Raudonojo
 Pusmėnulio, Raudonojo Kristalo, Jungtinių Tautų Organizacijos emblemą ar kitą tarptautinės
@@ -2955,10 +2937,10 @@ Straipsnio pakeitimai:
 
 119 straipsnis. Šnipinėjimas
 1.
-Tas, kas turėdamas tikslą perduoti užsienio valstybei, jos organizacijai
-pagrobė, pirko ar kitaip rinko informaciją, kuri yra Lietuvos Respublikos
-valstybės paslaptis, arba šią informaciją perdavė užsienio valstybei, jos
-organizacijai ar jų atstovui,
+Tas, kas turėdamas tikslą perduoti užsienio valstybei, jos organizacijai pagrobė,
+pirko ar kitaip rinko informaciją, kuri yra Lietuvos Respublikos valstybės
+paslaptis, arba šią informaciją perdavė užsienio valstybei, jos organizacijai
+ar jų atstovui,
 baudžiamas
 laisvės atėmimu nuo dvejų iki dešimties metų.
 2. Tas, kas
@@ -2995,8 +2977,8 @@ Tas,
 kas viešai ragino smurtu pažeisti Lietuvos Respublikos suverenitetą – pakeisti
 jos konstitucinę santvarką, nuversti teisėtą valdžią, kėsintis į jos
 nepriklausomybę arba pažeisti teritorijos vientisumą, šiems tikslams kurti
-ginkluotas grupes arba daryti kitus šiame skyriuje numatytus nusikaltimus,
-kuriais kėsinamasi į Lietuvos valstybę,
+ginkluotas grupes arba daryti kitus šiame skyriuje numatytus nusikaltimus, kuriais
+kėsinamasi į Lietuvos valstybę,
 baudžiamas
 laisvės atėmimu iki penkerių metų.
 
@@ -3295,9 +3277,9 @@ baudžiamas
 laisvės atėmimu iki penkerių metų.
 Straipsnio pakeitimai:
 [Nr. X-1527](../pakeitimai/2008/X-1527.md), 2008-05-08, Žin., 2008, Nr. 59-2200 (2008-05-24)
-[Nr. X-1597](../pakeitimai/2008/X-1597.md), 2008-06-12,
-Žin., 2008, Nr. 73-2796 (2008-06-27)
-[Nr. XI-303](../pakeitimai/2009/XI-303.md), 2009-06-16, Žin., 2009, Nr. 77-3168 (2009-06-30)
+[Nr. X-1597](../pakeitimai/2008/X-1597.md), 2008-06-12, Žin., 2008, Nr. 73-2796 (2008-06-27)
+[Nr. XI-303](../pakeitimai/2009/XI-303.md), 2009-06-16,
+Žin., 2009, Nr. 77-3168 (2009-06-30)
 
 139 straipsnis. Nesunkus sveikatos sutrikdymas dėl neatsargumo
 1.
@@ -3333,8 +3315,7 @@ baudžiamas
 laisvės atėmimu iki dvejų metų.
 3.
 Už šio straipsnio 1 dalyje numatytą veiką asmuo atsako tik tuo atveju, kai yra
-nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro
-reikalavimas.
+nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro reikalavimas.
 Straipsnio pakeitimai:
 [Nr. IX-1706](../pakeitimai/2003/IX-1706.md), 2003-07-04, Žin., 2003, Nr. 74-3423 (2003-07-25), atitaisymas skelbtas:
 Žin., 2003, Nr. 76
@@ -3386,9 +3367,9 @@ Palikimas be pagalbos, kai gresia pavojus žmogaus gyvybei
 Tas, kas sukėlęs pavojų ar turėdamas
 pareigą rūpintis nukentėjusiu asmeniu jam nepagelbėjo, kai grėsė pavojus šio
 žmogaus gyvybei, nors turėjo galimybę suteikti jam pagalbą,
-baudžiamas
-viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
-laisvės atėmimu iki dvejų metų.
+baudžiamas viešaisiais
+darbais arba bauda, arba laisvės apribojimu, arba areštu, arba laisvės atėmimu
+iki dvejų metų.
 Straipsnio pakeitimai:
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
 [Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21, Žin., 2011, Nr. 81-3959 (2011-07-05)
@@ -3439,8 +3420,8 @@ areštu arba laisvės atėmimu iki penkerių metų.
 147
 straipsnis. Prekyba žmonėmis
 1. Tas, kas
-pardavė, pirko, kitaip perleido ar įgijo, verbavo, gabeno ar laikė nelaisvėje žmogų
-panaudodamas fizinį smurtą ar grasinimus arba kitaip atimdamas galimybę
+pardavė, pirko, kitaip perleido ar įgijo, verbavo, gabeno ar laikė nelaisvėje
+žmogų panaudodamas fizinį smurtą ar grasinimus arba kitaip atimdamas galimybę
 priešintis, arba pasinaudodamas nukentėjusio asmens priklausomumu ar
 pažeidžiamumu, arba panaudodamas apgaulę, arba priimdamas ar sumokėdamas
 pinigus, arba gaudamas ar suteikdamas kitokią naudą asmeniui, kuris faktiškai
@@ -3461,9 +3442,9 @@ tarnautojas ar viešojo administravimo funkcijas atliekantis asmuo ir vykdydamas
 baudžiamas
 laisvės atėmimu nuo ketverių iki dvylikos metų.
 3. Nukentėjęs
-nuo šiame straipsnyje numatytos veikos asmuo gali būti atleistas nuo baudžiamosios
-atsakomybės už nusikalstamą veiką, kurią jis buvo priverstas tiesiogiai
-padaryti dėl jam padarytos šiame straipsnyje numatytos veikos.
+nuo šiame straipsnyje numatytos veikos asmuo gali būti atleistas nuo
+baudžiamosios atsakomybės už nusikalstamą veiką, kurią jis buvo priverstas
+tiesiogiai padaryti dėl jam padarytos šiame straipsnyje numatytos veikos.
 4. Už šio
 straipsnio 1 ir 2 dalyse numatytas veikas atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
@@ -3508,8 +3489,7 @@ teisėsaugos institucijai ir aktyviai bendradarbiavo nustatant nuo prekybos
 nukentėjusį asmenį ir išaiškinant kurią nors iš šių nusikalstamų veikų.
 3. Už šiame
 straipsnyje numatytas veikas atsako ir juridinis asmuo.
-Kodeksas papildytas
-straipsniu:
+Kodeksas papildytas straipsniu:
 [Nr. XI-2198](../pakeitimai/2012/XI-2198.md), 2012-06-30, Žin., 2012, Nr. 82-4276 (2012-07-13)
 
 148 straipsnis. Žmogaus veiksmų laisvės varžymas
@@ -3572,7 +3552,8 @@ nukentėjusio asmens būkle,
 baudžiamas
 areštu arba laisvės atėmimu iki septynerių metų.
 2.
-Tas, kas su bendrininkų grupe atliko šio straipsnio 1 dalyje numatytus veiksmus,
+Tas, kas su bendrininkų grupe atliko šio straipsnio 1 dalyje numatytus
+veiksmus,
 baudžiamas
 laisvės atėmimu iki aštuonerių metų.
 3.
@@ -3651,7 +3632,8 @@ Kodeksas papildytas straipsniu:
 [Nr. X-711](../pakeitimai/2006/X-711.md), 2006-06-22,
 Žin., 2006, Nr. 77-2961 (2006-07-14)
 Straipsnio pakeitimai:
-[Nr. XI-989](../pakeitimai/2010/XI-989.md), 2010-07-02, Žin., 2010, Nr. 86-4540 (2010-07-20)
+[Nr. XI-989](../pakeitimai/2010/XI-989.md), 2010-07-02,
+Žin., 2010, Nr. 86-4540 (2010-07-20)
 
 152 straipsnis. Seksualinis priekabiavimas
 1.
@@ -3788,8 +3770,8 @@ metų.
 1.
 Tas, kas įtraukė vaiką girtauti,
 baudžiamas
-viešaisiais darbais arba bauda, arba laisvės apribojimu, arba laisvės atėmimu iki
-dvejų metų.
+viešaisiais darbais arba bauda, arba laisvės apribojimu, arba laisvės atėmimu
+iki dvejų metų.
 2.
 Tas, kas nugirdė vaiką, padarė baudžiamąjį nusižengimą ir
 baudžiamas
@@ -3887,8 +3869,8 @@ veiką,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
 laisvės atėmimu iki trejų metų.
-2.
-Už šiame straipsnyje numatytą veiką atsako ir juridinis asmuo.
+2. Už
+šiame straipsnyje numatytą veiką atsako ir juridinis asmuo.
 3.
 Už šiame straipsnyje numatytą veiką asmuo atsako tik tuo atveju, kai yra
 nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro
@@ -3916,12 +3898,12 @@ laisvės atėmimu iki trejų metų.
 170 straipsnis. Kurstymas prieš bet
 kokios tautos, rasės, etninę, religinę ar kitokią žmonių grupę
 1.
-Tas, kas turėdamas tikslą platinti gamino, įsigijo, siuntė, gabeno, laikė dalykus,
-kuriuose tyčiojamasi, niekinama, skatinama neapykanta ar kurstoma diskriminuoti
-žmonių grupę ar jai priklausantį asmenį dėl lyties, seksualinės orientacijos,
-rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar
-pažiūrų arba kurstoma smurtauti, fiziškai susidoroti su tokia žmonių grupe ar
-jai priklausančiu asmeniu, arba juos platino,
+Tas, kas turėdamas tikslą platinti gamino, įsigijo, siuntė, gabeno, laikė
+dalykus, kuriuose tyčiojamasi, niekinama, skatinama neapykanta ar kurstoma
+diskriminuoti žmonių grupę ar jai priklausantį asmenį dėl lyties, seksualinės
+orientacijos, rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo,
+įsitikinimų ar pažiūrų arba kurstoma smurtauti, fiziškai susidoroti su tokia
+žmonių grupe ar jai priklausančiu asmeniu, arba juos platino,
 baudžiamas
 bauda arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki vienerių
 metų.
@@ -3961,7 +3943,8 @@ arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki vienerių met
 straipsnyje numatytas veikas atsako ir juridinis asmuo.
 Papildyta
 straipsniu:
-[Nr. XI-330](../pakeitimai/2009/XI-330.md), 2009-07-09, Žin., 2009, Nr. 87-3663 (2009-07-23)
+[Nr. XI-330](../pakeitimai/2009/XI-330.md), 2009-07-09,
+Žin., 2009, Nr. 87-3663 (2009-07-23)
 
 1702 straipsnis.
 Viešas pritarimas tarptautiniams nusikaltimams, SSRS ar nacistinės Vokietijos
@@ -3976,12 +3959,13 @@ grasinančiu, užgauliu ar įžeidžiančiu būdu arba dėl to buvo sutrikdyta v
 tvarka, taip pat tas, kas viešai pritarė SSRS ar nacistinės Vokietijos
 įvykdytai agresijai prieš Lietuvos Respubliką, SSRS ar nacistinės Vokietijos
 įvykdytiems Lietuvos Respublikos teritorijoje ar prieš Lietuvos Respublikos
-gyventojus genocido ar kitiems nusikaltimams žmoniškumui arba karo nusikaltimams,
-arba 1990–1991 metais įvykdytiems kitiems agresiją prieš Lietuvos Respubliką
-vykdžiusių ar joje dalyvavusių asmenų labai sunkiems ar sunkiems nusikaltimams
-Lietuvos Respublikai arba labai sunkiems nusikaltimams Lietuvos Respublikos
-gyventojams, juos neigė ar šiurkščiai menkino, jeigu tai padaryta grasinančiu,
-užgauliu ar įžeidžiančiu būdu arba dėl to buvo sutrikdyta viešoji tvarka,
+gyventojus genocido ar kitiems nusikaltimams žmoniškumui arba karo
+nusikaltimams, arba 1990–1991 metais įvykdytiems kitiems agresiją prieš
+Lietuvos Respubliką vykdžiusių ar joje dalyvavusių asmenų labai sunkiems ar
+sunkiems nusikaltimams Lietuvos Respublikai arba labai sunkiems nusikaltimams
+Lietuvos Respublikos gyventojams, juos neigė ar šiurkščiai menkino, jeigu tai
+padaryta grasinančiu, užgauliu ar įžeidžiančiu būdu arba dėl to buvo sutrikdyta
+viešoji tvarka,
 baudžiamas bauda arba laisvės
 apribojimu, arba areštu, arba laisvės atėmimu iki dvejų metų.
 2. Už šiame
@@ -4012,11 +3996,11 @@ PARLAMENTO BEI SAVIVALDYBIŲ TARYBŲ RINKIMŲ AR REFERENDUMŲ TVARKAI
 Trukdymas pasinaudoti rinkimų ar referendumo teise
 1. Tas, kas
 naudodamas psichinę prievartą arba papirkdamas, arba apgaulės būdu trukdė
-asmeniui realizuoti savo teisę rinkti, būti išrinktam arba dalyvauti
-referendume arba organizavo trukdymą asmeniui realizuoti savo teisę rinkti, būti išrinktam arba dalyvauti referendume,
-baudžiamas viešaisiais
-darbais arba bauda, arba laisvės apribojimu, arba areštu, arba laisvės atėmimu
-iki ketverių metų.
+asmeniui realizuoti savo teisę rinkti, būti išrinktam arba dalyvauti referendume
+arba organizavo trukdymą asmeniui realizuoti savo teisę rinkti, būti išrinktam arba dalyvauti referendume,
+baudžiamas
+viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
+laisvės atėmimu iki ketverių metų.
 2. Tas, kas padarė šio straipsnio 1 dalyje numatytą veiką, jeigu
 dėl to rinkimai ar referendumas buvo pripažinti negaliojančiais,
 baudžiamas bauda
@@ -4036,8 +4020,8 @@ Tas, kas siekdamas paveikti rinkimų ar referendumo rezultatus suklastojo
 rinkėjų sąrašą, turinčių teisę dalyvauti referendume piliečių sąrašą, balsų
 skaičiavimo protokolą, rinkimų ar referendumo biuletenį, pagamino didelį kiekį
 rinkimų ar referendumo netikrų biuletenių arba panaudojo suklastotą ar netikrą
-rinkimų ar referendumo dokumentą, arba organizavo šių dokumentų klastojimą,
-gaminimą arba naudojimą,
+rinkimų ar referendumo dokumentą, arba organizavo šių dokumentų klastojimą, gaminimą
+arba naudojimą,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
 laisvės atėmimu iki ketverių metų.
@@ -4096,8 +4080,8 @@ SKYRIUS
 NUSIKALTIMAI
 IR BAUDŽIAMIEJI NUSIŽENGIMAI ASMENS SOCIALINĖMS TEISĖMS
 
-176 straipsnis. Darbų saugos ir sveikatos
-apsaugos darbe reikalavimų pažeidimas
+176 straipsnis. Darbų saugos ir
+sveikatos apsaugos darbe reikalavimų pažeidimas
 1. Darbdavys ar
 jo įgaliotas asmuo, pažeidęs darbų saugos įstatymuose ar kituose teisės aktuose
 nustatytus darbų saugos ar sveikatos apsaugos darbe reikalavimus, jeigu dėl to
@@ -4139,16 +4123,12 @@ pagrobė svetimą turtą,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
 laisvės atėmimu iki trejų metų.
-2.
-Tas, kas atvirai pagrobė svetimą turtą arba pagrobė svetimą turtą įsibrovęs į
-patalpą, ryšių kabelių kanalų sistemą, saugyklą ar saugomą teritoriją, arba
-viešoje vietoje pagrobė svetimą turtą iš asmens drabužių, rankinės ar kitokio
-nešulio (kišenvagystė) arba automobilį, arba pagrobė strateginę ar svarbią
-reikšmę nacionaliniam saugumui turinčių juridinių asmenų infrastruktūrą sudarantį turtą ar jo
-dalį,
-baudžiamas
-bauda arba areštu, arba laisvės apribojimu, arba laisvės atėmimu iki šešerių
-metų.
+2. Tas, kas
+atvirai pagrobė svetimą turtą arba pagrobė svetimą turtą įsibrovęs į patalpą,
+saugyklą ar saugomą teritoriją, arba viešoje vietoje pagrobė svetimą turtą iš
+asmens drabužių, rankinės ar kitokio nešulio (kišenvagystė) arba automobilį,
+baudžiamas bauda
+arba areštu, arba laisvės apribojimu, arba laisvės atėmimu iki šešerių metų.
 3. Tas, kas
 pagrobė didelės vertės svetimą turtą arba didelės
 mokslinės, istorinės ar kultūrinės reikšmės turinčias vertybes arba
@@ -4167,7 +4147,6 @@ Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
-[Nr. XII-500](../pakeitimai/2013/XII-500.md), 2013-07-02, Žin., 2013, Nr. 75-3771 (2013-07-13)
 
 179 straipsnis. Neteisėtas naudojimasis energija ir ryšių
 paslaugomis
@@ -4220,9 +4199,9 @@ Straipsnio pakeitimai:
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 
 181 straipsnis. Turto prievartavimas
-1. Tas, kas neturėdamas teisėto pagrindo atvirai ar užmaskuotai
-savo ar kitų asmenų naudai vertė kitą asmenį perduoti turtą, suteikti turtinę
-teisę ar atleisti nuo turtinės pareigos arba atlikti kitus turtinio pobūdžio
+1. Tas, kas neturėdamas teisėto pagrindo atvirai ar užmaskuotai savo
+ar kitų asmenų naudai vertė kitą asmenį perduoti turtą, suteikti turtinę teisę
+ar atleisti nuo turtinės pareigos arba atlikti kitus turtinio pobūdžio
 veiksmus, arba nuo jų susilaikyti grasindamas prieš nukentėjusį ar kitą asmenį
 panaudoti fizinį smurtą, sunaikinti ar sugadinti jo turtą, paskelbti
 kompromituojančią ar kitokią informaciją, kurios atskleidimas nepageidautinas,
@@ -4249,14 +4228,14 @@ Straipsnio pakeitimai:
 1. Tas, kas
 apgaule savo ar kitų naudai įgijo svetimą turtą ar turtinę teisę, išvengė
 turtinės prievolės arba ją panaikino,
- baudžiamas viešaisiais
-darbais arba bauda, arba laisvės apribojimu, arba areštu, arba laisvės atėmimu
-iki trejų metų.
+ baudžiamas
+viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
+laisvės atėmimu iki trejų metų.
 2.
 Tas, kas apgaule savo ar kitų naudai įgijo didelės vertės svetimą turtą ar
-turtinę teisę arba didelės mokslinės, istorinės ar kultūrinės reikšmės turinčias
-vertybes arba išvengė didelės vertės turtinės prievolės, arba ją panaikino,
-arba sukčiavo dalyvaudamas organizuotoje grupėje,
+turtinę teisę arba didelės mokslinės, istorinės ar kultūrinės reikšmės
+turinčias vertybes arba išvengė didelės vertės turtinės prievolės, arba ją
+panaikino, arba sukčiavo dalyvaudamas organizuotoje grupėje,
 baudžiamas
 laisvės atėmimu iki aštuonerių metų.
 3.
@@ -4370,12 +4349,9 @@ viešaisiais darbais arba bauda, arba laisvės apribojimu, arba laisvės atėmim
 iki dvejų metų.
 2. Tas, kas
 sunaikino ar sugadino svetimą turtą visuotinai pavojingu būdu arba išardydamas
-ar sugadindamas įrenginį ar agregatą, jeigu dėl to galėjo nukentėti žmonės, arba
-sunaikino, išardė ar sugadino strateginę arba svarbią
-reikšmę nacionaliniam saugumui turinčių juridinių asmenų infrastruktūrą
-sudarantį turtą ar jo dalį, arba sunaikino
-ar sugadino didelės vertės svetimą turtą ar didelės mokslinės, istorinės ar
-kultūrinės reikšmės turinčias vertybes,
+ar sugadindamas įrenginį ar agregatą, jeigu dėl to galėjo nukentėti žmonės,
+arba sunaikino ar sugadino didelės vertės svetimą turtą ar didelės mokslinės,
+istorinės ar kultūrinės reikšmės turinčias vertybes,
 baudžiamas
 areštu arba laisvės atėmimu iki penkerių metų.
 3. Tas, kas
@@ -4389,7 +4365,6 @@ nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro
 reikalavimas.
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
-[Nr. XII-500](../pakeitimai/2013/XII-500.md), 2013-07-02, Žin., 2013, Nr. 75-3771 (2013-07-13)
 
 188 straipsnis. Turto sunaikinimas ar sugadinimas dėl neatsargumo
 1.
@@ -4428,8 +4403,8 @@ tas turtas ar vertybės gauti nusikalstamu būdu,
 baudžiamas
 bauda arba areštu, arba laisvės atėmimu iki ketverių metų.
 3. Tas, kas įgijo, naudojosi arba realizavo nedidelės vertės turtą, žinodamas, kad tas turtas gautas nusikalstamu būdu, padarė baudžiamąjį nusižengimą ir baudžiamas viešaisiais darbais arba bauda, arba areštu.
-4. Už šio straipsnio
-1 ir 2 dalyse numatytas veikas atsako ir juridinis asmuo.
+4. Už šio
+straipsnio 1 ir 2 dalyse numatytas veikas atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
@@ -4448,19 +4423,18 @@ pranešimo apie įtarimą įteikimo apie tai pranešė teisėsaugos institucijom
 aktyviai bendradarbiavo nustatant šio turto kilmę.
 3.
 Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
+*Pastaba. Pagal 1891 straipsnį baudžiamojon atsakomybėn
+traukiami tik asmenys, kurie Baudžiamojo kodekso 1891 straipsnyje
+nustatytus požymius  atitinkantį turtą turi  po šio įstatymo  (Nr. XI-1199) įsigaliojimo.
 Kodeksas papildytas
 straipsniu:
-*[Nr. XI-1199](../pakeitimai/2010/XI-1199.md), 2010-12-02, Žin., 2010, Nr. 145-7439 (2010-12-11)
-*Pastaba. Pagal 1891 straipsnį
-baudžiamojon atsakomybėn traukiami tik asmenys, kurie Baudžiamojo kodekso 1891
-straipsnyje nustatytus požymius atitinkantį turtą turi po šio įstatymo
-įsigaliojimo.
+[Nr. XI-1199](../pakeitimai/2010/XI-1199.md), 2010-12-02, Žin., 2010, Nr. 145-7439 (2010-12-11)
 
 190 straipsnis. Turto vertės išaiškinimas
 1.
 Šiame skyriuje numatytas turtas yra didelės vertės, kai jo vertė viršija 250
-MGL dydžio sumą, ir nedidelės vertės – kai jo vertė viršija 1 MGL, bet neviršija
-3 MGL dydžio sumos.
+MGL dydžio sumą, ir nedidelės vertės – kai jo vertė viršija 1 MGL, bet
+neviršija 3 MGL dydžio sumos.
 2. Šio
 skyriaus 1891 straipsnyje nurodytos teisėtos pajamos yra iš teisės
 aktų neuždraustos veiklos gautos pajamos, nesvarbu, ar jos buvo apskaitytos
@@ -4604,17 +4578,16 @@ Straipsnio pakeitimai:
 [Nr. IX-1992](../pakeitimai/2004/IX-1992.md), 2004-01-29, Žin., 2004, Nr. 25-760 (2004-02-14)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 
-197 straipsnis. Neteisėtas poveikis informacinei
-sistemai
+197 straipsnis. Neteisėtas poveikis informacinei sistemai
 1.
-Tas, kas neteisėtai sutrikdė ar nutraukė informacinės sistemos darbą padarydamas
-didelės žalos,
+Tas, kas neteisėtai sutrikdė ar nutraukė informacinės sistemos darbą
+padarydamas didelės žalos,
 baudžiamas
 bauda arba areštu, arba laisvės atėmimu iki ketverių metų.
 2.
-Tas, kas šio straipsnio 1 dalyje numatytą veiką padarė strateginę reikšmę
-nacionaliniam saugumui arba didelę reikšmę valstybės valdymui, ūkiui ar finansų
-sistemai turinčiai informacinei sistemai,
+Tas, kas šio straipsnio 1 dalyje numatytą veiką padarė strateginę reikšmę nacionaliniam
+saugumui arba didelę reikšmę valstybės valdymui, ūkiui ar finansų sistemai
+turinčiai informacinei sistemai,
 baudžiamas
 bauda arba areštu, arba laisvės atėmimu iki šešerių metų.
 3.
@@ -4628,9 +4601,8 @@ Straipsnio pakeitimai:
 [Nr. IX-1992](../pakeitimai/2004/IX-1992.md), 2004-01-29, Žin., 2004, Nr. 25-760 (2004-02-14)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 
-198 straipsnis. Neteisėtas elektroninių
-duomenų perėmimas ir
-panaudojimas
+198 straipsnis. Neteisėtas elektroninių duomenų
+perėmimas ir panaudojimas
 1.
 Tas, kas neteisėtai stebėjo, fiksavo, perėmė, įgijo,
 laikė, pasisavino, paskleidė ar kitaip panaudojo
@@ -4657,14 +4629,15 @@ baudžiamas
 viešaisiais darbais arba bauda, arba areštu, arba laisvės atėmimu iki vienerių
 metų.
 2.
-Tas, kas neteisėtai prisijungė prie strateginę reikšmę nacionaliniam saugumui arba
-didelę reikšmę valstybės valdymui, ūkiui ar finansų sistemai turinčios
+Tas, kas neteisėtai prisijungė prie strateginę reikšmę nacionaliniam saugumui
+arba didelę reikšmę valstybės valdymui, ūkiui ar finansų sistemai turinčios
 informacinės sistemos,
 baudžiamas
 bauda arba areštu, arba laisvės atėmimu iki trejų metų.
 3.
 Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
-Kodeksas papildytas straipsniu:
+Kodeksas papildytas
+straipsniu:
 [Nr. IX-1992](../pakeitimai/2004/IX-1992.md), 2004-01-29, Žin., 2004, Nr. 25-760 (2004-02-14)
 Straipsnio pakeitimai:
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
@@ -4721,8 +4694,8 @@ straipsnis. Muitinės apgaulė
 1. Tas, kas iš
 Europos Sąjungos valstybės narės į Lietuvos Respubliką įvežė privalomus
 pateikti muitinei daiktus, kurių vertė viršija 250 MGL dydžio sumą, ir jų
-nepateikė Lietuvos Respublikos ar kitos Europos Sąjungos valstybės narės
-muitinės kontrolei ar kitaip šios kontrolės išvengė,
+nepateikė Lietuvos Respublikos ar kitos Europos Sąjungos valstybės narės muitinės
+kontrolei ar kitaip šios kontrolės išvengė,
 baudžiamas bauda
 arba laisvės atėmimu iki aštuonerių metų.
 2. Už šiame
@@ -4913,8 +4886,7 @@ baudžiamas bauda
 arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki dvejų metų.
 Straipsnio pakeitimai:
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
-[Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21,
-Žin., 2011, Nr. 81-3959 (2011-07-05)
+[Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21, Žin., 2011, Nr. 81-3959 (2011-07-05)
 
 211 straipsnis.
 Komercinės paslapties atskleidimas
@@ -4946,7 +4918,8 @@ tarptautinę viešąją organizaciją.
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. IX-1706](../pakeitimai/2003/IX-1706.md), 2003-07-04, Žin., 2003, Nr. 74-3423 (2003-07-25)
-[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
+[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05,
+Žin., 2004, Nr. 108-4030 (2004-07-13)
 [Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23, Žin., 2005, Nr. 81-2945 (2005-06-30)
 [Nr. XI-2105](../pakeitimai/2012/XI-2105.md), 2012-06-21, Žin., 2012, Nr. 78-4027 (2012-07-04)
 
@@ -5023,16 +4996,17 @@ Tas, kas neteisėtai inicijavo ar atliko vieną ar daugiau finansinių operacij�
 viena ar daugiau svetimų, netikrų ar suklastotų elektroninių mokėjimo priemonių
 arba neteisėtai panaudodamas vieną ar daugiau svetimų elektroninių mokėjimo
 priemonių ar jų naudotojo tapatybės patvirtinimo priemonių duomenis, arba
-panaudodamas žinomai netikrus vienos ar daugiau tapatybės patvirtinimo
-priemonių duomenis, arba žinomai neteisėtą vienos ar daugiau svetimų, netikrų
-ar suklastotų elektroninių mokėjimo priemonių panaudojimą pripažino teisėtu,
+panaudodamas žinomai netikrus vienos ar daugiau tapatybės patvirtinimo priemonių
+duomenis, arba žinomai neteisėtą vienos ar daugiau svetimų, netikrų ar
+suklastotų elektroninių mokėjimo priemonių panaudojimą pripažino teisėtu,
 baudžiamas
 bauda arba areštu, arba laisvės atėmimu iki šešerių metų.
 2.
 Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
-[Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23, Žin., 2005, Nr. 81-2945 (2005-06-30)
+[Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23,
+Žin., 2005, Nr. 81-2945 (2005-06-30)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 
 216 straipsnis. Nusikalstamu būdu įgytų pinigų ar turto
@@ -5155,8 +5129,8 @@ Straipsnio pakeitimai:
 1. Tas, kas privalėjo tvarkyti, bet
 netvarkė teisės aktų reikalaujamos buhalterinės apskaitos arba aplaidžiai
 tvarkė teisės aktų reikalaujamą buhalterinę apskaitą, arba įstatymų nustatytą
-laiką nesaugojo buhalterinės apskaitos dokumentų, jeigu dėl to negalima
-visiškai ar iš dalies nustatyti asmens veiklos, jo turto, nuosavo kapitalo ar
+laiką nesaugojo buhalterinės apskaitos dokumentų, jeigu dėl to negalima visiškai
+ar iš dalies nustatyti asmens veiklos, jo turto, nuosavo kapitalo ar
 įsipareigojimų dydžio ar struktūros,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
@@ -5201,8 +5175,8 @@ arba areštu, arba laisvės atėmimu iki penkerių metų.
 2. Valstybės
 tarnautojas ar jam prilygintas asmuo, savo ar kitų naudai tiesiogiai ar
 netiesiogiai pažadėjęs ar susitaręs priimti kyšį arba
-reikalavęs ar provokavęs duoti kyšį, arba priėmęs kyšį už neteisėtą veikimą
-ar neveikimą vykdant įgaliojimus,
+reikalavęs ar provokavęs duoti kyšį, arba priėmęs kyšį už neteisėtą
+veikimą ar neveikimą vykdant įgaliojimus,
  baudžiamas
 bauda arba laisvės atėmimu iki septynerių metų.
 3. Valstybės
@@ -5272,10 +5246,10 @@ arba laisvės apribojimu, arba areštu.
 padarė šio straipsnio 1, 3 ar 5 dalyje numatytą veiką, atleidžiamas nuo
 baudžiamosios atsakomybės, jeigu kyšio iš jo buvo reikalaujama ar provokuojama
 duoti kyšį ir jis, pasiūlęs ar pažadėjęs duoti arba davęs kyšį, per įmanomai
-trumpiausią laiką, bet ne vėliau, negu iki jo pripažinimo įtariamuoju, savanoriškai
-apie tai pranešė teisėsaugos institucijai, taip pat atleidžiamas nuo
-baudžiamosios atsakomybės, jeigu kyšį jis pažadėjo duoti ar davė su teisėsaugos
-institucijos žinia.
+trumpiausią laiką, bet ne vėliau, negu iki jo pripažinimo įtariamuoju,
+savanoriškai apie tai pranešė teisėsaugos institucijai, taip pat atleidžiamas
+nuo baudžiamosios atsakomybės, jeigu kyšį jis pažadėjo duoti ar davė su
+teisėsaugos institucijos žinia.
 7. Už šio
 straipsnio 1, 2, 3, 4 ir 5 dalyse numatytas veikas atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
@@ -5314,12 +5288,13 @@ arba davęs kyšį, per įmanomai trumpiausią laiką, bet ne vėliau negu iki j
 pripažinimo įtariamuoju, savanoriškai apie tai pranešė teisėsaugos
 institucijai, taip pat jeigu kyšį jis pažadėjo duoti ar davė su teisėsaugos
 institucijos žinia.
-6. Už šio straipsnio
-1, 2, 3 ir 4 dalyse numatytas veikas atsako ir juridinis asmuo.
+6. Už šio
+straipsnio 1, 2, 3 ir 4 dalyse numatytas veikas atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
-[Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21, Žin., 2011, Nr. 81-3959 (2011-07-05)
+[Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21,
+Žin., 2011, Nr. 81-3959 (2011-07-05)
 
 228 straipsnis. Piktnaudžiavimas
 1.
@@ -5434,12 +5409,12 @@ bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
 nukentėjusiam asmeniui, ekspertui, specialistui ar vertėjui
 1.
 Tas, kas bet kokiu būdu siekė paveikti liudytoją, nukentėjusį asmenį, ekspertą,
-specialistą ar vertėją, kad šie ikiteisminio tyrimo metu, teisme arba
-Tarptautiniame baudžiamajame teisme ar kitoje tarptautinėje teisminėje
-institucijoje duotų melagingus parodymus, išvadas, paaiškinimus ar neteisingai
-išverstų, arba trukdė jiems pagal šaukimą atvykti pas ikiteisminio tyrimo
-pareigūną, prokurorą, į teismą arba į Tarptautinį baudžiamąjį teismą ar kitą
-tarptautinę teisminę instituciją,
+specialistą ar vertėją, kad šie ikiteisminio tyrimo metu, teisme arba Tarptautiniame
+baudžiamajame teisme ar kitoje tarptautinėje teisminėje institucijoje duotų
+melagingus parodymus, išvadas, paaiškinimus ar neteisingai išverstų, arba
+trukdė jiems pagal šaukimą atvykti pas ikiteisminio tyrimo pareigūną,
+prokurorą, į teismą arba į Tarptautinį baudžiamąjį teismą ar kitą tarptautinę
+teisminę instituciją,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
 laisvės atėmimu iki dvejų metų.
@@ -5536,8 +5511,8 @@ asmenį,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
 laisvės atėmimu iki dvejų metų.
-2.
-Už šiame straipsnyje numatytas veikas neatsako nusikaltimą padariusio asmens
+2. Už
+šiame straipsnyje numatytas veikas neatsako nusikaltimą padariusio asmens
 artimieji giminaičiai ir šeimos nariai.
 
 238 straipsnis. Nepranešimas apie nusikaltimą
@@ -5614,8 +5589,7 @@ vykdymą, jos nevykdęs, padarė baudžiamąjį nusižengimą ir
 baudžiamas
 viešaisiais darbais arba bauda, arba areštu.
 
-245 straipsnis. Teismo sprendimo, nesusijusio su bausme,
-nevykdymas
+245 straipsnis. Teismo sprendimo, nesusijusio su bausme, nevykdymas
 Tas,
 kas nevykdė teismo sprendimo, nesusijusio su bausmėmis, padarė baudžiamąjį
 nusižengimą ir
@@ -5708,9 +5682,9 @@ organizuotą grupę, kurios tikslas – daryti teroristinius nusikaltimus, arba 
 vadovavo ar dalyvavo šios grupės veikloje,
 baudžiamas
 laisvės atėmimu iki aštuonerių metų.
-2. Tas, kas
-dalyvavo teroristinės grupės, kurios tikslas – daryti teroristinius
-nusikaltimus, veikloje,
+2. Tas, kas dalyvavo
+teroristinės grupės, kurios tikslas – daryti teroristinius nusikaltimus,
+veikloje,
 baudžiamas
 laisvės atėmimu nuo penkerių iki penkiolikos metų.
 3. Tas, kas
@@ -5729,8 +5703,7 @@ gyvos galvos.
 straipsnyje numatytas veikas atsako ir juridinis asmuo.
 Kodeksas papildytas
 straipsniu:
-[Nr. XII-497](../pakeitimai/2013/XII-497.md), 2013-07-02,
-Žin., 2013, Nr. 75-3768 (2013-07-13)
+[Nr. XII-497](../pakeitimai/2013/XII-497.md), 2013-07-02, Žin., 2013, Nr. 75-3768 (2013-07-13)
 
 250 straipsnis.
 Teroro aktas
@@ -5787,7 +5760,8 @@ atėmimu iki ketverių metų.
 veikas atsako ir juridinis asmuo.
 Kodeksas papildytas
 straipsniu:
-[Nr. IX-2570](../pakeitimai/2004/IX-2570.md), 2004-11-11, Žin., 2004, Nr. 171-6318 (2004-11-26)
+[Nr. IX-2570](../pakeitimai/2004/IX-2570.md), 2004-11-11,
+Žin., 2004, Nr. 171-6318 (2004-11-26)
 Straipsnio pakeitimai:
 [Nr. XII-497](../pakeitimai/2013/XII-497.md), 2013-07-02, Žin., 2013, Nr. 75-3768 (2013-07-13)
 
@@ -5831,7 +5805,8 @@ dešimties metų.
 veikas atsako ir juridinis asmuo.
 Kodeksas papildytas
 straipsniu:
-[Nr. XII-497](../pakeitimai/2013/XII-497.md), 2013-07-02, Žin., 2013, Nr. 75-3768 (2013-07-13)
+[Nr. XII-497](../pakeitimai/2013/XII-497.md), 2013-07-02,
+Žin., 2013, Nr. 75-3768 (2013-07-13)
 
 2505
 straipsnis. Teroristų rengimas
@@ -5859,12 +5834,12 @@ smurtą ar grasindamas smurtu užgrobė orlaivį, laivą arba stacionarią
 platformą kontinentiniame šelfe,
 baudžiamas laisvės atėmimu nuo
 trejų iki aštuonerių metų.
-3. Tas, kas panaudodamas šaunamąjį
-ginklą, sprogmenį ar kitą orlaivio, laivo ar kitos viešojo ar krovininio
-transporto priemonės įgulos ar keleivių arba stacionarioje platformoje
-kontinentiniame šelfe esančių asmenų gyvybei ar sveikatai pavojingą priemonę
-užgrobė orlaivį, laivą ar kitą viešojo ar krovininio transporto priemonę arba
-stacionarią platformą kontinentiniame šelfe,
+3. Tas, kas panaudodamas
+šaunamąjį ginklą, sprogmenį ar kitą orlaivio, laivo ar kitos viešojo ar
+krovininio transporto priemonės įgulos ar keleivių arba stacionarioje
+platformoje kontinentiniame šelfe esančių asmenų gyvybei ar sveikatai pavojingą
+priemonę užgrobė orlaivį, laivą ar kitą viešojo ar krovininio transporto
+priemonę arba stacionarią platformą kontinentiniame šelfe,
 baudžiamas laisvės atėmimu nuo
 penkerių iki dešimties metų.
 4. Tas, kas teroristiniais
@@ -5944,9 +5919,9 @@ Tas, kas neturėdamas leidimo gamino, įgijo, laikė, nešiojo, gabeno ar realiz
 baudžiamas
 areštu arba laisvės atėmimu iki penkerių metų.
 2.
-Tas, kas neturėdamas leidimo pagamino, įgijo, laikė, nešiojo, gabeno ar realizavo
-ne mažiau kaip tris šaunamuosius ginklus, didelės sprogstamosios galios arba
-didelį kiekį šaudmenų, sprogmenų ar sprogstamųjų medžiagų,
+Tas, kas neturėdamas leidimo pagamino, įgijo, laikė, nešiojo, gabeno ar
+realizavo ne mažiau kaip tris šaunamuosius ginklus, didelės sprogstamosios
+galios arba didelį kiekį šaudmenų, sprogmenų ar sprogstamųjų medžiagų,
 baudžiamas
 laisvės atėmimu nuo ketverių iki aštuonerių metų.
 
@@ -6019,7 +5994,8 @@ atvejais, kai jos padarytos dėl neatsargumo.
 veikas atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
 [Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23, Žin., 2005, Nr. 81-2945 (2005-06-30)
-[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
+[Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28,
+Žin., 2007, Nr. 81-3309 (2007-07-21)
 [Nr. XI-1901](../pakeitimai/2011/XI-1901.md), 2011-12-22, Žin., 2011, Nr. 163-7777 (2011-12-31)
 
 256(1) straipsnis. Grasinimas panaudoti
@@ -6043,16 +6019,15 @@ branduolinėmis ar radioaktyviosiomis medžiagomis arba kitais jonizuojančiosio
 spinduliuotės šaltiniais taisyklių pažeidimas
 1. Tas, kas
 pažeidė bet kokio pavidalo ir bet kokios fizinės būsenos branduolinių ar
-radioaktyviųjų medžiagų arba kitų jonizuojančiosios spinduliuotės šaltinių
-laikymo, naudojimo, gabenimo taisykles, jeigu dėl to galėjo atsirasti sunkių
-padarinių,
+radioaktyviųjų medžiagų arba kitų jonizuojančiosios spinduliuotės šaltinių laikymo,
+naudojimo, gabenimo taisykles, jeigu dėl to galėjo atsirasti sunkių padarinių,
 baudžiamas bauda
 arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki trejų metų.
 2.
 Už šiame straipsnyje numatytą veiką atsako ir juridinis asmuo.
-3. Šiame
-straipsnyje numatyta veika pripažįstama nusikalstama ir tais
-atvejais, kai ji padaryta dėl neatsargumo.
+3. Šiame straipsnyje
+numatyta veika pripažįstama nusikalstama ir tais atvejais, kai ji
+padaryta dėl neatsargumo.
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
@@ -6125,9 +6100,9 @@ baudžiamas
 laisvės atėmimu nuo dvejų iki aštuonerių metų.
 2. Tas, kas
 neteisėtai gamino, perdirbo, įgijo, laikė, gabeno ar siuntė didelį kiekį
-narkotinių ar psichotropinių medžiagų turėdamas tikslą jas parduoti ar kitaip
-platinti arba pardavė ar kitaip platino didelį kiekį narkotinių ar
-psichotropinių medžiagų,
+narkotinių ar psichotropinių medžiagų turėdamas tikslą jas parduoti ar kitaip platinti
+arba pardavė ar kitaip platino didelį kiekį narkotinių ar psichotropinių
+medžiagų,
 baudžiamas
 laisvės atėmimu nuo aštuonerių iki dešimties metų.
 3. Tas, kas
@@ -6154,9 +6129,9 @@ laisvės atėmimu nuo trejų iki dvylikos metų.
 gaminti gaminimas arba narkotinių ar psichotropinių medžiagų gamybos
 technologijų ar instrukcijų rengimas
 Tas, kas neteisėtai gamino, laikė, gabeno ar realizavo aparatus ar
-kitus įrenginius narkotinėms ar psichotropinėms medžiagoms gaminti arba neteisėtai
-rengė ar platino narkotinių ar psichotropinių medžiagų gamybos technologijas ar
-instrukcijas,
+kitus įrenginius narkotinėms ar psichotropinėms medžiagoms gaminti arba
+neteisėtai rengė ar platino narkotinių ar psichotropinių medžiagų gamybos
+technologijas ar instrukcijas,
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki ketverių
 metų.
 Straipsnio pakeitimai:
@@ -6230,8 +6205,8 @@ baudžiamas
 laisvės atėmimu nuo trejų iki šešerių metų.
 3.
 Tas, kas neteisėtai gamino, įgijo, laikė, gabeno, siuntė arba pardavė ar kitaip
-realizavo labai didelį kiekį pirmos kategorijos narkotinių ar psichotropinių
-medžiagų pirmtakų (prekursorių),
+realizavo labai didelį kiekį pirmos kategorijos narkotinių ar psichotropinių medžiagų
+pirmtakų (prekursorių),
 baudžiamas
 laisvės atėmimu nuo šešerių iki dešimties metų.
 4. Už
@@ -6244,8 +6219,8 @@ Straipsnio pakeitimai:
 267 straipsnis. Neteisėtas disponavimas
 stipriai veikiančiomis ar nuodingosiomis medžiagomis
 1.
-Tas, kas neteisėtai gamino, įgijo, laikė, gabeno, realizavo stipriai veikiančias
-ar nuodingąsias medžiagas,
+Tas, kas neteisėtai gamino, įgijo, laikė, gabeno, realizavo stipriai
+veikiančias ar nuodingąsias medžiagas,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
 laisvės atėmimu iki trejų metų.
@@ -6320,8 +6295,8 @@ IR ŽMONIŲ SVEIKATAI
 
 270 straipsnis. Aplinkos apsaugos arba gamtos
 išteklių naudojimo, arba statinių, kuriuose naudojamos ar saugomos pavojingos
-medžiagos arba kuriuose yra potencialiai pavojingų įrenginių ar atliekami potencialiai
-pavojingi darbai, priežiūros ar naudojimo taisyklių pažeidimas
+medžiagos arba kuriuose yra potencialiai pavojingų įrenginių ar atliekami
+potencialiai pavojingi darbai, priežiūros ar naudojimo taisyklių pažeidimas
 1. Tas, kas
 pažeidė teisės aktų nustatytas aplinkos apsaugos arba gamtos išteklių naudojimo,
 arba statinių, kuriuose naudojamos ar saugomos pavojingos medžiagos arba
@@ -6368,10 +6343,10 @@ Straipsnio pakeitimai:
 
 2702 straipsnis. Neteisėtas
 atliekų gabenimas per Lietuvos Respublikos valstybės sieną
-1. Tas, kas
-neturėdamas leidimo ar kitaip pažeisdamas teisės aktų reikalavimus, per
-Lietuvos Respublikos valstybės sieną gabeno penkiasdešimt tonų arba didesnį
-kiekį skirtų naudoti arba šalinti nepavojingų atliekų,
+1. Tas, kas neturėdamas
+leidimo ar kitaip pažeisdamas teisės aktų reikalavimus, per Lietuvos
+Respublikos valstybės sieną gabeno penkiasdešimt tonų arba didesnį kiekį skirtų
+naudoti arba šalinti nepavojingų atliekų,
 baudžiamas
 viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba
 laisvės atėmimu iki vienerių metų.
@@ -6438,10 +6413,10 @@ baudžiamas bauda
 arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki trejų metų.
 3. Tas, kas
 neteisėtai naikino, žalojo, paėmė iš natūralios aplinkos, gaudė ar kitaip
-įgijo, laikė, perdirbo, gabeno, realizavo ar kitaip naudojo didelį kiekį saugomų
-rūšių laukinių gyvūnų, jų dalių ar gaminių iš jų arba tokia veika padarė didelę
-žalą saugomų rūšių laukinių gyvūnų rūšies apsaugos būklei, arba tokią veiką
-padarė komerciniais tikslais,
+įgijo, laikė, perdirbo, gabeno, realizavo ar kitaip naudojo didelį kiekį
+saugomų rūšių laukinių gyvūnų, jų dalių ar gaminių iš jų arba tokia veika
+padarė didelę žalą saugomų rūšių laukinių gyvūnų rūšies apsaugos būklei, arba
+tokią veiką padarė komerciniais tikslais,
 baudžiamas bauda
 arba areštu, arba laisvės atėmimu iki ketverių metų.
 4. Tas, kas
@@ -6449,8 +6424,8 @@ neteisėtai gamino, įsigijo, laikė, gabeno ar realizavo elektros ar ultragarso
 žvejybos prietaisus, padarė baudžiamąjį nusižengimą ir
 baudžiamas bauda
 arba laisvės apribojimu, arba areštu.
-5. Už šiame straipsnyje numatytas veikas atsako ir juridinis
-asmuo.
+5. Už šiame straipsnyje numatytas veikas atsako ir
+juridinis asmuo.
 6.
 Šio straipsnio 1, 2 ir 3 dalyse numatytos veikos yra nusikalstamos ir
 tais atvejais, kai jos padarytos dėl neatsargumo.
@@ -6492,8 +6467,8 @@ viešaisiais darbais arba bauda.
 3. Už šiame
 straipsnyje numatytas veikas atsako ir juridinis asmuo.
 4.
-Šio straipsnio 1 ir 2 dalyse numatytos veikos yra nusikalstamos ir tais atvejais,
-kai jos padarytos dėl neatsargumo.
+Šio straipsnio 1 ir 2 dalyse numatytos veikos yra nusikalstamos ir tais
+atvejais, kai jos padarytos dėl neatsargumo.
 Straipsnio pakeitimai:
 [Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23, Žin., 2005, Nr. 81-2945 (2005-06-30)
 [Nr. XI-579](../pakeitimai/2009/XI-579.md), 2009-12-17, Žin., 2010, Nr. 1-1 (2010-01-05)
@@ -6550,9 +6525,9 @@ Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 277 straipsnis. Kovos su epidemijomis ar
 užkrečiamosiomis ligomis taisyklių pažeidimas
 1.
-Tas, kas pažeidė teisės aktų dėl sveikatos apsaugos reikalavimus ar
-užkrečiamųjų ligų profilaktikos kontrolės taisykles, jeigu dėl to išplito
-susirgimas ar kilo epidemija,
+Tas, kas pažeidė teisės aktų dėl sveikatos apsaugos reikalavimus ar užkrečiamųjų
+ligų profilaktikos kontrolės taisykles, jeigu dėl to išplito susirgimas ar kilo
+epidemija,
 baudžiamas
 bauda arba areštu arba laisvės atėmimu iki trejų metų.
 2.
@@ -6587,10 +6562,8 @@ apsaugos IV priede nurodytų saugomų rūšių laukiniai gyvūnai ir augalai;
 1979 m. balandžio 2 d. Tarybos direktyvos 79/409/EEB dėl laukinių paukščių
 apsaugos I priede nurodyti ir šios direktyvos 4 straipsnio 2 dalyje nurodyti
 laukiniai paukščiai.
-Kodeksas papildytas
-straipsniu:
-[Nr. XI-579](../pakeitimai/2009/XI-579.md), 2009-12-17,
-Žin., 2010, Nr. 1-1 (2010-01-05)
+Kodeksas papildytas straipsniu:
+[Nr. XI-579](../pakeitimai/2009/XI-579.md), 2009-12-17, Žin., 2010, Nr. 1-1 (2010-01-05)
 Straipsnio pakeitimai:
 [Nr. XI-1901](../pakeitimai/2011/XI-1901.md), 2011-12-22, Žin., 2011, Nr. 163-7777 (2011-12-31)
 
@@ -6717,8 +6690,8 @@ Straipsnio pakeitimai:
 pažeidimas
 1.
 Tas, kas nevairuodamas transporto priemonės pažeidė transporto eismo tvarkos ar
-saugumo taisykles, jeigu dėl to žuvo žmogus arba buvo sunkiai sutrikdyta
-žmogaus sveikata,
+saugumo taisykles, jeigu dėl to žuvo žmogus arba buvo sunkiai sutrikdyta žmogaus
+sveikata,
 baudžiamas
 areštu arba laisvės atėmimu iki penkerių metų.
 2.
@@ -6886,12 +6859,12 @@ Straipsnio pakeitimai:
 2921 straipsnis. Lietuvos Respublikoje nelegaliai esančių trečiųjų šalių
 piliečių darbas
 1. Darbdavys ar
-jo įgaliotas asmuo, versliškai įdarbinęs Lietuvos Respublikoje nelegaliai
-esančius trečiųjų šalių piliečius arba įdarbinęs penkis ar daugiau Lietuvos
-Respublikoje nelegaliai esančių trečiųjų šalių piliečių, arba įdarbinęs
-Lietuvos Respublikoje nelegaliai esantį trečiųjų šalių pilietį ypatingai
-išnaudojamo darbo sąlygomis, arba įdarbinęs Lietuvos Respublikoje nelegaliai
-esantį trečiųjų šalių nepilnametį pilietį,
+jo įgaliotas asmuo, versliškai įdarbinęs Lietuvos Respublikoje nelegaliai esančius
+trečiųjų šalių piliečius arba įdarbinęs penkis ar daugiau Lietuvos Respublikoje
+nelegaliai esančių trečiųjų šalių piliečių, arba įdarbinęs Lietuvos
+Respublikoje nelegaliai esantį trečiųjų šalių pilietį ypatingai išnaudojamo
+darbo sąlygomis, arba įdarbinęs Lietuvos Respublikoje nelegaliai esantį
+trečiųjų šalių nepilnametį pilietį,
 baudžiamas bauda
 arba areštu, arba laisvės atėmimu iki dvejų metų.
 2. Už šiame
@@ -7121,8 +7094,8 @@ Už šiame straipsnyje numatytą veiką atsako ir juridinis asmuo.
 
 306 straipsnis. Valstybinio kontrolinio prabavimo
 ženklo arba Lietuvos Respublikos tarptautinėje sutartyje numatyto ar užsienio
-valstybės kontrolinio prabavimo ženklo įspaudo pagrobimas, suklastojimas, realizavimas
-ar netikro įspaudo panaudojimas
+valstybės kontrolinio prabavimo ženklo įspaudo pagrobimas, suklastojimas,
+realizavimas ar netikro įspaudo panaudojimas
 1.
 Tas, kas pagrobė, neteisėtai perdirbo, pagamino, panaudojo arba realizavo
 valstybinio kontrolinio prabavimo ženklo arba Lietuvos Respublikos
@@ -7133,8 +7106,7 @@ arba areštu, arba laisvės atėmimu iki dvejų metų.
 2. Už šiame
 straipsnyje numatytą veiką atsako ir juridinis asmuo.
 Straipsnio pakeitimai:
-[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05,
-Žin., 2004, Nr. 108-4030 (2004-07-13)
+[Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
 
 306(1) straipsnis. Transporto
 priemonės identifikavimo numerių suklastojimas, neteisėtas sunaikinimas ar
@@ -7146,10 +7118,8 @@ baudžiamas bauda
 arba areštu, arba laisvės atėmimu iki dvejų metų.
 2. Už šiame
 straipsnyje numatytą veiką atsako ir juridinis asmuo.
-Kodeksas papildytas
-straipsniu:
-[Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10,
-Žin., 2003, Nr. 38-1733 (2003-04-24)
+Kodeksas papildytas straipsniu:
+[Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 
 XLIV SKYRIUS
 NUSIKALTIMAI
@@ -7201,8 +7171,8 @@ Straipsnio pakeitimai:
 biomedicininiai tyrimai su žmogumi ar žmogaus embrionu
 1. Tas, kas
 atliko draudžiamus biomedicininius tyrimus su žmogumi ar žmogaus embrionu,
-baudžiamas bauda arba laisvės apribojimu, arba areštu, arba laisvės
-atėmimu iki dvejų metų.
+baudžiamas bauda arba laisvės apribojimu, arba areštu, arba laisvės atėmimu
+iki dvejų metų.
 2. Už šiame
 straipsnyje numatytas veikas atsako ir juridinis asmuo.
 Kodeksas papildytas
@@ -7308,10 +7278,10 @@ apsaugos tarnybAI
 
 314 straipsnis.
 Šaukimo į privalomąją karo tarnybą vengimas
-1. Karo
-prievolininkas, vengęs šaukimo į privalomąją karo tarnybą sutrikdydamas savo
-sveikatą, simuliuodamas ligą ar sveikatos sutrikimą, suklastodamas dokumentus
-ar kitokia apgaule,
+1.
+Karo prievolininkas, vengęs šaukimo į privalomąją karo tarnybą sutrikdydamas
+savo sveikatą, simuliuodamas ligą ar sveikatos sutrikimą, suklastodamas
+dokumentus ar kitokia apgaule,
 baudžiamas
 areštu arba laisvės atėmimu iki trejų metų.
 2.
@@ -7386,8 +7356,8 @@ laisvės atėmimu nuo trejų iki aštuonerių metų.
 
 320 straipsnis. Kario terorizavimas
 1.
-Karys, neteisėtai reikalavęs, kad kitas karys elgtųsi pagal jo nurodymą, arba panaudodamas
-psichinę prievartą žeminęs kitą karį,
+Karys, neteisėtai reikalavęs, kad kitas karys elgtųsi pagal jo nurodymą, arba
+panaudodamas psichinę prievartą žeminęs kitą karį,
 baudžiamas
 areštu arba laisvės atėmimu iki dvejų metų.
 2.
@@ -7526,9 +7496,9 @@ birželio 26 d. Tarybos pagrindų sprendimas 2001/500/TVR dėl pinigų plovimo,
 nusikaltimo priemonių ir nusikalstamu būdu įgytų pajamų nustatymo, paieškos,
 įšaldymo, areštavimo ir konfiskavimo (OL 2004 m. specialusis leidimas,
 19 skyrius, 4 tomas, p. 158).
-6. 2002 m.
-birželio 13 d. Tarybos pagrindų sprendimas 2002/475/TVR dėl kovos su terorizmu
-(OL 2004 m. specialusis leidimas, 19 skyrius, 6 tomas, p. 18).
+6. 2002 m. birželio
+13 d. Tarybos pagrindų sprendimas 2002/475/TVR dėl kovos su terorizmu (OL 2004
+m. specialusis leidimas, 19 skyrius, 6 tomas, p. 18).
 7. 2002
 m. birželio 13 d. Tarybos pagrindų sprendimas 2002/584/TVR dėl Europos arešto
 orderio ir perdavimo tarp valstybių narių tvarkos (OL 2004 m. specialusis
@@ -7611,7 +7581,8 @@ Priedo pakeitimai:
 [Nr. X-711](../pakeitimai/2006/X-711.md), 2006-06-22,
 Žin., 2006, Nr. 77-2961 (2006-07-14)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
-[Nr. X-1527](../pakeitimai/2008/X-1527.md), 2008-05-08, Žin., 2008, Nr. 59-2200 (2008-05-24)
+[Nr. X-1527](../pakeitimai/2008/X-1527.md), 2008-05-08,
+Žin., 2008, Nr. 59-2200 (2008-05-24)
 [Nr. XI-579](../pakeitimai/2009/XI-579.md), 2009-12-17, Žin., 2010, Nr. 1-1 (2010-01-05)
 [Nr. XI-901](../pakeitimai/2010/XI-901.md), 2010-06-15, Žin., 2010, Nr. 75-3792 (2010-06-29)
 [Nr. XI-1901](../pakeitimai/2011/XI-1901.md), 2011-12-22, Žin., 2011, Nr. 163-7777 (2011-12-31)
@@ -7894,8 +7865,8 @@ IR PAPILDYMO, 104 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS IR KODEKSO PAPILDYMO
 33.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1350](../pakeitimai/2011/XI-1350.md), 2011-04-21, Žin., 2011, Nr. 49-2374 (2011-04-28)
-BAUDŽIAMOJO KODEKSO 47 STRAIPSNIO
-PAKEITIMO ĮSTATYMAS
+BAUDŽIAMOJO KODEKSO 47 STRAIPSNIO PAKEITIMO
+ĮSTATYMAS
 
 34.
 Lietuvos
@@ -7989,21 +7960,6 @@ Lietuvos Respublikos Seimas, Įstatymas
 BAUDŽIAMOJO KODEKSO 7, 25, 250, 250(1),
 251 STRAIPSNIŲ IR PRIEDO PAKEITIMO IR PAPILDYMO IR KODEKSO PAPILDYMO 249(1),
 250(2), 250(3), 250(4), 250(5), 252(1) STRAIPSNIAIS ĮSTATYMAS
-
-45.
-Lietuvos
-Respublikos Seimas, Įstatymas
-[Nr. XII-499](../pakeitimai/2013/XII-497.md), 2013-07-02, Žin., 2013, Nr. 75-3770 (2013-07-13)
-BAUDŽIAMOJO
-KODEKSO PAPILDYMO 64(1) STRAIPSNIU ĮSTATYMAS
-
-46.
-Lietuvos
-Respublikos Seimas, Įstatymas
-[Nr. XII-500](../pakeitimai/2013/XII-500.md), 2013-07-02,
-Žin., 2013, Nr. 75-3771 (2013-07-13)
-BAUDŽIAMOJO
-KODEKSO 178 IR 187 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
 ***
 Pabaiga ***
