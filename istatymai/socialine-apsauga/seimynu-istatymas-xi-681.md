@@ -26,7 +26,9 @@ BENDROSIOS NUOSTATOS
 
 4. Šeimynos pavadinime turi būti jos teisinę formą apibrėžiantis žodis „šeimyna“. Šeimynos buveinė turi būti Lietuvos Respublikoje.
 
-5. Šeimyna turi turėti antspaudą ir sąskaitą banke.
+5. Šeimyna gali turėti antspaudą ir turi turėti sąskaitą banke.
+Straipsnio dalies pakeitimai:
+[Nr. XII-507](../../pakeitimai/2013/XII-507.md), 2013-07-02, Žin., 2013, Nr. 75-3778 (2013-07-13), i. k. 1131010ISTA0XII-507
 
 3 straipsnis. Šeimynos veikla
 
@@ -378,3 +380,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1471](../../pakeitimai/2011/XI-1471.md), 2011-06-21, Žin., 2011, Nr. 78-3803 (2011-06-30), i. k. 1111010ISTA0XI-1471
 Lietuvos Respublikos šeimynų įstatymo 5, 10, 15 straipsnių pakeitimo ir papildymo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-507](../../pakeitimai/2013/XII-507.md), 2013-07-02, Žin., 2013, Nr. 75-3778 (2013-07-13), i. k. 1131010ISTA0XII-507
+Lietuvos Respublikos šeimynų įstatymo 2 straipsnio pakeitimo įstatymas
