@@ -678,7 +678,9 @@ Straipsnio pakeitimai:
 
 7) transporto priemonės markė ir valstybinis numeris;
 
-8) vežėjo parašas ir antspaudas;
+8) vežėjo parašas ir antspaudas, kai pareiga turėti antspaudą nustatyta vežėjo steigimo dokumentuose arba įstatymuose;
+Straipsnio punkto pakeitimai:
+[Nr. XII-504](../pakeitimai/2013/XII-504.md), 2013-07-02, Žin., 2013, Nr. 75-3775 (2013-07-13), i. k. 1131010ISTA0XII-504
 
 9) vežant pavojingą krovinį – jo klasė ir nustatytas numeris.
 
@@ -912,3 +914,8 @@ Lietuvos Respublikos kelių transporto kodekso 3, 7, 8, 13, 14, 18 straipsnių, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2380](../pakeitimai/2012/XI-2380.md), 2012-11-08, Žin., 2012, Nr. 135-6868 (2012-11-22), i. k. 1121010ISTA0XI-2380
 Lietuvos Respublikos kelių transporto kodekso 1, 7, 26, 46, 47, 49, 51 straipsnių, šeštojo skirsnio pavadinimo pakeitimo ir 40 straipsnio pripažinimo netekusiu galios įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-504](../pakeitimai/2013/XII-504.md), 2013-07-02, Žin., 2013, Nr. 75-3775 (2013-07-13), i. k. 1131010ISTA0XII-504
+Lietuvos Respublikos kelių transporto kodekso 38 straipsnio pakeitimo įstatymas
