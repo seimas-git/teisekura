@@ -50,26 +50,15 @@ galimybių kontrolieriui;
 apsaugos kontrolieriui;
 7) žurnalistų
 etikos inspektoriui;
-
-8) Seimo, Seimo
-Pirmininko, Respublikos Prezidento ar Ministro Pirmininko paskirtiems
-institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams (išskyrus
-Valstybės saugumo departamento generalinį direktorių ir jo pavaduotojus,
-Specialiųjų tyrimų tarnybos direktorių ir jo pavaduotojus bei policijos
-generalinį komisarą) bei pareigūnams;
-8 punkto redakcija nuo 2013-01-01:
 8) Seimo, Seimo
 Pirmininko, Respublikos Prezidento ar Ministro Pirmininko paskirtiems
 institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams (išskyrus
 Specialiųjų tyrimų tarnybos direktorių ir jo pavaduotojus bei policijos
 generalinį komisarą) bei pareigūnams;
-
 9) Seimo,
 Respublikos Prezidento, kitų pagal specialius įstatymus paskirtų valstybinių
 (nuolatinių) komisijų ir tarybų pirmininkams, jų pavaduotojams ir nariams;
 10) Vyriausybės įstaigų vadovams;
-3 dalis papildoma 11 punktu nuo
-2013-01-01:
 11) žvalgybos pareigūnams.
 Straipsnio
 pakeitimai:
@@ -85,7 +74,8 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28, Žin., 2003, Nr. 17-703 (2003-02-19)
 [Nr. IX-1390](../../pakeitimai/2003/IX-1390.md), 2003-03-25, Žin., 2003, Nr. 35-1464 (2003-04-11)
 [Nr. IX-1520](../../pakeitimai/2003/IX-1520.md), 2003-04-22, Žin., 2003, Nr. 42-1920 (2003-05-01)
-[Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03, Žin., 2003, Nr. 59-2639 (2003-06-20)
+[Nr. IX-1594](../../pakeitimai/2003/IX-1594.md), 2003-06-03,
+Žin., 2003, Nr. 59-2639 (2003-06-20)
 [Nr. IX-1918](../../pakeitimai/2003/IX-1918.md), 2003-12-18, Žin., 2003, Nr. 123-5589 (2003-12-30)
 [Nr. X-789](../../pakeitimai/2006/X-789--valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904.md), 2006-07-19, Žin., 2006, Nr. 87-3400 (2006-08-08)
 [Nr. X-1688](../../pakeitimai/2008/X-1688.md), 2008-07-03, Žin., 2008, Nr. 81-3188 (2008-07-17)
@@ -108,13 +98,6 @@ priemokos.
 1) pareiginės algos;
 2) priedo už ištarnautus Lietuvos valstybei metus;
 3) priedo už kvalifikacinį rangą.
-4. Duomenys apie valstybės politikų ir valstybės pareigūnų
-darbo užmokestį yra vieši. Šie duomenys teikiami vadovaujantis Lietuvos
-Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų
-ir įstaigų įstatymo nustatyta tvarka.
-
-Straipsnis
-papildomas 4 ir 5 dalimis, buvusi 4 dalis laikoma 6 dalimi nuo 2013-01-01:
 4. Žvalgybos pareigūnų darbo užmokestis
 susideda iš:
 1) pareiginės algos;
@@ -143,11 +126,11 @@ politikų ir valstybės pareigūnų pareiginės algos skaičiuojamos taikant
 pareiginės algos bazinį dydį (toliau – bazinis dydis), kurį Vyriausybės
 teikimu, įvertinus valstybės politikams ir valstybės pareigūnams atstovaujančių
 organizacijų pasiūlymus, praėjusių metų vidutinę metinę infliaciją
-(skaičiuojant nacionalinį vartotojų kainų indeksą) ir kitų vidutinio darbo užmokesčio
-viešajame sektoriuje dydžiui ir kitimui poveikį turinčių veiksnių įtaką,
-tvirtina Lietuvos Respublikos Seimas iki Seimo pavasario sesijos pabaigos.
-Tvirtinamas naujas bazinis dydis negali būti mažesnis už esamą bazinį dydį,
-išskyrus atvejus, kai iš esmės pablogėja valstybės ekonominė ir finansinė
+(skaičiuojant nacionalinį vartotojų kainų indeksą) ir kitų vidutinio darbo
+užmokesčio viešajame sektoriuje dydžiui ir kitimui poveikį turinčių veiksnių
+įtaką, tvirtina Lietuvos Respublikos Seimas iki Seimo pavasario sesijos
+pabaigos. Tvirtinamas naujas bazinis dydis negali būti mažesnis už esamą bazinį
+dydį, išskyrus atvejus, kai iš esmės pablogėja valstybės ekonominė ir finansinė
 būklė.
 2. Pareiginė
 alga apskaičiuojama atitinkamą pareiginės algos koeficientą, nustatytą šio
@@ -244,8 +227,7 @@ Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. IX-1012](../../pakeitimai/2002/IX-1012.md), 2002-07-02, Žin., 2002, Nr. 72-3018 (2002-07-17)
 [Nr. IX-1240](../../pakeitimai/2002/IX-1240.md), 2002-12-10, Žin., 2002, Nr. 123-5532 (2002-12-24)
 [Nr. IX-1326](../../pakeitimai/2003/IX-1326.md), 2003-01-28, Žin., 2003, Nr. 17-703 (2003-02-19)
-[Nr. X-1773](../../pakeitimai/2008/X-1773.md), 2008-11-06,
-Žin., 2008, Nr. 131-5021 (2008-11-15)
+[Nr. X-1773](../../pakeitimai/2008/X-1773.md), 2008-11-06, Žin., 2008, Nr. 131-5021 (2008-11-15)
 
 8
 straipsnis. Neteko
@@ -452,8 +434,7 @@ dydžiais)
 
 Eil. Nr.
 
-Pareigų
-   pavadinimas
+Pareigų pavadinimas
 
 Pareiginės
    algos koeficientas
@@ -657,7 +638,8 @@ Vaiko teisių apsaugos kontrolierius
 
 6.
 
-Žurnalistų etikos inspektorius
+Žurnalistų
+  etikos inspektorius, akademinės etikos ir procedūrų kontrolierius
 
 10,10
 
@@ -665,8 +647,9 @@ Vaiko teisių apsaugos kontrolierius
 
 Seimo, Seimo Pirmininko, Respublikos
   Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos
-  tarybos, Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės
-  kainų ir energetikos kontrolės komisijos, Vyriausiosios rinkimų komisijos ir
+  tarybos, Lietuvos radijo ir televizijos komisijos, Lietuvos kultūros tarybos,
+  Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės kainų ir
+  energetikos kontrolės komisijos, Vyriausiosios rinkimų komisijos ir
   Vyriausiosios tarnybinės etikos komisijos:
 
 7.1.
@@ -768,7 +751,6 @@ Pastaba. Komisijų ir
 tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis
 apskaičiuojamas proporcingai dirbtam laikui.
 
-Priedėlis papildomas V skyriumi nuo 2013-01-01.
 V skyriaus redakcija iki 2013-12-31:
 V. ŽVALGYBOS
 PAREIGŪNŲ PAREIGINĖS ALGOS
@@ -874,8 +856,8 @@ Pirmininko pirmasis pavaduotojas
 
 2.2.
 
-Pirmininko pavaduotojai, Seimo opozicijos
-  lyderis
+Pirmininko pavaduotojai, Seimo
+  opozicijos lyderis
 
 22,4
 
@@ -1437,6 +1419,7 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr.
 [Nr. XI-2181](../../pakeitimai/2012/XI-2181.md), 2012-06-29, Žin., 2012, Nr. 82-4267 (2012-07-13)
 [Nr. XI-2296](../../pakeitimai/2012/XI-2296.md), 2012-10-17, Žin., 2012, Nr. 129-6470 (2012-11-08)
 [Nr. XII-122](../../pakeitimai/2012/XII-111.md), 2012-12-20, Žin., 2012, Nr. 155-8000 (2012-12-31)
+[Nr. XII-443](../../pakeitimai/2013/XII-443.md), 2013-07-02, Žin., 2013, Nr. 79-3978 (2013-07-23)
 
 Pakeitimai:
 
@@ -1565,11 +1548,10 @@ STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 15.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1738](../../pakeitimai/2003/IX-1738.md), 2003-09-18,
-Žin., 2003, Nr. 94-4247 (2003-10-08)
+[Nr. IX-1738](../../pakeitimai/2003/IX-1738.md), 2003-09-18, Žin., 2003, Nr. 94-4247 (2003-10-08)
 VALSTYBĖS
-POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO
-PAPILDYMO ĮSTATYMAS
+POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO PAPILDYMO
+ĮSTATYMAS
 
 16.
 Lietuvos
@@ -1788,8 +1770,7 @@ PRIEDĖLIO PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 29.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-865](../../pakeitimai/2010/XI-865.md), 2010-06-03,
-Žin., 2010, Nr. 71-3543 (2010-06-19)
+[Nr. XI-865](../../pakeitimai/2010/XI-865.md), 2010-06-03, Žin., 2010, Nr. 71-3543 (2010-06-19)
 VALSTYBĖS
 POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO 2 STRAIPSNIO IR
 ĮSTATYMO PRIEDĖLIO IV SKIRSNIO PAPILDYMO ĮSTATYMAS
@@ -1876,6 +1857,14 @@ straipsnis galioja iki 2013 m. gruodžio 31 d.
 Šio įstatymo 2
 straipsnis įsigalioja 2014 m. sausio 1 d.
 
+36.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XII-443](../../pakeitimai/2013/XII-443.md), 2013-07-02, Žin., 2013, Nr. 79-3978 (2013-07-23)
+VALSTYBĖS POLITIKŲ
+IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PRIEDĖLIO IV SKIRSNIO
+PAKEITIMO ĮSTATYMAS
+
 *** Pabaiga ***
 
 Konstitucinio
@@ -1892,18 +1881,20 @@ STRAIPSNIO 1 IR 3 DALIŲ, 7 STRAIPSNIO 3 DALIES 1 PUNKTO, 4, 5 IR 6 DALIŲ, ŠIO
 ĮSTATYMO PRIEDĖLIO II SKIRSNIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS
 BIUDŽETO IR SAVIVALDYBIŲ BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO 6
 PRIEDĖLIO, LIETUVOS RESPUBLIKOS 2000 METŲ VALSTYBĖS BIUDŽETO IR SAVIVALDYBIŲ
-BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9
-STRAIPSNIO, LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499 "DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR
-TEISĖSAUGOS ORGANŲ VADOVŲ BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO
-APMOKĖJIMO TVARKOS", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666 "DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS
-SISTEMOS IR LIETUVOS RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI
-KITŲ DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS INSTITUCIJŲ
+BIUDŽETŲ FINANSINIŲ RODIKLIŲ PATVIRTINIMO ĮSTATYMO PAKEITIMO ĮSTATYMO 9 STRAIPSNIO,
+LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1991 M. LAPKRIČIO 29 D. NUTARIMO NR. 499
+"DĖL VALSTYBINĖS VALDŽIOS, VALSTYBĖS VALDYMO IR TEISĖSAUGOS ORGANŲ VADOVŲ
+BEI KITŲ PAREIGŪNŲ LAIKINOS BANDOMOSIOS DARBO APMOKĖJIMO TVARKOS",
+LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 24 D. NUTARIMO NR. 666
+"DĖL LIETUVOS RESPUBLIKOS TEISMŲ TEISĖJŲ, PROKURATŪROS SISTEMOS IR
+LIETUVOS RESPUBLIKOS VALSTYBĖS SAUGUMO DEPARTAMENTO PAREIGŪNŲ BEI KITŲ
+DARBUOTOJŲ DARBO APMOKĖJIMO", LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1999 M. GRUODŽIO 28 D. NUTARIMO NR. 1494 "DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS 1997 M. BIRŽELIO 30 D. NUTARIMO NR. 689 "DĖL TEISĖTVARKOS, TEISĖSAUGOS IR KONTROLĖS INSTITUCIJŲ
 VADOVAUJANČIŲJŲ PAREIGŪNŲ IR VALDININKŲ DARBO APMOKĖJIMO" DALINIO
 PAKEITIMO" ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 
 *** Pabaiga ***
 
 Redagavo Aušrinė
-Trapinskienė (2013-01-08)
+Trapinskienė (2013-07-23)
 
 ausrine.trapinskiene@lrs.lt
