@@ -431,13 +431,16 @@ Papildyta straipsnio dalimi:
 
 14 straipsnis. Oro erdvės tvarkyba ir skrydžių taisyklės
 
-1. Oro erdvės organizavimas ir skrydžių taisyklės turi kiek įmanoma tiksliau atitikti Tarptautinės civilinės aviacijos organizacijos (toliau – ICAO) standartus ir rekomenduojamą praktiką. Specialūs reikalavimai, taikomi tik karinių orlaivių skrydžiams, turi būti tokie, kad nekeltų grėsmės civilinių orlaivių saugai.
+1. Oro erdvės organizavimas turi kiek įmanoma tiksliau atitikti Tarptautinės civilinės aviacijos organizacijos (toliau – ICAO) standartus ir rekomenduojamą praktiką. Lietuvos Respublikos oro erdvės organizavimo taisykles rengia CAA ir kariuomenės vadas, tvirtina Vyriausybė.
 
-2. Lietuvos Respublikos oro erdvės organizavimą ir skrydžių taisykles kartu rengia CAA ir kariuomenės vadas, o tvirtina Vyriausybė. Specialius reikalavimus, taikomus tik karinių orlaivių skrydžiams, nustato kariuomenės vadas.
+2. Skrydžiai Lietuvos Respublikos oro erdve, išskyrus karinių orlaivių skrydžius, vykdomus atliekant karines operacijas ir mokymus, vykdomi laikantis 2012 m. rugsėjo 26 d. Komisijos įgyvendinimo reglamente (ES) Nr. 923/2012, kuriuo nustatomos bendrosios skrydžių taisyklės ir veiklos nuostatos dėl oro navigacijos paslaugų ir procedūrų ir iš dalies keičiami Įgyvendinimo reglamentas (ES) Nr. 1035/2011 ir reglamentai (EB) Nr. 1265/2007, (EB) Nr. 1794/2006, (EB) Nr. 730/2006, (EB) Nr. 1033/2006 ir (ES) Nr. 255/2010, nustatytų sąlygų ir tvarkos. Specialius reikalavimus, taikomus karinių orlaivių skrydžiams, vykdomiems atliekant karines operacijas ir mokymus, nustato kariuomenės vadas. Šie reikalavimai turi būti tokie, kad nekiltų grėsmė civilinių orlaivių saugai.
 
-3. Oro erdvėje virš jūros dalies, esančios už teritorinių vandenų, kurioje Lietuvos Respublika pagal tarptautines sutartis yra prisiėmusi atsakomybę teikti oro eismo paslaugas, taikomos Lietuvos Respublikos skrydžių taisyklės.
+3. Oro erdvėje virš jūros dalies, esančios už teritorinių vandenų, kurioje Lietuvos Respublika pagal tarptautines sutartis yra prisiėmusi atsakomybę teikti oro eismo paslaugas, taikomos Lietuvos Respublikoje galiojančios skrydžių taisyklės.
 
 4. Karinės būtinybės arba visuomenės saugos sumetimais susisiekimo ministras gali paskelbti tam tikras oro erdvės dalis kaip draudžiamas, ribojamas arba pavojingas civilinei aviacijai zonas, kuriose taikomos specialios procedūros. Tokie sprendimai priimami CAA teikimu, suderintu su kariuomenės vadu. Draudimai ir apribojimai neturi būti taikomi ilgiau, negu to reikalauja juos sukėlusios priežastys.
+
+Straipsnio pakeitimai:
+[Nr. XII-555](../../pakeitimai/2013/XII-555.md), 2013-10-15, Žin., 2013, Nr. 111-5491 (2013-10-24), i. k. 1131010ISTA0XII-555
 
 141 straipsnis. Oro navigacijos paslaugos
 
@@ -710,7 +713,9 @@ CAA turi teisę visada patikrinti, ar civilinis aerodromas atitinka šio įstaty
 
 42 straipsnis. Civilinių aerodromų tinkamumas naudoti
 
-1. Civilinių orlaivių skrydžiams gali būti naudojami tik tie civiliniai aerodromai, kurie atitinka šio įstatymo ir kitų teisės aktų reikalavimus ir turi CAA išduotą galiojantį tinkamumo naudoti pažymėjimą.
+1. Civilinių orlaivių skrydžiams gali būti naudojami tik tie civiliniai aerodromai, kurie atitinka šio įstatymo, 2008 m. vasario 20 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 216/2008 dėl bendrųjų taisyklių civilinės aviacijos srityje ir įsteigiančio Europos aviacijos saugos agentūrą, panaikinančio Tarybos direktyvą 91/670/EEB, Reglamentą (EB) Nr. 1592/2002 ir Direktyvą 2004/36/EB (OL 2008 L 79, p. 1) su paskutiniais pakeitimais, padarytais 2013 m. sausio 8 d. Komisijos reglamentu (ES) Nr. 6/2013, ir kitų teisės aktų reikalavimus ir turi CAA išduotą galiojantį tinkamumo naudoti pažymėjimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-555](../../pakeitimai/2013/XII-555.md), 2013-10-15, Žin., 2013, Nr. 111-5491 (2013-10-24), i. k. 1131010ISTA0XII-555
 
 2. Civilinio aerodromo tinkamumo naudoti pažymėjimas išduodamas, pratęsiamas, taip pat nutraukiamas arba sustabdomas jo galiojimas CAA nustatyta tvarka ir sąlygomis.
 
@@ -1197,9 +1202,10 @@ Punkto pakeitimai:
 
 4. 1993 m. sausio 18 d. Tarybos reglamentas (EEB) Nr. 95/93 dėl laiko tarpsnių paskirstymo Bendrijos oro uostuose bendrųjų taisyklių (OL 2004 m. specialusis leidimas, 7 skyrius 2 tomas, p. 3 (su paskutiniais pakeitimais, padarytais 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 793/2004 (OL 2004 m. specialusis leidimas, 7 skyrius, 8 tomas, p. 171).
 
-5. 2008 m. vasario 20 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 216/2008 dėl bendrųjų taisyklių civilinės aviacijos srityje ir įsteigiantis Europos aviacijos saugos agentūrą, panaikinantis Tarybos direktyvą 91/670/EEB, Reglamentą (EB) Nr. 1592/2002 ir Direktyvą 2004/36/EB (OL 2008 L 79, 51 tomas).
+5. 2008 m. vasario 20 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 216/2008 dėl bendrųjų taisyklių civilinės aviacijos srityje ir įsteigiantis Europos aviacijos saugos agentūrą, panaikinantis Tarybos direktyvą 91/670/EEB, Reglamentą (EB) Nr. 1592/2002 ir Direktyvą 2004/36/EB (OL 2008 L 79, p. 1) su paskutiniais pakeitimais, padarytais 2013 m. sausio 8 d. Komisijos reglamentu (ES) Nr. 6/2013 (OL 2013 L 4, p. 34).
 Punkto pakeitimai:
 [Nr. X-1541](../../pakeitimai/2008/X-1541.md), 2008-05-15, Žin., 2008, Nr. 63-2379 (2008-06-03), i. k. 1081010ISTA00X-1541
+[Nr. XII-555](../../pakeitimai/2013/XII-555.md), 2013-10-15, Žin., 2013, Nr. 111-5491 (2013-10-24), i. k. 1131010ISTA0XII-555
 
 6. 2003 m. rugsėjo 24 d. Komisijos reglamentas (EB) Nr. 1702/2003, nustatantis orlaivio tinkamumo skraidyti ir orlaivio bei susijusių jo gaminių, dalių ir prietaisų tinkamumo naudoti aplinkos atžvilgiu pažymėjimų išdavimą bei projektavimo ir gamybinių organizacijų sertifikavimą įgyvendinančias taisykles (OL 2004 m. specialusis leidimas, 7 skyrius, 7 tomas, p. 456).
 
@@ -1240,6 +1246,10 @@ Papildyta punktu:
 18. 2010 m. kovo 4 d. Komisijos reglamentas (ES) Nr. 185/2010, kuriuo nustatomos išsamios priemonės bendriesiems pagrindiniams aviacijos saugumo standartams įgyvendinti (OL 2010 L 55, p. 1), su paskutiniais pakeitimais, padarytais 2010 m. birželio 30 d. Komisijos reglamentu (ES) Nr. 573/2010 (OL 2010 L 166, p. 1).
 Papildyta punktu:
 [Nr. XI-1215](../../pakeitimai/2010/XI-1215.md), 2010-12-09, Žin., 2010, Nr. 153-7784 (2010-12-28), i. k. 1101010ISTA0XI-1215
+
+19. 2012 m. rugsėjo 26 d. Komisijos įgyvendinimo reglamentas (ES) Nr. 923/2012, kuriuo nustatomos bendrosios skrydžių taisyklės ir veiklos nuostatos dėl oro navigacijos paslaugų ir procedūrų ir iš dalies keičiami Įgyvendinimo reglamentas (ES) Nr. 1035/2011 ir reglamentai (EB) Nr. 1265/2007, (EB) Nr. 1794/2006, (EB) Nr. 730/2006, (EB) Nr. 1033/2006 ir (ES) Nr. 255/2010 (OL 2012 L 281, p. 1).
+Papildyta punktu:
+[Nr. XII-555](../../pakeitimai/2013/XII-555.md), 2013-10-15, Žin., 2013, Nr. 111-5491 (2013-10-24), i. k. 1131010ISTA0XII-555
 
 Priedo pakeitimai:
 [Nr. X-1117](../../pakeitimai/2007/X-1117.md), 2007-05-10, Žin., 2007, Nr. 59-2279 (2007-05-29), i. k. 1071010ISTA00X-1117
@@ -1310,3 +1320,8 @@ Lietuvos Respublikos aviacijos įstatymo 13, 14-1 straipsnių ir priedo pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2238](../../pakeitimai/2012/XI-2238.md), 2012-10-02, Žin., 2012, Nr. 122-6097 (2012-10-20), i. k. 1121010ISTA0XI-2238
 Lietuvos Respublikos aviacijos įstatymo 66 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-555](../../pakeitimai/2013/XII-555.md), 2013-10-15, Žin., 2013, Nr. 111-5491 (2013-10-24), i. k. 1131010ISTA0XII-555
+Lietuvos Respublikos aviacijos įstatymo 14, 42 straipsnių ir priedo pakeitimo ir papildymo įstatymas
