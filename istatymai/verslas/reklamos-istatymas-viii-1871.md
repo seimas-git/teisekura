@@ -289,6 +289,10 @@ Straipsnio dalies pakeitimai:
 
 6. Draudžiama energinius gėrimus nemokamai platinti reklamos tikslais jaunesniems kaip 18 metų asmenims.
 
+7. Energinių gėrimų reklamoje privalo būti įrašyti žodžiai „nevartoti su alkoholiniais gėrimais“.
+Papildyta straipsnio dalimi:
+[Nr. XII-577](../../pakeitimai/2013/XII-577.md), 2013-11-07, Žin., 2013, Nr. 120-6049 (2013-11-23), i. k. 1131010ISTA0XII-577
+
 15 straipsnis. Sveikatos priežiūros paslaugų ir medicinos prietaisų ir aparatų reklama
 
 Sveikatos priežiūros paslaugų ir medicinos prietaisų ir aparatų reklamoje draudžiama naudoti paciento vardą, pavardę, įvaizdį, remtis sveikatos priežiūros institucijų, sveikatos priežiūros specialistų ar jų profesinių organizacijų rekomendacijomis.
