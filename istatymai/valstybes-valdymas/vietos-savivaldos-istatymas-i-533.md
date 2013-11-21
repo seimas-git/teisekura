@@ -2629,6 +2629,17 @@ gyventojai šio įstatymo nustatyta tvarka renka gyvenamosios vietovės
 bendruomenės atstovus – seniūnaičius. Kandidatus į seniūnaičius gali siūlyti
 gyventojai, nevyriausybinės organizacijos, asociacijos, įstaigų ir organizacijų
 kolektyvai, veikiantys seniūnaitijoje.
+Redakcija
+nuo 2014-01-01:
+2.
+Seniūnaitijų gyventojai šio įstatymo numatyta tvarka renka gyvenamosios
+vietovės bendruomenės atstovus – seniūnaičius. Kandidatus į seniūnaičius gali
+siūlyti tik tos seniūnaitijos, kurioje renkamas seniūnaitis, gyventojai bei
+nevyriausybinės organizacijos, asociacijos, įstaigų ir organizacijų kolektyvai,
+veikiantys toje seniūnaitijoje. Kandidatu į seniūnaičius gali būti pilnametis
+seniūnaitijos gyventojas, deklaravęs gyvenamąją vietą toje seniūnaitijoje,
+kurioje jo kandidatūra siūloma į seniūnaičius.
+
 3.
 Seniūnaitijose, kuriose gyvena ne daugiau kaip 500 gyventojų, seniūnaičiai
 paprastai renkami gyventojų susirinkime, kurį organizuoja seniūnas. Seniūnaitis
@@ -2644,14 +2655,36 @@ renkamas 2 metams. Seniūnaitis dirba visuomeniniais pagrindais. Seniūnaičio
 rinkimų datą skelbia seniūnas pagal savivaldybės administracijos direktoriaus
 sudarytą grafiką. Seniūnaičio rinkimų data skelbiama ne vėliau kaip prieš 15
 dienų iki rinkimų.
+Redakcija
+nuo 2014-01-01:
+5. Seniūnaitis
+renkamas 3 metams. Seniūnaitis dirba visuomeniniais pagrindais. Seniūnaičio
+rinkimų datą skelbia seniūnas pagal savivaldybės administracijos direktoriaus
+sudarytą grafiką. Seniūnaičio rinkimų data skelbiama ne vėliau kaip prieš 15
+dienų iki rinkimų.
+
 6. Jeigu
 seniūnaitis atsisako savo įgaliojimų arba negali eiti pareigų dėl ligos,
 mirties ar dėl kitų priežasčių, organizuojami nauji seniūnaičio rinkimai.
 Rinkimų datą skelbia seniūnas savivaldybės administracijos direktoriaus
 pritarimu.
+
+Papildoma
+nuo 2014-01-01:
+7. Seniūnaičiui
+su jo, kaip seniūnaičio, veikla susijusioms kanceliarijos, pašto, telefono,
+interneto ryšio, transporto išlaidoms apmokėti, kiek jų nesuteikia ar
+tiesiogiai neapmoka savivaldybės administracija, gali būti skiriama išmoka, už
+kurią atsiskaitoma ne rečiau kaip vieną kartą per metus. Šios išmokos dydį ir
+atsiskaitymo tvarką nustato tos savivaldybės taryba.
 Straipsnio
 pakeitimai:
 [Nr. XI-2387](../../pakeitimai/2012/XI-2387.md), 2012-11-08, Žin., 2012, Nr. 136-6958 (2012-11-24)
+[Nr. XII-611](../../pakeitimai/2013/XII-611.md), 2013-11-21, Žin., 2013, Nr. 124-6287 (2013-12-05)
+Pastaba. Šio įstatymo 1 straipsnio 2 dalyje išdėstyta Vietos
+savivaldos įstatymo 33 straipsnio 5 dalies nuostata, nustatanti
+seniūnaičio kadenciją, taikoma po šio įstatymo įsigaliojimo renkamiems
+seniūnaičiams.
 
 34
 straipsnis. Seniūnaičio teisės ir pareigos
@@ -2676,9 +2709,9 @@ seniūnaičiui teikia seniūnas;
 gauti savivaldybės institucijų parengtus teisės aktų projektus ir priimtus
 teisės aktus, susijusius su seniūnaitijos gyventojais, dalyvauti savivaldybės
 tarybos komitetų ir savivaldybės tarybos posėdžiuose, kai svarstomi klausimai,
-susiję su seniūnaitijos gyventojais, ir pareikšti seniūnaitijos gyventojų nuomonę
-apie poreikius ir interesus šiais klausimais, siūlyti problemų sprendimo
-variantus;
+susiję su seniūnaitijos gyventojais, ir pareikšti seniūnaitijos gyventojų
+nuomonę apie poreikius ir interesus šiais klausimais, siūlyti problemų
+sprendimo variantus;
 6) teikia
 informaciją seniūnaitijos gyventojams apie savivaldybės institucijų,
 savivaldybės administracijos ir jos padalinių, kitų savivaldybės viešojo
@@ -2704,8 +2737,8 @@ pusė seniūnaičių. Sueigai pirmininkauja sueigoje dalyvaujančių seniūnaič
 išrinktas sueigos pirmininkas. Seniūnaičių sueigoje sprendimai priimami atviru
 balsavimu paprasta sueigoje dalyvaujančių seniūnaičių balsų dauguma. Jeigu
 balsai pasiskirsto po lygiai, lemia sueigos pirmininko balsas. Seniūnaičių
-sueigos sprendimai surašomi sueigos protokole. Kai seniūnaičiai į sueigą
-renkasi patys, kviečiamas atvykti ir seniūnas.
+sueigos sprendimai surašomi sueigos protokole. Kai seniūnaičiai į sueigą renkasi
+patys, kviečiamas atvykti ir seniūnas.
 2.
 Sueigoje seniūnaičiai aptaria ir priima sprendimus dėl seniūnijos veiklos
 programų, metinės seniūno veiklos ataskaitos įvertinimo ir svarsto kitus jiems
@@ -2734,8 +2767,8 @@ straipsnis. Vietos gyventojų apklausos bendrieji principai
 1.
 Gyventojai savo nuomonę viešųjų savivaldybės reikalų tvarkymo klausimais gali
 pareikšti dalyvaudami vietos gyventojų apklausoje (toliau – apklausa).
-2. Apklausos rezultatai
-yra patariamojo pobūdžio.
+2. Apklausos
+rezultatai yra patariamojo pobūdžio.
 3. Dalyvavimas
 apklausoje yra laisvas (savanoriškas) ir grindžiamas visuotine, lygia teise
 tiesiogiai pareikšti nuomonę.
@@ -2798,7 +2831,8 @@ teritorija parenkama atsižvelgiant į tai, kokios teritorijos gyventojams yra
 aktualūs apklausai teikiami klausimai.
 Straipsnio
 pakeitimai:
-[Nr. XI-2387](../../pakeitimai/2012/XI-2387.md), 2012-11-08, Žin., 2012, Nr. 136-6958 (2012-11-24)
+[Nr. XI-2387](../../pakeitimai/2012/XI-2387.md), 2012-11-08,
+Žin., 2012, Nr. 136-6958 (2012-11-24)
 
 40 straipsnis. Apklausos paskelbimo iniciatyvos teisė
 1. Apklausos
@@ -2824,8 +2858,8 @@ pakeitimai:
 1. Apklausos
 paskelbimo iniciatyvos teisę gyventojai įgyvendina tiesiogiai. Šiam tikslui
 sudaroma iniciatyvinė grupė iš ne mažiau kaip 10 gyventojų, turinčių teisę
-rinkti savivaldybės tarybą. Grupės atstovas pateikia savivaldybės administracijos
-direktoriui prašymą įregistruoti iniciatyvinę grupę.
+rinkti savivaldybės tarybą. Grupės atstovas pateikia savivaldybės
+administracijos direktoriui prašymą įregistruoti iniciatyvinę grupę.
 2. Iniciatyvinės
 grupės prašyme turi būti nurodyta: preliminarus arba galutinis apklausai
 teikiamo (teikiamų) klausimo (klausimų) tekstas, siūlomas apklausos būdas ir
@@ -2976,8 +3010,8 @@ disponavimo juo tvarka nustatyta Konstitucijoje, įstatymuose, Vyriausybės
 nutarimuose ir savivaldybių tarybų sprendimuose.
 2. Savivaldybei
 nuosavybės teise priklausančio turto savininko funkcijas, susijusias su
-savivaldybei nuosavybės teise priklausančiu turtu, remdamasi įstatymais
-įgyvendina savivaldybės taryba.
+savivaldybei nuosavybės teise priklausančiu turtu, remdamasi įstatymais įgyvendina
+savivaldybės taryba.
 3.
 Savivaldybės turtą kitos savivaldybės institucijos, įstaigos, organizacijos ir
 įmonės valdo, naudoja ir disponuoja juo patikėjimo teise Biudžetinių įstaigų,
@@ -3046,18 +3080,18 @@ dokumentams įgyvendinti, savivaldybių biudžetinėms įstaigoms išlaikyti
 ir viešųjų paslaugų teikimui organizuoti.
 
 4. Savivaldybės
-arba jų vardu Lietuvos savivaldybių asociacija derina teisės aktų, pagal
-kuriuos numatoma keisti savivaldybių funkcijas, pajamas ir (ar) išlaidas,
-projektus kartu su prie jo pridėtais finansiniais skaičiavimais.
+arba jų vardu Lietuvos savivaldybių asociacija derina teisės aktų, pagal kuriuos
+numatoma keisti savivaldybių funkcijas, pajamas ir (ar) išlaidas, projektus
+kartu su prie jo pridėtais finansiniais skaičiavimais.
 5. Jeigu
-savivaldybių biudžetų pajamos ar išlaidos dėl valstybės institucijų priimtų teisės
-aktų keičiasi, pasikeitusios sumos, išskyrus sumas, kuriomis savivaldybių
-biudžetai sumažėja dėl valstybinės žemės laisvosios ekonominės zonos
-teritorijoje nuomos mokesčio, panaudoto žemei išpirkti iš žemės savininkų šioje
-teritorijoje, kompensuojamos atitinkamai iš valstybės ar savivaldybių biudžetų.
-Kompensuojamos sumos nustatomos Savivaldybių biudžetų pajamų nustatymo
-metodikos įstatymo nustatyta tvarka. Jeigu kyla ginčas, galutinį sprendimą
-priima teismas.
+savivaldybių biudžetų pajamos ar išlaidos dėl valstybės institucijų priimtų
+teisės aktų keičiasi, pasikeitusios sumos, išskyrus sumas, kuriomis
+savivaldybių biudžetai sumažėja dėl valstybinės žemės laisvosios ekonominės
+zonos teritorijoje nuomos mokesčio, panaudoto žemei išpirkti iš žemės savininkų
+šioje teritorijoje, kompensuojamos atitinkamai iš valstybės ar savivaldybių
+biudžetų. Kompensuojamos sumos nustatomos Savivaldybių biudžetų pajamų
+nustatymo metodikos įstatymo nustatyta tvarka. Jeigu kyla ginčas, galutinį
+sprendimą priima teismas.
 6. Papildomos ir
 planą viršijančios biudžeto pajamos, gautos vykdant biudžetą, taip pat
 sutaupytos lėšos (išlaidos) lieka savivaldybėms, išskyrus kitus įstatymuose
@@ -3086,17 +3120,16 @@ reikalingų lėšų skaičiavimai.
 Dalies redakcija nuo 2014-10-01:
 3. Savivaldybės
 biudžeto sudarymo pagrindas yra patvirtinti savivaldybės strateginio planavimo
-dokumentai, taip pat savivaldybių funkcijoms įgyvendinti reikalingų lėšų
-skaičiavimai.
+dokumentai, taip pat savivaldybių funkcijoms įgyvendinti reikalingų lėšų skaičiavimai.
 
 4. Savivaldybės
 turi sudaryti sąlygas gyventojams reglamento nustatyta tvarka svarstyti
 savivaldybės biudžeto projektą.
 5. Pasibaigus
-biudžetiniams metams, savivaldybės tarybos sprendimu gali būti atliekamas nepriklausomas
-finansinis ir (ar) veiklos auditas. Jeigu nepriklausomas auditas atliekamas,
-audito ataskaita turi būti viešai apsvarstyta savivaldybės tarybos posėdyje ne
-vėliau kaip iki atitinkamų biudžetinių metų rugsėjo 1 dienos.
+biudžetiniams metams, savivaldybės tarybos sprendimu gali būti atliekamas
+nepriklausomas finansinis ir (ar) veiklos auditas. Jeigu nepriklausomas auditas
+atliekamas, audito ataskaita turi būti viešai apsvarstyta savivaldybės tarybos
+posėdyje ne vėliau kaip iki atitinkamų biudžetinių metų rugsėjo 1 dienos.
 6.
 Prireikus valstybės kontrolieriaus sprendimu Valstybės kontrolė gali atlikti
 savivaldybių, taip pat savivaldybių įstaigų ir savivaldybių kontroliuojamų
@@ -3114,8 +3147,8 @@ IR ATSTOVAVIMAS
 
 52
 straipsnis. Savivaldybių santykiai su valstybės institucijomis ir įstaigomis
-1. Savivaldybių santykiai
-su valstybės institucijomis ir įstaigomis grindžiami Konstitucija ir
+1. Savivaldybių
+santykiai su valstybės institucijomis ir įstaigomis grindžiami Konstitucija ir
 įstatymais.
 2. Savivaldybės
 nėra pavaldžios valstybės institucijoms.
@@ -3145,9 +3178,9 @@ Seimo statuto ir Vyriausybės darbo reglamento, kitų valstybinio administravimo
 subjektų nustatyta tvarka.
 9.
 Kasmet Vyriausybė ir Lietuvos savivaldybių asociacija Savivaldybių biudžetų
-pajamų nustatymo metodikos įstatymo nurodytus rodiklius ir savivaldybių demografinių,
-socialinių ir kitų rodiklių pirminius statistinius duomenis svarsto pagal
-Vyriausybės patvirtintas šių rodiklių derinimo taisykles.
+pajamų nustatymo metodikos įstatymo nurodytus rodiklius ir savivaldybių
+demografinių, socialinių ir kitų rodiklių pirminius statistinius duomenis
+svarsto pagal Vyriausybės patvirtintas šių rodiklių derinimo taisykles.
 10
 Vyriausybės ir Lietuvos savivaldybių asociacijos interesams ir pozicijoms
 derinti šalių susitarimu sudaroma dvišalė komisija.
@@ -3209,8 +3242,8 @@ pakeitimai:
 
 55
 straipsnis. Savivaldybių veiklos priežiūra
-1. Kaip
-savivaldybės laikosi įstatymų, kaip vykdo Vyriausybės sprendimus, Savivaldybių
+1. Kaip savivaldybės
+laikosi įstatymų, kaip vykdo Vyriausybės sprendimus, Savivaldybių
 administracinės priežiūros įstatymo nustatyta tvarka prižiūri Vyriausybės
 skiriami valstybės pareigūnai – Vyriausybės atstovai.
 2. Gyventojų
@@ -3346,8 +3379,8 @@ VIII-123,
 97.02.25, Žin., 1997, Nr.20-446 (97.03.07)
 LIETUVOS
 RESPUBLIKOS VIETOS SAVIVALDOS ĮSTATYMO 2, 4, 5, 6, 7, 8, 9, 10, 15, 17, 18, 19,
-26, 28 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO BEI 30 STRAIPSNIO PRIPAŽINIMO NETEKUSIU
-GALIOS ĮSTATYMAS
+26, 28 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO BEI 30 STRAIPSNIO PRIPAŽINIMO
+NETEKUSIU GALIOS ĮSTATYMAS
 
 9.
 Lietuvos
@@ -3415,8 +3448,7 @@ Nauja įstatymo redakcija
 
 16.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. IX-426](../../pakeitimai/2001/IX-426.md), 2001-07-05,
-Žin., 2001, Nr. 64-2323 (2001-07-25)
+[Nr. IX-426](../../pakeitimai/2001/IX-426.md), 2001-07-05, Žin., 2001, Nr. 64-2323 (2001-07-25)
 VIETOS SAVIVALDOS ĮSTATYMO 8, 20 IR 31 STRAIPSNIŲ
 PAPILDYMO ĮSTATYMAS
 Šio
@@ -3474,8 +3506,7 @@ SAVIVALDOS ĮSTATYMO 6, 17, 19 IR 26 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 22.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-963](../../pakeitimai/2002/IX-963.md), 2002-06-20,
-Žin., 2002, Nr. 68-2765 (2002-07-03)
+[Nr. IX-963](../../pakeitimai/2002/IX-963.md), 2002-06-20, Žin., 2002, Nr. 68-2765 (2002-07-03)
 VIETOS
 SAVIVALDOS ĮSTATYMO 3, 14, 18, 20, 25, 36, 41 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
 ĮSTATYMAS
@@ -3565,7 +3596,8 @@ SAVIVALDOS ĮSTATYMO 8 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 32.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. IX-1568](../../pakeitimai/2003/IX-1568.md), 2003-05-20, Žin., 2003, Nr. 54-2371 (2003-06-04)
+[Nr. IX-1568](../../pakeitimai/2003/IX-1568.md), 2003-05-20,
+Žin., 2003, Nr. 54-2371 (2003-06-04)
 VIETOS
 SAVIVALDOS ĮSTATYMO 42 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -3696,7 +3728,8 @@ KONCESIJŲ
 48.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. X-1034](../../pakeitimai/2007/X-1034.md), 2007-01-18, Žin., 2007, Nr. 12-496 (2007-01-30)
+[Nr. X-1034](../../pakeitimai/2007/X-1034.md), 2007-01-18,
+Žin., 2007, Nr. 12-496 (2007-01-30)
 VIETOS
 SAVIVALDOS ĮSTATYMO 8 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis
@@ -3793,7 +3826,8 @@ SAVIVALDOS ĮSTATYMO 16 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 58.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-921](../../pakeitimai/2010/XI-921.md), 2010-06-22, Žin., 2010, Nr. 81-4219 (2010-07-10)
+[Nr. XI-921](../../pakeitimai/2010/XI-921.md), 2010-06-22,
+Žin., 2010, Nr. 81-4219 (2010-07-10)
 VIETOS
 SAVIVALDOS ĮSTATYMO 7 IR 32 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 
@@ -3824,8 +3858,7 @@ VIETOS
 SAVIVALDOS ĮSTATYMO 19 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
 62.
-Lietuvos Respublikos Seimas,
-Įstatymas
+Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1174](../../pakeitimai/2010/XI-1174.md), 2010-11-25, Žin., 2010, Nr. 145-7429 (2010-12-11)
 VIETOS SAVIVALDOS ĮSTATYMO 7 IR
 32 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
@@ -3838,8 +3871,8 @@ Respublikos Seimas, Įstatymas
 [Nr. XI-1323](../../pakeitimai/2011/XI-1323.md), 2011-04-14, Žin., 2011, Nr. 52-2500 (2011-05-03)
 VIETOS
 SAVIVALDOS ĮSTATYMO 13 STRAIPSNIO PAKEITIMO ĮSTATYMAS
-Šis įstatymas,
-išskyrus šio straipsnio 2 dalį, įsigalioja 2011 m. liepos 1 d.
+Šis
+įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2011 m. liepos 1 d.
 
 64.
 Lietuvos Respublikos Seimas,
@@ -3854,7 +3887,8 @@ PAPILDYMO ĮSTATYMAS
 65.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-1421](../../pakeitimai/2011/XI-1421.md), 2011-05-26, Žin., 2011, Nr. 72-3472 (2011-06-14)
+[Nr. XI-1421](../../pakeitimai/2011/XI-1421.md), 2011-05-26,
+Žin., 2011, Nr. 72-3472 (2011-06-14)
 VIETOS
 SAVIVALDOS ĮSTATYMO 7 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis
@@ -3870,7 +3904,8 @@ SAVIVALDOS ĮSTATYMO 14 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 67.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-1773](../../pakeitimai/2011/XI-1773.md), 2011-12-01, Žin., 2011, Nr. 155-7354 (2011-12-20)
+[Nr. XI-1773](../../pakeitimai/2011/XI-1773.md), 2011-12-01,
+Žin., 2011, Nr. 155-7354 (2011-12-20)
 VIETOS
 SAVIVALDOS ĮSTATYMO 6, 7, 32 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šis
@@ -3934,6 +3969,19 @@ VIETOS
 SAVIVALDOS ĮSTATYMO 11, 13, 14 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šio
 įstatymo 2 straipsnio 2 dalis ir 3 straipsnis įsigalioja 2014 m. liepos 1 d.
+
+74.
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XII-611](../../pakeitimai/2013/XII-611.md), 2013-11-21, Žin., 2013, Nr. 124-6287 (2013-12-05)
+VIETOS
+SAVIVALDOS ĮSTATYMO 33 STRAIPSNIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+Šis
+įstatymas įsigalioja 2014 m. sausio 1 d.
+Šio
+įstatymo 1 straipsnio 2 dalyje išdėstyta Vietos savivaldos įstatymo
+33 straipsnio 5 dalies nuostata, nustatanti seniūnaičio kadenciją, taikoma
+po šio įstatymo įsigaliojimo renkamiems seniūnaičiams.
 
 ***
 Pabaiga ***
