@@ -271,9 +271,21 @@ REIKALAVIMAI ATSKIRŲ PREKIŲ IR PASLAUGŲ REKLAMAI
 3. Maisto reklamoje privalo būti nurodyta, kad maistas yra genetiškai modifikuotas, jeigu pagal teisės aktų nustatytus reikalavimus jį ženklinant turi būti pateikiama informacija apie tai, kad maistas – genetiškai modifikuoti organizmai, kad maisto sudėtyje arba jo sudedamosiose dalyse yra genetiškai modifikuotų organizmų, kad maistas pagamintas iš genetiškai modifikuotų organizmų arba jo sudėtyje yra iš genetiškai modifikuotų organizmų pagamintų dalių.
 
 4. Maisto papildų reklamoje privalo būti nuoroda „Maisto papildas“.
-TAR pastaba. 14 straipsnio 4 dalis įsigalioja 2014 m. sausio 1 d.
 
-5. Draudžiama nurodyti energinius gėrimus kaip rėmėjų gaminius ar kitaip juos reklamuoti ugdymo įstaigose, kurias lanko jaunesni kaip 18 metų asmenys.
+5. Draudžiama nurodyti energinius gėrimus kaip rėmėjų gaminius ar kitaip juos reklamuoti:
+
+1) ugdymo įstaigose, kurias lanko jaunesni kaip 18 metų asmenys;
+
+2) koncertų, sporto, labdaros ir (ar) paramos bei kitų renginių, skirtų asmenims, jaunesniems kaip 18 metų, vietose ir jų reklamoje;
+
+3) teatro spektaklių, kino filmų ir videofilmų, skirtų asmenims, jaunesniems kaip 18 metų, demonstravimo vietose ir jų reklamoje;
+
+4) visuomenės informavimo priemonėse, skirtose asmenims, jaunesniems kaip 18 metų, ir jų reklamoje;
+
+5) akcijose, konkursuose, skirtuose asmenims, jaunesniems kaip 18 metų, ir jų reklamoje.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-577](../../pakeitimai/2013/XII-577.md), 2013-11-07, Žin., 2013, Nr. 120-6049 (2013-11-23), i. k. 1131010ISTA0XII-577
 
 6. Draudžiama energinius gėrimus nemokamai platinti reklamos tikslais jaunesniems kaip 18 metų asmenims.
 
@@ -554,3 +566,8 @@ Lietuvos Respublikos reklamos įstatymo 14 straipsnio pakeitimo ir papildymo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-315](../../pakeitimai/2013/XII-315.md), 2013-05-16, Žin., 2013, Nr. 57-2854 (2013-06-01), i. k. 1131010ISTA0XII-315
 Lietuvos Respublikos reklamos įstatymo pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-577](../../pakeitimai/2013/XII-577.md), 2013-11-07, Žin., 2013, Nr. 120-6049 (2013-11-23), i. k. 1131010ISTA0XII-577
+Lietuvos Respublikos reklamos įstatymo 14 straipsnio pakeitimo ir papildymo įstatymas
