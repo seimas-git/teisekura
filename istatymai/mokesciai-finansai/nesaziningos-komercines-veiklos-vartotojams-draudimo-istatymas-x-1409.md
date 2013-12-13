@@ -14,7 +14,9 @@ BENDROSIOS NUOSTATOS
 
 2. Šis įstatymas taikomas komercinei veiklai iki sandorio dėl produkto sudarymo, šio sandorio sudarymo metu ir jį sudarius, ginant vartotojų ekonominius interesus.
 
-3. Šis įstatymas netaikomas komercinei veiklai, kuri pažeidžia tik konkuruojančiųjų komercinės veiklos subjektų interesus arba yra susijusi tik su komercinės veiklos subjektų sandoriais. Šis įstatymas taip pat nereglamentuoja tauriųjų metalų gaminių prabos sertifikavimo ir žymėjimo.
+3. Šis įstatymas netaikomas komercinei veiklai, kuri pažeidžia tik konkuruojančiųjų komercinės veiklos subjektų interesus arba yra susijusi tik su komercinės veiklos subjektų sandoriais. Be to, šis įstatymas nereglamentuoja tauriųjų metalų gaminių prabos sertifikavimo ir žymėjimo, taip pat nenustato reglamentuojamų profesijų veiklos taisyklių ir reglamentuojamų profesijų profesinės etikos normų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 4. Šio įstatymo nuostatos įgyvendina Europos Sąjungos teisės aktus, nurodytus šio įstatymo priede.
 
@@ -30,7 +32,9 @@ BENDROSIOS NUOSTATOS
 
 4. Komercinė veikla vartotojams (toliau – komercinė veikla) – komercinės veiklos subjekto veiksmai, neveikimas, elgesys arba pareiškimas, įskaitant reklamą ir rinkodarą, tiesiogiai susiję su produkto pirkimo skatinimu, pardavimu arba teikimu vartotojams.
 
-5. Komercinės veiklos subjektas – asmuo, vykdantis komercinę veiklą ir užsiimantis verslu ar profesine veikla.
+5. Komercinės veiklos subjektas – fizinis arba juridinis asmuo ar kita organizacija, veikiantys komercinėje veikloje, kuriai taikomas šis įstatymas, siekdami savo prekybos, verslo, amato arba profesijos tikslų, ar tokių asmenų vardu arba jų naudai veikiantis bet kuris asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 6. Komercinis pasiūlymas – pranešimas, kuris produkto savybes ir kainą, ir (arba) standartinio vieneto kainą nurodo tokiu būdu, kuris yra įprastas informacijos perdavimo priemonėms, ir taip suteikia vartotojui galimybę pirkti.
 
@@ -44,7 +48,9 @@ BENDROSIOS NUOSTATOS
 
 11. Už elgesio kodeksą atsakingas subjektas – asmuo, įskaitant komercinės veiklos subjektą, komercinės veiklos subjektų grupę ar jų įsteigtą savanoriškos kontrolės instituciją, kurie atsakingi už elgesio kodekso sudarymą ir peržiūrą, ir (arba) elgesio kodekso saistomų subjektų kontrolę.
 
-12. Vartotojas – fizinis asmuo, kuris priima sprendimą pirkti, perka ir naudoja produktą asmeniniams, šeimos, namų ūkio poreikiams, nesusijusiems su verslu ar profesija, tenkinti.
+12. Vartotojas – fizinis asmuo, veikiantis komercinėje veikloje, kuriai taikomas šis įstatymas, siekdamas su savo verslu, prekyba, amatu ar profesija nesusijusių tikslų (vartojimo tikslų).
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 13. Vidutinis vartotojas – vartotojas, kuris yra pakankamai informuotas, protingai atidus ir apdairus, atsižvelgiant į socialinius, kultūrinius ir kalbinius veiksnius.
 
@@ -75,7 +81,7 @@ Klaidinančia komercine veikla yra klaidinantys veiksmai arba klaidinantis infor
 
 5 straipsnis. Klaidinantys veiksmai
 
-1. Klaidinantys veiksmai – apgaulingos informacijos arba informacijos, kuri nors ir faktiškai tiksli, tačiau dėl vieno arba kelių šioje dalyje išvardytų elementų apgauna arba gali apgauti vidutinį vartotoją, pateikimas, kai dėl to vartotojas skatinamas arba gali būti skatinamas priimti tokį sprendimą dėl sandorio, kurio jis kitomis aplinkybėmis nebūtų priėmęs:
+1. Klaidinantys veiksmai – apgaulingos informacijos pateikimas arba toks informacijos, kuri nors ir faktiškai tiksli, tačiau dėl vieno arba kelių šioje dalyje išvardytų elementų apgauna arba gali apgauti vidutinį vartotoją, pateikimas (įskaitant bendrą pristatymą), kuriuo vartotojas gali būti ar yra skatinamas priimti tokį sprendimą dėl sandorio, kurio jis kitomis aplinkybėmis nebūtų priėmęs:
 
 1) produkto egzistavimo arba pobūdžio;
 
@@ -90,6 +96,9 @@ Klaidinančia komercine veikla yra klaidinantys veiksmai arba klaidinantis infor
 6) komercinės veiklos subjekto arba jo atstovo pavadinimo ar tapatybės, teisinės formos, turto, kvalifikacijos, teisinio statuso, leidimų, narystės ar ryšių, komercinių teisių, pramoninės ar intelektinės nuosavybės teisių, taip pat apdovanojimų ir nuopelnų;
 
 7) vartotojo teisių, numatytų Lietuvos Respublikos įstatymuose, arba rizikos, su kuria vartotojas gali susidurti.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 2. Klaidinančiais veiksmais taip pat laikoma komercinė veikla, kuri skatina arba gali paskatinti vidutinį vartotoją priimti sprendimą dėl sandorio, kurio jis kitomis aplinkybėmis nebūtų priėmęs. Tokia veikla apima:
 
@@ -119,9 +128,13 @@ Klaidinančia komercine veikla yra klaidinantys veiksmai arba klaidinantis infor
 
 4) apmokėjimo, pristatymo, komercinės veiklos vykdymo ir skundų nagrinėjimo tvarka, jeigu ji skiriasi nuo profesinio atidumo reikalavimų;
 
-5) jeigu suteikiama teisė vienašališkai nutraukti sandorius, – informacija apie tokios teisės buvimą.
+5) jeigu suteikiama teisė vienašališkai nutraukti sandorį arba jo atsisakyti, – informacija apie šios teisės buvimą.
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
-4. Jeigu teisės aktuose nustatoma, kad vykdant komercinę veiklą kitą informaciją pateikti privaloma, ta informacija laikoma esmine.
+4. Jeigu Europos Sąjungos teisės aktuose nustatoma, kad vykdant komercinę veiklą privaloma pateikti ir kitą informaciją, ta informacija laikoma esmine.
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 7 straipsnis. Klaidinanti komercinė veikla, kurios nereikia įrodinėti
 
@@ -133,7 +146,9 @@ Preziumuojama, kad komercinė veikla yra klaidinanti, jeigu ji pasireiškia kaip
 
 3) apgaulingas tvirtinimas, kad elgesio kodeksui pritarė kompetentinga institucija ar įstaiga;
 
-4) apgaulingas tvirtinimas, kad komercinės veiklos subjektui (įskaitant jo vykdomą komercinę veiklą) yra suteikta licencija (leidimas), arba apgaulingas tvirtinimas, kad produktas yra patvirtintas (atlikta produkto atitikties nustatytiems reikalavimams (teisės aktams, standartams ir pan.) procedūra);
+4) apgaulingas tvirtinimas, kad komercinės veiklos subjektui (įskaitant jo vykdomą komercinę veiklą) yra suteikta licencija (leidimas), arba apgaulingas tvirtinimas, kad produktas yra patvirtintas (atlikta produkto atitikties nustatytiems reikalavimams (teisės aktams, standartams ir pan.) procedūra), arba tvirtinimas apie suteiktą licenciją (leidimą) arba apie produkto patvirtinimą, nors komercinės veiklos subjektas nesilaiko licencijos (leidimo) suteikimo ar produkto patvirtinimo sąlygų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 5) komercinis pasiūlymas nurodant kainą, tačiau neinformuojant, kad komercinės veiklos subjektas turi pagrįstų priežasčių manyti, kad jis negalės pateikti arba nurodyti kitą komercinės veiklos subjektą, kuris galėtų pateikti tų pačių ar lygiaverčių produktų už tą pačią kainą tokiu laikotarpiu ir kiekiu, kurie atitiktų protingumo kriterijus atsižvelgiant į produktą, jo reklamos mastą ir siūlomą kainą;
 
@@ -147,29 +162,41 @@ Preziumuojama, kad komercinė veikla yra klaidinanti, jeigu ji pasireiškia kaip
 
 10) teisės aktuose numatytų vartotojo teisių nurodymas kaip išskirtinė komercinės veiklos subjekto pasiūlymo sąlyga;
 
-11) apgaulingas tvirtinimas apie pavojaus vartotojo ar jo šeimos asmeniniam saugumui pobūdį ir mastą, jeigu vartotojas nepirks produkto;
+11) iš esmės netikslus tvirtinimas apie pavojaus vartotojo ar jo šeimos asmeniniam saugumui pobūdį ir mastą, jeigu vartotojas nepirks produkto;
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 12) produkto, panašaus į kito gamintojo produktą, reklamavimas siekiant sąmoningai suklaidinti vartotojus, kad produktą pagamino tas kitas gamintojas;
 
 13) apgaulingas tvirtinimas, kad komercinės veiklos subjektas ketina netrukus nutraukti prekybą arba pakeisti prekybos vietą;
 
-14) tvirtinimas, kad produktai gali padėti laimėti žaidimuose, grindžiamuose rizika ar atsitiktinumu;
+14) tvirtinimas, kad produktai gali padėti laimėti žaidimuose, grindžiamuose atsitiktinumu;
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 15) apgaulingas tvirtinimas, kad produktas gali gydyti ligas, funkcinius ar vystymosi sutrikimus;
 
 16) iš esmės netikslios informacijos apie rinkos sąlygas arba informacijos, kur galima rasti produktą, teikimas siekiant paskatinti vartotoją įsigyti produktą mažiau palankiomis negu įprastinės rinkos sąlygos;
 
-17) siūlymas dalyvauti konkurse ar gauti prizą, bet neduodant nurodytų prizų ar jų atitikmenų;
+17) komercinėje veikloje naudojamas tvirtinimas, kad siūloma dalyvauti konkurse ar gauti prizą, nesuteikiant nurodytų prizų ar jų tinkamų atitikmenų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
-18) produkto apibūdinimas kaip „papildomai už tą pačią kainą“, „nemokamas“ ar panašiai, jeigu vartotojas turi mokėti, išskyrus būtinas išlaidas, susijusias su produkto įsigijimu, paėmimu ar mokėjimu už jo pristatymą;
+18) produkto apibūdinimas kaip „nemokamas“ ar panašiai, jeigu vartotojas turi mokėti, išskyrus neišvengiamas išlaidas, susidarančias dėl vartotojo reakcijos į komercinę veiklą (pavyzdžiui, vartotojo pašto ar telefono ryšio išlaidos pagal įprastus tarifus ir panašiai), ir išlaidas dėl produkto paėmimo ar mokėjimo už jo pristatymą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 19) sąskaitos ar panašaus mokėjimo dokumento įtraukimas į rinkodaros medžiagą, sukeliantis vartotojui apgaulingą įspūdį, kad jis jau užsakė parduodamą produktą;
 
-20) apgaulingas tvirtinimas arba įspūdžio, kad komercinės veiklos subjektas veikia ne savo įmonės arba ne su savo verslu ar profesine veikla susijusiais tikslais, sudarymas ar apgaulingas prisistatymas vartotoju;
+20) apgaulingas tvirtinimas arba įspūdžio, kad komercinės veiklos subjektas veikia ne su savo prekyba, verslu, amatu arba profesija susijusiais tikslais, sudarymas ar apgaulingas prisistatymas vartotoju;
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 21) apgaulingo įspūdžio sudarymas, kad produktui bus suteikiamos priežiūros paslaugos kitoje valstybėje narėje, negu jis buvo parduotas;
 
-22) piramidinės prekių platinimo sistemos sukūrimas, kai vartotojui suteikiama galimybė gauti atlygį pirmiausia už kitų vartotojų įtraukimą į tą sistemą, o ne už produktų pardavimą ar naudojimą, taip pat šios sistemos naudojimas ar reklamavimas;
+22) piramidės pobūdžio skatinimo sistemos sukūrimas, kai vartotojas sumoka už galimybę gauti atlygį pirmiausia už kitų vartotojų įtraukimą į tą sistemą, o ne už produktų pardavimą ar naudojimą, taip pat šios sistemos naudojimas ar reklamavimas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 23) produkto reklama per visuomenės informavimo priemones už komercinės veiklos subjekto užmokestį ar kitokį atlygį, kai tokia reklama nėra tinkamai pažymėta arba atskirta nuo kitos redakcinio pobūdžio informacijos vaizdo ar garso priemonėmis, kuriomis vartotojas galėtų aiškiai atpažinti, kad tai reklama.
 
@@ -257,17 +284,27 @@ Komercinės veiklos subjektai, pažeidę šio įstatymo reikalavimus, atsako ši
 
 13 straipsnis. Baudos ir įspėjimas
 
-1. Už nesąžiningą komercinę veiklą komercinės veiklos subjektams Tarnyba pagal savo kompetenciją gali skirti nuo vieno tūkstančio iki trisdešimties tūkstančių litų baudą, jeigu ši bauda neviršija 3 procentų komercinės veiklos subjekto metinių pajamų praėjusiais finansiniais metais. Tais atvejais, kai pažeidimai buvo padaryti šio straipsnio 5 dalyje nurodytomis atsakomybę sunkinančiomis aplinkybėmis, komercinės veiklos subjektams gali būti skiriama didesnė, iki vieno šimto dvidešimties tūkstančių litų, bauda, jeigu ši bauda neviršija 3 procentų komercinės veiklos subjekto metinių pajamų praėjusiais finansiniais metais. Tais atvejais, kai pažeidimas yra mažareikšmis, juo nepadaroma esminės žalos šio įstatymo saugomiems vartotojų interesams, Tarnyba, vadovaudamasi teisingumo ir protingumo kriterijais, už nesąžiningą komercinę veiklą komercinės  veiklos subjektams gali taikyti nuobaudą – įspėjimą, neskirdama baudos.
+1. Už nesąžiningą komercinę veiklą komercinės veiklos subjektams Tarnyba pagal savo kompetenciją gali skirti nuo vieno tūkstančio iki trisdešimties tūkstančių litų baudą, jeigu ši bauda neviršija 3 procentų komercinės veiklos subjekto metinių pajamų praėjusiais finansiniais metais. Pakartotinai per vienus metus padariusiems pažeidimą, už kurį buvo paskirta šiame įstatyme nustatyta bauda, komercinės veiklos subjektams gali būti skiriama didesnė, iki vieno šimto dvidešimties tūkstančių litų, bauda, jeigu ši bauda neviršija 6 procentų komercinės veiklos subjekto metinių pajamų praėjusiais finansiniais metais. Komercinės veiklos subjektui, kuris vykdo komercinę veiklą trumpiau negu vienus metus, didžiausia galima skirti bauda apskaičiuojama pagal jo einamaisiais finansiniais metais gautas pajamas. Tais atvejais, kai pažeidimas yra mažareikšmis, juo nepadaroma esminės žalos šio įstatymo saugomiems vartotojų interesams, Tarnyba, vadovaudamasi teisingumo ir protingumo kriterijais, už nesąžiningą komercinę veiklą komercinės veiklos subjektams gali taikyti nuobaudą – įspėjimą, neskirdama baudos. Tarnyba negali komercinės veiklos subjektams skirti baudos, jeigu nuo šio įstatymo pažeidimo padarymo dienos praėjo daugiau kaip treji metai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 2. Už Tarnybos sprendimo dėl šiame įstatyme numatytos laikinojo pobūdžio priemonės nevykdymą arba netinkamą jo vykdymą komercinės veiklos subjektams skiriama vieno tūkstančio litų bauda už kiekvieną nevykdymo arba netinkamo vykdymo dieną.
 
-3. Skiriamos baudos dydis nustatomas pagal mažiausios ir didžiausios baudų, nustatytų šio straipsnio 1 dalies pirmame sakinyje, vidurkį. Skiriant konkrečią baudą, atsižvelgiama į šio straipsnio 4 ir 5 dalyse nurodytas atsakomybę lengvinančias ar sunkinančias aplinkybes, pažeidimo pobūdį, pažeidimo trukmę ir mastą. Baudos dydžio mažinimas ar didinimas turi būti motyvuojamas Tarnybos nutarime.
+3. Skiriamos baudos dydis nustatomas pagal mažiausios ir didžiausios baudų vidurkį. Skiriant konkrečią baudą, atsižvelgiama į šio straipsnio 4 ir 5 dalyse nurodytas atsakomybę lengvinančias ar sunkinančias aplinkybes, pažeidimo pobūdį, pažeidimo trukmę ir mastą. Kai yra atsakomybę lengvinančių aplinkybių, bauda mažinama nuo jos vidurkio iki minimalaus dydžio, o kai yra atsakomybę sunkinančių aplinkybių, bauda didinama nuo jos vidurkio iki maksimalaus dydžio. Kai yra atsakomybę lengvinančių ir sunkinančių aplinkybių, bauda skiriama atsižvelgiant į jų kiekį ir reikšmingumą. Baudos dydžio mažinimas ar didinimas turi būti motyvuojamas Tarnybos nutarime.
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 4. Atsakomybę lengvinančiomis aplinkybėmis laikomos aplinkybės, kai padarę pažeidimą komercinės veiklos subjektai savo noru užkirto kelią žalingoms pažeidimo pasekmėms, bendradarbiavo su Tarnyba tyrimo metu, atlygino nuostolius ir (ar) pašalino padarytą žalą arba kai Tarnyba gavo iš už elgesio kodeksą atsakingo subjekto pagrįstą pranešimą, kad padarę pažeidimą komercinės veiklos subjektai nutraukė nesąžiningą komercinę veiklą.
 
-5. Atsakomybę sunkinančiomis aplinkybėmis laikomos aplinkybės, kai padarę pažeidimą komercinės veiklos subjektai kliudė atlikti tyrimą, slėpė padarytą pažeidimą, tęsė pažeidimą, nepaisydami Tarnybos nutarimu paskirtos baudos, įspėjimo ar šio įstatymo 17 straipsnyje nurodytos laikinojo pobūdžio priemonės – įpareigojimo sustabdyti nesąžiningą komercinę veiklą.
+5. Atsakomybę sunkinančiomis aplinkybėmis laikomos aplinkybės, kai padarę pažeidimą komercinės veiklos subjektai kliudė atlikti tyrimą, slėpė padarytą pažeidimą, tęsė pažeidimą, nepaisydami šio įstatymo 17 straipsnyje nurodytos laikinojo pobūdžio priemonės – įpareigojimo sustabdyti nesąžiningą komercinę veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
-6. Skundą dėl Tarnybos nutarimo nagrinėjantis teismas, atsižvelgdamas į atsakomybę lengvinančias ir kitas aplinkybes (dėl kurių atitinkama piniginė bauda komercinės veiklos subjektui, kuris pažeidė šį įstatymą, būtų akivaizdžiai per didelė, nes neproporcinga padarytam teisės pažeidimui ir dėl to neteisinga) ir vadovaudamasis teisingumo, protingumo kriterijais, turi teisę skirti mažesnę piniginę baudą, negu atitinkamoje šio straipsnio dalyje nustatytos minimalios piniginės baudos.
+6. Skundą dėl Tarnybos nutarimo nagrinėjantis teismas, atsižvelgdamas į atsakomybę lengvinančias ir kitas aplinkybes (dėl kurių atitinkama piniginė bauda komercinės veiklos subjektui, kuris pažeidė šį įstatymą, būtų akivaizdžiai per didelė, nes neproporcinga padarytam teisės pažeidimui ir dėl to neteisinga) ir vadovaudamasis teisingumo, protingumo kriterijais, turi teisę skirti mažesnę piniginę baudą, negu atitinkamoje šio straipsnio dalyje nustatytos minimalios piniginės baudos;
+
+7. Už Tarnybos reikalavimo pateikti informaciją ir dokumentus, reikalingus šio įstatymo pažeidimui tirti, nevykdymą ar netinkamą vykdymą, jeigu prieš tai buvo įspėta dėl šio reikalavimo nevykdymo arba netinkamo vykdymo, komercinės veiklos subjektui gali būti skiriama bauda nuo vieno tūkstančio iki dešimties tūkstančių litų.
+Papildyta straipsnio dalimi:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 14 straipsnis. Nesąžiningos komercinės veiklos atvejų nagrinėjimo tvarka
 
@@ -283,25 +320,42 @@ Tarnyba nagrinėja šio įstatymo 9 straipsnio 1 dalyje jos kompetencijai priski
 
 3) vartotojų asociacijos.
 
-2. Tarnyba turi teisę pradėti šio įstatymo pažeidimų nagrinėjimą savo iniciatyva, priimdama motyvuotą nutarimą. Tokiu atveju mutatis mutandis taikomos šio įstatymo 16 straipsnio 3 dalies, 17–21 straipsnių nuostatos.
+2. Tarnyba turi teisę pradėti šio įstatymo pažeidimų nagrinėjimą savo iniciatyva, priimdama motyvuotą nutarimą. Tokiu atveju mutatis mutandis taikomos šio įstatymo 16–21 straipsnių nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 3. Jeigu Tarnyba, nagrinėdama vartotojų skundus (prašymus) kitų įstatymų nustatyta tvarka, sužino pakankamai duomenų apie galimą šio įstatymo pažeidimą, ji privalo priimti motyvuotą nutarimą pradėti šio įstatymo pažeidimo nagrinėjimo procedūrą.
 
 16 straipsnis. Prašymo (skundo) dėl šio įstatymo pažeidimo pateikimas ir jo nagrinėjimo procedūros terminai
 
-1. Prašymas (skundas) dėl šio įstatymo pažeidimo (toliau – prašymas (skundas) turi būti pateiktas raštu. Prašyme (skunde) nurodomos pareiškėjui žinomos nesąžiningos komercinės veiklos faktinės aplinkybės. Prie prašymo (skundo) pridedami tai patvirtinantys pareiškėjo turimi dokumentai. Tarnyba ne vėliau kaip per trisdešimt dienų nuo prašymo (skundo) pateikimo dienos priima motyvuotą nutarimą pradėti arba atsisakyti pradėti prašymo (skundo) nagrinėjimo procedūrą. Ne vėliau kaip per tris darbo dienas nuo nutarimo priėmimo dienos nutarimo nuorašai išsiunčiami asmenims, dėl kurių šis nutarimas yra priimtas.
+1. Prašymas (skundas) dėl šio įstatymo pažeidimo (toliau – prašymas (skundas) turi būti pateiktas raštu Tarnybai. Prašyme (skunde) turi būti nurodyta:
 
-2. Pradėti prašymo (skundo) nagrinėjimo procedūrą atsisakoma, jeigu:
+1) pareiškėjo – vartotojo vardas, pavardė, gyvenamosios vietos adresas arba pareiškėjo – juridinio asmens pavadinimas, buveinės adresas, taip pat duomenys ryšiui palaikyti;
 
-1) prašyme (skunde) nurodyto pažeidimo nagrinėjimas nepriskirtas Tarnybos kompetencijai;
+2) komercinės veiklos subjekto, kurio komercinė veikla skundžiama, vardas, pavardė ar pavadinimas ir gyvenamosios vietos, buveinės ar prekybos vietos adresas;
 
-2) prašyme (skunde) nurodyti faktiniai duomenys jau buvo patikrinti ir dėl jų priimtas nutarimas;
+3) konkretūs skundžiami komercinės veiklos subjekto veiksmai (neveikimas), elgesys ar pareiškimas, jų padarymo data;
 
-3) nėra faktinių duomenų, kurie leistų pagrįstai įtarti šio įstatymo pažeidimą;
+4) pareiškėjui žinomos nesąžiningos komercinės veiklos faktinės aplinkybės, kuriomis jis grindžia savo prašymą (skundą), ir pridedami tai patvirtinantys pareiškėjo turimi dokumentai.
 
-4) nuo dienos, kai šio įstatymo 15 straipsnio 1 dalyje nurodytas asmuo sužinojo arba turėjo sužinoti apie prašyme (skunde) nurodytą šio įstatymo pažeidimą, iki prašymo (skundo) padavimo yra praėję daugiau kaip šeši mėnesiai, bet visais atvejais – daugiau kaip treji metai nuo pažeidimo padarymo dienos.
+2. Tarnyba ne vėliau kaip per trisdešimt dienų nuo prašymo (skundo) pateikimo dienos priima motyvuotą nutarimą pradėti arba atsisakyti pradėti prašymo (skundo) nagrinėjimo procedūrą. Ne vėliau kaip per tris darbo dienas nuo nutarimo priėmimo dienos nutarimo nuorašai išsiunčiami asmenims, dėl kurių šis nutarimas yra priimtas. Tarnyba turi teisę priimti motyvuotą nutarimą sujungti prašymų (skundų) dėl to paties komercinės veiklos subjekto ir dėl to paties dalyko nagrinėjimą.
 
-3. Tarnyba šio įstatymo pažeidimus, priskirtus jos kompetencijai, nagrinėja ir baudas skiria ne vėliau kaip per šešis mėnesius nuo nutarimo pradėti prašymo (skundo) nagrinėjimo procedūrą priėmimo dienos. Tarnyba motyvuotu nutarimu šį terminą gali pratęsti ne ilgiau kaip šešiems mėnesiams.
+3. Pradėti prašymo (skundo) nagrinėjimo procedūrą atsisakoma, jeigu:
+
+1) prašymas (skundas) neatitinka šio straipsnio 1 dalyje nustatytų reikalavimų ir šie trūkumai nepašalinami per Tarnybos nustatytą terminą, kuris negali būti trumpesnis kaip septynios dienos;
+
+2) prašyme (skunde) nurodyto pažeidimo nagrinėjimas nepriskirtas Tarnybos kompetencijai;
+
+3) prašyme (skunde) nurodyti faktiniai duomenys jau buvo patikrinti ir dėl jų priimtas nutarimas;
+
+4) nėra faktinių duomenų, kurie leistų pagrįstai įtarti šio įstatymo pažeidimą, arba Tarnyba prašymą (skundą), atsižvelgdama į jo esmę, nagrinėja kitų įstatymų nustatyta tvarka;
+
+5) nuo dienos, kurią šio įstatymo 15 straipsnio 1 dalyje nurodytas asmuo sužinojo arba turėjo sužinoti apie prašyme (skunde) nurodytą šio įstatymo pažeidimą, iki prašymo (skundo) padavimo yra praėję daugiau kaip šeši mėnesiai, bet visais atvejais – daugiau kaip treji metai nuo pažeidimo padarymo dienos.
+
+4. Tarnyba šio įstatymo pažeidimus, priskirtus jos kompetencijai, nagrinėja ir baudas skiria ne vėliau kaip per šešis mėnesius nuo nutarimo pradėti prašymo (skundo) nagrinėjimo procedūrą priėmimo dienos. Tarnyba motyvuotu nutarimu šį terminą gali pratęsti ne ilgiau kaip trims mėnesiams.
+
+Straipsnio pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 17 straipsnis. Laikinojo pobūdžio priemonė
 
@@ -311,23 +365,28 @@ Tarnyba nagrinėja šio įstatymo 9 straipsnio 1 dalyje jos kompetencijai priski
 
 3. Tarnybos nutarimas taikyti laikinojo pobūdžio priemonę gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka per vieną mėnesį nuo sprendimo priėmimo dienos. Pateikus skundą, laikinojo pobūdžio priemonės taikymas nesustabdomas, jeigu teismas nenustato kitaip.
 
-18 straipsnis. Prašymo (skundo) nagrinėjimo procedūros dalyviai ir kiti asmenys
+18 straipsnis. Prašymo (skundo) nagrinėjimo procedūros dalyviai ir kiti asmenys ir jų teisės
 
-1. Prašymo (skundo) nagrinėjimo procedūros metu dalyvauja:
+1. Prašymo (skundo) nagrinėjimo procedūros dalyviai:
 
 1) komercinės veiklos subjektas, dėl kurio veiksmų (neveikimo) ši procedūra vykdoma;
 
-2) jeigu prašymo (skundo) nagrinėjimo procedūra pradėta remiantis vartotojo prašymu, – vartotojas;
+2) vartotojas, jeigu prašymo (skundo) nagrinėjimo procedūra pradėta remiantis vartotojo prašymu (skundu);
 
-3) jeigu prašymo (skundo) nagrinėjimo procedūra pradėta remiantis vartotojų asociacijos arba valstybės ir savivaldybių institucijos ir įstaigos prašymu, – atitinkamai vartotojų asociacijos arba valstybės ir savivaldybių institucijos ir įstaigos atstovas;
+3) vartotojų asociacija arba valstybės ar savivaldybės institucija ar įstaiga, jeigu prašymo (skundo) nagrinėjimo procedūra pradėta remiantis vartotojų asociacijos arba valstybės ar savivaldybės institucijos ar įstaigos prašymu.
 
-4) jeigu nagrinėjant prašymą (skundą) buvo kreiptasi dėl išvados pagal šio įstatymo 10 straipsnio 2 dalies 3 punktą, – išvadą pateikusios institucijos atstovas;
+2. Tarnybos sprendimu, nagrinėjant prašymą (skundą), taip pat gali dalyvauti šie asmenys:
 
-5) Tarnybos sprendimu – ekspertai, specialistai ir kiti asmenys.
+1) išvadą pateikusios valstybės institucijos atstovas, jeigu nagrinėjant prašymą (skundą) buvo kreiptasi dėl išvados pagal šio įstatymo 10 straipsnio 2 dalies 3 punktą;
 
-2. Asmenys, nurodyti šio straipsnio 1 dalies 1, 2, 3 punktuose, toliau šiame įstatyme vadinami prašymo (skundo) nagrinėjimo procedūros dalyviais.
+2) ekspertai, specialistai ir kiti asmenys.
 
 3. Prašymo (skundo) nagrinėjimo procedūros dalyviams gali atstovauti jų atstovai.
+
+4. Prašymo (skundo) nagrinėjimo procedūros dalyviai turi teisę dalyvauti nagrinėjant prašymą (skundą), susipažinti su gautais dokumentais ir kita informacija, daryti jų išrašus, nuorašus, kopijas, duoti paaiškinimus, apklausti liudytojus ir siūlyti apklausti liudytojus, pateikti papildomą informaciją ir kitus dokumentus.
+
+Straipsnio pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 19 straipsnis. Pranešimas apie prašymo (skundo) nagrinėjimą
 
@@ -335,13 +394,16 @@ Prašymo (skundo) nagrinėjimo procedūros dalyviams ne vėliau kaip prieš ketu
 
 20 straipsnis. Prašymo (skundo) nagrinėjimas
 
-1. Prašymas (skundas) nagrinėjamas, kai dalyvauja prašymo (skundo) nagrinėjimo procedūros dalyviai ir kiti asmenys.
+1. Tarnyba prašymą (skundą) nagrinėja rašytinio proceso arba žodinio proceso tvarka šiame įstatyme ir Nesąžiningos komercinės veiklos vartotojams draudimo įstatymo pažeidimų nagrinėjimo taisyklėse nustatyta tvarka.
 
-2. Prašymo (skundo) nagrinėjimo metu šios procedūros dalyviai turi teisę susipažinti su gautais dokumentais ir kita informacija, duoti paaiškinimus žodžiu ar raštu, pateikti papildomą informaciją ir kitus dokumentus.
+2. Prašymas (skundas) žodinio proceso tvarka nagrinėjamas viešame posėdyje, kuriame dalyvauja prašymo (skundo) nagrinėjimo procedūros dalyviai. Tarnyba savo iniciatyva arba prašymo (skundo) nagrinėjimo procedūros dalyvių prašymu gali paskelbti šį posėdį ar jo dalį uždaru, kai tai būtina siekiant apsaugoti valstybės ar tarnybos paslaptį, komercinės veiklos subjekto komercinę paslaptį arba užtikrinti vartotojo teisę į privataus gyvenimo neliečiamumą.
 
-3. Jeigu pagal šio įstatymo 10 straipsnio 1 dalies 2 punktą iš komercinės veiklos subjektų reikalaujami pažeidimo faktą patvirtinantys dokumentai ir informacija per Tarnybos nustatytą terminą nepateikiami arba jeigu Tarnyba laiko juos nepakankamais, preziumuojama, kad teiginiai, susiję su komercine veikla, yra netikslūs.
+3. Komercinės veiklos subjektas, dėl kurio veiksmų (neveikimo) vykdoma prašymo (skundo) nagrinėjimo procedūra, privalo Tarnybai pateikti per jos nustatytą ne trumpesnį kaip keturiolikos dienų terminą informaciją ir dokumentus galimiems šio įstatymo pažeidimams tirti. Jeigu pagal šio įstatymo 10 straipsnio 1 dalies 2 punktą iš komercinės veiklos subjektų reikalaujami dokumentai ir informacija per Tarnybos nustatytą terminą nepateikiami arba jeigu Tarnyba laiko juos nepakankamais, preziumuojama, kad komercinės veiklos subjekto teiginiai, susiję su komercine veikla, yra netikslūs.
 
-4. Jeigu prašymo (skundo) nagrinėjimo procedūros dalyviai nedalyvauja prašymo (skundo) nagrinėjimo metu, prašymas (skundas) gali būti nagrinėjamas tik tuo atveju, kai yra duomenų, kad jiems tinkamai ir laiku buvo pranešta apie prašymo (skundo) nagrinėjimo vietą ir laiką.
+4. Jeigu prašymo (skundo) nagrinėjimo procedūros dalyviai nedalyvauja nagrinėjant prašymą (skundą) žodinio proceso tvarka, prašymas (skundas) gali būti nagrinėjamas tik tuo atveju, kai nustatoma, kad jiems apie prašymo (skundo) nagrinėjimo vietą ir laiką pranešta šio įstatymo 19 straipsnyje nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 21 straipsnis. Nutarimai, priimami išnagrinėjus prašymą (skundą)
 
@@ -373,17 +435,23 @@ Prašymo (skundo) nagrinėjimo procedūros dalyviams ne vėliau kaip prieš ketu
 
 3. Tarnybos nutarimai per tris darbo dienas nuo jų priėmimo registruotu paštu išsiunčiami asmenims, dėl kurių šie nutarimai priimti.
 
-22 straipsnis. Baudų išieškojimas
+22 straipsnis. Nutarimų vykdymas
 
-1. Bauda turi būti sumokama į valstybės biudžetą ne vėliau kaip per vieną mėnesį nuo dienos, kai šio įstatymo pažeidėjams įteiktas nutarimas paskirti baudą.
+1. Tarnybos nutarimas dėl baudos skyrimo įvykdomas sumokant baudą į valstybės biudžetą. Tarnybos nutarimas dėl baudos skyrimo turi būti įvykdytas ne vėliau kaip per vieną mėnesį nuo dienos, kurią komercinės veiklos subjektui jis buvo įteiktas.
 
-2. Nesumokėtos baudos išieškomos Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+2. Tarnybos nutarimas yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Tarnybos nutarimas gali būti pateikiamas vykdyti ne vėliau kaip per trejus metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tiek, kokiam laikui teismo sprendimu buvo sustabdytas Tarnybos nutarimo skirti baudą vykdymas.
 
-23 straipsnis. Nutarimų dėl baudų arba įspėjimo taikymo apskundimas
+Straipsnio pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
-1. Komercinės veiklos subjektai, nesutinkantys su Tarnybos nutarimais dėl baudų arba įspėjimo taikymo, turi teisę per vieną mėnesį nuo nutarimo įteikimo jiems dienos apskųsti nutarimą teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+23 straipsnis. Nutarimų apskundimas
 
-2. Kreipimasis į teismą nesustabdo Tarnybos nutarimų mokėti baudas arba vykdyti įspėjimą vykdymo.
+1. Tarnybos nutarimai per vieną mėnesį nuo nutarimo įteikimo dienos gali būti skundžiami teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+
+2. Kreipimasis į teismą nesustabdo Tarnybos nutarimų dėl baudos skyrimo ar įspėjimo taikymo vykdymo, jeigu teismas nenustato kitaip.
+
+Straipsnio pakeitimai:
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 
 PENKTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -410,3 +478,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-317](../../pakeitimai/2013/XII-317.md), 2013-05-16, Žin., 2013, Nr. 57-2856 (2013-06-01), i. k. 1131010ISTA0XII-317
 Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo 9 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo 1, 2, 5, 6, 7, 13, 15, 16, 18, 20, 22, 23 straipsnių pakeitimo ir papildymo įstatymas
