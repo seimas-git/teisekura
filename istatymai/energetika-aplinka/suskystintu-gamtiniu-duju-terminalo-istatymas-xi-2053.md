@@ -67,7 +67,9 @@ PROJEKTO ĮGYVENDINIMAS IR FINANSAVIMAS
 
 1. SGD terminalo infrastruktūros plėtra ir įrengimas finansuojami bendrovės nuosavomis ir (ar) skolintomis lėšomis.
 
-2. SGD terminalo, jo infrastruktūros ir jungties įrengimo bei eksploatavimo sąnaudos ar jų dalis Valstybinės kainų ir energetikos kontrolės komisijos (toliau – Komisija) nustatyta tvarka ir sąlygomis gali būti įtraukiamos į gamtinių dujų perdavimo paslaugos kainą, vadovaujantis Energetikos įstatyme, Gamtinių dujų įstatyme ir kituose teisės aktuose nustatytais energijos kainų reguliavimo reikalavimais. Gamtinių dujų perdavimo paslaugos kainą sudarančias sąnaudas ir gautas pajamas Komisijos nustatyta tvarka administruoja ir SGD terminalo operatoriui kompensuoja gamtinių dujų perdavimo sistemos operatorius (toliau – perdavimo sistemos operatorius).
+2. SGD terminalo, jo infrastruktūros ir jungties įrengimo sąnaudos, kurių nėra galimybės finansuoti iš kitų bendrovei prieinamų šaltinių, taip pat SGD terminalo, jo infrastruktūros ir jungties visos pastoviosios eksploatavimo sąnaudos, reikalingos SGD terminalo veiklai užtikrinti, Valstybinės kainų ir energetikos kontrolės komisijos (toliau – Komisija) nustatyta tvarka įtraukiamos į gamtinių dujų tiekimo saugumo papildomą dedamąją prie gamtinių dujų perdavimo kainos (toliau – papildoma dedamoji). Papildomą dedamąją Komisijos nustatyta tvarka surenka, administruoja ir SGD terminalo operatoriui ar bendrovei išmoka gamtinių dujų perdavimo sistemos operatorius (toliau – perdavimo sistemos operatorius).
+Straipsnio dalies pakeitimai:
+[Nr. XII-426](../../pakeitimai/2013/XII-426.md), 2013-06-27, Žin., 2013, Nr. 76-3842 (2013-07-16), i. k. 1131010ISTA0XII-426
 
 3. Projektui finansuoti gali būti panaudotos Europos Sąjungos paramos lėšos ir kitos teisėtai gautos pajamos. Teisės aktų nustatyta tvarka gali būti taikomos projekto finansavimo užtikrinimo priemonės (valstybės garantija, laidavimas, turto įkeitimas ir kitos priemonės). Sprendimas suteikti valstybės garantiją dėl paskolos projekto įgyvendinimui finansuoti priimamas Lietuvos Respublikos valstybės skolos įstatyme nustatyta tvarka.
 
