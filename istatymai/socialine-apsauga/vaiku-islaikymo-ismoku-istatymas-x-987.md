@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 2006, Nr. 144-5464, i. k. 1061010ISTA000X-987
+
 LIETUVOS RESPUBLIKOS
 VAIKŲ IŠLAIKYMO FONDO
 Į S T A T Y M A S
@@ -164,7 +166,9 @@ Fondo išmokėtoms išmokoms išieškoti taikomos tos pačios Lietuvos Respublik
 
 1. Fondo administratorius apie priimtą sprendimą mokėti Fondo išmokas ne vėliau kaip per 3 darbo dienas nuo sprendimo priėmimo privalo raštu informuoti skolininką. Fondo administratorius nurodo, kad valstybė perima skolininko pareigą mokėti lėšas vaikui išlaikyti ir įstatymų numatytais būdais sieks iš skolininko išsireikalauti Fondo išmokėtas sumas ir 5 procentus metinių palūkanų, nurodytų šio įstatymo 11 straipsnio 1 dalyje.
 
-2. Tuo atveju, kai skolininko gyvenamoji vieta yra nežinoma, informacija apie Fondo administratoriaus sprendimą mokėti Fondo išmokas ir šio straipsnio 1 dalyje nurodytas pasekmes skolininkui ne vėliau kaip per 20 darbo dienų nuo tokio sprendimo priėmimo paskelbiama „Valstybės žiniose“.
+2. Tuo atveju, kai skolininko gyvenamoji vieta yra nežinoma, informacija apie Fondo administratoriaus sprendimą mokėti Fondo išmokas ir šio straipsnio 1 dalyje nurodytas pasekmes skolininkui ne vėliau kaip per 20 darbo dienų nuo tokio sprendimo priėmimo paskelbiama Fondo administratoriaus interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2350](../../pakeitimai/2012/XI-2350.md), 2012-11-06, Žin., 2012, Nr. 132-6678 (2012-11-15), i. k. 1121010ISTA0XI-2350
 
 3. Fondo administratorius vykdo kitas teisės aktų nustatytas pareigas.
 
@@ -221,3 +225,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2350](../../pakeitimai/2012/XI-2350.md), 2012-11-06, Žin., 2012, Nr. 132-6678 (2012-11-15), i. k. 1121010ISTA0XI-2350
+Lietuvos Respublikos vaikų išlaikymo fondo įstatymo 14 straipsnio pakeitimo įstatymas
