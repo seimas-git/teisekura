@@ -419,7 +419,9 @@ Licencijas išduoda, jų galiojimą sustabdo, galiojimo sustabdymą panaikina ir
 
 7. Socialinių paslaugų priežiūros departamentas privalo teisės aktų nustatyta tvarka pranešti Juridinių asmenų registrui apie licencijos išdavimą, jos galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą.
 
-8. Apie licencijos išdavimą, jos galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą Socialinių paslaugų priežiūros departamentas informuoja savivaldybę, kurios teritorijoje veikia įmonė, įstaiga, šeimyna, ir skelbia „Valstybės žinių“ priede „Informaciniai pranešimai“.
+8. Apie licencijos išdavimą, jos galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą Socialinių paslaugų priežiūros departamentas informuoja savivaldybę, kurios teritorijoje veikia įmonė, įstaiga, šeimyna, ir skelbia savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2341](../../pakeitimai/2012/XI-2341.md), 2012-11-06, Žin., 2012, Nr. 132-6669 (2012-11-15), i. k. 1121010ISTA0XI-2341
 
 24 straipsnis. Atsisakymas išduoti licenciją, licencijos galiojimo sustabdymas ir panaikinimas
 
@@ -617,9 +619,10 @@ Straipsnio dalies pakeitimai:
 
 2. Turto vertės normatyvas nustatomas turto normatyvą dauginant iš asmens gyvenamosios vietos vidutinės nekilnojamojo turto rinkos vertės.
 
-3. Turto vertės normatyvui nustatyti taikomos kiekvienų metų vasario 1 d., gegužės 1 d., rugpjūčio 1 d. ir lapkričio 1 d. valstybės įmonės Registrų centro nustatomos ir „Valstybės žiniose“ skelbiamos vidutinės nekilnojamojo turto rinkos vertės Lietuvos miestuose ir savivaldybių centruose bei kitose savivaldybių teritorijose piniginei socialinei paramai nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims gauti.
+3. Turto vertės normatyvui nustatyti taikomos kiekvienų metų vasario 1 d., gegužės 1 d., rugpjūčio 1 d. ir lapkričio 1 d. valstybės įmonės Registrų centro nustatomos ir Teisės aktų registre skelbiamos vidutinės nekilnojamojo turto rinkos vertės Lietuvos miestuose ir savivaldybių centruose bei kitose savivaldybių teritorijose piniginei socialinei paramai nepasiturinčioms šeimoms ir vieniems gyvenantiems asmenims gauti.
 Straipsnio dalies pakeitimai:
 [Nr. X-1573](../../pakeitimai/2008/X-1573.md), 2008-06-05, Žin., 2008, Nr. 71-2702 (2008-06-21), i. k. 1081010ISTA00X-1573
+[Nr. XI-2341](../../pakeitimai/2012/XI-2341.md), 2012-11-06, Žin., 2012, Nr. 132-6669 (2012-11-15), i. k. 1121010ISTA0XI-2341
 
 AŠTUNTASIS SKIRSNIS
 SOCIALINIŲ PASLAUGŲ FINANSAVIMAS
@@ -774,3 +777,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo 2, 9, 10, 11, 13, 19, 26, 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2171](../../pakeitimai/2012/XI-2171.md), 2012-06-29, Žin., 2012, Nr. 83-4345 (2012-07-14), i. k. 1121010ISTA0XI-2171
 Lietuvos Respublikos socialinių paslaugų įstatymo 2 ir 30 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2341](../../pakeitimai/2012/XI-2341.md), 2012-11-06, Žin., 2012, Nr. 132-6669 (2012-11-15), i. k. 1121010ISTA0XI-2341
+Lietuvos Respublikos socialinių paslaugų įstatymo 23 ir 32 straipsnių pakeitimo įstatymas
