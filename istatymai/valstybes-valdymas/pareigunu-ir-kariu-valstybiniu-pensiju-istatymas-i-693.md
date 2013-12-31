@@ -4,17 +4,12 @@
 paskelbtas: Žin. 1994, Nr. 99-1958
 Neoficialus
 įstatymo tekstas
-Aktuali įstatymo redakcija nuo 2013-02-28 iki 2013-12-31
 
 LIETUVOS RESPUBLIKOS
 PAREIGŪNŲ IR KARIŲ VALSTYBINIŲ PENSIJŲ
 ĮSTATYMAS
 Įstatymo
 pavadinimas keistas:
-Nr. VIII-1654,
-2000 05 02, Žin., 2000, Nr. 41-1167 (2000 05 19)
-Nr. VIII-1851,
-2000 07 13, Žin., 2000, Nr. 64-1923 (2000 07 31)
 [Nr. X-1027](../../pakeitimai/2007/X-1027.md), 2007-01-18, Žin., 2007, Nr. 8-314 (2007-01-19)
 
 1994 m. gruodžio 13 d. Nr. I-693
@@ -40,9 +35,9 @@ operatyvinių tarnybų departamento prie Krašto apsaugos ministerijos pareigūn
 5) prokuratūros pareigūnai;
 6) Kalėjimų departamento, jam pavaldžių įstaigų bei
 valstybės įmonių pareigūnai;
-7) muitinės mobiliųjų grupių pareigūnai,
-muitinės postų pareigūnai ir muitinės pareigūnai, atliekantys kriminalinę
-žvalgybą ir (arba) ikiteisminį tyrimą.
+7) muitinės mobiliųjų grupių
+pareigūnai, muitinės postų pareigūnai ir muitinės pareigūnai, atliekantys
+kriminalinę žvalgybą ir (arba) ikiteisminį tyrimą.
 2. Teisę gauti pareigūnų ir
 karių valstybinę pensiją taip pat turi šio straipsnio 1 dalyje išvardyti
 pareigūnai ir kariai, kurie:
@@ -302,9 +297,9 @@ pensijos gavėjas privalo pranešti jam pensiją mokančiai institucijai apie ta
 kad jis tapo vienu iš asmenų, išvardytų Valstybinių socialinio draudimo pensijų
 įstatymo 2 straipsnio 1 dalies 1–6, 8 ir 9 punktuose, taip pat ūkininku ar jo
 partneriu pagal Ūkininko ūkio įstatymą, per 10 dienų nuo šio statuso atsiradimo
-dienos. Jeigu apie tai laiku nepranešama ir dėl to permokama pensija, permokėtos
-pensijos suma išieškoma iš pensijos gavėjo Valstybinių socialinio draudimo
-pensijų įstatymo ir kitų įstatymų nustatyta tvarka.
+dienos. Jeigu apie tai laiku nepranešama ir dėl to permokama pensija,
+permokėtos pensijos suma išieškoma iš pensijos gavėjo Valstybinių socialinio
+draudimo pensijų įstatymo ir kitų įstatymų nustatyta tvarka.
 3. Neteko galios nuo 2009 m. gegužės 1
 d.
 Straipsnio pakeitimai:
@@ -408,17 +403,19 @@ neskiriamos.
 2. Pareigūnų ir karių valstybinės našlių
 ir našlaičių pensijos pagal šį įstatymą skiriamos tik už asmenis, mirusius po
 1995 m. sausio 1 d.
-*3. Asmenims, priimtiems tarnauti vidaus reikalų,
+3. Asmenims, priimtiems tarnauti vidaus reikalų,
 valstybės saugumo, krašto apsaugos, prokuratūros sistemose, Specialiųjų tyrimų
 tarnybos, Kalėjimų departamento, jam pavaldžių įstaigų bei valstybės įmonių
 pareigūnais ir kariais, muitinės pareigūnais (muitinės sistemoje dirbti
 muitinės mobiliosiose grupėse ar muitinės postuose arba atlikti
 kriminalinę žvalgybą ir (arba) ikiteisminį tyrimą), tarnybos laikui pensijai
 skirti prilyginami šie laikotarpiai, buvę iki 1995 m. sausio 1 d.:
-*1) faktinis
-tarnybos kitų valstybių ginkluotosiose pajėgose, pasienio tarnyboje, vidaus
-reikalų ir kitose tarnybose (išskyrus tarnybą naikintojų būriuose ir
-batalionuose) laikas – iki 1990 m. kovo 11 d.;
+1) faktinis tarnybos kitų valstybių
+ginkluotosiose pajėgose, pasienio tarnyboje, vidaus reikalų ir kitose tarnybose
+(išskyrus tarnybą naikintojų būriuose ir batalionuose) laikas iki 1990 m. kovo 11 d. ir faktinis Lietuvoje veikusių SSRS karinių komisariatų pašauktų
+asmenų prievartinės būtinosios karinės tarnybos SSRS ginkluotosiose
+pajėgose, pasienio tarnyboje, vidaus reikalų ir kitose tarnybose laikas po 1990
+m. kovo 11 d.;
 2)
 darbo policijoje (milicijoje), Valstybės sienos apsaugos tarnyboje, vidaus
 tarnybos, valstybės saugumo, krašto apsaugos ir prokuratūros sistemose laikas
@@ -439,17 +436,16 @@ tarnybos dienos;
 Respublikos krašto apsaugos sistemoje, ir asmenims, pradėjusiems tarnauti ar
 dirbti Lietuvos Respublikos Aukščiausiosios Tarybos Apsaugos skyriuje iki 1991
 m. gruodžio 31 d., taip pat Valstybės saugumo departamente prie Lietuvos
-Respublikos Vyriausybės nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir Lietuvos
-Respublikos nacionalinio saugumo tarnyboje nuo 1991 m. gruodžio 2 d. iki
-1991 m. gruodžio 31 d., – 80 procentų iki šio laiko turėto darbo stažo;
+Respublikos Vyriausybės nuo 1990 m. kovo 26 d. iki 1991 m. gruodžio 2 d. ir
+Lietuvos Respublikos nacionalinio saugumo tarnyboje nuo 1991 m. gruodžio 2
+d. iki 1991 m. gruodžio 31 d., – 80 procentų iki šio laiko turėto darbo stažo;
 6) mokymosi aukštosiose, specialiosiose vidurinėse,
 aukštesniosiose Lietuvos Respublikos policijos (vidaus reikalų), saugumo bei
 karo mokyklose laikas. Mokymosi analogiškose kitų valstybių mokyklose laikas
 gali būti įskaitytas į tarnybos laiką pensijai skirti Lietuvos Respublikos
 Vyriausybės nustatyta tvarka. Į tarnybos laiką pensijai skirti taip pat
 įskaitoma pusė mokymosi kitose aukštosiose, aukštesniosiose ir specialiosiose
-vidurinėse mokyklose laiko, jeigu jas baigę asmenys iš karto paskirti
-pareigūnais.
+vidurinėse mokyklose laiko, jeigu jas baigę asmenys iš karto paskirti pareigūnais.
 4. Į Valstybės saugumo departamento
 sistemos pareigūnų, paskirtų į pareigas iki 2012 m. gruodžio 31 d., tarnybos laiką pensijai skirti įskaitomi laikotarpiai, iki Lietuvos Respublikos
 žvalgybos įstatymo pakeitimo įstatymo įsigaliojimo įskaityti į Valstybės
@@ -467,10 +463,11 @@ asmenų, išvardytų Valstybinių socialinio draudimo pensijų įstatymo 2 strai
 Ūkininko ūkio įstatymą, prie pareigūnų ir karių valstybinės pensijos už tarnybą
 mokamas valstybinės socialinio draudimo bazinės pensijos dydžio priedas, iki
 jis įgis teisę gauti valstybinę socialinio draudimo pensiją. Kai pensininkas
-įgyja šią teisę, šioje dalyje nurodytas priedas nebemokamas, neatsižvelgiant į valstybinio
-socialinio draudimo įmokų mokėjimą, nuo tos dienos, nuo kurios jis tapo vienu
-iš asmenų, išvardytų Valstybinių socialinio draudimo pensijų įstatymo 2
-straipsnio 1 dalies 1–6, 8 ir 9 punktuose, arba ūkininku ar jo partneriu.
+įgyja šią teisę, šioje dalyje nurodytas priedas nebemokamas, neatsižvelgiant į
+valstybinio socialinio draudimo įmokų mokėjimą, nuo tos dienos, nuo kurios jis
+tapo vienu iš asmenų, išvardytų Valstybinių socialinio draudimo pensijų
+įstatymo 2 straipsnio 1 dalies 1–6, 8 ir 9 punktuose, arba ūkininku ar jo
+partneriu.
 7. Pareigūnams ir kariams, kuriems iki
 1995 m. sausio 1 d. buvo paskirta kurios nors rūšies pensija, išskyrus
 maitintojo netekimo, taikoma tokia paskirtosios pensijos perskaičiavimo tvarka:
@@ -490,14 +487,13 @@ arba kariui mokama 1994 metų gruodžio mėnesio dydžio pensija, bet ne didesn�
 kaip 500 litų, ir ji neindeksuojama bei niekaip kitaip nedidinama. Abi
 apskaičiuotosios pensijos indeksuojamos įstatymų nustatyta tvarka. Kai jų suma
 ima viršyti pareigūno ar kario valstybinę pensiją, gautą 1994 metų gruodžio
-mėnesį, arba 500 litų, skiriamos ir toliau mokamos abi apskaičiuotosios
-pensijos ir jų dydis neribojamas. Apskaičiuotoji valstybinė socialinio draudimo
-pensija mokama iš valstybinio socialinio draudimo fondo biudžeto.
+mėnesį, arba 500 litų, skiriamos ir toliau mokamos abi apskaičiuotosios pensijos
+ir jų dydis neribojamas. Apskaičiuotoji valstybinė socialinio draudimo pensija
+mokama iš valstybinio socialinio draudimo fondo biudžeto.
 8. Maitintojo netekimo pensijos,
-paskirtos už asmenis, mirusius iki 1995 m. sausio 1 d., mokamos toliau ir
-indeksuojamos kartu ir tiek pat kaip valstybinė socialinio draudimo bazinė
-pensija. Šios pensijos mokamos anksčiau galiojusia tvarka, įtvirtinta
-Nuostatuose.
+paskirtos už asmenis, mirusius iki 1995 m. sausio 1 d., mokamos toliau ir indeksuojamos
+kartu ir tiek pat kaip valstybinė socialinio draudimo bazinė pensija. Šios
+pensijos mokamos anksčiau galiojusia tvarka, įtvirtinta Nuostatuose.
 9.
 Pareigūnų ir karių invalidumo pensijų gavėjai prilyginami asmenims,
 pripažintiems nedarbingais ar iš dalies darbingais. Jiems nuo 2005 m. liepos 1
@@ -535,28 +531,6 @@ apsaugos, prokuratūros, Kalėjimų departamento, jam pavaldžių įstaigų bei
 valstybės įmonių pareigūnų ir karių valstybinių pensijų įstatymo pavadinimo, 1,
 3, 6, 12 ir 16 straipsnių pakeitimo ir papildymo įstatymo Nr. X-1027
 įsigaliojimo.
-
-*Pastaba. Pripažinti, kad Lietuvos Respublikos pareigūnų ir karių
-valstybinių pensijų įstatymo 16 straipsnio 3 dalies (2012 m. spalio 2 d.
-redakcija; Žin., 2012, Nr. 122-6133) 1 punktas tiek, kiek jame nustačius,
-kad šioje dalyje nurodytiems asmenims faktinis prievartinės karo tarnybos SSRS
-ginkluotosiose pajėgose, pasienio tarnyboje, vidaus reikalų ir kitose tarnybose
-(išskyrus tarnybą naikintojų būriuose ir batalionuose) laikotarpis iki 1990 m.
-kovo 11 d. įskaitomas į tarnybos laiką pareigūnų ir karių valstybinei pensijai
-skirti, nenustatyta, kad tokios tarnybos laikotarpis po 1990 m. kovo 11 d.
-įskaitomas į tarnybos laiką šiai pensijai skirti asmenims, pripažintiems
-Lietuvos Respublikos piliečiais pagal 1989 m. lapkričio 3 d. Pilietybės
-įstatymo 1 straipsnio 1 punktą arba 1991 m. gruodžio 5 d. Pilietybės įstatymo 1
-straipsnio 1 ar 2 punktą, taip pat 1989 m. lapkričio 3 d. Pilietybės įstatymo 1
-straipsnio 2 punkte nurodytiems asmenims, kurie priėmė Lietuvos Respublikos
-pilietybę per dvejus metus nuo šio įstatymo įsigaliojimo, ir šio straipsnio 3
-punkte nurodytiems asmenims, kurie tapo Lietuvos Respublikos piliečiais
-apsisprendę dėl Lietuvos Respublikos pilietybės iki jų paėmimo į karo tarnybą
-SSRS ginkluotosiose pajėgose, pasienio tarnyboje, vidaus reikalų ir kitose
-tarnybose arba tokios karo tarnybos metu, prieštarauja Lietuvos Respublikos
-Konstitucijos 29, 52 straipsniams, konstituciniam teisinės valstybės principui.
-Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
-2013-02-22, Žin., 2013, Nr. 22-1068 (2013-02-28)
 Straipsnio
 pakeitimai:
 [Nr. X-477](../../pakeitimai/2005/X-477.md), 2005-12-23, Žin., 2005, Nr. 153-5644 (2005-12-31)
@@ -567,6 +541,9 @@ pakeitimai:
 [Nr. XI-1516](../../pakeitimai/2011/XI-1516.md), 2011-06-23, Žin., 2011, Nr. 86-4158 (2011-07-13)
 [Nr. XI-2254](../../pakeitimai/2012/XI-2254.md), 2012-10-02, Žin., 2012, Nr. 122-6113 (2012-10-20)
 [Nr. XI-2301](../../pakeitimai/2012/XI-2301.md), 2012-10-17, Žin., 2012, Nr. 129-6475 (2012-11-08)
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+2013-02-22, Žin., 2013, Nr. 22-1068 (2013-02-28)
+[Nr. XII-636](../../pakeitimai/2013/XII-636.md), 2013-12-03, Žin., 2013, Nr. 128-6522 (2013-12-14)
 
             Skelbiu šį Lietuvos Respublikos Seimo
 priimtą įstatymą.
@@ -667,8 +644,8 @@ PAVALDŽIŲ ĮSTAIGŲ BEI VALSTYBĖS ĮMONIŲ PAREIGŪNŲ IR KARIŲ VALSTYBINIŲ
 
 9.
 Lietuvos Respublikos Seimas, Įstatymas
-Nr. IX-115, 2000 12 21, Žin., 2000, Nr. 111-3579
-(2000 12 29)
+Nr. IX-115, 2000 12 21, Žin., 2000, Nr.
+111-3579 (2000 12 29)
 VIDAUS REIKALŲ, SPECIALIŲJŲ TYRIMŲ TARNYBOS,
 VALSTYBĖS SAUGUMO, KRAŠTO APSAUGOS, PROKURATŪROS, KALĖJIMŲ DEPARTAMENTO, JAM
 PAVALDŽIŲ ĮSTAIGŲ BEI VALSTYBĖS ĮMONIŲ PAREIGŪNŲ IR KARIŲ VALSTYBINIŲ PENSIJŲ
@@ -680,8 +657,8 @@ PAVALDŽIŲ ĮSTAIGŲ BEI VALSTYBĖS ĮMONIŲ PAREIGŪNŲ IR KARIŲ VALSTYBINIŲ
 Lietuvos Respublikos Seimas,
 Įstatymas
 [Nr. IX-814](../../pakeitimai/2002/IX-814.md), 2002-03-26, Žin., 2002, Nr. 38-1361 (2002-04-10)
-VIDAUS REIKALŲ, SPECIALIŲJŲ TYRIMŲ
-TARNYBOS, VALSTYBĖS SAUGUMO, KRAŠTO APSAUGOS, PROKURATŪROS, KALĖJIMŲ
+VIDAUS REIKALŲ, SPECIALIŲJŲ
+TYRIMŲ TARNYBOS, VALSTYBĖS SAUGUMO, KRAŠTO APSAUGOS, PROKURATŪROS, KALĖJIMŲ
 DEPARTAMENTO, JAM PAVALDŽIŲ ĮSTAIGŲ BEI VALSTYBĖS ĮMONIŲ PAREIGŪNŲ IR KARIŲ
 VALSTYBINIŲ PENSIJŲ ĮSTATYMO 16 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
@@ -736,10 +713,10 @@ mėnesinės algos valstybės pareigūnams, kariams ir valstybės tarnautojams
 dydžio.
 Iki 1995 m.
 sausio 1 d. paskirtos pareigūnų ir karių valstybinės pensijos už tarnybą
-(ištarnautus metus) ir invalidumo pensijos, kurios yra mažesnės už Vyriausybės
-nustatytą minimaliosios mėnesinės algos valstybės pareigūnams, kariams
-ir valstybės tarnautojams dydį, nuo 2005 m. sausio 1 d. didinamos vieną kartą
-20 procentų, bet ne daugiau kaip iki Vyriausybės nustatytos minimaliosios
+(ištarnautus metus) ir invalidumo pensijos, kurios yra mažesnės už Vyriausybės nustatytą
+minimaliosios mėnesinės algos valstybės pareigūnams, kariams ir
+valstybės tarnautojams dydį, nuo 2005 m. sausio 1 d. didinamos vieną kartą 20
+procentų, bet ne daugiau kaip iki Vyriausybės nustatytos minimaliosios
 mėnesinės algos valstybės pareigūnams, kariams ir valstybės tarnautojams
 dydžio.
 
@@ -902,6 +879,23 @@ PAREIGŪNŲ IR KARIŲ VALSTYBINIŲ PENSIJŲ ĮSTATYMO
 Šis įstatymas,
 išskyrus šio straipsnio 2 dalį, įsigalioja 2013 m. sausio 1 d.
 
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-636](../../pakeitimai/2013/XII-636.md), 2013-12-03, Žin., 2013, Nr. 128-6522 (2013-12-14)
+PAREIGŪNŲ IR KARIŲ VALSTYBINIŲ PENSIJŲ ĮSTATYMO
+16 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis
+įstatymas, išskyrus šio straipsnio 3 dalį, įsigalioja 2014 m. sausio 1 d.
+Iki šio
+įstatymo įsigaliojimo paskirtos pareigūnų ir karių valstybinės pensijos
+perskaičiuojamos pareigūnų ir karių valstybinių pensijų gavėjų, nurodytų
+Pareigūnų ir karių valstybinių pensijų įstatymo 16 straipsnio 3 dalies 1
+punkte, prašymu. Perskaičiuotosios pagal naujus duomenis ir mokėtosios pensijos
+skirtumas mokamas už laikotarpį nuo 2013 m. vasario 28 d., bet ne daugiau kaip už 12 mėnesių iki dokumentų pensijai perskaičiuoti gavimo
+atitinkamoje institucijoje ar įstaigoje dienos. Perskaičiuojant pensijos dydį,
+taikomi darbo užmokesčio dydžiai, pagal kuriuos buvo apskaičiuojama pareigūnų
+ir karių valstybinė pensija.
+
 *** Pabaiga ***
 
 Konstitucinio Teismo nutarimai:
@@ -951,5 +945,5 @@ REDAKCIJA) 1 PUNKTO ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 
 *** Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė (2013-03-01)
+Redagavo Aušrinė Trapinskienė (2013-12-17)
                   ausrine.trapinskiene@lrs.lt
