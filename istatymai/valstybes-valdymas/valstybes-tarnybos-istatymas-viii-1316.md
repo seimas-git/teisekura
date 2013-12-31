@@ -2418,8 +2418,8 @@ Straipsnio pakeitimai:
 [Nr. X-464](../../pakeitimai/2005/X-464.md), 2005-12-22,
 Žin., 2006, Nr. 4-97 (2006-01-12)
 
-40 straipsnis. Valstybinis socialinis
-draudimas, sveikatos draudimas ir pensijos
+40 straipsnis. Valstybinis
+socialinis draudimas, sveikatos draudimas ir pensijos
 1. Valstybės tarnautojai privalomai draudžiami valstybiniu
 socialiniu draudimu ir privalomuoju sveikatos draudimu Valstybinio socialinio
 draudimo ir kitų atskiras valstybinio socialinio draudimo rūšis reglamentuojančių
@@ -2449,8 +2449,8 @@ Valstybinio socialinio draudimo fondo biudžeto ar iš kitų valstybės įsteigt
 fondų lėšų, valstybės ar savivaldybės įmonėje, viešojoje įstaigoje, kurių
 savininkė yra valstybė arba savivaldybė, ar Lietuvos banke, išeitinė išmoka
 mokama tik už laikotarpį iki asmens priėmimo į valstybės tarnautojo pareigas ar
-priėmimo į darbą valstybės ar savivaldybės įstaigoje, išlaikomoje iš valstybės
-ar savivaldybės biudžeto, Valstybinio socialinio draudimo fondo biudžeto ar iš
+priėmimo į darbą valstybės ar savivaldybės įstaigoje, išlaikomoje iš valstybės ar
+savivaldybės biudžeto, Valstybinio socialinio draudimo fondo biudžeto ar iš
 kitų valstybės įsteigtų fondų lėšų, valstybės ar savivaldybės įmonėje,
 viešojoje įstaigoje, kurių savininkė yra valstybė arba savivaldybė, ar Lietuvos
 banke dienos.
@@ -2601,8 +2601,8 @@ pareigybės panaikinimą turi būti pranešta raštu ne vėliau kaip prieš 2 m�
 iki pareigybės panaikinimo. Neįgaliajam, nėščiai moteriai (kai valstybės ar
 savivaldybės institucija ar įstaiga likviduojama), moteriai ir (ar) vyrui,
 auginantiems vaikus (vaiką) iki 14 metų, asmeniui, kuriam iki teisės gauti visą
-senatvės pensiją liko ne daugiau kaip penkeri metai, apie pareigybės panaikinimą
-turi būti pranešta raštu prieš 4 mėnesius.
+senatvės pensiją liko ne daugiau kaip penkeri metai, apie pareigybės
+panaikinimą turi būti pranešta raštu prieš 4 mėnesius.
 2. Buvusiam
 karjeros valstybės tarnautojui (išskyrus karjeros valstybės tarnautojus,
 kuriems suėjo 65 metai), atleistam iš pareigų dėl pareigybės panaikinimo ar
@@ -2616,24 +2616,23 @@ negalėjusio eiti pareigų karjeros valstybės tarnautojo sugrįžimo arba atlei
 siūlomos tos pačios ar žemesnės kategorijos karjeros valstybės tarnautojo
 pareigos. Šis asmuo priimamas į šias pareigas, jeigu jis atitinka bendruosius
 reikalavimus, keliamus į valstybės tarnautojo pareigas priimamam asmeniui, ir
-jam siūlomos pareigybės aprašyme nustatytus specialiuosius reikalavimus
-valstybės ar savivaldybės institucijoje ar įstaigoje, kurioje siūlomos
-pareigos, Vyriausybės nustatyta tvarka patikrinus jo gebėjimus atlikti
-pareigybės aprašyme nustatytas funkcijas. Šie asmenys nėra tikrinami dėl
-atitikimo šio Įstatymo 9 straipsnio 1 dalies 5 punkte nustatytiems
-reikalavimams.
+jam siūlomos pareigybės aprašyme nustatytus specialiuosius reikalavimus valstybės
+ar savivaldybės institucijoje ar įstaigoje, kurioje siūlomos pareigos,
+Vyriausybės nustatyta tvarka patikrinus jo gebėjimus atlikti pareigybės
+aprašyme nustatytas funkcijas. Šie asmenys nėra tikrinami dėl atitikimo šio
+Įstatymo 9 straipsnio 1 dalies 5 punkte nustatytiems reikalavimams.
 3. Buvusiam
 įstaigos vadovui (išskyrus įstaigos vadovą, priimtą į pareigas politinio
 (asmeninio) pasitikėjimo pagrindu, taip pat įstaigos vadovą, kuriam suėjo 65
 metai), atleistam iš pareigų pagal šio Įstatymo 44 straipsnio 1 dalies 5
 punktą, dėl pareigybės panaikinimo ar sudarius šalių susitarimą dėl valstybės
 tarnautojo atleidimo (kai mokama kompensacija šio Įstatymo 41 straipsnio 6
-dalies 2 punkte nustatytu būdu), 6 mėnesius nuo atleidimo iš pareigų dienos Vyriausybės
-nustatyta tvarka siūlomos tos pačios ar žemesnės kategorijos įstaigos vadovo
-(išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio)
-pasitikėjimo pagrindu ar įstatymo nustatytai kadencijai) pareigos, jeigu asmuo
-atitinka bendruosius reikalavimus, keliamus į valstybės tarnautojo pareigas
-priimamam asmeniui, ir jam siūlomos pareigybės aprašyme nustatytus
+dalies 2 punkte nustatytu būdu), 6 mėnesius nuo atleidimo iš pareigų dienos
+Vyriausybės nustatyta tvarka siūlomos tos pačios ar žemesnės kategorijos
+įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į pareigas politinio
+(asmeninio) pasitikėjimo pagrindu ar įstatymo nustatytai kadencijai) pareigos,
+jeigu asmuo atitinka bendruosius reikalavimus, keliamus į valstybės tarnautojo
+pareigas priimamam asmeniui, ir jam siūlomos pareigybės aprašyme nustatytus
 specialiuosius reikalavimus. Asmuo į įstaigos vadovo pareigas priimamas
 Vyriausybės nustatyta tvarka patikrinus jo gebėjimus atlikti pareigybės
 aprašyme nustatytas funkcijas. Jeigu nėra galimybės šioje dalyje nurodytu
@@ -2645,8 +2644,8 @@ keliamus į valstybės tarnautojo pareigas priimamam asmeniui, ir jam siūlomos
 pareigybės aprašyme nustatytus specialiuosius reikalavimus valstybės ar
 savivaldybės institucijoje ar įstaigoje, kurioje siūlomos pareigos, Vyriausybės
 nustatyta tvarka patikrinus jo gebėjimus atlikti pareigybės aprašyme nustatytas
-funkcijas. Šis asmuo nėra tikrinamas dėl atitikimo šio Įstatymo 9
-straipsnio 1 dalies 5 punkte nustatytiems reikalavimams.
+funkcijas. Šis asmuo nėra tikrinamas dėl atitikimo šio Įstatymo 9 straipsnio
+1 dalies 5 punkte nustatytiems reikalavimams.
 4. Žuvęs atlikdamas tarnybines pareigas arba miręs dėl
 priežasčių, susijusių su tarnybinių pareigų atlikimu, valstybės tarnautojas
 laidojamas valstybės lėšomis. Valstybės tarnautojas pripažįstamas žuvusiu
@@ -2688,11 +2687,11 @@ valstybėje, kurioje vyksta ginkluotas konfliktas, ar dėl užsienio valstybėje
 jo gauto vidutinio darbo užmokesčio dydžio kompensacija. Valstybės tarnautojui, kuris buvo
 sužalotas atlikdamas tarnybines pareigas arba susirgo sunkia liga dėl
 priežasčių, susijusių su tarnybinių pareigų atlikimu užsienio valstybėje,
-kurioje vyksta ginkluotas konfliktas, ar dėl užsienio valstybėje įvykdyto teroro
-akto, atsižvelgiant į jo sveikatos sutrikimo laipsnį Vyriausybės nustatyta
-tvarka išmokama vienkartinė nuo 30 iki 50 mėnesių jo vidutinio darbo užmokesčio
-dydžio kompensacija. Visais
-atvejais bendra valstybės tarnautojui žuvus atliekant tarnybines pareigas arba mirus dėl
+kurioje vyksta ginkluotas konfliktas, ar dėl užsienio valstybėje įvykdyto
+teroro akto, atsižvelgiant į jo sveikatos sutrikimo laipsnį Vyriausybės
+nustatyta tvarka išmokama vienkartinė nuo 30 iki 50 mėnesių jo vidutinio darbo
+užmokesčio dydžio kompensacija. Visais atvejais bendra valstybės
+tarnautojui žuvus atliekant tarnybines pareigas arba mirus dėl
 priežasčių, susijusių su tarnybinių pareigų atlikimu, išmokamos
 kompensacijos suma negali viršyti 350 000 litų. Kompensacija gali būti
 išmokama dalimis, bet ne ilgiau kaip per 3 metus. Išmokėjusi
@@ -2723,8 +2722,8 @@ funkcijas atliekančias institucijas;
 tarnautojai išvykę karo prievolę administruojančios krašto apsaugos sistemos
 institucijos nurodymu;
 5) kai valstybės
-tarnautojas atlieka privalomąją karo tarnybą arba alternatyviąją krašto apsaugos
-tarnybą, jam garantuojamos tik einamos pareigos;
+tarnautojas atlieka privalomąją karo tarnybą arba alternatyviąją krašto
+apsaugos tarnybą, jam garantuojamos tik einamos pareigos;
 6) artimųjų
 giminaičių (tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų
 (įseserių), senelių, vaikaičių), sutuoktinio, jo tėvų (įtėvių), vaikų
@@ -2892,9 +2891,9 @@ tarnybos tvarkymo funkcijas atliekančios įstaigos pateiktos informacijos apie
 asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį
 nusižengimą ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems
 turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, iš kitų duomenų
-valstybės tarnautoją į pareigas priėmęs asmuo padaro išvadą, kad valstybės
-tarnautojas neatitinka nepriekaištingos reputacijos reikalavimų ir dėl to
-negali toliau eiti valstybės tarnautojo pareigų;
+valstybės tarnautoją į pareigas priėmęs asmuo padaro išvadą, kad valstybės tarnautojas
+neatitinka nepriekaištingos reputacijos reikalavimų ir dėl to negali toliau
+eiti valstybės tarnautojo pareigų;
 20) valstybės
 tarnautoją į pareigas priėmęs asmuo nevykdo šio Įstatymo 31
 straipsnio 2 ir 3 dalyse nustatytų pareigų;
@@ -2907,9 +2906,9 @@ pareigų.
 nedarbingumo nedirbantis ilgiau kaip 120 kalendorinių dienų iš eilės arba
 ilgiau kaip 140 dienų per paskutinius 12 mėnesių, jį į pareigas priėmusio
 asmens sprendimu gali būti atleistas iš pareigų. Į šiuos laikotarpius
-neįskaitomas laikas, per kurį valstybės tarnautojas gavo ligos socialinio
-draudimo pašalpą sergantiems šeimos nariams slaugyti bei ligos pašalpą dėl
-užkrečiamųjų ligų protrūkių arba epidemijų nušalintiems nuo darbo. Valstybės tarnautojams, netekusiems
+neįskaitomas laikas, per kurį valstybės tarnautojas gavo ligos
+socialinio draudimo pašalpą sergantiems šeimos nariams slaugyti bei ligos
+pašalpą dėl užkrečiamųjų ligų protrūkių arba epidemijų nušalintiems nuo darbo. Valstybės tarnautojams, netekusiems
 darbingumo dėl sužalojimo darbe arba profesinės ligos, darbo vieta ir pareigos
 paliekamos, kol bus atgautas darbingumas arba nustatytas darbingumo lygis.
 3. Įstaigos vadovas
@@ -2974,8 +2973,8 @@ VALSTYBĖS TARNAUTOJŲ MOKYMAS
 1) įvadinis mokymas – priimtų į karjeros valstybės
 tarnautojo pareigas valstybės tarnautojų profesinių žinių įgijimas ir įgūdžių
 formavimas. Pradėję eiti pareigas karjeros valstybės tarnautojai, kurie prieš
-tai nėra išklausę įvadinio mokymo programų, per metus nuo priėmimo į pareigas
-dienos privalo jas išklausyti;
+tai nėra išklausę įvadinio mokymo programų, per metus nuo priėmimo į pareigas dienos
+privalo jas išklausyti;
 2) kvalifikacijos tobulinimas – tęstinės studijos,
 specialių profesinių žinių plėtimas, valstybės valdymo ir administravimo
 įgūdžių bei gebėjimų tobulinimas paties valstybės tarnautojo arba valstybės ar
@@ -3055,8 +3054,8 @@ VALSTYBĖS TARNYBOS VALDYMAS
 1. Valstybės
 tarnybos bendrąjį valdymą atlieka:
 1) Vyriausybė;
-2) vidaus reikalų
-ministras ir Vidaus reikalų ministerija;
+2) vidaus
+reikalų ministras ir Vidaus reikalų ministerija;
 3) Valstybės
 tarnybos departamentas.
 2. Vyriausybė:
@@ -3125,9 +3124,9 @@ kaip įgyvendinami šis Įstatymas ir su juo susiję teisės aktai, teisės aktu
 nustatytais atvejais ir tvarka atlieka patikrinimus valstybės ar savivaldybių
 institucijose ar įstaigose, taip pat tiria asmenų pranešimus, skundus ir
 prašymus dėl šio Įstatymo ir kitų su juo susijusių teisės aktų įgyvendinimo,
-seka visuomenės informavimo priemonių skelbiamą informaciją valstybės tarnybos ir
-personalo valdymo valstybės tarnyboje ir, jeigu yra pagrįstų duomenų, kad yra
-galimas pažeidimas, ištiria šią informaciją;
+seka visuomenės informavimo priemonių skelbiamą informaciją valstybės tarnybos
+ir personalo valdymo valstybės tarnyboje ir, jeigu yra pagrįstų duomenų, kad
+yra galimas pažeidimas, ištiria šią informaciją;
 2) atlieka su
 valstybės tarnyba ir personalo valdymu valstybės tarnyboje susijusių teisės
 aktų projektų nagrinėjimą, derinimą, tikslinimą ir su jais susijusią tikslinę
@@ -3170,9 +3169,9 @@ juridinius asmenis, siekiančius mokyti valstybės tarnautojus, tvirtina ir regi
 programas, atlieka jų įgyvendinimo kokybės priežiūrą;
 10) analizuoja
 valstybės tarnautojų mokymo ir karjeros poreikius ir teikia valstybės ir
-savivaldybių institucijoms ir įstaigoms pasiūlymus dėl įgyvendinimo, imasi
-priemonių pritraukti gabius asmenis į valstybės tarnybą ir skatinti jų
-veiksmingą panaudojimą valstybės tarnyboje;
+savivaldybių institucijoms ir įstaigoms pasiūlymus dėl įgyvendinimo, imasi priemonių
+pritraukti gabius asmenis į valstybės tarnybą ir skatinti jų veiksmingą
+panaudojimą valstybės tarnyboje;
 11) vykdo
 valstybės tarnybos valdymo gerosios patirties sklaidą;
 12) teikia
@@ -3249,8 +3248,8 @@ Straipsnio pakeitimai:
 [Nr. XI-2041](../../pakeitimai/2012/XI-2041.md), 2012-06-05, Žin., 2012, Nr. 69-3523 (2012-06-21)
 [Nr. XII-27](../../pakeitimai/2012/XII-27.md), 2012-12-04, Žin., 2012, Nr. 143-7378 (2012-12-11)
 
-50(1) straipsnis. Valstybės tarnybos valdymo informacinė sistema
-
+50(1) straipsnis. Valstybės tarnybos valdymo informacinė
+sistema
 1. Valstybės
 tarnybos valdymo informacinė sistema skirta valstybės tarnybos, valstybės ir savivaldybių institucijų
 ir įstaigų personalo valdymo sprendimams priimti, kitoms šiame Įstatyme ir su
@@ -3390,8 +3389,7 @@ Pareiginių
 
 Priedo
 pakeitimai:
-[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-tarnybos-istatymas-viii-1316.md), 2006-07-19,
-Žin., 2006, Nr. 87-3400 (2006-08-08)
+[Nr. X-789](../../pakeitimai/2006/X-789--valstybes-tarnybos-istatymas-viii-1316.md), 2006-07-19, Žin., 2006, Nr. 87-3400 (2006-08-08)
 [Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
 [Nr. X-1349](../../pakeitimai/2007/X-1349.md), 2007-12-04, Žin., 2007, Nr. 135-5453 (2007-12-21)
 [Nr. XI-227](../../pakeitimai/2009/XI-227.md), 2009-04-23, Žin., 2009, Nr. 49-1937 (2009-04-30)
@@ -3707,8 +3705,8 @@ vertikalusis
 −
 
 vertikalusis
-  vadovavimas, kai valstybės institucija ar įstaiga vadovauja 1 pakopos
-  pavaldžių subjektų sistemai,
+  vadovavimas, kai valstybės institucija ar įstaiga vadovauja 1 pakopos pavaldžių
+  subjektų sistemai,
 arba
 funkcinis
   vadovavimas vienoje valdymo srityje
@@ -3749,8 +3747,8 @@ valstybės
 
 4.
 
-Valstybės ir savivaldybių institucijų ir
-  įstaigų surinktų balų santykis su valstybės ir savivaldybių institucijų ir
+Valstybės ir savivaldybių institucijų
+  ir įstaigų surinktų balų santykis su valstybės ir savivaldybių institucijų ir
   įstaigų grupe
 
 I grupė, jeigu įstaiga įvertinta 100
@@ -3854,34 +3852,31 @@ institucijos ar įstaigos valdymo srityje esančių įstaigų visuma.
 papildytas 2 priedu:
 [Nr. X-1349](../../pakeitimai/2007/X-1349.md), 2007-12-04, Žin., 2007, Nr. 135-5453 (2007-12-21)
 
-Lietuvos Respublikos
-valstybės tarnybos įstatymo
-3 priedas
+Redakcija nuo 2014-01-01:
+                                                                                    Lietuvos
+Respublikos
+                                                                                    valstybės
+tarnybos įstatymo
+                                                                                    3
+priedas
 
 VALSTYBĖS
-TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ
-SĄRAŠAS
-
-I. 2010–2013 METŲ
-VALSTYBĖS TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
+TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
 
 Eil. Nr.
 
-Valstybės
-   tarnautojų pareigybių pavadinimai
+Valstybės tarnautojų
+   pareigybių pavadinimai
 
-Pareigybės
-   lygis ir kategorija pagal valstybės ir savivaldybių institucijų ir įstaigų
-   grupes
+Pareigybės lygis ir kategorija
+   pagal valstybės ir savivaldybių institucijų ir įstaigų grupes
 
-politinio
-   (asmeninio) pasitikėjimo
+politinio (asmeninio)
+   pasitikėjimo
 
-įstaigų
-   vadovų ir karjeros
+įstaigų vadovų ir karjeros
 
-statutinių,
-   reglamentuojamų:
+statutinių, reglamentuojamų:
 
 I
 
@@ -3893,11 +3888,9 @@ IV
 
 V
 
-Diplomatinės
-   tarnybos įstatymo
+Diplomatinės tarnybos įstatymo
 
-įstatymu
-   patvirtintų statutų
+įstatymu patvirtintų statutų
 
 1.
 
@@ -3931,10 +3924,11 @@ vadas
 A
   19–20
 
-A 18–19
-
 A
-  17–18
+  18–19
+
+ A
+17–18
 
 A 14–17
 
@@ -3963,9 +3957,10 @@ direktoriaus
   pavaduotojas (taikoma įstaigos vadovo pavaduotojui),
   Vyriausybės atstovas Europos Žmogaus Teisių Teisme,
   teismo kancleris,
-  prokuratūros kancleris
+  prokuratūros kancleris, ministerijos gynybos politikos direktorius
 
-ambasadorius
+ambasadorius,
+  politikos direktorius
 
 direktoriaus
   pavaduotojas,
@@ -4015,13 +4010,19 @@ departamento
 generalinis
   konsulas
 
-valdybos viršininkas,
-eskadrilės vadas,
-dalinio vadas,
+valdybos
+  viršininkas,
+eskadrilės
+  vadas,
+dalinio
+  vadas,
 patarėjas,
-generalinio direktoriaus patarėjas,
-departamento viršininkas,
-štabo viršininko pavaduotojas
+generalinio
+  direktoriaus patarėjas,
+departamento
+  viršininkas,
+štabo
+  viršininko pavaduotojas
 
 A
   17–18
@@ -4048,8 +4049,8 @@ departamento
   komisijos ar tarybos sekretoriato vadovas, Seimo
   posėdžių sekretoriato vedėjas,
 skyriaus vedėjas (taikoma
-  struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje), Seimo
-  kanceliarijos biuro vedėjas,
+  struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje), biuro
+  vedėjas (Seimo kanceliarijoje),
   vyresnysis patarėjas,
   Seimo nuolatinis atstovas Europos Sąjungoje, gynybos patarėjo
   pavaduotojas,
@@ -4060,7 +4061,7 @@ ministras
 departamento
   direktoriaus pavaduotojas,
 skyriaus
-  vedėjas (taikoma struktūriniam padaliniui, nesančiam kitame struktūriniame
+  vedėjas (taikoma struktūriniam padaliniui, nesančiam kitame struktūrinia-me
   padalinyje)
 
 departamento
@@ -4075,11 +4076,11 @@ dalinio
   struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje),
 komisariato
   viršininkas (taikoma ne įstaigos vadovui),
-biuro viršininkas (taikoma struktūriniam padaliniui,
-  nesančiam kitame struktūriniame padalinyje),
-posto viršininkas,
-Valstybės saugumo departamento
-patarėjas
+biuro
+  viršininkas (taikoma struktūriniam padaliniui, nesančiam kitame
+  struktūriniame padalinyje),
+posto
+  viršininkas
 
 A 15–17
 
@@ -4108,12 +4109,12 @@ skyriaus
   skyriaus vedėjo pavaduotojas (taikoma struktūriniam padaliniui, nesančiam
   kitame struktūriniame padalinyje), Seimo nuolatinio atstovo Europos Sąjungoje
   pavaduotojas,
-   patarėjas,
-  seniūnas (savivaldybėje), teismo pirmininko padėjėjas,
+  patarėjas,
+  seniūnas (savivaldybė-je), teismo pirmininko padėjėjas,
   teisėjo padėjėjas,
   vyriausiojo prokuroro padėjėjas
 
- patarėjas,
+patarėjas,
 
   departamento patarėjas,
 skyriaus
@@ -4158,25 +4159,22 @@ A 13–16
 A
   12–15
 
-A
-  11–14
+A 11–14
 
 A
-  9–13
+9–13
 
 A
-  8–12
+ 8–12
 
 8.
 
 seniūnas
   (savivaldybėje)
 
-B
-  9–13
+B  9–13
 
-B
-  8–12
+B 8 –12
 
 9.
 
@@ -4192,7 +4190,7 @@ poskyrio
   (taikoma struktūriniam padaliniui, esančiam kitame struktūriniame
   padalinyje),
   specialusis atašė,
-  seniūno pavaduotojas (savivaldybėje),
+  seniūno pavaduotojas (savivaldybė-je),
 vyriausiasis valstybinis auditorius,
 teismo
   konsultantas
@@ -4236,19 +4234,18 @@ vyriausiasis
   lakūnas
 
 A
-  11–15
+11–15
+
+A 10–
+  14
 
 A
-  10–14
+ 9–  13
+
+A 7–12
 
 A
-  9–13
-
-A
-  7–12
-
-A
-  6–11
+ 6–11
 
 10.
 
@@ -4272,28 +4269,25 @@ nuovados
   viršininkas,
 kuopos
   vado pavaduotojas,
-  poskyrio viršininko pavaduotojas,
-  vyriausiasis specialistas,
+  poskyrio viršininko pavaduotojas, vyriausiasis specialistas,
 vyriausiasis
   inspektorius,
 vyriausiasis
-  budėtojas,
-  vyresnysis lakūnas
+  budėtojas, vyresnysis lakūnas
 
 A
   10–14
 
-A
-  9–13
+A 9–13
 
 A
-  8–12
+8–
+12
 
 A
-  6–11
+6 –11
 
-A
-  5–10
+A 6–10
 
 11.
 
@@ -4308,13 +4302,11 @@ B 10–14
 B 9–13
 
 B
-  8–12
+ 8–12
 
-B
-  6–11
+B 6–11
 
-B
-  5–10
+B 6–10
 
 12.
 
@@ -4324,30 +4316,36 @@ būrio
   viršininkas
 
 B
-  9–13
+ 9–13
+
+B 8–12
 
 B
-  8–12
+7–
+11
 
-B
-  7–11
+B  6
+  –10
 
-B
-  5–10
-
-B
-  4–9
+B 5–9
 
 13.
-Respublikos Prezidento patarėjo padėjėjas,
-Respublikos Prezidento atstovo spaudai padėjėjas,
-Seimo frakcijos referentas,
-ministro padėjėjas,
-Seimo nario padėjėjas-sekretorius
+
+Seimo
+  frakcijos referentas, Seimo nario padėjėjas- sekretorius
+
+A
+12
+
+14.
+
+Respublikos
+  Prezidento patarėjo padėjėjas, Respublikos Prezidento atstovo spaudai
+  padėjėjas, ministro padėjėjas
 
 vyresnysis
   specialistas,
-  kanceliarijos padėjėjas,
+  padėjėjas (Seimo kanceliarijoje),
   valstybinis auditorius
 
 trečiasis
@@ -4363,51 +4361,49 @@ vyresnysis
   vyresnysis tyrėjas
 
 A
-  8–12
+8–
+12
 
-A
-  7–11
+A 7–11
 
-A
-  6–10
+A 7–10
 
-A
-  5–9
+A 6–9
 
-A
-  4–8
+A 5–8
 
-14.
+15.
 
 Seimo
-  nario padėjėjas-sekretorius,
-  mero padėjėjas
+  nario padėjėjas-sekretorius
 
-vyresnysis specialistas,
-  prokuroro padėjėjas
+B
+11
 
-būrio vadas,
+16.
+
+Mero
+padėjėjas
+
+vyresnysis
+  specialistas, prokuroro padėjėjas
+
+būrio
+  vadas,
 vyresnysis
   specialistas,
 vyresnysis
   inspektorius
 
-B
-  6–11
+B 7–10
 
-B
-  5–10
+B 6–9
 
-B
-  5–9
+B 5–8
 
-B
-  4–8
+B 4–8
 
-B
-  3–8
-
-15.
+17.
 
 specialistas,
 
@@ -4418,25 +4414,21 @@ specialistas,
 atašė
 
 specialistas,
+
 inspektorius,
   tyrėjas
 
-A
-  5–10
+A 6–10
 
-A
-  4–9
+A 5–9
 
-A
-  4–8
+A 5–8
 
-A
-  3–7
+A 4–7
 
-A
-  3–7
+A 4–7
 
-16.
+18.
 
 specialistas
 
@@ -4444,6 +4436,7 @@ specialistas,
 inspektorius,
 tyrėjas,
 būrininkas,
+
   pamainos vadas,
 sargybos
   viršininkas,
@@ -4453,22 +4446,17 @@ vyresnysis
 vyresnysis
   instruktorius
 
-B
-  4–9
+B 5–9
 
-B
-  3–8
+B 4–8
 
-B
-  2–7
+B 3–7
 
-B
-  2–6
+B 3–6
 
-B
-  2–6
+B 3–6
 
-17.
+19.
 
 teismo
   posėdžių sekretorius
@@ -4482,22 +4470,17 @@ punkto
   pamainos viršininkas,
 instruktorius
 
-B
-  3–8
+B 4–8
 
-B
-  3–7
+B 4–7
 
-B
-  2–7
+B 3–7
 
-B
-  2–5
+B 3–5
 
-B
-  2–5
+B 2–5
 
-18.
+20.
 
 jaunesnysis
   specialistas,
@@ -4524,22 +4507,17 @@ vyriausiasis
 vyriausiasis
   ugniagesys gelbėtojas
 
-C
-  2–7
+C 3–7
 
-C
-  2–6
+C 3–6
 
-C
-  2–5
+C 3–5
 
-C
-  2–5
+C 2–5
 
-C
-  2–4
+C 2–4
 
-19.
+21.
 
 priešgaisrinio
   posto viršininkas,
@@ -4555,22 +4533,17 @@ vyresnysis
 vyresnysis
   ugniagesys gelbėtojas
 
-C
-  2–6
+C 3–6
 
-C
-  2–5
+C 3–5
 
-C
-  2–4
+C 2–4
 
-C
-  2–4
+C 2–4
 
-C
-  2–3
+C 2–3
 
-20.
+22.
 
 kovotojas,
   pasienietis,
@@ -4581,44 +4554,41 @@ kovotojas,
 šaulys,
   ugniagesys gelbėtojas
 
-C
-  1–5
+C 2–5
 
-C
-  1–4
+C 2–4
 
-C
-  1–4
+C 1–4
 
-C
-  1–4
+C 1–4
 
-C
-  1–3
+C 1–3
 
-2014 metų valstybės tarnautojų suvienodintų
-pareigybių sąrašas įsigalioja 2014 m. sausio 1 d.
+Redakcija
+nuo 2015-01-01:
+Lietuvos
+Respublikos
+valstybės
+tarnybos įstatymo
+3 priedas
 
-II.
-2014 METŲ VALSTYBĖS TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
+VALSTYBĖS
+TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
 
- Eil. Nr.
+Eil. Nr.
 
-Valstybės
-   tarnautojų pareigybių pavadinimai
+Valstybės tarnautojų
+   pareigybių pavadinimai
 
-Pareigybės
-   lygis ir kategorija pagal valstybės ir savivaldybių institucijų ir įstaigų
-   grupes
+Pareigybės lygis ir kategorija
+   pagal valstybės ir savivaldybių institucijų ir įstaigų grupes
 
-politinio
-   (asmeninio) pasitikėjimo
+politinio (asmeninio)
+   pasitikėjimo
 
-įstaigų
-   vadovų ir karjeros
+įstaigų vadovų ir karjeros
 
-statutinių,
-   reglamentuojamų:
+statutinių, reglamentuojamų:
 
 I
 
@@ -4630,11 +4600,9 @@ IV
 
 V
 
-Diplomatinės
-   tarnybos įstatymo
+Diplomatinės tarnybos įstatymo
 
-įstatymu
-   patvirtintų statutų
+įstatymu patvirtintų statutų
 
 1.
 
@@ -4647,32 +4615,40 @@ A 20
 
 2.
 
-Respublikos Prezidento vyriausiasis
-  patarėjas,
+Respublikos
+  Prezidento vyriausiasis patarėjas,
 viceministras,
   savivaldybės administracijos direktorius,
-Vyriausybės kancleris
+Vyriausybės
+kancleris
 
-direktorius (taikoma įstaigos
-  vadovui),
+direktorius
+  (taikoma įstaigos vadovui),
   ministerijos kancleris
 
-ministerijos kancleris
+ministerijos
+  kancleris
 
 direktorius,
 viršininkas,
 vadas
-(taikoma įstaigos vadovui)
+(taikoma
+  įstaigos vadovui)
 
-A 19–20
+A
+  19–20
 
-A 18–19
+A
+  18–19
 
-A 17–18
+A
+  17–18
 
-A 15–17
+A
+  15–17
 
-A 14–16
+A
+  14–16
 
 3.
 
@@ -4683,39 +4659,48 @@ A 19
 
 4.
 
-Respublikos Prezidento atstovas
-  ypatingiems pavedimams,
+Respublikos
+  Prezidento atstovas ypatingiems pavedimams,
   Respublikos Prezidento patarėjas,
   Seimo Pirmininko sekretoriato vadovas,
   Seimo Pirmininko vyresnysis patarėjas,
   Ministro Pirmininko sekretoriato vadovas,
   Ministro Pirmininko patarėjas,
   savivaldybės administracijos direktoriaus pavaduotojas, Vyriausybės
-kanclerio pirmasis pavaduotojas
+kanclerio
+  pirmasis pavaduotojas
 
 direktoriaus
-  pavaduotojas (taikoma įstaigos vadovo pavaduotojui),
+  pavaduotojas (taikoma įstaigos vadovo pavaduoto-jui),
   Vyriausybės atstovas Europos Žmogaus Teisių Teisme,
   teismo kancleris,
-  prokuratūros kancleris
+  prokuratūros kancleris, ministerijos gynybos politikos direktorius
 
-ambasadorius
+ambasadorius,
+  politikos direktorius
 
-direktoriaus pavaduotojas,
-viršininko pavaduotojas,
-vado pavaduotojas (taikoma įstaigos
-  vadovo pavaduotojui),
+direktoriaus
+  pavaduotojas,
+viršininko
+  pavaduotojas,
+vado
+  pavaduotojas (taikoma įstaigos vadovo pavaduotojui),
   štabo viršininkas, direktorato direktorius
 
-AA 18–19
+A
+  18–19
 
-AA 17–18
+A
+  17–18
 
-AA 16–17
+A
+  16–17
 
-AA 14–16
+A
+  14–16
 
-AA 13–15
+A
+  13–15
 
 5.
 
@@ -4781,8 +4766,8 @@ departamento
   komisijos ar tarybos sekretoriato vadovas, Seimo
   posėdžių sekretoriato vedėjas,
 skyriaus vedėjas (taikoma
-  struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje), Seimo
-  kanceliarijos biuro vedėjas,
+  struktūriniam padaliniui, nesančiam kitame struktūrinia-me padalinyje), biuro
+  vedėjas (Seimo kanceliarijo-je),
   vyresnysis patarėjas,
   Seimo nuolatinis atstovas Europos Sąjungoje, gynybos patarėjo
   pavaduotojas,
@@ -4793,7 +4778,7 @@ ministras
 departamento
   direktoriaus pavaduotojas,
 skyriaus
-  vedėjas (taikoma struktūriniam padaliniui, nesančiam kitame struktūriniame
+  vedėjas (taikoma struktūriniam padaliniui, nesančiam kitame struktūrinia-me
   padalinyje)
 
 departamento
@@ -4808,9 +4793,11 @@ dalinio
   struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje),
 komisariato
   viršininkas (taikoma ne įstaigos vadovui),
-biuro viršininkas (taikoma struktūriniam padaliniui,
-  nesančiam kitame struktūriniame padalinyje),
-posto viršininkas
+biuro
+  viršininkas (taikoma struktūriniam padaliniui, nesančiam kitame
+  struktūriniame padalinyje),
+posto
+  viršininkas
 
 A 15–17
 
@@ -4819,8 +4806,7 @@ A 14–16
 A
   13–15
 
-A
-  12–14
+A 12–14
 
 A
   11–13
@@ -4834,25 +4820,25 @@ Respublikos
   savivaldybės tarybos sekretorius
 
 skyriaus
-  vedėjas (taikoma struktūriniam padaliniui, esančiam kitame struktūriniame
+  vedėjas (taikoma struktūriniam padaliniui, esančiam kitame struktūrinia-me
   padalinyje),
   skyriaus vedėjo pavaduotojas (taikoma struktūriniam padaliniui, nesančiam
-  kitame struktūriniame padalinyje), Seimo nuolatinio atstovo Europos Sąjungoje
-  pavaduotojas,
-   patarėjas,
-  seniūnas (savivaldybėje), teismo pirmininko padėjėjas,
+  kitame struktūrinia-me padalinyje), Seimo nuolatinio atstovo Europos
+  Sąjungoje pavaduotojas,
+  patarėjas,
+  seniūnas (savivaldybė-je), teismo pirmininko padėjėjas,
   teisėjo padėjėjas,
   vyriausiojo prokuroro padėjėjas
 
- patarėjas,
+patarėjas,
 
   departamento patarėjas,
 skyriaus
-  vedėjas (taikoma struktūriniam padaliniui, esančiam kitame struktūriniame
+  vedėjas (taikoma struktūriniam padaliniui, esančiam kitame struktūrinia-me
   padalinyje),
 skyriaus
   vedėjo pavaduotojas (taikoma struktūriniam padaliniui, nesančiam kitame
-  struktūriniame padalinyje)
+  struktūrinia-me padalinyje)
 
 skyriaus
   viršininkas (taikoma struktūriniam padaliniui, esančiam kitame struktūriniame
@@ -4893,7 +4879,7 @@ A
 A
   12–14
 
-                A
+            A
   11–13
 
 A
@@ -4902,7 +4888,7 @@ A
 8.
 
 seniūnas
-  (savivaldybėje)
+  (savivaldybė-je)
 
 B
   11–13
@@ -4921,12 +4907,13 @@ Respublikos
 poskyrio
   vedėjas,
   skyriaus vedėjo pavaduotojas
-  (taikoma struktūriniam padaliniui, esančiam kitame struktūriniame
+  (taikoma struktūriniam padaliniui, esančiam kitame struktūrinia-me
   padalinyje),
   specialusis atašė,
-   seniūno pavaduotojas (savivaldybėje),
+   seniūno pavaduotojas (savivaldybė-je),
 vyriausiasis valstybinis auditorius,
-teismo konsultantas
+teismo
+  konsultantas
 
 konsulas,
 
@@ -4934,7 +4921,7 @@ konsulas,
   skyriaus patarėjas,
 skyriaus
   vedėjo pavaduotojas (taikoma struktūriniam padaliniui, esančiam kitame
-  struktūriniame padalinyje)
+  struktūrinia-me padalinyje)
 
 poskyrio
   viršininkas,
@@ -4978,12 +4965,12 @@ A
 A
   10–12
 
-A
-  9–11
+A 9–11
 
 10.
 
-Respublikos Prezidento referentas,
+Respublikos
+  Prezidento referentas,
   Ministro Pirmininko padėjėjas,
   mero padėjėjas
 
@@ -5019,16 +5006,14 @@ A
 A
   10–12
 
-A
-  9–11
+A 9–11
 
-A
-  8–10
+A 8–10
 
 11.
 
 seniūno
-  pavaduotojas (savivaldybėje)
+  pavaduotojas (savivaldybė-je)
 
 direktoriaus
   budintysis padėjėjas
@@ -5042,11 +5027,9 @@ B
 B
   10–12
 
-B
-  9–11
+B 9–11
 
-B
-  8–10
+B 8–10
 
 12.
 
@@ -5061,32 +5044,30 @@ B
 B
   10–12
 
-B
-  9–11
+B 9–11
 
-B
-  8–10
+B 8–10
 
-B
-  7–9
+B 7–9
 
 13.
 Seimo frakcijos referentas,
 Seimo nario padėjėjas-sekretorius
 
-A
-  12
+A 12
 
 14.
 
 Respublikos
-  Prezidento patarėjo padėjėjas,
-  Respublikos Prezidento atstovo spaudai padėjėjas
+  Prezidento patarėjo padėjėjas, Respublikos Prezidento atstovo spaudai
+  padėjėjas,
+ministro
+  padėjėjas
 
 vyresnysis
-  specialistas,
-  kanceliarijos padėjėjas,
-  valstybinis auditorius
+  specialistas, padėjėjas (Seimo kanceliarijo-je),
+valstybinis
+  auditorius
 
 trečiasis
   sekretorius
@@ -5103,57 +5084,45 @@ vyresnysis
 A
   10–12
 
-A
-  9–11
+A 9–11
 
-A
-  8–10
+A 8–10
 
-A
-  7–9
+A 7–9
 
-A
-  6–8
+A 6–8
 
 15.
 Seimo nario padėjėjas-sekretorius
 
-B
-  11
+B 11
 
 16.
 
 Mero
   padėjėjas
 
-vyresnysis
-  specialistas,
+vyresnysis specialistas,
   prokuroro padėjėjas
 
 būrio vadas,
-vyresnysis
-  specialistas,
-vyresnysis
-  inspektorius
+vyresnysis specialistas,
+vyresnysis inspektorius
 
-B
-  8–10
+B 8–10
 
-B
-  7–9
+B 7–9
 
-B
-  6–8
+B 6–8
 
-B
-  6–8
+B 6–8
 
 17.
 
 specialistas,
 
   teismo posėdžių sekretorius,
-  teismo administracijos sekretorius,
+  teismo administraci-jos sekretorius,
   valstybinio auditoriaus padėjėjas
 
 atašė
@@ -5162,20 +5131,15 @@ specialistas,
 inspektorius,
   tyrėjas
 
-A
-  8–10
+A 8–10
 
-A
-  7–9
+A 7–9
 
-A
-  6–8
+A 6–8
 
-A
-  5–7
+A 5–7
 
-A
-  5–7
+A 5–7
 
 18.
 
@@ -5186,28 +5150,20 @@ inspektorius,
 tyrėjas,
 būrininkas,
   pamainos vadas,
-sargybos
-  viršininkas,
+sargybos viršininkas,
   vyresnysis budėtojas,
-vyresnysis
-  dispečeris,
-vyresnysis
-  instruktorius
+vyresnysis dispečeris,
+vyresnysis instruktorius
 
-B
-  7–9
+B 7–9
 
-B
-  6–8
+B 6–8
 
-B
-  5–7
+B 5–7
 
-B
-  4–6
+B 4–6
 
-B
-  4–6
+B 4–6
 
 19.
 
@@ -5223,20 +5179,15 @@ punkto
   pamainos viršininkas,
 instruktorius
 
-B
-  6–8
+B 6–8
 
-B
-  5–7
+B 5–7
 
-B
-  4–7
+B 4–7
 
-B
-  3–5
+B 3–5
 
-B
-  2–5
+B 2–5
 
 20.
 
@@ -5265,20 +5216,15 @@ vyriausiasis
 vyriausiasis
   ugniagesys gelbėtojas
 
-C
-  4–7
+C 4–7
 
-C
-  4–6
+C 4–6
 
-C
-  3–5
+C 3–5
 
-C
-  2–5
+C 2–5
 
-C
-  2–4
+C 2–4
 
 21.
 
@@ -5296,20 +5242,15 @@ vyresnysis
 vyresnysis
   ugniagesys gelbėtojas
 
-C
-  3–6
+C 3–6
 
-C
-  3–5
+C 3–5
 
-C
-  2–4
+C 2–4
 
-C
-  2–4
+C 2–4
 
-C
-  2–3
+C 2–3
 
 22.
 
@@ -5322,44 +5263,39 @@ kovotojas,
 šaulys,
   ugniagesys gelbėtojas
 
-C
-  2–5
+C 2–5
 
-C
-  2–4
+C 2–4
 
-C
-  1–4
+C 1–4
 
-C
-  1–4
+C 1–4
 
-C
-  1–3
+C 1–3
 
-2015 metų valstybės tarnautojų
-suvienodintų pareigybių sąrašas įsigalioja 2015 m. sausio 1 d.
+Redakcija
+nuo 2016-01-01:
+Lietuvos Respublikos
+valstybės
+tarnybos įstatymo
+3 priedas
 
-III.
-NUO 2015 METŲ VALSTYBĖS TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
+VALSTYBĖS
+TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
 
 Eil. Nr.
 
-Valstybės
-   tarnautojų pareigybių pavadinimai
+Valstybės tarnautojų
+   pareigybių pavadinimai
 
-Pareigybės
-   lygis ir kategorija pagal valstybės ir savivaldybių institucijų ir įstaigų
-   grupes
+Pareigybės lygis ir kategorija
+   pagal valstybės ir savivaldybių institucijų ir įstaigų grupes
 
-politinio
-   (asmeninio) pasitikėjimo
+politinio (asmeninio) pasitikėjimo
 
-įstaigų
-   vadovų ir karjeros
+įstaigų vadovų ir karjeros
 
-statutinių,
-   reglamentuojamų:
+statutinių, reglamentuojamų:
 
 I
 
@@ -5371,11 +5307,9 @@ IV
 
 V
 
-Diplomatinės
-   tarnybos įstatymo
+Diplomatinės tarnybos įstatymo
 
-įstatymu
-   patvirtintų statutų
+įstatymu patvirtintų statutų
 
 1.
 
@@ -5404,8 +5338,7 @@ direktorius,
 A
   19–20
 
-A
-  18–19
+A 18–19
 
 A
   17–18
@@ -5425,8 +5358,8 @@ A 19
 
 4.
 
-Respublikos Prezidento atstovas
-  ypatingiems pavedimams,
+Respublikos
+  Prezidento atstovas ypatingiems pavedimams,
   Respublikos Prezidento patarėjas,
   Seimo Pirmininko sekretoriato vadovas,
   Seimo Pirmininko vyresnysis patarėjas,
@@ -5434,33 +5367,43 @@ Respublikos Prezidento atstovas
   Ministro Pirmininko patarėjas,
   savivaldybės administracijos direktoriaus pavaduotojas,
 Vyriausybės
-kanclerio pirmasis pavaduotojas
+kanclerio
+  pirmasis pavaduotojas
 
-direktoriaus pavaduotojas (taikoma
-  įstaigos vadovo pavaduotojui),
-Vyriausybės atstovas Europos Žmogaus
-  Teisių Teisme,
+direktoriaus
+  pavaduotojas (taikoma įstaigos vadovo pavaduotojui),
+Vyriausybės
+  atstovas Europos Žmogaus Teisių Teisme,
   teismo kancleris,
-  prokuratūros kancleris
+  prokuratūros kancleris, ministerijos gynybos politikos direktorius
 
-ambasadorius
+ambasadorius,
+  politikos direktorius
 
-direktoriaus pavaduotojas,
-viršininko pavaduotojas,
-vado pavaduotojas (taikoma įstaigos
-  vadovo pavaduotojui),
+direktoriaus
+  pavaduotojas,
+viršininko
+  pavaduotojas,
+vado
+  pavaduotojas (taikoma įstaigos vadovo pavaduoto-jui),
   štabo viršininkas,
-direktorato direktorius
+direktorato
+  direktorius
 
-AA 18–19
+A
+  18–19
 
-AA 17–18
+A
+  17–18
 
-AA 16–17
+A
+  16–17
 
-AA 15–16
+A
+  15–16
 
-AA 14–15
+A
+  14–15
 
 5.
 
@@ -5524,12 +5467,11 @@ departamento
   direktoriaus pavaduotojas, valdybos direktoriaus pavaduotojas,
   komisijos ar tarybos sekretoriato vadovas, Seimo
   posėdžių sekretoriato vedėjas,
-skyriaus vedėjas (taikoma struktūriniam
-  padaliniui, nesančiam kitame struktūriniame padalinyje), Seimo kanceliarijos
-  biuro vedėjas,
+skyriaus vedėjas (taikoma
+  struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje), biuro
+  vedėjas (Seimo kanceliarijoje),
   vyresnysis patarėjas,
-  Seimo nuolatinis atstovas Europos Sąjungoje, gynybos patarėjo
-  pavaduotojas,
+  Seimo nuolatinis atstovas Europos Sąjungoje, gynybos patarėjo pavaduotojas,
   teismo skyriaus pirmininko patarėjas
 
 ministras
@@ -5549,12 +5491,14 @@ eskadrilės
 dalinio
   vado pavaduotojas, skyriaus viršininkas
 (taikoma
-  struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje),
+  struktūriniam padaliniui, nesančiam kitame struktūrinia-me padalinyje),
 komisariato
   viršininkas (taikoma ne įstaigos vadovui),
-biuro viršininkas (taikoma struktūriniam padaliniui,
-  nesančiam kitame struktūriniame padalinyje),
-posto viršininkas
+biuro
+  viršininkas (taikoma struktūriniam padaliniui, nesančiam kitame struktūrinia-me
+  padalinyje),
+posto
+  viršininkas
 
 A 16–17
 
@@ -5583,7 +5527,7 @@ skyriaus
   skyriaus vedėjo pavaduotojas (taikoma struktūriniam padaliniui, nesančiam
   kitame struktūriniame padalinyje), Seimo nuolatinio atstovo Europos Sąjungoje
   pavaduotojas,
-   patarėjas,
+  patarėjas,
   seniūnas (savivaldybėje), teismo pirmininko padėjėjas,
   teisėjo padėjėjas,
   vyriausiojo prokuroro padėjėjas
@@ -5599,7 +5543,7 @@ skyriaus
   struktūriniame padalinyje)
 
 skyriaus
-  viršininkas (taikoma struktūriniam padaliniui, esančiam kitame struktūriniame
+  viršininkas (taikoma struktūriniam padaliniui, esančiam kitame struktūrinia-me
   padalinyje),
 tarnybos
   viršininkas,
@@ -5619,12 +5563,12 @@ užkardos
   vadas,
 skyriaus
   viršininko pavaduotojas (taikoma struktūriniam padaliniui, nesančiam kitame
-  struktūriniame padalinyje),
+  struktūrinia-me padalinyje),
 komisariato
-  viršininko pavaduotojas (taikoma ne įstaigos vadovo pavaduotojui),
+  viršininko pavaduotojas (taikoma ne įstaigos vadovo pavaduoto-jui),
 biuro
   viršininko pavaduotojas (taikoma struktūriniam padaliniui, nesančiam kitame
-  struktūriniame padalinyje),
+  struktūrinia-me padalinyje),
 posto
   viršininko pavaduotojas
 
@@ -5637,7 +5581,7 @@ A
 A
   13–14
 
-                A
+A
   12–13
 
 A
@@ -5687,8 +5631,8 @@ posto
 kuopos
   vadas,
 skyriaus
-  viršininko pavaduotojas (taikoma struktūriniam padaliniui, esančiam kitame
-  struktūriniame padalinyje),
+  viršininko pavaduotojas (taikoma struktūriniam padaliniui, esančiam kitame struktūrinia-me
+  padalinyje),
 tarnybos
   viršininko pavaduotojas,
 komandos
@@ -5727,7 +5671,8 @@ A
 
 10.
 
-Respublikos Prezidento referentas,
+Respublikos
+  Prezidento referentas,
   Ministro Pirmininko padėjėjas,
   mero padėjėjas
 
@@ -5766,8 +5711,7 @@ A
 A
   10–11
 
-A
-  9–10
+A 9–10
 
 11.
 
@@ -5789,8 +5733,7 @@ B
 B
   10–11
 
-B
-  9–10
+B 9–10
 
 12.
 
@@ -5808,30 +5751,26 @@ B
 B
   10–11
 
-B
-  9–10
+B 9–10
 
-B
-  8–9
+B 8–9
 
 13.
 
 Seimo frakcijos referentas,
 Seimo nario padėjėjas-sekretorius
 
-A
-  12
+A 12
 
 14.
 
 Respublikos
   Prezidento patarėjo padėjėjas,
-  Respublikos Prezidento atstovo spaudai padėjėjas,
-ministro padėjėjas
+  Respublikos Prezidento atstovo spaudai padėjėjas, ministro padėjėjas
 
 vyresnysis
   specialistas,
-  kanceliarijos padėjėjas,
+  padėjėjas (Seimo kanceliarijoje),
   valstybinis auditorius
 
 trečiasis
@@ -5852,47 +5791,32 @@ A
 A
   10–11
 
-A
-  9–10
+A 9–10
 
-A
-  8–9
+A 8–9
 
-A
-  7–8
+A 7–8
 
 15.
 Seimo nario padėjėjas-sekretorius
 
-B
-  11
+B 11
 
 16.
 
 Mero
   padėjėjas
 
-vyresnysis
-  specialistas,
+vyresnysis specialistas,
   prokuroro padėjėjas
 
-būrio vadas,
-vyresnysis
-  specialistas,
-vyresnysis
-  inspektorius
+B 9–10
 
-B
-  9–10
+B 8–9
 
-B
-  8–9
+B 7–8
 
-B
-  7–8
-
-B
-  7–8
+B 7–8
 
 17.
 
@@ -5908,20 +5832,15 @@ specialistas,
 inspektorius,
   tyrėjas
 
-A
-  9–10
+A 9–10
 
-A
-  8–9
+A 8–9
 
-A
-  7–8
+A 7–8
 
-A
-  6–7
+A 6–7
 
-A
-  6–7
+A 6–7
 
 18.
 
@@ -5932,28 +5851,20 @@ inspektorius,
 tyrėjas,
 būrininkas,
   pamainos vadas,
-sargybos
-  viršininkas,
+sargybos viršininkas,
   vyresnysis budėtojas,
-vyresnysis
-  dispečeris,
-vyresnysis
-  instruktorius
+vyresnysis dispečeris,
+vyresnysis instruktorius
 
-B
-  8–9
+B 8–9
 
-B
-  7–8
+B 7–8
 
-B
-  6–7
+B 6–7
 
-B
-  5–6
+B 5–6
 
-B
-  5–6
+B 5–6
 
 19.
 
@@ -5968,20 +5879,15 @@ budėtojas,
 punkto
   pamainos viršininkas, instruktorius
 
-B
-  7–8
+B 7–8
 
-B
-  6–7
+B 6–7
 
-B
-  5–7
+B 5–7
 
-B
-  4–5
+B 4–5
 
-B
-  3–5
+B 3–5
 
 20.
 
@@ -6010,20 +5916,15 @@ vyriausiasis
 vyriausiasis
   ugniagesys gelbėtojas
 
-C
-  6–7
+C 6–7
 
-C
-  5–6
+C 5–6
 
-C
-  3–5
+C 3–5
 
-C
-  3–5
+C 3–5
 
-C
-  2–4
+C 2–4
 
 21.
 
@@ -6040,20 +5941,15 @@ vyresnysis
   šaulys,
 vyresnysis ugniagesys gelbėtojas
 
-C
-  5–6
+C 5–6
 
-C
-  4–5
+C 4–5
 
-C
-  3–4
+C 3–4
 
-C
-  2–4
+C 2–4
 
-C
-  2–3
+C 2–3
 
 22.
 
@@ -6066,17 +5962,13 @@ kovotojas,
 šaulys,
   ugniagesys gelbėtojas
 
-C
-  4–5
+C 4–5
 
-C
-  3–4
+C 3–4
 
-C
-  2–4
+C 2–4
 
-C
-  2–4
+C 2–4
 
  C 1–3
 
@@ -6098,13 +5990,13 @@ papildytas 3 priedu:
 [Nr. XI-1722](../../pakeitimai/2011/XI-1722.md), 2011-11-22, Žin., 2011, Nr. 150-7037 (2011-12-08)
 [Nr. XII-116](../../pakeitimai/2012/XII-116.md), 2012-12-20, Žin., 2012, Nr. 155-7994 (2012-12-31)
 [Nr. XII-155](../../pakeitimai/2013/XII-155.md), 2013-01-17, Žin., 2013, Nr. 11-499 (2013-01-30)
-[Nr. XI-849](../../pakeitimai/2010/XI-849.md), 2010-05-25,
-Žin., 2010, Nr. 67-3346 (2010-06-10)
+[Nr. XI-849](../../pakeitimai/2010/XI-849.md), 2010-05-25, Žin., 2010, Nr. 67-3346 (2010-06-10)
 [Nr. XI-1554](../../pakeitimai/2011/XI-1554.md), 2011-06-28, Žin., 2011, Nr. 91-4329 (2011-07-19)
 [Nr. XI-2297](../../pakeitimai/2012/XI-2297.md), 2012-10-17, Žin., 2012, Nr. 129-6471 (2012-11-08)
 [Nr. XI-2381](../../pakeitimai/2012/XI-2381.md), 2012-11-08, Žin., 2012, Nr. 135-6869 (2012-11-22)
 [Nr. XII-154](../../pakeitimai/2013/XII-154.md), 2013-01-17, Žin., 2013, Nr. 11-498 (2013-01-30)
 [Nr. XII-281](../../pakeitimai/2013/XII-281.md), 2013-05-09, Žin., 2013, Nr. 54-2686 (2013-05-25)
+[Nr. XII-681](../../pakeitimai/2013/XII-681.md), 2013-12-17, Žin., 2013, Nr. 140-7058 (2013-12-30)
 
 Pakeitimai:
 
@@ -6208,7 +6100,8 @@ PRIEDĖLIO PAKEITIMO ĮSTATYMAS
 13.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. IX-797](../../pakeitimai/2002/IX-797.md), 2002-03-21, Žin., 2002, Nr. 33-1249 (2002-03-30)
+[Nr. IX-797](../../pakeitimai/2002/IX-797.md), 2002-03-21,
+Žin., 2002, Nr. 33-1249 (2002-03-30)
 VALSTYBĖS TARNYBOS ĮSTATYMO 69
 STRAIPSNIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šis Įstatymas
@@ -6236,8 +6129,8 @@ VALSTYBĖS TARNYBOS ĮSTATYMO
 PAKEITIMO ĮSTATYMAS
 Nauja įstatymo redakcija
 Šis įstatymas įsigalioja nuo 2002
-m. liepos 1 d., išskyrus šio įstatymo 2, 21, ir 22 straipsnius, kurie
-įsigalioja nuo gegužės 1 d.
+m. liepos 1 d., išskyrus šio įstatymo 2, 21, ir 22 straipsnius, kurie įsigalioja
+nuo gegužės 1 d.
 
 17.
 Lietuvos Respublikos
@@ -6379,8 +6272,10 @@ VALSTYBĖS TARNYBOS ĮSTATYMO 2, 4,
 PAPILDYMO 16(1) IR 31(1) STRAIPSNIAIS ĮSTATYMAS
 Šio
 įstatymo 5 straipsnio 3, 4, 5 ir 6 dalys, 9 straipsnis, 10 straipsnio 1 dalis,
-10 straipsnio 2 ir 3 dalys, kiek tai susiję su įstaigos vadovo statuso atkūrimu,
-10 straipsnio 4 dalis, 11, 12, 14, 17, 20 straipsniai ir 30 straipsnio 2 ir 3 dalys įsigalioja nuo 2006 m. liepos 1 d.
+10 straipsnio 2 ir 3 dalys, kiek tai susiję su įstaigos vadovo statuso
+atkūrimu, 10 straipsnio 4 dalis, 11, 12, 14, 17, 20 straipsniai ir 30
+straipsnio 2 ir 3 dalys
+įsigalioja nuo 2006 m. liepos 1 d.
 
 34.
 Lietuvos
@@ -6439,8 +6334,7 @@ nuo 2010 metų valstybės tarnautojų suvienodintų pareigybių sąrašas įsiga
 pakeitimas:
 Lietuvos Respublikos
 Seimas, Įstatymas
-[Nr. XI-120](../../pakeitimai/2008/XI-120.md), 2008-12-23,
-Žin., 2008, Nr. 149-6040 (2008-12-30)
+[Nr. XI-120](../../pakeitimai/2008/XI-120.md), 2008-12-23, Žin., 2008, Nr. 149-6040 (2008-12-30)
 VALSTYBĖS TARNYBOS
 ĮSTATYMO 7, 8, 24 STRAIPSNIŲ IR PRIEDĖLIO PAKEITIMO IR ĮSTATYMO PAPILDYMO 2, 3
 PRIEDAIS ĮSTATYMO 7, 8 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
@@ -6492,8 +6386,7 @@ STRAIPSNIŲ PAKEITIMO, ĮSTATYMO PAPILDYMO 18(1) STRAIPSNIU IR 3 PRIEDO PAKEITIM
 ĮSTATYMAS
 
 41.
-Lietuvos Respublikos Seimas,
-Įstatymas
+Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-53](../../pakeitimai/2008/XI-53.md), 2008-12-09,
 Žin., 2008, Nr. 143-5688 (2008-12-13)
 VALSTYBĖS TARNYBOS ĮSTATYMO 4,
@@ -6528,9 +6421,9 @@ Respublikos Seimas, Įstatymas
 [Nr. XI-119](../../pakeitimai/2008/XI-119.md), 2008-12-23, Žin., 2008, Nr. 149-6039 (2008-12-30)
 VALSTYBĖS TARNYBOS ĮSTATYMO 3
 PRIEDO PAKEITIMO ĮSTATYMAS
-Šis įstatymas, išskyrus 2010 metų valstybės
-tarnautojų suvienodintų pareigybių sąrašą ir nuo 2011 metų valstybės tarnautojų
-suvienodintų pareigybių sąrašą, įsigalioja 2009 m. sausio 1 d.
+Šis įstatymas, išskyrus 2010 metų
+valstybės tarnautojų suvienodintų pareigybių sąrašą ir nuo 2011 metų valstybės
+tarnautojų suvienodintų pareigybių sąrašą, įsigalioja 2009 m. sausio 1 d.
 2010
 metų valstybės tarnautojų suvienodintų pareigybių sąrašas įsigalioja 2010 m.
 sausio 1 d., o nuo 2011 metų valstybės tarnautojų suvienodintų pareigybių
@@ -6546,8 +6439,8 @@ VALSTYBĖS TARNYBOS
 44.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-186](../../pakeitimai/2009/XI-186.md), 2009-03-10, Žin., 2009, Nr. 29-1140 (2009-03-17)
-VALSTYBĖS TARNYBOS ĮSTATYMO 3 PRIEDO
-PAKEITIMO ĮSTATYMAS
+VALSTYBĖS TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO
+ĮSTATYMAS
 Šio įstatymo 1 straipsnis įsigalioja 2009 m. liepos 1 d.
 Šio įstatymo 2 straipsnis įsigalioja 2010 m. sausio 1 d.
 Šio įstatymo 3 straipsnis įsigalioja 2011 m. sausio 1 d.
@@ -6564,14 +6457,16 @@ TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 2 IR 3 STRAIPSNIŲ PAKEITIMO
 
 Įstatymas Nr. XI-186 neteko galios nuo 2010 m. sausio
 1 d.:
-Lietuvos Respublikos Seimas, Įstatymas
+Lietuvos Respublikos Seimas,
+Įstatymas
 [Nr. XI-514](../../pakeitimai/2009/XI-512.md), 2009-12-02, Žin., 2009, Nr. 147-6557 (2009-12-12)
 VALSTYBĖS TARNYBOS
 ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 
 45.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-227](../../pakeitimai/2009/XI-227.md), 2009-04-23, Žin., 2009, Nr. 49-1937 (2009-04-30)
+[Nr. XI-227](../../pakeitimai/2009/XI-227.md), 2009-04-23,
+Žin., 2009, Nr. 49-1937 (2009-04-30)
 VALSTYBĖS TARNYBOS ĮSTATYMO 1 PRIEDO
 PAKEITIMO ĮSTATYMAS
 Šio įstatymo 1 straipsnis įsigalioja 2009 m. gegužės 1 d.
@@ -6655,9 +6550,9 @@ PAKEITIMO ĮSTATYMAS
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XII-114](../../pakeitimai/2012/XII-114.md), 2012-12-20, Žin., 2012, Nr. 155-7992 (2012-12-31)
-VALSTYBĖS TARNYBOS
-ĮSTATYMO 25 STRAIPSNIO IR 1 PRIEDO PAKEITIMO ĮSTATYMO 4 STRAIPSNIO PAKEITIMO
-ĮSTATYMAS
+VALSTYBĖS
+TARNYBOS ĮSTATYMO 25 STRAIPSNIO IR 1 PRIEDO PAKEITIMO ĮSTATYMO 4 STRAIPSNIO
+PAKEITIMO ĮSTATYMAS
 Įstatymas
 (Nr. XI-363) ir jo pakeitimai neteko galios nuo 2013-10-01:
 Lietuvos Respublikos Seimas, Įstatymas
@@ -6685,52 +6580,81 @@ metų valstybės tarnautojų suvienodintų pareigybių sąrašą turi būti nust
 aukštesnė valstybės tarnautojo pareigybės kategorija, sprendimas dėl aukštesnės
 valstybės tarnautojo pareigybės kategorijos nustatymo turi įsigalioti kartu su
 atitinkamų metų valstybės tarnautojų suvienodintų pareigybių sąrašu.
+Įstatymas neteko galios nuo 2014-01-01.
 Šis įstatymas ir jo
 galiojimas keistas:
-1)
+49.1.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-851](../../pakeitimai/2010/XI-851.md), 2010-05-25, Žin., 2010, Nr. 67-3347 (2010-06-10)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2010 m. liepos 1 d.
-2)
+Įstatymas neteko
+galios nuo 2014-01-01.
+
+49.2.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-979](../../pakeitimai/2010/XI-979.md), 2010-07-02, Žin., 2010, Nr. 86-4530 (2010-07-20)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1, 2 IR 3 STRAIPSNIŲ PAKEITIMO
 ĮSTATYMAS
-3)
+Įstatymas neteko
+galios nuo 2014-01-01.
+
+49.3.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-1555](../../pakeitimai/2011/XI-1554.md), 2011-06-28, Žin., 2011, Nr. 91-4330 (2011-07-19)
+[Nr. XI-1555](../../pakeitimai/2011/XI-1554.md), 2011-06-28,
+Žin., 2011, Nr. 91-4330 (2011-07-19)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šio
 įstatymo 1 straipsnio 1 dalis įsigalioja 2012 m. sausio 1 d.
 Šio įstatymo 1
 straipsnio 2 dalis įsigalioja 2013 m. sausio 1 d.
-4)
+Įstatymas neteko
+galios nuo 2014-01-01.
+
+49.4.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-1722](../../pakeitimai/2011/XI-1722.md), 2011-11-22, Žin., 2011, Nr. 150-7037 (2011-12-08)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1, 2 IR 3 STRAIPSNIŲ PAKEITIMO
 ĮSTATYMAS
-5)
-Lietuvos Respublikos
-Seimas, Įstatymas
+Įstatymas neteko
+galios nuo 2014-01-01.
+
+49.5.
+Lietuvos
+Respublikos Seimas, Įstatymas
 [Nr. XII-116](../../pakeitimai/2012/XII-116.md), 2012-12-20, Žin., 2012, Nr. 155-7994 (2012-12-31)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1, 2 IR 3 STRAIPSNIŲ PAKEITIMO
 ĮSTATYMAS
-6)
+Įstatymas neteko
+galios nuo 2014-01-01.
+
+49.6.
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XII-155](../../pakeitimai/2013/XII-155.md), 2013-01-17, Žin., 2013, Nr. 11-499 (2013-01-30)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Įstatymas neteko
+galios nuo 2014-01-01.
+Įstatymai
+neteko galios nuo 2014-01-01:
+Lietuvos
+Respublikos Seimas, Įstatymas
+[Nr. XII-681](../../pakeitimai/2013/XII-681.md), 2013-12-17, Žin., 2013, Nr. 140-7058 (2013-12-30)
+LIETUVOS
+RESPUBLIKOS VALSTYBĖS TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO IR KAI KURIŲ SU JUO
+SUSIJUSIŲ ĮSTATYMŲ PRIPAŽINIMO NETEKUSIAIS GALIOS ĮSTATYMAS
+Šio
+įstatymo 1 ir 5 straipsniai įsigalioja 2014 m. sausio 1 d.
 
 50.
 Lietuvos Respublikos Seimas, Įstatymas
@@ -6753,8 +6677,8 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-849](../../pakeitimai/2010/XI-849.md), 2010-05-25, Žin., 2010, Nr. 67-3346 (2010-06-10)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 8, 10, 44 STRAIPSNIŲ IR ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMAS
-Šis įstatymas įsigalioja 2010 m.
-liepos 1 d.
+Šis įstatymas įsigalioja 2010 m. liepos
+1 d.
 
 53.
 Lietuvos Respublikos Seimas, Įstatymas
@@ -6777,7 +6701,8 @@ TARNYBOS ĮSTATYMO 4, 9, 18, 29, 44 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO IR
 55.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-1511](../../pakeitimai/2011/XI-1511.md), 2011-06-23, Žin., 2011, Nr. 86-4153 (2011-07-13)
+[Nr. XI-1511](../../pakeitimai/2011/XI-1511.md), 2011-06-23,
+Žin., 2011, Nr. 86-4153 (2011-07-13)
 VALSTYBĖS TARNYBOS ĮSTATYMO 11,
 13 IR 43 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis įstatymas
@@ -6837,11 +6762,12 @@ TARNYBOS ĮSTATYMO 3(1), 4, 9, 11, 13, 14, 15, 16, 16(1), 17, 22, 29, 30, 31(1),
 Šio įstatymo 4 straipsnio 1 dalis, 5
 straipsnio 1 dalis, 12 straipsnis, 16 straipsnis įsigalioja 2012 m. rugpjūčio 1
 d.
-Šio įstatymo 4 straipsnio 3 dalis, 5 straipsnio
-3 dalis, 6 straipsnio 1 dalis, 7 straipsnis, 8 straipsnio 1, 2 ir 3 dalys, 9
-straipsnis, 10 straipsnis, 11 straipsnis, 14 straipsnis, 15 straipsnis, 17
-straipsnis, 18 straipsnio 1 ir 3 dalys, 19 straipsnio 2, 3, 4, 5 ir 6 dalys, 20
-straipsnis, 25 straipsnio 2 dalis įsigalioja 2012 m. rugsėjo 1 d.
+Šio įstatymo 4 straipsnio 3 dalis, 5
+straipsnio 3 dalis, 6 straipsnio 1 dalis, 7 straipsnis, 8 straipsnio 1, 2 ir 3
+dalys, 9 straipsnis, 10 straipsnis, 11 straipsnis, 14 straipsnis, 15
+straipsnis, 17 straipsnis, 18 straipsnio 1 ir 3 dalys, 19 straipsnio 2, 3, 4, 5
+ir 6 dalys, 20 straipsnis, 25 straipsnio 2 dalis įsigalioja 2012 m. rugsėjo 1
+d.
 Šio įstatymo 1 straipsnis, 2 straipsnis,
 3 straipsnio 3 dalis, 13 straipsnis, 19 straipsnio 1 dalis, 24 straipsnio 1 ir
 2 dalys įsigalioja 2012 m. lapkričio 1 d.
@@ -6854,8 +6780,8 @@ Respublikos Seimas, Įstatymas
 [Nr. XII-27](../../pakeitimai/2012/XII-27.md), 2012-12-04, Žin., 2012, Nr. 143-7378 (2012-12-11)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3(1), 4, 9, 11, 13, 14, 15, 16, 16(1), 17, 22, 29, 30, 31(1),
-32, 34, 41, 43, 44, 46, 47, 48, 49, 50, 51 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO
-ĮSTATYMO 3, 23, 27 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
+32, 34, 41, 43, 44, 46, 47, 48, 49, 50, 51 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMO
+3, 23, 27 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 
 62.
 Lietuvos
@@ -6876,7 +6802,8 @@ IR 3 PRIEDO PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 64.
 Lietuvos
 Respublikos Seimas, Įstatymas
-[Nr. XI-2381](../../pakeitimai/2012/XI-2381.md), 2012-11-08, Žin., 2012, Nr. 135-6869 (2012-11-22)
+[Nr. XI-2381](../../pakeitimai/2012/XI-2381.md), 2012-11-08,
+Žin., 2012, Nr. 135-6869 (2012-11-22)
 VALSTYBĖS
 TARNYBOS ĮSTATYMO 3 PRIEDO PAKEITIMO ĮSTATYMAS
 
@@ -6937,6 +6864,25 @@ Lietuvos Respublikos Seimas, Įstatymas
 LIETUVOS RESPUBLIKOS VALSTYBĖS TARNYBOS
 ĮSTATYMO 18 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 
+72.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-681](../../pakeitimai/2013/XII-681.md), 2013-12-17, Žin., 2013, Nr. 140-7058 (2013-12-30)
+LIETUVOS RESPUBLIKOS VALSTYBĖS TARNYBOS
+ĮSTATYMO 3 PRIEDO PAKEITIMO IR KAI KURIŲ SU JUO SUSIJUSIŲ ĮSTATYMŲ PRIPAŽINIMO
+NETEKUSIAIS GALIOS ĮSTATYMAS
+Šio įstatymo 1 ir 5 straipsniai
+įsigalioja 2014 m. sausio 1 d.
+Šio įstatymo 2 straipsnis įsigalioja
+2015 m. sausio 1 d.
+Šio įstatymo 3 straipsnis įsigalioja
+2016 m. sausio 1 d.
+Jeigu pagal šio įstatymo 1, 2 ar 3
+straipsnyje išdėstytą Valstybės tarnautojų suvienodintų pareigybių sąrašą turi
+būti nustatyta aukštesnė valstybės tarnautojo pareigybės kategorija, sprendimas
+dėl aukštesnės valstybės tarnautojo pareigybės kategorijos nustatymo turi
+įsigalioti kartu su atitinkamame šio įstatymo straipsnyje išdėstytu Valstybės
+tarnautojų suvienodintų pareigybių sąrašu.
+
 ***
 Pabaiga ***
 
@@ -6950,8 +6896,8 @@ Konstitucinis Teismas, Nutarimas
 2004-12-13, Žin., 2004, Nr.
 181-6708 (2004-12-18)
 DĖL KAI KURIŲ TEISĖS AKTŲ,
-KURIAIS REGULIUOJAMI VALSTYBĖS TARNYBOS IR SU JA SUSIJĘ SANTYKIAI, ATITIKTIES
-LIETUVOS RESPUBLIKOS KONSTITUCIJAI IR ĮSTATYMAMS
+KURIAIS REGULIUOJAMI VALSTYBĖS TARNYBOS IR SU JA SUSIJĘ SANTYKIAI, ATITIKTIES LIETUVOS
+RESPUBLIKOS KONSTITUCIJAI IR ĮSTATYMAMS
 Šio nutarimo atitaisymas
 skelbtas: Žin., 2011, Nr. 33 (2011-03-19)
 
