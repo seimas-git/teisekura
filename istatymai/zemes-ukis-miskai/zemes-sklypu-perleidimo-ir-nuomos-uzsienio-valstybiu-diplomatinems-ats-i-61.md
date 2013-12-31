@@ -31,7 +31,10 @@ LIETUVOS RESPUBLIKOS ŽEMĖS SKLYPŲ PERLEIDIMO IR NUOMOS UŽSIENIO VALSTYBIŲ D
 
 4 straipsnis. Žemės sklypų perleidimo ir nuomos sąlygos
 
-Valstybinės ir privačios žemės sklypai perleidžiami ir išnuomojami užsienio valstybėms diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurdinti pagal teritorijų detaliojo planavimo dokumentus.
+Valstybinės ir privačios žemės sklypai perleidžiami ir išnuomojami užsienio valstybėms diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurdinti pagal žemės valdos projektus ar teritorijų planavimo dokumentus.
+
+Straipsnio pakeitimai:
+[Nr. XII-422](../../pakeitimai/2014/XII-422.md), 2013-06-27, Žin., 2013, Nr. 76-3839 (2013-07-16), i. k. 1131010ISTA0XII-422
 
 5 straipsnis. Parduodamų žemės sklypų kaina ir nuomos mokestis
 
@@ -63,3 +66,8 @@ Lietuvos Respublikos įstatymo "Dėl žemės sklypų pardavimo ir nuomojimo tvar
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-418](../../pakeitimai/2001/IX-418.md), 2001-07-03, Žin., 2001, Nr. 62-2227 (2001-07-18), i. k. 1011010ISTA00IX-418
 Lietuvos Respublikos žemės sklypų įsigijimo ir nuomos užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms tvarkos bei sąlygų įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-422](../../pakeitimai/2014/XII-422.md), 2013-06-27, Žin., 2013, Nr. 76-3839 (2013-07-16), i. k. 1131010ISTA0XII-422
+Lietuvos Respublikos žemės sklypų perleidimo ir nuomos užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms tvarkos bei sąlygų įstatymo 4 straipsnio pakeitimo įstatymas
