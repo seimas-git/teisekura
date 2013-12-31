@@ -1275,7 +1275,9 @@ TRYLIKTASIS SKIRSNIS
 
 9) nuo 16 iki 18 metų – 3,6;
 
-10) nuo 18 metų – 4,05.
+10) nuo 18 iki 20 metų – 4,05;
+
+11) nuo 20 metų už kiekvienus paskesnius tarnybos metus papildomai – 0,25.
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-121](../../pakeitimai/2012/XI-2289.md), 2012-12-20, Žin., 2012, Nr. 155-7999 (2012-12-31), i. k. 1121010ISTA0XII-121
