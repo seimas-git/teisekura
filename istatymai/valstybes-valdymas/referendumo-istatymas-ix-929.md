@@ -210,7 +210,9 @@ Papildyta straipsniu:
 
 1. Grupės įregistravimo Vyriausiojoje rinkimų komisijoje diena ar Seimo narių grupės siūlymo paskelbti referendumą pateikimo Seimui diena yra laikoma referendumo agitacijos kampanijos pradžia.
 
-2. Įsigaliojus Seimo nutarimui paskelbti referendumą, Vyriausioji rinkimų komisija visuomenės informavimo priemonėse ir interneto tinklapyje skelbia referendumui teikiamo sprendimo tekstą.
+2. Įsigaliojus Seimo nutarimui paskelbti referendumą, Vyriausioji rinkimų komisija visuomenės informavimo priemonėse ir savo interneto svetainėje skelbia referendumui teikiamo sprendimo tekstą.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2336](../../pakeitimai/2012/XI-2336.md), 2012-11-06, Žin., 2012, Nr. 132-6664 (2012-11-15), i. k. 1121010ISTA0XI-2336
 
 3. Šio Įstatymo nuostatos dėl referendumo agitacijos taikomos nuo tos dienos, kurią prasideda referendumo agitacijos kampanija. Referendumo iniciatorių ir jo priešininkų išlaidos referendumo agitacijai ir politinės reklamos išlaidos, turėtos iki referendumo agitacijos kampanijos pradžios, turi būti įstatymų nustatyta tvarka deklaruojamos ir negali viršyti pagal įstatymus nustatyto didžiausio leistino referendumo agitacijos išlaidų dydžio.
 Straipsnio dalies pakeitimai:
@@ -277,7 +279,9 @@ Straipsnio pakeitimai:
 
 2. Apie referendumo komisijos posėdžius visuomenei skelbiama pastate, kuriame yra šios komisijos būstinė, įrengtoje skelbimų lentoje, o referendumo komisijos nariams pranešama asmeniškai ne vėliau kaip likus 24 valandoms iki posėdžio pradžios.
 
-3. Vyriausioji rinkimų komisija interneto tinklapyje papildomai praneša visuomenės informavimo priemonėms apie savo posėdžius, kuriuose sprendžiami klausimai: dėl grupės įregistravimo ir nustatymo, ar grupės pateikti parašai atitinka šio Įstatymo reikalavimus; dėl miestų, rajonų referendumo komisijų sudarymo ir sudėties keitimo; dėl sprendimų burtais; dėl referendumo rezultatų, galutinių referendumo rezultatų nustatymo; taip pat praneša apie posėdžius, kuriuose nagrinėjami ginčai dėl referendumo agitacijos bei šio Įstatymo pažeidimų. Interneto tinklapyje Vyriausioji rinkimų komisija taip pat skelbia referendumo organizavimo ir vykdymo metu savo priimtus sprendimus bei išankstinius balsavimo referendume rezultatus. Išankstiniai balsavimo referendume rezultatai paskelbiami interneto tinklapyje, kai tik yra gauti Vyriausiojoje rinkimų komisijoje.
+3. Vyriausioji rinkimų komisija savo interneto svetainėje papildomai praneša visuomenės informavimo priemonėms apie savo posėdžius, kuriuose sprendžiami klausimai: dėl grupės įregistravimo ir nustatymo, ar grupės pateikti parašai atitinka šio Įstatymo reikalavimus; dėl miestų, rajonų referendumo komisijų sudarymo ir sudėties keitimo; dėl sprendimų burtais; dėl referendumo rezultatų, galutinių referendumo rezultatų nustatymo; taip pat praneša apie posėdžius, kuriuose nagrinėjami ginčai dėl referendumo agitacijos bei šio Įstatymo pažeidimų. Savo interneto svetainėje Vyriausioji rinkimų komisija taip pat skelbia referendumo organizavimo ir vykdymo metu savo priimtus sprendimus bei išankstinius balsavimo referendume rezultatus. Išankstiniai balsavimo referendume rezultatai paskelbiami Vyriausiosios rinkimų komisijos interneto svetainėje, kai tik yra gauti Vyriausiojoje rinkimų komisijoje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2336](../../pakeitimai/2012/XI-2336.md), 2012-11-06, Žin., 2012, Nr. 132-6664 (2012-11-15), i. k. 1121010ISTA0XI-2336
 
 4. Vyriausiosios rinkimų komisijos ir miestų, rajonų referendumo komisijų posėdžiai ir balsavimai, taip pat apylinkių referendumo komisijų veikla balsavimo metu ir skaičiuojant balsus yra vieši. Juos gali stebėti: grupės nariai, jos atstovai ir stebėtojai, partijų atstovai ir stebėtojai, pateikę nustatytos formos pažymėjimus, visuomenės informavimo priemonių atstovai, pateikę tarnybinius ar darbo pažymėjimus.
 
@@ -389,7 +393,9 @@ Straipsnio pakeitimai:
 
 1. Atsižvelgiant į patogumą piliečiui atvykti į balsavimo patalpas ir piliečių skaičių, miestų, rajonų teritorijos dalijamos į rinkimų apylinkes, o šios organizuojant ir vykdant referendumą tampa referendumo apylinkėmis.
 
-2. Miesto, rajono teritorijos suskirstymą, kuris yra pastovus organizuojant ir vykdant referendumus, prireikus į referendumo apylinkes mero teikimu keičia Vyriausioji rinkimų komisija. Patvirtintų referendumo apylinkių sąrašą, jo pakeitimus Vyriausioji rinkimų komisija skelbia „Valstybės žinių“ priede „Informaciniai pranešimai“.
+2. Miesto, rajono teritorijos suskirstymą, kuris yra pastovus organizuojant ir vykdant referendumus, prireikus į referendumo apylinkes mero teikimu keičia Vyriausioji rinkimų komisija. Patvirtintų referendumo apylinkių sąrašą, jo pakeitimus Vyriausioji rinkimų komisija skelbia savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2336](../../pakeitimai/2012/XI-2336.md), 2012-11-06, Žin., 2012, Nr. 132-6664 (2012-11-15), i. k. 1121010ISTA0XI-2336
 
 3. Referendumo apylinkės teritorijoje turi gyventi ne daugiau kaip 5 tūkstančiai rinkimų teisę turinčių piliečių.
 
@@ -1086,7 +1092,9 @@ Straipsnio dalies pakeitimai:
 
 73 straipsnis. Referendumo rezultatų paskelbimas
 
-1. Galutinius referendumo rezultatus ne vėliau kaip per 4 dienas po balsavimo referendume dienos oficialiai „Valstybės žiniose“ skelbia Vyriausioji rinkimų komisija.
+1. Galutinius referendumo rezultatus ne vėliau kaip per 4 dienas po balsavimo referendume dienos oficialiai savo interneto svetainėje skelbia Vyriausioji rinkimų komisija.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2336](../../pakeitimai/2012/XI-2336.md), 2012-11-06, Žin., 2012, Nr. 132-6664 (2012-11-15), i. k. 1121010ISTA0XI-2336
 
 2. Vyriausioji rinkimų komisija ne vėliau kaip kitą dieną po galutinių referendumo rezultatų oficialaus paskelbimo dienos perduoda Respublikos Prezidentui referendumu priimto sprendimo tekstą.
 
@@ -1129,7 +1137,9 @@ Straipsnio dalies pakeitimai:
 
 4. Referendumu priimtas įstatymas dėl Konstitucijos keitimo įsigalioja ne anksčiau kaip po 1 mėnesio nuo jo priėmimo referendume dienos.
 
-5. Referendumu priimtas įstatymas, išskyrus Konstitucijos pataisas, kitas aktas ar sprendimas įsigalioja jų oficialaus paskelbimo „Valstybės žiniose“ dieną, jeigu juose pačiuose nenustatyta vėlesnė įsigaliojimo diena.
+5. Referendumu priimtas įstatymas, išskyrus Konstitucijos pataisas, kitas aktas ar sprendimas įsigalioja kitą dieną po jų oficialaus paskelbimo Teisės aktų registre, jeigu juose pačiuose nenustatyta vėlesnė įsigaliojimo diena.
+Straipsnio dalies pakeitimai:
+[Nr. XI-2336](../../pakeitimai/2012/XI-2336.md), 2012-11-06, Žin., 2012, Nr. 132-6664 (2012-11-15), i. k. 1121010ISTA0XI-2336
 
 781 straipsnis. Terminų skaičiavimas
 
@@ -1178,3 +1188,8 @@ Lietuvos Respublikos referendumo įstatymo 60-1 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2216](../../pakeitimai/2012/XI-2216.md), 2012-09-12, Žin., 2012, Nr. 110-5563 (2012-09-22), i. k. 1121010ISTA0XI-2216
 Lietuvos Respublikos referendumo įstatymo papildymo 15-1 straipsniu įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XI-2336](../../pakeitimai/2012/XI-2336.md), 2012-11-06, Žin., 2012, Nr. 132-6664 (2012-11-15), i. k. 1121010ISTA0XI-2336
+Lietuvos Respublikos referendumo įstatymo 16, 18, 23, 73 ir 78 straipsnių pakeitimo įstatymas
