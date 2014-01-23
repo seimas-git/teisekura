@@ -25,11 +25,14 @@ NUOSTATOS
 straipsnis. Lietuvos bankas
 1.
 Lietuvos Respublikoje centrinis bankas yra Lietuvos bankas, kuris nuosavybės
-teise priklauso Lietuvos valstybei. Lietuvos bankas yra Europos centrinių bankų
-sistemos dalis. Lietuvos banko veiklos reglamentavimas suderintas su šio
-įstatymo priede nurodytais Europos Sąjungos teisės aktais.
-2. Lietuvos bankas turtą valdo,
-naudoja ir juo disponuoja šio įstatymo nustatytu mastu, tvarka ir sąlygomis.
+teise priklauso
+Lietuvos valstybei. Lietuvos bankas yra Europos centrinių bankų sistemos dalis.
+Lietuvos banko veiklos reglamentavimas suderintas su šio įstatymo priede
+nurodytais Europos Sąjungos teisės aktais.
+2. Lietuvos valstybės
+nuosavybę Lietuvos banke išreiškia Lietuvos banko kapitalas. Lietuvos banko
+turtas jam priklauso nuosavybės teise. Lietuvos bankas savo turtą valdo,
+naudoja ir juo disponuoja pagal Europos Sąjungos teisės aktus ir šį įstatymą.
 3. Lietuvos
 banką steigia ir likviduoja Seimas.
 1 straipsnio
@@ -58,6 +61,7 @@ Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
+[Nr. XII-764](../../pakeitimai/2014/XII-764.md), 2014-01-23, paskelbta TAR 2014-01-30, i. k. 2014-00716
 
 2
 straipsnis. Lietuvos banko teisinis statusas
@@ -137,8 +141,9 @@ požymius, išima iš apyvartos banknotus ir monetas, pakeičia juos kitais ir a
 tai paskelbia viešai, organizuoja pinigų gaminimą, gabenimą bei saugojimą,
 nustato susidėvėjusių ir sugadintų pinigų išėmimo iš apyvartos, jų keitimo bei
 naikinimo tvarką, Lietuvos Respublikos banknotų ir monetų atvaizdų naudojimo
-tvarką, sudaro atsarginius banknotų ir monetų fondus, atlieka Lietuvos Respublikos
-pinigų ir Europos Sąjungos bendros valiutos banknotų ir monetų ekspertizę.
+tvarką, sudaro atsarginius banknotų ir monetų fondus, atlieka Lietuvos
+Respublikos pinigų ir Europos Sąjungos bendros valiutos banknotų ir monetų
+ekspertizę.
 1 dalies
 redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
 panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
@@ -266,8 +271,9 @@ investicijų balansus ir finansines sąskaitas;
 nustatyta tvarka, sąlygomis ir terminais gali duoti paskolas, užtikrintas
 įkeičiamu Lietuvos bankui pakankamu turtu, Lietuvos Respublikoje įregistruotoms
 kredito įstaigoms, jei tai neprieštarauja reikalavimams, atsirandantiems dėl
-Lietuvos banko dalyvavimo Europos centrinių bankų sistemoje, ypač reikalavimams,
-atsirandantiems dėl viešosios teisės subjektų vardu atliekamų operacijų;
+Lietuvos banko dalyvavimo Europos centrinių bankų sistemoje, ypač
+reikalavimams, atsirandantiems dėl viešosios teisės subjektų vardu atliekamų
+operacijų;
 6) išleidžia
 monetas, laikydamasis Sutarties dėl Europos Sąjungos veikimo reikalavimų, ir
 vykdo kitą su tuo susijusią veiklą.
@@ -286,8 +292,7 @@ Straipsnio pakeitimai:
 Žin., 2006, Nr. 48-1699 (2006-04-29)
 [Nr. XI-556](../../pakeitimai/2009/XI-556.md), 2009-12-10, Žin., 2009, Nr. 153-6894 (2009-12-28)
 [Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10, Žin., 2009, Nr. 153-6895 (2009-12-28)
-[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17,
-Žin., 2011, Nr. 145-6812 (2011-12-01)
+[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 [Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
 
 9
@@ -470,8 +475,7 @@ Straipsnio pakeitimai:
 Žin., 2006, Nr. 48-1699 (2006-04-29)
 [Nr. XI-1320](../../pakeitimai/2011/XI-1320.md), 2011-04-14, Žin., 2011, Nr. 46-2159 (2011-04-16)
 [Nr. XI-202](../../pakeitimai/2009/X-569--2009-04-04.md), 2009-03-19, Žin., 2009, Nr. 38-1441 (2009-04-04)
-[Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10,
-Žin., 2009, Nr. 153-6895 (2009-12-28)
+[Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10, Žin., 2009, Nr. 153-6895 (2009-12-28)
 [Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14, Žin., 2011, Nr. 46-2158 (2011-04-16)
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 [Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
@@ -523,10 +527,10 @@ nepriimamas, valdybos pirmininkas, valdybos pirmininko pavaduotojai ir valdybos
 nariai laikomi atsistatydinusiais po mėnesio nuo prašymo padavimo dienos.
 5.
 Kai priimamas sprendimas netenkinti prašymo, valdybos pirmininkas, valdybos
-pirmininko pavaduotojai ir valdybos nariai laikomi atsistatydinusiais po mėnesio
-nuo tokio sprendimo priėmimo dienos, jeigu jie per dvi savaites nuo
-sprendimo netenkinti prašymo priėmimo pateikia ankstesnį prašymą patvirtinantį
-prašymą.
+pirmininko pavaduotojai ir valdybos nariai laikomi atsistatydinusiais po
+mėnesio nuo tokio sprendimo priėmimo dienos, jeigu jie per dvi savaites
+nuo sprendimo netenkinti prašymo priėmimo pateikia ankstesnį prašymą
+patvirtinantį prašymą.
 
 14
 straipsnis. Lietuvos banko valdybos posėdžiai
@@ -551,8 +555,8 @@ Straipsnio pakeitimai:
 15
 straipsnis. Lietuvos banko valdybos narių balsavimo teisės apribojimas
 Jei Lietuvos
-banko valdybos posėdyje sprendžiamas klausimas susijęs su valdybos nario
-privačiais interesais, keliančiais viešųjų ir privačių interesų konfliktą, valdybos
+banko valdybos posėdyje sprendžiamas klausimas susijęs su valdybos nario privačiais
+interesais, keliančiais viešųjų ir privačių interesų konfliktą, valdybos
 narys apie tai raštu praneša prieš svarstymą ir neturi teisės dalyvauti
 svarstant ir priimant sprendimą.
 
@@ -617,7 +621,8 @@ mėnesiniams darbo užmokesčiams, skelbiamiems Lietuvos statistikos departament
 15 procentų jo darbo užmokesčio dydžio suma.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
-[Nr. XI-1118](../../pakeitimai/2010/XI-1118.md), 2010-11-12, Žin., 2010, Nr. 139-7102 (2010-11-27)
+[Nr. XI-1118](../../pakeitimai/2010/XI-1118.md), 2010-11-12,
+Žin., 2010, Nr. 139-7102 (2010-11-27)
 [Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14, Žin., 2011, Nr. 46-2158 (2011-04-16)
 *Pastaba: taikoma įstatymo Nr. XI-1319 įsigaliojimo
 dieną ir po to pradedančiam eiti pareigas Lietuvos banko valdybos pirmininkui.
@@ -679,9 +684,9 @@ sudarančią informaciją. Ši pareiga išlieka ir pasibaigus Lietuvos banko
 tarnautojų darbo santykiams su Lietuvos banku ar kitų asmenų bet kokiems
 kitiems ryšiams, susijusiems su Lietuvos banku.
 
-2. Banko
-paslaptis – tai Lietuvos banko veikloje naudojama informacija, kuri pagal savo
-svarbą nesudaro valstybės ir tarnybos paslapties, tačiau kurios neteisėtas
+2. Banko paslaptis
+– tai Lietuvos banko veikloje naudojama informacija, kuri pagal savo svarbą
+nesudaro valstybės ir tarnybos paslapties, tačiau kurios neteisėtas
 atskleidimas arba praradimas gali turėti neigiamų padarinių Lietuvos banko
 funkcionavimui ir jo vykdomai veiklai, pakenkti teisėtiems kitų asmenų
 interesams.
@@ -771,7 +776,7 @@ straipsnis. Lietuvos banko pelnas (nuostolis)
 Lietuvos banko
 finansinių metų pelnas (nuostolis) skaičiuojamas iš pajamų atimant išlaidas.
 
-*23 straipsnis. Lietuvos banko
+23 straipsnis. Lietuvos banko
 nuostolio padengimas ir pelno paskirstymas
 1. Šio įstatymo
 nustatyta tvarka patvirtinus paskutinių pasibaigusių finansinių metų finansinių
@@ -807,10 +812,6 @@ Lietuvos banko pelno (nuostolio) vidurkio.
 4. Paskirstytinojo pelno dalis, likusi po
 paskirstymo pagal šio straipsnio 3 dalies nuostatas, laikoma nepaskirstytuoju pelnu, kuris skirstomas šiame
 straipsnyje nustatyta tvarka paskesniais finansiniais metais.
-*Pastaba. 23 straipsnio
-nuostatos taikomos skirstant (dengiant) 2012 metų ir vėlesnių finansinių metų
-Lietuvos banko paskirstytinąjį pelną (nuostolį).
-
 Straipsnio pakeitimai:
 [Nr. IX-1352](../../pakeitimai/2003/IX-1352.md), 2003-03-04, Žin., 2003, Nr. 27-1079 (2003-03-19)
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
@@ -853,9 +854,9 @@ politikos priemonės
 1.
 Lietuvos bankas, veikdamas kaip sudedamoji Europos centrinių bankų sistemos
 dalis, vykdo nustatytą pinigų politiką.
-2. Lietuvos bankas
-operacijoms vykdyti gali atidaryti sąskaitas kredito įstaigoms, viešiesiems
-subjektams ir kitiems rinkos dalyviams ir priimti turtą, įskaitant
+2. Lietuvos
+bankas operacijoms vykdyti gali atidaryti sąskaitas kredito įstaigoms,
+viešiesiems subjektams ir kitiems rinkos dalyviams ir priimti turtą, įskaitant
 nematerialiuosius vertybinius popierius, kaip įkeitimo objektą.
 3. Lietuvos
 bankas pagal Europos centrinio banko nustatytus bendrus atviros rinkos ir
@@ -898,8 +899,7 @@ bankas turi teisę savo nustatyta tvarka, sąlygomis ir terminais duoti paskolas
 litais Lietuvos Respublikoje įregistruotoms kredito įstaigoms, turinčioms savo
 sąskaitas Lietuvos banke.
 2. Lietuvos
-banko paskolos užtikrinamos įkeičiant šį paskolą gaunančios kredito įstaigos
-turtą:
+banko paskolos užtikrinamos įkeičiant šį paskolą gaunančios kredito įstaigos turtą:
 1) Vyriausybės
 arba Lietuvos banko skolos vertybinius popierius;
 2) užsienio
@@ -922,8 +922,8 @@ Straipsnio pakeitimai:
 28
 straipsnis. Indėliai Lietuvos banke
 Lietuvos bankas
-turi teisę savo nustatyta tvarka ir sąlygomis priimti indėlius litais iš Lietuvos
-Respublikoje įregistruotų kredito įstaigų.
+turi teisę savo nustatyta tvarka ir sąlygomis priimti indėlius litais iš
+Lietuvos Respublikoje įregistruotų kredito įstaigų.
 28 straipsnis
 netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
 panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
@@ -993,8 +993,9 @@ nustatymas ir skelbimas
 Europos centrinio banko paskelbtus orientacinius euro ir užsienio valiutų
 santykius.
 2. Lietuvos
-bankas taip pat gali nustatyti ir skelbti Lietuvos Respublikoje kitus, šio straipsnio
-1 dalyje nenurodytus, orientacinius euro ir užsienio valiutų santykius.
+bankas taip pat gali nustatyti ir skelbti Lietuvos Respublikoje kitus, šio
+straipsnio 1 dalyje nenurodytus, orientacinius euro ir užsienio valiutų
+santykius.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -1033,13 +1034,13 @@ ATSARGOS IR OPERACIJOS
 straipsnis. Užsienio atsargos
 Lietuvos bankas
 valdo, naudoja Lietuvos banko užsienio atsargas ir jomis disponuoja
-įgyvendindamas Lietuvos banko pagrindinį tikslą ir užtikrindamas lito kurso reguliavimo
-sistemos patikimumą.
+įgyvendindamas Lietuvos banko pagrindinį tikslą ir užtikrindamas lito kurso
+reguliavimo sistemos patikimumą.
 33 straipsnio
 redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
 panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
-nustatytą procedūrą:
+veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą:
 33 straipsnis.
 Užsienio atsargos
 Lietuvos bankas
@@ -1067,8 +1068,8 @@ visuotinai pripažįstamos tarptautinės atsargos.
 straipsnis. Operacijos su užsienio finansų ir kredito įstaigomis
 1. Atlikdamas
 savo funkcijas, Lietuvos bankas turi teisę su užsienio valstybių centriniais
-bankais, užsienio valstybių ir tarptautinėmis finansų ir kredito įstaigomis
-atlikti šias operacijas:
+bankais, užsienio valstybių ir tarptautinėmis finansų ir kredito įstaigomis atlikti
+šias operacijas:
 1) atsidaryti
 sąskaitas ir padėti indėlius;
 2) atidaryti ir
@@ -1079,10 +1080,10 @@ paskolas;
 parduoti auksą bei turtą užsienio valiuta;
 5) atlikti kitas
 operacijas.
-2. Užsienio
-valstybių centriniams bankams priklausančios užsienio atsargos, laikomos
-Lietuvos banko atidarytose sąskaitose, negali būti išieškojimo (teismo ar ne
-teismo būdu) objektas.
+2. Užsienio valstybių
+centriniams bankams priklausančios užsienio atsargos, laikomos Lietuvos banko
+atidarytose sąskaitose, negali būti išieškojimo (teismo ar ne teismo būdu)
+objektas.
 35 straipsnio
 redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
 panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
@@ -1405,7 +1406,7 @@ pakeitimai:
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 
 46(1) straipsnis. Neteko
-galios nuo 2012-01-01
+galios nuo 2012-01-01.
 Įstatymas papildytas straipsniu:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05,
 Žin., 2004, Nr. 28-869 (2004-02-21)
@@ -1544,8 +1545,8 @@ sprendimus ir jų vykdymo būklę.
 15. Vartotojo
 kreipimasis į Lietuvos banką laikantis šiame straipsnyje nustatytų reikalavimų
 dėl ginčo išnagrinėjimo sustabdo ieškinio senaties terminą.
-16. Ginčo šalių teises
-ir pareigas bei ginčo nagrinėjimo procesą, kiek jų nereglamentuoja šis
+16. Ginčo šalių
+teises ir pareigas bei ginčo nagrinėjimo procesą, kiek jų nereglamentuoja šis
 įstatymas, reglamentuoja Lietuvos Respublikos vartotojų teisių apsaugos
 įstatymas. Detalią ginčų nagrinėjimo tvarką nustato Lietuvos banko teisės
 aktai.
@@ -1580,9 +1581,9 @@ rinkinį kartu su auditoriaus išvada per keturis mėnesius nuo finansinių met�
 pabaigos Lietuvos bankas pateikia Seimui ir paskelbia jas viešai.
 49 straipsnio
 redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo
-140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
-nustatytą procedūrą:
+panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
+veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą:
 49 straipsnis. Finansinė apskaita ir metinių
 finansinių ataskaitų rinkinys
 1. Lietuvos bankas finansinę apskaitą tvarko,
@@ -2057,8 +2058,6 @@ Priedo pakeitimas:
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 [Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
 
-_________________
-
 Pakeitimai:
 
 1.
@@ -2175,17 +2174,17 @@ PAPILDYMO ĮSTATYMAS
 Šis įstatymas,
 išskyrus 6 ir 7 straipsnius, įsigalioja dieną, nuo kurios Europos Sąjungos
 Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
-Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
-pirmojoje pastraipoje nustatytą procedūrą.
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą.
 Šio
 įstatymo pakeitimai:
 1)
 Lietuvos
 Respublikos Seimas, Įstatymas
 [Nr. XI-556](../../pakeitimai/2009/XI-556.md), 2009-12-10, Žin., 2009, Nr. 153-6894 (2009-12-28)
-LIETUVOS BANKO
-ĮSTATYMO 1, 6, 7, 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49, 50,
-53, 54, 54(1), 55 STRAIPSNIŲ, KETVIRTOJO IR PENKTOJO SKIRSNIŲ PAVADINIMŲ
+LIETUVOS
+BANKO ĮSTATYMO 1, 6, 7, 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49,
+50, 53, 54, 54(1), 55 STRAIPSNIŲ, KETVIRTOJO IR PENKTOJO SKIRSNIŲ PAVADINIMŲ
 PAKEITIMO, 26, 27, 28, 29, 30, 32, 37 STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS
 IR ĮSTATYMO PRIEDO PAPILDYMO ĮSTATYMO 4 STRAIPSNIO PAKEITIMO IR 25 STRAIPSNIO
 PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
@@ -2193,8 +2192,7 @@ PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 įstatymo įsigaliojimo sąlyga)
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. XI-1320](../../pakeitimai/2011/XI-1320.md), 2011-04-14,
-Žin., 2011, Nr. 46-2159 (2011-04-16)
+[Nr. XI-1320](../../pakeitimai/2011/XI-1320.md), 2011-04-14, Žin., 2011, Nr. 46-2159 (2011-04-16)
 LIETUVOS BANKO ĮSTATYMO 1, 6, 7,
 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49, 50, 53, 54, 54(1), 55
 STRAIPSNIŲ, KETVIRTOJO IR PENKTOJO SKIRSNIŲ PAVADINIMŲ PAKEITIMO, 26, 27, 28,
@@ -2220,8 +2218,7 @@ LIETUVOS BANKO ĮSTATYMO 11 STRAIPSNIO PAKEITIMO
 
 14.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-510](../../pakeitimai/2009/XI-510.md), 2009-12-02,
-Žin., 2009, Nr. 147-6553 (2009-12-12)
+[Nr. XI-510](../../pakeitimai/2009/XI-510.md), 2009-12-02, Žin., 2009, Nr. 147-6553 (2009-12-12)
 LIETUVOS BANKO ĮSTATYMO 23 STRAIPSNIO PAKEITIMO
 ĮSTATYMAS
 
@@ -2260,8 +2257,7 @@ PAPILDYMO SEPTINTUOJU(1) SKIRSNIU IR NAUJU 1 PRIEDU ĮSTATYMAS
 
 19.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-1800](../../pakeitimai/2011/XI-1800.md), 2011-12-15,
-Žin., 2011, Nr. 160-7567 (2011-12-28)
+[Nr. XI-1800](../../pakeitimai/2011/XI-1800.md), 2011-12-15, Žin., 2011, Nr. 160-7567 (2011-12-28)
 LIETUVOS BANKO ĮSTATYMO 23 STRAIPSNIO PAKEITIMO
 ĮSTATYMAS
 Šio įstatymo 1
@@ -2289,7 +2285,18 @@ numatyto perduoti valstybės įmonei Valstybės turto fondui ir (arba) kitoms
 valstybės institucijoms, rinkos vertei.
 Šis įstatymas įsigalioja 2012 m. sausio 1 d.
 
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-764](../../pakeitimai/2014/XII-764.md), 2014-01-23, paskelbta TAR 2014-01-30, i. k. 2014-00716
+LIETUVOS RESPUBLIKOS LIETUVOS BANKO ĮSTATYMO NR.
+I-678 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šio įstatymo įsigaliojimo dieną Lietuvos banko
+valdomas valstybei nuosavybės teise priklausantis turtas, perduotas Lietuvos
+bankui valdyti, naudoti ir juo disponuoti patikėjimo teise ir registruotas
+Lietuvos banko balansinėje ir nebalansinėje apskaitoje,  nuo šio įstatymo
+įsigaliojimo dienos nuosavybės teise priklauso Lietuvos bankui.
+
 *** Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė (2011-12-29)
+Redagavo Aušrinė Trapinskienė (2014-02-04)
                   ausrine.trapinskiene@lrs.lt
