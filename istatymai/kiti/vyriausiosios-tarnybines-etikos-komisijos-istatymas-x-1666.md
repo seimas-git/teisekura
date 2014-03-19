@@ -16,15 +16,22 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Vyriausiosios tarnybinės etikos komisijos statusas, atskaitomybė ir sekretoriatas
 
-1. Vyriausioji tarnybinės etikos komisija – Lietuvos Respublikos Seimo įsteigta ir jam atskaitinga kolegiali priežiūros institucija, turinti juridinio asmens teises, savo antspaudą su Lietuvos valstybės herbu ir pavadinimu „Vyriausioji tarnybinės etikos komisija“, taip pat sąskaitų bankuose. Vyriausiosios tarnybinės etikos komisijos (toliau – VTEK) veikla finansuojama iš valstybės biudžeto.
+1. Vyriausioji tarnybinės etikos komisija (toliau – VTEK arba Komisija) – Lietuvos Respublikos Seimo (toliau – Seimas) įsteigta ir jam atskaitinga kolegiali asmenų, dirbančių valstybinėje tarnyboje, ir asmenų, vykdančių lobistinę veiklą, priežiūros institucija.
 
-2. VTEK aptarnauja šios komisijos sekretoriatas. Sekretoriato nuostatus tvirtina VTEK pirmininkas. Sekretoriatui vadovauja VTEK sekretoriato vadovas, tiesiogiai atskaitingas šios komisijos pirmininkui. VTEK sekretoriatą sudaro valstybės tarnautojai ir asmenys, dirbantys pagal darbo sutartis.
+2. VTEK yra iš valstybės biudžeto išlaikoma biudžetinė įstaiga, turinti savo antspaudą su Lietuvos valstybės herbu ir pavadinimu „Vyriausioji tarnybinės etikos komisija“.
+
+3. VTEK aptarnauja Komisijos sekretoriatas. VTEK sekretoriatą sudaro valstybės tarnautojai ir asmenys, dirbantys pagal darbo sutartis. Komisijos didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių skaičių tvirtina Seimo valdyba.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 3 straipsnis. VTEK veiklos teisiniai pagrindai ir principai
 
 1. VTEK savo veikloje vadovaujasi Lietuvos Respublikos Konstitucija ir įstatymais, Seimo ir Vyriausybės nutarimais, taip pat VTEK patvirtintu darbo reglamentu.
 
-2. VTEK savo veiklą grindžia pagarbos žmogui ir valstybei, teisėtumo, nešališkumo, skaidrumo, viešumo ir atskaitomybės principais.
+2. VTEK savo veiklą grindžia pagarbos žmogui ir valstybei, teisėtumo, nešališkumo, politinio neutralumo, nepriklausomumo, skaidrumo, viešumo ir atskaitomybės principais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 4 straipsnis. Visuomenės dalyvavimas VTEK veikloje
 
@@ -37,15 +44,21 @@ VYRIAUSIOSIOS TARNYBINĖS ETIKOS KOMISIJOS NARIAI
 
 5 straipsnis. Reikalavimai VTEK nariui
 
-VTEK nariu gali būti skiriamas nepriekaištingos reputacijos aukštąjį universitetinį išsilavinimą turintis Lietuvos Respublikos pilietis.
+VTEK nariu gali būti skiriamas nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį (ne žemesnį kaip magistro kvalifikacinį laipsnį) ar jam prilygintą universitetinį išsilavinimą ir ne mažesnį kaip 5 metų darbo stažą.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 6 straipsnis. VTEK nario skyrimas ir jo kadencija
 
 1. VTEK sudaro 5 nariai.
 
-2. Po vieną VTEK narį Seimui teikia Respublikos Prezidentas, Seimo Pirmininkas, Ministras Pirmininkas, Lietuvos Aukščiausiojo Teismo pirmininkas ir Lietuvos savivaldybių asociacijos prezidentas. Seimo Pirmininkas VTEK nariu teikia skirti vieną iš Seimo frakcijų siūlomų kandidatų, Ministras Pirmininkas – vieną iš Vyriausybės siūlomų kandidatų, Lietuvos Aukščiausiojo Teismo pirmininkas – vieną iš Lietuvos teisininkų draugijos siūlomų kandidatų, Lietuvos savivaldybių asociacijos prezidentas – vieną iš šios asociacijos tarybos siūlomų kandidatų.
+2. Po vieną kandidatą į VTEK narius Seimui teikia Respublikos Prezidentas, Seimo Pirmininkas, Ministras Pirmininkas, Teisėjų taryba ir Lietuvos savivaldybių asociacijos prezidentas. Seimo Pirmininkas VTEK nariu teikia skirti vieną iš Seimo frakcijų siūlomų kandidatų, Ministras Pirmininkas – vieną iš Vyriausybės siūlomų kandidatų, Teisėjų taryba – vieną iš Lietuvos teisininkų draugijos siūlomų kandidatų, Lietuvos savivaldybių asociacijos prezidentas – vieną iš šios asociacijos tarybos siūlomų kandidatų. Teikiantis VTEK nario kandidatūrą asmuo privalo ne vėliau kaip prieš tris mėnesius iki atitinkamo Komisijos nario kadencijos pabaigos pateikti Seimui naują VTEK nario kandidatūrą. Komisija kandidatų į VTEK narius pavardes iki svarstymo Seime paskelbia Komisijos interneto svetainėje.
 
-3. VTEK narys yra valstybės pareigūnas, Seimo skiriamas dirbti nuolatinį darbą VTEK. Šios komisijos nario kadencijos laikas – 5 metai. Tas pats asmuo VTEK nariu gali būti ne daugiau kaip dvi kadencijas iš eilės.
+3. VTEK narys yra Seimo skiriamas valstybės pareigūnas. VTEK nario kadencijos laikas – 5 metai. Tas pats asmuo VTEK nariu gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 7 straipsnis. VTEK pirmininko skyrimas
 
@@ -71,9 +84,16 @@ Tepadeda man Dievas.“;
 
 9 straipsnis. VTEK ir jos narių nepriklausomumas
 
-1. VTEK, vykdydama savo pareigas, įgyvendindama savo teises ir priimdama sprendimus jos kompetencijai priklausančiais klausimais, yra nepriklausoma. Jokia valstybės institucija ar valstybės pareigūnas negali duoti privalomų nurodymų dėl VTEK kompetencijai priklausančių klausimų sprendimo.
+1. VTEK, atlikdama savo funkcijas ir priimdama sprendimus pagal suteiktą kompetenciją, yra nepriklausoma. Valstybės politikams, pareigūnams, politinėms partijoms, asociacijoms, kitiems juridiniams ar fiziniams asmenims draudžiama daryti įtaką dėl sprendimų priėmimo procedūros ir turinio.
 
-2. VTEK narys, eidamas tarnybines pareigas, yra nepriklausomas ir vadovaujasi tik įstatymais.
+2. VTEK narys, eidamas pareigas, yra nepriklausomas, negali būti saistomas jokiais interesais ir vadovaujasi tik Lietuvos Respublikos Konstitucija, Lietuvos Respublikos tarptautinėmis sutartimis, įstatymais ir kitais teisės aktais, taip pat etikos normomis.
+
+3. VTEK veiklos finansavimas iš valstybės biudžeto turi sudaryti sąlygas Komisijai deramai atlikti savo funkcijas. Komisijos išlaidų sąmata tvirtinama VTEK sprendimu.
+
+4. VTEK veiklos parlamentinę kontrolę atlieka Seimas.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 10 straipsnis. VTEK narių pareiga saugoti paslaptį
 
@@ -81,13 +101,16 @@ Tepadeda man Dievas.“;
 
 2. Šio straipsnio 1 dalyje numatyta pareiga saugoti paslaptis galioja ir VTEK sekretoriato darbuotojams, pasirašiusiems pasižadėjimą.
 
-11 straipsnis. Draudimai VTEK pirmininkui ir nariams
+11 straipsnis. Ribojimai VTEK pirmininkui ir nariams
 
 1. VTEK pirmininkas negali dirbti verslo, komercijos ar kitokiose įstaigose, įmonėse ar organizacijose, negali gauti jokio kito atlyginimo, išskyrus darbo užmokestį, nustatytą pagal einamas pareigas, ir užmokestį už mokslinį bei pedagoginį darbą aukštosiose mokyklose ar valstybės tarnautojų kvalifikacijos tobulinimo įstaigose, už neformalųjį suaugusiųjų švietimą ir autorinį atlyginimą už kūrybinę veiklą.
 
-2. VTEK narys, gavęs VTEK pirmininko sutikimą, gali dirbti kitą darbą, jeigu tai nesukelia viešųjų ir privačių interesų konflikto, netrukdo tinkamai atlikti pareigų.
+2. VTEK narys, gavęs VTEK sutikimą, gali dirbti kitą darbą, jeigu tai nesukelia viešųjų ir privačių interesų konflikto, netrukdo tinkamai atlikti pareigų.
 
-3. VTEK pirmininkas ir nariai, atlikdami tarnybines pareigas, negali dalyvauti politinių partijų veikloje.
+3. VTEK pirmininkas ir nariai, atlikdami tarnybines pareigas, negali dalyvauti politinių partijų ir kitų politinių organizacijų veikloje ar kitaip pažeisti politinio neutralumo principo.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 12 straipsnis. VTEK pirmininko pavadavimas
 
@@ -95,27 +118,42 @@ Tepadeda man Dievas.“;
 
 2. Kol nėra paskirtas VTEK pirmininkas, jo pareigas eina vyriausias pagal amžių VTEK narys.
 
-13 straipsnis. VTEK pirmininko įgaliojimai
+13 straipsnis. VTEK pirmininko kompetencija
 
-1. VTEK pirmininkas:
+1. VTEK pirmininkas yra biudžetinės įstaigos vadovas. VTEK pirmininkas:
 
-1) organizuoja VTEK darbą, atsako už tai, kad VTEK tinkamai atliktų savo funkcijas;
+1) parengia ir teikia Komisijai tvirtinti VTEK darbo reglamentą (toliau – Reglamentas);
 
-2) atstovauja VTEK arba įgalioja tai atlikti kitą VTEK narį ar VTEK sekretoriato valstybės tarnautoją;
+2) organizuoja VTEK veiklą ir už tai atsako;
 
-3) rengia VTEK posėdžius ar pasitarimus, pirmininkauja jiems arba paveda tai atlikti kitam VTEK nariui;
+3) atstovauja VTEK valstybės institucijose, teismuose ir tarptautinėse organizacijose arba Komisijos nario sutikimu įgalioja atstovauti VTEK kitą Komisijos narį;
 
-4) suteikia VTEK nariams atostogas, siunčia juos į tarnybines komandiruotes;
+4) vadovauja rengiant svarstyti Komisijai teikiamus klausimus;
 
-5) tvirtina VTEK sekretoriato pareigybių sąrašą ir darbuotojų atlyginimus, neviršydamas teisės aktų nustatytų atlyginimų dydžių;
+5) šaukia VTEK posėdžius ir jiems pirmininkauja arba Reglamente nustatyta tvarka paveda tai atlikti kitam Komisijos nariui;
 
-6) teisės aktų nustatyta tvarka priima į pareigas VTEK sekretoriato valstybės tarnautojus ar asmenis, dirbančius pagal darbo sutartis, ir atleidžia iš jų;
+6) siunčia VTEK narius į tarnybines komandiruotes;
 
-7) tvirtina VTEK sekretoriato nuostatus ir kitus jo veiklą reglamentuojančius dokumentus;
+7) suteikia VTEK nariams atostogas;
 
-8) priima įsakymus, kitus sprendimus.
+8) teikia Komisijai tvirtinti VTEK išlaidų sąmatą;
 
-2. Klausimus dėl VTEK pirmininko atostogų, jo tarnybinių komandiruočių, vienkartinės priemokos skyrimo sprendžia VTEK.
+9) tvirtina Komisijos sekretoriato struktūrą ir jo veiklos nuostatus;
+
+10) tvirtina Komisijos sekretoriato pareigybių sąrašą ir pareigybių aprašymus;
+
+11) įstatymų nustatyta tvarka skiria į pareigas ir atleidžia iš jų Komisijos sekretoriato valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis;
+
+12) organizuoja Komisijos sekretoriato darbą, duoda valstybės tarnautojams ir darbuotojams, dirbantiems pagal darbo sutartis, pavedimus;
+
+13) vykdo kitus įstatymų jam suteiktus įgaliojimus.
+
+2. VTEK pirmininkas, spręsdamas Komisijos veiklos organizavimo, Komisijos sekretoriato darbo ir personalo valdymo klausimus, leidžia įsakymus.
+
+3. Sprendimus dėl VTEK pirmininko atostogų, tarnybinių komandiruočių, nusišalinimo svarstant atitinkamus klausimus Komisijos posėdyje, vienkartinių priemokų skyrimo teisės aktų nustatyta tvarka priima Komisija.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 14 straipsnis. VTEK nario atleidimo iš pareigų pagrindai
 
@@ -123,35 +161,46 @@ Tepadeda man Dievas.“;
 
 1) paties prašymu;
 
-2) pasibaigus kadencijai, jei jis neskiriamas pakartotinai;
+2) pasibaigus kadencijai, jeigu jis neskiriamas pakartotinai;
 
 3) kai jis miršta;
 
-4) kai jis nedirba dėl laikinojo nedarbingumo ilgiau kaip 120 kalendorinių dienų iš eilės arba ilgiau kaip 140 dienų per paskutinius 12 mėnesių, jei įstatymų nenustatyta, kad dėl tam tikros ligos pareigos paliekamos ilgesnį laiką;
+4) kai jis nedirba dėl laikinojo nedarbingumo ilgiau kaip 120 kalendorinių dienų iš eilės arba ilgiau kaip 140 dienų per paskutinius 12 mėnesių, jeigu įstatymų nustatyta, kad dėl tam tikros ligos pareigos paliekamos ilgesnį laiką;
 
-5) įsiteisėjus dėl jo apkaltinamajam teismo nuosprendžiui;
+5) įsiteisėjus dėl jo apkaltinamajam nuosprendžiui;
 
-6) ne mažiau kaip 1/5 Seimo narių siūlymu.
+6) kai jis netenka Lietuvos Respublikos pilietybės;
 
-2. Šio straipsnio 1 dalies 1 ir 2 punktuose nustatytais atvejais VTEK narys pareigas eina tol, kol į jo vietą paskiriamas naujas VTEK narys.
+7) jo kandidatūrą šio įstatymo 6 straipsnio 2 dalyje nustatyta tvarka Seimui pateikusio asmens arba Seimo komiteto, gavusio Komisijos teikimą, arba ne mažiau kaip 1/5 Seimo narių siūlymu.
+
+2. Šio straipsnio 1 dalies 1 ir 2 punktuose nustatytais atvejais VTEK narys pareigas eina tol, kol į jo vietą paskiriamas naujas VTEK narys, bet ne ilgiau kaip tris mėnesius.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 15 straipsnis. VTEK nario atleidimas iš pareigų
 
-1. Sprendimą dėl VTEK nario (išskyrus VTEK pirmininką) atleidimo iš pareigų šio įstatymo 14 straipsnio 1 dalies 1–6 punktuose nustatytais pagrindais priima Seimas paprasta posėdyje dalyvaujančių Seimo narių balsų dauguma, jeigu Seimo posėdyje dalyvauja daugiau kaip pusė visų Seimo narių.
+1. Sprendimą dėl VTEK nario (išskyrus VTEK pirmininką) atleidimo iš pareigų šio įstatymo 14 straipsnio 1 dalies 1, 2, 4, 5 ir 6 punktuose nustatytais pagrindais priima Seimas posėdyje dalyvaujančių Seimo narių balsų dauguma atviru balsavimu. Sprendimą dėl VTEK nario (išskyrus VTEK pirmininką) atleidimo iš pareigų šio įstatymo 14 straipsnio 1 dalies 7 punkte nustatytu pagrindu priima Seimas slaptu balsavimu daugiau kaip pusės visų Seimo narių balsų dauguma.
 
-2. Sprendimą dėl VTEK pirmininko atleidimo iš pareigų šio įstatymo 14 straipsnio 1 dalies 1–5 punktuose nustatytais pagrindais priima Seimas daugiau kaip pusės visų Seimo narių balsų dauguma, jeigu Seimo posėdyje dalyvauja daugiau kaip pusė visų Seimo narių, o šio straipsnio 1 dalies 6 punkte nustatytu pagrindu – daugiau kaip pusės visų Seimo narių balsų dauguma.
+2. Sprendimą dėl VTEK pirmininko atleidimo iš pareigų priima Seimas Seimo statuto nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 16 straipsnis. VTEK narių darbo apmokėjimas, socialinės garantijos ir garantijos atleidus iš pareigų
 
-1. VTEK pirmininkui ir nariams darbo užmokestis mokamas Valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo nustatyta tvarka.
+1. VTEK pirmininkui ir nariams darbo užmokestis mokamas Valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo nustatyta tvarka. Kai Komisijos narys dirba ne visą darbo dieną, už jo darbą atliekant VTEK nario pareigas jam apmokama atsižvelgiant į jo faktiškai dirbtą darbo laiką.
 Straipsnio dalies pakeitimai:
 [Nr. X-1777](../../pakeitimai/2008/X-1777.md), 2008-11-06, Žin., 2008, Nr. 131-5027 (2008-11-15), i. k. 1081010ISTA00X-1777
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 2. VTEK nariai valstybiniu socialiniu draudimu draudžiami Valstybinio socialinio draudimo įstatymo nustatyta tvarka.
 
 3. VTEK narių kasmetinių atostogų trukmę, suteikimo ir mokėjimo už jas tvarką ir sąlygas nustato Valstybės tarnybos įstatymas. Socialinės garantijos VTEK nariams teikiamos Darbo kodekso ir kitų teisės aktų nustatyta tvarka.
 
-4. VTEK nariui, atleistam iš pareigų pagal šio įstatymo 14 straipsnio 1 dalies 2 ir 4 punktus, išmokama dviejų mėnesių vidutinio darbo užmokesčio dydžio išeitinė išmoka, o jam mirus, – jo šeimos nariams (sutuoktiniui, nepilnamečiams vaikams (įvaikiams), iki jiems sukaks 18 metų, taip pat vaikams (įvaikiams), kurie mokosi nustatyta tvarka įregistruotų aukštųjų, aukštesniųjų, profesinių, bendrojo lavinimo mokyklų dieniniuose skyriuose, iki jiems sukaks 24 metai, mirusiojo vaikams (įvaikiams), vyresniems kaip 18 metų, jeigu jie pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, mirusiojo vaikams, gimusiems po jo mirties, tėvui (įtėviui), motinai (įmotei) išmokama VTEK nario dviejų mėnesių vidutinio darbo užmokesčio dydžio kompensacija.
+4. VTEK nariui, atleistam iš pareigų pagal šio įstatymo 14 straipsnio 1 dalies 2 ir 4 punktus, išmokama dviejų mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka, o VTEK nariui mirus, – jo šeimos nariams (sutuoktiniui, nepilnamečiams vaikams (įvaikiams), iki jiems sukaks 18 metų, taip pat vaikams (įvaikiams), kurie mokosi nustatyta tvarka įregistruotų aukštųjų, aukštesniųjų, profesinių, bendrojo ugdymo mokyklų dieniniuose skyriuose, iki jiems sukaks 24 metai, mirusiojo vaikams (įvaikiams), vyresniems kaip 18 metų, jeigu jie pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, mirusiojo vaikams, gimusiems po jo mirties, tėvui (įtėviui), motinai (įmotei) išmokama lygiomis dalimis VTEK nario dviejų mėnesių vidutinio darbo užmokesčio dydžio kompensacija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 TREČIASIS SKIRSNIS
 VYRIAUSIOSIOS TARNYBINĖS ETIKOS KOMISIJOS KOMPETENCIJA
@@ -162,7 +211,9 @@ VTEK:
 
 1) prižiūri, kaip įgyvendinami Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymas, Lobistinės veiklos įstatymas, kiti VTEK kompetencijai priskirti valstybinėje tarnyboje dirbančių asmenų tarnybinės etikos ir elgesio normas reglamentuojantys teisės aktai, teikia rekomendacijas dėl šių teisės aktų nuostatų tobulinimo bei įgyvendinimo ir priima sprendimus bei rezoliucijas šiais klausimais;
 
-2) tiria fizinių ir juridinių asmenų pranešimus, skundus ir prašymus dėl valstybinėje tarnyboje dirbančių asmenų veikos atitikties Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo nuostatoms ir priima vieną iš šio įstatymo 29 straipsnio 1 dalyje numatytų sprendimų;
+2) tiria fizinių ir juridinių asmenų pranešimus, skundus ir prašymus dėl valstybinėje tarnyboje dirbančių asmenų veikos atitikties Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo nuostatoms ir priima vieną iš šio įstatymo 29 straipsnio 1 dalyje numatytų sprendimų. Valstybinėje tarnyboje dirbančio asmens teisinio statuso praradimas nekliudo trejus metus nuo šio asmens galimai teisės aktus pažeidžiančios veikos padarymo VTEK atlikti tyrimą ir priimti šio įstatymo 29 straipsnio 1 dalyje numatytą sprendimą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 3) tiria fizinių ir juridinių asmenų pranešimus, skundus ir prašymus dėl fizinių ar juridinių asmenų veikos atitikties Lobistinės veiklos įstatymo nuostatoms ir priima vieną iš šio įstatymo 29 straipsnio 1 dalyje numatytų sprendimų;
 
@@ -172,23 +223,43 @@ VTEK:
 
 6) valstybės politikų elgesio kontrolės subjektų, valstybės politikų prašymu ar savo iniciatyva teikia metodinę pagalbą dėl Valstybės politikų elgesio kodekso nuostatų įgyvendinimo;
 
-7) seka visuomenės informavimo priemonių skelbiamą informaciją apie valstybės politikų elgesį ir, jei yra pagrįstų duomenų, kad valstybės politikas padarė pažeidimą, perduoda šią informaciją ištirti atitinkamiems valstybės politikų elgesio kontrolės subjektams;
+7) teikia metodinio pobūdžio rekomendacijas savivaldybių etikos komisijoms ir konsultuoja jas teisės aktų įgyvendinimo klausimais;
+Papildyta straipsnio punktu:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
-8) analizuoja valstybinėje tarnyboje dirbančių asmenų tarnybinės etikos ar elgesio problemas ir teikia atitinkamas rekomendacijas;
+8) seka visuomenės informavimo priemonių skelbiamą informaciją apie valstybės politikų elgesį ir, jei yra pagrįstų duomenų, kad valstybės politikas padarė pažeidimą, perduoda šią informaciją ištirti atitinkamiems valstybės politikų elgesio kontrolės subjektams;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
-9) turimos informacijos pagrindu rengia ir įgyvendina tarnybinės etikos ir elgesio normų pažeidimų prevencijos priemones, atlieka kitas teisės aktuose VTEK nustatytas funkcijas ir priima atitinkamus sprendimus;
+9) analizuoja valstybinėje tarnyboje dirbančių asmenų tarnybinės etikos ar elgesio problemas ir teikia atitinkamas rekomendacijas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
-10) siekdama kuo plačiau įtraukti visuomenę į demokratinius valstybės valdymo kontrolės mechanizmus, periodiškai informuoja visuomenę, valstybės ir savivaldybių institucijas apie valstybinėje tarnyboje dirbančių asmenų tarnybinės etikos ir elgesio normų bei jas reglamentuojančių teisės aktų reikšmę ir svarbą valstybės valdymui;
+10) turimos informacijos pagrindu rengia ir įgyvendina tarnybinės etikos ir elgesio normų pažeidimų prevencijos priemones, atlieka kitas teisės aktuose VTEK nustatytas funkcijas ir priima atitinkamus sprendimus;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
-11) informuoja visuomenę apie savo veiklą VTEK interneto svetainėje. VTEK sprendimai ir rezoliucijos gali būti skelbiami informacinio pobūdžio leidiniuose.
+11) siekdama kuo plačiau įtraukti visuomenę į demokratinius valstybės valdymo kontrolės mechanizmus, periodiškai informuoja visuomenę, valstybės ir savivaldybių institucijas apie valstybinėje tarnyboje dirbančių asmenų tarnybinės etikos ir elgesio normų bei jas reglamentuojančių teisės aktų reikšmę ir svarbą valstybės valdymui;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
+
+12) informuoja visuomenę apie savo veiklą VTEK interneto svetainėje. VTEK sprendimai ir rezoliucijos gali būti skelbiami informacinio pobūdžio leidiniuose.
 Straipsnio punkto pakeitimai:
 [Nr. XI-2357](../../pakeitimai/2012/XI-2357.md), 2012-11-06, Žin., 2012, Nr. 132-6685 (2012-11-15), i. k. 1121010ISTA0XI-2357
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
+
+13) sprendžia dėl VTEK nario nusišalinimo svarstant atitinkamus klausimus Komisijos posėdyje.
+Papildyta straipsnio punktu:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 18 straipsnis. VTEK teisės
 
 1. VTEK, atlikdama savo funkcijas, turi teisę:
 
-1) gauti iš valstybės ir savivaldybių institucijų, valstybinio ir privataus kapitalo įmonių, komercinių bankų, įstaigų ir kitų organizacijų, valstybinėje tarnyboje dirbančių ir kitų asmenų visą reikiamą informaciją, paaiškinimus, įsakymus, sprendimus ir kitus dokumentus, taip pat nemokamai gauti informaciją iš valstybės ar žinybinių registrų, reikalingą VTEK pareigoms atlikti;
+1) gauti iš institucijų, įmonių, įstaigų ir kitų organizacijų visą reikiamą informaciją, paaiškinimus, įsakymus, sprendimus ir kitus dokumentus, taip pat nemokamai gauti informaciją iš valstybės ar žinybinių registrų, reikalingą VTEK pareigoms atlikti. Jeigu reikiama informacija per nustatytą terminą be svarbių priežasčių nepateikiama, VTEK turi teisę teisės aktų nustatyta tvarka kreiptis į teismą dėl atitinkamo subjekto veiksmų ir atsakomybės;
+Straipsnio punkto pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 2) pavesti valstybės ar savivaldybės institucijos ar įstaigos vadovui atlikti tyrimą, jeigu yra gauta pagrįsta informacija, kad valstybinėje tarnyboje dirbantis asmuo nesilaiko Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo ar kitų teisės aktų reikalavimų, ir, nesutikus su atlikto tyrimo išvada, pavesti atlikti tyrimą pakartotinai arba pati atlikti tyrimą ir priimti sprendimą;
 
@@ -196,11 +267,15 @@ Straipsnio punkto pakeitimai:
 
 4) siūlyti kolegialiai valstybės ar savivaldybės institucijai, valstybės ar savivaldybės įstaigos vadovui ar aukštesniajai pagal pavaldumą valstybės ar savivaldybės institucijai ar įstaigai skirti asmenims, padariusiems Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo ar Lobistinės veiklos įstatymo pažeidimus, tarnybines (drausmines) nuobaudas;
 
-5) siūlyti kolegialiai valstybės ar savivaldybės institucijai, valstybės ar savivaldybės įstaigos vadovui ar aukštesniajai pagal pavaldumą valstybės ar savivaldybės institucijai panaikinti, sustabdyti ar pakeisti teisės aktus ar sprendimus, neatitinkančius Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo ar Lobistinės veiklos įstatymo reikalavimų, arba siūlyti imtis prevencinių priemonių, kad būtų užkirstas kelias kitų teisės aktų pažeidimams ateityje;
+5) siūlyti kolegialiai valstybės ar savivaldybės institucijai, valstybės ar savivaldybės įstaigos vadovui ar aukštesniajai pagal pavaldumą valstybės ar savivaldybės institucijai ar įstaigai panaikinti, sustabdyti ar pakeisti teisės aktus ar sprendimus ir sandorius, neatitinkančius Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo ar Lobistinės veiklos įstatymo reikalavimų, arba siūlyti imtis prevencinių priemonių, kad būtų užkirstas kelias kitų teisės aktų pažeidimams ateityje;
+Straipsnio punkto pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 6) perduoti medžiagą ikiteisminio tyrimo įstaigai ar prokurorui, kai nustatomi nusikalstamos veikos požymiai, arba siūlyti prokurorui įstatymų nustatyta tvarka kreiptis į teismą dėl viešojo intereso gynimo;
 
-7) pareikšti ieškinius (teikti prašymus) teismui dėl darbo sutarčių ir sandorių, sudarytų pažeidžiant Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimus, nutraukimo ar pripažinimo negaliojančiais;
+7) pareikšti ieškinius (teikti prašymus) teismui dėl valstybės tarnybos santykių, darbo sutarčių ir sandorių, sudarytų pažeidžiant Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimus, nutraukimo ar pripažinimo negaliojančiais, kai šios dalies 4 ir 5 punktuose nurodytais atvejais VTEK sprendimai nevykdomi;
+Straipsnio punkto pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 8) netirdama VTEK kompetencijai nepriskirto skundo iš esmės, gali teikti siūlymus ar pastabas atitinkamoms institucijoms ir įstaigoms dėl valstybinėje tarnyboje dirbančių asmenų tarnybinės etikos ar elgesio normų laikymosi;
 
@@ -273,7 +348,9 @@ VTEK tiria pranešimus ir skundus (toliau – pranešimai) dėl asmenų veikos a
 
 1) gautas Respublikos Prezidento, Seimo Pirmininko ar Ministro Pirmininko prašymas atlikti tyrimą;
 
-2) gautas Seimo komiteto ar komisijos arba 1/5 Seimo narių siūlymas atlikti tyrimą;
+2) gautas Seimo komiteto ar komisijos arba ne mažiau kaip 1/5 visų Seimo narių siūlymas atlikti tyrimą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 3) gautas Generalinės prokuratūros ar Specialiųjų tyrimų tarnybos prašymas atlikti tyrimą;
 
@@ -325,7 +402,9 @@ VTEK tiria pranešimus ir skundus (toliau – pranešimai) dėl asmenų veikos a
 
 4. Asmenys, trukdantys VTEK atlikti jos funkcijas, atsako įstatymų nustatyta tvarka.
 
-28 straipsnis. Pranešimų tyrimas ir sprendimų priėmimas
+28 straipsnis. Pranešimų tyrimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 1. Tyrimas pradedamas VTEK pirmininko ar jį pavaduojančio VTEK nario nurodymu arba VTEK sprendimu. Apie tyrimo pradžią per 5 darbo dienas nuo pranešimo gavimo dienos raštu informuojamas pareiškėjas, asmuo, kurio veika tiriama, ir valstybės ar savivaldybės institucijos, kurioje jis dirba, vadovas.
 
@@ -335,7 +414,9 @@ VTEK tiria pranešimus ir skundus (toliau – pranešimai) dėl asmenų veikos a
 
 4. VTEK ištiria pranešime nurodytas aplinkybes ir papildomai tyrimo metu gautą informaciją ir priima sprendimą. Sprendime nurodomos tyrimo metu nustatytos aplinkybės, surinkti įrodymai ir asmens veikos teisinis įvertinimas.
 
-5. Sprendimą VTEK priima ne mažiau kaip 3 VTEK narių balsų dauguma. Sprendimą pasirašo VTEK pirmininkas.
+5. Tyrimas atliekamas tik dėl faktinių aplinkybių, nurodytų asmeniui raštu pateiktame pranešime apie tyrimą. Tyrimo metu paaiškėjus kitų aplinkybių, dėl kurių turi būti atliktas tyrimas, VTEK motyvuotu sprendimu gali nuspręsti pradėti atskirą tyrimą dėl šių aplinkybių arba raštu pateikti asmeniui naują pranešimą apie tyrimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 29 straipsnis. VTEK sprendimai
 
@@ -345,35 +426,45 @@ VTEK tiria pranešimus ir skundus (toliau – pranešimai) dėl asmenų veikos a
 
 2) pripažinti, kad asmuo pažeidė Lobistinės veiklos įstatymo nuostatas;
 
-3) kreiptis į teismą dėl administracinės nuobaudos pažeidėjui skyrimo;
+3) pripažinti, kad asmuo nepažeidė Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo, Valstybės politikų elgesio kodekso ar kito teisės akto, reglamentuojančio tarnybinės etikos ir elgesio normas, nuostatų;
 
-4) siūlyti valstybės ar savivaldybės institucijos vadovui (ar kolegialiai institucijai) skirti pažeidėjui tarnybinę (drausminę) nuobaudą;
+4) pripažinti, kad asmuo nepažeidė Lobistinės veiklos įstatymo ar kitų teisės aktų nuostatų;
 
-5) pripažinti, kad asmuo nepažeidė Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo, Valstybės politikų elgesio kodekso ar kito teisės akto, reglamentuojančio tarnybinės etikos ir elgesio normas, nuostatų;
+5) sustabdyti tyrimą;
 
-6) pripažinti, kad asmuo nepažeidė Lobistinės veiklos įstatymo ar kitų teisės aktų nuostatų;
+6) nutraukti tyrimą.
 
-7) sustabdyti tyrimą;
+Straipsnio dalies pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
-8) nutraukti tyrimą;
+2. VTEK, priėmusi sprendimą pripažinti, kad asmuo pažeidė Lobistinės veiklos įstatymo, Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo, Valstybės politikų elgesio kodekso ar kito teisės akto, reglamentuojančio tarnybinės etikos ir elgesio normas, arba Lobistinės veiklos įstatymo nuostatas:
 
-9) perduoti tyrimo metu surinktus duomenis ikiteisminio tyrimo įstaigai ar prokurorui arba kitai įgaliotai institucijai;
+1) pareiškia pažeidėjui įspėjimą arba
 
-10) pateikti rekomendaciją.
+2) įgyvendina jai šio įstatymo 18 straipsnio 1 dalies 3, 4, 5, 6 ir 7 punktuose nustatytas teises.
 
-2. Šio straipsnio 1 dalies 7 punkte nurodytas sprendimas sustabdyti tyrimą priimamas:
+Papildyta straipsnio dalimi:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
+
+3. Šio straipsnio 1 dalies 7 punkte nurodytas sprendimas sustabdyti tyrimą priimamas:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 1) iki bus atlikti kitų įgaliotų institucijų ar įstaigų veiksmai, susiję su skundžiamo asmens veika;
 
 2) jei asmuo, kurio pranešimas ar skundžiami veiksmai tiriami, serga arba yra išvykęs, o jam nedalyvaujant neįmanoma priimti sprendimo.
 
-3. Šio straipsnio 1 dalies 8 punkte nurodytas sprendimas nutraukti tyrimą priimamas:
+4. Šio straipsnio 1 dalies 8 punkte nurodytas sprendimas nutraukti tyrimą priimamas:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 1) kai yra šio įstatymo 24 straipsnio 1 dalyje nurodytos aplinkybės;
 
 2) kai nėra pakankamai duomenų, reikalingų asmens veikos teisiniam įvertinimui.
 
-4. Paaiškėjus šio straipsnio 3 dalies 2 punkte nurodytiems duomenims, VTEK gali tyrimą atnaujinti.
+5. Paaiškėjus šio straipsnio 4 dalies 2 punkte nurodytiems duomenims, VTEK gali tyrimą atnaujinti.
+Straipsnio dalies pakeitimai:
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
 
 30 straipsnis. Sprendimų apskundimas
 
@@ -401,3 +492,8 @@ Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo 16 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2357](../../pakeitimai/2012/XI-2357.md), 2012-11-06, Žin., 2012, Nr. 132-6685 (2012-11-15), i. k. 1121010ISTA0XI-2357
 Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo 17 ir 19 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-785](../../pakeitimai/2014/XII-785.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03216
+Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-1666 2, 3, 5, 6, 9, 11, 13, 14, 15, 16, 17, 18, 23, 28 ir 29 straipsnių pakeitimo
