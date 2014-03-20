@@ -222,16 +222,17 @@ Straipsnio pakeitimai:
 
 19 straipsnis. Baigiamosios nuostatos
 
-1. Investicinės akcinės bendrovės, įsteigtos valstybinio turto privatizavimo laikotarpiu įgyvendinant Valstybinio turto pirminio privatizavimo įstatymą, nepakeitusios savo įstatų ir nepersiregistravusios į investicines bendroves, turi būti likviduotos. Teismas Lietuvos banko siūlymu investicinės akcinės bendrovės likvidatoriumi paskiria valstybės įmonę Turto banką ir nustato likvidatoriaus atlyginimą. Asmenims, kurie buvo investicinės akcinės bendrovės likvidatoriai 2003 m. liepos 25 d., draudžiama atlikti sandorius dėl bendrovės turto, kol jos turtą perims valstybės įmonė Turto bankas. Likvidavimas vyksta Vyriausybės nustatyta tvarka.
+1. Investicinės akcinės bendrovės, įsteigtos valstybinio turto privatizavimo laikotarpiu įgyvendinant Valstybinio turto pirminio privatizavimo įstatymą, nepakeitusios savo įstatų ir nepersiregistravusios į investicines bendroves, turi būti likviduotos. Teismas Lietuvos banko siūlymu investicinės akcinės bendrovės likvidatoriumi paskiria centralizuotai valdomo valstybės turto valdytoją ir nustato likvidatoriaus atlyginimą. Asmenims, kurie buvo investicinės akcinės bendrovės likvidatoriai 2003 m. liepos 25 d., draudžiama atlikti sandorius dėl bendrovės turto tol, kol jos turtą perims centralizuotai valdomo valstybės turto valdytojas. Likvidavimas vyksta Vyriausybės nustatyta tvarka.
 
-2. Jei iki 2004 m. gegužės 1 d. kontroliuojančiosios investicinės bendrovės likvidavimas nėra pradėtas arba jos veiklos leidimas nėra panaikintas šio Įstatymo 6 straipsnio nustatyta tvarka, teismas Lietuvos banko siūlymu priima sprendimą šią investicinę bendrovę likviduoti, o likvidatoriumi paskiria valstybės įmonę Turto banką ir nustato likvidatoriaus atlyginimą.
+2. Jei iki 2004 m. gegužės 1 d. kontroliuojančiosios investicinės bendrovės likvidavimas nėra pradėtas arba jos veiklos leidimas nėra panaikintas šio Įstatymo 6 straipsnyje nustatyta tvarka, teismas Lietuvos banko siūlymu priima sprendimą šią investicinę bendrovę likviduoti, o likvidatoriumi paskiria centralizuotai valdomo valstybės turto valdytoją ir nustato likvidatoriaus atlyginimą.
 
-3. Jei per dvejus metus nuo visuotinio akcininkų susirinkimo sprendimo likviduoti kontroliuojančiąją investicinę bendrovę priėmimo dienos jos likvidavimas nėra baigtas (ji neišregistruota iš Juridinių asmenų registro), teismas Lietuvos banko siūlymu pakeičia likvidatorių – juo paskiria valstybės įmonę Turto banką ir nustato likvidatoriaus atlyginimą. Toms kontroliuojančiosioms investicinėms bendrovėms, kuriose sprendimai dėl likvidavimo buvo priimti iki 2003 m. liepos 25 d., ši dalis taikoma nuo 2012 m. sausio 1 d.
+3. Jei per dvejus metus nuo visuotinio akcininkų susirinkimo sprendimo likviduoti kontroliuojančiąją investicinę bendrovę priėmimo dienos jos likvidavimas nėra baigtas (ji neišregistruota iš Juridinių asmenų registro), teismas Lietuvos banko siūlymu pakeičia likvidatorių – juo paskiria centralizuotai valdomo valstybės turto valdytoją ir nustato likvidatoriaus atlyginimą. Toms kontroliuojančiosioms investicinėms bendrovėms, kuriose sprendimai dėl likvidavimo buvo priimti iki 2003 m. liepos 25 d., ši dalis taikoma nuo 2012 m. sausio 1 d.
 
 4. Investicinėms akcinėms bendrovėms iki jų išregistravimo iš Juridinių asmenų registro galioja investicinių akcinių bendrovių įstatų nuostatos, jeigu jos neprieštarauja šiam Įstatymui ir Akcinių bendrovių įstatymui.
 
 Straipsnio pakeitimai:
 [Nr. XI-1680](../../pakeitimai/2011/XI-1680.md), 2011-11-17, Žin., 2011, Nr. 146-6826 (2011-12-01); Žin., 2011, Nr. 155-0 (2011-12-20), i. k. 1111010ISTA0XI-1680
+[Nr. XII-797](../../pakeitimai/2014/XII-797.md), 2014-03-20, paskelbta TAR 2014-04-03, i. k. 2014-04026
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -248,3 +249,8 @@ Lietuvos Respublikos kontroliuojančiųjų investicinių bendrovių įstatymo 4,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1680](../../pakeitimai/2011/XI-1680.md), 2011-11-17, Žin., 2011, Nr. 146-6826 (2011-12-01); Žin., 2011, Nr. 155-0 (2011-12-20), i. k. 1111010ISTA0XI-1680
 Lietuvos Respublikos kontroliuojančiųjų investicinių bendrovių įstatymo 2, 3, 4, 7, 9, 15, 17, 18 ir 19 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-797](../../pakeitimai/2014/XII-797.md), 2014-03-20, paskelbta TAR 2014-04-03, i. k. 2014-04026
+Lietuvos Respublikos kontroliuojančiųjų investicinių bendrovių įstatymo Nr. IX-1710 19 straipsnio pakeitimo
