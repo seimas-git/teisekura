@@ -330,7 +330,11 @@ ANTSTOLIO VEIKLA
 
 4) aukciono tvarka realizuoti įkeistą kilnojamąjį turtą;
 
-5) tarpininkauti vykdant turtines prievoles.
+5) tarpininkauti vykdant turtines prievoles;
+
+6) bankroto administravimo paslaugas.
+Papildyta straipsnio punktu:
+[Nr. XII-806](../../pakeitimai/2014/XII-806.md), 2014-03-27, paskelbta TAR 2014-04-11, i. k. 2014-04325
 
 3. Paslaugų teikimas neturi trukdyti atlikti įstatymų nustatytas funkcijas. Teikdamas paslaugas, antstolis privalo vengti interesų konflikto ar kitų aplinkybių, kurios galėtų kelti abejonių antstolio objektyvumu ir nešališkumu atliekant įstatymų nustatytas funkcijas. Visais atvejais antstolis privalo teikti pirmumą įstatymų nustatytoms funkcijoms. Antstolis negali teikti mokamų paslaugų vykdomosiose bylose, jeigu tuos pačius veiksmus jis turi atlikti priverstinio vykdymo priemonėmis. Atliekant funkcijas ir teikiant paslaugas, turi būti užtikrintas funkcijų atlikimo ir paslaugų teikimo atribojimas.
 
@@ -797,3 +801,8 @@ Lietuvos Respublikos antstolių įstatymo papildymo 43-1 straipsniu įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2317](../../pakeitimai/2012/XI-2317.md), 2012-11-06, Žin., 2012, Nr. 132-6645 (2012-11-15), i. k. 1121010ISTA0XI-2317
 Lietuvos Respublikos antstolių įstatymo 8 ir 47 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-806](../../pakeitimai/2014/XII-806.md), 2014-03-27, paskelbta TAR 2014-04-11, i. k. 2014-04325
+Lietuvos Respublikos antstolių įstatymo Nr. IX-876 21 straipsnio pakeitimo įstatymas
