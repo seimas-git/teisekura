@@ -140,6 +140,10 @@ Vilnius
 
 7) akcinė bendrovė Giraitės ginkluotės gamykla.
 
+8) akcinė bendrovė AB „Amber Grid.
+Papildyta straipsnio punktu:
+[Nr. XII-853](../../pakeitimai/2014/XII-853.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04861
+
 2. Vandens tiekimo ir nuotekų šalinimo paslaugas teikiančios įmonės, nurodytos šio straipsnio 1 dalies 6 punkte, nuosavybės teise turi priklausyti valstybei ar savivaldybei arba valstybei ar savivaldybei turi priklausyti daugiau kaip 3/4 balsų visuotiniame akcininkų susirinkime suteikiančių šių įmonių akcijų.
 
 3. Vyriausybė ir valstybės institucijos, priimdamos sprendimus ir sudarydamos susitarimus, valstybės akcijų valdytojai, priimdami sprendimus, sudarydami susitarimus ir įgyvendindami 4 straipsnio 1 dalies 10 punkte nurodyto nacionalinio investuotojo akcininko teises, ta apimtimi, kiek yra valstybei nuosavybės teise priklausančių akcijų, užtikrina, kad šio straipsnio 1 dalies 3 punkte nurodytos projekto įgyvendinimo bendrovės kapitale dalyvaujant strateginiam investuotojui ir (arba) strateginiams partneriams (ir (arba) jų kontroliuojamiems asmenims) būtų apsaugoti esminiai nacionalinio saugumo ir valstybės interesai. Esminiai nacionalinio saugumo ir valstybės interesai yra apsaugomi atliekant potencialių šio straipsnio 1 dalies 3 punkte nurodytos projekto įgyvendinimo bendrovės dalyvių atitikties nacionalinio saugumo interesams įvertinimą, kai to reikalaujama pagal šio įstatymo 7 straipsnį.
@@ -319,3 +323,8 @@ Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2087](../../pakeitimai/2012/XI-2087.md), 2012-06-21, Žin., 2012, Nr. 76-3931 (2012-06-30), i. k. 1121010ISTA0XI-2087
 Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-853](../../pakeitimai/2014/XII-853.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04861
+Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo Nr. IX-1132 5 straipsnio pakeitimo įstatymas
