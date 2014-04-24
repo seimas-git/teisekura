@@ -193,7 +193,9 @@ VALSTYBINĖ INVESTAVIMO POLITIKA
 
 2. Valstybė remia investicijas 13 straipsnyje nustatytais būdais, kai:
 
-1) šio įstatymo 13 straipsnio 1 dalies 6 punkte nustatyta minimali kapitalo investicijų suma yra investuojama į priemones perspektyvių pramonės šakų įmonių technologijoms atnaujinti ir modernizuoti, šalies ekologinei situacijai gerinti, smulkiam ir vidutiniam verslui plėtoti;
+1) šio įstatymo 13 straipsnio 1 dalies 6 punkte nustatyta minimali investicijų suma yra investuojama į priemones perspektyvių ūkio šakų įmonių technologijoms atnaujinti ir modernizuoti, šalies ekologinei situacijai gerinti, smulkiajam ir vidutiniam verslui plėtoti;
+Straipsnio punkto pakeitimai:
+[Nr. XII-852](../../pakeitimai/2014/XII-852.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04863
 
 2) investuojama į plyną lauką;
 
@@ -205,9 +207,11 @@ VALSTYBINĖ INVESTAVIMO POLITIKA
 
 6) investuojama į inovacijas, žinių ekonomikos branduolius – klasterius (geografines tarpusavyje sujungtas tam tikros srities įmonių ir institucijų santalkas);
 
-7) investuojama į įsteigimą ne mažiau kaip 20 išlaikomų ne mažiau kaip trejus metus darbo vietų, į kurių kiekvieną įdarbinto asmens atitinkamų metų vidutinis darbo užmokestis būtų ne mažesnis kaip Lietuvos statistikos departamento skelbiamas tų metų šalies ūkio vidutinis mėnesinis darbo užmokestis.
+7) investuojama į įsteigimą naujų ne trumpiau kaip trejus metus išlaikomų darbo vietų, kuriose įdarbintų ne mažiau kaip 20 asmenų atitinkamų metų vidutinis darbo užmokestis būtų ne mažesnis kaip Lietuvos statistikos departamento skelbiamas savivaldybės, kurioje investuojama, vidutinis mėnesinis darbo užmokestis.
 Papildyta straipsnio punktu:
 [Nr. XI-2224](../../pakeitimai/2012/XI-2224.md), 2012-09-20, Žin., 2012, Nr. 111-5634 (2012-09-26), i. k. 1121010ISTA0XI-2224
+Straipsnio punkto pakeitimai:
+[Nr. XII-852](../../pakeitimai/2014/XII-852.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04863
 
 Straipsnio dalies pakeitimai:
 [Nr. IX-1645](../../pakeitimai/2003/IX-1645.md), 2003-06-24, Žin., 2003, Nr. 69-3119 (2003-07-10), i. k. 1031010ISTA0IX-1645
@@ -231,10 +235,11 @@ Straipsnio punkto pakeitimai:
 
 5) dėl ne mažesnių kaip 200 mln. litų ir atitinkančių Lietuvos Respublikos Vyriausybės nustatytus kriterijus investicijų Vyriausybės ar jos įgaliotos institucijos iki 2001 m. rugsėjo 1 d. sudarytos su strateginiais investuotojais investicijų sutartys vykdomos pagal jose nustatytas specialias investavimo ir verslo sąlygas;
 
-6) dėl ne mažesnių kaip 5 mln. litų kapitalo investicijų ir šio įstatymo 12 straipsnio 2 dalies 7 punkte nurodytų investicijų Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija Lietuvos Respublikos civilinio kodekso nustatyta tvarka sudaro su investuotojais investicijų sutartis, kuriose nustatomos specialios investavimo ir verslo sąlygos;
+6) dėl ne mažesnių kaip 5 mln. litų vertės privačių investicijų į investicijų projektą ir šio įstatymo 12 straipsnio 2 dalies 7 punkte nurodytų investicijų Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija Lietuvos Respublikos civilinio kodekso nustatyta tvarka sudaro su investuotojais investicijų sutartis, kuriose nustatomos specialios investavimo ir verslo sąlygos;
 Straipsnio punkto pakeitimai:
 [Nr. XI-1116](../../pakeitimai/2010/XI-1116.md), 2010-11-12, Žin., 2010, Nr. 139-7100 (2010-11-27), i. k. 1101010ISTA0XI-1116
 [Nr. XI-2224](../../pakeitimai/2012/XI-2224.md), 2012-09-20, Žin., 2012, Nr. 111-5634 (2012-09-26), i. k. 1121010ISTA0XI-2224
+[Nr. XII-852](../../pakeitimai/2014/XII-852.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04863
 
 7) investicijoms į savivaldybės infrastruktūrą, gamybos ar paslaugų sritį savivaldybė sudaro investicijų sutartis, atitinkančias savivaldybės tarybos nustatytus kriterijus. Specialios investavimo, verslo ar sklypo parinkimo sąlygos tokiose sutartyse nustatomos pagal savivaldybės kompetenciją;
 
@@ -445,3 +450,8 @@ Lietuvos Respublikos investicijų įstatymo 12, 13 straipsnių pakeitimo ir papi
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-283](../../pakeitimai/2013/XII-283.md), 2013-05-09, Žin., 2013, Nr. 54-2688 (2013-05-25), i. k. 1131010ISTA0XII-283
 Lietuvos Respublikos investicijų įstatymo 2 ir 13 straipsnių papildymo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-852](../../pakeitimai/2014/XII-852.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04863
+Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 12 ir 13 straipsnių pakeitimo įstatymas
