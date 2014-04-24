@@ -33,7 +33,9 @@ BENDROSIOS NUOSTATOS
 
 7. Žemės verčių zonų žemėlapis – žemėlapis, kuriame, atlikus masinį žemės vertinimą, pažymėtos skirtingą vidutinę vertę turinčios zonos (teritorijos), zonų žemės vertės rodikliai ir duomenys, reikalingi atskirų žemės sklypų vidutinei rinkos vertei apskaičiuoti.
 
-8. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos (prioriteto tvarka) Lietuvos Respublikos mokesčių administravimo įstatyme (toliau – Mokesčių administravimo įstatymas), kituose mokesčių įstatymuose, Lietuvos Respublikos žemės įstatyme ir Lietuvos Respublikos civiliniame kodekse. Šiame įstatyme nurodytos pagrindinės žemės naudojimo paskirtys, būdai ir pobūdžiai atitinka registruojamus Nekilnojamojo turto registre.
+8. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos (prioriteto tvarka) Lietuvos Respublikos mokesčių administravimo įstatyme (toliau – Mokesčių administravimo įstatymas), kituose mokesčių įstatymuose, Lietuvos Respublikos žemės įstatyme ir Lietuvos Respublikos civiliniame kodekse. Šiame įstatyme nurodytos pagrindinės žemės naudojimo paskirtys ir būdai atitinka registruojamus Nekilnojamojo turto registre.
+Straipsnio dalies pakeitimai:
+[Nr. XII-846](../../pakeitimai/2014/XII-846.md), 2014-04-24, paskelbta TAR 2014-05-02, i. k. 2014-05002
 
 3 straipsnis. Mokesčio mokėtojas
 
@@ -59,7 +61,9 @@ Mokesčio bazė yra žemės mokestinė vertė.
 
 1) pagrindinę žemės naudojimo paskirtį;
 
-2) žemės sklypo naudojimo būdą ir pobūdį;
+2) žemės sklypo naudojimo būdą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-846](../../pakeitimai/2014/XII-846.md), 2014-04-24, paskelbta TAR 2014-05-02, i. k. 2014-05002
 
 3) žemės sklypo naudojimą arba nenaudojimą;
 
@@ -124,7 +128,9 @@ II SKYRIUS
 
 1) turto vertinimo įmonės, tvarkančios Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą (toliau – turto vertinimo įmonė), nustatyta žemės vidutinė rinkos vertė skiriasi nuo individualiu žemės vertinimu nustatytos žemės vertės daugiau kaip 20 procentų ir
 
-2) turto vertinimo įmonės nustatytos žemės vidutinės rinkos vertės ir individualiu žemės vertinimu nustatytos žemės vertės skirtumas susidarė ne dėl žemės naudojimo ne pagal numatytą paskirtį, būdą, pobūdį, disponavimo ja suvaržymų dėl hipotekos ar kitų savininko prievolių, ir
+2) turto vertinimo įmonės nustatytos žemės vidutinės rinkos vertės ir individualiu žemės vertinimu nustatytos žemės vertės skirtumas susidarė ne dėl žemės naudojimo ne pagal numatytą paskirtį, būdą, disponavimo ja suvaržymų dėl hipotekos ar kitų savininko prievolių, ir
+Straipsnio punkto pakeitimai:
+[Nr. XII-846](../../pakeitimai/2014/XII-846.md), 2014-04-24, paskelbta TAR 2014-05-02, i. k. 2014-05002
 
 3) individualaus žemės vertinimo ataskaita atitinka Vyriausybės nustatytus reikalavimus.
 
@@ -233,3 +239,8 @@ Lietuvos Respublikos žemės mokesčio įstatymo 6 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1829](../../pakeitimai/2011/XI-1829.md), 2011-12-21, Žin., 2011, Nr. 163-7743 (2011-12-31), i. k. 1111010ISTA0XI-1829
 Lietuvos Respublikos žemės mokesčio įstatymo pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-846](../../pakeitimai/2014/XII-846.md), 2014-04-24, paskelbta TAR 2014-05-02, i. k. 2014-05002
+Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 2, 6 ir 9 straipsnių pakeitimo įstatymas
