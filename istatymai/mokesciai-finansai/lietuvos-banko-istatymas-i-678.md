@@ -35,11 +35,11 @@ turtas jam priklauso nuosavybės teise. Lietuvos bankas savo turtą valdo,
 naudoja ir juo disponuoja pagal Europos Sąjungos teisės aktus ir šį įstatymą.
 3. Lietuvos
 banką steigia ir likviduoja Seimas.
-1 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 1
 straipsnis. Lietuvos bankas
 1. Lietuvos
@@ -48,10 +48,10 @@ priklauso Lietuvos valstybei. Lietuvos bankas yra sudedamoji Europos centrinių
 bankų sistemos dalis ir Europos centrinių bankų sistemos tikslų siekia bei
 uždavinius vykdo vadovaudamasis Europos centrinio banko gairėmis ir nurodymais.
 Lietuvos bankas savo funkcijas atlieka ir veiklą vykdo tiek, kiek tai
-neprieštarauja Europos centrinio banko ir Europos centrinių bankų sistemos
-tikslams ir Europos Sąjungos teisės aktams, tarp jų Europos centrinio banko
-teisės aktams. Lietuvos banko veiklos reglamentavimas suderintas su šio
-įstatymo priede nurodytais Europos Sąjungos teisės aktais.
+neprieštarauja Europos centrinio banko ir Europos centrinių bankų sistemos tikslams
+ir Europos Sąjungos teisės aktams, tarp jų Europos centrinio banko teisės
+aktams. Lietuvos banko veiklos reglamentavimas suderintas su šio įstatymo
+priede nurodytais Europos Sąjungos teisės aktais.
 2. Lietuvos
 valstybės nuosavybę Lietuvos banke išreiškia Lietuvos banko kapitalas. Lietuvos
 banko turtas jam priklauso nuosavybės teise. Lietuvos bankas savo turtą valdo,
@@ -124,11 +124,11 @@ institucijose.
 
 6
 straipsnis. Išimtinė Lietuvos banko teisė leisti pinigus
-6 straipsnio
-pavadinimo redakcija nuo dienos, nuo kurios Europos Sąjungos
-Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
-Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
-pirmojoje pastraipoje nustatytą procedūrą:
+Pavadinimo
+redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
+panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
+veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą:
 6
 straipsnis. Banknotų ir monetų išleidimas
 
@@ -146,14 +146,14 @@ naikinimo tvarką, Lietuvos Respublikos banknotų ir monetų atvaizdų naudojimo
 tvarką, sudaro atsarginius banknotų ir monetų fondus, atlieka Lietuvos
 Respublikos pinigų ir Europos Sąjungos bendros valiutos banknotų ir monetų
 ekspertizę.
-1 dalies redakcija
-nuo dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
 dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
 nustatytą procedūrą:
-1. Lietuvos bankas,
-laikydamasis Sutarties dėl Europos Sąjungos veikimo reikalavimų, turi
-teisę išleisti banknotus ir monetas.
+1. Lietuvos
+bankas, laikydamasis Sutarties dėl Europos Sąjungos veikimo reikalavimų,
+turi teisę išleisti banknotus ir monetas.
 
 2. Lietuvos bankas yra
 nacionalinis analizės centras ir nacionalinis monetų analizės centras Lietuvos
@@ -169,8 +169,8 @@ Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
-[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 [Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
+[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 
 7
 straipsnis. Lietuvos banko pagrindinis tikslas
@@ -180,11 +180,11 @@ Pagrindinis Lietuvos banko tikslas – palaikyti kainų stabilumą.
 bankas pagal savo kompetenciją palaiko Lietuvos Respublikos Vyriausybės
 ekonominę politiką, kiek ji neprieštarauja Lietuvos
 banko pagrindiniam tikslui.
-7 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 7 straipsnis.
 Lietuvos banko pagrindinis tikslas
 1. Vadovaujantis Sutartimi dėl Europos Sąjungos
@@ -206,8 +206,8 @@ Straipsnio pakeitimai:
 straipsnis. Lietuvos banko funkcijos ir veikla
 1. Lietuvos
 bankas, įgyvendindamas pagrindinį tikslą, atlieka šias funkcijas:
-1) vykdo Lietuvos
-Respublikos pinigų emisiją;
+1) vykdo
+Lietuvos Respublikos pinigų emisiją;
 2) formuoja ir
 vykdo pinigų politiką;
 3) nustato lito
@@ -218,8 +218,8 @@ naudoja Lietuvos banko užsienio atsargas ir jomis disponuoja;
 valstybės iždo agento funkcijas;
 6) atlieka
 finansų rinkos priežiūrą;
-7) ne
-teismo tvarka nagrinėja vartotojų ir finansų rinkos dalyvių ginčus;
+7) ne teismo
+tvarka nagrinėja vartotojų ir finansų rinkos dalyvių ginčus;
 8)
 skatina patvarų ir veiksmingą mokėjimo ir vertybinių popierių atsiskaitymo
 sistemų veikimą;
@@ -232,11 +232,11 @@ mokėjimų balansą.
 Lietuvos bankas vykdo veiklą, reikalingą šio straipsnio 1 dalyje numatytoms
 funkcijoms įgyvendinti ir tam reikalingai infrastruktūrai sukurti bei
 palaikyti.
-8 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 8
 straipsnis. Lietuvos banko funkcijos ir veikla
 1. Vykdydamas
@@ -293,9 +293,9 @@ Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
 [Nr. XI-556](../../pakeitimai/2009/XI-556.md), 2009-12-10, Žin., 2009, Nr. 153-6894 (2009-12-28)
+[Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
 [Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10, Žin., 2009, Nr. 153-6895 (2009-12-28)
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
-[Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
 
 9
 straipsnis. Lietuvos banko teisės aktai
@@ -317,13 +317,13 @@ valdybos pirmininkas, du jo pavaduotojai ir du valdybos nariai.
 pirmininku, jo pavaduotojais ir valdybos nariais gali būti tik Lietuvos
 Respublikos piliečiai, jeigu jiems iki paskyrimo dienos nesukakę 65 metai.
 3. Lietuvos
-banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai gali dalyvauti valdant
-tarptautines finansų institucijas, kurių narė yra Lietuvos Respublika ar
-Lietuvos bankas.
+banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai gali dalyvauti
+valdant tarptautines finansų institucijas, kurių narė yra Lietuvos Respublika
+ar Lietuvos bankas.
 4. Lietuvos banko valdybos
 pirmininką penkeriems metams skiria ir atleidžia
 prieš terminą Seimas Respublikos Prezidento teikimu.
-*5. Lietuvos
+5. Lietuvos
 banko valdybos pirmininko pavaduotojus ir valdybos narius šešeriems metams
 skiria ir atleidžia prieš terminą Respublikos Prezidentas Lietuvos banko
 valdybos pirmininko teikimu.
@@ -331,42 +331,55 @@ valdybos pirmininko teikimu.
 banko valdybos pirmininkas į šias pareigas gali būti skiriamas neribojant
 kadencijų skaičiaus. Valdybos pirmininko pavaduotojai ir valdybos nariai į šias
 pareigas gali būti skiriami ne daugiau kaip dvi kadencijas iš eilės.
-*7. Lietuvos banko valdybos
+7. Lietuvos banko valdybos
 pirmininko pavaduotojų ir valdybos narių atlyginimo dydį, neviršijantį 90
 procentų Lietuvos banko valdybos pirmininko atlyginimo dydžio, nustato Lietuvos
 banko valdyba.
+Pastaba. 5 ir 7 dalys taikomos po
+įstatymo Nr. XI-1319
+įsigaliojimo paskirtiems Lietuvos banko valdybos pirmininko pavaduotojams ir
+valdybos nariams.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14, Žin., 2011, Nr. 46-2158 (2011-04-16)
-*Pastaba: taikoma po įstatymo Nr. XI-1319
-įsigaliojimo paskirtiems Lietuvos banko valdybos pirmininko pavaduotojams ir
-valdybos nariams.
 
 11
 straipsnis. Lietuvos banko valdybos funkcijos ir veikla
 1. Lietuvos banko valdyba:
 1) nustato
 Lietuvos banko pinigų politikos programą;
+Netenka galios
+nuo dienos, nuo kurios Europos Sąjungos Taryba
+panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
+veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą.
+
 2) nustato
 rediskonto, paskolų, indėlių, atviros rinkos operacijų Lietuvos banke ir
 kredito įstaigų privalomųjų atsargų sudarymo bei laikymo Lietuvos banke tvarką,
 nustato kitų pinigų politikos priemonių taikymo tvarką;
-3) nustato lito
-kurso reguliavimo sistemą ir oficialaus lito kurso skaičiavimo tvarką;
-1 dalies 1, 2 ir
-3 punktai netenka galios nuo dienos, nuo kurios
-Europos Sąjungos Taryba panaikina išlygą dėl Lietuvos Respublikos pagal
-Sutarties dėl Europos Sąjungos veikimo 140 straipsnio 1 dalies pirmajame
-sakinyje ir 2 dalies pirmojoje pastraipoje nustatytą procedūrą.
-
-4) nustato
-Lietuvos banko užsienio atsargų valdymo, naudojimo ir disponavimo jomis
-principus ir tvarką;
-1 dalies 4
-punkto redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
+Netenka galios
+nuo dienos, nuo kurios Europos Sąjungos Taryba
 panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
 veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+pastraipoje nustatytą procedūrą.
+
+3) nustato lito
+kurso reguliavimo sistemą ir oficialaus lito kurso skaičiavimo tvarką;
+Netenka galios
+nuo dienos, nuo kurios Europos Sąjungos Taryba
+panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
+veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą.
+
+4) nustato
+Lietuvos banko užsienio atsargų valdymo, naudojimo ir disponavimo jomis principus
+ir tvarką;
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 4) nustato
 užsienio atsargų, kurios Europos Sąjungos teisės aktų nustatyta tvarka nebuvo
 perduotos Europos centriniam bankui, valdymo, naudojimo ir disponavimo jomis
@@ -376,8 +389,8 @@ taikomus nacionalinių centrinių bankų užsienio atsargoms;
 5) nustato
 Lietuvos banko išleidžiamų skolos vertybinių popierių emisijos ir apyvartos
 tvarką;
-1 dalies 5 punktas
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
+Netenka galios
+nuo dienos, nuo kurios Europos Sąjungos Taryba
 panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
 veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
 pastraipoje nustatytą procedūrą.
@@ -389,17 +402,23 @@ finansų rinkos priežiūros politiką;
 8) sprendžia klausimus dėl
 Lietuvos banko dalyvavimo tarptautiniuose bankuose ir kitose tarptautinėse
 finansų institucijose, jei tai susiję su Lietuvos banko funkcijomis;
-9) sprendžia
-pinigų išleidimo ir išėmimo iš apyvartos bei kitus su tuo susijusius klausimus,
-nustatytus šio įstatymo 6 straipsnyje;
-1 dalies 8 ir 9
-punktų redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 8) Europos
 centriniam bankui pritarus, sprendžia klausimus dėl Lietuvos banko dalyvavimo
 tarptautinėse pinigų institucijose;
+
+9) sprendžia
+pinigų išleidimo ir išėmimo iš apyvartos bei kitus su tuo susijusius klausimus,
+nustatytus šio įstatymo 6 straipsnyje;
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140 straipsnio
+1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje nustatytą
+procedūrą:
 9) laikydamasi Sutarties dėl Europos Sąjungos
 veikimo reikalavimų, sprendžia banknotų ir
 monetų išleidimo, išėmimo iš apyvartos ir kitus su tuo susijusius klausimus;
@@ -415,8 +434,9 @@ Lietuvos banko struktūrą;
 13) šio įstatymo
 42 straipsnio 1 dalyje nurodytiems finansų rinkos dalyviams (toliau –
 prižiūrimi finansų rinkos dalyviai) taiko įstatymų nustatytas poveikio
-priemones, finansų rinką reglamentuojančiuose teisės aktuose nustatytus nurodymus,
-įpareigojimus, draudimus ir kitas kitiems asmenims privalomas vykdyti priemones;
+priemones, finansų rinką reglamentuojančiuose teisės aktuose nustatytus
+nurodymus, įpareigojimus, draudimus ir kitas kitiems asmenims privalomas
+vykdyti priemones;
 14) kreipiasi į
 teismą dėl bankroto bylų iškėlimo prižiūrimiems finansų rinkos dalyviams;
 15) tvirtina
@@ -425,17 +445,23 @@ Lietuvos banko biudžetą;
 16) nustato
 Lietuvos banko finansinės apskaitos politiką, tvirtina metinių finansinių
 ataskaitų rinkinį ir finansinių metų pelno paskirstymą;
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
+16) vadovaudamasi Europos
+centrinio banko teisės aktų reikalavimais, nustato Lietuvos banko finansinės
+apskaitos politiką, tvirtina metinių finansinių ataskaitų rinkinį ir finansinių
+metų pelno paskirstymą, kaip nustatyta šio įstatymo 23 straipsnio 3 dalyje;
+
 17) nustato Lietuvos banko turto valdymo,
 naudojimo ir disponavimo juo tvarką ir sąlygas, taip pat pirkimų tvarką;
-1 dalies 16 ir
-17 punktų redakcija nuo dienos, nuo kurios Europos Sąjungos
-Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
-Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
-pirmojoje pastraipoje nustatytą procedūrą:
-16) vadovaudamasi Europos centrinio
-banko teisės aktų reikalavimais, nustato Lietuvos banko finansinės apskaitos
-politiką, tvirtina metinių finansinių ataskaitų rinkinį ir finansinių metų
-pelno paskirstymą, kaip nustatyta šio įstatymo 23 straipsnio 3 dalyje;
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 17)
 nustato Lietuvos banko turto valdymo, naudojimo ir disponavimo juo tvarką,
 kurios pagrindinis principas – siekti Europos centrinių bankų sistemos
@@ -455,11 +481,11 @@ kitą veiklą, susijusią su Lietuvos banko pagrindinio tikslo įgyvendinimu.
 2. Lietuvos
 banko valdyba gali dalį savo funkcijų, nustatytų šio straipsnio 1 dalies 5, 8,
 11, 13, 17, 18 ir 19 punktuose, pavesti vykdyti valdybos pirmininkui.
-2 dalies
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 2. Lietuvos
 banko valdyba gali dalį savo funkcijų pavesti vykdyti valdybos pirmininkui,
 išskyrus šio straipsnio 1 dalies 4, 6, 7, 9, 10, 12, 13, 14, 15, 16, 18 ir 19
@@ -475,11 +501,11 @@ Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
 [Nr. XI-1320](../../pakeitimai/2011/XI-1320.md), 2011-04-14, Žin., 2011, Nr. 46-2159 (2011-04-16)
+[Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
 [Nr. XI-202](../../pakeitimai/2009/X-569--2009-04-04.md), 2009-03-19, Žin., 2009, Nr. 38-1441 (2009-04-04)
 [Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10, Žin., 2009, Nr. 153-6895 (2009-12-28)
 [Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14, Žin., 2011, Nr. 46-2158 (2011-04-16)
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
-[Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
 
 12
 straipsnis. Lietuvos banko valdybos narių atleidimas iš pareigų
@@ -501,10 +527,10 @@ pirmininkas sprendimą dėl atleidimo prieš terminą turi teisę per du mėnesi
 nuo sprendimo paskelbimo dienos arba nuo pranešimo apie jį gavimo dienos, arba,
 jei to nebuvo padaryta, nuo tos dienos, kurią ieškovas apie jį sužinojo,
 apskųsti Europos Sąjungos Teisingumo Teismui, motyvuodamas Sutarties dėl
-Europos Sąjungos veikimo ar kitos teisės normos, susijusios su minėtos sutarties
-taikymu, pažeidimu. Lietuvos banko valdybos pirmininko pavaduotojai ir valdybos
-nariai sprendimą dėl atleidimo prieš terminą turi teisę apskųsti Vilniaus
-apygardos teismui.
+Europos Sąjungos veikimo ar kitos teisės normos, susijusios su minėtos
+sutarties taikymu, pažeidimu. Lietuvos banko valdybos pirmininko pavaduotojai
+ir valdybos nariai sprendimą dėl atleidimo prieš terminą turi teisę apskųsti
+Vilniaus apygardos teismui.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
@@ -574,21 +600,21 @@ pareigas, privalo vengti viešųjų ir privačių interesų konflikto, kuris kil
 dėl jų naujos veiklos. Ketindami imtis tokios veiklos, kuri, jų manymu, galėtų
 kelti viešųjų ir privačių interesų konfliktą, prieš įsipareigodami jos imtis,
 jie raštu apie tai informuoja Lietuvos banko valdybą ir prašo jos nuomonės.
-*3.
+3.
 Lietuvos banko valdybos pirmininkui, jo pavaduotojams ir valdybos nariams
 nustojus eiti pareigas išmokama išeitinė kompensacija. Ši kompensacija išmokama
 tiek vidutinių mėnesinių atlyginimų dydžio, kiek metų nepertraukiamai truko jų
 kadencija Lietuvos banke, bet ne daugiau kaip penkių vidutinių mėnesinių
 atlyginimų. Išeitinė kompensacija nemokama nustojus eiti pareigas dėl
 pripažinimo kaltu padarius sunkų nusižengimą.
+Pastaba. 3 dalis taikoma įstatymo
+Nr. XI-1319
+įsigaliojimo dieną ir po to pradedančiam eiti pareigas Lietuvos banko valdybos
+pirmininkui ir po šio įstatymo įsigaliojimo paskirtiems Lietuvos banko valdybos
+pirmininko pavaduotojams ir valdybos nariams.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
-[Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14,
-Žin., 2011, Nr. 46-2158 (2011-04-16)
-*Pastaba: taikoma įstatymo Nr. XI-1319 įsigaliojimo
-dieną ir po to pradedančiam eiti pareigas Lietuvos banko valdybos pirmininkui
-ir po šio įstatymo įsigaliojimo paskirtiems Lietuvos banko valdybos pirmininko
-pavaduotojams ir valdybos nariams.
+[Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14, Žin., 2011, Nr. 46-2158 (2011-04-16)
 
 17
 straipsnis. Lietuvos banko valdybos pirmininkas
@@ -609,24 +635,26 @@ valdybos pirmininko, jo pavaduotojų ir valdybos narių pasiskirstymą pareigomi
 Lietuvos banko struktūrinių padalinių nuostatus;
 7) atlieka kitas
 Lietuvos banko valdybos pavestas funkcijas.
-2. Kai Lietuvos banko
-valdybos pirmininko nėra, Lietuvos banko valdybos pirmininko pareigas jo
+2. Kai Lietuvos
+banko valdybos pirmininko nėra, Lietuvos banko valdybos pirmininko pareigas jo
 pavedimu eina vienas iš pavaduotojų ar vienas iš valdybos narių.
 3.
 Lietuvos banko valdybos pirmininkas, jo pavaduotojas arba valdybos narys turi teisę
 dalyvauti Lietuvos Respublikos Vyriausybės posėdžiuose patariamojo balso teise.
-*4. Lietuvos banko valdybos pirmininko atlyginimas
+4. Lietuvos banko valdybos pirmininko atlyginimas
 lygus penkiems piniginio tarpininkavimo įstaigų darbuotojų vidutiniams
 mėnesiniams darbo užmokesčiams, skelbiamiems Lietuvos statistikos departamento.
-*5. Lietuvos banko valdybos pirmininkui atstovavimo
+5. Lietuvos banko valdybos pirmininkui atstovavimo
 šalyje ir užsienyje išlaidoms finansuoti neatsiskaitytinai kas mėnesį skiriama
 15 procentų jo darbo užmokesčio dydžio suma.
+Pastaba. 4 ir 5 dalys taikomos
+įstatymo Nr. XI-1319
+įsigaliojimo dieną ir po to pradedančiam eiti pareigas Lietuvos banko valdybos
+pirmininkui.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. XI-1118](../../pakeitimai/2010/XI-1118.md), 2010-11-12, Žin., 2010, Nr. 139-7102 (2010-11-27)
 [Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14, Žin., 2011, Nr. 46-2158 (2011-04-16)
-*Pastaba: taikoma įstatymo Nr. XI-1319 įsigaliojimo
-dieną ir po to pradedančiam eiti pareigas Lietuvos banko valdybos pirmininkui.
 
 18
 straipsnis. Lietuvos banko tarnautojai
@@ -691,40 +719,52 @@ svarbą nesudaro valstybės ir tarnybos paslapties, tačiau kurios neteisėtas
 atskleidimas arba praradimas gali turėti neigiamų padarinių Lietuvos banko
 funkcionavimui ir jo vykdomai veiklai, pakenkti teisėtiems kitų asmenų
 interesams.
-3. Valstybės,
-tarnybos ir banko paslaptis sudarančios informacijos detalius sąrašus tvirtina
-Lietuvos banko valdybos pirmininkas. Valstybės ir tarnybos paslaptis
-sudarančios informacijos detalūs sąrašai tvirtinami ir keičiami Lietuvos
-Respublikos valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka.
-4. Susipažinimo
-su banko paslaptį sudarančia informacija bei jos naudojimo tvarką tvirtina
-Lietuvos banko valdybos pirmininkas.
-2, 3 ir 4 dalių
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 2. Banko
 paslaptis
 – tai
 bet kokia nevieša su Europos centrinių bankų sistema susijusi informacija ir
 kita Lietuvos banko veikloje naudojama informacija, kuri pagal savo svarbą
-nesudaro valstybės ir tarnybos paslapties, tačiau kurios neteisėtas
-atskleidimas arba praradimas gali turėti neigiamų padarinių Lietuvos banko
-funkcionavimui ir jo vykdomai veiklai, pakenkti teisėtiems kitų asmenų
-interesams.
+nesudaro valstybės ir tarnybos paslapties, tačiau kurios neteisėtas atskleidimas
+arba praradimas gali turėti neigiamų padarinių Lietuvos banko funkcionavimui ir
+jo vykdomai veiklai, pakenkti teisėtiems kitų asmenų interesams.
+
+3. Valstybės,
+tarnybos ir banko paslaptis sudarančios informacijos detalius sąrašus tvirtina
+Lietuvos banko valdybos pirmininkas. Valstybės ir tarnybos paslaptis
+sudarančios informacijos detalūs sąrašai tvirtinami ir keičiami Lietuvos
+Respublikos valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka.
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 3.
 Valstybės ir tarnybos paslaptis sudarančios informacijos detalius sąrašus
 tvirtina Lietuvos banko valdybos pirmininkas. Valstybės ir tarnybos paslaptis
 sudarančios informacijos detalūs sąrašai tvirtinami ir keičiami Lietuvos
 Respublikos valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka.
+
+4. Susipažinimo
+su banko paslaptį sudarančia informacija bei jos naudojimo tvarką tvirtina
+Lietuvos banko valdybos pirmininkas.
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140 straipsnio
+1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje nustatytą
+procedūrą:
 4. Banko paslaptį
 sudarančios informacijos naudojimo tvarką tvirtina Lietuvos
 banko valdybos pirmininkas.
 
 5. Nagrinėjant
-bylas teismuose, banko paslaptį sudarančios informacijos apsaugai taikomos Lietuvos
-Respublikos įstatymų nuostatos, užtikrinančios komercinės paslapties apsaugą.
+bylas teismuose, banko paslaptį sudarančios informacijos apsaugai taikomos
+Lietuvos Respublikos įstatymų nuostatos, užtikrinančios komercinės paslapties
+apsaugą.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
@@ -735,8 +775,7 @@ SKIRSNIS
 LIETUVOS BANKO
 FINANSAI
 Skirsnio pavadinimas pakeistas:
-[Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05,
-Žin., 2004, Nr. 28-869 (2004-02-21)
+[Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 
 20
 straipsnis. Lietuvos banko kapitalas
@@ -746,11 +785,11 @@ banko kapitalą sudaro įstatinis kapitalas ir atsargos kapitalas.
 2.
 Įstatinis kapitalas – 200 mln. litų. Jis sudaromas iš Lietuvos valstybės lėšų
 ir (ar) Lietuvos banko pelno.
-2 dalies
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 2.
 Įstatinis kapitalas – 60 mln. eurų. Jis sudaromas iš Lietuvos valstybės lėšų ir
 (ar) Lietuvos banko pelno.
@@ -767,8 +806,7 @@ straipsnis. Lietuvos banko biudžetas
 Lietuvos bankas
 planuoja savo metinį biudžetą atsižvelgdamas į poreikius, susijusius su šiame
 įstatyme numatytų tikslų įgyvendinimu ir funkcijų atlikimu bei veikla. Biudžete
-numatomos operacinės išlaidos bei investicijos į materialųjį ir nematerialųjį
-turtą.
+numatomos operacinės išlaidos bei investicijos į materialųjį ir nematerialųjį turtą.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 
@@ -832,11 +870,11 @@ KETVIRTASIS
 SKIRSNIS
 LIETUVOS BANKO
 PINIGŲ POLITIKA
-Ketvirtojo
-skirsnio pavadinimo redakcija nuo dienos, nuo kurios
-Europos Sąjungos Taryba panaikina išlygą dėl Lietuvos Respublikos pagal
-Sutarties dėl Europos Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje
-ir 2 dalies pirmojoje pastraipoje nustatytą procedūrą:
+Pavadinimo
+redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
+panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
+veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą:
 KETVIRTASIS SKIRSNIS
 PINIGŲ
 POLITIKA
@@ -846,11 +884,11 @@ straipsnis. Pinigų politikos priemonės
 Vykdydamas
 pinigų politiką, Lietuvos bankas parenka ir nustato pinigų politikos priemones
 ir jų taikymo tvarką.
-25 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 25 straipsnis. Sąskaitų atidarymas ir pinigų
 politikos priemonės
 1.
@@ -884,11 +922,11 @@ bankas turi teisę savo nustatyta tvarka ir sąlygomis rediskontuoti kredito
 2. Lietuvos
 bankas nustato bendrą sumą rediskonto operacijoms bei maksimalią sumą
 kiekvienai kredito įstaigai atskirai.
-26 straipsnis
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+Straipsnis
+netenka galios nuo dienos, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -913,11 +951,11 @@ banko nustatytas sąlygas.
 3. Paskolos taip
 pat gali būti užtikrinamos valstybės garantija ar kredito įstaigos laidavimu ar
 garantija.
-27 straipsnis
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+Straipsnis
+netenka galios nuo dienos, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -927,11 +965,11 @@ straipsnis. Indėliai Lietuvos banke
 Lietuvos bankas
 turi teisę savo nustatyta tvarka ir sąlygomis priimti indėlius litais iš
 Lietuvos Respublikoje įregistruotų kredito įstaigų.
-28 straipsnis
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+Straipsnis
+netenka galios nuo dienos, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -953,11 +991,11 @@ nustato jų išleidimo ir apyvartos tvarką;
 terminuotuosius indėlius;
 4) perka ir
 parduoda užsienio valiutą, atlieka su ja kitas operacijas.
-29 straipsnis
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+Straipsnis
+netenka galios nuo dienos, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -970,11 +1008,11 @@ apskaičiuoto nuo įsipareigojimų, laikytų kaip privalomąsias atsargas.
 2. Privalomųjų
 atsargų normą, sudarymo ir laikymo tvarką, baudų ir delspinigių dydį už šių
 normų ir tvarkos nesilaikymą nustato Lietuvos bankas.
-30 straipsnis
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+Straipsnis
+netenka galios nuo dienos, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -985,11 +1023,11 @@ Savo
 pagrindiniam tikslui įgyvendinti Lietuvos bankas nustato lito kurso reguliavimo
 sistemą. Vadovaudamasis šia sistema, Lietuvos bankas nustato ir skelbia
 oficialų lito kursą užsienio valiutų atžvilgiu.
-31 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140 straipsnio
+1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje nustatytą
+procedūrą:
 31 straipsnis. Euro ir užsienio valiutų santykių
 nustatymas ir skelbimas
 1. Lietuvos bankas skelbia Lietuvos Respublikoje
@@ -1008,11 +1046,11 @@ straipsnis. Kitos pinigų politikos priemonės
 Savo
 pagrindiniam tikslui įgyvendinti Lietuvos bankas gali nustatyti bei taikyti ir
 kitas pinigų politikos priemones.
-32 straipsnis
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+Straipsnis
+netenka galios nuo dienos, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -1023,11 +1061,11 @@ SKIRSNIS
 UŽSIENIO
 ATSARGOS IR OPERACIJOS
 SU UŽSIENIO FINANSŲ IR KREDITO ĮSTAIGOMIS
-Penktojo
-skirsnio pavadinimo redakcija nuo dienos, nuo kurios Europos
-Sąjungos Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl
-Europos Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
-pirmojoje pastraipoje nustatytą procedūrą:
+Pavadinimo
+redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
+panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
+veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
+pastraipoje nustatytą procedūrą.
 PENKTASIS
 SKIRSNIS
 UŽSIENIO
@@ -1039,11 +1077,11 @@ Lietuvos bankas
 valdo, naudoja Lietuvos banko užsienio atsargas ir jomis disponuoja
 įgyvendindamas Lietuvos banko pagrindinį tikslą ir užtikrindamas lito kurso
 reguliavimo sistemos patikimumą.
-33 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 33 straipsnis.
 Užsienio atsargos
 Lietuvos bankas
@@ -1055,8 +1093,8 @@ Straipsnio pakeitimai:
 
 34
 straipsnis. Užsienio atsargų struktūra
-Užsienio
-atsargas gali sudaryti:
+Užsienio atsargas
+gali sudaryti:
 1) auksas;
 2) užsienio
 valiuta banknotais ir monetomis;
@@ -1087,11 +1125,11 @@ operacijas.
 valstybių centriniams bankams priklausančios užsienio atsargos, laikomos
 Lietuvos banko atidarytose sąskaitose, negali būti išieškojimo (teismo ar ne
 teismo būdu) objektas.
-35 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 35 straipsnis. Lietuvos banko operacijos
 1. Atlikdamas
 savo funkcijas, Lietuvos bankas turi teisę atlikti šias operacijas:
@@ -1121,11 +1159,11 @@ Lietuvos bankas
 gali savo vardu ar pagal susitarimą su Lietuvos Respublikos Vyriausybe jos
 vardu sudaryti atsiskaitymų sutartis su užsienio valstybinėmis ir (ar)
 privačiomis institucijomis.
-36 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 36 straipsnis.
 Atsiskaitymo sutartys
 Lietuvos bankas
@@ -1156,13 +1194,14 @@ atžvilgiu vertinamos taip pat kaip ir privačios kredito įstaigos.
 2. Lietuvos
 bankas negali refinansuoti Europos Sąjungos, jos institucijų ir organų,
 valstybių Europos Sąjungos narių, kitų viešosios teisės subjektų ar kredito
-įstaigų šioje dalyje nurodytų teisės subjektų vardu prisiimtų finansinių įsipareigojimų,
-išskyrus atvejus, kai tokį refinansavimą numato Europos Sąjungos teisės aktai.
-37 straipsnis
-netenka galios nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+įstaigų šioje dalyje nurodytų teisės subjektų vardu prisiimtų finansinių
+įsipareigojimų, išskyrus atvejus, kai tokį refinansavimą numato Europos
+Sąjungos teisės aktai.
+Straipsnis
+netenka galios nuo dienos, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
@@ -1173,11 +1212,11 @@ straipsnis. Valstybės institucijų sąskaitų atidarymas
 Lietuvos bankas
 turi teisę atidaryti ir tvarkyti Lietuvos Respublikos iždo ir įstatymais ar
 nutarimais įsteigtų valstybės fondų sąskaitas litais ar (ir) užsienio valiuta.
-38 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 38 straipsnis. Valstybės
 iždo sąskaitų atidarymas
 Lietuvos bankas turi teisę atidaryti ir tvarkyti
@@ -1203,8 +1242,7 @@ gali konsultuoti ir teikti pasiūlymus Vyriausybei finansų rinkos, įskaitant
 jos reguliavimą, ir Valstybės iždo politikos klausimais.
 Straipsnio
 pakeitimai:
-[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17,
-Žin., 2011, Nr. 145-6812 (2011-12-01)
+[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 
 SEPTINTASIS
 SKIRSNIS
@@ -1228,9 +1266,9 @@ Respublikoje, finansų maklerio įmonės, finansų patarėjo įmonės, reguliuoj
 rinkos operatoriai, valdymo įmonės, investicinės bendrovės, depozitoriumai,
 užsienio valstybių finansų maklerio įmonės ir valdymo įmonių filialai, įsteigti
 Lietuvos Respublikoje, pensijų asociacijos, kontroliuojančiosios investicinės
-bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai,
-vartojimo kredito davėjai ir vartojimo kredito tarpininkai, mokėjimo ir
-vertybinių popierių atsiskaitymo sistemų operatoriai.
+bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai, vartojimo
+kredito davėjai ir vartojimo kredito tarpininkai, mokėjimo ir vertybinių
+popierių atsiskaitymo sistemų operatoriai.
 2. Lietuvos
 bankas, prižiūrėdamas, kaip prižiūrimi finansų rinkos dalyviai laikosi finansų
 rinką reglamentuojančiuose teisės aktuose nustatytų reikalavimų:
@@ -1241,10 +1279,10 @@ centrinės kredito unijos įstatymo ir Lietuvos Respublikos kredito unijų
 įstatymo Lietuvos bankui priskirtas funkcijas;
 2) atlieka
 draudimo įmonių, perdraudimo įmonių, užsienio valstybių draudimo ir perdraudimo
-įmonių filialų, įsteigtų Lietuvos Respublikoje, draudimo brokerių įmonių ir
-užsienio valstybių draudimo ir perdraudimo tarpininkų filialų, įsteigtų
-Lietuvos Respublikoje, priežiūrą ir kitas Lietuvos Respublikos draudimo
-įstatymo Lietuvos bankui priskirtas funkcijas;
+įmonių filialų, įsteigtų Lietuvos Respublikoje, draudimo brokerių įmonių ir užsienio
+valstybių draudimo ir perdraudimo tarpininkų filialų, įsteigtų Lietuvos
+Respublikoje, priežiūrą ir kitas Lietuvos Respublikos draudimo įstatymo
+Lietuvos bankui priskirtas funkcijas;
 3) atlieka
 elektroninių pinigų įstaigų, elektroninių pinigų įstaigų tarpininkų ir užsienio
 valstybių elektroninių pinigų įstaigų filialų, įsteigtų Lietuvos Respublikoje,
@@ -1252,8 +1290,8 @@ priežiūrą ir kitų įstatymų, reglamentuojančių šių subjektų veiklą, L
 bankui priskirtas funkcijas;
 4) atlieka
 finansų maklerio įmonių, finansų patarėjo įmonių, reguliuojamų rinkų
-operatorių, valdymo įmonių, investicinių bendrovių, depozitoriumų, užsienio valstybių
-finansų maklerio įmonių ir valdymo įmonių filialų, įsteigtų Lietuvos
+operatorių, valdymo įmonių, investicinių bendrovių, depozitoriumų, užsienio
+valstybių finansų maklerio įmonių ir valdymo įmonių filialų, įsteigtų Lietuvos
 Respublikoje, pensijų asociacijų, kontroliuojančiųjų investicinių bendrovių ir
 emitentų priežiūrą ir kitas Lietuvos Respublikos finansinių priemonių rinkų
 įstatymo, Lietuvos Respublikos vertybinių popierių įstatymo, Lietuvos
@@ -1262,10 +1300,9 @@ papildomo savanoriško pensijų kaupimo įstatymo, Lietuvos Respublikos pensijų
 kaupimo įstatymo, Lietuvos Respublikos profesinių pensijų kaupimo įstatymo,
 Lietuvos Respublikos kontroliuojančiųjų investicinių bendrovių įstatymo
 Lietuvos bankui priskirtas funkcijas;
-5) vykdo
-mokėjimo įstaigų ir mokėjimo įstaigų tarpininkų priežiūrą ir atlieka kitas
-Lietuvos Respublikos mokėjimo įstaigų įstatymo Lietuvos bankui priskirtas
-funkcijas;
+5) vykdo mokėjimo
+įstaigų ir mokėjimo įstaigų tarpininkų priežiūrą ir atlieka kitas Lietuvos
+Respublikos mokėjimo įstaigų įstatymo Lietuvos bankui priskirtas funkcijas;
 6) atlieka
 Lietuvos Respublikos finansų įstaigų įstatymo, Lietuvos Respublikos įmonių,
 priklausančių finansų konglomeratui, papildomos priežiūros įstatymo, Lietuvos
@@ -1300,8 +1337,8 @@ kitokių teisių, nustatytų šio straipsnio 2 dalyje nurodytuose įstatymuose i
 4. Lietuvos
 bankas konsultuoja Lietuvos banko atliekamos priežiūros kompetencijos
 klausimais ir imasi kitų Lietuvos Respublikos viešojo
-administravimo įstatyme ir kituose teisės aktuose nustatytų
-prevencinių veiksmų, skirtų užkirsti kelią galimiems teisės aktų pažeidimams.
+administravimo įstatyme ir kituose teisės aktuose nustatytų prevencinių
+veiksmų, skirtų užkirsti kelią galimiems teisės aktų pažeidimams.
 5. Lietuvos
 bankas, nustatęs faktus, liudijančius galimai nusikalstamą veiklą, apie juos
 praneša atitinkamoms teisėsaugos institucijoms.
@@ -1341,14 +1378,14 @@ rinkos priežiūrai atlikti, Lietuvos bankas proporcingai sumažina kitų metų
 planuojamas įmokas veikiantiems prižiūrimiems finansų rinkos dalyviams, o
 perviršį panaudoja kitų metų finansų rinkos priežiūrai finansuoti.
 4. Prižiūrimi finansų rinkos dalyviai privalo pervesti įmokas
-į Lietuvos banko sąskaitą kas ketvirtį ne vėliau kaip iki kito ketvirčio
-pirmojo mėnesio 30 dienos. Už praleistą terminą sumokėti įmokas prižiūrimi finansų rinkos dalyviai į Lietuvos banko sąskaitą
-privalo pervesti delspinigius: 0,05 procento nuo nesumokėtos sumos už kiekvieną
-dieną. Delspinigių sumokėjimas neatleidžia nuo pareigos sumokėti visą uždelstą
-sumą.
+į Lietuvos banko sąskaitą kas ketvirtį ne vėliau kaip iki kito ketvirčio pirmojo
+mėnesio 30 dienos. Už praleistą terminą sumokėti įmokas prižiūrimi finansų
+rinkos dalyviai į Lietuvos banko sąskaitą privalo pervesti delspinigius: 0,05
+procento nuo nesumokėtos sumos už kiekvieną dieną. Delspinigių sumokėjimas
+neatleidžia nuo pareigos sumokėti visą uždelstą sumą.
 5.
-Nesumokėtos įmokos ir delspinigiai Lietuvos banko sprendimu išieškomi ne ginčo tvarka
-(be asmens nurodymo nurašyti lėšas) iš prižiūrimo finansų rinkos dalyvio
+Nesumokėtos įmokos ir delspinigiai Lietuvos banko sprendimu išieškomi ne ginčo
+tvarka (be asmens nurodymo nurašyti lėšas) iš prižiūrimo finansų rinkos dalyvio
 piniginių lėšų, esančių jo sąskaitose Lietuvos banke, kredito ar mokėjimo
 įstaigose. Nesumokėtos įmokos ir delspinigiai Lietuvos banko sprendimu gali
 būti išieškomi taip pat iš kito prižiūrimo finansų rinkos dalyvio turto. Šiuo
@@ -1356,8 +1393,7 @@ atveju sprendimą vykdo antstoliai Lietuvos Respublikos civilinio proceso
 kodekso nustatyta tvarka.
 Straipsnio
 pakeitimai:
-[Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10,
-Žin., 2009, Nr. 153-6895 (2009-12-28)
+[Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10, Žin., 2009, Nr. 153-6895 (2009-12-28)
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 
 45 straipsnis. Lietuvos banko ir
@@ -1383,8 +1419,8 @@ dalyje nustatytą kompensaciją šiais atvejais:
 išnagrinėjus baudžiamąją ar administracinių teisės pažeidimų bylą, pripažintas
 kaltu padaręs nusikalstamą veiką ar administracinį teisės pažeidimą arba teismo
 sprendimu pripažintas kaltu dėl žalos padarymo;
-2) kai jo turėtas
-ir teismo iš kito asmens jam priteistas išlaidas sumoka asmuo, iš kurio
+2) kai jo
+turėtas ir teismo iš kito asmens jam priteistas išlaidas sumoka asmuo, iš kurio
 priteistos išlaidos. Jeigu jam sumokėtų teismo priteistų išlaidų suma mažesnė
 už kompensaciją, kompensacija grąžinama tokio dydžio, kokią sumą sumoka asmuo,
 iš kurio priteistos išlaidos.
@@ -1410,7 +1446,7 @@ pakeitimai:
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 
 46(1) straipsnis. Neteko
-galios nuo 2012-01-01
+galios nuo 2012-01-01.
 Įstatymas papildytas straipsniu:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 Straipsnio
@@ -1463,21 +1499,21 @@ išankstinio ginčų sprendimo ne teisme instituciją – Lietuvos banką. Varto
 kreiptis į teismą.
 4. Vartotojas, manantis, kad finansų rinkos dalyvis pažeidė jo sutartinių
 ar susijusių santykių teises ar teisėtus interesus, ir ketinantis dėl kilusio
-ginčo nagrinėjimo kreiptis į Lietuvos banką, prieš kreipdamasis į Lietuvos banką
-privalo raštu kreiptis į finansų rinkos dalyvį, nurodydamas ginčo aplinkybes ir
-savo reikalavimą. Finansų rinkos dalyvis privalo išnagrinėti vartotojo
-kreipimąsi ir pateikti vartotojui motyvuotą atsakymą dėl jo reikalavimo ne
-vėliau kaip per 30 kalendorinių dienų nuo vartotojo kreipimosi gavimo dienos,
-jei kiti įstatymai nenustato kitaip. Finansų rinkos dalyviai vartotojų
-kreipimusis nagrinėja neatlygintinai.
+ginčo nagrinėjimo kreiptis į Lietuvos banką, prieš kreipdamasis į Lietuvos
+banką privalo raštu kreiptis į finansų rinkos dalyvį, nurodydamas ginčo
+aplinkybes ir savo reikalavimą. Finansų rinkos dalyvis privalo išnagrinėti
+vartotojo kreipimąsi ir pateikti vartotojui motyvuotą atsakymą dėl jo
+reikalavimo ne vėliau kaip per 30 kalendorinių dienų nuo vartotojo kreipimosi
+gavimo dienos, jei kiti įstatymai nenustato kitaip. Finansų rinkos dalyviai
+vartotojų kreipimusis nagrinėja neatlygintinai.
 5. Vartotojas,
-kurio finansų rinkos dalyvio atsakymas netenkina, turi teisę dėl to paties ginčo
-dalyko kreiptis į Lietuvos banką per 3 mėnesius nuo jį netenkinančio finansų
-rinkos dalyvio atsakymo gavimo dienos. Jeigu finansų rinkos dalyvis per šio
-straipsnio 4 dalyje nurodytą terminą vartotojui neatsako, vartotojas turi teisę
-kreiptis į Lietuvos banką dėl ginčo nagrinėjimo per 3 mėnesius nuo šio termino
-pabaigos. Vartotojo kreipimosi į Lietuvos banką formos ir turinio detalius
-reikalavimus nustato Lietuvos banko valdyba.
+kurio finansų rinkos dalyvio atsakymas netenkina, turi teisę dėl to paties
+ginčo dalyko kreiptis į Lietuvos banką per 3 mėnesius nuo jį netenkinančio
+finansų rinkos dalyvio atsakymo gavimo dienos. Jeigu finansų rinkos dalyvis per
+šio straipsnio 4 dalyje nurodytą terminą vartotojui neatsako, vartotojas turi
+teisę kreiptis į Lietuvos banką dėl ginčo nagrinėjimo per 3 mėnesius nuo šio
+termino pabaigos. Vartotojo kreipimosi į Lietuvos banką formos ir turinio
+detalius reikalavimus nustato Lietuvos banko valdyba.
 6. Lietuvos bankas
 vartotojų ginčus su finansų rinkos dalyviais nagrinėja neatlygintinai.
 7. Lietuvos bankas
@@ -1545,9 +1581,9 @@ išnagrinėtų ginčų bylų medžiaga laikoma konfidencialia informacija ir
 tretiesiems asmenims neteikiama, išskyrus įstatymų nustatytus atvejus. Lietuvos
 bankas skelbia apibendrintą informaciją apie išnagrinėtų ginčų pobūdį, priimtus
 sprendimus ir jų vykdymo būklę.
-15. Vartotojo kreipimasis
-į Lietuvos banką laikantis šiame straipsnyje nustatytų reikalavimų dėl ginčo
-išnagrinėjimo sustabdo ieškinio senaties terminą.
+15. Vartotojo
+kreipimasis į Lietuvos banką laikantis šiame straipsnyje nustatytų reikalavimų
+dėl ginčo išnagrinėjimo sustabdo ieškinio senaties terminą.
 16. Ginčo šalių
 teises ir pareigas bei ginčo nagrinėjimo procesą, kiek jų nereglamentuoja šis
 įstatymas, reglamentuoja Lietuvos Respublikos vartotojų teisių apsaugos
@@ -1582,11 +1618,11 @@ sistemoje dalyvaujantiems centriniams bankams.
 2. Metinių finansinių ataskaitų
 rinkinį kartu su auditoriaus išvada per keturis mėnesius nuo finansinių metų
 pabaigos Lietuvos bankas pateikia Seimui ir paskelbia jas viešai.
-49 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 49 straipsnis. Finansinė apskaita ir metinių
 finansinių ataskaitų rinkinys
 1. Lietuvos bankas finansinę apskaitą tvarko,
@@ -1612,10 +1648,10 @@ Straipsnio pakeitimai:
 straipsnis. Lietuvos banko metinių finansinių ataskaitų rinkinių auditas
 Lietuvos
 banko metinį auditą atlieka audito įmonė, kurią parenka Lietuvos bankas.
-50 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo
-140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
 nustatytą procedūrą:
 50 straipsnis. Lietuvos banko metinių finansinių ataskaitų rinkinių
 auditas
@@ -1678,16 +1714,16 @@ esančių skolininko banko sąskaitoje, įkeitimu, Lietuvos bankas turi teisę
 perimti įkeistą turtą ir jį realizuoti teisės aktų nustatyta tvarka. Tokią
 teisę Lietuvos bankas gali įgyvendinti net ir tada, kai skolininkui iškelta
 bankroto byla ar draudžiama disponuoti įkeistu turtu.
-3 dalies
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140 straipsnio
+1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje nustatytą
+procedūrą:
 3.
 Jeigu skolininkas sutartyje nustatytu laiku neįvykdo prievolių, kurių įvykdymas
-buvo užtikrintas finansiniu užstatu (įkaitu), Lietuvos bankas turi teisę
-perimti pateiktą finansinį užstatą (įkaitą) ir jį realizuoti teisės aktų
-nustatyta tvarka. Tokią teisę Lietuvos bankas gali įgyvendinti net ir tada, kai
+buvo užtikrintas finansiniu užstatu (įkaitu), Lietuvos bankas turi teisę perimti
+pateiktą finansinį užstatą (įkaitą) ir jį realizuoti teisės aktų nustatyta
+tvarka. Tokią teisę Lietuvos bankas gali įgyvendinti net ir tada, kai
 skolininkui iškelta bankroto byla ar draudžiama disponuoti pateiktu finansiniu
 užstatu (įkaitu).
 Straipsnio pakeitimai:
@@ -1701,11 +1737,11 @@ straipsnis. Informacijos gavimas
 Lietuvos
 Respublikos valdžios ir valdymo institucijos, įmonės, įstaigos ir organizacijos
 privalo pateikti Lietuvos bankui informaciją, reikalingą jo funkcijoms atlikti.
-54 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 54 straipsnis. Informacijos gavimas ir teikimas
 1. Valstybės ir
 savivaldybių institucijos ir ūkio subjektai privalo teikti Lietuvos bankui
@@ -1716,13 +1752,19 @@ valstybių centriniams bankams, tarptautinėms pinigų ir finansų institucijoms
 valstybės ir savivaldybių institucijoms, jei ji reikalinga jų funkcijoms
 atlikti ir jei tokios informacijos teikimo nedraudžia šis ar kiti Lietuvos
 Respublikos įstatymai. Šis draudimas netaikomas, kai reikia teikti statistinę
-informaciją Europos centriniam bankui - šiuo
-atveju taikoma 1998 m. lapkričio 23 d. Tarybos reglamento (EB) 2533/98 dėl
-Europos centrinio banko renkamos statistinės informacijos 8 straipsnyje nustatyta
-konfidencialumo tvarka.
+informaciją Europos centriniam bankui, – šiuo atveju taikoma 1998 m. lapkričio
+23 d. Tarybos reglamento (EB) 2533/98 dėl Europos centrinio banko renkamos
+statistinės informacijos 8 straipsnyje nustatyta konfidencialumo tvarka.
+3. Lietuvos
+Respublikos juridinių asmenų registre įregistruotų juridinių asmenų be
+valstybės garantijos gaunamos paskolos iš fizinių ar juridinių asmenų, kurių
+nuolatinė gyvenamoji vieta ar buveinė yra ne Lietuvos Respublikoje, ir jiems
+suteikiamos paskolos registruojamos Lietuvos banke Lietuvos banko nustatyta
+tvarka.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
+[Nr. XII-829](../../pakeitimai/2014/XII-829.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04874
 
 54(1) straipsnis. Poveikio priemonės, susijusios su statistinės informacijos pateikimo pažeidimais
 Lietuvos bankas
@@ -1731,11 +1773,11 @@ pateikimo pažeidimus. Baudų ir delspinigių dydį, jų taikymo tvarką ir su t
 susijusios medžiagos saugojimo terminus nustato Lietuvos bankas, vadovaudamasis
 tuo, kad poveikio priemonės turi būti objektyviai pagrįstos, nediskriminacinės
 ir proporcingos siekiamam tikslui bei pažeidimo pobūdžiui.
-54(1)
-straipsnio redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 54(1) straipsnis. Poveikio
 priemonės, susijusios su statistinės informacijos pateikimo pažeidimais
 Lietuvos bankas
@@ -1756,11 +1798,11 @@ straipsnis. Lietuvos banko duomenų skelbimas
 Lietuvos bankas
 ne rečiau kaip vieną kartą per mėnesį leidžia informacinius biuletenius apie
 pinigų ir finansų rinkos būklę.
-55 straipsnio
-redakcija nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+Redakcija nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 55 straipsnis. Informacijos skelbimas
 Lietuvos bankas
 ne rečiau kaip vieną kartą per mėnesį skelbia statistinę ir kitą informaciją.
@@ -1829,8 +1871,7 @@ Vidutinis
 2.
 
 Europos ekonominės erdvės
-  valstybėse licencijuotų užsienio bankų filialai, įsteigti Lietuvos
-  Respublikoje
+  valstybėse licencijuotų užsienio bankų filialai, įsteigti Lietuvos Respublikoje
 
 Vidutinis
   metinis turtas
@@ -1896,8 +1937,8 @@ Mokėjimo
 8.
 
 Draudimo ir perdraudimo įmonės;
-  kitose negu Europos ekonominės erdvės valstybėse licencijuotų draudimo ir perdraudimo
-  įmonių filialai, įsteigti Lietuvos Respublikoje
+  kitose negu Europos ekonominės erdvės valstybėse licencijuotų draudimo ir
+  perdraudimo įmonių filialai, įsteigti Lietuvos Respublikoje
 
 Lietuvos
   Respublikoje pasirašytos draudimo ir perdraudimo įmokos
@@ -1942,8 +1983,8 @@ Valdymo įmonės, investicinės
   subjektų filialai, įsteigti Lietuvos Respublikoje
 
 Valdomas
-  kolektyvinio investavimo subjektų ir papildomo savanoriško pensijų kaupimo
-  fondų turtas
+  kolektyvinio investavimo subjektų ir papildomo savanoriško pensijų kaupimo fondų
+  turtas
 
 0,05 proc.
 
@@ -2045,11 +2086,12 @@ reglamentas (EB) Nr. 1339/2001, išplečiantis Reglamento (EB) Nr. 1338/2001,
 nustatančio priemones, būtinas euro apsaugai nuo padirbinėjimo, veikimą toms
 valstybėms narėms, kurios nėra priėmusios euro kaip savo bendros valiutos (OL
 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p. 157).
-Priedas papildomas
-7 punktu nuo dienos, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą:
+
+Papildyta nuo
+dienos, nuo kurios Europos Sąjungos Taryba panaikina išlygą
+dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos veikimo 140
+straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje pastraipoje
+nustatytą procedūrą:
 7. 2002 m.
 birželio 6 d. Europos Parlamento ir Tarybos direktyva 2002/47/EB dėl susitarimų
 dėl finansinio įkaito (OL 2004 m. specialusis leidimas, 10 skyrius, 3 tomas, p. 89).
@@ -2058,8 +2100,9 @@ dėl finansinio įkaito (OL 2004 m. specialusis leidimas, 10 skyrius, 3 tomas, p
 Priedo pakeitimas:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25,
 Žin., 2006, Nr. 48-1699 (2006-04-29)
+[Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17,
+Žin., 2011, Nr. 145-6813 (2011-12-01)
 [Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
-[Nr. XI-1667](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6813 (2011-12-01)
 
 Pakeitimai:
 
@@ -2145,8 +2188,7 @@ BANKO ĮSTATYMO 8, 11, 42, 43, 45, 46 IR 47 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 10.
 Lietuvos Respublikos Seimas,
 Įstatymas
-[Nr. IX-2131](../../pakeitimai/2004/IX-2131.md), 2004-04-15,
-Žin., 2004, Nr. 61-2187 (2004-04-27)
+[Nr. IX-2131](../../pakeitimai/2004/IX-2131.md), 2004-04-15, Žin., 2004, Nr. 61-2187 (2004-04-27)
 LIETUVOS BANKO ĮSTATYMO 53
 STRAIPSNIO PAKEITIMO ĮSTATYMAS
 Šis Įstatymas įsigalioja nuo 2004
@@ -2176,10 +2218,10 @@ STRAIPSNIŲ, KETVIRTOJO IR PENKTOJO SKIRSNIŲ PAVADINIMŲ PAKEITIMO, 26, 27, 28,
 29, 30, 32, 37 STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS IR ĮSTATYMO PRIEDO
 PAPILDYMO ĮSTATYMAS
 Šis įstatymas,
-išskyrus 6 ir 7 straipsnius, įsigalioja dieną, nuo kurios Europos Sąjungos Taryba
-panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos Sąjungos
-veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies pirmojoje
-pastraipoje nustatytą procedūrą.
+išskyrus 6 ir 7 straipsnius, įsigalioja dieną, nuo kurios Europos Sąjungos
+Taryba panaikina išlygą dėl Lietuvos Respublikos pagal Sutarties dėl Europos
+Sąjungos veikimo 140 straipsnio 1 dalies pirmajame sakinyje ir 2 dalies
+pirmojoje pastraipoje nustatytą procedūrą.
 Šio
 įstatymo pakeitimai:
 12.1.
@@ -2217,11 +2259,21 @@ sausio 1 d.
 Lietuvos Respublikos Seimas,
 Įstatymas
 [Nr. XII-765](../../pakeitimai/2014/XII-765.md), 2014-01-23, paskelbta TAR 2014-01-30, i. k. 2014-00713
-LIETUVOS RESPUBLIKOS LIETUVOS BANKO
-ĮSTATYMO 1, 6, 7, 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49, 50,
-53, 54, 54-1, 55 STRAIPSNIŲ, KETVIRTOJO IR PENKTOJO SKIRSNIŲ PAVADINIMŲ
+LIETUVOS RESPUBLIKOS LIETUVOS
+BANKO ĮSTATYMO 1, 6, 7, 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49,
+50, 53, 54, 54-1, 55 STRAIPSNIŲ, KETVIRTOJO IR PENKTOJO SKIRSNIŲ PAVADINIMŲ
 PAKEITIMO, 26, 27, 28, 29, 30, 32, 37 STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS
 IR ĮSTATYMO PRIEDO PAPILDYMO ĮSTATYMO NR. X-569 1 STRAIPSNIO PAKEITIMO
+ĮSTATYMAS
+12.5.
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. XII-829](../../pakeitimai/2014/XII-829.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04874
+LIETUVOS RESPUBLIKOS LIETUVOS
+BANKO ĮSTATYMO 1, 6, 7, 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49,
+50, 53, 54, 54-1, 55 STRAIPSNIŲ, KETVIRTOJO IR PENKTOJO SKIRSNIŲ PAVADINIMŲ
+PAKEITIMO, 26, 27, 28, 29, 30, 32, 37 STRAIPSNIŲ PRIPAŽINIMO NETEKUSIAIS GALIOS
+IR ĮSTATYMO PRIEDO PAPILDYMO ĮSTATYMO NR. X-569 29 STRAIPSNIO PAKEITIMO
 ĮSTATYMAS
 
 13.
@@ -2254,7 +2306,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1319](../../pakeitimai/2011/XI-1319.md), 2011-04-14, Žin., 2011, Nr. 46-2158 (2011-04-16)
 LIETUVOS BANKO ĮSTATYMO 10, 11, 16, 17, 35, 49 IR 50
 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
-Pastaba: šio
+Šio
 įstatymo 1 ir 3 straipsniai taikomi po šio įstatymo įsigaliojimo paskirtiems
 Lietuvos banko valdybos pirmininko pavaduotojams ir valdybos nariams; šio
 įstatymo 3 straipsnio ir 4 straipsnio 3 ir 4 dalių nuostatos taikomos šio
@@ -2263,8 +2315,7 @@ valdybos pirmininkui.
 
 18.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17,
-Žin., 2011, Nr. 145-6812 (2011-12-01)
+[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
 LIETUVOS BANKO ĮSTATYMO 3, 6, 8, 11, 12, 41, 51, 52
 STRAIPSNIŲ, SEPTINTOJO SKIRSNIO IR PRIEDO PAKEITIMO IR PAPILDYMO IR ĮSTATYMO
 PAPILDYMO SEPTINTUOJU(1) SKIRSNIU IR NAUJU 1 PRIEDU ĮSTATYMAS
@@ -2313,5 +2364,5 @@ Lietuvos banko balansinėje ir nebalansinėje apskaitoje,  nuo šio įstatymo
 
 *** Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė (2014-02-04)
+Redagavo Aušrinė Trapinskienė (2014-05-01)
                   ausrine.trapinskiene@lrs.lt
