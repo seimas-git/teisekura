@@ -115,7 +115,13 @@ ANTRASIS SKIRSNIS
 
 3) įsiteisėję teismų sprendimai, kuriuose konstatuojami teisės aktų pažeidimai įstaigoje, taip pat informacija apie priemones, kurių buvo imtasi dėl šių teisės pažeidimų;
 
-4) informacija apie įstaigoje nustatytą šiurkštų tarnybinį nusižengimą ir už jį paskirtą galiojančią tarnybinę nuobaudą. Jeigu sprendimas dėl tarnybinės nuobaudos skyrimo buvo apskųstas įstatymų nustatyta tvarka, informacija skelbiama tik įsigaliojus teismo ar kitos tarnybinį ginčą nagrinėjusios institucijos sprendimui.
+4) informacija (nuasmeninti duomenys) apie įstaigoje nustatytus tarnybinius nusižengimus ir už juos paskirtas galiojančias tarnybines nuobaudas. Jeigu sprendimas dėl tarnybinės nuobaudos skyrimo buvo apskųstas įstatymų nustatyta tvarka, informacija apie jį skelbiama tik įsigaliojus teismo ar kitos tarnybinį ginčą nagrinėjusios institucijos sprendimui;
+Straipsnio punkto pakeitimai:
+[Nr. XII-871](../../pakeitimai/2014/XII-871.md), 2014-05-08, paskelbta TAR 2014-05-13, i. k. 2014-05357
+
+5) informacija (nuasmeninti duomenys) apie įstaigos valstybės tarnautojų gautus paskatinimus ir apdovanojimus.
+Papildyta straipsnio punktu:
+[Nr. XII-871](../../pakeitimai/2014/XII-871.md), 2014-05-08, paskelbta TAR 2014-05-13, i. k. 2014-05357
 
 Papildyta straipsnio dalimi:
 [Nr. XI-809](../../pakeitimai/2010/XI-809.md), 2010-05-13, Žin., 2010, Nr. 63-3088 (2010-05-31), i. k. 1101010ISTA00XI-809
@@ -300,3 +306,8 @@ Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1980](../../pakeitimai/2012/XI-1980.md), 2012-04-19, Žin., 2012, Nr. 51-2529 (2012-05-03), i. k. 1121010ISTA0XI-1980
 Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų ir įstaigų įstatymo 2, 4, 6, 12 straipsnių pakeitimo ir papildymo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-871](../../pakeitimai/2014/XII-871.md), 2014-05-08, paskelbta TAR 2014-05-13, i. k. 2014-05357
+Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų ir įstaigų įstatymo Nr. VIII-1524 6 straipsnio pakeitimo įstatymas
