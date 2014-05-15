@@ -26,11 +26,15 @@ TREČIASIS SKIRSNIS
 2007 m. lapkričio 13 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1393/2007 dėl teisminių ir neteisminių dokumentų civilinėse arba komercinėse bylose įteikimo valstybėse narėse („dokumentų įteikimas“) ir panaikinančio Tarybos reglamentą (EB) Nr. 1348/2000 19 straipsnio 4 dalyje ir 1965 m. lapkričio 15 d. Hagos konvencijos dėl teisminių ir neteisminių dokumentų civilinėse arba komercinėse bylose įteikimo užsienyje 16 straipsnio 1 dalyje nustatytais atvejais atsakovas turi teisę paduoti prašymą atnaujinti praleistą apeliacinio skundo padavimo terminą. Prašymas atnaujinti praleistą apeliacinio skundo padavimo terminą negali būti paduotas, jeigu praėjo daugiau kaip vieni metai nuo teismo sprendimo priėmimo dienos.
 
 KETVIRTASIS SKIRSNIS
-2000 M. GRUODŽIO 22 D. TARYBOS REGLAMENTO (EB) NR. 44/2001 DĖL JURISDIKCIJOS IR TEISMO SPRENDIMŲ CIVILINĖSE IR KOMERCINĖSE BYLOSE PRIPAŽINIMO IR VYKDYMO ĮGYVENDINIMAS
+ EUROPOS SĄJUNGOS VALSTYBIŲ NARIŲ TEISMŲ SPRENDIMŲ PRIPAŽINIMO IR VYKDYMO TVARKA
+Pakeistas skirsnio pavadinimas:
+[Nr. XII-890](../../pakeitimai/2014/XII-890.md), 2014-05-15, paskelbta TAR 2014-05-28, i. k. 2014-05780
 
 4 straipsnis. Europos Sąjungos valstybių narių teismų sprendimų pripažinimo ir vykdymo tvarka
 
-1. Europos Sąjungos valstybių narių teismų sprendimai ir kiti pagal Europos Sąjungos reglamentus vykdytini dokumentai Lietuvos Respublikoje pripažįstami ir leidžiama juos vykdyti pagal Europos Sąjungos reglamentų, šio įstatymo ir Lietuvos Respublikos civilinio proceso kodekso nustatytą tvarką. Jeigu Europos Sąjungos reglamentai nenustato Europos Sąjungos valstybių narių teismų sprendimų pripažinimo ir leidimo juos vykdyti tvarkos, šie sprendimai pripažįstami ir leidžiama juos vykdyti pagal Lietuvos Respublikos civilinio proceso kodekso LX skyriaus ketvirtąjį, penktąjį ir šeštąjį skirsnius.
+1. Europos Sąjungos valstybių narių teismų sprendimai ir kiti pagal Europos Sąjungos reglamentus vykdytini dokumentai, kai Europos Sąjungos reglamentuose numatyta šių teismų sprendimų ir kitų vykdytinų dokumentų pripažinimo ir leidimo juos vykdyti procedūrų įgyvendinimo tvarka, Lietuvos Respublikoje pripažįstami ir leidžiama juos vykdyti pagal Europos Sąjungos reglamentų, šio įstatymo ir Lietuvos Respublikos civilinio proceso kodekso nustatytą tvarką. Jeigu Europos Sąjungos reglamentai nenustato Europos Sąjungos valstybių narių teismų sprendimų pripažinimo ir leidimo juos vykdyti procedūrų įgyvendinimo tvarkos, tačiau pagal Europos Sąjungos reglamentus yra reikalaujama šiuos sprendimus pripažinti ir leisti juos vykdyti, šie sprendimai pripažįstami ir leidžiama juos vykdyti pagal Lietuvos Respublikos civilinio proceso kodekso LX skyriaus ketvirtąjį, penktąjį ir šeštąjį skirsnius.
+Straipsnio dalies pakeitimai:
+[Nr. XII-890](../../pakeitimai/2014/XII-890.md), 2014-05-15, paskelbta TAR 2014-05-28, i. k. 2014-05780
 
 2. Šio straipsnio nuostatos mutatis mutandis taikomos ir tuo atveju, kai užsienio valstybių teismų sprendimai yra pripažįstami ir leidžiama juos vykdyti pagal tarptautines sutartis, jeigu jose nustatyta galimybė du kartus patikrinti teismo sprendimo dėl užsienio valstybės teismo sprendimo pripažinimo teisėtumą ir pagrįstumą.
 
@@ -41,6 +45,30 @@ KETVIRTASIS SKIRSNIS
 5. Šio straipsnio 4 dalyje nurodytą prašymą nagrinėja vienas Lietuvos apeliacinio teismo teisėjas. Teismas, nustatęs, kad prašymas paduotas nesilaikant Europos Sąjungos reglamentuose, šiame įstatyme ar Lietuvos Respublikos civilinio proceso kodekse nustatytos tvarkos, laiko jį nepaduotu ir nutartimi grąžina pareiškėjui, o prašymas, kuris jau buvo priimtas teismo žinion, paliekamas nenagrinėtas. Teismas nustato terminą prašymo formos arba turinio trūkumams pašalinti (Lietuvos Respublikos civilinio proceso kodekso 115 straipsnis), jeigu pareiškėjas gyvena Lietuvos Respublikoje, nurodė adresą Lietuvos Respublikoje arba telekomunikacijų galinio įrenginio adresą, kuriuo pareiškėjui būtų įteikiami procesiniai dokumentai, arba paskyrė atstovą byloje ar įgaliotą asmenį procesiniams dokumentams gauti, gyvenantį (turintį profesinės veiklos buveinę) Lietuvos Respublikoje (Lietuvos Respublikos civilinio proceso kodekso 805 straipsnis). Jeigu per teismo nustatytą terminą trūkumai nepašalinami, prašymas laikomas nepaduotu ir grąžinamas pareiškėjui, o prašymas, kuris jau buvo priimtas teismo žinion, paliekamas nenagrinėtas. Teismas leidimo vykdyti Europos Sąjungos valstybės narės teismo sprendimą klausimą išsprendžia priimdamas nutartį rašytinio proceso tvarka. Šioje nutartyje turi būti nurodyta jos peržiūrėjimo ir įsiteisėjimo tvarka, o nutartyje, kuria sprendimą leista vykdyti, taip pat pažymėta, kad Europos Sąjungos valstybės narės teismo sprendimą leista vykdyti netikrinant, ar egzistuoja Europos Sąjungos reglamentuose nurodyti pagrindai atsisakyti pripažinti Europos Sąjungos valstybės narės teismo sprendimą. Ši nutartis įsiteisėja pasibaigus Europos Sąjungos reglamentuose nustatytam teismo nutarties dėl leidimo vykdyti Europos Sąjungos valstybės narės teismo sprendimą apskundimo terminui. Vykdomąjį raštą Lietuvos apeliacinis teismas išduoda tik po nutarties įsiteisėjimo ir pareiškėjo, ir asmens, kurio atžvilgiu siekiama sprendimą įvykdyti, atžvilgiu.
 
 6. Prašymą peržiūrėti nutartį dėl leidimo vykdyti Europos Sąjungos valstybės narės teismo sprendimą nagrinėja Lietuvos apeliacinio teismo trijų teisėjų kolegija. Šiems prašymams nagrinėti mutatis mutandis taikomos atskirųjų skundų nagrinėjimo taisyklės. Į Lietuvos apeliacinio teismo teisėjų kolegiją, nagrinėjančią prašymą peržiūrėti nutartį dėl leidimo vykdyti Europos Sąjungos valstybės narės teismo sprendimą, negali būti skiriamas teisėjas, priėmęs šią nutartį. Išnagrinėjęs prašymą peržiūrėti nutartį dėl leidimo vykdyti Europos Sąjungos valstybės narės teismo sprendimą ir nutaręs nutartį panaikinti, teismas negali perduoti klausimo nagrinėti iš naujo šio straipsnio 5 dalyje nustatyta tvarka. Visais atvejais teismas, išnagrinėjęs prašymą peržiūrėti nutartį dėl leidimo vykdyti Europos Sąjungos valstybės narės teismo sprendimą, priima nutartį. Ši teismo nutartis įsiteisėja nuo jos priėmimo dienos. Teismo nutartis gali būti skundžiama kasaciniu skundu pagal bylų proceso kasaciniame teisme taisykles.
+
+KETVIRTASIS1 SKIRSNIS
+2012 M. GRUODŽIO 12 D. EUROPOS PARLAMENTO IR TARYBOS REGLAMENTO (ES) NR. 1215/2012 DĖL JURISDIKCIJOS IR TEISMO SPRENDIMŲ CIVILINĖSE IR KOMERCINĖSE BYLOSE PRIPAŽINIMO IR VYKDYMO (NAUJA REDAKCIJA) ĮGYVENDINIMAS
+
+41 straipsnis. Prašymų priimti sprendimą, kad nėra pagrindų atsisakyti pripažinti teismo sprendimą, nagrinėjimo tvarka
+
+1. 2012 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1215/2012 dėl jurisdikcijos ir teismo sprendimų civilinėse ir komercinėse bylose pripažinimo ir vykdymo (nauja redakcija) (toliau šiame skirsnyje – Reglamentas (ES) Nr. 1215/2012) 36 straipsnio 2 dalyje nurodytus prašymus priimti sprendimą, kad nėra pagrindų atsisakyti pripažinti teismo sprendimą, nagrinėja Lietuvos apeliacinis teismas. Šie prašymai nagrinėjami mutatis mutandis taikant šio įstatymo 4 straipsnio 4, 5 ir 6 dalių nuostatas.
+
+2. Prašymas peržiūrėti Lietuvos apeliacinio teismo nutartį, priimtą dėl šio straipsnio 1 dalyje nurodyto prašymo, gali būti paduotas per trisdešimt dienų nuo nutarties įteikimo šaliai dienos. Jeigu šalies, kuri turi teisę paduoti prašymą peržiūrėti Lietuvos apeliacinio teismo nutartį, nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, prašymo peržiūrėti Lietuvos apeliacinio teismo nutartį pateikimo terminas yra šešiasdešimt dienų ir jis skaičiuojamas nuo nutarties įteikimo šiai šaliai asmeniškai arba pristatymo į jos gyvenamąją vietą dienos.
+
+42 straipsnis. Prašymų atsisakyti vykdyti teismo sprendimą nagrinėjimo tvarka
+
+1. Reglamento (ES) Nr. 1215/2012 47 straipsnio 1 dalyje nurodytus prašymus atsisakyti vykdyti teismo sprendimą nagrinėja Lietuvos apeliacinis teismas. Šie prašymai nagrinėjami mutatis mutandis taikant šio įstatymo 4 straipsnio 4, 5 ir 6 dalių nuostatas.
+
+2. Reglamento (ES) Nr. 1215/2012 49 straipsnio 2 dalyje nurodytas apeliacinis skundas dėl Lietuvos apeliacinio teismo nutarties, priimtos dėl šio straipsnio 1 dalyje nurodyto prašymo atsisakyti vykdyti teismo sprendimą, gali būti paduotas per trisdešimt dienų nuo nutarties įteikimo šaliai dienos. Jeigu šalies, kuri turi teisę paduoti Reglamento (ES) Nr. 1215/2012 49 straipsnio 2 dalyje nurodytą skundą, nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, apeliacinio skundo padavimo terminas yra šešiasdešimt dienų ir jis skaičiuojamas nuo nutarties įteikimo šiai šaliai asmeniškai arba pristatymo į jos gyvenamąją vietą dienos.
+
+43 straipsnis. Reglamento (ES) Nr. 1215/2012 54 straipsnyje numatytos priemonės arba įsakymo prilyginimo tvarka
+
+1. Vadovaujantis Reglamento (ES) Nr. 1215/2012 54 straipsnio 1 dalimi, teismo sprendime numatytą priemonę ar įsakymą prilygina subjektas, kuris turi pripažinti ar vykdyti teismo sprendimą.
+
+2. Priemonės arba įsakymo prilyginimas gali būti užginčijamas teisme Lietuvos Respublikos įstatymų nustatyta tvarka.
+
+Papildyta skirsniu:
+[Nr. XII-890](../../pakeitimai/2014/XII-890.md), 2014-05-15, paskelbta TAR 2014-05-28, i. k. 2014-05780
 
 PENKTASIS SKIRSNIS
 2001 M. GEGUŽĖS 28 D. TARYBOS REGLAMENTO (EB) NR. 1206/2001 DĖL VALSTYBIŲ NARIŲ TEISMŲ TARPUSAVIO BENDRADARBIAVIMO RENKANT ĮRODYMUS CIVILINĖSE AR KOMERCINĖSE BYLOSE ĮGYVENDINIMAS
@@ -161,7 +189,9 @@ SEPTINTASIS SKIRSNIS
 
 15 straipsnis. Autentiški dokumentai
 
-1. Autentiški dokumentai yra notaro užprotestuoti ar neprotestuotini vekseliai, čekiai, kuriuose padaryti notaro vykdomieji įrašai.
+1. Autentiški dokumentai yra notaro užprotestuoti ar neprotestuotini vekseliai, čekiai, hipotekos (įkeitimo) sandoriai, kuriuose padaryti notaro vykdomieji įrašai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-890](../../pakeitimai/2014/XII-890.md), 2014-05-15, paskelbta TAR 2014-05-28, i. k. 2014-05780
 
 2. Kreditoriaus prašymu Europos vykdomąjį raštą dėl šio straipsnio 1 dalyje nurodytų autentiškų dokumentų išduoda vykdomąjį įrašą padaręs notaras. Europos vykdomąjį raštą notaras išduoda ne vėliau kaip per penkias darbo dienas nuo prašymo dėl Europos vykdomojo rašto išdavimo gavimo dienos.
 
@@ -383,7 +413,9 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2000 m. gruodžio 22 d. Tarybos reglamentas (EB) Nr. 44/2001 dėl jurisdikcijos ir teismo sprendimų civilinėse ir komercinėse bylose pripažinimo ir vykdymo (OL 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p. 42) (su paskutiniais pakeitimais, padarytais 2002 m. rugpjūčio 21 d. Komisijos reglamentu (EB) Nr. 1496/2002, iš dalies keičiančiu Tarybos reglamento (EB) Nr. 44/2001 dėl jurisdikcijos ir teismo sprendimų civilinėse ir komercinėse bylose pripažinimo ir vykdymo I priedą (3 straipsnio 2 dalyje ir 4 straipsnio 2 dalyje nurodytos jurisdikcijos taisyklės) ir II priedą (kompetentingų teismų ir institucijų sąrašas) (OL 2004 m. specialusis leidimas, 19 skyrius, 6 tomas, p. 60).
+1. 2012 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1215/2012 dėl jurisdikcijos ir teismo sprendimų civilinėse ir komercinėse bylose pripažinimo ir vykdymo (nauja redakcija) (OL 2012 L 351, p. 1).
+Punkto pakeitimai:
+[Nr. XII-890](../../pakeitimai/2014/XII-890.md), 2014-05-15, paskelbta TAR 2014-05-28, i. k. 2014-05780
 
 2. 2001 m. gegužės 28 d. Tarybos reglamentas (EB) Nr. 1206/2001 dėl valstybių narių teismų tarpusavio bendradarbiavimo renkant įrodymus civilinėse ar komercinėse bylose (OL 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p. 121).
 
