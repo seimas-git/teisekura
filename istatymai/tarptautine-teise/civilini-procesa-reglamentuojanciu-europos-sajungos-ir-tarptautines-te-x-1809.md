@@ -386,6 +386,16 @@ Lietuvos Respublikoje priimtinos kalbos pagal Konvencijos 44 straipsnio 1 ir 3 d
 Papildyta skirsniu:
 [Nr. XII-392](../../pakeitimai/2013/XII-392.md), 2013-06-18, Žin., 2013, Nr. 68-3419 (2013-06-28), i. k. 1131010ISTA0XII-392
 
+DEVINTASIS3 SKIRSNIS
+2012 M. LIEPOS 4 D. EUROPOS PARLAMENTO IR TARYBOS REGLAMENTO (ES) NR. 650/2012 DĖL JURISDIKCIJOS, TAIKYTINOS TEISĖS, TEISMO SPRENDIMŲ PAVELDĖJIMO KLAUSIMAIS PRIPAŽINIMO IR VYKDYMO BEI AUTENTIŠKŲ DOKUMENTŲ PAVELDĖJIMO KLAUSIMAIS PRIĖMIMO IR VYKDYMO BEI DĖL EUROPOS PAVELDĖJIMO PAŽYMĖJIMO SUKŪRIMO ĮGYVENDINIMAS
+
+3112 straipsnis. Europos paveldėjimo pažymėjimo išdavimas
+
+Institucija, kuri, vadovaujantis 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 650/2012 dėl jurisdikcijos, taikytinos teisės, teismo sprendimų paveldėjimo klausimais pripažinimo ir vykdymo bei autentiškų dokumentų paveldėjimo klausimais priėmimo ir vykdymo bei dėl Europos paveldėjimo pažymėjimo sukūrimo 64 straipsnio b punkto nuostatomis, išduoda Europos paveldėjimo pažymėjimą, yra palikimo atsiradimo vietos notaras.
+
+Papildyta skirsniu:
+[Nr. XII-890](../../pakeitimai/2014/XII-890.md), 2014-05-15, paskelbta TAR 2014-05-28, i. k. 2014-05780
+
 DEVINTASIS4 SKIRSNIS
 2013 M. BIRŽELIO 12 D. EUROPOS PARLAMENTO IR TARYBOS REGLAMENTO (ES) NR. 606/2013 DĖL APSAUGOS PRIEMONIŲ TARPUSAVIO PRIPAŽINIMO CIVILINĖSE BYLOSE ĮGYVENDINIMAS
 
@@ -468,6 +478,10 @@ Papildyta straipsnio dalimi:
 9. 2011 m. birželio 9 d. Tarybos sprendimas Nr. 2011/432/ES dėl 2007 m. lapkričio 23 d. Hagos konvencijos dėl tarptautinio vaikų ir kitokių šeimos išlaikymo išmokų išieškojimo patvirtinimo Europos Sąjungos vardu (OL 2011 L 192, p. 39).
 Papildyta straipsnio dalimi:
 [Nr. XII-392](../../pakeitimai/2013/XII-392.md), 2013-06-18, Žin., 2013, Nr. 68-3419 (2013-06-28), i. k. 1131010ISTA0XII-392
+
+10. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 650/2012 dėl jurisdikcijos, taikytinos teisės, teismo sprendimų paveldėjimo klausimais pripažinimo ir vykdymo bei autentiškų dokumentų paveldėjimo klausimais priėmimo ir vykdymo bei dėl Europos paveldėjimo pažymėjimo sukūrimo (OL 2012 L 201, p. 107).
+Papildyta straipsnio dalimi:
+[Nr. XII-890](../../pakeitimai/2014/XII-890.md), 2014-05-15, paskelbta TAR 2014-05-28, i. k. 2014-05780
 
 11. 2013 m. birželio 12 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 606/2013 dėl apsaugos priemonių tarpusavio pripažinimo civilinėse bylose (OL 2013 L 181, p. 4).
 Papildyta punktu:
