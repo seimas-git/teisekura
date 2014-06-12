@@ -68,7 +68,9 @@ Straipsnio pakeitimai:
 
 1) signataras nėra Lietuvos Respublikos pilietis;
 
-2) signataras turi draudžiamųjų pajamų;
+2) signataras turi draudžiamųjų pajamų, išskyrus draudžiamąsias pajamas pagal autorines sutartis už kūrybinę veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-936](../../pakeitimai/2014/XII-936.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07835
 
 3) signatarui yra įsiteisėjęs apkaltinamasis teismo nuosprendis už tyčinio nusikaltimo padarymą (kol išnyksta teistumas);
 
@@ -469,3 +471,8 @@ Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų statuso įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1647](../../pakeitimai/2011/XI-1647.md), 2011-11-10, Žin., 2011, Nr. 144-6756 (2011-11-29), i. k. 1111010ISTA0XI-1647
 Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio Tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo 9 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-936](../../pakeitimai/2014/XII-936.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07835
+Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo Nr. IX-1789 7 straipsnio pakeitimo įstatymas
