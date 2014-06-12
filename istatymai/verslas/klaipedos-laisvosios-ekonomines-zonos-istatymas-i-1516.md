@@ -21,7 +21,9 @@ Zona steigiama 49 metams. Zonos veiklos terminas gali būti pratęstas tik įsta
 Straipsnio dalies pakeitimai:
 [Nr. X-1613](../../pakeitimai/2008/X-1613.md), 2008-06-17, Žin., 2008, Nr. 74-2863 (2008-06-30), i. k. 1081010ISTA00X-1613
 
-2. Zonos teritorija ne aukciono būdu Civilinio kodekso, Žemės įstatymo bei šio įstatymo nustatytomis sąlygomis ir tvarka išnuomojama zonos valdymo bendrovei (pasibaigus zonos veiklos laikotarpiui – jos teisių ir pareigų perėmėjui) 99 metams. Zonos valdymo bendrovė turi teisę žemės nuomos mokestį Lietuvos Respublikos Vyriausybės arba jos įgaliotos valstybės institucijos nustatyta tvarka sumokėti iš anksto už visą nuomos laikotarpį ar jo dalį. Jeigu zonos valdymo bendrovė iš anksto sumokėjo žemės nuomos mokestį, o vėliau pasikeitė žemės vertė, pagal kurią skaičiuojamas žemės nuomos mokesčio dydis, ar žemės nuomos mokesčio tarifas, ar kitoks žemės nuomos mokesčio skaičiavimo pagrindas, žemės nuomos mokesčio dydis už laikotarpį, už kurį žemės nuomos mokestis sumokėtas iš anksto, nekeičiamas. Pasibaigus zonos veiklos terminui, nurodytam šio įstatymo 2 straipsnyje,  išnuomotos zonos teritorijos nuomos sutartis lieka galioti likusiam nuomos laikotarpiui, o zonos teritorijos nuomininku lieka zonos valdymo bendrovė ar jos teisių ir pareigų perėmėjas.
+2. Zonos teritorijoje esantys žemės sklypai išnuomojami Civilinio kodekso, Žemės įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo ir šio įstatymo nustatytomis sąlygomis ir tvarka. Zonos teritorija išnuomojama zonos valdymo bendrovei (pasibaigus zonos veiklos laikotarpiui – jos teisių ir pareigų perėmėjui) 99 metams. Pasibaigus zonos veiklos terminui, nurodytam šio įstatymo 2 straipsnyje, išnuomotos zonos teritorijos nuomos sutartis lieka galioti likusiam nuomos laikotarpiui, o zonos teritorijos nuomininku lieka zonos valdymo bendrovė ar jos teisių ir pareigų perėmėjas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-947](../../pakeitimai/2014/XII-947.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07824
 
 Straipsnio pakeitimai:
 [Nr. IX-2015](../../pakeitimai/2004/IX-2015.md), 2004-02-12, Žin., 2004, Nr. 32-1007 (2004-02-28), i. k. 1041010ISTA0IX-2015
@@ -178,3 +180,8 @@ Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo 3 ir 4 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-739](../../pakeitimai/2010/XI-739.md), 2010-04-13, Žin., 2010, Nr. 48-2289 (2010-04-27), i. k. 1101010ISTA00XI-739
 Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo 6 straipsnio pripažinimo netekusiu galios įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-947](../../pakeitimai/2014/XII-947.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07824
+Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo Nr. I-1516 3 straipsnio pakeitimo įstatymas
