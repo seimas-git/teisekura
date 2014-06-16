@@ -766,6 +766,17 @@ Finansų įstaigos skolintąjį kapitalą sudaro lėšos, kurias finansų įstai
 
 12. Kitus finansų įstaigos rezervus sudaro nepaskirstytinieji ir paskirstytinieji rezervai. Jų paskirtį, sudarymo, naudojimo ir panaikinimo tvarką nustato juridinio asmens steigimo dokumentai bei Lietuvos Respublikos įstatymai, reglamentuojantys finansinių paslaugų teikimą, finansų įstaigų veiklą ir juridinio asmens veiklos teisinę formą, kurios pagrindu finansų įstaiga veikia.
 
+281 straipsnis. Finansinės pagalbos teikimas finansų įstaigos akcijoms įsigyti
+
+Finansų įstaiga turi teisę, laikydamasi šiame Įstatyme ir Lietuvos Respublikos akcinių bendrovių įstatyme nustatytų reikalavimų, teikti finansinę pagalbą fiziniams ir (ar) juridiniams asmenims, tiesiogiai ar netiesiogiai iš anksto išmokėdama lėšų, suteikdama paskolą ar užtikrindama prievolių įvykdymą, kai šiais veiksmais siekiama sudaryti sąlygas šiems asmenims įsigyti tos finansų įstaigos akcijų  ir tenkinama bent viena iš šių sąlygų:
+
+1) finansų įstaigos teisinė forma yra akcinė bendrovė arba uždaroji akcinė bendrovė ir šie veiksmai yra priskiriami jos teikiamoms finansų paslaugoms;
+
+2) finansų įstaigos teisinė forma yra akcinė bendrovė, ji atitinka 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyvos 2012/30/ES 17 straipsnio 7 dalies antrojoje pastraipoje nustatytus kriterijus ir šiais veiksmais sudaro sąlygas fiziniams ir (ar) juridiniams asmenims įsigyti šios finansų įstaigos išleistų ir investuotojui pareikalavus tos finansų įstaigos ar įmonių grupei priklausančios finansų įstaigos įsigytų visiškai apmokėtų akcijų. Ši finansų įstaiga dokumentuose, kuriuos ji naudoja turėdama santykių su kitais subjektais (raštuose, sąskaitose, prekybos dokumentuose ir kt.), privalo vartoti žodžius „investicinė bendrovė“.
+
+Papildyta straipsniu:
+[Nr. XII-913](../../pakeitimai/2014/XII-913.md), 2014-06-05, paskelbta TAR 2014-06-16, i. k. 2014-07640
+
 29 straipsnis. Nepaskirstytasis pelnas (nuostolis)
 
 Finansų įstaigos nepaskirstytasis pelnas (nuostolis) finansinių metų pradžioje gali būti panaudotas tik tiems finansiniams metams pasibaigus, išskyrus atvejus, kai finansų įstaiga reorganizuojama, likviduojama ar pertvarkoma, ir įtraukiamas į paskirstytinąjį rezultatą.
@@ -1241,6 +1252,10 @@ Punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XI-1872](../../pakeitimai/2011/XI-1675.md), 2011-12-22, Žin., 2011, Nr. 163-7763 (2011-12-31), i. k. 1111010ISTA0XI-1872
 
+4. 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2012/30/ES dėl apsaugos priemonių, kurių valstybės narės, siekdamos tokias priemones suvienodinti, reikalauja iš Sutarties dėl Europos Sąjungos veikimo 54 straipsnio antroje pastraipoje apibrėžtų bendrovių, jų narių ir kitų interesų apsaugai, akcines bendroves steigiant, palaikant ir keičiant jų kapitalą, koordinavimo (OL 2012 L 315, p. 74).
+Papildyta punktu:
+[Nr. XII-913](../../pakeitimai/2014/XII-913.md), 2014-06-05, paskelbta TAR 2014-06-16, i. k. 2014-07640
+
 Priedo pakeitimai:
 [Nr. XI-554](../../pakeitimai/2009/XI-554.md), 2009-12-10, Žin., 2009, Nr. 153-6892 (2009-12-28), i. k. 1091010ISTA00XI-554
 
@@ -1325,3 +1340,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo 2, 3 ir 4 straipsnių pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-377](../../pakeitimai/2013/XII-377.md), 2013-06-18, Žin., 2013, Nr. 68-3411 (2013-06-28), i. k. 1131010ISTA0XII-377
 Lietuvos Respublikos finansų įstaigų įstatymo 4 straipsnio papildymo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-913](../../pakeitimai/2014/XII-913.md), 2014-06-05, paskelbta TAR 2014-06-16, i. k. 2014-07640
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 papildymo 28-1 straipsniu ir Įstatymo priedo pakeitimo įstatymas
