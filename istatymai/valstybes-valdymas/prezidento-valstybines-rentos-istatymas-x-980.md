@@ -26,6 +26,9 @@ Vilnius
 4 straipsnis. Asmenys, turintys teisę gauti Respublikos Prezidento valstybinę našlių ar našlaičių rentą
 
 1. Teisę gauti Respublikos Prezidento valstybinę našlių rentą turi mirusio Respublikos Prezidento sutuoktinis Lietuvos Respublikos pilietis (toliau – našlys (našlė).
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos Prezidento valstybinės rentos įstatymo (2006 m. gruodžio 12 d. redakcija; Žin., 2006, Nr. 141-5405) 4 straipsnio 1 dalis prieštarauja Lietuvos Respublikos Konstitucijos 52 straipsniui, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT34-N9/2014](../../pakeitimai/2014/KT34-N9_2014.md), 2014-07-03, paskelbta TAR 2014-07-03, i. k. 2014-09761
 
 2. Teisę gauti Respublikos Prezidento valstybinę našlaičių rentą turi mirusio Respublikos Prezidento vaikai, įvaikiai Lietuvos Respublikos piliečiai (toliau – našlaičiai) iki 18 metų, vyresni kaip 18 metų, jeigu jie pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki 18 metų ir visą laiką nuo 18 metų sukakties yra nedarbingi ar iš dalies darbingi (iki 2005 m. liepos 1 d. – invalidai), taip pat nustatyta tvarka įregistruotų švietimo įstaigų bendrojo ugdymo programų ar formaliojo profesinio mokymo programų mokiniai ir dieninių ar nuolatinių studijų programų studentai – iki mokymosi arba studijų pagal šias programas baigimo (išskyrus bendrojo ugdymo programų mokinius, kurie turi teisę gauti Respublikos Prezidento valstybinę našlaičių rentą iki tų metų, kuriais jie baigia mokytis pagal šias programas, rugpjūčio 31 d.), bet ne ilgiau, iki jiems sukaks 24 metai.
 Straipsnio dalies pakeitimai:
@@ -110,3 +113,8 @@ Lietuvos Respublikos Prezidento valstybinės rentos įstatymo 7 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1649](../../pakeitimai/2011/XI-1649.md), 2011-11-10, Žin., 2011, Nr. 144-6758 (2011-11-29), i. k. 1111010ISTA0XI-1649
 Lietuvos Respublikos Prezidento valstybinės rentos įstatymo 4 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT34-N9/2014](../../pakeitimai/2014/KT34-N9_2014.md), 2014-07-03, paskelbta TAR 2014-07-03, i. k. 2014-09761
+Dėl Lietuvos Respublikos Prezidento valstybinės rentos įstatymo (2006 m. gruodžio 12 d. redakcija) kai kurių nuostatų atitikties Lietuvos Respublikos Konstitucijai
