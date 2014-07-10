@@ -356,9 +356,11 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1014](../../pakeitimai/2014/XII-1014.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10465
 
-5. Socialinės globos įstaigos vadovas privalo turėti aukštąjį išsilavinimą. Socialinės globos įstaigos vadovo tinkamumas eiti pareigas yra periodiškai vertinamas vadovaujantis Vyriausybės ar jos įgaliotos institucijos patvirtintu Socialinės globos įstaigų vadovų atestacijos tvarkos aprašu.
+6. Socialinės globos įstaigos vadovas privalo turėti aukštąjį išsilavinimą ir nuolat tobulinti savo profesinę kompetenciją socialinės apsaugos ir darbo ministro nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XI-777](../../pakeitimai/2010/XI-777.md), 2010-04-22, Žin., 2010, Nr. 53-2598 (2010-05-08), i. k. 1101010ISTA00XI-777
+Straipsnio dalies pakeitimai:
+[Nr. XII-1014](../../pakeitimai/2014/XII-1014.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10465
 
 7. Europos Sąjungos valstybėse išduoti leidimai, licencijos, kvalifikacijos reikalavimus patvirtinantys dokumentai teisės aktų nustatyta tvarka pripažįstami tinkamais verstis socialinėmis paslaugomis Lietuvos Respublikoje.
 Straipsnio dalies numeracijos pakeitimas:
