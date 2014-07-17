@@ -258,10 +258,16 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
 
-10) iš investuotojų, kurie vykdo duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusią veiklą strateginiuose technologinės plėtros objektuose ir su kuriais Lietuvos Respublikos Vyriausybė Lietuvos Respublikos civilinio kodekso nustatyta tvarka yra sudariusi investicijų sutartis, Lietuvos Respublikos Vyriausybės nustatyta tvarka nerenkamos viešuosius interesus atitinkančių paslaugų lėšos.
+10) privatūs subjektai turi teisę inicijuoti (pasisiūlyti įgyvendinti) viešojo ir privataus sektorių partnerystės projektus Lietuvos Respublikos Vyriausybės nustatyta tvarka, o įgaliotos viešojo sektoriaus institucijos turi priimti sprendimus dėl siūlomų iniciatyvų;
+Papildyta straipsnio punktu:
+[Nr. XII-1082](../../pakeitimai/2014/XII-1082.md), 2014-07-17, paskelbta TAR 2014-08-04, i. k. 2014-10852
+
+11) iš investuotojų, kurie vykdo duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusią veiklą strateginiuose technologinės plėtros objektuose ir su kuriais Lietuvos Respublikos Vyriausybė Lietuvos Respublikos civilinio kodekso nustatyta tvarka yra sudariusi investicijų sutartis, Lietuvos Respublikos Vyriausybės nustatyta tvarka nerenkamos viešuosius interesus atitinkančių paslaugų lėšos.
 Straipsnio punkto pakeitimai:
 [Nr. IX-2364](../../pakeitimai/2004/IX-2364.md), 2004-07-15, Žin., 2004, Nr. 124-4487 (2004-08-07), i. k. 1041010ISTA0IX-2364
 [Nr. XII-283](../../pakeitimai/2013/XII-283.md), 2013-05-09, Žin., 2013, Nr. 54-2688 (2013-05-25), i. k. 1131010ISTA0XII-283
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1082](../../pakeitimai/2014/XII-1082.md), 2014-07-17, paskelbta TAR 2014-08-04, i. k. 2014-10852
 
 2. Investavimo skatinimo būdai taikomi tiek, kiek tai neprieštarauja Europos Sąjungos teisės aktams, reglamentuojantiems valstybės pagalbos teikimą.
 Straipsnio dalies pakeitimai:
@@ -483,3 +489,8 @@ Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 15-2 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1261](../../pakeitimai/2014/XII-1261.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14858
 Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 7, 13 ir 15-2 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1082](../../pakeitimai/2014/XII-1082.md), 2014-07-17, paskelbta TAR 2014-08-04, i. k. 2014-10852
+Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 13 straipsnio pakeitimo įstatymas
