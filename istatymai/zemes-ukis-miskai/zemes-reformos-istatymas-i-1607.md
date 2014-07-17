@@ -467,6 +467,8 @@ Lietuvos Respublikos pajūrio juostai;
 tarnybinėms daloms;
 9) užimta
 pramoninių žuvininkystės tvenkinių (išskyrus grąžinamus natūra);
+Netenka galios nuo 2015-01-01.
+
 10) yra
 valstybinės reikšmės vandens telkiniuose esančios salos (išskyrus natūra
 grąžinamas salas).
@@ -478,6 +480,7 @@ Nr. VIII-1757,
 [Nr. X-856](../../pakeitimai/2006/X-856.md), 2006-10-12, Žin., 2006, Nr. 116-4401 (2006-10-31)
 [Nr. XI-1934](../../pakeitimai/2012/XI-1934.md), 2012-03-15, Žin., 2012, Nr. 36-1773 (2012-03-27)
 [Nr. XII-414](../../pakeitimai/2013/XII-414.md), 2013-06-27, Žin., 2013, Nr. 76-3831 (2013-07-16)
+[Nr. XII-1084](../../pakeitimai/2014/XII-1084.md), 2014-07-17, paskelbta TAR 2014-07-30, i. k. 2014-10698
 
 14
 straipsnis. Neprivatizuojami miškai ir vandens telkiniai
@@ -1166,6 +1169,14 @@ nustatyta tvarka pateikti žemės valdos projekto (išskyrus žemės reformos
 žemėtvarkos projekto) rengimo reikalavimai, laikoma,
 kad toks žemės sklypas suprojektuotas žemės valdos projekte.
 
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1084](../../pakeitimai/2014/XII-1084.md), 2014-07-17, paskelbta TAR 2014-07-30, i. k. 2014-10698
+LIETUVOS RESPUBLIKOS ŽEMĖS REFORMOS ĮSTATYMO NR. I-1607
+13 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis įstatymas,
+išskyrus šio straipsnio 2 dalį, įsigalioja 2015 m. sausio 1 d.
+
 *** Pabaiga ***
 
 Konstitucinio
@@ -1183,5 +1194,5 @@ REDAKCIJA) ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 
 *** Pabaiga ***
 
-Redagavo Aušrinė Trapinskienė (2014-05-02)
+Redagavo Aušrinė Trapinskienė (2014-07-31)
                   ausrine.trapinskiene@lrs.lt
