@@ -32,9 +32,10 @@ BENDROSIOS NUOSTATOS
 Papildyta straipsnio dalimi:
 [Nr. XI-777](../../pakeitimai/2010/XI-777.md), 2010-04-22, Žin., 2010, Nr. 53-2598 (2010-05-08), i. k. 1101010ISTA00XI-777
 
-5. Socialinės globos įstaiga – šio įstatymo nustatyta tvarka turinti teisę teikti socialinę globą įmonė (akcinė bendrovė, uždaroji akcinė bendrovė, individuali įmonė, mažoji bendrija), įstaiga (viešoji įstaiga, biudžetinė įstaiga), šeimyna.
+5. Socialinės globos įstaiga – šio įstatymo nustatyta tvarka turinti teisę teikti socialinę globą socialinių paslaugų įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XI-2171](../../pakeitimai/2012/XI-2171.md), 2012-06-29, Žin., 2012, Nr. 83-4345 (2012-07-14), i. k. 1121010ISTA0XI-2171
+[Nr. XII-1014](../../pakeitimai/2014/XII-1014.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10465
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XI-777](../../pakeitimai/2010/XI-777.md), 2010-04-22, Žin., 2010, Nr. 53-2598 (2010-05-08), i. k. 1101010ISTA00XI-777
 
@@ -54,9 +55,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XI-777](../../pakeitimai/2010/XI-777.md), 2010-04-22, Žin., 2010, Nr. 53-2598 (2010-05-08), i. k. 1101010ISTA00XI-777
 
-10. Socialinių paslaugų įstaiga – socialines paslaugas teikianti įmonė (akcinė bendrovė, uždaroji akcinė bendrovė, individuali įmonė, mažoji bendrija), įstaiga (viešoji įstaiga, biudžetinė įstaiga), organizacija (asociacija, labdaros ir paramos fondas, religinė bendruomenė ar bendrija (centras), šeimyna.
+10. Socialinių paslaugų įstaiga – socialines paslaugas teikiantis Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europos ekonominės erdvės valstybėje įsisteigęs juridinis asmuo ar kita organizacija, jų padalinys, atitinkantys šiame įstatyme nustatytus reikalavimus.
 Straipsnio dalies pakeitimai:
 [Nr. XI-2171](../../pakeitimai/2012/XI-2171.md), 2012-06-29, Žin., 2012, Nr. 83-4345 (2012-07-14), i. k. 1121010ISTA0XI-2171
+[Nr. XII-1014](../../pakeitimai/2014/XII-1014.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10465
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XI-777](../../pakeitimai/2010/XI-777.md), 2010-04-22, Žin., 2010, Nr. 53-2598 (2010-05-08), i. k. 1101010ISTA00XI-777
 
@@ -782,3 +784,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo 2 ir 30 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2341](../../pakeitimai/2012/XI-2341.md), 2012-11-06, Žin., 2012, Nr. 132-6669 (2012-11-15), i. k. 1121010ISTA0XI-2341
 Lietuvos Respublikos socialinių paslaugų įstatymo 23 ir 32 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1014](../../pakeitimai/2014/XII-1014.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10465
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 2, 11, 13, 14, 19, 20, 21, 23, 24, 26, 29, 30, 31, 32, 38 straipsnių pakeitimo ir Įstatymo papildymo 14-1, 24-1 straipsniais įstatymas
