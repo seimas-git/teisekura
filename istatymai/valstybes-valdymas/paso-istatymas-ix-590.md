@@ -2,8 +2,6 @@
 
 Įstatymas skelbtas: Žin., 2001, Nr. 99-3524
 Neoficialus įstatymo tekstas
-Aktuali
-įstatymo redakcija nuo 2011 m. sausio 1 d.
 
 LIETUVOS
 RESPUBLIKOS
@@ -71,6 +69,11 @@ centrinės bazės duomenis įrašomi šie duomenys apie pilietį:
 (įrašomas valstybės pavadinimas);
 6) asmens kodas;
 7) pilietybė.
+Papildyta nuo 2015-01-01:
+8) tautybė (įrašoma piliečio rašytiniu prašymu).
+Pastaba.
+8 punkto nuostatos pasams, išduotiems iki įstatymo Nr. XII-1015 įsigaliojimo, netaikomos.
+
 2. Pase turi būti
 piliečio veido atvaizdas ir piliečio parašas. Piliečiui, kuris nesugeba
 pasirašyti dėl fizinės negalios ar yra neveiksnus, pasas gali būti išduotas be
@@ -78,13 +81,12 @@ jo parašo.
 3. Pase elektroniniu būdu fiksuojami šio straipsnio 1
 dalyje išvardyti duomenys, taip pat piliečio veido atvaizdas ir pirštų
 atspaudai.
-Pastaba. 3 dalies
-nuostata dėl duomenų apie pilietį ir piliečio veido atvaizdo fiksavimo
-elektroniniu būdu į pasą įsigalioja nuo 2006 m. rugpjūčio 28 d., o dėl piliečio pirštų atspaudų – ne vėliau kaip per 36 mėnesius po to, kai Europos Komisija
-nustatys technines specifikacijas dėl pirštų atspaudų.
-3 dalies
-nuostatos netaikomos pasams, išduotiems iki nurodytų nuostatų įsigaliojimo
-dienos.
+Pastaba. 3 dalies nuostata dėl duomenų apie pilietį ir piliečio
+veido atvaizdo fiksavimo elektroniniu būdu į pasą įsigalioja nuo 2006 m. rugpjūčio 28 d., o dėl piliečio pirštų atspaudų – ne vėliau kaip per 36 mėnesius po to, kai
+Europos Komisija nustatys technines specifikacijas dėl pirštų atspaudų.
+3 dalies nuostatos netaikomos
+pasams, išduotiems iki nurodytų nuostatų įsigaliojimo dienos. (Pagal
+įstatymą Nr. X-705)
 
 4. Be šio straipsnio
 1 dalyje nurodytų duomenų, pase taip pat įrašoma:
@@ -102,12 +104,13 @@ Straipsnio pakeitimai:
 [Nr. X-705](../../pakeitimai/2006/X-705.md), 2006-06-20,
 Žin., 2006, Nr. 77-2957 (2006-07-14)
 [Nr. X-1706](../../pakeitimai/2008/X-1706.md), 2008-07-15, Žin., 2008, Nr. 87-3466 (2008-07-31)
+[Nr. XII-1015](../../pakeitimai/2014/XII-1015.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10464
 
 5
 straipsnis. Paso išdavimas ir keitimas
 1. Pasą piliečio prašymu išduoda ir keičia vidaus
-reikalų ministro įgaliotos institucijos (toliau – įgaliota institucija), o esant
-Lietuvos Respublikos konsulinio statuto nustatytoms sąlygoms, – Lietuvos
+reikalų ministro įgaliotos institucijos (toliau – įgaliota institucija), o
+esant Lietuvos Respublikos konsulinio statuto nustatytoms sąlygoms, – Lietuvos
 Respublikos diplomatinės atstovybės ar konsulinės įstaigos (toliau – Lietuvos
 Respublikos konsulinės įstaigos) pagal vidaus reikalų ministro ir užsienio
 reikalų ministro nustatytą tvarką.
@@ -167,8 +170,8 @@ patvirtinančius dokumentus. Užsienyje gyvenančiam piliečiui jo pageidavimu i
 lėšomis Lietuvos Respublikos konsulinė įstaiga naują
 pasą gali išsiųsti paštu ar kitu saugiu būdu. Toks pilietis apie
 naujo paso gavimą privalo informuoti Lietuvos Respublikos konsulinę įstaigą.
-Paso išsiuntimo paštu ar kitu saugiu būdu ir informavimo apie paso gavimą
-tvarką nustato vidaus reikalų ministras ir užsienio reikalų ministras.
+Paso išsiuntimo paštu ar kitu saugiu būdu ir informavimo apie paso gavimą tvarką
+nustato vidaus reikalų ministras ir užsienio reikalų ministras.
 8. Atsiimant naują pasą, turi būti
 pateiktas keičiamas pasas. Atsiimant pasą su pakeistais asmens duomenimis, turi
 būti pateiktas turimas pasas ir turima asmens tapatybės kortelė su nepakeistais
@@ -195,10 +198,10 @@ kortelės išdavimo ar keitimo ir nepageidauja gauti paso, naujas pasas pilieči
 neišduodamas.
 10. Jeigu pasas prarandamas, tampa netinkamas naudoti
 ar pasibaigia jo galiojimo laikas, piliečiui esant užsienio valstybėje,
-Lietuvos Respublikos konsulinė įstaiga gali išduoti dokumentą, leidžiantį grįžti
-į Lietuvos Respubliką, ar dokumentą, leidžiantį tęsti kelionę, jeigu pilietis
-neturi kito galiojančio kelionės dokumento. Šių dokumentų formas ir išdavimo
-tvarką nustato užsienio reikalų ministras.
+Lietuvos Respublikos konsulinė įstaiga gali išduoti dokumentą, leidžiantį
+grįžti į Lietuvos Respubliką, ar dokumentą, leidžiantį tęsti kelionę, jeigu
+pilietis neturi kito galiojančio kelionės dokumento. Šių dokumentų formas ir
+išdavimo tvarką nustato užsienio reikalų ministras.
 11. Asmuo, radęs
 kito piliečio pasą, jį turi atiduoti policijai ar įgaliotai institucijai arba
 Lietuvos Respublikos konsulinei įstaigai.
@@ -213,7 +216,8 @@ konsulinio mokesčio įstatymo 3 straipsnio 1 dalies 5 punkte, atlikimą.
 Straipsnio pakeitimai:
 [Nr. X-1706](../../pakeitimai/2008/X-1706.md), 2008-07-15, Žin., 2008, Nr. 87-3466 (2008-07-31)
 [Nr. XI-470](../../pakeitimai/2009/XI-470.md), 2009-11-12, Žin., 2009, Nr. 141-6193 (2009-11-28)
-[Nr. XI-1058](../../pakeitimai/2010/XI-1058.md), 2010-10-12, Žin., 2010, Nr. 125-6381 (2010-10-23)
+[Nr. XI-1058](../../pakeitimai/2010/XI-1058.md), 2010-10-12,
+Žin., 2010, Nr. 125-6381 (2010-10-23)
 
 6 straipsnis. Negaliojantis pasas
 1. Pasas negalioja
@@ -277,8 +281,8 @@ Asmenys, pažeidę šį
 
 9 straipsnis.
 Įstatymo įsigaliojimas ir įgyvendinimas
-1. Įstatymas
-įsigalioja nuo 2003 m. sausio 1 d.
+1. Įstatymas įsigalioja
+nuo 2003 m. sausio 1 d.
 2. (Netenka galios
 nuo 2010 m. sausio 1 d.)
 Straipsnio pakeitimai:
@@ -302,8 +306,6 @@ kelionės dokumentų apsauginių savybių ir biometrikos standartų.
 Įstatymas papildytas priedu:
 [Nr. X-705](../../pakeitimai/2006/X-705.md), 2006-06-20,
 Žin., 2006, Nr. 77-2957 (2006-07-14)
-
-_________________
 
 Pakeitimai:
 
@@ -347,10 +349,20 @@ PASO ĮSTATYMO 2, 3 IR 5 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šis
 įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2011 m. sausio 1 d.
 
-***
-Pabaiga ***
+5.
+Lietuvos Respublikos Seimas,
+Įstatymas
+[Nr. XII-1015](../../pakeitimai/2014/XII-1015.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10464
+LIETUVOS RESPUBLIKOS PASO
+ĮSTATYMO NR. IX-590 4 STRAIPSNIO PAKEITIMO ĮSTATYMAS
+Šis įstatymas, išskyrus šio
+straipsnio 3 dalį, įsigalioja 2015 m. sausio 1 d.
+Šio įstatymo nuostatos pasams, išduotiems iki šio
+įstatymo įsigaliojimo, netaikomos.
 
-Redagavo
-Aušrinė Trapinskienė (2010-10-26)
+*** Pabaiga ***
 
-autrap@lrs.lt
+Redagavo Aušrinė Trapinskienė
+(2014-07-24)
+
+ausrine.trapinskiene@lrs.lt
