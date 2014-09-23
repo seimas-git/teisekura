@@ -89,7 +89,9 @@ Mokesčio mokestinis laikotarpis sutampa su kalendoriniais metais.
 
 3) Lietuvos bankas;
 
-4) žemės savininkai, kurių mokėtinas mokestis mokestiniu laikotarpiu už visus nuosavybės teise turimus žemės sklypus neviršija 5 litų.
+4) žemės savininkai, kurių mokėtinas mokestis mokestiniu laikotarpiu už visus nuosavybės teise turimus žemės sklypus neviršija 2 eurų.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1133](../../pakeitimai/2014/XII-1133.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13466
 
 2. Mokesčiu neapmokestinama:
 
@@ -244,3 +246,8 @@ Lietuvos Respublikos žemės mokesčio įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-846](../../pakeitimai/2014/XII-846.md), 2014-04-24, paskelbta TAR 2014-05-02, i. k. 2014-05002
 Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 2, 6 ir 9 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1133](../../pakeitimai/2014/XII-1133.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13466
+Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 8 straipsnio pakeitimo įstatymas
