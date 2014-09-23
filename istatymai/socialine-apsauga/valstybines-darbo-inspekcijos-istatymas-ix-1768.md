@@ -282,7 +282,9 @@ DARBDAVIŲ, LEIDUSIŲ DIRBTI NELEGALIAI TREČIOSIOS ŠALIES PILIEČIAMS, ATSAKOM
 
 121 straipsnis. Nuobaudų ir kitų apribojimų taikymas
 
-1. Darbdaviams – juridiniams asmenims, leidusiems dirbti nelegaliai trečiosios šalies piliečiams, skiriama nuo 3 tūkstančių iki 10 tūkstančių litų bauda už kiekvieną nelegaliai dirbusį trečiosios šalies pilietį. Tokie patys veiksmai, padaryti už šį pažeidimą bausto juridinio asmens per metus nuo tos dienos, kurią pasibaigė paskirtos baudos įvykdymo terminas, užtraukia baudą juridiniam asmeniui už kiekvieną trečiosios šalies pilietį nuo 10 tūkstančių iki 20 tūkstančių litų.
+1. Darbdaviams – juridiniams asmenims, leidusiems dirbti nelegaliai trečiosios šalies piliečiams, skiriama nuo 868 iki 2 896 eurų bauda už kiekvieną nelegaliai dirbusį trečiosios šalies pilietį. Tokie patys veiksmai, padaryti už šį pažeidimą bausto juridinio asmens per metus nuo tos dienos, kurią pasibaigė paskirtos baudos įvykdymo terminas, užtraukia baudą juridiniam asmeniui už kiekvieną trečiosios šalies pilietį nuo 2 896 iki 5 792 eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1144](../../pakeitimai/2014/XII-1144.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13456
 
 2. Šio straipsnio 1 dalyje numatyta bauda skiriama, jeigu padaryta veika neužtraukia baudžiamosios atsakomybės.
 
