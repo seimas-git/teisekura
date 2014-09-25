@@ -153,7 +153,9 @@ KONCENTRACIJOS PRIEŽIŪRA
 
 8 straipsnis. Pranešimas apie koncentraciją
 
-1. Apie numatomą įvykdyti koncentraciją privaloma pranešti Konkurencijos tarybai ir gauti leidimą, jeigu koncentracijoje dalyvaujančių ūkio subjektų suminės bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu penkiasdešimt milijonų litų ir jeigu kiekvieno mažiausiai iš dviejų koncentracijoje dalyvaujančių ūkio subjektų bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu penki milijonai litų.
+1. Apie numatomą įvykdyti koncentraciją privaloma pranešti Konkurencijos tarybai ir gauti leidimą, jeigu koncentracijoje dalyvaujančių ūkio subjektų suminės bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu keturiolika milijonų penki šimtai tūkstančių eurų ir jeigu kiekvieno mažiausiai iš dviejų koncentracijoje dalyvaujančių ūkio subjektų bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu vienas milijonas keturi šimtai penkiasdešimt tūkstančių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1178](../../pakeitimai/2014/XII-1178.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13567
 
 2. Koncentracijoje dalyvaujančių ūkio subjektų suminės bendrosios pajamos suprantamos kaip:
 
@@ -777,7 +779,9 @@ Straipsnio pakeitimai:
 
 40 straipsnis. Ūkio subjektų vadovams skiriamos sankcijos
 
-1. Ūkio subjekto vadovui už prisidėjimą prie ūkio subjekto sudaryto draudžiamo konkurentų susitarimo ar piktnaudžiavimo dominuojančia padėtimi gali būti apribojama teisė nuo trejų iki penkerių metų eiti viešojo ir (arba) privataus juridinio asmens vadovo pareigas, būti viešojo ir (arba) privataus juridinio asmens kolegialaus priežiūros ir (arba) valdymo organo nariu. Ūkio subjekto vadovui už prisidėjimą prie ūkio subjekto sudaryto draudžiamo konkurentų susitarimo ar piktnaudžiavimo dominuojančia padėtimi, be šioje dalyje nustatyto teisės apribojimo, papildomai gali būti skiriama bauda iki penkiasdešimt tūkstančių litų.
+1. Apie numatomą įvykdyti koncentraciją privaloma pranešti Konkurencijos tarybai ir gauti leidimą, jeigu koncentracijoje dalyvaujančių ūkio subjektų suminės bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu keturiolika milijonų penki šimtai tūkstančių eurų ir jeigu kiekvieno mažiausiai iš dviejų koncentracijoje dalyvaujančių ūkio subjektų bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu vienas milijonas keturi šimtai penkiasdešimt tūkstančių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1178](../../pakeitimai/2014/XII-1178.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13567
 
 2. Ūkio subjekto vadovas laikomas prisidėjusiu prie pažeidimo padarymo, kai jis:
 
@@ -950,3 +954,8 @@ Lietuvos Respublikos konkurencijos įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-743](../../pakeitimai/2013/XII-743.md), 2013-12-23, paskelbta TAR 2014-01-07, i. k. 2014-00064
 Lietuvos Respublikos konkurencijos įstatymo 33, 39 straipsnių pakeitimo ir papildymo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1178](../../pakeitimai/2014/XII-1178.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13567
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 8 ir 40 straipsnių pakeitimo įstatymas
