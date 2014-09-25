@@ -468,7 +468,9 @@ Straipsnio dalies pakeitimai:
 
 3) kai kėsinamasi į muitinės kontroliuojamą arba saugomą objektą, transporto priemonę, kėsinamasi pagrobti šaunamąjį ginklą, specialiąsias ryšio priemones bei kitą muitinės turtą, taip pat kai būtina juos atgauti.
 
-2. Draudžiama naudoti kovinių imtynių veiksmus bei specialiąsias priemones prieš nėščias moteris, taip pat prieš invalidus arba nepilnamečius, jeigu šie asmenų požymiai muitinės pareigūnui yra žinomi arba aiškiai matomi, išskyrus atvejus, kai tokie asmenys užpuola arba priešinasi gyvybei arba sveikatai pavojingu būdu.
+2. Draudžiama naudoti kovinių imtynių veiksmus bei specialiąsias priemones prieš nėščias moteris, taip pat prieš neįgaliuosius arba nepilnamečius, jeigu šie asmenų požymiai muitinės pareigūnui yra žinomi arba aiškiai matomi, išskyrus atvejus, kai tokie asmenys užpuola arba priešinasi gyvybei arba sveikatai pavojingu būdu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1161](../../pakeitimai/2014/XII-1161.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13592
 
 26 straipsnis. Šaunamojo ginklo naudojimas
 
@@ -484,7 +486,9 @@ Straipsnio dalies pakeitimai:
 
 3. Muitinės pareigūnas turi teisę panaudoti šaunamąjį ginklą, kai transporto priemonės vairuotojas nepaklūsta išankstiniam akivaizdžiai išreikštam pareigūno reikalavimui sustoti, o tolesnis jos vairavimas gali sukelti grėsmę eismo saugumui arba žmonėms. Muitinės pareigūnas taip pat turi teisę naudoti šaunamąjį ginklą sulaikydamas transporto priemonę bei prieš gyvūnus būtinojo reikalingumo, o prieš asmenis – ir būtinosios ginties atvejais.
 
-4. Draudžiama naudoti šaunamąjį ginklą žmonių susibūrimo vietose, jeigu nuo to gali nukentėti pašaliniai asmenys, prieš nėščias moteris, taip pat prieš invalidus, nepilnamečius, jeigu šie asmenų požymiai pareigūnui yra žinomi arba aiškiai matomi, išskyrus atvejus, kai tokie asmenys užpuola arba priešinasi gyvybei arba sveikatai pavojingu būdu.
+4. Draudžiama naudoti šaunamąjį ginklą žmonių susibūrimo vietose, jeigu nuo to gali nukentėti pašaliniai asmenys, prieš nėščias moteris, taip pat prieš neįgaliuosius, nepilnamečius, jeigu šie asmenų požymiai pareigūnui yra žinomi arba aiškiai matomi, išskyrus atvejus, kai tokie asmenys užpuola arba priešinasi gyvybei arba sveikatai pavojingu būdu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1161](../../pakeitimai/2014/XII-1161.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13592
 
 5. Muitinės pareigūnas, nesukeldamas grėsmės įstatymų saugomoms vertybėms, turi teisę iššauti iš šaunamojo ginklo, kai būtina duoti pavojaus signalą arba iškviesti pagalbą.
 
@@ -1287,3 +1291,8 @@ Lietuvos Respublikos muitinės įstatymo 9, 16, 21 ir 23 straipsnių pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-803](../../pakeitimai/2014/XII-803.md), 2014-03-25, paskelbta TAR 2014-04-03, i. k. 2014-04024
 Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 IV skyriaus ketvirtojo skirsnio pavadinimo, 80 straipsnio ir priedo pakeitimo, Įstatymo papildymo 40-1 straipsniu ir 81, 82, 83, 84, 85, 86, 87, 104 straipsnių pripažinimo netekusiais galios
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1161](../../pakeitimai/2014/XII-1161.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13592
+Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 25 ir 26 straipsnių pakeitimo įstatymas
