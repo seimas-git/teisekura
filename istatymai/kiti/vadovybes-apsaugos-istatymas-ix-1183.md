@@ -407,7 +407,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 2. Vadovybės apsaugos departamento pareigūnas turi teisę transporto priemone stabdyti, blokuoti arba taranuoti kitą transporto priemonę, jeigu jos vairuotojas ar kitas toje transporto priemonėje esantis asmuo savo veiksmais kelia pavojų saugomo asmens gyvybei ar sveikatai. Apie tokius įvykius turi būti nedelsiant pranešama policijai. Jei Vadovybės apsaugos departamento pareigūnas, vairuojantis transporto priemonę, blokuoja arba taranuoja kitą transporto priemonę ir dėl to kyla grėsmė asmenų gyvybei ar sveikatai, po tokių veiksmų jis turi imtis priemonių šių veiksmų padariniams pašalinti.
 
-3. Draudžiama naudoti kovinių imtynių veiksmus bei specialiąsias priemones prieš moteris, jei akivaizdu, kad jos nėščios, taip pat prieš asmenis, jei akivaizdu, kad jie invalidai, prieš nepilnamečius, jeigu jų amžius pareigūnui žinomas arba išvaizda atitinka amžių, išskyrus atvejus, kai tokie asmenys užpuola saugomą asmenį, pareigūną ar kitą asmenį arba, nevykdydami teisėtų pareigūno reikalavimų, priešinasi pavojingu gyvybei ar sveikatai būdu.
+3. Draudžiama naudoti kovinių imtynių veiksmus bei specialiąsias priemones prieš moteris, jei akivaizdu, kad jos nėščios, taip pat prieš asmenis, jei akivaizdu, kad jie neįgalūs, prieš nepilnamečius, jeigu jų amžius pareigūnui žinomas arba išvaizda atitinka amžių, išskyrus atvejus, kai tokie asmenys užpuola saugomą asmenį, pareigūną ar kitą asmenį arba, nevykdydami teisėtų pareigūno reikalavimų, priešinasi pavojingu gyvybei ar sveikatai būdu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1164](../../pakeitimai/2014/XII-1164.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13589
 
 24 straipsnis. Šaunamojo ginklo naudojimas
 
@@ -433,7 +435,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 2) sulaikydamas nusikalstamą veiką padariusį asmenį, kai jis bando pabėgti transporto priemone.
 
-5. Draudžiama panaudoti šaunamąjį ginklą žmonių susibūrimo vietose, jeigu nuo to gali nukentėti pašaliniai asmenys, išskyrus tiesioginio ginkluoto kėsinimosi į saugomus asmenis ar objektus atvejus, prieš moteris, jei akivaizdu, kad jos nėščios, taip pat prieš asmenis, jei akivaizdu, kad jie invalidai, prieš nepilnamečius, jeigu jų amžius pareigūnui žinomas arba išvaizda atitinka amžių, išskyrus atvejus, kai tokie asmenys priešinasi pavojingu gyvybei ar sveikatai būdu arba jei užpuola tokių asmenų grupė ir šis užpuolimas kelia grėsmę gyvybei ar sveikatai.
+5. Draudžiama panaudoti šaunamąjį ginklą žmonių susibūrimo vietose, jeigu nuo to gali nukentėti pašaliniai asmenys, išskyrus tiesioginio ginkluoto kėsinimosi į saugomus asmenis ar objektus atvejus, prieš moteris, jei akivaizdu, kad jos nėščios, taip pat prieš asmenis, jei akivaizdu, kad jie neįgalūs, prieš nepilnamečius, jeigu jų amžius pareigūnui žinomas arba išvaizda atitinka amžių, išskyrus atvejus, kai tokie asmenys priešinasi pavojingu gyvybei ar sveikatai būdu arba jei užpuola tokių asmenų grupė ir šis užpuolimas kelia grėsmę gyvybei ar sveikatai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1164](../../pakeitimai/2014/XII-1164.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13589
 
 6. Užtikrindamas vadovybės apsaugą užsienyje, Vadovybės apsaugos departamento pareigūnas savo teisę panaudoti šaunamąjį ginklą įgyvendina vadovaudamasis tos šalies, kurioje užtikrinama apsauga, teisės aktais.
 
@@ -518,3 +522,8 @@ Lietuvos Respublikos vadovybės apsaugos įstatymo 2, 6, 9, 12, 13 ir 20 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-341](../../pakeitimai/2013/XII-341.md), 2013-05-28, Žin., 2013, Nr. 62-3056 (2013-06-12), i. k. 1131010ISTA0XII-341
 Lietuvos Respublikos vadovybės apsaugos įstatymo 2, 14, 16, 17, 19, 22, 25 straipsnių pakeitimo ir papildymo, Įstatymo papildymo 19-1 straipsniu įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1164](../../pakeitimai/2014/XII-1164.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13589
+Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 23 ir 24 straipsnių pakeitimo įstatymas
