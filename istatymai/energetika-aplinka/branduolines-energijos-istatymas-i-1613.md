@@ -718,7 +718,9 @@ Licencijos turėtojas atsako už veiklos, kuriai išduota licencija, ar su ta ve
 
 1. Nustatant branduolinės žalos dydį, vadovaujamasi Civiliniu kodeksu ir 1963 m. gegužės 21 d. Vienos konvencija dėl civilinės atsakomybės už branduolinę žalą (toliau – Vienos konvencija) bei jos pagrindu priimtu Lietuvos Respublikos įstatymu „Dėl 1963 m. gegužės 21 d. Vienos konvencijos dėl civilinės atsakomybės už branduolinę žalą ir bendro protokolo dėl Vienos konvencijos bei Paryžiaus konvencijos taikymo įsigaliojimo“.
 
-2. Branduolinės energetikos objektą eksploatuojančios organizacijos materialinės atsakomybės dydis už branduolinę žalą, padarytą kiekvienos branduolinės ir (ar) radiologinės avarijos ar branduolinio incidento metu, apribojamas suma Lietuvos Respublikos litais, ekvivalentiška minimaliam atsakomybės dydžiui, nustatytam Vienos konvencijos V straipsnyje. Atsakomybės dydis apskaičiuojamas pagal oficialų Lietuvos Respublikos lito ir Jungtinių Amerikos Valstijų dolerio kursą, paskelbtą Lietuvos banko žalos padarymo dieną.
+2. Branduolinės energetikos objektą eksploatuojančios organizacijos materialinės atsakomybės dydis už branduolinę žalą, padarytą kiekvienos branduolinės ir (ar) radiologinės avarijos ar branduolinio incidento metu, apribojamas suma eurais, ekvivalentiška minimaliam atsakomybės dydžiui, nustatytam Vienos konvencijos V straipsnyje. Atsakomybės dydis apskaičiuojamas pagal Europos centrinio banko paskelbtą oficialų euro ir Jungtinių Amerikos Valstijų dolerio kursą žalos padarymo dieną.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1174](../../pakeitimai/2014/XII-1174.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13573
 
 3. Ginčus, kilusius dėl žalos dydžio nustatymo ar jos atlyginimo tvarkos, sprendžia teismas.
 
@@ -924,3 +926,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo 21 ir 23 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-842](../../pakeitimai/2014/XII-842.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04865
 Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 1, 2, 5 straipsnių ir priedo pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1174](../../pakeitimai/2014/XII-1174.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13573
+Lietuvos Respublikos branduolinės energijos įstatymo Nr. XI-1537 42 straipsnio pakeitimo įstatymas
