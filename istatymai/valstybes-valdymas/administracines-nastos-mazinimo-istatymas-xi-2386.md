@@ -85,11 +85,11 @@ Taikant administracinės naštos mažinimo priemones, vadovaujamasi šiais princ
 Straipsnio pakeitimai:
 [Nr. XII-580](../../pakeitimai/2013/XII-580.md), 2013-11-07, Žin., 2013, Nr. 120-6052 (2013-11-23), i. k. 1131010ISTA0XII-580
 
-6 straipsnis. Administracinės naštos mažinimo priemonės savivaldybių planavimo dokumentuose ir informacijos apie jų vykdymą viešumas
+6 straipsnis. Administracinės naštos mažinimo priemonės savivaldybių strateginio planavimo dokumentuose ir informacijos apie jų vykdymą viešumas
 
-1. Savivaldybių vykdomosios institucijos savivaldybių taryboms pateikia tvirtinti dvejų metų administracinės naštos mažinimo priemonių planą (nurodant konkrečių veiksmų įvykdymo terminus) arba administracinės naštos mažinimo priemonės įtraukiamos į savivaldybių taryboms teikiamus tvirtinti savivaldybių strateginių veiklos planų projektus.
+1. Administracinės naštos mažinimo priemonės įtraukiamos į savivaldybių taryboms teikiamus tvirtinti savivaldybių strateginių veiklos planų projektus.
 
-2. Informacija apie Administracinės naštos mažinimo priemonių plano arba administracinės naštos mažinimo priemonių, įtrauktų į savivaldybės strateginį veiklos planą, vykdymą skelbiama ir ne rečiau kaip kartą per pusmetį atnaujinama savivaldybių interneto svetainėse.
+2. Informacija apie administracinės naštos mažinimo priemonių vykdymą skelbiama ir ne rečiau kaip kartą per pusmetį atnaujinama savivaldybių interneto svetainėse.
 
 Straipsnio pakeitimai:
 [Nr. XII-580](../../pakeitimai/2013/XII-580.md), 2013-11-07, Žin., 2013, Nr. 120-6052 (2013-11-23), i. k. 1131010ISTA0XII-580
@@ -98,9 +98,9 @@ Straipsnio pakeitimai:
 
 1. Vyriausybė, teikdama metinę veiklos ataskaitą, privalo joje nurodyti ir įvertinti praėjusio ataskaitinio laikotarpio Administracinės naštos mažinimo priemonių plano vykdymo rezultatus.
 
-2. Savivaldybių tarybos, Lietuvos Respublikos vietos savivaldos įstatymo nustatyta tvarka teikdamos veiklos ataskaitas, savivaldybės bendruomenei privalo jose nurodyti ir įvertinti praėjusio ataskaitinio laikotarpio Administracinės naštos mažinimo priemonių plano arba administracinės naštos mažinimo priemonių, įtrauktų į savivaldybės strateginį veiklos planą, vykdymo rezultatus.
+2. Savivaldybių tarybos, Lietuvos Respublikos vietos savivaldos įstatymo nustatyta tvarka teikdamos veiklos ataskaitas, savivaldybės bendruomenei privalo jose nurodyti ir įvertinti praėjusio ataskaitinio laikotarpio administracinės naštos mažinimo priemonių vykdymo rezultatus.
 
-3. Savivaldybių centralizuotos vidaus audito tarnybos pasibaigus pusmečiui vertina, kaip vykdomas Administracinės naštos mažinimo priemonių planas arba administracinės naštos mažinimo priemonės, įtrauktos į savivaldybės strateginį veiklos planą, vadovaudamosi Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatymu ir kitais vidaus auditą reglamentuojančiais teisės aktais. Savivaldybių centralizuotų vidaus audito tarnybų ataskaitos dėl Administracinės naštos mažinimo priemonių plano arba administracinės naštos mažinimo priemonių, įtrauktų į savivaldybės strateginį veiklos planą, vykdymo vertinimo skelbiamos savivaldybių interneto svetainėse.
+3. Savivaldybių centralizuotos vidaus audito tarnybos pasibaigus pusmečiui vertina, kaip vykdomos administracinės naštos mažinimo priemonės, vadovaudamosi Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatymu ir kitais vidaus auditą reglamentuojančiais teisės aktais. Savivaldybių centralizuotų vidaus audito tarnybų ataskaitos dėl administracinės naštos mažinimo priemonių vykdymo vertinimo skelbiamos savivaldybių interneto svetainėse.
 
 Straipsnio pakeitimai:
 [Nr. XII-580](../../pakeitimai/2013/XII-580.md), 2013-11-07, Žin., 2013, Nr. 120-6052 (2013-11-23), i. k. 1131010ISTA0XII-580
