@@ -302,7 +302,9 @@ Straipsnio naikinimas:
 
 5) tvirtina triukšmo prevencijos zonas;
 
-6) tvirtina savivaldybės triukšmo prevencijos veiksmų planus;
+6) nustato savivaldybės strateginiame plėtros ir (ar) savivaldybės strateginiame veiklos planuose triukšmo prevencijos ir mažinimo priemones;
+Straipsnio punkto pakeitimai:
+[Nr. XII-467](../../pakeitimai/2013/XII-467.md), 2013-07-02, Žin., 2013, Nr. 79-3988 (2013-07-23), i. k. 1131010ISTA0XII-467
 
 7) prižiūri, kaip savivaldybės vykdomosios institucijos, kiti pavaldūs viešojo administravimo subjektai įgyvendina funkcijas triukšmo valdymo srityje.
 
@@ -318,7 +320,9 @@ Straipsnio naikinimas:
 
 5) rengia aglomeracijų strateginius triukšmo žemėlapius;
 
-6) rengia savivaldybės triukšmo prevencijos veiksmų planus;
+6) įgyvendina savivaldybės tarybos patvirtintuose savivaldybės strateginiame plėtros ir (ar) savivaldybės strateginiame veiklos planuose numatytas triukšmo prevencijos ir mažinimo priemones;
+Straipsnio punkto pakeitimai:
+[Nr. XII-467](../../pakeitimai/2013/XII-467.md), 2013-07-02, Žin., 2013, Nr. 79-3988 (2013-07-23), i. k. 1131010ISTA0XII-467
 
 7) įgyvendina triukšmo prevencijos ir mažinimo priemones, įtrauktas į regionų plėtros planus;
 
@@ -652,3 +656,8 @@ Lietuvos Respublikos triukšmo valdymo įstatymo 6 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-769](../../pakeitimai/2010/XI-769.md), 2010-04-20, Žin., 2010, Nr. 51-2479 (2010-05-04), i. k. 1101010ISTA00XI-769
 Lietuvos Respublikos triukšmo valdymo įstatymo 2, 4, 5, 6, 11, 13, 14, 25 straipsnių pakeitimo ir papildymo ir 12 straipsnio pripažinimo netekusiu galios įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-467](../../pakeitimai/2013/XII-467.md), 2013-07-02, Žin., 2013, Nr. 79-3988 (2013-07-23), i. k. 1131010ISTA0XII-467
+Lietuvos Respublikos triukšmo valdymo įstatymo 13 straipsnio pakeitimo įstatymas
