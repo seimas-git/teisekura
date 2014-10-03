@@ -71,7 +71,9 @@ Straipsnio punkto pakeitimai:
 
 1. Labdaros gavėjais gali būti:
 
-1) neįgalieji (invalidai);
+1) neįgalieji;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1159](../../pakeitimai/2014/XII-1135.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13593
 
 2) ligoniai;
 
@@ -326,3 +328,13 @@ Lietuvos Respublikos labdaros ir paramos įstatymo 12 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2077](../../pakeitimai/2006/X-461.md), 2012-06-19, Žin., 2012, Nr. 76-3926 (2012-06-30), i. k. 1121010ISTA0XI-2077
 Lietuvos Respublikos labdaros ir paramos įstatymo 3, 4, 8, 10, 12, 13, 15 straipsnių pakeitimo ir papildymo bei 14 straipsnio pripažinimo netekusiu galios įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1135](../../pakeitimai/2014/XII-1135.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13607
+Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 12 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1159](../../pakeitimai/2014/XII-1135.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13593
+Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 6 straipsnio pakeitimo įstatymas
