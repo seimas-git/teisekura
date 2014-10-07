@@ -250,29 +250,40 @@ TEISĖS Į MĖGĖJŲ ŽVEJYBĄ SUTEIKIMAS. ŽUVŲ IŠTEKLIŲ APSAUGA. ASMENŲ, U
 
 2. Už mėgėjų žvejybos leidimą žvejoti valstybiniuose žuvininkystės vandens telkiniuose, į kuriuos neišduoti leidimai naudoti žvejybos plotą, mokama:
 
-1) dviem paroms – 5 litai;
+1) dviem paroms – 1 euras 40 euro centų;
 
-2) mėnesiui – 20 litų;
+2) mėnesiui – 5 eurai;
 
-3) metams – 50 litų.
+3) metams – 14 eurų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1198](../../pakeitimai/2014/XII-1198.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14125
 
 3. Už mėgėjų žvejybos leidimą žvejoti privačiame žuvininkystės vandens telkinyje arba valstybiniame žuvininkystės vandens telkinyje, į kurį neišduotas leidimas naudoti žvejybos plotą ir organizuota limituota žvejyba, mokama:
 
-1) parai – 10 litų;
+1) parai – 2 eurai 50 euro centų;
 
-2) savaitei – 30 litų;
+2) savaitei – 8 eurai;
 
-3) mėnesiui – 50 litų.
+3) mėnesiui – 14 eurų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1198](../../pakeitimai/2014/XII-1198.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14125
 
 4. Už mėgėjų žvejybos leidimą žvejoti valstybiniame žuvininkystės vandens telkinyje, į kurį išduotas leidimas naudoti žvejybos plotą, mokama:
 
-1) dviem paroms – 5 litai;
+1) dviem paroms – 1 euras 40 euro centų;
 
-2) mėnesiui – 20 litų;
+2) mėnesiui – 5 eurai;
 
-3) metams – 50 litų.
+3) metams – 14 eurų.
 
-5. Už mėgėjų žvejybos leidimą žvejoti vieną parą privačiame žuvininkystės vandens telkinyje, kuriame organizuota limituota žvejyba, arba valstybiniame žuvininkystės vandens telkinyje, į kurį išduotas leidimas naudoti žvejybos plotą ir organizuota limituota žvejyba, mokama 50 litų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1198](../../pakeitimai/2014/XII-1198.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14125
+
+5. Už mėgėjų žvejybos leidimą žvejoti vieną parą privačiame žuvininkystės vandens telkinyje, kuriame organizuota limituota žvejyba, arba valstybiniame žuvininkystės vandens telkinyje, į kurį išduotas leidimas naudoti žvejybos plotą ir organizuota limituota žvejyba, mokama 14 eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1198](../../pakeitimai/2014/XII-1198.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14125
 
 6. Už mėgėjų žvejybos leidimą mokama:
 
@@ -353,3 +364,8 @@ Lietuvos Respublikos mėgėjiškos žūklės įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-28](../../pakeitimai/2012/XI-2211.md), 2012-12-04, Žin., 2012, Nr. 143-7379 (2012-12-11), i. k. 1121010ISTA00XII-28
 Lietuvos Respublikos mėgėjiškos žūklės įstatymo pakeitimo įstatymo 1 ir 4 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1198](../../pakeitimai/2014/XII-1198.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14125
+Lietuvos Respublikos mėgėjų žvejybos įstatymo Nr. IX-2389 11 straipsnio pakeitimo įstatymas
