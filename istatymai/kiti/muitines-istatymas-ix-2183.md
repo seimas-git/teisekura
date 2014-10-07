@@ -628,10 +628,11 @@ PREKIŲ MUITINIS ĮVERTINIMAS
 
 39 straipsnis. Užsienio valiuta išreikštų prekių muitinės vertės elementų perskaičiavimas
 
-Jeigu prekių muitinės vertės elementai išreikšti ne eurais arba ne Lietuvos Respublikos nacionaline valiuta – litais ir centais, o užsienio valiuta, šie elementai perskaičiuojami remiantis oficialiai paskelbtu lito arba euro ir užsienio valiutos santykiu, kuris taikomas Bendrijos muitinės kodekso įgyvendinimo nuostatų nustatytą laiką.
+Jeigu prekių muitinės vertės elementai išreikšti ne eurais, o užsienio valiuta, šie elementai perskaičiuojami pagal Europos centrinio banko paskelbtą orientacinį euro ir užsienio valiutos santykį, o tais atvejais, kai orientacinio užsienio valiutos ir euro santykio Europos centrinis bankas neskelbia, – pagal Lietuvos banko nustatomą ir skelbiamą orientacinį euro ir užsienio valiutos santykį.
 
 Straipsnio pakeitimai:
 [Nr. XI-575](../../pakeitimai/2009/XI-575.md), 2009-12-17, Žin., 2009, Nr. 154-6953 (2009-12-28), i. k. 1091010ISTA00XI-575
+[Nr. XII-1201](../../pakeitimai/2014/XII-1201.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14124
 
 KETVIRTASIS SKIRSNIS
 ATLEIDIMAS NUO MUITŲ, SKOLOS MUITINEI TERMINO PRATĘSIMAS
@@ -1199,7 +1200,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 107 straipsnis. Reikšmingi ir kartotiniai pažeidimai
 
-1. Taikant šį Įstatymą ir kitus muitų teisės aktus, reikšmingu pažeidimu laikoma nusikalstama veika arba administracinis teisės pažeidimas, už kurį paskirta didesnė kaip 5 000 litų administracinė bauda, kartotiniu pažeidimu – antras ir kiekvienas paskesnis administracinis teisės pažeidimas, kuris pagal šį straipsnį nelaikytinas reikšmingu.
+1. Taikant šį Įstatymą ir kitus muitų teisės aktus, reikšmingu pažeidimu laikoma nusikalstama veika arba administracinis teisės pažeidimas, už kurį paskirta didesnė kaip 1 500 eurų administracinė bauda, kartotiniu pažeidimu – antras ir kiekvienas paskesnis administracinis teisės pažeidimas, kuris pagal šį straipsnį nelaikytinas reikšmingu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1201](../../pakeitimai/2014/XII-1201.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14124
 
 2. Taikant šio straipsnio 1 dalį, vertinami asmens pažeidimai, padaryti per paskutinius trejus metus iki teisės aktuose nustatytos asmens padarytų pažeidimų vertinimo dienos, išskyrus atvejus, kai Europos Bendrijos muitų teisės aktuose, šiame ar kituose įstatymuose nustatyti kitokie terminai.
 
@@ -1296,3 +1299,8 @@ Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 IV skyriaus ketvirtojo skir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1161](../../pakeitimai/2014/XII-1161.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13592
 Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 25 ir 26 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1201](../../pakeitimai/2014/XII-1201.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14124
+Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 39 ir 107 straipsnių pakeitimo įstatymas
