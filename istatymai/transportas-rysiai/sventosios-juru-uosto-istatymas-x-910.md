@@ -26,13 +26,17 @@ BENDROSIOS NUOSTATOS
 
 5. Pirsas – dviejų pusių laivams stovėti naudojama prieplauka, pastatyta uosto akvatorijoje statmenai ar tam tikru kampu į krantą.
 
-6. Uostas – teritorijos (uosto žemė ir akvatorija) ir joje esančių statinių ir įrenginių kompleksas, skirtas laivams įplaukti ir išplaukti, stovėti, aptarnauti, kroviniams perkrauti, taip pat keleiviams aptarnauti.
+6. Neteko galios nuo 2015-05-01
+Straipsnio dalies naikinimas:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 7. Uosto akvatorija – Lietuvos Respublikos Vyriausybės nustatytų ribų vandens plotas, kuriame yra laivybos kanalas, plūdrieji statiniai ir vidinis bei išorinis reidai.
 
 8. Uosto infrastruktūra – hidrotechnikos ir bendrojo naudojimo kelių, inžinerinių įrenginių (tinklų), komunikacijų, statinių ir privažiuojamųjų geležinkelio kelių kompleksas, nuosavybės teise priklausantis Lietuvos valstybei.
 
-9. Uosto kapitonas – asmuo, atsakingas už laivybos priežiūrą ir užtikrinantis tvarkos palaikymą uosto akvatorijoje bei krantinėse.
+9. Neteko galios nuo 2015-05-01
+Straipsnio dalies naikinimas:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 10. Uosto naudotojas – su valstybės įmone Šventosios valstybinio jūrų uosto direkcija (toliau – Šventosios uosto direkcija) sudariusi sutartį dėl veiklos uoste Lietuvos Respublikoje įregistruota įmonė ar užsienio juridinio asmens, kuris pagal savo šalies teisės aktus turi teisę verstis komercine ir ūkine veikla, filialas.
 
@@ -47,6 +51,10 @@ BENDROSIOS NUOSTATOS
 15. Uosto žemės naudotojas – uosto naudotojas, sudaręs sutartį su Šventosios uosto direkcija dėl uosto žemės nuomos.
 
 16. Valstybinį statusą turintis laivas – laivas, priklausantis kuriai nors valstybei ar tos valstybės naudojamas ir atliekantis tik nekomercinę valstybinę tarnybą.
+
+17. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos transporto veiklos pagrindų įstatyme ir Lietuvos Respublikos saugios laivybos įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 II SKYRIUS
 VALSTYBINIS UOSTO VEIKLOS REGLAMENTAVIMAS
@@ -74,7 +82,9 @@ UOSTAS
 
 4) aptarnauti Lietuvos Respublikos valstybės sienos apsaugos tarnybos laivus, specializuotus gelbėjimo, išsiliejusios naftos surinkimo, priešgaisrinės ir jūros aplinkos apsaugos, laivybos ir žvejybos kontrolės, kitų valstybės institucijų laivus;
 
-5) aptarnauti Būtingės naftos terminalo pagalbinį laivyną ir avarijų likvidavimo priemones;
+5) Neteko galios nuo 2015-05-01
+Straipsnio punkto naikinimas:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 6) atlikti pirminį žuvų apdorojimą, plėtoti prekybą.
 
@@ -90,11 +100,15 @@ UOSTAS
 
 1. Uostas yra atviras tarptautinei ir vidaus laivybai.
 
-2. Šventosios valstybinio jūrų uosto naudojimo taisykles (toliau – Uosto naudojimo taisyklės) ir Šventosios valstybinio jūrų uosto laivybos taisykles (toliau – Uosto laivybos taisyklės) tvirtina susisiekimo ministras. Šios taisyklės yra privalomos visiems uosto naudotojams.
+2. Šventosios valstybinio jūrų uosto naudojimo taisykles (toliau – Uosto naudojimo taisyklės) ir Šventosios valstybinio jūrų uosto laivybos taisykles (toliau – Uosto laivybos taisyklės) tvirtina susisiekimo ministras. Šios taisyklės yra privalomos visiems uoste esantiems, dirbantiems ar veiklą vykdantiems fiziniams ir juridiniams asmenims, organizacijoms ir jų padaliniams.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 3. Laivams su branduolinėmis jėgainėmis ir branduoliniu ginklu įplaukti į uostą draudžiama. Kitų valstybių karo ir kiti valstybinį statusą turintys laivai į uostą gali įplaukti pagal Lietuvos Respublikos Vyriausybės nustatytą tvarką.
 
-4. Uoste veikiantys viešieji ir privatūs juridiniai asmenys privalo laikytis šio įstatymo, Uosto naudojimo ir Uosto laivybos taisyklių ir kitų uosto veiklą reglamentuojančių teisės aktų reikalavimų.
+4. Uoste esantys, dirbantys ar veiklą vykdantys fiziniai ir juridiniai asmenys, organizacijos ir jų padaliniai privalo laikytis šio įstatymo ir kitų uosto veiklą reglamentuojančių teisės aktų reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 5. Už saugų darbą uoste veikiančiuose viešuosiuose ir privačiuose asmenyse atsako jų vadovai.
 
@@ -150,7 +164,9 @@ Straipsnio pakeitimai:
 
 2. Uosto kapitono veiklą nustato Lietuvos Respublikos saugios laivybos įstatymas, šis įstatymas ir Uosto kapitono nuostatai. Uosto kapitono nuostatus, suderintus su Lietuvos saugios laivybos administracija, tvirtina Šventosios uosto direkcijos vadovas.
 
-3. Uosto kapitonas privalo neleisti laivui išplaukti iš uosto, jeigu yra nesumokėtos uosto rinkliavos ir baudos, laivas sužalojo ar sunaikino infrastruktūrą ir (ar) suprastruktūrą, iki bus sumokėtos uosto rinkliavos ar atlyginta padaryta žala arba iki minėtų prievolių įvykdymas bus užtikrintas Lietuvos Respublikos įstatymų nustatytais būdais.
+3. Uosto kapitonas neleidžia laivui išplaukti iš uosto, jeigu laivybos bendrovė nesumokėjo tam laivui apskaičiuotų uosto rinkliavų ir baudų, laivas sužalojo ar sunaikino uosto infrastruktūrą ir (ar) suprastruktūrą, laivybos bendrovė nepadengė išlaidų, kurias Šventosios uosto direkcija patyrė organizuodama laivo ar krovinio gelbėjimo darbus ir taršos iš laivų prevencijos ar likvidavimo darbus, arba nepateikė prievolių įvykdymo užtikrinimo Lietuvos Respublikos įstatymų nustatytais būdais. Kai laivybos bendrovė sumoka uosto rinkliavas, baudas ir padengia uostą valdančios įmonės išlaidas arba pateikia prievolių įvykdymo užtikrinimą Lietuvos Respublikos įstatymų nustatytais būdais, uosto kapitonas leidžia laivui išplaukti iš uosto.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 III SKYRIUS
 UOSTO ŪKINĖ IR KOMERCINĖ VEIKLA
@@ -190,7 +206,9 @@ UOSTO PLĖTRA IR UOSTO ŽEMĖS NUOMA
 
 1. Uosto žemės nuomos sutartis sudaroma raštu ne ilgiau kaip 50 metų, laikantis Lietuvos Respublikos civilinio kodekso ir šio įstatymo reikalavimų.
 
-2. Uosto žemės nuomos pavyzdinę sutartį tvirtina susisiekimo ministras.
+2. Uosto žemės nuomos sutarties formą tvirtina susisiekimo ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 
 14 straipsnis. Uosto žemės nuomos sąlygos
 
@@ -380,3 +398,8 @@ Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo 9 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1218](../../pakeitimai/2010/XI-1218.md), 2010-12-09, Žin., 2010, Nr. 153-7787 (2010-12-28), i. k. 1101010ISTA0XI-1218
 Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo 27 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
+Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo Nr. X-910 2, 4, 6, 10 ir 13 straipsnių pakeitimo įstatymas
