@@ -32,9 +32,13 @@ Straipsnio pakeitimai:
 
 2. Bendrovė yra ribotos civilinės atsakomybės privatusis juridinis asmuo.
 
-3. Akcinės bendrovės įstatinis kapitalas turi būti ne mažesnis kaip 150 tūkst. litų. Jos akcijos gali būti platinamos bei jomis prekiaujama viešai, vadovaujantis vertybinių popierių rinką reglamentuojančiais teisės aktais.
+3. Akcinės bendrovės įstatinis kapitalas turi būti ne mažesnis kaip 40 tūkstančių eurų. Jos akcijos gali būti platinamos ir jomis prekiaujama viešai, vadovaujantis vertybinių popierių rinką reglamentuojančiais teisės aktais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 
-4. Uždarosios akcinės bendrovės įstatinis kapitalas turi būti ne mažesnis kaip 10 tūkst. litų. Joje turi būti mažiau kaip 250 akcininkų. Uždarosios akcinės bendrovės akcijos negali būti platinamos ir jomis prekiaujama viešai, jei įstatymai nenustato kitaip. Akcijų siūlymas tos uždarosios akcinės bendrovės akcininkams, darbuotojams ir kreditoriams nėra laikomas vertybinių popierių viešu siūlymu.
+4. Uždarosios akcinės bendrovės įstatinis kapitalas turi būti ne mažesnis kaip 2,5 tūkstančio eurų. Joje turi būti mažiau kaip 250 akcininkų. Uždarosios akcinės bendrovės akcijos negali būti platinamos ir jomis prekiaujama viešai, jeigu įstatymai nenustato kitaip. Akcijų siūlymas tos uždarosios akcinės bendrovės akcininkams, darbuotojams ir kreditoriams nėra laikomas vertybinių popierių viešu siūlymu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 
 5. Akcinės bendrovės pavadinime turi būti jos teisinę formą nusakantys žodžiai „akcinė bendrovė“ arba šių žodžių santrumpa „AB“. Uždarosios akcinės bendrovės pavadinime turi būti jos teisinę formą nusakantys žodžiai „uždaroji akcinė bendrovė“ arba šių žodžių santrumpa „UAB“.
 
@@ -1294,7 +1298,9 @@ Straipsnio pakeitimai:
 
 5. Akcija į dalis nedalijama. Jei viena akcija priklauso keliems savininkams, tai visi jos savininkai laikomi vienu akcininku. Akcininkui šiuo atveju atstovauja vienas iš akcijos savininkų pagal visų rašytinį įgaliojimą, patvirtintą notaro. Pagal akcininko prievoles akcijos savininkai atsako solidariai.
 
-6. Akcijos nominali vertė turi būti išreikšta litais be centų.
+6. Akcijos nominali vertė turi būti išreikšta eurais euro centų tikslumu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 
 7. Akcinių bendrovių akcijos gali būti tik nematerialios.
 
@@ -1457,7 +1463,9 @@ Straipsnio pakeitimai:
 
 1. Akcijos pasirašomos bendrovei ir fiziniam ar juridiniam asmeniui sudarant akcijų pasirašymo sutartį, išskyrus bendrovės steigimo atvejį. Akcijų pasirašymo sutartimi viena šalis įsipareigoja pateikti tam tikrą skaičių naujų akcijų, o kita šalis – apmokėti visą pasirašytų akcijų emisijos kainą. Akcinių bendrovių akcijų, išleidžiamų didinant įstatinį kapitalą ir platinamų pasitelkiant reguliuojamos rinkos operatoriaus technines priemones, pasirašymo, kainos nustatymo ir apmokėjimo tvarką nustato Lietuvos bankas.
 
-2. Akcijų pasirašymo sutartis yra paprastos rašytinės formos taip pat ir tais atvejais, kai visa ar dalis pasirašytų akcijų emisijos kainos apmokama nepiniginiu įnašu – nekilnojamuoju turtu.
+2. Akcijų pasirašymo sutartis yra paprastos rašytinės formos, išskyrus atvejus, kai Civilinis kodeksas nustato privalomą notarinę formą (visa ar dalis pasirašytų akcijų emisijos kainos apmokama nepiniginiu įnašu – nekilnojamuoju turtu).
+Straipsnio dalies pakeitimai:
+[Nr. XII-1092](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12714
 
 3. Akcijų pasirašymo sutartyje turi būti nurodyta:
 
@@ -1637,7 +1645,13 @@ Straipsnio pakeitimai:
 
 9. Uždarosios akcinės bendrovės įstatuose gali būti nustatyta kitokia, nei šio straipsnio 1–8 dalyse nustatyta, akcijų pardavimo tvarka.
 
-10. Jei uždarosios akcinės bendrovės akcijos perleidžiamos kitu įstatymų nustatytu būdu (ne pardavimo) arba vykdant teismo sprendimą, šis straipsnis netaikomas, tačiau bet kuriuo akcijų perleidimo atveju akcininkų skaičius uždarojoje akcinėje bendrovėje negali būti didesnis nei nustatyta šio Įstatymo 2 straipsnio 4 dalyje.
+10. Uždarosios akcinės bendrovės akcijų pirkimo–pardavimo sutartis yra paprastos rašytinės formos, išskyrus atvejus, kai Civilinis kodeksas nustato privalomą notarinę formą.
+Papildyta straipsnio dalimi:
+[Nr. XII-1092](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12714
+
+11. Jei uždarosios akcinės bendrovės akcijos perleidžiamos kitu įstatymų nustatytu būdu (ne pardavimo) arba vykdant teismo sprendimą, šis straipsnis netaikomas, tačiau bet kuriuo akcijų perleidimo atveju akcininkų skaičius uždarojoje akcinėje bendrovėje negali būti didesnis nei nustatyta šio Įstatymo 2 straipsnio 4 dalyje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1092](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12714
 
 Straipsnio pakeitimai:
 [Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
@@ -2613,7 +2627,9 @@ BAIGIAMOSIOS NUOSTATOS ir įstatymo įsigaliojimas
 
 1. Šio Įstatymo 22 straipsnio 3 ir 4 dalių, 261, 262, 302 ir 303 straipsnių nuostatos netaikomos Kolektyvinio investavimo subjektų įstatyme nurodytiems kolektyvinio investavimo subjektams, išskyrus uždaro tipo kolektyvinio investavimo subjektus.
 
-2. Jeigu akcinės bendrovės išleidžiamų perleidžiamųjų vertybinių popierių viešas platinimas nepatenka į vertybinių popierių rinką reglamentuojančių teisės aktų reguliavimo sritį ir šių vertybinių popierių bendra pardavimo vertė viršija 350 tūkstančių litų per 12 mėnesių laikotarpį, prieš viešą jų platinimą turi būti parengtas informacinis dokumentas, kuriame nurodoma informacija apie akcinę bendrovę ir siūlomus perleidžiamuosius vertybinius popierius, ir sudaryta galimybė su juo susipažinti vertybinių popierių įsigyti ketinantiems asmenims. Lietuvos bankas detalizuoja informacinio dokumento turinį ir nustato atvejus, kada šio dokumento parengti nereikalaujama.
+2. Jeigu akcinės bendrovės išleidžiamų perleidžiamųjų vertybinių popierių viešas platinimas nepatenka į vertybinių popierių rinką reglamentuojančių teisės aktų reguliavimo sritį ir šių vertybinių popierių bendra pardavimo vertė viršija 100 tūkstančių eurų per 12 mėnesių laikotarpį, prieš viešą jų platinimą turi būti parengtas informacinis dokumentas, kuriame nurodoma informacija apie akcinę bendrovę ir siūlomus perleidžiamuosius vertybinius popierius, ir sudaryta galimybė su juo susipažinti vertybinių popierių įsigyti ketinantiems asmenims. Lietuvos bankas detalizuoja informacinio dokumento turinį ir nustato atvejus, kada šio dokumento parengti nereikalaujama.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 
 3. Uždarosios akcinės bendrovės, įsteigtos iki 2014 m. sausio 1 d., kuriose yra daugiau negu vienas akcininkas ir kurių akcininkai ar duomenys apie juos nesikeitė nuo 2014 m. sausio 1 d. iki 2014 m. liepos 1 d., šio Įstatymo 411 straipsnio 2 dalies 2–6 punktuose nurodytus duomenis apie savo akcininkus Juridinių asmenų dalyvių informacinės sistemos tvarkytojui turi pateikti iki 2014 m. liepos 10 d.
 
@@ -2624,6 +2640,14 @@ Papildyta straipsnio dalimi:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 
 6. Jeigu visuotinio akcininkų susirinkimo sprendimas pakeisti bendrovės įstatus priimtas iki 2014 m. gruodžio 31 d., tačiau pakeisti įstatai juridinių asmenų registro tvarkytojui numatomi pateikti po šios datos, įstatinio kapitalo dydis ir akcijų nominali vertė įstatuose nurodomi eurais euro centų tikslumu. Akcijų nominalios vertės išraiška litais pakeičiama į išraišką eurais euro centų tikslumu Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatyme nustatyta tvarka. Įstatinio kapitalo dydis lygus visų pasirašytų bendrovės akcijų nominalių verčių eurais euro centų tikslumu sumai.
+Papildyta straipsnio dalimi:
+[Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
+
+7. Bendrovių, įsteigtų iki 2014 m. gruodžio 31 d., įstatų keitimą, kai jie keičiami dėl įstatuose nurodyto įstatinio kapitalo dydžio ir akcijų nominalios vertės išraiškos litais keitimo į išraišką eurais, ir kitų dėl euro įvedimo atsirandančių pareigų vykdymą šis Įstatymas reglamentuoja tiek, kiek Lietuvos Respublikos akcinių bendrovių ir uždarųjų akcinių bendrovių įstatinio kapitalo ir vertybinių popierių nominalios vertės išraiškos eurais ir šių bendrovių įstatų keitimo įstatymas nenustato kitaip.
+Papildyta straipsnio dalimi:
+[Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
+
+8. Nuo 2015 m. sausio 1 d. juridinių asmenų registrui pateikiamuose bendrovių įstatuose įstatinio kapitalo dydis ir akcijų nominali vertė turi būti nurodyti eurais euro centų tikslumu.
 Papildyta straipsnio dalimi:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 
