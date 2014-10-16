@@ -141,7 +141,9 @@ BENDROSIOS SĄLYGOS
 
 1. Koncesijos suteikiamos šio Įstatymo, Lietuvos Respublikos civilinio kodekso ir kitų įstatymų nustatyta tvarka.
 
-2. Suteikiančiajai institucijai, pagal Lietuvos Respublikos įstatymus ir savo kompetenciją bei įgaliojimus atsakingai už atitinkamą funkciją ar veiklos sritį, kuri gali būti koncesijos sutarties dalykas, šiuo Įstatymu suteikiama teisė suteikti koncesiją sudarant koncesijos sutartį (ir kitas papildomas bei susijusias sutartis, įskaitant sutartis su koncesijos projekto finansuotojais) dėl tokios funkcijos įgyvendinimo ar veiklos atitinkamoje srityje vykdymo. Sprendimus dėl koncesijų, pagal kurias Lietuvos Respublika prisiima esminius turtinius įsipareigojimus, priima Lietuvos Respublikos Seimas Lietuvos Respublikos Vyriausybės siūlymu. Šio Įstatymo tikslais turtinis įsipareigojimas (įskaitant galimą civilinę atsakomybę, atsirandančią pagal koncesijos sutartį), viršijantis 200 milijonų litų, laikomas esminiu.
+2. Suteikiančiajai institucijai, pagal Lietuvos Respublikos įstatymus ir savo kompetenciją bei įgaliojimus atsakingai už atitinkamą funkciją ar veiklos sritį, kuri gali būti koncesijos sutarties dalykas, šiuo Įstatymu suteikiama teisė suteikti koncesiją sudarant koncesijos sutartį (ir kitas papildomas bei susijusias sutartis, įskaitant sutartis su koncesijos projekto finansuotojais) dėl tokios funkcijos įgyvendinimo ar veiklos atitinkamoje srityje vykdymo. Sprendimus dėl koncesijų, pagal kurias Lietuvos Respublika prisiima esminius turtinius įsipareigojimus, priima Lietuvos Respublikos Seimas Lietuvos Respublikos Vyriausybės siūlymu. Šio Įstatymo tikslais turtinis įsipareigojimas (įskaitant galimą civilinę atsakomybę, atsirandančią pagal koncesijos sutartį), viršijantis 58 000 000 eurų, laikomas esminiu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1262](../../pakeitimai/2014/XII-1262.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14857
 
 3. Suteikiančioji institucija koncesijos suteikimui organizuoti ir koncesijos suteikimo procedūroms atlikti privalo sudaryti komisiją. Komisiją sudaranti suteikiančioji institucija turi teisę kviestis ekspertus, galinčius konsultuoti su koncesijos suteikimu susijusiais klausimais, kuriems reikia specialių žinių. Komisijos pirmininku ir nariais gali būti tik nepriekaištingos reputacijos asmenys. Komisijos nariai neturi teisės atskleisti informacijos, susijusios su koncesijos suteikimo procedūromis, jeigu jos atskleidimas prieštarauja įstatymams, daro nuostolių arba trukdo užtikrinti sąžiningą konkurenciją. Vykdydama koncesijos suteikimo procedūras, komisija rengia konkurso sąlygų ir koncesijos sutarties projektus, priima, vertina ir lygina konkurso dalyvių pateiktus pasiūlymus, veda derybas su koncesijos konkurso dalyviais, rengia su koncesijos suteikimu susijusių sprendimų projektus ir kreipiasi į komisiją sudariusią suteikiančiąją instituciją dėl sprendimų priėmimo bei atlieka kitas jai pavestas funkcijas. Už komisijos veiksmus atsako ją sudariusi suteikiančioji institucija.
 Papildyta straipsnio dalimi:
@@ -682,3 +684,8 @@ Lietuvos Respublikos koncesijų įstatymo papildymo 30 straipsniu įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1360](../../pakeitimai/2014/XII-1360.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18647
 Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 28-1 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1262](../../pakeitimai/2014/XII-1262.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14857
+Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 5 straipsnio pakeitimo įstatymas
