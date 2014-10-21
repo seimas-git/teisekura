@@ -97,7 +97,9 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 1) Krašto apsaugos ministerija – vadovaujanti krašto apsaugos sistemos institucija;
 
-2) kariuomenė, o įvedus karo padėtį ar ginkluotos gynybos nuo agresijos (karo) atveju, – ir kitos ginkluotosios pajėgos: Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos (toliau – Valstybės sienos apsaugos tarnyba), Viešojo saugumo tarnyba prie Vidaus reikalų ministerijos (toliau – Viešojo saugumo tarnyba), koviniai Lietuvos šaulių sąjungos būriai ir kiti koviniai piliečių bei jų organizacijų ginkluoto pasipriešinimo (partizanų) vienetai, pavaldūs ginkluotųjų pajėgų vadovybei;
+2) kariuomenė, o įvedus karo padėtį ar ginkluotos gynybos nuo agresijos (karo) atveju, – ir kitos ginkluotosios pajėgos: Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos (toliau – Valstybės sienos apsaugos tarnyba), Vadovybės apsaugos departamentas prie Vidaus reikalų ministerijos (toliau – Vadovybės apsaugos departamentas), Viešojo saugumo tarnyba prie Vidaus reikalų ministerijos (toliau – Viešojo saugumo tarnyba), koviniai Lietuvos šaulių sąjungos būriai ir kiti koviniai piliečių bei jų organizacijų ginkluoto pasipriešinimo (partizanų) vienetai, pavaldūs ginkluotųjų pajėgų vadovybei;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1286](../../pakeitimai/2014/XII-1168.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15003
 
 3) Generolo Jono Žemaičio Lietuvos karo akademija;
 
@@ -584,7 +586,9 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 13. Jungtinio štabo viršininko funkcijas vykdyti padeda jam tiesiogiai pavaldus Jungtinis štabas, kurio struktūrą nustato krašto apsaugos ministras.
 
-14. Krašto apsaugos generalinis inspektorius kontroliuoja kariuomenės vienetų bendrą ir kovinį pasirengimą, Valstybės sienos apsaugos tarnybos, Viešojo saugumo tarnybos ir Lietuvos šaulių sąjungos pasirengimą bendriems su kariuomene gynybos veiksmams, taip pat atlieka kitas teisės aktų nustatytas funkcijas.
+14. Krašto apsaugos generalinis inspektorius kontroliuoja kariuomenės vienetų bendrą ir kovinį pasirengimą, Valstybės sienos apsaugos tarnybos, Vadovybės apsaugos departamento, Viešojo saugumo tarnybos ir Lietuvos šaulių sąjungos pasirengimą bendriems su kariuomene gynybos veiksmams, taip pat atlieka kitas teisės aktų nustatytas funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1286](../../pakeitimai/2014/XII-1168.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15003
 
 Straipsnio pakeitimai:
 Nr. VIII-1027, 99.01.14, Žin., 1999, Nr.11-246 (99.01.27)
@@ -2483,3 +2487,13 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1158](../../pakeitimai/2014/XII-1158.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13595
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 38, 45, 70 ir 73 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1168](../../pakeitimai/2014/XII-1168.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13582
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 67 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1286](../../pakeitimai/2014/XII-1168.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15003
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 3 ir 14 straipsnių pakeitimo įstatymas
