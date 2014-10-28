@@ -142,7 +142,10 @@ VADOVYBĖS APSAUGOS DEPARTAMENTO TEISINIS STATUSAS, UŽDAVINIAI IR FUNKCIJOS
 
 10 straipsnis. Vadovybės apsaugos departamento teisinis statusas
 
-Vadovybės apsaugos departamentas yra įstatymų nustatyta tvarka įsteigta biudžetinė įstaiga, užtikrinanti saugomų asmenų apsaugą ir įgyvendinanti kitus įstatymų jai pavestus uždavinius.
+Vadovybės apsaugos departamentas yra įstatymų nustatyta tvarka įsteigta biudžetinė įstaiga, užtikrinanti saugomų asmenų apsaugą, o įvedus karo padėtį ar ginkluotos gynybos nuo agresijos (karo) metu yra sudedamoji ginkluotųjų pajėgų dalis, ginanti valstybę ir įgyvendinanti kitus įstatymų jai pavestus uždavinius.
+
+Straipsnio pakeitimai:
+[Nr. XII-1283](../../pakeitimai/2014/XII-1283.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15005
 
 11 straipsnis. Vadovybės apsaugos departamento uždaviniai
 
@@ -166,9 +169,17 @@ Straipsnio punkto pakeitimai:
 
 5) kontroliuodamas asmenų, teisėtai turinčių su savimi ginklų, šaunamųjų ginklų dalių ar šaudmenų, patekimą į saugomus objektus, sudaro sąlygas ginklus, šaunamųjų ginklų dalis ar šaudmenis Vadovybės apsaugos departamento direktoriaus nustatyta tvarka palikti laikinai saugoti buvimo saugomame objekte laikotarpiui;
 
-6) renka, kaupia, analizuoja ir apibendrina informaciją, susijusią su jo uždavinių įgyvendinimu ir funkcijų atlikimu;
+6) įvedus karo padėtį ar ginkluotos gynybos nuo agresijos (karo) metu priskiriamas ginkluotosioms pajėgoms ir gina valstybę;
+Papildyta straipsnio punktu:
+[Nr. XII-1283](../../pakeitimai/2014/XII-1283.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15005
 
-7) atlieka kitas teisės aktų nustatytas funkcijas.
+7) renka, kaupia, analizuoja ir apibendrina informaciją, susijusią su jo uždavinių įgyvendinimu ir funkcijų atlikimu;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1283](../../pakeitimai/2014/XII-1283.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15005
+
+8) atlieka kitas teisės aktų nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1283](../../pakeitimai/2014/XII-1283.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15005
 
 13 straipsnis. Vadovybės apsaugos departamento bendradarbiavimas su Lietuvos Respublikos bei užsienio šalių institucijomis ir įstaigomis
 
@@ -527,3 +538,8 @@ Lietuvos Respublikos vadovybės apsaugos įstatymo 2, 14, 16, 17, 19, 22, 25 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1164](../../pakeitimai/2014/XII-1164.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13589
 Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 23 ir 24 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1283](../../pakeitimai/2014/XII-1283.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15005
+Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 10 ir 12 straipsnių pakeitimo įstatymas
