@@ -22,10 +22,11 @@ priima šį įstatymą.
 
 1. Agresija – ginkluotos jėgos panaudojimas ar grasinimas panaudoti ją prieš Lietuvos Respublikos suverenitetą, teritorijos vientisumą ar politinę nepriklausomybę.
 
-2. Ginkluotosios pajėgos – Lietuvos kariuomenė ir ginkluotos gynybos nuo agresijos metu priskirtos kitos ginkluotosios pajėgos: Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos (toliau – Valstybės sienos apsaugos tarnyba), Viešojo saugumo tarnyba prie Vidaus reikalų ministerijos, koviniai Lietuvos šaulių sąjungos būriai, taip pat kiti koviniai piliečių ir jų organizacijų ginkluoto pasipriešinimo (partizanų) vienetai, pavaldūs ginkluotųjų pajėgų vadovybei.
+2. Ginkluotosios pajėgos – Lietuvos kariuomenė ir ginkluotos gynybos nuo agresijos metu priskirtos kitos ginkluotosios pajėgos: Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos (toliau – Valstybės sienos apsaugos tarnyba), Vadovybės apsaugos departamentas prie Vidaus reikalų ministerijos, Viešojo saugumo tarnyba prie Vidaus reikalų ministerijos, koviniai Lietuvos šaulių sąjungos būriai, taip pat kiti koviniai piliečių ir jų organizacijų ginkluoto pasipriešinimo (partizanų) vienetai, pavaldūs ginkluotųjų pajėgų vadovybei.
 Straipsnio dalies pakeitimai:
 [Nr. VIII-2001](../../pakeitimai/2000/VIII-2001.md), 2000-10-10, Žin., 2000, Nr. 92-2853 (2000-10-31), i. k. 1001010ISTAIII-2001
 [Nr. XI-823](../../pakeitimai/2010/XI-823.md), 2010-05-18, Žin., 2010, Nr. 63-3100 (2010-05-31), i. k. 1101010ISTA00XI-823
+[Nr. XII-1287](../../pakeitimai/2014/XII-1287.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15002
 
 3. Užsienio valstybės ginkluotosios pajėgos – užsienio valstybės organizuotos ginkluotosios pajėgos, grupės ir daliniai (kariniai vienetai), kuriems vadovauja asmuo, atsakingas šiai valstybei už savo pavaldinių veiksmus.
 
@@ -160,3 +161,8 @@ Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-823](../../pakeitimai/2010/XI-823.md), 2010-05-18, Žin., 2010, Nr. 63-3100 (2010-05-31), i. k. 1101010ISTA00XI-823
 Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo 2 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1287](../../pakeitimai/2014/XII-1287.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15002
+Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo Nr. VIII-1856 2 straipsnio pakeitimo įstatymas
