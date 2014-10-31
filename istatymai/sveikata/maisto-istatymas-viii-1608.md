@@ -115,6 +115,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XII-531](../../pakeitimai/2013/XII-531.md), 2013-10-03, Žin., 2013, Nr. 107-5276 (2013-10-12), i. k. 1131010ISTA0XII-531
 
+20. Energinis gėrimas – nealkoholinis gėrimas, kuriame yra daugiau kaip 150 mg/l kofeino, nesvarbu, iš kokio šaltinio, arba kuriame yra daugiau kaip 150 mg/l kofeino ir vienos ar kelių kitų centrinę nervų sistemą stimuliuojančių medžiagų (gliukurono laktono, inozitolio, guaranino, ginsenozidų, ginkmedžių ekstrakto, taurino ar kt.). Energiniame gėrime gali būti ir angliavandenių, vitaminų, mineralinių medžiagų, amino rūgščių, maisto priedų, vaisių sulčių ar augalų ekstraktų.
+Papildyta straipsnio dalimi:
+[Nr. XII-885](../../pakeitimai/2014/XII-885.md), 2014-05-15, paskelbta TAR 2014-05-21, i. k. 2014-05574
+
 3 straipsnis. Įstatymo taikymas
 
 1. Šis įstatymas taikomas juridiniams ir fiziniams asmenims, tvarkantiems ir (ar) teikiantiems į rinką maistą, taip pat valstybės institucijoms, prižiūrinčioms bei kontroliuojančioms maisto saugą, kokybę ir tvarkymą. Šio įstatymo nuostatos negali riboti maisto pateikimo į rinką, jeigu tas maistas yra legaliai pagamintas ir teikiamas į rinką vienoje iš Europos Sąjungos arba Europos ekonominės erdvės valstybių ir atitinka jų lygiaverčius saugos, kokybės ir tvarkymo reikalavimus.
@@ -184,6 +188,13 @@ Straipsnio punkto pakeitimai:
 1. Draudžiama teikti į rinką maistą, kai jame arba jo pakuotėje yra maistui nepriskiriamų daiktų (išskyrus atvejus, kai šie daiktai reikalingi maistui tvarkyti ar vartoti), jei dėl šių daiktų galėtų kilti pavojus vartotojų, ypač vaikų, sveikatai ar gyvybei.
 
 2. Draudžiama teikti į rinką gaminius, savo forma, kvapu, spalva, išvaizda, ženklinimu, pakuote, dydžiu ar kitaip panašius į maistą taip, kad vartotojai, ypač vaikai, galėtų būti klaidinami ir vartojant šiuos gaminius kaip maistą galėtų kilti pavojus sveikatai ar gyvybei.
+
+61 straipsnis. Kai kurių maisto produktų pardavimo ribojimas
+
+Draudžiama parduoti, nupirkti ar kitaip perduoti energinius gėrimus jaunesniems kaip 18 metų asmenims. Energinių gėrimų pardavėjai turi teisę, o kai kyla abejonių, kad asmuo yra jaunesnis kaip 18 metų, privalo iš perkančio energinius gėrimus asmens reikalauti pateikti asmens tapatybę patvirtinantį dokumentą. Jeigu toks asmuo nepateikia jo tapatybę patvirtinančio dokumento, energinių gėrimų pardavėjai privalo atsisakyti parduoti jam energinius gėrimus.
+
+Papildyta straipsniu:
+[Nr. XII-885](../../pakeitimai/2014/XII-885.md), 2014-05-15, paskelbta TAR 2014-05-21, i. k. 2014-05574
 
 7 straipsnis. Gamintojų, pardavėjų ir paslaugų teikėjų pareigos bei atsakomybė
 
@@ -407,3 +418,8 @@ Lietuvos Respublikos maisto įstatymo 4 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-531](../../pakeitimai/2013/XII-531.md), 2013-10-03, Žin., 2013, Nr. 107-5276 (2013-10-12), i. k. 1131010ISTA0XII-531
 Lietuvos Respublikos maisto įstatymo 2, 9, 11 straipsnių pakeitimo ir papildymo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-885](../../pakeitimai/2014/XII-885.md), 2014-05-15, paskelbta TAR 2014-05-21, i. k. 2014-05574
+Lietuvos Respublikos maisto įstatymo Nr. VIII-1608 2 straipsnio pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymas
