@@ -160,9 +160,15 @@ Straipsnio dalies pakeitimai:
 [Nr. VIII-1558](../../pakeitimai/2000/VIII-1558.md), 2000-02-17, Žin., 2000, Nr. 20-495 (2000-03-08), i. k. 1001010ISTAIII-1558
 [Nr. IX-1665](../../pakeitimai/2003/IX-1665.md), 2003-07-01, Žin., 2003, Nr. 73-3345 (2003-07-23), i. k. 1031010ISTA0IX-1665
 
-3. Investuojant į steigiamą ūkio subjektą, kurio veikla pagal tą veiklos sritį reglamentuojančius įstatymus yra licencijuojama, ūkio subjektas savo veiklai privalo įsigyti licenciją įstatymų ir kitų teisės aktų nustatyta tvarka.
+3. Investicijos į svarbią strateginę reikšmę nacionaliniam saugumui turintį ūkio sektorių arba ypatingą strateginę ar strateginę reikšmę nacionaliniam saugumui turinčių įrenginių nacionaliniam saugumui svarbios apsaugos zonos teritorijoje leidžiamos tik įvertinus potencialaus dalyvio atitiktį nacionalinio saugumo interesams Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo nustatytais atvejais ir tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XII-1271](../../pakeitimai/2014/XII-1271.md), 2014-10-21, paskelbta TAR 2014-10-22, i. k. 2014-14494
+
+4. Investuojant į steigiamą ūkio subjektą, kurio veikla pagal tą veiklos sritį reglamentuojančius įstatymus yra licencijuojama, ūkio subjektas savo veiklai privalo įsigyti licenciją įstatymų ir kitų teisės aktų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. IX-2527](../../pakeitimai/2004/IX-2527.md), 2004-11-02, Žin., 2004, Nr. 167-6106 (2004-11-17), i. k. 1041010ISTA0IX-2527
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1271](../../pakeitimai/2014/XII-1271.md), 2014-10-21, paskelbta TAR 2014-10-22, i. k. 2014-14494
 
 9 straipsnis. Investavimas laisvosiose ekonominėse zonose
 
@@ -455,3 +461,8 @@ Lietuvos Respublikos investicijų įstatymo 2 ir 13 straipsnių papildymo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-852](../../pakeitimai/2014/XII-852.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04863
 Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 12 ir 13 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1271](../../pakeitimai/2014/XII-1271.md), 2014-10-21, paskelbta TAR 2014-10-22, i. k. 2014-14494
+Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 8 straipsnio pakeitimo įstatymas
