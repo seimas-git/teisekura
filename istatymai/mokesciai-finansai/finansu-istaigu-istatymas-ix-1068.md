@@ -510,7 +510,9 @@ UŽSIENIO VALSTYBIŲ FINANSŲ ĮSTAIGOS
 
 2. Jei šio straipsnio 1 dalyje nurodyta finansų įstaiga jau turi bent vieną filialą Lietuvos Respublikoje, šiame straipsnyje nustatyta tvarka kitiems jos filialams steigti netaikoma.
 
-3. Europos Sąjungos valstybėje narėje licencijuota finansų įstaiga gali pradėti teikti finansines paslaugas Lietuvos Respublikoje nesteigdama filialo, praėjus 1 mėnesiui nuo tos dienos, kurią užsienio priežiūros institucija Lietuvos Respublikos finansų įstaigų priežiūros institucijai perdavė jos veiklos planą.
+3. Europos Sąjungos valstybėje narėje licencijuota finansų įstaiga kitais Lietuvos Respublikos įstatymuose, reglamentuojančiuose finansinių paslaugų teikimą, nustatytais atvejais gali pradėti teikti finansines paslaugas Lietuvos Respublikoje nesteigdama filialo, praėjus 1 mėnesiui nuo tos dienos, kurią užsienio priežiūros institucija Lietuvos Respublikos finansų įstaigų priežiūros institucijai perdavė jos veiklos planą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1044](../../pakeitimai/2014/XII-1044.md), 2014-07-17, paskelbta TAR 2014-08-04, i. k. 2014-10855
 
 4. Jei keičiasi šio straipsnio 1 dalyje numatyta informacija apie finansų įstaigą, įstaiga apie tai turi pranešti Lietuvos Respublikos finansų įstaigų priežiūros institucijai iš anksto, ne vėliau kaip prieš 1 mėnesį. Finansų įstaiga, kuri teikia paslaugas nesteigdama filialo, privalo Lietuvos Respublikos finansų įstaigų priežiūros institucijai iš anksto pranešti apie veiklos plano pasikeitimą.
 
@@ -1345,3 +1347,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo 4 straipsnio papildymo įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-913](../../pakeitimai/2014/XII-913.md), 2014-06-05, paskelbta TAR 2014-06-16, i. k. 2014-07640
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 papildymo 28-1 straipsniu ir Įstatymo priedo pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1044](../../pakeitimai/2014/XII-1044.md), 2014-07-17, paskelbta TAR 2014-08-04, i. k. 2014-10855
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 12 straipsnio pakeitimo įstatymas
