@@ -674,7 +674,9 @@ Straipsnio pakeitimai:
 
 2) alus, vynas, kiti fermentuoti gėrimai, kuriuos pasigamina fizinis asmuo, tik tuo atveju, kai šie gėrimai skirti tik asmeniniam naudojimui (t. y. ne parduoti, o tik savo ar šeimos poreikiams). Vyriausybė turi teisę nustatyti šiame punkte nurodytų prekių kiekį, kuris atleidžiamas nuo akcizų;
 
-3) etilo alkoholis, naudojamas sveikatinimo reikmėms;
+3) etilo alkoholis, kuris yra farmacijos produktų, veterinarinių vaistų sudedamoji dalis, taip pat etilo alkoholis, naudojamas asmens ir visuomenės sveikatos priežiūros, farmacinės veiklos, veterinarinės farmacijos, veterinarijos praktikos tikslams arba valstybinę farmacijos produktų, maisto ir veterinarinę kontrolę atliekančių institucijų funkcijoms įgyvendinti;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1319](../../pakeitimai/2014/XII-1319.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17216
 
 4) etilo alkoholis ir alkoholiniai gėrimai, skirti acto gamybai;
 
@@ -1297,5 +1299,10 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1121](../../pakeitimai/2014/XII-1121.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13631
 Lietuvos Respublikos akcizų įstatymo 3, 9, 10, 15, 16, 18, 19, 21, 30, 31, 37, 43 straipsnių ir 3 priedo pakeitimo ir Įstatymo papildymo 58-1 straipsniu įstatymo Nr. XI-1185 10 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1319](../../pakeitimai/2014/XII-1319.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17216
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 27 straipsnio pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
