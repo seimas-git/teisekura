@@ -29,7 +29,9 @@ BENDROSIOS NUOSTATOS
 
 2. Valstybės rezervo administravimas – valstybės rezervo koordinatoriaus, valstybės rezervo tvarkytojų ir valstybės rezervo atsakingųjų saugotojų funkcijų įgyvendinimas sudarant, kaupiant ir tvarkant valstybės rezervą.
 
-3. Valstybės rezervo atsakingasis saugotojas – valstybės ar savivaldybės institucija, įstaiga ar įmonė, teisės aktų nustatyta tvarka sauganti ir įtraukianti į apskaitą valstybės rezervo materialinių išteklių atsargas.
+3. Valstybės rezervo atsakingasis saugotojas – valstybės rezervo materialinių išteklių atsargas teisės aktų nustatyta tvarka sauganti ir įtraukianti į apskaitą biudžetinė įstaiga, valstybės įmonė, savivaldybės įmonė, taip pat akcinė bendrovė ar uždaroji akcinė bendrovė, kuriose valstybei ar savivaldybei nuosavybės teise priklauso akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniuose akcininkų susirinkimuose.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1320](../../pakeitimai/2014/XII-1320.md), 2014-11-11, paskelbta TAR 2014-11-18, i. k. 2014-17044
 
 4. Valstybės rezervo kaupimas – valstybės rezervo lėšų pervedimas į atskirą valstybės iždo sąskaitą Lietuvos banke bei materialinių išteklių įsigijimas ir perdavimas valstybės rezervo atsakingajam saugotojui.
 
@@ -274,3 +276,8 @@ Lietuvos Respublikos valstybės rezervo įstatymo 2, 3, 4 ir 13 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2065](../../pakeitimai/2012/XI-2065.md), 2012-06-12, Žin., 2012, Nr. 69-3530 (2012-06-21), i. k. 1121010ISTA0XI-2065
 Lietuvos Respublikos valstybės rezervo įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1320](../../pakeitimai/2014/XII-1320.md), 2014-11-11, paskelbta TAR 2014-11-18, i. k. 2014-17044
+Lietuvos Respublikos valstybės rezervo įstatymo Nr. VIII-1908 2 straipsnio pakeitimo įstatymas
