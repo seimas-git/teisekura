@@ -69,6 +69,10 @@ Straipsnio pakeitimai:
 
 24. Asmuo, dėl kurio yra pradėta administracinė procedūra, – asmuo, kuris yra padavęs skundą, arba asmuo, dėl kurio galimai pažeistų viešojo administravimo subjekto veiksmais, neveikimu ar administraciniais sprendimais teisių ir teisėtų interesų yra gautas pranešimas, ir viešojo administravimo subjekto vadovas arba jo įgaliotas pareigūnas ar valstybės tarnautojas rašytiniu pavedimu dėl tokio asmens skundo ar pranešimo yra pradėjęs administracinę procedūrą.
 
+25. Mažareikšmis teisės aktų reikalavimų pažeidimas – teisės aktų reikalavimų pažeidimas, kuriuo padaryta žala konkrečia teisės norma saugomoms vertybėms yra labai nedidelė.
+Papildyta straipsnio dalimi:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
+
 Straipsnio pakeitimai:
 [Nr. X-1743](../../pakeitimai/2008/X-1743.md), 2008-10-06, Žin., 2008, Nr. 123-4657 (2008-10-25)
 [Nr. XI-283](../../pakeitimai/2009/XI-283.md), 2009-06-11, Žin., 2009, Nr. 75-3062 (2009-06-25)
@@ -203,7 +207,9 @@ Straipsnio pakeitimai:
 8 straipsnis. Individualaus administracinio akto bendrieji reikalavimai ir pranešimas
 apie individualaus administracinio akto priėmimą
 
-1. Individualus administracinis aktas turi būti pagrįstas objektyviais duomenimis (faktais) ir teisės aktų normomis, o taikomos poveikio priemonės turi būti motyvuotos.
+1. Individualus administracinis aktas turi būti pagrįstas objektyviais duomenimis (faktais) ir teisės aktų normomis, o taikomos poveikio priemonės (licencijos ar leidimo galiojimo panaikinimas, laikinas uždraudimas verstis tam tikra veikla ar teikti paslaugas, bauda ir kt.) turi būti motyvuotos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
 
 2. Individualiame administraciniame akte turi būti aiškiai suformuluotos nustatytos arba suteikiamos teisės ir pareigos ir nurodyta akto apskundimo tvarka.
 
@@ -554,7 +560,9 @@ KETVIRTASIS SKIRSNIS
 
 361 straipsnis. Ūkio subjektų veiklos priežiūra
 
-1. Ūkio subjektų veiklos priežiūra – šio įstatymo nustatyta tvarka įgaliotų atlikti šio straipsnio 2 dalyje nurodytus veiksmus viešojo administravimo subjektų (toliau – priežiūrą atliekantys subjektai) veikla, skirta teikti metodinę pagalbą ūkio subjektams, prižiūrėti, kaip ūkio subjektai laikosi įstatymuose ir kituose teisės aktuose nustatytų reikalavimų, kontroliuoti, ar tinkamai tuos reikalavimus vykdo, ir įgyvendinti kitas priemones, užtikrinančias tinkamą teisės aktų reikalavimų laikymąsi ir mažinančias galimų pažeidimų skaičių.
+1. Ūkio subjektų veiklos priežiūra – šio įstatymo nustatyta tvarka įgaliotų atlikti šio straipsnio 2 dalyje nurodytus veiksmus viešojo administravimo subjektų (toliau – priežiūrą atliekantys subjektai) veikla, skirta teikti metodinę pagalbą ūkio subjektams, prižiūrėti, kaip ūkio subjektai laikosi įstatymuose ir kituose teisės aktuose nustatytų reikalavimų, kontroliuoti, ar tinkamai tuos reikalavimus vykdo, ir įgyvendinti kitas priemones, užtikrinančias tinkamą teisės aktų reikalavimų laikymąsi ir užkertančias kelią žalai teisės normų saugomoms vertybėms atsirasti.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
 
 2. Ūkio subjektų veiklos priežiūra apima:
 
@@ -570,7 +578,9 @@ KETVIRTASIS SKIRSNIS
 
 1. Ūkio subjektų veiklos priežiūra atliekama vadovaujantis šiais principais:
 
-1) minimalios ir proporcingos priežiūros naštos. Šis principas reiškia, kad priežiūrą atliekančių subjektų priežiūros veiksmai privalo būti proporcingi ir tinkami siekiamam tikslui įgyvendinti, proporcingi ūkio subjektų dydžiui ir administraciniams gebėjimams, atliekami siekiant kuo mažiau trikdyti ūkio subjektų veiklą;
+1) minimalios ir proporcingos priežiūros naštos. Šis principas reiškia, kad priežiūrą atliekančių subjektų priežiūros veiksmai privalo būti proporcingi ir tinkami siekiamam tikslui įgyvendinti, proporcingi ūkio subjektų dydžiui ir administraciniams gebėjimams, atliekami siekiant kuo mažiau trikdyti ūkio subjektų veiklą; poveikio priemonės ūkio subjektams taikomos tik tada, kai priežiūros tikslų negalima pasiekti kitu būdu (ultima ratio); poveikio priemonės yra proporcingos pažeidimo pobūdžiui ir juo padarytai žalai;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
 
 2) nediskriminavimo. Šis principas reiškia, kad priežiūrą atliekantys subjektai negali vykdyti ūkio subjektų veiklos priežiūros, kuria būtų diskriminuojami ūkio subjektai dėl jų nuosavybės formos, pilietybės, gyvenamosios vietos ar valstybės, kurioje ūkio subjektas yra įsisteigęs, ar pagal kitus objektyvius šių subjektų požymius, jeigu kitos sąlygos, turinčios reikšmės ūkio subjekto veiklos rizikingumo laipsniui, iš esmės nesiskiria;
 
@@ -578,9 +588,15 @@ KETVIRTASIS SKIRSNIS
 
 4) viešumo. Šis principas reiškia, kad informacija apie ūkio subjektų veiklos priežiūros atlikimo principus, procedūras ir rezultatus, atskleidžiamus apibendrinta forma, yra vieša. Šis principas netaikomas, jeigu informacijos atskleidimas trukdo siekti šio įstatymo 361 straipsnio 1 dalyje nurodytų ūkio subjektų veiklos priežiūros tikslų arba gali būti pažeisti kituose teisės aktuose nustatyti konfidencialumo reikalavimai;
 
-5) metodinės pagalbos teikimo. Šis principas reiškia, kad priežiūrą atliekantys subjektai bendradarbiauja su ūkio subjektais, konsultuoja ūkio subjektus priežiūrą atliekančio subjekto kompetencijos klausimais, įgyvendina kitas prevencinio pobūdžio priemones, padedančias ūkio subjektams laikytis teisės aktų reikalavimų, o poveikio priemones taiko kaip ultima ratio priemonę. Šis principas netaikomas ūkio subjektų veiklos patikrinimų metu, jeigu jo taikymas trukdo siekti ūkio subjektų veiklos priežiūros tikslų, susijusių su teisės aktų reikalavimų laikymosi priežiūra, laikytis specialiuosiuose priežiūrą reglamentuojančiuose įstatymuose ir jų įgyvendinamuosiuose teisės aktuose, Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse įtvirtintų atitinkamai priežiūrai keliamų reikalavimų;
+5) metodinės pagalbos teikimo. Šis principas reiškia, kad priežiūrą atliekantys subjektai bendradarbiauja su ūkio subjektais, teikia vienodas ir neprieštaringas konsultacijas ūkio subjektams priežiūrą atliekančio subjekto kompetencijos klausimais, įgyvendina kitas prevencinio pobūdžio priemones, padedančias ūkio subjektams laikytis teisės aktų reikalavimų. Šis principas netaikomas ūkio subjektų veiklos patikrinimų metu, jeigu jo taikymas trukdo siekti ūkio subjektų veiklos priežiūros tikslų, susijusių su teisės aktų reikalavimų laikymosi priežiūra, laikytis specialiuosiuose priežiūrą reglamentuojančiuose įstatymuose ir jų įgyvendinamuosiuose teisės aktuose, Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse įtvirtintų atitinkamai priežiūrai keliamų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
 
 6) funkcijų atskyrimo. Šis principas reiškia, kad šio įstatymo 361 straipsnio 2 dalies 2 ir 4 punktuose nurodytus veiksmus atlieka skirtingi priežiūrą atliekančio subjekto pareigūnai ar priežiūrą atliekančio subjekto padaliniai arba kad nurodytos funkcijos yra priskirtos skirtingiems viešojo administravimo subjektams. Šis principas netaikomas, jeigu kituose priežiūrą reglamentuojančiuose įstatymuose ir teisės aktuose patikrinimo ir poveikio priemonių taikymo funkcijos yra priskirtos vienam pareigūnui (padaliniui).
+
+7) rizikos vertinimo. Šis principas reiškia, kad priežiūrą atliekančių subjektų veiksmai pirmiausia nukreipiami didžiausios rizikos atvejams šalinti, riziką siejant su žalos teisės normų saugomoms vertybėms atsiradimo tikimybe ir šios žalos dydžiu bei mastu.
+Papildyta straipsnio punktu:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
 
 2. Kituose įstatymuose, Europos Sąjungos teisės aktuose ir Lietuvos Respublikos tarptautinėse sutartyse gali būti nustatyta ir kitų ūkio subjektų veiklos priežiūros principų.
 
@@ -644,7 +660,9 @@ KETVIRTASIS SKIRSNIS
 
 15. Ūkio subjektas šio ar kitų įstatymų nustatyta tvarka gali skųsti priežiūrą atliekančio subjekto sprendimą atlikti neplaninį patikrinimą. Sprendimo atlikti neplaninį patikrinimą apskundimas nesustabdo patikrinimo atlikimo.
 
-16. Šis straipsnis mokesčių administratoriui, muitinei ir licencines finansines paslaugas teikiančių įmonių, emitentų, investicinių bendrovių, draudimo, perdraudimo ir draudimo tarpininkavimo veiklos priežiūrą, taip pat konkurencijos priežiūrą atliekantiems subjektams netaikomas. Šioje dalyje nurodytiems subjektams šio straipsnio nuostatos yra rekomendacinės.
+16. Šis straipsnis mokesčių administratoriui, muitinei ir finansų rinkos priežiūrą, taip pat konkurencijos priežiūrą atliekantiems subjektams netaikomas. Šioje dalyje nurodytiems subjektams šio straipsnio nuostatos yra rekomendacinės.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
 
 365 straipsnis. Ūkio subjektų veiklos priežiūros informacinė sistema
 
@@ -687,6 +705,36 @@ KETVIRTASIS SKIRSNIS
 3. Priežiūrą atliekantys subjektai, nelaukdami ataskaitinio laikotarpio pabaigos, teikia aukštesniam pagal pavaldumą viešojo administravimo subjektui informaciją, susijusią su ūkio subjektų priežiūra, kai kyla abejonių dėl teisės aktų reikalavimų pagrįstumo.
 
 4. Ūkio subjektai turi teisę kreiptis dėl priežiūrą atliekančių subjektų korupcinio pobūdžio ar kitų teisės aktų reikalavimų neatitinkančių veikų į aukštesnius pagal pavaldumą viešojo administravimo subjektus, Specialiųjų tyrimų tarnybą, kitas institucijas šio ir kitų įstatymų nustatyta tvarka. Viešojo administravimo subjektai skundus nagrinėja šio įstatymo nustatyta tvarka.
+
+368 straipsnis. Poveikio priemonių ūkio subjektams taikymas
+
+1. Poveikio priemonės ūkio subjektui skiriamos atsižvelgiant į pažeidimo pobūdį, padarytos žalos dydį, mastą ir kitas įstatymuose numatytas aplinkybes.
+
+2. Ūkio subjektui turi būti pranešta apie galimą ūkio subjekto veiklą reglamentuojančių teisės aktų pažeidimą. Jam turi būti aiškiai, nedviprasmiškai suformuluota galimo pažeidimo esmė, įvardytas galbūt pažeisto įstatymo ar kito teisės akto straipsnis, dalis, punktas ir nurodyta, kokiais įrodymais tai grindžiama.
+
+3. Ūkio subjektas turi teisę galimo pažeidimo nagrinėjimo metu susipažinti su surinkta medžiaga, pateikti įrodymus, duoti paaiškinimus raštu ar žodžiu, teikti prašymus. Jam turi būti suteikiama pakankamai laiko įrodymams pateikti ir paaiškinimams duoti.
+
+4. Sprendimas, priimtas ūkio subjekto veiklą reglamentuojančių teisės aktų pažeidimo byloje, grindžiamas tik tais įrodymais, kurie buvo ištirti bylos nagrinėjimo metu ir su kuriais turėjo galimybę susipažinti ūkio subjektas. Turi būti pateikti motyvai dėl visų bylai reikšmingų aspektų, kuriuos savo paaiškinime ar nagrinėjant žodžiu ūkio subjektas buvo paminėjęs.
+
+5. Sprendimas ūkio subjekto veiklą reglamentuojančių teisės aktų pažeidimo byloje gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+
+6. Skundą nagrinėjantis teismas, atsižvelgdamas į padaryto pažeidimo pobūdį, mastą, atsakomybę lengvinančias ir kitas reikšmingas aplinkybes, dėl kurių tam tikra poveikio priemonė ūkio subjektui būtų akivaizdžiai per didelė ir neproporcinga (neadekvati) padarytam teisės pažeidimui ir dėl to neteisinga, vadovaudamasis teisingumo ir protingumo principais, turi teisę skirti švelnesnę poveikio priemonę, negu numatyta įstatyme, arba jos neskirti.
+
+7. Šio straipsnio 1, 2, 3, 4 ir 5 dalys netaikomos mokesčių administratoriui, muitinei, finansų rinkos priežiūrą, taip pat konkurencijos priežiūrą atliekantiems subjektams. Šioje dalyje nurodytiems subjektams šio straipsnio 1, 2, 3, 4 ir 5 dalių nuostatos yra rekomendacinės.
+
+Papildyta straipsniu:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
+
+369 straipsnis. Mažareikšmis teisės aktų reikalavimų pažeidimas
+
+1. Nustačius teisės aktų reikalavimų nesilaikymo ar netinkamo vykdymo faktą, kuris vertintinas kaip mažareikšmis teisės aktų reikalavimų pažeidimas ir kurį galima ištaisyti nedelsiant priežiūrą atliekančio subjekto pareigūno, kito valstybės tarnautojo ar darbuotojo akivaizdoje, tokio pažeidimo tyrimas nutraukiamas, įstatyme numatyta poveikio priemonė neskiriama, o ūkio subjektui pareiškiama žodinė pastaba. Tais atvejais, kai mažareikšmio teisės aktų reikalavimų pažeidimo nedelsiant ištaisyti negalima priežiūrą atliekančio subjekto pareigūno, kito valstybės tarnautojo ar darbuotojo akivaizdoje, ūkio subjektui pateikiamas rašytinis nurodymas pašalinti mažareikšmį teisės aktų reikalavimų pažeidimą ir nustatomas protingas terminas pažeidimui pašalinti, kuris gali būti pratęstas vieną kartą. Jeigu ūkio subjektas nepašalino mažareikšmio teisės aktų reikalavimo pažeidimo, pakartotinai žodinė pastaba arba rašytinis nurodymas negali būti pateikti.
+
+2. Teisės aktų reikalavimų pažeidimai, kurie laikomi mažareikšmiais konkrečiose ūkio subjektų veiklos srityse, ar tokių pažeidimų kriterijai nurodomi priežiūrą atliekančio subjekto vadovo ar jo įgalioto asmens, kolegialios priežiūrą atliekančio subjekto institucijos arba aukštesniojo pagal pavaldumą viešojo administravimo subjekto priimamuose norminiuose teisės aktuose.
+
+3. Šis straipsnis netaikomas mokesčių administratoriui, muitinei, finansų rinkos priežiūrą, energetikos kontrolę, taip pat konkurencijos priežiūrą atliekantiems subjektams. Šioje dalyje nurodytiems subjektams šio straipsnio nuostatos yra rekomendacinės.
+
+Papildyta straipsniu:
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
 
 PENKTASIS SKIRSNIS
 TARNYBINĖS PAGALBOS SĄLYGOS
@@ -880,3 +928,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1301](../../pakeitimai/2014/XII-1301.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17031
 Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 4-1, 15 ir 16 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1317](../../pakeitimai/2014/XII-1317.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17213
+Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 2, 8, 36-1, 36-2, 36-4 straipsnių pakeitimo ir Įstatymo papildymo 36-8 ir 36-9 straipsniais įstatymas
