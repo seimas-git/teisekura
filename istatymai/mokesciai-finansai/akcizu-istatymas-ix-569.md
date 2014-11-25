@@ -626,9 +626,10 @@ ETILO ALKOHOLIS IR ALKOHOLINIAI GĖRIMAI
 
 23 straipsnis. Alui taikomi akcizų tarifai
 
-1. Alui taikomas 2,71 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
+1. Alui taikomas 3,11 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 
 2. Akcizų už alų apskaičiavimo pagal faktinę tūrinę alkoholio koncentraciją taisykles nustato Vyriausybė ar jos įgaliota institucija.
 
@@ -639,36 +640,38 @@ Straipsnio pakeitimai:
 
 Vynui iš šviežių vynuogių ir kitiems fermentuotiems gėrimams taikomi tokie akcizų tarifai:
 
-1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 24,62 euro už produkto hektolitrą;
+1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 28,67 euro už produkto hektolitrą;
 
-2) šio straipsnio 1 punkte nenurodytiems gėrimams – 65,16 euro už produkto hektolitrą.
+2) šio straipsnio 1 punkte nenurodytiems gėrimams – 72,12 euro už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XI-1633](../../pakeitimai/2011/XI-1633.md), 2011-11-08, Žin., 2011, Nr. 141-6614 (2011-11-22)
 [Nr. XII-457](../../pakeitimai/2013/XII-457.md), 2013-07-02, Žin., 2013, Nr. 76-3846 (2013-07-16)
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 
 25 straipsnis. Tarpiniams produktams taikomi akcizų tarifai
 
 Tarpiniams produktams taikomi tokie akcizų tarifai:
 
-1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 81,38 euro už produkto hektolitrą;
+1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 89,49 euro už produkto hektolitrą;
 
-2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 115,85 euro už produkto hektolitrą.
+2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 126,27 euro už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XI-1633](../../pakeitimai/2011/XI-1633.md), 2011-11-08, Žin., 2011, Nr. 141-6614 (2011-11-22)
 [Nr. XII-457](../../pakeitimai/2013/XII-457.md), 2013-07-02, Žin., 2013, Nr. 76-3846 (2013-07-16)
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 
 26 straipsnis. Etilo alkoholiui taikomi akcizų tarifai
 
-1. Etilo alkoholiui taikomas 1 291,71 euro už gryno etilo alkoholio hektolitrą akcizų tarifas.
-
+1. Etilo alkoholiui taikomas 1 320,67 euro už gryno etilo alkoholio hektolitrą akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 
 2. Apskaičiuojant mokėtiną akcizų sumą už šiame straipsnyje nurodytus produktus, gryno etilo alkoholio hektolitru laikoma 100 litrų etilo alkoholio, kurio faktinė tūrinė alkoholio koncentracija procentais yra 100 procentų, o temperatūra – 20 °C. Visas gryno etilo alkoholio kiekis hektolitrais apvalinamas iki sveikojo skaičiaus tūkstantosios dalies.
 
@@ -723,11 +726,15 @@ APDOROTAS TABAKAS
 
 2. Cigaretėms taikomas toks akcizų tarifas:
 
-1) specifinis elementas – 45,47 euro;
+1) specifinis elementas – 48,08 euro;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 
 2) vertybinis elementas – 25 procentai.
 
-3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 74,14 euro už 1 000 cigarečių.
+3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 77,91 euro už 1 000 cigarečių.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 
 4. Šio įstatymo 3 straipsnio 11 dalyje nurodytus požymius atitinkantis tabako ritinėlis, kuris (be filtro ar kandiklio) yra ilgesnis kaip 8 cm, bet ne ilgesnis kaip 11 cm, šiame įstatyme laikomas dviem cigaretėmis; ritinėlis, kuris ilgesnis kaip 11 cm, bet ne ilgesnis kaip 14 cm, atitinkamai laikomas trimis cigaretėmis ir taip toliau.
 
@@ -743,9 +750,10 @@ Straipsnio pakeitimai:
 
 31 straipsnis. Kitam apdorotam tabakui taikomi akcizų tarifai
 
-1. Cigarams ir cigarilėms taikomas 26,93 euro už kilogramą produkto akcizų tarifas.
+1. Cigarams ir cigarilėms taikomas 28,09 euro už kilogramą produkto akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 
 2. Rūkomajam tabakui taikomas 54,16 euro už kilogramą produkto akcizų tarifas.
 2 dalies redakcija nuo 2018-01-01:
@@ -1345,5 +1353,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 27 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30, 31, 35, 36, 37, 38, 39, 47, 54, 55 ir 59 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30 ir 31 straipsnių pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
