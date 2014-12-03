@@ -342,7 +342,9 @@ INVESTAVIMAS SUDARANT VALDŽIOS IR PRIVATAUS SUBJEKTŲ PARTNERYSTĖS SUTARTIS
 
 11. Valstybės arba savivaldybės lėšų ir turto, reikalingų valdžios ir privataus subjektų partnerystės sutarčiai įgyvendinti, panaudojimą, taip pat valdžios ir privataus subjektų partnerystės sutarčių sudarymą ir įgyvendinimą teisės aktų nustatyta tvarka tikrina valstybės ir savivaldybės kontrolės institucijos.
 
-12. Metodinę ir konsultacinę pagalbą rengiant ir įgyvendinant valdžios ir privataus subjektų partnerystės projektus teikia Lietuvos Respublikos Vyriausybės įgaliotas viešasis juridinis asmuo, kurio funkcijas nustato Lietuvos Respublikos Vyriausybė.
+12. Metodinę ir konsultacinę pagalbą rengiant ir įgyvendinant valdžios ir privataus subjektų partnerystės projektus teikia Lietuvos Respublikos Vyriausybės įgaliotas viešasis juridinis asmuo, kurio funkcijas nustato Lietuvos Respublikos Vyriausybė. Šioje dalyje nustatyta veikla yra finansuojama iš Lietuvos Respublikos finansų ministerijai skirtų valstybės biudžeto asignavimų ir (ar) kitų lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1359](../../pakeitimai/2014/XII-1359.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18646
 
 13. Paslaugos ir darbai, kuriems sudaroma valdžios ir privataus subjekto partnerystės sutartis, perkami vadovaujantis Lietuvos Respublikos viešųjų pirkimų įstatymu.
 
@@ -466,3 +468,8 @@ Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 12 ir 13 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1271](../../pakeitimai/2014/XII-1271.md), 2014-10-21, paskelbta TAR 2014-10-22, i. k. 2014-14494
 Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 8 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1359](../../pakeitimai/2014/XII-1359.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18646
+Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 15-2 straipsnio pakeitimo įstatymas
