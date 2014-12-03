@@ -587,7 +587,9 @@ KONCESIJŲ SUTEIKIMO KONTROLĖ
 
 3. Valstybės arba savivaldybės lėšų ir turto, reikiamų koncesijų sutartims įgyvendinti, panaudojimą, taip pat koncesijos sutarčių sudarymą ir įgyvendinimą teisės aktų nustatyta tvarka tikrina valstybės ir savivaldybės kontrolės institucijos.
 
-4. Metodinę ir konsultacinę pagalbą suteikiančioms institucijoms koncesijų suteikimo klausimais teikia Lietuvos Respublikos Vyriausybės įgaliotas viešasis juridinis asmuo, kurio funkcijas nustato Vyriausybė.
+4. Metodinę ir konsultacinę pagalbą suteikiančioms institucijoms koncesijų suteikimo klausimais teikia Lietuvos Respublikos Vyriausybės įgaliotas viešasis juridinis asmuo, kurio funkcijas nustato Lietuvos Respublikos Vyriausybė. Šioje dalyje nustatyta veikla yra finansuojama iš Lietuvos Respublikos finansų ministerijai skirtų valstybės biudžeto asignavimų ir (ar) kitų lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1360](../../pakeitimai/2014/XII-1360.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18647
 
 Straipsnio pakeitimai:
 [Nr. XI-302](../../pakeitimai/2009/XI-302.md), 2009-06-16, Žin., 2009, Nr. 77-3167 (2009-06-30), i. k. 1091010ISTA00XI-302
@@ -675,3 +677,8 @@ Lietuvos Respublikos koncesijų įstatymo 17 straipsnio papildymo ir pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2116](../../pakeitimai/2012/XI-2116.md), 2012-06-26, Žin., 2012, Nr. 76-3940 (2012-06-30), i. k. 1121010ISTA0XI-2116
 Lietuvos Respublikos koncesijų įstatymo papildymo 30 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1360](../../pakeitimai/2014/XII-1360.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18647
+Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 28-1 straipsnio pakeitimo įstatymas
