@@ -25,9 +25,10 @@ Vilnius
 
 6. Valdžios sektoriaus balanso rodiklio pagerėjimas – kalendorinių metų valdžios sektoriaus balanso rodiklio ir prieš tai buvusių kalendorinių metų valdžios sektoriaus balanso rodiklio teigiamas skirtumas.
 
-7. Valdžios sektoriaus balanso rodiklis – valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas) pagal Europos sąskaitų sistemą ESS’95. Šis rodiklis yra skaičiuojamas kaip procentas nuo bendrojo vidaus produkto to meto kainomis ir apvalinamas vieno skaičiaus po kablelio tikslumu. Statistinis valdžios sektoriaus balanso rodiklis yra Lietuvos statistikos departamento arba Europos Sąjungos statistikos agentūros (Eurostato) skelbiamas valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas).
+7. Valdžios sektoriaus balanso rodiklis – valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas) pagal Europos sąskaitų sistemą ESS’2010. Šis rodiklis yra skaičiuojamas kaip procentas nuo bendrojo vidaus produkto to meto kainomis ir apvalinamas vieno skaičiaus po kablelio tikslumu. Statistinis valdžios sektoriaus balanso rodiklis yra Lietuvos statistikos departamento arba Europos Sąjungos statistikos agentūros (Eurostato) skelbiamas valdžios sektoriaus deficitas (grynasis skolinimasis) arba perteklius (grynasis skolinimas).
 Straipsnio dalies pakeitimai:
 [Nr. XI-1115](../../pakeitimai/2010/XI-1115.md), 2010-11-12, Žin., 2010, Nr. 139-7099 (2010-11-27), i. k. 1101010ISTA0XI-1115
+[Nr. XII-1378](../../pakeitimai/2014/XII-1378.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19661
 
 8. Valdžios sektoriaus skola – suprantama kaip 1993 m. lapkričio 22 d. Tarybos reglamento (EB) Nr. 3605/93 dėl Europos bendrijos steigimo sutarties priede pateikto Protokolo dėl perviršinio deficito procedūros taikymo vartojama Vyriausybės skolos sąvoka.
 
@@ -56,7 +57,11 @@ Straipsnio punkto pakeitimai:
 
 2) jeigu suplanuoti valstybės biudžeto asignavimai ir pajamos užtikrins valdžios sektoriaus balanso rodiklio pagerėjimą, sudarantį ne mažiau kaip 1,0 procentinio punkto bendrojo vidaus produkto to meto kainomis;
 
-3) jeigu paskutinių ketverių pasibaigusių kalendorinių metų statistinių valdžios sektoriaus balanso rodiklių ir Lietuvos Respublikos finansų ministerijos prognozuojamo einamųjų kalendorinių metų valdžios sektoriaus balanso rodiklio aritmetinis vidurkis yra perteklius (grynasis skolinimas), sudarantis ne mažiau kaip 0,1 procento bendrojo vidaus produkto to meto kainomis.
+3) jeigu paskutinių ketverių pasibaigusių kalendorinių metų statistinių valdžios sektoriaus balanso rodiklių ir Lietuvos Respublikos finansų ministerijos prognozuojamo einamųjų kalendorinių metų valdžios sektoriaus balanso rodiklio aritmetinis vidurkis yra perteklius (grynasis skolinimas), sudarantis ne mažiau kaip 0,1 procento bendrojo vidaus produkto to meto kainomis;
+
+4) jeigu suplanuoti valstybės biudžeto asignavimai ir pajamos užtikrins valdžios sektoriaus balanso rodiklio pagerėjimą, sudarantį ne mažiau kaip 1,0 procentinio punkto bendrojo vidaus produkto to meto kainomis, į valdžios sektoriaus balanso rodiklį neįskaičiuojant valstybės įmonės „Indėlių ir investicijų draudimas“ veiklos finansinių rezultatų. Šis punktas taikomas rengiant, tvirtinant, vykdant, vertinant ir atsiskaitant už 2015 metų valstybės biudžetą ir savivaldybių biudžetus.
+Papildyta straipsnio punktu:
+[Nr. XII-1378](../../pakeitimai/2014/XII-1378.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19661
 
 4. Įgyvendinant šio straipsnio 1 ir 2 dalių nuostatas:
 
@@ -100,3 +105,8 @@ Lietuvos Respublikos fiskalinės drausmės įstatymo 2 ir 3 straipsnių pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2276](../../pakeitimai/2012/XI-2276.md), 2012-10-16, Žin., 2012, Nr. 126-6324 (2012-10-31), i. k. 1121010ISTA0XI-2276
 Lietuvos Respublikos fiskalinės drausmės įstatymo 3 ir 4 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1378](../../pakeitimai/2014/XII-1378.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19661
+Lietuvos Respublikos fiskalinės drausmės įstatymo Nr. X-1316 2 ir 3 straipsnių pakeitimo įstatymas
