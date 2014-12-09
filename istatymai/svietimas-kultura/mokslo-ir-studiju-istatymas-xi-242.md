@@ -1592,7 +1592,9 @@ VALSTYBINIŲ AUKŠTŲJŲ MOKYKLŲ TURTO VALDYMAS, NAUDOJIMAS IR DISPONAVIMAS JUO
 
 4. Valstybės turto patikėjimo sutartyje, be kitų Civilinio kodekso 6.959 straipsnyje nurodytų sąlygų, turi būti numatyta pareiga, kad valstybinė aukštoji mokykla privalo ne vėliau kaip iki kitų metų gegužės 1 dienos viešai paskelbti praėjusių finansinių metų valstybės turto valdymo, naudojimo ir disponavimo juo ataskaitą valstybinės aukštosios mokyklos interneto tinklalapyje.
 
-5. Pagal patikėjimo sutartį perduotą valstybės turtą valstybinė aukštoji mokykla gali išnuomoti tretiesiems asmenims, suteikti panaudos pagrindais, jeigu tai buvo numatyta patikėjimo sutartyje ir jeigu tai būtina valstybinės aukštosios mokyklos veiklai užtikrinti.
+5. Pagal patikėjimo sutartį perduotą valstybės turtą valstybinė aukštoji mokykla gali išnuomoti tretiesiems asmenims, suteikti panaudos pagrindais, jeigu tai buvo numatyta patikėjimo sutartyje ir jeigu tai būtina valstybinės aukštosios mokyklos veiklai užtikrinti. Valstybinė aukštoji mokykla gali viešo konkurso būdu išnuomoti jai pagal patikėjimo sutartį perduotą valstybės turtą kitoms formaliojo ir neformaliojo švietimo ir kultūros programoms vykdyti, jeigu tai buvo numatyta patikėjimo sutartyje. Lėšas, gautas iš valstybės turto nuomos, valstybinė aukštoji mokykla naudoja aukštosios mokyklos statute nustatytai veiklai vykdyti.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1403](../../pakeitimai/2014/XII-1403.md), 2014-12-09, paskelbta TAR 2014-12-22, i. k. 2014-20431
 
 6. Į valstybės turtą, perduotą pagal patikėjimo sutartį, negali būti nukreipiamas išieškojimas pagal valstybinės aukštosios mokyklos prievoles, įskaitant prievoles, atsiradusias šį turtą valdant, naudojant ir juo disponuojant.
 
@@ -1971,3 +1973,8 @@ Pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT48-N15/2014](../../pakeitimai/2014/KT48-N15_2014.md), 2014-11-10, paskelbta TAR 2014-11-10, i. k. 2014-16400
 Dėl Lietuvos Respublikos mokslo ir studijų įstatymo 20 straipsnio 3 dalies (2012 m. balandžio 24 d. redakcija), 70 straipsnio 7 dalies (2012 m. sausio 19 d. redakcija) nuostatų atitikties Lietuvos Respublikos Konstitucijai
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1403](../../pakeitimai/2014/XII-1403.md), 2014-12-09, paskelbta TAR 2014-12-22, i. k. 2014-20431
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 80 straipsnio pakeitimo įstatymas
