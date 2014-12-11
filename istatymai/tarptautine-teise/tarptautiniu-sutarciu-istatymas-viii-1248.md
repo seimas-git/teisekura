@@ -180,13 +180,14 @@ Informacija apie visas Lietuvos Respublikos tarptautines sutartis yra kaupiama i
 Straipsnio pakeitimai:
 [Nr. X-332](../../pakeitimai/2005/X-332.md), 2005-07-07, Žin., 2005, Nr. 88-3295 (2005-07-21), i. k. 1051010ISTA000X-332
 
-16 straipsnis. Lietuvos Respublikos tarptautinių sutarčių skelbimas
+16 straipsnis. Lietuvos Respublikos tarptautinių sutarčių ir pranešimų dėl jų skelbimas
 
-Lietuvos Respublikos tarptautinės sutartys Užsienio reikalų ministerijos teikimu skelbiamos Teisės aktų registre.
+Lietuvos Respublikos užsienio reikalų ministerijos teikimu Lietuvos Respublikos tarptautinės sutartys, išskyrus tarptautines mišriąsias sutartis, kurios lietuvių kalba skelbiamos Europos Sąjungos oficialiajame leidinyje, ir pranešimai dėl visų Lietuvos Respublikos tarptautinių sutarčių įsigaliojimo, galiojimo, pakeitimo, laikino taikymo, sustabdymo, nutraukimo, prieštaravimo sutarties pakeitimui ar išlygoms skelbiami Teisės aktų registre.
 
 Straipsnio pakeitimai:
 [Nr. X-332](../../pakeitimai/2005/X-332.md), 2005-07-07, Žin., 2005, Nr. 88-3295 (2005-07-21), i. k. 1051010ISTA000X-332
 [Nr. XI-2346](../../pakeitimai/2012/XI-2346.md), 2012-11-06, Žin., 2012, Nr. 132-6674 (2012-11-15), i. k. 1121010ISTA0XI-2346
+[Nr. XII-1410](../../pakeitimai/2014/XII-1410.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20434
 
 17 straipsnis. Lietuvos Respublikos tarptautinių sutarčių registravimas Jungtinių Tautų Sekretoriate
 
@@ -216,3 +217,8 @@ Lietuvos Respublikos tarptautinių sutarčių įstatymo 1, 2, 4, 5, 6, 7, 9, 10,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2346](../../pakeitimai/2012/XI-2346.md), 2012-11-06, Žin., 2012, Nr. 132-6674 (2012-11-15), i. k. 1121010ISTA0XI-2346
 Lietuvos Respublikos tarptautinių sutarčių įstatymo 4 ir 16 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1410](../../pakeitimai/2014/XII-1410.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20434
+Lietuvos Respublikos tarptautinių sutarčių įstatymo Nr. VIII-1248 16 straipsnio pakeitimo įstatymas
