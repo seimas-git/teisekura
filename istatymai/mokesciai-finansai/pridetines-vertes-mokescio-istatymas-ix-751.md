@@ -724,8 +724,10 @@ Straipsnio pakeitimai:
 
 3. Lengvatinis 9 procentų PVM tarifas taikomas:
 
-1) iki 2014 m. gruodžio 31 d. šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
-Pastaba. 19 straipsnio 3 dalies 1 punkto nuostatos taikomos tame punkte nurodytoms iki 2014 m. gruodžio 31 d. faktiškai patiektoms prekėms.
+1) iki 2015 m. liepos 1 d. šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
+TAR pastaba. 19 straipsnio 3 dalies 1 punkto nuostatos taikomos iki 2015-07-01 tame punkte nurodytoms faktiškai patiektoms prekėms.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1380](../../pakeitimai/2014/XII-1380.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19664
 
 2) knygoms ir neperiodiniams informaciniams leidiniams (įskaitant vadovėlius, pratybų sąsiuvinius, enciklopedijas, žodynus, žinynus, informacines brošiūras, nuotraukų ir reprodukcijų albumus, vaikiškas knygeles su paveikslėliais, piešimo ir spalvinimo knygeles, spausdintas ar rankraštines natas, žemėlapius, schemas ir brėžinius, tačiau išskyrus kalendorius, užrašų knygeles ir kitus panašaus pobūdžio spaudinius);
 
@@ -3223,3 +3225,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1318](../../pakeitimai/2014/XII-1318.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17215
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 13, 24, 57, 71, 71-1, 101, 102, 103, 104, 105, 116, 117, 118 straipsnių ir XII skyriaus penktojo skirsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1380](../../pakeitimai/2014/XII-1380.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19664
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
