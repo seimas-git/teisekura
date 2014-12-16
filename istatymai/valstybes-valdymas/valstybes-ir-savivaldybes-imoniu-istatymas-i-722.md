@@ -449,9 +449,14 @@ Straipsnio pakeitimai:
 Papildyta straipsnio dalimi:
 Nr. XII-525a, 2013-10-01, Žin., 2013, Nr. 116-5805 (2013-11-09), i. k. 1131010ISTAXII-525A
 
-8. Įmonė pelno įmoką į valstybės ar savivaldybės biudžetą turi pervesti ne vėliau kaip per vieną mėnesį nuo sprendimo paskirstyti pelną priėmimo dienos.
+8. Šio straipsnio 2 dalies 10 punktas ir 6 dalis netaikomi įmonei, kuri yra centrinė naftos produktus ir naftos atsargas kaupianti ir tvarkanti organizacija Lietuvos Respublikoje ir kurios pelno panaudojimą reglamentuoja Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymas.
+Papildyta straipsnio dalimi:
+[Nr. XII-1451](../../pakeitimai/2014/XII-1451.md), 2014-12-16, paskelbta TAR 2014-12-23, i. k. 2014-20566
+
+9. Įmonė pelno įmoką į valstybės ar savivaldybės biudžetą turi pervesti ne vėliau kaip per vieną mėnesį nuo sprendimo paskirstyti pelną priėmimo dienos.
 Straipsnio dalies numeracijos pakeitimas:
 Nr. XII-525a, 2013-10-01, Žin., 2013, Nr. 116-5805 (2013-11-09), i. k. 1131010ISTAXII-525A
+[Nr. XII-1451](../../pakeitimai/2014/XII-1451.md), 2014-12-16, paskelbta TAR 2014-12-23, i. k. 2014-20566
 
 Straipsnio pakeitimai:
 [Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
@@ -761,3 +766,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 4, 10, 11, 1
 Lietuvos Respublikos Seimas, Įstatymas
 Nr. XII-525a, 2013-10-01, Žin., 2013, Nr. 116-5805 (2013-11-09), i. k. 1131010ISTAXII-525A
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo 15 straipsnio papildymo ir pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1451](../../pakeitimai/2014/XII-1451.md), 2014-12-16, paskelbta TAR 2014-12-23, i. k. 2014-20566
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 15 straipsnio pakeitimo įstatymas
