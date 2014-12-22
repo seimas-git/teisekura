@@ -136,7 +136,9 @@ SMURTINIAIS NUSIKALTIMAIS PADARYTOS ŽALOS KOMPENSAVIMAS
 
 1) 100 minimaliųjų gyvenimo lygių (toliau – MGL), jeigu smurtiniu nusikaltimu atimta žmogaus gyvybė;
 
-2) 80 MGL, jeigu smurtiniu nusikaltimu sunkiai sutrikdyta žmogaus sveikata;
+2) 80 MGL, jeigu smurtiniu nusikaltimu sunkiai sutrikdyta žmogaus sveikata arba kitu, negu nurodyta šios dalies 1 punkte, smurtiniu nusikaltimu padaryta žala nepilnamečiui;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1419](../../pakeitimai/2014/XII-1419.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20437
 
 3) 60 MGL, jeigu padarytas kitas smurtinis nusikaltimas.
 
@@ -144,7 +146,9 @@ SMURTINIAIS NUSIKALTIMAIS PADARYTOS ŽALOS KOMPENSAVIMAS
 
 1) 120 MGL, jeigu smurtiniu nusikaltimu atimta žmogaus gyvybė;
 
-2) 100 MGL, jeigu smurtiniu nusikaltimu sunkiai sutrikdyta žmogaus sveikata;
+2) 100 MGL, jeigu smurtiniu nusikaltimu sunkiai sutrikdyta žmogaus sveikata arba kitu, negu nurodyta šios dalies 1 punkte, smurtiniu nusikaltimu padaryta žala nepilnamečiui;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1419](../../pakeitimai/2014/XII-1419.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20437
 
 3) 80 MGL, jeigu padarytas kitas smurtinis nusikaltimas.
 
@@ -407,3 +411,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1843](../../pakeitimai/2008/X-1843.md), 2008-11-14, Žin., 2008, Nr. 137-5387 (2008-11-29), i. k. 1081010ISTA00X-1843
 Lietuvos Respublikos smurtiniais nusikaltimais padarytos žalos kompensavimo įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1419](../../pakeitimai/2014/XII-1419.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20437
+Lietuvos Respublikos smurtiniais nusikaltimais padarytos žalos kompensavimo įstatymo Nr. X-296 7 straipsnio pakeitimo įstatymas
