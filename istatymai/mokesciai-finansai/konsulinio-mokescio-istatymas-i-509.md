@@ -54,6 +54,10 @@ Straipsnio punkto pakeitimai:
 
 14) pinigų pasinaudojant Lietuvos Respublikos užsienio reikalų ministerijos ar konsulinių įstaigų sąskaitomis pervedimą, jei to reikia konsulinei pagalbai suteikti ir nukentėjusiam asmeniui dėl svarbių priežasčių negalima pervesti pinigų kitais būdais.
 
+15) laikino paso išdavimą.
+Papildyta straipsnio punktu:
+[Nr. XII-1522](../../pakeitimai/2014/XII-1522.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21284
+
 Straipsnio pakeitimas:
 [Nr. XI-468](../../pakeitimai/2009/XI-468.md), 2009-11-12, Žin., 2009, Nr. 141-6191 (2009-11-28)
 [Nr. XII-76](../../pakeitimai/2012/XII-76.md), 2012-12-20, Žin., 2012, Nr. 154-7924 (2012-12-29)
