@@ -239,9 +239,11 @@ Straipsnio pakeitimai:
 1) valstybės ir savivaldybių institucijose ir įstaigose – valstybės ir savivaldybių institucijų ir įstaigų vadovai;
 
 2) Lietuvos Respublikos Konstitucinio Teismo, Lietuvos Aukščiausiojo Teismo, Lietuvos apeliacinio teismo, Lietuvos vyriausiojo administracinio teismo ir kitų teismų – šių teismų pirmininkai;
-Redakcija nuo 2015-01-01:
+2 punkto redakcija nuo 2017-01-01:
 
 2) teismuose – atitinkamo teismo kancleris;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1496](../../pakeitimai/2014/XII-1191.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20797
 
 3) prokuratūros sistemos – generalinis prokuroras;
 
@@ -332,12 +334,16 @@ Straipsnio pakeitimai:
 4) valstybės ir savivaldybių institucijose ir įstaigose – tų institucijų ir įstaigų vadovai;
 
 5) Lietuvos Respublikos Konstituciniame Teisme, Lietuvos Aukščiausiajame Teisme, Lietuvos vyriausiajame administraciniame teisme – teismo kancleris, o teismo kanclerį – teismo pirmininkas;
-Redakcija nuo 2015-01-01:
+5 punkto redakcija nuo 2017-01-01:
 
 5) teismuose – atitinkamo teismo kancleris, o teismo kanclerį – teismo pirmininkas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1496](../../pakeitimai/2014/XII-1191.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20797
 
 6) kituose teismuose – teismo pirmininkas;
-Netenka galios nuo 2015-01-01.
+6 punktas netenka galios nuo 2017-01-01.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1496](../../pakeitimai/2014/XII-1191.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20797
 
 7) Lietuvos Respublikos muitinės sistemoje – Muitinės departamento prie Lietuvos Respublikos finansų ministerijos generalinis direktorius.
 
@@ -3296,3 +3302,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 43 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1391](../../pakeitimai/2014/XII-1191.md), 2014-12-09, paskelbta TAR 2014-12-22, i. k. 2014-20430
 Lietuvos Respublikos valstybės tarnybos įstatymo 3 priedo pakeitimo ir kai kurių su juo susijusių įstatymų pripažinimo netekusiais galios įstatymo Nr. XII-681 6 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1496](../../pakeitimai/2014/XII-1191.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20797
+Lietuvos Respublikos valstybės tarnybos įstatymo 8, 10 straipsnių pakeitimo ir papildymo įstatymo Nr. X-1689 3 straipsnio pakeitimo įstatymas
