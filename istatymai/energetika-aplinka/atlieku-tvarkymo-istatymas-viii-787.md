@@ -394,7 +394,9 @@ Straipsnio pakeitimai:
 
 6 straipsnis. Leidimai
 
-1. Įmonės, ketinančios atlikti atliekų apdorojimą, ir įmonės, atliekų susidarymo vietoje pavojingąsias atliekas laikančios ilgiau kaip šešis mėnesius, o nepavojingąsias – ilgiau kaip vienus metus, turi gauti leidimus.
+1. Įmonės, ketinančios atlikti atliekų apdorojimą, perdirbančios laivus, ir įmonės, atliekų susidarymo vietoje pavojingąsias atliekas laikančios ilgiau kaip šešis mėnesius, o nepavojingąsias – ilgiau kaip vienus metus, turi gauti leidimus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1214](../../pakeitimai/2014/XII-1214.md), 2014-10-09, paskelbta TAR 2014-10-20, i. k. 2014-14329
 
 2. Leidimai išduodami tik toms atliekas naudojančioms ar šalinančioms įmonėms, kurios turi atliekų naudojimo ar šalinimo veiklos nutraukimo planus, parengtus pagal šio Įstatymo 11 straipsnyje nustatytus reikalavimus.
 
@@ -662,14 +664,9 @@ Pavojingų atliekų tranzito, išvežimo iš Lietuvos Respublikos ir įvežimo �
 Papildyta straipsniu:
 [Nr. XII-1214](../../pakeitimai/2014/XII-1214.md), 2014-10-09, paskelbta TAR 2014-10-20, i. k. 2014-14329
 
-19 straipsnis. Avarijų prevencija, likvidavimas, tyrimas
-
-1. Įmonės, kurios steigia ar yra įsteigusios ir eksploatuoja valstybinės reikšmės atliekų tvarkymo objektus, ir įmonės, kuriose susidaro pavojingosios atliekos, ir pavojingąsias atliekas tvarkančios bei nepavojingąsias atliekas šalinančios įmonės privalo teisės aktų nustatyta tvarka parengti Lietuvos Respublikos civilinės saugos įstatyme numatytus ekstremaliųjų situacijų valdymo planus.
-
-2. Įvykus avarijai arba išsipylus pavojingosioms atliekoms ar jų pavojingiems komponentams, galintiems sukelti pavojų žmonių sveikatai ar aplinkai, avarija nedelsiant turi būti likviduojama pagal ekstremaliųjų situacijų valdymo planus ir nustatomos avarijos priežastys.
-
-Straipsnio pakeitimai:
-[Nr. XII-289](../../pakeitimai/2013/XII-289.md), 2013-05-09, Žin., 2013, Nr. 55-2729 (2013-05-28)
+19 straipsnis. Neteko galios nuo 2014-12-31
+Straipsnio naikinimas:
+[Nr. XII-1214](../../pakeitimai/2014/XII-1214.md), 2014-10-09, paskelbta TAR 2014-10-20, i. k. 2014-14329
 
 Penktasis skirsnis
 ATLIEKŲ TVARKYMO valstybinis reglamentavimas
