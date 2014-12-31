@@ -646,7 +646,9 @@ MAŽOSIOS BENDRIJOS REORGANIZAVIMAS, PERTVARKYMAS IR LIKVIDAVIMAS
 
 1. Mažoji bendrija gali būti likviduojama Civilinio kodekso nustatytais juridinių asmenų likvidavimo pagrindais.
 
-2. Sprendimą nutraukti mažosios bendrijos veiklą ir ją likviduoti gali priimti mažosios bendrijos narių susirinkimas kvalifikuota balsų dauguma, kuri nurodyta mažosios bendrijos nuostatuose. Teismo sprendimu mažoji bendrija likviduojama Civiliniame kodekse nustatytais atvejais.
+2. Sprendimą nutraukti mažosios bendrijos veiklą ir ją likviduoti gali priimti mažosios bendrijos narių susirinkimas kvalifikuota balsų dauguma, kuri nurodyta mažosios bendrijos nuostatuose. Teismo ar Juridinių asmenų registro tvarkytojo sprendimu mažoji bendrija likviduojama Civiliniame kodekse nustatytais atvejais. Kai sprendimą likviduoti mažąją bendriją priima Juridinių asmenų registro tvarkytojas, mažoji bendrija likviduojama taikant Civilinio kodekso nuostatas, reglamentuojančias juridinio asmens likvidavimą Juridinių asmenų registro tvarkytojo iniciatyva.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1075](../../pakeitimai/2014/XII-1075.md), 2014-07-17, paskelbta TAR 2014-07-23, i. k. 2014-10456
 
 3. Mažosios bendrijos narių susirinkimas negali priimti sprendimo likviduoti nemokią mažąją bendriją.
 
@@ -654,7 +656,9 @@ MAŽOSIOS BENDRIJOS REORGANIZAVIMAS, PERTVARKYMAS IR LIKVIDAVIMAS
 
 5. Nuo sprendimo likviduoti mažąją bendriją priėmimo dienos ji įgyja likviduojamos mažosios bendrijos statusą. Kai sprendimą likviduoti mažąją bendriją priima teismas, likviduojamos mažosios bendrijos statusas įgyjamas nuo sprendimo įsiteisėjimo dienos.
 
-6. Sprendimą likviduoti mažąją bendriją priėmęs narių susirinkimas, teismas arba Juridinių asmenų registro tvarkytojas, kai jo iniciatyva teismas priima sprendimą likviduoti mažąją bendriją, privalo paskirti likvidatorių. Jeigu skiriama keletas likvidatorių, sudaroma likvidacinė komisija. Šiuo atveju likvidatoriais gali būti skiriami tik mažosios bendrijos nariai ir vienas iš likvidatorių skiriamas likvidacinės komisijos pirmininku. Jeigu mažoji bendrija įsteigta ribotam laikui, likus ne mažiau kaip 3 mėnesiams iki nustatyto laikotarpio pabaigos, mažosios bendrijos narių susirinkimas privalo paskirti likvidatorių (likvidatorius) arba priimti sprendimą pratęsti veiklos laikotarpį ir pakeisti mažosios bendrijos nuostatus.
+6. Sprendimą likviduoti mažąją bendriją priėmęs narių susirinkimas arba teismas privalo paskirti likvidatorių. Jeigu skiriama keletas likvidatorių, sudaroma likvidacinė komisija. Šiuo atveju likvidatoriais gali būti skiriami tik mažosios bendrijos nariai ir vienas iš likvidatorių skiriamas likvidacinės komisijos pirmininku. Jeigu mažoji bendrija įsteigta ribotam laikui, likus ne mažiau kaip 3 mėnesiams iki nustatyto laikotarpio pabaigos, mažosios bendrijos narių susirinkimas privalo paskirti likvidatorių (likvidatorius) arba priimti sprendimą pratęsti veiklos laikotarpį ir pakeisti mažosios bendrijos nuostatus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1075](../../pakeitimai/2014/XII-1075.md), 2014-07-17, paskelbta TAR 2014-07-23, i. k. 2014-10456
 
 7. Likvidatorius (likvidacinė komisija) įgyja kompetenciją dėl sandorių sudarymo bei teises ir pareigas, nustatytas Civilinio kodekso 2.67 straipsnyje ir 2.82 straipsnio 3 dalyje, nuo jo paskyrimo (jos sudarymo), išskyrus Civilinio kodekso nustatytus atvejus. Nuo likvidatoriaus paskyrimo ar likvidacinės komisijos sudarymo mažosios bendrijos valdymo organas netenka įgaliojimų.
 
@@ -731,3 +735,8 @@ Lietuvos Respublikos mažųjų bendrijų įstatymo 21 straipsnio pakeitimo ir į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-904](../../pakeitimai/2014/XII-904.md), 2014-06-03, paskelbta TAR 2014-06-11, i. k. 2014-07407
 Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 6-1, 21 ir 31-1 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1075](../../pakeitimai/2014/XII-1075.md), 2014-07-17, paskelbta TAR 2014-07-23, i. k. 2014-10456
+Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 30 straipsnio pakeitimo įstatymas
