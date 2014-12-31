@@ -689,6 +689,43 @@ VERSLINĖ ŽVEJYBA JŪRŲ VANDENYSE
 
 3. Verslinės žvejybos Lietuvos Respublikos teritorinėje jūroje ir priekrantės verslinės žvejybos specialiuosius reikalavimus nustato Žemės ūkio ministerija.
 
+171 straipsnis. Bendrieji žvejybos galimybių Baltijos jūroje paskirstymo principai
+
+1. Skirstant individualias žvejybos galimybes ūkio subjektams, valdantiems Lietuvos Respublikos žvejybos laivą, jei nebus viršyta Žemės ūkio ministerijos nustatyta žvejybos pajėgumo riba atitinkamame geografiniame žvejybos rajone, apskaičiuojama, kokią Lietuvos Respublikai skirtų atitinkamos rūšies žuvų žvejybos galimybių dalį per bet kuriuos kiekvieno ūkio subjekto pasirinktus 3 kalendorinius metus iš 7 paskutinių kalendorinių metų vidutiniškai sudarė ūkio subjekto sugautų tos rūšies žuvų kiekis (toliau – istorinė dalis).
+
+2. Jei verslinė žvejyba buvo draudžiama tam tikrą laikotarpį, istorinė dalis apskaičiuojama pagal kiekvieno ūkio subjekto pasirinktus bet kuriuos 3 kalendorinius metus iš 7 paskutinių kalendorinių metų, kuriais buvo vykdoma verslinė žvejyba.
+
+3. Jei Lietuvos Respublikai apsikeitus atitinkamos rūšies žuvų žvejybos galimybėmis su kitomis Europos Sąjungos valstybėmis narėmis ar užsienio valstybėmis ūkio subjektas pasirinktais ataskaitiniais metais naudojo gautas kitos rūšies žuvų individualias žvejybos galimybes, skaičiuojant istorinę dalį, atsižvelgiama į sugautą kitos rūšies žuvų kiekį, perskaičiuojant jį proporcingai pagal vertę į tos rūšies žuvų, į kurių žvejybos galimybes yra suteikiama teisė, kiekį.
+
+4. Ūkio subjektui skiriamos individualios žvejybos galimybės yra lygios istorinei daliai, kuri gali būti sumažinta arba padidinta:
+
+1) istorinė dalis padidinama po 0,1 procento už kiekvieną parduotų Lietuvos Respublikos teritorijoje atitinkamos rūšies žvejybos produktų dalį procentais, skaičiuojamą nuo visų ūkio subjekto sugautų tos rūšies žvejybos produktų per ataskaitinius metus, nurodytus šio straipsnio 1 dalyje;
+
+2) atsižvelgiant į mažesnį ūkio subjekto verslinės žvejybos poveikį aplinkai, istorinė dalis padidinama 5 procentais už naudojamus selektyvius verslinės žvejybos įrankius ir tausojančius gamtines buveines žvejybos būdus, taip pat 5 procentais – už mažiau teršiančius aplinką ir sunaudojančius mažiau energijos žvejybos laivus;
+
+3) istorinė dalis sumažinama po 2 procentus už kiekvieną per ataskaitinius metus, nurodytus šio straipsnio 1 dalyje, padarytą sunkų pažeidimą ir po 0,5 procento už kiekvieną per ataskaitinius metus, nurodytus šio straipsnio 1 dalyje, padarytą verslinę žvejybą reglamentuojančių teisės aktų pažeidimą, kuris nebuvo pripažintas sunkiu.
+
+5. Jei apskaičiuotų ūkio subjektams skiriamų individualių žvejybos galimybių suma viršija paskirstomas pagal istorinę dalį Lietuvos Respublikos žvejybos galimybes, kiekvienam ūkio subjektui skiriamos individualios žvejybos galimybės proporcingai mažinamos.
+
+6. Vienas ūkio subjektas, įskaitant su juo susijusius ūkio subjektus, kaip jie apibrėžti šio įstatymo 142 straipsnio 12, 13, 14, 15, 16, 17, 18 ir 19 dalyse, negali turėti daugiau kaip  40 procentų kiekvienos žuvų rūšies Lietuvos Respublikai skirtų žvejybos galimybių.
+
+7. Priekrantės žvejybai individualios žvejybos galimybės ūkio subjektams neskirstomos, tačiau ūkio subjektų, valdančių Lietuvos Respublikos žvejybos laivą, jei nebus viršyta Žemės ūkio ministerijos nustatyta žvejybos pajėgumo riba priekrantės žvejybos zonoje, bendram naudojimui skiriama:
+
+1) 5 procentai Lietuvos Respublikai skirtų menkių žvejybos galimybių Baltijos jūroje;
+
+2) 7 procentai Lietuvos Respublikai skirtų strimelių žvejybos galimybių Baltijos jūroje;
+
+3) 0,1 procento Lietuvos Respublikai skirtų šprotų žvejybos galimybių Baltijos jūroje;
+
+4) 15 procentų Lietuvos Respublikai skirtų lašišų žvejybos galimybių Baltijos jūroje.
+
+8. Bendram naudojimui priekrantės žvejybai atėmus šio straipsnio 7 dalyje nustatytas žvejybos galimybes, likusi nepaskirstyta pagal istorinę dalį Lietuvos Respublikai skirtų kiekvienos rūšies žuvų žvejybos galimybių dalis, bet ne mažiau kaip 5 procentai, paskirstoma aukciono būdu Žemės ūkio ministerijos nustatyta tvarka ūkio subjektams, valdantiems Lietuvos Respublikos žvejybos laivą, jei nebus viršyta Žemės ūkio ministerijos nustatyta žvejybos pajėgumo riba atitinkamame geografiniame žvejybos rajone.
+
+9. Žemės ūkio ministras tvirtina selektyvių verslinės žvejybos įrankių sąrašą, tausojančių gamtines buveines žvejybos būdų ir mažiau teršiančių aplinką bei sunaudojančių mažiau energijos žvejybos laivų nustatymo kriterijus.
+
+Papildyta straipsniu:
+[Nr. XII-1523](../../pakeitimai/2014/XII-1523.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21157
+
 18 straipsnis. Verslinės žvejybos jūrų vandenyse leidimų išdavimas, jų galiojimo sustabdymas, galiojimo sustabdymo panaikinimas ir leidimų galiojimo panaikinimas
 
 1. Verslinės žvejybos jūrų vandenyse leidimai išduodami ne ilgesniam kaip vienų kalendorinių metų laikotarpiui. Tuo atveju, kai dėl verslinės žvejybos jūrų vandenyse leidimo išdavimo kreipiamasi prasidėjus kalendoriniams metams, toks leidimas išduodamas ne ilgesniam kaip iki einamųjų kalendorinių metų pabaigos laikotarpiui.
@@ -953,7 +990,13 @@ Siekdamos palaikyti žuvų išteklių naudotojų pajamų lygį ir stabilią žve
 
 5) savanoriškos asmenų įmokos;
 
-6) kitos teisėtai gautos lėšos.
+6) lėšos už aukciono būdu paskirstytas individualias žvejybos galimybes;
+Papildyta straipsnio punktu:
+[Nr. XII-1523](../../pakeitimai/2014/XII-1523.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21157
+
+7) kitos teisėtai gautos lėšos.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1523](../../pakeitimai/2014/XII-1523.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21157
 
 5. Šio straipsnio 4 dalyje numatytos tikslinės paskirties pajamų lėšos naudojamos:
 
@@ -1562,3 +1605,8 @@ Lietuvos Respublikos žuvininkystės įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-781](../../pakeitimai/2014/XII-781.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03218
 Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 2, 5, 6, 15, 16 straipsnių pakeitimo ir Įstatymo papildymo 14-1, 14-2, 14-3, 14-4 straipsniais įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1523](../../pakeitimai/2014/XII-1523.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21157
+Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 papildymo 17-1 straipsniu ir 31 straipsnio pakeitimo įstatymas
