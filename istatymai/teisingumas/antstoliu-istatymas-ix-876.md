@@ -34,7 +34,6 @@ ANTSTOLIO ĮGALIOJIMŲ ĮGIJIMAS, SUSTABDYMAS, PASIBAIGIMAS
 4 straipsnis. Reikalavimai asmenims, pretenduojantiems tapti antstoliais
 
 1. Antstoliu gali būti skiriamas nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį teisinį universitetinį išsilavinimą (vienpakopį ar bakalauro), ne mažiau kaip dvejus metus buvęs antstolio padėjėju ir laimėjęs viešą konkursą arba ne mažiau kaip penkerius metus dirbęs teisinį darbą ar antstoliu ir laimėjęs viešą konkursą. Socialinių mokslų teisės krypties daktaras, habilituotas daktaras arba ne mažiau kaip penkerius metus antstoliu buvęs asmuo, jei nuo jo atleidimo iš antstolių praėjo ne daugiau kaip treji metai, laimėjęs viešą konkursą, gali būti skiriamas antstoliu be egzaminų.
-TAR pastaba. 1 dalies nuostatos netaikomos asmenims, pateikusiems prašymus įrašyti juos į antstolių padėjėjų sąrašą ar tapusiems antstolio padėjėjais iki įstatymo Nr. X-1837 įsigaliojimo (2009-04-01).
 Straipsnio dalies pakeitimai:
 [Nr. X-1837](../../pakeitimai/2008/X-1837.md), 2008-11-14, Žin., 2008, Nr. 138-5444 (2008-12-02), i. k. 1081010ISTA00X-1837
 
@@ -55,7 +54,6 @@ Straipsnio punkto pakeitimai:
 4) jo elgesys ar veikla nėra suderinama su Antstolių profesinės etikos kodekso reikalavimais;
 
 5) buvo atleistas iš teisėjo, prokuroro, advokato, advokato padėjėjo, notaro, kandidato į notarus (asesoriaus), notaro atstovo, teismo antstolio, antstolio, antstolio atstovo, antstolio padėjėjo pareigų arba iš valstybės tarnybos už profesinės ar tarnybinės veiklos pažeidimus ir nuo atleidimo nepraėjo penkeri metai.
-TAR pastaba.  5  punkto  nuostatos  taikomos  tik asmenims, atleistiems  po įstatymo Nr. X-1837 įsigaliojimo  (2009-04-01).
 Straipsnio punkto pakeitimai:
 [Nr. X-1837](../../pakeitimai/2008/X-1837.md), 2008-11-14, Žin., 2008, Nr. 138-5444 (2008-12-02), i. k. 1081010ISTA00X-1837
 
@@ -268,13 +266,16 @@ KITA ANTSTOLIO ATSAKOMYBĖ
 
 17 straipsnis. Antstolių civilinės atsakomybės draudimas
 
-1. Antstolio profesinė civilinė atsakomybė už fiziniams ar juridiniams asmenims padarytą žalą atliekant antstolio funkcijas, viršijančią 1000 litų, draudžiama privalomuoju draudimu.
+1. Antstolio profesinė civilinė atsakomybė už fiziniams ar juridiniams asmenims padarytą žalą atliekant antstolio funkcijas, viršijančią 290 eurų, draudžiama privalomuoju draudimu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1245](../../pakeitimai/2014/XII-1245.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14873
 
 2. Antstolio profesinės civilinės atsakomybės privalomojo draudimo objektas yra antstolio civilinė atsakomybė už žalą, padarytą atliekant antstolio funkcijas neteisėtais antstolio, jo atstovo, padėjėjo ar antstolio darbuotojo veiksmais.
 
-3. Antstoliai profesinės civilinės atsakomybės privalomuoju draudimu draudžiami sudarant bendrą visų antstolių profesinės civilinės atsakomybės draudimo sutartį. Antstolių profesinės civilinės atsakomybės privalomojo draudimo draudėjas yra Lietuvos antstolių rūmai. Kiekvienas antstolis Lietuvos antstolių rūmams privalo mokėti draudimo įmoką. Ji neįskaitoma į šio Įstatymo 45 straipsnio 5 dalyje nurodytą įmoką. Antstolio profesinės civilinės atsakomybės privalomojo draudimo minimali suma yra 200 000 litų vienam draudžiamajam įvykiui.
+3. Antstoliai profesinės civilinės atsakomybės privalomuoju draudimu draudžiami sudarant bendrą visų antstolių profesinės civilinės atsakomybės draudimo sutartį. Antstolių profesinės civilinės atsakomybės privalomojo draudimo draudėjas yra Lietuvos antstolių rūmai. Kiekvienas antstolis Lietuvos antstolių rūmams privalo mokėti draudimo įmoką. Ji neįskaitoma į šio Įstatymo 45 straipsnio 5 dalyje nurodytą įmoką. Antstolio profesinės civilinės atsakomybės privalomojo draudimo minimali suma yra 58 000 eurų vienam draudžiamajam įvykiui.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1690](../../pakeitimai/2011/XI-1690.md), 2011-11-17, Žin., 2011, Nr. 146-6836 (2011-12-01), i. k. 1111010ISTA0XI-1690
+[Nr. XII-1245](../../pakeitimai/2014/XII-1245.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14873
 
 4. Antstolis gali pats papildomai draustis antstolių profesinės civilinės atsakomybės privalomuoju draudimu už fiziniams ar juridiniams asmenims padarytą žalą atliekant antstolio funkcijas.
 
@@ -806,3 +807,8 @@ Lietuvos Respublikos antstolių įstatymo 8 ir 47 straipsnių pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-806](../../pakeitimai/2014/XII-806.md), 2014-03-27, paskelbta TAR 2014-04-11, i. k. 2014-04325
 Lietuvos Respublikos antstolių įstatymo Nr. IX-876 21 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1245](../../pakeitimai/2014/XII-1245.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14873
+Lietuvos Respublikos antstolių įstatymo Nr. IX-876 17 straipsnio pakeitimo įstatymas
