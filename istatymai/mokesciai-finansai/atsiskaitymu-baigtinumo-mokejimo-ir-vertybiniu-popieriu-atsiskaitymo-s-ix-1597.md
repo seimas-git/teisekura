@@ -219,9 +219,17 @@ TAR pastaba 8 straipsnio 3 dalies 4 punktas įsigalioja 2011 m. gruodžio 31 d.
 
 1. Jeigu sistemos dalyvis, sąveikaujančios sistemos dalyvis, sąveikaujančios sistemos operatorius, kuris nėra sistemos dalyvis, arba Lietuvos banko, kitų valstybių narių centrinių bankų ir Europos centrinio banko sandorio šalis, arba trečioji šalis, kuri pateikė įkaitą, laiku neįvykdo įkaitu užtikrintos prievolės, kitas sistemos dalyvis, sąveikaujančios sistemos dalyvis, sąveikaujančios sistemos operatorius, kuris nėra sistemos dalyvis, arba minėti bankai turi teisę perimti įkaitą ir jį realizuoti teisės aktų nustatyta tvarka. Ši teisė taikoma neatsižvelgiant į sistemos dalyvio, sąveikaujančios sistemos dalyvio, sąveikaujančios sistemos operatoriaus, kuris nėra sistemos dalyvis, arba Lietuvos banko, kitų valstybių narių centrinių bankų ir Europos centrinio banko sandorio šalies, arba trečiosios šalies, kuri pateikė įkaitą, operacijų sustabdymą ir (ar) pradėtą bankroto procesą. Patenkinus įkaitu apsaugotus reikalavimus, likusi suma išmokama įkaito davėjui.
 
-2. Jeigu sistemos dalyviams, sistemos operatoriams arba Lietuvos bankui, kitų valstybių narių centriniams bankams arba Europos centriniam bankui kaip įkaitas pateikiami vertybiniai popieriai (įskaitant teises į vertybinius popierius) ir šių asmenų arba asmenų, veikiančių jų vardu, teisės į šiuos vertybinius popierius įstatymų nustatyta tvarka yra įregistruotos registre, atitinkamoje sąskaitoje arba centralizuotoje saugojimo sistemoje, esančioje kitoje, negu Lietuvos Respublika, valstybėje narėje, tai šių asmenų, kaip įkaito turėtojų, teises į šiuos vertybinius popierius nustato tos valstybės narės teisė.
+2. Jeigu vienas sistemos operatorius kitam sistemos operatoriui pateikia įkaitą, susijusį su sąveikaujančia sistema, įkaitą pateikiančio sistemos operatoriaus teisėms į tą įkaitą neturi įtakos dėl įkaitą gavusio sistemos operatoriaus pradėtas bankroto procesas.
+Papildyta straipsnio dalimi:
+[Nr. XII-1479](../../pakeitimai/2014/XII-1479.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21140
 
-3. Jeigu sistemos dalyviams, sistemos operatoriams arba Lietuvos bankui, kitų valstybių narių centriniams bankams arba Europos centriniam bankui kaip įkaitas pateikiami vertybiniai popieriai (įskaitant teises į vertybinius popierius) ir šių asmenų arba asmenų, veikiančių jų vardu, teisės į šiuos vertybinius popierius įstatymų nustatyta tvarka yra įregistruotos registre, atitinkamoje sąskaitoje arba centralizuotoje saugojimo sistemoje, esančioje Lietuvos Respublikoje, tai šių asmenų, kaip įkaito turėtojų, teises į šiuos vertybinius popierius nustato Lietuvos Respublikos teisė.
+3. Jeigu sistemos dalyviams, sistemos operatoriams arba Lietuvos bankui, kitų valstybių narių centriniams bankams arba Europos centriniam bankui kaip įkaitas pateikiami vertybiniai popieriai (įskaitant teises į vertybinius popierius) ir šių asmenų arba asmenų, veikiančių jų vardu, teisės į šiuos vertybinius popierius įstatymų nustatyta tvarka yra įregistruotos registre, atitinkamoje sąskaitoje arba centralizuotoje saugojimo sistemoje, esančioje kitoje, negu Lietuvos Respublika, valstybėje narėje, tai šių asmenų, kaip įkaito turėtojų, teises į šiuos vertybinius popierius nustato tos valstybės narės teisė.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1479](../../pakeitimai/2014/XII-1479.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21140
+
+4. Jeigu sistemos dalyviams, sistemos operatoriams arba Lietuvos bankui, kitų valstybių narių centriniams bankams arba Europos centriniam bankui kaip įkaitas pateikiami vertybiniai popieriai (įskaitant teises į vertybinius popierius) ir šių asmenų arba asmenų, veikiančių jų vardu, teisės į šiuos vertybinius popierius įstatymų nustatyta tvarka yra įregistruotos registre, atitinkamoje sąskaitoje arba centralizuotoje saugojimo sistemoje, esančioje Lietuvos Respublikoje, tai šių asmenų, kaip įkaito turėtojų, teises į šiuos vertybinius popierius nustato Lietuvos Respublikos teisė.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1479](../../pakeitimai/2014/XII-1479.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21140
 
 KETVIRTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -243,12 +251,15 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
 
 Lietuvos Respublikos
-atsiskaitymų baigtinumo mokėjimo ir  vertybinių popierių atsiskaitymo  sistemose įstatymo
+atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymo
 priedas
 
-ĮGYVENDINAMAS EUROPOS SĄJUNGOS TEISĖS AKTAS
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1998 m. gegužės 19 d. Europos Parlamento ir Tarybos direktyva 98/26/EB dėl atsiskaitymų baigtinumo mokėjimų ir vertybinių popierių atsiskaitymų sistemose (OL 2004 m. specialusis leidimas, 6 skyrius, 3 tomas, p. 107) su paskutiniais pakeitimais, padarytais 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva 2010/78/ES (OL 2010 L 331, p. 120).
+1. 1998 m. gegužės 19 d. Europos Parlamento ir Tarybos direktyva 98/26/EB dėl atsiskaitymų baigtinumo mokėjimų ir vertybinių popierių atsiskaitymų sistemose (OL 2004 m. specialusis leidimas, 6 skyrius, 3 tomas, p. 107) su paskutiniais pakeitimais, padarytais 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (OL 2012 L 201, p. 1).
+
+Priedo pakeitimai:
+[Nr. XII-1479](../../pakeitimai/2014/XII-1479.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21140
 
 Pakeitimai:
 
@@ -271,3 +282,8 @@ Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1428](../../pakeitimai/2011/XI-1428.md), 2011-06-07, Žin., 2011, Nr. 74-3539 (2011-06-18), i. k. 1111010ISTA0XI-1428
 Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1479](../../pakeitimai/2014/XII-1479.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21140
+Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymo Nr. IX-1597 9 straipsnio ir priedo pakeitimo įstatymas
