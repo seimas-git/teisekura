@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2014-04-29, i. k. 2014-04875
+
 LIETUVOS RESPUBLIKOS
 EURO ĮVEDIMO LIETUVOS RESPUBLIKOJE
 ĮSTATYMAS
@@ -261,9 +263,13 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 1. Asmenys, pažeidę šio įstatymo 5, 7, 10, 13, 14, 17, 18, 19, 26 ir 27 straipsniuose nustatytus reikalavimus, traukiami administracinėn atsakomybėn šio įstatymo nustatyta tvarka.
 
-2. Už šio įstatymo pažeidimą fiziniams asmenims skiriamas įspėjimas, juridinių asmenų vadovams ar jų įgaliotiems asmenims – įspėjimas arba bauda iki vieno tūkstančio litų.
+2. Už šio įstatymo pažeidimą fiziniams asmenims skiriamas įspėjimas, juridinių asmenų vadovams ar jų įgaliotiems asmenims – įspėjimas arba bauda iki dviejų šimtų aštuoniasdešimt devynių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1424](../../pakeitimai/2014/XII-1424.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20441
 
-3. Už pakartotinį šio įstatymo pažeidimą fiziniams asmenims skiriama bauda iki penkių tūkstančių litų, juridinių asmenų vadovams ar jų įgaliotiems asmenims – bauda nuo vieno tūkstančio iki dešimties tūkstančių litų.
+3. Už pakartotinį šio įstatymo pažeidimą fiziniams asmenims skiriama bauda iki vieno tūkstančio keturių šimtų keturiasdešimt aštuonių eurų, juridinių asmenų vadovams ar jų įgaliotiems asmenims – bauda nuo dviejų šimtų aštuoniasdešimt devynių eurų iki dviejų tūkstančių aštuonių šimtų devyniasdešimt šešių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1424](../../pakeitimai/2014/XII-1424.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20441
 
 4. Šiame įstatyme nustatytų reikalavimų laikymosi priežiūrą pagal kompetenciją atlieka Valstybinė ne maisto produktų inspekcija prie Ūkio ministerijos, Informacinės visuomenės plėtros komitetas prie Susisiekimo ministerijos, Narkotikų, tabako ir alkoholio kontrolės departamentas, Valstybinė augalininkystės tarnyba prie Žemės ūkio ministerijos, Valstybinė maisto ir veterinarijos tarnyba, Visuomenės sveikatos priežiūros centrai apskrityse, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Lietuvos Respublikos ryšių reguliavimo tarnyba, Lietuvos bankas, Valstybinė energetikos inspekcija prie Energetikos ministerijos, Valstybinė kainų ir energetikos kontrolės komisija, Valstybinis turizmo departamentas prie Ūkio ministerijos, savivaldybių vykdomųjų institucijų įgalioti pareigūnai, Lietuvos Respublikos konkurencijos taryba, Valstybinė vartotojų teisių apsaugos tarnyba, transporto kontrolę atliekantys subjektai, Valstybinė vaistų kontrolės tarnyba.
 
@@ -325,3 +331,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                             Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1424](../../pakeitimai/2014/XII-1424.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20441
+Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatymo Nr. XII-828 29 straipsnio pakeitimo įstatymas
