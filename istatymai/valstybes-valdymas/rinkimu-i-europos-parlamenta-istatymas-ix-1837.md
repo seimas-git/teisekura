@@ -72,7 +72,9 @@ Kiekvienas rinkėjas turi po vieną balsą balsuoti už kandidatų sąrašą ar 
 
 1. Prasidėjus rinkimų į Europos Parlamentą politinei kampanijai, tai yra nuo rinkimų į Europos Parlamentą datos paskelbimo iki šio įstatymo nustatyto rinkimų agitacijos kampanijos laikotarpio pabaigos, taip pat rinkimų dieną draudžiama tiesiogiai ar netiesiogiai pirkti rinkėjų balsus, dovanomis ar kitokiu atlyginimu skatinti rinkėjus ar rinkimų teisę turinčius asmenis dalyvauti arba nedalyvauti rinkimuose ir (arba) balsuoti už arba prieš vieną ar kitą asmenį, kurį numatoma kelti kandidatu, kandidatą arba kandidatų sąrašą, taip pat žadėti už balsavimą atsilyginti rinkėjams po rinkimų turint tikslą paveikti rinkėjų valią dėl konkrečių politinių partijų, rinkimų komitetų, kandidatų sąrašų, kandidatų arba asmenų, kurie numatomi kelti kandidatais, ir taip trukdyti piliečiams įgyvendinti rinkimų teisę.
 
-2. Rinkėjų papirkimu nelaikomas spausdintos medžiagos (politinės partijos, rinkimų komiteto, kandidatų sąrašo, kandidato arba asmens, kurį numatoma kelti kandidatu, programos, biografijos ar kitokių informacinio turinio lankstinukų, kalendorių, atvirukų, lipdukų), taip pat mažareikšmių daiktų (kurių kaina yra iki 5 litų), pažymėtų politinės partijos, rinkimų komiteto, kandidatų sąrašo, kandidato ar asmens, kurį numatoma kelti kandidatu, simbolika ir deklaruotų Vyriausiojoje rinkimų komisijoje jos nustatyta tvarka, skirtų politinei partijai, rinkimų komitetui, kandidatų sąrašui, kandidatui ar asmeniui, kurį numatoma kelti kandidatu, propaguoti, gaminimas arba neatlygintinas platinimas.
+2. Rinkėjų papirkimu nelaikomas spausdintos medžiagos (politinės partijos, rinkimų komiteto, kandidatų sąrašo, kandidato arba asmens, kurį numatoma kelti kandidatu, programos, biografijos ar kitokių informacinio turinio lankstinukų, kalendorių, atvirukų, lipdukų), taip pat mažareikšmių daiktų (kurių kaina yra iki 1,45 euro), pažymėtų politinės partijos, rinkimų komiteto, kandidatų sąrašo, kandidato ar asmens, kurį numatoma kelti kandidatu, simbolika ir deklaruotų Vyriausiojoje rinkimų komisijoje jos nustatyta tvarka, skirtų politinei partijai, rinkimų komitetui, kandidatų sąrašui, kandidatui ar asmeniui, kurį numatoma kelti kandidatu, propaguoti, gaminimas arba neatlygintinas platinimas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1254](../../pakeitimai/2014/XII-1254.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14864
 
 3. Rinkėjų ir rinkimų teisę turinčių asmenų papirkimo faktus tiria savivaldybių rinkimų komisijos Vyriausiosios rinkimų komisijos nustatyta tvarka, vertina Vyriausioji rinkimų komisija. Apie nustatytą papirkimo faktą Vyriausioji rinkimų komisija paskelbia savo interneto svetainėje kartu su kandidato, pažeidusio šį įstatymo straipsnį, pasižadėjimu laikytis draudimo papirkti rinkėjus ar rinkimų teisę turinčius asmenis. Pripažinus papirkimo faktus šiurkščiu šio įstatymo pažeidimu, atsiranda šiame ir kituose įstatymuose nurodytos pasekmės.
 
@@ -496,9 +498,6 @@ KANDIDATŲ KĖLIMAS
 
 37 straipsnis. Kandidatų kėlimas
 
-1. Kandidatus gali kelti partija, pagal Lietuvos Respublikos politinių partijų įstatymą (toliau – Politinių partijų įstatymas) įregistruota ne vėliau kaip likus 185 dienoms iki rinkimų ir atitinkanti Politinių partijų įstatymo reikalavimus dėl partijos narių skaičiaus.
-Redakcija nuo 2015-01-01:
-
 1. Kandidatus gali kelti partija, pagal Lietuvos Respublikos politinių partijų įstatymą (toliau – Politinių partijų įstatymas) įregistruota ne vėliau kaip likus 185 dienoms iki rinkimų, atitinkanti Politinių partijų įstatymo reikalavimus dėl partijos narių skaičiaus ir neturinti partijos, kuriai inicijuojamas likvidavimas, ar likviduojamos partijos teisinio statuso.
 
 2. Kandidatus gali kelti rinkimų komitetas, atitinkantis šio įstatymo 38 straipsnio 1 dalyje numatytą rinkimų komiteto narių skaičių.
@@ -603,9 +602,6 @@ Straipsnio dalies pakeitimai:
 6. Pareiškiniai dokumentai gali būti pateikiami elektroniniu būdu. Rinkėjai taip pat gali Vyriausiosios rinkimų komisijos nustatyta tvarka elektroniniu būdu savo parašais paremti partijos, rinkimų komiteto iškeltą sąrašą.
 
 40 straipsnis. Kandidatų registravimas
-
-1. Prasidėjus pareiškinių dokumentų pateikimo terminui, Lietuvos Respublikos teisingumo ministerija (toliau – Teisingumo ministerija) per vieną dieną Vyriausiosios rinkimų komisijos reikalavimu oficialiai patvirtina, kokios partijos yra įregistruotos, kokių partijų veikla yra sustabdyta ar nutraukta.
-Redakcija nuo 2015-01-01:
 
 1. Prasidėjus pareiškinių dokumentų pateikimo terminui, Lietuvos Respublikos teisingumo ministerija (toliau – Teisingumo ministerija) per vieną dieną Vyriausiosios rinkimų komisijos reikalavimu oficialiai patvirtina, kokios partijos yra įregistruotos, kokių partijų narių skaičius atitinka Politinių partijų įstatymo reikalavimus ir kurios iš jų turi partijos, kuriai inicijuojamas likvidavimas, ar likviduojamos partijos teisinį statusą.
 
@@ -1414,3 +1410,8 @@ Dėl Lietuvos Respublikos rinkimų į Europos Parlamentą įstatymo (2013 m. lap
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1415](../../pakeitimai/2014/XII-1415.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20559
 Lietuvos Respublikos rinkimų į Europos Parlamentą įstatymo Nr. IX-1837 3, 14, 39, 40, 94 straipsnių, priedo pakeitimo ir Įstatymo papildymo 97-1 straipsniu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1254](../../pakeitimai/2014/XII-1254.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14864
+Lietuvos Respublikos rinkimų į Europos Parlamentą įstatymo Nr. IX-1837 5 straipsnio pakeitimo įstatymas
