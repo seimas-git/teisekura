@@ -1,4 +1,4 @@
-LIETUVOS RESPUBLIKOS MARIJAMPOLĖS LAISVOSIOS EKONOMINĖS ZONOS ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2011, Nr. 164-7801, i. k. 1111010ISTA0XI-1907
 
 LIETUVOS RESPUBLIKOS  MARIJAMPOLĖS LAISVOSIOS EKONOMINĖS ZONOS  ĮSTATYMAS
 
@@ -25,7 +25,9 @@ Zonoje plėtojama prekybos, gamybos ir paslaugų teikimo veikla, išskyrus Lietu
 
 1. Zonos teritorija užima 77,73 ha.
 
-2. Zonos teritorija ne aukciono būdu Lietuvos Respublikos civilinio kodekso (toliau – Civilinis kodeksas), Lietuvos Respublikos žemės įstatymo ir šio įstatymo nustatytomis sąlygomis ir tvarka išnuomojama zonos valdymo bendrovei.
+2. Zonos teritorijoje esantys žemės sklypai išnuomojami Lietuvos Respublikos civilinio kodekso (toliau – Civilinis kodeksas), Lietuvos Respublikos žemės įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo ir šio įstatymo nustatytomis sąlygomis ir tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-943](../../pakeitimai/2014/XII-943.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07828
 
 5 straipsnis. Zonos teritorijos ribos
 
@@ -168,3 +170,10 @@ Vyriausybė ar jos įgaliota institucija iki šio įstatymo įsigaliojimo priima
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-943](../../pakeitimai/2014/XII-943.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07828
+Lietuvos Respublikos Marijampolės laisvosios ekonominės zonos įstatymo Nr. XI-1907 4 straipsnio pakeitimo įstatymas
