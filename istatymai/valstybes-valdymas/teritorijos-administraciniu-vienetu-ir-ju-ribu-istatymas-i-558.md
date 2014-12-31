@@ -42,7 +42,9 @@ Straipsnio dalies pakeitimai:
 
 Apskritis sudaroma iš savivaldybių teritorijų, pasižyminčių socialinių, ekonominių ir etnokultūrinių interesų bendrumu.
 
-3 straipsnis. Lietuvos Respublikos seniūnijų aptarnaujamų teritorijų ir gyvenamųjų vietovių samprata
+3 straipsnis. Lietuvos Respublikos seniūnijų aptarnaujamų teritorijų ir gyvenamųjų vietovių bei sodininkų bendrijų teritorijų samprata
+Pakeistas straipsnio pavadinimas:
+[Nr. XII-1426](../../pakeitimai/2014/XII-1426.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20561
 
 Seniūnijos aptarnaujama teritorija yra savivaldybės teritorijos dalis, susidedanti iš gyvenamųjų vietovių ar dalies miesto teritorijos. Seniūnija turi savo aptarnaujamos teritorijos ribas ir pavadinimą.
 
@@ -63,6 +65,10 @@ Kurorto statusą turi Birštonas, Druskininkai, Neringa, Palanga.
 Gyvenamosios vietovės, kuriose yra gamtinių išteklių, galinčių turėti gydomųjų savybių, ir speciali infrastruktūra naudoti šiuos išteklius sveikatinimo, turizmo ir poilsio reikmėms, gali turėti kurortinės teritorijos statusą. Kurortinės teritorijos statusas suteikiamas vienai ar kelioms gyvenamosioms vietovėms arba jų dalims.
 
 Reikalavimus kurorto ir kurortinės teritorijos statusui suteikti nustato Lietuvos Respublikos Vyriausybė.
+
+Sodininkų bendrijos teritorija yra gyvenamosios vietovės teritorijos dalis, turinti savo ribas ir pavadinimą.
+Papildyta straipsnio dalimi:
+[Nr. XII-1426](../../pakeitimai/2014/XII-1426.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20561
 
 Straipsnio pakeitimai:
 [Nr. IX-2423](../../pakeitimai/2004/IX-2423.md), 2004-08-23, Žin., 2004, Nr. 135-4893 (2004-09-04), i. k. 1041010ISTA0IX-2423
@@ -178,6 +184,13 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsniu:
 [Nr. IX-2423](../../pakeitimai/2004/IX-2423.md), 2004-08-23, Žin., 2004, Nr. 135-4893 (2004-09-04), i. k. 1041010ISTA0IX-2423
 
+72 straipsnis. Sodininkų bendrijų teritorijų ribų kadastro duomenų nustatymas ir keitimas
+
+Sodininkų bendrijų teritorijų ribų kadastro duomenys nustatomi ir keičiami Lietuvos Respublikos Vyriausybės nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XII-1426](../../pakeitimai/2014/XII-1426.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20561
+
 IV SKYRIUS
 PAVADINIMŲ SUTEIKIMAS LIETUVOS RESPUBLIKOS
 TERITORIJOS ADMINISTRACINIAMS VIENETAMS IR GYVENAMOSIOMS
@@ -197,6 +210,8 @@ Gatvėms, pastatams, statiniams ir kitiems savivaldybių teritorijose esantiems 
 
 Valstybės nuosavybės objektams pavadinimus suteikia ir juos keičia Lietuvos Respublikos Vyriausybė.
 
+Pavadinimus pastatams, statiniams ir kitiems objektams, kurie privačios nuosavybės teise priklauso fiziniams ir privatiesiems juridiniams asmenims, suteikia ir juos keičia patys asmenys Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+
 Gyvenamųjų vietovių gatvėms ar gyvenamosioms vietovėms priskirtų pastatų ir šių pastatų butų ar patalpų numerius suteikia ir keičia savivaldybės vykdomoji institucija arba jos pavedimu seniūnai. Numerių suteikimo, keitimo ir apskaitos tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 
 Gatvių, pastatų, statinių ir kitų objektų pavadinimai įtraukiami į apskaitą Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
@@ -205,8 +220,11 @@ Gyvenamosioms vietovėms kurorto statusą suteikia ir panaikina Lietuvos Respubl
 
 Gyvenamosioms vietovėms arba jų dalims kurortinės teritorijos statusą suteikia ir panaikina Lietuvos Respublikos Vyriausybė savivaldybės tarybos siūlymu.
 
+Sodininkų bendrijos teritorijos pavadinimas atitinka toje teritorijoje veikiančio juridinio asmens – sodininkų bendrijos pavadinimą.
+
 Straipsnio pakeitimai:
 [Nr. XI-709](../../pakeitimai/2010/XI-709.md), 2010-03-30, Žin., 2010, Nr. 41-1934 (2010-04-10), i. k. 1101010ISTA00XI-709
+[Nr. XII-1426](../../pakeitimai/2014/XII-1426.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20561
 
 10 straipsnis. Gyvenamųjų vietovių nustatymas ir panaikinimas, jų teritorijų ribų nustatymas ir keitimas
 
@@ -234,6 +252,13 @@ Lietuvos Respublikos seniūnijos ir gyvenamosios vietovės registruojamos, o jų
 
 Straipsnio pakeitimai:
 [Nr. IX-2423](../../pakeitimai/2004/IX-2423.md), 2004-08-23, Žin., 2004, Nr. 135-4893 (2004-09-04), i. k. 1041010ISTA0IX-2423
+
+121 straipsnis. Sodininkų bendrijų ir jų teritorijų ribų registravimas
+
+Sodininkų bendrijos registruojamos Juridinių asmenų registre, o sodininkų bendrijų teritorijų ribos bei jų pakeitimai įrašomi į Nekilnojamojo turto kadastrą šio kadastro nuostatuose nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XII-1426](../../pakeitimai/2014/XII-1426.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20561
 
 13 straipsnis. Pasiūlymų ir dokumentų administraciniams vienetams ir gyvenamųjų vietovių teritorijoms nustatyti bei riboms keisti nagrinėjimas
 
@@ -341,3 +366,8 @@ Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-709](../../pakeitimai/2010/XI-709.md), 2010-03-30, Žin., 2010, Nr. 41-1934 (2010-04-10), i. k. 1101010ISTA00XI-709
 Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatymo 1, 2, 3, 7-1, 9, 13 straipsnių pakeitimo ir papildymo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1426](../../pakeitimai/2014/XII-1426.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20561
+Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatymo Nr. I-558 3, 9 straipsnių pakeitimo ir Įstatymo papildymo 7-2, 12-1 straipsniais įstatymas
