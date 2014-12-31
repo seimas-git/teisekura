@@ -50,7 +50,7 @@ I SKYRIUS
 
 3 straipsnis. Įsakomojo vekselio rekvizitai
 
-Įsakomajame vekselyje (toliau – vekselyje) turi būti:
+1. Įsakomajame vekselyje (toliau – vekselis) turi būti:
 
 1) žodžiai „įsakomasis vekselis“ tekste ta kalba, kuria vekselis išrašytas;
 
@@ -67,6 +67,11 @@ I SKYRIUS
 7) vekselio išrašymo vieta ir data;
 
 8) išrašančio vekselį asmens (vekselio davėjo) parašas.
+
+2. Įsakomasis vekselis, kurio suma didesnė kaip trys tūkstančiai eurų, turi būti notarinės formos, jeigu vekselio davėjas yra fizinis asmuo arba ūkio subjektas, tvarkantis apskaitą pagal supaprastintos apskaitos taisykles.
+
+Straipsnio pakeitimai:
+[Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
 
 4 straipsnis. Vekselio, kuriame nurodyti ne visi rekvizitai, galiojimas
 
@@ -143,7 +148,9 @@ VEKSELIO PERDAVIMAS
 
 15 straipsnis. Indosamento įrašymas
 
-1. Indosamentas turi būti įrašytas vekselyje arba jo pratąsoje. Indosantas privalo jį pasirašyti.
+1. Indosamentas turi būti įrašytas vekselyje arba jo pratąsoje. Indosantas privalo jį pasirašyti. Vekselyje, kurio suma didesnė kaip trys tūkstančiai eurų ir kurio davėjas yra fizinis asmuo, indosanto fizinio asmens arba juridinio asmens atstovo parašo tikrumas turi būti patvirtintas notaro.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
 
 2. Indosamente gali būti neįrašytas asmuo, kuriam vekselis perduodamas, arba gali būti tik indosanto parašas (neužpildytas indosamentas). Šiuo atveju indosamentas, kad galiotų, įrašomas antrojoje vekselio pusėje arba pratąsoje.
 
@@ -228,7 +235,9 @@ Vekselį, iki sueis mokėjimo terminas, jo turėtojas gali pateikti mokėtojui �
 
 27 straipsnis. Vekselio akcepto įforminimas
 
-1. Vekselio akceptas įrašomas vekselyje. Jis išreiškiamas žodžiu „akceptuotas“ arba kitu atitinkamu žodžiu ir pasirašomas mokėtojo. Vien mokėtojo parašas vekselio pirmojoje pusėje taip pat laikomas akceptu.
+1. Vekselio akceptas įrašomas vekselyje. Jis išreiškiamas žodžiu „akceptuotas“ arba kitu atitinkamu žodžiu ir pasirašomas mokėtojo. Vien mokėtojo parašas vekselio pirmojoje pusėje taip pat laikomas akceptu. Vekselyje, kurio suma didesnė kaip trys tūkstančiai eurų ir kurio davėjas yra fizinis asmuo, akceptanto fizinio asmens parašo tikrumas turi būti patvirtintas notaro.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
 
 2. Jeigu vekselis mokėtinas per tam tikrą laiką po pateikimo arba jeigu jis turi būti per nustatytą terminą pateiktas akceptuoti pagal atskirą vekselyje nurodytą sąlygą, akcepto data turi būti nustatyta ta diena, kurią padarytas akceptas, nebent vekselio turėtojas reikalautų, kad būtų įrašyta pateikimo diena. Jei akcepto data nenurodyta, vekselio turėtojas, siekdamas išsaugoti savo reikalavimo teises į indosantą ir vekselio davėją, privalo tai patvirtinti laiku įformintu protestu.
 
@@ -526,7 +535,10 @@ TARPININKAVIMAS
 
 59 straipsnis. Tarpininko akcepto įforminimas
 
-Tarpininkas akceptą įrašo vekselyje ir pasirašo nurodydamas, kieno vardu akceptuoja. Jei tokio nurodymo nėra, laikoma, kad akceptuota už vekselio davėją.
+Tarpininkas akceptą įrašo vekselyje ir pasirašo nurodydamas, kieno vardu akceptuoja. Jeigu tokio nurodymo nėra, laikoma, kad akceptuota už vekselio davėją. Vekselyje, kurio suma didesnė kaip trys tūkstančiai eurų ir kurio davėjas yra fizinis asmuo, tarpininko fizinio asmens arba juridinio asmens atstovo parašo tikrumas turi būti patvirtintas notaro.
+
+Straipsnio pakeitimai:
+[Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
 
 60 straipsnis. Tarpininko pareigos
 
@@ -650,9 +662,9 @@ XII SKYRIUS
 III DALIS
 PAPRASTASIS VEKSELIS
 
-77 straipsnis. Paprastojo vekselio rekvizitai
+77 straipsnis. Paprastojo vekselio rekvizitai ir forma
 
-Paprastajame vekselyje turi būti:
+1. Paprastajame vekselyje turi būti:
 
 1) žodžiai „paprastasis vekselis“ tekste ta kalba, kuria vekselis išrašytas;
 
@@ -667,6 +679,11 @@ Paprastajame vekselyje turi būti:
 6) išrašymo vieta ir data;
 
 7) išrašančiojo paprastąjį vekselį asmens (paprastojo vekselio davėjo) parašas.
+
+2. Paprastasis vekselis, kurio suma didesnė kaip trys tūkstančiai eurų, turi būti notarinės formos, jeigu vekselio davėjas yra fizinis asmuo arba ūkio subjektas, tvarkantis apskaitą pagal supaprastintos apskaitos taisykles.
+
+Straipsnio pakeitimai:
+[Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
 
 78 straipsnis. Paprastojo vekselio, kuriame įrašyti ne visi rekvizitai, galiojimas
 
@@ -708,7 +725,9 @@ Paprastajame vekselyje turi būti:
 
 1. Paprastojo vekselio davėjas įsipareigoja kaip ir įsakomojo vekselio akceptantas.
 
-2. Paprastieji vekseliai, mokėtini per tam tikrą laiką po pateikimo, per 25 straipsnyje nustatytus terminus turi būti pateikti vekselio davėjui vizuoti. Laikas, per kurį turi būti apmokėta po pateikimo, pradedamas skaičiuoti nuo vizavimo dienos. Davėjo atsisakymas vizuoti ir nurodyti vizos datą patvirtinamas protestu (27 straipsnis), nuo kurio įforminimo datos pradedamas skaičiuoti laikas, per kurį turi būti apmokėta po pateikimo.
+2. Paprastieji vekseliai, mokėtini per tam tikrą laiką po pateikimo, per šio įstatymo 25 straipsnyje nustatytus terminus turi būti pateikti vekselio davėjui vizuoti. Paprastajame vekselyje, kurio suma didesnė kaip trys tūkstančiai eurų ir kurio davėjas yra fizinis asmuo, vizuojančio fizinio asmens parašo tikrumas turi būti patvirtintas notaro. Laikas, per kurį turi būti apmokėta po pateikimo, pradedamas skaičiuoti nuo vizavimo dienos. Davėjo atsisakymas vizuoti ir nurodyti vizos datą patvirtinamas protestu (27 straipsnis), nuo kurio įforminimo datos pradedamas skaičiuoti laikas, per kurį turi būti apmokėta po pateikimo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
 
 IV DALIS
 BAIGIAMOSIOS NUOSTATOS
@@ -744,3 +763,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2352](../../pakeitimai/2012/XI-2352.md), 2012-11-06, Žin., 2012, Nr. 132-6680 (2012-11-15), i. k. 1121010ISTA0XI-2352
 Lietuvos Respublikos įsakomųjų ir paprastųjų vekselių įstatymo 83 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
+Lietuvos Respublikos įsakomųjų ir paprastųjų vekselių įstatymo Nr. VIII-1087 3, 15, 27, 59, 77 ir 80 straipsnių pakeitimo įstatymas
