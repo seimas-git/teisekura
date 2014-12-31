@@ -288,7 +288,9 @@ POVEIKIO PRIEMONĖS
 
 1) už nustatytais terminais šiame įstatyme ar priežiūros institucijos teisės aktuose nustatytos arba pareikalautos informacijos ar dokumentų nepateikimą nustatytu terminu ar neteisingos informacijos pateikimą – iki 5 procentų bendrųjų metinių valiutos keitimo paslaugų pajamų;
 
-2) už priežiūros institucijos pagal šį įstatymą duotų nurodymų nevykdymą ar netinkamą vykdymą – iki 10 procentų bendrųjų metinių valiutos keitimo paslaugų pajamų arba už kiekvieną nurodymo nevykdymo ar netinkamo vykdymo dieną – iki 1 000 litų;
+2) už priežiūros institucijos pagal šį įstatymą duotų nurodymų nevykdymą ar netinkamą vykdymą – iki 10 procentų bendrųjų metinių valiutos keitimo paslaugų pajamų arba už kiekvieną nurodymo nevykdymo ar netinkamo vykdymo dieną – iki 289 eurų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1117](../../pakeitimai/2014/XII-1117.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13411
 
 3) už valiutos keitimo paslaugų teikimą, jeigu tokia teisė apribota pagal šį įstatymą, – iki 20 procentų bendrųjų metinių valiutos keitimo paslaugų pajamų;
 
@@ -341,3 +343,10 @@ priedas
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
 1. 2005 m. spalio 26 d. Europos Parlamento ir Tarybos direktyva 2005/60/EB dėl finansų sistemos apsaugos nuo jos panaudojimo pinigų plovimui ir teroristų finansavimui (OL 2005 L 309, p. 15).
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1117](../../pakeitimai/2014/XII-1117.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13411
+Lietuvos Respublikos valiutos keityklos operatorių įstatymo Nr. XII-1033 18 straipsnio pakeitimo įstatymas
