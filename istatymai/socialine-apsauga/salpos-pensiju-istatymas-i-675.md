@@ -223,7 +223,9 @@ PENKTASIS SKIRSNIS
 
 Teisę gauti šalpos kompensaciją šio įstatymo 16 straipsnyje nustatytomis sąlygomis turi:
 
-1) tėvai (įtėviai), kurie iki 1995 m. sausio 1 d. ne mažiau kaip 10 metų slaugė namuose vaikus invalidus arba vaikus, pripažintus I ar II grupės invalidais nuo vaikystės arba tapusius I ar II grupės invalidais iki 18 metų;
+1) tėvai (įtėviai), kurie iki 1995 m. sausio 1 d. ne mažiau kaip 8 metus slaugė namuose vaikus invalidus arba vaikus, pripažintus I ar II grupės invalidais nuo vaikystės arba tapusius I ar II grupės invalidais iki 18 metų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-906](../../pakeitimai/2014/XII-906.md), 2014-06-03, paskelbta TAR 2014-06-11, i. k. 2014-07399
 
 2) motinos, kurios iki 1995 m. sausio 1 d. pagimdė penkis ar daugiau vaikų ir išaugino juos iki 8 metų.
 
@@ -526,3 +528,8 @@ Lietuvos Respublikos valstybinių šalpos išmokų įstatymo 8, 22, 24 ir 26 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1768](../../pakeitimai/2011/XI-1768.md), 2011-12-01, Žin., 2011, Nr. 155-7351 (2011-12-20), i. k. 1111010ISTA0XI-1768
 Lietuvos Respublikos valstybinių šalpos išmokų įstatymo 4 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-906](../../pakeitimai/2014/XII-906.md), 2014-06-03, paskelbta TAR 2014-06-11, i. k. 2014-07399
+Lietuvos Respublikos valstybinių šalpos išmokų įstatymo Nr. I-675 15 straipsnio pakeitimo įstatymas
