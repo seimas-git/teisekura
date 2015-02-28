@@ -912,7 +912,9 @@ Straipsnio pakeitimai:
 
 8) yra kitų Lietuvos Respublikos tarptautinėse sutartyse numatytų pagrindų.
 
-4. Asmenys, kuriems pagal Lietuvos Respublikos įstatymus suteiktas prieglobstis, už nusikalstamas veikas, dėl kurių jie buvo persekiojami užsienyje, pagal Lietuvos Respublikos baudžiamuosius įstatymus nebaudžiami ir užsienio valstybėms neišduodami, išskyrus Lietuvos Respublikos baudžiamojo kodekso 7 straipsnyje numatytus atvejus.
+4. Asmenys, kuriems pagal Lietuvos Respublikos įstatymus suteiktas prieglobstis arba laikinoji apsauga, už nusikalstamas veikas, dėl kurių jie buvo persekiojami užsienyje, pagal Lietuvos Respublikos baudžiamuosius įstatymus nebaudžiami ir užsienio valstybėms neišduodami, išskyrus Lietuvos Respublikos baudžiamojo kodekso 7 straipsnyje numatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1399](../pakeitimai/2014/XII-1399.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19927
 
 5. Jeigu užsienio valstybė po to, kai Lietuvos Respublika jai išdavė asmenį, pateikia prašymą dėl šio asmens baudžiamojo persekiojimo ar paskirtos bausmės vykdymo už nusikalstamą veiką, dėl kurios jis nebuvo prašytas išduoti, arba prašymą dėl šio asmens išdavimo trečiajai valstybei, šį prašymą nagrinėja ir sutikimą duoda Lietuvos Respublikos generalinė prokuratūra. Lietuvos Respublikos generalinė prokuratūra gali motyvuotai nesutikti dėl asmens baudžiamojo persekiojimo ar bausmės vykdymo už nusikalstamą veiką, dėl kurios asmuo nebuvo prašytas išduoti, arba dėl šio asmens išdavimo trečiajai valstybei, jeigu yra Lietuvos Respublikos baudžiamojo kodekso 9 straipsnyje nustatyti neišdavimo pagrindai ir (ar) sąlygos.
 
@@ -6718,3 +6720,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 55 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1239](../pakeitimai/2014/XII-1148.md), 2014-10-16, paskelbta TAR 2014-10-22, i. k. 2014-14519
 Lietuvos Respublikos baudžiamojo proceso kodekso 365-1 ir 365-3 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1399](../pakeitimai/2014/XII-1399.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19927
+Lietuvos Respublikos baudžiamojo proceso kodekso 71 straipsnio pakeitimo įstatymas
