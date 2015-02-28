@@ -193,7 +193,9 @@ Straipsnio pakeitimai:
 
 8) yra kitų Lietuvos Respublikos tarptautinėse sutartyse numatytų pagrindų.
 
-4. Asmenys, kuriems pagal Lietuvos Respublikos įstatymus yra suteiktas prieglobstis, už nusikalstamas veikas, dėl kurių jie buvo persekiojami užsienyje, pagal Lietuvos Respublikos baudžiamąjį įstatymą nebaudžiami ir užsienio valstybėms neišduodami, išskyrus šio kodekso 7 straipsnyje numatytus atvejus.
+4. Asmenys, kuriems pagal Lietuvos Respublikos įstatymus yra suteiktas prieglobstis arba laikinoji apsauga, už nusikalstamas veikas, dėl kurių jie buvo persekiojami užsienyje, pagal Lietuvos Respublikos baudžiamąjį įstatymą nebaudžiami ir užsienio valstybėms neišduodami, išskyrus šio kodekso 7 straipsnyje numatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1398](../pakeitimai/2014/XII-1398.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19925
 
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
@@ -5305,3 +5307,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1481](../pakeitimai/2014/XII-1481.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21142
 Lietuvos Respublikos baudžiamojo kodekso 190 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1398](../pakeitimai/2014/XII-1398.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19925
+Lietuvos Respublikos baudžiamojo kodekso 9 straipsnio pakeitimo įstatymas
