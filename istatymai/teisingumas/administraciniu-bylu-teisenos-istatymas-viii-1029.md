@@ -239,7 +239,14 @@ ADMINISTRACINIŲ TEISMŲ KOMPETENCIJA
 
 12) visuomeninių organizacijų, bendrijų, politinių partijų, politinių organizacijų ar asociacijų priimtų bendro pobūdžio aktų teisėtumo;
 
-13) užsieniečių skundų dėl atsisakymo išduoti leidimą gyventi ar dirbti Lietuvoje ar tokio leidimo panaikinimo, taip pat skundų dėl pabėgėlio statuso.
+13) užsieniečių skundų dėl atsisakymo išduoti leidimą gyventi ar dirbti Lietuvoje ar tokio leidimo panaikinimo, taip pat skundų dėl prieglobsčio nesuteikimo ar panaikinimo;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1401](../../pakeitimai/2014/XII-1401.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19929
+
+14) savivaldybės tarybos prašymų pateikti išvadą, ar savivaldybės tarybos narys, savivaldybės tarybos narys – meras, kuriems pradėta įgaliojimų netekimo procedūra, sulaužė priesaiką ir (ar) nevykdė (prašyme nurodytų) jiems įstatymuose nustatytų įgaliojimų.
+TAR pastaba. Papildymas 14 punktu įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Papildyta straipsnio punktu:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
 2. Įstatymu administracinių teismų kompetencijai gali būti priskiriamos ir kitokios bylos.
 
@@ -324,7 +331,9 @@ Straipsnio pakeitimai:
 
 6) pagal pareiškimus, kai kyla ginčai tarp nepavaldžių vienas kitam viešojo administravimo subjektų dėl kompetencijos ar administracinius santykius reglamentuojančių įstatymų pažeidimo (šio įstatymo 15 straipsnio 1 dalies 8 punktas), o pareiškėjas ar atsakovas yra centrinė administravimo institucija, įstaiga ar tarnyba;
 
-7) pagal užsieniečių skundus dėl atsisakymo išduoti leidimą gyventi ar dirbti Lietuvoje ar tokio leidimo panaikinimo, taip pat skundus dėl pabėgėlio statuso;
+7) pagal užsieniečių skundus dėl atsisakymo išduoti leidimą gyventi ar dirbti Lietuvoje ar tokio leidimo panaikinimo, taip pat skundus dėl prieglobsčio nesuteikimo ar panaikinimo;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1401](../../pakeitimai/2014/XII-1401.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19929
 
 8) pagal prašymus užtikrinti Vyriausiosios administracinių ginčų komisijos sprendimų vykdymą.
 
@@ -350,9 +359,20 @@ Straipsnio pakeitimai:
 
 2. Lietuvos vyriausiasis administracinis teismas nagrinėja prašymus dėl proceso atnaujinimo administracinėse bylose, kurios užbaigtos įsiteisėjusiu teismo sprendimu, nutarimu ar nutartimi.
 
-3. Lietuvos vyriausiasis administracinis teismas formuoja vienodą administracinių teismų praktiką taikant įstatymus.
+3. Lietuvos vyriausiasis administracinis teismas nagrinėja savivaldybių tarybų prašymus ir teikia išvadas, ar savivaldybės tarybos narys, savivaldybės tarybos narys – meras, kuriems pradėta įgaliojimų netekimo procedūra, sulaužė priesaiką ir (ar) nevykdė (prašyme nurodytų) jiems įstatymuose nustatytų įgaliojimų.
+TAR pastaba. Redakcija įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Papildyta straipsnio dalimi:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
-4. Lietuvos vyriausiasis administracinis teismas atlieka ir kitas jo kompetencijai įstatymų priskirtas funkcijas.
+4. Lietuvos vyriausiasis administracinis teismas formuoja vienodą administracinių teismų praktiką taikant įstatymus.
+TAR pastaba. Straipsnio numeracijos pakeitimai įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
+
+5. Lietuvos vyriausiasis administracinis teismas atlieka ir kitas jo kompetencijai įstatymų priskirtas funkcijas.
+TAR pastaba. Straipsnio numeracijos pakeitimai įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
 Straipsnio pakeitimai:
 [Nr. X-1174](../../pakeitimai/2007/X-1174.md), 2007-06-07, Žin., 2007, Nr. 72-2830 (2007-06-30)
@@ -628,7 +648,12 @@ Straipsnio pakeitimai:
 
 10) administracinių nuobaudų paskyrimo (nepaskyrimo);
 
-11) žalos, atsiradusios dėl viešojo administravimo subjektų neteisėtų veiksmų, atlyginimo (Civilinio kodekso 6.271 straipsnis).
+11) žalos, atsiradusios dėl viešojo administravimo subjektų neteisėtų veiksmų, atlyginimo (Civilinio kodekso 6.271 straipsnis);
+
+12) išvadų, ar savivaldybės tarybos narys, savivaldybės tarybos narys – meras, kuriems pradėta įgaliojimų netekimo procedūra, sulaužė priesaiką ir (ar) nevykdė (prašyme nurodytų) jiems įstatymuose nustatytų įgaliojimų, pateikimo.
+TAR pastaba. Papildymas 12 punktu įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Papildyta straipsnio punktu:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
 2. Žyminiu mokesčiu neapmokestinami ir kiti viešojo administravimo subjektų kreipimaisi į administracinį teismą, kurie tiesiogiai susiję su jų atliekamomis viešojo administravimo funkcijomis.
 
@@ -688,6 +713,11 @@ Straipsnio pakeitimai:
 
 7. Šalių neįmokėtos sumos, išmokėtinos kaip išlaidos, susijusios su bylos nagrinėjimu, priteisiamos į teismo specialią sąskaitą iš proceso šalies, kurios nenaudai priimtas sprendimas, arba iš proceso šalių proporcingai patenkintų ir atmestų reikalavimų dydžiui.
 
+8. Šio straipsnio nuostatos netaikomos nagrinėjant šio įstatymo 20 straipsnio 3 dalyje nurodytas bylas. Šio įstatymo 20 straipsnio 3 dalyje nurodytose bylose sumas, priklausančias liudytojams, specialistams, ekspertams ir vertėjams, teismas išmoka, jiems atlikus savo pareigas, iš teismui skirtų valstybės biudžeto lėšų.
+TAR pastaba. Papildymas 8 dalimi įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Papildyta straipsnio dalimi:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
+
 44 straipsnis. Proceso šalių išlaidų atlyginimas
 
 1. Proceso šalis, kurios naudai priimtas sprendimas, turi teisę gauti iš kitos šalies savo išlaidų atlyginimą.
@@ -703,6 +733,11 @@ Straipsnio pakeitimai:
 6. Proceso šalis, kurios naudai priimtas sprendimas, turi teisę reikalauti atlyginti jai ir atstovavimo išlaidas. Atstovavimo išlaidų atlyginimo klausimas sprendžiamas Civilinio proceso kodekso ir kitų teisės aktų nustatyta tvarka.
 
 7. Jeigu šalys, sudarydamos taikos sutartį, nenustatė bylinėjimosi išlaidų paskirstymo tvarkos, teismas šį klausimą išsprendžia pagal šio straipsnio nuostatas.
+
+8. Nagrinėjant šio įstatymo 20 straipsnio 3 dalyje nurodytas bylas, proceso šalių turėtos išlaidos neatlyginamos.
+TAR pastaba. Papildymas 8 dalimi įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Papildyta straipsnio dalimi:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
 Straipsnio pakeitimai:
 [Nr. XII-348](../../pakeitimai/2013/XII-348.md), 2013-05-30, Žin., 2013, Nr. 62-3060 (2013-06-12)
@@ -733,11 +768,25 @@ TEISMO SUDĖTIS. NUŠALINIMAI
 
 2. Lietuvos vyriausiajame administraciniame teisme bylas nagrinėja trijų teisėjų kolegija. Sudėtingoms byloms nagrinėti teismo pirmininko iniciatyva ar kolegijos siūlymu gali būti sudaroma išplėstinė penkių arba septynių teisėjų kolegija arba byla gali būti perduota nagrinėti teismo plenarinei sesijai. Teismo plenarinės sesijos posėdis yra teisėtas, jeigu jame dalyvauja ne mažiau kaip du trečdaliai teismo teisėjų.
 
-3. Teisėjų kolegijos sudėtį sudaro, jos pirmininką ir teisėją pranešėją skiria administracinio teismo pirmininkas ar Lietuvos vyriausiojo administracinio teismo pirmininkas.
+3. Šio įstatymo 20 straipsnio 3 dalyje nurodytas bylas nagrinėja Lietuvos vyriausiojo administracinio teismo penkių teisėjų kolegija.
+TAR pastaba. Redakcija įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Papildyta straipsnio dalimi:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
-4. Teisėjas, dalyvavęs nagrinėjant administracinę bylą ir priimant joje sprendimą (nutarimą, nutartį) išsprendžiant bylą iš esmės, negali dalyvauti nagrinėjant tą bylą nei apeliacinės instancijos teisme, nei pakartotinai tą bylą nagrinėjant pirmosios instancijos teisme. Ši taisyklė netaikoma, kai Lietuvos vyriausiajame administraciniame teisme sudaroma išplėstinė teisėjų kolegija arba byla perduodama nagrinėti teismo plenarinei sesijai.
+4. Teisėjų kolegijos sudėtį sudaro, jos pirmininką ir teisėją pranešėją skiria administracinio teismo pirmininkas ar Lietuvos vyriausiojo administracinio teismo pirmininkas.
+TAR pastaba. Straipsnio numeracijos pakeitimai įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
-5. Bylas posėdžiui rengia ir atskirus procesinius veiksmus atlieka vienas teisėjas teismo vardu. Klausimus, kuriuos teisėjas turi teisę išspręsti vienas, taip pat gali spręsti teisėjų kolegija arba teismo plenarinė sesija.
+5. Teisėjas, dalyvavęs nagrinėjant administracinę bylą ir priimant joje sprendimą (nutarimą, nutartį) išsprendžiant bylą iš esmės, negali dalyvauti nagrinėjant tą bylą nei apeliacinės instancijos teisme, nei pakartotinai tą bylą nagrinėjant pirmosios instancijos teisme. Ši taisyklė netaikoma, kai Lietuvos vyriausiajame administraciniame teisme sudaroma išplėstinė teisėjų kolegija arba byla perduodama nagrinėti teismo plenarinei sesijai.
+TAR pastaba. Straipsnio numeracijos pakeitimai įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
+
+6. Bylas posėdžiui rengia ir atskirus procesinius veiksmus atlieka vienas teisėjas teismo vardu. Klausimus, kuriuos teisėjas turi teisę išspręsti vienas, taip pat gali spręsti teisėjų kolegija arba teismo plenarinė sesija.
+TAR pastaba. Straipsnio numeracijos pakeitimai įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
 
 Straipsnio pakeitimai:
 [Nr. IX-777](../../pakeitimai/2002/IX-777.md), 2002-03-12, Žin., 2002, Nr. 31-1125 (2002-03-27)
@@ -1813,6 +1862,67 @@ teisėtumą
 Straipsnio pakeitimai:
 [Nr. XI-2315](../../pakeitimai/2012/XI-2315.md), 2012-11-06, Žin., 2012, Nr. 132-6643 (2012-11-15)
 
+ŠEŠIOLIKTASIS1 SKIRSNIS
+PRAŠYMAI PATEIKTI IŠVADĄ
+TAR pastaba. Papildymas skirsniu įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+
+1171 straipsnis. Prašymo pateikti išvadą padavimas
+
+1. Prašymą pateikti išvadą, ar savivaldybės tarybos narys, savivaldybės tarybos narys – meras, kuriems pradėta įgaliojimų netekimo procedūra, sulaužė priesaiką ir (ar) nevykdė (prašyme nurodytų) jiems įstatymuose nustatytų įgaliojimų (toliau – prašymas pateikti išvadą), paduoda savivaldybės taryba Vietos savivaldos įstatyme nustatyta tvarka.
+
+2. Lietuvos vyriausiasis administracinis teismas nepriima nagrinėti prašymo pateikti išvadą, jeigu:
+
+1) prašymą padavė subjektas, neturintis teisės jį paduoti;
+
+2) prašymas grindžiamas ne teisiniais motyvais;
+
+3) prašymas paduotas nesilaikant Vietos savivaldos įstatyme nustatytos tvarkos;
+
+4) prašyme keliamas klausimas jau buvo nagrinėtas Lietuvos vyriausiajame administraciniame teisme.
+
+3. Prašymą pateikti išvadą padavęs subjektas turi teisę jį atsiimti iki nagrinėjimo teismo posėdyje pradžios.
+
+1172 straipsnis. Prašymo pateikti išvadą nagrinėjimas Lietuvos vyriausiajame administraciniame teisme ir išvados pateikimas
+
+1. Lietuvos vyriausiasis administracinis teismas išvadą, ar savivaldybės tarybos narys, savivaldybės tarybos narys – meras sulaužė priesaiką ir (ar) nevykdė jiems įstatymuose nustatytų įgaliojimų (toliau – išvada dėl savivaldybės tarybos nario, savivaldybės tarybos nario – mero priesaikos sulaužymo ir įgaliojimų vykdymo), pateikia per 2 mėnesius nuo prašymo pateikti išvadą gavimo.
+
+2. Prašymas pateikti išvadą nagrinėjamas pagal bendrąsias šiame įstatyme nustatytas proceso taisykles, išskyrus šiame skirsnyje nustatytas išimtis.
+
+3. Teismas, gavęs prašymą pateikti išvadą, išsiunčia savivaldybės tarybos nariui, savivaldybės tarybos nariui – merui prašymo pateikti išvadą ir prie jo pridėtų dokumentų kopijas (skaitmenines kopijas). Savivaldybės tarybos narys, savivaldybės tarybos narys – meras turi teisę per 7 dienas nuo šioje dalyje nurodytų dokumentų kopijų gavimo pateikti atsiliepimą į prašymą.
+
+4. Prašymą pateikti išvadą Lietuvos vyriausiasis administracinis teismas nagrinėja apie teismo posėdį pranešęs prašymą padavusiai savivaldybės tarybai ir savivaldybės tarybos nariui, savivaldybės tarybos nariui – merui, dėl kurių įgaliojimų netekimo pradėta ši procedūra. Proceso dalyvių, kuriems apie teismo posėdį buvo tinkamai pranešta, neatvykimas į teismo posėdį nėra kliūtis nagrinėti bylą ir priimti išvadą dėl savivaldybės tarybos nario, savivaldybės tarybos nario – mero priesaikos sulaužymo ir įgaliojimų vykdymo.
+
+1173 straipsnis. Lietuvos vyriausiojo administracinio teismo išvada
+
+1. Išnagrinėjęs šio įstatymo 1171 straipsnio 1 dalyje nurodytą prašymą, Lietuvos vyriausiasis administracinis teismas priima išvadą dėl savivaldybės tarybos nario, savivaldybės tarybos nario – mero priesaikos sulaužymo ir įgaliojimų vykdymo.
+
+2. Išvadoje dėl savivaldybės tarybos nario, savivaldybės tarybos nario – mero priesaikos sulaužymo ir įgaliojimų vykdymo nurodoma:
+
+1) išvados priėmimo laikas ir vieta;
+
+2) išvadą priėmusio teismo pavadinimas;
+
+3) teismo sudėtis, teismo posėdžio sekretorius (jeigu jis dalyvavo nagrinėjant bylą), proceso dalyviai;
+
+4) bylos dalykas;
+
+5) proceso dalyvių paaiškinimai;
+
+6) įrodymai, kuriais grindžiama teismo išvada;
+
+7) argumentai, dėl kurių teismas atmeta kuriuos nors įrodymus;
+
+8) įstatymai, kuriais teismas vadovavosi;
+
+9) teismo sprendimas prašomu klausimu.
+
+3. Lietuvos vyriausiojo administracinio teismo išvada dėl savivaldybės tarybos nario, savivaldybės tarybos nario – mero priesaikos sulaužymo ir įgaliojimų vykdymo yra galutinė ir neskundžiama.
+
+4. Išvada dėl savivaldybės tarybos nario, savivaldybės tarybos nario – mero priesaikos sulaužymo ir įgaliojimų vykdymo skelbiama Lietuvos vyriausiojo administracinio teismo interneto svetainėje.
+
+Papildyta skirsniu:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
+
 SEPTYNIOLIKTASIS SKIRSNIS
 SKUNDAI DĖL RINKIMŲ AR REFERENDUMO
 ĮSTATYMŲ PAŽEIDIMŲ
@@ -2239,6 +2349,11 @@ PRAŠYMŲ DĖL PROCESO ATNAUJINIMO PADAVIMAS
 
 12) kai būtina užtikrinti vienodos administracinių teismų praktikos formavimą.
 
+3. Prašymas atnaujinti procesą yra negalimas dėl šio įstatymo 20 straipsnio 3 dalyje nurodytų bylų.
+TAR pastaba. Papildymas 3 dalimi įsigalioja nuo tos dienos, kai 2015 metų savivaldybių tarybų rinkimuose išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
+Papildyta straipsnio dalimi:
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
+
 154 straipsnis. Subjektai, turintys teisę paduoti prašymą atnaujinti procesą
 
 1. Prašymą atnaujinti procesą turi teisę paduoti bylos šalys, tretieji suinteresuoti asmenys bei jų atstovai, neįtraukti į bylos nagrinėjimą asmenys, jeigu įsiteisėjęs sprendimas, nutarimas ar nutartis pažeidžia jų teises ar įstatymų saugomus interesus, taip pat prokuroras bei viešojo administravimo subjektai, kad būtų apgintas viešasis interesas ar apgintos valstybės ir asmenų teisės bei įstatymų saugomi interesai.
@@ -2523,3 +2638,13 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1243](../../pakeitimai/2014/XII-1243.md), 2014-10-16, paskelbta TAR 2014-10-22, i. k. 2014-14516
 Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 39, 59, 71, 77 ir 84 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1401](../../pakeitimai/2014/XII-1401.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19929
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 15 ir 19 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1507](../../pakeitimai/2014/XII-1401.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21266
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 15, 20, 40, 43, 44, 46, 153 straipsnių pakeitimo ir Įstatymo papildymo šešioliktuoju-1 skirsniu įstatymas
