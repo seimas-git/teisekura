@@ -212,13 +212,17 @@ KITOS KONSULINĖS FUNKCIJOS
 Straipsnio naikinimas:
 [Nr. XII-75](../../pakeitimai/2006/X-619.md), 2012-12-20, Žin. 2012, Nr. 154-7923 (2012-12-29), i. k. 1121010ISTA00XII-75
 
-25 straipsnis. Pasų išdavimas, keitimas ir pilietybės klausimai
+25 straipsnis. Pasų ir asmens tapatybės kortelių išdavimas, keitimas ir pilietybės klausimai
+Pakeistas straipsnio pavadinimas:
+[Nr. XII-1521](../../pakeitimai/2006/X-619.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21283
 
 1. Konsulinis pareigūnas Lietuvos Respublikos pilietybės įstatymo ir kitų teisės aktų nustatyta tvarka priima asmenų prašymus dėl Lietuvos Respublikos pilietybės ir dėl lietuvių kilmę ar teisę atkurti Lietuvos Respublikos pilietybę patvirtinančių dokumentų išdavimo ir perduoda juos bei susijusius dokumentus Lietuvos Respublikos vidaus reikalų ministrui ar jo įgaliotai institucijai, ar kitai Lietuvos Respublikos institucijai, kuri pagal įstatymą turi kompetenciją nagrinėti ir spręsti Lietuvos Respublikos pilietybės klausimus.
 Straipsnio dalies pakeitimai:
 [Nr. XII-75](../../pakeitimai/2006/X-619.md), 2012-12-20, Žin., 2012, Nr. 154-7923 (2012-12-29), i. k. 1121010ISTA00XII-75
 
-2. Konsulinis pareigūnas Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka priima Lietuvos Respublikos piliečių prašymus ir kitus reikalingus dokumentus dėl paso išdavimo ar keitimo ir perduoda juos Lietuvos Respublikos vidaus reikalų ministro įgaliotai institucijai, o jeigu prašyme išduoti (pakeisti) pasą nurodyti piliečio duomenys, kurie įrašomi į pasą, sutampa su duomenimis, esančiais Lietuvos Respublikos gyventojų registro duomenų centrinėje bazėje, ir abejonių dėl piliečio duomenų ir tapatybės nekyla, – išduoda arba keičia pasą.
+2. Konsulinis pareigūnas Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka priima Lietuvos Respublikos piliečių prašymus ir kitus reikalingus dokumentus dėl paso ar asmens tapatybės kortelės išdavimo ar keitimo ir perduoda juos teritorinei policijos įstaigai, o jeigu prašyme išduoti (pakeisti) pasą ar asmens tapatybės kortelę nurodyti piliečio duomenys, kurie įrašomi į pasą ar asmens tapatybės kortelę, sutampa su duomenimis, esančiais Lietuvos Respublikos gyventojų registro duomenų bazėje, ir abejonių dėl piliečio duomenų ir tapatybės nekyla, – išduoda arba keičia pasą ar asmens tapatybės kortelę.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1521](../../pakeitimai/2006/X-619.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21283
 
 3. Konsulinis pareigūnas, gavęs asmens tapatybę ir pilietybę patvirtinančius dokumentus ar lietuvių kilmę ar teisę atkurti Lietuvos Respublikos pilietybę patvirtinančius dokumentus, Lietuvos Respublikos teisės aktų nustatyta tvarka įteikia juos jų prašiusiam asmeniui ar jo įgaliotam atstovui.
 Straipsnio dalies pakeitimai:
@@ -226,7 +230,9 @@ Straipsnio dalies pakeitimai:
 
 4. Konsulinis pareigūnas Lietuvos Respublikos teisės aktų nustatyta tvarka priima iš Lietuvos Respublikos piliečių pranešimus apie prarastus asmens tapatybę ir pilietybę patvirtinančius dokumentus, šiuos dokumentus paskelbia negaliojančiais arba Lietuvos Respublikos piliečių pranešimus perduoda kompetentingoms Lietuvos Respublikos institucijoms.
 
-5. Konsulinis pareigūnas Lietuvos Respublikos įstatymų nustatytais atvejais paima iš Lietuvos Respublikos piliečių negaliojančius asmens tapatybę ir pilietybę patvirtinančius dokumentus ir Lietuvos Respublikos teisės aktų nustatyta tvarka perduoda juos Lietuvos Respublikos vidaus reikalų ministro įgaliotai institucijai.
+5. Konsulinis pareigūnas Lietuvos Respublikos įstatymų nustatytais atvejais paima iš Lietuvos Respublikos piliečių negaliojančius asmens tapatybę ir pilietybę patvirtinančius dokumentus ir Lietuvos Respublikos teisės aktų nustatyta tvarka perduoda juos teritorinei policijos įstaigai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1521](../../pakeitimai/2006/X-619.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21283
 
 Straipsnio pakeitimai:
 [Nr. XI-467](../../pakeitimai/2006/X-619.md), 2009-11-12, Žin., 2009, Nr. 141-6190 (2009-11-28), i. k. 1091010ISTA00XI-467
