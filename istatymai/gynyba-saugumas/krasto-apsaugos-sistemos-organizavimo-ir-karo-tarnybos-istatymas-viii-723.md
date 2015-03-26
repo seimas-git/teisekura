@@ -2037,6 +2037,8 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-1168](../../pakeitimai/2014/XII-1168.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13582
 
 12. Pagal šio straipsnio 11 dalį kompensacija lygiomis dalimis išmokama žuvusiojo sutuoktiniui, tėvui, motinai bei kiekvienam iš kario išlaikytinių. Išlaikytiniai yra nedarbingi asmenys, kurie buvo žuvusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti iš jo išlaikymą; taip pat žuvusiojo vaikai, gimę po jo mirties; nepilnamečiai vaikai, kol jiems sukaks 16 metų, o besimokantieji nustatyta tvarka įregistruotų mokymo įstaigų dieniniuose skyriuose – kol jiems sukaks 24 metai, taip pat neįgalūs asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1582](../../pakeitimai/2015/XII-1582.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05697
 
 13. Krašto apsaugos ministerija teisės aktų nustatyta tvarka gali drausti savo civilinę atsakomybę kario žūties ir jo ligos ar sveikatos problemos atvejais.
 
@@ -2554,3 +2556,8 @@ Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1450](../../pakeitimai/2014/XII-1168--2015-01-01.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20790
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 73, 74 ir 75 straipsnių pakeitimo ir 77 straipsnio pripažinimo netekusiu galios įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1582](../../pakeitimai/2015/XII-1582.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05697
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 67 straipsnio pakeitimo įstatymas
