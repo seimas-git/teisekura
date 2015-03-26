@@ -153,7 +153,9 @@ Savarankiškosios (Konstitucijos ir įstatymų nustatytos (priskirtos) savivaldy
 
 6) švietimo pagalbos teikimo mokiniui, mokytojui, šeimai, mokyklai, vaiko minimaliosios priežiūros priemonių vykdymo organizavimas ir koordinavimas;
 
-7) bendrojo lavinimo mokyklų moksleivių, gyvenančių kaimo gyvenamosiose vietovėse, neatlygintino pavėžėjimo į mokyklas ir į namus organizavimas;
+7) bendrojo ugdymo mokyklų mokinių, gyvenančių kaimo gyvenamosiose vietovėse, neatlygintino pavėžėjimo į mokyklas ir į namus organizavimas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1577](../../pakeitimai/2015/XII-1577.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05691
 
 8) ikimokyklinio ugdymo, vaikų ir suaugusiųjų neformaliojo švietimo organizavimas, vaikų ir jaunimo užimtumo organizavimas;
 
@@ -2368,3 +2370,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 5, 10, 11, 13, 14,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1595](../../pakeitimai/2015/XII-1595.md), 2015-03-26, paskelbta TAR 2015-03-31, i. k. 2015-04843
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 5, 10, 11, 13, 14, 16, 17, 19, 20, 22, 25, 27, 29, 40, 42, 45, 46 straipsnių pakeitimo ir Įstatymo papildymo 25-1 straipsniu įstatymo Nr. XII-967 5 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1577](../../pakeitimai/2015/XII-1577.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05691
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 straipsnio pakeitimo įstatymas
