@@ -9161,7 +9161,9 @@ Išieškojimo iš darbo užmokesčio taisyklės taip pat taikomos ir išieškant
 
 2) autorinio atlyginimo už literatūros, mokslo ar meno kūrinį ir išradimą, dėl kurio išduotas patentas;
 
-3) moksleivių, studentų, doktorantų stipendijų;
+3) mokinių, studentų stipendijų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1571](../pakeitimai/2015/XII-1571.md), 2015-03-26, paskelbta TAR 2015-04-02, i. k. 2015-05018
 
 4) sumų, gaunamų atlyginti žalai, padarytai suluošinimu ar kitaip sužalojus sveikatą, taip pat atėmus maitintojo gyvybę;
 
@@ -10254,3 +10256,8 @@ Lietuvos Respublikos civilinio proceso kodekso pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1242](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-22, i. k. 2014-14517
 Lietuvos Respublikos civilinio proceso kodekso 49, 80, 182 straipsnių pakeitimo ir Kodekso papildymo 261-1 straipsniu bei XXIV-1 skyriumi įstatymo Nr. XII-771 2 straipsnio pripažinimo netekusiu galios ir 5 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1571](../pakeitimai/2015/XII-1571.md), 2015-03-26, paskelbta TAR 2015-04-02, i. k. 2015-05018
+Lietuvos Respublikos civilinio proceso kodekso 737 straipsnio pakeitimo įstatymas
