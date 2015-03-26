@@ -127,7 +127,9 @@ Straipsnio punkto pakeitimai:
 
 20) civilinės aviacijos specialisto licencijos išdavimą darbuotojams, papildomos kvalifikacijos suteikimą, civilinės aviacijos teorijos egzamino perlaikymą, skrydžio (praktinių gebėjimų) egzamino perlaikymą, civilinės aviacijos specialisto licencijos (kvalifikacijos) galiojimo laiko pratęsimą, civilinės aviacijos specialisto licencijos (kvalifikacijos) atnaujinimą, pirmos, antros ir trečios klasės sveikatos pažymėjimo išdavimą darbuotojams, kurie atlieka valstybinę civilinės aviacijos priežiūrą, ir civilinės aviacijos specialisto licencijos išdavimą studentams, kurie, atlikdami praktiką, privalo turėti galiojančią atitinkamą civilinės aviacijos specialisto licenciją;
 
-21) jūrininkų knygelės (išduodamos pirmą kartą), jūrinio laipsnio kvalifikacijos, kovos su gaisrais kursų baigimo liudijimo, pirmosios medicinos pagalbos kursų baigimo, darbo su gelbėjimo plaustais, valtimis (išskyrus greitaeiges) kursų baigimo, laivo gyvybingumo ir žmonių gyvybės išsaugojimo užtikrinimo kursų baigimo liudijimo, darbo tanklaiviuose įvadinių kursų baigimo liudijimų išdavimą mokymo įstaigų, rengiančių jūrų transporto specialistus, dieninių skyrių studentams ir moksleiviams (mokiniams);
+21) jūrininkų knygelės (išduodamos pirmą kartą), jūrinio laipsnio kvalifikacijos, kovos su gaisrais kursų baigimo liudijimo, pirmosios medicinos pagalbos kursų baigimo, darbo su gelbėjimo plaustais, valtimis (išskyrus greitaeiges) kursų baigimo, laivo gyvybingumo ir žmonių gyvybės išsaugojimo užtikrinimo kursų baigimo liudijimo, darbo tanklaiviuose įvadinių kursų baigimo liudijimų išdavimą mokyklų, rengiančių jūrų transporto specialistus, studentams, studijuojantiems pagal dieninės ir nuolatinės studijų formų programas, ir mokiniams;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1575](../../pakeitimai/2015/XII-1575.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05689
 
 22) išduotų licencijų, kai keičiasi rekvizitai, tiesiogiai nepriklausantys nuo ūkio subjekto, patikslinimą;
 
@@ -442,3 +444,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6, 6-1 straipsnių ir pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1520](../../pakeitimai/2014/XII-1397.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21282
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6, 6-1 straipsnių ir priedo pakeitimo įstatymo Nr. XII-1397 2 ir 4 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1575](../../pakeitimai/2015/XII-1575.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05689
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6 straipsnio pakeitimo įstatymas
