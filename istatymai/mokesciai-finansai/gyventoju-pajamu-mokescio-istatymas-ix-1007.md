@@ -477,7 +477,6 @@ APMOKESTINAMŲJŲ PAJAMŲ APSKAIČIAVIMO TVARKA
 5) neapmokestinamasis pajamų dydis ir papildomas neapmokestinamasis pajamų dydis, apskaičiuojant mokestinio laikotarpio vieno mėnesio apmokestinamąsias pajamas, arba metinis neapmokestinamasis pajamų dydis ir metinis papildomas neapmokestinamasis pajamų dydis, apskaičiuojant mokestinio laikotarpio apmokestinamąsias pajamas, arba jo dalis (šio Įstatymo 29 straipsnyje nustatytais atvejais) – šio Įstatymo nustatyta tvarka;
 
 6) nuolatinio Lietuvos gyventojo patirtos išlaidos (apskaičiuojant mokestinio laikotarpio apmokestinamąsias pajamas, kurioms taikomas šio Įstatymo 6 straipsnio 1 dalyje nustatytas pajamų mokesčio tarifas) – šio Įstatymo 21 straipsnyje nustatyta tvarka.
-Pastaba. 1 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-427).
 
 2. Apskaičiuojant nenuolatinio Lietuvos gyventojo individualios veiklos per nuolatinę bazę apmokestinamąsias pajamas, iš visų per nuolatinę bazę gautų arba uždirbtų pajamų atimama:
 
@@ -516,7 +515,6 @@ Straipsnio pakeitimai:
 9) pasibaigus draudimo sutarties galiojimo terminui gauta gyvybės draudimo išmoka pagal gyvybės draudimo sutartį, sudarytą nuo 2003 m. sausio 1 d. iki 2012 m. gruodžio 31 d., ir kurioje numatyta, kad draudimo išmoka išmokama ne tik įvykus draudžiamajam įvykiui, bet ir pasibaigus draudimo sutarties galiojimo terminui, jeigu gyvybės draudimo sutarties terminas yra ne trumpesnis kaip 5 metai ir išmokos gavimo momentu išmokos gavėjas yra sulaukęs 55 metų arba išmokos gavimo momentu išmokos gavėjui yra nustatytas 0–25 procentų ar 30–40 procentų darbingumo lygis, arba išmokos gavėjas yra neįgalus vaikas, kuriam nustatytas specialusis nuolatinės slaugos poreikis, taip pat nutraukus tokią sutartį gyventojui mokamos sumos, jeigu sutartis nutraukta ne anksčiau kaip praėjus 5 metams nuo jos sudarymo dienos ir gyventojas yra sulaukęs 55 metų arba išmokos gavimo momentu išmokos gavėjui yra nustatytas 0–25 procentų ar 30–40 procentų darbingumo lygis, arba išmokos gavėjas yra neįgalus vaikas, kuriam nustatytas specialusis nuolatinės slaugos poreikis;
 
 91) pasibaigus draudimo sutarties galiojimo terminui gauta gyvybės draudimo išmoka pagal gyvybės draudimo sutartį, kuri sudaryta nuo 2013 m. sausio 1 d.  ir kurioje numatyta, kad draudimo išmoka išmokama ne tik įvykus draudžiamajam įvykiui, bet ir pasibaigus draudimo sutarties galiojimo terminui, jeigu gyvybės draudimo sutarties terminas yra ne trumpesnis kaip 5 metai ir išmokos gavimo momentu išmokos gavėjui iki senatvės pensijos amžiaus, nustatyto gyvybės draudimo sutarties sudarymo metu galiojusiame Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatyme (toliau – Valstybinių socialinio draudimo pensijų įstatymas), yra likę ne daugiau kaip 5 metai arba išmokos gavimo momentu išmokos gavėjui yra nustatytas 0–25 procentų ar 30–40 procentų darbingumo lygis, arba išmokos gavėjas yra neįgalus vaikas, kuriam nustatytas specialusis nuolatinės slaugos poreikis, taip pat nutraukus gyvybės draudimo sutartį gyventojui mokamos sumos, jeigu sutartis nutraukta ne anksčiau kaip praėjus 5 metams nuo jos sudarymo dienos ir gyventojui iki senatvės pensijos amžiaus, nustatyto gyvybės draudimo sutarties sudarymo metu galiojusiame Valstybinių socialinio draudimo pensijų įstatyme, yra likę ne daugiau kaip 5 metai arba išmokos gavimo momentu išmokos gavėjui yra nustatytas 0–25 procentų ar 30–40 procentų darbingumo lygis, arba išmokos gavėjas yra neįgalus vaikas, kuriam nustatytas specialusis nuolatinės slaugos poreikis;
-Pastaba. 91 punktas taikomas apskaičiuojant ir deklaruojant 2013 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-251).
 
 10) pasibaigus draudimo sutarties galiojimo terminui gauta gyvybės draudimo išmoka pagal gyvybės draudimo sutartį, sudarytą nuo 2003 m. sausio 1 d., kurioje numatyta, kad draudimo išmoka išmokama ne tik įvykus draudžiamajam įvykiui, bet ir pasibaigus draudimo sutarties galiojimo terminui, jeigu gyvybės draudimo sutarties terminas yra ne trumpesnis kaip 10 metų ir išmokos gavimo momentu išmokos gavėjas yra jaunesnis negu 26 metų, taip pat nutraukus tokią sutartį mokamos sumos, jeigu sutartis nutraukta ne anksčiau kaip praėjus 10 metų nuo jos sudarymo dienos ir išmokos gavėjas yra jaunesnis negu 26 metų;
 
@@ -529,15 +527,12 @@ Pastaba. 91 punktas taikomas apskaičiuojant ir deklaruojant 2013 metų ir vėle
 14) darbuotojo naudai darbdavio mokamų gyvybės draudimo įmokų pagal gyvybės draudimo sutartį, sudarytą iki 2012 m. gruodžio 31 d., kai draudimo sutarties terminas ne trumpesnis kaip 10 metų arba kai draudimo išmoka išmokama apdraustajam sulaukus 55 metų,  ir draudimo įmokų už papildomą (savanorišką) sveikatos draudimą, kai draudimo objektas yra apdraustojo sveikatos priežiūros paslaugų apmokėjimas, ir pensijų įmokų į pensijų sąskaitą pensijų fonde suma, per mokestinį laikotarpį neviršijanti 25 procentų per mokestinį laikotarpį darbuotojui apskaičiuotų su darbo santykiais susijusių pajamų;
 
 141) darbuotojo naudai darbdavio mokamų gyvybės draudimo įmokų pagal gyvybės draudimo sutartį, sudarytą nuo 2013 m. sausio 1 d., kai draudimo sutarties terminas ne trumpesnis kaip 10 metų arba kai draudimo išmoka išmokama apdraustajam, kuriam iki senatvės pensijos amžiaus, nustatyto gyvybės draudimo sutarties sudarymo metu galiojusiame Valstybinių socialinio draudimo pensijų įstatyme, yra likę ne daugiau kaip 5 metai,  ir draudimo įmokų už papildomą (savanorišką) sveikatos draudimą, kai draudimo objektas yra apdraustojo sveikatos priežiūros paslaugų apmokėjimas, ir pensijų įmokų į pensijų sąskaitą pensijų fonde suma, per mokestinį laikotarpį neviršijanti 25 procentų per mokestinį laikotarpį darbuotojui apskaičiuotų su darbo santykiais susijusių pajamų;
-Pastaba. 141 punktas taikomas apskaičiuojant ir deklaruojant 2013 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-251).
 
 15) gyventojo naudai kitų gyventojų mokamos gyvybės draudimo įmokos pagal gyvybės draudimo sutartis ir pensijų įmokos į pensijų sąskaitą pensijų fonde;
 
 16) pagal iki 2012 m. gruodžio 31 d. sudarytą pensijų kaupimo sutartį iš pensijų fondo gauta pensijų išmoka, jeigu pensijų kaupimo sutarties terminas yra ne trumpesnis kaip 5 metai ir išmoką gaunantis pensijų fondo dalyvis yra sulaukęs 55 metų arba išmokos gavimo momentu išmokos gavėjui yra nustatytas 0–25 procentų ar 30–40 procentų darbingumo lygis, taip pat gyventojui išstojus iš pensijų fondo ir neperėjus į kitą pensijų fondą išmokama suma, jeigu išstojama iš pensijų fondo ne anksčiau kaip praėjus 5 metams nuo pensijų kaupimo sutarties sudarymo dienos ir pensijų išmoką gaunantis pensijų fondo dalyvis yra sulaukęs 55 metų;
-Pastaba. 16 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2013 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 161) iš pensijų fondo gauta pensijų išmoka, jeigu pagal nuo 2013 m. sausio 1 d. sudarytą pensijų kaupimo sutartį šios sutarties terminas yra ne trumpesnis kaip 5 metai ir išmoką gaunančiam pensijų fondo dalyviui iki senatvės pensijos amžiaus, nustatyto pensijų kaupimo sutarties sudarymo metu galiojusiame Valstybinių socialinio draudimo pensijų įstatyme, yra likę ne daugiau kaip 5 metai arba išmokos gavimo momentu išmokos gavėjui yra nustatytas 0–25 procentų ar 30–40 procentų darbingumo lygis, taip pat gyventojui išstojus iš pensijų fondo ir neperėjus į kitą pensijų fondą išmokama suma, jeigu išstojama iš pensijų fondo ne anksčiau kaip praėjus 5 metams nuo pensijų kaupimo sutarties sudarymo dienos ir išmoką gaunančiam pensijų fondo dalyviui iki senatvės pensijos amžiaus, nustatyto pensijų kaupimo sutarties sudarymo metu galiojusiame Valstybinių socialinio draudimo pensijų įstatyme, yra likę ne daugiau kaip 5 metai;
-Pastaba. 161 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2013 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 17) pensijos ir rentos, gautos iš Lietuvos Respublikos valstybės, savivaldybių ir Valstybinio socialinio draudimo fondo biudžetų, taip pat iš tarptautinių organizacijų ir užsienio valstybių valstybinių fondų;
 
@@ -551,16 +546,12 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-1129](../../pakeitimai/2014/XII-1129.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13614
 
 201) palūkanos už ne nuosavybės vertybinius popierius (išskyrus asmens, susijusio su gyventoju darbo santykiais ar jų esmę atitinkančiais santykiais, išleistus ne nuosavybės vertybinius popierius, jeigu už šiuos ne nuosavybės vertybinius popierius asmuo, susijęs su gyventoju darbo santykiais ar jų esmę atitinkančiais santykiais, jam moka didesnes palūkanas negu kitiems tų pačių ne nuosavybės vertybinių popierių turėtojams), jeigu šie ne nuosavybės vertybiniai popieriai įsigyti iki 2013 m. gruodžio 31 d. ir pradėti išpirkti ne anksčiau kaip po 366 dienų nuo šių ne nuosavybės vertybinių popierių išleidimo dienos;
-Pastaba. 201 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 21) palūkanos už Europos ekonominės erdvės valstybių vyriausybių, taip pat Europos ekonominės erdvės valstybių politinių ar teritorijos administracinių padalinių vertybinius popierius, įsigytus iki 2013 m. gruodžio 31 d.;
-Pastaba. 21 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-427).
 
 22) Europos ekonominės erdvės valstybėse gautos palūkanos už jų bankuose ir kitose kredito įstaigose laikomus indėlius, sutartys dėl kurių sudarytos iki 2013 m. gruodžio 31 d.;
-Pastaba. 22 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-427).
 
 23) pajamos iš žemės ūkio veiklos, jeigu šias pajamas gaunantis gyventojas mokestiniu laikotarpiu neprivalo registruotis ir nėra įregistruotas pridėtinės vertės mokesčio mokėtoju;
-Pastaba. 23 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2011 metų ir vėlesnių mokestinių laikotarpių apmokestinamąsias pajamas. Apskaičiuojant ir deklaruojant pridėtinės vertės mokesčio mokėtojais savanoriškai įsiregistravusių gyventojų 2011 metų apmokestinamąsias pajamas, 23 punkte nustatyta lengvata taikoma, jeigu tas gyventojas 2011 m. gruodžio 31 d. nėra įregistruotas pridėtinės vertės mokesčio mokėtoju (Įstatymas Nr. XI-1152).
 
 24) gyventojų pajamos už parduodamas pačių surinktas miško gėrybes (grybus, uogas, riešutus, vaistažoles), neviršijančios 3 000 eurų per mokestinį laikotarpį;
 TAR pastaba. 24 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2015 metų ir vėlesnių metų mokestinių laikotarpių pajamas.
@@ -593,12 +584,14 @@ Straipsnio punkto pakeitimai:
 
 32) teismo priteistas arba pagal sutartį gautas išlaikymas;
 
-33) mokymo įstaigų studentų ir moksleivių stipendijos ir pašalpos, kurioms mokėti naudojamos Lietuvos Respublikos valstybės biudžeto ir savivaldybių biudžetų lėšos; taip pat vienetų (išskyrus pelno nesiekiančius vienetus) mokymo įstaigų studentams ir moksleiviams pagal vieneto, mokymo įstaigos ir studento ar moksleivio pasirašytas trišales sutartis mokamos stipendijos, skirtos studento ar moksleivio mokymosi ir pragyvenimo reikmėms apmokėti, jeigu stipendijos mokėjimo laikotarpiu stipendijos gavėjas nėra stipendiją mokančio vieneto daugiau kaip 10 procentų akcijų (dalių, pajų) savininkas, darbuotojas arba stipendiją mokančio vieneto daugiau kaip 10 procentų akcijų (dalių, pajų) savininko arba darbuotojo šeimos narys ir tokia stipendija nėra susijusi su stipendijos gavėjo šiems vienetams atliktais arba atliekamais darbais, suteiktomis arba teikiamomis paslaugomis, o metinė stipendijos suma neviršija 2 500 eurų per mokestinį laikotarpį;
-TAR pastaba. 33 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2015 metų ir vėlesnių metų mokestinių laikotarpių pajamas.
+33) mokyklų studentų ir mokinių stipendijos ir pašalpos, kurioms mokėti naudojamos Lietuvos Respublikos valstybės biudžeto ir savivaldybių biudžetų lėšos; taip pat vienetų (išskyrus pelno nesiekiančius vienetus) mokyklų studentams ir mokiniams pagal vieneto, mokyklos ir studento ar mokinio pasirašytas trišales sutartis mokamos stipendijos, skirtos studento ar mokinio mokymosi ir pragyvenimo reikmėms apmokėti, jeigu stipendijos mokėjimo laikotarpiu stipendijos gavėjas nėra stipendiją mokančio vieneto daugiau kaip 10 procentų akcijų (dalių, pajų) savininkas, darbuotojas arba stipendiją mokančio vieneto daugiau kaip 10 procentų akcijų (dalių, pajų) savininko arba darbuotojo šeimos narys ir tokia stipendija nėra susijusi su stipendijos gavėjo šiems vienetams atliktais arba atliekamais darbais, suteiktomis arba teikiamomis paslaugomis, o metinė stipendijos suma neviršija 2 500 eurų per mokestinį laikotarpį;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1129](../../pakeitimai/2014/XII-1129.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13614
+[Nr. XII-1573](../../pakeitimai/2015/XII-1573.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05687
 
-34) mokymo įstaigų studentų ir moksleivių stipendijos, kurioms mokėti naudojamos Lietuvos Respublikos ir užsienio valstybių įstatymų nustatyta tvarka įsteigtų pelno nesiekiančių vienetų lėšos, jeigu stipendijų mokėjimas yra numatytas šių vienetų veiklą reglamentuojančiuose teisės aktuose ir jeigu stipendijos gavėjas nėra stipendiją mokančio vieneto dalyvis, darbuotojas arba šio vieneto dalyvio arba darbuotojo šeimos narys, ir jeigu tokia stipendija nėra susijusi su stipendijos gavėjo šiems vienetams atliktais arba atliekamais darbais, suteiktomis arba teikiamomis paslaugomis;
+34) mokyklų studentų ir mokinių stipendijos, kurioms mokėti naudojamos Lietuvos Respublikos ir užsienio valstybių įstatymų nustatyta tvarka įsteigtų pelno nesiekiančių vienetų lėšos, jeigu stipendijų mokėjimas yra numatytas šių vienetų veiklą reglamentuojančiuose teisės aktuose ir jeigu stipendijos gavėjas nėra stipendiją mokančio vieneto dalyvis, darbuotojas arba šio vieneto dalyvio arba darbuotojo šeimos narys, ir jeigu tokia stipendija nėra susijusi su stipendijos gavėjo šiems vienetams atliktais arba atliekamais darbais, suteiktomis arba teikiamomis paslaugomis;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1573](../../pakeitimai/2015/XII-1573.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05687
 
 35) valstybės stipendija ir savivaldybių stipendijos;
 
@@ -652,14 +645,12 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-1129](../../pakeitimai/2014/XII-1129.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13614
 
 2. Šio straipsnio 1 dalies 7, 8, 9, 91, 10, 11, 12, 13, 14, 141, 15, 16, 161, 17, 18, 20, 201, 23, 24, 27, 28, 30, 32, 33, 34, 36, 39, 40, 42, 46 ir 53 punktuose nustatytos lengvatos, taip pat 26 punkte nustatyta lengvata dovanojimo būdu iš kitų negu sutuoktinis, vaikai (įvaikiai), tėvai (įtėviai), broliai, seserys, vaikaičiai ir seneliai gautoms pajamoms netaikomos, jeigu gyventojo atitinkamos pajamos gautos iš užsienio vienetų, įregistruotų ar kitaip organizuotų tikslinėse teritorijose, ar gyventojų, kurių nuolatinė gyvenamoji vieta yra tikslinėje teritorijoje.
-Pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 3. Šio straipsnio 1 dalies 14 punkto lengvata taikoma, kai įmokos mokamos pagal iki 2004 m. balandžio 30 d. sudarytas sutartis, kai įmokų gavėjas nėra tikslinėse teritorijose įregistruotas ar kitaip organizuotas užsienio vienetas, ir pagal nuo 2004 m. gegužės 1 d. sudarytas sutartis, kai įmokų gavėjas yra vienetas, įregistruotas ar kitaip organizuotas Europos ekonominės erdvės valstybėje.
 
 4. Šio straipsnio 1 dalies 141 punkte nustatyta lengvata taikoma, kai įmokų gavėjas yra vienetas, įregistruotas ar kitaip organizuotas Europos ekonominės erdvės valstybėje.
 
 5. Šio straipsnio 1 dalies 20 punkte nustatyta lengvata nenuolatiniam Lietuvos gyventojui gali būti taikoma tik mokestiniam laikotarpiui pasibaigus, teikiant metinę pajamų mokesčio deklaraciją.
-Pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 Straipsnio pakeitimai:
 Nr. IX-1252, 2002-12-10, Žin., 2002, Nr. 123-5539 (2002-12-24)
@@ -784,10 +775,8 @@ Straipsnio pakeitimai:
 1) turto įsigijimo kaina;
 
 2) su šio turto pardavimu arba kitokiu perleidimu nuosavybėn ar išvestinės finansinės priemonės realizavimu susiję teisės aktuose nustatyti privalomi mokėjimai.
-Pastaba. 1 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 2. Turto įsigijimo kainai priskiriamos išlaidos, patirtos įsigyjant turtą, įskaitant su šio turto įsigijimu susijusius teisės aktuose nustatytus privalomus mokėjimus, taip pat savo ar sutuoktinio lėšomis (įskaitant tam tikslui pasiskolintų lėšų sugrąžintą dalį) atlikto turto rekonstravimo ir (arba) kapitalinio remonto, kaip jie apibrėžti Lietuvos Respublikos statybos įstatyme, išlaidos. Tuo atveju, kai turtas yra pasigamintas paties gyventojo, turto įsigijimo kaina laikomos visos to turto pagaminimo, rekonstravimo ir (arba) kapitalinio remonto išlaidos (įskaitant tam tikslui pasiskolintų lėšų sugrąžintą dalį). Jeigu parduodamas ar kitaip perleidžiamas nuosavybėn turtas (ar jo dalis) yra ar kuriuo nors metu buvo priskirtas individualios veiklos turtui, jo įsigijimo kaina mažinama iš individualios veiklos pajamų atskaityta šio turto įsigijimo kainos dalimi. Jeigu gyventojas negali objektyviai pagrįsti, kuri konkreti (kada įsigyta) keliais sandoriais įgyto vienarūšio, individualiais požymiais neapibūdinto turto dalis perleidžiama, iš pajamų pirmiausia atskaitoma anksčiausiai už tokį turtą (jo dalį) sumokėta įsigijimo kaina (jos dalis).
-Pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-427).
 
 3. Leidžiama atimti tik tas sumas, kurios pagrindžiamos dokumentais, turinčiais visus Lietuvos Respublikos buhalterinės apskaitos įstatyme ir kituose teisės aktuose numatytus privalomus apskaitos dokumentų rekvizitus, ir (arba) galiojančiais sandoriais, ir (arba) užsienio vienetų bei gyventojų surašytais dokumentais, jei iš šių dokumentų galima nustatyti ūkinės operacijos turinį.
 
@@ -880,10 +869,8 @@ Straipsnio pakeitimai:
 1. Iš pajamų gali būti atimamos šios per mokestinį laikotarpį patirtos nuolatinio Lietuvos gyventojo išlaidos:
 
 1) savo, sutuoktinio arba savo nepilnamečių vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje), iki 18 metų ir vyresnių neįgaliųjų vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje, pilnamečių asmenų, kuriems iki pilnametystės buvo nustatyta nuolatinė globa (rūpyba) šeimoje), kuriems nustatytas specialusis nuolatinės slaugos poreikis, bei iki 18 metų ir vyresnių vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje, pilnamečių asmenų, kuriems iki pilnametystės buvo nustatyta nuolatinė globa (rūpyba) šeimoje), kuriems iki 2005 m. birželio 30 d. buvo nustatyta visiška negalia, naudai sumokėtos gyvybės draudimo įmokos pagal gyvybės draudimo sutartis, kuriose numatyta, kad draudimo išmoka išmokama ne tik įvykus draudžiamajam įvykiui, bet ir pasibaigus draudimo sutarties galiojimo terminui;
-Pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 2) savo, sutuoktinio, iki 18 metų ir vyresnių neįgaliųjų vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje), kuriems nustatytas specialusis nuolatinės slaugos poreikis, bei iki 18 metų ir vyresnių vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje, pilnamečių asmenų, kuriems iki pilnametystės buvo nustatyta nuolatinė globa (rūpyba) šeimoje), kuriems iki 2005 m. birželio 30 d. buvo nustatyta visiška negalia, naudai sumokėtos pensijų įmokos į pensijų fondus, profesinių pensijų fondų dalyvių asociacijų ir (ar) jiems analogiškų subjektų, veikiančių Europos ekonominės erdvės valstybėje, turimus pensijų fondus;
-Pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 3) už profesinį mokymą ir (ar) studijas, kuriuos baigus įgyjamas pirmas aukštasis išsilavinimas ir (ar) suteikiama pirma atitinkama kvalifikacija, taip pat už pirmas doktorantūros bei meno aspirantūros studijas nuolatinių Lietuvos gyventojų, kurie mokosi ar studijuoja, sumokėtos sumos. Jei už profesinį mokymą ar studijas sumokėta skolintomis lėšomis (tam tikslui paimta iš kredito įstaigos paskola), tai iš pajamų gali būti atimta per mokestinį laikotarpį grąžinta šios paskolos dalis.
 
@@ -925,7 +912,6 @@ PAJAMŲ MOKESČIO APSKAIČIAVIMO, MOKĖJIMO, DEKLARAVIMO IR GRĄŽINIMO TVARKA
 2. A klasės pajamoms priskiriamos:
 
 1) iš Lietuvos vieneto, iš užsienio vieneto per jo nuolatinę buveinę ir iš nenuolatinio Lietuvos gyventojo per jo nuolatinę bazę gautos pajamos, išskyrus azartinių lošimų ir loterijų laimėjimus, pajamas, gautas kaip atlygis teikiant paslaugas pagal paslaugų kvitą, kai šių paslaugų teikimą nustato Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymas, neribotos civilinės atsakomybės vieneto dalyvio, kuris yra nuolatinis Lietuvos gyventojas, pajamas, gautas iš šio neribotos civilinės atsakomybės vieneto, mažosios bendrijos nario, kuris yra nuolatinis Lietuvos gyventojas, pajamas, gautas iš šios mažosios bendrijos, pajamas iš išvestinių finansinių priemonių realizavimo ir šiame punkte nenurodytas palūkanas, individualios veiklos pajamas, taip pat pajamas iš ne individualios veiklos turto ir individualios veiklos turtui priskirto nekilnojamojo pagal prigimtį daikto pardavimo ar kitokio perleidimo nuosavybėn. Iš Lietuvos vieneto, iš užsienio vieneto per jo nuolatinę buveinę ir iš nenuolatinio Lietuvos gyventojo per jo nuolatinę bazę gautos sporto veiklos, atlikėjo veiklos pajamos, kitos veiklos pajamos, kurias gyventojui išmoka su juo darbo santykiais ar jų esmę atitinkančiais santykiais susijęs asmuo, nenuolatinių Lietuvos gyventojų pajamos, gautos už parduotą ar kitaip perleistą nuosavybėn nekilnojamąjį daiktą, esantį Lietuvoje, arba kilnojamąjį daiktą, jeigu šios rūšies daiktui pagal Lietuvos Respublikos teisės aktus privaloma teisinė registracija ir šis daiktas yra (ar privalo būti) įregistruotas Lietuvoje, nenuolatinių Lietuvos gyventojų palūkanos, gautos iš Lietuvos vieneto, iš užsienio vieneto per jo nuolatinę buveinę ir iš nenuolatinio Lietuvos gyventojo per jo nuolatinę bazę, ir gyventojų individualios ir ne individualios veiklos pajamos už parduotą arba kitaip perleistą nuosavybėn nenukirstą mišką, apvaliąją medieną, netauriųjų metalų laužą taip pat priskiriamos A klasės pajamoms ir
-Pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 2) iš nuolatinio Lietuvos gyventojo gautos su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos, sporto veiklos pajamos, atlikėjo veiklos pajamos, palūkanos ir honorarai, taip pat iš nuolatinio Lietuvos gyventojo, vykdančio individualią netauriųjų metalų laužo supirkimo veiklą, už parduotą arba kitaip perleistą nuosavybėn netauriųjų metalų laužą gautos individualios ir ne individualios veiklos pajamos.
 
@@ -1069,7 +1055,6 @@ Straipsnio pakeitimai:
 perskaičiavimas
 
 1. Gyventojas, gavęs pajamų iš Lietuvos vienetų, iš užsienio vienetų per jų nuolatines buveines arba iš nenuolatinių Lietuvos gyventojų per jų nuolatines bazes už kilnojamojo daikto, jeigu šios rūšies daiktui pagal Lietuvos Respublikos teisės aktus privaloma teisinė registracija ir šis daiktas yra (ar privalo būti) įregistruotas Lietuvoje, už nekilnojamojo daikto, esančio Lietuvoje, pardavimą arba kitokį perleidimą nuosavybėn, taip pat ne individualios veiklos pajamų už nenukirsto miško, apvaliosios medienos pardavimą arba kitokį perleidimą nuosavybėn, nuo kurių šio Įstatymo 23 straipsnio nustatyta tvarka buvo išskaičiuotas pajamų mokestis, turi teisę kreiptis į mokesčio administratorių dėl pajamų mokesčio už parduotą daiktą perskaičiavimo, t. y. kad būtų apskaičiuojamas pajamų mokestis iš gautų pajamų atėmus šio Įstatymo 19 straipsnyje nustatytas išlaidas.
-Pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2014 metų ir vėlesnių mokestinių laikotarpių pajamas (Įstatymas Nr. XII-663).
 
 2. Mokesčio administratorius perskaičiuoja pajamų mokestį tik tuo atveju, kai pateikiami šio Įstatymo 19 straipsnio reikalavimus atitinkantys išlaidas pagrindžiantys dokumentai.
 
@@ -1667,3 +1652,8 @@ Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 27 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1465](../../pakeitimai/2014/XII-1129.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21225
 Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 2 ir 18 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1573](../../pakeitimai/2015/XII-1573.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05687
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 straipsnio pakeitimo įstatymas
