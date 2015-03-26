@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2014-04-03, i. k. 2014-04033
+
 LIETUVOS RESPUBLIKOS
 CENTRALIZUOTAI VALDOMO VALSTYBĖS TURTO VALDYTOJO
 ĮSTATYMAS
@@ -33,7 +35,9 @@ Vilnius
 
 3) išieško skolas valstybei ir administruoja pagal pavedimo sutartis su Lietuvos Respublikos finansų ministerija (toliau – Finansų ministerija) perduotas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus;
 
-4) rengia valstybei nuosavybės teise priklausančio turto valdymo ataskaitą.
+4) rengia valstybei nuosavybės teise priklausančio turto valdymo ataskaitą;
+
+5) atlieka valstybės įmonių, akcinių bendrovių ir uždarųjų akcinių bendrovių, kuriose valstybei nuosavybės teise priklausančios akcijos suteikia daugiau kaip 1/2 balsų visuotiniame akcininkų susirinkime, (toliau – valstybės valdomos įmonės) valdymo politikos įgyvendinimą koordinuojančios institucijos funkciją.
 
 2. Įmonė, įgyvendindama centralizuotą valstybės nekilnojamojo turto valdymą:
 
@@ -84,6 +88,25 @@ Vilnius
 5) parduoda reikalavimo teises pagal jai perduotas išieškoti skolas Vyriausybės nustatyta viešo aukciono tvarka;
 
 6) atlieka kitas įstatymų nustatytas funkcijas, susijusias su skolų valstybei išieškojimu ir paskolų, valstybės garantijų ir kitų turtinių įsipareigojimų administravimu.
+
+5. Įmonė, atlikdama valstybės valdomų įmonių valdymo politikos įgyvendinimą koordinuojančios institucijos funkciją:
+
+1) turi teisę iš institucijų, įgyvendinančių valstybės, kaip juridinio asmens dalyvio, teises ir pareigas valstybės valdomose įmonėse, gauti informaciją apie šių įmonių veiklą, jų rezultatus ir sprendimus, susijusius su šių įmonių valdymu, valstybei įgyvendinant turtines ir neturtines teises; gavusi šią informaciją stebi ir analizuoja, kaip šios įmonės laikosi teisės aktuose joms nustatytų reikalavimų;
+
+2) rengia ir viešai skelbia apibendrinamąsias ataskaitas apie valstybės valdomas įmones ir jų veiklą;
+
+3) konsultuoja institucijas, įgyvendinančias valstybės, kaip juridinio asmens dalyvio, teises ir pareigas valstybės valdomose įmonėse, dėl šių įmonių veiksmingo valdymo, strategijų įgyvendinimo, ilgalaikių ir trumpalaikių tikslų ir pasiektų konkrečių rodiklių įgyvendinimo rezultatų ir teikia rekomendacijas dėl šių rodiklių gerinimo;
+
+4) konsultuoja ir teikia metodinę pagalbą valstybės valdomoms įmonėms dėl strategijų rengimo ir valstybės valdomų įmonių valdymo tobulinimo;
+
+5) teikia siūlymus institucijoms, įgyvendinančioms valstybės, kaip juridinio asmens dalyvio, teises ir pareigas valstybės valdomose įmonėse, dividendų ar pelno įmokų nustatymo klausimais;
+
+6) teikia siūlymus institucijoms, įgyvendinančioms valstybės, kaip juridinio asmens dalyvio, teises ir pareigas valstybės valdomose įmonėse, dėl šių įmonių atliekamų nekomercinių funkcijų;
+
+7) atlieka kitas Vyriausybės nutarimuose jai priskirtas funkcijas, susijusias su valstybės valdomų įmonių valdymo politikos įgyvendinimo koordinavimu.
+
+Straipsnio pakeitimai:
+[Nr. XII-1591](../../pakeitimai/2015/XII-1591.md), 2015-03-26, paskelbta TAR 2015-03-31, i. k. 2015-04841
 
 5 straipsnis. Įmonės valdymas
 
@@ -250,3 +273,10 @@ Vilnius
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                             Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1591](../../pakeitimai/2015/XII-1591.md), 2015-03-26, paskelbta TAR 2015-03-31, i. k. 2015-04841
+Lietuvos Respublikos centralizuotai valdomo valstybės turto valdytojo įstatymo Nr. XII-791 4 straipsnio pakeitimo įstatymas
