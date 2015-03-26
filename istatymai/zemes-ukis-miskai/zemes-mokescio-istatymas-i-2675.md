@@ -7,9 +7,6 @@ Lietuvos respublikos
 žemės mokesčio
 Į S T A T Y M A S
 
-1992 m. birželio 25 d. Nr. I-2675
-Vilnius
-
 I SKYRIUS
 BENDROSIOS NUOSTATOS
 
@@ -99,7 +96,9 @@ Straipsnio punkto pakeitimai:
 
 2) mėgėjiško sodo teritorijoje esanti bendrojo naudojimo žemė;
 
-3) fiziniams asmenims, kurių šeimose mokestinio laikotarpio pradžioje nėra darbingų asmenų ir kuriems nustatytas 0–40 procentų darbingumo lygis arba kurie yra sukakę senatvės pensijos amžių ar yra nepilnamečiai, priklausančio žemės sklypo plotas, neviršijantis savivaldybių tarybų iki einamojo mokestinio laikotarpio rugsėjo 1 dienos nustatyto neapmokestinamojo žemės sklypo dydžio. Fiziniam asmeniui nuosavybės teise priklausantys keli žemės sklypai, esantys tos pačios savivaldybės teritorijos vietovėse (vietovėje), kurioms (kuriai) nustatytas vienodas neapmokestinamasis žemės sklypo dydis, šiuo atveju laikomi vienu žemės sklypu. Jeigu fizinis asmuo turi teisę į mokesčio lengvatą ir turi ne vieną žemės sklypą, taikoma didžiausia lengvata vienam žemės sklypui. Taikant šią nuostatą, šeima laikomi sutuoktiniai, asmenys, vieni auginantys vaikus (įvaikius), ir su jais gyvenantys jų vaikai (įvaikiai, posūniai, podukros), iki jiems sukaks 18 metų, o prie darbingų asmenų nepriskiriami švietimo įstaigų dieninių skyrių moksleiviai ir studentai;
+3) fiziniams asmenims, kurių šeimose mokestinio laikotarpio pradžioje nėra darbingų asmenų ir kuriems nustatytas 0–40 procentų darbingumo lygis arba kurie yra sukakę senatvės pensijos amžių ar yra nepilnamečiai, priklausančio žemės sklypo plotas, neviršijantis savivaldybių tarybų iki einamojo mokestinio laikotarpio rugsėjo 1 dienos nustatyto neapmokestinamojo žemės sklypo dydžio. Fiziniam asmeniui nuosavybės teise priklausantys keli žemės sklypai, esantys tos pačios savivaldybės teritorijos vietovėse (vietovėje), kurioms (kuriai) nustatytas vienodas neapmokestinamasis žemės sklypo dydis, šiuo atveju laikomi vienu žemės sklypu. Jeigu fizinis asmuo turi teisę į mokesčio lengvatą ir turi ne vieną žemės sklypą, taikoma didžiausia lengvata vienam žemės sklypui. Taikant šią nuostatą, šeima laikomi sutuoktiniai, asmenys, vieni auginantys vaikus (įvaikius), ir su jais gyvenantys jų vaikai (įvaikiai, posūniai, podukros), iki jiems sukaks 18 metų, o prie darbingų asmenų nepriskiriami mokyklų mokiniai ir aukštųjų mokyklų studentai, studijuojantys pagal dieninės ir nuolatinės studijų formų programas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1578](../../pakeitimai/2015/XII-1578.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05692
 
 4) nacionalinių parkų, regioninių parkų, kraštovaizdžio, kultūrinių, geologinių, geomorfologinių, botaninių, zoologinių, botaninių-zoologinių, hidrografinių ir pedologinių draustinių teritorijų ir jų apsaugos zonų žemė, išskyrus minėtose teritorijose esančias žemės ūkio naudmenas, taip pat užstatytų teritorijų, kelių ir vandenų užimtą žemę;
 
@@ -198,7 +197,9 @@ MOKESČIO ĮSKAITYMAS
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                        VYTAUTAS LANDSBERGIS
-______________
+
+Vilnius, 1992 m. birželio 25 d.
+Nr. I-2675
 
 Pakeitimai:
 
@@ -250,4 +251,9 @@ Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 2, 6 ir 9 straipsni�
 10.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1133](../../pakeitimai/2014/XII-1133.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13466
+Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 8 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1578](../../pakeitimai/2015/XII-1578.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05692
 Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 8 straipsnio pakeitimo įstatymas
