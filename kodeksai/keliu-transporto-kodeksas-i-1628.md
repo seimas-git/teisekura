@@ -388,7 +388,9 @@ Straipsnio dalies pakeitimai:
 [Nr. X-476](../pakeitimai/2005/X-476.md), 2005-12-23, Žin., 2005, Nr. 153-5643 (2005-12-31), i. k. 1051010ISTA000X-476
 [Nr. XI-573](../pakeitimai/2009/XI-573.md), 2009-12-17, Žin., 2009, Nr. 154-6952 (2009-12-28), i. k. 1091010ISTA00XI-573
 
-5. Specialūs reisai – reisai, kai vežamos specialios keleivių grupės (darbininkų – į darbovietes ir iš jų, moksleivių – į mokyklas ir iš jų ir pan.).
+5. Specialūs reisai – reisai, kai vežamos specialios keleivių grupės (darbininkų – į darbovietes ir iš jų, mokinių – į mokyklas ir iš jų ir pan.).
+Straipsnio dalies pakeitimai:
+[Nr. XII-1574](../pakeitimai/2015/XII-1574.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05688
 
 6. Vietinio (miesto) susisiekimo maršrutas – nustatyta gatvių (kelių) trasa, kuria keleiviai vežami miesto teritorijoje.
 
@@ -935,3 +937,8 @@ Lietuvos Respublikos kelių transporto kodekso 38 straipsnio pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-266](../pakeitimai/2013/XII-266.md), 2013-05-07, Žin., 2013, Nr. 54-2671 (2013-05-25), i. k. 1131010ISTA0XII-266
 Lietuvos Respublikos kelių transporto kodekso 21, 56 straipsnių ir priedo pakeitimo ir papildymo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1574](../pakeitimai/2015/XII-1574.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05688
+Lietuvos Respublikos kelių transporto kodekso 18 straipsnio pakeitimo įstatymas
