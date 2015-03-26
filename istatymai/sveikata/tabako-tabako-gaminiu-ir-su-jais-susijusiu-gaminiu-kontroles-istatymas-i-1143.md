@@ -542,6 +542,10 @@ Straipsnio pakeitimai:
 
 5) restoranuose, kavinėse, baruose, kitose viešojo maitinimo įstaigose, klubuose, diskotekose, interneto kavinėse (interneto klubuose ir pan.), lošimo namuose (kazino), automatų ar bingo salonuose, kitose laisvalaikio praleidimo įstaigose, patalpose, kuriose vyksta sporto varžybos ar kiti renginiai, ir kitose žmonėms aptarnauti skirtose patalpose, išskyrus specialiai įrengtus cigarų ir (ar) pypkių klubus. Cigarų ir (ar) pypkių klubų įrengimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija;
 
+6) transporto priemonių salonuose, jeigu juose yra asmenų iki 18 metų ir (ar) nėščių moterų.
+Papildyta straipsnio punktu:
+[Nr. XII-1594](../../pakeitimai/2015/XII-1594.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05704
+
 2. Neteko galios nuo 2007-01-01.
 
 3. Savivaldybių tarybos turi teisę uždrausti rūkyti viešose (parkuose, skveruose ir kt.) ir kitose jų valdymo kompetencijai priklausančiose vietose.
@@ -970,3 +974,8 @@ Lietuvos Respublikos tabako kontrolės įstatymo Nr. I-1143 19 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1738](../../pakeitimai/2015/XII-1738.md), 2015-05-21, paskelbta TAR 2015-05-27, i. k. 2015-08130
 Lietuvos Respublikos tabako kontrolės įstatymo Nr. I-1143 14 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1594](../../pakeitimai/2015/XII-1594.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05704
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 19 straipsnio pakeitimo įstatymas
