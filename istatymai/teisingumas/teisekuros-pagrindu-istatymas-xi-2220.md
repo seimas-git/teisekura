@@ -123,7 +123,9 @@ BENDROSIOS NUOSTATOS
 
 6) kiti Seimo priimti teisės aktai;
 
-7) Lietuvos Respublikos tarptautinės sutartys;
+7) Lietuvos Respublikos tarptautinės sutartys, išskyrus Europos Sąjungos ir Lietuvos Respublikos, kaip Europos Sąjungos valstybės narės, atstovaujančių vienai tarptautinės sutarties šaliai, tarptautines sutartis, kurios lietuvių kalba skelbiamos Europos Sąjungos oficialiajame leidinyje, ir Lietuvos Respublikos užsienio reikalų ministerijos teikiami pranešimai dėl visų Lietuvos Respublikos tarptautinių sutarčių įsigaliojimo, galiojimo, pakeitimo, laikino taikymo, sustabdymo, nutraukimo, prieštaravimo sutarties pakeitimui ar išlygoms;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1411](../../pakeitimai/2014/XII-1411.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20435
 
 8) Respublikos Prezidento dekretai ir potvarkiai;
 
@@ -341,13 +343,19 @@ TEISĖS AKTŲ PRIĖMIMAS, PASIRAŠYMAS, REGISTRAVIMAS, SKELBIMAS IR ĮSIGALIOJIM
 
 1. Šio įstatymo 6 straipsnio 2 dalies 1–18 punktuose nurodyti teisės aktai registruojami ir oficialiai skelbiami Teisės aktų registre.
 
-2. Teisės aktų nustatytus įgaliojimus turinčio subjekto pasirašytas teisės aktas, kuris yra Teisės aktų registro objektas, ne vėliau kaip kitą darbo dieną po pasirašymo įregistruojamas ir paskelbiamas Teisės aktų registre.
+2. Teisės aktų nustatytus įgaliojimus turinčio subjekto pasirašytas teisės aktas, kuris yra Teisės aktų registro objektas, ne vėliau kaip kitą darbo dieną po pasirašymo įregistruojamas ir paskelbiamas Teisės aktų registre, išskyrus šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodytus Teisės aktų registro objektus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1411](../../pakeitimai/2014/XII-1411.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20435
 
 3. Teisės akto įregistravimas ir paskelbimas Teisės aktų registre laikomas oficialiu teisės akto paskelbimu. Šio įstatymo 20 straipsnio 12 dalyje numatytų teisės aktų ir jais patvirtintų teritorijų planavimo dokumentų įregistravimas ir paskelbimas Lietuvos Respublikos teritorijų planavimo dokumentų registre laikomas oficialiu jų paskelbimu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-415](../../pakeitimai/2013/XII-415.md), 2013-06-27, Žin., 2013, Nr. 76-3832 (2013-07-16), i. k. 1131010ISTA0XII-415
 
 4. Pasirašytus teisės aktus saugo jį priėmęs subjektas šio subjekto nustatyta tvarka. Vieną atspausdintą elektroniniu parašu pasirašyto teisės akto egzempliorių saugo teisės aktą priėmęs subjektas šio subjekto nustatyta tvarka.
+
+5. Šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodyti Teisės aktų registro objektai Teisės aktų registre skelbiami Lietuvos Respublikos užsienio reikalų ministerijos teikimu.
+Papildyta straipsnio dalimi:
+[Nr. XII-1411](../../pakeitimai/2014/XII-1411.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20435
 
 20 straipsnis. Teisės aktų įsigaliojimas
 
@@ -551,3 +559,8 @@ Lietuvos Respublikos teisėkūros pagrindų įstatymo 19, 20 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1539](../../pakeitimai/2015/XII-1539.md), 2015-03-12, paskelbta TAR 2015-03-18, i. k. 2015-03950
 Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 26 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1411](../../pakeitimai/2014/XII-1411.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20435
+Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 6 ir 19 straipsnių pakeitimo įstatymas
