@@ -73,7 +73,9 @@ BAUSMIŲ VYKDYMO PRINCIPAI
 
 5 straipsnis. Teisėtumo principas
 
-1. Bausmės vykdymo pagrindas yra tik įsiteisėjęs apkaltinamasis Lietuvos Respublikos teismo nuosprendis. Lietuvos Respublikos tarptautinių sutarčių numatytais atvejais bausmės vykdymo pagrindu yra užsienio valstybės teismo arba tarptautinės teisminės institucijos įsiteisėjęs apkaltinamasis nuosprendis (sprendimas).
+1. Bausmės vykdymo pagrindas yra tik įsiteisėjęs apkaltinamasis Lietuvos Respublikos teismo nuosprendis. Lietuvos Respublikos tarptautinių sutarčių ir Lietuvos Respublikos įstatymų numatytais atvejais bausmės vykdymo pagrindu yra užsienio valstybės teismo arba tarptautinės teisminės institucijos įsiteisėjęs apkaltinamasis nuosprendis (sprendimas).
+Straipsnio dalies pakeitimai:
+[Nr. XII-1323](../pakeitimai/2014/XII-1323.md), 2014-11-13, paskelbta TAR 2014-11-21, i. k. 2014-17300
 
 2. Nuteistų asmenų teisių bei laisvių apribojimus ir nuteistų asmenų pareigas nustato tik Lietuvos Respublikos įstatymai.
 
@@ -1153,7 +1155,9 @@ Laisvės atėmimo bausmę atliekantys nuteistieji turi teisę Civilinio kodekso 
 
 1. Laisvės atėmimo bausmę atliekantys nuteistieji užsieniečiai turi teisę per Lietuvos Respublikos užsienio reikalų ministeriją palaikyti ryšius su savo valstybių diplomatinėmis atstovybėmis ir konsulinėmis įstaigomis bei tarptautinėmis organizacijomis.
 
-2. Lietuvos Respublikos tarptautinių sutarčių numatytais atvejais ir tvarka nuteistieji užsieniečiai, kuriems paskirta laisvės atėmimo bausmė, gali būti perduoti bausmės atlikti į kitą valstybę.
+2. Lietuvos Respublikos tarptautinių sutarčių ir Lietuvos Respublikos įstatymų numatytais atvejais ir tvarka nuteistieji užsieniečiai, kuriems paskirta laisvės atėmimo bausmė, gali būti perduoti bausmei atlikti į kitą valstybę.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1323](../pakeitimai/2014/XII-1323.md), 2014-11-13, paskelbta TAR 2014-11-21, i. k. 2014-17300
 
 110 straipsnis. Specialiosios nuteistųjų, kuriems paskirta laisvės atėmimo bausmė, pareigos
 
