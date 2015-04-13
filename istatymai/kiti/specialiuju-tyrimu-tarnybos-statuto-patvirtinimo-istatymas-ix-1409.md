@@ -636,7 +636,9 @@ Nr. X-121, 2005-02-15, Žin., 2005, Nr. 28-873 (2005-02-26)
 
 31 straipsnis. Kompensacijos ir pašalpos
 
-1. Tarnybos pareigūnui žuvus dėl tarnybos Specialiųjų tyrimų tarnyboje, jo šeimai – vaikams (įvaikiams), kol jiems sueis 18 metų, taip pat vaikams (įvaikiams), kurie mokosi nustatyta tvarka įregistruotų mokymo įstaigų dieniniuose skyriuose, kol jiems sueis 24 metai, sutuoktiniui, žuvusiojo vaikams, gimusiems po jo mirties, tėvui ar motinai – bei nedarbingiems asmenims, kurie buvo žuvusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo pareigūno mirties lygiomis dalimis išmokama 120 mėnesių darbo užmokesčio dydžio vienkartinė kompensacija. Tarnybos pareigūnas, žuvęs dėl tarnybos Specialiųjų tyrimų tarnyboje, laidojamas valstybės lėšomis.
+1. Tarnybos pareigūnui žuvus dėl tarnybos Specialiųjų tyrimų tarnyboje, jo šeimai – vaikams (įvaikiams), kol jiems sueis 18 metų, taip pat vaikams (įvaikiams), kurie mokosi nustatyta tvarka įregistruotose bendrojo ugdymo mokyklose, profesinio mokymo įstaigose, aukštosiose mokyklose pagal dieninės, nuolatinės ar ištęstinės studijų formų programas, kol jiems sueis 24 metai, sutuoktiniui, žuvusiojo vaikams, gimusiems po jo mirties, tėvui ar motinai – bei nedarbingiems asmenims, kurie buvo žuvusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo pareigūno mirties lygiomis dalimis išmokama 120 mėnesių darbo užmokesčio dydžio vienkartinė kompensacija. Tarnybos pareigūnas, žuvęs dėl tarnybos Specialiųjų tyrimų tarnyboje, laidojamas valstybės lėšomis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1585](../../pakeitimai/2015/XII-1585.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05700
 
 2. Tarnybos pareigūną pripažinus nežinia kur esančiu ar paskelbus žuvusiu, laikoma, kad jis yra pripažintas nežinia kur esančiu ar paskelbtas žuvusiu dėl tarnybos, jeigu neįrodyta kitaip, ir jo šeimai bei nedarbingiems asmenims, kurie buvo jo išlaikomi arba nurodytą dieną turėjo teisę gauti jo išlaikymą, nuo tarnybos pareigūno pripažinimo nežinia kur esančiu ar jo paskelbimo žuvusiu dienos kas mėnesį lygiomis dalimis mokama jo vidutinio darbo užmokesčio pašalpa, neviršijant 120 mėnesių darbo užmokesčio dydžio sumos.
 
@@ -823,3 +825,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1165](../../pakeitimai/2014/XII-1165.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13587
 Lietuvos Respublikos specialiųjų tyrimų tarnybos statuto 11, 12, 27, 28 ir 31 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1585](../../pakeitimai/2015/XII-1585.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05700
+Lietuvos Respublikos specialiųjų tyrimų tarnybos statuto 31 straipsnio pakeitimo įstatymas
