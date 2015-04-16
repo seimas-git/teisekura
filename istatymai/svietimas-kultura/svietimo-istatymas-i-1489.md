@@ -986,6 +986,10 @@ MOKINIO, TĖVŲ (globėjų, rūpintojų), MOKYTOJO IR KITO ŠVIETIMO TEIKĖJO TE
 
 3. Švietimo ir mokslo ministerija kiekvienais metais paskelbia pranešimą apie švietimo sistemos būklę šalyje ir regionuose.
 
+4. Asmens duomenys Švietimo valdymo informacinėje sistemoje tvarkomi Vyriausybės tvirtinamuose Švietimo valdymo informacinės sistemos nuostatuose nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
+
 54 straipsnis. Švietimo planavimas
 
 1. Švietimo planavimo paskirtis – įvertinus švietimo būklę ir atsižvelgus į visuomenės švietimo poreikius, nustatyti ilgalaikius ir trumpalaikius švietimo tikslus ir uždavinius, apibrėžti prioritetus ir priemones uždaviniams vykdyti.
@@ -1022,7 +1026,9 @@ Vyriausybė:
 
 3) teikti Vyriausybei siūlymus ir nutarimų projektus: dėl įstatymų ir kitų teisės aktų rengimo bei tobulinimo; dėl švietimo finansavimo, mokyklų materialinės bazės, disponavimo mokyklų turtu;
 
-4) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka tvarkyti Studijų,  mokymo programų ir kvalifikacijų registrą, steigti ir tvarkyti kvalifikacijos tobulinimo programų ir renginių, švietimo ir mokslo institucijų, licencijų, išsilavinimo pažymėjimų blankų, diplomų, atestatų ir kvalifikacijos pažymėjimų, mokinių, studentų, mokytojų registrus ir valstybės švietimo informacines sistemas;
+4) valdyti Studijų, mokymo programų ir kvalifikacijų registrą, steigti ir valdyti žinybinius registrus ir valstybės informacines sistemas ir valdyti valstybės informacinėse sistemose tvarkomus asmens duomenis;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
 
 5) koordinuoti savivaldybių administracijų švietimo padalinių veiklą įgyvendinant valstybės švietimo politiką, teikti Vyriausybei tvirtinti bendruosius jų nuostatus; nustatyti kvalifikacinius reikalavimus savivaldybių administracijų švietimo padalinių vadovams ir specialistams;
 
@@ -1047,6 +1053,32 @@ Vyriausybė:
 15) rūpintis lietuvių kalbos mokymu ir mokymu lietuvių kalba užsienio valstybėse; analizuoti, ar tinkamai naudojamos švietimui skirtos valstybės biudžeto lėšos, atsiskaityti visuomenei už bendrąją švietimo būklę šalyje ir atlikti kitas įstatymų ir Vyriausybės nustatytas funkcijas;
 
 16) konkurso tvarka skirti biudžeto lėšas įstaigoms, įmonėms ir organizacijoms, vykdančioms švietimo, mokslo, kultūros ir sporto programas, projektus.
+
+561 straipsnis. Studijų, mokymo programų ir kvalifikacijų registras
+
+1. Studijų, mokymo programų ir kvalifikacijų registras yra valstybės registras.
+
+2. Studijų, mokymo programų ir kvalifikacijų registre registruojamos formaliojo švietimo programos, kvalifikacijos, profesiniai standartai ir profesinio rengimo standartai.
+
+3. Studijų, mokymo programų ir kvalifikacijų registro valdytoja yra Švietimo ir mokslo ministerija.
+
+4. Studijų, mokymo programų ir kvalifikacijų registro tvarkytojas (tvarkytojai) skiriamas (skiriami) Vyriausybės priimtu teisės aktu, kuriuo tvirtinami Studijų, mokymo programų ir kvalifikacijų registro nuostatai. Studijų, mokymo programų ir kvalifikacijų registro nuostatuose nurodomos konkrečios registro tvarkytojo (tvarkytojų) funkcijos.
+
+5. Studijų, mokymo programų ir kvalifikacijų registro duomenys tvarkomi ir saugomi vadovaujantis šiuo įstatymu, šio registro nuostatais ir kitais teisės aktais.
+
+Papildyta straipsniu:
+[Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
+
+562 straipsnis. Švietimo valdymo informacinė sistema
+
+1. Švietimo valdymo informacinė sistema yra valstybės informacinė sistema, skirta teikti duomenis ir informaciją, reikalingą švietimo subjektams analizuoti ir vertinti švietimo būklę įvairiais aspektais, prognozuoti švietimo kaitą, priimti duomenimis pagrįstus sprendimus ir vykdyti švietimo kokybę laiduojantį valdymą.
+
+2. Švietimo valdymo informacinės sistemos valdytoja yra Švietimo ir mokslo ministerija.
+
+3. Švietimo valdymo informacinės sistemos tvarkytojas (tvarkytojai) skiriamas (skiriami) teisės aktu, kuriuo tvirtinami Švietimo valdymo informacinės sistemos nuostatai. Švietimo valdymo informacinės sistemos nuostatuose nurodomos konkrečios Švietimo valdymo informacinės sistemos tvarkytojo (tvarkytojų) funkcijos.
+
+Papildyta straipsniu:
+[Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
 
 57 straipsnis. Ministerijų, Seimui atskaitingų valstybės institucijų ir Vyriausybės įstaigų įgaliojimai švietimo valdymo srityje
 
@@ -1486,3 +1518,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1614](../../pakeitimai/2015/XII-1614.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06359
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 22 ir 67 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 53, 56 straipsnių pakeitimo ir Įstatymo papildymo 56-1, 56-2 straipsniais įstatymas
