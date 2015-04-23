@@ -5744,7 +5744,9 @@ Straipsnio pakeitimai:
 
 2. Jeigu šio straipsnio 1 dalyje nurodytos aplinkybės paaiškėja privataus kaltinimo bylos proceso metu, iki įrodymų tyrimo pradžios, prokuroras privalo pateikti teismui rašytinį pareiškimą, kad šioje byloje palaikys valstybinį kaltinimą. Šiuo atveju byla perduodama prokurorui. Ikiteisminis bylos tyrimas ir bylos nagrinėjimas teisme vyksta bendra tvarka.
 
-3. Jeigu Lietuvos Respublikos baudžiamojo kodekso 148, 152 ir 165 straipsniuose numatytos nusikalstamos veikos turi smurto artimoje aplinkoje požymių, ikiteisminis tyrimas pradedamas, nesvarbu, ar yra nukentėjusiojo skundas arba jo teisėto atstovo pareiškimas. Dėl šių veikų privaloma pradėti baudžiamąjį procesą bendra tvarka.
+3. Jeigu Lietuvos Respublikos baudžiamojo kodekso 140 straipsnio 1 dalyje, 148, 152 ir 165 straipsniuose numatytos nusikalstamos veikos turi smurto artimoje aplinkoje požymių, ikiteisminis tyrimas pradedamas, nesvarbu, ar yra nukentėjusiojo skundas arba jo teisėto atstovo pareiškimas. Dėl šių veikų privaloma pradėti baudžiamąjį procesą bendra tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1650](../pakeitimai/2015/XII-1650.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06589
 
 4. Ikiteisminis tyrimas dėl nusikalstamų veikų, numatytų šio Kodekso 407 straipsnyje, atliekamas bendra tvarka, jeigu nusikalstamos veikos padarymu įtariamas asmuo nėra žinomas.
 
@@ -6779,3 +6781,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 71 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1325](../pakeitimai/2014/XII-1295--2015-04-01.md), 2014-11-13, paskelbta TAR 2014-11-21, i. k. 2014-17304
 Lietuvos Respublikos baudžiamojo proceso kodekso 1, 73, 121, 122, 342 straipsnių ir priedo pakeitimo ir Kodekso papildymo 365-5 straipsniu įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1650](../pakeitimai/2015/XII-1650.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06589
+Lietuvos Respublikos baudžiamojo proceso kodekso 409 straipsnio pakeitimo įstatymas
