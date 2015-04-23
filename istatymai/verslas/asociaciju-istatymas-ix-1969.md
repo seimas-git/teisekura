@@ -124,7 +124,9 @@ ASOCIACIJOS VALDYMAS
 
 4) nustato asociacijos narių stojamųjų įnašų dydį ir narių mokesčių dydį, jų mokėjimo tvarką, jei asociacijos įstatuose mokėjimo tvarka nenustatyta;
 
-5) tvirtina asociacijos metinę finansinę atskaitomybę;
+5) per 4 mėnesius nuo finansinių metų pabaigos tvirtina asociacijos metinių finansinių ataskaitų rinkinį;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1653](../../pakeitimai/2015/XII-1653.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06557
 
 6) priima sprendimą dėl asociacijos pertvarkymo ar pabaigos (reorganizavimo ar likvidavimo);
 
@@ -152,7 +154,9 @@ Straipsnio dalies pakeitimai:
 
 1. Valdymo organas veikia asociacijos vardu, kai yra santykių su kitais asmenimis, taip pat sudaro sandorius asociacijos vardu.
 
-2. Valdymo organas, be Civilinio kodekso 2.82 straipsnyje numatytų funkcijų, priima į darbą ir atleidžia darbuotojus, sudaro su jais darbo sutartis, rengia ir pateikia visuotiniam narių susirinkimui asociacijos veiklos ataskaitą, skelbia ar organizuoja viešos informacijos paskelbimą, organizuoja savanoriškus darbus Vyriausybės nustatyta tvarka, sprendžia kitus šiame Įstatyme ir asociacijos įstatuose valdymo organo kompetencijai priskirtus klausimus. Valdymo organas taip pat priima sprendimus dėl filialų ir atstovybių steigimo bei jų veiklos nutraukimo ir tvirtina jų nuostatus, jeigu asociacijos įstatai nenustato kitaip.
+2. Valdymo organas, be Civilinio kodekso 2.82 straipsnyje numatytų funkcijų, priima į darbą ir iš jo atleidžia darbuotojus, sudaro su jais darbo sutartis, atsako už asociacijos metinių finansinių ataskaitų rinkinio ir asociacijos veiklos ataskaitos parengimą ir pateikimą visuotiniam narių susirinkimui, skelbia ar organizuoja viešos informacijos paskelbimą, organizuoja savanorišką veiklą Lietuvos Respublikos savanoriškos veiklos įstatymo nustatyta tvarka, sprendžia kitus šiame Įstatyme ir asociacijos įstatuose valdymo organo kompetencijai priskirtus klausimus. Valdymo organas taip pat priima sprendimus dėl filialų ir atstovybių steigimo bei jų veiklos nutraukimo ir tvirtina jų nuostatus, jeigu asociacijos įstatai nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1653](../../pakeitimai/2015/XII-1653.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06557
 
 3. Jeigu asociacijoje sudaromi keli valdymo organai, asociacijos įstatuose turi būti nustatyta kiekvieno valdymo organo kompetencija.
 
@@ -162,7 +166,7 @@ Straipsnio dalies pakeitimai:
 
 6. Kolegialus valdymo organas gali priimti sprendimus, kai jo posėdyje dalyvauja daugiau kaip 1/2 narių.
 
-10 straipsnis. Asociacijos veiklos ataskaita
+10 straipsnis. Asociacijos veiklos ataskaita ir metinių finansinių ataskaitų rinkinio pateikimas juridinių asmenų registrui
 
 1. Asociacijos įstatuose nurodytas valdymo organas per įstatuose nustatytą terminą turi parengti ir pateikti visuotiniam narių susirinkimui kiekvienų praėjusių finansinių metų asociacijos veiklos ataskaitą. Ši ataskaita yra vieša. Kiekvieno fizinio ar juridinio asmens reikalavimu asociacija turi sudaryti sąlygas asociacijos buveinėje ar kitais būdais su šia ataskaita visiems susipažinti.
 
@@ -172,11 +176,15 @@ Straipsnio dalies pakeitimai:
 
 2) asociacijos narių skaičius finansinių metų pabaigoje;
 
-3) asociacijos metinė finansinė atskaitomybė;
-
-4) samdomų asociacijos darbuotojų skaičius finansinių metų pabaigoje.
+3) samdomų asociacijos darbuotojų skaičius finansinių metų pabaigoje.
 
 3. Asociacijos veiklos ataskaitoje gali būti ir kita informacija, kurią nustato visuotinis narių susirinkimas.
+
+4. Metinių finansinių ataskaitų rinkinys, o kai auditas atliktas, audituotas metinių finansinių ataskaitų rinkinys kartu su auditoriaus išvada ir veiklos ataskaita yra pateikiami juridinių asmenų registrui.
+
+TAR pastaba. Nuostatos dėl metinių finansinių ataskaitų rinkinio teikimo juridinių asmenų registrui taikomos teikiant 2015 m. sausio 1 d. ir vėliau prasidedančių ataskaitinių laikotarpių metinių finansinių ataskaitų rinkinius.
+Straipsnio pakeitimai:
+[Nr. XII-1653](../../pakeitimai/2015/XII-1653.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06557
 
 KETVIRTASIS SKIRSNIS
 ASOCIACIJOS VEIKLA
@@ -386,3 +394,8 @@ Lietuvos Respublikos asociacijų įstatymo 5, 6, 12 straipsnių pakeitimo ir pap
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1222](../../pakeitimai/2010/XI-1222.md), 2010-12-14, Žin., 2010, Nr. 153-7790 (2010-12-28), i. k. 1101010ISTA0XI-1222
 Lietuvos Respublikos asociacijų įstatymo 8 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1653](../../pakeitimai/2015/XII-1653.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06557
+Lietuvos Respublikos asociacijų įstatymo Nr. IX-1969 8, 9 ir 10 straipsnių pakeitimo įstatymas
