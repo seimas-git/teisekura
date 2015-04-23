@@ -324,7 +324,7 @@ Straipsnio pakeitimai:
 
 9) nuosavybės teise priklausančias cigaretes, kurioms netaikomas akcizų mokėjimo laikino atidėjimo režimas ir (arba) kurios iki naujo akcizų tarifo įsigaliojimo dienos buvo išleistos į laisvą apyvartą, naujo akcizų tarifo įsigaliojimo dieną asmenims, teisės aktų nustatyta tvarka turintiems teisę verstis didmenine prekyba tabako gaminiais. Ši nuostata taikoma tik tais atvejais, kai įsigaliojęs naujas akcizų tarifas yra didesnis už iki tol galiojusį akcizų tarifą, ir tik cigaretėms, laikomoms licencijose verstis didmenine prekyba tabako gaminiais nurodytuose padaliniuose (sandėliuose, filialuose ir pan.), iš kurių vyksta didmeninė prekyba tabako gaminiais ir (arba) kuriuose šie gaminiai laikomi;
 
-10) akcizais apmokestinamas prekes, kurioms šio įstatymo 37 straipsnio 2 ar 3 dalyje arba 38 straipsnio 2 dalyje nustatyta tvarka buvo pritaikytos nurodytose dalyse nustatytos akcizų lengvatos, tačiau kurios buvo panaudotos kitiems negu šiose dalyse nurodytiems tikslams.
+10) akcizais apmokestinamas prekes, kurioms šio įstatymo 37 straipsnio 2 ar 3 dalyje arba 38 straipsnio 2 dalyje nustatyta tvarka buvo pritaikytos nurodytose dalyse nustatytos akcizų lengvatos, tačiau kurios buvo panaudotos kitiems negu šiose dalyse nurodytiems tikslams;
 
 2. Be šio straipsnio 1 dalyje nurodytų atvejų, prievolė mokėti akcizus atsiranda už Lietuvos Respublikoje importuojamas (įskaitant neteisėto importo atvejus) akcizais apmokestinamas prekes, išskyrus importuojamas akcizais apmokestinamas prekes, registruoto siuntėjo išgabentas į bet kurią šio įstatymo 14 straipsnio 1 dalyje ir 15 straipsnio 1 dalyje nurodytą paskirties vietą, taip pat importuojamas akcizais apmokestinamas prekes, nugabenamas į akcizais apmokestinamų prekių sandėlį. Importuotų akcizais apmokestinamų prekių, registruoto siuntėjo išgabentų į šio įstatymo 14 straipsnio 1 dalyje ir 15 straipsnio 1 dalyje nurodytas paskirties vietas, taip pat importuotų akcizais apmokestinamų prekių nugabenimo į akcizais apmokestinamų prekių sandėlį tvarką nustato Vyriausybė ar jos įgaliota institucija. Laikoma, kad akcizais apmokestinamos prekės importuojamos Lietuvos Respublikoje, kai:
 
@@ -1124,7 +1124,13 @@ ENERGINIAI PRODUKTAI, KURIEMS TAIKOMI LIETUVOS RESPUBLIKOS AKCIZŲ ĮSTATYMO REI
 
 6. KN 1507–1518, 3824 90 99 pozicijose klasifikuojami produktai, jeigu jie skirti naudoti kaip variklių degalai ar kaip šildymui skirtas kuras.
 
-7. Bet kuris kitas energinis produktas, kuriam Europos Komisija, vadovaudamasi procedūromis, nustatytomis atitinkamose Tarybos direktyvose, nusprendė taikyti akcizais apmokestinamų prekių kontrolės ir gabenimo tarp valstybių narių reikalavimus.
+7. KN 3811 11 10, 3811 11 90, 3811 19 00 ir 3811 90 00 subpozicijose klasifikuojami produktai.
+Papildyta punktu:
+[Nr. XII-1655](../../pakeitimai/2015/XII-1655.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06529
+
+8. Bet kuris kitas energinis produktas, kuriam Europos Komisija, vadovaudamasi procedūromis, nustatytomis atitinkamose Tarybos direktyvose, nusprendė taikyti akcizais apmokestinamų prekių kontrolės ir gabenimo tarp valstybių narių reikalavimus.
+Punkto numeracijos pakeitimas:
+[Nr. XII-1655](../../pakeitimai/2015/XII-1655.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06529
 
 Lietuvos Respublikos
 akcizų įstatymo
@@ -1160,6 +1166,10 @@ akcizų įstatymo
 12. 2009 m. liepos 24 d. Komisijos reglamentas (EB) Nr. 684/2009, kuriuo įgyvendinamos Tarybos direktyvos 2008/118/EB nuostatos, susijusios su akcizais apmokestinamų prekių, kurioms pritaikytas akcizų mokėjimo laikino atidėjimo režimas, gabenimo kompiuterinėmis procedūromis (OL 2009 L 197, p. 24).
 
 13. 2011 m. birželio 21 d. Tarybos direktyva 2011/64/ES dėl akcizų, taikomų apdorotam tabakui, struktūros ir tarifų (OL 2011 L 176, p. 24).
+
+14. 2012 m. balandžio 20 d. Komisijos įgyvendinimo sprendimas Nr. 2012/209/ES dėl Tarybos direktyvos 2008/118/EB kontrolės ir judėjimo nuostatų taikymo tam tikriems priedams, vadovaujantis Tarybos direktyvos 2003/96/EB 20 straipsnio 2 dalimi (OL 2012 L 110, p. 41).
+Papildyta punktu:
+[Nr. XII-1655](../../pakeitimai/2015/XII-1655.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06529
 
 3 priedo pakeitimai:
 [Nr. XI-1185](../../pakeitimai/2010/XI-1185.md), 2010-11-30, Žin., 2010, Nr. 148-7560 (2010-12-18)
@@ -1358,5 +1368,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30, 31, 35, 36
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30 ir 31 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1655](../../pakeitimai/2015/XII-1655.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06529
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 2, 9, 10, 19, 41 straipsnių ir 2, 3 priedų pakeitimo ir Įstatymo papildymo 37-1 straipsniu įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
