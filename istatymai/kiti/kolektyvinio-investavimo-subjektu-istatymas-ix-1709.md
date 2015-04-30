@@ -413,7 +413,9 @@ Priežiūros institucija turi teisę panaikinti valdymo įmonei ar investicinei 
 
 10) užtikrinti, kad investiciniai sprendimai būtų įforminami raštu ir registruojami investicinių sprendimų registravimo žurnale;
 
-11) laikytis priežiūros institucijos nustatytų kapitalo, riziką ribojančių ir kitų veiklai keliamų reikalavimų;
+11) laikytis šiame įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (OL 2013 L 176, p. 1) ir kituose, kolektyvinio investavimo subjektų veiklą reglamentuojančiuose teisės aktuose nustatytų kapitalo, riziką ribojančių ir kitų veiklai keliamų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1548](../../pakeitimai/2015/XII-1548.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04822
 
 12) patvirtinti ir įgyvendinti darbuotojų atlyginimų politiką, atitinkančią priežiūros institucijos nustatytus reikalavimus;
 
@@ -3018,9 +3020,11 @@ priedas
 
 4. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/65/EB dėl įstatymų ir kitų teisės aktų, susijusių su kolektyvinio investavimo į perleidžiamuosius vertybinius popierius subjektais (KIPVPS), derinimo (nauja redakcija) (OL 2009 L 302, p. 32) su paskutiniais pakeitimais, padarytais 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva 2010/78/ES (OL 2010 L 331, p. 120).
 
-5. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų (OL 2009 L 302, p. 1) su paskutiniais pakeitimais, padarytais 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 462/2013 (OL 2013 L 146, p. 1).
+5. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB (OL 2013 L 176, p. 338).
 Papildyta punktu:
 [Nr. XII-1472](../../pakeitimai/2014/XII-1102.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21132
+Punkto pakeitimai:
+[Nr. XII-1548](../../pakeitimai/2015/XII-1548.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04822
 
 6. 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva 2010/76/ES, kuria iš dalies keičiamos direktyvų 2006/48/EB ir 2006/49/EB nuostatos, susijusios su kapitalo poreikiu prekybos knygai ir pakartotiniam pakeitimui vertybiniais popieriais, taip pat su atlyginimų nustatymo politikos priežiūriniu tikrinimu (OL 2010 L 329, p. 3).
 Punkto numeracijos pakeitimas:
@@ -3089,3 +3093,8 @@ Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 37
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1472](../../pakeitimai/2014/XII-1102.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21132
 Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 13, 171, 173 straipsnių ir priedo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1548](../../pakeitimai/2015/XII-1548.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04822
+Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 11 straipsnio ir priedo pakeitimo įstatymas
