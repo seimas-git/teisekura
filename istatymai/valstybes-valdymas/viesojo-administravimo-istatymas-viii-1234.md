@@ -1,4 +1,4 @@
-Įstatymas paskelbtas: Žin. 1999, Nr. 60-1945; Žin. 2006, Nr.77-2975, i. k. 0991010ISTAIII-1234
+Įstatymas paskelbtas: Žin. 1999, Nr. 60-1945, i. k. 0991010ISTAIII-1234
 
 Nauja įstatymo redakcija nuo 2007-01-01:
 [Nr. X-736](../../pakeitimai/2006/X-736.md), 2006-06-27, Žin., 2006, Nr. 77-2975 (2006-07-14)
@@ -344,7 +344,9 @@ Papildyta straipsniu:
 
 2. Administracines paslaugas teikia tik viešojo administravimo subjektai. Viešojo administravimo subjektas sudaro teikiamų administracinių paslaugų sąrašą ir, vadovaudamasis šių paslaugų teikimą reglamentuojančiais teisės aktais, parengia informacinio pobūdžio administracinių paslaugų teikimo aprašymus ir viešai juos paskelbia. Administracinių paslaugų teikimo aprašymai rengiami vadovaujantis vidaus reikalų ministro patvirtintomis rekomendacijomis.
 
-3. Rinkliavas ar kitokį atlyginimą už administracines paslaugas nustato įstatymai ar jų pagrindu priimti teisės aktai. Rinkliava ar kitoks atlyginimas nėra nustatomi už šio straipsnio 1 dalies 3, 4 ir 6 punktuose nurodytas administracines paslaugas, taip pat už viešojo administravimo subjekto atliekamą asmenų prašymų suteikti administracinę paslaugą nagrinėjimą.
+3. Rinkliavas ar kitokį atlyginimą už administracines paslaugas nustato įstatymai ar jų pagrindu priimti teisės aktai. Rinkliavos nustatomos vadovaujantis Lietuvos Respublikos rinkliavų įstatymu, o kitokio atlyginimo už administracines paslaugas dydį pagal Vyriausybės patvirtintus kriterijus nustato viešojo administravimo institucijos, kurios nustato atitinkamų administracinių paslaugų teikimo tvarką, jeigu kiti įstatymai nenustato kitaip. Rinkliava ar kitoks atlyginimas nėra nustatomi už šio straipsnio 1 dalies 3, 4 ir 6 punktuose nurodytas administracines paslaugas, taip pat už viešojo administravimo subjekto atliekamą asmenų prašymų suteikti administracinę paslaugą nagrinėjimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1301](../../pakeitimai/2014/XII-1301.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17031
 
 Straipsnio pakeitimai:
 [Nr. XI-1259](../../pakeitimai/2010/XI-1259.md), 2010-12-23, Žin., 2011, Nr. 4-125 (2011-01-10)
@@ -353,9 +355,15 @@ Straipsnio pakeitimai:
 
 1. Viešojo administravimo subjektai atsako už jų administruojamų paslaugų teikimo teisėtumą.
 
-2. Viešojo administravimo subjektas, kuris pagal šio įstatymo nustatytą valdymo sritį administruoja tam tikros viešosios paslaugos teikimą, negali pats teikti šios paslaugos, išskyrus atvejus, kai Lietuvos Respublikos vietos savivaldos įstatymo nustatytomis sąlygomis ir tvarka savivaldybės administracijos padalinys teikia viešąsias paslaugas.
+2. Viešojo administravimo subjektas, kuris administruoja tam tikros viešosios paslaugos teikimą, negali pats teikti šios paslaugos, išskyrus atvejus, kai Lietuvos Respublikos vietos savivaldos įstatymo nustatytomis sąlygomis ir tvarka savivaldybės administracijos padalinys teikia viešąsias paslaugas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1301](../../pakeitimai/2014/XII-1301.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17031
 
 3. Rinkliavas ar kitokį atlyginimą už viešųjų paslaugų teikimo administravimą gali nustatyti tik įstatymai.
+
+4. Rinkliavas ar kitokį atlyginimą už viešąsias paslaugas nustato įstatymai ar jų pagrindu priimti teisės aktai. Rinkliavos nustatomos vadovaujantis Lietuvos Respublikos rinkliavų įstatymu, o kitokio atlyginimo dydį pagal Vyriausybės patvirtintus kriterijus nustato viešojo administravimo subjektas, kuris administruoja tos viešosios paslaugos teikimą, jeigu kiti įstatymai nenustato kitaip.
+Papildyta straipsnio dalimi:
+[Nr. XII-1301](../../pakeitimai/2014/XII-1301.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17031
 
 Straipsnio pakeitimai:
 [Nr. XI-1259](../../pakeitimai/2010/XI-1259.md), 2010-12-23, Žin., 2011, Nr. 4-125 (2011-01-10)
