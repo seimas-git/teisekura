@@ -1358,11 +1358,13 @@ Straipsnio dalies pakeitimai:
 
 69 straipsnis. Kompensacijos žvalgybos pareigūno žūties (mirties) ar sveikatos sutrikdymo atveju
 
-1. Žvalgybos pareigūnui žuvus (mirus) dėl tarnybos žvalgybos institucijoje, jo šeimai – nepilnamečiams vaikams (įvaikiams), taip pat besimokantiems nustatyta tvarka įregistruotų mokymo įstaigų nuolatinėse studijose vaikams (įvaikiams), kol jiems sukaks 24 metai, sutuoktiniui, žuvusiojo (mirusiojo) vaikams, gimusiems po jo žūties (mirties), tėvui ar motinai – ir nedarbingiems asmenims, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo žūties (mirties) dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo žvalgybos pareigūno žūties (mirties) lygiomis dalimis išmokama 120 mėnesinių tarnybinių atlyginimų dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti teisės aktuose nustatytos draudimo išmokos dydžiu.
+1. Žvalgybos pareigūnui žuvus (mirus) dėl tarnybos žvalgybos institucijoje, jo šeimai, nepilnamečiams vaikams (įvaikiams), taip pat besimokantiems nustatyta tvarka įregistruotų mokymo įstaigų nuolatinėse studijose vaikams (įvaikiams), kol jiems sukaks 24 metai, sutuoktiniui, žuvusiojo (mirusiojo) vaikams, gimusiems po jo žūties (mirties), tėvui ar motinai ir nedarbingiems asmenims, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo žūties (mirties) dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo žvalgybos pareigūno žūties (mirties) lygiomis dalimis išmokama 120 mėnesinių tarnybinių atlyginimų dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1645](../../pakeitimai/2015/XII-1645.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06587
 
 2. Žvalgybos pareigūną pripažinus nežinia kur esančiu ar paskelbus mirusiu, laikoma, kad jis yra pripažintas nežinia kur esančiu ar paskelbtas mirusiu dėl tarnybos, jeigu neįrodyta kitaip, jo šeimos nariams, nurodytiems šio straipsnio 1 dalyje, ir nedarbingiems asmenims, kurie buvo jo išlaikomi arba pripažinimo nežinia kur esančiu ar paskelbimo mirusiu dieną turėjo teisę gauti jo išlaikymą, nuo pareigūno pripažinimo nežinia kur esančiu ar paskelbimo mirusiu dienos kas mėnesį lygiomis dalimis mokama jo vidutinio tarnybinio atlyginimo dydžio kompensacija, neviršijant 120 mėnesinių tarnybinių atlyginimų dydžio sumos.
 
-3. Žvalgybos pareigūnui, kurio sveikata sutriko atliekant tarnybines pareigas arba kurio sveikata sutriko dėl tarnybinių pareigų atlikimo ar žvalgybos pareigūno statuso, išmokama tokio dydžio jo vidutinio tarnybinio atlyginimo dydžio kompensacija, sumažinta priklausančių išmokėti teisės aktuose nustatytų draudimo išmokų dydžiu:
+3. Žvalgybos pareigūnui, kurio sveikata sutriko atliekant tarnybines pareigas arba kurio sveikata sutriko dėl tarnybinių pareigų atlikimo ar žvalgybos pareigūno statuso, išmokama tokio dydžio jo vidutinio tarnybinio atlyginimo dydžio kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos netekto darbingumo vienkartinės kompensacijos ar netekto darbingumo periodinės kompensacijos, mokėtinos ne daugiau kaip 12 mėnesių, dydžiu:
 
 1) netekusiems 75–100 procentų darbingumo – 60 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
 
@@ -1377,6 +1379,9 @@ Straipsnio dalies pakeitimai:
 6) apysunkio sveikatos sutrikdymo atveju, likus liekamųjų reiškinių ir pasikeitus jo tinkamumo tarnybai laipsniui, kuris nustatomas praėjus 6 mėnesiams nuo išgydymo, – 18 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
 
 7) lengvo sveikatos sutrikdymo atveju, likus liekamųjų reiškinių ir pasikeitus jo tinkamumo tarnybai laipsniui, kuris nustatomas praėjus 3 mėnesiams nuo išgydymo, – 12 mėnesinių vidutinių tarnybinių atlyginimų dydžio.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1645](../../pakeitimai/2015/XII-1645.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06587
 
 4. Žvalgybos pareigūno sveikatos sutrikdymo sunkumo laipsnį, darbingumo lygį teisės aktų nustatyta tvarka nustato Vyriausybė ar jos įgaliota institucija.
 
@@ -1488,3 +1493,8 @@ Lietuvos Respublikos žvalgybos įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-121](../../pakeitimai/2012/XI-2289.md), 2012-12-20, Žin., 2012, Nr. 155-7999 (2012-12-31), i. k. 1121010ISTA0XII-121
 Lietuvos Respublikos žvalgybos įstatymo pakeitimo įstatymo 1, 2 straipsnių pakeitimo ir papildymo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1645](../../pakeitimai/2015/XII-1645.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06587
+Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 67 ir 69 straipsnių pakeitimo įstatymas
