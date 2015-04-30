@@ -2271,9 +2271,13 @@ baudžiamas viešaisiais darbais arba laisvės apribojimu, arba areštu, arba la
 baudžiamas viešaisiais darbais arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki dvejų metų.
 
 3. Tas, kas šio straipsnio 1 dalyje nurodytą veiką padarė mažamečiui arba kankindamas nukentėjusį asmenį,
-baudžiamas laisvės atėmimu iki dvejų metų.
+baudžiamas bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1649](../pakeitimai/2015/XII-1649.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06588
 
-4. Už šio straipsnio 1 dalyje numatytą veiką asmuo atsako tik tuo atveju, kai yra nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro reikalavimas.
+4. Už šio straipsnio 1 dalyje numatytą veiką asmuo atsako tik tuo atveju, kai yra nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro reikalavimas arba kai ikiteisminis tyrimas pradėtas nustačius smurto artimoje aplinkoje požymių.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1649](../pakeitimai/2015/XII-1649.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06588
 
 Straipsnio pakeitimai:
 [Nr. IX-1706](../pakeitimai/2003/IX-1706.md), 2003-07-04, Žin., 2003, Nr. 74-3423 (2003-07-25), atitaisymas: Žin., 2003, Nr. 76
@@ -5364,3 +5368,8 @@ Lietuvos Respublikos baudžiamojo kodekso 27, 38, 39, 55, 56, 60, 62, 75, 179 ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1324](../pakeitimai/2014/XII-1324.md), 2014-11-13, paskelbta TAR 2014-11-21, i. k. 2014-17302
 Lietuvos Respublikos baudžiamojo kodekso 9-1 straipsnio ir Kodekso priedo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1649](../pakeitimai/2015/XII-1649.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06588
+Lietuvos Respublikos baudžiamojo kodekso 140 straipsnio pakeitimo įstatymas
