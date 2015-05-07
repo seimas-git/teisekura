@@ -214,17 +214,27 @@ INSTITUCIJOMIS BEI ĮSTAIGOMIS
 
 2. Krašto apsaugos ministerija administruoja krašto apsaugos sistemos bendradarbiavimą su LŠS. Krašto apsaugos sistemos bendradarbiavimą su LŠS koordinuoja krašto apsaugos ministro įgaliota krašto apsaugos sistemos institucija. LŠS vado prašymu teisės aktų nustatyta tvarka krašto apsaugos sistemos institucijose tarnaujantiems kariams, valstybės tarnautojams ir pagal darbo sutartis dirbantiems asmenims gali būti skiriamos užduotys, susijusios su pagalba LŠS veiklos administravimo srityje.
 
-3. Krašto apsaugos ministras šio įstatymo nustatyta tvarka skiria į pareigas, atleidžia iš jų ir nušalina nuo pareigų LŠS vadą, taip pat LŠS vado teikimu skiria į pareigas, atleidžia iš jų ir nušalina nuo pareigų LŠS vado pavaduotojus ir rinktinių vadus arba įgalioja LŠS vadą skirti į pareigas, atleisti iš jų ir nušalinti nuo pareigų LŠS vado pavaduotojus ir rinktinių vadus. Jeigu LŠS vadas, jo pavaduotojas ar rinktinės vadas nėra profesinės karo tarnybos karys, įstatymų ir krašto apsaugos ministro nustatyta tvarka jis sudaro terminuotą darbo sutartį su Krašto apsaugos ministerija. Darbo užmokestis LŠS vadui, jo pavaduotojams ir rinktinių vadams mokamas, taip pat LŠS veiklai naudojamų pastatų išlaikymo (mokesčiai už suvartotą šaltą ir karštą vandenį, elektros energiją, gamtines dujas, šilumos energiją ir komunalines paslaugas), transporto ir kitos, su pagalba LŠS veiklos administravimo srityje susijusios, išlaidos apmokamos iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų.
+3. Krašto apsaugos ministras šio įstatymo nustatyta tvarka skiria į pareigas, atleidžia iš jų ir nušalina nuo pareigų LŠS vadą, taip pat LŠS vado teikimu skiria į pareigas, atleidžia iš jų ir nušalina nuo pareigų LŠS vado pavaduotojus ir rinktinių vadus arba įgalioja LŠS vadą skirti į pareigas, atleisti iš jų ir nušalinti nuo pareigų LŠS vado pavaduotojus ir rinktinių vadus, taip pat apdovanoja piniginėmis premijomis LŠS vadą, jo pavaduotojus ir rinktinių vadus. Jeigu LŠS vadas, jo pavaduotojas ar rinktinės vadas nėra profesinės karo tarnybos karys, įstatymų ir krašto apsaugos ministro nustatyta tvarka jis sudaro terminuotą darbo sutartį su Krašto apsaugos ministerija.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1974](../../pakeitimai/2012/XI-1974.md), 2012-04-17, Žin., 2012, Nr. 51-2528 (2012-05-03), i. k. 1121010ISTA0XI-1974
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
-4. Krašto apsaugos ministro įgaliota krašto apsaugos sistemos institucija atlieka LŠS vidaus auditą.
-
-5. LŠS ar Krašto apsaugos ministerijos išlaidos, susijusios su LŠS vykdoma pilietinio ir tautinio ugdymo veikla įgyvendinant pilietinio ir tautinio ugdymo neformaliojo švietimo programas, pilietinio ugdymo veikla krašto gynybos srityje, šaulių parengimo ginkluotai valstybės gynybai išlaidos, LŠS veiklai naudojamų pastatų išlaikymo išlaidos (mokesčiai už suvartotą šaltą ir karštą vandenį, elektros energiją, gamtines dujas, šilumos energiją ir komunalines paslaugas), transporto ir kitos su pagalba LŠS veiklai administruoti susijusios išlaidos apmokamos iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų. Krašto apsaugos ministerija gali perduoti LŠS valdyti ir naudoti patikėjimo teise pagal turto patikėjimo sutartį LŠS vykdomai pilietinio ir tautinio ugdymo veiklai įgyvendinant pilietinio ir tautinio ugdymo neformaliojo švietimo programas, taip pat pilietinio ugdymo veiklai krašto gynybos srityje reikalingą Krašto apsaugos ministerijos patikėjimo teise valdomą trumpalaikį materialųjį turtą.
+4. Pagrindinis darbo užmokestis, piniginės premijos LŠS vadui, jo pavaduotojams, rinktinių vadams ir rinktinių vadų pavaduotojams, taip pat pagrindinis darbo užmokestis, priedai ir priemokos kitas nuolatinės šaulio tarnybos pareigas, kurių sąrašą tvirtina krašto apsaugos ministras, einantiems šauliams mokami iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, neviršijant LŠS darbo užmokesčiui skirtų lėšų.
 Papildyta straipsnio dalimi:
 [Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
-5. Krašto apsaugos ministras gali pavesti krašto apsaugos generaliniam inspektoriui atlikti LŠS vykdomo karinio rengimo ir pasirengimo bendriems su kariuomene gynybos veiksmams patikrinimą, taip pat tirti galimus LŠS vado, jo pavaduotojų ar rinktinių vadų drausminius nusižengimus.
+5. LŠS ar Krašto apsaugos ministerijos išlaidos, susijusios su LŠS vykdoma pilietinio ir tautinio ugdymo veikla įgyvendinant pilietinio ir tautinio ugdymo neformaliojo švietimo programas, pilietinio ugdymo veikla krašto gynybos srityje, šaulių parengimo ginkluotai valstybės gynybai išlaidos, LŠS veiklai naudojamų pastatų išlaikymo išlaidos (mokesčiai už suvartotą šaltą ir karštą vandenį, elektros energiją, gamtines dujas, šilumos energiją ir komunalines paslaugas), transporto ir kitos su pagalba LŠS veiklai administruoti susijusios išlaidos apmokamos iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų. Krašto apsaugos ministerija gali perduoti LŠS valdyti ir naudoti patikėjimo teise pagal turto patikėjimo sutartį LŠS vykdomai pilietinio ir tautinio ugdymo veiklai įgyvendinant pilietinio ir tautinio ugdymo neformaliojo švietimo programas, taip pat pilietinio ugdymo veiklai krašto gynybos srityje reikalingą Krašto apsaugos ministerijos patikėjimo teise valdomą trumpalaikį materialųjį turtą.
+
+6. Krašto apsaugos ministro įgaliota krašto apsaugos sistemos institucija atlieka LŠS vidaus auditą.
+Papildyta straipsnio dalimi:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
+
+7. Krašto apsaugos ministras gali pavesti krašto apsaugos generaliniam inspektoriui atlikti LŠS vykdomo karinio rengimo ir pasirengimo bendriems su kariuomene gynybos veiksmams patikrinimą, taip pat tirti galimus LŠS vado, jo pavaduotojų ar rinktinių vadų drausminius nusižengimus.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 13 straipsnis. Kariuomenės pagalba LŠS
 
@@ -379,9 +389,11 @@ LŠS centrinės institucijos yra:
 
 1. LŠS vadas yra aukščiausiasis LŠS pareigūnas, vadovaujantis LŠS veiklai ir atstovaujantis LŠS. LŠS vadas užtikrina LŠS tikslų ir uždavinių įgyvendinimą ir funkcijų vykdymą, taip pat LŠS veiklos strategijos ir kitų LŠS suvažiavimo sprendimų vykdymą, LŠS vidaus tvarką, teisėtą ir ekonomišką LŠS turto ir lėšų naudojimą.
 
-2. LŠS vadu gali būti skiriamas aukštąjį išsilavinimą ir ne žemesnį kaip majoro (komandoro leitenanto) laipsnį turintis profesinės karo tarnybos, tarnybą rezerve atliekantis ar atsargos karys LŠS narys.
+2. LŠS vadu gali būti skiriamas aukštąjį išsilavinimą ir ne žemesnį kaip pulkininko leitenanto (komandoro) laipsnį turintis profesinės karo tarnybos, tarnybą rezerve atliekantis ar atsargos karys LŠS narys.
+TAR pastaba. 2 dalyje nustatyti reikalavimai dėl turimo kario laipsnio taikomi šauliams, į atitinkamas pareigas skiriamiems po įstatymo Nr. XII-1687 įsigaliojimo(2015-06-01).
 Straipsnio dalies pakeitimai:
 [Nr. XI-1523](../../pakeitimai/2011/XI-1523.md), 2011-06-23, Žin., 2011, Nr. 86-4165 (2011-07-13), i. k. 1111010ISTA0XI-1523
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 3. LŠS vadu paskirtas asmuo privalo sustabdyti narystę politinėje partijoje.
 
@@ -401,13 +413,22 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-1523](../../pakeitimai/2011/XI-1523.md), 2011-06-23, Žin., 2011, Nr. 86-4165 (2011-07-13), i. k. 1111010ISTA0XI-1523
 
-10. Jeigu LŠS vadas yra tarnybą rezerve atliekantis arba atsargos karys, jam mokamo pagrindinio darbo užmokesčio dydis yra lygus atitinkamo laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui, tačiau jis negali būti mažesnis, negu mokamas bet kuriam rinktinės vadui.
+10. Jeigu LŠS vadas yra tarnybą rezerve atliekantis arba atsargos karys, jam mokamo pagrindinio darbo užmokesčio dydis yra lygus pulkininko leitenanto (komandoro) laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui. Antrą kartą iš eilės į LŠS vado pareigas paskirtam asmeniui mokamo pagrindinio darbo užmokesčio dydis yra lygus pulkininko leitenanto (komandoro) laipsnį turinčiam profesinės karo tarnybos kariui antraisiais tarnybos metais priklausančiam tarnybiniam atlyginimui.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1523](../../pakeitimai/2011/XI-1523.md), 2011-06-23, Žin., 2011, Nr. 86-4165 (2011-07-13), i. k. 1111010ISTA0XI-1523
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
-11. Kai LŠS vado nėra arba jis negali eiti pareigų, arba yra nušalintas nuo pareigų, LŠS vado pareigas laikinai eina vienas iš jo pavaduotojų. Kai LŠS vadas atleidžiamas ar nušalinamas nuo pareigų, LŠS vado pavaduotojui laikinai eiti LŠS vado pareigas paveda krašto apsaugos ministras, kitais atvejais – LŠS vadas.
+11. Krašto apsaugos ministras LŠS Centro valdybos teikimu gali apdovanoti LŠS vadą pinigine premija už ypatingą pasižymėjimą tarnyboje. Ši premija gali būti skiriama ne daugiau kaip kartą per metus ir negali viršyti LŠS vadui nustatyto pagrindinio darbo užmokesčio dydžio.
+Papildyta straipsnio dalimi:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
-12. LŠS vadas:
+12. Kai LŠS vado nėra arba jis negali eiti pareigų, arba yra nušalintas nuo pareigų, LŠS vado pareigas laikinai eina vienas iš jo pavaduotojų. Kai LŠS vadas atleidžiamas ar nušalinamas nuo pareigų, LŠS vado pavaduotojui laikinai eiti LŠS vado pareigas paveda krašto apsaugos ministras, kitais atvejais – LŠS vadas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
+
+13. LŠS vadas:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 1) organizuoja LŠS veiklos strategijos rengimą ir krašto apsaugos ministrui pritarus teikia ją tvirtinti LŠS suvažiavimui;
 
@@ -421,7 +442,9 @@ Straipsnio dalies pakeitimai:
 
 6) skiria, atleidžia ir nušalina nuo pareigų rinktinių vadų pavaduotojus ir šaulius LŠS štabo pareigūnus, o LŠS statute numatytais atvejais – ir kitus šaulius;
 
-7) LŠS statute nustatytais atvejais ir tvarka skatina šaulius ir skiria jiems drausmines nuobaudas;
+7) LŠS statute nustatytais atvejais ir tvarka skatina šaulius ir skiria jiems drausmines nuobaudas, taip pat šio įstatymo nustatyta tvarka apdovanoja piniginėmis premijomis rinktinių vadų pavaduotojus;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 8) vadovauja LŠS štabo veiklai, šaukia LŠS Centro valdybos posėdžius ir jiems pirmininkauja;
 
@@ -439,13 +462,22 @@ Straipsnio punkto pakeitimai:
 
 14) atlieka kitas šiame įstatyme ir LŠS statute nustatytas funkcijas.
 
-13. Vykdydamas savo įgaliojimus, LŠS vadas leidžia įsakymus, kurie privalomi visiems šauliams, ir kontroliuoja, kaip šie įsakymai yra vykdomi.
+14. Vykdydamas savo įgaliojimus, LŠS vadas leidžia įsakymus, kurie privalomi visiems šauliams, ir kontroliuoja, kaip šie įsakymai yra vykdomi.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
-14. Operatyviam veiklos organizavimui, vykdymui ir kontrolei LŠS vadas sudaro sau pavaldžią administracinę instituciją – LŠS štabą. Prireikus LŠS vadas sudaro kitas patariamąsias institucijas.
+15. Operatyviam veiklos organizavimui, vykdymui ir kontrolei LŠS vadas sudaro sau pavaldžią administracinę instituciją – LŠS štabą. Prireikus LŠS vadas sudaro kitas patariamąsias institucijas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
-15. LŠS vadas yra tiesiogiai pavaldus krašto apsaugos ministrui. Jis taip pat yra atskaitingas LŠS suvažiavimui. LŠS vadas teikia LŠS veiklos ataskaitas kiekvienam eiliniam LŠS suvažiavimui, taip pat neeiliniam suvažiavimui, jeigu LŠS veiklos ataskaita yra LŠS statuto nustatyta tvarka įtraukta į neeilinio suvažiavimo darbotvarkę. Metinę LŠS veiklos ataskaitą LŠS vadas teikia krašto apsaugos ministrui ir Seimo Nacionalinio saugumo ir gynybos komitetui. Krašto apsaugos ministro ir Seimo Nacionalinio saugumo ir gynybos komiteto reikalavimu LŠS vadas teikia informaciją ir atsako į jam pateiktus klausimus.
+16. LŠS vadas yra tiesiogiai pavaldus krašto apsaugos ministrui. Jis taip pat yra atskaitingas LŠS suvažiavimui. LŠS vadas teikia LŠS veiklos ataskaitas kiekvienam eiliniam LŠS suvažiavimui, taip pat neeiliniam suvažiavimui, jeigu LŠS veiklos ataskaita yra LŠS statuto nustatyta tvarka įtraukta į neeilinio suvažiavimo darbotvarkę. Metinę LŠS veiklos ataskaitą LŠS vadas teikia krašto apsaugos ministrui ir Seimo Nacionalinio saugumo ir gynybos komitetui. Krašto apsaugos ministro ir Seimo Nacionalinio saugumo ir gynybos komiteto reikalavimu LŠS vadas teikia informaciją ir atsako į jam pateiktus klausimus.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
-16. LŠS statute ir LŠS vidaus teisės aktuose gali būti nustatyta LŠS vado šaulio tarnybos ypatumų, susijusių su darbo laiko struktūra, trukme ir režimu. Kai tai būtina LŠS pratyboms, mokymams ar kitiems renginiams organizuoti, jiems vadovauti ar juose dalyvauti, kasdienė LŠS vado darbo laiko trukmė gali viršyti aštuonias darbo valandas.
+17. LŠS statute ir LŠS vidaus teisės aktuose gali būti nustatyta LŠS vado šaulio tarnybos ypatumų, susijusių su darbo laiko struktūra, trukme ir režimu. Kai tai būtina LŠS pratyboms, mokymams ar kitiems renginiams organizuoti, jiems vadovauti ar juose dalyvauti, kasdienė LŠS vado darbo laiko trukmė gali viršyti aštuonias darbo valandas.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 27 straipsnis. LŠS Centro valdyba
 
@@ -536,7 +568,9 @@ PENKTASIS SKIRSNIS
 
 30 straipsnis. Narystė LŠS
 
-1. Šauliais gali būti tik Lietuvos Respublikos piliečiai, mokantys valstybinę kalbą.
+1. Šauliais gali būti tik nepriekaištingos reputacijos Lietuvos Respublikos piliečiai, mokantys valstybinę kalbą. Asmenys negali būti laikomi nepriekaištingos reputacijos, jeigu yra nustatyta bent viena iš šio straipsnio 3 dalies 3, 4, 5, 6, 7 ar 8 punktuose nurodytų sąlygų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 2. Priimant į LŠS jaunuosius šaulius, kurie nėra pripažinti visiškai veiksniais, būtinas rašytinis tėvų arba to iš tėvų, su kuriuo vaikas gyvena, globėjų ar rūpintojų sutikimas.
 
@@ -556,7 +590,11 @@ PENKTASIS SKIRSNIS
 Straipsnio punkto pakeitimai:
 [Nr. XI-1523](../../pakeitimai/2011/XI-1523.md), 2011-06-23, Žin., 2011, Nr. 86-4165 (2011-07-13), i. k. 1111010ISTA0XI-1523
 
-7) per paskutinius 10 metų pašalinti iš LŠS už šiurkščius drausminius nusižengimus.
+7) per paskutinius 10 metų pašalinti iš LŠS už šiurkščius drausminius nusižengimus;
+
+8) teisės aktų nustatyta tvarka pripažintas padaręs teisės pažeidimą, kuris gali diskredituoti LŠS ar žeminti  šaulio vardą, jei nuo administracinės  ar drausminės nuobaudos skyrimo už tokį pažeidimą arba bausmės už baudžiamąjį nusižengimą skyrimo  nepraėjo vieneri  metai ar  įsiteisėjusiu teismo nuosprendžiu pripažintas padaręs nusikalstamą veiką ir turi neišnykusį ar nepanaikintą teistumą.
+Papildyta straipsnio punktu:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 4. Narystė LŠS gali baigtis išstojus iš LŠS, pašalinus iš LŠS, šauliui mirus ir šio įstatymo 31 straipsnio 5 dalyje nurodytu atveju.
 
@@ -572,7 +610,11 @@ Straipsnio punkto pakeitimai:
 
 5) LŠS vadas, jo pavaduotojas ar rinktinės vadas – krašto apsaugos ministro įsakymu pašalinti iš LŠS už šiurkštų drausminį nusižengimą arba patvirtinus krašto apsaugos generalinio inspektoriaus išvadą, kad asmuo, eidamas LŠS vado, jo pavaduotojo ar rinktinės vado pareigas, sulaužė šaulio priesaiką;
 
-6) nesumokėjus nario mokesčio už daugiau kaip vienų metų laikotarpį.
+6) nesumokėjus nario mokesčio už daugiau kaip vienų metų laikotarpį;
+
+7) LŠS statuto nustatyta tvarka pripažinus padariusiu teisės pažeidimą, diskredituojantį LŠS arba žeminantį šaulio vardą.
+Papildyta straipsnio punktu:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 31 straipsnis. Šaulio priesaika ir jaunojo šaulio iškilmingas pasižadėjimas
 
@@ -712,31 +754,33 @@ Straipsnio dalies pakeitimai:
 SEPTINTASIS SKIRSNIS
 ŠAULIŲ STATUSO YPATYBĖS
 
-36 straipsnis. LŠS vado pavaduotojų, rinktinių vadų, kitų nuolatinės šaulio tarnybos pareigas vykdančių šaulių statuso ypatybės
+36 straipsnis. LŠS vado pavaduotojų, rinktinių vadų, rinktinių vadų pavaduotojų ir kitų nuolatinės šaulio tarnybos pareigas einančių šaulių statuso ypatybės
 
-1. LŠS vado pavaduotojais ir rinktinių vadais 3 metams skiriami turintys aukštąjį išsilavinimą šauliai, kurie yra ne žemesnio kaip leitenanto laipsnio profesinės karo tarnybos, tarnybą rezerve atliekantys ar atsargos kariai. Krašto apsaugos ministrui sutikus, LŠS vado pavaduotoju ir rinktinės vadu gali būti skiriamas šaulys, turintis aukštąjį išsilavinimą, bet nesantis profesinės, tarnybą rezerve atliekančiu ar atsargos kariu.
-Straipsnio dalies pakeitimai:
-[Nr. XI-1523](../../pakeitimai/2011/XI-1523.md), 2011-06-23, Žin., 2011, Nr. 86-4165 (2011-07-13), i. k. 1111010ISTA0XI-1523
+1. LŠS vado pavaduotojais 3 metams skiriami turintys aukštąjį universitetinį ar koleginį išsilavinimą šauliai, kurie yra ne žemesnio kaip majoro (komandoro leitenanto) laipsnio profesinės karo tarnybos kariai, o rinktinių vadais 3 metams skiriami turintys aukštąjį universitetinį ar koleginį išsilavinimą šauliai, kurie yra ne žemesnio kaip kapitono (kapitono leitenanto) laipsnio profesinės karo tarnybos kariai. LŠS vado pavaduotojais ir rinktinių vadais gali būti skiriami asmenys, turintys šiame straipsnyje nustatytą išsilavinimą ir įgiję pagrindinį karinį parengtumą, bet kurie nėra profesinės karo  tarnybos kariai. Rinktinės vado pavaduotojais 3 metams skiriami šauliai, turintys ne žemesnį kaip aukštąjį koleginį, iki 2009 metų įgytą aukštesnįjį arba iki 1995 metų įgytą specialųjį vidurinį išsilavinimą.
+TAR pastaba. 1 dalyje nustatyti reikalavimai dėl turimo kario laipsnio taikomi šauliams, į atitinkamas pareigas skiriamiems po įstatymo Nr. XII-1687 įsigaliojimo(2015-06-01).
 
 2. Skiriant į LŠS vado pavaduotojo ar rinktinės vado pareigas šaulį, kuris yra profesinės karo tarnybos karys, būtinas krašto apsaugos ministro įsakymas LŠS vado prašymu Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo nustatyta tvarka perkelti profesinės karo tarnybos karį į šias pareigas. Pasibaigus įgaliojimų laikui, LŠS vado pavaduotojas ar rinktinės vadas, kuris yra profesinės karo tarnybos karys, atleidžiamas iš pareigų ir Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo nustatyta tvarka perkeliamas į kitas profesinės karo tarnybos kario pareigas ar laikinąjį profesinės karo tarnybos personalo rezervą. Nepasibaigus įgaliojimų terminui, LŠS vado pavaduotojas ar rinktinės vadas, kuris yra profesinės karo tarnybos karys, atleidžiamas iš pareigų nutraukus su juo profesinės karo tarnybos sutartį Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme nustatytais pagrindais, taip pat jam išstojus iš LŠS, pašalinus jį iš LŠS ar praradus LŠS vado pasitikėjimą. Jeigu LŠS vado pavaduotojas ar rinktinės vadas, kuris yra profesinės karo tarnybos karys, atleidžiamas iš pareigų nepasibaigus jo įgaliojimų terminui, bet jo profesinės karo tarnybos sutartis nenutraukiama, jis Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo nustatyta tvarka perkeliamas į kitas profesinės karo tarnybos kario pareigas ar laikinąjį profesinės karo tarnybos personalo rezervą.
 
 3. Jeigu skiriamas į LŠS vado pavaduotojo ar rinktinės vado pareigas šaulys nėra profesinės karo tarnybos karys, įgaliojimų terminui jis sudaro darbo sutartį su Krašto apsaugos ministerija. Pasibaigus įgaliojimų terminui, darbo sutartis su LŠS vado pavaduotoju ar rinktinės vadu nutraukiama ir jis atleidžiamas iš pareigų. Nepasibaigus įgaliojimų terminui, LŠS vado pavaduotojas ar rinktinės vadas, kuris nėra profesinės karo tarnybos karys, atleidžiamas iš pareigų Krašto apsaugos ministerijai nutraukus su juo darbo sutartį Darbo kodekse nustatytais pagrindais. LŠS vado pavaduotojas ar rinktinės vadas, kuris nėra profesinės karo tarnybos karys, taip pat atleidžiamas iš pareigų ir Krašto apsaugos ministerija nutraukia su juo darbo sutartį nesibaigus įgaliojimų terminui jam išstojus iš LŠS, pašalinus jį iš LŠS ar praradus LŠS vado pasitikėjimą.
 
-4. Jeigu LŠS vado pavaduotojas ar rinktinės vadas yra profesinės karo tarnybos karys, jis gali būti nušalinamas nuo pareigų Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme nustatytais atvejais. Jeigu LŠS vado pavaduotojas ar rinktinės vadas nėra profesinės karo tarnybos karys, jis gali būti nušalinamas nuo pareigų Darbo kodekse nustatytais atvejais ar krašto apsaugos ministro iniciatyva.
+4. LŠS vado pavaduotojas ar rinktinės vadas įstatymų numatytais atvejais gali būti nušalinamas nuo pareigų krašto apsaugos ministro sprendimu.
 
-5. Jeigu LŠS vado pavaduotojas ar rinktinės vadas yra tarnybą rezerve atliekantis ar atsargos karys, turintis ne žemesnį kaip leitenanto laipsnį, jam mokamo atlyginimo dydis yra lygus atitinkamą laipsnį turinčiam profesinės karo tarnybos kariui pirmaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui.
-Straipsnio dalies pakeitimai:
-[Nr. XI-1523](../../pakeitimai/2011/XI-1523.md), 2011-06-23, Žin., 2011, Nr. 86-4165 (2011-07-13), i. k. 1111010ISTA0XI-1523
+5. LŠS vado pavaduotojui, kuris nėra profesinės karo tarnybos karys, mokamo pagrindinio darbo užmokesčio dydis yra lygus majoro (komandoro leitenanto) laipsnį turinčiam profesinės karo tarnybos kariui pirmaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui. Rinktinės vadui, kuris nėra profesinės karo tarnybos karys, mokamo pagrindinio darbo užmokesčio dydis yra lygus kapitono (kapitono leitenanto) laipsnį turinčiam profesinės karo tarnybos kariui pirmaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui. Antrą kartą į LŠS vado pavaduotojo ar rinktinės vado pareigas paskirtam asmeniui mokamo pagrindinio darbo užmokesčio dydis yra lygus atitinkamai majoro (komandoro leitenanto) ar kapitono (kapitono leitenanto) laipsnį turinčiam profesinės karo tarnybos kariui antraisiais tarnybos metais priklausančiam tarnybiniam atlyginimui, trečią ir kitus kartus paskirtam į šias pareigas asmeniui – atitinkamai majoro (komandoro leitenanto) ar kapitono (kapitono leitenanto) laipsnį turinčiam profesinės karo tarnybos kariui trečiaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui.
 
-6. Jeigu LŠS vado pavaduotojas ar rinktinės vadas yra atsargos karys, turintis žemesnį kaip leitenanto laipsnį, arba yra civilis, neturintis atsargos kario laipsnio, jam mokamo pagrindinio darbo užmokesčio dydis yra lygus leitenanto laipsnį turinčiam profesinės karo tarnybos kariui pirmaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui.
+6. Šaulys eiti rinktinės vado pavaduotojo pareigas skiriamas LŠS vado įsakymu, LŠS su juo sudaro darbo sutartį. Rinktinės vado pavaduotojui mokamo pagrindinio darbo užmokesčio dydis yra lygus leitenanto laipsnį turinčiam profesinės karo tarnybos kariui pirmaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui. Antrą kartą į rinktinės vado pavaduotojo pareigas paskirtam asmeniui mokamo pagrindinio darbo užmokesčio dydis yra lygus leitenanto laipsnį turinčiam profesinės karo tarnybos kariui antraisiais tarnybos metais priklausančiam tarnybiniam atlyginimui, trečią ir kitus kartus paskirtam į šias pareigas asmeniui – leitenanto laipsnį turinčiam profesinės karo tarnybos kariui trečiaisiais tarnybos metais priklausančiam tarnybiniam atlyginimui.
 
-7. LŠS vado pavaduotojai ir rinktinių vadai yra tiesiogiai pavaldūs LŠS vadui, taip pat atskaitingi LŠS vadui ir krašto apsaugos ministrui.
+7. Krašto apsaugos ministras LŠS vado teikimu, LŠS Centro valdybos pritarimu gali apdovanoti piniginėmis premijomis už ypatingą pasižymėjimą tarnyboje LŠS vado pavaduotojus ir rinktinių vadus, LŠS vadas LŠS Centro valdybos pritarimu, suderinęs su krašto apsaugos ministru, – rinktinių vadų pavaduotojus. Premija gali būti skiriama ne daugiau kaip kartą per metus ir negali viršyti apdovanojamam asmeniui nustatyto pagrindinio darbo užmokesčio dydžio.
 
-8. Kitoms negu LŠS vado pavaduotojo ir rinktinės vado nuolatinės šaulio tarnybos pareigoms vykdyti šauliai gali būti skiriami LŠS vado įsakymu, sudarant darbo sutartis su LŠS. Nuolatinės šaulio tarnybos pareigų, kurias vykdantiems šauliams darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, sąrašą tvirtina krašto apsaugos ministras LŠS vado teikimu, kuriam pritarė LŠS Centro valdyba. Kitų nuolatinės šaulio tarnybos pareigų, kurias vykdantiems šauliams darbo užmokestis mokamas ne iš valstybės biudžeto asignavimų, sąrašą su LŠS Centro valdybos pritarimu ir suderinęs su krašto apsaugos ministru nustato LŠS vadas.
-Straipsnio dalies pakeitimai:
-[Nr. XI-796](../../pakeitimai/2010/XI-758.md), 2010-04-29, Žin., 2010, Nr. 57-2811 (2010-05-18), i. k. 1101010ISTA00XI-796
+8. LŠS vado pavaduotojai ir rinktinių vadai yra tiesiogiai pavaldūs LŠS vadui, taip pat atskaitingi LŠS vadui ir krašto apsaugos ministrui.
 
-9. LŠS statute ir LŠS vidaus teisės aktuose gali būti nustatyti LŠS vado pavaduotojų, rinktinių vadų, taip pat pagal darbo sutartis su LŠS dirbančių šaulių šaulio tarnybos ypatumai, susiję su darbo laiko struktūra, trukme ir režimu. Kai tai būtina LŠS pratyboms, mokymams ar kitiems renginiams organizuoti ar jiems vadovauti, kasdienė LŠS vado pavaduotojų, rinktinių vadų, taip pat pagal darbo sutartis su LŠS dirbančių šaulių darbo laiko trukmė gali viršyti aštuonias darbo valandas.
+9. Kitoms, ne LŠS vado pavaduotojo, rinktinės vado ar rinktinės vado pavaduotojo nuolatinės šaulio tarnybos pareigoms eiti šauliai gali būti skiriami LŠS vado įsakymu, LŠS su jais sudaro darbo sutartis. Šias pareigas einantiems šauliams mokamo pagrindinio darbo užmokesčio dydis nustatomas vadovaujantis Lietuvos Respublikos Vyriausybės nustatyta biudžetinių įstaigų ir organizacijų darbuotojų darbo apmokėjimo tvarka ir krašto apsaugos ministro nustatytais jo valdymo srities biudžetinių įstaigų darbuotojams, dirbantiems pagal darbo sutartis, taikomais tarnybinio atlyginimo koeficientais. Nuolatinės šaulio tarnybos pareigų, kurias einantiems šauliams darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, sąrašą tvirtina krašto apsaugos ministras LŠS vado teikimu, kuriam pritarė LŠS Centro valdyba. Kitų nuolatinės šaulio tarnybos pareigų, kurias einantiems šauliams darbo užmokestis mokamas ne iš valstybės biudžeto asignavimų, sąrašą LŠS Centro valdybos pritarimu  nustato LŠS vadas.
+
+10. LŠS vadas LŠS Centro valdybos pritarimu, suderinęs su krašto apsaugos ministru, gali skirti priedus ir priemokas kitiems, ne LŠS vado pavaduotojo, rinktinės vado ar rinktinės vado pavaduotojo, nuolatinės šaulio tarnybos pareigas einantiems šauliams, kuriems darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų. Priedų ir priemokų skyrimo atvejai ir dydžiai nustatomi vadovaujantis Lietuvos Respublikos Vyriausybės nustatyta biudžetinių įstaigų ir organizacijų darbuotojų darbo apmokėjimo tvarka.
+
+11. LŠS statute ir LŠS vidaus teisės aktuose gali būti nustatyti LŠS vado pavaduotojų, rinktinių vadų, rinktinių vadų pavaduotojų, taip pat pagal darbo sutartis su LŠS dirbančių šaulių šaulio tarnybos ypatumai, susiję su darbo laiko struktūra, trukme ir režimu. Kai tai būtina LŠS pratyboms, mokymams ar kitiems renginiams organizuoti ar jiems vadovauti, kasdienė LŠS vado pavaduotojų, rinktinių vadų, rinktinių vadų pavaduotojų, taip pat pagal darbo sutartis su LŠS dirbančių šaulių darbo laiko trukmė gali viršyti aštuonias darbo valandas.
+
+Straipsnio pakeitimai:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 37 straipsnis. Jaunųjų šaulių šaulio tarnybos apribojimai
 
@@ -801,7 +845,9 @@ Straipsnio dalies pakeitimai:
 
 1. Įstatymų nustatyta tvarka valstybės ir savivaldybių turtas gali būti perduodamas LŠS valdyti ir naudotis turto patikėjimo teise ar panaudos pagrindais.
 
-2. Šio įstatymo 13 straipsnio 1 dalies 6 punkte ir 2 dalyje nustatytais atvejais sprendimą perduoti turtą LŠS valdyti ir naudoti patikėjimo teise pagal turto patikėjimo sutartį priima kariuomenės vadas, suderinęs su krašto apsaugos ministru.
+2. Šio įstatymo 12 straipsnio 5 dalyje nurodytu atveju sprendimą perduoti turtą LŠS valdyti ir naudoti patikėjimo teise pagal turto patikėjimo sutartį priima krašto apsaugos ministras, o 13 straipsnio 1 dalies 6 punkte ir 2 dalyje nustatytais atvejais – kariuomenės vadas, suderinęs su krašto apsaugos ministru. Pasibaigus turto patikėjimo sutarčiai, LŠS privalo grąžinti turtą patikėtojui, jeigu sutartyje nenustatyta ko kita.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1687](../../pakeitimai/2015/XII-1687.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07665
 
 Straipsnio pakeitimai:
 [Nr. XI-1974](../../pakeitimai/2012/XI-1974.md), 2012-04-17, Žin., 2012, Nr. 51-2528 (2012-05-03), i. k. 1121010ISTA0XI-1974
