@@ -1023,13 +1023,17 @@ Straipsnio pakeitimai:
 
 29 straipsnis. Motorinių transporto priemonių ir priekabų privalomoji techninė apžiūra ir techninė ekspertizė
 
-1. Lietuvos Respublikoje registruotų motorinių transporto priemonių ir priekabų valdytojai privalo šias transporto priemones pateikti periodinei privalomajai techninei apžiūrai.
+1. Lietuvos Respublikoje registruotų motorinių transporto priemonių ir priekabų valdytojai privalo šias transporto priemones pateikti privalomajai techninei apžiūrai susisiekimo ministro ar jo įgaliotos institucijos nustatyta tvarka. Europos ekonominės erdvės šalyse atlikta Lietuvos Respublikoje registruotų motorinių transporto priemonių ir priekabų privalomoji techninė apžiūra pripažįstama galiojančia susisiekimo ministro ar jo įgaliotos institucijos nustatytomis sąlygomis ir tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1679](../../pakeitimai/2015/XII-1679.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07663
 
 2. Šio įstatymo 25 straipsnio 6 ir 7 dalyse nurodytais atvejais motorinių transporto priemonių, priekabų valdytojai privalo pateikti jas privalomajai neeilinei techninei apžiūrai.
 
 3. Naujos motorinės transporto priemonės ir priekabos laikotarpiu nuo transporto priemonės pirmo registravimo datos iki pirmos privalomosios techninės apžiūros dalyvauja viešajame eisme be privalomosios techninės apžiūros (išskyrus vienetinės gamybos transporto priemones).
 
-4. Privalomąsias technines apžiūras ir technines ekspertizes atlieka įmonės, kurioms suteikta teisė verstis šia veikla. Privalomąsias technines apžiūras atliekančios įmonės turi būti akredituotos kaip A tipo kontrolės įstaigos pagal tarptautinį standartą LST EN ISO/IEC 17020 „Bendrieji įvairių tipų kontrolės įstaigų veikimo kriterijai“.
+4. Privalomąsias technines apžiūras ir technines ekspertizes atlieka įmonės, kurioms suteikta teisė verstis šia veikla. Privalomąsias technines apžiūras atliekančios įmonės turi būti akredituotos kaip A tipo kontrolės įstaigos pagal tarptautinį standartą LST EN ISO/IEC 17020 „Atitikties įvertinimas. Reikalavimai, keliami įvairių tipų kontrolės įstaigų veiklai (ISO/IEC 17020)“.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1679](../../pakeitimai/2015/XII-1679.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07663
 
 5. Motorinių transporto priemonių ir priekabų techninė ekspertizė atliekama Susisiekimo ministerijos arba jos įgaliotos institucijos nustatyta tvarka.
 
@@ -1306,3 +1310,8 @@ Dėl Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo 25 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1584](../../pakeitimai/2015/XII-1584.md), 2015-03-26, paskelbta TAR 2015-04-02, i. k. 2015-05020
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 10 ir 17 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1679](../../pakeitimai/2015/XII-1679.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07663
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 29 straipsnio pakeitimo įstatymas
