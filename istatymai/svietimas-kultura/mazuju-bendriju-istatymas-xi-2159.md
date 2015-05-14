@@ -157,7 +157,9 @@ MAŽOSIOS BENDRIJOS STEIGIMAS IR REGISTRAVIMAS
 
 5) mažosios bendrijos nario įnašo dydis (kai įnašas piniginis) ir (ar) vertė (kai įnašas nepiniginis).
 
-2. Šio straipsnio 1 dalyje nurodyti duomenys Juridinių asmenų dalyvių informacinės sistemos tvarkytojui pateikiami Juridinių asmenų dalyvių informacinės sistemos nuostatuose nustatyta tvarka ne vėliau kaip per 5 dienas nuo mažosios bendrijos įregistravimo Juridinių asmenų registre dienos, o pasikeitus mažosios bendrijos nariams ar jų duomenims – ne vėliau kaip per 5 dienas nuo šių pasikeitimų dienos.
+2. Šio straipsnio 1 dalyje nurodyti duomenys Juridinių asmenų dalyvių informacinės sistemos tvarkytojui pateikiami Juridinių asmenų dalyvių informacinės sistemos nuostatuose nustatyta tvarka ne vėliau kaip per 5 dienas nuo mažosios bendrijos įregistravimo Juridinių asmenų registre dienos, o pasikeitus šio straipsnio 1 dalyje nurodytiems duomenims – ne vėliau kaip per 5 dienas nuo šių pasikeitimų dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1700](../../pakeitimai/2015/XII-1700.md), 2015-05-14, paskelbta TAR 2015-05-27, i. k. 2015-08122
 
 3. Už mažosios bendrijos narių duomenų pateikimą Juridinių asmenų dalyvių informacinės sistemos tvarkytojui atsako:
 
