@@ -226,7 +226,9 @@ Straipsnio naikinimas:
 
 13. Priežiūros institucija atsisako išduoti licenciją, jeigu:
 
-1) pateikti dokumentai neatitinka šio Įstatymo ir priežiūros institucijos teisės aktų nustatytų reikalavimų, pateikti ne visi teisės aktų nustatyti ar papildomai pareikalauti duomenys ar jie yra neteisingi;
+1) pateikti dokumentai neatitinka bankų veiklą ir jos priežiūrą reglamentuojančių teisės aktų nustatytų reikalavimų, pateikti ne visi teisės aktų nustatyti ar papildomai pareikalauti duomenys arba jie yra neteisingi;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
 
 2) bankas neatitinka šio straipsnio 12 dalyje nustatytų reikalavimų;
 
@@ -558,7 +560,9 @@ Straipsnio dalies naikinimas:
 
 2) asmenys, teisės aktų nustatytais atvejais ir tvarka priežiūros institucijai nepateikę duomenų, leidžiančių nustatyti jų tapatybę, dalyvius, veiklą, finansinę būklę, juridinio asmens vadovus, asmenis, kurių naudai įgyjamos akcijos, ar lėšų, panaudotų banko akcijoms įsigyti, įgijimo teisėtumą, arba pateiktais duomenimis neįrodę lėšų, panaudotų banko akcijoms įsigyti, įgijimo teisėtumo;
 
-3) asmenys, nesutinkantys, kad priežiūros institucija įstatymų ir kitų teisės aktų nustatytais atvejais ir tvarka tvarkytų šiame Įstatyme numatytoms funkcijoms atlikti reikalingus jų duomenis, tarp jų asmens duomenis ir informaciją apie asmens teistumą, sveikatą.
+3) asmenys, nesutinkantys, kad priežiūros institucija įstatymų ir kitų teisės aktų nustatytais atvejais ir tvarka tvarkytų jos funkcijoms atlikti reikalingus jų duomenis, tarp jų asmens duomenis ir informaciją apie asmens teistumą, sveikatą.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
 
 4. Neteko galios nuo 2015-05-01
 Straipsnio dalies naikinimas:
@@ -770,9 +774,10 @@ BANKO VALDYMAS
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 
-6. Prašymas išduoti leidimą rinkti ar skirti banko vadovą išnagrinėjamas ir sprendimas priimamas ne vėliau kaip per 30 darbo dienų nuo prašymo gavimo dienos. Jei priežiūros institucija pareikalauja papildomų dokumentų ar informacijos, reikalingos sprendimui priimti, kreipiasi dėl informacijos pateikimo į kompetentingas institucijas arba papildomą informaciją pateikia leidimo prašantis asmuo, 30 darbo dienų terminas sprendimui priimti skaičiuojamas nuo papildomos informacijos gavimo dienos.
+6. Prašymas išduoti leidimą rinkti ar skirti banko vadovą išnagrinėjamas ir sprendimas priimamas ne vėliau kaip per 40 darbo dienų nuo prašymo gavimo dienos. Jeigu priežiūros institucija pareikalauja papildomų dokumentų ar informacijos, reikalingos sprendimui priimti, kreipiasi dėl informacijos pateikimo į kompetentingas institucijas arba papildomą informaciją pateikia leidimo prašantis asmuo, 40 darbo dienų terminas sprendimui priimti skaičiuojamas nuo papildomos informacijos gavimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
 
 7. Priežiūros institucija atsisako išduoti leidimą rinkti ar skirti banko vadovą, jeigu:
 
@@ -1239,7 +1244,9 @@ BANKŲ PRIEŽIŪRA
 
 64 straipsnis. Priežiūros institucija
 
-1. Priežiūros institucija yra Lietuvos bankas.
+1. Priežiūros institucija yra Europos centrinis bankas arba Lietuvos bankas, atitinkamai pagal Reglamente (ES) Nr. 1024/2013 nustatytą funkcijų paskirstymą. Lietuvos bankas šio Įstatymo priežiūros institucijai nustatytas funkcijas atlieka, suteiktomis teisėmis naudojasi tiek, kiek pagal Reglamento (ES) Nr. 1024/2013 nuostatas tai nepavesta Europos centriniam bankui.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
 
 2. Priežiūros institucija atlieka šio Įstatymo nustatyta tvarka išduotą licenciją turinčių bankų, įskaitant jų padalinius Lietuvos Respublikoje ir užsienio valstybėse, bei šio Įstatymo nustatyta tvarka išduotą licenciją turinčių užsienio bankų filialų priežiūrą. Jeigu šio Įstatymo nustatyta tvarka išduotą licenciją turintis bankas yra kontroliuojamas Europos Sąjungos valstybėje narėje licencijuoto užsienio banko, priežiūros institucija dvišalio susitarimo pagrindu, pagal Reglamento (ES) Nr. 1093/2010 28 straipsnį, turi teisę perduoti įgaliojimus atlikti tokio banko priežiūrą Europos Sąjungos valstybės narės priežiūros institucijai, kuri globojančiam (patronuojančiam) užsienio bankui yra išdavusi licenciją ir kuri atlieka globojančio (patronuojančio) užsienio banko priežiūrą tokiu būdu, kad yra prisiimama atsakomybė už šio Įstatymo nustatyta tvarka išduotą licenciją turinčio banko priežiūrą.
 Straipsnio dalies pakeitimai:
@@ -1261,9 +1268,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 
-6. Priežiūra atliekama vadovaujantis šiuo Įstatymu, Finansų įstaigų įstatymu, Lietuvos banko įstatymu, Europos Sąjungos ir priežiūros institucijos teisės aktais.
+6. Priežiūra atliekama vadovaujantis šiuo Įstatymu, Finansų įstaigų įstatymu, Lietuvos banko įstatymu, Europos Sąjungos ir priežiūros institucijos teisės aktais, reglamentuojančiais bankų veiklą ir jos priežiūrą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
 
 Straipsnio pakeitimai:
 [Nr. X-1038](../../pakeitimai/2007/X-1038.md), 2007-01-18, Žin., 2007, Nr. 12-499 (2007-01-30)
@@ -1351,7 +1359,9 @@ Papildyta straipsniu:
 
 66 straipsnis. Prašymų išduoti licenciją, leidimą, sutikimą ar atlikti kitus veiksmus nagrinėjimas ir priežiūros institucijos sprendimai
 
-1. Detalias prašymų išduoti šio Įstatymo nustatytas licencijas, leidimus, sutikimus ar atlikti kitus veiksmus (toliau šiame straipsnyje – leidimai) pateikimo, nagrinėjimo ir leidimų išdavimo sąlygas ir tvarką bei detalius pateikiamų dokumentų reikalavimus nustato priežiūros institucijos teisės aktai.
+1. Detalias prašymų išduoti šio Įstatymo nustatytas licencijas, leidimus, sutikimus ar atlikti kitus veiksmus (toliau šiame straipsnyje – leidimai) pateikimo, nagrinėjimo ir leidimų išdavimo sąlygas ir tvarką bei detalius pateikiamų dokumentų reikalavimus nustato Reglamentas (ES) Nr. 1024/2013, jo įgyvendinamieji teisės aktai ir priežiūros institucijos teisės aktai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
 
 2. Prašymas išduoti leidimą išnagrinėjamas ir sprendimas priimamas per šiame Įstatyme nustatytus terminus, o jei terminai šiame Įstatyme nenustatyti, – per priežiūros institucijos teisės aktuose nustatytus terminus. Priežiūros institucija turi teisę pareikalauti papildomų dokumentų ir informacijos, reikalingų sprendimui priimti. Jei priežiūros institucija pareikalauja papildomų dokumentų ir informacijos arba juos savarankiškai pateikia leidimo prašantis asmuo, prašymo išnagrinėjimo ir sprendimo priėmimo terminas, jeigu šiame Įstatyme nenustatyta kitaip, skaičiuojamas nuo papildomų dokumentų ir informacijos gavimo dienos.
 
@@ -1568,7 +1578,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 
-2. Priežiūros institucija, atlikdama šiame Įstatyme nustatytas funkcijas, pagal Reglamentą (ES) Nr. 1093/2010 bendradarbiauja su Europos bankininkystės institucija ir teikia jai visą jos užduotims atlikti būtiną informaciją.
+2. Priežiūros institucija pagal Reglamentą (ES) Nr. 1093/2010 bendradarbiauja su Europos bankininkystės institucija ir teikia jai visą jos užduotims atlikti būtiną informaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
 
 Straipsnio pakeitimai:
 [Nr. XI-1883](../../pakeitimai/2011/XI-1883.md), 2011-12-22, Žin., 2011, Nr. 163-7772 (2011-12-31)
@@ -2366,3 +2378,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 74 straipsnio ir priedo pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24, 34, 35, 36, 40, 44, 48, 52, 53, 57, 59, 61, 64, 65, 67, 69, 70, 70-1, 71, 72, 73, 74, 75, 76, 78, 81, 82, 86 straipsnių ir priedo pakeitimo, Įstatymo papildymo 65-1, 68-1 ir 70-2 straipsniais ir 6, 7, 8, 18, 26, 37, 38, 39, 43, 49, 50 straipsnių pripažinimo netekusiais galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1692](../../pakeitimai/2015/XII-1692.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07668
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 1, 9, 23, 34, 64, 66 ir 71 straipsnių pakeitimo įstatymas
