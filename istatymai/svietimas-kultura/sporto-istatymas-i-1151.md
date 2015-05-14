@@ -607,7 +607,11 @@ SPORTININKŲ IR KŪNO KULTŪROS IR SPORTO SPECIALISTŲ GARANTIJOS
 
 5) parolimpinių ar kurčiųjų žaidynių nugalėtoju;
 
-6) olimpinės sporto šakos neolimpinės rungties ir pasaulio čempionu, ir pasaulio rekordininku.
+6) olimpinės sporto šakos neolimpinės rungties ir pasaulio čempionu, ir pasaulio rekordininku;
+
+7) olimpinės sporto šakos neolimpinės rungties pasaulio čempionu ne mažiau kaip tris kartus.
+Papildyta straipsnio punktu:
+[Nr. XII-1722](../../pakeitimai/2015/XII-1722.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08065
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-699](../../pakeitimai/2013/XII-699.md), 2013-12-19, Žin., 2013, Nr. 140-7072 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00380
@@ -788,3 +792,8 @@ Lietuvos Respublikos kūno kultūros ir sporto įstatymo 41 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-476](../../pakeitimai/2013/XII-476.md), 2013-07-02, Žin., 2013, Nr. 79-3997 (2013-07-23), i. k. 1131010ISTA0XII-476
 Lietuvos Respublikos kūno kultūros ir sporto įstatymo 12 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1722](../../pakeitimai/2015/XII-1722.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08065
+Lietuvos Respublikos kūno kultūros ir sporto įstatymo Nr. I-1151 41 straipsnio pakeitimo įstatymas
