@@ -501,7 +501,9 @@ Nr. VIII-1943, 2000.09.19, Žin., 2000, Nr.85-2579 (2000.10.11)
 
 2. LNSS valstybės visuomenės sveikatos priežiūros biudžetinės įstaigos, kurių steigėja yra Sveikatos apsaugos ministerija:
 
-1) visuomenės sveikatos centrai apskrityse;
+1) Nacionalinis visuomenės sveikatos centras prie Sveikatos apsaugos ministerijos (toliau – Nacionalinis visuomenės sveikatos centras);
+Straipsnio punkto pakeitimai:
+[Nr. XII-1715](../../pakeitimai/2015/XII-1715.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08058
 
 2) Nacionalinė visuomenės sveikatos priežiūros laboratorija;
 
@@ -1017,7 +1019,9 @@ III dalis
 Straipsnio punkto pakeitimai:
 [Nr. XII-1940](../../pakeitimai/2015/XII-1642.md), 2015-09-17, paskelbta TAR 2015-09-25, i. k. 2015-14258
 
-5) visuomenės sveikatos centrai apskrityse – paslaugų, teikiamų visuomenės sveikatos priežiūros įstaigose, prieinamumo, tinkamumo ir efektyvumo valstybinę kontrolę, sveikatos priežiūros, švietimo, socialinės globos ir rūpybos įstaigų valstybinę visuomenės sveikatos saugos kontrolę.
+5) Nacionalinis visuomenės sveikatos centras – paslaugų, teikiamų asmens ir visuomenės sveikatos priežiūros, švietimo, socialinės globos ir slaugos įstaigose, prieinamumo, tinkamumo ir efektyvumo valstybinę kontrolę, Visuomenės sveikatos priežiūros įstatyme nurodytą valstybinę visuomenės sveikatos saugos kontrolę.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1715](../../pakeitimai/2015/XII-1715.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08058
 
 2. Valstybinė paslaugų kontrolė sveikatos priežiūros įstaigose, kurių steigėjai yra Krašto apsaugos ar Vidaus reikalų ministerijos, atliekama Vyriausybės ar jos įgaliotų institucijų nustatyta tvarka.
 
@@ -1052,7 +1056,7 @@ Nr. VIII-1800, 2000.07.04, Žin., 2000, Nr.61-1811 (2000.07.26)
 
 54 straipsnis. Paslaugų teikimo įstaigoje sustabdymas
 
-1. Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba, visuomenės sveikatos centrai apskrityse pagal kompetenciją priimtais sprendimais turi teisę sustabdyti įstaigoje visų ar tam tikrų paslaugų teikimą, jeigu:
+1. Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba, Nacionalinis visuomenės sveikatos centras pagal kompetenciją priimtais sprendimais turi teisę sustabdyti įstaigoje visų ar tam tikrų paslaugų teikimą, jeigu:
 
 1) įstaiga arba jos padalinys (filialas) verčiasi veikla, kuriai neturi licencijos ar akreditavimo pažymėjimo;
 
@@ -1062,7 +1066,10 @@ Nr. VIII-1800, 2000.07.04, Žin., 2000, Nr.61-1811 (2000.07.26)
 
 4) įstaigoje sveikatos priežiūrą atlieka asmenys, neturintys tam teisės;
 
-5) įstaigos ar jos padalinio patalpos, jų eksploatavimas, sveikatos priežiūros technologijos neatitinka teisės aktų ar normatyvinių dokumentų reikalavimų.“
+5) įstaigos ar jos padalinio patalpos, jų eksploatavimas, sveikatos priežiūros technologijos neatitinka teisės aktų ar normatyvinių dokumentų reikalavimų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1715](../../pakeitimai/2015/XII-1715.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08058
 
 2. Įstaigos paslaugų teikimas gali būti sustabdomas ne ilgiau kaip trims mėnesiams. Šio straipsnio 1 dalyje nurodytos valstybinės institucijos, priėmusios tokį sprendimą, privalo raštu informuoti įstaigos vadovą apie konkrečius sprendimo motyvus bei terminą pažeidimams ar trūkumams pašalinti.
 
@@ -1313,3 +1320,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 2 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1940](../../pakeitimai/2015/XII-1642.md), 2015-09-17, paskelbta TAR 2015-09-25, i. k. 2015-14258
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 52 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1715](../../pakeitimai/2015/XII-1715.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08058
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 24, 52 ir 54 straipsnių pakeitimo įstatymas
