@@ -640,7 +640,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-873](../../pakeitimai/2014/XII-873.md), 2014-05-08, paskelbta TAR 2014-05-21, i. k. 2014-05577
 
-9) planuoja ir organizuoja vaikų ir jaunimo stovyklų veiklą, nustato šioms stovykloms taikomus reikalavimus ir kontroliuoja jų vykdymą.
+9) planuoja ir organizuoja vaikų ir jaunimo stovyklų veiklą, nustato šioms stovykloms taikomus reikalavimus ir kontroliuoja jų vykdymą;
+
+10) siekdamos užtikrinti turistų poilsio rimtį, Lietuvos Respublikos Vyriausybės nustatyta tvarka turi teisę riboti statybos, remonto, rekonstrukcijos, montavimo darbus kurortuose ir kurortinėse teritorijose savivaldybės tarybos nustatyto turizmo sezono metu.
+Papildyta straipsnio punktu:
+[Nr. XII-1724](../../pakeitimai/2015/XII-1724.md), 2015-05-19, paskelbta TAR 2015-05-27, i. k. 2015-08126
 
 SEPTINTASIS SKIRSNIS
 TURIZMO IŠTEKLIAI
@@ -740,3 +744,8 @@ Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 2, 4, 5, 6, 7, 8, 9, 10, 11,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1307](../../pakeitimai/2014/XII-1307.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17033
 Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 8 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1724](../../pakeitimai/2015/XII-1724.md), 2015-05-19, paskelbta TAR 2015-05-27, i. k. 2015-08126
+Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 18 straipsnio pakeitimo įstatymas
