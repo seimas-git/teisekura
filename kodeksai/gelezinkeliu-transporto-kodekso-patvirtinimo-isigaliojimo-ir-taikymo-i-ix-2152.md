@@ -816,7 +816,9 @@ Straipsnio pakeitimai:
 
 2. Važtaraščio formą ir jo užpildymo tvarką nustato Krovinių vežimo geležinkelių transportu taisyklės.
 
-3. Važtaraštis tampa krovinių vežimo sutarties sudarymo ir jos turinio įrodymu uždėjus kalendorinį pradinės geležinkelio stoties antspaudą.
+3. Važtaraštis tampa krovinių vežimo sutarties sudarymo ir jos turinio įrodymu uždėjus kalendorinį pradinės geležinkelio stoties antspaudą arba patvirtinus važtaraštį saugiu elektroniniu parašu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
 
 38 straipsnis. Važtaraščio turinys
 
@@ -965,7 +967,10 @@ Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
 
 50 straipsnis. Papildomų pavedimų pateikimo forma
 
-Papildomi krovinio siuntėjo ar gavėjo pavedimai geležinkelio įmonei (vežėjui) turi būti pateikiami raštu Krovinių vežimo geležinkelių transportu taisyklių nustatyta tvarka. Papildomi pavedimai, pateikti kita forma, negalioja.
+Papildomi krovinio siuntėjo ar gavėjo pavedimai geležinkelio įmonei (vežėjui) turi būti pateikiami Krovinių vežimo geležinkelių transportu taisyklėse nustatyta tvarka. Papildomi pavedimai, pateikti kita forma, negu nustatyta Krovinių vežimo geležinkelių transportu taisyklėse, negalioja.
+
+Straipsnio pakeitimai:
+[Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
 
 51 straipsnis. Atsisakymas atlikti papildomus pavedimus
 
@@ -1017,7 +1022,9 @@ Geležinkelio įmonė (vežėjas) Krovinių vežimo geležinkelių transportu ta
 
 4. Krovinio gavėjas šio straipsnio 3 dalyje nurodytais atvejais gali atsisakyti priimti krovinį, kol nebus patenkintas jo reikalavimas krovinį patikrinti.
 
-5. Gavėjas krovinio gavimą patvirtina parašu važtaraštyje.
+5. Gavėjas krovinio gavimą patvirtina Krovinių vežimo geležinkelių transportu taisyklėse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
 
 6. Kroviniai išduodami Krovinių vežimo geležinkelių transportu taisyklių nustatyta tvarka.
 
