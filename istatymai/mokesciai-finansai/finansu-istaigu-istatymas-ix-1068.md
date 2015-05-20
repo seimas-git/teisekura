@@ -363,9 +363,10 @@ Straipsnio dalies pakeitimai:
 [Nr. IX-2067](../../pakeitimai/2004/IX-2067.md), 2004-03-23, Žin., 2004, Nr. 54-1828 (2004-04-15), i. k. 1041010ISTA0IX-2067
 [Nr. XII-377](../../pakeitimai/2013/XII-377.md), 2013-06-18, Žin., 2013, Nr. 68-3411 (2013-06-28), i. k. 1131010ISTA0XII-377
 
-3. Finansų įstaigos, kuri verčiasi licencinių finansinių paslaugų teikimu, veiklą prižiūri Lietuvos bankas (toliau – priežiūros institucija).
+3. Finansų įstaigos, kuri verčiasi licencinių finansinių paslaugų teikimu, veiklą prižiūri Lietuvos bankas, išskyrus atvejus, kai pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63), nuostatas priežiūrą atlieka  Europos centrinis bankas (toliau – priežiūros institucija).
 Straipsnio dalies pakeitimai:
 [Nr. XI-1675](../../pakeitimai/2011/XI-1675.md), 2011-11-17, Žin., 2011, Nr. 146-6821 (2011-12-01), i. k. 1111010ISTA0XI-1675
+[Nr. XII-1694](../../pakeitimai/2015/XII-1694.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07670
 
 4. Finansų įstaigos savo veikloje vadovaujasi Lietuvos Respublikos Konstitucija, šiuo Įstatymu, Lietuvos Respublikos įstatymais, reglamentuojančiais finansinių paslaugų teikimą ir finansų įstaigų veiklą, taip pat atitinkamos teisinės formos, kurios pagrindu finansų įstaiga yra įsteigta ir veikia, juridinį asmenį, ir kitais teisės aktais.
 
@@ -978,9 +979,10 @@ Straipsnio dalies pakeitimai:
 
 1. Lietuvos Respublikos įstatymų, reglamentuojančių finansinių paslaugų teikimą ir finansų įstaigų veiklą, nustatytais atvejais finansinei grupei taikoma jungtinė (konsoliduota) priežiūra.
 
-2. Finansų įstaigų, kurioms taikoma konsoliduota priežiūra, mišrios veiklos finansų kontroliuojančiųjų įmonių bei mišrią veiklą vykdančių kontroliuojančiųjų bendrovių teises ir pareigas, taip pat jungtinę (konsoliduotą) priežiūrą atliekančios priežiūros institucijos teises ir pareigas nustato Lietuvos Respublikos įstatymai, reglamentuojantys finansinių paslaugų teikimą ir finansų įstaigų veiklą.
+2. Finansų įstaigų, kurioms taikoma konsoliduota priežiūra, mišrios veiklos finansų kontroliuojančiųjų įmonių ir mišrią veiklą vykdančių kontroliuojančiųjų bendrovių teises ir pareigas, taip pat jungtinę (konsoliduotą) priežiūrą atliekančios priežiūros institucijos teises ir pareigas nustato Lietuvos Respublikos įstatymai, reglamentuojantys finansinių paslaugų teikimą ir finansų įstaigų veiklą, ir kiti finansų įstaigų veiklą ir jos priežiūrą reglamentuojantys teisės aktai.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1478](../../pakeitimai/2014/XII-1478.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21167
+[Nr. XII-1694](../../pakeitimai/2015/XII-1694.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07670
 
 Papildyta straipsniu:
 [Nr. X-1037](../../pakeitimai/2007/X-1037.md), 2007-01-18, Žin., 2007, Nr. 12-498 (2007-01-30), i. k. 1071010ISTA00X-1037
@@ -1363,3 +1365,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2, 38 ir 38-1 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1549](../../pakeitimai/2015/XII-1549.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04829
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2 straipsnio ir priedo pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1694](../../pakeitimai/2015/XII-1694.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07670
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 4 ir 38-1 straipsnių pakeitimo įstatymas
