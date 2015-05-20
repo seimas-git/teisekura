@@ -305,7 +305,9 @@ Straipsnio punkto pakeitimai:
 
 27) (neteko galios nuo 2007-11-22);
 
-28) papildomos baltojo cukraus gamybos kvotos ir pridėtinės izogliukozės gamybos kvotos vienkartinio išsipirkimo mokestis.
+28) Neteko galios nuo 2015-05-21
+Straipsnio punkto naikinimas:
+[Nr. XII-1668](../../pakeitimai/2015/XII-1668.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07659
 
 Straipsnio pakeitimai:
 Nr. IX-2333, 2004-07-08, Žin., 2004, Nr. 116-4320 (2004-07-27)
@@ -359,7 +361,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1382](../../pakeitimai/2014/XII-1137.md), 2014-12-04, paskelbta TAR 2014-12-12, i. k. 2014-19557
 
-2. Šio įstatymo 13 straipsnio 20, 21 ir 28 punktuose nurodytus mokesčius administruoja Žemės ūkio ministerija ar jos įgaliota institucija, tačiau tik tiek, kiek nustatyta pagal Gamybos mokesčio cukraus sektoriuje įstatymą, Pertekliaus mokesčio cukraus sektoriuje įstatymą ir Papildomos baltojo cukraus gamybos kvotos ir pridėtinės izogliukozės gamybos kvotos vienkartinio išsipirkimo mokesčio įstatymą. Už teisingą mokesčių apskaičiavimą atsakinga, taip pat konsultacijas šių mokesčių mokėjimo klausimais teikia tik Žemės ūkio ministerija ar jos įgaliota institucija. Mokesčių deklaravimą ir sumokėjimą kontroliuoja Valstybinė mokesčių inspekcija.
+2. Šio įstatymo 13 straipsnio 20 ir 21 punktuose nurodytus mokesčius administruoja Žemės ūkio ministerija ar jos įgaliota institucija, tačiau tik tiek, kiek nustatyta pagal Gamybos mokesčio cukraus sektoriuje įstatymą ir Pertekliaus mokesčio cukraus sektoriuje įstatymą. Už teisingą mokesčių apskaičiavimą atsakinga, taip pat konsultacijas šių mokesčių mokėjimo klausimais teikia tik Žemės ūkio ministerija ar jos įgaliota institucija. Mokesčių deklaravimą ir sumokėjimą kontroliuoja Valstybinė mokesčių inspekcija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1668](../../pakeitimai/2015/XII-1668.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07659
 
 3. Dėl šio straipsnio 1 ir 2 dalyse nurodytų įstaigų ir institucijų atliekamų mokesčių apskaičiavimo, deklaravimo ir sumokėjimo teisingumo patikrinimų tvarkos, patikrinimų rezultatų įforminimo bei patvirtinimo, įstaigų ir institucijų bei jų pareigūnų veiksmų apskundimo šio Įstatymo nuostatos netaikomos. Minėtus teisinius santykius reguliuoja šių institucijų veiklą reglamentuojantys teisės aktai bei atitinkami administruojamų mokesčių įstatymai.
 
@@ -2665,4 +2669,9 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 42-1, 66, 8
 2.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1382](../../pakeitimai/2014/XII-1137.md), 2014-12-04, paskelbta TAR 2014-12-12, i. k. 2014-19557
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 13 ir 16 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1668](../../pakeitimai/2015/XII-1668.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07659
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 13 ir 16 straipsnių pakeitimo įstatymas
