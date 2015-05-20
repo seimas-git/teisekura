@@ -77,9 +77,10 @@ SMURTĄ PATYRUSIO ASMENS APSAUGA
 
 2) įpareigojimas smurtautojui nesiartinti prie smurtą patyrusio asmens, nebendrauti, neieškoti ryšių su juo.
 
-2. Šio straipsnio 1 dalies 1 ir 2 punktuose nustatytos priemonės skiriamos iki bylos nagrinėjimo pabaigos, jeigu ikiteisminio tyrimo teisėjas ar teismas neskiria Lietuvos Respublikos baudžiamojo proceso kodekse nustatytų kardomųjų priemonių – suėmimo ar įpareigojimo gyventi skyrium nuo nukentėjusiojo. Šias priemones skiria  teismas ne vėliau kaip per 48 valandas.
+2. Šio straipsnio 1 dalies 1 ir 2 punktuose nustatytos priemonės skiriamos iki bylos nagrinėjimo pabaigos, jeigu ikiteisminio tyrimo teisėjas ar teismas neskiria Lietuvos Respublikos baudžiamojo proceso kodekse nustatytų kardomųjų priemonių – suėmimo, įpareigojimo gyventi skyrium nuo nukentėjusiojo ir (ar) nesiartinti prie nukentėjusiojo arčiau nei nustatytu atstumu. Šias priemones skiria teismas ne vėliau kaip per 48 valandas. Dėl šių priemonių į teismą gali kreiptis ir smurto artimoje aplinkoje faktą nustatęs policijos pareigūnas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-815](../../pakeitimai/2014/XII-815.md), 2014-04-10, paskelbta TAR 2014-04-17, i. k. 2014-04537
+[Nr. XII-1678](../../pakeitimai/2015/XII-1678.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07662
 
 3. Šio straipsnio 1 dalies 1 ir 2 punktuose nustatytos priemonės skiriamos kartu su bausme, išskyrus atvejus, kai nuteistajam skiriamas areštas arba laisvės atėmimas.
 
@@ -210,3 +211,8 @@ Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-142
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-474](../../pakeitimai/2013/XII-474.md), 2013-07-02, Žin., 2013, Nr. 79-3995 (2013-07-23), i. k. 1131010ISTA0XII-474
 Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo 4 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1678](../../pakeitimai/2015/XII-1678.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07662
+Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-1425 5 straipsnio pakeitimo įstatymas
