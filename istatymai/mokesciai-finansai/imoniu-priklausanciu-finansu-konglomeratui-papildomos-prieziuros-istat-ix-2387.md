@@ -119,7 +119,9 @@ BENDROSIOS NUOSTATOS
 23 dalies redakcija nuo 2016-01-01:
 23. Perdraudimo įmonė – perdraudimo įmonė, priklausoma perdraudimo įmonė, trečiosios valstybės perdraudimo įmonė arba specialioji įmonė, kaip šios sąvokos apibrėžtos Lietuvos Respublikos draudimo įstatyme.
 
-24. Priežiūros institucija – Lietuvos Respublikos ir (arba) kitų valstybių narių kredito įstaigas, draudimo įmones, perdraudimo įmones, finansų maklerio įmones, kolektyvinio investavimo subjektų valdymo įmones ir profesionaliesiems investuotojams skirtų kolektyvinių investavimo subjektų valdymo įmones prižiūrinti institucija. Lietuvos Respublikos priežiūros institucija yra Lietuvos bankas.
+24. Priežiūros institucija – Lietuvos Respublikos ir (arba) kitų valstybių narių kredito įstaigas, draudimo įmones, perdraudimo įmones, finansų maklerio įmones, kolektyvinio investavimo subjektų valdymo įmones ir profesionaliesiems investuotojams skirtų kolektyvinių investavimo subjektų valdymo įmones prižiūrinti institucija. Lietuvos Respublikos priežiūros institucija yra Lietuvos bankas arba Europos centrinis bankas, atsižvelgiant į 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63), nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1695](../../pakeitimai/2015/XII-1695.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07675
 
 25. Priežiūros institucijos prižiūrima įmonė (toliau – prižiūrima įmonė) – kredito įstaiga, draudimo įmonė, perdraudimo įmonė, finansų maklerio įmonė, kolektyvinio investavimo subjekto valdymo įmonė arba profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonė, kurias prižiūri priežiūros institucija.
 
@@ -473,3 +475,8 @@ Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1477](../../pakeitimai/2014/XII-1477.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21197
 Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1695](../../pakeitimai/2015/XII-1695.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07675
+Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 2 straipsnio pakeitimo įstatymas
