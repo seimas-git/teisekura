@@ -343,7 +343,9 @@ Kiti reglamentavimo YPATUMAI
 
 Lietuvos Respublikoje parduoti oraliniam vartojimui skirtą, taip pat uostomąjį tabaką draudžiama.
 
-14 straipsnis. Tabako gaminių pardavimo, laikymo ir gabenimo reikalavimai
+14 straipsnis. Tabako gaminių pardavimo, įsigijimo, laikymo ir gabenimo reikalavimai
+Pakeistas straipsnio pavadinimas:
+[Nr. XII-1738](../../pakeitimai/2015/XII-1738.md), 2015-05-21, paskelbta TAR 2015-05-27, i. k. 2015-08130
 
 1. Lietuvos Respublikoje draudžiama parduoti, laikyti tabako gaminius neturint licencijos verstis tabako gaminių gamyba, didmenine ar mažmenine prekyba tabako gaminiais, išskyrus šio straipsnio 2 dalyje nustatytus atvejus. Atitinkamos licencijos kopija turi būti visose tabako gaminių pardavimo ir (ar) laikymo vietose.
 
@@ -367,7 +369,9 @@ Lietuvos Respublikoje parduoti oraliniam vartojimui skirtą, taip pat uostomąj�
 
 8) neturint tabako gaminių pardavimo ir (ar) laikymo vietoje arba jų gabenimo metu juridinę galią turinčių privalomų tų gaminių įsigijimą arba gabenimą patvirtinančių dokumentų egzemplioriaus.
 
-4. Tabako gaminių laikymo ir gabenimo tvarką, taikomą fiziniams asmenims, nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+4. Fiziniams asmenims draudžiama Lietuvos Respublikoje įsigyti tabako gaminius, teisės aktų nustatyta tvarka nepaženklintus specialiais ženklais – banderolėmis. Tabako gaminių laikymo ir gabenimo tvarką, taikomą fiziniams asmenims, nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1738](../../pakeitimai/2015/XII-1738.md), 2015-05-21, paskelbta TAR 2015-05-27, i. k. 2015-08130
 
 5. Be to, Lietuvos Respublikoje draudžiama parduoti:
 
@@ -961,3 +965,8 @@ Lietuvos Respublikos tabako kontrolės įstatymo Nr. I-1143 pavadinimo, 1, 2, 3,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1648](../../pakeitimai/2015/XII-1526.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06525
 Lietuvos Respublikos tabako kontrolės įstatymo Nr. I-1143 19 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1738](../../pakeitimai/2015/XII-1738.md), 2015-05-21, paskelbta TAR 2015-05-27, i. k. 2015-08130
+Lietuvos Respublikos tabako kontrolės įstatymo Nr. I-1143 14 straipsnio pakeitimo įstatymas
