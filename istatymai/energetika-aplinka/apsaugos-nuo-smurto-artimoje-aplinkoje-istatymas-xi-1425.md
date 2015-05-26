@@ -88,9 +88,11 @@ Straipsnio dalies pakeitimai:
 
 5. Skiriant šio straipsnio 1 dalies 1 ir 2 punktuose nustatytas priemones, jeigu smurtą patyręs asmuo ar smurtautojas dėl savo fizinių ar psichinių trūkumų ar savybių negali likti be priežiūros, šių asmenų priežiūros klausimas sprendžiamas kitų Lietuvos Respublikos teisės aktų nustatyta tvarka.
 
-6. Ikiteisminiuose tyrimuose, susijusiuose su smurtu artimoje aplinkoje, Valstybinė teismo medicinos tarnyba prie Teisingumo ministerijos užtikrina, kad sveikatos sutrikdymo mastas būtų nustatomas ir specialistų išvados būtų teikiamos skubos tvarka.
+6. Ikiteisminiuose tyrimuose, susijusiuose su smurtu artimoje aplinkoje, Valstybinė teismo medicinos tarnyba užtikrina, kad sveikatos sutrikdymo mastas būtų nustatomas ir specialistų išvados būtų teikiamos skubos tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XII-815](../../pakeitimai/2014/XII-815.md), 2014-04-10, paskelbta TAR 2014-04-17, i. k. 2014-04537
+Straipsnio dalies pakeitimai:
+[Nr. XII-1717](../../pakeitimai/2015/XII-1717.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08062
 
 6 straipsnis. Smurtą patyrusio asmens apsaugos užtikrinimo priemonių taikymas
 
@@ -215,4 +217,9 @@ Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo 4 straipsn
 3.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1678](../../pakeitimai/2015/XII-1678.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07662
+Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-1425 5 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1717](../../pakeitimai/2015/XII-1717.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08062
 Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-1425 5 straipsnio pakeitimo įstatymas
