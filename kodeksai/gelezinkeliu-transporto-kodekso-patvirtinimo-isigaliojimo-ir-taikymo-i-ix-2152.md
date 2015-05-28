@@ -731,7 +731,9 @@ REIKALAVIMAI GELEŽINKELIŲ TRANSPORTO DARBUOTOJAMS
 
 31 straipsnis. Reikalavimai geležinkelių transporto darbuotojams
 
-1. Specialius profesijų ir pareigybių kvalifikacinius reikalavimus geležinkelių transporto darbuotojams, suderinę su Valstybine geležinkelio inspekcija prie Susisiekimo ministerijos, nustato atitinkamai viešosios geležinkelių infrastruktūros valdytojas ir geležinkelio įmonė (vežėjas).
+1. Specialiuosius profesijų ir pareigybių kvalifikacinius reikalavimus geležinkelių transporto darbuotojams nustato atitinkamai geležinkelių infrastruktūros valdytojas ir geležinkelio įmonė (vežėjas).
+Straipsnio dalies pakeitimai:
+[Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
 
 2. Reikalavimus darbuotojams, kurių darbas susijęs su traukinių eismu, nustato Geležinkelių transporto eismo saugos įstatymas.
 
@@ -1209,3 +1211,8 @@ Lietuvos Respublikos geležinkelių transporto kodekso 1, 3, 4, 7, 11, 12, 13, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1623](../pakeitimai/2015/XII-1604.md), 2015-04-16, paskelbta TAR 2015-04-30, i. k. 2015-06524
 Lietuvos Respublikos geležinkelių transporto kodekso papildymo 33-1 straipsniu įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
+Lietuvos Respublikos geležinkelių transporto kodekso 3, 10, 10-1, 11, 19, 21, 22, 23-1, 31, 37, 50 ir 54 straipsnių pakeitimo įstatymas
