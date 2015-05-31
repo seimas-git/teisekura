@@ -294,7 +294,7 @@ Straipsnio pakeitimai:
 1) Lietuvos vieneto, nuolatinių buveinių apmokestinamasis pelnas apmokestinamas taikant 15 procentų mokesčio tarifą, jeigu šis Įstatymas nenustato ko kita;
 
 2) užsienio vienetų pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 3 ir 5 punktuose, apmokestinamos be atskaitymų taikant 10 procentų mokesčio tarifą, o išvardytos šio Įstatymo 4 straipsnio 4 dalies 4, 6 ir 7 punktuose, – taikant 15 procentų mokesčio tarifą, jeigu šis Įstatymas nenustato ko kita. Užsienio vienetų, kurie yra įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje arba valstybėje, su kuria sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 1 punkte, neapmokestinamos. Užsienio vienetų, kurie nėra įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje arba valstybėje, su kuria sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 1 punkte, apmokestinamos be atskaitymų taikant 10 procentų mokesčio tarifą;
-Pastaba. 1 dalies 2 punkto nuostatos taikomos ir žemės ūkio veiklą vykdantiems vienetams (Įstatymas Nr. XI-539).
+TAR pastaba. 1 dalies 2 punkto nuostatos taikomos ir žemės ūkio veiklą vykdantiems vienetams (Įstatymas Nr. XI-539).
 
 3) pajamos iš paskirstytojo pelno apmokestinamos taikant 15 procentų mokesčio tarifą;
 
@@ -462,10 +462,10 @@ Mokesčiu neapmokestinamos šios Lietuvos vieneto bei užsienio vieneto per nuol
 14) kompensacijos, gautos pagal Europos Sąjungos finansinės paramos Lietuvos Respublikos programas už žvejybos laivų atidavimą į metalo laužą;
 
 15) turto vertės padidėjimo pajamos už vieneto, kuris įregistruotas ar kitaip organizuotas Europos ekonominės erdvės valstybėje arba valstybėje, su kuria sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, ir kuris yra pelno mokesčio arba jam tapataus mokesčio mokėtojas, akcijų perleidimą kitam vienetui arba fiziniam asmeniui, jei akcijas perleidžiantis vienetas ne trumpiau kaip 2 metus be pertraukų turėjo daugiau kaip 25 procentus balsus suteikiančių šio vieneto akcijų arba jei akcijos buvo perleistos šio Įstatymo 41 straipsnio 2 dalyje nurodytais reorganizavimo ar perleidimo atvejais, ne trumpiau kaip 3 metus be pertraukų turėjo daugiau kaip 25 procentus balsus suteikiančių šio vieneto akcijų. Ši lengvata netaikoma tuo atveju, kai akcijas perleidžiantis vienetas jas perleidžia šias akcijas išleidusiam vienetui. Į šiame punkte nustatytus terminus dėl akcijų turėjimo neatsižvelgiama tais atvejais, kai akcijos perleidžiamos dėl teisės aktų reikalavimų;
-Pastaba. 15 punkto nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-428).
+TAR pastaba. 15 punkto nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-428).
 
 16) draudimo įmonių gyvybės draudimo įmokos, jei draudimo sutarties terminas ne trumpesnis kaip 10 metų arba jei draudimo išmoka išmokama apdraustajam sulaukus pensinio amžiaus pagal Profesinių pensijų kaupimo įstatymo nuostatas, draudimo įmonių gyvybės draudimo investicinės pajamos, išskyrus dividendus ir kitą paskirstytąjį pelną, bei draudimo įmonių draudimo investicinės pajamos pagal profesinių pensijų gyvybės draudimo sutartis, sudarytas pagal Profesinių pensijų kaupimo įstatymo nuostatas;
-Pastaba. 16 punkto nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
+TAR pastaba. 16 punkto nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
 
 17) Lietuvos Respublikos įstatymuose arba kituose teisės aktuose nustatyto dydžio tiesioginės ir kitos kompensacinės išmokos pajamų lygiui palaikyti, kurias gauna žemės ūkio veiklą vykdantys vienetai.
 
@@ -840,10 +840,10 @@ Straipsnio pakeitimai:
 3. Jeigu mokesčio mokėtojas gauna mokestinius nuostolius ilgiau negu vienerius mokestinius metus, pirmiausia perkeliami ankstesnių metų mokestinio laikotarpio nuostoliai. Vėliau patirti nuostoliai perkeliami tik padengus ankstesnių mokestinių laikotarpių nuostolius.
 
 4. Mokestinio laikotarpio nuostolius, išskyrus nuostolius dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo (ne finansų įstaigų), galima perkėlinėti neribotą laikotarpį, tačiau toks perkėlimas nutraukiamas, jeigu vienetas nebetęsia veiklos, dėl kurios šie nuostoliai susidarė, išskyrus atvejus, kai vienetas veiklos nebetęsia dėl nuo jo nepriklausančių priežasčių. Šioje dalyje nurodytų perkeliamų atskaitomų mokestinių nuostolių, išskyrus mokestinius nuostolius vienetų, kurių apmokestinamasis pelnas pagal šio Įstatymo 5 straipsnio 2 dalies nuostatas apmokestinamas taikant 5 procentų mokesčio tarifą, suma negali būti didesnė kaip 70 procentų mokesčio mokėtojo mokestinio laikotarpio pajamų, apskaičiuotų iš pajamų atėmus neapmokestinamąsias pajamas, leidžiamus atskaitymus ir ribojamų dydžių leidžiamus atskaitymus, išskyrus ankstesnių metų mokestinių laikotarpių nuostolius.
-Pastaba. 4 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
+TAR pastaba. 4 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
 
 5. Nuostoliai dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo (ne finansų įstaigų) perkeliami ne ilgiau kaip penkis vienas po kito einančius mokestinius laikotarpius, pradedant tuo mokestiniu laikotarpiu, kuris eina po to mokestinio laikotarpio, kurį šie nuostoliai susidarė.
-Pastaba. 5 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
+TAR pastaba. 5 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
 
 6. Lietuvos vienetų nuolatinių buveinių, laikomų mokesčių mokėtojais ne pagal Lietuvos Respublikos teisės aktus, mokestinio laikotarpio nuostoliai neperkeliami.
 
@@ -893,7 +893,7 @@ NELEIDŽIAMI ATSKAITYMAI
 15) sąnaudos dėl turto ir įsipareigojimų, išskyrus sąnaudas dėl išvestinių finansinių priemonių, įsigytų rizikai drausti, perkainojimo, atlikto teisės aktų nustatyta tvarka;
 
 16) socialinis mokestis;
-Pastaba. 16 punkto nuostatos taikomos apskaičiuojant 2006 metų ir 2007 metų mokestinių laikotarpių apmokestinamąjį pelną (Įstatymas Nr. X-232).
+TAR pastaba. 16 punkto nuostatos taikomos apskaičiuojant 2006 metų ir 2007 metų mokestinių laikotarpių apmokestinamąjį pelną (Įstatymas Nr. X-232).
 
 17) neapmokestinamosioms pajamoms tenkantys leidžiami atskaitymai ir ribojamų dydžių leidžiami atskaitymai;
 
@@ -1262,7 +1262,7 @@ Straipsnio pakeitimai:
 9. Šio Įstatymo 41 straipsnyje nustatytais atvejais reorganizavimo ar perleidimo momentu susidaręs skirtumas (dydis, kuriuo įsigyjančiojo vieneto sumokėta kaina viršija įsigyto grynojo turto vertę) iš pajamų neatskaitomas, o neigiamas skirtumas (dydis, kuriuo įsigyjančiojo vieneto sumokėta kaina mažesnė už įsigyto grynojo turto vertę) į pajamas neįtraukiamas.
 
 10. Šio straipsnio nuostatos taikomos tik tuo atveju, kai šio Įstatymo 41 straipsnio 2 dalies 4, 5, 6 ir 7 punktuose nustatytais atvejais vienetas ar jo dalyviai, mainais gavę akcijų (dalių, pajų), jų neparduoda ar kitaip neperleidžia nuosavybėn trejus metus, išskyrus atvejus, kai akcijos (dalys, pajai) perleidžiamos dėl teisės aktų reikalavimų, ar vėlesnius šio Įstatymo 41 straipsnio 2 dalies 4, 5, 6 ir 7 punktuose nustatytus atvejus.
-Pastaba. 10 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-428).
+TAR pastaba. 10 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-428).
 
 11. Šio Įstatymo 41 straipsnyje nustatytais atvejais pinigais apmokėtas akcijų kainų skirtumas priskiriamas jį gavusio vieneto dalyvio pajamoms.
 
@@ -1286,7 +1286,7 @@ Straipsnio pakeitimai:
 6. Kai šio Įstatymo 41 straipsnio 2 dalies 9 punkte nustatytu atveju Lietuvos vienetas perkelia registruotą buveinę, šio Lietuvos vieneto mokestinio laikotarpio nuostolius, susidariusius iki registruotos buveinės perkėlimo ir šio Įstatymo nustatyta tvarka neperkeltus į kitus metus, tęsdamas šių nuostolių perkėlimą, gali perkelti vienetas, toliau vykdantis veiklą Lietuvos Respublikoje per nuolatinę buveinę.
 
 7. Šio straipsnio 4, 5 ir 6 dalyse nurodytas mokestinių nuostolių perkėlimas tęsiamas šio Įstatymo 30 straipsnyje nustatyta tvarka. Šio straipsnio 1 ir 2 dalyje nurodytas mokestinių nuostolių perkėlimas tęsiamas taip, kad tiek šiame straipsnyje nustatyta tvarka, tiek šio Įstatymo 30 straipsnyje nustatyta tvarka atskaitomų mokestinių nuostolių, išskyrus mokestinius nuostolius vienetų, kurių apmokestinamasis pelnas pagal šio Įstatymo 5 straipsnio 2 dalies nuostatas apmokestinamas taikant 5 procentų mokesčio tarifą, suma negali būti didesnė kaip 70 procentų mokesčio mokėtojo mokestinio laikotarpio pajamų, apskaičiuotų iš pajamų atėmus neapmokestinamąsias pajamas, leidžiamus atskaitymus ir ribojamų dydžių leidžiamus atskaitymus, išskyrus ankstesnių metų mokestinių laikotarpių nuostolius.
-Pastaba. 7 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
+TAR pastaba. 7 dalies nuostatos taikomos apskaičiuojant 2014 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį (įstatymas Nr. XII-661).
 
 Straipsnio pakeitimai:
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
@@ -1438,7 +1438,10 @@ Straipsnio pakeitimai:
 
 1. Lietuvos vienetai ir nuolatinės buveinės, kurių pajamos apmokestinamos šio Įstatymo nustatyta tvarka, privalo užpildyti metines pelno mokesčio ir (arba) metines fiksuoto pelno mokesčio bei avansinio pelno mokesčio deklaracijas ir pateikti jas tam vietos mokesčio administratoriui, kurio veiklos teritorijoje jie yra arba privalo būti įregistruoti mokesčio mokėtojais. Vienetai, gautą paramą panaudoję ne pagal Lietuvos Respublikos labdaros ir paramos įstatyme nustatytą paramos paskirtį, taip pat iš vieno paramos teikėjo per mokestinį laikotarpį grynais pinigais gavę paramą, viršijančią 250 MGL dydžio sumą, privalo užpildyti metines pelno mokesčio deklaracijas ir pateikti jas tam vietos mokesčio administratoriui, kurio veiklos teritorijoje jie yra arba privalo būti įregistruoti mokesčio mokėtojais.
 
-2. Metinė pelno mokesčio ir (arba) metinė fiksuoto pelno mokesčio deklaracijos kartu su finansinių ataskaitų rinkiniu (jeigu teisės aktų nustatyta tvarka jis privalo būti sudarytas) pateikiamos pasibaigus mokestiniam laikotarpiui iki kito mokestinio laikotarpio šešto mėnesio pirmos dienos. Lietuvos vieneto arba nuolatinės buveinės paskutinio mokestinio laikotarpio metinė pelno mokesčio ir (arba) metinė fiksuoto pelno mokesčio deklaracijos kartu su finansinių ataskaitų rinkiniu (jeigu teisės aktų nustatyta tvarka jis privalo būti sudarytas) pateikiamos per 30 dienų nuo veiklos pabaigos.
+2. Metinė pelno mokesčio ir (arba) metinė fiksuoto pelno mokesčio deklaracijos pateikiamos pasibaigus mokestiniam laikotarpiui iki kito mokestinio laikotarpio šešto mėnesio pirmos dienos. Lietuvos vieneto arba nuolatinės buveinės paskutinio mokestinio laikotarpio metinė pelno mokesčio ir (arba) metinė fiksuoto pelno mokesčio deklaracijos pateikiamos per 30 dienų nuo veiklos pabaigos.
+TAR pastaba. 2 dalies nuostatos taikomos deklaruojant 2015 m. sausio 1 d. ir vėliau prasidedančių mokestinių laikotarpių pelno mokestį.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1654](../../pakeitimai/2015/XII-1654.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06528
 
 3. Avansinio pelno mokesčio deklaracijos pateikimas:
 
@@ -1930,6 +1933,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 PELNO MOKESČIO ĮSTATYMO 28 IR 58 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO ĮSTATYMAS
 Šis Įstatymas įsigalioja nuo 2004 m. sausio 1 d.
 Pakeitimai:
+5.1.
 [Nr. IX-1775](../../pakeitimai/2003/IX-1775.md), 2003-10-14, Žin., 2003, Nr. 104-4645 (2003-11-05)
 PELNO MOKESČIO ĮSTATYMO 2, 58 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO BEI PELNO MOKESČIO ĮSTATYMO 28 IR 58 STRAIPSNIŲ PAPILDYMO IR PAKEITIMO ĮSTATYMO 2 STRAIPSNIO PRIPAŽINIMO NETEKUSIU GALIOS ĮSTATYMAS
 Šio Įstatymo pirmojo skirsnio 2 straipsnio 1 dalies nuostata – išbraukti žodžius „pinigines ir pinigines-daiktines loterijas rengiančių įmonių“ ir 3 dalis įsigalioja nuo 2004 m. sausio 1 d.
@@ -2091,6 +2095,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 PELNO MOKESČIO ĮSTATYMO 3, 33, 34, 35, 55 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
 Šis įstatymas įsigalioja 2009 m. sausio 1 d.
 Šio įstatymo pakeitimas:
+27.1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-74](../../pakeitimai/2008/XI-73.md), 2008-12-18, Žin., 2008, Nr. 149-6001 (2008-12-30)
 PELNO MOKESČIO ĮSTATYMO 3, 33, 34, 35, 55 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMO 2, 3 IR 4 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
@@ -2122,6 +2127,7 @@ PELNO MOKESČIO ĮSTATYMO 2, 4, 5, 26, 41, 43, 54 STRAIPSNIŲ PAKEITIMO IR PAPIL
 Šio įstatymo 3 straipsnio 2 dalies ir 4 straipsnio nuostatos taikomos apskaičiuojant 2009 metais prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį pelną.
 Šio įstatymo 5 straipsnio nuostatos taikomos apskaičiuojant 2008 metais prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių apmokestinamąjį pelną.
 Šio įstatymo pakeitimas:
+30.1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-106](../../pakeitimai/2008/XI-106.md), 2008-12-22, Žin., 2008, Nr. 149-6030 (2008-12-30)
 PELNO MOKESČIO ĮSTATYMO 2, 4, 5, 26, 41, 43, 54 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMO 1, 3 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO ĮSTATYMAS
@@ -2138,6 +2144,7 @@ Apskaičiuodamas avansinį pelno mokestį, mokesčio mokėtojas privalo atsižve
 1) per mokestinį laikotarpį daugiau kaip 50 procentų kooperatinės bendrovės (kooperatyvo) pajamų sudaro pajamos iš žemės ūkio veiklos arba
 2) per mokestinį laikotarpį daugiau kaip 85 procentus kooperatinės bendrovės (kooperatyvo) pajamų sudaro pajamos iš žemės ūkio veiklos ir (arba) pajamos už parduotus įsigytus iš savo narių šių narių pagamintus žemės ūkio produktus ir (arba) savo nariams parduotus degalus, trąšas, sėklas, pašarus, priemones nuo kenkėjų ir piktžolių bei materialųjį turtą, skirtą naudoti tik savo narių žemės ūkio veikloje.
 Įstatymo taikymo pakeitimas:
+31.1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1157](../../pakeitimai/2010/XI-1156.md), 2010-11-23, Žin., 2010, Nr. 145-7414 (2010-12-11)
 PELNO MOKESČIO ĮSTATYMO 2, 5, 12, 34, 38(2), 41, 58 STRAIPSNIŲ PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 40(1) STRAIPSNIU IR IX(1) SKYRIUMI ĮSTATYMO 10 STRAIPSNIO PAKEITIMO ĮSTATYMAS
@@ -2154,6 +2161,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 PELNO MOKESČIO ĮSTATYMO 5 IR 17 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS
 Šio įstatymo 1 straipsnis įsigalioja 2010 m. sausio 1 d.; 2 straipsnio nuostatos taikomos apskaičiuojant 2010 metais prasidėjusio mokestinio laikotarpio ir vėlesnių mokestinių laikotarpių pelno mokestį.
 Šio įstatymo pakeitimas:
+32.1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-540](../../pakeitimai/2009/XI-540.md), 2009-12-09, Žin., 2009, Nr. 153-6881 (2009-12-28)
 PELNO MOKESČIO ĮSTATYMO 5 IR 17 STRAIPSNIŲ PAKEITIMO ĮSTATYMO 1 STRAIPSNIO PAKEITIMO ĮSTATYMAS
@@ -2244,3 +2252,8 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 2 ir 31 straipsnių pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1583](../../pakeitimai/2015/XII-1583.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05699
 Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 13 ir 26 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1654](../../pakeitimai/2015/XII-1654.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06528
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 51 straipsnio pakeitimo įstatymas
