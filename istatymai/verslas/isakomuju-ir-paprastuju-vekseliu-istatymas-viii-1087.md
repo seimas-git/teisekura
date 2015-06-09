@@ -1,8 +1,6 @@
 Įstatymas paskelbtas: Žin. 1999, Nr. 30-851, i. k. 0991010ISTAIII-1087
 
-LIETUVOS RESPUBLIKOS
-ĮSAKOMŲJŲ IR PAPRASTŲJŲ VEKSELIŲ
-Į S T A T Y M A S
+LIETUVOS RESPUBLIKOS ĮSAKOMŲJŲ IR PAPRASTŲJŲ VEKSELIŲ Į S T A T Y M A S
 
 1999 m. kovo 16 d. Nr. VIII-1087
 Vilnius
@@ -66,7 +64,11 @@ I SKYRIUS
 
 7) vekselio išrašymo vieta ir data;
 
-8) išrašančio vekselį asmens (vekselio davėjo) parašas.
+8) išrašančio vekselį asmens (vekselio davėjo) parašas;
+
+9) tais atvejais, kai įsakomąjį vekselį išrašantis ūkio subjektas netvarko apskaitos pagal supaprastintos apskaitos taisykles, – tai patvirtinanti informacija.
+Papildyta straipsnio punktu:
+[Nr. XII-1761](../../pakeitimai/2015/XII-1761.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09297
 
 2. Įsakomasis vekselis, kurio suma didesnė kaip trys tūkstančiai eurų, turi būti notarinės formos, jeigu vekselio davėjas yra fizinis asmuo arba ūkio subjektas, tvarkantis apskaitą pagal supaprastintos apskaitos taisykles.
 
@@ -383,8 +385,7 @@ VEKSELIO APMOKĖJIMAS
 Nepateikus vekselio apmokėti šio įstatymo 40 straipsnyje nurodytu terminu, skolininkas gali įmokėti vekselio sumą į notaro depozitinę sąskaitą vekselio turėtojo sąnaudomis ir rizika.
 
 VII SKYRIUS
-REIKALAVIMAI VEKSELIO NEAKCEPTAVUS
-ARBA NEAPMOKĖJUS
+REIKALAVIMAI VEKSELIO NEAKCEPTAVUS ARBA NEAPMOKĖJUS
 
 45 straipsnis. Reikalavimų sumokėti pareiškimas
 
@@ -642,8 +643,7 @@ REIKALAVIMŲ PATEIKIMO SENATIES TERMINAI
 Reikalavimų pateikimo senaties terminas gali būti nutrauktas tik tam asmeniui, kurio atžvilgiu senatis buvo nutraukta.
 
 XII SKYRIUS
-ĮSIPAREIGOJIMŲ PAGAL VEKSELĮ
-ĮVYKDYMO TERMINŲ SKAIČIAVIMAS
+ĮSIPAREIGOJIMŲ PAGAL VEKSELĮ  ĮVYKDYMO TERMINŲ SKAIČIAVIMAS
 
 74 straipsnis. Nedarbo dienos
 
@@ -678,7 +678,11 @@ PAPRASTASIS VEKSELIS
 
 6) išrašymo vieta ir data;
 
-7) išrašančiojo paprastąjį vekselį asmens (paprastojo vekselio davėjo) parašas.
+7) išrašančiojo paprastąjį vekselį asmens (paprastojo vekselio davėjo) parašas;
+
+8) tais atvejais, kai paprastąjį vekselį išrašantis ūkio subjektas netvarko apskaitos pagal supaprastintos apskaitos taisykles, – tai patvirtinanti informacija.
+Papildyta straipsnio punktu:
+[Nr. XII-1761](../../pakeitimai/2015/XII-1761.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09297
 
 2. Paprastasis vekselis, kurio suma didesnė kaip trys tūkstančiai eurų, turi būti notarinės formos, jeigu vekselio davėjas yra fizinis asmuo arba ūkio subjektas, tvarkantis apskaitą pagal supaprastintos apskaitos taisykles.
 
@@ -768,3 +772,8 @@ Lietuvos Respublikos įsakomųjų ir paprastųjų vekselių įstatymo 83 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1093](../../pakeitimai/2014/XII-1093.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12713
 Lietuvos Respublikos įsakomųjų ir paprastųjų vekselių įstatymo Nr. VIII-1087 3, 15, 27, 59, 77 ir 80 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1761](../../pakeitimai/2015/XII-1761.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09297
+Lietuvos Respublikos įsakomųjų ir paprastųjų vekselių įstatymo Nr. VIII-1087 3 ir 77 straipsnių pakeitimo įstatymas
