@@ -419,14 +419,16 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XII-352](../../pakeitimai/2013/XII-352.md), 2013-05-30, Žin., 2013, Nr. 64-3176 (2013-06-18)
 
-22 straipsnis. Žemės gelmių apsauga ir naudojimas saugomose teritorijose ir vandenviečių sanitarinėse apsaugos zonose
+22 straipsnis. Žemės gelmių apsauga ir naudojimas saugomose teritorijose ir vandenviečių apsaugos zonose
 
 1. Saugomose teritorijose turi būti užtikrinta žemės gelmių ir jų vertingųjų savybių apsauga, o žemės gelmių naudojimo apribojimai nustatomi saugomų teritorijų nuostatuose ir kituose teisės aktuose.
 
-2. Draudžiama atlikti išsklaidytųjų angliavandenilių tyrimą ir (arba) naudojimą naudojant hidraulinį ardymą saugomose teritorijose, vandenviečių sanitarinėse apsaugos zonose, įrenginių, skirtų geriamajam vandeniui vartotojams ruošti, taip pat vartotojų apsirūpinimo geriamuoju vandeniu sistemų (gręžinių, šulinių, vandens ėmimo kolonėlių) zonose.
+2. Draudžiama atlikti išsklaidytųjų angliavandenilių tyrimą ir (arba) naudojimą naudojant hidraulinį ardymą saugomose teritorijose, požeminio vandens vandenviečių apsaugos zonose ir įrenginių, skirtų geriamajam vandeniui ruošti, teritorijose.
 
 Straipsnio pakeitimai:
 [Nr. XII-352](../../pakeitimai/2013/XII-352.md), 2013-05-30, Žin., 2013, Nr. 64-3176 (2013-06-18)
+Straipsnio pakeitimai:
+[Nr. XII-1786](../../pakeitimai/2015/XII-1786.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09801
 
 ŠEŠTASIS SKIRSNIS
 DUOMENYS APIE ŽEMĖS GELMES
@@ -585,3 +587,8 @@ Lietuvos Respublikos žemės gelmių įstatymo Nr. I-1034 14 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1811](../../pakeitimai/2015/XII-1811.md), 2015-06-18, paskelbta TAR 2015-06-25, i. k. 2015-10147
 Lietuvos Respublikos žemės gelmių įstatymo Nr. I-1034 13, 15 ir 21 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1786](../../pakeitimai/2015/XII-1786.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09801
+Lietuvos Respublikos žemės gelmių įstatymo Nr. I-1034 22 straipsnio pakeitimo įstatymas
