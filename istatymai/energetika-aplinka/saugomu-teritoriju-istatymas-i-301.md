@@ -142,6 +142,10 @@ Tokios rūšys Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūši�
 
 50. Rūšies buveinė – specifiniais abiotiniais ir biotiniais veiksniais pasižyminti aplinka, kurioje rūšis gyvena bet kuriuo savo biologinio ciklo etapu.
 
+51. Požeminio vandens vandenvietė – įrenginių, kuriais požeminis vanduo surenkamas ir nukreipiamas į žemės paviršių, išdėstymo vieta.
+Papildyta straipsnio dalimi:
+[Nr. XII-1784](../../pakeitimai/2015/XII-1784.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09799
+
 Straipsnio pakeitimai:
 [Nr. XI-935](../../pakeitimai/2010/XI-935.md), 2010-06-22, Žin., 2010, Nr. 81-4229 (2010-07-10)
 [Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
@@ -584,7 +588,9 @@ Straipsnio pakeitimai:
 
 2. Pagal apsaugos pobūdį ekologinės apsaugos zonos yra:
 
-1) bendrosios ekologinės apsaugos – miestų ir kurortų, pajūrio ir laukų  apsaugos, požeminių vandenų (vandenviečių), paviršinio vandens telkinių, agrarinių takoskyrų bei intensyvaus karsto apsaugos zonos;
+1) bendrosios ekologinės apsaugos – miestų ir kurortų, pajūrio ir laukų apsaugos, požeminio vandens vandenviečių, paviršinio vandens telkinių, agrarinių takoskyrų ir intensyvaus karsto apsaugos zonos;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1784](../../pakeitimai/2015/XII-1784.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09799
 
 2) buferinės apsaugos – valstybinių rezervatų, valstybinių parkų ir valstybinių draustinių, paveldo objektų buferinės apsaugos zonos;
 
@@ -685,6 +691,15 @@ reglamentavimas
 Straipsnio pakeitimai:
 [Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
 [Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+
+201 straipsnis. Požeminio vandens vandenviečių apsaugos zonos ir veiklos jose reglamentavimas
+
+1. Požeminio vandens vandenviečių apsaugos zonos nustatomos, kad požeminio vandens vandenvietės nebūtų užterštos pavojingomis medžiagomis. Požeminio vandens vandenviečių apsaugos zonų nustatymo tvarką nustato aplinkos ministras.
+
+2. Atsižvelgdama į šio straipsnio 1 dalyje nustatytą apsaugos tikslą, tvirtindama Specialiųjų žemės naudojimo sąlygų aprašą požeminio vandens vandenviečių apsaugos zonose, Vyriausybė nustato ūkinės veiklos, galinčios užteršti iš vandenviečių paimamą vandenį, apribojimus.
+
+Papildyta straipsniu:
+[Nr. XII-1784](../../pakeitimai/2015/XII-1784.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09799
 
 ŠEŠTASIS SKIRSNIS
 GAMTINIS KARKASAS
@@ -928,7 +943,6 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
 
-Papildoma nuo 2015-01-01:
 281 straipsnis. Teritorijų planavimo dokumentų, rengiamų saugomų teritorijų sistemai, jos dalims ar atskiroms saugomoms teritorijoms, rengėjai
 
 1. Teisę rengti šio Įstatymo 28 straipsnio 2 dalyje nurodytus saugomų teritorijų planavimo dokumentus turi atestuoti specialistai (saugomų teritorijų specialiojo teritorijų planavimo vadovai), šiuos dokumentus gali rengti juridiniai asmenys ir jų padaliniai, kitos užsienio organizacijos ir jų padaliniai, jeigu šių organizacijų įstatuose numatyta teritorijų planavimo veikla ir kai jų rengimo darbams vadovauja saugomų teritorijų specialiojo teritorijų planavimo vadovo atestatą turintys specialistai. Šis reikalavimas netaikomas Europos ekonominės erdvės valstybių piliečiams ir Šveicarijos Konfederacijos piliečiams, kitiems fiziniams asmenims, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo Europos ekonominės erdvės valstybėse ir Šveicarijos Konfederacijoje teisėmis, jeigu jie turi kitos valstybės narės kompetentingos institucijos išduotą atestatą arba kitą dokumentą, įrodantį jų teisę vadovauti nurodytų dokumentų rengimui.
@@ -1221,3 +1235,8 @@ Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 30 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1305](../../pakeitimai/2014/XII-1305.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16784
 Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 31 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1784](../../pakeitimai/2015/XII-1784.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09799
+Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 2, 18 straipsnių pakeitimo ir Įstatymo papildymo 20-1 straipsniu įstatymas
