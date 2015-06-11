@@ -165,11 +165,25 @@ Civilinio proceso tikslai – ginti asmenų, kurių materialinės subjektinės t
 
 5. Teismas, nagrinėdamas bylas, taiko Europos Sąjungos teisės normas ir vadovaujasi Europos Sąjungos teisminių institucijų sprendimais, preliminariais nutarimais Europos Sąjungos teisės aktų aiškinimo ir galiojimo klausimais. Teismas, kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, kurį išnagrinėti būtina, kad sprendimas byloje būtų priimtas, turi teisę sustabdyti bylos nagrinėjimą ir kreiptis į kompetentingą Europos Sąjungos teisminę instituciją su prašymu pateikti dėl to preliminarų nutarimą. Teismas, kuris yra galutinė instancija nagrinėjamoje byloje ir kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, privalo prašyti kompetentingos Europos Sąjungos teisminės institucijos preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu.
 
-6. Jeigu nėra įstatymo, reglamentuojančio ginčo materialinį arba procesinį santykį, teismas taiko įstatymą, reglamentuojantį panašius santykius (įstatymo analogija), o jeigu ir tokio įstatymo nėra, teismas vadovaujasi bendraisiais teisės principais (teisės analogija). Pagal analogiją negali būti taikomos specialiosios, t. y. bendrųjų taisyklių išimtis numatančios, teisės normos.
+6. Teismas, nagrinėdamas bylas, taiko Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos ar jos protokolų nuostatas ir vadovaujasi Europos Žmogaus Teisių Teismo sprendimais. Lietuvos Aukščiausiasis Teismas, kai tai susiję su jo nagrinėjama byla, gali kreiptis į Europos Žmogaus Teisių Teismą su prašymu pateikti konsultacinę išvadą dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
+TAR pastaba. Papildymas 6 dalimi įsigalioja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dieną.
+Papildyta straipsnio dalimi:
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
-7. Jeigu įstatymai ar ginčo šalių susitarimas numato, kad tam tikrus klausimus teismas sprendžia savo nuožiūra, teismas tai darydamas privalo vadovautis teisingumo, protingumo ir sąžiningumo kriterijais.
+7. Jeigu nėra įstatymo, reglamentuojančio ginčo materialinį arba procesinį santykį, teismas taiko įstatymą, reglamentuojantį panašius santykius (įstatymo analogija), o jeigu ir tokio įstatymo nėra, teismas vadovaujasi bendraisiais teisės principais (teisės analogija). Pagal analogiją negali būti taikomos specialiosios, t. y. bendrųjų taisyklių išimtis numatančios, teisės normos.
+TAR pastaba. Buvusi 6 dalis laikoma 7 dalimi nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
-8. Civilinių bylų procesas vyksta pagal bylos nagrinėjimo, atskirų procesinių veiksmų atlikimo arba teismo sprendimo vykdymo metu galiojančius civilinio proceso įstatymus.
+8. Jeigu įstatymai ar ginčo šalių susitarimas numato, kad tam tikrus klausimus teismas sprendžia savo nuožiūra, teismas tai darydamas privalo vadovautis teisingumo, protingumo ir sąžiningumo kriterijais.
+TAR pastaba. Buvusi 7 dalis laikoma 8 dalimi nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
+
+9. Civilinių bylų procesas vyksta pagal bylos nagrinėjimo, atskirų procesinių veiksmų atlikimo arba teismo sprendimo vykdymo metu galiojančius civilinio proceso įstatymus.
+TAR pastaba. Buvusi 8 dalis laikoma 9 dalimi nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
 Straipsnio pakeitimai:
 [Nr. IX-1490](../pakeitimai/2003/IX-1490--teismu-istatymas-i-480.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
@@ -2266,7 +2280,7 @@ Bylos sustabdymas – procesinių veiksmų, kuriais siekiama bylą išspręsti i
 
 163 straipsnis. Privalomas bylos sustabdymas
 
-Teismas privalo sustabdyti bylą šiais atvejais:
+1. Teismas privalo sustabdyti bylą šiais atvejais:
 
 1) kai miršta fizinis asmuo arba pasibaigia juridinis asmuo, kuris buvo bylos šalis, jeigu atsižvelgiant į ginčo teisinius santykius yra leidžiamas teisių perėmimas;
 
@@ -2288,8 +2302,11 @@ Teismas privalo sustabdyti bylą šiais atvejais:
 
 10) kitais įstatymų numatytais atvejais.
 
+2. Lietuvos Aukščiausiasis Teismas sustabdo bylą, kai kreipiasi į Europos Žmogaus Teisių Teismą šio Kodekso 3 straipsnio 6 dalyje nustatyta tvarka ir pagrindais.
+TAR pastaba. Papildymas 2 dalimi įsigalioja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dieną.
+
 Straipsnio pakeitimai:
-[Nr. IX-1490](../pakeitimai/2003/IX-1490--teismu-istatymas-i-480.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
 164 straipsnis. Teismo teisė sustabdyti bylą
 
@@ -2306,6 +2323,11 @@ Teismas gali dalyvaujančių byloje asmenų pareiškimu ar savo iniciatyva susta
 165 straipsnis. Teismo nutarčių dėl bylos sustabdymo apskundimas
 
 Dėl teismo nutarties sustabdyti bylą, išskyrus nutartį sustabdyti bylą dėl kreipimosi į kompetentingą Europos Sąjungos teisminę instituciją, Konstitucinį Teismą ar administracinį teismą, gali būti duodamas atskirasis skundas.
+1 dalies redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
+Dėl teismo nutarties sustabdyti bylą, išskyrus nutartį sustabdyti bylą dėl kreipimosi į kompetentingą Europos Sąjungos teisminę instituciją, Europos Žmogaus Teisių Teismą, Konstitucinį Teismą ar administracinį teismą, gali būti duodamas atskirasis skundas.
+
+Straipsnio pakeitimai:
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
 166 straipsnis. Bylos sustabdymo terminai ir pasekmės
 
@@ -4617,6 +4639,10 @@ Straipsnio pakeitimai:
 1. Procesas gali būti atnaujinamas, jei yra šie pagrindai:
 
 1) kai Europos žmogaus teisių teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Europos žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika;
+1 punkto redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
+1) kai Europos Žmogaus Teisių Teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
 2) naujai paaiškėja esminių bylos aplinkybių, kurios nebuvo ir negalėjo būti žinomos pareiškėjui bylos nagrinėjimo metu;
 
@@ -10261,3 +10287,8 @@ Lietuvos Respublikos civilinio proceso kodekso 49, 80, 182 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1571](../pakeitimai/2015/XII-1571.md), 2015-03-26, paskelbta TAR 2015-04-02, i. k. 2015-05018
 Lietuvos Respublikos civilinio proceso kodekso 737 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
+Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pakeitimo įstatymas
