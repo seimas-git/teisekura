@@ -5424,6 +5424,10 @@ Straipsnio pakeitimai:
 2. Jeigu proceso dalyvis, kurio dalyvavimą žodiniame teismo posėdyje teismas pripažįsta būtinu, dėl ligos ar dėl kitos svarbios priežasties neatvyko į teismo posėdį, kasacinės bylos nagrinėjimas atidedamas.
 
 3. Kasacinės bylos nagrinėjimas taip pat atidedamas, jei prireikia kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar įstatymas arba kitas teisės aktas neprieštarauja Lietuvos Respublikos Konstitucijai, arba jei prireikia kreiptis į kompetentingą Europos Sąjungos teisminę instituciją preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu.
+3 dalies redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
+3. Kasacinės bylos nagrinėjimas taip pat atidedamas, jei prireikia kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar įstatymas arba kitas teisės aktas neprieštarauja Lietuvos Respublikos Konstitucijai, arba jei prireikia kreiptis į kompetentingą Europos Sąjungos teisminę instituciją preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu, arba jei prireikia prašyti Europos žmogaus teisių teismo konsultacinės išvados dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1773](../pakeitimai/2015/XII-1773.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09616
 
 Straipsnio pakeitimai:
 [Nr. IX-1490](../pakeitimai/2003/IX-1490--teismu-istatymas-i-480.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
@@ -6805,3 +6809,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 409 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1677](../pakeitimai/2015/XII-1677.md), 2015-05-07, paskelbta TAR 2015-05-18, i. k. 2015-07564
 Lietuvos Respublikos baudžiamojo proceso kodekso 120, 121, 126, 132-1, 139 straipsnių ir priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1773](../pakeitimai/2015/XII-1773.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09616
+Lietuvos Respublikos baudžiamojo proceso kodekso 381 straipsnio pakeitimo įstatymas
