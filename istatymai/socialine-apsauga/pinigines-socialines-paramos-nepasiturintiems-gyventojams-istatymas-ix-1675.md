@@ -389,7 +389,9 @@ PAJAMŲ PINIGINEI SOCIALINEI PARAMAI GAUTI APSKAIČIAVIMAS
 
 2) autorinis atlyginimas, pajamos, gautos iš sporto veiklos, atlikėjo veiklos;
 
-3) pensijos ir (ar) pensijų išmokos, šalpos išmokos (išskyrus slaugos ar priežiūros (pagalbos) išlaidų tikslines kompensacijas ir tikslinį priedą);
+3) pensijos ir (ar) pensijų išmokos (išskyrus senatvės ir netekto darbingumo (invalidumo) pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės ir netekto darbingumo (invalidumo) pensijų kompensavimo įstatymą, taip pat senatvės ir valstybinių pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės pensijų ir valstybinių pensijų, sumažintų dėl draudžiamųjų pajamų turėjimo, kompensavimo įstatymą), šalpos išmokos (išskyrus slaugos ar priežiūros (pagalbos) išlaidų tikslines kompensacijas ir tikslinį priedą);
+Straipsnio punkto pakeitimai:
+[Nr. XII-1853](../../pakeitimai/2015/XII-1853.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10599
 
 4) dividendai;
 
@@ -919,3 +921,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1366](../../pakeitimai/2014/XII-1145.md), 2014-12-02, paskelbta TAR 2014-12-12, i. k. 2014-19552
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 4, 8, 10, 12, 17, 21 ir 23 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1853](../../pakeitimai/2015/XII-1853.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10599
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 17 straipsnio pakeitimo įstatymas
