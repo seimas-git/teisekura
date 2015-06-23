@@ -566,7 +566,9 @@ Papildyta straipsniu:
 
 2) nustatoma, kad ūkio subjektas, suteikiant teisę į žvejybos kvotą verslinei žvejybai tame vidaus vandenų telkinyje, pateikė Žemės ūkio ministerijos įgaliotai institucijai iš esmės neteisingus duomenis, kuriais remiantis buvo neteisingai įvertintas ūkio subjektas;
 
-3) ūkio subjektas padarė šiurkštų verslinės žvejybos vidaus vandenyse tvarkos pažeidimą;
+3) ūkio subjektas padarė du ir daugiau šiurkščių verslinės žvejybos vidaus vandenyse tvarkos pažeidimų per vienus metus;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1836](../../pakeitimai/2015/XII-1836.md), 2015-06-23, paskelbta TAR 2015-06-29, i. k. 2015-10370
 
 4) ūkio subjektas neskyrė lėšų žuvų ištekliams atkurti ir išsaugoti per šio straipsnio 2 dalies 3 punkte nustatytą laikotarpį.
 
@@ -1610,3 +1612,8 @@ Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 2, 5, 6, 15, 16 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1523](../../pakeitimai/2014/XII-1523.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21157
 Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 papildymo 17-1 straipsniu ir 31 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1836](../../pakeitimai/2015/XII-1836.md), 2015-06-23, paskelbta TAR 2015-06-29, i. k. 2015-10370
+Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 14-3 straipsnio pakeitimo įstatymas
