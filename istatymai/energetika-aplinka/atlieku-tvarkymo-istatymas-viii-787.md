@@ -987,7 +987,9 @@ Straipsnio pakeitimai:
 
 Atliekų tvarkymo papildomi finansavimo šaltiniai:
 
-1) Gaminių ar pakuotės atliekų tvarkymo programos lėšos;
+1) Atliekų tvarkymo programos lėšos;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1841](../../pakeitimai/2015/XII-1841.md), 2015-06-23, paskelbta TAR 2015-06-29, i. k. 2015-10371
 
 2) valstybės biudžetas ir savivaldybių biudžetai;
 
@@ -1002,33 +1004,37 @@ Atliekų tvarkymo papildomi finansavimo šaltiniai:
 Straipsnio pakeitimai:
 [Nr. IX-1615](../../pakeitimai/2003/IX-1615.md), 2003-06-10, Žin., 2003, Nr. 61-2768 (2003-06-27)
 
-34 straipsnis. Gaminių ar pakuotės atliekų tvarkymo programa
+34 straipsnis. Atliekų tvarkymo programa
 
-1. Gaminių ar pakuotės atliekų tvarkymo programa (toliau – Programa) sudaroma atliekų tvarkymo finansavimo galimybėms padidinti.
+1. Atliekų tvarkymo programa (toliau – Programa) sudaroma atliekų tvarkymo finansavimo galimybėms padidinti.
 
-2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą apmokestinamųjų gaminių ir pakuotės atliekomis, taip pat lėšos, gautos pagal šio Įstatymo 341 straipsnio 4 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 2 dalyje ir 3412 straipsnio 2 dalyje nurodytus dokumentus, užtikrinančius atliekų tvarkymo finansavimą.
+2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą apmokestinamųjų gaminių ir pakuotės atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis, taip pat lėšos, gautos pagal šio Įstatymo 341 straipsnio 7 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 2 dalyje ir 3412 straipsnio 2 dalyje nurodytus dokumentus, užtikrinančius atliekų tvarkymo finansavimą.
 
 3. Programos lėšos naudojamos finansuoti:
 
-1) elektros ir elektroninės įrangos, apmokestinamųjų gaminių ir pakuotės atliekų tvarkymo sistemų kūrimą, funkcionavimą ir vystymą, įskaitant ir investicinių projektų įgyvendinimą;
+1) atliekų tvarkymo sistemų kūrimą, funkcionavimą ir vystymą, įskaitant ir investicinių projektų įgyvendinimą;
 
-2) visuomenės ir savivaldybių darbuotojų mokymą, švietimą ir informavimą elektros ir elektroninės įrangos, apmokestinamųjų gaminių ir pakuotės bei jų atliekų tvarkymo klausimais – ne daugiau kaip 5 procentai Programos metinių įplaukų;
+2) visuomenės ir savivaldybių darbuotojų mokymą, švietimą ir informavimą atliekų tvarkymo klausimais – ne daugiau kaip 5 procentai Programos metinių įplaukų;
 
-3) elektros ir elektroninės įrangos, apmokestinamųjų gaminių ir pakuotės atliekų tvarkymo sistemų kūrimą, funkcionavimą ir vystymą, teikiant dotacijas savivaldybėms ir subsidijas ūkio subjektams;
+3) atliekų tvarkymo sistemų kūrimą, funkcionavimą ir vystymą, teikiant dotacijas savivaldybėms ir subsidijas ūkio subjektams;
 
-4) Programos lėšų ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių ir pakuotės atliekomis administravimo priemones.
+4) Programos lėšų ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių ir pakuotės atliekomis ir mokesčio už aplinkos teršimą sąvartyne šalinamomis atliekomis administravimo priemones.
 
-4. Programos lėšos naudojamos einamaisiais biudžetiniais metais šio straipsnio 3 dalyje numatytoms priemonėms finansuoti, o jei nėra galimybės, – perkeliamos į kitus biudžetinius metus.
+4. Programos lėšos naudojamos einamaisiais biudžetiniais metais šio straipsnio 3 dalyje numatytoms priemonėms finansuoti, o jeigu nėra galimybės, – perkeliamos į kitus biudžetinius metus.
 
-5. Savivaldybės ir ūkio subjektai, įgyvendindami elektros ir elektroninės įrangos, apmokestinamųjų gaminių ir pakuotės atliekų tvarkymo sistemų kūrimo, funkcionavimo ir vystymo projektus, Programos lėšas naudoja vadovaudamiesi Viešųjų pirkimų įstatymu.
+5. Savivaldybės ir ūkio subjektai, įgyvendindami atliekų tvarkymo sistemų kūrimo, funkcionavimo ir vystymo projektus, Programos lėšas naudoja vadovaudamiesi Lietuvos Respublikos viešųjų pirkimų įstatymu.
 
-6. Programos lėšas administruoja ir jų naudojimo tvarką, finansuojamų priemonių tikslus, uždavinius, siekiamus rezultatus, paraiškų pateikimo ir vertinimo kriterijus, subsidijų ir dotacijų teikimo tvarką nustato Aplinkos ministerija.
+6. Programos lėšų naudojimo tvarką, finansuojamų priemonių tikslus, uždavinius, siekiamus rezultatus, paraiškų pateikimo ir vertinimo kriterijus, subsidijų ir dotacijų teikimo tvarką nustato Aplinkos ministerija.
+
+7. Programos lėšas administruoja Lietuvos aplinkos apsaugos investicijų fondas.
 
 Straipsnio pakeitimai:
 [Nr. X-279](../../pakeitimai/2005/X-279.md), 2005-06-28, Žin., 2005, Nr. 84-3111 (2005-07-12)
 [Nr. X-1605](../../pakeitimai/2008/X-1605.md), 2008-06-17, Žin., 2008, Nr. 76-2999 (2008-07-05)
 [Nr. XI-624](../../pakeitimai/2009/XI-624.md), 2009-12-22, Žin., 2009, Nr. 154-6961 (2009-12-28)
 [Nr. XI-1892](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-190 (2012-01-10)
+Straipsnio pakeitimai:
+[Nr. XII-1841](../../pakeitimai/2015/XII-1841.md), 2015-06-23, paskelbta TAR 2015-06-29, i. k. 2015-10371
 
 AŠTUNTASIS1 SKIRSNIS
 ELEKTROS IR ELEKTRONINĖS ĮRANGOS ATLIEKŲ TVARKYMO YPATUMAI
@@ -2080,3 +2086,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 30-2 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1720](../../pakeitimai/2015/XII-1720.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07671
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 2 straipsnio pakeitimo ir 4 priedo pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1841](../../pakeitimai/2015/XII-1841.md), 2015-06-23, paskelbta TAR 2015-06-29, i. k. 2015-10371
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 33 ir 34 straipsnių pakeitimo įstatymas
