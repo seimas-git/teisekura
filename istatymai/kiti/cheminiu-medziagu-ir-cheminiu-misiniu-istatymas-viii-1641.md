@@ -281,7 +281,9 @@ Straipsnio dalies pakeitimai:
 
 4. Gamintojai, importuotojai, tolesni naudotojai, platintojai ribojamas tiekti rinkai ir naudoti pavojingas chemines medžiagas ir preparatus, taip pat jų turinčius gaminius, jeigu jie tiekiami rinkai ir naudojami pažeidžiant Sveikatos apsaugos ministerijos ar Reglamento (EB) Nr. 1907/2006 nustatytas apribojimo sąlygas, privalo savo lėšomis išimti iš apyvartos ir užtikrinti, kad išimant iš apyvartos nebūtų padaryta žalos žmonių sveikatai ir aplinkai.
 
-5. Pavojingų cheminių medžiagų ir preparatų, jų turinčių gaminių, kurių tiekimas rinkai ir naudojimas draudžiamas arba apribojamas, išėmimo iš apyvartos reikalavimus nustato Sveikatos apsaugos ministerija, suderinusi su Aplinkos, Socialinės apsaugos ir darbo, Ūkio ministerijomis ir Valstybine ne maisto produktų inspekcija prie Ūkio ministerijos.
+5. Pavojingų cheminių medžiagų ir preparatų, jų turinčių gaminių, kurių tiekimas rinkai ir naudojimas draudžiamas arba apribojamas, išėmimo iš apyvartos reikalavimus nustato Sveikatos apsaugos ministerija, suderinusi su Aplinkos, Socialinės apsaugos ir darbo, Ūkio ministerijomis ir Valstybine vartotojų teisių apsaugos tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1892](../../pakeitimai/2015/XII-1892.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11085
 
 ŠEŠTASIS SKIRSNIS
 CHEMINIŲ MEDŽIAGŲ IR PREPARATŲ TVARKYMO VALSTYBINĖ KONTROLĖ
@@ -354,3 +356,8 @@ Lietuvos Respublikos cheminių medžiagų ir preparatų įstatymo 1, 2, 4, 5, 6,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2320](../../pakeitimai/2012/XI-2320.md), 2012-11-06, Žin., 2012, Nr. 132-6648 (2012-11-15), i. k. 1121010ISTA0XI-2320
 Lietuvos Respublikos cheminių medžiagų ir preparatų įstatymo 17 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1892](../../pakeitimai/2015/XII-1892.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11085
+Lietuvos Respublikos cheminių medžiagų ir preparatų įstatymo Nr. VIII-1641 18 straipsnio pakeitimo įstatymas
