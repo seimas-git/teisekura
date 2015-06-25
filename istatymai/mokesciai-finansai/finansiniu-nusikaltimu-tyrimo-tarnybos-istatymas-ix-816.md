@@ -112,9 +112,12 @@ Tarnybos pareigūnų statusą nustato Valstybės tarnybos įstatymas, šis įsta
 
 1. Tarnybai vadovauja Tarnybos direktorius, kuris koordinuoja Tarnybos veiklą ir už ją atsako.
 
-2. Tarnybos direktorių penkeriems metams į pareigas skiria ir iš jų atleidžia vidaus reikalų ministras Valstybės tarnybos įstatymo nustatyta tvarka. Tarnybos direktorius tiesiogiai pavaldus ir atskaitingas vidaus reikalų ministrui.
+2. Tarnybos direktorių penkeriems metams į pareigas Vidaus tarnybos statute nustatytos atrankos būdu skiria ir iš jų atleidžia vidaus reikalų ministras. Tarnybos direktorius tiesiogiai pavaldus ir atskaitingas vidaus reikalų ministrui.
 
-3. Tarnybos direktoriaus pavaduotojus Tarnybos direktoriaus teikimu į pareigas skiria ir iš jų atleidžia vidaus reikalų ministras Valstybės tarnybos įstatymo nustatyta tvarka.
+3. Tarnybos direktoriaus pavaduotojus į pareigas skiria ir iš jų atleidžia vidaus reikalų ministras Vidaus tarnybos statuto nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XII-1858](../../pakeitimai/2015/XII-1858.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10819
 
 IV SKYRIUS
 TARNYBOS PAREIGŪNO TEISĖS IR PAREIGOS
@@ -358,3 +361,8 @@ Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo 7 ir 11 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1156](../../pakeitimai/2014/XII-1156.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13597
 Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo Nr. IX-816 16 ir 17 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1858](../../pakeitimai/2015/XII-1858.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10819
+Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo Nr. IX-816 10 straipsnio pakeitimo įstatymas
