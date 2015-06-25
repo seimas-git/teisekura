@@ -207,13 +207,14 @@ VADOVYBĖS APSAUGOS DEPARTAMENTO VALDYMAS IR STRUKTŪRA
 
 16 straipsnis. Vadovybės apsaugos departamento vadovybė
 
-1. Vadovybės apsaugos departamentui vadovauja direktorius. Vadovybės apsaugos departamento direktorių 5 metų kadencijai skiria į pareigas ir atleidžia iš pareigų vidaus reikalų ministras. Tas pats asmuo Vadovybės apsaugos departamento direktoriumi gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės. Pasibaigus Vadovybės apsaugos departamento direktoriaus kadencijai jo rašytiniu sutikimu jis gali būti perkeltas į kitas laisvas pareigas Vadovybės apsaugos departamente.
-Straipsnio dalies pakeitimai:
-[Nr. XII-341](../../pakeitimai/2013/XII-341.md), 2013-05-28, Žin., 2013, Nr. 62-3056 (2013-06-12), i. k. 1131010ISTA0XII-341
+1. Vadovybės apsaugos departamentui vadovauja direktorius. Vadovybės apsaugos departamento direktorių vidaus reikalų ministro teikimu 5 metų kadencijai skiria į pareigas ir iš jų atleidžia Vyriausybė. Tas pats asmuo Vadovybės apsaugos departamento direktoriumi gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės.
 
-2. Vadovybės apsaugos departamento direktorius yra tiesiogiai pavaldus ir atskaitingas vidaus reikalų ministrui.
+2. Vadovybės apsaugos departamento direktorius yra tiesiogiai pavaldus vidaus reikalų ministrui ir atskaitingas Vyriausybei.
 
-3. Vadovybės apsaugos departamento direktoriaus pavaduotojus direktoriaus teikimu skiria ir atleidžia iš pareigų vidaus reikalų ministras.
+3. Vadovybės apsaugos departamento direktoriaus pavaduotojus į pareigas skiria ir iš jų atleidžia vidaus reikalų ministras Vidaus tarnybos statuto nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XII-1859](../../pakeitimai/2015/XII-1859.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10821
 
 17 straipsnis. Vadovybės apsaugos departamento direktorius
 
@@ -543,3 +544,8 @@ Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 23 ir 24 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1283](../../pakeitimai/2014/XII-1283.md), 2014-10-21, paskelbta TAR 2014-10-28, i. k. 2014-15005
 Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 10 ir 12 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1859](../../pakeitimai/2015/XII-1859.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10821
+Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 16 straipsnio pakeitimo įstatymas
