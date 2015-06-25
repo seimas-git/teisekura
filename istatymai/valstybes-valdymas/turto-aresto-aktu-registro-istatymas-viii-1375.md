@@ -6,7 +6,6 @@ Nauja įstatymo redakcija nuo 2012-07-01:
 LIETUVOS RESPUBLIKOS
 
 TURTO AREŠTO AKTŲ REGISTRO
-
 ĮSTATYMAS
 
 1999 m. lapkričio 4 d. Nr. VIII-1375 Vilnius
@@ -89,9 +88,17 @@ Turto arešto aktas (jo pakeitimas) išregistruojamas iš Turto arešto aktų re
 
 5) Lietuvos Respublikos civilinio proceso kodekso 147 straipsnio 6 dalyje nustatytais atvejais;
 
-6) Lietuvos Respublikos civilinio kodekso 6.927 straipsnio 3 dalyje nustatytu atveju.
+6) Lietuvos Respublikos civilinio kodekso 6.927 straipsnio 3 dalyje nustatytu atveju;
 Papildyta straipsnio punktu:
 [Nr. XII-1458](../../pakeitimai/2014/XII-1458.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21220
+
+7) kai Lietuvos Respublikos, Europos Sąjungos valstybių narių ir (ar) Europos ekonominės erdvės valstybių, kitų valstybių juridinis asmuo, juridinio asmens statuso neturintis subjektas, jo filialas ar atstovybė, Turto arešto aktų registre įregistruotame turto arešto akte nurodytas kaip skolininkas ar areštuojamo turto savininkas, yra išregistruotas iš Lietuvos Respublikos juridinių asmenų registro;
+Papildyta straipsnio punktu:
+[Nr. XII-1895](../../pakeitimai/2015/XII-1895.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11086
+
+8) kai Turto arešto aktų registre įregistruotame turto arešto akte nurodytas areštuotas turtas yra netinkamai identifikuotas, nepateikti (pateikti ne visi) Turto arešto aktų registro nuostatuose nurodyti turtą identifikuojantys duomenys, nepateiktas turto registro suteiktas identifikavimo kodas (jeigu turtas registruotas viešame registre), išskyrus Lietuvos Respublikos civilinio proceso kodekse ir Lietuvos Respublikos baudžiamojo proceso kodekse numatytus atvejus, kuriais išsamūs turtą identifikuojantys duomenys gali būti nenurodyti.
+Papildyta straipsnio punktu:
+[Nr. XII-1895](../../pakeitimai/2015/XII-1895.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11086
 
 11 straipsnis. Atsisakymas įregistruoti turto arešto aktą (jo pakeitimus) ar jį išregistruoti
 
@@ -181,4 +188,9 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1458](../../pakeitimai/2014/XII-1458.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21220
+Lietuvos Respublikos turto arešto aktų registro įstatymo Nr. VIII-1375 10 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1895](../../pakeitimai/2015/XII-1895.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11086
 Lietuvos Respublikos turto arešto aktų registro įstatymo Nr. VIII-1375 10 straipsnio pakeitimo įstatymas
