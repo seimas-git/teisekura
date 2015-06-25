@@ -508,7 +508,9 @@ Straipsnio pakeitimai:
 
 4) bendradarbiauja ir konsultuojasi su Ryšių reguliavimo tarnyba, vykdydama elektroninių ryšių paslaugų vartotojų teisių apsaugą.
 
-3. Valstybinė ne maisto produktų inspekcija pagal Vartotojų teisių gynimo įstatymo, Produktų saugos įstatymo nustatytą kompetenciją ir Vyriausybės įgaliojimus gina elektroninių ryšių vartotojų teises ir prižiūri produktų, tarp jų ir produktų, susijusių su elektroninių ryšių tinklais, paslaugomis bei radijo ryšio įrenginiais ir galiniais įrenginiais, saugą.
+3. Valstybinė vartotojų teisių apsaugos tarnyba pagal Vartotojų teisių apsaugos įstatymo, Produktų saugos įstatymo nustatytą kompetenciją ir Vyriausybės įgaliojimus gina elektroninių ryšių vartotojų teises ir prižiūri produktų, tarp jų ir produktų, susijusių su elektroninių ryšių tinklais, paslaugomis bei radijo ryšio įrenginiais ir galiniais įrenginiais, saugą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1891](../../pakeitimai/2015/XII-1891.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10508
 
 4. Lietuvos radijo ir televizijos komisija:
 
@@ -859,7 +861,9 @@ Elektroninių ryšių tinklų, kurie naudojami skaitmeninės televizijos paslaug
 
 5. Ryšių reguliavimo tarnyba turi teisę nustatyti reikalavimus, susijusius su elektroninių programų vadovų ir panašių sąrašų bei navigacijos priemonių teikimu ir naudojimu.
 
-6. Draudžiama komerciniais tikslais gaminti, laikyti, naudoti, importuoti, eksportuoti, parduoti, nuomoti ar kitaip perleisti, pakeisti, instaliuoti, prižiūrėti dekoderius, kitus įrenginius ar programinę įrangą, kuri suteiktų galimybę neteisėtai gauti prieigą prie apsaugotųjų paslaugų. Reklamuoti šią įrangą draudžiama. Asmenys, padarę šioje dalyje nurodytas draudžiamas veikas, atsako įstatymų nustatyta tvarka. Kaip laikomasi šios dalies nuostatų, prižiūri Valstybinė ne maisto produktų inspekcija Vyriausybės nustatyta tvarka.
+6. Draudžiama komerciniais tikslais gaminti, laikyti, naudoti, importuoti, eksportuoti, parduoti, nuomoti ar kitaip perleisti, pakeisti, instaliuoti, prižiūrėti dekoderius, kitus įrenginius ar programinę įrangą, kuri suteiktų galimybę neteisėtai gauti prieigą prie apsaugotųjų paslaugų. Reklamuoti šią įrangą draudžiama. Asmenys, padarę šioje dalyje nurodytas draudžiamas veikas, atsako įstatymų nustatyta tvarka. Kaip laikomasi šios dalies nuostatų, prižiūri Valstybinė vartotojų teisių apsaugos tarnyba Vyriausybės nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1891](../../pakeitimai/2015/XII-1891.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10508
 
 26 straipsnis. Specialios veiksmingos konkurencijos užtikrinimo priemonės
 
@@ -2157,3 +2161,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1260](../../pakeitimai/2014/XII-1260.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14859
 Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 26 ir 74 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1891](../../pakeitimai/2015/XII-1891.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10508
+Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 12 ir 25 straipsnių pakeitimo įstatymas
