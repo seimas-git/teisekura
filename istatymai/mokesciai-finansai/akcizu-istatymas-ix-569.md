@@ -815,7 +815,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 
-3. Akcizais neapmokestinami gazoliai, skirti naudoti Vyriausybės nustatyta tvarka registruotiems žemės ūkio veiklos subjektams, gaminantiems žemės ūkio produktus, taip pat akvakultūros ir verslinę žvejybą vidaus vandenyse vykdančioms įmonėms, žemės ūkio mokslo, studijų ir mokymo įstaigoms, turinčioms mokomuosius (bandymų) ūkius, per vienus metus neviršijant Vyriausybės nustatytų akcizais neapmokestinamų gazolių kiekių. Šioje dalyje gazolių kiekis nurodytas esant jų 15 °C temperatūrai. Šioje dalyje nustatytos lengvatos taikymo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+3. Gazoliams, skirtiems naudoti žemės ūkio veiklos, įskaitant akvakultūros ar verslinės žvejybos vidaus vandenyse veiklą, subjektams žemės ūkio produktų gamybai, taikomas 21 euro už 1 000 litrų produkto akcizų tarifas, per vienus metus neviršijant Vyriausybės nustatytų gazolių kiekių. Šioje dalyje gazolių kiekis nurodytas esant jų 15 °C temperatūrai. Šioje dalyje nustatytos lengvatos taikymo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1902](../../pakeitimai/2015/XII-1902.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10505
 
 Straipsnio pakeitimai:
 [Nr. XI-1185](../../pakeitimai/2010/XI-1185.md), 2010-11-30, Žin., 2010, Nr. 148-7560 (2010-12-18)
@@ -1171,6 +1173,14 @@ akcizų įstatymo
 Papildyta punktu:
 [Nr. XII-1655](../../pakeitimai/2015/XII-1655.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06529
 
+15. 2014 m. birželio 17 d. Komisijos reglamentas (ES) Nr. 651/2014, kuriuo tam tikrų kategorijų pagalba skelbiama suderinama su vidaus rinka taikant Sutarties 107 ir 108 straipsnius (OL 2014 L 187, p. 1).
+Papildyta punktu:
+[Nr. XII-1902](../../pakeitimai/2015/XII-1902.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10505
+
+16. 2014 m. gruodžio 16 d. Komisijos reglamentas (ES) Nr. 1388/2014, kuriuo tam tikrų kategorijų pagalba įmonėms, kurios verčiasi žvejybos ir akvakultūros produktų gamyba, perdirbimu ir prekyba, skelbiama suderinama su vidaus rinka taikant Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnius (OL 2014 L 369, p. 37).
+Papildyta punktu:
+[Nr. XII-1902](../../pakeitimai/2015/XII-1902.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10505
+
 3 priedo pakeitimai:
 [Nr. XI-1185](../../pakeitimai/2010/XI-1185.md), 2010-11-30, Žin., 2010, Nr. 148-7560 (2010-12-18)
 [Nr. XI-1740](../../pakeitimai/2011/XI-1740.md), 2011-11-29, Žin., 2011, Nr. 150-7047 (2011-12-08)
@@ -1373,5 +1383,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30 ir 31 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1655](../../pakeitimai/2015/XII-1655.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06529
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 2, 9, 10, 19, 41 straipsnių ir 2, 3 priedų pakeitimo ir Įstatymo papildymo 37-1 straipsniu įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1902](../../pakeitimai/2015/XII-1902.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10505
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 37 straipsnio ir 3 priedo pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
