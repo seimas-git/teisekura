@@ -902,6 +902,13 @@ Lietuvos Respublikoje įregistruoti pensijų draudimo įmokas priimantys fondai 
 
 Tretieji asmenys privalo centrinio mokesčių administratoriaus nustatyta tvarka pateikti Valstybinei mokesčių inspekcijai informaciją, būtiną Europos Bendrijos Tarybos direktyvai 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų, apmokestinimo įgyvendinti. Pateiktinų duomenų sąrašą bei juos privalančių teikti subjektų kategorijas, atsižvelgdama į minėtosios direktyvos nuostatas, nustato Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija.
 
+611 straipsnis. Informacijos, būtinos tarptautiniams bendradarbiavimo įsipareigojimams dėl automatinių informacijos apie finansines sąskaitas mainų įgyvendinti, kaupimas ir pateikimas
+
+Prižiūrimi finansų rinkos dalyviai, kaip jie apibrėžti Lietuvos Respublikos Lietuvos banko įstatyme, taip pat kiti subjektai, jeigu jie apibrėžti kaip duomenis teikiančios finansų įstaigos Europos Sąjungos teisės aktuose, taip pat Lietuvos tarptautinėse sutartyse ar susitarimuose dėl automatinių informacijos apie finansines sąskaitas mainų, privalo kaupti ir mokesčių administratoriui pateikti užsienio valstybių asmenų sąskaitų informaciją, naudojamą tarptautiniams bendradarbiavimo įsipareigojimams pagal minėtuosius teisės aktus įgyvendinti. Konkrečias duomenis kaupiančių ir teikiančių subjektų kategorijas, kauptinų duomenų sąrašą, jų pateikimo tvarką ir kitas su duomenų kaupimu, pateikimu ir mainais susijusias procedūras nustato Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija.
+
+Papildyta straipsniu:
+[Nr. XII-1897](../../pakeitimai/2015/XII-1897.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11087
+
 62 straipsnis. Nurodymo pašalinti aplinkybes ir sąlygas, trukdančias mokesčių administratoriui tinkamai atlikti funkcijas, vykdymas
 
 Asmenys privalo įvykdyti mokesčių administratoriaus nurodymą pašalinti aplinkybes ir sąlygas, trukdančias mokesčių administratoriui tinkamai atlikti funkcijas, per mokesčių administratoriaus nurodytą protingą (optimalų atitinkamiems veiksmams atlikti) terminą, jei įstatymai nenustato ko kita. Tuo atveju, jei nurodyto nurodymo neįmanoma įvykdyti dėl objektyvių priežasčių, asmuo nedelsdamas privalo apie tai informuoti mokesčių administratorių. Apie priimtas priemones mokesčių administratorius turi būti informuojamas per 3 darbo dienas po nurodymų įvykdymo dienos.
@@ -2397,7 +2404,9 @@ priedas
 
 2. 2002 m. gruodžio 9 d. Komisijos direktyva 2002/94/EB, nustatanti išsamias Tarybos direktyvos 76/308/EEB dėl savitarpio pagalbos patenkinant pretenzijas, susijusias su dėl tam tikromis rinkliavomis, muitais ir mokesčiais bei kitomis priemonėmis, tam tikrų nuostatų taikymo taisykles (OL 2004 m. specialusis leidimas, 2 skyrius, 12 tomas, p. 299).
 
-3. 1977 m. gruodžio 19 d. Tarybos direktyva 77/799/EEB dėl valstybių narių kompetentingų institucijų tarpusavio pagalbos tiesioginio apmokestinimo ir draudimo išmokų apmokestinimo srityje (pakeista 1979 m. gruodžio 6 d. Tarybos direktyva 79/1070/EEB, 1992 m. vasario 25 d. Tarybos direktyva 92/12/EEB (OL 2004 m. specialusis leidimas, 9 skyrius, 1 tomas, p. 63 (su paskutiniais pakeitimais, padarytais 2004 m. lapkričio 16 d. Tarybos direktyva 2004/106/EB, OL 2004 L 359, p. 30 ).
+3. 2011 m. vasario 15 d. Tarybos direktyva 2011/16/ES dėl administracinio bendradarbiavimo apmokestinimo srityje ir panaikinanti Direktyvą 77/799/EEB (pakeista 2014 m. gruodžio 9 d. Tarybos direktyva 2014/107/ES) (OL 2011 L 64, p. 1).
+Punkto pakeitimai:
+[Nr. XII-1897](../../pakeitimai/2015/XII-1897.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11087
 
 Priedo pakeitimai:
 [Nr. X-247](../../pakeitimai/2005/X-247.md), 2005-06-16, Žin., 2005, Nr. 81-2939 (2005-06-30)
@@ -2550,3 +2559,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 63, 102 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1511](../../pakeitimai/2014/XII-1137.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21277
 Lietuvos Respublikos mokesčių administravimo įstatymo 2, 14, 26, 105, 106, 107, 113 straipsnių papildymo ir pakeitimo įstatymo Nr. XII-602 8 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1897](../../pakeitimai/2015/XII-1897.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11087
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 28, 41, 55, 68, 87, 89, 101, 104-1, 104-2, 129, 131, 154 straipsnių ir priedo pakeitimo, Įstatymo papildymo 55-1 ir 61-1 straipsniais ir 56, 57, 58, 59, 60 straipsnių pripažinimo netekusiais galios įstatymas
