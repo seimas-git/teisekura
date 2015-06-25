@@ -2070,7 +2070,9 @@ Straipsnio pakeitimai:
 
 149 straipsnis. Kratos ir poėmio tvarka
 
-1. Pareigūnas, pradėdamas kratą ir poėmį, privalo paskelbti nutartį ar nutarimą dėl kratos ar poėmio, po to pareikalauti atiduoti nutartyje ar nutarime nurodytus daiktus ar dokumentus arba nurodyti besislapstančio asmens buvimo vietą.
+1. Pareigūnas, pradėdamas kratą ir poėmį, privalo paskelbti nutartį ar nutarimą dėl kratos ar poėmio ir vieną nutarties ar nutarimo dėl kratos ar poėmio nuorašą įteikti asmeniui, pas kurį daroma krata. Po to pareigūnas privalo pareikalauti atiduoti nutartyje ar nutarime nurodytus daiktus ar dokumentus arba nurodyti besislapstančio asmens buvimo vietą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1877](../pakeitimai/2015/XII-1877.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10781
 
 2. Darydamas kratą ar poėmį, pareigūnas turi teisę atidaryti užrakintas patalpas ir talpyklas, jeigu atidaryti jas atsisakoma. Pareigūnas turi vengti nereikalingo užraktų, durų ir kitų daiktų gadinimo.
 
@@ -6814,3 +6816,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 120, 121, 126, 132-1, 139 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1773](../pakeitimai/2015/XII-1773.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09616
 Lietuvos Respublikos baudžiamojo proceso kodekso 381 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1877](../pakeitimai/2015/XII-1877.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10781
+Lietuvos Respublikos baudžiamojo proceso kodekso 149 straipsnio pakeitimo įstatymas
