@@ -613,9 +613,11 @@ MOKYKLŲ, PAGALBOS ĮSTAIGŲ STEIGIMAS, VEIKLA, PABAIGA IR PERTVARKYMAS
 3) aukštųjų mokyklų.
 
 2. Bendrojo ugdymo mokyklų tipai yra: pradinė mokykla, progimnazija, pagrindinė mokykla, vidurinė mokykla, gimnazija.
-Redakcija nuo 2015-09-01:
+2 dalies redakcija nuo 2017-09-01:
 
 2. Bendrojo ugdymo mokyklų tipai yra: pradinė mokykla, progimnazija, pagrindinė mokykla, gimnazija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1909](../../pakeitimai/2015/XII-1909.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11181
 
 3. Pradinės mokyklos tipui priskiriamos mokyklos, vykdančios pradinio ugdymo programą.
 
@@ -624,7 +626,9 @@ Redakcija nuo 2015-09-01:
 5. Pagrindinės mokyklos tipui priskiriamos mokyklos, vykdančios pagrindinio ugdymo programą ar pagrindinio ugdymo ir pradinio ugdymo programas.
 
 6. Vidurinės mokyklos tipui priskiriamos mokyklos, vykdančios vidurinio ugdymo programą ar vidurinio ir pagrindinio ugdymo programas arba vidurinio, pagrindinio ir pradinio ugdymo programas.
-Pastaba. 6 dalis pripažįstama netekusia galios 2015-09-01.
+6 dalis pripažįstama netekusia galios 2017-09-01.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1909](../../pakeitimai/2015/XII-1909.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11181
 
 7. Gimnazijos tipui priskiriamos mokyklos, vykdančios švietimo ir mokslo ministro nustatyta tvarka akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programos antrąją dalį. Atskiru atveju (mokykla gyvenamosiose vietovėse, kuriose nėra kitų vidurinio ugdymo programą lietuvių ar (ir) tautinės mažumos kalba vykdančių bendrojo ugdymo mokyklų, arba bendrojo ugdymo mokykla, pagal Vyriausybės patvirtintus kriterijus priskirta miesto pakraščio mokyklai; pasienio ruože esanti bendrojo ugdymo mokykla; nevalstybinė mokykla; mokykla, skirta šalies (regiono) mokiniams, turintiems specialiųjų ugdymosi poreikių; mokykla, vykdanti specializuoto ugdymo krypties programą, kuriai reikalingas ugdymo nuoseklumas, ir atitinkanti Vyriausybės patvirtintus kriterijus) gimnazija gali vykdyti akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programą ar akredituotą vidurinio ugdymo programą, pagrindinio ugdymo programą ir pradinio ugdymo programą vadovaudamasi šio įstatymo 28 straipsnio nuostatomis ir Vyriausybės patvirtintomis Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėmis.
 
@@ -1523,3 +1527,8 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 22 ir 67 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 53, 56 straipsnių pakeitimo ir Įstatymo papildymo 56-1, 56-2 straipsniais įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1909](../../pakeitimai/2015/XII-1909.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11181
+Lietuvos Respublikos švietimo įstatymo pakeitimo įstatymo Nr. XI-1281 3 straipsnio pakeitimo įstatymas
