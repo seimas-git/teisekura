@@ -233,7 +233,10 @@ VALSTYBINĖ PRODUKTŲ SAUGOS KONTROLĖ
 
 12 straipsnis. Produktų saugos reikalavimų laikymosi kontrolė
 
-Šio įstatymo ir kitų teisės aktų nustatytų reikalavimų, užtikrinančių, kad į rinką būtų teikiami tik saugūs produktai, laikymąsi kontroliuoja Vyriausybės įsteigtos maisto ir ne maisto produktų saugos kontrolės institucijos Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka.
+Šio įstatymo ir kitų teisės aktų nustatytų reikalavimų, užtikrinančių, kad į rinką būtų teikiami tik saugūs produktai, laikymąsi kontroliuoja Vyriausybės ar jos įgaliotų institucijų įsteigtos produktų saugos kontrolės institucijos Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XII-1490](../../pakeitimai/2001/IX-427.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21245
 
 13 straipsnis. Valstybinės produktų saugos kontrolės turinys
 
