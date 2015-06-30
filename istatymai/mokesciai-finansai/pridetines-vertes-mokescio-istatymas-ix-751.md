@@ -741,10 +741,10 @@ Straipsnio pakeitimai:
 
 3. Lengvatinis 9 procentų PVM tarifas taikomas:
 
-1) iki 2015 m. liepos 1 d. šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
-TAR pastaba. 19 straipsnio 3 dalies 1 punkto nuostatos taikomos iki 2015-07-01 tame punkte nurodytoms faktiškai patiektoms prekėms.
+1) iki 2016 m. gruodžio 31 d. šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1380](../../pakeitimai/2014/XII-1380.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19664
+[Nr. XII-1910](../../pakeitimai/2015/XII-1502.md), 2015-06-30, paskelbta TAR 2015-07-01, i. k. 2015-10504
 
 2) knygoms ir neperiodiniams informaciniams leidiniams (įskaitant vadovėlius, pratybų sąsiuvinius, enciklopedijas, žodynus, žinynus, informacines brošiūras, nuotraukų ir reprodukcijų albumus, vaikiškas knygeles su paveikslėliais, piešimo ir spalvinimo knygeles, spausdintas ar rankraštines natas, žemėlapius, schemas ir brėžinius, tačiau išskyrus kalendorius, užrašų knygeles ir kitus panašaus pobūdžio spaudinius);
 
@@ -2329,7 +2329,18 @@ Straipsnio pakeitimai:
 
 96 straipsnis. Atvejai, kai pirkėjas privalo išskaityti ir sumokėti PVM už jam tiekiamas prekes ar teikiamas paslaugas
 
-1. Išskaityti ir sumokėti į biudžetą PVM, apskaičiuotą už nuosavybės teisės objektus, perimtus kaip turtinis įnašas arba dėl kito PVM mokėtojo reorganizavimo, taip pat šio Įstatymo 9 straipsnio 4 dalyje nustatyto prekių tiekimo atveju apskaičiuotą PVM už perduodamą pastato (statinio) esminį pagerinimą privalo PVM mokėtojas, kuriam išrašomas tokį prekių tiekimą arba paslaugų teikimą įforminantis dokumentas, t. y. PVM mokėtojas, perimantis nuosavybės teisės objektus kaip turtinį įnašą arba dėl kito PVM mokėtojo reorganizavimo, arba PVM mokėtojas – pagerinto pastato (statinio) daikto savininkas. Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija turi teisę nustatyti ir kitus atvejus, kai PVM už tiekiamas prekes ir (arba) teikiamas paslaugas išskaito ir sumoka į biudžetą šių prekių ir (arba) paslaugų pirkėjas (klientas), jeigu jis yra PVM mokėtojas.
+1. PVM mokėtojas, kuriam išrašomas prekių tiekimą arba paslaugų teikimą įforminantis dokumentas, privalo išskaityti ir sumokėti į biudžetą:
+
+1) PVM, apskaičiuotą už nuosavybės teisės objektus, perimtus kaip turtinis įnašas arba dėl kito PVM mokėtojo reorganizavimo, t. y. PVM mokėtojas, perimantis nuosavybės teisės objektus kaip turtinį įnašą arba dėl kito PVM mokėtojo reorganizavimo;
+
+2) šio Įstatymo 9 straipsnio 4 dalyje nustatyto prekių tiekimo atveju apskaičiuotą PVM už perduodamą pastato (statinio) esminį pagerinimą, t. y. PVM mokėtojas – pagerinto pastato (statinio) daikto savininkas;
+
+3) PVM, apskaičiuotą už šio Įstatymo 7 straipsnio 4 punkte numatytus statybos darbus, kaip jie apibrėžti Lietuvos Respublikos statybos įstatymo 2 straipsnio 15 dalyje, t. y. apmokestinamasis asmuo PVM mokėtojas, kurio užsakymu atliekami statybos darbai;
+
+4) kitais Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais apskaičiuotą PVM, kai PVM už tiekiamas prekes ir (arba) teikiamas paslaugas išskaito ir sumoka į biudžetą šių prekių ir (arba) paslaugų pirkėjas (klientas), jeigu jis yra PVM mokėtojas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1502](../../pakeitimai/2015/XII-1502.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21259
 
 2. Neteko galios nuo 2006-12-16.
 
@@ -3321,3 +3332,13 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1122](../../pakeitimai/2014/XII-1122.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13630
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 12, 15, 40, 71, 71-1, 79, 80, 84 ir 92 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1502](../../pakeitimai/2015/XII-1502.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21259
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 96 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1910](../../pakeitimai/2015/XII-1502.md), 2015-06-30, paskelbta TAR 2015-07-01, i. k. 2015-10504
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
