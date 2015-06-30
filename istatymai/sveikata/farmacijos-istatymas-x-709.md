@@ -40,7 +40,9 @@ Straipsnio dalies pakeitimai:
 
 6. Ekstemporalus vaistinis preparatas – gamybinėje visuomenės vaistinėje pagamintas kartinis vaistinis preparatas ar aprašinis vaistinis preparatas:
 
-1) kartinis vaistinis preparatas – pavieniam pacientui pagal gydytojo receptą ir (arba) sveikatos priežiūros įstaigos užsakymą pagamintas vaistinis preparatas;
+1) kartinis vaistinis preparatas – pavieniam pacientui pagal receptą ir (arba) sveikatos priežiūros įstaigos užsakymą pagamintas vaistinis preparatas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
 
 2) aprašinis vaistinis preparatas – pagal vaistinio preparato aprašą pagamintas vaistinis preparatas.
 
@@ -66,7 +68,9 @@ Straipsnio dalies pakeitimai:
 
 12. Farmacinė informacija – bet kokia forma ir bet kokiomis priemonėmis skelbiama ir platinama informacija apie vaistinio preparato farmacines, klinikines ir farmakologines savybes, taip pat vaistinių preparatų kainos prekybos kataloguose ir kainoraščiuose (jeigu juose nėra teiginių apie vaistinių preparatų savybes).
 
-13. Farmacinė paslauga – vaistinėje farmacijos specialistų teikiama paslauga, apimanti gydytojo išrašytų receptų kontrolę, vertinimą, nereceptinių vaistinių preparatų parinkimą, farmacinės informacijos apie vaistinius preparatus teikimą gyventojams, sveikatos priežiūros ir farmacijos specialistams, taip pat jų konsultavimą.
+13. Farmacinė paslauga – vaistinėje farmacijos specialistų teikiama paslauga, apimanti išrašytų receptų kontrolę, vertinimą, nereceptinių vaistinių preparatų parinkimą, farmacinės informacijos apie vaistinius preparatus teikimą gyventojams, sveikatos priežiūros ir farmacijos specialistams, taip pat jų konsultavimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
 
 14. Farmacinė veikla – juridinių ir (ar) fizinių asmenų vykdoma sveikatinimo veikla, apimanti vaistinių preparatų, tiriamųjų vaistinių preparatų, veikliųjų medžiagų gamybą, importą iš trečiųjų šalių, kokybės kontrolę; didmeninį vaistinių preparatų platinimą ir vaistinių preparatų prekybos tarpininkavimą, veikliųjų medžiagų platinimą; vaistinių preparatų lygiagretų importą ir lygiagretų platinimą; vaistinių preparatų pardavimą ar išdavimą galutiniams vartotojams; farmacinės informacijos apie vaistinius preparatus teikimą.
 
@@ -145,6 +149,10 @@ Papildyta straipsnio dalimi:
 37. Radionuklidų pirmtakas – bet koks radionuklidas, pagamintas kitai medžiagai prieš vartojimą radioaktyviai pažymėti.
 
 38. Radionuklidų rinkinys – bet koks ruošinys, kuris (dažniausiai prieš jo vartojimą) turi būti atskiestas ar sujungtas su radionuklidais galutiniame radiofarmaciniame preparate.
+
+381. Receptas – sveikatos apsaugos ministro nustatytos formos rašytinis nurodymas vaistininkui, pagal kurį vaistinė paruošia ir (ar) išduoda vaistus, medicinos pagalbos priemones.
+Papildyta straipsnio dalimi:
+[Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
 
 39. Receptinis vaistinis preparatas – vaistinis preparatas, kurio priskyrimą šiai vaistinių preparatų grupei patvirtina Valstybinė vaistų kontrolės tarnyba arba Europos vaistų agentūra.
 
@@ -531,7 +539,9 @@ Straipsnio dalies pakeitimai:
 
 11. Vaistinių preparatų receptų rašymo ir vaistinių preparatų išdavimo (pardavimo) gyventojams taisykles tvirtina sveikatos apsaugos ministras.
 
-12. Receptiniai vaistiniai preparatai ambulatoriškai besigydantiems pacientams išduodami (parduodami) tik pagal gydytojų receptus.
+12. Receptiniai vaistiniai preparatai ambulatoriškai besigydantiems pacientams išduodami (parduodami) tik pagal receptus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
 
 13. Fizinis asmuo turi teisę savo individualioms reikmėms įvežti į Lietuvos Respubliką ir išvežti iš jos, gauti ar siųsti paštu vaistinius preparatus sveikatos apsaugos ministro nustatyta tvarka.
 
@@ -1608,7 +1618,9 @@ Straipsnio dalies pakeitimai:
 
 4. Vaistinė turi teisę keisti pramoniniu būdu ar pramoninį gamybos procesą apimančiu metodu pagamintų vaistinių preparatų pakuotę, kaip nurodyta 24 straipsnio 3 dalies 2 punkte. Vaistinius preparatus, kurių pakuotė pakeista, parduoti (išduoti) kitai vaistinei ar jos filialui draudžiama.
 
-5. Gamybinė vaistinė gali parduoti (išduoti) kartinius vaistinius preparatus kitoms vaistinėms, jų filialams pagal gamybinei vaistinei pateiktus gydytojo receptus, juridiniams asmenims, turintiems asmens sveikatos priežiūros veiklos licencijas, – pagal gamybinei vaistinei pateiktus užsakymus.
+5. Gamybinė vaistinė gali parduoti (išduoti) kartinius vaistinius preparatus kitoms vaistinėms, jų filialams pagal gamybinei vaistinei pateiktus receptus, juridiniams asmenims, turintiems asmens sveikatos priežiūros veiklos licencijas, – pagal gamybinei vaistinei pateiktus užsakymus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
 
 6. Neteko galios nuo 2010-01-05
 
@@ -1639,7 +1651,9 @@ Vaistinės veiklos licencijos turėtojas privalo:
 
 1) įdarbinti farmacinės veiklos vadovą ir pakankamai tinkamos kvalifikacijos farmacijos specialistų, suteikti jiems pakankamus įgaliojimus atlikti jiems pavestas pareigas. Pareigybių aprašymuose aiškiai nustatyti farmacinės veiklos vadovo ir kitų farmacijos specialistų, teikiančių farmacinę paslaugą ir parduodančių (išduodančių) vaistinius preparatus, gaminančių ekstemporalius vaistinius preparatus, pareigas, atsakomybę, įgaliojimus ir tarpusavio ryšius. Vaistinės kokybės užtikrinimo sistemos dokumentuose aprašyti vaistininko veiksmus, kuriuos jis atlieka vaistinėje siekdamas užtikrinti, kad vaistininko padėjėjo (farmakotechniko) teikiamos farmacinės paslaugos, vaistinių preparatų pardavimas (išdavimas) ir ekstemporalių vaistinių preparatų gamyba atitiktų teisės aktų reikalavimus;
 
-2) įsigyti vaistinius preparatus tik iš juridinių asmenų, turinčių gamybos ar didmeninio platinimo licenciją, išduotą Valstybinės vaistų kontrolės tarnybos, arba asmenų, turinčių gamybos ar didmeninio platinimo licenciją, išduotą kitos EEE valstybės įgaliotos institucijos, įsigyti veikliąsias medžiagas tik iš jų gamintojų, importuotojų ar platintojų, kurie įregistravę savo veiklą Valstybinėje vaistų kontrolės tarnyboje arba kitos EEE valstybės įgaliotoje institucijoje, kartinius vaistinius preparatus įsigyti tik iš juos pagaminusios pagal pateiktą gydytojo receptą gamybinės visuomenės vaistinės;
+2) įsigyti vaistinius preparatus tik iš juridinių asmenų, turinčių gamybos ar didmeninio platinimo licenciją, išduotą Valstybinės vaistų kontrolės tarnybos, arba asmenų, turinčių gamybos ar didmeninio platinimo licenciją, išduotą kitos EEE valstybės įgaliotos institucijos, įsigyti veikliąsias medžiagas tik iš jų gamintojų, importuotojų ar platintojų, kurie įregistravę savo veiklą Valstybinėje vaistų kontrolės tarnyboje arba kitos EEE valstybės įgaliotoje institucijoje, kartinius vaistinius preparatus įsigyti tik iš juos pagaminusios pagal pateiktą receptą gamybinės visuomenės vaistinės;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
 
 3) užtikrinti vaistinių preparatų laikymą gamintojo nurodytomis sąlygomis;
 
@@ -2893,3 +2907,8 @@ Lietuvos Respublikos farmacijos įstatymo Nr. X-709 1, 2, 8, 9, 11, 12, 13, 14, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1906](../../pakeitimai/2015/XII-1906.md), 2015-06-25, paskelbta TAR 2015-07-02, i. k. 2015-10696
 Lietuvos Respublikos farmacijos įstatymo 2, 4, 5, 7, 35, 39, 76 straipsnių pakeitimo ir papildymo įstatymo Nr. XI-2017 8 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
+Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2, 8, 36 ir 39 straipsnių pakeitimo įstatymas
