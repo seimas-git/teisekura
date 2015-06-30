@@ -1,6 +1,6 @@
-LIETUVOS RESPUBLIKOS ADMINISTRACINIŲ TEISĖS PAŽEIDIMŲ REGISTRO ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2013, Nr. 124-6282, i. k. 1131010ISTA0XII-603
 
-LIETUVOS RESPUBLIKOS  ADMINISTRACINIŲ TEISĖS PAŽEIDIMŲ REGISTRO  ĮSTATYMAS
+LIETUVOS RESPUBLIKOS ADMINISTRACINIŲ TEISĖS PAŽEIDIMŲ REGISTRO ĮSTATYMAS
 
 2013 m. lapkričio 19 d. Nr. XII-603
 Vilnius
@@ -61,10 +61,19 @@ Registras reorganizuojamas ir likviduojamas Valstybės informacinių išteklių 
 
 10 straipsnis. Įstatymo įsigaliojimas ir įgyvendinimas
 
-1. Šis įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2015 m. sausio 1 d.
+1. Šis įstatymas, išskyrus šio straipsnio 2 dalį, įsigalioja 2015 m. liepos 1 d.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1512](../../pakeitimai/2014/XII-1512.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21278
 
 2. Vyriausybė ir (arba) jos įgaliota institucija iki šio įstatymo įsigaliojimo priima šio įstatymo įgyvendinamuosius teisės aktus.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1512](../../pakeitimai/2014/XII-1512.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21278
+Lietuvos Respublikos administracinių teisės pažeidimų registro įstatymo Nr. XII-603 10 straipsnio pakeitimo įstatymas
