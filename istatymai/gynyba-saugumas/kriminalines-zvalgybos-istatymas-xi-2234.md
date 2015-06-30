@@ -158,7 +158,9 @@ KRIMINALINĖS ŽVALGYBOS SUBJEKTŲ TEISĖS IR PAREIGOS
 
 7) pagal legendą naudoti dokumentus, būtinus vykdant agentūrinę veiklą sulaikytiems ar suimtiems asmenims;
 
-8) Lietuvos Respublikos poligrafo naudojimo įstatymo nustatyta tvarka naudoti poligrafą;
+8) Lietuvos Respublikos poligrafo naudojimo įstatymo (toliau – Poligrafo naudojimo įstatymas) nustatyta tvarka naudoti poligrafą (tik tyrimo subjekto statusą pagal Poligrafo naudojimo įstatymą turintys kriminalinės žvalgybos subjektai);
+Straipsnio punkto pakeitimai:
+[Nr. XII-1565](../../pakeitimai/2015/XII-1565.md), 2015-03-26, paskelbta TAR 2015-04-02, i. k. 2015-05017
 
 9) teisės aktų nustatyta tvarka neatlygintinai gauti duomenis iš pagrindinių valstybės ir žinybinių registrų, informacinių sistemų ir duomenų bazių;
 
@@ -639,3 +641,8 @@ Lietuvos Respublikos kriminalinės žvalgybos įstatymo 2, 5, 21 ir 22 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-778](../../pakeitimai/2014/XII-778.md), 2014-03-13, paskelbta TAR 2014-03-27, i. k. 2014-03569
 Lietuvos Respublikos kriminalinės žvalgybos įstatymo Nr. XI-2234 8 straipsnio pakeitimo
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1565](../../pakeitimai/2015/XII-1565.md), 2015-03-26, paskelbta TAR 2015-04-02, i. k. 2015-05017
+Lietuvos Respublikos kriminalinės žvalgybos įstatymo Nr. XI-2234 6 straipsnio pakeitimo įstatymas
