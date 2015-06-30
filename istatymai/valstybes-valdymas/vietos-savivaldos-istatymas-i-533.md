@@ -694,7 +694,9 @@ Straipsnio pakeitimai:
 
 27) sprendimų dėl savivaldybei priskirtos valstybinės žemės ir kito valstybės turto valdymo, naudojimo ir disponavimo juo patikėjimo teise priėmimas;
 
-28) sprendimų dėl paskolų ėmimo ir garantijų teikimo už ilgalaikes paskolas priėmimas; šios paskolos naudojamos tik investicijų projektams finansuoti pagal Vyriausybės nustatytą tvarką, laikantis įstatymų nustatytų skolinimosi limitų ir gavus savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito tarnybos) išvadą;
+28) sprendimų dėl paskolų ėmimo ir garantijų teikimo už ilgalaikes paskolas priėmimas; šios paskolos naudojamos tik investicijų projektams, tarp jų pagal Vyriausybės patvirtintas programas savivaldybių įgyvendinamiems energijos vartojimo efektyvumo didinimo projektams, finansuoti pagal Vyriausybės nustatytą tvarką, laikantis įstatymų nustatytų skolinimosi limitų ir gavus savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito tarnybos) išvadą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1932](../../pakeitimai/2015/XII-1932.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11214
 
 29) sprendimų dėl koncesijų suteikimo tikslingumo priėmimas; gavus savivaldybės kontrolieriaus išvadą iki konkurso paskelbimo, koncesijos konkurso sąlygų ir pagrindinės koncesijos sutarties sąlygų tvirtinimas, konkurso etapų nustatymas ir, gavus savivaldybės kontrolieriaus išvadą, pritarimas galutiniam koncesijos sutarties projektui iki koncesijos sutarties pasirašymo;
 
@@ -1776,6 +1778,10 @@ TURTAS IR FINANSAI
 
 7. Lėšos valstybinėms (valstybės perduotoms savivaldybėms) funkcijoms atlikti skiriamos iš valstybės biudžeto arba valstybės piniginių fondų ir pervedamos savivaldybėms kaip specialioji tikslinė dotacija.
 
+8. Savivaldybių biudžetų lėšos, skirtos investicijoms įgyvendinant savivaldybių energijos vartojimo efektyvumo didinimo projektus jų įgyvendinimo laikotarpiu pagal Vyriausybės patvirtintas programas, naudojamos pagal jų paskirtį tik šiose programose nurodytiems tikslams ir sąlygomis.
+Papildyta straipsnio dalimi:
+[Nr. XII-1932](../../pakeitimai/2015/XII-1932.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11214
+
 Straipsnio pakeitimai:
 [Nr. XII-460](../../pakeitimai/2013/XII-460.md), 2013-07-02, Žin., 2013, Nr. 79-3981 (2013-07-23)
 
@@ -2407,3 +2413,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 5, 10, 11, 13, 14,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1621](../../pakeitimai/2015/XII-1621.md), 2015-04-16, paskelbta TAR 2015-04-30, i. k. 2015-06522
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13 ir 15 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1932](../../pakeitimai/2015/XII-1932.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11214
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 16 ir 50 straipsnių pakeitimo įstatymas
