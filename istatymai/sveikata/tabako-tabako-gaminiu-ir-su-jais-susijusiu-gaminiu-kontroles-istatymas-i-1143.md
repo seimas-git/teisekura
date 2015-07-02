@@ -530,9 +530,9 @@ Straipsnio pakeitimai:
 
 19 straipsnis. Tabako gaminių vartojimo ribojimas
 
-1. Lietuvos Respublikoje rūkyti (vartoti tabako gaminius) draudžiama:
+1. Lietuvos Respublikoje rūkyti (vartoti tabako gaminius ir elektronines cigaretes) draudžiama:
 
-1) visose švietimo, sveikatos priežiūros įstaigose ir šių įstaigų teritorijose;
+1) visose švietimo, socialinių paslaugų įstaigose, kuriose teikiamos socialinės priežiūros ir (ar) socialinės globos paslaugos vaikams, sveikatos priežiūros įstaigose ir šių įstaigų teritorijose;
 
 2) darbo vietose, esančiose uždarose patalpose. Įmonėse, įstaigose ir organizacijose gali būti įrengtos specialios patalpos (vietos), kuriose leidžiama rūkyti. Rūkymo patalpų (vietų) įrengimo ir eksploatavimo reikalavimus nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija;
 
@@ -543,8 +543,9 @@ Straipsnio pakeitimai:
 5) restoranuose, kavinėse, baruose, kitose viešojo maitinimo įstaigose, klubuose, diskotekose, interneto kavinėse (interneto klubuose ir pan.), lošimo namuose (kazino), automatų ar bingo salonuose, kitose laisvalaikio praleidimo įstaigose, patalpose, kuriose vyksta sporto varžybos ar kiti renginiai, ir kitose žmonėms aptarnauti skirtose patalpose, išskyrus specialiai įrengtus cigarų ir (ar) pypkių klubus. Cigarų ir (ar) pypkių klubų įrengimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija;
 
 6) transporto priemonių salonuose, jeigu juose yra asmenų iki 18 metų ir (ar) nėščių moterų.
-Papildyta straipsnio punktu:
-[Nr. XII-1594](../../pakeitimai/2015/XII-1594.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05704
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1905](../../pakeitimai/2015/XII-1905.md), 2015-06-25, paskelbta TAR 2015-07-02, i. k. 2015-10695
 
 2. Neteko galios nuo 2007-01-01.
 
@@ -978,4 +979,9 @@ Lietuvos Respublikos tabako kontrolės įstatymo Nr. I-1143 14 straipsnio pakeit
 6.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1594](../../pakeitimai/2015/XII-1594.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05704
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 19 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1905](../../pakeitimai/2015/XII-1905.md), 2015-06-25, paskelbta TAR 2015-07-02, i. k. 2015-10695
 Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 19 straipsnio pakeitimo įstatymas
