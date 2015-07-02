@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2014-12-30, i. k. 2014-21092
+
 LIETUVOS RESPUBLIKOS
 PROFESIONALIESIEMS INVESTUOTOJAMS SKIRTŲ KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ VALDYMO ĮMONIŲ
 ĮSTATYMAS
@@ -152,7 +154,7 @@ BENDROSIOS NUOSTATOS
 
 33. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonės nuosavos lėšos – valdymo įmonės pinigai ar jų ekvivalentai, kitas likvidus turtas, taip pat investicijos į likvidžias žemos rizikos finansines priemones ir kitas turtas.
 
-34. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonės priimančioji valstybė narė – valstybė narė, kurioje valdomi profesionaliesiems investuotojams skirti kolektyvinio investavimo subjektai arba kurioje platinami šių kolektyvinio investavimo subjektų investiciniai vienetai ar akcijos, bet kuri nėra valdymo įmonės buveinės valstybė narė, o tais atvejais, kai valdymo įmonė nėra įsteigta Europos Sąjungoje ar Europos ekonominėje erdvėje, – valstybė narė, kuri nėra referencinė valstybė narė.
+34. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonės priimančioji valstybė narė – valstybė narė, kurioje valdomi profesionaliesiems investuotojams skirti kolektyvinio investavimo subjektai, platinami šių subjektų investiciniai vienetai ar akcijos arba teikiamos šio įstatymo 5 straipsnio 2 dalies 4 ir 5 punktuose nurodytos paslaugos, bet kuri nėra valdymo įmonės buveinės valstybė narė, o tais atvejais, kai valdymo įmonė nėra įsteigta Europos Sąjungoje ar Europos ekonominėje erdvėje, – valstybė narė, kuri nėra referencinė valstybė narė.
 
 35. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonės vadovai – valdymo įmonės ar investicinės bendrovės vadovas, valdybos nariai, stebėtojų tarybos nariai ir tikrosios ar komanditinės ūkinės bendrijos tikrieji nariai.
 
@@ -993,11 +995,15 @@ LIETUVOS RESPUBLIKOJE LICENCIJĄ GAVUSIŲ VALDYMO ĮMONIŲ TEISĖ VALDYTI KOLEKT
 
 38 straipsnis. Lietuvos Respublikoje licenciją gavusių valdymo įmonių paslaugų teikimo kitose valstybėse narėse sąlygos
 
-1. Lietuvos Respublikoje licenciją gavusi valdymo įmonė turi teisę tiesiogiai ar per filialą valdyti kitoje valstybėje narėje įsteigtą kolektyvinio investavimo subjektą, jeigu valdymo įmonės licencija numato galimybę valdyti tokio tipo kolektyvinio investavimo subjektus.
+1. Lietuvos Respublikoje licenciją gavusi valdymo įmonė turi teisę tiesiogiai ar per filialą:
 
-2. Lietuvos Respublikoje licenciją gavusi valdymo įmonė, pirmą kartą ketinanti valdyti kitoje valstybėje narėje įsteigtą kolektyvinio investavimo subjektą, priežiūros institucijai pateikia:
+1) valdyti kitoje valstybėje narėje įsteigtą kolektyvinio investavimo subjektą, jeigu valdymo įmonės licencija numato galimybę valdyti tokio tipo kolektyvinio investavimo subjektus;
 
-1) informaciją, kurioje valstybėje narėje ji ketina tiesiogiai ar per įsteigtą filialą valdyti šį kolektyvinio investavimo subjektą;
+2) teikti šio įstatymo 5 straipsnio 2 dalies 4 ir 5 punktuose nurodytas paslaugas kitoje valstybėje narėje, jeigu valdymo įmonės licencija numato galimybę teikti atitinkamas paslaugas.
+
+2. Lietuvos Respublikoje licenciją gavusi valdymo įmonė, pirmą kartą ketinanti valdyti kitoje valstybėje narėje įsteigtą kolektyvinio investavimo subjektą ir (arba) teikti šio įstatymo 5 straipsnio 2 dalies 4 ir 5 punktuose nurodytas paslaugas, priežiūros institucijai pateikia:
+
+1) informaciją, kurioje valstybėje narėje ji ketina tiesiogiai ar per įsteigtą filialą valdyti kolektyvinio investavimo subjektą ir (arba) teikti šio įstatymo 5 straipsnio 2 dalies 4 ir 5 punktuose nurodytas paslaugas;
 
 2) programą, kurioje turi būti nurodomos paslaugos, kurias ji ketina teikti, ir informaciją apie ketinamą valdyti kolektyvinio investavimo subjektą.
 
@@ -1013,7 +1019,11 @@ LIETUVOS RESPUBLIKOJE LICENCIJĄ GAVUSIŲ VALDYMO ĮMONIŲ TEISĖ VALDYTI KOLEKT
 
 39 straipsnis. Kitoje valstybėje narėje licenciją gavusios valdymo įmonės teisė teikti paslaugas Lietuvos Respublikoje
 
-1. Kitoje valstybėje narėje licenciją gavusi valdymo įmonė turi teisę tiesiogiai ar per filialą valdyti Lietuvos Respublikoje įsteigtą kolektyvinio investavimo subjektą, jeigu valdymo įmonės licencija numato galimybę valdyti tokio tipo kolektyvinio investavimo subjektus.
+1. Kitoje valstybėje narėje licenciją gavusi valdymo įmonė turi teisę tiesiogiai ar per filialą:
+
+1) valdyti Lietuvos Respublikoje įsteigtą kolektyvinio investavimo subjektą, jeigu valdymo įmonės licencija numato galimybę valdyti tokio tipo kolektyvinio investavimo subjektus;
+
+2) teikti šio įstatymo 5 straipsnio 2 dalies 4 ir 5 punktuose nurodytas paslaugas Lietuvos Respublikoje, jeigu valdymo įmonės licencija numato galimybę teikti atitinkamas paslaugas.
 
 2. Kitoje valstybėje narėje licenciją gavusiai valdymo įmonei ši teisė suteikiama tik tuo atveju, jeigu kitoje valstybėje narėje licenciją gavusios valdymo įmonės priežiūros institucija yra pateikusi priežiūros institucijai šio įstatymo 38 straipsnio 2 dalyje ir, jeigu aktualu, 3 dalyje nurodytą informaciją ir dokumentus, įrodančius, kad valdymo įmonė yra gavusi licenciją.
 
