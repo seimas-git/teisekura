@@ -152,7 +152,9 @@ Straipsnio dalies pakeitimai:
 
 8 straipsnis. Prisipažinusiųjų asmenų apsauga ir duomenų paskelbimo atvejai
 
-1. Užregistruotų, prisipažinusių ir įrašytų į įskaitą asmenų pateikta informacija bei duomenys apie juos yra įslaptinami ir saugomi įstatymų nustatyta tvarka.
+1. Užregistruotų, prisipažinusių ir įrašytų į įskaitą asmenų pateikta informacija ir duomenys apie juos yra įslaptinami 75 metams ir saugomi įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1911](../../pakeitimai/2015/XII-1911.md), 2015-06-30, paskelbta TAR 2015-07-03, i. k. 2015-10826
 
 2. Šio straipsnio 1 dalyje nurodyti asmenys praneša Valstybės saugumo departamentui, jei patiria šantažą ir verbavimą ar bandymą įtraukti į neteisėtą veiklą, Valstybės saugumo departamentas prisipažinusių asmenų prašymu imasi priemonių jiems apsaugoti bei nusikalstamai veikai atskleisti. Asmenų įrašymas į įskaitą ir jų pateikti duomenys išslaptinami, jeigu šie asmenys įsiteisėjusiu teismo nuosprendžiu yra apkaltinti padarę veikas, pripažintas nusikaltimais žmoniškumui, karo ar genocido nusikaltimais, bei kitais įstatymų nustatytais įslaptintos informacijos išslaptinimo atvejais.
 
@@ -235,3 +237,8 @@ Lietuvos Respublikos asmenų, slapta bendradarbiavusių su buvusios SSRS special
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2340](../../pakeitimai/2012/XI-2340.md), 2012-11-06, Žin., 2012, Nr. 132-6668 (2012-11-15), i. k. 1121010ISTA0XI-2340
 Lietuvos Respublikos asmenų, slapta bendradarbiavusių su buvusios SSRS specialiosiomis tarnybomis, registracijos, prisipažinimo, įskaitos ir prisipažinusiųjų apsaugos įstatymo 8 ir 9 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1911](../../pakeitimai/2015/XII-1911.md), 2015-06-30, paskelbta TAR 2015-07-03, i. k. 2015-10826
+Lietuvos Respublikos asmenų, slapta bendradarbiavusių su buvusios SSRS specialiosiomis tarnybomis, registracijos, prisipažinimo, įskaitos ir prisipažinusiųjų apsaugos įstatymo Nr. VIII-1436 8 straipsnio pakeitimo įstatymas
