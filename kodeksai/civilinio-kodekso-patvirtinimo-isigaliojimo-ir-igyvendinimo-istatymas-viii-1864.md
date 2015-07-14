@@ -1804,6 +1804,10 @@ Fizinio asmens pripažinimas neveiksniu ar ribotai veiksniu
 
 8) sudaryti savo turto nuomos ar panaudos sutartį;
 
+9) įsigyti, laikyti gyvūną.
+Papildyta straipsnio punktu:
+[Nr. XII-1831](../pakeitimai/2015/XII-1831.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10581
+
 3. Teismas gali nustatyti, kad rūpintojo sutikimas taip pat reikalingas sudaryti ir kitiems šio straipsnio 2 dalyje nenumatytiems sandoriams.
 
 4. Išnykus aplinkybėms, dėl kurių asmens veiksnumas buvo apribotas, teismas panaikina asmens veiksnumo apribojimą. Įsiteisėjus teismo sprendimui, asmeniui nustatyta rūpyba panaikinama.
@@ -19423,3 +19427,8 @@ Lietuvos Respublikos civilinio kodekso 5.50, 5.57 ir 5.63 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1880](../pakeitimai/2015/XII-1880.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11206
 Lietuvos Respublikos civilinio kodekso 3.298, 3.299 ir 3.302 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1831](../pakeitimai/2015/XII-1831.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10581
+Lietuvos Respublikos civilinio kodekso 2.11 straipsnio pakeitimo įstatymas
