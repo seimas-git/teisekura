@@ -4829,9 +4829,13 @@ Straipsnio pakeitimai:
 
 310 straipsnis. Žiaurus elgesys su gyvūnais
 
-Tas, kas žiauriai elgėsi su gyvūnu, jeigu dėl to gyvūnas žuvo arba buvo suluošintas, arba kankino gyvūną,
-
+1. Tas, kas žiauriai elgėsi su gyvūnu, jį kankino, jeigu dėl to gyvūnas žuvo arba buvo suluošintas,
 baudžiamas viešaisiais darbais arba bauda, arba areštu, arba laisvės atėmimu iki vienerių metų.
+
+2. Už šiame straipsnyje numatytą veiką atsako ir juridinis asmuo.
+
+Straipsnio pakeitimai:
+[Nr. XII-1830](../pakeitimai/2015/XII-1830.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10580
 
 XLV SKYRIUS
 NUSIKALTIMAI IR BAUDŽIAMIEJI NUSIŽENGIMAI MIRUSIOJO  ATMINIMUI
@@ -5437,3 +5441,8 @@ Lietuvos Respublikos baudžiamojo kodekso 7, 196, 197, 198-1, 198-2 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1888](../pakeitimai/2015/XII-1888.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11179
 Lietuvos Respublikos baudžiamojo kodekso 155 ir 290 straipsnių pripažinimo netekusiais galios įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1830](../pakeitimai/2015/XII-1830.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10580
+Lietuvos Respublikos baudžiamojo kodekso 310 straipsnio pakeitimo įstatymas
