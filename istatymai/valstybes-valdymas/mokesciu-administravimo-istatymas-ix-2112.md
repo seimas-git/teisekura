@@ -913,17 +913,17 @@ Papildyta straipsniu:
 
 Asmenys privalo įvykdyti mokesčių administratoriaus nurodymą pašalinti aplinkybes ir sąlygas, trukdančias mokesčių administratoriui tinkamai atlikti funkcijas, per mokesčių administratoriaus nurodytą protingą (optimalų atitinkamiems veiksmams atlikti) terminą, jei įstatymai nenustato ko kita. Tuo atveju, jei nurodyto nurodymo neįmanoma įvykdyti dėl objektyvių priežasčių, asmuo nedelsdamas privalo apie tai informuoti mokesčių administratorių. Apie priimtas priemones mokesčių administratorius turi būti informuojamas per 3 darbo dienas po nurodymų įvykdymo dienos.
 
-63 straipsnis. Nurodymo dėl mokestinės nepriemokos nurašymo iš asmens sąskaitos kredito įstaigoje vykdymas
+63 straipsnis. Nurodymo dėl mokestinės nepriemokos nurašymo iš asmens sąskaitos (sąskaitų) kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje vykdymas
 
-1. Kredito įstaiga mokesčių administratoriaus nurodymą nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos privalo įvykdyti visiškai. Minėtas mokesčių administratoriaus nurodymas turi būti priimamas bei vykdomas ir tuomet, kai mokesčių mokėtojo sąskaitoje nėra pinigų arba yra mažesnė pinigų suma negu nurašytina. Tokiu atveju nurašymas turi būti atliekamas tol, kol iš mokesčių mokėtojo sąskaitos bus nurašyta visa nurodyme nurodyta suma. Mokesčių administratorius sumažina savo nurodyme, kuris jau pateiktas kredito įstaigai, numatytą nurašytiną sumą, jei mokestinė nepriemoka iš dalies padengiama kitokiu būdu. Šiuo atveju mokesčių administratorius apie reikalavimo sumažinimą nedelsdamas informuoja kredito įstaigą, kuri pateiktą nurodymą vykdo pagal patikslintą sumą.
+1. Mokesčių administratoriaus nurodymas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) privalo būti įvykdytas visiškai. Šis mokesčių administratoriaus nurodymas turi būti priimamas bei vykdomas ir tuo atveju, kai mokesčių mokėtojo sąskaitoje nėra pinigų arba yra mažesnė pinigų suma negu nurašytina. Tokiu atveju nurašymas turi būti atliekamas tol, kol iš mokesčių mokėtojo sąskaitos (sąskaitų) bus nurašyta visa nurodyme nurodyta suma. Mokesčių administratorius sumažina savo nurodyme, kuris jau pateiktas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai, numatytą nurašytiną sumą, jei mokestinė nepriemoka iš dalies padengiama kitokiu būdu.
 
-2. Jeigu kredito įstaigai yra pateiktas mokesčių administratoriaus nurodymas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos ir atitinkamas antstolių patvarkymas ar kitos valstybės institucijos sprendimas dėl priverstinio išieškojimo, o mokesčių mokėtojo sąskaitoje nėra pakankamai lėšų visiems minėtiems sprendimams ar nurodymams patenkinti, kredito įstaiga privalo vykdyti mokesčių administratoriaus nurodymą atsižvelgdama į Civilinio proceso kodekso 754 straipsnyje nustatytą reikalavimų patenkinimo eilę bei minėtų dokumentų pateikimo datą. Šio straipsnio 1 dalyje numatytu atveju mokesčių administratoriui sumažinus nurašytiną sumą, nurodymo pateikimo data nesikeičia.
-
-3. Mokėjimo ir elektroninių pinigų įstaigoms mutatis mutandis taikomos šio straipsnio 1 ir 2 dalių nuostatos.
+2. Mokesčių administratoriaus nurodymas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai pateikiamas ir vykdomas vadovaujantis Civilinio proceso kodekse nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XI-558](../../pakeitimai/2009/XI-558.md), 2009-12-10, Žin., 2009, Nr. 153-6896 (2009-12-28)
 [Nr. XI-1875](../../pakeitimai/2011/XI-1875.md), 2011-12-22, Žin., 2011, Nr. 163-7766 (2011-12-31)
+Straipsnio pakeitimai:
+[Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
 
 64 straipsnis. Mokesčių mokėtojo identifikacinio numerio naudojimo užtikrinimas
 
@@ -1385,13 +1385,17 @@ Straipsnio pakeitimai:
 
 6. Mokesčių administratoriaus vykdomam turto areštui mutatis mutandis taikomos Civilinio proceso kodekso XLVIII skyriaus 675 straipsnio 1, 2, 4 ir 5 dalyse, 677, 678, 679, 680, 683, 684 straipsniuose, 686 straipsnio 1 ir 2 dalyse bei 688 straipsnyje nustatytos taisyklės. Šiuo atveju mokesčių administratoriaus pareigūnas turi visas teises ir pareigas dėl mokesčių mokėtojo ir trečiųjų asmenų, kaip ir šio kodekso nustatyta tvarka turtą areštuojantis antstolis.
 
-102 straipsnis. Nurodymas kredito, mokėjimo arba elektroninių pinigų įstaigai nutraukti pinigų išdavimą iš mokesčių mokėtojo sąskaitos (sąskaitų)
+102 straipsnis. Nurodymas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nutraukti pinigų išdavimą iš mokesčių mokėtojo sąskaitos (sąskaitų)
 
-Mokesčių administratorius turi teisę duoti nurodymus kredito įstaigoms, mokėjimo ir elektroninių pinigų įstaigoms nutraukti pinigų išdavimą ir pervedimą iš mokesčių mokėtojo sąskaitos (sąskaitų), jeigu mokesčių mokėtojas neleidžia patikrinti, ar teisingai apskaičiuoti ir sumokėti mokesčiai, arba jeigu dėl mokesčių mokėtojo yra priimtas sprendimas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos kredito, mokėjimo arba elektroninių pinigų įstaigoje.
+1. Mokesčių administratorius turi teisę duoti nurodymus nutraukti pinigų išdavimą ir pervedimą iš mokesčių mokėtojo sąskaitos (sąskaitų), jeigu mokesčių mokėtojas neleidžia patikrinti, ar teisingai apskaičiuoti ir sumokėti mokesčiai, arba jeigu dėl mokesčių mokėtojo yra priimtas sprendimas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje.
+
+2. Tuo atveju, kai duodamas šio straipsnio 1 dalyje arba šio Įstatymo 63 straipsnyje numatytą nurodymą mokesčių administratorius nurodo, kad asmuo gali vykdyti tam tikras operacijas sąskaitoje (sąskaitose), turi būti nurodyta konkreti lėšų suma, kuri per vieną kalendorinį mėnesį gali būti panaudota mokėjimams atlikti.
 
 Straipsnio pakeitimai:
 [Nr. XI-558](../../pakeitimai/2009/XI-558.md), 2009-12-10, Žin., 2009, Nr. 153-6896 (2009-12-28)
 [Nr. XI-1875](../../pakeitimai/2011/XI-1875.md), 2011-12-22, Žin., 2011, Nr. 163-7766 (2011-12-31)
+Straipsnio pakeitimai:
+[Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
 
 103 straipsnis. Hipoteka (įkeitimas)
 
@@ -1475,11 +1479,15 @@ Straipsnio pakeitimai:
 
 1. Mokestinė nepriemoka priverstinai gali būti išieškoma:
 
-1) duodant kredito, mokėjimo ar elektroninių pinigų įstaigai nurodymą nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos. Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
+1) duodant kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nurodymą nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų). Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
 
 2) pateikiant laiduotojui arba garantui reikalavimą įvykdyti mokesčių mokėtojo prievolę ir už mokesčių mokėtoją sumokėti mokestinę nepriemoką (jeigu mokestinės prievolės įvykdymas užtikrintas laidavimu arba garantija);
 
-3) duodant kredito, mokėjimo ar elektroninių pinigų įstaigai nurodymą nurašyti mokestinės nepriemokos sumas iš laiduotojo arba garanto sąskaitos, jeigu laiduotojas arba garantas nevykdo šio straipsnio 2 punkto reikalavimo. Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
+3) duodant kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nurodymą nurašyti mokestinės nepriemokos sumas iš laiduotojo arba garanto sąskaitos (sąskaitų), jeigu laiduotojas arba garantas nevykdo šio straipsnio 2 punkto reikalavimo. Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
 
 4) priimant sprendimą dėl priverstinio mokestinės nepriemokos išieškojimo iš mokesčių mokėtojo, laiduotojo arba garanto turto. Šį sprendimą vykdo antstoliai Civilinio proceso kodekso nustatyta tvarka;
 
