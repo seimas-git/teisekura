@@ -1985,7 +1985,9 @@ Straipsnio pakeitimai:
 
 5. Tais atvejais, kai yra laikinai apribojamos nuosavybės teisės į daiktą, priklausantį bendrosios nuosavybės teise, gali būti areštuota tik asmeniui, kuriam taikomos laikinosios apsaugos priemonės, priklausanti turto dalis. Kai turto dalis bendrojoje nuosavybėje nenustatyta, laikinai, kol bus nustatyta šio asmens turto dalis bendrojoje nuosavybėje, gali būti areštuotas visas turtas.
 
-6. Areštavus lėšas, esančias bankų ir kitų kredito įstaigų sąskaitose, leidžiama su jomis atlikti tik tas operacijas, kurios nurodytos teismo nutartyje.
+6. Areštavus lėšas, esančias kredito, mokėjimo ir (ar) elektroninių pinigų įstaigų sąskaitose, leidžiama su jomis atlikti tik tas operacijas, kurios nurodytos teismo nutartyje. Teismas, leisdamas atlikti tam tikras operacijas, nurodo antstoliui nustatyti konkrečią lėšų sumą, kuri per vieną kalendorinį mėnesį gali būti panaudota operacijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 7. Tais atvejais, kai areštuotos apyvartoje esančios prekės, žaliavos, pusgaminiai, pagaminta produkcija, turto valdytojas turi teisę keisti šio turto sudėtį ir formą tik tuo atveju, jei nemažės jų bendra vertė ir jei teismo nutartyje nėra nustatyta kitaip.
 
@@ -2039,7 +2041,9 @@ Straipsnio dalies pakeitimai:
 
 7) kai laikinosios apsaugos priemonės susijusios su turtu, – turto savininkas (bendraturčiai) (fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta; juridinio asmens pavadinimas, buveinės adresas, kodas);
 
-8) laikinųjų apsaugos priemonių taikymo mastas, vykdymo būdai, taip pat kalendorine data apibrėžtas laikinųjų apsaugos priemonių taikymo terminas (jeigu jis nustatomas);
+8) laikinųjų apsaugos priemonių taikymo mastas, vykdymo būdai, reikalavimų patenkinimo eilė, taip pat kalendorine data apibrėžtas laikinųjų apsaugos priemonių taikymo terminas (jeigu jis nustatomas);
+Straipsnio punkto pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 9) kiti su taikomomis laikinosiomis apsaugos priemonėmis susiję teisių apribojimai (jeigu jie taikomi);
 
@@ -2049,7 +2053,9 @@ Straipsnio dalies pakeitimai:
 
 12) nutarties apskundimo tvarka.
 
-6. Kai taikomos laikinosios apsaugos priemonės susijusios su turtu, išsamūs turto duomenys nutartyje gali būti nenurodomi, jeigu areštuojamas turto registre neregistruojamas kilnojamasis daiktas arba nutarties priėmimo dieną teismui nėra žinoma, kiek ir kokio turto turi atsakovas. Šiais atvejais asmuo, kurio prašymu taikomos laikinosios apsaugos priemonės, dėl atsakovo turto suradimo ir aprašymo turi kreiptis į antstolį. Jeigu į antstolį nesikreipiama ir nepatikslinami areštuoto turto duomenys, laikinosios apsaugos priemonės galioja keturiolika dienų nuo nutarties dėl laikinųjų apsaugos priemonių taikymo priėmimo dienos.
+6. Kai taikomos laikinosios apsaugos priemonės susijusios su turtu, išsamūs turto duomenys nutartyje gali būti nenurodomi, jeigu areštuojamas turto registre neregistruojamas kilnojamasis daiktas arba nutarties priėmimo dieną teismui nėra žinoma, kiek ir kokio turto turi atsakovas. Šiais atvejais asmuo, kurio prašymu taikomos laikinosios apsaugos priemonės, dėl atsakovo turto suradimo ir aprašymo turi per keturiolika dienų kreiptis į antstolį. Antstolis pirminį areštuoto turto duomenų patikslinimą atlieka per keturiolika dienų nuo nutarties priėmimo vykdyti. Po pirminio patikslinimo areštuoto turto duomenys keičiami ar papildomi Sprendimų vykdymo instrukcijoje nustatyta tvarka. Per keturiolika dienų nepateikus nutarties antstoliui vykdyti arba antstoliui per keturiolika dienų neatlikus pirminio areštuoto turto duomenų patikslinimo, laikinosios apsaugos priemonės nustoja galioti.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 7. Kitose proceso stadijose pateikti prašymai dėl laikinųjų apsaugos priemonių taikymo ir kiti su laikinosiomis apsaugos priemonėmis susiję prašymai nagrinėjami laikantis šiame skirsnyje nustatytų terminų ir tvarkos.
 
@@ -6561,7 +6567,9 @@ Pareiškime turi būti pateikti duomenys apie vaiką, nurodyti šio Kodekso 498 
 
 1) prašoma taikyti globos ar rūpybos forma ir jos pagrindimas;
 
-2) duomenys apie asmenį, kurį rekomenduojama skirti globėju ar rūpintoju (fizinio asmens – vardas, pavardė, asmens kodas, gimimo data ir vieta, gyvenamoji vieta, darbovietė, šeiminė ir materialinė padėtis, sveikatos būklė, giminystės ryšys ir santykiai su globos ar rūpybos reikalingu vaiku, moralinės ir kitokios savybės, jo galimybė būti globėju ar rūpintoju ir atlikti globėjo ar rūpintojo pareigas; juridinio asmens – kodas, banko rekvizitai, buveinė, finansinė būklė);
+2) duomenys apie asmenį, kurį rekomenduojama skirti globėju ar rūpintoju (fizinio asmens – vardas, pavardė, asmens kodas, gimimo data ir vieta, gyvenamoji vieta, darbovietė, šeiminė ir materialinė padėtis, sveikatos būklė, giminystės ryšys ir santykiai su globos ar rūpybos reikalingu vaiku, moralinės ir kitokios savybės, jo galimybė būti globėju ar rūpintoju ir atlikti globėjo ar rūpintojo pareigas; juridinio asmens – kodas, kredito, mokėjimo ir (ar) elektroninių pinigų įstaigų rekvizitai, buveinė, finansinė būklė);
+Straipsnio punkto pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 3) kiti asmenys, pareiškę sutikimą tapti šio vaiko globėjais ar rūpintojais;
 
@@ -8199,7 +8207,9 @@ Straipsnio pakeitimai:
 
 6) vykdomojo rašto išdavimo laikas;
 
-7) pilnas išieškotojo ir skolininko pavadinimas ir jų adresai, asmens kodas, juridinio asmens kodas, bankų rekvizitai (jeigu žinomi). Vykdomajame rašte dėl išlaikymo periodinėmis išmokomis išieškojimo, be to, nurodomos vaikų gimimo datos.
+7) pilnas išieškotojo ir skolininko pavadinimas ir jų adresai, asmens kodas, juridinio asmens kodas, kredito, mokėjimo ir (ar) elektroninių pinigų įstaigų rekvizitai (jeigu žinomi). Vykdomajame rašte dėl išlaikymo periodinėmis išmokomis išieškojimo, be to, nurodomos vaikų gimimo datos.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 2. Prireikus vykdomajame rašte nurodoma, jog pagal teismo nutartį antstoliui leidžiama įeiti į skolininko būstą be jo sutikimo.
 
@@ -8641,24 +8651,32 @@ Rastas pas skolininką pinigų sumas, reikalingas išieškomai sumai ir vykdymo 
 
 2. Šio straipsnio 1 dalyje nurodyti asmenys antstolio reikalavimu privalo per jo nustatytą terminą pranešti, ar pas juos yra skolininko pinigų bei kitokio turto, taip pat ar jie privalo išmokėti skolininkui pinigų sumas arba duoti kitokį turtą; jeigu privalo, tai kokiu pagrindu ir per kokį terminą.
 
-3. Nustatęs, kad pas kitus asmenis yra skolininko turto, antstolis jį aprašo ar surašo to turto arešto aktą.
+3. Nustatęs, kad pas kitus asmenis yra skolininko turto arba kad kiti asmenys privalo išmokėti skolininkui priklausančias sumas ar duoti kitą turtą, antstolis jį aprašo ar surašo to turto arešto aktą. Tuo atveju, kai yra areštuojamos kredito, mokėjimo ir (ar) elektroninių pinigų įstaigų sąskaitose esančios lėšos ir leidžiama su jomis atlikti tam tikras operacijas, antstolis nurodo konkrečią lėšų sumą, kuri per vieną kalendorinį mėnesį gali būti panaudota operacijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
-689 straipsnis. Disponavimo piniginėmis lėšomis apribojimas bankuose ir išieškojimas iš piniginių lėšų, esančių bankuose
+689 straipsnis. Disponavimo piniginėmis lėšomis, esančiomis kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje atidarytoje skolininko sąskaitoje (sąskaitose), apribojimas ir išieškojimas iš tokioje sąskaitoje (sąskaitose) laikomų piniginių lėšų
 
-1. Išieškojimą iš piniginių lėšų, esančių bankuose, arba disponavimo piniginėmis lėšomis apribojimą bankuose antstolis ir kitos institucijos ar pareigūnai, turintys teisę areštuoti ar duoti nurodymus nurašyti skolininko lėšas arba nutraukti lėšų išmokėjimą iš asmens sąskaitos, vykdo elektroninių ryšių priemonėmis per Piniginių lėšų apribojimų informacinę sistemą (šios sistemos nuostatus tvirtina Vyriausybė ar jos įgaliota institucija).
+1. Išieškojimą iš piniginių lėšų, esančių kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje atidarytoje skolininko sąskaitoje (sąskaitose), arba disponavimo tokioje sąskaitoje (sąskaitose) laikomomis piniginėmis lėšomis apribojimą antstolis ir kitos institucijos ar pareigūnai, turintys teisę areštuoti ar duoti nurodymus priverstinai nurašyti skolininko pinigines lėšas arba nutraukti piniginių lėšų išmokėjimą iš skolininko sąskaitos (sąskaitų), vykdo elektroninių ryšių priemonėmis per Piniginių lėšų apribojimų informacinę sistemą šio Kodekso, Vyriausybės, Sprendimų vykdymo instrukcijoje ir kituose teisės aktuose nustatyta tvarka.
 
-2. Nukreipdamas išieškojimą į pinigines lėšas arba apribodamas disponavimą piniginėmis lėšomis, antstolis priima nustatytos formos patvarkymą. Šio patvarkymo kopija siunčiama skolininkui. Antstolis elektroninių ryšių priemonėmis per Piniginių lėšų apribojimų informacinę sistemą pateikia nurodymą apriboti disponavimą piniginėmis lėšomis arba priverstinai nurašyti pinigines lėšas įsiskolinimui ir vykdymo išlaidoms padengti. Nurodyme turi būti informacija apie piniginių lėšų arešto pagrindą, areštuotų piniginių lėšų sumą ir reikalavimų patenkinimo eilę. Piniginių lėšų apribojimų informacinė sistema apie elektroninių ryšių priemonėmis gautą antstolio nurodymą siunčia pranešimą bankams.
+2. Antstolis, vykdydamas išieškojimą, elektroninių ryšių priemonėmis per Piniginių lėšų apribojimų informacinę sistemą pateikia kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nurodymą apriboti disponavimą skolininko piniginėmis lėšomis arba priverstinai nurašyti skolininko pinigines lėšas skolai ir vykdymo išlaidoms padengti. Šiame nurodyme turi būti nurodytas disponavimo piniginėmis lėšomis ribojimo ar priverstinio lėšų nurašymo pagrindas, piniginių lėšų, kuriomis disponavimas yra ribojamas ar kurios priverstinai nurašomos, suma ir reikalavimų patenkinimo eilė. Jei ši suma nenurodyta, apribojamas disponavimas visomis skolininko sąskaitoje (sąskaitose) esančiomis piniginėmis lėšomis.
 
-3. Bankai, gavę iš Piniginių lėšų apribojimų informacinės sistemos antstolio nurodymą, tą pačią dieną privalo jį įvykdyti ir visą reikalaujamą informaciją apie disponavimo piniginėmis lėšomis apribojimą arba pinigines lėšas bankuose elektroninių ryšių priemonėmis pateikti Piniginių lėšų apribojimų informacinei sistemai.
+3. Kitų institucijų ar pareigūnų, turinčių teisę areštuoti ar duoti nurodymus priverstinai nurašyti skolininko pinigines lėšas arba nutraukti lėšų išmokėjimą iš skolininko sąskaitos (sąskaitų), pateikiamuose nurodymuose turi būti nurodytas disponavimo piniginėmis lėšomis ribojimo arba priverstinio lėšų nurašymo pagrindas ir piniginių lėšų, kuriomis disponavimas yra ribojamas ar kurios priverstinai nurašomos, suma. Jei ši suma nenurodyta, apribojamas disponavimas visomis skolininko sąskaitoje (sąskaitose) esančiomis piniginėmis lėšomis. Institucija ar pareigūnas, turintys teisę areštuoti ar duoti nurodymus priverstinai nurašyti skolininko pinigines lėšas arba nutraukti lėšų išmokėjimą iš skolininko sąskaitos (sąskaitų), privalo pranešti skolininkui apie dėl jo piniginių lėšų priimtą sprendimą.
 
-4. Piniginių lėšų apribojimų informacinė sistema gautus iš bankų duomenis apie disponavimo piniginėmis lėšomis apribojimą arba pinigines lėšas bankuose elektroninių ryšių priemonėmis perduoda antstoliui.
+4. Kredito, mokėjimo ir (ar) elektroninių pinigų įstaigos, elektroninių ryšių priemonėmis per Piniginių lėšų apribojimų informacinę sistemą gavusios šio straipsnio 2 ir 3 dalyse numatytus antstolio, kitų institucijų ar pareigūno nurodymus, Piniginių lėšų apribojimų informacinės sistemos valdytojo nustatyta tvarka per Piniginių lėšų apribojimų informacinę sistemą pateikia šiems nurodymams įvykdyti reikalingus duomenis, nurodytus Piniginių lėšų apribojimų informacinės sistemos nuostatuose.
 
-5. Vykdant išieškojimą iš piniginių lėšų, Piniginių lėšų apribojimų informacinė sistema paskirsto pinigines lėšas pagal reikalavimų patenkinimo eilę ir reikalaujamas sumas ir elektroninių ryšių priemonėmis išsiunčia nurodymus vykdyti į bankus. Jeigu skolininko banko sąskaitoje visiems pareikštiems reikalavimams patenkinti lėšų nepakanka, pagal vykdomuosius dokumentus lėšas Piniginių lėšų apribojimų informacinė sistema paskirsto pagal šio Kodekso 753 ir 754 straipsniuose nustatytas taisykles. Bankai, iš Piniginių lėšų apribojimų informacinės sistemos gavę nurodymus dėl piniginių lėšų nurašymo, privalo nurodytas sumas tą pačią dieną pervesti atitinkamai į antstolio depozitinę sąskaitą ir (ar) institucijos sąskaitą.
+5. Piniginių lėšų apribojimų informacinėje sistemoje gavus duomenis iš Turto arešto aktų registro apie skolininko piniginių lėšų areštą (areštus) Lietuvos Respublikos baudžiamojo proceso kodekso nustatyta tvarka, pateikti nurodymai priverstinai nurašyti skolininko pinigines lėšas sustabdomi ir nevykdomi tiek, kokio dydžio piniginių lėšų suma yra areštuota. Piniginių lėšų apribojimų informacinėje sistemoje iš Turto arešto aktų registro gavus antstolio nurodymą areštuoti skolininko pinigines lėšas, pateikti nurodymai priverstinai nurašyti skolininko pinigines lėšas vykdomi Sprendimų vykdymo instrukcijoje nustatyta tvarka laikantis šio Kodekso 626 straipsnio 3 dalyje ir 754 straipsnyje nustatytų reikalavimų. Piniginių lėšų apribojimų informacinėje sistemoje gavus duomenis iš Turto arešto aktų registro apie areštą (areštus) pagal teismo nutartį (nutartis) dėl laikinųjų apsaugos priemonių taikymo skolininko lėšoms su nurodytu reikalavimų patenkinimo eiliškumu arba duomenis apie tai, kad nurodymą pateikia antstolis, institucija ar pareigūnas, turintys teisę areštuoti skolininko pinigines lėšas arba nutraukti lėšų išmokėjimą iš skolininko sąskaitos (sąskaitų), vykdomi pateikti tos pačios ir (ar) pirmesnės eilės nurodymai šio Kodekso 626 straipsnio 3 dalyje ir 754 straipsnyje nustatyta tvarka.
 
-6. Antstolis, nustatęs, kad išieškota pinigų suma yra didesnė, negu reikia išieškotinai sumai ir vykdymo išlaidoms padengti, nedelsdamas privalo pinigines lėšas, viršijančias reikalavimus, grąžinti skolininkui.
+6. Piniginių lėšų apribojimų informacinėje sistemoje gavus visus šio straipsnio 2, 3 ir 4 dalyse numatytiems nurodymams vykdyti reikalingus duomenis, piniginės lėšos Vyriausybės, Sprendimų vykdymo instrukcijoje ir šio Kodekso 754 straipsnyje nustatyta tvarka paskirstomos pagal reikalavimų patenkinimo eilę ir reikalaujamos sumos elektroninių ryšių priemonėmis išsiunčiamos į kredito, mokėjimo ir (ar) elektroninių pinigų įstaigas nurodymams vykdyti. Kredito, mokėjimo ir (ar) elektroninių pinigų įstaigos, gavusios nurodymus dėl piniginių lėšų nurašymo, privalo nurodytas sumas ne vėliau kaip kitą darbo dieną pervesti į šio straipsnio 2 ir 3 dalyse nustatyta tvarka pateiktuose nurodymuose nurodytą antstolio depozitinę ir (ar) institucijos, turinčios teisę duoti nurodymus nurašyti skolininko pinigines lėšas iš skolininko sąskaitos (sąskaitų), sąskaitą.
+
+7. Nurodymą priverstinai nurašyti skolininko pinigines lėšas pateikęs antstolis, pareigūnas ar institucija, nustatę, kad gauta pinigų suma yra didesnė, negu reikia reikalavimams patenkinti, arba kad gautos piniginės lėšos, į kurias negali būti nukreiptas išieškojimas, ne vėliau kaip per penkias darbo dienas nuo šių aplinkybių paaiškėjimo privalo pinigines lėšas, viršijančias reikalavimus, grąžinti skolininkui.
+
+8. Piniginių lėšų apribojimų informacinės sistemos palaikymo išlaidos apmokamos iš skolininkų piniginių lėšų. Tam skolininkai šios sistemos tvarkytojui moka nustatyto dydžio Piniginių lėšų apribojimų informacinės sistemos palaikymo mokestį, kurį be atskiro skolininko nurodymo pagal sistemos tvarkytojo pateiktą nurodymą nurašo kredito, mokėjimo ir (ar) elektroninių pinigų įstaiga. Mokesčio dydį ir nurašymo, grąžinimo tvarką nustato Piniginių lėšų apribojimų informacinės sistemos valdytojas. Antstolis, kita institucija ar pareigūnas, turintys teisę areštuoti ar duoti nurodymus priverstinai nurašyti skolininko pinigines lėšas arba nutraukti lėšų išmokėjimą iš skolininko sąskaitos (sąskaitų), neatlygina Piniginių lėšų apribojimų informacinės sistemos palaikymo išlaidų, išskyrus atvejus, kai lėšos buvo nurašytos dėl šių subjektų neteisėtų veiksmų.
+
+9. Piniginių lėšų apribojimų informacinės sistemos tvarkytojas gauna iš Valstybinės mokesčių inspekcijos prie Finansų ministerijos informaciją apie Lietuvos ir užsienio juridinių asmenų (jų filialų ir atstovybių) bei fizinių asmenų atidarytas ir uždarytas sąskaitas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigose.
 
 Straipsnio pakeitimai:
-[Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 690 straipsnis. Turto priklausymo skolininkui nustatymas
 
@@ -8842,7 +8860,9 @@ Straipsnio pakeitimai:
 
 1) patvirtinti, kad susipažino su Sprendimų vykdymo instrukcijoje nustatytos formos dokumentu, kuriame nurodyta varžytynių vykdymo tvarka, antstolių veiksmų apskundimo tvarka ir turto pardavimo iš varžytynių galimos pasekmės, numatytos šio Kodekso 602, 703, 704, 711, 715, 716, 717, 719 ir 724 straipsniuose, ir patvirtinti, kad nėra šio Kodekso 709 straipsnio 2 dalyje ir kituose teisės aktuose numatytų kliūčių jiems dalyvauti varžytynėse;
 
-2) nurodyti savo duomenis – vardą, pavardę, asmens kodą (juridinio asmens pavadinimą, kodą), gyvenamąją vietą (buveinę), elektroninio pašto adresą, telefono ir fakso numerius, kitus elektroninių ryšių priemonių adresus ir banko sąskaitą, į kurią turėtų būti grąžintas varžytynių dalyvio mokestis, jeigu varžytynių dalyvis varžytynių nelaimės;
+2) nurodyti savo duomenis – vardą, pavardę, asmens kodą (juridinio asmens pavadinimą, kodą), gyvenamąją vietą (buveinę), elektroninio pašto adresą, telefono ir fakso numerius, kitus elektroninių ryšių priemonių adresus ir kredito, mokėjimo ir (ar) elektroninių pinigų įstaigose esančias sąskaitas, į kurias turėtų būti grąžintas varžytynių dalyvio mokestis, jeigu varžytynių dalyvis varžytynių nelaimės;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 3) jeigu asmuo dalyvauja varžytynėse per atstovą, nurodyti atstovo vardą, pavardę, asmens kodą (juridinio asmens pavadinimą, kodą), elektroninio pašto adresą, telefono ir fakso numerius, kitus elektroninių ryšių priemonių adresus ir atstovaujamojo vardą, pavardę, asmens kodą (juridinio asmens pavadinimą, kodą), taip pat atstovavimo pagrindą;
 
@@ -8907,7 +8927,9 @@ Straipsnio dalies pakeitimai:
 
 13. Varžytynių laimėtoju pripažįstamas tas varžytynių dalyvis, kuris pasiūlė didžiausią kainą. Varžytynes laimėjusio varžytynių dalyvio pasiūlyta kaina kartu yra ir turto pardavimo kaina.
 
-14. Pasibaigus varžytynėms, specialiame interneto tinklalapyje paskelbiama, už kokią kainą turtas parduotas. Varžytynes organizavusiam antstoliui ne vėliau kaip kitą darbo dieną elektroninių ryšių priemonėmis išsiunčiamas pranešimas, kuriame nurodomi šio Kodekso 710 straipsnio 1 dalies 2 ir 3 punktuose nustatyti varžytynes laimėjusio varžytynių dalyvio duomenys, ir į antstolio depozitinę sąskaitą pervedamas varžytynes laimėjusio varžytynių dalyvio sumokėtas varžytynių dalyvio mokestis. Varžytynes laimėjusiam varžytynių dalyviui šioje dalyje nustatyta tvarka išsiunčiamas Sprendimų vykdymo instrukcijoje nustatytos formos pranešimas apie laimėtas varžytynes. Varžytynių nelaimėjusiems varžytynių dalyviams jų sumokėtas varžytynių dalyvio mokestis, atskaičius mokesčius už banko paslaugas, ne vėliau kaip kitą darbo dieną grąžinamas į šio Kodekso 710 straipsnio 1 dalies 2 punkte nurodytas banko sąskaitas.
+14. Pasibaigus varžytynėms, specialiame interneto tinklalapyje paskelbiama, už kokią kainą turtas parduotas. Varžytynes organizavusiam antstoliui ne vėliau kaip kitą darbo dieną elektroninių ryšių priemonėmis išsiunčiamas pranešimas, kuriame nurodomi šio Kodekso 710 straipsnio 1 dalies 2 ir 3 punktuose nustatyti varžytynes laimėjusio varžytynių dalyvio duomenys, ir į antstolio depozitinę sąskaitą pervedamas varžytynes laimėjusio varžytynių dalyvio sumokėtas varžytynių dalyvio mokestis. Varžytynes laimėjusiam varžytynių dalyviui šioje dalyje nustatyta tvarka išsiunčiamas Sprendimų vykdymo instrukcijoje nustatytos formos pranešimas apie laimėtas varžytynes. Varžytynių nelaimėjusiems varžytynių dalyviams jų sumokėtas varžytynių dalyvio mokestis, atskaičius mokesčius už kredito, mokėjimo ir (ar) elektroninių pinigų įstaigų paslaugas, ne vėliau kaip kitą darbo dieną grąžinamas į šio Kodekso 710 straipsnio 1 dalies 2 punkte nurodytas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigose esančias sąskaitas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -10292,3 +10314,8 @@ Lietuvos Respublikos civilinio proceso kodekso 737 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
+Lietuvos Respublikos civilinio proceso kodekso 145, 147, 499, 648, 688, 689, 710 ir 713 straipsnių pakeitimo įstatymas
