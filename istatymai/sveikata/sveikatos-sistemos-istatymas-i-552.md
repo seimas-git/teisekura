@@ -717,6 +717,31 @@ YPATYBĖS
 
 2. LNSS vykdomųjų subjektų finansavimo iš privalomojo sveikatos draudimo fondo biudžeto lėšų tvarką nustato Sveikatos draudimo įstatymas.
 
+381 straipsnis. Valstybinis visuomenės sveikatos stiprinimo fondas
+
+1. Valstybinis visuomenės sveikatos stiprinimo fondas sudaromas siekiant kaupti lėšas ir naudoti jas visuomenės sveikatos išsaugojimo ir stiprinimo veikloms, įskaitant prevencinius projektus, socialinę reklamą, mokslinius tyrimus, remti. Valstybinis visuomenės sveikatos stiprinimo fondas administruojamas pagal šį ir kitus įstatymus, Vyriausybės nutarimus, kitus teisės aktus ir  Valstybinio visuomenės sveikatos stiprinimo fondo nuostatus, kuriuos tvirtina Vyriausybė.
+
+2. Valstybinis visuomenės sveikatos stiprinimo fondas nėra juridinis asmuo.
+
+3. Valstybinį visuomenės sveikatos stiprinimo fondą administruoja Sveikatos apsaugos ministerija, vadovaudamasi Valstybinio visuomenės sveikatos stiprinimo fondo nuostatais. Valstybinio visuomenės sveikatos stiprinimo fondo lėšos laikomos atskiroje Sveikatos apsaugos ministerijos sąskaitoje ir įtraukiamos į apskaitą pagal atskirą programą. Valstybinio visuomenės sveikatos stiprinimo fondo administravimo išlaidos negali viršyti 1 procento metinio Valstybinio visuomenės sveikatos stiprinimo fondo biudžeto.
+
+4. Valstybinio visuomenės sveikatos stiprinimo fondo lėšas sudaro:
+
+1) Vyriausybės nustatytas procentas akcizo pajamų, gautų už parduotus alkoholinius gėrimus;
+
+2) kitos teisėtai įgytos lėšos.
+
+5. Planuojant kiekvienų metų valstybės biudžeto asignavimus, Valstybiniam visuomenės sveikatos stiprinimo fondui numatomas Vyriausybės nustatytas procentas praėjusių metų faktinių įplaukų iš akcizo pajamų, gautų už parduotus alkoholinius gėrimus.
+
+6. Sprendimus dėl Valstybinio visuomenės sveikatos stiprinimo fondo lėšų skyrimo Valstybinio visuomenės sveikatos stiprinimo fondo nuostatuose nustatyta tvarka priima Valstybinio visuomenės sveikatos stiprinimo fondo taryba (toliau – Taryba), kurios sudėtį sveikatos apsaugos ministro teikimu 5 metams tvirtina Vyriausybė. Tarybos sudėties reikalavimai ir Tarybos kompetencija nustatomi Valstybinio visuomenės sveikatos stiprinimo fondo nuostatuose.
+
+7. Valstybinio visuomenės sveikatos stiprinimo fondo lėšos negali būti perduodamos į valstybės biudžetą arba naudojamos kitoms valstybės reikmėms finansuoti. Per metus nepanaudotos Valstybinio visuomenės sveikatos stiprinimo fondo lėšos lieka fondo sąskaitoje ir naudojamos kitais metais numatytoms visuomenės sveikatos išsaugojimo ir stiprinimo veikloms finansuoti.
+
+8. Valstybinis visuomenės sveikatos stiprinimo fondas likviduojamas įstatymų nustatyta tvarka. Valstybinį visuomenės sveikatos stiprinimo fondą likvidavus, jo lėšos pervedamos į valstybės biudžetą.
+
+Papildyta straipsniu:
+[Nr. XII-1629](../../pakeitimai/2015/XII-1629.md), 2015-04-21, paskelbta TAR 2015-04-30, i. k. 2015-06582
+
 39 straipsnis. Neteko galios nuo 2002-10-23.
 Straipsnio pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
@@ -1463,9 +1488,13 @@ Valstybinė ir teritorinės ligonių kasos pagal kompetenciją užtikrina nustat
 
 1. Sveikatos priežiūros tarnybą prie Vidaus reikalų ministerijos steigia ir jos nuostatus tvirtina Vyriausybė ar jos įgaliota Vidaus reikalų ministerija. Ši tarnyba yra juridinis asmuo. Jos veikla finansuojama iš valstybės biudžeto.
 
-2. Lietuvos kariuomenės padalinius, vykdančius sveikatinimo veiklą, steigia ir jų nuostatus tvirtina Krašto apsaugos ministerija, suderinusi su Sveikatos apsaugos ministerija. Jų veikla finansuojama iš Krašto apsaugos ministerijai skirtų valstybės biudžeto lėšų.
+2. Lietuvos kariuomenės padalinius, vykdančius sveikatinimo veiklą, steigia ir jų nuostatus tvirtina krašto apsaugos ministras, suderinęs su sveikatos apsaugos ministru. Jų veikla finansuojama iš Krašto apsaugos ministerijai skirtų valstybės biudžeto lėšų, išskyrus privalomuoju sveikatos draudimu apdraustiems asmenims teikiamas pirminės asmens sveikatos priežiūros paslaugas, kurios finansuojamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1644](../../pakeitimai/2015/XII-1629.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06586
 
-3. Laisvės atėmimo vietų sveikatos priežiūros įstaigas steigia Vyriausybė, o jų nuostatus tvirtina Teisingumo ministerija, suderinusi su Sveikatos apsaugos ministerija.
+3. Laisvės atėmimo vietų sveikatos priežiūros įstaigas steigia Vyriausybė, o jų nuostatus tvirtina teisingumo ministras, suderinęs su sveikatos apsaugos ministru.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1644](../../pakeitimai/2015/XII-1629.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06586
 
 4. Kalėjimų departamento prie Lietuvos Respublikos teisingumo ministerijos Sveikatos priežiūros skyrių steigia ir jo nuostatus tvirtina Kalėjimų departamento direktorius, suderinęs su Sveikatos apsaugos ministerija.
 
@@ -1493,27 +1522,35 @@ Straipsnio pakeitimai:
 
 80 straipsnis. Lietuvos bioetikos komitetas
 
-1. Lietuvos bioetikos komitetą steigia, jo sudėtį ir veiklos nuostatus tvirtina Sveikatos apsaugos ministerija. Lietuvos bioetikos komitetas yra juridinis asmuo. Jo veikla finansuojama iš valstybės biudžeto.
+1. Lietuvos bioetikos komitetas yra biudžetinė įstaiga, išlaikoma iš valstybės biudžeto ir kitų valstybės pinigų fondų. Lietuvos bioetikos komiteto savininko teises ir pareigas įgyvendina Sveikatos apsaugos ministerija.
 
-2. Lietuvos bioetikos komitetas :
+2. Lietuvos bioetikos komitetas:
 
-1) analizuoja bioetikos problemas ir konsultuoja valstybės bei vietos savivaldos institucijas, įstaigas, organizacijas šiais klausimais, teikia išvadas bei pasiūlymus dėl bioetikos klausimus reglamentuojančių įstatymų ir kitų teisės aktų projektų;
+1) analizuoja bioetikos problemas ir konsultuoja valstybės ir savivaldybių institucijas, įstaigas, organizacijas bioetikos klausimais, teikia išvadas ir pasiūlymus dėl šiuos klausimus reglamentuojančių įstatymų ir kitų teisės aktų projektų;
 
-2) išduoda leidimus biomedicininiams tyrimams, išskyrus leidimus klinikiniams vaistinio preparato tyrimams, ir atlieka etinę biomedicininių tyrimų, kuriems išdavė leidimus, priežiūrą;
+2) išduoda leidimus atlikti biomedicininius tyrimus, išskyrus leidimus atlikti klinikinius vaistinio preparato tyrimus, kai biomedicininius tyrimus planuojama atlikti tyrimo centruose, esančiuose daugiau kaip vieno regioninio biomedicininių tyrimų etikos komiteto veiklai priskirtoje teritorijoje, ir atlieka šių biomedicininių tyrimų etinę priežiūrą;
 
-3) kasmet atsiskaito Sveikatos apsaugos ministerijai už savo veiklą ir teikia pasiūlymus dėl bioetikos problemų sprendimo;
+3) išduoda pritarimo atlikti klinikinius vaistinio preparato tyrimus liudijimus ir atlieka šių tyrimų etinę priežiūrą;
 
-4) kontroliuoja, ar asmens ir visuomenės sveikatos priežiūra atitinka medicinos etikos reikalavimus, ir prižiūri, kaip juridiniai asmenys laikosi bioetikos reikalavimų;
+4) išduoda leidimus teikti biobankuose tvarkomus žmogaus biologinius ėminius ir (ar) sveikatos informaciją Biomedicininių tyrimų etikos įstatyme nurodytais atvejais;
 
-5) teikia metodinę paramą ir konsultuoja sveikatos priežiūros įstaigų medicinos etikos komisijas ir kitas bioetikos institucijas jų veiklos klausimais;
+5) prižiūri regioninių biomedicininių tyrimų etikos komitetų veiklą;
 
-6) pagal savo kompetenciją atstovauja Lietuvai tarptautinėse organizacijose;
+6) kiekvienais metais atsiskaito Sveikatos apsaugos ministerijai už savo veiklą ir teikia pasiūlymus dėl bioetikos problemų sprendimo;
 
-7) atlieka kitas jo nuostatuose nustatytas funkcijas.
+7) prižiūri, kaip sveikatos priežiūros specialistai ir įstaigos, teikiančios asmens ir visuomenės sveikatos priežiūros paslaugas, laikosi bioetikos reikalavimų;
+
+8) teikia metodinę paramą ir konsultuoja sveikatos priežiūros įstaigų medicinos etikos komisijas ir kitas institucijas bioetikos klausimais;
+
+9) pagal savo kompetenciją atstovauja Lietuvai tarptautinėse organizacijose;
+
+10) atlieka kitas Lietuvos bioetikos komiteto nuostatuose nustatytas funkcijas.
 
 Straipsnio pakeitimai:
 Nr. VIII-1672, 00.05.11, Žin., 2000, Nr.44-1245 (00.05.31)
 [Nr. IX-2165](../../pakeitimai/2004/IX-2165.md), 2004-04-22, Žin., 2004, Nr. 68-2372 (2004-04-29)
+Straipsnio pakeitimai:
+[Nr. XII-1939](../../pakeitimai/2015/XII-1629.md), 2015-09-17, paskelbta TAR 2015-09-25, i. k. 2015-14256
 
 81 straipsnis. Asmens sveikatos priežiūros įstaigų medicinos etikos komisijos
 
@@ -1885,3 +1922,18 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 71 ir 73 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1957](../../pakeitimai/2015/XII-1957.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16898
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 6, 46, 61, 64 ir 67 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1629](../../pakeitimai/2015/XII-1629.md), 2015-04-21, paskelbta TAR 2015-04-30, i. k. 2015-06582
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 papildymo 38-1 straipsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1644](../../pakeitimai/2015/XII-1629.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06586
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 77 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1939](../../pakeitimai/2015/XII-1629.md), 2015-09-17, paskelbta TAR 2015-09-25, i. k. 2015-14256
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 80 straipsnio pakeitimo įstatymas
