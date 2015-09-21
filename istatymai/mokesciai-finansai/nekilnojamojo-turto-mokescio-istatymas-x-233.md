@@ -199,8 +199,11 @@ Straipsnio dalies pakeitimai:
 5. Savivaldybių tarybos turi teisę savo biudžeto sąskaita sumažinti mokestį arba visai nuo jo atleisti.
 
 6. Šio straipsnio 1 dalies 6 punkte nustatyta neapmokestinamoji vertė taikoma visam šiame punkte nurodytos paskirties nekilnojamajam turtui, kuris nuosavybės teise priklauso šeimos nariams arba yra jų įsigyjamas. Taikant šią nuostatą, šeimos nariais laikomi sutuoktiniai, asmenys, vieni auginantys vaikus (įvaikius), ir su jais gyvenantys jų vaikai (įvaikiai) iki 18 metų.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio 6 dalies (2011 m. gruodžio 21 d. redakcija; Žin., 2011, Nr. 163-7742) nuostata „Šio straipsnio 1 dalies 6 punkte nustatyta neapmokestinamoji vertė taikoma visam šiame punkte nurodytos paskirties nekilnojamajam turtui, kuris nuosavybės teise priklauso šeimos nariams arba yra jų įsigyjamas“ prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsnio 1 daliai, 38 straipsnio 1, 2 dalims.
 Papildyta straipsnio dalimi:
 [Nr. XI-1828](../../pakeitimai/2011/XI-1828.md), 2011-12-21, Žin., 2011, Nr. 163-7742 (2011-12-31), i. k. 1111010ISTA0XI-1828
+Straipsnio dalies pakeitimai:
+[Nr. KT24-N14/2015](../../pakeitimai/2015/KT24-N14_2015.md), 2015-09-22, paskelbta TAR 2015-09-22, i. k. 2015-14100
 
 II SKYRIUS
 NEKILNOJAMOJO TURTO MOKESTINĖ VERTĖ
@@ -435,3 +438,8 @@ Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo Nr. X-233 6 ir 7 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1518](../../pakeitimai/2014/XII-1390.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21156
 Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo Nr. X-233 12 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT24-N14/2015](../../pakeitimai/2015/KT24-N14_2015.md), 2015-09-22, paskelbta TAR 2015-09-22, i. k. 2015-14100
+Dėl Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo 7 straipsnio (2011 m. gruodžio 21 d. redakcija) nuostatų atitikties Lietuvos Respublikos Konstitucijai
