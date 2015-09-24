@@ -2286,6 +2286,9 @@ Straipsnio pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
+TAR pastaba. Vadovaudamasis Lietuvos Respublikos Konstitucijos 106 straipsnio 4 dalimi, Lietuvos Respublikos Konstitucinio Teismo įstatymo 26 straipsnio 2 dalimi, pranešama, kad nuo šio pranešimo oficialaus paskelbimo Teisės aktų registre dienos (2015-09-25) iki bus paskelbtas Konstitucinio Teismo nutarimas šioje byloje sustabdomas Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. kovo 14 d. redakcija (Žin., 2002, Nr. 37-1341) su 2010 m. rugsėjo 21 d. pakeitimu (Žin., 2010, Nr. 113-5742)) tiek, kiek jame, pasak pareiškėjo, nenustatytas draudimas ar nenumatyti kokie nors papildomi kriterijai, neleidžiantys neribotam laikui nuo pareigų nušalinti tiesiogiai išrinktą valstybės politiką, galiojimas.
+Straipsnio pakeitimai:
+Nr. 2B-43P, 2015-09-25, paskelbta TAR 2015-09-25, i. k. 2015-14241
 
 158 straipsnis. Savo tapatybės neatskleidžiančių ikiteisminio tyrimo pareigūnų veiksmai
 
@@ -6882,3 +6885,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 121, 123, 125, 126, 127, 130, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1820](../pakeitimai/2015/XII-1820.md), 2015-06-23, paskelbta TAR 2015-07-07, i. k. 2015-11076
 Lietuvos Respublikos baudžiamojo proceso kodekso 253-1, 360, 362 ir 364 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Konstitucinis Teismas, Pranešimas
+Nr. 2B-43P, 2015-09-25, paskelbta TAR 2015-09-25, i. k. 2015-14241
+Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. kovo 14 d. redakcija su 2010 m. rugsėjo 21 d. pakeitimu) galiojimo sustabdymo
