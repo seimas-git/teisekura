@@ -310,7 +310,24 @@ Straipsnio pakeitimai:
 
 3. Įmonės vadovas organizuoja kasdieninę įmonės veiklą ir veikia įmonės vardu esant santykiams su kitais asmenimis. Įmonės vadovas turi teisę vienvaldiškai sudaryti sandorius. Įmonės įstatuose gali būti nurodyti sandoriai, kuriems sudaryti būtina turėti valdybos, o jeigu valdyba nesudaroma, – įmonės savininko teises ir pareigas įgyvendinančios institucijos išankstinį pritarimą.
 
-4. Įmonės vadovu negali būti asmuo, kuriam įstatymų nustatyta tvarka atimta teisė eiti tokias pareigas. Įmonės vadovas negali būti tos įmonės vyriausiuoju buhalteriu (buhalteriu).
+4. Įmonės vadovas negali būti tos įmonės vyriausiuoju buhalteriu (buhalteriu). Asmuo negali būti įmonės vadovu, jeigu:
+
+1) įstatymų nustatyta tvarka yra pripažintas kaltu dėl sunkaus ar labai sunkaus nusikaltimo padarymo ir turi neišnykusį ar nepanaikintą teistumą;
+
+2) įstatymų nustatyta tvarka yra pripažintas kaltu dėl nusikaltimo valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikaltimo padarymo ir turi neišnykusį ar nepanaikintą teistumą;
+
+3) įstatymų nustatyta tvarka yra pripažintas kaltu dėl baudžiamojo nusižengimo valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio baudžiamojo nusižengimo padarymo ir nuo apkaltinamojo nuosprendžio įsiteisėjimo dienos nepraėjo 3 metai;
+
+4) įstatymų nustatyta tvarka yra pripažintas kaltu dėl nusikaltimų, kuriais padaryta turtinė žala valstybei, ir turi neišnykusį ar nepanaikintą teistumą;
+
+5) yra įstatymų nustatyta tvarka uždraustos organizacijos narys;
+
+6) yra atleistas iš skiriamų arba renkamų pareigų dėl priesaikos ar pasižadėjimo sulaužymo, pareigūno vardo pažeminimo ir nuo atleidimo iš pareigų dienos nepraėjo 3 metai;
+
+7) įstatymų nustatyta tvarka jam atimta teisė eiti tokias pareigas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1619](../../pakeitimai/2015/XII-1619.md), 2015-04-16, paskelbta TAR 2015-04-30, i. k. 2015-06521
 
 5. Įmonės vadovas negali būti kito juridinio asmens darbuotoju ar organo nariu be įmonės savininko teises ir pareigas įgyvendinančios institucijos sutikimo. Įmonės savininko teises ir pareigas įgyvendinanti institucija sprendimą dėl sutikimo įmonės vadovui būti kito juridinio asmens darbuotoju ar organo nariu priima gavusi įmonės vadovo rašytinį prašymą. Šis įmonės vadovo prašymas turi būti išnagrinėtas per 10 darbo dienų nuo jo gavimo institucijoje dienos. Sutikimas duodamas, jeigu įmonės vadovo buvimas kito juridinio asmens darbuotoju ar organo nariu nesukelia interesų konflikto, nekliudo jam tinkamai vykdyti pareigų, nurodytų Civiliniame kodekse, šiame ir kituose įstatymuose ir įmonės įstatuose. Įmonės vadovas, pažeidęs šioje dalyje nustatytą reikalavimą, turi būti atšauktas iš įmonės vadovo pareigų.
 
@@ -926,3 +943,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 3,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1620](../../pakeitimai/2015/XII-1620.md), 2015-04-16, paskelbta TAR 2015-04-30, i. k. 2015-06580
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 15 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1619](../../pakeitimai/2015/XII-1619.md), 2015-04-16, paskelbta TAR 2015-04-30, i. k. 2015-06521
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 11 straipsnio pakeitimo įstatymas
