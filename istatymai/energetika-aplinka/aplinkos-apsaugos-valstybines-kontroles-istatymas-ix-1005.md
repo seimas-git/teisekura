@@ -129,22 +129,26 @@ Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje organizuoja Aplink
 
 6 straipsnis. Aplinkos apsaugos valstybinės kontrolės vykdymas
 
-Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo Valstybinė aplinkos apsaugos tarnyba, regionų aplinkos apsaugos departamentai, Aplinkos apsaugos agentūra, Valstybinė miškų tarnyba, Valstybinei saugomų teritorijų tarnybai prie Aplinkos ministerijos pavaldžios parkų ir rezervatų direkcijos, Lietuvos geologijos tarnyba prie Aplinkos ministerijos (toliau – aplinkos apsaugos valstybinę kontrolę vykdančios institucijos).
+Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo regionų aplinkos apsaugos departamentai, Aplinkos apsaugos agentūra, Valstybinė miškų tarnyba, Valstybinei saugomų teritorijų tarnybai prie Aplinkos ministerijos pavaldžios parkų ir rezervatų direkcijos, Lietuvos geologijos tarnyba prie Aplinkos ministerijos (toliau – aplinkos apsaugos valstybinę kontrolę vykdančios institucijos).
 
 Straipsnio pakeitimai:
 [Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
 [Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
 [Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+Straipsnio pakeitimai:
+[Nr. XII-1952](../../pakeitimai/2015/XII-1952.md), 2015-10-01, paskelbta TAR 2015-10-08, i. k. 2015-14939
 
 7 straipsnis. Aplinkos apsaugos valstybinės kontrolės priežiūra
 
-Aplinkos apsaugos valstybinės kontrolės Lietuvos Respublikoje priežiūrą atlieka Aplinkos ministerija ir (arba) jos įgaliotos institucijos.
+Aplinkos apsaugos valstybinės kontrolės Lietuvos Respublikoje priežiūrą atlieka Aplinkos ministerija.
 
 Straipsnio pakeitimai:
 [Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
 [Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
 [Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
 [Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+Straipsnio pakeitimai:
+[Nr. XII-1952](../../pakeitimai/2015/XII-1952.md), 2015-10-01, paskelbta TAR 2015-10-08, i. k. 2015-14939
 
 8 straipsnis. Aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančios institucijos pagrindinės funkcijos
 
@@ -955,3 +959,8 @@ Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1579](../../pakeitimai/2015/XII-1579.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05693
 Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-1005 13 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1952](../../pakeitimai/2015/XII-1952.md), 2015-10-01, paskelbta TAR 2015-10-08, i. k. 2015-14939
+Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-1005 6 ir 7 straipsnių pakeitimo įstatymas
