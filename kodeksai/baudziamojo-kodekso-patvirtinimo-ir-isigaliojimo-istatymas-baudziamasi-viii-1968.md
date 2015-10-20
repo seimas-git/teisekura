@@ -4757,6 +4757,16 @@ baudžiamas bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
 Kodeksas papildytas straipsniu:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 
+3062 straipsnis. Transporto priemonės ridos suklastojimas
+
+1. Tas, kas suklastojo transporto priemonės ridą,
+baudžiamas bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
+
+2. Už šiame straipsnyje numatytą veiką atsako ir juridinis asmuo.
+
+Papildyta straipsniu:
+[Nr. XII-1987](../pakeitimai/2015/XII-1987.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16936
+
 XLIV SKYRIUS
 NUSIKALTIMAI IR BAUDŽIAMIEJI NUSIŽENGIMAI DOROVEI
 
@@ -5446,3 +5456,8 @@ Lietuvos Respublikos baudžiamojo kodekso 155 ir 290 straipsnių pripažinimo ne
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1830](../pakeitimai/2015/XII-1830.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10580
 Lietuvos Respublikos baudžiamojo kodekso 310 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1987](../pakeitimai/2015/XII-1987.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16936
+Lietuvos Respublikos baudžiamojo kodekso papildymo 306-2 straipsniu įstatymas
