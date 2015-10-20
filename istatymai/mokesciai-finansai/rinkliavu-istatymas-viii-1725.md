@@ -1,8 +1,6 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 52-1484; Žin. 2000, Nr.53-0, i. k. 1001010ISTAIII-1725
 
-LIETUVOS RESPUBLIKOS
-RINKLIAVŲ
-ĮSTATYMAS
+LIETUVOS RESPUBLIKOS RINKLIAVŲ ĮSTATYMAS
 
 2000 m. birželio 13 d. Nr. VIII-1725 Vilnius
 
@@ -229,7 +227,9 @@ VIETINĖS RINKLIAVOS
 
 5) leidimo įvažiuoti mechaninėmis transporto priemonėmis į valstybės saugomas teritorijas, savivaldybių įsteigtus saugomus draustinius, jų paskelbtų kraštovaizdžio objektų teritorijas ir nustatytas vietinės reikšmės apsaugines zonas išdavimą (išskyrus važiavimą per šias teritorijas valstybinės reikšmės keliais, naudojimąsi jų statiniais, stovėjimo ir poilsio aikštelėmis, terminalais ir pasienio kontrolės punktais; šios išimtys netaikomos Neringos miestui);
 
-6) naudojimąsi savivaldybių tarybų nustatytomis vietomis automobiliams statyti (išskyrus vietas automobiliams statyti prie valstybinės reikšmės kelių, 5–15 m pažymėtoje atkarpoje prie valstybės įstaigų, institucijų ir tarnybų, taip pat vietas, kurias nustato Vyriausybė, atsižvelgdama į saugumą, tarptautinį protokolą ar kitus viešuosius interesus užtikrinančius reikalavimus; taip pat išskyrus automobilių, pažymėtų neįgalių asmenų automobilių statymo kortele, statymą savivaldybių tarybų nustatytose nerezervuotose mokamose vietose automobiliams statyti);
+6) naudojimąsi savivaldybių tarybų nustatytomis vietomis automobiliams statyti (išskyrus vietas automobiliams statyti prie valstybinės reikšmės kelių, 5–15 m pažymėtoje atkarpoje prie valstybės įstaigų, institucijų ir tarnybų, taip pat vietas, kurias nustato Vyriausybė, atsižvelgdama į saugumą, tarptautinį protokolą ar kitus viešuosius interesus užtikrinančius reikalavimus; taip pat išskyrus automobilių, pažymėtų neįgalių asmenų automobilių statymo kortele, statymą savivaldybių tarybų nustatytose nerezervuotose mokamose vietose automobiliams statyti ir Vadovybės apsaugos departamento prie Vidaus reikalų ministerijos transporto priemonių, naudojamų saugomų asmenų ir (ar) saugomų objektų apsaugai, statymą);
+Straipsnio punkto pakeitimai:
+[Nr. XII-1970](../../pakeitimai/2015/XII-1970.md), 2015-10-20, paskelbta TAR 2015-10-30, i. k. 2015-17123
 
 7) gyvūnų (šunų, kačių) registravimą ir laikymą daugiabučiuose namuose;
 
@@ -470,3 +470,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 papildymo 13-1 straipsniu ir 14 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1970](../../pakeitimai/2015/XII-1970.md), 2015-10-20, paskelbta TAR 2015-10-30, i. k. 2015-17123
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo įstatymas
