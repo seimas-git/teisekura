@@ -63,7 +63,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. X-298](../../pakeitimai/2005/X-298--odontologijos-praktikos-ir-burnos-prieziuros-praktikos-istatymas-i-1246.md), 2005-06-30, Žin., 2005, Nr. 85-3142 (2005-07-14), i. k. 1051010ISTA000X-298
 
-14. Receptas – sveikatos apsaugos ministro nustatytos formos rašytinis odontologo nurodymas vaistininkui, pagal kurį vaistinė paruošia ir išduoda vaistus, odontologijos pagalbos priemones.
+14. Neteko galios nuo 2015-11-01.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1974](../../pakeitimai/2015/XII-1974.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16904
 
 15. Rezidentūros bazė – universiteto ligoninė ar kita sveikatos priežiūros įstaiga, sveikatos apsaugos ministro ir švietimo ir mokslo ministro nustatyta tvarka įgijusi teisę vykdyti rezidentūros programą ar jos dalį.
 Papildyta straipsnio dalimi:
@@ -309,3 +311,8 @@ Lietuvos Respublikos odontologijos praktikos įstatymo 4 ir 5 straipsnių pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2372](../../pakeitimai/2012/XI-2372.md), 2012-11-06, Žin., 2012, Nr. 135-6863 (2012-11-22), i. k. 1121010ISTA0XI-2372
 Lietuvos Respublikos odontologijos praktikos įstatymo 5 ir 7 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1974](../../pakeitimai/2015/XII-1974.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16904
+Lietuvos Respublikos odontologijos praktikos įstatymo Nr. I-1246 2 straipsnio pakeitimo įstatymas
