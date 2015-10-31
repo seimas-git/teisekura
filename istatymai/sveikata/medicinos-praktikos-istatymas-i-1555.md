@@ -67,7 +67,9 @@ Straipsnio dalies pakeitimai:
 
 14. Medicinos studijos – ne trumpesnės kaip 6 metų arba ne mažiau kaip 240 kreditų vientisosios universitetinės medicinos krypties studijos, kurias baigusiesiems išduodamas aukštojo mokslo diplomas, patvirtinantis suteiktą gydytojo kvalifikaciją, ir internatūros pažymėjimas, patvirtinantis suteiktą medicinos gydytojo profesinę kvalifikaciją.
 
-15. Receptas – sveikatos apsaugos ministro nustatytos formos rašytinis nurodymas vaistininkui, pagal kurį vaistinė paruošia ir (ar) išduoda vaistus, medicinos pagalbos priemones.
+15. Neteko galios nuo 2015-11-01
+Straipsnio dalies naikinimas:
+[Nr. XII-1973](../../pakeitimai/2015/XII-1973.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16903
 Straipsnio dalies pakeitimai:
 [Nr. XII-1915](../../pakeitimai/2015/XII-1915.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11093
 
@@ -327,4 +329,9 @@ Lietuvos Respublikos medicinos praktikos įstatymo 6 straipsnio pakeitimo įstat
 9.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1915](../../pakeitimai/2015/XII-1915.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11093
+Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 2 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1973](../../pakeitimai/2015/XII-1973.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16903
 Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 2 straipsnio pakeitimo įstatymas
