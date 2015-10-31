@@ -67,7 +67,9 @@ Straipsnio pakeitimai:
 
 1) žemės sklypas;
 
-2) statinys (taip pat nebaigtas statyti), kurio statybai ar rekonstravimui reikalingas leidimas statyti naują statinį ar leidimas rekonstruoti statinį;
+2) statinys (taip pat nebaigtas statyti), kurio statybai reikalingas statybą leidžiantis dokumentas (kai jis yra privalomas), arba statinys, kuris pastatytas turint kitą statybos teisėtumą patvirtinantį dokumentą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
 
 3) patalpa, šio Įstatymo 7 straipsnio 1 dalyje nustatytais būdais suformuota kaip atskiras nekilnojamasis daiktas.
 
@@ -79,7 +81,9 @@ Straipsnio pakeitimai:
 
 3) žemės dangos, sankasos, iškasos, pylimai, geležinkelio pabėgiai ir bėgiai, riboženkliai, melioracijos ir kiti įrenginiai, kurių funkcijos yra tiesiogiai susijusios su žemės sklypu ar statiniu, kaip atskiru nekilnojamuoju daiktu;
 
-4) statinys, kurio statybai ar rekonstravimui nereikalingas leidimas statyti naują statinį ar leidimas rekonstruoti statinį
+4) Neteko galios nuo 2015-11-01
+Straipsnio punkto naikinimas:
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
 
 Straipsnio pakeitimai:
 [Nr. XI-998](../../pakeitimai/2010/XI-998.md), 2010-07-02, Žin., 2010, Nr. 84-4407 (2010-07-15)
@@ -264,7 +268,9 @@ Straipsnio pakeitimai:
 
 9 straipsnis. Nekilnojamojo turto kadastre įrašytų duomenų pakeitimai
 
-1. Nekilnojamojo turto kadastre įrašyti statinių kadastro duomenys turi būti keičiami, jei statiniai buvo rekonstruoti, kapitaliai remontuoti ar jei buvo atlikti nekilnojamosios kultūros paveldo vertybės tvarkymo statybos darbai ir jei šie pakitimai nebuvo nustatyti šio straipsnio 2 dalyje numatytu atveju.
+1. Nekilnojamojo turto kadastre įrašyti statinių kadastro duomenys turi būti keičiami, jeigu statiniai buvo rekonstruoti, kapitaliai remontuoti ar jeigu buvo atlikti nekilnojamosios kultūros paveldo vertybės tvarkymo statybos darbai ir jeigu šie pakitimai nebuvo nustatyti šio straipsnio 2 dalyje numatytu atveju, taip pat Statybos įstatymo nustatytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
 
 2. Nekilnojamojo turto kadastre įrašyti žemės sklypų kadastro duomenys turi būti keičiami, jei žemės sklype buvo pastatyti, rekonstruoti, kapitaliai remontuoti statiniai ar atlikti nekilnojamosios kultūros paveldo vertybės tvarkymo statybos darbai, nutiesti keliai, iškasti tvenkiniai, įrengti valymo ar melioracijos ir kiti žemės sklypo įrenginiai, taip pat atlikti kiti veiksmai, pakeitę kadastro duomenis, bei įstatymų nustatyta tvarka nustačius, kad dėl gamtinių procesų pakito žemės naudmenų sudėtis.
 
@@ -334,11 +340,21 @@ Straipsnio pakeitimai:
 
 3) gavę gretimų sklypų savininkų sutikimą, atlikti kadastro duomenų nustatymo darbus ir gretimuose žemės sklypuose, jeigu tai būtina kadastro duomenims nustatyti. Tokiu atveju apie numatomus atlikti darbus Kadastro nuostatų nustatyta tvarka turi būti pranešama gretimų žemės sklypų savininkams;
 
-4) gauti nekilnojamojo turto kadastro duomenis ir dokumentus nekilnojamojo turto kadastro duomenims nustatyti;
+4) sudarytos sutarties su valstybės ar savivaldybių institucijomis pagrindu kartu su mokesčių administratoriumi patekti į tretiesiems asmenims nuosavybės teise priklausančius ar valdomus nekilnojamuosius daiktus, atlikti nekilnojamųjų daiktų kadastro duomenų nustatymo darbus, kai nekilnojamojo daikto kadastro duomenis būtina nustatyti ar pakeisti mokesčių administravimo tikslais, kai siekiama paimti nekilnojamąjį daiktą ar jo dalį visuomenės poreikiams arba kai būtina nustatyti arba pakeisti nekilnojamųjų daiktų, kurie neturi savininkų (arba kurių savininkai nežinomi), kadastro duomenis, jeigu kituose įstatymuose nenustatyta kitaip;
+Papildyta straipsnio punktu:
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
 
-5) gauti teritorijų planavimo dokumentus, žemės valdos projektus ir duomenis nekilnojamojo turto kadastro duomenims nustatyti;
+5) gauti nekilnojamojo turto kadastro duomenis ir dokumentus nekilnojamojo turto kadastro duomenims nustatyti;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
 
-6) teisės aktų nustatyta tvarka gauti kitą informaciją, duomenis ar dokumentus, reikalingus nekilnojamojo turto kadastro duomenims nustatyti.
+6) gauti teritorijų planavimo dokumentus, žemės valdos projektus ir duomenis nekilnojamojo turto kadastro duomenims nustatyti;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
+
+7) teisės aktų nustatyta tvarka gauti kitą informaciją, duomenis ar dokumentus, reikalingus nekilnojamojo turto kadastro duomenims nustatyti.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
 
 7. Matininkas, parengęs įstatymų ir kitų teisės aktų nustatytus nekilnojamojo turto kadastro dokumentus, pasirašydamas juose patvirtina, kad parengti dokumentai atitinka įstatymų ir kitų teisės aktų, reglamentuojančių nekilnojamųjų daiktų kadastrinius matavimus, reikalavimus.
 
@@ -422,9 +438,10 @@ turto kadastrą ir jų pakeitimas
 
 1. Nekilnojamojo daikto kadastro duomenys įrašomi į nekilnojamojo turto kadastrą ir pakeičiami pagal nekilnojamojo daikto buvimo vietą Kadastro nuostatų nustatyta tvarka.
 
-2. Prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti pateikia nekilnojamojo daikto savininkas ar patikėjimo teise valdantis nekilnojamąjį daiktą asmuo, išskyrus šio Įstatymo 9 straipsnio 4 dalyje ir Žemės įstatymo 22 straipsnio 6 dalyje nustatytus atvejus, kai nekilnojamojo turto kadastre įrašyti duomenys Kadastro nuostatuose nustatyta tvarka keičiami atitinkamai minėtuose straipsniuose nurodytų institucijų teikimu ar asmenų prašymu. Keičiant nekilnojamojo turto kadastre įrašytus žemės sklypų kadastro duomenis, kai Kadastro nuostatuose nustatyta tvarka įrašomas sodininkų bendrijos, kurioje yra mėgėjų sodo sklypas, pavadinimas ir kodas, prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti Kadastro nuostatų nustatyta tvarka gali pateikti sodininkų bendrijos pirmininkas arba jo įgaliotas asmuo.
+2. Prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti pateikia nekilnojamojo daikto savininkas ar patikėjimo teise valdantis nekilnojamąjį daiktą asmuo, išskyrus šio Įstatymo 9 straipsnio 4 dalyje ir Žemės įstatymo 22 straipsnio 6 dalyje nustatytus atvejus, kai nekilnojamojo turto kadastre įrašyti duomenys Kadastro nuostatuose nustatyta tvarka keičiami atitinkamai minėtuose straipsniuose nurodytų institucijų teikimu ar asmenų prašymu. Keičiant nekilnojamojo turto kadastre įrašytus žemės sklypų kadastro duomenis, kai Kadastro nuostatuose nustatyta tvarka įrašomas sodininkų bendrijos, kurioje yra mėgėjų sodo sklypas, pavadinimas ir kodas, prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti Kadastro nuostatų nustatyta tvarka gali pateikti sodininkų bendrijos pirmininkas, jo įgaliotas asmuo arba sodininkų bendrijos valdyba, jeigu ji yra sudaryta. Kai nekilnojamojo daikto kadastro duomenys į nekilnojamojo turto kadastrą įrašomi ar pakeičiami mokesčių administravimo tikslais, prašymą įrašyti ar pakeisti kadastro duomenis pateikia mokesčių administratorius.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1427](../../pakeitimai/2014/XII-1427.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20552
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
 
 3. Prašymai įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti pateikiami ir nagrinėjami Kadastro nuostatų nustatyta tvarka.
 
@@ -636,3 +653,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1427](../../pakeitimai/2014/XII-1427.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20552
 Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 6, 10, 13 ir 17 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
+Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 5, 9, 11 ir 13 straipsnių pakeitimo įstatymas
