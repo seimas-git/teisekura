@@ -293,6 +293,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XII-577](../../pakeitimai/2013/XII-577.md), 2013-11-07, Žin., 2013, Nr. 120-6049 (2013-11-23), i. k. 1131010ISTA0XII-577
 
+8. Šio straipsnio 3, 4 ir 7 dalyse nurodytos informacijos pateikimo reklamoje taisykles nustato Lietuvos Respublikos Vyriausybės įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XII-1885](../../pakeitimai/2015/XII-1885.md), 2015-06-25, paskelbta TAR 2015-07-02, i. k. 2015-10690
+
 15 straipsnis. Sveikatos priežiūros paslaugų ir medicinos prietaisų ir aparatų reklama
 
 Sveikatos priežiūros paslaugų ir medicinos prietaisų ir aparatų reklamoje draudžiama naudoti paciento vardą, pavardę, įvaizdį, remtis sveikatos priežiūros institucijų, sveikatos priežiūros specialistų ar jų profesinių organizacijų rekomendacijomis.
@@ -588,3 +592,8 @@ Lietuvos Respublikos reklamos įstatymo 14 straipsnio pakeitimo ir papildymo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1189](../../pakeitimai/2014/XII-1189.md), 2014-10-07, paskelbta TAR 2014-10-17, i. k. 2014-14284
 Lietuvos Respublikos reklamos įstatymo Nr. VIII-1871 24 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1885](../../pakeitimai/2015/XII-1885.md), 2015-06-25, paskelbta TAR 2015-07-02, i. k. 2015-10690
+Lietuvos Respublikos reklamos įstatymo Nr. VIII-1871 14 straipsnio pakeitimo įstatymas
