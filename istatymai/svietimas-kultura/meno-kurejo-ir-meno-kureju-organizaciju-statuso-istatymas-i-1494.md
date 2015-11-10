@@ -181,7 +181,9 @@ MENO KŪRĖJO IR MENO KŪRĖJŲ ORGANIZACIJŲ TEISĖS Į VALSTYBĖS PARAMĄ
 
 1. Meno kūrėjų kūrybinei veiklai skatinti skiriamos valstybės stipendijos ir premijos.
 
-2. Valstybės stipendijų ir premijų meno kūrėjams skyrimo tvarką nustato Vyriausybė.
+2. Valstybės premijų meno kūrėjams skyrimo tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2001](../../pakeitimai/2015/XII-2001.md), 2015-11-10, paskelbta TAR 2015-11-18, i. k. 2015-18316
 
 3. Meno kūrėjai Vyriausybės nustatyta tvarka turi teisę įsivežti į Lietuvos Respubliką užsienio valstybių, ne Europos Sąjungos valstybių narių, renginiuose sukurtus savo kūrinius.
 
@@ -278,3 +280,8 @@ Lietuvos Respublikos meno kūrėjų ir jų organizacijų įstatymo pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1101](../../pakeitimai/2010/XI-1101.md), 2010-11-09, Žin., 2010, Nr. 137-7002 (2010-11-23), i. k. 1101010ISTA0XI-1101
 Lietuvos Respublikos meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2001](../../pakeitimai/2015/XII-2001.md), 2015-11-10, paskelbta TAR 2015-11-18, i. k. 2015-18316
+Lietuvos Respublikos meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo Nr. I-1494 10 straipsnio pakeitimo įstatymas
