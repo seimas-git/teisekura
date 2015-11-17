@@ -163,7 +163,9 @@ personalas
 
 3. Lietuvos Respublikos specialiųjų atašė, tarp jų ir Lietuvos Respublikos gynybos atašė, skyrimą ir veiklą reglamentuoja Vyriausybės patvirtinti Lietuvos Respublikos specialiųjų atašė nuostatai.
 
-4. Specialieji patarėjai – valstybės tarnautojai, laikinai perkelti dirbti į Lietuvos Respublikos atstovybę prie tarptautinės organizacijos, padedantys įgyvendinti Lietuvos Respublikos užsienio politiką daugiašalių santykių srityje. Kiekvienos atskiros srities specialiųjų patarėjų skyrimo tvarką, jų darbo užsienyje ypatumus ir sąlygas nustato Vyriausybė.
+4. Specialieji patarėjai – valstybės tarnautojai, laikinai perkelti dirbti į Lietuvos Respublikos atstovybę prie tarptautinės organizacijos, padedantys įgyvendinti Lietuvos Respublikos užsienio politiką daugiašalių santykių srityje. Valstybės tarnautojai prireikus gali būti laikinai perkelti į specialaus patarėjo pareigas ir Lietuvos Respublikos diplomatinėje atstovybėje užsienio valstybėje padėti įgyvendinti Lietuvos Respublikos užsienio politiką gynybos srityje. Kiekvienos atskiros srities specialiųjų patarėjų skyrimo tvarką, jų darbo užsienyje ypatumus ir sąlygas nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2029](../../pakeitimai/2015/XII-2029.md), 2015-11-17, paskelbta TAR 2015-11-25, i. k. 2015-18706
 
 Straipsnio pakeitimai:
 [Nr. IX-1906](../../pakeitimai/2003/IX-1906.md), 2003-12-16, Žin., 2003, Nr. 123-5581 (2003-12-30)
@@ -1336,3 +1338,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1138](../../pakeitimai/2014/XII-1138.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13605
 Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 54, 55 ir 70 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2029](../../pakeitimai/2015/XII-2029.md), 2015-11-17, paskelbta TAR 2015-11-25, i. k. 2015-18706
+Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 14 straipsnio pakeitimo įstatymas
