@@ -103,7 +103,9 @@ Lietuvos Respublikos piliečiai yra:
 
 Lietuvos Respublikos pilietis gali būti kartu ir kitos valstybės pilietis, jeigu jis atitinka bent vieną iš šių sąlygų:
 
-1) Lietuvos Respublikos pilietybę ir kitos valstybės pilietybę įgijo gimdamas ir jam nėra sukakę 21 metai;
+1) Lietuvos Respublikos pilietybę ir kitos valstybės pilietybę įgijo gimdamas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2050](../../pakeitimai/2015/XII-2050.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18859
 
 2) yra asmuo, ištremtas iš okupuotos Lietuvos Respublikos iki 1990 m. kovo 11 d. ir įgijęs kitos valstybės pilietybę;
 
@@ -373,7 +375,9 @@ Lietuvos Respublikos pilietybės netenkama:
 
 7) paaiškėjus, kad sprendimas dėl asmens Lietuvos Respublikos pilietybės priimtas pažeidus šį ar kitus Lietuvos Respublikos įstatymus;
 
-8) jeigu Lietuvos Respublikos pilietis būdamas kartu ir kitos valstybės pilietis pagal šio įstatymo 7 straipsnio 1, 6 ir 7 punktus, sukakus 21 metams nėra atsisakęs kitos valstybės (valstybių) pilietybės.
+8) jeigu Lietuvos Respublikos pilietis, būdamas kartu ir kitos valstybės pilietis pagal šio įstatymo 7 straipsnio 6 ir 7 punktus, sukakus 21 metams nėra atsisakęs kitos valstybės (valstybių) pilietybės.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2050](../../pakeitimai/2015/XII-2050.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18859
 
 25 straipsnis. Lietuvos Respublikos piliečio teisė atsisakyti pilietybės
 
@@ -770,3 +774,8 @@ Lietuvos Respublikos pilietybės įstatymo 36 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-269](../../pakeitimai/2013/XI-2333.md), 2013-05-09, Žin., 2013, Nr. 54-2674 (2013-05-25), i. k. 1131010ISTA0XII-269
 Lietuvos Respublikos pilietybės įstatymo 18 ir 40 straipsnių papildymo ir pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2050](../../pakeitimai/2015/XII-2050.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18859
+Lietuvos Respublikos pilietybės įstatymo Nr. XI-1196 7 ir 24 straipsnių pakeitimo įstatymas
