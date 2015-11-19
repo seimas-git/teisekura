@@ -23,13 +23,13 @@ BENDROSIOS NUOSTATOS
 
 3. Medicininis mirties liudijimas – gydytojo išduodamas dokumentas, patvirtinantis asmens mirties faktą ir būtinas mirčiai užregistruoti.
 
-4. Mirties faktas – faktas, nustatomas negrįžtamai nutrūkus žmogaus kraujotakai ir kvėpavimui arba įvykus žmogaus smegenų mirčiai.
+4. Mirties faktas – faktas, konstatuojamas pagal šio Įstatymo nuostatas nustačius negrįžtamai nutrūkusią žmogaus kraujotaką ir kvėpavimą arba smegenų mirtį.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 5. Mirties momentas – laikas, kai negrįžtamai nutrūksta žmogaus kraujotaka ir kvėpavimas arba kai negrįžtamai nutrūksta visų žmogaus galvos smegenų struktūrų veikla.
 
 6. Mirtis – negrįžtama žmogaus organizmo, kaip visumos, žūtis.
-
-7. Smegenų mirtis – negrįžtama visų žmogaus galvos smegenų struktūrų veiklos baigtis, nors kai kurie jo organai bei organų sistemos dar veikia.
 
 Antrasis skirsnis
 KRITINIŲ BŪKLIŲ IR MIRTIES FAKTO NUSTATYMAS
@@ -60,33 +60,50 @@ Asmens mirties faktą nustato:
 
 6) slaugos specialistas, tiesiogiai atlikęs mirusio asmens sveikatos priežiūrą nesant gydytojo.
 
-5 straipsnis. Negrįžtamo kraujotakos ir kvėpavimo nutrūkimo nustatymas
+5 straipsnis. Negrįžtamo žmogaus kraujotakos ir kvėpavimo nutrūkimo nustatymo sąlygos ir tvarka
 
-1. Negrįžtamai nutrūkusi kraujotaka ir kvėpavimas yra nustatomi esant neabejotiniems mirties požymiams. Jei nėra neabejotinų mirties požymių, negrįžtamai nutrūkusi kraujotaka ir kvėpavimas vertinami pagal gaivinamojo kardiovaskulinės sistemos atsaką į gaivinimo veiksmus.
+1. Negrįžtamai nutrūkusi žmogaus kraujotaka ir kvėpavimas yra nustatomi, kai yra bent viena iš šių sąlygų:
 
-2. Neabejotinų mirties požymių sąrašą bei gaivinimo standartus nustato Sveikatos apsaugos ministerija.
+1) yra neabejotinų mirties požymių;
 
-6 straipsnis. Smegenų mirties nustatymas
+2) jeigu nėra neabejotinų mirties požymių, – nesant gaivinamojo kardiovaskulinės sistemos atsako į gaivinimo veiksmus.
 
-1. Smegenų mirtis nustatoma pagrįstais tyrimų metodais įrodžius, jog visų žmogaus galvos smegenų struktūrų veikla yra negrįžtamai nutrūkusi, o žmogaus kraujotaka ir kvėpavimas išlieka tik palaikomi dirbtinių priemonių.
+2. Neabejotinų mirties požymių sąrašą ir gaivinimo standartus nustato sveikatos apsaugos ministras.
 
-2. Negrįžtamai nutrūkusios visų žmogaus galvos smegenų struktūrų veiklos kriterijus, jų nustatymo metodiką tvirtina Sveikatos apsaugos ministerija.
+3. Nustatant negrįžtamą žmogaus kraujotakos ir kvėpavimo nutrūkimą, neturi teisės dalyvauti gydytojai, atliekantys transplantacijas, ir kiti mirštančiojo organų ir (ar) audinių transplantavimu suinteresuoti asmenys.
+
+Straipsnio pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
+
+6 straipsnis. Neteko galios nuo 2016-01-01
+Straipsnio naikinimas:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 7 straipsnis. Smegenų mirties nustatymo sąlygos ir tvarka
 
-1. Smegenų mirtis nustatoma tik stacionarinėje asmens sveikatos priežiūros įstaigoje.
+1. Smegenų mirtis nustatoma sveikatos apsaugos ministro patvirtintais tyrimų metodais įrodžius, kad visų žmogaus galvos smegenų veikla yra negrįžtamai nutrūkusi.
 
-2. Smegenų mirtį nustato konsiliumas iš ne mažiau kaip trijų gydytojų, iš kurių vienas turi būti neurologas arba neurochirurgas.
+2. Smegenų mirtis nustatoma, kai yra abi šios sąlygos:
 
-3. Nustatant smegenų mirtį, neturi teisės dalyvauti chirurgai transplantologai ir kiti asmenys, dėl kokios nors priežasties suinteresuoti mirštančiojo organų bei audinių transplantavimu arba nors kiek su transplantavimu susiję.
+1) smegenų mirtis nustatoma stacionarinėje asmens sveikatos priežiūros įstaigoje;
 
-8 straipsnis. Smegenų mirties nustatymo pasekmės
+2) smegenų mirtį nustato konsiliumas iš ne mažiau kaip trijų gydytojų, iš kurių vienas turi būti neurologas ar vaikų neurologas arba neurochirurgas.
 
-1. Nustačius smegenų mirtį, visos žmogui taikomos medicinos pagalbos priemonės nutraukiamos, jei mirusiojo organų bei audinių nenumatoma panaudoti transplantacijai.
+3. Nustatant smegenų mirtį, neturi teisės dalyvauti gydytojai, atliekantys transplantacijas, ir kiti mirštančiojo organų ir (ar) audinių transplantavimu suinteresuoti asmenys.
 
-2. Apie asmens, kurio audiniai ir (ar) organai gali būti panaudoti transplantacijai, smegenų mirties faktą turi būti pranešama Nacionaliniam organų transplantacijos biurui.
+Straipsnio pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
-3. Jei mirusiojo organus bei audinius numatoma panaudoti transplantacijai, leidžiama jam taikyti tik tas medicinos pagalbos priemones, kuriomis stengiamasi užtikrinti organų bei audinių tinkamumą persodinti į kito žmogaus kūną.
+8 straipsnis. Mirties fakto nustatymo pasekmės
+
+1. Nustačius mirties faktą, visos žmogui taikomos medicinos pagalbos priemonės nutraukiamos, jeigu mirusiojo organų ir (ar) audinių nenumatoma panaudoti transplantacijai.
+
+2. Apie asmens, kurio audiniai ir (ar) organai gali būti panaudoti transplantacijai, mirties faktą turi būti pranešama Nacionaliniam transplantacijos biurui prie Sveikatos apsaugos ministerijos.
+
+3. Jeigu mirusiojo organus ir (ar) audinius numatoma panaudoti transplantacijai, leidžiama jam taikyti tik tas medicinos pagalbos priemones, kuriomis stengiamasi užtikrinti organų, audinių tinkamumą persodinti į kito žmogaus kūną.
+
+Straipsnio pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 Trečiasis skirsnis
 KRITINĘ BŪKLĘ IR MIRTĮ NUSTATANČIŲ ASMENŲ TEISĖS IR PAREIGOS
@@ -95,7 +112,9 @@ KRITINĘ BŪKLĘ IR MIRTĮ NUSTATANČIŲ ASMENŲ TEISĖS IR PAREIGOS
 
 1. Kritinę būklę nustatęs asmuo privalo nedelsdamas suteikti žmogui pirmąją medicinos pagalbą ir imtis kitų galimų priemonių žmogaus gyvybei išsaugoti.
 
-2. Sveikatos priežiūros ir farmacijos specialistų kompetenciją teikti pirmąją medicinos pagalbą nustato Sveikatos apsaugos ministerija. Vyriausybės nustatyto sąrašo profesijų, darbų ir veiklos sričių darbuotojų bei transporto priemonių vairuotojų mėgėjų, buvusių kartu su nukentėjusiaisiais ar ligoniais nelaimingų atsitikimų ar ūmaus gyvybei pavojingo susirgimo vietose ir privalančių suteikti jiems pirmąją pagalbą, taip pat įstatymų nustatytų kitų asmenų kompetenciją šiais klausimais nustato Vyriausybė.
+2. Sveikatos priežiūros ir farmacijos specialistų kompetenciją teikti pirmąją medicinos pagalbą nustato sveikatos apsaugos ministras. Vyriausybės nustatyto sąrašo profesijų, darbų ir veiklos sričių darbuotojų bei transporto priemonių vairuotojų mėgėjų, buvusių kartu su nukentėjusiaisiais ar ligoniais nelaimingų atsitikimų ar ūmaus gyvybei pavojingo susirgimo vietose ir privalančių suteikti jiems pirmąją pagalbą, taip pat įstatymų nustatytų kitų asmenų kompetenciją šiais klausimais nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 10 straipsnis. Teisė nepradėti gaivinimo
 
@@ -174,7 +193,9 @@ MEDICININIO MIRTIES LIUDIJIMO IŠDAVIMO TVARKA
 
 4. Laikinas medicininis mirties liudijimas ne vėliau kaip per vieną mėnesį turi būti pakeistas galutiniu.
 
-5. Medicininio mirties liudijimo išdavimo tvarką nustato Sveikatos apsaugos ministerija.
+5. Medicininio mirties liudijimo išdavimo tvarką nustato sveikatos apsaugos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 14 straipsnis. Medicininio mirties liudijimo rekvizitai
 
@@ -202,11 +223,15 @@ MEDICININIO MIRTIES LIUDIJIMO IŠDAVIMO TVARKA
 
 4. Kūdikio medicininiame mirties liudijime turi būti nurodyta, ar jis gimė išnešiotas, taip pat mirusio kūdikio svoris jam gimus.
 
-5. Medicininio mirties liudijimo formą nustato Sveikatos apsaugos ministerija.
+5. Medicininio mirties liudijimo formą nustato sveikatos apsaugos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 15 straipsnis. Medicininio mirties liudijimo išdavimas
 
-1. Medicininį mirties liudijimą išduoda asmens sveikatos priežiūros įstaigos. Jis išduodamas asmenims, pateikusiems asmens dokumentus ir pasirašiusiems liudijimo dalį. Pasirašyta liudijimo dalis saugoma liudijimą išdavusioje įstaigoje Sveikatos apsaugos ministerijos nustatyta tvarka.
+1. Medicininį mirties liudijimą išduoda asmens sveikatos priežiūros įstaigos. Jis išduodamas asmenims, pateikusiems asmens dokumentus ir pasirašiusiems liudijimo dalį. Pasirašyta liudijimo dalis saugoma liudijimą išdavusioje įstaigoje sveikatos apsaugos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 2. Medicininis mirties liudijimas išduodamas tą pačią dieną, kurią dėl jo kreipiamasi į asmens sveikatos priežiūros įstaigą.
 
@@ -230,7 +255,10 @@ BAIGIAMOSIOS NUOSTATOS
 
 16 straipsnis. Gydytojų konsiliumo sudarymas
 
-Smegenų mirčiai nustatyti bei kitiems šiame Įstatyme numatytiems klausimams spręsti gydytojų konsiliumo sudarymo, sprendimų priėmimo ir įforminimo tvarką nustato Sveikatos apsaugos ministerija.
+Smegenų mirčiai nustatyti ir kitiems šiame Įstatyme numatytiems klausimams spręsti gydytojų konsiliumo sudarymo, sprendimų priėmimo ir įforminimo tvarką nustato sveikatos apsaugos ministras.
+
+Straipsnio pakeitimai:
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
 
 17 straipsnis. Atsakomybė
 
@@ -256,3 +284,8 @@ Lietuvos Respublikos žmogaus mirties registravimo ir kritinių būklių įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1564](../../pakeitimai/2008/X-1564.md), 2008-06-03, Žin., 2008, Nr. 68-2567 (2008-06-14), i. k. 1081010ISTA00X-1564
 Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo papildymo 15(1) straipsniu įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
+Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo Nr. VIII-157 2, 5, 7, 8, 9, 13, 14, 15, 16 straipsnių pakeitimo ir 6 straipsnio pripažinimo netekusiu galios įstatymas
