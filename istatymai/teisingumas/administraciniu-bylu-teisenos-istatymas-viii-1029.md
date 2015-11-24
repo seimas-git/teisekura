@@ -1183,7 +1183,9 @@ Straipsnio pakeitimai:
 
 1. Teismas arba teisėjas proceso dalyvių motyvuotu prašymu arba savo iniciatyva gali imtis priemonių reikalavimui užtikrinti. Prašymas dėl reikalavimo užtikrinimo priemonių paduodamas raštu arba teisingumo ministro nustatyta tvarka elektronine forma elektroninių ryšių priemonėmis. Reikalavimas gali būti užtikrinamas bet kurioje proceso stadijoje, jeigu, nesiėmus užtikrinimo priemonių, teismo sprendimo įvykdymas gali pasunkėti arba pasidaryti negalimas.
 
-2. Teismas arba teisėjas proceso dalyvių motyvuotu prašymu ar savo iniciatyva  negali taikyti šio straipsnio 3 dalyje nustatytų reikalavimo užtikrinimo priemonių, jeigu tai numatyta kituose įstatymuose, reglamentuojančiuose poveikio priemonių arba finansinio stabilumo ir patikimumo stiprinimo priemonių taikymą kredito įstaigoms.
+2. Teismas arba teisėjas proceso dalyvių motyvuotu prašymu ar savo iniciatyva negali taikyti šio straipsnio 3 dalyje nustatytų reikalavimo užtikrinimo priemonių, jeigu tai numatyta kituose įstatymuose, reglamentuojančiuose poveikio priemonių arba finansinio stabilumo ir patikimumo stiprinimo priemonių taikymą finansų įstaigoms.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2067](../../pakeitimai/2015/XII-2067.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19180
 
 3. Reikalavimo užtikrinimo priemonės gali būti:
 
@@ -1505,14 +1507,16 @@ Išnagrinėjęs bylą, administracinis teismas priima vieną iš šių sprendim�
 Straipsnio pakeitimai:
 [Nr. X-1174](../../pakeitimai/2007/X-1174.md), 2007-06-07, Žin., 2007, Nr. 72-2830 (2007-06-30)
 
-881 straipsnis. Sprendimai, kurie galėtų turėti įtakos kredito įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui
+881 straipsnis. Sprendimai, kurie galėtų turėti įtakos finansų įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui
 
-Kiti įstatymai gali numatyti atvejus, kuriais teismo sprendimai, kurie galėtų turėti įtakos kredito įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui, priimami tik dėl žalos priteisimo.
+Kiti įstatymai gali numatyti atvejus, kuriais teismo sprendimai, kurie galėtų turėti įtakos finansų įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui, priimami tik dėl žalos priteisimo.
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1709](../../pakeitimai/2011/XI-1709.md), 2011-11-17, Žin., 2011, Nr. 139-6549 (2011-11-18)
 Straipsnio pakeitimai:
 [Nr. XII-1051](../../pakeitimai/2014/XII-1051.md), 2014-07-17, paskelbta TAR 2014-08-01, i. k. 2014-10746
+Straipsnio pakeitimai:
+[Nr. XII-2067](../../pakeitimai/2015/XII-2067.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19180
 
 89 straipsnis. Skundžiamų aktų panaikinimo pagrindai
 
@@ -1619,7 +1623,11 @@ IR SKUNDO (PRAŠYMO) PALIKIMAS NENAGRINĖTO
 
 7) kai teismas pripažįsta, kad būtina gauti bylai reikalingus įrodymus (dokumentus) iš užsienio valstybės;
 
-8) kai teismas kreipiasi į kompetentingą Europos Sąjungos teisminę instituciją prašydamas preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu.
+8) kai teismas kreipiasi į kompetentingą Europos Sąjungos teisminę instituciją prašydamas preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu;
+
+9) kai nagrinėjant bylą, kurioje bankui ar Centrinei kredito unijai pareikšti turtiniai reikalavimai, paaiškėja, kad bankui ar Centrinei kredito unijai yra paskelbtas veiklos apribojimas (moratoriumas).
+Papildyta straipsnio punktu:
+[Nr. XII-2067](../../pakeitimai/2015/XII-2067.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19180
 
 2. Lietuvos vyriausiasis administracinis teismas sustabdo bylą, kai kreipiasi į Europos žmogaus teisių teismą su prašymu pateikti konsultacinę išvadą dėl principinių klausimų, susijusių su Europos žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
 TAR pastaba. Papildymas 2 dalimi įsigalioja nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos.
@@ -1645,6 +1653,10 @@ Byla sustabdoma:
 3) šio įstatymo 98 straipsnio 1 dalies 4, 5, 6 ir 7 punktuose numatytais atvejais – kol atitinkamai Konstitucinis Teismas ar administracinis teismas išnagrinės bylą ar kol bus atlikta ekspertizė arba gauti įrodymai iš užsienio valstybės.
 
 4) šio įstatymo 98 straipsnio 1 dalies 8 punkte numatytu atveju – kol bus gautas kompetentingos Europos Sąjungos teisminės institucijos preliminarus nutarimas;
+
+5) šio įstatymo 98 straipsnio 1 dalies 9 punkte numatytu atveju – iki banko ar Centrinės kredito unijos veiklos apribojimo (moratoriumo) taikymo pabaigos;
+Papildyta straipsnio punktu:
+[Nr. XII-2067](../../pakeitimai/2015/XII-2067.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19180
 
 6) šio įstatymo 98 straipsnio 2 dalyje numatytu atveju – kol bus gauta Europos žmogaus teisių teismo konsultacinė išvada.
 TAR pastaba. Papildymas 6 punktu įsigalioja nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos.
@@ -2687,3 +2699,8 @@ Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 4, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2069](../../pakeitimai/2015/XII-2069.md), 2015-11-24, paskelbta TAR 2015-12-01, i. k. 2015-19108
 Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 4, 98 ir 99 straipsnių pakeitimo įstatymo Nr. XII-1774 3 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2067](../../pakeitimai/2015/XII-2067.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19180
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 71, 88-1, 98 ir 99 straipsnių pakeitimo įstatymas
