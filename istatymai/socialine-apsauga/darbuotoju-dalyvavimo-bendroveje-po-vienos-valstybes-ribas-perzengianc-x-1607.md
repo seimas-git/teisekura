@@ -1,5 +1,4 @@
-LIETUVOS RESPUBLIKOS ĮSTATYMAS DĖL DARBUOTOJŲ DALYVAVIMO BENDROVĖJE PO
-VIENOS VALSTYBĖS RIBAS PERŽENGIANČIO RIBOTOS
+Įstatymas paskelbtas: Žin. 2008, Nr. 76-3001, i. k. 1081010ISTA00X-1607
 
 LIETUVOS RESPUBLIKOS  ĮSTATYMAS  DĖL DARBUOTOJŲ DALYVAVIMO BENDROVĖJE PO VIENOS VALSTYBĖS RIBAS PERŽENGIANČIO RIBOTOS ATSAKOMYBĖS BENDROVIŲ JUNGIMOSI
 
@@ -58,6 +57,10 @@ BENDROSIOS NUOSTATOS
 5) darbuotojų atstovų veiklos tęstinumo garantijas bendrovėje, kuri veiks po jungimosi;
 
 6) pranešimo apie darbuotojų atstovus bendrovės, kuri veiks po jungimosi, administravimo ar priežiūros, ar kitame organe tvarką.
+
+3. Šio įstatymo nuostatos netaikomos Lietuvos Respublikos finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodytiems subjektams, kuriems taikomos Finansinio tvarumo įstatymo III skyriaus nuostatos.
+Papildyta straipsnio dalimi:
+[Nr. XII-2064](../../pakeitimai/2015/XII-2064.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19177
 
 ANTRASIS SKIRSNIS
 DARBUOTOJŲ DALYVAVIMO BENDROVĖJE PO JUNGIMOSI PAGRINDAI
@@ -377,12 +380,25 @@ Asmenys, pažeidę šį įstatymą, atsako Lietuvos Respublikos įstatymų nusta
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                          VALDAS ADAMKUS
 
-Lietuvos Respublikos įstatymo
-„Dėl darbuotojų dalyvavimo bendrovėje po vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių jungimosi“
+Lietuvos Respublikos
+įstatymo „Dėl darbuotojų dalyvavimo
+bendrovėje po vienos valstybės ribas
+peržengiančio ribotos atsakomybės
+bendrovių jungimosi“
 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2005 m. spalio 26 d. Europos Parlamento ir Tarybos direktyva 2005/56/EB dėl ribotos atsakomybės bendrovių jungimųsi, peržengiančių vienos valstybės ribas (OL 2005 L 310, p. 1).
+1. 2005 m. spalio 26 d. Europos Parlamento ir Tarybos direktyva 2005/56/EB dėl ribotos atsakomybės bendrovių jungimųsi, peržengiančių vienos valstybės ribas (OL 2005 L 310, p. 1), su paskutiniais pakeitimais, padarytais 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES (OL 2014 L 173, p. 190).
+
+Priedo pakeitimai:
+[Nr. XII-2064](../../pakeitimai/2015/XII-2064.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19177
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2064](../../pakeitimai/2015/XII-2064.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19177
+Lietuvos Respublikos įstatymo „Dėl darbuotojų dalyvavimo bendrovėje po vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių jungimosi“ Nr. X-1607 3 straipsnio ir priedo pakeitimo įstatymas
