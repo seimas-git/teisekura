@@ -1979,7 +1979,9 @@ Straipsnio pakeitimai:
 
 2. Teismas gali taikyti kelias laikinąsias apsaugos priemones, tačiau bendra jų suma neturi būti iš esmės didesnė už ieškinio sumą. Laikinosios apsaugos priemonės parenkamos vadovaujantis ekonomiškumo principu.
 
-3. Teismas dalyvaujančių byloje ar kitų suinteresuotų asmenų prašymu ar savo iniciatyva negali taikyti šio straipsnio 1 dalies 6, 7, 12 ir 13 punktuose nustatytų laikinųjų apsaugos priemonių, jei tai yra numatyta kituose įstatymuose, reglamentuojančiuose poveikio priemonių arba finansinio stabilumo ir patikimumo stiprinimo priemonių taikymą kredito įstaigoms.
+3. Teismas dalyvaujančių byloje ar kitų suinteresuotų asmenų prašymu ar savo iniciatyva negali taikyti šio straipsnio 1 dalies 6, 7 ir 12 punktuose nustatytų ar kitų laikinųjų apsaugos priemonių, kurios ribotų finansų sektoriaus subjektų pertvarkymo veiksmus, atliekamus pagal Lietuvos Respublikos finansinio tvarumo įstatymo nustatytą tvarką, jei tai yra numatyta kituose įstatymuose, reglamentuojančiuose poveikio priemonių arba finansinio stabilumo ir patikimumo stiprinimo priemonių taikymą finansų įstaigoms.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
 
 4. Tam tikrų kategorijų civilinėse bylose įstatymais gali būti nustatytas konkrečių laikinųjų apsaugos priemonių taikymas.
 
@@ -2298,9 +2300,9 @@ Bylos sustabdymas – procesinių veiksmų, kuriais siekiama bylą išspręsti i
 
 5) kai iki nutarties skirti nagrinėti bylą, kurioje atsakovui pareikšti turtiniai reikalavimai, teismo posėdyje priėmimo paaiškėja, kad jam iškelta bankroto byla;
 
-6) kai nagrinėjant bylą, kurioje komerciniam bankui pareikšti turtiniai reikalavimai, paaiškėja, kad Lietuvos bankas yra paskyręs komerciniam bankui laikinąjį administratorių;
-6 punkto redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
 6) kai nagrinėjant bylą, kurioje bankui ar Centrinei kredito unijai pareikšti turtiniai reikalavimai, paaiškėja, kad bankui ar Centrinei kredito unijai yra paskelbtas veiklos apribojimas (moratoriumas);
+Straipsnio punkto pakeitimai:
+[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
 
 7) kai teismas kreipiasi arba kiti teismai jau kreipėsi į Konstitucinį Teismą šio Kodekso 3 straipsnio 3 dalyje nustatyta tvarka ir pagrindais;
 
@@ -2348,7 +2350,9 @@ Straipsnio pakeitimai:
 
 3) šio Kodekso 163 straipsnio 4 punkte numatytais atvejais – iki bus išnagrinėta baudžiamoji byla arba bus panaikintas laikinasis nuosavybės teisių apribojimas;
 
-4) šio Kodekso 163 straipsnio 6 punkte numatytais atvejais – iki komercinio banko laikinojo administratoriaus įgaliojimų pabaigos;
+4) šio Kodekso 163 straipsnio 6 punkte numatytais atvejais – iki banko ar Centrinės kredito unijos veiklos apribojimo (moratoriumo) taikymo pabaigos;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
 
 5) šio Kodekso 164 straipsnio 3 punkte numatytais atvejais – iki šalis baigs tarnybą Lietuvos Respublikos krašto apsaugos dalinyje, kuriame paskelbta karinė padėtis;
 
@@ -3337,14 +3341,16 @@ Teismas neturi teisės spręsti klausimo dėl neįtrauktų dalyvauti byloje asme
 
 Neleidžiama priimti sprendimų, kurių įvykdymas priklausys nuo tam tikros sąlygos atsiradimo arba neatsiradimo, išskyrus nurodytą šio Kodekso 262 straipsnio 1 dalyje.
 
-2671 straipsnis. Sprendimai, kurie galėtų turėti įtakos kredito įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui
+2671 straipsnis. Sprendimai, kurie galėtų turėti įtakos finansų įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui
 
-Kiti įstatymai gali numatyti atvejus, kuriais teismo sprendimai, kurie galėtų turėti įtakos kredito įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui, priimami tik dėl žalos priteisimo.
+Kiti įstatymai gali numatyti atvejus, kuriais teismo sprendimai, kurie galėtų turėti įtakos finansų įstaigų finansinio stabilumo ir patikimumo stiprinimo priemonių veiksmingumui, priimami tik dėl žalos priteisimo.
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1711](../pakeitimai/2011/XI-1711.md), 2011-11-17, Žin., 2011, Nr. 139-6551 (2011-11-18)
 Straipsnio pakeitimai:
 [Nr. XII-1050](../pakeitimai/2014/XII-1050.md), 2014-07-17, paskelbta TAR 2014-08-01, i. k. 2014-10745
+Straipsnio pakeitimai:
+[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
 
 268 straipsnis. Sprendimo priėmimo ir paskelbimo tvarka ir sprendimo išdėstymas
 
@@ -7848,7 +7854,9 @@ Straipsnio pakeitimai:
 
 3) iškėlus skolininkui bankroto ar restruktūrizavimo bylą. Šiuo atveju vykdomasis dokumentas persiunčiamas bankroto ar restruktūrizavimo bylą iškėlusiam teismui;
 
-4) kai skolininkui komerciniam bankui Lietuvos bankas paskiria laikinąjį administratorių;
+4) skolininkui bankui ar Centrinei kredito unijai paskelbus veiklos apribojimą (moratoriumą);
+Straipsnio punkto pakeitimai:
+[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
 
 5) gavęs išieškotojo ir skolininko sudarytą taikos sutartį;
 
@@ -7884,6 +7892,10 @@ Antstolis gali visiškai ar iš dalies sustabdyti vykdomąją bylą arba atidėt
 5) kai yra iškeldinimo byla, jei skolininkas ar jo šeimos narys suserga, – gavęs dokumentą iš gydymo įstaigos, jeigu liga ne chroniška;
 
 6) teismui išreikalavus vykdomąją bylą;
+
+7) kai vadovaujantis Lietuvos Respublikos finansinio tvarumo įstatymo nuostatomis skolininkui ar išieškotojui yra atliekami finansų sektoriaus subjekto pertvarkymo veiksmai.
+Papildyta straipsnio punktu:
+[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
 
 628 straipsnis. Vykdomosios bylos sustabdymo terminai
 
@@ -10336,3 +10348,8 @@ Lietuvos Respublikos civilinio proceso kodekso 429 ir 438 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2068](../pakeitimai/2015/XII-2068.md), 2015-11-24, paskelbta TAR 2015-12-01, i. k. 2015-19107
 Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pakeitimo įstatymo Nr. XII-1772 2 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
+Lietuvos Respublikos civilinio proceso kodekso 145, 163, 166, 267-1, 626 ir 627 straipsnių pakeitimo įstatymas
