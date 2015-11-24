@@ -2299,6 +2299,8 @@ Bylos sustabdymas – procesinių veiksmų, kuriais siekiama bylą išspręsti i
 5) kai iki nutarties skirti nagrinėti bylą, kurioje atsakovui pareikšti turtiniai reikalavimai, teismo posėdyje priėmimo paaiškėja, kad jam iškelta bankroto byla;
 
 6) kai nagrinėjant bylą, kurioje komerciniam bankui pareikšti turtiniai reikalavimai, paaiškėja, kad Lietuvos bankas yra paskyręs komerciniam bankui laikinąjį administratorių;
+6 punkto redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
+6) kai nagrinėjant bylą, kurioje bankui ar Centrinei kredito unijai pareikšti turtiniai reikalavimai, paaiškėja, kad bankui ar Centrinei kredito unijai yra paskelbtas veiklos apribojimas (moratoriumas);
 
 7) kai teismas kreipiasi arba kiti teismai jau kreipėsi į Konstitucinį Teismą šio Kodekso 3 straipsnio 3 dalyje nustatyta tvarka ir pagrindais;
 
@@ -2313,6 +2315,7 @@ TAR pastaba. Papildymas 2 dalimi įsigalioja Žmogaus teisių ir pagrindinių la
 
 Straipsnio pakeitimai:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
+[Nr. XII-2068](../pakeitimai/2015/XII-2068.md), 2015-11-24, paskelbta TAR 2015-12-01, i. k. 2015-19107
 
 164 straipsnis. Teismo teisė sustabdyti bylą
 
@@ -10328,3 +10331,8 @@ Lietuvos Respublikos civilinio proceso kodekso 145, 147, 499, 648, 688, 689, 710
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2011](../pakeitimai/2015/XII-2011.md), 2015-11-12, paskelbta TAR 2015-11-17, i. k. 2015-18264
 Lietuvos Respublikos civilinio proceso kodekso 429 ir 438 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2068](../pakeitimai/2015/XII-2068.md), 2015-11-24, paskelbta TAR 2015-12-01, i. k. 2015-19107
+Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pakeitimo įstatymo Nr. XII-1772 2 straipsnio pakeitimo įstatymas
