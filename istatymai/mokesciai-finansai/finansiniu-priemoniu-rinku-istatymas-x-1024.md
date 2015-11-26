@@ -108,7 +108,9 @@ Papildyta straipsnio dalimi:
 
 7. Finansų maklerio įmonė – juridinis asmuo, kurio nuolatinė veikla yra profesionalus vienos ar kelių investicinių paslaugų teikimas tretiesiems asmenims ir (arba) profesionalus vienos ar kelių investicinės veiklos rūšių vykdymas. Kitose valstybėse narėse įsteigtos finansų maklerio įmonės gali neturėti juridinio asmens statuso.
 
-8. Finansų maklerio įmonės akcijų paketas – tiesiogiai ar netiesiogiai valdoma finansų maklerio įmonės įstatinio kapitalo ar balsavimo teisių dalis, sudaranti ne mažiau kaip 1/10 įstatinio kapitalo ar balsavimo teisių arba leidžianti daryti esminę įtaką finansų maklerio įmonės valdymui. Skaičiuojant, ar įmonės įstatinio kapitalo ar balsavimo teisių dalis sudaro ne mažiau kaip 1/10 įstatinio kapitalo, atsižvelgiama į Lietuvos Respublikos vertybinių popierių įstatymo 23 ir 24 straipsniuose nustatytus įpareigojimus ir balsų skaičiavimo tvarką.
+8. Finansų maklerio įmonės akcijų paketas – tiesiogiai ar netiesiogiai valdoma finansų maklerio įmonės įstatinio kapitalo ar balsavimo teisių dalis, sudaranti ne mažiau kaip 1/10 įstatinio kapitalo ar balsavimo teisių arba leidžianti daryti esminę įtaką finansų maklerio įmonės valdymui. Skaičiuojant, ar įmonės įstatinio kapitalo ar balsavimo teisių dalis sudaro ne mažiau kaip 1/10 įstatinio kapitalo, atsižvelgiama į Lietuvos Respublikos vertybinių popierių įstatyme nustatytą pareigą pranešti apie akcijų paketo įsigijimą ar jo netekimą ir asmens turimų balsų skaičiavimo tvarką.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2076](../../pakeitimai/2015/XII-2076.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19284
 
 9. Finansų maklerio įmonės filialas – su buveinės vieta nesutampantis ir juridinio asmens teisių neturintis finansų maklerio įmonės padalinys, kuris teikia tik tas investicines paslaugas ir (arba) vykdo investicinę veiklą ir gali teikti tik tas papildomas paslaugas, kurias leidžia teikti finansų maklerio įmonės licencija. Visi padaliniai, kuriuos finansų maklerio įmonė įsteigė toje pačioje priimančiojoje valstybėje narėje, yra laikomi vienu filialu.
 
@@ -2363,3 +2365,8 @@ Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 7,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2057](../../pakeitimai/2015/XII-2057.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19168
 Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 71, 81, 83, 84, 87 straipsnių, priedo pakeitimo ir Įstatymo papildymo 9-1, 85-1 straipsniais įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2076](../../pakeitimai/2015/XII-2076.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19284
+Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 3 straipsnio pakeitimo įstatymas
