@@ -171,7 +171,9 @@ Straipsnio pakeitimai:
 
 49. Vadovai – valdymo įmonės, investicinės bendrovės ir depozitoriumo administracijos vadovas, valdybos nariai ir stebėtojų tarybos nariai.
 
-50. Valdymo įmonės akcijų paketas – tiesiogiai ar netiesiogiai valdoma valdymo įmonės įstatinio kapitalo ar balsavimo teisių dalis, sudaranti ne mažiau kaip 1/10 įstatinio kapitalo ar balsavimo teisių arba leidžianti daryti esminį poveikį valdymo įmonės valdymui. Skaičiuojant, ar įmonės įstatinio kapitalo ar balsavimo teisių dalis sudaro ne mažiau kaip 1/10 įstatinio kapitalo, atsižvelgiama į Lietuvos Respublikos vertybinių popierių įstatymo (toliau – Vertybinių popierių įstatymas) 23 ir 24 straipsniuose nustatytus įpareigojimus ir balsų skaičiavimo tvarką.
+50. Valdymo įmonės akcijų paketas – tiesiogiai ar netiesiogiai valdoma valdymo įmonės įstatinio kapitalo ar balsavimo teisių dalis, sudaranti ne mažiau kaip 1/10 įstatinio kapitalo ar balsavimo teisių arba leidžianti daryti esminį poveikį valdymo įmonės valdymui. Skaičiuojant, ar įmonės įstatinio kapitalo ar balsavimo teisių dalis sudaro ne mažiau kaip 1/10 įstatinio kapitalo, atsižvelgiama į Lietuvos Respublikos vertybinių popierių įstatyme (toliau – Vertybinių popierių įstatymas) nustatytą pareigą pranešti apie akcijų paketo įsigijimą ar jo netekimą ir asmens turimų balsų skaičiavimo tvarką.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2078](../../pakeitimai/2015/XII-2078.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19286
 
 51. Valdymo įmonės buveinės valstybė narė – valstybė narė, kurioje įregistruota įmonės buveinė. Jeigu valdymo įmonė pagal valstybės narės, kurioje ji įsteigta, teisę neturi registruotos buveinės, – valstybė narė, kurioje yra įmonės buveinė.
 
@@ -3098,3 +3100,8 @@ Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 13
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1548](../../pakeitimai/2015/XII-1548.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04822
 Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 11 straipsnio ir priedo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2078](../../pakeitimai/2015/XII-2078.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19286
+Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 2 straipsnio pakeitimo įstatymas
