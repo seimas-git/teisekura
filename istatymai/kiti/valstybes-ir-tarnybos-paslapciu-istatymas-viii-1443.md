@@ -284,7 +284,11 @@ Straipsnio pakeitimai:
 
 28) detalūs duomenys apie žvalgybos institucijų lėšas ir išlaidas žvalgybos institucijų veiklai vykdyti, ginklams, šaudmenims, sprogmenims, kovinei technikai, techninėms sistemoms, kitoms priemonėms ir medžiagoms įsigyti;
 
-29) detalūs duomenys apie žvalgybos institucijų veiklos organizavimą ir eigą, metodų, techninių sistemų, priemonių, medžiagų naudojimą, žvalgybos užduotis, operacijas, jų finansavimą, rezultatus, materialinį ir techninį aprūpinimą, žvalgybos informacija, jeigu tokia informacija nepriskiriama valstybės paslaptims.
+29) detalūs duomenys apie žvalgybos institucijų veiklos organizavimą ir eigą, metodų, techninių sistemų, priemonių, medžiagų naudojimą, žvalgybos užduotis, operacijas, jų finansavimą, rezultatus, materialinį ir techninį aprūpinimą, žvalgybos informacija, jeigu tokia informacija nepriskiriama valstybės paslaptims;
+
+30) informacija, susijusi su prašymo suteikti prieglobstį pateikimu ir nagrinėjimu.
+Papildyta straipsnio punktu:
+[Nr. XII-2082](../../pakeitimai/2015/XII-2082.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18923
 
 3. Įslaptinta informacija, išvardyta šio straipsnio 1 dalyje, informacijos rengėjo sprendimu gali būti įslaptinama kaip tarnybos paslaptis, jei pagal savo turinį bei dydį galimos žalos, kurią patirtų valstybė ją neteisėtai atskleidus ar praradus, tokia informacija nereikalauja aukštesnio apsaugos lygio.
 
@@ -1511,3 +1515,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1562](../../pakeitimai/2015/XII-1562.md), 2015-03-26, paskelbta TAR 2015-04-08, i. k. 2015-05374
 Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 17 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2082](../../pakeitimai/2015/XII-2082.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18923
+Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 7 straipsnio pakeitimo įstatymas
