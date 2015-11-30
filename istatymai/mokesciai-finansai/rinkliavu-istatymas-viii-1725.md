@@ -239,7 +239,9 @@ VIETINĖS RINKLIAVOS
 
 10) leidimo pardavinėti I, II ir TO klasės civilines pirotechnikos priemones išdavimą;
 
-11) naudojimąsi gyvenamųjų vietovių, turinčių kurorto ar kurortinės teritorijos statusą, viešąja infrastruktūra (viešoji kurorto ar kurortinės teritorijos infrastruktūra – valstybei ar savivaldybei nuosavybės teise priklausantys statiniai, įranga ir bendro naudojimo želdynai, sudarantys visuomenei galimybę naudoti kurorte esančius gamtinius išteklius sveikatinimo, turizmo ir poilsio reikmėms).
+11) naudojimąsi gyvenamųjų vietovių viešąja turizmo ir poilsio infrastruktūra, kaip ji apibrėžta Lietuvos Respublikos turizmo įstatyme, išskyrus vaikus iki 18 metų.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1669](../../pakeitimai/2015/XII-1669.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07660
 
 2. Iš vietinės rinkliavos mokėtojo negali būti reikalaujama atlyginti už objektą, už kurį pagal šį įstatymą nustatyta vietinė rinkliava, kitaip negu sumokant vietinę rinkliavą.
 
@@ -449,3 +451,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6, 6-1 straipsnių ir pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1575](../../pakeitimai/2015/XII-1575.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05689
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1669](../../pakeitimai/2015/XII-1669.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07660
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo įstatymas
