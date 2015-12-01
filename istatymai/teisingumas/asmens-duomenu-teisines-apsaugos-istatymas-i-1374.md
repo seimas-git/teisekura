@@ -672,7 +672,9 @@ Straipsnio dalies pakeitimai:
 
 3. Svarbiausi Valstybinės duomenų apsaugos inspekcijos veiklos tikslai yra prižiūrėti duomenų valdytojų veiklą tvarkant asmens duomenis, kontroliuoti asmens duomenų tvarkymo teisėtumą, užkirsti kelią duomenų tvarkymo pažeidimams, užtikrinti duomenų subjekto teisių apsaugą.
 
-4. Valstybinė duomenų apsaugos inspekcija neturi teisės kontroliuoti asmens duomenų tvarkymo teismuose.
+4. Valstybinė duomenų apsaugos inspekcija neturi teisės kontroliuoti asmens duomenų tvarkymo, kurį atlieka teismai, vykdydami teisingumą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2103](../../pakeitimai/2015/XII-2103.md), 2015-12-01, paskelbta TAR 2015-12-09, i. k. 2015-19490
 
 37 straipsnis. Valstybinės duomenų apsaugos inspekcijos veiklos teisiniai pagrindai ir principai
 
@@ -974,3 +976,8 @@ Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 1, 2, 3, 6, 20
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1430](../../pakeitimai/2014/XII-1430.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20555
 Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 15 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2103](../../pakeitimai/2015/XII-2103.md), 2015-12-01, paskelbta TAR 2015-12-09, i. k. 2015-19490
+Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 36 straipsnio pakeitimo įstatymas
