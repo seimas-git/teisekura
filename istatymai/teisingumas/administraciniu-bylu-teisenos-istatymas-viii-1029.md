@@ -1646,10 +1646,12 @@ Byla sustabdoma:
 
 4) šio įstatymo 98 straipsnio 1 dalies 8 punkte numatytu atveju – kol bus gautas kompetentingos Europos Sąjungos teisminės institucijos preliminarus nutarimas;
 
-5) šio įstatymo 98 straipsnio 2 dalyje numatytu atveju – kol bus gauta Europos žmogaus teisių teismo konsultacinė išvada.
-TAR pastaba. Papildymas 5 punktu įsigalioja nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos.
+6) šio įstatymo 98 straipsnio 2 dalyje numatytu atveju – kol bus gauta Europos žmogaus teisių teismo konsultacinė išvada.
+TAR pastaba. Papildymas 6 punktu įsigalioja nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos.
 Papildyta straipsnio punktu:
 [Nr. XII-1774](../../pakeitimai/2015/XII-1774.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09618
+Straipsnio punkto pakeitimai:
+[Nr. XII-2069](../../pakeitimai/2015/XII-2069.md), 2015-11-24, paskelbta TAR 2015-12-01, i. k. 2015-19108
 
 Straipsnio pakeitimai:
 [Nr. IX-1490](../../pakeitimai/2003/IX-1490--administraciniu-bylu-teisenos-istatymas-viii-1029.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
@@ -2680,3 +2682,8 @@ Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 15,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1774](../../pakeitimai/2015/XII-1774.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09618
 Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 4, 98 ir 99 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2069](../../pakeitimai/2015/XII-2069.md), 2015-11-24, paskelbta TAR 2015-12-01, i. k. 2015-19108
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 4, 98 ir 99 straipsnių pakeitimo įstatymo Nr. XII-1774 3 straipsnio pakeitimo įstatymas
