@@ -1213,11 +1213,17 @@ Finansų įstaiga gali būti likviduojama jos dalyvių iniciatyva arba priversti
 
 2. Finansų įstaigos bankroto procedūra gali būti atliekama tik teismo tvarka.
 
-3. Bankroto byla gali būti iškelta Lietuvos Respublikos įstatymų nustatyta tvarka tik tai nemokiai finansų įstaigai, teikiančiai licencines finansines paslaugas, kurios licencija teikti finansines paslaugas priežiūros institucijos sprendimu yra atšaukta.
+3. Neteko galios nuo 2015-12-03
+Straipsnio dalies naikinimas:
+[Nr. XII-2059](../../pakeitimai/2015/XII-2059.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19170
 
-4. Sąlygas, kurioms esant finansų įstaiga, teikianti licencines finansines paslaugas, gali būti pripažįstama nemokia, ir šios finansų įstaigos nemokumo apskaičiavimo ir įvertinimo tvarką nustato priežiūros institucija.
+4. Neteko galios nuo 2015-12-03
+Straipsnio dalies naikinimas:
+[Nr. XII-2059](../../pakeitimai/2015/XII-2059.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19170
 
-5. Pareiškimą teismui dėl bankroto bylos iškėlimo finansų įstaigai turi teisę pateikti jos dalyviai, likvidatorius (likvidacinė komisija), administracijos vadovas, kreditorius (kreditoriai), o finansų įstaigai, teikiančiai licencines finansines paslaugas, – ir priežiūros institucija.
+5. Pareiškimą teismui dėl bankroto bylos iškėlimo finansų įstaigai turi teisę pateikti jos dalyviai, likvidatorius (likvidacinė komisija), administracijos vadovas, kreditorius (kreditoriai), pertvarkymo institucija, o finansų įstaigai, teikiančiai licencines finansines paslaugas, – ir priežiūros institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2059](../../pakeitimai/2015/XII-2059.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19170
 
 6. Nutartį finansų įstaigai iškelti bankroto bylą arba atsisakyti ją iškelti teismas priima ne vėliau kaip per 15 dienų nuo pareiškimo priėmimo.
 
@@ -1370,3 +1376,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2 straipsnio ir pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1694](../../pakeitimai/2015/XII-1694.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07670
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 4 ir 38-1 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2059](../../pakeitimai/2015/XII-2059.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19170
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 57 straipsnio pakeitimo įstatymas
