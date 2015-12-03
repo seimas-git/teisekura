@@ -271,7 +271,9 @@ Straipsnio pakeitimas:
 
 2) Žemės gelmių įstatymo nustatyta tvarka gautas leidimas naudoti žemės gelmių išteklius ir ertmes;
 
-3) jos reikia įgyvendinti valstybei svarbiems ekonominiams ar kultūriniams projektams, kurių valstybinę svarbą savo sprendimu pripažįsta Seimas arba Vyriausybė;
+3) jos reikia įgyvendinti valstybei svarbiems ekonominiams ar kultūriniams projektams, kurių valstybinę svarbą savo sprendimu pripažįsta Seimas arba Vyriausybė, taip pat regiono socialinės, ekonominės plėtros ir (arba) infrastruktūros projektams, kuriuos regiono plėtros taryba Vyriausybės nustatyta tvarka pripažįsta regioninės svarbos projektais;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2132](../../pakeitimai/2015/XII-2132.md), 2015-12-03, paskelbta TAR 2015-12-09, i. k. 2015-19505
 
 4) Vyriausybės nustatyto dydžio neviršijantys žemės sklypai yra įsiterpę tarp valstybinės žemės išnuomotų žemės sklypų – šių sklypų valstybinės žemės nuomininkams;
 
@@ -279,7 +281,6 @@ Straipsnio pakeitimas:
 
 6) ji reikalinga valdžios ir privataus subjektų partnerystės sutarčiai įgyvendinti – Lietuvos Respublikos investicijų įstatymo nustatytais atvejais;
 
-Papildyta nuo 2015-01-01:
 7) ji yra su įrengtais akvakultūros tvenkiniais (įskaitant užtvankos įrenginių užimtą žemę) – šioje žemėje esančių akvakultūrai naudojamų statinių ar įrenginių savininkams.
 
 7. Žemės reformos metu valstybinės žemės ūkio paskirties žemės sklypai kaimo vietovėje, formuojami pagal žemės reformos žemėtvarkos projektus, Vyriausybės nustatyta tvarka išnuomojami be aukciono. Pirmumo teisę išsinuomoti tokią žemę turi:
@@ -344,9 +345,6 @@ Straipsnio pakeitimai:
 
 4) jeigu jie įsiterpę tarp privačių žemės sklypų ir neviršija Vyriausybės nustatyto dydžio – šių sklypų savininkams;
 
-5) kitais įstatymų nustatytais atvejais.
-
-Papildyta nauju 5 punktu, buvęs 5 punktas laikomas 6 punktu nuo 2015-01-01:
 5) jeigu jie yra su įrengtais akvakultūros tvenkiniais (įskaitant užtvankos įrenginių užimtą žemę), – tvenkiniuose akvakultūrai naudojamų statinių ar įrenginių savininkams. Iš valstybės įsigyto žemės sklypo pagrindinė žemės naudojimo paskirtis ir veiklos žemės sklype pobūdis (žuvų veisimas, auginimas ir žvejyba akvakultūros tvenkiniuose) gali būti keičiamas ne anksčiau kaip po 5 metų nuo šio žemės sklypo įsigijimo dienos;
 
 6) kitais įstatymų nustatytais atvejais.
@@ -1720,3 +1718,8 @@ Lietuvos Respublikos žemės įstatymo Nr. I-446 21 straipsnio pakeitimo įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1348](../../pakeitimai/2014/XII-1347.md), 2014-11-20, paskelbta TAR 2014-11-26, i. k. 2014-17996
 Lietuvos Respublikos žemės įstatymo Nr. I-446 42 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2132](../../pakeitimai/2015/XII-2132.md), 2015-12-03, paskelbta TAR 2015-12-09, i. k. 2015-19505
+Lietuvos Respublikos žemės įstatymo Nr. I-446 9 straipsnio pakeitimo įstatymas
