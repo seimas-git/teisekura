@@ -13,7 +13,9 @@ GYVENTOJŲ REGISTRO
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Asmens civilinės būklės pasikeitimas – gimimas, tėvystės (motinystės) nustatymas, tėvystės pripažinimas, tėvystės (motinystės) nuginčijimas, mirtis, santuokos sudarymas, santuokos nutraukimas ar pripažinimas negaliojančia, įvaikinimas, vardo, pavardės pakeitimas ir kiti su asmens civiline būkle susiję pasikeitimai.
+1. Neteko galios nuo 2017-01-01
+Straipsnio dalies naikinimas:
+[Nr. XII-2116](../../pakeitimai/2015/XII-2116.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19704
 
 2. Asmens dokumentas – Lietuvos Respublikos gyventojų registro nuostatuose nurodytas Lietuvos Respublikos valstybės ar savivaldybės institucijos asmeniui išduotas dokumentas, kuriame įrašyti duomenys apie šį asmenį.
 
@@ -43,7 +45,9 @@ Gyventojų registro objektai yra šie asmenys, kurių duomenys tvarkomi Gyventoj
 
 1) Lietuvos Respublikos piliečiai;
 
-2) asmenys be pilietybės ir kitų valstybių piliečiai, gaunantys Lietuvos Respublikoje išduodamus asmens dokumentus, deklaruojantys gyvenamąją vietą Lietuvos Respublikos teritorijoje ar registruojantys asmens civilinės būklės pasikeitimus Lietuvos Respublikos institucijose.
+2) asmenys be pilietybės ir kitų valstybių piliečiai, kurie gauna Lietuvos Respublikoje išduodamus asmens dokumentus, deklaruoja gyvenamąją vietą Lietuvos Respublikos teritorijoje ar kurių civilinės būklės aktai registruojami Lietuvos Respublikos institucijose.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2116](../../pakeitimai/2015/XII-2116.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19704
 
 6 straipsnis. Gyventojų registro valdytojas ir tvarkytojas (tvarkytojai)
 
@@ -232,3 +236,8 @@ Lietuvos Respublikos gyventojų registro įstatymo 7, 9, 11 straipsnių pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1297](../../pakeitimai/2014/XII-1297.md), 2014-11-06, paskelbta TAR 2014-11-14, i. k. 2014-16874
 Lietuvos Respublikos gyventojų registro įstatymo Nr. I-2237 pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2116](../../pakeitimai/2015/XII-2116.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19704
+Lietuvos Respublikos gyventojų registro įstatymo Nr. I-2237 2 ir 5 straipsnių pakeitimo įstatymas
