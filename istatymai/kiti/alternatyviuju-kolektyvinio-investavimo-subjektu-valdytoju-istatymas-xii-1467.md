@@ -144,7 +144,9 @@ BENDROSIOS NUOSTATOS
 
 28. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonė – juridinis asmuo, kurio įprasta veikla yra profesionaliesiems investuotojams skirto (skirtų) kolektyvinio investavimo subjekto (subjektų) valdymas. Kai investicinės bendrovės valdymas yra neperduodamas valdymo įmonei, šiame įstatyme nustatyti reikalavimai valdymo įmonėms atitinkamai taikomi pačiai investicinei bendrovei.
 
-29. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonės akcijų paketas – tiesiogiai ar netiesiogiai valdoma valdymo įmonės įstatinio kapitalo ar balsavimo teisių dalis, sudaranti ne mažiau kaip 1/10 įstatinio kapitalo ar balsavimo teisių arba leidžianti daryti esminį poveikį valdymo įmonės valdymui. Skaičiuojant, ar valdymo įmonės įstatinio kapitalo ar balsavimo teisių dalis sudaro ne mažiau kaip 1/10 įstatinio kapitalo, vadovaujamasi Lietuvos Respublikos vertybinių popierių įstatymo (toliau – Vertybinių popierių įstatymas) 23 ir 24 straipsniuose nustatytais įpareigojimais ir balsų skaičiavimo tvarka.
+29. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonės akcijų paketas – tiesiogiai ar netiesiogiai valdoma valdymo įmonės įstatinio kapitalo ar balsavimo teisių dalis, sudaranti ne mažiau kaip 1/10 įstatinio kapitalo ar balsavimo teisių arba leidžianti daryti esminį poveikį valdymo įmonės valdymui. Skaičiuojant, ar valdymo įmonės įstatinio kapitalo ar balsavimo teisių dalis sudaro ne mažiau kaip 1/10 įstatinio kapitalo, vadovaujamasi Lietuvos Respublikos vertybinių popierių įstatyme (toliau – Vertybinių popierių įstatymas) nustatyta pareiga pranešti apie akcijų paketo įsigijimą ar jo netekimą ir asmens turimų balsų skaičiavimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2079](../../pakeitimai/2015/XII-2079.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19287
 
 30. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonės atlygio dalis – valdymo įmonei tenkanti atlygio dalis, gaunama už profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymą. Į šią atlygio dalį neįeina valdymo įmonės investicijų į profesionaliesiems investuotojams skirtą kolektyvinio investavimo subjektą grąža.
 
@@ -1511,3 +1513,10 @@ priedas
 4. 2013 m. balandžio 17 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 346/2013 dėl Europos socialinio verslumo fondų (OL 2013 L 115, p. 18).
 
 5. 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos direktyva 2013/14/ES, kuria iš dalies keičiamos Direktyva 2003/41/EB dėl įstaigų, atsakingų už profesinių pensijų skyrimą, veiklos ir priežiūros, Direktyva 2009/65/EB dėl įstatymų ir kitų teisės aktų, susijusių su kolektyvinio investavimo į perleidžiamus vertybinius popierius subjektais (KIPVPS), derinimo ir Direktyva 2011/61/ES dėl alternatyvaus investavimo fondų valdytojų, kiek tai susiję su per dideliu kliovimusi kredito reitingais (OL 2013 L 145, p. 1).
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2079](../../pakeitimai/2015/XII-2079.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19287
+Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymo Nr. XII-1467 3 straipsnio pakeitimo įstatymas
