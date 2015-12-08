@@ -386,8 +386,8 @@ Straipsnio pakeitimai:
 2. Jeigu vienas savininkas turi kelis akcizais apmokestinamų prekių sandėlius, deklaracija pateikiama dėl kiekvieno sandėlio atskirai.
 
 3. Akcizais apmokestinamų prekių sandėlio savininko, registruoto gavėjo arba registruoto siuntėjo pateikiamoje akcizų deklaracijoje turi būti deklaruojama akcizų suma, kurią mokėti prievolė pagal šio įstatymo 9 straipsnį atsirado tą mokestinį laikotarpį, kurio akcizų deklaracija pateikiama, kartu su einamojo mokestinio laikotarpio avansine akcizų suma, kurią mokėti prievolė atsirado pagal šio įstatymo 12 straipsnį.
-TAR pastaba. 3 dalis taikoma deklaruojant ir mokant 2016 m. sausio mėnesio ir vėlesnių mokestinių laikotarpių akcizus, įskaitant avansines akcizų sumas.
 Straipsnio dalies pakeitimai:
+TAR pastaba. 3 dalis taikoma deklaruojant ir mokant 2016 m. sausio mėnesio ir vėlesnių mokestinių laikotarpių akcizus, įskaitant avansines akcizų sumas.
 [Nr. XII-2152](../../pakeitimai/2015/XII-2128.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19848
 
 4. Panaikinus leidimą steigti akcizais apmokestinamų prekių sandėlį, akcizų deklaracijoje, pateikiamoje už mokestinį laikotarpį, kurį panaikintas leidimas steigti akcizais apmokestinamų prekių sandėlį, be šio straipsnio 3 dalyje nustatyta tvarka apskaičiuotos akcizų sumos, turi būti deklaruota ir akcizų suma, mokėtina už visas kitą dieną po leidimo panaikinimo šiame sandėlyje buvusias akcizais apmokestinamas prekes, už kurias akcizai dar nebuvo sumokėti, ir iš sandėlio išgabentas akcizais apmokestinamas prekes, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas, tačiau kurių pristatymo į paskirties vietą (eksportuojant prekes – išgabenimo iš Europos Sąjungos teritorijos) faktas nebuvo patvirtintas iki leidimo panaikinimo dienos, išskyrus atvejus, kai už tokias prekes pagal šį įstatymą akcizai neturi būti skaičiuojami. Ši suma apskaičiuojama taikant akcizų tarifus, galiojusius leidimo panaikinimo, o už išgabentas prekes – išgabenimo dieną. Tuo atveju, kai po leidimo panaikinimo dienos gaunama įrodymų, kad prekės pristatytos į paskirties vietą (ar atitinkamai išgabentos iš Europos Sąjungos teritorijos), už prekių kiekį, kuris buvo pristatytas į paskirties vietą (ar atitinkamai išgabentas iš Europos Sąjungos teritorijos), permokėta akcizų suma įskaitoma arba grąžinama Mokesčių administravimo įstatymo nustatyta tvarka, tačiau tik tuo atveju, jeigu nuo prekių išgabenimo dienos praėjo ne ilgiau kaip 3 metai.
@@ -418,13 +418,13 @@ Už akcizais apmokestinamas prekes, už kurias pagal šį įstatymą Lietuvos Re
 12 straipsnis. Mokesčio mokėjimo tvarka
 
 1. Mokėtina akcizų suma turi būti sumokėta ne vėliau kaip iki šiame įstatyme nurodyto akcizų deklaracijos pateikimo termino pabaigos į mokesčių administratoriaus surenkamąją sąskaitą. Jeigu buvo sumokėta mokestinio laikotarpio avansinė akcizų suma, kurią mokėti prievolė atsirado pagal šio straipsnio 2 dalį, mokėtina to mokestinio laikotarpio akcizų suma mažinama sumokėtos avansinės akcizų sumos dydžiu. Jeigu šio įstatymo ar jo įgyvendinamųjų teisės aktų nustatytais atvejais asmuo, kuriam tenka prievolė mokėti akcizus, prieš gaudamas, atsigabendamas ar atsiųsdamas akcizais apmokestinamas prekes buvo sumokėjęs piniginį užstatą, mokėtina akcizų suma visų pirma įskaitoma iš piniginio užstato.
-TAR pastaba. 1 dalis taikoma deklaruojant ir mokant 2016 m. sausio mėnesio ir vėlesnių mokestinių laikotarpių akcizus, įskaitant avansines akcizų sumas.
 Straipsnio dalies pakeitimai:
+TAR pastaba. 1 dalis taikoma deklaruojant ir mokant 2016 m. sausio mėnesio ir vėlesnių mokestinių laikotarpių akcizus, įskaitant avansines akcizų sumas.
 [Nr. XII-2152](../../pakeitimai/2015/XII-2128.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19848
 
 2. Jeigu už konkretų akcizais apmokestinamų prekių sandėlį šio sandėlio savininko (ar atitinkamai registruoto gavėjo) vidutinė mokestiniam laikotarpiui tenkanti mokėtina į biudžetą akcizų suma 3 praėjusius mokestinius laikotarpius iš eilės viršijo 15 000 eurų, pradedant kitu mokestiniu laikotarpiu po to, kurį paaiškėjo šios aplinkybės, iki einamojo mokestinio laikotarpio 15 dienos į biudžetą mokama avansinė akcizų suma. Ši avansinė akcizų suma yra lygi 1/3 vidutinės mokėtinos į biudžetą akcizų sumos, kuri buvo (ar privalėjo būti) deklaruota šioje dalyje nurodytų 3 praėjusių mokestinių laikotarpių deklaracijose.
-TAR pastaba. 2 dalis taikoma deklaruojant ir mokant 2016 m. sausio mėnesio ir vėlesnių mokestinių laikotarpių akcizus, įskaitant avansines akcizų sumas.
 Straipsnio dalies pakeitimai:
+TAR pastaba. 2 dalis taikoma deklaruojant ir mokant 2016 m. sausio mėnesio ir vėlesnių mokestinių laikotarpių akcizus, įskaitant avansines akcizų sumas.
 [Nr. XII-2152](../../pakeitimai/2015/XII-2128.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19848
 
 3. Šio straipsnio 2 dalies nuostatos netaikomos akcizais apmokestinamų prekių sandėlio savininko arba registruoto gavėjo šio įstatymo 10 straipsnio 10 dalyje nustatyta tvarka apskaičiuotai mokėtinai akcizų sumai.
@@ -659,10 +659,11 @@ ETILO ALKOHOLIS IR ALKOHOLINIAI GĖRIMAI
 
 23 straipsnis. Alui taikomi akcizų tarifai
 
-1. Alui taikomas 3,11 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
+1. Alui taikomas 3,36 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 
 2. Akcizų už alų apskaičiavimo pagal faktinę tūrinę alkoholio koncentraciją taisykles nustato Vyriausybė ar jos įgaliota institucija.
 
@@ -673,9 +674,9 @@ Straipsnio pakeitimai:
 
 Vynui iš šviežių vynuogių ir kitiems fermentuotiems gėrimams taikomi tokie akcizų tarifai:
 
-1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 28,67 euro už produkto hektolitrą;
+1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 30,96 euro už produkto hektolitrą;
 
-2) šio straipsnio 1 punkte nenurodytiems gėrimams – 72,12 euro už produkto hektolitrą.
+2) šio straipsnio 1 punkte nenurodytiems gėrimams – 77,89 euro už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XI-1633](../../pakeitimai/2011/XI-1633.md), 2011-11-08, Žin., 2011, Nr. 141-6614 (2011-11-22)
@@ -683,14 +684,15 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 
 25 straipsnis. Tarpiniams produktams taikomi akcizų tarifai
 
 Tarpiniams produktams taikomi tokie akcizų tarifai:
 
-1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 89,49 euro už produkto hektolitrą;
+1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 96,65 euro už produkto hektolitrą;
 
-2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 126,27 euro už produkto hektolitrą.
+2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 136,37 euro už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XI-1633](../../pakeitimai/2011/XI-1633.md), 2011-11-08, Žin., 2011, Nr. 141-6614 (2011-11-22)
@@ -698,13 +700,15 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 
 26 straipsnis. Etilo alkoholiui taikomi akcizų tarifai
 
-1. Etilo alkoholiui taikomas 1 320,67 euro už gryno etilo alkoholio hektolitrą akcizų tarifas.
+1. Etilo alkoholiui taikomas 1 353,69 euro už gryno etilo alkoholio hektolitrą akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 
 2. Apskaičiuojant mokėtiną akcizų sumą už šiame straipsnyje nurodytus produktus, gryno etilo alkoholio hektolitru laikoma 100 litrų etilo alkoholio, kurio faktinė tūrinė alkoholio koncentracija procentais yra 100 procentų, o temperatūra – 20 °C. Visas gryno etilo alkoholio kiekis hektolitrais apvalinamas iki sveikojo skaičiaus tūkstantosios dalies.
 
@@ -759,15 +763,17 @@ APDOROTAS TABAKAS
 
 2. Cigaretėms taikomas toks akcizų tarifas:
 
-1) specifinis elementas – 48,08 euro;
+1) specifinis elementas – 50,68 euro;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 
 2) vertybinis elementas – 25 procentai.
 
-3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 77,91 euro už 1 000 cigarečių.
+3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 85 eurai už 1 000 cigarečių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 
 4. Šio įstatymo 3 straipsnio 11 dalyje nurodytus požymius atitinkantis tabako ritinėlis, kuris (be filtro ar kandiklio) yra ilgesnis kaip 8 cm, bet ne ilgesnis kaip 11 cm, šiame įstatyme laikomas dviem cigaretėmis; ritinėlis, kuris ilgesnis kaip 11 cm, bet ne ilgesnis kaip 14 cm, atitinkamai laikomas trimis cigaretėmis ir taip toliau.
 
@@ -783,10 +789,11 @@ Straipsnio pakeitimai:
 
 31 straipsnis. Kitam apdorotam tabakui taikomi akcizų tarifai
 
-1. Cigarams ir cigarilėms taikomas 28,09 euro už kilogramą produkto akcizų tarifas.
+1. Cigarams ir cigarilėms taikomas 29,54 euro už kilogramą produkto akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 
 2. Rūkomajam tabakui taikomas 54,16 euro už kilogramą produkto akcizų tarifas.
 2 dalies redakcija nuo 2018-01-01:
@@ -1496,5 +1503,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 10 ir 12 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2160](../../pakeitimai/2015/XII-2128.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19858
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 40 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30 ir 31 straipsnių pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
