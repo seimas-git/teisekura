@@ -27,7 +27,6 @@ Straipsnio pakeitimai:
 4 straipsnis. Mokesčio objektas
 
 Mokesčio objektas yra valstybės įmonės savininko patikėjimo teise valstybės įmonei perduotas turtas, kurio vertė šiame įstatyme prilyginama valstybės įmonės savininko kapitalui, išskyrus žemę.
-TAR pastaba. 4 straipsnio nuostata taikoma apskaičiuojant mokestį už valstybės turto naudojimą patikėjimo teise už 2005 metais prasidėjusį ir vėlesnius mokestinius laikotarpius.
 
 Straipsnio pakeitimai:
 [Nr. X-246](../../pakeitimai/2005/X-246.md), 2005-06-16, Žin., 2005, Nr. 81-2938 (2005-06-30), i. k. 1051010ISTA000X-246
@@ -58,7 +57,9 @@ Straipsnio pakeitimai:
 
 1. Valstybės įmonės savininko kapitalo dydis, nuo kurio skaičiuojamas mokestis, nustatomas pagal mokestinio laikotarpio pirmos dienos būklę.
 
-2. Valstybės įmonė pateikia teritorinei valstybinei mokesčių inspekcijai, kurioje ji įregistruota kaip mokesčių mokėtoja, mokesčio deklaraciją iki mokestinio laikotarpio septinto mėnesio pirmos dienos.
+2. Valstybės įmonė pateikia teritorinei valstybinei mokesčių inspekcijai, kurioje ji įregistruota kaip mokesčių mokėtoja, mokesčio deklaraciją iki mokestinio laikotarpio septinto mėnesio penkioliktos dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2156](../../pakeitimai/2015/XII-2156.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19853
 
 3. Mokesčio deklaracijos formą bei užpildymo tvarką nustato Valstybinė mokesčių inspekcija prie Finansų ministerijos.
 
@@ -88,7 +89,7 @@ Už šio įstatymo pažeidimus skiriamos baudos ir skaičiuojami delspinigiai Li
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -111,3 +112,8 @@ Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1753](../../pakeitimai/2011/XI-1753.md), 2011-12-01, Žin., 2011, Nr. 150-7052 (2011-12-08), i. k. 1111010ISTA0XI-1753
 Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise įstatymo 5 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2156](../../pakeitimai/2015/XII-2156.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19853
+Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise įstatymo Nr. IX-2332 7 straipsnio pakeitimo įstatymas
