@@ -273,12 +273,21 @@ Straipsnio dalies pakeitimai:
 
 3. Savivaldybės taryba atskiru sprendimu gali vietinės rinkliavos dydį kartą per metus indeksuoti, taikydama metinį vartojimo kainų indeksą, jeigu jis didesnis negu 1,1.
 
+131 straipsnis. Vietinių rinkliavų mokėjimas
+
+Vietinė rinkliava mokama į savivaldybės, nustačiusios vietinę rinkliavą, biudžeto sąskaitą.
+
+Papildyta straipsniu:
+[Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
+
 IV SKYRIUS
 RINKLIAVŲ RINKIMO KONTROLĖ IR ATSAKOMYBĖ
 
 14 straipsnis. Rinkliavų rinkimo kontrolė
 
-1. Rinkliavų rinkimą kontroliuoja vietos mokesčio administratorius, Valstybės kontrolė, o vietinių rinkliavų - dar ir savivaldybės kontrolieriai.
+1. Valstybės rinkliavų rinkimą kontroliuoja Valstybinė mokesčių inspekcija, Valstybės kontrolė, o vietinių rinkliavų rinkimą – savivaldybės, nustačiusios vietinę rinkliavą, kontrolierius (savivaldybės kontrolės ir audito tarnyba).
+Straipsnio dalies pakeitimai:
+[Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
 
 2. Jeigu patikrinimo metu nustatyta, kad valstybės rinkliavos buvo paimta per mažai arba ji iš viso nebuvo paimta, tai trūkstama arba visa valstybės rinkliavos suma išieškoma į atitinkamą biudžetą iš institucijos, dėl kurios kaltės paimta per maža arba visai nepaimta valstybės rinkliava, Mokesčių administravimo įstatymo nustatyta tvarka. Institucijai žalą atlygina atsakingi valstybės tarnautojai įstatymų nustatyta tvarka.
 
@@ -456,3 +465,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6 straipsnio pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1669](../../pakeitimai/2015/XII-1669.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07660
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 papildymo 13-1 straipsniu ir 14 straipsnio pakeitimo įstatymas
