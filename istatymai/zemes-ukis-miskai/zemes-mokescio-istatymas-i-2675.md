@@ -3,9 +3,7 @@
 Nauja redakcija nuo 2013-01-01:
 [Nr. XI-1829](../../pakeitimai/2011/XI-1829.md), 2011-12-21, Žin. 2011, Nr. 163-7743 (2011-12-31), i. k. 1111010ISTA0XI-1829
 
-Lietuvos respublikos
-žemės mokesčio
-Į S T A T Y M A S
+Lietuvos respublikos žemės mokesčio ĮSTATYMAS
 
 I SKYRIUS
 BENDROSIOS NUOSTATOS
@@ -110,7 +108,11 @@ Straipsnio punkto pakeitimai:
 
 8) į Kultūros vertybių registrą įrašytų istorinių, architektūrinių ir dailės nekilnojamojo kultūros paveldo objektų teritorijų žemė kaimo vietovėse ir etnografinių kaimų teritorijose esančių etnografinių sodybų žemė;
 
-9) ūkininko ūkiui steigti įgyta žemė – tris mokesčio mokestinius laikotarpius nuo nuosavybės teisės įgijimo. Tokio pobūdžio lengvata, įskaitant iki šio įstatymo įsigaliojimo taikytą, tam pačiam asmeniui taikoma tik vieną kartą.
+9) ūkininko ūkiui steigti įgyta žemė – tris mokesčio mokestinius laikotarpius nuo nuosavybės teisės įgijimo. Tokio pobūdžio lengvata, įskaitant iki šio įstatymo įsigaliojimo taikytą, tam pačiam asmeniui taikoma tik vieną kartą;
+
+10) žemė, nuosavybės teise priklausanti tradicinėms ir kitoms valstybės pripažintoms religinėms bendruomenėms, bendrijoms ir centrams.
+Papildyta straipsnio punktu:
+[Nr. XII-2159](../../pakeitimai/2015/XII-2159.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19857
 
 3. Savivaldybių tarybos turi teisę savo biudžeto sąskaita sumažinti mokestį arba visai nuo jo atleisti.
 
@@ -256,4 +258,9 @@ Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 8 straipsnio pakeiti
 11.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1578](../../pakeitimai/2015/XII-1578.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05692
+Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 8 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2159](../../pakeitimai/2015/XII-2159.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19857
 Lietuvos Respublikos žemės mokesčio įstatymo Nr. I-2675 8 straipsnio pakeitimo įstatymas
