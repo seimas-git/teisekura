@@ -30,13 +30,19 @@ Vilnius
 
 7. Skolos grąžinimo sutartis – Vyriausybei atstovaujančios Lietuvos Respublikos finansų ministerijos (toliau – Finansų ministerija) ir valstybės skolininko arba valstybės garantuojamo skolininko sudaryta sutartis dėl skolos valstybei, atsiradusios dėl šių skolininkų neįvykdytų arba netinkamai įvykdytų įsipareigojimų pagal valstybės perskolinamos paskolos arba valstybės garantuojamos paskolos sutartis, grąžinimo.
 
+71. Tarptautinė finansų institucija – Lietuvos Respublikos tarptautine sutartimi, šios sutarties pagrindu pasirašytu susitarimu arba Europos Sąjungos teisės aktais įsteigtas subjektas, turintis juridinio asmens statusą ir vykdantis tokioje sutartyje, susitarime arba Europos Sąjungos teisės akte nustatytą finansinę ir (arba) investicinę veiklą, arba tokio subjekto valdomas fondas.
+Papildyta straipsnio dalimi:
+[Nr. XII-2146](../../pakeitimai/2015/XII-2146.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19629
+
 8. Užsienio kreditoriai – juridiniai ar fiziniai asmenys, kurių pagrindiniai asmeniniai ir ekonominiai interesai yra kitose (ne Lietuvos Respublikoje) šalyse, kurie nuolat veikia ar gyvena kitose šalyse arba veikia ar gyvena Lietuvos Respublikoje trumpiau negu vienus metus ir yra įsigiję Vyriausybės vertybinių popierių, suteikę paskolų pagal paskolų sutartis arba kitus įsipareigojamuosius skolos dokumentus.
 
 9. Valdžios sektorius – sektorius, apimantis centrinės valdžios (Vyriausybės ir kitų prie šio sektoriaus priskiriamų subjektų), vietos valdžios (savivaldybių ir kitų prie šio sektoriaus priskiriamų subjektų) ir valstybės socialinės apsaugos fondų (Valstybinio socialinio draudimo fondo, Privalomojo sveikatos draudimo fondo ir kitų prie šio sektoriaus priskiriamų subjektų) sektorius. Subjektų priskyrimą prie sektorių ir klasifikavimą pagal sektorius nustato Vyriausybė arba jos įgaliota institucija.
 
 10. Valstybės garantija – valstybės turtinis įsipareigojimas grąžinti visą skolą arba jos dalį ir sumokėti už grąžinamą skolą ar jos dalį palūkanas vidaus arba užsienio kreditoriui už valstybės garantuojamą skolininką, jeigu šis neįvykdo paskolos sutartyje arba kituose įsipareigojamuosiuose skolos dokumentuose nustatytų įsipareigojimų arba įvykdo ne visus tokius įsipareigojimus.
 
-11. Valstybės garantija tarptautinei finansų institucijai – valstybės turtinis įsipareigojimas Lietuvos Respublikos tarptautinėje sutartyje ar šios sutarties pagrindu pasirašytame susitarime nustatytomis sąlygomis įvykdyti turtinius įsipareigojimus pagal tarptautinės finansų institucijos suteiktas arba garantuotas paskolų sutartis, jeigu trečiųjų šalių subjektai neįvykdo šiose paskolų sutartyse nustatytų įsipareigojimų arba įvykdo ne visus tokius įsipareigojimus.
+11. Valstybės garantija tarptautinei finansų institucijai – valstybės turtinis įsipareigojimas Lietuvos Respublikos tarptautinėje sutartyje, šios sutarties pagrindu pasirašytame susitarime arba Europos Sąjungos teisės aktuose nustatytomis sąlygomis įvykdyti turtinius įsipareigojimus pagal tarptautinės finansų institucijos pasirašytas arba garantuotas paskolų, vertybinių popierių emisijos platinimo arba kitas skolinimo (skolinimosi) sutartis, jeigu tarptautinė finansų institucija arba trečiųjų šalių subjektai neįvykdo šiose sutartyse nustatytų įsipareigojimų arba įvykdo ne visus tokius įsipareigojimus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2146](../../pakeitimai/2015/XII-2146.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19629
 
 12. Valstybės garantija už garantijų instituciją – valstybės turtinis įsipareigojimas įvykdyti jos garantuojamos garantijų institucijos įsipareigojimus Lietuvos Respublikos ir užsienio valstybių kredito įstaigoms, finansinės nuomos (lizingo) bendrovėms, jeigu garantijų institucija neįvykdo garantijoje nustatytų įsipareigojimų arba įvykdo ne visus tokius įsipareigojimus.
 
@@ -163,7 +169,13 @@ Straipsnio pakeitimai:
 
 6) valstybės prisiimtiems garantiniams įsipareigojimams pagal suteiktas valstybės garantijas vykdyti;
 
-7) Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nustatytiems tikslams ir kitiems tikslams, kai dėl to yra priimtas atskiras įstatymas.
+7) Lietuvos Respublikos įsipareigojimams, susijusiems su Europos Sąjungos politikos įgyvendinimu, vykdyti, įskaitant rezervinių lėšų sukaupimą ir (arba) paskolinimą, kaip tai numatyta Europos Sąjungos teisės aktuose, Europos Sąjungos institucijų ar organizacijų sprendimuose ir (arba) su tuo susijusiose sutartyse ar susitarimuose;
+Papildyta straipsnio punktu:
+[Nr. XII-2146](../../pakeitimai/2015/XII-2146.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19629
+
+8) Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nustatytiems tikslams ir kitiems tikslams, kai dėl to yra priimtas atskiras įstatymas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2146](../../pakeitimai/2015/XII-2146.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19629
 
 2. Vyriausybė valstybės vardu gali teikti valstybės garantiją dėl:
 
@@ -175,7 +187,9 @@ Straipsnio pakeitimai:
 
 4) Lietuvos Respublikos juridinio asmens ar Lietuvos Respublikoje įsteigto Europos ekonominės erdvės valstybės narės įmonės filialo imamų paskolų, kai tokios paskolos imamos refinansuoti perskolinamą paskolą arba valstybės garantuojamą paskolą.
 
-3. Vyriausybė valstybės vardu gali teikti valstybės garantiją tarptautinei finansų institucijai pagal Lietuvos Respublikos tarptautines sutartis ar šių sutarčių pagrindu su tarptautine finansų institucija pasirašytus susitarimus.
+3. Vyriausybė valstybės vardu gali teikti valstybės garantiją tarptautinei finansų institucijai pagal Europos Sąjungos teisės aktus, Europos Sąjungos institucijų ar organizacijų sprendimus ir (arba) su tuo susijusias sutartis ar susitarimus, Lietuvos Respublikos tarptautines sutartis ar šių sutarčių pagrindu su tarptautine finansų institucija pasirašytus susitarimus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2146](../../pakeitimai/2015/XII-2146.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19629
 
 4. Garantijų institucija gali teikti garantijas dėl:
 
@@ -271,11 +285,14 @@ Straipsnio pakeitimai:
 
 10 straipsnis. Prievolių neįvykdymo teisinės pasekmės
 
-1. Už pavėluotą perskolinamos paskolos ar skolos grąžinimo sutartyse nustatytų turtinių įsipareigojimų vykdymą šiose sutartyse nustatomi delspinigiai už kiekvieną pradelstą dieną. Delspinigių dydis apskaičiuojamas taikant praėjusio kalendorinio ketvirčio aukciono būdu išleistų Lietuvos Respublikos valstybės iždo vekselių metinės palūkanų normos svertinį vidurkį, kuris sutartyse gali būti padidintas ne daugiau kaip 10 procentinių punktų, padalytą iš 360. Vyriausybė arba Mokslo ir studijų įstatyme nurodytų valstybės remiamų paskolų atveju – jos įgaliota institucija ar įstaiga turi teisę atleisti valstybės skolininką nuo apskaičiuotų, bet nesumokėtų delspinigių už laiku negrąžintas perskolinamas paskolas arba skolas ir nesumokėtas palūkanas mokėjimo arba sustabdyti delspinigių skaičiavimą valstybės skolininkui arba valstybės garantuojamam skolininkui, taip pat atleisti šiuos skolininkus nuo nesumokėto valiutų kursų skirtumo, kuris apskaičiuotas, kai jie praleido prievolės įvykdymo terminą, o po šio termino pabaigos – kai dėl valiutų kursų pasikeitimo valiuta, kuria turi būti mokama, nuvertėjo, mokėjimo. Atleidimo nuo delspinigių mokėjimo, nuo valiutų kursų skirtumo mokėjimo, taip pat delspinigių skaičiavimo sustabdymo sąlygos:
+1. Už pavėluotą perskolinamos paskolos ar skolos grąžinimo sutartyse nustatytų turtinių įsipareigojimų vykdymą šiose sutartyse nustatomi delspinigiai už kiekvieną pradelstą dieną. Delspinigių dydis apskaičiuojamas taikant praėjusio kalendorinio ketvirčio aukciono būdu išleistų Vyriausybės iždo vekselių metinės palūkanų normos svertinį vidurkį, padidintą 10 procentinių punktų, padalytą iš 360. Jeigu praėjusį kalendorinį ketvirtį aukciono būdu nebuvo išleisti Vyriausybės iždo vekseliai, taikomas paskutinis prieš tai buvęs delspinigių dydis. Vyriausybė arba, kai teikiamos Mokslo ir studijų įstatyme nurodytos valstybės remiamos paskolos, jos įgaliota institucija ar įstaiga turi teisę atleisti valstybės skolininką nuo apskaičiuotų, bet nesumokėtų delspinigių už laiku negrąžintas perskolinamas paskolas arba skolas ir nesumokėtas palūkanas mokėjimo arba sustabdyti delspinigių skaičiavimą valstybės skolininkui arba valstybės garantuojamam skolininkui, taip pat atleisti šiuos skolininkus nuo nesumokėto valiutų kursų skirtumo mokėjimo, kai šis skirtumas apskaičiuotas skolininkams praleidus prievolės įvykdymo terminą, ir nuo nesumokėto valiutų kursų skirtumo mokėjimo, kai po prievolės įvykdymo termino pabaigos valiuta, kuria turi būti mokama, nuvertėjo dėl valiutų kursų pasikeitimo. Atleidimo nuo delspinigių mokėjimo, nuo valiutų kursų skirtumo mokėjimo, taip pat delspinigių skaičiavimo sustabdymo sąlygos:
 
 1) valstybės skolininkas arba valstybės garantuojamas skolininkas neturi galimybės sumokėti visos skolos, įskaitant delspinigius ir (arba) valiutų kursų skirtumą, tačiau, atsižvelgiant į skolos išieškojimo galimybes, išlaidas ir galimas neigiamas priverstinio skolos išieškojimo pasekmes valstybės ar atskiro regiono mastu, atleidus valstybės skolininką arba valstybės garantuojamą skolininką nuo apskaičiuotų, bet nesumokėtų delspinigių ar jų dalies ir (arba) nuo nesumokėto valiutų kursų skirtumo mokėjimo, jis įsipareigoja padengti likusią skolos dalį ir esant galimybei pateikia skolos grąžinimą užtikrinančias priemones;
 
 2) valstybės skolininko arba valstybės garantuojamo skolininko – fizinio asmens, taip pat ūkininko, individualios įmonės savininko arba ūkinės bendrijos nario – ekonominė (socialinė) padėtis yra sunki. Kriterijus, kuriais vadovaujantis pripažįstama, kad valstybės skolininko arba valstybės garantuojamo skolininko – fizinio asmens, taip pat ūkininko, individualios įmonės savininko arba ūkinės bendrijos nario – ekonominė (socialinė) padėtis yra sunki, nustato Vyriausybė arba jos įgaliota institucija.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-2146](../../pakeitimai/2015/XII-2146.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19629
 
 2. Finansų ministerija arba Mokslo ir studijų įstatyme nurodytų valstybės remiamų paskolų atveju – Vyriausybės įgaliota institucija ar įstaiga turi teisę išieškoti iš valstybės skolininko arba valstybės garantuojamo skolininko laiku negrąžintą perskolinamą paskolą arba skolą ar jos dalį, nesumokėtas palūkanas, delspinigius, valiutų kursų skirtumą arba kitas sutartyse nurodytas įmokas ir valstybės patirtas išlaidas, susijusias su reikalavimo įvykdyti prievolę pareiškimu. Jeigu valstybės garantuojamas skolininkas nevykdo sutartinių įsipareigojimų ir dėl to valstybei, kaip garantui, tenka juos įvykdyti, Finansų ministerija arba Mokslo ir studijų įstatyme nurodytų valstybės remiamų paskolų atveju – Vyriausybės įgaliota institucija ar įstaiga įgyja atgręžtinio reikalavimo teisę valstybės garantuojamam skolininkui. Jeigu valstybės skolininkas arba valstybės garantuojamas skolininkas praleido prievolės įvykdymo terminą, o po šio termino pabaigos dėl valiutų kursų pasikeitimo valiuta, kuria turi būti mokama, nuvertėjo, šie skolininkai privalo sumokėti Finansų ministerijai arba Mokslo ir studijų įstatyme nurodytų valstybės remiamų paskolų atveju – Vyriausybės įgaliotai institucijai ar įstaigai valiutos kurso, buvusio prievolės įvykdymo termino suėjimo metu, ir mokėjimo metu esančio kurso skirtumą. Finansų ministerijos sprendimai dėl skolos išieškojimo iš valstybės skolininko arba valstybės garantuojamo skolininko perduodami antstoliams vykdyti Civilinio proceso kodekso nustatyta tvarka.
 
@@ -431,3 +448,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1123](../../pakeitimai/2014/XII-1123.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13629
 Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 3 ir 6 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2146](../../pakeitimai/2015/XII-2146.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19629
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2, 4 ir 10 straipsnių pakeitimo įstatymas
