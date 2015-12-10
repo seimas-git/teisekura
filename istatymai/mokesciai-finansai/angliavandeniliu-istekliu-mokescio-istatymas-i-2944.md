@@ -3,9 +3,7 @@
 Nauja redakcija nuo 2015-01-01:
 [Nr. XII-1381](../../pakeitimai/2014/XII-1381.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19666
 
-LIETUVOS RESPUBLIKOS
-ANGLIAVANDENILIŲ IŠTEKLIŲ MOKESČIO
-ĮSTATYMAS
+LIETUVOS RESPUBLIKOS ANGLIAVANDENILIŲ IŠTEKLIŲ MOKESČIO ĮSTATYMAS
 
 1 straipsnis. Įstatymo paskirtis
 
@@ -53,7 +51,9 @@ Angliavandenilių išteklių mokesčio mokėtojai yra Lietuvos ir užsienio apmo
 
 2. Angliavandenilių išteklių mokestis yra apskaičiuojamas nuo vidutinės per kalendorinį ketvirtį išgautų tradicinių ir išsklaidytųjų angliavandenilių (naftos ir dujų) išteklių pardavimo kainos.
 
-3. Mokestinio laikotarpio angliavandenilių išteklių mokesčio deklaracija privalo būti pateikta ne vėliau kaip iki kito kalendorinio ketvirčio pirmojo mėnesio 20 dienos, o mokestis sumokamas ne vėliau kaip iki kito kalendorinio ketvirčio pirmojo mėnesio 25 dienos.
+3. Mokestinio laikotarpio angliavandenilių išteklių mokesčio deklaracija privalo būti pateikta ir mokestis sumokamas ne vėliau kaip iki kito kalendorinio ketvirčio antrojo mėnesio 15 dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2158](../../pakeitimai/2015/XII-2158.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19856
 
 4. Angliavandenilių išteklių mokesčio deklaracijų formas, reikalaujamus jose pateikti duomenis ir pildymo tvarką nustato Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos (toliau – Valstybinė mokesčių inspekcija).
 
@@ -82,7 +82,7 @@ Angliavandenilių išteklių mokesčio mokėtojai yra Lietuvos ir užsienio apmo
 2. Šio įstatymo 10 straipsnio 1 dalyje nustatyta bauda yra įskaitoma: 90 procentų – į valstybės biudžetą ir teisės aktų nustatyta tvarka naudojama Aplinkos apsaugos rėmimo programai finansuoti, 10 procentų – į savivaldybės, kurios teritorijoje yra išgaunami angliavandenilių ištekliai, biudžetą ir teisės aktų nustatyta tvarka naudojama Savivaldybių aplinkos apsaugos rėmimo specialiajai programai finansuoti.
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                        VYTAUTAS LANDSBERGIS
+AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                           VYTAUTAS LANDSBERGIS
 
 Vilnius, 1992 m. spalio 7 d.
 Nr. I-2944
@@ -108,3 +108,8 @@ Lietuvos Respublikos naftos ir dujų išteklių mokesčio įstatymo 4, 5 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1381](../../pakeitimai/2014/XII-1381.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19666
 Lietuvos Respublikos naftos ir dujų išteklių mokesčio įstatymo Nr. I-2944 pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2158](../../pakeitimai/2015/XII-2158.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19856
+Lietuvos Respublikos angliavandenilių išteklių mokesčio įstatymo Nr. I-2944 8 straipsnio pakeitimo įstatymas
