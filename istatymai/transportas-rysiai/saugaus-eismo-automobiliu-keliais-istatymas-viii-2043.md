@@ -758,11 +758,21 @@ Straipsnio pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
 
-7. Vairuodamas motorinę transporto priemonę, traktorių, savaeigę mašiną, vairuotojas privalo vykdyti vairuotojo pažymėjime nurodytas sąlygas (vairuoti tik su akiniais ar kontaktiniais lęšiais; tik transporto priemones su rankiniu valdymu, transporto priemones su automatine pavarų dėže ir pan.).
+8. Turintiems teisę vairuoti B, C arba D kategorijų transporto priemones vairuotojams suteikiama teisė vairuoti A kategorijos transporto priemones tik po to, kai jie išlaiko egzaminą.
+Papildyta straipsnio dalimi:
+[Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
 
-8. Vairavimo praktinį egzaminą asmuo gali laikyti tik sukakęs šio įstatymo 23 straipsnyje nustatytą amžių, atsižvelgiant į motorinės transporto priemonės, traktoriaus ar savaeigės mašinos kategoriją, taip pat pasibaigus teisės vairuoti transporto priemones atėmimo terminui.
+9. Vairuodamas motorinę transporto priemonę, traktorių, savaeigę mašiną, vairuotojas privalo vykdyti vairuotojo pažymėjime nurodytas sąlygas (vairuoti tik su akiniais ar kontaktiniais lęšiais; tik transporto priemones su rankiniu valdymu, transporto priemones su automatine pavarų dėže ir pan.).
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
 
-9. Asmenys, kurie vairavo transporto priemonę neturėdami teisės vairuoti transporto priemones, tokią teisę gali įgyti ne anksčiau kaip po vienų metų nuo šio pažeidimo padarymo dienos.
+10. Vairavimo praktinį egzaminą asmuo gali laikyti tik sukakęs šio įstatymo 23 straipsnyje nustatytą amžių, atsižvelgiant į motorinės transporto priemonės, traktoriaus ar savaeigės mašinos kategoriją, taip pat pasibaigus teisės vairuoti transporto priemones atėmimo terminui.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
+
+11. Asmenys, kurie vairavo transporto priemonę neturėdami teisės vairuoti transporto priemones, tokią teisę gali įgyti ne anksčiau kaip po vienų metų nuo šio pažeidimo padarymo dienos.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
 
 Straipsnio pakeitimai:
 [Nr. XI-893](../../pakeitimai/2010/XI-893.md), 2010-06-10, Žin., 2010, Nr. 75-3791 (2010-06-29)
