@@ -336,6 +336,10 @@ SOCIALINIŲ PASLAUGŲ TEIKIMAS
 
 8. Socialinės paslaugos socialinės rizikos šeimai teikiamos padedant ugdyti suaugusių šeimos narių socialinius įgūdžius ir motyvaciją kurti saugią, sveiką ir darnią aplinką savo namuose, šeimoje, palaikyti socialinius ryšius su visuomene ir užtikrinti šioje šeimoje augančių vaikų visapusį vystymąsi ir ugdymą. Teikiant socialines paslaugas socialinės rizikos šeimai, turi būti užtikrinamas socialinių paslaugų teikimas ir vaikams.
 
+9. Vaikus globojančiai šeimai, globėjams (rūpintojams), įtėviams ir šeimynų dalyviams ar besirengiantiems jais tapti asmenims kiekvienoje savivaldybėje nuolat teikiama atestuotų socialinių darbuotojų ir kitų specialistų pagalba, užtikrinanti jų prižiūrimų, globojamų (rūpinamų) ar įvaikintų vaikų visapusį vystymąsi ir ugdymą.
+Papildyta straipsnio dalimi:
+[Nr. XII-2193](../../pakeitimai/2015/XII-2193.md), 2015-12-15, paskelbta TAR 2015-12-22, i. k. 2015-20220
+
 19 straipsnis. Socialinių paslaugų teikėjai
 
 1. Bendrąsias socialines paslaugas, socialinę priežiūrą teikia tos socialinių paslaugų įstaigos, kurių veiklos sritis yra socialinių paslaugų teikimas ir kurių teikiamos socialinės paslaugos atitinka teisės aktų reglamentuotus bendrosioms socialinėms paslaugoms, socialinei priežiūrai keliamus reikalavimus.
@@ -863,3 +867,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo 23 ir 32 straipsnių pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1014](../../pakeitimai/2014/XII-1014.md), 2014-07-10, paskelbta TAR 2014-07-23, i. k. 2014-10465
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 2, 11, 13, 14, 19, 20, 21, 23, 24, 26, 29, 30, 31, 32, 38 straipsnių pakeitimo ir Įstatymo papildymo 14-1, 24-1 straipsniais įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2193](../../pakeitimai/2015/XII-2193.md), 2015-12-15, paskelbta TAR 2015-12-22, i. k. 2015-20220
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 18 straipsnio pakeitimo įstatymas
