@@ -150,13 +150,12 @@ Straipsnio pakeitimai:
 
 8 straipsnis. Mokinio reikmenims įsigyti skiriamų lėšų dydžio nustatymas ir mokinio reikmenų rinkinių sudarymas
 
-1. Mokinio reikmenims įsigyti (įskaitant pirkimo pridėtinės vertės mokestį) skiriama 120 procentų bazinės socialinės išmokos dydžio suma vienam mokiniui per kalendorinius metus.
-Straipsnio dalies pakeitimai:
-[Nr. XI-103](../../pakeitimai/2008/XI-103.md), 2008-12-22, Žin., 2008, Nr. 149-6027 (2008-12-30), i. k. 1081010ISTA00XI-103
+1. Mokinio reikmenims įsigyti (įskaitant pirkimo pridėtinės vertės mokestį) skiriama 1,5 bazinės socialinės išmokos dydžio suma vienam mokiniui per kalendorinius metus.
 
-2. Jeigu mokinys yra patyręs socialinę riziką, individualios mokymosi priemonės į mokinio reikmenų rinkinius įtraukiamos vadovaujantis Vyriausybės ar jos įgaliotos institucijos patvirtintu Individualiųjų mokymosi priemonių sąrašu. Mokinio reikmenų rinkiniai kiekvienam mokiniui sudaromi pagal jo individualius poreikius, atsižvelgiant į bendrai gyvenančių asmenų auginamų vaikų skaičių, jų jau turimus mokinio reikmenis ir vadovaujantis savivaldybės tarybos nustatyta paramos mokinio reikmenims įsigyti tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XI-1774](../../pakeitimai/2011/XI-1774.md), 2011-12-01, Žin., 2011, Nr. 155-7355 (2011-12-20), i. k. 1111010ISTA0XI-1774
+2. Jeigu mokinys patiria socialinę riziką arba mokinį augina bendrai gyvenantys asmenys, patiriantys socialinę riziką, individualios mokymosi priemonės į mokinio reikmenų rinkinius įtraukiamos vadovaujantis Vyriausybės ar jos įgaliotos institucijos patvirtintu Individualiųjų mokymosi priemonių sąrašu. Mokinio reikmenų rinkiniai kiekvienam mokiniui sudaromi pagal jo individualius poreikius, atsižvelgiant į bendrai gyvenančių asmenų auginamų vaikų skaičių, jų jau turimus mokinio reikmenis ir vadovaujantis savivaldybės tarybos nustatyta paramos mokinio reikmenims įsigyti tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
 
 TREČIASIS SKIRSNIS
 SOCIALINĖS PARAMOS MOKINIAMS ADMINISTRAVIMAS
@@ -177,15 +176,20 @@ Straipsnio dalies pakeitimai:
 
 2. Dėl mokinio nemokamo maitinimo prašymą-paraišką (prašymą) pareiškėjas gali pateikti ir mokyklos, kurioje mokinys mokosi ar kuri organizuoja dienines vasaros poilsio stovyklas, administracijai. Šiuo atveju mokykla prašymą-paraišką (prašymą) perduoda pareiškėjo deklaruotos gyvenamosios vietos savivaldybės administracijai, o jeigu gyvenamoji vieta nedeklaruota, – savivaldybės, kurioje gyvena, administracijai.
 
-3. Kad mokinys gautų nemokamą maitinimą nuo mokslo metų pradžios ir paramą mokinio reikmenims įsigyti, pareiškėjas gali kreiptis nuo tų metų liepos 1 dienos. Kad mokinys gautų nemokamą maitinimą vasaros atostogų metu mokykloje organizuojamoje dieninėje vasaros poilsio stovykloje, pareiškėjas gali kreiptis nuo kalendorinių metų gegužės 1 dienos, išskyrus šio įstatymo 11 straipsnio 2 dalies 3 punkte nustatytą atvejį, kai atskiras prašymas nereikalingas. Dėl paramos mokinio reikmenims įsigyti pareiškėjas gali kreiptis iki kalendorinių metų spalio 5 dienos.
+3. Kad mokinys gautų nemokamą maitinimą nuo mokslo metų pradžios ir paramą mokinio reikmenims įsigyti, pareiškėjas prašymą-paraišką (prašymą) gali pateikti nuo kalendorinių metų liepos 1 dienos. Kad mokinys gautų nemokamą maitinimą vasaros atostogų metu mokykloje organizuojamoje dieninėje vasaros poilsio stovykloje, pareiškėjas prašymą-paraišką (prašymą) gali pateikti nuo kalendorinių metų gegužės 1 dienos, išskyrus šio įstatymo 11 straipsnio 2 dalies 3 punkte nustatytą atvejį, kai atskiras prašymas-paraiška (prašymas) nereikalingas. Dėl paramos mokinio reikmenims įsigyti prašymą-paraišką (prašymą) pareiškėjas gali pateikti iki kalendorinių metų spalio 5 dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-742](../../pakeitimai/2013/XII-742.md), 2013-12-23, Žin., 2013, Nr. 140-7090 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00008
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
 
 4. Jeigu kreipimosi dėl socialinės paramos mokiniams metu bendrai gyvenantys asmenys ar vienas gyvenantis asmuo gauna piniginę socialinę paramą pagal Piniginės socialinės paramos nepasiturintiems gyventojams įstatymą, pareiškėjas pateikia mokyklos ar gyvenamosios vietos savivaldybės administracijai laisvos formos prašymą socialinei paramai mokiniams gauti.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1774](../../pakeitimai/2011/XI-1774.md), 2011-12-01, Žin., 2011, Nr. 155-7355 (2011-12-20), i. k. 1111010ISTA0XI-1774
 
 5. Jei socialinė parama mokiniui būtina ir mokinio tėvai, globėjai (rūpintojai) nesikreipia dėl socialinės paramos mokiniams, mokykla apie tai raštu informuoja mokinio gyvenamosios vietos savivaldybės administraciją ir pateikia turimą informaciją, reikalingą socialinei paramai mokiniams skirti. Tokiu atveju šios paramos prašo mokykla.
+
+6. Savivaldybės administracija, o kai dėl nemokamo maitinimo prašymą-paraišką (prašymą) pareiškėjas pateikia mokyklos, kurioje mokinys mokosi, administracijai, mokyklos administracija prašymą-paraišką (prašymą) socialinei paramai mokiniams gauti užregistruoja prašymo-paraiškos (prašymo) gavimo dieną. Jeigu pateikti ne visi reikiami dokumentai, informacija apie trūkstamus dokumentus įrašoma informaciniame lapelyje ir šis įteikiamas pareiškėjui. Trūkstamus dokumentus socialinei paramai mokiniams gauti pareiškėjas turi pateikti ne vėliau kaip per mėnesį nuo prašymo-paraiškos (prašymo) pateikimo dienos, išskyrus atvejį, kai pajamos socialinei paramai mokiniams gauti apskaičiuojamos šio įstatymo 6 straipsnio 1 dalies 2 punkte nustatyta tvarka. Kai pajamos socialinei paramai mokiniams gauti apskaičiuojamos šio įstatymo 6 straipsnio 1 dalies 2 punkte nustatyta tvarka, trūkstami dokumentai socialinei paramai mokiniams gauti pateikiami ne vėliau kaip per du mėnesius nuo prašymo-paraiškos (prašymo) pateikimo dienos. Jeigu pareiškėjas per nustatytą terminą savivaldybės administracijai, o kai dėl nemokamo maitinimo prašymą-paraišką (prašymą) pareiškėjas pateikia mokyklos, kurioje mokinys mokosi, administracijai, mokyklos administracijai nepateikia trūkstamų dokumentų, savivaldybės administracija priima sprendimą neskirti socialinės paramos mokiniams.
+Papildyta straipsnio dalimi:
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
 
 Straipsnio pakeitimai:
 [Nr. XI-103](../../pakeitimai/2008/XI-103.md), 2008-12-22, Žin., 2008, Nr. 149-6027 (2008-12-30), i. k. 1081010ISTA00XI-103
@@ -201,9 +205,13 @@ Straipsnio pakeitimai:
 
 2) pateikus prašymą-paraišką (prašymą) mokslo metais, – nuo informacijos apie priimtą sprendimą dėl socialinės paramos mokiniams gavimo mokykloje kitos dienos iki mokslo metų pabaigos;
 
-3) vasaros atostogų metu mokyklose organizuojamose dieninėse vasaros poilsio stovyklose, jei paskutinį mokslo metų mėnesį mokinys turėjo teisę gauti nemokamą maitinimą pagal šio įstatymo 5 straipsnio 1 ar 2 dalį, be atskiro prašymo nuo mokykloje organizuojamos dieninės vasaros poilsio stovyklos pradžios. Kai teisė gauti nemokamą maitinimą pagal šio įstatymo 5 straipsnio 1 ar 2 dalį atsirado vėliau, vasaros atostogų metu mokyklose organizuojamose dieninėse vasaros poilsio stovyklose nemokamas maitinimas skiriamas pagal pareiškėjo prašymą nuo informacijos apie priimtą sprendimą dėl socialinės paramos mokiniams gavimo mokykloje kitos dienos.
+3) vasaros atostogų metu mokyklose organizuojamose dieninėse vasaros poilsio stovyklose, jei paskutinį mokslo metų mėnesį mokinys turėjo teisę gauti nemokamą maitinimą pagal šio įstatymo 5 straipsnio 1 ar 2 dalį, be atskiro prašymo-paraiškos (prašymo) nuo mokykloje organizuojamos dieninės vasaros poilsio stovyklos pradžios. Kai teisė gauti nemokamą maitinimą pagal šio įstatymo 5 straipsnio 1 ar 2 dalį atsirado vėliau, vasaros atostogų metu mokyklose organizuojamose dieninėse vasaros poilsio stovyklose nemokamas maitinimas skiriamas pagal pareiškėjo prašymą-paraišką (prašymą) nuo kitos dienos po informacijos apie priimtą sprendimą dėl socialinės paramos mokiniams skyrimo gavimo mokykloje.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
 
-3. Parama mokinio reikmenims įsigyti skiriama iki prasidedant mokslo metams arba mokslo metų pradžioje, bet ne ilgiau kaip iki spalio 20 dienos.
+3. Parama mokinio reikmenims įsigyti skiriama iki mokslo metų pradžios arba mokslo metais, bet ne vėliau kaip iki einamųjų metų gruodžio 15 dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
 
 4. Sprendimas dėl socialinės paramos mokiniams skyrimo priimamas ne vėliau kaip per 10 darbo dienų nuo prašymo-paraiškos (prašymo) ir visų reikalingų dokumentų gavimo dienos (tuo atveju, kai socialinės paramos mokiniams prašo mokykla, – nuo raštu pateiktos informacijos gavimo dienos). Per šį laikotarpį sprendimo dėl socialinės paramos mokiniams kopija pateikiama šio įstatymo 9 straipsnyje nurodytoms institucijoms. Šios institucijos ne vėliau kaip per 3 darbo dienas apie priimtą sprendimą dėl socialinės paramos mokiniams raštu informuoja mokyklas.
 
@@ -241,9 +249,10 @@ Straipsnio dalies pakeitimai:
 
 1) pinigais;
 
-2) nepinigine forma, jeigu mokinys yra patyręs socialinę riziką.
+2) nepinigine forma, jeigu mokinys patiria socialinę riziką arba mokinį augina bendrai gyvenantys asmenys, patiriantys socialinę riziką.
 Straipsnio punkto pakeitimai:
 [Nr. XI-1774](../../pakeitimai/2011/XI-1774.md), 2011-12-01, Žin., 2011, Nr. 155-7355 (2011-12-20), i. k. 1111010ISTA0XI-1774
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
 
 13 straipsnis. Lėšų poreikio socialinei paramai mokiniams teikti nustatymas
 
@@ -304,7 +313,9 @@ Straipsnio dalies pakeitimai:
 
 3) sudaro mokinio reikmenų rinkinius vadovaudamosi šio įstatymo 8 straipsniu;
 
-4) savivaldybės, kurioje priimamas sprendimas dėl socialinės paramos mokiniams skyrimo, tarybos nustatytais atvejais (ligos, nelaimingo atsitikimo, netekus maitintojo, kai bendrai gyvenantys asmenys augina tris ir daugiau vaikų ar vaikus augina neįgalūs bendrai gyvenantys asmenys ir kt.), patikrinus bendrai gyvenančių asmenų ar vieno gyvenančio asmens gyvenimo sąlygas ir surašius buities ir gyvenimo sąlygų patikrinimo aktą, turi teisę skirti nemokamą maitinimą savivaldybės nustatyta tvarka. Tam tikslui gali būti panaudojama iki 2 procentų šio įstatymo 4 straipsnio 2 dalies 1, 2 ir 4 punktuose numatytoms išlaidoms finansuoti skirtų valstybės biudžeto lėšų.
+4) savivaldybės, kurioje priimamas sprendimas dėl socialinės paramos mokiniams skyrimo, tarybos nustatytais atvejais (ligos, nelaimingo atsitikimo, netekus maitintojo, kai bendrai gyvenantys asmenys augina tris ir daugiau vaikų ar vaikus augina neįgalūs bendrai gyvenantys asmenys ir kt.), patikrinus bendrai gyvenančių asmenų ar vieno gyvenančio asmens gyvenimo sąlygas ir surašius buities ir gyvenimo sąlygų patikrinimo aktą, turi teisę skirti nemokamą maitinimą savivaldybės nustatyta tvarka. Tam tikslui gali būti panaudojama iki 4 procentų šio įstatymo 4 straipsnio 2 dalies 1, 2 ir 4 punktuose numatytoms išlaidoms finansuoti skirtų valstybės biudžeto lėšų.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
 
 Straipsnio dalies pakeitimai:
 [Nr. XI-1774](../../pakeitimai/2011/XI-1774.md), 2011-12-01, Žin., 2011, Nr. 155-7355 (2011-12-20), i. k. 1111010ISTA0XI-1774
@@ -395,3 +406,8 @@ Lietuvos Respublikos socialinės paramos mokiniams įstatymo 2, 5, 6, 8, 10, 11,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-742](../../pakeitimai/2013/XII-742.md), 2013-12-23, Žin., 2013, Nr. 140-7090 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00008
 Lietuvos Respublikos socialinės paramos mokiniams įstatymo 1, 2, 4, 6, 7, 10 ir 14 straipsnių pakeitimo ĮSTATYMAS
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2189](../../pakeitimai/2015/XII-2189.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20143
+Lietuvos Respublikos socialinės paramos mokiniams įstatymo Nr. X-686 8, 10, 11, 12 ir 14 straipsnių pakeitimo įstatymas
