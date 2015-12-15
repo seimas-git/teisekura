@@ -754,6 +754,10 @@ Straipsnio pakeitimai:
 
 6. C1, C1E, C, CE, D1, D1E, D, DE kategorijų motorinių transporto priemonių vairuotojai privalo nustatyta tvarka baigti mokymus pradinei profesinei kvalifikacijai įgyti bei periodinius profesinius mokymus.
 
+7. Asmenims, iki 2004 m. balandžio 30 d. įgijusiems teisę vairuoti C, D kategorijų transporto priemones, suteikiama teisė Lietuvos Respublikos teritorijoje vairuoti B kategorijos transporto priemones.
+Papildyta straipsnio dalimi:
+[Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
+
 7. Vairuodamas motorinę transporto priemonę, traktorių, savaeigę mašiną, vairuotojas privalo vykdyti vairuotojo pažymėjime nurodytas sąlygas (vairuoti tik su akiniais ar kontaktiniais lęšiais; tik transporto priemones su rankiniu valdymu, transporto priemones su automatine pavarų dėže ir pan.).
 
 8. Vairavimo praktinį egzaminą asmuo gali laikyti tik sukakęs šio įstatymo 23 straipsnyje nustatytą amžių, atsižvelgiant į motorinės transporto priemonės, traktoriaus ar savaeigės mašinos kategoriją, taip pat pasibaigus teisės vairuoti transporto priemones atėmimo terminui.
@@ -1320,3 +1324,8 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1849](../../pakeitimai/2015/XII-1849.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10594
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 33 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 22 straipsnio pakeitimo įstatymas
