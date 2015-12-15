@@ -77,7 +77,9 @@ Straipsnio punkto pakeitimai:
 
 6) pagal savo kompetenciją atlikti teisės pažeidimų prevenciją;
 
-7) derindamas su saugomų objektų administracija, saugomuose objektuose nustatyti specialų režimą;
+7) informuodamas saugomų objektų administraciją, saugomuose objektuose, išskyrus oro uostus, nustatyti specialų režimą. Oro uostuose specialus režimas nustatomas derinant su šių saugomų objektų administracija;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2178](../../pakeitimai/2015/XII-2178.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20863
 
 8) bendradarbiauti su užsienio šalių, Lietuvos Respublikos oficialių svečių, saugomų asmenų apsaugos tarnybų darbuotojais;
 
@@ -119,7 +121,9 @@ Saugomas asmuo turi teisę:
 
 2. Vadovybės apsaugos departamentas neatsako už padarinius, atsiradusius dėl to, kad saugomi asmenys pažeidė šio Įstatymo nustatytas pareigas, jei dėl tokio pažeidimo jų saugumo užtikrinimas tapo negalimas.
 
-9 straipsnis. Saugomų objektų apsaugos užtikrinimas
+9 straipsnis. Saugomų objektų apsaugos užtikrinimas ir saugomų objektų apsaugos zonų nustatymas
+Pakeistas straipsnio pavadinimas:
+[Nr. XII-2178](../../pakeitimai/2015/XII-2178.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20863
 
 1. Saugomų objektų apsauga užtikrinama nustatant juose specialų režimą.
 
@@ -136,6 +140,32 @@ Saugomas asmuo turi teisę:
 5) vykdant kriminalinę žvalgybą nusikalstamoms veikoms prieš saugomus objektus užkardyti.
 Straipsnio punkto pakeitimai:
 [Nr. XI-2263](../../pakeitimai/2012/XI-2263.md), 2012-10-02, Žin., 2012, Nr. 122-6122 (2012-10-20), i. k. 1121010ISTA0XI-2263
+
+3. Saugomų objektų – Prezidentūros, Seimo, Vyriausybės pastatų, Respublikos Prezidento, Ministro Pirmininko rezidencijų pastatų su jiems priskirtais žemės sklypais ir priklausiniais – apsaugai užtikrinti, be šio straipsnio 2 dalyje nustatyto specialaus režimo, nustatomos saugomų objektų apsaugos zonos. Saugomų objektų apsaugos zonų ribas tvirtina Vyriausybė ar jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XII-2178](../../pakeitimai/2015/XII-2178.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20863
+
+4. Saugomų objektų apsaugos zonose šiuo įstatymu nustatomi tokie apribojimai:
+
+1) saugomų objektų apsaugos zonose draudžiama statyti ar rekonstruoti viešojo naudojimo pastatus, dėl kurių gali padidėti transporto priemonių ir (ar) žmonių srautai, taip pat naujus gamybos ir pramonės paskirties pastatus, automobilių stovėjimo aikšteles, degalines, sprogmenų ir (ar) degių medžiagų saugyklas, jų prekybos vietas;
+
+2) saugomų objektų apsaugos zonose statomų ar rekonstruojamų statinių aukštis negali viršyti Vyriausybės nustatyto maksimalaus aukščio;
+
+3) saugomų objektų apsaugos zonose statyti naujus ar rekonstruoti esamus statinius, keisti jų paskirtį, sudaryti žemės sklypų ir (ar) statinių perleidimo, nuomos ar panaudos sandorius leidžiama tik suderinus su Vadovybės apsaugos departamentu Vyriausybės nustatyta tvarka;
+
+4) Respublikos Prezidento ir Ministro Pirmininko rezidencijų pastatų su jiems priskirtais žemės sklypais ir priklausiniais apsaugai užtikrinti nustatytose saugomų objektų apsaugos zonose esančiuose valstybiniuose statiniuose būstas (gyvenamosios patalpos) gali būti suteiktas (suteiktos) tik saugomiems asmenims ir kartu su jais gyvenantiems šeimos nariams (sutuoktiniui (sugyventiniui), jų nepilnamečiams vaikams (įvaikiams), saugomo asmens ir jo sutuoktinio tėvams ir asmenims, kurių globėju ar rūpintoju įstatymų nustatyta tvarka yra paskirtas saugomas asmuo);
+
+5) Vadovybės apsaugos departamento sprendimu saugomų objektų apsaugos zonose gali būti įrengta atitvarų, užtvarų ir kitų konstrukcijų, skirtų transporto priemonei sustabdyti ir (ar) transporto priemonių privažiavimui prie saugomų objektų apriboti;
+
+6) Vadovybės apsaugos departamento siūlymu Lietuvos Respublikos aviacijos įstatymo nustatyta tvarka oro erdvės dalys virš saugomų objektų apsaugos zonų gali būti paskelbtos kaip draudžiamos, ribojamos arba pavojingos civilinei aviacijai zonos, kuriose taikomos specialios procedūros.
+
+TAR pastaba. 9 straipsnio 4 dalies nuostatos dėl saugomų objektų apsaugos zonose nustatytų apribojimų netaikomos iki įstatymo Nr. XII-2178 įsigaliojimo dienos (2016-05-01) pradėtiems statybos, statinių rekonstrukcijos ar jų paskirties keitimo darbams, taip pat sudarytiems ar sudarymo metu esantiems žemės sklypų ir (ar) statinių perleidimo, nuomos ar panaudos sandoriams.
+Papildyta straipsnio dalimi:
+[Nr. XII-2178](../../pakeitimai/2015/XII-2178.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20863
+
+5. Valstybinė žemė, esanti Respublikos Prezidento ir Ministro Pirmininko rezidencijų pastatų su jiems priskirtinais žemės sklypais ir priklausiniais apsaugai užtikrinti nustatytose saugomų objektų apsaugos zonose, perduodama neatlygintinai naudotis Vadovybės apsaugos departamentui Lietuvos Respublikos žemės įstatymo nustatyta tvarka, išskyrus žemės sklypus ar jų dalis, kurie reikalingi kitiems asmenims priklausantiems statiniams ar įrenginiams eksploatuoti.
+Papildyta straipsnio dalimi:
+[Nr. XII-2178](../../pakeitimai/2015/XII-2178.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20863
 
 TREČIASIS SKIRSNIS
 VADOVYBĖS APSAUGOS DEPARTAMENTO TEISINIS STATUSAS, UŽDAVINIAI IR FUNKCIJOS
@@ -549,3 +579,8 @@ Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 10 ir 12 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1859](../../pakeitimai/2015/XII-1859.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10821
 Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 16 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2178](../../pakeitimai/2015/XII-2178.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20863
+Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 6 ir 9 straipsnių pakeitimo įstatymas
