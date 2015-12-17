@@ -102,7 +102,13 @@ Straipsnio punkto pakeitimai:
 
 9) neetatiniams aplinkos apsaugos inspektoriams skatinti ir atliekamiems aplinkos apsaugos ir gamtos išteklių naudojimo kontrolės darbams bei rengiamoms programoms įgyvendinti – ne daugiau kaip 5 procentai Programos metinių įplaukų (neįskaitant įplaukų pagal šio įstatymo 3 straipsnio 5, 6, 7, 8, 11 ir 12 punktus);
 
-10) savavališkai pastatytiems ar savavališkai statomiems statiniams, statiniams, pastatytiems ar statomiems pagal neteisėtai išduotus statybą leidžiančius dokumentus, nugriauti, savavališkai ar pagal neteisėtai išduotus statybą leidžiančius dokumentus perstatytoms ar pertvarkytoms statinio dalims išardyti ar nugriautam kultūros paveldo statiniui (jo daliai) atstatyti pagal teismo sprendimą; savavališkų statybų prevencijai; statinių ekspertizėms atlikti tais atvejais, kai šias ekspertizes būtina atlikti dėl statinių avarijų prevencijos ar pareiškiant ieškinius teismams; teritorijų planavimo valstybinės priežiūros ir statybos valstybinės priežiūros srityse švietimui, leidybai, specialistų mokymui, jų kvalifikacijai kelti; statybos valstybinę priežiūrą atliekantiems specialistams aprūpinti prietaisais, įrenginiais, medžiagomis ir kitomis materialinėmis priemonėmis jų veiklai statybos valstybinės priežiūros srityje vykdyti – įplaukos pagal šio įstatymo 3 straipsnio 11 ir 12 punktus.
+10) savavališkai pastatytiems ar savavališkai statomiems statiniams, statiniams, pastatytiems ar statomiems pagal neteisėtai išduotus statybą leidžiančius dokumentus, nugriauti, savavališkai ar pagal neteisėtai išduotus statybą leidžiančius dokumentus perstatytoms ar pertvarkytoms statinio dalims išardyti ar nugriautam kultūros paveldo statiniui (jo daliai) atstatyti pagal teismo sprendimą; savavališkų statybų prevencijai; statinių ekspertizėms atlikti tais atvejais, kai šias ekspertizes būtina atlikti dėl statinių avarijų prevencijos ar pareiškiant ieškinius teismams; teritorijų planavimo valstybinės priežiūros ir statybos valstybinės priežiūros srityse švietimui, leidybai, specialistų mokymui, jų kvalifikacijai kelti; statybos valstybinę priežiūrą atliekantiems specialistams aprūpinti prietaisais, įrenginiais, medžiagomis ir kitomis materialinėmis priemonėmis jų veiklai statybos valstybinės priežiūros srityje vykdyti, jų darbo užmokesčiui – įplaukos pagal šio įstatymo 3 straipsnio 11 ir 12 punktus;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2199](../../pakeitimai/2015/XII-2199.md), 2015-12-17, paskelbta TAR 2015-12-29, i. k. 2015-20900
+
+11) kraujasiurbių upinių mašalų populiacijos pokyčių stebėjimams ir populiacijos reguliavimo priemonėms finansuoti (neįskaitant įplaukų pagal šio įstatymo 3 straipsnio 11 ir 12 punktus).
+Papildyta straipsnio punktu:
+[Nr. XII-2199](../../pakeitimai/2015/XII-2199.md), 2015-12-17, paskelbta TAR 2015-12-29, i. k. 2015-20900
 
 Straipsnio dalies pakeitimai:
 [Nr. IX-1092](../../pakeitimai/2002/IX-1092.md), 2002-09-19, Žin., 2002, Nr. 96-4169 (2002-10-04), i. k. 1021010ISTA0IX-1092
@@ -163,4 +169,9 @@ Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo 4 straipsnio 
 9.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-937](../../pakeitimai/2014/XII-937.md), 2014-06-12, paskelbta TAR 2014-06-26, i. k. 2014-09159
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 4 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2199](../../pakeitimai/2015/XII-2199.md), 2015-12-17, paskelbta TAR 2015-12-29, i. k. 2015-20900
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 4 straipsnio pakeitimo įstatymas
