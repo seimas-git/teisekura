@@ -771,7 +771,9 @@ KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ AUDITAS IR METŲ ATASKAITOS REIKALAVIMAI
 
 1. Valdymo įmonės apskaita tvarkoma ir finansinių atskaitų rinkinys rengiamas vadovaujantis Lietuvos Respublikos įstatymais, kitais teisės aktais, tarptautiniais apskaitos standartais.
 
-2. Kolektyvinio investavimo subjektų apskaita tvarkoma ir finansinių ataskaitų rinkinys rengiamas vadovaujantis Lietuvos Respublikos įstatymais, kitais teisės aktais ir verslo apskaitos standartais.
+2. Kolektyvinio investavimo subjektų apskaita tvarkoma ir finansinių ataskaitų rinkinys rengiamas Lietuvos Respublikos įstatymų ir kitų teisės aktų, reglamentuojančių buhalterinę apskaitą ir finansinių ataskaitų rinkinio rengimą, nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2216](../../pakeitimai/2015/XII-2216.md), 2015-12-22, paskelbta TAR 2015-12-30, i. k. 2015-21011
 
 3. Valdymo įmonės, jos valdomų kolektyvinio investavimo subjektų ar investicinės bendrovės, kurios valdymas neperduotas valdymo įmonei, auditui taikomi Lietuvos Respublikos audito įstatyme, Finansų įstaigų įstatyme ir šiame straipsnyje nustatyti reikalavimai.
 
@@ -1144,3 +1146,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1101](../../pakeitimai/2014/XII-1101.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13437
 Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 55 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2216](../../pakeitimai/2015/XII-2216.md), 2015-12-22, paskelbta TAR 2015-12-30, i. k. 2015-21011
+Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 39 straipsnio pakeitimo įstatymas
