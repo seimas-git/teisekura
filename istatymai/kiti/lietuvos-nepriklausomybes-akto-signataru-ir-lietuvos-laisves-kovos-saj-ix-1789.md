@@ -49,7 +49,10 @@ Straipsnio dalies pakeitimai:
 
 1. Nepriklausomybės Akto signatarų klubas (toliau – Signatarų klubas) – įstatymų nustatyta tvarka įsteigta visuomeninė signatarus vienijanti organizacija.
 
-2. Signatarų klubo buveinė yra Seimo rūmuose. Ji išlaikoma ir techniškai aprūpinama Seimo kanceliarijos lėšomis.
+2. Signatarų klubo buveinė yra Seimo rūmuose. Signatarų klubo buveinė išlaikoma, Signatarų klubo veikla aprūpinama reikiamomis paslaugomis ir priemonėmis Seimo kanceliarijos lėšomis.
+
+Straipsnio pakeitimai:
+[Nr. XII-2219](../../pakeitimai/2015/XII-2219.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00084
 
 6 straipsnis. Valstybinė signataro renta
 
@@ -476,3 +479,8 @@ Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Lais
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-936](../../pakeitimai/2014/XII-936.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07835
 Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo Nr. IX-1789 7 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2219](../../pakeitimai/2015/XII-2219.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00084
+Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio Tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo Nr. IX-1789 5 straipsnio pakeitimo įstatymas
