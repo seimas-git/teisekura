@@ -454,7 +454,9 @@ Straipsnio pakeitimai:
 
 4. Kompensacinis atlyginimas turi būti mokamas už atgaminimo reprografijos būdu paslaugas, teikiamas fiziniams asmenims, ir už šio Įstatymo 2 priede numatytus pirmą kartą Lietuvos Respublikoje parduodamus civilinėje apyvartoje esančius, pagamintus Lietuvos Respublikoje ar į jos teritoriją įvežtus atgaminti asmeniniam naudojimui skirtus reprografijos įrenginius (toliau šiame straipsnyje – reprografijos įrenginiai). Kompensacinį atlyginimą privalo mokėti asmenys, teikiantys reprografijos paslaugas, ir asmenys, parduodantys reprografijos įrenginius (toliau šiame straipsnyje – kompensacinio atlyginimo mokėtojai) Lietuvos Respublikoje.
 
-5. Reprografijos įrenginių, už kuriuos turi būti mokamas kompensacinis atlyginimas, sąrašas ir kompensacinio atlyginimo tarifai, nustatyti šio Įstatymo 2 priede, turi būti peržiūrimi ne rečiau kaip kas dveji metai. Kitas kompensacinio atlyginimo mokėjimo sąlygas ir tvarką, taip pat kompensacinio atlyginimo skaičiavimo, atsižvelgiant į tai, ar taikomos, ar netaikomos šio Įstatymo 74 straipsnio 1 ir 2 dalyse nustatytos techninės apsaugos priemonės, tvarką nustato Vyriausybė, suderinusi su kompensacinio atlyginimo mokėtojams atstovaujančiomis asociacijomis ir autorių teisių kolektyvinio administravimo asociacijomis.
+5. Reprografijos įrenginių, už kuriuos turi būti mokamas kompensacinis atlyginimas, sąrašas, kompensacinio atlyginimo už reprografijos įrenginius ir už atgaminimo reprografijos būdu paslaugas tarifai, nustatyti šio Įstatymo 2 priede, turi būti peržiūrimi ne rečiau kaip kas dveji metai. Kitas kompensacinio atlyginimo mokėjimo sąlygas ir tvarką nustato Vyriausybė, suderinusi su kompensacinio atlyginimo mokėtojams atstovaujančiomis asociacijomis ir autorių teisių kolektyvinio administravimo asociacijomis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2238](../../pakeitimai/2015/XII-2238.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00367
 
 6. Už reprografijos įrenginius sumokėtas kompensacinis atlyginimas Vyriausybės nustatyta tvarka grąžinamas šiais atvejais:
 
@@ -476,7 +478,9 @@ Straipsnio pakeitimai:
 
 3) 20 procentų skiriama periodinės spaudos leidėjams.
 
-10. Apskaitos dokumentuose, kuriais įforminamas paslaugos suteikimas ar įrangos pardavimas, numatytas šio straipsnio 4 dalyje, kompensacinio atlyginimo suma turi būti apskaičiuota, išskirta ir nurodyta atskira eilute, o išrašant sąskaitas jų pastabose nurodoma, kad paslaugas gavęs ar įrangą įsigijęs asmuo turi teisę susigrąžinti kompensacinį atlyginimą šio straipsnio 6 dalyje numatytais atvejais.
+10. Apskaitos dokumentuose, kuriais įforminamas reprografijos įrenginių pardavimas, numatytas šio straipsnio 4 dalyje, kompensacinio atlyginimo suma turi būti apskaičiuota, išskirta ir nurodyta atskira eilute, o išrašant sąskaitas jų pastabose nurodoma, kad reprografijos įrenginius įsigijęs asmuo turi teisę susigrąžinti kompensacinį atlyginimą šio straipsnio 6 dalyje numatytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2238](../../pakeitimai/2015/XII-2238.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00367
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1833](../../pakeitimai/2011/XI-1833.md), 2011-12-21, Žin., 2012, Nr. 6-177 (2012-01-10)
@@ -1648,10 +1652,14 @@ Priedo pakeitimai:
 [Nr. XII-1183](../../pakeitimai/2014/XII-1183.md), 2014-10-07, paskelbta TAR 2014-10-17, i. k. 2014-14295
 [Nr. XII-2237](../../pakeitimai/2015/XII-2237.md), 2015-12-22, paskelbta TAR 2015-12-30, i. k. 2015-21024
 
-Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo
+Lietuvos Respublikos
+autorių teisių ir gretutinių
+teisių įstatymo
 2 priedas
 
-REPROGRAFIJOS ĮRENGINIAI, UŽ KURIUOS MOKAMAS KOMPENSACINIS ATLYGINIMAS UŽ KŪRINIŲ ATGAMINIMĄ, IR KOMPENSACINIO ATLYGINIMO TARIFAI
+REPROGRAFIJOS ĮRENGINIAI, UŽ KURIUOS MOKAMAS KOMPENSACINIS ATLYGINIMAS, KOMPENSACINIO ATLYGINIMO UŽ REPROGRAFIJOS ĮRENGINIUS IR UŽ ATGAMINIMO REPROGRAFIJOS BŪDU PASLAUGAS TARIFAI
+
+ I. Reprografijos įrenginiai, už kuriuos mokamas kompensacinis atlyginimas, ir kompensacinio atlyginimo už reprografijos įrenginius tarifai
 
  Įrenginiai
  Įrenginio sparta
@@ -1659,7 +1667,7 @@ REPROGRAFIJOS ĮRENGINIAI, UŽ KURIUOS MOKAMAS KOMPENSACINIS ATLYGINIMAS UŽ KŪ
 
  1. Nespalviniai kopijuokliai
 
-   1,8–2,00
+ 1,8–2,00
 
  mažos spartos (nuo 12 iki 23 kopijų per minutę)
  1,8
@@ -1685,7 +1693,7 @@ REPROGRAFIJOS ĮRENGINIAI, UŽ KURIUOS MOKAMAS KOMPENSACINIS ATLYGINIMAS UŽ KŪ
 
  3. Nespalviniai daugiafunkciai kopijuokliai
 
-   0,6–0,7
+ 0,6–0,7
 
  mažos spartos (nuo 12 iki 23 kopijų per minutę)
  0,6
@@ -1698,7 +1706,7 @@ REPROGRAFIJOS ĮRENGINIAI, UŽ KURIUOS MOKAMAS KOMPENSACINIS ATLYGINIMAS UŽ KŪ
 
  4. Spalviniai daugiafunkciai kopijuokliai
 
-   0,9–1,00
+ 0,9–1,00
 
  mažos spartos (nuo 12 iki 23 kopijų per minutę)
  0,9
@@ -1711,8 +1719,49 @@ REPROGRAFIJOS ĮRENGINIAI, UŽ KURIUOS MOKAMAS KOMPENSACINIS ATLYGINIMAS UŽ KŪ
 
  Pastaba. Kompensacinio atlyginimo tarifas nustatomas procentais nuo šiame priede numatytų Lietuvos Respublikoje parduodamų civilinėje apyvartoje esančių, Lietuvos Respublikoje pagamintų ar į Lietuvos Respublikos teritoriją įvežtų reprografijos įrenginių pirmojo pardavimo Lietuvos Respublikoje kainos be mokesčių.
 
+ II. Kompensacinio atlyginimo už atgaminimo reprografijos būdu paslaugas tarifai  (eurais)
+
+ Reprografijos įrenginio galingumas
+ Už paslaugas, teikiamas bibliotekose, švietimo įstaigose, mokslo ir studijų institucijose ar netoli švietimo įstaigų, mokslo ir studijų institucijų
+ Už paslaugas, teikiamas toli nuo švietimo įstaigų, mokslo ir studijų institucijų
+ Už paslaugas, teikiamas vietovėse, kuriose nėra švietimo įstaigų, mokslo ir studijų institucijų
+
+ Mažiau kaip 6 kopijos per minutę
+ 17,37
+ 11,58
+ 8,68
+
+ Nuo 6 iki 19 kopijų per minutę
+ 34,75
+ 23,16
+ 17,37
+
+ Nuo 20 iki 39 kopijų per minutę
+ 52,13
+ 37,65
+ 26,06
+
+ Nuo 40 iki 59 kopijų per minutę
+ 81,09
+ 55,02
+ 34,75
+
+ Nuo 60 iki 89 kopijų per minutę
+ 98,47
+ 75,30
+ 49,23
+
+ Daugiau kaip 89 kopijos per minutę
+ 115,84
+ 92,67
+ 57,92
+
+ Pastabos:  1. Reprografijos paslaugas teikiantys asmenys kompensacinį atlyginimą, skaičiuojamą už reprografijos paslaugas, moka vieną kartą per metus, pasibaigus kalendoriniams metams, už kuriuos mokamas kompensacinis atlyginimas. 2. Laikoma, kad reprografijos paslaugos teikiamos netoli švietimo įstaigos, mokslo ir studijų institucijos, jeigu švietimo įstaiga, mokslo ir studijų institucija yra ne toliau kaip už 500 metrų nuo reprografijos paslaugų teikimo vietos. 3. Tais atvejais, kai reprografijos paslaugoms naudojami reprografijos įrenginiai, darantys spalvotas kopijas, kompensacinio atlyginimo tarifai didinami 25 procentais.
+
 Įstatymas papildytas 2 priedu:
 [Nr. XI-1833](../../pakeitimai/2011/XI-1833.md), 2011-12-21, Žin., 2012, Nr. 6-177 (2012-01-10)
+Priedo pakeitimai:
+[Nr. XII-2238](../../pakeitimai/2015/XII-2238.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00367
 
 Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo
 3 priedas
@@ -1810,3 +1859,8 @@ Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2237](../../pakeitimai/2015/XII-2237.md), 2015-12-22, paskelbta TAR 2015-12-30, i. k. 2015-21024
 Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-1185 1 priedo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2238](../../pakeitimai/2015/XII-2238.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00367
+Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-1185 20-1 straipsnio ir 2 priedo pakeitimo įstatymas
