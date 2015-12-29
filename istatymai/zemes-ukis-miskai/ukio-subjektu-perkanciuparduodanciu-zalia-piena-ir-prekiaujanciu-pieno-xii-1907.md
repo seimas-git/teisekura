@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2015-07-09, i. k. 2015-11209
+
 LIETUVOS RESPUBLIKOS
 ŪKIO SUBJEKTŲ, PERKANČIŲ–PARDUODANČIŲ ŽALIĄ PIENĄ IR PREKIAUJANČIŲ PIENO GAMINIAIS, NESĄŽININGŲ VEIKSMŲ DRAUDIMO
 ĮSTATYMAS
@@ -183,7 +185,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 1. Šis įstatymas, išskyrus šio straipsnio 3 dalį, įsigalioja 2015 m. rugpjūčio 1 d.
 
-2. Šio įstatymo 4 straipsnis įsigalioja 2016 m. sausio 1 d.
+2. Šio įstatymo 4 straipsnis įsigalioja 2016 m. gegužės 1 d.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2230](../../pakeitimai/2015/XII-2230.md), 2015-12-22, paskelbta TAR 2015-12-29, i. k. 2015-20903
 
 3. Lietuvos Respublikos žemės ūkio ministras ir kontrolės institucijos iki 2015 m. liepos 31 d. priima šio įstatymo įgyvendinamuosius teisės aktus.
 
@@ -194,3 +198,10 @@ Rinkos reguliavimo agentūra atlieka šio įstatymo įgyvendinimo stebėseną ir
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2230](../../pakeitimai/2015/XII-2230.md), 2015-12-22, paskelbta TAR 2015-12-29, i. k. 2015-20903
+Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymo Nr. XII-1907 2, 3, 5, 6, 13 straipsnių pakeitimo ir Įstatymo papildymo 7-1 straipsniu įstatymas
