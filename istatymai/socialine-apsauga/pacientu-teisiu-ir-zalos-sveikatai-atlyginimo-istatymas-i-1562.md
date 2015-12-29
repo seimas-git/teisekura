@@ -88,6 +88,10 @@ PACIENTO TEISĖS IR PAREIGOS
 Straipsnio dalies pakeitimai:
 [Nr. XII-546](../../pakeitimai/2013/XII-546.md), 2013-10-08, Žin., 2013, Nr. 110-5430 (2013-10-19), i. k. 1131010ISTA0XII-546
 
+6. Informacija apie paciento, kuris negali būti laikomas gebančiu protingai vertinti savo interesų, sveikatos būklę suteikiama paciento sutuoktiniui (sugyventiniui), paciento tėvams (įtėviams) ir paciento pilnamečiams vaikams jų prašymu. Neapribojant kitiems asmenims suteiktų teisių, šie asmenys, kai yra už pacientą atsakingo gydytojo (gydytojų) sutikimas, taip pat turi teisę lankyti pacientą.
+Papildyta straipsnio dalimi:
+[Nr. XII-2188](../../pakeitimai/2015/XII-2188.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20892
+
 6 straipsnis. Teisė nežinoti
 
 1. Informacija apie paciento sveikatos būklę, ligos diagnozę, sveikatos priežiūros įstaigoje taikomus ar gydytojui žinomus kitus gydymo ar tyrimo būdus, galimą riziką, komplikacijas, šalutinį poveikį, gydymo prognozę negali būti pacientui pateikiama prieš jo valią. Atsisakymą informacijos pacientas turi aiškiai išreikšti ir patvirtinti parašu.
@@ -356,3 +360,8 @@ Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-982](../../pakeitimai/2014/XII-982.md), 2014-06-26, paskelbta TAR 2014-07-01, i. k. 2014-09404
 Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 26 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2188](../../pakeitimai/2015/XII-2188.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20892
+Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 5 straipsnio pakeitimo įstatymas
