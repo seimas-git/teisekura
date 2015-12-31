@@ -42,19 +42,9 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS POLITIKŲ ELGESIO  KODEKSAS
 
 2. Kandidatai į valstybės politikus – asmenys, įstatymų nustatyta tvarka įregistruoti kandidatais į Seimo narius, Respublikos Prezidentus, Europos Parlamento ar savivaldybės tarybos narius.
 
-3. Valstybės politikui ir kandidatui į valstybės politikus artimi asmenys – valstybės politiko ar kandidato į valstybės politikus:
-
-1) tėvai (įtėviai), vaikai (įvaikiai);
-
-2) broliai ir seserys;
-
-3) seneliai, vaikaičiai;
-
-4) sutuoktinis;
-
-5) sugyventinis;
-
-6) partneris, kai partnerystė įregistruota įstatymų nustatyta tvarka.
+3. Valstybės politikui ir kandidatui į valstybės politikus artimi asmenys – valstybės politiko ar kandidato į valstybės politikus sutuoktinis, sugyventinis, partneris, kai partnerystė įregistruota įstatymų nustatyta tvarka (toliau – partneris), taip pat jų tėvai (įtėviai), vaikai (įvaikiai), broliai (įbroliai), seserys (įseserės), seneliai, vaikaičiai ir jų sutuoktiniai, sugyventiniai ar partneriai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
 
 4. Privatus gyvenimas – valstybės politiko asmeninis, šeimos ir namų gyvenimas, intymus gyvenimas, taip pat veikla, nesusijusi su valstybės politiko pareigomis, politine veikla ar institucija, kurioje jis eina pareigas. Valstybės politiko elgesys ar asmeninės savybės, susiję su kai kuriomis jo privataus gyvenimo aplinkybėmis ir galintys turėti reikšmės viešiesiems interesams, privačiu gyvenimu nelaikomi.
 
@@ -106,7 +96,9 @@ Valstybės politikas viešajame gyvenime vadovaujasi šiais elgesio principais:
 
 2. Kandidatai į valstybės politikus savo privačius interesus deklaruoja rinkimų įstatymų nustatyta tvarka pateikdami Vyriausiajai rinkimų komisijai privačių interesų deklaracijas. Deklaracijų duomenys yra vieši ir skelbiami Vyriausiosios rinkimų komisijos nustatyta tvarka.
 
-3. Valstybės politikų privatūs interesai registruojami Politikų privačių interesų registre.
+3. Valstybės politikų privatūs interesai registruojami Privačių interesų registre.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
 
 6 straipsnis. Valstybės politikų elgesio kontrolės subjektai
 
@@ -172,7 +164,9 @@ Valstybės politikas viešajame gyvenime vadovaujasi šiais elgesio principais:
 
 11. Komisija, atlikusi tyrimą, ne vėliau kaip per 5 darbo dienas nuo tyrimo pabaigos savo posėdyje vertina tyrimo metu surinktus duomenis ir priima šio kodekso 9 straipsnyje numatytus sprendimus. Apie Komisijos posėdžio vietą ir laiką ne vėliau kaip prieš 5 dienas iki posėdžio pradžios turi būti pranešta valstybės politikui. Jo neatvykimas į Komisijos posėdį ar paaiškinimo nepateikimas nekliudo Komisijai priimti sprendimą.
 
-12. Komisijos priimti sprendimai yra galutiniai ir neskundžiami. Pakartotiniai skundai apie galimą politiko padarytą pažeidimą nenagrinėjami, išskyrus atvejus, kai gautame skunde yra nurodomos naujos aplinkybės, kurios nebuvo ir negalėjo būti žinomos atlikto tyrimo metu, ir dėl to Komisijos priimtas sprendimas yra galimai neteisingas. Dėl pakartotinio tyrimo būtinumo sprendžia Komisija ne vėliau kaip per 10 dienų nuo tokio skundo gavimo. Komisijai nusprendus pradėti pakartotinį tyrimą, jis atliekamas pagal šiame straipsnyje nustatytas procedūras.
+12. Pakartotiniai skundai apie galimą politiko padarytą pažeidimą nenagrinėjami, išskyrus atvejus, kai gautame skunde yra nurodomos naujos aplinkybės, kurios nebuvo ir negalėjo būti žinomos atlikto tyrimo metu, ir dėl to Komisijos priimtas sprendimas yra galimai neteisingas. Dėl pakartotinio tyrimo būtinumo sprendžia Komisija ne vėliau kaip per 10 dienų nuo tokio skundo gavimo. Komisijai nusprendus pradėti pakartotinį tyrimą, jis atliekamas pagal šiame straipsnyje nustatytas procedūras.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
 
 13. Po kiekvieno Komisijos posėdžio gali būti parengiamas pranešimas visuomenės informavimo priemonėms. Pranešimą raštu arba žodžiu gali pateikti tik Komisijos pirmininkas ar Komisijos įgaliotas jos narys ir tik tokį, kokį įgaliojo pateikti Komisija.
 
@@ -196,7 +190,9 @@ Vyriausioji tarnybinės etikos komisija:
 
 1) konstatuoti, kad valstybės politikas nepažeidė šiame kodekse ar institucijos, kurioje jis eina pareigas, veiklą reglamentuojančiuose įstatymuose ar kituose teisės aktuose nustatytų valstybės politiko elgesio principų ar reikalavimų;
 
-2) apsiriboti svarstymu Komisijoje;
+2) Neteko galios nuo 2016-01-01
+Straipsnio punkto naikinimas:
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
 
 3) konstatuoti, kad valstybės politikas pažeidė šiame kodekse ar institucijos, kurioje jis eina pareigas, veiklą reglamentuojančiuose įstatymuose ar kituose teisės aktuose nustatytus valstybės politiko elgesio principus ar reikalavimus;
 
@@ -208,9 +204,20 @@ Vyriausioji tarnybinės etikos komisija:
 
 2. Komisija gali nutraukti tyrimą, jeigu iki tyrimo pabaigos valstybės politikas savo elgesį ar veiklą pripažino neetiškais, nesuderinamais su savo pareigomis ar institucija, kurioje jis eina pareigas, ir dėl to viešai atsiprašė.
 
-3. Apie Komisijos atliktą tyrimą ir priimtą sprendimą pranešama asmeniui, pateikusiam skundą Komisijai, ir valstybės politikui, dėl kurio yra priimtas sprendimas.
+3. Apie Komisijos atliktą tyrimą ir priimtą sprendimą pranešama asmeniui, pateikusiam skundą Komisijai, valstybės politikui, dėl kurio yra priimtas sprendimas, ir Vyriausiajai tarnybinės etikos komisijai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
 
-4. Komisijos priimti sprendimai yra vieši ir turi būti skelbiami „Valstybės žinių“ priede „Informaciniai pranešimai“ ir institucijos, kurioje politikas eina pareigas, interneto tinklalapyje ir informaciniame leidinyje, jeigu toks leidinys yra leidžiamas.
+4. Komisijos priimti sprendimai yra vieši ir turi būti skelbiami institucijos, kurioje politikas eina pareigas, interneto svetainėje ir informaciniame leidinyje, jeigu toks leidinys yra leidžiamas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
+
+10 straipsnis. Sprendimų apskundimas
+
+Komisijos sprendimai gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka per vieną mėnesį nuo sprendimo paskelbimo arba jo įteikimo valstybės politikui, dėl kurio yra priimtas sprendimas, dienos.
+
+Papildyta straipsniu:
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
 
 ______________
 
@@ -220,3 +227,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-900](../pakeitimai/2010/XI-900.md), 2010-06-15, Žin., 2010, Nr. 76-3866 (2010-06-30), i. k. 1101010ISTA00XI-900
 Lietuvos Respublikos valstybės politikų elgesio kodekso 3 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
+Lietuvos Respublikos valstybės politikų elgesio kodekso 2, 5, 7 ir 9 straipsnių pakeitimo ir Kodekso papildymo 10 straipsniu įstatymas
