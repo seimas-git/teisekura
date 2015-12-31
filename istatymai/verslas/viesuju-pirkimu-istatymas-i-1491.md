@@ -39,7 +39,11 @@ BENDROSIOS NUOSTATOS
 
 2) suteikti elektronines priemones viešųjų pirkimų procedūroms atlikti;
 
-3) informacijai apie viešuosius pirkimus skelbti internete.
+3) informacijai apie viešuosius pirkimus skelbti internete;
+
+4) informacijai apie pirkimus skelbti internete, kai skelbti tokią informaciją įpareigoja įstatymai arba šiame įstatyme nurodytų institucijų priimti teisės aktai.
+Papildyta straipsnio punktu:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 
 5. Dalyvis – pasiūlymą pateikęs tiekėjas.
 
@@ -320,7 +324,19 @@ Straipsnio pakeitimai:
 
 17) administruoti Centrinę viešųjų pirkimų informacinę sistemą;
 
-18) atlikti kitų teisės aktų nustatytas funkcijas.
+18) administruoti informaciją apie pirkimo sutarties neįvykdžiusius ar netinkamai ją įvykdžiusius tiekėjus, kai pirkimo sutartis buvo nutraukta dėl esminio pirkimo sutarties pažeidimo, kaip jis apibrėžtas Lietuvos Respublikos civiliniame kodekse, (toliau – esminis pirkimo sutarties pažeidimas) arba kai įsiteisėjo teismo sprendimas, kuriuo tenkinami perkančiosios organizacijos reikalavimai pripažinti pirkimo sutarties neįvykdymą ar netinkamą įvykdymą esminiu ir atlyginti dėl to patirtus nuostolius;
+TAR pastaba. Punkto nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01.
+Papildyta straipsnio punktu:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
+
+19) tvirtinti informacijos apie tiekėjus, nurodytus šios dalies 18 punkte, skelbimo Centrinėje viešųjų pirkimų informacinėje sistemoje taisykles;
+TAR pastaba. Punkto nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01.
+Papildyta straipsnio punktu:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
+
+20) atlikti kitų teisės aktų nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 
 2. Viešųjų pirkimų tarnybos teisės:
 
@@ -695,6 +711,28 @@ Straipsnio pakeitimai:
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
 [Nr. XI-2177](../../pakeitimai/2012/XI-2177.md), 2012-06-29, Žin., 2012, Nr. 82-4264 (2012-07-13)
 [Nr. XII-569](../../pakeitimai/2013/XII-569.md), 2013-10-22, Žin., 2013, Nr. 112-5575 (2013-10-26)
+
+181 straipsnis. Pirkimo sutarties neįvykdymas ar netinkamas įvykdymas
+
+1. Perkančioji organizacija ne vėliau kaip per 10 dienų Centrinėje viešųjų pirkimų informacinėje sistemoje skelbia informaciją apie pirkimo sutarties neįvykdžiusius ar netinkamai ją įvykdžiusius tiekėjus, kai:
+
+1) pirkimo sutartis nutraukta dėl esminio pirkimo sutarties pažeidimo arba
+
+2) priimtas teismo sprendimas, kuriuo tenkinami perkančiosios organizacijos reikalavimai pripažinti pirkimo sutarties neįvykdymą ar netinkamą įvykdymą esminiu ir atlyginti dėl to patirtus nuostolius.
+
+2. Šio straipsnio 1 dalyje nurodytas terminas skaičiuojamas:
+
+1) jeigu tiekėjas įstatymų nustatyta tvarka nesikreipė į teismą, ginčydamas pirkimo sutarties nutraukimą dėl esminio pirkimo sutarties pažeidimo, – nuo šio įstatymo 94 straipsnio 5 dalyje nurodyto termino pabaigos arba
+
+2) jeigu tiekėjas įstatymų nustatyta tvarka kreipėsi į teismą, ginčydamas pirkimo sutarties nutraukimą dėl esminio pirkimo sutarties pažeidimo, – nuo teismo sprendimo, kuriuo nustatoma, kad nėra pagrindo tenkinti tiekėjo reikalavimą, įsiteisėjimo dienos, arba
+
+3) nuo teismo sprendimo, kuriuo tenkinami perkančiosios organizacijos reikalavimai pripažinti pirkimo sutarties neįvykdymą ar netinkamą įvykdymą esminiu ir atlyginti dėl to patirtus nuostolius, įsiteisėjimo dienos.
+
+3. Perkančioji organizacija, Centrinėje viešųjų pirkimų informacinėje sistemoje paskelbusi šio straipsnio 1 dalyje nurodytą informaciją, nedelsdama, tačiau ne vėliau kaip per 3 darbo dienas, apie tai informuoja tiekėją.
+TAR pastaba. Straipsnio nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01.
+
+Papildyta straipsniu:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 
 19 straipsnis. Pirkimų ataskaitos
 
@@ -1106,7 +1144,6 @@ Straipsnio pakeitimai:
 1) fizinis asmuo arba tiekėjo, kuris yra juridinis asmuo, vadovas ar ūkinės bendrijos tikrasis narys (nariai), turintis (turintys) teisę juridinio asmens vardu sudaryti sandorį, ar buhalteris (buhalteriai) ar kitas (kiti) asmuo (asmenys), turintis (turintys) teisę surašyti ir pasirašyti tiekėjo apskaitos dokumentus, turi neišnykusį ar nepanaikintą teistumą arba dėl tiekėjo (juridinio asmens) per pastaruosius 5 metus buvo priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už dalyvavimą nusikalstamame susivienijime, jo organizavimą ar vadovavimą jam, už kyšininkavimą, tarpininko kyšininkavimą, papirkimą, sukčiavimą, kredito, paskolos ar tikslinės paramos panaudojimą ne pagal paskirtį ar nustatytą tvarką, kreditinį sukčiavimą, mokesčių nesumokėjimą, neteisingų duomenų apie pajamas, pelną ar turtą pateikimą, deklaracijos, ataskaitos ar kito dokumento nepateikimą, nusikalstamu būdu gauto turto įgijimą ar realizavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, arba dėl kitų valstybių tiekėjų yra priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už 2004 m. kovo 31 d. Europos Parlamento ir Tarybos direktyvos 2004/18/EB dėl viešojo darbų, prekių ir paslaugų pirkimo sutarčių sudarymo tvarkos derinimo 45 straipsnio 1 dalyje išvardytuose Europos Sąjungos teisės aktuose apibrėžtus nusikaltimus;
 
 2) nėra įvykdęs įsipareigojimų, susijusių su mokesčių, įskaitant socialinio draudimo įmokas, mokėjimu pagal šalies, kurioje jis registruotas, ar šalies, kurioje yra perkančioji organizacija, reikalavimus. Tiekėjas laikomas įvykdžiusiu įsipareigojimus, susijusius su mokesčių, įskaitant socialinio draudimo įmokas, mokėjimu, jeigu jo neįvykdytų įsipareigojimų suma yra mažesnė kaip 50 eurų;
-TAR pastaba. 2 punktas įsigalioja 2016-01-01.
 
 3) fizinis asmuo arba tiekėjo, kuris yra juridinis asmuo, dalyvis, turintis balsų daugumą juridinio asmens dalyvių susirinkime, turi neišnykusį ar nepanaikintą teistumą už nusikalstamą bankrotą.
 
@@ -1126,24 +1163,24 @@ TAR pastaba. 2 punktas įsigalioja 2016-01-01.
 
 7) fizinis asmuo turi neišnykusį ar nepanaikintą teistumą arba tiekėjui, kuris yra juridinis asmuo, per pastaruosius 5 metus yra įsiteisėjęs apkaltinamasis teismo nuosprendis už Lietuvos Respublikoje nelegaliai esančių trečiųjų šalių piliečių darbą;
 
-8) yra neįvykdęs pirkimo sutarties ar netinkamai ją įvykdęs ir tai buvo esminis pirkimo sutarties pažeidimas, dėl to per pastaruosius 3 metus buvo nutraukta pirkimo sutartis arba per pastaruosius 3 metus buvo priimtas ir įsiteisėjęs teismo sprendimas, kuriuo tenkinami perkančiosios organizacijos reikalavimai pripažinti pirkimo sutarties neįvykdymą ar netinkamą įvykdymą esminiu ir atlyginti dėl to patirtus nuostolius;
-TAR pastaba. 8 punktas įsigalioja 2016-01-01.
-8 punkto nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01.
+8) yra neįvykdęs pirkimo sutarties ar netinkamai ją įvykdęs ir tai buvo esminis pirkimo sutarties pažeidimas, dėl to per pastaruosius 3 metus buvo nutraukta pirkimo sutartis arba per pastaruosius 3 metus buvo priimtas ir įsiteisėjęs teismo sprendimas, kuriuo tenkinami perkančiosios organizacijos reikalavimai pripažinti pirkimo sutarties neįvykdymą ar netinkamą įvykdymą esminiu ir atlyginti dėl to patirtus nuostolius.
+TAR pastaba. Punkto nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01.
 
-9) nėra įvykdęs įsipareigojimų, susijusių su mokesčių, įskaitant socialinio draudimo įmokas, mokėjimu pagal šalies, kurioje jis registruotas, ar šalies, kurioje yra perkančioji organizacija, reikalavimus. Tiekėjas laikomas įvykdžiusiu įsipareigojimus, susijusius su mokesčių, įskaitant socialinio draudimo įmokas, mokėjimu, jeigu jo neįvykdytų įsipareigojimų suma yra mažesnė kaip 50 eurų.
-TAR pastaba. Iki įstatymo Nr. XII-1852 įsigaliojimo (2015-07-02) pradėtos pirkimų procedūros tęsiamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
+9) Neteko galios nuo 2016-01-01
+Straipsnio punkto naikinimas:
+[Nr. XII-1852](../../pakeitimai/2015/XII-1852.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10598
 Papildyta straipsnio punktu:
 [Nr. XII-1852](../../pakeitimai/2015/XII-1852.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10598
 
-3. Perkančioji organizacija, pirkimo dokumentuose reikalaudama, kad tiekėjas įrodytų, jog šio straipsnio 1 dalies 1 ir 3 punktuose ir 2 dalies 1, 2, 3, 7 ir 9 punktuose nurodytų aplinkybių nėra, kaip pakankamą įrodymą priima teismo, valstybės įmonės Registrų centro ar kitos kompetentingos institucijos dokumentą. Tiekėjas nurodytoms aplinkybėms įrodyti gali pateikti valstybės įmonės Registrų centro Lietuvos Respublikos Vyriausybės nustatyta tvarka išduotą dokumentą, patvirtinantį jungtinius kompetentingų institucijų tvarkomus duomenis. Perkančioji organizacija negali reikalauti dokumentų ir informacijos, kurie perkančiajai organizacijai pagal Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymą yra neatlygintinai prieinami Lietuvos Respublikos registruose, valstybės informacinėse sistemose ir kitose informacinėse sistemose.
-TAR pastaba. Iki įstatymo Nr. XII-1852 įsigaliojimo (2015-07-02) pradėtos pirkimų procedūros tęsiamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
+3. Perkančioji organizacija, pirkimo dokumentuose reikalaudama, kad tiekėjas įrodytų, jog šio straipsnio 1 dalyje ir 2 dalies 1, 2, 3 ir 7 punktuose nurodytų aplinkybių nėra, kaip pakankamą įrodymą priima teismo, valstybės įmonės Registrų centro ar kitos kompetentingos institucijos dokumentą. Tiekėjas nurodytoms aplinkybėms įrodyti gali pateikti valstybės įmonės Registrų centro Lietuvos Respublikos Vyriausybės nustatyta tvarka išduotą dokumentą, patvirtinantį jungtinius kompetentingų institucijų tvarkomus duomenis. Perkančioji organizacija negali reikalauti dokumentų ir informacijos, kurie perkančiajai organizacijai pagal Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymą yra neatlygintinai prieinami Lietuvos Respublikos registruose, valstybės informacinėse sistemose ir kitose informacinėse sistemose.
+TAR pastaba. Iki įstatymo Nr. XII-1852 įsigaliojimo (2016-01-01) pradėtos pirkimų procedūros tęsiamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1852](../../pakeitimai/2015/XII-1852.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10598
 
 4. Jeigu perkančiajai organizacijai kyla abejonių dėl tiekėjo tinkamumo, ji turi teisę kreiptis į kompetentingas institucijas, kad gautų visą reikiamą informaciją. Jeigu reikalinga informacija yra susijusi su tiekėju iš kitos valstybės narės negu perkančioji organizacija, ji gali kreiptis į atitinkamas tos valstybės narės kompetentingas institucijas.
 
-5. Jeigu tiekėjas negali pateikti šio straipsnio 3 dalyje nurodytų dokumentų, nes atitinkamoje šalyje tokie dokumentai neišduodami arba toje šalyje išduodami dokumentai neapima visų šio straipsnio 1 dalies 1 ir 3 punktuose ir 2 dalies 1, 2, 3, 7 ar 9 punkte nurodytų atvejų, jie gali būti pakeisti priesaikos deklaracija arba šalyse, kuriose ji netaikoma, – oficialia tiekėjo deklaracija, kurią jis yra pateikęs kompetentingai teisinei arba administracinei institucijai, notarui arba kompetentingai profesinei ar prekybos organizacijai savo kilmės šalyje arba šalyje, iš kurios jis atvyko, o šio straipsnio 2 dalies 1 punkte nurodytais atvejais, kai tiekėjas su kreditoriais nėra sudaręs taikos sutarties, sustabdęs ar apribojęs veiklos, šio straipsnio 2 dalies 2 punkte nurodytu atveju, kai nesiekiama priverstinio likvidavimo procedūros ar susitarimo su kreditoriais, ir šio straipsnio 2 dalies 4 ir 6 punktuose nurodytais atvejais – ir laisvos formos tiekėjo deklaracija.
-TAR pastaba. Iki įstatymo Nr. XII-1852 įsigaliojimo (2015-07-02) pradėtos pirkimų procedūros tęsiamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
+5. Jeigu tiekėjas negali pateikti šio straipsnio 3 dalyje nurodytų dokumentų, nes atitinkamoje šalyje tokie dokumentai neišduodami arba toje šalyje išduodami dokumentai neapima visų šio straipsnio 1 dalies 1 ir 3 punktuose ir 2 dalies 1, 2, 3 ar 7 punkte nurodytų atvejų, jie gali būti pakeisti priesaikos deklaracija arba šalyse, kuriose ji netaikoma, – oficialia tiekėjo deklaracija, kurią jis yra pateikęs kompetentingai teisinei arba administracinei institucijai, notarui arba kompetentingai profesinei ar prekybos organizacijai savo kilmės šalyje arba šalyje, iš kurios jis atvyko, o šio straipsnio 2 dalies 1 punkte nurodytais atvejais, kai tiekėjas su kreditoriais nėra sudaręs taikos sutarties, sustabdęs ar apribojęs veiklos, šio straipsnio 2 dalies 2 punkte nurodytu atveju, kai nesiekiama priverstinio likvidavimo procedūros ar susitarimo su kreditoriais, ir šio straipsnio 2 dalies 4, 6 ir 8 punktuose nurodytais atvejais – ir laisvos formos tiekėjo deklaracija.
+TAR pastaba. Iki įstatymo Nr. XII-1852 įsigaliojimo (2016-01-01) pradėtos pirkimų procedūros tęsiamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1852](../../pakeitimai/2015/XII-1852.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10598
 
@@ -1232,8 +1269,8 @@ Straipsnio dalies pakeitimai:
 
 4. Kiekvieno pirkimo atveju tiekėjas perkančiajai organizacijai gali pateikti kompetentingos institucijos išduotą pažymą, kad jis yra registruotas oficialiuose patvirtintų tiekėjų sąrašuose. Pažymoje nurodomos sąlygos, kurių pagrindu tiekėjas įregistruotas sąraše, ir kokia klasifikacija šiame sąraše jam suteikta.
 
-5. Perkančioji organizacija iš oficialiame sąraše įregistruoto tiekėjo, kurio pasiūlymas pagal vertinimo rezultatus pripažintas geriausiu, gali papildomai pareikalauti pateikti pažymas apie socialinio draudimo ar mokesčių įmokas. Perkančioji organizacija nereikalauja dokumentų ir informacijos, kurie perkančiajai organizacijai pagal Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymą yra neatlygintinai prieinami Lietuvos Respublikos registruose, valstybės informacinėse sistemose ir kitose informacinėse sistemose.
-TAR pastaba. Iki įstatymo Nr. XII-1852 įsigaliojimo (2015-07-02) pradėtos pirkimų procedūros tęsiamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
+5. Perkančioji organizacija iš oficialiame sąraše įregistruoto tiekėjo, kurio pasiūlymas pagal vertinimo rezultatus pripažintas geriausiu, papildomai reikalauja pateikti pažymas apie socialinio draudimo ar mokesčių įmokas. Perkančioji organizacija nereikalauja dokumentų ir informacijos, kurie perkančiajai organizacijai pagal Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymą yra neatlygintinai prieinami Lietuvos Respublikos registruose, valstybės informacinėse sistemose ir kitose informacinėse sistemose.
+TAR pastaba. Iki įstatymo Nr. XII-1852 įsigaliojimo (2016-01-01) pradėtos pirkimų procedūros tęsiamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 [Nr. XII-1852](../../pakeitimai/2015/XII-1852.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10598
@@ -2344,21 +2381,30 @@ Skyriaus pavadinimas keistas:
 
 93 straipsnis. Teisė ginčyti perkančiosios organizacijos veiksmus ar priimtus sprendimus
 
-1. Tiekėjas, kuris mano, kad perkančioji organizacija nesilaikė šio įstatymo reikalavimų ir tuo pažeidė ar pažeis jo teisėtus interesus, šiame skyriuje nustatyta tvarka gali kreiptis į apygardos teismą, kaip pirmosios instancijos teismą, dėl:
+1. Tiekėjas, kuris mano, kad perkančioji organizacija nesilaikė šio įstatymo reikalavimų ar neteisėtai nutraukė sutartį dėl esminio pirkimo sutarties pažeidimo ir tuo pažeidė ar pažeis jo teisėtus interesus, šiame skyriuje nustatyta tvarka gali kreiptis į apygardos teismą, kaip pirmosios instancijos teismą, dėl:
 
-1) neteko galios nuo 2011-10-01;
+1) perkančiosios organizacijos sprendimų, kurie neatitinka šio įstatymo reikalavimų, panaikinimo ar pakeitimo;
 
-2) perkančiosios organizacijos sprendimų, kurie neatitinka šio įstatymo reikalavimų, panaikinimo ar pakeitimo;
+2) žalos atlyginimo;
 
-3) žalos atlyginimo;
+3) pirkimo sutarties pripažinimo negaliojančia;
 
-4) pirkimo sutarties pripažinimo negaliojančia;
+4) alternatyvių sankcijų taikymo;
 
-5) alternatyvių sankcijų taikymo.
+5) sutarties nutraukimo pripažinimo neteisėtu.
+TAR pastaba. Straipsnio dalies nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 
 2. Tiekėjas gali pateikti prašymą teismui dėl laikinųjų apsaugos priemonių taikymo Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
 
 3. Tiekėjas, norėdamas iki pirkimo sutarties sudarymo ginčyti perkančiosios organizacijos sprendimus ar veiksmus, pirmiausia turi pateikti pretenziją perkančiajai organizacijai šiame skyriuje nustatyta tvarka. Pretenzija turi būti pateikta faksu, elektroninėmis priemonėmis ar pasirašytinai per kurjerį. Perkančiosios organizacijos sprendimas, priimtas išnagrinėjus tiekėjo pretenziją, gali būti skundžiamas teismui šiame skyriuje nustatyta tvarka.
+
+4. Perkančioji organizacija Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka turi teisę reikalauti atlyginti nuostolius dėl nesąžiningai pareikšto nepagrįsto ieškinio arba sąmoningo veikimo prieš teisingą ir greitą bylos išnagrinėjimą ir išsprendimą, taip pat reikalauti, kad ieškovas atlygintų nuostolius, kuriuos ji patyrė dėl ieškovo prašymu taikytų laikinųjų apsaugos priemonių.
+TAR pastaba. Straipsnio dalies nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01.
+Papildyta straipsnio dalimi:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 
 Straipsnio pakeitimai:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
@@ -2368,17 +2414,20 @@ Straipsnio pakeitimai:
 
 94 straipsnis. Pretenzijos pateikimo perkančiajai organizacijai, prašymo pateikimo ar ieškinio pareiškimo teismui terminai
 
-1. Tiekėjas turi teisę pateikti pretenziją perkančiajai organizacijai, pateikti prašymą ar pareikšti ieškinį teismui (išskyrus ieškinį dėl pirkimo sutarties pripažinimo negaliojančia):
+1. Tiekėjas turi teisę pateikti pretenziją perkančiajai organizacijai, pateikti prašymą ar pareikšti ieškinį teismui (išskyrus ieškinį dėl pirkimo sutarties pripažinimo negaliojančia ar ieškinį dėl sutarties nutraukimo pripažinimo neteisėtu):
 
 1) per 15 dienų nuo perkančiosios organizacijos pranešimo raštu apie jos priimtą sprendimą išsiuntimo tiekėjams dienos;
 
 2) per 10 dienų (supaprastintų pirkimų atveju – per 5 darbo dienas) nuo paskelbimo apie perkančiosios organizacijos priimtą sprendimą dienos, jeigu šiame įstatyme nėra reikalavimo raštu informuoti tiekėjus apie perkančiosios organizacijos priimtus sprendimus.
 
-2. Jeigu perkančioji organizacija per nustatytą terminą neišnagrinėja jai pateiktos pretenzijos, tiekėjas turi teisę pateikti prašymą ar pareikšti ieškinį teismui per 15 dienų nuo tos dienos, kurią perkančioji organizacija turėjo raštu pranešti apie priimtą sprendimą pretenziją pateikusiam tiekėjui, suinteresuotiems kandidatams ir suinteresuotiems dalyviams
+2. Jeigu perkančioji organizacija per nustatytą terminą neišnagrinėja jai pateiktos pretenzijos, tiekėjas turi teisę pateikti prašymą ar pareikšti ieškinį teismui per 15 dienų nuo tos dienos, kurią perkančioji organizacija turėjo raštu pranešti apie priimtą sprendimą pretenziją pateikusiam tiekėjui, suinteresuotiems kandidatams ir suinteresuotiems dalyviams.
 
 3. Tiekėjas turi teisę pareikšti ieškinį dėl pirkimo sutarties pripažinimo negaliojančia per 6 mėnesius nuo pirkimo sutarties sudarymo dienos.
 
-4. Tais atvejais, kai tiekėjui padaryta žala kildinama iš neteisėtų perkančiosios organizacijos veiksmų ar sprendimų, tačiau šiame įstatyme nenustatyta pareiga perkančiajai organizacijai raštu informuoti tiekėjus arba paskelbti apie jos veiksmus ar sprendimus, taikomi Lietuvos Respublikos civiliniame kodekse nustatyti ieškinio pareiškimo senaties terminai.
+4. Tais atvejais, kai tiekėjui padaryta žala kildinama iš neteisėtų perkančiosios organizacijos veiksmų ar sprendimų, tačiau šiame įstatyme nenustatyta pareiga perkančiajai organizacijai raštu informuoti tiekėjus arba paskelbti apie jos veiksmus ar sprendimus, taikomi Lietuvos Respublikos civiliniame kodekse nustatyti ieškinio pareiškimo senaties terminai. Ši dalis netaikoma šio straipsnio 5 dalyje nustatytu atveju.
+
+5. Tiekėjas, manydamas, kad perkančioji organizacija nepagrįstai nutraukė pirkimo sutartį dėl esminio pirkimo sutarties pažeidimo, turi teisę pareikšti ieškinį teismui per 15 dienų nuo pirkimo sutarties nutraukimo.
+TAR pastaba. Straipsnio nuostatos taikomos esminiams pirkimo sutarties pažeidimams ir esminiu pripažintinam pirkimo sutarties neįvykdymui ar netinkamam įvykdymui, atsiradusiems nuo 2016-01-01
 
 Straipsnio numeracijos pakeitimas:
 [Nr. X-1673](../../pakeitimai/2008/X-1673.md), 2008-07-03, Žin., 2008, Nr. 81-3179 (2008-07-17)
@@ -2386,6 +2435,8 @@ Straipsnio pakeitimai:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 [Nr. XI-1255](../../pakeitimai/2010/XI-1255.md), 2010-12-23, Žin., 2011, Nr. 2-36 (2011-01-06)
 [Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 
 941 straipsnis. Pretenzijos nagrinėjimas perkančiojoje organizacijoje
 
@@ -2475,7 +2526,9 @@ Straipsnio pakeitimai:
 [Nr. XI-678](../../pakeitimai/2010/XI-678.md), 2010-02-11, Žin., 2010, Nr. 25-1174 (2010-03-02)
 [Nr. XI-1487](../../pakeitimai/2011/XI-1487.md), 2011-06-21, Žin., 2011, Nr. 85-4133 (2011-07-13)
 
-96 straipsnis. Žalos atlyginimas
+96 straipsnis. Žalos, atsiradusios dėl šio įstatymo reikalavimų nesilaikymo, atlyginimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XII-1768](../../pakeitimai/2015/XII-1768.md), 2015-06-09, paskelbta TAR 2015-06-16, i. k. 2015-09610
 
 1. Teismas tenkina tiekėjo reikalavimą tik dėl žalos atlyginimo, jeigu pirkimo sutartis jau sudaryta, o perkančioji organizacija pirkimo procedūros metu laikėsi šio įstatymo 18 straipsnio 1 ir 9 dalių, 32 straipsnio 7 dalies, 39 straipsnio 7 dalies, 41 straipsnio 1 dalies, 94 straipsnio, 941 straipsnio 2 dalies, 95 straipsnio 2 dalies, 951 straipsnio 1–4 dalių, 952 straipsnio reikalavimų.
 
