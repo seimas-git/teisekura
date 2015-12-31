@@ -25,8 +25,6 @@ BENDROSIOS NUOSTATOS
 
 1. Dalyvavimas – tiesioginis ar netiesioginis 20 ar daugiau procentų visų balsavimo teisių įmonės dalyvių susirinkime turėjimas (pagal balsavimo teisių perleidimo sutartį, įgaliojimą ir pan.) arba 20 ar daugiau procentų įmonės akcijų, pajų ar kitokių kapitalo dalių turėjimas.
 
-2. Draudimo įmonė – draudimo įmonė, kitos valstybės narės draudimo įmonė arba užsienio valstybės draudimo įmonė, kaip šios sąvokos apibrėžtos Lietuvos Respublikos draudimo įstatyme.
-2 dalies redakcija nuo 2016-01-01:
 2. Draudimo įmonė – draudimo įmonė, priklausoma draudimo įmonė arba trečiosios valstybės draudimo įmonė, kaip šios sąvokos apibrėžtos Lietuvos Respublikos draudimo įstatyme.
 
 3. Draudimo kontroliuojančioji įmonė – kaip ši sąvoka apibrėžta Lietuvos Respublikos draudimo įstatyme.
@@ -55,8 +53,6 @@ BENDROSIOS NUOSTATOS
 
 1) bankų sektorius, kuriame veikia kredito įstaigos, finansų įmonės arba kredito įstaigos veiklos papildomas paslaugas teikianti įmonė;
 
-2) draudimo sektorius, kuriame veikia draudimo įmonės, perdraudimo įmonės arba draudimo kontroliuojančiosios įmonės, apibrėžtos Lietuvos Respublikos draudimo įstatyme;
-2 punkto redakcija nuo 2016-01-01:
 2) draudimo sektorius, kuriame veikia draudimo įmonės, perdraudimo įmonės, priklausomos draudimo ar perdraudimo įmonės arba draudimo kontroliuojančiosios įmonės, apibrėžtos Lietuvos Respublikos draudimo įstatyme;
 
 3) investicinių paslaugų sektorius, kuriame veikia finansų maklerio įmonės.
@@ -115,8 +111,6 @@ BENDROSIOS NUOSTATOS
 
 5) įmonė, kuri, priežiūros institucijos nuomone, daro lemiamą poveikį kitai įmonei.
 
-23. Perdraudimo įmonė – kaip ši sąvoka apibrėžta Lietuvos Respublikos draudimo įstatyme.
-23 dalies redakcija nuo 2016-01-01:
 23. Perdraudimo įmonė – perdraudimo įmonė, priklausoma perdraudimo įmonė, trečiosios valstybės perdraudimo įmonė arba specialioji įmonė, kaip šios sąvokos apibrėžtos Lietuvos Respublikos draudimo įstatyme.
 
 24. Priežiūros institucija – Lietuvos Respublikos ir (arba) kitų valstybių narių kredito įstaigas, draudimo įmones, perdraudimo įmones, finansų maklerio įmones, kolektyvinio investavimo subjektų valdymo įmones ir profesionaliesiems investuotojams skirtų kolektyvinių investavimo subjektų valdymo įmones prižiūrinti institucija. Lietuvos Respublikos priežiūros institucija yra Lietuvos bankas arba Europos centrinis bankas, atsižvelgiant į 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63), nuostatas.
