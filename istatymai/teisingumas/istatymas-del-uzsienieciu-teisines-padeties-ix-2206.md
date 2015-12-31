@@ -2609,9 +2609,10 @@ Pakeistas skyriaus pavadinimas:
 
 108 straipsnis. Lietuvos valstybės parama užsieniečių integracijai
 
-1. Užsieniečiams, gavusiems prieglobstį Lietuvos Respublikoje, teikiama Lietuvos valstybės parama integracijai socialinės apsaugos ir darbo ministro nustatyta tvarka.
+Užsieniečiams, gavusiems prieglobstį Lietuvos Respublikoje, teikiama Lietuvos valstybės parama integracijai Lietuvos Respublikos Vyriausybės nustatyta tvarka.
 
-2. Užsieniečiai, norintys gauti Lietuvos valstybės paramą integracijai, turi pateikti pajamų ir turto deklaraciją.
+Straipsnio pakeitimai:
+[Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
 109 straipsnis. Užsieniečių integracijos organizavimas
 
