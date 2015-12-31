@@ -127,7 +127,9 @@ PAGALBOS VALDYMAS IR ORGANIZAVIMAS
 
 3. Vyriausybės įgaliotos institucijos yra atsakingos už specializuotos pagalbos centrų programos parengimą. Specializuotos pagalbos centrai steigiami prioritetą teikiant nevyriausybinėms organizacijoms.
 
-4. Specializuotos pagalbos centrai teikia specializuotą kompleksinę pagalbą.
+4. Specializuotos pagalbos centrai specializuotą kompleksinę pagalbą teikia visą parą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-815](../../pakeitimai/2014/XII-815.md), 2014-04-10, paskelbta TAR 2014-04-17, i. k. 2014-04537
 
 5. Savivaldybių institucijos ir nevyriausybinės organizacijos įstatymų nustatyta tvarka teikia ir įgyvendina ilgalaikės pagalbos paslaugas.
 
