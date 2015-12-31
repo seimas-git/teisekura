@@ -2243,7 +2243,7 @@ PERTVARKYMO VEIKSMŲ FINANSAVIMAS
 
 103 straipsnis. Pertvarkymo fondas
 
-1. Pertvarkymo fondas finansuojamas įstaigų ir šio įstatymo 1 straipsnio 2 dalies 6 punkte nurodytų subjektų lėšomis. Pertvarkymo fondo finansavimo ir administravimo tvarką nustato Indėlių ir įsipareigojimų investuotojams draudimo įstatymas, pertvarkymo institucijos ir ES teisės aktai.
+1. Pertvarkymo fondas finansuojamas šio įstatymo 1 straipsnio 2 dalies 3 punkte nurodytų subjektų, kurie nepatenka į Reglamento (ES) Nr. 806/2014 2 straipsnyje nurodytą to reglamento taikymo apimtį, ir trečiosiose valstybėse licencijuotų įstaigų filialų, įsteigtų Lietuvos Respublikoje, lėšomis, vadovaujantis Indėlių ir įsipareigojimų investuotojams draudimo įstatymo ir ES teisės aktų nustatyta tvarka. Kiti šio įstatymo 1 straipsnio 2 dalyje išvardyti subjektai moka įmokas į Bendrą pertvarkymo fondą Reglamento (ES) Nr. 806/2014 ir jo įgyvendinamųjų teisės aktų nustatyta tvarka.
 
 2. Pertvarkymo fondas gali būti naudojamas, kai taikant pertvarkymo priemones būtina imtis šių veiksmų:
 
@@ -2257,11 +2257,11 @@ PERTVARKYMO VEIKSMŲ FINANSAVIMAS
 
 5) mokėti kompensacijas akcininkams arba kreditoriams, kaip nurodyta šio įstatymo 90 straipsnio 4 dalyje;
 
-6) finansuoti pertvarkomą subjektą ta apimtimi tiek, kiek, vadovaujantis pertvarkymo institucijos sprendimu, priimtu pagal šio įstatymo 77 straipsnio 5 dalies ir 78 straipsnio nuostatas, nebuvo nurašyti ar konvertuoti įsipareigojimai taikant gelbėjimo privačiomis lėšomis priemonę.
+6) finansuoti pertvarkomą subjektą ta apimtimi, kiek, vadovaujantis pagal šio įstatymo 77 straipsnio 5 dalį ir 78 straipsnį priimtu pertvarkymo institucijos sprendimu, nebuvo nurašyti ar konvertuoti įsipareigojimai taikant gelbėjimo privačiomis lėšomis priemonę.
 
 3. Dėl Pertvarkymo fondo lėšų panaudojimo sprendžia pertvarkymo institucija.
 
-4. Pertvarkymo fondą draudžiama naudoti tiesiogiai įstaigos ar šio įstatymo 1 straipsnio 2 dalies 4 ar 5 punkte nurodyto subjekto nuostoliams padengti arba tai įstaigai ar subjektui rekapitalizuoti. Jeigu dėl Pertvarkymo fondo naudojimo dalis įstaigos ar šio įstatymo 1 straipsnio 2 dalies 4 ar 5 punkte nurodyto subjekto nuostolių netiesiogiai perduodama Pertvarkymo fondui, vadovaujamasi šio įstatymo 78 straipsnyje nustatytais Pertvarkymo fondo naudojimo principais.
+4. Pertvarkymo fondą draudžiama naudoti tiesiogiai nuostoliams padengti arba subjektui rekapitalizuoti. Jeigu dėl Pertvarkymo fondo naudojimo dalis subjekto nuostolių netiesiogiai perduodama Pertvarkymo fondui, vadovaujamasi šio įstatymo 78 straipsnyje nustatytais Pertvarkymo fondo naudojimo principais.
 
 104 straipsnis. Tarpvalstybinės finansinės grupės pertvarkymo finansavimas
 
