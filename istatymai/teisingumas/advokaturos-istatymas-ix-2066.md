@@ -218,7 +218,9 @@ TEISĖ VERSTIS ADVOKATO VEIKLA
 
 17 straipsnis. Teisė verstis advokato veikla
 
-1. Teisę verstis advokato veikla turi ir advokatų teises ir pareigas įgyja į advokatų, turinčių teisę verstis advokato veikla, sąrašą (toliau – Lietuvos praktikuojančių advokatų sąrašas) įrašyti advokatai, kurie turi šio straipsnio 3 dalyje nurodytą liudijimą. Teisės verstis advokato veikla liudijimo išdavimo diena laikoma advokato teisės verstis advokato veikla suteikimo diena.
+1. Teisę verstis advokato veikla turi ir advokatų teises ir pareigas įgyja į advokatų, turinčių teisę verstis advokato veikla, sąrašą (toliau – Lietuvos praktikuojančių advokatų sąrašas) įrašyti advokatai, kurie turi šio straipsnio 3 dalyje nurodytą advokato pažymėjimą. Advokato pažymėjimo išdavimo diena laikoma advokato teisės verstis advokato veikla suteikimo diena.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
 
 2. Advokatas įrašomas į Lietuvos praktikuojančių advokatų sąrašą, jeigu:
 
@@ -230,7 +232,9 @@ TEISĖ VERSTIS ADVOKATO VEIKLA
 
 4) nuo sprendimo pripažinti asmenį advokatu priėmimo dienos iki prašymo įrašyti į Lietuvos praktikuojančių advokatų sąrašą pateikimo Lietuvos advokatūrai dienos nepraėjo penkeri metai. Ši nuostata netaikoma šio Įstatymo 23 straipsnio 1 dalies 1 ir 4 punktuose nustatytais pagrindais iš Lietuvos praktikuojančių advokatų sąrašo išbrauktiems asmenims, pakartotinai įrašomiems į šį sąrašą.
 
-3. Lietuvos advokatūra ne vėliau kaip per dešimt dienų nuo sprendimo įrašyti advokatą į Lietuvos praktikuojančių advokatų sąrašą priėmimo dienos advokatui išduoda teisingumo ministro nustatytos formos teisės verstis advokato veikla liudijimą (jo kopija saugoma advokato asmens byloje) ir advokato pažymėjimą. Jeigu Lietuvos advokatūra nesilaiko šioje dalyje nustatyto termino, advokatas turi teisę per trisdešimt dienų kreiptis į Vilniaus apygardos teismą su prašymu įpareigoti Lietuvos advokatūrą išduoti teisės verstis advokato veikla liudijimą ir advokato pažymėjimą.
+3. Lietuvos advokatūra ne vėliau kaip per dešimt darbo dienų nuo sprendimo įrašyti advokatą į Lietuvos praktikuojančių advokatų sąrašą priėmimo dienos advokatui išduoda advokato pažymėjimą. Jeigu Lietuvos advokatūra nesilaiko šioje dalyje nustatyto termino, advokatas turi teisę per trisdešimt dienų kreiptis į Vilniaus apygardos teismą su prašymu įpareigoti Lietuvos advokatūrą išduoti advokato pažymėjimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
 
 4. Užsienio valstybių advokatai verstis advokato veikla Lietuvoje gali tik pagal Lietuvos Respublikos tarptautines sutartis dėl teisinės pagalbos, išskyrus šio Įstatymo dvyliktajame ir tryliktajame skirsniuose numatytus atvejus.
 
@@ -319,17 +323,16 @@ Straipsnio pakeitimai:
 
 3. Advokatas turi teisę keisti veiklos formą. Pakeitęs savo veiklos formą, advokatas apie tai turi pranešti Lietuvos advokatūrai.
 
-22 straipsnis. Reikalavimai advokato darbo vietai
+22 straipsnis. Advokato darbo vieta
 
-1. Advokato darbo vietoje turi būti priimamasis, telefoninis ryšis, užtikrintas korespondencijos priėmimas darbo dienomis ir kitos advokato veiklai tinkamai atlikti reikalingos priemonės.
+1. Advokato darbo vietoje turi būti sudarytos tinkamos klientų priėmimo sąlygos, užtikrintas korespondencijos priėmimas darbo dienomis ir kitos advokato veiklai tinkamai atlikti reikalingos priemonės. Advokato darbo vieta registruojama Lietuvos advokatūroje.
 
-2. Advokato darbo vietoje turi būti sudarytos tinkamos sąlygos klientams priimti.
+2. Advokato darbo vieta tame pačiame pastate, kuriame yra policijos, prokuratūros, teismo įstaiga, gali būti tik Lietuvos advokatūros leidimu.
 
-3. Advokato darbo vieta turi turėti matomoje vietoje pakabintą iškabą, kurioje turi būti nurodytas 26 straipsnio 3 dalyje ar 27 straipsnio 2 dalyje numatytas pavadinimas ar profesinės bendrijos pavadinimas.
+3. Lietuvos advokatūra nustato detalius advokato darbo vietai taikomus reikalavimus pagal šio straipsnio 1 dalį ir advokatų darbo vietų registravimo tvarką, tvarko advokatų darbo vietų sąrašą. Advokatų darbo vietų sąraše įrašomas advokato darbo vietos adresas, advokato vardas ir pavardė, telefono bei fakso numeriai, elektroninio pašto adresas.
 
-4. Advokato darbo vieta tame pačiame pastate, kuriame yra policijos, prokuratūros, teismo įstaiga, gali būti tik Lietuvos advokatūros leidimu.
-
-5. Advokato darbo vietos (įskaitant advokatų profesinės bendrijos buveinę) adresą ir apie jo pasikeitimą advokatas turi pranešti Lietuvos advokatūrai. Lietuvos advokatūra tvarko advokatų darbo vietų sąrašą. Advokatų darbo vietų sąraše įrašomas advokato darbo vietos adresas, advokato vardas ir pavardė, telefono bei fakso numeriai, elektroninio pašto adresas.
+Straipsnio pakeitimai:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
 
 23 straipsnis. Išbraukimas iš Lietuvos praktikuojančių advokatų sąrašo
 
@@ -695,6 +698,10 @@ Straipsnio pakeitimai:
 
 2. Klientų ir advokatų ginčus dėl teisinių paslaugų Lietuvos advokatūroje nagrinėja Lietuvos advokatūros advokatų taryba ar jos sudarytas organas. Šie ginčai nagrinėjami Lietuvos advokatūros advokatų tarybos nustatyta tvarka, suderinta su Lietuvos Respublikos teisingumo ministerija. Lietuvos advokatūros advokatų taryba ar jos sudarytas organas turi teisę priimti rekomendacinius sprendimus.
 
+3. Klientas – fizinis asmuo, kuris su savo verslu, prekyba, amatu ar profesija nesusijusiais tikslais (vartojimo tikslais) siekia sudaryti ar sudaro sutartį su advokatu dėl teisinių paslaugų, turi teisę kreiptis į Lietuvos advokatūros advokatų tarybos sudarytą komisiją (toliau – komisija) dėl šios sutarties standartinių sąlygų nesąžiningumo nustatymo. Komisiją sudaro penki nariai. Tris komisijos narius skiria Lietuvos advokatūros advokatų taryba ir du narius – teisingumo ministras. Komisijos darbo reglamentą tvirtina Lietuvos advokatūros advokatų taryba, suderinusi su Lietuvos Respublikos teisingumo ministerija. Komisijos sprendimas įsigalioja ir yra privalomas vykdyti, jeigu per trisdešimt dienų nuo jo įteikimo ginčo šalims nėra apskųstas Vilniaus apygardos teismui. Įsigaliojęs komisijos sprendimas yra vykdomasis dokumentas. Neįvykdytas komisijos sprendimas gali būti priverstinai vykdomas Civilinio proceso kodekso nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
+
 DEŠIMTASIS SKIRSNIS
 ADVOKATŲ (ADVOKATŲ PADĖJĖJŲ) DRAUSMINĖ ATSAKOMYBĖ
 
@@ -838,11 +845,15 @@ Straipsnio pakeitimai:
 
 3) skiria narius į advokatų egzaminų komisiją ir pasiūlo advokatų egzaminų komisijos pirmininką;
 
-4) išduoda teisės verstis advokato veikla liudijimą;
+4) išduoda advokato pažymėjimus;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
 
 5) nustato nuorašų, nurodytų šio Įstatymo 44 straipsnio 5 punkte, tvirtinimo ir registravimo tvarką;
 
-6) tvarko advokatų darbo vietų sąrašą, nustato leidimų kurti darbo vietas tuose pačiuose pastatuose, kuriuose jau yra policijos, prokuratūros, teismo įstaigos, suteikimo tvarką;
+6) nustato detalius advokato darbo vietai taikomus reikalavimus, advokatų darbo vietų registravimo tvarką, leidimų kurti darbo vietas tuose pačiuose pastatuose, kuriuose jau yra policijos, prokuratūros, teismo įstaigos, suteikimo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
 
 7) priima sprendimus dėl advokatų įrašymo ir išbraukimo iš Lietuvos praktikuojančių advokatų sąrašo;
 
@@ -866,12 +877,17 @@ Straipsnio pakeitimai:
 
 17) suderinusi su Lietuvos Respublikos teisingumo ministerija, nustato advokatų veiklos reklamos naudojimo reikalavimus ir kontrolės tvarką pagal šio Įstatymo 42 straipsnio 2 dalį;
 
-18) atlieka kitas Lietuvos advokatūros įstatuose numatytas funkcijas.
-Straipsnio pakeitimai:
-[Nr. X-1494](../../pakeitimai/2008/X-1494.md), 2008-04-15, Žin., 2008, Nr. 50-1843 (2008-04-30)
-[Nr. XII-272](../../pakeitimai/2013/XII-272.md), 2013-05-09, Žin., 2013, Nr. 54-2677 (2013-05-25)
-[Nr. XII-496](../../pakeitimai/2013/XII-496.md), 2013-07-02, Žin., 2013, Nr. 79-3999 (2013-07-23)
-[Nr. XII-931](../../pakeitimai/2014/XII-931.md), 2014-06-10, paskelbta TAR 2014-06-13, i. k. 2014-07627
+18) suderinusi su Lietuvos Respublikos teisingumo ministerija, tvirtina advokatų ir fizinių asmenų, kurie su savo verslu, prekyba, amatu ar profesija nesusijusiais tikslais (vartojimo tikslais) siekia sudaryti ar sudaro sutartis, teisinių paslaugų sutarčių standartines sąlygas;
+Papildyta straipsnio punktu:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
+
+19) suderinusi su Lietuvos Respublikos teisingumo ministerija, tvirtina klientų ir advokatų ginčų dėl teisinių paslaugų nagrinėjimo tvarką ir šio įstatymo 51 straipsnio 3 dalyje nurodytos komisijos darbo reglamentą;
+Papildyta straipsnio punktu:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
+
+20) atlieka kitas Lietuvos advokatūros įstatuose numatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
 
 Straipsnio pakeitimai:
 [Nr. X-1494](../../pakeitimai/2008/X-1494.md), 2008-04-15, Žin., 2008, Nr. 50-1843 (2008-04-30)
@@ -1144,3 +1160,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1244](../../pakeitimai/2014/X-1494--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14874
 Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 20 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1850](../../pakeitimai/2015/XII-1850.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10596
+Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 17, 22, 51 ir 60 straipsnių pakeitimo įstatymas
