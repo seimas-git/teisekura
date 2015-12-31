@@ -74,7 +74,9 @@ Pašto paslaugos teikimo veikla reguliuojama vadovaujantis laisvės teikti pašt
 
 24. Valstybė narė – Europos Sąjungos valstybė narė ar Europos ekonominės erdvės valstybė.
 
-25. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Pasaulinės pašto sąjungos Pašto siuntinių reglamente, Pašto korespondencijos reglamente, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos administracinių vienetų ir jų ribų įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme (toliau – Viešojo administravimo įstatymas), Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos kelių transporto kodekse, Lietuvos Respublikos reklamos įstatyme.
+25. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Pasaulinės pašto sąjungos Pašto siuntinių reglamente, Pašto korespondencijos reglamente, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos administracinių vienetų ir jų ribų įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme (toliau – Viešojo administravimo įstatymas), Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos kelių transporto kodekse, Lietuvos Respublikos reklamos įstatyme ir Lietuvos Respublikos vartotojų teisių apsaugos įstatyme (toliau – Vartotojų teisių apsaugos įstatymas).
+Straipsnio dalies pakeitimai:
+[Nr. XII-2087](../../pakeitimai/2015/XII-2087.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19365
 
 II SKYRIUS
 PAŠTO SRITIES POLITIKOS FORMAVIMO IR PAŠTO PASLAUGOS TEIKIMO VEIKLOS REGULIAVIMO SISTEMA
@@ -161,7 +163,9 @@ Valstybinio valdymo institucijos pašto srityje yra:
 
 13) nustato universaliosios pašto paslaugos teikėjui pagrindinius sąnaudų apskaitos tvarkymo principus ir sąnaudų apskaitos sistemai keliamus reikalavimus, taip pat kitus su sąnaudų apskaitos sistema susijusius reikalavimus;
 
-14) tvirtina naudotojų ir pašto paslaugos teikėjų ginčų nagrinėjimo taisykles ir nagrinėja ginčus tarp naudotojų ir pašto paslaugos teikėjų;
+14) nagrinėja naudotojų ir pašto paslaugos teikėjų ginčus, tvirtina naudotojų, išskyrus vartotojus, ir pašto paslaugos teikėjų ginčų nagrinėjimo taisykles;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2087](../../pakeitimai/2015/XII-2087.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19365
 
 15) tvirtina pašto paslaugos teikėjų ginčų nagrinėjimo taisykles ir nagrinėja ginčus tarp pašto paslaugos teikėjų;
 
@@ -252,7 +256,9 @@ PAŠTO PASLAUGOS TEIKIMAS
 
 6) viešai skelbti pašto paslaugos teikimo sutarties sąlygas, pašto paslaugos teikėjo patvirtintą pašto paslaugos teikimo tvarkos aprašą ir kitokią informaciją, turinčią įtakos naudotojo apsisprendimui naudotis pašto paslauga;
 
-7) atsakyti į naudotojo su pašto paslaugos teikimu susijusį skundą per 30 kalendorinių dienų nuo skundo gavimo dienos;
+7) atsakyti į su pašto paslaugos teikimu susijusį naudotojo skundą per 14 dienų nuo skundo gavimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2087](../../pakeitimai/2015/XII-2087.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19365
 
 8) ant pašto siuntos nurodyti arba prie pašto siuntos pridėti duomenis, pagal kuriuos būtų galima nustatyti pašto paslaugos teikėją, pašto paslaugos teikimo vietą (adresą), į kurią naudotojas galėtų kreiptis, pašto siuntos priėmimo siųsti datą, pristatymo gavėjui datą;
 
@@ -274,7 +280,9 @@ PAŠTO PASLAUGOS TEIKIMAS
 
 4. Siuntėjas yra atsakingas už pašto siuntos turinį. Jeigu pašto paslaugos teikėjas nustato, kad priimtoje pašto siuntoje yra draudžiamų siųsti daiktų (prekių), jis juos grąžina siuntėjui arba šie daiktai konfiskuojami įstatymų nustatytais atvejais ir tvarka. Jeigu pašto siunta kartu su draudžiamais siųsti daiktais (prekėmis) konfiskuojama įstatymų nustatytais atvejais ir tvarka, apie tai pašto paslaugos teikėjas praneša siuntėjui, nurodydamas konfiskuotus daiktus (prekes).
 
-5. Kai naudotojo netenkina suteiktos pašto paslaugos kokybė, prieš kreipdamasis į Ryšių reguliavimo tarybą, jis privalo kreiptis į pašto paslaugos teikėją ir pateikti skundą. Jeigu naudotojas nesutinka su pašto paslaugos teikėjo gautu atsakymu arba pašto paslaugos teikėjas atsakymo per šio straipsnio 1 dalies 7 punkte nustatytą terminą nepateikia, naudotojas turi teisę kreiptis į Ryšių reguliavimo tarnybą teisės aktų nustatyta tvarka.
+5. Naudotojas, manantis, kad pašto paslaugos teikėjas pažeidė jo teises ar teisėtus interesus, pirmiausia privalo raštu kreiptis į pašto paslaugos teikėją ir nurodyti savo reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2087](../../pakeitimai/2015/XII-2087.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19365
 
 6. Gaunamųjų laiškų dėžutes įrengia gavėjai. Gaunamųjų laiškų dėžutės turi būti įrengtos lengvai prieinamoje vietoje: daugiabučių namų kiekvienoje laiptinėje ne aukščiau kaip antrame aukšte, sudarant galimybes pašto paslaugos teikėjams netrukdomai prie jų prieiti, arba prie kiekvienos laiptinės įėjimo; įmonėse, įstaigose, organizacijose – prie pagrindinių įėjimų. Individualių ar sodininkų bendrijose esančių namų savininkai įrengia gaunamųjų laiškų dėžutes prie įėjimo į jų sklypus arba ant greta gatvės esančių namų sienų, tvorų, stovelių. Gaunamųjų laiškų dėžutės turi būti rakinamos, aiškiai ir suprantamai sunumeruotos, ant įmonių, įstaigų ir organizacijų gaunamųjų laiškų dėžučių turi būti įskaitomai užrašytas įmonės, įstaigos, organizacijos pavadinimas.
 
@@ -344,11 +352,22 @@ PAŠTO PASLAUGOS TEIKIMAS
 
 10. Pašto paslaugos teikėjams šio straipsnio nuostatos taikomos, jeigu sutartyse su siuntėjais nenustatyta kitaip. Jeigu pašto paslaugos teikėjo sutarties su siuntėjo nuostatos pablogina siuntėjo padėtį, taikomos šio straipsnio nuostatos.
 
-13 straipsnis. Ginčų tarp naudotojų ir pašto paslaugos teikėjų sprendimas
+13 straipsnis. Naudotojų ir pašto paslaugos teikėjų ginčų sprendimas ne teismo tvarka
 
-1. Iškilus ginčui tarp naudotojų ir pašto paslaugos teikėjų, naudotojas turi teisę kreiptis į Ryšių reguliavimo tarnybą, kad ši iš anksto ne teismo tvarka išspręstų jo ginčą su pašto paslaugos teikėju. Naudotojas taip pat turi teisę kreiptis tiesiogiai į teismą.
+1. Iškilus ginčui tarp naudotojų ir pašto paslaugos teikėjų, naudotojas turi teisę kreiptis į Ryšių reguliavimo tarnybą, kad ši ne teismo tvarka išspręstų jo ginčą su pašto paslaugos teikėju. Naudotojas taip pat turi teisę kreiptis tiesiogiai į teismą. Jeigu naudotojas, prieš tai nesikreipęs į pašto paslaugos teikėją, kreipiasi į Ryšių reguliavimo tarnybą, Ryšių reguliavimo tarnyba atsisako nagrinėti naudotojo prašymą išspręsti ginčą.
 
-2. Ginčams tarp naudotojų ir pašto paslaugos teikėjų nagrinėti mutatis mutandis taikomos Elektroninių ryšių įstatymo nuostatos, susijusios su ginčų tarp elektroninių ryšių paslaugų teikėjų ir galutinių paslaugų gavėjų nagrinėjimu, taip pat Ryšių reguliavimo tarnybos patvirtintos naudotojų ir pašto paslaugos teikėjų ginčų nagrinėjimo taisyklės. Naudotojų ir pašto paslaugos teikėjų ginčų nagrinėjimo taisyklėse nustatomi prašymų išspręsti ginčą formos, turinio ir pateikimo, įrodymų rinkimo ir pateikimo reikalavimai, taip pat šalių taikinimo procedūra ir ginčų nagrinėjimo procedūra, kitos ginčų nagrinėjimo taisyklės.
+2. Nagrinėjant ginčus tarp naudotojų, išskyrus vartotojus, ir pašto paslaugos teikėjų, mutatis mutandis taikomos Elektroninių ryšių įstatymo nuostatos dėl galutinių paslaugų gavėjų, išskyrus vartotojus, ir elektroninių ryšių paslaugų teikėjų ginčų nagrinėjimo, taip pat Ryšių reguliavimo tarnybos patvirtintos naudotojų, išskyrus vartotojus, ir pašto paslaugos teikėjų ginčų nagrinėjimo taisyklės. Naudotojų, išskyrus vartotojus, ir pašto paslaugos teikėjų ginčų nagrinėjimo taisyklėse nustatomi prašymo išspręsti ginčą formos, turinio ir pateikimo, įrodymų rinkimo ir teikimo reikalavimai, ginčus nagrinėjantys ir sprendimus priimantys subjektai, sprendimų priėmimo tvarka, taip pat ginčo šalių taikinimo procedūra ir ginčų nagrinėjimo procedūra, kitos ginčų nagrinėjimo taisyklės.
+
+3. Vartotojų ir pašto paslaugos teikėjų ginčai nagrinėjami Vartotojų teisių apsaugos įstatymo nustatyta tvarka.
+
+4. Ryšių reguliavimo tarnybos sprendimai, priimti išnagrinėjus naudotojų ir pašto paslaugos teikėjų ginčus, įsigalioja ir yra privalomi vykdyti, jeigu nė viena ginčo šalis per 30 dienų nuo Ryšių reguliavimo tarnybos sprendimo dėl ginčo esmės priėmimo nepareiškia ieškinio bendrosios kompetencijos teisme Lietuvos Respublikos civilinio proceso kodekso (toliau – Civilinio proceso kodeksas) nustatyta tvarka, prašydama nagrinėti ginčą iš esmės. Kreipimasis į bendrosios kompetencijos teismą po Ryšių reguliavimo tarnybos sprendimo dėl ginčo esmės priėmimo nelaikomas Ryšių reguliavimo tarnybos sprendimo apskundimu.
+
+5. Įsigaliojęs Ryšių reguliavimo tarnybos sprendimas yra vykdomasis dokumentas. Jeigu šis sprendimas neįvykdomas, jis gali būti priverstinai vykdomas Civilinio proceso kodekso nustatyta tvarka.
+
+6. Ryšių reguliavimo tarnybos procedūriniai sprendimai, tarp jų ir sprendimai atsisakyti nagrinėti ginčą, sustabdyti ar nutraukti ginčo nagrinėjimą, užkertantys kelią toliau nagrinėti ginčą, per 7 dienas nuo sprendimo įteikimo suinteresuotam asmeniui dienos gali būti skundžiami bendrosios kompetencijos teismui. Teismo nutartys dėl šioje dalyje nurodytų sprendimų neskundžiamos.
+
+Straipsnio pakeitimai:
+[Nr. XII-2087](../../pakeitimai/2015/XII-2087.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19365
 
 14 straipsnis. Universalioji pašto paslauga
 
@@ -698,3 +717,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1143](../../pakeitimai/2014/XII-1143.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13457
 Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 26 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2087](../../pakeitimai/2015/XII-2087.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19365
+Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 3, 6, 10 ir 13 straipsnių pakeitimo įstatymas
