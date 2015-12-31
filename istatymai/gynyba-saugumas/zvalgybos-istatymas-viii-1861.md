@@ -1359,11 +1359,14 @@ Straipsnio dalies pakeitimai:
 
 2. Žvalgybos pareigūnai įgyja teisę gauti pareigūnų ir karių valstybinę pensiją šios pensijos skyrimą reglamentuojančiuose teisės aktuose nustatyta tvarka.
 
-67 straipsnis. Žvalgybos pareigūnų sveikatos priežiūra
+67 straipsnis. Žvalgybos pareigūnų sveikatinimo veikla
 
-1. Žvalgybos pareigūnų sveikatos priežiūra vykdoma nacionalinės sveikatos sistemos asmens sveikatos priežiūros ir visuomenės sveikatos priežiūros įstaigose.
+1. Žvalgybos pareigūnų sveikatos priežiūra vykdoma nacionalinės sveikatos sistemos asmens sveikatos priežiūros ir visuomenės sveikatos priežiūros įstaigose, taip pat krašto apsaugos ministro valdymo srities sveikatos priežiūros įstaigose. Krašto apsaugos ministro valdymo srities sveikatos priežiūros įstaigose žvalgybos pareigūnams teikiamos sveikatinimo veiklos mastą ir specialiuosius reikalavimus nustato krašto apsaugos ir sveikatos apsaugos ministrai, o vykdymo sąlygas – krašto apsaugos ministras.
 
 2. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka yra tikrinama žvalgybos pareigūnų sveikatos būklė dėl tinkamumo tarnybai pagal nustatytus sveikatos būklės kriterijus.
+
+Straipsnio pakeitimai:
+[Nr. XII-1645](../../pakeitimai/2015/XII-1645.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06587
 
 68 straipsnis. Išeitinė kompensacija atleidžiamiems iš tarnybos žvalgybos pareigūnams
 
