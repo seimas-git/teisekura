@@ -19,11 +19,40 @@ EUROPOS BENDRIJOS STEIGIMO SUTARTIES 244 IR 256 STRAIPSNIŲ ĮGYVENDINIMAS
 Vykdomuosius raštus dėl Europos Sąjungos Tarybos ar Europos Bendrijų Komisijos sprendimų, kuriais asmenims, išskyrus valstybes, skiriama piniginė prievolė, taip pat dėl Europos Bendrijų Teisingumo Teismo sprendimų suinteresuotos šalies prašymu nedelsdamas, bet ne vėliau kaip per penkias darbo dienas išduoda Lietuvos apeliacinis teismas.
 
 TREČIASIS SKIRSNIS
-2007 M. LAPKRIČIO 13 D. EUROPOS PARLAMENTO IR TARYBOS REGLAMENTO (EB) NR. 1393/2007 DĖL TEISMINIŲ IR NETEISMINIŲ DOKUMENTŲ CIVILINĖSE ARBA KOMERCINĖSE BYLOSE ĮTEIKIMO VALSTYBĖSE NARĖSE („DOKUMENTŲ ĮTEIKIMAS“) IR PANAIKINANČIO TARYBOS REGLAMENTĄ (EB) NR. 1348/2000 IR 1965 M. LAPKRIČIO 15 D. HAGOS KONVENCIJOS DĖL TEISMINIŲ IR NETEISMINIŲ DOKUMENTŲ CIVILINĖSE ARBA KOMERCINĖSE BYLOSE ĮTEIKIMO UŽSIENYJE
-ĮGYVENDINIMAS
+2007 M. LAPKRIČIO 13 D. EUROPOS PARLAMENTO IR TARYBOS REGLAMENTO (EB) NR. 1393/2007 DĖL TEISMINIŲ IR NETEISMINIŲ DOKUMENTŲ CIVILINĖSE ARBA KOMERCINĖSE BYLOSE ĮTEIKIMO VALSTYBĖSE NARĖSE („DOKUMENTŲ ĮTEIKIMAS“) IR PANAIKINANČIO TARYBOS REGLAMENTĄ (EB) NR. 1348/2000 IR 1965 M. LAPKRIČIO 15 D. HAGOS KONVENCIJOS DĖL TEISMINIŲ IR NETEISMINIŲ DOKUMENTŲ CIVILINĖSE ARBA KOMERCINĖSE BYLOSE ĮTEIKIMO UŽSIENYJE ĮGYVENDINIMAS
 
-3 straipsnis. Praleisto apeliacinio skundo padavimo termino atnaujinimas
-2007 m. lapkričio 13 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1393/2007 dėl teisminių ir neteisminių dokumentų civilinėse arba komercinėse bylose įteikimo valstybėse narėse („dokumentų įteikimas“) ir panaikinančio Tarybos reglamentą (EB) Nr. 1348/2000 19 straipsnio 4 dalyje ir 1965 m. lapkričio 15 d. Hagos konvencijos dėl teisminių ir neteisminių dokumentų civilinėse arba komercinėse bylose įteikimo užsienyje 16 straipsnio 1 dalyje nustatytais atvejais atsakovas turi teisę paduoti prašymą atnaujinti praleistą apeliacinio skundo padavimo terminą. Prašymas atnaujinti praleistą apeliacinio skundo padavimo terminą negali būti paduotas, jeigu praėjo daugiau kaip vieni metai nuo teismo sprendimo priėmimo dienos.
+3 straipsnis. Iš užsienio gautų dokumentų įteikimo tvarka
+
+1. Iš užsienio gauti dokumentai įteikiami Lietuvos Respublikos civilinio proceso kodekso ir Lietuvos Respublikos teisingumo ministro nustatyta tvarka tiek, kiek 2007 m. lapkričio 13 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1393/2007 dėl teisminių ir neteisminių dokumentų civilinėse arba komercinėse bylose įteikimo valstybėse narėse („dokumentų įteikimas“) ir panaikinantis Tarybos reglamentą (EB) Nr. 1348/2000 (toliau šiame skirsnyje – Reglamentas (EB) Nr. 1393/2007), 1965 m. lapkričio 15 d. Hagos konvencija dėl teisminių ir neteisminių dokumentų civilinėse arba komercinėse bylose įteikimo užsienyje (toliau šiame skirsnyje – 1965 m. Hagos konvencija) ir šis įstatymas nenustato kitaip.
+
+2. Apmokestinimo už dokumentų įteikimą Lietuvos Respublikoje tvarką nustato Lietuvos Respublikos teisingumo ministras Lietuvos Respublikos antstolių įstatymo nustatyta tvarka.
+
+31 straipsnis. 1965 m. Hagos konvencijos įgyvendinimas
+
+1965 m. Hagos konvencija Lietuvos Respublikoje įgyvendinama vadovaujantis Lietuvos Respublikos Konvencijos dėl teisminių ir neteisminių dokumentų civilinėse ar komercinėse bylose įteikimo užsienyje ratifikavimo įstatymu.
+
+32 straipsnis. Centrinė įstaiga
+
+1. Centrinė įstaiga Reglamento (EB) Nr. 1393/2007 3 straipsnyje nustatytoms funkcijoms atlikti yra Lietuvos Respublikos teisingumo ministerija.
+
+2. Centrinė įstaiga 1965 m. Hagos konvencijoje nustatytoms funkcijoms atlikti, paskirta pagal 1965 m. Hagos konvencijos 2 straipsnį, yra Lietuvos Respublikos teisingumo ministerija.
+
+33 straipsnis. Dokumentus perduodančios ir priimančios įstaigos
+
+1. Perduoti dokumentus užsienio valstybei pagal Reglamentą (EB) Nr. 1393/2007 ir 1965 m. Hagos konvenciją yra kompetentingi visi Lietuvos Respublikos bendrosios kompetencijos teismai, kurie nagrinėja civilines ir komercines bylas.
+
+2. Pagal Reglamento (EB) Nr. 1393/2007 2 straipsnio 2 dalį paskirta įstaiga, kompetentinga priimti kitų valstybių narių prašymus dėl dokumentų įteikimo, yra Lietuvos antstolių rūmai.
+
+3. Pagal 1965 m. Hagos konvencijos 2 straipsnį paskirta centrinė įstaiga priima kitų susitariančiųjų valstybių prašymus dėl dokumentų įteikimo ir perduoda Lietuvos antstolių rūmams.
+
+4. Lietuvos antstolių rūmai šio straipsnio 2 ir 3 dalyse nustatytais atvejais organizuoja ir koordinuoja dokumentų įteikimą ir jų perdavimą antstoliams vykdyti.
+
+34 straipsnis. Praleisto apeliacinio skundo padavimo termino atnaujinimas
+
+Reglamento (EB) Nr. 1393/2007 19 straipsnio 4 dalyje ir 1965 m. Hagos konvencijos 16 straipsnio 1 dalyje nustatytais atvejais atsakovas turi teisę paduoti prašymą atnaujinti praleistą apeliacinio skundo padavimo terminą. Prašymas atnaujinti praleistą apeliacinio skundo padavimo terminą nenagrinėjamas, jeigu praėjo daugiau kaip vieni metai nuo teismo sprendimo priėmimo dienos.
+
+Skirsnio pakeitimai:
+[Nr. XII-2197](../../pakeitimai/2015/XII-2197.md), 2015-12-17, paskelbta TAR 2015-12-29, i. k. 2015-20895
 
 KETVIRTASIS SKIRSNIS
  EUROPOS SĄJUNGOS VALSTYBIŲ NARIŲ TEISMŲ SPRENDIMŲ PRIPAŽINIMO IR VYKDYMO TVARKA
@@ -513,3 +542,8 @@ Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1413](../../pakeitimai/2014/XII-890.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20545
 Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymo Nr. X-1809 šeštojo skirsnio pavadinimo pakeitimo ir Įstatymo papildymo 12-1 ir 12-2 straipsniais įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2197](../../pakeitimai/2015/XII-2197.md), 2015-12-17, paskelbta TAR 2015-12-29, i. k. 2015-20895
+Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymo Nr. X-1809 trečiojo skirsnio pakeitimo įstatymas
