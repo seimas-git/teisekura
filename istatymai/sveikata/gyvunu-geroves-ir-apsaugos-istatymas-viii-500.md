@@ -310,7 +310,6 @@ Kiekvienas gyvūnas privalo būti laikomas ir prižiūrimas gyvūno rūšį, am�
 1. Atskirų rūšių gyvūnai privalo būti registruojami ir ženklinami pagal gyvūnų registravimą ir ženklinimą reglamentuojančių teisės aktų reikalavimus.
 
 2. Katės, šunys ir šeškai privalo būti ženklinami mikroschemomis ir registruojami Gyvūnų augintinių registre.
-TAR pastaba. 7 straipsnio 2 dalis įsigalioja 2016-01-01.
 
 3. Kiti gyvūnai augintiniai gali būti ženklinami mikroschemomis ir registruojami Gyvūnų augintinių registre.
 
@@ -368,7 +367,6 @@ GYVŪNŲ VEISIMAS, PREKYBA, VEŽIMAS
 3. Gyvūnų augintinių savininkai, išskyrus asmenis, užsiimančius versliniu gyvūnų augintinių veisimu, privalo užtikrinti, kad jų laikomi gyvūnai augintiniai nesidaugintų, išskyrus atvejus, kai jie užtikrina gyvūnų augintinių jauniklių perdavimą naujiems savininkams (neįskaitant jų perdavimo gyvūnų globėjui) arba rūpinasi jais patys.
 
 4. Perduodant kates, šunis ar šeškus, taip pat šių gyvūnų jauniklius kitam savininkui, šie gyvūnai turi būti paženklinti mikroschema ir užregistruoti Gyvūnų augintinių registro duomenų bazėje.
-TAR pastaba. 10 straipsnio 4 dalis įsigalioja 2016-01-01.
 
 5. Draudžiama veisti genetiškai nevisaverčius gyvūnus augintinius su akivaizdžiai matomomis genetinėmis ligomis, apsigimimais ar patologijomis.
 
@@ -515,7 +513,7 @@ ASMENŲ TEISĖS, PAREIGOS, ATSAKOMYBĖ IR ŠIO ĮSTATYMO VYKDYMO KONTROLĖ
 
 6. Kai gyvūno augintinio savininkas nebegali daugiau suteikti gyvūnui augintiniui reikiamos priežiūros, jis privalo perduoti gyvūną augintinį naujam savininkui (įskaitant perdavimą gyvūnų globėjui), kuris privalės prižiūrėti gyvūną augintinį pagal šio įstatymo ir kitų teisės aktų reikalavimus. Gyvūno augintinio savininkas, nebegalintis suteikti gyvūnui augintiniui reikiamos priežiūros ir išnaudojęs visas galimybes perduoti gyvūną augintinį kitam savininkui ir išsaugoti jo gyvybę, gali kreiptis į veterinarijos gydytoją dėl nugaišinimo.
 
-7. Pilnamečiams neveiksniems asmenims draudžiama laikyti gyvūnus. Asmenys, kurių veiksnumas yra apribotas, gali įsigyti, laikyti gyvūnus tik turėdami rūpintojo sutikimą.
+7. Draudžiama laikyti gyvūnus asmenims, įstatymų nustatyta tvarka pripažintiems neveiksniais šioje srityje. Asmenys, kurių veiksnumas šioje srityje apribotas, gali įsigyti, laikyti gyvūnus tik turėdami rūpintojo sutikimą.
 Papildyta straipsnio dalimi:
 [Nr. XII-1828](../../pakeitimai/2015/XII-1828.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10578
 
