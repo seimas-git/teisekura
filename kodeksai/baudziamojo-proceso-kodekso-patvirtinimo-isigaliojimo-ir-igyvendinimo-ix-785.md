@@ -2320,9 +2320,10 @@ Straipsnio pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
-TAR pastaba. Vadovaudamasis Lietuvos Respublikos Konstitucijos 106 straipsnio 4 dalimi, Lietuvos Respublikos Konstitucinio Teismo įstatymo 26 straipsnio 2 dalimi, pranešama, kad nuo šio pranešimo oficialaus paskelbimo Teisės aktų registre dienos (2015-09-25) iki bus paskelbtas Konstitucinio Teismo nutarimas šioje byloje sustabdomas Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. kovo 14 d. redakcija (Žin., 2002, Nr. 37-1341) su 2010 m. rugsėjo 21 d. pakeitimu (Žin., 2010, Nr. 113-5742)) tiek, kiek jame, pasak pareiškėjo, nenustatytas draudimas ar nenumatyti kokie nors papildomi kriterijai, neleidžiantys neribotam laikui nuo pareigų nušalinti tiesiogiai išrinktą valstybės politiką, galiojimas.
+TAR pastaba. Vadovaudamasis Lietuvos Respublikos Konstitucinio Teismo įstatymo 26 straipsnio 3 dalimi, pranešama, kad nuo Konstitucinio Teismo 2016 m. vasario 17 d. nutarimo Nr. KT7-N4/2016 „Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. kovo 14 d. redakcija su 2010 m. rugsėjo 21 d. pakeitimu) atitikties Lietuvos Respublikos Konstitucijai“ oficialaus paskelbimo dienos visa apimtimi atstatomas Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. kovo 14 d. redakcija (Žin., 2002, Nr. 37-1341) su 2010 m. rugsėjo 21 d. pakeitimu (Žin., 2010, Nr. 113-5742)) galiojimas.
 Straipsnio pakeitimai:
 Nr. 2B-43P, 2015-09-25, paskelbta TAR 2015-09-25, i. k. 2015-14241
+Nr. 2B-8P, 2016-02-17, paskelbta TAR 2016-02-17, i. k. 2016-02987
 
 158 straipsnis. Savo tapatybės neatskleidžiančių ikiteisminio tyrimo pareigūnų veiksmai
 
@@ -6952,3 +6953,13 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 131 ir 133 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2046](../pakeitimai/2015/XII-1848--2016-01-01.md), 2015-11-19, paskelbta TAR 2015-11-25, i. k. 2015-18709
 Lietuvos Respublikos baudžiamojo proceso kodekso papildymo 8-1 straipsniu ir 95, 96, 179, 183, 191, 220 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2194](../pakeitimai/2015/XII-2194.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-20993
+Lietuvos Respublikos baudžiamojo proceso kodekso 8, 9, 28, 43, 44, 128, 185, 186, 188, 214, 239, 272, 275, 276, 280, 283, 308 straipsnių ir priedo pakeitimo ir Kodekso papildymo 27-1, 36-2, 56-1, 186-1 straipsniais įstatymas
+
+17.
+Lietuvos Respublikos Konstitucinis Teismas, Pranešimas
+Nr. 2B-8P, 2016-02-17, paskelbta TAR 2016-02-17, i. k. 2016-02987
+Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. kovo 14 d. redakcija su 2010 m. rugsėjo 21 d. pakeitimu) galiojimo atstatymo
