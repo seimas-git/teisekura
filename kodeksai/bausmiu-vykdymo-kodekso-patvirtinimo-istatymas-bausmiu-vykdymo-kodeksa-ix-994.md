@@ -2271,7 +2271,9 @@ Straipsnio dalies naikinimas:
 
 7. Paleidžiami nepilnamečiai pasiunčiami pas tėvus arba globėjus (rūpintojus) ar artimuosius giminaičius. Nepilnamečius privalo lydėti bausmės vykdymo institucijos darbuotojas, tėvai, globėjai (rūpintojai) arba artimieji giminaičiai.
 
-8. Jeigu bausmės vykdymo institucija yra gavusi pažymą, kad nukentėjusysis pageidauja, jog jam būtų pranešta apie būsimą nuteistojo paleidimą į laisvę, bausmės vykdymo institucijos vadovas arba jo pavaduotojas privalo pranešti nukentėjusiajam apie nuteistojo paleidimą. Nukentėjusiajam apie nuteistojo paleidimą į laisvę pranešama ne vėliau kaip likus trims dienoms iki nuteistojo paleidimo dienos. Tais atvejais, kai nuteistasis iš laisvės atėmimo vietos turi būti paleidžiamas tuoj po to, kai gaunamas nuosprendis, nutartis ar nutarimas dėl nuteistojo paleidimo, nukentėjusiajam pranešama iš karto po nuteistojo paleidimo. Nukentėjusiajam apie nuteistojo paleidimą nepranešama, jeigu nuteistasis paskirtą arešto bausmę atlieka poilsio dienomis.
+8. Jeigu bausmės vykdymo institucija yra gavusi pažymą, kad nukentėjusysis pageidauja, jog jam būtų pranešta apie būsimą nuteistojo paleidimą į laisvę ar nuteistojo pabėgimą iš laisvės atėmimo vietos, bausmės vykdymo institucijos vadovas arba jo pavaduotojas apie nuteistojo paleidimą į laisvę ar nuteistojo pabėgimą iš laisvės atėmimo vietos privalo pranešti nukentėjusiajam. Nukentėjusiajam taip pat pranešama apie teisės aktuose nustatytas apsaugos priemones, kurios gali būti jam taikomos, ir šių priemonių skyrimo tvarką. Nukentėjusiajam apie nuteistojo paleidimą į laisvę pranešama ne vėliau kaip likus trims dienoms iki nuteistojo paleidimo dienos. Tais atvejais, kai nuteistasis iš laisvės atėmimo vietos turi būti paleidžiamas tuoj po to, kai gaunamas nuosprendis, nutartis ar nutarimas dėl nuteistojo paleidimo į laisvę, taip pat kai nuteistasis pabėga iš laisvės atėmimo vietos, nukentėjusiajam pranešama iš karto po nuteistojo paleidimo į laisvę ar nuteistojo pabėgimo iš laisvės atėmimo vietos. Nukentėjusiajam apie nuteistojo paleidimą į laisvę nepranešama, jeigu nuteistasis paskirtą arešto bausmę atlieka poilsio dienomis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2195](../pakeitimai/2015/XII-2195.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-20997
 
 Straipsnio pakeitimai:
 [Nr. X-636](../pakeitimai/2006/X-636--bausmiu-vykdymo-kodekso-patvirtinimo-istatymas-bausmiu-vykdymo-kodeksa-ix-994.md), 2006-06-01, Žin., 2006, Nr. 68-2494 (2006-06-17)
@@ -2390,9 +2392,14 @@ bausmių vykdymo kodekso
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2001 m. kovo 15 d. Tarybos pagrindų sprendimas 2001/220/TVR dėl nukentėjusiųjų padėties baudžiamosiose bylose.
+1.  2001 m. kovo 15 d. Tarybos pamatinis sprendimas 2001/220/TVR dėl nukentėjusiųjų padėties baudžiamosiose bylose (OL 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p. 72).
+
+2. 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2012/29/ES, kuria nustatomi būtiniausi nusikaltimų aukų teisių, paramos joms ir jų apsaugos standartai ir kuria pakeičiamas Tarybos pamatinis sprendimas 2001/220/TVR (OL 2012 L 315, p. 57).
+
 Kodekso papildymas priedu:
 [Nr. X-636](../pakeitimai/2006/X-636--bausmiu-vykdymo-kodekso-patvirtinimo-istatymas-bausmiu-vykdymo-kodeksa-ix-994.md), 2006-06-01, Žin., 2006, Nr. 68-2494 (2006-06-17)
+Priedo pakeitimai:
+[Nr. XII-2195](../pakeitimai/2015/XII-2195.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-20997
 
 Pakeitimai:
 
@@ -2481,3 +2488,8 @@ Dėl Lietuvos Respublikos bausmių vykdymo kodekso 99 straipsnio 2 dalies atitik
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1818](../pakeitimai/2015/XII-1818.md), 2015-06-23, paskelbta TAR 2015-07-07, i. k. 2015-11069
 Lietuvos Respublikos bausmių vykdymo kodekso pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2195](../pakeitimai/2015/XII-2195.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-20997
+Lietuvos Respublikos bausmių vykdymo kodekso 180 straipsnio ir 3 priedo pakeitimo įstatymas
