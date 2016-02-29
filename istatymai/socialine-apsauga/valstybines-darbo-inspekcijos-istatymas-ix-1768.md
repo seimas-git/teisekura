@@ -154,7 +154,9 @@ Straipsnio pakeitimas:
 
 2. Vyriausiasis valstybinis darbo inspektorius:
 
-1) organizuoja Valstybinės darbo inspekcijos darbą, atsako už jos veiklą, organizuoja iš valstybės biudžeto gautų asignavimų naudojimą, nustato vidinio audito vykdymo tvarką;
+1) organizuoja Valstybinės darbo inspekcijos darbą, atsako už jos veiklą, organizuoja iš valstybės biudžeto gautų asignavimų naudojimą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1994](../../pakeitimai/2015/XII-1994.md), 2015-11-05, paskelbta TAR 2015-11-17, i. k. 2015-18262
 
 2) atstovauja Valstybinei darbo inspekcijai;
 
@@ -429,3 +431,8 @@ Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 12-1 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1805](../../pakeitimai/2015/XII-1805.md), 2015-06-18, paskelbta TAR 2015-06-29, i. k. 2015-10365
 Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 6, 9, 11 ir 12 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1994](../../pakeitimai/2015/XII-1994.md), 2015-11-05, paskelbta TAR 2015-11-17, i. k. 2015-18262
+Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 8 straipsnio pakeitimo įstatymas
