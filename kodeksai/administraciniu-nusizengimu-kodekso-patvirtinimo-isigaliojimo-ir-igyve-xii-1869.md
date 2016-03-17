@@ -717,13 +717,16 @@ užtraukia baudą asmens sveikatos priežiūros įstaigų, sudariusių sutartis 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo šešių šimtų iki aštuonių šimtų penkiasdešimt eurų.
 
-59 straipsnis. Medicinos prietaisų saugą, kokybę, veikimą, naudojimą, tiekimą rinkai, platinimą, atitikties įvertinimą, klinikinių tyrimų atlikimą reglamentuojančių norminių ar kitų teisės aktų nevykdymas ar pažeidimas
+59 straipsnis. Medicinos priemonių (prietaisų) saugą, kokybę, veikimą, naudojimą, teikimą rinkai, platinimą, atitikties įvertinimą, klinikinių tyrimų ir medicinos priemonių (prietaisų) techninės būklės tikrinimo atlikimą reglamentuojančių norminių ar kitų teisės aktų nevykdymas ar pažeidimas
 
-1. Medicinos prietaisų saugą, kokybę, veikimą, naudojimą, tiekimą rinkai, platinimą, atitikties įvertinimą, klinikinių tyrimų atlikimą reglamentuojančių norminių ar kitų teisės aktų nevykdymas ar pažeidimas
+1. Medicinos priemonių (prietaisų) saugą, kokybę, veikimą, naudojimą, teikimą rinkai, platinimą, atitikties įvertinimą, klinikinių tyrimų ir medicinos priemonių (prietaisų) techninės būklės tikrinimo atlikimą reglamentuojančių norminių ar kitų teisės aktų nevykdymas ar pažeidimas
 užtraukia baudą asmenims nuo trisdešimt iki dviejų šimtų devyniasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų iki aštuonių šimtų penkiasdešimt eurų.
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą asmenims nuo dviejų šimtų aštuoniasdešimt iki šešių šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo aštuonių šimtų dvidešimt iki vieno tūkstančio penkių šimtų eurų.
+
+Straipsnio pakeitimai:
+[Nr. XII-2254](../pakeitimai/2016/XII-2254.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06343
 
 60 straipsnis. Žmogaus audinių, ląstelių, organų donorystę, paėmimą, ištyrimą, apdorojimą, konservavimą, laikymą, parinkimą, paskirstymą, transplantaciją, šalinimą ir žmogaus audinių, ląstelių ir (ar) kitų pradinių medžiagų, skirtų pažangiosios terapijos vaistiniams preparatams gaminti, paėmimą, ištyrimą, apdorojimą, konservavimą, laikymą, paskirstymą ir (ar) kitus gamybos procesus reglamentuojančių teisės aktų pažeidimas
 
