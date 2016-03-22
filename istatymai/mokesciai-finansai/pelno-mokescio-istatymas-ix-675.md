@@ -939,6 +939,10 @@ DIVIDENDŲ IR KITO PASKIRSTYTOJO PELNO  APMOKESTINIMO TVARKA
 
 5. Mažinant vieneto įstatinį kapitalą, vieneto dalyviams išmokamos lėšos ar jų dalis, tenkančios įstatinio kapitalo, sudaryto ne iš vieneto dalyvių įnašų, sumažinimo daliai, laikomos dividendais ir apmokestinamos šio Įstatymo 33 ir 34 straipsniuose nustatyta tvarka. Mažinant vieneto įstatinį kapitalą, laikoma, kad pirma vieneto dalyviams išmokama ta įstatinio kapitalo dalis, kuri buvo sudaryta ne iš vieneto dalyvių įnašų, o didinant įstatinį kapitalą iš vieneto lėšų. Dėl įstatinio kapitalo dalies, sudarytos ne iš vieneto dalyvių įnašų, sumažinimo anuliuotų akcijų įsigijimo kainos ir šioje dalyje nurodytų išmokamų lėšų sumos teigiamą skirtumą vieneto dalyvis gali priskirti nuostoliams dėl vertybinių popierių perleidimo.
 
+6. Šio skyriaus 34 straipsnio 2 dalies, 35 straipsnio 2 ir 3 dalių nuostatos dėl dividendų neapmokestinimo netaikomos dariniui ar keliems dariniams, jeigu jų nustatymo pagrindinis tikslas arba vienas iš pagrindinių tikslų buvo gauti mokestinės naudos, kuri prieštarauja 2011 m. lapkričio 30 d. Tarybos direktyvos 2011/96/ES dėl bendrosios mokesčių sistemos, taikomos įvairių valstybių narių patronuojančioms ir dukterinėms bendrovėms, dalykui ar tikslui, ir todėl jie yra apsimestiniai atsižvelgus į visus susijusius faktus ir aplinkybes. Darinys gali apimti daugiau negu vieną etapą ar dalį. Darinys arba keli dariniai laikomi apsimestiniais tiek, kiek jie nebuvo nustatyti dėl svarių komercinių priežasčių, atspindinčių ekonominę realybę.
+Papildyta straipsnio dalimi:
+[Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
+
 Straipsnio pakeitimai:
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
 [Nr. XI-1156](../../pakeitimai/2010/XI-1156.md), 2010-11-23, Žin., 2010, Nr. 145-7413 (2010-12-11)
@@ -984,6 +988,10 @@ Straipsnio pakeitimai:
 3. Lietuvos vieneto ar nuolatinės buveinės gaunami dividendai iš užsienio vienetų, nenurodytų šio straipsnio 2 dalyje, kuriuose dividendus gaunantis Lietuvos vienetas ar užsienio vienetas, kurio nuolatinė buveinė (kai jai priskirtos akcijos, kapitalo dalis ar kitos teisės, už kurių turėjimą mokami šie dividendai) gauna šiuos dividendus, ne trumpiau kaip 12 mėnesių be pertraukų, įskaitant dividendų paskirstymo momentą, valdo ne mažiau kaip 10 procentų balsus suteikiančių akcijų (dalių, pajų), neapmokestinami, jei dividendai gaunami iš užsienio vieneto, kurio pelnas yra apmokestinamas pelno mokesčiu arba jam tapačiu mokesčiu ir kuris nėra įregistruotas ar kitaip organizuotas tikslinėse teritorijose.
 
 4. Lietuvos vienetas neįtraukia į pajamas iš užsienio vieneto gautų dividendų.
+
+5. Šio straipsnio 2 ir 3 dalių nuostatos dėl iš užsienio vienetų gaunamų dividendų neapmokestinimo netaikomos dividendams, kuriais užsienio vienetai sumažina pelną, apmokestinamą pelno mokesčiu ar jam tapačiu mokesčiu.
+Papildyta straipsnio dalimi:
+[Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
 
 Straipsnio pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
@@ -1888,6 +1896,14 @@ pelno mokesčio įstatymo
 
 11. 2013 m. gegužės 13 d. Tarybos direktyva 2013/13/ES, kuria dėl Kroatijos Respublikos stojimo adaptuojamos tam tikros mokesčių srities direktyvos (OL 2013 L 141, p. 30).
 
+12. 2014 m. liepos 8 d. Tarybos direktyva 2014/86/ES, kuria iš dalies keičiama Direktyva 2011/96/ES dėl bendrosios mokesčių sistemos, taikomos įvairių valstybių narių patronuojančioms ir dukterinėms bendrovėms (OL 2014 L 219, p. 40).
+Papildyta straipsnio dalimi:
+[Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
+
+13. 2015 m. sausio 27 d. Tarybos direktyva (ES) 2015/121, kuria iš dalies keičiama Direktyva 2011/96/ES dėl bendrosios mokesčių sistemos, taikomos įvairių valstybių narių patronuojančioms ir dukterinėms bendrovėms (OL 2015 L 21, p. 1).
+Papildyta straipsnio dalimi:
+[Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
+
 Įstatymas papildytas priedėliu:
 [Nr. IX-2102](../../pakeitimai/2004/IX-2102.md), 2004-04-08, Žin., 2004, Nr. 60-2117 (2004-04-24)
 Priedėlio pakeitimai:
@@ -2257,3 +2273,8 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 13 ir 26 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1654](../../pakeitimai/2015/XII-1654.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06528
 Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 51 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 32, 33, 34, 35, 36, 40-1, 47, 51, 53 straipsnių ir 3 priedėlio pakeitimo įstatymas
