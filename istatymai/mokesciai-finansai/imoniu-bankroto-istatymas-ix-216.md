@@ -177,7 +177,9 @@ Straipsnio pakeitimai:
 
 4. Įmonės vadovas ar kiti asmenys pagal kompetenciją privalo atlyginti žalą, kurią įmonė ir (ar) kreditoriai patyrė dėl to, kad įmonės vadovas ar kiti asmenys pagal kompetenciją, esant šio straipsnio 1 dalyje nurodytoms aplinkybėms, nepateikė teismui pareiškimo dėl bankroto bylos iškėlimo ar pavėlavo jį pateikti. Įmonės vadovas ar kiti asmenys pagal kompetenciją kreditoriams atsako solidariai.
 
-5. Įmonės vadovas ar kiti asmenys pagal kompetenciją, esant šio straipsnio 1 dalyje nurodytoms aplinkybėms, nepateikę teismui pareiškimo dėl bankroto bylos iškėlimo ar pavėlavę jį pateikti, taip pat atsako Administracinių teisės pažeidimų kodekso nustatyta tvarka.
+5. Įmonės vadovas ar kiti asmenys pagal kompetenciją, esant šio straipsnio 1 dalyje nurodytoms aplinkybėms, nepateikę teismui pareiškimo dėl bankroto bylos iškėlimo ar pavėlavę jį pateikti, taip pat atsako Administracinių nusižengimų kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2279](../../pakeitimai/2016/XII-2279.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06430
 
 Straipsnio pakeitimai:
 [Nr. IX-1200](../../pakeitimai/2002/IX-1200.md), 2002-11-19, Žin., 2002, Nr. 116-5193 (2002-12-06)
