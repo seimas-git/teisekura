@@ -224,7 +224,9 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 3) darbuotojų saugos ir sveikatos teisės aktų nustatyta tvarka pranešti apie nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo, ūmią profesinę ligą Darbuotojų saugos ir sveikatos įstatymo nustatytoms institucijoms bei Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui, kurio aptarnaujamoje teritorijoje yra draudėjas;
 
-4) Vyriausybės nustatyta tvarka organizuoti nelaimingų atsitikimų darbe, pakeliui į darbą ar iš darbo tyrimą bei dalyvauti tiriant profesines ligas;
+4) įstatymų ar Vyriausybės nustatyta tvarka organizuoti nelaimingų atsitikimų darbe, pakeliui į darbą ar iš darbo tyrimą ir dalyvauti tiriant profesines ligas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2281](../../pakeitimai/2016/XII-2281.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06432
 
 5) laiku ir teisingai apskaičiuoti bei mokėti nelaimingų atsitikimų darbe socialinio draudimo įmokas. Šiame punkte nurodytos prievolės draudėjams netaikomos už šio įstatymo 4 straipsnio 1 dalies 3 punkte išvardytus asmenis, kurie draudžiami valstybės biudžeto lėšomis.
 
@@ -694,3 +696,8 @@ Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1991](../../pakeitimai/2015/XII-1991.md), 2015-11-05, paskelbta TAR 2015-11-17, i. k. 2015-18258
 Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 2, 3, 4, 5, 6, 7, 8 ir 30 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2281](../../pakeitimai/2016/XII-2281.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06432
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 2, 3, 4, 5, 6, 7, 8 ir 30 straipsnių pakeitimo įstatymo Nr. XII-1991 9 straipsnio pakeitimo įstatymas
