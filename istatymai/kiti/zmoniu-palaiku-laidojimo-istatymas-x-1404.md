@@ -34,7 +34,9 @@ Straipsnio pakeitimai:
 
 5. Kapinių prižiūrėtojas – fizinis asmuo, kuris teisės aktų nustatyta tvarka verčiasi individualia veikla, Lietuvos Respublikoje įsteigtas juridinis asmuo, kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje įsteigtas juridinis asmuo ar kita organizacija arba jų filialas, savivaldybės arba juridinio asmens teises turinčios religinės bendruomenės ar bendrijos paskirti prižiūrėti kapines.
 
-6. Kapo ramybės laikotarpis – laikas, per kurį iki kaulų suyra nekremuoti žmogaus palaikai. Konkrečią kapo ramybės laikotarpio trukmę kapinėse, atsižvelgdamas į grunto sudėtį ir į tai, ar kape palaidotas asmuo sirgo pavojinga ar ypač pavojinga užkrečiamąja liga, nustato kapinių prižiūrėtojas, remdamasis hidrogeologinio tyrimo rezultatais ir visuomenės sveikatos centro apskrityje išvada. Kapo ramybės laikotarpis negali būti trumpesnis kaip 25 metai.
+6. Kapo ramybės laikotarpis – laikas, per kurį iki kaulų suyra nekremuoti žmogaus palaikai. Konkrečią kapo ramybės laikotarpio trukmę kapinėse, atsižvelgdamas į grunto sudėtį ir į tai, ar kape palaidotas asmuo sirgo pavojinga ar ypač pavojinga užkrečiamąja liga, nustato kapinių prižiūrėtojas, remdamasis hidrogeologinio tyrimo rezultatais ir Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos (toliau – Nacionalinis visuomenės sveikatos centras) išvada. Kapo ramybės laikotarpis negali būti trumpesnis kaip 25 metai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 7. Karstas – iš tvirtų medžiagų pagaminta dėžė žmogaus palaikams laidoti kape, rūsyje ar kolumbariumo nišoje.
 
@@ -228,7 +230,9 @@ Straipsnio pakeitimai:
 
 2. Asmuo, norintis gauti kremavimo veiklos licenciją (toliau šiame straipsnyje – pareiškėjas), turi Aplinkos ministerijai ar jos įgaliotai institucijai pateikti prašymą Kremavimo veiklos licencijavimo taisyklių nustatyta tvarka. Prie prašymo pridedami Kremavimo veiklos licencijavimo taisyklėse nurodyti dokumentai, įrodantys, kad pareiškėjas atitinka šio straipsnio 1 dalyje nurodytus reikalavimus.
 
-3. Aplinkos ministerija ar jos įgaliota institucija, gavusi šio straipsnio 2 dalyje nurodytus dokumentus, per 5 darbo dienas raštu kreipiasi į visuomenės sveikatos centrus apskrityse, kad šie pateiktų duomenis apie Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo ir kitų teisės aktų nustatyta tvarka pareiškėjui išduotą leidimą-higienos pasą (leidimus-higienos pasus) kremavimo veiklai. Visuomenės sveikatos centras apskrityje duomenis apie pareiškėjui išduotą leidimą-higienos pasą (leidimus-higienos pasus) kremavimo veiklai privalo pateikti per 10 darbo dienų nuo licencijas išduodančios institucijos rašto gavimo dienos.
+3. Aplinkos ministerija ar jos įgaliota institucija, gavusi šio straipsnio 2 dalyje nurodytus dokumentus, per 5 darbo dienas raštu kreipiasi į Nacionalinį visuomenės sveikatos centrą, kad jis pateiktų duomenis apie Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo ir kitų teisės aktų nustatyta tvarka pareiškėjui išduotą leidimą-higienos pasą (leidimus-higienos pasus) kremavimo veiklai. Nacionalinis visuomenės sveikatos centras duomenis apie pareiškėjui išduotą leidimą-higienos pasą (leidimus-higienos pasus) kremavimo veiklai privalo pateikti per 10 darbo dienų nuo licencijas išduodančios institucijos rašto gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 4. Aplinkos ministerija ar jos įgaliota institucija, priėmusi sprendimą išduoti kremavimo veiklos licenciją arba motyvuotą sprendimą atsisakyti ją išduoti, apie priimtą sprendimą raštu informuoja pareiškėją. Laikotarpis, per kurį pareiškėjas šalina Aplinkos ministerijos ar jos įgaliotos institucijos nurodytus trūkumus, neįskaitomas į kremavimo veiklos licencijos išdavimo terminą ir tokiu atveju sprendimo išduoti licenciją ar atsisakyti išduoti licenciją priėmimo terminas skaičiuojamas nuo visų tinkamai įformintų dokumentų gavimo dienos.
 
@@ -254,7 +258,9 @@ Straipsnio pakeitimai:
 
 3) jeigu gautas šio įstatymo 30 straipsnyje nurodytų kremavimo įmonių veiklą kontroliuojančių valstybinės priežiūros institucijų motyvuotas rašytinis pasiūlymas sustabdyti kremavimo veiklos licencijos galiojimą dėl nustatytų kremavimo veiklos reikalavimų pažeidimų ir dokumentai su išvada (išvadomis), patvirtinančia (patvirtinančiomis) priežastis, dėl kurių gali būti sustabdytas licencijos galiojimas;
 
-4) jeigu sustabdomas šio straipsnio 1 dalyje nurodyto leidimo-higienos paso galiojimas. Visuomenės sveikatos centras apskrityje, sustabdęs leidimo-higienos paso galiojimą, turi per 3 darbo dienas apie tai raštu informuoti licencijas išduodančią instituciją ir nurodyti jo sustabdymo galiojimo terminą.
+4) jeigu sustabdomas šio straipsnio 1 dalyje nurodyto leidimo-higienos paso galiojimas. Nacionalinis visuomenės sveikatos centras, sustabdęs leidimo-higienos paso galiojimą, turi per 3 darbo dienas apie tai raštu informuoti licencijas išduodančią instituciją ir nurodyti jo sustabdymo galiojimo terminą.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 10. Sprendimą dėl licencijos galiojimo sustabdymo Aplinkos ministerija ar jos įgaliota institucija priima per 5 darbo dienas nuo informacijos apie šio straipsnio 9 dalyje nurodytų aplinkybių atsiradimą gavimo dienos ir nustato ne ilgesnį kaip 3 mėnesių terminą, per kurį kremavimo įmonė turi pašalinti pažeidimus, dėl kurių licencijos galiojimas buvo sustabdytas, išskyrus atvejus, kai sprendimas sustabdyti licencijos galiojimą priimamas šio straipsnio 9 dalies 1 ir 3 punktuose nurodytais atvejais. Šio straipsnio 9 dalies 3 punkte nurodytu atveju pažeidimų pašalinimo terminas nustatomas pagal gautoje informacijoje nurodytą terminą.
 
@@ -268,7 +274,9 @@ Straipsnio pakeitimai:
 
 4) jeigu kremavimo įmonė likviduojama ar reorganizuojama;
 
-5) jeigu panaikinamas šio straipsnio 1 dalyje nurodyto leidimo-higienos paso galiojimas. Visuomenės sveikatos centras apskrityje apie tai raštu informuoja licencijas išduodančią instituciją per 3 darbo dienas nuo leidimo-higienos paso galiojimo panaikinimo dienos.
+5) jeigu panaikinamas šio straipsnio 1 dalyje nurodyto leidimo-higienos paso galiojimas. Nacionalinis visuomenės sveikatos centras apie tai raštu informuoja licencijas išduodančią instituciją per 3 darbo dienas nuo leidimo-higienos paso galiojimo panaikinimo dienos.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 12. Aplinkos ministerija ar jos įgaliota institucija apie priimtą sprendimą įspėti kremavimo įmonę apie galimą kremavimo veiklos licencijos galiojimo sustabdymą arba sustabdyti licencijos galiojimą, arba panaikinti licencijos galiojimą raštu informuoja kremavimo įmonę, nurodydama sprendimo priėmimo priežastį (priežastis).
 
@@ -345,6 +353,8 @@ Straipsnio pakeitimai:
 [Nr. XI-1762](../../pakeitimai/2011/XI-1762.md), 2011-12-01, Žin., 2011, Nr. 153-7199 (2011-12-15)
 Straipsnio pakeitimai:
 [Nr. XII-1671](../../pakeitimai/2015/XII-1671.md), 2015-05-07, paskelbta TAR 2015-05-15, i. k. 2015-07405
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
+[Nr. XII-1802](../../pakeitimai/2015/XII-1711--2016-04-01.md), 2015-06-18, paskelbta TAR 2015-06-29, i. k. 2015-10361
 
 17 straipsnis. Žmogaus palaikų naudojimas mokymo tikslais
 
@@ -479,7 +489,9 @@ Straipsnio pakeitimai:
 
 4. Neprižiūrimose kapavietėse žmogaus palaikus galima laidoti praėjus ne mažiau kaip 25 metams po kapo ramybės laikotarpio pabaigos ir tik gavus leidimą. Šio leidimo išdavimo tvarką nustato Vyriausybė.
 
-5. Palaidotus žmogaus palaikus galima ekshumuoti nesibaigus kapo ramybės laikotarpiui, kai yra palaidoto žmogaus artimųjų giminaičių prašymas ir Sveikatos apsaugos ministerijos nustatyta tvarka gautas visuomenės sveikatos centro apskrityje leidimas arba prokuroro nurodymu. Ekshumavimo išlaidas apmoka pareiškėjas. Visuomenės sveikatos centro apskrityje leidimas nėra būtinas perkeliant rūsyje palaidotus žmogaus palaikus, nebent būtų atidaromas karstas.
+5. Palaidotus žmogaus palaikus galima ekshumuoti nesibaigus kapo ramybės laikotarpiui, kai yra palaidoto žmogaus artimųjų giminaičių prašymas ir Sveikatos apsaugos ministerijos nustatyta tvarka gautas Nacionalinio visuomenės sveikatos centro leidimas arba prokuroro nurodymu. Ekshumavimo išlaidas apmoka pareiškėjas. Nacionalinio visuomenės sveikatos centro leidimas nėra būtinas perkeliant rūsyje palaidotus žmogaus palaikus, nebent būtų atidaromas karstas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 6. Kapinių prižiūrėtojas užtikrina, kad palaikų ekshumavimo metu nebūtų sutrikdyta viešoji tvarka ir būtų išvengta galimos infekcijos išplitimo.
 
@@ -534,14 +546,18 @@ Straipsnio pakeitimai:
 
 1. Draudžiama laidoti kapinėse, jei dėl tolesnio laidojimo jose galėtų kilti pavojus visuomenės sveikatai.
 
-2. Sprendimą dėl draudimo laidoti kapinių dalyje arba visoje jų teritorijoje priima savivaldybės, kurios teritorijoje yra kapinės, administracijos direktorius, vadovaudamasis visuomenės sveikatos centro apskrityje siūlymu.
+2. Sprendimą dėl draudimo laidoti kapinių dalyje arba visoje jų teritorijoje priima savivaldybės, kurios teritorijoje yra kapinės, administracijos direktorius, vadovaudamasis Nacionalinio visuomenės sveikatos centro siūlymu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 Straipsnio pakeitimai:
 [Nr. XI-1762](../../pakeitimai/2011/XI-1762.md), 2011-12-01, Žin., 2011, Nr. 153-7199 (2011-12-15)
 
 29 straipsnis. Kapinių panaikinimas
 
-1. Kapinės gali būti panaikinamos iškilus pavojui visuomenės sveikatai. Sprendimą dėl kapinių panaikinimo priima savivaldybės, kurios teritorijoje yra kapinės, taryba, vadovaudamasi visuomenės sveikatos centro apskrityje siūlymu.
+1. Kapinės gali būti panaikinamos iškilus pavojui visuomenės sveikatai. Sprendimą dėl kapinių panaikinimo priima savivaldybės, kurios teritorijoje yra kapinės, taryba, vadovaudamasi Nacionalinio visuomenės sveikatos centro siūlymu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 2. Kapines galima panaikinti ne anksčiau, negu baigiasi kapo ramybės laikas nuo paskutinių žmogaus palaikų palaidojimo kape, išskyrus atvejus, kai būtina panaikinti kapines iškilus pavojui visuomenės sveikatai.
 
@@ -558,7 +574,9 @@ KREMAVIMO, BALZAMAVIMO IR LAIDOJIMO PASLAUGŲ TEIKIMO PRIEŽIŪRA IR KONTROLĖ
 
 30 straipsnis. Valstybės institucijų kompetencija kremavimo veiklos, balzamavimo, laidojimo paslaugų teikimo ir kapinių tvarkymo priežiūros ir kontrolės srityje
 
-1. Visuomenės sveikatos centrai apskrityse vykdo kremavimo įmonių, balzamavimo ir laidojimo paslaugų teikėjų, teikiančių žmogaus palaikų laikymo, žmogaus palaikų paruošimo šarvoti ir šarvojimo paslaugas, valstybinę visuomenės sveikatos saugos kontrolę sveikatos apsaugos ministro ar jo įgaliotos įstaigos nustatyta tvarka, taip pat kituose įstatymuose nustatytas kremavimo veiklos, balzamavimo, laidojimo paslaugų teikimo ir kapinių tvarkymo priežiūros ir kontrolės funkcijas.
+1. Nacionalinis visuomenės sveikatos centras vykdo žmogaus palaikų laidojimo paslaugų (žmogaus palaikų laikymo, paruošimo šarvoti, šarvojimo) teikimo veiklos, balzamavimo ir kremavimo veiklos valstybinę visuomenės sveikatos saugos kontrolę, taip pat kituose įstatymuose nustatytas kremavimo veiklos, balzamavimo, laidojimo paslaugų teikimo ir kapinių tvarkymo priežiūros ir kontrolės funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
 2. Aplinkos ministerijos regionų aplinkos apsaugos departamentai ir kitos valstybinės priežiūros institucijos pagal kompetenciją prižiūri kremavimo įmonių, balzamavimo, laidojimo paslaugų teikėjų ir kapinių prižiūrėtojų veiklą ir kontroliuoja, kaip jie vykdo aplinkos apsaugos, asmens duomenų tvarkymo ir apsaugos reikalavimus, nustatytus šiame įstatyme ir kituose teisės aktuose.
 
@@ -670,3 +688,8 @@ Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 2, 11-1, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1671](../../pakeitimai/2015/XII-1671.md), 2015-05-07, paskelbta TAR 2015-05-15, i. k. 2015-07405
 Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 16, 30 straipsnių pakeitimo ir 16-1 straipsnio pripažinimo netekusiu galios įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1802](../../pakeitimai/2015/XII-1711--2016-04-01.md), 2015-06-18, paskelbta TAR 2015-06-29, i. k. 2015-10361
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 2, 11-1, 16-1, 25, 28, 29 ir 30 straipsnių pakeitimo įstatymo Nr. XII-1711 3 straipsnio pripažinimo netekusiu galios įstatymas
