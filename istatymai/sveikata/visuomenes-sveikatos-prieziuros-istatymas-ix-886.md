@@ -216,11 +216,13 @@ VISUOMENĖS SVEIKATOS PRIEŽIŪROS VIEŠOJO ADMINISTRAVIMO SUBJEKTAI
 
 12 straipsnis. Visuomenės sveikatos priežiūros viešojo administravimo subjektai
 
-Visuomenės sveikatos priežiūros viešąjį administravimą pagal savo kompetenciją vykdo Vyriausybė, Sveikatos apsaugos ministerija, kitos ministerijos, Vyriausybės įstaigos, visuomenės sveikatos centrai apskrityse, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos (toliau – Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba), Radiacinės saugos centras, kitos valstybės ir savivaldybių institucijos ir įstaigos.
+Visuomenės sveikatos priežiūros viešąjį administravimą pagal savo kompetenciją vykdo Vyriausybė, Sveikatos apsaugos ministerija, kitos ministerijos, Vyriausybės įstaigos, Nacionalinis visuomenės sveikatos centras prie Sveikatos apsaugos ministerijos (toliau – Nacionalinis visuomenės sveikatos centras), Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos (toliau – Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba), Radiacinės saugos centras, kitos valstybės ir savivaldybių institucijos ir įstaigos.
 
 Straipsnio pakeitimai:
 [Nr. XI-792](../../pakeitimai/2010/XI-792.md), 2010-04-29, Žin., 2010, Nr. 57-2809 (2010-05-18)
 [Nr. XI-1757](../../pakeitimai/2011/XI-1757.md), 2011-12-01, Žin., 2011, Nr. 153-7194 (2011-12-15)
+Straipsnio pakeitimai:
+[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
 
 13 straipsnis. Visuomenės sveikatos priežiūros viešojo administravimo įvertinimas ir koordinavimas
 
@@ -230,9 +232,9 @@ Visuomenės sveikatos politikos priemonių planavimą ir įgyvendinimą minister
 Straipsnio pakeitimai:
 Nr. X-1150, 2007-05-24, Žin., 2007, Nr. 64-2455 (2007-06-09)
 
-15 straipsnis. Visuomenės sveikatos centrų apskrityse kompetencija
+15 straipsnis. Nacionalinio visuomenės sveikatos centro kompetencija
 
-Visuomenės sveikatos centrai apskrityse:
+Nacionalinis visuomenės sveikatos centras:
 
 1) vykdo asmens sveikatos priežiūros, švietimo, stacionarių globos ir slaugos įstaigų, interneto kavinių ir klubų, keleivių vežimo traukiniais, laivais ir keltais vidaus maršrutais, policijos areštinių ir laisvės atėmimo vietų, juridinių asmenų, valstybės įmonių, savivaldybės įmonių, viešųjų įstaigų, taip pat užsienio valstybių juridinių asmenų ar kitų organizacijų filialų (toliau – įmonė), gaminančių kosmetikos gaminius, kirpyklų, kosmetikos, tatuiruočių kabinetų, grožio salonų, soliariumų, baseinų, skalbyklų, pirčių, saunų, sporto klubų teikiamų paslaugų, apgyvendinimo paslaugų, žmogaus palaikų laidojimo paslaugų (žmogaus palaikų laikymo, paruošimo šarvoti, šarvojimo) teikimo veiklos, balzamavimo ir kremavimo veiklos valstybinę visuomenės sveikatos saugos kontrolę;
 
@@ -253,12 +255,10 @@ Visuomenės sveikatos centrai apskrityse:
 9) šio Įstatymo 21 straipsnio 3 dalyje nurodytiems asmenims išduoda leidimus-higienos pasus, vykdo jų sąlygų laikymosi priežiūrą;
 
 10) vykdo Reglamente (ES) Nr. 528/2012 nacionalinėms kompetentingoms institucijoms nustatytas užduotis;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
 
 11) sveikatos apsaugos ministro nustatyta tvarka išduoda nuodingąsias medžiagas gaminančių, tiekiančių rinkai, įsigyjančių, laikančių, naudojančių, taip pat jomis prekiaujančių asmenų kompetenciją patvirtinančius liudijimus; už nuodingąsias medžiagas gaminančių, tiekiančių rinkai, įsigyjančių, laikančių, naudojančių, taip pat jomis prekiaujančių asmenų kompetenciją patvirtinančių liudijimų išdavimą, šių liudijimų dublikatų išdavimą ir liudijimų patikslinimą imama valstybės rinkliava, išskyrus atvejus, kai liudijimas patikslinamas siekiant ištaisyti klaidas, padarytas išduodant liudijimą;
 
-12) teikia savivaldybių institucijoms šio Įstatymo 6 straipsnio 1 dalies 12 punkte numatytoms funkcijoms atlikti reikalingą informaciją apie savivaldybės teritorijoje padarytus teisės aktų pažeidimus, susijusius su žmogaus gyvenamosios aplinkos tarša;
+12) teikia savivaldybių institucijoms šio Įstatymo 6 straipsnio 1 dalies 2 punkte numatytoms funkcijoms atlikti reikalingą informaciją apie savivaldybės teritorijoje padarytus teisės aktų pažeidimus, susijusius su žmogaus gyvenamosios aplinkos tarša;
 
 13) atlieka kitas visuomenės sveikatos priežiūros viešojo administravimo funkcijas, kurias reglamentuoja šis ir kiti įstatymai bei teisės aktai.
 
@@ -268,6 +268,8 @@ Nr. X-1150, 2007-05-24, Žin., 2007, Nr. 64-2455 (2007-06-09)
 [Nr. XI-1757](../../pakeitimai/2011/XI-1757.md), 2011-12-01, Žin., 2011, Nr. 153-7194 (2011-12-15)
 [Nr. XII-408](../../pakeitimai/2013/XII-408.md), 2013-06-27, Žin., 2013, Nr. 76-3825 (2013-07-16)
 [Nr. XII-532](../../pakeitimai/2013/XII-532.md), 2013-10-03, Žin., 2013, Nr. 107-5277 (2013-10-12)
+Straipsnio pakeitimai:
+[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
 
 151 straipsnis. Visuomenės sveikatos priežiūrą reglamentuojančių teisės aktų
 aiškinimas ir konsultacijų teikimas
@@ -649,7 +651,7 @@ VISUOMENĖS SVEIKATOS KONTROLĖ
 
 5. Valstybinė visuomenės sveikatos saugos kontrolė vykdoma sveikatos apsaugos ministro patvirtinto Tiesioginės valstybinės visuomenės sveikatos saugos kontrolės reglamento nustatyta tvarka.
 
-6. Vykdydami valstybinę visuomenės sveikatos saugos kontrolę šio Įstatymo 15 straipsnio 1, 2, 5, 6, 7 ir 8 punktuose apibrėžtuose objektuose (toliau – kontrolės objektai), visuomenės sveikatos centrų apskrityse tarnautojai turi teisę:
+6. Vykdydami valstybinę visuomenės sveikatos saugos kontrolę šio Įstatymo 15 straipsnio 1, 2, 5, 6, 7 ir 8 punktuose apibrėžtuose objektuose (toliau – kontrolės objektai), Nacionalinio visuomenės sveikatos centro tarnautojai turi teisę:
 
 1) pateikę tarnybinį pažymėjimą ir įstaigos vadovo ar jo įgalioto asmens išduotą pavedimą, laisvai ir be išankstinio perspėjimo įeiti į kontrolės objektus jų darbo metu;
 
@@ -661,11 +663,20 @@ VISUOMENĖS SVEIKATOS KONTROLĖ
 
 5) Produktų saugos įstatymo ir kitų įstatymų nustatytais pagrindais ir Vyriausybės nustatyta tvarka taikyti rinkos ribojimo priemones.
 
-7. Visuomenės sveikatos centrų apskrityse tarnautojai gali turėti ir kitų teisių, nustatytų kituose įstatymuose.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
 
-8. Visuomenės sveikatos centrų apskrityse tarnautojai, įgalioti atlikti valstybinę visuomenės sveikatos saugos kontrolę, pažeidę šio Įstatymo reikalavimus, atsako įstatymų nustatyta tvarka.
+7. Nacionalinio visuomenės sveikatos centro tarnautojai gali turėti ir kitų teisių, nustatytų kituose įstatymuose.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
 
-9. Visuomenės sveikatos centrų apskrityse tarnautojų veiksmai gali būti skundžiami Administracinių bylų teisenos įstatymo nustatyta tvarka.
+8. Nacionalinio visuomenės sveikatos centro tarnautojai, įgalioti atlikti valstybinę visuomenės sveikatos saugos kontrolę, pažeidę šio Įstatymo reikalavimus, atsako įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
+
+9. Nacionalinio visuomenės sveikatos centro tarnautojų veiksmai gali būti skundžiami Administracinių bylų teisenos įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
 
 10. Valstybinę visuomenės sveikatos saugos kontrolę krašto apsaugos sistemos institucijose krašto apsaugos ministro nustatyta tvarka, suderinta su Sveikatos apsaugos ministerija, vykdo krašto apsaugos ministro įgaliota institucija. Krašto apsaugos ministro įgaliotos institucijos tarnautojai, įgalioti atlikti valstybinę visuomenės sveikatos saugos kontrolę, turi šio straipsnio 6 dalyje ir kituose įstatymuose nustatytas teises. Krašto apsaugos ministro įgaliotos institucijos tarnautojai, įgalioti atlikti valstybinę visuomenės sveikatos saugos kontrolę, pažeidę šio Įstatymo reikalavimus, atsako įstatymų nustatyta tvarka.
 
@@ -758,7 +769,9 @@ VISUOMENĖS SVEIKATOS PRIEŽIŪROS PRAKTIKA
 
 16. Už licencijos, suteikiančios teisę fiziniams, juridiniams asmenims ir filialams verstis licencijuojamos visuomenės sveikatos priežiūros veiklos atitinkama rūšimi, išdavimą, šių licencijų dublikatų išdavimą, licencijų patikslinimą imama valstybės rinkliava, išskyrus atvejus, kai licencija patikslinama siekiant ištaisyti klaidas, padarytas išduodant licenciją.
 
-17. Licencijuojamos visuomenės sveikatos priežiūros veiklos kontrolę sveikatos apsaugos ministro nustatyta tvarka vykdo visuomenės sveikatos centrai apskrityse.
+17. Licencijuojamos visuomenės sveikatos priežiūros veiklos kontrolę sveikatos apsaugos ministro nustatyta tvarka vykdo Nacionalinis visuomenės sveikatos centras.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1707](../../pakeitimai/2015/XII-1707.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08039
 
 Straipsnio pakeitimai:
 Nr. X-1150, 2007-05-24, Žin., 2007, Nr. 64-2455 (2007-06-09)
