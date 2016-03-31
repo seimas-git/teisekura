@@ -733,7 +733,9 @@ Straipsnio pakeitimai:
 
 3. Nustatoma bauda:
 
-1) už baudžiamąjį nusižengimą – iki 50 MGL dydžio;
+1) už baudžiamąjį nusižengimą – iki 150 MGL dydžio;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1871](../pakeitimai/2016/XII-1871.md), 2015-06-25, paskelbta TAR 2015-07-10, i. k. 2015-11240
 
 2) už nesunkų nusikaltimą – iki 500 MGL dydžio;
 
@@ -741,7 +743,9 @@ Straipsnio pakeitimai:
 
 4) už sunkų nusikaltimą – iki 1 500 MGL dydžio;
 
-5) už neatsargų nusikaltimą – iki 75 MGL dydžio.
+5) už neatsargų nusikaltimą – iki 225 MGL dydžio.
+Straipsnio punkto pakeitimai:
+[Nr. XII-1871](../pakeitimai/2016/XII-1871.md), 2015-06-25, paskelbta TAR 2015-07-10, i. k. 2015-11240
 
 4. Juridiniam asmeniui nustatoma iki 50000 MGL dydžio bauda.
 
@@ -4571,14 +4575,19 @@ Straipsnio pakeitimai:
 
 285 straipsnis. Melagingas pranešimas apie visuomenei gresiantį pavojų ar ištikusią nelaimę
 
-1. Tas, kas melagingai pranešė ar paskleidė žinią apie visuomenei gresiantį pavojų arba didelę nelaimę, jeigu dėl to kilo žmonių sumaištis ar buvo padaryta didelės turtinės žalos,
-baudžiamas bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
+1. Tas, kas melagingai pranešė ar paskleidė žinią apie visuomenei ar valstybinės reikšmės objektui, kuris atitinka Civilinės saugos įstatyme nustatytus požymius, gresiantį pavojų arba didelę nelaimę, jeigu dėl to buvo iškviestos pagalbos tarnybos,
+baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki vienerių metų.
 
-2. Tas, kas melagingai pranešė ar paskleidė žinią apie visuomenei gresiantį pavojų arba didelę nelaimę, jeigu dėl to buvo iškviestos specialios tarnybos, padarė baudžiamąjį nusižengimą ir
-baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu.
+2. Tas, kas melagingai pranešė ar paskleidė žinią apie visuomenei ar valstybinės reikšmės objektui, kuris atitinka Civilinės saugos įstatyme nustatytus požymius, gresiantį pavojų arba didelę nelaimę, jeigu dėl to kilo žmonių sumaištis ar buvo sutrikdyta valstybinės reikšmės objekto veikla,
+baudžiamas bauda arba laisvės apribojimu, arba laisvės atėmimu iki dvejų metų.
+
+3. Tas, kas melagingai pranešė ar paskleidė žinią apie visuomenei ar valstybinės reikšmės objektui, kuris atitinka Civilinės saugos įstatyme nustatytus požymius, gresiantį pavojų arba didelę nelaimę, jeigu dėl to buvo padaryta didelės turtinės žalos,
+baudžiamas bauda arba laisvės atėmimu iki trejų metų.
 
 Straipsnio pakeitimai:
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
+Straipsnio pakeitimai:
+[Nr. XII-2170](../pakeitimai/2016/XII-1871.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20140
 
 XLI SKYRIUS
 NUSIKALTIMAI VALSTYBĖS TARNAUTOJO AR VIEŠOJO ADMINISTRAVIMO FUNKCIJAS ATLIEKANČIO ASMENS VEIKLAI
@@ -4612,11 +4621,9 @@ Tas, kas pasisavinęs valstybės tarnautojo ar viešojo administravimo funkcijas
 
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
 
-290 straipsnis. Valstybės tarnautojo ar viešojo administravimo funkcijas atliekančio asmens įžeidimas
-
-Tas, kas įžeidė savo pareigas einantį valstybės tarnautoją ar viešojo administravimo funkcijas atliekantį asmenį,
-
-baudžiamas bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
+290 straipsnis. Neteko galios nuo 2016-04-01
+Straipsnio naikinimas:
+[Nr. XII-1888](../pakeitimai/2015/XII-1888.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11179
 
 XLII SKYRIUS
 NUSIKALTIMAI IR BAUDŽIAMIEJI NUSIŽENGIMAI VALDYMO TVARKAI
@@ -5523,3 +5530,18 @@ Lietuvos Respublikos baudžiamojo kodekso 226, 227 ir 230 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1674](../pakeitimai/2015/XII-1674.md), 2015-05-07, paskelbta TAR 2015-05-18, i. k. 2015-07560
 Lietuvos Respublikos baudžiamojo kodekso 160, 199 straipsnių pakeitimo ir Kodekso papildymo 276-1, 276-2, 276-3 straipsniais įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1871](../pakeitimai/2016/XII-1871.md), 2015-06-25, paskelbta TAR 2015-07-10, i. k. 2015-11240
+Lietuvos Respublikos baudžiamojo kodekso 47, 176, 220, 221, 272, 273, 281, 284 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2170](../pakeitimai/2016/XII-1871.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20140
+Lietuvos Respublikos baudžiamojo kodekso 285 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2277](../pakeitimai/2016/XII-1871.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06428
+Lietuvos Respublikos baudžiamojo kodekso 47, 176, 220, 221, 272, 273, 281, 284 straipsnių pakeitimo įstatymo Nr. XII-1871 9 straipsnio pakeitimo įstatymas
