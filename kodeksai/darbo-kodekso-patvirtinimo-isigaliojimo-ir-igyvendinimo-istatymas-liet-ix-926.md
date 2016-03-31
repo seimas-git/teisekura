@@ -3314,7 +3314,9 @@ Straipsnio pakeitimai:
 
 2. Darbdavys nedelsdamas privalo pranešti atitinkamai teritorinei prokuratūrai ir Valstybinei darbo inspekcijai apie visus įvykius darbe, dėl kurių darbuotojas mirė arba per kuriuos buvo sunkiai pakenkta darbuotojo sveikatai.
 
-3. Ūmių profesinių ligų, dėl kurių nukentėjęs asmuo mirė, atvejais darbdavys nedelsdamas privalo pranešti atitinkamai teritorinei prokuratūrai, Valstybinei darbo inspekcijai ir visuomenės sveikatos centrui apskrityje.
+3. Ūmių profesinių ligų, dėl kurių nukentėjęs asmuo mirė, atvejais darbdavys nedelsdamas privalo pranešti atitinkamai teritorinei prokuratūrai, Valstybinei darbo inspekcijai ir Nacionaliniam visuomenės sveikatos centrui prie Sveikatos apsaugos ministerijos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1712](../pakeitimai/2015/XII-1712.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08052
 
 Straipsnio pakeitimai:
 [Nr. XII-193](../pakeitimai/2013/XII-193.md), 2013-03-14, Žin., 2013, Nr. 30-1456 (2013-03-23)
@@ -3879,3 +3881,8 @@ Lietuvos Respublikos darbo kodekso 169 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1616](../pakeitimai/2015/XII-1616.md), 2015-04-16, paskelbta TAR 2015-04-21, i. k. 2015-06060
 Lietuvos Respublikos darbo kodekso 98 ir 98-1 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1712](../pakeitimai/2015/XII-1712.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08052
+Lietuvos Respublikos darbo kodekso 281 straipsnio pakeitimo įstatymas
