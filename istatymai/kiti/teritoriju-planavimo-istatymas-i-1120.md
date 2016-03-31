@@ -729,7 +729,9 @@ TERITORIJŲ PLANAVIMO PROCESAS
 
 3) Aplinkos ministerijos įgaliotos institucijos, atsakingos už aplinkos apsaugą, atstovas;
 
-4) visuomenės sveikatos centro apskrityje atstovas;
+4) Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos atstovas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-1719](../../pakeitimai/2015/XII-1719.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08064
 
 5) saugomos teritorijos direkcijos įgaliotas atstovas – kai planuojama teritorija patenka į valstybinius parkus, valstybinius draustinius, valstybinius rezervatus, biosferos rezervatus, biosferos poligonus, atkuriamuosius ir genetinius sklypus;
 
@@ -1325,3 +1327,8 @@ Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 42, 43 ir 44 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1945](../../pakeitimai/2015/XII-1945.md), 2015-09-24, paskelbta TAR 2015-09-28, i. k. 2015-14292
 Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 30 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1719](../../pakeitimai/2015/XII-1719.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08064
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 26 straipsnio pakeitimo įstatymas
