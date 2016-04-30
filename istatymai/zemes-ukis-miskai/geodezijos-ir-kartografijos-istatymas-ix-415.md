@@ -250,7 +250,6 @@ Vyriausybės įgaliota institucija, įgyvendindama Lietuvos Respublikos valstyb�
 14) saugo valstybinę geodezinę ir kartografinę medžiagą (geodezinių tinklų sudarymo ir atnaujinimo medžiagą, žemėlapius, aerofotografines nuotraukas, kosmines nuotraukas, erdvinių duomenų rinkinius ir kita);
 
 15) atlieka savivaldybėse atliekamų geodezijos ir kartografijos darbų priežiūrą;
-TAR pastaba. 10 straipsnio 15 punktas įsigalioja 2010 m. liepos 1 d.
 
 16) atlieka šio ir kitų įstatymų bei Vyriausybės jai pavestas funkcijas.
 
@@ -294,13 +293,21 @@ Geodezinės ir kartografinės veiklos sąlygos, Geodezinę ir kartografinę veik
 
 1) aukštasis išsilavinimas, kai studijų programose yra geodezijos srities dalykų, kurių kreditų skaičių nustato Vyriausybė. Per 5 metų laikotarpį nuo šio įstatymo įsigaliojimo kvalifikacijos pažymėjimas gali būti išduotas ir aukštesnįjį išsilavinimą turinčiam asmeniui, jeigu jis atitinka kitus šio straipsnio 3 dalyje nustatytus kvalifikacinius reikalavimus;
 
-2) iki prašymo pateikimo Vyriausybės įgaliotai institucijai įgyta ne mažesnė kaip 2 metų darbo geodezinių ir kartografinių duomenų rengimo srityje patirtis;
+2) iki prašymo pateikimo Vyriausybės įgaliotai institucijai įgyta ne mažesnė kaip 2 metų darbo geodezinių ir kartografinių duomenų rengimo srityje patirtis, skaičiuojant nuo to laiko, kai asmuo pradėjo dirbti šios srities darbus;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
-3) ne anksčiau kaip prieš 3 metus iki prašymo pateikimo Vyriausybės įgaliotai institucijai kvalifikacijos kursuose pagal Vyriausybės įgaliotos institucijos patvirtintas programas išklausytas ne trumpesnis kaip 30 valandų kursas ir išlaikytas profesinių žinių patikrinimo egzaminas.
+3) ne anksčiau kaip prieš 3 metus iki prašymo pateikimo Vyriausybės įgaliotai institucijai išlaikytas profesinių žinių patikrinimo egzaminas.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
-4. Fizinis asmuo, pageidaujantis gauti geodezininko kvalifikacijos pažymėjimą, Vyriausybės įgaliotai institucijai pateikia prašymą ir kvalifikacijos reikalavimus patvirtinantį dokumentą. Kvalifikacijos pažymėjimas verstis geodezininko veikla arba rašytinis motyvuotas atsisakymas išduoti kvalifikacijos pažymėjimą turi būti pateiktas pareiškėjui ne vėliau kaip per 30 dienų nuo dokumentų, reikalingų kvalifikacijos pažymėjimui išduoti, gavimo dienos. Geodezininko kvalifikacijos pažymėjimas teikiamas elektroniniu būdu Vyriausybės įgaliotos institucijos nustatyta tvarka. Tuo atveju, jeigu į tinkamai pateiktą prašymą išduoti kvalifikacijos pažymėjimą kartu su visais kvalifikacijos pažymėjimui išduoti reikalingais dokumentais neatsakoma per šioje dalyje nustatytą terminą, laikoma, kad toks pažymėjimas yra išduotas.
+4. Fizinis asmuo, pageidaujantis gauti geodezininko kvalifikacijos pažymėjimą, Vyriausybės įgaliotai institucijai pateikia prašymą ir kvalifikacijos reikalavimus patvirtinantį dokumentą. Kvalifikacijos pažymėjimas verstis geodezininko veikla arba rašytinis motyvuotas atsisakymas išduoti kvalifikacijos pažymėjimą turi būti pateiktas pareiškėjui ne vėliau kaip per 30 dienų nuo dokumentų, reikalingų kvalifikacijos pažymėjimui išduoti, gavimo dienos. Geodezininko kvalifikacijos pažymėjimas išduodamas Vyriausybės nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
-5. Už geodezininko kvalifikacijos pažymėjimo išdavimą ar pažymėjimo dublikato išdavimą imama valstybės rinkliava Lietuvos Respublikos rinkliavų įstatymo nustatyta tvarka.
+5. Neteko galios nuo 2016-05-01
+Straipsnio dalies naikinimas:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
 6. Geodezininko kvalifikacijos pažymėjimą turintis asmuo turi teisę atlikti šiuos geodezijos ir kartografijos darbus:
 
@@ -334,7 +341,9 @@ Geodezinės ir kartografinės veiklos sąlygos, Geodezinę ir kartografinę veik
 
 6) periodiškai organizuoti geodezinių prietaisų kalibravimą pagal Vyriausybės įgaliotos institucijos patvirtintų techninių reglamentų reikalavimus;
 
-7) tobulinti kvalifikaciją.
+7) ne rečiau kaip kas 3 metus tobulinti savo kvalifikaciją pagal Vyriausybės įgaliotos institucijos patvirtintas mokymo programas.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
 2. Atlikdamas geodezijos ir kartografijos darbus Lietuvos Respublikos teritorijoje, geodezininkas turi teisę:
 
@@ -362,23 +371,33 @@ Geodezinės ir kartografinės veiklos sąlygos, Geodezinę ir kartografinę veik
 
 2) šiurkštūs, t. y. pažeidimai, dėl kurių atsirado arba galėjo atsirasti žala tretiesiems asmenims ir kurių pats geodezininkas negali pašalinti.
 
-3. Geodezininko kvalifikacijos pažymėjimo galiojimas sustabdomas ne ilgiau kaip 3 mėnesiams, kai šiuos kvalifikacijos pažymėjimus išduodanti Vyriausybės įgaliota institucija nustato nešiurkščius geodezininko veiklos pažeidimus.
+3. Vyriausybės įgaliotai institucijai nustačius geodezininko veiklos pažeidimą, nurodytą šio straipsnio 2 dalies 1 punkte, geodezininkas įspėjamas, kad ne vėliau kaip per 20 darbo dienų nuo įspėjimo gavimo dienos turi pašalinti nustatytą pažeidimą ir pateikti šio pažeidimo pašalinimo įrodymo dokumentus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
-4. Geodezininkui per Vyriausybės įgaliotos institucijos nustatytą terminą ištaisius nešiurkščius veiklos pažeidimus ir pateikus šių pažeidimų pašalinimą įrodančius dokumentus, kvalifikacijos pažymėjimo galiojimo sustabdymas panaikinamas.
+4. Geodezininko kvalifikacijos pažymėjimo galiojimas sustabdomas 3 mėnesiams, jeigu iki termino, per kurį turėjo pašalinti pažeidimus, pabaigos geodezininkas nepateikė pažeidimų pašalinimo įrodymo dokumentų. Geodezininkui ištaisius veiklos pažeidimus, nurodytus šio straipsnio 2 dalies 1 punkte, ir pateikus šių pažeidimų pašalinimo įrodymo dokumentus, kvalifikacijos pažymėjimo galiojimo sustabdymas ne vėliau kaip per 5 darbo dienas nuo šių dokumentų pateikimo dienos panaikinamas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
 5. Geodezininko kvalifikacijos pažymėjimo galiojimas panaikinamas Vyriausybės įgaliotos institucijos sprendimu, jeigu:
 
-1) nustatoma, kad geodezininkas daugiau kaip 3 kartus per vienus metus padarė šio straipsnio 2 dalies 1 punkte nurodyto pobūdžio pažeidimą. Šiuo atveju kvalifikacijos pažymėjimo galiojimas panaikinamas neatsižvelgiant į tai, ar buvo sustabdytas jo galiojimas;
+1) nustatoma, kad geodezininkas 2 ir daugiau kartų per vienus metus padarė šio straipsnio 2 dalies 1 punkte nurodyto pobūdžio pažeidimą. Šiuo atveju kvalifikacijos pažymėjimo galiojimas panaikinamas neatsižvelgiant į tai, ar buvo sustabdytas jo galiojimas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
 2) sustabdžius kvalifikacijos pažymėjimo galiojimą, geodezininkas toliau tęsė veiklą;
 
 3) geodezininkas per kvalifikacijos pažymėjimo galiojimo sustabdymo laiką nepašalino kvalifikacijos pažymėjimus išduodančios Vyriausybės įgaliotos institucijos nustatytų veiklos pažeidimų;
 
-4) geodezininkas per vienus metus nuo kvalifikacijos pažymėjimo galiojimo sustabdymo panaikinimo padarė šio straipsnio 2 dalies 2 punkte nurodyto pobūdžio pažeidimą. Šiuo atveju kvalifikacijos pažymėjimo galiojimas panaikinamas neatsižvelgiant į tai, ar buvo sustabdytas jo galiojimas;
+4) geodezininkas padarė šio straipsnio 2 dalies 2 punkte nurodyto pobūdžio pažeidimą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
 5) geodezininkas per Vyriausybės įgaliotos institucijos nustatytą terminą nepateikė prašomų dokumentų ir duomenų, kurių reikia informacijai apie jo padarytus pažeidimus ištirti;
 
-6) geodezininkas per Vyriausybės įgaliotos institucijos nustatytą terminą netobulino kvalifikacijos;
+6) geodezininkas nevykdė šio įstatymo 13 straipsnio 1 dalies 7 punkto reikalavimo;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
 7) geodezininkas pateikė melagingus duomenis geodezininko kvalifikacijos pažymėjimui gauti;
 
@@ -386,7 +405,13 @@ Geodezinės ir kartografinės veiklos sąlygos, Geodezinę ir kartografinę veik
 
 9) geodezininkas mirė.
 
-6. Panaikinus geodezininko kvalifikacijos pažymėjimo galiojimą, fizinis asmuo prašymą dėl naujo pažymėjimo išdavimo gali teikti ne anksčiau kaip po 2 metų, išskyrus šio straipsnio 5 dalies 6 ir 8 punktuose nurodytus atvejus.
+6. Panaikinus geodezininko kvalifikacijos pažymėjimo galiojimą, fizinis asmuo prašymą dėl naujo pažymėjimo išdavimo gali teikti ne anksčiau kaip po 2 metų, išskyrus šio straipsnio 5 dalies 6 ir 8 punktuose nurodytus atvejus, kai prašymas išduoti geodezininko kvalifikacijos pažymėjimą gali būti teikiamas nesuėjus 2 metų laikotarpiui.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
+
+7. Geodezininkų, turinčių galiojančias nuobaudas, sąrašas skelbiamas jų kvalifikacijos pažymėjimus išduodančios institucijos interneto svetainėje.
+Papildyta straipsnio dalimi:
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
 
 15 straipsnis. Žalos atlyginimas
 
@@ -639,3 +664,8 @@ Lietuvos Respublikos geodezijos ir kartografijos įstatymo 1, 3, 4, 6, 10, 11, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-786](../../pakeitimai/2010/XI-786.md), 2010-04-27, Žin., 2010, Nr. 54-2649 (2010-05-11), i. k. 1101010ISTA00XI-786
 Lietuvos Respublikos geodezijos ir kartografijos įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2171](../../pakeitimai/2015/XII-2171.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20859
+Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 12, 13 ir 14 straipsnių pakeitimo įstatymas
