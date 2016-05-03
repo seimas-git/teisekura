@@ -144,6 +144,15 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XII-753](../../pakeitimai/2013/XII-753.md), 2013-12-23, paskelbta TAR 2014-01-02, i. k. 2014-00007
 
+71 straipsnis. Muziejaus emeritas
+
+1. Didelę profesinę patirtį turinčiam, nacionaliniame, respublikiniame ar savivaldybės muziejuje aktyviai dirbusiam ir kūrusiam muziejininkui, su kuriuo darbo sutartis buvo nutraukta, už nuopelnus Lietuvos kultūrai, kultūros paveldo apsaugai ir veiklą, padėjusią įgyvendinti muziejaus tikslus, gali būti suteiktas muziejaus emerito vardas. Muziejaus emerito vardą suteikia muziejaus vadovas kultūros ministro nustatyta tvarka.
+
+2. Muziejaus emeritui sudaromos sąlygos prisidėti prie muziejaus darbuotojų kvalifikacijos tobulinimo ir gebėjimų ugdymo, konsultuoti muziejaus darbuotojus veiklos klausimais, dalyvauti šio muziejaus edukacinėse ir veiklos populiarinimo programose.
+
+Papildyta straipsniu:
+[Nr. XII-2330](../../pakeitimai/2016/XII-2330.md), 2016-05-03, paskelbta TAR 2016-05-11, i. k. 2016-12224
+
 TREČIASIS SKIRSNIS
 MUZIEJŲ FONDAS, MUZIEJINIŲ VERTYBIŲ APSAUGOS UŽTIKRINIMAS IR JŲ RESTAURAVIMAS
 
