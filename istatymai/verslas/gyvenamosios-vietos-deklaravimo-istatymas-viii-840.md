@@ -1,9 +1,9 @@
 Įstatymas paskelbtas: Žin. 1998, Nr. 66-1910, i. k. 0981010ISTAVIII-840
 
-TAR pastaba. Asmenys, kurie iki šio įstatymo (Nr. XII-1919) įsigaliojimo (2016-01-01) buvo įtraukti į gyvenamosios vietos neturinčių asmenų apskaitą pagal savivaldybę, kurios teritorijoje jie gyvena, privalo per 6 mėnesius, įsigaliojus šiam įstatymui, šio įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaruoti savo gyvenamąją vietą arba, jeigu atitinka šio įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 6 straipsnio 1 ar 2 dalyje nustatytas sąlygas, pateikti prašymus įtraukti į gyvenamosios vietos neturinčių asmenų apskaitą. Asmenys, kurie iki šio įstatymo (Nr. XII-1919) įsigaliojimo (2016-01-01) deklaruodami savo gyvenamąją vietą nebuvo nurodę visų gyvenamosios vietos adresą sudarančių duomenų (buvo nurodyta tik gyvenamoji vietovė), privalo per 6 mėnesius, įsigaliojus šiam įstatymui, kreiptis į gyvenamosios vietos deklaravimo įstaigą dėl deklaruotos gyvenamosios vietos adreso pakeitimo (tikslinimo).
+TAR pastaba. Asmenys, kurie iki šio įstatymo  įsigaliojimo buvo įtraukti į gyvenamosios vietos neturinčių asmenų apskaitą pagal savivaldybę, kurios teritorijoje jie gyvena, privalo per 12 mėnesių, įsigaliojus šiam įstatymui, šio įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaruoti savo gyvenamąją vietą arba, jeigu atitinka šio įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 6 straipsnio 1 ar 2 dalyje nustatytas sąlygas, pateikti prašymus įtraukti į gyvenamosios vietos neturinčių asmenų apskaitą.  Asmenys, kurie iki šio įstatymo įsigaliojimo deklaruodami savo gyvenamąją vietą nebuvo nurodę visų gyvenamosios vietos adresą sudarančių duomenų (buvo nurodyta tik gyvenamoji vietovė), privalo per 12 mėnesių, įsigaliojus šiam įstatymui, kreiptis į gyvenamosios vietos deklaravimo įstaigą dėl deklaruotos gyvenamosios vietos adreso pakeitimo (tikslinimo). (Įstatymo Nr. VIII-840 naujos redakcijos įstatymo Nr. XII-1919 2 straipsnio 2 ir 3 dalių pakeitimas)
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XII-1919](../../pakeitimai/2015/XII-1919--gyvenamosios-vietos-deklaravimo-istatymas-viii-840.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11182
-Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo Nr. VIII-840 pakeitimo įstatymas
+[Nr. XII-2333](../../pakeitimai/2016/XII-2333.md), 2016-05-05, paskelbta TAR 2016-05-11, i. k. 2016-12226
+Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo Nr. VIII-840 pakeitimo įstatymo Nr. XII-1919 2 straipsnio pakeitimo įstatymas
 
 Nauja redakcija nuo 2016-01-01:
 [Nr. XII-1919](../../pakeitimai/2015/XII-1919--gyvenamosios-vietos-deklaravimo-istatymas-viii-840.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11182
@@ -315,3 +315,8 @@ Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo 4, 8 ir 11 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1919](../../pakeitimai/2015/XII-1919--gyvenamosios-vietos-deklaravimo-istatymas-viii-840.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11182
 Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo Nr. VIII-840 pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2333](../../pakeitimai/2016/XII-2333.md), 2016-05-05, paskelbta TAR 2016-05-11, i. k. 2016-12226
+Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo Nr. VIII-840 pakeitimo įstatymo Nr. XII-1919 2 straipsnio pakeitimo įstatymas
