@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1995, Nr. 53-1292, i. k. 0951010ISTA000I-930
 
-TAR pastaba. Įsigaliojus (2014-03-01) įstatymui Nr. XII-753, nacionalinių ir respublikinių muziejų vadovai toliau eina pareigas 5 metus (vieną kadenciją).
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XII-753](../../pakeitimai/2013/XII-753.md), 2013-12-23, paskelbta TAR 2014-01-02, i. k. 2014-00007
-Lietuvos Respublikos muziejų įstatymo 4, 5, 7, 9, 12, 13 straipsnių pakeitimo ir papildymo ĮSTATYMAS
-
 Nauja redakcija nuo 2003-06-20:
 [Nr. IX-1593](../../pakeitimai/2003/IX-1593.md), 2003-05-29, Žin. 2003, Nr. 59-2638 (2003-06-20), i. k. 1031010ISTA0IX-1593
 
@@ -174,9 +169,11 @@ MUZIEJŲ FONDAS, MUZIEJINIŲ VERTYBIŲ APSAUGOS UŽTIKRINIMAS IR JŲ RESTAURAVIM
 Straipsnio dalies pakeitimai:
 [Nr. XII-753](../../pakeitimai/2013/XII-753.md), 2013-12-23, paskelbta TAR 2014-01-02, i. k. 2014-00007
 
-3. Nacionaliniuose, respublikiniuose ir savivaldybių muziejuose rinkinių apsaugą, apskaitą ir saugojimą užtikrina muziejaus direktoriaus pavaduotojas – vyriausiasis fondų saugotojas, kurį į pareigas skiria muziejaus savininko teises įgyvendinančios institucijos vadovas.
+3. Nacionaliniuose, respublikiniuose ir savivaldybių muziejuose rinkinių apsaugą, apskaitą ir saugojimą užtikrina muziejaus direktoriaus pavaduotojas – vyriausiasis fondų saugotojas. Nacionalinio ar respublikinio muziejaus direktoriaus pavaduotoją – vyriausiąjį fondų saugotoją į pareigas priima ir iš jų atleidžia muziejaus savininko teises ir pareigas įgyvendinančios institucijos vadovas, o savivaldybės muziejaus direktoriaus pavaduotoją – vyriausiąjį fondų saugotoją – muziejaus vadovas.
 Papildyta straipsnio dalimi:
 [Nr. XII-753](../../pakeitimai/2013/XII-753.md), 2013-12-23, paskelbta TAR 2014-01-02, i. k. 2014-00007
+Straipsnio dalies pakeitimai:
+[Nr. XII-2330](../../pakeitimai/2016/XII-2330.md), 2016-05-03, paskelbta TAR 2016-05-11, i. k. 2016-12224
 
 10 straipsnis. Muziejinių vertybių konservavimas ir restauravimas
 
@@ -285,3 +282,8 @@ Lietuvos Respublikos muziejų įstatymo 4, 12, 13 straipsnių pakeitimo ir papil
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-753](../../pakeitimai/2013/XII-753.md), 2013-12-23, paskelbta TAR 2014-01-02, i. k. 2014-00007
 Lietuvos Respublikos muziejų įstatymo 4, 5, 7, 9, 12, 13 straipsnių pakeitimo ir papildymo ĮSTATYMAS
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2330](../../pakeitimai/2016/XII-2330.md), 2016-05-03, paskelbta TAR 2016-05-11, i. k. 2016-12224
+Lietuvos Respublikos muziejų įstatymo Nr. I-930 papildymo 7-1 straipsniu ir 9 straipsnio pakeitimo įstatymas
