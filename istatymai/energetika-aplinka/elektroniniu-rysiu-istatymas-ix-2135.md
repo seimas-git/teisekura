@@ -1175,7 +1175,9 @@ ELEKTRONINIŲ RYŠIŲ TINKLŲ TIESIMAS, PRIEŽIŪRA IR APSAUGA
 
 37 straipsnis. Elektroninių ryšių infrastruktūros įrengimo pagrindai
 
-1. Elektroninių ryšių tinklų teikėjai turi teisę įrengti elektroninių ryšių infrastruktūrą žemėje, kuri jiems priklauso nuosavybės teise, taip pat jei yra nustatytas servitutas ar elektroninių ryšių tinklų teikėjai turi teisę naudoti žemę kitu pagrindu, nekeisdami žemės paskirties.
+1. Elektroninių ryšių tinklų teikėjai turi teisę įrengti elektroninių ryšių infrastruktūrą žemėje, kuri jiems priklauso nuosavybės teise, taip pat jei yra nustatytas servitutas ar elektroninių ryšių tinklų teikėjai turi teisę naudoti žemę kitu pagrindu, nekeisdami žemės paskirties. Teritorijų planavimo įstatyme numatytais atvejais elektroninių ryšių infrastruktūrai priklausančių bokštų ir stiebų, priskiriamų ypatingiems statiniams, išdėstymui rengiami Elektroninių ryšių infrastruktūros vystymo specialieji planai, kurių organizavimo, rengimo, koregavimo, derinimo, tikrinimo, tvirtinimo tvarką nustato Elektroninių ryšių infrastruktūros vystymo specialiųjų planų rengimo taisyklės, tvirtinamos Lietuvos Respublikos susisiekimo ministro ir Lietuvos Respublikos aplinkos ministro įsakymu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2345](../../pakeitimai/2016/XII-2345.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13912
 
 2. Elektroninių ryšių infrastruktūros iškėlimo darbus, atliekamus statant ar rekonstruojant pastatus, tiltus ir kitus statinius, suderinę su elektroninių ryšių infrastruktūros savininkais, turi atlikti statybų užsakovai savo lėšomis pagal elektroninių ryšių infrastruktūros savininkų nurodytas technines sąlygas, jei statybų užsakovai ir elektroninių ryšių infrastruktūros savininkai nesusitaria kitaip.
 
@@ -2197,3 +2199,8 @@ Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 12 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2461](../../pakeitimai/2016/XII-2461.md), 2016-06-21, paskelbta TAR 2016-06-27, i. k. 2016-17732
 Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 77 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2345](../../pakeitimai/2016/XII-2345.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13912
+Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 37 straipsnio pakeitimo įstatymas
