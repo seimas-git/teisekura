@@ -1960,11 +1960,9 @@ Straipsnio pakeitimai:
 
 2. Asmens sveikatos priežiūros įstaigų medicinos etikos komisijos sudaromos ir veikia pagal Sveikatos apsaugos ministerijos patvirtintus pavyzdinius nuostatus.
 
-82 straipsnis. Savivaldybių sanitarijos inspekcija
-
-1. Savivaldybių sanitarijos inspekcija yra specializuotas savivaldybės administracijos padalinys, kontroliuojantis, kaip laikomasi sanitarijos reikalavimų savivaldybės teritorijoje.
-
-2. Savivaldybių sanitarijos inspekcijos uždavinius, kompetenciją, struktūrą, jos pareigūnų teises ir pareigas, sanitarinės kontrolės turinį ir tvarką reglamentuoja nuostatai, kuriuos tvirtina Vyriausybė Sveikatos apsaugos ministerijos teikimu.
+82 straipsnis. Neteko galios nuo 2016-07-01
+Straipsnio naikinimas:
+[Nr. XII-2343](../../pakeitimai/2016/XII-2343.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13910
 
 83 straipsnis. Kitų sveikatinimo veiklos valdymo ir kontrolės institucijų kompetencija
 sveikatinimo veiklos klausimais
@@ -2346,3 +2344,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 80 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2228](../../pakeitimai/2015/XII-2228.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00086
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 1, 2, 3, 4, 14, 16, 20, 54, 75, 84 straipsnių pakeitimo ir Įstatymo III dalies papildymo IV skyriumi įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2343](../../pakeitimai/2016/XII-2343.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13910
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 82 straipsnio pripažinimo netekusiu galios įstatymas
