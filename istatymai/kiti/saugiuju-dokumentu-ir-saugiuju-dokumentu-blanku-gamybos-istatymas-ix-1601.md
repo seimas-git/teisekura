@@ -113,7 +113,9 @@ Straipsnio dalies pakeitimai:
 
 7) atlieka licencijuojamos veiklos sąlygų laikymosi priežiūrą;
 
-8) jeigu licencijuojama veikla susijusi su įslaptintos informacijos naudojimu, teikia įslaptintų sandorių saugumą užtikrinančiai institucijai informaciją apie gamintojus, kad būtų atliktas patikrinimas dėl įmonės patikimumą patvirtinančio pažymėjimo išdavimo ir gautas Valstybės saugumo departamento sutikimas dėl leidimo dirbti ar susipažinti su įslaptinta informacija, išduoda gamintojo darbuotojams leidimus dirbti ar susipažinti su įslaptinta informacija;
+8) jeigu licencijuojama veikla susijusi su įslaptintos informacijos naudojimu, teikia įslaptintų sandorių saugumą užtikrinančiai institucijai informaciją apie gamintojus, kad būtų atliktas patikrinimas dėl tiekėjo patikimumo pažymėjimo ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos išdavimo;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2378](../../pakeitimai/2016/XII-2378.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14739
 
 9) tvarko Saugiųjų dokumentų ir saugiųjų dokumentų blankų registrą;
 
@@ -330,7 +332,9 @@ SAUGIŲJŲ DOKUMENTŲ IR SAUGIŲJŲ DOKUMENTŲ BLANKŲ GAMYBOS REIKALAVIMAI
 
 2. Patalpos, kuriose gaminami ir saugomi saugieji dokumentai ir saugieji dokumentų blankai, taip pat su gamyba susijusios priemonės ir medžiagos, privalo atitikti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos patvirtintus Saugiųjų dokumentų ir saugiųjų dokumentų blankų gamybinių patalpų apsaugos reikalavimus. Gamintojas, registruotas užsienio valstybėje, turi pateikti užsakovui tos valstybės Vyriausybės arba jos įgaliotos institucijos išduotus dokumentus, kuriais patvirtinama, kad šio gamintojo patalpų apsauga atitinka toje valstybėje keliamus patalpų apsaugos gaminant saugiuosius dokumentus ir saugiuosius dokumentų blankus reikalavimus.
 
-3. Jei saugiųjų dokumentų ir saugiųjų dokumentų blankų gamyba yra susijusi su įslaptinta informacija, žymima slaptumo žymomis „Konfidencialiai“, „Slaptai“ ar „Visiškai slaptai“, gamintojas teisės aktų nustatyta tvarka privalo gauti įmonės patikimumą patvirtinantį pažymėjimą. Gamintojas, registruotas užsienio valstybėje, privalo pateikti užsakovui tos valstybės teisės aktų nustatyta tvarka išduotus dokumentus, kuriais patvirtinamas šio gamintojo patikimumas saugoti įslaptintą informaciją gaminant saugiuosius dokumentus ir saugiuosius dokumentų blankus.
+3. Jei saugiųjų dokumentų ir saugiųjų dokumentų blankų gamyba yra susijusi su įslaptinta informacija, žymima slaptumo žymomis „Konfidencialiai“, „Slaptai“ ar „Visiškai slaptai“, gamintojas privalo gauti tiekėjo patikimumo pažymėjimą. Gamintojas, registruotas užsienio valstybėje, privalo pateikti užsakovui tos valstybės išduotus dokumentus, kuriais patvirtinamas šio gamintojo patikimumas saugoti įslaptintą informaciją gaminant saugiuosius dokumentus ir saugiuosius dokumentų blankus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2378](../../pakeitimai/2016/XII-2378.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14739
 
 4. Šio straipsnio 1–3 dalyse nurodytus dokumentus iš gamintojo, registruoto užsienio valstybėje, privalo gauti užsakovas.
 
@@ -377,3 +381,8 @@ Lietuvos Respublikos vertybinių popierių, dokumentų blankų, banderolių, ofi
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2383](../../pakeitimai/2012/XI-2383.md), 2012-11-08, Žin., 2012, Nr. 136-6954 (2012-11-24), i. k. 1121010ISTA0XI-2383
 Lietuvos Respublikos saugiųjų dokumentų ir saugiųjų dokumentų blankų gamybos įstatymo 2 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2378](../../pakeitimai/2016/XII-2378.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14739
+Lietuvos Respublikos saugiųjų dokumentų ir saugiųjų dokumentų blankų gamybos įstatymo Nr. IX-1601 3 ir 20 straipsnių pakeitimo įstatymas
