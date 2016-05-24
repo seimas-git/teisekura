@@ -154,9 +154,17 @@ SMURTO ARTIMOJE APLINKOJE SUBJEKTŲ TEISĖS
 
 1) gauti iš policijos pareigūno ir iš specializuotos pagalbos centro informaciją apie įstaigas, teikiančias pagalbą pagal šį įstatymą;
 
-2) gauti specializuotą kompleksinę pagalbą, numatytą smurtą patyrusiems asmenims;
+2) nedelsiant gauti informaciją iš policijos pareigūno ir (ar) tyrėjo apie smurtautojo sulaikymą ir apie smurtautojui taikomas ar baigiamas taikyti kardomąsias priemones, užtikrinančias smurtą patyrusio asmens saugumą;
+Papildyta straipsnio punktu:
+[Nr. XII-2339](../../pakeitimai/2016/XII-2339.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13905
 
-3) kreiptis ir gauti pagalbą šio įstatymo ir kitų Lietuvos Respublikos teisės aktų nustatyta tvarka.
+3) gauti specializuotą kompleksinę pagalbą, numatytą smurtą patyrusiems asmenims;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2339](../../pakeitimai/2016/XII-2339.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13905
+
+4) kreiptis ir gauti pagalbą šio įstatymo ir kitų Lietuvos Respublikos teisės aktų nustatyta tvarka.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2339](../../pakeitimai/2016/XII-2339.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13905
 
 2. Šio straipsnio 1 dalyje nustatytos teisės galioja ir tada, kai nebuvo kreiptasi į policijos pareigūnus dėl smurto artimoje aplinkoje.
 
@@ -225,3 +233,8 @@ Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-142
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1717](../../pakeitimai/2015/XII-1717.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08062
 Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-1425 5 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2339](../../pakeitimai/2016/XII-2339.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13905
+Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-1425 10 straipsnio pakeitimo įstatymas
