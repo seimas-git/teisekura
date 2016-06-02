@@ -5044,11 +5044,21 @@ Straipsnio pakeitimai:
 
 1. Nuteistajam, kuriam bausmės vykdymas atidėtas remiantis Lietuvos Respublikos baudžiamojo kodekso 75 ar 92 straipsniu, bausmės vykdymo atidėjimo sąlygas pakeičia arba bausmės vykdymo atidėjimą panaikina ir nuteistąjį pasiunčia atlikti paskirtą bausmę nuteistojo gyvenamosios vietos apylinkės teismas nuteistojo elgesį kontroliuojančios institucijos teikimu.
 
-2. Šio straipsnio 1 dalyje nurodytus klausimus teismas nagrinėja teismo posėdyje. Šiame posėdyje dalyvauja prokuroras ir nuteistojo elgesį kontroliuojančios institucijos atstovas. Į teismo posėdį šaukiamas nuteistasis arba jo atstovas pagal įstatymą ir gynėjas, tačiau šių asmenų neatvykimas nesustabdo klausimo nagrinėjimo.
+2. Teismas, gavęs Lietuvos Respublikos probacijos įstatymo 30 straipsnio 2 dalyje nurodytą probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
+Papildyta straipsnio dalimi:
+[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
 
-3. Bylos nagrinėjimas pradedamas teisėjo pranešimu. Po to teismas išklauso atvykusius į posėdį asmenis.
+3. Šio straipsnio 1 ir 2 dalyse nurodytus klausimus teismas nagrinėja teismo posėdyje. Šiame posėdyje dalyvauja prokuroras ir nuteistojo elgesį kontroliuojančios institucijos atstovas. Į teismo posėdį šaukiamas nuteistasis arba jo atstovas pagal įstatymą ir gynėjas, tačiau šių asmenų neatvykimas nesustabdo klausimo nagrinėjimo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
 
-4. Teismas nuteistajam pakeičia bausmės vykdymo atidėjimo sąlygas arba panaikina bausmės vykdymo atidėjimą ir nuteistąjį pasiunčia atlikti paskirtą bausmę motyvuota nutartimi. Nutarties nuorašas išsiunčiamas bylą nagrinėjusiam pirmosios instancijos teismui.
+4. Bylos nagrinėjimas pradedamas teisėjo pranešimu. Po to teismas išklauso atvykusius į posėdį asmenis.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
+
+5. Teismas nuteistajam pakeičia bausmės vykdymo atidėjimo sąlygas arba panaikina bausmės vykdymo atidėjimą ir nuteistąjį pasiunčia atlikti paskirtą bausmę motyvuota nutartimi. Nutarties nuorašas išsiunčiamas bylą nagrinėjusiam pirmosios instancijos teismui.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
 
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -5085,6 +5095,10 @@ Straipsnio pakeitimai:
 7. Šiame straipsnyje nurodytų teismo nutarčių nuorašai ne vėliau kaip kitą darbo dieną nuo nutarčių priėmimo išsiunčiami nuteistajam ir prokurorui. Nutartys skundžiamos ir skundai nagrinėjami šio Kodekso 364 straipsnyje nustatyta tvarka.
 
 8. Nuteistajam, kuris lygtinai paleistas iš pataisos įstaigos remiantis Lietuvos Respublikos bausmių vykdymo kodekso 157 straipsniu, probacijos sąlygas pakeičia arba lygtinį paleidimą iš pataisos įstaigos panaikina ir nuteistąjį pasiunčia atlikti likusią nuosprendžiu paskirtos laisvės atėmimo bausmės dalį nuteistojo gyvenamosios vietos apylinkės teismas probacijos tarnybos teikimu šio Kodekso 362 straipsnyje nustatyta tvarka.
+
+9. Teismas, gavęs Lietuvos Respublikos probacijos įstatymo 30 straipsnio 2 dalyje nurodytą probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
+Papildyta straipsnio dalimi:
+[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
 
 TAR pastaba. Klausimus dėl Lygtinio paleidimo iš pataisos įstaigos komisijos nutarimų ir skundų (atsiliepimų) dėl šių nutarimų, pateiktų iki 2015 m. rugpjūčio 31 d., teismas nuo 2015 m. rugsėjo 1 d. sprendžia 2015 m. birželio 23 d. įstatymo Nr. XII-1820 išdėstytame Lietuvos Respublikos baudžiamojo proceso kodekso 360 straipsnyje nustatyta tvarka.
 Straipsnio pakeitimai:
@@ -7057,3 +7071,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 8, 9, 28, 43, 44, 128, 185, 18
 Lietuvos Respublikos Konstitucinis Teismas, Pranešimas
 Nr. 2B-8P, 2016-02-17, paskelbta TAR 2016-02-17, i. k. 2016-02987
 Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. kovo 14 d. redakcija su 2010 m. rugsėjo 21 d. pakeitimu) galiojimo atstatymo
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
+Lietuvos Respublikos baudžiamojo proceso kodekso 358 ir 360 straipsnių pakeitimo įstatymas
