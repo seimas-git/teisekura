@@ -2324,10 +2324,6 @@ Bylos sustabdymas – procesinių veiksmų, kuriais siekiama bylą išspręsti i
 1) kai miršta fizinis asmuo arba pasibaigia juridinis asmuo, kuris buvo bylos šalis, jeigu atsižvelgiant į ginčo teisinius santykius yra leidžiamas teisių perėmimas;
 
 2) kai šalis netenka veiksnumo tam tikroje srityje;
-2 punkto redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
-2) kai šalis netenka veiksnumo;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1567](../pakeitimai/2015/XII-1567.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05574
 
 3) kai negalima nagrinėti tos bylos tol, kol bus išspręsta kita byla, nagrinėjama civiline, baudžiamąja ar administracine tvarka;
 
@@ -2336,8 +2332,6 @@ Straipsnio punkto pakeitimai:
 5) kai iki nutarties skirti nagrinėti bylą, kurioje atsakovui pareikšti turtiniai reikalavimai, teismo posėdyje priėmimo paaiškėja, kad jam iškelta bankroto byla;
 
 6) kai nagrinėjant bylą, kurioje bankui ar Centrinei kredito unijai pareikšti turtiniai reikalavimai, paaiškėja, kad bankui ar Centrinei kredito unijai yra paskelbtas veiklos apribojimas (moratoriumas);
-Straipsnio punkto pakeitimai:
-[Nr. XII-2066](../pakeitimai/2015/XII-2066.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19179
 
 7) kai teismas kreipiasi arba kiti teismai jau kreipėsi į Konstitucinį Teismą šio Kodekso 3 straipsnio 3 dalyje nustatyta tvarka ir pagrindais;
 
@@ -2353,6 +2347,7 @@ TAR pastaba. Papildymas 2 dalimi įsigalioja Žmogaus teisių ir pagrindinių la
 Straipsnio pakeitimai:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 [Nr. XII-2068](../pakeitimai/2015/XII-2068.md), 2015-11-24, paskelbta TAR 2015-12-01, i. k. 2015-19107
+[Nr. XII-2410](../pakeitimai/2016/XII-2113.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15665
 
 164 straipsnis. Teismo teisė sustabdyti bylą
 
@@ -10521,3 +10516,13 @@ Lietuvos Respublikos civilinio proceso kodekso 484, 499, 500, 501 ir 504 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2247](../pakeitimai/2015/XII-2247.md), 2015-12-23, paskelbta TAR 2016-01-04, i. k. 2016-00049
 Lietuvos Respublikos civilinio proceso kodekso papildymo 62-1 straipsniu ir 154 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2113](../pakeitimai/2016/XII-2113.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19700
+Lietuvos Respublikos civilinio proceso kodekso 385, 390, 392, 399, 444, 448, 453, 461, 487, 514, 516 ir 541 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2410](../pakeitimai/2016/XII-2113.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15665
+Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pakeitimo įstatymo Nr. XII-1772 2 straipsnio pakeitimo įstatymas
