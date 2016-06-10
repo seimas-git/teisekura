@@ -42,7 +42,9 @@ ATMINTINŲ DIENŲ
 
 15) balandžio 27-oji – Medicinos darbuotojų diena;
 
-16) balandžio paskutinis sekmadienis – Pasaulinė gyvybės diena;
+16) balandžio paskutinis sekmadienis – Pasaulinė gyvybės diena, Geologų diena;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2405](../../pakeitimai/2016/XII-2405.md), 2016-06-02, paskelbta TAR 2016-06-10, i. k. 2016-16077
 
 17) gegužės 1-oji – Lietuvos įstojimo į Europos Sąjungą diena;
 
@@ -187,7 +189,6 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1497](../../pakeitimai/2014/XII-1497.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20792
 
 61) gruodžio 10-oji – Tarptautinė žmogaus teisių diena.
-
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1497](../../pakeitimai/2014/XII-1497.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20792
 
@@ -330,4 +331,9 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1497](../../pakeitimai/2014/XII-1497.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20792
+Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2405](../../pakeitimai/2016/XII-2405.md), 2016-06-02, paskelbta TAR 2016-06-10, i. k. 2016-16077
 Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
