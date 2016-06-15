@@ -2708,3 +2708,8 @@ Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 71,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2403](../../pakeitimai/2016/XII-2403.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15661
 Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 13 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2401](../../pakeitimai/2016/XII-2401.md), 2016-06-02, paskelbta TAR 2016-06-15, i. k. 2016-16851
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 16 straipsnio pakeitimo įstatymas
