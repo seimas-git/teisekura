@@ -304,6 +304,13 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XI-1627](../../pakeitimai/2011/XI-1627.md), 2011-11-03, Žin., 2011, Nr. 138-6526 (2011-11-17)
 
+82 straipsnis. Draudimas dalyti lengvuosius plastikinius pirkinių maišelius prekių ar produktų pardavimo vietose
+
+Pakuočių pardavėjams ir platintojams draudžiama prekių ar produktų pardavimo vietose neatlygintinai dalyti lengvuosius plastikinius pirkinių maišelius, išskyrus labai lengvus plastikinius pirkinių maišelius.
+
+Papildyta straipsniu:
+[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+
 9 straipsnis. Vartotojų ir pakuočių atliekų turėtojų pareiga
 
 1. Atliekų turėtojas privalo atskirti pakuočių atliekas nuo kitų atliekų, tai yra rūšiuoti pakuočių atliekas jų susidarymo vietoje.
