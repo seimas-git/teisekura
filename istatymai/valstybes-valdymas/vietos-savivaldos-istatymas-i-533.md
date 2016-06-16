@@ -815,7 +815,13 @@ Straipsnio pakeitimai:
 
 17. Savivaldybės tarybos posėdžiams, komitetams, merui aptarnauti, taip pat savivaldybės tarybos sprendimų projektams rengti, nagrinėti ir išvadų dėl savivaldybės tarybos sprendimų projektams rengti mero siūlymu gali būti steigiamas savivaldybės tarybos ir mero sekretoriatas (toliau – sekretoriatas). Sekretoriato finansinį, ūkinį ir materialinį aptarnavimą atlieka savivaldybės administracija. Savivaldybės taryba nustato atskirą sekretoriato išlaidų sąmatą. Sekretoriatas gali būti sudaromas iš mero politinio (asmeninio) pasitikėjimo valstybės tarnautojų, karjeros valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis. Jeigu sekretoriatas nesudaromas, savo įgaliojimų laikui meras gali turėti politinio (asmeninio) pasitikėjimo valstybės tarnautojų. Mero politinio (asmeninio) pasitikėjimo valstybės tarnautoju negali būti tos savivaldybės tarybos narys.
 
-18. Atstovavimo Lietuvoje ir užsienyje išlaidoms finansuoti skirto mero fondo dydis nustatomas nedidinant bendrų savivaldybės reprezentacijai skirtų lėšų ir priklauso nuo savivaldybės tarybos narių skaičiaus: savivaldybės taryba, kurioje yra 41 ir daugiau tarybos narių, gali skirti kas mėnesį iki trijų, savivaldybės taryba, kurioje yra 27–31 tarybos narys, iki dviejų, kitos savivaldybės – iki vieno Lietuvos statistikos departamento paskutiniojo paskelbto Lietuvos ūkio vidutinio mėnesinio darbo užmokesčio (toliau – VMDU) dydžio sumą.
+18. Meras savo įgaliojimų laikotarpiu gali turėti visuomeninių konsultantų, kurie mero prašymu teikia jam konsultacijas, pasiūlymus, išvadas ir kitą informaciją. Mero visuomeniniu konsultantu gali būti pilnametis asmuo. Mero visuomeniniu konsultantu negali būti asmuo, kuris įstatymų nustatyta tvarka yra pripažintas kaltu dėl sunkaus ar labai sunkaus nusikaltimo padarymo ir turi neišnykusį ar nepanaikintą teistumą, taip pat esantis įstatymų nustatyta tvarka uždraustos organizacijos nariu.
+Papildyta straipsnio dalimi:
+[Nr. XII-2459](../../pakeitimai/2016/XII-1887.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17723
+
+19. Atstovavimo Lietuvoje ir užsienyje išlaidoms finansuoti skirto mero fondo dydis nustatomas nedidinant bendrų savivaldybės reprezentacijai skirtų lėšų ir priklauso nuo savivaldybės tarybos narių skaičiaus: savivaldybės taryba, kurioje yra 41 ir daugiau tarybos narių, gali skirti kas mėnesį iki trijų, savivaldybės taryba, kurioje yra 27–31 tarybos narys, iki dviejų, kitos savivaldybės – iki vieno Lietuvos statistikos departamento paskutiniojo paskelbto Lietuvos ūkio vidutinio mėnesinio darbo užmokesčio (toliau – VMDU) dydžio sumą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2459](../../pakeitimai/2016/XII-1887.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17723
 
 Straipsnio pakeitimai:
 [Nr. XI-971](../../pakeitimai/2010/XI-971.md), 2010-06-30, Žin., 2010, Nr. 86-4525 (2010-07-20)
@@ -982,7 +988,11 @@ Tarybos narys turi teisę:
 
 4) jungtis į frakcijas reglamento nustatyta tvarka;
 
-5) gauti iš savivaldybės administracijos vietą posėdžiui, techninę pagalbą ir priemones tarybos nario įgaliojimams vykdyti.
+5) gauti iš savivaldybės administracijos vietą posėdžiui, techninę pagalbą ir priemones tarybos nario įgaliojimams vykdyti;
+
+6) savo įgaliojimų laikotarpiu gali turėti visuomeninių padėjėjų, kurie tarybos nario prašymu teikia jam konsultacijas, pasiūlymus, išvadas ir kitą informaciją. Tarybos nario visuomeniniu padėjėju gali būti pilnametis asmuo, kuris nėra tos savivaldybės administracijos valstybės tarnautojas ar darbuotojas, dirbantis pagal darbo sutartį. Tarybos nario visuomeniniu padėjėju negali būti asmuo, kuris įstatymų nustatyta tvarka yra pripažintas kaltu dėl sunkaus ar labai sunkaus nusikaltimo padarymo ir turi neišnykusį ar nepanaikintą teistumą, taip pat kuris įstatymų nustatyta tvarka yra uždraustos organizacijos narys. Tarybos nario visuomeninių padėjėjų skaičius negali viršyti savivaldybėje įsteigtų seniūnijų skaičiaus, o kai seniūnijos neįsteigtos, – negali viršyti trijų.
+Papildyta straipsnio punktu:
+[Nr. XII-2459](../../pakeitimai/2016/XII-1887.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17723
 
 25 straipsnis. Savivaldybės tarybos nario įgaliojimų sustabdymas arba jų nutrūkimas prieš terminą
 
@@ -2273,3 +2283,28 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 32 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2182](../../pakeitimai/2015/XII-1570.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20884
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13, 15 ir 23 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-1887](../../pakeitimai/2016/XII-1887.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11178
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13, 15 ir 27 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2114](../../pakeitimai/2016/XII-1887.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19701
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 32 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2278](../../pakeitimai/2016/XII-1887.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06429
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13, 15 ir 27 straipsnių pakeitimo įstatymo Nr. XII-1887 4 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2342](../../pakeitimai/2016/XII-1887.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13909
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 16 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2459](../../pakeitimai/2016/XII-1887.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17723
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 19 ir 24 straipsnių pakeitimo įstatymas
