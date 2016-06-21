@@ -1,11 +1,16 @@
-LIETUVOS RESPUBLIKOS PRINCIPINĖS KARIUOMENĖS STRUKTŪROS 2016 METAIS NUSTATYMO, KRAŠTO APSAUGOS SISTEMOS KARIŲ RIBINIŲ SKAIČIŲ IR STATUTINIŲ VALSTYBĖS TARNAUTOJŲ RIBINIO SKAIČIAUS 2016 METAIS PATVIRTINIMO ĮSTATYMAS
+Įstatymas paskelbtas: TAR 2015-07-02, i. k. 2015-10694
+
+LIETUVOS RESPUBLIKOS  PRINCIPINĖS KARIUOMENĖS STRUKTŪROS 2016 METAIS, PLANUOJAMOS PRINCIPINĖS KARIUOMENĖS STRUKTŪROS 2021 METAIS NUSTATYMO, KRAŠTO APSAUGOS SISTEMOS KARIŲ RIBINIŲ SKAIČIŲ IR STATUTINIŲ VALSTYBĖS TARNAUTOJŲ RIBINIO SKAIČIAUS 2016 METAIS IR 2021 METAIS PATVIRTINIMO  ĮSTATYMAS
 
 2015 m. birželio 23 d. Nr. XII-1837
 Vilnius
 
+Pakeistas teisės akto pavadinimas:
+[Nr. XII-2424](../../pakeitimai/2016/XII-2424.md), 2016-06-14, paskelbta TAR 2016-06-21, i. k. 2016-17345
+
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato 2016 metų:
+1. Šis įstatymas nustato 2016 metų:
 
 1) principinę kariuomenės struktūrą, tai yra nuolatinius junginius, dalinius ir jiems prilygintus karinius vienetus;
 
@@ -24,6 +29,11 @@ Vilnius
 8) ribinius kiekvieno laipsnio vyresniųjų karininkų, generolų ir admirolų skaičius;
 
 9) ribinį civilinę krašto apsaugos tarnybą atliekančių statutinių valstybės tarnautojų (toliau – statutiniai valstybės tarnautojai) skaičių.
+
+2. Šis įstatymas nustato principinės kariuomenės struktūros 6 metų planavimo gaires, tai yra planuojamą principinę kariuomenės struktūrą, planuojamus ribinius tarnaujančių karių skaičius ir statutinių valstybės tarnautojų ribinį skaičių 2021 metais.
+
+Straipsnio pakeitimai:
+[Nr. XII-2424](../../pakeitimai/2016/XII-2424.md), 2016-06-14, paskelbta TAR 2016-06-21, i. k. 2016-17345
 
 2 straipsnis. Principinė kariuomenės struktūra, ribiniai karių skaičiai ir statutinių valstybės tarnautojų ribinis skaičius 2016 metais
 
@@ -59,6 +69,43 @@ Vilnius
 
 3. Ribinis statutinių valstybės tarnautojų skaičius 2016 metais nustatomas nuo 220 iki 280.
 
+21 straipsnis. Planuojama principinė kariuomenės struktūra, ribiniai karių skaičiai ir statutinių valstybės tarnautojų ribinis skaičius 2021 metais
+
+1. Planuojama principinė kariuomenės struktūra, tai yra nuolatinių junginių, dalinių ir jiems prilygintų karinių vienetų struktūra, 2021 metais:
+
+1) sausumos pajėgos – Mechanizuotoji pėstininkų brigada „Geležinis Vilkas“ (Lietuvos didžiojo kunigaikščio Algirdo mechanizuotasis pėstininkų batalionas, Didžiosios kunigaikštienės Birutės ulonų batalionas, Kunigaikščio Vaidoto mechanizuotasis pėstininkų batalionas, Karaliaus Mindaugo husarų batalionas, Generolo Romualdo Giedraičio artilerijos batalionas, Logistikos batalionas), Motorizuotoji pėstininkų brigada „Žemaitija“ (Lietuvos didžiojo kunigaikščio Kęstučio motorizuotasis pėstininkų batalionas, Lietuvos didžiojo kunigaikščio Butigeidžio dragūnų batalionas, Motorizuotasis pėstininkų batalionas, Artilerijos batalionas), Juozo Vitkaus inžinerijos batalionas, Krašto apsaugos savanorių pajėgos (Dainavos apygardos 1-oji rinktinė, Dariaus ir Girėno apygardos 2-oji rinktinė, Žemaičių apygardos 3-ioji rinktinė, Vyčio apygardos 5-oji rinktinė, Prisikėlimo apygardos 6-oji rinktinė, Didžiosios Kovos apygardos 8-oji rinktinė);
+
+2) karinės oro pajėgos – Aviacijos bazė, Oro erdvės stebėjimo ir kontrolės valdyba, Oro gynybos batalionas;
+
+3) karinės jūrų pajėgos – Karo laivų flotilė, Jūros ir pakrančių stebėjimo tarnyba;
+
+4) specialiųjų operacijų pajėgos – Vytauto Didžiojo jėgerių batalionas, Ypatingos paskirties tarnyba;
+
+5) Logistikos valdyba – Lietuvos didžiojo kunigaikščio Vytenio bendrosios paramos logistikos batalionas, Dr. Jono Basanavičiaus karo medicinos tarnyba;
+
+6) Mokymo ir doktrinų valdyba – Didžiojo Lietuvos etmono Jonušo Radvilos mokomasis pulkas;
+
+7) Lietuvos didžiojo kunigaikščio Gedimino štabo batalionas;
+
+8) Karo policija.
+
+2. Bendras ribinis karių skaičius 2021 metais nustatomas nuo 23 550 iki 30 210. Iš šio skaičiaus:
+
+1) ribinis profesinės karo tarnybos karių skaičius – nuo 14 000 iki 19 000, iš jų: generolų ir admirolų – iki 14, pulkininkų ir jūrų kapitonų – iki 53, pulkininkų leitenantų ir komandorų – iki 218, majorų ir komandorų leitenantų – iki 647;
+
+2) ribinis karių savanorių ir kitų aktyviojo rezervo karių skaičius – nuo 5 500 iki 6 300;
+
+3) ribinis kariūnų skaičius – nuo 200 iki 320;
+
+4) ribinis privalomosios pradinės karo tarnybos karių skaičius – nuo 3 850 iki 4 590 per metus, iš šio skaičiaus: atliekančių nuolatinę privalomąją pradinę karo tarnybą – nuo 3 500 iki 4 000, dalyvaujančių jaunesniųjų karininkų vadų mokymuose – nuo 350 iki 590.
+
+3. Ribinis pratybose ir mokymuose dalyvaujančių parengtojo rezervo karių skaičius – nuo 2 000 iki 4 000.
+
+4. Ribinis statutinių valstybės tarnautojų skaičius 2021 metais nustatomas nuo 300 iki 360.
+
+Papildyta straipsniu:
+[Nr. XII-2424](../../pakeitimai/2016/XII-2424.md), 2016-06-14, paskelbta TAR 2016-06-21, i. k. 2016-17345
+
 3 straipsnis. Įstatymo įsigaliojimas
 
 Šis įstatymas įsigalioja 2016 m. sausio 1 d.
@@ -66,3 +113,10 @@ Vilnius
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2424](../../pakeitimai/2016/XII-2424.md), 2016-06-14, paskelbta TAR 2016-06-21, i. k. 2016-17345
+Lietuvos Respublikos principinės kariuomenės struktūros 2016 metais nustatymo, krašto apsaugos sistemos karių ribinių skaičių ir statutinių valstybės tarnautojų ribinio skaičiaus 2016 metais patvirtinimo įstatymo Nr. XII-1837 pavadinimo, 1 straipsnio pakeitimo ir Įstatymo papildymo 2-1 straipsniu įstatymas
