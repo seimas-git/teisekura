@@ -309,13 +309,17 @@ Kiekvienas gyvūnas privalo būti laikomas ir prižiūrimas gyvūno rūšį, am�
 
 1. Atskirų rūšių gyvūnai privalo būti registruojami ir ženklinami pagal gyvūnų registravimą ir ženklinimą reglamentuojančių teisės aktų reikalavimus.
 
-2. Katės, šunys ir šeškai privalo būti ženklinami mikroschemomis ir registruojami Gyvūnų augintinių registre.
+2. Kiti gyvūnai augintiniai gali būti ženklinami mikroschemomis ir registruojami Gyvūnų augintinių registre.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2487](../../pakeitimai/2016/XII-2487.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18457
 
-3. Kiti gyvūnai augintiniai gali būti ženklinami mikroschemomis ir registruojami Gyvūnų augintinių registre.
+3. Gyvūnų augintinių registro valdytoja – Žemės ūkio ministerija, tvarkytojos – valstybės įmonė Žemės ūkio informavimo ir kaimo verslo centras ir Valstybinė maisto ir veterinarijos tarnyba.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2487](../../pakeitimai/2016/XII-2487.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18457
 
-4. Gyvūnų augintinių registro valdytoja – Žemės ūkio ministerija, tvarkytojos – valstybės įmonė Žemės ūkio informavimo ir kaimo verslo centras ir Valstybinė maisto ir veterinarijos tarnyba.
-
-5. Gyvūnų augintinių registro duomenys yra teikiami savivaldybių administracijoms neatlygintinai, o kitiems asmenims – įstatymų, kitų teisės aktų nustatyta tvarka.
+4. Gyvūnų augintinių registro duomenys yra teikiami savivaldybių administracijoms neatlygintinai, o kitiems asmenims – įstatymų, kitų teisės aktų nustatyta tvarka.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2487](../../pakeitimai/2016/XII-2487.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18457
 
 8 straipsnis. Kovinių ir pavojingų šunų įvežimas, įsigijimas, laikymas, veisimas, registravimas, ženklinimas, dresavimas ir prekyba jais
 
@@ -585,3 +589,8 @@ Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatymo Nr. VIII-500 1, 2, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1828](../../pakeitimai/2015/XII-1828.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10578
 Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatymo Nr. VIII-500 4, 5 ir 20 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2487](../../pakeitimai/2016/XII-2487.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18457
+Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatymo Nr. VIII-500 7 straipsnio pakeitimo įstatymas
