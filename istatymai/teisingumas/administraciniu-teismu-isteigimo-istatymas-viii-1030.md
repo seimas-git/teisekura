@@ -19,32 +19,23 @@ Straipsnio dalies pakeitimai:
 
 1) Vilniaus apygardos administracinis teismas;
 
-2) Kauno apygardos administracinis teismas;
+2) Regionų apygardos administracinis teismas. Šį teismą sudaro Regionų apygardos administracinio teismo Kauno rūmai, Regionų apygardos administracinio teismo Klaipėdos rūmai, Regionų apygardos administracinio teismo Panevėžio rūmai ir Regionų apygardos administracinio teismo Šiaulių rūmai; šio teismo buveinė yra Regionų apygardos administracinio teismo Kauno rūmuose;
 
-3) Klaipėdos apygardos administracinis teismas;
+3) Lietuvos vyriausiasis administracinis teismas.
 
-4) Panevėžio apygardos administracinis teismas;
+2. Vilniaus apygardos administracinio teismo veiklos teritorija sutampa su Vilniaus apygardos teismo veiklos teritorija.
 
-5) Šiaulių apygardos administracinis teismas;
+3. Regionų apygardos administracinio teismo veiklos teritorija apima Kauno apygardos teismo, Klaipėdos apygardos teismo, Panevėžio apygardos teismo ir Šiaulių apygardos teismo veiklos teritorijas. Regionų apygardos administracinio teismo konkrečių rūmų veiklos teritorija sutampa su atitinkamo bendrosios kompetencijos apygardos teismo veiklos teritorija.
 
-6) Lietuvos vyriausiasis administracinis teismas.
-
-2. Konkrečios apygardos administracinio teismo veiklos teritorija sutampa su atitinkamo bendrosios kompetencijos apygardos teismo veiklos teritorija.
-
-3. Lietuvos vyriausiasis administracinis teismas veikia visoje valstybės teritorijoje.
+4. Lietuvos vyriausiasis administracinis teismas veikia visoje valstybės teritorijoje.
 
 Straipsnio pakeitimai:
 [Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
+[Nr. XII-2478](../../pakeitimai/2016/XII-2478.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17975
 
-3 straipsnis. Administracinių teismų sudėtis
-
-1. Administracinį teismą sudaro teismo pirmininkas ir kiti teisėjai. Administraciniame teisme, kuriame yra ne mažiau kaip dešimt teisėjų, gali būti skiriamas teismo pirmininko pavaduotojas. Administraciniame teisme, kuriame yra daugiau kaip dvidešimt teisėjų, gali būti skiriami du pirmininko pavaduotojai.
-Straipsnio dalies pakeitimai:
-[Nr. IX-776](../../pakeitimai/2002/IX-776.md), 2002-03-12, Žin., 2002, Nr. 31-1124 (2002-03-27), i. k. 1021010ISTA00IX-776
-
-2. Lietuvos vyriausiąjį administracinį teismą sudaro teismo pirmininkas, pirmininko pavaduotojas ir kiti teisėjai.
-Straipsnio dalies pakeitimai:
-[Nr. VIII-1928](../../pakeitimai/2000/VIII-1928.md), 2000-09-19, Žin., 2000, Nr. 85-2567 (2000-10-11), i. k. 1001010ISTAIII-1928
+3 straipsnis. Neteko galios nuo 2018-01-01
+Straipsnio naikinimas:
+[Nr. XII-2478](../../pakeitimai/2016/XII-2478.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17975
 
 4 straipsnis. Administracinių teismų teisėjų darbo apmokėjimas
 
@@ -70,7 +61,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -88,3 +79,8 @@ Lietuvos Respublikos administracinių teismų įsteigimo įstatymo 2, 3, 4, 5, 6
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-776](../../pakeitimai/2002/IX-776.md), 2002-03-12, Žin., 2002, Nr. 31-1124 (2002-03-27), i. k. 1021010ISTA00IX-776
 Lietuvos Respublikos administracinių teismų įsteigimo įstatymo 3, 4 straipsnių pakeitimo ir 5 straipsnio pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2478](../../pakeitimai/2016/XII-2478.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17975
+Lietuvos Respublikos administracinių teismų įsteigimo įstatymo Nr. VIII-1030 2 straipsnio pakeitimo ir 3 straipsnio pripažinimo netekusiu galios įstatymas
