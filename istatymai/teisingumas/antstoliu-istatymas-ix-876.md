@@ -319,7 +319,9 @@ Teisingumo ministro leidimu antstoliui paskirtoje veiklos teritorijoje gali būt
 
 20 straipsnis. Antstolio (antstolių) kontoros adresas ir iškaba
 
-1. Apie kontoros adreso ar kitų rekvizitų pasikeitimą antstolis privalo pranešti Teisingumo ministerijai ir paskelbti šalies dienraštyje bei vietos laikraštyje, taip pat pranešti apylinkės teismui, kurio veiklos teritorijoje antstolis veikia.
+1. Apie kontoros adreso ar kitų rekvizitų pasikeitimą antstolis privalo pranešti Teisingumo ministerijai ir paskelbti šalies dienraštyje bei vietos laikraštyje, taip pat pranešti apylinkės teismui, kurio veiklos teritorijoje yra antstolio kontoros buveinė.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2481](../../pakeitimai/2016/XII-2481.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17979
 
 2. Teisingumo ministras nustato visoms antstolio (antstolių) kontoroms bendrą iškabų formą.
 
@@ -425,7 +427,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 26 straipsnis. Antstolio veiklos teritorija
 
-1. Antstolio veiklos teritorija sutampa su vienos ar kelių apylinkių teismų veiklos teritorija. Antstolio veiklos teritoriją nustato teisingumo ministras. Vienoje veiklos teritorijoje gali dirbti keli antstoliai.
+1. Antstolio veiklos teritoriją nustato teisingumo ministras. Vienoje veiklos teritorijoje gali dirbti keli antstoliai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2481](../../pakeitimai/2016/XII-2481.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17979
 
 2. Antstolis negali atsisakyti priimti vykdyti vykdomuosius dokumentus ar atlikti kitas šio Įstatymo 21 straipsnyje nustatytas funkcijas, vykdytinas jo veiklos teritorijoje, išskyrus įstatymų nustatytus atvejus.
 
@@ -842,3 +846,8 @@ Lietuvos Respublikos antstolių įstatymo Nr. IX-876 21 straipsnio pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-572](../../pakeitimai/2017/XIII-536.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12072
 Lietuvos Respublikos antstolių įstatymo Nr. IX-876 11 ir 12 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2481](../../pakeitimai/2016/XII-2481.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17979
+Lietuvos Respublikos antstolių įstatymo Nr. IX-876 20 ir 26 straipsnių pakeitimo įstatymas
