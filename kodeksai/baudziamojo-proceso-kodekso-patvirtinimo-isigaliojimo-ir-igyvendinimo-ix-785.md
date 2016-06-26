@@ -3523,6 +3523,9 @@ Straipsnio pakeitimai:
 235 straipsnis. Bylos nutraukimas
 
 1. Byla nutraukiama, kai yra šio Kodekso 3 straipsnio 1 dalyje numatytos aplinkybės, dėl kurių procesas negalimas, arba yra Lietuvos Respublikos baudžiamojo kodekso 36–40 ir 93 straipsniuose numatyti pagrindai atleisti asmenį nuo baudžiamosios atsakomybės. Kai baudžiamoji byla nutraukiama, nutraukiamas ir procesinių prievartos priemonių taikymas, suimtas kaltinamasis nedelsiant paleidžiamas iš kardomojo kalinimo vietos, taip pat nusprendžiama dėl daiktinių įrodymų.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso 235 straipsnio 1 dalis (Žin., 2002, Nr. 37-1341) tiek, kiek nustatyta, kad byla nutraukiama, kai yra Baudžiamojo proceso kodekso 3 straipsnio 1 dalies 2 punkte numatyta aplinkybė, prieštarauja Lietuvos Respublikos Konstitucijos 31 straipsnio 2 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT19-N10/2016](../pakeitimai/2016/KT19-N10_2016.md), 2016-06-27, paskelbta TAR 2016-06-27, i. k. 2016-17705
 
 2. Bylos nutraukimo klausimai nagrinėjami teismo posėdyje. Šiame posėdyje dalyvauja prokuroras, kaltinamasis, gynėjas, nukentėjusysis ir jo atstovas. Jeigu kaltinamasis neturi pasirinkęs gynėjo, jį paskiria teisėjas. Jeigu bylą teisiamajame posėdyje turėtų nagrinėti trijų teisėjų kolegija, bylos nutraukimo klausimą turi spręsti ši kolegija.
 
@@ -3727,6 +3730,9 @@ Straipsnio dalies pakeitimai:
 3. Jeigu nagrinėjimo teisme metu nustatoma, kad surašytas iš esmės šio Kodekso 219 straipsnio reikalavimų neatitinkantis kaltinamasis aktas ar padaryta kitų esminių baudžiamojo proceso pažeidimų, kurie trukdo nagrinėti bylą, byla perduodama prokurorui. Byla gali būti perduota prokurorui ir tuo atveju, jeigu yra jo prašymas, kai reikia papildyti ikiteisminį tyrimą. Teismas, perduodamas bylą prokurorui dėl baudžiamojo proceso pažeidimų ar tyrimo papildymo, nustato konkretų terminą pažeidimams pašalinti ar ikiteisminiam tyrimui papildyti. Per teismo nustatytą terminą prokuroras privalo pašalinti pažeidimus ar papildyti ikiteisminį tyrimą ir surašyti kaltinamąjį aktą arba surašyti nutarimą nutraukti ikiteisminį tyrimą. Prokuroras gali šio Kodekso 215 straipsnio 5 dalyje nustatyta tvarka kreiptis į ikiteisminio tyrimo teisėją su prašymu pratęsti ikiteisminiam tyrimui užbaigti nustatytą terminą.
 
 4. Nagrinėjimo teisme metu, kai nustatomos šio Kodekso 3 straipsnio 1 dalies 2–9 punktuose numatytos aplinkybės, byla nutraukiama teismo nutartimi.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso 254 straipsnio 4 dalis (2003 m. balandžio 10 d. redakcija; Žin., 2003, Nr. 38-1734) tiek, kiek pagal ją nagrinėjimo teisme metu, kai nustatoma Baudžiamojo proceso kodekso 3 straipsnio 1 dalies 2 punkte numatyta aplinkybė, byla nutraukiama teismo nutartimi, teismui neišsprendus, ar kaltinamasis pagrįstai buvo kaltinamas padaręs nusikalstamą veiką, prieštarauja Lietuvos Respublikos Konstitucijos 31 straipsnio 2 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT19-N10/2016](../pakeitimai/2016/KT19-N10_2016.md), 2016-06-27, paskelbta TAR 2016-06-27, i. k. 2016-17705
 
 5. Nagrinėjimo teisme metu, kai nustatomi Lietuvos Respublikos baudžiamojo kodekso 36–40, 93 straipsniuose, 114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 259 straipsnio 3 dalyje, 227 straipsnio 4 dalyje ir 291 straipsnio 2 ir 3 dalyse numatyti pagrindai atleisti asmenį nuo baudžiamosios atsakomybės, byla nutraukiama nuosprendžiu.
 
@@ -4708,6 +4714,9 @@ Straipsnio pakeitimai:
 Apeliacinės instancijos teismas panaikina pirmosios instancijos teismo nuosprendį ir nutraukia bylą, jeigu:
 
 1) yra šio Kodekso 3 straipsnio 1 dalies 2–9 punktuose numatytos aplinkybės, dėl kurių baudžiamasis procesas negalimas;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso 327 straipsnio 1 punktas (2007 m. birželio 28 d. redakcija; Žin., 2007, Nr. 81-3312) tiek, kiek pagal jį apeliacinės instancijos teismas panaikina pirmosios instancijos teismo išteisinamąjį nuosprendį ir nutraukia bylą, jeigu yra Baudžiamojo proceso kodekso 3 straipsnio 1 dalies 2 punkte numatyta aplinkybė, teismui neišsprendus, ar išteisintasis pagrįstai išteisintas dėl nusikalstamos veikos, kurios padarymu buvo kaltinamas, prieštarauja Lietuvos Respublikos Konstitucijos 31 straipsnio 2 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT19-N10/2016](../pakeitimai/2016/KT19-N10_2016.md), 2016-06-27, paskelbta TAR 2016-06-27, i. k. 2016-17705
 
 2) yra Lietuvos Respublikos baudžiamojo kodekso 36–40, 93 straipsniuose,  114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 227 straipsnio 4 dalyje, 259 straipsnio 3 dalyje ir 291 straipsnio 2 ir 3 dalyse numatyti pagrindai atleisti kaltinamąjį nuo baudžiamosios atsakomybės.
 
@@ -7076,3 +7085,8 @@ Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 157 straipsnio (2002 m. k
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
 Lietuvos Respublikos baudžiamojo proceso kodekso 358 ir 360 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT19-N10/2016](../pakeitimai/2016/KT19-N10_2016.md), 2016-06-27, paskelbta TAR 2016-06-27, i. k. 2016-17705
+Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 3 straipsnio 1 dalies nuostatos, 235 straipsnio 1 dalies, 254 straipsnio 4 dalies, 327 straipsnio 1 punkto atitikties Lietuvos Respublikos Konstitucijai
