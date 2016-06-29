@@ -35,7 +35,9 @@ Karinės jėgos naudojimo statuto (toliau – Statutas) paskirtis – nustatyti 
 
 2 straipsnis. Pagrindinės Statuto sąvokos
 
-1. Individualusis ginklas – kariui skiriamas trumpasis šaunamasis ginklas, snaiperinis šaunamasis ginklas, ne didesnio kaip 7,62 mm kalibro automatinis ar kitas šaunamasis ginklas, taip pat nešaunamasis ginklas.
+1. Individualusis ginklas – kariui skiriamas trumpasis šaunamasis ginklas, pertaisomas arba pusiau automatinis graižtvinis šaunamasis ginklas, kurio konstrukcija užtikrina didesnį šaudymo taiklumą, automatinis ar kitas šaunamasis ginklas, ne didesnio kaip 7,62 mm kalibro, taip pat nešaunamasis ginklas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2531](../../pakeitimai/2016/XII-2531.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20289
 
 2. Karinės jėgos naudojimas – individualiųjų ir kitų ginklų, specialiųjų priemonių, sprogmenų ir karinės technikos panaudojimas Statuto nustatytais atvejais ir tvarka, taip pat akivaizdžiai išreikšti ir demonstruojami ketinimai panaudoti ginklus, specialiąsias priemones, sprogmenis ir karinę techniką.
 
@@ -286,3 +288,8 @@ Lietuvos Respublikos kovinių ginklų naudojimo krašto apsaugos sistemoje statu
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1441](../../pakeitimai/2014/XII-1441.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20780
 Lietuvos Respublikos kovinių ginklų naudojimo krašto apsaugos sistemoje statuto patvirtinimo įstatymo Nr. VIII-1621 pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2531](../../pakeitimai/2016/XII-2531.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20289
+Lietuvos Respublikos karinės jėgos naudojimo statuto patvirtinimo įstatymu Nr. VIII-1621 patvirtinto karinės jėgos naudojimo statuto 2 straipsnio pakeitimo įstatymas
