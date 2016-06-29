@@ -140,7 +140,10 @@ Ginkluoto pasipriešinimo (rezistencijos) dalyviams – kariams savanoriams pirm
 
 Asmenims, teismo nuosprendžiu pripažintiems kaltais už tyčinio nusikaltimo padarymą, pirmojo ar antrojo laipsnio valstybinės pensijos paskyrimas panaikinamas nuo nuosprendžio įsigaliojimo dienos.
 
-Asmenims, kurie po pirmojo ir antrojo laipsnių valstybinių pensijų paskyrimo turi pajamų, nuo kurių skaičiuojamos ir mokamos valstybinio socialinio pensijų draudimo įmokos, arba kurie gauna valstybinio socialinio draudimo ligos (įskaitant ir darbdavio mokamas ligos dienomis), motinystės, tėvystės, motinystės (tėvystės), profesinės reabilitacijos pašalpas ar nedarbo socialinio draudimo išmokas (toliau šiame straipsnyje – draudžiamosios pajamos), paskirtos pensijos nemokamos. Ši nuostata netaikoma ginkluoto pasipriešinimo (rezistencijos) dalyviams – kariams savanoriams pirmojo laipsnio valstybinių pensijų gavėjams, antrojo laipsnio valstybinių pensijų gavėjoms šio įstatymo 4 straipsnio trečiosios dalies 1 punkte nurodytoms motinoms, garbės donorams. Apie draudžiamųjų pajamų turėjimą pirmojo ir antrojo laipsnių valstybinių pensijų gavėjai privalo pranešti pensiją jiems mokančiai institucijai per 10 dienų nuo šių pajamų atsiradimo dienos. Jeigu apie šias pajamas laiku nepranešama ir dėl to permokama pensija, permokėtos pensijos suma išieškoma iš pensijos gavėjo Valstybinių socialinio draudimo pensijų įstatymo ir kitų įstatymų nustatyta tvarka.
+Asmenims, kurie po pirmojo ir antrojo laipsnių valstybinių pensijų paskyrimo turi pajamų, nuo kurių skaičiuojamos ir mokamos valstybinio socialinio pensijų draudimo įmokos, arba kurie gauna ligos (įskaitant ir darbdavio mokamas ligos dienomis), motinystės, tėvystės, vaiko priežiūros, profesinės reabilitacijos ar nedarbo socialinio draudimo išmokas (toliau šiame straipsnyje – draudžiamosios pajamos), paskirtos pensijos nemokamos. Ši nuostata netaikoma ginkluoto pasipriešinimo (rezistencijos) dalyviams – kariams savanoriams pirmojo laipsnio valstybinių pensijų gavėjams, antrojo laipsnio valstybinių pensijų gavėjoms šio įstatymo 4 straipsnio trečiosios dalies 1 punkte nurodytoms motinoms, garbės donorams. Apie draudžiamųjų pajamų turėjimą pirmojo ir antrojo laipsnių valstybinių pensijų gavėjai privalo pranešti pensiją jiems mokančiai institucijai per 10 dienų nuo šių pajamų atsiradimo dienos. Jeigu apie šias pajamas laiku nepranešama ir dėl to permokama pensija, permokėtos pensijos suma išieškoma iš pensijos gavėjo Valstybinių socialinio draudimo pensijų įstatymo ir kitų įstatymų nustatyta tvarka.
+TAR pastaba. 5 straipsnio 5 dalis įsigalioja 2017-01-01 ir galioja iki 2017-12-31.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2514](../../pakeitimai/2016/XII-2514.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20671
 
 Straipsnio pakeitimai:
 Nr. I-1123, 95.12.12, Žin., 1995, Nr. 102-2282 (95.12.15)
@@ -867,3 +870,8 @@ Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 3 ir 14 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2587](../../pakeitimai/2016/XII-2587.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20667
 Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 1, 2 straipsnių pakeitimo ir Įstatymo papildymo III-1 skyriumi įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2514](../../pakeitimai/2016/XII-2514.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20671
+Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 3, 4, 5, 9, 10, 14, 15 ir 16 straipsnių pakeitimo įstatymas
