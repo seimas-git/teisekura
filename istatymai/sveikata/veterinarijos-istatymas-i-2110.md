@@ -85,7 +85,9 @@ VALSTYBINĖ VETERINARIJA
 
 2. Valstybinė maisto ir veterinarijos tarnyba yra Vyriausybės įstaiga.
 
-3. Valstybinės maisto ir veterinarijos tarnybos nuostatus ir Valstybinės maisto ir veterinarijos tarnybos administracijos struktūrą tvirtina Vyriausybė.
+3. Neteko galios nuo 2016-07-16.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2539](../../pakeitimai/2016/XII-2539.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20660
 
 6 straipsnis. Valstybinės maisto ir veterinarijos tarnybos kompetencija
 
@@ -403,3 +405,8 @@ Lietuvos Respublikos veterinarijos įstatymo 4, 7, 8, 14, 15, 16, 17 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1189](../../pakeitimai/2010/XI-1189.md), 2010-11-30, Žin., 2010, Nr. 148-7563 (2010-12-18), i. k. 1101010ISTA0XI-1189
 Lietuvos Respublikos veterinarijos įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2539](../../pakeitimai/2016/XII-2539.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20660
+Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 5 straipsnio pakeitimo įstatymas
