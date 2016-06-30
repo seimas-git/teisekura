@@ -123,7 +123,9 @@ Asmenys atsako pagal šį kodeksą, nesvarbu, kokia jų pilietybė ir gyvenamoji
 
 3) vaiko pirkimą arba pardavimą (157 straipsnis);
 
-4) netikrų pinigų ar vertybinių popierių pagaminimą, laikymą arba realizavimą (213 straipsnis);
+4) netikrų pinigų ar vertybinių popierių gaminimą, laikymą arba realizavimą (213 straipsnis);
+Straipsnio punkto pakeitimai:
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
 
 5) nusikalstamu būdu gauto turto legalizavimą (216 straipsnis);
 
@@ -3389,18 +3391,18 @@ Straipsnio pakeitimai:
 XXXII SKYRIUS
 NUSIKALTIMAI IR BAUDŽIAMIEJI NUSIŽENGIMAI FINANSŲ SISTEMAI
 
-213 straipsnis. Netikrų pinigų ar vertybinių popierių pagaminimas, laikymas arba realizavimas
+213 straipsnis. Netikrų pinigų ar vertybinių popierių gaminimas, laikymas arba realizavimas
 
-1. Tas, kas pagamino netikrus ar klastojo tikrus Lietuvos ar kitos valstybės apyvartoje esančius ar oficialiai patvirtintus, bet į apyvartą dar neišleistus pinigus arba vertybinius popierius arba įgijo, laikė ar realizavo netikrus arba suklastotus Lietuvos ar kitos valstybės apyvartoje esančius ar oficialiai patvirtintus, bet į apyvartą dar neišleistus pinigus arba vertybinius popierius, arba gamino, įgijo, laikė ar realizavo įrangą, programinę įrangą ar specialiąsias medžiagas netikriems pinigams ar vertybiniams popieriams gaminti ar tikriems pinigams ar vertybiniams popieriams klastoti,
+1. Tas, kas gamino netikrus ar klastojo tikrus Lietuvos ar kitos valstybės apyvartoje esančius ar oficialiai patvirtintus, bet į apyvartą dar neišleistus pinigus arba vertybinius popierius arba įgijo, importavo, eksportavo, gabeno, laikė ar realizavo netikrus arba suklastotus Lietuvos ar kitos valstybės apyvartoje esančius ar oficialiai patvirtintus, bet į apyvartą dar neišleistus pinigus arba vertybinius popierius, arba gamino, įgijo, laikė ar realizavo įrangą, programinę įrangą, elektroninius duomenis ar kitokias priemones, įskaitant bet kokias apsaugos priemones ar specialiąsias medžiagas, tiesiogiai skirtas ar pritaikytas netikriems pinigams ar vertybiniams popieriams gaminti ar tikriems pinigams ar vertybiniams popieriams klastoti,
 baudžiamas bauda arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki ketverių metų.
 
-2. Tas, kas pagamino, suklastojo, įgijo, laikė arba realizavo didelį kiekį arba didelės vertės netikrų ar suklastotų Lietuvos ar kitos valstybės apyvartoje esančių ar oficialiai patvirtintų, bet į apyvartą dar neišleistų pinigų arba vertybinių popierių,
+2. Tas, kas pagamino, suklastojo, įgijo, importavo, eksportavo, gabeno, laikė arba realizavo didelį kiekį arba didelės vertės netikrų ar suklastotų Lietuvos ar kitos valstybės apyvartoje esančių ar oficialiai patvirtintų, bet į apyvartą dar neišleistų pinigų arba vertybinių popierių,
 baudžiamas laisvės atėmimu nuo trejų iki dešimties metų.
 
 3. Tas, kas gavęs kaip tikrus realizavo nedidelį kiekį žinomai netikrų ar suklastotų Lietuvos ar kitos valstybės apyvartoje esančių pinigų ar vertybinių popierių,
 baudžiamas bauda arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki dvejų metų.
 
-4. Tas, kas turėdamas teisę gaminti tikrus pinigus, tačiau pažeisdamas nustatytą pinigų gamybos tvarką ar sąlygas pagamino Lietuvos ar kitos valstybės apyvartoje esančius ar oficialiai patvirtintus, bet į apyvartą dar neišleistus pinigus, taip pat tas, kas laikė, įgijo ar realizavo tokius pinigus, žinodamas, kad jie pagaminti pažeidžiant nustatytą pinigų gamybos tvarką ar sąlygas,
+4. Tas, kas turėdamas teisę gaminti tikrus pinigus, tačiau pažeisdamas nustatytą pinigų gamybos tvarką ar sąlygas gamino Lietuvos ar kitos valstybės apyvartoje esančius ar oficialiai patvirtintus, bet į apyvartą dar neišleistus pinigus, taip pat tas, kas laikė, importavo, eksportavo, gabeno, įgijo ar realizavo tokius pinigus, žinodamas, kad jie pagaminti pažeidžiant nustatytą pinigų gamybos tvarką ar sąlygas,
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki ketverių metų.
 
 5. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
@@ -3410,6 +3412,8 @@ Straipsnio pakeitimai:
 [Nr. X-272](../pakeitimai/2005/X-272.md), 2005-06-23, Žin., 2005, Nr. 81-2945 (2005-06-30)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 [Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21, Žin., 2011, Nr. 81-3959 (2011-07-05)
+Straipsnio pakeitimai:
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
 
 214 straipsnis. Netikros elektroninės mokėjimo priemonės gaminimas, tikros elektroninės mokėjimo priemonės klastojimas ar neteisėtas disponavimas elektronine mokėjimo priemone arba jos duomenimis
 
@@ -3445,19 +3449,25 @@ Straipsnio pakeitimai:
 [Nr. IX-1992](../pakeitimai/2004/IX-1992.md), 2004-01-29, Žin., 2004, Nr. 25-760 (2004-02-14)
 [Nr. XII-702](../pakeitimai/2013/XII-702.md), 2013-12-19, paskelbta TAR 2014-01-07, i. k. 2014-00068
 
-217 straipsnis. Prekyba vertybiniais popieriais pasinaudojant viešai neatskleista informacija
+217 straipsnis. Prekyba finansinėmis priemonėmis pasinaudojant viešai neatskleista informacija
 
-1. Tas, kas žinodamas viešai neatskleistą informaciją apie esminius emitentui įvykius arba kitą viešai neatskleistą su emitentu ar jo vertybiniais popieriais susijusią informaciją tiesiogiai arba per vertybinių popierių viešosios apyvartos tarpininkus sudarė sandorį dėl šio emitento vertybinių popierių arba perdavė tokią informaciją tretiesiems asmenims, arba rekomendavo ar pasiūlė tretiesiems asmenims įsigyti ar perleisti emitento, su kuriuo buvo susijusi viešai neatskleista informacija, vertybinius popierius, jeigu dėl to buvo padaryta didelės turtinės žalos,
-baudžiamas laisvės apribojimu arba bauda, arba laisvės atėmimu iki dvejų metų.
+1. Tas, kas žinodamas viešai neatskleistą informaciją apie esminius emitentui įvykius arba kitą viešai neatskleistą su emitentu ar jo finansinėmis priemonėmis susijusią informaciją tiesiogiai ar netiesiogiai sudarė sandorį dėl šio emitento finansinių priemonių arba davė, pakeitė ar atšaukė pavedimą pirkti ar parduoti šio emitento finansines priemones, arba perdavė tokią informaciją tretiesiems asmenims, arba rekomendavo, paskatino ar pasiūlė tretiesiems asmenims įsigyti ar perleisti emitento, su kuriuo buvo susijusi viešai neatskleista informacija, finansines priemones ar pakeisti arba atšaukti pavedimą pirkti ar parduoti šio emitento finansines priemones, jeigu dėl to tas asmuo savo ar kitų asmenų naudai išvengė didelės turtinės žalos arba gavo didelės turtinės naudos, arba padarė didelės turtinės žalos emitentui ar kitam rinkos dalyviui, arba atsirado sunkių padarinių finansinių priemonių rinkai ir (ar) finansų sistemai,
+baudžiamas laisvės apribojimu arba bauda, arba laisvės atėmimu iki ketverių metų.
+
+2. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
+
+Straipsnio pakeitimai:
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
+
+218 straipsnis. Manipuliavimas finansinių priemonių rinka
+
+1. Tas, kas tiesiogiai ar netiesiogiai sudarė sandorį ar davė pavedimą pirkti ar parduoti finansines priemones arba skleidė tikrovės neatitinkančią, klaidinančią ar neišsamią informaciją apie emitentą ar jo finansines priemones, siekdamas dirbtinai padidinti ar sumažinti finansinių priemonių kainą arba sudaryti tikrovės neatitinkantį ar klaidinantį įspūdį apie finansinių priemonių pasiūlą, paklausą ar kainą, arba palaikyti neįprastą ar dirbtinę finansinių priemonių kainą, arba tiesiogiai ar netiesiogiai sudarė sandorį ar davė pavedimą pirkti ar parduoti finansines priemones pasitelkęs fiktyvias priemones ar kitokiu teisės aktų draudžiamu būdu, jeigu dėl to tas asmuo savo ar kitų asmenų naudai išvengė didelės turtinės žalos arba gavo didelės turtinės naudos, arba padarė didelės turtinės žalos emitentui ar kitam rinkos dalyviui, arba atsirado sunkių padarinių finansinių priemonių rinkai ir (ar) finansų sistemai,
+baudžiamas laisvės apribojimu arba bauda, arba laisvės atėmimu iki ketverių metų.
 
 2. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 
-218 straipsnis. Manipuliavimas vertybinių popierių kaina
-
-1. Tas, kas siekdamas dirbtinai padidinti ar sumažinti vertybinių popierių rinkos kainą skleidė tikrovės neatitinkančią ar neišsamią informaciją apie emitentą ar jo vertybinius popierius ir dėl to padarė didelės turtinės žalos,
-baudžiamas laisvės apribojimu arba bauda, arba laisvės atėmimu iki trejų metų.
-
-2. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
+Straipsnio pakeitimai:
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
 
 219 straipsnis. Mokesčių nesumokėjimas
 
@@ -3534,10 +3544,16 @@ baudžiamas laisvės atėmimu iki ketverių metų.
 
 2241 straipsnis. Sąvokų išaiškinimas
 
-Šio skyriaus 216 straipsnyje nurodytas nusikalstamu būdu gautas turtas yra tiesiogiai ar netiesiogiai iš nusikalstamos veikos gautas bet kokio pavidalo turtas.
+1. Šio skyriaus 216 straipsnyje nurodytas nusikalstamu būdu gautas turtas yra tiesiogiai ar netiesiogiai iš nusikalstamos veikos gautas bet kokio pavidalo turtas.
+
+2. Šio skyriaus 217, 218 straipsniuose nurodyta turtinė žala, turtinė nauda yra didelė, kai jos vertė viršija 250 MGL dydžio sumą.
+
+3. Šio skyriaus 217 straipsnyje nurodyta viešai neatskleista informacija suprantama taip, kaip ji apibrėžta 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 596/2014 dėl piktnaudžiavimo rinka (Piktnaudžiavimo rinka reglamentas) ir kuriuo panaikinama Europos Parlamento ir Tarybos direktyva 2003/6/EB ir Komisijos direktyvos 2003/124/EB, 2003/125/EB ir 2004/72/EB 7 straipsnio 1–4 dalyse, ir gali būti viešai atskleidžiama tik šio reglamento 17 straipsnyje nustatyta tvarka.
 
 Kodeksas papildytas straipsniu:
 [Nr. XII-702](../pakeitimai/2013/XII-702.md), 2013-12-19, paskelbta TAR 2014-01-07, i. k. 2014-00068
+Straipsnio pakeitimai:
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
 
 XXXIII SKYRIUS
 NUSIKALTIMAI IR BAUDŽIAMIEJI NUSIŽENGIMAI VALSTYBĖS TARNYBAI IR VIEŠIESIEMS INTERESAMS
@@ -5195,6 +5211,14 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XII-2433](../pakeitimai/2016/XII-2433.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17730
 
+31. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/57/ES dėl baudžiamųjų sankcijų už manipuliavimą rinka (manipuliavimo rinka direktyva) (OL 2014 L 173, p. 179).
+Papildyta punktu:
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
+
+32. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/62/ES dėl euro ir kitų valiutų apsaugos nuo padirbinėjimo baudžiamosios teisės priemonėmis, kuria pakeičiamas Tarybos pamatinis sprendimas 2000/383/TVR (OL 2014 L 151, p. 1).
+Papildyta punktu:
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
+
 Kodeksas papildytas priedu:
 [Nr. IX-2169](../pakeitimai/2004/IX-2169.md), 2004-04-27, Žin., 2004, Nr. 72-2492 (2004-04-30)
 Priedo pakeitimai:
@@ -5567,3 +5591,8 @@ Lietuvos Respublikos baudžiamojo kodekso 147 ir 157 straipsnių pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2433](../pakeitimai/2016/XII-2433.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17730
 Lietuvos Respublikos baudžiamojo kodekso 198-2, 309 straipsnių ir priedo pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
+Lietuvos Respublikos baudžiamojo kodekso 7, 213, 217, 218, 224-1 straipsnių ir priedo pakeitimo įstatymas
