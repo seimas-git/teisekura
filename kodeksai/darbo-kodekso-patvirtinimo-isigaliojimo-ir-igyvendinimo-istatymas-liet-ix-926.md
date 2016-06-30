@@ -1225,9 +1225,12 @@ Straipsnio pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XII-1616](../pakeitimai/2015/XII-1616.md), 2015-04-16, paskelbta TAR 2015-04-21, i. k. 2015-06060
 
-2. Rangovui, gavusiam informaciją iš darbdavio, kuris yra subrangovas, apie darbo sutarties su trečiosios šalies piliečiu sudarymą, pareikalavus, darbdavys turi pateikti rangovui susipažinti turimą informaciją (dokumentus), nurodytą šio straipsnio 1 dalies 2 punkte.
+2. Rangovas, gavęs informaciją iš darbdavio, kuris yra subrangovas, apie darbo sutarties su trečiosios šalies piliečiu sudarymą, turi pareikalauti, kad darbdavys pateiktų rangovui turimą informaciją (dokumentus), nurodytą (nurodytus) šio straipsnio 1 dalies 2 punkte, ją (juos) patikrinti ir, paaiškėjus, kad Lietuvos Respublikoje esantis trečiosios šalies pilietis dirba nelegaliai, nedelsdamas pranešti apie tai bent vienai nelegalaus darbo kontrolę vykdančiai institucijai (Valstybinei darbo inspekcijai, Valstybinei mokesčių inspekcijai prie Lietuvos Respublikos finansų ministerijos, Finansinių nusikaltimų tyrimo tarnybai prie Vidaus reikalų ministerijos arba Policijos departamentui prie Vidaus reikalų ministerijos).
+TAR pastaba. 2 dalis taikoma, kai nelegaliai Lietuvos Respublikoje esantys trečiųjų šalių piliečiai įdarbinami po įstatymo Nr. XII-2436 įsigaliojimo dienos (2016-07-01).
 Papildyta straipsnio dalimi:
 [Nr. XII-1616](../pakeitimai/2015/XII-1616.md), 2015-04-16, paskelbta TAR 2015-04-21, i. k. 2015-06060
+Straipsnio dalies pakeitimai:
+[Nr. XII-2436](../pakeitimai/2016/XII-2436.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17709
 
 3. Darbdavys, įvykdęs šio straipsnio 1 dalyje nurodytas pareigas, nelaikomas pažeidusiu šio Kodekso 98 straipsnio 1 dalies 4 punktą, išskyrus atvejus, kai jis žinojo, kad dokumentas, suteikiantis teisę būti ar gyventi Lietuvos Respublikoje, buvo suklastotas.
 Straipsnio dalies numeracijos pakeitimas:
@@ -1360,14 +1363,6 @@ Straipsnio pakeitimai:
 109 straipsnis. Terminuota darbo sutartis
 
 1. Terminuota darbo sutartis gali būti sudaroma tam tikram laikui arba tam tikrų darbų atlikimo laikui, bet ne ilgiau kaip penkeriems metams.
-
-2. Neleidžiama sudaryti terminuotos darbo sutarties, jeigu darbas yra nuolatinio pobūdžio, išskyrus atvejus, kai tai nustato įstatymai ar kolektyvinės sutartys arba kai darbuotojas priimamas į naujai steigiamą darbo vietą.
-TAR pastaba. Pagal Darbo kodekso 109 straipsnio 2 dalį (toliau – Darbo kodekso 109 straipsnio 2 dalis) terminuotas darbo sutartis nuolatinio pobūdžio darbui galima sudaryti tik po įstatymo Nr. XI-927 įsigaliojimo įsteigtoms naujoms darbo vietoms. Naujai įsteigtomis darbo vietomis nelaikomos tokios darbo vietos, kurios po įstatymo Nr. XI-927 įsigaliojimo steigiamos tokiam pačiam darbui atlikti panaikinant buvusias darbo vietas.
-Terminuotų darbo sutarčių, sudaromų pagal Darbo kodekso 109 straipsnio 2 dalį naujai įsteigtoms darbo vietoms, skaičius įmonėje, įstaigoje, organizacijoje negali viršyti 50 procentų visų įmonės, įstaigos, organizacijos darbo vietų (pareigybių) skaičiaus.
-Terminuota darbo sutartis pagal Darbo kodekso 109 straipsnio 2 dalį naujai įsteigtai darbo vietai negali būti sudaryta su toje pačioje įmonėje, įstaigoje, organizacijoje dirbusiu darbuotoju, su kuriuo darbo sutartis buvo nutraukta pagal Darbo kodekso 125 ar 129 straipsnį įsigaliojus šiam įstatymui.
-Terminuotos darbo sutartys pagal Darbo kodekso 109 straipsnio 2 dalį naujai įsteigtoms darbo vietoms gali būti sudaromos ne ilgesniam laikui kaip iki 2015 m. liepos 31 d. Darbo santykiams pagal tokią terminuotą darbo sutartį tęsiantis po 2015 m. liepos 31 d., darbo sutartis tampa neterminuota darbo sutartimi.
-Darbo sutartys su namudininkais, sudarytos iki šio įstatymo Nr. XI-927 įsigaliojimo, tęsiasi toliau ir joms taikomos nuotolinio darbo sutarties nuostatos.
-2 dalies redakcija nuo 2015-08-01:
 
 2. Neleidžiama sudaryti terminuotos darbo sutarties, jeigu darbas yra nuolatinio pobūdžio, išskyrus atvejus, kai tai nustato įstatymai ar kolektyvinės sutartys.
 
@@ -2284,11 +2279,6 @@ Atšaukti iš kasmetinių atostogų leidžiama tik darbuotojo sutikimu. Nepanaud
 2. Jeigu šio straipsnio 1 dalyje nustatytos arba kitos priežastys, dėl kurių kasmetinės atostogos negali būti panaudotos, atsirado iki kasmetinių atostogų pradžios, darbuotojui susitarus su administracija kasmetinės atostogos perkeliamos kitam laikui. Jei tokios priežastys atsirado kasmetinių atostogų metu, kasmetinės atostogos pratęsiamos atitinkamą dienų skaičių arba darbuotojui susitarus su administracija nepanaudotų kasmetinių atostogų dalis perkeliama į kitą laiką.
 
 3. Perkeltos kasmetinės atostogos paprastai suteikiamos tais pačiais darbo metais. Darbuotojo prašymu arba sutikimu nepanaudotų kasmetinių atostogų dalis gali būti perkeliama ir pridedama prie kitų darbo metų kasmetinių atostogų.
-
-175 straipsnis. Nepanaudotų kasmetinių atostogų suteikimas atleidžiant iš darbo
-
-Atleidžiant darbuotoją iš darbo (išskyrus atvejus, kai atleidžiama dėl jo paties kaltės), nepanaudotos kasmetinės atostogos jo pageidavimu suteikiamos nukeliant atleidimo datą. Tokiu atveju atleidimo iš darbo diena yra laikoma kita diena po kasmetinių atostogų pabaigos dienos.
-Straipsnio redakcija nuo 2015-12-01:
 
 175 straipsnis. Nepanaudotų kasmetinių atostogų suteikimas atleidžiant iš darbo
 
@@ -3886,3 +3876,8 @@ Lietuvos Respublikos darbo kodekso 98 ir 98-1 straipsnių pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1712](../pakeitimai/2015/XII-1712.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08052
 Lietuvos Respublikos darbo kodekso 281 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2436](../pakeitimai/2016/XII-2436.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17709
+Lietuvos Respublikos darbo kodekso 98-1 straipsnio pakeitimo įstatymas
