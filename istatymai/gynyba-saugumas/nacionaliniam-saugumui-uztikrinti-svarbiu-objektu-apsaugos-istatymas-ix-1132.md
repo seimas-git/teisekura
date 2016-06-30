@@ -122,7 +122,7 @@ Straipsnio pakeitimai:
 
 6) akcinė bendrovė LITGRID AB;
 
-7) akcinė bendrovė AB LESTO;
+7) akcinė bendrovė „Energijos skirstymo operatorius“;
 
 8) akcinė bendrovė „Klaipėdos nafta“;
 
@@ -130,7 +130,12 @@ Straipsnio pakeitimai:
 
 10) suskystintų gamtinių dujų terminalo operatorius;
 
-11) suskystintų gamtinių dujų terminalo projekto įgyvendinimo bendrovė.
+11) suskystintų gamtinių dujų terminalo projekto įgyvendinimo bendrovė;
+
+12) akcinė bendrovė Giraitės ginkluotės gamykla.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-2593](../../pakeitimai/2016/XII-2593.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20670
 
 2. Strateginę reikšmę nacionaliniam saugumui turi įrenginiai, sudarantys 110 kV ir aukštesnės įtampos elektros perdavimo tinklą ir naftos terminalas, esantis Klaipėdos valstybinio jūrų uosto teritorijoje, bei jų priklausiniai. Šie įrenginiai gali priklausyti nuosavybės teise arba būti naudojami valstybės, valstybės (tiesiogiai arba netiesiogiai) kontroliuojamų juridinių asmenų arba kitų nacionalinio saugumo interesus atitinkančių subjektų.
 
@@ -148,21 +153,18 @@ Straipsnio pakeitimai:
 
 1) akcinė bendrovė „ORLEN Lietuva“;
 
-2) akcinė bendrovė „Lietuvos dujos“;
+2) projekto įgyvendinimo bendrovė, numatyta Branduolinės (atominės) elektrinės įstatyme;
 
-3) projekto įgyvendinimo bendrovė, numatyta Branduolinės (atominės) elektrinės įstatyme;
+3) akcinė bendrovė TEO LT, AB;
 
-4) akcinė bendrovė TEO LT, AB;
+4) akcinė bendrovė „Achema“;
 
-5) akcinė bendrovė „Achema“;
+5) vandens tiekimo ir nuotekų šalinimo paslaugas teikiančios įmonės pagal Vyriausybės patvirtintą sąrašą;
 
-6) vandens tiekimo ir nuotekų šalinimo paslaugas teikiančios įmonės pagal Vyriausybės patvirtintą sąrašą;
+6) akcinė bendrovė AB „Amber Grid.
 
-7) akcinė bendrovė Giraitės ginkluotės gamykla.
-
-8) akcinė bendrovė AB „Amber Grid.
-Papildyta straipsnio punktu:
-[Nr. XII-853](../../pakeitimai/2014/XII-853.md), 2014-04-24, paskelbta TAR 2014-04-29, i. k. 2014-04861
+Straipsnio dalies pakeitimai:
+[Nr. XII-2593](../../pakeitimai/2016/XII-2593.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20670
 
 2. Vandens tiekimo ir nuotekų šalinimo paslaugas teikiančios įmonės, nurodytos šio straipsnio 1 dalies 6 punkte, nuosavybės teise turi priklausyti valstybei ar savivaldybei arba valstybei ar savivaldybei turi priklausyti daugiau kaip 3/4 balsų visuotiniame akcininkų susirinkime suteikiančių šių įmonių akcijų.
 
@@ -365,3 +367,8 @@ Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2396](../../pakeitimai/2016/XII-2396.md), 2016-06-02, paskelbta TAR 2016-06-15, i. k. 2016-16847
 Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo Nr. IX-1132 3 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2593](../../pakeitimai/2016/XII-2593.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20670
+Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo Nr. IX-1132 4 ir 5 straipsnių pakeitimo įstatymas
