@@ -18,7 +18,9 @@ BENDROSIOS NUOSTATOS
 
 2. Asmuo, ištremtas iš okupuotos Lietuvos Respublikos iki 1990 m. kovo 11 d., – iki 1940 m. birželio 15 d. Lietuvos Respublikos pilietybę turėjęs asmuo ar jo palikuonis, kurie 1940 m. birželio 15 d. – 1990 m. kovo 11 d. okupacinių režimų institucijų arba teismų sprendimais buvo prievarta iškeldinti iš Lietuvos dėl pasipriešinimo okupaciniams režimams, politinių, socialinių ar kilmės motyvų.
 
-3. Asmuo, pasitraukęs iš Lietuvos iki 1990 m. kovo 11 d., – iki 1940 m. birželio 15 d. Lietuvos Respublikos pilietybę turėjęs asmuo ar jo palikuonis, iki 1990 m. kovo 11 d. išvykę iš dabartinės Lietuvos Respublikos teritorijos nuolat gyventi į kitą valstybę, jeigu 1990 m. kovo 11 d. jų nuolatinė gyvenamoji vieta buvo ne Lietuvoje.
+3. Asmuo, išvykęs iš Lietuvos iki 1990 m. kovo 11 d., – iki 1940 m. birželio 15 d. Lietuvos Respublikos pilietybę turėjęs asmuo ar jo palikuonis, iki 1990 m. kovo 11 d. išvykę iš dabartinės Lietuvos Respublikos teritorijos nuolat gyventi į kitą valstybę, jeigu 1990 m. kovo 11 d. jų nuolatinė gyvenamoji vieta buvo ne Lietuvoje. Ši sąvoka neapima asmenų, kurie po 1940 m. birželio 15 d. išvyko iš Lietuvos teritorijos į buvusią Sovietų Sąjungos teritoriją.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2473](../../pakeitimai/2016/XII-2473.md), 2016-06-23, paskelbta TAR 2016-07-05, i. k. 2016-18828
 
 4. Kitos valstybės pilietis – asmuo, turintis kitos valstybės, ne Lietuvos Respublikos, pilietybę.
 
@@ -117,9 +119,13 @@ Lietuvos Respublikos pilietis gali būti kartu ir kitos valstybės pilietis, jei
 Straipsnio punkto pakeitimai:
 [Nr. XII-2050](../../pakeitimai/2015/XII-2050.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18859
 
-2) yra asmuo, ištremtas iš okupuotos Lietuvos Respublikos iki 1990 m. kovo 11 d. ir įgijęs kitos valstybės pilietybę;
+2) yra asmuo, ištremtas iš okupuotos Lietuvos Respublikos iki 1990 m. kovo 11 d.;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2473](../../pakeitimai/2016/XII-2473.md), 2016-06-23, paskelbta TAR 2016-07-05, i. k. 2016-18828
 
-3) yra asmuo, pasitraukęs iš Lietuvos iki 1990 m. kovo 11 d. ir įgijęs kitos valstybės pilietybę;
+3) yra asmuo, išvykęs iš Lietuvos iki 1990 m. kovo 11 d.;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2473](../../pakeitimai/2016/XII-2473.md), 2016-06-23, paskelbta TAR 2016-07-05, i. k. 2016-18828
 
 4) yra šio straipsnio 2 ar 3 punkte nurodyto asmens palikuonis;
 
@@ -863,3 +869,8 @@ Lietuvos Respublikos pilietybės įstatymo Nr. XI-1196 7 ir 24 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2210](../../pakeitimai/2015/XII-2210.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00364
 Lietuvos Respublikos pilietybės įstatymo Nr. XI-1196 2, 5, 7, 20, 21, 24, 26, 30, 31, 32, 36, 42 straipsnių pakeitimo ir Įstatymo papildymo 9-1, 41-1 straipsniais įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2473](../../pakeitimai/2016/XII-2473.md), 2016-06-23, paskelbta TAR 2016-07-05, i. k. 2016-18828
+Lietuvos Respublikos pilietybės įstatymo Nr. XI-1196 2 ir 7 straipsnių pakeitimo įstatymas
