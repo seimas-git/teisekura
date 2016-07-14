@@ -8833,7 +8833,9 @@ Straipsnio pakeitimai:
 
 690 straipsnis. Turto priklausymo skolininkui nustatymas
 
-1. Jeigu išieškojimas nukreipiamas į nekilnojamąjį bei kitą nustatyta tvarka registruojamą turtą, antstolis nustato, ar visas šis turtas priklauso skolininkui, kokia yra tikroji to turto vertė, taip pat ar turtas neįkeistas hipotekos įstaigoje, ar neareštuotas ir kokie yra jam nustatyti apribojimai.
+1. Jeigu išieškojimas nukreipiamas į nekilnojamąjį bei kitą nustatyta tvarka registruojamą turtą, antstolis nustato, ar visas šis turtas priklauso skolininkui, kokia yra tikroji to turto vertė, taip pat ar turtas neįkeistas, ar neareštuotas ir kokie yra jam nustatyti apribojimai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2543](../pakeitimai/2016/XII-2543.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20311
 
 2. Prieš pradedant realizuoti šio straipsnio 1 dalyje nurodytą turtą, vykdomojoje byloje iš atitinkamos registro įstaigos turi būti gauti rašytiniai duomenys apie realizuojamo turto priklausymą skolininkui ir tam turtui uždėtus apribojimus.
 
@@ -10526,3 +10528,8 @@ Lietuvos Respublikos civilinio proceso kodekso 385, 390, 392, 399, 444, 448, 453
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2410](../pakeitimai/2016/XII-2113.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15665
 Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pakeitimo įstatymo Nr. XII-1772 2 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2543](../pakeitimai/2016/XII-2543.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20311
+Lietuvos Respublikos civilinio proceso kodekso 690 straipsnio pakeitimo įstatymas
