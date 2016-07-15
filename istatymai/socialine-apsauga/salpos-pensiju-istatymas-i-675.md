@@ -19,9 +19,12 @@ BENDROSIOS NUOSTATOS
 
 2. Šis įstatymas nustato valstybinių šalpos išmokų (toliau – šalpos išmokos) rūšis, šių išmokų finansavimo šaltinį, teisę į šalpos išmokas turinčius asmenis, šių išmokų skyrimo ir mokėjimo sąlygas bei tvarką.
 
-3. Šis įstatymas taikomas nuolat Lietuvos Respublikoje gyvenantiems asmenims, išskyrus šio įstatymo 9 straipsnio 4 dalyje numatytus atvejus.
+3. Šis įstatymas taikomas Europos Sąjungos valstybių narių ar Europos ekonominės erdvės susitarimą sudariusių valstybių piliečiams ir jų šeimų nariams, nuolat Lietuvos Respublikoje gyvenantiems užsieniečiams, Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaravusiems gyvenamąją vietą Lietuvos Respublikoje (neturintiems gyvenamosios vietos – įtrauktiems į gyvenamosios vietos neturinčių asmenų apskaitą pagal savivaldybę, kurios teritorijoje gyvena), asmenims, kuriems, vadovaujantis Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentais, turi būti taikomas šis įstatymas.
 
-4. Nuolat Lietuvos Respublikoje gyvenančiais asmenimis laikomi Lietuvos Respublikos piliečiai, kurių duomenys apie gyvenamąją vietą Lietuvos Respublikoje, o neturinčių gyvenamosios vietos – duomenys apie savivaldybę, kurioje jie gyvena, yra įrašyti į Lietuvos Respublikos gyventojų registrą, taip pat nuolat Lietuvos Respublikoje gyvenantys užsieniečiai.
+4. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
+
+Straipsnio pakeitimai:
+[Nr. XII-2506](../../pakeitimai/2016/XII-2506.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20643
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -462,6 +465,17 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
 
+Lietuvos Respublikos
+valstybinių šalpos išmokų įstatymo
+priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+1. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis (OL 2014 L 128, p. 8).
+
+Papildyta priedu:
+[Nr. XII-2506](../../pakeitimai/2016/XII-2506.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20643
+
 Pakeitimai:
 
 1.
@@ -533,3 +547,8 @@ Lietuvos Respublikos valstybinių šalpos išmokų įstatymo 4 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-906](../../pakeitimai/2014/XII-906.md), 2014-06-03, paskelbta TAR 2014-06-11, i. k. 2014-07399
 Lietuvos Respublikos valstybinių šalpos išmokų įstatymo Nr. I-675 15 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2506](../../pakeitimai/2016/XII-2506.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20643
+Lietuvos Respublikos valstybinių šalpos išmokų įstatymo Nr. I-675 pakeitimo įstatymas
