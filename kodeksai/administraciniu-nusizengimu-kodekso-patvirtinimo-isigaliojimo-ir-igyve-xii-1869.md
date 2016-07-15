@@ -235,9 +235,10 @@ APLINKYBĖS, KAI ASMUO NETRAUKIAMAS ADMINISTRACINĖN ATSAKOMYBĖN
 
 12 straipsnis. Mažai pavojinga veika
 
-1. Jeigu padaryta mažai pavojinga administracinio nusižengimo požymių turinti veika ir šio kodekso 22 straipsnio 2 dalies 1 punkte nurodytą administracinės nuobaudos paskirtį galima įgyvendinti netraukiant asmens administracinėn atsakomybėn, teisę pradėti administracinio nusižengimo teiseną turintis pareigūnas gali jos nepradėti ir pareikšti asmeniui žodinę pastabą. Šio straipsnio nuostatos gali būti taikomos asmeniui padarius šio kodekso 79 straipsnio 5 dalyje, 108 straipsnyje, 124 straipsnio 1 dalyje, 146 straipsnio 1 dalyje, 152 straipsnio 1 dalyje, 153 straipsnio 1 dalyje, 154 straipsnio 1 dalyje, 155 straipsnio 1 dalyje, 212 straipsnio 1 dalyje, 228 straipsnyje, 247 straipsnio 1 ir 2 dalyse, 278 straipsnyje, 279 straipsnio 1 dalyje, 283 straipsnyje, 284 straipsnio 1 dalyje, 287 straipsnyje, 294 straipsnio 1 ir 2 dalyse, 295 straipsnio 3 dalyje, 296 straipsnio 1 dalyje, 297 straipsnio 1 dalyje, 299 straipsnio 1 dalyje, 305 straipsnio 1 ir 4 dalyse, 340 straipsnyje, 346 straipsnio 1 dalyje, 366 straipsnio 1 dalyje, 368 straipsnio 1 dalyje, 373 straipsnio 1 dalyje, 375 straipsnio 1 dalyje, 402, 404 straipsniuose, 406 straipsnio 6 dalyje, 409 straipsnyje, 413 straipsnio 1 dalyje, 416 straipsnio 1 dalyje, 417 straipsnio 8 dalyje, 428 straipsnio 6 dalyje, 445 straipsnio 1 dalyje, 477 straipsnio 1, 3 ir 5 dalyse, 492 straipsnio 1 dalyje, 519 straipsnio 1 dalyje, 520 straipsnyje, 523 straipsnio 1 dalyje, 525 straipsnio 1 dalyje, 526 straipsnio 1 dalyje, 528 straipsnio 1 dalyje, 530 straipsnio 1 dalyje, 548 straipsnio 3 dalyje numatytų administracinių nusižengimų požymių turinčias veikas.
+1. Jeigu padaryta mažai pavojinga administracinio nusižengimo požymių turinti veika ir šio kodekso 22 straipsnio 2 dalies 1 punkte nurodytą administracinės nuobaudos paskirtį galima įgyvendinti netraukiant asmens administracinėn atsakomybėn, teisę pradėti administracinio nusižengimo teiseną turintis pareigūnas gali jos nepradėti ir pareikšti asmeniui žodinę pastabą. Šio straipsnio nuostatos gali būti taikomos asmeniui padarius šio kodekso 108 straipsnyje, 152 straipsnio 1 dalyje, 153 straipsnio 1 dalyje, 154 straipsnio 1 dalyje, 155 straipsnio 1 dalyje, 212 straipsnio 1 dalyje, 228 straipsnyje, 247 straipsnio 1 ir 2 dalyse, 278 straipsnyje, 279 straipsnio 1 dalyje, 283 straipsnyje, 284 straipsnio 1 dalyje, 287 straipsnyje, 294 straipsnio 1 ir 2 dalyse, 295 straipsnio 3 dalyje, 296 straipsnio 1 dalyje, 297 straipsnio 1 dalyje, 299 straipsnio 1 dalyje, 305 straipsnio 1 ir 4 dalyse, 340 straipsnyje, 346 straipsnio 1 dalyje, 366 straipsnio 1 dalyje, 368 straipsnio 1 dalyje, 373 straipsnio 1 dalyje, 375 straipsnio 1 dalyje, 402, 404 straipsniuose, 406 straipsnio 6 dalyje, 409 straipsnyje, 413 straipsnio 1 dalyje, 416 straipsnio 1 dalyje, 417 straipsnio 8 dalyje, 428 straipsnio 6 dalyje, 445 straipsnio 1 dalyje, 492 straipsnio 1 dalyje, 519 straipsnio 1 dalyje, 520 straipsnyje, 523 straipsnio 1 dalyje, 525 straipsnio 1 dalyje, 526 straipsnio 1 dalyje, 528 straipsnio 1 dalyje, 530 straipsnio 1 dalyje numatytų administracinių nusižengimų požymių turinčias veikas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2560](../pakeitimai/2016/XII-2530.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20297
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 2. Kriterijus, kuriais vadovaujantis šio straipsnio 1 dalyje numatytas administracinis nusižengimas laikomas mažai pavojingu, nustato institucijų, kurių pareigūnai turi teisę pradėti administracinio nusižengimo teiseną, vadovai.
 
@@ -358,7 +359,9 @@ ADMINISTRACINĖS NUOBAUDOS IR ADMINISTRACINIO POVEIKIO PRIEMONĖS
 
 28 straipsnis. Asmeniui suteiktos specialiosios teisės atėmimas
 
-1. Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą, teisės dirbti skrydžių vadovu, teisės medžioti arba teisės užsiimti žvejyba, teisės eiti žvejybos laivo kapitono pareigas, teisės vairuoti vidaus vandenų transporto priemones, teisės valdyti geležinkelių riedmenis, teisės naudoti arba įvežti aparatūrą, įrenginius, radijo siuntimo, radijo ryšio slopinimo arba radijo stebėsenos įrenginius, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla, teisės eiti tam tikras pareigas jūrų laive) atėmimas yra administracinio poveikio priemonė, kurią kartu su administracine nuobauda skiria teismas ar ne teismo tvarka administracinio nusižengimo bylą nagrinėjanti institucija (pareigūnas), jeigu naudodamasis šia teise asmuo padarė administracinį nusižengimą. Specialiosios teisės atėmimo terminas skaičiuojamas metais ir mėnesiais. Surašant administracinį nurodymą, siūlomas specialiosios teisės atėmimo terminas gali būti skaičiuojamas dienomis.
+1. Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą, teisės dirbti skrydžių vadovu, teisės medžioti, teisės vairuoti vidaus vandenų transporto priemones, teisės valdyti geležinkelių riedmenis, teisės naudoti arba įvežti aparatūrą, įrenginius, radijo siuntimo, radijo ryšio slopinimo arba radijo stebėsenos įrenginius, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla, teisės eiti tam tikras pareigas jūrų laive) atėmimas yra administracinio poveikio priemonė, kurią kartu su administracine nuobauda skiria teismas ar ne teismo tvarka administracinio nusižengimo bylą nagrinėjanti institucija (pareigūnas), jeigu naudodamasis šia teise asmuo padarė administracinį nusižengimą. Specialiosios teisės atėmimo terminas skaičiuojamas metais ir mėnesiais. Surašant administracinį nurodymą, siūlomas specialiosios teisės atėmimo terminas gali būti skaičiuojamas dienomis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 2. Asmeniui suteiktos specialiosios teisės atėmimas gali būti skiriamas, kai tai numatyta šio kodekso specialiosios dalies straipsnyje, nustatančiame administracinę atsakomybę už asmens padarytą veiką.
 
@@ -374,7 +377,7 @@ ADMINISTRACINĖS NUOBAUDOS IR ADMINISTRACINIO POVEIKIO PRIEMONĖS
 
 3. Turto konfiskavimas gali būti skiriamas, kai tai numatyta šio kodekso specialiosios dalies straipsnyje, nustatančiame administracinę atsakomybę už asmens padarytą veiką. Daiktai, kurių apyvarta uždrausta, konfiskuojami visais atvejais.
 
-4. Už šio kodekso 47 straipsnyje, 60 straipsnio 3 dalyje, 65, 122, 125, 127, 142, 208 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 211 straipsnio 2 dalyje, 213 straipsnio 1, 2, 3, 4, 6, 7 dalyse, 215 straipsnio 3, 4 dalyse, 218, 240, 245, 272, 273, 274 straipsniuose, 290 straipsnio 2, 3, 5, 6, 7, 8 dalyse, 291 straipsnio 1, 2, 4, 5, 6 dalyse, 293 straipsnio 3 dalyje, 299 straipsnio 2, 4 dalyse, 346 straipsnyje, 423 straipsnio 3 dalyje, 426 straipsnio 1, 2, 4, 5 dalyse, 427, 464, 465, 466, 467, 468, 470 straipsniuose, 473 straipsnio 4 dalyje, 474 straipsnio 4 dalyje, 475, 524 straipsniuose numatytų administracinių nusižengimų padarymą gali būti konfiskuojamas ir ne pažeidėjui nuosavybės teise priklausantis šio straipsnio 2 dalyje nurodytas turtas, jeigu:
+4. Už šio kodekso 47 straipsnyje, 60 straipsnio 3 dalyje, 65, 122, 125, 127, 142, 208 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 211 straipsnio 2 dalyje, 213 straipsnio 1, 2, 3, 4, 6, 7 dalyse, 215 straipsnio 3, 4 dalyse, 218, 240, 245, 272, 273, 274 straipsniuose, 290 straipsnio 2, 3, 5, 6, 7, 8 dalyse, 291 straipsnio 1, 2, 4, 6, 7 dalyse, 293 straipsnio 3 dalyje, 299 straipsnio 2, 3, 4, 5 dalyse, 346 straipsnyje, 423 straipsnio 3 dalyje, 426 straipsnio 1, 2, 4, 5 dalyse, 427, 464, 465, 466, 467, 468, 470 straipsniuose, 473 straipsnio 4 dalyje, 474 straipsnio 4 dalyje, 475, 524 straipsniuose numatytų administracinių nusižengimų padarymą gali būti konfiskuojamas ir ne pažeidėjui nuosavybės teise priklausantis šio straipsnio 2 dalyje nurodytas turtas, jeigu:
 
 1) perleisdamas turtą pažeidėjui ar kitiems asmenims, šis asmuo žinojo, kad šis turtas bus naudojamas administraciniam nusižengimui daryti;
 
@@ -388,6 +391,7 @@ ADMINISTRACINĖS NUOBAUDOS IR ADMINISTRACINIO POVEIKIO PRIEMONĖS
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-2254](../pakeitimai/2016/XII-2254.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06343
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 30 straipsnis. Įpareigojimas dalyvauti alkoholizmo ir narkomanijos prevencijos, ankstyvosios intervencijos, sveikatos priežiūros, resocializacijos, bendravimo su vaikais tobulinimo, smurtinio elgesio keitimo ar kitose programose (kursuose)
 
@@ -3824,10 +3828,10 @@ užtraukia baudą nuo aštuonių šimtų iki vieno tūkstančio aštuonių šimt
 
 291 straipsnis. Mėgėjų žvejybą reglamentuojančių teisės aktų pažeidimas
 
-1. Mėgėjų žvejybos taisyklių ir kitų mėgėjų žvejybą reglamentuojančių teisės aktų pažeidimas
+1. Mėgėjų žvejybos taisyklių pažeidimas, išskyrus šio straipsnio 4 ir 5 dalyse numatytus nusižengimus,
 užtraukia įspėjimą arba baudą nuo dešimt iki šešiasdešimt eurų.
 
-2. Limituotos žvejybos reguliavimo priemonių ir sąlygų pažeidimas, išskyrus šio straipsnio 5 dalyje numatytą pažeidimą,
+2. Limituotos žvejybos reguliavimo priemonių ir sąlygų pažeidimas, išskyrus šio straipsnio 7 dalyje numatytą pažeidimą,
 užtraukia baudą nuo devyniasdešimt iki vieno šimto septyniasdešimt eurų.
 
 3. Limituotos žvejybos reguliavimo priemonių ir sąlygų, nustatytų žvejybos ploto naudotojui žuvininkystės vandens telkinyje, kuriame jis turi leidimą naudoti žvejybos plotą, pažeidimas
@@ -3836,13 +3840,19 @@ užtraukia baudą nuo vieno šimto dvidešimt iki dviejų šimtų dvidešimt eur
 4. Mėgėjų žvejybos taisyklių pažeidimas, padarytas panaudojant draudžiamus žvejybos įrankius ar draudžiamu būdu (išskyrus elektros energiją ir ultragarsą),
 užtraukia baudą nuo vieno šimto dvidešimt iki trijų šimtų eurų.
 
-5. Neteisėtas žvejybos įrankių (išskyrus elektros arba ultragarso žvejybos prietaisus), kuriuos naudoti draudžiama pagal teisės aktus, gaminimas, realizavimas, įsigijimas arba laikymas
+5. Mėgėjų žvejybos būdu sužvejotų žuvų ir iš jų pagamintų produktų pardavimas ar supirkimas
+užtraukia baudą nuo devyniasdešimt iki dviejų šimtų devyniasdešimt eurų.
+
+6. Neteisėtas žvejybos įrankių (išskyrus elektros arba ultragarso žvejybos prietaisus), kuriuos naudoti draudžiama pagal teisės aktus, gaminimas, realizavimas, įsigijimas arba laikymas
 užtraukia baudą nuo šešiasdešimt iki dviejų šimtų eurų.
 
-6. Limituotos lašišų, šlakių, margųjų upėtakių ir kiršlių žvejybos reguliavimo priemonių ir sąlygų pažeidimas
+7. Limituotos lašišų, šlakių, margųjų upėtakių ir kiršlių žvejybos reguliavimo priemonių ir sąlygų pažeidimas
 užtraukia baudą nuo dviejų šimtų penkiasdešimt iki penkių šimtų penkiasdešimt eurų.
 
-7. Už šio straipsnio 1, 2 dalyse numatytus administracinius nusižengimus gali būti skiriamas administracinio nusižengimo padarymo įrankių ir priemonių konfiskavimas. Už šio straipsnio 4, 5, 6 dalyse numatytus administracinius nusižengimus privaloma skirti administracinio nusižengimo padarymo įrankių ir priemonių konfiskavimą.
+8. Už šio straipsnio 1, 2 dalyse numatytus administracinius nusižengimus gali būti skiriamas administracinio nusižengimo padarymo įrankių ir priemonių konfiskavimas. Už šio straipsnio 4, 6, 7 dalyse numatytus administracinius nusižengimus privaloma skirti administracinio nusižengimo padarymo įrankių ir priemonių konfiskavimą.
+
+Straipsnio pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 292 straipsnis. Privačių žuvininkystės vandens telkinių naudojimo nuostatų, leidime naudoti žvejybos plotą nurodytų sąlygų ir žuvivaisos žuvininkystės vandens telkiniuose nuostatų pažeidimas
 
@@ -3874,18 +3884,16 @@ užtraukia baudą nuo aštuonių šimtų iki vieno tūkstančio aštuonių šimt
 
 6. Už šio straipsnio 3 dalyje numatytą administracinį nusižengimą privaloma skirti žvejybos įrankių konfiskavimą.
 
-294 straipsnis. Integruotos žuvininkystės duomenų sistemos valdymo pažeidimas
+294 straipsnis. Žuvininkystės duomenų teikimo ir žuvininkystės duomenų valstybės informacinės sistemos naudojimo reikalavimų pažeidimas
 
-1. Lietuvos Respublikos žvejybos laivų įtraukimo į žvejojančių jūrų vandenyse laivų duomenų sistemą nuostatų pažeidimas
-užtraukia baudą nuo trisdešimt iki vieno šimto keturiasdešimt eurų.
-
-2. Palydovinio ryšio Lietuvos Respublikos žvejybos laivų stebėjimo sistemos naudojimo nuostatų pažeidimas
+1. Palydovinio ryšio Lietuvos Respublikos žvejybos laivų stebėjimo sistemos naudojimo reikalavimų pažeidimas
 užtraukia baudą laivų kapitonams ir (ar) juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo šešiasdešimt iki vieno tūkstančio penkių šimtų eurų.
 
-3. Ekonominių ir biologinių duomenų ir informacijos apie žuvų išteklių naudojimą ir žuvų perdirbimą neteikimas arba neteisingų duomenų pateikimas
+2. Ekonominių ir biologinių duomenų ir informacijos apie žuvų išteklių naudojimą ir žuvų perdirbimą neteikimas arba neteisingų duomenų pateikimas
 užtraukia baudą nuo dvidešimt iki šešių šimtų eurų.
 
-4. Už šio straipsnio 1, 2 dalyse numatytus administracinius nusižengimus gali būti skiriamas teisės užsiimti žvejyba atėmimas nuo šešių mėnesių iki dvejų metų.
+Straipsnio pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 295 straipsnis. Verslinės žvejybos tvarkos pažeidimas
 
@@ -3898,9 +3906,10 @@ užtraukia baudą nuo vieno šimto septyniasdešimt iki trijų šimtų penkiasde
 3. Verslinės žvejybos jūrų vandenyse tvarkos pažeidimas
 užtraukia įspėjimą arba baudą laivų kapitonams ir (ar) juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo šešiasdešimt iki trijų šimtų eurų.
 
-4. Už šio straipsnio 1, 3 dalyse numatytus administracinius nusižengimus gali būti skiriamas teisės užsiimti žvejyba atėmimas nuo trijų iki šešių mėnesių. Už šio straipsnio 2 dalyje numatytą administracinį nusižengimą privaloma skirti teisės užsiimti žvejyba atėmimą nuo šešių mėnesių iki dvejų metų.
+4. Už šiame straipsnyje numatytus administracinius nusižengimus gali būti skiriamas nusižengimo padarymo įrankių ir priemonių konfiskavimas.
 
-5. Už šio straipsnio 1, 2, 3 dalyse numatytus administracinius nusižengimus gali būti skiriamas nusižengimo padarymo įrankių ir priemonių konfiskavimas.
+Straipsnio pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 296 straipsnis. Specialiosios žvejybos tvarkos pažeidimas
 
@@ -3919,7 +3928,9 @@ užtraukia įspėjimą arba baudą laivų kapitonams, asmenims arba juridinių a
 
 2. Šio straipsnio reikalavimai netaikomi vidaus vandenų žvejybos produktams.
 
-3. Už šio straipsnio 1 dalyje numatytą administracinį nusižengimą gali būti skiriamas teisės užsiimti žvejyba atėmimas nuo trijų iki šešių mėnesių.
+3. Neteko galios nuo 2016-07-16
+Straipsnio dalies naikinimas:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 298 straipsnis. Pirminio žvejybos produktų pardavimo ir supirkimo nuostatų pažeidimas
 
@@ -3927,23 +3938,29 @@ Pirminio žvejybos produktų pardavimo ir supirkimo nuostatų pažeidimas
 
 užtraukia įspėjimą arba baudą nuo vieno šimto keturiasdešimt iki trijų šimtų eurų.
 
-299 straipsnis. Su žvejybos produktų sandėliavimu, vežimu, perdirbimu, pardavimu ir supirkimu susiję pažeidimai, atstovaujančiosios žvejybos produktų gamintojų organizacijos arba atstovaujančiosios akvakultūros produktų gamintojų organizacijos nustatytų gamybos ir prekybos nuostatų pažeidimas
+299 straipsnis. Su žvejybos produktų gamyba, laikymu, vežimu, perdirbimu, pardavimu ir supirkimu susiję pažeidimai, atstovaujančiosios žvejybos produktų gamintojų organizacijos arba atstovaujančiosios akvakultūros produktų gamintojų organizacijos nustatytų gamybos ir prekybos, žuvininkystės produktų atsekamumo nuostatų pažeidimas
 
 1. Atstovaujančiosios žvejybos produktų gamintojų organizacijos arba atstovaujančiosios akvakultūros produktų gamintojų organizacijos nustatytų gamybos ir prekybos nuostatų taikymo versline žvejyba užsiimantiems šioms organizacijoms nepriklausantiems žuvų augintojams arba žuvų išteklių naudotojams pažeidimas
 užtraukia baudą nuo trisdešimt iki vieno šimto penkiasdešimt eurų.
 
-2. Mažesnių, negu nustatyta, maistui skirtų žuvų sandėliavimas, vežimas, perdirbimas, pardavimas ar supirkimas
+2. Žuvų, kurioms taikomas Reglamento (ES) Nr. 1380/2013 15 straipsnyje nustatytas reikalavimas ir kurios yra mažesnės negu Europos Sąjungos ir Lietuvos Respublikos teisės aktų nustatyto minimalaus dydžio, pardavimas ar supirkimas žmonių maistui
 užtraukia baudą nuo trisdešimt iki vieno šimto penkiasdešimt eurų.
 
-3. Draudžiamų sandėliuoti, vežti, perdirbti ar parduoti žvejybos produktų naudojimo nuostatų pažeidimas
+3. Draudžiamų perdirbti, parduoti ar supirkti uždraustos žvejybos metu sužvejotų šviežių žuvų ir tų rūšių žuvų, kurioms netaikomas Reglamento (ES) Nr. 1380/2013 15 straipsnyje nustatytas reikalavimas ir kurios yra mažesnės negu Europos Sąjungos ir Lietuvos Respublikos teisės aktų nustatyto minimalaus dydžio, naudojimo nuostatų pažeidimas
 užtraukia baudą nuo devyniasdešimt iki dviejų šimtų devyniasdešimt eurų.
 
-4. Uždraustos žvejybos metu sužvejotų šviežių žuvų sandėliavimas, vežimas, perdirbimas, pardavimas ar supirkimas
+4. Žuvininkystės produktų atsekamumo nuostatų pažeidimas žuvininkystės produktų gamybos, laikymo, vežimo, perdirbimo, pardavimo ir supirkimo etapais
 užtraukia baudą nuo devyniasdešimt iki dviejų šimtų devyniasdešimt eurų.
 
-5. Šio straipsnio 2, 4 dalys netaikomos akvakultūros produktams su patvirtinamaisiais dokumentais.
+5. Neteisėtos, nedeklaruotos ir nereglamentuotos žvejybos, nurodytos Reglamento (EB) Nr. 1005/2008 2 straipsnyje, produktų laikymas, vežimas, perdirbimas, pardavimas ir supirkimas
+užtraukia baudą nuo vieno šimto penkiasdešimt iki dviejų šimtų devyniasdešimt eurų.
 
-6. Už šio straipsnio 2, 4 dalyse numatytus administracinius nusižengimus gali būti skiriamas žuvų ar žuvininkystės produktų konfiskavimas.
+6. Šio straipsnio 2, 3 dalys netaikomos akvakultūros produktams su patvirtinamaisiais dokumentais. Šio straipsnio 3 dalis taip pat netaikoma žuvims, skirtoms žuvivaisai ir kai vidaus vandenyse sužvejotų mažesnių negu nustatyto minimalaus dydžio žuvų kiekis yra leistinas.
+
+7. Už šio straipsnio 2, 3, 4, 5 dalyse numatytus administracinius nusižengimus gali būti skiriamas žuvų ar žuvininkystės produktų konfiskavimas.
+
+Straipsnio pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 300 straipsnis. Žuvininkystės kontrolės pareigūno duotame privalomajame nurodyme nustatytų reikalavimų neįvykdymas
 
@@ -3985,10 +4002,14 @@ užtraukia baudą žvejybos laivų kapitonams nuo trijų tūkstančių iki trij�
 10. Šio straipsnio 9 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą žvejybos laivų kapitonams nuo trijų tūkstančių keturių šimtų iki keturių tūkstančių keturių šimtų eurų.
 
-11. Reglamento (ES) Nr. 404/2011 XXX priede nurodytų trijų ir daugiau sunkių pažeidimų, už kuriuos skirtų taškų suma yra 18 ir daugiau, padarymas per trejus metus nuo paskutinio sunkaus pažeidimo padarymo dienos
-užtraukia baudą žvejybos laivų kapitonams nuo trijų tūkstančių šešių šimtų eurų iki keturių tūkstančių eurų.
+11. Žvejybos laivo kapitono pareigų ėjimas, kai asmeniui yra atimta teisė eiti žvejybos laivo kapitono pareigas,
+užtraukia baudą nuo trijų tūkstančių šešių šimtų eurų iki keturių tūkstančių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
-12. Už šio straipsnio 11 dalyje numatytą administracinį nusižengimą gali būti skiriamas teisės eiti žvejybos laivo kapitono pareigas atėmimas nuo dviejų mėnesių iki vienų metų.
+12. Neteko galios nuo 2016-07-16
+Straipsnio dalies naikinimas:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 302 straipsnis. Su Lietuvos Respublikos žvejybos laivo varomojo variklio galia susiję pažeidimai
 
@@ -3998,7 +4019,9 @@ užtraukia įspėjimą arba baudą nuo vieno šimto penkiasdešimt iki trijų š
 2. Lietuvos Respublikos žvejybos laivo, kurio varomojo variklio galia viršija Lietuvos Respublikos žvejybos laivo liudijime nurodytąją, naudojimas verslinei žvejybai
 užtraukia įspėjimą arba baudą nuo trijų šimtų iki aštuonių šimtų šešiasdešimt eurų.
 
-3. Už šio straipsnio 1, 2 dalyse numatytus administracinius nusižengimus gali būti skiriamas teisės užsiimti žvejyba atėmimas nuo vieno iki šešių mėnesių.
+3. Neteko galios nuo 2016-07-16
+Straipsnio dalies naikinimas:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 303 straipsnis. Neteisėtas laukinės gyvūnijos išteklių naudojimas ir disponavimas jais
 
@@ -7641,9 +7664,13 @@ Administracinių nusižengimų teiseną pradeda, administracinių nusižengimų 
 
 29) Valstybinės duomenų apsaugos inspekcijos – dėl šio kodekso 82, 83 straipsniuose, 224 straipsnio 1 dalyje, 479 straipsnio 2, 6 dalyse, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 
-30) Valstybinės maisto ir veterinarijos tarnybos – dėl šio kodekso 45 straipsnyje, 49 straipsnio 1, 2, 4 dalyse, 51, 69, 70, 78 straipsniuose, 127 straipsnio 1, 2 dalyse, 139 straipsnyje, 144 straipsnio 4, 5 dalyse, 145, 152, 153, 155, 156, 157, 158, 160, 161, 162, 163, 181 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 224, 312, 343, 344, 346, 347, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+30) Valstybinės maisto ir veterinarijos tarnybos – dėl šio kodekso 45 straipsnyje, 49 straipsnio 1, 2, 4 dalyse, 51, 69, 70, 78 straipsniuose, 127 straipsnio 1, 2 dalyse, 139 straipsnyje, 144 straipsnio 4, 5 dalyse, 145, 152, 153, 155, 156, 157, 158, 160, 161, 162, 163, 181 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 224 straipsnyje, 291 straipsnio 5 dalyje, 299 straipsnio 2, 3, 4 dalyse, 312, 343, 344, 346, 347, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
-31) aplinkos apsaugos valstybinės kontrolės institucijų aplinkos apsaugos valstybinės kontrolės pareigūnai, valstybinių rezervatų, valstybinių parkų ir biosferos rezervatų direkcijų bei saugomų teritorijų valstybinio valdymo ir kontrolės įstaigų, kitų institucijų, kurių pareigūnams įstatymuose ir kituose teisės aktuose nustatyta tvarka suteikti įgaliojimai atlikti aplinkos apsaugos valstybinę kontrolę, – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 110, 111, 114, 235, 236, 237, 238, 239, 241, 242, 243, 244, 246, 247, 248, 249, 250, 251, 252, 253, 255, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 3 dalyje, 295, 296, 298, 299, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 315, 316, 317, 318, 346, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+31) aplinkos apsaugos valstybinės kontrolės institucijų aplinkos apsaugos valstybinės kontrolės pareigūnai, valstybinių rezervatų, valstybinių parkų ir biosferos rezervatų direkcijų bei saugomų teritorijų valstybinio valdymo ir kontrolės įstaigų, kitų institucijų, kurių pareigūnams įstatymuose ir kituose teisės aktuose nustatyta tvarka suteikti įgaliojimai atlikti aplinkos apsaugos valstybinę kontrolę, – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 110, 111, 114, 235, 236, 237, 238, 239, 241, 242, 243, 244, 246, 247, 248, 249, 250, 251, 252, 253, 255, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 315, 316, 317, 318, 346, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 32) Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos – dėl šio kodekso 95, 127, 143, 150, 155, 158, 160, 161, 162, 163, 164, 165, 166, 168, 171, 172, 173, 174, 176, 187, 188, 193, 198, 205 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224, 505 straipsniuose, 506 straipsnio 4 dalyje, 508, 515 straipsniuose numatytų administracinių nusižengimų;
 
@@ -7735,7 +7762,9 @@ Straipsnio punkto pakeitimai:
 
 73) Viešųjų pirkimų tarnybos – dėl šio kodekso 175, 184, 505, 507, 515 straipsniuose numatytų administracinių nusižengimų;
 
-74) Žuvininkystės tarnybos prie Lietuvos Respublikos žemės ūkio ministerijos – dėl šio kodekso 291, 292, 294, 295, 296, 297, 298, 299, 300, 301, 302, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+74) Žuvininkystės tarnybos prie Lietuvos Respublikos žemės ūkio ministerijos – dėl šio kodekso 291, 292, 294 straipsniuose, 295 straipsnio 3 dalyje, 296, 297, 298, 299, 300, 301, 302, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 75) biudžetinių įstaigų ir viešųjų įstaigų, atsakingų už Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme nustatytų viešojo sektoriaus subjektų grupių metinių konsoliduotųjų ataskaitų parengimą ir pateikimą laiku, – dėl šio kodekso 185 straipsnyje numatytų administracinių nusižengimų;
 
@@ -8899,7 +8928,10 @@ Vengiančiam atlikti viešuosius darbus asmeniui teismas ar kita nutarimą dėl 
 
 681 straipsnis. Administracinio poveikio priemonės – asmeniui suteiktos specialiosios teisės atėmimo vykdymas
 
-Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą, teisės dirbti skrydžių vadovu, teisės medžioti, teisės užsiimti žvejyba, teisės eiti žvejybos laivo kapitono pareigas, teisės vairuoti vidaus vandenų transporto priemones, teisės valdyti geležinkelių riedmenis, teisės naudoti arba įvežti aparatūrą, įrenginius, radijo siuntimo, radijo ryšio slopinimo arba radijo stebėsenos įrenginius, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla, teisės eiti tam tikras pareigas jūrų laive) atėmimą vykdo specialiąją teisę suteikianti institucija.
+Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą, teisės dirbti skrydžių vadovu, teisės medžioti, teisės vairuoti vidaus vandenų transporto priemones, teisės valdyti geležinkelių riedmenis, teisės naudoti arba įvežti aparatūrą, įrenginius, radijo siuntimo, radijo ryšio slopinimo arba radijo stebėsenos įrenginius, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla, teisės eiti tam tikras pareigas jūrų laive) atėmimą vykdo specialiąją teisę suteikianti institucija.
+
+Straipsnio pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 682 straipsnis. Teisės vairuoti transporto priemones atėmimo vykdymo tvarka
 
@@ -8921,13 +8953,14 @@ Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones,
 
 5. Teisę skraidyti orlaivio įgulos nariu, teisę atlikti orlaivių techninę priežiūrą, teisę dirbti skrydžių vadovu suteikiančių licencijų galiojimo sustabdymo, vidaus vandenų transporto specialisto laipsnio diplomų, kvalifikacijos liudijimų, laivavedžio pažymėjimų, traukinio mašinisto pažymėjimų, traukinio mašinisto sertifikatų, jūrinio laipsnio diplomų ir kvalifikacijos liudijimų paėmimo ir grąžinimo tvarką nustato Lietuvos Respublikos susisiekimo ministras.
 
-684 straipsnis. Teisės medžioti, teisės užsiimti žvejyba, teisės eiti žvejybos laivo kapitono pareigas atėmimo vykdymo tvarka
+684 straipsnis. Teisės medžioti atėmimo vykdymo tvarka
 
 1. Teisės medžioti atėmimas vykdomas paimant medžiotojo bilietą.
 
 2. Medžiotojo bilietų paėmimo ir grąžinimo tvarką nustato Lietuvos Respublikos aplinkos ministras (toliau – aplinkos ministras).
 
-3. Teisės užsiimti žvejyba ir teisės eiti žvejybos laivo kapitono pareigas atėmimas vykdomas aplinkos ministro (dėl šio kodekso 295 straipsnio 1 ir 2 dalyse numatytų administracinių nusižengimų) arba Lietuvos Respublikos žemės ūkio ministro (dėl šio kodekso 294 straipsnio 1 ir 2 dalyse, 295 straipsnio 3 dalyje, 297 straipsnio 1 dalyje, 301 straipsnio 11 dalyje, 302 straipsnio 1 ir 2 dalyse numatytų administracinių nusižengimų) nustatyta tvarka panaikinus verslinės žvejybos leidimą ar paimant žvejo verslininko bilietą.
+Straipsnio pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 685 straipsnis. Teisės naudoti arba įvežti aparatūrą, įrenginius, radijo siuntimo, radijo ryšio slopinimo arba radijo stebėsenos įrenginius, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla atėmimo vykdymo tvarka
 
@@ -8939,7 +8972,9 @@ Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones,
 
 686 straipsnis. Specialiųjų teisių atėmimo vykdymo terminų nustatymas
 
-1. Transporto priemonių vairuotojams, orlaivio įgulos nariams, orlaivių techninę priežiūrą atliekantiems asmenims, skrydžių vadovams, medžioklės ar žvejybos taisykles pažeidusiems asmenims, laivų vairuotojams ir tam tikras pareigas jūrų laive einantiems asmenims, kurie padarė administracinį nusižengimą būdami neblaivūs ar apsvaigę nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų arba kurie vengė pasitikrinti dėl neblaivumo ar apsvaigimo, vartojo alkoholį, narkotines, psichotropines ar kitas psichiką veikiančias medžiagas po eismo įvykio iki jo aplinkybių nustatymo, specialiosios teisės atėmimo terminas skaičiuojamas nuo asmens specialiąją teisę patvirtinančio dokumento paėmimo šio kodekso 602 straipsnio 3 dalyje nustatyta tvarka.
+1. Transporto priemonių vairuotojams, orlaivio įgulos nariams, orlaivių techninę priežiūrą atliekantiems asmenims, skrydžių vadovams, medžioklės taisykles pažeidusiems asmenims, laivų vairuotojams ir tam tikras pareigas jūrų laive einantiems asmenims, kurie padarė administracinį nusižengimą būdami neblaivūs ar apsvaigę nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų arba kurie vengė pasitikrinti dėl neblaivumo ar apsvaigimo, vartojo alkoholį, narkotines, psichotropines ar kitas psichiką veikiančias medžiagas po eismo įvykio iki jo aplinkybių nustatymo, specialiosios teisės atėmimo terminas skaičiuojamas nuo asmens specialiąją teisę patvirtinančio dokumento paėmimo šio kodekso 602 straipsnio 3 dalyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 2. Asmenims, kurie laiku įvykdė administracinį nurodymą grąžinti specialiąją teisę patvirtinančius dokumentus, taip pat asmenims, kurie nelaukdami priimto nutarimo atimti specialiąją teisę įsiteisėjimo dienos grąžino institucijai, kurios pareigūnas surašė administracinio nusižengimo protokolą su administraciniu nurodymu ar atliko administracinio nusižengimo tyrimą ir surašė administracinio nusižengimo protokolą, o kai nutarimas priimtas ne teismo tvarka, – nutarimą priėmusiai institucijai specialiąją teisę patvirtinantį dokumentą arba šio kodekso 602 straipsnio 1 dalyje nustatyta tvarka išduotą laikinąjį dokumentą ar kitą specialiąją teisę patvirtinantį dokumentą, specialiosios teisės atėmimo terminas skaičiuojamas nuo grąžinto dokumento gavimo institucijoje dienos.
 
@@ -9085,7 +9120,9 @@ Punkto pakeitimai:
 
 48. 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1107/2009 dėl augalų apsaugos produktų pateikimo į rinką ir panaikinantis Tarybos direktyvas 79/117/EEB ir 91/414/EEB (OL 2009 L 309, p. 1).
 
-49. 2009 m. lapkričio 20 d. Tarybos reglamentas (EB) Nr. 1224/2009, nustatantis Bendrijos kontrolės sistemą, kuria užtikrinamas bendrosios žuvininkystės politikos taisyklių laikymasis, iš dalies keičiantis reglamentus (EB) Nr. 847/96, (EB) Nr. 2371/2002, (EB) Nr. 811/2004, (EB) Nr. 768/2005, (EB) Nr. 2115/2005, (EB) Nr. 2166/2005, (EB) Nr. 388/2006, (EB) Nr. 509/2007, (EB) Nr. 676/2007, (EB) Nr. 1098/2007, (EB) Nr. 1300/2008, (EB) Nr. 1342/2008 ir panaikinantis reglamentus (EEB) Nr. 2847/93, (EB) Nr. 1627/94 ir (EB) Nr. 1966/2006 (OL 2009 L 343, p. 1).
+49. 2009 m. lapkričio 20 d. Tarybos reglamentas (EB) Nr. 1224/2009, nustatantis Bendrijos kontrolės sistemą, kuria užtikrinamas bendrosios žuvininkystės politikos taisyklių laikymasis, iš dalies keičiantis reglamentus (EB) Nr. 847/96, (EB) Nr. 2371/2002, (EB) Nr. 811/2004, (EB) Nr. 768/2005, (EB) Nr. 2115/2005, (EB) Nr. 2166/2005, (EB) Nr. 388/2006, (EB) Nr. 509/2007, (EB) Nr. 676/2007, (EB) Nr. 1098/2007, (EB) Nr. 1300/2008, (EB) Nr. 1342/2008 ir panaikinantis reglamentus (EEB) Nr. 2847/93, (EB) Nr. 1627/94 ir (EB) Nr. 1966/2006 (OL 2009 L 343, p. 1), su paskutiniais pakeitimais, padarytais 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 2015/812 (OL 2015 L 133, p. 1).
+Punkto pakeitimai:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 50. 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 66/2010 dėl ES ekologinio ženklo (OL 2010 L 27, p. 1).
 
@@ -9192,20 +9229,28 @@ Punkto numeracijos pakeitimas:
 [Nr. XII-2254](../pakeitimai/2016/XII-2254.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06343
 [Nr. XII-2365](../pakeitimai/2016/XII-2365.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14163
 
-74. 2014 m. vasario 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 165/2014 dėl kelių transporto priemonėse naudojamų tachografų, kuriuo panaikinamas Tarybos reglamentas (EEB) Nr. 3821/85 dėl kelių transporto priemonėse naudojamų tachografų ir iš dalies keičiamas Europos Parlamento ir Tarybos reglamentas (EB) Nr. 561/2006 dėl tam tikrų su kelių transportu susijusių socialinių teisės aktų suderinimo (OL 2014 L 60, p. 1).
+74. 2013 m. gruodžio 11 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1380/2013 dėl bendros žuvininkystės politikos, kuriuo iš dalies keičiami Tarybos reglamentai (EB) Nr. 1954/2003 ir (EB) Nr. 1224/2009 bei panaikinami Tarybos reglamentai (EB) Nr. 2371/2002 ir (EB) Nr. 639/2004 bei Tarybos sprendimas 2004/585/EB (OL 2013 L 354, p. 22).
+Papildyta punktu:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
+
+75. 2014 m. vasario 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 165/2014 dėl kelių transporto priemonėse naudojamų tachografų, kuriuo panaikinamas Tarybos reglamentas (EEB) Nr. 3821/85 dėl kelių transporto priemonėse naudojamų tachografų ir iš dalies keičiamas Europos Parlamento ir Tarybos reglamentas (EB) Nr. 561/2006 dėl tam tikrų su kelių transportu susijusių socialinių teisės aktų suderinimo (OL 2014 L 60, p. 1).
 Papildyta punktu:
 [Nr. XII-2254](../pakeitimai/2016/XII-2254.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06343
 Punkto numeracijos pakeitimas:
 [Nr. XII-2365](../pakeitimai/2016/XII-2365.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14163
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
-75. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 517/2014 dėl fluorintų šiltnamio efektą sukeliančių dujų, kuriuo panaikinamas Reglamentas (EB) Nr. 842/2006 (OL 2014 L 150, p. 195).
+76. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 517/2014 dėl fluorintų šiltnamio efektą sukeliančių dujų, kuriuo panaikinamas Reglamentas (EB) Nr. 842/2006 (OL 2014 L 150, p. 195).
 Punkto numeracijos pakeitimas:
 [Nr. XII-2254](../pakeitimai/2016/XII-2254.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06343
 [Nr. XII-2365](../pakeitimai/2016/XII-2365.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14163
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
-76. 2015 m. rugsėjo 9 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2015/1525, kuriuo iš dalies keičiamas Tarybos reglamentas (EB) Nr. 515/97 dėl valstybių narių administracinių institucijų tarpusavio pagalbos ir dėl pastarųjų bei Komisijos bendradarbiavimo, siekiant užtikrinti teisingą muitinės ir žemės ūkio teisės aktų taikymą (OL 2015 L 243, p. 1).
+77. 2015 m. rugsėjo 9 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2015/1525, kuriuo iš dalies keičiamas Tarybos reglamentas (EB) Nr. 515/97 dėl valstybių narių administracinių institucijų tarpusavio pagalbos ir dėl pastarųjų bei Komisijos bendradarbiavimo, siekiant užtikrinti teisingą muitinės ir žemės ūkio teisės aktų taikymą (OL 2015 L 243, p. 1).
 Papildyta punktu:
 [Nr. XII-2365](../pakeitimai/2016/XII-2365.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14163
+Punkto numeracijos pakeitimas:
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 
 Pakeitimai:
 
@@ -9238,3 +9283,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 12, 79, 124, 146, 47
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2581](../pakeitimai/2016/XII-2530.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20334
 Lietuvos Respublikos administracinių nusižengimų kodekso 235, 356, 357, 360, 361, 362, 363, 364, 589 straipsnių pakeitimo ir Kodekso papildymo 356-1, 356-2, 364-1 straipsniais įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
+Lietuvos Respublikos administracinių nusižengimų kodekso 12, 28, 29, 291, 294, 295, 297, 299, 301, 302, 589, 681, 684, 686 straipsnių ir priedo pakeitimo įstatymas
