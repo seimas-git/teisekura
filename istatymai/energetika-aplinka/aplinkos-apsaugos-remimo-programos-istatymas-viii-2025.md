@@ -25,7 +25,9 @@ Programos lėšas (įplaukas) sudaro:
 
 1) lėšos, nustatyta tvarka išieškotos už aplinkai ir valstybiniams gamtos ištekliams padarytą žalą pažeidus aplinkos apsaugos įstatymus ar kitus aplinkos apsaugą reglamentuojančius teisės aktus;
 
-2) lėšos iš sumokėtų Administracinių teisės pažeidimų bei Baudžiamajame kodeksuose nustatytų baudų už aplinkos apsaugos įstatymų ar kitų aplinkos apsaugą reglamentuojančių teisės aktų pažeidimus;
+2) lėšos iš sumokėtų Lietuvos Respublikos administracinių teisės pažeidimų kodekse ir Lietuvos Respublikos baudžiamajame kodekse nustatytų baudų už aplinkos apsaugos įstatymų ar kitų aplinkos apsaugą reglamentuojančių teisės aktų pažeidimus, taip pat lėšos iš juridinių asmenų (įskaitant užsienio valstybių juridinius asmenis ir kitas organizacijas, taip pat šių juridinių asmenų ir organizacijų padalinius) sumokėtų baudų už aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2297](../../pakeitimai/2016/XII-2297.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10401
 
 3) lėšos, gautos kaip didesnio tarifo mokestis už aplinkos teršimą, kai šis mokestis taikomas už nuslėptą teršalų ir apmokestinamųjų gaminių bei apmokestinamosios pakuotės kiekį, už normatyvus viršijantį teršalų kiekį, taip pat lėšos iš baudų už nuslėptą, limitus viršijantį, sugadintą valstybinių gamtos išteklių kiekį ar valstybinių gamtos išteklių, kurių panaudojimo sąlygos buvo pablogintos, kiekį;
 Straipsnio punkto pakeitimai:
@@ -175,3 +177,8 @@ Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2199](../../pakeitimai/2015/XII-2199.md), 2015-12-17, paskelbta TAR 2015-12-29, i. k. 2015-20900
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 4 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2297](../../pakeitimai/2016/XII-2297.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10401
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 3 straipsnio pakeitimo įstatymas
