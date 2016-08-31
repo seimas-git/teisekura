@@ -465,7 +465,7 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 2) ribiniai profesinės karo tarnybos karių skaičiai;
 
-3) ribiniai privalomosios pradinės karo tarnybos karių skaičiai (atskirai nurodant nuolatinę privalomąją pradinę karo tarnybą atliekančių, baziniuose kariniuose mokymuose ir jaunesniųjų karininkų vadų mokymuose dalyvaujančių karių skaičius);
+3) ribiniai privalomosios pradinės karo tarnybos karių skaičiai (atskirai nurodant nuolatinę privalomąją pradinę karo tarnybą atliekančių ir jaunesniųjų karininkų vadų mokymuose dalyvaujančių karių skaičius);
 
 4) ribiniai karių savanorių ir kitų aktyviojo rezervo karių skaičiai;
 
@@ -475,14 +475,14 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 7) ribinis kiekvieno laipsnio vyresniųjų karininkų, generolų ir admirolų skaičius.
 
-3. Tvirtindamas šio straipsnio 2 dalies 3 punkte nurodytus ribinius skaičius, Seimas nurodo privalomosios pradinės karo tarnybos atlikimo būdą. Vienu metu negali būti organizuojama nuolatinė privalomoji pradinė karo tarnyba ir baziniai kariniai mokymai.
+3. Šio straipsnio 2 dalyje nurodyti privalomosios karo tarnybos karių ribiniai skaičiai netaikomi paskelbus mobilizaciją ir ginkluotos gynybos nuo agresijos (karo) atveju. Skelbiant dalinę mobilizaciją, gali būti nustatytas jos mastas nurodant mobilizuojamų karių ribinius skaičius.
 
-4. Šio straipsnio 2 dalyje nurodyti privalomosios karo tarnybos karių ribiniai skaičiai netaikomi paskelbus mobilizaciją ir ginkluotos gynybos nuo agresijos (karo) atveju. Skelbiant dalinę mobilizaciją, gali būti nustatytas jos mastas nurodant mobilizuojamų karių ribinius skaičius.
-
-5. Parengtojo rezervo karinių vienetų struktūrą nustato krašto apsaugos ministras Seimo Nacionalinio saugumo ir gynybos komiteto pritarimu.
+4. Parengtojo rezervo karinių vienetų struktūrą nustato krašto apsaugos ministras Seimo Nacionalinio saugumo ir gynybos komiteto pritarimu. Parengtojo kariuomenės personalo rezervo skaičius ir kartotinis jų rengimas turi atitikti valstybės gynybinius poreikius.
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1509](../../pakeitimai/2011/XI-1509.md), 2011-06-23, Žin., 2011, Nr. 86-4151 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2429](../../pakeitimai/2016/XII-2429.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17526
 
 TREČIASIS SKIRSNIS
 LIETUVOS KARIUOMENĖ
@@ -495,7 +495,9 @@ LIETUVOS KARIUOMENĖ
 
 3. Kariuomenės dalinių, junginių, tarnybų ar kitokių karinių vienetų ir jų vadų kompetencijos ribas ir atstovavimo kariuomenei, sudarant sandorius bei kituose civiliniuose teisiniuose santykiuose, tvarką kariuomenės vado siūlymu nustato krašto apsaugos ministras.
 
-4. Kariuomenę sudaro kariuomenės pajėgos, junginiai, daliniai ir kiti kariniai vienetai.
+4. Kariuomenę sudaro kariuomenės pajėgos, junginiai, daliniai ir kiti kariniai vienetai. Kariuomenės vienetai komplektuojami profesinės ir nuolatinės privalomosios pradinės karo tarnybos kariais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2429](../../pakeitimai/2016/XII-2429.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17526
 
 5. Kariuomenės pajėgų rūšys yra:
 
@@ -1951,7 +1953,9 @@ Straipsnio dalies pakeitimai:
 
 12. Nuolatinės privalomosios pradinės karo tarnybos kariams du kartus per tarnybos metus suteikiama po 7 kalendorines dienas atostogų, įskaitant kelionės dienas.
 
-13. Karo prievolininkams, dalyvaujantiems baziniuose kariniuose mokymuose, vieną kartą per šį mokymosi laikotarpį, bet ne anksčiau kaip po 30 mokymosi dienų, suteikiamos 3 kalendorinių dienų atostogos, įskaitant kelionės dienas.
+13. Neteko galios nuo 2016-09-01.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2429](../../pakeitimai/2016/XII-2429.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17526
 
 14. Karo prievolininkams, nepertraukiamai dalyvaujantiems jaunesniųjų karininkų vadų mokymuose 2 mėnesius, suteikiamos 3 kalendorinių dienų atostogos, įskaitant kelionės dienas, o už kiekvienus 2 paskesnius nepertraukiamo dalyvavimo šiuose mokymuose mėnesius papildomai suteikiamos 3 kalendorinės dienos atostogų, įskaitant kelionės dienas, tačiau bendra kasmetinių atostogų trukmė negali būti ilgesnė kaip 9 kalendorinės dienos.
 
@@ -2871,3 +2875,8 @@ Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2489](../../pakeitimai/2016/XII-2489.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17982
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 2, 35, 42, 44, 49, 59, 60, 61, 62, 63, 64, 65-1, 69 straipsnių pakeitimo ir Įstatymo papildymo 63-1 straipsniu įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2429](../../pakeitimai/2016/XII-2429.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17526
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 10-1, 11 ir 59 straipsnių pakeitimo įstatymas
