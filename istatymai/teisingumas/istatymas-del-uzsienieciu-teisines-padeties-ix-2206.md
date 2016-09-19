@@ -185,7 +185,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
-292. Užsieniečių registracijos centras – įstaiga šio Įstatymo nustatytais pagrindais teismo sprendimu sulaikytiems užsieniečiams laikinai laikyti ir teismo arba Migracijos departamento sprendimu užsieniečiams laikinai apgyvendinti, kitoms materialinėms priėmimo sąlygoms užtikrinti, tyrimui dėl užsieniečių asmens tapatybės ir dėl atvykimo į Lietuvos Respubliką aplinkybių atlikti, užsieniečių apskaitai tvarkyti ir jų grąžinimui bei išsiuntimui iš Lietuvos Respublikos vykdyti.
+292. Neteko galios nuo 2016-09-20
+Straipsnio dalies naikinimas:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 Papildyta straipsnio dalimi:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
@@ -193,7 +195,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
-31. Užsieniečio sulaikymas – užsieniečio laikinas apgyvendinimas Užsieniečių registracijos centre, apribojant jo judėjimo laisvę šio Įstatymo nustatytais pagrindais ir terminais.
+31. Užsieniečio sulaikymas – užsieniečio laikinas apgyvendinimas Valstybės sienos apsaugos tarnyboje prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Valstybės sienos apsaugos tarnyba), apribojant jo judėjimo laisvę šio Įstatymo nustatytais pagrindais ir terminais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 32. Užsienietis – asmuo, kuris nėra Lietuvos Respublikos pilietis, neatsižvelgiant į tai, ar jis turi kurios nors užsienio valstybės pilietybę, ar neturi jokios.
 
@@ -220,7 +224,9 @@ Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
 
 4 straipsnis. Užsieniečių buvimo ir gyvenimo Lietuvos Respublikoje kontrolė
 
-1. Užsieniečių buvimą ir gyvenimą Lietuvos Respublikoje kontroliuoja policija, Migracijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Migracijos departamentas), Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Valstybės sienos apsaugos tarnyba), bendradarbiaudami su Lietuvos Respublikos valstybės ir savivaldybių institucijomis ir įstaigomis.
+1. Užsieniečių buvimą ir gyvenimą Lietuvos Respublikoje kontroliuoja policija, Migracijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Migracijos departamentas), Valstybės sienos apsaugos tarnyba, bendradarbiaudami su Lietuvos Respublikos valstybės ir savivaldybių institucijomis ir įstaigomis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 2. Užsieniečio keliamos grėsmės valstybės saugumui vertinimą atlieka Lietuvos Respublikos valstybės saugumo departamentas (toliau – Valstybės saugumo departamentas), o grėsmės viešajai tvarkai ar visuomenei – pagal kompetenciją Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Policijos departamentas) arba Valstybės sienos apsaugos tarnyba.
 
@@ -1650,11 +1656,12 @@ Straipsnio naikinimas:
 
 1. Užsieniečio prašymas suteikti prieglobstį gali būti pateiktas:
 
-1) Lietuvos Respublikos pasienio kontrolės punktuose arba Lietuvos Respublikos teritorijoje, kurioje galioja pasienio teisinis režimas, – Valstybės sienos apsaugos tarnybai;
+1) pasienio kontrolės punktuose arba Lietuvos Respublikos teritorijoje, kurioje galioja pasienio teisinis režimas, – Valstybės sienos apsaugos tarnybai;
 
-2) teritorinei policijos įstaigai;
+2) Lietuvos Respublikos teritorijoje, išskyrus nurodytą šios dalies 1 punkte, – Valstybės sienos apsaugos tarnybai ar Migracijos departamentui.
 
-3) Užsieniečių registracijos centrui.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 11. Paskelbus karo padėtį, nepaprastąją padėtį, taip pat ekstremaliąją situaciją ar ekstremalųjį įvykį dėl masinio užsieniečių antplūdžio, užsieniečio prašymas suteikti prieglobstį gali būti pateiktas:
 
@@ -1864,10 +1871,13 @@ Straipsnio dalies pakeitimai:
 
 1. Migracijos departamentas priima sprendimą dėl prieglobsčio prašytojo apgyvendinimo, išskyrus atvejus, kai prieglobsčio prašytojas yra sulaikytas arba jam skirta alternatyvi sulaikymui priemonė Lietuvos Respublikos įstatymų nustatyta tvarka.
 
-2. Prieglobsčio prašytojai apgyvendinami Užsieniečių registracijos centre. Prieglobsčio prašytojai gali būti apgyvendinami ir kitose apgyvendinimo vietose Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Prieglobsčio prašytojui Migracijos departamento sprendimu gali būti leista apsigyventi ir jo pasirinktoje gyvenamojoje vietoje, jeigu pats prieglobsčio prašytojas to pageidauja.
-TAR pastaba. 2 dalis įsigalioja 2016-01-01.
+2. Prieglobsčio prašytojai apgyvendinami Valstybės sienos apsaugos tarnyboje. Prieglobsčio prašytojai gali būti apgyvendinami ir kitose apgyvendinimo vietose Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Prieglobsčio prašytojui Migracijos departamento sprendimu gali būti leista apsigyventi ir jo pasirinktoje gyvenamojoje vietoje, jeigu pats prieglobsčio prašytojas to pageidauja.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
-3. Užsieniečių laikino apgyvendinimo Užsieniečių registracijos centre sąlygas ir tvarką nustato vidaus reikalų ministras.
+3. Užsieniečių laikino apgyvendinimo Valstybės sienos apsaugos tarnyboje sąlygas ir tvarką nustato vidaus reikalų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 4. Nelydimas nepilnametis prieglobsčio prašytojas vidaus reikalų ministro ir socialinės apsaugos ir darbo ministro nustatyta tvarka apgyvendinamas pas pilnamečius giminaičius, atstovą arba Pabėgėlių priėmimo centre, jeigu jo atstovas tam neprieštarauja. Sprendžiant dėl nelydimo nepilnamečio apgyvendinimo, atsižvelgiama į nepilnamečio nuomonę pagal jo amžių ir brandą.
 
@@ -1947,15 +1957,17 @@ Straipsnio pakeitimai:
 
 84 straipsnis. Prašymo suteikti prieglobstį nagrinėjimo sustabdymas ir atnaujinimas
 
-1. Prieglobsčio prašytojo prašymo suteikti prieglobstį nagrinėjimas sustabdomas, jei prieglobsčio prašytojas be leidimo išvyksta iš Užsieniečių registracijos centro, Pabėgėlių priėmimo centro ar kitos pagal Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka paskirtos apgyvendinimo vietos arba negrįžta į šiuos centrus ar Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka paskirtą apgyvendinimo vietą ilgiau kaip 72 valandas.
+1. Prieglobsčio prašytojo prašymo suteikti prieglobstį nagrinėjimas sustabdomas, jeigu prieglobsčio prašytojas be leidimo išvyksta iš Valstybės sienos apsaugos tarnybos, Pabėgėlių priėmimo centro ar kitos pagal Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka paskirtos apgyvendinimo vietos arba negrįžta į šias apgyvendinimo vietas ilgiau kaip 72 valandas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 2. Prieglobsčio prašytojo, kuriam leista apsigyventi jo pasirinktoje vietoje, prašymo suteikti prieglobstį nagrinėjimas sustabdomas, jei per 72 valandas nėra galimybės su juo susisiekti.
 
-3. Prašymo suteikti prieglobstį nagrinėjimas atnaujinamas prieglobsčio prašytojo prašymu, jei šio straipsnio 1 dalyje nurodytas prieglobsčio prašytojas grįžo į Užsieniečių registracijos centrą, Pabėgėlių priėmimo centrą ar kitą pagal Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka paskirtą apgyvendinimo vietą  arba atsirado galimybė susisiekti su šio straipsnio 2 dalyje nurodytu prieglobsčio prašytoju ir nuo sprendimo sustabdyti prašymo suteikti prieglobstį nagrinėjimą nepraėjo 9 mėnesiai.
+3. Prašymo suteikti prieglobstį nagrinėjimas atnaujinamas prieglobsčio prašytojo prašymu, jeigu šio straipsnio 1 dalyje nurodytas prieglobsčio prašytojas grįžo į Valstybės sienos apsaugos tarnybą, Pabėgėlių priėmimo centrą ar kitą pagal Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka paskirtą apgyvendinimo vietą arba atsirado galimybė susisiekti su šio straipsnio 2 dalyje nurodytu prieglobsčio prašytoju ir nuo sprendimo sustabdyti prašymo suteikti prieglobstį nagrinėjimą nepraėjo 9 mėnesiai.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 4. Jeigu prieglobsčio prašytojo prašymo suteikti prieglobstį nagrinėjimas sustabdomas šio straipsnio 1 ar 2 dalyje nurodytais pagrindais, kartu su prašymu atnaujinti prašymo suteikti prieglobstį nagrinėjimą prieglobsčio prašytojas išsamiai raštu pateikia Migracijos departamentui tokių savo veiksmų ar neveikimo motyvus.
 Straipsnio dalies pakeitimai:
@@ -2719,7 +2731,9 @@ Straipsnio dalies pakeitimai:
 
 6) nevykdo teismo sprendimu paskirtos alternatyvios sulaikymui priemonės;
 
-7) užsienietis, apgyvendintas Užsieniečių registracijos centre netaikant judėjimo laisvės apribojimų, pažeidė laikino išvykimo iš Užsieniečių registracijos centro tvarką;
+7) užsienietis, apgyvendintas Valstybės sienos apsaugos tarnyboje netaikant judėjimo laisvės apribojimų, pažeidė laikino išvykimo iš Valstybės sienos apsaugos tarnybos tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 8) siekdamas išvengti baudžiamosios atsakomybės už neteisėtą valstybės sienos perėjimą, pateikė prašymą suteikti prieglobstį jo atžvilgiu pradėto ikiteisminio tyrimo laikotarpiu;
 
@@ -2739,7 +2753,9 @@ Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
 
 1. Policijos ar kitos teisėsaugos institucijos pareigūno rašytiniu sprendimu užsienietis gali būti sulaikomas ne ilgiau kaip 48 valandoms.
 
-2. Ilgiau kaip 48 valandoms užsienietis teismo sprendimu sulaikomas Užsieniečių registracijos centre.
+2. Ilgiau kaip 48 valandoms užsienietis teismo sprendimu sulaikomas Valstybės sienos apsaugos tarnyboje.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 3. Sulaikytas prieglobsčio prašytojas apie sulaikymo pagrindus, sprendimo sulaikyti apskundimo tvarką ir galimybę gauti nemokamą teisinę pagalbą informuojamas nedelsiant raštu jam suprantama kalba.
 
@@ -2772,7 +2788,9 @@ Straipsnio punkto pakeitimai:
 
 4) patikėti prižiūrėti užsienietį Lietuvos Respublikos piliečiui arba Lietuvos Respublikoje teisėtai gyvenančiam užsieniečiui, turintiems giminystės ryšių su užsieniečiu, kurio sulaikymo klausimas sprendžiamas, jei šis asmuo įsipareigojo rūpintis juo ir jį išlaikyti;
 
-5) apgyvendinti užsienietį Užsieniečių registracijos centre netaikant judėjimo laisvės apribojimų.
+5) apgyvendinti užsienietį Valstybės sienos apsaugos tarnyboje netaikant judėjimo laisvės apribojimų.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 3. Jeigu nevykdomos teismo sprendimu paskirtos šio straipsnio 2 dalyje išvardytos alternatyvios sulaikymui priemonės, teritorinė policijos įstaiga kreipiasi į teismą su teikimu sulaikyti užsienietį.
 
@@ -2795,16 +2813,19 @@ Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
 
 117 straipsnis. Sprendimo sulaikyti užsienietį apskundimas
 
-1. Užsienietis apylinkės teismo sprendimą sulaikyti jį arba pratęsti jo sulaikymo terminą, arba taikyti jam alternatyvią sulaikymui priemonę turi teisę apskųsti Lietuvos vyriausiajam administraciniam teismui Administracinių bylų teisenos įstatymo nustatyta tvarka. Skundas gali būti pateikiamas per Užsieniečių registracijos centrą. Užsieniečių registracijos centras užsieniečio skundą perduoda Lietuvos vyriausiajam administraciniam teismui.
+1. Užsienietis apylinkės teismo sprendimą sulaikyti jį arba pratęsti jo sulaikymo terminą, arba taikyti jam alternatyvią sulaikymui priemonę turi teisę apskųsti Lietuvos vyriausiajam administraciniam teismui Administracinių bylų teisenos įstatymo nustatyta tvarka. Skundas gali būti pateikiamas per Valstybės sienos apsaugos tarnybą, kuri užsieniečio skundą perduoda Lietuvos vyriausiajam administraciniam teismui.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 2. Lietuvos vyriausiasis administracinis teismas Administracinių bylų teisenos įstatymo nustatyta tvarka išnagrinėja užsieniečio skundą ir priima sprendimą ne vėliau kaip per 10 dienų nuo skundo priėmimo dienos.
 
 118 straipsnis. Sprendimo sulaikyti užsienietį pakartotinis svarstymas
 
-1. Išnykus užsieniečio sulaikymo pagrindams, užsienietis turi teisę, o institucija, kurios žinioje yra sulaikytas užsienietis, nedelsdama privalo kreiptis į apylinkės teismą pagal užsieniečio buvimo vietą su prašymu pakartotinai svarstyti sprendimą sulaikyti užsienietį. Išnykus prieglobsčio prašytojo sulaikymo pagrindams, institucija, kurios žinioje yra sulaikytas prieglobsčio prašytojas, nedelsdama privalo kreiptis į apylinkės teismą pagal prieglobsčio prašytojo buvimo vietą su prašymu pakartotinai svarstyti sprendimą sulaikyti prieglobsčio prašytoją. Jeigu užsienietis, kuris yra sulaikytas šio Įstatymo 113 straipsnio 1 ir 2 dalyse nurodytais pagrindais, pateikia prašymą suteikti prieglobstį, Užsieniečių registracijos centras nedelsdamas privalo kreiptis į apylinkės teismą su prašymu pakartotinai svarstyti sprendimą sulaikyti prieglobsčio prašytoją.
+1. Išnykus užsieniečio sulaikymo pagrindams, užsienietis turi teisę, o institucija, kurios žinioje yra sulaikytas užsienietis, nedelsdama privalo kreiptis į apylinkės teismą pagal užsieniečio buvimo vietą su prašymu pakartotinai svarstyti sprendimą sulaikyti užsienietį. Išnykus prieglobsčio prašytojo sulaikymo pagrindams, institucija, kurios žinioje yra sulaikytas prieglobsčio prašytojas, nedelsdama privalo kreiptis į apylinkės teismą pagal prieglobsčio prašytojo buvimo vietą su prašymu pakartotinai svarstyti sprendimą sulaikyti prieglobsčio prašytoją. Jeigu užsienietis, kuris yra sulaikytas šio Įstatymo 113 straipsnio 1 ir 2 dalyse nurodytais pagrindais, pateikia prašymą suteikti prieglobstį, Valstybės sienos apsaugos tarnyba nedelsdama privalo kreiptis į apylinkės teismą su prašymu pakartotinai svarstyti sprendimą sulaikyti prieglobsčio prašytoją.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
+[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
 2. Teismas, gavęs užsieniečio ar institucijos, kurios žinioje yra sulaikytas užsienietis, prašymą pakartotinai svarstyti sprendimą dėl užsieniečio sulaikymo, ne vėliau kaip per 10 dienų nuo prašymo priėmimo dienos pakartotinai svarsto sprendimą sulaikyti užsienietį ir priima vieną iš šių sprendimų:
 
