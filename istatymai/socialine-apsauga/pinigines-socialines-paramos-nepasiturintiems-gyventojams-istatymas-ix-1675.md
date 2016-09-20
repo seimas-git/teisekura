@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2003, Nr. 73-3352, i. k. 1031010ISTA0IX-1675
 
+TAR pastaba. Piniginės socialinės paramos skyrimas įsigaliojus šiam įstatymui: 1) jeigu sprendimas dėl piniginės socialinės paramos skyrimo priimtas iki šio įstatymo įsigaliojimo, piniginės socialinės paramos dydis neperskaičiuojamas; 2) jeigu dėl piniginės socialinės paramos buvo kreiptasi iki šio įstatymo įsigaliojimo, skiriant piniginę socialinę paramą, taikomos iki šio įstatymo įsigaliojimo galiojusios Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo nuostatos; 3) jeigu dėl piniginės socialinės paramos buvo kreiptasi įsigaliojus šiam įstatymui ir vadovaujantis Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 21 straipsnio 3, 5 ir (ar) 6 dalimis skiriama piniginė socialinė parama už mėnesius iki šio įstatymo įsigaliojimo, taikomos šio įstatymo nuostatos.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 1, 2, 8, 10, 12, 17, 20, 23, 25 straipsnių ir priedo pakeitimo įstatymas
+
 Nauja įstatymo redakcija nuo 2012-01-01:
 [Nr. XI-1772](../../pakeitimai/2011/XI-1772.md), 2011-12-01, Žin., 2011, Nr. 155-7353 (2011-12-20)
 
@@ -23,9 +28,13 @@ BENDROSIOS NUOSTATOS
 
 1) Lietuvos Respublikos piliečiams;
 
-2) užsieniečiams, turintiems Lietuvos Respublikos ilgalaikio gyventojo leidimą gyventi Europos Bendrijoje;
+2) užsieniečiams, turintiems Lietuvos Respublikos ilgalaikio gyventojo leidimą gyventi Europos Sąjungoje;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
-3) Europos Sąjungos valstybės narės piliečiams ir jų šeimos nariams, kuriems teisės aktų nustatyta tvarka išduoti dokumentai, patvirtinantys jų teisę gyventi Lietuvos Respublikoje, ir kurie ne mažiau kaip 3 mėnesius gyvena Lietuvos Respublikoje. Europos Sąjungos valstybės narės piliečio šeimos nariais laikomi sutuoktinis arba asmuo, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginiai palikuonys, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, įskaitant sutuoktinio arba asmens, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginius palikuonis, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, Europos Sąjungos valstybės narės piliečio, sutuoktinio ar asmens, su kuriuo sudaryta registruotos partnerystės sutartis, išlaikomi giminaičiai pagal tiesiąją aukštutinę liniją;
+3) Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečiams ir jų šeimos nariams, kuriems teisės aktų nustatyta tvarka išduoti dokumentai, patvirtinantys ar suteikiantys teisę gyventi Lietuvos Respublikoje, ir kurie ne mažiau kaip 3 mėnesius gyvena Lietuvos Respublikoje. Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečiams darbuotojams (taip pat savarankiškai dirbantiems asmenims) ir jų šeimos nariams reikalavimas ne mažiau kaip 3 mėnesius gyventi Lietuvos Respublikoje netaikomas. Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečio šeimos nariais laikomi sutuoktinis arba asmuo, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginiai palikuonys, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, įskaitant sutuoktinio arba asmens, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginius palikuonis, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečio, sutuoktinio ar asmens, su kuriuo sudaryta registruotos partnerystės sutartis, išlaikomi giminaičiai pagal tiesiąją aukštutinę liniją;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 4) užsieniečiams, kuriems suteikta papildoma apsauga arba laikinoji apsauga Lietuvos Respublikoje, išskyrus integracijos laikotarpiu gaunančius paramą iš integracijai skirtų lėšų.
 
@@ -37,7 +46,9 @@ BENDROSIOS NUOSTATOS
 
 2. Bendrai gyvenantys asmenys – sutuoktiniai ir jų vaikai (įvaikiai) iki 18 metų; susituokęs asmuo, su kuriuo teismo sprendimu dėl sutuoktinių gyvenimo skyrium yra likę gyventi jų nepilnamečiai vaikai (įvaikiai), arba vienas iš tėvų ir jo vaikai (įvaikiai) iki 18 metų; neįregistravę santuokos ir bendrą ūkį tvarkantys pilnamečiai ar veiksniais pripažinti nepilnamečiai vyras ir moteris ir jų vaikai (įvaikiai) iki 18 metų. Į bendrai gyvenančių asmenų sudėtį taip pat įskaitomi dirbantys (taip pat savarankiškai dirbantys), jeigu per mėnesį jų gaunamos pajamos yra mažesnės kaip 1 valstybės remiamų pajamų dydis, arba nedirbantys (taip pat savarankiškai nedirbantys) nesusituokę ir savo vaikų (įvaikių) neauginantys pilnamečiai vaikai (įvaikiai) iki 24 metų, kurie mokosi pagal bendrojo ugdymo programą ar pagal formaliojo profesinio mokymo programą arba studijuoja aukštojoje mokykloje (studentai), įskaitant akademinių atostogų dėl ligos ar nėštumo laikotarpį, taip pat pilnamečiai vaikai (įvaikiai) nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos.
 
-3. Bendrojo naudojimo objektų valdytojas – kaip ši sąvoka apibrėžta Lietuvos Respublikos valstybės paramos būstui įsigyti ar išsinuomoti ir daugiabučiams namams atnaujinti (modernizuoti) įstatyme.
+3. Bendrojo naudojimo objektų valdytojas – kaip ši sąvoka apibrėžta Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 4. Būstas – vienbutis gyvenamasis namas, butas ar kitos gyvenamosios patalpos arba jų dalys, tinkamos vienam asmeniui ar bendrai gyvenantiems asmenims gyventi ir atitinkančios esminius statinio (higienos, gaisrinės saugos ir kitus) reikalavimus.
 
@@ -163,9 +174,10 @@ Straipsnio punkto pakeitimai:
 
 4) asmenys yra įsiregistravę Lietuvos teritorinėje darbo biržoje ar kitos valstybės valstybinėje įdarbinimo tarnyboje;
 
-5) vienas iš bendrai gyvenančių asmenų arba vienas gyvenantis asmuo slaugo ar prižiūri asmenį (asmenis), savo ar kito bendrai gyvenančio asmens vaiką (vaikus) arba vaiką (vaikus), kuriam (kuriems) įstatymų nustatyta tvarka nustatyta globa ar rūpyba šeimoje, jeigu jiems yra mokamos slaugos ar priežiūros (pagalbos) išlaidų tikslinės kompensacijos arba jeigu jis įstatymų nustatyta tvarka paskirtas pripažinto (pripažintų) neveiksniu (neveiksniais) asmens (asmenų) arba vaiko (vaikų), kuriam (kuriems) įstatymų nustatyta tvarka nustatyta globa šeimoje, globėju, ar asmens (asmenų) arba vaiko (vaikų), kuriam (kuriems) įstatymų nustatyta tvarka nustatyta rūpyba šeimoje, rūpintoju;
+5) vienas iš bendrai gyvenančių asmenų arba vienas gyvenantis asmuo slaugo ar prižiūri asmenį (asmenis), savo ar kito bendrai gyvenančio asmens vaiką (įvaikį) ar vaikus (įvaikius) arba vaiką (vaikus), kuriam (kuriems) įstatymų nustatyta tvarka nustatyta globa ar rūpyba šeimoje, jeigu jiems yra mokamos slaugos ar priežiūros (pagalbos) išlaidų tikslinės kompensacijos arba jeigu jis įstatymų nustatyta tvarka paskirtas fizinio asmens (fizinių asmenų), pripažinto (pripažintų) neveiksniu (neveiksniais) tam tikroje srityje, arba vaiko (vaikų), kuriam (kuriems) įstatymų nustatyta tvarka nustatyta globa šeimoje, globėju, ar asmens (asmenų) arba vaiko (vaikų), kuriam (kuriems) įstatymų nustatyta tvarka nustatyta rūpyba šeimoje, rūpintoju;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1366](../../pakeitimai/2014/XII-1145.md), 2014-12-02, paskelbta TAR 2014-12-12, i. k. 2014-19552
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 6) asmuo ne trumpiau kaip vieną mėnesį gydosi stacionarinėje asmens sveikatos priežiūros įstaigoje, teikiančioje sveikatos priežiūros paslaugas, išskyrus atvejus, kai asmeniui paskirtos Lietuvos Respublikos baudžiamajame kodekse (toliau – Baudžiamasis kodeksas) nustatytos priverčiamosios medicinos priemonės ar asmeniui paskirta auklėjamojo poveikio priemonė – atidavimas į specialią auklėjimo įstaigą, arba jam ne trumpiau kaip vieną mėnesį išduotas elektroninis nedarbingumo pažymėjimas ar medicininė pažyma;
 
@@ -201,7 +213,9 @@ Straipsnio punkto pakeitimai:
 
 5) yra vienas iš šio įstatymo 1 straipsnio 2 dalies 1–4 punktuose nurodytų asmenų, jeigu jo duomenys apie gyvenamąją vietą Lietuvos Respublikoje, o neturinčių gyvenamosios vietos – apie savivaldybę, kurios teritorijoje gyvena, nėra įrašyti į Lietuvos Respublikos gyventojų registrą ir jeigu jis atitinka bent vieną iš šio straipsnio 1 dalyje nurodytų sąlygų;
 
-6) yra užsienietis, neturintis Lietuvos Respublikos ilgalaikio gyventojo leidimo gyventi Europos Bendrijoje, arba Europos Sąjungos valstybės narės pilietis ar jo šeimos narys, kuriems teisės aktų nustatyta tvarka nėra išduoti dokumentai, patvirtinantys jų teisę gyventi Lietuvos Respublikoje, arba gyvenantys Lietuvos Respublikoje mažiau kaip 3 mėnesius, ar užsienietis, kuriam nėra suteikta papildoma apsauga arba laikinoji apsauga Lietuvos Respublikoje, ir jeigu šie asmenys atitinka bent vieną iš šio straipsnio 1 dalyje nurodytų sąlygų.
+6) yra užsienietis, neturintis Lietuvos Respublikos ilgalaikio gyventojo leidimo gyventi Europos Sąjungoje, arba Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės pilietis ar jo šeimos narys, kuriems teisės aktų nustatyta tvarka nėra išduoti dokumentai, patvirtinantys ar suteikiantys teisę gyventi Lietuvos Respublikoje, arba kurie gyvena Lietuvos Respublikoje mažiau kaip 3 mėnesius, kai toks reikalavimas yra taikomas, ar užsienietis, kuriam nėra suteikta papildoma apsauga arba laikinoji apsauga Lietuvos Respublikoje, ir jeigu šie asmenys atitinka bent vieną iš šio straipsnio 1 dalyje nurodytų sąlygų.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 6. Jeigu viename būste gyvenamąją vietą yra deklaravę ir (arba) būstą nuomojasi bendrai gyvenantys asmenys ir vienas gyvenantis asmuo ir (arba) dvi ar daugiau bendrai gyvenančių asmenų grupių, ir (arba) du ar daugiau vienų gyvenančių asmenų, kurie už būsto šildymą ir (ar) geriamąjį vandenį, ir (ar) karštą vandenį atsiskaito pagal vieną sąskaitą (atsiskaitomąją knygelę), tačiau bent viena (vienas) iš jų neturi teisės į kompensacijas, jos neskiriamos nė vienai iš šių bendrai gyvenančių asmenų grupių ir nė vienam iš vienų gyvenančių asmenų.
 
@@ -233,40 +247,46 @@ PINIGINĖS SOCIALINĖS PARAMOS DYDŽIAI
 Straipsnio pakeitimai:
 [Nr. XII-329](../../pakeitimai/2013/XII-329.md), 2013-05-16, Žin., 2013, Nr. 57-2861 (2013-06-01)
 
-10 straipsnis. Pagrindai, kuriems esant socialinė pašalpa skiriama papildomai arba ji mažinama
+10 straipsnis. Socialinės pašalpos papildomo skyrimo ir socialinės pašalpos mažinimo pagrindai
 
-1. Bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui papildomai skiriama socialinė pašalpa, kurios dydis lygus 50 procentų socialinės pašalpos, mokėtos per praėjusius 12 mėnesių iki įsidarbinimo, vidutinio dydžio, už kiekvieną su darbo ar tarnybos santykiais susijusį mėnesį, bet ne ilgiau kaip 6 mėnesius, jeigu vienas gyvenantis asmuo arba bendrai gyvenantys asmenys atitinka visas šias sąlygas:
+1. Bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui papildomai skiriama socialinė pašalpa, kurios dydis lygus 50 procentų socialinės pašalpos, mokėtos per praėjusius 6 mėnesius iki įsidarbinimo, vidutinio dydžio, už kiekvieną su darbo ar tarnybos santykiais susijusį mėnesį, bet ne ilgiau kaip 6 mėnesius, jeigu vienas gyvenantis asmuo arba bendrai gyvenantys asmenys atitinka visas šias sąlygas:
 
-1) vienas gyvenantis asmuo arba bent vienas iš bendrai gyvenančių asmenų įsidarbina ir dirba šio įstatymo 8 straipsnio 1 dalies 1 punkte nustatytą darbo laiko trukmę ir jam darbo užmokesčio apskaičiuojama ne mažiau už minimaliąją mėnesinę algą arba minimalųjį valandinį atlygį proporcingai dirbtam laikui arba atliktam darbui, bet ne daugiau už dvi minimaliąsias mėnesines algas ar du minimaliuosius valandinius atlygius proporcingai dirbtam laikui arba atliktam darbui;
+1) vienas gyvenantis asmuo arba bent vienas iš bendrai gyvenančių asmenų įsidarbina ir dirba (dirbo) šio įstatymo 8 straipsnio 1 dalies 1 punkte nustatytą darbo laiko trukmę ir jam darbo užmokesčio apskaičiuojama ne mažiau už minimaliąją mėnesinę algą arba minimalųjį valandinį atlygį proporcingai dirbtam laikui arba atliktam darbui, bet ne daugiau už dvi minimaliąsias mėnesines algas ar du minimaliuosius valandinius atlygius proporcingai dirbtam laikui arba atliktam darbui;
 
-2) prieš įsidarbinimą šio straipsnio 1 dalies 1 punkte nurodyti asmenys buvo įsiregistravę Lietuvos teritorinėje darbo biržoje ar kitos valstybės valstybinėje įdarbinimo tarnyboje ne trumpiau kaip 12 mėnesių iš eilės ir per šį laikotarpį nedirbo arba dirbo mažiau negu nustatyta šio įstatymo 8 straipsnio 1 dalies 1 punkte, arba dirbo viešuosius darbus;
+2) prieš įsidarbindami šio straipsnio 1 dalies 1 punkte nurodyti asmenys buvo įsiregistravę Lietuvos teritorinėje darbo biržoje ar kitos valstybės valstybinėje įdarbinimo tarnyboje ne trumpiau kaip 6 mėnesius iš eilės ir per šį laikotarpį nedirbo arba dirbo mažiau, negu nustatyta šio įstatymo 8 straipsnio 1 dalies 1 punkte, arba dirbo viešuosius darbus;
 
 3) bendrai gyvenantys asmenys arba vienas gyvenantis asmuo buvo socialinės pašalpos gavėjai bent vieną mėnesį per paskutinius 3 mėnesius prieš įsidarbinimą;
 
 4) vienas gyvenantis asmuo ar kiekvienas vyresnis kaip 18 metų bendrai gyvenantis asmuo arba vaikas (įvaikis) nuo 16 iki 18 metų atitinka bent vieną iš šio įstatymo 8 straipsnyje nurodytų sąlygų, kurioms esant bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į piniginę socialinę paramą;
 
 5) prašymas-paraiška skirti papildomą socialinės pašalpos dalį įsidarbinus pateiktas ne vėliau kaip per 6 mėnesius nuo įsidarbinimo.
-Papildyta straipsnio punktu:
-[Nr. XII-1366](../../pakeitimai/2014/XII-1145.md), 2014-12-02, paskelbta TAR 2014-12-12, i. k. 2014-19552
 
-2. Bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui tais atvejais, kai bent vienas iš bendrai gyvenančių asmenų arba vienas gyvenantis asmuo yra darbingo amžiaus darbingas, bet nedirbantis asmuo (išskyrus atvejus, kai nedirbama dėl priežasčių, nurodytų šio įstatymo 8 straipsnio 1 dalies 2, 3, 5, 6, 7, 8, 9 ir 10 punktuose), socialinės pašalpos dydis, apskaičiuotas pagal šio įstatymo 9 straipsnį, išskyrus socialinę pašalpą vaikui (įvaikiui) ar vaikams (įvaikiams), įskaitant pilnamečius vaikus (įvaikius), kai jie mokosi pagal bendrojo ugdymo programą ir laikotarpiu nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos, yra mažinamas:
+2. Darbingo amžiaus darbingiems, bet nedirbantiems (taip pat savarankiškai nedirbantiems) asmenims (išskyrus šio straipsnio 3 dalyje nurodytus atvejus) socialinės pašalpos, apskaičiuotos pagal šio įstatymo 9 straipsnį, dydis yra mažinamas:
 
-1) kai socialinė pašalpa mokama nuo 12 mėnesių iki 24 mėnesių – socialinės pašalpos dydis bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui mažinamas 20 procentų;
+1) 20 procentų – kai socialinė pašalpa mokama nuo 12 mėnesių iki 24 mėnesių;
 
-2) kai socialinė pašalpa mokama nuo 24 mėnesių iki 36 mėnesių – socialinės pašalpos dydis bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui mažinamas 30 procentų;
+2) 30 procentų – kai socialinė pašalpa mokama nuo 24 mėnesių iki 36 mėnesių;
 
-3) kai socialinė pašalpa mokama nuo 36 mėnesių iki 48 mėnesių – socialinės pašalpos dydis bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui mažinamas 40 procentų;
+3) 40 procentų – kai socialinė pašalpa mokama nuo 36 mėnesių iki 48 mėnesių;
 
-4) kai socialinė pašalpa mokama nuo 48 mėnesių iki 60 mėnesių – socialinės pašalpos dydis bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui mažinamas 50 procentų;
+4) 50 procentų – kai socialinė pašalpa mokama nuo 48 mėnesių iki 60 mėnesių;
 
-5) gavusiems (gavusiam) socialinę pašalpą ilgiau kaip 60 mėnesių socialinė pašalpa bendrai gyvenantiems asmenims (išskyrus socialinę pašalpą vaikui (įvaikiui) ar vaikams (įvaikiams), įskaitant pilnamečius vaikus (įvaikius), kai jie mokosi pagal bendrojo ugdymo programą ir laikotarpiu nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos) arba vienam gyvenančiam asmeniui 24 mėnesius neskiriama.
+5) gavusiems socialinę pašalpą ilgiau kaip 60 mėnesių šios dalies 4 punkte nustatyto dydžio socialinė pašalpa skiriama nepinigine forma, kol šioje dalyje nurodyti asmenys nedirbs (taip pat savarankiškai nedirbs) arba nedalyvaus savivaldybės administracijos organizuojamoje visuomenei naudingoje veikloje 12 mėnesių per paskutinius 24 mėnesius.
 
-3. Šio straipsnio 2 dalyje nustatyti socialinės pašalpos mokėjimo laikotarpiai skaičiuojami sudedant laikotarpius, kuriais buvo mokama socialinė pašalpa. Jeigu šio straipsnio 2 dalyje nurodyti asmenys dirbo (taip pat savarankiškai dirbo) 12 mėnesių per paskutinius 24 mėnesius, šio straipsnio 2 dalyje numatyti socialinės pašalpos mokėjimo laikotarpiai pradedami skaičiuoti iš naujo.
+3. Darbingo amžiaus darbingiems, bet nedirbantiems (taip pat savarankiškai nedirbantiems) asmenims socialinės pašalpos dydis nemažinimas esant bent vienam iš šių atvejų, kai jie:
 
-Pastaba. 10 straipsnio 2 dalyje numatyti socialinės pašalpos gavimo laikotarpiai pradedami skaičiuoti nuo šio įstatymo (Nr. XII-329) įsigaliojimo dienos (2013-06-01).
+1) nedirba dėl priežasčių, nurodytų šio įstatymo 8 straipsnio 1 dalies 2, 3, 5, 6, 7, 8, 9 ir 10 punktuose;
+
+2) šio straipsnio 2 dalies 1–5 punktuose nurodytu socialinės pašalpos teikimo laikotarpiu negavo Lietuvos teritorinės darbo biržos ar kitos valstybės valstybinės įdarbinimo tarnybos pasiūlymo dirbti arba dalyvauti aktyvios darbo rinkos politikos priemonėse;
+
+3) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka dalyvauja savivaldybės administracijos organizuojamoje visuomenei naudingoje veikloje.
+
+4. Šio straipsnio 2 dalyje nustatyti socialinės pašalpos mokėjimo laikotarpiai skaičiuojami sudedant laikotarpius, kuriais buvo mokama socialinė pašalpa. Jeigu šio straipsnio 2 dalyje nurodyti asmenys dirbo (savarankiškai dirbo) arba dalyvavo savivaldybės administracijos organizuojamoje visuomenei naudingoje veikloje 12 mėnesių per paskutinius 24 mėnesius, šio straipsnio 2 dalyje numatyti socialinės pašalpos mokėjimo laikotarpiai pradedami skaičiuoti iš naujo nuo mėnesio, kurį šios aplinkybės atsirado, pirmos dienos.
 
 Straipsnio pakeitimai:
 [Nr. XII-329](../../pakeitimai/2013/XII-329.md), 2013-05-16, Žin., 2013, Nr. 57-2861 (2013-06-01)
+Straipsnio pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 11 straipsnis. Kompensacijų dydis
 
@@ -290,14 +310,15 @@ Straipsnio pakeitimai:
 
 1. Kompensacijoms apskaičiuoti prašyme-paraiškoje nurodytam būstui, įskaitant šio įstatymo 7 straipsnio 4 dalyje nustatytus atvejus, taikomi šie normatyvai:
 
-1) naudingojo būsto ploto normatyvas būste gyvenamąją vietą deklaravusiems arba būstą nuomojantiems asmenims: 50 kvadratinių metrų vienam gyvenančiam asmeniui; 38 kvadratiniai metrai pirmam bendrai gyvenančiam asmeniui; 12 kvadratinių metrų antram bendrai gyvenančiam asmeniui; 10 kvadratinių metrų trečiam ir paskesniems bendrai gyvenantiems asmenims. Šie plotai nustatomi pagal kadastrinių matavimų duomenis;
+1) naudingojo būsto ploto normatyvas būste gyvenamąją vietą deklaravusiems arba būstą nuomojantiems asmenims: 50 kvadratinių metrų vienam gyvenančiam asmeniui; 38 kvadratiniai metrai pirmam bendrai gyvenančiam asmeniui; 12 kvadratinių metrų antram bendrai gyvenančiam asmeniui; 10 kvadratinių metrų trečiam ir kiekvienam paskesniam bendrai gyvenančiam asmeniui. Šie plotai nustatomi pagal kadastrinių matavimų duomenis;
 
-2) karšto vandens normatyvas būste gyvenamąją vietą deklaravusiems arba būstą nuomojantiems asmenims: 1,5 kubinio metro pirmam bendrai gyvenančiam asmeniui arba vienam gyvenančiam asmeniui per mėnesį; 1 kubinis metras antram bendrai gyvenančiam asmeniui per mėnesį; 0,5 kubinio metro trečiam ir paskesniems bendrai gyvenantiems asmenims per mėnesį;
+2) karšto vandens normatyvas būste gyvenamąją vietą deklaravusiems arba būstą nuomojantiems asmenims: 1,5 kubinio metro pirmam bendrai gyvenančiam asmeniui arba vienam gyvenančiam asmeniui per mėnesį; 1 kubinis metras antram bendrai gyvenančiam asmeniui per mėnesį; 0,5 kubinio metro trečiam ir kiekvienam paskesniam bendrai gyvenančiam asmeniui per mėnesį;
 
-3) geriamojo vandens normatyvas būste gyvenamąją vietą deklaravusiems arba būstą nuomojantiems asmenims: kai karštam vandeniui paruošti naudojama centralizuotai tiekiama šiluma, 2 kubiniai metrai pirmam bendrai gyvenančiam asmeniui arba vienam gyvenančiam asmeniui per mėnesį, 1,5 kubinio metro antram bendrai gyvenančiam asmeniui per mėnesį, 1 kubinis metras trečiam ir paskesniems bendrai gyvenantiems asmenims per mėnesį; kai karštam vandeniui paruošti naudojamos kitos energijos ar kuro rūšys, 3,5 kubinio metro pirmam bendrai gyvenančiam asmeniui arba vienam gyvenančiam asmeniui per mėnesį, 2,5 kubinio metro antram bendrai gyvenančiam asmeniui per mėnesį, 1,5 kubinio metro trečiam ir paskesniems bendrai gyvenantiems asmenims per mėnesį.
+3) geriamojo vandens normatyvas būste gyvenamąją vietą deklaravusiems arba būstą nuomojantiems asmenims: kai karštam vandeniui paruošti naudojama centralizuotai tiekiama šiluma, 2 kubiniai metrai pirmam bendrai gyvenančiam asmeniui arba vienam gyvenančiam asmeniui per mėnesį, 1,5 kubinio metro antram bendrai gyvenančiam asmeniui per mėnesį, 1 kubinis metras trečiam ir kiekvienam paskesniam bendrai gyvenančiam asmeniui per mėnesį; kai karštam vandeniui paruošti naudojamos kitos energijos ar kuro rūšys, 3,5 kubinio metro pirmam bendrai gyvenančiam asmeniui arba vienam gyvenančiam asmeniui per mėnesį, 2,5 kubinio metro antram bendrai gyvenančiam asmeniui per mėnesį, 1,5 kubinio metro trečiam ir kiekvienam paskesniam bendrai gyvenančiam asmeniui per mėnesį.
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1366](../../pakeitimai/2014/XII-1145.md), 2014-12-02, paskelbta TAR 2014-12-12, i. k. 2014-19552
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 2. Jeigu viename būste gyvenamąją vietą yra deklaravę ir (arba) būstą nuomojasi bendrai gyvenantys asmenys ir vienas gyvenantis asmuo ir (arba) dvi ar daugiau bendrai gyvenančių asmenų grupių, ir (arba) du ar daugiau vienų gyvenančių asmenų, turinčių teisę į būsto šildymo išlaidų kompensacijas, kurie už komunalines paslaugas atsiskaito pagal vieną sąskaitą (atsiskaitomąją knygelę), šioms bendrai gyvenančių asmenų grupėms ir (arba) vieniems gyvenantiems asmenims būsto šildymo išlaidų kompensacijai apskaičiuoti taikomas naudingojo būsto ploto normatyvas apskaičiuojamas tokia pačia tvarka kaip vienai bendrai gyvenančiai asmenų grupei.
 
@@ -385,7 +406,9 @@ PAJAMŲ PINIGINEI SOCIALINEI PARAMAI GAUTI APSKAIČIAVIMAS
 
 1. Skiriant piniginę socialinę paramą, įskaitomos visų bendrai gyvenančių asmenų arba vieno gyvenančio asmens gaunamos pajamos:
 
-1) su darbo ar tarnybos santykiais susijusios pajamos, įskaitant dienpinigius, butpinigius, maistpinigius ir kitas pajamas;
+1) su darbo ar tarnybos santykiais susijusios pajamos, įskaitant dienpinigius, butpinigius, maistpinigius ir kitas pajamas (išskyrus asmenų iki 18 metų pajamas);
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 2) autorinis atlyginimas, pajamos, gautos iš sporto veiklos, atlikėjo veiklos;
 
@@ -411,7 +434,9 @@ Straipsnio punkto pakeitimai:
 
 11) išmokos iš Vaikų išlaikymo fondo;
 
-12) socialinio pobūdžio pajamos (išskyrus vienkartines išmokas ir (ar) pašalpas, mokamas iš valstybės, Valstybinio socialinio draudimo fondo ar savivaldybių biudžetų, subsidijas užimtumui remti, mokamas iš valstybės ar savivaldybių biudžetų, Europos Sąjungos struktūrinių fondų ir Europos prisitaikymo prie globalizacijos padarinių fondo, ir darbdavio mokamas vienkartines išmokas ir (ar) pašalpas bei kas mėnesį gaunamas socialinio pobūdžio pajamas: transporto išlaidų kompensacijas neįgaliesiems; kompensacijas donorams; pagalbos pinigus, mokamus pagal Lietuvos Respublikos socialinių paslaugų įstatymą);
+12) socialinio pobūdžio pajamos (išskyrus vienkartines išmokas ir (ar) pašalpas, mokamas iš valstybės, Valstybinio socialinio draudimo fondo ar savivaldybių biudžetų, subsidijas užimtumui remti, mokamas iš valstybės ar savivaldybių biudžetų, Europos Sąjungos struktūrinių fondų ir Europos prisitaikymo prie globalizacijos padarinių fondo, ir darbdavio mokamas vienkartines išmokas ir (ar) pašalpas bei kas mėnesį gaunamas socialinio pobūdžio pajamas: transporto išlaidų kompensacijas neįgaliesiems; kompensacijas donorams; pagalbos pinigus, mokamus pagal Lietuvos Respublikos socialinių paslaugų įstatymą; globos (rūpybos) išmokos tikslinį priedą, mokamą pagal Lietuvos Respublikos išmokų vaikams įstatymą; būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensaciją, mokamą pagal Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymą);
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 13) išeitinė išmoka, išmokama nutraukiant darbo sutartį;
 
@@ -427,7 +452,9 @@ Straipsnio punkto pakeitimai:
 
 19) loterijų ar kitų žaidimų laimėjimai, prizai;
 
-20) visų rūšių stipendijos (išskyrus stipendijas ir kitą materialinę paramą, teikiamą aukštųjų mokyklų pirmosios, antrosios pakopų, vientisųjų ir laipsnio nesuteikiančių studijų (išskyrus rezidentūros studijų studentus) studentams, studijuojantiems pagal dieninės, nuolatinės ar ištęstinės studijų formų programas (išskyrus asmenis, pakartotinai studijuojančius pagal tos pačios ar žemesnės pakopos studijų programas ir laipsnio nesuteikiančių studijų programas, jeigu daugiau kaip pusę tos studijų programos kreditų jie įgijo valstybės biudžeto lėšomis), ir stipendijas bei kitą materialinę paramą, teikiamą profesinio mokymo įstaigų mokiniams, kurie mokosi pagal profesinio mokymo programą pirmajai kvalifikacijai įgyti);
+20) visų rūšių stipendijos (išskyrus stipendijas ir kitą materialinę paramą, teikiamą aukštųjų mokyklų pirmosios, antrosios pakopų, vientisųjų ir laipsnio nesuteikiančių studijų (išskyrus rezidentūros studijų studentus) studentams, studijuojantiems pagal dieninės, nuolatinės ar ištęstinės studijų formų programas (išskyrus asmenis, pakartotinai studijuojančius pagal tos pačios ar žemesnės pakopos studijų programas ir laipsnio nesuteikiančių studijų programas, jeigu daugiau kaip pusę tos studijų programos kreditų jie įgijo valstybės biudžeto lėšomis), stipendijas bei kitą materialinę paramą, teikiamą profesinio mokymo įstaigų mokiniams, kurie mokosi pagal profesinio mokymo programą pirmajai kvalifikacijai įgyti, ir stipendiją, mokamą bedarbiams, kurie dalyvauja bedarbių ir įspėtų apie atleidimą iš darbo darbingo amžiaus darbuotojų profesiniame mokyme);
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 21) gautos (negrąžintos) paskolos ar jų dalis (išskyrus paskolas ar jų dalis, įskaitomas į turtą, aukštųjų mokyklų studentams teikiamas valstybės paskolas arba valstybės remiamas paskolas, kreditus būstui atnaujinti (modernizuoti), jeigu daugiabučio namo butų savininkai įgyvendino ar įgyvendina valstybės ir (ar) savivaldybės remiamą daugiabučio namo atnaujinimo (modernizavimo) projektą, ir gautas (negrąžintas) paskolas nekilnojamajam turtui pirkti (statyti);
 
@@ -522,7 +549,9 @@ PINIGINĖS SOCIALINĖS PARAMOS TEIKIMAS
 
 7. Prašymas-paraiška gali būti pateikti asmeniškai, paštu, elektroniniu būdu, kai valstybės elektroninės valdžios sistemoje teikiama elektroninė paslauga, arba per atstovą.
 
-8. Jeigu valstybės elektroninės valdžios sistemoje teikiama elektroninė paslauga ir prašymas-paraiška pateikiami elektroniniu būdu, asmuo turi nurodyti, kokios įstaigos gali patvirtinti jo prašyme-paraiškoje pateiktą informaciją. Asmuo, pateikdamas prašymą-paraišką elektroniniu būdu, patvirtina savo tapatybę elektroniniu parašu arba kitais būdais, nustatytais Lietuvos Respublikos teisės aktuose.
+8. Jeigu prašymas-paraiška siunčiamas paštu arba elektroniniu būdu, prie prašymo-paraiškos turi būti pridedamos visų reikiamų dokumentų kopijos, patvirtintos teisės aktų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 9. Buities ir gyvenimo sąlygų patikrinimo aktas yra vienas iš dokumentų teisei į piniginę socialinę paramą nustatyti.
 
@@ -621,11 +650,17 @@ Straipsnio dalies pakeitimai:
 
 2. Savivaldybės administracija, teikdama piniginę socialinę paramą, turi teisę:
 
-1) darbingus nedirbančius (taip pat savarankiškai nedirbančius) ar dirbančius (taip pat savarankiškai dirbančius), atsižvelgiant į darbo laiko ar veiklos trukmę, nesimokančius darbingo amžiaus asmenis, gaunančius piniginę socialinę paramą bendra šio įstatymo nustatyta tvarka arba gaunančius piniginę socialinę paramą, nustatytą šioje dalyje, šio straipsnio 3 ir (ar) 4 dalyse (dalyje), ir nedalyvaujančius aktyvios darbo rinkos politikos priemonėse, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka pasitelkti visuomenei naudingai veiklai atlikti;
+1) darbingus nedirbančius (taip pat savarankiškai nedirbančius) ar dirbančius (taip pat savarankiškai dirbančius), atsižvelgiant į darbo laiko ar veiklos trukmę, nesimokančius darbingo amžiaus asmenis, gaunančius piniginę socialinę paramą bendra šio įstatymo nustatyta tvarka arba gaunančius piniginę socialinę paramą, nustatytą šioje dalyje ir (ar) šio straipsnio 3 dalyje, ir nedalyvaujančius aktyvios darbo rinkos politikos priemonėse, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka pasitelkti visuomenei naudingai veiklai atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
-2) 3 mėnesius neteikti piniginės socialinės paramos arba 3 mėnesiams nutraukti jos teikimą bendrai gyvenantiems asmenims, jeigu bent vienas iš bendrai gyvenančių asmenų nevykdo šio įstatymo 25 straipsnio 2 punkte nustatytos pareigos ir (ar) 25 straipsnio 3 punkte nustatytos pareigos, išskyrus atvejį, kai dėl šių punktų nuostatų nevykdymo nesusidarė piniginės socialinės paramos permoka – išmokėta ne didesnė negu apskaičiuota, įvertinus atsiradusias aplinkybes, piniginė socialinė parama arba piniginės socialinės paramos permoka buvo grąžinta ar yra išskaičiuojama (grąžinama) dalimis. Šiuo atveju socialinė pašalpa skiriama vaikams (įvaikiams), įskaitant pilnamečius vaikus (įvaikius), kai jie mokosi pagal bendrojo ugdymo programą ir laikotarpiu nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos;
+2) 3 mėnesius neteikti piniginės socialinės paramos arba 3 mėnesiams nutraukti jos teikimą bendrai gyvenantiems asmenims, jeigu bent vienas iš bendrai gyvenančių asmenų nevykdo šio įstatymo 25 straipsnio 2 punkte nustatytos pareigos ir (ar) 25 straipsnio 3 punkte nustatytos pareigos, išskyrus atvejį, kai dėl šių punktų nuostatų nevykdymo nesusidarė piniginės socialinės paramos permoka – išmokėta ne didesnė, negu apskaičiuota, įvertinus atsiradusias aplinkybes, piniginė socialinė parama arba piniginės socialinės paramos permoka buvo grąžinta ar asmens raštu pateiktu sutikimu yra išskaičiuojama (grąžinama) dalimis daugiau kaip po 20 procentų mokėtinos sumos per mėnesį. Jeigu nėra šiame punkte nurodytų išimčių, socialinė pašalpa skiriama vaikams (įvaikiams), įskaitant pilnamečius vaikus (įvaikius), kai jie mokosi pagal bendrojo ugdymo programą ir laikotarpiu nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
-3) 3 mėnesius neteikti piniginės socialinės paramos arba 3 mėnesiams nutraukti jos teikimą vienam gyvenančiam asmeniui, jeigu jis nevykdo šio įstatymo 25 straipsnio 2 punkte nustatytos pareigos ir (ar) 25 straipsnio 3 punkte nustatytos pareigos, išskyrus atvejį, kai dėl šių punktų nuostatų nevykdymo nesusidarė piniginės socialinės paramos permoka – išmokėta ne didesnė negu apskaičiuota, įvertinus atsiradusias aplinkybes, piniginė socialinė parama arba piniginės socialinės paramos permoka buvo grąžinta ar yra išskaičiuojama (grąžinama) dalimis;
+3) 3 mėnesius neteikti piniginės socialinės paramos arba 3 mėnesiams nutraukti jos teikimą vienam gyvenančiam asmeniui, jeigu jis nevykdo šio įstatymo 25 straipsnio 2 punkte nustatytos pareigos ir (ar) 25 straipsnio 3 punkte nustatytos pareigos, išskyrus atvejį, kai dėl šių punktų nuostatų nevykdymo nesusidarė piniginės socialinės paramos permoka – išmokėta ne didesnė, negu apskaičiuota, įvertinus atsiradusias aplinkybes, piniginė socialinė parama arba piniginės socialinės paramos permoka buvo grąžinta ar asmens raštu pateiktu sutikimu yra išskaičiuojama (grąžinama) dalimis daugiau kaip po 20 procentų mokėtinos sumos per mėnesį;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 4) jeigu bent vienas iš bendrai gyvenančių asmenų nevykdo šio įstatymo 25 straipsnio 1, 4, 5 ir 6 punktuose nustatytų pareigų, socialinę pašalpą skirti tik vaikui (įvaikiui) ar vaikams (įvaikiams), įskaitant pilnamečius vaikus (įvaikius), kai jie mokosi pagal bendrojo ugdymo programą ir laikotarpiu nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos, pasirenkant ar derinant jos teikimo formą (formas) (pinigais ir (ar) nepinigine forma), o kompensacijų neteikti ar nutraukti jų teikimą, iki pareigos bus įvykdytos;
 
@@ -637,7 +672,9 @@ Straipsnio dalies pakeitimai:
 
 8) 6 mėnesius neteikti piniginės socialinės paramos ar 6 mėnesiams nutraukti jos teikimą darbingo amžiaus darbingam vienam gyvenančiam asmeniui arba darbingo amžiaus darbingiems bendrai gyvenantiems asmenims, kurie dirba savarankiškai ir (ar) vykdo nekilnojamųjų daiktų pardavimo ir (ar) nuomos veiklą ir kuriems ilgiau kaip 6 mėnesius buvo teikiama piniginė socialinė parama, jeigu jie prašyme-paraiškoje nurodo, kad šiuo laikotarpiu iš vykdomos veiklos gavo mažesnes kaip minimalioji mėnesinė alga vidutines pajamas per mėnesį. Šiuo atveju socialinė pašalpa skiriama vaikams (įvaikiams), įskaitant pilnamečius vaikus (įvaikius), kai jie mokosi pagal bendrojo ugdymo programą ir laikotarpiu nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos;
 
-9) 12 mėnesių neteikti piniginės socialinės paramos ar 12 mėnesių nutraukti jos teikimą, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo piniginės socialinės paramos teikimo laikotarpiu nuosavybės teise įgijo privalomą registruoti turtą, kurio vertė didesnė kaip piniginių lėšų normatyvas, nustatytas šio įstatymo 16 straipsnio 5 dalyje, arba nuosavybės teise turimą privalomą registruoti turtą perleido nuosavybėn kitam asmeniui už lėšų sumą, mažesnę kaip pusė šio turto vertės, apskaičiuotos vadovaujantis šio įstatymo 20 straipsnio 5 dalimi;
+9) 6 mėnesius neteikti piniginės socialinės paramos ar 6 mėnesiams nutraukti jos teikimą, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo piniginės socialinės paramos teikimo laikotarpiu nuosavybės teise įgijo privalomą registruoti turtą, kurio vertė didesnė kaip piniginių lėšų normatyvas, nustatytas šio įstatymo 16 straipsnio 5 dalyje, arba nuosavybės teise turimą privalomą registruoti turtą perleido nuosavybėn kitam asmeniui už lėšų sumą, mažesnę kaip pusė šio turto vertės, apskaičiuotos vadovaujantis šio įstatymo 20 straipsnio 5 dalimi;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 10) patikrinusi bendrai gyvenančių asmenų arba vieno gyvenančio asmens gyvenimo sąlygas ir surašiusi buities ir gyvenimo sąlygų patikrinimo aktą, neteikti kompensacijų ar nutraukti jų teikimą, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo deklaruoja gyvenamąją vietą būste arba jį išsinuomoja, bet jame faktiškai negyvena, arba kartu su vienu gyvenančiu asmeniu arba bendrai gyvenančiais asmenimis būste nuolat faktiškai gyvena asmuo (asmenys), kuris (kurie) nėra deklaravęs (deklaravę) gyvenamosios vietos būste arba jo nesinuomoja;
 
@@ -669,7 +706,9 @@ Straipsnio dalies pakeitimai:
 
 9) skirti socialinę pašalpą ir kompensacijas bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui, kai jiems piniginė socialinė parama neskiriama šio įstatymo 21 straipsnio 11 dalyje nustatytu atveju;
 
-10) nemažinti socialinės pašalpos dydžio, kaip nustatyta šio įstatymo 10 straipsnio 2 dalies 1–5 punktuose, jeigu Lietuvos teritorinė darbo birža ar kitos valstybės valstybinė įdarbinimo tarnyba socialinės pašalpos teikimo laikotarpiu nepasiūlė darbo arba nepasiūlė dalyvauti aktyvios darbo rinkos politikos priemonėse;
+10) Neteko galios nuo 2016-09-30
+Straipsnio punkto naikinimas:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 11) skirti piniginę socialinę paramą kaip vienam gyvenančiam asmeniui pilnamečiui vaikui (įvaikiui) iki 24 metų, kuris mokosi pagal bendrojo ugdymo programą (įskaitant laikotarpį nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos) ar pagal formaliojo profesinio mokymo programą arba studijuoja aukštojoje mokykloje (įskaitant akademinių atostogų dėl ligos ar nėštumo laikotarpį), kai mirė vienas iš jo tėvų (įtėvių).
 
@@ -708,7 +747,9 @@ Piniginę socialinę paramą gaunantys nepasiturintys gyventojai privalo:
 
 4) savivaldybės administracijos reikalavimu deklaruoti turimą turtą (įskaitant gaunamas pajamas) Gyventojų turto deklaravimo įstatymo nustatyta tvarka;
 
-5) sudaryti savivaldybių socialiniams darbuotojams galimybę tikrinti gyvenimo sąlygas, turimą turtą ir užimtumą;
+5) sudaryti savivaldybių socialiniams darbuotojams ir (ar) kitiems savivaldybės administracijos direktoriaus įgaliotiems savivaldybės administracijos valstybės tarnautojams, savivaldybės administracijos darbuotojams galimybę tikrinti gyvenimo sąlygas, turimą turtą ir užimtumą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 6) dalyvauti savivaldybės administracijos organizuojamoje visuomenei naudingoje veikloje Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 
@@ -789,6 +830,10 @@ priedas
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
 1. 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva 2004/38/EB dėl Sąjungos piliečių ir jų šeimos narių teisės laisvai judėti ir gyventi valstybių narių teritorijoje, iš dalies keičianti Reglamentą (EEB) Nr. 1612/68 ir naikinanti Direktyvas 64/221/EEB, 68/360/EEB, 72/194/EEB, 73/148/EEB, 75/34/EEB, 75/35/EEB, 90/364/EEB, 90/365/EEB ir 93/96/EEB (OL 2004 m. specialusis leidimas, 19 skyrius, 5 tomas, p. 46).
+
+2. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis (OL 2014 L 128, p. 8).
+Papildyta punktu:
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
 Pakeitimai:
 
@@ -926,3 +971,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1853](../../pakeitimai/2015/XII-1853.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10599
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 17 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 1, 2, 8, 10, 12, 17, 20, 23, 25 straipsnių ir priedo pakeitimo įstatymas
