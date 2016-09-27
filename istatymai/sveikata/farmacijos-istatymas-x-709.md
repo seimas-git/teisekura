@@ -302,7 +302,9 @@ Straipsnio dalies pakeitimai:
 
 68. Vaistinio preparato stiprumas – veikliųjų medžiagų kiekis dozuotėje, tūrio arba masės vienete (atsižvelgiant į farmacinę formą).
 
-69. Vaistinių prekės – prekės, kurių grupių sąrašą tvirtina sveikatos apsaugos ministras ir kurias leidžiama įsigyti, laikyti ir parduoti (išduoti) vaistinėse. Ši sąvoka neapima vaistinių preparatų.
+69. Vaistinių prekės – gyventojų sveikatos stiprinimui ir išsaugojimui, ligų prevencijai, taip pat asmens higienai ir kūno priežiūrai skirtos prekės, kurias galima įsigyti, laikyti ir parduoti (išduoti) vaistinėse laikantis šio įstatymo ir kitų teisės aktų, reglamentuojančių vaistinių veiklą, reikalavimų. Ši sąvoka neapima vaistinių preparatų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2646](../../pakeitimai/2016/XII-2646.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24686
 
 691. Vaistinių preparatų prekybos tarpininkas – asmuo, užsiimantis vaistinių preparatų prekybos tarpininkavimu.
 
@@ -1913,7 +1915,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
 
-14. Be vaistinių preparatų, vaistinės gali parduoti (išduoti) sveikatos apsaugos ministro nustatytas vaistinių prekes.
+14. Be vaistinių preparatų, vaistinės gali parduoti (išduoti) saugos, kokybės, ženklinimo ir kitus atitinkamoms prekių grupėms teisės aktų nustatytus reikalavimus atitinkančias vaistinių prekes, jeigu atitinkamoms prekėms įsigyti, laikyti ir parduoti (išduoti) yra gauti Lietuvos Respublikos ar Europos Sąjungos kompetentingų institucijų leidimai, kai pagal teisės aktų reikalavimus tokie leidimai yra būtini. Vaistinių prekės laikomos atskirai nuo vaistinių preparatų sveikatos apsaugos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2646](../../pakeitimai/2016/XII-2646.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24686
 
 15. Visuomenės vaistinė, universiteto vaistinė, ligoninės vaistinė, jas likviduojant, reorganizuojant ar pradėjus bankroto procedūrą, gali grąžinti turimus vaistinius preparatus didmeninio platinimo licencijos turėtojui ar gamybos licencijos turėtojui, iš kurio juos įsigijo, arba jas reorganizuojant gali perduoti turimus vaistinius preparatus kitai vaistinei, kuri dalyvauja reorganizavime, kol galioja juridinio asmens vaistinės veiklos licencija.
 Straipsnio dalies pakeitimai:
@@ -3424,3 +3428,8 @@ Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2, 4, 5, 7, 8, 19, 20, 21, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2647](../../pakeitimai/2016/XII-2647.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24616
 Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2, 8, 24, 25, 29-2, 29-3 ir 33 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2646](../../pakeitimai/2016/XII-2646.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24686
+Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2 ir 35 straipsnių pakeitimo įstatymas
