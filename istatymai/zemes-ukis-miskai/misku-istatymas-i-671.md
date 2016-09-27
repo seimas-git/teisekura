@@ -343,13 +343,19 @@ Straipsnio pakeitimai:
 
 3) reikalauti iš juridinių ir fizinių asmenų pažymų apie miško išteklių įsigijimą ir naudojimą, o jeigu jų nėra, – reikalauti žodinių ir raštiškų pasiaiškinimų dėl veiksmų, susijusių su miško išteklių naudojimu;
 
-4) įstatymų nustatyta tvarka paimti iš asmenų, padariusių administracinės teisės pažeidimus, neteisėtai įsigytą medieną, kitus miško išteklius ar sumedžiotus gyvūnus, brakonieriavimo priemones;
+4) įstatymų nustatyta tvarka paimti iš asmenų, padariusių administracinius nusižengimus, neteisėtai įsigytą medieną, kitus miško išteklius ar sumedžiotus gyvūnus, brakonieriavimo priemones;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2641](../../pakeitimai/2016/XII-2641.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24677
 
-5) asmenis, padariusius administracinius teisės pažeidimus, įstatymų nustatyta tvarka pristatyti į policiją arba į savivaldybės seniūnijos patalpas kaimo gyvenamojoje vietovėje asmens tapatybei nustatyti;
+5) asmenis, padariusius administracinius nusižengimus, jų sutikimu, įstatymų nustatyta tvarka pristatyti į policiją arba į savivaldybės seniūnijos patalpas kaimo gyvenamojoje vietovėje asmens tapatybei nustatyti, o jiems nesutinkant – kreiptis į policiją dėl administracinėn atsakomybėn traukiamo asmens sulaikymo;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2641](../../pakeitimai/2016/XII-2641.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24677
 
 6) sustabdyti arba uždrausti neteisėtą ūkinę veiklą miško valdoje, jeigu šia veikla pažeidžiamas šis įstatymas, kitų teisės aktų reikalavimai ir daroma žala miškui;
 
-7) įstatymų nustatyta tvarka surašyti administracinių teisės pažeidimų protokolus, skirti administracines nuobaudas už šio įstatymo ir kitų teisės aktų reikalavimų pažeidimus, numatytus Administracinių teisės pažeidimų kodekse;
+7) įstatymų nustatyta tvarka surašyti administracinių nusižengimų protokolus, skirti administracines nuobaudas už šio įstatymo ir kitų teisės aktų reikalavimų pažeidimus, numatytus Administracinių nusižengimų kodekse;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2641](../../pakeitimai/2016/XII-2641.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24677
 
 8) Ginklų ir šaudmenų kontrolės įstatymo nustatyta tvarka saugoti, laikyti ir nešioti šaunamąjį ginklą, o šio straipsnio 3–9 dalyse nustatyta tvarka naudoti šaunamąjį ginklą, fizinę ir psichinę prievartą bei specialiąsias priemones;
 
@@ -915,3 +921,8 @@ Lietuvos Respublikos miškų įstatymo Nr. I-671 6, 8, 9 ir 22 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2584](../../pakeitimai/2016/XII-2584.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20338
 Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4, 5, 7 ir 11 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2641](../../pakeitimai/2016/XII-2641.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24677
+Lietuvos Respublikos miškų įstatymo Nr. I-671 6 straipsnio pakeitimo įstatymas
