@@ -401,9 +401,14 @@ TEISĖ MEDŽIOTI. MEDŽIOTOJO BILIETAS
 
 2) teisti už tyčinius nusikaltimus, jei dar neišnykęs ar nepanaikintas teistumas;
 
-3) atlieka bausmę už kriminalinius nusikaltimus;
+3) atlieka bausmę už nusikalstamas veikas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2640](../../pakeitimai/2016/XII-2640.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24674
 
-4) padarė administracinį teisės pažeidimą, susijusį su medžioklę ar žūklę reglamentuojančių teisės aktų reikalavimų nesilaikymu, neteisėtu ginklo panaudojimu, kėsindamiesi į nuosavybę ar viešąją tvarką, jeigu nuo nuobaudos vykdymo pabaigos praėjo mažiau kaip 1 metai;
+4) padarė administracinį nusižengimą, susijusį su medžioklę ar žvejybą reglamentuojančių teisės aktų reikalavimų nesilaikymu, neteisėtu ginklo panaudojimu, jeigu nuo administracinės nuobaudos ar (ir) administracinio poveikio priemonės įvykdymo pabaigos praėjo mažiau kaip 1 metai;
+TAR pastaba. 14 straipsnio 2 dalies 4 punkto nuostatos taikomos ir tais atvejais, kai padaryti administraciniai teisės pažeidimai, numatyti Lietuvos Respublikos administracinių teisės pažeidimų kodekse, patvirtintame 1984 m. įstatymu Nr. X-4449.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2640](../../pakeitimai/2016/XII-2640.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24674
 
 5) neturi nuolatinės gyvenamosios vietos Lietuvos Respublikos teritorijoje;
 
@@ -470,7 +475,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 
-3. Administracinių teisės pažeidimų bylas dėl Medžioklės Lietuvos Respublikos teritorijoje taisyklių ir kitų medžioklę reglamentuojančių teisės aktų pažeidimo Administracinių teisės pažeidimų kodekso nustatyta tvarka nagrinėja ir teisę medžioti atima valstybiniai aplinkos apsaugos inspektoriai, valstybiniai miškų pareigūnai ir valstybiniai saugomų teritorijų pareigūnai.
+3. Administracinių nusižengimų bylas dėl Medžioklės Lietuvos Respublikos teritorijoje taisyklių ir kitų medžioklę reglamentuojančių teisės aktų pažeidimo Administracinių nusižengimų kodekso nustatyta tvarka nagrinėja ir teisę medžioti atima valstybiniai aplinkos apsaugos inspektoriai, valstybiniai miškų pareigūnai ir valstybiniai saugomų teritorijų pareigūnai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2640](../../pakeitimai/2016/XII-2640.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24674
 
 4. Aplinkos ministerijos regiono aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisija informaciją apie priimtus sprendimus panaikinti asmenims suteiktą teisę medžioti ir kitos institucijos informaciją apie medžiotojams skirtas nuobaudas privalo pateikti Aplinkos ministerijai ir medžiotojų visuomeninėms organizacijoms, kurių nariai yra šie asmenys.
 Straipsnio dalies pakeitimai:
@@ -609,3 +616,8 @@ Lietuvos Respublikos medžioklės įstatymo 5, 8, 14, 15, 16 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
 Lietuvos Respublikos medžioklės įstatymo 7, 8, 9, 11, 12, 13, 14, 18, 22 straipsnių pakeitimo ir papildymo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2640](../../pakeitimai/2016/XII-2640.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24674
+Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 14, 16 straipsnių pakeitimo įstatymas
