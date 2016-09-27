@@ -842,22 +842,28 @@ užtraukia baudą nuo trisdešimt iki dviejų šimtų devyniasdešimt eurų.
 3. Šio straipsnio 2 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo dviejų šimtų aštuoniasdešimt iki šešių šimtų eurų.
 
-4. Veikliųjų medžiagų, įskaitant eksportui skirtas veikliąsias medžiagas, gamyba, importas iš trečiųjų šalių ir platinimas nesilaikant nustatytų veiklos sąlygų
+4. Ikiklinikiniam tyrimui atlikti reikalingų vaistų (vaistinių preparatų), kurie nėra šio tyrimo objektas, įsigijimą, laikymą, apskaitą reglamentuojančių Lietuvos Respublikos farmacijos įstatymo nuostatų pažeidimas
+užtraukia baudą mokslo ir studijų institucijų, kitų juridinių asmenų, organizacijų ir jų padalinių vadovams ar kitiems atsakingiems asmenims, taip pat asmenims, turintiems Valstybinės maisto ir veterinarijos tarnybos išduotą leidimą atlikti bandymą su gyvūnais, nuo vieno šimto keturiasdešimt iki penkių šimtų aštuoniasdešimt eurų.
+
+5. Veikliųjų medžiagų, įskaitant eksportui skirtas veikliąsias medžiagas, gamyba, importas iš trečiųjų šalių ir platinimas nesilaikant nustatytų veiklos sąlygų
 užtraukia baudą nuo dviejų šimtų šešiasdešimt iki vieno tūkstančio penkių šimtų eurų.
 
-5. Vaistų (vaistinių preparatų) pardavimo (išdavimo) gyventojams sąlygų nesilaikymas
+6. Vaistų (vaistinių preparatų) pardavimo (išdavimo) gyventojams sąlygų nesilaikymas
 užtraukia baudą farmacinės veiklos vadovams nuo penkių šimtų iki dviejų tūkstančių keturių šimtų eurų.
 
-6. Vaistinės veikla nesilaikant nustatytų licencijuojamos veiklos sąlygų, išskyrus pažeidimus, dėl kurių sustabdomas ar panaikinamas licencijos galiojimas,
+7. Vaistinės veikla nesilaikant nustatytų licencijuojamos veiklos sąlygų, išskyrus pažeidimus, dėl kurių sustabdomas ar panaikinamas licencijos galiojimas,
 užtraukia baudą vaistinės veiklos ir gamybinės vaistinės veiklos licenciją turinčių juridinių asmenų vadovams nuo šešių šimtų iki dviejų tūkstančių trijų šimtų eurų.
 
-7. Teisės aktuose nustatytų kvalifikuoto asmens arba farmacinės veiklos vadovo pareigų nevykdymas ar netinkamas vykdymas
+8. Teisės aktuose nustatytų kvalifikuoto asmens arba farmacinės veiklos vadovo pareigų nevykdymas ar netinkamas vykdymas
 užtraukia baudą kvalifikuotiems asmenims arba farmacinės veiklos vadovams nuo aštuonių šimtų iki trijų tūkstančių eurų.
 
-8. Vaistų (vaistinių preparatų) gamyba, žmogaus kraujo plazmos ruošimas, didmeninis platinimas nesilaikant nustatytų licencijuojamos veiklos sąlygų, išskyrus pažeidimus, dėl kurių sustabdomas ar panaikinamas licencijos galiojimas,
+9. Vaistų (vaistinių preparatų) gamyba, žmogaus kraujo plazmos ruošimas, didmeninis platinimas nesilaikant nustatytų licencijuojamos veiklos sąlygų, išskyrus pažeidimus, dėl kurių sustabdomas ar panaikinamas licencijos galiojimas,
 užtraukia baudą farmacinės veiklos licenciją turinčių juridinių asmenų vadovams nuo aštuonių šimtų iki trijų tūkstančių eurų.
 
-9. Už šio straipsnio 4, 5 dalyse numatytus administracinius nusižengimus gali būti skiriamas vaistų (vaistinių preparatų) ar veikliųjų medžiagų konfiskavimas.
+10. Už šio straipsnio 4, 5, 6 dalyse numatytus administracinius nusižengimus gali būti skiriamas vaistų (vaistinių preparatų) ar veikliųjų medžiagų konfiskavimas.
+
+Straipsnio pakeitimai:
+[Nr. XII-2649](../pakeitimai/2016/XII-2649.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24689
 
 67 straipsnis. Vaistų (vaistinių preparatų) reklamos reikalavimų ir informacijos apie vaistus (vaistinius preparatus) skleidimo reikalavimų pažeidimas
 
@@ -9288,3 +9294,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 235, 356, 357, 360, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 Lietuvos Respublikos administracinių nusižengimų kodekso 12, 28, 29, 291, 294, 295, 297, 299, 301, 302, 589, 681, 684, 686 straipsnių ir priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2649](../pakeitimai/2016/XII-2649.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24689
+Lietuvos Respublikos administracinių nusižengimų kodekso 66 straipsnio pakeitimo įstatymas
