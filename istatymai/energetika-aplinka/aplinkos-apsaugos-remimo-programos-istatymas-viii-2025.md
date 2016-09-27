@@ -29,9 +29,10 @@ Programos lėšas (įplaukas) sudaro:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2297](../../pakeitimai/2016/XII-2297.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10401
 
-3) lėšos, gautos kaip didesnio tarifo mokestis už aplinkos teršimą, kai šis mokestis taikomas už nuslėptą teršalų ir apmokestinamųjų gaminių bei apmokestinamosios pakuotės kiekį, už normatyvus viršijantį teršalų kiekį, taip pat lėšos iš baudų už nuslėptą, limitus viršijantį, sugadintą valstybinių gamtos išteklių kiekį ar valstybinių gamtos išteklių, kurių panaudojimo sąlygos buvo pablogintos, kiekį;
+3) lėšos, gautos kaip didesnio tarifo mokestis už aplinkos teršimą, kai šis mokestis taikomas už nuslėptą teršalų, sunaudotų degalų, sąvartyne pašalintų atliekų ir apmokestinamųjų gaminių bei pripildytos gaminių apmokestinamosios pakuotės kiekį, už normatyvus viršijantį teršalų kiekį, taip pat lėšos iš baudų už nuslėptą, limitus viršijantį, sugadintą valstybinių gamtos išteklių kiekį ar valstybinių gamtos išteklių, kurių panaudojimo sąlygos buvo pablogintos, kiekį;
 Straipsnio punkto pakeitimai:
 [Nr. IX-2380](../../pakeitimai/2004/IX-2380.md), 2004-07-15, Žin., 2004, Nr. 116-4328 (2004-07-27), i. k. 1041010ISTA0IX-2380
+[Nr. XII-2644](../../pakeitimai/2016/XII-2644.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24684
 
 4) lėšos, gautos Lietuvos Respublikos teisės aktų nustatyta tvarka realizavus konfiskuotus aplinkos apsaugos nusikaltimų ir pažeidimų padarymo įrankius bei priemones ir neteisėtai įgytus gamtos išteklius;
 
@@ -124,7 +125,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                        VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -181,4 +182,9 @@ Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025
 11.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2297](../../pakeitimai/2016/XII-2297.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10401
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 3 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2644](../../pakeitimai/2016/XII-2644.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24684
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 3 straipsnio pakeitimo įstatymas
