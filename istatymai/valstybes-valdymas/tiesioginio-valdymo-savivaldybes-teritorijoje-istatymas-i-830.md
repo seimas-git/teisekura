@@ -24,7 +24,9 @@ Vilnius
 
 2) remdamasi teismų sprendimais, Vyriausybė konstatuoja, kad savivaldybės taryba šiurkščiai pažeidinėja Lietuvos Respublikos Konstituciją bei įstatymus;
 
-3) savivaldybės taryba per Vietos savivaldos įstatyme nustatytą laiką neišrenka mero ir nepaskiria mero pavaduotojo bei savivaldybės administracijos direktoriaus;
+3) savivaldybės taryba per Vietos savivaldos įstatyme nustatytą laiką nepaskiria mero pavaduotojo (pavaduotojų), savivaldybės administracijos direktoriaus, nesudaro savivaldybės tarybos Kontrolės komiteto ir (ar) nepaskiria šio komiteto pirmininko, nesudaro Vietos savivaldos įstatyme nustatytų savivaldybės tarybos komisijų ir (ar) nepaskiria šių komisijų pirmininkų;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2637](../../pakeitimai/2016/XII-2637.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24612
 
 4) 2 ketvirčius iš eilės nevyksta savivaldybės tarybos posėdžiai;
 
@@ -90,7 +92,7 @@ Savivaldybė, kurios teritorijoje laikinai įvestas tiesioginis valdymas, naudoj
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                              ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -113,3 +115,8 @@ Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos miestų ir rajonų lai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-1584](../../pakeitimai/2003/IX-1584.md), 2003-05-27, Žin., 2003, Nr. 57-2532 (2003-06-13), i. k. 1031010ISTA0IX-1584
 Lietuvos Respublikos įstatymo "Dėl Lietuvos Respublikos miestų ir rajonų laikino tiesioginio valdymo" pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2637](../../pakeitimai/2016/XII-2637.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24612
+Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatymo Nr. I-830 2 straipsnio pakeitimo įstatymas
