@@ -393,7 +393,9 @@ Susisiekimo ministerija:
 
 20) skiria šio įstatymo 36 straipsnyje nustatytas sankcijas;
 
-21) pagal kompetenciją taiko Lietuvos Respublikos administracinių teisės pažeidimų kodekse nustatytas poveikio priemones už administracinius teisės pažeidimus;
+21) Neteko galios nuo 2017-01-01;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2485](../../pakeitimai/2016/XII-2485.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18455
 
 22) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
 
@@ -692,15 +694,20 @@ Papildyta straipsniu:
 
 5) naftos ir naftos produktų įrenginių eksploatavimo.
 
-2. Energetikos įrenginių eksploatavimo veiklos atestatai išduodami fiziniams asmenims, turintiems teisę gyventi Lietuvos Respublikoje, arba Lietuvos Respublikoje įsteigtiems juridiniams asmenims, kitų valstybių narių juridinių asmenų ar kitų organizacijų padaliniams, įsteigtiems Lietuvos Respublikoje. Atestatai išduodami ne ilgesniam kaip penkerių metų laikotarpiui. Konkretūs atestatų galiojimo terminai ir jų nustatymo kriterijai, taip pat atestatuose įrašytų duomenų keitimo atvejai ir tvarka nustatomi šiame įstatyme ir Energetikos ministerijos patvirtintose Asmenų, turinčių teisę eksploatuoti energetikos įrenginius, atestavimo taisyklėse.
+2. Energetikos įrenginių eksploatavimo veiklos atestatai išduodami ne ilgesniam kaip penkerių metų laikotarpiui. Konkretūs atestatų galiojimo terminai ir jų nustatymo kriterijai, taip pat atestatuose įrašytų duomenų keitimo atvejai ir tvarka nustatomi šiame įstatyme ir Energetikos ministerijos patvirtintose Asmenų, turinčių teisę eksploatuoti energetikos įrenginius, atestavimo taisyklėse.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2650](../../pakeitimai/2016/XII-2485.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24690
 
-3. Energetikos įrenginių eksploatavimo veiklos atestatai išduodami šio straipsnio  2 dalyje nurodytiems asmenims, jeigu jie atitinka šiuos reikalavimus:
+3. Energetikos įrenginių eksploatavimo veiklos atestatai išduodami asmenims, nurodytiems šio įstatymo 2 straipsnio 1 dalyje, jeigu jie atitinka šiuos reikalavimus:
 
 1) turi technologinę įrangą, prietaisus ir kitas priemones, reikalingus veiksmams, kurių reikia energetikos įrenginiams eksploatuoti, atlikti;
 
 2) turi technologinius, techninius dokumentus, kuriuose nurodyti eksploatuojamų energetikos įrenginių techniniai duomenys ir rekomenduojamos eksploatavimo procedūros;
 
 3) energetikos darbuotojai, kurie eksploatuos energetikos įrenginius, ir darbų vadovai, kurie vadovaus energetikos įrenginių eksploatavimo darbams, yra reikiamos kvalifikacijos ir yra atestuoti šio įstatymo 28 straipsnyje nustatyta tvarka.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-2650](../../pakeitimai/2016/XII-2485.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24690
 
 4. Energetikos įrenginių eksploatavimo veiklos atestatą turintis asmuo privalo laikytis šių sąlygų:
 
@@ -1241,3 +1248,13 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 34 straipsnio pakeitimo ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2703](../../pakeitimai/2016/XII-2703.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26482
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 6, 34 straipsnių ir priedo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2485](../../pakeitimai/2016/XII-2485.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18455
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 8 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2650](../../pakeitimai/2016/XII-2485.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24690
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 22 straipsnio pakeitimo įstatymas
