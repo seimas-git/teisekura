@@ -18,19 +18,25 @@ ASMENYS
 
 1 straipsnis. Teisė gauti valstybinę socialinio draudimo pensiją
 
-1. Teisę gauti valstybinę socialinio draudimo pensiją turi nuolatiniai Lietuvos Respublikos gyventojai, asmenys, kuriems taikomi Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentai, taip pat asmenys, nurodyti šio straipsnio 3, 4 ir 5 dalyse, kurie visi šio įstatymo nustatytą laiką buvo privalomai draudžiami arba patys draudėsi valstybiniu socialiniu pensijų draudimu.
+1. Teisę gauti valstybinę socialinio draudimo pensiją turi asmenys, jeigu jie:
 
-2. Nuolatiniais Lietuvos Respublikos gyventojais laikomi Lietuvos Respublikos piliečiai, kurių duomenys apie gyvenamąją vietą Lietuvos Respublikoje, o neturinčių gyvenamosios vietos – apie savivaldybę, kurioje jie gyvena, yra įrašyti į Lietuvos Respublikos gyventojų registrą, taip pat nuolat Lietuvos Respublikoje gyvenantys užsieniečiai.
+1) gyvena Lietuvos Respublikoje ir Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka yra deklaravę gyvenamąją vietą Lietuvos Respublikoje (neturintys gyvenamosios vietos – įtraukti į gyvenamosios vietos neturinčių asmenų apskaitą);
 
-3. Lietuvoje nuolat gyvenantys užsieniečiai, taip pat asmenys, kuriems taikomi šio įstatymo priede nurodyti Europos Sąjungos teisės aktai ir kurie šio įstatymo nustatytą laiką buvo privalomai draudžiami arba patys draudėsi valstybiniu socialiniu pensijų draudimu, turi vienodą teisę gauti valstybinę socialinio draudimo pensiją pagal šį įstatymą, jeigu Lietuvos Respublikos tarptautinės sutartys nenustato kitokių šių asmenų pensinio aprūpinimo sąlygų.
+2) gyvena valstybėse, kuriose jiems taikomos Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatos;
 
-4. Užsienyje nuolat gyvenantys asmenys, kurie šio įstatymo nustatytą laiką buvo privalomai draudžiami arba patys draudėsi valstybiniu socialiniu pensijų draudimu, turi teisę gauti valstybines socialinio draudimo pensijas pagal šį įstatymą ir Lietuvos Respublikos tarptautinėse sutartyse ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentuose nustatyta tvarka. Užsienyje gyvenantys asmenys, kuriems taikomi šio įstatymo priede nurodyti Europos Sąjungos teisės aktai, turi teisę gauti valstybinę socialinio draudimo pensiją šio straipsnio 5 dalyje nustatytomis sąlygomis.
+3) gyvena valstybėse, kuriose jiems taikomos Lietuvos Respublikos tarptautinių sutarčių nuostatos dėl pensijų mokėjimo;
 
-5. Asmenys, gyvenantys valstybėse, kuriose jiems netaikomos Lietuvos Respublikos tarptautinių sutarčių ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatos dėl pensijų mokėjimo, jeigu jie yra įgiję ne mažesnį už minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti dirbdami Lietuvos įmonėse, įstaigose, organizacijose, turi teisę gauti valstybines socialinio draudimo pensijas pagal šį įstatymą už šio įstatymo 8 straipsnyje (išskyrus 8 straipsnio 4 dalį) ir 54 straipsnyje nurodytus laikotarpius Lietuvos Respublikos Vyriausybės nustatyta tvarka. Lietuvos Respublikos teisės aktų nustatyta tvarka reabilituotiems politiniams kaliniams ir tremtiniams, dalį stažo įgijusiems kalinimo metu ar tremtyje, sąlyga įgyti minimalų stažą dirbant Lietuvos įmonėse, įstaigose, organizacijose netaikoma.
+4) gyvena valstybėse, kuriose jiems netaikomos Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų ir Lietuvos Respublikos tarptautinių sutarčių nuostatos dėl pensijų mokėjimo.
+
+2. Šio straipsnio 1 dalies 1–3 punktuose nurodyti asmenys turi teisę gauti valstybinę socialinio draudimo pensiją, jeigu jie atitinka šio įstatymo nustatytus valstybinio socialinio pensijų draudimo stažo reikalavimus atitinkamos rūšies valstybinei socialinio draudimo pensijai skirti ir yra sukakę šio įstatymo nustatytą senatvės pensijos amžių ar pripažinti nedarbingais arba iš dalies darbingais, o tokiems asmenims mirus (Lietuvos Respublikos civilinio kodekso nustatyta tvarka asmenis pripažinus mirusiais ar nežinia kur esančiais), – jų sutuoktiniai ir vaikai (įvaikiai).
+
+3. Šio straipsnio 1 dalies 4 punkte nurodyti asmenys pagal šį įstatymą teisę gauti valstybinę socialinio draudimo pensiją įgyja tik tuo atveju, jeigu jie yra sukakę šio įstatymo nustatytą senatvės pensijos amžių ar pripažinti nedarbingais arba iš dalies darbingais ir įgiję ne mažesnį kaip minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies valstybinei socialinio draudimo pensijai gauti dirbdami Lietuvos įmonėse, įstaigose, organizacijose. Lietuvos Respublikos asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atkūrimo įstatymo nustatyta tvarka reabilituotiems politiniams kaliniams ir tremtiniams (toliau – reabilituoti politiniai kaliniai ir tremtiniai), dalį valstybinio socialinio pensijų draudimo stažo įgijusiems kalinimo metu ar tremtyje, sąlyga įgyti minimalų stažą dirbant Lietuvos įmonėse, įstaigose ar organizacijose netaikoma.
 
 Straipsnio pakeitimai:
 [Nr. XI-2137](../../pakeitimai/2012/XI-2137.md), 2012-06-28, Žin., 2012, Nr. 80-4141 (2012-07-10)
 [Nr. XII-738](../../pakeitimai/2013/XII-738.md), 2013-12-23, Žin., 2013, Nr. 140-7089 (2013-12-30)
+Straipsnio pakeitimai:
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
 
 11 straipsnis. Įgyvendinami Europos Sąjungos teisės aktai
 
@@ -90,9 +96,9 @@ Straipsnio pakeitimai:
 [Nr. XI-2170](../../pakeitimai/2012/XI-2170.md), 2012-06-29, Žin., 2012, Nr. 83-4344 (2012-07-14)
 [Nr. XI-2300](../../pakeitimai/2012/XI-2300.md), 2012-10-17, Žin., 2012, Nr. 129-6474 (2012-11-08)
 
-3 straipsnis. Valstybinių socialinio draudimo pensijų skyrimo sąlygos
-
-Pagal šį įstatymą valstybinės socialinio draudimo pensijos skiriamos asmenims, nurodytiems 1 ir 2 straipsniuose, jeigu jie atitinka šio įstatymo nustatytus valstybinio socialinio pensijų draudimo stažo reikalavimus atitinkamai pensijos rūšiai skirti ir sukanka šio įstatymo nustatytą amžių, pripažįstami nedarbingais arba iš dalies darbingais, o tokiems asmenims mirus, – jų šeimos nariams.
+3 straipsnis. Neteko galios nuo 2016-09-30
+Straipsnio naikinimas:
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
 
 ANTRASIS SKIRSNIS
 PENSIJŲ RŪŠYS
@@ -493,11 +499,15 @@ Skyriaus pavadinimas keistas:
 
 2. Šio straipsnio 1 dalyje nustatytos sąlygos, skiriant našlių pensiją šio įstatymo 35 straipsnyje nurodytam mirusio asmens sutuoktiniui, netaikomos, jeigu asmuo mirė iki 1991 m. birželio 1 d.
 
-3. Asmenų, mirusių po Valstybinio socialinio draudimo įstatymo įsigaliojimo, t. y. po 1991 m. birželio 1 d., sutuoktiniui bei vaikams (įvaikiams) našlių ar našlaičių pensija skiriama, jei asmuo mirties dieną buvo nuolatinis Lietuvos Respublikos gyventojas.
+3. Neteko galios nuo 2016-09-30
+Straipsnio dalies naikinimas:
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
 
 4. Našlių ir našlaičių pensija neskiriama, o paskirtosios mokėjimas nutraukiamas asmenims, teismo nuosprendžiu pripažintiems kaltais už tyčinio nusikaltimo mirusiajam, už kurį ši pensija skiriama ir mokama, padarymą.
 
-5. Šiame įstatyme nustatyta tvarka teisę gauti našlių ar našlaičių pensiją įgyja asmenys, gyvenantys valstybėse, kuriose jiems netaikomos Lietuvos Respublikos tarptautinių sutarčių ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatos dėl pensijų mokėjimo, taip pat asmenys, kuriems taikomi šio įstatymo priede nurodyti Europos Sąjungos teisės aktai, jeigu mirusysis (nustatyta tvarka pripažintas mirusiu ar nežinia kur esančiu) buvo įgijęs ne mažesnį kaip minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti (atsižvelgiant į asmens amžių mirties (pripažinimo nežinia kur esančiu) dieną) dirbdamas Lietuvos įmonėse, įstaigose, organizacijose arba buvo Lietuvos Respublikos teisės aktų nustatyta tvarka reabilituotas politinis kalinys ar tremtinys, dalį stažo įgijęs kalinimo metu ar tremtyje.
+5. Šio įstatymo nustatyta tvarka našlių ar našlaičių pensija skiriama asmenims, gyvenantiems valstybėse, kuriose jiems netaikomos Lietuvos Respublikos tarptautinių sutarčių ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatos, taip pat mirus asmeniui (asmenį pripažinus mirusiu ar nežinia kur esančiu), nurodytam šio įstatymo 1 straipsnio 1 dalies 4 punkte, jeigu mirusysis (pripažintas mirusiu ar nežinia kur esančiu) buvo įgijęs ne mažesnį kaip minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti (atsižvelgiant į asmens amžių mirties (pripažinimo mirusiu ar nežinia kur esančiu) dieną) dirbdamas Lietuvos įmonėse, įstaigose, organizacijose arba buvo reabilituotas politinis kalinys ar tremtinys, dalį stažo įgijęs kalinimo metu ar tremtyje.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
 
 Straipsnio pakeitimai:
 [Nr. X-979](../../pakeitimai/2006/X-979--socialinio-draudimo-pensiju-istatymas-i-549.md), 2006-12-12, Žin., 2006, Nr. 139-5295 (2006-12-21)
@@ -638,22 +648,22 @@ Straipsnio pakeitimai:
 [Nr. XII-770](../../pakeitimai/2014/XII-770.md), 2014-01-23, paskelbta TAR 2014-01-30, i. k. 2014-00709
 Pastaba. Asmenims, kuriems kitos rūšies valstybinės socialinio draudimo pensijos buvo paskirtos iki šio įstatymo įsigaliojimo ir kuriems, pasirinkus gauti anksčiau mokėtą pensiją, nebuvo apskaičiuotas naujo dydžio priedas už stažo metus (įskaitant papildomą stažą, įgytą iki kitos rūšies pensijos skyrimo mėnesio), naujas priedo už stažo metus dydis pagal šio įstatymo nuostatas be asmens prašymo perskaičiuojamas nuo šio įstatymo įsigaliojimo dienos.
 
-43 straipsnis. Pensijos mokėjimas pensijos gavėjui persikėlus gyventi į užsienį (atvykus gyventi į Lietuvos Respubliką)
+43 straipsnis. Pensijos mokėjimas pensijos gavėjui persikėlus gyventi į užsienį
 
-1. Pensijos gavėjui persikėlus nuolat gyventi į kitą valstybę, jam mokama paskirtoji pensija, išskyrus našlių ar našlaičių pensijas, jeigu pensijos gavėjas yra įgijęs ne mažesnį kaip minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti ir visą valstybinio socialinio pensijų draudimo stažą įgijo dirbdamas Lietuvos įmonėse, įstaigose ar organizacijose arba pensijos gavėjas yra reabilituotas politinis kalinys ar tremtinys, įgijęs dalį stažo kalinimo metu ar tremtyje (54 straipsnis). Tais atvejais, kai pensijos gavėjas yra įgijęs ne mažesnį kaip minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti dirbdamas Lietuvos įmonėse, įstaigose ar organizacijose, tačiau į jo valstybinio socialinio pensijų draudimo stažą buvo įskaityti šiam stažui prilyginti laikotarpiai, įgyti dirbant kitose valstybėse (54 straipsnis), pensija perskaičiuojama tik pagal valstybinio socialinio pensijų draudimo stažo, įgyto dirbant Lietuvos įmonėse, įstaigose ar organizacijose, duomenis ir mokama perskaičiuotoji pensija.
+1. Pensijos gavėjui persikėlus gyventi į kitą valstybę, kurioje jam netaikomos Lietuvos Respublikos tarptautinių sutarčių ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatos dėl pensijų mokėjimo, ir savo išvykimą deklaravus Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka, jam mokama paskirtoji pensija, išskyrus našlių ar našlaičių pensijas, jeigu pensijos gavėjas yra įgijęs ne mažesnį kaip minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti ir visą valstybinio socialinio pensijų draudimo stažą įgijo dirbdamas Lietuvos įmonėse, įstaigose ar organizacijose arba pensijos gavėjas yra reabilituotas politinis kalinys ar tremtinys, įgijęs dalį stažo kalinimo metu ar tremtyje (54 straipsnis). Tais atvejais, kai pensijos gavėjas yra įgijęs ne mažesnį kaip minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti dirbdamas Lietuvos įmonėse, įstaigose ar organizacijose, tačiau į jo valstybinio socialinio pensijų draudimo stažą buvo įskaityti šiam stažui prilyginti laikotarpiai, įgyti dirbant kitose valstybėse (54 straipsnis), pensija perskaičiuojama tik pagal valstybinio socialinio pensijų draudimo stažo, įgyto dirbant Lietuvos įmonėse, įstaigose ar organizacijose, duomenis ir mokama perskaičiuotoji pensija.
 
-2. Tais atvejais, kai į kitą valstybę persikeliančiam nuolat gyventi pensijos gavėjui yra paskirta našlių ar našlaičių pensija, paskirtoji našlių ar našlaičių pensija mokama, jei mirusysis (nustatyta tvarka pripažintas mirusiu ar nežinia kur esančiu) atitiko šio įstatymo 34 straipsnio 5 dalyje nurodytas sąlygas. Jeigu našlių pensija paskirta iki 2007 m. sausio 1 d. ar našlaičių pensija paskirta už mirusiojo (nustatyta tvarka pripažinto mirusiu ar nežinia kur esančiu) įgytą minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti dirbant Lietuvos įmonėse, įstaigose ar organizacijose, tačiau į jo valstybinio socialinio pensijų draudimo stažą buvo įskaityti šiam stažui prilyginti laikotarpiai, įgyti dirbant kitose valstybėse (54 straipsnis), našlių ar našlaičių pensija perskaičiuojama tik pagal valstybinio socialinio pensijų draudimo stažo, įgyto dirbant Lietuvos įmonėse, įstaigose ar organizacijose, duomenis ir mokama perskaičiuotoji pensija.
+2. Tais atvejais, kai pensijos gavėjui, persikeliančiam gyventi į kitą valstybę, kurioje jam netaikomos Lietuvos Respublikos tarptautinių sutarčių ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatos dėl pensijų mokėjimo, yra paskirta našlių ar našlaičių pensija, paskirtoji našlių ar našlaičių pensija mokama, jeigu mirusysis (pripažintas mirusiu ar nežinia kur esančiu) atitiko šio įstatymo 34 straipsnio 5 dalyje nurodytas sąlygas. Jeigu našlių pensija paskirta iki 2007 m. sausio 1 d. ar našlaičių pensija paskirta už mirusiojo (pripažinto mirusiu ar nežinia kur esančiu) įgytą minimalų valstybinio socialinio pensijų draudimo stažą atitinkamos rūšies pensijai gauti dirbant Lietuvos įmonėse, įstaigose ar organizacijose, tačiau į jo valstybinio socialinio pensijų draudimo stažą buvo įskaityti šiam stažui prilyginti laikotarpiai, įgyti dirbant kitose valstybėse (54 straipsnis), našlių ar našlaičių pensija perskaičiuojama tik pagal valstybinio socialinio pensijų draudimo stažo, įgyto dirbant Lietuvos įmonėse, įstaigose ar organizacijose, duomenis ir mokama perskaičiuotoji pensija.
 
-3. Kitais atvejais pensija išmokama už šešis mėnesius į priekį išvykimo mėnesio dydžio, toliau ji nebemokama.
+3. Tais atvejais, kai pensijos gavėjas, persikeliantis gyventi į kitą valstybę, neatitinka šio straipsnio 1 ir 2 dalyse nustatytų reikalavimų, pensija išmokama už šešis ateinančius mėnesius išvykimo mėnesio dydžio ir toliau nebemokama.
 
-4. Pensijos gavėjui, kuriam pensija persikėlus nuolat gyventi į kitą valstybę buvo mokama pagal šio straipsnio 1 ir (ar) 2 dalis arba buvo paskirta ir mokama kaip nuolat gyvenančiam kitoje valstybėje pagal šio įstatymo 1 straipsnio 5 dalį, ši pensija toliau mokama jam grįžus (atvykus) gyventi į Lietuvos Respubliką, neatsižvelgiant į tai, kad pensijos gavėjas nėra nuolatinis Lietuvos Respublikos gyventojas.
-
-5. Lietuvos Respublikai prisijungus prie tarptautinių konvencijų arba sudarius tarptautines sutartis dėl pensijos mokėjimo, pensija mokama taip, kaip nustatyta tarptautinėse konvencijose arba sutartyse.
+4. Lietuvos Respublikai prisijungus prie tarptautinių konvencijų arba sudarius tarptautines sutartis dėl pensijos mokėjimo, pensija mokama taip, kaip nustatyta tarptautinėse konvencijose arba sutartyse.
 
 Straipsnio pakeitimai:
 [Nr. X-1393](../../pakeitimai/2007/X-1393.md), 2007-12-20, Žin., 2007, Nr. 138-5648 (2007-12-29)
 [Nr. XI-2137](../../pakeitimai/2012/XI-2137.md), 2012-06-28, Žin., 2012, Nr. 80-4141 (2012-07-10)
-[Nr. XII-738](../../pakeitimai/2013/XII-738.md), 2013-12-23, Žin., 2013, Nr. 140-7089 (2013-12-30)
+[Nr. XII-738](../../pakeitimai/2013/XII-738.md), 2013-12-23, Žin., 2013, Nr. 140-7089 (2013-12-30
+Straipsnio pakeitimai:
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
 
 44 straipsnis. Pensijos permokėjimas arba neprimokėjimas
 
@@ -809,7 +819,9 @@ NUO 1995 M. SAUSIO 1 D. SKIRIAMOS PENSIJOS
 
 4. Šiame straipsnyje išvardyti laikotarpiai į valstybinio socialinio pensijų draudimo stažą įskaitomi Valstybinių socialinio draudimo pensijų skyrimo ir mokėjimo nuostatuose nustatyta tvarka ir tik tuo atveju, jei už juos asmuo negauna kitos valstybės pensijos.
 
-5. Šio įstatymo 1 straipsnio 5 dalyje ir 43 straipsnio 1 dalyje nurodytiems asmenims į valstybinio socialinio pensijų draudimo stažą įskaitomi tik tie šiame straipsnyje išvardyti laikotarpiai, kuriais asmuo dirbo Lietuvos įmonėse, įstaigose ir organizacijose.
+5. Šio įstatymo 1 straipsnio 3 dalyje ir 43 straipsnio 1 dalyje nurodytiems asmenims į valstybinio socialinio pensijų draudimo stažą įskaitomi tik tie šiame straipsnyje išvardyti laikotarpiai, kuriais asmuo dirbo Lietuvos įmonėse, įstaigose ir organizacijose.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
 
 Straipsnio pakeitimai:
 [Nr. XI-958](../../pakeitimai/2010/XI-958.md), 2010-06-30, Žin., 2010, Nr. 86-4516 (2010-07-20)
@@ -1082,6 +1094,10 @@ priedas
 1. 2009 m. gegužės 25 d. Tarybos direktyva 2009/50/EB dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo sąlygų siekiant dirbti aukštos kvalifikacijos darbą (OL 2009 L 155, p. 17).
 
 2. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/98/ES dėl vienos prašymų išduoti leidimą trečiųjų šalių piliečiams gyventi ir dirbti valstybės narės teritorijoje pateikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų šalių darbuotojų bendrų teisių (OL 2011 L 343, p. 1).
+
+3. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/36/ES dėl trečiųjų šalių piliečių atvykimo ir buvimo tikslu dirbti sezoniniais darbuotojais sąlygų (OL 2014 L 94, p. 375).
+Papildyta punktu:
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
 
 Įstatymas papildytas priedu:
 [Nr. XI-2137](../../pakeitimai/2012/XI-2137.md), 2012-06-28, Žin., 2012, Nr. 80-4141 (2012-07-10)
@@ -1579,3 +1595,8 @@ Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatymo Nr. I-5
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1394](../../pakeitimai/2014/XII-1203.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19921
 Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatymo Nr. I-549 2 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2626](../../pakeitimai/2016/XII-2626.md), 2016-09-21, paskelbta TAR 2016-09-29, i. k. 2016-24198
+Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatymo Nr. I-549 1, 34, 43, 54 straipsnių, priedo pakeitimo ir 3 straipsnio pripažinimo netekusiu galios įstatymas
