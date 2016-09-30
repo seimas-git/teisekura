@@ -71,7 +71,9 @@ CIVILINĖS KRAŠTO APSAUGOS TARNYBOS ATLIKIMO SĄLYGOS
 
 4) pagal sveikatos būklę yra tinkamas civilinei krašto apsaugos tarnybai;
 
-5) atitinka teisės aktuose nustatytus reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija arba asmens patikimumo pažymėjimą – kai pagal jo pareigas tokį leidimą arba pažymėjimą būtina turėti;
+5) atitinka reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, – kai pagal jo pareigas tokį leidimą būtina turėti;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2376](../../pakeitimai/2016/XII-2376.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14736
 
 6) yra ne jaunesnis kaip 18 metų ir ne vyresnis kaip Valstybinių socialinio draudimo pensijų įstatyme nustatyto senatvės pensijos amžiaus.
 
@@ -525,3 +527,8 @@ Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 6 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1449](../../pakeitimai/2014/XII-1443.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20789
 Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 2, 3, 4, 8, 10, 12, 15, 16, 17, 18, 19, 20, 22 straipsnių pakeitimo ir Statuto papildymo 18-1 straipsniu įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2376](../../pakeitimai/2016/XII-2376.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14736
+Lietuvos Respublikos civilinės krašto apsaugos tarnybos statuto 3 straipsnio pakeitimo įstatymas
