@@ -319,7 +319,9 @@ PRIĖMIMAS Į VALSTYBĖS TARNAUTOJŲ PAREIGAS
 
 5. Be to, į valstybės tarnautojo pareigas priimami asmenys turi atitikti specialiuosius reikalavimus, nustatytus pareigybės aprašyme. Pareigybės aprašyme negali būti nustatyti tokie specialieji reikalavimai, kurie nebūtini pareigybės aprašyme nustatytoms funkcijoms atlikti. Į karjeros valstybės tarnautojo pareigas priimamam asmeniui nėra privalomas reikalavimas turėti valstybės tarnybos stažą, išskyrus įstatymų nustatytus atvejus.
 
-6. Jei valstybės tarnautojo pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija, kandidatūra teisės aktų nustatyta tvarka patikrinama iki asmens, pripažinto laimėjusiu konkursą, priėmimo į valstybės tarnautojo pareigas arba iki asmens priėmimo į valstybės tarnautojo pareigas, į kurias šio Įstatymo nustatyta tvarka priimama be konkurso. Į valstybės tarnautojo pareigas asmuo yra priimamas gavus kompetentingos valstybės institucijos išvadą, kad šiam asmeniui gali būti išduotas asmens patikimumo pažymėjimas arba leidimas dirbti ar susipažinti su įslaptinta informacija.
+6. Jei valstybės tarnautojo pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, kandidatūra patikrinama iki asmens, pripažinto laimėjusiu konkursą, priėmimo į valstybės tarnautojo pareigas arba iki asmens priėmimo į valstybės tarnautojo pareigas, į kurias šio Įstatymo nustatyta tvarka priimama be konkurso. Į valstybės tarnautojo pareigas asmuo yra priimamas gavus kompetentingos valstybės institucijos išvadą, kad šiam asmeniui gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
 
 Straipsnio pakeitimai:
 [Nr. IX-1426](../../pakeitimai/2003/IX-1426.md), 2003-04-03, Žin., 2003, Nr. 38-1671 (2003-04-24)
@@ -644,7 +646,9 @@ VALSTYBĖS TARNAUTOJŲ KARJERA
 
 8. Karjeros valstybės tarnautoją laikinai perkelti į kitas pareigas galima tik jo rašytiniu sutikimu, išskyrus karo padėties, nepaprastosios padėties ar ypatingų situacijų atvejus.
 
-9. Karjeros valstybės tarnautojas šio straipsnio 1–8 dalyse nurodytais atvejais ir sąlygomis į pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas asmens patikimumo pažymėjimas arba leidimas dirbti ar susipažinti su įslaptinta informacija.
+9. Karjeros valstybės tarnautojas šio straipsnio 1–8 dalyse nurodytais atvejais ir sąlygomis į pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
 
 10. Į karjeros valstybės tarnautojo ar įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo pagrindu), laikinai negalinčio eiti pareigų, pareigas kitas karjeros valstybės tarnautojas gali būti perkeltas, iki grįš negalintis eiti pareigų valstybės tarnautojas. Kitais atvejais laikinai perkeltas į kitas pareigas karjeros valstybės tarnautojas negali būti ilgiau negu vienerius metus per penkerius tarnybos metus. Šis reikalavimas netaikomas valstybės tarnautojo laikino perkėlimo, uždraudus jam dirbti ar susipažinti su įslaptinta informacija, atvejais.
 
@@ -663,7 +667,9 @@ Straipsnio pakeitimai:
 
 2. Statutinį valstybės tarnautoją laikinai perkelti į kitas pareigas galima tik jo rašytiniu sutikimu, kuriame nurodomas perkėlimo terminas, išskyrus karo padėties, nepaprastosios padėties ar ypatingų situacijų atvejus. Statutinis valstybės tarnautojas gali būti perkeltas į kitas pareigas šio straipsnio 1 dalyje nurodytu atveju, jeigu jis atitinka pareigybės aprašyme nustatytus specialiuosius reikalavimus.
 
-3. Statutinis valstybės tarnautojas šiame straipsnyje nurodytais atvejais ir sąlygomis į pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas asmens patikimumo pažymėjimas arba leidimas dirbti ar susipažinti su įslaptinta informacija.
+3. Statutinis valstybės tarnautojas šiame straipsnyje nurodytais atvejais ir sąlygomis į pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
 
 4. Laikinai perkeltam į kitas pareigas statutiniam valstybės tarnautojui mokamas ne mažesnis kaip iki perkėlimo nustatytas darbo užmokestis.
 
@@ -681,7 +687,7 @@ Politinio (asmeninio) pasitikėjimo valstybės tarnautojo ar pakaitinio politini
 
 183 straipsnis. Valstybės tarnautojo laikinas perkėlimas į kitas valstybės tarnautojo pareigas uždraudus jam dirbti ar susipažinti su įslaptinta informacija
 
-1. Valstybės tarnautojui, kurio pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija, uždraudus dirbti ar susipažinti su įslaptinta informacija ir paslapčių subjekto vadovui ar jo įgaliotam asmeniui nusprendus, kad tas valstybės tarnautojas negali vykdyti pavestų funkcijų nesinaudodamas įslaptinta informacija, šis tarnautojas gali būti laikinai perkeltas į kitas valstybės tarnautojo pareigas, kurių pareigybės aprašyme nėra nustatytas specialusis reikalavimas atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija:
+1. Valstybės tarnautojui, kurio pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, uždraudus dirbti ar susipažinti su įslaptinta informacija ir paslapčių subjekto vadovui ar jo įgaliotam asmeniui nusprendus, kad tas valstybės tarnautojas negali vykdyti pavestų funkcijų nesinaudodamas įslaptinta informacija, šis tarnautojas gali būti laikinai perkeltas į kitas valstybės tarnautojo pareigas, kurių pareigybės aprašyme nėra nustatytas specialusis reikalavimas atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija:
 
 1) karjeros valstybės tarnautojas – į to paties lygio ar žemesnes karjeros valstybės tarnautojo ar įstaigos vadovo pareigas;
 
@@ -691,6 +697,9 @@ Politinio (asmeninio) pasitikėjimo valstybės tarnautojo ar pakaitinio politini
 
 4) statutinis valstybės tarnautojas – į to paties lygio ar žemesnes statutinio, karjeros valstybės tarnautojo ar įstaigos vadovo pareigas.
 
+Straipsnio dalies pakeitimai:
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
+
 2. Valstybės tarnautojas gali būti laikinai perkeltas į kitas pareigas, jeigu jis atitinka jo pareigybės aprašyme nustatytus specialiuosius reikalavimus.
 
 3. Valstybės tarnautojas gali būti perkeltas į kitas pareigas toje pačioje ar kitoje valstybės ar savivaldybės institucijoje ar įstaigoje, esančioje toje pačioje arba kitoje gyvenamojoje vietovėje.
@@ -699,7 +708,9 @@ Politinio (asmeninio) pasitikėjimo valstybės tarnautojo ar pakaitinio politini
 
 5. Valstybės tarnautoją laikinai perkelti į kitas pareigas galima tik jo rašytiniu sutikimu, išskyrus karo padėties, nepaprastosios padėties ar ypatingų situacijų atvejus.
 
-6. Valstybės tarnautojas į kitas pareigas laikinai perkeliamas ne ilgesniam kaip Valstybės ir tarnybos paslapčių įstatymo 17 straipsnio 7 dalyje nustatytam asmens kandidatūros tikrinimo laikotarpiui.
+6. Valstybės tarnautojas į kitas pareigas laikinai perkeliamas ne ilgesniam kaip Valstybės ir tarnybos paslapčių įstatymo 18 straipsnio 8 dalyje nustatytam asmens kandidatūros tikrinimo laikotarpiui.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
 
 7. Laikinai perkeltam į kitas pareigas valstybės tarnautojui mokamas ne mažesnis kaip iki perkėlimo nustatytas darbo užmokestis.
 
@@ -710,7 +721,9 @@ Politinio (asmeninio) pasitikėjimo valstybės tarnautojo ar pakaitinio politini
 
 1. Karjeros valstybės tarnautojas arba statutinis valstybės tarnautojas jo rašytiniu sutikimu gali būti perkeltas į kitas pareigas Lietuvos Respublikos diplomatinėse atstovybėse, konsulinėse įstaigose ir atstovybėse prie tarptautinių organizacijų, taip pat dirbti į specialiąsias misijas.
 
-2. Karjeros valstybės tarnautojas arba statutinis valstybės tarnautojas į šio straipsnio 1 dalyje nurodytas pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas asmens patikimumo pažymėjimas arba leidimas dirbti ar susipažinti su įslaptinta informacija.
+2. Karjeros valstybės tarnautojas arba statutinis valstybės tarnautojas į šio straipsnio 1 dalyje nurodytas pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
 
 3. Atsižvelgiant į delegavimą į tarptautines institucijas ir užsienio valstybių institucijas reglamentuojančius teisės aktus, karjeros valstybės tarnautojas arba statutinis valstybės tarnautojas jo rašytiniu sutikimu gali būti laikinai perkeltas į pareigas tarptautinėje institucijoje ar užsienio valstybės institucijoje. Pretenduojantys būti laikinai perkelti į šias pareigas valstybės tarnautojai atrenkami Vyriausybės nustatyta tvarka.
 
@@ -736,7 +749,9 @@ Straipsnio pakeitimai:
 
 4. Įstaigos vadovas (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo pagrindu) jo prašymu gali būti perkeltas į kitas laisvas tos pačios ar žemesnės kategorijos karjeros valstybės tarnautojo pareigas toje pačioje ar kitoje valstybės ar savivaldybės institucijoje ar įstaigoje, jeigu jis atitinka pareigybės aprašyme nustatytus specialiuosius reikalavimus.
 
-5. Valstybės tarnautojas ir įstaigos vadovas į šio straipsnio 1, 2 ir 4 dalyse nurodytas pareigas, kurių pareigybės aprašyme yra nustatytas specialusis reikalavimas atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant asmens patikimumo pažymėjimą arba leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas asmens patikimumo pažymėjimas arba leidimas dirbti ar susipažinti su įslaptinta informacija.
+5. Valstybės tarnautojas ir įstaigos vadovas į šio straipsnio 1, 2 ir 4 dalyse nurodytas pareigas, kurių pareigybės aprašyme yra nustatytas specialus reikalavimas atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, perkeliamas tik tada, kai yra kompetentingos valstybės institucijos išvada, kad šiam asmeniui gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
 
 6. Valstybės tarnautojo perkėlimo tarnybinio kaitumo būdu į kitas valstybės tarnautojo pareigas tvarką nustato Vyriausybė.
 
@@ -3362,3 +3377,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 29 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2497](../../pakeitimai/2016/XII-2497.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19351
 Lietuvos Respublikos valstybės tarnybos įstatymo 3 priedo pakeitimo ir kai kurių su juo susijusių įstatymų pripažinimo netekusiais galios įstatymo Nr. XII-681 2 ir 3 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2380](../../pakeitimai/2016/XII-2380.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14741
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 9, 18, 18-1, 18-3, 19 ir 20 straipsnių pakeitimo įstatymas
