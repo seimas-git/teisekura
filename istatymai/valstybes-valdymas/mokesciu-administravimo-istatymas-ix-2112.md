@@ -224,7 +224,7 @@ Straipsnio punkto pakeitimai:
 
 26) socialinis mokestis;
 
-27) (neteko galios nuo 2007-11-22);
+27) (neteko galios nuo 2007-11-22).
 
 28) Neteko galios nuo 2015-05-21
 Straipsnio punkto naikinimas:
@@ -757,7 +757,17 @@ Mokesčių mokėtojas privalo:
 
 10) šio Įstatymo 421 straipsnyje nustatyta tvarka pateikti Valstybinei mokesčių inspekcijai informaciją apie šio Įstatymo 421 straipsnyje nurodytus sandorius;
 
-11) atlikti kitas šiame ir kituose įstatymuose bei jų lydimuosiuose teisės aktuose numatytas pareigas.
+11) šio Įstatymo 422 straipsnyje nustatyta tvarka pateikti Valstybinei mokesčių inspekcijai pridėtinės vertės mokesčio sąskaitų faktūrų duomenis;
+Papildyta straipsnio punktu:
+[Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
+
+12) šio Įstatymo 423 straipsnyje nustatyta tvarka pateikti Valstybinei mokesčių inspekcijai važtaraščių ir kitų prekių gabenimo dokumentų duomenis;
+Papildyta straipsnio punktu:
+[Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
+
+13) atlikti kitas šiame ir kituose įstatymuose bei jų lydimuosiuose teisės aktuose numatytas pareigas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
 
 Straipsnio pakeitimai:
 [Nr. XI-1875](../../pakeitimai/2011/XI-1875.md), 2011-12-22, Žin., 2011, Nr. 163-7766 (2011-12-31)
@@ -799,6 +809,24 @@ Straipsnio punkto pakeitimai:
 
 Papildyta straipsniu:
 [Nr. XI-2078](../../pakeitimai/2012/XI-2078.md), 2012-06-19, Žin., 2012, Nr. 76-3927 (2012-06-30)
+
+422 straipsnis. Pridėtinės vertės mokesčio sąskaitų faktūrų duomenų pateikimas
+
+1. Pridėtinės vertės mokesčio mokėtojai, kaip jie apibrėžti Pridėtinės vertės mokesčio įstatyme, mokesčių teisės aktų nustatyta tvarka privalantys tvarkyti gaunamų ir išrašomų pridėtinės vertės mokesčio sąskaitų faktūrų apskaitą, privalo pateikti Valstybinei mokesčių inspekcijai gaunamų ir išrašomų pridėtinės vertės mokesčio sąskaitų faktūrų registrų duomenis. Šių duomenų turinį nustato centrinis mokesčių administratorius.
+
+2. Šio straipsnio 1 dalyje nurodyti duomenys pateikiami centrinio mokesčių administratoriaus nustatyta tvarka ir terminais.
+
+Papildyta straipsniu:
+[Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
+
+423 straipsnis. Važtaraščių ir kitų krovinių gabenimo dokumentų duomenų pateikimas
+
+1. Mokesčių mokėtojai, kurie siunčia, veža ar gauna krovinius Lietuvos Respublikoje kelių transportu, privalo pateikti Valstybinei mokesčių inspekcijai važtaraščių ir kitų krovinių gabenimo dokumentų, jeigu šie teisės aktų nustatyta tvarka turi būti išrašyti, duomenis. Šių duomenų turinį nustato centrinis mokesčių administratorius.
+
+2. Šio straipsnio 1 dalyje nurodyti duomenys pateikiami centrinio mokesčių administratoriaus nustatyta tvarka ir terminais.
+
+Papildyta straipsniu:
+[Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
 
 43 straipsnis. Mokesčių mokėtojų registras
 
@@ -1059,11 +1087,18 @@ Jei mokesčio įstatymas nenustato kitaip, atitinkamo mokesčio deklaracijos for
 
 75 straipsnis. Mokesčio deklaracijos pateikimo būdai
 
-1. Mokesčio deklaracija pateikiama raštu.
+1. Mokesčio deklaracija pateikiama centrinio mokesčių administratoriaus nustatyta tvarka elektroniniu būdu, išskyrus šiame straipsnyje nustatytus atvejus, kuriais mokesčių mokėtojas turi teisę pasirinkti mokesčio deklaraciją pateikti raštu.
 
-2. Šio Įstatymo nurodytais atvejais, taip pat centrinio mokesčių administratoriaus nustatytais kitais atvejais ir tvarka mokesčio deklaracija gali būti pateikta elektroniniu būdu.
+2. Mokesčio deklaracija gali būti pateikiama raštu šiais atvejais:
 
-3. Mokesčių mokėtojas turi teisę pasirinkti mokesčio deklaracijos pateikimo būdą.
+1) kai teikiama gyventojų pajamų mokesčio metinė deklaracija;
+
+2) kai mokesčio deklaracijos pateikti elektroniniu būdu neįmanoma dėl objektyvių priežasčių arba elektroninis deklaracijos pateikimo būdas lemtų akivaizdžiai neproporcingą administracinę naštą.
+
+3. Su mokesčio apskaičiavimu ir sumokėjimu susijusių apyskaitų, ataskaitų, duomenų ir kitų dokumentų pateikimui mutatis mutandis taikomos šio straipsnio nuostatos dėl mokesčio deklaracijos pateikimo.
+
+Straipsnio pakeitimai:
+[Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
 
 76 straipsnis. Mokesčio deklaracijos pateikimo terminas
 
@@ -2643,3 +2678,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 28, 41, 55,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1985](../../pakeitimai/2015/XI-558--2016-01-01.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16907
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 14 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40, 75 straipsnių pakeitimo ir Įstatymo papildymo 42-2, 42-3 straipsniais įstatymas
