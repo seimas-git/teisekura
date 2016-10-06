@@ -1966,7 +1966,9 @@ MODELINIS TEISMO PROCESAS
 
 127 straipsnis. Individualiosios vienarūšės bylos
 
-1. Teisės ir faktų požiūriu vienarūšės individualiosios administracinės bylos (toliau – individualiosios vienarūšės bylos), kurios kyla dėl norminio teisės administracinio akto pripažinimo prieštaraujančiu Konstitucijai ar įstatymams pasekmių, gali būti nagrinėjamos šiame skirsnyje nustatyta modelinio teismo proceso tvarka. Šiame skirsnyje neaptartais atvejais taikomos kitos šio įstatymo nuostatos.
+1. Teisės ir faktų požiūriu vienarūšės individualiosios administracinės bylos (toliau – individualiosios vienarūšės bylos), kurios kyla dėl norminio teisės akto pripažinimo prieštaraujančiu Konstitucijai ar įstatymams pasekmių, gali būti nagrinėjamos šiame skirsnyje nustatyta modelinio teismo proceso tvarka. Šiame skirsnyje neaptartais atvejais taikomos kitos šio įstatymo nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2655](../../pakeitimai/2016/XII-2399.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24695
 
 2. Jeigu yra duomenų, kad viename ar keliuose apygardų administraciniuose teismuose yra nagrinėjama daugiau kaip 20 individualiųjų vienarūšių bylų, viena ar daugiau iš anksčiau nurodytų administracinių bylų gali būti nagrinėjama šio įstatymo 129 straipsnyje nustatyta tvarka ir vadinama modeline byla (modelinėmis bylomis).
 
