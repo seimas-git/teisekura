@@ -253,4 +253,4 @@ Bendrovė obligacijų savininkų patikėtiniui moka sutartyje dėl obligacijų s
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
