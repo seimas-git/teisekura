@@ -23,7 +23,7 @@ BENDROSIOS NUOSTATOS
 
 2. Egzempliorius – į Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių, Europos bendrijos svarbos gyvūnų ir augalų rūšių sąrašus įrašytos arba pagal tarptautinius susitarimus saugomos, nykstančios rūšies gyvas arba negyvas individas, bet kuri jo dalis ar gaminys iš jo, taip pat daiktas, kurio sudėtyje pagal dokumentus, pakuotę, žymėjimą ar etiketę arba kitas aplinkybes yra tų rūšių dalių ar gaminių iš jų.
 
-3. Europos bendrijos svarbos rūšys – gyvūnų ir augalų, egzistuojančių europinėje teritorijoje valstybių narių, kurioms taikoma Europos bendrijos steigimo sutartis, rūšys, kurios:
+3. Europos bendrijos svarbos rūšys – gyvūnų ir augalų, egzistuojančių europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, rūšys, kurios:
 
 1) yra nykstančios, išskyrus rūšis, kurių natūralaus arealo pakraščio dalis toje teritorijoje yra nedidelė ir kurioms negresia išnykimas ar kurios nėra pažeidžiamos Vakarų Palearktikos regione;
 
@@ -34,6 +34,9 @@ BENDROSIOS NUOSTATOS
 4) yra endeminės ir joms reikalingas išskirtinis dėmesys dėl specifinio jų buveinės pobūdžio ir (arba) dėl jų naudojimo galimo poveikio jų buveinei ir (arba) jų apsaugos būklei;
 
 5) yra išvardytos šios dalies 1–4 punktuose ir yra arba gali būti įtrauktos į šio įstatymo 2 priedo 2 punkte nurodyto Europos Sąjungos teisės akto II ir (arba) IV ar V priedus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
 
 4. Grybas – natūraliai augantis ar dirbtinai pasodintas laukinio grybo rūšies bet kurios jo biologinio vystymosi stadijos individas. Grybais pagal šį įstatymą taip pat laikomos grybų sporos, lengvai atpažįstamos ar identifikuojamos grybo dalys ar gaminiai iš jų, taip pat sunykę grybų egzemplioriai.
 
@@ -49,13 +52,17 @@ BENDROSIOS NUOSTATOS
 
 10. Perkėlimas – saugomų laukinių gyvūnų, augalų, grybų individų perkėlimas iš vienos vietos į kitą ir įkurdinimas tos rūšies natūraliame areale.
 
-11. Prioritetinė Europos bendrijos svarbos rūšis – šio straipsnio 3 dalies 1 punkte nurodyta augalų ar gyvūnų rūšis, už kurios apsaugą Europos bendrija yra ypač atsakinga dėl to, kad didelė jų natūralaus paplitimo arealo dalis patenka į europinę teritoriją valstybių narių, kurioms taikoma Europos bendrijos steigimo sutartis.
+11. Prioritetinė Europos bendrijos svarbos rūšis – šio straipsnio 3 dalies 1 punkte nurodyta augalų ar gyvūnų rūšis, už kurios apsaugą Europos bendrija yra ypač atsakinga dėl to, kad didelė jų natūralaus paplitimo arealo dalis patenka į europinę teritoriją valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
 
 12. Radavietė – geografinė vieta ar plotas, kuriuose aptinkama (pastebima) ar kitaip nustatoma gyvūnų rūšių individų.
 
 13. Reintrodukcija – procesas, kai rūšis pakartotinai įkurdinima jos natūraliame areale, kuriame ji gyveno, bet išnyko ar buvo išnaikinta.
 
-14. Rūšies apsaugos būklė – apsaugos kokybę rodanti rūšį veikiančių poveikių visuma, galinti turėti ilgalaikį poveikį rūšies paplitimui, jos populiacijų gausumui europinėje teritorijoje valstybių narių, kurioms taikoma Europos bendrijos steigimo sutartis.
+14. Rūšies apsaugos būklė – rūšį veikiančių poveikių visuma, galinti turėti ilgalaikį poveikį rūšies paplitimui, jos populiacijų gausumui, atsižvelgiant į vertinimą, europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, arba Lietuvos Respublikos teritorijoje, arba šios rūšies natūraliame areale.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
 
 15. Rūšies buveinė – specifiniais abiotiniais ir biotiniais veiksniais pasižyminti gamtinė aplinka, kurioje rūšis gyvena bet kuriuo savo biologinio ciklo etapu.
 
@@ -297,9 +304,17 @@ Saugomų rūšių apsauga užtikrinama:
 
 1) laukinius paukščius medžioja laikydamasis Aplinkos ministerijos tvirtinamų Medžioklės Lietuvos Respublikos teritorijoje taisyklių, kuriose nustatytos leidžiamos medžioti laukinių paukščių rūšys, jų medžioklės terminai ir leidžiami medžioklės įrankiai, būdai ir kitos sąlygos;
 
-2) prekiauja laukiniais paukščiais, jų lengvai atpažįstamomis dalimis arba gaminiais iš jų laikydamasis Aplinkos ministerijos, Muitinės departamento ir Valstybinės maisto ir veterinarijos tarnybos tvirtinamų Prekybos laukiniais gyvūnais taisyklių, kuriose nustatytos laukinių paukščių rūšys, kuriomis leidžiama prekiauti, ir prekybos jomis sąlygos.
+2) prekiauja laukiniais paukščiais, jų lengvai atpažįstamomis dalimis arba gaminiais iš jų laikydamasis Aplinkos ministerijos, Muitinės departamento ir Valstybinės maisto ir veterinarijos tarnybos tvirtinamų Prekybos laukiniais gyvūnais taisyklių, kuriose nustatytos laukinių paukščių rūšys, kuriomis leidžiama prekiauti, ir prekybos jomis sąlygos;
+
+3) visą laukinio paukščio lizdo medžiagą ar jos dalį perkelia į kitą vietą artimoje aplinkoje arba ant artimoje aplinkoje įrengtos atitinkamai laukinių paukščių rūšiai tinkamos dirbtinės lizdavietės arba pritaiko lizdo aplinkos sąlygas siekdamas, kad laukiniai paukščiai toliau perėtų toje vietoje ar artimoje aplinkoje ir perėjimas būtų jiems saugesnis arba darytų mažiau žalos ūkinės veiklos objektams. Taikant šią nuostatą artima aplinka laikoma vieta, esanti ne toliau kaip 100 metrų atstumu nuo pirminės laukinio paukščio lizdo vietos.
+Papildyta straipsnio punktu:
+[Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
 
 3. Kad būtų išvengta laukinių paukščių rūšių išnykimo kuriose nors vietovėse medžiojant ar kitaip gaudant arba žudant paukščius (įskaitant atvejus, kai taikomos šio įstatymo 16 straipsnyje nustatytos išimtys), draudžiama naudoti didelio masto ar neatrankines priemones, įrankius ar būdus, taip pat paukščių medžioklėje naudoti tam tikrų rūšių transporto priemones arba jas naudoti tam tikromis sąlygomis. Didelio masto ar neatrankinės priemonės, įrankiai, būdai ir transporto priemonės, kuriuos yra draudžiama naudoti, transporto priemonių naudojimo sąlygos, kuriomis tos transporto priemonės negali būti naudojamos, nustatomos Aplinkos ministerijos tvirtinamuose Medžioklės Lietuvos Respublikos teritorijoje taisyklėse ir Saugomų rūšių naudojimo tvarkos apraše.
+
+4. Taikant šio įstatymo 16 straipsnio numatytas išimtis dėl tyčinio baltųjų gandrų lizdų naikinimo arba pažeidimo, būtina įgyvendinti kompensacines priemones – dirbtinių lizdaviečių įrengimą artimoje aplinkoje (iki 100 metrų atstumu). Ši sąlyga įtraukiama į išduodamą šio įstatymo 16 straipsnyje nurodytą leidimą.
+Papildyta straipsnio dalimi:
+[Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
 
 16 straipsnis. Išimčių, susijusių su šio įstatymo 15 straipsnio 1 dalyje nustatytų reikalavimų nesilaikymu, taikymas
 
@@ -563,15 +578,20 @@ VEIKLOS RŪŠIŲ, GALINČIŲ SUKELTI GRĖSMĘ GRIEŽTAI SAUGOMŲ RŪŠIŲ INDIVI
 
 _________________
 
-Lietuvos Respublikos saugomų gyvūnų,
-augalų, grybų rūšių įstatymo
+Lietuvos Respublikos
+saugomų gyvūnų, augalų, grybų rūšių įstatymo
 2 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1979 m. balandžio 2 d. Tarybos direktyva 79/409/EEB dėl laukinių paukščių apsaugos (OL 2004 m. specialusis leidimas, 15 skyrius, 1 tomas, p. 98) su paskutiniais pakeitimais, padarytais 2006 m. lapkričio 20 d. Tarybos direktyva 2006/105/EB (OL 2006 L 363, p. 368).
+1. 1992 m. gegužės 21 d. Tarybos direktyva 92/43/EEB dėl natūralių buveinių ir laukinės faunos bei floros apsaugos (OL 2004 m. specialusis leidimas, 15 skyrius, 2 tomas, p. 102) su paskutiniais pakeitimais, padarytais 2013 m. gegužės 13 d. Tarybos direktyva 2013/17/ES (OL 2013 L 158, p. 193).
 
-2. 1992 m. gegužės 21 d. Tarybos direktyva 92/43/EEB dėl natūralių buveinių ir laukinės faunos bei floros apsaugos (OL 2004 m. specialusis leidimas, 45 skyrius, 2 tomas, p. 102) su paskutiniais pakeitimais, padarytais 2006 m. lapkričio 20 d. Tarybos direktyva 2006/105/EB (OL 2006 L 363, p. 368).
+2. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos direktyva 2004/35/EB dėl atsakomybės už aplinkos apsaugą siekiant išvengti žalos aplinkai ir ją ištaisyti (atlyginti) (OL 2004 m. specialusis leidimas, 15 skyrius, 8 tomas, p. 357) su paskutiniais pakeitimais, padarytais 2013 m. birželio 12 d. Europos Parlamento ir Tarybos direktyva 2013/30/ES (OL 2013 L 178, p. 66).
+
+3. 2009 m. lapkričio 30 d. Europos Parlamento ir Tarybos direktyva 2009/147/EB dėl laukinių paukščių apsaugos (kodifikuota redakcija) (OL 2010 L 20, p. 7) su paskutiniais pakeitimais, padarytais 2013 m. gegužės 13 d. Tarybos direktyva 2013/17/ES (OL 2013 L 158, p. 193).
+
+Priedo pakeitimai:
+[Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
 
 Pakeitimai:
 
@@ -584,3 +604,8 @@ Lietuvos Respublikos saugomų gyvūnų, augalų, grybų rūšių ir bendrijų į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-578](../../pakeitimai/2009/XI-578.md), 2009-12-17, Žin., 2009, Nr. 159-7200 (2009-12-31), i. k. 1091010ISTA00XI-578
 Lietuvos Respublikos saugomų gyvūnų, augalų, grybų rūšių ir bendrijų įstatymo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
+Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatymo Nr. VIII-499 2 ir 15 straipsnių ir 2 priedo pakeitimo įstatymas
