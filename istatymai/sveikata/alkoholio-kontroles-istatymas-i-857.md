@@ -194,7 +194,12 @@ Lietuvos Respublikoje gaminami, į Lietuvos Respubliką importuojami, įvežami 
 
 9 straipsnis. Alkoholinių gėrimų ženklinimas
 
-Lietuvos Respublikoje parduodami alkoholiniai gėrimai turi būti paženklinti teisės aktų nustatyta tvarka.
+1. Lietuvos Respublikoje parduodami alkoholiniai gėrimai turi būti paženklinti teisės aktų nustatyta tvarka.
+
+2. Kiekvienas supakuotas parduoti skirtas alkoholinio gėrimo vienetas turi būti paženklintas įspėjamaisiais grafiniais ženklais apie alkoholio žalą nėščioms moterims Lietuvos Respublikos Vyriausybės įgaliotos institucijos nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XII-2012](../../pakeitimai/2015/XII-2012.md), 2015-11-12, paskelbta TAR 2015-11-23, i. k. 2015-18576
 
 III SKYRIUS
 ALKOHOLIO PRIEINAMUMO RIBOJIMAS
@@ -793,26 +798,35 @@ Straipsnio pakeitimai:
 3. Įstatymų nustatytais atvejais ir tvarka gali būti apribotas asmenų, kuriems pasireiškia priklausomybės nuo alkoholio sindromas, veiksnumas.
 
 TREČIASIS SKIRSNIS
-ALKOHOLINIŲ GĖRIMŲ PARDAVIMO SKATINIMO IR REKLAMOS RIBOJIMAS
+SU ALKOHOLINIAIS GĖRIMAIS SUSIJĘ DRAUDIMAI IR ALKOHOLIO REKLAMOS RIBOJIMAS
 
-28 straipsnis. Alkoholinių gėrimų pardavimo skatinimo ribojimas
+Pakeistas skirsnio pavadinimas:
+[Nr. XII-2356](../../pakeitimai/2015/XII-2012.md), 2016-05-17, paskelbta TAR 2016-05-24, i. k. 2016-13917
 
-1. Teisę prekiauti alkoholiniais gėrimais turinčioms įmonėms, Europos juridiniams asmenims ir jų filialams draudžiama naudoti tokius alkoholinių gėrimų pardavimo skatinimo būdus:
+28 straipsnis. Su alkoholiniais gėrimais susiję draudimai
+
+1. Įmonėms, Europos juridiniams asmenims ir jų filialams Lietuvos Respublikoje draudžiama:
 
 1) alkoholinius gėrimus duoti kaip premiją, kaip prekės priedą arba dovanoti;
 
-2) taikyti fiksuotas nuolaidas visuomenės informavimo priemonėse išspausdintų kuponų savininkams;
+2) visuomenės informavimo priemonėse išspausdintų ar kitokiais būdais išplatintų kuponų savininkams taikyti fiksuotas nuolaidas alkoholiniams gėrimams arba laikyti šiuos kuponus kitokiomis dalinio arba viso mokėjimo priemonėmis;
 
 3) organizuoti alkoholinių gėrimų pavyzdžių platinimą nemokamai, išskyrus degustacijas parodose ir mugėse;
 
-4) organizuoti mažmeninės prekybos subjektų konkursus alkoholinių gėrimų pardavimui skatinti;
+4) organizuoti žaidimus, akcijas, konkursus ar loterijas, kurie skatintų įsigyti ir (ar) vartoti alkoholinius gėrimus;
 
-5) parduoti Lietuvos Respublikoje ar užsienio šalyse išspausdintus, įvežtus į Lietuvos Respubliką specializuotus reklaminius leidinius, skirtus alkoholinių gėrimų pardavimui skatinti.
+5) parduoti Lietuvos Respublikoje ar užsienio šalyse išspausdintus, įvežtus į Lietuvos Respubliką specializuotus reklaminius leidinius, skirtus alkoholinių gėrimų pardavimui skatinti;
 
-2. Draudžiama skatinimo veiklai pasitelkti asmenis iki 18 metų.
+6) sudaryti galimybę pirkėjui iš karto ir (ar) per tam tikrą terminą arba įvykdžius tam tikras sąlygas po vartojimo pirkimo–pardavimo sutarties sudarymo laimėti prizą, gauti dovanų ar priedą prie alkoholinių gėrimų;
+
+7) skelbti apie alkoholinių gėrimų kainų sumažinimą.
+
+2. Įmonėms, Europos juridiniams asmenims ir jų filialams draudžiama alkoholinių gėrimų pardavimo skatinimo veiklai pasitelkti asmenis iki 18 metų.
 
 Straipsnio pakeitimai:
 [Nr. XI-2103](../../pakeitimai/2012/XI-2103.md), 2012-06-21, Žin., 2012, Nr. 78-4025 (2012-07-04)
+Straipsnio pakeitimai:
+[Nr. XII-2356](../../pakeitimai/2015/XII-2012.md), 2016-05-17, paskelbta TAR 2016-05-24, i. k. 2016-13917
 
 29 straipsnis. Alkoholio reklamos ribojimas
 
@@ -1505,3 +1519,13 @@ Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 2, 12, 16, 17, 18,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2651](../../pakeitimai/2016/XII-2651.md), 2016-09-27, paskelbta TAR 2016-10-07, i. k. 2016-24833
 Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 18 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2012](../../pakeitimai/2015/XII-2012.md), 2015-11-12, paskelbta TAR 2015-11-23, i. k. 2015-18576
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 9 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2356](../../pakeitimai/2015/XII-2012.md), 2016-05-17, paskelbta TAR 2016-05-24, i. k. 2016-13917
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 IV skyriaus trečiojo skirsnio pavadinimo ir 28 straipsnio pakeitimo įstatymas
