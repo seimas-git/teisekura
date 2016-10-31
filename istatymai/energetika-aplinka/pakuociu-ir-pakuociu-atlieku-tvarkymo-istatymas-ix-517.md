@@ -23,6 +23,10 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 
 1. Atliekų tvarkytojas – įmonė ar kitas juridinis asmuo, kuris tvarko atliekas pagal Atliekų tvarkymo įstatymo ir kitų teisės aktų reikalavimus.
 
+11. Aerobiškai skaidus plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio medžiagos sudėtyje yra aerobinį skilimą į mikrodaleles spartinančių priedų.
+Papildyta straipsnio dalimi:
+[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+
 2. Daugkartinis pakuočių naudojimas (toliau – pakartotinis naudojimas) – operacija, kai pakuotės (sukonstruotos taip, kad naudojimo laikotarpiu galima būtų transportuoti daugiau nei vieną kartą) yra vėl pripildomos naudojant pripildant reikalingus papildomus rinkoje esančius produktus ar jų nenaudojant ar panaudojamos tam pačiam tikslui, kuriam jos buvo pagamintos. Jei tokios daugkartinės pakuotės daugiau nebenaudojamos pagal paskirtį, jos tampa pakuočių atliekomis.
 
 21. Daugkartinė pakuotė – pakuotė, skirta naudoti pagal paskirtį daugiau negu vieną kartą.
@@ -34,6 +38,14 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 5. Grupinė, arba antrinė, pakuotė (toliau – grupinė pakuotė) – pakuotė, kurioje vartotojams ar gaminio naudotojams pateikiama tam tikra grupė prekinių vienetų ar kuri naudojama prekių atsargoms papildyti. Grupinę pakuotę galima pašalinti nepažeidus gaminio.
 
 6. Importuotojas – kaip ši sąvoka apibrėžta Lietuvos Respublikos atliekų tvarkymo įstatyme.
+
+61. Labai lengvas plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio sienelės plonesnės kaip 15 mikronų ir kuris būtinas higienos tikslais arba pateikiamas kaip nefasuotiems maisto produktams skirta pirminė pakuotė siekiant išvengti maisto švaistymo.
+Papildyta straipsnio dalimi:
+[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+
+62. Lengvasis plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio sienelės plonesnės kaip 50 mikronų.
+Papildyta straipsnio dalimi:
+[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
 
 7. Organinis perdirbimas – aerobinis (kompostavimas) ar anaerobinis (biometanizavimas) pakuočių atliekų biologiškai skylančios dalies apdorojimas naudojant mikroorganizmus, kurio metu gaunama stabilizuota organinė liekana arba metanas. Šalinimas į sąvartyną negali būti laikomas pakuočių atliekų organinio perdirbimo būdu.
 
@@ -74,6 +86,10 @@ Straipsnio dalies pakeitimai:
 3) pakuotę sudarantys pakuotės komponentai ir pagalbiniai elementai yra šios pakuotės dalys. Pagalbiniai elementai, tiesiogiai prikabinti ar pritvirtinti prie gaminio ir atliekantys pakuotės funkciją, yra pakuotė, išskyrus atvejus, kai jie yra gaminio sudedamoji dalis ir visos dalys yra skirtos kartu naudoti ir pašalinti (šiam kriterijui paaiškinti skirti pavyzdžiai pateikti Įstatymo 1 priedo 3 punkte).
 
 22. Perdirbimas – pakuočių atliekas sudarančių medžiagų perdirbimas gamybos proceso metu, įskaitant organinį perdirbimą, bet išskyrus naudojimą energijai gauti, norint pakuočių atliekas sudarančias medžiagas panaudoti pagal pirminę ar kitokią paskirtį.
+
+221. Plastikinis pirkinių maišelis – iš plastiko pagamintas maišelis (su rankenomis arba be jų), teikiamas vartotojui prekių ar produktų pardavimo vietoje.
+Papildyta straipsnio dalimi:
+[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
 
 23. Prekinė, arba pirminė, pakuotė (toliau – prekinė pakuotė) – pakuotė, kuri kartu su gaminiu sudaro prekinį vienetą ir pateikiama vartotojams ar gaminio naudotojams.
 
@@ -614,6 +630,10 @@ tvarkymo įstatymo
 
 3. 2013 m. vasario 7 d. Komisijos direktyva 2013/2/ES, kuria iš dalies keičiamas Europos Parlamento ir Tarybos direktyvos 94/62/EB dėl pakuočių ir pakuočių atliekų I priedas (OL 2013 L 37, p. 10).
 
+4. 2015 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/720, kuria dėl lengvųjų plastikinių pirkinių maišelių sunaudojimo mažinimo iš dalies keičiama Direktyva 94/62/EB (OL 2015 L 115, p. 11).
+Papildyta punktu:
+[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+
 Įstatymas papildytas priedu:
 Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 Priedo pakeitimai:
@@ -680,3 +700,8 @@ Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2306](../../pakeitimai/2016/XII-2306.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10413
 Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 2, 4, 12 straipsnių pakeitimo ir 12-1, 12-2, 12-3 straipsnių pripažinimo netekusiais galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 2 straipsnio ir 2 priedo pakeitimo ir Įstatymo papildymo 8-2 straipsniu įstatymas
