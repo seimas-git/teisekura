@@ -662,7 +662,9 @@ Straipsnio punkto pakeitimai:
 
 34) sprendimų dėl siūlymų keisti savivaldybės teritorijos ribas, suteikti savivaldybei pavadinimą ir jį keisti, sudaryti gyvenamąsias vietoves, nustatyti ir keisti jų pavadinimus, teritorijų ribas teikimas Vyriausybei, taip pat gatvių, aikščių, pastatų, statinių ir kitų savivaldybei nuosavybės teise priklausančių objektų pavadinimų suteikimas ir jų keitimas pagal Vyriausybės ar jos įgaliotos institucijos nustatytus kriterijus;
 
-35) savivaldybės triukšmo prevencijos ir mažinimo priemonių, triukšmo savivaldybės teritorijoje rodiklių, aglomeracijų strateginių triukšmo žemėlapių, gyvenamųjų vietovių teritorijų, kuriose būtina įgyvendinti triukšmo prevencijos ir mažinimo priemones (triukšmo prevencijos zonų), ir triukšmo prevencijos viešosiose vietose taisyklių tvirtinimas, tyliųjų zonų nustatymas. Savivaldybės vykdomosios institucijos, kitų pavaldžių viešojo administravimo subjektų funkcijų triukšmo valdymo srityje įgyvendinimo priežiūra;
+35) savivaldybės triukšmo prevencijos ir mažinimo priemonių nustatymas savivaldybės strateginio planavimo dokumentuose, triukšmo savivaldybės teritorijoje rodiklių, aglomeracijų strateginių triukšmo žemėlapių, aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginių triukšmo žemėlapių ir aglomeracijų triukšmo prevencijos veiksmų planų, kurie įgyvendinami savivaldybės strateginio planavimo dokumentais, bei gyvenamųjų vietovių teritorijų, kuriose būtina įgyvendinti triukšmo prevencijos ir mažinimo priemones (triukšmo prevencijos zonų), ir triukšmo prevencijos viešosiose vietose taisyklių tvirtinimas, tyliųjų aglomeracijos zonų, tyliųjų gamtos zonų ir tyliųjų viešųjų zonų nustatymas. Savivaldybės vykdomosios institucijos, kitų pavaldžių viešojo administravimo subjektų funkcijų triukšmo valdymo srityje įgyvendinimo priežiūra;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2342](../../pakeitimai/2016/XII-1887.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13909
 
 36) taisyklių, už kurių pažeidimą atsiranda administracinė atsakomybė, ir kitų taisyklių tvirtinimas;
 
