@@ -135,15 +135,41 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2430](../../pakeitimai/2016/XII-2430.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17527
 
-2. Šaukimo į nuolatinę privalomąją pradinę karo tarnybą pradžią ir pabaigą nustato krašto apsaugos ministras. Apie šaukimo pradžią ir pabaigą prieš vieną mėnesį iki šaukimo į nuolatinę privalomąją pradinę karo tarnybą pradžios paskelbiama per Lietuvos Respublikos krašto apsaugos sistemos institucijų informacinės visuomenės informavimo priemones (toliau – krašto apsaugos sistemos institucijų informacinės visuomenės informavimo priemonės) ir (ar) visuomenės informavimo priemones. Paprastai šaukimas vykdomas pirmąjį kalendorinių metų pusmetį.
+2. Šaukimo į nuolatinę privalomąją pradinę karo tarnybą pradžią ir pabaigą nustato krašto apsaugos ministras. Apie šaukimo pradžią ir pabaigą prieš vieną mėnesį iki šaukimo į nuolatinę privalomąją pradinę karo tarnybą pradžios paskelbiama per Lietuvos Respublikos krašto apsaugos sistemos institucijų informacinės visuomenės informavimo priemones (toliau – krašto apsaugos sistemos institucijų informacinės visuomenės informavimo priemonės) ir (ar) visuomenės informavimo priemones.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
 
 3. Karo prievolininkas nuo 18 metų iki paskyrimo atlikti privalomąją pradinę karo tarnybą datos gali raštu pareikšti norą atlikti nuolatinę privalomąją pradinę karo tarnybą. Tokį savo pareiškimą jis gali atšaukti iki paskyrimo į karinį vienetą datos.
 
-4. Šaukimas vykdomas, iki pašaukiamas krašto apsaugos ministro nustatytas nuolatinę privalomąją pradinę karo tarnybą atliksiančių karių skaičius. Pirmiausia šaukiami nuolatinę privalomąją pradinę karo tarnybą norintys atlikti karo prievolininkai, jų nelikus, – toliau iš eilės į karo prievolininkų einamųjų metų sąrašą įrašyti noro jos atlikti nepareiškę karo prievolininkai.
+4. Šaukimas vykdomas, iki pašaukiamas krašto apsaugos ministro nustatytas nuolatinę privalomąją pradinę karo tarnybą atliksiančių karių skaičius. Pirmiausia šaukiami nuolatinę privalomąją pradinę karo tarnybą norintys atlikti karo prievolininkai, jų nelikus, – toliau iš eilės į kalendorinių metų karo prievolininkų sąrašą įrašyti noro ją atlikti nepareiškę karo prievolininkai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
 
-5. Einamųjų kalendorinių metų šaukimo sąrašas sudaromas į jį atsitiktine tvarka, naudojantis kompiuterių programa, surašant karo prievolininkus, kurie šio įstatymo nustatyta tvarka gali būti pašaukti atlikti nuolatinę privalomąją pradinę karo tarnybą, išskyrus karo prievolininkus, raštu pareiškusius norą ją atlikti. Sudarant einamųjų kalendorinių metų šaukimo sąrašą, užtikrinama, kad atlikti nuolatinę privalomąją pradinę karo tarnybą šaukiamų karo prievolininkų skaičius būtų proporcingas karo prievolę administruojančios krašto apsaugos sistemos institucijos padalinių administruojamose savivaldybėse paskutinę gyvenamąją vietą deklaravusių karo prievolininkų, kurie šio įstatymo nustatyta tvarka gali būti pašaukti atlikti nuolatinę privalomąją pradinę karo tarnybą, išskyrus raštu pareiškusius norą ją atlikti, skaičiui. Jeigu atlikti nuolatinę privalomąją pradinę karo tarnybą šaukiamas karo prievolininkas gyvenamosios vietos nėra deklaravęs, einamųjų kalendorinių metų šaukimo sąrašas sudaromas, atsižvelgiant į jo esamą faktinę gyvenamąją vietą ar iki išvykimo iš Lietuvos Respublikos buvusią gyvenamąją vietą. Einamųjų kalendorinių metų šaukimo sąrašas, jo sudarymo eiga, taip pat kiti duomenys, susiję su šaukimo vykdymu, skelbiami per Lietuvos Respublikos krašto apsaugos ministerijos ir karo prievolę administruojančios krašto apsaugos sistemos institucijos informacinės visuomenės informavimo priemones. Einamųjų kalendorinių metų šaukimo sąrašo sudarymo procedūras stebi visuomenės atstovai, skiriami Vyriausybės nustatyta tvarka.
+5. Kalendorinių metų karo prievolininkų sąrašas sudaromas į jį atsitiktine tvarka, naudojantis kompiuterių programa, surašant karo prievolininkus, kurie šio įstatymo nustatyta tvarka gali būti pašaukti atlikti nuolatinę privalomąją pradinę karo tarnybą. Sudarant kalendorinių metų karo prievolininkų sąrašą, užtikrinama, kad atlikti nuolatinę privalomąją pradinę karo tarnybą šaukiamų karo prievolininkų skaičius būtų proporcingas karo prievolę administruojančios krašto apsaugos sistemos institucijos padalinių administruojamose savivaldybėse paskutinę gyvenamąją vietą deklaravusių karo prievolininkų, kurie šio įstatymo nustatyta tvarka gali būti pašaukti atlikti nuolatinę privalomąją pradinę karo tarnybą, skaičiui. Jeigu atlikti nuolatinę privalomąją pradinę karo tarnybą šaukiamas karo prievolininkas gyvenamosios vietos nėra deklaravęs, kalendorinių metų karo prievolininkų sąrašas sudaromas, atsižvelgiant į jo esamą faktinę gyvenamąją vietą ar iki išvykimo iš Lietuvos Respublikos buvusią gyvenamąją vietą. Kalendorinių metų karo prievolininkų sąrašas sudaromas ir paskelbiamas Lietuvos Respublikos krašto apsaugos ministerijos interneto svetainėje (www.kam.lt) ne vėliau kaip per vieną mėnesį nuo šaukimo į nuolatinę privalomąją pradinę karo tarnybą pradžios. Kalendorinių metų karo prievolininkų sąrašo sudarymo eiga, taip pat kiti duomenys, susiję su šaukimo vykdymu, skelbiami Lietuvos Respublikos krašto apsaugos ministerijos interneto svetainėje, taip pat per kitas Lietuvos Respublikos krašto apsaugos ministerijos ir karo prievolę administruojančios krašto apsaugos sistemos institucijos informacinės visuomenės informavimo priemones. Kalendorinių metų karo prievolininkų sąrašo sudarymo procedūras stebi visuomenės atstovai, skiriami Vyriausybės nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1607](../../pakeitimai/2015/XII-1607.md), 2015-04-14, paskelbta TAR 2015-04-20, i. k. 2015-06032
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
+
+51. Kalendorinių metų karo prievolininkų sąraše nurodoma:
+
+1) karo prievolininko eilės numeris;
+
+2) pirmoji vardo raidė, pavardė, gimimo metai;
+
+3) karo prievolininko kodas;
+
+4) dokumentų, kuriais pagrindžiamos šio įstatymo 3 straipsnyje nurodytos atleidimo nuo karo prievolės aplinkybės ar šio įstatymo 15 straipsnio 1 dalyje nurodytos privalomosios pradinės karo tarnybos atidėjimo individualia tvarka aplinkybės, ir karo prievolininko duomenų ryšiams palaikyti (faktinės gyvenamosios vietos, telefono numerio, elektroninio pašto adreso) pateikimo terminas ir karo prievolę administruojančios krašto apsaugos sistemos institucijos, kuriai šie dokumentai ir duomenys turi būti pateikti, adresas, telefono numeris ir elektroninio pašto adresas;
+
+5) sveikatos priežiūros įstaigos arba karo prievolę administruojančios krašto apsaugos sistemos institucijos, jeigu iš jos vykdomas karo prievolininkų vežimas karo prievolę administruojančios krašto apsaugos sistemos institucijos transportu į sveikatos priežiūros įstaigą, adresas ir data, kada karo prievolininkas privalo atvykti pasitikrinti sveikatos;
+
+6) informacija apie karo prievolininko šaukimo eigą (šaukimo procedūros vykdomos; privalomoji pradinė karo tarnyba atidėta; išbrauktas iš karinės įskaitos; paskirtas atlikti privalomąją pradinę karo tarnybą arba alternatyviąją krašto apsaugos tarnybą).
+
+Papildyta straipsnio dalimi:
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
+
+52. Šio straipsnio 51 dalies 5 punkte nurodyta informacija kalendorinių metų karo prievolininkų sąraše paskelbiama ne vėliau kaip per 20 darbo dienų nuo šio straipsnio 51 dalies 4 punkte nurodytų dokumentų ir duomenų pateikimo dienos. Šio straipsnio 51 dalies 6 punkte nurodyta informacija kalendorinių metų karo prievolininkų sąraše paskelbiama ne vėliau kaip per 5 darbo dienas nuo šiame punkte nurodytų atitinkamų šaukimo eigos aplinkybių pasikeitimo dienos. Karo prievolininkui kalendorinių metų karo prievolininkų sąraše nurodytu laiku nepateikus šio straipsnio 51 dalies 4 punkte nurodytų dokumentų ir duomenų ar neatvykus pasitikrinti sveikatos, nauja šių veiksmų atlikimo data kalendorinių metų karo prievolininkų sąraše paskelbiama ne vėliau kaip per 5 darbo dienas nuo ankstesnės šiame sąraše nurodytos atitinkamų veiksmų atlikimo datos.
+Papildyta straipsnio dalimi:
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
 
 6. Karo prievolininkai skiriami atlikti nuolatinę privalomąją pradinę karo tarnybą tik teisės aktų nustatyta tvarka patikrinus jų sveikatą ir nustačius, kad jie tinkami atlikti nuolatinę privalomąją pradinę karo tarnybą.
 
@@ -299,7 +325,9 @@ Straipsnio dalies pakeitimai:
 
 17 straipsnis. Skyrimas atlikti alternatyviąją krašto apsaugos tarnybą vietoj nuolatinės privalomosios pradinės karo tarnybos
 
-1. Alternatyviąją krašto apsaugos tarnybą pageidaujantys atlikti karo prievolininkai iki šaukimo į nuolatinę privalomąją pradinę karo tarnybą pradžios gali bet kuriuo metu pateikti karo prievolę administruojančiai krašto apsaugos sistemos institucijai prašymą atlikti alternatyviąją krašto apsaugos tarnybą. Šis prašymas turi būti grindžiamas religiniais arba pacifistiniais įsitikinimais, neleidžiančiais tarnauti su ginklu.
+1. Alternatyviąją krašto apsaugos tarnybą pageidaujantys atlikti karo prievolininkai prašymą atlikti alternatyviąją krašto apsaugos tarnybą karo prievolę administruojančiai krašto apsaugos sistemos institucijai gali pateikti iki šaukimo į nuolatinę privalomąją pradinę karo tarnybą pradžios, o karo prievolininkai, įrašyti į kalendorinių metų karo prievolininkų sąrašą, – iki šiame sąraše nurodyto dokumentų, kuriais pagrindžiamos šio įstatymo 3 straipsnyje nurodytos atleidimo nuo karo prievolės aplinkybės ar šio įstatymo 15 straipsnio 1 dalyje nurodytos privalomosios pradinės karo tarnybos atidėjimo individualia tvarka aplinkybės, pateikimo termino pabaigos. Šis prašymas turi būti grindžiamas religiniais arba pacifistiniais įsitikinimais, neleidžiančiais tarnauti su ginklu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
 
 2. Karo prievolininkų prašymus dėl alternatyviosios krašto apsaugos tarnybos atlikimo nagrinėja ir rekomendacijas dėl prašymų pagrįstumo teikia specialioji komisija, sudaryta iš asociacijų, tradicinių religinių bendruomenių ir religinių bendrijų, aukštųjų mokyklų atstovų. Šios komisijos narių skaičių, jos sudarymo ir darbo tvarką nustato Vyriausybė ar jos įgaliota institucija. Atsižvelgdama į specialiosios komisijos rekomendacijas, karo prievolę administruojanti krašto apsaugos sistemos institucija priima sprendimą prašymą atlikti alternatyviąją krašto apsaugos tarnybą pripažinti pagrįstu arba nepagrįstu.
 
@@ -501,16 +529,17 @@ Karo prievolę administruojančios krašto apsaugos sistemos institucijos pagrin
 
 8) atlikti savo nuostatuose nustatytus kitus uždavinius ir funkcijas.
 
-32 straipsnis. Asmenų ir kitų organizacijų ir jų padalinių pareigos administruojant karo prievolę
+32 straipsnis. Karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymų įteikimas ir asmenų ir kitų organizacijų ir jų padalinių pareigos administruojant karo prievolę
 
-1. Karo prievolę administruojančios krašto apsaugos sistemos institucijos prašymu fiziniai ir juridiniai asmenys ir kitos organizacijos, ir jų padaliniai privalo teikti karo prievolę administruojančiai krašto apsaugos sistemos institucijai duomenis, būtinus karinei įskaitai tvarkyti elektroniniu arba automatiniu duomenų perdavimo būdu, o kai tai neįmanoma, – raštu.
+1. Karo prievolininkams, įrašytiems į kalendorinių metų karo prievolininkų sąrašą, karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymai dėl šio įstatymo 6 straipsnio 51 dalies 4 punkte nurodytų dokumentų ir duomenų pateikimo, taip pat sveikatos patikrinimo skelbiami kalendorinių metų karo prievolininkų sąraše šio įstatymo 6 straipsnio 51 ir 52 dalyse nustatyta tvarka. Kiti karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymai karo prievolininkams įteikiami asmeniškai.
 
 2. Jeigu dėl objektyvių priežasčių karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymo įteikti asmeniškai karo prievolininkui negali, šis nurodymas, sutikus jį priimti, pasirašytinai įteikiamas kartu su karo prievolininku gyvenantiems pilnamečiams šeimos nariams ar fiziniams ir juridiniams asmenims ir kitoms organizacijoms, ir jų padaliniams, kurie susiję su karo prievolininku darbo, mokslo ir studijų teisiniais santykiais, ar valstybės ir savivaldybių institucijoms, teikiančioms karo prievolininkui socialinio draudimo, užimtumo rėmimo ar kitas viešąsias paslaugas, kurie nedelsdami šį nurodymą privalo perduoti karo prievolininkui.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1896](../../pakeitimai/2015/XII-1896.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10509
+
+3. Karo prievolę administruojančios krašto apsaugos sistemos institucijos prašymu fiziniai ir juridiniai asmenys ir kitos organizacijos, ir jų padaliniai privalo teikti karo prievolę administruojančiai krašto apsaugos sistemos institucijai duomenis, būtinus karinei įskaitai tvarkyti elektroniniu arba automatiniu duomenų perdavimo būdu, o kai tai neįmanoma, – raštu.
 
 Straipsnio pakeitimai:
 [Nr. XII-1607](../../pakeitimai/2015/XII-1607.md), 2015-04-14, paskelbta TAR 2015-04-20, i. k. 2015-06032
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
 
 33 straipsnis. Policijos pareigos administruojant karo prievolę
 
@@ -606,9 +635,10 @@ Vyriausybės nustatyta tvarka karo prievolininkų sveikatą tikrina krašto apsa
 
 1) jeigu karo prievolę administruojanti krašto apsaugos sistemos institucija nurodo, pateikti papildomą, dokumentais pagrįstą informaciją, būtiną karinei įskaitai tvarkyti;
 
-2) pagal karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymą pateikti karo prievolę administruojančiai krašto apsaugos sistemos institucijai reikalingus dokumentus, laiku atvykti į karo prievolę administruojančią krašto apsaugos sistemos instituciją ar šaukimo punktą, ar pasitikrinti sveikatos.
+2) pagal karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymą pateikti karo prievolę administruojančiai krašto apsaugos sistemos institucijai reikalingus dokumentus ir duomenis, laiku atvykti į karo prievolę administruojančią krašto apsaugos sistemos instituciją ar šaukimo punktą arba pasitikrinti sveikatos;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1896](../../pakeitimai/2015/XII-1896.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10509
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
 
 3) pagal karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymą laiku atvykti į paskirtą privalomosios karo tarnybos atlikimo vietą ir prisistatyti atitinkamos krašto apsaugos sistemos institucijos (jos padalinio) vadui (viršininkui);
 
@@ -720,7 +750,9 @@ Straipsnio pakeitimai:
 
 3) 2 bazinės socialinės išmokos – asmenims, kurių tarnyba įvertinta patenkinamai.
 
-2. Savo noru nuolatinę privalomąją pradinę karo tarnybą atliekantiems asmenims, kurie nebuvo įrašyti į einamųjų kalendorinių metų šaukimo sąrašą, šio straipsnio 1 dalyje nurodytos išmokos didinamos 30 procentų. Nuolatinę privalomąją pradinę karo tarnybą atliekantiems asmenims, kurie buvo įrašyti į einamųjų kalendorinių metų šaukimo sąrašą ir kurie norą atlikti nuolatinę privalomąją pradinę karo tarnybą pareiškė iki įsakymo dėl paskyrimo į karinį vienetą pasirašymo dienos, šio straipsnio 1 dalyje nurodytos išmokos didinamos 15 procentų.
+2. Savo noru nuolatinę privalomąją pradinę karo tarnybą atliekantiems asmenims, kurie norą atlikti nuolatinę privalomąją pradinę karo tarnybą pareiškė iki kalendorinių metų karo prievolininkų sąrašo paskelbimo arba kurie nebuvo įrašyti į kalendorinių metų karo prievolininkų sąrašą, šio straipsnio 1 dalyje nurodytos išmokos didinamos 30 procentų. Nuolatinę privalomąją pradinę karo tarnybą atliekantiems asmenims, kurie buvo įrašyti į kalendorinių metų karo prievolininkų sąrašą ir norą atlikti nuolatinę privalomąją pradinę karo tarnybą pareiškė po šio sąrašo paskelbimo, tačiau ne vėliau kaip iki įsakymo dėl paskyrimo į karinį vienetą pasirašymo dienos, šio straipsnio 1 dalyje nurodytos išmokos didinamos 15 procentų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
 
 3. Piniginės išmokos, nurodytos šio straipsnio 1 dalyje, yra apskaičiuojamos proporcingai asmens nuolatinėje privalomojoje pradinėje karo tarnyboje ištarnautam laikui ir išmokamos nuolatinę privalomąją pradinę karo tarnybą atlikusiems asmenims.
 
@@ -846,3 +878,8 @@ Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 41-1 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2430](../../pakeitimai/2016/XII-2430.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17527
 Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 2, 4, 6, 16, 17, 20, 41, 41-1 straipsnių pakeitimo ir 8, 9, 10 straipsnių pripažinimo netekusiais galios įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2724](../../pakeitimai/2016/XII-2724.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26837
+Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 6, 17, 32, 37 ir 41-1 straipsnių pakeitimo įstatymas
