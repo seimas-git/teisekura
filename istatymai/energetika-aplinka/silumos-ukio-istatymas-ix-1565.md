@@ -646,14 +646,20 @@ AŠTUNTASIS SKIRSNIS
 
 29 straipsnis. Šilumos pirkimo–pardavimo sutarčių nutraukimas vartotojo iniciatyva
 
-1. Šilumos vartotojas, pakeitęs buto (butų), kitų patalpų šildymo ir apsirūpinimo karštu vandeniu būdą, turi teisę nutraukti šilumos ir (ar) karšto vandens pirkimo–pardavimo sutartį. Buto (butų) ir kitų patalpų šildymo būdas keičiamas Lietuvos Respublikos statybos įstatymo nustatyta tvarka rekonstruojant pastatą (inžinerines sistemas).
+1. Šilumos vartotojas, pakeitęs buto (butų), kitų patalpų šildymo ir (ar) apsirūpinimo karštu vandeniu būdą, turi teisę nutraukti šilumos ir (ar) karšto vandens pirkimo–pardavimo sutartį. Buto (butų) ir kitų patalpų šildymo ir (ar) apsirūpinimo karštu vandeniu būdas keičiamas Lietuvos Respublikos statybos įstatymo nustatyta tvarka remontuojant pastatą.
 
-2. Kai rekonstravus pastatą (inžinerines sistemas) pakeičiamas viso pastato šildymo ar apsirūpinimo karštu vandeniu būdas, to pastato butų ir kitų patalpų savininkų ir šilumos ir (ar) karšto vandens tiekėjo sutartys laikomos nutrauktomis nuo statinio pripažinimo tinkamu naudoti momento.
+2. Kai pakeičiamas viso pastato šildymo ar apsirūpinimo karštu vandeniu būdas, to pastato butų ir kitų patalpų savininkų ir šilumos ir (ar) karšto vandens tiekėjo sutartys laikomos nutrauktomis nuo statybos užbaigimo akto surašymo momento.
 
-3. Kai rekonstravus pastatą (inžinerines sistemas) pakeičiamas ne viso pastato šildymo ar apsirūpinimo karštu vandeniu būdas, nuo statinio pripažinimo tinkamu naudoti momento laikomos nutrauktomis to pastato butų ir kitų patalpų, kurių šildymo būdas pakeistas, savininkų ir šilumos ir (ar) karšto vandens tiekėjo sutartys. Šių butų ir kitų patalpų savininkai energetikos ministro patvirtintose Šilumos tiekimo ir vartojimo taisyklėse nustatyta tvarka šilumos ir (ar) karšto vandens tiekėjams kiekvieną mėnesį apmoka už jiems tenkančią pastato bendrosioms reikmėms sunaudotos šilumos ir (ar) karšto vandens dalį.
+3. Kai pakeičiamas ne viso pastato šildymo ar apsirūpinimo karštu vandeniu būdas, nuo statybos užbaigimo akto surašymo momento laikomos nutrauktomis to pastato butų ir kitų patalpų, kurių šildymo būdas pakeistas, savininkų ir šilumos ir (ar) karšto vandens tiekėjo sutartys. Šių butų ir kitų patalpų savininkai:
+
+1) vadovaudamiesi Valstybinės kainų ir energetikos kontrolės komisijos nustatytais metodais, šilumos ir (ar) karšto vandens tiekėjams kiekvieną mėnesį apmoka už jiems tenkančią pastato bendrosioms reikmėms sunaudotos šilumos dalį;
+
+2) atlygina dėl šildymo būdo keitimo atsiradusias pastato remonto ir (ar) pastato šilumos įrenginių rekonstravimo, techninių sprendimų, pastato šildymo ir karšto vandens sistemos balansavimo, pastato šildymo ir karšto vandens sistemos dokumentų pakeitimo išlaidas.
 
 Straipsnio pakeitimai:
 [Nr. XI-133](../../pakeitimai/2009/XI-133.md), 2009-01-12, Žin., 2009, Nr. 10-355 (2009-01-27)
+Straipsnio pakeitimai:
+[Nr. XII-2701](../../pakeitimai/2016/XII-2701.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26480
 
 DEVINTASIS SKIRSNIS
 LICENCIJOS IR LEIDIMAI
@@ -969,3 +975,8 @@ Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 21 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2, 11, 12, 14 ir 16 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2701](../../pakeitimai/2016/XII-2701.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26480
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 29 straipsnio pakeitimo įstatymas
