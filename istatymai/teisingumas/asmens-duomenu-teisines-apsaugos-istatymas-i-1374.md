@@ -771,7 +771,9 @@ Valstybinė duomenų apsaugos inspekcija turi teisę:
 
 5) duoti duomenų valdytojui rekomendacijas ir nurodymus dėl asmens duomenų tvarkymo ir apsaugos;
 
-6) įstatymų nustatyta tvarka surašyti administracinių teisės pažeidimų protokolus;
+6) įstatymų nustatyta tvarka surašyti administracinių nusižengimų protokolus;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2709](../../pakeitimai/2016/XII-2709.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26494
 
 7) keistis informacija su kitų valstybių asmens duomenų priežiūros institucijomis ir tarptautinėmis organizacijomis tiek, kiek to reikia jų pareigoms atlikti;
 
@@ -981,3 +983,8 @@ Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 15 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2103](../../pakeitimai/2015/XII-2103.md), 2015-12-01, paskelbta TAR 2015-12-09, i. k. 2015-19490
 Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 36 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2709](../../pakeitimai/2016/XII-2709.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26494
+Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 41 straipsnio pakeitimo įstatymas
