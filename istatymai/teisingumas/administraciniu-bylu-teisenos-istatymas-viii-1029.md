@@ -800,7 +800,9 @@ Papildyta straipsnio dalimi:
 
 1. Jeigu šaukiamas asmuo be svarbios priežasties neatvyko į teismą, jis teisėjo arba teismo nutartimi gali būti atvesdinamas. Už neatvykimą į teismą ar atsisakymą teisme duoti parodymus, paaiškinimus ar išvadą gali būti skiriama bauda iki 300 eurų arba skiriamas iki vieno mėnesio areštas.
 
-2. Už žinomai melagingų liudytojo parodymų, eksperto melagingos išvados, specialisto melagingo paaiškinimo ar išvados davimą, žinomai neteisingą vertėjo vertimą asmenys atsako Lietuvos Respublikos baudžiamojo kodekso ir Lietuvos Respublikos administracinių teisės pažeidimų kodekso nustatyta tvarka. Apie tai liudytojas, specialistas, ekspertas, vertėjas pasirašytinai įspėjami bylą nagrinėjančio teisėjo ar teismo.
+2. Už melagingų liudytojo parodymų, eksperto melagingos išvados, specialisto melagingo paaiškinimo davimą, melagingą ar žinomai neteisingą vertėjo vertimą asmenys atsako Lietuvos Respublikos baudžiamojo kodekso nustatyta tvarka. Apie tai liudytojas, specialistas, ekspertas, vertėjas pasirašytinai įspėjami bylą nagrinėjančio teisėjo ar teismo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2718](../../pakeitimai/2016/XII-2399.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26503
 
 59 straipsnis. Liudytojas
 
