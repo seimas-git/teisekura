@@ -454,7 +454,9 @@ Straipsnio dalies pakeitimai:
 
 2. Įstatymo numatytais atvejais vaikas atsako už materialinės žalos padarymą.
 
-3. Už administracinius teisės pažeidimus įstatymų nustatyta tvarka atsako vaikai, kuriems yra suėję 16 metų.
+3. Už administracinius nusižengimus įstatymų nustatyta tvarka atsako vaikai, kuriems yra suėję 16 metų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2689](../../pakeitimai/2016/XII-2689.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26475
 
 4. Vaikas, įtariamas pažeidęs baudžiamuosius įstatymus, laikomas nekaltu, kol jo kaltumas neįrodytas įstatymo nustatyta tvarka ir nepripažintas įsiteisėjusiu teismo nuosprendžiu.
 
@@ -676,3 +678,8 @@ Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo 22 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1965](../../pakeitimai/2015/XII-1965.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16900
 Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 1, 43, 47 straipsnių pakeitimo ir Įstatymo papildymo 57-1 straipsniu ir priedu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2689](../../pakeitimai/2016/XII-2689.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26475
+Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 50 straipsnio pakeitimo įstatymas
