@@ -13,10 +13,14 @@ BENDROSIOS NUOSTATOS
 Šis įstatymas skirtas užtikrinti tinkamą civilinį procesą reglamentuojančių Europos Sąjungos teisės aktų, nurodytų šio įstatymo priede, ir tarptautinės teisės aktų įgyvendinimą.
 
 ANTRASIS SKIRSNIS
-EUROPOS BENDRIJOS STEIGIMO SUTARTIES 244 IR 256 STRAIPSNIŲ ĮGYVENDINIMAS
+SUTARTIES DĖL EUROPOS SĄJUNGOS VEIKIMO 280 IR 299 STRAIPSNIŲ ĮGYVENDINIMAS
 
 2 straipsnis. Vykdomųjų raštų išdavimas
-Vykdomuosius raštus dėl Europos Sąjungos Tarybos ar Europos Bendrijų Komisijos sprendimų, kuriais asmenims, išskyrus valstybes, skiriama piniginė prievolė, taip pat dėl Europos Bendrijų Teisingumo Teismo sprendimų suinteresuotos šalies prašymu nedelsdamas, bet ne vėliau kaip per penkias darbo dienas išduoda Lietuvos apeliacinis teismas.
+
+Vykdomuosius raštus dėl Europos Sąjungos Tarybos, Europos Komisijos ar Europos Centrinio Banko sprendimų, kuriais asmenims, išskyrus valstybes, skiriama piniginė prievolė, taip pat dėl Europos Sąjungos Teisingumo Teismo sprendimų suinteresuotos šalies prašymu nedelsdamas, bet ne vėliau kaip per penkias darbo dienas, išduoda Lietuvos apeliacinis teismas.
+
+Skirsnio pakeitimai:
+[Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
 
 TREČIASIS SKIRSNIS
 2007 M. LAPKRIČIO 13 D. EUROPOS PARLAMENTO IR TARYBOS REGLAMENTO (EB) NR. 1393/2007 DĖL TEISMINIŲ IR NETEISMINIŲ DOKUMENTŲ CIVILINĖSE ARBA KOMERCINĖSE BYLOSE ĮTEIKIMO VALSTYBĖSE NARĖSE („DOKUMENTŲ ĮTEIKIMAS“) IR PANAIKINANČIO TARYBOS REGLAMENTĄ (EB) NR. 1348/2000 IR 1965 M. LAPKRIČIO 15 D. HAGOS KONVENCIJOS DĖL TEISMINIŲ IR NETEISMINIŲ DOKUMENTŲ CIVILINĖSE ARBA KOMERCINĖSE BYLOSE ĮTEIKIMO UŽSIENYJE ĮGYVENDINIMAS
@@ -266,7 +270,9 @@ Bylose dėl Europos mokėjimo įsakymo išdavimo taikomos Lietuvos Respublikos c
 
 1. Reglamento (EB) Nr. 1896/2006 10 straipsnio 2 dalyje nurodytu atveju dėl likusios reikalavimo dalies ieškovas gali pareikšti ieškinį teisme pagal ginčo teisenos taisykles arba pateikti naują prašymą išduoti Europos mokėjimo įsakymą, jeigu pašalinamos kliūtys, dėl kurių teismas atsisakė išduoti Europos mokėjimo įsakymą visam reikalavimui.
 
-2. Reglamento (EB) Nr. 1896/2006 17 straipsnio 1 dalyje nurodytu atveju teismo procesas tęsiamas Lietuvos Respublikos civilinio proceso kodekso 439 straipsnio 3, 5 ir 6 dalyse nustatyta tvarka.
+2. Reglamento (EB) Nr. 1896/2006 17 straipsnio 1 dalyje nurodytais atvejais teismo procesas tęsiamas mutatis mutandis taikant Lietuvos Respublikos civilinio proceso kodekso 439 straipsnio 3, 5 ir 6 dalių nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
 
 23 straipsnis. Europos mokėjimo įsakymo peržiūra
 
@@ -296,6 +302,13 @@ Bylas dėl Europos ieškinių dėl nedidelių sumų nagrinėja apylinkės teisma
 27 straipsnis. Žyminio mokesčio dydis
 Europos ieškiniai dėl nedidelių sumų apmokami Lietuvos Respublikos civilinio proceso kodekso 80 straipsnio 1 dalies 1 punkte nustatyto dydžio žyminiu mokesčiu.
 
+271 straipsnis. Praktinė pagalba ir informacija proceso šalims
+
+Reglamento (EB) Nr. 861/2007 11 straipsnio 1 dalyje nurodytą praktinę pagalbą ir informaciją proceso šalims teikia pirminę valstybės garantuojamą teisinę pagalbą teikiantys subjektai.
+
+Papildyta straipsniu:
+[Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
+
 28 straipsnis. Bylų nagrinėjimas pagal nacionalinę proceso teisę
 
 1. Reglamento (EB) Nr. 861/2007 4 straipsnio 3 dalyje ir 5 straipsnio 7 dalyje nurodytais atvejais teismas privalo pranešti ieškovui (atsakovui), kad šis ne vėliau kaip per keturiolika dienų nuo teismo pranešimo įteikimo dienos turi teisę pareikšti ieškinį (priešieškinį), atitinkantį Lietuvos Respublikos civilinio proceso kodekso nustatytus reikalavimus.
@@ -311,7 +324,9 @@ Teismų sprendimai, priimti pagal Europos ieškinių dėl nedidelių sumų nagri
 
 2. Priėmęs prašymą dėl sprendimo peržiūrėjimo, teismas persiunčia prašymo ir jo priedų kopijas ieškovui ir informuoja, kad šis per keturiolika dienų nuo prašymo išsiuntimo privalo raštu pateikti atsiliepimą į prašymą.
 
-3. Paduotą prašymą dėl sprendimo peržiūrėjimo teismas rašytinio proceso tvarka išnagrinėja ne vėliau kaip per keturiolika dienų nuo termino atsiliepimui į prašymą pateikti pabaigos dienos ir priima nutartį dėl vieno iš Reglamento (EB) Nr. 861/2007 18 straipsnio 2 dalyje nurodytų sprendimų.
+3. Paduotą prašymą dėl sprendimo peržiūrėjimo teismas rašytinio proceso tvarka išnagrinėja ne vėliau kaip per keturiolika dienų nuo termino atsiliepimui į prašymą pateikti pabaigos dienos ir priima nutartį dėl vieno iš Reglamento (EB) Nr. 861/2007 18 straipsnio 3 dalyje nurodytų sprendimų.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
 
 4. Jeigu toje pačioje byloje dėl Europos ieškinių dėl nedidelių sumų paduodamas apeliacinis skundas ir prašymas dėl sprendimo peržiūrėjimo, pirmiausia turi būti išnagrinėtas apeliacinis skundas.
 
@@ -558,9 +573,13 @@ Punkto pakeitimai:
 
 4. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 805/2004, sukuriantis neginčytinų reikalavimų Europos vykdomąjį raštą (OL 2004 m. specialusis leidimas, 19 skyrius, 7 tomas, p. 38).
 
-5. 2006 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1896/2006, nustatantis Europos mokėjimo įsakymo procedūrą (OL 2006 L 399, p. 1).
+5. 2006 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1896/2006, nustatantis Europos mokėjimo įsakymo procedūrą (OL 2006 L 399, p. 1), su paskutiniais pakeitimais, padarytais 2015 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2015/2421 (OL 2015 L 341, p. 1).
+Punkto pakeitimai:
+[Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
 
-6. 2007 m. liepos 11 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 861/2007, nustatantis Europos ieškinių dėl nedidelių sumų nagrinėjimo procedūrą (OL 2007 L 199, p. 1).
+6. 2007 m. liepos 11 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 861/2007, nustatantis Europos ieškinių dėl nedidelių sumų nagrinėjimo procedūrą (OL 2007 L 199, p. 1), su paskutiniais pakeitimais, padarytais 2015 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2015/2421 (OL 2015 L 341, p. 1).
+Punkto pakeitimai:
+[Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
 
 7. 2007 m. lapkričio 13 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1393/2007 dėl teisminių ir neteisminių dokumentų civilinėse arba komercinėse bylose įteikimo valstybėse narėse („dokumentų įteikimas“) ir panaikinantis Tarybos reglamentą (EB) Nr. 1348/2000 (OL 2007 L 324, p. 79).
 
@@ -620,3 +639,8 @@ Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2338](../../pakeitimai/2016/XII-2338.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13904
 Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymo Nr. X-1809 31-5, 31-9 straipsnių ir priedo pakeitimo ir Įstatymo papildymo devintuoju-5 skirsniu įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
+Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymo Nr. X-1809 antrojo skirsnio, 22, 30 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 27-1 straipsniu įstatymas
