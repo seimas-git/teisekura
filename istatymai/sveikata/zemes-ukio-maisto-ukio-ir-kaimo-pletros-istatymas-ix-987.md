@@ -74,7 +74,9 @@ Papildyta straipsnio dalimi:
 
 21. Žemės ūkio valda – žemės ūkio veiklos ar alternatyviosios veiklos subjekto plėtojamos žemės ūkio veiklos ir (ar) alternatyviosios veiklos gamybos vienetų visuma, susijusi bendrais teisiniais, technologiniais ir ekonominiais santykiais.
 
-22. Žemės ūkio veikla – veikla, apimanti žemės ūkio produktų gamybą, savos gamybos žemės ūkio produktų perdirbimą ir iš jų pagamintų maisto ar ne maisto produktų realizavimą, taip pat paslaugų žemės ūkiui teikimą ir (arba) geros agrarinės ir aplinkosauginės žemės būklės palaikymą.
+22. Žemės ūkio veikla – veikla, apimanti žemės ūkio produktų gamybą, savos gamybos žemės ūkio produktų perdirbimą ir iš jų pagamintų maisto ar ne maisto produktų realizavimą, taip pat paslaugų žemės ūkiui teikimą ir (arba) geros agrarinės bei aplinkosaugos žemės būklės palaikymą, žemės ūkio kooperatinėmis bendrovėmis (kooperatyvais) pripažintų kooperatinių bendrovių (kooperatyvų) žemės ūkio produktų supirkimą iš savo kooperatinės bendrovės (kooperatyvo) narių, jų realizavimą, iš savo narių supirktų žemės ūkio produktų perdirbimą ir iš jų pagamintų maisto ir ne maisto produktų realizavimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2759](../../pakeitimai/2016/XII-2759.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26875
 
 23. Žemės ūkio veiklos subjektas – žemės ūkio veikla arba žemės ūkio ir alternatyviąja veikla užsiimantis fizinis ar juridinis asmuo arba fizinių ar juridinių asmenų grupė, taip pat Lietuvoje registruotas užsienio juridinio asmens filialas, kurių žemės ūkio valda yra įregistruota Lietuvos Respublikos žemės ūkio ir kaimo verslo registre.
 
@@ -322,3 +324,8 @@ Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo Nr.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1922](../../pakeitimai/2015/XII-1729.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11097
 Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo Nr. IX-987 1, 2, 3, 4 straipsnių pakeitimo ir Įstatymo papildymo priedu įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2759](../../pakeitimai/2016/XII-2759.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26875
+Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo Nr. IX-987 2 straipsnio pakeitimo įstatymas
