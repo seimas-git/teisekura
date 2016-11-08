@@ -5722,7 +5722,9 @@ Tėvų valdžios apribojimas
 
 3. Teismas išklauso vaiko, galinčio suformuluoti savo pažiūras, nuomonę ir į tai atsižvelgia.
 
-4. Priėmęs sprendimą apriboti tėvų valdžią, teismas tuo pačiu sprendimu skiria vaikui globą (rūpybą) ir nustato jo gyvenamąją vietą.
+4. Priėmęs sprendimą apriboti tėvų valdžią, teismas tuo pačiu sprendimu nustato vaiko gyvenamąją vietą iki teismo sprendimo dėl vaiko globos (rūpybos) nustatymo įsiteisėjimo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2753](../pakeitimai/2016/XII-2753.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26873
 
 3.184 straipsnis. Privalomas valstybinės vaikų teisių apsaugos institucijos dalyvavimas
 
@@ -8963,7 +8965,13 @@ KITO ASMENS TURTO ADMINISTRAVIMAS
 
 2. Administravimas nustatomas teismo nutartimi, įstatymu arba sandoriu. Šio kodekso numatytais atvejais administravimas gali būti nustatomas administraciniu aktu.
 
-3. Nekilnojamojo daikto administravimo faktas registruojamas viešame registre ir nurodomas jo administratorius.
+3. Vykdymo proceso metu skolininko turto administravimą Civilinio proceso kodekso numatyta tvarka nustato antstolis. Šiuo atveju šio kodekso 4.240 straipsnio 4 dalyje ir 4.243 straipsnio 4 dalyje numatytus leidimus išduoda skolininko turto administravimą nustatęs antstolis.
+Papildyta straipsnio dalimi:
+[Nr. XII-2753](../pakeitimai/2016/XII-2753.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26873
+
+4. Nekilnojamojo daikto administravimo faktas registruojamas viešame registre ir nurodomas jo administratorius.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2753](../pakeitimai/2016/XII-2753.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26873
 
 4.237 straipsnis. Turto administratorius
 
@@ -19760,3 +19768,8 @@ Lietuvos Respublikos civilinio kodekso 6.696, 6.697 ir 6.698 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2552](../pakeitimai/2016/XII-2552.md), 2016-06-30, paskelbta TAR 2016-07-07, i. k. 2016-19358
 Lietuvos Respublikos civilinio kodekso 3.43, 3.48, 3.53, 3.59, 3.64, 3.65, 3.76, 3.156, 3.157, 3.163, 3.169, 3.170, 3.174, 3.175, 3.178, 3.184 ir 3.190 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2753](../pakeitimai/2016/XII-2753.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26873
+Lietuvos Respublikos civilinio kodekso 3.183 ir 4.236 straipsnių pakeitimo įstatymas
