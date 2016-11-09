@@ -275,7 +275,9 @@ Mokėjimo paslaugų teikėjai yra:
 
 2. Mokėjimo paslaugų teikėjas negali iš mokėjimo paslaugų vartotojo imti komisinio atlyginimo už informavimo pareigų vykdymą ar taisomąsias ir prevencines priemones pagal šio įstatymo IV, V, VI, VII, IX ir XI skyrius. Šio įstatymo 34 straipsnio 2 dalyje, 35 straipsnio 4 dalyje ir 41 straipsnio 2 dalyje numatytais atvejais mokėjimo paslaugų vartotojas ir mokėjimo paslaugų teikėjas gali susitarti dėl komisinio atlyginimo, kuris turi būti pagrįstas ir atitikti mokėjimo paslaugų teikėjo išlaidas.
 
-3. Jeigu vykdant mokėjimo operaciją valiuta nėra keičiama, gavėjas moka jo mokėjimo paslaugų teikėjo nustatytą komisinį atlyginimą, o mokėtojas moka jo mokėjimo paslaugų teikėjo nustatytą komisinį atlyginimą. Vykdant kredito pervedimus ir tiesioginio debeto operacijas eurais pagal Europos Sąjungoje veikiančios mokėjimo schemos taisykles, mokėjimo paslaugų teikėjai negali diferencijuoti gavėjui taikomo komisinio atlyginimo pagal tai, kurioje mokėjimo paslaugų teikėjo įstaigoje mokėtojas turi mokėjimo sąskaitą.
+3. Jeigu vykdant mokėjimo operaciją valiuta nėra keičiama, gavėjas moka jo mokėjimo paslaugų teikėjo nustatytą komisinį atlyginimą, o mokėtojas moka jo mokėjimo paslaugų teikėjo nustatytą komisinį atlyginimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2699](../../pakeitimai/2016/XII-2699.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26476
 
 4. Mokėjimo paslaugų teikėjas negali gavėjui trukdyti siūlyti nuolaidą mokėtojui, siekiančiam naudoti tam tikrą mokėjimo priemonę. Tačiau gavėjui draudžiama reikalauti iš mokėtojo atlyginimo už tam tikros mokėjimo priemonės naudojimą.
 
@@ -1285,3 +1287,8 @@ Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 4, 30, 36 ir 45 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2561](../../pakeitimai/2016/XII-2561.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20315
 Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2699](../../pakeitimai/2016/XII-2699.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26476
+Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 9 straipsnio pakeitimo įstatymas
