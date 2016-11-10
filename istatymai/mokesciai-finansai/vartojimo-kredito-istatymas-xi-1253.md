@@ -92,13 +92,18 @@ Straipsnio pakeitimai:
 
 2. Šis įstatymas netaikomas:
 
-1) kredito sutartims, užtikrintoms nekilnojamojo turto įkeitimu (hipoteka);
+1) kredito sutartims, kurių įvykdymas užtikrinamas nekilnojamojo turto hipoteka arba su nekilnojamuoju turtu susijusia teise;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
 
-2) kredito sutartims, kurių paskirtis – įgyti arba išlaikyti nuosavybės teises į žemę arba į esamą ar projektuojamą statinį, išskyrus atvejus, kai vartojimo kredito sutarties sudarymo paskirtis yra esamo pastato renovacija ar jo vertės padidinimas;
+2) kredito sutartims, kurių paskirtis – įgyti arba išlaikyti teisę į žemės arba kito esamo ar projektuojamo nekilnojamojo turto nuosavybę, išskyrus atvejus, kai vartojimo kredito sutarties sudarymo paskirtis yra esamo gyvenamosios paskirties nekilnojamojo turto atnaujinimas (modernizacija) ar jo vertės padidinimas;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
 
-3) kredito sutartims, kai bendra suteikiamo kredito suma yra didesnė negu 75 000 eurų;
+3) kredito sutartims, kai bendra suteikiamo kredito suma yra didesnė negu 75 000 eurų, išskyrus kredito sutartis, kurių įvykdymas neužtikrinamas nekilnojamojo turto hipoteka arba su nekilnojamuoju turtu susijusia teise ir kurių paskirtis yra gyvenamosios paskirties nekilnojamojo turto atnaujinimas (modernizacija) ar jo vertės padidinimas. Šis įstatymas visais atvejais netaikomas kredito sutartims, kurios sudaromos pagal Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1503](../../pakeitimai/2014/XII-1503.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21153
+[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
 
 4) nuomos ar išperkamosios nuomos sutartims, kai šiose sutartyse ar atskiroje sutartyje nenustatyta pareiga įsigyti sutarties objekto;
 
