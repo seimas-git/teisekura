@@ -682,7 +682,9 @@ DEPOZITORIUMAS
 
 9. Jeigu priežiūros institucija nesutinka su kitos valstybės narės priežiūros institucijos atliktais vertinimais dėl kolektyvinio investavimo subjekto depozitoriumo įsisteigimo vietos, ji gali kreiptis su prašymu imtis veiksmų pagal 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentą (ES) Nr. 1095/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos vertybinių popierių ir rinkų institucija) ir iš dalies keičiamas Sprendimas Nr. 716/2009/EB bei panaikinamas Komisijos sprendimas 2009/77/EB (OL 2010 L 331, p. 84) (toliau – Reglamentas (ES) Nr. 1095/2010), į Europos vertybinių popierių ir rinkų instituciją, kuri gali imtis veiksmų atsižvelgdama į įgaliojimus, suteiktus jai remiantis Reglamento (ES) Nr. 1095/2010 19 straipsniu.
 
-10. Depozitoriumas užtikrina tinkamą kolektyvinio investavimo subjekto pinigų srautų priežiūrą, ypač užtikrindamas, kad būtų gauti visi investuotojų arba jų vardu atliekami mokėjimai įsigijus kolektyvinio investavimo subjekto investicinius vienetus ar akcijas ir visos kolektyvinio investavimo subjekto lėšos būtų įrašytos sąskaitose, atidarytose kolektyvinio investavimo subjekto vardu arba kolektyvinio investavimo subjekto vardu veikiančios valdymo įmonės vardu, arba kolektyvinio investavimo subjekto vardu veikiančio depozitoriumo vardu subjekte arba kitame to paties pobūdžio subjekte atitinkamoje rinkoje, kurioje reikalingos sąskaitos, jeigu tokiam subjektui taikomas Europos Sąjungos teisę atitinkantis rizikos ribojimo reguliavimas ir priežiūra, o jų įgyvendinimas veiksmingai užtikrinamas.
+10. Depozitoriumas užtikrina tinkamą kolektyvinio investavimo subjekto pinigų srautų priežiūrą, ypač užtikrindamas, kad būtų gauti visi investuotojų arba jų vardu atliekami mokėjimai įsigijus kolektyvinio investavimo subjekto investicinius vienetus ar akcijas ir visos kolektyvinio investavimo subjekto lėšos būtų įrašytos sąskaitose, atidarytose kolektyvinio investavimo subjekto vardu arba kolektyvinio investavimo subjekto vardu veikiančios valdymo įmonės vardu, arba kolektyvinio investavimo subjekto vardu veikiančio depozitoriumo vardu subjekte arba kitame to paties pobūdžio subjekte atitinkamoje rinkoje, kurioje reikalingos sąskaitos, jeigu tokiam subjektui taikomas Europos Sąjungos teisę atitinkantis rizikos ribojimo reguliavimas ir priežiūra, o jų įgyvendinimas veiksmingai užtikrinamas (toliau – sąskaitos atidarymo subjektas). Į sąskaitos atidarymo subjekte kolektyvinio investavimo subjekto vardu veikiančio depozitoriumo vardu atidarytas sąskaitas neįskaitomi sąskaitos atidarymo subjekto ir depozitoriumo pinigai.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2774](../../pakeitimai/2016/XII-2452.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26975
 
 24 straipsnis Depozitoriume saugomo turto teisinis režimas
 
@@ -1520,3 +1522,13 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2079](../../pakeitimai/2015/XII-2079.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19287
 Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymo Nr. XII-1467 3 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2452](../../pakeitimai/2016/XII-2452.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17720
+Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymo Nr. XII-1467 55 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2774](../../pakeitimai/2016/XII-2452.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26975
+Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymo Nr. XII-1467 23 straipsnio pakeitimo įstatymas
