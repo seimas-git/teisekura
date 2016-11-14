@@ -465,7 +465,9 @@ TAR pastaba. Įstatymo nuostatos dėl vartojimo ginčų neteisminio sprendimo pr
 
 3) Valstybinė kainų ir energetikos kontrolės komisija – vartotojų ir energetikos įmonių, geriamojo vandens tiekimo ir (ar) nuotekų tvarkymo įmonių ginčus dėl apmokėjimo už suvartotą energiją ar paslaugas, dėl valstybės reguliuojamų kainų ir (ar) tarifų taikymo, dėl energetikos įmonių veiklos ar neveikimo tiekiant, skirstant, perduodant, laikant energiją, dėl prisijungimo, energijos ir energijos išteklių tiekimo srautų balansavimo, taip pat kitus vartotojų ir energetikos įmonių ginčus energetikos srityje, nepriskirtus Valstybinei energetikos inspekcijai prie Energetikos ministerijos;
 
-4) Valstybinė energetikos inspekcija prie Energetikos ministerijos – vartotojų ir energetikos įmonių ginčus dėl energetikos objektų, įrenginių ir apskaitos priemonių naudojimo, energijos tiekimo nutraukimo, sustabdymo ar ribojimo;
+4) Valstybinė energetikos inspekcija prie Energetikos ministerijos – vartotojų ir energetikos įmonių ginčus dėl energetikos objektų, įrenginių ir apskaitos priemonių naudojimo, energijos tiekimo nutraukimo, sustabdymo ar ribojimo, taip pat vartotojų ir energijos taupymo paslaugų teikėjų ginčus dėl energijos taupymo paslaugų teikimo;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2707](../../pakeitimai/2016/XII-2707.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26491
 
 5) Lietuvos advokatūros advokatų taryba ar jos sudarytas organas – vartotojų ir advokatų ginčus dėl teisinių paslaugų;
 
@@ -1388,3 +1390,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 papildymo 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2564](../../pakeitimai/2016/XII-2564.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20318
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 1 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2707](../../pakeitimai/2016/XII-2707.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26491
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 22 straipsnio pakeitimo įstatymas
