@@ -1432,6 +1432,10 @@ priedas
 
 2. 2010 m. spalio 11 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 994/2010 dėl dujų tiekimo saugumo užtikrinimo priemonių, kuriuo panaikinama Direktyva 2004/67/EB (OL 2010 L 295, p. 1).
 
+3. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo (OL 2014 L 307, p. 1).
+Papildyta punktu:
+[Nr. XII-2706](../../pakeitimai/2016/XII-2706.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26488
+
 Pakeitimai:
 
 1.
@@ -1513,3 +1517,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 20, 23, 33 ir 38
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2091](../../pakeitimai/2015/XII-2091.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19369
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 63 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2706](../../pakeitimai/2016/XII-2706.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26488
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 57 straipsnio ir priedo pakeitimo įstatymas
