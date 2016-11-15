@@ -98,9 +98,17 @@ Pagrindiniai principai, kuriais grindžiama vietos savivalda, yra:
 
 11) plėtros ir veiklos planingumo. Savivaldybės savo veiklą vykdo pagal tarpusavyje suderintus skirtingos trukmės teritorijų, strateginio ir finansinio planavimo dokumentus, į kurių rengimą, svarstymą ir įgyvendinimo priežiūrą (stebėseną, ataskaitų svarstymą) įtraukiami ir savivaldybės gyventojai;
 
-12) viešumo ir reagavimo į savivaldybės gyventojų nuomonę. Savivaldybės gyventojai ar jų atstovai turi teisę susipažinti su savivaldybės institucijų sprendimų projektais ir priimtais sprendimais, gauti viešus ir motyvuotus atsakymus į pareikštą nuomonę apie savivaldybės institucijų ir kitų savivaldybės viešojo administravimo subjektų ar atskirų valstybės tarnautojų darbą;
+12) reagavimo į savivaldybės gyventojų nuomonę. Savivaldybės gyventojai ar jų atstovai turi teisę susipažinti su savivaldybės institucijų sprendimų projektais ir priimtais sprendimais, gauti viešus ir motyvuotus atsakymus į pareikštą nuomonę apie savivaldybės institucijų ir kitų savivaldybės viešojo administravimo subjektų ar atskirų valstybės tarnautojų darbą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2741](../../pakeitimai/2016/XII-2494.md), 2016-11-08, paskelbta TAR 2016-11-15, i. k. 2016-26839
 
-13) žmogaus teisių ir laisvių užtikrinimo ir gerbimo. Savivaldybės institucijų ar valstybės tarnautojų priimami sprendimai turi nepažeisti žmogaus orumo, jo teisių ir laisvių, lygių galimybių.
+13) žmogaus teisių ir laisvių užtikrinimo ir gerbimo. Savivaldybės institucijų ar valstybės tarnautojų priimami sprendimai turi nepažeisti žmogaus orumo, jo teisių ir laisvių, lygių galimybių;
+
+14) subsidiarumo. Savivaldybės viešojo administravimo subjektų sprendimai turi būti priimami ir įgyvendinami tuo lygmeniu, kuriuo jie yra efektyviausi;
+
+15) viešumo. Savivaldybė savo interneto svetainėje teikia ir nuolat atnaujina šio įstatymo numatytą informaciją, taip pat informaciją apie savivaldybės kontroliuojamas įmones, jų vadovus, valdybų narius, pateikia šių įmonių veiklos rezultatų ir finansines ataskaitas bei kitą aktualią informaciją, taip pat informaciją apie savivaldybės gaunamą paramą (paramos teikėją (teikėjus), paramos sumas, paramos tikslą, paramos laikotarpį ir pan.), savivaldybės skiriamas pinigines lėšas nevyriausybinių organizacijų ir viešųjų įstaigų projektams finansuoti bei projektų finansavimo ir atrankos kriterijus, kvietimus organizacijoms teikti paraiškas paramai gauti ir kitą informaciją, susijusią su savivaldybės veikla.
+Papildyta straipsnio punktu:
+[Nr. XII-2741](../../pakeitimai/2016/XII-2494.md), 2016-11-08, paskelbta TAR 2016-11-15, i. k. 2016-26839
 
 Straipsnio pakeitimai:
 [Nr. XII-460](../../pakeitimai/2013/XII-460.md), 2013-07-02, Žin., 2013, Nr. 79-3981 (2013-07-23)
@@ -878,7 +886,7 @@ Straipsnio pakeitimai:
 
 21) suteikia patalpas Seimo nariams pagal Lietuvos Respublikos Seimo statutą;
 
-22) skelbia vietos gyventojų apklausą.
+22) skelbia vietos gyventojų apklausą;
 
 3. Meras rūpinasi, kad:
 
@@ -1190,7 +1198,7 @@ SAVIVALDYBĖS VYKDOMOJI INSTITUCIJA, VIEŠOJO ADMINISTRAVIMO ĮSTAIGOS, JŲ SUDA
 4. Dėl savivaldybės administracijos direktoriaus pavaduotojo pareigybės (pavaduotojų pareigybių) steigimo ir savivaldybės administracijos direktoriaus pavadavimo sprendžia savivaldybės taryba. Didžiausias galimas savivaldybės administracijos direktoriaus pavaduotojų skaičius nustatomas atsižvelgiant į savivaldybės tarybos narių skaičių. Savivaldybėje, kurios taryboje Savivaldybių tarybų rinkimų įstatymo nustatyta tvarka yra 41 ir daugiau tarybos narių, gali būti steigiamos ne daugiau kaip trys savivaldybės administracijos direktoriaus pavaduotojo pareigybės, savivaldybėje, kurios taryboje Savivaldybių tarybų rinkimų įstatymo nustatyta tvarka yra 27–31 tarybos narys, gali būti steigiamos ne daugiau kaip dvi savivaldybės administracijos direktoriaus pavaduotojo pareigybės; kitose savivaldybėse gali būti steigiama ne daugiau kaip viena savivaldybės administracijos direktoriaus pavaduotojo pareigybė.
 
 5. Savivaldybės administracijos direktoriaus atostogų ar ligos metu, taip pat kai jis laikinai negali eiti pareigų dėl kitų priežasčių, savivaldybės administracijos direktoriaus pareigas, nustatytas šiame ir kituose įstatymuose, taip pat kituose teisės aktuose, reglamento nustatyta tvarka atlieka savivaldybės administracijos direktoriaus pavaduotojas. Jeigu savivaldybės administracijos direktoriaus pavaduotojo pareigybė nesteigiama, savivaldybės administracijos direktoriaus atostogų ar ligos metu, taip pat kai jis laikinai negali eiti pareigų dėl kitų priežasčių, jo pareigybės aprašyme nustatytos funkcijos teisės aktų nustatyta tvarka pavedamos atlikti kitam savivaldybės administracijos valstybės tarnautojui.
-*6. Pasibaigus savivaldybės administracijos direktorių, administracijos direktoriaus pavaduotoją į pareigas paskyrusios savivaldybės tarybos kadencijai, savivaldybės administracijos direktorius, administracijos direktoriaus pavaduotojas, jeigu jie į šias pareigas nepaskiriami naujai kadencijai arba jeigu savivaldybės administracijos direktorius, administracijos direktoriaus pavaduotojas atsistatydina ar atleidžiamas iš šių pareigų, išskyrus atleidimą už tarnybinius nusižengimus, turi teisę Vyriausybės nustatyta tvarka grįžti į iki paskyrimo savivaldybės administracijos direktoriumi, direktoriaus pavaduotoju eitas pareigas, o kai tokios galimybės nėra, – į kitas tos pačios ar žemesnės kategorijos pareigas, jeigu eitos pareigos pagal teisės aktus priskiriamos valstybės tarnautojų (išskyrus politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas) pareigoms. Be to, šioje dalyje nustatytu atveju savivaldybės administracijos direktorius, administracijos direktoriaus pavaduotojas turi teisę grįžti į iki išrinkimo savivaldybės tarybos nariais eitas pareigas, jeigu jie ėjo šias pareigas savivaldybės ar valstybės biudžetinėje ar viešojoje įstaigoje arba savivaldybės kontroliuojamoje įmonėje, o kai tokios galimybės nėra, – į kitas pareigas savivaldybės ar valstybės biudžetinėje ar viešojoje įstaigoje arba savivaldybės kontroliuojamoje įmonėje. Jeigu šie asmenys iki paskyrimo savivaldybės administracijos direktoriumi, direktoriaus pavaduotoju tokių pareigų nėjo arba atsisakė pasiūlytų kitų žemesnės kategorijos pareigų, pagal teisės aktus priskiriamų valstybės tarnautojų (išskyrus politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas) pareigoms, arba kitų pareigų savivaldybės ar valstybės biudžetinėje ar viešojoje įstaigoje arba savivaldybės kontroliuojamoje įmonėje, išmokos jiems mokamos Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka.
+6. Pasibaigus savivaldybės administracijos direktorių, administracijos direktoriaus pavaduotoją į pareigas paskyrusios savivaldybės tarybos kadencijai, savivaldybės administracijos direktorius, administracijos direktoriaus pavaduotojas, jeigu jie į šias pareigas nepaskiriami naujai kadencijai arba jeigu savivaldybės administracijos direktorius, administracijos direktoriaus pavaduotojas atsistatydina ar atleidžiamas iš šių pareigų, išskyrus atleidimą už tarnybinius nusižengimus, turi teisę Vyriausybės nustatyta tvarka grįžti į iki paskyrimo savivaldybės administracijos direktoriumi, direktoriaus pavaduotoju eitas pareigas, o kai tokios galimybės nėra, – į kitas tos pačios ar žemesnės kategorijos pareigas, jeigu eitos pareigos pagal teisės aktus priskiriamos valstybės tarnautojų (išskyrus politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas) pareigoms. Be to, šioje dalyje nustatytu atveju savivaldybės administracijos direktorius, administracijos direktoriaus pavaduotojas turi teisę grįžti į iki išrinkimo savivaldybės tarybos nariais eitas pareigas, jeigu jie ėjo šias pareigas savivaldybės ar valstybės biudžetinėje ar viešojoje įstaigoje arba savivaldybės kontroliuojamoje įmonėje, o kai tokios galimybės nėra, – į kitas pareigas savivaldybės ar valstybės biudžetinėje ar viešojoje įstaigoje arba savivaldybės kontroliuojamoje įmonėje. Jeigu šie asmenys iki paskyrimo savivaldybės administracijos direktoriumi, direktoriaus pavaduotoju tokių pareigų nėjo arba atsisakė pasiūlytų kitų žemesnės kategorijos pareigų, pagal teisės aktus priskiriamų valstybės tarnautojų (išskyrus politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas) pareigoms, arba kitų pareigų savivaldybės ar valstybės biudžetinėje ar viešojoje įstaigoje arba savivaldybės kontroliuojamoje įmonėje, išmokos jiems mokamos Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka.
 
 7. Savivaldybės administracijos direktorius jam įstatymų nustatytus ir savivaldybės tarybos perduotus įgaliojimus, išskyrus šio straipsnio 8 dalies 4 ir 5 punktuose nustatytus įgaliojimus, turi teisę, kiek ji neapribota savivaldybės tarybos sprendimu, pavesti vykdyti savivaldybės administracijos direktoriaus pavaduotojui (pavaduotojams). Savivaldybės administracijos direktoriaus pavaduotojas atsiskaito savivaldybės administracijos direktoriui, o prireikus – ir savivaldybės tarybai.
 
@@ -1235,7 +1243,7 @@ Straipsnio pakeitimai:
 [Nr. XII-409](../../pakeitimai/2013/XII-409.md), 2013-06-27, Žin., 2013, Nr. 76-3826 (2013-07-16)
 [Nr. XII-460](../../pakeitimai/2013/XII-460.md), 2013-07-02, Žin., 2013, Nr. 79-3981 (2013-07-23)
 [Nr. XII-929](../../pakeitimai/2014/XII-929.md), 2014-06-05, paskelbta TAR 2014-06-19, i. k. 2014-07837
-*Pastaba: Šis įstatymas (Nr. XII-929) taikomas tik asmenims, į savivaldybės administracijos direktoriaus, savivaldybės administracijos direktoriaus pavaduotojo pareigas paskirtiems po šio įstatymo įsigaliojimo.
+Pastaba: Šis įstatymas (Nr. XII-929) taikomas tik asmenims, į savivaldybės administracijos direktoriaus, savivaldybės administracijos direktoriaus pavaduotojo pareigas paskirtiems po šio įstatymo įsigaliojimo.
 [Nr. XII-967](../../pakeitimai/2014/XII-967.md), 2014-06-26, paskelbta TAR 2014-07-11, i. k. 2014-10138
 
 30 straipsnis. Savivaldybės administracija
@@ -2310,3 +2318,23 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 16 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2459](../../pakeitimai/2016/XII-1887.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17723
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 19 ir 24 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2636](../../pakeitimai/2016/XII-2494.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24611
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 11, 13, 20 ir 29 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 4, 6, 9, 10-3, 13, 14, 15, 16, 20, 29, 31, 32, 33, 34, 35, 50 straipsnių pakeitimo ir Įstatymo papildymo 32-1 straipsniu įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2495](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19348
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13, 15 ir 27 straipsnių pakeitimo įstatymo Nr. XII-1887 1 straipsnio pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2741](../../pakeitimai/2016/XII-2494.md), 2016-11-08, paskelbta TAR 2016-11-15, i. k. 2016-26839
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 4, 9 straipsnių pakeitimo ir Įstatymo papildymo 9-1 straipsniu įstatymas
