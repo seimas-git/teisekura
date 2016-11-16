@@ -4691,9 +4691,10 @@ Straipsnio pakeitimai:
 
 1) kai Europos žmogaus teisių teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Europos žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika;
 1 punkto redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
-1) kai Europos Žmogaus Teisių Teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika;
+1) kai Europos Žmogaus Teisių Teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika, arba kai Europos Žmogaus Teisių Teismas nagrinėjamą peticiją išbraukia iš bylų sąrašo taikaus susitarimo ar vienašalės deklaracijos pagrindu, jeigu taikiu susitarimu ar vienašale deklaracija pripažįstama, kad Lietuvos Respublikos teismų sprendimais, nutartimis ar nutarimais civilinėse bylose buvo pažeistos Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ir (ar) jos papildomuose protokoluose, kurių dalyvė yra Lietuvos Respublika, nustatytos pareiškėjų teisės dėl Lietuvos Respublikos teismų sprendimų, nutarčių ar nutarimų civilinėse bylose;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
+[Nr. XII-2754](../pakeitimai/2016/XII-2479.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26874
 
 2) naujai paaiškėja esminių bylos aplinkybių, kurios nebuvo ir negalėjo būti žinomos pareiškėjui bylos nagrinėjimo metu;
 
@@ -10533,3 +10534,28 @@ Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2543](../pakeitimai/2016/XII-2543.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20311
 Lietuvos Respublikos civilinio proceso kodekso 690 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2518](../pakeitimai/2016/XII-2479.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20310
+Lietuvos Respublikos civilinio proceso kodekso 737, 738 ir 739 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2580](../pakeitimai/2016/XII-2479.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20333
+Lietuvos Respublikos civilinio proceso kodekso 273, 771 straipsnių pakeitimo ir Kodekso papildymo 771-1 straipsniu įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2553](../pakeitimai/2016/XII-2479.md), 2016-06-30, paskelbta TAR 2016-07-07, i. k. 2016-19359
+Lietuvos Respublikos civilinio proceso kodekso 385 ir 541 straipsnių pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2479](../pakeitimai/2016/XII-2479.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17983
+Lietuvos Respublikos civilinio proceso kodekso 34, 62, 111, 130, 134, 154, 220-1, 220-2, 258, 268, 269, 325, 590, 591, 594, 631, 637 ir 646 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2754](../pakeitimai/2016/XII-2479.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26874
+Lietuvos Respublikos civilinio proceso kodekso 3, 163, 165 ir 366 straipsnių pakeitimo įstatymo Nr. XII-1772 4 straipsnio pakeitimo įstatymas
