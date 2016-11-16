@@ -134,7 +134,9 @@ Turto arba verslo vertintoju gali būti fizinis asmuo, kuris:
 
 1) yra laikomas nepriekaištingos reputacijos, atsižvelgiant į šio įstatymo 9 straipsnio 13 dalies nuostatas;
 
-2) turi aukštąjį universitetinį išsilavinimą fizinių mokslų srities matematikos, statistikos arba informatikos krypties, technologijos mokslų srities bendrosios inžinerijos, statybos inžinerijos, gamybos inžinerijos, inžinerijos arba statybų technologijų krypties arba socialinių mokslų srities ekonomikos, verslo, vadybos arba verslo ir vadybos krypties ar teritorijų planavimo krypties, kai siekiama nekilnojamojo turto vertintojo asistento (žemiausios), vertintojo (aukštesnės) arba vertintojo eksperto (aukščiausios) kvalifikacijos, fizinių mokslų srities matematikos, statistikos arba informatikos krypties, technologijos mokslų srities bendrosios inžinerijos, mechanikos inžinerijos, elektronikos ir elektros inžinerijos, gamybos inžinerijos, sausumos transporto inžinerijos arba inžinerijos krypties arba socialinių mokslų srities ekonomikos, verslo, vadybos arba verslo ir vadybos krypties, kai siekiama kilnojamojo turto vertintojo asistento (žemiausios), vertintojo (aukštesnės) arba vertintojo eksperto (aukščiausios) kvalifikacijos, ir socialinių mokslų srities ekonomikos, verslo, vadybos arba verslo ir vadybos krypties, kai siekiama verslo vertintojo asistento (žemiausios), vertintojo (aukštesnės) arba vertintojo eksperto (aukščiausios) kvalifikacijos;
+2) turi aukštąjį universitetinį išsilavinimą, kai siekiama turto arba verslo vertintojo asistento (žemiausios), vertintojo (aukštesnės) arba vertintojo eksperto (aukščiausios) kvalifikacijos;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2744](../../pakeitimai/2016/XII-2744.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26898
 
 3) turi darbo, susijusio su turto vertinimu, patirties, kai siekiama turto vertintojo asistento (žemiausios) kvalifikacijos, arba darbo, susijusio su verslo vertinimu, patirties, kai siekiama verslo vertintojo asistento (žemiausios) kvalifikacijos;
 
@@ -696,3 +698,8 @@ Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo 22 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1200](../../pakeitimai/2014/XII-1200.md), 2014-10-07, paskelbta TAR 2014-10-17, i. k. 2014-14277
 Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo Nr. VIII-1202 17 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2744](../../pakeitimai/2016/XII-2744.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26898
+Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo Nr. VIII-1202 8 straipsnio pakeitimo įstatymas
