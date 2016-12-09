@@ -217,10 +217,14 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1497](../../pakeitimai/2014/XII-1497.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20792
 [Nr. XII-2592](../../pakeitimai/2016/XII-2592.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20669
 
-62) gruodžio 10-oji – Tarptautinė žmogaus teisių diena.
+62) gruodžio 10-oji – Tarptautinė žmogaus teisių diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1497](../../pakeitimai/2014/XII-1497.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20792
 [Nr. XII-2592](../../pakeitimai/2016/XII-2592.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20669
+
+63) gruodžio 15-oji – Lietuvos teismų diena.
+Papildyta straipsnio punktu:
+[Nr. XIII-81](../../pakeitimai/2016/XIII-81.md), 2016-12-08, paskelbta TAR 2016-12-09, i. k. 2016-28618
 
 Straipsnio pakeitimai:
 Nr. VIII-815, 98.06.25, Žin., 1998, Nr.61-1733 (98.07.08)
@@ -371,4 +375,9 @@ Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakei
 3.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2592](../../pakeitimai/2016/XII-2592.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20669
+Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-81](../../pakeitimai/2016/XIII-81.md), 2016-12-08, paskelbta TAR 2016-12-09, i. k. 2016-28618
 Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
