@@ -67,7 +67,9 @@ Straipsnio pakeitimai:
 
 18. Savivaldybės biudžetas – savivaldybės tarybos tvirtinamas savivaldybės biudžeto pajamų ir asignavimų planas biudžetiniams metams.
 
-19. Struktūrinis valdžios sektoriaus balanso rodiklis – pagal ekonominį ciklą patikslintas valdžios sektoriaus balanso rodiklis, kuriuo rodoma, koks būtų valdžios sektoriaus pajamų ir išlaidų skirtumas, jei faktinis BVP būtų lygus potencialiam, kai netaikytos laikinojo poveikio priemonės. Laikinojo poveikio priemonės – su ekonomikos cikliniais svyravimais nesusiję veiksniai, kurie paveikia biudžeto rodiklius tik nurodytu laikotarpiu, sumažindami (ar padidindami) valdžios sektoriaus balanso rodiklį arba valstybės skolą (vienkartinis poveikis) arba pagerindami (ar pablogindami) biudžeto būklę biudžeto būklės ateityje sąskaita.
+19. Struktūrinis valdžios sektoriaus balanso rodiklis – pagal ekonominį ciklą patikslintas valdžios sektoriaus balanso rodiklis, kuriuo rodoma, koks būtų valdžios sektoriaus pajamų ir išlaidų skirtumas, jei faktinis BVP būtų lygus potencialiam, kai netaikytos laikinojo poveikio priemonės. Laikinojo poveikio priemonės – su ekonomikos cikliniais svyravimais nesusiję veiksniai, kurie paveikia biudžeto rodiklius tik nurodytu laikotarpiu, sumažindami (ar padidindami) valdžios sektoriaus balanso rodiklį arba valstybės skolą (vienkartinis poveikis) arba pagerindami (ar pablogindami) biudžeto būklę biudžeto būklės ateityje sąskaita. Struktūrinis valdžios sektoriaus balanso rodiklis apskaičiuojamas ir vertinamas, kaip nustatyta Stabilumo ir augimo pakto reglamente.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-85](../../pakeitimai/2016/XIII-85.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29273
 
 20. Valstybės biudžetas – Lietuvos Respublikos Seimo (toliau – Seimas) tvirtinamas valstybės biudžeto pajamų ir asignavimų planas biudžetiniams metams.
 
@@ -84,9 +86,10 @@ Straipsnio pakeitimai:
 
 1. Valstybės biudžeto ir savivaldybių biudžetų pajamos ir asignavimai gali būti tik piniginės lėšos.
 
-2. Valstybės biudžeto ir savivaldybių biudžetų asignavimai naudojami valstybės ir savivaldybių funkcijoms atlikti. Lietuvos Respublikoje surenkami mokesčiai, privalomos įmokos ir rinkliavos gali būti perskirstomi tik per valstybės biudžetą ir savivaldybių biudžetus, Valstybinio socialinio draudimo fondą, Privalomojo sveikatos draudimo fondą, Rezervinį (stabilizavimo) fondą, Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondą, Garantinį fondą.
+2. Valstybės biudžeto ir savivaldybių biudžetų asignavimai naudojami valstybės ir savivaldybių funkcijoms atlikti. Lietuvos Respublikoje surenkami mokesčiai, privalomos įmokos ir rinkliavos gali būti perskirstomi tik per valstybės biudžetą ir savivaldybių biudžetus, Valstybinio socialinio draudimo fondą, Privalomojo sveikatos draudimo fondą, Rezervinį (stabilizavimo) fondą, Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondą, Garantinį fondą, Ilgalaikio darbo išmokų fondą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2024](../../pakeitimai/2015/XII-1884.md), 2015-11-17, paskelbta TAR 2015-11-24, i. k. 2015-18615
+[Nr. XIII-85](../../pakeitimai/2016/XIII-85.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29273
 
 3. Seimas tvirtina trejų biudžetinių metų valstybės biudžeto ir savivaldybių biudžetų konsoliduotos visumos (neįskaitant savivaldybių biudžetams skirtų valstybės biudžeto asignavimų) planuojamus rodiklius – pajamas ir asignavimus.
 Straipsnio pakeitimai:
@@ -1101,3 +1104,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 17, 19, 21 ir 37 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2314](../../pakeitimai/2016/XII-2284.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10425
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 14, 18, 19, 21, 28, 32, 35, 38 ir 39 straipsnių pakeitimo įstatymo Nr. XII-2143 4 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-85](../../pakeitimai/2016/XIII-85.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29273
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2 ir 3 straipsnių pakeitimo įstatymas
