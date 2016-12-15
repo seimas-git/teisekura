@@ -2291,13 +2291,9 @@ užtraukia baudą Lietuvos Respublikos Vyriausybės įgaliotos atlikti turto arb
 2. Neteisėtas banko paslapties, Centrinės kredito unijos ar kredito unijos paslapties atskleidimas
 užtraukia baudą nuo šešių šimtų iki penkių tūkstančių aštuonių šimtų eurų.
 
-197 straipsnis. Nepagrįstos ar neteisingos auditoriaus išvados pateikimas
-
-1. Nepagrįstos ar neteisingos auditoriaus išvados pateikimas
-užtraukia baudą auditoriui nuo šešių šimtų iki vieno tūkstančio keturių šimtų eurų.
-
-2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
-užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio penkių šimtų eurų.
+197 straipsnis. Neteko galios nuo 2017-03-01
+Straipsnio naikinimas:
+[Nr. XIII-104](../pakeitimai/2016/XIII-104.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29416
 
 198 straipsnis. Pinigų plovimo ir teroristų finansavimo prevencijos priemonių įgyvendinimo tvarkos pažeidimas
 
@@ -7940,7 +7936,9 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 
-93) viešosios įstaigos Audito ir apskaitos tarnybos – dėl šio kodekso 197 straipsnyje numatytų administracinių nusižengimų;
+93) Audito, apskaitos, turto vertinimo ir nemokumo valdymo tarnybos prie Lietuvos Respublikos finansų ministerijos – dėl šio kodekso 127 straipsnyje numatytų administracinių nusižengimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-104](../pakeitimai/2016/XIII-104.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29416
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 
@@ -9416,3 +9414,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 12, 609 ir 616 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-153](../pakeitimai/2016/XIII-153.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29791
 Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymo Nr. XII-1869 papildymo 3-1 straipsniu įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-104](../pakeitimai/2016/XIII-104.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29416
+Lietuvos Respublikos administracinių nusižengimų kodekso 197 straipsnio pripažinimo netekusiu galios ir 589 straipsnio pakeitimo įstatymas
