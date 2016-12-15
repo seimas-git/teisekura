@@ -456,7 +456,9 @@ Straipsnio punkto pakeitimai:
 
 2) reguliuoja eismą;
 
-3) tiria KET pažeidimus, atlieka ikiteisminį tyrimą eismo įvykių bylose, įstatymų nustatytais atvejais surašo administracinių teisės pažeidimų protokolus, nagrinėja administracinių teisės pažeidimų bylas ir priima nutarimus šiose bylose, taiko kitas įstatymų numatytas priemones;
+3) tiria KET pažeidimus, atlieka ikiteisminį tyrimą eismo įvykių bylose, įstatymų nustatytais atvejais surašo administracinių nusižengimų protokolus, nagrinėja administracinių nusižengimų bylas ir priima nutarimus šiose bylose, taiko kitas įstatymų numatytas priemones;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-106](../../pakeitimai/2016/XIII-106.md), 2016-12-15, paskelbta TAR 2016-12-28, i. k. 2016-29755
 
 4) kontroliuoja, ar neviršyti leistini transporto priemonių masė ir matmenys;
 
@@ -714,7 +716,9 @@ Straipsnio pakeitimai:
 
 1. Transporto priemonės savininkas ar valdytojas rūpinasi ir atsako už jam nuosavybės ar kita teise priklausančią transporto priemonę.
 
-2. Policijos pareigūnui, aplinkos apsaugos valstybinės kontrolės pareigūnui, savivaldybės vykdomajai institucijai arba jos įgaliotam pareigūnui pareikalavus teisės pažeidimo išaiškinimo tikslu, transporto priemonės savininkas (valdytojas) turi nurodyti šiam pareigūnui duomenis apie asmenį (vardą, pavardę, asmens kodą arba gimimo datą, gyvenamąją vietą), kuris tam tikru metu valdė ar naudojosi transporto priemonės savininkui (valdytojui) priklausančia transporto priemone, o juridinio asmens vadovas ar jo filialo vadovas privalo nurodyti šiam pareigūnui duomenis apie asmenį (vardą, pavardę, asmens kodą arba gimimo datą, gyvenamąją vietą), kuris tam tikru metu naudojosi juridiniam asmeniui priklausančia transporto priemone. Transporto priemonės savininkas (valdytojas) arba juridinio asmens vadovas (ar jo filialo vadovas), nepateikę šioje dalyje nurodytų duomenų, atsako už transporto priemonės savininko (valdytojo) pareigų neatlikimą Administracinių teisės pažeidimų kodekso nustatyta tvarka. Transporto priemonės savininkui (valdytojui) arba juridinio asmens vadovui (ar jo filialo vadovui) atsakomybė už pareigų neatlikimą netaikoma, jeigu jis prarado transporto priemonę prieš savo valią.
+2. Policijos pareigūnui, aplinkos apsaugos valstybinės kontrolės pareigūnui, savivaldybės vykdomajai institucijai arba jos įgaliotam pareigūnui pareikalavus, siekiant išaiškinti teisės pažeidimą, transporto priemonės savininkas (valdytojas) turi nurodyti šiam pareigūnui duomenis apie asmenį (vardą, pavardę, asmens kodą arba gimimo datą, gyvenamąją vietą), kuris tam tikru metu valdė transporto priemonės savininkui (valdytojui) priklausančią transporto priemonę ar ja naudojosi, o juridinio asmens vadovas ar jo filialo vadovas privalo nurodyti šiam pareigūnui duomenis apie asmenį (vardą, pavardę, asmens kodą arba gimimo datą, gyvenamąją vietą), kuris tam tikru metu naudojosi juridiniam asmeniui priklausančia transporto priemone. Transporto priemonės savininkas (valdytojas) arba juridinio asmens vadovas (ar jo filialo vadovas), nepateikę šioje dalyje nurodytų duomenų, atsako už transporto priemonės savininko (valdytojo) pareigų neatlikimą Lietuvos Respublikos administracinių nusižengimų kodekso nustatyta tvarka. Transporto priemonės savininkas (valdytojas) arba juridinio asmens vadovas (ar jo filialo vadovas) už pareigų neatlikimą neatsako, jeigu jis prarado transporto priemonę prieš savo valią.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-106](../../pakeitimai/2016/XIII-106.md), 2016-12-15, paskelbta TAR 2016-12-28, i. k. 2016-29755
 
 3. Gavęs kvietimą, transporto priemonės savininkas (valdytojas) arba jo įgaliotas asmuo (jeigu savininkas – juridinis asmuo) privalo nurodytu laiku atvykti į policijos įstaigą ir turėti asmens tapatybę patvirtinantį dokumentą bei kitus kvietime nurodytus dokumentus.
 
@@ -1005,7 +1009,9 @@ Straipsnio pakeitimai:
 
 3. Lietuvos Respublikos taktinės ir logistinės paskirties transporto priemonių registro valdytoja – Krašto apsaugos ministerija, o registro tvarkytoja – Lietuvos kariuomenė.
 
-4. Administracinių teisės pažeidimų ir eismo įvykių registro valdytojas – Policijos departamentas prie Vidaus reikalų ministerijos, o registro tvarkytojai – Informatikos ir ryšių departamentas prie Vidaus reikalų ministerijos, Policijos departamentas prie Vidaus reikalų ministerijos ir teritorinės ir specializuotos policijos įstaigos.
+4. Administracinių nusižengimų registro valdytoja yra Lietuvos Respublikos vidaus reikalų ministerija. Šio registro tvarkytojai paskiriami Vyriausybės priimtu teisės aktu, kuriuo tvirtinami Registro nuostatai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-106](../../pakeitimai/2016/XIII-106.md), 2016-12-15, paskelbta TAR 2016-12-28, i. k. 2016-29755
 
 5. Ieškomų transporto priemonių registro valdytojas – Policijos departamentas prie Vidaus reikalų ministerijos, o registro tvarkytojai – Informatikos ir ryšių departamentas prie Vidaus reikalų ministerijos, Lietuvos kriminalinės policijos biuras, teritorinės policijos įstaigos, Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos ir jos padaliniai, Muitinės kriminalinė tarnyba.
 
@@ -1339,3 +1345,8 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2186](../../pakeitimai/2015/XII-2186.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20889
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 22 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-106](../../pakeitimai/2016/XIII-106.md), 2016-12-15, paskelbta TAR 2016-12-28, i. k. 2016-29755
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 10, 20 ir 27-1 straipsnių pakeitimo įstatymas
