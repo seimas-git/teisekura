@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2014-10-30, i. k. 2014-15180
+
 LIETUVOS RESPUBLIKOS
 PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI
 ĮSTATYMAS
@@ -171,7 +173,9 @@ Teisę į paramą būstui įsigyti turi asmenys ir šeimos, kurie atitinka visus
 
 1) duomenys apie jų gyvenamąją vietą Lietuvos Respublikoje, o neturinčiųjų gyvenamosios vietos – apie savivaldybę, kurios teritorijoje gyvena, yra įrašyti į Lietuvos Respublikos gyventojų registrą;
 
-2) Gyventojų turto deklaravimo įstatyme nustatyta tvarka už kalendorinius metus deklaruotas turtas (įskaitant gautas pajamas) iki prašymo suteikti paramą būstui įsigyti pateikimo dienos neviršija šio įstatymo 11 straipsnio 1 dalyje nustatytų pajamų ir turto dydžių;
+2) Gyventojų turto deklaravimo įstatyme nustatyta tvarka deklaravo turtą ir gautas pajamas. Deklaruoto turto vertė ir pajamos, kurios, vadovaujantis Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo (toliau – Piniginės socialinės paramos nepasiturintiems gyventojams įstatymas) 17 straipsniu, įskaitomos į asmens ar šeimos gaunamas pajamas, neviršija šio įstatymo 11 straipsnio 1 dalyje nustatytų pajamų ir turto dydžių;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 3) įsigyja pirmą tinkamą būstą Lietuvos Respublikos teritorijoje arba atitinka vieną iš šių sąlygų:
 
@@ -187,7 +191,9 @@ c) neįgalusis ar šeima, kurioje yra neįgalusis, nuosavybės teise turi būst�
 
 1) duomenys apie jų gyvenamąją vietą Lietuvos Respublikoje, o neturinčiųjų gyvenamosios vietos – apie savivaldybę, kurios teritorijoje gyvena, yra įrašyti į Lietuvos Respublikos gyventojų registrą;
 
-2) Gyventojų turto deklaravimo įstatyme nustatyta tvarka už kalendorinius metus deklaruotas turtas (įskaitant gautas pajamas) iki prašymo suteikti paramą būstui išsinuomoti pateikimo dienos neviršija šio įstatymo 11 straipsnio 2 dalyje nustatytų pajamų ir turto dydžių;
+2) Gyventojų turto deklaravimo įstatyme nustatyta tvarka deklaravo turtą ir gautas pajamas. Deklaruoto turto vertė ir pajamos, kurios, vadovaujantis Piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 17 straipsniu, įskaitomos į asmens ar šeimos gaunamas pajamas, neviršija šio įstatymo 11 straipsnio 2 dalyje nustatytų pajamų ir turto dydžių;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 3) neturi Lietuvos Respublikos teritorijoje nuosavybės (bendrosios nuosavybės) teise būsto arba nuosavybės (bendrosios nuosavybės) teise turimas būstas, Nekilnojamojo turto kadastro duomenimis, yra fiziškai nusidėvėjęs daugiau kaip 60 procentų, arba nuosavybės (bendrosios nuosavybės) teise turimo būsto naudingasis plotas, tenkantis vienam asmeniui ar šeimos nariui, yra mažesnis kaip 10 kvadratinių metrų arba yra mažesnis kaip 14 kvadratinių metrų, jeigu šeimoje yra neįgalusis arba asmuo, sergantis lėtinės ligos, įrašytos į Vyriausybės ar jos įgaliotos institucijos patvirtintą sąrašą, sunkia forma.
 
@@ -203,7 +209,7 @@ Teisę į būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompen
 
 11 straipsnis. Asmenų ir šeimų vertinamų pajamų ir turto metiniai dydžiai, pagal kuriuos nustatoma teisė į paramą būstui įsigyti ar išsinuomoti
 
-1. Teisę į paramą būstui įsigyti turi asmenys ir šeimos, jeigu jų Gyventojų turto deklaravimo įstatyme nustatyta tvarka už kalendorinius metus deklaruotas turtas (įskaitant gautas pajamas) neviršija šių dydžių:
+1. Teisę į paramą būstui įsigyti turi asmenys ir šeimos, jeigu jų deklaruoto turto vertė ir pajamos, kurios, vadovaujantis Piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 17 straipsniu, įskaitomos į asmens ar šeimos gaunamas pajamas, neviršija šių dydžių:
 
 1) asmens be šeimos grynosios metinės pajamos – 88 valstybės remiamų pajamų (toliau – VRP) dydžių ir turtas – 129 VRP dydžių;
 
@@ -213,15 +219,18 @@ Teisę į būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompen
 
 4) šešių ar daugiau asmenų šeimos grynosios metinės pajamos vienam asmeniui – 25 VRP dydžių ir turtas vienam asmeniui – 83 VRP dydžių.
 
-2. Teisę į paramą būstui išsinuomoti turi asmenys ir šeimos, jeigu jų Gyventojų turto deklaravimo įstatyme nustatyta tvarka už kalendorinius metus deklaruotas turtas (įskaitant gautas pajamas) neviršija šių dydžių:
+2. Teisę į paramą būstui išsinuomoti turi asmenys ir šeimos, jeigu jų deklaruoto turto vertė ir pajamos, kurios, vadovaujantis Piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 17 straipsniu, įskaitomos į asmens ar šeimos gaunamas pajamas, neviršija šių dydžių:
 
 1) asmens be šeimos, gyvenančio Vilniaus miesto ar rajono, Kauno miesto ar rajono, Klaipėdos miesto ar rajono, Palangos miesto ar Neringos savivaldybėje, grynosios metinės pajamos – 38 VRP dydžių ir turtas – 93 VRP dydžių; asmens be šeimos, gyvenančio kitoje savivaldybėje, grynosios metinės pajamos – 32 VRP dydžių ir turtas – 56 VRP dydžių;
 
 2) dviejų ar trijų asmenų šeimos, gyvenančios Vilniaus miesto ar rajono, Kauno miesto ar rajono, Klaipėdos miesto ar rajono, Palangos miesto ar Neringos savivaldybėje, grynosios metinės pajamos – 76 VRP dydžių ir turtas – 168 VRP dydžių; dviejų ar trijų asmenų šeimos, gyvenančios kitoje savivaldybėje, grynosios metinės pajamos – 63 VRP dydžių ir turtas – 112 VRP dydžių;
 
-3) keturių ar daugiau asmenų šeimos, gyvenančios Vilniaus miesto ar rajono, Kauno miesto ar rajono, Klaipėdos miesto ar rajono, Palangos miesto ar Neringos savivaldybėje, grynosios metinės pajamos vienam asmeniui neturi viršyti 22 VRP dydžių ir turtas vienam asmeniui – 75 VRP dydžių; keturių ar daugiau asmenų šeimos, gyvenančios kitoje savivaldybėje, grynosios metinės pajamos vienam asmeniui neturi viršyti 19 VRP dydžių ir turtas vienam asmeniui – 56 VRP dydžių.
+3) keturių ar daugiau asmenų šeimos, gyvenančios Vilniaus miesto ar rajono, Kauno miesto ar rajono, Klaipėdos miesto ar rajono, Palangos miesto ar Neringos savivaldybėje, grynosios metinės pajamos vienam asmeniui – 22 VRP dydžių ir turtas vienam asmeniui – 75 VRP dydžių; keturių ar daugiau asmenų šeimos, gyvenančios kitoje savivaldybėje, grynosios metinės pajamos vienam asmeniui – 19 VRP dydžių ir turtas vienam asmeniui – 56 VRP dydžių.
 
 3. Deklaruojamo nekilnojamojo turto ploto vieneto normatyvinę vertę nustato ir savo interneto svetainėje skelbia valstybės įmonė Registrų centras pagal kiekvienų metų sausio 1 dienos vidutines nekilnojamojo turto rinkos vertes Lietuvos miestuose, savivaldybių centruose ir kitose savivaldybių teritorijose.
+
+Straipsnio pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 KETVIRTASIS SKIRSNIS
 PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI TEIKIMO TVARKA IR SĄLYGOS
@@ -324,17 +333,23 @@ PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI TEIKIMO TVARKA IR SĄLYGOS
 
 5. Į asmenų ir šeimų, gaunančių būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensaciją, sąrašus įrašomi asmenys ir šeimos, gaunantys būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensaciją. Asmenys ir šeimos iš šių sąrašų išbraukiami nutraukus būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensacijos mokėjimą šio įstatymo 19 straipsnio 1 dalyje nurodytais atvejais.
 
-6. Asmenys ir šeimos, gaunantys būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensaciją, neišbraukiami iš asmenų ir šeimų, turinčių teisę į paramą būstui išsinuomoti, sąrašų, tačiau būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensacijos gavimo laikotarpis neįskaitomas į buvimo tokių asmenų ir šeimų sąrašuose laikotarpį.
+6. Asmenys ir šeimos, gaunantys būsto nuomos mokesčių dalies kompensaciją, neišbraukiami iš asmenų ir šeimų, turinčių teisę į paramą būstui išsinuomoti sąrašų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 7. Asmenys ir šeimos iš asmenų ir šeimų, turinčių teisę į paramą būstui išsinuomoti, sąrašų išbraukiami, kai:
 
 1) įsigyja būstą nuosavybės teise, išskyrus atvejus, kai įsigyto būsto naudingasis plotas, tenkantis vienam asmeniui ar šeimos nariui, yra mažesnis už nustatytą šio įstatymo 9 straipsnio 1 dalies 3 punkte;
 
-2) jų Gyventojų turto deklaravimo įstatyme nustatyta tvarka už kalendorinius metus deklaruotas turtas (įskaitant gautas pajamas) daugiau kaip 20 procentų viršija šio įstatymo 11 straipsnio 2 dalyje nustatytus metinius pajamų ir turto dydžius;
+2) jų deklaruoto turto vertė ar pajamos, kurios, vadovaujantis Piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 17 straipsniu, įskaitomos į asmens ar šeimos gaunamas pajamas, daugiau kaip 25 procentais viršija šio įstatymo 11 straipsnio 2 dalyje nustatytus metinius pajamų ir turto dydžius;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 3) miršta į sąrašą įrašytas asmuo;
 
-4) asmuo ar šeima (visi šeimos nariai) išvyksta gyventi į kitos savivaldybės teritoriją ar kitą valstybę, kuri tampa jo (jų) gyvenamąja vieta, kaip tai apibrėžta Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatyme (toliau – Gyvenamosios vietos deklaravimo įstatymas);
+4) asmuo ar šeima (visi šeimos nariai) išvyksta gyventi į kitos savivaldybės teritoriją ar kitą valstybę, kuri tampa jo (jų) gyvenamąja vieta, kaip tai apibrėžta Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatyme (toliau – Gyvenamosios vietos deklaravimo įstatymas). Asmuo ar šeima (visi šeimos nariai), išvykę gyventi į kitos savivaldybės teritoriją ir šios savivaldybės vykdomajai institucijai pateikę prašymą, įrašomi į asmenų ir šeimų, turinčių teisę į paramą būstui išsinuomoti, sąrašą šioje savivaldybėje, įskaitant jų buvimo ankstesnės savivaldybės asmenų ir šeimų, turinčių teisę į paramą būstui išsinuomoti, sąraše laikotarpį;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 5) asmeniui ar šeimai jau išnuomotas socialinis būstas. Šiuo atveju asmuo ar šeima perrašomi į asmenų ir šeimų, nuomojančių socialinį būstą, sąrašą;
 
@@ -378,7 +393,9 @@ PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI TEIKIMO TVARKA IR SĄLYGOS
 
 2. Būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensacijos dydis perskaičiuojamas pagal Vyriausybės patvirtintą bazinio būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensacijos dydžio perskaičiavimo koeficientą, nustatomą atsižvelgiant į vidutines būsto nuomos rinkos kainas, ir atsižvelgiant į valstybės biudžeto galimybes gali būti perskaičiuojamas įvertinus vartotojų kainų indekso, kainų ir gyventojų pajamų pokyčius, kai šie pokyčiai didesni kaip 3 procentai.
 
-3. Vyriausybė, tvirtindama šio straipsnio 2 dalyje nurodytą koeficientą, turi užtikrinti, kad būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensacijos dydis būtų ne mažesnis kaip 50 procentų rinkos vidutinio nuomos mokesčio, apskaičiuoto asmeniui pagal tinkamo būsto naudingojo ploto normatyvą.
+3. Vyriausybė, tvirtindama šio straipsnio 2 dalyje nurodytą koeficientą, turi užtikrinti, kad būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensacijos dydis būtų ne mažesnis kaip 50 procentų rinkos vidutinio nuomos mokesčio, apskaičiuoto asmeniui pagal tinkamo būsto naudingojo ploto normatyvą. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacija negali viršyti būsto nuomos ar išperkamosios būsto nuomos mokesčio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 4. Asmeniui ar šeimai, išsinuomojusiam (išsinuomojusiai) būstą, kurio naudingasis plotas, tenkantis vienam asmeniui ar šeimos nariui, yra didesnis kaip 8 kvadratiniai metrai, mokama tik pagal asmeniui ar šeimos nariui nustatytą tinkamo būsto naudingojo ploto normatyvą apskaičiuota būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensacija.
 
@@ -388,7 +405,9 @@ PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI TEIKIMO TVARKA IR SĄLYGOS
 
 1) asmuo ar šeima įsigyja būstą nuosavybės teise, išskyrus atvejus, kai įsigyto būsto naudingasis plotas, tenkantis vienam asmeniui, yra mažesnis už nustatytą šio įstatymo 9 straipsnio 1 dalies 3 punkte;
 
-2) Gyventojų turto deklaravimo įstatyme nustatyta tvarka už kalendorinius metus asmens ar šeimos deklaruotas turtas (įskaitant gautas pajamas) daugiau kaip 20 procentų viršija šio įstatymo 11 straipsnio 2 dalyje nustatytus metinius pajamų ir turto dydžius;
+2) deklaruoto turto vertė ar pajamos, kurios, vadovaujantis Piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 17 straipsniu, įskaitomos į asmens ar šeimos gaunamas pajamas, daugiau kaip 25 procentais viršija šio įstatymo 11 straipsnio 2 dalyje nustatytus metinius pajamų ir turto dydžius;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 3) asmuo ar šeima pasibaigus kalendoriniams metams (iki kitų metų gegužės 1 dienos) nepateikė Gyventojų turto deklaravimo įstatyme nustatyta tvarka turto (įskaitant gautas pajamas) deklaracijos;
 
@@ -412,7 +431,9 @@ PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI TEIKIMO TVARKA IR SĄLYGOS
 
 1) kai asmuo ar šeima įsigyja būstą nuosavybės teise, išskyrus atvejus, kai įsigyto būsto naudingasis plotas, tenkantis vienam šeimos nariui, yra mažesnis už nustatytą šio įstatymo 9 straipsnio 1 dalies 3 punkte;
 
-2) kai Gyventojų turto deklaravimo įstatyme nustatyta tvarka už kalendorinius metus asmens ar šeimos deklaruotas turtas (įskaitant gautas pajamas) daugiau kaip 20 procentų viršija šio įstatymo 11 straipsnio 2 dalyje nustatytus metinius pajamų ir turto dydžius;
+2) kai deklaruoto turto vertė ar pajamos, kurios, vadovaujantis Piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 17 straipsniu, įskaitomos į asmens ar šeimos gaunamas pajamas, daugiau kaip 25 procentais viršija šio įstatymo 11 straipsnio 2 dalyje nustatytus metinius pajamų ir turto dydžius;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 3) kai asmuo ar šeima (visi šeimos nariai) išvyksta gyventi į kitos savivaldybės teritoriją ar kitą valstybę, kuri tampa jo (jų) deklaruota gyvenamąja vieta, kaip tai apibrėžta Gyvenamosios vietos deklaravimo įstatyme;
 
@@ -440,7 +461,11 @@ Paramą būstui įsigyti ar išsinuomoti gaunantys asmenys ir šeimos privalo:
 
 4) per mėnesį nuo gyvenamosios vietos pakeitimo, būsto įsigijimo, materialinės padėties pasikeitimo, kuris lemia šio įstatymo 11 straipsnyje nustatytų pajamų ir turto dydžių viršijimą, būsto nuomos ar išperkamosios būsto nuomos sutarties pasibaigimo arba teisės į būsto nuomos ar išperkamosios būsto nuomos mokesčių dalies kompensaciją praradimo dienos informuoti savivaldybės vykdomąją instituciją;
 
-5) pateikti savivaldybės vykdomajai institucijai sutikimą gauti informaciją apie jų turimus indėlius bankuose ir kitose finansų įstaigose ir iš bankų ir kitų finansų įstaigų gautas paskolas.
+5) pateikti savivaldybės vykdomajai institucijai sutikimą gauti informaciją apie jų turimus indėlius bankuose ir kitose finansų įstaigose ir iš bankų ir kitų finansų įstaigų gautas paskolas;
+
+6) iki einamųjų metų gegužės 1 dienos savivaldybės vykdomajai institucijai pateikti užpildytą socialinės apsaugos ir darbo ministro patvirtintos formos prašymo priedą, jame nurodydami gautas pajamas, kurios, vadovaujantis Piniginės socialinės paramos nepasiturintiems gyventojams įstatymo 17 straipsnio 1 dalimi, neįskaitomos į asmenų ar šeimų gaunamas pajamas.
+Papildyta straipsnio punktu:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 23 straipsnis. Dėl paramą būstui įsigyti ar išsinuomoti gaunančių asmenų ir šeimų kaltės neteisėtai gautos paramos išieškojimas
 
@@ -493,7 +518,9 @@ SAVIVALDYBĖS BŪSTO IR PAGALBINIO ŪKIO PASKIRTIES PASTATŲ PARDAVIMAS
 
 26 straipsnis. Atsiskaitymo už parduodamus savivaldybės būstus ir pagalbinio ūkio paskirties pastatus tvarka
 
-1. Už parduodamus savivaldybės būstus ir pagalbinio ūkio paskirties pastatus pagal šiame įstatyme nurodytas sąlygas atsiskaitoma sumokant nustatytą kainą per 10 kalendorinių dienų po pirkimo–pardavimo sutarties pasirašymo.
+1. Už parduodamus savivaldybės būstus ir pagalbinio ūkio paskirties pastatus pagal šiame įstatyme nurodytas sąlygas atsiskaitoma sumokant nustatytą kainą ne vėliau kaip per 3 mėnesius nuo pirkimo–pardavimo sutarties pasirašymo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
 
 2. Jeigu būsto ir pagalbinio ūkio paskirties pastatų pirkėjo skolinio įsipareigojimo įvykdymą užtikrina kredito įstaiga, kuri tuo tikslu iki pasirašant pirkimo–pardavimo sutartį pateikia savivaldybės vykdomajai institucijai mokėjimo garantiją, savivaldybės vykdomoji institucija savivaldybės tarybos sprendimu savivaldybės tarybos nustatyta tvarka turi teisę pirkėjo skoliniam įsipareigojimui kredito įstaigai užtikrinti kredito įstaigai įkeisti perkamą būstą ir pagalbinio ūkio paskirties pastatus, numatant, kad hipoteka įsigalios, kai bus visiškai atsiskaityta su savivaldybės vykdomąja institucija už perkamą būstą ir pagalbinio ūkio paskirties pastatus, tai yra sumokėta šio būsto ir pagalbinio ūkio paskirties pastatų kaina, netesybos ir įvykdytos kitos prievolės.
 
@@ -545,3 +572,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                             Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-152](../../pakeitimai/2016/XIII-152.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29790
+Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymo Nr. XII-1215 8, 9, 11, 16, 18, 19, 20, 22 ir 26 straipsnių pakeitimo įstatymas
