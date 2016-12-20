@@ -920,9 +920,9 @@ ATSAKOMYBĖS UŽ ŠIO ĮSTATYMO PAŽEIDIMUS TAIKYMO TVARKA IR BYLŲ NAGRINĖJIMO
 
 33 straipsnis. Administracinės ir baudžiamosios atsakomybės už šio Įstatymo pažeidimus taikymo tvarka
 
-1. Fiziniai asmenys už šio Įstatymo pažeidimus atsako Lietuvos Respublikos administracinių teisės pažeidimų kodekse (toliau – Administracinių teisės pažeidimų kodeksas) ir Lietuvos Respublikos baudžiamajame kodekse (toliau – Baudžiamasis kodeksas) nustatyta tvarka.
+1. Fiziniai asmenys už šio Įstatymo pažeidimus atsako Lietuvos Respublikos administracinių nusižengimų kodekse (toliau – Administracinių nusižengimų kodeksas) ir Lietuvos Respublikos baudžiamajame kodekse (toliau – Baudžiamasis kodeksas) nustatyta tvarka.
 
-2. Lietuvos Respublikoje parduodami, laikomi, gabenami kontrabandiniai, falsifikuoti alkoholio produktai, alkoholiniai gėrimai be specialių ženklų – banderolių, be nustatyta tvarka išduotos licencijos, taip pat alkoholio produktai, kurie neatitinka Lietuvos Respublikoje galiojančių saugos ir kokybės reikalavimų ar kurių įsigijimas nepatvirtintas juridinę galią turinčiais dokumentais, konfiskuojami vadovaujantis arba Administracinių teisės pažeidimų kodeksu, arba Baudžiamuoju kodeksu.
+2. Lietuvos Respublikoje parduodami, laikomi, gabenami kontrabandiniai, falsifikuoti alkoholio produktai, alkoholiniai gėrimai be specialių ženklų – banderolių, be nustatyta tvarka išduotos licencijos, taip pat alkoholio produktai, kurie neatitinka Lietuvos Respublikoje galiojančių saugos ir kokybės reikalavimų ar kurių įsigijimas nepatvirtintas juridinę galią turinčiais dokumentais, konfiskuojami vadovaujantis arba Administracinių nusižengimų kodeksu, arba Baudžiamuoju kodeksu.
 
 3. Konfiskuoti alkoholio produktai sunaikinami arba panaudojami biodegalų gamybai Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 
@@ -930,6 +930,7 @@ Straipsnio pakeitimai:
 [Nr. X-1198](../../pakeitimai/2007/X-1198.md), 2007-06-21, Žin., 2007, Nr. 77-3041 (2007-07-12)
 Straipsnio pakeitimai:
 [Nr. XII-1826](../../pakeitimai/2015/XII-1740.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10576
+[Nr. XIII-156](../../pakeitimai/2016/XIII-156.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29848
 
 34 straipsnis. Ekonominių sankcijų už šio Įstatymo pažeidimus taikymas
 
@@ -1097,7 +1098,9 @@ Straipsnio pakeitimai:
 
 35 straipsnis. Įstatymo pažeidimų protokolas ir bylų nagrinėjimo terminai
 
-1. Šio Įstatymo 34 straipsnio 1 dalyje nurodytų kontrolės institucijų tam įgalioti darbuotojai (pareigūnai), nustatę, kad šio Įstatymo reikalavimai pažeisti, surašo Administracinių teisės pažeidimų kodekse nustatyto turinio protokolą.
+1. Šio Įstatymo 34 straipsnio 1 dalyje nurodytų kontrolės institucijų tam įgalioti darbuotojai (pareigūnai), nustatę, kad šio Įstatymo reikalavimai pažeisti, surašo Administracinių nusižengimų kodekse nustatyto turinio protokolą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-156](../../pakeitimai/2016/XIII-156.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29848
 
 2. Šio Įstatymo 34 straipsnio 1 dalyje nurodytos institucijos bylas nagrinėja ir baudas skiria ne vėliau kaip per du mėnesius nuo pažeidimo nustatymo dienos. Baudos gali būti skiriamos ne vėliau kaip per 3 metus nuo pažeidimo padarymo dienos, o esant trunkamam pažeidimui – per 3 metus nuo jo paaiškėjimo dienos.
 
@@ -1529,3 +1532,8 @@ Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 9 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2356](../../pakeitimai/2015/XII-2012.md), 2016-05-17, paskelbta TAR 2016-05-24, i. k. 2016-13917
 Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 IV skyriaus trečiojo skirsnio pavadinimo ir 28 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-156](../../pakeitimai/2016/XIII-156.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29848
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 33 ir 35 straipsnių pakeitimo įstatymas
