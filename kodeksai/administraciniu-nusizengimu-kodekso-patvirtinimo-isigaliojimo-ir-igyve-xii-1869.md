@@ -47,6 +47,13 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XII-2275](../pakeitimai/2016/XII-2275.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06425
 
+31 straipsnis. Administracinė atsakomybė už veikas, kurios nuo 2017 m. sausio 1 d. užtraukia baudžiamąją atsakomybę
+
+Už iki 2017 m. sausio 1 d. padarytas Administracinių teisės pažeidimų kodekse numatytų administracinių teisės pažeidimų požymių turinčias veikas, už kurias nuo 2017 m. sausio 1 d. atsakomybė nustatyta Lietuvos Respublikos baudžiamajame kodekse, skiriamos Administracinių teisės pažeidimų kodekso nustatytos nuobaudos Administracinių teisės pažeidimų kodekso nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XIII-153](../pakeitimai/2016/XIII-153.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29791
+
 4 straipsnis. Administracinių teisės pažeidimų perkvalifikavimo tvarka
 
 1. Šio įstatymo 3 straipsnyje nurodytais atvejais veikos perkvalifikuojamos ar teisena nutraukiama:
@@ -9404,3 +9411,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 590, 637, 646 ir 650
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-108](../pakeitimai/2016/XII-2482.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29418
 Lietuvos Respublikos administracinių nusižengimų kodekso 12, 609 ir 616 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-153](../pakeitimai/2016/XIII-153.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29791
+Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymo Nr. XII-1869 papildymo 3-1 straipsniu įstatymas
