@@ -283,9 +283,15 @@ Straipsnio dalies pakeitimai:
 
 7. Už šio įstatymo 7, 17, 19 ir 26 straipsniuose nustatytų reikalavimų pažeidimą šio straipsnio 2 ir 3 dalyse nustatytas administracines nuobaudas skiria Valstybinė ne maisto produktų inspekcija prie Ūkio ministerijos, Informacinės visuomenės plėtros komitetas prie Susisiekimo ministerijos, Narkotikų, tabako ir alkoholio kontrolės departamentas, Valstybinė augalininkystės tarnyba prie Žemės ūkio ministerijos, Valstybinė maisto ir veterinarijos tarnyba, Visuomenės sveikatos priežiūros centrai apskrityse, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos, Lietuvos Respublikos ryšių reguliavimo tarnyba, Valstybinė energetikos inspekcija prie Energetikos ministerijos, Valstybinė kainų ir energetikos kontrolės komisija, Valstybinis turizmo departamentas prie Ūkio ministerijos, savivaldybių vykdomųjų institucijų įgalioti pareigūnai, Konkurencijos taryba, Valstybinė vartotojų teisių apsaugos tarnyba, transporto kontrolę atliekantys subjektai, Valstybinė vaistų kontrolės tarnyba.
 
-8. Administracinių teisės pažeidimų protokolus dėl šio įstatymo pažeidimų surašo šio straipsnio 4 dalyje nurodytų institucijų tam įgalioti pareigūnai ar darbuotojai, dirbantys pagal darbo sutartis.
+8. Administracinių nusižengimų protokolus dėl šio įstatymo pažeidimų surašo šio straipsnio 4 dalyje nurodytų institucijų tam įgalioti pareigūnai ar darbuotojai, dirbantys pagal darbo sutartis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2104](../../pakeitimai/2016/XII-2104.md), 2015-12-01, paskelbta TAR 2015-12-03, i. k. 2015-19291
+[Nr. XII-2283](../../pakeitimai/2016/XII-2104.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06435
 
-9. Šio įstatymo pažeidimų bylų teisena vyksta, šio straipsnio 2 ir 3 dalyse numatytos administracinės nuobaudos parenkamos ir baudų dydžiai nustatomi bei nutarimai skirti administracines nuobaudas vykdomi vadovaujantis Lietuvos Respublikos administracinių teisės pažeidimų kodeksu.
+9. Šio įstatymo pažeidimų bylų teisena vyksta, šio straipsnio 2 ir 3 dalyse numatytos administracinės nuobaudos parenkamos ir baudų dydžiai nustatomi bei nutarimai skirti administracines nuobaudas vykdomi vadovaujantis Lietuvos Respublikos administracinių nusižengimų kodeksu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2104](../../pakeitimai/2016/XII-2104.md), 2015-12-01, paskelbta TAR 2015-12-03, i. k. 2015-19291
+[Nr. XII-2283](../../pakeitimai/2016/XII-2104.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06435
 
 DEVINTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -347,3 +353,13 @@ Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatymo Nr. XII-828 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1535](../../pakeitimai/2014/XII-1535.md), 2014-12-23, paskelbta TAR 2015-01-07, i. k. 2015-00226
 Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatymo Nr. XII-828 12 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2104](../../pakeitimai/2016/XII-2104.md), 2015-12-01, paskelbta TAR 2015-12-03, i. k. 2015-19291
+Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatymo Nr. XII-828 29 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2283](../../pakeitimai/2016/XII-2104.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06435
+Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatymo Nr. XII-828 29 straipsnio pakeitimo įstatymo Nr. XII-2104 2 straipsnio pakeitimo įstatymas
