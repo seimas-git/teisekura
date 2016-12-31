@@ -875,24 +875,12 @@ GYVYBĖS DRAUDIMO ĮMONIŲ PROFESINIŲ PENSIJŲ KAUPIMO VEIKLOS YPATUMAI
 
 38 straipsnis. Draudimo išmokos
 
-Gyvybės draudimo sutartyse, pagal kurias kaupiamos profesinės pensijos, gali būti numatytas kitų, negu pensijų fondo taisyklėse ir šio įstatymo 29 straipsnyje nurodytų išmokų, draudimo išmokų mokėjimas. Tokioms draudimo išmokoms taikomos Draudimo įstatymo šeštojo skyriaus nuostatos.
-Redakcija nuo 2016-01-01:
-
-38 straipsnis. Draudimo išmokos
-
 Gyvybės draudimo sutartyse, pagal kurias kaupiamos profesinės pensijos, gali būti numatytas kitų, negu šio įstatymo 27 ir 29 straipsniuose nurodytų išmokų, draudimo išmokų mokėjimas. Tokioms draudimo išmokoms taikomos Draudimo įstatymo penktojo skyriaus nuostatos.
 
 Straipsnio pakeitimai:
 [Nr. XI-2278](../../pakeitimai/2012/XI-2278.md), 2012-10-16, Žin., 2012, Nr. 127-6386 (2012-11-03)
 [Nr. XII-723](../../pakeitimai/2013/XII-723.md), 2013-12-19, Žin., 2013, Nr. 140-7084 (2013-12-30)
 [Nr. XII-71](../../pakeitimai/2012/XII-71.md), 2012-12-20, Žin., 2012, Nr. 155-7981 (2012-12-31)
-
-39 straipsnis. Techniniai atidėjiniai ir jų padengimas turtu
-
-1. Gyvybės draudimo įmonėms, vykdančioms profesinių pensijų kaupimo veiklą, mutatis mutandis taikomos šio įstatymo 43, 44, 45 straipsnių nuostatos. Priežiūros institucija nustato profesinių pensijų kaupimo techninio atidėjinio sudarymo tvarką.
-
-2. Profesinių pensijų kaupimo techninis atidėjinys dengiamas turtu vadovaujantis Draudimo įstatymo 35 straipsnio nuostatomis.
-Redakcija nuo 2016-01-01:
 
 39 straipsnis. Techniniai atidėjiniai
 
@@ -985,9 +973,6 @@ Straipsnio pakeitimai:
 45 straipsnis. Reguliuojamos nuosavos lėšos
 
 1. apibrėžtų išmokų pensijų fondą valdanti pensijų asociacija, jeigu ji pati, o ne finansuojantis subjektas, prisiima įsipareigojimus dėl apsaugos nuo biometrinės rizikos arba garantuoja tam tikrus investavimo rezultatus ar tam tikrą išmokų dydį, visada turi turėti papildomo techninius atidėjinius viršijančio turto, kuris gali būti panaudojamas kaip rezervas. Jo dydis turi atitikti visų pensijų asociacijos apibrėžtų išmokų pensijų fondų rizikos tipą ir turto pagrindą. Šis turtas turi būti be jokių iš anksto numatomų įsipareigojimų ir naudojamas kaip apsaugos kapitalas numatytų ir faktinių išlaidų bei pelno neatitikimams padengti.
-
-2. Būtinas papildomo turto dydis apskaičiuojamas Draudimo įstatymo 39 straipsnyje nustatyta tvarka.
-Redakcija nuo 2016-01-01:
 
 2. Būtinas papildomo turto dydis apskaičiuojamas Draudimo įstatymo 37 straipsnio 9 dalyje nustatyta tvarka.
 
@@ -1169,7 +1154,9 @@ PENSIJŲ ASOCIACIJŲ VEIKLOS PRIEŽIŪRA
 
 6) savo funkcijoms atlikti pasitelkti kompetentingus asmenis ir suteikti jiems reikiamus įgaliojimus;
 
-7) už pensijų asociacijos valdymą atsakingiems asmenims taikyti poveikio priemones, tarp jų administracines ar finansinio pobūdžio priemones, kurios yra tinkamos ir būtinos užkirsti kelią pažeidimams, kenkiantiems dalyvių ir išmokų gavėjų interesams, arba jau atsiradusiems ištaisyti.
+7) už pensijų asociacijos valdymą atsakingiems asmenims taikyti poveikio priemones, tarp jų finansinio pobūdžio priemones, kurios yra tinkamos ir būtinos užkertant kelią pažeidimams, kenkiantiems dalyvių ir išmokų gavėjų interesams, arba jau atsiradusiems pažeidimams ištaisyti.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2448](../../pakeitimai/2016/XII-2448.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17716
 
 7. Priežiūros institucija, atlikdama šio įstatymo 57 straipsnyje nustatytas funkcijas ir teikdama informaciją apie Lietuvos Respublikoje galiojančius socialinės apsaugos ir darbo teisės aktus, taikomus profesinių pensijų srityje, bendradarbiauja su Lietuvos Respublikos socialinės apsaugos ir darbo ministerija (toliau – Socialinės apsaugos ir darbo ministerija). Socialinės apsaugos ir darbo ministerija teikia informaciją apie socialinės apsaugos ir darbo teisės reikalavimus, kurių laikymasis yra privalomas kitose valstybėse narėse veikiantiems analogiškiems subjektams, priimantiems įmokas iš Lietuvos Respublikoje esančių finansuojančių subjektų, ir apie tai praneša priežiūros institucijai. Socialinės apsaugos ir darbo ministerija taip pat turi informuoti priežiūros instituciją apie visus reikšmingus socialinės apsaugos ir darbo teisės nuostatų pasikeitimus profesinių pensijų srityje.
 
@@ -1206,7 +1193,9 @@ Priežiūros institucija turi teisę pensijų asociacijoms taikyti šias poveiki
 
 1) įspėti dėl veiklos trūkumų bei pažeidimų ir nustatyti jų pašalinimo terminus;
 
-2) vadovams ar darbuotojams skirti administracines nuobaudas;
+2) Neteko galios nuo 2017-01-01.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2448](../../pakeitimai/2016/XII-2448.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17716
 
 3) skirti šio įstatymo numatytas pinigines baudas;
 
@@ -1422,3 +1411,8 @@ Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 17 ir 56 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1469](../../pakeitimai/2014/XII-1206.md), 2014-12-18, paskelbta TAR 2014-12-30, i. k. 2014-21096
 Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 31, 32, 47, 55, 56 straipsnių ir priedo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2448](../../pakeitimai/2016/XII-2448.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17716
+Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 52 ir 54 straipsnių pakeitimo įstatymas
