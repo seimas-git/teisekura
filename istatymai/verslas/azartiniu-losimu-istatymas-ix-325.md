@@ -330,7 +330,9 @@ Papildyta straipsniu:
 
 3. Lažybų ir (ar) totalizatoriaus tarpininkas, nustatęs, kad statymą atlieka asmuo, kuriam šiame straipsnyje nustatytais pagrindais ribojama teisė dalyvauti lažybose ir (ar) totalizatoriuje, privalo atsisakyti priimti statymą, o šiam faktui paaiškėjus vėliau, – atsisakyti išmokėti laimėjimą ir apie tai pranešti Priežiūros tarnybai.
 
-4. Asmenys, pažeidę šiame straipsnyje nustatytus reikalavimus, atsako Lietuvos Respublikos administracinių teisės pažeidimų kodekso nustatyta tvarka.
+4. Asmenys, pažeidę šiame straipsnyje nustatytus reikalavimus, atsako Lietuvos Respublikos administracinių nusižengimų kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2447](../../pakeitimai/2016/XII-2447.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17715
 
 Papildyta straipsniu:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
@@ -1043,3 +1045,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 2, 13, 19 ir 20 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 2, 3, 4, 8, 10, 12, 14, 16, 17, 19, 21, 22, 23, 24, 28 straipsnių pakeitimo, Įstatymo papildymo 8-1, 10-1, 10-2, 10-3 straipsniais ir antruoju-1 skirsniu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2447](../../pakeitimai/2016/XII-2447.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17715
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10-2 straipsnio pakeitimo įstatymas
