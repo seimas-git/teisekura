@@ -288,8 +288,10 @@ Juridinis asmuo nelaikomas nepriekaištingos reputacijos, jeigu:
 
 3) juridinio asmens valdymo organų nariai teisti už tyčinį nusikaltimą, numatytą Lietuvos Respublikos baudžiamajame kodekse ar kitų valstybių baudžiamuosiuose įstatymuose, – jeigu teistumas neišnykęs ar nepanaikintas;
 
-4) juridinio asmens valdymo organų nariai per pastaruosius vienus metus padarė administracinį teisės pažeidimą, numatytą Lietuvos Respublikos administracinių teisės pažeidimų kodekso 44, 441, 442, 443, 1071 ir 1072 straipsniuose, ir jiems buvo paskirta administracinė nuobauda ar jie buvo patraukti atsakomybėn už analogiškas veikas, numatytas kitų valstybių įstatymuose, reglamentuojančiuose tokius pažeidimus.
-TAR pastaba. 103 straipsnyje nustatyti apribojimai netaikomi juridiniams asmenims ir užsienio juridinių asmenų filialams, kurie iki 2014 m. gruodžio 31 d. turėjo licenciją verstis veikla, susijusia su II ir III sąrašų narkotinėmis ir psichotropinėmis medžiagomis, arba verstis veikla, susijusia su III sąrašo psichotropinėmis medžiagomis, jeigu aplinkybės, dėl kurių gali būti taikomi apribojimai, atsirado iki įstatymo (Nr. XII-1344) įsigaliojimo (2015-01-01).
+4) juridinio asmens valdymo organų nariai per pastaruosius vienus metus padarė administracinį nusižengimą, numatytą Lietuvos Respublikos administracinių nusižengimų kodekso 62, 65, 66, 71, 339 ir 340 straipsniuose, ir jiems buvo paskirta administracinė nuobauda ar jie buvo patraukti atsakomybėn už analogiškas veikas, numatytas kitų valstybių įstatymuose.
+TAR pastaba. Administracinius teisės pažeidimus, numatytus Lietuvos Respublikos administracinių teisės pažeidimų kodekso 44, 441, 442, 443, 1071 ir 1072 straipsniuose, padariusiems asmenims, kuriems administracinė nuobauda paskirta iki 2017 m. sausio 1 d., taikoma iki įstatymo Nr. XIII-161 įsigaliojimo (2017-01-01) galiojusi Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo 103 straipsnio 4 punkto nuostata.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-161](../../pakeitimai/2016/XIII-161.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29855
 
 Papildyta straipsniu:
 [Nr. XII-1344](../../pakeitimai/2014/XII-1344.md), 2014-11-20, paskelbta TAR 2014-12-01, i. k. 2014-18285
@@ -590,3 +592,8 @@ Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1972](../../pakeitimai/2015/XII-1972.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16902
 Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo Nr. VIII-602 17, 18 ir 20 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-161](../../pakeitimai/2016/XIII-161.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29855
+Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo Nr. VIII-602 10-3 straipsnio pakeitimo įstatymas
