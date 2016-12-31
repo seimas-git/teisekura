@@ -589,9 +589,11 @@ BIUDŽETŲ VYKDYMAS
 
 2. Į konkrečių metų biudžetų panaudotus asignavimus įskaitomos perduotinos lėšos, kurių mokėjimo pavedimų įvykdymo pradžia nustatyta iki gruodžio 31 dienos įskaitytinai.
 
-3. Baudos už administracinius teisės pažeidimus įskaitomos į tą biudžetą, iš kurio išlaikoma institucija ar įstaiga, kurios įgaliotas pareigūnas surašė administracinio teisės pažeidimo protokolą arba skyrė baudą, išskyrus kituose įstatymuose nustatytus atvejus. Tokių baudų ir kitų iš valstybės ar savivaldybių biudžetų neišlaikomų subjektų paskirtų baudų už administracinius teisės pažeidimus įskaitymo ir paskirstymo tvarką nustato Vyriausybė ar jos įgaliota institucija. Tais atvejais, kai administracinis teisės pažeidimas yra užfiksuotas iš savivaldybės biudžeto išlaikomomis arba eksploatuojamomis stacionariomis ar mobiliosiomis teisės pažeidimo fiksavimo sistemomis, bauda už administracinį teisės pažeidimą įskaitoma taip: 50 procentų įskaitoma į savivaldybės biudžetą, 50 procentų – į valstybės biudžetą.
+3. Baudos už administracinius nusižengimus įskaitomos į tą biudžetą, iš kurio išlaikoma institucija ar įstaiga, kurios įgaliotas pareigūnas surašė administracinio nusižengimo protokolą arba skyrė baudą, išskyrus kituose įstatymuose nustatytus atvejus. Tokių baudų ir kitų iš valstybės ar savivaldybių biudžetų neišlaikomų subjektų paskirtų baudų už administracinius nusižengimus įskaitymo ir paskirstymo tvarką nustato Vyriausybė ar jos įgaliota institucija. Tais atvejais, kai administracinis nusižengimas yra užfiksuotas iš savivaldybės biudžeto išlaikomomis arba eksploatuojamomis stacionariomis ar mobiliosiomis teisės pažeidimo fiksavimo sistemomis, bauda už administracinį nusižengimą įskaitoma taip: 50 procentų įskaitoma į savivaldybės biudžetą, 50 procentų – į valstybės biudžetą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1513](../../pakeitimai/2014/XII-1315.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21279
+[Nr. XII-2143](../../pakeitimai/2015/XII-2143.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19627
+[Nr. XII-2284](../../pakeitimai/2016/XII-2284.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06436
 
 Straipsnio pakeitimai:
 [Nr. XI-1209](../../pakeitimai/2010/XI-1209.md), 2010-12-09, Žin., 2010, Nr. 153-7781 (2010-12-28)
