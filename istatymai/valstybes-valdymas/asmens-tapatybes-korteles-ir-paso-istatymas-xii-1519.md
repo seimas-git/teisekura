@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2014-12-31, i. k. 2014-21281
+
 LIETUVOS RESPUBLIKOS
 ASMENS TAPATYBĖS KORTELĖS IR PASO
 ĮSTATYMAS
@@ -165,7 +167,9 @@ Vilnius
 
 3. Lietuvos Respublikos pilietybės netekęs asmuo, taip pat asmuo, kuriam išdavus asmens tapatybės kortelę ar pasą paaiškėjo aplinkybių, dėl kurių šie dokumentai negalėjo būti išduoti, turi grąžinti asmens tapatybės kortelę ar pasą teritorinei policijos įstaigai ar Lietuvos Respublikos konsulinei įstaigai. Lietuvos Respublikos konsulinė įstaiga grąžintus asmens tapatybės kortelę ar pasą perduoda teritorinei policijos įstaigai.
 
-4. Mirusio piliečio asmens tapatybės kortelė ar pasas grąžinami gyvenamosios vietos arba mirties vietos civilinės metrikacijos įstaigai ar Lietuvos Respublikos konsulinei įstaigai, o šios įstaigos asmens tapatybės kortelę ar pasą perduoda teritorinei policijos įstaigai.
+4. Mirusio piliečio asmens tapatybės kortelė ar pasas grąžinami teritorinei policijos įstaigai tiesiogiai, per Lietuvos Respublikos konsulinę įstaigą ar per sveikatos priežiūros įstaigą, nustačiusią asmens mirties faktą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2122](../../pakeitimai/2015/XII-2122.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19715
 
 5. Asmens tapatybės kortelę ir pasą negaliojančiais paskelbia teritorinė policijos įstaiga arba Lietuvos Respublikos konsuliniame statute numatytu atveju – Lietuvos Respublikos konsulinė įstaiga. Asmens tapatybės kortelės ir paso paskelbimo negaliojančiais, šių negaliojančių dokumentų perdavimo teritorinei policijos įstaigai ir jų sunaikinimo tvarką nustato vidaus reikalų ministras ir užsienio reikalų ministras.
 
@@ -212,4 +216,11 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2004 m. gruodžio 13 d. Tarybos reglamentas (EB) Nr. 2252/2004 dėl valstybių narių išduodamų pasų ir kelionės dokumentų apsauginių savybių ir biometrikos standartų (OL 2004  L 385, p. 1) su paskutiniais pakeitimais, padarytais 2009 m. gegužės 28 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 444/2009 (OL 2009 L 142, p. 1).
+1. 2004 m. gruodžio 13 d. Tarybos reglamentas (EB) Nr. 2252/2004 dėl valstybių narių išduodamų pasų ir kelionės dokumentų apsauginių savybių ir biometrikos standartų (OL 2004 L 385, p. 1) su paskutiniais pakeitimais, padarytais 2009 m. gegužės 28 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 444/2009 (OL 2009 L 142, p. 1).
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2122](../../pakeitimai/2015/XII-2122.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19715
+Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 7 straipsnio pakeitimo įstatymas
