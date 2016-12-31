@@ -981,7 +981,9 @@ TEISĖS VALDYTI GELEŽINKELIŲ RIEDMENIS SUTEIKIMAS, ŠIOS TEISĖS ATĖMIMAS IR 
 
 2. Teisė valdyti geležinkelių riedmenis traukinio mašinistui, iš kurio ji buvo atimta pagal šio straipsnio 1 dalies 1 punktą, grąžinama ne vėliau kaip per 3 darbo dienas, kai jo sveikatos būklė atitinka Lietuvos Respublikos sveikatos apsaugos ministro nustatytus reikalavimus ir traukinio mašinistas apie tai raštu informuoja eismo saugos instituciją.
 
-3. Teisė valdyti geležinkelių riedmenis traukinio mašinistui, iš kurio vadovaujantis Lietuvos Respublikos administracinių teisės pažeidimų kodeksu ji buvo atimta vieniems metams ir ilgiau, grąžinama tik pasibaigus šios teisės atėmimo laikotarpiui ir iš naujo išlaikius egzaminą.
+3. Teisė valdyti geležinkelių riedmenis traukinio mašinistui, iš kurio vadovaujantis Lietuvos Respublikos administracinių nusižengimų kodeksu ji buvo atimta vieniems metams ir ilgiau, grąžinama tik pasibaigus šios teisės atėmimo terminui ir iš naujo išlaikius egzaminą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2600](../../pakeitimai/2016/XII-2600.md), 2016-09-13, paskelbta TAR 2016-09-19, i. k. 2016-23694
 
 4. Teisė valdyti geležinkelių riedmenis atimama ir grąžinama Lietuvos Respublikos susisiekimo ministro nustatyta tvarka.
 
