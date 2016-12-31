@@ -74,7 +74,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1345](../../pakeitimai/2014/XII-1345.md), 2014-11-20, paskelbta TAR 2014-11-26, i. k. 2014-17994
 
-19. Įmokų tarifai – draudėjų, apdraustųjų, savarankiškai dirbančių ar valstybiniu savanoriškuoju socialiniu draudimu apsidraudusių asmenų mokamų įmokų dydžių matas atskiroms socialinio draudimo rūšims, nustatomas siekiant užtikrinti pakankamą finansavimą šių rūšių socialiniam draudimui vykdyti. Tarifai yra išreiškiami procentais nuo draudžiamųjų pajamų bazės arba socialiniam draudimui deklaruojamų pajamų sumos, arba valstybinės socialinio draudimo bazinės pensijos dydžio ir tvirtinami Valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu kiekvieniems biudžetiniams metams.
+19. Įmokų tarifai – draudėjų, apdraustųjų, savarankiškai dirbančių ar valstybiniu savanoriškuoju socialiniu draudimu apsidraudusių asmenų mokamų įmokų dydžių matas atskiroms socialinio draudimo rūšims, nustatomas siekiant užtikrinti pakankamą finansavimą šių rūšių socialiniam draudimui vykdyti. Tarifai yra išreiškiami procentais nuo draudžiamųjų pajamų bazės arba socialiniam draudimui deklaruojamų pajamų sumos ir tvirtinami Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu kiekvieniems biudžetiniams metams.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1345](../../pakeitimai/2014/XII-1345.md), 2014-11-20, paskelbta TAR 2014-11-26, i. k. 2014-17994
 
@@ -130,15 +132,18 @@ Straipsnio pakeitimas:
 
 4 straipsnis. Fondo biudžeto pajamų planavimas kitiems biudžetiniams metams
 
-1. Fondo biudžeto pajamos, gaunamos iš įmokų, kitiems biudžetiniams metams planuojamos kiekvienai valstybinio socialinio draudimo įmokų mokėtojų grupei taip:
+1. Fondo biudžeto pajamos, gaunamos iš įmokų, kitiems biudžetiniams metams planuojamos kiekvienai įmokų mokėtojų grupei taip:
 
 1) draudėjų ir apdraustųjų įmokos – atsižvelgiant į Finansų ministerijos parengtą atitinkamų metų šalies ekonominės raidos scenarijų (toliau – šalies ekonominės raidos scenarijus), kitiems biudžetiniams metams numatomus įmokų tarifus atskiroms socialinio draudimo rūšims, draudžiamųjų pajamų bazės ir apdraustųjų skaičiaus kitimą per paskutinius dvejus metus;
 
-2) savarankiškai dirbančių asmenų įmokos – atsižvelgiant į šių asmenų socialiniam draudimui deklaruotų pajamų ir šių asmenų skaičiaus kitimą per paskutinius dvejus metus, kitiems biudžetiniams metams numatomus valstybinės socialinio draudimo pagrindinės pensijos dalies (toliau – bazinė pensija) ir minimaliosios mėnesinės algos (toliau – MMA) dydžius;
+2) savarankiškai dirbančių asmenų įmokos – atsižvelgiant į šių asmenų socialiniam draudimui deklaruotų pajamų ir šių asmenų skaičiaus kitimą per paskutinius dvejus metus, kitiems biudžetiniams metams numatomus minimaliosios mėnesinės algos (toliau – MMA) dydžius;
 
-3) savanoriškuoju socialiniu draudimu apsidraudusių asmenų įmokos – atsižvelgiant į šių asmenų socialiniam draudimui deklaruotų draudžiamųjų pajamų ir savanoriškojo socialinio draudimo sutarčių skaičiaus kitimą per paskutinius dvejus metus, numatomus savanoriškojo socialinio draudimo įmokų tarifus, kitiems biudžetiniams metams numatomus bazinės pensijos ir MMA dydžius;
+3) savanoriškuoju socialiniu draudimu apsidraudusių asmenų įmokos – atsižvelgiant į šių asmenų socialiniam draudimui deklaruotų draudžiamųjų pajamų ir savanoriškojo socialinio draudimo sutarčių skaičiaus kitimą per paskutinius dvejus metus, numatomus savanoriškojo socialinio draudimo įmokų tarifus, kitiems biudžetiniams metams numatomus valstybinės socialinio draudimo pagrindinės pensijos dalies (toliau – bazinė pensija) ir MMA dydžius;
 
-4) valstybės biudžeto už valstybės lėšomis draudžiamus asmenis įmokos – atsižvelgiant į šių asmenų skaičiaus kitimą per paskutinius dvejus metus, kitiems biudžetiniams metams numatomus bazinės pensijos ir MMA dydžius.
+4) valstybės biudžeto už valstybės lėšomis draudžiamus asmenis įmokos – atsižvelgiant į šių asmenų skaičiaus kitimą per paskutinius dvejus metus, kitiems biudžetiniams metams numatomus MMA dydžius.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
 
 2. Fondo biudžeto pajamos iš valstybės biudžeto ir (ar) kitų valstybės piniginių išteklių, skirtos padengti šio biudžeto išlaidoms dėl pensijų socialinio draudimo įmokų dalies pervedimo pensijų kaupimo bendrovėms, planuojamos atsižvelgiant į šio straipsnio 1 dalies 1 punkte ir 6 straipsnio 1 dalies 2 punkte numatytus rodiklius.
 
@@ -150,7 +155,9 @@ Straipsnio pakeitimas:
 
 3) Fondo veiklos pajamos ir iš į Fondo apskaitą įtraukto turto gaunamos pajamos – atsižvelgiant į Fondo veiklos pajamų ir iš į Fondo apskaitą įtraukto turto gautų pajamų kitimą per paskutinius dvejus metus ir kitus veiksnius, turinčius įtakos jų dydžiui.
 
-4. Asignavimai iš valstybės biudžeto ir (ar) kitų valstybės piniginių išteklių Fondo biudžetui taip pat skiriami atsižvelgiant į Fondo finansinę padėtį, kai dėl Seimo ar Vyriausybės priimtų teisės aktų padidėja Fondo išlaidos arba sumažėja jo pajamos, o įmokų tarifai atskiroms socialinio draudimo rūšims nekeičiami arba keičiami nepakankamai. Sprendimą dėl šių papildomų asignavimų priima Seimas, tvirtindamas Fondo biudžetą atitinkamiems biudžetiniams metams.
+4. Asignavimai iš valstybės biudžeto Fondo biudžetui skiriami atsižvelgiant į Fondo finansinę padėtį, kai dėl Seimo ar Vyriausybės priimtų teisės aktų padidėja Fondo išlaidos arba sumažėja jo pajamos, o įmokų tarifai atskiroms socialinio draudimo rūšims nekeičiami arba keičiami nepakankamai. Sprendimą dėl šių papildomų asignavimų priima Seimas, tvirtindamas Lietuvos Respublikos valstybės biudžeto ir savivaldybių biudžetų atitinkamų metų finansinių rodiklių patvirtinimo įstatymą ir Fondo biudžetą atitinkamiems biudžetiniams metams.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
 
 Straipsnio pakeitimai:
 [Nr. XI-2275](../../pakeitimai/2012/XI-2275.md), 2012-10-16, Žin., 2012, Nr. 127-6384 (2012-11-03)
@@ -158,19 +165,22 @@ Straipsnio pakeitimai:
 
 5 straipsnis. Fondo biudžeto išlaidos
 
-1. Fondo biudžeto išlaidų pagrindą sudaro Fondo išlaidos atskiroms socialinio draudimo rūšims, tai yra:
+1. Fondo biudžeto išlaidų pagrindą sudaro Fondo išlaidos atskirų rūšių socialiniam draudimui, tai yra:
 
-1) pensijų socialiniam draudimui – Fondo išlaidos valstybinėms socialinio draudimo pensijoms ir kompensacijoms už ypatingas darbo sąlygas, numatytoms Valstybinių socialinio draudimo pensijų įstatyme, išankstinėms valstybinėms socialinio draudimo senatvės pensijoms, numatytoms Valstybinių socialinio draudimo senatvės pensijų išankstinio mokėjimo įstatyme, taip pat šių išmokų gavėjus laidojusiems asmenims nurodytų įstatymų nustatyta tvarka išmokėtos sumos;
+1) pensijų socialiniam draudimui – Fondo išlaidos valstybinėms socialinio draudimo pensijoms ir kompensacijoms už ypatingas darbo sąlygas, numatytoms Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatyme, išankstinėms valstybinėms socialinio draudimo senatvės pensijoms, numatytoms Lietuvos Respublikos valstybinių socialinio draudimo senatvės pensijų išankstinio mokėjimo įstatyme, taip pat šių išmokų gavėjus laidojusiems asmenims šioje dalyje nurodytų įstatymų nustatyta tvarka išmokėtos sumos;
 
-2) lėšos, pervedamos į pensijų fondus, – pensijų kaupimo bendrovėms pervedamos pensijų socialinio draudimo įmokų dalies, numatytos Pensijų sistemos reformos įstatyme, sumos;
+2) lėšos, pervedamos į pensijų fondus, – pensijų kaupimo bendrovėms pervedamos pensijų socialinio draudimo įmokų dalies, numatytos Lietuvos Respublikos pensijų sistemos reformos įstatyme, sumos;
 
-3) ligos ir motinystės socialiniam draudimui – Fondo biudžeto išlaidos socialinio draudimo pašalpoms, numatytoms Ligos ir motinystės socialinio draudimo įstatyme, ir savanoriškojo socialinio draudimo ligos ir motinystės pašalpoms;
+3) ligos socialiniam draudimui – Fondo biudžeto išlaidos socialinio draudimo išmokoms, numatytoms Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme, ir savanoriškojo socialinio draudimo ligos išmokoms;
 
-4) nedarbo socialiniam draudimui – Fondo biudžeto išlaidos nedarbo socialinio draudimo išmokoms ir (arba) Užimtumo rėmimo įstatymo nustatytoms aktyvios darbo rinkos politikos priemonėms įgyvendinti;
+4) motinystės socialiniam draudimui – Fondo biudžeto išlaidos socialinio draudimo išmokoms, numatytoms Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme, ir savanoriškojo socialinio draudimo motinystės išmokoms;
 
-5) nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui (toliau – nelaimingų atsitikimų darbe socialinis draudimas) – Fondo biudžeto išlaidos visų rūšių socialinio draudimo išmokoms, numatytoms Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme. Šioms Fondo biudžeto išlaidoms taip pat priskiriamos lėšos nelaimingų atsitikimų darbe ir profesinių ligų prevencijai;
+5) nedarbo socialiniam draudimui – Fondo biudžeto išlaidos nedarbo socialinio draudimo išmokoms ir dalinio darbo išmokoms, numatytoms Lietuvos Respublikos nedarbo socialinio draudimo įstatyme, bei Lietuvos Respublikos užimtumo įstatymo nustatytoms aktyvios darbo rinkos politikos priemonėms įgyvendinti;
 
-6) (neteko galios 2013-01-01).
+6) nelaimingų atsitikimų darbe ir profesinių ligų socialiniam draudimui (toliau – nelaimingų atsitikimų darbe socialinis draudimas) – Fondo biudžeto išlaidos visų rūšių socialinio draudimo išmokoms, numatytoms Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme.
+
+Straipsnio dalies pakeitimai:
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
 
 2. Kitas Fondo išlaidas sudaro:
 
@@ -179,6 +189,10 @@ Straipsnio pakeitimai:
 2) Fondo veiklos sąnaudos – Fondo administravimo įstaigų valstybės tarnautojų ir darbuotojų darbo užmokesčio ir už juos mokamų įmokų sumos, prekių ir paslaugų įsigijimo, ilgalaikio materialiojo turto ir nematerialiojo turto nusidėvėjimo (amortizacijos) sąnaudos, ilgalaikio turto likutinės vertės dalis, viršijanti pajamas, gautinas pardavus šį turtą, ekspertinių paslaugų išlaidos, kitos Fondo sąnaudos (palūkanos, delspinigiai, nuostolis dėl į Fondo apskaitą įtraukto turto vertės sumažėjimo ir kt.), patiriamos administruojant visų rūšių socialinį draudimą, socialinio draudimo išmokas, mokamas pagal tarptautines sutartis ar Europos Sąjungos reglamentus dėl socialinės apsaugos, Fondo valdybos administruojamus registrus, pensijų socialinio draudimo įmokų dalies pervedimą pensijų kaupimo bendrovėms, išmokų, finansuojamų iš Lietuvos Respublikos valstybės biudžeto ar kitų šaltinių, apskaičiavimą ir mokėjimą.
 
 3. Fondo išlaidos išmokoms, kurioms taikomos tarptautinės sutartys ar Europos Sąjungos reglamentai dėl socialinės apsaugos, priskiriamos Fondo išlaidoms atskiroms socialinio draudimo rūšims pagal šių išmokų pobūdį.
+
+4. Fondo administravimo įstaigų veiklos sąnaudoms gali būti skiriama iki 3 procentų Fondo biudžeto išlaidų.
+Papildyta straipsnio dalimi:
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
 
 Straipsnio pakeitimas:
 [Nr. XI-308](../../pakeitimai/2009/XI-308.md), 2009-06-18, Žin., 2009, Nr. 77-3172 (2009-06-30)
@@ -197,7 +211,9 @@ Fondo biudžeto išlaidos kitiems biudžetiniams metams planuojamos:
 
 4) Fondo veiklos sąnaudos – atsižvelgiant į Fondo administravimo įstaigų valstybės tarnautojų ir darbuotojų darbo užmokesčio kitimo prognozes, numatomus pokyčius Fondo administravimo įstaigų sistemoje ir veiklos sąnaudų kitimo per paskutinius dvejus metus tendencijas;
 
-5) Fondo veiklos sąnaudos, skirtos išmokų, finansuojamų iš valstybės biudžeto, skyrimo, mokėjimo ir pristatymo sąnaudoms atlyginti, planuojamos atsižvelgiant į numatomą išmokų sumą ir procentinę dalį, skiriamą šioms išmokoms administruoti. Fondo veiklos sąnaudos, skirtos įmokų surinkimo ir pervedimo į fondus sąnaudoms atlyginti, planuojamos atsižvelgiant į numatomą įmokų sumą ir procentinę dalį, skiriamą šioms išmokoms administruoti.
+5) Fondo veiklos sąnaudos, skirtos išmokų, finansuojamų iš valstybės biudžeto, skyrimo, mokėjimo ir pristatymo sąnaudoms atlyginti, planuojamos atsižvelgiant į numatomą išmokų sumą ir procentinę dalį, skiriamą šioms išmokoms administruoti. Fondo veiklos sąnaudos, skirtos įmokų pervedimo ar įmokų surinkimo ir pervedimo į fondus sąnaudoms atlyginti, planuojamos atsižvelgiant į numatomą įmokų sumą ir procentinę dalį, skiriamą šioms išmokoms administruoti.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
 
 Straipsnio pakeitimai:
 [Nr. XI-2275](../../pakeitimai/2012/XI-2275.md), 2012-10-16, Žin., 2012, Nr. 127-6384 (2012-11-03)
@@ -275,58 +291,28 @@ Pakeistas straipsnio pavadinimas:
 
 2) Fondo biudžeto atitinkamų biudžetinių metų piniginės įplaukos ir išlaidos bei kasos apyvartos lėšos;
 
-3) įmokų tarifai (draudėjų bendrasis pensijų, ligos ir motinystės, nedarbo įmokų tarifas ir jo dydžiai atskiroms socialinio draudimo rūšims; šalies bendrasis nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifas, nelaimingų atsitikimų darbe įmokos tarifų grupės ir šių grupių tarifai; apdraustųjų bendrasis įmokų tarifas ir jo dydžiai atskiroms socialinio draudimo rūšims);
+3) įmokų tarifai (draudėjų bendrasis pensijų, ligos, motinystės ir nedarbo įmokų tarifas ir jo dydžiai atskiroms socialinio draudimo rūšims; šalies bendrasis nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifas, nelaimingų atsitikimų darbe įmokos tarifų grupių skaičius ir šių grupių tarifai; apdraustųjų bendrasis įmokų tarifas);
 
-4) įmokų valstybinės socialinio draudimo pensijos pagrindinei ir papildomai dalims gauti tarifai;
+4) nedarbo socialinio draudimo lėšų Lietuvos Respublikos užimtumo rėmimo įstatymo (įsigaliojus Lietuvos Respublikos užimtumo įstatymui – Lietuvos Respublikos užimtumo įstatymo) nustatytoms aktyvios darbo rinkos politikos priemonėms įgyvendinti dydis;
 
-5) nedarbo socialinio draudimo lėšų Užimtumo rėmimo įstatymo nustatytoms užimtumo rėmimo priemonėms įgyvendinti, darbo rinkos paslaugoms teikti ir užimtumo rėmimo politiką įgyvendinančioms įstaigoms išlaikyti dydis;
+5) apdraustųjų, dalyvaujančių pensijų kaupime, pensijų socialinio draudimo įmokų dalies, pervedamos pensijų kaupimo bendrovėms, tarifas;
 
-6) įmokų savanoriškojo pensijų socialinio draudimo pagrindinei ir papildomai pensijos dalims gauti tarifai;
+6) pensijų socialinio draudimo įmokų tarifo dalis, skirta valstybinės socialinio draudimo senatvės pensijos papildomai daliai gauti;
 
-7) apdraustųjų, dalyvaujančių pensijų kaupime, pensijų socialinio draudimo įmokų dalies, pervedamos pensijų kaupimo bendrovėms, tarifas;
+7) valstybės biudžeto asignavimų, skirtų pagrindinei (bendrajai) pensijos daliai finansuoti, dydis;
 
-8) pensijų socialinio draudimo įmokų tarifo dalis, skirta valstybinės socialinio draudimo senatvės pensijos papildomai daliai;
+8) asignavimų iš valstybės biudžeto ir (ar) kitų valstybės piniginių išteklių dydis;
 
-9) asignavimų iš valstybės biudžeto ir (ar) kitų valstybės piniginių išteklių dydis;
+9) dydis, skirtas Fondo veiklos sąnaudų kompensacijai už išmokų, finansuojamų iš valstybės biudžeto, skyrimą, mokėjimą ir pristatymą apskaičiuoti, išreikštas kaip procentinė dalis nuo šioms išmokoms skirtos valstybės biudžeto lėšų sumos;
 
-10) dydis, skirtas Fondo veiklos sąnaudų kompensacijai už išmokų, finansuojamų iš valstybės biudžeto, skyrimą, mokėjimą ir pristatymą apskaičiuoti, išreikštas kaip procentinė dalis nuo šioms išmokoms skirtos valstybės biudžeto lėšų sumos;
+10) dydis, skirtas Fondo veiklos sąnaudų kompensacijai už įmokų pervedimą ar įmokų surinkimą ir pervedimą į fondus apskaičiuoti, išreikštas kaip procentinė dalis nuo planuojamos šių įmokų surinkimo sumos;
 
-11) dydis, skirtas Fondo veiklos sąnaudų kompensacijai už įmokų surinkimą ir pervedimą į fondus apskaičiuoti, išreikštas kaip procentinė dalis nuo planuojamos surinkti šių įmokų sumos;
-
-12) kiti rodikliai, būtini Fondo biudžetui vykdyti.
+11) kiti rodikliai, būtini Fondo biudžetui vykdyti.
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-667](../../pakeitimai/2013/XII-667.md), 2013-12-12, Žin., 2013, Nr. 140-7049 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00384
-
-1. (Dalies redakcija nuo 2015-01-01)
-Fondo biudžeto rodiklių patvirtinimo įstatymu atitinkamiems biudžetiniams metams tvirtinami:
-
-1) Fondo biudžetas (pajamos, išlaidos, planuojamas metų rezultatas);
-
-2) Fondo biudžeto atitinkamų biudžetinių metų piniginės įplaukos ir išlaidos bei kasos apyvartos lėšos;
-
-3) įmokų tarifai (draudėjų bendrasis pensijų, ligos ir motinystės, nedarbo įmokų tarifas ir jo dydžiai atskiroms socialinio draudimo rūšims; šalies bendrasis nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifas, nelaimingų atsitikimų darbe įmokos tarifų grupės ir šių grupių tarifai; apdraustųjų bendrasis įmokų tarifas ir jo dydžiai atskiroms socialinio draudimo rūšims);
-
-4) įmokų valstybinės socialinio draudimo pensijos pagrindinei ir papildomai dalims gauti tarifai;
-
-5) nedarbo socialinio draudimo lėšų Užimtumo rėmimo įstatymo nustatytoms aktyvios darbo rinkos politikos priemonėms įgyvendinti dydis;
-
-6) įmokų savanoriškojo pensijų socialinio draudimo pagrindinei ir papildomai pensijos dalims gauti tarifai;
-
-7) apdraustųjų, dalyvaujančių pensijų kaupime, pensijų socialinio draudimo įmokų dalies, pervedamos pensijų kaupimo bendrovėms, tarifas;
-
-8) pensijų socialinio draudimo įmokų tarifo dalis, skirta valstybinės socialinio draudimo senatvės pensijos papildomai daliai;
-
-9) asignavimų iš valstybės biudžeto ir (ar) kitų valstybės piniginių išteklių dydis;
-
-10) dydis, skirtas Fondo veiklos sąnaudų kompensacijai už išmokų, finansuojamų iš valstybės biudžeto, skyrimą, mokėjimą ir pristatymą apskaičiuoti, išreikštas kaip procentinė dalis nuo šioms išmokoms skirtos valstybės biudžeto lėšų sumos;
-
-11) dydis, skirtas Fondo veiklos sąnaudų kompensacijai už įmokų surinkimą ir pervedimą į fondus apskaičiuoti, išreikštas kaip procentinė dalis nuo planuojamos šių įmokų surinkimo sumos;
-
-12) kiti rodikliai, būtini Fondo biudžetui vykdyti.
-
-Straipsnio dalies pakeitimai:
-[Nr. XII-667](../../pakeitimai/2013/XII-667.md), 2013-12-12, Žin., 2013, Nr. 140-7049 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00384
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
+[Nr. XIII-131](../../pakeitimai/2016/XII-2511.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29835
 
 2. Fondo biudžeto rodiklių patvirtinimo įstatymu taip pat numatomi šaltiniai, iš kurių, esant laikinam lėšų trūkumui, šis trūkumas bus dengiamas.
 
@@ -367,7 +353,9 @@ FONDO BIUDŽETO VYKDYMAS
 
 2. Jeigu, vykdant einamųjų biudžetinių metų Fondo biudžetą, Fondo administravimo įstaigų sąskaitose esamų lėšų dalis, netrikdant Fondo įsipareigojimų apdraustiesiems vykdymo, gali būti panaudota papildomoms Fondo pajamoms tais metais gauti, tai šios lėšos Fondo valdybos nustatyta ir su Fondo taryba suderinta tvarka investuojamos. Papildomai dėl investavimo gautos pajamos įtraukiamos į apskaitą kaip biudžetinių metų Fondo veiklos ir iš į Fondo apskaitą įtraukto turto gaunamos pajamos.
 
-3. Pasibaigus biudžetiniams metams, Fondo administravimo įstaigų, pavaldžių Fondo valdybai, veiklos finansavimo sąskaitose esamų lėšų likučiai kasmet Fondo valdybos nustatyta tvarka pervedami į šios valdybos veiklos finansavimo sąskaitą. Šiems likučiams, įvertinus nebaigtus atsiskaitymus ir per praėjusius metus neatliktus socialinio draudimo sistemos palaikymo ir plėtojimo darbus, sudaroma nepanaudotų lėšų likučių sumai lygi išlaidų sąmata. Šią sąmatą kasmet sudaro ir tvirtina Fondo valdyba, suderinusi ją su Socialinės apsaugos ir darbo ministerija bei Fondo taryba.
+3. Pasibaigus biudžetiniams metams, Fondo administravimo įstaigų, pavaldžių Fondo valdybai, veiklos finansavimo sąskaitose esamų lėšų likučiai, įvertinus pinigų principu atitinkamų metų pabaigoje susidariusius nebaigtus vykdyti įsipareigojimus, kiekvienais metais iki vasario 1 dienos pervedami į Fondo lėšų sąskaitą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
 
 4. Pasibaigus biudžetiniams metams, nepanaudoti valstybės biudžeto asignavimai, skirti Fondui įmokoms už valstybės lėšomis draudžiamus asmenis ir išmokoms iš valstybės biudžeto išmokėti ir joms administruoti, Biudžeto sandaros įstatymo nustatyta tvarka grąžinami į valstybės biudžetą.
 
@@ -543,3 +531,13 @@ Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto sandaros į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1345](../../pakeitimai/2014/XII-1345.md), 2014-11-20, paskelbta TAR 2014-11-26, i. k. 2014-17994
 Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto sandaros įstatymo Nr. IX-547 1, 2, 9, 11, 15 straipsnių pakeitimo ir Įstatymo papildymo 16 straipsniu ir priedu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2511](../../pakeitimai/2016/XII-2511.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20648
+Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto sandaros įstatymo Nr. IX-547 2, 4, 5, 6, 11 ir 14 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-131](../../pakeitimai/2016/XII-2511.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29835
+Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto sandaros įstatymo Nr. IX-547 2, 4, 5, 6, 11 ir 14 straipsnių pakeitimo įstatymo Nr. XII-2511 5 straipsnio pakeitimo įstatymas
