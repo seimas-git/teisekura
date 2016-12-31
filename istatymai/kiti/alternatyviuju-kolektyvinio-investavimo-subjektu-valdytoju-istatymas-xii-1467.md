@@ -1371,7 +1371,9 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 7) panaikinti valdymo įmonei išduotos licencijos galiojimą.
 
-2. Priežiūros institucija turi teisę skirti Lietuvos Respublikos administracinių teisės pažeidimų kodekse nustatytas nuobaudas valdymo įmonės vadovams ir kitiems tiesiogiai už teisės aktuose nustatytų reikalavimų vykdymą atsakingiems asmenims.
+2. Neteko galios nuo 2017-01-01
+Straipsnio dalies naikinimas:
+[Nr. XII-2452](../../pakeitimai/2016/XII-2452.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17720
 
 3. Priežiūros institucija valdymo įmonėms, pažeidusioms Reglamento (ES) Nr. 345/2013 ar Reglamento (ES) Nr. 346/2013 nuostatas, turi teisę:
 
@@ -1379,7 +1381,9 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 2) taikyti atitinkamai Reglamento (ES) Nr. 345/2013 21 straipsnio 2 dalies b punkte ir Reglamento (ES) Nr. 346/2013 22 straipsnio 2 dalies b punkte nurodytas poveikio priemones;
 
-3) skirti Lietuvos Respublikos administracinių teisės pažeidimų kodekse nustatytas nuobaudas valdymo įmonės vadovams ir kitiems tiesiogiai už teisės aktuose nustatytų reikalavimų vykdymą atsakingiems asmenims.
+3) Neteko galios nuo 2017-01-01
+Straipsnio punkto naikinimas:
+[Nr. XII-2452](../../pakeitimai/2016/XII-2452.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17720
 
 4. Priežiūros institucija turi teisę kolektyvinio investavimo subjekto depozitoriumui taikyti šio straipsnio 1 dalies 1 ir 2 punktuose nurodytas poveikio priemones.
 
