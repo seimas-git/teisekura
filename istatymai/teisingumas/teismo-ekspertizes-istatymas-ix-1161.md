@@ -313,12 +313,13 @@ Straipsnio punkto pakeitimai:
 
 2. Už pareigų nevykdymą, melagingos išvados ir paaiškinimų pateikimą ar kitokį priesaikos sulaužymą teismo ekspertas, kuriam skiriama atlikti teismo ekspertizę, atsako pagal įstatymus.
 
-15 straipsnis. Teismo ekspertizių apmokėjimas baudžiamosiose, civilinėse ir administracinėse bylose
+15 straipsnis. Teismo ekspertizių apmokėjimas baudžiamosiose, civilinėse, administracinėse ir administracinių nusižengimų bylose
 
-Už paskirtas teismo ekspertizes baudžiamosiose, civilinėse ir administracinėse bylose apmokama įstatymų nustatyta tvarka.
+Už paskirtas teismo ekspertizes baudžiamosiose, civilinėse, administracinėse ir administracinių nusižengimų bylose apmokama įstatymų nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XI-2068](../../pakeitimai/2012/XI-2068.md), 2012-06-14, Žin., 2012, Nr. 76-3922 (2012-06-30), i. k. 1121010ISTA0XI-2068
+[Nr. XII-2721](../../pakeitimai/2016/XII-2721.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26507
 
 16 straipsnis. Teismo ekspertų veiklos koordinavimo taryba
 
@@ -376,9 +377,10 @@ TEISMO EKSPERTIZĖS ĮSTAIGOS
 
 1. Teismo ekspertizės įstaigos:
 
-1) atlieka teismo ekspertizes pagal teismo ar teisėjo nutartis, kitus ekspertinius tyrimus – pagal prokurorų ar ikiteisminio tyrimo įstaigų pareigūnų užduotis;
+1) atlieka teismo ekspertizes pagal teismo ar teisėjo nutartis, kitus ekspertinius tyrimus – pagal prokurorų, ikiteisminio tyrimo įstaigų pareigūnų ar pagal kitus įstatymus įgaliotų pareigūnų užduotis;
 Straipsnio punkto pakeitimai:
 [Nr. XII-698](../../pakeitimai/2013/XI-2347.md), 2013-12-19, Žin., 2013, Nr. 140-7071 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00379
+[Nr. XII-2721](../../pakeitimai/2016/XII-2721.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26507
 
 2) atlieka savo srities mokslinius tyrimus, rengia ir aprobuoja ekspertinio tyrimo metodikas;
 
@@ -496,3 +498,8 @@ Lietuvos Respublikos teismo ekspertizės įstatymo 8 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-698](../../pakeitimai/2013/XI-2347.md), 2013-12-19, Žin., 2013, Nr. 140-7071 (2013-12-30); paskelbta TAR 2013-12-31, i. k. 2013-00379
 Lietuvos Respublikos teismo ekspertizės įstatymo 1, 2, 3, 5, 6, 7, 9, 11, 12, 16, 20, 23 straipsnių pakeitimo ir Įstatymo papildymo 4(1), 24(1) straipsniais ir priedu ĮSTATYMAS
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2721](../../pakeitimai/2016/XII-2721.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26507
+Lietuvos Respublikos teismo ekspertizės įstatymo Nr. IX-1161 15 ir 20 straipsnių pakeitimo įstatymas
