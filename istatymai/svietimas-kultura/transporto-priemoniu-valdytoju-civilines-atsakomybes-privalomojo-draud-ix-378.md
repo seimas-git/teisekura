@@ -939,9 +939,10 @@ Biuras, palyginęs duomenis apie transporto priemones, gautus iš institucijų, 
 
 43 straipsnis. Atsakomybė už draudimo sutarties, atitinkančios šio įstatymo reikalavimus, nesudarymą
 
-1. Atsakingi už draudimo sutarties sudarymą fiziniai ir juridiniai asmenys, nesudarę šio įstatymo reikalavimus atitinkančios draudimo sutarties, taip pat transporto priemonių valdytojai, neturintys galiojančio draudimo liudijimo ar kito dokumento, kitos valstybės teisės aktų nustatyta tvarka patvirtinančio draudimo sutarties sudarymą, atsako pagal Administracinių teisės pažeidimų kodeksą.
+Atsakingi už draudimo sutarties sudarymą asmenys, nesudarę šio įstatymo reikalavimus atitinkančios draudimo sutarties, taip pat transporto priemonių valdytojai, neturintys galiojančio draudimo liudijimo ar kito dokumento, kitos valstybės teisės aktų nustatyta tvarka patvirtinančio draudimo sutarties sudarymą, atsako pagal Lietuvos Respublikos administracinių nusižengimų kodeksą.
 
-2. Nuobaudų taikymas neatleidžia nuo pareigos sudaryti draudimo sutartį.
+Straipsnio pakeitimai:
+[Nr. XII-2745](../../pakeitimai/2016/XII-2745.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26865
 
 ŠEŠTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -1038,3 +1039,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1116](../../pakeitimai/2014/XII-1116.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13413
 Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo Nr. IX-378 44 straipsnio pripažinimo netekusiu galios įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2745](../../pakeitimai/2016/XII-2745.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26865
+Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo Nr. IX-378 43 straipsnio pakeitimo įstatymas
