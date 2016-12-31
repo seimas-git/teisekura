@@ -2059,7 +2059,10 @@ Straipsnio pakeitimai:
 
 87 straipsnis. Administracinė ir baudžiamoji atsakomybė
 
-Administracinę ir baudžiamąją atsakomybę už autorių teisių, gretutinių teisių ir sui generis teisių pažeidimus nustato atitinkamai Administracinių teisės pažeidimų kodeksas ir Baudžiamasis kodeksas.
+Administracinę ir baudžiamąją atsakomybę už autorių teisių, gretutinių teisių ir sui generis teisių pažeidimus nustato atitinkamai Administracinių nusižengimų kodeksas ir Baudžiamasis kodeksas.
+
+Straipsnio pakeitimai:
+[Nr. XII-2617](../../pakeitimai/2016/XII-2617.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24191
 
 88 straipsnis. Muitinės priežiūros priemonių taikymas
 
