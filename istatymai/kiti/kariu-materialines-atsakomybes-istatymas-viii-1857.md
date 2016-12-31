@@ -239,9 +239,10 @@ Straipsnio dalies naikinimas:
 
 2) tikrinamos žalos padarymo dalyviams išaiškinti jų teises ir pareigas;
 
-3) nedelsdamas informuoti vadą (viršininką), paskyrusį tarnybinį patikrinimą, apie patikrinimo metu nustatytą veiką, turinčią nusikalstamos veikos, administracinės teisės pažeidimo ar drausmės pažeidimo požymių;
+3) nedelsdamas informuoti vadą (viršininką), paskyrusį tarnybinį patikrinimą, apie patikrinimo metu nustatytą veiką, turinčią nusikalstamos veikos, administracinio nusižengimo ar drausmės pažeidimo požymių;
 Straipsnio punkto pakeitimai:
 [Nr. IX-1421](../../pakeitimai/2003/IX-1421.md), 2003-04-03, Žin., 2003, Nr. 38-1666 (2003-04-24), i. k. 1031010ISTA0IX-1421
+[Nr. XII-2521](../../pakeitimai/2016/XII-2521.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20279
 
 4) saugoti valstybės ir tarnybos paslaptis, taip pat konfidencialią informaciją apie asmenis, kurias sužinojo patikrinimo metu.
 
@@ -533,3 +534,8 @@ Lietuvos Respublikos karių materialinės atsakomybės įstatymo 1, 2, 4, 5, 7, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-250](../../pakeitimai/2013/XII-250.md), 2013-04-23, Žin., 2013, Nr. 46-2250 (2013-05-07), i. k. 1131010ISTA0XII-250
 Lietuvos Respublikos karių materialinės atsakomybės įstatymo 4, 5, 7, 8, 9, 11, 20, 21, 25 straipsnių pakeitimo ir papildymo bei 27 straipsnio pripažinimo netekusiu galios įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2521](../../pakeitimai/2016/XII-2521.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20279
+Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 12 straipsnio pakeitimo įstatymas
