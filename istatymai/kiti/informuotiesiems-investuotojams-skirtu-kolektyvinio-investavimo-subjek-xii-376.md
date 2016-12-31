@@ -1058,7 +1058,9 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 7) panaikinti valdymo įmonės ar investicinės bendrovės veiklos leidimo galiojimą.
 
-2. Priežiūros institucija turi teisę skirti Lietuvos Respublikos administracinių teisės pažeidimų kodekse nustatytas nuobaudas valdymo įmonės ar investicinės bendrovės vadovams ar darbuotojams.
+2. Neteko galios nuo 2017-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2451](../../pakeitimai/2016/XII-2451.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17719
 
 3. Priežiūros institucija turi teisę kolektyvinio investavimo subjekto turto saugotojui taikyti šio straipsnio 1 dalies 1 ir 2 punktuose nurodytas poveikio priemones.
 
@@ -1151,3 +1153,8 @@ Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio invest
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2216](../../pakeitimai/2015/XII-2216.md), 2015-12-22, paskelbta TAR 2015-12-30, i. k. 2015-21011
 Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 39 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2451](../../pakeitimai/2016/XII-2451.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17719
+Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 53 straipsnio pakeitimo įstatymas
