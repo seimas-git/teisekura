@@ -237,6 +237,10 @@ Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
 Straipsnio dalies pakeitimai:
 [Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
 
+5. Specialieji geležinkelių paslaugų įrenginių valdymo apskaitos reikalavimai nustatyti šio Kodekso 302 straipsnio 5 dalyje.
+Papildyta straipsnio dalimi:
+[Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
+
 Kodeksas papildytas straipsniu:
 [Nr. XI-1595](../pakeitimai/2011/XI-1595.md), 2011-09-22, Žin., 2011, Nr. 121-5703 (2011-10-08)
 
