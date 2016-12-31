@@ -40,7 +40,9 @@ Straipsnio punkto pakeitimai:
 
 7) dokumentų legalizavimą ir tvirtinimą pažyma (Apostille);
 
-8) civilinės būklės aktų įregistravimą ir dokumentų išdavimą;
+8) civilinės būklės aktų įregistravimą ir civilinės būklės aktų įrašus liudijančių išrašų išdavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2118](../../pakeitimai/2015/XII-2118.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19707
 
 9) atliekamus notarinius veiksmus;
 
@@ -131,7 +133,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1522](../../pakeitimai/2014/XII-1522.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21284
 
-18) mirties įregistravimą ir mirties liudijimo išdavimą;
+18) gimimo ir mirties įregistravimą;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2118](../../pakeitimai/2015/XII-2118.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19707
 
 19) dokumentų, susijusių su alimentų išieškojimu, pareikalavimą ir legalizavimą;
 
@@ -275,3 +279,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1522](../../pakeitimai/2014/XII-1522.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21284
 Lietuvos Respublikos konsulinio mokesčio įstatymo Nr. I-509 3, 6 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2118](../../pakeitimai/2015/XII-2118.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19707
+Lietuvos Respublikos konsulinio mokesčio įstatymo Nr. I-509 3 ir 6 straipsnių pakeitimo įstatymas
