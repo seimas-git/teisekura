@@ -1995,7 +1995,9 @@ Papildyta straipsnio punktu:
 
 2. Priežiūros institucija turi teisę licencijuotoms kredito įstaigoms, reguliuojamos rinkos operatoriams ir Centriniam depozitoriumui taikyti šio straipsnio 1 dalies 1 ir 2 punktuose, o finansų patarėjo įmonėms – šio straipsnio 1 dalies 1, 2, 4, 5 ir 6 punktuose nustatytas poveikio priemones.
 
-3. Priežiūros institucija turi teisę skirti Lietuvos Respublikos administracinių teisės pažeidimų kodekse nustatytas nuobaudas fiziniams asmenims.
+3. Neteko galios nuo 2017-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2454](../../pakeitimai/2016/XII-2454.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17721
 
 4. Priežiūros institucijos pritaikytos poveikio priemonės ar sankcijos skelbiamos viešai ne vėliau kaip per 3 darbo dienas, išskyrus atvejus, kai toks paskelbimas padarytų žalos rinkai ar padarytų neproporcingos žalos dalyvaujančioms šalims. Jeigu priežiūros institucija viešai paskelbia apie pritaikytą poveikio priemonę ar sankciją, ji tuo pačiu metu apie tai praneša Europos vertybinių popierių ir rinkų institucijai.
 
@@ -2370,3 +2372,8 @@ Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 71
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2076](../../pakeitimai/2015/XII-2076.md), 2015-11-26, paskelbta TAR 2015-12-03, i. k. 2015-19284
 Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 3 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2454](../../pakeitimai/2016/XII-2454.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17721
+Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 83 straipsnio pakeitimo įstatymas
