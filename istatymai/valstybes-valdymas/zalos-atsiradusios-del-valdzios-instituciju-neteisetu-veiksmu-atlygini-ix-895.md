@@ -154,9 +154,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. X-370](../../pakeitimai/2005/X-370.md), 2005-10-18, Žin., 2005, Nr. 127-4532 (2005-10-27), i. k. 1051010ISTA000X-370
 
-2. Valstybė, atlyginusi žalą, įgyja regreso (atgręžtinio reikalavimo) teisę į asmenį, melagingai pranešusį apie nusikalstamą veiką, melagingai asmenį įskundusį, kad šis padarė nusikalstamą veiką ar administracinį teisės pažeidimą, arba asmenį, davusį melagingus parodymus, melagingą eksperto ar revizoriaus išvadą, melagingą specialisto paaiškinimą ar išvadą arba pateikusio žinomai neteisingą vertimą, jeigu šiais veiksmais toks asmuo padarė nusikalstamą veiką, kuri nustatyta įsiteisėjusiu teismo nuosprendžiu.
+2. Valstybė, atlyginusi žalą, įgyja regreso (atgręžtinio reikalavimo) teisę į asmenį, melagingai pranešusį apie nusikalstamą veiką, melagingai asmenį įskundusį, kad šis padarė nusikalstamą veiką ar administracinį nusižengimą, arba asmenį, davusį melagingus parodymus, melagingą eksperto ar revizoriaus išvadą, melagingą specialisto paaiškinimą ar išvadą arba pateikusio žinomai neteisingą vertimą, jeigu šiais veiksmais toks asmuo padarė nusikalstamą veiką, kuri nustatyta įsiteisėjusiu teismo nuosprendžiu.
 Straipsnio dalies pakeitimai:
 [Nr. IX-1437](../../pakeitimai/2003/IX-1437.md), 2003-04-03, Žin., 2003, Nr. 38-1682 (2003-04-24), i. k. 1031010ISTA0IX-1437
+[Nr. XII-2716](../../pakeitimai/2016/XII-2716.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26501
 
 3. Lėšos, kurias valstybė išieškojo regreso (atgręžtinio reikalavimo) tvarka, sumokamos į valstybės biudžetą.
 
@@ -261,3 +262,8 @@ Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėt�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1762](../../pakeitimai/2015/IX-2092--2015-07-01.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09298
 Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei įstatymo Nr. IX-895 pavadinimo, 1, 2, 5-1 straipsnių ir priedo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2716](../../pakeitimai/2016/XII-2716.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26501
+Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo Nr. IX-895 5 straipsnio pakeitimo įstatymas
