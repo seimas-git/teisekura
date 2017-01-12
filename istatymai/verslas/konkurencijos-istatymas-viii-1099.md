@@ -1,21 +1,26 @@
 Įstatymas paskelbtas: Žin. 1999, Nr. 30-856, i. k. 0991010ISTAIII-1099
 
-Nauja redakcija nuo 2012-05-01:
-[Nr. XI-1937](../../pakeitimai/2012/XI-1937.md), 2012-03-22, Žin. 2012, Nr. 42-2041 (2012-04-07), i. k. 1121010ISTA0XI-1937
+TAR pastaba. Šis įstatymas taikomas tik žalos, atsiradusios dėl šiam įstatymui įsigaliojus padarytų ar besitęsiančių (trunkančių) šio įstatymo  5 ar 7 straipsnio arba Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimų, atlyginimo atvejais, išskyrus numatytą atvejį:  49 straipsnio 2 dalyje nustatytas ieškinio senaties terminas taikomas, jeigu ieškinio senaties terminas prasidėjo įsigaliojus šiam įstatymui, taip pat jeigu reikalavimams pareikšti ieškinio senaties terminas, numatytas Lietuvos Respublikos civilinio kodekso 1.125 straipsnio 8 dalyje, nepasibaigė iki šio įstatymo įsigaliojimo. Iki šio įstatymo įsigaliojimo praėjusi ieškinio senaties termino dalis įskaitoma į šio įstatymo 49 straipsnio 2 dalyje nustatytą ieškinio senaties terminą.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-193](../../pakeitimai/2017/XIII-193.md), 2017-01-12, paskelbta TAR 2017-01-18, i. k. 2017-01075
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 pakeitimo įstatymas
 
-LIETUVOS RESPUBLIKOS  KONKURENCIJOS  ĮSTATYMAS
+Nauja redakcija nuo 2017-02-01:
+[Nr. XIII-193](../../pakeitimai/2017/XIII-193.md), 2017-01-12, paskelbta TAR 2017-01-18, i. k. 2017-01075
+
+LIETUVOS RESPUBLIKOS KONKURENCIJOS ĮSTATYMAS
 
 1999 m. kovo 23 d. Nr. VIII-1099
 Vilnius
 
-I Skyrius
+I SKYRIUS
 BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
 1. Šio įstatymo tikslas – saugoti sąžiningos konkurencijos laisvę Lietuvos Respublikoje.
 
-2. Šis įstatymas reglamentuoja konkurenciją ribojančią ar galinčią riboti viešojo administravimo subjektų bei ūkio subjektų veiklą ir nesąžiningos konkurencijos veiksmus, nustato šių subjektų teises, pareigas ir atsakomybę bei konkurencijos ribojimo ir nesąžiningos konkurencijos priežiūros Lietuvos Respublikoje teisinius pagrindus.
+2. Šis įstatymas reglamentuoja konkurenciją ribojančią ar galinčią riboti viešojo administravimo subjektų bei ūkio subjektų veiklą ir nesąžiningos konkurencijos veiksmus, nustato šių subjektų teises, pareigas ir atsakomybę, konkurencijos ribojimo ir nesąžiningos konkurencijos priežiūros Lietuvos Respublikoje teisinius pagrindus bei padarytos žalos, atsiradusios dėl konkurencijos teisės pažeidimų, atlyginimo ypatumus.
 
 3. Šiuo įstatymu siekiama Lietuvos Respublikos ir Europos Sąjungos konkurencijos santykius reglamentuojančios teisės suderinimo.
 
@@ -23,51 +28,59 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Įstatymo taikymas
 
-1. Šiuo įstatymu draudžiama ūkio subjektams atlikti veiksmus, kurie riboja ar gali riboti konkurenciją, nesvarbu, kokio pobūdžio jų ūkinė veikla, išskyrus atvejus, kai šiame įstatyme ar įstatymuose, skirtuose atskiroms ūkinės veiklos sritims, numatomos išimtys.
+1. Šiuo įstatymu draudžiama ūkio subjektams atlikti veiksmus, kurie riboja ar gali riboti konkurenciją, nesvarbu, kokio pobūdžio jų ūkinė veikla, išskyrus atvejus, kai šiame įstatyme ar kituose įstatymuose, skirtuose atskiroms ūkinės veiklos sritims, numatomos išimtys.
 
 2. Šis įstatymas taikomas ir ne Lietuvos Respublikoje registruotų ūkio subjektų veiklai, jeigu dėl šios veiklos ribojama konkurencija Lietuvos Respublikos vidaus rinkoje.
 
 3. Šis įstatymas netaikomas ūkio subjektų veiklai, dėl kurios ribojama konkurencija užsienio valstybių rinkose, jeigu Lietuvos Respublikos tarptautinėse sutartyse nenustatyta kitaip.
 
-4. Jeigu Lietuvos Respublikos Seimo (toliau – Seimas) ratifikuotose tarptautinėse sutartyse nustatomi kitokie konkurencijos apsaugos reikalavimai, taikomos tų sutarčių nuostatos.
+4. Jeigu Lietuvos Respublikos ratifikuotose tarptautinėse sutartyse nustatomi kitokie konkurencijos apsaugos reikalavimai, taikomos tų sutarčių nuostatos.
 
 3 straipsnis. Pagrindinės šio įstatymo sąvokos
 
 1. Atitinkama rinka – tam tikros prekės rinka tam tikroje geografinėje teritorijoje.
 
-2. Dominuojanti padėtis – vieno ar daugiau ūkio subjektų padėtis atitinkamoje rinkoje, kai tiesiogiai nesusiduriama su konkurencija arba kuri sudaro galimybę daryti vienpusę lemiamą įtaką atitinkamoje rinkoje veiksmingai ribojant konkurenciją. Jeigu neįrodoma priešingai, laikoma, kad ūkio subjektas (išskyrus mažmenine prekyba besiverčiantį ūkio subjektą) užima dominuojančią padėtį atitinkamoje rinkoje, jeigu jo rinkos dalis sudaro ne mažiau kaip 40 procentų. Jeigu neįrodoma priešingai, laikoma, kad kiekvienas iš trijų ar mažesnio skaičiaus ūkio subjektų (išskyrus mažmenine prekyba besiverčiančius ūkio subjektus), kuriems tenka didžiausios atitinkamos rinkos dalys, kartu sudarančios 70 procentų ar didesnę atitinkamos rinkos dalį, užima dominuojančią padėtį. Jeigu neįrodoma priešingai, laikoma, kad mažmenine prekyba besiverčiantis ūkio subjektas užima dominuojančią padėtį atitinkamoje rinkoje, jeigu jo rinkos dalis sudaro ne mažiau kaip 30 procentų. Jeigu neįrodoma priešingai, laikoma, kad kiekvienas iš trijų ar mažesnio skaičiaus mažmenine prekyba besiverčiančių ūkio subjektų, kuriems tenka didžiausios atitinkamos rinkos dalys, kartu sudarančios 55 procentų ar didesnę atitinkamos rinkos dalį, užima dominuojančią padėtį.
+2. Dominuojanti padėtis – vieno ar daugiau ūkio subjektų padėtis atitinkamoje rinkoje, kai tiesiogiai nesusiduriama su konkurencija arba kuri sudaro galimybę daryti vienpusę lemiamą įtaką atitinkamoje rinkoje veiksmingai ribojant konkurenciją. Jeigu neįrodoma priešingai, laikoma, kad ūkio subjektas (išskyrus mažmenine prekyba besiverčiantį ūkio subjektą) užima dominuojančią padėtį atitinkamoje rinkoje, jeigu jo rinkos dalis sudaro ne mažiau kaip 40 procentų. Jeigu neįrodoma priešingai, laikoma, kad kiekvienas iš trijų ar mažesnio skaičiaus ūkio subjektų (išskyrus mažmenine prekyba besiverčiančius ūkio subjektus), kuriems tenka didžiausios atitinkamos rinkos dalys, kartu sudarančios 70 procentų ar didesnę atitinkamos rinkos dalį, užima dominuojančią padėtį. Jeigu neįrodoma priešingai, laikoma, kad mažmenine prekyba besiverčiantis ūkio subjektas užima dominuojančią padėtį atitinkamoje rinkoje, jeigu jo rinkos dalis sudaro ne mažiau kaip 30 procentų. Jeigu neįrodoma priešingai, laikoma, kad kiekvienas iš trijų ar mažesnio skaičiaus mažmenine prekyba besiverčiančių ūkio subjektų, kuriems tenka didžiausios atitinkamos rinkos dalys, kartu sudarančios 55 procentus ar didesnę atitinkamos rinkos dalį, užima dominuojančią padėtį.
 
 3. Geografinė teritorija (geografinė rinka) – teritorija, kurioje visi ūkio subjektai susiduria su iš esmės panašiomis konkurencijos sąlygomis tam tikroje prekės rinkoje ir kuri, atsižvelgiant į tai, gali būti atskiriama lyginant su greta esančiomis teritorijomis.
 
-4. Koncentracija – tai:
+4. Kitos Europos Sąjungos valstybės narės konkurencijos institucija – kitos nei Lietuvos Respublika Europos Sąjungos valstybės narės pagal Reglamento (EB) Nr. 1/2003 35 straipsnį paskirta institucija.
+
+5. Koncentracija – tai:
 
 1) susijungimas, kai prie ūkio subjekto, kuris tęsia veiklą, prijungiami vienas ar keletas kitų ūkio subjektų, kurie kaip savarankiški ūkio subjektai baigia veiklą, arba kai įsteigiamas naujas ūkio subjektas iš dviejų ar daugiau ūkio subjektų, kurie kaip savarankiški ūkio subjektai baigia veiklą;
 
 2) kontrolės įgijimas, kai tas pats fizinis asmuo ar tie patys fiziniai asmenys, kurie turi vieno ar daugiau ūkio subjektų kontrolę, arba ūkio subjektas ar keletas ūkio subjektų, veikdami susitarimo pagrindu, kartu steigia naują ūkio subjektą (išskyrus atvejus, kai toks naujas ūkio subjektas neatlieka autonomiško ūkio subjekto funkcijų) arba įgauna kito ūkio subjekto kontrolę įsigydami įmonę ar jos dalį, visą ūkio subjekto turtą ar turto dalį, akcijas ar kitus vertybinius popierius, balsavimo teises, sudarydami sutartis ar kitu būdu.
 
-5. Konkurencijos ribojimas – veiksmai, sudarantys kliūtis konkuruoti atitinkamoje rinkoje ar galintys susilpninti, iškraipyti arba kitaip neigiamai paveikti konkurenciją.
+6. Konkurencijos ribojimas – veiksmai, sudarantys kliūtis konkuruoti atitinkamoje rinkoje ar galintys susilpninti, iškraipyti arba kitaip neigiamai paveikti konkurenciją.
 
-6. Konkurencijos sąlygos – pirkimo ar pardavimo ekonominiai parametrai, iš kurių svarbiausiais laikomi kainos, nuolaidos, antkainiai ar kitokie mokėjimai ir jiems darantys įtaką veiksniai (ūkinės veiklos teisiniai ribojimai, viešojo administravimo subjektų teikiama pagalba, gamybos technologijos ir sąnaudos, prekių naudojimo ar vartojimo ypatybės, transportavimo galimybės ir pan.).
+7. Konkurencijos sąlygos – pirkimo ar pardavimo ekonominiai parametrai, iš kurių svarbiausiais laikomi kainos, nuolaidos, antkainiai ar kitokie mokėjimai ir jiems darantys įtaką veiksniai (ūkinės veiklos teisiniai ribojimai, viešojo administravimo subjektų teikiama pagalba, gamybos technologijos ir sąnaudos, prekių naudojimo ar vartojimo ypatybės, transportavimo galimybės ir pan.).
 
-7. Konkurentai – ūkio subjektai, kurie toje pačioje atitinkamoje rinkoje susiduria arba gali susidurti su tarpusavio konkurencija.
+8. Konkurentai – ūkio subjektai, kurie toje pačioje atitinkamoje rinkoje susiduria arba gali susidurti su tarpusavio konkurencija.
 
-8. Kontrolė – visokios iš įstatymų ar sandorių atsirandančios teisės, suteikiančios juridiniam ar fiziniam asmeniui galimybę daryti lemiamą įtaką ūkio subjekto veiklai, įskaitant:
+9. Kontrolė – visokios iš Lietuvos Respublikos ar kitos valstybės įstatymų ar sandorių atsirandančios teisės, suteikiančios juridiniam ar fiziniam asmeniui galimybę daryti lemiamą įtaką ūkio subjekto veiklai, įskaitant:
 
 1) nuosavybės teisę į visą ar dalį ūkio subjekto turto arba teisę naudoti visą ar dalį ūkio subjekto turto;
 
 2) kitas teises, kurios leidžia daryti lemiamą įtaką ūkio subjekto organų sprendimams ar personalo sudėčiai.
 
-9. Kontroliuojantis asmuo – juridinis ar fizinis asmuo, turintis arba įgyjantis ūkio subjekto kontrolės teisę. Kontroliuojančiu asmeniu gali būti Lietuvos Respublikos pilietis, užsienietis ar asmuo be pilietybės arba ūkio subjektas, taip pat viešojo administravimo subjektas. Sutuoktiniai, tėvai ir jų nepilnamečiai vaikai (įvaikiai) laikomi vienu kontroliuojančiu asmeniu. Jeigu du ar daugiau juridinių ar fizinių asmenų, veikdami susitarimo pagrindu, įsigyja koncentruojamo ūkio subjekto kontrolę, tai kiekvienas iš šių juridinių ar fizinių asmenų yra laikomas kontroliuojančiu asmeniu.
+10. Kontroliuojantis asmuo – juridinis ar fizinis asmuo, turintis arba įgyjantis ūkio subjekto kontrolės teisę. Kontroliuojančiu asmeniu gali būti Lietuvos Respublikos pilietis, užsienietis ar asmuo be pilietybės arba ūkio subjektas, taip pat viešojo administravimo subjektas. Sutuoktiniai, tėvai ir jų nepilnamečiai vaikai (įvaikiai) laikomi vienu kontroliuojančiu asmeniu. Jeigu du ar daugiau juridinių ar fizinių asmenų, veikdami susitarimo pagrindu, įsigyja koncentruojamo ūkio subjekto kontrolę, tai kiekvienas iš šių juridinių ar fizinių asmenų yra laikomas kontroliuojančiu asmeniu.
 
-10. Lemiama įtaka – padėtis, kai kontroliuojantis asmuo įgyvendina ar turi galimybę įgyvendinti savo sprendimus dėl kontroliuojamo ūkio subjekto ūkinės veiklos, organų sprendimų ar personalo sudėties.
+11. Lemiama įtaka – padėtis, kai kontroliuojantis asmuo įgyvendina ar turi galimybę įgyvendinti savo sprendimus dėl kontroliuojamo ūkio subjekto ūkinės veiklos, organų sprendimų ar personalo sudėties.
 
-11. Prekė – kiekvienas pirkimo ar pardavimo objektas, įskaitant visų rūšių paslaugas, darbus, teises ar vertybinius popierius. Pirkimu ar pardavimu laikomas prekės perleidimas ar įsigijimas pagal pirkimo–pardavimo, tiekimo, rangos sutartis ar kitus sandorius. Prekei prilyginami daiktai (turtas), perduodami pagal nuomos ar panaudos sutartis.
+12. Netiesioginis pirkėjas – fizinis arba juridinis asmuo, kuris iš tiesioginio pirkėjo arba tolesnio pirkėjo, bet ne iš šio įstatymo 5 ar 7 straipsnio arba Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimą padariusio ūkio subjekto įsigijo šio pažeidimo objektu tapusių prekių ar prekių, pagamintų iš tokio pažeidimo objektu tapusių prekių, arba prekių, kurios komplektuojamos su tokio pažeidimo objektu tapusiomis prekėmis.
 
-12. Prekės rinka – visuma prekių, kurios, pirkėjų požiūriu, yra tinkamas pakaitalas viena kitai pagal jų savybes, naudojimą ir kainas.
+13. Nukentėjęs asmuo – fizinis arba juridinis asmuo, patyręs žalą dėl šio įstatymo 5 ar 7 straipsnio arba Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimo.
 
-13. Rinkos dalis – ūkio subjekto ar susijusių ūkio subjektų grupės perkamo ar parduodamo prekių kiekio procentinis santykis su bendru perkamu ar parduodamu prekių kiekiu atitinkamoje rinkoje. Jeigu neįmanoma gauti patikimų duomenų apie perkamą ar parduodamą prekių kiekį, nustatant rinkos dalį galima vadovautis ir kita objektyvia informacija apie atitinkamą rinką, įskaitant prekių pirkimų ar pardavimų vertę.
+14. Permoka – skirtumas tarp faktiškai sumokėtos prekės kainos ir kainos, kuri būtų, jei nebūtų šio įstatymo 5 ar 7 straipsnio arba Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimo.
 
-14. Susijusių ūkio subjektų grupė – du ar daugiau ūkio subjektų, kurie dėl savitarpio kontrolės ar priklausomybės ir galimų suderintų veiksmų yra laikomi vienu ūkio subjektu apskaičiuojant bendrąsias pajamas ir rinkos dalį. Jeigu neįrodoma priešingai, laikoma, kad susijusių ūkio subjektų grupę sudaro kiekvienas nagrinėjamas ūkio subjektas ir:
+15. Prekė – kiekvienas pirkimo ar pardavimo objektas, įskaitant visų rūšių paslaugas, darbus, teises ar vertybinius popierius. Pirkimu ar pardavimu laikomas prekės perleidimas ar įsigijimas pagal pirkimo–pardavimo, tiekimo, rangos sutartis ar kitus sandorius. Prekei prilyginami daiktai (turtas), perduodami pagal nuomos ar panaudos sutartis.
+
+16. Prekės rinka – visuma prekių, kurios, pirkėjų požiūriu, yra tinkamas pakaitalas viena kitai pagal jų savybes, naudojimą ir kainas.
+
+17. Rinkos dalis – ūkio subjekto ar susijusių ūkio subjektų grupės perkamo ar parduodamo prekių kiekio procentinis santykis su bendru perkamu ar parduodamu prekių kiekiu atitinkamoje rinkoje. Jeigu neįmanoma gauti patikimų duomenų apie perkamą ar parduodamą prekių kiekį, nustatant rinkos dalį galima vadovautis ir kita objektyvia informacija apie atitinkamą rinką, įskaitant prekių pirkimų ar pardavimų vertę.
+
+18. Susijusių ūkio subjektų grupė – du ar daugiau ūkio subjektų, kurie dėl savitarpio kontrolės ar priklausomybės ir galimų suderintų veiksmų yra laikomi vienu ūkio subjektu apskaičiuojant bendrąsias pajamas ir rinkos dalį. Jeigu neįrodoma priešingai, laikoma, kad susijusių ūkio subjektų grupę sudaro kiekvienas nagrinėjamas ūkio subjektas ir:
 
 1) ūkio subjektai, kuriuose, kaip ir nagrinėjamame ūkio subjekte, tas pats fizinis asmuo arba tie patys fiziniai asmenys turi akcijų dalį, kuri sudaro 1/3 ar daugiau įstatinio kapitalo, arba turi teises į 1/3 ar daugiau visų balsų;
 
@@ -79,26 +92,28 @@ BENDROSIOS NUOSTATOS
 
 5) ūkio subjektai, kurie tiesiogiai ar netiesiogiai, per kitus ūkio subjektus, yra susiję su šios dalies 1, 2, 3 ir 4 punktuose nurodytais ūkio subjektais bet kuriuo iš šios dalies 1, 2, 3 ir 4 punktuose nurodytų būdų.
 
-15. Susitarimas – bet kuria forma (raštu ar žodžiu) dviejų ar daugiau ūkio subjektų sudarytos sutartys arba ūkio subjektų suderinti veiksmai, įskaitant bet kurio ūkio subjektų junginio (asociacijos, susivienijimo, konsorciumo ir pan.) arba šio junginio atstovų priimtą sprendimą.
+19. Susitarimas – bet kuria forma (raštu ar žodžiu) dviejų ar daugiau ūkio subjektų sudarytos sutartys arba ūkio subjektų suderinti veiksmai, įskaitant bet kurio ūkio subjektų junginio (asociacijos, susivienijimo, konsorciumo ir pan.) arba šio junginio atstovų priimtą sprendimą.
 
-16. Ūkinė veikla – gamybinė, komercinė, finansinė ar profesinė veikla, susijusi su prekių pirkimu ar pardavimu, išskyrus atvejus, kai fiziniai asmenys prekę įsigyja asmeniniams ir namų ūkio poreikiams tenkinti.
+20. Tiesioginis pirkėjas – fizinis arba juridinis asmuo, kuris tiesiogiai iš šio įstatymo 5 ar 7 straipsnio arba Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimą padariusio ūkio subjekto įsigijo šio pažeidimo objektu tapusių prekių.
 
-17. Ūkio subjektas – įmonės, jų junginiai (asociacijos, susivienijimai, konsorciumai ir pan.), įstaigos ar organizacijos arba kiti juridiniai ar fiziniai asmenys, kurie vykdo ar gali vykdyti ūkinę veiklą Lietuvos Respublikoje arba kurių veiksmai daro įtaką ar ketinimai, jeigu būtų įgyvendinti, galėtų daryti įtaką ūkinei veiklai Lietuvos Respublikoje. Lietuvos Respublikos viešojo administravimo subjektai laikomi ūkio subjektais, jeigu jie vykdo ūkinę veiklą.
+21. Ūkinė veikla – gamybinė, komercinė, finansinė ar profesinė veikla, susijusi su prekių pirkimu ar pardavimu, išskyrus atvejus, kai fiziniai asmenys prekę įsigyja asmeniniams ir namų ūkio poreikiams tenkinti.
 
-18. Ūkio subjekto turtas – ilgalaikio naudojimo materialusis turtas ir kiti neapyvartiniai aktyvai, naudojami ūkinei veiklai.
+22. Ūkio subjektas – įmonės, jų junginiai (asociacijos, susivienijimai, konsorciumai ir pan.), įstaigos ar organizacijos arba kiti juridiniai ar fiziniai asmenys, kurie vykdo ar gali vykdyti ūkinę veiklą Lietuvos Respublikoje arba kurių veiksmai daro įtaką ar ketinimai, jeigu būtų įgyvendinti, galėtų daryti įtaką ūkinei veiklai Lietuvos Respublikoje. Lietuvos Respublikos viešojo administravimo subjektai laikomi ūkio subjektais, jeigu jie vykdo ūkinę veiklą.
 
-19. Ūkio subjekto vadovas – fizinis asmuo, kuris vadovauja juridiniam asmeniui ir yra vienasmenis jo valdymo organas.
+23. Ūkio subjekto turtas – ilgalaikis materialusis turtas ir kiti neapyvartiniai aktyvai, naudojami ūkinei veiklai.
+
+24. Ūkio subjekto vadovas – fizinis asmuo, kuris vadovauja juridiniam asmeniui ir yra vienasmenis jo valdymo organas.
 
 4 straipsnis. Viešojo administravimo subjektų pareiga užtikrinti sąžiningos konkurencijos laisvę
 
 1. Viešojo administravimo subjektai, įgyvendindami pavestus uždavinius, susijusius su ūkinės veiklos reguliavimu Lietuvos Respublikoje, privalo užtikrinti sąžiningos konkurencijos laisvę.
 
-2. Viešojo administravimo subjektams draudžiama priimti teisės aktus arba kitus sprendimus, kurie teikia privilegijas arba diskriminuoja atskirus ūkio subjektus ar jų grupes ir dėl kurių atsiranda ar gali atsirasti konkurencijos sąlygų skirtumų atitinkamoje rinkoje konkuruojantiems ūkio subjektams, išskyrus atvejus, kai skirtingų konkurencijos sąlygų neįmanoma išvengti vykdant Lietuvos Respublikos įstatymų reikalavimus.
+2. Viešojo administravimo subjektams draudžiama priimti teisės aktus arba kitus sprendimus, kurie teikia privilegijas arba diskriminuoja atskirus ūkio subjektus ar jų grupes ir dėl kurių atsiranda ar gali atsirasti konkurencijos sąlygų skirtumų atitinkamoje rinkoje konkuruojantiems ūkio subjektams, išskyrus atvejus, kai skirtingų konkurencijos sąlygų neįmanoma išvengti vykdant įstatymų reikalavimus.
 
-II Skyrius
+II SKYRIUS
 KONKURENCIJĄ RIBOJANTYS VEIKSMAI
 
-Pirmasis skirsnis
+PIRMASIS SKIRSNIS
 DRAUDŽIAMI SUSITARIMAI
 
 5 straipsnis. Konkurenciją ribojančių susitarimų draudimas
@@ -117,7 +132,7 @@ DRAUDŽIAMI SUSITARIMAI
 
 2. Konkurentų sudaryti šio straipsnio 1 dalies 1, 2, 3 ir 4 punktuose nurodyti susitarimai visais atvejais laikomi ribojančiais konkurenciją.
 
-3. Šis straipsnis gali būti netaikomas ūkio subjektų sudarytiems susitarimams, kurie dėl savo mažareikšmės įtakos negali itin riboti konkurencijos. Tokiems susitarimams taikomus reikalavimus ir sąlygas teisės aktu nustato Lietuvos Respublikos konkurencijos taryba (toliau – Konkurencijos taryba).
+3. Šis straipsnis gali būti netaikomas ūkio subjektų sudarytiems susitarimams, kurie dėl savo mažareikšmės įtakos negali itin riboti konkurencijos. Tokiems susitarimams taikomus reikalavimus ir sąlygas nustato Lietuvos Respublikos konkurencijos taryba (toliau – Konkurencijos taryba).
 
 6 straipsnis. Išimtis
 
@@ -129,11 +144,11 @@ DRAUDŽIAMI SUSITARIMAI
 
 2. Susitarimas, kuris atitinka šio straipsnio 1 dalies sąlygas, galioja nuo sudarymo momento (ab initio) be jokio išankstinio Konkurencijos tarybos sprendimo. Kilus ginčui, ar toks susitarimas atitinka šio straipsnio 1 dalį, pareiga įrodyti, kad atitinka, tenka tai susitarimo šaliai, kuri naudojasi šia išimtimi.
 
-3. Konkurencijos taryba turi teisę priimti teisės aktus ir nustatyti susitarimų grupes bei sąlygas, kuriomis susitarimas tenkina šio straipsnio 1 dalies sąlygas.
+3. Konkurencijos taryba turi teisę nustatyti susitarimų grupes ir sąlygas, kuriomis susitarimas tenkina šio straipsnio 1 dalies sąlygas.
 
-4. Konkurencijos taryba gali atšaukti ūkio subjektų teisę naudotis šio straipsnio 3 dalyje numatytų teisės aktų taikoma išimtimi, jeigu nustatoma, kad tam tikru atveju susitarimo poveikis yra nesuderinamas su šio straipsnio 1 dalies nuostatomis.
+4. Konkurencijos taryba gali atšaukti ūkio subjektų teisę vadovaujantis šio straipsnio 3 dalimi Konkurencijos tarybos nustatyta išimtimi, jeigu nustatoma, kad tam tikru atveju susitarimo poveikis yra nesuderinamas su šio straipsnio 1 dalies nuostatomis.
 
-Antrasis skirsnis
+ANTRASIS SKIRSNIS
 PIKTNAUDŽIAVIMAS DOMINUOJANČIA PADĖTIMI
 
 7 straipsnis. Draudimas piktnaudžiauti dominuojančia padėtimi
@@ -148,14 +163,12 @@ Draudžiama piktnaudžiauti dominuojančia padėtimi atitinkamoje rinkoje atliek
 
 4) sutarties sudarymą, kai kitai sutarties šaliai primetami papildomi įsipareigojimai, kurie pagal komercinį pobūdį ar paskirtį nėra tiesiogiai susiję su sutarties objektu.
 
-Trečiasis skirsnis
+TREČIASIS SKIRSNIS
 KONCENTRACIJOS PRIEŽIŪRA
 
 8 straipsnis. Pranešimas apie koncentraciją
 
 1. Apie numatomą įvykdyti koncentraciją privaloma pranešti Konkurencijos tarybai ir gauti leidimą, jeigu koncentracijoje dalyvaujančių ūkio subjektų suminės bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu keturiolika milijonų penki šimtai tūkstančių eurų ir jeigu kiekvieno mažiausiai iš dviejų koncentracijoje dalyvaujančių ūkio subjektų bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu vienas milijonas keturi šimtai penkiasdešimt tūkstančių eurų.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1178](../../pakeitimai/2014/XII-1178.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13567
 
 2. Koncentracijoje dalyvaujančių ūkio subjektų suminės bendrosios pajamos suprantamos kaip:
 
@@ -207,7 +220,7 @@ Straipsnio dalies pakeitimai:
 
 5. Jeigu teikiamas pranešimas dėl numatomos įvykdyti koncentracijos, kurioje dalyvauja komerciniai bankai ar kitos kredito įstaigos, Konkurencijos tarybai pateikiama ir Lietuvos banko išvada.
 
-6. Prie pranešimo apie koncentraciją turi būti pridedami dokumentai, patvirtinantys, kad ūkio subjektai sumokėjo Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) nustatyto dydžio rinkliavą už pranešimo pateikimą ir nagrinėjimą.
+6. Asmuo, kuris teikia pranešimą apie koncentraciją, už pranešimo apie koncentraciją nagrinėjimą Konkurencijos tarybai moka užmokestį. Asmeniui nesumokėjus šio užmokesčio, Konkurencijos taryba pranešimo apie koncentraciją nenagrinėja.
 
 10 straipsnis. Koncentracijos sustabdymas
 
@@ -215,7 +228,7 @@ Straipsnio dalies pakeitimai:
 
 2. Visi ūkio subjektų ir kontroliuojančių asmenų sandoriai ir veiksmai, susiję su koncentracijos, dėl kurios yra priimtas šio įstatymo 12 straipsnio 1 dalies 3 punkte nurodytas nutarimas, įgyvendinimu, laikomi negaliojančiais ir nesukuriančiais teisinių pasekmių.
 
-3. Koncentracijoje dalyvaujančių ūkio subjektų ar kontroliuojančio asmens motyvuotu prašymu Konkurencijos taryba, atsižvelgdama į koncentracijos sustabdymo pasekmes koncentracijoje dalyvaujantiems asmenims ir numatomą koncentracijos įtaką konkurencijai, gali priimti nutarimą leisti atlikti atskirus koncentracijos veiksmus. Konkurencijos tarybos leidimas atlikti atskirus koncentracijos veiksmus gali būti duotas nustatant tam tikras sąlygas ir įpareigojimus, kurie būtini veiksmingai konkurencijai užtikrinti.
+3. Koncentracijoje dalyvaujančių ūkio subjektų ar kontroliuojančio asmens motyvuotu prašymu Konkurencijos taryba, atsižvelgdama į koncentracijos sustabdymo pasekmes koncentracijoje dalyvaujantiems asmenims ir numatomą koncentracijos įtaką konkurencijai, gali priimti nutarimą leisti atlikti atskirus koncentracijos veiksmus. Konkurencijos tarybos leidimas atlikti atskirus koncentracijos veiksmus gali būti duotas nustatant tam tikras sąlygas ir įpareigojimus, kurie būtini veiksmingai konkurencijai užtikrinti. Asmuo, kuris teikia prašymą leisti atlikti atskirus koncentracijos veiksmus, už šio prašymo nagrinėjimą Konkurencijos tarybai moka užmokestį. Asmeniui nesumokėjus šio užmokesčio, Konkurencijos taryba prašymo leisti atlikti atskirus koncentracijos veiksmus nenagrinėja.
 
 4. Koncentracijoje dalyvaujantys ūkio subjektai ir kontroliuojantys asmenys be Konkurencijos tarybos leidimo atlikti atskirus koncentracijos veiksmus gali pateikti viešą siūlymą supirkti akcijas ir sudaryti sandorius dėl perleidžiamųjų vertybinių popierių, įtrauktų į prekybą reguliuojamoje rinkoje, jeigu apie šiuos veiksmus ne vėliau kaip per 7 dienas nuo jų atlikimo pranešama Konkurencijos tarybai ir vertybinių popierių įgijėjas nesinaudoja vertybinių popierių suteikiamomis balsavimo teisėmis.
 
@@ -270,21 +283,21 @@ NESĄŽININGA KONKURENCIJA
 
 1. Ūkio subjektams draudžiama atlikti bet kuriuos veiksmus, prieštaraujančius ūkinės veiklos sąžiningai praktikai ir geriems papročiams, kai tokie veiksmai gali pakenkti kito ūkio subjekto galimybėms konkuruoti, įskaitant:
 
-1) savavališką naudojimą žymens, kuris yra tapatus ar panašus į kito ūkio subjekto pavadinimą, registruotą prekės ženklą ar neregistruotą plačiai žinomą prekės ženklą, ar kitą pirmumo teise naudojamą žymenį su skiriamuoju požymiu, jeigu tai sukelia ar tikėtina, kad gali sukelti painiavą su šiuo ūkio subjektu ar jo veikla, arba jeigu siekiama nesąžiningai pasinaudoti šio ūkio subjekto (jo ženklo ar žymens) reputacija, arba jeigu dėl to gali nukentėti šio ūkio subjekto (jo ženklo ar žymens) reputacija, arba jeigu dėl to gali susilpnėti šio ūkio subjekto naudojamo ženklo ar žymens skiriamasis požymis;
+1) savavališką naudojimą žymens, kuris yra tapatus ar panašus į kito ūkio subjekto pavadinimą, registruotą prekių ženklą ar neregistruotą plačiai žinomą prekių ženklą, ar kitą pirmumo teise naudojamą žymenį su skiriamuoju požymiu, jeigu tai sukelia ar tikėtina, kad gali sukelti painiavą su šiuo ūkio subjektu ar jo veikla, arba jeigu siekiama nesąžiningai pasinaudoti šio ūkio subjekto (jo ženklo ar žymens) reputacija, arba jeigu dėl to gali nukentėti šio ūkio subjekto (jo ženklo ar žymens) reputacija, arba jeigu dėl to gali susilpnėti šio ūkio subjekto naudojamo ženklo ar žymens skiriamasis požymis;
 
 2) ūkio subjektų klaidinimą pateikiant jiems neteisingą ar nepagrįstą informaciją apie savo ar kito ūkio subjekto prekių kiekį, kokybę, sudedamąsias dalis, vartojimo savybes, pagaminimo vietą, būdą, kainą ar nutylint apie riziką, susijusią su šių prekių vartojimu, perdirbimu ar kitokiu naudojimu;
 
 3) informacijos, kuri yra kito ūkio subjekto komercinė paslaptis, naudojimą, perdavimą, skelbimą be šio subjekto sutikimo, taip pat tokios informacijos gavimą iš asmenų, neturinčių teisės šios informacijos perduoti, turint tikslą konkuruoti, siekiant naudos sau arba padarant žalą šiam ūkio subjektui;
 
-4) siūlymą konkuruojančio ūkio subjekto darbuotojams nutraukti darbo sutartį ar neatlikti visų ar dalies savo darbo pareigų siekiant naudos sau ar padarant žalą šiam ūkio subjektui;
+4) siūlymą konkuruojančio ūkio subjekto darbuotojams nutraukti darbo sutartį ar neatlikti visų ar dalies savo darbo pareigų, siekiant naudos sau ar padarant žalą šiam ūkio subjektui;
 
 5) kito ūkio subjekto gaminio ar jo pakuotės imitavimą, to gaminio ar pakuotės formos, spalvos ar kitų skiriamųjų požymių kopijavimą, jeigu tai gali klaidinti dėl gaminio tapatybės arba jeigu šiais veiksmais siekiama pasinaudojant kito ūkio subjekto reputacija gauti nesąžiningos naudos;
 
 6) pateikimą neteisingos ar nepagrįstos informacijos apie savo ar kito ūkio subjekto vadovaujančius asmenis, darbuotojų kvalifikaciją, teisinę, finansinę ar kitokią ūkio subjekto padėtį, jeigu dėl to gali būti padaryta žalos kitam ūkio subjektui;
 
-7) reklamos, kuri pagal Lietuvos Respublikos įstatymus laikoma klaidinančia ar neleistina lyginamąja reklama, naudojimą.
+7) reklamos, kuri pagal Lietuvos Respublikos reklamos įstatymą (toliau – Reklamos įstatymas) laikoma klaidinančia ar neleistina lyginamąja reklama, naudojimą.
 
-2. Šio straipsnio 1 dalies 1 punkte nurodytu tapataus ar panašaus pavadinimo, prekės ženklo ar kito žymens naudojimu nelaikoma, kai pavadinime, prekės ženkle ar žymenyje naudojamas įmonininko, kontrolinio akcijų paketo savininko ar steigėjo vardas ar pavardė ir kai ūkio subjektai, naudojantys tokį pavadinimą, prekės ženklą ar žymenį, ėmėsi priemonių klaidinimui dėl ūkio subjekto ar prekės tapatybės išvengti.
+2. Šio straipsnio 1 dalies 1 punkte nurodytu tapataus ar panašaus pavadinimo, prekių ženklo ar kito žymens naudojimu nelaikoma, kai pavadinime, prekių ženkle ar žymenyje naudojamas įmonininko, kontrolinio akcijų paketo savininko ar steigėjo vardas ar pavardė ir kai ūkio subjektai, naudojantys tokį pavadinimą, prekių ženklą ar žymenį, ėmėsi priemonių klaidinimui dėl ūkio subjekto ar prekės tapatybės išvengti.
 
 3. Šio straipsnio 1 dalies 2 punkte nurodyta informacija apie prekės pagaminimo vietą laikoma visokiais būdais pateikiamos geografinės nuorodos, kurios apibūdina prekę kaip pagamintą kurios nors valstybės teritorijoje arba tam tikrame tos teritorijos regione ar vietovėje, kuri siejama su tos prekės kokybe, reputacija ar kitomis savybėmis.
 
@@ -306,22 +319,22 @@ NESĄŽININGA KONKURENCIJA
 
 2. Šio straipsnio 1 dalies 1, 3 ir 4 punktuose nurodytas teises taip pat turi ir ūkio subjektų ar vartotojų interesams atstovaujančios organizacijos.
 
-3. Atsakomybę už klaidinančios ar neleistinos lyginamosios reklamos naudojimą nustato Lietuvos Respublikos įstatymai.
+3. Atsakomybę už klaidinančios ar neleistinos lyginamosios reklamos naudojimą nustato Reklamos įstatymas, Lietuvos Respublikos administracinių nusižengimų kodeksas (toliau – Administracinių nusižengimų kodeksas) ir Lietuvos Respublikos civilinis kodeksas (toliau – Civilinis kodeksas).
 
-4. Konkurencijos taryba tiria nesąžiningos konkurencijos veiksmus tik tais atvejais, jeigu šie veiksmai pažeidžia daugelio ūkio subjektų ar vartotojų interesus. Konkurencijos taryba už šiuos veiksmus taiko įstatymų nustatytas sankcijas.
+4. Konkurencijos taryba tiria nesąžiningos konkurencijos veiksmus tik tais atvejais, jeigu šie veiksmai pažeidžia daugelio ūkio subjektų ar vartotojų interesus. Konkurencijos taryba už šiuos veiksmus taiko šio įstatymo 36 straipsnio 2 dalyje nustatytas sankcijas.
 
 IV SKYRIUS
 KONKURENCIJOS PRIEŽIŪROS INSTITUCIJA
 
 17 straipsnis. Lietuvos Respublikos konkurencijos taryba
 
-1. Konkurencijos taryba yra savarankiška valstybės įstaiga, atskaitinga Seimui, vykdanti valstybinę konkurencijos politiką ir prižiūrinti, kaip laikomasi šio įstatymo. Konkurencijos taryba, atlikdama įstatymų nustatytas funkcijas, sprendimus priima savarankiškai ir nepriklausomai.
+1. Konkurencijos taryba yra savarankiška valstybės įstaiga, atskaitinga Seimui, vykdanti valstybinę konkurencijos politiką ir prižiūrinti, kaip laikomasi šio įstatymo. Konkurencijos taryba, atlikdama jai nustatytas funkcijas, sprendimus priima savarankiškai ir nepriklausomai.
 
 2. Konkurencijos taryba yra juridinis asmuo, turintis sąskaitų bankuose ir antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
 
-3. Konkurencijos taryba vadovaujasi Lietuvos Respublikos Konstitucija, šiuo ir kitais įstatymais, Lietuvos Respublikos tarptautinėmis sutartimis, kitais teisės aktais.
+3. Konkurencijos taryba yra biudžetinė įstaiga, finansuojama iš Lietuvos Respublikos valstybės biudžeto, įskaitant šio straipsnio 4 dalyje nurodytas Konkurencijos tarybos pajamas.
 
-4. Konkurencijos taryba yra biudžetinė įstaiga, finansuojama iš Lietuvos Respublikos valstybės biudžeto.
+4. Šio įstatymo 9 straipsnio 6 dalyje ir šio įstatymo 10 straipsnio 3 dalyje nurodyti užmokesčiai mokami į Konkurencijos tarybos sąskaitą. Konkurencijos taryba kiekvienais metais, bet ne vėliau kaip iki kovo 1 dienos, nustato ir patvirtina šių užmokesčių dydžius, pagrįsdama praeitų metų Konkurencijos tarybos sąnaudomis. Užmokesčių dydžiai skelbiami Konkurencijos tarybos interneto svetainėje.
 
 5. Konkurencijos tarybos veiklai taikomas Lietuvos Respublikos biudžetinių įstaigų įstatymas, jeigu šiame įstatyme nenustatyta kitaip.
 
@@ -334,12 +347,10 @@ KONKURENCIJOS PRIEŽIŪROS INSTITUCIJA
 2) nustato atitinkamos rinkos apibrėžimo ir dominuojančios padėties nustatymo kriterijus bei tvarką, savo funkcijoms atlikti tiria ir apibrėžia atitinkamas rinkas, nustato ūkio subjektų rinkos dalį ir jų padėtį atitinkamoje rinkoje;
 
 3) nagrinėja, ar viešojo administravimo subjektų, išskyrus Lietuvos Respublikos Vyriausybės priimtus teisės aktus, priimti teisės aktai ar kiti sprendimai atitinka šio įstatymo 4 straipsnyje nustatytus reikalavimus;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 4) nagrinėja pranešimus apie koncentraciją;
 
-5) tiria ir nagrinėja šio ir kitų įstatymų pažeidimus ir taiko pažeidėjams sankcijas įstatymų numatytais atvejais ir tvarka;
+5) tiria ir nagrinėja šio įstatymo, Lietuvos Respublikos mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo (toliau – Mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymas), Reklamos įstatymo ir kitų įstatymų, kurių laikymosi priežiūrą vykdo Konkurencijos taryba, pažeidimus ir taiko pažeidėjams šiuose įstatymuose numatytas sankcijas;
 
 6) kreipiasi į teismą, kad būtų apginti šio įstatymo saugomi viešieji interesai;
 
@@ -349,9 +360,9 @@ Straipsnio punkto pakeitimai:
 
 9) atlieka konkurencijos veiksmingumo rinkose stebėseną ir teikia išvadas bei pasiūlymus Seimui arba Vyriausybei dėl atitinkamų priemonių veiksmingai konkurencijai užtikrinti;
 
-10) bendradarbiauja su kitomis Lietuvos Respublikos, užsienio ir tarptautinėmis institucijomis ir organizacijomis teisės aktų ir bendradarbiavimo susitarimų nustatyta tvarka;
+10) bendradarbiauja su kitomis Lietuvos Respublikos, užsienio ir tarptautinėmis institucijomis ir organizacijomis teisės aktų ir susitarimų, numatančių bendradarbiavimą, nustatyta tvarka;
 
-11) atlieka kitas šiame ir kituose įstatymuose nustatytas funkcijas.
+11) atlieka kitas šiame ir kituose Konkurencijos tarybos veiklai taikomuose įstatymuose nustatytas funkcijas.
 
 2. Konkurencijos taryba, atlikdama jai pavestas funkcijas, turi teisę:
 
@@ -367,16 +378,15 @@ Straipsnio punkto pakeitimai:
 
 6) organizuoti pasitarimus, steigti darbo, patariamąsias grupes ar komisijas, nustatyti jų darbo tvarką, gauti patariamojo pobūdžio išvadas ir pasiūlymus;
 
-7) užfiksuoti faktines aplinkybes, reikšmingas tyrimams dėl įstatymų pažeidimų pradėti ir atlikti;
+7) užfiksuoti faktines aplinkybes, reikšmingas tyrimams dėl šio įstatymo, Mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo, Reklamos įstatymo ir kitų įstatymų, kurių laikymosi priežiūrą vykdo Konkurencijos taryba, pažeidimų pradėti ir atlikti;
 
-8) naudotis kitomis šiame įstatyme ir kituose teisės aktuose nustatytomis teisėmis.
+8) naudotis kitomis Konkurencijos tarybai nustatytomis teisėmis.
 
 19 straipsnis. Konkurencijos tarybos sudėtis, sudarymas ir darbo tvarka
 
-1. Konkurencijos tarybą sudaro pirmininkas ir keturi nariai. Konkurencijos tarybos pirmininką ir narius Lietuvos Respublikos Ministro Pirmininko teikimu skiria Respublikos Prezidentas. Konkurencijos tarybos pirmininkas ir Konkurencijos tarybos nariai skiriami šešeriems metams. Tas pats asmuo Konkurencijos tarybos pirmininku ar nariu gali būti paskirtas ne daugiau kaip dviem kadencijoms iš eilės. Konkurencijos tarybos pirmininkas iš paskirtų Konkurencijos tarybos narių skiria du Konkurencijos tarybos pirmininko pavaduotojus.
+1. Konkurencijos tarybą sudaro pirmininkas ir keturi nariai. Konkurencijos tarybos pirmininką ir narius Ministro Pirmininko teikimu skiria Respublikos Prezidentas. Konkurencijos tarybos pirmininkas ir Konkurencijos tarybos nariai skiriami šešeriems metams. Tas pats asmuo Konkurencijos tarybos pirmininku ar nariu gali būti paskirtas ne daugiau kaip dviem kadencijoms iš eilės. Konkurencijos tarybos pirmininkas iš paskirtų Konkurencijos tarybos narių skiria du Konkurencijos tarybos pirmininko pavaduotojus.
 
 2. Konkurencijos tarybos pirmininku ir nariais gali būti nepriekaištingos reputacijos Lietuvos Respublikos piliečiai, turintys aukštąjį universitetinį teisinį ar ekonominį (ne žemesnį kaip magistro kvalifikacinio laipsnio ar jam prilygintą) išsilavinimą. Kriterijai, kuriais remiantis asmuo negali būti laikomas nepriekaištingos reputacijos, taikomi tokie, kokie nustatyti Lietuvos Respublikos valstybės tarnybos įstatyme valstybės tarnautojams.
-TAR pastaba. 19 straipsnio 2 dalies ir 3 dalies 8 punkto nuostatos netaikomos iki įstatymo Nr. 1937 įsigaliojimo dienos (2012-05-01) paskirtam Lietuvos Respublikos konkurencijos tarybos pirmininkui ir nariams.
 
 3. Konkurencijos tarybos pirmininkas ir nariai atleidžiami iš pareigų tik:
 
@@ -395,7 +405,6 @@ TAR pastaba. 19 straipsnio 2 dalies ir 3 dalies 8 punkto nuostatos netaikomos ik
 7) dėl sveikatos būklės;
 
 8) paaiškėjus, kad neatitinka šio straipsnio 2 dalyje nustatytų reikalavimų.
-TAR pastaba. 19 straipsnio 2 dalies ir 3 dalies 8 punkto nuostatos netaikomos iki įstatymo Nr. 1937 įsigaliojimo dienos (2012-05-01) paskirtam Lietuvos Respublikos konkurencijos tarybos pirmininkui ir nariams.
 
 4. Pasibaigus Konkurencijos tarybos pirmininko ar nario kadencijai, šie asmenys eina savo pareigas tol, kol į atitinkamas pareigas yra paskiriamas tas pats ar kitas asmuo. Konkurencijos tarybos pirmininkui ir nariams, atleidžiamiems iš pareigų, kai pasibaigia jų kadencija, išmokama vieno mėnesio jų vidutinio darbo užmokesčio dydžio išeitinė išmoka, išskyrus atvejus, kai jie paskiriami kitai kadencijai.
 
@@ -405,11 +414,11 @@ TAR pastaba. 19 straipsnio 2 dalies ir 3 dalies 8 punkto nuostatos netaikomos ik
 
 7. Konkurencijos taryba, spręsdama jos kompetencijai priskirtus klausimus, priima nutarimus. Nutarimai priimami balsų dauguma, bet ne mažiau kaip trimis Konkurencijos tarybos narių balsais, įskaitant Konkurencijos tarybos pirmininką. Konkurencijos tarybos pirmininkas ir nariai balsuoja nepriklausomai ir savarankiškai. Konkurencijos tarybos pirmininkas ir nariai, dalyvaudami posėdyje, neturi teisės susilaikyti nuo balsavimo dėl nutarimo.
 
-8. Konkurencijos taryba dalį savo įgaliojimų, išskyrus šiame įstatyme nurodytų nutarimų priėmimą, procedūros dėl šio įstatymo pažeidimų dalyvių išklausymą ir šio įstatymo nustatytų sankcijų taikymą bei norminių teisės aktų, susijusių su šio ir kitų įstatymų, kurių laikymosi priežiūrą vykdo Konkurencijos taryba, taikymu, priėmimą, turi teisę perduoti Konkurencijos tarybos pirmininkui arba atskiriems nariams pagal veiklos sritis.
+8. Konkurencijos taryba dalį savo įgaliojimų, išskyrus šiame įstatyme nurodytų nutarimų priėmimą, procedūros dėl šio įstatymo pažeidimų dalyvių išklausymą ir šio įstatymo nustatytų sankcijų taikymą bei norminių teisės aktų, susijusių su šio įstatymo, Mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo, Reklamos įstatymo ir kitų įstatymų, kurių laikymosi priežiūrą vykdo Konkurencijos taryba, taikymu, priėmimą, turi teisę perduoti Konkurencijos tarybos pirmininkui arba atskiriems nariams pagal veiklos sritis.
 
-9. Konkurencijos tarybos funkcijas atlikti padeda tam tikslui sudaroma Konkurencijos tarybos administracija. Jos struktūrą ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių sąrašus nutarimu tvirtina Konkurencijos taryba. Konkurencijos tarybos administracijos funkcijos nustatomos šiame įstatyme ir kituose įstatymuose bei Konkurencijos tarybos administracijos nuostatuose, kuriuos nutarimu tvirtina Konkurencijos taryba.
+9. Konkurencijos tarybos funkcijas atlikti padeda tam tikslui sudaroma Konkurencijos tarybos administracija. Jos struktūrą ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių sąrašus nutarimu tvirtina Konkurencijos taryba. Konkurencijos tarybos administracijos funkcijos nustatomos šiame įstatyme ir Konkurencijos tarybos administracijos nuostatuose, kuriuos nutarimu tvirtina Konkurencijos taryba.
 
-10. Konkurencijos tarybos darbo tvarka ir jos atliekamų procedūrų dėl įstatymų pažeidimų taisyklės nustatomos Konkurencijos tarybos nutarimu priimtame darbo reglamente.
+10. Konkurencijos tarybos darbo tvarka ir jos atliekamų procedūrų dėl šio įstatymo, Mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo, Reklamos įstatymo ir kitų įstatymų, kurių laikymosi priežiūrą vykdo Konkurencijos taryba, pažeidimų taisyklės nustatomos Konkurencijos tarybos nutarimu priimtame darbo reglamente.
 
 20 straipsnis. Konkurencijos tarybos pirmininkas ir nariai
 
@@ -425,7 +434,7 @@ TAR pastaba. 19 straipsnio 2 dalies ir 3 dalies 8 punkto nuostatos netaikomos ik
 
 5) pasirašo Konkurencijos tarybos nutarimus;
 
-6) atlieka kitas įstatymuose nustatytas ir Konkurencijos tarybos pavestas funkcijas.
+6) atlieka kitas įstatymuose įstaigos vadovui nustatytas ir Konkurencijos tarybos pavestas funkcijas.
 
 2. Konkurencijos tarybos pirmininkas turi teisę dalyvauti patariamojo balso teise Vyriausybės posėdžiuose ir privalo pareikšti savo pastabas tuo atveju, jeigu siūlomi priimti sprendimai prieštarauja šiam įstatymui.
 
@@ -433,11 +442,11 @@ TAR pastaba. 19 straipsnio 2 dalies ir 3 dalies 8 punkto nuostatos netaikomos ik
 
 4. Konkurencijos tarybos nariai dalyvauja svarstant ir priimant nutarimus Konkurencijos tarybos kompetencijai priklausančiais klausimais, yra atsakingi už jiems pavestas veiklos sritis ir atlieka kitas Konkurencijos tarybos ar Konkurencijos tarybos pirmininko jiems pavestas funkcijas.
 
-21 straipsnis. Komercinių paslapčių ir tarnybinio naudojimo dokumentų apsauga
+21 straipsnis. Komercinių paslapčių, tarnybinio naudojimo ir kitų dokumentų apsauga
 
 1. Konkurencijos taryba ir jos administracijos darbuotojai privalo saugoti atliekant šio įstatymo laikymosi priežiūrą sužinotas ūkio subjektų komercines ir profesines paslaptis ir be ūkio subjekto sutikimo gali naudoti jas tik tiems tikslams, dėl kurių jos buvo pateiktos.
 
-2. Ūkio subjektai, teikdami dokumentus ar kitą informaciją Konkurencijos tarybai arba nedelsdami, kai tik sužino, kad Konkurencijos taryba turi dokumentų ar kitos informacijos, sudarančios jų komercinę paslaptį, turi pateikti Konkurencijos tarybai prašymą dėl jų komercinių paslapčių apsaugos. Prašyme turi būti aiškiai nurodyta, kurią informaciją Konkurencijos taryba turėtų laikyti ūkio subjekto komercine paslaptimi. Konkurencijos taryba ar jos įgaliotas pareigūnas priima sprendimą dėl prašymo ir apie tai praneša ūkio subjektui.
+2. Ūkio subjektai, teikdami dokumentus ar kitą informaciją Konkurencijos tarybai arba nedelsdami, kai tik patys arba iš Konkurencijos tarybos sužino, kad Konkurencijos taryba turi dokumentų ar kitos informacijos, sudarančios jų komercinę paslaptį, turi pateikti Konkurencijos tarybai prašymą dėl jų komercinių paslapčių apsaugos. Prašyme turi būti aiškiai nurodyta, kurią informaciją Konkurencijos taryba turėtų laikyti ūkio subjekto komercine paslaptimi. Konkurencijos taryba ar jos įgaliotas pareigūnas priima sprendimą dėl prašymo ir apie tai praneša ūkio subjektui.
 
 3. Jeigu ūkio subjektas pateikia prašymą dėl komercinių paslapčių apsaugos, bet nenurodo, kurią konkrečią informaciją Konkurencijos taryba turi laikyti ūkio subjekto komercine paslaptimi, prašymą pateikęs ūkio subjektas gali būti įpareigotas per nustatytą terminą šią informaciją nurodyti. Jeigu per nustatytą terminą ūkio subjektas nenurodo, kurią konkrečią informaciją Konkurencijos taryba turi laikyti komercine paslaptimi, laikoma, kad Konkurencijos tarybos apie ūkio subjektą turima informacija nėra komercinę paslaptį sudaranti informacija.
 
@@ -445,14 +454,32 @@ TAR pastaba. 19 straipsnio 2 dalies ir 3 dalies 8 punkto nuostatos netaikomos ik
 
 5. Ūkio subjektas, kurio komercinę paslaptį sudarančią informaciją turi Konkurencijos taryba, gali būti įpareigotas per nustatytą terminą pateikti dokumento ar kitos informacijos išrašą be komercinę paslaptį sudarančios informacijos ir siekiamos apsaugoti informacijos aprašymą. Jeigu per nustatytą terminą ūkio subjektas nepateikia išrašo ir aprašymo, laikoma, kad ūkio subjekto prašoma apsaugoti informacija nėra komercinę paslaptį sudaranti informacija.
 
-6. Už ūkio subjektų komercinių paslapčių atskleidimą Konkurencijos taryba ir jos administracijos darbuotojai atsako įstatymų nustatyta tvarka.
+6. Konkurencijos tarybos sprendimas dėl prašymų dėl komercinių paslapčių apsaugos priimamas ne vėliau, negu priimamas galutinis Konkurencijos tarybos nutarimas ar kitoks galutinis sprendimas dėl nagrinėjamo klausimo. Po priimto galutinio Konkurencijos tarybos nutarimo ar kitokio galutinio sprendimo dėl nagrinėjamo klausimo ūkio subjektų pateikti prašymai dėl komercinių paslapčių apsaugos nėra tenkinami.
 
-7. Konkurencijos tarybai atliekant jai pavestas funkcijas Konkurencijos tarybos parengti dokumentai, kuriuose yra pareikštos Konkurencijos tarybos vidaus darbo reikmėms skirtos nuomonės, Konkurencijos tarybos parengti dokumentai, susiję su klausimais, dėl kurių nėra priimtas galutinis Konkurencijos tarybos nutarimas ar kitoks sprendimas, ir tik Konkurencijos tarybos vidaus darbo tvarkos organizavimui skirti dokumentai yra tarnybinio naudojimo dokumentai, kurie neteikiami susipažinti tretiesiems asmenims ir nesegami į tyrimų bylas, su kuriomis turi teisę susipažinti tretieji asmenys. Tokie Konkurencijos tarybos tarnybinio naudojimo dokumentai gali būti teikiami tik teisėsaugos institucijoms įstatymų joms priskirtoms funkcijoms atlikti.
+7. Konkurencijos tarybai atliekant jai pavestas funkcijas Konkurencijos tarybos parengti dokumentai, kuriuose yra pareikštos Konkurencijos tarybos vidaus darbo reikmėms skirtos nuomonės, Konkurencijos tarybos parengti dokumentai, susiję su klausimais, dėl kurių nėra priimtas galutinis Konkurencijos tarybos nutarimas ar kitoks sprendimas, ir tik Konkurencijos tarybos vidaus darbo tvarkos organizavimui skirti dokumentai yra tarnybinio naudojimo dokumentai, kurie neteikiami susipažinti tretiesiems asmenims ir nesegami į tyrimų bylas, su kuriomis turi teisę susipažinti tretieji asmenys. Tokie Konkurencijos tarybos tarnybinio naudojimo dokumentai gali būti teikiami tik teisėsaugos institucijoms įstatymų, reglamentuojančių teisėsaugos institucijų veiklą, joms priskirtoms funkcijoms atlikti.
+
+8. Konkurencijos taryba neatskleidžia jai pateiktų prašymų atleisti nuo baudos šio įstatymo 38 straipsnio 1 dalies pagrindu už šio įstatymo 44 straipsnio 3 dalyje nurodytą slaptą konkurentų susitarimą ir šio įstatymo 37 straipsnio 2 dalyje nurodytų tyrimo metu pateiktų rašytinių pripažinimo pareiškimų dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, įskaitant šių prašymų ir pareiškimų citatas. Šiuos prašymus ir pareiškimus Konkurencijos taryba atskleidžia tik:
+
+1) ūkio subjektams, įtariamiems ar Konkurencijos tarybos nutarimu pripažintiems dalyvavusiais tame pačiame pažeidime, kaip ir prašymą atleisti nuo baudos ar pripažinimo pareiškimą pateikęs ūkio subjektas, šio įstatymo 29 straipsnio 2 dalyje numatytos teisės į gynybą įgyvendinimo tvarka ir tikslais ir teismui, kai Konkurencijos tarybos nutarimas apskundžiamas šio įstatymo 33 straipsnio 1 dalies pagrindu;
+
+2) teismui, kai jam būtina įsitikinti, kad prašymai atleisti nuo baudos yra pateikti šio įstatymo 38 straipsnio 1 dalies pagrindu, o pripažinimo pareiškimai pateikti šio įstatymo 37 straipsnio 2 dalies pagrindu. Teismas jokiais atvejais nesudaro galimybės kitiems asmenims susipažinti su šiais prašymais ir pareiškimais.
+
+9. Konkurencijos taryba neatskleidžia jai pateiktų prašymų atleisti nuo baudos šio įstatymo 38 straipsnio 1 dalies pagrindu ir šio įstatymo 37 straipsnio 2 dalyje nurodytų tyrimo metu pateiktų rašytinių pripažinimo pareiškimų dėl kitų, negu šio straipsnio 8 dalyje nurodytų, pažeidimų. Šiuos prašymus ir pareiškimus Konkurencijos taryba atskleidžia tik:
+
+1) ūkio subjektams, įtariamiems ar Konkurencijos tarybos nutarimu pripažintiems dalyvavusiais tame pačiame pažeidime kaip ir prašymą atleisti nuo baudos ar pripažinimo pareiškimą pateikęs ūkio subjektas, šio įstatymo 29 straipsnio 2 dalyje numatytos teisės į gynybą įgyvendinimo tvarka ir tikslais, ir teismui, kai Konkurencijos tarybos nutarimas apskundžiamas šio įstatymo 33 straipsnio 1 dalies pagrindu;
+
+2) teismui, kuris, įvertinęs šio įstatymo 53 straipsnio 1 ir 2 dalyse numatytas aplinkybes, nusprendžia išreikalauti šiuos dokumentus žalos atlyginimo bylose.
+
+10. Šio straipsnio 8 ir 9 dalyse nustatyti ribojimai taikomi tik šio įstatymo 38 straipsnio 1 dalies pagrindu pateiktiems prašymams atleisti nuo baudos ir šio įstatymo 37 straipsnio 2 dalyje nurodytiems tyrimo metu pateiktiems rašytiniams pripažinimo pareiškimams, bet ne kartu su šiais dokumentais teikiamiems įrodymams.
+
+11. Konkurencijos taryba nedaro šio įstatymo 38 straipsnio 1 dalies pagrindu pateiktų prašymų atleisti nuo baudos ir šio įstatymo 37 straipsnio 2 dalyje nurodytų tyrimo metu pateiktų rašytinių pripažinimo pareiškimų kopijų, išskyrus kopijų darymą teismui šio straipsnio 8 ir 9 dalyse numatytais atvejais.
+
+12. Asmenys teisę susipažinti su Konkurencijos tarybos turimais dokumentais ir kita informacija įgyja ne anksčiau, negu priimamas galutinis Konkurencijos tarybos nutarimas ar kitoks sprendimas dėl nagrinėjamo klausimo. Ši teisė neapima dokumentų ir kitos informacijos, su kuria asmenys neturi teisės susipažinti remiantis šiuo ir kitais įstatymais ar kitais teisės aktais, reglamentuojančiais atskirų rūšių dokumentų ir kitos informacijos apsaugą.
 
 V SKYRIUS
 KONKURENCIJOS TARYBOS ATLIEKAMO ŠIO ĮSTATYMO PAŽEIDIMŲ TYRIMO PROCEDŪRA
 
-PIRMasis skirsnis
+PIRMASIS SKIRSNIS
 KONKURENCIJOS TARYBOS ATLIEKAMAS ŠIO ĮSTATYMO PAŽEIDIMO TYRIMAS
 
 22 straipsnis. Konkurencijos tarybos tiriami pažeidimai
@@ -470,16 +497,14 @@ KONKURENCIJOS TARYBOS ATLIEKAMAS ŠIO ĮSTATYMO PAŽEIDIMO TYRIMAS
 5) nesąžiningą konkurenciją šio įstatymo 16 straipsnio 4 dalyje numatytais atvejais;
 
 6) pažeidimus, kai nurodymai pateikti informaciją nevykdomi ar vykdomi ne laiku, pateikiama neteisinga ar ne visa informacija, šio įstatymo numatytais atvejais informacija nepateikiama nustatytu laiku, pažeidžiamas ar nuplėšiamas antspaudas, uždėtas pagal šio įstatymo 25 straipsnio 1 dalies 4 punktą, kliudoma Konkurencijos tarybos pareigūnams atlikti tyrimą arba nevykdomi Konkurencijos tarybos nutarimais paskirtos sankcijos ar įpareigojimai, taip pat ūkio subjektų prisiimti įsipareigojimai pagal šio įstatymo 28 straipsnio 3 dalies 2 punktą.
-Straipsnio punkto pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 2. Tyrimą atlieka Konkurencijos tarybos įgalioti jos administracijos darbuotojai (toliau – Konkurencijos tarybos įgalioti pareigūnai).
 
 3. Apie šiame skyriuje nurodytus Konkurencijos tarybos priimtus nutarimus dėl šio įstatymo pažeidimų tyrimo pranešama pareiškėjams ir pažeidimu įtariamiems subjektams per Konkurencijos tarybos darbo reglamente nustatytus terminus.
 
-4. Konkurencijos tarybos nutarimai dėl šio įstatymo pažeidimų tyrimo Konkurencijos tarybos nutarimu gali būti laikomi konfidencialiais tol, kol išnyksta grėsmė tyrimo eigai, bet ne ilgiau kaip iki bus atliktas bet kuris iš šio įstatymo 25 straipsnio 1 dalies 1, 2, 3, 4, 5, 7 ar 8 punkte numatytų veiksmų dėl šio įstatymo pažeidimu įtariamų ūkio subjektų.
+4. Konkurencijos tarybos nutarimai dėl šio įstatymo pažeidimų tyrimo Konkurencijos tarybos nutarimu gali būti laikomi konfidencialiais tol, kol išnyksta grėsmė tyrimo eigai, bet ne ilgiau, kaip iki bus atliktas bet kuris iš šio įstatymo 25 straipsnio 1 dalies 1, 2, 3, 4, 5, 7 ar 8 punkte numatytų veiksmų dėl šio įstatymo pažeidimu įtariamų ūkio subjektų.
 
-5. Atskiroms Konkurencijos tarybos kompetencijai priskirtų tirti ir nagrinėti įstatymų pažeidimų rūšims Konkurencijos taryba turi teisę nustatyti atskirą tyrimo ir nagrinėjimo tvarką, kiek tai neprieštarauja įstatymuose ir kituose teisės aktuose nustatytiems reikalavimams.
+5. Atskiroms Konkurencijos tarybos kompetencijai priskirtų tirti ir nagrinėti šio įstatymo, Mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo, Reklamos įstatymo ir kitų įstatymų, kurių laikymosi priežiūrą vykdo Konkurencijos taryba, pažeidimų rūšims Konkurencijos taryba turi teisę nustatyti atskirą tyrimo ir nagrinėjimo tvarką, kiek tai neprieštarauja šių įstatymų nuostatoms.
 
 23 straipsnis. Iniciatyvos teisė pradėti šio įstatymo pažeidimo tyrimą
 
@@ -549,7 +574,7 @@ Straipsnio punkto pakeitimai:
 
 10) tyrimui atlikti pasitelkti specialistų ir ekspertų;
 
-11) laikydamiesi įstatymų nustatytos tvarkos, tyrimo metu naudoti technines priemones;
+11) tyrimo metu naudoti technines priemones;
 
 12) užfiksuoti faktines aplinkybes;
 
@@ -563,7 +588,7 @@ Straipsnio punkto pakeitimai:
 
 5. Konkurencijos tarybos įgalioti pareigūnai, įgyvendindami jiems šio įstatymo ir Konkurencijos tarybos suteiktas teises, tyrimo veiksmus įformina raštu – surašo dokumentus (aktus, protokolus, reikalavimus ir pan.). Šių dokumentų formą ir pildymo tvarką nustato Konkurencijos taryba.
 
-6. Konkurencijos tarybos įgaliotų pareigūnų reikalavimai atliekant šio straipsnio 1 dalyje nurodytus veiksmus yra privalomi. Už šių reikalavimų nevykdymą taikomos įstatymų nustatytos sankcijos.
+6. Konkurencijos tarybos įgaliotų pareigūnų reikalavimai atliekant šio straipsnio 1 dalyje nurodytus veiksmus yra privalomi. Už šių reikalavimų nevykdymą taikomos šiame įstatyme ir Administracinių nusižengimų kodekse nustatytos sankcijos.
 
 7. Tyrimą atliekantys Konkurencijos tarybos įgalioti pareigūnai raštu įspėja paaiškinimus duodančius asmenis apie atsakomybę už melagingos informacijos suteikimą arba už atsisakymą suteikti informaciją Konkurencijos tarybai.
 
@@ -577,12 +602,7 @@ Straipsnio punkto pakeitimai:
 
 2) gavusi Vilniaus apygardos administracinio teismo leidimą, įpareigoti ūkio subjektus ar viešojo administravimo subjektus atlikti tam tikrus veiksmus, jeigu jų neatlikimas padarytų kitiems ūkio subjektams ar visuomenės interesams esminės žalos ar atsirastų nepataisomų pasekmių.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
-
 3. Prieš priimdama nutarimą taikyti laikinąsias priemones, Konkurencijos taryba ūkio subjektui ar viešojo administravimo subjektui, įtariamam pažeidus šį įstatymą, turi suteikti galimybę per nustatytą terminą duoti paaiškinimus.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 4. Konkurencijos tarybos nutarimas taikyti laikinąsias priemones gali būti skundžiamas Vilniaus apygardos administraciniam teismui per vieną mėnesį nuo jo priėmimo dienos. Skundo padavimas laikinųjų priemonių taikymo nesustabdo.
 
@@ -591,8 +611,6 @@ Straipsnio dalies pakeitimai:
 1. Konkurencijos tarybai priėmus nutarimą dėl tyrimo veiksmų, numatytų šio įstatymo 25 straipsnio 2 dalyje, arba dėl laikinųjų priemonių taikymo pagal šio įstatymo 26 straipsnio 2 dalies 2 punktą, arba dėl ūkinės veiklos apribojimų pagal šio įstatymo 35 straipsnio 2 dalį, Konkurencijos tarybos įgaliotas pareigūnas pateikia Vilniaus apygardos administraciniam teismui prašymą dėl teismo leidimo atlikti šiuos veiksmus, taikyti laikinąsias priemones ar ūkinės veiklos apribojimus išdavimo.
 
 2. Prašyme turi būti nurodytas ūkio subjekto ar viešojo administravimo subjekto pavadinimas, įtariamų pažeidimų pobūdis ir numatomi tyrimo veiksmai, taikytinos laikinosios priemonės arba ūkinės veiklos apribojimai.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 3. Prašymą dėl teismo leidimo atlikti tyrimo veiksmus, taikyti laikinąsias priemones arba ūkinės veiklos apribojimus išdavimo išnagrinėja Vilniaus apygardos administracinio teismo teisėjas ir priima motyvuotą nutartį prašymą patenkinti arba atmesti.
 
@@ -616,7 +634,7 @@ Straipsnio dalies pakeitimai:
 
 1) tyrimo metu paaiškėja, kad teisės pažeidimo nėra;
 
-2) veiksmai nepadarė esminės žalos įstatymų saugomiems interesams, o ūkio subjektas, įtariamas pažeidęs įstatymą, geranoriškai nutraukė veiksmus ir pateikė Konkurencijos tarybai rašytinį įsipareigojimą tokių veiksmų neatlikti ar atlikti veiksmus, šalinančius įtariamą pažeidimą ar sudarančius prielaidas jo išvengti ateityje;
+2) veiksmai nepadarė esminės žalos šio įstatymo saugomiems interesams, o ūkio subjektas, įtariamas pažeidęs įstatymą, geranoriškai nutraukė veiksmus ir pateikė Konkurencijos tarybai rašytinį įsipareigojimą tokių veiksmų neatlikti ar atlikti veiksmus, šalinančius įtariamą pažeidimą ar sudarančius prielaidas jo išvengti ateityje;
 
 3) tyrimo metu paaiškėja arba atsiranda šio įstatymo 24 straipsnio 4 dalyje nurodytos aplinkybės.
 
@@ -626,14 +644,14 @@ Straipsnio dalies pakeitimai:
 
 6. Konkurencijos tarybos nutarimai, priimti pagal šio straipsnio 3 dalies 2 punktą, skelbiami Konkurencijos tarybos interneto svetainėje.
 
-ANTRasis skirsnis
+ANTRASIS SKIRSNIS
 PROCEDŪROS DALYVIŲ IŠKLAUSYMAS KONKURENCIJOS TARYBOJE IR KONKURENCIJOS TARYBOS NUTARIMO DĖL ŠIO ĮSTATYMO PAŽEIDIMO PRIĖMIMAS
 
 29 straipsnis. Pranešimas apie tyrimo išvadas ir procedūros dalyvių išklausymas
 
 1. Baigus tyrimą, pareiškėjui, pažeidimu įtariamam subjektui (toliau – procedūros dalyviai), Konkurencijos tarybos sprendimu ir kitiems suinteresuotiems ūkio subjektams ar viešojo administravimo subjektams (toliau – kiti suinteresuoti asmenys) raštu pateikiamos tyrimo išvados ir pasiūloma per Konkurencijos tarybos nustatytą protingą terminą raštu pateikti savo paaiškinimus dėl jų.
 
-2. Baigus tyrimą, procedūros dalyviams taip pat sudaroma galimybė susipažinti su tyrimo bylos medžiaga, išskyrus dokumentus, kuriuose yra valstybės ar tarnybos paslapčių arba kito ūkio subjekto komercinių paslapčių. Norint susipažinti su dokumentais, kuriuose yra kito ūkio subjekto komercinių paslapčių, būtina gauti ūkio subjekto, su kurio komercines paslaptis sudarančiais dokumentais norima susipažinti, sutikimą. Susipažinimui su informacija, kurią Konkurencijos tarybai pateikė ūkio subjektas šio įstatymo 38 straipsnio 1 dalies pagrindu, mutatis mutandis taikomi šio įstatymo 38 straipsnio 3 dalyje numatyti apribojimai.
+2. Baigus tyrimą, procedūros dalyviams taip pat sudaroma galimybė susipažinti su tyrimo bylos medžiaga, išskyrus dokumentus, kuriuose yra valstybės ar tarnybos paslapčių arba kito ūkio subjekto komercinių paslapčių. Norint susipažinti su dokumentais, kuriuose yra kito ūkio subjekto komercinių paslapčių, būtina gauti ūkio subjekto, su kurio komercines paslaptis sudarančiais dokumentais norima susipažinti, sutikimą. Susipažinimui su informacija, kurią Konkurencijos tarybai pateikė ūkio subjektas šio įstatymo 38 straipsnio 1 dalies pagrindu ar šio įstatymo 37 straipsnio 2 dalyje nurodytu tyrimo metu pateiktu rašytiniu pripažinimo pareiškimu, taikomi šio įstatymo 21 straipsnio 8–11 dalyse numatyti apribojimai.
 
 3. Prieš Konkurencijos tarybai priimant nutarimą dėl šio įstatymo pažeidimo, procedūros dalyviai ir kiti suinteresuoti asmenys turi teisę duoti paaiškinimus ir būti išklausyti per Konkurencijos tarybos posėdį. Apie posėdžio vietą ir laiką jiems turi būti iš anksto pranešta Lietuvos Respublikos civilinio proceso kodekso (toliau – Civilinio proceso kodeksas) nustatyta tvarka. Apie numatomą posėdį Konkurencijos taryba turi teisę pranešti per visuomenės informavimo priemones ar savo interneto svetainėje.
 
@@ -656,8 +674,6 @@ PROCEDŪROS DALYVIŲ IŠKLAUSYMAS KONKURENCIJOS TARYBOJE IR KONKURENCIJOS TARYBO
 2. Konkurencijos tarybos nutarime turi būti nurodytos šio įstatymo pažeidimo aplinkybės, procedūros dalyvių ir kitų suinteresuotų asmenų paaiškinimai, pateikti Konkurencijos tarybai, bei jų įvertinimas, priimto nutarimo motyvai ir teisinis pagrindas.
 
 3. Konkurencijos tarybos nutarimas turi remtis tik tomis tyrimo išvadomis ir faktinėmis aplinkybėmis, dėl kurių ūkio subjektas ar viešojo administravimo subjektas, įtariamas šio įstatymo pažeidimu, turėjo galimybę duoti paaiškinimus šio įstatymo 29 straipsnyje nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 4. Šiame straipsnyje numatytus Konkurencijos tarybos nutarimus, išskyrus nurodytą šio straipsnio 1 dalies 4 punkte, gali pakeisti arba panaikinti tik teismas.
 
@@ -667,7 +683,7 @@ Straipsnio dalies pakeitimai:
 
 2. Šio įstatymo 30 straipsnyje nurodyti Konkurencijos tarybos nutarimai skelbiami Konkurencijos tarybos interneto svetainėje.
 
-TREČIasis skirsnis
+TREČIASIS SKIRSNIS
 KONKURENCIJOS TARYBOS IR JOS ĮGALIOTŲ PAREIGŪNŲ SPRENDIMŲ IR VEIKSMŲ APSKUNDIMAS
 
 32 straipsnis. Konkurencijos tarybos įgaliotų pareigūnų ir kitų darbuotojų veiksmų ir priimtų sprendimų apskundimas
@@ -678,18 +694,15 @@ KONKURENCIJOS TARYBOS IR JOS ĮGALIOTŲ PAREIGŪNŲ SPRENDIMŲ IR VEIKSMŲ APSKU
 
 3. Jeigu skundą padavę ūkio subjektai ar kiti asmenys nesutinka su Konkurencijos tarybos sprendimu arba jeigu Konkurencijos taryba nepriėmė nutarimo per dešimt dienų, jie turi teisę paduoti skundą Vilniaus apygardos administraciniam teismui. Skundo padavimas procedūros dėl šio įstatymo pažeidimo nesustabdo.
 
-4. Šiame straipsnyje nustatyta apskundimo tvarka mutatis mutandis taikoma Konkurencijos tarybos darbuotojų priimtiems sprendimams ir atliktiems veiksmams šio įstatymo II skyriaus trečiajame skirsnyje atliekamos koncentracijos priežiūros metu ir kitais atvejais, kai tokie veiksmai ir sprendimai yra susiję su Konkurencijos tarybai šiuo įstatymu ir kitais įstatymais priskirtų funkcijų atlikimu.
+4. Šiame straipsnyje nustatyta apskundimo tvarka mutatis mutandis taikoma Konkurencijos tarybos darbuotojų priimtiems sprendimams ir atliktiems veiksmams šio įstatymo II skyriaus trečiajame skirsnyje atliekamos koncentracijos priežiūros metu ir kitais atvejais, kai tokie veiksmai ir sprendimai yra susiję su Konkurencijos tarybai šiuo įstatymu, Mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymu, Reklamos įstatymu ir kitais įstatymais, kurių laikymosi priežiūrą vykdo Konkurencijos taryba, priskirtų funkcijų atlikimu.
 
 33 straipsnis. Konkurencijos tarybos nutarimų apskundimas
 
 1. Ūkio subjektai, taip pat kiti asmenys, manantys, kad buvo pažeistos jų šiuo įstatymu ginamos teisės, turi teisę Konkurencijos tarybos nutarimus, kuriais užkertama tolesnė šio įstatymo pažeidimo tyrimo eiga ar kuriais baigiamas pranešimo apie koncentraciją nagrinėjimas, apskųsti Vilniaus apygardos administraciniam teismui. Šio įstatymo 30 straipsnyje numatytus Konkurencijos tarybos nutarimus, išskyrus šio įstatymo 30 straipsnio 1 dalies 4 punkte nurodytą Konkurencijos tarybos nutarimą, turi teisę apskųsti procedūros dalyviai ir kiti suinteresuoti asmenys, nurodyti šio įstatymo 29 straipsnio 1 dalyje.
 
-2. Skundas paduodamas raštu ne vėliau kaip per dvidešimt dienų nuo Konkurencijos tarybos nutarimo įteikimo dienos arba, jeigu nutarimas turi būti paskelbtas Konkurencijos tarybos interneto svetainėje, – nuo paskelbimo dienos.
+2. Skundas paduodamas raštu ne vėliau kaip per dvidešimt dienų nuo Konkurencijos tarybos nutarimo įteikimo dienos arba, jeigu nutarimas turi būti paskelbtas Konkurencijos tarybos interneto svetainėje, – nuo nutarimo paskelbimo dienos.
 
 3. Skundo padavimas dėl Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui paskirta bauda, sustabdo baudos ir palūkanų priverstinį išieškojimą iki teismo sprendimo įsiteisėjimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XII-743](../../pakeitimai/2013/XII-743.md), 2013-12-23, paskelbta TAR 2014-01-07, i. k. 2014-00064
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 34 straipsnis. Teismo sprendimas
 
@@ -704,29 +717,24 @@ Teismas, išnagrinėjęs skundą dėl Konkurencijos tarybos nutarimo, priima vie
 4) pakeisti nutarimą dėl koncentracijos, sankcijų arba laikinųjų priemonių taikymo.
 
 VI SKYRIUS
-ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
+ATSAKOMYBĖ UŽ KONKURENCIJOS TEISĖS PAŽEIDIMUS
+
+PIRMASIS SKIRSNIS
+ADMINISTRACINĖ ATSAKOMYBĖ
 
 35 straipsnis. Ūkio subjektams ir viešojo administravimo subjektams taikomos sankcijos
-Pakeistas straipsnio pavadinimas:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 1. Konkurencijos taryba, nustačiusi, kad ūkio subjektai ar viešojo administravimo subjektai atliko šio įstatymo draudžiamus veiksmus ar padarė kitus šio įstatymo pažeidimus, vadovaudamasi objektyvumo ir proporcingumo principais, turi teisę:
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 1) įpareigoti ūkio subjektus nutraukti neteisėtą veiklą, atlikti veiksmus, atkuriančius ankstesnę padėtį ar pašalinančius pažeidimo pasekmes, įskaitant įpareigojimą nutraukti, pakeisti ar sudaryti sutartis, taip pat nustatyti šių įpareigojimų įvykdymo terminus ir sąlygas;
 
 2) įpareigoti ūkio subjektus ar kontroliuojančius asmenis, įvykdžiusius koncentraciją, dėl kurios buvo sukurta ar sustiprinta dominuojanti padėtis arba itin apribota konkurencija atitinkamoje rinkoje, nepranešus Konkurencijos tarybai ar negavus Konkurencijos tarybos leidimo, taip pat šio įstatymo 14 straipsnio 2 dalyje numatytais atvejais atlikti veiksmus, atkuriančius ankstesnę padėtį arba pašalinančius koncentracijos pasekmes, įskaitant įpareigojimus parduoti įmonę ar jos dalį, ūkio subjekto turtą ar jo dalį, akcijas ar jų dalį, reorganizuoti įmonę, nutraukti ar pakeisti sutartis, taip pat nustatyti šių įpareigojimų įvykdymo terminus ir sąlygas;
 
-3) viešojo administravimo subjektui nurodyti per nustatytą terminą pakeisti ar panaikinti teisės aktus, kitus šio įstatymo 4 straipsnio reikalavimams prieštaraujančius sprendimus, ar atlikti kitus šio įstatymo 4 straipsnio pažeidimą šalinančius veiksmus;
-Papildyta straipsnio punktu:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
+3) viešojo administravimo subjektui nurodyti per nustatytą terminą pakeisti ar panaikinti teisės aktus, kitus šio įstatymo 4 straipsnyje nurodytiems reikalavimams prieštaraujančius sprendimus, ar atlikti kitus šio įstatymo 4 straipsnio pažeidimą šalinančius veiksmus;
 
 4) skirti ūkio subjektams ir viešojo administravimo subjektams šiame įstatyme nustatytas pinigines baudas.
-Straipsnio punkto pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
-2. Gavusi Vilniaus apygardos administracinio teismo leidimą, Konkurencijos taryba nutarimu ūkio subjektams, nevykdantiems paskirtų sankcijų, nurodytų šio straipsnio 1 dalyje, gali nustatyti ūkinės veiklos apribojimus: laikinai sustabdyti eksporto ir importo operacijas, bankines operacijas, leidimo (licencijos) verstis atitinkama veikla galiojimą. Konkurencijos tarybos nutarimai yra privalomi institucijoms, galinčioms taikyti tokius apribojimus, ir turi būti vykdomi nedelsiant. Apribojimai panaikinami, kai įvykdomos Konkurencijos tarybos paskirtos sankcijos.
+2. Gavusi Vilniaus apygardos administracinio teismo leidimą, Konkurencijos taryba nutarimu ūkio subjektams, nevykdantiems paskirtų sankcijų, nurodytų šio straipsnio 1 dalyje, gali nustatyti ūkinės veiklos apribojimus: laikinai sustabdyti eksporto ir importo operacijas, bankines operacijas, leidimo (licencijos) verstis atitinkama veikla galiojimą. Konkurencijos tarybos nutarimai yra privalomi institucijoms, galinčioms taikyti tokius apribojimus, ir turi būti vykdomi nedelsiant. Apribojimai panaikinami Konkurencijos tarybos sprendimu, kai Konkurencijos taryba nustato, kad paskirtos sankcijos yra įvykdytos.
 
 3. Sankcijos ūkio subjektams už šio įstatymo pažeidimus gali būti taikomos ne vėliau kaip per penkerius metus nuo pažeidimo padarymo dienos, o kai yra tęstinis ar trunkamasis pažeidimas, – nuo paskutinių veiksmų atlikimo ar nutraukimo dienos.
 
@@ -749,66 +757,52 @@ Straipsnio punkto pakeitimai:
 4. Už Konkurencijos tarybos įpareigojimų nutraukti neteisėtą veiklą, atlikti veiksmus, atkuriančius ankstesnę padėtį ar pašalinančius pažeidimo pasekmes, nevykdymą arba vykdymą ne laiku, už nurodymų pateikti informaciją vykdymą ne laiku, už prisiimtų įsipareigojimų nesilaikymą šio įstatymo numatytais atvejais ūkio subjektams gali būti skiriama piniginė bauda už kiekvieną pažeidimo vykdymo (tęsimo) dieną iki 5 procentų vidutinių dienos bendrųjų pajamų praėjusiais ūkiniais metais.
 
 5. Už informacijos, reikalingos tyrimui atlikti, nepateikimą, taip pat ne visos ar neteisingos informacijos pateikimą viešojo administravimo subjektams gali būti skiriama piniginė bauda iki šešių tūkstančių eurų.
-Papildyta straipsnio dalimi:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 6. Už per Konkurencijos tarybos nustatytą arba šio įstatymo 39 straipsnio 5 dalies pagrindu pratęstą terminą šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytų įpareigojimų neįvykdymą viešojo administravimo subjektams gali būti skiriama piniginė bauda iki šešių šimtų eurų už kiekvieną pažeidimo vykdymo dieną po termino įvykdyti įpareigojimus pašalinti pažeidimą pabaigos.
-Papildyta straipsnio dalimi:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 7. Už šio įstatymo 4 straipsnio pažeidimus viešojo administravimo subjektams gali būti skiriama piniginė bauda iki 0,5 procento viešojo administravimo subjekto metinio biudžeto einamaisiais metais ir kitų praėjusiais metais gautų bendrųjų metinių pajamų, bet ne daugiau negu šešiasdešimt tūkstančių eurų.
-Papildyta straipsnio dalimi:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 37 straipsnis. Baudų skyrimas ir jų dydžio nustatymas
 
 1. Skiriamos ūkio subjektams ir viešojo administravimo subjektams baudos diferencijuojamos atsižvelgiant į:
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 1) pažeidimo pavojingumą;
 
 2) pažeidimo trukmę;
 
 3) ūkio subjekto ir viešojo administravimo subjekto atsakomybę lengvinančias ar sunkinančias aplinkybes;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
 4) kiekvieno ūkio subjekto įtaką pažeidimo padarymui, kai pažeidimą padaro keli ūkio subjektai;
 
 5) ūkio subjekto prekių, tiesiogiai ir netiesiogiai susijusių su pažeidimu, pardavimų vertę.
 
-2. Atsakomybę lengvinančiomis aplinkybėmis laikoma tai, kad ūkio subjektai ar viešojo administravimo subjektai, padarę pažeidimą, savo noru užkirto kelią žalingoms pažeidimo pasekmėms, padėjo Konkurencijos tarybai tyrimo metu, atlygino nuostolius, pašalino padarytą žalą, savo valia nutraukė pažeidimą, neatliko konkurenciją ribojančių veiksmų, pripažino Konkurencijos tarybos atlikto tyrimo metu nustatytas esmines aplinkybes, taip pat tai, kad pažeidimą sudarantis elgesys buvo nulemtas valdžios institucijų veiksmų ir ūkio subjekto finansinė padėtis yra labai sunki.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
+2. Atsakomybę lengvinančiomis aplinkybėmis laikoma tai, kad ūkio subjektai ar viešojo administravimo subjektai, padarę pažeidimą, savo noru užkirto kelią žalingoms pažeidimo pasekmėms; padėjo Konkurencijos tarybai tyrimo metu; atlygino nuostolius; pašalino padarytą žalą; savo valia nutraukė pažeidimą; neatliko konkurenciją ribojančių veiksmų; Konkurencijos tarybai tyrimo metu pateikdami rašytinį pripažinimo pareiškimą pripažino pažeidimą ir numatytą baudą, taip sudarydami sąlygas efektyviau atlikti tyrimą; pripažino Konkurencijos tarybos baigto tyrimo metu nustatytas esmines aplinkybes; taip pat tai, kad pažeidimą sudarantį elgesį nulėmė valdžios institucijų veiksmai; ūkio subjekto finansinė padėtis yra labai sunki.
 
 3. Atsakomybę sunkinančiomis aplinkybėmis laikoma tai, kad ūkio subjektai ar viešojo administravimo subjektai kliudė atlikti tyrimą, slėpė padarytą pažeidimą, tęsė pažeidimą nepaisydami Konkurencijos tarybos įpareigojimo nutraukti neteisėtus veiksmus arba pakartotinai per septynerius metus padarė pažeidimą, už kurį ūkio subjektams ar viešojo administravimo subjektams jau buvo paskirtos šiame įstatyme numatytos sankcijos.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 
-4. Vyriausybė nutarimu patvirtina baudų dydžio nustatymo tvarkos aprašą.
+4. Vyriausybė patvirtina baudų dydžio nustatymo tvarkos aprašą.
 
 38 straipsnis. Atleidimas nuo baudos
 
-1. Ūkio subjektas, kuris yra draudžiamo konkurentų susitarimo dalyvis arba yra draudžiamo nekonkurentų susitarimo dėl tiesioginio ar netiesioginio kainų nustatymo (fiksavimo), nurodyto šio įstatymo 5 straipsnio 1 dalies 1 punkte, dalyvis, pateikęs Konkurencijos tarybai visą informaciją apie tokį susitarimą, atleidžiamas nuo baudos, numatytos už šį pažeidimą, jeigu yra visos šios sąlygos:
+1. Ūkio subjektas, kuris yra draudžiamo konkurentų susitarimo dalyvis arba yra draudžiamo nekonkurentų susitarimo dėl tiesioginio ar netiesioginio kainų nustatymo (fiksavimo), nurodyto šio įstatymo 5 straipsnio 1 dalies 1 punkte, dalyvis, prašyme atleisti nuo baudos pateikęs Konkurencijos tarybai visą informaciją apie tokį susitarimą, atleidžiamas nuo baudos, numatytos už šį pažeidimą, jeigu yra visos šios sąlygos:
 
-1) ūkio subjektas pateikė informaciją iki šio susitarimo tyrimo pradžios;
+1) ūkio subjektas prašyme atleisti nuo baudos pateikė informaciją iki šio susitarimo tyrimo pradžios;
 
-2) ūkio subjektas yra pirmasis iš draudžiamo susitarimo dalyvių, pateikęs tokią informaciją;
+2) ūkio subjektas yra pirmasis iš draudžiamo susitarimo dalyvių, prašyme atleisti nuo baudos pateikęs tokią informaciją;
 
-3) ūkio subjektas pateikia visą jam žinomą informaciją apie draudžiamą susitarimą ir bendradarbiauja su Konkurencijos taryba atliekant tyrimą;
+3) ūkio subjektas prašyme atleisti nuo baudos pateikia visą jam žinomą informaciją apie draudžiamą susitarimą ir kartu su prašymu atleisti nuo baudos pateikia šiame prašyme nurodytas aplinkybes patvirtinančius įrodymus;
 
-4) ūkio subjektas nebuvo draudžiamo susitarimo iniciatorius ir neskatino kitų ūkio subjektų dalyvauti tokiame susitarime.
+4) ūkio subjektas bendradarbiauja su Konkurencijos taryba atliekant tyrimą;
+
+5) ūkio subjektas nebuvo draudžiamo susitarimo iniciatorius ir neskatino kitų ūkio subjektų dalyvauti tokiame susitarime.
 
 2. Konkurencijos taryba, baigusi tyrimą ir priimdama galutinį nutarimą dėl šio įstatymo pažeidimo, sprendžia, ar buvo laikomasi šiame straipsnyje nurodytų sąlygų, kad būtų galima atleisti ūkio subjektą nuo baudos. Reikalavimus, taikomus prašymams atleisti nuo baudos šiame straipsnyje nurodytais pagrindais, jų pateikimo ir nagrinėjimo tvarką nustato Konkurencijos taryba.
-
-3. Šio straipsnio 1 dalyje nurodyta informacija, kurią pateikė ūkio subjektas, Konkurencijos tarybos pripažintas tenkinančiu šio straipsnio 1 dalyje nurodytas sąlygas, be ją pateikusio ūkio subjekto sutikimo gali būti teikiama susipažinti tik šio įstatymo 29 straipsnio 2 dalyje ir 33 straipsnio 1 dalyje numatytos teisės į gynybą įgyvendinimo tvarka ir tikslais ir tik tiems ūkio subjektams, kurie yra įtariami ar Konkurencijos tarybos nutarimu pripažinti dalyvavusiais tame pačiame susitarime, kaip ir šią informaciją pateikęs ūkio subjektas. Kitiems asmenims ar kitais tikslais su šia informacija negali būti leista susipažinti ar ją perduoti. Šios informacijos kopijos, nuorašai ir išrašai nedaromi. Ši informacija gali būti teikiama tik teisėsaugos institucijoms įstatymų joms priskirtoms funkcijoms atlikti.
 
 39 straipsnis. Ūkio subjektams ir viešojo administravimo subjektams paskirtų sankcijų vykdymas
 
 1. Ūkio subjektas ar viešojo administravimo subjektas Konkurencijos tarybos paskirtą baudą privalo sumokėti į valstybės biudžetą ne vėliau kaip per tris mėnesius nuo nutarimo paskelbimo Konkurencijos tarybos interneto svetainėje dienos.
 
-2. Ūkio subjektui ar viešojo administravimo subjektui nesumokėjus baudos per šio straipsnio 1 dalyje nustatytą terminą, skaičiuojamos Lietuvos Respublikos civilinio kodekso 6.210 straipsnio 2 dalyje nustatyto dydžio palūkanos. Palūkanos pradedamos skaičiuoti nuo kitos dienos po to, kai sueina šio straipsnio 1 dalyje nustatytas terminas. Palūkanos yra skaičiuojamos kiekvieną dieną ir baigiamos skaičiuoti tą dieną, kai bauda sumokama į valstybės biudžetą, bet ne ilgiau kaip 180 dienų. Šis 180 dienų terminas pratęsiamas tiek, kiek laiko, suėjus šio straipsnio 1 dalyje nustatytam terminui, buvo sustabdytas baudos ir palūkanų priverstinis išieškojimas. Palūkanos neskaičiuojamos šio straipsnio 4 dalyje nustatytu baudos ar jos dalies mokėjimo atidėjimo laikotarpiu.
+2. Ūkio subjektui ar viešojo administravimo subjektui nesumokėjus baudos per šio straipsnio 1 dalyje nustatytą terminą, skaičiuojamos Civilinio kodekso 6.210 straipsnio 2 dalyje nustatyto dydžio palūkanos. Palūkanos pradedamos skaičiuoti nuo kitos dienos po to, kai sueina šio straipsnio 1 dalyje nustatytas terminas. Palūkanos yra skaičiuojamos kiekvieną dieną ir baigiamos skaičiuoti tą dieną, kai bauda sumokama į valstybės biudžetą, bet ne ilgiau kaip 180 dienų. Šis 180 dienų terminas pratęsiamas tiek, kiek laiko, suėjus šio straipsnio 1 dalyje nustatytam terminui, buvo sustabdytas baudos ir palūkanų priverstinis išieškojimas. Palūkanos neskaičiuojamos šio straipsnio 4 dalyje nustatytu baudos ar jos dalies mokėjimo atidėjimo laikotarpiu.
 
 3. Jeigu ūkio subjektas ar viešojo administravimo subjektas sumoka baudą, o įsiteisėjusiu teismo sprendimu ūkio subjektui ar viešojo administravimo subjektui Konkurencijos tarybos paskirta bauda sumažinama arba panaikinama, permokėta piniginė suma įskaitoma arba grąžinama ūkio subjektui ar viešojo administravimo subjektui mutatis mutandis vadovaujantis Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta mokesčių permokų įskaitymo arba grąžinimo tvarka.
 
@@ -816,19 +810,13 @@ Straipsnio dalies pakeitimai:
 
 5. Ūkio subjektas ar viešojo administravimo subjektas privalo įvykdyti jam pagal šio įstatymo 35 straipsnio 1 dalį skirtus Konkurencijos tarybos nutarime numatytus įpareigojimus nustatytomis sąlygomis ir terminais. Motyvuotu ūkio subjekto ar viešojo administravimo subjekto prašymu Konkurencijos taryba turi teisę įpareigojimų įvykdymo terminą atidėti iki dvigubai ilgesnio termino, negu buvo numatytas nutarime, jeigu įvykdyti nustatytų įpareigojimų laiku ūkio subjektas ar viešojo administravimo subjektas negali dėl objektyvių priežasčių.
 
-6. Ūkio subjekto ar viešojo administravimo subjekto nesumokėta bauda ir palūkanos išieškomi į valstybės biudžetą. Konkurencijos tarybos sprendimas dėl priverstinio baudos ir palūkanų išieškojimo yra vykdomasis dokumentas, kuris pateikiamas vykdyti antstoliui Civilinio proceso kodekso nustatyta tvarka ne vėliau kaip per vienerius metus nuo Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui skirta bauda, priėmimo dienos. Šis terminas pratęsiamas tiek laiko, kiek buvo atidėtas baudos mokėjimas ir sustabdytas baudos ir palūkanų priverstinis išieškojimas.
+6. Ūkio subjekto ar viešojo administravimo subjekto nesumokėta bauda ir palūkanos išieškomi į valstybės biudžetą. Konkurencijos tarybos sprendimas dėl priverstinio baudos ir palūkanų išieškojimo yra vykdomasis dokumentas, kuris pateikiamas vykdyti antstoliui Civilinio proceso kodekso nustatyta tvarka ne vėliau kaip per vienus metus nuo Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui skirta bauda, priėmimo dienos. Šis terminas pratęsiamas tiek laiko, kiek buvo atidėtas baudos mokėjimas ir sustabdytas baudos ir palūkanų priverstinis išieškojimas.
 
 7. Jeigu viešojo administravimo subjektas neįvykdo per Konkurencijos tarybos nustatytą arba šio straipsnio 5 dalies pagrindu pratęstą terminą šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodyto įpareigojimo, Konkurencijos taryba turi teisę per 20 dienų nuo termino įpareigojimui įvykdyti pabaigos kreiptis į administracinį teismą Administracinių bylų teisenos įstatymo nustatyta tvarka, prašydama panaikinti Konkurencijos įstatymo 4 straipsniui prieštaraujantį viešojo administravimo subjekto teisės aktą ar kitokį sprendimą ar pažeidimą pašalinti kitu būdu. Šiuos Konkurencijos tarybos prašymus pirmąja instancija nagrinėja Vilniaus apygardos administracinis teismas.
 
-Straipsnio pakeitimai:
-[Nr. XII-743](../../pakeitimai/2013/XII-743.md), 2013-12-23, paskelbta TAR 2014-01-07, i. k. 2014-00064
-[Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
-
 40 straipsnis. Ūkio subjektų vadovams skiriamos sankcijos
 
-1. Apie numatomą įvykdyti koncentraciją privaloma pranešti Konkurencijos tarybai ir gauti leidimą, jeigu koncentracijoje dalyvaujančių ūkio subjektų suminės bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu keturiolika milijonų penki šimtai tūkstančių eurų ir jeigu kiekvieno mažiausiai iš dviejų koncentracijoje dalyvaujančių ūkio subjektų bendrosios pajamos paskutiniais prieš koncentraciją ūkiniais metais yra didesnės negu vienas milijonas keturi šimtai penkiasdešimt tūkstančių eurų.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1178](../../pakeitimai/2014/XII-1178.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13567
+1. Ūkio subjekto vadovui už prisidėjimą prie ūkio subjekto sudaryto draudžiamo konkurentų susitarimo ar piktnaudžiavimo dominuojančia padėtimi gali būti apribojama teisė nuo trejų iki penkerių metų eiti viešojo ir (arba) privataus juridinio asmens vadovo pareigas, būti viešojo ir (arba) privataus juridinio asmens kolegialaus priežiūros ir (arba) valdymo organo nariu. Ūkio subjekto vadovui už prisidėjimą prie ūkio subjekto sudaryto draudžiamo konkurentų susitarimo ar piktnaudžiavimo dominuojančia padėtimi, be šioje dalyje nustatyto teisės apribojimo, papildomai gali būti skiriama bauda iki keturiolikos tūkstančių keturių šimtų aštuoniasdešimt vieno euro.
 
 2. Ūkio subjekto vadovas laikomas prisidėjusiu prie pažeidimo padarymo, kai jis:
 
@@ -846,7 +834,7 @@ Straipsnio dalies pakeitimai:
 
 4. Šio straipsnio 3 dalies nuostatos dėl sankcijų neskyrimo gali būti netaikomos, jeigu ūkio subjektas nutraukė darbo santykius su ūkio subjekto vadovu dėl jo prisidėjimo šio straipsnio 2 dalies 1 punkte nurodytu būdu prie pažeidimo padarymo ir kreipėsi į Konkurencijos tarybą dėl atleidimo nuo baudos.
 
-5. Darbo santykių tarp ūkio subjekto vadovo ir ūkio subjekto, padariusio pažeidimą, ar tokio ūkio subjekto vadovo įgaliojimų pasibaigimas iki Konkurencijos tarybos nutarimo dėl šio įstatymo pažeidimo priėmimo nepanaikina ūkio subjekto vadovo atsakomybės pagal šį straipsnį.
+5. Darbo santykių tarp ūkio subjekto vadovo ir ūkio subjekto, padariusio pažeidimą, ar tokio ūkio subjekto vadovo įgaliojimų pasibaigimas iki Konkurencijos tarybos nutarimo dėl šio įstatymo pažeidimo priėmimo nepanaikina ūkio subjekto vadovo atsakomybės pagal šį straipsnį, išskyrus šio straipsnio 3 dalies 2 punktą.
 
 6. Skiriant ūkio subjekto vadovui šio straipsnio 1 dalyje nustatytas sankcijas, mutatis mutandis taikomos šio įstatymo 35 straipsnio 3 ir 4 dalys.
 
@@ -886,69 +874,257 @@ Straipsnio dalies pakeitimai:
 
 42 straipsnis. Administracinė atsakomybė
 
-Asmenys už šio įstatymo pažeidimus traukiami administracinėn atsakomybėn Lietuvos Respublikos įstatymų nustatyta tvarka.
+Asmenys už šio įstatymo pažeidimus traukiami administracinėn atsakomybėn šio įstatymo ir Administracinių nusižengimų kodekso nustatyta tvarka.
 
-43 straipsnis. Žalos atlyginimas
+ANTRASIS SKIRSNIS
+CIVILINĖS ATSAKOMYBĖS YPATUMAI
 
-1. Ūkio subjektai, pažeidę šį įstatymą, privalo atlyginti žalą, padarytą kitiems ūkio subjektams ar fiziniams ir juridiniams asmenims, įstatymų nustatyta tvarka.
+43 straipsnis. Žalos atlyginimui taikytinos taisyklės
 
-2. Žala, padaryta asmenims neteisėtais Konkurencijos tarybos ar jos pareigūnų veiksmais, atlyginama įstatymų nustatyta tvarka.
+Šiame skirsnyje nustatomi šio įstatymo 5 ar 7 straipsnio arba Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimu padarytos žalos atlyginimo ypatumai.
+
+44 straipsnis. Žalos prezumpcija ir žalos atlyginimas
+
+1. Nukentėjęs asmuo turi teisę reikalauti visiško žalos atlyginimo iš šio įstatymo 43 straipsnyje nurodytą pažeidimą padariusio (padariusių) ūkio subjekto (subjektų).
+
+2. Visiškas žalos atlyginimas reiškia, kad nukentėjęs asmuo, kuriam atlyginama žala, turi atsidurti tokioje padėtyje, kurioje jis būtų, jeigu nebūtų padarytas šio įstatymo 43 straipsnyje nurodytas pažeidimas, tačiau nukentėjusiam asmeniui negali būti leidžiama nepagrįstai praturtėti. Visiškas žalos atlyginimas apima tiesioginius nuostolius, negautas pajamas ir palūkanas, skaičiuojamas nuo žalos atsiradimo momento.
+
+3. Jeigu neįrodoma priešingai, laikoma, kad šio įstatymo 5 straipsnio 1 dalies 1–4 punktuose nurodytais konkurentų susitarimais arba kitais konkurentų susitarimais, kuriais siekiama riboti konkurenciją ir kuriais pažeidžiamos šio įstatymo 5 straipsnio 1 dalies ar Sutarties dėl Europos Sąjungos veikimo 101 straipsnio 1 dalies nuostatos, yra padaroma žala.
+
+4. Kai šio įstatymo 43 straipsnyje nurodyto pažeidimo atvejais teismas, remdamasis byloje esančiais įrodymais, negali nustatyti tikslaus žalos dydžio ar jam tai padaryti pernelyg sunku, teismas informuoja šalis, kad, nesant galimybės nustatyti tikslaus žalos dydžio, byloje bus nustatomas apytikris žalos dydis. Teismas, išnagrinėjęs bylą, nustato apytikrį žalos dydį, atsižvelgdamas į Europos Komisijos metodinio pobūdžio dokumentus dėl žalos apskaičiavimo ir kitas aplinkybes, turinčias reikšmės įgyvendinant visiško žalos atlyginimo principą.
+
+5. Kai teismas žalos atlyginimo byloje yra paskyręs teismo ekspertizę, teismo ekspertai, atlikdami ekspertizę, visais atvejais turi vadovautis Europos Komisijos metodinio pobūdžio dokumentais dėl žalos apskaičiavimo.
+
+45 straipsnis. Solidariosios atsakomybės taikymo ypatumai
+
+1. Kai šio įstatymo 43 straipsnyje nurodytą pažeidimą padaro keli ūkio subjektai, tokie bendrai pažeidimą padarę ūkio subjektai solidariai atsako už visą dėl pažeidimo padarytą žalą, išskyrus šiame straipsnyje numatytas išimtis.
+
+2. Ūkio subjektas, atleistas nuo baudos šio įstatymo 38 straipsnio 1 dalies pagrindu už šio įstatymo 44 straipsnio 3 dalyje nurodytą slaptą konkurentų susitarimą, solidariai atsako šiems nukentėjusiems asmenims:
+
+1) savo tiesioginiams ir netiesioginiams pirkėjams arba tiekėjams;
+
+2) kitiems nukentėjusiems asmenims tik tuo atveju, jeigu jie negali gauti visiško žalos atlyginimo iš kitų ūkio subjektų, kurie dalyvavo tame pačiame pažeidime.
+
+3. Kai šio įstatymo 43 straipsnyje nurodytą pažeidimą padaro maža arba vidutinė įmonė, kaip ji apibrėžta 2003 m. gegužės 6 d. Europos Komisijos rekomendacijoje Nr. 2003/361/EB dėl labai mažų, mažų ir vidutinių įmonių apibrėžimo (OL 2003 L 124, p. 36), ji atsako tik savo tiesioginiams ir netiesioginiams pirkėjams arba tiekėjams, jeigu atitinka abu šiuos požymius:
+
+1) jos rinkos dalis atitinkamoje rinkoje bet kuriuo šio įstatymo 43 straipsnyje nurodyto pažeidimo metu neviršijo 5 procentų;
+
+2) dėl solidariosios atsakomybės taisyklių taikymo būtų negrįžtamai pakenkta jos ūkinės veiklos tęstinumui ir tokių taisyklių taikymas sukeltų visišką jos turto nuvertėjimą.
+
+4. Šio straipsnio 3 dalies nuostatos netaikomos, jeigu tenkinama bent viena iš šių sąlygų:
+
+1) maža arba vidutinė įmonė skatino ir (ar) naudodama spaudimą vertė kitą (kitus) ūkio subjektą (subjektus) atlikti šio įstatymo 43 straipsnyje nurodytą pažeidimą ar prie jo prisijungti arba atliko vadovaujamą vaidmenį darant tokį pažeidimą;
+
+2) Konkurencijos tarybos ar teismo nustatyta, kad maža arba vidutinė įmonė anksčiau buvo padariusi šio įstatymo 43 straipsnyje nurodytą pažeidimą;
+
+3) nukentėję asmenys, kurie nėra mažos arba vidutinės įmonės tiesioginiai ir netiesioginiai pirkėjai arba tiekėjai, negali gauti visiško žalos atlyginimo iš kitų ūkio subjektų, kurie dalyvavo darant tą patį pažeidimą kaip ir maža arba vidutinė įmonė.
+
+5. Šio straipsnio 2 dalis mutatis mutandis taikoma ūkio subjektams, kuriuos nuo baudos atleidžia Europos Komisija ar kitos Europos Sąjungos valstybės narės konkurencijos institucija.
+
+46 straipsnis. Regreso teisės įgyvendinimas
+
+1. Ūkio subjektas, atlyginęs kelių ūkio subjektų šio įstatymo 43 straipsnyje nurodytu pažeidimu bendrai padarytą žalą, turi regreso teisę į kitus pažeidimą padariusius ūkio subjektus. Reikalavimo regreso tvarka dydis apskaičiuojamas pagal Civilinio kodekso 6.279 straipsnio 2 dalyje įtvirtintą taisyklę, išskyrus šio straipsnio 2 dalyje numatytą išimtį.
+
+2. Iš ūkio subjekto, atleisto nuo baudos šio įstatymo 38 straipsnio 1 dalies pagrindu už šio įstatymo 44 straipsnio 3 dalyje nurodytą slaptą konkurentų susitarimą, regreso teise negali būti išreikalaujama daugiau, negu jis padarė žalos savo tiesioginiams ir netiesioginiams pirkėjams arba tiekėjams.
+
+3. Jeigu šio įstatymo 44 straipsnio 3 dalyje nurodytu pažeidimu žala padaroma kitiems nukentėjusiems asmenims negu bendrai pažeidimą padariusių ūkio subjektų tiesioginiai ir netiesioginiai pirkėjai arba tiekėjai, iš ūkio subjekto, atleisto nuo baudos šio įstatymo 38 straipsnio 1 dalies pagrindu už šio įstatymo 44 straipsnio 3 dalyje nurodytą slaptą konkurentų susitarimą, regreso tvarka gali būti išreikalaujama atlygintos žalos kitiems nukentėjusiems asmenims dalis, apskaičiuota vadovaujantis šio straipsnio 1 dalimi. Tokiu atveju šio straipsnio 2 dalyje nurodyta išimtis netaikoma.
+
+4. Šio straipsnio 2 ir 3 dalys mutatis mutandis taikomos ūkio subjektams, kuriuos nuo baudos atleidžia Europos Komisija ar kitos Europos Sąjungos valstybės narės konkurencijos institucija.
+
+47 straipsnis. Permokos perkėlimas bylose dėl žalos atlyginimo
+
+1. Nagrinėdamas bylas dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, teismas įvertina, ar permokos dalis (ir koks jos dydis) buvo perkelta ieškovo pirkėjams. Teismas, vertindamas netiesioginiam pirkėjui perkeltą permokos dalį, atsižvelgia į Europos Komisijos metodinio pobūdžio dokumentus, nurodančius, kaip nustatyti netiesioginiam pirkėjui perkeltą permokos dalį.
+
+2. Teismui nagrinėjant bylą dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, atsakovas, atsakydamas į reikalavimą atlyginti žalą, patirtą dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, turi teisę kaip gynybos priemone remtis argumentu, kad ieškovas perkėlė visą dėl tokio pažeidimo susidariusią permoką arba jos dalį pirkėjams. Atsakovui įrodžius, kad permoka ar jos dalis buvo perkelta pirkėjams, teismas atitinkamai sumažina ieškovui priteisiamos žalos dydį.
+
+3. Kai ieškovas yra netiesioginis pirkėjas, jis turi pareigą įrodyti permokos perkėlimo faktą ir mastą, atsižvelgiant į komercinę praktiką, pagal kurią kainos padidėjimas perkeliamas tolesnei tiekimo grandinės grandžiai.
+
+4. Permokos perkėlimas netiesioginiam pirkėjui preziumuojamas, jeigu įrodytos visos šios aplinkybės:
+
+1) atsakovas padarė šio įstatymo 43 straipsnyje nurodytą pažeidimą;
+
+2) dėl tokio pažeidimo atsakovo tiesioginis pirkėjas permokėjo už prekes;
+
+3) netiesioginis pirkėjas įsigijo prekių, tapusių tokio pažeidimo objektu, arba prekių, pagamintų iš tokio pažeidimo objektu tapusių prekių, arba prekių, kurios komplektuojamos su tokio pažeidimo objektu tapusiomis prekėmis.
+
+5. Šio straipsnio 4 dalyje nurodyta prezumpcija gali remtis tik netiesioginis pirkėjas. Atsakovui nuginčijus šio straipsnio 4 dalyje nurodytą prezumpciją arba jos dalį, ši prezumpcija netaikoma arba taikoma tik nenuginčytai daliai.
+
+6. Šiame straipsnyje nurodytos taisyklės mutatis mutandis taikomos tais atvejais, kai šio įstatymo 43 straipsnyje nurodytą pažeidimą padaro tiesioginiai ar netiesioginiai pirkėjai.
+
+48 straipsnis. Ginčų, išspręstų ne teisme, poveikis vėlesniems ieškiniams dėl žalos atlyginimo
+
+1. Jeigu nukentėjęs asmuo su šio įstatymo 43 straipsnyje nurodytą pažeidimą padariusiu ūkio subjektu ginčą dėl žalos atlyginimo išsprendžia ne teisme, likusi nukentėjusio asmens reikalavimo dalis pareiškiama kitiems bendrai pažeidimą padariusiems ūkio subjektams, su nukentėjusiu asmeniu neišsprendusiems ginčo dėl žalos atlyginimo ne teisme. Kitiems bendrai pažeidimą padariusiems ūkio subjektams pareiškiama likusi reikalavimo dalis apskaičiuojama nukentėjusio asmens patirtą žalą mažinant ūkio subjekto, su kuriuo ginčas buvo išspręstas ne teisme, nukentėjusiam asmeniui padarytos žalos dalimi.
+
+2. Bendrai pažeidimą padarę ūkio subjektai, su nukentėjusiu asmeniu neišsprendę ginčo ne teisme, negali reikalauti padengti iš jų teismo tvarka išreikalautos likusios žalos dalies iš ūkio subjekto, kuris su nukentėjusiu asmeniu yra išsprendęs ginčą ne teisme.
+
+3. Jeigu likusios neatlygintos žalos negali atlyginti bendrai pažeidimą padarę ūkio subjektai, su nukentėjusiu asmeniu neišsprendę ginčo ne teisme, nukentėjęs asmuo turi teisę pareikšti reikalavimą dėl likusios neatlygintos žalos atlyginimo ūkio subjektui, kuris su nukentėjusiu asmeniu yra išsprendęs ginčą ne teisme, nebent išsprendus ginčą ne teisme yra sutarta, kad nukentėjęs asmuo negalės pareikšti tokio reikalavimo.
+
+4. Bendrai pažeidimą padariusių ūkio subjektų tarpusavio reikalavimai sprendžiami šio įstatymo 46 straipsnyje nustatyta tvarka, įvertinus pagal ankstesnį ginčą, išspręstą ne teisme, kuriame dalyvavo atitinkamas ūkio subjektas, atlygintos žalos dydį.
+
+49 straipsnis. Ieškinio dėl žalos atlyginimo senaties terminas
+
+1. Ieškinio dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, senaties terminas pradedamas skaičiuoti pažeidimui pasibaigus ir kai ieškovas sužinojo arba turėjo sužinoti visas šias aplinkybes:
+
+1) atsakovo veiksmus ir kad dėl jų buvo padarytas šio įstatymo 43 straipsnyje nurodytas pažeidimas;
+
+2) faktą, kad dėl šio pažeidimo jis patyrė žalą;
+
+3) atsakomybėn dėl žalos atlyginimo trauktiną pažeidimą padariusį ūkio subjektą. Jeigu atsiranda šio įstatymo 45 straipsnio 2 dalies 2 punkte ar 45 straipsnio 4 dalies 3 punkte nurodytos sąlygos atsakomybėn traukti atitinkamai ūkio subjektą, atleistą nuo baudos šio įstatymo 38 straipsnio 1 dalies pagrindu už šio įstatymo 44 straipsnio 3 dalyje nurodytą slaptą konkurentų susitarimą, ar mažą arba vidutinę įmonę, senaties terminas pradedamas skaičiuoti ne anksčiau, negu atsiranda šios sąlygos.
+
+2. Ieškinio dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, senaties terminas yra penkeri metai.
+
+3. Šio straipsnio 2 dalyje nurodytas ieškinio senaties terminas sustabdomas:
+
+1) kai Konkurencijos taryba priima nutarimą pradėti tyrimą dėl pažeidimo, su kuriuo susijęs ieškinys dėl žalos atlyginimo. Ieškinio senaties termino sustabdymas pasibaigia praėjus vieniems metams po to, kai Konkurencijos tarybos šio įstatymo 28 straipsnio 3 dalies arba 30 straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytu pagrindu priimtas nutarimas nebegali būti skundžiamas arba įsiteisėja teismo priimtas sprendimas dėl pažeidimo. Kai pažeidimą nagrinėja Europos Komisija ar kitos Europos Sąjungos valstybės narės konkurencijos institucija ar teismas, mutatis mutandis taikomos šiame punkte nurodytos ieškinio senaties termino sustabdymo taisyklės;
+
+2) kai vyksta šalių derybos dėl taikos sutarties sudarymo. Šiuo atveju ieškinio senaties terminas sustabdomas tol, kol trunka šios derybos, ir tik dėl tų šalių, kurios dalyvauja ar dalyvavo šiose derybose dėl taikos sutarties sudarymo.
+
+50 straipsnis. Šalių derybų dėl taikos sutarties sudarymo poveikis
+
+Teismas, nagrinėjantis bylą dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, nuo bylos šalių derybų dėl taikos sutarties sudarymo pradžios iki pabaigos, tačiau ne ilgiau kaip dvejiems metams, turi teisę sustabdyti bylos nagrinėjimą.
+
+51 straipsnis. Bylų nagrinėjimas teisme
+
+1. Bylos dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, nagrinėjamos laikantis Civilinio proceso kodekso taisyklių, kiek šiame įstatyme nenustatyta kitaip.
+
+2. Vilniaus apygardos teismas turi išimtinę kompetenciją nagrinėti šias bylas:
+
+1) bylas dėl šio įstatymo 43 straipsnyje nurodytais pažeidimais padarytos žalos atlyginimo;
+
+2) bylas, kai asmuo, kurio interesai buvo pažeisti, reikalauja nutraukti neteisėtus veiksmus, nurodytus šio įstatymo II skyriuje arba Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnyje.
+
+3. Konkurencijos tarybai priėmus nutarimą dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, kuris nebuvo apskųstas per šio įstatymo 33 straipsnio 2 dalyje nurodytą apskundimo terminą, ar įsiteisėjus teismo sprendimui dėl to paties pažeidimo, tokiame nutarime ar sprendime nurodytos aplinkybės dėl pažeidimo pobūdžio, jo padarymo teritorijos, trukmės ir asmenų laikomos neįrodinėtinomis aplinkybėmis (prejudiciniais faktais) bylose dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo.
+
+4. Kitoje Europos Sąjungos valstybėje narėje priimtas tos valstybės narės teismo galutinis ir pagal Europos Sąjungos reglamentus pripažįstamas sprendimas arba kitos Europos Sąjungos valstybės narės konkurencijos institucijos galutinis sprendimas dėl Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimo yra oficialusis rašytinis įrodymas ir turi didesnę įrodomąją galią (prima facie įrodymas), kad buvo padarytas Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio pažeidimas.
+
+5. Teismas, priėmęs ieškinį dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, apie bylos iškėlimo faktą skelbia savo interneto svetainėje, nurodydamas bylos šalis.
+
+6. Jeigu byloje dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo iki teismo sprendimo priėmimo paaiškėja, kad tam pačiam atsakovui (atsakovams) ieškinius dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo yra pareiškę ir kiti ieškovai, teismas, siekdamas, kad būtų tinkamai nustatytas tiek visos žalos, tiek ir kiekvienam ieškovui padarytos žalos dydis, visas bylas sujungia į vieną bylą.
+
+7. Asmenys, manantys, kad dėl neteisėtų atsakovo (atsakovų) veiksmų jie taip pat yra patyrę žalos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, turi teisę įstoti į bylą Civilinio proceso kodekso 46 straipsnyje nustatyta tvarka.
+
+8. Teismui nagrinėjant bylą dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, ir jam paprašius, Konkurencijos taryba turi teisę pateikti išvadą dėl žalos dydžio nustatymo.
+
+9. Teismas, nagrinėdamas bylą dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo ir vertindamas, ar įvykdyta šio įstatymo 47 straipsnio 2–5 dalyse nurodyta įrodinėjimo pareiga, atsižvelgia į kitus teismo ar, jeigu yra galimybių, kitos Europos Sąjungos valstybės narės teismo jau priimtus sprendimus bylose dėl žalos atlyginimo, kurios yra susijusios su tuo pačiu pažeidimu, tačiau kuriose ieškinius pareiškia kitų tiekimo grandinės lygių ieškovai.
+
+52 straipsnis. Įrodymų rinkimo bylose dėl žalos atlyginimo ypatumai
+
+1. Ieškovas ar atsakovas, patys negalėdami gauti su byla susijusios informacijos, turi teisę prašyti teismo ją išreikalauti. Ieškovo ar atsakovo pagrįstu prašymu teismas nurodo kitai šaliai ar trečiajai šaliai atskleisti įrodymus ar įrodymų kategorijas.
+
+2. Teismas išreikalauja tiksliai įvardytus įrodymus arba su byla susijusius tam tikrų kategorijų įrodymus. Teismo prašant išreikalauti tam tikrų kategorijų įrodymus, įrodymų kategorijos turi būti apibrėžtos kuo tiksliau ir siauriau, remiantis dalyvaujančio byloje asmens prašyme pateiktais turimais faktais, tai yra turi būti nurodyti įrodymų kategorijas charakterizuojantys elementai, tokie kaip dokumentų, kuriuos prašoma išreikalauti, pobūdis, dalykas ar turinys bei laikotarpis, kada jie buvo parengti.
+
+3. Įrodymų išreikalavimas turi būti proporcingas. Teismas, spręsdamas, ar dalyvaujančio byloje asmens prašymas išreikalauti įrodymus yra proporcingas, įvertina visų dalyvaujančių byloje asmenų ir kitų ne byloje dalyvaujančių asmenų teisėtus interesus. Teismas visų pirma atsižvelgia į:
+
+1) tai, kiek ieškovo ar atsakovo reikalavimai arba atsikirtimai yra grindžiami turimais faktais ir įrodymais, kurie pagrindžia prašymą išreikalauti įrodymus;
+
+2) įrodymų išreikalavimo mastą ir įpareigojimo išreikalauti įrodymus vykdymo išlaidas, be kita ko, siekiant užkirsti kelią nekonkrečios informacijos, kuri gali būti nesusijusi su byla, paieškai;
+
+3) tai, ar prašomi išreikalauti įrodymai apima įstatymų saugomas paslaptis ir kitą saugomą konfidencialią informaciją, ypač susijusią ne su byloje dalyvaujančiais asmenimis (toliau – konfidenciali informacija), ir tokiai konfidencialiai informacijai apsaugoti taikomą tvarką.
+
+4. Ūkio subjektų interesas išvengti ieškinių dėl su šio įstatymo 43 straipsnyje nurodytu pažeidimu susijusios žalos atlyginimo nelaikomas interesu, kurį reikia ginti.
+
+5. Teismas taip pat gali išreikalauti su byla susijusius įrodymus, kuriuose yra konfidencialios informacijos, tuo atveju, jeigu tokia informacija gali būti laikoma įrodymais civilinėje byloje. Gavęs ar išreikalavęs tokio turinio įrodymus, teismas imasi veiksmingų priemonių konfidencialiai informacijai apsaugoti. Šiam tikslui teismas taiko vieną ar kelias toliau nurodytas priemones:
+
+1) nustato proceso dalyvius, kurie gali dirbti su bylos medžiagos dalimi, kurioje yra konfidenciali informacija, ir nustato jiems racionalius ir proporcingus konfidencialios informacijos saugojimo įpareigojimus;
+
+2) uždraudžia naudoti bylos medžiagos dalį, kurioje yra konfidenciali informacija, kitais negu konkrečios bylos tikslais;
+
+3) neleidžia proceso dalyviams susipažinti su atitinkama bylos medžiagos dalimi, kurioje yra konfidenciali informacija, ir gali įpareigoti dalyvaujančius byloje asmenis parengti ir pateikti tokios informacijos išrašą be konfidencialios informacijos ir siekiamos apsaugoti informacijos aprašymą, viešai prieinamus kitiems proceso dalyviams. Teismas savo sprendime gali remtis tik ta informacija, kuri buvo atskleista visiems byloje dalyvaujantiems asmenims;
+
+4) neleidžia šios bylos medžiagos dalies kopijuoti ir platinti;
+
+5) nustačius poreikį, kitas priemones, kurios veiksmingai užtikrina konfidencialios informacijos apsaugą, atsižvelgiant į tikslus, dėl kurių tokia apsauga yra nustatyta, ir į tai, kokios priemonės įprastai taikomos siekiant užtikrinti konfidencialios informacijos apsaugą.
+
+6. Negali būti išreikalaujama informacija, sudaranti advokato profesinę paslaptį, taip pat kita informacija, kuri negali būti laikoma įrodymu civilinėse bylose.
+
+7. Prieš išreikalaudamas įrodymus, teismas asmeniui, kurio prašoma pateikti įrodymus, ir dalyvaujantiems byloje asmenims suteikia ne trumpesnį kaip 7 dienų terminą pateikti nuomonę dėl prašymo išreikalauti įrodymus. Tai nekliudo teismui imtis įrodymų užtikrinimo priemonių, kol sprendžiamas klausimas dėl įrodymų išreikalavimo, tačiau įrodymų pateikimas į bylą vykdomas ir jų prijungimo klausimas sprendžiamas tik po to, kai teismas nutaria išreikalauti atitinkamus įrodymus.
+
+8. Jeigu per nustatytą terminą teismo reikalavimas pateikti įrodymą neįvykdytas, tokio reikalavimo neįvykdžiusiems asmenims teismas gali skirti Civilinio proceso kodekso 199 straipsnio 6 dalyje nurodytą baudą.
+
+9. Asmenims, kurie sunaikina bylai dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo reikšmingus įrodymus arba kurie nevykdo teismo nustatytų įpareigojimų dėl konfidencialios informacijos apsaugos arba atsisako juos vykdyti, arba kurie nepaiso šiame straipsnyje ir šio įstatymo 53 straipsnyje nustatytų įrodymų naudojimo apribojimų, teismas gali skirti baudą iki dešimt tūkstančių eurų. Baudos paskyrimas neatleidžia atitinkamų asmenų nuo neįvykdytų arba netinkamai įvykdytų pareigų vykdymo ir nuo civilinės atsakomybės už tokiais neteisėtais veiksmais padarytą žalą.
+
+10. Jeigu proceso šalis nepateikia teismo reikalaujamų įrodymų arba juos sunaikina, teismas turi teisę aplinkybes, kurias galėtų paneigti ar patvirtinti nepateikti arba sunaikinti įrodymai, įvertinti šių įrodymų nepateikusios ar juos sunaikinusios šalies nenaudai.
+
+53 straipsnis. Konkurencijos institucijos byloje esančių įrodymų išreikalavimo ypatumai
+
+1. Teismas Konkurencijos tarybos byloje esančius įrodymus, kurie nėra Konkurencijos tarybos parengti dokumentai, šiame straipsnyje nustatyta tvarka išreikalauja tik tuo atveju, jeigu jų dėl objektyvių priežasčių neįmanoma gauti iš kitų asmenų.
+
+2. Spręsdamas dėl Konkurencijos tarybos byloje esančių įrodymų išreikalavimo proporcingumo, teismas papildomai kartu su šio įstatymo 52 straipsnyje nurodytomis aplinkybėmis taip pat įvertina visas šias aplinkybes:
+
+1) ar prašymas išreikalauti įrodymus suformuluotas konkrečiai atsižvelgiant į Konkurencijos tarybai pateiktos ar Konkurencijos tarybos byloje esančios medžiagos pobūdį, dalyką ar turinį;
+
+2) ar išreikalauti įrodymus prašanti šalis to prašo dėl teisme nagrinėjamo ieškinio dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo;
+
+3) ar nebus pakenkta Konkurencijos tarybos veiklos efektyvumui šio straipsnio 1 ir 4 dalyse numatytais atvejais ar Konkurencijos tarybai pateikus nuomonę teismui pagal šio straipsnio 7 dalį.
+
+3. Prašymas išreikalauti visą Konkurencijos tarybos byloje esančią medžiagą, tiksliai neįvardijus įrodymų arba su byla susijusių įrodymų kategorijų, nėra tenkinamas.
+
+4. Kol Konkurencijos taryba nepriėmė vieno iš šio įstatymo 28 straipsnio 3 dalyje arba 30 straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytų nutarimų, teismas negali išreikalauti ir naudoti:
+
+1) informacijos, kurią asmuo parengė specialiai Konkurencijos tarybos atliekamai pažeidimų tyrimo procedūrai;
+
+2) informacijos, kurią Konkurencijos taryba parengė ir išsiuntė asmenims pažeidimų tyrimo procedūros tikslais.
+
+5. Šio įstatymo 21 straipsnio 8 dalyje nurodyti prašymai atleisti nuo baudos ir pripažinimo pareiškimai negali būti įrodymai civilinėje byloje. Ieškovas gali pateikti pagrįstą prašymą, kad bylą nagrinėjantis teismas susipažintų su šio įstatymo 21 straipsnio 8 dalyje nurodytais Konkurencijos tarybos turimais dokumentais, siekdamas įsitikinti, kad jie Konkurencijos tarybai yra pateikti šio įstatymo 38 straipsnio 1 dalies ar 37 straipsnio 2 dalies pagrindu. Atlikdamas tokį vertinimą, teismas gali tik Konkurencijos tarybos prašyti pateikti šio įstatymo 21 straipsnio 8 dalyje nurodytų prašymų atleisti nuo baudos ir pripažinimo pareiškimų kopijas ir išvadą dėl tokio vertinimo. Teismas taip pat turi teisę išklausyti asmenis, Konkurencijos tarybai pateikusius atitinkamus prašymus atleisti nuo baudos ar pripažinimo pareiškimus. Teismas jokiais atvejais nesudaro galimybės kitiems asmenims, išskyrus atitinkamus prašymus atleisti nuo baudos ar pripažinimo pareiškimus Konkurencijos tarybai pateikusius asmenis, susipažinti su šiais dokumentais. Šios dalies nuostatos netaikomos kartu su prašymais atleisti nuo baudos ar pripažinimo pareiškimais pateikiamiems įrodymams.
+
+6. Konkurencijos tarybos byloje esantys įrodymai, kurie nėra nurodyti šio straipsnio 4 ar 5 dalyse, gali būti bet kuriuo metu išreikalauti, nagrinėjant bylą dėl žalos, padarytos dėl šio įstatymo 43 straipsnyje nurodyto pažeidimo, atlyginimo, laikantis Civilinio proceso kodekso ir šio straipsnio 1 dalies nuostatų.
+
+7. Konkurencijos taryba turi teisę savo iniciatyva arba šio įstatymo 52 straipsnio 7 dalies pirmajame sakinyje nurodytu atveju teismui pareikšti nuomonę dėl prašymo išreikalauti iš jos įrodymus proporcingumo.
+
+8. Įrodymais, gautais šio įstatymo 29 straipsnio 2 dalies pagrindu ir nenumatytais šio straipsnio 4 ar 5 dalyje, turi teisę remtis tik juos gavęs asmuo ar jo teisių perėmėjas.
+
+9. Šio straipsnio nuostatos dėl įrodymų išreikalavimo mutatis mutandis taikomos ir teismui išreikalaujant įrodymus, esančius Europos Komisijos ar kitos Europos Sąjungos valstybės narės konkurencijos institucijos byloje. Europos Komisijos ar kitos Europos Sąjungos valstybės narės konkurencijos institucijos byloje esantys dokumentai, atitinkantys šio įstatymo 21 straipsnio 8 dalyje nurodytus prašymus atleisti nuo baudos dėl Sutarties dėl Europos Sąjungos veikimo 101 straipsnio pažeidimų ir pripažinimo pareiškimus dėl Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnių pažeidimų, negali būti įrodymai civilinėje byloje. Šios dalies nuostatos netaikomos kartu su šiais prašymais atleisti nuo baudos ar pripažinimo pareiškimais pateikiamiems įrodymams. Šio straipsnio 4 dalies nuostatos mutatis mutandis taikomos ir Europos Komisijai ar kitai Europos Sąjungos valstybės narės konkurencijos institucijai pateiktiems ir vėliau atsiimtiems pripažinimo pareiškimams dėl Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnių pažeidimų, kai šių pripažinimo pareiškimų atsiėmimo galimybę numato Europos Sąjungos ar kitų Europos Sąjungos valstybių narių teisės aktai.
 
 VII SKYRIUS
 EUROPOS SĄJUNGOS KONKURENCIJOS TAISYKLIŲ TAIKYMAS
 
-44 straipsnis. Įgaliota institucija
+54 straipsnis. Įgaliota institucija
 
 1. Konkurencijos taryba yra institucija, įgaliota taikyti Europos Sąjungos konkurencijos taisykles, kurių laikymosi priežiūra pagal Europos Sąjungos konkurencijos teisę pavedama nacionalinei konkurencijos institucijai.
 
-2. Konkurencijos taryba, atlikdama funkcijas, suteiktas pagal šio straipsnio 1 dalį, veikia šio įstatymo nustatyta tvarka.
+2. Konkurencijos taryba, atlikdama savo funkcijas, suteiktas pagal šio straipsnio 1 dalį, veikia šio įstatymo nustatyta tvarka.
 
-45 straipsnis. Valstybės pagalba
+55 straipsnis. Valstybės pagalba
 
 1. Konkurencijos taryba yra koordinuojanti institucija valstybės pagalbos, kuriai taikomos Europos Sąjungos valstybės pagalbos taisyklės, klausimais.
 
-2. Konkurencijos taryba Vyriausybės nustatyta tvarka atlieka valstybės pagalbos, nurodytos šio straipsnio 1 dalyje, projektų ekspertizę, teikia valstybės pagalbos teikėjams išvadas ir rekomendacijas, kaupia informaciją apie suteiktą valstybės pagalbą Lietuvos ūkio subjektams ir teikia ją Europos Komisijai ir kitoms suinteresuotoms institucijoms.
+2. Konkurencijos taryba Vyriausybės nustatyta tvarka atlieka valstybės pagalbos, nurodytos šio straipsnio 1 dalyje, projektų ekspertizę, teikia valstybės pagalbos teikėjams išvadas ir rekomendacijas, kaupia informaciją apie Lietuvos Respublikos valstybės pagalbos teikėjų suteiktą valstybės pagalbą ūkio subjektams ir teikia ją Europos Komisijai, kitoms suinteresuotoms institucijoms ir asmenims.
 
-3. Suteiktos valstybės pagalbos, nurodytos šio straipsnio 1 dalyje, įskaitant nereikšmingą pagalbą, registrą tvarko Konkurencijos taryba.
+3. Suteiktos valstybės pagalbos, nurodytos šio straipsnio 1 dalyje, įskaitant nereikšmingą pagalbą, registro valdytoja yra Konkurencijos taryba.
 
-46 straipsnis. Policijos pagalba ir teismo leidimų dėl tyrimo veiksmų išdavimas
+56 straipsnis. Policijos pagalba ir teismo leidimų dėl tyrimo veiksmų išdavimas
 
 1. Tyrimą pagal Europos Sąjungos konkurencijos taisykles atliekantys Europos Komisijos įgalioti asmenys ar šiems asmenims atlikti patikrinimą padedantys Konkurencijos tarybos įgalioti pareigūnai viešajai tvarkai palaikyti ir galimam prievartos panaudojimui gali pasitelkti policijos pareigūnus.
 
-2. Vilniaus apygardos administracinis teismas išduoda teismo leidimus dėl galimo prievartos priemonių panaudojimo 2002 m. gruodžio 16 d. Tarybos reglamento (EB) Nr. 1/2003 dėl konkurencijos taisyklių, nustatytų Sutarties 81 ir 82 straipsniuose, įgyvendinimo (toliau – Reglamentas (EB) Nr. 1/2003) 20 straipsnyje nurodytu atveju.
+2. Vilniaus apygardos administracinis teismas išduoda teismo leidimus dėl galimo prievartos priemonių panaudojimo Reglamento (EB) Nr. 1/2003 20 straipsnyje nurodytu atveju.
 
 3. Vilniaus apygardos administracinis teismas išduoda teismo leidimus dėl Europos Komisijos atliekamų patikrinimų ir galimo prievartos priemonių panaudojimo Reglamento (EB) Nr. 1/2003 21 straipsnyje nurodytu atveju.
 
 4. Prašymus dėl teismo leidimų išdavimo pateikia Europos Komisija arba Konkurencijos taryba.
 
-47 straipsnis. Konkurencijos bylų nagrinėjimas teisme
+57 straipsnis. Konkurencijos bylų nagrinėjimas teisme
 
-1. Asmuo, kurio teisėti interesai pažeidžiami veiksmais, pažeidžiančiais Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnį, ar kitais šio įstatymo draudžiamais konkurenciją ribojančiais veiksmais, turi teisę kreiptis į Vilniaus apygardos teismą su ieškiniu dėl:
+1. Teismas, gavęs ieškinį, susijusį su Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio taikymu, apie tai informuoja Europos Komisiją ir Konkurencijos tarybą. Tokiu atveju Europos Komisija ir Konkurencijos taryba turi Civilinio proceso kodekso 50 straipsnio 2 dalyje numatytas teises.
 
-1) neteisėtų veiksmų nutraukimo;
+2. Sprendimo (nutarties), priimto (priimtos) byloje, kurioje buvo taikomas Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnis, nuorašas nedelsiant po tokio sprendimo (nutarties) paskelbimo išsiunčiamas Europos Komisijai ir Konkurencijos tarybai.
 
-2) padarytos žalos atlyginimo.
+3. Procesas gali būti atnaujinamas, kai paaiškėja, kad po teismo sprendimo (nutarties) priėmimo, kuriame (kurioje) susitarimams, sprendimams ar veiklai buvo taikomas Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnis, priimamas Europos Komisijos sprendimas dėl šių straipsnių taikymo tiems patiems susitarimams, sprendimams ar veiklai ir tas taikymo rezultatas iš esmės skiriasi.
 
-2. Teismas, gavęs ieškinį, susijusį su Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnio taikymu, apie tai informuoja Europos Komisiją ir Konkurencijos tarybą. Tokiu atveju Europos Komisija ir Konkurencijos taryba turi Civilinio proceso kodekso 50 straipsnio 2 dalyje numatytas teises.
-
-3. Sprendimo (nutarties), priimto (priimtos) byloje, kurioje buvo taikomas Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnis, nuorašas nedelsiant po tokio sprendimo (nutarties) paskelbimo išsiunčiamas Europos Komisijai ir Konkurencijos tarybai.
-
-4. Procesas gali būti atnaujinamas, kai paaiškėja, kad po teismo sprendimo (nutarties) priėmimo, kuriame (kurioje) susitarimams, sprendimams ar veiklai buvo taikomas Sutarties dėl Europos Sąjungos veikimo 101 ar 102 straipsnis, priimamas Europos Komisijos sprendimas dėl minėtų straipsnių taikymo tiems patiems susitarimams, sprendimams ar veiklai ir tas taikymo rezultatas iš esmės skiriasi.
-
-5. Kai byla nagrinėjama Vilniaus apygardos administraciniame teisme, mutatis mutandis taikomos šio straipsnio 2, 3 ir 4 dalys.
+4. Kai byla nagrinėjama Vilniaus apygardos administraciniame teisme, mutatis mutandis taikomos šio straipsnio 1, 2 ir 3 dalių nuostatos.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
 
-Lietuvos Respublikos konkurencijos įstatymo
+Lietuvos Respublikos
+konkurencijos įstatymo
 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
 1. 2002 m. gruodžio 16 d. Tarybos reglamentas (EB) Nr. 1/2003 dėl konkurencijos taisyklių, nustatytų Sutarties 81 ir 82 straipsniuose, įgyvendinimo (OL 2004 m. specialusis leidimas, 8 skyrius, 2 tomas, p. 205).
 
-2. 2006 m. rugsėjo 25 d. Tarybos reglamentas (EB) Nr. 1419/2006, panaikinantis Reglamentą (EEB) Nr. 4056/86, nustatantį išsamias Sutarties 85 ir 86 straipsnių taikymo jūrų transportui taisykles, ir iš dalies keičiantis Reglamentą (EB) Nr. 1/2003, išplečiant jo taikymo sritį, įtraukiant kabotažą ir tarptautines trampines paslaugas (OL 2006 L 269, p. 1).
+2. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos direktyva 2014/104/ES dėl tam tikrų taisyklių, kuriomis reglamentuojami pagal nacionalinę teisę nagrinėjami ieškiniai dėl žalos, patirtos dėl valstybių narių ir Europos Sąjungos konkurencijos teisės nuostatų pažeidimo, atlyginimo (OL 2014 L 349, p. 1).
 
 Pakeitimai:
 
@@ -1011,3 +1187,8 @@ Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 8 ir 40 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2743](../../pakeitimai/2016/XII-2743.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26864
 Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 18, 22, 26, 27, 30, 33, 35, 36, 37 ir 39 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-193](../../pakeitimai/2017/XIII-193.md), 2017-01-12, paskelbta TAR 2017-01-18, i. k. 2017-01075
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 pakeitimo įstatymas
