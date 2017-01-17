@@ -204,6 +204,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
 
+8. Valstybė įgyvendina embriono donorystės programą (toliau – Prenatalinio įvaikinimo programa). Vyriausybė parengia Prenatalinio įvaikinimo programą, paskiria ją koordinuojančią valstybės instituciją ir nustato šios programos finansavimą valstybės lėšomis. Prenatalinio įvaikinimo programą vykdo universiteto ligoninės, šio įstatymo nustatyta tvarka įgijusios teisę teikti licencijuojamas pagalbinio apvaisinimo ir lytinių ląstelių banko paslaugas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
+
 11 straipsnis. Surogacijos draudimas
 
 Civiliniai sandoriai, kai viena moteris įsipareigoja pastoti, išnešioti ir pagimdžiusi perduoti kitam asmeniui ar asmenims kūdikį, atsisakydama savo motinystės teisių į pagimdytą vaiką (surogacija), yra niekiniai ir negalioja.
