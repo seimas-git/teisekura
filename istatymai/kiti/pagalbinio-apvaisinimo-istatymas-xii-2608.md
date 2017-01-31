@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2016-09-19, i. k. 2016-23713
+
 LIETUVOS RESPUBLIKOS
 PAGALBINIO APVAISINIMO
 ĮSTATYMAS
@@ -63,15 +65,41 @@ Vilnius
 
 5. Pagalbinis apvaisinimas negali būti naudojamas suteikti pagalbinio apvaisinimo būdu pradėtam vaikui tam tikrų savybių, taip pat ir norimą lytį, išskyrus atvejus, kai siekiama išvengti didelę negalią sukeliančios ligos, kurios kriterijus nustato sveikatos apsaugos ministras, ar ją gydyti.
 
-6. Lytinės ląstelės ir embrionai negali būti komercinių sandorių objektas. Ši nuostata neriboja lytinių ląstelių donoro teisės gauti kompensaciją už lytinių ląstelių donorystės metu patirtas išlaidas. Kompensacijos apskaičiavimo ir mokėjimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+6. Lytinės ląstelės ir embrionai negali būti komercinių sandorių objektas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
 
 7. Pagalbinis apvaisinimas gali būti atliekamas tik naudojant apvaisinamos moters ir lytinių ląstelių donoro, su ja gyvenančio įstatymu nustatyta tvarka sutuoktinio ar sugyventinio, lytines ląsteles, išskyrus atvejus, kai vieno iš sutuoktinių ar partnerio lytinės ląstelės yra pažeistos ar jų nepakanka ir dėl to jos negali būti panaudotos pagalbiniam apvaisinimui, taip pat tais atvejais, kai su jomis yra didelė rizika perduoti ligą, sukeliančią didelę negalią, kurios kriterijus nustato sveikatos apsaugos ministras.
 
-8. Embriono donorystė yra draudžiama.
+8. Embriono donorystė yra draudžiama, išskyrus atvejus, kai donorystei yra naudojamas lytinių ląstelių banke laikomas embrionas, kurio raštu atsisakė asmenys, nurodyti šio įstatymo 5 straipsnio 3 dalyje. Šiuo atveju embriono donorais laikomi abu sutuoktiniai (sugyventiniai). Embriono atsisakymas yra galimas ne anksčiau kaip praėjus dvejiems metams nuo pagalbinio apvaisinimo pradžios. Embriono atsisakymo ir jo panaudojimo kitų sutuoktinių (sugyventinių) pagalbiniam apvaisinimui tvarką nustato sveikatos apsaugos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
 
-9. Lytinių ląstelių recipiento, lytinių ląstelių donoro ir vaiko, pradėto panaudojant donoro lytines ląsteles, asmens duomenys yra konfidencialūs. Lytinių ląstelių recipientui, jo sutuoktiniui (sugyventiniui) ir vaikui, gimusiam panaudojant donoro lytines ląsteles, donoro tapatybė neatskleidžiama, o donorui neatskleidžiama lytinių ląstelių recipiento, jo sutuoktinio (sugyventinio) ir vaiko tapatybė, išskyrus šio straipsnio 10 dalyje nurodytus atvejus.
+9. Lytinių ląstelių ar embriono recipiento, lytinių ląstelių donoro, duodančio lytines ląsteles ne sutuoktinio (sugyventinio) pagalbiniam apvaisinimui (toliau – lytinių ląstelių donoras (trečiasis asmuo), embriono donorų ir vaiko, pradėto panaudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną, asmens duomenys yra konfidencialūs. Lytinių ląstelių ar embriono recipientui, jo sutuoktiniui (sugyventiniui) ir vaikui, gimusiam panaudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną, lytinių ląstelių donoro (trečiojo asmens) ar embriono donorų tapatybė neatskleidžiama, o lytinių ląstelių donorui (trečiajam asmeniui) ar embriono donorams neatskleidžiama lytinių ląstelių ar embriono recipiento, jo sutuoktinio (sugyventinio) ir vaiko tapatybė, išskyrus šio straipsnio 10 dalyje nurodytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
 
-10. Vaikui, gimusiam pagalbinio apvaisinimo būdu panaudojant donoro lytines ląsteles, taip pat lytinių ląstelių donorui teismo leidimu gali būti suteikta informacija apie atitinkamą lytinių ląstelių donorą ar vaiką, gimusį panaudojant donoro lytines ląsteles, jeigu ši informacija reikalinga dėl vaiko ar lytinių ląstelių donoro sveikatos ar kitų svarbių priežasčių.
+10. Informacija apie:
+
+1) lytinių ląstelių donorą (trečiąjį asmenį), embriono donorus ar vaiką, gimusį panaudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną, gali būti suteikta vaikui, gimusiam po pagalbinio apvaisinimo panaudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną, taip pat lytinių ląstelių donorui (trečiajam asmeniui) ar embriono donorams teismo leidimu, jeigu ši informacija reikalinga dėl vaiko, lytinių ląstelių donoro (trečiojo asmens) ar embriono donorų sveikatos ar kitų svarbių priežasčių;
+
+2) lytinių ląstelių donoro (trečiojo asmens) ar embriono donorų tapatybę, jiems sutikus, gali būti suteikta asmeniui, gimusiam po pagalbinio apvaisinimo panaudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną, kai šis sulaukia pilnametystės ar įgyja visišką veiksnumą. Šiame punkte numatytos teisės įgyvendinimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
+
+11. Lytinių ląstelių ir embriono įvežimas į Lietuvos Respublikos teritoriją ir išvežimas iš jos yra draudžiami, išskyrus:
+
+1)  lytinių ląstelių ir (ar) embriono, skirtų autologiniam naudojimui, įvežimą į Lietuvos Respubliką ir išvežimą iš jos;
+
+2) lytinių ląstelių donorų (trečiųjų asmenų) lytinių ląstelių, skirtų pagalbiniam apvaisinimui, įvežimą į Lietuvos Respubliką iš Europos Sąjungos ir (ar) Europos ekonominės erdvės valstybių. Lytinių ląstelių donorų (trečiųjų asmenų) lytinių ląstelių įvežimą vykdo ir pagalbinio apvaisinimo paslaugas, kurių metu naudojamos įvežtos lytinių ląstelių donorų (trečiųjų asmenų) lytinės ląstelės, teikia universiteto ligoninės, šio įstatymo nustatyta tvarka įgijusios teisę teikti licencijuojamas pagalbinio apvaisinimo ir lytinių ląstelių banko paslaugas.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
+
+12. Lytinių ląstelių ir embriono tranzitas per Lietuvos Respublikos teritoriją yra galimas tik gavus sveikatos apsaugos ministro leidimą. Lytinių ląstelių ir embriono, skirtų autologiniam naudojimui, įvežimo į Lietuvos Respublikos teritoriją ir išvežimo iš jos tvarką, lytinių ląstelių, skirtų pagalbiniam apvaisinimui, įvežimo į Lietuvos Respubliką bei lytinių ląstelių ir embriono tranzito per Lietuvos Respublikos teritoriją tvarką nustato sveikatos apsaugos ministras.
+Papildyta straipsnio dalimi:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
 
 4 straipsnis. Teisė teikti pagalbinio apvaisinimo ir (ar) lytinių ląstelių banko paslaugas
 
@@ -137,7 +165,7 @@ Veiksnus pilnametis asmuo, o nepilnametis asmuo – nuo 14 metų Lietuvos Respub
 
 10 straipsnis. Embriono apsauga
 
-1. Valstybė skatina pagalbinio apvaisinimo technologijų, kuriomis siekiama embrionų gyvybingumo ir didžiausios saugaus nėštumo bei gimdymo tikimybės, taip pat kuriomis embrionai sukuriami panaudojant šaldytas moteriškas lytines ląsteles, vystymą.  Embrionų gali būti sukuriama tiek, kiek vienu metu pavyksta sukurti, tačiau galutinį sprendimą dėl sukuriamų embrionų skaičiaus priima abu sutuoktiniai (sugyventiniai), pasitarę su gydytoju. Sprendimas fiksuojamas medicinos dokumentuose, gavus informuoto paciento rašytinį sutikimą. Vienu metu į moters organizmą perkeliamų embrionų skaičius negali viršyti trijų. Medicinos dokumentuose taip pat fiksuojama informacija apie:
+1. Valstybė skatina pagalbinio apvaisinimo technologijų, kuriomis siekiama embrionų gyvybingumo ir didžiausios saugaus nėštumo bei gimdymo tikimybės, taip pat kuriomis embrionai sukuriami panaudojant šaldytas moteriškas lytines ląsteles, vystymą. Embrionų gali būti sukuriama tiek, kiek vienu metu pavyksta sukurti, tačiau galutinį sprendimą dėl sukuriamų embrionų skaičiaus priima abu sutuoktiniai (sugyventiniai), pasitarę su gydytoju. Sprendimas fiksuojamas medicinos dokumentuose, gavus informuoto paciento rašytinį sutikimą. Vienu metu į moters organizmą perkeliamų embrionų skaičius negali viršyti trijų. Medicinos dokumentuose taip pat fiksuojama informacija apie:
 
 1) paimtų moteriškų lytinių ląstelių skaičių;
 
@@ -149,7 +177,12 @@ Veiksnus pilnametis asmuo, o nepilnametis asmuo – nuo 14 metų Lietuvos Respub
 
 5) į moters organizmą perkeltų embrionų skaičių;
 
-6) saugomų embrionų skaičių.
+6) šio straipsnio 5 dalyje nustatytu atveju saugomų embrionų skaičių;
+
+7) embrionų, kurie buvo saugomi šio straipsnio 5 dalyje nustatytu atveju, perkėlimą į moters organizmą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
 
 2. Įvertinus galinčią kilti žalą motinos ir (ar) vaiko (vaikų), kuris (kurie) gims po pagalbinio apvaisinimo, sveikatai ir imantis atsargumo priemonių, procedūros su embrionu ar lytinėmis ląstelėmis, neatsižvelgiant į procedūros, skirtos lytinėms ląstelėms in vitro subrandinti, embriono implantacijai gimdoje pagerinti ar atliekamos kitais, ne biomedicininių tyrimų, tikslais, pobūdį (mechaninis ar medikamentinis poveikis), yra leidžiamos tik tuo atveju, jeigu laikomasi visų šių sąlygų:
 
@@ -167,13 +200,20 @@ Veiksnus pilnametis asmuo, o nepilnametis asmuo – nuo 14 metų Lietuvos Respub
 
 6. Kol dėl šio straipsnio 5 dalyje nurodytų aplinkybių embrionai laikomi lytinių ląstelių banke, kiti embrionai tos pačios moters pagalbiniam apvaisinimui negali būti kuriami.
 
+7. Draudžiama naikinti pagalbinio apvaisinimo metu sukurtą ir į moters organizmą neperkeltą embrioną. Pagalbinio apvaisinimo metu sukurtas embrionas gali būti naudojamas tik moters pagalbiniam apvaisinimui.
+Papildyta straipsnio dalimi:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
+
 11 straipsnis. Surogacijos draudimas
 
 Civiliniai sandoriai, kai viena moteris įsipareigoja pastoti, išnešioti ir pagimdžiusi perduoti kitam asmeniui ar asmenims kūdikį, atsisakydama savo motinystės teisių į pagimdytą vaiką (surogacija), yra niekiniai ir negalioja.
 
 12 straipsnis. Pagalbinio apvaisinimo būdu pradėto vaiko kilmė
 
-Pagalbinio apvaisinimo būdu pradėto vaiko kilmė patvirtinama vadovaujantis Civiliniame kodekse nurodytais bendraisiais vaiko kilmės nustatymo pagrindais.
+Asmenys, pasirašę informuoto paciento sutikimą atlikti pagalbinį apvaisinimą, laikomi vaiko, gimusio po pagalbinio apvaisinimo, tėvais pagal įstatymą. Asmenys, pasirašę informuoto paciento sutikimą atlikti pagalbinį apvaisinimą, lytinių ląstelių donoras (trečiasis asmuo), embriono donorai ar vaikas, gimęs po pagalbinio apvaisinimo naudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną, neturi teisės reikalauti, kad lytinių ląstelių donoro (trečiojo asmens) ar embriono donorų tėvystė (motinystė) būtų pripažinta ar nustatyta dėl vaiko, pradėto pagalbinio apvaisinimo būdu naudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną. Lytinių ląstelių donoro (trečiojo asmens), embriono donorų ir vaiko, gimusio po pagalbinio apvaisinimo naudojant lytinių ląstelių donoro (trečiojo asmens) lytines ląsteles ar embriono donorų embrioną, bei jų giminaičių tarpusavio asmeninės neturtinės ir turtinės teisės bei pareigos neatsiranda.
+
+Straipsnio pakeitimai:
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
 
 13 straipsnis. Pranešimas apie pavojingus nepageidaujamus reiškinius ir (ar) reakcijas
 
@@ -238,3 +278,10 @@ priedas
 2. 2006 m. vasario 8 d. Komisijos direktyva 2006/17/EB, įgyvendinanti Europos Parlamento ir Tarybos direktyvą 2004/23/EB, nustatančią žmogaus audinių ir ląstelių donorystės, įsigijimo, ištyrimo, žmogaus audinių ir ląstelių kokybės ir saugos standartus (OL 2006 L 38, p. 40).
 
 3. 2006 m. spalio 24 d. Komisijos direktyva 2006/86/EB, įgyvendinanti Europos Parlamento ir Tarybos direktyvą 2004/23/EB dėl atsekamumo reikalavimų, pranešimo apie pavojingas nepageidaujamas reakcijas ir reiškinius bei žmogaus audinių ir ląstelių kodavimo, apdorojimo, konservavimo, laikymo ir paskirstymo tam tikrų techninių reikalavimų (OL 2006 L 294, p. 32).
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-201](../../pakeitimai/2017/XIII-201.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01328
+Lietuvos Respublikos pagalbinio apvaisinimo įstatymo Nr. XII-2608 3, 10 ir 12 straipsnių pakeitimo įstatymas
