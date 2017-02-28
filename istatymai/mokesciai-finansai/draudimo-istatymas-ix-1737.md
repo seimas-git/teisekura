@@ -1335,9 +1335,13 @@ Straipsnio pakeitimai:
 
 53 straipsnis. Auditas
 
-1. Draudimo ar perdraudimo įmonės metinių finansinių ataskaitų rinkinį turi audituoti audito įmonė, kurios auditoriai turi draudimo įmonių, perdraudimo įmonių arba finansų įstaigų audito patirties.
+1. Draudimo ar perdraudimo įmonės metinių finansinių ataskaitų rinkinį turi audituoti audito įmonė, kuri turi draudimo įmonių, perdraudimo įmonių arba finansų įstaigų audito patirties.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-98](../../pakeitimai/2016/XIII-98.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29410
 
-2. Draudimo ar perdraudimo įmonė per 10 dienų nuo audito įmonės pasirinkimo privalo pranešti priežiūros institucijai apie pasirinktą audito įmonę ir jos paskirtus auditorius. Jeigu audito įmonės auditoriai neturi draudimo įmonių, perdraudimo įmonių arba finansų įstaigų audito patirties ar yra pagrindas abejoti audito įmonės nepriklausomumu nuo audituojamos draudimo įmonės ar perdraudimo įmonės, priežiūros institucijos reikalavimu draudimo ar perdraudimo įmonė privalo pakeisti audito įmonę ar paskirtus auditorius. Tas pats auditorius (auditorius, dalyvavęs atliekant draudimo ar perdraudimo įmonės auditą ar pasirašęs auditoriaus išvadą) negali atlikti tos pačios draudimo ar perdraudimo įmonės audito ilgiau kaip 5 metus iš eilės. Pasibaigus šiam laikotarpiui, auditorius 2 metus negali atlikti šios draudimo ar perdraudimo įmonės audito.
+2. Draudimo ar perdraudimo įmonė per 10 dienų nuo audito įmonės pasirinkimo privalo pranešti priežiūros institucijai apie pasirinktą audito įmonę ir jos paskirtus auditorius. Jeigu audito įmonės auditoriai neturi draudimo įmonių, perdraudimo įmonių arba finansų įstaigų audito patirties ar yra pagrindas abejoti audito įmonės ar jos paskirto auditoriaus nepriklausomumu nuo audituojamos draudimo įmonės ar perdraudimo įmonės, priežiūros institucijos reikalavimu draudimo ar perdraudimo įmonė privalo pakeisti audito įmonę ar jos paskirtus auditorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-98](../../pakeitimai/2016/XIII-98.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29410
 
 3. Audito įmonės pareigos atliekant draudimo ar perdraudimo įmonės finansinių ataskaitų rinkinio auditą:
 
@@ -4116,3 +4120,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2446](../../pakeitimai/2016/XII-2446.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17714
 Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 11, 204, 205, 209 ir 210 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-98](../../pakeitimai/2016/XIII-98.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29410
+Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 53 straipsnio pakeitimo įstatymas
