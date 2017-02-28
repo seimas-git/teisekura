@@ -395,13 +395,17 @@ KREDITO UNIJOS VALDYMAS
 
 2) keisti kredito unijos buveinę;
 
-3) rinkti ir atšaukti stebėtojų tarybos, valdybos, paskolų komiteto narius ir iš jų atitinkamai – stebėtojų tarybos, valdybos, paskolų komiteto pirmininkus, atestuotą auditorių ar audito įmonę;
+3) rinkti ir atšaukti stebėtojų tarybos, valdybos, paskolų komiteto narius ir iš jų atitinkamai – stebėtojų tarybos, valdybos, paskolų komiteto pirmininkus, auditorių ar audito įmonę;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 4) priimti nutarimą pašalinti narį iš kredito unijos;
 
 5) nustatyti metines išmokas (tantjemas) kredito unijos vadovams ir paskolų komiteto nariams;
 
-6) nustatyti lėšų, kurias galima skirti atestuoto auditoriaus arba audito įmonės darbui apmokėti, limitą;
+6) nustatyti lėšų, kurias galima skirti auditoriaus arba audito įmonės darbui apmokėti, limitą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 7) tvirtinti metinę kredito unijos pajamų ir išlaidų sąmatą;
 
@@ -523,7 +527,9 @@ KREDITO UNIJOS VALDYMAS
 
 5) periodiškai vertina kredito unijos vidaus audito tarnybos ataskaitas;
 
-6) pateikia visuotiniam narių susirinkimui savo išvadas ir pasiūlymus dėl metinių finansinių ataskaitų rinkinio, pelno paskirstymo ir (ar) nuostolių atlyginimo tvarkos projektų bei valdybos parengtos kredito unijos veiklos ataskaitos, taip pat dėl vidaus audito tarnybos ir atestuoto auditoriaus ar audito įmonės nustatytų pažeidimų ir kitų trūkumų;
+6) pateikia visuotiniam narių susirinkimui savo išvadas ir pasiūlymus dėl metinių finansinių ataskaitų rinkinio, pelno paskirstymo ir (ar) nuostolių atlyginimo tvarkos projektų bei valdybos parengtos kredito unijos veiklos ataskaitos, taip pat dėl vidaus audito tarnybos ir auditoriaus ar audito įmonės nustatytų pažeidimų ir kitų trūkumų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 7) nustato ir tvirtina skolinimo kredito unijos vadovams ir su kredito unijos vadovais artimaisiais ryšiais susijusiems asmenims sąlygas ir tvarką;
 
@@ -549,7 +555,9 @@ KREDITO UNIJOS VALDYMAS
 
 6. Stebėtojų tarybos posėdis yra teisėtas, kai jame dalyvauja daugiau kaip pusė jos narių. Nutarimas laikomas priimtu, jeigu už balsavo daugiau dalyvaujančių posėdyje stebėtojų tarybos narių negu prieš. Stebėtojų tarybos nariai turi lygias teises. Balsavimo metu kiekvienas narys turi po vieną balsą. Jeigu stebėtojų tarybos narys negali atvykti į posėdį, savo valią – už ar prieš balsuojamą nutarimą, su kurio projektu jis susipažinęs, – ne vėliau kaip iki posėdžio pradžios gali pranešti raštu.
 
-7. Stebėtojų taryba turi teisę pasikviesti atestuotą auditorių arba audito įmonę patikrinti ir įvertinti kredito unijos finansines ataskaitas ir buhalterinę apskaitą.
+7. Stebėtojų taryba turi teisę pasikviesti auditorių arba audito įmonę patikrinti ir įvertinti kredito unijos finansines ataskaitas ir buhalterinę apskaitą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 8. Stebėtojų tarybos reikalavimu kredito unijos valdyba ir administracijos vadovas privalo pateikti stebėtojų tarybai dokumentus, susijusius su kredito unijos veikla, taip pat sudaryti sąlygas patikrinti kredito unijos veiklą.
 
@@ -1023,21 +1031,27 @@ KREDITO UNIJOS APSKAITA. FINANSINIŲ ATASKAITŲ RINKINIAI IR AUDITAS
 
 4. Pasibaigus finansiniams metams, kredito unija privalo:
 
-1) ne vėliau kaip prieš 10 dienų iki eilinio kredito unijos visuotinio narių susirinkimo sudaryti sąlygas kredito unijos nariams susipažinti su atestuoto auditoriaus ar audito įmonės patikrintu metinių finansinių ataskaitų rinkiniu, sprendimo dėl pelno paskirstymo projektu ir auditoriaus išvada;
+1) ne vėliau kaip prieš 10 dienų iki eilinio kredito unijos visuotinio narių susirinkimo sudaryti sąlygas kredito unijos nariams susipažinti su auditoriaus ar audito įmonės audituotu metinių finansinių ataskaitų rinkiniu, sprendimo dėl pelno paskirstymo projektu ir auditoriaus išvada;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 2) ne vėliau kaip per 3 mėnesius nuo finansinių metų pabaigos kredito unijos visuotinio narių susirinkimo sprendimu patvirtinti metinių finansinių ataskaitų rinkinį ir priimti sprendimą dėl pelno paskirstymo;
 
-3) per 5 darbo dienas po kredito unijos visuotinio narių susirinkimo sprendimo dėl metinių finansinių ataskaitų rinkinio patvirtinimo priėmimo dienos pateikti priežiūros institucijai atestuoto auditoriaus arba audito įmonės patikrintą ir šio susirinkimo patvirtintą metinių finansinių ataskaitų rinkinį ir sprendimą dėl pelno paskirstymo;
+3) per 5 darbo dienas po kredito unijos visuotinio narių susirinkimo sprendimo dėl metinių finansinių ataskaitų rinkinio patvirtinimo priėmimo dienos pateikti priežiūros institucijai auditoriaus arba audito įmonės audituotą ir šio susirinkimo patvirtintą metinių finansinių ataskaitų rinkinį ir sprendimą dėl pelno paskirstymo;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 4) per 4 mėnesius nuo finansinių metų pabaigos priežiūros institucijos nustatyta tvarka paskelbti metinių finansinių ataskaitų rinkinį, auditoriaus išvadą ir kitą priežiūros institucijos nurodytą informaciją visuomenei.
 
-5. Kredito unijos visuotinis narių susirinkimas negali priimti sprendimo dėl pelno paskirstymo, jeigu nėra atestuoto auditoriaus ar audito įmonės atliktas metinių finansinių ataskaitų rinkinio patikrinimas.
+5. Kredito unijos visuotinis narių susirinkimas negali priimti sprendimo dėl pelno paskirstymo, jeigu nėra auditoriaus ar audito įmonės atlikto metinių finansinių ataskaitų rinkinio audito.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 6. Premijos ir kitos kredito unijos įstatuose nustatytos išmokos kredito unijos vadovams išmokamos metams pasibaigus, jeigu tokį sprendimą priima kredito unijos visuotinis narių susirinkimas, tvirtindamas metinių finansinių ataskaitų rinkinį.
 
 52 straipsnis. Auditas
 
-1. Atestuotas auditorius ar audito įmonė turi atlikti kredito unijos metinių finansinių ataskaitų rinkinių auditą ir tuo remdamiesi pateikti auditoriaus išvadą dėl šių ataskaitų rinkinių ir audito ataskaitą. Audito ataskaitoje auditorius turi pateikti informaciją apie tai, ar kredito unija:
+1. Auditorius ar audito įmonė turi atlikti kredito unijos metinių finansinių ataskaitų rinkinių auditą ir tuo remdamiesi pateikti auditoriaus išvadą dėl šių ataskaitų rinkinių ir audito ataskaitą. Audito ataskaitoje auditorius turi pateikti informaciją apie tai, ar kredito unija:
 
 1) tiksliai ir kvalifikuotai įvertino turtą pagal Lietuvos Respublikoje galiojančius teisės aktus;
 
@@ -1051,13 +1065,19 @@ KREDITO UNIJOS APSKAITA. FINANSINIŲ ATASKAITŲ RINKINIAI IR AUDITAS
 
 6) turi tinkamas vidaus kontrolės ir informacines sistemas.
 
-2. Kredito unijos visuotinis narių susirinkimas renka atestuotą auditorių ar audito įmonę einamųjų ir ne daugiau kaip dvejų ateinančių finansinių metų metinių finansinių ataskaitų rinkiniams patikrinti.
+2. Kredito unijos, kuri nėra pripažinta viešojo intereso įmone pagal Lietuvos Respublikos finansinių ataskaitų audito įstatymą, auditorius negali atlikti tos pačios kredito unijos audito ilgiau kaip 5 finansinius metus iš eilės.
 
-3. Kredito unija iki einamųjų finansinių metų pirmojo pusmečio pabaigos privalo su kredito unijos visuotinio narių susirinkimo išrinktu atestuotu auditoriumi ar audito įmone sudaryti sutartį dėl metinių finansinių ataskaitų rinkinių audito.
+3. Kredito unija iki einamųjų finansinių metų pirmojo pusmečio pabaigos privalo su kredito unijos visuotinio narių susirinkimo išrinktu auditoriumi ar audito įmone sudaryti sutartį dėl metinių finansinių ataskaitų rinkinių audito.
+
+Straipsnio pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 53 straipsnis. Reikalavimai auditoriui ir audito įmonei, jų pareigos ir atsakomybė
 
-Reikalavimus auditoriui ir audito įmonei, jų pareigas ir atsakomybę nustato Lietuvos Respublikos finansų įstaigų įstatymas.
+Reikalavimus auditoriui ir audito įmonei, jų pareigas ir atsakomybę nustato Lietuvos Respublikos finansų įstaigų įstatymas, Lietuvos Respublikos finansinių ataskaitų audito įstatymas.
+
+Straipsnio pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 AŠTUNTASIS SKIRSNIS
 KREDITO UNIJŲ PRIEŽIŪRA
@@ -1094,9 +1114,13 @@ KREDITO UNIJŲ PRIEŽIŪRA
 
 2) jeigu kredito unijos organų priimti sprendimai kelia pavojų kredito unijos veiklos stabilumui ir patikimumui, įstatymų nustatyta tvarka kreiptis į teismą, kad kredito unijos organų priimti sprendimai būtų pripažinti negaliojančiais;
 
-3) sudaryti sutartis su atestuotais auditoriais ar audito įmonėmis, turto vertintojais ar kitais tinkamą kvalifikaciją turinčiais asmenimis dėl kredito unijos patikrinimo atlikimo, kad būtų nustatyta kredito unijos turto vertė, kredito unijos finansinė būklė, įvertintos prisiimtos rizikos ar patikrinti kiti kredito unijos veiklos klausimai. Jeigu atlikus patikrinimą nustatoma, kad kredito unija priežiūros institucijai pateikė neteisingą informaciją, ar nustatomi kiti padaryti teisės aktų pažeidimai, priežiūros institucijos patirtas patikrinimo organizavimo išlaidas atlygina kredito unija. Kai pagal sutartis su priežiūros institucija veikiantys šiame punkte nurodyti asmenys atlieka kredito unijos patikrinimą, šiems asmenims taikomos šio įstatymo 59 straipsnio 2 ir 3 dalių nuostatos;
+3) sudaryti sutartis su auditoriais ar audito įmonėmis, turto vertintojais ar kitais tinkamą kvalifikaciją turinčiais asmenimis dėl kredito unijos patikrinimo atlikimo, kad būtų nustatyta kredito unijos turto vertė, kredito unijos finansinė būklė, įvertintos prisiimtos rizikos ar patikrinti kiti kredito unijos veiklos klausimai. Jeigu atlikus patikrinimą nustatoma, kad kredito unija priežiūros institucijai pateikė neteisingą informaciją, ar nustatomi kiti padaryti teisės aktų pažeidimai, priežiūros institucijos patirtas patikrinimo organizavimo išlaidas atlygina kredito unija. Kai pagal sutartis su priežiūros institucija veikiantys šiame punkte nurodyti asmenys atlieka kredito unijos patikrinimą, šiems asmenims taikomos šio įstatymo 59 straipsnio 2 ir 3 dalių nuostatos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
-4) reikalauti, kad būtų pakeistas atestuotas auditorius ar audito įmonė, atliekantys kredito unijos finansinių ataskaitų rinkinių patikrinimą, jeigu audito įmonė ar atestuotas auditorius neatitinka (nevykdo) įstatymų nustatytų reikalavimų.
+4) reikalauti, kad būtų pakeistas auditorius ar audito įmonė, atliekantys kredito unijos finansinių ataskaitų rinkinių auditą, jeigu audito įmonė ar auditorius neatitinka (nevykdo) įstatymų nustatytų reikalavimų.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 2. Priežiūros institucija, nustačiusi teisės aktų pažeidimus ar kredito unijos veiklos trūkumus arba nustačiusi, kad kredito unijos veikla kelia grėsmę kredito unijos veiklos stabilumui ir patikimumui, turi teisę duoti kredito unijai tokius rašytinius privalomus nurodymus:
 
@@ -1387,7 +1411,9 @@ Kredito unija reorganizuojama ir likviduojama Lietuvos Respublikos civilinio kod
 
 9. Bendrovės steigimo dokumentai netenka galios, jeigu jie nebuvo pateikti Juridinių asmenų registrui per 12 mėnesių nuo steigimo dokumentų pasirašymo dienos.
 
-10. Atsiskaitant su pertvarkomos kredito unijos nariais, kurie atsisako tapti po pertvarkymo veiksiančios bendrovės akcininkais, taikomos šio įstatymo 14 straipsnio 2 dalies nuostatos arba atsiskaitymas gali būti atliekamas atsižvelgiant į kredito unijos tarpinę balansinę ataskaitą, jeigu ji patikrinta atestuoto auditoriaus ar audito įmonės, ir netaikomos šio įstatymo 14 straipsnio 3 dalies nuostatos. Su šiais asmenimis turi būti atsiskaitoma ne vėliau kaip iki kredito unijos pertvarkymo baigimo dienos.
+10. Atsiskaitant su pertvarkomos kredito unijos nariais, kurie atsisako tapti po pertvarkymo veiksiančios bendrovės akcininkais, taikomos šio įstatymo 14 straipsnio 2 dalies nuostatos arba atsiskaitymas gali būti atliekamas atsižvelgiant į kredito unijos tarpinę balansinę ataskaitą, jeigu ji patikrinta auditoriaus ar audito įmonės, ir netaikomos šio įstatymo 14 straipsnio 3 dalies nuostatos. Su šiais asmenimis turi būti atsiskaitoma ne vėliau kaip iki kredito unijos pertvarkymo baigimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
 72 straipsnis. Kredito unijos likvidavimas
 
@@ -1618,3 +1644,8 @@ Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 62, 73 straipsnių ir pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2567](../../pakeitimai/2016/XII-2567.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20320
 Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
+Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 pakeitimo įstatymo Nr. XII-2567 2 straipsnio pakeitimo įstatymas
