@@ -164,6 +164,10 @@ Straipsnio dalies pakeitimai:
 
 251. Sąjungos piliečio šeimos nario leidimo gyventi šalyje kortelė (toliau – Europos Sąjungos leidimo gyventi kortelė) – dokumentas, kuriuo patvirtinama Europos Sąjungos valstybės narės piliečio šeimos nario arba kito asmens, kuris pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise, kurie nėra Europos Sąjungos valstybės narės piliečiai, teisė laikinai ar nuolat gyventi Lietuvos Respublikoje.
 
+252. Sezoninis darbas – darbas, susijęs su sezoninėmis sąlygomis ar tam tikru metų periodu pasikartojančiais įvykiais ar veiklomis, kai darbuotojų reikia daugiau negu vykdant įprastą veiklą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
+
 26. Šeimos nariai – sutuoktinis arba asmuo, su kuriuo sudaryta registruotos partnerystės sutartis, nepilnamečiai vaikai (įvaikiai) (toliau – vaikai), įskaitant sutuoktinio arba asmens, su kuriuo sudaryta registruotos partnerystės sutartis, nepilnamečius vaikus, jeigu jie nesusituokę ir yra priklausomi nuo tėvų, taip pat pirmos eilės tiesiosios aukštutinės linijos giminaičiai, kurie išlaikomi ne mažiau kaip vienus metus ir negali pasinaudoti kitų šeimos narių, gyvenančių užsienio valstybėje, parama.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
@@ -346,7 +350,13 @@ Vizų rūšys yra šios:
 
 1. Šengeno vizos išdavimui taikomos procedūros ir sąlygos, nustatytos Vizų kodekse.
 
-2. Iš užsieniečio, pateikiančio dokumentus Šengeno vizai gauti, paimami ir į Užsieniečių registrą įrašomi biometriniai duomenys tapatybei patvirtinti – veido atvaizdas ir dešimties pirštų atspaudai, išskyrus Vizų kodekse numatytus atvejus.
+2. Užsienietis, kuris pagal šio Įstatymo 621 straipsnį gavo leidimą dirbti sezoninį darbą ne ilgesniam kaip 90 dienų laikotarpiui, šiuo pagrindu gali kreiptis dėl Šengeno vizos išdavimo.
+Papildyta straipsnio dalimi:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
+
+3. Iš užsieniečio, pateikiančio dokumentus Šengeno vizai gauti, paimami ir į Užsieniečių registrą įrašomi biometriniai duomenys tapatybei patvirtinti – veido atvaizdas ir dešimties pirštų atspaudai, išskyrus Vizų kodekse numatytus atvejus.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 Straipsnio pakeitimai:
 [Nr. XI-2189](../../pakeitimai/2012/XI-2189.md), 2012-06-30, Žin., 2012, Nr. 85-4450 (2012-07-19)
@@ -1021,9 +1031,10 @@ Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
 
 1. Leidimas laikinai gyventi gali būti išduodamas užsieniečiui, kuris ketina dirbti Lietuvos Respublikoje, kai jis:
 
-1) turi leidimą dirbti, išduotą pagal šio Įstatymo 57 straipsnio 1 dalies 2 punktą;
+1) turi leidimą dirbti kaip stažuotojas ar praktikantas, išduotą pagal šio Įstatymo 57 straipsnio 1 dalies 2 punktą;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 2) pagal šio Įstatymo 58 straipsnio 5, 6 punktus yra atleidžiamas nuo pareigos įsigyti leidimą dirbti;
 
@@ -1564,7 +1575,9 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 [Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
-2) atvyksta į Lietuvos Respubliką dirbti sezoninių darbų arba dirbti kaip stažuotojas ar praktikantas;
+2) atvyksta į Lietuvos Respubliką dirbti sezoninio darbo arba dirbti kaip stažuotojas ar praktikantas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 3) Neteko galios nuo 2017-01-01
 Straipsnio punkto naikinimas:
@@ -1581,13 +1594,24 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
 
-3. Leidimas dirbti užsieniečiui gali būti išduodamas, jeigu Lietuvoje nėra specialisto, atitinkančio darbdavio keliamus kvalifikacinius reikalavimus.
+3. Leidimas dirbti užsieniečiui gali būti išduodamas, jeigu:
+
+1) Lietuvos Respublikoje nėra specialisto, atitinkančio darbdavio keliamus kvalifikacinius reikalavimus;
+
+2) pateikiamas darbdavio įsipareigojimas įdarbinti užsienietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui;
+
+3) pateikiami dokumentai, patvirtinantys užsieniečio turimą kvalifikaciją ir ne mažesnę negu vienerių metų darbo patirtį pagal turimą kvalifikaciją per pastaruosius dvejus metus, išskyrus užsienietį, kuris atvyksta dirbti kaip stažuotojas ar praktikantas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 4. Neteko galios nuo 2015-03-01
 Straipsnio dalies naikinimas:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
 
-5. Leidimo dirbti užsieniečiams išdavimo sąlygas ir tvarką nustato socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru.
+5. Leidimo dirbti užsieniečiams išdavimo tvarką nustato socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 6. Leidimą dirbti (prireikus jo dublikatą) užsieniečiui išduoda ir panaikina, leidimo dirbti galiojimo laiką pratęsia Lietuvos darbo birža.
 
@@ -1684,7 +1708,9 @@ Užsieniečio prašymas išduoti leidimą dirbti turi būti išnagrinėtas ne v�
 
 1. Leidimas dirbti užsieniečiui išduodamas iki 2 metų, nurodant darbą (pareigas) ir įmonę, įstaigą ar organizaciją, kurioje užsienietis dirbs.
 
-2. Užsieniečiui, kuris atvyksta į Lietuvos Respubliką dirbti sezoninių darbų, leidimas dirbti išduodamas iki 6 mėnesių per vienerius metus, skaičiuojant nuo pirmosios atvykimo į Lietuvos Respubliką dienos.
+2. Užsieniečiui, kuris atvyksta į Lietuvos Respubliką dirbti sezoninio darbo, leidimas dirbti išduodamas iki 6 mėnesių per 12 mėnesių laikotarpį, skaičiuojant nuo pirmosios atvykimo į Lietuvos Respubliką dienos. Leidimo dirbti sezoninį darbą galiojimas iki 6 mėnesių gali sudaryti vieną nepertraukiamą laikotarpį arba kelis trumpesnius laikotarpius, kurių bendra trukmė negali viršyti nustatyto 6 mėnesių per 12 mėnesių laikotarpio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 3. Užsieniečiui, kuris atvyksta dirbti į Lietuvos Respubliką kaip stažuotojas ar praktikantas, leidimas dirbti išduodamas vieneriems metams, jo galiojimas gali būti pratęsiamas išimtiniais atvejais, kai stažuotės ar praktikos laikotarpis yra ilgesnis negu vieneri metai ir tai būtina atitinkamos srities kvalifikacijai įgyti.
 
@@ -1712,26 +1738,75 @@ Straipsnio pakeitimas:
 [Nr. XI-392](../../pakeitimai/2009/XI-392.md), 2009-07-22, Žin., 2009, Nr. 93-3984 (2009-08-04)
 [Nr. XII-965](../../pakeitimai/2014/XII-965.md), 2014-06-26, paskelbta TAR 2014-07-10, i. k. 2014-09973
 
-63 straipsnis. Leidimo dirbti Lietuvos Respublikoje panaikinimo pagrindai
+621 straipsnis. Leidimo dirbti sezoninį darbą išdavimas
 
-Leidimas dirbti užsieniečiui panaikinamas, jeigu:
+1. Užsieniečiui, kuris ketina dirbti Lietuvos Respublikoje sezoninį darbą, leidimas dirbti gali būti išduodamas, jeigu:
+
+1) Lietuvos Respublikoje nėra tinkamo darbuotojo dirbti sezoninį darbą. Sąvoka „tinkamas darbuotojas“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos užimtumo rėmimo įstatyme;
+
+2) užsieniečio pagrindinė gyvenamoji vieta yra užsienio valstybėje;
+
+3) užsienietis ketina dirbti pagal darbo sutartį, kuri gali būti sudaryta tik tiesiogiai su darbdaviu (Lietuvos Respublikoje įsteigtu juridiniu asmeniu arba fiziniu asmeniu, kuris yra nuolatinis Lietuvos Respublikos gyventojas);
+
+4) užsienietis Lietuvos Respublikoje nuosavybės teise turi tinkamą gyvenamąją patalpą, kurios gyvenamasis plotas, tenkantis kiekvienam pilnamečiam asmeniui, deklaravusiam joje gyvenamąją vietą, būtų ne mažesnis kaip 7 kvadratiniai metrai, ar tokia patalpa naudojasi nuomos ar panaudos pagrindais (jei atitinkama sutartis sudaryta ne trumpesniam kaip leidimo dirbti galiojimo laikotarpiui ir yra įregistruota Lietuvos Respublikos nekilnojamojo turto registre) arba pateikia patvirtintą fizinio ar juridinio asmens įsipareigojimą leidimo dirbti galiojimo laikotarpiu suteikti jam tinkamą gyvenamąją patalpą, atitinkančią šiame punkte nurodytą vienam asmeniui tenkančio gyvenamojo ploto reikalavimą. Kai užsieniečiui tinkamą gyvenamąją patalpą parūpina darbdavys arba jis tarpininkauja surandant tinkamą gyvenamąją patalpą užsieniečiui, turi būti nurodomos nuomos sąlygos leidimo dirbti galiojimo laikotarpiu, o nuomos mokestis leidimo dirbti galiojimo laikotarpiu turi būti ne didesnis negu 30 procentų užsieniečio darbo užmokesčio, atskaičius mokesčius ir  valstybinio socialinio draudimo įmokas, ir negali būti automatiškai atskaitomas iš užsieniečio darbo užmokesčio;
+
+5) sezoninis darbas yra įtrauktas į socialinės apsaugos ir darbo ministro patvirtintą sezoninių darbų sąrašą.
+
+2. Užsienietis, turintis leidimą dirbti sezoninį darbą, arba šio straipsnio 1 dalies 4 punkte nurodytas darbdavys ne vėliau kaip per 7 dienas privalo pranešti teritorinei darbo biržai apie užsieniečio pakeistą tinkamą gyvenamąją patalpą.
+
+3. Užsieniečiui, kuris dirba Lietuvos Respublikoje sezoninį darbą, leidimo dirbti galiojimas gali būti pratęstas, jeigu jis pratęsia darbo sutartį su tuo pačiu darbdaviu, arba gali būti išduotas naujas leidimas dirbti, jeigu užsienietis pageidauja pakeisti darbdavį, kai nėra viršijamas šio Įstatymo 61 straipsnio 2 dalyje nurodytas ilgiausias leidimo dirbti galiojimo terminas. Užsienietis gali tik po vieną kartą pratęsti darbo sutartį su tuo pačiu darbdaviu arba pakeisti darbdavį.
+
+4. Lietuvos Respublikos valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos prižiūri, ar užsieniečiui leidimo dirbti sezoninį darbą galiojimo laikotarpiu suteikta gyvenamoji patalpa atitinka šio straipsnio 1 dalies 4 punkte nustatytus reikalavimus.
+
+5. Leidimų dirbti sezoninį darbą užsieniečiams išdavimo tvarką ir sezoninių darbų sąrašą nustato socialinės apsaugos ir darbo ministras.
+
+Papildyta straipsniu:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
+
+63 straipsnis. Atsisakymo išduoti leidimą dirbti ir leidimo dirbti panaikinimo pagrindai
+
+1. Leidimą dirbti užsieniečiui atsisakoma išduoti, jeigu:
+
+1) užsieniečio įdarbinimas neatitinka Lietuvos Respublikos darbo rinkos poreikių;
+
+2) užsienietis neatitinka leidimo dirbti išdavimo sąlygų, nustatytų šio Įstatymo 57 straipsnio 3 dalyje ar 621 straipsnio 1 dalyje;
+
+3) užsieniečio darbo užmokestis neatitinka šio Įstatymo 62 straipsnio 3 dalyje nurodyto dydžio;
+
+4) darbdaviui taikytos sankcijos dėl nelegalaus darbo;
+
+5) darbdavys (juridinis asmuo) yra likviduojamas, bankrutuojantis ar jam iškelta bankroto byla arba darbdavys nevykdo jokios ekonominės veiklos;
+
+6) darbdavys turi neatidėtų įsiskolinimų Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos, ar Valstybinio socialinio draudimo fondui;
+
+7) pateikti dokumentai yra suklastoti arba juose yra tikrovės neatitinkančių duomenų;
+
+8) pateikti ne visi reikalingi dokumentai;
+
+2. Leidimas dirbti užsieniečiui panaikinamas, jeigu:
 
 1) leidimą dirbti užsienietis gavo apgaulės būdu;
 
 2) darbo sutartis nutraukta;
 
-3) Neteko galios nuo 2017-01-01
-Straipsnio punkto naikinimas:
-[Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
+3) panaikinamas užsieniečio leidimas laikinai gyventi;
 
-4) panaikinamas užsieniečio leidimas laikinai gyventi;
+4) per šio Įstatymo 62 straipsnio 21 dalyje nustatytą terminą neužregistruota darbo sutartis;
 
-5) per šio Įstatymo 62 straipsnio 2 dalyje nustatytą terminą neužregistruota darbo sutartis;
+5) nustatoma, kad užsienietis neatitinka leidimo dirbti išdavimo sąlygų, nustatytų šio Įstatymo 57 straipsnio 3 dalyje ar 621 straipsnio 1 dalyje;
 
-6) nustatoma, kad užsienietis neatitinka būtinų leidimo dirbti išdavimo sąlygų.
+6) darbdaviui taikytos sankcijos dėl nelegalaus darbo;
+
+7) darbdavys (juridinis asmuo) yra likviduojamas ar buvo likviduotas arba darbdavys nevykdo jokios ekonominės veiklos;
+
+8) panaikinama užsieniečio viza, kuri buvo išduota leidimo dirbti pagrindu;
+
+3. Priimant sprendimą, kuriuo atsisakoma išduoti leidimą dirbti sezoninį darbą, ar sprendimą, kuriuo panaikinamas leidimas dirbti sezoninį darbą, turi būti atsižvelgiama į konkrečias aplinkybes, įskaitant užsieniečio interesus, ir laikomasi proporcingumo principo.
 
 Straipsnio pakeitimas:
 [Nr. XI-392](../../pakeitimai/2009/XI-392.md), 2009-07-22, Žin., 2009, Nr. 93-3984 (2009-08-04)
+Straipsnio pakeitimai:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 64 straipsnis. Neteisėtas darbas arba neteisėtas užsiėmimas kita veikla Lietuvos Respublikoje
 
@@ -3609,9 +3684,15 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
-35. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 516/2014, kuriuo įsteigiamas Prieglobsčio, migracijos ir integracijos fondas ir iš dalies keičiamas Tarybos sprendimas 2008/381/EB ir panaikinami Europos Parlamento ir Tarybos sprendimai Nr. 573/2007/EB ir Nr. 575/2007/EB bei Tarybos sprendimas 2007/435/EB (OL 2014 L 150, p. 168).
+35. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/36/ES dėl trečiųjų šalių piliečių atvykimo ir buvimo tikslu dirbti sezoniniais darbuotojais sąlygų (OL 2014 L 94, p. 375).
+Papildyta punktu:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
+
+36. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 516/2014, kuriuo įsteigiamas Prieglobsčio, migracijos ir integracijos fondas ir iš dalies keičiamas Tarybos sprendimas 2008/381/EB ir panaikinami Europos Parlamento ir Tarybos sprendimai Nr. 573/2007/EB ir Nr. 575/2007/EB bei Tarybos sprendimas 2007/435/EB (OL 2014 L 150, p. 168).
 Papildyta punktu:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
+Punkto numeracijos pakeitimas:
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 Priedėlio pakeitimai:
 Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
