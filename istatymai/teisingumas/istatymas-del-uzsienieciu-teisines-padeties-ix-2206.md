@@ -1730,9 +1730,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
-4. Užsieniečio darbo santykius reglamentuoja Lietuvos Respublikos darbo kodeksas, Lietuvos Respublikos garantijų komandiruotiems darbuotojams įstatymas, šis Įstatymas ir Europos Sąjungos teisės aktai.
+4. Užsieniečio darbo santykius reglamentuoja Lietuvos Respublikos darbo kodeksas, šis Įstatymas ir Europos Sąjungos teisės aktai.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
+[Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 Straipsnio pakeitimas:
 [Nr. XI-392](../../pakeitimai/2009/XI-392.md), 2009-07-22, Žin., 2009, Nr. 93-3984 (2009-08-04)
@@ -1742,7 +1743,7 @@ Straipsnio pakeitimas:
 
 1. Užsieniečiui, kuris ketina dirbti Lietuvos Respublikoje sezoninį darbą, leidimas dirbti gali būti išduodamas, jeigu:
 
-1) Lietuvos Respublikoje nėra tinkamo darbuotojo dirbti sezoninį darbą. Sąvoka „tinkamas darbuotojas“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos užimtumo rėmimo įstatyme;
+1) Lietuvos Respublikoje nėra tinkamo darbuotojo dirbti sezoninį darbą. Sąvoka „tinkamas darbuotojas“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos užimtumo įstatyme;
 
 2) užsieniečio pagrindinė gyvenamoji vieta yra užsienio valstybėje;
 
@@ -1760,7 +1761,7 @@ Straipsnio pakeitimas:
 
 5. Leidimų dirbti sezoninį darbą užsieniečiams išdavimo tvarką ir sezoninių darbų sąrašą nustato socialinės apsaugos ir darbo ministras.
 
-Papildyta straipsniu:
+Straipsnio pakeitimai:
 [Nr. XIII-219](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-03-14, paskelbta TAR 2017-03-20, i. k. 2017-04613
 
 63 straipsnis. Atsisakymo išduoti leidimą dirbti ir leidimo dirbti panaikinimo pagrindai
