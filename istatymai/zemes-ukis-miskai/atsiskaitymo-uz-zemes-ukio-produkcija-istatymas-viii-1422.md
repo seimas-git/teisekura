@@ -68,7 +68,9 @@ Straipsnio dalies pakeitimai:
 
 12. Už patiektą žemės ūkio produkciją mokėtina pinigų suma – už patiektą žemės ūkio produkciją apskaičiuota pinigų suma, kuri turėjo būti sumokėta per teisės aktuose ar žemės ūkio produkcijos pirkimo–pardavimo sutartyje nustatytą terminą, pridėjus taikytinus mokesčius, nurodytus PVM sąskaitoje faktūroje, sąskaitoje faktūroje arba lygiaverčiame mokėjimo reikalavimo dokumente.
 
-13. Viešasis subjektas – Lietuvos Respublikos viešųjų pirkimų įstatymo 4 straipsnio 1 dalies 1, 2 ir 3 punktuose nurodyta perkančioji organizacija.
+13. Viešasis subjektas – perkančioji organizacija, kaip tai apibrėžta Lietuvos Respublikos viešųjų pirkimų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-259](../../pakeitimai/2017/XIII-259.md), 2017-03-30, paskelbta TAR 2017-04-19, i. k. 2017-06597
 
 14. Žalias pienas – natūralus karvių, ožkų ir kitų gyvūnų pienas, kuris nebuvo pašildytas iki aukštesnės kaip 40 °C temperatūros arba apdorotas kitu tolygaus efektyvumo metodu, skirtas žmonių maistui, pašarui ar perdirbti.
 
@@ -322,3 +324,8 @@ Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatymo pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1172](../../pakeitimai/2014/XII-1172.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13577
 Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatymo Nr. VIII-1422 2, 8, 9, 10, 12, 14, 15 straipsnių ir priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-259](../../pakeitimai/2017/XIII-259.md), 2017-03-30, paskelbta TAR 2017-04-19, i. k. 2017-06597
+Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatymo Nr. VIII-1422 2 straipsnio pakeitimo įstatymas
