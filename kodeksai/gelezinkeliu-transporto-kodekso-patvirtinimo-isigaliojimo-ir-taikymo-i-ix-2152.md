@@ -25,7 +25,9 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Geležinkelių transporto kodekso taikymas
 
-1. Geležinkelių transporto kodeksas taikomas santykiams, atsirandantiems iš naudojimosi viešąja geležinkelių infrastruktūra, geležinkelių infrastruktūros valdymo, naudojimo ir disponavimo ja, keleivių, bagažo ir (ar) krovinių vežimo Lietuvos Respublikos geležinkelių transportu, išskyrus šiame straipsnyje nustatytas išimtis. Kiti Lietuvos Respublikos įstatymai nurodytiems santykiams taikomi tiek, kiek šis Kodeksas nenustato kitaip.
+1. Geležinkelių transporto kodeksas taikomas santykiams, atsirandantiems iš naudojimosi viešąja geležinkelių infrastruktūra, geležinkelių infrastruktūros valdymo, naudojimo ir disponavimo ja, geležinkelių paslaugų įrenginių valdymo, keleivių, bagažo ir (ar) krovinių vežimo Lietuvos Respublikos geležinkelių transportu, išskyrus šiame straipsnyje nustatytas išimtis. Kiti Lietuvos Respublikos įstatymai nurodytiems santykiams taikomi tiek, kiek šis Kodeksas nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-268](../pakeitimai/2016/XII-2488.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05922
 
 2. Neteko galios nuo 2011-10-08.
 
