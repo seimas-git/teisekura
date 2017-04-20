@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2004, Nr. 39-1271, i. k. 1041010ISTA0IX-2031
 
-TAR pastaba. Šio įstatymo (Nr. XI-1507)  nuostatos netaikomos Europos Sąjungos įmonių ir Europos Sąjungos įmonių grupių susitarimams dėl Europos darbo tarybos sudarymo arba darbuotojų informavimo ir konsultavimo tvarkos parengimo, sudarytiems iki 2011 m. birželio 5 d.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XI-1507](../../pakeitimai/2011/XI-1507.md), 2011-06-22, Žin., 2011, Nr. 86-4149 (2011-07-13), i. k. 1111010ISTA0XI-1507
-Lietuvos Respublikos Europos darbo tarybų įstatymo pakeitimo įstatymas
-
 Nauja redakcija nuo 2011-07-13:
 [Nr. XI-1507](../../pakeitimai/2011/XI-1507.md), 2011-06-22, Žin. 2011, Nr. 86-4149 (2011-07-13), i. k. 1111010ISTA0XI-1507
 
@@ -120,7 +115,9 @@ Europos Sąjungos įmonių grupė – tai įmonių grupė, atitinkanti šiuos re
 
 3. Nustatant darbuotojų skaičių šio straipsnio 1 ar 2 dalyje nustatyta tvarka, imamas paskutinių dvejų metų darbuotojų skaičiaus vidurkis, skaičiuojant atitinkamai nuo šio įstatymo 14 straipsnio 2 dalyje nurodyto pareiškimo gavimo arba nuo šio įstatymo 12 straipsnyje nurodyto darbuotojų atstovų reikalavimo gavimo. Nustatant darbuotojų skaičių, neatsižvelgiama į jų darbo stažą toje įmonėje ar padalinyje ir į tai, ar darbuotojas dirba visą darbo dieną.
 
-4. Nustatant darbuotojų Lietuvos Respublikoje skaičių, neįskaitomi darbuotojai, kuriems darbuotojų skaičiaus nustatymo dieną yra atostogos vaikui prižiūrėti, kol jam sueis treji metai, bei dirbę ar dirbantys pagal laikinąsias darbo sutartis.
+4. Nustatant darbuotojų Lietuvos Respublikoje skaičių, neįskaitomi darbuotojai, kurie darbuotojų skaičiaus nustatymo dieną yra išėję vaiko priežiūros atostogų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-301](../../pakeitimai/2017/XIII-301.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07279
 
 5. Europos Sąjungos įmonės, jos padalinio, taip pat Europos Sąjungos įmonių grupės, jos įmonės ar padalinio darbuotojų skaičius kitoje valstybėje narėje nustatomas pagal tos kitos valstybės narės teisės aktus ir (arba) nusistovėjusią tvarką.
 
@@ -560,3 +557,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1507](../../pakeitimai/2011/XI-1507.md), 2011-06-22, Žin., 2011, Nr. 86-4149 (2011-07-13), i. k. 1111010ISTA0XI-1507
 Lietuvos Respublikos Europos darbo tarybų įstatymo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-301](../../pakeitimai/2017/XIII-301.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07279
+Lietuvos Respublikos Europos darbo tarybų įstatymo Nr. IX-2031 1, 3, 7, 13, 16 straipsnių ir priedo pakeitimo įstatymas
