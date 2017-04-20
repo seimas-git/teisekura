@@ -441,11 +441,15 @@ Straipsnio pakeitimai:
 
 1. Atliekų apskaitą tvarko ir ataskaitas apie atliekų susidarymą ir tvarkymą Aplinkos ministerijos įgaliotai institucijai Aplinkos ministerijos nustatyta tvarka teikia:
 
-1) atliekas surenkančios, vežančios ar apdorojančios įmonės, prekiautojai pavojingosiomis atliekomis ir tarpininkai;
+1) atliekas surenkančios, vežančios ar apdorojančios įmonės, prekiautojai atliekomis ir tarpininkai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-290](../../pakeitimai/2017/XIII-290.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06968
 
 2) įmonės, atliekų susidarymo vietoje pavojingąsias atliekas laikančios ilgiau kaip šešis mėnesius, o nepavojingąsias – ilgiau kaip vienus metus;
 
-3) atliekų darytojai, atsižvelgiant į susidarančių atliekų kiekį ir rūšį, vykdomą veiklą ir įmonės dydį, Aplinkos ministerijos nustatytais atvejais.
+3) atliekų darytojai, atsižvelgiant į susidarančių atliekų kiekį ir (ar) rūšį, ir (ar) vykdomą veiklą, ir (ar) įmonės dydį, Aplinkos ministerijos nustatytais atvejais.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-290](../../pakeitimai/2017/XIII-290.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06968
 
 2. Atliekų apskaitos duomenys naudojami atliekų susidarymo ir tvarkymo būklės analizei, atliekų tvarkymo tikslų ir užduočių vykdymo priežiūrai, visuomenės informavimui ir kitiems tikslams.
 
@@ -2119,3 +2123,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 4 ir 34-15 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-584](../../pakeitimai/2017/XIII-584.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11952
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 34 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-290](../../pakeitimai/2017/XIII-290.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06968
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 7 straipsnio pakeitimo įstatymas
