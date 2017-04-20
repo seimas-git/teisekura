@@ -1023,19 +1023,19 @@ Straipsnio punkto pakeitimai:
 
 6) vykdant saugomų teritorijų kontrolę pateikę tarnybinį pažymėjimą, nekliudomai įeiti (įvažiuoti) į įmonių, įstaigų, organizacijų, esančių saugomose teritorijose, teritorijas. Į pasienio ruožo teritorijas ir objektus įeiti (įvažiuoti) galima suderinus su pasienio policijos pareigūnais;
 
-7) Ginklų ir šaudmenų kontrolės bei kitų įstatymų nustatyta tvarka saugoti, nešioti ir šio Įstatymo 30 straipsnio 4 dalyje nurodytais atvejais naudoti šaunamąjį ginklą bei specialiąsias priemones. Jeigu atsisakoma vykdyti teisėtus pareigūno reikalavimus, pareigūnas turi teisę panaudoti prievartą, tačiau tik tiek, kiek to reikia vykdant tarnybinę pareigą, ir tik po to, kai visos įmanomos ar kitos priemonės nebuvo veiksmingos;
+7) Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo nustatyta tvarka saugoti, nešioti šaunamąjį ginklą, Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo, išskyrus 41 straipsnio 5 dalies 4 ir 5 punktus, nustatytais atvejais ir tvarka panaudoti psichinę ir fizinę prievartą bei šaunamąjį ginklą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-293](../../pakeitimai/2017/XII-2642.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06971
 
 8) valstybiniai saugomų teritorijų pareigūnai turi ir kitų įstatymų suteiktų teisių.
 
-4. Valstybiniai saugomų teritorijų pareigūnai turi teisę panaudoti fizinę prievartą, specialiąsias priemones ar šaunamąjį ginklą, kai tai susiję su tarnybinių pareigų atlikimu:
+4. Neteko galios nuo 2017-04-27
+Straipsnio dalies naikinimas:
+[Nr. XIII-293](../../pakeitimai/2017/XII-2642.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06971
 
-1) gindamas save, kitą asmenį nuo pradėto ar tiesiogiai gresiančio pavojingo gyvybei ar sveikatai kėsinimosi;
-
-2) sulaikydamas pažeidėją ar nusikaltimą padariusį asmenį, kuris aktyviais veiksmais vengia sulaikymo, jeigu kitaip jo neįmanoma sulaikyti, taip pat tais atvejais, kai asmuo atsisako įvykdyti teisėtą reikalavimą padėti ginklą ar kitą daiktą, kuriuo galima sužaloti žmogų, jeigu kitaip jo neįmanoma nuginkluoti;
-
-3) vykstant pasikėsinimui į šaunamąjį ginklą ar kilus pavojui asmens gyvybei.
-
-5. Draudžiama panaudoti fizinę prievartą bei specialiąsias priemones ar šaunamąjį ginklą prieš moteris, jei akivaizdu, kad jos nėščios, taip pat prieš asmenis, jei akivaizdu, kad jie neįgalūs, prieš nepilnamečius, jeigu jų amžius žinomas pareigūnui arba jų išvaizda atitinka amžių, išskyrus atvejus, kai jie priešinasi pavojingu gyvybei ar sveikatai būdu arba jei užpuola tokių asmenų grupė ir šis užpuolimas kelia grėsmę gyvybei ar sveikatai. Draudžiama panaudoti šaunamąjį ginklą žmonių susibūrimo vietose, jeigu nuo to gali nukentėti pašaliniai asmenys.
+5. Neteko galios nuo 2017-04-27
+Straipsnio dalies naikinimas:
+[Nr. XIII-293](../../pakeitimai/2017/XII-2642.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06971
 Straipsnio dalies pakeitimai:
 [Nr. XII-1163](../../pakeitimai/2014/XII-1163.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13590
 
