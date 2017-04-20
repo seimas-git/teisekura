@@ -325,9 +325,11 @@ Straipsnio dalies pakeitimai:
 
 3. Valstybė, atsižvelgdama į Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytus parametrus, gali skirti lėšų bei suteikti paskolas ir paskolų garantijas investicijoms ūkio sektoriams restruktūrizuoti, ekonominiams bei socialiniams skirtumams tarp atskirų šalies regionų sumažinti, naujoms darbo vietoms kurti bei stichinių nelaimių padariniams likviduoti.
 
-4. Valstybė, siekdama skatinti investicijas smulkiojo ir vidutinio verslo ir ūkio subjektų veiklos pradžios, vykdymo ir plėtros, būsto ir viešosios infrastruktūros objektų atnaujinimo, energijos vartojimo efektyvumo, žemės ūkio produktų gamybos ir perdirbimo srityse, gali skirti lėšų finansinėms priemonėms įgyvendinti ir (arba) fondų fondams valdyti.
+4. Valstybė, siekdama skatinti investicijas smulkiojo ir vidutinio verslo ir ūkio subjektų veiklos pradžios, vykdymo ir plėtros, urbanizuotų ar urbanizuojamų teritorijų plėtros, būsto ir viešosios arba viešajam interesui tenkinti skirtos infrastruktūros objektų atnaujinimo ir plėtros, energijos vartojimo efektyvumo, žemės ūkio produktų gamybos ir perdirbimo srityse, gali skirti lėšų finansinėms priemonėms įgyvendinti ir (arba) fondų fondams valdyti.
 Papildyta straipsnio dalimi:
 [Nr. XII-1898](../../pakeitimai/2015/XII-1898.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11088
+Straipsnio dalies pakeitimai:
+[Nr. XIII-296](../../pakeitimai/2017/XIII-296.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06974
 
 5. Valdyti fondų fondą arba įgyvendinti finansines priemones, kai fondų fondas nesteigiamas, Lietuvos Respublikos Vyriausybė paveda Lietuvos Respublikos Vyriausybės įsteigtoms ir valstybės valdomoms finansų įstaigoms, išskyrus atvejus, kai fondų fondą valdo ir (arba) finansines priemones įgyvendina, jei fondų fondas nesteigiamas, tarptautinės finansų institucijos.
 Papildyta straipsnio dalimi:
@@ -616,3 +618,8 @@ Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 12 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1416](../../pakeitimai/2014/XII-1416.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20546
 Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 2, 12, 13 straipsnių pakeitimo ir Įstatymo papildymo 9-1 straipsniu įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-296](../../pakeitimai/2017/XIII-296.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06974
+Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 12 straipsnio pakeitimo įstatymas
