@@ -149,9 +149,11 @@ Straipsnio pakeitimai:
 
 7. Nuo mokesčio už aplinkos teršimą pakuotės atliekomis atleidžiami gamintojai ir importuotojai, per mokestinį laikotarpį Lietuvos Respublikos vidaus rinkai tiekiantys ne daugiau kaip 0,5 tonos pakuočių ir tvarkantys pakuočių ir pakuočių atliekų apskaitą aplinkos ministro nustatyta tvarka.
 
-8. Nuo mokesčio už aplinkos teršimą sąvartyne šalinamomis atliekomis atleidžiami sąvartynų operatoriai už pašalintas fosfogipso atliekas.
+8. Nuo mokesčio už aplinkos teršimą sąvartyne šalinamomis atliekomis atleidžiami sąvartynų operatoriai už pašalintas fosfogipso atliekas ir pavojingųjų atliekų sąvartyne šalinamas po pavojingųjų atliekų deginimo susidariusias pavojingąsias atliekas (dugno ir lakiuosius pelenus).
 Papildyta straipsnio dalimi:
 [Nr. XII-1328](../../pakeitimai/2015/XII-1328.md), 2014-11-13, paskelbta TAR 2014-12-01, i. k. 2014-18284
+Straipsnio dalies pakeitimai:
+[Nr. XIII-321](../../pakeitimai/2017/XIII-321.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07680
 
 Straipsnio pakeitimai:
 [Nr. IX-1265](../../pakeitimai/2002/IX-1265.md), 2002-12-10, Žin., 2002, Nr. 123-5550 (2002-12-24)
@@ -835,6 +837,11 @@ Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 7 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2244](../../pakeitimai/2015/XII-1328.md), 2015-12-23, paskelbta TAR 2015-12-30, i. k. 2015-21031
 Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 2, 3, 4, 5, 6, 8, 9, 10 straipsnių pakeitimo ir Įstatymo papildymo 7, 8 priedėliais įstatymo Nr. XII-1328 9 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-321](../../pakeitimai/2017/XIII-321.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07680
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 5 straipsnio pakeitimo įstatymas
 
 * Išskyrus:
 kietąsias daleles, susidarančias deginant kietąjį, skystąjį arba dujinį kurą;
