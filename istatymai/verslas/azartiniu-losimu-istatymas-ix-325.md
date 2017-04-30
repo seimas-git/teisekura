@@ -307,6 +307,14 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
 
+20. Kiekvienas asmuo turi teisę Priežiūros tarnybai arba lošimų organizatoriui pateikti prašymą neleisti jam lošti ir dalyvauti nuotoliniuose lošimuose (toliau – prašymas neleisti lošti). Prašyme neleisti lošti gali būti nurodomas asmens pasirinktas laikotarpis, per kurį jam neleidžiama lošti, kuris negali būti trumpesnis kaip 6 mėnesiai. Asmuo gali atsiimti pateiktą prašymą neleisti lošti arba sutrumpinti prašyme neleisti lošti nurodytą terminą, tačiau ne anksčiau kaip po 6 mėnesių nuo prašymo neleisti lošti pateikimo. Prašymų neleisti lošti pateikimo Priežiūros tarnybai arba lošimų organizatoriui tvarką nustato Priežiūros tarnyba.
+Papildyta straipsnio dalimi:
+[Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
+
+21. Asmenis, pateikusius prašymus neleisti lošti, draudžiama įleisti į lošimų organizavimo vietas ir leisti jiems dalyvauti nuotoliniuose lošimuose jų prašyme neleisti lošti nurodytą laikotarpį, o jeigu prašyme neleisti lošti laikotarpis nenurodytas, – 2 metus nuo prašymo neleisti lošti pateikimo Priežiūros tarnybai arba lošimų organizatoriui dienos. Taip pat draudžiama į lošimų organizavimo vietas įleisti asmenis, kurie teismo tvarka pagal Lietuvos Respublikos civilinio kodekso antrosios knygos I dalies I skyriaus III skirsnį pripažinti neveiksniais arba ribotai veiksniais šioje srityje ir leisti tokiems asmenims dalyvauti nuotoliniuose lošimuose. Šių reikalavimų vykdymą privalo užtikrinti lošimų organizatorius.
+Papildyta straipsnio dalimi:
+[Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
+
 Straipsnio pakeitimai:
  Nr. IX-412, 2001-06-28, Žin., 2001, Nr. 56-1984 (2001-06-30)
 [Nr. IX-995](../../pakeitimai/2002/IX-995.md), 2002-06-27, Žin., 2002, Nr. 72-3010 (2002-07-17)
@@ -645,7 +653,9 @@ NUOTOLINIŲ LOŠIMŲ ORGANIZAVIMO REIKALAVIMAI
 
 3) nustatyti vieno lošimo, kuriame lošėjas lošia nuo lošimo pradžios nenutraukiamai (be pertraukos), laiko limitą, kuriam suėjus lošėjui turi būti nutraukta galimybė dalyvauti nuotoliniame lošime;
 
-4) laikinai, lošėjo nurodytą laikotarpį, riboti galimybę lošėjui dalyvauti nuotoliniuose lošimuose.
+4) neteko galios nuo 2017-05-01.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
 
 2. Lošimų organizatorius privalo užtikrinti šio straipsnio 1 dalyje nurodytų apribojimų įgyvendinimą.
 
@@ -883,7 +893,11 @@ Straipsnio punkto pakeitimai:
 
 6) rengia lošimų organizavimą reglamentuojančių teisės aktų projektus;
 
-7) tvarko Lietuvos lošimo įrenginių registrą.
+7) tvarko Lietuvos lošimo įrenginių registrą;
+
+8) tvarko asmenų, pateikusių prašymus neleisti lošti, duomenis, taip pat ir ypatingus asmens duomenis (apie asmenų neveiksnumą arba ribotą veiksnumą šioje srityje).
+Papildyta straipsnio punktu:
+[Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
 
 Straipsnio pakeitimai:
 [Nr. IX-1271](../../pakeitimai/2002/IX-1271.md), 2002-12-10, Žin., 2002, Nr. 123-5553 (2002-12-24)
@@ -1050,3 +1064,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 2, 3, 4, 8, 10, 12
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2447](../../pakeitimai/2016/XII-2447.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17715
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10-2 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10, 20-6 ir 28 straipsnių pakeitimo įstatymas
