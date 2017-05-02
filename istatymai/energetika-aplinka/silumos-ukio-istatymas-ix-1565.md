@@ -839,7 +839,9 @@ Straipsnio pakeitimai:
 
 37 straipsnis. Reikalavimai valdymą perėmusiam subjektui
 
-1. Valdymą perėmęs subjektas pirkimus vykdo pagal Viešųjų pirkimų įstatymą.
+1. Valdymą perėmęs subjektas pirkimus vykdo pagal Lietuvos Respublikos viešųjų pirkimų įstatymą ir (arba) Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-335](../../pakeitimai/2017/XIII-335.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07558
 
 2. Valstybinė kainų ir energetikos kontrolės komisija ir savivaldybių institucijos pagal savo kompetenciją privalo prižiūrėti ir kontroliuoti valdymą perėmusių subjektų kainodarą.
 
@@ -980,3 +982,8 @@ Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2, 11, 12, 14 ir 16 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2701](../../pakeitimai/2016/XII-2701.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26480
 Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 29 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-335](../../pakeitimai/2017/XIII-335.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07558
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 37 straipsnio pakeitimo įstatymas
