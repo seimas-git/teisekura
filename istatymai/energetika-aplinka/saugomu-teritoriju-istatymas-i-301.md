@@ -1173,7 +1173,9 @@ Straipsnio pakeitimai:
 
 5. Rengiant valstybinių rezervatų, biosferos rezervatų ir valstybinių parkų planavimo schemas (ribų ir tvarkymo planus), vadovaujamasi Vyriausybės patvirtintais saugomų teritorijų tipiniais apsaugos reglamentais.
 
-6. Rengiant planavimo schemas (ribų ir tvarkymo planus) naujiems valstybiniams rezervatams, biosferos rezervatams ir valstybiniams parkams, ribų planus valstybiniams ir savivaldybių draustiniams ir biosferos poligonams steigti, atliekamas ekonominis vertinimas, numatomos kompensavimo už reikalingą nutraukti veiklą (jeigu tai būtina), žemės išpirkimo (pirkimo pagal Viešųjų pirkimų įstatyme nustatytą tvarką arba žemės paėmimo visuomenės poreikiams pagal Žemės įstatyme nustatytą procedūrą), pažeistų teritorijų atkūrimo išlaidos ir saugomai teritorijai steigti ir išlaikyti reikalingų lėšų šaltiniai. Kai steigiamos saugomos teritorijos reikiamos apsaugos negalima užtikrinti teisės aktais ar saugomų teritorijų tipiniais apsaugos reglamentais, steigiamo valstybinio parko ir biosferos rezervato planavimo schemoje (ribų ir tvarkymo plane) gali būti nurodyti papildomi reglamentai, nustatantys galimas arba ribojamas (draudžiamas) veiklos rūšis, leidžiamus statyti statinius, jų aukštį ir statybos produktus, teritorijos užstatymo tankį, statybos ribas ar statinių statybos zonas.
+6. Rengiant planavimo schemas (ribų ir tvarkymo planus) naujiems valstybiniams rezervatams, biosferos rezervatams ir valstybiniams parkams, ribų planus valstybiniams ir savivaldybių draustiniams ir biosferos poligonams steigti, atliekamas ekonominis vertinimas, numatomos kompensavimo už reikalingą nutraukti veiklą (jeigu tai būtina), žemės išpirkimo (pirkimo pagal Lietuvos Respublikos viešųjų pirkimų įstatyme arba Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme nustatytą tvarką arba žemės paėmimo visuomenės poreikiams pagal Žemės įstatyme nustatytą procedūrą), pažeistų teritorijų atkūrimo išlaidos ir saugomai teritorijai steigti ir išlaikyti reikalingų lėšų šaltiniai. Kai steigiamos saugomos teritorijos reikiamos apsaugos negalima užtikrinti teisės aktais ar saugomų teritorijų tipiniais apsaugos reglamentais, steigiamo valstybinio parko ir biosferos rezervato planavimo schemoje (ribų ir tvarkymo plane) gali būti nurodyti papildomi reglamentai, nustatantys galimas arba ribojamas (draudžiamas) veiklos rūšis, leidžiamus statyti statinius, jų aukštį ir statybos produktus, teritorijos užstatymo tankį, statybos ribas ar statinių statybos zonas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-337](../../pakeitimai/2017/XIII-337.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07560
 
 7. Inžinerinė ir socialinė infrastruktūra saugomose teritorijose numatoma rengiant kompleksinio teritorijų planavimo dokumentus ar inžinerinės infrastruktūros vystymo planus.
 
@@ -1591,3 +1593,8 @@ Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 1, 2, 5, 7, 9, 13,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2642](../../pakeitimai/2017/XII-2642.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24682
 Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 30 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-337](../../pakeitimai/2017/XIII-337.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07560
+Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 28 straipsnio pakeitimo įstatymas
