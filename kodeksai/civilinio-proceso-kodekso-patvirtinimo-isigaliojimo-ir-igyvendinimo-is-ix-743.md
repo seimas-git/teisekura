@@ -136,7 +136,9 @@ Pagrindinės nuostatos
 
 1 straipsnis. Civilinio proceso įstatymai
 
-1. Šis Kodeksas nustato civilinių, darbo, šeimos, intelektinės nuosavybės, konkurencijos, bankroto, restruktūrizavimo, viešųjų pirkimų bylų ir kitų bylų dėl privatinių teisinių santykių bei ypatingosios teisenos bylų nagrinėjimo ir sprendimų priėmimo bei vykdymo, prašymų dėl užsienio teismų sprendimų ir arbitražų sprendimų pripažinimo ir vykdymo Lietuvos Respublikoje tvarką, taip pat skundų dėl Lietuvos Respublikos teritorijoje veikiančio arbitražo sprendimų nagrinėjimo tvarką. Darbo, šeimos, intelektinės nuosavybės, konkurencijos, bankroto, restruktūrizavimo, viešųjų pirkimų bylos, bylos dėl turto paėmimo visuomenės poreikiams ir ypatingosios teisenos bylos nagrinėjamos pagal šio Kodekso taisykles, išskyrus išimtis, kurias nustato kiti Lietuvos Respublikos įstatymai.
+1. Šis Kodeksas nustato civilinių, darbo, šeimos, intelektinės nuosavybės, konkurencijos, bankroto, restruktūrizavimo, viešųjų pirkimų (įskaitant pirkimus, atliekamus vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų) bylų ir kitų bylų dėl privatinių teisinių santykių bei ypatingosios teisenos bylų nagrinėjimo ir sprendimų priėmimo bei vykdymo, prašymų dėl užsienio teismų sprendimų ir arbitražų sprendimų pripažinimo ir vykdymo Lietuvos Respublikoje tvarką, taip pat skundų dėl Lietuvos Respublikos teritorijoje veikiančio arbitražo sprendimų nagrinėjimo tvarką. Darbo, šeimos, intelektinės nuosavybės, konkurencijos, bankroto, restruktūrizavimo, viešųjų pirkimų bylos, bylos dėl turto paėmimo visuomenės poreikiams ir ypatingosios teisenos bylos nagrinėjamos pagal šio Kodekso taisykles, išskyrus išimtis, kurias nustato kiti Lietuvos Respublikos įstatymai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-329](../pakeitimai/2017/XII-2751.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07552
 
 2. Jeigu yra prieštaravimų tarp šio Kodekso ir kitų Lietuvos Respublikos įstatymų, teismas vadovaujasi šio Kodekso normomis, išskyrus atvejus, kai šis Kodeksas suteikia pirmenybę kitų įstatymų normoms.
 
@@ -235,7 +237,9 @@ Straipsnio pakeitimai:
 
 2. Uždarame teismo posėdyje gali būti dalyvaujantys byloje asmenys, o reikiamais atvejais – ir liudytojai, vertėjai bei ekspertai.
 
-3. Uždarame teismo posėdyje byla nagrinėjama laikantis visų proceso taisyklių. Teismo sprendimo rezoliucinė dalis paskelbiama viešai, išskyrus bylas dėl įvaikinimo.
+3. Uždarame teismo posėdyje byla nagrinėjama laikantis visų proceso taisyklių. Teismo sprendimo rezoliucinė dalis paskelbiama viešai, išskyrus bylas dėl įvaikinimo ir bylas dėl vaiko globos ar rūpybos nustatymo, vaiko globėjo ar rūpintojo paskyrimo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Į teismo posėdžių salę jaunesni kaip šešiolikos metų asmenys neįleidžiami, jeigu jie nėra dalyvaujantys byloje asmenys arba liudytojai.
 
@@ -345,6 +349,10 @@ Straipsnio pakeitimai:
 
 2. Jeigu iškyla abejonių arba galiojančių įstatymų kolizija dėl konkretaus ginčo priskyrimo teismui ar kitai institucijai, ginčas nagrinėjamas teisme.
 
+3. Šio straipsnio 1 ir 2 dalių nuostatos netaikomos, kai šalys yra sudariusios susitarimą perduoti ginčą spręsti arbitražo tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
 IV SKYRIUS
 Teismingumas
 
@@ -363,9 +371,11 @@ Straipsnio pakeitimai:
 
 Apygardos teismai, kaip pirmosios instancijos teismai, nagrinėja civilines bylas:
 
-1) kuriose ieškinio suma didesnė kaip keturiasdešimt trys tūkstančiai penki šimtai eurų, išskyrus šeimos ir darbo teisinių santykių bylas ir bylas dėl neturtinės žalos atlyginimo;
+1) kuriose ieškinio suma didesnė kaip keturiasdešimt tūkstančių eurų, išskyrus šeimos ir darbo teisinių santykių bylas ir bylas dėl neturtinės žalos atlyginimo;
+TAR pastaba. 1 punktas taikomas ieškiniams (pradiniams ar priešieškiniams), pareiškimams, skundams, atskiriesiems skundams, prašymams ir trečiųjų asmenų savarankiškiems reikalavimams, pareikštiems po 2017 m. liepos 1 d.
 Straipsnio punkto pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2) dėl autorinių neturtinių teisinių santykių;
 
@@ -656,15 +666,15 @@ Straipsnio pakeitimai:
 
 49 straipsnis. Prokuroro, valstybės ir savivaldybių institucijų ir kitų asmenų teisė pareikšti ieškinį ar pareiškimą viešajam interesui ginti ir šių subjektų teisė duoti išvadą byloje
 
-1. Prokuroras turi teisę pareikšti ieškinį ar pareiškimą viešajam interesui ginti šiais atvejais:
-
-1) Civiliniame kodekse, šiame Kodekse ir kituose įstatymuose numatytais atvejais;
-
-2) kitais atvejais, kai yra pagrindas ginti asmens, visuomenės ar valstybės teises ir teisėtus interesus.
+1. Prokuroras turi teisę pareikšti ieškinį ar pareiškimą, įstoti į prasidėjusį procesą trečiuoju asmeniu, pareiškiančiu savarankiškus reikalavimus, viešajam interesui ginti Civiliniame kodekse, šiame Kodekse, Lietuvos Respublikos prokuratūros įstatyme ir kituose įstatymuose numatytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Įstatymų numatytais atvejais valstybės ir savivaldybių institucijos ir kiti asmenys gali pareikšti ieškinį ar pareiškimą viešajam interesui ginti.
 
-3. Valstybės ir savivaldybių institucijos įstatymų numatytais atvejais gali būti teismo įtraukiamos proceso dalyviais arba įstoti į procesą savo iniciatyva, kad duotų išvadą byloje, siekiant įvykdyti jiems pavestas pareigas, jeigu tai yra susiję su viešojo intereso gynimu.
+3. Bylą nagrinėjantis teismas, įžvelgdamas, kad joje gali būti reikalinga ginti viešąjį interesą, nutartimi apie tai praneša prokurorui. Valstybės ir savivaldybių institucijos įstatymų numatytais atvejais gali būti teismo įtraukiamos proceso dalyviais arba įstoti į procesą savo iniciatyva, kad duotų išvadą byloje, siekiant įvykdyti joms pavestas pareigas, jeigu tai yra susiję su viešojo intereso gynimu.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Jeigu pareikštas ieškinys viešajam interesui ginti yra susijęs su fizinių ar juridinių asmenų teisėmis, šie asmenys jų pačių arba asmens, pareiškusio ieškinį šio straipsnio nustatyta tvarka, prašymu arba teismo iniciatyva įtraukiami dalyvauti procese trečiaisiais asmenimis, nepareiškiančiais savarankiškų reikalavimų, arba jų pačių iniciatyva įtraukiami dalyvauti procese bendraieškiais.
 
@@ -690,13 +700,20 @@ Straipsnio pakeitimai:
 
 3. Šio Kodekso bei Civilinio kodekso nustatytais atvejais asmuo privalo turėti byloje advokatą.
 
-4. Valstybei civiliniame procese atstovauja Vyriausybė, įstatymų numatytais atvejais – kita institucija. Valstybei civiliniame procese taip pat gali atstovauti atstovai pagal pavedimą.
+4. Valstybei civiliniame procese atstovauja Vyriausybė ar jos įgaliota valstybės institucija (įstaiga), įstatymų numatytais atvejais – kita institucija. Vyriausybei civiliniame procese atstovauja jos įgaliota valstybės institucija (įstaiga). Valstybei civiliniame procese taip pat gali atstovauti atstovai pagal pavedimą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 5. Dalyvaujantys byloje asmenys privalo pirmame teismui pateikiamame procesiniame dokumente nurodyti, ar byloje dalyvaus patys, ar ves bylą per atstovą.
 
-6. Atstovas ir atstovaujamasis privalo nedelsdami pranešti teismui apie atstovavimo santykių pabaigą ar pasikeitimą. Jeigu dėl šios pareigos neįvykdymo arba netinkamo įvykdymo prireikia atidėti bylos nagrinėjimą, teismas gali atstovui ir (arba) atstovaujamajam skirti baudą iki dviejų šimtų aštuoniasdešimt devynių eurų.
+6. Atstovas ir atstovaujamasis privalo nedelsdami pranešti teismui apie atstovavimo santykių pabaigą ar pasikeitimą. Jeigu dėl šios pareigos neįvykdymo arba netinkamo įvykdymo prireikia atidėti bylos nagrinėjimą, teismas gali atstovui ir (arba) atstovaujamajam skirti baudą iki trijų šimtų eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+7. Teismas, po ieškinio ar pareiškimo priėmimo arba bylos nagrinėjimo metu nustatęs, kad ieškinyje ar pareiškime nurodytas ne tas valstybės atstovas, jį pakeičia.
+Papildyta straipsnio dalimi:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -738,18 +755,28 @@ Straipsnio pakeitimai:
 
 5) profesinės sąjungos, jeigu jos atstovauja profesinės sąjungos nariams darbo teisinių santykių bylose. Šiuo atveju bylą teisme veda profesinės sąjungos vienasmenis valdymo organas, įstatymų ar steigimo dokumentų nustatyta tvarka įgalioti kolegialių valdymo organų nariai arba atstovai pagal pavedimą – darbuotojai, turintys aukštąjį universitetinį teisinį išsilavinimą, ir (ar) advokatai (advokatų padėjėjai);
 
-6) asociacijos arba kiti viešieji juridiniai asmenys, kurių steigimo dokumentuose kaip vienas iš veiklos tikslų yra nurodytas tam tikros grupės asmenų gynimas ir jų atstovavimas teisme, jeigu jie atstovauja asociacijos arba kito viešojo juridinio asmens dalyviams bylose pagal šių juridinių asmenų steigimo dokumentuose numatytus veiklos tikslus. Šiuo atveju bylą teisme veda atitinkamo juridinio asmens vienasmenis valdymo organas, įstatymų ar steigimo dokumentų nustatyta tvarka įgalioti kolegialių valdymo organų nariai arba atstovai pagal pavedimą – darbuotojai, turintys aukštąjį universitetinį teisinį išsilavinimą, ir (ar) advokatai (advokatų padėjėjai);
+6) asociacijos arba kiti viešieji juridiniai asmenys, kurių steigimo dokumentuose kaip vienas iš veiklos tikslų yra nurodytas tam tikros grupės asmenų gynimas ir jų atstovavimas teisme, jeigu jie neatlygintinai atstovauja asociacijos arba kito viešojo juridinio asmens dalyviams bylose dėl teisinių santykių, tiesiogiai susijusių su šių juridinių asmenų steigimo dokumentuose numatytais veiklos tikslais ir sritimi. Šiuo atveju bylą teisme veda atitinkamo juridinio asmens vienasmenis valdymo organas, įstatymų ar steigimo dokumentų nustatyta tvarka įgalioti kolegialių valdymo organų nariai arba atstovai pagal pavedimą – darbuotojai, turintys aukštąjį universitetinį teisinį išsilavinimą, ir (ar) advokatai (advokatų padėjėjai);
 
 7) antstolių padėjėjai, turintys aukštąjį universitetinį teisinį išsilavinimą ir antstolio įgaliojimą atstovauti antstoliui bylose dėl antstolio vykdomų funkcijų.
 
-2. Be šio straipsnio 1 dalies 1, 2, 3 punktuose nurodytų asmenų, juridinių asmenų atstovais pagal pavedimą teisme gali būti jų darbuotojai ar valstybės tarnautojai, turintys aukštąjį universitetinį teisinį išsilavinimą.
+2. Juridinių asmenų atstovais pagal pavedimą teisme gali būti:
 
-3. Kartu su šio straipsnio 1 dalies 1 ir 2 punktuose nurodytais asmenimis, taip pat su šio straipsnio 2 dalyje nurodytais asmenimis ir šio Kodekso 55 straipsnyje nurodytais asmenimis (kai atstovaujama juridiniam asmeniui) atstovais pagal pavedimą gali būti ir kiti asmenys.
+1) šio straipsnio 1 dalies 1, 2, 3 punktuose nurodyti asmenys;
+
+2) aukštąjį universitetinį teisinį išsilavinimą turintys juridinių asmenų darbuotojai ar valstybės tarnautojai;
+
+3) jų patronuojančio juridinio asmens, patronuojamo juridinio asmens arba patronuojančio juridinio asmens patronuojamo juridinio asmens darbuotojai (išskyrus valdymo organų narius), turintys aukštąjį universitetinį teisinį išsilavinimą. Šiame punkte patronuojančiu laikomas juridinis asmuo, turintis daugiau kaip 50 procentų kito juridinio asmens (patronuojamo juridinio asmens) akcijų, dalyvio teisių, pajų;
+
+4) suinteresuotos aukštesnės valstybės institucijos ar įstaigos valstybės tarnautojai ar darbuotojai, turintys aukštąjį universitetinį teisinį išsilavinimą.
+
+3. Kai reikia specialių žinių, susijusių su bylos dalyku, kartu su šio straipsnio 1 dalies 1 ir 2 punktuose nurodytais asmenimis, taip pat su šio straipsnio 2 dalyje nurodytais asmenimis ir šio Kodekso 55 straipsnyje nurodytais asmenimis (kai atstovaujama juridiniam asmeniui) atstovais pagal pavedimą gali būti ir kiti asmenys – neteisinių sričių specialistai (auditoriai, buhalteriai, mokesčių konsultantai, patentiniai patikėtiniai ir kt.). Į teismo posėdį neatvykus šio straipsnio 1 dalies 1 ir 2 punktuose nurodytiems asmenims, taip pat šio straipsnio 2 dalyje nurodytiems asmenims ir šio Kodekso 55 straipsnyje nurodytiems asmenims (kai atstovaujama juridiniam asmeniui), kiti asmenys byloje atstovauti pagal pavedimą savarankiškai negali.
 
 4. Neleisti atstovauti pagal pavedimą teismas gali tik tada, kai atstovas pagal įstatymus negali būti įgaliotojo atstovu.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 57 straipsnis. Atstovo pagal pavedimą teisių ir pareigų įforminimas
 
@@ -988,9 +1015,10 @@ Visų nepasibaigusių procesinių terminų eiga sustabdoma, kai sustabdomas bylo
 
 77 straipsnis. Procesinių terminų pratęsimas
 
-1. Teismo paskirti ir nepasibaigę procesiniai terminai teismo gali būti pratęsiami rašytinio proceso tvarka. Teismas, svarstydamas termino pratęsimo klausimą, gali pareikalauti užstato iki dviejų šimtų aštuoniasdešimt devynių eurų, kurį turi sumokėti asmuo, prašantis pratęsti procesinį terminą. Nesumokėjus pareikalauto užstato, termino pratęsimo klausimas toliau nesvarstomas.
+1. Teismo paskirti ir nepasibaigę procesiniai terminai teismo gali būti pratęsiami rašytinio proceso tvarka. Teismas, svarstydamas termino pratęsimo klausimą, gali pareikalauti užstato iki trijų šimtų eurų, kurį turi sumokėti asmuo, prašantis pratęsti procesinį terminą. Nesumokėjus pareikalauto užstato, termino pratęsimo klausimas toliau nesvarstomas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Užstatas pereina valstybei, kai asmuo, prašantis pratęsti terminą, neatlieka veiksmų, kuriems atlikti procesinis terminas buvo pratęstas.
 
@@ -1032,42 +1060,55 @@ Straipsnio pakeitimai:
 
 1. Už kiekvieną ieškinį (pradinį ar priešieškinį), pareiškimą dėl ikisutartinių santykių, trečiojo asmens, pareiškusio savarankišką reikalavimą dėl ginčo dalyko, pareiškimą jau pradėtoje byloje, pareiškimą ypatingosios teisenos bylose mokamas tokio dydžio žyminis mokestis:
 
-1) turtiniuose ginčuose – nuo ieškinio sumos: iki dvidešimt aštuonių tūkstančių devynių šimtų šešiasdešimt dviejų eurų – 3 procentai, bet ne mažiau kaip dvidešimt eurų; nuo didesnės kaip dvidešimt aštuonių tūkstančių devynių šimtų šešiasdešimt dviejų eurų sumos iki aštuoniasdešimt šešių tūkstančių aštuonių šimtų aštuoniasdešimt šešių eurų –aštuoni šimtai šešiasdešimt aštuoni eurai plius 2 procentai nuo ieškinio sumos, viršijančios dvidešimt aštuonis tūkstančius devynis šimtus šešiasdešimt du eurus; nuo didesnės kaip aštuoniasdešimt šešių tūkstančių aštuonių šimtų aštuoniasdešimt šešių eurų sumos – du tūkstančiai dvidešimt septyni eurai plius 1 procentas nuo ieškinio sumos, viršijančios aštuoniasdešimt šešis tūkstančius aštuonis šimtus aštuoniasdešimt šešis eurus. Bendras žyminio mokesčio dydis turtiniuose ginčuose negali viršyti dvylikos tūkstančių penkių šimtų penkiasdešimt penkių eurų;
+1) turtiniuose ginčuose – nuo ieškinio sumos: iki trisdešimt tūkstančių eurų – 3 procentai, bet ne mažiau kaip dvidešimt eurų; nuo didesnės kaip trisdešimt tūkstančių eurų sumos iki vieno šimto tūkstančių eurų – devyni šimtai eurų plius 2 procentai nuo ieškinio sumos, viršijančios trisdešimt tūkstančių eurų; nuo didesnės kaip vieno šimto tūkstančių eurų sumos – du tūkstančiai trys šimtai eurų plius 1 procentas nuo ieškinio sumos, viršijančios vieną šimtą tūkstančių eurų. Bendras žyminio mokesčio dydis turtiniuose ginčuose negali viršyti penkiolikos tūkstančių eurų;
 
-2) ginčuose, kylančiuose iš nuomos teisinių santykių, – penkiasdešimt septynių eurų, išskyrus ginčus dėl pinigų išieškojimo;
+2) ginčuose dėl sutarčių modifikavimo (pakeitimo, nutraukimo ir kt.) – dviejų šimtų eurų, išskyrus ginčus dėl sutarčių turtinio pobūdžio nuostatų modifikavimo;
 
-3) ginčuose dėl sutarčių modifikavimo (pakeitimo, nutraukimo ir kt.) – vieno šimto keturiasdešimt keturių eurų;
+3) bylose dėl juridinio asmens veiklos tyrimo – trijų šimtų eurų;
 
-4) bylose dėl juridinio asmens veiklos tyrimo ir bylose, kuriose ginčijami sprendimai, priimti vykdant viešuosius pirkimus, – dviejų šimtų aštuoniasdešimt devynių eurų;
+4) bylose, kuriose ginčijami sprendimai, priimti atliekant viešuosius pirkimus:
 
-5) kituose ginčuose – keturiasdešimt vieno euro;
+a) mažos vertės pirkimus, kai ieškinys pareiškiamas iki perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – trijų šimtų eurų, o kai ieškinys pareiškiamas po perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – trijų šimtų penkiasdešimt eurų;
 
-6) bylose dėl teismo įsakymų – ketvirtadalis sumos, mokėtinos už ieškinį, bet ne mažiau kaip keturi eurai;
+b) supaprastintus pirkimus (išskyrus mažos vertės pirkimus), kai ieškinys pareiškiamas iki perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – tūkstančio eurų, o kai ieškinys pareiškiamas po perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – dviejų tūkstančių eurų;
 
-7) dokumentinio proceso tvarka nagrinėjamose bylose – pusė sumos, mokėtinos už ieškinį, bet ne mažiau kaip aštuoni eurai;
+c) tarptautinius pirkimus, kai ieškinys pareiškiamas iki perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – trijų tūkstančių eurų, o kai ieškinys pareiškiamas po perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – penkių tūkstančių eurų;
 
-8) ypatingosios teisenos bylose – keturiasdešimt vieno euro, išskyrus šiame Kodekse numatytus atvejus;
+5) kituose ginčuose – vieno šimto eurų;
 
-9) grupės ieškinio bylose žyminio mokesčio dydis nustatomas pagal šio Kodekso XXIV1 skyriaus taisykles.
+6) bylose dėl teismo įsakymų – ketvirtadalis sumos, mokėtinos už ieškinį, bet ne mažiau kaip dešimt eurų;
 
-2. Už atskiruosius skundus žyminis mokestis nemokamas, išskyrus atskiruosius skundus dėl nutarčių dėl laikinųjų apsaugos priemonių. Už atskiruosius skundus dėl nutarčių dėl laikinųjų apsaugos priemonių mokamas dvidešimt aštuonių eurų žyminis mokestis.
+7) dokumentinio proceso tvarka nagrinėjamose bylose – pusė sumos, mokėtinos už ieškinį, bet ne mažiau kaip dešimt eurų;
 
-3. Už pareiškimą dėl sprendimo už akių peržiūrėjimo mokamas dvidešimt aštuonių eurų žyminis mokestis.
+8) ypatingosios teisenos bylose – penkiasdešimt eurų, išskyrus šiame Kodekse numatytus atvejus;
+
+9) už ieškinius dėl įmonės bankroto bylos iškėlimo – penkių šimtų eurų, išskyrus atvejus, kai ieškinį pareiškia įmonės savininkas (savininkai), vadovas, likvidatorius, buvęs ar esamas darbuotojas, valstybės institucija ar įstaiga, taip pat kai ieškinys dėl įmonės bankroto bylos iškėlimo grindžiamas tuo, kad įmonė neturi turto ar pajamų, iš kurių galėjo būti išieškomos skolos, ir dėl šios priežasties antstolis grąžino kreditoriui vykdomuosius dokumentus;
+
+10) grupės ieškinio bylose žyminio mokesčio dydis nustatomas pagal šio Kodekso XXIV1 skyriaus taisykles.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-329](../pakeitimai/2017/XII-2751.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07552
+
+2. Už atskiruosius skundus žyminis mokestis nemokamas, išskyrus atskiruosius skundus dėl nutarčių dėl laikinųjų apsaugos priemonių. Už atskiruosius skundus dėl nutarčių dėl laikinųjų apsaugos priemonių mokamas penkiasdešimt eurų žyminis mokestis.
+
+3. Už pareiškimą dėl sprendimo už akių peržiūrėjimo mokamas penkiasdešimt eurų žyminis mokestis.
 
 4. Už apeliacinius, kasacinius skundus ir prašymus dėl proceso atnaujinimo mokamas tokio paties dydžio žyminis mokestis, koks mokėtinas pareiškiant ieškinį (pareiškimą ypatingosios teisenos bylose). Turtiniuose ginčuose už apeliacinius, kasacinius skundus ir prašymus dėl proceso atnaujinimo šio straipsnio 1 dalies 1 punkte nurodyti žyminio mokesčio dydžiai skaičiuojami nuo ginčijamos sumos.
 
-5. Už prašymus taikyti laikinąsias apsaugos priemones arba įrodymų užtikrinimo ar rinkimo priemones, kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėjamomis bylomis, taip pat kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėtinomis bylomis (iki ieškinio atitinkamam teismui ar arbitražui pareiškimo), mokamas penkiasdešimt septynių eurų žyminis mokestis.
+5. Už prašymus dėl laikinųjų apsaugos priemonių taikymo mokamas penkiasdešimt eurų žyminis mokestis, išskyrus prašymus dėl Civiliniame kodekse numatytų šeimos bylose taikomų laikinųjų apsaugos priemonių. Už prašymus taikyti laikinąsias apsaugos priemones arba įrodymų užtikrinimo ar rinkimo priemones, kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėjamomis bylomis, taip pat kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėtinomis bylomis (iki ieškinio atitinkamam teismui ar arbitražui pareiškimo), mokamas vieno šimto eurų žyminis mokestis.
 
-6. Už skundus dėl arbitražo sprendimo mokamas dviejų šimtų aštuoniasdešimt devynių eurų žyminis mokestis.
+6. Už skundus dėl arbitražo sprendimo mokamas penkių šimtų eurų žyminis mokestis.
 
-7. Šiame straipsnyje nurodytus procesinius dokumentus ir jų priedus pateikiant teismui tik elektroninių ryšių priemonėmis, mokama 75 procentai už atitinkamą procesinį dokumentą mokėtinos žyminio mokesčio sumos, bet ne mažiau kaip du eurai.
+7. Šiame straipsnyje nurodytus procesinius dokumentus ir jų priedus pateikiant teismui tik elektroninių ryšių priemonėmis, mokama 75 procentai už atitinkamą procesinį dokumentą mokėtinos žyminio mokesčio sumos, bet ne mažiau kaip penki eurai.
+
+TAR pastaba. 80 straipsnis taikomas ieškiniams (pradiniams ar priešieškiniams), pareiškimams, skundams, atskiriesiems skundams, prašymams ir trečiųjų asmenų savarankiškiems reikalavimams, pareikštiems po 2017 m. liepos 1 d.
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 [Nr. XII-771](../pakeitimai/2014/XII-771.md), 2014-03-13, paskelbta TAR 2014-03-27, i. k. 2014-03570
 [Nr. XII-1242](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-22, i. k. 2014-14517
-
 Straipsnio pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 81 straipsnis. Mokestis už bylos medžiagos kopijas
 
@@ -1108,7 +1149,10 @@ Straipsnio punkto pakeitimai:
 
 8) įmonė (įstaiga), kuriai iškelta bankroto ar restruktūrizavimo byla arba kurioje vykdoma neteisminė bankroto procedūra, ar fizinis asmuo, kuriam iškelta bankroto byla, o kiti dalyvaujantys byloje asmenys – už šiose bylose paduotus apeliacinius ir kasacinius skundus;
 
-9) ieškovai ir turtinius reikalavimus pareiškiantys asmenys – bankroto ar restruktūrizavimo bylose;
+9) ieškovai ir turtinius reikalavimus pareiškiantys asmenys – bankroto ar restruktūrizavimo bylose, išskyrus šio Kodekso 80 straipsnio 1 dalies 9 punkte nurodytus atvejus;
+TAR pastaba. 9 punktas taikomas ieškiniams (pradiniams ar priešieškiniams), pareiškimams, skundams, atskiriesiems skundams, prašymams ir trečiųjų asmenų savarankiškiems reikalavimams, pareikštiems po 2017 m. liepos 1 d.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 10) valstybės ir savivaldybių institucijos (įstaigos) – už ieškinius dėl lėšų išieškojimo;
 
@@ -1116,7 +1160,10 @@ Straipsnio punkto pakeitimai:
 
 12) sutuoktiniai – už prašymus nutraukti santuoką bendru sutikimu (Civilinio kodekso 3.51 straipsnis) ir vieno sutuoktinio prašymu (Civilinio kodekso 3.55 straipsnis);
 
-13) pareiškėjai – už pareiškimus, paduodamus šio Kodekso V dalies XXXIX skyriuje nustatyta tvarka;
+13) pareiškėjai – už pareiškimus, paduodamus šio Kodekso V dalies XXIX ar XXXIX skyriuose nustatyta tvarka;
+TAR pastaba. 13 punktas taikomas ieškiniams (pradiniams ar priešieškiniams), pareiškimams, skundams, atskiriesiems skundams, prašymams ir trečiųjų asmenų savarankiškiems reikalavimams, pareikštiems po 2017 m. liepos 1 d.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 14) asmenys - kitais šiame Kodekse ar kituose įstatymuose numatytais atvejais.
 
@@ -1194,9 +1241,17 @@ Straipsnio punkto pakeitimai:
 
 6) sustabdžius bylos nagrinėjimą, kai yra įsiteisėjusi nutartis iškelti atsakovui bankroto bylą;
 
-7) panaikinus sprendimą dėl absoliučių jo negaliojimo pagrindų. Šiuo atveju yra grąžinamas žyminis mokestis, sumokėtas už atitinkamą apeliacinį ar kasacinį skundą;
+7) įsiteisėjus teismo nutarčiai iškelti įmonės bankroto bylą. Šiuo atveju grąžinamas už ieškinį dėl įmonės bankroto bylos iškėlimo sumokėtas žyminis mokestis;
+Papildyta straipsnio punktu:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-8) kitais atvejais, kai byla baigiama nepriimant teismo sprendimo dėl ginčo esmės ne dėl ieškovo kaltės.
+8) panaikinus sprendimą dėl absoliučių jo negaliojimo pagrindų. Šiuo atveju yra grąžinamas žyminis mokestis, sumokėtas už atitinkamą apeliacinį ar kasacinį skundą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+9) kitais atvejais, kai byla baigiama nepriimant teismo sprendimo dėl ginčo esmės ne dėl ieškovo kaltės.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Jeigu ieškinys atsiimamas pradėjus bylą nagrinėti iš esmės arba ieškovas atsisako pareikšto ieškinio, arba šalys sudaro taikos sutartį, šalims grąžinama 75 procentai pirmosios instancijos teismui sumokėto žyminio mokesčio sumos. Šioje dalyje nurodyto dydžio žyminio mokesčio dalis grąžinama ir tuo atveju, jeigu ieškovas atsisako pareikšto ieškinio dėl to, kad, pareiškus ieškinį, atsakovas ieškovo reikalavimus patenkino iki bylos nagrinėjimo iš esmės pabaigos. Jeigu byla šioje dalyje nurodytais būdais užbaigiama ją nagrinėjant apeliacine ar kasacine tvarka, grąžinama 100 procentų žyminio mokesčio, sumokėto už apeliacinį ar kasacinį skundą, kai byla užbaigiama iki bylos nagrinėjimo iš esmės pradžios, arba 75 procentai žyminio mokesčio, sumokėto už apeliacinį ar kasacinį skundą, kai byla užbaigiama vėliau.
 
@@ -1233,9 +1288,21 @@ Straipsnio pakeitimai:
 
 8) išlaidos, susijusios su laikinųjų apsaugos priemonių taikymu;
 
-9) kitos būtinos ir pagrįstos išlaidos;
+9) būtinos ir pagrįstos išlaidos, susijusios su antstolių vykdomu faktinių aplinkybių konstatavimu ir dokumentų įteikimu;
+Papildyta straipsnio punktu:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-2. Šiame straipsnyje, išskyrus šio straipsnio 1 dalies 6 ir 8 punktuose, nurodytų išlaidų didžiausius dydžius ir jų išmokėjimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
+10) kitos būtinos ir pagrįstos išlaidos;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+2. Šiame straipsnyje, išskyrus šio straipsnio 1 dalies 6, 8 ir 9 punktus, nurodytų išlaidų didžiausius dydžius ir jų išmokėjimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+3. Šio straipsnio 1 dalies 10 punkte nurodytomis būtinomis ir pagrįstomis išlaidomis nelaikomos ir šiame skyriuje nustatyta tvarka neatlyginamos išlaidos už teikiamas teisines paslaugas, išskyrus advokatų ir advokatų padėjėjų teikiamas teisines paslaugas.
+Papildyta straipsnio dalimi:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. X-1495](../pakeitimai/2008/X-1495.md), 2008-04-15, Žin., 2008, Nr. 50-1844 (2008-04-30)
@@ -1316,9 +1383,14 @@ Straipsnio pakeitimai:
 
 1. Dalyvaujantis byloje asmuo, kuris nesąžiningai pareiškė nepagrįstą ieškinį (apeliacinį ar kasacinį skundą, prašymą atnaujinti procesą, pateikė kitą procesinį dokumentą) arba sąmoningai veikė prieš teisingą ir greitą bylos išnagrinėjimą ir išsprendimą, gali būti teismo įpareigotas atlyginti kitam dalyvaujančiam byloje asmeniui šio patirtus nuostolius. Motyvuotas prašymas dėl nuostolių atlyginimo gali būti paduotas iki bylos išnagrinėjimo iš esmės pabaigos arba gali būti pareikštas ieškinys dėl nuostolių atlyginimo naujoje byloje. Toje pačioje byloje paduoti prašymai dėl nuostolių, padarytų piktnaudžiaujant procesinėmis teisėmis, atlyginimo žyminiu mokesčiu neapmokestinami. Naujoje byloje pareikšti ieškinio reikalavimai dėl nuostolių, padarytų piktnaudžiaujant procesinėmis teisėmis, atlyginimo apmokestinami žyminiu mokesčiu pagal šio Kodekso 80 straipsnį.
 
-2. Teismas, nustatęs šio straipsnio 1 dalyje numatytus piktnaudžiavimo atvejus, gali paskirti dalyvaujančiam byloje asmeniui iki penkių tūkstančių septynių šimtų devyniasdešimt dviejų eurų baudą, iki 50 procentų iš šios baudos gali būti skiriama kitam dalyvaujančiam byloje asmeniui. Kai pareiškiamas šio straipsnio 1 dalyje numatytas reikalavimas dėl nuostolių atlyginimo, dalyvaujančio byloje asmens naudai paskirta baudos dalis įskaitoma į priteistiną nuostolių sumą.
+2. Teismas, nustatęs šio straipsnio 1 dalyje numatytus piktnaudžiavimo atvejus, gali paskirti dalyvaujančiam byloje asmeniui iki penkių tūkstančių eurų baudą, iki 50 procentų iš šios baudos gali būti skiriama kitam dalyvaujančiam byloje asmeniui. Kai pareiškiamas šio straipsnio 1 dalyje numatytas reikalavimas dėl nuostolių atlyginimo, dalyvaujančio byloje asmens naudai paskirta baudos dalis įskaitoma į priteistiną nuostolių sumą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+3. Kai yra pagrindas manyti, kad ieškinį (pradinį ar priešieškinį), apeliacinį, atskirąjį ar kasacinį skundą, prašymą atnaujinti procesą, pareiškimą ar prašymą ypatingosios teisenos tvarka pateikęs asmuo gali piktnaudžiauti procesinėmis teisėmis ir neatlyginti bylinėjimosi išlaidų, teismas turi teisę įpareigoti šį asmenį sumokėti užstatą galimų bylinėjimosi išlaidų atlyginimui užtikrinti. Užstato per nustatytą terminą nesumokėjus, teismas procesinį dokumentą palieka nenagrinėtą. Užstato dydis nustatomas, užstatas grąžinamas, bylinėjimosi išlaidos iš užstato atlyginamos mutatis mutandis taikant šio Kodekso 795, 796, 797 ir 798 straipsnius.
+Papildyta straipsnio dalimi:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -1414,9 +1486,10 @@ Straipsnio pakeitimai:
 
 2. Užstato dydį nustato teismas, atsižvelgdamas į asmens, kuris įpareigojamas užstatą įmokėti, turtinę padėtį.
 
-3. Užstatui įmokėti teismas negali paskirti trumpesnio kaip trijų darbo dienų termino. Užstato dydis turi atitikti atliekamo procesinio veiksmo pobūdį ir negali viršyti dvidešimt aštuonių tūkstančių devynių šimtų šešiasdešimt dviejų eurų.
+3. Užstatui įmokėti teismas negali paskirti trumpesnio kaip trijų darbo dienų termino. Užstato dydis turi atitikti atliekamo procesinio veiksmo pobūdį ir negali viršyti dvidešimt penkių tūkstančių eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Nutartis paskirti užstatą gali būti skundžiama atskiruoju skundu.
 
@@ -1616,7 +1689,9 @@ Straipsnio pakeitimai:
 
 118 straipsnis. Įteikimas atstovui
 
-1. Tais atvejais, kai šalis ar trečiasis asmuo veda bylą per atstovą, su byla susiję procesiniai dokumentai įteikiami tik atstovui, o kai šalis ar trečiasis asmuo teismui raštu nurodo, kad procesinius dokumentus pageidauja gauti patys, – tik šaliai ar trečiajam asmeniui.
+1. Tais atvejais, kai šalis ar trečiasis asmuo veda bylą per atstovą, su byla susiję procesiniai dokumentai įteikiami tik atstovui, o kai šalis ar trečiasis asmuo teismui raštu nurodo, kad procesinius dokumentus pageidauja gauti patys, – tik šaliai ar trečiajam asmeniui, išskyrus atvejus, kai teismas konstatuoja, kad atstovui procesiniai dokumentai bus įteikiami operatyviau. Šalies prašymą dėl procesinių dokumentų įteikimo teismas išsprendžia rezoliucija rašytinio proceso tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Atstovas, gavęs atitinkamus dokumentus, privalo nedelsdamas apie tai pranešti atstovaujamajam ir sudaryti jam galimybę susipažinti su gautais procesiniais dokumentais. Jeigu atstovavimo santykiai pasibaigia, atstovas privalo įgyvendinti šioje dalyje nurodytą pareigą dėl tų procesinių dokumentų, kurie iš teismo buvo išsiųsti atstovui iki to momento, kai teisme buvo gautas pranešimas apie atstovavimo santykių pabaigą. Atstovas, kuris pasibaigus atstovavimo santykiams dėl objektyvių priežasčių negali įteikti procesinių dokumentų atstovaujamajam, apie tai privalo nedelsdamas pranešti teismui ir grąžinti jam gautus procesinius dokumentus.
 
@@ -1649,16 +1724,19 @@ Straipsnio pakeitimai:
 
 2. Jeigu dalyvaujantys byloje asmenys nesilaiko šio straipsnio 1 dalyje nurodytos pareigos, procesiniai dokumentai siunčiami paskutiniu teismui žinomu adresu ir yra laikomi įteiktais.
 
-3. Už šio straipsnio 1 dalyje nurodytos pareigos nevykdymą teismas dalyvaujantiems byloje asmenims turi teisę skirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą.
+3. Už šio straipsnio 1 dalyje nurodytos pareigos nevykdymą teismas dalyvaujantiems byloje asmenims turi teisę skirti iki trijų šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
 122 straipsnis. Įteikimo vieta
 
-1. Procesiniai dokumentai yra įteikiami fizinio asmens gyvenamojoje ar darbo vietoje arba kitoje vietoje, kurioje jis yra, išskyrus atvejus, kai fizinis asmuo nurodo kitą procesinių dokumentų įteikimo adresą ir asmenį, kuriam galima juos įteikti, arba kai įteikiama elektroninių ryšių priemonėmis.
+1. Procesiniai dokumentai yra įteikiami fizinio asmens gyvenamosios vietos adresu ar darbo vietoje arba kitoje vietoje, kurioje jis yra, išskyrus atvejus, kai fizinis asmuo nurodo kitą procesinių dokumentų įteikimo adresą ir asmenį, kuriam galima juos įteikti, arba kai įteikiama elektroninių ryšių priemonėmis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Juridiniams asmenims visi procesiniai dokumentai įteikiami juridinių asmenų registre nurodytu buveinės adresu, išskyrus atvejus, kai juridinis asmuo nurodo kitą procesinių dokumentų įteikimo adresą arba kai įteikiama elektroninių ryšių priemonėmis.
 
@@ -1671,7 +1749,9 @@ Straipsnio pakeitimai:
 
 2. Juridiniams asmenims adresuoti procesiniai dokumentai įteikiami šio juridinio asmens vadovui, kitiems juridinių asmenų registre nurodytiems valdymo organų nariams, juridinio asmens atstovams teisme arba raštinės darbuotojui.
 
-3. Kai procesinį dokumentą pristatantis asmuo neranda adresato jo gyvenamojoje ar darbo vietoje, dokumentas yra įteikiamas kuriam nors iš kartu su juo gyvenančių pilnamečių šeimos narių (vaikams (įvaikiams), tėvams (įtėviams), sutuoktiniui ir pan.), išskyrus atvejus, kai byloje šeimos nariai turi priešingą teisinį suinteresuotumą bylos baigtimi, o jeigu ir jų nėra, – darbovietės administracijai.
+3. Kai procesinį dokumentą pristatantis asmuo neranda adresato jo gyvenamosios vietos ar kitu nurodytu procesinių dokumentų įteikimo adresu ar darbo vietoje, procesinis dokumentas yra įteikiamas kuriam nors iš kartu su juo gyvenančių pilnamečių šeimos narių (vaikams (įvaikiams), tėvams (įtėviams), sutuoktiniui ir pan.), išskyrus atvejus, kai byloje šeimos nariai turi priešingą teisinį suinteresuotumą bylos baigtimi, o jeigu ir jų nėra, – darbovietės administracijai. Jeigu procesinis dokumentas negali būti fiziniam asmeniui įteiktas jo nurodytos gyvenamosios vietos ar kitu jo nurodytu procesinių dokumentų įteikimo adresu, procesinį dokumentą pristatantis asmuo jį įteikia fizinio asmens deklaruotoje gyvenamojoje vietoje. Tais atvejais, kai fizinio asmens gyvenamosios vietos ar kitas nurodytas procesinių dokumentų įteikimo adresas sutampa su fizinio asmens deklaruotos gyvenamosios vietos adresu, procesiniai dokumentai įteikiami vieną kartą. Jeigu procesinis dokumentas negali būti fiziniam asmeniui įteiktas šioje dalyje nustatyta tvarka, jį pristatantis asmuo pranešimą apie įteiktinus procesinius dokumentus palieka adresato deklaruotoje gyvenamojoje vietoje ir tai nurodo teismui grąžintinoje pažymoje. Procesinis dokumentas šiuo atveju laikomas įteiktu praėjus trisdešimt dienų nuo pranešimo apie įteiktinus procesinius dokumentus palikimo adresato deklaruotoje gyvenamojoje vietoje. Vyriausybė nustato procesinių dokumentų įteikimo tvarką ir pranešimo apie įteiktinus procesinius dokumentus palikimo adresato deklaruotoje gyvenamojoje vietoje tvarką, ir pranešimo apie įteiktinus procesinius dokumentus formą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Kai procesinį dokumentą pristatantis asmuo neranda adresato juridinio asmens buveinės vietoje ar kitoje juridinio asmens nurodytoje vietoje, procesinis dokumentas įteikiamas bet kuriam kitam įteikimo vietoje esančiam juridinio asmens darbuotojui. Kai šioje dalyje nustatyta tvarka procesinių dokumentų įteikti nepavyksta, procesinis dokumentas siunčiamas juridinio asmens buveinės adresu ir laikomas įteiktu praėjus dešimčiai dienų nuo išsiuntimo.
 
@@ -1706,12 +1786,13 @@ Straipsnio pakeitimai:
 
 126 straipsnis. Atsakomybė už pareigų, susijusių su procesinių dokumentų įteikimu, nevykdymą
 
-Kai dalyvaujančio byloje asmens atstovas, kartu su fiziniu asmeniu gyvenantis pilnametis šeimos narys, įgaliotas asmuo su byla susijusiems procesiniams dokumentams gauti, juridinio asmens vadovas, kitas juridinių asmenų registre nurodytas valdymo organo narys, juridinio asmens atstovas teisme, juridinio asmens raštinės darbuotojas ar darbovietės administracija, sukarintos organizacijos ar jos padalinio vadas arba budėtojas, laisvės atėmimo vietos administracija be svarbių priežasčių atsisako priimti pagal šio Kodekso nuostatas įteikiamus procesinius dokumentus arba, priėmę procesinius dokumentus, pagal šio Kodekso reikalavimus nepraneša apie gautus procesinius dokumentus ar neperduoda jų adresatui, arba nevykdo kitų šiame Kodekse nustatytų pareigų, susijusių su procesinių dokumentų įteikimu, teismas turi teisę skirti jiems baudą iki dviejų šimtų aštuoniasdešimt devynių eurų.
+Kai dalyvaujančio byloje asmens atstovas, kartu su fiziniu asmeniu gyvenantis pilnametis šeimos narys, įgaliotas asmuo su byla susijusiems procesiniams dokumentams gauti, juridinio asmens vadovas, kitas juridinių asmenų registre nurodytas valdymo organo narys, juridinio asmens atstovas teisme, juridinio asmens raštinės darbuotojas ar darbovietės administracija, sukarintos organizacijos ar jos padalinio vadas arba budėtojas, laisvės atėmimo vietos administracija be svarbių priežasčių atsisako priimti pagal šio Kodekso nuostatas įteikiamus procesinius dokumentus arba, priėmę procesinius dokumentus, pagal šio Kodekso reikalavimus nepraneša apie gautus procesinius dokumentus ar neperduoda jų adresatui, arba nevykdo kitų šiame Kodekse nustatytų pareigų, susijusių su procesinių dokumentų įteikimu, teismas turi teisę skirti jiems baudą iki trijų šimtų eurų.
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
 Straipsnio pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 127 straipsnis. Procesinių dokumentų įteikimas teisme
 
@@ -1755,9 +1836,10 @@ Straipsnio pakeitimai:
 
 1. Jeigu paaiškėja, kad prašymas paskirti kuratorių arba įteikti procesinius dokumentus viešai paskelbiant buvo nepagrįstas, teismas nutartimi nustato įprastinį procesinio dokumento įteikimo būdą, o jei yra būtinybė, nutartimi atnaujina bylos nagrinėjimą nuo kuratoriaus paskyrimo arba dokumentų įteikimo viešai paskelbiant momento.
 
-2. Šaliai, kuri pateikdama melagingus duomenis padarė įtaką, kad nepagrįstai būtų paskirtas kuratorius arba viešai paskelbti procesiniai dokumentai, bylą nagrinėjantis teismas gali skirti baudą iki dviejų šimtų aštuoniasdešimt devynių eurų.
+2. Šaliai, kuri pateikdama melagingus duomenis padarė įtaką, kad nepagrįstai būtų paskirtas kuratorius arba viešai paskelbti procesiniai dokumentai, bylą nagrinėjantis teismas gali skirti baudą iki trijų šimtų eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 132 straipsnis. Atsakovo paieškos paskelbimas
 
@@ -1965,16 +2047,16 @@ Straipsnio pakeitimai:
 Penktasis skirsnis
 Laikinosios apsaugos priemonės
 
-144 straipsnis. Pagrindas laikinosioms apsaugos priemonėms
+144 straipsnis. Laikinųjų apsaugos priemonių taikymo pagrindas
 
 1. Teismas dalyvaujančių byloje ar kitų suinteresuotų asmenų prašymu gali taikyti laikinąsias apsaugos priemones, jeigu šie asmenys tikėtinai pagrindžia savo ieškinio reikalavimą ir nesiėmus šių priemonių teismo sprendimo įvykdymas gali pasunkėti arba pasidaryti nebeįmanomas.
 
-2. Teismas savo iniciatyva gali taikyti laikinąsias apsaugos priemones tik tais atvejais, kai tai yra būtina siekiant apginti viešąjį interesą ir nesiėmus šių priemonių būtų pažeistos asmens, visuomenės ar valstybės teisės ir teisėti interesai.
-
-3. Laikinosios apsaugos priemonės gali būti taikomos tiek nepareiškus ieškinio, tiek ir bet kurioje civilinio proceso stadijoje šiame skirsnyje nustatyta tvarka.
+2. Laikinosios apsaugos priemonės gali būti taikomos tiek nepareiškus ieškinio, tiek ir bet kurioje civilinio proceso stadijoje šiame skirsnyje nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 145 straipsnis. Laikinųjų apsaugos priemonių rūšys, jų taikymas ir atsakomybė už teismo nustatytus draudimus
 
@@ -2024,9 +2106,10 @@ Straipsnio dalies pakeitimai:
 
 8. Asmuo, kurio turtas areštuotas, atsako už nustatytų apribojimų pažeidimą nuo nutarties areštuoti turtą paskelbimo jam momento, o kai nėra galimybės paskelbti, taip pat tais atvejais, kai nutartis dėl laikinosios apsaugos priemonės priimama šiam asmeniui nedalyvaujant, – nuo nutarties įregistravimo turto arešto aktų registre momento.
 
-9. Už šio straipsnio 1 dalies 6, 7, 8 ir 12 punktuose nustatytų apribojimų pažeidimą kaltiems asmenims teismo nutartimi gali būti skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda už kiekvieną pažeidimo dieną. Be to, ieškovas turi teisę išieškoti iš tų asmenų nuostolius, atsiradusius dėl teismo nutarties dėl laikinųjų apsaugos priemonių neįvykdymo.
+9. Už šio straipsnio 1 dalies 6, 7, 8 ir 12 punktuose nustatytų apribojimų pažeidimą kaltiems asmenims teismo nutartimi gali būti skiriama iki trijų šimtų eurų bauda už kiekvieną pažeidimo dieną. Be to, ieškovas turi teisę išieškoti iš tų asmenų nuostolius, atsiradusius dėl teismo nutarties dėl laikinųjų apsaugos priemonių neįvykdymo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -2035,7 +2118,9 @@ Straipsnio pakeitimai:
 
 146 straipsnis. Atsakovo nuostolių, galimų dėl laikinųjų apsaugos priemonių  taikymo, atlyginimo užtikrinimas
 
-1. Šalies prašymu teismas nutartimi gali pareikalauti, kad ieškovas ar kitas prašymą dėl laikinųjų apsaugos priemonių taikymo padavęs asmuo per teismo nustatytą terminą pateiktų atsakovo nuostolių, galinčių atsirasti dėl laikinųjų apsaugos priemonių taikymo, atlyginimo užtikrinimą. Šių nuostolių atlyginimas gali būti užtikrinamas ir banko garantija. Teismas savo iniciatyva gali pareikalauti užtikrinti nuostolių atlyginimą tais atvejais, kai tai yra būtina siekiant apginti viešąjį interesą ir nesiėmus šios priemonės būtų pažeistos asmens, visuomenės ar valstybės teisės ir teisėti interesai. Ieškovui nesumokėjus nuostolių atlyginimui užtikrinti skirtų pinigų arba nepateikus banko garantijos per nustatytą terminą, teismas per tris darbo dienas nuo termino pabaigos dienos privalo panaikinti taikytas laikinąsias apsaugos priemones. Ši nutartis atskiruoju skundu neskundžiama.
+1. Šalies prašymu teismas nutartimi gali pareikalauti, kad ieškovas ar kitas prašymą dėl laikinųjų apsaugos priemonių taikymo padavęs asmuo per teismo nustatytą terminą pateiktų atsakovo nuostolių, galinčių atsirasti dėl laikinųjų apsaugos priemonių taikymo, atlyginimo užtikrinimą. Šių nuostolių atlyginimas gali būti užtikrinamas ir banko garantija. Ieškovui nesumokėjus nuostolių atlyginimui užtikrinti skirtų pinigų arba nepateikus banko garantijos per nustatytą terminą, teismas per tris darbo dienas nuo termino pabaigos dienos privalo panaikinti taikytas laikinąsias apsaugos priemones. Ši nutartis atskiruoju skundu neskundžiama.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Įsiteisėjus sprendimui, kuriuo ieškinys atmestas, atsakovas turi teisę reikalauti, kad ieškovas atlygintų nuostolius, kuriuos atsakovas patyrė dėl ieškovo prašymu taikytų laikinųjų apsaugos priemonių. Jeigu atsakovas per keturiolika dienų po teismo sprendimo dėl ginčo esmės įsiteisėjimo dienos nepareiškia ieškinio dėl nuostolių atlyginimo, taikytos nuostolių atlyginimo užtikrinimo priemonės panaikinamos. Nuostolių atlyginimo užtikrinimo priemonių panaikinimas neužkerta kelio atsakovui bendra tvarka pareikšti ieškinį dėl nuostolių atlyginimo.
 
@@ -2046,13 +2131,16 @@ Straipsnio pakeitimai:
 
 147 straipsnis. Prašymų, susijusių su laikinosiomis apsaugos priemonėmis, nagrinėjimas
 
-1. Prašymus, susijusius su laikinosiomis apsaugos priemonėmis, nagrinėja pirmosios instancijos teismas, o Komercinio arbitražo įstatyme numatytais atvejais – Vilniaus apygardos teismas. Kai prašymas dėl laikinųjų apsaugos priemonių taikymo nurodytas pareikštame ieškinyje, laikinųjų apsaugos priemonių taikymo klausimas sprendžiamas tik išsprendus ieškinio, kuriame jas prašoma taikyti, priėmimo klausimą. Teismas prašymą dėl laikinųjų apsaugos priemonių taikymo rašytinio proceso tvarka išsprendžia nedelsdamas, bet ne vėliau kaip per tris darbo dienas nuo prašymo gavimo dienos. Kai teismas mano, kad tai būtina, apie prašymo dėl laikinųjų apsaugos priemonių taikymo nagrinėjimą yra pranešama atsakovui.
+1. Prašymus, susijusius su laikinosiomis apsaugos priemonėmis, nagrinėja pirmosios instancijos teismas, o Komercinio arbitražo įstatyme numatytais atvejais – Vilniaus apygardos teismas. Kai prašymas dėl laikinųjų apsaugos priemonių taikymo nurodytas pareikštame ieškinyje, laikinųjų apsaugos priemonių taikymo klausimas sprendžiamas tik išsprendus ieškinio, kuriame jas prašoma taikyti, priėmimo klausimą. Teismas klausimą dėl laikinųjų apsaugos priemonių taikymo rašytinio proceso tvarka išsprendžia nedelsdamas, bet ne vėliau kaip per tris darbo dienas nuo prašymo gavimo dienos. Išimtiniais atvejais, kai būtina surinkti papildomus sprendimui dėl laikinųjų apsaugos priemonių taikymo priimti reikalingus duomenis, teismas klausimą dėl laikinųjų apsaugos priemonių taikymo išsprendžia per septynias darbo dienas nuo jo gavimo dienos. Kai teismas mano, kad tai būtina, apie prašymo dėl laikinųjų apsaugos priemonių taikymo nagrinėjimą yra pranešama atsakovui.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Dalyvaujantys byloje asmenys prašymus, susijusius su laikinųjų apsaugos priemonių taikymu, turi teisę paduoti spręsti apeliacinės instancijos ir kasaciniam teismui, kai šių teismų žinioje yra byla dėl ginčo esmės.
 
-3. Teismas gali taikyti laikinąsias apsaugos priemones, remdamasis pagrįstu rašytiniu suinteresuoto asmens prašymu dėl laikinųjų apsaugos priemonių taikymo, iki ieškinio teismui pareiškimo dienos. Paduodamas šį prašymą, pareiškėjas turi nurodyti priežastis, dėl kurių ieškinys nebuvo pareikštas kartu su šiuo prašymu, pateikti įrodymus, patvirtinančius grėsmę pareiškėjo interesams, ir sumokėti pusės šio Kodekso 80 straipsnyje numatyto žyminio mokesčio dydžio užstatą. Prašant taikyti laikinąsias apsaugos priemones, kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėtinomis bylomis, mokamas dviejų šimtų aštuoniasdešimt devynių eurų užstatas. Motyvuotu ir įrodymais pagrįstu pareiškėjo prašymu dėl sunkios jo turtinės padėties teismas nutartimi užstato dydį gali sumažinti. Teismas, pritaikęs laikinąsias apsaugos priemones, nustato terminą, per kurį turi būti pareikštas ieškinys. Šis terminas negali būti ilgesnis kaip keturiolika dienų. Jeigu ieškinys turi būti reiškiamas užsienio teismui ar arbitražui, terminas negali būti ilgesnis kaip trisdešimt dienų. Nepareiškus per teismo nustatytą terminą ieškinio, laikinosios apsaugos priemonės panaikinamos. Kai ieškinys nepareiškiamas dėl suinteresuoto asmens kaltės, užstatas negrąžinamas. Šioje dalyje nurodytas prašymas dėl laikinųjų apsaugos priemonių taikymo turi būti paduodamas teismui, kuris pagal teismingumo taisykles turi nagrinėti patį ieškinį. Prašymas dėl laikinųjų apsaugos priemonių, susijusių su užsienio teisme arba užsienio ar nacionaliniame arbitraže nagrinėtina byla, taikymo paduodamas Vilniaus apygardos teismui.
+3. Teismas gali taikyti laikinąsias apsaugos priemones, remdamasis pagrįstu rašytiniu suinteresuoto asmens prašymu dėl laikinųjų apsaugos priemonių taikymo, iki ieškinio teismui pareiškimo dienos. Paduodamas šį prašymą, pareiškėjas turi nurodyti priežastis, dėl kurių ieškinys nebuvo pareikštas kartu su šiuo prašymu, pateikti įrodymus, patvirtinančius grėsmę pareiškėjo interesams, ir sumokėti šio Kodekso 80 straipsnio 5 dalyje nustatytą žyminį mokestį ir pusės šio Kodekso 80 straipsnio 1 dalyje numatyto žyminio mokesčio dydžio užstatą. Prašant taikyti laikinąsias apsaugos priemones, kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėtinomis bylomis, mokamas trijų šimtų eurų užstatas. Motyvuotu ir įrodymais pagrįstu pareiškėjo prašymu dėl sunkios jo turtinės padėties teismas nutartimi užstato dydį gali sumažinti. Teismas, pritaikęs laikinąsias apsaugos priemones, nustato terminą, per kurį turi būti pareikštas ieškinys. Šis terminas negali būti ilgesnis kaip keturiolika dienų. Jeigu ieškinys turi būti reiškiamas užsienio teismui ar arbitražui, terminas negali būti ilgesnis kaip trisdešimt dienų. Nepareiškus per teismo nustatytą terminą ieškinio, laikinosios apsaugos priemonės panaikinamos. Kai ieškinys nepareiškiamas dėl suinteresuoto asmens kaltės, užstatas negrąžinamas. Šioje dalyje nurodytas prašymas dėl laikinųjų apsaugos priemonių taikymo turi būti paduodamas teismui, kuris pagal teismingumo taisykles turi nagrinėti patį ieškinį. Prašymas dėl laikinųjų apsaugos priemonių, susijusių su užsienio teisme arba užsienio ar nacionaliniame arbitraže nagrinėtina byla, taikymo paduodamas Vilniaus apygardos teismui.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Kai ieškinys, kuriame prašoma taikyti laikinąsias apsaugos priemones, neatitinka procesinio dokumento turiniui ir formai keliamų reikalavimų, tačiau ieškovas sumokėjo ne mažiau kaip pusę šio Kodekso 80 straipsnyje numatyto žyminio mokesčio, teismas nustato terminą ieškinio trūkumams pašalinti ir nedelsdamas apie tai praneša ieškovui. Jeigu ieškovas, gavęs teismo nutartį dėl ieškinio trūkumų šalinimo, prašo taikyti laikinąsias apsaugos priemones net ir esant ieškinio trūkumams, teismas klausimą dėl laikinųjų apsaugos priemonių taikymo išsprendžia mutatis mutandis taikydamas šio straipsnio 3 dalies nuostatas.
 
@@ -2104,7 +2192,9 @@ Straipsnio pakeitimai:
 
 4. Draudimas atsakovui išvykti iš gyvenamosios vietos gali būti panaikintas sumokėjus reikalaujamą sumą į teismo sąskaitą arba už atsakovą laidavus.
 
-5. Teismo iniciatyva viena laikinoji apsaugos priemonė gali būti pakeista kita tik tais atvejais, kai tai yra būtina siekiant apginti viešąjį interesą ir nepakeitus laikinosios apsaugos priemonės būtų pažeistos asmens, visuomenės ar valstybės teisės ir teisėti interesai.
+5. Neteko galios nuo 2017-07-01
+Straipsnio dalies naikinimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -2113,7 +2203,9 @@ Straipsnio pakeitimai:
 
 1. Laikinosios apsaugos priemonės dalyvaujančių byloje asmenų ar kitų suinteresuotų asmenų pagrįstu prašymu gali būti panaikinamos teismo, nagrinėjančio bylą iš esmės, nutartimi.
 
-2. Teismas savo iniciatyva panaikina laikinąsias apsaugos priemones, kai asmuo, kuris kreipėsi dėl laikinųjų apsaugos priemonių taikymo, per teismo nustatytą terminą nepareiškia ieškinio. Ši nutartis atskiruoju skundu neskundžiama. Teismo iniciatyva laikinosios apsaugos priemonės gali būti panaikintos ir tais atvejais, kai tai yra būtina siekiant apginti viešąjį interesą ir nepanaikinus šių priemonių būtų pažeistos asmens, visuomenės ar valstybės teisės ir teisėti interesai.
+2. Teismas savo iniciatyva panaikina laikinąsias apsaugos priemones, kai asmuo, kuris kreipėsi dėl laikinųjų apsaugos priemonių taikymo, per teismo nustatytą terminą nepareiškia ieškinio. Ši nutartis atskiruoju skundu neskundžiama.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Kai teismo taikytos laikinosios apsaugos priemonės apriboja, pažeidžia ar suvaržo byloje nedalyvaujančių asmenų teises, šie asmenys turi teisę bylą iš esmės nagrinėjančiam teismui pateikti prašymus panaikinti jiems taikytas laikinąsias apsaugos priemones.
 
@@ -2282,9 +2374,10 @@ Straipsnio pakeitimai:
 
 5. Įspėjimas ir pašalinimas iš teismo posėdžių salės įforminami vadovaujantis atitinkamai šio Kodekso 104 straipsnio 2 dalimi ir 105 straipsnio 2 dalimi.
 
-6. Šio straipsnio 2, 3 ir 4 dalyse nurodytiems asmenims, piktybiškai nepaklususiems teismo posėdžio pirmininko patvarkymui arba pažeidusiems tvarką teismo posėdžio metu, teismo nutartimi skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda arba areštas iki penkiolikos parų.
+6. Šio straipsnio 2, 3 ir 4 dalyse nurodytiems asmenims, piktybiškai nepaklususiems teismo posėdžio pirmininko patvarkymui arba pažeidusiems tvarką teismo posėdžio metu, teismo nutartimi skiriama iki trijų šimtų eurų bauda arba areštas iki penkiolikos parų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 7. Jeigu tvarką teismo posėdyje pažeidžia ir teismo posėdžio pirmininko patvarkymų neklauso advokatas, teismas gali apie tai pranešti Advokatų tarybai.
 
@@ -2307,7 +2400,9 @@ TEISMO POSĖDŽIO PERTRAUKA, BYLOS NAGRINĖJIMO ATIDĖJIMAS IR BYLOS SUSTABDYMAS
 
 1622 straipsnis. Bylos nagrinėjimo atidėjimas
 
-1. Teismas atideda bylos nagrinėjimą tais atvejais, kai negalima nagrinėti bylos tame teismo posėdyje dėl to, kad neatvyko vertėjas arba kad pareikštas priešieškinis, arba kad būtina išreikalauti naujus įrodymus, arba kai teismas pasiūlo dalyvaujantiems byloje asmenims pasirūpinti tinkamu atstovavimu procese, arba dėl kitų svarbių priežasčių (atostogos, komandiruotė, kitoks užimtumas ir kiti panašūs atvejai nelaikomi svarbiomis priežastimis; be to, svarbiomis priežastimis paprastai nelaikomas neatvykimas dėl ligos ir atstovo užimtumas kitose bylose), taip pat kitais šio Kodekso numatytais atvejais.
+1. Teismas atideda bylos nagrinėjimą tais atvejais, kai negalima nagrinėti bylos tame teismo posėdyje dėl to, kad neatvyko vertėjas arba kad pareikštas priešieškinis, arba kad būtina išreikalauti naujus įrodymus, arba kai teismas pasiūlo dalyvaujantiems byloje asmenims pasirūpinti tinkamu atstovavimu procese, arba dėl kitų svarbių priežasčių. Neatvykimo priežasčių svarbą įvertina teismas, atsižvelgdamas į bylos nagrinėjimo stadiją, dalyvaujančio byloje asmens ir jo atstovo ankstesnį procesinį elgesį ir kitas svarbias aplinkybes.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Teismas, atidėdamas bylos nagrinėjimą, paskiria kito teismo posėdžio laiką ir apie tai pasirašytinai praneša atvykusiems asmenims. Neatvykusiems ir įtraukiamiems dalyvauti procese naujiems asmenims apie kito teismo posėdžio laiką pranešama šio Kodekso nustatyta tvarka.
 
@@ -2485,7 +2580,9 @@ Skirsnio pavadinimas keistas:
 
 8. Jeigu procesiniai dokumentai išsiųsti elektroninių ryšių priemonėmis iki paskutinės termino dienos dvidešimt ketvirtos valandos nulis minučių, procesinis terminas nelaikomas praleistu.
 
-9. Advokatams, advokatų padėjėjams, antstoliams, antstolių padėjėjams, notarams, valstybės ir savivaldybių įmonėms, įstaigoms ir organizacijoms, finansų įstaigoms, draudimo įmonėms teismas procesinius dokumentus įteikia elektroninių ryšių priemonėmis. Be to, elektroninių ryšių priemonėmis dokumentai įteikiami asmenims, kuriems teisės aktuose ar su teismų informacinės sistemos valdytoju sudarytoje sutartyje nustatyta pareiga gauti procesinius dokumentus elektroninių ryšių priemonėmis. Kitiems asmenims teismas procesinius dokumentus įteikia elektroninių ryšių priemonėmis, jeigu jie šio Kodekso nustatyta tvarka pageidavo procesinius dokumentus gauti elektroninių ryšių priemonėmis ir yra nurodę reikalingus kontaktinius duomenis. Procesinių dokumentų įteikimo elektroninių ryšių priemonėmis tvarką ir formą nustato teisingumo ministras.
+9. Advokatams, advokatų padėjėjams, antstoliams, antstolių padėjėjams, notarams, valstybės ir savivaldybių įmonėms, įstaigoms ir organizacijoms, finansų įstaigoms, draudimo ir audito įmonėms, teismo ekspertams, bankroto administratoriams ir restruktūrizavimo administratoriams teismas procesinius dokumentus įteikia elektroninių ryšių priemonėmis. Be to, elektroninių ryšių priemonėmis dokumentai įteikiami asmenims, kuriems teisės aktuose ar su teismų informacinės sistemos valdytoju sudarytoje sutartyje nustatyta pareiga gauti procesinius dokumentus elektroninių ryšių priemonėmis. Kitiems asmenims teismas procesinius dokumentus įteikia elektroninių ryšių priemonėmis, jeigu jie šio Kodekso nustatyta tvarka pageidavo procesinius dokumentus gauti elektroninių ryšių priemonėmis ir yra nurodę reikalingus kontaktinius duomenis. Procesinių dokumentų įteikimo elektroninių ryšių priemonėmis tvarką ir formą nustato teisingumo ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 10. Šio Kodekso nustatytais atvejais ir tvarka įteikiant dalyvaujančiam byloje asmeniui procesinį dokumentą elektroninių ryšių priemonėmis, procesinio dokumento įteikimo dalyvaujančiam byloje asmeniui diena laikoma po procesinio dokumento išsiuntimo dienos einanti darbo diena.
 
@@ -2617,9 +2714,10 @@ Antrasis skirsnis
 
 5. Šalies apklausai prilyginama atstovo, vieno iš bendrininkų (procesinio bendrininkavimo atveju) bei tikrojo ūkinės bendrijos nario arba individualios (personalinės) įmonės savininko, kai šalimi byloje yra ūkinė bendrija arba individuali (personalinė) įmonė, apklausa. Trečiojo asmens apklausai prilyginama atstovo bei tikrojo ūkinės bendrijos nario arba individualios (personalinės) įmonės savininko, kai trečiuoju asmeniu byloje yra ūkinė bendrija arba individuali (personalinė) įmonė, apklausa.
 
-6. Prieš atliekant šalies ar trečiojo asmens apklausą, šalis ir trečiasis asmuo, turintys procesinį veiksnumą, taip pat jų atstovai pagal įstatymą prisiekia padėję ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą“. Prisiekusi šalis ar trečiasis asmuo, taip pat jų atstovai pagal įstatymą pasirašo priesaikos tekstą. Už priesaikos sulaužymą teismas šaliai ar trečiajam asmeniui, taip pat jų atstovams pagal įstatymą turi teisę skirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą.
+6. Prieš atliekant šalies ar trečiojo asmens apklausą, šalis ir trečiasis asmuo, turintys procesinį veiksnumą, taip pat jų atstovai pagal įstatymą prisiekia padėję ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą.“ Prisiekusi šalis ar trečiasis asmuo, taip pat jų atstovai pagal įstatymą pasirašo priesaikos tekstą, išskyrus atvejus, kai apklausa vyksta naudojant informacines ir elektroninių ryšių technologijas. Už priesaikos sulaužymą teismas šaliai ar trečiajam asmeniui, taip pat jų atstovams pagal įstatymą turi teisę skirti iki trijų šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -2670,9 +2768,10 @@ Dalyvaujantis byloje asmuo, prašantis šaukti liudytoją, privalo nurodyti jo v
 
 191 straipsnis. Liudytojo teisės ir pareigos
 
-1. Šaukiamas liudytoju asmuo privalo atvykti į teismą ir duoti teisingus parodymus. Už liudytojo pareigų nevykdymą šaukiamas liudytoju asmuo atsako įstatymų nustatyta tvarka. Už nepagrįstą atsisakymą liudyti teismas gali skirti baudą iki dviejų šimtų aštuoniasdešimt devynių eurų.
+1. Šaukiamas liudytoju asmuo privalo atvykti į teismą ir duoti teisingus parodymus. Už liudytojo pareigų nevykdymą šaukiamas liudytoju asmuo atsako įstatymų nustatyta tvarka. Už nepagrįstą atsisakymą liudyti teismas gali skirti baudą iki trijų šimtų eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Atsisakyti duoti parodymus leidžiama, jeigu liudytojo parodymai reikštų parodymus prieš save, savo šeimos narius arba artimuosius giminaičius.
 
@@ -2687,7 +2786,9 @@ Straipsnio pakeitimai:
 
 3. Teismas nustato liudytojo asmens tapatybę, išaiškina liudytojo teises ir pareigas bei atsakomybę už priesaikos sulaužymą ir kitų liudytojo pareigų nevykdymą ar netinkamą vykdymą.
 
-4. Prieš duodamas parodymus, liudytojas žodžiu prisiekia padėjęs ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą, nieko nenuslėpdamas, nepridėdamas ir nepakeisdamas“. Prisiekęs liudytojas pasirašo priesaikos tekstą. Liudytojo pasirašytas priesaikos tekstas pridedamas prie bylos.
+4. Prieš duodamas parodymus, liudytojas žodžiu prisiekia padėjęs ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą, nieko nenuslėpdamas, nepridėdamas ir nepakeisdamas.“ Prisiekęs liudytojas pasirašo priesaikos tekstą, išskyrus atvejus, kai parodymai duodami naudojant informacines ir elektroninių ryšių technologijas. Liudytojo pasirašytas priesaikos tekstas pridedamas prie bylos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 5. Išsiaiškinęs liudytojo santykius su šalimis, trečiaisiais asmenimis bei kitas aplinkybes, turinčias reikšmės liudytojo parodymams įvertinti (liudytojo išsilavinimą, veiklos sritį ar kt.), teismas pasiūlo liudytojui teisingai pasakyti teismui viską, ką jis žino byloje, ir vengti pateikti informaciją, kurios šaltinio jis negali nurodyti.
 
@@ -2760,9 +2861,10 @@ Straipsnio pakeitimai:
 
 5. Fiziniai asmenys ar juridiniai asmenys, neturėdami galimybės pateikti reikalaujamą rašytinį įrodymą arba negalėdami jo pateikti per teismo nustatytą terminą, privalo pranešti apie tai teismui ir kartu nurodyti to priežastis.
 
-6. Jeigu per nustatytą terminą teismo reikalavimas pateikti rašytinį įrodymą neįvykdytas ir nepranešta teismui apie tai, kad negalima jo pateikti dėl svarbių priežasčių, arba nurodytas priežastis teismas pripažino nesvarbiomis, kaltiems asmenims gali būti skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda. Baudos paskyrimas neatleidžia atitinkamų asmenų nuo pareigos pateikti teismo reikalaujamą rašytinį įrodymą.
+6. Jeigu per nustatytą terminą teismo reikalavimas pateikti rašytinį įrodymą neįvykdytas ir nepranešta teismui apie tai, kad negalima jo pateikti dėl svarbių priežasčių, arba nurodytas priežastis teismas pripažino nesvarbiomis, kaltiems asmenims gali būti skiriama iki trijų šimtų eurų bauda. Baudos paskyrimas neatleidžia atitinkamų asmenų nuo pareigos pateikti teismo reikalaujamą rašytinį įrodymą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 7. Jeigu pateikti teismui dokumentus yra sunku, pavyzdžiui, dėl to, kad jų yra daug, arba dėl to, kad tik dalis iš jų turi bylai reikšmės, teismas gali pareikalauti pateikti reikiamai patvirtintus rašytinių įrodymų išrašus arba apžiūrėti ir ištirti šiuos įrodymus toje vietoje, kur jie laikomi.
 
@@ -2810,10 +2912,11 @@ Asmuo, prašantis teismą išreikalauti kokį nors daiktą kaip įrodymą, turi 
 
 207 straipsnis. Daiktinių įrodymų nepateikimo pasekmės
 
-Jeigu dėl priežasčių, kurias teismas pripažįsta nesvarbiomis, per nustatytą terminą neįvykdytas teismo reikalavimas pateikti daiktinį įrodymą ir nepranešta teismui apie tai, kad jo negalima pateikti, kaltiems asmenims gali būti skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda. Baudos paskyrimas neatleidžia nuo pareigos pateikti teismo reikalaujamą daiktą.
+Jeigu dėl priežasčių, kurias teismas pripažįsta nesvarbiomis, per nustatytą terminą neįvykdytas teismo reikalavimas pateikti daiktinį įrodymą ir nepranešta teismui apie tai, kad jo negalima pateikti, kaltiems asmenims gali būti skiriama iki trijų šimtų eurų bauda. Baudos paskyrimas neatleidžia nuo pareigos pateikti teismo reikalaujamą daiktą.
 
 Straipsnio pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 208 straipsnis. Daiktinių įrodymų laikymo tvarka
 
@@ -2878,9 +2981,10 @@ Kiekvienas dalyvaujantis byloje asmuo turi teisę pateikti teismui klausimus, ku
 
 215 straipsnis. Eksperto atsakomybė
 
-1. Už neatvykimą, kai teismas šaukia, ar už atsisakymą duoti išvadą dėl priežasčių, kurias teismas pripažino nesvarbiomis, ekspertui gali būti skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda.
+1. Už neatvykimą, kai teismas šaukia, ar už atsisakymą duoti išvadą dėl priežasčių, kurias teismas pripažino nesvarbiomis, ekspertui gali būti skiriama iki trijų šimtų eurų bauda.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Už melagingos išvados davimą ekspertas atsako Baudžiamojo kodekso nustatyta tvarka.
 
@@ -3100,7 +3204,9 @@ Manydamas, kad byla parengta nagrinėti teisme, teismas priima nutartį skirti b
 
 6) pavedimas šaukti į teismo posėdį nutartyje išvardytus liudytojus, ekspertus, vertėjus ir kitus asmenis;
 
-7) reikiamais atvejais – nutarimas įtraukti į bylą valstybės ar savivaldybių institucijas išvadai duoti;
+7) reikiamais atvejais – nutarimas įtraukti į bylą valstybės ar savivaldybių institucijas išvadai duoti, taip pat nutarimas byloje priimti dalinį sprendimą arba sprendimą dėl ieškinio pagrindo;
+Straipsnio punkto pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 8) kiti pavedimai, užtikrinantys, kad byla būtų tinkamai išnagrinėta.
 
@@ -3165,9 +3271,10 @@ Paskirtu laiku posėdžio pirmininkas pradeda teismo posėdį ir paskelbia, kuri
 
 3. Vertėjas įspėjamas, kad už priesaikos sulaužymą jis atsako Baudžiamojo kodekso nustatyta tvarka.
 
-4. Jeigu vertėjas be teisėto pagrindo atsisako atlikti savo pareigas, jam nagrinėjančio bylą teismo nutartimi gali būti skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda.
+4. Jeigu vertėjas be teisėto pagrindo atsisako atlikti savo pareigas, jam nagrinėjančio bylą teismo nutartimi gali būti skiriama iki trijų šimtų eurų bauda.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -3201,41 +3308,42 @@ Posėdžio pirmininkas išaiškina ekspertui jo teises bei pareigas ir įspėja,
 
 246 straipsnis. Šalių ir jų atstovų neatvykimo į teismo posėdį pasekmės
 
-1. Kai į teismo posėdį neatvyksta ieškovas, kuriam tinkamai nepranešta apie teismo posėdžio laiką ir vietą, ir jis neturi atstovo, teismas bylos nagrinėjimą atideda. Bylos nagrinėjimas atidedamas taip pat tuo atveju, kai ieškovas bylą veda per atstovą, tačiau į teismo posėdį neatvyksta ieškovas ir jo atstovas ir tinkamai apie teismo posėdžio vietą ir laiką nepranešta ieškovo atstovui. Bylos nagrinėjimas gali būti atidėtas ieškovo ar jo atstovo prašymu, jeigu ieškovas ar jo atstovas iki teismo posėdžio pradžios pateikia dokumentus, pateisinančius savo neatvykimą, ir teismas neatvykimo priežastis pripažįsta svarbiomis (atostogos, komandiruotė, kitoks užimtumas ir kiti panašūs atvejai nelaikomi svarbiomis priežastimis, taip pat svarbiomis priežastimis paprastai nelaikomas neatvykimas dėl ligos ir atstovo užimtumas kitose bylose). Kitais atvejais teismas atsakovo prašymu ir šio Kodekso nustatyta tvarka priima sprendimą už akių. Kai atsakovas neprašo priimti sprendimą už akių, teismas palieka ieškinį nenagrinėtą.
+1. Kai į teismo posėdį neatvyksta ieškovas, kuriam tinkamai nepranešta apie teismo posėdžio laiką ir vietą, ir jis neturi atstovo, teismas bylos nagrinėjimą atideda. Bylos nagrinėjimas atidedamas taip pat tuo atveju, kai ieškovas bylą veda per atstovą, tačiau į teismo posėdį neatvyksta ieškovas ir jo atstovas ir tinkamai apie teismo posėdžio vietą ir laiką nepranešta ieškovo atstovui. Bylos nagrinėjimas gali būti atidėtas ieškovo ar jo atstovo prašymu, jeigu ieškovas ar jo atstovas iki teismo posėdžio pradžios pateikia dokumentus, pateisinančius savo neatvykimą, ir teismas neatvykimo priežastis pripažįsta svarbiomis. Neatvykimo priežasčių svarbą įvertina teismas, atsižvelgdamas į bylos nagrinėjimo stadiją, ieškovo ir jo atstovo ankstesnį procesinį elgesį ir kitas svarbias aplinkybes. Kitais atvejais teismas atsakovo prašymu ir šio Kodekso nustatyta tvarka priima sprendimą už akių. Kai atsakovas neprašo priimti sprendimo už akių, teismas palieka ieškinį nenagrinėtą.
 
-2. Kai į teismo posėdį neatvyksta atsakovas, kuriam tinkamai nepranešta apie posėdžio laiką ir vietą, ir jis neturi atstovo, teismas bylos nagrinėjimą atideda. Bylos nagrinėjimas atidedamas taip pat tuo atveju, kai atsakovas bylą veda per atstovą, tačiau į teismo posėdį neatvyksta atsakovas ir jo atstovas ir tinkamai apie teismo posėdžio vietą ir laiką nepranešta atsakovo atstovui. Bylos nagrinėjimas gali būti atidėtas atsakovo ar jo atstovo prašymu, jeigu atsakovas ar jo atstovas iki teismo posėdžio pradžios pateikia dokumentus, pateisinančius savo neatvykimą, ir teismas neatvykimo priežastis pripažįsta svarbiomis (atostogos, komandiruotė, kitoks užimtumas ir kiti panašūs atvejai nelaikomi svarbiomis priežastimis, taip pat svarbiomis priežastimis paprastai nelaikomas neatvykimas dėl ligos ir atstovo užimtumas kitose bylose). Kitais atvejais teismas ieškovo prašymu ir šio Kodekso nustatyta tvarka priima sprendimą už akių. Jeigu ieškovas neprašo priimti sprendimą už akių, teismas turi teisę arba atidėti bylos nagrinėjimą, arba bylą išnagrinėti iš esmės pagal bendrąsias ginčo teisenos taisykles.
+2. Kai į teismo posėdį neatvyksta atsakovas, kuriam tinkamai nepranešta apie posėdžio laiką ir vietą, ir jis neturi atstovo, teismas bylos nagrinėjimą atideda. Bylos nagrinėjimas atidedamas taip pat tuo atveju, kai atsakovas bylą veda per atstovą, tačiau į teismo posėdį neatvyksta atsakovas ir jo atstovas ir tinkamai apie teismo posėdžio vietą ir laiką nepranešta atsakovo atstovui. Bylos nagrinėjimas gali būti atidėtas atsakovo ar jo atstovo prašymu, jeigu atsakovas ar jo atstovas iki teismo posėdžio pradžios pateikia dokumentus, pateisinančius savo neatvykimą, ir teismas neatvykimo priežastis pripažįsta svarbiomis. Neatvykimo priežasčių svarbą įvertina teismas, atsižvelgdamas į bylos nagrinėjimo stadiją, atsakovo ir jo atstovo ankstesnį procesinį elgesį ir kitas svarbias aplinkybes. Kitais atvejais teismas ieškovo prašymu ir šio Kodekso nustatyta tvarka priima sprendimą už akių. Jeigu ieškovas neprašo priimti sprendimo už akių, teismas turi teisę arba atidėti bylos nagrinėjimą, arba bylą išnagrinėti iš esmės pagal bendrąsias ginčo teisenos taisykles.
 
-3. Atidėdamas bylos nagrinėjimą, teismas turi teisę neatvykusiai šaliai paskirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą, jeigu įstatymai nustato šios šalies pareigą dalyvauti teismo posėdyje arba teismas pripažįsta šalies dalyvavimą teismo posėdyje būtinu ir negalima sprendimo priimti už akių. Kai be svarbių priežasčių neatvyksta į teismo posėdį šalies atstovas ir dėl to teismas atideda bylos nagrinėjimą, teismas turi teisę skirti jam, taip pat juridinio asmens vadovui, dėl kurio kaltės atstovas neatvyko į teismo posėdį, iki dviejų šimtų aštuoniasdešimt devynių eurų baudą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+3. Atidėdamas bylos nagrinėjimą, teismas turi teisę neatvykusiai šaliai paskirti iki trijų šimtų eurų baudą, jeigu įstatymai nustato šios šalies pareigą dalyvauti teismo posėdyje arba teismas pripažįsta šalies dalyvavimą teismo posėdyje būtinu ir negalima sprendimo priimti už akių. Kai be svarbių priežasčių neatvyksta į teismo posėdį šalies atstovas ir dėl to teismas atideda bylos nagrinėjimą, teismas turi teisę skirti jam, taip pat juridinio asmens vadovui, dėl kurio kaltės atstovas neatvyko į teismo posėdį, iki trijų šimtų eurų baudą.
 
-4. Jeigu duomenų apie šalių neatvykimo priežastis nėra arba jeigu jos į teismo posėdį neatvyksta be svarbių priežasčių ir jeigu nė iš vienos jų negauta prašymo nagrinėti bylą jiems nedalyvaujant, teismas ieškinį palieka nenagrinėtą.
+4. Jeigu duomenų apie šalių neatvykimo priežastis nėra arba jeigu jos į teismo posėdį neatvyksta be svarbių priežasčių ir jeigu nė iš vienos jų negautas prašymas nagrinėti bylą joms nedalyvaujant, teismas ieškinį palieka nenagrinėtą.
 
 5. Neatvykusios šalies atstovo dalyvavimas teismo posėdyje laikomas tinkamu šalies dalyvavimu, išskyrus atvejus, kai teismas pripažįsta šalies asmeninį dalyvavimą teismo posėdyje būtinu. Jeigu teismas pripažįsta, kad šalies dalyvavimas būtinas ir ji neatvyksta į teismo posėdį, teismas priima sprendimą už akių.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-247 straipsnis. Trečiųjų asmenų, nepareiškiančių savarankiškų reikalavimų,  ar jų atstovų neatvykimo į teismo posėdį pasekmės
+247 straipsnis. Trečiųjų asmenų, nepareiškiančių savarankiškų reikalavimų, ar jų atstovų neatvykimo į teismo posėdį pasekmės
 
 1. Kai neatvyksta į teismo posėdį kuris nors iš trečiųjų asmenų, nepareiškiančių savarankiškų reikalavimų, kuriam tinkamai nepranešta apie bylos nagrinėjimo vietą ir laiką, ir jis neturi atstovo, teismas atideda bylos nagrinėjimą. Bylos nagrinėjimas atidedamas taip pat tuo atveju, kai trečiasis asmuo bylą veda per atstovą, tačiau į teismo posėdį neatvyksta trečiasis asmuo ir jo atstovas ir tinkamai apie teismo posėdžio vietą ir laiką nepranešta trečiojo asmens atstovui.
 
-2. Bylos nagrinėjimas gali būti atidėtas trečiojo asmens, nepareiškiančio savarankiškų reikalavimų, ar jo atstovo prašymu, jeigu trečiasis asmuo, nepareiškiantis savarankiškų reikalavimų, ar jo atstovas iki teismo posėdžio pradžios pateikia dokumentus, pateisinančius savo neatvykimą, ir teismas neatvykimo priežastis pripažįsta svarbiomis (atostogos, komandiruotė, kitoks užimtumas ir kiti panašūs atvejai nelaikomi svarbiomis priežastimis, taip pat svarbiomis priežastimis paprastai nelaikomas neatvykimas dėl ligos ir atstovo užimtumas kitose bylose). Jeigu duomenų apie neatvykimo priežastis nėra arba jeigu gautas prašymas nagrinėti bylą trečiajam asmeniui nedalyvaujant, arba jeigu teismas pripažįsta neatvykimo priežastis nesvarbiomis, byla gali būti nagrinėjama be neatvykusio asmens.
+2. Bylos nagrinėjimas gali būti atidėtas trečiojo asmens, nepareiškiančio savarankiškų reikalavimų, ar jo atstovo prašymu, jeigu trečiasis asmuo, nepareiškiantis savarankiškų reikalavimų, ar jo atstovas iki teismo posėdžio pradžios pateikia dokumentus, pateisinančius savo neatvykimą, ir teismas neatvykimo priežastis pripažįsta svarbiomis. Neatvykimo priežasčių svarbą įvertina teismas, atsižvelgdamas į bylos nagrinėjimo stadiją, trečiojo asmens, nepareiškiančio savarankiškų reikalavimų, ir jo atstovo ankstesnį procesinį elgesį ir kitas svarbias aplinkybes. Jeigu duomenų apie neatvykimo priežastis nėra arba jeigu gautas prašymas nagrinėti bylą trečiajam asmeniui nedalyvaujant, arba jeigu teismas pripažįsta neatvykimo priežastis nesvarbiomis, byla gali būti nagrinėjama be neatvykusio asmens.
 
-3. Kai be svarbių priežasčių neatvyksta į teismo posėdį tretieji asmenys, nepareiškiantys savarankiškų reikalavimų, ar jų atstovai, o teismas yra pripažinęs šių asmenų dalyvavimą būtinu, teismas turi teisę skirti jiems, taip pat juridinio asmens vadovui, dėl kurio kaltės atstovas neatvyko į teismo posėdį, iki dviejų šimtų aštuoniasdešimt devynių eurų baudą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+3. Kai be svarbių priežasčių neatvyksta į teismo posėdį tretieji asmenys, nepareiškiantys savarankiškų reikalavimų, ar jų atstovai, o teismas yra pripažinęs šių asmenų dalyvavimą būtinu, teismas turi teisę skirti jiems, taip pat juridinio asmens vadovui, dėl kurio kaltės atstovas neatvyko į teismo posėdį, iki trijų šimtų eurų baudą.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 248 straipsnis. Liudytojų, ekspertų ar vertėjų neatvykimo į teismo posėdį pasekmės
 
 1. Kai neatvyksta į teismo posėdį liudytojai, ekspertai ar vertėjai, teismas išklauso dalyvaujančių byloje asmenų nuomonę dėl galimumo nagrinėti bylą be neatvykusių liudytojų, ekspertų ar vertėjų ir priima nutartį toliau nagrinėti bylą arba bylos nagrinėjimą atidėti.
 
-2. Jeigu šaukiamas liudytojas, ekspertas ar vertėjas be svarbios priežasties neatvyko į teismą, jiems gali būti skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda, o liudytojas, be to, teismo nutartimi gali būti atvesdinamas.
+2. Jeigu šaukiamas liudytojas, ekspertas ar vertėjas be svarbios priežasties neatvyko į teismo posėdį, jiems gali būti skiriama iki trijų šimtų eurų bauda, o liudytojas, be to, teismo nutartimi gali būti atvesdinamas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 249 straipsnis. Bylos nagrinėjimo iš esmės pradžia
 
@@ -3334,11 +3442,20 @@ TEISMO Sprendimai
 
 Galutiniu sprendimu ginčas išsprendžiamas visiškai. Galutinis sprendimas priimamas tuomet, kai ištirti visi įrodymai ir teismas gali išspręsti byloje pareikštų visų reikalavimų pagrįstumo klausimą.
 
-261 straipsnis. Dalinis sprendimas
+261 straipsnis. Dalinis sprendimas ir sprendimas dėl ieškinio pagrindo
 
-1. Daliniu sprendimu galutinai išsprendžiama tik dalis ginčo. Dalinis sprendimas gali būti priimamas tuomet, kai byloje yra pareikšti keli reikalavimai ir surinktų įrodymų pakanka, kad teismas priimtų sprendimą vieno ar kelių iš byloje pareikštų reikalavimų ar reikalavimo dalies pagrįstumo klausimu. Dalinis sprendimas yra galutinis sprendimas toje ginčo dalyje.
+1. Daliniu sprendimu galutinai išsprendžiama tik dalis ginčo. Dalinis sprendimas gali būti priimamas tuo atveju, kai byloje yra pareikšti keli reikalavimai ir surinktų įrodymų pakanka, kad teismas priimtų sprendimą vieno ar kelių iš byloje pareikštų reikalavimų ar reikalavimo dalies pagrįstumo klausimu. Dalinis sprendimas yra galutinis sprendimas toje ginčo dalyje.
 
 2. Apskundus dalinį sprendimą, dėl kitų reikalavimų ar reikalavimo dalies byla nagrinėjama toliau.
+
+3. Sprendimu dėl ieškinio pagrindo nusprendžiama, ar atsakovas privalo atsakyti pagal ieškovo reikalavimą. Sprendimas dėl ieškinio pagrindo gali būti priimtas tuo atveju, kai kyla ginčas dėl ieškinio pagrindo ir ieškinio dydžio (priteistinos pinigų sumos, turto vertės ar rūšiniais požymiais apibūdintų daiktų kiekio), o surinktų įrodymų pakanka, kad teismas priimtų sprendimą dėl ieškinio pagrindo, ir kai tokiu būdu byla bus išnagrinėta ekonomiškiau ir greičiau. Sprendimas dėl ieškinio pagrindo yra galutinis sprendimas toje ginčo dalyje.
+
+4. Apskundus sprendimą dėl ieškinio pagrindo, teismas sustabdo bylą iki teismo sprendimo dėl ieškinio pagrindo įsiteisėjimo. Remdamasis įsiteisėjusiu sprendimu dėl ieškinio pagrindo, teismas sprendimą dėl ieškinio dydžio priima rašytinio proceso tvarka, išskyrus atvejus, kai šalis prašo šį klausimą nagrinėti žodinio proceso tvarka.
+
+5. Teismas iš anksto praneša byloje dalyvaujantiems asmenims apie ketinimą priimti dalinį sprendimą arba sprendimą dėl ieškinio pagrindo ir išklauso šių asmenų nuomonę. Kai byla šiame Kodekse nurodytais atvejais nagrinėjama rašytinio proceso tvarka, byloje dalyvaujantys asmenys informaciją gauna ir ją pateikia raštu.
+
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2611 straipsnis. Tarpinis sprendimas grupės ieškinio byloje
 
@@ -3643,9 +3760,9 @@ Straipsnio pakeitimai:
 
 285 straipsnis. Sprendimo už akių priėmimas
 
-1. Sprendimas už akių gali būti priimtas tais atvejais, kai neatvyksta į parengiamąjį ar teismo posėdį viena iš šalių, kuriai tinkamai pranešta apie posėdžio laiką ir vietą, ir iš jos negautas pareiškimas nagrinėti bylą jai nedalyvaujant, o atvykusi šalis prašo priimti sprendimą už akių, taip pat kai šalis per nustatytą terminą nepateikia atsiliepimo į ieškinį, paruošiamojo dokumento ir kita šalis savo atsiliepime į ieškinį ar paruošiamajame dokumente prašė priimti sprendimą už akių. Be to, sprendimas už akių gali būti priimtas dėl vieno ar kelių ieškovų ar atsakovų, kai šie, esant šioje dalyje nurodytoms sąlygoms, neatvyksta į parengiamąjį ar teismo posėdį arba per nustatytą terminą nepateikia atsiliepimo į ieškinį ar paruošiamojo dokumento byloje, kurioje yra keli ieškovai ar atsakovai.
+1. Sprendimas už akių gali būti priimtas tais atvejais, kai neatvyksta į parengiamąjį ar teismo posėdį viena iš šalių, kuriai tinkamai pranešta apie posėdžio laiką ir vietą, ir iš jos negautas prašymas nagrinėti bylą jai nedalyvaujant, o atvykusi šalis prašo priimti sprendimą už akių, taip pat kai šalis per nustatytą terminą nepateikia atsiliepimo į ieškinį, paruošiamojo dokumento ir kita šalis savo atsiliepime į ieškinį ar paruošiamajame dokumente prašė priimti sprendimą už akių. Be to, sprendimas už akių gali būti priimtas dėl vieno ar kelių ieškovų ar atsakovų, kai šie, esant šioje dalyje nurodytoms sąlygoms, neatvyksta į parengiamąjį ar teismo posėdį arba per nustatytą terminą nepateikia atsiliepimo į ieškinį ar paruošiamojo dokumento byloje, kurioje yra keli ieškovai ar atsakovai. Atvykusi (ar procesinį dokumentą pateikusi) šalis gali prašyti teismo vietoj sprendimo už akių priėmimo išnagrinėti bylą iš esmės pagal byloje esančią medžiagą. Teismas šio prašymo netenkina, manydamas, kad nenustatytos esminės bylos aplinkybės.
 
-2. Sprendimas už akių dėl neatvykusio ar procesinio dokumento nepateikusio atsakovo gali būti priimtas tik dėl tų ieškinio reikalavimų ir jį pagrindžiančių aplinkybių, apie kuriuos atsakovui buvo pranešta šio Kodekso nustatyta tvarka. Sprendimas už akių priimamas tik tais atvejais, kai byloje yra pateikti tik vienos iš šalių įrodymai. Priimdamas sprendimą už akių, teismas atlieka formalų pateiktų ir nurodytų įrodymų vertinimą, t. y. įsitikina, kad pasitvirtinus šių įrodymų turiniui būtų pagrindas priimti tokį sprendimą. Kai byloje yra pateikti abiejų šalių įrodymai, teismas bylą nagrinėja pagal bendrąsias ginčo teisenos taisykles.
+2. Sprendimas už akių dėl neatvykusio ar procesinio dokumento nepateikusio atsakovo gali būti priimtas tik dėl tų ieškinio reikalavimų ir jį pagrindžiančių aplinkybių, apie kuriuos atsakovui buvo pranešta šio Kodekso nustatyta tvarka. Priimdamas sprendimą už akių, teismas atlieka formalų atvykusios (ar procesinį dokumentą pateikusios) šalies pateiktų ir nurodytų įrodymų vertinimą, t. y. įsitikina, kad pasitvirtinus šių įrodymų turiniui būtų pagrindas priimti tokį sprendimą.
 
 3. Teismas netenkina šalies prašymo priimti sprendimą už akių:
 
@@ -3655,18 +3772,22 @@ Straipsnio pakeitimai:
 
 3) kai atsakovui tinkamai pranešta tik dėl dalies ieškovo reikalavimų ir juos pagrindžiančių aplinkybių, tačiau kitų ieškinio reikalavimų negalima išnagrinėti skyrium;
 
-4) kitais šio Kodekso numatytais atvejais, kai priimti sprendimo už akių neleidžiama.
+4) kai atvykusios (ar procesinį dokumentą pateikusios) šalies nurodytos aplinkybės ir jos pateikti bei nurodyti įrodymai kelia teismui rimtų abejonių;
+
+5) kitais šio Kodekso numatytais atvejais, kai priimti sprendimo už akių neleidžiama.
 
 4. Teismo atsisakymas priimti sprendimą už akių turi būti motyvuotas.
 
-5. Šalis, dėl kurios priimtas sprendimas už akių, negali šio sprendimo skųsti nei apeliacine, nei kasacine tvarka, tačiau gali šio Kodekso 287 straipsnyje nustatyta tvarka paduoti pareiškimą dėl sprendimo už akių peržiūrėjimo.
+5. Šalis, dėl kurios priimtas sprendimas už akių, negali šio sprendimo skųsti nei apeliacine, nei kasacine tvarka, tačiau gali šio Kodekso 287 straipsnyje nustatyta tvarka paduoti pareiškimą dėl sprendimo už akių peržiūrėjimo. Šalis, kurios prašymu teismas priėmė sprendimą už akių, turi teisę per dvidešimt dienų nuo sprendimo priėmimo paduoti apeliacinį skundą.
 
-6. Sprendimo už akių priėmimas ir paskelbimas negali būti atidėtas. Sprendimo dėl atsiliepimo į ieškinį, paruošiamojo dokumento nepateikimo per nustatytą terminą priėmimo už akių klausimas išsprendžiamas ne vėliau kaip per septynias dienas nuo termino pateikti atsiliepimą į ieškinį, paruošiamąjį dokumentą pabaigos dienos rašytinio proceso tvarka šalims nepranešus.
+6. Sprendimo už akių priėmimas ir paskelbimas gali būti atidėtas ne ilgiau kaip septynioms dienoms. Sprendimo dėl atsiliepimo į ieškinį, paruošiamojo dokumento nepateikimo per nustatytą terminą priėmimo už akių klausimas išsprendžiamas ne vėliau kaip per septynias dienas nuo termino pateikti atsiliepimą į ieškinį, paruošiamąjį dokumentą pabaigos dienos rašytinio proceso tvarka šalims nepranešus.
 
 7. Sprendimo už akių patvirtinta kopija ne vėliau kaip per tris darbo dienas nuo jo priėmimo dienos išsiunčiama neatvykusiai ar procesinio dokumento nepateikusiai šaliai.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 286 straipsnis. Sprendimo už akių turinys
 
@@ -3696,7 +3817,9 @@ Straipsnio pakeitimai:
 
 7) pareiškimą paduodančios šalies parašas ir pareiškimo surašymo data.
 
-3. Kartu su pareiškimu turi būti pateikti visi šalies turimi įrodymai, susiję su byla, ir pareikšti prašymai teismui padėti išreikalauti turinčius bylai reikšmės įrodymus, kurių šalis pati negali gauti.
+3. Kartu su pareiškimu turi būti pateikti visi šalies turimi įrodymai, susiję su byla, ir pareikšti prašymai teismui padėti išreikalauti turinčius bylai reikšmės įrodymus, kurių šalis pati negali gauti. Teismas turi teisę atsisakyti priimti pavėluotai pateiktus įrodymus, kurie galėjo būti pateikti anksčiau ir dėl kurių vėlesnio pateikimo bus vilkinamas bylos nagrinėjimas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Teismui pateikiama tiek pareiškimo ir jo priedų kopijų, kiek yra kitų šalių ir trečiųjų asmenų, išskyrus šio Kodekso 113 straipsnyje numatytas išimtis.
 
@@ -3729,23 +3852,26 @@ Straipsnio pakeitimai:
 
 6. Dėl nutarties, kuria atsisakoma tenkinti pareiškimą, gali būti duodamas atskirasis skundas.
 
-7. Jeigu teismas nustato, kad šalies pasyvumo priežastys, lėmusios sprendimo už akių priėmimą, buvo nesvarbios, panaikinus sprendimą už akių šaliai, dėl kurios priimtas sprendimas už akių, iš priešingos šalies negali būti priteistas žyminis mokestis už pareiškimo padavimą. Be to, šiuo atveju šalis, dėl kurios priimtas sprendimas už akių, gali gauti tik 50 procentų bylinėjimosi išlaidų atlyginimo, kuris jai priklausytų pagal šio Kodekso 93 straipsnio 2 dalį. Šiuo atveju teismas pasyviajai šaliai taip pat gali skirti baudą iki dviejų šimtų aštuoniasdešimt devynių eurų.
+7. Jeigu teismas nustato, kad šalies pasyvumo priežastys, lėmusios sprendimo už akių priėmimą, buvo nesvarbios, panaikinus sprendimą už akių šaliai, dėl kurios priimtas sprendimas už akių, iš priešingos šalies negali būti priteistas žyminis mokestis už pareiškimo padavimą. Be to, šiuo atveju šalis, dėl kurios priimtas sprendimas už akių, gali gauti tik 50 procentų bylinėjimosi išlaidų atlyginimo, kuris jai priklausytų pagal šio Kodekso 93 straipsnio 2 dalį. Šiuo atveju teismas pasyviajai šaliai taip pat gali skirti baudą iki trijų šimtų eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-09-21, Žin., 2006, Nr. 102-3957 (2006-09-26)
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
-289 straipsnis. Pakartotinis sprendimas už akių
+289 straipsnis. Teismo sprendimas atnaujinus bylos nagrinėjimą ir šaliai neatvykus į posėdį
 
-Jeigu teismas atnaujina bylos nagrinėjimą iš esmės šio Kodekso 288 straipsnio 4 dalyje numatytais pagrindais, jis turi teisę bendrais pagrindais priimti pakartotinį sprendimą už akių.
-
+Jeigu teismas atnaujina bylos nagrinėjimą iš esmės šio Kodekso 288 straipsnio 4 dalyje numatytais pagrindais, tačiau šalis, dėl kurios yra priimtas sprendimas už akių, į teismo posėdį neatvyksta be svarbių priežasčių, nors jai tinkamai pranešta apie posėdžio laiką ir vietą, teismas atvykusios (ar procesinį dokumentą pateikusios) šalies prašymu išnagrinėja ieškinį pagal byloje esančią medžiagą ir priima sprendimą. Jeigu atvykusi (ar procesinį dokumentą pateikusi) šalis nepateikia prašymo išnagrinėti ieškinį pagal byloje esančią medžiagą, teismas turi teisę arba atidėti bylos nagrinėjimą, arba bylą išnagrinėti iš esmės pagal bendrąsias ginčo teisenos taisykles, arba, kai prašymo išnagrinėti ieškinį pagal byloje esančią medžiagą nepateikia atsakovas, palikti ieškinį nenagrinėtą.
 Straipsnio pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-09-21, Žin., 2006, Nr. 102-3957 (2006-09-26)
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Antrasis skirsnis
 Teismo nutartis ir rezoliucija
@@ -3936,9 +4062,10 @@ Straipsnio pakeitimai:
 
 304 straipsnis. Apeliacinės instancijos teismo sudėtis
 
-1. Kai apeliaciniu skundu ginčijama suma yra ne didesnė negu vienas tūkstantis keturi šimtai penkiasdešimt eurų, taip pat ypatingosios teisenos bylose apeliacine tvarka bylą nagrinėja vienas teisėjas, tačiau apeliacinės instancijos teismo pirmininkas arba Civilinių bylų skyriaus pirmininkas, atsižvelgdamas į bylos sudėtingumą, turi teisę bylai nagrinėti sudaryti trijų teisėjų kolegiją. Nutartimi perduoti bylą nagrinėti trijų teisėjų kolegijai turi teisę ir bylą apeliacine tvarka nagrinėjantis teisėjas. Kitais atvejais apeliacine tvarka bylą nagrinėja trijų teisėjų kolegija.“
+1. Kai apeliaciniu skundu ginčijama suma yra ne didesnė negu du tūkstančiai eurų, taip pat ypatingosios teisenos bylose apeliacine tvarka bylą nagrinėja vienas teisėjas, tačiau apeliacinės instancijos teismo pirmininkas arba Civilinių bylų skyriaus pirmininkas, atsižvelgdamas į bylos sudėtingumą, turi teisę bylai nagrinėti sudaryti trijų teisėjų kolegiją. Nutartimi perduoti bylą nagrinėti trijų teisėjų kolegijai turi teisę ir bylą apeliacine tvarka nagrinėjantis teisėjas. Kitais atvejais apeliacine tvarka bylą nagrinėja trijų teisėjų kolegija.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Bylą nagrinėjančio teismo siūlymu apeliacinės instancijos teismo pirmininkas bylai nagrinėti apeliacine tvarka gali sudaryti mišrią Civilinių bylų skyriaus ir Baudžiamųjų bylų skyriaus trijų teisėjų kolegiją. Teisėjų kolegija sudaroma ir bylas ji nagrinėja pagal šiame Kodekse nustatytas apeliacinės instancijos teismo kolegijų sudarymo ir bylų nagrinėjimo apeliacine tvarka taisykles.
 
@@ -3971,7 +4098,13 @@ Apeliacinį skundą turi teisę paduoti dalyvaujantys byloje asmenys.
 
 2. Apeliacinio skundo argumentai išdėstomi glausta forma ir turi atitikti apeliacinio skundo dalyką ir pagrindą. Apeliacinis skundas negali būti grindžiamas aplinkybėmis, kurios nebuvo nurodytos pirmosios instancijos teisme.
 
-3. Kartu su apeliaciniu skundu turi būti pateikiami įrodymai, numatyti šio Kodekso 314 straipsnyje, ir motyvai, kodėl įrodymai nebuvo pateikti anksčiau (jeigu apeliantas jų turi), taip pat duomenys apie tai, kad už skundą sumokėtas žyminis mokestis (arba kad nuo žyminio mokesčio apeliantas atleistas, arba kad žyminio mokesčio sumokėjimas atidėtas).
+3. Apeliacinį skundą surašo advokatas. Juridinio asmens apeliacinį skundą taip pat gali surašyti juridinio asmens darbuotojai ar valstybės tarnautojai, turintys aukštąjį universitetinį teisinį išsilavinimą. Jeigu apeliantas yra fizinis asmuo, turintis aukštąjį universitetinį teisinį išsilavinimą, surašyti apeliacinį skundą turi teisę jis pats. Be to, apeliacinį skundą gali surašyti šio Kodekso 56 straipsnio 1 dalies 4, 5, 6 ir 7 punktuose nurodyti asmenys. Apeliacinį skundą pasirašo jį paduodantis asmuo ir skundą surašęs asmuo.
+Papildyta straipsnio dalimi:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+4. Kartu su apeliaciniu skundu turi būti pateikiami įrodymai, numatyti šio Kodekso 314 straipsnyje, ir motyvai, kodėl įrodymai nebuvo pateikti anksčiau (jeigu apeliantas jų turi), taip pat duomenys apie tai, kad už skundą sumokėtas žyminis mokestis (arba kad nuo žyminio mokesčio apeliantas atleistas, arba kad žyminio mokesčio sumokėjimas atidėtas).
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -4113,6 +4246,13 @@ Straipsnio pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-09-21, Žin., 2006, Nr. 102-3957 (2006-09-26)
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+
+3201 straipsnis. Atstovavimas
+
+Apeliacinės instancijos teismo posėdžio metu šalims ir tretiesiems asmenims gali atstovauti atstovai pagal įstatymą, advokatai, juridinio asmens darbuotojai ar valstybės tarnautojai, turintys aukštąjį universitetinį teisinį išsilavinimą, ir šio Kodekso 56 straipsnio 1 dalies 4, 5, 6 ir 7 punktuose nurodyti asmenys.
+
+Papildyta straipsniu:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 321 straipsnis. Bylos nagrinėjimas rašytinio proceso tvarka
 
@@ -4431,7 +4571,9 @@ Straipsnio pakeitimai:
 
 2. Kasaciniame skunde neleidžiama remtis naujais įrodymais bei aplinkybėmis, kurie nebuvo nagrinėti pirmosios ar apeliacinės instancijos teisme.
 
-3. Kasacinį skundą surašo advokatas. Juridinio asmens kasacinį skundą taip pat gali surašyti juridinio asmens darbuotojai, turintys aukštąjį universitetinį teisinį išsilavinimą. Jeigu kasatorius yra fizinis asmuo, turintis aukštąjį universitetinį teisinį išsilavinimą, surašyti kasacinį skundą turi teisę jis pats. Be to, kasacinį skundą gali surašyti šio Kodekso 56 straipsnio 1 dalies 4, 5, 6 ir 7 punktuose nurodyti asmenys. Kasacinį skundą pasirašo jį paduodantis asmuo ir skundą surašęs asmuo.
+3. Kasacinį skundą surašo advokatas. Juridinio asmens kasacinį skundą taip pat gali surašyti juridinio asmens darbuotojai ar valstybės tarnautojai, turintys aukštąjį universitetinį teisinį išsilavinimą. Jeigu kasatorius yra fizinis asmuo, turintis aukštąjį universitetinį teisinį išsilavinimą, surašyti kasacinį skundą turi teisę jis pats. Be to, kasacinį skundą gali surašyti šio Kodekso 56 straipsnio 1 dalies 4, 5, 6 ir 7 punktuose nurodyti asmenys. Kasacinį skundą pasirašo jį paduodantis asmuo ir skundą surašęs asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Prie kasacinio skundo turi būti pridėti įrodymai apie žyminio mokesčio sumokėjimą arba prašymas atleisti nuo žyminio mokesčio mokėjimo ar atidėti žyminio mokesčio mokėjimą ir įrodymai, patvirtinantys šio prašymo motyvus. Prie kasacinio skundo pridedami įrodymai, patvirtinantys skundą surašiusio asmens teisinę kvalifikaciją.
 
@@ -4669,12 +4811,14 @@ Straipsnio pakeitimai:
 
 363 straipsnis. Sprendimo ar nutarties vykdymo sustabdymas ir laikinųjų apsaugos priemonių taikymas
 
-1. Teisėjų atrankos kolegija, teisėjų kolegija, Lietuvos Aukščiausiojo Teismo Civilinių bylų skyriaus ar teismo plenarinė sesija dalyvaujančių byloje asmenų ar kitų suinteresuotų asmenų prašymu arba savo iniciatyva turi teisę sustabdyti kasacine tvarka skundžiamo sprendimo ar nutarties vykdymą tol, kol byla bus išnagrinėta kasacine tvarka. Prašymas dėl sprendimo ar nutarties vykdymo sustabdymo rašytinio proceso tvarka išnagrinėjamas nedelsiant, bet ne vėliau kaip per tris darbo dienas nuo prašymo gavimo dienos. Sprendimo ar nutarties vykdymo sustabdymo klausimą sprendžiantis subjektas gali pareikalauti, kad prašymą padavęs asmuo pateiktų išieškotojo nuostolių, galinčių atsirasti dėl sprendimo ar nutarties vykdymo sustabdymo, atlyginimo užtikrinimą. Šių nuostolių atlyginimas gali būti užtikrinamas ir banko garantija.
+1. Teisėjų atrankos kolegija, teisėjų kolegija, Lietuvos Aukščiausiojo Teismo Civilinių bylų skyriaus ar teismo plenarinė sesija dalyvaujančių byloje asmenų ar kitų suinteresuotų asmenų prašymu arba savo iniciatyva turi teisę sustabdyti kasacine tvarka skundžiamo sprendimo ar nutarties vykdymą tol, kol byla bus išnagrinėta kasacine tvarka. Prašymas dėl sprendimo ar nutarties vykdymo sustabdymo rašytinio proceso tvarka išnagrinėjamas nedelsiant, bet ne vėliau kaip per tris darbo dienas nuo prašymo gavimo dienos, išskyrus atvejus, kai prašymas paduodamas iki kasacinio skundo priėmimo klausimo išsprendimo. Kai prašymas dėl sprendimo ar nutarties vykdymo sustabdymo paduodamas iki kasacinio skundo priėmimo klausimo išsprendimo, šio prašymo klausimas išsprendžiamas teisėjų atrankos kolegijos nutartyje dėl kasacinio skundo priėmimo. Sprendimo ar nutarties vykdymo sustabdymo klausimą sprendžiantis subjektas gali pareikalauti, kad prašymą padavęs asmuo pateiktų išieškotojo nuostolių, galinčių atsirasti dėl sprendimo ar nutarties vykdymo sustabdymo, atlyginimo užtikrinimą. Šių nuostolių atlyginimas gali būti užtikrinamas ir banko garantija.
 
-2. Šio straipsnio 1 dalyje nurodyti subjektai taip pat turi teisę taikyti laikinąsias apsaugos priemones.
+2. Šio straipsnio 1 dalyje nurodyti subjektai taip pat turi teisę taikyti laikinąsias apsaugos priemones. Kai prašymas dėl laikinųjų apsaugos priemonių taikymo pateikiamas iki kasacinio skundo priėmimo klausimo išsprendimo, šio prašymo klausimas išsprendžiamas teisėjų atrankos kolegijos nutartyje dėl kasacinio skundo priėmimo netaikant šio Kodekso 147 straipsnio 1 dalyje nurodytų terminų.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 364 straipsnis. Kasacine tvarka išnagrinėtos bylos grąžinimas ir nutarties (nutarimo) kopijų išsiuntimas
 
@@ -4699,12 +4843,13 @@ Straipsnio pakeitimai:
 
 1. Procesas gali būti atnaujinamas, jei yra šie pagrindai:
 
-1) kai Europos žmogaus teisių teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Europos žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika;
+1) kai Europos Žmogaus Teisių Teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika, arba kai Europos Žmogaus Teisių Teismas nagrinėjamą peticiją išbraukia iš bylų sąrašo taikaus susitarimo ar vienašalės deklaracijos pagrindu, jeigu taikiu susitarimu ar vienašale deklaracija pripažįstama, kad Lietuvos Respublikos teismų sprendimais, nutartimis ar nutarimais civilinėse bylose buvo pažeistos Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ir (ar) jos papildomuose protokoluose, kurių dalyvė yra Lietuvos Respublika, nustatytos pareiškėjų teisės dėl Lietuvos Respublikos teismų sprendimų, nutarčių ar nutarimų civilinėse bylose;
 1 punkto redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos:
 1) kai Europos Žmogaus Teisių Teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika, arba kai Europos Žmogaus Teisių Teismas nagrinėjamą peticiją išbraukia iš bylų sąrašo taikaus susitarimo ar vienašalės deklaracijos pagrindu, jeigu taikiu susitarimu ar vienašale deklaracija pripažįstama, kad Lietuvos Respublikos teismų sprendimais, nutartimis ar nutarimais civilinėse bylose buvo pažeistos Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ir (ar) jos papildomuose protokoluose, kurių dalyvė yra Lietuvos Respublika, nustatytos pareiškėjų teisės dėl Lietuvos Respublikos teismų sprendimų, nutarčių ar nutarimų civilinėse bylose;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 [Nr. XII-2754](../pakeitimai/2016/XII-2479.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26874
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2) naujai paaiškėja esminių bylos aplinkybių, kurios nebuvo ir negalėjo būti žinomos pareiškėjui bylos nagrinėjimo metu;
 
@@ -4722,7 +4867,9 @@ Straipsnio punkto pakeitimai:
 
 8) jeigu bylą išnagrinėjo neteisėtos sudėties teismas;
 
-9) jeigu pirmosios instancijos teismo sprendime (nutartyje, įsakyme ar nutarime) yra padaryta aiški teisės normos taikymo klaida, kuri galėjo turėti įtakos priimant neteisėtą sprendimą (nutartį, įsakymą ar nutarimą), ir sprendimas (nutartis, įsakymas ar nutarimas) nebuvo peržiūrėtas apeliacine tvarka. Lietuvos Respublikos generalinis prokuroras turi teisę pateikti prašymus atnaujinti procesą šiame punkte numatytais pagrindais dėl pirmosios instancijos ir apeliacinės instancijos teismo sprendimų (nutarčių).
+9) jeigu pirmosios instancijos teismo sprendime (nutartyje, įsakyme ar nutarime) yra padaryta aiški teisės normos taikymo klaida, kuri galėjo turėti įtakos priimant neteisėtą sprendimą (nutartį, įsakymą ar nutarimą), ir sprendimas (nutartis, įsakymas ar nutarimas) nebuvo peržiūrėtas apeliacine tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Šio straipsnio 1 dalies 6 ir 8 punktuose nurodytais atvejais procesas neatnaujinamas, jeigu šiais pagrindais prašymą padavęs asmuo galėjo remtis apeliaciniame ar kasaciniame skunde.
 
@@ -4745,7 +4892,9 @@ Straipsnio pakeitimai:
 
 1. Prašymas atnaujinti procesą gali būti pateikiamas per tris mėnesius nuo tos dienos, kurią jį pateikiantis asmuo sužinojo arba turėjo sužinoti aplinkybes, sudarančias proceso atnaujinimo pagrindą.
 
-2. Prašymas atnaujinti procesą negali būti teikiamas, jeigu nuo sprendimo ar nutarties įsiteisėjimo praėjo daugiau kaip penkeri metai, o šio Kodekso 366 straipsnio 1 dalies 9 punkte nurodytu atveju – jeigu nuo sprendimo ar nutarties įsiteisėjimo praėjo daugiau kaip vieni metai.
+2. Prašymas atnaujinti procesą negali būti teikiamas, jeigu nuo sprendimo ar nutarties įsiteisėjimo praėjo daugiau kaip penkeri metai, išskyrus šio Kodekso 366 straipsnio 1 dalies 1 punkte nurodytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -4837,7 +4986,9 @@ BENDROSIOS NUOSTATOS
 
 1. Bylą nagrinėjantis teismas turi teisę savo iniciatyva rinkti įrodymus, kuriais šalys nesiremia, jeigu, jo nuomone, tai yra būtina siekiant teisingai išspręsti bylą.
 
-2. Teismas privalo imtis priemonių šalims sutaikyti, taip pat siekti, kad būtų apsaugotos vaikų teisės ir interesai.
+2. Teismas privalo imtis priemonių šalims sutaikyti, taip pat siekti, kad būtų apsaugotos vaikų teisės ir interesai. Teismas savo iniciatyva gali taikyti laikinąsias apsaugos priemones, pareikalauti užtikrinti nuostolių atlyginimą, vieną laikinąją apsaugos priemonę pakeisti kita, panaikinti laikinąsias apsaugos priemones.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Teismas, atsižvelgdamas į ieškinio pagrindą sudarančias ir teismo posėdyje paaiškėjusias bylos aplinkybes, turi teisę viršyti pareikštus reikalavimus, t. y. gali patenkinti daugiau reikalavimų, negu jų buvo pareikšta, taip pat priimti sprendimą dėl reikalavimų, kurie nebuvo pareikšti, tačiau yra tiesiogiai susiję su pareikšto ieškinio dalyku ir pagrindu.
 
@@ -4911,9 +5062,10 @@ Bylose, nagrinėjamose šiame skirsnyje nustatyta tvarka, šalys negali kelti ki
 
 1. Kai ieškovas, gavęs šaukimą, bet neprašęs nagrinėti bylą jo nesant, be svarbių priežasčių neatvyksta į teismo posėdį, teismas ieškinį palieka nenagrinėtą.
 
-2. Kai atsakovas, gavęs šaukimą, bet neprašęs bylą nagrinėti jam nesant, be svarbių priežasčių neatvyksta į teismo posėdį, teismas bylą nagrinėja iš esmės. Teismas nutartimi gali pripažinti atsakovo atvykimą būtinu ir tai pranešti atsakovui. Jeigu šiuo atveju dėl priežasčių, kurias teismas pripažįsta nesvarbiomis, atsakovas neatvyksta į teismo posėdį, jam skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda ir jis gali būti atvesdinamas.
+2. Kai atsakovas, gavęs šaukimą, bet neprašęs bylą nagrinėti jam nesant, be svarbių priežasčių neatvyksta į teismo posėdį, teismas bylą nagrinėja iš esmės. Teismas nutartimi gali pripažinti atsakovo atvykimą būtinu ir tai pranešti atsakovui. Jeigu šiuo atveju dėl priežasčių, kurias teismas pripažįsta nesvarbiomis, atsakovas neatvyksta į teismo posėdį, jam skiriama iki trijų šimtų eurų bauda ir jis gali būti atvesdinamas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Nagrinėdamas santuokos nutraukimo bylą, teismas imasi priemonių sutuoktiniams sutaikyti ir turi teisę paskirti sutuoktiniams terminą susitaikyti. Sutuoktiniams susitaikyti skiriamo termino bendra trukmė negali būti ilgesnė kaip šeši mėnesiai. Paskyrus susitaikymo terminą, bylos nagrinėjimas sustabdomas. Byla atnaujinama praėjus teismo nustatytam terminui vieno iš sutuoktinių prašymu. Atsižvelgdamas į bylos aplinkybes, teismas vienos iš šalių prašymu turi teisę sutrumpinti paskirtą susitaikymo terminą. Pareiškimas paliekamas nenagrinėtas nekviečiant šalių, jeigu per vienerius metus nuo susitaikymo termino pradžios nė vienas iš sutuoktinių nereikalauja nutraukti santuoką. Terminas susitaikyti nėra skiriamas, jeigu sutuoktinių taikymas gali pakenkti reikalaujančio nutraukti santuoką sutuoktinio arba sutuoktinio nepilnamečių vaikų interesams. Šios dalies nuostatos taikomos ir sutuoktinių gyvenimo skyrium (separacijos) bylose.
 
@@ -4970,9 +5122,10 @@ TĖVYSTĖS (MOTINYSTĖS) NUSTATYMAS
 
 2. Atsakovo dalyvavimas teismo posėdyje yra būtinas. Išimtiniais atvejais teismas turi teisę išnagrinėti bylą nedalyvaujant atsakovui, jeigu nėra galimybės užtikrinti jo dalyvavimo ar jo dalyvavimas neturi įtakos sprendimo priėmimui.
 
-3. Kai atsakovas, gavęs šaukimą, be svarbių priežasčių neatvyksta į teismo posėdį, jam skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda ir jis gali būti atvesdinamas.
+3. Kai atsakovas, gavęs šaukimą, be svarbių priežasčių neatvyksta į teismo posėdį, jam skiriama iki trijų šimtų eurų bauda ir jis gali būti atvesdinamas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 389 straipsnis. Bylos nagrinėjimas
 
@@ -5063,7 +5216,10 @@ Tėvų valdžią vaikams teismas turi teisę apriboti tik Civilinio kodekso tre�
 
 403 straipsnis. Ieškinio turinys
 
-Ieškinyje, be bendrųjų reikalavimų, keliamų procesinių dokumentų turiniui ir formai, turi būti nurodytas tėvų valdžios apribojimo ar vaiko atskyrimo nuo tėvų (tėvo ar motinos) pagrindas, taip pat tai patvirtinantys įrodymai, nurodytas asmuo ar vaikų globos (rūpybos) įstaiga, kuriam vaikas bus perduotas ieškinį patenkinus.
+Ieškinyje, be bendrųjų reikalavimų, keliamų procesinių dokumentų turiniui ir formai, turi būti nurodytas tėvų valdžios apribojimo ar vaiko atskyrimo nuo tėvų (tėvo ar motinos) pagrindas, taip pat tai patvirtinantys įrodymai, nurodytas asmuo ar vaikų globos (rūpybos) įstaiga, kurioje (su kuriuo) tikslinga nustatyti vaiko gyvenamąją vietą ieškinį patenkinus iki teismo sprendimo dėl vaiko globos (rūpybos) nustatymo įsiteisėjimo.
+
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 404 straipsnis. Pasirengimas bylai
 
@@ -5081,7 +5237,9 @@ Jeigu ieškovo nurodytu pagrindu ieškinys negali būti patenkintas, tačiau nag
 
 1. Teismo sprendimu tėvų (ar vieno iš jų) valdžia vaikams apribojama arba ieškinys atmetamas. Teismas per tris darbo dienas po teismo sprendimo apriboti tėvų (ar vieno iš jų) valdžią vaikams įsiteisėjimo dienos privalo išsiųsti sprendimo patvirtintą kopiją valstybinei vaiko teisių apsaugos institucijai.
 
-2. Ieškinį patenkinus, vaikas perduodamas asmeniui arba vaikų globos (rūpybos) įstaigai, nurodytiems ieškinyje arba valstybinės vaiko teisių apsaugos institucijos išvadoje.
+2. Ieškinį patenkinus, išsprendžiamas klausimas dėl vaiko gyvenamosios vietos iki teismo sprendimo dėl vaiko globos (rūpybos) nustatymo įsiteisėjimo su asmeniu arba vaikų globos (rūpybos) įstaigoje, nurodytais ieškinyje arba valstybinės vaiko teisių apsaugos institucijos išvadoje.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Jei nėra valstybinės vaiko teisių apsaugos institucijos sutikimo perduoti vaiką asmeniui ar vaikų globos (rūpybos) įstaigai, nurodytiems ieškinyje, teismas įpareigoja valstybinę vaiko teisių apsaugos instituciją pasirūpinti vaiko gyvenimo ir išlaikymo sąlygomis.
 
@@ -5090,7 +5248,10 @@ Straipsnio pakeitimai:
 
 407 straipsnis. Globos (rūpybos) nustatymas
 
-Priimdamas sprendimą apriboti tėvų valdžią, teismas tuo pačiu sprendimu nustato vaikui nuolatinę globą (rūpybą) ir jo gyvenamąją vietą.
+Priimdamas sprendimą apriboti tėvų valdžią, teismas tuo pačiu sprendimu nustato vaiko gyvenamąją vietą iki teismo sprendimo dėl vaiko globos (rūpybos) nustatymo įsiteisėjimo.
+
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 408 straipsnis. Tėvų valdžios apribojimo panaikinimas ar tėvų valdžios apribojimo būdo pakeitimo kitu nagrinėjimas
 
@@ -5139,6 +5300,10 @@ Straipsnio pakeitimai:
 2. Jeigu teismas, nagrinėdamas bylą pagal darbuotojo ieškinį, nustato, kad ieškinys pareikštas ne tam asmeniui, kuris turi pagal ieškinį atsakyti, tai turi teisę savo iniciatyva įtraukti dalyvauti byloje antrąjį atsakovą.
 
 3. Teismas turi įspėti šalis apie teismo teisę viršyti pareikštus reikalavimus ir taikyti įstatymuose numatytą alternatyvų darbuotojo teisių ar teisėtų interesų gynimo būdą.
+
+4. Teismas savo iniciatyva gali taikyti laikinąsias apsaugos priemones, pareikalauti užtikrinti nuostolių atlyginimą, vieną laikinąją apsaugos priemonę pakeisti kita, panaikinti laikinąsias apsaugos priemones.
+Papildyta straipsnio dalimi:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 415 straipsnis. Pasirengimas bylai
 
@@ -5208,11 +5373,15 @@ Kodeksas papildytas XXI1 skyriumi:
 
 4232 straipsnis. Išankstinio ginčų sprendimo ne teisme tvarka
 
-1. Tiekėjas, prieš kreipdamasis į teismą, turi laikytis Viešųjų pirkimų įstatyme nustatytos privalomos išankstinio ginčų sprendimo ne teisme tvarkos.
+1. Tiekėjas, prieš kreipdamasis į teismą, turi laikytis Lietuvos Respublikos viešųjų pirkimų įstatyme, Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme ar Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatyme nustatytos privalomos išankstinio ginčų sprendimo ne teisme tvarkos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-329](../pakeitimai/2017/XII-2751.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07552
 
 2. Kai per įstatymų nustatytus terminus neišnagrinėjamas tiekėjo kreipimasis, pareikštas išankstinio ginčų sprendimo ne teisme tvarka, tiekėjas gali pareikšti ieškinį teisme dėl ginčo esmės.
 
-3. Kai įstatymų nustatytais pagrindais atsisakoma nagrinėti tiekėjo kreipimąsi, pareikštą išankstinio ginčų sprendimo ne teisme tvarka, tiekėjas gali kreiptis į teismą pareikšdamas ieškinį dėl ginčo esmės ir nurodyti priežastis, dėl kurių jis nesutinka su priimtu sprendimu atsisakyti nagrinėti jo kreipimąsi. Teismas, pripažinęs, kad ieškovo nurodyti argumentai yra pagrįsti, nagrinėja bylą iš esmės.
+3. Kai įstatymų nustatytais pagrindais atsisakoma nagrinėti tiekėjo kreipimąsi, pareikštą išankstinio ginčų sprendimo ne teisme tvarka, tiekėjas gali kreiptis į teismą pareikšdamas ieškinį dėl ginčo esmės ir nurodyti priežastis, dėl kurių jis nesutinka su priimtu sprendimu atsisakyti nagrinėti jo kreipimąsi. Teismas, pripažinęs, kad ieškovo nurodyti argumentai, kuriais grindžiamas nesutikimas su priimtu sprendimu atsisakyti nagrinėti jo kreipimąsi, yra pagrįsti, nagrinėja bylą iš esmės. Teismas, pripažinęs, kad ieškovo nurodyti argumentai, kuriais grindžiamas nesutikimas su priimtu sprendimu atsisakyti nagrinėti jo kreipimąsi, yra nepagrįsti, bylą nutraukia.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4233 straipsnis. Ieškiniui keliami reikalavimai
 
@@ -5220,15 +5389,15 @@ Kodeksas papildytas XXI1 skyriumi:
 
 1) skelbimas apie pirkimą – jeigu pranešimas apie pirkimą buvo paskelbtas viešai arba buvo adresuotas ieškovui;
 
-2) pirkimo dokumentuose nurodytos pirkimo sąlygos pagal Viešųjų pirkimų įstatymo reikalavimus;
+2) pirkimo dokumentuose nurodytos pirkimo sąlygos pagal Viešųjų pirkimų įstatymo, Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo ar Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo reikalavimus;
 
 3) tiekėjo kreipimasis, pareikštas išankstinio ginčų sprendimo ne teisme tvarka, ir dėl jo priimtas sprendimas – jeigu šie dokumentai yra;
 
-4) perkančiosios organizacijos sprendimai, apie kuriuos ieškovui buvo pranešta;
+4) perkančiosios organizacijos ar perkančiojo subjekto sprendimai, apie kuriuos ieškovui buvo pranešta;
 
-5) tiekėjų ir perkančiosios organizacijos susirašinėjimo dokumentai dėl pirkimo sąlygų paaiškinimo ar patikslinimo;
+5) tiekėjų ir perkančiosios organizacijos ar perkančiojo subjekto susirašinėjimo dokumentai dėl pirkimo sąlygų paaiškinimo ar patikslinimo;
 
-6) tiekėjo ir (ar) perkančiosios organizacijos susirašinėjimo su Viešųjų pirkimų tarnyba dokumentai – jeigu šiuos dokumentus tiekėjas turi;
+6) tiekėjo ir (ar) perkančiosios organizacijos ar perkančiojo subjekto susirašinėjimo su Viešųjų pirkimų tarnyba dokumentai – jeigu šiuos dokumentus tiekėjas turi;
 
 7) tiekėjo pasiūlymas – kai ieškinio dalykas nėra tik pirkimo sąlygų ginčijimas;
 
@@ -5241,6 +5410,9 @@ Kodeksas papildytas XXI1 skyriumi:
 11) ieškovo, atsakovo ir kitų suinteresuotų asmenų turimi elektroninio pašto adresai, telefono ir fakso numeriai, kitų turimų elektroninių ryšių priemonių adresai;
 
 12) kiti dokumentai ar informacija, susiję su ginčo dalyku.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-329](../pakeitimai/2017/XII-2751.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07552
 
 2. Ieškinyje negali būti reiškiami reikalavimai, kurie nebuvo keliami tiekėjo kreipimesi, pareikštame išankstinio ginčų sprendimo ne teisme tvarka, išskyrus atvejus, kai šių reikalavimų ieškovas negalėjo kelti kreipimosi padavimo metu.
 
@@ -5282,11 +5454,14 @@ Kodeksas papildytas XXI1 skyriumi:
 
 1) viešojo pirkimo konkurso procedūrų sustabdymas;
 
-2) įpareigojimas perkančiajai organizacijai nesudaryti viešojo pirkimo sutarties;
+2) įpareigojimas perkančiajai organizacijai ar perkančiajam subjektui nesudaryti viešojo pirkimo sutarties;
 
-3) perkančiosios organizacijos priimto sprendimo įgyvendinimo sustabdymas;
+3) perkančiosios organizacijos ar perkančiojo subjekto priimto sprendimo įgyvendinimo sustabdymas;
 
 4) su pirkimo laimėtoju sudarytos viešojo pirkimo sutarties vykdymo sustabdymas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-329](../pakeitimai/2017/XII-2751.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07552
 
 4238 straipsnis. Bylos nagrinėjimo tvarka
 
@@ -5331,9 +5506,10 @@ dokumentinis procesas
 
 2. Prie ieškinio šio Kodekso 113, 114 straipsniuose nustatyta tvarka turi būti pridėti rašytiniai įrodymai, kuriais grindžiamas reiškiamas reikalavimas.
 
-3. Už ieškinį, paduodamą dokumentinio proceso tvarka, mokamas žyminis mokestis yra lygus pusei tos sumos, kurią reikėtų mokėti už ieškinio nagrinėjimą teisme bendrąja ginčo teisena, tačiau ne mažesnis kaip aštuoni eurai, išskyrus atvejus, kai pagal įstatymus ar teismo nutartimi asmuo nuo žyminio mokesčio yra visiškai ar iš dalies atleistas arba kai žyminio mokesčio sumokėjimo terminas atidėtas.
+3. Už ieškinį, paduodamą dokumentinio proceso tvarka, mokamas žyminis mokestis yra lygus pusei sumos, kurią reikėtų mokėti už ieškinio nagrinėjimą teisme pagal bendrąsias ginčo teisenos taisykles, tačiau ne mažesnis kaip dešimt eurų, išskyrus atvejus, kai pagal įstatymus ar teismo nutartimi asmuo nuo žyminio mokesčio yra visiškai ar iš dalies atleistas arba kai žyminio mokesčio sumokėjimo terminas atidėtas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 426 straipsnis. Dokumentinio proceso atsisakymas
 
@@ -5406,7 +5582,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2011](../pakeitimai/2015/XII-2011.md), 2015-11-12, paskelbta TAR 2015-11-17, i. k. 2015-18264
 
-2. Jeigu šio straipsnio 1 dalyje nurodytų procesinių dokumentų atsakovui įteikti nepavyksta, teismas nustato ieškovui terminą patikslinti skolininko gyvenamąją vietą arba atlikti veiksmus, kad teismas galėtų procesinius dokumentus įteikti kitu būdu, arba primokėti trūkstamą žyminį mokestį, kad ieškinys galėtų būti nagrinėjamas pagal bendrąsias ginčo teisenos taisykles. Jeigu patikslinus skolininko gyvenamąją vietą arba kitu būdu procesinių dokumentų įteikti nepavyksta, teismas nustato terminą primokėti trūkstamą žyminį mokestį, kad ieškinys galėtų būti nagrinėjamas pagal bendrąsias ginčo teisenos taisykles. Jeigu per nustatytą terminą ieškovas teismo reikalavimų neįvykdo, preliminarus sprendimas panaikinamas ir ieškinys paliekamas nenagrinėtas.
+2. Jeigu šio straipsnio 1 dalyje nurodytų procesinių dokumentų atsakovui įteikti nepavyksta, teismas nustato ieškovui terminą patikslinti skolininko gyvenamąją vietą arba atlikti veiksmus, kad teismas galėtų procesinius dokumentus įteikti kitu būdu, arba primokėti trūkstamą žyminį mokestį, kad ieškinys galėtų būti nagrinėjamas pagal bendrąsias ginčo teisenos taisykles. Jeigu patikslinus skolininko gyvenamąją vietą arba kitu būdu procesinių dokumentų įteikti nepavyksta, teismas nustato terminą primokėti trūkstamą žyminį mokestį, kad ieškinys galėtų būti nagrinėjamas pagal bendrąsias ginčo teisenos taisykles. Jeigu per nustatytą terminą ieškovas teismo reikalavimų neįvykdo, preliminarus sprendimas panaikinamas ir ieškinys paliekamas nenagrinėtas. Ši teismo nutartis atskiruoju skundu neskundžiama.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -5466,6 +5644,14 @@ BYLŲ DĖL TEISMO ĮSAKYMO IŠDAVIMO NAGRINĖJIMO YPATUMAI
 
 4) skolininko gyvenamoji ir darbo vietos yra nežinomos;
 
+5) kreditoriaus reikalavimas yra kilęs iš vartojimo kredito sutarties ir bendros vartojimo kredito kainos metinė norma neatitinka Lietuvos Respublikos vartojimo kredito įstatyme nustatytų bendrai vartojimo kredito kainai taikomų reikalavimų;
+Papildyta straipsnio punktu:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+6) prašomi priteisti delspinigiai (pavėluoto mokėjimo palūkanos) viršija Lietuvos Respublikos mokėjimų, atliekamų pagal komercines sutartis, vėlavimo prevencijos įstatyme nurodytą pavėluoto mokėjimo palūkanų normą.
+Papildyta straipsnio punktu:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
 3. Tuo atveju, kai pagal kreditoriaus reikalavimą iškėlus teisme bylą ir priėmus teismo įsakymą paaiškėja, kad skolininko gyvenamoji ir darbo vietos yra nežinomos, teismas panaikina teismo įsakymą ir kreditoriaus pareiškimą palieka nenagrinėtą. Ši teismo nutartis atskiruoju skundu neskundžiama. Šioje dalyje numatytu atveju teismas gali panaikinti teismo įsakymą ir kreditoriaus pareiškimą palikti nenagrinėtą tik prieš tai nustatęs kreditoriui terminą patikslinti skolininko gyvenamąją vietą arba atlikti veiksmus, kad teismas galėtų įteikti procesinius dokumentus kitu būdu.
 
 4. Šiame skyriuje nustatyta tvarka nagrinėtini reikalavimai kreditoriaus pasirinkimu taip pat gali būti nagrinėjami pagal ginčo teisenos taisykles arba dokumentinio proceso tvarka.
@@ -5508,13 +5694,25 @@ Straipsnio pakeitimai:
 
 4) kai prašoma priteisti palūkanas ar delspinigius, – palūkanų ar delspinigių norma, palūkanų ar delspinigių dydis, skaičiavimo laikotarpis;
 
-5) reiškiamas reikalavimas ir jo faktinis pagrindas, taip pat įrodymai, kuriais galima pagrįsti reiškiamą reikalavimą;
+5) ar reikalavimas yra kilęs iš vartojimo kredito sutarties ir, kai reikalavimas yra kilęs iš vartojimo kredito sutarties, – bendros vartojimo kredito kainos metinė norma;
+Papildyta straipsnio punktu:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-6) motyvuotas prašymas taikyti skolininkui laikinąsias apsaugos priemones, jeigu yra tam pagrindas, ir duomenys apie skolininko turtą;
+6) reiškiamas reikalavimas ir jo faktinis pagrindas, taip pat įrodymai, kuriais galima pagrįsti reiškiamą reikalavimą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-7) patvirtinimas, kad nėra šio Kodekso 431 straipsnio 2 dalyje nurodytų pagrindų;
+7) motyvuotas prašymas taikyti skolininkui laikinąsias apsaugos priemones, jeigu yra tam pagrindas, ir duomenys apie skolininko turtą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-8) pridedamų prie pareiškimo dokumentų sąrašas.
+8) patvirtinimas, kad nėra šio Kodekso 431 straipsnio 2 dalyje nurodytų pagrindų;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+9) pridedamų prie pareiškimo dokumentų sąrašas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Pareiškime dėl išlaikymo priteisimo taip pat nurodoma skolininko gimimo data ir vieta, išlaikytinio gimimo data, išlaikytinio gyvenamoji vieta, jeigu pareiškimą paduoda ne pats išlaikytinas asmuo, priteistino išlaikymo dydis kiekvieną mėnesį ir priteistino išlaikymo terminas.
 
@@ -5527,9 +5725,10 @@ Straipsnio pakeitimai:
 
 434 straipsnis. Bylinėjimosi išlaidos
 
-1. Už pareiškimą dėl teismo įsakymo išdavimo mokamas žyminis mokestis, lygus ketvirtadaliui tos sumos, kurią reikėtų mokėti už ieškinio nagrinėjimą teisme ginčo teisena, tačiau ne mažesnis negu keturi eurai, išskyrus atvejus, kai pagal įstatymus ar teismo nutartimi asmuo nuo žyminio mokesčio sumokėjimo yra visiškai ar iš dalies atleistas arba kai žyminio mokesčio sumokėjimo terminas atidėtas.
+1. Už pareiškimą dėl teismo įsakymo išdavimo mokamas žyminis mokestis, lygus ketvirtadaliui sumos, kurią reikėtų mokėti už ieškinio nagrinėjimą teisme pagal bendrąsias ginčo teisenos taisykles, tačiau ne mažesnis negu dešimt eurų, išskyrus atvejus, kai pagal įstatymus ar teismo nutartimi asmuo nuo žyminio mokesčio sumokėjimo yra visiškai ar iš dalies atleistas arba kai žyminio mokesčio sumokėjimo terminas atidėtas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Jeigu teismui išdavus įsakymą skolininkas pareiškia prieštaravimus ir kreditorius pateikia ieškinį bendra tvarka, šio straipsnio 1 dalyje numatytas žyminis mokestis įskaitomas į sumokamą už ieškinį žyminio mokesčio sumą.
 
@@ -5544,13 +5743,19 @@ Straipsnio pakeitimai:
 
 1. Kreditoriaus pareiškimo priėmimo klausimas išsprendžiamas ne vėliau kaip kitą darbo dieną nuo jo padavimo teismui dienos. Jeigu kreditoriaus pareiškimas atitinka šiame skyriuje nustatytus reikalavimus, išduodamas teismo įsakymas ir nesurašoma teismo nutartis ar teisėjo rezoliucija dėl pareiškimo priėmimo.
 
-2. Teismas nutartimi atsisako priimti pareiškimą dėl teismo įsakymo išdavimo, jeigu yra šio Kodekso 137 straipsnio 2 dalyje nurodytos aplinkybės, jeigu pareiškimas neatitinka šio Kodekso 431 straipsnio 1 ir 2 dalyse numatytų leistinumo reikalavimų arba jeigu pareiškimas yra aiškiai nepagrįstas. Nutartis atsisakyti priimti pareiškimą gali būti skundžiama atskiruoju skundu.
+2. Teismas nutartimi atsisako priimti pareiškimą dėl teismo įsakymo išdavimo, jeigu pareiškimas neatitinka bendrųjų reikalavimų, keliamų procesinių dokumentų turiniui ir formai, ir šio Kodekso 433 straipsnyje nurodytų reikalavimų, jeigu yra šio Kodekso 137 straipsnio 2 dalyje nurodytos aplinkybės, jeigu pareiškimas neatitinka šio Kodekso 431 straipsnio 1 ir 2 dalyse numatytų leistinumo reikalavimų arba jeigu pareiškimas yra aiškiai nepagrįstas. Nutartis atsisakyti priimti pareiškimą atskiruoju skundu neskundžiama.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Spręsdamas pareiškimo priėmimo ir teismo įsakymo išdavimo klausimus teismas netikrina kreditoriaus reikalavimo pagrįstumo.
 
-4. Pareiškimo dėl teismo įsakymo išdavimo formos ir turinio trūkumai šalinami šio Kodekso 115 straipsnyje nustatyta tvarka.
+4. Neteko galios nuo 2017-07-01
+Straipsnio dalies naikinimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-5. Jeigu šio straipsnio 2 arba 4 dalyje numatytos aplinkybės paaiškėja po pareiškimo priėmimo, teismas, atsižvelgdamas į pareiškimo trūkumų pobūdį, nutartimi pareiškimą palieka nenagrinėtą arba bylą nutraukia, taip pat panaikina teismo įsakymą, jeigu jis yra priimtas. Šios teismo nutartys gali būti skundžiamos atskiraisiais skundais.
+5. Jeigu šio straipsnio 2 dalyje numatytos aplinkybės paaiškėja po pareiškimo priėmimo, teismas, atsižvelgdamas į pareiškimo trūkumų pobūdį, nutartimi pareiškimą palieka nenagrinėtą arba bylą nutraukia, taip pat panaikina teismo įsakymą, jeigu jis yra priimtas. Šios teismo nutartys gali būti skundžiamos atskiraisiais skundais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 6. Jeigu kreditorius atsiima pareiškimą dėl teismo įsakymo išdavimo iki skolininko prieštaravimų gavimo teisme arba iki skolininko prieštaravimų padavimo termino pabaigos, teismas pareiškimą palieka nenagrinėtą. Tai kreditoriui netrukdo šio Kodekso nustatyta tvarka pareikšti reikalavimą iš naujo. Jeigu kreditorius pareiškia reikalavimo atsisakymą po teismo įsakymo išdavimo, teismas klausimą išsprendžia pagal šiame Kodekse nustatytas ieškinio atsisakymo taisykles.
 
@@ -5626,11 +5831,15 @@ Straipsnio pakeitimai:
 
 2. Skolininko prieštaravimai dėl kreditoriaus pareiškimo turi būti pateikti raštu per dvidešimt dienų nuo pranešimo apie teismo įsakymo išdavimą įteikimo skolininkui dienos. Prieštaravimai turi atitikti bendruosius reikalavimus, keliamus procesinių dokumentų turiniui ir formai, išskyrus reikalavimą nurodyti prieštaravimų pagrindą. Jeigu dėl svarbių priežasčių skolininkas prieštaravimus pareiškė pasibaigus šioje dalyje nurodytam terminui, skolininko prašymu teismas terminą prieštaravimams pareikšti gali atnaujinti. Nutartis, kuria toks skolininko prašymas atmestas, gali būti skundžiama atskiruoju skundu.
 
-3. Gavęs skolininko prieštaravimus, teismas ne vėliau kaip per tris darbo dienas privalo pranešti kreditoriui, kad šis ne vėliau kaip per keturiolika dienų nuo teismo pranešimo įteikimo dienos turi teisę pagal bendrąsias bylų nagrinėjimo ginčo teisena taisykles (įskaitant teismingumo taisykles) pareikšti ieškinį, atitinkantį šio Kodekso 135 straipsnio reikalavimus, ir primokėti trūkstamą žyminio mokesčio dalį. Teismo taikytos laikinosios apsaugos priemonės per šioje dalyje nustatytą terminą ieškiniui pareikšti negali būti panaikintos.
+3. Gavęs skolininko prieštaravimus, teismas ne vėliau kaip per tris darbo dienas privalo pranešti kreditoriui, kad šis ne vėliau kaip per keturiolika dienų nuo teismo pranešimo įteikimo dienos turi teisę pagal bendrąsias bylų nagrinėjimo ginčo teisena taisykles pareikšti ieškinį, atitinkantį šio Kodekso 135 straipsnio reikalavimus, ir primokėti trūkstamą žyminio mokesčio dalį. Teismo taikytos laikinosios apsaugos priemonės per šioje dalyje nustatytą terminą ieškiniui pareikšti negali būti panaikintos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Jeigu skolininkas dalį pagal teismo įsakymą priteistų kreditoriaus reikalavimų įvykdo arba nors ir neįvykdo, bet jų dalį pripažįsta, o prieštaravimus pareiškia tik dėl likusios kreditoriaus reikalavimų dalies, teismas pagal šio skyriaus taisykles priima naują įsakymą dėl skolininko neginčijamos reikalavimų dalies priteisimo. Jeigu skolininkas pareiškia prieštaravimus dėl teismo įsakymo tik dalyje dėl bylinėjimosi išlaidų priteisimo, teismas bylinėjimosi išlaidų atlyginimo klausimą išsprendžia nutartimi. Dėl nepatenkintos reikalavimų dalies kreditorius gali pareikšti ieškinį šiame straipsnyje nustatyta tvarka.
 
-5. Teismo, kuriam šio straipsnio 3 dalyje nustatyta tvarka pareikštas ieškinys, nutartimi, kuria išsprendžiamas šio ieškinio priėmimo klausimas, kartu panaikinamas teismo įsakymas ar atitinkama jo dalis.
+5. Teismo įsakymą išdavusio teismo, kuriam šio straipsnio 3 dalyje nustatyta tvarka pareikštas ieškinys, nutartimi, kuria išsprendžiamas šio ieškinio priėmimo klausimas, kartu panaikinamas teismo įsakymas ar atitinkama jo dalis ir prireikus byla perduodama pagal teismingumą.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 6. Jeigu kreditorius per šio straipsnio 3 dalyje nustatytą terminą tinkamai įforminto ieškinio teismui nepateikia, kreditoriaus pareiškimas laikomas nepaduotu ir teismo nutartimi grąžinamas kreditoriui, o teismo įsakymas ir taikytos laikinosios apsaugos priemonės panaikinami. Ši nutartis gali būti skundžiama atskiruoju skundu. Tai netrukdo kreditoriui pareikšti ieškinį bendra tvarka.
 
@@ -5643,10 +5852,11 @@ Straipsnio pakeitimai:
 
 440 straipsnis. Aiškiai nepagrįsto pareiškimo pateikimo pasekmės
 
-Jeigu asmuo šiame skyriuje nustatyta tvarka nesąžiningai pareiškia aiškiai nepagrįstą kreditoriaus reikalavimą, teismas gali jam paskirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą. Be to, įstatymų nustatyta tvarka šis asmuo gali būti įpareigotas atlyginti dėl nesąžiningo reikalavimo pareiškimo kitų asmenų patirtus nuostolius.
+Jeigu asmuo šiame skyriuje nustatyta tvarka nesąžiningai pareiškia aiškiai nepagrįstą kreditoriaus reikalavimą, teismas gali jam paskirti iki trijų šimtų eurų baudą. Be to, įstatymų nustatyta tvarka šis asmuo gali būti įpareigotas atlyginti dėl nesąžiningo reikalavimo pareiškimo kitų asmenų patirtus nuostolius.
 
 Straipsnio pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 XXIV skyrius
 Ginčų dėl nedidelių sumų priteisimo
@@ -5654,9 +5864,10 @@ nagrinėjimo ypatumai
 
 441 straipsnis. Proceso ypatumai
 
-1. Bylos dėl pinigų sumų, neviršijančių vieno tūkstančio penkių šimtų eurų, priteisimo nagrinėjamos pagal bendrąsias ginčo teisenos taisykles, išskyrus šiame straipsnyje numatytas išimtis.
+1. Bylos dėl pinigų sumų, neviršijančių dviejų tūkstančių eurų, priteisimo nagrinėjamos pagal bendrąsias ginčo teisenos taisykles, išskyrus šiame straipsnyje numatytas išimtis.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Jeigu ieškinio suma neviršija šio straipsnio 1 dalyje nustatytos sumos, bylą nagrinėjantis teismas turi teisę pats nuspręsti, kokia forma ir tvarka nagrinėti bylą. Byla nagrinėjama žodinio proceso tvarka, jeigu dėl to yra bent vienos šalies prašymas.
 
@@ -5868,17 +6079,26 @@ Teismo procesinių dokumentų įteikimas grupės atstovui ir grupės advokatui v
 
 4. Teismas, gavęs šio straipsnio 3 dalyje nurodytą grupės nario kreipimąsi dėl jo pripažinimo grupės atstovu apeliaciniame procese, atsižvelgdamas į šio Kodekso 4417 straipsnio 1 dalį, ne vėliau kaip per tris darbo dienas nuo kreipimosi gavimo dienos priima nutartį dėl grupės atstovo pakeitimo. Prie kreipimosi grupės narys prideda daugiau kaip pusės visų grupės narių rašytinius sutikimus dėl jo pripažinimo grupės atstovu. Teismo nutartis, kuria pakeičiamas grupės atstovas, skelbiama viešai specialiame interneto tinklalapyje. Ši nutartis neskundžiama.
 
-5. Šio straipsnio 4 dalyje nustatyta tvarka pripažintas grupės atstovas grupės apeliacinį skundą dėl grupės ieškinio byloje priimto bendro sprendimo arba dėl tarpinio sprendimo teismui paduoda per teismo atidėtą sprendimo įsiteisėjimo terminą. Šis terminas gali būti atnaujintas, jeigu teismas pripažįsta, kad jis buvo praleistas dėl svarbių priežasčių. Dėl nutarties, kuria atmestas prašymas atnaujinti praleistą apeliacinio skundo padavimo terminą, gali būti duodamas atskirasis skundas.
+5. Šio straipsnio 4 dalyje nustatyta tvarka pripažintas grupės atstovas grupės apeliacinį skundą dėl grupės ieškinio byloje priimto bendro sprendimo arba dėl tarpinio sprendimo teismui paduoda per teismo atidėtą sprendimo įsiteisėjimo terminą. Teismas motyvuotu grupės atstovo prašymu gali šį terminą pratęsti dėl svarbių priežasčių. Dėl nutarties, kuria atmestas prašymas pratęsti teismo atidėtą sprendimo įsiteisėjimo terminą, gali būti duodamas atskirasis skundas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 6. Apeliacinio teismo sprendimas yra bendras visiems grupės nariams, nepaisant to, ar grupės narys atsisakė savo, kaip proceso šalies, teisių ir pareigų apeliaciniame procese pagal šio straipsnio 2 dalį.
 
-7. Jeigu nepaduodamas grupės apeliacinis skundas, kiekvienas grupės narys gali pagal šiame Kodekse nustatytas bendrąsias apeliacinių skundų padavimo taisykles paduoti individualų apeliacinį skundą dėl sprendimo, kurį teismas priėmė spręsdamas klausimą dėl to grupės nario individualaus pobūdžio turtinių reikalavimų, kuriuos jis reiškė grupės ieškinio byloje. Grupės narys individualų apeliacinį skundą gali paduoti per trisdešimt dienų po to, kai pasibaigė grupės apeliacinio skundo padavimo terminas, įskaitant teismo atidėtą sprendimo įsiteisėjimo terminą (jeigu šis buvo nustatytas).
+7. Kiekvienas grupės narys gali pagal šiame Kodekse nustatytas bendrąsias apeliacinių skundų padavimo taisykles paduoti individualų apeliacinį skundą dėl individualaus sprendimo, kurį teismas priėmė spręsdamas klausimą dėl to grupės nario individualaus pobūdžio turtinių reikalavimų, kuriuos jis reiškė grupės ieškinio byloje.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 8. Atskiruosius skundus dėl pirmosios instancijos teismo grupės ieškinio byloje priimtų nutarčių turi teisę paduoti grupės atstovas. Atskirąjį skundą surašo grupės advokatas. Atskirąjį skundą pasirašo grupės advokatas ir grupės atstovas. Atskirųjų skundų padavimui taikomos šio Kodekso XVI skyriaus antrajame skirsnyje nustatytos taisyklės.
 
 44114 straipsnis. Kasacinio proceso ypatumai
 
-Kasaciniam procesui grupės ieškinio byloje mutatis mutandis taikomos šio Kodekso 44113 straipsnio nuostatos ir bendrosios kasacinio proceso taisyklės.
+1. Kasaciniam procesui grupės ieškinio byloje mutatis mutandis taikomos šio Kodekso 44113 straipsnio 1, 2, 4, 6 ir 7 dalių nuostatos ir bendrosios kasacinio proceso taisyklės.
+
+2. Nutartis dėl iki kasacinio skundo padavimo termino pabaigos prireikus paduodamų kreipimųsi dėl grupės atstovo pakeitimo priima bendrą sprendimą dėl grupės ieškinio arba tarpinį sprendimą priėmęs pirmosios instancijos teismas.
+
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 44115 straipsnis. Bylinėjimosi išlaidų paskirstymas grupei ir atsakovui
 
@@ -5886,7 +6106,9 @@ Bylinėjimosi išlaidos paskirstomos vadovaujantis šiame Kodekse nustatytomis b
 
 44116 straipsnis. Žyminis mokestis grupės ieškinio byloje
 
-1. Už grupės ieškinį dėl grupės nariams bendro neturtinio reikalavimo mokamas vieno šimto keturiasdešimt keturių eurų žyminis mokestis. Šis žyminis mokestis grupės nariams tenka lygiomis dalimis.
+1. Už grupės ieškinį dėl grupės nariams bendro neturtinio reikalavimo mokamas penkių šimtų eurų žyminis mokestis. Šis žyminis mokestis grupės nariams tenka lygiomis dalimis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Jeigu grupės ieškinio byloje reiškiami individualaus pobūdžio turtiniai reikalavimai, visų šių reikalavimų dydžiai sudedami ir iš gautos sumos apskaičiuojamas žyminis mokestis pagal bendrąsias šio Kodekso taisykles. Kiekvienam grupės nariui tenka žyminio mokesčio dalis, proporcinga jo reiškiamo individualaus pobūdžio turtinio reikalavimo dydžiui.
 
@@ -5971,7 +6193,9 @@ Straipsnio pakeitimai:
 
 7. Šiame skyriuje nurodytas bylas teismas išnagrinėja ypatingąja teisena, neatsižvelgdamas į tai, ar nagrinėjimo metu kyla ginčas dėl teisės. Suinteresuoti asmenys bylos nagrinėjimo metu šio Kodekso V dalyje nustatyta tvarka gali pateikti pareiškimus su savarankiškais reikalavimais.
 
-8. Nagrinėjantis bylą šio Kodekso V dalyje nustatyta tvarka teismas turi imtis visų būtinų priemonių, kad būtų visapusiškai išaiškintos bylos aplinkybės.
+8. Nagrinėjantis bylą šio Kodekso V dalyje nustatyta tvarka teismas turi imtis visų būtinų priemonių, kad būtų visapusiškai išaiškintos bylos aplinkybės. Teismas savo iniciatyva gali taikyti laikinąsias apsaugos priemones, pareikalauti užtikrinti nuostolių atlyginimą, vieną laikinąją apsaugos priemonę pakeisti kita, panaikinti laikinąsias apsaugos priemones.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 9. Teismas, nagrinėjantis bylas ypatingąja teisena, neturi teisės priimti sprendimo už akių.
 
@@ -6226,7 +6450,9 @@ Straipsnio dalies pakeitimai:
 
 3. Pareiškimą pripažinti fizinį asmenį neveiksniu tam tikroje srityje padavęs asmuo gali iki bylos nagrinėjimo užbaigimo reikalavimą pakeisti ir prašyti tą asmenį pripažinti ribotai veiksniu tam tikroje srityje, o pradiniame pareiškime prašęs fizinį asmenį pripažinti ribotai veiksniu tam tikroje srityje – prašyti jį pripažinti neveiksniu tam tikroje srityje.
 
-4. Asmuo, kuris padavė aiškiai nepagrįstą pareiškimą dėl fizinio asmens pripažinimo neveiksniu tam tikroje srityje ar ribotai veiksniu tam tikroje srityje, teismo nutartimi gali būti nubaustas nuo vieno šimto keturiasdešimt keturių iki penkių šimtų septyniasdešimt devynių eurų bauda. Iš šio asmens taip pat priteisiamos bylinėjimosi išlaidos.
+4. Asmuo, kuris padavė aiškiai nepagrįstą pareiškimą dėl fizinio asmens pripažinimo neveiksniu tam tikroje srityje ar ribotai veiksniu tam tikroje srityje, teismo nutartimi gali būti nubaustas nuo penkiasdešimt iki šešių šimtų eurų bauda. Iš šio asmens taip pat priteisiamos bylinėjimosi išlaidos.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 5. Pareiškimą dėl nepilnamečio pripažinimo veiksniu (emancipuotu) gali paduoti pats nepilnametis, jo tėvai, rūpintojas ir globos (rūpybos) institucija.
 
@@ -6679,7 +6905,9 @@ Straipsnio dalies pakeitimai:
 
 496 straipsnis. Teismo sprendimų ir nutarčių vykdymas
 
-1. Teismo sprendimai ir nutartys dėl globos ar rūpybos nustatymo ir panaikinimo, globėjo ar rūpintojo paskyrimo, atleidimo ar nušalinimo nuo pareigų vykdomi skubiai. Atskirojo skundo padavimas jų vykdymo nesustabdo.
+1. Teismo sprendimai ir nutartys dėl globos ar rūpybos nustatymo ir panaikinimo, globėjo ar rūpintojo paskyrimo, atleidimo ar nušalinimo nuo pareigų vykdomi skubiai, išskyrus teismo sprendimus ir nutartis dėl vaiko globos ar rūpybos nustatymo ir panaikinimo, vaiko globėjo ar rūpintojo paskyrimo. Teismo sprendimai dėl tėvų valdžios apribojimo vykdomi skubiai. Atskirojo skundo padavimas jų vykdymo nesustabdo.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Teismas ne vėliau kaip kitą darbo dieną po sprendimų ir nutarčių dėl globos ir rūpybos nustatymo ir panaikinimo asmenims, kurie teismo tvarka pripažinti neveiksniais tam tikroje srityje arba kurių civilinis veiksnumas tam tikroje srityje apribotas, nepilnamečiams nuo keturiolikos iki aštuoniolikos metų, kuriems atimta ar apribota teisė savarankiškai disponuoti savo pajamomis ir turtu, taip pat nuo sprendimų ir nutarčių dėl globėjo ar rūpintojo šiems asmenims paskyrimo, atleidimo ar nušalinimo nuo pareigų įsiteisėjimo privalo šių sprendimų ir nutarčių duomenis pateikti Neveiksnių ir ribotai veiksnių asmenų registro tvarkymo įstaigai Neveiksnių ir ribotai veiksnių asmenų registro nuostatuose nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -6687,6 +6915,17 @@ Straipsnio dalies pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XI-1032](../pakeitimai/2010/XI-1032.md), 2010-09-23, Žin., 2010, Nr. 126-6457 (2010-10-26)
+
+4961 straipsnis. Teismo pareiga inicijuoti bylos dėl vaiko nuolatinės globos ar rūpybos nustatymo, vaiko globėjo ar rūpintojo paskyrimo nagrinėjimą ir pasirengimas nagrinėti teismo iniciatyva pradėtą bylą
+
+1. Teismas, priėmęs sprendimą apriboti tėvų valdžią, privalo savo iniciatyva pradėti bylos dėl vaiko nuolatinės globos ar rūpybos nustatymo, vaiko globėjo ar rūpintojo paskyrimo nagrinėjimą.
+
+2. Teismas, priėmęs sprendimą apriboti tėvų valdžią, tą pačią dieną nutartimi paveda valstybinei vaiko teisių apsaugos institucijai per dešimt dienų pateikti teismui šio Kodekso 498 ir 499 straipsniuose nurodytus duomenis, būtinus bylai išnagrinėti, taip pat išvadą dėl vaiko nuolatinės globos ar rūpybos nustatymo ir vaiko globėjo ar rūpintojo paskyrimo reikalingumo.
+
+3. Jeigu reikalinga skirti vaiko globėją ar rūpintoją ir jeigu vaiko globėju ar rūpintoju rekomenduojama skirti fizinį asmenį arba šeimyną, teismas išreikalauja duomenis apie šio fizinio asmens ir kartu su juo gyvenančių kitų asmenų ar šeimynos dalyvių teistumą ir administracinius nusižengimus.
+
+Papildyta straipsniu:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 ANTRASIS SKIRSNIS
 Bylos dėl Vaiko nuolatinės globos ir rūpybos
@@ -6764,7 +7003,9 @@ Straipsnio dalies pakeitimai:
 
 502 straipsnis. Bylos nagrinėjimas
 
-1. Byla dėl vaiko nuolatinės globos ar rūpybos nustatymo ir (ar) globėjo ar rūpintojo paskyrimo nagrinėjama žodinio proceso tvarka.
+1. Byla dėl vaiko nuolatinės globos ar rūpybos nustatymo ir (ar) globėjo ar rūpintojo paskyrimo nagrinėjama žodinio proceso tvarka uždarame teismo posėdyje.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Apie bylos nagrinėjimą pranešama valstybinei vaiko teisių apsaugos institucijai, prokurorui, jeigu jis yra pareiškėjas, asmeniui, rekomenduojamam skirti globėju ar rūpintoju, kitiems asmenims, pareiškusiems sutikimą tapti to paties vaiko globėjais ar rūpintojais, taip pat suinteresuotiems asmenims.
 
@@ -7417,9 +7658,10 @@ Straipsnio pakeitimai:
 
 2. Jeigu asmuo, į kurį teismas kreipėsi, negali pateikti dokumentų dėl to, jog juos perdavė kitam asmeniui, jis privalo nurodyti dokumentus turintį asmenį.
 
-3. Jeigu per nustatytą terminą neįvykdytas teismo reikalavimas pateikti dokumentą, taip pat jeigu per nustatytą terminą nepranešta teismui apie tai, kad negalima jo pateikti dėl priežasčių, kurias teismas pripažino nesvarbiomis, kaltiems asmenims gali būti skiriama iki dviejų šimtų aštuoniasdešimt devynių eurų bauda. Baudos paskyrimas neatleidžia atitinkamų asmenų nuo pareigos pateikti teismo reikalaujamą dokumentą.
+3. Jeigu per nustatytą terminą neįvykdytas teismo reikalavimas pateikti dokumentą, taip pat jeigu per nustatytą terminą nepranešta teismui apie tai, kad negalima jo pateikti dėl priežasčių, kurias teismas pripažino nesvarbiomis, kaltiems asmenims gali būti skiriama iki trijų šimtų eurų bauda. Baudos paskyrimas neatleidžia atitinkamų asmenų nuo pareigos pateikti teismo reikalaujamą dokumentą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 573 straipsnis. Bylos nagrinėjimas
 
@@ -7574,9 +7816,10 @@ Straipsnio pakeitimai:
 
 1. Antstolio reikalavimai vykdyti sprendimus, pateikti turimą informaciją apie skolininko turtinę padėtį, susipažinti su sprendimams vykdyti būtinais dokumentais ar susilaikyti nuo veiksmų, galinčių trukdyti vykdyti sprendimus, išskyrus įstatymų nustatytus atvejus, privalomi visiems asmenims ir turi būti įvykdyti per antstolio nustatytą terminą.
 
-2. Asmeniui, kuris nevykdo antstolio reikalavimo ar kitaip kliudo antstoliui vykdyti vykdomuosius dokumentus, teismas gali skirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą už kiekvieną nevykdymo ar kliudymo dieną. Jeigu antstoliui kas nors kliudo vykdyti vykdomuosius dokumentus, antstolis kliūtims pašalinti kviečia policiją. Šiuo atveju policijos dalyvavimas būtinas.
+2. Asmeniui, kuris nevykdo antstolio reikalavimo ar kitaip kliudo antstoliui vykdyti vykdomuosius dokumentus, teismas gali skirti iki trijų šimtų eurų baudą už kiekvieną nevykdymo ar kliudymo dieną. Jeigu antstoliui kas nors kliudo vykdyti vykdomuosius dokumentus, antstolis kliūtims pašalinti kviečia policiją. Šiuo atveju policijos dalyvavimas būtinas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Jeigu antstolio reikalavimo nevykdo ar kitaip antstoliui vykdyti vykdomuosius dokumentus kliudo juridinis asmuo, šio straipsnio 2 dalyje numatytą baudą teismas gali skirti juridinio asmens vadovui arba kitam už sprendimo įvykdymą atsakingam asmeniui.
 
@@ -7681,13 +7924,21 @@ Antstolis vykdymo veiksmus atlieka darbo dienomis ne anksčiau kaip nuo šeštos
 
 1. Šio Kodekso numatytais atvejais antstolis ir kiti asmenys gali kreiptis į teismą su pareiškimu.
 
-2. Pareiškimus dėl atsakomybės už vykdomojo dokumento praradimą (šio Kodekso 618 straipsnis), dėl leidimo įeiti į skolininko būstą (šio Kodekso 615 straipsnis), dėl vykdomosios bylos nutraukimo, kai sudaroma taikos sutartis (šio Kodekso 595 straipsnis), dėl atsakomybės už perduoto saugoti turto praradimą (šio Kodekso 619 straipsnis), dėl baudų skyrimo šio Kodekso VI dalyje numatytais atvejais, dėl skolininko turto administravimo tvarkos nustatymo (šio Kodekso 744 straipsnis), taip pat kitais klausimais, kylančiais iš vykdymo proceso, teismas išnagrinėja ne vėliau kaip per septynias dienas nuo jų priėmimo dienos. Antstolis kartu su pareiškimu turi teismui pateikti kitus reikalingus dokumentus.
+2. Pareiškimus dėl leidimo įeiti į skolininko būstą (šio Kodekso 615 straipsnis), dėl vykdomosios bylos nutraukimo, kai sudaroma taikos sutartis (šio Kodekso 595 straipsnis), dėl atsakomybės už perduoto saugoti turto praradimą (šio Kodekso 619 straipsnis), dėl baudų skyrimo šio Kodekso VI dalyje numatytais atvejais, taip pat kitais klausimais, kylančiais iš vykdymo proceso, teismas išnagrinėja ne vėliau kaip per septynias dienas nuo jų priėmimo dienos. Antstolis kartu su pareiškimu turi teismui pateikti kitus reikalingus dokumentus.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Šiame straipsnyje nurodyti pareiškimai nagrinėjami rašytinio proceso tvarka nepranešus suinteresuotiems asmenims, išskyrus atvejus, kai teismas pripažįsta, kad žodinis nagrinėjimas būtinas. Suinteresuotų asmenų neatvykimas į žodinį pareiškimo nagrinėjimą nekliudo jį išnagrinėti iš esmės.
 
 4. Dėl pareiškimo apylinkės teismas priima nutartį. Jos patvirtinta kopija išsiunčiama suinteresuotiems asmenims, o žodinio nagrinėjimo atvejais – posėdyje nedalyvavusiems suinteresuotiems asmenims.
 
-5. Dėl teismo nutarties, kuria išspręsti klausimai dėl vykdomosios bylos nutraukimo, sprendimo vykdymo išlaidų išieškojimo iš skolininko, dėl atsakomybės už perduoto saugoti turto praradimą, dėl baudų skyrimo, dėl skolininko dalies bendrojoje nuosavybėje nustatymo, dėl skolininko turto administravimo tvarkos nustatymo, ir kitais šiame Kodekse numatytais atvejais gali būti duodamas atskirasis skundas.
+5. Nagrinėjant šio straipsnio 2 dalyje nurodytus pareiškimus vykdymo proceso šalių patirtos bylinėjimosi išlaidos neatlyginamos.
+Papildyta straipsnio dalimi:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+6. Dėl teismo nutarties, kuria išspręsti klausimai dėl vykdomosios bylos nutraukimo, dėl sprendimo vykdymo išlaidų išieškojimo iš skolininko, dėl atsakomybės už perduoto saugoti turto praradimą, dėl baudų skyrimo, dėl skolininko dalies bendrojoje nuosavybėje nustatymo ir kitais šiame Kodekse numatytais atvejais, gali būti duodamas atskirasis skundas.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -7716,12 +7967,16 @@ Straipsnio pakeitimai:
 
 596 straipsnis. Teisių perėmimas vykdymo procese
 
-1. Pirmosios instancijos teismas, kuriame buvo išnagrinėta byla, antstolio ar suinteresuotų asmenų prašymu nutartimi vykdymo procese pakeičia išieškotoją ar skolininką, fizinio asmens mirties, juridinio asmens reorganizavimo ar likvidavimo, taip pat reikalavimo perleidimo ar skolos perkėlimo atveju, kitais įstatymų numatytais atvejais. Jeigu vykdymas atliekamas ne teismo išduoto vykdomojo dokumento pagrindu, tokiu atveju išieškotoją ar skolininką pakeičia antstolio kontoros buveinės vietos apylinkės teismas. Nutartis pakeisti išieškotoją ar skolininką gali būti skundžiama atskiruoju skundu.
+1. Antstolis savo iniciatyva, vykdymo proceso šalių ar suinteresuotų asmenų prašymu per septynias darbo dienas nuo prašymo gavimo dienos patvarkymu išsprendžia vykdymo proceso šalies pakeitimo klausimą. Antstolio patvarkymas pakeisti arba atsisakymas pakeisti vykdymo procese išieškotoją ar skolininką fizinio asmens mirties, juridinio asmens reorganizavimo ar likvidavimo, taip pat reikalavimo perleidimo ar skolos perkėlimo atveju, kitais įstatymų numatytais atvejais gali būti skundžiamas šiame Kodekse nustatyta tvarka. Apie vykdymo proceso šalies pakeitimą antstolis praneša vykdomąjį dokumentą išdavusiai institucijai ir vykdymo proceso šalims Sprendimų vykdymo instrukcijoje nustatyta tvarka.
 
-2. Visi veiksmai, atlikti iki įstojimo į vykdymo procesą, teisių perėmėjui privalomi tiek, kiek jie buvo privalomi anksčiau procese dalyvavusiam asmeniui.
+2. Pirmosios instancijos teismas, kuriame buvo išnagrinėta grupės ieškinio byla, kai daugiau kaip pusė visų grupės narių pateikia teismui kreipimąsi dėl grupės atstovo pakeitimo, nutartimi vykdymo procese pakeičia grupės atstovą (išieškotoją). Šiame kreipimesi turi būti nurodytas asmuo, kurį grupės nariai siūlo pripažinti grupės atstovu. Kreipimąsi dėl grupės atstovo pakeitimo turi pasirašyti jį teikiantys grupės nariai, kartu su šiuo kreipimusi turi būti pateiktas rašytinis asmens, kurį siūloma pripažinti grupės atstovu, sutikimas būti grupės atstovu.
+
+3. Visi veiksmai, atlikti iki įstojimo į vykdymo procesą, teisių perėmėjui privalomi tiek, kiek jie buvo privalomi anksčiau procese dalyvavusiam asmeniui.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 597 straipsnis. Vertėjo dalyvavimas vykdymo procese
 
@@ -7763,9 +8018,10 @@ Straipsnio pakeitimai:
 
 5. Kviestiniais gali būti pilnamečiai veiksnūs asmenys, nesuinteresuoti vykdomosios bylos baigtimi.
 
-6. Asmuo, antstolio pakviestas būti kviestiniu, be svarbių priežasčių atsisakyti atlikti kviestinio pareigas negali. Už nepagrįstą atsisakymą būti kviestiniu asmeniui teismas turi teisę skirti iki penkiasdešimt septynių eurų baudą.
+6. Asmuo, antstolio pakviestas būti kviestiniu, be svarbių priežasčių atsisakyti atlikti kviestinio pareigas negali. Už nepagrįstą atsisakymą būti kviestiniu asmeniui teismas turi teisę skirti iki penkiasdešimt eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 601 straipsnis. Skolininko kuratoriaus paskyrimas vykdymo proceso metu
 
@@ -7893,9 +8149,10 @@ Straipsnio pakeitimai:
 
 4. Jeigu iš dalies įvykdytas ar visiškai neįvykdytas vykdomasis dokumentas grąžinamas išieškotojui ir vykdymo išlaidos nebuvo išieškotos šio straipsnio 2 dalyje nustatyta tvarka, antstolis Sprendimų vykdymo instrukcijoje nustatytais atvejais ir tvarka vykdomosios bylos neužbaigia ir joje išieško iki vykdomojo dokumento grąžinimo priskaičiuotas vykdymo išlaidas. Jeigu tokioje vykdomojoje byloje išieškotojas nebuvo apmokėjęs vykdymo išlaidų ar jo apmokėtos vykdymo išlaidos buvo išieškotos ir išieškotojui grąžintos, antstolis turi teisę atsisakyti išieškoti likusias vykdymo išlaidas ir vykdomąją bylą užbaigti. Vykdomoji byla, kurioje išieškomos tik vykdymo išlaidos, negali būti vykdoma ilgiau kaip dešimt metų nuo vykdomojo dokumento grąžinimo išieškotojui.
 
-5. Nustatęs, kad antstolio apskaičiuotos vykdymo išlaidos yra akivaizdžiai nepagrįstos, teismas gali skirti antstoliui iki dviejų šimtų aštuoniasdešimt devynių eurų baudą.
+5. Nustatęs, kad antstolio apskaičiuotos vykdymo išlaidos yra aiškiai nepagrįstos, teismas gali skirti antstoliui iki trijų šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -7945,13 +8202,9 @@ Straipsnio pakeitimai:
 
 Išieškotojas turi teisę pareikšti ieškinį teisme asmeniui, dėl kurio kaltės neišieškotos vykdymo procese išieškotinos sumos.
 
-618 straipsnis. Atsakomybė už vykdomojo dokumento praradimą
-
-1. Praradusiam vykdomąjį dokumentą asmeniui teismas gali skirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą. Šis asmuo taip pat turi atlyginti su vykdomojo dokumento dublikato išdavimu susijusias išlaidas.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
-
-2. Pinigų išieškojimo atveju baudos dydis negali būti didesnis už vykdomajame dokumente numatytą išieškoti sumą.
+618 straipsnis. Neteko galios nuo 2017-07-01
+Straipsnio naikinimas:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 619 straipsnis. Turto saugotojo (administratoriaus) atsakomybė
 
@@ -8396,9 +8649,10 @@ Straipsnio pakeitimai:
 
 2. Jeigu reikalavimas pateikti duomenis apie turimą turtą ir jo buvimo vietą pateikiamas juridiniam asmeniui, už tokio reikalavimo įvykdymą atsakingas juridinio asmens vadovas.
 
-3. Už šiame straipsnyje nurodytų reikalavimų neįvykdymą arba melagingų duomenų pateikimą teismas antstolio teikimu be svarbių priežasčių patvarkymo neįvykdžiusiam asmeniui gali skirti iki penkių šimtų septyniasdešimt devynių eurų baudą arba nubausti areštu iki trisdešimt parų.
+3. Už šiame straipsnyje nurodytų reikalavimų neįvykdymą arba melagingų duomenų pateikimą teismas antstolio teikimu be svarbių priežasčių patvarkymo neįvykdžiusiam asmeniui gali skirti iki penkių šimtų eurų baudą arba nubausti areštu iki trisdešimt parų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 XLIV SKYRIUS
 VYKDOMŲJŲ RAŠTŲ IŠDAVIMO TVARKA
@@ -8607,9 +8861,10 @@ Straipsnio pakeitimai:
 
 1. Jeigu įstatymuose ar vykdomajame dokumente nurodyti įvykdymo terminai, raginimas įvykdyti sprendimą nesiunčiamas ir antstolis, pasibaigus nurodytam sprendimo įvykdymo terminui, iš karto pradeda priverstinio vykdymo veiksmus.
 
-2. Raginimas nesiunčiamas skubaus vykdymo bylose, bylose dėl turto konfiskavimo ir mažesnių negu penkiasdešimt septyni eurai piniginių sumų išieškojimo.
+2. Raginimas nesiunčiamas skubaus vykdymo bylose, bylose dėl turto konfiskavimo ir mažesnių negu vienas šimtas eurų piniginių sumų išieškojimo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -8681,19 +8936,24 @@ Straipsnio pakeitimai:
 
 667 straipsnis. Skolininko fizinio asmens turto, kuris yra jo bendra su kitais asmenimis nuosavybė, dalies nustatymas
 
-1. Jeigu skolininkui priklausanti turto, kuris yra bendras su kitais asmenimis, dalis nenustatyta, antstolis aprašo ir areštuoja bendrąjį turtą ir pasiūlo išieškotojui, o reikiamais atvejais ir bendrosios nuosavybės dalyviams, kreiptis su prašymu į teismą dėl skolininko turto dalies, esančios bendra su kitais asmenimis nuosavybe, nustatymo. Jei per antstolio nustatytą terminą toks prašymas nepateikiamas, antstolis išieškojimą iš to turto nutraukia. Pakartotinai nukreipti išieškojimą į šį turtą pagal tuos pačius vykdomuosius dokumentus galima ne anksčiau kaip praėjus vieneriems metams po išieškojimo iš to turto nutraukimo dienos.
+1. Jeigu skolininkui priklausanti turto, kuris yra bendras su kitais asmenimis, dalis nenustatyta, antstolis areštuoja bendrąjį turtą ir pasiūlo skolininkui per dvidešimt dienų nuo turto arešto akto surašymo dienos pateikti antstoliui Sprendimų vykdymo instrukcijoje nustatytos formos sutikimą dėl turto dalies nustatymo ar turto pasidalijimo bendru skolininko ir kitų bendraturčių susitarimu, patvirtintu notarine tvarka. Gavęs šį skolininko sutikimą, antstolis, priėmęs sprendimą nukreipti išieškojimą į areštuotą turtą, patvarkymu visiems patvarkymo priėmimo dieną vykdomuosius dokumentus pateikusiems vykdyti išieškotojams pasiūlo per dvidešimt dienų nuo patvarkymo priėmimo dienos pateikti antstoliui rašytinį prieštaravimą dėl turto dalies nustatymo ar turto pasidalijimo bendru skolininko ir kitų bendraturčių susitarimu, patvirtintu notarine tvarka. Jeigu nė vienas išieškotojas per šį terminą nepateikia antstoliui šioje dalyje nurodyto prieštaravimo, antstolis patvarkymu pasiūlo skolininkui, o reikiamais atvejais ir bendraturčiams per trisdešimt dienų pateikti antstoliui notarine tvarka patvirtintą susitarimą dėl turto dalies nustatymo ar turto pasidalijimo. Šis terminas skaičiuojamas nuo antstolio patvarkymo, kuriuo nustatytas bendraturčių susitarimo dėl turto dalies nustatymo ar turto pasidalijimo pateikimo terminas, priėmimo dienos ir motyvuotu antstolio patvarkymu gali būti pratęstas ne daugiau kaip trisdešimt dienų.
 
-2. Skolininko dalis bendrojoje nuosavybėje nustatoma teismo nutartimi. Nustatydamas nekilnojamojo daikto skolininko dalį, teismas kartu turi nustatyti naudojimosi skolininkui priklausančia nekilnojamojo daikto dalimi tvarką.
+2. Tais atvejais, kai skolininkas nepateikia antstoliui šio straipsnio 1 dalyje nurodyto sutikimo, nebepageidauja sudaryti notarine tvarka tvirtinamo susitarimo dėl turto dalies nustatymo ar turto pasidalijimo ar bent vienas išieškotojas per šio straipsnio 1 dalyje nustatytą terminą pateikia antstoliui rašytinį prieštaravimą dėl turto dalies nustatymo ar turto pasidalijimo notarine tvarka, taip pat jeigu per šio straipsnio 1 dalyje nustatytą terminą antstoliui nepateikiamas notarine tvarka patvirtintas susitarimas dėl turto dalies nustatymo ar turto pasidalijimo, antstolis pasiūlo išieškotojui, o reikiamais atvejais ir bendraturčiams kreiptis į teismą su prašymu dėl skolininko turto, kuris yra bendras su kitais asmenimis, dalies nustatymo. Jeigu per antstolio nustatytą terminą šis prašymas teismui nepateikiamas, antstolis išieškojimą iš to turto nutraukia. Pakartotinai nukreipti išieškojimą į šį turtą pagal tuos pačius vykdomuosius dokumentus galima ne anksčiau kaip praėjus vieneriems metams po išieškojimo iš to turto nutraukimo dienos.
 
-3. Įsiteisėjus teismo nutarčiai, kuria nustatyta bendrąja nuosavybe esančio turto skolininko turto dalis, išieškojimas nukreipiamas į skolininko turto dalį.
+3. Teismas ir notaras, nustatydami skolininkui priklausančią nekilnojamojo daikto dalį, kartu turi nustatyti naudojimosi nekilnojamuoju daiktu tvarką, jeigu to prašo išieškotojas, skolininkas ar kitas bendraturtis.
 
 4. Išieškotojas turi teisę reikalauti nustatyti skolininko dalį taip, kad būtų galima iš jos išieškoti.
+
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 668 straipsnis. Turtas, iš kurio negali būti išieškoma
 
 1. Vykdant išieškojimą iš fizinių asmenų, išieškojimas negali būti nukreipiamas į buities, ūkio, darbo, mokymosi reikmenis ir kitą turtą, kurie būtini skolininko ar jo šeimos pragyvenimui, darbui pagal jo profesiją ar mokymuisi. Šio turto sąrašas nustatytas Sprendimų vykdymo instrukcijoje. Be to, išieškojimas negali būti nukreipiamas į pinigų sumą, neviršijančią Vyriausybės nustatytos vienos minimaliosios mėnesinės algos (MMA), visus būtinus vaikų ir neįgaliųjų reikmenis. Šių reikmenų sąrašas nustatytas Sprendimų vykdymo instrukcijoje.
 
-2. Vykdant išieškojimą iš valstybės, savivaldybės ar biudžetinių įstaigų, išieškojimas gali būti nukreipiamas tik į joms priklausančias pinigines lėšas.
+2. Vykdant išieškojimą iš valstybės, savivaldybės ar biudžetinių įstaigų, išieškojimas gali būti nukreipiamas tik į joms priklausančias pinigines lėšas. Vykdant išieškojimą iš valstybės ar biudžetinių įstaigų, išieškojimas negali būti nukreipiamas į valstybės iždo bendrąją sąskaitą Lietuvos Respublikos valstybės iždo įstatyme nustatytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Išieškojimas remiamo projekto vykdymo laikotarpiu ir projekto veiklos privalomojo tęstinumo laikotarpiu, nustatytu Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse, negali būti nukreipiamas į lėšas, gautas kaip Europos Sąjungos ar kitos tarptautinės finansinės paramos ar bendrojo finansavimo lėšos remiamam projektui vykdyti. Šis draudimas išieškoti netaikomas, kai remiamo projekto vykdymą kontroliuojančių institucijų iniciatyva lėšos išieškomos, nes buvo panaudotos pažeidžiant Europos Sąjungos, Lietuvos Respublikos teisės aktus ar tarptautines sutartis arba sutartis dėl šių lėšų suteikimo.
 
@@ -8955,9 +9215,10 @@ Areštuoto turto realizavimas šio Kodekso VI dalyje nustatyta tvarka panaikina 
 
 694 straipsnis. Skolininko turto realizavimo būdai
 
-1. Skolininkui priklausantis nekilnojamasis turtas ir kitas įstatymų nustatyta tvarka registruojamas turtas, kurio vertė viršija du tūkstančius trisdešimt eurų, taip pat kitas kilnojamasis turtas, kurio vieneto vertė viršija trisdešimt tūkstančių eurų, realizuojamas parduodant iš varžytynių.
+1. Skolininkui priklausantis nekilnojamasis turtas ir kitas įstatymų nustatyta tvarka registruojamas turtas, kurio vertė viršija du tūkstančius eurų, taip pat kitas kilnojamasis turtas, kurio vieneto vertė viršija trisdešimt tūkstančių eurų, realizuojamas parduodant iš varžytynių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 2. Šio straipsnio 1 dalyje nenurodytas turtas gali būti realizuojamas ir kitais būdais šiame Kodekse nustatyta tvarka.
 
@@ -9296,7 +9557,9 @@ Straipsnio pakeitimai:
 
 2. Grąžindamas skolininkui turtą, to turto areštą savo patvarkymu panaikina antstolis. Jeigu turtas yra areštuotas pagal teismo nutartį, antstolis patvarkymu pasiūlo turto arešto panaikinimo klausimą išspręsti tam teismui, kurio nutartimi turtas buvo areštuotas.
 
-3. Pakartotinai į tą patį turtą pagal tuos pačius vykdomuosius dokumentus išieškojimas gali būti nukreipiamas praėjus ne mažiau kaip vieneriems metams nuo turto grąžinimo skolininkui.
+3. Pakartotinai į tą patį turtą pagal tuos pačius vykdomuosius dokumentus išieškojimas gali būti nukreipiamas praėjus ne mažiau kaip vieneriems metams nuo turto grąžinimo skolininkui. Šis apribojimas netaikomas, kai turtas yra įkeistas pagal hipotekos taisykles.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 4. Neparduotą iš varžytynių turtą grąžinus skolininkui, išieškojimas gali būti nukreipiamas bendra tvarka į kitą skolininkui priklausantį turtą.
 
@@ -9431,9 +9694,10 @@ Straipsnio pakeitimai:
 
 2. Tokia pat tvarka antstolis išreikalauja duomenis apie skolininkui priklausantį atlyginimą už naudojimąsi autorine teise, teise į išradimą.
 
-3. Už šiame straipsnyje nurodytų antstolio reikalavimų nevykdymą kaltam asmeniui teismas gali skirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą.
+3. Už šiame straipsnyje nurodytų antstolio reikalavimų nevykdymą kaltam asmeniui teismas gali skirti iki trijų šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 735 straipsnis. Išskaitų iš skolininko darbo užmokesčio ir kitų jo pajamų dydžio apskaičiavimas
 
@@ -9537,9 +9801,10 @@ Straipsnio pakeitimai:
 
 1. Asmuo, privaląs mokėti vaikams išlaikyti periodines išmokas, per tris darbo dienas turi pranešti antstoliui apie darbo ar gyvenamosios vietos pakeitimą, taip pat apie papildomą uždarbį.
 
-2. Be svarbių priežasčių nepranešusiems šio straipsnio 1 dalyje nurodytų duomenų kaltiems asmenims bei skolininkui antstolio ar išieškotojo pareiškimu teismas gali paskirti iki dviejų šimtų aštuoniasdešimt devynių eurų baudą.
+2. Be svarbių priežasčių nepranešusiems šio straipsnio 1 dalyje nurodytų duomenų kaltiems asmenims bei skolininkui antstolio ar išieškotojo pareiškimu teismas gali skirti iki trijų šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 3. Asmuo, pageidaujantis savo noru mokėti išlaikymą periodinėmis išmokomis, turi teisę pateikti darbdaviui arba asmeniui, kuris moka pensiją, stipendiją, pašalpą ar kitokias išmokas, rašytinį prašymą išskaityti iš jo darbo užmokesčio nurodyto dydžio išskaitas ir pinigus išsiųsti arba išmokėti pareiškime nurodytam asmeniui. Darbdavys arba išmokas išmokantis asmuo pagal tokį prašymą turi vykdyti išieškojimą tokia pačia tvarka kaip ir pagal vykdomąjį dokumentą. Savo prašymą dėl išskaitymo darbuotojas gali bet kada atšaukti. Šioje dalyje nurodyta išieškojimo tvarka netaikoma, jeigu iš skolininko darbo užmokesčio jau yra išskaitoma pagal kitus vykdomuosius dokumentus.
 
@@ -9561,15 +9826,17 @@ SKOLININKO TURTO ADMINISTRAVIMAS
 
 744 straipsnis. Skolininko turto administravimo tvarkos nustatymas
 
-1. Antstolis, pradėdamas išieškojimą vykdyti skolininko turto administravimu ir iš to gautų pajamų nukreipimu skolai padengti, kreipiasi į antstolio kontoros buveinės vietos apylinkės teismą, prašydamas nustatyti skolininko turto administravimo ir gautų pajamų paskirstymo tvarką, išskyrus išieškojimo iš hipoteka ir įkeitimu įkeisto turto atvejus.
+1. Antstolis, pradėdamas išieškojimą vykdyti skolininko turto administravimu ir iš to gautų pajamų nukreipimu skolai ir vykdymo išlaidoms padengti, skolininko turto administravimo ir gautų pajamų paskirstymo tvarką nustato patvarkymu. Patvirtintos šio patvarkymo kopijos išsiunčiamos vykdymo proceso šalims.
 
-2. Teismas skolininko turto administravimo tvarką nustato vadovaudamasis Civilinio kodekso ketvirtosios knygos XIV skyriaus nuostatomis.
+2. Antstolis skolininko turto administravimo tvarką nustato vadovaudamasis Civilinio kodekso ketvirtosios knygos XIV skyriaus nuostatomis Sprendimų vykdymo instrukcijoje nustatyta tvarka.
 
-3. Hipoteka ar įkeitimu įkeisto turto išieškojimo metu įkeisto turto administravimas nustatomas antstolio patvarkymu. Šiuo atveju hipotekos ar įkeitimo turto administratorius veikia vadovaudamasis paprastąjį turto administravimą reglamentuojančiomis Civilinio kodekso nuostatomis ir turi paprastąjį turto administravimą atliekančio administratoriaus teises, pareigas ir atsakomybę.
+3. Skolininko turto administratorius veikia vadovaudamasis paprastąjį turto administravimą reglamentuojančiomis Civilinio kodekso nuostatomis ir turi paprastąjį turto administravimą atliekančio administratoriaus teises, pareigas ir atsakomybę.
 
-Straipsnio pakeitimai:
+ Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 [Nr. XI-1843](../pakeitimai/2011/XI-1843.md), 2011-12-22, Žin., 2012, Nr. 6-179 (2012-01-10)
+Straipsnio pakeitimai:
+[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
 LIII SKYRIUS
 IŠIEŠKOJIMO IŠ HIPOTEKA ĮKEISTO TURTO, ĮKEITIMU ĮKEISTO TURTO, IŠ DAIKTO SULAIKYMO TEISE SULAIKYTO DAIKTO YPATUMAI
@@ -10690,3 +10957,13 @@ Lietuvos Respublikos civilinio proceso kodekso pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-140](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29844
 Lietuvos Respublikos civilinio proceso kodekso 737, 738 ir 739 straipsnių pakeitimo įstatymo Nr. XII-2518 3 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-242](../pakeitimai/2017/XII-2751.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05913
+Lietuvos Respublikos civilinio proceso kodekso 83, 404, 407 ir 504 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-329](../pakeitimai/2017/XII-2751.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07552
+Lietuvos Respublikos civilinio proceso kodekso 1, 80, 423-2, 423-3 ir 423-7 straipsnių pakeitimo įstatymas
