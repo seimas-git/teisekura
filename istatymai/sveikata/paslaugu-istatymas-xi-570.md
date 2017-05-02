@@ -1,4 +1,4 @@
-LIETUVOS RESPUBLIKOS PASLAUGŲ ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2009, Nr. 153-6901, i. k. 1091010ISTA00XI-570
 
 LIETUVOS RESPUBLIKOS
 PASLAUGŲ
@@ -552,7 +552,7 @@ Lietuvos Respublikos Vyriausybė ir jos įgaliotos institucijos iki 2009 m. gruo
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
 Lietuvos Respublikos paslaugų įstatymo
 1 priedas
@@ -663,7 +663,9 @@ TEISĖS AKTUOSE NURODYTI DOKUMENTAI, KURIEMS NETAIKOMOS LIETUVOS RESPUBLIKOS PAS
 
 1. Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo 7 straipsnio 4 dalyje ir 46 straipsnyje nurodyti dokumentai.
 
-2. Lietuvos Respublikos viešųjų pirkimų įstatymo 33 straipsnio 3 dalyje, 34 ir 37 straipsniuose nurodyti dokumentai.
+2. Lietuvos Respublikos viešųjų pirkimų įstatymo 48 straipsnyje ir 51 straipsnio 2 ir 4 dalyse nurodyti dokumentai.
+Punkto pakeitimai:
+[Nr. XIII-332](../../pakeitimai/2017/XIII-332.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07555
 
 3. Lietuvos Respublikos advokatūros įstatymo 64 straipsnio 3 dalies 2 punkte nurodyti dokumentai.
 
@@ -679,3 +681,10 @@ Lietuvos Respublikos paslaugų įstatymo
 2006 m. gruodžio 12 d. Europos Parlamento ir Tarybos direktyva 2006/123/EB dėl paslaugų vidaus rinkoje (OL 2006 L 376, p. 36).
 
 _________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-332](../../pakeitimai/2017/XIII-332.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07555
+Lietuvos Respublikos paslaugų įstatymo Nr. XI-570 3 priedo pakeitimo įstatymas
