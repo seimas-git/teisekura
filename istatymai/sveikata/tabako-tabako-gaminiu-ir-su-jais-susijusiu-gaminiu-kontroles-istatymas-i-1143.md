@@ -261,7 +261,9 @@ Straipsnio pakeitimai:
 
 5 straipsnis. Tabako gaminių atitikties patvirtinimo dokumentai
 
-1. Kad tabako gaminiai atitinka teisės aktų nustatytus reikalavimus, įskaitant reikalavimus dėl dervų, nikotino ir anglies monoksido kiekio cigaretėse, turi būti patvirtinta Europos ekonominės erdvės susitarimo dalyvių ar Turkijos kompetentingų institucijų patvirtintose (akredituotose) bandymų laboratorijose atliktų bandymų pagrindu tabako gaminių gamintojo išduotais tabako gaminių atitiktį patvirtinančiais dokumentais.
+1. Kad tabako gaminiai atitinka nustatytus reikalavimus, įskaitant reikalavimus dėl dervų, nikotino ir anglies monoksido kiekio cigaretėse, turi būti patvirtinta Europos ekonominės erdvės susitarimo dalyvių ar Turkijos kompetentingų institucijų patvirtintose (akredituotose) bandymų laboratorijose atliktais bandymais. Tabako gaminių gamintojai ir importuotojai privalo turėti tabako gaminių atitiktį patvirtinančius dokumentus. Tabako gaminių importuotojams tabako gaminių atitiktį patvirtinančius dokumentus išduoda tabako gaminių gamintojai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-345](../../pakeitimai/2017/XIII-345.md), 2017-05-04, paskelbta TAR 2017-05-11, i. k. 2017-08030
 
 2. Tabako gaminių atitiktį patvirtinančių dokumentų, nurodytų šio straipsnio 1 dalyje, pateikimo tvarką ir reikalavimus nustato Lietuvos Respublikos Vyriausybės įgaliota institucija.
 
@@ -883,7 +885,9 @@ Straipsnio dalies pakeitimai:
 
 6) jeigu tabako gaminių ženklinimas neatitinka šiame Įstatyme ir kituose teisės aktuose nustatytų tabako gaminių ženklinimo reikalavimų;
 
-7) jeigu tabako gaminių atitiktis teisės aktuose nustatytiems reikalavimams nepatvirtinta šio įstatymo 5 straipsnyje nurodytais dokumentais ir tvarka;
+7) jeigu tabako gaminių gamintojų pagamintų ir tabako gaminių importuotojų importuotų tabako gaminių atitiktis nustatytiems reikalavimams nepatvirtinta šio įstatymo 5 straipsnyje nurodytais dokumentais ir tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-345](../../pakeitimai/2017/XIII-345.md), 2017-05-04, paskelbta TAR 2017-05-11, i. k. 2017-08030
 
 8) neturint tabako gaminių pardavimo ir (ar) laikymo vietoje arba jų gabenimo metu juridinę galią turinčių privalomų tų gaminių įsigijimą arba gabenimą patvirtinančių dokumentų egzemplioriaus.
 
@@ -1645,3 +1649,8 @@ Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kont
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-157](../../pakeitimai/2016/XIII-69.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29850
 Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 25 ir 27 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-345](../../pakeitimai/2017/XIII-345.md), 2017-05-04, paskelbta TAR 2017-05-11, i. k. 2017-08030
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 5 ir 14 straipsnių pakeitimo įstatymas
