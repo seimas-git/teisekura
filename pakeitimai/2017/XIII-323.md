@@ -1,0 +1,64 @@
+# Siūlomi pakeitimai XIII-323 — Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo Nr. VIII-371 4, 5, 10, 11, 13 ir 22 straipsnių pakeitimo įstatymas (+1 kiti aktai)
+
+| | |
+|---|---|
+| Būsena | Priimta |
+| Teisės aktas | [Viešųjų ir privačių interesų derinimo įstatymas (VIII-371)](../../istatymai/teisingumas/viesuju-ir-privaciu-interesu-derinimo-istatymas-viii-371.md) · [e-tar.lt](https://e-tar.lt/portal/lt/legalAct/TAR.C0E550D6ADF0) |
+| Pateikėjas | [Zenonas Streikus](../../nariai/S/zenonas-streikus.md), [Algis Strelčiūnas](../../nariai/S/algis-strelciunas.md) (Seimo narių grupė) |
+| Projektas užregistruotas | 2017-04-18 |
+| Priimta | 2017-05-11 |
+| Įsigaliojo (nauja suvestinė redakcija) | 2018-01-01 |
+| Šaka | `pakeitimai/XIII-323` |
+
+## XIII-323 (2017-04-27) — Lietuvos Respublikos viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo Nr. VIII-371 4, 5, 10, 11, 13 ir 22 straipsnių pakeitimo įstatymas · [e-tar.lt](https://e-tar.lt/portal/lt/legalAct/83a987b033f111e78397ae072f58c508)
+
+Rūšis: Įstatymas · priėmė: Lietuvos Respublikos Seimas · paskelbta TAR: 2017-05-08 · įsigalioja: 2018-01-01
+
+Projekto Nr. **XIIIP-309**
+
+**Pateikimas:**
+
+- 2017-04-18 · XIIIP-309(2) · [Zenonas Streikus](../../nariai/S/zenonas-streikus.md), [Algis Strelčiūnas](../../nariai/S/algis-strelciunas.md) · [e-seimas](https://e-seimas.lrs.lt/portal/legalAct/lt/TAK/f99dc920243a11e79f4996496b137f39)
+
+**Balsavimai:**
+
+| Data | Klausimas | Už | Prieš | Susilaikė | Rezultatas |
+|---|---|---:|---:|---:|---|
+| [2017-04-20 12:28](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=-61052) | dėl 1 straipsnio Z. Streikaus ir A. Strelčiūno pataisos, kuriai pritarė pagrindinis komitetas | 68 | 1 | 10 | pritarta |
+| [2017-04-20 12:29](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=-61052) | dėl 3 straipsnio Z. Streikaus ir A. Strelčiūno pataisos, kuriai pritarė pagrindinis komitetas | 69 | 0 | 8 | pritarta |
+| [2017-04-20 12:31](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=-61052) | dėl pritarimo po svarstymo | 79 | 0 | 3 | pritarta |
+| [2017-04-27 11:18](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=-61274) | dėl įstatymo priėmimo | 83 | 0 | 0 | pritarta |
+
+<details><summary>Kaip balsavo Seimo nariai (priėmimo balsavimas)</summary>
+
+**Už (83):** [Agnė Širinskienė](../../nariai/S/agne-sirinskiene.md), [Algimantas Dumbrava](../../nariai/D/algimantas-dumbrava.md), [Algirdas Sysas](../../nariai/S/algirdas-sysas.md), [Algis Strelčiūnas](../../nariai/S/algis-strelciunas.md), [Andrius Palionis](../../nariai/P/andrius-palionis.md), [Arvydas Anušauskas](../../nariai/A/arvydas-anusauskas.md), [Arvydas Nekrošius](../../nariai/N/arvydas-nekrosius.md), [Arūnas Gumuliauskas](../../nariai/G/arunas-gumuliauskas.md), [Asta Kubilienė](../../nariai/K/asta-kubiliene.md), [Audrys Šimas](../../nariai/S/audrys-simas.md), [Aurimas Gaidžiūnas](../../nariai/G/aurimas-gaidziunas.md), [Aušra Papirtienė](../../nariai/P/ausra-papirtiene.md), [Aušrinė Armonaitė](../../nariai/A/ausrine-armonaite.md), [Aušrinė Norkienė](../../nariai/N/ausrine-norkiene.md), [Bronislovas Matelis](../../nariai/M/bronislovas-matelis.md), [Dainius Gaižauskas](../../nariai/G/dainius-gaizauskas.md), [Dainius Kepenis](../../nariai/K/dainius-kepenis.md), [Dainius Kreivys](../../nariai/K/dainius-kreivys.md), [Darius Kaminskas](../../nariai/K/darius-kaminskas.md), [Edmundas Pupinis](../../nariai/P/edmundas-pupinis.md), [Eugenijus Gentvilas](../../nariai/G/eugenijus-gentvilas.md), [Eugenijus Jovaiša](../../nariai/J/eugenijus-jovaisa.md), [Gabrielius Landsbergis](../../nariai/L/gabrielius-landsbergis.md), [Gediminas Vasiliauskas](../../nariai/V/gediminas-vasiliauskas.md), [Gintaras Steponavičius](../../nariai/S/gintaras-steponavicius.md), [Gintaras Vaičekauskas](../../nariai/V/gintaras-vaicekauskas.md), [Gintarė Skaistė](../../nariai/S/gintare-skaiste.md), [Gintautas Kindurys](../../nariai/K/gintautas-kindurys.md), [Guoda Burokienė](../../nariai/B/guoda-burokiene.md), [Ingrida Šimonytė](../../nariai/S/ingrida-simonyte.md), [Irena Šiaulienė](../../nariai/S/irena-siauliene.md), [Jaroslaw Narkiewicz](../../nariai/N/jaroslaw-narkiewicz.md), [Jonas Liesys](../../nariai/L/jonas-liesys.md), [Jonas Varkalys](../../nariai/V/jonas-varkalys.md), [Julius Sabatauskas](../../nariai/S/julius-sabatauskas.md), [Juozas Baublys](../../nariai/B/juozas-baublys.md), [Juozas Rimkus](../../nariai/R/juozas-rimkus.md), [Jurgis Razma](../../nariai/R/jurgis-razma.md), [Kęstutis Bacvinka](../../nariai/B/kestutis-bacvinka.md), [Kęstutis Bartkevičius](../../nariai/B/kestutis-bartkevicius.md), [Kęstutis Pūkas](../../nariai/P/kestutis-pukas.md), [Kęstutis Smirnovas](../../nariai/S/kestutis-smirnovas.md), [Laimutė Matkevičienė](../../nariai/M/laimute-matkeviciene.md), [Lauras Stacevičius](../../nariai/S/lauras-stacevicius.md), [Laurynas Kasčiūnas](../../nariai/K/laurynas-kasciunas.md), [Leonard Talmont](../../nariai/T/leonard-talmont.md), [Levutė Staniuvienė](../../nariai/S/levute-staniuviene.md), [Mantas Adomėnas](../../nariai/A/mantas-adomenas.md), [Mykolas Majauskas](../../nariai/M/mykolas-majauskas.md), [Paulius Saudargas](../../nariai/S/paulius-saudargas.md), [Petras Gražulis](../../nariai/G/petras-grazulis.md), [Petras Nevulis](../../nariai/N/petras-nevulis.md), [Petras Valiūnas](../../nariai/V/petras-valiunas.md), [Radvilė Morkūnaitė Mikulėnienė](../../nariai/M/radvile-morkunaite-mikuleniene.md), [Raimundas Martinėlis](../../nariai/M/raimundas-martinelis.md), [Ramūnas Karbauskis](../../nariai/K/ramunas-karbauskis.md), [Rasa Budbergytė](../../nariai/B/rasa-budbergyte.md), [Rima Baškienė](../../nariai/B/rima-baskiene.md), [Rimantas Jonas Dagys](../../nariai/D/rimantas-jonas-dagys.md), [Rimantas Sinkevičius](../../nariai/S/rimantas-sinkevicius.md), [Rimas Andrikis](../../nariai/A/rimas-andrikis.md), [Ričardas Juška](../../nariai/J/ricardas-juska.md), [Robertas Šarknickas](../../nariai/S/robertas-sarknickas.md), [Rūta Miliūtė](../../nariai/M/ruta-miliute.md), [Sergejus Jovaiša](../../nariai/J/sergejus-jovaisa.md), [Simonas Gentvilas](../../nariai/G/simonas-gentvilas.md), [Stasys Šedbaras](../../nariai/S/stasys-sedbaras.md), [Tadas Langaitis](../../nariai/L/tadas-langaitis.md), [Tomas Tomilinas](../../nariai/T/tomas-tomilinas.md), [Valentinas Bukauskas](../../nariai/B/valentinas-bukauskas.md), [Vanda Kravčionok](../../nariai/K/vanda-kravcionok.md), [Vida Ačienė](../../nariai/A/vida-aciene.md), [Viktoras Pranckietis](../../nariai/P/viktoras-pranckietis.md), [Viktorija Čmilytė Nielsen](../../nariai/C/viktorija-cmilyte-nielsen.md), [Virginija Vingrienė](../../nariai/V/virginija-vingriene.md), [Virginijus Sinkevičius](../../nariai/S/virginijus-sinkevicius.md), [Vitalijus Gailius](../../nariai/G/vitalijus-gailius.md), [Vytautas Kamblevičius](../../nariai/K/vytautas-kamblevicius.md), [Vytautas Kernagis](../../nariai/K/vytautas-kernagis.md), [Vytautas Rastenis](../../nariai/R/vytautas-rastenis.md), [Zbignev Jedinskij](../../nariai/J/zbignev-jedinskij.md), [Zenonas Streikus](../../nariai/S/zenonas-streikus.md), [Česlav Olševski](../../nariai/O/ceslav-olsevski.md)
+
+**Prieš (0):** —
+
+**Susilaikė (0):** —
+
+</details>
+
+## XIII-366 (2017-05-11) — Lietuvos Respublikos viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo Nr. VIII-371 4, 10 ir 13 straipsnių pakeitimo įstatymas · [e-tar.lt](https://e-tar.lt/portal/lt/legalAct/0bb27f30407811e7b66ae890e1368363)
+
+Rūšis: Įstatymas · priėmė: Lietuvos Respublikos Seimas · paskelbta TAR: 2017-05-24 · įsigalioja: 2018-01-01
+
+Projekto Nr. **XIIIP-503**
+
+**Balsavimai:**
+
+| Data | Klausimas | Už | Prieš | Susilaikė | Rezultatas |
+|---|---|---:|---:|---:|---|
+| [2017-04-04 16:27](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=-60746) | dėl pritarimo po pateikimo | 79 | 1 | 11 | pritarta |
+| [2017-05-04 11:21](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=-61527) | šiam projektui po svarstymo Seimo posėdyje. | — | — | — | pritarta |
+| [2017-05-11 12:07](https://www.lrs.lt/sip/portal.show?p_r=37067&p_k=1&p_a=sale_klaus_detaliau&p_kl_stad_id=-61780) | dėl įstatymo priėmimo | 76 | 0 | 0 | pritarta |
+
+<details><summary>Kaip balsavo Seimo nariai (priėmimo balsavimas)</summary>
+
+**Už (76):** [Agnė Bilotaitė](../../nariai/B/agne-bilotaite.md), [Algimantas Dumbrava](../../nariai/D/algimantas-dumbrava.md), [Andriejus Stančikas](../../nariai/S/andriejus-stancikas.md), [Andrius Palionis](../../nariai/P/andrius-palionis.md), [Antanas Baura](../../nariai/B/antanas-baura.md), [Artūras Skardžius](../../nariai/S/arturas-skardzius.md), [Arvydas Nekrošius](../../nariai/N/arvydas-nekrosius.md), [Arūnas Gumuliauskas](../../nariai/G/arunas-gumuliauskas.md), [Asta Kubilienė](../../nariai/K/asta-kubiliene.md), [Audronius Ažubalis](../../nariai/A/audronius-azubalis.md), [Audrys Šimas](../../nariai/S/audrys-simas.md), [Aušra Papirtienė](../../nariai/P/ausra-papirtiene.md), [Aušrinė Armonaitė](../../nariai/A/ausrine-armonaite.md), [Aušrinė Norkienė](../../nariai/N/ausrine-norkiene.md), [Bronius Markauskas](../../nariai/M/bronius-markauskas.md), [Dainius Gaižauskas](../../nariai/G/dainius-gaizauskas.md), [Dainius Kepenis](../../nariai/K/dainius-kepenis.md), [Dainius Kreivys](../../nariai/K/dainius-kreivys.md), [Darius Kaminskas](../../nariai/K/darius-kaminskas.md), [Dovilė Šakalienė](../../nariai/S/dovile-sakaliene.md), [Egidijus Vareikis](../../nariai/V/egidijus-vareikis.md), [Eugenijus Gentvilas](../../nariai/G/eugenijus-gentvilas.md), [Eugenijus Jovaiša](../../nariai/J/eugenijus-jovaisa.md), [Gabrielius Landsbergis](../../nariai/L/gabrielius-landsbergis.md), [Gediminas Vasiliauskas](../../nariai/V/gediminas-vasiliauskas.md), [Gintaras Steponavičius](../../nariai/S/gintaras-steponavicius.md), [Gintaras Vaičekauskas](../../nariai/V/gintaras-vaicekauskas.md), [Gintarė Skaistė](../../nariai/S/gintare-skaiste.md), [Gintautas Kindurys](../../nariai/K/gintautas-kindurys.md), [Guoda Burokienė](../../nariai/B/guoda-burokiene.md), [Ingrida Šimonytė](../../nariai/S/ingrida-simonyte.md), [Jonas Liesys](../../nariai/L/jonas-liesys.md), [Juozas Baublys](../../nariai/B/juozas-baublys.md), [Juozas Bernatonis](../../nariai/B/juozas-bernatonis.md), [Juozas Imbrasas](../../nariai/I/juozas-imbrasas.md), [Juozas Rimkus](../../nariai/R/juozas-rimkus.md), [Jurgis Razma](../../nariai/R/jurgis-razma.md), [Justas Džiugelis](../../nariai/D/justas-dziugelis.md), [Kęstutis Bacvinka](../../nariai/B/kestutis-bacvinka.md), [Kęstutis Bartkevičius](../../nariai/B/kestutis-bartkevicius.md), [Kęstutis Pūkas](../../nariai/P/kestutis-pukas.md), [Kęstutis Smirnovas](../../nariai/S/kestutis-smirnovas.md), [Laimutė Matkevičienė](../../nariai/M/laimute-matkeviciene.md), [Lauras Stacevičius](../../nariai/S/lauras-stacevicius.md), [Leonard Talmont](../../nariai/T/leonard-talmont.md), [Levutė Staniuvienė](../../nariai/S/levute-staniuviene.md), [Linas Balsys](../../nariai/B/linas-balsys.md), [Mantas Adomėnas](../../nariai/A/mantas-adomenas.md), [Michal Mackevič](../../nariai/M/michal-mackevic.md), [Monika Navickienė](../../nariai/N/monika-navickiene.md), [Naglis Puteikis](../../nariai/P/naglis-puteikis.md), [Petras Nevulis](../../nariai/N/petras-nevulis.md), [Petras Valiūnas](../../nariai/V/petras-valiunas.md), [Petras Čimbaras](../../nariai/C/petras-cimbaras.md), [Radvilė Morkūnaitė Mikulėnienė](../../nariai/M/radvile-morkunaite-mikuleniene.md), [Raimundas Martinėlis](../../nariai/M/raimundas-martinelis.md), [Raminta Popovienė](../../nariai/P/raminta-popoviene.md), [Ramūnas Karbauskis](../../nariai/K/ramunas-karbauskis.md), [Rima Baškienė](../../nariai/B/rima-baskiene.md), [Rimantė Šalaševičiūtė](../../nariai/S/rimante-salaseviciute.md), [Rita Tamašunienė](../../nariai/T/rita-tamasuniene.md), [Robertas Šarknickas](../../nariai/S/robertas-sarknickas.md), [Sergejus Jovaiša](../../nariai/J/sergejus-jovaisa.md), [Simonas Gentvilas](../../nariai/G/simonas-gentvilas.md), [Stasys Tumėnas](../../nariai/T/stasys-tumenas.md), [Stasys Šedbaras](../../nariai/S/stasys-sedbaras.md), [Tomas Tomilinas](../../nariai/T/tomas-tomilinas.md), [Valius Ąžuolas](../../nariai/A/valius-azuolas.md), [Vanda Kravčionok](../../nariai/K/vanda-kravcionok.md), [Vida Ačienė](../../nariai/A/vida-aciene.md), [Viktorija Čmilytė Nielsen](../../nariai/C/viktorija-cmilyte-nielsen.md), [Virgilijus Alekna](../../nariai/A/virgilijus-alekna.md), [Vytautas Kamblevičius](../../nariai/K/vytautas-kamblevicius.md), [Vytautas Rastenis](../../nariai/R/vytautas-rastenis.md), [Zbignev Jedinskij](../../nariai/J/zbignev-jedinskij.md), [Zenonas Streikus](../../nariai/S/zenonas-streikus.md)
+
+**Prieš (0):** —
+
+**Susilaikė (0):** —
+
+</details>
