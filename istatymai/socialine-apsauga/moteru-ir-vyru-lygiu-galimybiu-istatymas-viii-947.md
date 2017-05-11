@@ -68,7 +68,9 @@ MOTERŲ IR VYRŲ LYGIŲ TEISIŲ ĮGYVENDINIMAS
 
 4) užtikrinti moterims ir vyrams vienodas sąlygas vertinant žinias;
 
-5) imtis priemonių, kad švietimo įstaigų, mokslo ir studijų institucijų mokiniai, studentai ir darbuotojai nepatirtų seksualinio priekabiavimo;
+5) užtikrinti, kad švietimo įstaigų, mokslo ir studijų institucijų mokiniai, studentai ir darbuotojai nepatirtų seksualinio priekabiavimo;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-364](../../pakeitimai/2017/XIII-364.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08723
 
 6) imtis priemonių, kad švietimo įstaigų, mokslo ir studijų institucijų mokiniai, studentai ar darbuotojai, liudijantys ar teikiantys paaiškinimus dėl diskriminacijos, būtų apsaugoti nuo priešiško elgesio, neigiamų pasekmių ir kitokio persekiojimo, kai reaguojama į skundą arba į kitą teisinę procedūrą dėl diskriminacijos.
 
@@ -84,7 +86,9 @@ MOTERŲ IR VYRŲ LYGIŲ TEISIŲ ĮGYVENDINIMAS
 
 3) už tokį patį ar vienodos vertės darbą mokėti vienodą darbo užmokestį, įskaitant visus papildomus uždarbius, bet kokiu būdu darbdavio arba darbdavio atstovo išmokamus darbuotojui už jo atliktą darbą;
 
-4) imtis priemonių, kad darbuotojas nepatirtų priekabiavimo ir seksualinio priekabiavimo;
+4) užtikrinti, kad siekiantis įsidarbinti asmuo ar darbuotojas nepatirtų priekabiavimo ir seksualinio priekabiavimo;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-364](../../pakeitimai/2017/XIII-364.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08723
 
 5) imtis priemonių, kad darbuotojas, darbuotojo atstovas, darbuotojas, liudijantis ar teikiantis paaiškinimus dėl diskriminacijos, būtų apsaugoti nuo priešiško elgesio, neigiamų pasekmių ir kitokio persekiojimo, kai reaguojama į skundą arba į kitą teisinę procedūrą dėl diskriminacijos.
 
@@ -151,7 +155,9 @@ Darbdavio arba darbdavio atstovo veiksmai yra pripažįstami pažeidžiančiais 
 
 4) persekioja darbuotoją, darbuotojo atstovą, darbuotoją, liudijantį ar teikiantį paaiškinimus dėl skundo arba dėl kitos teisinės procedūros dėl diskriminacijos;
 
-5) nesiima priemonių, kad darbuotojas nepatirtų priekabiavimo ir seksualinio priekabiavimo.
+5) neužtikrina, kad siekiantis įsidarbinti asmuo ar darbuotojas nepatirtų priekabiavimo ir seksualinio priekabiavimo.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-364](../../pakeitimai/2017/XIII-364.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08723
 
 12 straipsnis. Moterų ir vyrų lygias teises pažeidžiantys švietimo įstaigų, mokslo ir studijų institucijų veiksmai
 
@@ -352,3 +358,8 @@ Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo Nr. VIII-947 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2767](../../pakeitimai/2016/XII-2729.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26966
 Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo Nr. VIII-947 pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-364](../../pakeitimai/2017/XIII-364.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08723
+Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo Nr. VIII-947 5, 6 ir 11 straipsnių pakeitimo įstatymas
