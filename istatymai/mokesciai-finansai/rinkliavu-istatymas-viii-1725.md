@@ -214,7 +214,9 @@ Straipsnio pakeitimai:
 
 2) jeigu paslaugos nesuteikiamos.
 
-2. Valstybės rinkliava grąžinama, jeigu prašymas dėl jos grąžinimo vietos mokesčio administratoriui pateiktas per Mokesčių administravimo įstatyme nustatytą terminą.
+2. Valstybės rinkliava grąžinama, jeigu prašymas dėl jos grąžinimo vietos mokesčio administratoriui pateiktas per Lietuvos Respublikos mokesčių administravimo įstatyme (toliau – Mokesčių administravimo įstatymas) nustatytą terminą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 3. Valstybės rinkliavos grąžinimo tvarką nustato Vyriausybė.
 
@@ -239,13 +241,18 @@ VIETINĖS RINKLIAVOS
 Straipsnio punkto pakeitimai:
 [Nr. XII-1970](../../pakeitimai/2015/XII-1970.md), 2015-10-20, paskelbta TAR 2015-10-30, i. k. 2015-17123
 
-7) gyvūnų (šunų, kačių) registravimą ir laikymą daugiabučiuose namuose;
+7) gyvūnų (šunų, kačių) laikymą daugiabučiuose namuose;
+TAR pastaba. 11 straipsnio 1 dalies 7 punkto nuostatos galioja iki 2017-12-31.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 8) komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų tvarkymą;
 
 9) leidimo įrengti laikinus kilnojamus įrenginius savivaldybės teritorijoje (išskyrus prie valstybinės reikšmės kelių, privačiuose ir išnuomotuose valstybinės žemės sklypuose) išdavimą;
 
-10) leidimo pardavinėti I, II ir TO klasės civilines pirotechnikos priemones išdavimą;
+10) neteko galios nuo 2017-05-31;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 11) naudojimąsi gyvenamųjų vietovių viešąja turizmo ir poilsio infrastruktūra, kaip ji apibrėžta Lietuvos Respublikos turizmo įstatyme, išskyrus vaikus iki 18 metų.
 Straipsnio punkto pakeitimai:
@@ -293,9 +300,10 @@ RINKLIAVŲ RINKIMO KONTROLĖ IR ATSAKOMYBĖ
 
 14 straipsnis. Rinkliavų rinkimo kontrolė
 
-1. Valstybės rinkliavų rinkimą kontroliuoja Valstybinė mokesčių inspekcija, Valstybės kontrolė, o vietinių rinkliavų rinkimą – savivaldybės, nustačiusios vietinę rinkliavą, kontrolierius (savivaldybės kontrolės ir audito tarnyba).
+1. Valstybės rinkliavų rinkimą kontroliuoja mokesčių administratorius, Valstybės kontrolė, o vietinių rinkliavų rinkimą – savivaldybės, nustačiusios vietinę rinkliavą, kontrolierius (savivaldybės kontrolės ir audito tarnyba).
 Straipsnio dalies pakeitimai:
 [Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 2. Jeigu patikrinimo metu nustatyta, kad valstybės rinkliavos buvo paimta per mažai arba ji iš viso nebuvo paimta, tai trūkstama arba visa valstybės rinkliavos suma išieškoma į atitinkamą biudžetą iš institucijos, dėl kurios kaltės paimta per maža arba visai nepaimta valstybės rinkliava, Mokesčių administravimo įstatymo nustatyta tvarka. Institucijai žalą atlygina atsakingi valstybės tarnautojai įstatymų nustatyta tvarka.
 
@@ -493,3 +501,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6 straipsnio pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-200](../../pakeitimai/2017/XIII-200.md), 2017-01-17, paskelbta TAR 2017-01-24, i. k. 2017-01327
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 2  straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 5, 6, 9, 10, 11, 12, 13, 14, 15 straipsnių ir IV skyriaus pavadinimo pakeitimo įstatymas
