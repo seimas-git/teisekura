@@ -140,7 +140,9 @@ Bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į socialin�
 
 2. Bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui, pagal šio straipsnio 1 dalį turintiems teisę į kompensacijas, kompensacijos skiriamos, jeigu laikotarpiu, už kurį kompensacijos apskaičiuojamos:
 
-1) būsto šildymo išlaidos, kai naudingasis būsto plotas ir atskirų energijos ar kuro rūšių sąnaudos būstui šildyti ne didesni už šio įstatymo 12 straipsnyje nustatytus normatyvus, viršija 20 procentų skirtumo tarp bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų ir valstybės remiamų pajamų bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui dydžio arba (ir)
+1) būsto šildymo išlaidos, kai naudingasis būsto plotas ir atskirų energijos ar kuro rūšių sąnaudos būstui šildyti ne didesni už šio įstatymo 12 straipsnyje nustatytus normatyvus, viršija 10 procentų skirtumo tarp bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų ir valstybės remiamų pajamų bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui dydžio arba (ir)
+Straipsnio punkto pakeitimai:
+[Nr. XIII-373](../../pakeitimai/2017/XIII-145.md), 2017-05-23, paskelbta TAR 2017-05-31, i. k. 2017-09277
 
 2) geriamojo vandens, kurio kiekis ne didesnis už šio įstatymo 12 straipsnyje nustatytą normatyvą, išlaidos viršija 2 procentus bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų, arba (ir)
 
@@ -287,7 +289,9 @@ Straipsnio pakeitimai:
 
 1. Bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui kompensuojama:
 
-1) šildymo sezono metu – būsto šildymo išlaidų, kai naudingasis būsto plotas ir atskirų energijos ar kuro rūšių sąnaudos būstui šildyti ne didesni už šio įstatymo 12 straipsnyje nustatytus normatyvus, dalis, viršijanti 20 procentų skirtumo tarp bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų ir valstybės remiamų pajamų bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui dydžio;
+1) šildymo sezono metu – būsto šildymo išlaidų, kai naudingasis būsto plotas ir atskirų energijos ar kuro rūšių sąnaudos būstui šildyti ne didesni už šio įstatymo 12 straipsnyje nustatytus normatyvus, dalis, viršijanti 10 procentų skirtumo tarp bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų ir valstybės remiamų pajamų bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui dydžio;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-373](../../pakeitimai/2017/XIII-145.md), 2017-05-23, paskelbta TAR 2017-05-31, i. k. 2017-09277
 
 2) geriamojo vandens, kurio kiekis ne didesnis už šio įstatymo 12 straipsnyje nustatytą normatyvą, išlaidų dalis, viršijanti 2 procentus bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų;
 
@@ -990,3 +994,13 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2519](../../pakeitimai/2016/XII-2124.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20653
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 8, 10 ir 17 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-145](../../pakeitimai/2017/XIII-145.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29779
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 8, 10 ir 17 straipsnių pakeitimo įstatymo Nr. XII-2519 2, 3 ir 4 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-373](../../pakeitimai/2017/XIII-145.md), 2017-05-23, paskelbta TAR 2017-05-31, i. k. 2017-09277
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 7 ir 11 straipsnių pakeitimo įstatymas
