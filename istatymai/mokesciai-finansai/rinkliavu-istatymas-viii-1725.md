@@ -54,22 +54,30 @@ Nr. IX-435, 2001-07-10, Žin., 2001, Nr. 62-2233 (2001-07-18)
 
 5 straipsnis. Valstybės rinkliavos dydžiai
 
-1. Valstybės rinkliava yra ne didesnė kaip 80 000 eurų ir apskaičiuojama atsižvelgiant į paslaugos suteikimo išlaidas, kurias sudaro išlaidos:
+1. Valstybės rinkliava yra ne mažesnė kaip vienas euras ir ne didesnė kaip 80 000 eurų ir apskaičiuojama atsižvelgiant į paslaugos suteikimo išlaidas, kurias sudaro išlaidos:
+Straipsnio dalies pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 1) darbui, susijusiam su paslaugos suteikimu, apmokėti;
 
 2) juridinę galią turinčio dokumento blankui pagaminti;
 
-3) teisės aktų nustatytų reikalavimų įvykdymui patikrinti.
+3) teisės aktų nustatytų reikalavimų įvykdymui patikrinti;
+
+4) institucijos teikiamą paslaugą reglamentuojančiame Europos Sąjungos reglamente nustatytos kitos išlaidos.
+Papildyta straipsnio punktu:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 2. Konkrečius valstybės rinkliavos dydžius, atsižvelgdama į šio straipsnio 1 dalį, apskaičiuoja Vyriausybė. Kai apskaičiuoti valstybės rinkliavos dydžiai yra lygūs arba didesni kaip 10 eurų, jie nurodomi eurais be centų. Kai apskaičiuoti valstybės rinkliavos dydžiai yra ne didesni kaip 10 eurų, jie nurodomi eurais su centais, vieno skaitmens po kablelio tikslumu.
 
 3. Kalendoriniams metams pasibaigus, Vyriausybė, atsižvelgdama į faktišką paslaugų teikimo išlaidų padidėjimą ar sumažėjimą, perskaičiuoja ir patikslina valstybės rinkliavos dydžius ir dėl to priima nutarimą. Patikslinti valstybės rinkliavos dydžiai įsigalioja nuo einamųjų kalendorinių metų liepos 1 dienos.
 
-4. Valstybės rinkliava mokama eurais iki institucijų teikiamų paslaugų suteikimo ir yra mokėjimo dieną galiojančio dydžio.
+4. Neteko galios nuo 2017-11-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
+
 Straipsnio pakeitimai:
 [Nr. X-1277](../../pakeitimai/2007/X-1277.md), 2007-09-18, Žin., 2007, Nr. 101-4107 (2007-09-27)
-
 Straipsnio pakeitimai:
 [Nr. XII-1128](../../pakeitimai/2014/XII-1128.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13616
 
@@ -151,7 +159,11 @@ Straipsnio punkto pakeitimai:
 
 27) Šengeno vizų išdavimą asmenims, nurodytiems Reglamento (EB) Nr. 810/2009 16 straipsnio 5 dalies c punkte, kai Europos Sąjungos valstybės narės, vykdydamos bendradarbiavimą Šengeno klausimais vietos lygiu, numatytą Reglamente (EB) Nr. 810/2009, yra priėmusios sprendimą neimti valstybės rinkliavos;
 
-28) išduotų Šengeno vizų galiojimo laiko ir (arba) buvimo trukmės pratęsimą asmenims, nurodytiems Reglamento (EB) Nr. 810/2009 33 straipsnio 1 dalyje.
+28) išduotų Šengeno vizų galiojimo laiko ir (arba) buvimo trukmės pratęsimą asmenims, nurodytiems Reglamento (EB) Nr. 810/2009 33 straipsnio 1 dalyje;
+
+29) profesinės kvalifikacijos pripažinimą asmenims, kvalifikaciją įgijusiems kitoje Europos Sąjungos valstybėje narėje, Europos ekonominės erdvės valstybėje (Islandijos Respublikoje, Lichtenšteino Kunigaikštystėje, Norvegijos Karalystėje) arba Šveicarijos Konfederacijoje ir siekiantiems įsisteigti ar laikinai ir kartais teikti paslaugas Lietuvos Respublikoje pagal reglamentuojamą profesiją, remiantis Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymu.
+Papildyta straipsnio punktu:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 Straipsnio pakeitimai:
 [Nr. IX-1077](../../pakeitimai/2002/IX-1077.md), 2002-09-17, Žin., 2002, Nr. 95-4086 (2002-10-02)
@@ -197,14 +209,20 @@ Tais atvejais, kai pariteto pagrindais, taip pat kai tai būtina įgyvendinant L
 Straipsnio pakeitimai:
 [Nr. XI-1462](../../pakeitimai/2011/XI-1462.md), 2011-06-20, Žin., 2011, Nr. 78-3801 (2011-06-30)
 
-9 straipsnis. Valstybės rinkliavos mokėjimas
+9 straipsnis. Valstybės rinkliavos mokėjimo tvarka
 
-1. Valstybės rinkliavos mokėjimo tvarką nustato Vyriausybė.
+1. Valstybės rinkliava yra mokėjimo dieną galiojančio dydžio ir mokama iki institucijų teikiamų paslaugų suteikimo momento, išskyrus šio straipsnio 2 ir 3 dalyse nurodytus atvejus.
 
-2. Neteko galios (2002-05-04).
+2. Kai įstatymuose, Europos Sąjungos reglamentuose ar sprendimuose, reglamentuojančiuose dokumento (leidimo, licencijos, liudijimo, teikimo, atestato, sprendimo, sertifikato, pažymėjimo ar panašiai), reikalingo tam tikrai ūkinei veiklai pradėti ar vykdyti, išdavimą, įrašymą ar įsirašymą į sąrašą, registrą ar valstybės informacinę sistemą, kuriuo įgyjama teisė pradėti ar vykdyti tam tikrą ūkinę veiklą, privalomą informacijos pateikimą prieš pradedant teisėtai vykdyti ūkinę veiklą, taip pat kitokį leidimo vykdyti ūkinę veiklą suteikimą (toliau – leidimas vykdyti ūkinę veiklą), nustatyta, kad leidimas vykdyti ūkinę veiklą laikomas išduotu asmeniui kitą dieną nuo pranešimo ar kito dokumento apie ketinimą vykdyti veiklą (toliau – pranešimas) pateikimo institucijai dienos arba nuo pranešime nurodytos dienos, jeigu ji yra vėlesnė negu pranešimo pateikimo institucijai diena, valstybės rinkliava turi būti sumokama iki pranešimo pateikimo momento.
+
+3. Kai pagal institucijų teikiamas paslaugas reglamentuojančius įstatymus, Europos Sąjungos reglamentus ar sprendimus valstybės rinkliavos dydis yra apskaičiuojamas tik suteikus paslaugą, valstybės rinkliava sumokama per 10 darbo dienų nuo institucijos pranešimo ar kito dokumento, kuriame nurodytas valstybės rinkliavos dydis, išsiuntimo asmeniui dienos.
+
+4. Valstybės rinkliavos mokėjimo tvarką nustato Vyriausybė.
 
 Straipsnio pakeitimai:
 [Nr. IX-847](../../pakeitimai/2002/IX-847.md), 2002-04-18, Žin., 2002, Nr. 45-1705 (2002-05-04)
+Straipsnio pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 10 straipsnis. Valstybės rinkliavos grąžinimas
 
@@ -268,19 +286,26 @@ Straipsnio pakeitimai:
 
 12 straipsnis. Vietinių rinkliavų nustatymas
 
-Savivaldybės taryba savo sprendimu:
+Savivaldybės taryba savo sprendimu tvirtina vietinės rinkliavos nuostatus, kuriuose nustato:
 
-1) nustato vietinę rinkliavą;
+1) vietinės rinkliavos dydį;
 
-2) tvirtina vietinės rinkliavos nuostatus;
+2) vietinės rinkliavos mokėjimo tvarką;
 
-3) nustato lengvatas vietinių rinkliavų mokėtojams;
+3) vietinės rinkliavos lengvatas;
 
-4) nustato vietinės rinkliavos grąžinimo atvejus.
+4) vietinės rinkliavos grąžinimo atvejus;
+
+5) delspinigių dydį, jų apskaičiavimo, mokėjimo tvarką ir atleidimo nuo delspinigių atvejus.
+
+Straipsnio pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 13 straipsnis. Vietinių rinkliavų dydžiai
 
-1. Vietinės rinkliavos dydis nustatomas vietinės rinkliavos nuostatuose.
+1. Neteko galios nuo 2017-11-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 2. Vietinės rinkliavos dydis nustatomas eurais be centų, kai vietinės rinkliavos dydis yra lygus arba didesnis kaip 10 eurų. Kai vietinės rinkliavos dydis yra ne didesnis kaip 10 eurų, jis nustatomas eurais su centais, vieno skaitmens po kablelio tikslumu.
 Straipsnio dalies pakeitimai:
@@ -296,7 +321,9 @@ Papildyta straipsniu:
 [Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
 
 IV SKYRIUS
-RINKLIAVŲ RINKIMO KONTROLĖ IR ATSAKOMYBĖ
+RINKLIAVŲ RINKIMO KONTROLĖ IR RINKLIAVŲ MOKĖJIMO TVARKOS PAŽEIDIMO TEISINĖS PASEKMĖS
+Pakeistas skyriaus pavadinimas:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 14 straipsnis. Rinkliavų rinkimo kontrolė
 
@@ -307,9 +334,26 @@ Straipsnio dalies pakeitimai:
 
 2. Jeigu patikrinimo metu nustatyta, kad valstybės rinkliavos buvo paimta per mažai arba ji iš viso nebuvo paimta, tai trūkstama arba visa valstybės rinkliavos suma išieškoma į atitinkamą biudžetą iš institucijos, dėl kurios kaltės paimta per maža arba visai nepaimta valstybės rinkliava, Mokesčių administravimo įstatymo nustatyta tvarka. Institucijai žalą atlygina atsakingi valstybės tarnautojai įstatymų nustatyta tvarka.
 
-15 straipsnis. Atsakomybė už rinkliavų rinkimo tvarkos pažeidimus
+3. Institucijos, teikiančios paslaugas, už kurias valstybės rinkliava mokama šio įstatymo 9 straipsnio 3 dalyje nurodytu terminu, keičiasi su centriniu mokesčių administratoriumi informacija, būtina valstybės rinkliavai administruoti.
+Papildyta straipsnio dalimi:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
-Asmenys, pažeidę šį įstatymą ar su juo susijusius kitus teisės aktus, atsako įstatymų nustatyta tvarka.
+15 straipsnis. Rinkliavų mokėjimo tvarkos pažeidimo teisinės pasekmės
+
+1. Jeigu asmuo nesumoka valstybės rinkliavos šio įstatymo 9 straipsnio 1 dalyje nurodytu terminu arba vietinės rinkliavos iki šio įstatymo 11 straipsnio 1 dalyje nurodytų leidimų (toliau – leidimas) išdavimo momento, jei vietinės rinkliavos nuostatuose nustatyta, kad vietinė rinkliava už leidimo išdavimą turi būti sumokėta iki leidimo išdavimo, institucija atsisako suteikti paslaugą.
+
+2. Jeigu asmuo nesumoka valstybės rinkliavos šio įstatymo 9 straipsnio 2 dalyje nurodytu terminu arba vietinės rinkliavos po leidimo išdavimo per vietinės rinkliavos nuostatuose nustatytą terminą, jei vietinės rinkliavos nuostatuose nustatyta, kad vietinė rinkliava už leidimo išdavimą mokama po leidimo išdavimo:
+
+1) teisės aktų, reglamentuojančių leidimo vykdyti ūkinę veiklą išdavimą, nustatyta tvarka leidimo vykdyti ūkinę veiklą, už kurios išdavimą imama valstybės rinkliava, galiojimas sustabdomas, kol bus sumokėta valstybės rinkliava;
+
+2) teisės aktų, reglamentuojančių leidimo išdavimą, nustatyta tvarka leidimo, už kurio išdavimą imama vietinė rinkliava, galiojimas stabdomas, kol bus sumokėta vietinė rinkliava, išskyrus atvejus, kai leidimo galiojimo sustabdymas nėra taikomas; šiuo atveju vietinės rinkliavos nesumokėjus per institucijos nurodytą terminą, kuris negali būti trumpesnis kaip 5 darbo dienos nuo įspėjimo apie galimą leidimo galiojimo panaikinimą gavimo dienos, leidimo galiojimas panaikinamas.
+
+3. Jeigu asmuo nesumoka valstybės rinkliavos šio įstatymo 9 straipsnio 3 dalyje nurodytu terminu, jam Mokesčių administravimo įstatymo nustatyta tvarka skaičiuojami delspinigiai, kurie administruojami pagal Mokesčių administravimo įstatymą tokia pačia tvarka, kokia taikoma skaičiuojant nedeklaruojamo mokesčio delspinigius. Nesumokėta valstybės rinkliava ir delspinigiai išieškomi Mokesčių administravimo įstatymo nustatyta tvarka.
+
+4. Už nesumokėtą arba pavėluotai sumokėtą vietinę rinkliavą, išskyrus atvejus, kai už vietinės rinkliavos mokėjimo tvarkos pažeidimus taikomos šios straipsnio 1 ir 2 dalyse nurodytos teisinės pasekmės, savivaldybės taryba turi teisę nustatyti delspinigius. Delspinigių dydis neturi viršyti Lietuvos Respublikos finansų ministro pagal Mokesčių administravimo įstatymą nustatyto delspinigių dydžio.
+
+Straipsnio pakeitimai:
+[Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
 V SKYRIUS
 ĮSKAITYMAS Į BIUDŽETUS
