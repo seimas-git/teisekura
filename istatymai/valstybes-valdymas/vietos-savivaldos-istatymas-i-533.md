@@ -549,7 +549,13 @@ Straipsnio pakeitimai:
 
 7) periodiškai (kartą per ketvirtį) svarsto, kaip vykdomas savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito tarnybos) veiklos planas, savivaldybės kontrolieriaus ar savo iniciatyva išklauso institucijų, įstaigų ir įmonių vadovus dėl savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito tarnybos) atlikto finansinio ir veiklos audito metu nustatytų trūkumų ar teisės aktų pažeidimų pašalinimo, prireikus kreipiasi į savivaldybės administracijos direktorių arba savivaldybės tarybą dėl savivaldybės kontrolieriaus (savivaldybės kontrolės ir audito tarnybos) reikalavimų įvykdymo;
 
-8) dirba pagal savivaldybės tarybos patvirtintą veiklos programą ir kiekvienų metų pabaigoje už savo veiklą atsiskaito savivaldybės tarybai.
+8) dirba pagal savivaldybės tarybos patvirtintą veiklos programą ir kiekvienų metų pradžioje už savo veiklą atsiskaito savivaldybės tarybai reglamento nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-384](../../pakeitimai/2017/XIII-185.md), 2017-05-25, paskelbta TAR 2017-05-31, i. k. 2017-09280
+
+9) nagrinėja iš asmenų gaunamus pranešimus ir pareiškimus apie savivaldybės administracijos, įmonių, įstaigų ir jų vadovų veiklą ir teikia dėl jų siūlymus savivaldybės administracijai ir savivaldybės tarybai.
+Papildyta straipsnio punktu:
+[Nr. XIII-384](../../pakeitimai/2017/XIII-185.md), 2017-05-25, paskelbta TAR 2017-05-31, i. k. 2017-09280
 
 5. Komitetų posėdžiai yra teisėti, jeigu juose dalyvauja daugiau kaip pusė visų komiteto narių. Komitetai pagal savo kompetenciją priima rekomendacinius sprendimus. Savivaldybės administracija, jos padaliniai, biudžetinės ir viešosios įstaigos ir savivaldybės kontroliuojamos įmonės su jų veikla susijusius komitetų sprendimus turi apsvarstyti ir apie svarstymo rezultatus pranešti komitetams.
 Straipsnio dalies pakeitimai:
@@ -2537,3 +2543,13 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13, 15 ir 27 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2741](../../pakeitimai/2016/XII-2494.md), 2016-11-08, paskelbta TAR 2016-11-15, i. k. 2016-26839
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 4, 9 straipsnių pakeitimo ir Įstatymo papildymo 9-1 straipsniu įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-185](../../pakeitimai/2017/XIII-185.md), 2016-12-22, paskelbta TAR 2016-12-29, i. k. 2016-29871
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 4, 9 straipsnių pakeitimo ir Įstatymo papildymo 9-1 straipsniu įstatymo Nr. XII-2741 4 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-384](../../pakeitimai/2017/XIII-185.md), 2017-05-25, paskelbta TAR 2017-05-31, i. k. 2017-09280
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 14 straipsnio pakeitimo įstatymas
