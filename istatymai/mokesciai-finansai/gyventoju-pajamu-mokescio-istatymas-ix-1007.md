@@ -1166,7 +1166,9 @@ PAJAMŲ MOKESČIO, SUMOKĖTO UŽSIENIO VALSTYBĖSE, ATSKAITYMAS
 
 5. Jeigu nuolatinis Lietuvos gyventojas per mokestinį laikotarpį gauna pajamų keliose užsienio valstybėse, tai atskaitoma pajamų mokesčio suma apskaičiuojama atskirai nuo kiekvienoje valstybėje  gautų pajamų.
 
-6. Jeigu nuo palūkanų buvo išskaičiuotas pajamų mokestis, nustatytas 2003 m. birželio 3 d. Tarybos direktyvos 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų, apmokestinimo 11 straipsnio 1 dalyje arba su šios Direktyvos 17 straipsnio 2 dalyje nurodytomis valstybėmis ar teritorijomis sudarytose ir taikomose sutartyse, tai visa išskaičiuoto pajamų mokesčio suma grąžinama (įskaitoma) Mokesčių administravimo įstatymo nustatyta mokesčio permokos grąžinimo (įskaitymo) tvarka, kai nuolatinis Lietuvos gyventojas pateikia metinę pajamų mokesčio deklaraciją.
+6. Neteko galios nuo 2017-05-31.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-376](../../pakeitimai/2017/XII-2502.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09156
 
 Straipsnio pakeitimai:
 [Nr. IX-2202](../../pakeitimai/2004/IX-2103--2004-04-29.md), 2004-04-29, Žin., 2004, Nr. 73-2535 (2004-04-30)
@@ -1248,7 +1250,9 @@ gyventojų pajamų mokesčio
 
 2. 1990 m. liepos 23 d. Tarybos direktyva 90/434/EEB dėl bendros mokesčių sistemos, taikomos įvairių valstybių narių įmonių jungimui, skaidymui, turto perleidimui ir keitimuisi akcijomis.
 
-3. 2003 m. birželio 3 d. Tarybos direktyva 2003/48/EB dėl palūkanų, gautų iš taupymo pajamų, apmokestinimo.
+3. Neteko galios nuo 2017-05-31.
+Punkto pakeitimai:
+[Nr. XIII-376](../../pakeitimai/2017/XII-2502.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09156
 
 4. Europos Parlamento 2005 m. rugsėjo 28 d. sprendimas dėl Europos Parlamento narių statuto priėmimo (2005/684/EB, Euratomas) (OL 2005 L 262, p. 1).
 
@@ -1676,3 +1680,18 @@ Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 20 ir 38
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-170](../../pakeitimai/2016/XII-2203.md), 2016-12-22, paskelbta TAR 2016-12-29, i. k. 2016-29860
 Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 ir 21 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2502](../../pakeitimai/2017/XII-2502.md), 2016-06-28, paskelbta TAR 2016-07-05, i. k. 2016-18829
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 ir 38 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-142](../../pakeitimai/2017/XII-2502.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29771
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 ir 38 straipsnių pakeitimo įstatymo Nr. XII-2502 2 straipsnio pripažinimo netekusiu galios ir 3 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-376](../../pakeitimai/2017/XII-2502.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09156
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 37 straipsnio ir priedo pakeitimo įstatymas
