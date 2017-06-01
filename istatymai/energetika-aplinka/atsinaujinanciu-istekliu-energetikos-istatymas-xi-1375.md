@@ -65,7 +65,9 @@ BENDROSIOS NUOSTATOS
 
 17. Elektrinės prijungimo prie energetikos tinklų projektavimo sąlygos (toliau – prijungimo sąlygos) – techninės sąlygos, kuriose nustatomi privalomieji energetikos tinklų tiesimo, pertvarkymo ir (ar) plėtros reikalavimai, prijungiant energijos iš atsinaujinančių išteklių gamintojo elektrinę prie energetikos tinklų operatoriaus valdomų tinklų ar teikiant kitas teisės aktuose nustatytas paslaugas.
 
-18. Elektromobilis – transporto priemonė, kurioje energija mechaniniam judesiui atlikti tiekiama tik iš elektros energijos kaupiklio.
+18. Elektromobilis – motorinė transporto priemonė, kurioje sumontuota jėgos pavara, turinti bent vieną ne išorinį elektros energijos keitiklį su elektrine įkraunamąja energijos kaupimo sistema, kurią galima įkrauti iš išorės.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-406](../../pakeitimai/2017/XIII-406.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09791
 
 19. Elektros įrenginių prijungimo prie elektros tinklų ketinimų protokolas  (toliau – ketinimų protokolas) – elektros tinklų operatoriaus ir elektros energijos iš atsinaujinančių išteklių gamintojo susitarimas, kuriuo, be kita ko, šis gamintojas įsipareigoja per nustatytą laikotarpį parengti savo elektros įrenginius prijungti prie elektros tinklų, o elektros tinklų operatorius – per nustatytą laikotarpį prijungti šio gamintojo elektros įrenginius prie savo valdomų elektros tinklų.
 
@@ -165,7 +167,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2231](../../pakeitimai/2015/XII-2231.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00089
 
-50. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos dokumentų ir archyvų įstatyme, Energetikos įstatyme, Elektros energetikos įstatyme, Gamtinių dujų įstatyme, Šilumos ūkio įstatyme, Statybos įstatyme, Vandens įstatyme ir Žemės įstatyme.
+50. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos dokumentų ir archyvų įstatyme, Energetikos įstatyme, Elektros energetikos įstatyme, Gamtinių dujų įstatyme, Šilumos ūkio įstatyme, Statybos įstatyme, Vandens įstatyme, Žemės įstatyme ir Atliekų tvarkymo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-406](../../pakeitimai/2017/XIII-406.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09791
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2231](../../pakeitimai/2015/XII-2231.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00089
 
@@ -1624,3 +1628,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2231](../../pakeitimai/2015/XII-2231.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00089
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 2, 4, 6, 11, 20, 46 straipsnių pakeitimo ir Įstatymo papildymo 11-1 straipsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-406](../../pakeitimai/2017/XIII-406.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09791
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 1, 2, 6, 38, 58 straipsnių ir priedo pakeitimo įstatymas
