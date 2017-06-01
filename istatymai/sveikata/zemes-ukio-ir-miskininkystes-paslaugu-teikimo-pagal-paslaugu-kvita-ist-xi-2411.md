@@ -1,5 +1,4 @@
-LIETUVOS RESPUBLIKOS ŽEMĖS ŪKIO IR MIŠKININKYSTĖS PASLAUGŲ TEIKIMO PAGAL
-PASLAUGŲ KVITĄ ĮSTATYMAS
+Įstatymas paskelbtas: Žin. 2012, Nr. 136-6965, i. k. 1121010ISTA0XI-2411
 
 LIETUVOS RESPUBLIKOS  ŽEMĖS ŪKIO IR MIŠKININKYSTĖS PASLAUGŲ TEIKIMO  PAGAL PASLAUGŲ KVITĄ  ĮSTATYMAS
 
@@ -68,10 +67,17 @@ Valstybinio socialinio draudimo fondo administravimo įstaigos yra pagal paslaug
 
 Vyriausybė ar jos įgaliota institucija iki 2013 m. kovo 31 d. priima šio įstatymo įgyvendinamuosius teisės aktus.
 
-8 straipsnis. Įstatymo stebėsena ir rezultatų įvertinimas
-
-Lietuvos Respublikos socialinės apsaugos ir darbo ministerija atlieka šio įstatymo įgyvendinimo stebėseną ir nuo 2013 metų kiekvienais metais iki gruodžio 31 dienos pateikia Vyriausybei šio įstatymo įgyvendinimo stebėsenos ir pasiektų rezultatų įvertinimo pažymą, kurioje nurodomos teigiamos ir neigiamos šio įstatymo įgyvendinimo pasekmės bei pasiūlymai dėl šio įstatymo ir kitų, su jo įgyvendinimu susijusių, įstatymų tobulinimo.
+8 straipsnis. Neteko galios nuo 2017-06-10
+Straipsnio naikinimas:
+[Nr. XIII-407](../../pakeitimai/2017/XIII-407.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09792
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-407](../../pakeitimai/2017/XIII-407.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09792
+Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 8 straipsnio pripažinimo netekusiu galios įstatymas
