@@ -87,6 +87,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XII-2779](../../pakeitimai/2016/XII-2779.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26980
 
+27. Kontrolinis pirkimas – prekių ir (ar) paslaugų pirkimas, vykdomas atliekant ūkio subjekto veiklos neplaninį patikrinimą, kurio tikslas – nustatyti, ar ūkio subjektas parduoda prekes ir (ar) teikia paslaugas laikydamasis teisės aktų nustatytų reikalavimų.
+Papildyta straipsnio dalimi:
+[Nr. XIII-392](../../pakeitimai/2017/XIII-392.md), 2017-06-01, paskelbta TAR 2017-06-07, i. k. 2017-09671
+
 Straipsnio pakeitimai:
 [Nr. X-1743](../../pakeitimai/2008/X-1743.md), 2008-10-06, Žin., 2008, Nr. 123-4657 (2008-10-25)
 [Nr. XI-283](../../pakeitimai/2009/XI-283.md), 2009-06-11, Žin., 2009, Nr. 75-3062 (2009-06-25)
@@ -727,7 +731,9 @@ Papildyta straipsnio punktu:
 
 10. Vienu metu gali būti atliekami ne daugiau kaip du ūkio subjekto veiklos planiniai patikrinimai. Priežiūrą atliekantys subjektai, kurių priežiūros dalykas ir forma yra tarpusavyje susiję, gali atlikti bendrą dviejų ar daugiau priežiūrą atliekančių subjektų planinį patikrinimą, jeigu taip sumažėja priežiūros našta ūkio subjektui.
 
-11. Ūkio subjekto veiklos neplaninis patikrinimas atliekamas priežiūrą atliekančio subjekto iniciatyva, kai priežiūrą atliekančio subjekto vadovas ar jo įgaliotas asmuo arba reikiamus įgaliojimus turinti priežiūrą atliekančio subjekto kolegiali institucija priima motyvuotą sprendimą atlikti šį patikrinimą. Neplaninis patikrinimas turi atitikti neplaninių patikrinimų taisykles ir turi būti atliekamas šio straipsnio 12 dalyje nurodytu pagrindu. Priežiūrą atliekantis subjektas, pradėdamas ūkio subjekto neplaninį patikrinimą, pateikia tikrinamam ūkio subjektui teisės aktų nustatyta tvarka patvirtintą sprendimo atlikti neplaninį patikrinimą kopiją.
+11. Ūkio subjekto veiklos neplaninis patikrinimas atliekamas priežiūrą atliekančio subjekto iniciatyva, kai priežiūrą atliekančio subjekto vadovas ar jo įgaliotas asmuo arba reikiamus įgaliojimus turinti priežiūrą atliekančio subjekto kolegiali institucija priima motyvuotą sprendimą atlikti šį patikrinimą. Neplaninis patikrinimas turi atitikti neplaninių patikrinimų taisykles ir turi būti atliekamas šio straipsnio 12 dalyje nurodytu pagrindu. Priežiūrą atliekantis subjektas, pradėdamas ūkio subjekto veiklos neplaninį patikrinimą, pateikia tikrinamam ūkio subjektui teisės aktų nustatyta tvarka patvirtintą sprendimo atlikti neplaninį patikrinimą kopiją. Įstatymų nustatytais atvejais kontroliniai pirkimai gali būti atliekami nepateikus ūkio subjektui teisės aktų nustatyta tvarka patvirtintos sprendimo atlikti neplaninį patikrinimą kopijos. Šiais atvejais teisės aktų nustatyta tvarka patvirtinta sprendimo atlikti neplaninį patikrinimą kopija ūkio subjektui turi būti pateikta iš karto po atlikto kontrolinio pirkimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-392](../../pakeitimai/2017/XIII-392.md), 2017-06-01, paskelbta TAR 2017-06-07, i. k. 2017-09671
 
 12. Ūkio subjekto veiklos neplaninis patikrinimas gali būti atliekamas:
 
@@ -1033,3 +1039,8 @@ Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 2, 8, 36-1,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2779](../../pakeitimai/2016/XII-2779.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26980
 Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 1, 2, 3, 14, 14-1, 15, 16, 19, 22, 27, 28, 31, 34, 35, 37, 40 ir 41 straipsnių pakeitimo, Įstatymo papildymo 17-1 straipsniu, 21, 23 ir 24 straipsnių pripažinimo netekusiais galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-392](../../pakeitimai/2017/XIII-392.md), 2017-06-01, paskelbta TAR 2017-06-07, i. k. 2017-09671
+Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 2 ir 36-4 straipsnių pakeitimo įstatymas
