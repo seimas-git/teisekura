@@ -978,11 +978,14 @@ Straipsnio pakeitimai:
 
 2. Išmetamųjų šiltnamio efektą sukeliančių dujų, susidarančių dėl biodegalų ir skystųjų bioproduktų naudojimo, kiekis, palyginti su išmetamųjų dujų, susidarančių dėl iškastinio kuro naudojimo, kiekiu, turi sumažėti:
 
-1) mažiausiai 35 procentais, o jeigu biodegalai ir skystieji bioproduktai pagaminti įrenginiuose, kurie buvo pradėti eksploatuoti iki 2008 m. sausio 23 d. ir yra toliau eksploatuojami, šis reikalavimas taikomas nuo 2013 m. balandžio 1 d.;
+1) mažiausiai 35 procentais, jeigu biodegalai ir skystieji bioproduktai pagaminti įrenginiuose, kurie buvo pradėti eksploatuoti iki 2015 m. spalio 5 d. ir yra toliau eksploatuojami, iki 2017 m. gruodžio 31 d.;
 
-2) mažiausiai 50 procentų nuo 2017 m. sausio 1 d.;
+2) mažiausiai 50 procentų, jeigu biodegalai ir skystieji bioproduktai pagaminti įrenginiuose, kurie buvo pradėti eksploatuoti iki 2015 m. spalio 5 d., nuo 2018 m. sausio 1 d.;
 
-3) mažiausiai 60 procentų nuo 2018 m. sausio 1 d. dėl biodegalų ir skystųjų bioproduktų, pagamintų įrenginiuose, kuriuose gamyba pradedama 2017 m. sausio 1 d. ar vėliau, naudojimo.
+3) mažiausiai 60 procentų dėl biodegalų ir skystųjų bioproduktų, pagamintų įrenginiuose, kuriuose gamyba pradėta 2015 m. spalio 6 d. ar vėliau, naudojimo.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-406](../../pakeitimai/2017/XIII-406.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09791
 
 3. Biodegalai ir skystieji bioproduktai neturi būti pagaminti iš žaliavos, gautos užauginus žaliavai skirtus augalus labai didelės biologinės įvairovės žemėje, tai yra žemėje, kuriai 2008 m. sausio mėnesį ar vėliau buvo taikomas vienas iš toliau nurodytų apibūdinimų (nepaisant to, ar tas apibūdinimas žemei yra taikomas žaliavų gavimo laikotarpiu, ar ne):
 
@@ -1364,11 +1367,16 @@ TARPTAUTINIS BENDRADARBIAVIMAS ATSINAUJINANČIŲ IŠTEKLIŲ ENERGETIKOS SEKTORIU
 
 5. Perduotas atsinaujinančių išteklių energijos kiekis yra:
 
-1) atimamas iš atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika įgyvendina šio įstatymo 55 straipsnio 2 dalyje nustatytus tarpinius nacionalinius planinius rodiklius, tuo atveju, kai statistinis energijos perdavimas įvykdomas iš Lietuvos Respublikos į kitą valstybę narę;
+1) atimamas iš atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika įgyvendina šio įstatymo 1 straipsnio 5 dalies 1 punkte nustatytus rodiklius ir 55 straipsnio 2 dalyje nustatytus tarpinius nacionalinius planinius rodiklius, tuo atveju, kai statistinis energijos perdavimas įvykdomas iš Lietuvos Respublikos į kitą valstybę narę;
 
-2) pridedamas prie atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika įgyvendina šio įstatymo 55 straipsnio 2 dalyje nustatytus tarpinius nacionalinius planinius rodiklius, tuo atveju, kai statistinis energijos perdavimas įvykdomas iš kitos valstybės narės į Lietuvos Respubliką.
+2) pridedamas prie atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika įgyvendina šio įstatymo 1 straipsnio 5 dalies 1 punkte nustatytus rodiklius ir 55 straipsnio 2 dalyje nustatytus tarpinius nacionalinius planinius rodiklius, tuo atveju, kai statistinis energijos perdavimas įvykdomas iš kitos valstybės narės į Lietuvos Respubliką.
 
-6. Lietuvos Respublikos atliekami statistiniai energijos perdavimai negali turėti neigiamos įtakos šio įstatymo 55 straipsnio 2 dalyje nustatytų tarpinių nacionalinių planinių rodiklių įgyvendinimui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-406](../../pakeitimai/2017/XIII-406.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09791
+
+6. Neteko galios 2017-09-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-406](../../pakeitimai/2017/XIII-406.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09791
 
 7. Šio straipsnio 1 dalyje nurodyti susitarimai gali galioti vienus ar daugiau metų. Apie sudarytus susitarimus Vyriausybės nustatyta tvarka pranešama Europos Komisijai ne vėliau kaip per 3 mėnesius pasibaigus kiekvieniems metams, kuriais jie galioja. Europos Komisijai siunčiamoje informacijoje, be kita ko, nurodomas perduodamos energijos kiekis ir kaina.
 
