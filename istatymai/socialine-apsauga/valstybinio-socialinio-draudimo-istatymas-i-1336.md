@@ -138,7 +138,7 @@ SOCIALINIO DRAUDIMO ĮMOKOS IR IŠMOKOS
 
 1. Socialinio draudimo įmokos, skirtos šio įstatymo 3 straipsnio 1 dalyje nurodytų socialinio draudimo rūšių išmokoms finansuoti, mokamos į Fondo biudžetą.
 
-2. Socialinio draudimo įmokų tarifai, jų dydžiai (jų dalys) atskirų rūšių socialiniam draudimui tvirtinami Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymu.
+2. Socialinio draudimo įmokų tarifai, jų dydžiai (jų dalys) atskirų rūšių socialiniam draudimui tvirtinami Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymu. Terminuotoms darbo sutartims nedarbo draudimo įmokos tarifas, nustatytas Valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymu, didinamas du kartus.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-139](../../pakeitimai/2016/XII-2280.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29843
 
@@ -174,7 +174,7 @@ Straipsnio dalies pakeitimai:
 
 4) priedus ir išeitines išmokas, apskaičiuotus šio įstatymo 4 straipsnio 1–4 dalyse nurodytiems asmenims;
 
-5) apskaičiuotas kompensacijas už kasmetines, tikslines atostogas (išskyrus nėštumo ir gimdymo atostogas, tėvystės atostogas, atostogas vaikui prižiūrėti), apskaičiuotas pinigines kompensacijas už nepanaudotas kasmetines atostogas, už išmokas, mokamas pagal Darbo kodekso 300 straipsnio 4 dalį, ar už prastovos laiką;
+5) apskaičiuotas kompensacijas už kasmetines, tikslines atostogas (išskyrus nėštumo ir gimdymo atostogas, tėvystės atostogas, atostogas vaikui prižiūrėti), apskaičiuotas pinigines kompensacijas už nepanaudotas kasmetines atostogas, už kompensacijas, mokamas pagal Darbo kodekso 218 straipsnio 4 dalį, ar už prastovos laiką;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-139](../../pakeitimai/2016/XII-2280.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29843
 
@@ -260,7 +260,7 @@ Straipsnio punkto pakeitimai:
 
 21) draudimo įmokų, kurių mokėjimas privalomas pagal Lietuvos Respublikos įstatymus papildomam darbuotojo gyvybės ir sveikatos draudimui;
 
-22) Darbo kodekso 141 straipsnyje numatyto vidutinio darbo užmokesčio, sumokamo atleistam iš darbo darbuotojui už uždelstą laiką, kai su darbuotoju delsiama atsiskaityti ne dėl darbuotojo kaltės;
+22) Darbo kodekso 147 straipsnyje numatyto vidutinio darbo užmokesčio, sumokamo atleistam iš darbo darbuotojui už uždelstą laiką, kai su darbuotoju delsiama atsiskaityti ne dėl darbuotojo kaltės;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-139](../../pakeitimai/2016/XII-2280.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29843
 
@@ -1446,3 +1446,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-139](../../pakeitimai/2016/XII-2280.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29843
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 pakeitimo įstatymo Nr. XII-2508 1 ir 2 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-415](../../pakeitimai/2017/XIII-415.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10023
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 pakeitimo įstatymo Nr. XII-2508 1 ir 2 straipsnių pakeitimo įstatymo Nr. XIII-139 6 ir 12 straipsnių pakeitimo įstatymas
