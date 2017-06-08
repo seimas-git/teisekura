@@ -309,6 +309,10 @@ Straipsnio punkto numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XII-1839](../../pakeitimai/2015/XII-1839.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10586
 
+51. Savivaldybės atlieka valstybinę funkciją – prižiūri, saugo ir tvarko joms viešosios paskirties rekreacijai ir poilsiui patikėjimo teise perduotus valstybinės miško žemės sklypus.
+Papildyta straipsnio dalimi:
+[Nr. XIII-424](../../pakeitimai/2017/XIII-424.md), 2017-06-08, paskelbta TAR 2017-06-14, i. k. 2017-10028
+
 6. Privačius miškus atkuria, tvarko ir naudoja privačių miškų savininkai, laikydamiesi šio įstatymo, taip pat Vyriausybės ar jos įgaliotos Aplinkos ministerijos atsižvelgiant į privačių miškų savininkų organizacijų siūlymus tvirtinamų Privačių miškų tvarkymo ir naudojimo nuostatų ir kitų miškų ūkio veiklą reglamentuojančių teisės aktų. Privačių miškų savininkai įstatymų nustatyta tvarka turi teisę jungtis į asociacijas ir kooperatyvus, steigti įmones ir organizacijas. Valstybė skatina ir remia privataus miškų ūkio plėtrą, privačių miškų savininkų savivaldos organizacijas, teikiančias miško savininkams konsultavimo ir ūkines paslaugas. Miško savininkų kooperatyvams taikomas žemės ūkio kooperatyvų statusas.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1839](../../pakeitimai/2015/XII-1839.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10586
@@ -893,3 +897,8 @@ Lietuvos Respublikos miškų įstatymo Nr. I-671 6 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-291](../../pakeitimai/2017/XIII-291.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06969
 Lietuvos Respublikos miškų įstatymo Nr. I-671 6 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-424](../../pakeitimai/2017/XIII-424.md), 2017-06-08, paskelbta TAR 2017-06-14, i. k. 2017-10028
+Lietuvos Respublikos miškų įstatymo Nr. I-671 5 straipsnio pakeitimo įstatymas
