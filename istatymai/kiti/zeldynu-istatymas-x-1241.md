@@ -210,11 +210,15 @@ III SKYRIUS
 
 5. Susisiekimo ministerija:
 
-1) koordinuoja geležinkelio kelių ir jų įrenginių apsaugos zonų ir valstybinės reikšmės automobilių kelių želdinių apsaugą, tvarkymą ir naujų želdinių veisimą;
+1) koordinuoja geležinkelio kelių ir jų įrenginių apsaugos zonų želdinių apsaugą, tvarkymą ir naujų želdinių veisimą ir valstybinės reikšmės automobilių kelių želdinių tvarkymą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-435](../../pakeitimai/2017/XIII-435.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10251
 
 2) suderinusi su Aplinkos ministerija, rengia ir tvirtina saugiam eismui pavojų keliančių geležinkelio kelių ir jų įrenginių apsaugos zonoje ir valstybinės reikšmės automobilių kelių juostoje augančių medžių ir krūmų genėjimo ir kirtimo tvarką;
 
-3) koordinuoja valstybinės reikšmės automobilių kelių želdinių ir geležinkelio kelių bei jų įrenginių apsaugos zonų želdinių inventorizavimą, apskaitą ir būklės stebėseną.
+3) koordinuoja geležinkelio kelių ir jų įrenginių apsaugos zonų želdinių inventorizavimą, apskaitą ir būklės stebėseną.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-435](../../pakeitimai/2017/XIII-435.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10251
 
 6. Švietimo ir mokslo ministerija sprendžia klausimą dėl želdynų ir želdinių teorinio ir praktinio pažinimo įtraukimo į formaliojo ir neformaliojo švietimo programas.
 
@@ -278,7 +282,12 @@ Straipsnio naikinimas:
 
 1. Želdynus ir želdinius tvarkančios įmonės privalo turėti specialistų, kuriems šio įstatymo 12 straipsnio 1 dalyje nurodyta tvarka būtų suteikta teisė vykdyti želdinių veisimo, augančių medžių ir krūmų genėjimo, želdinių apsaugos nuo ligų ir kenkėjų, vejų ir gėlynų įrengimo darbus.
 
-2. Valstybinės reikšmės automobilių kelių želdinius saugo, tvarko ir naujus veisia valstybinės kelių priežiūros įmonės.
+2. Valstybinės reikšmės automobilių kelių želdinius saugo ir tvarko valstybinės kelių priežiūros įmonės.
+
+3. Želdinius, kurie auga viešosios geležinkelių infrastruktūros objektų užimamoje žemėje ir patenka į viešosios geležinkelių infrastruktūros kelių ir jų įrenginių apsaugos zonas ir geležinkelio želdinių apsaugos zonas, inventorizuoja, įtraukia į apskaitą, tvarko ir naujus želdinius šiose zonose veisia viešosios geležinkelių infrastruktūros valdytojas. Želdinius, kurie auga privažiuojamųjų geležinkelio kelių ir jų įrenginių apsaugos zonose, saugo ir tvarko privažiuojamųjų geležinkelio kelių savininkas arba naudotojas.
+
+Straipsnio pakeitimai:
+[Nr. XIII-435](../../pakeitimai/2017/XIII-435.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10251
 
 IV SKYRIUS
 FIZINIŲ IR JURIDINIŲ ASMENŲ TEISĖS IR PAREIGOS
@@ -389,7 +398,9 @@ VI SKYRIUS
 
 5. Želdinių apsaugą vykdant statybos darbus reglamentuoja Aplinkos ministerijos nustatytos Želdinių apsaugos vykdant statybos darbus taisyklės.
 
-6. Želdinių apsauga vykdant valstybinės reikšmės kelių ir geležinkelio kelių tiesimo ir remonto, geležinkelių įrenginių statybos ir remonto darbus nustatoma Aplinkos ministerijos ir Susisiekimo ministerijos patvirtinta tvarka.
+6. Neteko galios 2017-11-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-435](../../pakeitimai/2017/XIII-435.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10251
 
 21 straipsnis. Želdynų ir želdinių būklės stebėsena
 
@@ -513,3 +524,8 @@ Lietuvos Respublikos želdynų įstatymo 4, 6, 10, 16, 19 ir 25 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-461](../../pakeitimai/2013/XII-461.md), 2013-07-02, Žin., 2013, Nr. 79-3982 (2013-07-23), i. k. 1131010ISTA0XII-461
 Lietuvos Respublikos želdynų įstatymo 10, 25 straipsnių pakeitimo ir papildymo ir 11 straipsnio pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-435](../../pakeitimai/2017/XIII-435.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10251
+Lietuvos Respublikos želdynų įstatymo Nr. X-1241 9, 13 ir 20 straipsnių pakeitimo įstatymas
