@@ -62,25 +62,45 @@ ASMENŲ SUĖMIMAS, PRISTATYMAS IR PRIĖMIMAS Į TARDYMO IZOLIATORIUS
 
 1) asmenys, kuriems paskirtas suėmimas;
 
-2) nuteistieji arešto, terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmėmis, kuriems teismo nuosprendis įsiteisėjo, taip pat nuteistieji, kurie perduoti į Lietuvos Respubliką toliau atlikti terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmę, – iki šių nuteistųjų pasiuntimo į areštines ar pataisos įstaigas;
+2) kitoje valstybėje suimti arba su laisvės atėmimu susijusią bausmę kitoje valstybėje atliekantys asmenys, laikinai perimti iš kitos valstybės į Lietuvos Respubliką Baudžiamojo proceso kodekso 77 straipsnyje arba Lietuvos Respublikos įstatyme „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ nustatyta tvarka;
+Papildyta straipsnio punktu:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
-3) nuteistieji, kurie perduodami į jų pilietybės valstybę toliau atlikti terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmę, – iki šių nuteistųjų perdavimo jų pilietybės valstybei;
+3) nuteistieji arešto, terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmėmis, kuriems teismo nuosprendis įsiteisėjo, taip pat nuteistieji, kurie perduoti į Lietuvos Respubliką toliau atlikti terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmę, – iki šių nuteistųjų pasiuntimo į areštines ar pataisos įstaigas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
-4) nuteistieji arešto, terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmėmis, kurie teisėjo ar teismo, nagrinėjančio bylą teisiamajame posėdyje, nutartimi iki penkių parų perkelti į tardymo izoliatorius iš areštinių ar pataisos įstaigų dėl bylų nagrinėjimo teisme;
+4) nuteistieji, kurie perduodami į jų pilietybės valstybę toliau atlikti terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmę, – iki šių nuteistųjų perdavimo jų pilietybės valstybei;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
+
+5) nuteistieji arešto, terminuoto laisvės atėmimo ar laisvės atėmimo iki gyvos galvos bausmėmis, kurie teisėjo ar teismo, nagrinėjančio bylą teisiamajame posėdyje, nutartimi iki penkių parų perkelti į tardymo izoliatorius iš areštinių ar pataisos įstaigų dėl bylų nagrinėjimo teisme;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1819](../../pakeitimai/2015/XII-1819.md), 2015-06-23, paskelbta TAR 2015-07-07, i. k. 2015-11074
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
-5) nuteistieji, kuriems panaikintas bausmės vykdymo atidėjimas, siunčiami atlikti pagal nuosprendį paskirtą bausmę, – iki šių nuteistųjų pasiuntimo į pataisos įstaigas;
+6) nuteistieji, kuriems panaikintas bausmės vykdymo atidėjimas, siunčiami atlikti pagal nuosprendį paskirtą bausmę, – iki šių nuteistųjų pasiuntimo į pataisos įstaigas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
-6) nuteistieji, kuriems panaikintas lygtinis paleidimas iš pataisos įstaigų arba lygtinis atleidimas nuo laisvės atėmimo bausmės prieš terminą, siunčiami į pataisos įstaigas atlikti likusią laisvės atėmimo bausmės dalį, – iki šių nuteistųjų pasiuntimo į pataisos įstaigas;
+7) nuteistieji, kuriems panaikintas lygtinis paleidimas iš pataisos įstaigų arba lygtinis atleidimas nuo laisvės atėmimo bausmės prieš terminą, siunčiami į pataisos įstaigas atlikti likusią laisvės atėmimo bausmės dalį, – iki šių nuteistųjų pasiuntimo į pataisos įstaigas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
-7) nuteistieji, palikti tardymo izoliatoriuose atlikti ūkio darbus Bausmių vykdymo kodekso 68 straipsnyje nustatyta tvarka;
+8) nuteistieji, palikti tardymo izoliatoriuose atlikti ūkio darbus Bausmių vykdymo kodekso 68 straipsnyje nustatyta tvarka;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
-8) asmenys, nurodyti Lietuvos Respublikos karo padėties įstatymo 12 straipsnio 5 dalyje;
+9) asmenys, nurodyti Lietuvos Respublikos karo padėties įstatymo 12 straipsnio 5 dalyje;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
-9) Bausmių vykdymo kodekso 69 straipsnio 3 dalyje nustatyta tvarka į tardymo izoliatorių specialius padalinius (pusiaukelės namus) perkelti nuteistieji.
+10) Bausmių vykdymo kodekso 69 straipsnio 3 dalyje nustatyta tvarka į tardymo izoliatorių specialius padalinius (pusiaukelės namus) perkelti nuteistieji.
 Papildyta straipsnio punktu:
 [Nr. XII-1819](../../pakeitimai/2015/XII-1819.md), 2015-06-23, paskelbta TAR 2015-07-07, i. k. 2015-11074
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
 2. Suimtųjų vaikai tardymo izoliatoriuje nelaikomi.
 
@@ -92,7 +112,11 @@ Papildyta straipsnio punktu:
 
 2) įsiteisėjęs teismo nuosprendis skirti laisvės atėmimo bausmę asmenims, kuriems nebuvo paskirtas suėmimas;
 
-3) teisėjo ar teismo, nagrinėjančio bylą teisiamajame posėdyje, nutartis perkelti iki penkių parų nuteistąjį arešto ar laisvės atėmimo bausme iš areštinės ar pataisos įstaigos į tardymo izoliatorių dėl bylos nagrinėjimo teisme.
+3) teisėjo ar teismo, nagrinėjančio bylą teisiamajame posėdyje, nutartis perkelti iki penkių parų nuteistąjį arešto ar laisvės atėmimo bausme iš areštinės ar pataisos įstaigos į tardymo izoliatorių dėl bylos nagrinėjimo teisme;
+
+4) Baudžiamojo proceso kodekso 77 straipsnyje arba Lietuvos Respublikos įstatyme „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ nustatyta tvarka priimtas Lietuvos Respublikos generalinės prokuratūros prokuroro sprendimas dėl suimto arba su laisvės atėmimu susijusią bausmę atliekančio asmens laikino perėmimo į Lietuvos Respubliką arba Lietuvos Respublikos generalinės prokuratūros išduotas ir kitos Europos Sąjungos valstybės narės kompetentingos institucijos pripažintas Europos tyrimo orderis dėl suimto arba su laisvės atėmimu susijusią bausmę atliekančio asmens laikino perdavimo į Lietuvos Respubliką.
+Papildyta straipsnio punktu:
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 
 2. Asmenis į tardymo izoliatorius ir iš jų į atitinkamus paskirties punktus pristato Viešojo saugumo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Viešojo saugumo tarnyba) ar konvojavimo teisę turintys ikiteisminio tyrimo įstaigų pareigūnai, kai reikia atlikti ikiteisminio tyrimo veiksmus.
 
@@ -798,3 +822,8 @@ Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 48 straipsnio ir prie
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-359](../../pakeitimai/2017/XIII-359.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08718
 Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 14, 23, 31 straipsnių ir priedo pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
+Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 7 ir 8 straipsnių pakeitimo įstatymas
