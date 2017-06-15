@@ -31,7 +31,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
 
-4) užsieniečiams, kuriems suteikta papildoma apsauga arba laikinoji apsauga Lietuvos Respublikoje, išskyrus integracijos laikotarpiu gaunančius paramą iš integracijai skirtų lėšų.
+4) užsieniečiams, kuriems suteiktas prieglobstis Lietuvos Respublikoje arba laikinoji apsauga.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-448](../../pakeitimai/2017/XIII-448.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10812
 
 3. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
 
@@ -1011,3 +1013,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-373](../../pakeitimai/2017/XIII-145.md), 2017-05-23, paskelbta TAR 2017-05-31, i. k. 2017-09277
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 7 ir 11 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-448](../../pakeitimai/2017/XIII-448.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10812
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 1 straipsnio pakeitimo įstatymas
