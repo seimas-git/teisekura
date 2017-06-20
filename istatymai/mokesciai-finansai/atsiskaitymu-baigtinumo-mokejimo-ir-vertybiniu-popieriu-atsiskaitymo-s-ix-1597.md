@@ -108,7 +108,9 @@ MOKĖJIMO IR VERTYBINIŲ POPIERIŲ ATSISKAITYMO SISTEMOS
 
 1. Kiekviena sistema privalo turėti sistemos operatorių, atsakingą už saugų ir veiksmingą sistemos veikimą.
 
-2. Sistemos operatoriumi gali būti tik Lietuvos bankas, Lietuvos centrinis vertybinių popierių depozitoriumas, Lietuvos Respublikos arba kitos valstybės narės finansų įstaiga ar tokios įstaigos dukterinė įmonė arba sistemos, kurios dalyvių teisėms ir įsipareigojimams, atsirandantiems dėl dalyvavimo sistemoje, taikoma kitos valstybės narės teisė, operatorius.
+2. Sistemos operatoriumi gali būti tik Lietuvos bankas, Centrinis vertybinių popierių depozitoriumas, Lietuvos Respublikos arba kitos valstybės narės finansų įstaiga ar tokios įstaigos dukterinė įmonė arba sistemos, kurios dalyvių teisėms ir įsipareigojimams, atsirandantiems dėl dalyvavimo sistemoje, taikoma kitos valstybės narės teisė, operatorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-466](../../pakeitimai/2017/XIII-466.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10827
 
 3. Sistemą privalo reglamentuoti jos veikimo tvarką apibrėžiantis teisės aktas (sistemos taisyklės), kuriame būtų nustatyta:
 
@@ -248,7 +250,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
 
 Lietuvos Respublikos
 atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymo
@@ -287,3 +289,8 @@ Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1479](../../pakeitimai/2014/XII-1479.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21140
 Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymo Nr. IX-1597 9 straipsnio ir priedo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-466](../../pakeitimai/2017/XIII-466.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10827
+Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymo Nr. IX-1597 4 straipsnio pakeitimo įstatymas
