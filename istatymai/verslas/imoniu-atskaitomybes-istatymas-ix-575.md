@@ -31,7 +31,9 @@ BENDROSIOS NUOSTATOS
 
 5. Šis įstatymas netaikomas pelno nesiekiantiems ribotos civilinės atsakomybės juridiniams asmenims. Jų finansinių ataskaitų sudarymo ir pateikimo tvarką nustato Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija, jeigu jų veiklą reglamentuojantys įstatymai nenustato kitaip.
 
-6. Šio įstatymo reikalavimai bankams, kitoms kredito ir finansų įstaigoms, reguliuojamos rinkos operatoriui, Lietuvos centriniam vertybinių popierių depozitoriumui, draudimo įmonėms ir perdraudimo įmonėms taikomi tiek, kiek jų veiklą reglamentuojantys įstatymai nenustato kitaip.
+6. Šio įstatymo reikalavimai bankams, kitoms kredito ir finansų įstaigoms, reguliuojamos rinkos operatoriui, Centriniam vertybinių popierių depozitoriumui, draudimo įmonėms ir perdraudimo įmonėms taikomi tiek, kiek jų veiklą reglamentuojantys įstatymai nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-468](../../pakeitimai/2017/XIII-468.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10830
 
 3 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -600,3 +602,8 @@ Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo Nr. IX-575 4,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-100](../../pakeitimai/2016/XIII-100.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29412
 Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo Nr. IX-575 3, 4 ir 24 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-468](../../pakeitimai/2017/XIII-468.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10830
+Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo Nr. IX-575 2 straipsnio pakeitimo įstatymas
