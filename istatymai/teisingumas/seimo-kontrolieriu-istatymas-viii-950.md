@@ -317,7 +317,9 @@ Papildyta straipsniu:
 
 2. Nagrinėdamas skundą, Seimo kontrolierius turi teisę kreiptis į pareigūną, kurio veikla nagrinėjama, prašydamas šį pasiaiškinti per nustatytą terminą. Jeigu pasiaiškinimas nepateikiamas, Seimo kontrolierius turi teisę kreiptis į aukštesnįjį pareigūną (kolegialią instituciją) ir šis privalo užtikrinti, kad pasiaiškinimas būtų pateiktas arba pats paaiškinti per Seimo kontrolieriaus nustatytą terminą.
 
-3. Seimo kontrolieriaus siūlymą (rekomendaciją) privalo nagrinėti institucija ir įstaiga ar pareigūnas, kuriems toks siūlymas (rekomendacija) adresuojamas, ir apie nagrinėjimo rezultatus informuoti Seimo kontrolierių.
+3. Seimo kontrolieriaus siūlymą (rekomendaciją) privalo nagrinėti institucija ir įstaiga ar pareigūnas, kuriems toks siūlymas (rekomendacija) adresuojamas (adresuojama), ir apie nagrinėjimo rezultatus informuoti Seimo kontrolierių. Informacija Seimo kontrolieriui pateikiama nedelsiant priėmus sprendimus dėl priemonių, kurių bus imamasi, atsižvelgiant į Seimo kontrolieriaus siūlymą (rekomendaciją), bet ne vėliau kaip per 30 dienų nuo siūlymo (rekomendacijos) gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-458](../../pakeitimai/2017/XIII-458.md), 2017-06-20, paskelbta TAR 2017-06-29, i. k. 2017-11072
 
 4. Asmenys, trukdantys Seimo kontrolieriui atlikti savo pareigas, atsako įstatymų nustatyta tvarka.
 
@@ -490,3 +492,8 @@ Lietuvos Respublikos Seimo kontrolierių įstatymo 11 straipsnio pakeitimo ir pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-629](../../pakeitimai/2013/XII-629.md), 2013-12-03, Žin., 2013, Nr. 130-6618 (2013-12-19), i. k. 1131010ISTA0XII-629
 Lietuvos Respublikos Seimo kontrolierių įstatymo 3 straipsnio pakeitimo ir įstatymo papildymo 19-1 straipsniu įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-458](../../pakeitimai/2017/XIII-458.md), 2017-06-20, paskelbta TAR 2017-06-29, i. k. 2017-11072
+Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 20 straipsnio pakeitimo įstatymas
