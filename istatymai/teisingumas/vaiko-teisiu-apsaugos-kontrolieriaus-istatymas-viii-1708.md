@@ -170,7 +170,9 @@ Vaiko teisių apsaugos kontrolierius ir Vaiko teisių apsaugos kontrolieriaus į
 
 4. Ministerijų, Vyriausybės įstaigų, kitų valstybės ir savivaldybių įstaigų, įmonių ir organizacijų atstovai vaiko teisių apsaugos kontrolieriaus sudarytose darbo grupėse, komisijose suderina atstovaujamos įstaigos, įmonės ar organizacijos vadovo vardu teikiamus pasiūlymus, parengtą teisės akto projektą su įstaigos, įmonės ar organizacijos vadovu.
 
-5. Vaiko teisių apsaugos kontrolieriaus sprendimą privalo nagrinėti asmenys, kuriems sprendimas adresuojamas, ir apie nagrinėjimo rezultatus bei sprendimo vykdymą informuoti vaiko teisių apsaugos kontrolierių.
+5. Vaiko teisių apsaugos kontrolieriaus sprendimą privalo nagrinėti asmenys, kuriems sprendimas adresuojamas, ir apie nagrinėjimo rezultatus bei sprendimo vykdymą informuoti vaiko teisių apsaugos kontrolierių. Informacija vaiko teisių apsaugos kontrolieriui pateikiama nedelsiant priėmus sprendimus dėl priemonių, kurių bus imamasi, atsižvelgiant į vaiko teisių apsaugos kontrolieriaus sprendimą, bet ne vėliau kaip per 30 dienų nuo sprendimo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-456](../../pakeitimai/2017/XIII-456.md), 2017-06-20, paskelbta TAR 2017-06-29, i. k. 2017-11070
 
 15 straipsnis. Vaiko teisių apsaugos kontrolieriaus bendradarbiavimas
 
@@ -401,3 +403,8 @@ Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2229](../../pakeitimai/2012/XI-2229.md), 2012-09-25, Žin., 2012, Nr. 115-5816 (2012-10-04), i. k. 1121010ISTA0XI-2229
 Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo 12 ir 27 straipsnių papildymo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-456](../../pakeitimai/2017/XIII-456.md), 2017-06-20, paskelbta TAR 2017-06-29, i. k. 2017-11070
+Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo Nr. VIII-1708 14 straipsnio pakeitimo įstatymas
