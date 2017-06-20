@@ -163,7 +163,10 @@ Straipsnio dalies pakeitimai:
 
 13 straipsnis. Kontroliuojančiosios investicinės bendrovės pareiga savo turtą saugoti depozitoriume
 
-Kontroliuojančiosios investicinės bendrovės turimi vertybiniai popieriai turi būti saugomi viename banke, turinčiame teisę teikti investicines paslaugas, arba Lietuvos centriniame vertybinių popierių depozitoriume.
+Kontroliuojančiosios investicinės bendrovės turimi vertybiniai popieriai turi būti saugomi viename banke, turinčiame teisę teikti investicines paslaugas, arba Centriniame vertybinių popierių depozitoriume.
+
+Straipsnio pakeitimai:
+[Nr. XIII-471](../../pakeitimai/2017/XIII-471.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10835
 
 14 straipsnis. Su kontroliuojančiąja investicine bendrove susijusi depozitoriumo veikla ir jos priežiūra
 
@@ -254,3 +257,8 @@ Lietuvos Respublikos kontroliuojančiųjų investicinių bendrovių įstatymo 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-797](../../pakeitimai/2014/XII-797.md), 2014-03-20, paskelbta TAR 2014-04-03, i. k. 2014-04026
 Lietuvos Respublikos kontroliuojančiųjų investicinių bendrovių įstatymo Nr. IX-1710 19 straipsnio pakeitimo
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-471](../../pakeitimai/2017/XIII-471.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10835
+Lietuvos Respublikos kontroliuojančiųjų investicinių bendrovių įstatymo Nr. IX-1710 13 straipsnio pakeitimo įstatymas
