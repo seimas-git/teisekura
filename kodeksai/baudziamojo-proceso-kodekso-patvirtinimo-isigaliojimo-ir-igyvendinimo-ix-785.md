@@ -4820,6 +4820,9 @@ Papildyta straipsniu:
 3) pakeisti nuosprendį šio Kodekso 328 straipsnio 3 ir 4 punktuose numatytais pagrindais;
 
 4) panaikinti nuosprendį ir perduoti bylą iš naujo nagrinėti teismui, jeigu bylą išnagrinėjo šališkas pirmosios instancijos teismas arba byla išnagrinėta pažeidžiant šio Kodekso 224 ir 225 straipsniuose nustatytas teismingumo taisykles, arba kai apeliacinės instancijos teisme paaiškėja, kad nuteistasis veikos padarymo metu sirgo ar iki nuosprendžio priėmimo pirmosios instancijos teisme susirgo psichikos liga ir jam turėjo būti taikomos priverčiamosios medicinos priemonės;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso 326 straipsnio 1 dalies 4 punktas (2007 m. birželio 28 d. redakcija; Žin., 2007, Nr. 81-3312) tiek, kiek jame nenustatyti apeliacinės instancijos teismo įgaliojimai, ištyrus įrodymus, kuriuos įvertinus galėtų būti padarytos išvados, kad faktinės aplinkybės iš esmės skiriasi nuo nustatytųjų pirmosios instancijos teismo ir tai gali lemti esminį nuteistojo, išteisintojo ar asmens, kuriam byla nutraukta, padėties pabloginimą, perduoti bylą iš naujo nagrinėti pirmosios instancijos teismui, prieštarauja Lietuvos Respublikos Konstitucijos 109 straipsnio 1 daliai, konstituciniams teisinės valstybės, teisingumo principams.
+Straipsnio punkto pakeitimai:
+[Nr. KT8-N6/2017](../pakeitimai/2017/KT8-N6_2017.md), 2017-06-26, paskelbta TAR 2017-06-26, i. k. 2017-10749
 
 5) panaikinti nuosprendį ir perduoti bylą prokurorui, kai ikiteisminio tyrimo metu buvo surašytas iš esmės šio Kodekso 219 straipsnio reikalavimų neatitinkantis kaltinamasis aktas ir tai trukdo nagrinėti bylą.
 
@@ -7369,3 +7372,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 10, 44, 48, 50, 52, 69, 69-1, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-398](../pakeitimai/2017/XIII-398.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09781
 Lietuvos Respublikos baudžiamojo proceso kodekso 66, 67, 77 straipsnių ir priedo pakeitimo ir 41-1, 77-2 straipsnių pripažinimo netekusiais galios įstatymas
+
+31.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT8-N6/2017](../pakeitimai/2017/KT8-N6_2017.md), 2017-06-26, paskelbta TAR 2017-06-26, i. k. 2017-10749
+Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 320 straipsnio 4 dalies, 326 straipsnio 1 dalies 4 punkto atitikties Lietuvos Respublikos Konstitucijai
