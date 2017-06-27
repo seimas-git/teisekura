@@ -106,7 +106,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. IX-2015](../../pakeitimai/2004/IX-2015.md), 2004-02-12, Žin., 2004, Nr. 32-1007 (2004-02-28), i. k. 1041010ISTA0IX-2015
 
-5) užtikrina, kad zonoje registruoti ūkio subjektai laikytųsi zonos statuto, nesiverstų veikla, draudžiama Lietuvos Respublikos įstatymų, veiktų pagal sutartyje nustatytas sąlygas, laikytųsi Aplinkos apsaugos įstatymo ir kitų teisės aktų aplinkos apsaugos srityje reikalavimų;
+5) užtikrina, kad ūkio subjektai, turintys leidimą vykdyti veiklą zonoje, laikytųsi zonos statuto, nesiverstų veikla, draudžiama Lietuvos Respublikos įstatymų, veiktų pagal sutartyje nustatytas sąlygas, laikytųsi Aplinkos apsaugos įstatymo ir kitų teisės aktų aplinkos apsaugos srityje reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-519](../../pakeitimai/2017/XIII-519.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11228
 
 6) užtikrina laisvųjų teritorijų ribų apsaugą ir sudaro sąlygas Lietuvos Respublikos muitinės darbui laisvųjų teritorijų muitinės kontrolės postuose;
 
@@ -185,3 +187,8 @@ Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo 6 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-947](../../pakeitimai/2014/XII-947.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07824
 Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo Nr. I-1516 3 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-519](../../pakeitimai/2017/XIII-519.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11228
+Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymo Nr. I-1516 7 straipsnio pakeitimo įstatymas
