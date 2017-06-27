@@ -2321,8 +2321,10 @@ užtraukia baudą nuo keturių tūkstančių dviejų šimtų iki šešių tūkst
 
 200 straipsnis. Finansinių priemonių rinkas reglamentuojančių teisės aktų pažeidimas
 
-1. Finansinių priemonių rinkas arba finansų maklerių, viešosios apyvartos tarpininkų ar jų asociacijų, reguliuojamos rinkos operatorių, Lietuvos centrinio vertybinių popierių depozitoriumo ar jo dalyvių veiklą reglamentuojančių teisės aktų pažeidimas, išskyrus šio straipsnio 4 ir 5 dalyse numatytus nusižengimus,
+1. Finansinių priemonių rinkas arba finansų maklerių, viešosios apyvartos tarpininkų ar jų asociacijų, reguliuojamos rinkos operatorių, centrinių vertybinių popierių depozitoriumų ar jų dalyvių veiklą reglamentuojančių teisės aktų pažeidimas
 užtraukia baudą nuo dviejų šimtų iki trijų tūkstančių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-464](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10821
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo vieno tūkstančio penkių šimtų iki keturių tūkstančių trijų šimtų eurų.
@@ -2330,11 +2332,13 @@ užtraukia baudą nuo vieno tūkstančio penkių šimtų iki keturių tūkstanč
 3. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padaręs materialinės žalos,
 užtraukia baudą nuo vieno tūkstančio penkių šimtų iki penkių tūkstančių aštuonių šimtų eurų.
 
-4. Lietuvos Respublikos finansinių priemonių rinkų įstatyme nustatytų draudimo naudotis viešai neatskleista informacija prekiaujant finansinėmis priemonėmis ir draudimo manipuliuoti rinka pažeidimas
-užtraukia baudą nuo vieno tūkstančio penkių šimtų iki keturių tūkstančių trijų šimtų eurų.
+4. Neteko galios.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-464](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10821
 
-5. Šio straipsnio 4 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
-užtraukia baudą nuo keturių tūkstančių dviejų šimtų iki šešių tūkstančių eurų.
+5. Neteko galios.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-464](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10821
 
 201 straipsnis. Pensijų asociacijų, pensijų fondų valdymo įmonių, pensijų turto depozitoriumų veiklos tvarkos pažeidimas
 
@@ -6976,10 +6980,14 @@ užtraukia baudą asmenims nuo trisdešimt iki vieno šimto penkiasdešimt eurų
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą asmenims nuo vieno šimto penkiasdešimt iki trijų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų iki šešių šimtų eurų.
 
-505 straipsnis. Kliudymas įstatymų įgaliotiems pareigūnams įgyvendinti jiems suteiktas teises ar atlikti pavestas pareigas, jų teisėtų reikalavimų ar nurodymų ir kolegialių institucijų sprendimų nevykdymas
+505 straipsnis. Kliudymas įstatymų įgaliotiems pareigūnams įgyvendinti jiems suteiktas teises ar atlikti pavestas pareigas, jų teisėtų reikalavimų ar nurodymų ir kolegialių institucijų ar valstybės pareigūnų sprendimų nevykdymas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-459](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10816
 
-1. Kliudymas įstatymų įgaliotiems pareigūnams įgyvendinti jų veiklą reglamentuojančiuose įstatymuose jiems nustatytas teises ar atlikti jiems pavestas pareigas, šių pareigūnų teisėtų nurodymų ir reikalavimų, taip pat kolegialių institucijų sprendimų (nutarimų) nevykdymas ar netinkamas vykdymas (pareigūnų neįleidimas į tikrinamas teritorijas, patalpas (išskyrus žmogaus būstą) ar kitus objektus, nepateikimas pareigūnams informacijos, duomenų ar dokumentų arba klaidingų ar tikrovės neatitinkančių informacijos ar duomenų pateikimas, atsisakymas paaiškinti ar suteikti duomenis, dokumentų nuslėpimas, vengimas atvykti ir duoti paaiškinimus ir kt.), išskyrus šio kodekso 224 straipsnio 1 dalyje, 317, 318, 322, 506 straipsniuose nurodytus atvejus,
+1. Kliudymas įstatymų įgaliotiems pareigūnams įgyvendinti jų veiklą reglamentuojančiuose įstatymuose jiems nustatytas teises ar atlikti jiems pavestas pareigas, šių pareigūnų teisėtų nurodymų ir reikalavimų, taip pat valstybės pareigūnų ar kolegialių institucijų sprendimų (nutarimų) nevykdymas ar netinkamas vykdymas (pareigūnų neįleidimas į tikrinamas teritorijas, patalpas (išskyrus žmogaus būstą) ar kitus objektus, nepateikimas pareigūnams informacijos, duomenų ar dokumentų arba klaidingų ar tikrovės neatitinkančių informacijos ar duomenų pateikimas, atsisakymas paaiškinti ar suteikti duomenis, dokumentų nuslėpimas, vengimas atvykti ir duoti paaiškinimus ir kt.), išskyrus šio kodekso 224 straipsnio 1 dalyje, 317, 318, 322, 506 straipsniuose nurodytus atvejus,
 užtraukia baudą asmenims nuo šešiasdešimt iki šešių šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų iki vieno tūkstančio penkių šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-459](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10816
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą asmenims nuo penkių šimtų penkiasdešimt iki devynių šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo aštuonių šimtų penkiasdešimt iki penkių tūkstančių eurų.
@@ -7896,7 +7904,9 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 
-78) Lietuvos Respublikos akademinės etikos ir procedūrų kontrolieriaus tarnybos – dėl šio kodekso 123, 507 straipsniuose numatytų administracinių nusižengimų;
+78) Lietuvos Respublikos akademinės etikos ir procedūrų kontrolieriaus tarnybos – dėl šio kodekso 123, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-459](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10816
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 
@@ -9469,3 +9479,13 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 488 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-402](../pakeitimai/2017/XIII-383.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09786
 Lietuvos Respublikos administracinių nusižengimų kodekso 29 ir 393 straipsnių pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-459](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10816
+Lietuvos Respublikos administracinių nusižengimų kodekso 505 ir 589 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-464](../pakeitimai/2017/XIII-459.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10821
+Lietuvos Respublikos administracinių nusižengimų kodekso 200 straipsnio pakeitimo įstatymas
