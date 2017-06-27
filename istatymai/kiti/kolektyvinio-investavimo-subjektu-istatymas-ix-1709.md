@@ -247,7 +247,9 @@ Straipsnio pakeitimai:
 
 4) nėra pagrindo manyti, kad valdymo įmonės ar investicinės bendrovės akcijų paketo savininkai neužtikrins patikimo ir skaidraus valdymo įmonės ar investicinės bendrovės valdymo;
 
-5) nė vienas valdymo įmonės ar investicinės bendrovės darbuotojas nėra Lietuvos Respublikoje veikiančios reguliuojamos rinkos ir (ar) daugiašalės prekybos sistemos operatoriaus darbuotojas, kurio funkcijos tiesiogiai susijusios su reguliuojamos rinkos ir (ar) daugiašalės prekybos sistemos operatoriaus veikla, priežiūros institucijos ar Lietuvos centrinio vertybinių popierių depozitoriumo darbuotojas;
+5) nė vienas valdymo įmonės ar investicinės bendrovės darbuotojas nėra Lietuvos Respublikoje veikiančios reguliuojamos rinkos ir (ar) daugiašalės prekybos sistemos operatoriaus darbuotojas, kurio funkcijos tiesiogiai susijusios su reguliuojamos rinkos ir (ar) daugiašalės prekybos sistemos operatoriaus veikla, priežiūros institucijos ar Centrinio vertybinių popierių depozitoriumo darbuotojas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-472](../../pakeitimai/2017/XIII-472.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10836
 
 6) valdymo įmonės ar investicinės bendrovės vadovai yra nepriekaištingos reputacijos, turi priežiūros institucijos nustatytą kvalifikaciją ir darbo patirtį;
 
@@ -3257,3 +3259,8 @@ Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 2 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2773](../../pakeitimai/2016/XII-2773.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26974
 Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 2, 9, 18, 31, 32, 33, 34, 35, 124, 152, 167, 168, 170, 171, 173, 174 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 11-1, 14-1, 32-1, 163-1 straipsniais ir Kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 170 straipsnio pakeitimo įstatymo Nr. XII-2453 pripažinimo netekusiu galios įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-472](../../pakeitimai/2017/XIII-472.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10836
+Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 5 straipsnio pakeitimo įstatymas
