@@ -625,7 +625,9 @@ Priežiūros įstaiga nuo šio įstatymo 9 straipsnio 15 dalyje, 10 straipsnio 7
 
 29 straipsnis. Turto arba verslo vertintojo drausmės byla
 
-1. Už šio įstatymo, Tarptautinių vertinimo standartų, Europos vertinimo standartų, Turto ir verslo vertinimo metodikos, Turto arba verslo vertintojų profesinės etikos kodekso pažeidimus Turto arba verslo vertintojų garbės teismas turto arba verslo vertintojui skiria vieną iš šio straipsnio 4 dalyje nurodytų drausminių nuobaudų.
+1. Už šio įstatymo, Tarptautinių vertinimo standartų, Europos vertinimo standartų, Turto ir verslo vertinimo metodikos, Turto arba verslo vertintojų profesinės etikos kodekso pažeidimus Turto arba verslo vertintojų garbės teismas turto arba verslo vertintojui skiria vieną šio straipsnio 4 dalyje nurodytų drausminių nuobaudų, jeigu nuo pažeidimo padarymo nepraėjo treji metai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-490](../../pakeitimai/2017/XIII-490.md), 2017-06-22, paskelbta TAR 2017-06-27, i. k. 2017-10840
 
 2. Turto arba verslo vertintojų garbės teismui rašytinį teikimą iškelti turto arba verslo vertintojui drausmės bylą pagal esamą (asmenų raštu pateiktą arba Priežiūros įstaigos turimą) informaciją apie šio straipsnio 1 dalyje nurodytus pažeidimus per ne ilgiau kaip 10 darbo dienų nuo šios informacijos gavimo (paaiškėjimo) dienos parengia ir pateikia Priežiūros įstaiga. Informaciją apie kitos valstybės narės turto arba verslo vertintojo padarytus šio įstatymo, Tarptautinių vertinimo standartų, Europos vertinimo standartų, Turto ir verslo vertinimo metodikos, Turto arba verslo vertintojų profesinės etikos kodekso pažeidimus Priežiūros įstaiga praneša (registruotu laišku) tos valstybės narės kompetentingai institucijai.
 
@@ -675,7 +677,7 @@ Priežiūros įstaiga nuo šio įstatymo 9 straipsnio 15 dalyje, 10 straipsnio 7
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -703,3 +705,8 @@ Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo Nr. VIII-1202
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2744](../../pakeitimai/2016/XII-2744.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26898
 Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo Nr. VIII-1202 8 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-490](../../pakeitimai/2017/XIII-490.md), 2017-06-22, paskelbta TAR 2017-06-27, i. k. 2017-10840
+Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo Nr. VIII-1202 29 straipsnio pakeitimo įstatymas
