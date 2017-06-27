@@ -25,7 +25,9 @@ Zonoje plėtojama prekybos, gamybos ir paslaugų teikimo veikla, išskyrus Lietu
 
 4 straipsnis. Zonos teritorija
 
-1. Zonos teritorija užima 218 ha.
+1. Zonos teritorija užima 132,517 ha.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-522](../../pakeitimai/2017/XIII-522.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11231
 
 2. Zonos teritorijoje esantys žemės sklypai išnuomojami Lietuvos Respublikos civilinio kodekso (toliau – Civilinis kodeksas), Lietuvos Respublikos žemės įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo ir šio įstatymo nustatytomis sąlygomis ir tvarka.
 Straipsnio dalies pakeitimai:
@@ -123,7 +125,9 @@ Zonos teritorijos ribas nustato Lietuvos Respublikos Vyriausybė (toliau – Vyr
 
 3) sudaro savitarpio paslaugų teikimo sutartis su zonos įmonėmis pagal bendrovės valdybos nustatytas finansines ir kitas sąlygas;
 
-4) užtikrina, organizuodamas zonos priežiūrą, kad zonoje registruoti ūkio subjektai laikytųsi zonos statuto, neužsiimtų įstatymų draudžiama veikla, veiktų pagal sutartyje nustatytas sąlygas, laikytųsi Lietuvos Respublikos aplinkos apsaugos įstatymo ir kitų aplinkos apsaugos teisės aktų reikalavimų;
+4) užtikrina, organizuodamas zonos priežiūrą, kad ūkio subjektai, turintys leidimą vykdyti veiklą zonoje, laikytųsi zonos statuto, neužsiimtų įstatymų draudžiama veikla, veiktų pagal sutartyje nustatytas sąlygas, laikytųsi Lietuvos Respublikos aplinkos apsaugos įstatymo ir kitų aplinkos apsaugos teisės aktų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-522](../../pakeitimai/2017/XIII-522.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11231
 
 5) užtikrina laisvųjų teritorijų ribų apsaugą ir sudaro sąlygas Lietuvos Respublikos muitinės darbui laisvųjų teritorijų muitinės kontrolės postuose;
 
@@ -179,3 +183,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-945](../../pakeitimai/2014/XII-945.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07826
 Lietuvos Respublikos Šiaulių laisvosios ekonominės zonos įstatymo Nr. XI-1909 4 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-522](../../pakeitimai/2017/XIII-522.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11231
+Lietuvos Respublikos Šiaulių laisvosios ekonominės zonos įstatymo Nr. XI-1909 4 ir 8 straipsnių pakeitimo įstatymas
