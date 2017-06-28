@@ -448,7 +448,9 @@ MOKSLO IR STUDIJŲ POLITIKOS FORMAVIMAS IR ĮGYVENDINIMAS
 
 19. Kontrolierius apie sprendime nustatytus akademinės etikos ir (arba) procedūrų pažeidimus informuoja atitinkamos mokslo ir studijų institucijos steigėją ir juridinio asmens dalyvius.
 
-20. Mokslo ir studijų institucija per 30 kalendorinių dienų nuo kontrolieriaus sprendimo priėmimo dienos privalo pateikti kontrolieriui informaciją, kokių veiksmų bus imamasi, atsižvelgiant į kontrolieriaus sprendimą.
+20. Mokslo ir studijų institucija privalo pateikti kontrolieriui informaciją, kokių veiksmų bus imamasi, atsižvelgiant į kontrolieriaus sprendimą. Informacija kontrolieriui pateikiama nedelsiant priėmus sprendimus dėl priemonių, kurių bus imamasi, atsižvelgiant į kontrolieriaus sprendimą, bet ne vėliau kaip per 30 dienų nuo sprendimo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-455](../../pakeitimai/2017/XIII-455.md), 2017-06-20, paskelbta TAR 2017-06-28, i. k. 2017-10912
 
 18 straipsnis. Mokslo, inovacijų ir technologijų agentūra
 
@@ -1908,3 +1910,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 pakeitimo įstatymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-422](../../pakeitimai/2017/XIII-422.md), 2017-06-08, paskelbta TAR 2017-06-19, i. k. 2017-10246
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 12 straipsnio pakeitimo ir Įstatymo papildymo 72-1 straipsniu įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-455](../../pakeitimai/2017/XIII-455.md), 2017-06-20, paskelbta TAR 2017-06-28, i. k. 2017-10912
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 17 straipsnio pakeitimo įstatymas
