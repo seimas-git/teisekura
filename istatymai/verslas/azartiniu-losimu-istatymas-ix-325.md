@@ -544,13 +544,16 @@ Straipsnio pakeitimai:
 
 20 straipsnis. Lošėjų tapatybės nustatymas
 
-1. Azartinius lošimus organizuojančios bendrovės privalo patikrinti kliento, įeinančio į lošimo automatų ir bingo salonus, lažybų bei totalizatoriaus punktus, tapatybę, jeigu kyla abejonių, kad asmuo yra jaunesnis negu 18 metų. Azartinius lošimus organizuojančios bendrovės privalo patikrinti kliento, įeinančio į lošimo namus (kazino), tapatybę ir jį registruoti. Lošimų organizatorius Vyriausybės nustatyta tvarka privalo registruoti asmenis, kurie arba keičia grynuosius pinigus į žetonus, arba įmoka, arba laimi sumą, viršijančią 1 000 eurų ar ją atitinkančią sumą užsienio valiuta.
+1. Azartinius lošimus organizuojančios bendrovės privalo patikrinti kliento, įeinančio į lošimo automatų ir bingo salonus, lažybų bei totalizatoriaus punktus, tapatybę, jeigu kyla abejonių, kad asmuo yra jaunesnis negu 18 metų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1166](../../pakeitimai/2014/XII-1166.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13586
+[Nr. XIII-575](../../pakeitimai/2017/XIII-575.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12076
 
 2. Laimėjusio asmens reikalavimu lošimų organizatorius privalo jam išduoti Valstybinės mokesčių inspekcijos nustatytos formos pažymą, pagrindžiančią turto deklaravimą.
 
-3. Lošimų organizatorius dokumentus ir informaciją apie šio straipsnio 1 ir 2 dalyse nurodytus asmenis privalo saugoti 10 metų ir privalo pateikti tik Priežiūros tarnybai ir ikiteisminio tyrimo pareigūnams, prokurorams arba teismui įstatymų nustatyta tvarka.
+3. Lošimų organizatorius dokumentus ir informaciją apie šio straipsnio 2 dalyje nurodytus asmenis privalo saugoti 10 metų ir privalo pateikti tik Priežiūros tarnybai ir ikiteisminio tyrimo pareigūnams, prokurorams arba teismui įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-575](../../pakeitimai/2017/XIII-575.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12076
 
 4. Lošimų organizatorius privalo Vyriausybės nustatyta tvarka pranešti teritorinei valstybinei mokesčių inspekcijai apie laimėjimus ir pralaimėjimus, jei laimėjimo ar pralaimėjimo suma viršija Lietuvos Respublikos įstatymo „Dėl Lietuvos Respublikos gyventojų pajamų brangiam turtui įsigyti arba kitų įsigytų bei perleidžiamų lėšų deklaravimo“ 2 straipsnyje nustatytą ir atsižvelgiant į vartojimo kainų pasikeitimus indeksuotą dydį.
 
@@ -1069,3 +1072,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10-2 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10, 20-6 ir 28 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-575](../../pakeitimai/2017/XIII-575.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12076
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 20 straipsnio pakeitimo įstatymas
