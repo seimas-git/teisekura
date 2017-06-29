@@ -452,9 +452,10 @@ Straipsnio pakeitimai:
 
 2. Nagrinėdama pranešimą, VTEK turi teisę kreiptis į asmenį, kurio veika tiriama, prašydama per jos nurodytą terminą pateikti raštu paaiškinimą ir, esant galimybei, jį pagrindžiančius dokumentus.
 
-3. VTEK pateiktą rekomendaciją turi svarstyti valstybės ar savivaldybės institucija ar įstaiga, ar kitas juridinis asmuo, kuriam rekomendacija pateikta, ir per vieną kalendorinį mėnesį, jeigu VTEK nenurodo vėlesnio termino, nuo rekomendacijos gavimo dienos informuoti VTEK apie svarstymo rezultatus.
+3. VTEK pateiktą rekomendaciją turi svarstyti valstybės ar savivaldybės institucija ar įstaiga, ar kitas juridinis asmuo, kuriems rekomendacija pateikta, ir informuoti VTEK apie svarstymo rezultatus. Informacija VTEK pateikiama nedelsiant priėmus sprendimus dėl priemonių, kurių bus imamasi, atsižvelgiant į VTEK pateiktą rekomendaciją, bet ne vėliau kaip per 30 dienų nuo VTEK rekomendacijos gavimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2179](../../pakeitimai/2015/XII-2179.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20864
+[Nr. XIII-454](../../pakeitimai/2017/XIII-454.md), 2017-06-20, paskelbta TAR 2017-06-29, i. k. 2017-11068
 
 4. Asmenys, trukdantys VTEK atlikti jos funkcijas, atsako įstatymų nustatyta tvarka.
 
@@ -585,3 +586,8 @@ Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-385](../../pakeitimai/2017/XIII-385.md), 2017-05-25, paskelbta TAR 2017-05-31, i. k. 2017-09281
 Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-1666 6 ir 16-1 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-454](../../pakeitimai/2017/XIII-454.md), 2017-06-20, paskelbta TAR 2017-06-29, i. k. 2017-11068
+Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-1666 27 straipsnio pakeitimo įstatymas
