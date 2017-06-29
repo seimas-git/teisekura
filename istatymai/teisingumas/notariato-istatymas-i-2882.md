@@ -235,7 +235,9 @@ Svarbiausieji Notarų rūmų uždaviniai yra:
 
 8) užtikrinti notaro praktikos atlikimą;
 
-9) įgyvendinti kitus Notarų rūmų statute numatytus uždavinius.
+9) įgyvendinti kitus kituose įstatymuose ir Notarų rūmų statute numatytus uždavinius.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-570](../../pakeitimai/2017/XIII-570.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12070
 
 Straipsnio pakeitimai:
 [Nr. IX-1311](../../pakeitimai/2003/IX-1311.md), 2003-01-23, Žin., 2003, Nr. 15-598 (2003-02-12)
@@ -264,7 +266,9 @@ Notarų rūmai, vykdydami savo uždavinius:
 
 10) organizuoja notaro praktikos atlikimą;
 
-11) atlieka kitas Notarų rūmų statute numatytas funkcijas.
+11) atlieka kitas kituose įstatymuose ir Notarų rūmų statute numatytas funkcijas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-570](../../pakeitimai/2017/XIII-570.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12070
 
 Notarų rūmų funkcijoms atlikti iš notarų imamas mokestis, kurio dydį nustato Notarų rūmų susirinkimas.
 
@@ -541,9 +545,18 @@ Nr. VIII-737, 98.05.14, Žin., 1998, Nr.49-1329 (98.05.27)
 
 22(1) straipsnis. Notaro įgaliojimų sustabdymas
 
-Notaro įgaliojimai sustabdomi Lietuvos Respublikos teisingumo ministro įsakymu, jeigu notaras eina renkamas pareigas, išskyrus notarų savivaldos institucijose.
+Notaro įgaliojimai sustabdomi Lietuvos Respublikos teisingumo ministro įsakymu, jeigu:
 
-Notaro įgaliojimai gali būti sustabdomi šio straipsnio pirmojoje dalyje nustatyta tvarka, notarui iškėlus drausmės bylą, taip pat jeigu notaras įtariamas ar kaltinamas padaręs nusikalstamą veiką.
+1) notaras eina renkamas pareigas, išskyrus pareigas notarų savivaldos institucijose;
+
+2) notarui paskiriama Pinigų plovimo ir teroristų finansavimo prevencijos įstatymo 36 straipsnio 1 dalies 6 punkte numatyta poveikio priemonė.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-570](../../pakeitimai/2017/XIII-570.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12070
+
+Notaro įgaliojimai gali būti sustabdomi, Lietuvos Respublikos teisingumo ministro įsakymu notarui iškėlus drausmės bylą, taip pat jeigu notaras įtariamas ar kaltinamas padaręs nusikalstamą veiką.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-570](../../pakeitimai/2017/XIII-570.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12070
 
 Šio straipsnio pirmojoje ir antrojoje dalyse nurodytais atvejais notaro įgaliojimai sustabdomi tol, kol išnyksta pagrindai, dėl kurių buvo sustabdyti notaro įgaliojimai.
 
@@ -576,7 +589,11 @@ Notaro įgaliojimai pasibaigia:
 
 10) jei notaras pažeidė šio įstatymo 20 straipsnio reikalavimus;
 
-11) jei notaras sistemingai daugiau kaip 4 mėnesius iš eilės nemoka mokesčių Notarų rūmams.
+11) jei notaras sistemingai daugiau kaip 4 mėnesius iš eilės nemoka mokesčių Notarų rūmams;
+
+12) įsiteisėjus sprendimui, kuriuo notarui paskirta Pinigų plovimo ir teroristų finansavimo prevencijos įstatymo 36 straipsnio 1 dalies 6 punkte numatyta poveikio priemonė – leidimo vykdyti veiklą panaikinimas.
+Papildyta straipsnio punktu:
+[Nr. XIII-570](../../pakeitimai/2017/XIII-570.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12070
 
 Notaro įgaliojimų pasibaigimas (atleidimas iš pareigų) įforminamas Lietuvos Respublikos teisingumo ministro įsakymu.
 
@@ -1276,3 +1293,8 @@ Lietuvos Respublikos notariato įstatymo Nr. I-2882 31 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1977](../../pakeitimai/2015/XII-1977.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16905
 Lietuvos Respublikos notariato įstatymo Nr. I-2882 1, 2, 3, 4, 6, 6-1, 7, 10-1, 10-2, 14, 19, 20, 22, 24, 26, 29, 34, 37, 39, 40, 42, 43, 49-1, 54, 57, 59 straipsnių pakeitimo, Įstatymo papildymo 20-2 straipsniu ir 7-1, 61 straipsnių pripažinimo netekusiais galios įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-570](../../pakeitimai/2017/XIII-570.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12070
+Lietuvos Respublikos notariato įstatymo Nr. I-2882 9, 10, 22-1 ir 23 straipsnių pakeitimo įstatymas
