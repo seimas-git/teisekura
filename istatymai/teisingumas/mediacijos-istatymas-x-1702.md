@@ -13,7 +13,9 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Šis įstatymas nustato pagrindines civilinių ginčų mediacijos sąlygas, institucijų funkcijas mediacijos srityje, reikalavimus asmenims, siekiantiems teikti mediacijos paslaugas, mediacijos vykdymo tvarką, teisminės mediacijos ypatumus, mediatorių drausminę atsakomybę.
+1. Šis įstatymas nustato pagrindines civilinių ginčų mediacijos sąlygas, institucijų funkcijas mediacijos srityje, reikalavimus asmenims, siekiantiems teikti mediacijos paslaugas, mediacijos vykdymo tvarką, privalomosios mediacijos ir teisminės mediacijos ypatumus, mediatorių drausminę atsakomybę.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-534](../../pakeitimai/2017/XIII-534.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12053
 
 2. Šis įstatymas taikomas neteisminei ir teisminei civilinių ginčų mediacijai, išskyrus dėl tokių teisių ir pareigų iškilusius ginčus, dėl kurių sudarytos taikos sutartys pagal įstatymus laikomos negaliojančiomis. Šis įstatymas netaikomas bylą nagrinėjančio teisėjo vykdomam taikinimui teismo proceso metu.
 
@@ -352,7 +354,9 @@ MEDIACIJOS VYKDYMAS
 
 1. Pradėjus mediaciją, ieškinio senaties terminai sustabdomi.
 
-2. Mediacijos pradžios momentu ieškinio senaties terminų sustabdymo tikslais laikoma diena, kurią viena ginčo šalis tiesiogiai arba per kitą asmenį (atstovą, mediatorių, mediacijos paslaugų administratorių ar kitą įgaliotą asmenį) išsiunčia kitai ginčo šaliai rašytinį pasiūlymą dėl ginčo sprendimo mediacijos būdu.
+2. Mediacijos pradžios momentu ieškinio senaties terminų sustabdymo tikslais laikoma diena, kurią viena ginčo šalis tiesiogiai arba per kitą asmenį (atstovą, mediatorių, mediacijos paslaugų administratorių ar kitą įgaliotą asmenį) išsiunčia kitai ginčo šaliai rašytinį pasiūlymą dėl ginčo sprendimo mediacijos būdu, taip pat diena, kurią viena ginčo šalis ar abi ginčo šalys kreipiasi į Valstybės garantuojamos teisinės pagalbos tarnybą dėl privalomosios mediacijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-534](../../pakeitimai/2017/XIII-534.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12053
 
 3. Mediacijai pasibaigus be taikos sutarties, ieškinio senaties terminas tęsiasi. Šiuo atveju likusi termino dalis pratęsiama Lietuvos Respublikos civilinio kodekso 1.129 straipsnio 3 dalyje nustatyta tvarka.
 
@@ -380,7 +384,6 @@ Privalomoji mediacija taikoma sprendžiant šiuos ginčus:
 1) šeimos ginčus, nagrinėjamus ginčo teisena Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka;
 
 2) kitais įstatymų nustatytais atvejais.
-TAR pastaba. 20 straipsnis įsigalioja 2020-01-01.
 
 21 straipsnis. Kreipimasis dėl privalomosios mediacijos
 
@@ -395,7 +398,6 @@ TAR pastaba. 20 straipsnis įsigalioja 2020-01-01.
 5. Jeigu per penkiolika darbo dienų nuo šio straipsnio 4 dalyje nurodyto pranešimo išsiuntimo dienos negaunamas kitos ginčo šalies sutikimas dėl mediacijos vykdymo, laikoma, kad kita ginčo šalis nesutiko pasinaudoti privalomąja mediacija. Šiais atvejais privalomąją mediaciją inicijavusi ginčo šalis turi teisę kreiptis į teismą dėl ginčo išsprendimo ir yra laikoma, kad ginčo šalis įgyvendino įstatymuose nustatytą reikalavimą pasinaudoti privalomąja mediacija.
 
 6. Valstybės garantuojamos teisinės pagalbos tarnyba turi skirti patalpas privalomajai mediacijai vykdyti. Ginčo šalių ir mediatoriaus susitarimu privalomoji mediacija gali būti vykdoma ir kitose patalpose.
-TAR pastaba. 21 straipsnis įsigalioja 2020-01-01.
 
 22 straipsnis. Privalomosios mediacijos paslaugų apmokėjimas
 
@@ -406,7 +408,6 @@ TAR pastaba. 21 straipsnis įsigalioja 2020-01-01.
 3. Privalomosios mediacijos paslaugos, už kurias apmokama iš valstybės biudžeto lėšų, gali būti teikiamos iki keturių valandų. Jeigu pasibaigus šiam laikui galutinis susitarimas dėl taikaus ginčo sprendimo dar nepasiektas, ginčo šalys gali toliau savanoriškai tęsti mediaciją ginčo šalių lėšomis. Iš valstybės biudžeto lėšų taip pat apmokama už mediatoriaus pasirengimą mediacijai, kuris gali trukti iki vienos valandos, ir mediacijos rezultatų įforminimą, kuris gali trukti iki vienos valandos.
 
 4. Už suteiktas privalomosios mediacijos paslaugas mediatoriams iš valstybės biudžeto lėšų mokamo atlyginimo dydžius ir mokėjimo tvarką nustato Vyriausybė.
-TAR pastaba. 22 straipsnis įsigalioja 2020-01-01.
 
 VI SKYRIUS
 TEISMINĖS MEDIACIJOS YPATUMAI
