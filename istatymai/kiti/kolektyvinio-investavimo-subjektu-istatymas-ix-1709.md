@@ -3051,7 +3051,9 @@ Straipsnio pakeitimai:
 
 6) valdymo įmonė ar investicinė bendrovė pažeidžia Reglamente (EB) Nr. 1060/2009 nustatytus reikalavimus;
 
-7) valdymo įmonė ar investicinė bendrovė nesilaiko Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo reikalavimų;
+7) neteko galios;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-579](../../pakeitimai/2017/XIII-579.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12080
 
 8) valdymo įmonės ar investicinės bendrovės vadovais išrenkami arba vadovų pareigas eina vienas ar keli asmenys, neatitinkantys finansinių priemonių rinkų veiklą reglamentuojančiuose įstatymuose nustatytų nepriekaištingos reputacijos ir priežiūros institucijos nustatytų kvalifikacijos ir patirties reikalavimų;
 
@@ -3264,3 +3266,8 @@ Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-472](../../pakeitimai/2017/XIII-472.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10836
 Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 5 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-579](../../pakeitimai/2017/XIII-579.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12080
+Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 171 straipsnio pakeitimo įstatymas
