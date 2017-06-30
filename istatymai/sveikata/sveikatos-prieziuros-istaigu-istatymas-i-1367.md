@@ -404,7 +404,9 @@ Straipsnio dalies pakeitimai:
 
 7. LNSS viešųjų įstaigų vadovaujančiajam darbuotojui už gerus darbo rezultatus ir gerą darbo pareigų atlikimą paskutinį kalendorinių metų mėnesį iš sutaupytų viešosios įstaigos lėšų, skirtų darbo užmokesčiui, gali būti išmokama premija, kuri negali būti didesnė už tą mėnesį mokamos mėnesinės algos pastoviosios dalies dydį.
 
-8. LNSS viešųjų įstaigų vadovaujantiesiems darbuotojams, su kuriais nutraukiama darbo sutartis šalių susitarimu pagal Darbo kodekso 125 straipsnį, gali būti išmokamos kompensacijos, kurių suma negali viršyti trijų jų vidutinių mėnesinių darbo užmokesčių, apskaičiuotų Vyriausybės nustatyta tvarka.
+8. LNSS viešųjų įstaigų vadovaujantiesiems darbuotojams, su kuriais nutraukiama darbo sutartis šalių susitarimu pagal Darbo kodekso 54 straipsnį, gali būti išmokamos kompensacijos, kurių suma negali viršyti trijų jų vidutinių mėnesinių darbo užmokesčių, apskaičiuotų Vyriausybės nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XII-2468](../../pakeitimai/2016/XII-2468.md), 2016-06-21, paskelbta TAR 2016-07-05, i. k. 2016-18824
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1563](../../pakeitimai/2011/XI-1563.md), 2011-06-30, Žin., 2011, Nr. 86-4177 (2011-07-13)
@@ -1378,3 +1380,13 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 1, 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-63](../../pakeitimai/2016/XIII-63.md), 2016-12-08, paskelbta TAR 2016-12-14, i. k. 2016-28883
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 39 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2468](../../pakeitimai/2016/XII-2468.md), 2016-06-21, paskelbta TAR 2016-07-05, i. k. 2016-18824
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 15-1 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-136](../../pakeitimai/2016/XII-2468.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29840
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 15-1 straipsnio pakeitimo įstatymo Nr. XII-2468 2 straipsnio pakeitimo įstatymas
