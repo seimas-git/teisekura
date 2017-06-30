@@ -77,7 +77,9 @@ TREČIASIS SKIRSNIS
 
 1. Ūkis turi būti įregistruotas Ūkininkų ūkių registre ūkininko vardu.
 
-2. Ūkius Ūkininkų ūkių registre registruoja savivaldybės administracija Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
+2. Ūkininkų ūkių registro valdytoja yra Lietuvos Respublikos žemės ūkio ministerija. Ūkius Ūkininkų ūkių registre registruoja savivaldybės administracija Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
 
 3. Ūkininkų ūkių registre turi būti nurodyti šie ūkio duomenys:
 
@@ -131,7 +133,9 @@ TREČIASIS SKIRSNIS
 
 1. Ūkis įregistruojamas, jei pageidaujančio įregistruoti ūkį asmens pateikti dokumentai atitinka šio Įstatymo 4 straipsnyje nurodytas sąlygas.
 
-2. Ūkis turi būti įregistruotas ir ūkio įregistravimo pažymėjimas išduotas ne vėliau kaip per 10 darbo dienų nuo dokumentų, nurodytų 7 straipsnyje, pateikimo. Jeigu ūkį įregistruoti atsisakoma, priežastys nurodomos raštu. Atsisakymas įregistruoti gali būti skundžiamas teismui įstatymų nustatyta tvarka.
+2. Ūkis turi būti įregistruotas ir ūkio įregistravimo pažymėjimas išduotas ne vėliau kaip per 10 darbo dienų nuo dokumentų, nurodytų šio įstatymo 7 straipsnyje, pateikimo dienos. Jeigu ūkį įregistruoti atsisakoma, priežastys nurodomos raštu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
 
 3. Ūkis neįregistruojamas, jeigu:
 
@@ -141,7 +145,13 @@ TREČIASIS SKIRSNIS
 
 3) pateikti dokumentai neatitinka teisės aktų reikalavimų.
 
-4. Jeigu ūkiui įregistruoti pateiktuose dokumentuose nurodyti duomenys pasikeičia, ūkininkas per 6 mėnesius nuo šių pokyčių atsiradimo dienos privalo pateikti savivaldybės administracijai prašymą, kad šiuos pakitimus įregistruotų, ir dokumentus, patvirtinančius, kad duomenys pasikeitė.
+4. Neteko galios nuo 2018-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
+
+5. Kiekvienais kalendoriniais metais iki gruodžio 31 dienos ūkininkas privalo Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka atnaujinti ūkio duomenis Ūkininkų ūkių registre. Jeigu ūkio duomenys nepasikeitė, ūkininkas privalo šį faktą patvirtinti.
+Papildyta straipsnio dalimi:
+[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
 
 81 straipsnis. Ūkininko ūkio duomenų pasikeitimo įregistravimas ūkininkui mirus
 
@@ -161,9 +171,20 @@ Straipsnio punkto pakeitimai:
 [Nr. X-427](../../pakeitimai/2005/X-427.md), 2005-12-06, Žin., 2005, Nr. 148-5390 (2005-12-20), i. k. 1051010ISTA000X-427
 [Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
 
-3) teismo sprendimu.
+3) teismo sprendimu;
 
-2. Ūkį iš Ūkininkų ūkių registro išregistruoja savivaldybės administracija. Priimtas sprendimas dėl išregistravimo gali būti skundžiamas teismui įstatymų nustatyta tvarka.
+4) nepateikus ūkio duomenų kartą per kalendorinius metus ir per terminą, nustatytą šio straipsnio 2 dalies 2 punkte, nepašalinus nustatytų trūkumų.
+Papildyta straipsnio punktu:
+[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
+
+2. Ūkio išregistravimo iš Ūkininkų ūkių registro tvarka:
+
+1) ūkį iš Ūkininkų ūkių registro išregistruoja savivaldybės, kurios teritorijoje yra įregistruotas ūkis, administracija;
+
+2) iki kitų metų kovo 31 dienos savivaldybės administracija, atlikusi duomenų patikrinimą ir nustačiusi, kad ūkio duomenys Ūkininkų ūkių registrui nebuvo pateikti, apie numatomą ūkio išregistravimą pagal šio straipsnio 1 dalies 4 punktą ūkininką informuoja raštu ir nustato vienų metų terminą nuo ūkininko informavimo dienos nustatytiems trūkumams pašalinti.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
 
 KETVIRTASIS SKIRSNIS
 PARAMA ŪKININKUI IR ŪKININKO SODYBOS STATYBOS SĄLYGOS
@@ -241,3 +262,8 @@ Lietuvos Respublikos ūkininko ūkio įstatymo 10 straipsnio pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2004](../../pakeitimai/2012/XI-2004.md), 2012-05-10, Žin., 2012, Nr. 57-2827 (2012-05-19), i. k. 1121010ISTA0XI-2004
 Lietuvos Respublikos ūkininko ūkio įstatymo 5 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
+Lietuvos Respublikos ūkininko ūkio įstatymo Nr. VIII-1159 6, 8 ir 9 straipsnių pakeitimo įstatymas
