@@ -345,7 +345,10 @@ Straipsnio pakeitimai:
 
 7 straipsnis. Valstybinė kultūros paveldo komisija
 
-Valstybinė kultūros paveldo komisija yra Seimo, Respublikos Prezidento ir Vyriausybės ekspertas ir patarėjas valstybinės nekilnojamojo kultūros paveldo apsaugos politikos klausimais. Komisijos valdymą, finansavimą, uždavinius ir teises nustato Valstybinės kultūros paveldo komisijos įstatymas.
+Valstybinė kultūros paveldo komisija yra Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento ir Lietuvos Respublikos Vyriausybės ekspertė ir patarėja valstybinės kultūros paveldo apsaugos politikos, jos įgyvendinimo, vertinimo ir tobulinimo klausimais. Komisija atskaitinga Seimui. Komisijos valdymą, finansavimą, uždavinius ir teises nustato Valstybinės kultūros paveldo komisijos įstatymas.
+
+Straipsnio pakeitimai:
+[Nr. XIII-582](../../pakeitimai/2017/XIII-582.md), 2017-06-30, paskelbta TAR 2017-07-13, i. k. 2017-12167
 
 TREČIASIS SKIRSNIS
 NEKILNOJAMOJO KULTŪROS PAVELDO APSKAITA IR KULTŪROS PAVELDO OBJEKTO SKELBIMAS SAUGOMU
@@ -406,7 +409,9 @@ Straipsnio pakeitimai:
 
 2. Nacionalinio reikšmingumo lygmens kultūros paveldo objektus ir vietoves kultūros ministro teikimu, pritarus Valstybinei kultūros paveldo komisijai, Vyriausybė skelbia kultūros paminklais. Kultūros paminklus, kurie dėl išskirtinės mokslinės, istorinės ar kultūrinės vertės turi būti prieinami visuomenei, Vyriausybė kultūros ministro teikimu įrašo į Valstybinės reikšmės istorijos, archeologijos ir kultūros objektų sąrašą. Privačios nuosavybės prieinamų visuomenei lankyti kultūros paminklų, įrašytų į Valstybinės reikšmės istorijos, archeologijos ir kultūros objektų sąrašą, tvarkybos finansavimo ir tvarkomųjų paveldosaugos darbų išlaidų kompensavimo tvarką nustato Vyriausybė.
 
-3. Nacionalinio reikšmingumo lygmens kultūros paveldo objektus ir vietoves, kurie neskelbiami kultūros paminklais, ir regioninio reikšmingumo lygmens kultūros paveldo objektus ir vietoves valstybės saugomais skelbia kultūros ministras. Objektai ir vietovės atrenkami atsižvelgiant į nustatytas nekilnojamojo kultūros paveldo objektų ir vietovių vertingąsias savybes ir reikšmingumo kriterijus, jų kultūrinę vertę ir visuomeninę reikšmę.
+3. Nacionalinio reikšmingumo lygmens kultūros paveldo objektus ir vietoves, kurie neskelbiami kultūros paminklais, ir regioninio reikšmingumo lygmens kultūros paveldo objektus ir vietoves valstybės saugomais skelbia kultūros ministras. Dėl nacionalinio reikšmingumo lygmens kultūros paveldo objektų ir vietovių, kurie neskelbiami kultūros paminklais, skelbimo valstybės saugomais būtinas Valstybinės kultūros paveldo komisijos pritarimas. Objektai ir vietovės atrenkami atsižvelgiant į nustatytas nekilnojamojo kultūros paveldo objektų ir vietovių vertingąsias savybes ir reikšmingumo kriterijus, jų kultūrinę vertę ir visuomeninę reikšmę.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-582](../../pakeitimai/2017/XIII-582.md), 2017-06-30, paskelbta TAR 2017-07-13, i. k. 2017-12167
 
 4. Vietinio reikšmingumo lygmens kultūros paveldo objektus ir vietoves savivaldybės saugomais skelbia savivaldybės taryba.
 
@@ -1202,3 +1207,8 @@ Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-73
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2619](../../pakeitimai/2016/XII-2574--2017-01-01.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24193
 Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 5, 6 ir 31-1 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-582](../../pakeitimai/2017/XIII-582.md), 2017-06-30, paskelbta TAR 2017-07-13, i. k. 2017-12167
+Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 7 ir 10 straipsnių pakeitimo įstatymas
