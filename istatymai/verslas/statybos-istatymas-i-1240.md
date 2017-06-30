@@ -1150,7 +1150,9 @@ STATYBĄ LEIDŽIANTYS DOKUMENTAI. STATYBOS UŽBAIGIMAS
 
 5) Radiacinės saugos centras;
 
-6) Valstybinė geležinkelio inspekcija prie Susisiekimo ministerijos;
+6) susisiekimo ministro įgaliota įstaiga, atsakinga už geležinkelių transporto eismo saugą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-591](../../pakeitimai/2017/XIII-426.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11960
 
 7) Neįgaliųjų reikalų departamentas prie Socialinės apsaugos ir darbo ministerijos ar jo įgaliota institucija;
 
@@ -2124,3 +2126,13 @@ Lietuvos Respublikos statybos įstatymo Nr. I-1240 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-336](../../pakeitimai/2017/XIII-336.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07559
 Lietuvos Respublikos statybos įstatymo Nr. I-1240 14 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-426](../../pakeitimai/2017/XIII-426.md), 2017-06-08, paskelbta TAR 2017-06-19, i. k. 2017-10248
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 2 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-591](../../pakeitimai/2017/XIII-426.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11960
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 27 straipsnio pakeitimo įstatymas
