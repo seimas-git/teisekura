@@ -339,9 +339,13 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XI-203](../../pakeitimai/2009/XI-203.md), 2009-03-19, Žin., 2009, Nr. 38-1442 (2009-04-04), i. k. 1091010ISTA00XI-203
 
-21) sutelktinio finansavimo platformos operatoriaus veikla, kaip tai apibrėžta Lietuvos Respublikos sutelktinio finansavimo įstatyme.
+21) sutelktinio finansavimo platformos operatoriaus veikla, kaip tai apibrėžta Lietuvos Respublikos sutelktinio finansavimo įstatyme;
 Papildyta straipsnio punktu:
 [Nr. XII-2691](../../pakeitimai/2016/XII-2691.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26829
+
+22) tarpusavio skolinimo platformos operatoriaus veikla.
+Papildyta straipsnio punktu:
+[Nr. XII-2772](../../pakeitimai/2016/XII-2772.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26973
 
 2. Licencines finansines paslaugas nustato Lietuvos Respublikos įstatymai.
 
@@ -1378,3 +1382,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2 ir 3 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-99](../../pakeitimai/2016/XIII-99.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29411
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 4, 45, 46 straipsnių pakeitimo ir 47 straipsnio pripažinimo netekusiu galios įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XII-2772](../../pakeitimai/2016/XII-2772.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26973
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 3 straipsnio pakeitimo įstatymas
