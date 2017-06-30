@@ -2540,7 +2540,9 @@ Skirsnio pavadinimas keistas:
 
 57 straipsnis. Kompensuojamųjų vaistinių preparatų ir medicinos pagalbos priemonių kainodaros bendrieji reikalavimai
 
-1. Sveikatos apsaugos ministras tvirtina bazines ir didžiausias mažmenines kompensuojamųjų vaistinių preparatų ir kompensuojamųjų medicinos pagalbos priemonių kainas. Vieną kartą per metus jos skelbiamos Kompensuojamųjų vaistinių preparatų kainyne ir Kompensuojamųjų medicinos pagalbos priemonių kainyne. Šie kainynai papildomi ir (ar) patikslinami ne rečiau kaip kartą per ketvirtį. Visi kainynai ir jų papildymai skelbiami Teisės aktų registre. Kainynai įsigalioja po vieno mėnesio nuo jų paskelbimo, jų papildymai ir (ar) patikslinimai – teisės aktų nustatyta tvarka.
+1. Sveikatos apsaugos ministras tvirtina Kompensuojamųjų vaistinių preparatų kainyną ir Kompensuojamųjų medicinos pagalbos priemonių kainyną (toliau – Kainynai), kuriuose nustatomos bazinės ir didžiausios mažmeninės kompensuojamųjų vaistinių preparatų ir kompensuojamųjų medicinos pagalbos priemonių kainos. Kompensuojamųjų vaistinių preparatų kainynas turi būti patvirtintas ne vėliau kaip iki kiekvieno einamųjų metų ketvirčio paskutinio mėnesio 15 dienos, o jo įsigaliojimas numatytas artimiausio ketvirčio pirmą dieną. Kompensuojamųjų medicinos pagalbos priemonių kainynas turi būti patvirtintas ne vėliau kaip iki einamųjų metų birželio 15 dienos, o jo įsigaliojimas numatytas liepos 1 dieną. Kainynų pakeitimai tvirtinami pagal poreikį. Kainynai ir jų pakeitimai skelbiami Sveikatos apsaugos ministerijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-362](../../pakeitimai/2017/XIII-362.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08721
 
 2. Kompensuojamųjų vaistinių preparatų ir kompensuojamųjų medicinos pagalbos priemonių didžiausios mažmeninės kainos apskaičiuojamos prie vaistinio preparato registruotojo ar lygiagretaus importo leidimo turėtojo, ar jų atstovo arba medicinos pagalbos priemonės gamintojo ar jo atstovo deklaruotos kainos pridedant sveikatos apsaugos ministro nustatytus didmeninės ir mažmeninės prekybos antkainius ir pridėtinės vertės mokestį, jeigu vaistinis preparatas ar medicinos pagalbos priemonė apmokestinama šiuo mokesčiu. Didžiausios kompensuojamųjų ekstemporaliųjų vaistinių preparatų mažmeninės kainos apskaičiuojamos prie vaistinių medžiagų didmeninės kainos pridedant ne didesnį kaip 22 procentų šios kainos mažmeninės prekybos antkainį, ne didesnę kaip sveikatos apsaugos ministro patvirtintą šių vaistinių preparatų gamybos vaistinėse kainą, priklausančią nuo gamybos sąnaudų, vaistinių preparatų pakavimui ir ženklinimui naudojamų medžiagų kainas ir pridėtinės vertės mokestį, jeigu vaistinis preparatas apmokestinamas šiuo mokesčiu.
 Straipsnio dalies pakeitimai:
@@ -3433,3 +3435,8 @@ Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2, 8, 24, 25, 29-2, 29-3 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2646](../../pakeitimai/2016/XII-2646.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24686
 Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2 ir 35 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-362](../../pakeitimai/2017/XIII-362.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08721
+Lietuvos Respublikos farmacijos įstatymo Nr. X-709 57 straipsnio pakeitimo įstatymas
