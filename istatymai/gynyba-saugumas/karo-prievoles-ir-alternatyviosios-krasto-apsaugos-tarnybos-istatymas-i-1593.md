@@ -88,6 +88,9 @@ Straipsnio punkto pakeitimai:
 6) moterys, išskyrus tas, kurios raštu pareiškė norą tapti karo prievolininkėmis ir (ar) yra baigusios aukštojoje mokykloje medicinos, slaugos ar akušerijos studijų programas;
 
 7) valstybės pripažintų tradicinių Lietuvos religinių bendruomenių ir bendrijų dvasininkai.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos karo prievolės įstatymo (2011 m. birželio 23 d. redakcija; Žin., 2011, Nr. 86-4150) 3 straipsnio 7 punktas prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, 139 straipsnio 2 daliai.
+Straipsnio punkto pakeitimai:
+[Nr. KT9-N7/2017](../../pakeitimai/2017/KT9-N7_2017.md), 2017-07-04, paskelbta TAR 2017-07-04, i. k. 2017-11471
 
 II SKYRIUS
 PRIVALOMOJI PRADINĖ KARO TARNYBA
@@ -899,3 +902,8 @@ Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 33 ir 34 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-380](../../pakeitimai/2017/XIII-380.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09161
 Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 3 ir 21 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT9-N7/2017](../../pakeitimai/2017/KT9-N7_2017.md), 2017-07-04, paskelbta TAR 2017-07-04, i. k. 2017-11471
+Dėl Lietuvos Respublikos karo prievolės įstatymo nuostatos atitikties Lietuvos Respublikos Konstitucijai
