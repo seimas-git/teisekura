@@ -1036,7 +1036,9 @@ Straipsnio pakeitimai:
 
 6. Programos lėšų naudojimo tvarką, finansuojamų priemonių tikslus, uždavinius, siekiamus rezultatus, paraiškų pateikimo ir vertinimo kriterijus, subsidijų ir dotacijų teikimo tvarką nustato Aplinkos ministerija.
 
-7. Programos lėšas administruoja Lietuvos aplinkos apsaugos investicijų fondas.
+7. Programos lėšas administruoja Aplinkos ministerijos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-584](../../pakeitimai/2017/XIII-584.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11952
 
 Straipsnio pakeitimai:
 [Nr. X-279](../../pakeitimai/2005/X-279.md), 2005-06-28, Žin., 2005, Nr. 84-3111 (2005-07-12)
@@ -2112,3 +2114,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 33 ir 34 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2301](../../pakeitimai/2016/XII-2301.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10405
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 4 ir 34-15 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-584](../../pakeitimai/2017/XIII-584.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11952
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 34 straipsnio pakeitimo įstatymas
