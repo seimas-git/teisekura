@@ -1521,7 +1521,9 @@ MOKSLO IR STUDIJŲ FINANSAVIMAS
 
 1) moksliniams tyrimams, eksperimentinei plėtrai ir meno veiklai plėtoti;
 
-2) administravimui ir ūkiui, susijusiems su moksliniais tyrimais, eksperimentine plėtra ir meno veikla;
+2) administravimui ir ūkiui;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-625](../../pakeitimai/2017/XIII-625.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12341
 
 3) sudėtingos infrastruktūros objektų priežiūrai;
 
@@ -1529,9 +1531,13 @@ MOKSLO IR STUDIJŲ FINANSAVIMAS
 
 2. Nevalstybinėms mokslo ir studijų institucijoms valstybės biudžeto bazinio finansavimo lėšos Vyriausybės nustatyta tvarka skiriamos moksliniams tyrimams, eksperimentinei plėtrai ir meno veiklai plėtoti.
 
-3. Valstybės biudžeto lėšos moksliniams tyrimams, eksperimentinei plėtrai ir meno veiklai plėtoti ir lėšos su moksliniais tyrimais, eksperimentine plėtra ir meno veikla susijusiam administravimui ir ūkiui, mokslo ir studijų institucijoms skiriamos Vyriausybės nustatyta tvarka pagal mokslo ir studijų institucijų mokslinių tyrimų, eksperimentinės plėtros ir meno veiklos vertinimo rezultatus bei finansines galimybes.
+3. Valstybės biudžeto lėšos moksliniams tyrimams, eksperimentinei plėtrai ir meno veiklai plėtoti mokslo ir studijų institucijoms skiriamos Vyriausybės nustatyta tvarka pagal mokslo ir studijų institucijų mokslinių tyrimų, eksperimentinės plėtros ir meno veiklos vertinimo rezultatus ir finansines galimybes.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-625](../../pakeitimai/2017/XIII-625.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12341
 
-4. Valstybės biudžeto lėšos sudėtingos infrastruktūros objektų priežiūrai valstybinėms mokslo ir studijų institucijoms skiriamos Vyriausybės nustatyta tvarka.
+4. Valstybės biudžeto lėšos administravimui ir ūkiui skiriamos pagal vykdomus mokslinius tyrimus, eksperimentinę plėtrą, meno veiklą ir studijas. Valstybės biudžeto lėšos administravimui ir ūkiui bei sudėtingos infrastruktūros objektų priežiūrai valstybinėms mokslo ir studijų institucijoms skiriamos Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-625](../../pakeitimai/2017/XIII-625.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12341
 
 Straipsnio pakeitimai:
 [Nr. XIII-162](../../pakeitimai/2016/XII-2534.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29856
@@ -1694,7 +1700,9 @@ Straipsnio pakeitimai:
 
 3) studentams skatinti;
 
-4) ūkiui ir administravimui, susijusiems su studijomis.
+4) neteko galios.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-625](../../pakeitimai/2017/XIII-625.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12341
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-162](../../pakeitimai/2016/XII-2534.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29856
@@ -1911,3 +1919,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 12 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-455](../../pakeitimai/2017/XIII-455.md), 2017-06-20, paskelbta TAR 2017-06-28, i. k. 2017-10912
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 17 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-625](../../pakeitimai/2017/XIII-625.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12341
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 75 ir 83 straipsnių pakeitimo įstatymas
