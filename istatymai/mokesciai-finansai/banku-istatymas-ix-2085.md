@@ -1866,7 +1866,9 @@ Straipsnio punkto pakeitimai:
 
 8) nebetenkinami reikalavimai, nustatyti banko ar užsienio banko filialo licencijai gauti;
 
-9) padaromas Pinigų plovimo ir teroristų finansavimo prevencijos įstatymo, Indėlių ir įsipareigojimų investuotojams draudimo įstatymo pažeidimas;
+9) padaromas Indėlių ir įsipareigojimų investuotojams draudimo įstatymo pažeidimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-576](../../pakeitimai/2017/XIII-576.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12077
 
 10) banko vadovais paskiriami arba banko vadovų pareigas eina vienas ar keli asmenys, neatitinkantys šio Įstatymo ir kitų teisės aktų nustatytų kvalifikacijos, reputacijos ir patirties reikalavimų tokioms pareigoms eiti;
 
@@ -2516,3 +2518,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 4, 9 ir 40 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-97](../../pakeitimai/2016/XIII-97.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29409
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 36, 62 ir 63 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-576](../../pakeitimai/2017/XIII-576.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12077
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 73 straipsnio pakeitimo įstatymas
