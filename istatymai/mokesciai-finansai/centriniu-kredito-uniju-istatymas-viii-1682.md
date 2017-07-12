@@ -1118,7 +1118,9 @@ Priežiūros institucija nustato priemones, kurios skatintų pranešti jai apie 
 
 6) nebetenkinami reikalavimai, nustatyti licencijai gauti;
 
-7) padaromas Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo, Indėlių ir įsipareigojimų investuotojams draudimo įstatymo pažeidimas;
+7) padaromas Indėlių ir įsipareigojimų investuotojams draudimo įstatymo pažeidimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-577](../../pakeitimai/2017/XIII-577.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12078
 
 8) centrinės kredito unijos vadovais paskiriami arba centrinės kredito unijos vadovų pareigas eina vienas ar keli asmenys, neatitinkantys šio įstatymo ir kitų teisės aktų nustatytų kvalifikacijos, reputacijos ir patirties reikalavimų tokioms pareigoms eiti;
 
@@ -1463,3 +1465,8 @@ Lietuvos Respublikos Centrinės kredito unijos įstatymo Nr. VIII-1682 pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-101](../../pakeitimai/2016/XIII-101.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29413
 Lietuvos Respublikos Centrinės kredito unijos įstatymo Nr. VIII-1682 pakeitimo įstatymo Nr. XII-2566 2 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-577](../../pakeitimai/2017/XIII-577.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12078
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 55 straipsnio pakeitimo įstatymas
