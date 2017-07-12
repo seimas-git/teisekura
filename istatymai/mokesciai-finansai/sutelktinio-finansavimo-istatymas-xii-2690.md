@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2016-11-15, i. k. 2016-26828
+
 LIETUVOS RESPUBLIKOS
 SUTELKTINIO FINANSAVIMO
 ĮSTATYMAS
@@ -407,7 +409,9 @@ Poveikio priemonės gali būti taikomos, kai yra bent vienas iš šių sutelktin
 
 4) nebetenkinamos sąlygos, kurių laikantis sutelktinio finansavimo platformos operatorius buvo įrašytas į viešąjį sutelktinio finansavimo platformų operatorių sąrašą;
 
-5) padaromas Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo pažeidimas;
+5) neteko galios;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-578](../../pakeitimai/2017/XIII-578.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12079
 
 6) trukdoma priežiūros institucijai ar jos įgaliotiems asmenims atlikti sutelktinio finansavimo platformų operatorių veiklos patikrinimus;
 
@@ -459,3 +463,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-578](../../pakeitimai/2017/XIII-578.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12079
+Lietuvos Respublikos sutelktinio finansavimo įstatymo Nr. XII-2690 23 straipsnio pakeitimo įstatymas
