@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2017-01-31, i. k. 2017-01764
+
 LIETUVOS RESPUBLIKOS
 VALSTYBĖS IR SAVIVALDYBIŲ ĮSTAIGŲ DARBUOTOJŲ DARBO APMOKĖJIMO
 ĮSTATYMAS
@@ -237,13 +239,17 @@ Lietuvos Respublikos Vyriausybė, Lietuvos Respublikos kultūros ministras, Liet
 
 17 straipsnis. Įstatymo įsigaliojimas ir taikymas
 
-1. Šio įstatymo 8 straipsnis ir 5 priedas netenka galios 2017 m. rugpjūčio 31 d.
+1. Šio įstatymo 8 straipsnis ir 5 priedas netenka galios 2018 m. rugpjūčio 31 d.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-599](../../pakeitimai/2017/XIII-599.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12171
 
 2. Iki šio įstatymo įsigaliojimo į pareigas priimti biudžetinių įstaigų darbuotojai, kurie neturi jų pareigoms eiti būtino išsilavinimo ar profesinės kvalifikacijos, toliau eina pareigas, bet ne ilgiau kaip iki 2022 m. sausio 1 d. Per šį laikotarpį aukštojo išsilavinimo ar profesinės kvalifikacijos neįgiję biudžetinių įstaigų darbuotojai atleidžiami iš einamų pareigų, nemokant jiems išeitinės išmokos.
 
 3. Šio įstatymo 14 straipsnio 7–11 dalių nuostatos taikomos atliekant biudžetinių įstaigų darbuotojų, išskyrus darbininkus, 2017 metų ir vėlesnių metų veiklos vertinimą. Įsigaliojus šiam įstatymui, metinės užduotys, siektini rezultatai ir jų vertinimo rodikliai biudžetinių įstaigų darbuotojams, kurie į pareigas buvo priimti iki šio įstatymo įsigaliojimo, pirmą kartą nustatomi iki 2017 m. vasario 28 d. Biudžetinių įstaigų darbuotojų praėjusių metų veikla pirmą kartą įvertinama iki 2018 m. sausio 31 d.
 
-4. Biudžetinių įstaigų darbuotojams, kurių darbo užmokestis, įsigaliojus šiam įstatymui, yra mažesnis, palyginti su iki šio įstatymo įsigaliojimo buvusiu nustatytu darbo užmokesčiu, ne ilgiau kaip iki 2018 m. sausio 31 d. mokamas iki 2016 m. gruodžio 31 d. jiems nustatytas darbo užmokestis (tarnybinis atlyginimas su priedais). Biudžetinių įstaigų darbuotojams, kurių pareiginės algos pastovioji dalis, įsigaliojus šiam įstatymui, yra mažesnė, palyginti su iki 2016 m. gruodžio 31 d. buvusiu nustatytu tarnybiniu atlyginimu, mokama iki šio įstatymo įsigaliojimo nustatyto tarnybinio atlyginimo dydžio pareiginės algos pastovioji dalis tol, kol jie eina tas pačias pareigas.
+4. Biudžetinių įstaigų darbuotojams, kurių darbo užmokestis, įsigaliojus šiam įstatymui, yra mažesnis, palyginti su iki šio įstatymo įsigaliojimo buvusiu nustatytu darbo užmokesčiu, ne ilgiau kaip iki 2018 m. sausio 31 d. mokamas iki 2016 m. gruodžio 31 d. jiems nustatytas darbo užmokestis (tarnybinis atlyginimas su priedais), išskyrus šio įstatymo 8 straipsnyje ir 5 priede nurodytus darbuotojus, kuriems iki 2016 m. gruodžio 31 d. nustatytas darbo užmokestis mokamas ne ilgiau kaip iki 2018 m. rugpjūčio 31 d. Biudžetinių įstaigų darbuotojams, kurių pareiginės algos pastovioji dalis, įsigaliojus šiam įstatymui, yra mažesnė, palyginti su iki 2016 m. gruodžio 31 d. buvusiu nustatytu tarnybiniu atlyginimu, mokama iki šio įstatymo įsigaliojimo nustatyto tarnybinio atlyginimo dydžio pareiginės algos pastovioji dalis tol, kol jie eina tas pačias pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-599](../../pakeitimai/2017/XIII-599.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12171
 
 5. 2017 metais apskaičiuojant biudžetinių įstaigų darbuotojų pareiginės algos pastoviąją dalį, taikomas Lietuvos Respublikos valstybės politikų, teisėjų, valstybės pareigūnų ir valstybės tarnautojų pareiginės algos (atlyginimo) bazinio dydžio, taikomo 2017 metais, įstatyme nustatytas pareiginės algos bazinis dydis. Apskaičiuojant 2018 metų ir vėlesnių metų biudžetinių įstaigų darbuotojų pareiginės algos pastoviąją dalį, taikomas šio įstatymo 6 straipsnyje nustatyta tvarka patvirtintas pareiginės algos bazinis dydis.
 
@@ -251,11 +257,16 @@ Lietuvos Respublikos Vyriausybė, Lietuvos Respublikos kultūros ministras, Liet
 
 7. Valstybės biudžeto lėšos šiam įstatymui įgyvendinti 2017–2021 metais skiriamos įvertinus biudžetinių įstaigų optimizavimo ir jų vykdomų funkcijų konsolidavimo galimybes.
 
-8. Šio įstatymo 14 straipsnio 2 dalis įsigalioja 2017 m. rugsėjo 1 d.
+8. Šio įstatymo 14 straipsnio 2 dalis įsigalioja 2018 m. rugsėjo 1 d.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-599](../../pakeitimai/2017/XIII-599.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12171
 
-9. Šio įstatymo 14 straipsnio 2 dalies redakcija, galiojanti iki 2017 m. rugpjūčio 31 d.:
+9. Šio įstatymo 14 straipsnio 2 dalies redakcija, galiojanti iki 2018 m. rugpjūčio 31 d.:
 
 „2. Kultūros ir meno darbuotojų, socialinių paslaugų srities darbuotojų, sveikatos priežiūros specialistų praėjusių kalendorinių metų veikla vertinama vadovaujantis atitinkamai Lietuvos Respublikos kultūros ministro, Lietuvos Respublikos socialinės apsaugos ir darbo ministro, Lietuvos Respublikos sveikatos apsaugos ministro patvirtintu atitinkamos srities kultūros ir meno darbuotojų, socialinių paslaugų srities darbuotojų ar sveikatos priežiūros specialistų veiklos vertinimo tvarkos aprašu. Kitų biudžetinių įstaigų darbuotojų praėjusių kalendorinių metų veikla vertinama vadovaujantis Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos patvirtintu biudžetinių įstaigų darbuotojų veiklos vertinimo tvarkos aprašu.“
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-599](../../pakeitimai/2017/XIII-599.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12171
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -2194,3 +2205,10 @@ PAREIGINĖS ALGOS PASTOVIOSIOS DALIES KOEFICIENTŲ DIDINIMAS DARBUOTOJAMS, DIRBA
 45. Ikimokyklinio ugdymo mokyklų, bendrųjų bendrojo ugdymo ir profesinio mokymo įstaigų specialiesiems pedagogams pareiginės algos pastoviosios dalies koeficientas didinamas 5–15 procentų.
 
 _____________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-599](../../pakeitimai/2017/XIII-599.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12171
+Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo įstatymo Nr. XIII-198 17 straipsnio pakeitimo įstatymas
