@@ -214,7 +214,9 @@ Straipsnio dalies pakeitimai:
 
 6. Suimtųjų dienotvarkėje privalo būti numatytas darbo, poilsio, buvimo gryname ore, mokymosi, socialinėms ir psichologinėms programoms skirtas laikas.
 
-7. Tardymo izoliatoriaus administracija ypatingų situacijų metu veikia vadovaudamasi Bausmių vykdymo kodekso 118 ir 119 straipsnių, o specialiąsias priemones ir šaunamuosius ginklus naudoja vadovaudamasi Bausmių vykdymo kodekso 120–124 straipsnių nuostatomis.
+7. Tardymo izoliatoriaus administracija ypatingų situacijų metu veikia vadovaudamasi Bausmių vykdymo kodekso 118 ir 119 straipsnių nuostatomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-495](../../pakeitimai/2017/XIII-495.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10916
 
 ANTRASIS SKIRSNIS
 TARDYMO IZOLIATORIUOSE LAIKOMŲ ASMENŲ TEISINĖ PADĖTIS
@@ -827,3 +829,8 @@ Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 14, 23, 31 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-399](../../pakeitimai/2017/XIII-399.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09783
 Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 7 ir 8 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-495](../../pakeitimai/2017/XIII-495.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10916
+Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 11 straipsnio pakeitimo įstatymas
