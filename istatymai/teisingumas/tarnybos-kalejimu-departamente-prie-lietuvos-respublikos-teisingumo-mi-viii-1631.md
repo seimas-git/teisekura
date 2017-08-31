@@ -47,6 +47,14 @@ Tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerij
 
 4. Pataisos pareigūnas – statutinis valstybės tarnautojas, priimtas į tarnybą Kalėjimų departamente ar jam pavaldžioje įstaigoje.
 
+5. Prievarta – pataisos pareigūno veiklos metodas, kuris taikomas, kai nevykdomi Kalėjimų departamento, pataisos įstaigos arba tardymo izoliatoriaus administracijos reikalavimai ar nurodymai arba siekiama išvengti pavojaus.
+Papildyta straipsnio dalimi:
+[Nr. XIII-496](../../pakeitimai/2017/XIII-496.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10917
+
+6. Statute vartojamos sąvokos „fizinė prievarta“, „psichinė prievarta“ ir „specialiosios priemonės“ suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos policijos įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XIII-496](../../pakeitimai/2017/XIII-496.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10917
+
 3 straipsnis. Kalėjimų departamento ir jam pavaldžių įstaigų statusas ir uždaviniai
 
 1. Kalėjimų departamentas yra biudžetinė įstaiga prie Lietuvos Respublikos teisingumo ministerijos (toliau – Teisingumo ministerija). Kalėjimų departamentas turi antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
@@ -388,7 +396,9 @@ TARNYBINIAI RANGAI IR TARNYBINĖ UNIFORMA
 3. Tarnybinės uniformos išdavimo normas ir dėvėjimo tvarką nustato teisingumo ministras.
 
 ŠEŠTASIS SKIRSNIS
-PATAISOS PAREIGŪNŲ TEISINĖ PADĖTIS
+PATAISOS PAREIGŪNŲ TEISINĖ PADĖTIS. PRIEVARTOS PANAUDOJIMAS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-496](../../pakeitimai/2017/XIII-496.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10917
 
 25 straipsnis. Pataisos pareigūnų teisinė padėtis
 
@@ -414,13 +424,93 @@ PATAISOS PAREIGŪNŲ TEISINĖ PADĖTIS
 
 3) sulaikyti asmenis, įeinančius (išeinančius) į (iš) pataisos įstaigas (įstaigų) ir tardymo izoliatorius (izoliatorių), ir įmones (įmonių), kuriose dirba suimtieji ir nuteistieji, atliekantys arešto, terminuoto laisvės atėmimo ir laisvės atėmimo iki gyvos galvos bausmes, jei jie įtariami padarę teisės pažeidimą, iki atvyks policijos pareigūnai ar kiti subjektai, turintys teisę priimti sprendimą dėl teisės pažeidimo;
 
-4) turėti, saugoti ir panaudoti šaunamuosius ginklus ir specialiąsias priemones Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Bausmių vykdymo kodekse, Suėmimo vykdymo įstatyme, kituose Lietuvos Respublikos įstatymuose nustatytais atvejais ir tvarka. Šią teisę turi tik specialią mokymo programą baigę pataisos pareigūnai;
+4) šiame statute nustatytomis sąlygomis panaudoti prievartą ir šaunamąjį ginklą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-496](../../pakeitimai/2017/XIII-496.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10917
 
 5) įstatymų nustatyta tvarka neatlygintinai gauti iš valstybės ir savivaldybių institucijų ir įstaigų, kitų juridinių ir fizinių asmenų informaciją, būtiną Kalėjimų departamento ir jam pavaldžių įstaigų uždaviniams įgyvendinti.
 
 2. Pataisos pareigūnai turi teisę Valstybės tarnybos įstatymo nustatyta tvarka dirbti kitą darbą ir gauti už tai atlyginimą.
 
 3. Pataisos pareigūnai gali turėti ir kitų Lietuvos Respublikos įstatymuose, kituose teisės aktuose nustatytų teisių.
+
+261 straipsnis. Prievartos naudojimo sąlygos
+
+1. Prievarta gali būti naudojama tik tarnybinio būtinumo atvejais ir tik tiek, kiek to reikia tarnybinei pareigai įvykdyti. Pataisos pareigūnas naudoti prievartą privalo adekvačiai esamoms aplinkybėms ir proporcingai esamam pavojui, atsižvelgdamas į konkrečią situaciją, teisės pažeidimo pobūdį, intensyvumą ir individualias pažeidėjo savybes.
+
+2. Pataisos pareigūnas turi teisę panaudoti psichinę ir (ar) fizinę prievartą.
+
+3. Prievartą pataisos pareigūnas turi teisę panaudoti šiais atvejais:
+
+1) saugodamas ar siekdamas apsaugoti asmenis nuo gresiančio pavojaus gyvybei ar sveikatai;
+
+2) kai asmuo nevykdo Kalėjimų departamento, pataisos įstaigos arba tardymo izoliatoriaus administracijos reikalavimų ar nurodymų (siekdamas priversti asmenį paklusti), taip pat sulaikydamas asmenis (jeigu jie priešinasi);
+
+3) atremdamas kėsinimąsi į šaunamąjį ginklą, specialiąsias priemones, ryšio priemones ir siekdamas šiuos objektus susigrąžinti;
+
+4) atremdamas Kalėjimų departamento ir jam pavaldžių įstaigų statinių, transporto priemonių, turto, teritorijų užpuolimus;
+
+5) patekdamas į teritorijas, patalpas ar transporto priemones per kratą ar poėmį, taip pat kai jose, turimais duomenimis, gali slėptis asmenys, galimai padarę nusikalstamą veiką;
+
+6) užkirsdamas kelią nusikalstamai veikai;
+
+7) ypatingos situacijos (nuteistųjų ar suimtųjų riaušių, grupinio pasipriešinimo pataisos įstaigos arba tardymo izoliatoriaus administracijai ar neteisėtų grupinių veiksmų, šiurkščiai pažeidžiančių pataisos įstaigos arba tardymo izoliatoriaus vidaus tvarką, įkaitų grobimo atvejais) metu.
+
+4. Pataisos pareigūnas turi teisę naudoti antrankius ir surišimo priemones:
+
+1) prieš agresyvius ar linkusius žalotis asmenis;
+
+2) konvojuodamas arba pristatydamas į policijos įstaigą ar kitą instituciją ar įstaigą asmenis, atlikdamas šių asmenų apžiūrą.
+
+5. Fizinė prievarta naudojama tik tada, kai psichinė prievarta buvo neveiksminga arba kai bet koks delsimas kelia pavojų pataisos pareigūno ar kito asmens gyvybei ar sveikatai.
+
+6. Pataisos pareigūnas fizinės prievartos metu prieš asmenis gali naudoti specialiąsias priemones, kurių specifikaciją ir naudojimo tvarką nustato Vyriausybė.
+
+7. Jeigu nėra neišvengiamo pavojaus pataisos pareigūno ar kitų asmenų gyvybei ar sveikatai, fizinę prievartą ir specialiąsias priemones (išskyrus antrankius, asmenų sulaikymo, surišimo ar tramdymo priemones ar įrankius) naudoti draudžiama:
+
+1) prieš asmenis, jeigu pataisos pareigūnui žinoma arba yra akivaizdu, kad jie neįgalieji;
+
+2) prieš asmenis, jeigu pataisos pareigūnui žinoma, kad jie turi neliečiamybės teisę;
+
+3) prieš moteris, jeigu pataisos pareigūnui žinoma arba akivaizdu, kad jos nėščios;
+
+4) prieš nepilnamečius asmenis, jeigu pataisos pareigūnui žinomas jų amžius arba jų išvaizda atitinka amžių.
+
+8. Pataisos pareigūnas, panaudojęs prievartą ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, turi suteikti asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie pataisos pareigūno panaudotą prievartą, jeigu tai lėmė asmens mirtį arba gyvybei pavojingą sveikatos sutrikdymą, nedelsiant pranešama prokurorui.
+
+9. Pataisos pareigūnai turi būti specialiai parengti ir reguliariai tikrinami, ar jie sugeba veikti situacijomis, susijusiomis su psichinės ar fizinės prievartos naudojimu. Pataisos pareigūnų parengimo ir tikrinimo tvarką nustato Vyriausybė.
+
+Papildyta straipsniu:
+[Nr. XIII-496](../../pakeitimai/2017/XIII-496.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10917
+
+262 straipsnis. Šaunamojo ginklo naudojimo sąlygos
+
+1. Pataisos pareigūnas turi teisę panaudoti šaunamąjį ginklą šiais atvejais:
+
+1) atremdamas ginkluotus Kalėjimų departamento ir jam pavaldžių įstaigų statinių, transporto priemonių, turto, teritorijų užpuolimus;
+
+2) gindamasis ar gindamas kitą asmenį nuo pradėto ar tiesiogiai gresiančio pavojingo gyvybei ar sveikatai nusikalstamo kėsinimosi;
+
+3) sulaikydamas nusikalstamą veiką galimai padariusį asmenį, jeigu kyla neišvengiamas pavojus pataisos pareigūno ar kito asmens gyvybei ar sveikatai;
+
+4) ypatingos situacijos (nuteistųjų ar suimtųjų riaušių, grupinio pasipriešinimo pataisos įstaigos arba tardymo izoliatoriaus administracijai ar neteisėtų grupinių veiksmų, šiurkščiai pažeidžiančių pataisos įstaigos arba tardymo izoliatoriaus vidaus tvarką, įkaitų grobimo atvejais) metu.
+
+2. Šaunamasis ginklas gali būti panaudotas tik išimtiniais atvejais, kai tai neišvengiamai būtina, ir tada, kai psichinė ir fizinė prievarta buvo neveiksminga arba kyla neišvengiamas pavojus asmens gyvybei ar sveikatai.
+
+3. Ketindamas naudoti šaunamąjį ginklą pataisos pareigūnas privalo įspėti apie šį ketinimą, suteikdamas asmeniui galimybę įvykdyti teisėtus reikalavimus, išskyrus atvejus, kai delsimas kelia neišvengiamą pavojų pataisos pareigūno arba kito asmens gyvybei ar sveikatai arba kai toks įspėjimas yra neįmanomas.
+
+4. Kai neišvengiamo pavojaus pataisos pareigūno ar kitų asmenų gyvybei ar sveikatai nėra, šaunamąjį ginklą panaudoti draudžiama:
+
+1) žmonių susibūrimo vietose, jeigu dėl to gali nukentėti pašaliniai asmenys, išskyrus šio straipsnio 1 dalies 1 punkte nurodytą atvejį;
+
+2) patalpose, kuriose yra sprogstamųjų medžiagų, lengvai užsidegančių medžiagų, galinčių sukelti pavojų asmens gyvybei ir sveikatai ar visuomenės saugumui.
+
+5. Pataisos pareigūnas, panaudojęs šaunamąjį ginklą ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, turi suteikti asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie pataisos pareigūno panaudotą šaunamąjį ginklą, jeigu tai lėmė asmens mirtį arba sveikatos sutrikdymą, nedelsiant pranešama prokurorui.
+
+6. Pataisos pareigūnai turi būti specialiai parengti ir reguliariai tikrinami, ar jie sugeba veikti situacijomis, susijusiomis su šaunamųjų ginklų naudojimu. Pataisos pareigūnų parengimo ir tikrinimo tvarką nustato Vyriausybė.
+
+Papildyta straipsniu:
+[Nr. XIII-496](../../pakeitimai/2017/XIII-496.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10917
 
 27 straipsnis. Profesinių interesų įgyvendinimas
 
@@ -1131,3 +1221,8 @@ Lietuvos Respublikos tarnybos Kalėjimų departamente prie Lietuvos Respublikos 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2713](../../pakeitimai/2016/XII-2713.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26497
 Lietuvos Respublikos Tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerijos statuto 30 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-496](../../pakeitimai/2017/XIII-496.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10917
+Lietuvos Respublikos tarnybos kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerijos statuto 2, 26 straipsnių, šeštojo skirsnio pavadinimo pakeitimo ir Statuto papildymo 26-1, 26-2 straipsniais įstatymas
