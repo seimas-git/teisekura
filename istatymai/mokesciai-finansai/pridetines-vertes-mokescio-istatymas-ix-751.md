@@ -758,12 +758,13 @@ Straipsnio pakeitimai:
 
 3. Lengvatinis 9 procentų PVM tarifas taikomas:
 
-1) iki 2017 m. gegužės 31 d. šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
-TAR pastaba. 19 straipsnio 3 dalies 1 punkto nuostatos taikomos tame punkte nurodytoms prekėms, faktiškai patiektoms iki 2017 m. gegužės 31 d.
+1) iki 2017 m. gruodžio 31 d. šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
+TAR pastaba. 1 punkto nuostatos taikomos tame punkte nurodytoms prekėms, faktiškai patiektoms nuo 2017 m. spalio 1 d. iki 2017 m. gruodžio 31 d.
 Straipsnio punkto pakeitimai:
 [Nr. XII-1380](../../pakeitimai/2014/XII-1380.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19664
 [Nr. XII-1910](../../pakeitimai/2015/XII-1502.md), 2015-06-30, paskelbta TAR 2015-07-01, i. k. 2015-10504
 [Nr. XIII-154](../../pakeitimai/2016/XII-2697.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29793
+[Nr. XIII-638](../../pakeitimai/2017/XIII-638.md), 2017-09-19, paskelbta TAR 2017-09-26, i. k. 2017-15114
 
 2) knygoms ir neperiodiniams informaciniams leidiniams (įskaitant vadovėlius, pratybų sąsiuvinius, enciklopedijas, žodynus, žinynus, informacines brošiūras, nuotraukų ir reprodukcijų albumus, vaikiškas knygeles su paveikslėliais, piešimo ir spalvinimo knygeles, spausdintas ar rankraštines natas, žemėlapius, schemas ir brėžinius, tačiau išskyrus kalendorius, užrašų knygeles ir kitus panašaus pobūdžio spaudinius);
 
@@ -3437,4 +3438,9 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 11.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-154](../../pakeitimai/2016/XII-2697.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29793
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-638](../../pakeitimai/2017/XIII-638.md), 2017-09-19, paskelbta TAR 2017-09-26, i. k. 2017-15114
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
