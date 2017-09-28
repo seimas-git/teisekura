@@ -304,6 +304,10 @@ Straipsnio pakeitimai:
 
 11) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
 
+11. Valstybinė atominės energetikos saugos inspekcija kartu su Sveikatos apsaugos ministerija, suderinę su Vidaus reikalų ministerija, tvirtina aprašą, kuriuo nustatoma branduolinės energetikos objektų, esančių Lietuvos Respublikoje ir kaimyninėse valstybėse, kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais ir veiklos su jonizuojančiosios spinduliuotės šaltiniais pavojų įvertinimo tvarka, skirta avarinės parengties kategorijoms, avarijų klasėms, avarinės parengties zonoms ir avarinio planavimo atstumams nustatyti pasirengiant branduoliniams ir radiologiniams incidentams bei branduolinėms ir radiologinėms avarijoms.
+Papildyta straipsnio dalimi:
+[Nr. XIII-656](../../pakeitimai/2017/XIII-656.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16014
+
 2. Valstybinės atominės energetikos saugos inspekcijos funkcijos yra atskirtos nuo kitų institucijų, įstaigų ar organizacijų, užsiimančių branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais plėtra ar jonizuojančios spinduliuotės šaltinių naudojimu verčiantis branduolinės energetikos srities veikla.
 
 Straipsnio pakeitimai:
@@ -874,3 +878,8 @@ Lietuvos Respublikos radiacinės saugos įstatymo Nr. VIII-1019 2, 6, 7, 7-1, 8,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2551](../../pakeitimai/2016/XII-2551.md), 2016-06-30, paskelbta TAR 2016-07-07, i. k. 2016-19357
 Lietuvos Respublikos radiacinės saugos įstatymo Nr. VIII-1019 7 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-656](../../pakeitimai/2017/XIII-656.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16014
+Lietuvos Respublikos radiacinės saugos įstatymo Nr. VIII-1019 7-1 straipsnio pakeitimo įstatymas
