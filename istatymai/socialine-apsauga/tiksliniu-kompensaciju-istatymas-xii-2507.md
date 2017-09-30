@@ -18,9 +18,22 @@ BENDROSIOS NUOSTATOS
 
 3. Pagal šį įstatymą taip pat mokamos iki šio įstatymo įsigaliojimo paskirtos ir mokėtos slaugos ir priežiūros (pagalbos) išlaidų tikslinės kompensacijos ir tikslinis priedas.
 
-4. Šis įstatymas taikomas Europos Sąjungos valstybių narių ar Europos ekonominės erdvės susitarimą sudariusių valstybių piliečiams ir jų šeimų nariams, nuolat Lietuvos Respublikoje gyvenantiems užsieniečiams, Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaravusiems gyvenamąją vietą Lietuvos Respublikoje (neturintiems gyvenamosios vietos – įtrauktiems į gyvenamosios vietos neturinčių asmenų apskaitą pagal savivaldybę, kurios teritorijoje gyvena), asmenims, kuriems, vadovaujantis Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentais, turi būti taikomas šis įstatymas.
+4. Šis įstatymas taikomas asmenims, kurių duomenys apie gyvenamąją vietą Lietuvos Respublikoje (neturintiems gyvenamosios vietos – apie savivaldybę, kurios teritorijoje gyvena) yra įrašyti į Lietuvos Respublikos gyventojų registrą:
 
-5. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
+1) Lietuvos Respublikos piliečiams;
+
+2) Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečiams ir jų šeimos nariams, kuriems išduoti dokumentai, patvirtinantys ar suteikiantys teisę gyventi Lietuvos Respublikoje;
+
+3) užsieniečiams, turintiems Lietuvos Respublikos ilgalaikio gyventojo leidimą gyventi Europos Sąjungoje;
+
+4) užsieniečiams, kuriems suteiktas prieglobstis Lietuvos Respublikoje.
+
+5. Šis įstatymas taip pat taikomas asmenims, kuriems taikomi Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentai.
+
+6. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
+
+Straipsnio pakeitimai:
+[Nr. XIII-450](../../pakeitimai/2017/XIII-450.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10814
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -38,7 +51,9 @@ BENDROSIOS NUOSTATOS
 
 3. Tikslinėms kompensacijoms administruoti savivaldybių administracijoms skiriama iki 4 procentų tikslinėms kompensacijoms mokėti skirtų lėšų. Konkretų tikslinėms kompensacijoms administruoti skiriamų lėšų procento dydį iki biudžetinių metų pradžios nustato Lietuvos Respublikos socialinės apsaugos ir darbo ministras (toliau – socialinės apsaugos ir darbo ministras). Tikslinėms kompensacijoms administruoti panaudojama ne didesnė lėšų suma, negu tikslinėms kompensacijoms administruoti nustatytas skiriamų lėšų procento dydis nuo panaudotų lėšų šioms išmokoms mokėti.
 
-4. Valstybės biudžeto lėšų tikslinėms kompensacijoms administruoti paskirstymo, pervedimo, naudojimo, atsiskaitymo ir kontrolės tvarką nustato socialinės apsaugos ir darbo ministras.
+4. Valstybės biudžeto lėšų tikslinėms kompensacijoms mokėti ir administruoti paskirstymo, pervedimo, naudojimo, atsiskaitymo ir kontrolės tvarką nustato socialinės apsaugos ir darbo ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-450](../../pakeitimai/2017/XIII-450.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10814
 
 II SKYRIUS
 ASMENYS, TURINTYS TEISĘ GAUTI TIKSLINĘ KOMPENSACIJĄ, IR TIKSLINIŲ KOMPENSACIJŲ DYDŽIAI
@@ -203,3 +218,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-150](../../pakeitimai/2016/XIII-150.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29783
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 7 ir 10 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-450](../../pakeitimai/2017/XIII-450.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10814
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 ir 3 straipsnių pakeitimo įstatymas
