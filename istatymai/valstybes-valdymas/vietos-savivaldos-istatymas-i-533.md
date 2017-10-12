@@ -69,6 +69,10 @@ BENDROSIOS NUOSTATOS
 Straipsnio dalies pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
 
+20. Išplėstinė seniūnaičių sueiga – seniūnaičių ir seniūnijos aptarnaujamoje teritorijoje veikiančių bendruomeninių organizacijų deleguotų atstovų susirinkimas, kuriame sprendžiami šio įstatymo nustatyti klausimai.
+Papildyta straipsnio dalimi:
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
+
 Straipsnio pakeitimai:
 [Nr. XI-1327](../../pakeitimai/2011/XI-1327.md), 2011-04-19, Žin., 2011, Nr. 52-2504 (2011-05-03)
 [Nr. XI-2387](../../pakeitimai/2012/XI-2387.md), 2012-11-08, Žin., 2012, Nr. 136-6958 (2012-11-24)
@@ -165,7 +169,9 @@ Straipsnio punkto pakeitimai:
 
 10) maitinimo paslaugų organizavimas teisės aktų nustatyta tvarka švietimo įstaigose, įgyvendinančiose mokymą pagal ikimokyklinio, priešmokyklinio ir bendrojo lavinimo programas;
 
-11) savivaldybėms įstatymais priskirtų geodezijos ir kartografijos darbų organizavimas ir vykdymas;
+11) savivaldybėms įstatymuose priskirtų geodezijos ir kartografijos darbų, išskyrus savivaldybės erdvinių duomenų rinkinio tvarkymą, organizavimas ir vykdymas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-602](../../pakeitimai/2017/XIII-443.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12175
 
 12) socialinių paslaugų planavimas ir teikimas, socialinių paslaugų įstaigų steigimas, išlaikymas ir bendradarbiavimas su nevyriausybinėmis organizacijomis;
 
@@ -333,9 +339,14 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XII-1570](../../pakeitimai/2015/XII-1570.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05583
 
-38) kitos pagal įstatymus perduotos funkcijos.
+38) savivaldybės erdvinių duomenų rinkinio tvarkymas;
+Papildyta straipsnio punktu:
+[Nr. XIII-602](../../pakeitimai/2017/XIII-443.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12175
+
+39) kitos pagal įstatymus perduotos funkcijos.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1570](../../pakeitimai/2015/XII-1570.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05583
+[Nr. XIII-602](../../pakeitimai/2017/XIII-443.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12175
 
 Straipsnio pakeitimai:
 [Nr. XI-921](../../pakeitimai/2010/XI-921.md), 2010-06-22, Žin., 2010, Nr. 81-4219 (2010-07-10)
@@ -596,7 +607,9 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
 
-6. Komitetų darbe patariamojo balso teise reglamento nustatyta tvarka gali dalyvauti visuomenės atstovai – seniūnaičiai, ekspertai, valstybės tarnautojai ir kiti suinteresuoti asmenys. Kai komiteto posėdyje svarstomas su valstybės, tarnybos ar komercine paslaptimi susijęs klausimas, komitetas gali nuspręsti jį nagrinėti uždarame posėdyje.
+6. Komitetų darbe patariamojo balso teise reglamento nustatyta tvarka gali dalyvauti visuomenės atstovai – seniūnaičiai, išplėstinės seniūnaičių sueigos deleguoti atstovai, ekspertai, valstybės tarnautojai ir kiti suinteresuoti asmenys. Kai komiteto posėdyje svarstomas su valstybės, tarnybos ar komercine paslaptimi susijęs klausimas, komitetas gali nuspręsti jį nagrinėti uždarame posėdyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
 
 7. Komitetų posėdžių darbotvarkės ne vėliau kaip prieš 2 darbo dienas iki komiteto posėdžio pradžios paskelbiamos savivaldybės interneto svetainėje.
 
@@ -651,9 +664,10 @@ Straipsnio dalies pakeitimai:
 
 5. Įstatymų nustatytais atvejais arba savivaldybės tarybos sprendimu gali būti sudaromos ir kitos nuolatinės (tos kadencijos laikotarpiui) bei laikinosios (atskiriems klausimams nagrinėti) komisijos.
 
-6. Savivaldybės tarybos sudaromų komisijų nariais gali būti savivaldybės tarybos nariai, valstybės tarnautojai, ekspertai, gyvenamųjų vietovių bendruomenių atstovai – seniūnaičiai, visuomenės atstovai (Lietuvos Respublikoje įregistruotų viešųjų juridinių asmenų, išskyrus valstybės ar savivaldybės institucijas ar įstaigas, įgalioti atstovai), bendruomeninių organizacijų atstovai, kiti savivaldybės gyventojai. Etikos komisijoje ir Antikorupcijos komisijoje seniūnaičiai arba seniūnaičiai ir visuomenės atstovai turi sudaryti ne mažiau kaip 1/3 komisijos narių.
+6. Savivaldybės tarybos sudaromų komisijų nariais gali būti savivaldybės tarybos nariai, valstybės tarnautojai, ekspertai, gyvenamųjų vietovių bendruomenių atstovai – seniūnaičiai, išplėstinės seniūnaičių sueigos deleguoti atstovai, visuomenės atstovai (Lietuvos Respublikoje įregistruotų viešųjų juridinių asmenų, išskyrus valstybės ar savivaldybės institucijas ar įstaigas, įgalioti atstovai), bendruomeninių organizacijų atstovai, kiti savivaldybės gyventojai. Etikos komisijoje ir Antikorupcijos komisijoje seniūnaičiai arba seniūnaičiai ir visuomenės atstovai turi sudaryti ne mažiau kaip 1/3 komisijos narių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
 
 7. Savivaldybės tarybos komisijų sudarymo tvarka nustatyta reglamente. Komisijų nuostatus tvirtina savivaldybės taryba.
 
@@ -704,7 +718,9 @@ Straipsnio pakeitimai:
 
 16) sprendimo dėl mero fondo sudarymo, mero fondo dydžio, naudojimo ir atsiskaitymo tvarkos priėmimas;
 
-17) sprendimų dėl papildomų ir planą viršijančių savivaldybės biudžeto pajamų ir kitų piniginių lėšų paskirstymo, tikslinės paskirties ir specializuotų fondų sudarymo ir naudojimo priėmimas;
+17) sprendimų dėl papildomų ir planą viršijančių savivaldybės biudžeto pajamų ir kitų piniginių lėšų paskirstymo, tikslinės paskirties ir specializuotų fondų sudarymo ir naudojimo priėmimas, reglamento nustatyta tvarka įvertinus išplėstinės seniūnaičių sueigos sprendimus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
 
 18) sprendimų teikti mokesčių, rinkliavų ir kitas įstatymų nustatytas lengvatas savivaldybės biudžeto sąskaita priėmimas, subsidijų ir kompensacijų skyrimo naujas darbo vietas steigiančioms visų rūšių įmonėms tvarkos nustatymas atitinkamai keičiant savivaldybės biudžetą tais atvejais, kai lėšų tam nebuvo numatyta;
 
@@ -732,7 +748,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1932](../../pakeitimai/2015/XII-1932.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11214
 
-29) sprendimų dėl koncesijų suteikimo tikslingumo priėmimas; gavus savivaldybės kontrolieriaus išvadą iki konkurso paskelbimo, koncesijos konkurso sąlygų ir pagrindinės koncesijos sutarties sąlygų tvirtinimas, konkurso etapų nustatymas ir, gavus savivaldybės kontrolieriaus išvadą, pritarimas galutiniam koncesijos sutarties projektui iki koncesijos sutarties pasirašymo;
+29) įstatymų nustatyta tvarka gavus savivaldybės kontrolieriaus išvadą, sprendimų dėl viešojo ir privataus sektorių partnerystės projektų įgyvendinimo tikslingumo priėmimas; gavus savivaldybės kontrolieriaus išvadą, pritarimas galutinėms viešojo ir privataus sektoriaus partnerystės sutarties sąlygoms, jeigu jos skiriasi nuo sprendime dėl viešojo ir privataus sektorių partnerystės projektų įgyvendinimo tikslingumo nurodytų partnerystės projekto sąlygų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-443](../../pakeitimai/2017/XIII-443.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10804
 
 30) sprendimų dėl socialinės ir gamybinės infrastruktūros objektų projektavimo ir statybos, dėl pavedimo savivaldybės administracijai ir kitiems subjektams atlikti šių darbų užsakovo funkcijas priėmimas;
 
@@ -772,7 +790,9 @@ Straipsnio punkto pakeitimai:
 
 45) siūlymų nustatyta tvarka tvirtinti savivaldybės gyvenamųjų vietovių herbus teikimas, kitų savivaldybės simbolių ir jų naudojimo tvarkos tvirtinimas, teisė nustatyta tvarka už nuopelnus suteikti savivaldybės (jos centro ar kitos gyvenamosios vietovės) garbės piliečio vardą;
 
-46) sprendimų dėl partnerystės su privačiais subjektais tikslingumo priėmimas; gavus savivaldybės kontrolieriaus išvadą iki viešųjų pirkimų, reikalingų partnerystei su privačiais subjektais įgyvendinti, paskelbimo, viešųjų pirkimų sąlygų, būdo ir pagrindinių sutarties dėl partnerystės su privačiais subjektais sąlygų tvirtinimas; gavus savivaldybės kontrolieriaus išvadą, pritarimas galutiniam partnerystės su privačiais subjektais sutarties projektui iki tokios sutarties pasirašymo.
+46) neteko galios.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-443](../../pakeitimai/2017/XIII-443.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10804
 
 3. Paprastoji savivaldybės tarybos kompetencija;
 
@@ -1185,9 +1205,13 @@ SAVIVALDYBĖS KONTROLĖ IR AUDITAS
 
 3) rengia ir savivaldybės tarybai teikia sprendimus priimti reikalingas išvadas dėl savivaldybės naudojimosi bankų kreditais, paskolų ėmimo ir teikimo, garantijų suteikimo ir laidavimo kreditoriams už savivaldybės kontroliuojamų įmonių imamas paskolas;
 
-4) rengia ir savivaldybės tarybai teikia sprendimams priimti reikalingas išvadas, suteikiančias savivaldybės tarybai pagrindą tvirtinti koncesijos konkurso sąlygas ir pagrindines koncesijos sutarties sąlygas; savivaldybės tarybai nustačius konkurso etapus iki koncesijos sutarties pasirašymo, rengia išvadas galutiniam koncesijos sutarties projektui;
+4) rengia ir savivaldybės tarybai teikia išvadas dėl viešojo ir privataus sektorių partnerystės projektų įgyvendinimo tikslingumo ir pritarimo galutinėms viešojo ir privataus sektoriaus partnerystės sutarties sąlygoms, jeigu jos skiriasi nuo sprendime dėl viešojo ir privataus sektorių partnerystės projektų įgyvendinimo tikslingumo nurodytų partnerystės projekto sąlygų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-443](../../pakeitimai/2017/XIII-443.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10804
 
-5) rengia ir savivaldybės tarybai teikia sprendimams priimti reikalingas išvadas, suteikiančias savivaldybės tarybai pagrindą tvirtinti viešųjų pirkimų sąlygas, būdą ir pagrindines sutarties dėl partnerystės su privačiais subjektais sąlygas; savivaldybės tarybai nustačius viešųjų pirkimų sąlygas, būdą ir pagrindines sutarties dėl partnerystės su privačiais subjektais sąlygas, iki partnerystės su privačiais subjektais sutarties pasirašymo rengia išvadas galutiniam partnerystės su privačiais subjektais sutarties projektui;
+5) neteko galios;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-443](../../pakeitimai/2017/XIII-443.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10804
 
 6) rengia ir savivaldybės tarybai teikia sprendimams priimti reikalingas išvadas dėl skolininkų ir skolininkų, už kurių įsipareigojimų įvykdymą garantuoja valstybė, ūkinės ir finansinės būklės, taip pat dėl iš valstybės vardu pasiskolintų lėšų, teikiamų paskolų ir valstybės garantijų teikimo, paskolų naudojimo pagal tikslinę paskirtį ir paskolų grąžinimo;
 
@@ -1424,7 +1448,9 @@ Straipsnio pakeitimai:
 
 8. Seniūnas yra seniūnijos vadovas, seniūnijai skirtų asignavimų valdytojas. Seniūnas yra valstybės tarnautojas: seniūnijos – savivaldybės administracijos filialo – seniūnas yra karjeros valstybės tarnautojas, seniūnijos – biudžetinės įstaigos – seniūnas yra valstybės tarnautojas – įstaigos vadovas.
 
-9. Seniūną – ir savivaldybės administracijos filialo, ir biudžetinės įstaigos vadovą – į pareigas priima ir iš jų atleidžia savivaldybės administracijos direktorius, vadovaudamasis šiuo įstatymu ir Valstybės tarnybos įstatymu. Į seniūno pareigas priimama tik konkurso būdu, išskyrus atvejus, kai asmeniui, savo noru atsistatydinusiam iš seniūno pareigų, atkuriamas valstybės tarnautojo statusas taikant Valstybės tarnybos įstatymo 16 straipsnio 2 ir 3 dalyse numatytas garantijas arba kai keičiama seniūnijos forma, o seniūno pareigas einantis asmuo atitinka reikalavimus, taikomus kitos formos seniūnijos vadovui. Be konkurso toje pačioje savivaldybėje seniūną galima perkelti į laisvas kitos seniūnijos seniūno pareigas, jeigu asmuo atitinka pareigybės aprašyme nustatytus reikalavimus. Į seniūno pareigas negali būti priimamas asmuo taikant Valstybės tarnybos įstatymo 43 straipsnio 1 dalyje numatytą garantiją. Priimant į seniūno pareigas taip pat netaikomos Valstybės tarnybos įstatymo nuostatos dėl perkėlimo į seniūno pareigas po karjeros valstybės tarnautojų vertinimo ir tarnybinio kaitumo, išskyrus laikiną perkėlimą į kitas pareigas, kai yra tarnybinė būtinybė. Pretendentų į seniūno pareigas konkurso komisija sudaroma iš 7 narių; ne mažiau kaip 3 ir ne daugiau kaip 4 šios komisijos nariai turi būti tos seniūnijos aptarnaujamos teritorijos gyvenamųjų vietovių bendruomenių atstovai – seniūnaičiai.
+9. Seniūną – ir savivaldybės administracijos filialo, ir biudžetinės įstaigos vadovą – į pareigas priima ir iš jų atleidžia savivaldybės administracijos direktorius, vadovaudamasis šiuo įstatymu ir Valstybės tarnybos įstatymu. Į seniūno pareigas priimama tik konkurso būdu, išskyrus atvejus, kai asmeniui, savo noru atsistatydinusiam iš seniūno pareigų, atkuriamas valstybės tarnautojo statusas taikant Valstybės tarnybos įstatymo 16 straipsnio 2 ir 3 dalyse numatytas garantijas arba kai keičiama seniūnijos forma, o seniūno pareigas einantis asmuo atitinka reikalavimus, taikomus kitos formos seniūnijos vadovui. Be konkurso toje pačioje savivaldybėje seniūną galima perkelti į laisvas kitos seniūnijos seniūno pareigas, jeigu asmuo atitinka pareigybės aprašyme nustatytus reikalavimus. Į seniūno pareigas negali būti priimamas asmuo taikant Valstybės tarnybos įstatymo 43 straipsnio 1 dalyje numatytą garantiją. Priimant į seniūno pareigas taip pat netaikomos Valstybės tarnybos įstatymo nuostatos dėl perkėlimo į seniūno pareigas po karjeros valstybės tarnautojų vertinimo ir tarnybinio kaitumo, išskyrus laikiną perkėlimą į kitas pareigas, kai yra tarnybinė būtinybė. Pretendentų į seniūno pareigas konkurso komisija sudaroma iš 7 narių; ne mažiau kaip 3 ir ne daugiau kaip 4 šios komisijos nariai turi būti tos seniūnijos aptarnaujamos teritorijos išplėstinės seniūnaičių sueigos deleguoti asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
 
 10. Kai keičiama seniūnijos forma, seniūnas turi teisę būti be konkurso paskirtas į kitos formos seniūnijos seniūno pareigas, išskyrus atvejus, kai seniūno pareigas einantis asmuo neatitinka reikalavimų, taikomų kitos formos seniūnijos vadovui.
 
@@ -1650,7 +1676,9 @@ Straipsnio pakeitimai:
 
 5) puoselėti savo gyvenamosios vietovės materialųjį ir nematerialųjį paveldą.
 
-3. Seniūnaitis prireikus teikia informaciją seniūnaitijos gyventojams apie savivaldybės institucijų ir įstaigų, Vyriausybės atstovo funkcijas, jų darbo laiką.
+3. Neteko galios nuo 2018-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
 
 Straipsnio pakeitimai:
 [Nr. XI-971](../../pakeitimai/2010/XI-971.md), 2010-06-30, Žin., 2010, Nr. 86-4525 (2010-07-20)
@@ -1671,13 +1699,32 @@ Straipsnio pakeitimai:
 
 6. Seniūnaičių sueigos sprendimai yra rekomendaciniai, tačiau atitinkama savivaldybės institucija privalo reglamento nustatyta tvarka juos įvertinti. Jeigu seniūnaičių sueigos sprendimų vertinimas yra savivaldybės tarybos kompetencija, jie vertinami ir sprendimas priimamas artimiausiame tarybos posėdyje; jeigu seniūnaičių sueigos sprendimų vertinimas yra savivaldybės administracijos direktorius kompetencija, direktorius priima dėl jų sprendimą ne vėliau kaip per 20 darbo dienų nuo seniūnaičių sueigos sprendimo gavimo. Savivaldybės institucijos privalo nurodyti savo sprendimų priėmimo motyvus. Atitinkamų savivaldybės institucijų sprendimai dėl seniūnaičių sueigos sprendimų turi būti paskelbti savivaldybės interneto svetainėje ir tų seniūnijų skelbimų lentose.
 
-7. Sprendžiant klausimus, susijusius su seniūnijos aptarnaujamos teritorijos gyvenamųjų vietovių ar jų dalių (seniūnaitijų) bendruomenių viešųjų poreikių ir iniciatyvų finansavimo tikslingumu ir su kitais visiems tos teritorijos gyventojams svarbiais reikalais, organizuojama išplėstinė seniūnaičių sueiga. Išplėstinėje seniūnaičių sueigoje su sprendimo priėmimo teise dalyvauja tos seniūnijos seniūnaičiai ir tos seniūnijos aptarnaujamoje teritorijoje veikiantys bendruomeninių organizacijų deleguoti atstovai. Bendruomeninių organizacijų deleguotų atstovų skaičius, jų delegavimo į išplėstines seniūnaičių sueigas ir prireikus jų rotavimo ar atšaukimo tvarka, taip pat išplėstinės seniūnaičių sueigos organizavimo, sprendimų rengimo, svarstymo ir priėmimo tvarka nustatoma savivaldybės tarybos sprendimu tvirtinamuose seniūnaičių sueigos nuostatuose. Atsižvelgiant į vietos sąlygas ir aplinkybes, išplėstinėje seniūnaičių sueigoje patariamojo balso teise gali dalyvauti tos seniūnijos teritorijoje veikiančių nevyriausybinių organizacijų, tradicinių religinių bendruomenių atstovai.
+7. Neteko galios nuo 2018-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
 
 Straipsnio pakeitimai:
 [Nr. XI-2387](../../pakeitimai/2012/XI-2387.md), 2012-11-08, Žin., 2012, Nr. 136-6958 (2012-11-24)
 [Nr. XII-460](../../pakeitimai/2013/XII-460.md), 2013-07-02, Žin., 2013, Nr. 79-3981 (2013-07-23)
 Straipsnio pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
+
+351 straipsnis. Išplėstinė seniūnaičių sueiga
+
+1. Sprendžiant klausimus, susijusius su seniūnijos aptarnaujamos teritorijos gyvenamųjų vietovių ar jų dalių (seniūnaitijų) bendruomenių viešųjų poreikių ir iniciatyvų finansavimo tikslingumu, atstovų delegavimu į pretendentų į seniūno pareigas konkurso komisijos narius, atstovų delegavimu dalyvauti tarybos sudaromų komitetų darbe, atstovų delegavimu į tarybos sudaromų komisijų narius, bendruomeninės veiklos ir partnerystės su savivaldybių institucijomis stiprinimu, viešųjų paslaugų, už kurių teikimą yra atsakinga savivaldybė, teikimo perdavimu bendruomeninėms ir kitoms nevyriausybinėmis organizacijoms, vietos verslumo skatinimu ir su kitais visiems tos teritorijos gyventojams svarbiais reikalais, organizuojama išplėstinė seniūnaičių sueiga.
+
+2. Išplėstinėje seniūnaičių sueigoje su sprendimo priėmimo teise dalyvauja tos seniūnijos seniūnaičiai ir tos seniūnijos aptarnaujamoje teritorijoje veikiantys bendruomeninių organizacijų deleguoti atstovai. Bendruomeninių organizacijų deleguotų atstovų skaičius, jų delegavimo į išplėstines seniūnaičių sueigas ir prireikus jų rotavimo ar atšaukimo tvarka, taip pat išplėstinės seniūnaičių sueigos organizavimo, sprendimų rengimo, svarstymo ir priėmimo tvarka nustatomi savivaldybės tarybos sprendimu tvirtinamuose išplėstinės seniūnaičių sueigos nuostatuose.
+
+3. Atsižvelgiant į vietos sąlygas ir aplinkybes, išplėstinėje seniūnaičių sueigoje patariamojo balso teise gali dalyvauti tos seniūnijos teritorijoje veikiančių nevyriausybinių organizacijų, tradicinių religinių bendruomenių atstovai.
+
+4. Savivaldybė neatlygintinai suteikia patalpas išplėstinei seniūnaičių sueigai organizuoti.
+
+5. Išplėstinės seniūnaičių sueigos sprendimai yra rekomendaciniai, tačiau kompetentinga savivaldybės institucija privalo reglamento nustatyta tvarka juos įvertinti. Išplėstinės seniūnaičių sueigos sprendimai vertinami ne vėliau kaip per 20 darbo dienų nuo išplėstinės seniūnaičių sueigos sprendimo gavimo dienos. Savivaldybės institucijos privalo savivaldybės interneto svetainėje ir atitinkamų seniūnijų skelbimų lentose paskelbti savo vertinimus dėl išplėstinės seniūnaičių sueigos sprendimų, nurodydamos vertinimo motyvus ir numatomus veiksmus, jeigu tokių veiksmų bus imtasi.
+
+6. Išplėstinė seniūnaičių sueiga renkasi savo iniciatyva arba seniūno kvietimu.
+
+Papildyta straipsniu:
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
 
 DEVINTASIS SKIRSNIS
 VIETOS GYVENTOJŲ APKLAUSA
@@ -2595,3 +2642,18 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 14 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-378](../../pakeitimai/2017/XII-2741.md), 2017-05-23, paskelbta TAR 2017-05-31, i. k. 2017-09279
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 26 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-443](../../pakeitimai/2017/XIII-443.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10804
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 16 ir 27 straipsnių pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-602](../../pakeitimai/2017/XIII-443.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12175
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 ir 7 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 14, 15, 16, 31, 34, 35 straipsnių pakeitimo ir Įstatymo papildymo 35-1 straipsniu įstatymas
