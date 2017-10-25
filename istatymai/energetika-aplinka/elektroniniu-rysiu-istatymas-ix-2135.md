@@ -160,6 +160,10 @@ Straipsnio dalies pakeitimai:
 
 43. Radijo ryšio reglamentas – Tarptautinės telekomunikacijų sąjungos oficialus leidinys, nustatantis radijo ryšio valdymą.
 
+431. Radijo ryšio slopinimo įrenginys – įrenginys, skirtas arba pritaikytas radijo trukdžiams sukelti.
+Papildyta straipsnio dalimi:
+[Nr. XIII-698](../../pakeitimai/2017/XIII-698.md), 2017-10-19, paskelbta TAR 2017-10-25, i. k. 2017-16807
+
 44. Radijo ryšio stotis – vienas ar keli siųstuvai ar imtuvai arba siųstuvų ir imtuvų grupė bei pagalbiniai įrenginiai, kurių reikia tam tikroje vietoje radijo ryšio arba radioastronomijos tarnybų veiklai vykdyti.
 
 45. Radijo ryšys – informacijos perdavimas, siuntimas ir (arba) priėmimas radijo bangomis.
@@ -445,7 +449,9 @@ Ryšių reguliavimo tarnyba:
 
 1) prižiūri ir įgyvendina šio Įstatymo ir jo įgyvendinamųjų teisės aktų nuostatas, išskyrus šio Įstatymo ir kitų teisės aktų nuostatas, kurių priežiūra ir įgyvendinimas pagal šio Įstatymo nustatytą kompetenciją priklauso kitoms valstybės institucijoms;
 
-2) rengia ir tvirtina reikalavimus aparatūrai ir įrenginiams ir jų naudojimo sąlygas, teisės aktų nustatytais atvejais išduoda leidimus naudoti aparatūrą ir įrenginius, įvežti ir naudoti radijo stebėsenos ir radijo ryšio slopinimo įrenginius;
+2) rengia ir tvirtina reikalavimus aparatūrai ir įrenginiams ir jų naudojimo sąlygas, teisės aktų nustatytais atvejais išduoda leidimus naudoti aparatūrą ir įrenginius, įvežti ir naudoti radijo stebėsenos įrenginius;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-698](../../pakeitimai/2017/XIII-698.md), 2017-10-19, paskelbta TAR 2017-10-25, i. k. 2017-16807
 
 3) rengia ir tvirtina Nacionalinę radijo dažnių paskirstymo lentelę, kartu su Lietuvos radijo ir televizijos komisija rengia ir tvirtina radijo dažnių skyrimo radijo ir televizijos programoms transliuoti ir siųsti planą;
 
@@ -1419,7 +1425,9 @@ Elektromagnetinio suderinamumo reikalavimų taikymo sąlygas, aparatūros ir įr
 
 45 straipsnis. Aparatūros ir įrenginių naudojimas
 
-1. Pramonės, medicinos, mokslo reikmėms naudojamų aparatūros ir įrenginių, t .y. aparatūros ir įrenginių, kurie veikdami generuoja ir naudoja radijo bangų energiją ir yra skirti naudoti pramonės, medicinos, mokslo, namų ūkio ir panašiems tikslams, išskyrus elektroninių ryšių tikslus, naudojimo taisykles rengia ir tvirtina Ryšių reguliavimo tarnyba.
+1. Draudžiama naudoti ir (arba) laikyti radijo ryšio slopinimo įrenginius, išskyrus valstybės institucijoms atliekant joms įstatymų priskirtas valstybės gynybos, nacionalinio saugumo, viešosios tvarkos ir visuomenės saugumo užtikrinimo, nusikalstamų veikų ir kitų teisės pažeidimų prevencijos, valstybės sienos apsaugos funkcijas ir išskyrus radijo ryšio slopinimo įrenginių laikymą, kai šie įrenginiai yra tiekiami šias funkcijas atliekančioms valstybės institucijoms. Naudojant radijo ryšio slopinimo įrenginius šioje dalyje nurodytais tikslais, radijo ryšys negali būti trikdomas daugiau, negu yra būtina šiems tikslams pasiekti. Stacionarūs ir nepertraukiamai veikiantys radijo ryšio slopinimo įrenginiai šioje dalyje nurodytais tikslais gali būti naudojami tik su Ryšių reguliavimo tarnyba iš anksto raštu suderinus jų naudojimo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-698](../../pakeitimai/2017/XIII-698.md), 2017-10-19, paskelbta TAR 2017-10-25, i. k. 2017-16807
 
 2. Aparatūros ir (ar) įrenginių savininkas ar naudotojas privalo leisti Ryšių reguliavimo tarnybos įgaliotiems pareigūnams patikrinti aparatūrą ir (ar) įrenginius, taip pat paimti aparatūrą ir (ar) įrenginius.
 Straipsnio dalies pakeitimai:
@@ -2377,3 +2385,8 @@ Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 12, 43, 45, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-105](../../pakeitimai/2016/XIII-105.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29417
 Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 28, 37, 39 straipsnių, 2 priedo pakeitimo ir Įstatymo papildymo 38-1 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-698](../../pakeitimai/2017/XIII-698.md), 2017-10-19, paskelbta TAR 2017-10-25, i. k. 2017-16807
+Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 9 ir 45 straipsnių pakeitimo įstatymas
