@@ -371,4 +371,4 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
