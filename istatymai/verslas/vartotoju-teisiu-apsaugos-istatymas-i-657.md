@@ -380,12 +380,11 @@ PREKIŲ IR PASLAUGŲ KOKYBĖ IR SAUGA
 Straipsnio pakeitimai:
 [Nr. XII-701](../../pakeitimai/2013/XII-701.md), 2013-12-19, paskelbta TAR 2014-01-07, i. k. 2014-00066
 
-15 straipsnis. Draudimas parduoti prekes pasibaigus jų tinkamumo naudoti terminui
-
-Draudžiama parduoti prekes, kurių tinkamumo naudoti terminas yra pasibaigęs. Gamintojas neatsako už prekių saugą ir tinkamumą naudoti pagal paskirtį (prekės savybes) suėjus šiam terminui.
-
+15 straipsnis. Neteko galios nuo 2017-11-01.
 Straipsnio pakeitimai:
 [Nr. XII-701](../../pakeitimai/2013/XII-701.md), 2013-12-19, paskelbta TAR 2014-01-07, i. k. 2014-00066
+Straipsnio pakeitimai:
+[Nr. XIII-65](../../pakeitimai/2016/XIII-65.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29146
 
 16 straipsnis. Kokybės garantija
 
@@ -1405,3 +1404,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 22 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2757](../../pakeitimai/2016/XII-2757.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26961
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 40 straipsnio ir priedo pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-65](../../pakeitimai/2016/XIII-65.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29146
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 15 straipsnio pripažinimo netekusiu galios įstatymas
