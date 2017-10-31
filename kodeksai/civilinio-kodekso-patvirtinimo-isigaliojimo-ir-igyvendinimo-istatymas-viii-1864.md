@@ -12088,6 +12088,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XII-2756](../pakeitimai/2016/XII-2755.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26960
 
+7. Verslininkui, parduodančiam sveriamas prekes, draudžiama į sveriamos prekės masę ir kainą įskaičiuoti šiai prekei sverti ir pakuoti naudojamos pakavimo medžiagos masę ir vertę.
+Papildyta straipsnio dalimi:
+[Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
+
 6.2286 straipsnis. Bendrieji vartotojų teisės į informaciją reikalavimai
 
 1. Prieš sudarydamas vartojimo sutartį, kuri nėra nuotolinė ar ne prekybos patalpose sudaroma sutartis, verslininkas privalo aiškiai ir suprantamai suteikti vartotojui būtiną, teisingą, išsamią ir neklaidinančią informaciją. Informacija vartotojui turi būti suteikta valstybine kalba. Verslininkas ženklindamas prekes ar kitokiu būdu privalo vartotojui suteikti šią informaciją, jeigu ji nėra akivaizdi iš konteksto:
@@ -12355,7 +12359,9 @@ Straipsnio dalies pakeitimai:
 
 1. Vartotojams parduodamos prekės ir teikiamos paslaugos turi būti saugios ir tinkamos kokybės. Prekių ir paslaugų kokybės ir saugos reikalavimus nustato įstatymai ir kiti teisės aktai.
 
-2. Draudžiama parduoti prekes, kurių tinkamumo naudoti terminas pasibaigęs.
+2. Draudžiama parduoti prekes, kurių tinkamumo naudoti terminas pasibaigęs arba kurios buvo perženklintos, perpakuotos ar kitaip apdorotos siekiant pratęsti jų tinkamumo naudoti terminą. Gamintojas neatsako už prekių saugą ir tinkamumą naudoti pagal paskirtį (prekės savybes) suėjus prekės tinkamumo naudoti terminui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
 
 6.22814 straipsnis. Kokybės garantija (komercinė garantija)
 
@@ -13578,7 +13584,10 @@ Jeigu įstatymai ar sutartis nenumato ko kita, laikoma, kad vartojimo pirkimo–
 
 8. Pirkėjas turi teisę iki sutarties sudarymo apžiūrėti daiktus ir pareikalauti, kad pardavėjas dalyvaujant pirkėjui patikrintų daiktus arba pademonstruotų, kaip juos naudoti, jeigu tai yra įmanoma atsižvelgiant į daiktų pobūdį.
 
-9. Jeigu pardavėjas nesudarė galimybės pirkėjui nedelsiant daiktų pardavimo vietoje gauti šio straipsnio 1–7 dalyse nurodytą informaciją, pirkėjas turi teisę reikalauti iš pardavėjo atlyginti nuostolius, atsiradusius dėl vengimo sudaryti sutartį, o kai sutartis sudaryta, – per protingą terminą vienašališkai nutraukti sutartį ir pareikalauti grąžinti sumokėtą kainą ir atlyginti kitus nuostolius.
+9. Jeigu pardavėjas nesudarė galimybės pirkėjui nedelsiant daiktų pardavimo vietoje gauti šio straipsnio 1–7 dalyse nurodytą informaciją, pirkėjas turi teisę reikalauti iš pardavėjo atlyginti nuostolius, atsiradusius dėl vengimo sudaryti sutartį, o kai sutartis sudaryta, – per protingą terminą vienašališkai nutraukti sutartį ir pareikalauti grąžinti sumokėtą kainą ir atlyginti kitus nuostolius. Pardavėjas turi grąžinti pirkėjui sumokėtą kainą ir atlyginti kitus nuostolius nedelsdamas, bet ne vėliau kaip per keturiolika dienų nuo sutarties nutraukimo dienos ar pirkėjo reikalavimo atlyginti nuostolius gavimo dienos.
+TAR pastaba. Nustatytas keturiolikos dienų terminas taikomas po įstatymo Nr. XIII-64 įsigaliojimo (2017-11-01) sudarytoms vartojimo pirkimo–pardavimo sutartims.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
 
 10. Pardavėjas, nesudaręs galimybės pirkėjui gauti atitinkamą informaciją apie daiktus, atsako už daiktų trūkumus, atsiradusius po daiktų perdavimo pirkėjui, jeigu pirkėjas įrodo, kad trūkumai atsirado dėl to, kad jis neturėjo atitinkamos informacijos.
 
@@ -13619,6 +13628,13 @@ Straipsnio pakeitimai:
 
 4. Šiame straipsnyje nurodytos taisyklės taikomos ir tais atvejais, kai automatas skirtas pinigams keisti, mokėjimo ženklams įsigyti ar valiutai keisti, jeigu kas kita nenustatyta specialiose taisyklėse.
 
+6.3581 straipsnis. Reikalavimai dėl atskirų rūšių daiktų pardavimo ir atskirų rūšių prekybos vietų
+
+Reikalavimai dėl atskirų rūšių daiktų pardavimo tik nustatytose prekybos vietose (specializuotose parduotuvėse, specializuotuose parduotuvių skyriuose, turgavietėse ar kitose prekybos vietose), taip pat reikalavimai, taikomi atskirų rūšių prekybos vietoms, gali būti nustatyti įstatymuose.
+
+Papildyta straipsniu:
+[Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
+
 6.359 straipsnis. Daiktų pardavimas su sąlyga juos pristatyti pirkėjui
 
 1. Jeigu vartojimo pirkimo–pardavimo sutartyje numatyta, kad daiktai turi būti pristatyti pirkėjui, pardavėjas privalo pristatyti daiktus į pirkėjo nurodytą vietą, o kai ji nenurodyta, – į pirkėjo gyvenamąją vietą.
@@ -13657,7 +13673,10 @@ Straipsnio pakeitimai:
 
 1. Pirkėjas turi teisę per keturiolika dienų nuo ne maisto daiktų perdavimo jam, jeigu pardavėjas nėra nustatęs ilgesnio termino, pakeisti nusipirktus daiktus pirkimo ar kitoje pardavėjo nurodytoje vietoje analogiškais kitokių matmenų, formos, spalvos, modelio ar komplektiškumo daiktais. Jeigu keičiant daiktus susidaro kainų skirtumas, pirkėjas su pardavėju privalo atsiskaityti pagal perskaičiuotas kainas.
 
-2. Jeigu pardavėjas neturi pakeitimui tinkamų daiktų, tai pirkėjas turi teisę per šio straipsnio 1 dalyje nustatytą terminą grąžinti daiktus pardavėjui ir atgauti už juos sumokėtą kainą.
+2. Jeigu pardavėjas neturi pakeitimui tinkamų daiktų, tai pirkėjas turi teisę per šio straipsnio 1 dalyje nustatytą terminą grąžinti daiktus pardavėjui ir atgauti už juos sumokėtą kainą. Pardavėjas turi grąžinti pirkėjui pastarojo sumokėtą kainą nedelsdamas, bet ne vėliau kaip per keturiolika dienų nuo daikto grąžinimo dienos.
+TAR pastaba. Nustatytas keturiolikos dienų terminas taikomas po įstatymo Nr. XIII-64 įsigaliojimo (2017-11-01) sudarytoms vartojimo pirkimo–pardavimo sutartims.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
 
 3. Pirkėjo reikalavimas pakeisti daiktus tenkinamas, jeigu daiktai nebuvo naudojami, nesugadinti, išsaugotos jų vartojamosios savybės bei nepraradę prekinės išvaizdos ir pirkėjas turi įrodymus, patvirtinančius, kad jis daiktus pirko iš to pardavėjo.
 
@@ -13704,7 +13723,10 @@ Straipsnio pakeitimai:
 
 4) vienašališkai nutraukti sutartį ir pareikalauti sugrąžinti sumokėtą kainą.
 
-8. Pirkėjas neturi teisės nutraukti sutarties, jeigu daikto trūkumas yra mažareikšmis. Pirkėjui nutraukus sutartį dėl daikto netinkamos kokybės, pardavėjas privalo grąžinti sumokėtą kainą. Netinkamos kokybės daikto grąžinimo išlaidos tenka pardavėjui. Pardavėjas, grąžindamas pirkėjui sumokėtą kainą, neturi teisės iš jos išskaičiuoti sumą, kuria sumažėjo daikto vertė dėl jo naudojimo ar daikto išvaizdos praradimo arba dėl kitokių aplinkybių.
+8. Pirkėjas neturi teisės nutraukti sutarties, jeigu daikto trūkumas yra mažareikšmis. Pirkėjui nutraukus sutartį dėl daikto netinkamos kokybės, pardavėjas privalo nedelsdamas, bet ne vėliau kaip per keturiolika dienų nuo daikto grąžinimo dienos, grąžinti sumokėtą kainą. Netinkamos kokybės daikto grąžinimo išlaidos tenka pardavėjui. Pardavėjas, grąžindamas pirkėjui sumokėtą kainą, neturi teisės iš jos išskaičiuoti sumą, kuria sumažėjo daikto vertė dėl jo naudojimo ar daikto išvaizdos praradimo arba dėl kitokių aplinkybių.
+TAR pastaba. Nustatytas keturiolikos dienų terminas taikomas po įstatymo Nr. XIII-64 įsigaliojimo (2017-11-01) sudarytoms vartojimo pirkimo–pardavimo sutartims.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
 
 9. Visais atvejais pirkėjas turi teisę į nuostolių, atsiradusių dėl netinkamos kokybės prekės pardavimo, atlyginimą. Nuostoliais laikomos ir prekės trūkumų pašalinimo išlaidos, jeigu, pardavėjui per protingą terminą jų nepašalinus, trūkumus pašalino pirkėjas ar jo pasitelkti tretieji asmenys.
 
@@ -19773,3 +19795,8 @@ Lietuvos Respublikos civilinio kodekso 3.43, 3.48, 3.53, 3.59, 3.64, 3.65, 3.76,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2753](../pakeitimai/2016/XII-2753.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26873
 Lietuvos Respublikos civilinio kodekso 3.183 ir 4.236 straipsnių pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
+Lietuvos Respublikos civilinio kodekso 6.228-5, 6.228-13, 6.353, 6.362, 6.363 straipsnių pakeitimo ir Kodekso papildymo 6.358-1 straipsniu įstatymas
