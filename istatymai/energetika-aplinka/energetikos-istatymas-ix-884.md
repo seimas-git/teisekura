@@ -324,17 +324,25 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XII-2703](../../pakeitimai/2016/XII-2703.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26482
 
-21) nustato susitarimų dėl vartotojų švietimo ir konsultavimo sudarymo su energijos tiekėjais tvarką;
+21) tvirtina išmaniųjų tinklų ir išmaniųjų energijos apskaitos sistemų plėtros planus ir nustato reikalavimus šiems tinklams ir sistemoms (planai ir reikalavimai gali būti nustatomi atskirai kiekvienam energetikos sektoriui, jeigu tai lemia objektyvios priežastys). Įgyvendindama šią funkciją Energetikos ministerija privalo vadovautis veiksmingo ribotų išteklių valdymo ir naudojimo, technologinio neutralumo, funkcinio lygiavertiškumo, proporcingumo, teisinio tikrumo kintančioje rinkoje, ekonominės plėtros, veiksmingos konkurencijos užtikrinimo, vartotojų teisių apsaugos, reguliavimo kriterijų, sąlygų ir procedūrų objektyvumo, skaidrumo ir nediskriminavimo principais;
+Papildyta straipsnio punktu:
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
+
+22) nustato susitarimų dėl vartotojų švietimo ir konsultavimo sudarymo su energijos tiekėjais tvarką;
 Papildyta straipsnio punktu:
 [Nr. XII-2703](../../pakeitimai/2016/XII-2703.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26482
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
-22) organizuoja keitimąsi patirtimi efektyvaus energijos išteklių ir energijos vartojimo srityje tarp valstybės institucijų, įstaigų, įmonių, organizacijų nacionaliniu ir tarptautiniu lygiu;
+23) organizuoja keitimąsi patirtimi efektyvaus energijos išteklių ir energijos vartojimo srityje tarp valstybės institucijų, įstaigų, įmonių, organizacijų nacionaliniu ir tarptautiniu lygiu;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2703](../../pakeitimai/2016/XII-2703.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26482
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
-23) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
+24) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2703](../../pakeitimai/2016/XII-2703.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26482
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
 7 straipsnis. Susisiekimo ministerijos kompetencija
 
@@ -495,9 +503,13 @@ Straipsnio pakeitimai:
 
 2) nustatyta tvarka kontroliuoja energetikos objektų, energetikos įrenginių techninę saugą, eksploatavimą, energijos ir energijos išteklių gamybos, perdavimo, skirstymo, tiekimo patikimumą ir vartojimo efektyvumą;
 
-3) organizuoja atitikties šio įstatymo 27 straipsnio 5 ir 6 dalyse nustatytiems efektyvumo reikalavimams patikrinimą. Buitiniams vartotojams atitikties patikrinimo paslauga teikiama neatlygintinai;
+3) organizuoja šio įstatymo 27 straipsnio 6 dalyje nustatytų sistemų energijos vartojimo efektyvumo patikrinimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
-4) tiria energetikos objektų, įrenginių avarijas ir darbo sutrikimus, dalyvauja tiriant nelaimingus atsitikimus darbe, tiria nelaimingus atsitikimus buityje, susijusius su energijos vartojimu;
+4) tiria energetikos objektų, įrenginių avarijas ir darbo sutrikimus, dalyvauja tiriant nelaimingus atsitikimus darbe ir buityje, susijusius su energijos vartojimu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
 5) kontroliuoja, kaip laikomasi specialiųjų reikalavimų įrengiant ir rekonstruojant energetikos įrenginius, taip pat energetikos įrenginių atitiktį nustatytiems reikalavimams ir tinkamumą naudoti;
 
@@ -697,9 +709,19 @@ Papildyta straipsniu:
 
 3) energetikos įmonės technologiniai, finansiniai ir (ar) vadybiniai pajėgumai neleidžia vykdyti reguliuojamosios veiklos, apie galimą licencijos, leidimo ar atestato galiojimo sustabdymą ji buvo įspėta šio straipsnio 4 dalyje nustatyta tvarka ir per licenciją, leidimą ar atestatą išduodančios institucijos nustatytą laikotarpį nepašalino nurodytų pažeidimų. Energetikos įmonėms, vykdančioms veiklą atskiruose energetikos sektoriuose, keliamus technologinių, finansinių ir vadybinių pajėgumų reikalavimus nustato atitinkamus energetikos sektorius reglamentuojantys įstatymai;
 
-4) paaiškėja, kad fizinis asmuo, turintis leidimą, ar juridinio asmens, turinčio leidimą, vadovas, savininkas ir (ar) juridinio asmens dalyvis – fizinis asmuo, turintis ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, turi neišnykusį ar nepanaikintą teistumą arba dėl juridinio asmens, turinčio leidimą, ar dėl šio juridinio asmens dalyvio – juridinio asmens, turinčio ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, per pastaruosius penkerius metus buvo priimtas ir yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šias nusikalstamas veikas: dalyvavimą nusikalstamame susivienijime, nusikalstamų susivienijimų organizavimą arba vadovavimą jiems, kyšininkavimą, tarpininko kyšininkavimą, papirkimą, sukčiavimą, kreditinį sukčiavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, neteisėtą vertimąsi ūkine, komercine, finansine ar profesine veikla, jeigu šios nusikalstamos veikos padarytos disponuojant naftos produktais;
+4) paaiškėja, kad fizinis asmuo, turintis leidimą, ar juridinio asmens, turinčio leidimą, vadovas, savininkas ir (ar) juridinio asmens dalyvis – fizinis asmuo, turintis ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, turi neišnykusį ar nepanaikintą teistumą arba dėl juridinio asmens, turinčio leidimą, ar dėl šio juridinio asmens dalyvio – juridinio asmens, turinčio ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, per pastaruosius penkerius metus buvo priimtas ir yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šias nusikalstamas veikas: dalyvavimą nusikalstamame susivienijime, nusikalstamo susivienijimo organizavimą arba vadovavimą jam, kyšininkavimą, prekybą poveikiu, papirkimą, sukčiavimą, kreditinį sukčiavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, neteisėtą vertimąsi ūkine, komercine, finansine ar profesine veikla ar jas atitinkančias nusikalstamas veikas pagal užsienio valstybių baudžiamuosius įstatymus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
-5) energetikos įmonė pateikia prašymą sustabdyti licencijos, leidimo ar atestato galiojimą.
+5) energetikos įmonė pateikia prašymą sustabdyti licencijos, leidimo ar atestato galiojimą;
+
+6) paaiškėja, kad asmens, turinčio leidimą verstis didmenine prekyba nefasuotais naftos produktais, mokestinių nepriemokų ir (ar) pradelstų įsipareigojimų bendra suma valstybės biudžetui, savivaldybių biudžetams ir (ar) fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ir (ar) Valstybinio socialinio draudimo fondui ir (ar) įsipareigojimų muitinei suma viršija 10 tūkstančių eurų. Jeigu dėl šių mokestinių nepriemokų ir (ar) pradelstų įsipareigojimų mokėjimas yra atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl jų vyksta ginčas ginčus nagrinėjančioje institucijoje, laikoma, kad asmuo mokestinių nepriemokų neturi;
+Papildyta straipsnio punktu:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+7) atliekant priežiūros veiksmus naftos produktų prekyba besiverčiančiose įmonėse, randama neregistruotų talpyklų, vamzdynais sujungtų su registruotomis talpyklomis, neplombuotų degalų skaitiklių, pažeistų jungčių tarp elektroninio kasos aparato ir degalų išdavimo kolonėlės, pažeistų vamzdynų jungčių tarp kuro talpyklos (talpyklų) ir degalų išdavimo kolonėlės, – licencijos, leidimo ar atestato galiojimas stabdomas nedelsiant, ne vėliau kaip per vieną dieną nuo pažeidimų nustatymo dienos.
+Papildyta straipsnio punktu:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
 6. Kai energetikos įmonė nustatyta tvarka pateikia dokumentus, įrodančius, kad pažeidimai pašalinti, licenciją, leidimą ar atestatą išdavusios institucijos sprendimu ne vėliau kaip per 10 kalendorinių dienų nuo šių dokumentų įregistravimo licencijas, leidimus ar atestatus išduodančioje institucijoje dienos licencijos, leidimo ar atestato galiojimo sustabdymas panaikinamas.
 
@@ -790,7 +812,9 @@ Straipsnio dalies pakeitimai:
 
 2) turi avarinę tarnybą arba sutartį su energetikos įmone, teisės aktų nustatyta tvarka turinčia teisę atlikti avarijų (sutrikimų) lokalizavimo ir likvidavimo darbus;
 
-3) fizinis asmuo, siekiantis gauti leidimą, ar juridinio asmens, siekiančio gauti leidimą, vadovas, savininkas ir (ar) juridinio asmens dalyvis – fizinis asmuo, turintis ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, neturi neišnykusio ar nepanaikinto teistumo arba dėl juridinio asmens, turinčio leidimą, ar tokio juridinio asmens dalyvio – juridinio asmens, turinčio ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, per pastaruosius penkerius metus nebuvo priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už šias nusikalstamas veikas: dalyvavimą nusikalstamame susivienijime, nusikalstamų susivienijimų organizavimą arba vadovavimą jiems, kyšininkavimą, tarpininko kyšininkavimą, papirkimą, sukčiavimą, kreditinį sukčiavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, neteisėtą vertimąsi ūkine, komercine, finansine ar profesine veikla, jeigu šios nusikalstamos veikos padarytos disponuojant naftos produktais.
+3) fizinis asmuo, siekiantis gauti leidimą, ar juridinio asmens, siekiančio gauti leidimą, vadovas, savininkas ir (ar) juridinio asmens dalyvis – fizinis asmuo, turintis ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, neturi neišnykusio ar nepanaikinto teistumo arba dėl juridinio asmens, turinčio leidimą, ar dėl šio juridinio asmens dalyvio – juridinio asmens, turinčio ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, per pastaruosius penkerius metus nebuvo priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už šias nusikalstamas veikas: dalyvavimą nusikalstamame susivienijime, nusikalstamo susivienijimo organizavimą arba vadovavimą jam, kyšininkavimą, prekybą poveikiu, papirkimą, sukčiavimą, kreditinį sukčiavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, neteisėtą vertimąsi ūkine, komercine, finansine ar profesine veikla ar jas atitinkančias nusikalstamas veikas pagal užsienio valstybių baudžiamuosius įstatymus.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
 6. Leidimą verstis prekyba suskystintomis naftos dujomis turinti energetikos įmonė privalo laikytis šių sąlygų:
 
@@ -814,7 +838,9 @@ Straipsnio dalies pakeitimai:
 
 10) užtikrinti, kad būtų laikomasi kitų šiame ir kituose įstatymuose nustatytų pareigų ir teisės aktuose nustatytų reikalavimų.
 
-7. Šio straipsnio 1 dalyje nurodytus leidimus verstis prekyba suskystintomis naftos dujomis išduoda, jų galiojimą sustabdo, galiojimo sustabdymą panaikina, panaikina leidimų galiojimą, leidimus keičia ir šią reguliuojamąją veiklą kontroliuoja savivaldybės administracijos direktorius Leidimų verstis prekybos naftos produktais veikla išdavimo taisyklėse nustatyta tvarka ir sąlygomis.
+7. Šio straipsnio 1 dalyje nurodytus leidimus verstis prekyba suskystintomis naftos dujomis išduoda, jų galiojimą sustabdo, galiojimo sustabdymą panaikina, panaikina leidimų galiojimą, leidimus keičia ir šią reguliuojamąją veiklą kontroliuoja savivaldybės administracijos direktorius Leidimų verstis prekybos naftos produktais veikla išdavimo taisyklėse nustatyta tvarka ir sąlygomis. Informaciją apie išduotus leidimus juos išduodančios institucijos skelbia Licencijų informacinėje sistemoje teisės aktų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
 8. Prekybos suskystintomis naftos dujomis tvarka ir sąlygos, vadovaujantis šiame įstatyme nustatytais bendraisiais reikalavimais, nustatytos Energetikos ministerijos patvirtintose Prekybos naftos produktais taisyklėse.
 
@@ -835,13 +861,21 @@ Straipsnio pakeitimai:
 
 2. Leidimas verstis mažmenine prekyba nefasuotais naftos produktais išduodamas fiziniams asmenims, turintiems teisę gyventi Lietuvos Respublikoje, arba Lietuvos Respublikoje įsteigtiems juridiniams asmenims, kitų valstybių narių juridinių asmenų ar kitų organizacijų padaliniams, įsteigtiems Lietuvos Respublikoje. Leidime verstis mažmenine prekyba nefasuotais naftos produktais nurodoma kiekviena prekybos vieta (degalinė), kurioje leidimą turintis asmuo vykdo atitinkamą veiklą.
 
-3. Leidimas verstis didmenine prekyba nefasuotais naftos produktais išduodamas asmenims, nurodytiems šio įstatymo 2 straipsnio 1 dalyje.
+3. Leidimas verstis didmenine prekyba nefasuotais naftos produktais išduodamas šio įstatymo 2 straipsnio 1 dalyje nurodytiems asmenims, kurie atitinka šio straipsnio 4 dalyje nustatytus reikalavimus ir pateikia šio straipsnio 8 dalyje nustatyto dydžio prievolių įvykdymo užtikrinimą patvirtinančius dokumentus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
 4. Leidimai verstis prekyba nefasuotais naftos produktais išduodami šio straipsnio 2 ir 3 dalyse nurodytiems asmenims, jeigu jie atitinka šiuos reikalavimus:
 
 1) turi Leidimų verstis prekybos naftos produktais veikla išdavimo taisyklėse nustatytus technologinius, finansinius ir vadybinius pajėgumus, leidžiančius įvykdyti reguliuojamosios veiklos sąlygas;
 
-2) fizinis asmuo, siekiantis gauti leidimą, ar juridinio asmens, siekiančio gauti leidimą, vadovas, savininkas ir (ar) juridinio asmens dalyvis – fizinis asmuo, turintis ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, neturi neišnykusio ar nepanaikinto teistumo arba dėl juridinio asmens, turinčio leidimą, ar dėl šio juridinio asmens dalyvio – juridinio asmens, turinčio ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, per pastaruosius penkerius metus nebuvo priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už šias nusikalstamas veikas: dalyvavimą nusikalstamame susivienijime, nusikalstamų susivienijimų organizavimą arba vadovavimą jiems, kyšininkavimą, tarpininko kyšininkavimą, papirkimą, sukčiavimą, kreditinį sukčiavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, neteisėtą vertimąsi ūkine, komercine, finansine ar profesine veikla, jeigu šios nusikalstamos veikos padarytos disponuojant naftos produktais.
+2) fizinis asmuo, siekiantis gauti leidimą, ar juridinio asmens, siekiančio gauti leidimą, vadovas, savininkas ir (ar) juridinio asmens dalyvis – fizinis asmuo, turintis ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, neturi neišnykusio ar nepanaikinto teistumo arba dėl juridinio asmens, turinčio leidimą, ar dėl šio juridinio asmens dalyvio – juridinio asmens, turinčio ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, per pastaruosius penkerius metus nebuvo priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už šias nusikalstamas veikas: dalyvavimą nusikalstamame susivienijime, nusikalstamo susivienijimo organizavimą arba vadovavimą jam, kyšininkavimą, prekybą poveikiu, papirkimą, sukčiavimą, kreditinį sukčiavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, neteisėtą vertimąsi ūkine, komercine, finansine ar profesine veikla ar jas atitinkančias nusikalstamas veikas pagal užsienio valstybių baudžiamuosius įstatymus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+3) neturi mokestinių nepriemokų ir (ar) pradelstų įsipareigojimų valstybės biudžetui, savivaldybių biudžetams ir (ar) fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ir (ar) Valstybinio socialinio draudimo fondui ir (ar) įsipareigojimų muitinei, kurių bendra suma viršija 10 tūkstančių eurų. Jeigu dėl šių mokestinių nepriemokų ir (ar) pradelstų įsipareigojimų mokėjimas yra atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl jų vyksta ginčas ginčus nagrinėjančioje institucijoje, laikoma, kad asmuo mokestinių nepriemokų neturi.
+Papildyta straipsnio punktu:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
 5. Leidimą verstis prekyba nefasuotais naftos produktais turinti energetikos įmonė privalo laikytis šių sąlygų:
 
@@ -859,11 +893,52 @@ Straipsnio pakeitimai:
 
 7) negali parduoti falsifikuotų, privalomųjų ir aplinkosauginių kokybės rodiklių neatitinkančių nefasuotų naftos produktų, skirtų realizuoti vidaus rinkoje, be kokybę patvirtinančio dokumento;
 
-8) užtikrinti, kad būtų laikomasi kitų šiame ir kituose įstatymuose nustatytų pareigų ir teisės aktuose nustatytų reikalavimų.
+8) užtikrinti, kad būtų laikomasi kitų šiame ir kituose įstatymuose nustatytų pareigų ir teisės aktuose nustatytų reikalavimų;
 
-6. Šio straipsnio 1 dalyje nurodytus leidimus verstis prekyba nefasuotais naftos produktais išduoda, jų galiojimą sustabdo, galiojimo sustabdymą panaikina, panaikina leidimų galiojimą, leidimus keičia ir šią reguliuojamąją veiklą kontroliuoja savivaldybės administracijos direktorius Leidimų verstis prekybos naftos produktais veikla išdavimo taisyklėse nustatyta tvarka ir sąlygomis.
+9) visą leidimo verstis didmenine prekyba nefasuotais naftos produktais galiojimo laiką turėti šio straipsnio 8 dalyje arba šio straipsnio 9 dalyje nustatytomis sąlygomis – šio straipsnio 9 dalyje nustatyto dydžio prievolių įvykdymo užtikrinimą patvirtinančius dokumentus;
+Papildyta straipsnio punktu:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+10) nefasuotus naftos produktus Lietuvos Respublikoje didmeninėje prekyboje gali įsigyti tik iš asmenų, turinčių galiojantį leidimą verstis prekyba nefasuotais naftos produktais.
+Papildyta straipsnio punktu:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+6. Šio straipsnio 1 dalyje nurodytus leidimus verstis prekyba nefasuotais naftos produktais išduoda, jų galiojimą sustabdo, galiojimo sustabdymą panaikina, panaikina leidimų galiojimą, leidimus keičia ir šią reguliuojamąją veiklą kontroliuoja savivaldybės administracijos direktorius Leidimų verstis prekybos naftos produktais veikla išdavimo taisyklėse nustatyta tvarka ir sąlygomis. Informaciją apie išduotus leidimus juos išduodančios institucijos skelbia Licencijų informacinėje sistemoje teisės aktų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
 7. Prekybos nefasuotais naftos produktais tvarka ir sąlygos, vadovaujantis šiame įstatyme nustatytais bendraisiais reikalavimais, nustatyti Energetikos ministerijos patvirtintose Prekybos naftos produktais taisyklėse.
+
+8. Asmuo, siekiantis gauti leidimą verstis didmenine prekyba nefasuotais naftos produktais, Valstybinei mokesčių inspekcijai pateikia Europos ekonominėje erdvėje veikiančios kredito įstaigos ar jos padalinio arba draudimo bendrovės išduotą vieno milijono eurų vertės galiojantį laidavimo draudimą, laidavimą arba garantijos dokumentą (toliau – prievolių įvykdymo užtikrinimo dokumentas), pagal kurį prievolių įvykdymo užtikrintojas įsipareigoja įvykdyti asmens, kuris verčiasi didmenine prekyba nefasuotais naftos produktais, mokestines prievoles, jeigu asmuo, kuris verčiasi didmenine prekyba nefasuotais naftos produktais, šių prievolių neįvykdys arba jas įvykdys netinkamai. Leidimą išduodanti institucija privalo įsitikinti, ar asmuo, siekiantis gauti leidimą verstis didmenine prekyba nefasuotais naftos produktais, įvykdė šioje dalyje įtvirtintą prievolę. Prievolių įvykdymo užtikrinimo dokumento pateikimo ir atnaujinimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+9. Šio straipsnio 8 dalyje numatytos vertės prievolių įvykdymo užtikrinimo dydis gali būti sumažintas iki ne mažesnės kaip 100 tūkstančių eurų sumos, jeigu to prašantis asmuo atitinka visas šias sąlygas:
+
+1) turi ne mažesnį kaip 250 tūkstančių eurų dydžio nuosavą kapitalą;
+
+2) neturi mokestinių nepriemokų ir (ar) pradelstų įsipareigojimų valstybės biudžetui, savivaldybių biudžetams ir (ar) fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ir (ar) Valstybinio socialinio draudimo fondui ir (ar) įsipareigojimų muitinei, kurių bendra suma viršija 1 500 eurų. Jeigu dėl šių mokestinių nepriemokų ir (ar) pradelstų įsipareigojimų mokėjimas yra atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl jų vyksta ginčas ginčus nagrinėjančioje institucijoje, laikoma, kad asmuo mokestinių nepriemokų neturi;
+
+3) verčiasi didmenine prekyba nefasuotais naftos produktais ne trumpiau kaip vienus metus iki prašymo pateikimo dienos.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+10. Naudos gavėju pagal šio straipsnio 8 ir 9 dalyse nustatytus prievolių įvykdymo užtikrinimo dokumentus privalo būti nurodoma Valstybinė mokesčių inspekcija. Prievolių įvykdymo užtikrinimo dokumente turi būti nurodyti Europos ekonominėje erdvėje veikiančios kredito įstaigos ar jos padalinio arba draudimo bendrovės, išdavusios prievolių įvykdymo užtikrinimo dokumentą, rekvizitai ir kontaktiniai duomenys.
+Papildyta straipsnio dalimi:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+11. Prievolių įvykdymo užtikrinimo sumos dydį nustato Valstybinė mokesčių inspekcija, atsižvelgdama į tai, ar ūkio subjektas atitinka šio straipsnio 9 dalyje nustatytas sąlygas. Jeigu netenkinama bent viena iš šio straipsnio 9 dalyje nustatytų sąlygų, taikoma šio straipsnio 8 dalyje nustatyto dydžio prievolių įvykdymo užtikrinimo suma. Prašymų nustatyti prievolių įvykdymo užtikrinimo sumos dydį pateikimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+12. Jeigu asmens, kuris verčiasi didmenine prekyba nefasuotais naftos produktais, prievolių įvykdymo užtikrinimo suma tampa mažesnė, negu nustatyta Valstybinės mokesčių inspekcijos, asmuo, kuris verčiasi didmenine prekyba nefasuotais naftos produktais, privalo nedelsdamas, ne vėliau kaip per vieną darbo dieną nuo šioje dalyje numatytos aplinkybės atsiradimo, kreiptis į Europos ekonominėje erdvėje veikiančią kredito įstaigą, jos padalinį arba draudimo bendrovę dėl prievolių įvykdymo užtikrinimo sumos patikslinimo. Asmuo, kuris verčiasi didmenine prekyba nefasuotais naftos produktais, ne vėliau kaip per 5 darbo dienas nuo kreipimosi į Europos ekonominėje erdvėje veikiančią kredito įstaigą, jos padalinį arba draudimo bendrovę dienos privalo pateikti Valstybinei mokesčių inspekcijai galiojantį prievolių įvykdymo užtikrinimo dokumentą, atitinkantį šiam asmeniui nustatytą prievolių įvykdymo užtikrinimo sumą. Prievolių įvykdymo užtikrinimo dokumento pateikimo ir atnaujinimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+
+13. Asmuo, kuris verčiasi didmenine prekyba nefasuotais naftos produktais, privalo atnaujinti šio straipsnio 8 ar 9 dalyje nurodyto dydžio prievolių įvykdymo užtikrinimo dokumentą ir pateikti jį Valstybinei mokesčių inspekcijai ne vėliau kaip iki besibaigiančio prievolių įvykdymo užtikrinimo dokumento galiojimo termino pabaigos. Prievolių įvykdymo užtikrinimo dokumento pateikimo ir atnaujinimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 
 241 straipsnis. Energetikos įmonių reguliuojamosios veiklos patikrinimai
 
@@ -953,6 +1028,10 @@ Papildyta straipsniu:
 4. Energetikos įmonės savo veiklos teritorijoje Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka energijos vartotojams ir savivaldybių institucijoms teikia informaciją apie efektyvų energijos išteklių ir energijos vartojimą, saugų ir efektyvų energetikos objektų ir įrenginių naudojimą, statomus, rekonstruojamus energetikos objektus ir įrenginius, valstybės reguliuojamas energijos kainas ir energijos vartotojams teikiamas paslaugas.
 
 5. Energetikos įmonių informacija apie sąnaudas, susijusias su teisės aktų nustatyta tvarka licencijuojama veikla arba su veikla, kuriai taikomos valstybės reguliuojamos kainos, yra vieša. Energetikos įmonės, kurios vykdo licencijuojamą veiklą arba kurių teikiamų paslaugų kainos yra valstybės reguliuojamos, viešai skelbia įmonių valdymo organų nariams nustatytą darbo užmokestį ir kitas su valdymo organų narių funkcijomis susijusias išmokas.
+
+6. Fiziniai ir (ar) juridiniai asmenys Komisijos prašymu teikia jai informaciją apie energetikos įmonėms suteiktų paslaugų teikimo ar parduotų prekių tiekimo sąnaudas, pajamas, sutartinius įsipareigojimus ir kainodaras, kurie turi įtakos valstybės reguliuojamoms kainoms, kai energetikos įmonės, kurių veiklai yra taikomos valstybės reguliuojamos kainos, su fiziniais ir (ar) juridiniais asmenimis sudaro paslaugų teikimo ar prekių pirkimo sandorius. Komisija, naudodamasi teise gauti iš fizinių ir (ar) juridinių asmenų informaciją, privalo užtikrinti gautos informacijos ar duomenų konfidencialumą, jeigu juos pateikęs asmuo to prašo, tačiau ši pareiga neapriboja galimybės Komisijai skelbti ar kitaip naudoti apibendrintą ar nuasmenintą informaciją ar duomenis, kai iš pateikiamos informacijos ar duomenų negalima nustatyti konkrečių asmenų.
+Papildyta straipsnio dalimi:
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
 26 straipsnis. Konsultacijos ir bendradarbiavimas
 
@@ -1268,9 +1347,13 @@ BAIGIAMOSIOS NUOSTATOS
 
 37 straipsnis. Įstatymo įgyvendinimo tvarka
 
-1. Energetikos įmonės, gavusios vartotojų (fizinių ar juridinių asmenų) prašymą, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir sąlygomis išperka arba eksploatuoja vartotojams nuosavybės teise priklausančius ir jų lėšomis iki šio įstatymo įsigaliojimo įrengtus bendrai naudojamus energetikos objektus, skirtus energijai perduoti ir (ar) skirstyti. Energetikos įmonė ir prašymą pateikęs vartotojas tarpusavio sutarimu derina energetikos objektų išpirkimo ar perėmimo eksploatuoti tvarką ir sąlygas, kiek tai neprieštarauja Vyriausybės ar jos įgaliotos institucijos nustatytiems reikalavimams. Jeigu energetikos įmonė ir vartotojas nesusitaria dėl energetikos objektų išpirkimo ar perėmimo eksploatuoti tvarkos ir sąlygų, abiem šalims privalomas vykdyti įpareigojančias sąlygas nustato Komisija, vadovaudamasi Vyriausybės ar jos įgaliotos institucijos nustatytais reikalavimais. Valstybei ar savivaldybei nuosavybės teise priklausantys bendrai naudojami energetikos objektai, sodininkų bendrijoms ir (ar) kitiems asmenims nuosavybės teise priklausantys bendrai naudojami energetikos objektai, skirti energijai perduoti ir (ar) skirstyti, įrengti iki šio įstatymo įsigaliojimo, gali būti parduoti energetikos įmonei už kainą, nustatomą šalių susitarimu atsižvelgiant į nepriklausomo vertintojo nustatytą bendrai naudojamų energetikos objektų vertę sutarties sudarymo metu, vadovaujantis turto ir verslo vertinimą reglamentuojančiais teisės aktais.
+1. Energetikos įmonės, gavusios vartotojų (fizinių ar juridinių asmenų) prašymą, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir sąlygomis išperka arba eksploatuoja vartotojams nuosavybės teise priklausančius ir jų lėšomis iki 2002 m. liepos 1 d. įrengtus bendrai naudojamus energetikos objektus, skirtus energijai perduoti ir (ar) skirstyti. Energetikos įmonė ir prašymą pateikęs vartotojas tarpusavio sutarimu derina vartotojams nuosavybės teise priklausančių ir jų lėšomis iki 2002 m. liepos 1 d. įrengtų bendrai naudojamų energetikos objektų išpirkimo ar eksploatavimo tvarką ir sąlygas, kiek tai neprieštarauja Vyriausybės ar jos įgaliotos institucijos nustatytiems reikalavimams. Jeigu energetikos įmonė ir vartotojas nesusitaria dėl energetikos objektų išpirkimo ar eksploatavimo tvarkos ir sąlygų, energetikos įmonė ir (ar) vartotojas gali kreiptis į Komisiją dėl šios tvarkos ir sąlygų nustatymo. Komisija, nustatydama energetikos objektų išpirkimo ar eksploatavimo tvarką ir sąlygas, vadovaujasi sąžiningumo, protingumo ir teisingumo reikalavimais bei atitinkamais energetikos srities teisės aktais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
-2. Valstybei ar savivaldybei nuosavybės teise priklausantys bendrai naudojami energetikos objektai perduodami energetikos įmonei po to, kai valstybės ar savivaldybės institucija, Lietuvos bankas, valstybės ar savivaldybės įmonė, įstaiga, organizacija, patikėjimo teise valdantys šiuos objektus, sudaro pirkimo–pardavimo sutartį (toliau – sutartis) su energetikos įmone. Sutartyje turi būti nustatytas atlyginimo už perduodamą energetikos objektą būdas, terminai, energetikos objekto naudojimo tikslas. Sutartis pasirašoma tik po to, kai energetikos objektų pardavimui ir sutarties projektui pritaria atitinkamai Vyriausybė arba savivaldybės taryba. Teikiant Vyriausybei ar savivaldybės tarybai sutarties projektą dėl pritarimo, pagrindžiama būtinybė parduoti energetikos objektą energetikos įmonei ir kartu pateikiama energetikos objekto vertinimo ataskaita.
+2. Valstybei ar savivaldybei nuosavybės teise priklausantys energetikos objektai, skirti energijai perduoti ir (ar) skirstyti, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka parduodami energetikos įmonėms, turinčioms teisę verstis atitinkama energetikos veikla, už kainą, nustatomą pagal energetikos objektų vertę, nustatytą vadovaujantis turto ir verslo vertinimą reglamentuojančiais teisės aktais. Parduodamų energetikos objektų vertės nustatymą gali inicijuoti ir energetikos įmonė, jeigu asmenys, patikėjimo teise valdantys valstybei ar savivaldybei nuosavybės teise priklausančius energetikos objektus, sutinka su tuo. Parduodamų energetikos objektų kaina gali būti mažinama atsižvelgiant į objektų nusidėvėjimą per laikotarpį nuo turto vertinimo atlikimo iki sutarties sudarymo, energetikos įmonės patirtų turto vertinimo sąnaudų sumą ar kitus objektyvius vertę mažinančius veiksnius, vertintus turto vertinimo metu ir pasikeitusius po jo atlikimo. Valstybei ar savivaldybei nuosavybės teise priklausantys energetikos objektai perduodami energetikos įmonei po to, kai asmenys, patikėjimo teise valdantys šiuos objektus, sudaro pirkimo–pardavimo sutartį (toliau – sutartis) su energetikos įmone. Sutartyje turi būti nustatytas atlyginimo už perduodamą energetikos objektą būdas, terminai, energetikos objekto naudojimo tikslas. Sutartis sudaroma tik po to, kai energetikos objektų pardavimui ir sutarties projektui pritaria atitinkamai Vyriausybė arba savivaldybės taryba. Teikiant Vyriausybei ar savivaldybės tarybai sutarties projektą dėl pritarimo, pagrindžiama būtinybė parduoti energetikos objektą energetikos įmonei ir kartu pateikiama energetikos objekto turto vertinimo ataskaita. Asmenys, patikėjimo teise valdę valstybei ar savivaldybei nuosavybės teise priklausančius energetikos objektus, už šių objektų pardavimą gautas lėšas, atskaitę parduotų objektų vertės nustatymo paslaugas įsigyjant patirtas išlaidas, atitinkamai perveda į valstybės ar savivaldybės biudžetą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
 3. Energetikos įmonės Vyriausybės nustatyta tvarka ir sąlygomis Vyriausybės įgaliotai institucijai arba savivaldybės administracijos direktoriui pagal kompetenciją teikia informaciją apie naudojamus į apskaitą neįtrauktus energetikos objektus, kurie neturi savininko arba kurių savininkai nežinomi (toliau – bešeimininkiai energetikos objektai). Vyriausybės įgaliota institucija arba savivaldybės administracijos direktorius bešeimininkius energetikos objektus Vyriausybės nustatyta tvarka įtraukia į apskaitą ir imasi priemonių šių objektų savininkams nustatyti. Vyriausybės įgaliota institucija arba savivaldybės administracijos direktorius pareiškimą dėl bešeimininkio energetikos objekto perdavimo valstybės arba savivaldybės nuosavybėn teismui paduoda suėjus keturiems mėnesiams nuo tos dienos, kurią šis objektas įtrauktas į apskaitą. Bešeimininkiai energetikos objektai, kurie teismo sprendimu perduoti valstybės arba savivaldybės nuosavybėn, atitinkamu Vyriausybės ar savivaldybės tarybos sprendimu parduodami, išnuomojami ar kitaip suteikiami naudotis jų teritorijoje veikiančiai energijos perdavimo ar skirstymo įmonei.
 
@@ -1439,3 +1522,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 5, 6, 8, 16, 36 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 6, 9, 25, 30 ir 37 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 21, 23 ir 24 straipsnių pakeitimo įstatymas
