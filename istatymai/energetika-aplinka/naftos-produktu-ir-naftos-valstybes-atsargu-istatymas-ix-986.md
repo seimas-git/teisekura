@@ -20,9 +20,10 @@ BENDROSIOS NUOSTATOS
 
 1. Ataskaitiniai metai – kalendoriniai metai, kurių naftos produktų ir naftos vidaus suvartojimo arba grynojo importo duomenys naudojami apskaičiuojant kauptinų arba faktiškai kaupiamų naftos produktų ir naftos atsargų kiekį.
 
-2. Įpareigotosios įmonės – naftos perdirbimo įmonės, naftos produktus ir (ar) naftą importuojančios įmonės ir įvežančios įmonės, išskyrus valstybės įmonę Lietuvos naftos produktų agentūrą, kurios pagal šio įstatymo nuostatas kaupia ir tvarko naftos produktų ir naftos atsargas ir kurių perdirbtų ar pagamintų, importuotų ar įvežtų naftos produktų ir naftos kiekis per metus viršija 1 000 tonų benzino ar mazuto arba 2 500 tonų dyzelino. Nurodyti kiekiai skaičiuojami sumuojant įpareigotųjų įmonių ir su jomis susijusių asmenų, kaip tai yra apibrėžta Lietuvos Respublikos pridėtinės vertės mokesčio įstatyme, įmonių perdirbtų ar pagamintų, importuotų ar įvežtų naftos produktų ir naftos kiekį per metus.
+2. Įpareigotosios įmonės – naftos perdirbimo įmonės, naftos produktus ir (ar) naftą importuojančios įmonės ir įvežančios įmonės, išskyrus valstybės įmonę Lietuvos naftos produktų agentūrą, kurios pagal šio įstatymo nuostatas kaupia ir tvarko naftos produktų ir naftos atsargas ir kurių perdirbtų ar pagamintų, importuotų ar įvežtų naftos produktų ir naftos kiekis per metus viršija 100 tonų. Nurodytas kiekis skaičiuojamas sumuojant įpareigotųjų įmonių ir su jomis susijusių asmenų, kaip tai yra apibrėžta Lietuvos Respublikos pridėtinės vertės mokesčio įstatyme, įmonių perdirbtų ar pagamintų, importuotų ar įvežtų naftos produktų ir naftos kiekį per metus.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1434](../../pakeitimai/2014/XII-1434.md), 2014-12-16, paskelbta TAR 2014-12-23, i. k. 2014-20562
+[Nr. XIII-566](../../pakeitimai/2017/XIII-566.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12065
 
 3. Komercinės naftos produktų ir naftos atsargos (toliau – komercinės atsargos) – įpareigotųjų įmonių kaupiamos ir tvarkomos naftos produktų ir naftos atsargos, kurių pagal šį įstatymą kaupti neprivaloma.
 
@@ -440,3 +441,8 @@ Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2486](../../pakeitimai/2016/XII-2486.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18456
 Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr. IX-986 25 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-566](../../pakeitimai/2017/XIII-566.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12065
+Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr. IX-986 2 straipsnio pakeitimo įstatymas
