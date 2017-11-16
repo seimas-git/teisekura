@@ -162,7 +162,9 @@ Straipsnio pakeitimai:
 
 1. Uosto veiklą, susijusią su laivyba, užtikrina uosto kapitonas. Uosto kapitono pareigas gali eiti laivavedys, mokantis valstybinę ir anglų kalbas bei turintis aukštąjį jūrinį išsilavinimą ir ne mažesnį kaip penkerių metų plaukiojimo jūrų laivo, kurio bendroji talpa 3 000 ir daugiau tonų, kapitonu stažą.
 
-2. Uosto kapitono veiklą nustato Lietuvos Respublikos saugios laivybos įstatymas, šis įstatymas ir Uosto kapitono nuostatai. Uosto kapitono nuostatus, suderintus su Lietuvos saugios laivybos administracija, tvirtina Šventosios uosto direkcijos vadovas.
+2. Uosto kapitono veiklą nustato Lietuvos Respublikos saugios laivybos įstatymas, šis įstatymas ir Šventosios valstybinio jūrų uosto kapitono nuostatai (toliau – Uosto kapitono nuostatai). Uosto kapitono nuostatus, suderintus su Lietuvos transporto saugos administracija, tvirtina Šventosios uosto direkcijos vadovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-763](../../pakeitimai/2017/XIII-763.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18815
 
 3. Uosto kapitonas neleidžia laivui išplaukti iš uosto, jeigu laivybos bendrovė nesumokėjo tam laivui apskaičiuotų uosto rinkliavų ir baudų, laivas sužalojo ar sunaikino uosto infrastruktūrą ir (ar) suprastruktūrą, laivybos bendrovė nepadengė išlaidų, kurias Šventosios uosto direkcija patyrė organizuodama laivo ar krovinio gelbėjimo darbus ir taršos iš laivų prevencijos ar likvidavimo darbus, arba nepateikė prievolių įvykdymo užtikrinimo Lietuvos Respublikos įstatymų nustatytais būdais. Kai laivybos bendrovė sumoka uosto rinkliavas, baudas ir padengia uostą valdančios įmonės išlaidas arba pateikia prievolių įvykdymo užtikrinimą Lietuvos Respublikos įstatymų nustatytais būdais, uosto kapitonas leidžia laivui išplaukti iš uosto.
 Straipsnio dalies pakeitimai:
@@ -403,3 +405,8 @@ Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo 27 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1221](../../pakeitimai/2014/XII-1221.md), 2014-10-09, paskelbta TAR 2014-10-22, i. k. 2014-14527
 Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo Nr. X-910 2, 4, 6, 10 ir 13 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-763](../../pakeitimai/2017/XIII-763.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18815
+Lietuvos Respublikos Šventosios valstybinio jūrų uosto įstatymo Nr. X-910 10 straipsnio pakeitimo įstatymas
