@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1996, Nr. 53-1245, i. k. 0961010ISTA00I-1340
 
-TAR pastaba. Uosto žemės naudotojai, įgiję leidimus vykdyti veiklą ar veiklas laisvajame uoste iki įstatymo Nr. XII-2540 įsigaliojimo (2017-01-01), laisvajame uoste gali verstis ūkine ir komercine veikla jų leidimuose nustatytais terminais. Įsigaliojus šiam įstatymui, prašymai vykdyti veiklą laisvajame uoste, kurie buvo pateikti iki šio įstatymo įsigaliojimo ir kurių Lietuvos Respublikos susisiekimo ministerija nespėjo išnagrinėti, prilyginami deklaracijoms dėl uosto žemės naudotojų atitikties ir uosto žemės naudotojas įgyja teisę vykdyti veiklą laisvajame uoste nuo to momento, kai Lietuvos Respublikos susisiekimo ministerijai jis pateikia pasirašytos (galiojančios) sutarties su Muitinės departamentu prie Lietuvos Respublikos finansų ministerijos ar Muitinės departamento generalinio direktoriaus įgaliota muitinės įstaiga dėl prekių muitinės priežiūros laisvajame uoste kopiją.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XII-2540](../../pakeitimai/2016/XII-2427--2017-01-01.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20661
-Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 2, 7, 10, 14, 17, 18, 21, 33 straipsnių pakeitimo, Įstatymo papildymo 31-2 straipsniu, priedu ir 13, 15, 20 straipsnių pripažinimo netekusiais galios įstatymas
-
 LIETUVOS RESPUBLIKOS
 KLAIPĖDOS VALSTYBINIO JŪRŲ UOSTO
 ĮSTATYMAS
@@ -258,7 +253,9 @@ Straipsnio pakeitimai:
 
 2. Uosto kapitono pareigas gali eiti laivavedys, mokantis valstybinę ir anglų kalbas bei turintis aukštąjį jūrinį išsilavinimą ir ne mažesnį kaip penkerių metų plaukiojimo jūrų laivo, kurio bendroji talpa 3000 ir daugiau tonų, kapitonu stažą.
 
-3. Uosto kapitono veiklą nustato šis įstatymas, Lietuvos Respublikos saugios laivybos įstatymas bei Uosto kapitono nuostatai. Uosto kapitono nuostatus, suderintus su Lietuvos saugios laivybos administracija, tvirtina Uosto direkcijos vadovas.
+3. Uosto kapitono veiklą nustato šis įstatymas, Lietuvos Respublikos saugios laivybos įstatymas bei Klaipėdos valstybinio jūrų uosto kapitono nuostatai (toliau – Uosto kapitono nuostatai). Uosto kapitono nuostatus, suderintus su Lietuvos transporto saugos administracija, tvirtina Uosto direkcijos vadovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-759](../../pakeitimai/2017/XIII-759.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18811
 
 4. Uosto kapitonas neleidžia laivui išplaukti iš uosto, jeigu laivybos bendrovė nesumokėjo tam laivui apskaičiuotų uosto rinkliavų ir baudų, laivas sužalojo ar sunaikino uosto infrastruktūrą ir (ar) suprastruktūrą, laivybos bendrovė nepadengė išlaidų, kurias Uosto direkcija patyrė organizuodama laivo ar krovinio gelbėjimo darbus ir taršos iš laivų prevencijos ar likvidavimo darbus, arba nepateikė prievolių įvykdymo užtikrinimo Lietuvos Respublikos įstatymų nustatytais būdais. Kai laivybos bendrovė sumoka uosto rinkliavas, baudas ir padengia uostą valdančios įmonės išlaidas arba pateikia prievolių įvykdymo užtikrinimą Lietuvos Respublikos įstatymų nustatytais būdais, uosto kapitonas leidžia laivui išplaukti iš uosto.
 Straipsnio dalies pakeitimai:
@@ -912,3 +909,8 @@ Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 1,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2540](../../pakeitimai/2016/XII-2427--2017-01-01.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20661
 Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 2, 7, 10, 14, 17, 18, 21, 33 straipsnių pakeitimo, Įstatymo papildymo 31-2 straipsniu, priedu ir 13, 15, 20 straipsnių pripažinimo netekusiais galios įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-759](../../pakeitimai/2017/XIII-759.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18811
+Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 12-1 straipsnio pakeitimo įstatymas
