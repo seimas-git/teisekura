@@ -297,6 +297,10 @@ Straipsnio pakeitimai:
 
 3. Maudyklų naudojimas ir maudyklų vandens kokybės rodikliai turi atitikti sveikatos apsaugos ministro nustatytų visuomenės sveikatos saugos reglamentų (higienos normų) reikalavimus.
 
+4. Saugaus elgesio paviršinių vandens telkinių vandenyje ir ant paviršinių vandens telkinių ledo taisykles tvirtina savivaldybių tarybos. Prireikus savivaldybių tarybos nustato draudžiamas maudytis vietas ir laiką.
+Papildyta straipsnio dalimi:
+[Nr. XIII-732](../../pakeitimai/2017/XIII-732.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18801
+
 13 straipsnis. Plaukiojimo priemonių naudojimas vandens telkiniuose
 
 1. Fiziniai ir juridiniai asmenys, vandens telkiniuose naudojantys plaukiojimo priemones, privalo užtikrinti, kad šios priemonės neleistinai neterštų vandens, neardytų krantų, negadintų hidrotechnikos statinių bei komunikacijų, nekeltų pavojaus žmonėms ir aplinkai. Aplinkosaugos sąlygas plaukioti vandens telkiniuose plaukiojimo priemonėmis nustato aplinkos ministras.
@@ -595,3 +599,8 @@ Lietuvos Respublikos vandens įstatymo 3, 4, 16, 19, 22, 29, 31, 33 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2309](../../pakeitimai/2009/XI-580.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10417
 Lietuvos Respublikos vandens įstatymo Nr. VIII-474 1, 2, 3 ir 14 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-732](../../pakeitimai/2017/XIII-732.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18801
+Lietuvos Respublikos vandens įstatymo Nr. VIII-474 12 straipsnio pakeitimo įstatymas
