@@ -221,8 +221,9 @@ Pastaba. Transporto priemonių valdytojų civilinės atsakomybės privalomojo dr
 2) nuo 2009 m. gruodžio 11 d. iki 2012 m. birželio 10 d. – 2 500 000 eurų dėl žalos asmeniui (tarp jų 2 500 eurų dėl neturtinės žalos) ir 500 000 eurų dėl žalos turtui;
 Pastaba. Transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo 11 straipsnio 1 dalies 2 ir 3 punktuose nurodytos draudimo sumos pradedamos taikyti nuo šiuose punktuose nurodytų datų.
 
-3) nuo 2012 m. birželio 11 d. – 5 000 000 eurų dėl žalos asmeniui (tarp jų 5 000 eurų dėl neturtinės žalos) ir 1 000 000 eurų dėl žalos turtui.
-Pastaba. Transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo 11 straipsnio 1 dalies 2 ir 3 punktuose nurodytos draudimo sumos pradedamos taikyti nuo šiuose punktuose nurodytų datų.
+3) nuo 2012 m. birželio 11 d. iki 2018 m. spalio 31 d. – 5 000 000 eurų dėl žalos asmeniui (tarp jų 5 000 eurų dėl neturtinės žalos) ir 1 000 000 eurų dėl žalos turtui;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-769](../../pakeitimai/2017/XIII-769.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18822
 
 2. Vienu eismo įvykiu laikomas įvykis, įvykęs dėl tos pačios priežasties, nepaisant to, kad dėl tokio eismo įvykio gali būti pareikštos kelių nukentėjusių trečiųjų asmenų pretenzijos.
 
@@ -298,8 +299,9 @@ Pastaba. Transporto priemonių valdytojų civilinės atsakomybės privalomojo dr
 
 5. Atstovas pretenzijoms nagrinėti turi nuolat gyventi arba būti įsisteigęs toje Europos Sąjungos valstybėje narėje, į kurią jis paskirtas. Atstovą pretenzijoms nagrinėti draudikas skiria savo nuožiūra. Atstovas pretenzijoms nagrinėti gali dirbti vienam ar keliems draudikams. Jis privalo užtikrinti, kad žalos administravimo klausimai būtų nagrinėjami valstybine kalba (valstybinėmis kalbomis) tos Europos Sąjungos valstybės narės, kurioje nuolat gyvena nukentėjęs trečiasis asmuo.
 
-6. Draudikas turi suteikti visus būtinus įgaliojimus, kad atstovas pretenzijoms nagrinėti atliktų savo funkcijas (rinktų būtiną informaciją, spręstų klausimus dėl išmokos mokėjimo, mokėtų išmokas ir kita).
-Pastaba. Transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo 12 ir 14 straipsnių nuostatos dėl galimybės į eismo įvykio vietą nekviesti policijos ir dėl eismo įvykio deklaracijos įsigalioja nuo atitinkamų Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo ir Kelių eismo taisyklių pakeitimo, bet ne anksčiau kaip nuo 2008 m. sausio 1 d.
+6. Draudikas turi suteikti visus būtinus įgaliojimus, kad atstovas pretenzijoms nagrinėti atliktų savo funkcijas (rinktų būtiną informaciją, spręstų klausimus dėl išmokos mokėjimo, mokėtų išmokas, priimtų teismo įteikiamus dokumentus ir kita).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-769](../../pakeitimai/2017/XIII-769.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18822
 
 15 straipsnis. Žalos nustatymas
 
@@ -1044,3 +1046,8 @@ Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2745](../../pakeitimai/2016/XII-2745.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26865
 Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo Nr. IX-378 43 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-769](../../pakeitimai/2017/XIII-769.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18822
+Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo Nr. IX-378 11, 14, 15, 19 straipsnių ir priedo pakeitimo įstatymas
