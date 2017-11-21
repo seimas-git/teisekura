@@ -2788,7 +2788,9 @@ Juridinio asmens valdymo organo nariai turi vienodas teises ir pareigas, išskyr
 
 5. Juridinio asmens valdymo organo narys privalo pranešti kitiems juridinio asmens valdymo organo nariams arba juridinio asmens dalyviams apie aplinkybes, nurodytas šio straipsnio 3 dalyje, ir nurodyti jų pobūdį ir, jei įmanoma, vertę. Ši informacija turi būti pateikta raštu arba įrašyta į juridinio asmens organų posėdžio protokolą.
 
-6. Juridinio asmens organo narys gali sudaryti sandorį su juridiniu asmeniu, kurio organo narys jis yra. Apie tokį sandorį jis privalo nedelsdamas pranešti kitiems juridinio asmens organams šio straipsnio 5 dalyje nustatyta tvarka arba juridinio asmens dalyviams, jei juridinio asmens steigimo dokumentai aiškiai nenustato kitos informavimo tvarkos.
+6. Juridinio asmens organo narys gali sudaryti sandorį su juridiniu asmeniu, kurio organo narys jis yra. Apie tokį sandorį jis privalo nedelsdamas pranešti kitiems juridinio asmens organams šio straipsnio 5 dalyje nustatyta tvarka arba juridinio asmens dalyviams, jei juridinio asmens steigimo dokumentai ar atitinkamos teisinės formos juridinius asmenis reglamentuojantys įstatymai aiškiai nenustato kitos informavimo tvarkos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-787](../pakeitimai/2017/XIII-241.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18850
 
 7. Juridinio asmens valdymo organo narys, nevykdantis arba netinkamai vykdantis pareigas, nurodytas šiame straipsnyje ar steigimo dokumentuose, privalo padarytą žalą atlyginti juridiniam asmeniui visiškai, jei įstatymai, steigimo dokumentai ar sutartis nenumato kitaip.
 
@@ -6496,7 +6498,7 @@ Vaikui nuolatinė globa (rūpyba) nustatoma, kai vaiko:
 
 4) tėvystės ar artimos giminystės ryšiai nuo vaiko radimo dienos nenustatyti per tris mėnesius;
 
-5) tėvai arba turimas vienintelis iš tėvų nustatyta tvarka pripažinti neveiksniais šioje srityje.
+5) tėvai arba turimas vienintelis iš tėvų nustatyta tvarka pripažinti neveiksniais šioje srityje;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1566](../pakeitimai/2015/XII-1566.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05573
 
@@ -6576,7 +6578,7 @@ Vaiko globos (rūpybos) vieta gali būti:
 
 2) vaiko gyvenamojoje vietoje;
 
-3) vaikų globos institucijoje.
+3) vaikų globos institucijoje;
 
 3.266 straipsnis. Vaiko globos (rūpybos) organizavimas
 
@@ -19800,3 +19802,18 @@ Lietuvos Respublikos civilinio kodekso 3.183 ir 4.236 straipsnių pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-64](../pakeitimai/2016/XIII-64.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29145
 Lietuvos Respublikos civilinio kodekso 6.228-5, 6.228-13, 6.353, 6.362, 6.363 straipsnių pakeitimo ir Kodekso papildymo 6.358-1 straipsniu įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
+Lietuvos Respublikos civilinio kodekso 3.172, 3.176, 3.180, 3.183, 3.210, 3.212, 3.217, 3.219, 3.222, 3.223, 3.224, 3.243, 3.249, 3.250, 3.252, 3.253, 3.254, 3.256, 3.257, 3.262, 3.264, 3.265, 3.266, 3.267, 3.269, 3.271, 3.274 straipsnių pakeitimo ir Kodekso papildymo 3.276-1 straipsniu įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-557](../pakeitimai/2017/XIII-241.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12060
+Lietuvos Respublikos civilinio kodekso 1.74 ir 4.58 straipsnių pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-787](../pakeitimai/2017/XIII-241.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18850
+Lietuvos Respublikos civilinio kodekso 2.87 straipsnio pakeitimo įstatymas
