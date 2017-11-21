@@ -573,7 +573,9 @@ Straipsnio pakeitimai:
 
 2. Komisija sudaroma iš 5 narių: Ūkio ministerijos, Finansų ministerijos ar jos įgaliotos institucijos, Socialinės apsaugos ir darbo ministerijos ir dviejų šio įstatymo 11 straipsnio 12 dalyje nurodytos Vyriausybės įgaliotos institucijos atstovų. Visi Komisijos nariai privalo turėti aukštąjį universitetinį arba jam prilygintą išsilavinimą ir ne mažiau kaip 3 Komisijos nariai privalo turėti socialinių mokslų studijų srities teisės ar ekonomikos studijų krypties išsilavinimą (teisės ar ekonomikos bakalauro ir teisės ar ekonomikos magistro kvalifikacinį laipsnį) ar teisininko profesinį kvalifikacinį laipsnį (vienpakopį teisinį universitetinį išsilavinimą).
 
-3. Komisijos personalinę sudėtį tvirtina ūkio ministras. Komisija sudaroma penkeriems metams. Komisija sudaroma ir veikia Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+3. Komisijos personalinę sudėtį ir veiklos nuostatus tvirtina finansų ministras. Komisija sudaroma penkeriems metams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-959](../../pakeitimai/2017/XIII-774.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21691
 
 4. Komisija turi teisę gauti iš valstybės ir savivaldybių institucijų dokumentus ir kitą informaciją, susijusią su savo funkcijų įgyvendinimu.
 
@@ -1575,3 +1577,13 @@ Lietuvos Respublikos įmonių bankroto įstatymo Nr. IX-216 19 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-134](../../pakeitimai/2016/XII-2463.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29838
 Lietuvos Respublikos įmonių bankroto įstatymo Nr. IX-216 19 straipsnio pakeitimo įstatymo Nr. XII-2463 2 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-774](../../pakeitimai/2017/XIII-774.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18828
+Lietuvos Respublikos įmonių bankroto įstatymo Nr. IX-216 32 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-959](../../pakeitimai/2017/XIII-774.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21691
+Lietuvos Respublikos įmonių bankroto įstatymo Nr. IX-216 11-4, 13, 19 ir 32 straipsnių pakeitimo įstatymas
