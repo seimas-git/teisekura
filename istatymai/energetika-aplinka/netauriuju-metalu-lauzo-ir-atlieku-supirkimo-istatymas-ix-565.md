@@ -38,7 +38,9 @@ Vilnius
 
 4) supirkti netauriųjų metalų laužą ir atliekas iš fizinių asmenų tik supirkimo vietose;
 
-5) ne vėliau kaip prieš 3 darbo dienas pagal Vyriausybės ar jos įgaliotos institucijos nustatytą tvarką apie spalvotųjų metalų laužo ir atliekų, skirtų išvežti iš Lietuvos Respublikos į kitas valstybes, krovimą į transporto priemones pranešti teritorinei policijos įstaigai, kurios veiklos teritorijoje yra vieta, iš kurios šis laužas ir atliekos bus kraunami;
+5) ne vėliau kaip prieš 3 darbo dienas pagal Vyriausybės ar jos įgaliotos institucijos nustatytą tvarką apie spalvotųjų metalų laužo ir atliekų, skirtų išvežti iš Lietuvos Respublikos į kitas valstybes, krovimą į transporto priemones pranešti policijos įstaigai, kurios veiklos teritorijoje yra vieta, iš kurios šis laužas ir atliekos bus kraunami;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-777](../../pakeitimai/2017/XIII-777.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18831
 
 6) tvarkyti supirktą netauriųjų metalų laužą ir atliekas pagal Lietuvos Respublikos atliekų tvarkymo įstatymą ir kitus teisės aktus, reglamentuojančius atliekų tvarkymą;
 
@@ -48,13 +50,15 @@ Vilnius
 
 4 straipsnis. Įstatymo reikalavimų laikymosi kontrolė ir atsakomybė
 
-1. Kaip laikomasi šio įstatymo reikalavimų, prižiūri teritorinės ir specializuotos policijos įstaigos, Lietuvos Respublikos aplinkos ministerijos regionų aplinkos apsaugos departamentai, kitos valstybinės priežiūros ir teisėsaugos institucijos pagal kompetenciją.
+1. Kaip laikomasi šio įstatymo reikalavimų, prižiūri policijos įstaigos, Aplinkos apsaugos departamentas, kitos valstybinės priežiūros ir teisėsaugos institucijos pagal kompetenciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-777](../../pakeitimai/2017/XIII-777.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18831
 
 2. Supirkėjai, pažeidę šio įstatymo reikalavimus, atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -72,3 +76,8 @@ Lietuvos Respublikos skirtų realizuoti netauriųjų metalų laužo ir atliekų 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-883](../../pakeitimai/2010/XI-883.md), 2010-06-08, Žin., 2010, Nr. 72-3612 (2010-06-22), i. k. 1101010ISTA00XI-883
 Lietuvos Respublikos skirtų realizuoti netauriųjų metalų laužo ir atliekų supirkimo įstatymo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-777](../../pakeitimai/2017/XIII-777.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18831
+Lietuvos Respublikos netauriųjų metalų laužo ir atliekų supirkimo įstatymo Nr. IX-565 3 ir 4 straipsnių pakeitimo įstatymas
