@@ -432,7 +432,9 @@ Straipsnio punkto pakeitimai:
 
 15) prižiūri, ar nepasitaiko konkurenciją ribojančios sutartinės praktikos, įskaitant išimtinių teisių sąlygas, kurias taikant stambiems ne buitiniams vartotojams gali būti užkirstas kelias arba apribota galimybė vienu metu sudaryti sutartis su daugiau negu vienu tiekėju, ir apie tokią praktiką praneša Konkurencijos tarybai;
 
-16) ne rečiau kaip kartą per metus skelbia rekomendacijas, susijusias su paslaugų energetikos sektoriuje kainų atitiktimi skaidrumo, nediskriminavimo ir kitiems teisės aktų nustatytiems reikalavimams, ir teikia jas Konkurencijos tarybai;
+16) ne rečiau kaip kartą per 5 metus skelbia rekomendacijas, susijusias su paslaugų energetikos sektoriuje kainų atitiktimi skaidrumo, nediskriminavimo ir kitiems teisės aktų nustatytiems reikalavimams, ir teikia jas Konkurencijos tarybai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
 
 17) teisės aktų nustatyta tvarka pagal kompetenciją turi teisę tikrinti energetikos įmonių valstybės institucijoms ir (ar) vartotojams teikiamą informaciją, vertinti jos patikimumą, nepažeisdama komercine (gamybine) ar profesine paslaptimi laikomos informacijos apsaugos reikalavimų;
 
@@ -638,7 +640,9 @@ Straipsnio dalies pakeitimai:
 
 17 straipsnis. Energetikos veiklos ypatumai, energijos ir energijos išteklių kokybė ir sudėtis
 
-1. Energetikos įmonių, vykdančių energijos perdavimo, skirstymo ar tiekimo veiklą, išskyrus elektros energijos ar gamtinių dujų nepriklausomo tiekimo veiklą, veiklos teritorija nurodoma energetikos įmonei išduotoje veiklos licencijoje ar leidime.
+1. Energetikos įmonių, vykdančių energijos perdavimo, skirstymo ar tiekimo veiklą, išskyrus nepriklausomo elektros energijos ar gamtinių dujų tiekimo veiklą, veiklos teritorija nurodoma energetikos įmonei išduotoje veiklos licencijoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
 
 2. Vartojama energija ir energijos ištekliai turi atitikti teisės aktų nustatytus energijos ir energijos išteklių kokybės ir sudėties reikalavimus.
 
@@ -693,7 +697,9 @@ Papildyta straipsniu:
 
 21 straipsnis. Energetikos veiklos licencijų, leidimų ir atestatų išdavimas, galiojimo sustabdymas, galiojimo sustabdymo panaikinimas, galiojimo panaikinimas ir keitimas
 
-1. Asmuo, siekiantis gauti energetikos veiklos licenciją, leidimą ar atestatą, teisės aktų nustatyta tvarka pateikia licenciją, leidimą ar atestatą išduodančiai institucijai prašymą išduoti licenciją, leidimą ar atestatą ir teisės aktuose nurodytus dokumentus. Reikalavimai asmenims, siekiantiems gauti licenciją, leidimą ar atestatą, nustatomi šiame įstatyme ir (ar) atskirus energetikos sektorius reglamentuojančiuose įstatymuose. Licencija, leidimas ar atestatas asmeniui išduodami arba rašytinis motyvuotas atsisakymas išduoti licenciją, leidimą ar atestatą pareiškėjui pateikiami ne vėliau kaip per 30 kalendorinių dienų nuo prašymo išduoti licenciją, leidimą ar atestatą ir visų tinkamai įformintų dokumentų registravimo licencijas, leidimus ar atestatus išduodančioje institucijoje teisės aktų nustatyta tvarka dienos.
+1. Asmuo, siekiantis gauti energetikos veiklos licenciją, leidimą ar atestatą, teisės aktų nustatyta tvarka pateikia licencijas, leidimus ar atestatus išduodančiai institucijai prašymą arba deklaraciją išduoti licenciją, leidimą ar atestatą ir teisės aktuose nurodytus dokumentus. Reikalavimai asmenims, siekiantiems gauti licenciją, leidimą ar atestatą, nustatomi šiame įstatyme ir (ar) atskirus energetikos sektorius reglamentuojančiuose įstatymuose. Licencija, leidimas ar atestatas asmeniui išduodami arba rašytinis motyvuotas atsisakymas išduoti licenciją, leidimą ar atestatą pareiškėjui pateikiamas ne vėliau kaip per 30 kalendorinių dienų nuo prašymo išduoti licenciją, leidimą ar atestatą ir visų tinkamai įformintų dokumentų registravimo licencijas, leidimus ar atestatus išduodančioje institucijoje teisės aktų nustatyta tvarka dienos. Asmeniui, siekiančiam gauti energetikos veiklos leidimą, teisės aktų nustatyta tvarka pateikusiam deklaraciją, teisė verstis šia veikla suteikiama kitą dieną po deklaracijos pateikimo leidimus išduodančiai institucijai dienos arba nuo deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu kita diena po deklaracijos pateikimo leidimus išduodančiai institucijai dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
 
 2. Jeigu į tinkamai pateiktą prašymą išduoti licenciją, leidimą ar atestatą neatsakoma per šio straipsnio 1 dalyje nurodytą terminą, laikoma, kad yra priimtas teigiamas sprendimas dėl licencijos, leidimo ar atestato išdavimo.
 
@@ -703,7 +709,9 @@ Papildyta straipsniu:
 
 5. Licencijos, leidimo ar atestato galiojimas, įvertinus šio ir kitų įstatymų nustatytus reikalavimus, taikomus licencijai, leidimui ar atestatui gauti, juos išdavusios institucijos sprendimu teisės aktų nustatyta tvarka sustabdomas, jeigu:
 
-1) išdavus licenciją, leidimą ar atestatą, paaiškėja, kad prašyme išduoti licenciją, leidimą ar atestatą pateikti klaidingi duomenys, ir po įspėjimo per licenciją, leidimą ar atestatą išduodančios institucijos nustatytą laikotarpį energetikos įmonė nepateikė patikslintų duomenų;
+1) išdavus licenciją, leidimą ar atestatą, paaiškėja, kad prašyme išduoti licenciją, leidimą ar atestatą arba deklaracijoje pateikti klaidingi duomenys, ir po įspėjimo per licencijas, leidimus ar atestatus išduodančios institucijos nustatytą laikotarpį energetikos įmonė nepateikė patikslintų duomenų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
 
 2) energetikos įmonė per kalendorinius metus pažeidžia nustatytas reguliuojamosios veiklos sąlygas ir apie galimą licencijos, leidimo ar atestato galiojimo sustabdymą energetikos įmonė buvo įspėta šio straipsnio 4 dalyje nustatyta tvarka, bet per licenciją, leidimą ar atestatą išduodančios institucijos nustatytą laikotarpį nepašalino nurodytų pažeidimų;
 
@@ -735,15 +743,23 @@ Papildyta straipsnio punktu:
 
 4) licenciją, leidimą ar atestatą turintis juridinis asmuo pasibaigė jį likvidavus ar reorganizavus;
 
-5) energetikos įmonė daugiau kaip trejus metus nevykdo licencijoje, leidime ar atestate nurodytos veiklos;
+5) energetikos įmonė daugiau kaip vienus metus arba ilgesnį (bet ne ilgesnį kaip treji metai) terminą, jei šis terminas yra nustatytas atskirus energetikos sektorius reglamentuojančiuose įstatymuose, nevykdo licencijoje, leidime ar atestate nurodytos veiklos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
 
 6) energetikos įmonė, turinti leidimą verstis mažmenine prekyba nefasuotais naftos produktais, nuosavybės teisę į degalinę perduoda kitiems asmenims arba pasibaigia sutartis, kurios pagrindu buvo naudojamasi degaline, arba nebevykdo veiklos šioje degalinėje;
 
 7) energetikos įmonė pateikė prašymą panaikinti licencijos, leidimo ar atestato galiojimą;
 
-8) fizinis asmuo, turėjęs licenciją, leidimą ar atestatą, miršta.
+8) fizinis asmuo, turėjęs licenciją, leidimą ar atestatą, miršta;
 
-8. Išduoti licencijos, leidimai ar atestatai gali būti keičiami juos išdavusios institucijos iniciatyva, kai pasikeičia įstatymų nustatyti reikalavimai, taikomi reguliuojamajai veiklai, arba asmens, turinčio licenciją, leidimą ar atestatą, iniciatyva, kai pasikeičia licencijoje, leidime ar atestate nurodyti asmens duomenys ar teritorija, kurioje vykdoma reguliuojamoji veikla. Pasikeitus licencijoje, leidime ar atestate nurodytiems asmens duomenims ar teritorijai, kurioje vykdoma reguliuojamoji veikla, toks asmuo privalo raštu pranešti licenciją, leidimą ar atestatą išdavusiai institucijai apie šiuos pasikeitimus ne vėliau kaip per 10 darbo dienų nuo pasikeitimų atsiradimo.
+9) energetikos įmonė deklaracijoje pateikė klaidingus duomenis.
+Papildyta straipsnio punktu:
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
+
+8. Išduoti licencijos, leidimai ar atestatai gali būti keičiami juos išdavusios institucijos iniciatyva, kai pasikeičia įstatymų nustatyti reikalavimai, taikomi reguliuojamajai veiklai, arba asmens, turinčio licenciją, leidimą ar atestatą, iniciatyva, kai pasikeičia licencijoje, leidime ar atestate nurodyti asmens duomenys ar teritorija, kurioje vykdoma reguliuojamoji veikla. Pasikeitus licencijoje, leidime ar atestate nurodytiems asmens duomenims ar teritorijai, kurioje vykdoma reguliuojamoji veikla, toks asmuo privalo raštu pranešti licenciją, leidimą ar atestatą išdavusiai institucijai apie šiuos pasikeitimus ne vėliau kaip per 10 darbo dienų nuo pasikeitimų atsiradimo. Asmeniui, siekiančiam pakeisti išduotą energetikos veiklos leidimą ir pateikusiam deklaraciją, laikoma, kad leidimas pakeistas ar patikslintas kitą dieną po deklaracijos pateikimo leidimus išduodančiai institucijai dienos arba nuo deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu kita diena po deklaracijos pateikimo leidimus išduodančiai institucijai dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
 
 9. Licencijos, leidimai ir atestatai išduodami licencijas, leidimus ir atestatus išduodančios institucijos nustatyta elektronine forma, o pareiškėjo prašymu išduodami ir raštu teisės aktų nustatyta forma.
 
@@ -1127,6 +1143,13 @@ Straipsnio dalies pakeitimai:
 3. Energijos matavimo priemones savo lėšomis įrengia ir eksploatuoja perdavimo, skirstymo ar laikymo energetikos objektus nuosavybės teise ar kitais teisėtais pagrindais valdančios energetikos įmonės.
 
 4. Energijos matavimo priemones tarp energetikos objektų įrengia ir eksploatuoja energiją perduodančius energetikos objektus nuosavybės teise ar kitais teisėtais pagrindais juos valdančios energetikos įmonės savo lėšomis.
+
+301 straipsnis. Už suvartotą energiją susidariusių vartotojo skolų ir permokų apmokėjimo tvarka
+
+Dėl energetikos įmonės kaltės vykdant teisės aktuose įtvirtintus licencijuojamos veiklos įpareigojimus susidariusi vartotojo skola už suvartotą energiją ir (ar) energijos išteklius iš vartotojo gali būti išieškoma ne daugiau kaip už du mėnesius, ėjusius prieš einamąjį mėnesį, neskaičiuojant netesybų (delspinigių, palūkanų ar baudų) už visą klaidingai skaičiuoto mokesčio už suvartotą energiją ir (ar) energijos išteklius laikotarpį. Permoka už suvartotą energiją ir (ar) energijos išteklius vartotojui skaičiuojama už visą klaidingai skaičiuotą laikotarpį.
+
+Papildyta straipsniu:
+[Nr. XIII-788](../../pakeitimai/2017/XIII-709.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18851
 
 31 straipsnis. Duomenų saugojimas
 
@@ -1527,3 +1550,13 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 6, 9, 25, 30 ir 37 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-565](../../pakeitimai/2017/XIII-565.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12064
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 21, 23 ir 24 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-709](../../pakeitimai/2017/XIII-709.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18144
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 8, 17 ir 21 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-788](../../pakeitimai/2017/XIII-709.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18851
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 papildymo 30-1 straipsniu įstatymas
