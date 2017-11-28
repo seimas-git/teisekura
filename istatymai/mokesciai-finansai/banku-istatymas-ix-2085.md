@@ -438,7 +438,9 @@ Straipsnio dalies pakeitimai:
 
 6. Lietuvos Respublikoje įsteigtas užsienio banko filialas, teikdamas finansines paslaugas kitoje nei filialo buveinė vietoje, neprivalo toje vietoje įsteigti filialo. Jei užsienio bankas įsteigia daugiau negu vieną filialą Lietuvos Respublikoje, jis privalo nurodyti vieną filialą, kuris teiktų šio Įstatymo ir priežiūros institucijos teisės aktų nustatytą informaciją priežiūros institucijai apie visus Lietuvos Respublikoje įsteigtus filialus.
 
-7. Jei ne Europos Sąjungos valstybės narės, kurios jurisdikcijai priklauso užsienio bankas, Lietuvos Respublikoje steigiantis banką, įsigyjantis banko kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį arba steigiantis filialą ar atstovybę, teisės aktai numato papildomus ar griežtesnius, negu numatyta šiame Įstatyme, banko steigimo, banko kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo arba filialo ar atstovybės steigimo reikalavimus ar sąlygas Lietuvos bankams, norintiems veikti toje valstybėje, tai priežiūros institucija turi teisę reikalauti, kad tokius pačius reikalavimus ir sąlygas įvykdytų ir užsienio bankas, norintis veikti Lietuvos Respublikoje.
+7. Neteko galios 2017-11-29.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-729](../../pakeitimai/2017/XIII-729.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18796
 
 17 straipsnis. Licencijos užsienio banko Lietuvos Respublikoje steigiamam bankui išdavimas
 
@@ -813,7 +815,9 @@ BANKO VALDYMAS
 
 2. Banko vadovai turi būti nepriekaištingos reputacijos (šio straipsnio 12 ir 13 dalys) ir turėti kvalifikaciją ir patirtį, leidžiančią tinkamai eiti pareigas. Banko vadovų kvalifikacijos ir patirties reikalavimus nustato priežiūros institucijos teisės aktai. Banko vadovais negali būti asmenys, nesutinkantys, kad priežiūros institucija įstatymų ir kitų teisės aktų nustatytais atvejais ir tvarka tvarkytų šiame Įstatyme numatytoms licencijoms, leidimams ir sutikimams išduoti reikalingus jų duomenis, tarp jų asmens duomenis bei informaciją apie asmens teistumą, sveikatą.
 
-3. Bent vienas banko administracijos vadovas turi mokėti lietuvių kalbą ir nuolat gyventi Lietuvos Respublikoje.
+3. Bent vienas banko administracijos vadovas turi mokėti lietuvių kalbą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-729](../../pakeitimai/2017/XIII-729.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18796
 
 4. Banko vadovais gali tapti tik tie asmenys, kurie turi priežiūros institucijos leidimą. Priežiūros institucijos teisės aktai gali nustatyti atvejus, kada toks priežiūros institucijos leidimas nereikalingas.
 
@@ -2523,3 +2527,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 36, 62 ir 63 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-576](../../pakeitimai/2017/XIII-576.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12077
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 73 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-729](../../pakeitimai/2017/XIII-729.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18796
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 16 ir 34 straipsnių pakeitimo įstatymas
