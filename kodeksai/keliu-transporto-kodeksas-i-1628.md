@@ -148,7 +148,9 @@ Papildyta straipsnio dalimi:
 
 4. Vežėjo, turinčio šio straipsnio 2 dalyje nurodytą licenciją, keleiviams ar kroviniams vežti naudojamai transporto priemonei išduodama licenciją atitinkanti licencijos kopija. Transporto priemonė turi būti valdoma ar naudojama nuosavybės, patikėjimo teise ar nuomojama, neteikiant vairavimo ir techninės priežiūros paslaugų, ir neterminuotai arba laikinai, kai transporto priemonės valdymą patvirtinančiame dokumente nustatytas ribotas jos valdymo terminas, įregistruota Lietuvos Respublikoje ir turėti transporto priemonės bendrojo naudojimo valstybinio numerio ženklus.
 
-5. Licencijas, nurodytas šio straipsnio 2 dalies 1, 2, 3 ir 5 punktuose, ir jų kopijas išduoda, licencijos (licencijos kopijos) galiojimą sustabdo, licencijos (licencijos kopijos) galiojimo sustabdymą ar licencijos (licencijos kopijos) galiojimą naikina, pripažįsta fizinį asmenį, einantį transporto vadybininko pareigas, netinkamu vadovauti įmonės transporto veiklai, tikrina, ar vežėjai atitinka Reglamento (EB) Nr. 1071/2009 3 straipsnyje nurodytus reikalavimus, Valstybinė kelių transporto inspekcija prie Susisiekimo ministerijos (toliau – Valstybinė kelių transporto inspekcija), vadovaudamasi Reglamentu (EB) Nr. 1071/2009, Reglamentu (EB) Nr. 1072/2009, Reglamentu (EB) Nr. 1073/2009 ir Kelių transporto veiklos licencijavimo taisyklėmis, kurias tvirtina Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė).
+5. Licencijas, nurodytas šio straipsnio 2 dalies 1, 2, 3 ir 5 punktuose, ir jų kopijas išduoda, licencijos (licencijos kopijos) galiojimą sustabdo, licencijos (licencijos kopijos) galiojimo sustabdymą ar licencijos (licencijos kopijos) galiojimą naikina, pripažįsta fizinį asmenį, einantį transporto vadybininko pareigas, netinkamu vadovauti įmonės transporto veiklai, tikrina, ar vežėjai atitinka Reglamento (EB) Nr. 1071/2009 3 straipsnyje nurodytus reikalavimus, Lietuvos transporto saugos administracija (toliau – Transporto saugos administracija), vadovaudamasi Reglamentu (EB) Nr. 1071/2009, Reglamentu (EB) Nr. 1072/2009, Reglamentu (EB) Nr. 1073/2009 ir Kelių transporto veiklos licencijavimo taisyklėmis, kurias tvirtina Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-758](../pakeitimai/2017/XIII-758.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18809
 
 6. Licencijas, nurodytas šio straipsnio 2 dalies 4 punkte, ir jų kopijas išduoda, licencijos (licencijos kopijos) galiojimą sustabdo, licencijos (licencijos kopijos) galiojimo sustabdymą ar licencijos (licencijos kopijos) galiojimą naikina, pripažįsta fizinį asmenį, einantį transporto vadybininko pareigas, netinkamu vadovauti įmonės transporto veiklai, tikrina, ar vežėjai atitinka Reglamento (EB) Nr. 1071/2009 3 straipsnyje nurodytus reikalavimus, savivaldybės vykdomosios institucijos, vadovaudamosi Reglamentu (EB) Nr. 1071/2009 ir Kelių transporto veiklos licencijavimo taisyklėmis, kurias tvirtina Vyriausybė.
 
@@ -221,12 +223,12 @@ Straipsnio pakeitimai:
 
 1. Duomenys, nurodyti Reglamento (EB) Nr. 1071/2009 16 straipsnio 2 dalyje, kaupiami Lietuvos vežėjų informacinėje sistemoje.
 
-2. Už Lietuvos vežėjų informacinėje sistemoje kaupiamų duomenų tvarkymą, keitimąsi informacija su kitomis Europos Sąjungos valstybėmis narėmis ir ataskaitų, nurodytų Reglamento (EB) Nr. 1071/2009 26 straipsnyje, Reglamento (EB) Nr. 1072/2009 17 straipsnyje ir Reglamento (EB) Nr. 1073/2009 28 straipsnyje, teikimą Europos Komisijai atsakinga Valstybinė kelių transporto inspekcija.
+2. Už Lietuvos vežėjų informacinėje sistemoje kaupiamų duomenų tvarkymą, keitimąsi informacija su kitomis Europos Sąjungos valstybėmis narėmis ir ataskaitų, nurodytų Reglamento (EB) Nr. 1071/2009 26 straipsnyje, Reglamento (EB) Nr. 1072/2009 17 straipsnyje ir Reglamento (EB) Nr. 1073/2009 28 straipsnyje, teikimą Europos Komisijai atsakinga Lietuvos transporto saugos administracija.
 
-3. Savivaldybės vykdomosios institucijos teikia duomenis Lietuvos vežėjų informacinei sistemai Valstybinės kelių transporto inspekcijos prie Susisiekimo ministerijos nustatyta tvarka.
+3. Savivaldybės vykdomosios institucijos teikia duomenis Lietuvos vežėjų informacinei sistemai Transporto saugos administracijos nustatyta tvarka.
 
-Papildyta straipsniu:
-[Nr. XI-1622](../pakeitimai/2011/XI-1622.md), 2011-10-21, Žin., 2011, Nr. 132-6276 (2011-11-05), i. k. 1111010ISTA0XI-1622
+Straipsnio pakeitimai:
+[Nr. XIII-758](../pakeitimai/2017/XIII-758.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18809
 
 9 straipsnis. Vežimų klasifikacija
 
@@ -279,7 +281,9 @@ Straipsnio dalies pakeitimai:
 
 2. Valstybinę kelių transporto kontrolę atlieka:
 
-1) Valstybinė kelių transporto inspekcija;
+1) Transporto saugos administracija;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-758](../pakeitimai/2017/XIII-758.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18809
 
 2) savivaldybių institucijų arba jų įgaliotų įstaigų kontrolės tarnybos;
 
@@ -294,13 +298,15 @@ Straipsnio pakeitimai:
 
 14 straipsnis. Kelių transporto kontrolės įgaliojimai
 
-1. Valstybinės kelių transporto inspekcijos kelių transporto kontrolės įgaliojimus nustato šis kodeksas, Lietuvos Respublikos viešojo administravimo įstatymas, Keleivinio kelių transporto kontrolės nuostatai, patvirtinti Susisiekimo ministerijos, ir Valstybinės kelių transporto inspekcijos nuostatai.
+1. Transporto saugos administracijos kelių transporto kontrolės įgaliojimus nustato šis kodeksas, Lietuvos Respublikos viešojo administravimo įstatymas, Keleivinio kelių transporto kontrolės nuostatai, patvirtinti Susisiekimo ministerijos, ir Transporto saugos administracijos nuostatai.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1622](../pakeitimai/2011/XI-1622.md), 2011-10-21, Žin., 2011, Nr. 132-6276 (2011-11-05), i. k. 1111010ISTA0XI-1622
+[Nr. XIII-758](../pakeitimai/2017/XIII-758.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18809
 
-2. Valstybinės kelių transporto inspekcijos pareigūnai turi teisę sustabdyti krovinines ir keleivines kelių transporto priemones, nurodyti važiuoti paskui specialiąją transporto priemonę iki patikrinimo ar stovėjimo vietos, jas pasverti, tikrinti jų matmenis, apipavidalinimą, techninę būklę, privalomosios techninės apžiūros atlikimo periodiškumą, ekipažo dokumentus, keleiviams, bagažui ir kroviniams vežti privalomus dokumentus, tarp jų keleivių bilietus ir bagažo kvitus, važtaraščius. Šie pareigūnai taip pat turi teisę tikrinti, ar laikomasi ekipažo darbo ir poilsio režimo, ar nesinaudojama įtaisais, pakeičiančiais darbo ir poilsio režimo apskaitos prietaisų rodmenis ir (ar) duomenis. Kontrolės teisę turintys pareigūnai, nustatę pažeidimus, turi teisę siųsti transporto priemonę į techninės apžiūros stotį ar tachografų dirbtuvę, uždrausti transporto priemonei toliau važiuoti ir laikinai paimti transporto priemonės registravimo dokumentą, kol bus pašalinti pažeidimai, taip pat gauti iš keleivių paaiškinimus raštu ir (ar) žodžiu.
+2. Transporto saugos administracijos pareigūnai turi teisę sustabdyti krovinines ir keleivines kelių transporto priemones, nurodyti važiuoti paskui specialiąją transporto priemonę iki patikrinimo ar stovėjimo vietos, jas pasverti, tikrinti jų matmenis, apipavidalinimą, techninę būklę, privalomosios techninės apžiūros atlikimo periodiškumą, ekipažo dokumentus, keleiviams, bagažui ir kroviniams vežti privalomus dokumentus, tarp jų keleivių bilietus ir bagažo kvitus, važtaraščius. Šie pareigūnai taip pat turi teisę tikrinti, ar laikomasi ekipažo darbo ir poilsio režimo, ar nesinaudojama įtaisais, pakeičiančiais darbo ir poilsio režimo apskaitos prietaisų rodmenis ir (ar) duomenis. Kontrolės teisę turintys pareigūnai, nustatę pažeidimus, turi teisę siųsti transporto priemonę į techninės apžiūros stotį ar tachografų dirbtuvę, uždrausti transporto priemonei toliau važiuoti ir laikinai paimti transporto priemonės registravimo dokumentą, kol bus pašalinti pažeidimai, taip pat gauti iš keleivių paaiškinimus raštu ir (ar) žodžiu.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1622](../pakeitimai/2011/XI-1622.md), 2011-10-21, Žin., 2011, Nr. 132-6276 (2011-11-05), i. k. 1111010ISTA0XI-1622
+[Nr. XIII-758](../pakeitimai/2017/XIII-758.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18809
 
 3. Savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto kontrolės tarnybų įgaliojimus nustato šis kodeksas, Lietuvos Respublikos viešojo administravimo įstatymas, Keleivinio kelių transporto kontrolės nuostatai, patvirtinti Susisiekimo ministerijos, ir šių tarnybų nuostatai.
 Straipsnio dalies pakeitimai:
@@ -400,9 +406,10 @@ Straipsnio dalies pakeitimai:
 
 6. Vietinio (miesto) susisiekimo maršrutas – nustatyta gatvių (kelių) trasa, kuria keleiviai vežami miesto teritorijoje.
 
-7. Vietinio (priemiestinio) susisiekimo maršrutas – nustatyta gatvių (kelių) trasa, kuria keleiviai vežami vienos savivaldybės (neįskaitant miestų savivaldybių) teritorijoje. Atskirais atvejais, suderinus su Valstybine kelių transporto inspekcija, maršrutas gali tęstis per dviejų ir daugiau gretimų savivaldybių (neįskaitant miestų savivaldybių) teritorijas. Kai maršrutas tęsiasi per daugiau kaip dviejų savivaldybių (neįskaitant miestų savivaldybių) teritorijas, jo trasa negali būti ilgesnė kaip 50 km.
+7. Vietinio (priemiestinio) susisiekimo maršrutas – nustatyta gatvių (kelių) trasa, kuria keleiviai vežami vienos savivaldybės (neįskaitant miestų savivaldybių) teritorijoje. Atskirais atvejais, suderinus su Transporto saugos administracija, maršrutas gali tęstis per dviejų ir daugiau gretimų savivaldybių (neįskaitant miestų savivaldybių) teritorijas. Kai maršrutas tęsiasi per daugiau kaip dviejų savivaldybių (neįskaitant miestų savivaldybių) teritorijas, jo trasa negali būti ilgesnė kaip 50 km.
 Straipsnio dalies pakeitimai:
 [Nr. XI-573](../pakeitimai/2009/XI-573.md), 2009-12-17, Žin., 2009, Nr. 154-6952 (2009-12-28), i. k. 1091010ISTA00XI-573
+[Nr. XIII-758](../pakeitimai/2017/XIII-758.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18809
 
 8. Keleivių vežimas maršrutiniais taksi – keleivių vežimas autobusais, turinčiais nuo 10 iki 17 sėdimųjų vietų, įskaitant ir vairuotojo, ir atpažinimo ženklą – plafoną. Maršrutiniais taksi vežama tik sėdimosiose vietose pagal patvirtintus tvarkaraščius nustatytais vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais. Keleiviai paimami ir išleidžiami stotelėse arba kitose pagal pageidavimą vietose, kuriose nedraudžia sustoti Kelių eismo taisyklės.
 Straipsnio dalies pakeitimai:
@@ -985,3 +992,8 @@ Lietuvos Respublikos kelių transporto kodekso Nr. I-1628 29 ir 38 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2653](../pakeitimai/2016/XII-2653.md), 2016-09-27, paskelbta TAR 2016-10-07, i. k. 2016-24834
 Lietuvos Respublikos kelių transporto kodekso 7 ir 18 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-758](../pakeitimai/2017/XIII-758.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18809
+Lietuvos Respublikos kelių transporto kodekso 8, 8-1, 13, 14 ir 18 straipsnių pakeitimo įstatymas
