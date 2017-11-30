@@ -978,9 +978,10 @@ TEISĖS VALDYTI GELEŽINKELIŲ RIEDMENIS SUTEIKIMAS, ŠIOS TEISĖS ATĖMIMAS IR 
 
 2. Teisė valdyti geležinkelių riedmenis traukinio mašinistui, iš kurio ji buvo atimta pagal šio straipsnio 1 dalies 1 punktą, grąžinama ne vėliau kaip per 3 darbo dienas, kai jo sveikatos būklė atitinka Lietuvos Respublikos sveikatos apsaugos ministro nustatytus reikalavimus ir traukinio mašinistas apie tai raštu informuoja eismo saugos instituciją.
 
-3. Teisė valdyti geležinkelių riedmenis traukinio mašinistui, iš kurio vadovaujantis Lietuvos Respublikos administracinių nusižengimų kodeksu ji buvo atimta vieniems metams ir ilgiau, grąžinama tik pasibaigus šios teisės atėmimo terminui ir iš naujo išlaikius egzaminą.
+3. Neteko galios 2017-12-01.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2600](../../pakeitimai/2016/XII-2600.md), 2016-09-13, paskelbta TAR 2016-09-19, i. k. 2016-23694
+[Nr. XIII-754](../../pakeitimai/2017/XIII-754.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18805
 
 4. Teisė valdyti geležinkelių riedmenis atimama ir grąžinama Lietuvos Respublikos susisiekimo ministro nustatyta tvarka.
 
@@ -1223,3 +1224,8 @@ Lietuvos Respublikos geležinkelių transporto eismo saugos įstatymo Nr. IX-190
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-589](../../pakeitimai/2017/XIII-589.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11958
 Lietuvos Respublikos geležinkelių transporto eismo saugos įstatymo Nr. IX-1905 6 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-754](../../pakeitimai/2017/XIII-754.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18805
+Lietuvos Respublikos geležinkelių transporto eismo saugos įstatymo Nr. IX-1905 31 straipsnio pakeitimo įstatymas
