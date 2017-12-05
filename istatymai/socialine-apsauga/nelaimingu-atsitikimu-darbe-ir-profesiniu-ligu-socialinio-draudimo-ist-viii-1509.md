@@ -208,9 +208,12 @@ DRAUDIMO IŠMOKOS
 
 1. Kompensuojamasis uždarbis ligos išmokoms apskaičiuojamas Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka pagal apdraustojo asmens draudžiamąsias pajamas, turėtas per paeiliui einančius 3 kalendorinius mėnesius, buvusius iki praeito kalendorinio mėnesio prieš laikinojo nedarbingumo nustatymo mėnesį.
 
-2. Mėnesio kompensuojamasis uždarbis ligos išmokoms apskaičiuoti negali viršyti užpraeito ketvirčio dviejų šalies vidutinių mėnesinių darbo užmokesčių dydžio.
+2. Mėnesio kompensuojamasis uždarbis ligos išmokai apskaičiuoti negali viršyti šalies vidutinio mėnesinio darbo užmokesčio, galiojusio užpraeitą ketvirtį iki laikinojo nedarbingumo nustatymo mėnesio, dviejų dydžių.
 
-3. Mėnesio kompensuojamasis uždarbis ligos išmokai apskaičiuoti negali būti mažesnis negu užpraeito ketvirčio 15 procentų šalies vidutinio mėnesinio darbo užmokesčio, apskaičiuoto pirmąją laikinojo nedarbingumo nustatymo dieną.
+3. Mėnesio kompensuojamasis uždarbis ligos išmokai apskaičiuoti negali būti mažesnis negu 15 procentų šalies vidutinio mėnesinio darbo užmokesčio, galiojusio užpraeitą ketvirtį iki laikinojo nedarbingumo nustatymo mėnesio.
+
+Straipsnio pakeitimai:
+[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
 
 14 straipsnis. Ligos išmokos mokėjimo trukmė
 
@@ -224,7 +227,9 @@ DRAUDIMO IŠMOKOS
 
 1. Apdraustajam asmeniui tapus laikinai nedarbingam dėl įvykio, pripažinto draudžiamuoju šio įstatymo 6 straipsnyje nustatyta tvarka, jam mokama ligos išmoka, kurios dydis yra 100 procentų kompensuojamojo uždarbio, taikomo ligos išmokoms skaičiuoti. Išmoka mokama už darbo laiką pagal asmens darbo (pamainų) grafiką tos darbovietės, kurioje įvyko nelaimingas atsitikimas darbe arba buvo nustatyta profesinė liga.
 
-2. Jeigu nelaimingas atsitikimas darbe neištiriamas per 30 dienų nuo kreipimosi į Valstybinio socialinio draudimo fondo valdybos teritorinį skyrių ar Karinių ir joms prilygintų struktūrų skyrių, ligos išmoka nuo trečios laikinojo nedarbingumo dienos mokama Ligos ir motinystės socialinio draudimo įstatyme nustatyta tvarka. Tais atvejais, kai pagal Ligos ir motinystės socialinio draudimo įstatymą išmokėta ligos išmoka yra didesnė negu pagal šį įstatymą apskaičiuota ligos išmoka dėl nelaimingo atsitikimo darbe, išmokėtoji išmoka neperskaičiuojama.
+2. Jeigu nelaimingas atsitikimas darbe neištiriamas per 30 dienų nuo kreipimosi į Valstybinio socialinio draudimo fondo valdybos teritorinį skyrių ar Karinių ir joms prilygintų struktūrų skyrių, ligos išmoka nuo trečios laikinojo nedarbingumo dienos mokama Ligos ir motinystės socialinio draudimo įstatyme nustatyta tvarka. Tais atvejais, kai pagal Ligos ir motinystės socialinio draudimo įstatymą išmokėta ligos išmoka yra didesnė negu pagal šį įstatymą apskaičiuota ligos išmoka dėl nelaimingo atsitikimo darbe (ar jai lygi), išmokėtoji išmoka neperskaičiuojama.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
 
 16 straipsnis. Ligos išmokų mokėjimo šaltiniai
 
@@ -246,7 +251,9 @@ Išmokų sumos, kurios priklausė nukentėjusiajam asmeniui ir kurių jis dėl m
 
 3. Jeigu nukentėjusiajam nustatytas neterminuotas darbingumo netekimas, nurodytas šio straipsnio 1 ir 2 dalyse, netekto darbingumo vienkartinė kompensacija išmokama trigubai didesnė, negu nurodyta atitinkamai šio straipsnio 1 ar 2 dalyje.
 
-4. Mėnesio kompensuojamasis uždarbis vienkartinei kompensacijai apskaičiuojamas Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka pagal nukentėjusiojo draudžiamąsias pajamas, turėtas per paeiliui einančius 12 kalendorinių mėnesių, buvusių iki praeito kalendorinio mėnesio prieš nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba profesinės ligos nustatymo mėnesį.
+4. Kompensuojamasis uždarbis netekto darbingumo vienkartinei kompensacijai apskaičiuojamas Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka pagal nukentėjusiojo draudžiamąsias pajamas, turėtas per paeiliui einančius 12 kalendorinių mėnesių, buvusių iki praeito kalendorinio mėnesio prieš nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba profesinės ligos nustatymo mėnesį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
 
 5. Mėnesio kompensuojamasis uždarbis vienkartinei kompensacijai apskaičiuoti negali būti mažesnis už užpraeito ketvirčio 15 procentų šalies vidutinio mėnesinio darbo užmokesčio ir negali viršyti užpraeito ketvirčio dviejų šalies vidutinių mėnesinių darbo užmokesčių, apskaičiuotų nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba susirgimo ūmia profesine liga nustatymo mėnesį.
 
@@ -335,7 +342,9 @@ NELAIMINGŲ ATSITIKIMŲ DARBE SOCIALINIO DRAUDIMO LĖŠOS
 
 1. Nelaimingų atsitikimų darbe socialiniam draudimui skirtos lėšos įstatymų nustatyta tvarka įtraukiamos į Valstybinio socialinio draudimo fondo biudžetą.
 
-2. Nelaimingų atsitikimų darbe socialinio draudimo pajamas sudaro draudėjų valstybės biudžeto asignavimų valdytojų šiai draudimo rūšiai mokamos valstybinio socialinio draudimo įmokos, delspinigiai, baudos ir atgręžtinio reikalavimo tvarka iš kaltų asmenų ar jų draudimo įstaigų gautos lėšos. Nelaimingų atsitikimų darbe socialinio draudimo pajamų dalį gali sudaryti lėšos iš Valstybinio socialinio draudimo rezervinio fondo. Jeigu einamaisiais metais šiai draudimo rūšiai yra panaudojamos Valstybinio socialinio draudimo rezervinio fondo lėšos, tai ateinančiais metais valstybinio socialinio draudimo įmokos tarifas šiai draudimo rūšiai didinamas ta dalimi, kurios reikia Valstybinio socialinio draudimo rezervinio fondo panaudotoms lėšoms atkurti.
+2. Nelaimingų atsitikimų darbe socialinio draudimo pajamas sudaro draudėjų, valstybės biudžeto asignavimų valdytojų šiai draudimo rūšiai mokamos valstybinio socialinio draudimo įmokos, delspinigiai, baudos ir atgręžtinio reikalavimo tvarka iš kaltų asmenų ar jų draudimo įstaigų gautos lėšos. Nelaimingų atsitikimų darbe socialinio draudimo pajamų dalį gali sudaryti lėšos iš Valstybinio socialinio draudimo rezervinio fondo. Jeigu einamaisiais metais šiai draudimo rūšiai yra panaudojamos Valstybinio socialinio draudimo rezervinio fondo lėšos, tai ateinančiais metais valstybinio socialinio draudimo įmokos tarifas šiai draudimo rūšiai didinamas ta dalimi, kurios reikia Valstybinio socialinio draudimo rezervinio fondo panaudotoms lėšoms atkurti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
 
 29 straipsnis. Nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifai
 
@@ -568,3 +577,8 @@ Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2472](../../pakeitimai/2016/XII-2472.md), 2016-06-21, paskelbta TAR 2016-07-05, i. k. 2016-18827
 Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 3, 13, 15, 19, 20, 27 ir 28 straipsnių pakeitimo įstatymas
