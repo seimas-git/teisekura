@@ -758,25 +758,28 @@ Straipsnio pakeitimai:
 
 3. Lengvatinis 9 procentų PVM tarifas taikomas:
 
-1) iki 2017 m. gruodžio 31 d. šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
-TAR pastaba. 1 punkto nuostatos taikomos tame punkte nurodytoms prekėms, faktiškai patiektoms nuo 2017 m. spalio 1 d. iki 2017 m. gruodžio 31 d.
+1) šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1380](../../pakeitimai/2014/XII-1380.md), 2014-12-04, paskelbta TAR 2014-12-15, i. k. 2014-19664
 [Nr. XII-1910](../../pakeitimai/2015/XII-1502.md), 2015-06-30, paskelbta TAR 2015-07-01, i. k. 2015-10504
 [Nr. XIII-154](../../pakeitimai/2016/XII-2697.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29793
 [Nr. XIII-638](../../pakeitimai/2017/XIII-638.md), 2017-09-19, paskelbta TAR 2017-09-26, i. k. 2017-15114
+[Nr. XIII-817](../../pakeitimai/2017/XIII-817.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20011
 
 2) knygoms ir neperiodiniams informaciniams leidiniams (įskaitant vadovėlius, pratybų sąsiuvinius, enciklopedijas, žodynus, žinynus, informacines brošiūras, nuotraukų ir reprodukcijų albumus, vaikiškas knygeles su paveikslėliais, piešimo ir spalvinimo knygeles, spausdintas ar rankraštines natas, žemėlapius, schemas ir brėžinius, tačiau išskyrus kalendorius, užrašų knygeles ir kitus panašaus pobūdžio spaudinius);
 
-3) turizmo veiklą reglamentuojančių teisės aktų nustatyta tvarka teikiamoms apgyvendinimo paslaugoms;
+3) iki 2022 m. gruodžio 31 d. turizmo veiklą reglamentuojančių teisės aktų nustatyta tvarka teikiamoms apgyvendinimo paslaugoms;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-817](../../pakeitimai/2017/XIII-817.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20011
 
 4) laikraščiams, žurnalams ir kitiems periodiniams leidiniams, išskyrus erotinio ir (ar) smurtinio pobūdžio arba profesinės etikos nesilaikančius leidinius, kuriuos tokiais pripažino teisės aktų įgaliota institucija, bei spausdintą produkciją, kurioje mokama reklama sudaro daugiau kaip 4/5 viso leidinio ploto;
 
 5) keleivių vežimo Susisiekimo ministerijos ar jos įgaliotos institucijos arba savivaldybių nustatytais reguliaraus susisiekimo maršrutais paslaugoms, taip pat šiame punkte nurodytų keleivių bagažo vežimo paslaugoms.
 
-4. Lengvatinis 5 procentų PVM tarifas taikomas vaistams ir medicinos pagalbos priemonėms, kai šių prekių įsigijimo išlaidos visiškai ar iš dalies kompensuojamos Lietuvos Respublikos sveikatos draudimo įstatymo nustatyta tvarka, taip pat nekompensuojamiesiems receptiniams vaistams, kurių išorinės pakuotės apmokestinamoji vertė yra didesnė negu 300 eurų.
+4. Lengvatinis 5 procentų PVM tarifas taikomas vaistams ir medicinos pagalbos priemonėms, kai šių prekių įsigijimo išlaidos visiškai ar iš dalies kompensuojamos Lietuvos Respublikos sveikatos draudimo įstatymo nustatyta tvarka, taip pat nekompensuojamiesiems receptiniams vaistams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2749](../../pakeitimai/2016/XII-2697.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26871
+[Nr. XIII-817](../../pakeitimai/2017/XIII-817.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20011
 
 5. Lengvatinis 5 procentų PVM tarifas taikomas neįgaliųjų techninės pagalbos priemonėms ir jų remontui.
 
@@ -2762,7 +2765,12 @@ Skyriaus pavadinimas keistas:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1318](../../pakeitimai/2014/XII-1318.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17215
 
-2) kitoje valstybėje narėje įsikūrusiems užsienio apmokestinamiesiems asmenims.
+2) kitoje valstybėje narėje įsikūrusiems užsienio apmokestinamiesiems asmenims;
+
+3) Ekonominio bendradarbiavimo ir plėtros organizacijos valstybėje narėje, kurioje nėra PVM (ar jam tapataus mokesčio), įsikūrusiems užsienio apmokestinamiesiems asmenims.
+TAR pastaba. 3 punkto nuostatos taikomos grąžinant pridėtinės vertės mokestį už prekes ir (arba) paslaugas, kurios įsigytos arba dėl kurių prievolė Lietuvos Respublikoje apskaičiuoti importo pridėtinės vertės mokestį atsiranda nuo 2018 m. sausio 1 d.
+Papildyta straipsnio punktu:
+[Nr. XIII-816](../../pakeitimai/2017/XIII-816.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20010
 
 Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -3451,3 +3459,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-817](../../pakeitimai/2017/XIII-817.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20011
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 ir 96 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-816](../../pakeitimai/2017/XIII-816.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20010
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 116 straipsnio pakeitimo įstatymas
