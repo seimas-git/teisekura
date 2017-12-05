@@ -793,19 +793,21 @@ APDOROTAS TABAKAS
 
 2. Cigaretėms taikomas toks akcizų tarifas:
 
-1) specifinis elementas – 56 eurai;
+1) specifinis elementas – 59 eurai;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 [Nr. XIII-86](../../pakeitimai/2016/XIII-86.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29274
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 
 2) vertybinis elementas – 25 procentai.
 
-3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 90 eurų už 1 000 cigarečių.
+3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 96 eurai už 1 000 cigarečių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 [Nr. XIII-86](../../pakeitimai/2016/XIII-86.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29274
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 
 4. Šio įstatymo 3 straipsnio 11 dalyje nurodytus požymius atitinkantis tabako ritinėlis, kuris (be filtro ar kandiklio) yra ilgesnis kaip 8 cm, bet ne ilgesnis kaip 11 cm, šiame įstatyme laikomas dviem cigaretėmis; ritinėlis, kuris ilgesnis kaip 11 cm, bet ne ilgesnis kaip 14 cm, atitinkamai laikomas trimis cigaretėmis ir taip toliau.
 
@@ -821,12 +823,13 @@ Straipsnio pakeitimai:
 
 31 straipsnis. Kitam apdorotam tabakui taikomi akcizų tarifai
 
-1. Cigarams ir cigarilėms taikomas 33 eurų už kilogramą produkto akcizų tarifas.
+1. Cigarams ir cigarilėms taikomas 37 eurų už kilogramą produkto akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 [Nr. XIII-86](../../pakeitimai/2016/XIII-86.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29274
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 
 2. Rūkomajam tabakui taikomas 60,24 euro už kilogramą produkto akcizų tarifas.
 Straipsnio dalies pakeitimai:
