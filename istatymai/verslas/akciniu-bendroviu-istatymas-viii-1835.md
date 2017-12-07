@@ -1147,7 +1147,6 @@ Pastaba: šio įstatymo 31 straipsnio 7 dalies nuostatos taikomos bendrovėse re
 3) priima sprendimus dėl sandorių su susijusiomis šalimis, kaip nustatyta šio Įstatymo 372 straipsnyje;
 
 4) prižiūri valdybos ir bendrovės vadovo veiklą;
-TAR pastaba. 1 dalis papildoma nauju 5 punktu, buvę 5 ir 6 punktai atitinkamai laikomi 6 ir 7 punktais, nuo 2018-01-01 (buvę 7 ir 8 punktai nepernumeruoti):
 
 5) pateikia visuotiniam akcininkų susirinkimui atsiliepimus ir pasiūlymus dėl Akcijų suteikimo taisyklių projekto;
 
@@ -1734,7 +1733,9 @@ Straipsnio pakeitimai:
 
 2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
 
-3) teikiama mokesčių administravimo, teisėtvarkos institucijoms ir teismams teisės aktuose nustatytoms funkcijoms atlikti.
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-849](../../pakeitimai/2017/XIII-849.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20332
 
 6. Atlyginimo už informacijos teikimą dydis neturi viršyti Juridinių asmenų dalyvių informacinės sistemos administravimo išlaidų kartu su pagrįsta investicijų grąža.
 
@@ -3430,3 +3431,8 @@ Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 16-1, 18, 19, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-356](../../pakeitimai/2017/XIII-356.md), 2017-05-11, paskelbta TAR 2017-05-22, i. k. 2017-08566
 Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 papildymo 37-1 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-849](../../pakeitimai/2017/XIII-849.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20332
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 41-1 straipsnio pakeitimo įstatymas
