@@ -111,7 +111,9 @@ Straipsnio punkto pakeitimai:
 
 19) analizuoja darbo įstatymų, darbuotojų saugos ir sveikatos norminių teisės aktų taikymo praktiką, teikia siūlymus pakeisti galiojančius įstatymus ar kitus norminius teisės aktus;
 
-20) konsultuoja darbuotojus, darbuotojų atstovus, darbdaviams atstovaujančius asmenis, darbdavių įgaliotus asmenis, darbuotojų saugos ir sveikatos reikalavimų, darbo įstatymų vykdymo, kolektyvinių sutarčių sudarymo ir kitais klausimais;
+20) konsultuoja darbuotojus, darbuotojų atstovus, darbdaviams atstovaujančius asmenis, darbdavių įgaliotus asmenis darbuotojų saugos ir sveikatos reikalavimų, darbo įstatymų vykdymo, kolektyvinių sutarčių sudarymo, profesinių sąjungų steigimo ir kitais klausimais;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-855](../../pakeitimai/2017/XIII-855.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20337
 
 21) nustatyta tvarka dalyvauja nustatant darboviečių, jų padalinių ar naujų darbo vietų tinkamumą naudoti;
 
@@ -553,3 +555,8 @@ Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 1, 6, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-135](../../pakeitimai/2016/XII-2606.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29839
 Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 1, 6, 8, 9 straipsnių, ketvirtojo-1 skirsnio ir priedo pakeitimo bei 13-1 straipsnio pripažinimo netekusiu galios įstatymo Nr. XII-2606 2 ir 8 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-855](../../pakeitimai/2017/XIII-855.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20337
+Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 6 straipsnio pakeitimo įstatymas
