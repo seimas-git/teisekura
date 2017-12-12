@@ -150,9 +150,11 @@ Straipsnio dalies pakeitimai:
 
 5 straipsnis. Valstybės regreso (atgręžtinio reikalavimo) teisė į žalą padariusį asmenį
 
-1. Valstybė, atlyginusi dėl ikiteisminio tyrimo pareigūno, prokuratūros ar teismo pareigūno, teisėjo tyčinių veiksmų (aktų), o kitų valdžios institucijų pareigūnų, valstybės tarnautojų ar kitų darbuotojų kaltų veiksmų (aktų) atsiradusią žalą, įgyja regreso (atgręžtinio reikalavimo) teisę teismo tvarka išieškoti iš šių asmenų tiek, kiek ji sumokėjo, bet ne daugiau kaip 9 vidutinius jų darbo užmokesčius, jeigu kiti įstatymai nenustato kitaip.
+1. Valstybė, atlyginusi dėl ikiteisminio tyrimo pareigūno, prokuratūros ar teismo pareigūno, teisėjo tyčinių veiksmų (aktų) atsiradusią žalą, įgyja regreso (atgręžtinio reikalavimo) teisę teismo tvarka išieškoti iš šių asmenų tiek, kiek ji sumokėjo žalos atlyginimo. Valstybė, atlyginusi dėl kitų valdžios institucijų pareigūnų, valstybės tarnautojų ar kitų darbuotojų kaltų veiksmų (aktų) atsiradusią žalą, įgyja regreso (atgręžtinio reikalavimo) teisę teismo tvarka išieškoti iš šių asmenų tiek, kiek ji sumokėjo, bet ne daugiau kaip 9 vidutinius jų darbo užmokesčius, o jei žala padaryta tyčia, – tiek, kiek ji sumokėjo žalos atlyginimo. Šioje dalyje nustatytos taisyklės taikomos, jeigu kiti įstatymai, reglamentuojantys šioje dalyje nurodytų asmenų veiklą, nenustato kitaip.
+TAR pastaba. 1 dalies nuostatos taikomos, kai regreso (atgręžtinio reikalavimo) teisė įgyvendinama dėl žalos, atsiradusios dėl veikos, kuri padaryta po įstatymo Nr. XIII-875 įsigaliojimo (2017-12-20).
 Straipsnio dalies pakeitimai:
 [Nr. X-370](../../pakeitimai/2005/X-370.md), 2005-10-18, Žin., 2005, Nr. 127-4532 (2005-10-27), i. k. 1051010ISTA000X-370
+[Nr. XIII-875](../../pakeitimai/2017/XIII-875.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20429
 
 2. Valstybė, atlyginusi žalą, įgyja regreso (atgręžtinio reikalavimo) teisę į asmenį, melagingai pranešusį apie nusikalstamą veiką, melagingai asmenį įskundusį, kad šis padarė nusikalstamą veiką ar administracinį nusižengimą, arba asmenį, davusį melagingus parodymus, melagingą eksperto ar revizoriaus išvadą, melagingą specialisto paaiškinimą ar išvadą arba pateikusio žinomai neteisingą vertimą, jeigu šiais veiksmais toks asmuo padarė nusikalstamą veiką, kuri nustatyta įsiteisėjusiu teismo nuosprendžiu.
 Straipsnio dalies pakeitimai:
@@ -277,3 +279,8 @@ Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėt�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-400](../../pakeitimai/2017/XIII-400.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09784
 Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo Nr. IX-895 5-2 straipsnio ir priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-875](../../pakeitimai/2017/XIII-875.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20429
+Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo Nr. IX-895 5 straipsnio pakeitimo įstatymas
