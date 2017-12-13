@@ -2023,7 +2023,7 @@ Priedo pakeitimai:
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
 3 priedas
-Priedo redakcija nuo 2017-01-01 iki 2017-12-31:
+Priedo redakcija nuo 2017-01-01 iki 2018-12-31:
 VALSTYBĖS TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
 
  Eil. Nr.
@@ -2256,7 +2256,7 @@ Priedo pakeitimai:
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
 3 priedas
-Priedo redakcija nuo 2018-01-01:
+Priedo redakcija nuo 2019-01-01:
 
 VALSTYBĖS TARNAUTOJŲ SUVIENODINTŲ PAREIGYBIŲ SĄRAŠAS
 
@@ -2509,6 +2509,7 @@ Priedo pakeitimai:
 [Nr. XII-2174](../../pakeitimai/2015/XII-2174.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20141
 [Nr. XII-2497](../../pakeitimai/2016/XII-2497.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19351
 [Nr. XII-2763](../../pakeitimai/2016/XII-2763.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26900
+[Nr. XIII-818](../../pakeitimai/2017/XIII-818.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20012
 
 Pakeitimai:
 
@@ -3163,3 +3164,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo 3 priedo pakeitimo ir kai kur
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2496](../../pakeitimai/2016/XII-2496.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19350
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 4 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-818](../../pakeitimai/2017/XIII-818.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20012
+Lietuvos Respublikos valstybės tarnybos įstatymo 3 priedo pakeitimo ir kai kurių su juo susijusių įstatymų pripažinimo netekusiais galios įstatymo Nr. XII-681 6 straipsnio pakeitimo įstatymas
