@@ -2398,7 +2398,9 @@ Straipsnio pakeitimai:
 
 2) šio Įstatymo 9 straipsnio 4 dalyje nustatyto prekių tiekimo atveju apskaičiuotą PVM už perduodamą pastato (statinio) esminį pagerinimą, t. y. PVM mokėtojas – pagerinto pastato (statinio) daikto savininkas;
 
-3) PVM, apskaičiuotą už šio Įstatymo 7 straipsnio 4 punkte numatytus statybos darbus, kaip jie apibrėžti Lietuvos Respublikos statybos įstatymo 2 straipsnio 15 dalyje, t. y. apmokestinamasis asmuo PVM mokėtojas, kurio užsakymu atliekami statybos darbai;
+3) PVM, apskaičiuotą už šio Įstatymo 7 straipsnio 4 punkte numatytus statybos darbus, kaip jie apibrėžti Lietuvos Respublikos statybos įstatymo 2 straipsnio 90 dalyje, t. y. apmokestinamasis asmuo PVM mokėtojas, kurio užsakymu atliekami statybos darbai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-817](../../pakeitimai/2017/XIII-817.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20011
 
 4) kitais Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais apskaičiuotą PVM, kai PVM už tiekiamas prekes ir (arba) teikiamas paslaugas išskaito ir sumoka į biudžetą šių prekių ir (arba) paslaugų pirkėjas (klientas), jeigu jis yra PVM mokėtojas.
 
@@ -3444,3 +3446,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-638](../../pakeitimai/2017/XIII-638.md), 2017-09-19, paskelbta TAR 2017-09-26, i. k. 2017-15114
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-817](../../pakeitimai/2017/XIII-817.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20011
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 ir 96 straipsnių pakeitimo įstatymas
