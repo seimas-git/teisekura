@@ -266,6 +266,9 @@ RESPUBLIKOS PREZIDENTO MATERIALINĖS IR SOCIALINĖS GARANTIJOS NUTRŪKUS RESPUBL
 3. Respublikos Prezidentui, jei jis pageidauja, panaudos pagrindais suteikiamas būstas (gyvenamosios patalpos) Lietuvos Respublikos Vyriausybės nustatyta tvarka.
 
 4. Jeigu Respublikos Prezidentas eidamas pareigas ar pasibaigus kadencijai miršta, jo sutuoktiniui, jei šis pageidauja, panaudos pagrindais suteikiamas būstas (gyvenamosios patalpos) Lietuvos Respublikos Vyriausybės nustatyta tvarka.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos Prezidento įstatymo (Žin., 2008, Nr. 135-5234) 23 straipsnio 4 dalis prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsnio 2 daliai, 90 straipsniui, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT19-N9/2017](../../pakeitimai/2017/KT19-N9_2017.md), 2017-12-15, paskelbta TAR 2017-12-15, i. k. 2017-20254
 
 5. Nustačius, kad Respublikos Prezidentas pasibaigus kadencijai žuvo dėl jo eitų Respublikos Prezidento pareigų, šio įstatymo 17 straipsnio 7 dalyje išvardytiems asmenims mokamos tokio paties dydžio kompensacijos, kaip ir jam žuvus einant Respublikos Prezidento pareigas.
 
@@ -332,3 +335,8 @@ Lietuvos Respublikos Prezidento įstatymo, Valstybinių pensijų įstatymo, Vida
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1798](../../pakeitimai/2008/X-1798.md), 2008-11-11, Žin., 2008, Nr. 135-5234 (2008-11-25), i. k. 1081010ISTA00X-1798
 Lietuvos Respublikos Prezidento įstatymo pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT19-N9/2017](../../pakeitimai/2017/KT19-N9_2017.md), 2017-12-15, paskelbta TAR 2017-12-15, i. k. 2017-20254
+Dėl Lietuvos Respublikos Prezidento įstatymo 23 straipsnio 4 dalies atitikties Lietuvos Respublikos Konstitucijai
