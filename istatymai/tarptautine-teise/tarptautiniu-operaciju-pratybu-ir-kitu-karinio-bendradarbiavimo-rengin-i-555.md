@@ -41,7 +41,9 @@ I SKYRIUS BENDROSIOS NUOSTATOS
 
 5. Tarptautinės karinės pratybos (toliau – pratybos) – pasirengimo tarptautinėms operacijoms ir kitos kovinio parengimo pratybos, kuriose Lietuvos Respublikos kariniai vienetai dalyvauja kartu su kitų valstybių kariniais vienetais arba užsienio valstybių kariniai vienetai naudojasi Lietuvos Respublikos krašto apsaugos sistemos reikmėms skirtais infrastruktūros objektais ir karinio mokymo teritorijomis.
 
-6. Kiti karinio bendradarbiavimo renginiai (toliau – kiti renginiai) – tarptautinei operacijai ir pratyboms nepriskiriami karinio bendradarbiavimo su kitomis valstybėmis ar (ir) tarptautinėmis institucijomis renginiai.
+6. Kiti karinio bendradarbiavimo renginiai (toliau – kiti renginiai) – prie tarptautinių operacijų ir tarptautinių pratybų nepriskiriami Lietuvos Respublikos karinės ar gynybos institucijos bendradarbiavimo su tarptautinėmis organizacijomis ar institucijomis, kitų valstybių karinėmis, gynybos ar kitomis institucijomis, įmonėmis, įstaigomis ir organizacijomis renginiai ir kitų valstybių karinių ar gynybos institucijų bendradarbiavimo su Lietuvos Respublikos karinėmis, gynybos ar kitomis institucijomis, įmonėmis, įstaigomis ir organizacijomis renginiai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-924](../../pakeitimai/2017/XIII-924.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21596
 
 7. Karinis vienetas – kiekvienas bet kokio dydžio Lietuvos ar kitos valstybės kariuomenės (ginkluotųjų pajėgų) vienetas, vadovaujamas vado ir turintis bendrą užduotį dalyvauti tarptautinėse operacijose, pratybose ar kituose renginiuose.
 
@@ -349,3 +351,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1931](../../pakeitimai/2015/XII-1931.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11104
 Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatymo Nr. I-555 4, 8 ir 9 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-924](../../pakeitimai/2017/XIII-924.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21596
+Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatymo Nr. I-555 2 straipsnio pakeitimo įstatymas
