@@ -1631,16 +1631,16 @@ VALSTYBĖS TARNYBOS VALDYMAS
 Straipsnio pakeitimai:
 [Nr. XI-2041](../../pakeitimai/2012/XI-2041.md), 2012-06-05, Žin., 2012, Nr. 69-3523 (2012-06-21)
 
-48(1) straipsnis. Personalo valdymas valstybės ir savivaldybių institucijose ir įstaigose
+481 straipsnis. Centralizuotas personalo administravimo funkcijų atlikimas
 
-1. Valstybės ir savivaldybių institucijose ir įstaigose personalą valdo šių institucijų ir įstaigų vadovai arba įstatymų nustatytais atvejais valstybės ar savivaldybių institucijų ar įstaigų vadovų įgalioti asmenys.
+1. Valstybės ir savivaldybių institucijų ir įstaigų personalo administravimo funkcijos gali būti atliekamos centralizuotai.
 
-2. Valstybės ir savivaldybių institucijų ir įstaigų vadovams valdyti personalą padeda valstybės ir savivaldybių institucijų ir įstaigų struktūriniai padaliniai arba valstybės tarnautojai, atliekantys personalo administravimo funkcijas (toliau – personalo administravimo tarnyba).
-
-3. Personalo administravimo tarnybų pavyzdinius nuostatus tvirtina Vyriausybė.
-
+2. Tuo atveju, kai personalo administravimo funkcijos atliekamos centralizuotai, valstybės tarnautoją į pareigas priimančiam asmeniui šiame įstatyme nustatytas personalo administravimo funkcijas Vyriausybės nustatyta tvarka gali atlikti įstaiga, centralizuotai atliekanti personalo administravimo funkcijas.
 Įstatymas papildytas straipsniu:
 [Nr. X-1175](../../pakeitimai/2007/X-1175.md), 2007-06-07, Žin., 2007, Nr. 69-2723 (2007-06-23)
+
+Straipsnio pakeitimai:
+[Nr. XIII-931](../../pakeitimai/2017/XIII-931.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21604
 
 49 straipsnis. Valstybės tarnybos departamentas
 
@@ -3176,3 +3176,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo 3 priedo pakeitimo ir kai kur
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-622](../../pakeitimai/2017/XIII-622.md), 2017-07-11, paskelbta TAR 2017-07-20, i. k. 2017-12473
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 8 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-931](../../pakeitimai/2017/XIII-931.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21604
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 48-1 straipsnio pakeitimo įstatymas
