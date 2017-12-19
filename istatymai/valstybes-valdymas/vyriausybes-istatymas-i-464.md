@@ -628,6 +628,15 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 [Nr. X-1726](../../pakeitimai/2008/X-1726.md), 2008-09-22, Žin., 2008, Nr. 117-4442 (2008-10-11)
 [Nr. XI-863](../../pakeitimai/2010/XI-863.md), 2010-06-03, Žin., 2010, Nr. 71-3541 (2010-06-19)
 
+301 straipsnis. Vyriausybės įsteigtos kitos biudžetinės įstaigos
+
+1. Vyriausybė gali steigti biudžetines įstaigas, kurios centralizuotai atlieka dalį viešojo sektoriaus subjektų bendrųjų funkcijų (buhalterinės apskaitos, dokumentų valdymo, personalo administravimo ir kitų pagalbinio pobūdžio funkcijų), kurios padeda įgyvendinti įstaigai teisės aktuose nustatytus uždavinius. Šių funkcijų apimtį nustato Vyriausybė.
+
+2. Šio straipsnio 1 dalyje nurodytų biudžetinių įstaigų nuostatus tvirtina Vyriausybė, o jų struktūrą – Vyriausybė arba jos pavedimu atitinkamos biudžetinės įstaigos vadovas.
+
+Papildyta straipsniu:
+[Nr. XIII-934](../../pakeitimai/2017/XIII-934.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21609
+
 31 straipsnis. Ministro politinio (asmeninio) pasitikėjimo valstybės tarnautojai ir visuomeniniai konsultantai
 
 1. Ministro politinio (asmeninio) pasitikėjimo valstybės tarnautojai – viceministrai, ministro patarėjas (patarėjai), ministro atstovas spaudai ir kiti ministro politinio (asmeninio) pasitikėjimo valstybės tarnautojai – padeda ministrui suformuoti politines nuostatas ir prioritetus, priimti sprendimus ir juos įgyvendinti.
@@ -1211,3 +1220,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1862](../../pakeitimai/2015/XII-1862.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10824
 Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 22 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-934](../../pakeitimai/2017/XIII-934.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21609
+Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 papildymo 30-1 straipsniu įstatymas
