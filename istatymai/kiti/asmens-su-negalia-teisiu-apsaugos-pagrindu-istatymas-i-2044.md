@@ -129,9 +129,10 @@ Straipsnio dalies pakeitimai:
 
 2. Skiriamos šios pagrindinės profesinės reabilitacijos paslaugos: profesinis orientavimas, konsultavimas, profesinių gebėjimų įvertinimas, atkūrimas arba naujų išugdymas, perkvalifikavimas. Šios paslaugos skirtos asmens darbingumui atkurti ir galimybėms savarankiškai įsidarbinti ar dalyvauti įdarbinimo programose didinti.
 
-3. Už profesinės reabilitacijos paslaugų teikimo organizavimą atsako Socialinės apsaugos ir darbo ministerija. Šią funkciją ji įgyvendina pasitelkdama Lietuvos darbo biržą prie Socialinės apsaugos ir darbo ministerijos ir kitas valstybės institucijas ir įstaigas.
+3. Už profesinės reabilitacijos paslaugų teikimo organizavimą atsako Socialinės apsaugos ir darbo ministerija. Šią funkciją ji įgyvendina pasitelkdama Užimtumo tarnybą prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos ir kitas valstybės institucijas ir įstaigas.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1488](../../pakeitimai/2011/XI-1488.md), 2011-06-21, Žin., 2011, Nr. 85-4134 (2011-07-13), i. k. 1111010ISTA0XI-1488
+[Nr. XIII-952](../../pakeitimai/2017/XIII-952.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21663
 
 4. Už profesinės reabilitacijos specialistų, gebančių įvertinti ir skatinti asmens darbingumą, rengimą ir kvalifikacijos tobulinimą atsako Švietimo ir mokslo ministerija. Šią funkciją ji įgyvendina bendradarbiaudama su Sveikatos apsaugos ministerija bei Socialinės apsaugos ir darbo ministerija.
 
@@ -531,7 +532,8 @@ BAIGIAMOSIOS NUOSTATOS
 5. Nesukakusiems senatvės pensijos amžiaus asmenims, kuriems iki šio Įstatymo įsigaliojimo neterminuotai buvo nustatytas invalidumas, darbingumo lygis nustatomas remiantis iki šio Įstatymo įsigaliojimo buvusia tvarka išduotais invalidumo pažymėjimais bei šio straipsnio 3 dalies nuostatomis, išskyrus atvejus, kai neįgalusis pats savo noru kreipiasi į Tarnybą dėl darbingumo lygio nustatymo.
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                        VYTAUTAS LANDSBERGIS
+AUKŠČIAUSIOSIOS TARYBOS
+PIRMININKAS                                                                                  VYTAUTAS LANDSBERGIS
 
 Vilnius, 1991 m. lapkričio 28 d.
 Nr. I-2044
@@ -655,3 +657,8 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-445](../../pakeitimai/2017/XIII-445.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10807
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 1 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-952](../../pakeitimai/2017/XIII-952.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21663
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 9 straipsnio pakeitimo įstatymas
