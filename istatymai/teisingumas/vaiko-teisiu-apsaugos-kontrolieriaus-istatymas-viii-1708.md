@@ -95,7 +95,9 @@ Vaiko teisių apsaugos kontrolieriaus pareigos nesuderinamos su jokiomis kitomis
 
 1. Vaiko teisių apsaugos kontrolierius kasmet ne vėliau kaip iki balandžio 1 dienos raštu pateikia Seimui vaiko teisių apsaugos kontrolieriaus praėjusių kalendorinių metų veiklos ataskaitą.
 
-2. Sprendimą dėl vaiko teisių apsaugos kontrolieriaus ataskaitos ir šios institucijos veiklos Seimo statuto nustatyta tvarka priima Seimas.
+2. Netenka galios 2017-12-30.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-965](../../pakeitimai/2017/XIII-965.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21719
 
 3. Vaiko teisių apsaugos kontrolieriaus veiklos ataskaita turi būti paskelbta Vaiko teisių apsaugos kontrolieriaus įstaigos interneto tinklalapyje, o esant galimybei – ir per kitas visuomenės informavimo priemones.
 
@@ -408,3 +410,8 @@ Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo 12 ir 27 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-456](../../pakeitimai/2017/XIII-456.md), 2017-06-20, paskelbta TAR 2017-06-29, i. k. 2017-11070
 Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo Nr. VIII-1708 14 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-965](../../pakeitimai/2017/XIII-965.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21719
+Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo Nr. VIII-1708 10 straipsnio pakeitimo įstatymas
