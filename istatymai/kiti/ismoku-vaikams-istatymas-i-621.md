@@ -27,7 +27,9 @@ BENDROSIOS NUOSTATOS
 
 4) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje (toliau – leidimas laikinai gyventi) išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą;
 
-5) užsieniečiams, kuriems išduotas leidimas laikinai gyventi ir leista dirbti Lietuvos Respublikoje ir kurie dirba Lietuvos Respublikoje arba dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir yra įsiregistravę teritorinėje darbo biržoje kaip bedarbiai, išskyrus užsieniečius, kuriems leista atvykti studijuoti;
+5) užsieniečiams, kuriems išduotas leidimas laikinai gyventi ir leista dirbti Lietuvos Respublikoje ir kurie dirba Lietuvos Respublikoje arba dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir yra įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos kaip bedarbiai, išskyrus užsieniečius, kuriems leista atvykti studijuoti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-951](../../pakeitimai/2017/XIII-951.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21662
 
 6) asmenims, kuriems, vadovaujantis Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentais, turi būti taikomas šis įstatymas;
 
@@ -637,3 +639,8 @@ Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 1 ir 4 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-822](../../pakeitimai/2017/XIII-822.md), 2017-12-05, paskelbta TAR 2017-12-18, i. k. 2017-20326
 Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-951](../../pakeitimai/2017/XIII-951.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21662
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 1 straipsnio pakeitimo įstatymas
