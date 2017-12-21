@@ -62,7 +62,9 @@ Straipsnio punkto pakeitimai:
 
 5) asmenims, kuriems vadovaujantis Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentais turi būti taikomas šis įstatymas;
 
-6) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas laikinai gyventi ir leista dirbti Lietuvos Respublikoje ir kurie iki mirties dirbo Lietuvos Respublikoje arba anksčiau dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir buvo įsiregistravę teritorinėje darbo biržoje kaip bedarbiai;
+6) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas laikinai gyventi ir leista dirbti Lietuvos Respublikoje ir kurie iki mirties dirbo Lietuvos Respublikoje arba anksčiau dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir buvo įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos kaip bedarbiai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-950](../../pakeitimai/2017/XIII-950.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21661
 
 7) Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečiams ir jų šeimos nariams, kuriems buvo išduoti dokumentai, patvirtinantys ar suteikiantys teisę gyventi Lietuvos Respublikoje. Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečio šeimos nariais laikomi sutuoktinis arba asmuo, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginiai palikuonys, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, įskaitant sutuoktinio arba asmens, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginius palikuonis, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečio, sutuoktinio ar asmens, su kuriuo sudaryta registruotos partnerystės sutartis, išlaikomi giminaičiai pagal tiesiąją aukštutinę liniją;
 
@@ -229,4 +231,9 @@ Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 2, 5 straipsnių
 10.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-447](../../pakeitimai/2017/XIII-447.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10811
+Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 5 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-950](../../pakeitimai/2017/XIII-950.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21661
 Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 5 straipsnio pakeitimo įstatymas
