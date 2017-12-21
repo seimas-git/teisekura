@@ -51,7 +51,11 @@ Straipsnio dalies pakeitimai:
 
 8) savivaldybės įmonė Šiaulių oro uostas;
 
-9) valstybinės reikšmės kelius prižiūrinčios (prižiūrinti) valstybės įmonės (įmonė).
+9) valstybinės reikšmės kelius prižiūrinčios (prižiūrinti) valstybės įmonės (įmonė);
+
+10) valstybės įmonė, patikėjimo teise valdanti valstybinės reikšmės miškus.
+Papildyta straipsnio punktu:
+[Nr. XIII-979](../../pakeitimai/2017/XIII-979.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21735
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-473](../../pakeitimai/2017/XIII-473.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10837
@@ -361,4 +365,9 @@ Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įm
 12.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-473](../../pakeitimai/2017/XIII-473.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10837
+Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo Nr. IX-1132 3 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-979](../../pakeitimai/2017/XIII-979.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21735
 Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo Nr. IX-1132 3 straipsnio pakeitimo įstatymas
