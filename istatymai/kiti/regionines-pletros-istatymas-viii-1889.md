@@ -337,7 +337,9 @@ Straipsnio dalies pakeitimai:
 
 8. Regiono plėtros taryba sprendimus priima visų tarybos narių balsų dauguma savo darbo reglamente nustatyta tvarka.
 
-9. Regiono plėtros taryba sprendimus dėl regiono plėtros plano, jo įgyvendinimo, tikslinių teritorijų išskyrimo kriterijų nustatymo ir tikslinių teritorijų išskyrimo, regioninės svarbos projektų, taip pat kitus sprendimus, galinčius turėti esminę įtaką to regiono socialinei ir ekonominei plėtrai, priima pasikonsultavusi su socialiniais ir ekonominiais partneriais ir teritorinių darbo biržų atstovais. Šiam tikslui regiono plėtros taryba gali sudaryti konsultacinę darbo grupę, kuri pateikia išvadas dėl numatomo priimti sprendimo. Priimdama sprendimą, regiono plėtros taryba įvertina konsultacinės darbo grupės išvadas.
+9. Regiono plėtros taryba sprendimus dėl regiono plėtros plano, jo įgyvendinimo, tikslinių teritorijų išskyrimo kriterijų nustatymo ir tikslinių teritorijų išskyrimo, regioninės svarbos projektų, taip pat kitus sprendimus, galinčius turėti esminę įtaką to regiono socialinei ir ekonominei plėtrai, priima pasikonsultavusi su socialiniais ir ekonominiais partneriais bei Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos atstovais. Šiam tikslui regiono plėtros taryba gali sudaryti konsultacinę darbo grupę, kuri pateikia išvadas dėl numatomo priimti sprendimo. Priimdama sprendimą, regiono plėtros taryba įvertina konsultacinės darbo grupės išvadas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-958](../../pakeitimai/2017/XIII-958.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21689
 
 10. Regiono plėtros tarybos pirmininkui ir jo pavaduotojui, išskyrus atvejus, kai šias pareigas atlieka savivaldybių merai ar jų pavaduotojai, už laiką, praleistą regiono plėtros tarybos posėdžiuose, taip pat atliekant kitas regiono plėtros tarybos pirmininko ar jo pavaduotojo pareigas, nustatytas regiono plėtros tarybos nuostatuose ir (arba) darbo reglamente, mokamas atlyginimas. Atlyginimas apskaičiuojamas pagal regiono savivaldybių merų pareiginės algos vidurkį ir faktiškai dirbtą laiką atliekant regiono plėtros tarybos pirmininko ar jo pavaduotojo pareigas.
 
@@ -439,4 +441,9 @@ Lietuvos Respublikos regioninės plėtros įstatymo Nr. VIII-1889 pakeitimo įst
 2.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-583](../../pakeitimai/2017/XIII-583.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11951
+Lietuvos Respublikos regioninės plėtros įstatymo Nr. VIII-1889 15 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-958](../../pakeitimai/2017/XIII-958.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21689
 Lietuvos Respublikos regioninės plėtros įstatymo Nr. VIII-1889 15 straipsnio pakeitimo įstatymas
