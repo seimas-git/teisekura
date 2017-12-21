@@ -800,7 +800,9 @@ Straipsnio pakeitimai:
 
 2) atlyginti nusikalstama veika padarytą turtinę žalą ar jos dalį arba tokią žalą pašalinti savo darbu;
 
-3) pradėti dirbti arba užsiregistruoti darbo biržoje, mokytis;
+3) pradėti dirbti arba užsiregistruoti Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos, mokytis;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-960](../pakeitimai/2017/XIII-960.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21692
 
 4) gydytis nuo alkoholizmo, narkomanijos, toksikomanijos ar venerinės ligos, kai nuteistasis sutinka;
 
@@ -5759,3 +5761,8 @@ Lietuvos Respublikos baudžiamojo kodekso 220 ir 221 straipsnių pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1462](../pakeitimai/2018/XIII-1462.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11777
 Lietuvos Respublikos baudžiamojo kodekso 172 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-960](../pakeitimai/2017/XIII-960.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21692
+Lietuvos Respublikos baudžiamojo kodekso 48 straipsnio pakeitimo įstatymas
