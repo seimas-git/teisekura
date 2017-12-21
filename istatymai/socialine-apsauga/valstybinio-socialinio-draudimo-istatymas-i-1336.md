@@ -121,7 +121,9 @@ Straipsnio dalies pakeitimai:
 
 4. Lietuvos Respublikos kariuomenės privalomosios pradinės karo tarnybos kariai ir asmenys, atliekantys alternatyviąją krašto apsaugos tarnybą, valstybės lėšomis draudžiami pensijų, motinystės, nedarbo ir nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu, skaičiuojant socialinio draudimo įmokas nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
 
-5. Profesinių mokyklų mokiniai, aukštųjų mokyklų studentai ir asmenys, teritorinių darbo biržų siųsti profesiniam mokymui ar profesinei reabilitacijai, – jų profesinės veiklos praktikos įstaigoje ar įmonėje laikotarpiu, taip pat asmenys, kurie mokosi pataisos pareigūnų švietimo įstaigoje pagal profesinio mokymo programas (kursantai), vidaus reikalų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantai) arba atlieka karo tarnybą studijuodami karo mokymo įstaigoje (kariūnai), – jų mokymo ir pratybų laikotarpiu valstybės lėšomis draudžiami tik nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu, socialinio draudimo įmokas skaičiuojant nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
+5. Profesinių mokyklų mokiniai, aukštųjų mokyklų studentai ir asmenys, Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) siųsti į profesinį mokymą ar profesinę reabilitaciją, – jų profesinės veiklos praktikos įstaigoje ar įmonėje laikotarpiu, taip pat asmenys, kurie mokosi pataisos pareigūnų švietimo įstaigoje pagal profesinio mokymo programas (kursantai), vidaus reikalų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantai) arba atlieka karo tarnybą studijuodami karo mokymo įstaigoje (kariūnai), – jų mokymo ir pratybų laikotarpiu valstybės lėšomis draudžiami tik nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu, socialinio draudimo įmokas skaičiuojant nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-947](../../pakeitimai/2018/XIII-947.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21639
 
 6. Tradicinių ir kitų valstybės pripažintų religinių bendruomenių ir bendrijų dvasininkai ir vienuoliai valstybės lėšomis draudžiami pensijų socialiniu draudimu. Šioje dalyje nurodyti asmenys draudžiami valstybės lėšomis tik tuo atveju, kai jie neturi būtinojo senatvės pensijai valstybinio socialinio pensijų draudimo stažo, negauna valstybinės socialinio draudimo pensijos ir kai jų draudžiamųjų pajamų suma per kalendorinius metus yra mažesnė už atitinkamų metų 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų sumą, sumokant valstybės lėšomis trūkstamą iki 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų sumos socialinio draudimo įmokų sumą.
 
@@ -579,7 +581,9 @@ SOCIALINIO DRAUDIMO VALDYMO SISTEMA
 
 3) Valstybinė mokesčių inspekcija;
 
-4) Lietuvos darbo birža prie Socialinės apsaugos ir darbo ministerijos (toliau – Lietuvos darbo birža);
+4) Užimtumo tarnyba;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-947](../../pakeitimai/2018/XIII-947.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21639
 
 5) Valstybinė ligonių kasa;
 
@@ -831,9 +835,12 @@ Valstybinė mokesčių inspekcija šio įstatymo ir Mokesčių administravimo į
 
 6) teikia Fondo administravimo įstaigoms informaciją, reikalingą socialiniam draudimui vykdyti. Socialinio draudimo įmokų kontrolės ir informacijos teikimo tvarką nustato Valstybinė mokesčių inspekcija, suderinusi su Fondo valdyba.
 
-37 straipsnis. Lietuvos darbo biržos funkcijos socialinio draudimo sistemoje
+37 straipsnis. Užimtumo tarnybos funkcijos socialinio draudimo sistemoje
 
-Lietuvos darbo birža teikia duomenis Fondo valdybai, kurių reikia teisei į nedarbo draudimo išmoką nustatyti ar išsaugoti, nedarbo draudimo išmokos mokėjimui sustabdyti, atnaujinti ar nutraukti.
+Užimtumo tarnyba teikia duomenis Fondo valdybai, kurių reikia teisei į nedarbo draudimo išmoką nustatyti ar išsaugoti, nedarbo draudimo išmokos mokėjimui sustabdyti, atnaujinti ar nutraukti.
+
+Straipsnio pakeitimai:
+[Nr. XIII-947](../../pakeitimai/2018/XIII-947.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21639
 
 38 straipsnis. Valstybinės ligonių kasos funkcijos socialinio draudimo sistemoje
 
