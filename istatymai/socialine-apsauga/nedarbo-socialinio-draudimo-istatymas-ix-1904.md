@@ -93,7 +93,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-417](../../pakeitimai/2017/XII-2471.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10025
 
-6. Kiekvienu iš šio straipsnio 3 dalyje nurodytų laikotarpių mokama nedarbo draudimo išmoka negali būti didesnė kaip 75 procentai Lietuvos statistikos departamento skelbiamo vidutinio mėnesinio bruto darbo užmokesčio šalies ūkyje, galiojusio užpraeitą kalendorinį ketvirtį nuo bedarbio įsiregistravimo teritorinėje darbo biržoje dienos.
+6. Kiekvienu iš šio straipsnio 3 dalyje nurodytų laikotarpių mokama nedarbo draudimo išmoka negali būti didesnė kaip 75 procentai Lietuvos statistikos departamento skelbiamo vidutinio mėnesinio bruto darbo užmokesčio (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) šalies ūkyje, galiojusio užpraeitą kalendorinį ketvirtį nuo bedarbio įsiregistravimo teritorinėje darbo biržoje dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
 
 9 straipsnis. Nedarbo draudimo išmokos mokėjimo sustabdymas ir nutraukimas
 
@@ -109,7 +111,9 @@ Kai nedarbo draudimo išmokos mokėjimas buvo nutrauktas, nedarbo draudimo išmo
 
 1. Sustabdytos pagal šio įstatymo 9 straipsnio 1 dalį nedarbo draudimo išmokos mokėjimas atnaujinamas nuo tos dienos (įskaitytinai), nuo kurios atnaujinamas bedarbio statusas.
 
-2. Nutrauktos dėl Užimtumo įstatymo 24 straipsnio 4 dalies 1 ir 2 punktuose nustatytų atvejų nedarbo draudimo išmokos mokėjimas atnaujinamas visiems bedarbiams, iš naujo įsiregistravusiems teritorinėje darbo biržoje per 6 mėnesius po nedarbo draudimo išmokos mokėjimo nutraukimo.
+2. Nutrauktos dėl Užimtumo įstatymo 24 straipsnio 4 dalies 1, 2, 4 ir 13 punktuose nustatytų atvejų nedarbo draudimo išmokos mokėjimas atnaujinamas visiems bedarbiams, iš naujo įsiregistravusiems teritorinėje darbo biržoje per 6 mėnesius po nedarbo draudimo išmokos mokėjimo nutraukimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-835](../../pakeitimai/2017/XIII-835.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20028
 
 3. Nutrauktos nedarbo draudimo išmokos mokėjimo atnaujinimas gali būti taikomas tik vieną kartą.
 
@@ -358,3 +362,13 @@ Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-417](../../pakeitimai/2017/XII-2471.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10025
 Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 pakeitimo įstatymo Nr. XII-2471 1 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-835](../../pakeitimai/2017/XIII-835.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20028
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 11 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 5, 6, 8, 10 ir 11 straipsnių pakeitimo įstatymas
