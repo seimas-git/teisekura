@@ -640,7 +640,9 @@ Fondo taryba:
 
 13) užtikrina įstatymų ir kitų teisės aktų nustatytų išmokų iš valstybės biudžeto teisingą ir laiku vykdomą skyrimą ir (ar) mokėjimą;
 
-14) nagrinėja apdraustųjų asmenų, draudėjų, socialinio draudimo išmokų gavėjų, asmens sveikatos priežiūros įstaigų, kitų suinteresuotų asmenų skundus dėl Fondo administravimo įstaigų valstybės tarnautojų ir darbuotojų veiksmų ir sprendimų;
+14) nagrinėja apdraustųjų asmenų, draudėjų, socialinio draudimo ir kitų išmokų, kurių skyrimas ir (ar) mokėjimas pavestas Fondo administravimo įstaigoms, gavėjų, asmens sveikatos priežiūros įstaigų, kitų suinteresuotų asmenų skundus dėl Fondo administravimo įstaigų valstybės tarnautojų ir darbuotojų veiksmų ir sprendimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-883](../../pakeitimai/2017/XIII-824.md), 2017-12-12, paskelbta TAR 2017-12-28, i. k. 2017-21484
 
 15) organizuoja ir vykdo laikinojo nedarbingumo, ilgalaikio ir pastovaus darbingumo netekimo (invalidumo) nustatymo pagrįstumo, teisėtumo ir teisingumo tikrinimus, tais klausimais teikia metodinę ir praktinę pagalbą Fondo valdybos teritoriniams skyriams;
 
@@ -857,7 +859,9 @@ FONDO ADMINISTRAVIMO ĮSTAIGŲ TEISĖS, SPRENDIMŲ IR VEIKSMŲ APSKUNDIMAS
 
 1. Draudėjai, apdraustieji asmenys ir kiti suinteresuoti asmenys (toliau šiame straipsnyje – suinteresuoti asmenys) turi teisę apskųsti Fondo valdybos teritorinių skyrių sprendimus ir veiksmus (neveikimą) Fondo valdybai. Fondo valdyba yra privaloma išankstinio ginčų nagrinėjimo ne teismo tvarka institucija.
 
-2. Skundai Fondo valdybai dėl Fondo valdybos teritorinių skyrių sprendimų ir veiksmų (neveikimo) nagrinėjami, jeigu jie pateikti per 20 darbo dienų nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo veiksmo atlikimą (neatlikimą) ar sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundai dėl sprendimų pensijų, rentų ir kompensacinių išmokų teatrų ir koncertinių įstaigų kūrybiniams darbuotojams skyrimo ir (ar) mokėjimo klausimais nagrinėjami, jeigu jie pateikti per 6 mėnesius nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas. Skundų nagrinėjimo tvarką Fondo valdyboje nustato Fondo valdybos direktorius.
+2. Skundai Fondo valdybai dėl Fondo valdybos teritorinių skyrių sprendimų ir veiksmų (neveikimo) nagrinėjami, jeigu jie pateikti per 20 darbo dienų nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo veiksmo atlikimą (neatlikimą) ar sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundai dėl sprendimų pensijų, rentų ir pagal Lietuvos Respublikos profesionaliojo scenos meno įstatymą mokamų kompensacinių išmokų kūrybiniams darbuotojams skyrimo ir (ar) mokėjimo klausimais nagrinėjami, jeigu jie pateikti per 6 mėnesius nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas. Skundų nagrinėjimo tvarką Fondo valdyboje nustato Fondo valdybos direktorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-883](../../pakeitimai/2017/XIII-824.md), 2017-12-12, paskelbta TAR 2017-12-28, i. k. 2017-21484
 
 3. Šio straipsnio 2 dalyje nustatytais terminais pateiktas skundas Fondo valdyboje turi būti išnagrinėtas ir sprendimas dėl jo turi būti priimtas ne vėliau kaip per 20 darbo dienų nuo skundo gavimo dienos. Šis terminas gali būti pratęstas dar iki 20 darbo dienų, jeigu skundui nagrinėti reikia papildomo tyrimo. Apie tai turi būti raštu pranešta suinteresuotam asmeniui.
 
@@ -1469,3 +1473,13 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 4, 10 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-823](../../pakeitimai/2017/XIII-823.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20047
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 2, 3, 8, 10, 11, 12, 13, 19, 25, 35 ir 40 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-824](../../pakeitimai/2017/XIII-824.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20048
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 15 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-883](../../pakeitimai/2017/XIII-824.md), 2017-12-12, paskelbta TAR 2017-12-28, i. k. 2017-21484
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 32 ir 41 straipsnių pakeitimo įstatymas
