@@ -707,7 +707,11 @@ Straipsnio pakeitimai:
 
 4. Taryba skelbia viešą konkursą rektoriaus (direktoriaus) pareigoms eiti. Rektorius (direktorius) laikomas išrinktu, jeigu už jį balsuoja ne mažiau kaip trys penktadaliai visų tarybos narių.
 
-5. Rektoriumi (direktoriumi) gali būti nepriekaištingos reputacijos, pedagoginės ir vadybinės patirties turintis asmuo, kuris turi mokslo arba meno daktaro laipsnį, arba yra pripažintas menininkas. Rektoriui (direktoriui) keliami kvalifikaciniai reikalavimai, ne žemesni kaip šiame straipsnyje nurodyti, nustatomi aukštosios mokyklos statute.
+5. Rektorius turi būti nepriekaištingos reputacijos, pedagoginės ir vadybinės patirties turintis asmuo, kuris turi mokslo arba meno daktaro laipsnį, arba yra pripažintas menininkas. Direktorius turi būti nepriekaištingos reputacijos, pedagoginės ir vadybinės patirties turintis asmuo. Rektoriui (direktoriui) keliami kvalifikaciniai reikalavimai, ne žemesni kaip šiame straipsnyje nurodyti, nustatomi aukštosios mokyklos statute.
+5 dalies redakcija nuo 2022-01-01:
+5. Rektorius (direktorius) turi būti nepriekaištingos reputacijos, pedagoginės ir vadybinės patirties turintis asmuo, kuris turi mokslo arba meno daktaro laipsnį, arba yra pripažintas menininkas. Rektoriui (direktoriui) keliami kvalifikaciniai reikalavimai, ne žemesni kaip šiame straipsnyje nurodyti, nustatomi aukštosios mokyklos statute.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-968](../../pakeitimai/2017/XIII-968.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21725
 
 6. Su išrinktu rektoriumi (direktoriumi) jo kadencijos laikotarpiui darbo sutartį aukštosios mokyklos vardu pasirašo tarybos pirmininkas arba kitas tarybos įgaliotas asmuo.
 
@@ -1924,3 +1928,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 17 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-625](../../pakeitimai/2017/XIII-625.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12341
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 75 ir 83 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-968](../../pakeitimai/2017/XIII-968.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21725
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 29 straipsnio pakeitimo įstatymas
