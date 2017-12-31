@@ -36,11 +36,21 @@ BENDROSIOS NUOSTATOS
 
 2. Biudžetinė įstaiga įgyja civilines teises, prisiima civilines pareigas ir jas įgyvendina per biudžetinės įstaigos vadovą. Biudžetinė įstaiga teisės aktų nustatytais atvejais gali įgyti civilines teises ir pareigas per biudžetinės įstaigos savininką ar savininko teises ir pareigas įgyvendinančią instituciją.
 
-3. Biudžetinė įstaiga gali steigti filialus Lietuvos Respublikoje.
+3. Biudžetinė įstaiga savininko teises ir pareigas įgyvendinančios institucijos sprendimu gali įstatymų nustatyta tvarka jungtis į asociacijas, kurių paskirtis – įgyvendinti viešuosius interesus, jeigu toks jungimasis neprieštarauja biudžetinės įstaigos steigimo dokumentams ir veiklos tikslams. Asociacijos steigėjai ar nariai pagal įstatymus ar asociacijos steigimo dokumentus negali perleisti asociacijai biudžetinės įstaigos savininko biudžetinei įstaigai perduoto ar biudžetinės įstaigos įgyto turto.
+Papildyta straipsnio dalimi:
+[Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
 
-4. Biudžetinei įstaigai draudžiama:
+4. Biudžetinė įstaiga gali steigti filialus Lietuvos Respublikoje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
 
-1) būti kitų juridinių asmenų dalyve;
+5. Biudžetinei įstaigai draudžiama:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
+
+1) būti kitų juridinių asmenų dalyve, išskyrus šio straipsnio 3 dalyje numatytą teisę jungtis į asociacijas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
 
 2) steigti atstovybes;
 
@@ -398,3 +408,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1790](../../pakeitimai/2015/XII-1790.md), 2015-06-16, paskelbta TAR 2015-06-19, i. k. 2015-09812
 Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 4 ir 13 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
+Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 3 straipsnio pakeitimo įstatymas
