@@ -828,8 +828,6 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
 [Nr. XIII-86](../../pakeitimai/2016/XIII-86.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29274
 
-2. Rūkomajam tabakui taikomas 54,16 euro už kilogramą produkto akcizų tarifas.
-2 dalies redakcija nuo 2018-01-01:
 2. Rūkomajam tabakui taikomas 60,24 euro už kilogramą produkto akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1121](../../pakeitimai/2014/XII-1121.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13631
@@ -882,17 +880,19 @@ Straipsnio pakeitimai:
 
 37 straipsnis. Gazoliams taikomi akcizų tarifai
 
-1. Gazoliams taikomas 330,17 euro už 1 000 litrų produkto akcizų tarifas, jeigu šiame straipsnyje nenustatyta kitaip.
+1. Gazoliams taikomas 347 eurų už 1 000 litrų produkto akcizų tarifas, jeigu šiame straipsnyje nenustatyta kitaip.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 
 2. Šildymui skirtiems gazoliams (buitiniam krosnių kurui), pažymėtiems šio įstatymo 44 straipsnyje nustatyta tvarka, taikomas 21,14 euro už 1 000 litrų produkto akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 
-3. Gazoliams, skirtiems naudoti žemės ūkio veiklos, įskaitant akvakultūros ar verslinės žvejybos vidaus vandenyse veiklą, subjektams žemės ūkio produktų gamybai, taikomas 21 euro už 1 000 litrų produkto akcizų tarifas, per vienus metus neviršijant Vyriausybės nustatytų gazolių kiekių. Šioje dalyje gazolių kiekis nurodytas esant jų 15 °C temperatūrai. Šioje dalyje nustatytos lengvatos taikymo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+3. Gazoliams, skirtiems naudoti žemės ūkio veiklos, įskaitant akvakultūros ar verslinės žvejybos vidaus vandenyse veiklą, subjektams žemės ūkio produktų gamybai, taikomas 56 eurų už 1 000 litrų produkto akcizų tarifas, per vienus metus neviršijant Vyriausybės nustatytų gazolių kiekių. Šioje dalyje gazolių kiekis nurodytas esant jų 15 °C temperatūrai. Šioje dalyje nustatytos lengvatos taikymo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1902](../../pakeitimai/2015/XII-1902.md), 2015-06-25, paskelbta TAR 2015-07-01, i. k. 2015-10505
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 
 Straipsnio pakeitimai:
 [Nr. XI-1185](../../pakeitimai/2010/XI-1185.md), 2010-11-30, Žin., 2010, Nr. 148-7560 (2010-12-18)
@@ -1096,12 +1096,9 @@ AKMENS ANGLIŲ, KOKSO IR LIGNITO APMOKESTINIMAS
 
 Akcizų už akmens anglis, koksą ir (arba) lignitą mokėtojai yra registruoti akmens anglių, kokso ir (arba) lignito tiekėjai, importuotojai (kiti negu registruoti akmens anglių, kokso ir (arba) lignito tiekėjai), taip pat kiti asmenys, jeigu jie gavo akmens anglis, koksą ir (arba) lignitą iš kitos valstybės narės.
 
-53 straipsnis. Akmens anglių, kokso ir lignito atleidimas nuo akcizų
-
-Nuo akcizų už akmens anglis, koksą ir lignitą atleidžiami akmens anglys, koksas ir lignitas, kai jie parduodami ar kitaip perduodami nuosavybėn gyventojams, taip pat asmenims, kurie pagal Labdaros ir paramos įstatymą turi paramos gavėjo statusą.
-
-Straipsnio pakeitimai:
-[Nr. XI-1740](../../pakeitimai/2011/XI-1740.md), 2011-11-29, Žin., 2011, Nr. 150-7047 (2011-12-08)
+53 straipsnis. Neteko galios nuo 2018-01-01
+Straipsnio naikinimas:
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 Straipsnio pakeitimai:
 [Nr. XII-2128](../../pakeitimai/2015/XII-2128.md), 2015-12-03, paskelbta TAR 2015-12-09, i. k. 2015-19496
 
@@ -1166,28 +1163,27 @@ Straipsnio pakeitimai:
 
 2) į kitą valstybę narę tiekiamos gamtinės dujos;
 
-3) gamtinės dujos, naudojamos kaip vietinio (miesto ir priemiestinio) reguliaraus susisiekimo autobusų variklių degalai;
+3) gamtinės dujos, naudojamos kaip variklių degalai;
 
-4) buitiniams gamtinių dujų vartotojams, kaip jie apibrėžti Gamtinių dujų įstatyme, taip pat asmenims, kurie pagal Labdaros ir paramos įstatymą turi paramos gavėjo statusą, tiekiamos gamtinės dujos, išskyrus gamtines dujas, naudojamas kaip variklių degalai;
+4) buitiniams gamtinių dujų vartotojams, kaip jie apibrėžti Gamtinių dujų įstatyme, taip pat asmenims, kurie pagal Labdaros ir paramos įstatymą turi paramos gavėjo statusą, tiekiamos gamtinės dujos;
 
 5) gamtinės dujos, naudojamos technologinėms reikmėms gamtinių dujų perdavimo ir skirstymo tinkluose ir gamtinių dujų skystinimo proceso metu;
 
 6) gamtinės dujos, naudojamos mišriai šilumos ir elektros energijos gamybai.
 
-2. Asmenys, teikiantys vietinio (miesto ir priemiestinio) reguliaraus susisiekimo autobusais paslaugas ir tam naudojantys nuo akcizų atleistas gamtines dujas kaip vietinio (miesto ir priemiestinio) reguliaraus susisiekimo autobusų variklių degalus, taip pat asmenys, naudojantys gamtines dujas mišriai šilumos ir elektros energijos gamybai, registruojami centrinio mokesčių administratoriaus nustatyta tvarka.
-
-3. Nuo akcizų atleistų gamtinių dujų, naudojamų kaip vietinio (miesto ir priemiestinio) reguliaraus susisiekimo autobusų variklių degalai, taip pat nuo akcizų atleistų gamtinių dujų, naudojamų mišriai šilumos ir elektros energijos gamybai, apskaita tvarkoma centrinio mokesčių administratoriaus nustatyta tvarka.
-
-4. Tais atvejais, kai asmuo gamtines dujas, už kurias šio įstatymo nustatyta tvarka buvo sumokėti akcizai, panaudoja šio straipsnio 1 dalyje nurodytais būdais, akcizai grąžinami Mokesčių administravimo įstatymo nustatyta tvarka, reglamentuojančia mokesčių permokos grąžinimą.
-
+2. Tais atvejais, kai asmuo gamtines dujas, už kurias šio įstatymo nustatyta tvarka buvo sumokėti akcizai, panaudoja šio straipsnio 1 dalyje nurodytais būdais, akcizai grąžinami Mokesčių administravimo įstatymo nustatyta tvarka, reglamentuojančia mokesčių permokos grąžinimą.
 Įstatymas papildytas straipsniu:
 [Nr. XI-1185](../../pakeitimai/2010/XI-1185.md), 2010-11-30, Žin., 2010, Nr. 148-7560 (2010-12-18)
+
 Straipsnio pakeitimai:
 [Nr. XII-2128](../../pakeitimai/2015/XII-2128.md), 2015-12-03, paskelbta TAR 2015-12-09, i. k. 2015-19496
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 
 59 straipsnis. Gamtinėms dujoms taikomi akcizų tarifai
 
-1. Gamtinėms dujoms, kurios naudojamos kaip variklių degalai, taikomas 23,60 euro už vieną megavatvalandę produkto akcizų tarifas.
+1. Gamtinėms dujoms, išskyrus šio straipsnio 2 ir 3 dalyse nurodytas gamtines dujas, taikomas 23,60 euro už vieną megavatvalandę produkto akcizų tarifas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 
 2. Gamtinėms dujoms, kurios naudojamos kaip šildymui skirtas kuras, išskyrus šio straipsnio 3 dalyje nurodytą atvejį, taikomas 1,08 euro už vieną megavatvalandę produkto akcizų tarifas.
 
@@ -1565,5 +1561,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 30 ir 31 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-171](../../pakeitimai/2016/XIII-86.md), 2016-12-22, paskelbta TAR 2016-12-29, i. k. 2016-29861
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30 ir 31 straipsnių pakeitimo įstatymo Nr. XII-2145 1, 2, 3, 4 ir 7 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 30, 31, 37, 58-1, 59 straipsnių pakeitimo ir 53 straipsnio pripažinimo netekusiu galios įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
