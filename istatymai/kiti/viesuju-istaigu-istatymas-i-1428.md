@@ -330,10 +330,11 @@ Straipsnio pakeitimai:
 
 2. Viešosios įstaigos metinių finansinių ataskaitų rinkinio auditas atliekamas, kai visuotinis dalininkų susirinkimas priima sprendimą atlikti tokį auditą ir išrenka auditorių ar audito įmonę. Auditas atliekamas teisės aktų, reglamentuojančių auditą, nustatyta tvarka.
 
-3. Viešosios įstaigos metinių finansinių ataskaitų rinkinį, o tais atvejais, kai auditas atliktas, audituotą metinių finansinių ataskaitų rinkinį kartu su auditoriaus išvada pateikia juridinių asmenų registrui. Viešosios įstaigos, priskiriamos viešojo sektoriaus subjektams, metinių finansinių ataskaitų rinkinį, o tais atvejais, kai auditas atliktas, audituotą metinių finansinių ataskaitų rinkinį kartu su auditoriaus išvada juridinių asmenų registrui teikia Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
-TAR pastaba. 3 dalies nuostatos dėl metinių finansinių ataskaitų rinkinio teikimo Juridinių asmenų registrui taikomos teikiant 2015 m. sausio 1 d. ir vėliau prasidedančių ataskaitinių laikotarpių metinių finansinių ataskaitų rinkinius.
+3. Viešosios įstaigos metinių finansinių ataskaitų rinkinį, o tais atvejais, kai auditas atliktas, audituotą metinių finansinių ataskaitų rinkinį kartu su auditoriaus išvada pateikia juridinių asmenų registro tvarkytojui. Viešosios įstaigos, priskiriamos viešojo sektoriaus subjektams, metinių finansinių ataskaitų rinkinį, o tais atvejais, kai auditas atliktas, audituotą metinių finansinių ataskaitų rinkinį kartu su auditoriaus išvada juridinių asmenų registro tvarkytojui teikia Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka. Juridinių asmenų registro tvarkytojui pateikti dokumentai ne vėliau kaip per 30 dienų nuo jų gavimo dienos neatlygintinai skelbiami juridinių asmenų registro tvarkytojo interneto svetainėje.
 Papildyta straipsnio dalimi:
 [Nr. XII-1651](../../pakeitimai/2015/XII-1651.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06526
+Straipsnio dalies pakeitimai:
+[Nr. XIII-489](../../pakeitimai/2017/XIII-489.md), 2017-06-22, paskelbta TAR 2017-06-29, i. k. 2017-11076
 
 4. Valstybės ir savivaldybių kontrolės institucijos turi teisę įstatymų nustatyta tvarka tikrinti viešosios įstaigos veiklą.
 Straipsnio dalies numeracijos pakeitimas:
@@ -356,7 +357,9 @@ Straipsnio pakeitimai:
 
 2) viešosios įstaigos dalininkai ir kiekvieno jų įnašų vertė finansinių metų pradžioje ir pabaigoje, dalininkų kapitalo dydis finansinių metų pradžioje ir pabaigoje;
 
-3) viešosios įstaigos gautos lėšos ir jų šaltiniai per finansinius metus ir šių lėšų panaudojimas pagal ekonominės klasifikacijos straipsnius;
+3) viešosios įstaigos gautos lėšos ir jų šaltiniai per finansinius metus ir šių lėšų panaudojimas (pateikiant informaciją apie lėšas, gautas iš paramos teikėjų juridinių asmenų, turi būti atskirai nurodytas kiekvienas paramą suteikęs juridinis asmuo, jo suteiktos paramos dalykas ir jo vertė);
+Straipsnio punkto pakeitimai:
+[Nr. XIII-489](../../pakeitimai/2017/XIII-489.md), 2017-06-22, paskelbta TAR 2017-06-29, i. k. 2017-11076
 
 4) informacija apie viešosios įstaigos įsigytą ir perleistą ilgalaikį turtą per finansinius metus;
 
@@ -374,9 +377,10 @@ Straipsnio pakeitimai:
 
 3. Viešosios įstaigos veiklos ataskaitoje gali būti pateikta ir kita informacija, kurią pateikti veiklos ataskaitoje sprendimu nurodo visuotinis dalininkų susirinkimas.
 
-4. Viešosios įstaigos veiklos ataskaita yra viešas dokumentas. Viešosios įstaigos veiklos ataskaita turi būti pateikta juridinių asmenų registrui kartu su metinių finansinių ataskaitų rinkiniu, o tais atvejais, kai auditas atliktas, kartu su audituotu metinių finansinių ataskaitų rinkiniu ir auditoriaus išvada ir paskelbta viešosios įstaigos interneto svetainėje, jeigu viešoji įstaiga ją turi. Be to, tretiesiems asmenims turi būti sudarytos sąlygos su šia ataskaita susipažinti viešosios įstaigos buveinėje.
+4. Viešosios įstaigos veiklos ataskaita ir metinis finansinių ataskaitų rinkinys yra vieši dokumentai. Viešosios įstaigos veiklos ataskaita turi būti pateikta juridinių asmenų registro tvarkytojui kartu su metinių finansinių ataskaitų rinkiniu, o tais atvejais, kai auditas atliktas, kartu su audituotu metinių finansinių ataskaitų rinkiniu ir auditoriaus išvada ir šie dokumentai turi būti paskelbti viešosios įstaigos interneto svetainėje, jeigu viešoji įstaiga ją turi. Be to, tretiesiems asmenims turi būti sudarytos sąlygos su šiais dokumentais susipažinti viešosios įstaigos buveinėje.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1651](../../pakeitimai/2015/XII-1651.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06526
+[Nr. XIII-489](../../pakeitimai/2017/XIII-489.md), 2017-06-22, paskelbta TAR 2017-06-29, i. k. 2017-11076
 
 Straipsnio pakeitimai:
 [Nr. XI-1446](../../pakeitimai/2011/XI-1446.md), 2011-06-16, Žin., 2011, Nr. 78-3794 (2011-06-30)
@@ -650,3 +654,8 @@ Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 11 ir 12 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2346](../../pakeitimai/2016/XII-2346.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13913
 Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 papildymo 8-1 straipsniu ir 9 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-489](../../pakeitimai/2017/XIII-489.md), 2017-06-22, paskelbta TAR 2017-06-29, i. k. 2017-11076
+Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 11 ir 12 straipsnių pakeitimo įstatymas
