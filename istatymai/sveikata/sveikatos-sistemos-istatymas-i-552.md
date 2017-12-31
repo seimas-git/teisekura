@@ -797,9 +797,18 @@ YPATYBĖS
 
 1) Vyriausybės nustatytas procentas akcizo pajamų, gautų už parduotus alkoholinius gėrimus;
 
-2) kitos teisėtai įgytos lėšos.
+2) Vyriausybės nustatytas procentas akcizo pajamų, gautų už parduotą apdorotą tabaką;
 
-5. Planuojant kiekvienų metų valstybės biudžeto asignavimus, Valstybiniam visuomenės sveikatos stiprinimo fondui numatomas Vyriausybės nustatytas procentas praėjusių metų faktinių įplaukų iš akcizo pajamų, gautų už parduotus alkoholinius gėrimus.
+3) Vyriausybės nustatytas procentas įplaukų nuo lėšų, gautų iš loterijų ir azartinių lošimų mokesčio;
+
+4) kitos teisėtai įgytos lėšos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-395](../../pakeitimai/2017/XIII-395.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09775
+
+5. Planuojant kiekvienų metų valstybės biudžeto asignavimus, Valstybiniam visuomenės sveikatos stiprinimo fondui numatomas Vyriausybės nustatytas procentas praėjusių metų faktinių įplaukų iš akcizo pajamų, gautų už parduotus alkoholinius gėrimus ir apdorotą tabaką, taip pat įplaukų nuo lėšų, gautų iš loterijų ir azartinių lošimų mokesčio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-395](../../pakeitimai/2017/XIII-395.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09775
 
 6. Sprendimus dėl Valstybinio visuomenės sveikatos stiprinimo fondo lėšų skyrimo Valstybinio visuomenės sveikatos stiprinimo fondo nuostatuose nustatyta tvarka priima Valstybinio visuomenės sveikatos stiprinimo fondo taryba (toliau – Taryba), kurios sudėtį sveikatos apsaugos ministro teikimu 5 metams tvirtina Vyriausybė. Tarybos sudėties reikalavimai ir Tarybos kompetencija nustatomi Valstybinio visuomenės sveikatos stiprinimo fondo nuostatuose.
 
@@ -2388,3 +2397,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 67 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-737](../../pakeitimai/2017/XIII-737.md), 2017-11-16, paskelbta TAR 2017-11-23, i. k. 2017-18509
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 80 straipsnio pakeitimo ir Įstatymo priedo pripažinimo netekusiu galios įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-395](../../pakeitimai/2017/XIII-395.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09775
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 38-1 straipsnio pakeitimo įstatymas
