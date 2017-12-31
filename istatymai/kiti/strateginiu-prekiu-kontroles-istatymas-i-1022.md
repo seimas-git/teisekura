@@ -86,9 +86,13 @@ Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė) ar jos įgaliota insti
 
 2. Karinės įrangos tranzitui, kai jį vykdo trečiosios šalies karinė institucija arba šios institucijos įgaliotas asmuo, licencijas ar leidimus išduoda Vyriausybės įgaliota institucija kitų Lietuvos Respublikos teisės aktų nustatyta tvarka.
 
-3. Karinės įrangos importui, kai šią įrangą importuoja Lietuvos Respublikos krašto apsaugos ministerija (toliau – Krašto apsaugos ministerija), Lietuvos kariuomenė ir Lietuvos Respublikos ginklų fondas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Ginklų fondas), šio straipsnio 1 dalyje nurodyta Ūkio ministerijos išduodama karinės įrangos importo licencija nereikalinga.
+3. Karinės įrangos importui, kai šią įrangą importuoja Lietuvos Respublikos krašto apsaugos ministerija (toliau – Krašto apsaugos ministerija) ar jos įgaliota krašto apsaugos sistemos institucija, Lietuvos kariuomenė ir Lietuvos Respublikos ginklų fondas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Ginklų fondas), šio straipsnio 1 dalyje nurodyta Ūkio ministerijos išduodama karinės įrangos importo licencija nereikalinga.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-544](../../pakeitimai/2017/XIII-544.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11941
 
-4. Karinės įrangos reeksportui remonto ar priežiūros tikslais, kai remonto ar priežiūros darbai yra numatyti pirkimo–pardavimo sutartyse arba garantiniuose įsipareigojimuose ir kai šią įrangą yra importavusi Krašto apsaugos ministerija arba Lietuvos kariuomenė, šio straipsnio 1 dalyje nurodyta Ūkio ministerijos išduodama licencija nereikalinga.
+4. Karinės įrangos reeksportui remonto ar priežiūros tikslais, kai remonto ar priežiūros darbai yra numatyti pirkimo–pardavimo sutartyse arba garantiniuose įsipareigojimuose ir kai šią įrangą yra importavusi Krašto apsaugos ministerija ar jos įgaliota krašto apsaugos sistemos institucija arba Lietuvos kariuomenė, šio straipsnio 1 dalyje nurodyta Ūkio ministerijos išduodama licencija nereikalinga.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-544](../../pakeitimai/2017/XIII-544.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11941
 
 5. Eksporto, importo, tranzito ir tarpininkavimo licencijų rūšis, licencijų išdavimo, jų galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir licencijų galiojimo panaikinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
@@ -316,3 +320,8 @@ Lietuvos Respublikos strateginių prekių kontrolės įstatymo pakeitimo įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1370](../../pakeitimai/2014/XII-1370.md), 2014-12-02, paskelbta TAR 2014-12-12, i. k. 2014-19556
 Lietuvos Respublikos strateginių prekių kontrolės įstatymo Nr. I-1022 3 ir 13 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-544](../../pakeitimai/2017/XIII-544.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11941
+Lietuvos Respublikos strateginių prekių kontrolės įstatymo Nr. I-1022 6 straipsnio pakeitimo įstatymas
