@@ -55,10 +55,11 @@ Pajūrio juostos nustatymo tikslai yra:
 
 3) Lietuvos Respublikos teritorinių vandenų Baltijos jūros akvatorija iki 20 m gylio izobatos.
 
-2. Pajūrio juostos ribas Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka nustato ir keičia Lietuvos Respublikos Vyriausybė Aplinkos ministerijos teikimu. Pajūrio juostos ribų plano (schemos) projektą ir kitus pajūrio juostos riboms tvirtinti reikalingus dokumentus Aplinkos ministerijai pateikia Lietuvos Respublikos Vyriausybės įgaliota institucija, suderinusi juos su saugomų teritorijų direkcijomis, savivaldybėmis, kitomis suinteresuotomis institucijomis ir valstybinės žemės, patenkančios į pajūrio juostą, patikėtiniais.
+2. Pajūrio juostos ribos nustatomos Pajūrio juostos žemyninės dalies tvarkymo plane.
 Straipsnio dalies pakeitimai:
 [Nr. XI-825](../../pakeitimai/2013/XI-825.md), 2010-05-20, Žin., 2010, Nr. 65-3194 (2010-06-05), i. k. 1101010ISTA00XI-825
 [Nr. XII-417](../../pakeitimai/2013/XII-417.md), 2013-06-27, Žin., 2013, Nr. 76-3834 (2013-07-16), i. k. 1131010ISTA0XII-417
+[Nr. XII-2201](../../pakeitimai/2015/XII-2201.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-21058
 
 3. Pajūrio juostos ribos turi būti pažymėtos visuose rengiamuose šios teritorijos planavimo dokumentuose ir kartografinėje medžiagoje.
 
