@@ -1343,8 +1343,6 @@ c) ėmėsi techninių, organizacinių, personalo valdymo priemonių, skirtų tol
 
 1) kainos ar sąnaudų ir kokybės santykį. Vertinant atsižvelgiama į kainą arba sąnaudas ir kriterijus, susijusius su pirkimo objektu, įskaitant kokybinius, aplinkosaugos ir (arba) socialinius kriterijus, pavyzdžiui:
 
-a) techninius pranašumus, estetines ir funkcines charakteristikas, prieinamumą, tinkamumą visiems vartotojams, socialines, aplinkosaugines ir inovatyvias charakteristikas bei sąžiningos prekybos sąlygas (pavyzdžiui, taikant šį kriterijų gali būti vertinama, kiek tiekėjo siūlomas atlyginimas pirkimo sutartį vykdysiantiems darbuotojams viršija jo arba ūkio subjekto, kurio pajėgumais remiamasi, kilmės šalyje nustatytą minimalų darbo užmokestį);
-1 punkto a papunkčio  redakcija nuo 2018-01-01:
 a) techninius pranašumus, estetines ir funkcines charakteristikas, prieinamumą, tinkamumą visiems vartotojams, socialines, aplinkosaugines ir inovatyvias charakteristikas bei sąžiningos prekybos sąlygas. Darbų pirkimuose privaloma įtraukti šį kriterijų įvertinant, kiek tiekėjo siūlomas atlyginimas pirkimo sutartį vykdysiantiems darbuotojams viršija jo arba ūkio subjekto, kurio pajėgumais remiamasi, kilmės šalyje nustatytą minimalų darbo užmokestį;
 
 b) pirkimo sutarčiai įvykdyti paskirtų darbuotojų organizavimą, kvalifikaciją ir patirtį, kai tai daro reikšmingą įtaką pirkimo sutarties įvykdymo kokybei;
