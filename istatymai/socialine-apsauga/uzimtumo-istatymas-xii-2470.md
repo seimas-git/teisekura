@@ -863,7 +863,9 @@ Papildyta straipsniu:
 
 2. Kelionės išlaidos kompensuojamos, kai asmuo dėl paramos judumui į teritorinę darbo biržą kreipiasi per 3 darbo dienas nuo įsidarbinimo arba dalyvavimo remiamojo įdarbinimo priemonėse ar stažuotėje pradžios ar po dalyvavimo konsultavimo grupėms užsiėmimuose ir kai nustatoma, kad asmens gyvenamoji vieta yra ne toje pačioje gyvenamojoje vietovėje, kurioje yra darbo, stažuotės atlikimo ar konsultavimo grupėms užsiėmimų vieta, ne ilgiau kaip 3 mėnesius nuo įsidarbinimo arba dalyvavimo remiamojo įdarbinimo priemonėse ar stažuotėje pradžios ir ne daugiau kaip 5 kartus vienos registracijos teritorinėje darbo biržoje laikotarpiu, dalyvavus bedarbio individualiame užimtumo veiklos plane numatytuose konsultavimo grupėms užsiėmimuose. Kelionės išlaidos darbdaviui kompensuojamos, kai jis dėl paramos judumui į teritorinę darbo biržą kreipiasi per 3 darbo dienas nuo bedarbio įdarbinimo dienos ir kai nustatoma, kad įdarbinto bedarbio gyvenamoji vieta yra ne toje pačioje gyvenamojoje vietovėje, kurioje yra darbo vieta.
 
-3. Paramos judumui dydis sudaro 33 procentus Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio, jeigu asmens darbo užmokestis neviršija vieno Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio, arba 25 procentus Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio, jeigu asmens darbo užmokestis viršija vieną Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydį, bet neviršija Lietuvos statistikos departamento paskelbto šalies ūkio darbuotojų vidutinio mėnesinio darbo užmokesčio dydžio. Jeigu asmens darbo užmokestis viršija Lietuvos statistikos departamento paskelbtą šalies ūkio darbuotojų vidutinio mėnesinio darbo užmokesčio dydį, parama judumui tokiam asmeniui neskiriama.
+3. Paramos judumui dydis sudaro 33 procentus Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio, jeigu asmens darbo užmokestis neviršija vieno Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio, arba 25 procentus Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio, jeigu asmens darbo užmokestis viršija vieną Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydį, bet neviršija Lietuvos statistikos departamento paskelbto paskutinio ketvirčio šalies ūkio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) darbuotojų vidutinio mėnesinio bruto darbo užmokesčio dydžio. Jeigu asmens darbo užmokestis viršija Lietuvos statistikos departamento paskelbtą paskutinio ketvirčio šalies ūkio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) darbuotojų vidutinio mėnesinio bruto darbo užmokesčio dydį, parama judumui tokiam asmeniui neskiriama.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-941](../../pakeitimai/2017/XIII-890.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21627
 
 4. Kelionės išlaidų kompensacijų bedarbiui, dalyvaujančiam jo individualiame užimtumo veiklos plane numatytuose konsultavimo grupėms užsiėmimuose, stažuotėje, ir darbdaviui, patiriančiam bedarbio vežimo į darbo vietą ir atgal išlaidas, dydžiai nustatomi Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka, atsižvelgiant į atstumą tarp gyvenamosios vietos, teritorinės darbo biržos, darbo ar stažuotės atlikimo vietos ir transporto priemonės rūšį.
 
@@ -1375,3 +1377,13 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 63 straipsnio pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-416](../../pakeitimai/2021/XIII-416.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10024
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 12, 13, 20, 22, 23, 24, 25, 26, 29, 31, 32, 35, 36, 37, 39, 40, 41, 42, 46, 48, 56, 57, 58, 60 straipsnių pakeitimo ir Įstatymo papildymo 39-1 straipsniu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-890](../../pakeitimai/2017/XIII-890.md), 2017-12-14, paskelbta TAR 2017-12-28, i. k. 2017-21492
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 III skyriaus pirmojo skirsnio pavadinimo ir 12, 20, 36, 37 straipsnių pakeitimo ir Įstatymo papildymo 12-1 straipsniu įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-941](../../pakeitimai/2017/XIII-890.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21627
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 13, 16, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 35, 37, 38, 39, 39-1, 40, 41, 42, 44, 45, 47, 48 ir 49 straipsnių pakeitimo įstatymas
