@@ -15,7 +15,10 @@ Vilnius
 
 2 straipsnis. Zonos veiklos terminas
 
-Zona steigiama 49 metams.
+Zona steigiama 49 metams. Zonos veiklos terminas gali būti pratęstas įstatymu.
+
+Straipsnio pakeitimai:
+[Nr. XIII-914](../../pakeitimai/2017/XIII-914.md), 2017-12-19, paskelbta TAR 2017-12-28, i. k. 2017-21506
 
 3 straipsnis. Zonos veiklos rūšys
 
@@ -25,9 +28,10 @@ Zonoje plėtojama prekybos, gamybos ir paslaugų teikimo veikla, išskyrus Lietu
 
 1. Zonos teritorija užima 77,73 ha.
 
-2. Zonos teritorijoje esantys žemės sklypai išnuomojami Lietuvos Respublikos civilinio kodekso (toliau – Civilinis kodeksas), Lietuvos Respublikos žemės įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo ir šio įstatymo nustatytomis sąlygomis ir tvarka.
+2. Zonos teritorijoje esantys žemės sklypai išnuomojami Lietuvos Respublikos civilinio kodekso (toliau – Civilinis kodeksas), Lietuvos Respublikos žemės įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo ir šio įstatymo nustatytomis sąlygomis ir tvarka. Zonos teritorijoje esantys žemės sklypai be aukciono išnuomojami zonos valdymo bendrovei 99 metams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-943](../../pakeitimai/2014/XII-943.md), 2014-06-12, paskelbta TAR 2014-06-19, i. k. 2014-07828
+[Nr. XIII-914](../../pakeitimai/2017/XIII-914.md), 2017-12-19, paskelbta TAR 2017-12-28, i. k. 2017-21506
 
 5 straipsnis. Zonos teritorijos ribos
 
@@ -184,3 +188,8 @@ Lietuvos Respublikos Marijampolės laisvosios ekonominės zonos įstatymo Nr. XI
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-521](../../pakeitimai/2017/XIII-521.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11230
 Lietuvos Respublikos Marijampolės laisvosios ekonominės zonos įstatymo Nr. XI-1907 8 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-914](../../pakeitimai/2017/XIII-914.md), 2017-12-19, paskelbta TAR 2017-12-28, i. k. 2017-21506
+Lietuvos Respublikos Marijampolės laisvosios ekonominės zonos įstatymo Nr. XI-1907 2 ir 4 straipsnių pakeitimo įstatymas
