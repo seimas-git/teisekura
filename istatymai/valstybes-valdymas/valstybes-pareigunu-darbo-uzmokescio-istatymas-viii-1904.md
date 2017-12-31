@@ -51,9 +51,10 @@ Straipsnio pakeitimai:
 
 7) žurnalistų etikos inspektoriui;
 
-8) Seimo, Seimo Pirmininko, Respublikos Prezidento ar Ministro Pirmininko paskirtiems institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams (išskyrus policijos generalinį komisarą) bei pareigūnams;
+8) Seimo, Seimo Pirmininko, Respublikos Prezidento ar Ministro Pirmininko paskirtiems institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams (išskyrus policijos generalinį komisarą bei specialiųjų tyrimų tarnybos direktorių ir jo pavaduotojus) bei pareigūnams;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2137](../../pakeitimai/2015/XII-2137.md), 2015-12-08, paskelbta TAR 2015-12-16, i. k. 2015-19845
+[Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
 
 9) Seimo, Respublikos Prezidento, kitų pagal specialius įstatymus paskirtų valstybinių (nuolatinių) komisijų ir tarybų pirmininkams, jų pavaduotojams ir nariams;
 
@@ -61,9 +62,11 @@ Straipsnio punkto pakeitimai:
 
 11) žvalgybos pareigūnams;
 
-12) Specialiųjų tyrimų tarnybos pareigūnams.
+12) netenka galios 2018-01-01.
 Papildyta straipsnio punktu:
 [Nr. XII-2137](../../pakeitimai/2015/XII-2137.md), 2015-12-08, paskelbta TAR 2015-12-16, i. k. 2015-19845
+Straipsnio punkto pakeitimai:
+[Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
 
 Straipsnio pakeitimai:
 Nr. VIII-2057, 00.10.17, Žin., 2000, Nr.92-2887 (00.10.31)
@@ -117,20 +120,13 @@ Nr. IX-349, 2001 05 24, Žin., 2001, Nr. 48-1661 (2001 06 06) (atitaisymas skelb
 
 5. Žvalgybos pareigūnų priedų už tarnybinį rangą ar kario laipsnį ir tarnybos stažą dydžius nustato Lietuvos Respublikos žvalgybos įstatymas.
 
-6. Specialiųjų tyrimų tarnybos pareigūnų darbo užmokestis susideda iš:
+6. Neteko galios nuo 2018-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
 
-1) pareiginės algos;
-
-2) priedo už tarnybinį rangą;
-
-3) priedo už ištarnautus Lietuvos valstybei metus;
-
-4) vienkartinės priemokos.
-
-Papildyta straipsnio dalimi:
-[Nr. XII-2137](../../pakeitimai/2015/XII-2137.md), 2015-12-08, paskelbta TAR 2015-12-16, i. k. 2015-19845
-
-7. Specialiųjų tyrimų tarnybos pareigūnų priedo už tarnybinį rangą dydį nustato Lietuvos Respublikos specialiųjų tyrimų tarnybos statutas.
+7. Neteko galios nuo 2018-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
 Papildyta straipsnio dalimi:
 [Nr. XII-2137](../../pakeitimai/2015/XII-2137.md), 2015-12-08, paskelbta TAR 2015-12-16, i. k. 2015-19845
 
@@ -469,34 +465,46 @@ IV. VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS
  14,5
 
  3.
- (neteko galios)
-
- 4.
  Lygių galimybių kontrolierius
  13
 
- 5.
+ 4.
  Vaiko teisių apsaugos kontrolierius
  13
 
- 6.
+ 5.
  Žurnalistų etikos inspektorius, akademinės etikos ir procedūrų kontrolierius
-   12
+ 12
 
-   7.
-   Seimo, Seimo Pirmininko, Respublikos Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos tarybos, Lietuvos radijo ir televizijos komisijos, Lietuvos kultūros tarybos, Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės kainų ir energetikos kontrolės komisijos, Vyriausiosios rinkimų komisijos ir Vyriausiosios tarnybinės etikos komisijos:
+ 6.
+ Seimo, Seimo Pirmininko, Respublikos Prezidento ar Ministro Pirmininko paskirtų institucijų – Konkurencijos tarybos, Lietuvos radijo ir televizijos komisijos, Lietuvos kultūros tarybos, Viešųjų pirkimų tarnybos, Ryšių reguliavimo tarnybos, Valstybinės kainų ir energetikos kontrolės komisijos ir Vyriausiosios tarnybinės etikos komisijos:
+
+ 6.1.
+ pirmininkai ar direktoriai
+ 12,3
+
+ 6.2.
+ pavaduotojai
+ 11
+
+ 6.3.
+ nariai
+ 9,5
+
+ 7.
+ Vyriausiosios rinkimų komisijos:
 
  7.1.
- pirmininkai ar direktoriai
-   12,3
+ pirmininkas
+ 15,5
 
  7.2.
  pavaduotojai
-   11
+ 14
 
  7.3.
  nariai
-   9,5
+ 12,3
 
  8.
  Seimo, Respublikos Prezidento, kitų pagal specialius įstatymus paskirtų valstybinių (nuolatinių) komisijų ir tarybų:
@@ -525,10 +533,10 @@ IV. VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS
  7
 
  10.
- Mokestinių ginčų komisijos prie Lietuvos Respublikos Vyriausybės, Vyriausiosios administracinių ginčų komisijos:
+ Mokestinių ginčų komisijos prie Lietuvos Respublikos Vyriausybės:
 
  10.1.
- pirmininkai
+ pirmininkas
  12
 
  10.2.
@@ -536,7 +544,19 @@ IV. VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS
  9,5
 
  11.
- (neteko galios)
+ Lietuvos administracinių ginčų komisijos:
+
+ 11.1.
+ pirmininkas
+ 12
+
+ 11.2.
+ pirmininko pavaduotojas ir pirmininko pavaduotojai teritoriniuose padaliniuose
+ 10,5
+
+ 11.3.
+ nariai ir jos teritorinių padalinių nariai
+ 9,5
 
  12.
  Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generalinis direktorius
@@ -589,98 +609,7 @@ V. ŽVALGYBOS PAREIGŪNŲ PAREIGINĖS ALGOS
  5
 
 VI. SPECIALIŲJŲ TYRIMŲ TARNYBOS PAREIGŪNŲ PAREIGINĖS ALGOS
-(Baziniais dydžiais)
-
- Eil. Nr.
- Pareigų pavadinimas
- Pareiginės algos koeficientas
-
- I  pakopa
- II pakopa
- III pakopa
- IV pakopa
- V pakopa
- VI pakopa
-
- 1.
- Direktorius
- 15,35
-
- 2.
- Direktoriaus pavaduotojas
- 14,61
-
- 3.
- Valdybos viršininkas
- 11,42
- 11,88
- 12,34
- 12,80
- 13,26
- 13,72
-
- 4.
- Valdybos viršininko pavaduotojas
- 10,72
- 11,15
- 11,58
- 12,01
- 12,44
- 12,87
-
- 5.
- Skyriaus viršininkas
- 10,47
- 10,87
- 11,27
- 11,67
- 12,07
- 12,47
-
- 6.
- Skyriaus viršininko pavaduotojas, poskyrio viršininkas
- 9,93
- 10,31
- 10,69
- 11,07
- 11,45
- 11,83
-
- 7.
- Vyriausiasis specialistas
- 9,55
- 9,89
- 10,23
- 10,57
- 10,93
- 11,29
-
- 8.
- Vyresnysis specialistas
- 8,27
- 8,56
- 8,85
- 9,14
- 9,43
- 9,74
-
- 9.
- Specialistas
- 7,00
- 7,25
- 7,50
- 7,75
- 8,00
- 8,25
-
- 10.
- Jaunesnysis specialistas
- 5,30
- 5,59
- 5,88
- 6,17
- 6,46
- 6,75
+VI skyrius netenka galios 2018-01-01
 
 Priedėlio pakeitimai:
 Nr. VIII-2057, 2000 10 17, Žin., 2000, Nr. 92-2887 (2000 10 31)
@@ -733,6 +662,8 @@ Priedo pakeitimai:
 [Nr. XII-1630](../../pakeitimai/2015/XII-1630.md), 2015-04-21, paskelbta TAR 2015-04-28, i. k. 2015-06452
 [Nr. XII-1764](../../pakeitimai/2015/XII-1764.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09300
 [Nr. XII-2137](../../pakeitimai/2015/XII-2137.md), 2015-12-08, paskelbta TAR 2015-12-16, i. k. 2015-19845
+[Nr. XIII-768](../../pakeitimai/2017/XIII-768.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18820
+[Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
 
 Pakeitimai:
 
@@ -1050,3 +981,13 @@ Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmok�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-819](../../pakeitimai/2017/XIII-819.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20023
 Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 3 straipsnio pakeitimo įstatymo Nr. XII-1807 2 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-768](../../pakeitimai/2017/XIII-768.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18820
+Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 priedėlio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
+Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 2, 3 straipsnių ir priedėlio pakeitimo įstatymas
