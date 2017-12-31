@@ -34,9 +34,10 @@ Straipsnio dalies pakeitimai:
 
 5. Pilietinis pasipriešinimas – Lietuvos Respublikos piliečių ir jų savaveiksmių darinių veikla priešinantis agresijai ir okupacijai.
 
-6. Valstybės gynybos civilinė ir karinė vadovybė – pagal Lietuvos Respublikos Konstituciją ir įstatymus išrinkti arba paskirti civiliai bei kariniai pareigūnai, turintys įgaliojimus vadovauti ginkluotųjų pajėgų karinėms operacijoms ir kitiems gynybos veiksmams: Respublikos Prezidentas, krašto apsaugos ministras, ginkluotųjų pajėgų (kariuomenės) vadas, Jungtinio štabo viršininkas, kariuomenės pajėgų rūšių vadai ir krašto apsaugos savanorių pajėgų vadas.
+6. Valstybės gynybos civilinė ir karinė vadovybė – pagal Lietuvos Respublikos Konstituciją ir įstatymus išrinkti arba paskirti civiliai bei kariniai pareigūnai, turintys įgaliojimus vadovauti ginkluotųjų pajėgų karinėms operacijoms ir kitiems gynybos veiksmams: Respublikos Prezidentas, krašto apsaugos ministras, ginkluotųjų pajėgų (kariuomenės) vadas, Gynybos štabo viršininkas, kariuomenės pajėgų rūšių vadai ir krašto apsaugos savanorių pajėgų vadas.
 Straipsnio dalies pakeitimai:
 [Nr. XI-823](../../pakeitimai/2010/XI-823.md), 2010-05-18, Žin., 2010, Nr. 63-3100 (2010-05-31), i. k. 1101010ISTA00XI-823
+[Nr. XIII-541](../../pakeitimai/2017/XIII-541.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11938
 
 7. Tautos pasipriešinimo vadovybė – dėl agresijos ar okupacijos negalint veikti pagal Lietuvos Respublikos Konstituciją sudarytoms valstybės valdžios institucijoms ir valstybės gynybos civilinei ir karinei vadovybei bei jos paskirtiems pareigūnams, besipriešinančios Tautos atstovų sudaryta institucija (institucijos), įgaliota vadovauti Tautos pasipriešinimui, remiantis Lietuvos Respublikos Konstitucijos ir įstatymų nuostatomis, taip pat šios institucijos (institucijų) įgaliota ginkluotųjų pajėgų vadovybė.
 
@@ -172,3 +173,8 @@ Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo N
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1442](../../pakeitimai/2014/XII-1442.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20782
 Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo Nr. VIII-1856 5 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-541](../../pakeitimai/2017/XIII-541.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11938
+Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo Nr. VIII-1856 2 straipsnio pakeitimo įstatymas
