@@ -1429,17 +1429,20 @@ AKADEMINĖ BENDRUOMENĖ
 
 5. Pareiginės algos koeficientai yra šie:
 
-1) instituto direktoriaus – 7,18–12,81;
+1) instituto direktoriaus – 8,62–15,37;
 
-2) instituto mokslinio sekretoriaus – 5,39–10,31;
+2) instituto mokslinio sekretoriaus – 6,47–12,37;
 
-3) vyriausiojo mokslo darbuotojo – 6,18–11,13;
+3) vyriausiojo mokslo darbuotojo – 7,42–13,36;
 
-4) vyresniojo mokslo darbuotojo – 5,39–8,65;
+4) vyresniojo mokslo darbuotojo – 6,47–10,38;
 
-5) mokslo darbuotojo, tyrėjo, mokslininko stažuotojo – 5,39–6,58;
+5) mokslo darbuotojo, tyrėjo, mokslininko stažuotojo – 6,47–7,9;
 
-6) jaunesniojo mokslo darbuotojo – 3,59–4,54.
+6) jaunesniojo mokslo darbuotojo – 4,31–5,45.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-969](../../pakeitimai/2017/XIII-969.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21727
 
 6. Instituto direktoriaus pavaduotojų pareiginės algos koeficientai nustatomi 10–20 procentų mažesni už jų instituto direktoriui nustatytą pareiginės algos koeficientą.
 
@@ -1933,3 +1936,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 75 ir 83 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-968](../../pakeitimai/2017/XIII-968.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21725
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 29 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-969](../../pakeitimai/2017/XIII-969.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21727
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pakeitimo įstatymas
