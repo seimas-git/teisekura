@@ -534,8 +534,6 @@ Skundai teikiami:
 
 1) dėl teritorinių muitinių ir specialiųjų muitinės įstaigų sprendimų ar jų nepriėmimo – Muitinės departamentui;
 
-2) dėl Muitinės departamento sprendimų ar jų nepriėmimo – Vyriausiajai administracinių ginčų komisijai arba administraciniam teismui.
-2 punkto redakcija nuo 2018-01-01:
 2) dėl Muitinės departamento sprendimų ar jų nepriėmimo – Lietuvos administracinių ginčų komisijai arba administraciniam teismui.
 
 32 straipsnis. Skundų pateikimo terminai
