@@ -331,7 +331,9 @@ TARNYBOS FINANSAVIMAS, MATERIALINIS APRŪPINIMAS IR VEIKLOS KONTROLĖ
 
 19 straipsnis. Tarnybos finansavimas
 
-1. Tarnyba finansuojama iš Lietuvos valstybės biudžeto. Tarnybos direktorius yra asignavimų valdytojas.
+1. Tarnyba finansuojama iš Lietuvos Respublikos valstybės biudžeto.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-810](../../pakeitimai/2017/XIII-810.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20004
 
 2. Tarnybai finansuoti gali būti naudojamos ir kitos teisės aktų nustatyta tvarka gautos lėšos.
 
@@ -429,3 +431,8 @@ Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo Nr. IX-8
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-436](../../pakeitimai/2017/XIII-436.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10252
 Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo Nr. IX-816 10 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-810](../../pakeitimai/2017/XIII-810.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20004
+Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymo Nr. IX-816 19 straipsnio pakeitimo įstatymas
