@@ -274,6 +274,10 @@ Tais atvejais, kai bauda paskirta už Administracinių teisės pažeidimų kodek
 Straipsnio dalies pakeitimai:
 [Nr. XII-2312](../../pakeitimai/2016/XII-2312.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10422
 
+8. Pagal vykdomuosius dokumentus, kai pagal Civilinio proceso kodeksą vykdymo procese valstybei atstovauja Valstybinė mokesčių inspekcija, laiku nesumokėtų valstybės naudai išieškotinų sumų įskaitymui iki vykdomųjų dokumentų pateikimo vykdyti Civilinio proceso kodekso nustatyta tvarka mutatis mutandis taikoma šio Įstatymo 87 straipsnio 1 dalis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-374](../../pakeitimai/2017/XIII-374.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09154
+
 Straipsnio pakeitimai:
 [Nr. XII-602](../../pakeitimai/2013/XII-602.md), 2013-11-19, Žin., 2013, Nr. 124-6281 (2013-12-05)
 
