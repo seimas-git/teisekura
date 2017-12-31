@@ -152,7 +152,9 @@ Papildyta straipsnio dalimi:
 
 12) Lietuvos banko valdybos pirmininko darbo kabinete;
 
-13) Lietuvos kariuomenės vado, Jungtinio štabo viršininko, kariuomenės pajėgų rūšių ir karinių dalinių vadų darbo kabinetuose;
+13) Lietuvos kariuomenės vado, Gynybos štabo viršininko, kariuomenės pajėgų rūšių ir karinių dalinių vadų darbo kabinetuose;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-542](../../pakeitimai/2017/XIII-542.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11939
 
 14) Lietuvos Respublikos diplomatinių atstovybių ir konsulinių įstaigų bei jų padalinių, specialiųjų misijų, esančių užsienio valstybėse, vadovų darbo kabinetuose.
 
@@ -459,3 +461,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1517](../../pakeitimai/2014/XII-1517.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21280
 Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstatymo Nr. I-130 4 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-542](../../pakeitimai/2017/XIII-542.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11939
+Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstatymo Nr. I-130 5 straipsnio pakeitimo įstatymas
