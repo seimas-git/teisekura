@@ -104,7 +104,11 @@ Straipsnio pakeitimai:
 
 6) žuvusių Lietuvos Respublikos nepriklausomybės gynėjų šeimos nariai, nukentėję nuo 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos;
 
-7) pasipriešinimo 1940–1990 metų okupacijoms dalyviai – kariai savanoriai, sukakę 70 metų ir vyresni.
+7) pasipriešinimo 1940–1990 metų okupacijoms dalyviai – kariai savanoriai, sukakę 70 metų ir vyresni;
+
+8) nuo 1939–1990 metų okupacijų nukentėję asmenys – politiniai kaliniai ir tremtiniai, buvę getų, koncentracijos ar kitokio tipo prievartinių stovyklų kaliniai, sukakę 70 metų ir vyresni.
+Papildyta straipsnio punktu:
+[Nr. XIII-853](../../pakeitimai/2017/XIII-853.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20336
 
 2. Teisę įsigyti vienkartinį arba terminuotą vardinį važiavimo tolimojo, vietinio (miesto ir priemiestinio) reguliaraus susisiekimo autobusais ir troleibusais, keleiviniais traukiniais, reguliaraus susisiekimo laivais ir keltais bilietą su 50 procentų nuolaida turi:
 
@@ -112,7 +116,9 @@ Straipsnio pakeitimai:
 
 2) pasipriešinimo 1940–1990 metų okupacijoms dalyviai – kariai savanoriai, jaunesni kaip 70 metų, ir laisvės kovų dalyviai;
 
-3) nuo 1939–1990 metų okupacijų nukentėję asmenys – politiniai kaliniai ir tremtiniai, buvę getų, koncentracijos ar kitokio tipo prievartinių stovyklų kaliniai;
+3) nuo 1939–1990 metų okupacijų nukentėję asmenys – politiniai kaliniai ir tremtiniai, buvę getų, koncentracijos ar kitokio tipo prievartinių stovyklų kaliniai, jaunesni kaip 70 metų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-853](../../pakeitimai/2017/XIII-853.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20336
 
 4) Lietuvos Respublikos nepriklausomybės gynėjai, nukentėję nuo 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos;
 
@@ -346,3 +352,8 @@ Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 1, 5 ir 6 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-619](../../pakeitimai/2017/XIII-619.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12574
 Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 1, 2 ir 5 straipsnių pakeitimo ir Įstatymo papildymo priedu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-853](../../pakeitimai/2017/XIII-853.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20336
+Lietuvos Respublikos transporto lengvatų istatymo Nr. VIII-1605 5 straipsnio pakeitimo įstatymas
