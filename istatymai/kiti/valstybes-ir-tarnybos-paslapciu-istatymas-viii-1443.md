@@ -103,7 +103,9 @@ Straipsnio dalies pakeitimai:
 
 4. Tarnybos paslaptį sudaranti informacija užsienio valstybėms, Europos Sąjungai ar tarptautinėms organizacijoms perduodama paslapčių subjekto vadovo ar jo įgalioto asmens sprendimu, kai tai būtina paslapčių subjekto funkcijoms atlikti.
 
-5. Perduodant įslaptintą informaciją strateginę reikšmę nacionaliniam saugumui turinčioms ar nacionaliniam saugumui užtikrinti svarbioms įmonėms, kurioms reikia susipažinti su įslaptinta informacija, tokią informaciją naudoti ar sukurti, mutatis mutandis taikomi šio įstatymo septintojo skirsnio reikalavimai.
+5. Perduodant įslaptintą informaciją nacionaliniam saugumui užtikrinti svarbioms įmonėms, kurioms reikia susipažinti su įslaptinta informacija, tokią informaciją naudoti ar sukurti, mutatis mutandis taikomi šio įstatymo septintojo skirsnio reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1013](../../pakeitimai/2018/XIII-1013.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01026
 
 ANTRASIS SKIRSNIS
 ĮSLAPTINTOS INFORMACIJOS ŽYMĖJIMAS, ĮSLAPTINIMAS, IŠSLAPTINIMAS
@@ -248,7 +250,9 @@ ANTRASIS SKIRSNIS
 
 21) tyrimo poligrafu išvada ir tyrimo metu padaryti garso ir (ar) vaizdo įrašai (išskyrus galutinę tyrimo išvadą);
 
-22) informacija apie Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatyme nurodytų strateginę reikšmę nacionaliniam saugumui turinčių įmonių privatizavimo sandorių sudarymą, jeigu tokios informacijos atskleidimas padarytų žalą valstybės ekonominiams ir politiniams interesams;
+22) informacija apie Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nurodytų nacionaliniam saugumui užtikrinti svarbių įmonių akcijų privatizavimo sandorių sudarymą, jeigu tokios informacijos atskleidimas padarytų žalą valstybės ekonominiams ir politiniams interesams;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1013](../../pakeitimai/2018/XIII-1013.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01026
 
 23) valstybės institucijų parengta informacija apie kandidato į Lietuvos Respublikos diplomatinius atstovus asmenines ir dalykines savybes, turinčias įtakos sprendimui dėl jo paskyrimo priimti;
 
@@ -1389,3 +1393,8 @@ Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
 Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 2, 13, 15, 16, 18, 19 ir 36 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1013](../../pakeitimai/2018/XIII-1013.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01026
+Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 4 ir 7 straipsnių pakeitimo įstatymas
