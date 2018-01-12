@@ -432,7 +432,9 @@ Nr. VIII-1962, 00.09.26, Žin., 2000, Nr.82-2479 (00.09.29)
 
 23 straipsnis. Uosto žemės nuomos tvarka
 
-1. Uosto direkcija uosto žemę gali išnuomoti tik viešosios procedūros tvarka, išskyrus atvejus, kai uosto žemė išnuomojama uosto žemėje veiklą vykdančioms strateginę reikšmę nacionaliniam saugumui turinčioms įmonėms, nuosavybės teise valdančioms statinius uosto žemėje ar patikėjimo teise valdančioms valstybės ar savivaldybės joms perduotus statinius uosto žemėje, tokių statinių tiesioginei paskirčiai, ar įmonėms, valdančioms ypatingą strateginę reikšmę ar strateginę reikšmę nacionaliniam saugumui turinčius įrenginius, esančius uosto žemėje, tokių įrenginių tiesioginei paskirčiai, kaip tai apibrėžta Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatyme.
+1. Uosto direkcija uosto žemę gali išnuomoti tik viešosios procedūros tvarka, išskyrus atvejus, kai uosto žemė išnuomojama uosto žemėje veiklą vykdančioms pirmos ir antros kategorijos nacionaliniam saugumui užtikrinti svarbioms įmonėms, nuosavybės teise valdančioms statinius uosto žemėje ar patikėjimo teise valdančioms valstybės ar savivaldybės joms perduotus statinius uosto žemėje, tokių statinių tiesioginei paskirčiai, ar įmonėms, valdančioms nacionaliniam saugumui užtikrinti svarbius įrenginius ir turtą, esančius uosto žemėje, tokių įrenginių ir turto tiesioginei paskirčiai, kaip tai apibrėžta Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1002](../../pakeitimai/2018/XIII-1002.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01015
 
 2. Uosto žemės nuomos sutarties formą, uosto žemės nuomos mokesčio apskaičiavimo tvarkos aprašą ir uosto žemės nuomos mokesčio dydžius Uosto direkcijos teikimu tvirtina Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija. Uosto žemės nuomos mokesčio apskaičiavimo tvarkos aprašas ir uosto žemės nuomos mokesčio dydžiai tvirtinami ne trumpesniam kaip 5 metų terminui. Uosto žemės nuomos mokesčio apskaičiavimo tvarkos apraše nustatoma, kad uosto žemės nuomos mokesčio dydis uosto žemės naudotojams gali būti didinamas arba mažinamas atsižvelgiant į uosto žemės naudotojo atliekamų krovos ar kitų darbų, susijusių su uosto funkcine paskirtimi, mastus (didėjant atliekamų krovos ar kitų darbų, susijusių su uosto funkcine paskirtimi, mastams, uosto žemės nuomos mokesčio dydis mažinamas, mažėjant – didinamas).
 
@@ -914,3 +916,8 @@ Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-759](../../pakeitimai/2017/XIII-759.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18811
 Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 12-1 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1002](../../pakeitimai/2018/XIII-1002.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01015
+Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 23 straipsnio pakeitimo įstatymas
