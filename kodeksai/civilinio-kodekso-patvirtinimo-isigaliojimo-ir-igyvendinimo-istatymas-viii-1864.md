@@ -2107,7 +2107,9 @@ BENDROSIOS NUOSTATOS
 
 2. Šios knygos II dalies normos taikomos atskiroms juridinių asmenų teisinėms formoms, išskyrus, jeigu šio kodekso normos numato kitaip.
 
-3. Juridinių asmenų, nurodytų Strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatyme, steigimą, valdymą, reorganizavimą, pertvarkymą ir likvidavimą šis kodeksas reglamentuoja tiek, kiek Strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymas nenumato kitaip.
+3. Juridinių asmenų, nurodytų Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, steigimą, valdymą, reorganizavimą, pertvarkymą ir likvidavimą šis kodeksas reglamentuoja tiek, kiek Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymas nenumato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-995](../pakeitimai/2018/XIII-995.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01007
 
 Straipsnio pakeitimai:
 [Nr. XI-372](../pakeitimai/2009/XI-372.md), 2009-07-21, Žin., 2009, Nr. 93-3965 (2009-08-04)(papildyta 3 dalimi)
@@ -19950,3 +19952,8 @@ Lietuvos Respublikos civilinio kodekso 1.74 ir 4.58 straipsnių pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-787](../pakeitimai/2017/XIII-241.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18850
 Lietuvos Respublikos civilinio kodekso 2.87 straipsnio pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-995](../pakeitimai/2018/XIII-995.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01007
+Lietuvos Respublikos civilinio kodekso 2.33 straipsnio pakeitimo įstatymas
