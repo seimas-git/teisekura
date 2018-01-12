@@ -178,9 +178,11 @@ Straipsnio dalies pakeitimai:
 [Nr. VIII-1558](../../pakeitimai/2000/VIII-1558.md), 2000-02-17, Žin., 2000, Nr. 20-495 (2000-03-08), i. k. 1001010ISTAIII-1558
 [Nr. IX-1665](../../pakeitimai/2003/IX-1665.md), 2003-07-01, Žin., 2003, Nr. 73-3345 (2003-07-23), i. k. 1031010ISTA0IX-1665
 
-3. Investicijos į svarbią strateginę reikšmę nacionaliniam saugumui turintį ūkio sektorių arba ypatingą strateginę ar strateginę reikšmę nacionaliniam saugumui turinčių įrenginių nacionaliniam saugumui svarbios apsaugos zonos teritorijoje leidžiamos tik įvertinus potencialaus dalyvio atitiktį nacionalinio saugumo interesams Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo nustatytais atvejais ir tvarka.
+3. Investicijos į nacionaliniam saugumui užtikrinti strategiškai svarbų ūkio sektorių arba nacionaliniam saugumui užtikrinti svarbių įmonių, įrenginių ir turto apsaugos zonos teritorijoje leidžiamos tik įvertinus investuotojo atitiktį nacionalinio saugumo interesams Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo nustatytais atvejais ir tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XII-1271](../../pakeitimai/2014/XII-1271.md), 2014-10-21, paskelbta TAR 2014-10-22, i. k. 2014-14494
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1001](../../pakeitimai/2018/XIII-1001.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01013
 
 4. Investuojant į steigiamą ūkio subjektą, kurio veikla pagal tą veiklos sritį reglamentuojančius įstatymus yra licencijuojama, ūkio subjektas savo veiklai privalo įsigyti licenciją įstatymų ir kitų teisės aktų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -535,7 +537,7 @@ Pripažinti netekusiu galios Lietuvos Respublikos užsienio kapitalo investicij�
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -643,3 +645,8 @@ Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 15-1 ir 15-2 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-444](../../pakeitimai/2017/XIII-444.md), 2017-06-15, paskelbta TAR 2017-06-27, i. k. 2017-10805
 Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 15-2 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1001](../../pakeitimai/2018/XIII-1001.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01013
+Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 8 straipsnio pakeitimo įstatymas
