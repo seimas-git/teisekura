@@ -282,7 +282,9 @@ Nepaprastosios padėties metu gali būti taikomos šios nepaprastosios priemonė
 
 1) valstybės rezervo naudojimas įstatymų nustatyta tvarka;
 
-2) strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių, valstybinės reikšmės ir rizikos objektų sustiprinta (ginkluota) apsauga;
+2) nacionaliniam saugumui užtikrinti svarbių įmonių, įrenginių ir turto, taip pat valstybinės reikšmės ir rizikos objektų sustiprinta (ginkluota) apsauga;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1005](../../pakeitimai/2018/XIII-1005.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01018
 
 3) valstybės sienos apsaugos sustiprinimas arba valstybės sienos priedanga;
 
@@ -361,7 +363,7 @@ Pasiūlyti Vyriausybei per 6 mėnesius nuo Įstatymo įsigaliojimo peržiūrėti
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -414,3 +416,8 @@ Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 6 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2442](../../pakeitimai/2016/XII-2442.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17529
 Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2 ir 28 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1005](../../pakeitimai/2018/XIII-1005.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01018
+Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 28 straipsnio pakeitimo įstatymas
