@@ -289,7 +289,9 @@ RADIOAKTYVIŲJŲ ATLIEKŲ TVARKYTOJAS
 
 2. Radioaktyviųjų atliekų tvarkytoju skiriamas juridinis asmuo, turintis pakankamus technologinius, finansinius ir vadybinius pajėgumus saugiai ir nepertraukiamai vykdyti radioaktyviųjų atliekų tvarkymo veiklą, taip pat užtikrinti kitų teisės aktuose nustatytų įpareigojimų radioaktyviųjų atliekų tvarkytojui tinkamą vykdymą. Reikalavimus radioaktyviųjų atliekų tvarkytojo technologiniams, finansiniams ir vadybiniams pajėgumams ir jų įvertinimo tvarką nustato Vyriausybė.
 
-3. Radioaktyviųjų atliekų tvarkytojas privalo atitikti įstatymų ir kitų teisės aktų nustatytus Lietuvos Respublikos nacionalinio saugumo interesus. Juridinio asmens, ketinančio vykdyti radioaktyviųjų atliekų tvarkytojo veiklą, atitiktis nacionalinio saugumo interesams vertinama Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatyme nustatyta tvarka ir sąlygomis.
+3. Radioaktyviųjų atliekų tvarkytojas privalo atitikti įstatymų ir kitų teisės aktų nustatytus Lietuvos Respublikos nacionalinio saugumo interesus. Juridinio asmens, ketinančio vykdyti radioaktyviųjų atliekų tvarkytojo veiklą, atitiktis nacionalinio saugumo interesams vertinama Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatyta tvarka ir sąlygomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1007](../../pakeitimai/2018/XIII-1007.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01020
 
 4. Radioaktyviųjų atliekų tvarkytojas, gavęs Valstybinės atominės energetikos saugos inspekcijos išduodamą licenciją eksploatuoti branduolinės energetikos objektą, Branduolinės saugos įstatymo nustatyta tvarka ir sąlygomis tampa radioaktyviųjų atliekų saugyklą ir (ar) radioaktyviųjų atliekų atliekyną eksploatuojančia organizacija.
 
@@ -528,3 +530,8 @@ Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-841](../../pakeitimai/2014/XII-841.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04866
 Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo Nr. VIII-1190 1, 2, 3, 4, 5, 7, 10 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 8-1 straipsniu įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1007](../../pakeitimai/2018/XIII-1007.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01020
+Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo Nr. VIII-1190 10 straipsnio pakeitimo įstatymas
