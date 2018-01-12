@@ -98,7 +98,9 @@ Projekto įgyvendinimo bendrovės dalyviais gali būti visi šie asmenys arba be
 
 3) strateginis partneris (strateginiai partneriai) ir (arba) jo (jų) kontroliuojamas asmuo (kontroliuojami asmenys);
 
-4) kiti asmenys, projekto įgyvendinimo bendrovės dalyvių sudarytoje (sudarytose) sutartyje (sutartyse) ir Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo bei kitų įstatymų ir kitų teisės aktų numatyta tvarka įsigiję dalį projekto įgyvendinimo bendrovės įstatiniame kapitale iš kitų projekto įgyvendinimo bendrovės dalyvių ar pasirašę naujai išleidžiamas projekto įgyvendinimo bendrovės akcijas.
+4) kiti asmenys, projekto įgyvendinimo bendrovės dalyvių sudarytoje (sudarytose) sutartyje (sutartyse) ir Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo bei kitų įstatymų ir kitų teisės aktų numatyta tvarka įsigiję projekto įgyvendinimo bendrovės akcijų iš kitų projekto įgyvendinimo bendrovės dalyvių ar pasirašę naujai išleidžiamas projekto įgyvendinimo bendrovės akcijas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-993](../../pakeitimai/2018/XIII-993.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01005
 
 6 straipsnis. Nacionalinis investuotojas
 
@@ -307,3 +309,8 @@ Lietuvos Respublikos atominės elektrinės įstatymo preambulės, 3, 6, 8, 10, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2084](../../pakeitimai/2012/XI-2084.md), 2012-06-21, Žin., 2012, Nr. 73-3779 (2012-06-28), i. k. 1121010ISTA0XI-2084
 Lietuvos Respublikos atominės elektrinės įstatymo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-993](../../pakeitimai/2018/XIII-993.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01005
+Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymo Nr. X-1231 5 straipsnio pakeitimo įstatymas
