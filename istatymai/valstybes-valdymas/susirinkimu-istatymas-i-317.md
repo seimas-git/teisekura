@@ -62,12 +62,13 @@ BENDROSIOS NUOSTATOS
 4 straipsnis. Susirinkimų laikas ir vieta
 
 1. Susirinkimai ar pavienio asmens akcija gali vykti viešosiose vietose, gyvenamųjų vietovių gatvėse, aikštėse, parkuose, skveruose ir bendrojo naudojimo pastatuose visomis savaitės dienomis nuo 8 iki 22 valandos. Suderinus susirinkimai gali būti organizuojami ir kitu paros metu, tačiau tik tose vietose, kuriose įrengtas stacionarus apšvietimas, ir netrikdant gyventojų poilsio.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1029](../../pakeitimai/2014/XII-1029.md), 2014-07-15, paskelbta TAR 2014-07-24, i. k. 2014-10480
 
-2. Neleidžiama organizuoti susirinkimų ar vykdyti pavienio asmens akcijos valstybės valdžios ir valdymo įstaigose, savivaldybių, policijos, areštinių, tardymo izoliatorių, bausmių vykdymo, sveikatos priežiūros, taip pat krašto apsaugos, Lietuvos Respublikos valstybės saugumo departamento sistemos, prokuratūros, teismų patalpose, Lietuvos banke ir kituose Lietuvos Respublikoje veikiančiuose bankuose, atominės energetikos, strateginę reikšmę nacionaliniam saugumui turinčiose įmonėse ir kitose nacionaliniam saugumui užtikrinti svarbiose įmonėse.
+2. Neleidžiama organizuoti susirinkimų ar vykdyti pavienio asmens akcijos valstybės valdžios ir valdymo įstaigose, savivaldybių, policijos, areštinių, tardymo izoliatorių, bausmių vykdymo, sveikatos priežiūros, taip pat krašto apsaugos, Lietuvos Respublikos valstybės saugumo departamento sistemos, prokuratūros, teismų patalpose, Lietuvos banke ir kituose Lietuvos Respublikoje veikiančiuose bankuose, nacionaliniam saugumui užtikrinti svarbiose įmonėse, taip pat branduolinės energetikos objektų apsaugos zonose.
 
-3. Susirinkimai ar pavienio asmens akcija prie Lietuvos Respublikos Seimo, Respublikos Prezidento kanceliarijos, Lietuvos Respublikos Vyriausybės ir teismų pastatų gali būti organizuojami ne arčiau kaip 75 metrai, o prie kitų valstybės valdžios ir valdymo įstaigų, užsienio diplomatinių atstovybių, savivaldybių, Lietuvos Respublikos valstybės saugumo departamento sistemos, policijos, prokuratūros, Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos Respublikos krašto apsaugos ministerijos įstaigų ir kitų krašto apsaugos sistemos objektų, strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir kitų nacionaliniam saugumui užtikrinti svarbių įmonių – ne arčiau kaip 25 metrai iki šių pastatų ir objektų. Visais atvejais užtikrinamas laisvas priėjimas ir privažiavimas prie šių pastatų ir objektų.
+3. Susirinkimai ar pavienio asmens akcija prie Lietuvos Respublikos Seimo, Respublikos Prezidento kanceliarijos, Lietuvos Respublikos Vyriausybės ir teismų pastatų gali būti organizuojami ne arčiau kaip 75 metrai, o prie kitų valstybės valdžios ir valdymo įstaigų, užsienio diplomatinių atstovybių, savivaldybių, Lietuvos Respublikos valstybės saugumo departamento sistemos, policijos, prokuratūros, Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos Respublikos krašto apsaugos ministerijos įstaigų ir kitų krašto apsaugos sistemos objektų, nacionaliniam saugumui užtikrinti svarbių įmonių, branduolinės energetikos objektų apsaugos zonų – ne arčiau kaip 25 metrai iki šių pastatų, objektų ir apsaugos zonų. Visais atvejais užtikrinamas laisvas priėjimas ir privažiavimas prie šių pastatų, objektų ir apsaugos zonų.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1008](../../pakeitimai/2018/XIII-1008.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01021
 
 5 straipsnis. Susirinkimo metu draudžiami veiksmai
 
@@ -194,7 +195,7 @@ Susirinkimo organizatoriai, jų įgalioti asmenys ir dalyviai ar pavienis asmuo,
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -216,4 +217,9 @@ Lietuvos Respublikos susirinkimų įstatymo pakeitimo įstatymas
 4.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1029](../../pakeitimai/2014/XII-1029.md), 2014-07-15, paskelbta TAR 2014-07-24, i. k. 2014-10480
+Lietuvos Respublikos susirinkimų įstatymo Nr. I-317 4 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1008](../../pakeitimai/2018/XIII-1008.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01021
 Lietuvos Respublikos susirinkimų įstatymo Nr. I-317 4 straipsnio pakeitimo įstatymas
