@@ -496,7 +496,7 @@ Straipsnio dalies pakeitimai:
 
 6) teikia pasiūlymus dėl tarpinstitucinės ir tarpžinybinės veiklos suderinamumo mokslo, studijų ir inovacijų politikos srityse;
 
-7) rengia ir viešai skelbia savo veiklos metines ataskaitas.
+7) rengia ir viešai skelbia savo veiklos metines ataskaitas;
 
 4. Mokslo ir studijų stebėsenos ir analizės centro kolegialus patariamasis organas yra taryba, tarybos tikslas – patarti Mokslo ir studijų stebėsenos ir analizės centro direktoriui. Taryba veikia visuomeniniais pagrindais. Mokslo ir studijų stebėsenos ir analizės centro tarybą sudaro 7 nariai: vieną narį skiria Seimo Švietimo ir mokslo komitetas, 3 narius – Vyriausybė, vieną – Lietuvos pramonininkų konfederacija, vieną – Lietuvos universitetų rektorių konferencija (konferencijos), vieną – Lietuvos kolegijų direktorių konferencija (konferencijos). Taryba sudaroma 5 metams, o tarybos kadencija pradedama skaičiuoti nuo tada, kai savininko teises ir pareigas įgyvendinanti institucija paskelbia tarybos sudėtį.
 Straipsnio dalies pakeitimai:
@@ -1003,7 +1003,9 @@ MOKSLO IR (ARBA) MENO IR STUDIJŲ VEIKLA
 
 4. Aukštoji mokykla negali vykdyti neakredituotos studijų krypties studijų. Kai yra pagal tokią studijų kryptį studijuojančių studentų, švietimo ir mokslo ministras nustato tolesnes jų studijų galimybes.
 
-5. Valstybinių aukštųjų mokyklų studijų programos turi būti vertinamos ir akredituojamos atsižvelgus į valstybės ūkinės, socialinės, kultūrinės plėtros poreikius ir ateities raidos perspektyvą. Studijų išorinio vertinimo ir akreditavimo tvarkos aprašą, vertinamąsias sritis ir rodiklius tvirtina švietimo ir mokslo ministras.
+5. Valstybinių aukštųjų mokyklų studijos turi būti vertinamos ir akredituojamos atsižvelgus į valstybės ūkinės, socialinės, kultūrinės plėtros poreikius ir ateities raidos perspektyvą. Studijų išorinio vertinimo ir akreditavimo tvarkos aprašą, vertinamąsias sritis ir rodiklius tvirtina švietimo ir mokslo ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-989](../../pakeitimai/2018/XIII-891.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01003
 
 6. Aukštųjų mokyklų studijų programos registruojamos Studijų, mokymo programų ir kvalifikacijų registre Vyriausybės nustatyta tvarka.
 
@@ -1941,3 +1943,13 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 29 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-969](../../pakeitimai/2017/XIII-969.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21727
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-891](../../pakeitimai/2018/XIII-891.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21317
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 19 ir 21 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-989](../../pakeitimai/2018/XIII-891.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01003
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 48 straipsnio pakeitimo įstatymas
