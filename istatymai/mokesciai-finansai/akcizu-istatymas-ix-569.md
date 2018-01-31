@@ -1167,7 +1167,9 @@ Straipsnio pakeitimai:
 
 4) buitiniams gamtinių dujų vartotojams, kaip jie apibrėžti Gamtinių dujų įstatyme, taip pat asmenims, kurie pagal Labdaros ir paramos įstatymą turi paramos gavėjo statusą, tiekiamos gamtinės dujos;
 
-5) gamtinės dujos, naudojamos technologinėms reikmėms gamtinių dujų perdavimo ir skirstymo tinkluose ir gamtinių dujų skystinimo proceso metu;
+5) gamtinės dujos, naudojamos technologinėms reikmėms gamtinių dujų perdavimo ir skirstymo tinkluose ir gamtinių dujų skystinimo bei suskystintų gamtinių dujų pakartotinio dujinimo procesų metu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-711](../../pakeitimai/2017/XIII-711.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18146
 
 6) gamtinės dujos, naudojamos mišriai šilumos ir elektros energijos gamybai.
 
@@ -1566,5 +1568,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30 ir 31 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 30, 31, 37, 58-1, 59 straipsnių pakeitimo ir 53 straipsnio pripažinimo netekusiu galios įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-711](../../pakeitimai/2017/XIII-711.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18146
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 58-1 straipsnio pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
