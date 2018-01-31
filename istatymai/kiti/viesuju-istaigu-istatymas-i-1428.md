@@ -14,7 +14,9 @@ Vilnius
 
 1. Šis Įstatymas reglamentuoja viešųjų įstaigų steigimą, valdymą, veiklą, reorganizavimą, pertvarkymą ir likvidavimą.
 
-2. Šio Įstatymo nuostatos valstybinėms mokslo ir studijų institucijoms, kurių teisinė forma yra viešoji įstaiga, taikomos tiek, kiek jos neprieštarauja Lietuvos Respublikos mokslo ir studijų įstatymui.
+2. Šio Įstatymo nuostatos valstybinėms mokslo ir studijų institucijoms, kurių teisinė forma yra viešoji įstaiga, taip pat profesinio mokymo įstaigoms, kurių teisinė forma yra viešoji įstaiga, taikomos tiek, kiek jos neprieštarauja Lietuvos Respublikos mokslo ir studijų įstatymui arba atitinkamai Lietuvos Respublikos profesinio mokymo įstatymui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-892](../../pakeitimai/2017/XIII-892.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21321
 
 Straipsnio pakeitimai:
 [Nr. XI-243](../../pakeitimai/2009/XI-243.md), 2009-04-30, Žin., 2009, Nr. 54-2141 (2009-05-12)
@@ -659,3 +661,8 @@ Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 papildymo 8-1 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-489](../../pakeitimai/2017/XIII-489.md), 2017-06-22, paskelbta TAR 2017-06-29, i. k. 2017-11076
 Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 11 ir 12 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-892](../../pakeitimai/2017/XIII-892.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21321
+Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 1 straipsnio pakeitimo įstatymas
