@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 42-1192, i. k. 1001010ISTAIII-1666
 
-TAR pastaba. Iki įstatymo Nr. XIII-593 įsigaliojimo (2018-01-01) neterminuotai paskirti Valstybės sienos apsaugos tarnybos rinktinių vadai ir jų pavaduotojai, užkardų vadai ir jų pavaduotojai toliau eina pareigas, kurioms pagal šio įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo 25 straipsnį taikoma rotacija, ir jiems nuo šio įstatymo įsigaliojimo dienos nustatomas penkerių metų laikotarpis eiti pareigas, kurioms taikoma rotacija.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-593](../../pakeitimai/2017/XIII-593.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12168
-Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 pakeitimo įstatymas
-
 Nauja redakcija nuo 2018-01-01:
 [Nr. XIII-593](../../pakeitimai/2017/XIII-593.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12168
 
@@ -531,7 +526,9 @@ Valstybės sienos apsaugos tarnyba automatizuotu būdu kaupia ir tvarko duomenis
 
 13) vykdo Lietuvos Respublikos branduolinės energijos įstatymo nustatyta tvarka pavestų saugoti objektų fizinę apsaugą;
 
-14) organizuoja ir vykdo Valstybės sienos apsaugos tarnybos orlaivių skrydžius, Vyriausybės nustatyta tvarka bei valstybės ir savivaldybių institucijų ir įstaigų prašymu pagal sudarytas bendradarbiavimo sutartis naudoja Valstybės sienos apsaugos tarnybos orlaivius atliekant paieškos ir gelbėjimo darbus, teikiant medicinos pagalbą, gabenant donorų organus ir audinius, vykdant Lietuvos Respublikos strateginę ar svarbią reikšmę Lietuvos Respublikos nacionaliniam saugumui turinčių įmonių ir įrenginių fizinę saugą, atliekant valstybinius geodezijos ir kartografijos darbus, padedant valstybės ir savivaldybių institucijoms ir įstaigoms įgyvendinti priskirtas funkcijas;
+14) organizuoja ir vykdo Valstybės sienos apsaugos tarnybos orlaivių skrydžius, Vyriausybės nustatyta tvarka bei valstybės ir savivaldybių institucijų ir įstaigų prašymu pagal sudarytas bendradarbiavimo sutartis naudoja Valstybės sienos apsaugos tarnybos orlaivius atliekant paieškos ir gelbėjimo darbus, teikiant medicinos pagalbą, gabenant donorų organus ir audinius, vykdant Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių įmonių, įrenginių ir turto ar jų teritorijų fizinę saugą, atliekant valstybinius geodezijos ir kartografijos darbus, padedant valstybės ir savivaldybių institucijoms ir įstaigoms įgyvendinti priskirtas funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1016](../../pakeitimai/2018/XIII-1016.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01029
 
 15) rengia Valstybės sienos apsaugos tarnybos pareigūnus pagal Vyriausybės ar jos įgaliotos institucijos tvirtinamas profesinio mokymo programas ir organizuoja bei nuolat tobulina Valstybės sienos apsaugos tarnybos pareigūnų kvalifikaciją.
 
@@ -728,7 +725,9 @@ PRIEVARTOS NAUDOJIMAS
 
 1) atremdamas ginkluotą įsiveržimą į Lietuvos Respublikos teritoriją;
 
-2) atremdamas ginkluotus užsienio valstybių diplomatinių ir tarptautinių organizacijų atstovybių ir jų teritorijų, užsienio valstybių konsulinių įstaigų ir jų teritorijų bei šių institucijų vadovų rezidencijų ir jų teritorijų, Lietuvos Respublikos valstybės ar savivaldybių institucijų ar įstaigų ar jų teritorijų, strateginę ar svarbią reikšmę Lietuvos Respublikos nacionaliniam saugumui turinčių įmonių ar jų teritorijų ir ypatingą strateginę reikšmę ar strateginę reikšmę Lietuvos Respublikos nacionaliniam saugumui turinčių įrenginių ar jų teritorijų užpuolimus, šiuos užimtus objektus išlaisvindamas;
+2) atremdamas ginkluotus užsienio valstybių diplomatinių ir tarptautinių organizacijų atstovybių ir jų teritorijų, užsienio valstybių konsulinių įstaigų ir jų teritorijų bei šių institucijų vadovų rezidencijų ir jų teritorijų, Lietuvos Respublikos valstybės ar savivaldybių institucijų ar įstaigų ar jų teritorijų, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių įmonių ar jų teritorijų ir Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių įrenginių ir turto ar jų teritorijų užpuolimus, šiuos užimtus objektus išlaisvindamas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1016](../../pakeitimai/2018/XIII-1016.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01029
 
 3) gindamasis ar gindamas kitą asmenį nuo pradėto ar tiesiogiai gresiančio pavojingo gyvybei ar sveikatai nusikalstamo kėsinimosi;
 
@@ -817,3 +816,8 @@ Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo 17 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-593](../../pakeitimai/2017/XIII-593.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12168
 Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1016](../../pakeitimai/2018/XIII-1016.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01029
+Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 pakeitimo įstatymo Nr. XIII-593 1 straipsnio pakeitimo įstatymas
