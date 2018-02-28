@@ -237,7 +237,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 1) įstatyme dėl naujos branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko, ar neenergetinio branduolinio reaktoriaus statybos nustatytų reikalavimų įvykdymą;
 
-2) branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko, ar neenergetinio branduolinio reaktoriaus projektuose dalyvaujančių asmenų atitiktį nacionalinio saugumo interesams ir nacionalinio saugumo interesus užtikrinančių specialiųjų saugumo priemonių įvykdymą Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatyme ir (ar) kituose įstatymuose nustatyta tvarka ir sąlygomis;
+2) branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko, ar neenergetinio branduolinio reaktoriaus projektuose dalyvaujančių asmenų atitiktį nacionalinio saugumo interesams Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-994](../../pakeitimai/2018/XIII-994.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01006
 
 3) gamtinių išteklių naudojimo branduolinės energetikos objekto statybos ir (ar) eksploatavimo reikmėms pagrindines charakteristikas ir poveikį aplinkai;
 
@@ -1147,3 +1149,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 7, 15, 17, 21,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-658](../../pakeitimai/2017/XIII-287--2017-11-01.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16017
 Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 2, 7, 15, 16, 19, 20, 22, 23, 24, 25, 29, 30, 33, 34, 35, 36, 50 straipsnių pakeitimo ir Įstatymo papildymo 50-1 straipsniu įstatymo Nr. XIII-287 7 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-994](../../pakeitimai/2018/XIII-994.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01006
+Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 7 straipsnio pakeitimo įstatymas
