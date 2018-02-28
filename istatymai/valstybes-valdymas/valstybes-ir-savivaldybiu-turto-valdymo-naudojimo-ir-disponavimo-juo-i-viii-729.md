@@ -569,7 +569,9 @@ Straipsnio dalies pakeitimai:
 
 1) investavus bus įvykdyti iš tarptautinių sutarčių atsirandantys Lietuvos Respublikos įsipareigojimai;
 
-2) investuojama į nacionaliniam saugumui užtikrinti strateginę ir svarbią reikšmę turinčias įmones ir (ar) įrenginius, vadovaujantis Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymu ir kitais nacionalinio saugumo tikslus įgyvendinančiais teisės aktais, kuriais inter alia užtikrinama reikiama sprendžiamoji valstybės galia;
+2) investuojama į nacionaliniam saugumui užtikrinti svarbias įmones, nurodytas Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1012](../../pakeitimai/2018/XIII-1012.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01025
 
 3) investuojant skatinamas Lietuvos ekonomikos augimas, stiprinamas ekonominis savarankiškumas ir (ar) tarptautinis konkurencingumas;
 
@@ -911,3 +913,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-294](../../pakeitimai/2017/XIII-294.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06972
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 23 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1012](../../pakeitimai/2018/XIII-1012.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01025
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 22 straipsnio pakeitimo įstatymas
