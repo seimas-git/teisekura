@@ -858,7 +858,9 @@ DEŠIMTASIS SKIRSNIS
 
 32 straipsnis. Šilumos kainodara
 
-1. Šilumos kainos yra vienanarės arba dvinarės. Šilumos vartotojas moka už suvartotą šilumos energiją pagal šio straipsnio 5, 6 ir 7 dalyse nurodyta tvarka nustatytą vienanarę arba dvinarę kainą pasirinktinai.
+1. Šilumos kainos yra vienanarės arba dvinarės. Šilumos vartotojas moka už suvartotą šilumos energiją pagal šio straipsnio 5, 6 ir 7 dalyse nurodyta tvarka nustatytą vienanarę arba dvinarę kainą pasirinktinai. Jeigu pastato šildymo ir (ar) karšto vandens sistema yra mišri (kombinuota), naudojanti centralizuotai pagamintą šilumą ir alternatyvią energiją ar kuro rūšį, vartotojai už šilumos perdavimo tinklu jiems tiekiamą šilumos energiją privalo atsiskaityti pagal dvinarę šilumos kainą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
 
 2. Šilumos ir (ar) karšto vandens kainos grindžiamos tiekėjo būtinomis (valstybės normuojamomis) šilumos ar karšto vandens ruošimo (pirkimo), perdavimo, įvadinių atsiskaitomųjų šilumos ir (ar) karšto vandens apskaitos prietaisų įrengimo, priežiūros ir patikros, sąskaitų (mokėjimo pranešimų) už šilumą ir (ar) karštą vandenį parengimo ir pateikimo vartotojams bei apskaitos sąnaudomis. Turto nuomos mokesčiai ir kitos sąnaudos, nesusiję su šilumos ir (ar) karšto vandens tiekimo veikla, negali būti įtraukiami į šilumos ar karšto vandens kainas. Į šilumos ar karšto vandens kainas negali būti įtraukiamos jokios sąnaudos, susijusios su pastatų vidaus šildymo (įskaitant ir šilumos punktus) ir karšto vandens sistemomis. Apyvartinių taršos leidimų prekybos pajamos ar sąnaudos įvertinamos skaičiuojant šilumos kainas Šilumos kainų nustatymo metodikoje nustatyta tvarka.
 
