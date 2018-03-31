@@ -381,7 +381,9 @@ DRAUDĖJŲ, APDRAUSTŲJŲ ASMENŲ, SOCIALINIO DRAUDIMO IŠMOKŲ IR KITŲ IŠMOK�
 
 3) draudėjo socialinio draudimo įmokų, baudų, delspinigių, palūkanų skola;
 
-4) draudėjo, kurio apdraustųjų asmenų skaičius yra didesnis negu 3, apdraustiesiems asmenims apskaičiuotų pajamų, nuo kurių turi būti priskaičiuotos socialinio draudimo įmokos, vidurkis;
+4) draudėjo, kurio apdraustųjų asmenų skaičius yra didesnis negu 3, apdraustiesiems asmenims apskaičiuotų pajamų, nuo kurių turi būti priskaičiuotos socialinio draudimo įmokos, vidurkis. Draudėjo, kurio apdraustųjų asmenų skaičius yra didesnis negu 20, apdraustiesiems asmenims apskaičiuotų pajamų, nuo kurių turi būti priskaičiuotos socialinio draudimo įmokos, mediana, standartinis nuokrypis, 25 procentų kvantilis ir 75 procentų kvantilis;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-824](../../pakeitimai/2017/XIII-824.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20048
 
 5) draudėjo, kurio apdraustųjų asmenų skaičius yra didesnis negu 3, priskaičiuotų socialinio draudimo įmokų suma.
 
