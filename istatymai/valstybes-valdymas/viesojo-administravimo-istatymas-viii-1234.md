@@ -549,7 +549,9 @@ Straipsnio naikinimas:
 
 1. Dokumentų ir informacijos, reikalingų administracinės procedūros sprendimui priimti, reikalavimas iš asmenų, dėl kurių pradėta administracinė procedūra, turi būti teisėtas ir motyvuotas.
 
-2. Viešojo administravimo subjektas gali reikalauti tik tų dokumentų ir informacijos, kurių nėra valstybės registruose ar kitose valstybės ar savivaldybių informacinėse sistemose, išskyrus atvejus, kai tokius dokumentus ir informaciją privaloma pateikti pagal įstatymus.
+2. Viešojo administravimo subjektas gali reikalauti tik tų dokumentų ir informacijos, kurių nėra valstybės registruose ar kitose valstybės informacinėse sistemose. Viešojo administravimo subjekto reikalavimas pateikti dokumentus ir informaciją, kurie yra valstybės registruose ar kitose valstybės informacinėse sistemose, laikomas biurokratizmu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-733](../../pakeitimai/2017/XIII-733.md), 2017-11-16, paskelbta TAR 2017-11-23, i. k. 2017-18516
 
 3. Dokumentams ir informacijai pateikti turi būti nustatytas konkretus terminas. Pakartotinai reikalauti dokumentų ir informacijos iš asmenų, dėl kurių pradėta administracinė procedūra, galima tik išimtiniais atvejais ir tinkamai motyvuojant šių dokumentų ir informacijos būtinumą.
 
@@ -1044,3 +1046,8 @@ Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 1, 2, 3, 14
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-392](../../pakeitimai/2017/XIII-392.md), 2017-06-01, paskelbta TAR 2017-06-07, i. k. 2017-09671
 Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 2 ir 36-4 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-733](../../pakeitimai/2017/XIII-733.md), 2017-11-16, paskelbta TAR 2017-11-23, i. k. 2017-18516
+Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 26 straipsnio pakeitimo įstatymas
