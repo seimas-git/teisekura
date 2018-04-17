@@ -1082,7 +1082,9 @@ Priežiūros institucija nustato priemones, kurios skatintų pranešti jai apie 
 
 7) laikinai sustabdyti (apriboti) centrinės kredito unijos nario balsavimo teisę;
 
-8) laikinai apriboti teisę disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose kredito įstaigose, ir kitu turtu;
+8) laikinai apriboti teisę disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose kredito, mokėjimo ir elektroninių pinigų įstaigose, ir kitu turtu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1099](../../pakeitimai/2018/XIII-1099.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06740
 
 9) atšaukti išduotą licenciją ar laikinai sustabdyti jos galiojimą tol, kol egzistuoja pagrindas licenciją sustabdyti; išnykus licencijos sustabdymo pagrindui, priežiūros institucija nedelsdama, bet ne vėliau kaip per 5 darbo dienas nuo tada, kai įsitikino, kad pagrindas išnyko, atnaujina licencijos galiojimą;
 
@@ -1166,11 +1168,14 @@ Centrinės kredito unijos veiklos apribojimui (moratoriumui) mutatis mutandis ta
 
 60 straipsnis. Laikinas teisės disponuoti lėšomis ir kitu turtu apribojimas
 
-1. Priežiūros institucijai nusprendus taikyti šio įstatymo 54 straipsnio 1 dalies 8 punkte nurodytą poveikio priemonę, centrinė kredito unija neturi teisės disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose kredito įstaigose, ir kitu turtu, kurie nurodyti priežiūros institucijos sprendime.
+1. Priežiūros institucijai nusprendus taikyti šio įstatymo 54 straipsnio 1 dalies 8 punkte nurodytą poveikio priemonę, centrinė kredito unija neturi teisės disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose kredito, mokėjimo ir elektroninių pinigų įstaigose, ir kitu turtu, kurie nurodyti priežiūros institucijos sprendime.
 
-2. Priežiūros institucija turi teisę laikinai apriboti teisę disponuoti visomis lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose kredito įstaigose, ir visu kitu turtu ar lėšų ir kito turto dalimi.
+2. Priežiūros institucija turi teisę laikinai apriboti teisę disponuoti visomis lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose kredito, mokėjimo ir elektroninių pinigų įstaigose, ir visu kitu turtu ar lėšų ir kito turto dalimi.
 
-3. Priežiūros institucijos sprendimas laikinai apriboti teisę disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose Lietuvos Respublikoje įsteigtose kredito įstaigose, ir kitu Lietuvos Respublikos teritorijoje esančiu turtu laikomas turto arešto aktu ir teisės aktų nustatytais atvejais ir tvarka registruojamas Turto arešto aktų registre. Priežiūros institucijos sprendime turi būti nurodyti duomenys, reikalingi priežiūros institucijos sprendimui įregistruoti Turto arešto aktų registre. Turto arešto aktų registrą reglamentuojančių teisės aktų nustatytais atvejais priežiūros institucijos sprendimas gali būti laikinai įregistruotas Turto arešto aktų registre.
+3. Priežiūros institucijos sprendimas laikinai apriboti teisę disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke ir kitose Lietuvos Respublikoje įsteigtose kredito, mokėjimo ir elektroninių pinigų įstaigose, ir kitu Lietuvos Respublikos teritorijoje esančiu turtu laikomas turto arešto aktu ir teisės aktų nustatytais atvejais ir tvarka registruojamas Turto arešto aktų registre. Priežiūros institucijos sprendime turi būti nurodyti duomenys, reikalingi priežiūros institucijos sprendimui įregistruoti Turto arešto aktų registre. Turto arešto aktų registrą reglamentuojančių teisės aktų nustatytais atvejais priežiūros institucijos sprendimas gali būti laikinai įregistruotas Turto arešto aktų registre.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1099](../../pakeitimai/2018/XIII-1099.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06740
 
 DEŠIMTASIS SKIRSNIS
 CENTRINĖS KREDITO UNIJOS PABAIGA
@@ -1470,3 +1475,8 @@ Lietuvos Respublikos Centrinės kredito unijos įstatymo Nr. VIII-1682 pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-577](../../pakeitimai/2017/XIII-577.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12078
 Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 55 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1099](../../pakeitimai/2018/XIII-1099.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06740
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 40, 54 ir 60 straipsnių pakeitimo įstatymas
