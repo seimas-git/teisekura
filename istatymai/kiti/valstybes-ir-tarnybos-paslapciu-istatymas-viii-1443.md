@@ -262,7 +262,11 @@ Straipsnio punkto pakeitimai:
 
 26) informacija, susijusi su prašymo suteikti prieglobstį pateikimu ir nagrinėjimu;
 
-27) tarnybos paslaptį sudarančios informacijos apsaugai naudojami kodinių užraktų ir elektroninių įeigos kontrolės sistemų kodai.
+27) tarnybos paslaptį sudarančios informacijos apsaugai naudojami kodinių užraktų ir elektroninių įeigos kontrolės sistemų kodai;
+
+28) suvestiniai detalūs duomenys apie ypatingos svarbos informacinę infrastruktūrą ir jos valdytojus.
+Papildyta straipsnio punktu:
+[Nr. XIII-1104](../../pakeitimai/2018/XIII-1104.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06742
 
 3. Įslaptinta informacija, išvardyta šio straipsnio 1 dalyje, įslaptintą informaciją rengiančio paslapčių subjekto vadovo ar jo įgalioto asmens sprendimu gali būti įslaptinama kaip tarnybos paslaptis, jeigu pagal savo turinį ir galimos žalos, kurią patirtų valstybė ją neteisėtai atskleidus ar praradus, dydį tokia informacija nereikalauja aukštesnio apsaugos lygio.
 
@@ -1398,3 +1402,8 @@ Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1013](../../pakeitimai/2018/XIII-1013.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01026
 Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 4 ir 7 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1104](../../pakeitimai/2018/XIII-1104.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06742
+Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 7 straipsnio pakeitimo įstatymas
