@@ -2150,6 +2150,21 @@ Papildyta straipsniu:
 Papildyta straipsniu:
 [Nr. XIII-1107](../../pakeitimai/2018/XIII-1107.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06971
 
+904 straipsnis. Pareiga valdyti investavimo kryptis geriausiomis sąlygomis
+
+1. Draudikas, įgyvendindamas investavimo krypties valdymo funkciją, turi efektyviai valdyti investavimo kryptis, kad būtų pasiektas geriausias rezultatas draudėjui, apdraustajam arba naudos gavėjui. Draudikas neturi teisės imti mokesčio už investavimo krypties valdymą, jeigu ši paslauga nėra teikiama.
+
+2. Draudikas, vykdydamas šio straipsnio 1 dalyje nurodytą pareigą, turi nustatyti ir įgyvendinti investavimo krypčių valdymo politiką, pagal kurią draudėjų pasirinktos investavimo kryptys būtų valdomos draudėjams, apdraustiesiems arba naudos gavėjams geriausiomis sąlygomis.
+
+3. Draudikas privalo užtikrinti, kad nustatyta investavimo krypčių valdymo politika ir visi esminiai jos pakeitimai būtų viešai paskelbti draudiko interneto svetainėje ar draudėjai apie juos būtų informuoti individualiai.
+
+4. Draudikas privalo nuolat stebėti ir analizuoti, ar investavimo krypčių valdymo politika veiksminga, o nustatęs jos trūkumų – nedelsdamas juos ištaisyti. Draudikas privalo peržiūrėti investavimo krypčių valdymo politiką ne rečiau kaip kartą per metus ir kiekvieną kartą, kai įvyksta pasikeitimas, galintis paveikti draudiko gebėjimą pasiekti draudėjui, apdraustajam arba naudos gavėjui geriausią rezultatą.
+
+5. Draudikas privalo veikti taip, kad bet kuriuo metu galėtų įrodyti, kad draudėjo pasirinkta investavimo kryptis buvo valdoma laikantis investavimo krypčių valdymo politikos.
+
+Papildyta straipsniu:
+[Nr. XIII-1107](../../pakeitimai/2018/XIII-1107.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06971
+
 91 straipsnis. Draudimo sutarčių skirstymas
 
 1. Atsižvelgiant į draudimo šakas, draudimo sutartys gali būti skirstomos į gyvybės draudimo ir ne gyvybės draudimo sutartis. Ne gyvybės draudimo sutartims priskiriamos turto draudimo, civilinės atsakomybės draudimo ir sveikatos draudimo sutartys.
@@ -2423,6 +2438,15 @@ GYVYBĖS DRAUDIMO YPATUMAI
 
 5. Sudarant Civilinio kodekso 6.289 straipsnio 2 dalyje nurodytą draudimo sutartį, likviduojamas juridinis asmuo draudikui sumoka sutartą draudimo įmoką, o draudikas įsipareigoja mokėti periodines draudimo išmokas naudos gavėjui – asmeniui, kuriam likviduojamas juridinis asmuo įpareigotas atlyginti dėl fizinio asmens sveikatos sužalojimo ar gyvybės atėmimo atsiradusią žalą.
 
+1151 straipsnis. Draudimo sutarties mokesčių, skirtų draudiko patiriamoms įsigijimo ir kitoms sąnaudoms, susijusioms su draudimo sutarčių sudarymu, padengti, išskaičiavimas
+
+1. Draudimo sutarties, susijusios su kapitalo kaupimu, mokesčius, skirtus draudiko patiriamoms įsigijimo ir kitoms sąnaudoms, susijusioms su draudimo sutarties sudarymu, padengti, draudikas privalo lygiomis dalimis išdėstyti ir išskaičiuoti iš mokamų draudimo įmokų per ne trumpesnį negu 3 metų laikotarpį nuo draudimo sutarties sudarymo arba per visą draudimo sutarties galiojimo laikotarpį, jei draudimo sutarties galiojimo laikotarpis trumpesnis negu 3 metai.
+
+2. Šio straipsnio 1 dalis taikoma draudimo sutartims, pagal kurias draudimo įmokos mokamos periodiškai, ir netaikoma, kai draudėjo mokamos įmokos yra vienkartinės.
+
+Papildyta straipsniu:
+[Nr. XIII-1107](../../pakeitimai/2018/XIII-1107.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06971
+
 116 straipsnis. Informacija gyvybės draudimo sutarties draudėjui
 
 1. Prieš sudarydamas gyvybės draudimo sutartį, draudikas arba draudimo tarpininkas privalo raštu pateikti draudėjui šio įstatymo 93 straipsnio 2 dalies 1–5 punktuose nurodytą informaciją ir raštu pranešti draudėjui apie:
@@ -2564,7 +2588,13 @@ Draudimo sutartyje galima nustatyti atvejus ir tvarką, kai su kapitalo kaupimu 
 
 2. Jeigu gyvybės draudimo sutartį pripažinus negaliojančia draudėjo naudai taikoma restitucija, draudikas privalo grąžinti draudėjui išperkamąją sumą, jeigu ji yra didesnė už draudėjo sumokėtas draudimo įmokas.
 
-3. Išperkamosios sumos apskaičiavimo ir mokėjimo tvarka ir apytikriai išperkamosios sumos dydžiai turi būti nurodyti gyvybės draudimo sutartyje.
+3. Apskaičiuojant išperkamąją sumą, sukauptas draudėjo kapitalas negali būti mažinamas kitais mokesčiais ar draudiko nepadengtomis sąnaudomis, išskyrus draudimo sutarties nutraukimo mokestį, kurio dydis turi atitikti tik su draudimo sutarties nutraukimu susijusias tiesiogines išlaidas arba turi būti lygus 2 procentams sukaupto kapitalo vertės ir negali būti didesnis negu 50 eurų.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1107](../../pakeitimai/2018/XIII-1107.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06971
+
+4. Išperkamosios sumos apskaičiavimo ir mokėjimo tvarka ir apytikriai išperkamosios sumos dydžiai turi būti nurodyti gyvybės draudimo sutartyje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1107](../../pakeitimai/2018/XIII-1107.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06971
 
 127 straipsnis. Iš draudimo sutarties atsirandančių turtinių teisių perleidimas
 
