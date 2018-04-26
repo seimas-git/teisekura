@@ -446,11 +446,19 @@ MOKSLO IR STUDIJŲ POLITIKOS FORMAVIMAS IR ĮGYVENDINIMAS
 
 18. Prireikus kontrolierių pavaduoja Seimo valdybos sprendimu paskirtas asmuo, atitinkantis kontrolieriui keliamus reikalavimus.
 
-19. Kontrolierius apie sprendime nustatytus akademinės etikos ir (arba) procedūrų pažeidimus informuoja atitinkamos mokslo ir studijų institucijos steigėją ir juridinio asmens dalyvius.
+19. Šio straipsnio 3 dalies 2, 3, 4, 5 ir 6 punktuose nustatytais atvejais tol, kol į kontrolieriaus vietą paskiriamas naujas kontrolierius, Seimas Švietimo ir mokslo komiteto teikimu ne ilgesniam kaip 90 kalendorinių dienų laikotarpiui gali pavesti laikinai eiti kontrolieriaus pareigas asmeniui, atitinkančiam kontrolieriui keliamus reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1133](../../pakeitimai/2018/XIII-1133.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07485
 
-20. Mokslo ir studijų institucija privalo pateikti kontrolieriui informaciją, kokių veiksmų bus imamasi, atsižvelgiant į kontrolieriaus sprendimą. Informacija kontrolieriui pateikiama nedelsiant priėmus sprendimus dėl priemonių, kurių bus imamasi, atsižvelgiant į kontrolieriaus sprendimą, bet ne vėliau kaip per 30 dienų nuo sprendimo gavimo dienos.
+20. Kontrolierius apie sprendime nustatytus akademinės etikos ir (arba) procedūrų pažeidimus informuoja atitinkamos mokslo ir studijų institucijos steigėją ir juridinio asmens dalyvius.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1133](../../pakeitimai/2018/XIII-1133.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07485
+
+21. Mokslo ir studijų institucija privalo pateikti kontrolieriui informaciją, kokių veiksmų bus imamasi, atsižvelgiant į kontrolieriaus sprendimą. Informacija kontrolieriui pateikiama nedelsiant priėmus sprendimus dėl priemonių, kurių bus imamasi, atsižvelgiant į kontrolieriaus sprendimą, bet ne vėliau kaip per 30 dienų nuo sprendimo gavimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-455](../../pakeitimai/2017/XIII-455.md), 2017-06-20, paskelbta TAR 2017-06-28, i. k. 2017-10912
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1133](../../pakeitimai/2018/XIII-1133.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07485
 
 18 straipsnis. Mokslo, inovacijų ir technologijų agentūra
 
@@ -1980,3 +1988,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 48 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1059](../../pakeitimai/2018/XIII-1059.md), 2018-03-22, paskelbta TAR 2018-03-29, i. k. 2018-04815
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 80 ir 82 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1133](../../pakeitimai/2018/XIII-1133.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07485
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 17 straipsnio pakeitimo įstatymas
