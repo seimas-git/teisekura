@@ -32,7 +32,9 @@ Straipsnio dalies pakeitimai:
 
 7. Pareiškėjas – paraišką dizainui įregistruoti padavęs asmuo arba asmenų grupė.
 
-8. Patentinis patikėtinis – fizinis asmuo, Lietuvos Respublikos Vyriausybės patvirtintų Patentinių patikėtinių nuostatų nustatyta tvarka įrašytas į Lietuvos Respublikos patentinių patikėtinių registrą.
+8. Neteko galios 2018-05-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-547](../../pakeitimai/2017/XIII-547.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11944
 
 9. Dizaino savininkas – šio Įstatymo nustatyta tvarka Lietuvos Respublikoje įregistruoto dizaino savininkas.
 
@@ -268,7 +270,9 @@ DIZAINO REGISTRAVIMAS
 
 1. Pareiškėjas, norintis įregistruoti dizainą, turi paduoti paraišką Valstybiniam patentų biurui. Paraiška dėl tarnybinio dizaino registravimo Valstybiniam patentų biurui paduodama darbdavio arba užsakovo vardu. Už paraiškos padavimą pareiškėjas privalo sumokėti nustatyto dydžio mokestį.
 
-2. Paraišką pareiškėjo vardu gali paduoti ir jo atstovas. Užsienio valstybių fiziniai asmenys, nuolat negyvenantys Lietuvos Respublikoje arba kitoje Europos Sąjungos valstybėje narėje ar kitoje Europos ekonominės erdvės valstybėje, ir užsienio valstybių juridiniai asmenys, neturintys Lietuvos Respublikoje įregistruoto filialo arba atstovybės arba kitoje Europos Sąjungos valstybėje narėje ar kitoje Europos ekonominės erdvės valstybėje savo buveinės, filialo arba atstovybės, paraiškas Valstybiniam patentų biurui paduoda ir visus su dizaino registracija susijusius veiksmus Valstybiniame patentų biure, įskaitant atstovavimą Apeliaciniame skyriuje, atlieka per patentinį patikėtinį, įrašytą į Lietuvos Respublikos patentinių patikėtinių registrą.
+2. Paraišką pareiškėjo vardu gali paduoti ir jo atstovas. Užsienio valstybių fiziniai asmenys, nuolat negyvenantys Lietuvos Respublikoje arba kitoje Europos Sąjungos valstybėje narėje ar kitoje Europos ekonominės erdvės valstybėje, ir užsienio valstybių juridiniai asmenys, neturintys Lietuvos Respublikoje įregistruoto filialo arba atstovybės arba kitoje Europos Sąjungos valstybėje narėje ar kitoje Europos ekonominės erdvės valstybėje savo buveinės, filialo arba atstovybės, paraiškas Valstybiniam patentų biurui paduoda ir visus su dizaino registracija susijusius veiksmus Valstybiniame patentų biure, įskaitant atstovavimą Apeliaciniame skyriuje, atlieka per patentinį patikėtinį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-547](../../pakeitimai/2017/XIII-547.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11944
 
 3. Paraiškoje gali būti prašoma įregistruoti daugiau negu vieną, bet ne daugiau kaip šimtą to paties gaminio dizaino pavyzdžių. Gaminys, išskyrus ornamentiką, kurio dizaino pavyzdžius prašoma įregistruoti paraiškoje, turi priklausyti vienai Lokarno klasifikacijos klasei, išskyrus daugiafunkcius gaminius, kurie pagal savo funkcijas gali priklausyti kelioms Lokarno klasifikacijos klasėms.
 
@@ -1025,16 +1029,15 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1998 m. spalio 13 d. Europos Parlamento ir Tarybos direktyva dėl teisinės dizaino apsaugos 98/71/EB.
+1. 1998 m. spalio 13 d. Europos Parlamento ir Tarybos direktyva dėl teisinės dizaino apsaugos 98/71/EB (OL 2004 m. specialusis leidimas, 13 skyrius, 21 tomas, p. 120).
 
-2. 2001 m. gruodžio 12 d. Tarybos reglamentas dėl Bendrijos dizainų (EB) Nr. 6/2002.
+2. 2001 m. gruodžio 12 d. Tarybos reglamentas dėl Bendrijos dizaino (EB) Nr. 6/2002 (OL 2004 m. specialusis leidimas, 13 skyrius, 27 tomas, p. 142).
 
-3. 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva 2004/48/EB dėl intelektinės nuosavybės teisių gynimo.
-Papildyta straipsnio dalimi:
-[Nr. X-650](../../pakeitimai/2006/X-650.md), 2006-06-08, Žin., 2006, Nr. 72-2669 (2006-06-28), i. k. 1061010ISTA000X-650
+3. 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva 2004/48/EB dėl intelektinės nuosavybės teisių gynimo (OL 2004 m. specialusis leidimas, 17 skyrius, 2 tomas, p. 32).
 
 Priedo pakeitimai:
 [Nr. IX-2205](../../pakeitimai/2004/IX-2205.md), 2004-04-29, Žin., 2004, Nr. 73-2538 (2004-04-30), i. k. 1041010ISTA0IX-2205
+[Nr. XIII-547](../../pakeitimai/2017/XIII-547.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11944
 
 Pakeitimai:
 
