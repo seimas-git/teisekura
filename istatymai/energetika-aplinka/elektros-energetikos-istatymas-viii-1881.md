@@ -1931,9 +1931,11 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
 
-13. Komisija, vadovaudamasi Vyriausybės nustatytais principais, reglamentuojančiais elektros energijos gamybą iš atsinaujinančių energijos išteklių, tvirtina Elektros energiją gaminančių vartotojų naudojimosi elektros tinklais paslaugų kainos skaičiavimo metodiką ir nustato gaminančių vartotojų naudojimosi elektros tinklais paslaugų kainą. Naudojimosi elektros tinklais paslaugų kaina turi padengti visas pagrįstas skirstomųjų tinklų operatoriaus sąnaudas, įvertinant skirstomųjų tinklų operatoriaus gaunamą naudą.
+13. Komisija, vadovaudamasi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio nuostatomis, tvirtina Elektros energiją gaminančių vartotojų naudojimosi elektros tinklais paslaugų kainos skaičiavimo metodiką ir nustato gaminančių vartotojų naudojimosi elektros tinklais paslaugų kainą.
 Papildyta straipsnio dalimi:
 [Nr. XII-1534](../../pakeitimai/2014/XII-1534.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21291
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1079](../../pakeitimai/2018/XIII-1079.md), 2018-04-12, paskelbta TAR 2018-04-24, i. k. 2018-06509
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
@@ -2552,3 +2554,8 @@ Lietuvos Respublikos elektros energetikos įstatymo Nr. VIII-1881 9, 16 ir 17 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-996](../../pakeitimai/2018/XIII-996.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01008
 Lietuvos Respublikos elektros energetikos įstatymo Nr. VIII-1881 27 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1079](../../pakeitimai/2018/XIII-1079.md), 2018-04-12, paskelbta TAR 2018-04-24, i. k. 2018-06509
+Lietuvos Respublikos elektros energetikos įstatymo Nr. VIII-1881 67 straipsnio pakeitimo įstatymas
