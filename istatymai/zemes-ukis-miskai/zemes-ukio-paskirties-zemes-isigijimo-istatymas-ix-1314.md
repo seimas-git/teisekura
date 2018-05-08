@@ -42,7 +42,9 @@ Vilnius
 
 4. Asmenims, valdantiems žemės ūkio paskirties žemės plotus ir siekiantiems įgyti teisę valdyti kitą juridinį asmenį ar jo dalį, kuriam nuosavybės teise priklauso daugiau kaip 10 ha žemės ūkio paskirties žemės, taikytini tokie patys duomenų patikrinimo ir sutikimo išdavimo reikalavimai, kokie nurodyti šio straipsnio 1, 2 ir 3 dalyse.
 
-5. Susijusiais asmenimis laikomi sutuoktiniai, taip pat jų tėvai (įtėviai) ir nepilnamečiai jų vaikai (įvaikiai).
+5. Susijusiais asmenimis laikomi sutuoktiniai, taip pat tėvai (įtėviai) ir nepilnamečiai jų vaikai (įvaikiai).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1132](../../pakeitimai/2018/XIII-1132.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07484
 
 6. Susijusiais asmenimis laikomi juridiniai asmenys, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus kito juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime.
 
@@ -202,3 +204,8 @@ Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo laikinojo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-801](../../pakeitimai/2017/XIII-801.md), 2017-11-23, paskelbta TAR 2017-12-07, i. k. 2017-19742
 Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo įstatymo Nr. IX-1314 pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1132](../../pakeitimai/2018/XIII-1132.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07484
+Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo įstatymo Nr. IX-1314 3 straipsnio pakeitimo įstatymas
