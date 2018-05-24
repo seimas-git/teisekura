@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2001, Nr. 99-3515, i. k. 1011010ISTA00IX-574
 
-TAR pastaba. Viešojo sektoriaus subjektai, kurių apskaita iki šio įstatymo (Nr. XIII-930) įsigaliojimo (2018-06-01) buvo tvarkoma centralizuotai arba pagal sutartį su apskaitos paslaugas teikiančia įmone ar apskaitos paslaugas savarankiškai teikiančiu asmeniu, apskaitą tvarko pagal iki šio įstatymo įsigaliojimo sudarytas sutartis tol, kol Lietuvos Respublikos Vyriausybė, savivaldybių tarybos arba atitinkamo viešojo sektoriaus subjekto vadovas priims sprendimą dėl kitokio šių viešojo sektoriaus subjektų buhalterinės apskaitos tvarkymo.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-930](../../pakeitimai/2017/XIII-930.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21603
-Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 7, 9, 10, 11, 14, 16, 19 ir 21 straipsnių pakeitimo ir Įstatymo papildymo 10-3 straipsniu įstatymas
-
 LIETUVOS RESPUBLIKOS
 BUHALTERINĖS APSKAITOS
 ĮSTATYMAS
@@ -234,7 +229,16 @@ APSKAITOS ORGANIZAVIMAS
 
 2. Į apskaitą privaloma įtraukti visas ūkines operacijas ir ūkinius įvykius, susijusius su turto, nuosavo kapitalo, finansavimo sumų, įsipareigojimų dydžio arba struktūros pasikeitimu.
 
-3. Ūkio subjektai apskaitai tvarkyti taiko dvejybinio įrašo būdą. Gyventojai, kurie verčiasi individualia veikla, neribotos civilinės atsakomybės juridiniai asmenys, kurie nėra pridėtinės vertės mokesčio mokėtojai ir neturi samdomų darbuotojų ataskaitiniais ir praėjusiais ataskaitiniais metais, gali pasirinkti supaprastintą apskaitą.
+3. Ūkio subjektai apskaitai tvarkyti taiko dvejybinio įrašo būdą. Supaprastintą apskaitą gali pasirinkti:
+
+1) gyventojai, kurie verčiasi individualia veikla;
+
+2) neribotos civilinės atsakomybės juridiniai asmenys, kurie nėra pridėtinės vertės mokesčio mokėtojai ir neturi samdomų darbuotojų ataskaitiniais ir praėjusiais finansiniais metais;
+
+3) pelno nesiekiantys ribotos civilinės atsakomybės juridiniai asmenys, kurie neturi samdomų darbuotojų ataskaitiniais ir praėjusiais finansiniais metais ir kurių pajamos ir (arba) gautos finansavimo sumos per praėjusius ir užpraeitus finansinius metus neviršijo 30 000 eurų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1183](../../pakeitimai/2018/XIII-1183.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09074
 
 4. Apskaitos dokumentai ir apskaitos registrai sudaromi lietuvių kalba, o prireikus – ir lietuvių, ir užsienio kalbomis. Gauti dokumentai, sudaryti užsienio kalba, prireikus turi būti išversti į lietuvių kalbą.
 
@@ -307,7 +311,9 @@ Straipsnio pakeitimai:
 
 2) pagal sutartį apskaitos paslaugas teikianti įmonė arba apskaitos paslaugas savarankiškai teikiantis asmuo.
 
-2. Ūkio subjekto apskaitos tvarkyti negali ūkio subjekto vadovas, išskyrus šio straipsnio 5 ir 6 dalyse nustatytus atvejus.
+2. Ūkio subjekto apskaitos tvarkyti negali ūkio subjekto vadovas, išskyrus šio straipsnio 5, 6 ir 9 dalyse nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1183](../../pakeitimai/2018/XIII-1183.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09074
 
 3. Šio straipsnio 1 dalies 2 punkte nurodyti asmenys turi atitikti šio įstatymo 102 straipsnyje nustatytus reikalavimus.
 
@@ -322,6 +328,10 @@ Straipsnio dalies pakeitimai:
 7. Ūkininko ūkio apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti pats ūkininkas arba ūkininko partneriai.
 
 8. Gyventojo, kuris verčiasi individualia veikla, apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti pats gyventojas.
+
+9. Pelno nesiekiančio ribotos civilinės atsakomybės juridinio asmens supaprastintą apskaitą, be šio straipsnio 1 dalyje nurodytų subjektų, gali tvarkyti to juridinio asmens valdymo organo narys arba dalyvis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1183](../../pakeitimai/2018/XIII-1183.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09074
 
 Straipsnio pakeitimai:
 [Nr. IX-1159](../../pakeitimai/2002/IX-1159.md), 2002-10-29, Žin., 2002, Nr. 112-4967 (2002-11-22)
@@ -881,3 +891,8 @@ Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 2 ir 10-2 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-930](../../pakeitimai/2017/XIII-930.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21603
 Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 7, 9, 10, 11, 14, 16, 19 ir 21 straipsnių pakeitimo ir Įstatymo papildymo 10-3 straipsniu įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1183](../../pakeitimai/2018/XIII-1183.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09074
+Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 6 ir 10 straipsnių pakeitimo įstatymas
