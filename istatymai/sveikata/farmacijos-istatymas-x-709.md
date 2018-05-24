@@ -2058,10 +2058,11 @@ Straipsnio punkto pakeitimai:
 
 38 straipsnis. Vaistinės veiklos licencijos išdavimo principai
 
-Vaistinės veiklos licencija išduodama tik nurodytos rūšies veiklai vykdyti ir tik juridinio asmens paraiškoje nurodytose patalpose. Vykdyti veiklą tame pačiame pastate ar tuo pačiu adresu, išskyrus sveikatos priežiūros įstaigas, išduodama tik viena vaistinės veiklos licencija.
+Vaistinės veiklos licencija išduodama tik nurodytos rūšies veiklai vykdyti ir tik juridinio asmens paraiškoje nurodytose patalpose.
 
 Straipsnio pakeitimai:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
+[Nr. XIII-1193](../../pakeitimai/2018/XIII-1193.md), 2018-05-24, paskelbta TAR 2018-05-29, i. k. 2018-08645
 
 39 straipsnis. Vaistinės veiklos licencijos turėtojo pareigos
 
@@ -3497,3 +3498,8 @@ Lietuvos Respublikos farmacijos įstatymo Nr. X-709 8, 15, 17 ir 33 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-937](../../pakeitimai/2017/XIII-937.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21611
 Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2, 57 ir 59 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1193](../../pakeitimai/2018/XIII-1193.md), 2018-05-24, paskelbta TAR 2018-05-29, i. k. 2018-08645
+Lietuvos Respublikos farmacijos įstatymo Nr. X-709 38 straipsnio pakeitimo įstatymas
