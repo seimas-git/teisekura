@@ -217,7 +217,11 @@ Straipsnio dalies pakeitimai:
 
 7) mirties priežastis;
 
-8) medicininį mirties liudijimą išdavusio gydytojo pareigos, vardas, pavardė ir parašas.
+8) medicininį mirties liudijimą išdavusio gydytojo pareigos, vardas, pavardė ir parašas;
+
+9) žyma, kad yra bent viena iš sąlygų, nurodytų šio įstatymo 12 straipsnio 2 dalyje, arba jų nėra.
+Papildyta straipsnio punktu:
+[Nr. XIII-1190](../../pakeitimai/2018/XIII-1190.md), 2018-05-24, paskelbta TAR 2018-06-05, i. k. 2018-09347
 
 3. Mirusiojo, kurio asmens tapatybė nenustatyta, medicininiame mirties liudijime gali būti neįrašomi šio straipsnio 2 dalies 1–6 punktuose nurodyti duomenys.
 
@@ -299,3 +303,8 @@ Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2119](../../pakeitimai/2015/XII-2119.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19712
 Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo Nr. VIII-157 15 ir 15-1 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1190](../../pakeitimai/2018/XIII-1190.md), 2018-05-24, paskelbta TAR 2018-06-05, i. k. 2018-09347
+Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo Nr. VIII-157 14 straipsnio pakeitimo įstatymas
