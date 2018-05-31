@@ -305,7 +305,13 @@ Straipsnio pakeitimai:
 
 14) priima sprendimą dėl viešosios įstaigos metinių finansinių ataskaitų rinkinio audito ir renka auditorių ar audito įmonę;
 
-15) sprendžia kitus šiame Įstatyme ir viešosios įstaigos įstatuose visuotinio dalininkų susirinkimo kompetencijai priskirtus klausimus.
+15) priima sprendimą dėl šio įstatymo 111 straipsnyje nurodytų funkcijų centralizuoto atlikimo;
+Papildyta straipsnio punktu:
+[Nr. XIII-933](../../pakeitimai/2017/XIII-933.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21608
+
+16) sprendžia kitus šiame Įstatyme ir viešosios įstaigos įstatuose visuotinio dalininkų susirinkimo kompetencijai priskirtus klausimus.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-933](../../pakeitimai/2017/XIII-933.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21608
 
 2. Visuotinio dalininkų susirinkimo sprendimai priimami paprasta visų susirinkime dalyvaujančių dalininkų balsų dauguma, išskyrus šio straipsnio 1 dalies 9, 10 ir 11 punktuose nurodytus sprendimus, kurie priimami kvalifikuota balsų dauguma. Ją nustato viešosios įstaigos įstatai ir ji negali būti mažesnė kaip 2/3 visų susirinkime dalyvaujančių dalininkų balsų.
 
@@ -348,6 +354,25 @@ Straipsnio dalies numeracijos pakeitimas:
 
 Straipsnio pakeitimai:
 [Nr. XII-403](../../pakeitimai/2013/XII-403.md), 2013-06-25, Žin., 2013, Nr. 75-3755 (2013-07-13)
+
+111 straipsnis. Viešųjų įstaigų, kurių savininkė arba dalininkė yra valstybė arba savivaldybė, bendrųjų funkcijų centralizuotas atlikimas
+
+1. Dalis viešųjų įstaigų, kurių savininkė arba dalininkė yra valstybė arba savivaldybė,  bendrųjų funkcijų (buhalterinės apskaitos, dokumentų valdymo, personalo administravimo ir kitos pagalbinio pobūdžio funkcijos), kurios padeda įgyvendinti viešajai įstaigai teisės aktuose nustatytus uždavinius (toliau –  bendrosios funkcijos), gali būti atliekamos centralizuotai.
+
+2. Sprendimą dėl biudžetinės įstaigos (įstaigų), kuri (kurios) centralizuotai atliktų šio straipsnio 1 dalyje nurodytas bendrąsias funkcijas, priima:
+
+1) Vyriausybė – dėl viešosios įstaigos, kurios savininkė arba dalininkė, turinti daugiau kaip pusę balsų visuotiniame dalininkų susirinkime, yra valstybė;
+
+2) savivaldybės taryba – dėl viešosios įstaigos, kurios savininkė arba dalininkė, turinti daugiau kaip pusę balsų visuotiniame dalininkų susirinkime, yra savivaldybė;
+
+3) visuotinis dalininkų susirinkimas – dėl šios dalies 1 ir 2 punktuose nenurodytų viešųjų įstaigų, kurių dalininkė yra valstybė arba savivaldybė.
+
+3. Centralizuoto viešųjų įstaigų bendrųjų funkcijų atlikimo tvarką nustato Vyriausybė.
+
+4. Kai viešosios įstaigos bendrosios funkcijos atliekamos centralizuotai, šios viešosios įstaigos vadovo ir centralizuotai jos bendrąsias funkcijas atliekančios įstaigos vadovo funkcijos, pareigos ir atsakomybė paskirstomos Vyriausybės nustatyta tvarka, atsižvelgiant į atliekamų funkcijų apimtį.
+
+Papildyta straipsniu:
+[Nr. XIII-933](../../pakeitimai/2017/XIII-933.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21608
 
 12 straipsnis. Viešosios įstaigos veiklos ataskaita
 
@@ -666,3 +691,8 @@ Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 11 ir 12 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-892](../../pakeitimai/2017/XIII-892.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21321
 Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 1 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-933](../../pakeitimai/2017/XIII-933.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21608
+Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 10 straipsnio pakeitimo ir Įstatymo papildymo 11-1 straipsniu įstatymas
