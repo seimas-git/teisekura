@@ -727,7 +727,9 @@ Lietuvos Respublikos Vyriausybės programoje turi būti nustatyti ilgalaikiai al
 
 1. Lietuvos Respublikos Vyriausybės nustatyta tvarka, suderinta su Nacionaline sveikatos taryba, Lietuvos Respublikoje atliekama alkoholio vartojimo, jo daromos ekonominės žalos sveikatai ir ūkiui stebėsena (monitoringas).
 
-2. Alkoholio vartojimo, jo daromos ekonominės žalos sveikatai ir ūkiui atrankinių statistinių tyrimų organizavimo teisinius pagrindus nustato Lietuvos Respublikos statistikos įstatymas.
+2. Alkoholio vartojimo, jo daromos ekonominės žalos sveikatai ir ūkiui atrankinių statistinių tyrimų organizavimo teisinius pagrindus nustato Lietuvos Respublikos oficialiosios statistikos įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1130](../../pakeitimai/2018/XIII-1130.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07482
 
 21 straipsnis. Minimalaus gyvenimo lygio nustatymo ypatumai
 
@@ -1528,3 +1530,8 @@ Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 33 ir 35 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-394](../../pakeitimai/2017/XIII-394.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09774
 Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 2, 16, 16-1, 17, 18, 22, 28, 29 ir 34 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1130](../../pakeitimai/2018/XIII-1130.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07482
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 20 straipsnio pakeitimo įstatymas
