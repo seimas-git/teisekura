@@ -1390,7 +1390,10 @@ Civilinių teisių objektu gali būti identifikuotas ir įstatymų nustatyta tva
 
 1.111 straipsnis. Intelektinės veiklos rezultatai
 
-Civilinių teisių objektais laikomi mokslo, literatūros ir meno kūriniai, išradimų patentai, pramoniniai pavyzdžiai bei kiti intelektinės veiklos rezultatai, išreikšti kuria nors objektyvia forma (rankraščiai, brėžiniai, modeliai ir kt.). Išradimų patentai ir kiti intelektinės veiklos rezultatai civilinių teisių objektais tampa nuo to momento, kai jie intelektinės veiklos rezultatais pripažįstami įstatymų nustatyta tvarka.
+Civilinių teisių objektais laikomi mokslo, literatūros ir meno kūriniai, patentai, prekių ženklai, dizainas ir kiti intelektinės veiklos rezultatai, išreikšti kuria nors objektyvia forma. Patentai, prekių ženklai, dizainas ir kiti intelektinės veiklos rezultatai civilinių teisių objektais tampa nuo to momento, kai jie intelektinės veiklos rezultatais pripažįstami įstatymų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1127](../pakeitimai/2018/XIII-1127.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07479
 
 1.112 straipsnis. Turtinės teisės
 
@@ -1414,31 +1417,34 @@ Civilinių teisių objektai yra įvairūs veiksmai ir jų rezultatai (krovinių 
 
 2. Asmeninės neturtinės teisės gali būti susijusios arba nesusijusios su turtinėmis teisėmis.
 
-1.116 straipsnis. Komercinė (gamybinė) ir profesinė paslaptis
+1.116 straipsnis. Komercinė ir profesinė paslaptis
 
-1. Informacija laikoma komercine (gamybine) paslaptimi, jeigu turi tikrą ar potencialią komercinę (gamybinę) vertę dėl to, kad jos nežino tretieji asmenys ir ji negali būti laisvai prieinama dėl šios informacijos savininko ar kito asmens, kuriam savininkas ją yra patikėjęs, protingų pastangų išsaugoti jos slaptumą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1294](../pakeitimai/2014/XII-1091.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16780
+1. Komercinė paslaptis – informacija, kuri atitinka visus šiuos požymius:
 
-2. Komercine (gamybine) paslaptimi nelaikoma informacija apie viešuosius interesus atitinkančias paslaugas teikiančių subjektų paslaugų ir prekių kainas bei veiklos sąnaudas. Kitą informaciją, kuri negali būti laikoma komercine (gamybine) paslaptimi, nustato įstatymai.
-Papildyta straipsnio dalimi:
-[Nr. XII-1294](../pakeitimai/2014/XII-1091.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16780
+1) yra slapta, tai yra ji, kaip visuma, arba tiksli jos sudėtis ir sudedamųjų dalių konfigūracija apskritai nežinoma arba jos negalima lengvai gauti toje aplinkoje, kurioje paprastai dirbama su tokia informacija;
 
-3. Informacija, kuri yra komercinė (gamybinė) paslaptis, ginama šio kodekso nustatytais būdais.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-1294](../pakeitimai/2014/XII-1091.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16780
+2) turi tikros ar potencialios komercinės vertės, nes yra slapta;
 
-4. Asmenys, neteisėtais būdais įgiję informaciją, kuri yra komercinė (gamybinė) paslaptis, privalo atlyginti padarytus nuostolius. Pareigą atlyginti padarytus nuostolius taip pat turi darbuotojai, kurie pažeisdami darbo sutartį atskleidė komercinę (gamybinę) paslaptį, ar kitokios sutarties šalis, atskleidusi gautą komercinę paslaptį pažeisdama sutartį. Nuostoliais šiuo atveju laikomos paslapčiai sukurti, tobulinti, naudoti turėtos išlaidos bei negautos pajamos. Pajamos, gautos neteisėtai naudojant komercinę (gamybinę) paslaptį, laikomos nepagrįstu praturtėjimu.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-1294](../pakeitimai/2014/XII-1091.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16780
+3) šią informaciją teisėtai valdantis asmuo imasi protingų veiksmų, atsižvelgdamas į aplinkybes, kad ją išlaikytų slaptą.
 
-5. Komercinę (gamybinę) paslaptį atskleidęs asmuo gali būti atleistas nuo atsakomybės, jeigu įrodo, kad paslapties atskleidimas pateisinamas visuomenės saugumo interesais.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-1294](../pakeitimai/2014/XII-1091.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16780
+2. Komercine paslaptimi nelaikoma:
 
-6. Informacija pripažįstama profesine paslaptimi, jei ją pagal įstatymus ar sutartį privalo saugoti tam tikros profesijos asmenys (advokatai, gydytojai, auditoriai ir kt.). Šią informaciją tie asmenys gauna atlikdami jiems įstatymų ar sutarčių numatytas pareigas. Atvejus, kuriais profesines teises ir pareigas atliekant gauta informacija nepripažįstama profesine paslaptimi, nustato įstatymai. Dėl neteisėto profesinės paslapties atskleidimo padaryta žala atlyginama bendrais šio kodekso nustatytais pagrindais.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-1294](../pakeitimai/2014/XII-1091.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16780
+1) informacija, kuri yra konfidenciali, bet neatitinka komercinės paslapties požymių;
+
+2) informacija, kuri jos turėtojo nurodoma kaip konfidenciali, tačiau yra akivaizdi (plačiai žinoma), viešai paskelbta arba lengvai gaunama toje aplinkoje, kurioje paprastai dirbama su tokia informacija;
+
+3) informacija, kuri įprastomis darbo aplinkybėmis tampa darbuotojų sąžiningai įgyta patirtimi, įgūdžiais, gebėjimais ar žiniomis;
+
+4) informacija apie viešuosius interesus atitinkančias paslaugas teikiančių subjektų paslaugų ir prekių kainas bei veiklos sąnaudas;
+
+5) kita įstatymų nustatyta informacija.
+
+3. Komercinių paslapčių apsaugą nuo neteisėto gavimo, naudojimo ir atskleidimo nustato įstatymas.
+
+4. Informacija pripažįstama profesine paslaptimi, jei ją pagal įstatymus ar sutartį privalo saugoti tam tikros profesijos asmenys (advokatai, gydytojai, auditoriai ir kt.). Šią informaciją tie asmenys gauna atlikdami jiems įstatymų ar sutarčių numatytas pareigas. Atvejus, kuriais profesines teises ir pareigas atliekant gauta informacija nepripažįstama profesine paslaptimi, nustato įstatymai. Dėl neteisėto profesinės paslapties atskleidimo padaryta žala atlyginama bendrais šio kodekso nustatytais pagrindais.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1127](../pakeitimai/2018/XIII-1127.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07479
 
 IV dalis
 TERMINAI
@@ -19560,6 +19566,10 @@ priedas
 
 6. 2012 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva 2012/17/ES, kuria iš dalies keičiamos Tarybos direktyvos 89/666/EEB ir Europos Parlamento ir Tarybos direktyvų 2005/56/EB ir 2009/101/EB nuostatos dėl centrinių, komercinių ir bendrovių registrų sąveikos (OL 2012 L 156, p. 1).
 
+7. 2016 m. birželio 8 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/943 dėl neatskleistos praktinės patirties ir verslo informacijos (komercinių paslapčių) apsaugos nuo neteisėto jų gavimo, naudojimo ir atskleidimo (OL 2016 L 157, p. 1).
+Papildyta punktu:
+[Nr. XIII-1127](../pakeitimai/2018/XIII-1127.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07479
+
 Kodeksas papildytas priedu:
 [Nr. XI-1619](../pakeitimai/2011/XI-1619.md), 2011-10-13, Žin., 2011, Nr. 129-6108 (2011-10-27)
 Priedo pakeitimai:
@@ -19957,3 +19967,8 @@ Lietuvos Respublikos civilinio kodekso 2.87 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-995](../pakeitimai/2018/XIII-995.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01007
 Lietuvos Respublikos civilinio kodekso 2.33 straipsnio pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1127](../pakeitimai/2018/XIII-1127.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07479
+Lietuvos Respublikos civilinio kodekso 1.111, 1.116 straipsnių ir priedo pakeitimo įstatymas
