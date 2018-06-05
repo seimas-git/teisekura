@@ -776,6 +776,9 @@ Straipsnio dalies pakeitimai:
 2) asmenims, atlikusiems nuolatinę privalomąją pradinę karo tarnybą, aukštosios mokyklos gali nustatyti lengvatų, suteikiančių jiems pirmenybę stojant į valstybės finansuojamas studijų vietas;
 
 3) keliems pretendentams, dalyvaujantiems konkurse į valstybės tarnautojo pareigas, pagal nustatytus atrankos kriterijus surinkus vienodus rezultatus, teikiama pirmenybė atlikusiems nuolatinę privalomąją pradinę karo tarnybą;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos karo prievolės įstatymo 41 straipsnio (2016 m. birželio 16 d. redakcija; TAR, 2016-06-23, Nr. 17527) 1 dalies 3 punktas prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, 33 straipsnio 1 dalies nuostatai „Piliečiai turi teisę <...> lygiomis sąlygomis stoti į Lietuvos Respublikos valstybinę tarnybą“.
+Straipsnio punkto pakeitimai:
+[Nr. KT13-N8/2018](../../pakeitimai/2018/KT13-N8_2018--karo-prievoles-ir-alternatyviosios-krasto-apsaugos-tarnybos-istatymas-i-1593.md), 2018-06-06, paskelbta TAR 2018-06-06, i. k. 2018-09478
 
 4) asmenims, atitinkantiems teisės aktuose nustatytus reikalavimus, teikiama pirmenybė priimant į statutinių valstybės tarnautojų profesines mokymo įstaigas ar kitas mokymo įstaigas, kurias baigus suteikiama teisė užimti statutinio valstybės tarnautojo pareigas, taip pat priimant į statutines valstybės tarnautojo pareigas, kai priimama be konkurso.
 
@@ -957,3 +960,8 @@ Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 6 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-925](../../pakeitimai/2017/XIII-925.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21597
 Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 3, 15 ir 26 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT13-N8/2018](../../pakeitimai/2018/KT13-N8_2018--karo-prievoles-ir-alternatyviosios-krasto-apsaugos-tarnybos-istatymas-i-1593.md), 2018-06-06, paskelbta TAR 2018-06-06, i. k. 2018-09478
+Dėl Lietuvos Respublikos karo prievolės įstatymo 41 straipsnio 1 dalies 3 punkto, Lietuvos Respublikos valstybės tarnybos įstatymo 11 straipsnio 2 dalies ir 13 straipsnio 2 dalies nuostatų atitikties Lietuvos Respublikos Konstitucijai
