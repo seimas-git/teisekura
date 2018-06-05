@@ -424,6 +424,9 @@ Straipsnio pakeitimai:
 2) be konkurso.
 
 2. Konkurse gali dalyvauti asmenys, atitinkantys šio Įstatymo 9 straipsnyje nustatytus reikalavimus. Konkurso metu tikrinamas asmens tinkamumas eiti karjeros valstybės tarnautojo pareigas. Jeigu keli konkurse į karjeros valstybės tarnautojo pareigas dalyvavę pretendentai buvo įvertinti vienodai, pirmenybė būti priimtam į tas pareigas teikiama pretendentui, atlikusiam nuolatinę privalomąją pradinę karo tarnybą arba baigusiam bazinius karinius mokymus ar atlikusiam alternatyviąją krašto apsaugos tarnybą. Vyriausybės nustatyta tvarka konkurso metu stebėtojo teisėmis gali dalyvauti valstybės ar savivaldybės institucijoje ar įstaigoje veikiančios profesinės sąjungos arba, jeigu veikia kelios tokios sąjungos, kelių profesinių sąjungų atstovai ir kiti visuomenės atstovai.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės tarnybos įstatymo 11 straipsnio 2 dalies (2012 m. birželio 5 d. redakcija, įsigaliojusi 2013 m. birželio 1 d.; Žin., 2012, Nr. 69-3523) nuostata „Jeigu keli konkurse į karjeros valstybės tarnautojo pareigas dalyvavę pretendentai buvo įvertinti vienodai, pirmenybė būti priimtam į tas pareigas teikiama pretendentui, atlikusiam nuolatinę privalomąją pradinę karo tarnybą arba baigusiam bazinius karinius mokymus ar atlikusiam alternatyviąją krašto apsaugos tarnybą“ prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, 33 straipsnio 1 dalies nuostatai „Piliečiai turi teisę <...> lygiomis sąlygomis stoti į Lietuvos Respublikos valstybinę tarnybą“.
+Straipsnio dalies pakeitimai:
+[Nr. KT13-N8/2018](../../pakeitimai/2018/KT13-N8_2018--valstybes-tarnybos-istatymas-viii-1316.md), 2018-06-06, paskelbta TAR 2018-06-06, i. k. 2018-09478
 
 3. Be konkurso į karjeros valstybės tarnautojo pareigas gali būti priimama šio Įstatymo 16 straipsnio 2, 3, 5 ir 6 dalyse bei 43 straipsnio 2, 3 ir 15 dalyse nurodytais atvejais ir tvarka.
 
@@ -446,6 +449,9 @@ Straipsnio pakeitimai:
 1. Į įstaigų vadovų pareigas priimama konkurso būdu, be konkurso ar įstatymų nustatytais atvejais politinio (asmeninio) pasitikėjimo pagrindu.
 
 2. Konkurse gali dalyvauti asmenys, atitinkantys šio Įstatymo 9 straipsnyje nustatytus reikalavimus. Konkurso metu tikrinamas asmens tinkamumas eiti įstaigos vadovo pareigas. Jeigu keli konkurse į įstaigos vadovo pareigas dalyvavę pretendentai buvo įvertinti vienodai, pirmenybė būti priimtam į tas pareigas teikiama pretendentui, atlikusiam nuolatinę privalomąją pradinę karo tarnybą arba baigusiam bazinius karinius mokymus ar atlikusiam alternatyviąją krašto apsaugos tarnybą. Vyriausybės nustatyta tvarka konkurso metu stebėtojo teisėmis gali dalyvauti valstybės ar savivaldybės institucijoje ar įstaigoje veikiančios profesinės sąjungos arba, jeigu veikia kelios tokios sąjungos, kelių profesinių sąjungų atstovai ir kiti visuomenės atstovai.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės tarnybos įstatymo 13 straipsnio 2 dalies (2012 m. birželio 5 d. redakcija, įsigaliojusi 2013 m. birželio 1 d.; Žin., 2012, Nr. 69-3523) nuostata „Jeigu keli konkurse į įstaigos vadovo pareigas dalyvavę pretendentai buvo įvertinti vienodai, pirmenybė būti priimtam į tas pareigas teikiama pretendentui, atlikusiam nuolatinę privalomąją pradinę karo tarnybą arba baigusiam bazinius karinius mokymus ar atlikusiam alternatyviąją krašto apsaugos tarnybą“ prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, 33 straipsnio 1 dalies nuostatai „Piliečiai turi teisę <...> lygiomis sąlygomis stoti į Lietuvos Respublikos valstybinę tarnybą“.
+Straipsnio dalies pakeitimai:
+[Nr. KT13-N8/2018](../../pakeitimai/2018/KT13-N8_2018--valstybes-tarnybos-istatymas-viii-1316.md), 2018-06-06, paskelbta TAR 2018-06-06, i. k. 2018-09478
 
 3. Be konkurso į įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo pagrindu ar įstatymo nustatytai kadencijai) pareigas gali būti priimama šio Įstatymo 16 straipsnio 2, 3 ir 6 dalyse bei 43 straipsnio 3 dalyje nurodytais atvejais ir tvarka.
 
@@ -3181,3 +3187,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 8 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-931](../../pakeitimai/2017/XIII-931.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21604
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 48-1 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT13-N8/2018](../../pakeitimai/2018/KT13-N8_2018--valstybes-tarnybos-istatymas-viii-1316.md), 2018-06-06, paskelbta TAR 2018-06-06, i. k. 2018-09478
+Dėl Lietuvos Respublikos karo prievolės įstatymo 41 straipsnio 1 dalies 3 punkto, Lietuvos Respublikos valstybės tarnybos įstatymo 11 straipsnio 2 dalies ir 13 straipsnio 2 dalies nuostatų atitikties Lietuvos Respublikos Konstitucijai
