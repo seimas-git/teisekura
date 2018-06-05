@@ -26,7 +26,9 @@ Vilnius
 
 5. Grynasis skolinių įsipareigojimų pokytis – per tam tikrą laikotarpį Vyriausybės valstybės vardu skolinantis prisiimtų ir įvykdytų įsipareigojimų sumų skirtumas.
 
-6. Išvestinės finansinės priemonės – Finansinių priemonių rinkų įstatymo 3 straipsnio 4 dalies 4–10 punktuose nurodytos finansinės priemonės.
+6. Išvestinės finansinės priemonės – Finansinių priemonių rinkų įstatymo 3 straipsnio 15 dalies 4–10 punktuose nurodytos finansinės priemonės.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1255](../../pakeitimai/2018/XIII-1255.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09923
 
 7. Kiti įsipareigojamieji skolos dokumentai – dokumentai, kuriais patvirtinamas skolinantis prisiimtas įsipareigojimas (neapimantis įsipareigojimų, prisiimamų išplatinant Vyriausybės vertybinius popierius, pasirašant paskolų sutartis, finansinės nuomos (lizingo) sutartis, suteikiant valstybės garantijas) grąžinti dokumentuose nurodytą pinigų sumą šiuose dokumentuose sutartomis (nustatytomis) sąlygomis (komerciniai popieriai, paprastieji ir įsakomieji vekseliai, depozitų sertifikatai ir pan.).
 
@@ -478,3 +480,8 @@ Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2, 4 ir 10 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-181](../../pakeitimai/2016/XIII-181.md), 2016-12-22, paskelbta TAR 2016-12-29, i. k. 2016-29869
 Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2, 4, 8 ir 12 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1255](../../pakeitimai/2018/XIII-1255.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09923
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2 straipsnio pakeitimo įstatymas
