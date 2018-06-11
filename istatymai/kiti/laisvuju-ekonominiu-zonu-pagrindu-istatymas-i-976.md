@@ -322,7 +322,9 @@ Nr. IX-285, 2001 04 19, Žin., 2001, Nr. 39-1355 (2001 05 09)
 
 6) įmokas bendriems zonos reikalams, nustatytas zonos valdymo bendrovės;
 
-7) pridėtinės vertės mokestį, akcizą, cukraus mokestį, prekių apyvartos mokestį – šiuos mokesčius reglamentuojančių teisės aktų nustatyta tvarka ir atvejais;
+7) pridėtinės vertės mokestį, akcizą, prekių apyvartos mokestį – šiuos mokesčius reglamentuojančių teisės aktų nustatyta tvarka ir atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1219](../../pakeitimai/2018/XIII-1219.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09735
 
 8) kitus įstatymuose nustatytus mokesčius ir įmokas.
 
@@ -604,3 +606,8 @@ Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatymo Nr. I-976 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-911](../../pakeitimai/2017/XIII-516--2018-01-01.md), 2017-12-19, paskelbta TAR 2017-12-28, i. k. 2017-21503
 Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatymo Nr. I-976 5, 8, 9 ir 15 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1219](../../pakeitimai/2018/XIII-1219.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09735
+Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatymo Nr. I-976 15 straipsnio pakeitimo įstatymas
