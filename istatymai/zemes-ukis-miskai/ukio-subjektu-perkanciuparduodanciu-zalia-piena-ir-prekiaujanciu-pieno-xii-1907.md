@@ -70,7 +70,9 @@ ANTRASIS SKIRSNIS
 
 4) mažinti žalio pieno pirkimo kainą dažniau kaip kas du iš eilės einančius reguliariai parduodamo žalio pieno tiekimo laikotarpius, kaip nustatyta Atsiskaitymo už žemės ūkio produkciją įstatyme;
 
-5) pirkti žalią pieną iš Lietuvos Respublikoje registruoto žalio pieno pardavėjo, parduodančio savo gamybos žalią pieną, kurio sudėtis ir kokybė nėra įvertinti VĮ „Pieno tyrimai“ Lietuvos Respublikos žemės ūkio ministro įsakymu nustatyta tvarka.
+5) pirkti žalią pieną iš Lietuvos Respublikoje registruoto žalio pieno pardavėjo, parduodančio savo gamybos žalią pieną, kurio sudėtis ir kokybė nėra įvertinti Lietuvos Respublikos žemės ūkio ministro nustatyta tvarka juridiniame asmenyje – valstybės valdomoje akredituotoje laboratorijoje.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1214](../../pakeitimai/2018/XIII-1214.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09729
 
 Straipsnio pakeitimai:
 [Nr. XII-2230](../../pakeitimai/2015/XII-2230.md), 2015-12-22, paskelbta TAR 2015-12-29, i. k. 2015-20903
@@ -241,3 +243,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2230](../../pakeitimai/2015/XII-2230.md), 2015-12-22, paskelbta TAR 2015-12-29, i. k. 2015-20903
 Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymo Nr. XII-1907 2, 3, 5, 6, 13 straipsnių pakeitimo ir Įstatymo papildymo 7-1 straipsniu įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1214](../../pakeitimai/2018/XIII-1214.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09729
+Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymo Nr. XII-1907 2, 3, 5, 6 ir 14 straipsnių pakeitimo įstatymas
