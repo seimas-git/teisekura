@@ -657,13 +657,64 @@ užtraukia baudą nuo penkių šimtų šešiasdešimt iki vieno tūkstančio dvi
 5. Biocidinių produktų tiekimo rinkai reikalavimų, nustatytų Reglamente (ES) Nr. 528/2012, pažeidimas, išskyrus šio kodekso 308 straipsnio 10 dalyje numatytus pažeidimus,
 užtraukia baudą nuo vieno tūkstančio penkių šimtų iki keturių tūkstančių trijų šimtų eurų.
 
-50 straipsnis. Kosmetikos gaminių tiekimo rinkai reikalavimų pažeidimas
+50 straipsnis. Kosmetikos gaminių gamybos ir tiekimo rinkai reikalavimų pažeidimas
 
-1. Kosmetikos gaminių tiekimo rinkai reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
-užtraukia baudą nuo vieno šimto keturiasdešimt iki trijų šimtų eurų.
+1. Pranešimo apie kosmetikos gaminio tiekimą rinkai reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
+užtraukia įspėjimą arba baudą nuo penkiasdešimt iki trijų šimtų eurų.
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
-užtraukia baudą nuo dviejų šimtų aštuoniasdešimt iki šešių šimtų eurų.
+užtraukia baudą nuo vieno šimto iki šešių šimtų eurų.
+
+3. Kosmetikos gaminio ženklinimo ir galimybės visuomenei susipažinti su informacija apie kosmetikos gaminį reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
+užtraukia įspėjimą arba baudą nuo aštuoniasdešimt iki trijų šimtų eurų.
+
+4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno šimto šešiasdešimt iki šešių šimtų eurų.
+
+5. Kosmetikos gaminio informacijos bylai taikomų reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
+užtraukia įspėjimą arba baudą nuo aštuoniasdešimt iki keturių šimtų aštuoniasdešimt eurų.
+
+6. Šio straipsnio 5 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno šimto šešiasdešimt iki devynių šimtų šešiasdešimt eurų.
+
+7. Reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, susijusių su informacija apie kosmetikos gaminio nepageidaujamą poveikį, pažeidimas
+užtraukia baudą nuo aštuoniasdešimt iki dviejų šimtų keturiasdešimt eurų.
+
+8. Šio straipsnio 7 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno šimto šešiasdešimt iki keturių šimtų aštuoniasdešimt eurų.
+
+9. Kosmetikos gaminių, jų ingredientų bandymų su gyvūnais reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
+užtraukia baudą nuo vieno šimto iki dviejų šimtų eurų.
+
+10. Šio straipsnio 9 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo dviejų šimtų iki keturių šimtų eurų.
+
+11. Kosmetikos gaminių geros gamybos praktikos reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
+užtraukia baudą nuo vieno šimto iki šešių šimtų eurų.
+
+12. Šio straipsnio 11 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo dviejų šimtų iki tūkstančio dviejų šimtų eurų.
+
+13. Reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, susijusių su tam tikrų medžiagų kosmetikos gaminiuose apribojimais, pažeidimas
+užtraukia baudą nuo trijų šimtų iki devynių šimtų eurų.
+
+14. Šio straipsnio 13 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo šešių šimtų iki tūkstančio aštuonių šimtų eurų.
+
+15. Pranešimo apie kosmetikos gaminius, kuriuose yra nanomedžiagų, reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
+užtraukia baudą nuo penkių šimtų iki vieno tūkstančio eurų.
+
+16. Šio straipsnio 15 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno tūkstančio iki dviejų tūkstančių eurų.
+
+17. Kosmetikos gaminio saugos įvertinimo reikalavimų, nustatytų Reglamente (EB) Nr. 1223/2009, pažeidimas
+užtraukia baudą nuo penkių šimtų iki vieno tūkstančio keturių šimtų eurų.
+
+18. Šio straipsnio 17 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo tūkstančio iki dviejų tūkstančių aštuonių šimtų eurų.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1212](../pakeitimai/2018/XIII-1212.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09724
 
 51 straipsnis. Europos Sąjungos ir Lietuvos Respublikos teisės aktų, reglamentuojančių medžiagų ir gaminių, skirtų liestis su maistu, gamybos, perdirbimo, tiekimo rinkai ir importo reikalavimus, pažeidimas
 
@@ -8191,7 +8242,9 @@ Straipsnio punkto pakeitimai:
 
 47) Nacionalinio transplantacijos biuro prie Sveikatos apsaugos ministerijos – dėl šio kodekso 60 straipsnio 1, 2 dalyse, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 
-48) Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos – dėl šio kodekso 45 straipsnyje, 48 straipsnio 1, 2 dalyse, 49 straipsnio 1, 2, 4 dalyse, 52, 53 straipsniuose, 224 straipsnio 1 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+48) Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos – dėl šio kodekso 45 straipsnyje, 48 straipsnio 1, 2 dalyse, 49 straipsnio 1, 2, 4 dalyse, 50, 52, 53 straipsniuose, 224 straipsnio 1 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1212](../pakeitimai/2018/XIII-1212.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09724
 
 49) policijos – dėl šio kodekso 48, 62, 63, 65, 69, 71, 72, 73, 74 straipsniuose, 75 straipsnio 1 dalyje, 76, 77, 78, 80, 88, 89, 95 straipsniuose, 98 straipsnio 1 dalyje, 108, 109, 115, 122, 125, 127, 130, 131, 133, 134, 137, 142, 143, 150, 151, 152, 153, 154, 155, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 171 straipsniuose, 172 straipsnio 1, 2 dalyse, 173, 174, 176, 182, 183, 192, 206, 207, 208, 209, 214, 219, 220, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 2341, 2342 straipsniuose, 281 straipsnio 1, 2 dalyse, 282, 290, 306, 307, 321, 336, 339, 340, 342, 346, 366, 367, 368 straipsniuose, 369 straipsnio 5, 6 dalyse, 414, 415, 416, 417, 420, 421, 422, 423, 424 straipsniuose, 426 straipsnio 1, 2, 3, 5 dalyse, 427, 428, 429, 430, 431, 432, 433 straipsniuose, 434 straipsnio 1, 3 dalyse, 436, 438 straipsniuose, 439 straipsnio 2 dalyje, 450, 451, 452, 453, 454, 455, 456, 458, 459, 460, 461, 462, 463, 473, 474 straipsniuose, 479 straipsnio 4, 5 dalyse, 481, 482, 483, 484, 4841, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495 straipsniuose, 496 straipsnio 1, 2 dalyse, 506 straipsnio 1, 2, 4, 5, 6 dalyse, 507, 508, 511, 512, 513, 518, 519, 520, 521, 523, 524, 527, 528, 530, 532, 534, 535, 538, 539, 540, 541 straipsniuose, 542 straipsnio 1, 2, 3 dalyse, 543, 546, 553 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -8262,10 +8315,11 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 
-70) Valstybinės vartotojų teisių apsaugos tarnybos – dėl šio kodekso 45 straipsnyje, 49 straipsnio 3, 4, 5 dalyse, 50, 70, 139 straipsniuose, 144 straipsnio 4, 5 dalyse, 145, 152, 155, 156, 157, 160, 161, 162, 163, 164, 173, 174 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 224 straipsnyje, 234 straipsnio 1 dalyje, 2701 straipsnyje, 308 straipsnio 1, 9, 10, 12, 16, 19, 21, 22, 23 dalyse, 3081 straipsnio 5, 7 dalyse, 309 straipsnio 6 dalyje, 310 straipsnio 10, 11, 12 dalyse, 473, 475, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+70) Valstybinės vartotojų teisių apsaugos tarnybos – dėl šio kodekso 45 straipsnyje, 49 straipsnio 3, 4, 5 dalyse, 50 straipsnio 1, 2, 3, 4, 13, 14, 15, 16 dalyse, 70, 139 straipsniuose, 144 straipsnio 4, 5 dalyse, 145, 152, 155, 156, 157, 160, 161, 162, 163, 164, 173, 174 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 224 straipsnyje, 234 straipsnio 1 dalyje, 2701 straipsnyje, 308 straipsnio 1, 9, 10, 12, 16, 19, 21, 22, 23 dalyse, 3081 straipsnio 5, 7 dalyse, 309 straipsnio 6 dalyje, 310 straipsnio 10, 11, 12 dalyse, 473, 475, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-1110](../pakeitimai/2018/XIII-1110.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06748
+[Nr. XIII-1212](../pakeitimai/2018/XIII-1212.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09724
 
 71) Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos ir jos teritorinių skyrių – dėl šio kodekso 187 straipsnio 4 dalyje, 193, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto numeracijos pakeitimas:
@@ -10398,3 +10452,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 356, 459, 589 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1129](../pakeitimai/2018/XIII-1129.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07481
 Lietuvos Respublikos administracinių nusižengimų kodekso XV skyriaus pavadinimo, 221, 222 ir 589 straipsnių pakeitimo įstatymas
+
+49.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1212](../pakeitimai/2018/XIII-1212.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09724
+Lietuvos Respublikos administracinių nusižengimų kodekso 50 ir 589 straipsnių pakeitimo įstatymas
