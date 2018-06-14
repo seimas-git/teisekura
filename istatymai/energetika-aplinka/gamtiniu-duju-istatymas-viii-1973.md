@@ -64,7 +64,9 @@ Straipsnio dalies pakeitimai:
 
 19. Gamtinių dujų rinka – asmenų, vykdančių gamtinių dujų gavybą, perdavimą, skirstymą, tiekimą, skystinimą, laikymą, SGD pakartotinį dujinimą ir SGD perkrovą, santykių visuma, apimanti didmeninę ir mažmeninę prekybą gamtinėmis dujomis, paslaugų teikimą ir pagrįsta teisėtumo ir lygiateisiškumo principais bei trečiųjų šalių prieigos principu.
 
-20. Gamtinių dujų rinkos finansinė priemonė – finansinė priemonė, nurodyta Lietuvos Respublikos finansinių priemonių rinkų įstatymo 3 straipsnio 4 dalies 5, 6, 7 punktuose, jeigu ta priemonė susijusi su gamtinėmis dujomis.
+20. Gamtinių dujų rinkos finansinė priemonė – finansinė priemonė, nurodyta Lietuvos Respublikos finansinių priemonių rinkų įstatymo 3 straipsnio 15 dalies 5, 6, 7 punktuose, jeigu ta priemonė susijusi su gamtinėmis dujomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1256](../../pakeitimai/2018/XIII-1256.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09924
 
 21. Gamtinių dujų rinkos operatorius (toliau – rinkos operatorius) – asmuo, organizuojantis prekybą gamtinėmis dujomis gamtinių dujų biržoje ir turintis šios veiklos licenciją.
 
@@ -1718,3 +1720,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 28 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1256](../../pakeitimai/2018/XIII-1256.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09924
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2 straipsnio pakeitimo įstatymas
