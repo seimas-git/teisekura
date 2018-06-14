@@ -323,7 +323,9 @@ Straipsnio punkto pakeitimai:
 
 15. Jeigu išnuomota valstybinė žemė paimama naudoti visuomenės poreikiams, valstybinės žemės nuomos sutartis nutraukiama prieš terminą, žemės sklype esančių statinių bei sodinių vertė ir dėl sutarties nutraukimo patirti nuostoliai valstybinės žemės nuomininkams atlyginami pagal šio Įstatymo 47 straipsnį arba pagal Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatymą. Valstybinės žemės nuomos sutartis nutraukiama šio Įstatymo 47 straipsnyje arba Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatyme nustatyta tvarka atsiskaičius su nuomininkais.
 
-16. Valstybinės žemės sklypų nuomos užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms tvarką bei sąlygas nustato Žemės sklypų perleidimo ir nuomos užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms tvarkos bei sąlygų įstatymas.
+16. Netenka galios 2019-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1268](../../pakeitimai/2018/XIII-1268.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10513
 
 Straipsnio pakeitimai:
 [Nr. IX-2325](../../pakeitimai/2004/IX-2325.md), 2004-07-08, Žin., 2004, Nr. 117-4368 (2004-07-29)
@@ -377,7 +379,9 @@ Straipsnio pakeitimai:
 
 10. Vandens telkiniai, išskyrus priskirtus valstybinės reikšmės paviršiniams vandens telkiniams, šio Įstatymo ir Žemės reformos įstatymo nustatyta tvarka ir sąlygomis gali būti perleidžiami fizinių ir juridinių asmenų nuosavybėn.
 
-11. Valstybinės žemės sklypų perleidimo užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms tvarką bei sąlygas nustato Žemės sklypų perleidimo ir nuomos užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms tvarkos bei sąlygų įstatymas.
+11. Neteko galios nuo 2019-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-1268](../../pakeitimai/2018/XIII-1268.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10513
 
 12. Valstybinių žemės sklypų, reikalingų naujos branduolinės (atominės) elektrinės, nurodytos Branduolinės (atominės) elektrinės įstatyme, projekto įgyvendinimui, perleidimo tvarką ir sąlygas nustato Branduolinės (atominės) elektrinės įstatymas.
 
@@ -837,6 +841,27 @@ Straipsnio pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XI-912](../../pakeitimai/2010/XI-912.md), 2010-06-18, Žin., 2010, Nr. 72-3616 (2010-06-22)
+
+311 straipsnis. Žemės sklypų išnuomojimas ir perleidimas užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurti, užsienio valstybių Lietuvos Respublikos teritorijoje įsigytų nuosavybėn žemės sklypų perleidimas
+
+1. Privačios žemės sklypai užsienio valstybėms – jų diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurti – perleidžiami (parduodami, dovanojami, mainomi) ar nuomojami laikantis Civilinio kodekso ir šio įstatymo reikalavimų. Privačios žemės sklypo savininkas dėl žemės sklypo perleidimo ar nuomos sandorio su užsienio valstybe sudarymo privalo gauti Lietuvos Respublikos užsienio reikalų ministerijos sutikimą.
+
+2. Valstybinės žemės sklypai užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurti Lietuvos Respublikos užsienio reikalų ministerijos sutikimu gali būti be aukciono parduodami ar nuomojami, taip pat mainomi į užsienio valstybių nuosavybės teise valdomus žemės sklypus šiame straipsnyje nustatyta tvarka ir sąlygomis. Parduodant ir nuomojant valstybinės žemės sklypus užsienio valstybių diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurti, šio įstatymo 9 ir 10 straipsniai taikomi tiek, kiek tai nereglamentuojama šiame straipsnyje.
+
+3. Užsienio valstybė, įgijusi nuosavybės teise žemės sklypą Lietuvos Respublikos teritorijoje, gali jį perleisti (parduoti, mainyti, dovanoti) Vyriausybės sutikimu Lietuvos valstybei, kitai užsienio valstybei – jos diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurti arba kitiems subjektams, kuriems nedraudžiama įsigyti nuosavybės teise žemės Lietuvos Respublikos teritorijoje šiomis sąlygomis:
+
+1) tuo atveju, jeigu žemės sklype yra statinių, jis perleidžiamas kartu su statiniais. Jeigu statinių įgijėjas neturi teisės įsigyti nuosavybės teise žemės Lietuvos Respublikos teritorijoje, žemės sklypą gali išpirkti Lietuvos valstybė. Lietuvos valstybei atsisakius pirkti užsienio valstybės perleidžiamą žemės sklypą, jis gali būti perleidžiamas kitiems subjektams;
+
+2) tuo atveju, jeigu žemės sklype nėra statinių, jį gali įsigyti Lietuvos valstybė. Lietuvos valstybei atsisakius įsigyti užsienio valstybės perleidžiamo žemės sklypo, jis gali būti perleidžiamas kitai užsienio valstybei – jos diplomatinėms atstovybėms ir konsulinėms įstaigoms įkurti arba kitiems subjektams.
+
+4. Lietuvos Respublikos užsienio reikalų ministerija neišduoda šio straipsnio 1 dalyje nurodyto sutikimo, jeigu žemės sklypo perleidimas ar išnuomojimas konkrečiam subjektui prieštarauja Lietuvos Respublikos užsienio politikos ir valstybės saugumo interesams. Vyriausybė neišduoda šio straipsnio 3 dalyje nurodyto sutikimo, jeigu žemės sklypo perleidimas konkrečiam subjektui prieštarauja Lietuvos Respublikos užsienio politikos ir valstybės saugumo interesams ar šio ar kitų įstatymų nustatytiems reikalavimams.
+
+5. Valstybinės žemės sklypo pardavimo kaina ir vertė, nuo kurios skaičiuojamas nuomos mokestis, apskaičiuojama Vyriausybės nustatyta tvarka. Mainomo valstybinės žemės sklypo vertė apskaičiuojama atliekant individualų turto vertinimą pagal Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymą ir turi būti lygi arba mažesnė negu mainomo užsienio valstybės turimo žemės sklypo vertė. Jeigu mainomo valstybinės žemės sklypo vertė mažesnė už mainomo užsienio valstybės turimo žemės sklypo vertę, žemės sklypų vertės skirtumas atlyginamas šalių susitarimu. Lietuvos Respublikos perkamų žemės sklypų kaina negali būti didesnė negu žemės sklypų vertė, apskaičiuota atliekant individualų turto vertinimą pagal Turto ir verslo vertinimo pagrindų įstatymą.
+
+6. Žemės sklypų perleidimo ir nuomos užsienio valstybėms bei užsienio valstybių Lietuvos Respublikos teritorijoje įsigytų nuosavybėn žemės sklypų perleidimo tvarkos aprašą tvirtina Vyriausybė.
+
+Papildyta straipsniu:
+[Nr. XIII-1268](../../pakeitimai/2018/XIII-1268.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10513
 
 VI skyrius
 Žemės administravimas
@@ -1787,3 +1812,8 @@ Lietuvos Respublikos žemės įstatymo Nr. I-446 7, 8, 9 ir 32 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1266](../../pakeitimai/2018/XIII-1266.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10508
 Lietuvos Respublikos žemės įstatymo Nr. I-446 7 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1268](../../pakeitimai/2018/XIII-1268.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10513
+Lietuvos Respublikos žemės įstatymo Nr. I-446 9 ir 10 straipsnių pakeitimo ir Įstatymo papildymo 31-1 straipsniu įstatymas
