@@ -87,9 +87,10 @@ Straipsnio punkto pakeitimai:
 
 16) vertina teisės aktų nustatyta tvarka gautą informaciją apie ūkio subjektų veiklą.
 
-17) prireikus atlieka patikrinimus prieš išduodant ar pakeičiant taršos integruotos prevencijos ir kontrolės leidimus, taršos leidimus, taip pat prireikus ir jeigu būtina ištirti su aplinkosauga susijusius skundus, ekologinius įvykius, jų priežastis ir pasekmes, teršimo incidentus ir kitus aplinkos apsaugą reglamentuojančių teisės aktų reikalavimų pažeidimus.
+17) prireikus atlieka patikrinimus prieš išduodant ar pakeičiant taršos integruotos prevencijos ir kontrolės leidimus, taršos leidimus, taip pat prireikus ir jeigu būtina ištirti su aplinkosauga susijusius skundus, ekologinius įvykius, jų priežastis ir pasekmes, teršimo incidentus ir kitus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimus, nustatyti, ar laikomasi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų reikalavimų.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
+[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
 
 Straipsnio pakeitimai:
 [Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
@@ -257,7 +258,7 @@ Straipsnio punkto pakeitimai:
 
 17) pateikę teismo nutartį, įeiti į tikrinamo fizinio asmens gyvenamąsias patalpas (tarp jų ir nuomojamas ar naudojamas kitu pagrindu);
 
-18) įstatymų nustatyta tvarka nagrinėti bylas dėl ekonominių sankcijų skyrimo ir skirti ekonomines sankcijas.
+18) įstatymų nustatyta tvarka nagrinėti bylas dėl ekonominių sankcijų skyrimo ir skirti ekonomines sankcijas;
 Papildyta straipsnio punktu:
 [Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
 
@@ -505,9 +506,13 @@ Aplinkai kenksmingą veiklą sustabdyti galima šiais atvejais:
 
 1) jei fizinis ar juridinis asmuo neįvykdė pakartotinai duoto privalomojo nurodymo dėl to paties aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančio įstatymo ar kito teisės akto pažeidimo pašalinimo;
 
-2) jei dėl fizinio ar juridinio asmens vykdomo vandens, aplinkos oro, žemės ar kitų aplinkos komponentų teršimo masiškai žūsta gyvūnai ar augalai;
+2) jei dėl taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų nesilaikymo kyla grėsmė, kad bus padarytas tiesioginis reikšmingas neigiamas poveikis aplinkai, ir kitais atvejais, jei dėl fizinio ar juridinio asmens vykdomo vandens, aplinkos oro, žemės ar kitų aplinkos komponentų teršimo masiškai žūsta gyvūnai ar augalai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
 
-3) jei fizinis ar juridinis asmuo teršia aplinkos orą, žemę, vandenį ir tai kelia tiesioginį pavojų žmonių sveikatai ar gyvybei.
+3) jei dėl taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų nesilaikymo kyla tiesioginis pavojus žmonių sveikatai ar gyvybei ir kitais atvejais, jei fizinis ar juridinis asmuo teršia aplinkos orą, žemę, vandenį ir tai kelia tiesioginį pavojų žmonių sveikatai ar gyvybei.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
 
 Straipsnio pakeitimai:
 [Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
@@ -1077,3 +1082,8 @@ Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-1005 3, 6, 11, 27, 35, 37, 48 straipsnių pakeitimo ir 30 straipsnio pripažinimo netekusiu galios įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
+Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-1005 3, 12, 15, 16, 20, 25 straipsnių pakeitimo ir Įstatymo papildymo 16-1 straipsniu įstatymas
