@@ -82,7 +82,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1931](../../pakeitimai/2015/XII-1931.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11104
 
-7. Lietuvos karių ir civilių krašto apsaugos sistemos tarnautojų tarnybos tarptautinių operacijų kariniuose vienetuose sąlygas nustato Lietuvos Respublikos Vyriausybė.
+7. Civilių krašto apsaugos sistemos tarnautojų tarnybos tarptautinių operacijų kariniuose vienetuose sąlygas nustato Lietuvos Respublikos Vyriausybė. Karių, dalyvaujančių tarptautinėje operacijoje, besirengiančių tarptautinei operacijai, tarptautinės operacijos vietovėje vykdančių tarnybinę užduotį, tarnybos apmokėjimą nustato Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1313](../../pakeitimai/2018/XIII-1313.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10966
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1931](../../pakeitimai/2015/XII-1931.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11104
 
@@ -356,3 +358,8 @@ Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendrad
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-924](../../pakeitimai/2017/XIII-924.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21596
 Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatymo Nr. I-555 2 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1313](../../pakeitimai/2018/XIII-1313.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10966
+Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatymo Nr. I-555 4 straipsnio pakeitimo įstatymas
