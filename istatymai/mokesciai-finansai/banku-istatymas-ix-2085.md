@@ -1731,6 +1731,8 @@ Straipsnio pakeitimai:
 9) paskelbia banko ar užsienio banko filialo veiklos apribojimą (moratoriumą);
 
 10) laikinai apriboja teisę disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke bei kitose kredito, mokėjimo ir elektroninių pinigų įstaigose, ir kitu turtu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1305](../../pakeitimai/2018/XIII-1305.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11310
 
 11) atšaukia išduotą licenciją ar laikinai sustabdo jos galiojimą tol, kol tam yra pagrindas. Išnykus licencijos galiojimo sustabdymo pagrindui, priežiūros institucija nedelsdama, bet ne vėliau kaip per 5 darbo dienas nuo tada, kai įsitikino, kad pagrindas išnyko, atnaujina licencijos galiojimą.
 
@@ -1745,6 +1747,8 @@ Straipsnio pakeitimai:
 1) įspėja dėl šio Įstatymo ir kitų teisės aktų, reglamentuojančių finansų rinką, pažeidimo;
 
 2) užsienio banko filialui laikinai apriboja teisę disponuoti lėšomis, esančiomis sąskaitose Lietuvos banke bei kitose kredito, mokėjimo ir elektroninių pinigų įstaigose, ir kitu turtu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1305](../../pakeitimai/2018/XIII-1305.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11310
 
 3) laikinai ar visam laikui uždraudžia teikti finansines paslaugas Lietuvos Respublikoje;
 
@@ -2469,3 +2473,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 56, 72 ir 77 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1232](../../pakeitimai/2018/XIII-1232.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09840
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 9, 15, 34, 35, 59, 62, 64, 65, 67, 69, 70-1, 72, 73, 74, 75-1 straipsnių, priedo pakeitimo ir 65-1, 66, 68, 68-1 straipsnių pripažinimo netekusiais galios įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1305](../../pakeitimai/2018/XIII-1305.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11310
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 56, 72 ir 77 straipsnių pakeitimo įstatymo Nr. XIII-1098 1 ir 2 straipsnių pakeitimo įstatymas
