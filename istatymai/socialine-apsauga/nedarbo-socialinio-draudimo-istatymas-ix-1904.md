@@ -113,9 +113,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-417](../../pakeitimai/2017/XII-2471.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10025
 [Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
 
-6. Kiekvienu iš šio straipsnio 3 dalyje nurodytų laikotarpių mokama nedarbo draudimo išmoka negali būti didesnė kaip 75 procentai Lietuvos statistikos departamento skelbiamo vidutinio mėnesinio bruto darbo užmokesčio (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) šalies ūkyje, galiojusio užpraeitą kalendorinį ketvirtį nuo bedarbio įsiregistravimo Užimtumo tarnyboje dienos.
+6. Kiekvienu iš šio straipsnio 3 dalyje nurodytų laikotarpių mokama nedarbo draudimo išmoka negali būti didesnė kaip 58,18 procento Lietuvos statistikos departamento skelbiamo vidutinio mėnesinio bruto darbo užmokesčio (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) šalies ūkyje, galiojusio užpraeitą kalendorinį ketvirtį nuo bedarbio įsiregistravimo Užimtumo tarnyboje dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
+[Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
 
 9 straipsnis. Nedarbo draudimo išmokos mokėjimo sustabdymas ir nutraukimas
 
