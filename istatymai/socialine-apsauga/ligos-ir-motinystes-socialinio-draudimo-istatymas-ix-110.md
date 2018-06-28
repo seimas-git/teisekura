@@ -243,14 +243,6 @@ Straipsnio dalies pakeitimai:
 
 5. Ligos išmoka, mokama iš Valstybinio socialinio draudimo fondo lėšų, per mėnesį negali būti mažesnė negu 15 procentų šalies vidutinio mėnesinio darbo užmokesčio, galiojusio užpraeitą ketvirtį iki laikinojo nedarbingumo nustatymo mėnesio.
 
-6. Ūkininkams ir jų partneriams, šeimynos dalyviams, individualiųjų įmonių savininkams, mažųjų bendrijų nariams ir ūkinių bendrijų tikriesiems nariams, įgijusiems teisę gauti ligos išmoką, ligos išmoka mokama neatsižvelgiant į pajamas. Mokant ligos išmoką, neatsižvelgiama į meno kūrėjo statusą turinčio asmens draudimo valstybės lėšomis sumas.
-Papildyta straipsnio dalimi:
-[Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
-
-7. Kai ligos išmokos gavimo laikotarpiu apdraustajam asmeniui išmokamos su darbo santykiais susijusios kompensacinio ar skatinamojo pobūdžio vienkartinės išmokos, ligos išmoka mokama neatsižvelgiant į tai, kad nuo šių išmokų mokamos valstybinio socialinio draudimo įmokos.
-Papildyta straipsnio dalimi:
-[Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
-
 8. Ligos išmoka apskaičiuojama ir mokama Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
@@ -291,6 +283,9 @@ Papildyta straipsnio dalimi:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 
 3. Moteriai, turinčiai šio straipsnio 1 dalyje nurodytą motinystės socialinio draudimo stažą, kuriai pasibaigė darbo sutartis arba kuri buvo atleista iš tarnybos, motinystės išmoka mokama šio įstatymo 17 straipsnyje nustatyta tvarka. Ši nuostata taip pat taikoma ir kitoms nėštumo ir gimdymo atostogoms, jeigu jos prasideda prieš tai gimusio, globojamo ar įvaikinto vaiko auginimo iki 3 metų laikotarpiu.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo 16 straipsnio 3 dalyje (2017 m. gruodžio 5 d. redakcija; TAR, 2017, Nr. 2017-20050) nustatytas teisinis reguliavimas tiek, kiek pagal jį teisę gauti motinystės išmoką šio įstatymo 17 straipsnyje nustatyta tvarka turi tik moteris, turinti šio įstatymo 16 straipsnio 1 dalies 3 punkte nurodytą motinystės socialinio draudimo stažą, kuriai pasibaigė darbo sutartis arba kuri buvo atleista iš tarnybos, prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, konstituciniam teisingumo principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT23-N13/2018](../../pakeitimai/2018/XIII-1338.md), 2018-12-19, paskelbta TAR 2018-12-19, i. k. 2018-20843
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 
@@ -862,3 +857,13 @@ Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-987](../../pakeitimai/2018/XIII-987.md), 2018-01-12, paskelbta TAR 2018-01-22, i. k. 2018-00962
 Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 10 ir 22 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 6, 14, 18, 21, 22, 24 ir 27 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT23-N13/2018](../../pakeitimai/2018/XIII-1338.md), 2018-12-19, paskelbta TAR 2018-12-19, i. k. 2018-20843
+Dėl Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo 16 straipsnio nuostatų atitikties Lietuvos Respublikos Konstitucijai
