@@ -112,7 +112,11 @@ Straipsnio pakeitimai:
 
 1. Atleistiems iš darbo darbuotojams, turintiems ne mažesnį kaip 25 metų valstybinio socialinio pensijų draudimo stažą ir ne mažesnį kaip 10 metų nepertraukiamojo darbo stažą Ignalinos AE ir tapusiems bedarbiais, jeigu nuo atleidimo iš darbo dienos iki senatvės pensijos amžiaus yra likę ne daugiau kaip 5 metai, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka skiriama priešpensinė bedarbio išmoka, kol sukaks senatvės pensijos amžius.
 
-2. Priešpensinė bedarbio išmoka mokama kartą per mėnesį. Jos dydis apskaičiuojamas sudedant pastoviąją dalį, lygią 100 procentų valstybės remiamų pajamų dydžio, ir kintamąją dalį, sudarančią 20 procentų asmens mėnesio vidutinio darbo užmokesčio dydžio. Priešpensinė bedarbio išmoka per kalendorinį mėnesį negali sudaryti daugiau kaip 70 procentų einamųjų metų draudžiamųjų pajamų, galiojusių tą mėnesį, už kurį mokama išmoka.
+2. Priešpensinė bedarbio išmoka mokama kartą per mėnesį. Jos dydis apskaičiuojamas sudedant pastoviąją dalį, lygią 100 procentų valstybės remiamų pajamų dydžio, ir kintamąją dalį, sudarančią 20 procentų asmens mėnesio vidutinio darbo užmokesčio dydžio. Priešpensinė bedarbio išmoka per kalendorinį mėnesį negali sudaryti daugiau kaip 55 procentų Lietuvos statistikos departamento paskelbto paskutinio ketvirčio šalies ūkio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) darbuotojų vidutinio mėnesinio bruto darbo užmokesčio.
+2 dalies redakcija nuo 2019-01-01:
+2. Priešpensinė bedarbio išmoka mokama kartą per mėnesį. Jos dydis apskaičiuojamas sudedant pastoviąją dalį, lygią 100 procentų valstybės remiamų pajamų dydžio, ir kintamąją dalį, sudarančią 15,52 procento asmens mėnesio vidutinio darbo užmokesčio dydžio. Priešpensinė bedarbio išmoka per kalendorinį mėnesį negali sudaryti daugiau kaip 42,67 procento Lietuvos statistikos departamento paskelbto paskutinio ketvirčio šalies ūkio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) darbuotojų vidutinio mėnesinio bruto darbo užmokesčio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1343](../../pakeitimai/2018/XIII-944.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11438
 
 3. Asmenims, nurodytiems šio straipsnio 1 dalyje, taikomos Sveikatos draudimo įstatymo 6 straipsnio 4 dalies 2 punkto nuostatos.
 
@@ -188,3 +192,13 @@ Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuot
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-148](../../pakeitimai/2016/XII-2504.md), 2016-12-20, paskelbta TAR 2016-12-28, i. k. 2016-29781
 Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuotojų papildomų užimtumo ir socialinių garantijų įstatymo Nr. IX-1541 2, 4, 5, 8 straipsnių pakeitimo ir 7 straipsnio pripažinimo netekusiu galios įstatymo Nr. XII-2504 6 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-944](../../pakeitimai/2018/XIII-944.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21632
+Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuotojų papildomų užimtumo ir socialinių garantijų įstatymo Nr. IX-1541 4 ir 5 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1343](../../pakeitimai/2018/XIII-944.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11438
+Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuotojų papildomų užimtumo ir socialinių garantijų įstatymo Nr. IX-1541 4, 9, 11 ir 12 straipsnių pakeitimo įstatymas
