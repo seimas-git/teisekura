@@ -16,7 +16,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato bendrosios praktikos slaugytojų ir akušerių profesinės kvalifikacijos įgijimą, praktikos sąlygas, teises, pareigas ir atsakomybę.
+Šis įstatymas nustato bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių profesinės kvalifikacijos įgijimą, praktikos sąlygas, teises, pareigas ir atsakomybę, slaugos praktikos ir akušerijos praktikos valdymą.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -52,7 +55,9 @@ Straipsnio dalies pakeitimai:
 
 10. Specialioji slaugos praktika – šio įstatymo ir kitų teisės aktų reglamentuotos bendrosios praktikos slaugytojo, turinčio galiojančią bendrosios slaugos praktikos licenciją, arba akušerio, turinčio galiojančią akušerijos praktikos licenciją, ir turinčių įgytą atitinkamą slaugos specializaciją patvirtinantį dokumentą, teikiamos asmens sveikatos priežiūros paslaugos.
 
-11. Slaugos specializacija – papildoma sveikatos apsaugos ministro nustatytos specializuotos slaugos srities bendrosios praktikos slaugytojo arba akušerio kompetencija.
+11. Slaugos specializacija – papildomos sveikatos apsaugos ministro nustatytos specializuotos slaugos srities bendrosios praktikos slaugytojo arba išplėstinės praktikos slaugytojo, arba akušerio kompetencijos turėjimas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
 12. Valstybė narė – Europos Sąjungos valstybė narė, Europos ekonominės erdvės valstybė arba Šveicarijos Konfederacija.
 
@@ -61,15 +66,16 @@ Straipsnio dalies pakeitimai:
 ANTRASIS SKIRSNIS
 SLAUGOS PRAKTIKA IR AKUŠERIJOS PRAKTIKA
 
-3 straipsnis. Bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių profesinės kvalifikacijos ir slaugos specializacijos įgijimas
-Pakeistas straipsnio pavadinimas:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
+3 straipsnis. Bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių profesinės kvalifikacijos ir slaugos specializacijos įgijimas ir kompetencijos nustatymas
 
 1. Bendrosios praktikos slaugytojo ar akušerio profesinė kvalifikacija įgyjama aukštojoje mokykloje baigus slaugos ar akušerijos studijų programas. Išplėstinės praktikos slaugytojo profesinė kvalifikacija įgyjama baigus medicinos gydytojus rengiančiame universitete slaugos magistrantūros studijų programą ir išlaikius kvalifikacinį egzaminą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
 
-2. Slaugos specializaciją aukštojoje mokykloje įgyja bendrosios praktikos slaugytojai arba akušeriai, baigę pasirinktos specializuotos slaugos srities neformaliojo švietimo programą. Specializuotų slaugos sričių sąrašą ir specializuotų slaugos sričių neformaliojo švietimo programų reikalavimus nustato sveikatos apsaugos ministras.
+2. Slaugos specializaciją aukštojoje mokykloje įgyja bendrosios praktikos slaugytojai arba išplėstinės praktikos slaugytojai, arba akušeriai, baigę pasirinktos specializuotos slaugos srities neformaliojo švietimo programą. Specializuotų slaugos sričių sąrašą ir specializuotų slaugos sričių neformaliojo švietimo programų reikalavimus nustato sveikatos apsaugos ministras.
+
+3. Bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių kompetencijos reikalavimus nustato sveikatos apsaugos ministras.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
 4 straipsnis. Slaugos praktikos ir akušerijos praktikos sąlygos
 
@@ -266,9 +272,13 @@ Pakeistas skirsnio pavadinimas:
 
 4) dalyvauti slaugos moksliniuose tyrimuose;
 
-5) skirti ir išrašyti medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka.
+5) skirti ir išrašyti medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka;
 Papildyta straipsnio punktu:
 [Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
+
+6) pagal kompetenciją teikti medikamentinę pagalbą būtinosios medicinos pagalbos atvejais.
+Papildyta straipsnio punktu:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
 2. Bendrosios praktikos slaugytojas turi ir kitų teisių, nustatytų kituose Lietuvos Respublikos teisės aktuose.
 
@@ -276,7 +286,9 @@ Papildyta straipsnio punktu:
 
 1. Išplėstinės praktikos slaugytojas turi šias teises:
 
-1) išrašyti receptus sveikatos apsaugos ministro nustatyta tvarka;
+1) skirti ir išrašyti medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka, vaistus (vaistinius preparatus), kurių sąrašą ir šių vaistų (vaistinių preparatų) skyrimo sąlygas nustato sveikatos apsaugos ministras;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
 2) išduoti asmens sveikatos pažymėjimus (pažymas) sveikatos apsaugos ministro nustatyta tvarka;
 
@@ -299,9 +311,15 @@ Papildyta straipsniu:
 
 4) dalyvauti akušerijos moksliniuose tyrimuose;
 
-5) skirti ir išrašyti medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka.
+5) skirti ir išrašyti medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka, vaistus (vaistinius preparatus), kurių sąrašą ir šių vaistų (vaistinių preparatų) skyrimo sąlygas nustato sveikatos apsaugos ministras;
 Papildyta straipsnio punktu:
 [Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+
+6) sveikatos apsaugos ministro nustatyta tvarka teikti gimdyvei gimdymo priežiūros paslaugas namuose, kai nėra didelės rizikos nėštumo veiksnių, kurių sąrašą nustato sveikatos apsaugos ministras.
+Papildyta straipsnio punktu:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
 2. Akušeris turi ir kitų teisių, nustatytų kituose Lietuvos Respublikos teisės aktuose.
 
@@ -404,11 +422,25 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
 
-15 straipsnis. Bendrosios praktikos slaugytojo ir akušerio profesinės kompetencijos vertinimas ir atsakomybė
+15 straipsnis. Bendrosios praktikos slaugytojo, išplėstinės praktikos slaugytojo ir akušerio profesinės kompetencijos vertinimas ir atsakomybė
 
-1. Bendrosios praktikos slaugytojo ar akušerio profesinę kompetenciją vertina ir slaugos ar akušerijos praktikos klaidas nustato Profesinės kompetencijos vertinimo komisija, vadovaudamasi sveikatos apsaugos ministro patvirtintu Sveikatos priežiūros specialistų profesinės kompetencijos patikrinimo tvarkos aprašu.
+1. Bendrosios praktikos slaugytojo, išplėstinės praktikos slaugytojo ar akušerio profesinę kompetenciją vertina ir slaugos ar akušerijos praktikos klaidas nustato Profesinės kompetencijos vertinimo komisija, vadovaudamasi sveikatos apsaugos ministro patvirtintu Sveikatos priežiūros specialistų profesinės kompetencijos patikrinimo tvarkos aprašu.
 
-2. Bendrosios praktikos slaugytojas ar akušeris už profesinių pareigų nevykdymą arba netinkamą vykdymą atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
+2. Bendrosios praktikos slaugytojas, išplėstinės praktikos slaugytojas ar akušeris už profesinių pareigų nevykdymą arba netinkamą vykdymą atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+
+16 straipsnis. Slaugos praktikos ir akušerijos praktikos valdymas asmens sveikatos priežiūros įstaigoje
+
+1. Asmens sveikatos priežiūros įstaigoje, teikiančioje slaugos ir (ar) akušerijos paslaugas, privalo būti slaugos administratorius, atliekantis slaugos praktikos ir (ar) akušerijos praktikos valdymo funkcijas.
+
+2. Slaugos administratoriumi gali būti asmuo, šio įstatymo nustatyta tvarka įgijęs bendrosios praktikos slaugytojo arba išplėstinės praktikos slaugytojo ar akušerio profesinę kvalifikaciją ir turintis galiojančią bendrosios slaugos praktikos ar akušerijos praktikos licenciją.
+
+3. Slaugos administratoriaus atliekamas slaugos praktikos ir (ar) akušerijos praktikos valdymo funkcijas nustato sveikatos apsaugos ministras, o jų įgyvendinimo asmens sveikatos priežiūros įstaigoje tvarką nustato sveikatos priežiūros įstaigos vadovas.
+
+Papildyta straipsniu:
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -440,3 +472,8 @@ Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
 Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX-413 5, 6, 7, 8, 13 ir 14 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX-413 1, 2, 3, 11, 11-1, 12, 15 straipsnių pakeitimo ir Įstatymo papildymo 16 straipsniu įstatymas
