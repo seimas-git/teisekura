@@ -56,7 +56,9 @@ Straipsnio pakeitimai:
 
 6 straipsnis. Valstybinė signataro renta
 
-1. Signataras turi teisę gauti valstybinę signataro rentą. Valstybinės signataro rentos dydis yra 50 procentų Seimo nario pareiginės algos per mėnesį.
+1. Signataras turi teisę gauti valstybinę signataro rentą. Valstybinės signataro rentos dydis yra 38,79 procento Seimo nario pareiginės algos per mėnesį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1352](../../pakeitimai/2018/XIII-1352.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11454
 
 2. Valstybinę signataro rentą turi teisę tomis pačiomis sąlygomis gauti ir Lietuvos Respublikos Aukščiausiosios Tarybos-Atkuriamojo Seimo deputatai, 1990 m. kovo 11–14 dienomis vykdę svarbią valstybinę užduotį Maskvoje.
 
@@ -484,3 +486,8 @@ Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Lais
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2219](../../pakeitimai/2015/XII-2219.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00084
 Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio Tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo Nr. IX-1789 5 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1352](../../pakeitimai/2018/XIII-1352.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11454
+Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio Tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo Nr. IX-1789 6 straipsnio pakeitimo įstatymas
