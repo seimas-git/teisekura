@@ -449,14 +449,22 @@ IV. VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS
 
  11.1.
  pirmininkas
- 12
+ 18
 
  11.2.
- pirmininko pavaduotojas ir pirmininko pavaduotojai teritoriniuose padaliniuose
- 10,5
+ pirmininko pavaduotojas
+ 17
 
  11.3.
- nariai ir jos teritorinių padalinių nariai
+ nariai
+ 16
+
+ 11.4.
+ pirmininko pavaduotojai teritoriniuose padaliniuose
+ 10,5
+
+ 11.5.
+ teritorinių padalinių nariai
  9,5
 
  12.
@@ -464,7 +472,7 @@ IV. VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS
  12
 
  13.
- Vyriausybės įstaigų vadovai
+ Vyriausybės įstaigų vadovai  13 p. netenka galios 2019-01-01
  12,3
 
 Pastaba. Komisijų ir tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis apskaičiuojamas proporcingai dirbtam laikui.
@@ -609,6 +617,7 @@ Priedo pakeitimai:
 [Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
 [Nr. XIII-899](../../pakeitimai/2018/XIII-899.md), 2017-12-19, paskelbta TAR 2017-12-28, i. k. 2017-21496
 [Nr. XIII-1103](../../pakeitimai/2018/XIII-899.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06970
+[Nr. XIII-1376](../../pakeitimai/2018/XIII-1376.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11331
 
 Pakeitimai:
 
@@ -946,3 +955,8 @@ Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmok�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1103](../../pakeitimai/2018/XIII-899.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06970
 Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 3, 4 straipsnių ir priedėlio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1376](../../pakeitimai/2018/XIII-1376.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11331
+Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 2 straipsnio ir priedėlio pakeitimo įstatymas
