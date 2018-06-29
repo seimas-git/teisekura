@@ -220,7 +220,9 @@ Straipsnio punkto pakeitimai:
 
 7) tvirtina Lietuvos vyriausiojo archyvaro tarnybos nuostatus, teisės aktų nustatyta tvarka nustato didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių skaičių;
 
-8) Vyriausybės įstatymo nustatyta tvarka skiria ir atleidžia Lietuvos vyriausiąjį archyvarą;
+8) Valstybės tarnybos įstatymo nustatyta tvarka priima į pareigas ir iš pareigų atleidžia Lietuvos vyriausiąjį archyvarą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1373](../../pakeitimai/2018/XIII-1373.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12041
 
 9) Lietuvos vyriausiojo archyvaro teikimu steigia valstybės archyvus ir paveda Kultūros ministerijai įgyvendinti dalį šių įstaigų savininko teisių ir pareigų;
 
@@ -308,7 +310,9 @@ Straipsnio pakeitimai:
 
 1. Lietuvos vyriausiojo archyvaro tarnyba yra Vyriausybės įstaiga, padedanti Lietuvos vyriausiajam archyvarui įgyvendinti archyvų ir dokumentų srities valstybinį administravimą.
 
-2. Lietuvos vyriausiojo archyvaro tarnybai vadovauja Lietuvos vyriausiasis archyvaras. Jį skiria ir atleidžia Vyriausybė įstatymų nustatyta tvarka.
+2. Lietuvos vyriausiojo archyvaro tarnybai vadovauja Lietuvos vyriausiasis archyvaras. Jį Valstybės tarnybos įstatymo nustatyta tvarka priima į pareigas ir iš pareigų atleidžia Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1373](../../pakeitimai/2018/XIII-1373.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12041
 
 3. Lietuvos vyriausiojo archyvaro tarnyba yra viešasis juridinis asmuo, turintis sąskaitų bankuose ir antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
 
@@ -703,3 +707,8 @@ Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 2, 5 ir 18 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2241](../../pakeitimai/2015/XII-2241.md), 2015-12-23, paskelbta TAR 2016-01-06, i. k. 2016-00370
 Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 4 ir 16 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1373](../../pakeitimai/2018/XIII-1373.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12041
+Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 5 ir 6 straipsnių pakeitimo įstatymas
