@@ -45,7 +45,9 @@ Tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerij
 
 3. Pakaitinis pataisos pareigūnas – pataisos pareigūnas, pakeičiantis laikinai negalintį eiti pareigų pataisos pareigūną.
 
-4. Pataisos pareigūnas – statutinis valstybės tarnautojas, priimtas į tarnybą Kalėjimų departamente ar jam pavaldžioje įstaigoje.
+4. Pataisos pareigūnas – šiame statute nustatyta tvarka į pataisos pareigūno pareigas priimtas statutinis valstybės tarnautojas, atliekantis įstatymuose nustatytas funkcijas, kuriomis užtikrinamas Kalėjimų departamentui ar jam pavaldžiai įstaigai įstatymuose nustatytų uždavinių ir funkcijų įgyvendinimas, turintis įstatymų suteiktus viešojo administravimo įgaliojimus dėl sau nepavaldžių asmenų ir (ar) vadovaujantis kitiems pataisos pareigūnams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1382](../../pakeitimai/2018/XIII-1382.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12050
 
 5. Prievarta – pataisos pareigūno veiklos metodas, kuris taikomas, kai nevykdomi Kalėjimų departamento, pataisos įstaigos arba tardymo izoliatoriaus administracijos reikalavimai ar nurodymai arba siekiama išvengti pavojaus.
 Papildyta straipsnio dalimi:
@@ -1652,3 +1654,8 @@ Lietuvos Respublikos tarnybos kalėjimų departamente prie Lietuvos Respublikos 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-697](../../pakeitimai/2017/XIII-697.md), 2017-10-19, paskelbta TAR 2017-10-27, i. k. 2017-16999
 Lietuvos Respublikos tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerijos statuto antrojo skirsnio ir 10, 11, 13, 16, 18, 23, 24, 29, 30, 33, 34, 36, 37, 38, 40, 43, 44, 46, 47 straipsnių pakeitimo, Statuto papildymo 10-1, 16-1, 29-1, 35-1, 38-1 straipsniais ir priedu ir 48 straipsnio pripažinimo netekusiu galios įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1382](../../pakeitimai/2018/XIII-1382.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12050
+Lietuvos Respublikos Tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerijos statuto 2 straipsnio pakeitimo įstatymas
