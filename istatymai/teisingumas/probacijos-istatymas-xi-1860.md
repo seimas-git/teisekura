@@ -37,7 +37,9 @@ BENDROSIOS NUOSTATOS
 
 10. Probuojamojo resocializacija – priemonių, kuriomis skatinami probuojamojo gebėjimai gyventi nenusikalstant ir jo socialinė integracija, visuma.
 
-11. Probuotojas – asmuo, priimtas į probacijos tarnybą Lietuvos Respublikos tarnybos Kalėjimų departamente prie Lietuvos Respublikos teisingumo ministerijos statuto nustatyta tvarka ir vykdantis probaciją.
+11. Probuotojas – pataisos pareigūnas, vykdantis probaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1388](../../pakeitimai/2018/XIII-1388.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12056
 
 3 straipsnis. Probacijos vykdymą reglamentuojančių įstatymų taikymas
 
@@ -523,3 +525,8 @@ Lietuvos Respublikos probacijos įstatymo Nr. XI-1860 6, 22, 23 ir 30 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-956](../../pakeitimai/2017/XIII-956.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21672
 Lietuvos Respublikos probacijos įstatymo Nr. XI-1860 6, 14 ir 19 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1388](../../pakeitimai/2018/XIII-1388.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12056
+Lietuvos Respublikos probacijos įstatymo Nr. XI-1860 2 straipsnio pakeitimo įstatymas
