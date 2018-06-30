@@ -214,6 +214,11 @@ Pakeistas straipsnio pavadinimas:
 Papildyta straipsnio dalimi:
 [Nr. XII-2679](../../pakeitimai/2016/XII-2202.md), 2016-10-12, paskelbta TAR 2016-10-17, i. k. 2016-25273
 
+7. Valstybinė mokesčių inspekcija Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais savo interneto svetainėje skelbia paramos dalyko, nurodyto šio įstatymo 4 straipsnio 2 dalies 2 punkte, gavėjus ir jiems kiekvienais metais pervestų piniginių lėšų sumas, taip pat paskutiniais praėjusiais metais pervestų piniginių lėšų patikslintus duomenis.
+TAR pastaba. 7 dalies nuostatos taikomos viešinant informaciją apie paramos gavėjus ir jų 2017 metais ir vėlesniais metais gautą paramą piniginėmis lėšomis, sudarančiomis pajamų mokesčio dalį iki 2 procentų gyventojo pajamų mokesčio sumos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1309](../../pakeitimai/2018/XIII-1309.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10962
+
 12 straipsnis. Labdaros ir paramos kontrolė
 
 1. Valstybinė mokesčių inspekcija kontroliuoja labdaros ir paramos teikimą, gavimą ir naudojimą.
@@ -273,7 +278,7 @@ Ginčai dėl labdaros ir paramos nagrinėjami Lietuvos Respublikos įstatymų nu
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -371,3 +376,8 @@ Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 pakeitimo įstatymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-486](../../pakeitimai/2017/XIII-486.md), 2017-06-22, paskelbta TAR 2017-06-29, i. k. 2017-11073
 Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 10 ir 13 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1309](../../pakeitimai/2018/XIII-1309.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10962
+Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 11 straipsnio pakeitimo įstatymas
