@@ -250,6 +250,10 @@ Straipsnio punkto pakeitimai:
 
 3. Kai, siekiant gauti vartojimo kreditą skelbiamomis sąlygomis, privaloma sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, vartojimo kredito sutartyje aiškiai nurodomos vartojimo kredito gavėjui taikomos su papildomų paslaugų teikimu susijusios išlaidos.
 
+31. Kai sudaroma vartojimo kredito sutartis susieta su lyginamuoju indeksu, kaip jis apibrėžtas 2016 m. birželio 8 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/1011 dėl indeksų, kurie kaip lyginamieji indeksai naudojami finansinėse priemonėse ir finansinėse sutartyse arba siekiant įvertinti investicinių fondų veiklos rezultatus, kuriuo iš dalies keičiami direktyvos 2008/48/EB ir 2014/17/ES bei Reglamentas (ES) Nr. 596/2014, 3 straipsnio 1 dalies 3 punkte, vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas, vartojimo kredito gavėjui atskirame dokumente, kuris gali būti pridėtas prie standartinės informacijos apie vartojimo kreditą formos, pateikia lyginamojo indekso ir jo administratoriaus pavadinimą ir nurodo galimą poveikį vartojimo kredito gavėjui.
+Papildyta straipsnio dalimi:
+[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
+
 4. Bet kokia papildoma informacija, kurią vartojimo kredito davėjas suteikia vartojimo kredito gavėjui, pateikiama atskiru dokumentu, kuris gali būti pridedamas prie standartinės informacijos apie vartojimo kreditą formos.
 
 5. Kai su vartojimo kredito gavėju bendraujama telefonu, pagrindinę informaciją apie finansinę paslaugą sudaro šio straipsnio 2 dalies 3, 4, 5, 6 ir 8 punktuose nurodyta informacija, taip pat bendros vartojimo kredito kainos metinė norma su kartu pateikiamu jos apskaičiavimo pavyzdžiu ir nurodoma bendra vartojimo kredito gavėjo mokama suma.
