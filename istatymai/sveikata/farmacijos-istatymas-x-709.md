@@ -2276,7 +2276,9 @@ Straipsnio dalies pakeitimai:
 
 3. Siūlyti parduoti Lietuvos Respublikoje vaistinius preparatus nuotoliniu būdu taip pat gali kitoje EEE valstybėje įsisteigę asmenys, turintys teisę siūlyti parduoti vaistinius preparatus gyventojams nuotoliniu būdu. Šiems asmenims netaikomi šio įstatymo 35 straipsnio 9 dalyje nurodyti reikalavimai.
 
-4. Siūlyti parduoti Lietuvos Respublikoje nuotoliniu būdu leidžiama tik registruotus nereceptinius vaistinius preparatus. Šis reikalavimas taikomas ir šio straipsnio 3 dalyje nurodytiems asmenims.
+4. Siūlyti parduoti Lietuvos Respublikoje nuotoliniu būdu leidžiama registruotus receptinius vaistinius preparatus pagal elektroninius receptus, išskyrus vaistinius preparatus, kurių sudėtyje yra narkotinių ir (ar) psichotropinių medžiagų, įrašytų į sveikatos apsaugos ministro tvirtinamus kontroliuojamų narkotinių ir psichotropinių medžiagų sąrašus, ir nereceptinius vaistinius preparatus. Šis reikalavimas taikomas ir šio straipsnio 3 dalyje nurodytiems asmenims.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1408](../../pakeitimai/2018/XIII-1408.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11508
 
 5. Siūlyti parduoti nuotoliniu būdu kitai EEE valstybei galima tik vaistinius preparatus, kurie registruoti toje EEE valstybėje ir kurie joje yra priskirti prie nereceptinių vaistinių preparatų.
 Straipsnio dalies pakeitimai:
