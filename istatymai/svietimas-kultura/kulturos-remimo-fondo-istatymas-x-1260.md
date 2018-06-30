@@ -12,11 +12,16 @@ Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas reglamentuoja Kultūros rėmimo fondo (toliau – Fondas), kurio lėšos skiriamos kultūrai ir menui remti, administravimą ir likvidavimą, lėšų šaltinius ir lėšų naudojimą.
+Šis įstatymas reglamentuoja Kultūros rėmimo fondo (toliau – Fondas), kurio lėšos skiriamos kultūrai ir menui remti, statusą, lėšų šaltinius, lėšų naudojimo pagrindus, Fondo veiklos garantijas ir Fondo likvidavimą.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1458](../../pakeitimai/2018/XIII-1458.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11771
 
 2 straipsnis. Kultūros rėmimo fondo statusas
 
-1. Fondo nuostatus tvirtina Lietuvos Respublikos Vyriausybė.
+1. Neteko galios nuo 2019-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1458](../../pakeitimai/2018/XIII-1458.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11771
 
 2. Fondas nėra juridinis asmuo.
 
@@ -49,7 +54,9 @@ Straipsnio dalies pakeitimai:
 
 2. Lietuvos kultūros taryba kultūros ministro nustatyta tvarka priima sprendimus dėl Fondo lėšų skyrimo.
 
-3. Kultūros ministras tvirtina Fondo lėšomis finansuojamų projektų teikimo gaires. Šiose gairėse nustatoma Fondo rėmimo sritys ir jų prioritetai, rėmimo ir vertinimo kriterijai, paraiškos forma, projektų teikimo, lėšų skyrimo ir atsiskaitymo už panaudotas lėšas tvarka.
+3. Kultūros ministras tvirtina Fondo lėšomis finansuojamų projektų teikimo gaires. Šiose gairėse nustatoma Fondo rėmimo sritys ir jų prioritetai, rėmimo ir vertinimo kriterijai, projektų teikimo, lėšų skyrimo ir atsiskaitymo už panaudotas lėšas tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1458](../../pakeitimai/2018/XIII-1458.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11771
 
 5 straipsnis. Fondo veiklos garantijos
 
