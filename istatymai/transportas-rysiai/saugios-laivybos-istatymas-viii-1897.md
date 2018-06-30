@@ -908,7 +908,9 @@ JURIDINIAI ASMENYS, KITOS ORGANIZACIJOS IR JŲ PADALINIAI, VYKDANTYS SU SAUGIA L
 
 3) įmonė pažeidžia uosto laivybos, uosto naudojimo, laivų įgulų darbo režimo ir poilsio reikalavimus – uostą valdančios įmonės motyvuotu teikimu;
 
-4) atestuotos įmonės veikla gali padaryti žalos Lietuvos Respublikos gamtai, kelti grėsmę žmonių gyvybei ir sveikatai – Lietuvos Respublikos aplinkos ministerijos Klaipėdos regiono aplinkos apsaugos departamento ir Klaipėdos visuomenės sveikatos centro motyvuotu teikimu;
+4) atestuotos įmonės veikla gali padaryti žalos Lietuvos Respublikos gamtai, kelti grėsmę žmonių gyvybei ir sveikatai – Aplinkos apsaugos departamento ir Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos motyvuotu teikimu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-783](../../pakeitimai/2017/XIII-783.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18846
 
 5) įmonė pateikia prašymą Administracijai sustabdyti atestuotą veiklą ar jos dalį.
 
@@ -1151,3 +1153,8 @@ Lietuvos Respublikos saugios laivybos įstatymo Nr. VIII-1897 2 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-762](../../pakeitimai/2017/XIII-762.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18814
 Lietuvos Respublikos saugios laivybos įstatymo Nr. VIII-1897 2, 3 ir 4 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-783](../../pakeitimai/2017/XIII-783.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18846
+Lietuvos Respublikos saugios laivybos įstatymo Nr. VIII-1897 40 straipsnio pakeitimo įstatymas
