@@ -799,7 +799,9 @@ Straipsnio pakeitimai:
 
 7. Už patvirtintų savivaldybių atliekų tvarkymo planų priemonių įgyvendinimą, už savivaldybės teritorijoje esančių komunalinių atliekų ir atliekų, kurių turėtojo nustatyti neįmanoma arba kuris neegzistuoja, sutvarkymo organizavimą atsakinga savivaldybės vykdomoji institucija.
 
-8. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka savivaldybė teikia atitinkamam Aplinkos ministerijos regiono aplinkos apsaugos departamentui informaciją apie įstatymuose ir kituose teisės aktuose savivaldybėms nustatytų reikalavimų ir valstybiniame strateginiame atliekų tvarkymo plane nustatytų užduočių vykdymą atliekų tvarkymo srityje.
+8. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka savivaldybė teikia Aplinkos apsaugos departamentui informaciją apie įstatymuose ir kituose teisės aktuose savivaldybėms nustatytų reikalavimų ir valstybiniame strateginiame atliekų tvarkymo plane nustatytų užduočių vykdymą atliekų tvarkymo srityje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-773](../../pakeitimai/2017/XIII-773.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18827
 
 Straipsnio pakeitimai:
 [Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
@@ -2193,3 +2195,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 7 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 4, 7, 17, 34-1, 34-2, 34-4, 34-5, 34-7, 34-12, 34-15, 34-16, 34-18, 34-19, 34-22, 34-23 straipsnių pakeitimo, 18 straipsnio pripažinimo netekusiu galios ir Įstatymo papildymo devintuoju-1 skirsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-773](../../pakeitimai/2017/XIII-773.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18827
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 28 straipsnio pakeitimo įstatymas
