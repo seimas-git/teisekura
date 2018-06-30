@@ -456,7 +456,10 @@ SAUGOMŲ RŪŠIŲ APSAUGOS KONTROLĖ IR ATSAKOMYBĖ
 
 24 straipsnis. Saugomų rūšių apsaugos valstybinė kontrolė
 
-Saugomų rūšių apsaugos valstybinę kontrolę atlieka Aplinkos ministerijai pavaldūs teritoriniai valstybinio administravimo subjektai – regionų aplinkos apsaugos departamentai įstatymų ar kitų teisės aktų nustatyta tvarka.
+Saugomų rūšių apsaugos valstybinę kontrolę atlieka Aplinkos apsaugos departamentas įstatymų ar kitų teisės aktų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIII-778](../../pakeitimai/2017/XIII-778.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18832
 
 25 straipsnis. Atsakomybė už šio įstatymo pažeidimus
 
@@ -578,8 +581,8 @@ VEIKLOS RŪŠIŲ, GALINČIŲ SUKELTI GRĖSMĘ GRIEŽTAI SAUGOMŲ RŪŠIŲ INDIVI
 
 _________________
 
-Lietuvos Respublikos
-saugomų gyvūnų, augalų, grybų rūšių įstatymo
+Lietuvos Respublikos saugomų gyvūnų,
+augalų, grybų rūšių įstatymo
 2 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
@@ -609,3 +612,8 @@ Lietuvos Respublikos saugomų gyvūnų, augalų, grybų rūšių ir bendrijų į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2684](../../pakeitimai/2016/XII-2684.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25851
 Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatymo Nr. VIII-499 2 ir 15 straipsnių ir 2 priedo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-778](../../pakeitimai/2017/XIII-778.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18832
+Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatymo Nr. VIII-499 24 straipsnio pakeitimo įstatymas
