@@ -382,21 +382,16 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 6. Darbdavys, kurio vidutinis darbuotojų skaičius yra daugiau kaip penkiasdešimt, privalo priimti ir įprastais darbovietėje būdais paskelbti lygių galimybių politikos įgyvendinimo ir vykdymo priežiūros principų įgyvendinimo priemones.
 
-27 straipsnis. Darbuotojo asmens duomenų ir jo teisės į privatų gyvenimą apsauga
+27 straipsnis. Darbuotojų teisės į privatų gyvenimą ir į asmens duomenų apsaugą
 
-1. Darbdavys privalo gerbti darbuotojo teisę į privatų gyvenimą, užtikrinti darbuotojo asmens duomenų apsaugą.
+1. Darbdavys privalo gerbti darbuotojų teises į privatų gyvenimą ir į asmens duomenų apsaugą.
 
-2. Darbdaviui draudžiama tvarkyti su darbo reikmėmis nesusijusius (perteklinius) darbuotojo asmens duomenis, taip pat pateikti darbuotojo asmens duomenis tretiesiems asmenims, išskyrus įstatymuose nustatytus atvejus.
+2. Darbdaviui įgyvendinant nuosavybės ar valdymo teises į darbo vietoje naudojamas informacines ir komunikacines technologijas, negali būti pažeidžiamas darbuotojų asmeninio susižinojimo slaptumas.
 
-3. Darbuotojai turi būti supažindinti su informacinių ir komunikacinių technologijų naudojimo bei darbuotojų stebėsenos ir kontrolės darbo vietoje tvarka.
+3. Darbuotojų teisės į privatų gyvenimą įgyvendinimo ypatumus gali nustatyti įstatymai ir kitos darbo teisės normos.
 
-4. Darbdaviui įgyvendinant nuosavybės ar valdymo teises į darbo vietoje naudojamas informacines ir komunikacines technologijas, negali būti pažeidžiamas darbuotojo asmeninio susižinojimo slaptumas.
-
-5. Vaizdo stebėjimas ir garso įrašymas darbo vietoje gali būti vykdomas, kai dėl darbo specifikos būtina užtikrinti asmenų, turto ar visuomenės saugumą ir kitais atvejais, kai kiti būdai ar priemonės yra nepakankami ir (arba) netinkami siekiant išvardytų tikslų, išskyrus atvejus, kai tiesiogiai siekiama kontroliuoti darbo kokybę ir mastą. Apie vaizdo stebėjimą ir garso įrašymą konkrečioje darbovietės vietoje informuojama vaizdiniu žymeniu matomoje vietoje.
-
-6. Darbuotojo asmens duomenų teisinę apsaugą ir teisės į privatų gyvenimą įgyvendinimo ypatumus gali nustatyti įstatymai ir kitos darbo teisės normos.
-
-7. Darbdavys, kurio vidutinis darbuotojų skaičius yra daugiau kaip penkiasdešimt, privalo priimti ir įprastais darbovietėje būdais paskelbti darbuotojų asmens duomenų saugojimo politiką ir jos įgyvendinimo priemones.
+Straipsnio pakeitimai:
+[Nr. XIII-1430](../pakeitimai/2018/XIII-946.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11737
 
 28 straipsnis. Darbuotojo šeiminių įsipareigojimų gerbimas
 
@@ -3784,3 +3779,13 @@ Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-243](../pakeitimai/2017/XIII-243.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05914
 Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymo Nr. XII-2603 1 straipsniu patvirtinto Lietuvos Respublikos darbo kodekso 133 ir 134 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-946](../pakeitimai/2018/XIII-946.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21636
+Lietuvos Respublikos darbo kodekso 63 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1430](../pakeitimai/2018/XIII-946.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11737
+Lietuvos Respublikos darbo kodekso 27 straipsnio pakeitimo įstatymas
