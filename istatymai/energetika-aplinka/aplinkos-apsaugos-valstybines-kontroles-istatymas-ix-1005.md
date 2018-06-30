@@ -135,7 +135,7 @@ Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje organizuoja Aplink
 
 6 straipsnis. Aplinkos apsaugos valstybinės kontrolės vykdymas
 
-Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo regionų aplinkos apsaugos departamentai, Aplinkos apsaugos agentūra, Valstybinė miškų tarnyba, Valstybinei saugomų teritorijų tarnybai prie Aplinkos ministerijos pavaldžios parkų ir rezervatų direkcijos, Lietuvos geologijos tarnyba prie Aplinkos ministerijos (toliau – aplinkos apsaugos valstybinę kontrolę vykdančios institucijos).
+Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo biudžetinės įstaigos Aplinkos apsaugos departamentas, Aplinkos apsaugos agentūra, Valstybinė miškų tarnyba, Valstybinei saugomų teritorijų tarnybai prie Aplinkos ministerijos pavaldžios parkų ir rezervatų direkcijos, Lietuvos geologijos tarnyba prie Aplinkos ministerijos (toliau – aplinkos apsaugos valstybinę kontrolę vykdančios institucijos).
 
 Straipsnio pakeitimai:
 [Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
@@ -143,6 +143,7 @@ Straipsnio pakeitimai:
 [Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
 Straipsnio pakeitimai:
 [Nr. XII-1952](../../pakeitimai/2015/XII-1952.md), 2015-10-01, paskelbta TAR 2015-10-08, i. k. 2015-14939
+[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 
 7 straipsnis. Aplinkos apsaugos valstybinės kontrolės priežiūra
 
@@ -199,9 +200,13 @@ Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo Aplinkos min
 
 1. Vyriausiojo valstybinio aplinkos apsaugos inspektoriaus, vyresniojo valstybinio aplinkos apsaugos inspektoriaus, valstybinio aplinkos apsaugos inspektoriaus galios suteikiamos aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančios institucijos ir aplinkos apsaugos valstybinę kontrolę vykdančių institucijų valstybės tarnautojams priimant juos į šias pareigas arba aplinkos ministro įsakymu.
 
-2. Kitiems Aplinkos ministerijos sistemos valstybės tarnautojams ir valstybiniams miškų pareigūnams aplinkos apsaugos valstybinės kontrolės pareigūnų galios suteikiamos aplinkos ministro įsakymu.
+2. Neteko galios nuo 2018-07-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 
-3. Aplinkos ministras šio straipsnio 2 dalyje nustatytu atveju negali suteikti didesnių negu vyresniojo valstybinio aplinkos apsaugos inspektoriaus galių.
+3. Neteko galios nuo 2018-07-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 
 4. Aplinkos apsaugos valstybinės kontrolės pareigūnų galių sustabdymo ir atėmimo atvejus bei tvarką nustato aplinkos ministras.
 
@@ -513,10 +518,12 @@ Aplinkai kenksmingą veiklą sustabdyti turi teisę tik vyriausieji valstybiniai
 
 27 straipsnis. Atvejai, kai aplinkai kenksminga veikla sustabdoma nedelsiant
 
-Šio Įstatymo 25 straipsnio 2 ir 3 punktuose nustatytais atvejais aplinkos apsaugos valstybinės kontrolės pareigūnas aplinkai kenksmingą veiklą sustabdo nedelsdamas (nenustatomas pasirengimo sustabdyti aplinkai kenksmingą veiklą terminas) ir apie tai praneša regiono aplinkos apsaugos departamentui, kurio teritorijoje sustabdoma aplinkai kenksminga veikla, ir institucijos, kurios pareigūnas sustabdė aplinkai kenksmingą veiklą, aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančiai institucijai.
+Šio Įstatymo 25 straipsnio 2 ir 3 punktuose nustatytais atvejais aplinkos apsaugos valstybinės kontrolės pareigūnas aplinkai kenksmingą veiklą sustabdo nedelsdamas (nenustatomas pasirengimo sustabdyti aplinkai kenksmingą veiklą terminas) ir apie tai praneša Aplinkos apsaugos departamento vadovui ar jo įgaliotam pareigūnui ir aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančiai institucijai.
 
 Straipsnio pakeitimai:
 [Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
+Straipsnio pakeitimai:
+[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 
 28 straipsnis. Atvejai, kai nustatomas pasirengimo sustabdyti aplinkai kenksmingą veiklą terminas
 
@@ -576,7 +583,9 @@ Straipsnio pakeitimai:
 
 37 straipsnis. Nutarimo sustabdyti aplinkai kenksmingą veiklą apskundimas
 
-1. Regiono aplinkos apsaugos departamento aplinkos apsaugos valstybinės kontrolės pareigūno priimtas nutarimas sustabdyti aplinkai kenksmingą veiklą skundžiamas per 10 dienų nuo jo priėmimo dienos regiono aplinkos apsaugos departamento aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančiai institucijai.
+1. Aplinkos apsaugos valstybinės kontrolės pareigūno priimtas nutarimas sustabdyti aplinkai kenksmingą veiklą per 10 dienų nuo jo priėmimo gali būti skundžiamas aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančiai institucijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 
 2. Skundo padavimas nesustabdo nutarimo sustabdyti aplinkai kenksmingą veiklą vykdymo.
 
@@ -851,9 +860,13 @@ Straipsnio pakeitimai:
 
 2. Neetatiniams aplinkos apsaugos inspektoriams išduodami jų galias patvirtinantys aplinkos ministro nustatyto pavyzdžio pažymėjimai.
 
-3. Pažymėjimus išduoda Aplinkos ministerija arba jos įgaliota institucija ir regionų aplinkos apsaugos departamentai.
+3. Pažymėjimus neetatiniams aplinkos apsaugos inspektoriams išduoda Aplinkos apsaugos departamentas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 
-4. Aplinkos ministerija arba jos įgaliota institucija suteikia galias neetatiniams aplinkos apsaugos inspektoriams veikti visoje Lietuvos Respublikos teritorijoje. Regionų aplinkos apsaugos departamentai suteikia galias veikti jų kontroliuojamoje teritorijoje.
+4. Aplinkos apsaugos departamentas suteikia galias neetatiniams aplinkos apsaugos inspektoriams veikti visoje Lietuvos Respublikos teritorijoje ar jos dalyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
 
 Straipsnio pakeitimai:
 [Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
