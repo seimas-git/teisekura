@@ -627,7 +627,9 @@ KREMAVIMO, BALZAMAVIMO IR LAIDOJIMO PASLAUGŲ TEIKIMO PRIEŽIŪRA IR KONTROLĖ
 Straipsnio dalies pakeitimai:
 [Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
 
-2. Aplinkos ministerijos regionų aplinkos apsaugos departamentai ir kitos valstybinės priežiūros institucijos pagal kompetenciją prižiūri kremavimo įmonių, balzamavimo, laidojimo paslaugų teikėjų ir kapinių prižiūrėtojų veiklą ir kontroliuoja, kaip jie vykdo aplinkos apsaugos, asmens duomenų tvarkymo ir apsaugos reikalavimus, nustatytus šiame įstatyme ir kituose teisės aktuose.
+2. Aplinkos apsaugos departamentas ir kitos valstybinės priežiūros institucijos pagal kompetenciją prižiūri kremavimo įmonių, balzamavimo, laidojimo paslaugų teikėjų ir kapinių prižiūrėtojų veiklą ir kontroliuoja, kaip jie vykdo aplinkos apsaugos, asmens duomenų tvarkymo ir apsaugos reikalavimus, nustatytus šiame įstatyme ir kituose teisės aktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-780](../../pakeitimai/2017/XIII-780.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18835
 
 3. Šio straipsnio 1 ir 2 dalyse nurodytos institucijos, nustačiusios šiame įstatyme ir kituose teisės aktuose nustatytų kremavimo veiklai taikomų reikalavimų pažeidimus, gali teikti pasiūlymus kremavimo veiklos licencijas išduodančiai institucijai dėl licencijos galiojimo sustabdymo.
 
@@ -757,3 +759,8 @@ Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 22 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-857](../../pakeitimai/2017/XIII-857.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20341
 Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 1, 2, 6, 13, 15, 25 ir 27 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-780](../../pakeitimai/2017/XIII-780.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18835
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 30 straipsnio pakeitimo įstatymas
