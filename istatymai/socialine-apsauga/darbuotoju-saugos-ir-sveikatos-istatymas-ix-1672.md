@@ -78,7 +78,9 @@ Straipsnio dalies pakeitimai:
 
 15. Įvykis darbe, dėl kurio darbuotojas patiria žalą sveikatai, – įvykis, įskaitant eismo įvykį, dėl kurio darbuotojas patiria žalą sveikatai arba dėl kurio darbuotojas miršta, nustatyta tvarka tiriamas nustatant jo priežastinį ryšį su darbu ir pripažįstamas ar nepripažįstamas nelaimingu atsitikimu darbe.
 
-16. Neįgalusis – kaip nustatyta Neįgaliųjų socialinės integracijos įstatymo 2 straipsnio 8 dalyje.
+16. Neįgalusis – kaip nustatyta Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 17. Neteko galios nuo 2017-07-01
 Straipsnio dalies naikinimas:
@@ -173,9 +175,13 @@ DARBUOTOJŲ SAUGOS IR SVEIKATOS VALDYMAS
 PIRMASIS SKIRSNIS
 DARBUOTOJŲ SAUGOS IR SVEIKATOS VIEŠASIS ADMINISTRAVIMAS. SOCIALINIŲ PARTNERIŲ BENDRADARBIAVIMAS
 
-5 straipsnis. Darbuotojų saugos ir sveikatos viešasis administravimas
+5 straipsnis. Ministerijų kompetencija darbuotojų saugos ir sveikatos srityje
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
-1. Socialinės apsaugos ir darbo ministerija ir Sveikatos apsaugos ministerija įgyvendina valstybės politiką darbuotojų saugos ir sveikatos srityje, vadovaudamosi Lietuvos Respublikos Konstitucija, Darbo kodeksu, įstatymais, Vyriausybės nutarimais ir kitais norminiais teisės aktais.
+1. Lietuvos Respublikos socialinės apsaugos ir darbo ministerija ir Lietuvos Respublikos sveikatos apsaugos ministerija formuoja valstybės politiką darbuotojų saugos ir sveikatos srityje, organizuoja, koordinuoja ir kontroliuoja šios politikos įgyvendinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 2. Socialinės apsaugos ir darbo ministras arba šis ministras su kitu (kitais) ministru tvirtina atitinkamus darbuotojų saugos ir sveikatos norminius teisės aktus, nustatydamas jų įsigaliojimo ir taikymo tvarką. Sveikatos apsaugos ministras tvirtina sveikatos saugos reglamentus (higienos normas). Juose nustato darbuotojų sveikatai nekenksmingus darbo aplinkos veiksnių dydžius.
 
@@ -196,23 +202,21 @@ Valstybės, darbuotojų ir darbdavių interesams saugos ir sveikatos srityje der
 
 8 straipsnis. Mokymas saugos ir sveikatos srityje
 
-1. Darbuotojų saugos ir sveikatos specialistus pagal specialias programas ekonominėms veiklos sritims rengia mokyklos ir mokymo įstaigos, turinčios Lietuvos Respublikos švietimo ir mokslo ministerijos išduotas licencijas mokyti pagal tokias programas. Statinių projektavimo, statinių statybos saugos ir sveikatos koordinatorius pagal specialias programas rengia Lietuvos Respublikos aukštosios mokyklos.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1581](../../pakeitimai/2015/XII-1581.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05694
+1. Darbuotojų saugos ir sveikatos specialistai rengiami vadovaujantis socialinės apsaugos ir darbo ministro patvirtintais Mokymo ir žinių darbuotojų saugos ir sveikatos klausimais tikrinimo bendraisiais nuostatais (toliau – Mokymo ir žinių darbuotojų saugos ir sveikatos klausimais tikrinimo bendrieji nuostatai).
 
 2. Aukštųjų mokyklų studentai, profesinių mokyklų mokiniai privalo būti mokomi darbuotojų saugos ir sveikatos reikalavimų pagal įgyjamas kvalifikacijas ir profesijas.
 
 3. Bendrojo ugdymo mokyklos privalo supažindinti mokinius su bendraisiais saugos ir sveikatos darbe ir buityje reikalavimais.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1581](../../pakeitimai/2015/XII-1581.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05694
 
-4. Profesinės sveikatos specialistais gali dirbti sveikatos priežiūros specialistai, turintys aukštąjį medicinos, visuomenės sveikatos ar slaugos išsilavinimą ir atitinkantys sveikatos apsaugos ministro nustatytus kvalifikacinius reikalavimus.
+4. Profesinės sveikatos specialistais gali dirbti sveikatos priežiūros specialistai, atitinkantys sveikatos apsaugos ministro nustatytus kvalifikacinius reikalavimus.
 
-5. Statinių projektavimo, statinių statybos saugos ir sveikatos koordinatorių mokymo ir jų žinių tikrinimo tvarkos aprašą tvirtina aplinkos ministras ir socialinės apsaugos ir darbo ministras.
-
+5. Statinių projektavimo, statinių statybos saugos ir sveikatos koordinatoriai rengiami vadovaujantis aplinkos ministro ir socialinės apsaugos ir darbo ministro nustatyta statinių projektavimo, statinių statybos saugos ir sveikatos koordinatorių mokymo ir jų žinių tikrinimo tvarka.
 Straipsnio pakeitimai:
 [Nr. X-1169](../../pakeitimai/2007/X-1169.md), 2007-06-07, Žin., 2007, Nr. 69-2720 (2007-06-23)
 [Nr. XI-802](../../pakeitimai/2010/XI-802.md), 2010-05-11, Žin., 2010, Nr. 60-2961 (2010-05-25)
+
+Straipsnio pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 9 straipsnis. Darbuotojų saugos ir sveikatos mokslinio tyrimo darbų finansavimas
 
@@ -247,28 +251,26 @@ Straipsnio pakeitimai:
 
 12 straipsnis. Darbuotojų saugos ir sveikatos prevencinių priemonių organizavimas įmonėse
 
-1. Darbdavys, siekdamas užtikrinti darbuotojų saugą ir sveikatą, paskiria vieną ar daugiau darbuotojų saugos ir sveikatos specialistų arba steigia darbuotojų saugos ir sveikatos tarnybą (toliau šiame straipsnyje – darbdavio paskirti asmenys). Jeigu įmonėje nėra tokių asmenų arba jų nepakanka, kad būtų tinkamai organizuojamos darbuotojų saugos ir sveikatos prevencinės priemonės, darbdavys gali sudaryti sutartį su Lietuvos Respublikos ar bet kurios Europos Sąjungos valstybės narės ar kitos Europos ekonominės erdvės valstybės (toliau šiame straipsnyje – valstybė narė) piliečiu, kitu fiziniu asmeniu, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, (toliau šiame straipsnyje – fizinis asmuo) ir (ar) Lietuvos Respublikoje įsteigtu juridiniu asmeniu ar kitoje valstybėje narėje įsteigtu juridiniu asmeniu ar kita organizacija, ar jų filialais (toliau šiame straipsnyje – juridinis asmuo) dėl darbuotojų saugos ir sveikatos tarnybos funkcijų ar jų dalies atlikimo. Visais atvejais darbuotojų saugos ir sveikatos specialistų, atsižvelgiant į įmonės ekonominės veiklos rūšį, darbuotojų skaičių ir profesinę riziką, turi būti pakankamai, kad jie galėtų organizuoti įmonėje darbuotojų saugos ir sveikatos prevencines priemones.
+1. Darbdavys, siekdamas užtikrinti darbuotojų saugą ir sveikatą, paskiria vieną ar daugiau darbuotojų saugos ir sveikatos specialistų arba steigia darbuotojų saugos ir sveikatos tarnybą (toliau šiame straipsnyje – darbdavio paskirti asmenys). Jeigu įmonėje nėra tokių asmenų arba jų nepakanka, kad būtų tinkamai organizuojamos darbuotojų saugos ir sveikatos prevencinės priemonės, darbdavys gali sudaryti sutartį su Lietuvos Respublikos arba bet kurios kitos Europos Sąjungos valstybės narės ar kitos Europos ekonominės erdvės valstybės (toliau šiame straipsnyje – valstybė narė) piliečiu, kitu fiziniu asmeniu, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis (toliau šiame straipsnyje – fizinis asmuo), ir (ar) Lietuvos Respublikoje įsteigtu juridiniu asmeniu ar kitoje valstybėje narėje įsteigtu juridiniu asmeniu ar kita organizacija, ar jų filialais (toliau šiame straipsnyje – juridinis asmuo) dėl darbuotojų saugos ir sveikatos tarnybos funkcijų ar jų dalies atlikimo. Visais atvejais darbuotojų saugos ir sveikatos specialistų, atsižvelgiant į įmonės ekonominės veiklos rūšį, darbuotojų skaičių ir profesinę riziką, turi būti pakankamai, kad jie galėtų organizuoti įmonėje darbuotojų saugos ir sveikatos prevencines priemones.
 
-2. Darbuotojų saugos ir sveikatos tarnybų įmonėse steigimo tvarką, darbdavio paskirtų asmenų funkcijas, teises, pareigas nustato Įmonių darbuotojų saugos ir sveikatos tarnybų pavyzdiniai nuostatai. Juos tvirtina socialinės apsaugos ir darbo ministras ir sveikatos apsaugos ministras. Šiuose nuostatuose, atsižvelgiant į ekonominės veiklos rūšis, darbuotojų skaičių ir profesinę riziką, nustatoma, kiek privalo būti darbdavio paskirtų asmenų, juridinio asmens darbuotojų saugos ir sveikatos specialistų ir (ar) fizinių asmenų, atliekančių darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, ir ekonominės veiklos rūšys, kurių įmonėse, atsižvelgiant į darbuotojų skaičių ir profesinę riziką, darbuotojų saugos ir sveikatos tarnybos funkcijas gali atlikti darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas asmuo, kuris yra baigęs mokymus ir kurio žinios patikrintos Valstybinės darbo inspekcijos, vadovaujantis socialinės apsaugos ir darbo ministro patvirtintais Mokymo ir žinių darbuotojų saugos ir sveikatos klausimais tikrinimo bendraisiais nuostatais.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2607](../../pakeitimai/2016/XII-2607.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23712
+2. Darbuotojų saugos ir sveikatos tarnybų įmonėse steigimo tvarką, darbdavio paskirtų asmenų funkcijas, teises ir pareigas nustato Įmonių darbuotojų saugos ir sveikatos tarnybų pavyzdiniai nuostatai. Juos tvirtina socialinės apsaugos ir darbo ministras ir sveikatos apsaugos ministras. Šiuose nuostatuose, atsižvelgiant į ekonominės veiklos rūšis, darbuotojų skaičių ir profesinę riziką, nustatoma, kiek privalo būti darbdavio paskirtų asmenų, juridinio asmens darbuotojų saugos ir sveikatos specialistų ir (ar) fizinių asmenų, atliekančių darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, ir rūšys ekonominės veiklos, kurią vykdančiose įmonėse, atsižvelgiant į darbuotojų skaičių ir profesinę riziką, darbuotojų saugos ir sveikatos tarnybos funkcijas gali atlikti darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas asmuo, kuris yra baigęs mokymus ir kurio žinios patikrintos Valstybinės darbo inspekcijos, vadovaujantis Mokymo ir žinių darbuotojų saugos ir sveikatos klausimais tikrinimo bendraisiais nuostatais.
 
-3. Darbdavio paskirti asmenys, juridinio asmens darbuotojų saugos ir sveikatos specialistai ar fiziniai asmenys, atliekantys darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, turi atitikti socialinės apsaugos ir darbo ministro nustatytus kvalifikacinius reikalavimus ir turėti darbui reikalingas priemones. Šių asmenų pareiga yra rengti pasiūlymus prevencinėms priemonėms, skirtoms darbuotojų apsaugai nuo traumų ir profesinių ligų, koordinuoti tokių priemonių įgyvendinimą ir kontroliuoti, kaip įmonės darbuotojai laikosi darbuotojų saugos ir sveikatos reikalavimų.
+3. Darbdavio paskirti asmenys, juridinio asmens darbuotojų saugos ir sveikatos specialistai ar fiziniai asmenys, atliekantys darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, turi atitikti socialinės apsaugos ir darbo ministro nustatytus kvalifikacinius reikalavimus ir turėti darbui reikalingas priemones. Šių asmenų pareiga yra rengti pasiūlymus dėl prevencinių priemonių, skirtų darbuotojų apsaugai nuo traumų ir profesinių ligų, koordinuoti tokių priemonių įgyvendinimą ir kontroliuoti, kaip įmonės darbuotojai laikosi darbuotojų saugos ir sveikatos reikalavimų.
 
-4. Darbdavio paskirtiems asmenims suteikiama pakankamai laiko jų funkcijoms atlikti. Šiems asmenims netaikoma administracinė ar kita atsakomybė dėl veiklos organizuojant ir įgyvendinant prevencines priemones, susijusias su darbuotojų sauga ir sveikata, jeigu jie veikė vadovaudamiesi šiuo Įstatymu ir kitais darbuotojų saugos ir sveikatos norminiais teisės aktais. Šie asmenys už savo darbą tiesiogiai atsiskaito darbdaviui atstovaujančiam asmeniui arba darbdavio įgaliotam asmeniui. Juridinio ar fizinio asmens, atliekančio darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, ir darbdavio tarpusavio įsipareigojimai nustatomi sutartyje dėl tokių funkcijų atlikimo. Šioje sutartyje privalo būti nustatytas juridinio asmens darbuotojų saugos ir sveikatos specialistų ir (ar) fizinių asmenų, atliekančių darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, skaičius, atsižvelgiant į darbdavio paskirtų asmenų skaičių, ne mažesnis, kaip nustatyta Įmonių darbuotojų saugos ir sveikatos tarnybų pavyzdiniuose nuostatuose.
+4. Darbdavio paskirtiems asmenims suteikiama pakankamai laiko jų funkcijoms atlikti. Šiems asmenims netaikoma administracinė ar kita atsakomybė dėl veiklos organizuojant ir įgyvendinant prevencines priemones, susijusias su darbuotojų sauga ir sveikata, jeigu jie veikė vadovaudamiesi šiuo Įstatymu ir kitais darbuotojų saugos ir sveikatos norminiais teisės aktais. Šie asmenys už savo darbą tiesiogiai atsiskaito darbdaviui atstovaujančiam asmeniui arba darbdavio įgaliotam asmeniui. Juridinio ar fizinio asmens, atliekančio darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, ir darbdavio tarpusavio įsipareigojimai nustatomi sutartyje dėl tokių funkcijų atlikimo. Šioje sutartyje privalo būti nustatytas juridinio asmens darbuotojų saugos ir sveikatos specialistų ir (ar) fizinių asmenų, atliekančių darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, skaičius, kuris, atsižvelgiant į darbdavio paskirtų asmenų skaičių, turi būti ne mažesnis, kaip nustatyta Įmonių darbuotojų saugos ir sveikatos tarnybų pavyzdiniuose nuostatuose.
 
 5. Darbdavys informuoja juridinio asmens darbuotojų saugos ir sveikatos specialistus ar fizinius asmenis, atliekančius darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, apie darbdavio paskirtus asmenis, įmonės darbuotojus, atsakingus už pirmosios pagalbos suteikimą, gelbėjimo darbų organizavimą, darbuotojų evakavimą galimų avarijų, stichinių nelaimių ar gaisrų atvejais, ir apie gaisrų gesinimo bei evakavimo priemones.
 
-6. Įpareigojimų suteikimas darbdavio paskirtiems asmenims, darbdavio įgaliotiems asmenims, juridinių ar fizinių asmenų sutartiniai įsipareigojimai darbdaviui neatleidžia darbdavio nuo atsakomybės, nustatytos šio Įstatymo 11 straipsnyje.
+6. Įpareigojimų suteikimas darbdavio paskirtiems asmenims, darbdavio įgaliotiems asmenims, juridinių ar fizinių asmenų sutartiniai įsipareigojimai darbdaviui neatleidžia darbdavio nuo atsakomybės darbuotojų saugos ir sveikatos srityje.
 
-7. Juridiniai ar fiziniai asmenys, pagal sutartis su darbdaviais atliekantys darbuotojų saugos ir sveikatos funkcijas ar jų dalį, kasmet socialinės apsaugos ir darbo ministro nustatyta tvarka teikia informaciją Valstybinei darbo inspekcijai apie darbdavius, kuriems teikė tokias paslaugas, ir darbuotojų saugos ir sveikatos specialistų, atlikusių darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, skaičių.
-
-8. Juridiniai ar fiziniai asmenys, pagal sutartis su darbdaviais atliekantys darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, už neteisingos informacijos pateikimą ar informacijos nepateikimą, Įmonių darbuotojų saugos ir sveikatos tarnybų pavyzdinių nuostatų reikalavimų nesilaikymą atsako įstatymų nustatyta tvarka.
-
+7. Juridiniai ar fiziniai asmenys, pagal sutartis su darbdaviais atliekantys darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, kiekvienais metais socialinės apsaugos ir darbo ministro nustatyta tvarka teikia informaciją Valstybinei darbo inspekcijai apie darbdavius, kuriems teikė tokias paslaugas, ir darbuotojų saugos ir sveikatos specialistų, atlikusių darbuotojų saugos ir sveikatos tarnybos funkcijas ar jų dalį, skaičių.
 Straipsnio pakeitimai:
 [Nr. X-1169](../../pakeitimai/2007/X-1169.md), 2007-06-07, Žin., 2007, Nr. 69-2720 (2007-06-23)
 [Nr. XI-802](../../pakeitimai/2010/XI-802.md), 2010-05-11, Žin., 2010, Nr. 60-2961 (2010-05-25)
 [Nr. XI-2045](../../pakeitimai/2012/XI-2045.md), 2012-06-05, Žin., 2012, Nr. 69-3525 (2012-06-21)
+
+Straipsnio pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 12(1) straipsnis. Netenka galios nuo 2010-06-01.
 Įstatymas papildytas straipsniu :
@@ -499,7 +501,9 @@ Straipsnio pakeitimai:
 
 3. Darbuotojų, vairuojančių antžeminio, oro ir vandens transporto priemones, sveikatos patikrinimo prieš jiems išvykstant į reisą tvarką nustato darbdavys.
 
-4. Darbuotojas, atsisakęs nustatytu laiku pasitikrinti sveikatą, Darbo kodekso nustatyta tvarka nušalinamas nuo darbo ir jam nemokamas darbo užmokestis. Toks atsisakymas laikomas šiurkščiu darbuotojo pareigų pažeidimu.
+4. Darbuotojas, atsisakęs nustatytu laiku pasitikrinti sveikatą, nušalinamas nuo darbo ir jam nemokamas darbo užmokestis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 5. Privalomo įsidarbinančių asmenų, darbuotojų ir asmenų, kurių darbas buvo susijęs su profesine rizika dėl kancerogeninių, mutageninių medžiagų ir preparatų bei biologinių medžiagų naudojimo darbo procese, sveikatos patikrinimo ir apmokėjimo tvarką nustato Vyriausybė.
 
@@ -655,18 +659,20 @@ Straipsnio pakeitimai:
 
 27 straipsnis. Darbuotojų instruktavimas ir mokymas
 
-1. Darbdavys negali reikalauti, kad darbuotojas pradėtų darbą įmonėje, jeigu jis neinstruktuotas saugiai dirbti jam pavestą darbą. Darbuotojai instruktuojami šio Įstatymo 25 straipsnio 6 punkte nustatytais ir kitais atvejais, kai darbdaviui atstovaujantis asmuo, darbdavio įgaliotas asmuo nusprendžia, kad to reikia siekiant apsaugoti darbuotojus nuo traumų ar profesinių ligų. Kai darbuotojui nepakanka profesinių įgūdžių arba instruktavimo metu suteiktų žinių, kad jis galėtų saugiai dirbti ir nebūtų pakenkta jo sveikatai, darbdaviui atstovaujantis asmuo, darbdavio įgaliotas asmuo organizuoja darbuotojo mokymą darbo vietoje, įmonėje ar mokyklose, mokymo įstaigose, kurios vykdo mokymą vadovaudamosi šio Įstatymo 12 straipsnio 2 dalyje nurodytais Mokymo ir žinių darbuotojų saugos ir sveikatos klausimais tikrinimo bendraisiais nuostatais. Darbuotojų instruktavimo ir mokymo tvarką įmonėje nustato darbdaviui atstovaujantis asmuo.
+1. Darbdavys negali reikalauti, kad darbuotojas pradėtų darbą įmonėje, jeigu jis neinstruktuotas saugiai dirbti jam pavestą darbą. Darbuotojai instruktuojami šio Įstatymo 25 straipsnio 6 punkte nustatytais ir kitais atvejais, kai darbdaviui atstovaujantis asmuo, darbdavio įgaliotas asmuo nusprendžia, kad to reikia siekiant apsaugoti darbuotojus nuo traumų ar profesinių ligų. Kai darbuotojui nepakanka profesinių įgūdžių arba instruktuojant suteiktų žinių, kad jis galėtų saugiai dirbti ir nebūtų pakenkta jo sveikatai, darbdaviui atstovaujantis asmuo, darbdavio įgaliotas asmuo organizuoja darbuotojo mokymą darbo vietoje, įmonėje ar mokyklose, mokymo įstaigose, kurios vykdo mokymą vadovaudamosi Mokymo ir žinių darbuotojų saugos ir sveikatos klausimais tikrinimo bendraisiais nuostatais. Darbuotojų instruktavimo ir mokymo tvarką įmonėje nustato darbdaviui atstovaujantis asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1581](../../pakeitimai/2015/XII-1581.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05694
 [Nr. XII-2607](../../pakeitimai/2016/XII-2607.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23712
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 2. Darbuotojas, darbdavių susitarimu pasiųstas laikinam darbui į įmonę iš kitos įmonės, negali pradėti dirbti tol, kol jis neinformuotas apie esamus ir galimus rizikos veiksnius įmonėje, į kurią jis pasiųstas dirbti, neinstruktuotas saugiai dirbti konkrečioje darbo vietoje, nepaisant to, kad įmonėje, kurioje jis nuolat dirba, buvo nustatyta tvarka instruktuotas ir apmokytas saugiai dirbti. Į kitą įmonę pasiųstiems dirbti darbuotojams taip pat privalo būti suteikta informacija apie įmonėje paskirtus darbuotojus, atsakingus už pirmosios pagalbos suteikimą, gelbėjimo darbų organizavimą, darbuotojų evakavimą galimų avarijų, stichinių nelaimių ar gaisrų atvejais, ir apie gaisrų gesinimo bei evakavimo priemones, taip pat jie turi būti supažindinti su šio Įstatymo 22 straipsnyje nurodytais darbuotojų evakavimo planais. Darbuotojus, atliekančius kitose įmonėse darbus ar teikiančius paslaugas, ir darbuotojus, atliekančius įstatymų ar kitų norminių teisės aktų nustatytas kontrolės funkcijas, instruktuoja jų darbdaviai.
 
 3. Darbuotojų saugos ir sveikatos instrukcijų, pagal kurias instruktuojami darbuotojai, dirbantys bet kurios ekonominės veiklos rūšies įmonėje, rengimo ir darbuotojų, nurodytų šio straipsnio 2 dalyje, instruktavimo tvarką nustato Valstybinė darbo inspekcija.
 
-4. Darbuotojai, kuriems pavesta atlikti potencialiai pavojingų įrenginių priežiūrą ar juos pertvarkyti, darbų su potencialiai pavojingais įrenginiais vadovai turi turėti tinkamą kvalifikaciją arba turi būti įgiję specialių žinių ir įgūdžių pagal valstybės institucijų, atsakingų už atskirų kategorijų įrenginių priežiūros organizavimą, nustatytus reikalavimus. Darbuotojų, naudojančių potencialiai pavojingus įrenginius, mokymo ir žinių patikrinimo tvarką nustato darbdavys.
+4. Darbuotojai, paskirti atlikti potencialiai pavojingų įrenginių priežiūrą ar juos pertvarkyti, darbų su potencialiai pavojingais įrenginiais vadovai turi turėti tinkamą kvalifikaciją arba turi būti įgiję specialių žinių ir įgūdžių pagal valstybės institucijų, atsakingų už atskirų kategorijų įrenginių priežiūros organizavimą, nustatytus reikalavimus. Darbuotojų, naudojančių potencialiai pavojingus įrenginius, mokymo ir žinių patikrinimo tvarką nustato darbdavys.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2607](../../pakeitimai/2016/XII-2607.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23712
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 5. Darbuotojų, dirbančių pavojingus darbus, kurių sąrašą tvirtina Vyriausybė, mokymo ir žinių iš darbuotojų saugos ir sveikatos srities patikrinimo bei šių darbų saugaus atlikimo tvarką nustato darbdavys, išskyrus atvejus, kai įstatymai ar kiti norminiai teisės aktai nustato kitokią šių darbuotojų mokymo, žinių tikrinimo bei saugaus darbų atlikimo tvarką.
 
@@ -1050,9 +1056,13 @@ Straipsnio dalies pakeitimai:
 
 6. Darbuotojas arba jo įgaliotas asmuo gali dalyvauti atliekant įvykio darbe, dėl kurio patiria žalą sveikatai, arba nelaimingo atsitikimo pakeliui į darbą ar iš darbo, arba profesinės ligos tyrimą, turi teisę susipažinti su tyrimo medžiaga, privalo gauti nelaimingo atsitikimo darbe aktą arba nelaimingo atsitikimo pakeliui į darbą ar iš darbo aktą, arba profesinės ligos priežasčių tyrimo aktą ir profesinės ligos patvirtinimo aktą.
 
-7. Darbuotojas ar darbdavys, nesutikdami su nelaimingo atsitikimo darbe arba nelaimingo atsitikimo pakeliui į darbą ar iš darbo, arba profesinės ligos priežasčių tyrimo aktais, gali juos skųsti vyriausiajam valstybiniam darbo inspektoriui. Vyriausiojo valstybinio darbo inspektoriaus sprendimas dėl pareiškimų, kuriuose skundžiami nelaimingų atsitikimų darbe arba nelaimingo atsitikimo pakeliui į darbą ar iš darbo, arba profesinės ligos priežasčių tyrimo aktai, gali būti skundžiamas teismui Administracinių bylų teisenos įstatymo nustatyta tvarka.
+7. Darbuotojas ar darbdavys, nesutikdami su nelaimingo atsitikimo darbe arba nelaimingo atsitikimo pakeliui į darbą ar iš darbo, arba profesinės ligos priežasčių tyrimo aktais, gali juos skųsti vyriausiajam valstybiniam darbo inspektoriui. Vyriausiojo valstybinio darbo inspektoriaus sprendimas dėl pareiškimų, kuriuose skundžiami nelaimingų atsitikimų darbe arba nelaimingo atsitikimo pakeliui į darbą ar iš darbo, arba profesinės ligos priežasčių tyrimo aktai, gali būti skundžiamas teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
-8. Darbuotojas ar darbdavys, nesutikdami su profesinės ligos patvirtinimo aktu, gali jį skųsti Centrinei darbo medicinos ekspertų komisijai. Centrinė darbo medicinos ekspertų komisija sprendžia ginčytinus klausimus, susijusius su profesinės ligos diagnozės nustatymu. Centrinė darbo medicinos ekspertų komisija sudaroma iš 12 Sveikatos apsaugos ministerijos, darbdavių ir darbuotojų organizacijų ir kitų valstybės įstaigų atstovų. Ne mažiau kaip 5 šios komisijos nariai turi būti asmens sveikatos priežiūros specialistai, turintys galiojančias medicinos praktikos licencijas, suteikiančias teisę verstis medicinos praktika pagal įgytą profesinę kvalifikaciją. Šios komisijos sudarymo, veiklos, jos kompetencijai priskiriamų ginčytinų klausimų, susijusių su profesinės ligos diagnozės nustatymu, sprendimo tvarką nustato sveikatos apsaugos ministro patvirtinti Centrinės darbo medicinos ekspertų komisijos nuostatai. Centrinės darbo medicinos ekspertų komisijos teikiamos paslaugos apmokamos valstybės biudžeto lėšomis. Darbuotojas ar darbdavys, nesutikdami su Centrinės darbo medicinos ekspertų komisijos sprendimu, gali jį skųsti teismui Administracinių bylų teisenos įstatymo nustatyta tvarka.
+8. Darbuotojas, darbdavys, Valstybinio socialinio draudimo fondo valdyba prie Socialinės apsaugos ir darbo ministerijos (toliau – Fondo valdyba) ar Fondo valdybos teritorinis skyrius, nesutikdami su profesinės ligos patvirtinimo aktu, gali jį skųsti Centrinei darbo medicinos ekspertų komisijai. Centrinė darbo medicinos ekspertų komisija sprendžia ginčytinus klausimus, susijusius su profesinės ligos diagnoze. Centrinė darbo medicinos ekspertų komisija sudaroma iš 12 Sveikatos apsaugos ministerijos, darbdavių ir darbuotojų organizacijų ir kitų valstybės įstaigų atstovų. Ne mažiau kaip 5 šios komisijos nariai turi būti asmens sveikatos priežiūros specialistai, turintys galiojančias medicinos praktikos licencijas, suteikiančias teisę verstis medicinos praktika pagal įgytą profesinę kvalifikaciją. Šios komisijos sudarymo, veiklos, jos kompetencijai priskiriamų ginčytinų klausimų, susijusių su profesinės ligos diagnoze, sprendimo tvarką nustato sveikatos apsaugos ministro patvirtinti Centrinės darbo medicinos ekspertų komisijos nuostatai. Centrinės darbo medicinos ekspertų komisijos teikiamos paslaugos apmokamos valstybės biudžeto lėšomis. Darbuotojas, darbdavys, Fondo valdyba ar Fondo valdybos teritorinis skyrius, nesutikdami su Centrinės darbo medicinos ekspertų komisijos sprendimu, gali jį skųsti teismui Administracinių bylų teisenos įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 9. Įvykį darbe, dėl kurio darbuotojas patiria žalą sveikatai ir dėl kurio mirė 3 ir daugiau darbuotojų, tiria komisija. Šios komisijos pirmininkas yra vyriausiasis valstybinis darbo inspektorius, nariai – vyriausiojo valstybinio darbo inspektoriaus pavaduotojas, Valstybinės darbo inspekcijos teritorinio skyriaus vedėjas ir šio skyriaus 2 darbo inspektoriai. Atliekant tyrimą, dalyvauja darbdavio atstovas ir darbuotojų atstovo (atstovų) skirti asmenys.
 
@@ -1067,11 +1077,14 @@ Straipsnio pakeitimai:
 
 45 straipsnis. Nelaimingų atsitikimų darbe tyrimo, profesinių ligų patvirtinimo aktų įteikimas ir registravimas
 
-1. Nelaimingų atsitikimų darbe aktai įteikiami nukentėjusiam darbuotojui arba jo atstovui, darbdaviui atstovaujančiam asmeniui, Valstybinei darbo inspekcijai ir draudimo įstaigai, kurioje nukentėjusysis apdraustas nuo nelaimingų atsitikimų darbe ir profesinių ligų. Sunkių ir mirtinų nelaimingų atsitikimų darbe atvejais Valstybinė darbo inspekcija nelaimingo atsitikimo darbe tyrimo medžiagą perduoda prokuratūrai.
+1. Nelaimingų atsitikimų darbe aktai įteikiami nukentėjusiam darbuotojui arba jo atstovui, darbdaviui atstovaujančiam asmeniui, Valstybinei darbo inspekcijai ir Fondo valdybos teritoriniam skyriui. Sunkių ir mirtinų nelaimingų atsitikimų darbe atvejais Valstybinė darbo inspekcija nelaimingo atsitikimo darbe tyrimo medžiagą perduoda prokuratūrai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
-2. Profesinių ligų patvirtinimo aktai įteikiami nukentėjusiam darbuotojui arba jo atstovui, darbdaviui atstovaujančiam asmeniui, Valstybinei darbo inspekcijai, Nacionaliniam visuomenės sveikatos centrui prie Sveikatos apsaugos ministerijos ir draudimo įstaigai, kurioje nukentėjusysis apdraustas nuo nelaimingų atsitikimų darbe ir profesinių ligų.
+2. Profesinių ligų patvirtinimo aktai įteikiami nukentėjusiam darbuotojui arba jo atstovui, darbdaviui atstovaujančiam asmeniui, Valstybinei darbo inspekcijai, Nacionaliniam visuomenės sveikatos centrui prie Sveikatos apsaugos ministerijos ir Fondo valdybos teritoriniam skyriui.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1709](../../pakeitimai/2015/XII-1709.md), 2015-05-14, paskelbta TAR 2015-05-25, i. k. 2015-08041
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 3. Visų ištirtų nelaimingų atsitikimų darbe aktai, taip pat profesinių ligų patvirtinimo aktai registruojami ir įtraukiami į apskaitą Valstybinėje darbo inspekcijoje vadovaujantis atitinkamai Nelaimingų atsitikimų darbe tyrimo ir apskaitos nuostatais, Profesinių ligų tyrimo ir apskaitos nuostatais. Profesinių ligų tyrimo ir apskaitos nuostatuose ir Profesinių ligų valstybės registro nuostatuose nustatyta tvarka profesinės ligos taip pat registruojamos Nacionaliniame visuomenės sveikatos centre prie Sveikatos apsaugos ministerijos ir Profesinių ligų valstybės registre. Profesinių ligų valstybės registro nuostatus tvirtina Vyriausybė.
 Straipsnio dalies pakeitimai:
@@ -1101,13 +1114,17 @@ ATSAKOMYBĖ UŽ DARBUOTOJŲ SAUGOS IR SVEIKATOS NORMINIŲ TEISĖS AKTŲ REIKALAV
 
 47 straipsnis. Darbuotojų saugos ir sveikatos kontrolė
 
-Kaip įmonėse laikomasi darbuotojų saugos ir sveikatos norminių teisės aktų reikalavimų, kontroliuoja Valstybinė darbo inspekcija. Valstybinės darbo inspekcijos funkcijas, teises ir atsakomybę nustato Valstybinės darbo inspekcijos įstatymas.
+Kaip įmonėse laikomasi darbuotojų saugos ir sveikatos norminių teisės aktų reikalavimų, kontroliuoja Valstybinė darbo inspekcija.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 48 straipsnis. Ginčų nagrinėjimo tvarka
 
-1. Ginčai dėl darbuotojų saugos ir sveikatos norminių teisės aktų taikymo ar jų pažeidimų nagrinėjami įstatymų nustatyta tvarka.
+Ginčai tarp darbdavio ir darbuotojo dėl darbuotojo atsisakymo dirbti motyvuojant tuo, kad negarantuota darbuotojų sauga ir sveikata, sprendžiami Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo nustatyta tvarka.
 
-2. Kolektyviniai darbo ginčai dėl darbuotojų saugos ir sveikatos sprendžiami Darbo kodekso nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
 
 49 straipsnis. Netekę galios teisės aktai
 
@@ -1267,3 +1284,8 @@ Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymo Nr. IX-1672 1, 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-146](../../pakeitimai/2016/XII-2607.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29846
 Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymo Nr. IX-1672 1, 2, 3, 9, 10, 12, 13, 16, 21, 22, 25, 26, 27, 29, 31, 33, 34, 35, 44 straipsnių, V skyriaus ir priedo pakeitimo ir Įstatymo papildymo V-1 skyriumi įstatymo Nr. XII-2607 23 ir 24 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1158](../../pakeitimai/2018/XIII-1158.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08529
+Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymo Nr. IX-1672 2, 5, 8, 12, 21, 27, 44, 45, 47 ir 48 straipsnių pakeitimo įstatymas
