@@ -1171,7 +1171,9 @@ Straipsnio pakeitimai:
 
 7) paskelbia kredito unijos veiklos apribojimą;
 
-8) laikinai apriboja teisę disponuoti lėšomis, esančiomis sąskaitose centrinėje kredito unijoje bei kitose kredito įstaigose, ir kitu turtu;
+8) laikinai apriboja teisę disponuoti lėšomis, esančiomis sąskaitose centrinėje kredito unijoje bei kitose kredito, mokėjimo ir elektroninių pinigų įstaigose, ir kitu turtu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1307](../../pakeitimai/2018/XIII-1307.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11312
 
 9) atšaukia išduotą licenciją ar laikinai sustabdo jos galiojimą tol, kol tam yra pagrindas; išnykus licencijos galiojimo sustabdymo pagrindui, priežiūros institucija nedelsdama, bet ne vėliau kaip per 5 darbo dienas nuo tada, kai įsitikino, kad pagrindas išnyko, atnaujina licencijos galiojimą;
 
@@ -1636,3 +1638,8 @@ Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 49, 60 ir 66 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1245](../../pakeitimai/2018/XIII-1245.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09859
 Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 27, 54, 55, 57, 59, 60, 61, 62, 64 straipsnių pakeitimo ir 56, 58 straipsnių pripažinimo netekusiais galios įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1307](../../pakeitimai/2018/XIII-1307.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11312
+Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 49, 60 ir 66 straipsnių pakeitimo įstatymo Nr. XIII-1100 1 ir 2 straipsnių pakeitimo įstatymas
