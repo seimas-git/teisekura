@@ -35,9 +35,13 @@ BENDROSIOS NUOSTATOS
 
 6. Draudėjas – darbdavys, kaip nustatyta Lietuvos Respublikos darbo kodekse, taip pat valstybės ar savivaldybės institucija, įstaiga ar įmonė (toliau – įmonė), mokantys arba pagal įstatymus privalantys mokėti valstybinio socialinio draudimo įmokas nelaimingų atsitikimų darbe socialiniam draudimui.
 
-7. Kompensavimo koeficientas (k) lėtinės profesinės ligos atveju – metinių asmens socialinio draudimo pensijų apskaitos vienetų, apskaičiuotų Lietuvos Respublikos socialinio draudimo pensijų įstatymo nustatyta tvarka, vidurkis per visą įskaitytiną to asmens draudimo laikotarpį (stažą).
+7. Kompensavimo koeficientas (k) lėtinės profesinės ligos atveju – asmens socialinio draudimo pensijų apskaitos vienetų, apskaičiuotų Lietuvos Respublikos socialinio draudimo pensijų įstatymo nustatyta tvarka, vidurkis per visą įskaitytiną to asmens draudimo laikotarpį (stažą).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
 
-8. Kompensavimo koeficientas (k) nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos atveju – asmens vidutinių mėnesinių draudžiamųjų pajamų per paskutinius paeiliui einančius 12 mėnesių, skaičiuojant atgal nuo pabaigos užpraeito kalendorinio mėnesio, buvusio prieš nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos nustatymo mėnesį, santykis su nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba susirgimo ūmia profesine liga nustatymo metu galiojančiu užpraeito ketvirčio šalies vidutiniu mėnesiniu darbo užmokesčiu. Šis koeficientas taip pat taikomas skaičiuojant netekto darbingumo periodinę kompensaciją, kai asmuo, kuriam nustatyta lėtinė profesinė liga, pagal Valstybinių socialinio draudimo pensijų įstatymą neturi teisės gauti valstybinės socialinio draudimo netekto darbingumo (invalidumo) arba valstybinės socialinio draudimo senatvės pensijos.
+8. Kompensavimo koeficientas (k) nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos atveju – asmens vidutinių mėnesinių draudžiamųjų pajamų per paskutinius paeiliui einančius 12 mėnesių, skaičiuojant atgal nuo pabaigos užpraeito kalendorinio mėnesio, buvusio prieš nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos nustatymo mėnesį, santykis su nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba susirgimo ūmia profesine liga nustatymo metu galiojančiu užpraeito ketvirčio šalies vidutiniu mėnesiniu darbo užmokesčiu. Šis koeficientas taip pat taikomas skaičiuojant netekto darbingumo periodinę kompensaciją, kai asmuo, kuriam nustatyta lėtinė profesinė liga, pagal Socialinio draudimo pensijų įstatymą neturi teisės gauti socialinio draudimo netekto darbingumo (invalidumo) arba socialinio draudimo senatvės pensijos arba kai šis koeficientas yra didesnis negu apskaičiuotasis šio straipsnio 7 dalyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
 
 9. Kompensavimo koeficiento (k) ribos – šio įstatymo nustatytoms išmokoms apskaičiuoti taikomas kompensavimo koeficientas, ne mažesnis kaip 0,25 ir ne didesnis kaip 3.
 
@@ -317,7 +321,9 @@ Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai p
 
 2) mirusiojo sutuoktiniui ar tėvui (motinai), įtėviui (įmotei), nepaisant amžiaus ir darbingumo, jeigu jis (ji) nedirba ir prižiūri mirusiojo vaikus (įvaikius), vaikaičius, brolius ar seseris, kol šiems sukaks 8 metai;
 
-3) mirusiojo sutuoktiniui, sukakusiam Valstybinių socialinio draudimo pensijų įstatymo nustatytą senatvės pensijos amžių, – iki gyvos galvos;
+3) mirusiojo sutuoktiniui, sukakusiam Socialinio draudimo pensijų įstatymo nustatytą senatvės pensijos amžių, – iki gyvos galvos;.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
 
 4) mirusiojo sutuoktiniui, kuris pripažintas nedarbingu ar iš dalies darbingu (iki 2005 m. liepos 1 d. – invalidu), ir mirusiojo vaikams (įvaikiams), vyresniems kaip 18 metų, jeigu jie pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, – kol jie yra nedarbingi ar iš dalies darbingi (invalidai);
 
@@ -325,11 +331,14 @@ Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai p
 
 2. Šio straipsnio 1 dalyje nurodytiems asmenims kas mėnesį mokama periodinė draudimo išmoka, lygi periodinei netekto darbingumo kompensacijai (šio įstatymo 20 straipsnis), padalytai iš vienetu padidinto šio straipsnio 1 dalyje nustatytų asmenų skaičiaus.
 
-3. Šiame straipsnyje nurodyta išmoka mokama neatsižvelgiant į jos gavėjų kitas gaunamas pajamas, išskyrus atvejus, kai dėl to paties draudžiamojo įvykio išmokos gavėjui yra mokama valstybinė socialinio draudimo našlių ar valstybinė socialinio draudimo našlaičių pensija:
+3. Šiame straipsnyje nurodyta išmoka mokama neatsižvelgiant į jos gavėjų kitas gaunamas pajamas, išskyrus atvejus, kai dėl to paties draudžiamojo įvykio išmokos gavėjui yra mokama socialinio draudimo našlių ar socialinio draudimo našlaičių pensija:
 
-1) jeigu išmokos gavėjas dėl to paties draudžiamojo įvykio turi teisę į tokio paties dydžio arba didesnę valstybinę socialinio draudimo našlių pensiją ar valstybinę socialinio draudimo našlaičių pensiją, periodinė draudimo išmoka apdraustajam mirus šiam gavėjui nėra mokama;
+1) jeigu išmokos gavėjas dėl to paties draudžiamojo įvykio turi teisę į tokio paties dydžio arba didesnę socialinio draudimo našlių pensiją ar socialinio draudimo našlaičių pensiją, periodinė draudimo išmoka apdraustajam mirus šiam gavėjui nėra mokama;
 
-2) jeigu išmokos gavėjui dėl to paties draudžiamojo įvykio mokama valstybinė socialinio draudimo našlių pensija ar valstybinė socialinio draudimo našlaičių pensija yra mažesnė už apskaičiuotą periodinę draudimo išmoką apdraustajam asmeniui mirus, gavėjui mokama periodinė draudimo išmoka apdraustajam asmeniui mirus, kurios dydis yra nustatomas kaip šiame punkte nurodytų išmokų skirtumas.
+2) jeigu išmokos gavėjui dėl to paties draudžiamojo įvykio mokama socialinio draudimo našlių pensija ar socialinio draudimo našlaičių pensija yra mažesnė už apskaičiuotą periodinę draudimo išmoką apdraustajam asmeniui mirus, gavėjui mokama periodinė draudimo išmoka apdraustajam asmeniui mirus, kurios dydis yra nustatomas kaip šiame punkte nurodytų išmokų skirtumas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
 
 27 straipsnis. Vienkartinė draudimo išmoka apdraustajam asmeniui mirus
 
@@ -591,3 +600,13 @@ Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-828](../../pakeitimai/2017/XIII-827--2018-01-01.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20045
 Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 pakeitimo įstatymo Nr. XII-2472 2 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-948](../../pakeitimai/2018/XIII-948.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21640
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 5 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 3, 15, 19, 26 ir 27 straipsnių pakeitimo įstatymas
