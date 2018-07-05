@@ -210,6 +210,10 @@ Straipsnio punkto pakeitimai:
 
 10) vaikai (įvaikiai) nuo 16 iki 18 metų: mokosi; dirba; yra įsiregistravę Lietuvos teritorinėje darbo biržoje ar kitos valstybės valstybinėje įdarbinimo tarnyboje; įstatymų nustatyta tvarka yra nustatytas neįgalumas; nėštumo metu (sukakus 18 metų teisė į piniginę socialinę paramą išlieka iki šios dalies 7 punkte nustatytos sąlygos atsiradimo); augina savo vaiką (įvaikį) ar vaikus (įvaikius).
 
+11) vienas iš senelių prižiūri vaiką iki 3 metų, kurio priežiūrai šiam seneliui suteiktos vaiko priežiūros atostogos.
+Papildyta straipsnio punktu:
+[Nr. XIII-1358](../../pakeitimai/2018/XIII-949.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11458
+
 2. Auginantys vaikus (įvaikius) iki 18 metų nesusituokę asmenys (įskaitant santuoką nutraukusius asmenis) ar teismo sprendimu gyvenantys skyrium sutuoktiniai arba bendrai gyvenantys asmenys, auginantys vaikus (įvaikius) iš ankstesnio bendro gyvenimo, ir atitinkantys šio įstatymo 6 ir (ar) 7 straipsnių (straipsnio) reikalavimus, teisę į piniginę socialinę paramą turi:
 
 1) kai yra sudaryta teismo patvirtinta sutartis dėl vaiko (įvaikio) ar vaikų (įvaikių), kuriam (kuriems) yra pripažinta tėvystė, materialinio išlaikymo arba teismas priteisia šiam vaikui (įvaikiui) ar šiems vaikams (įvaikiams) išlaikymą, išskyrus atvejį, kai asmenys augina vaiką, kuris gimė po nusikalstamos veikos (kaip jos pasekmė), ir pateikia tai patvirtinantį ikiteisminio tyrimo įstaigos, prokuratūros ar teismo išduotą dokumentą;
@@ -306,7 +310,9 @@ Straipsnio dalies pakeitimai:
 
 3. Darbingo amžiaus darbingiems, bet nedirbantiems (taip pat savarankiškai nedirbantiems) asmenims socialinės pašalpos dydis nemažinimas esant bent vienam iš šių atvejų, kai jie:
 
-1) nedirba dėl priežasčių, nurodytų šio įstatymo 8 straipsnio 1 dalies 2, 3, 5, 6, 7, 8, 9 ir 10 punktuose;
+1) nedirba dėl priežasčių, nurodytų šio įstatymo 8 straipsnio 1 dalies 2, 3, 5, 6, 7, 8, 9, 10 ir 11 punktuose;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1358](../../pakeitimai/2018/XIII-949.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11458
 
 2) šio straipsnio 2 dalies 1–5 punktuose nurodytu socialinės pašalpos teikimo laikotarpiu negavo Lietuvos teritorinės darbo biržos ar kitos valstybės valstybinės įdarbinimo tarnybos pasiūlymo dirbti arba dalyvauti aktyvios darbo rinkos politikos priemonėse;
 
@@ -1110,3 +1116,13 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 1, 4, 8, 10, 17, 20, 23 ir 25 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-949](../../pakeitimai/2018/XIII-949.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21657
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 8, 10, 17, 18, 19, 21, 23 ir 25 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1358](../../pakeitimai/2018/XIII-949.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11458
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 8 ir 10 straipsnių pakeitimo įstatymas
