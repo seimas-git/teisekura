@@ -868,15 +868,16 @@ Profesinio mokymo įstaigų finansavimo lėšas sudaro:
 
 2) valstybės ir savivaldybių investicijų programų ir valstybės investicijų projektų lėšos valstybinėms profesinio mokymo įstaigoms;
 
-3) Užimtumo fondo lėšos;
+3) tarptautinių ir užsienio fondų ir organizacijų skiriamos lėšos;
 
-4) tarptautinių ir užsienio fondų ir organizacijų skiriamos lėšos;
+4) lėšos, gautos kaip parama pagal Lietuvos Respublikos labdaros ir paramos įstatymą;
 
-5) lėšos, gautos kaip parama pagal Lietuvos Respublikos labdaros ir paramos įstatymą;
+5) socialinių partnerių lėšos;
 
-6) socialinių partnerių lėšos;
+6) kitos teisėtai gautos lėšos.
 
-7) kitos teisėtai gautos lėšos.
+Straipsnio pakeitimai:
+[Nr. XIII-1345](../../pakeitimai/2018/XIII-1345.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11443
 
 36 straipsnis. Profesinio mokymo finansavimas
 
@@ -949,11 +950,17 @@ Profesinio mokymo įstaigų finansavimo lėšas sudaro:
 
 4) jis miršta.
 
-5. Mokymo lėšos formaliajam profesiniam mokymui skiriamos iš valstybės biudžeto, valstybės biudžeto specialiųjų tikslinių dotacijų savivaldybių biudžetams, Europos Sąjungos struktūrinių fondų, darbdavių lėšų, Užimtumo fondo ir (ar) kitų lėšų, taikant Vyriausybės patvirtintą profesinio mokymo lėšų skaičiavimo vienam mokiniui metodiką. Mokymo lėšos pataisos pareigūnų profesinio mokymo įstaigų vykdomam profesiniam mokymui skiriamos taikant Vyriausybės patvirtintą pataisos pareigūnų profesinio mokymo įstaigų profesinio mokymo lėšų skaičiavimo vienam mokiniui metodiką, o mokymo lėšos vidaus reikalų profesinio mokymo įstaigų vykdomam profesiniam mokymui – taikant Vyriausybės patvirtintą vidaus reikalų profesinio mokymo įstaigų profesinio mokymo lėšų skaičiavimo vienam mokiniui metodiką.
+5. Mokymo lėšos formaliajam profesiniam mokymui skiriamos iš valstybės biudžeto, valstybės biudžeto specialiųjų tikslinių dotacijų savivaldybių biudžetams, Europos Sąjungos struktūrinių fondų, darbdavių lėšų ir (ar) kitų lėšų, taikant Vyriausybės patvirtintą profesinio mokymo lėšų skaičiavimo vienam mokiniui metodiką. Mokymo lėšos pataisos pareigūnų profesinio mokymo įstaigų ir vidaus reikalų profesinio mokymo įstaigų vykdomam profesiniam mokymui skiriamos taikant Vyriausybės patvirtintą vidaus reikalų ir pataisos pareigūnų profesinio mokymo įstaigų profesinio mokymo lėšų skaičiavimo vienam mokiniui metodiką.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1345](../../pakeitimai/2018/XIII-1345.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11443
 
-6. Teisės aktų nustatyta tvarka neformalųjį profesinį mokymą finansuoja mokymą užsakantis fizinis ar juridinis asmuo, jis gali būti remiamas iš valstybės, savivaldybių biudžetų, Europos Sąjungos struktūrinių fondų, darbdavių lėšų, Užimtumo fondo ir (ar) kitų lėšų.
+6. Neformalųjį profesinį mokymą finansuoja mokymą užsakantis fizinis ar juridinis asmuo, jis gali būti remiamas iš valstybės, savivaldybių biudžetų, Europos Sąjungos struktūrinių fondų, darbdavių lėšų ir (ar) kitų lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1345](../../pakeitimai/2018/XIII-1345.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11443
 
-7. Profesinio mokymo įstaigoms bei profesinio mokymo teikėjams, vykdantiems valstybės finansuojamą profesinį mokymą, mokymo lėšų skiriama iš valstybės biudžeto, valstybės biudžeto specialiųjų tikslinių dotacijų savivaldybių biudžetams, savivaldybių biudžetų, Europos Sąjungos struktūrinių fondų, darbdavių lėšų, Užimtumo fondo ir (ar) kitų lėšų.
+7. Profesinio mokymo įstaigoms bei profesinio mokymo teikėjams, vykdantiems valstybės finansuojamą profesinį mokymą, mokymo lėšų skiriama iš valstybės biudžeto, valstybės biudžeto specialiųjų tikslinių dotacijų savivaldybių biudžetams, savivaldybių biudžetų, Europos Sąjungos struktūrinių fondų, darbdavių lėšų ir (ar) kitų lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1345](../../pakeitimai/2018/XIII-1345.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11443
 
 8. Įmonės, įstaigos, organizacijos, ūkininko ūkio darbuotojų tęstinis profesinis mokymas vykdomas įmonės, įstaigos, organizacijos, ūkininko ūkio arba besimokančiųjų lėšomis. Teisės aktų nustatyta tvarka įmonės, įstaigos, organizacijos ar ūkininko ūkio darbuotojų tęstiniam profesiniam mokymui skiriama ir valstybės biudžeto lėšų, Europos Sąjungos struktūrinių fondų, darbdavių lėšų ir (ar) kitų lėšų socialinės apsaugos ir darbo ministro ir ūkio ministro nustatyta tvarka, kai mokymas vykdomas pagal Užimtumo įstatymą.
 Straipsnio dalies pakeitimai:
@@ -969,7 +976,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-986](../../pakeitimai/2018/XIII-888.md), 2018-01-12, paskelbta TAR 2018-01-22, i. k. 2018-00961
 
-13. Valstybės ir savivaldybės profesinio mokymo įstaigai ūkio lėšas skiria savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), nevalstybinei profesinio mokymo įstaigai – savininkas (dalyvių susirinkimas). Viešosioms profesinio mokymo įstaigoms gali būti skiriama ūkio lėšų iš valstybės biudžeto, savivaldybių biudžetų ar Užimtumo fondo arba kitų lėšų. Savivaldybių profesinio mokymo įstaigoms gali būti skiriama ūkio lėšų iš atitinkamų metų valstybės biudžeto specialiųjų tikslinių dotacijų savivaldybių biudžetams pagal Vyriausybės patvirtintą metodiką.
+13. Valstybės ir savivaldybės profesinio mokymo įstaigai ūkio lėšas skiria savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), nevalstybinei profesinio mokymo įstaigai – savininkas (dalyvių susirinkimas). Viešosioms profesinio mokymo įstaigoms gali būti skiriama ūkio lėšų iš valstybės biudžeto, savivaldybių biudžetų arba kitų lėšų. Savivaldybių profesinio mokymo įstaigoms gali būti skiriama ūkio lėšų iš atitinkamų metų valstybės biudžeto specialiųjų tikslinių dotacijų savivaldybių biudžetams pagal Vyriausybės patvirtintą metodiką.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1345](../../pakeitimai/2018/XIII-1345.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11443
 
 14. Investicinių lėšų iš valstybės biudžeto profesinio mokymo ir kvalifikacijų sistemų plėtrai (statyboms, renovacijai, materialinei mokymo bazei atnaujinti, standartams rengti ir kt.) skiriama pagal investicines programas, patvirtintas atitinkamų metų Valstybės investicijų programoje. Investicinių lėšų profesinio mokymo įstaigoms gali skirti ir profesinio mokymo įstaigos savininkas (dalyvių susirinkimas) savo nustatyta tvarka.
 
@@ -1024,7 +1033,9 @@ TAR pastaba. 37 straipsnis įsigalioja 2019-01-01.
 
 3. Profesinės mokymo įstaigos teikiamos nenumatytos profesinio mokymo programose papildomos praktinio mokymo priemonės ir mokymo paslaugos (konsultacijos, kursai ir kt.) yra mokamos. Užmokesčio už teikiamas paslaugas dydį nustato profesinio mokymo įstaigos vadovas, suderinęs su mokymo įstaigos taryba.
 
-4. Profesiniam mokymui, apmokamam valstybės biudžeto lėšomis, Užimtumo fondo lėšomis ir Europos Sąjungos struktūrinių fondų lėšomis, neatsižvelgus į asignavimų valdytoją, nustatomas vienodas fiksuoto įkainio dydis.
+4. Profesiniam mokymui, apmokamam valstybės biudžeto lėšomis ir Europos Sąjungos struktūrinių fondų lėšomis, neatsižvelgus į asignavimų valdytoją, nustatomas vienodas fiksuoto įkainio dydis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1345](../../pakeitimai/2018/XIII-1345.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11443
 
 5. Profesinio mokymo paslaugų, apmokamų iš ne kitų negu šio straipsnio 4 dalyje nurodytų lėšų šaltinių, nustatomų įkainių dydis negali būti mažesnis negu teikiamų tų pačių paslaugų, apmokamų iš šio straipsnio 4 dalyje nurodytų lėšų šaltinių įkainių dydis.
 
@@ -1165,3 +1176,8 @@ Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-986](../../pakeitimai/2018/XIII-888.md), 2018-01-12, paskelbta TAR 2018-01-22, i. k. 2018-00961
 Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 pakeitimo įstatymo Nr. XIII-888 1 ir 2 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1345](../../pakeitimai/2018/XIII-1345.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11443
+Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 pakeitimo įstatymo Nr. XIII-888 1 straipsnio pakeitimo įstatymas
