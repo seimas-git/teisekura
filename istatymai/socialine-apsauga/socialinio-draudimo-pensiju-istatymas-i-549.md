@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 59-1153, i. k. 0941010ISTA000I-549
 
+TAR pastaba. Asmenims, kurie Lietuvos Respublikos pensijų kaupimo įstatymo pakeitimo įstatymo 2 straipsnyje nustatyta tvarka nutraukia dalyvavimą pensijų kaupime ir jų pensijų sąskaitoje sukauptos lėšos pervedamos į Valstybinio socialinio draudimo fondo biudžetą bei įskaitomos kaip Valstybinio socialinio draudimo fondo biudžeto gautos asmens pensijų socialinio draudimo įmokos individualiajai pensijos daliai, iki 2018 m. gruodžio 31 d. paskirtos socialinio draudimo pensijos nuo 2019 m. sausio 1 d. apskaičiuojamos ir mokamos nebetaikant pensijų kaupimo dalyviams nustatyto šių pensijų dydžio mažinimo. Valstybinio socialinio draudimo fondo administravimo įstaigos socialinio draudimo pensijas apskaičiuoja ir nuo 2019 m. sausio 1 d. susidariusį pensijų dydžių skirtumą išmoka ne vėliau kaip iki 2019 m. lapkričio 30 d.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
+Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 11, 12, 45, 46, 47, 48, 53 ir 62 straipsnių pakeitimo įstatymas
+
 Nauja redakcija nuo 2018-01-01:
 [Nr. XII-2512](../../pakeitimai/2017/XII-2512.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20649
 
@@ -614,13 +619,17 @@ PENSIJŲ, PASKIRTŲ IKI ŠIO ĮSTATYMO ĮSIGALIOJIMO, MOKĖJIMAS
 
 2. Jei nuo paskutinio senatvės pensijos skyrimo iki šio įstatymo įsigaliojimo asmuo turėjo draudžiamųjų pajamų, nuo kurių buvo mokamos pensijų socialinio draudimo įmokos, ar buvo draustas pensijų socialiniu draudimu, turimo stažo duomenys atnaujinami 2017 m. gruodžio 31 d. ir taikomi apskaičiuojant bendrąją pensijos dalį pagal šio straipsnio 1 dalį.
 
-3. Priedas už stažo metus po šio įstatymo įsigaliojimo nemokamas, išskyrus šio įstatymo 60 straipsnyje numatytus atvejus. Už asmens stažą, didesnį negu 30 metų, mokama šio straipsnio 1 dalyje nustatyta tvarka apskaičiuota bendroji pensijos dalis.
+3. Priedas už stažo metus po šio įstatymo įsigaliojimo nemokamas, išskyrus šio įstatymo 60 straipsnyje numatytus atvejus. Už asmens stažą, didesnį negu 30 metų, mokama šio straipsnio 1 dalyje nustatyta tvarka apskaičiuota bendroji pensijos dalis. Jeigu iki šio įstatymo įsigaliojimo paskirta senatvės pensija buvo sumažinta dėl išankstinės senatvės pensijos gavimo, šio straipsnio 1 dalyje nustatyta tvarka apskaičiuota bendroji pensijos dalis mažinama tiek procentų, kiek buvo sumažinta senatvės pensija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 4. Bendroji išankstinės senatvės pensijos, paskirtos pagal Lietuvos Respublikos valstybinių socialinio draudimo pensijų išankstinio mokėjimo įstatymą (toliau – Išankstinio mokėjimo įstatymas), dalis apskaičiuojama šio straipsnio 1 dalyje nustatyta tvarka ir mažinama tiek procentų, kiek išankstinė senatvės pensija buvo sumažinta skyrimo (mokėjimo atnaujinimo) metu.
 
 5. Nuo šio įstatymo įsigaliojimo asmenims, kuriems jau buvo paskirta netekto darbingumo (invalidumo) pensija, bendroji netekto darbingumo pensijos dalis mokama 2017 m. gruodį mokėtos pagrindinės dalies ir priedo už stažo metus (jei šis priedas buvo mokėtas) sumos dydžio.
 
-6. Jei šio straipsnio nustatyta tvarka apskaičiuota bendroji pensijos dalis yra mažesnė už mokėtąją pagrindinę pensijos dalį ir priedą už stažo metus (jei šis priedas buvo mokėtas), toliau tęsiamas anksčiau paskirto dydžio pagrindinės pensijos dalies ir priedo už stažo metus (jei šis priedas buvo mokėtas) mokėjimas. Tokiu atveju bendrąja pensijos dalimi laikoma 2017 m. gruodį mokėtos senatvės pensijos pagrindinės pensijos dalies ir priedo už stažo metus (jei šis priedas buvo mokėtas) dydžių suma.
+6. Jei šiame ir 46 straipsniuose nustatyta tvarka apskaičiuota pensija yra mažesnė už mokėtąją pensiją, toliau tęsiamas anksčiau paskirto dydžio pagrindinės pensijos dalies ir priedo už stažo metus (jei šis priedas buvo mokėtas) mokėjimas. Tokiu atveju bendrąja pensijos dalimi laikoma 2017 m. gruodį mokėtos senatvės pensijos pagrindinės pensijos dalies ir priedo už stažo metus (jei šis priedas buvo mokėtas) dydžių suma.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 46 straipsnis. Asmens, kuriam iki šio įstatymo įsigaliojimo buvo paskirta senatvės pensija, apskaitos vienetų skaičiaus nustatymas
 
@@ -636,17 +645,24 @@ Straipsnio dalies pakeitimai:
 
 5. Asmens įgytu apskaitos vienetų skaičiumi šio įstatymo įsigaliojimo dieną laikomas šiame straipsnyje nurodyta tvarka apskaičiuotas asmens įgytų apskaitos vienetų skaičius 2017 m. gruodžio 31 d., padaugintas iš koregavimo koeficiento 0,78.
 
-6. Jei individualioji pensijos dalis, apskaičiuota pagal apskaitos vienetus, nustatytus šiame straipsnyje nurodyta tvarka, yra mažesnė už mokėtąją senatvės pensijos papildomą pensijos dalį, toliau tęsiamas anksčiau paskirto dydžio papildomos pensijos dalies mokėjimas. Tokiu atveju individualiąja pensijos dalimi laikoma 2017 m. gruodį mokėtas senatvės pensijos papildomos pensijos dalies dydis.
+6. Jei pensija, apskaičiuota šiame, 45 ir 48 straipsniuose nustatyta tvarka, yra mažesnė už mokėtąją senatvės pensiją, toliau tęsiamas anksčiau paskirto dydžio papildomos pensijos dalies mokėjimas. Tokiu atveju individualiąja pensijos dalimi laikomas 2017 m. gruodį mokėtos senatvės pensijos papildomos pensijos dalies dydis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 47 straipsnis. Asmens, kuriam iki šio įstatymo įsigaliojimo buvo paskirta netekto darbingumo (invalidumo) pensija, apskaitos vienetų skaičiaus nustatymas skiriant netekto darbingumo pensiją pagal šį įstatymą
 
-1. Asmens, kuriam iki šio įstatymo įsigaliojimo buvo paskirta netekto darbingumo (invalidumo) pensija, įgytais apskaitos vienetais 2017 m. gruodžio 31 d. laikomas dydis, apskaičiuotas pagal formulę S1 · K + S2 · K, kurioje:
+1. Asmens, kuriam iki šio įstatymo įsigaliojimo buvo paskirta netekto darbingumo (invalidumo) pensija, įgytais apskaitos vienetais 2017 m. gruodžio 31 d. laikomas dydis, apskaičiuotas pagal formulę S1 · K + S2 · K, o jeigu asmeniui netekto darbingumo (invalidumo) pensija buvo mokama tik pagal draudžiamųjų pajamų koeficientą už laikotarpį iki 1994 metų, – pagal formulę S1 · K4 + S2 · K4; šiose formulėse:
 
 1) S1 – iki netekto darbingumo pensijos skyrimo įgytas stažas;
 
 2) S2 – asmeniui netekto darbingumo pensijos skyrimo metu į stažą įskaitytas trūkstamų iki senatvės pensijos amžiaus metų skaičius iki 2017 m. gruodžio 31 d.;
 
-3) K – asmens draudžiamųjų pajamų koeficientas už laikotarpį nuo 1994 metų, pagal kurį pensija buvo mokama 2017 m. gruodį.
+3) K – asmens draudžiamųjų pajamų koeficientas už laikotarpį nuo 1994 metų, pagal kurį pensija buvo mokama 2017 m. gruodį;
+
+4) K4 – asmens draudžiamųjų pajamų koeficientas už laikotarpį iki 1994 metų, pagal kurį pensija buvo mokama 2017 m. gruodį.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 2. Jei netekto darbingumo (invalidumo) pensija 2017 m. gruodį buvo mokama pagal koeficientus už laikotarpius iki 1994 metų ir po jų, vietoj sandaugos S1 · K apskaičiuojama sandauga S4 · K4 + S5 · K, kur:
 
@@ -656,7 +672,9 @@ Straipsnio dalies pakeitimai:
 
 3) S5 – nuo 1994 metų iki netekto darbingumo pensijos skyrimo įgytas stažas.
 
-3. Jei asmuo iki netekto darbingumo pensijos paskyrimo pagal Lietuvos Respublikos pensijų sistemos reformos įstatymą (toliau – Pensijų sistemos reformos įstatymas) buvo pasirinkęs dalyvavimą pensijų kaupime, jam apskaičiuojamas iki šio įstatymo įsigaliojimo buvusia tvarka sumažintas dėl dalyvavimo kaupime asmens draudžiamųjų pajamų koeficientas k. Įgytų 2017 m. gruodžio 31 d. apskaitos vienetų skaičiumi šiuo atveju laikoma sandauga  S1 · k + S2 · K (šio straipsnio 2 dalyje nurodytu atveju – S4 · K4 + S5 · k + S2 · K), o laikinųjų pensijos apskaitos vienetų skaičiumi – sandauga S5 · (K – k).
+3. Jei asmuo iki netekto darbingumo pensijos paskyrimo pagal Lietuvos Respublikos pensijų sistemos reformos įstatymą (toliau – Pensijų sistemos reformos įstatymas) buvo pasirinkęs dalyvavimą pensijų kaupime, jam apskaičiuojamas iki šio įstatymo įsigaliojimo buvusia tvarka sumažintas dėl dalyvavimo kaupime asmens draudžiamųjų pajamų koeficientas k. Įgytų 2017 m. gruodžio 31 d. apskaitos vienetų skaičiumi šiuo atveju laikoma sandauga S1 · k + S2 · K (šio straipsnio 2 dalyje nurodytu atveju – S4 · K4 + S5 · k + S2 · K; jeigu asmuo yra įgijęs stažo iki 1994 metų, bet pensija 2017 m. gruodį buvo mokama tik pagal draudžiamųjų pajamų koeficientą už laikotarpį nuo 1994 metų, - sandauga S4 × K + S5 × k + S2 × K), o laikinųjų pensijos apskaitos vienetų skaičiumi – sandauga S5 · (K – k).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 4. Jei nuo paskutinio netekto darbingumo pensijos skyrimo iki 2017 m. gruodžio 31 d. asmuo turėjo draudžiamųjų pajamų, nuo kurių buvo skaičiuojamos pensijų socialinio draudimo įmokos, asmeniui už kiekvienus metus apskaičiuojami metiniai draudžiamųjų pajamų koeficientai (dalyvavusiems pensijų kaupime – sumažinti šio straipsnio 3 dalyje nustatyta tvarka). Jei kurių nors metų metinis draudžiamųjų pajamų koeficientas didesnis už asmens draudžiamųjų pajamų koeficientą, pagal kurį tais metais asmeniui buvo mokėta netekto darbingumo pensija, skirtumas pridedamas prie šio straipsnio 1 dalyje nurodyto dydžio.
 
@@ -664,7 +682,9 @@ Straipsnio dalies pakeitimai:
 
 48 straipsnis. Asmens, kuriam iki šio įstatymo įsigaliojimo buvo paskirta senatvės, išankstinė senatvės ar netekto darbingumo (invalidumo) pensija, individualiosios pensijos dalies mokėjimas
 
-1. Individualioji senatvės pensijos dalis nuo šio įstatymo įsigaliojimo mokama pagal šį įstatymą, atsižvelgiant į šio įstatymo 46 straipsnyje nustatyta tvarka apskaičiuotą apskaitos vienetų skaičių.
+1. Individualioji senatvės pensijos dalis nuo šio įstatymo įsigaliojimo mokama pagal šį įstatymą, atsižvelgiant į šio įstatymo 46 straipsnyje nustatyta tvarka apskaičiuotą apskaitos vienetų skaičių. Jeigu iki šio įstatymo įsigaliojimo paskirta senatvės pensija buvo sumažinta dėl išankstinės senatvės pensijos gavimo, individualioji pensijos dalis mažinama tiek procentų, kiek buvo sumažinta senatvės pensija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 2. Individualioji išankstinės senatvės pensijos, paskirtos pagal Išankstinio mokėjimo įstatymą, dalis nuo šio įstatymo įsigaliojimo mokama pagal šį įstatymą, atsižvelgiant į šio įstatymo 46 straipsnyje nustatyta tvarka apskaičiuotą apskaitos vienetų skaičių. Individualioji išankstinės senatvės pensijos dalis mažinama tiek procentų, kiek išankstinė senatvės pensija buvo sumažinta skyrimo (atnaujinimo) metu.
 
@@ -754,17 +774,22 @@ Straipsnio dalies numeracijos pakeitimas:
 
 3. Bendroji pensijos dalis apskaičiuojama pagal šio įstatymo 17 straipsnį, įskaitant į stažą visą iki netekto darbingumo (invalidumo) pensijos skyrimo asmens turėtą stažą, taip pat visą netekto darbingumo (invalidumo) pensijos gavimo laikotarpį iki senatvės pensijos amžiaus sukakties ir taikant būtinojo stažo reikalavimus, nustatytus senatvės pensijai.
 
-4. Individualioji pensijos dalis apskaičiuojama pagal šio įstatymo 18 straipsnį. Taikant šį straipsnį, asmens įgytu apskaitos vienetų skaičiumi laikomas dydis, apskaičiuotas pagal formulę  AV3 + 0,78 · S3 · K + AV4, kurioje:
+4. Individualioji pensijos dalis apskaičiuojama pagal šio įstatymo 18 straipsnį. Taikant šį straipsnį, asmens įgytu apskaitos vienetų skaičiumi laikomas dydis, apskaičiuotas pagal formulę AV3 + 0,78 · S3 · K + AV4, kurioje:
 
 1) AV3 – iki šio įstatymo įsigaliojimo asmens įgytų apskaitos vienetų skaičius (šio įstatymo 47 straipsnis);
 
 2) AV4 – po šio įstatymo įsigaliojimo asmens įgytų apskaitos vienetų skaičius (šio įstatymo 59 straipsnis);
 
-3) S3 – metų skaičius nuo šio įstatymo įsigaliojimo iki senatvės pensijos skyrimo dienos;
+3) S3 – metų skaičius nuo šio įstatymo įsigaliojimo iki senatvės pensijos skyrimo dienos, bet ne ilgiau kaip iki senatvės pensijos amžiaus sukakties dienos;
 
 4) K – asmens draudžiamųjų pajamų koeficientas už laikotarpį nuo 1994 metų, pagal kurį pensija buvo mokama 2017 m. gruodį.
 
-5. Jeigu apskaičiuota senatvės pensija yra mažesnė negu asmeniui iki senatvės pensijos amžiaus sukakties mokėta netekto darbingumo (invalidumo) pensija, asmeniui toliau mokama netekto darbingumo (invalidumo) pensija, indeksuojant šio įstatymo 8 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
+
+5. Jeigu apskaičiuota senatvės pensija yra mažesnė negu asmeniui iki senatvės pensijos amžiaus sukakties mokėta netekto darbingumo (invalidumo) pensija arba asmuo neturi teisės gauti senatvės pensiją, asmeniui toliau mokama netekto darbingumo (invalidumo) pensija (dalyvavusiems pensijų kaupime asmenims – sumažinta dėl dalyvavimo pensijų kaupime iki 2017 m. gruodžio 31 d. galiojusia tvarka, o gavusiems išankstinę senatvės pensiją asmenims – sumažinta šio įstatymo 23 straipsnio 3 dalyje nustatyta tvarka), indeksuojant šio įstatymo 8 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 54 straipsnis. Senatvės pensijos apskaičiavimas asmeniui, gavusiam išankstinę senatvės pensiją pagal Išankstinio mokėjimo įstatymą
 
@@ -866,7 +891,9 @@ KOMPENSACIJOS UŽ YPATINGAS DARBO SĄLYGAS
 
 6) civilinės aviacijos inžinerijos-technikos darbuotojams, dirbusiems darbą pagal iki 1994 m. gruodžio 31 d. galiojusį civilinės aviacijos inžinerijos-technikos darbuotojų pareigų sąrašą: vyrams – išdirbusiems ne mažiau kaip 20 metų, moterims – ne mažiau kaip 15 metų.
 
-5. Asmenims, išdirbusiems ne mažiau kaip pusę šio straipsnio 2, 3 ir 4 dalyse nustatyto laiko kompensacijai už ypatingas darbo sąlygas gauti, išmokama kompensacijos dalis, proporcinga dirbtam laikui. Jei kompensacijai gauti reikia išdirbti šiame straipsnyje nurodytomis sąlygomis ne mažiau kaip 10 metų (moterims – 7,5 metų), kompensacijos daliai gauti ne mažiau kaip pusė šio laiko turi būti dirbta 1988–1994 metais; jei reikia išdirbti 15 metų, ne mažiau kaip pusė šio laiko turi būti dirbta 1986–1994 metais; jei reikia išdirbti 20 metų, ne mažiau kaip pusė šio laiko turi būti dirbta 1983–1994 metais; jei reikia išdirbti 25 metus, ne mažiau kaip pusė šio laiko turi būti dirbta 1980–1994 metais; jei reikia išdirbti 30 metų, ne mažiau kaip pusė šio laiko turi būti dirbta 1978–1994 metais.
+5. Asmenims, išdirbusiems ne mažiau kaip pusę šio straipsnio 2, 3 ir 4 dalyse nustatyto laiko kompensacijai už ypatingas darbo sąlygas gauti, išmokama kompensacijos dalis, proporcinga dirbtam laikui. Jei kompensacijai gauti reikia išdirbti šiame straipsnyje nurodytomis sąlygomis ne mažiau kaip 10 metų (moterims – 7,5 metų), kompensacijos daliai gauti ne mažiau kaip pusė šio laiko turi būti dirbta 1988–1994 metais; jei reikia išdirbti ne daugiau kaip 15 metų, ne mažiau kaip pusė šio laiko turi būti dirbta 1986–1994 metais; jei reikia išdirbti 20 metų, ne mažiau kaip pusė šio laiko turi būti dirbta 1983–1994 metais; jei reikia išdirbti 25 metus, ne mažiau kaip pusė šio laiko turi būti dirbta 1980–1994 metais; jei reikia išdirbti 30 metų, ne mažiau kaip pusė šio laiko turi būti dirbta 1978–1994 metais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
 6. Jei asmuo dėl šiame straipsnyje nurodytų priežasčių turi teisę į kelias kompensacijas, mokama tik didžiausioji.
 
@@ -2060,3 +2087,8 @@ Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatymo Nr. I-5
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
 Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatymo Nr. I-549 pakeitimo įstatymo Nr. XII-2512 1 ir 3 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
+Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 11, 12, 45, 46, 47, 48, 53 ir 62 straipsnių pakeitimo įstatymas
