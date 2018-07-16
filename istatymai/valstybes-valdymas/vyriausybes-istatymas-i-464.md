@@ -3,8 +3,7 @@
 Nauja įstatymo redakcija:
 Nr. VIII-717, 1998 04 28, Žin., 1998, Nr. 41(1)-1131 (1998 05 01)
 
-LIETUVOS RESPUBLIKOS VYRIAUSYBĖS
-ĮSTATYMAS
+LIETUVOS RESPUBLIKOS VYRIAUSYBĖS ĮSTATYMAS
 
 1994 m. gegužės 19 d. Nr. I-464
 Vilnius
@@ -201,7 +200,9 @@ Ministras Pirmininkas ir ministrai negali būti patraukti baudžiamojon atsakomy
 
 8. Lėšos šiame straipsnyje numatytoms garantijoms skiriamos iš valstybės biudžeto.
 
-9. Vyriausybės nariai turi teisę į 28 kalendorinių dienų trukmės kasmetines minimaliąsias atostogas. Vadovaujantis Darbo kodekso nuostatomis, Vyriausybės nariams gali būti suteikiamos šios tikslinės atostogos: nėštumo ir gimdymo, tėvystės, mokymosi, valstybinėms ar visuomeninėms pareigoms atlikti, nemokamos.
+9. Vyriausybės nariai turi teisę į 20 darbo dienų trukmės kasmetines minimaliąsias atostogas. Vadovaujantis Darbo kodekso nuostatomis, Vyriausybės nariams gali būti suteikiamos šios tikslinės atostogos: nėštumo ir gimdymo, tėvystės, mokymosi, nemokamos. Vyriausybės narys gali būti atleidžiamas nuo tarnybinių pareigų, kai tai būtina visuomeninėms valstybinėms, piliečio ar kitoms pareigoms vykdyti, šio straipsnio 10 dalyje nustatyta tvarka. Vyriausybės nariai turi teisę į Darbo kodekse nustatytas lengvatas asmenims, auginantiems vaikus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
 10. Vyriausybės narys, kuris yra įstatymų nustatyta tvarka paskelbiamas kandidatu į Respublikos Prezidentus, Seimo, Europos Parlamento ar savivaldybių tarybų narius, turi teisę būti atleistas nuo tarnybinių pareigų rinkimų agitacijos kampanijos metu, bet ne ilgiau kaip 10 dienų. Rašytinis prašymas atleisti nuo tarnybinių pareigų pateikiamas asmeniui, turinčiam teisę suteikti atostogas. Toks Vyriausybės narys nuo tarnybinių pareigų neatleidžiamas, o atleistas atšaukiamas, jeigu Vyriausybės posėdyje nebūtų galima užtikrinti reikalingos Vyriausybės narių daugumos, būtinos sprendimams priimti. Už laikotarpį, kuriuo Vyriausybės narys yra atleistas nuo tarnybinių pareigų, Vyriausybės nariui darbo užmokestis ar kitos išmokos nemokamos.
 
@@ -313,7 +314,9 @@ Straipsnio punkto pakeitimai:
 
 13) turi teisę kreiptis į Konstitucinį Teismą su prašymu ištirti, ar Lietuvos Respublikos įstatymai ar kiti Seimo priimti teisės aktai neprieštarauja Lietuvos Respublikos Konstitucijai;
 
-14) priima į pareigas ir atleidžia iš jų Vyriausybės atstovus, Vyriausybės įgaliotinį ir jo pavaduotoją, Vyriausybės įstaigų vadovus, kitus įstatymų nustatytus valstybės tarnautojus ir pareigūnus; atitinkamos valdymo srities ministro teikimu Vyriausybės priimtiems valstybės tarnautojams ir pareigūnams skiria tarnybines ar drausmines nuobaudas, juos skatina;
+14) priima į pareigas ir atleidžia iš jų Vyriausybės atstovus, Vyriausybės įgaliotinį ir jo pavaduotoją, Vyriausybės įstaigų vadovus, kitus įstatymų nustatytus valstybės tarnautojus ir pareigūnus, juos skatina; atitinkamos valdymo srities ministro teikimu Vyriausybės priimtiems valstybės tarnautojams ir pareigūnams skiria tarnybines nuobaudas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
 15) sudaro Vyriausybės komitetus ir Vyriausybės komisijas;
 
@@ -353,7 +356,9 @@ MINISTRO PIRMININKO IR MINISTRŲ KOMPETENCIJA
 
 3) Valstybės tarnybos įstatymo nustatyta tvarka priima į pareigas ir atleidžia iš jų Ministro Pirmininko politinio (asmeninio) pasitikėjimo valstybės tarnautojus, kitus įstatymų nustatytus valstybės tarnautojus ir pareigūnus; Vyriausybės kancleriui gali pavesti priimti į pareigas ir atleisti iš jų Ministro Pirmininko politinio (asmeninio) pasitikėjimo valstybės tarnautojus, tvirtinti jų pareigybių aprašymus;
 
-4) skiria Ministro Pirmininko priimtiems į pareigas valstybės tarnautojams ir pareigūnams tarnybines ar drausmines nuobaudas, skatina Ministro Pirmininko priimtus į pareigas valstybės tarnautojus ir pareigūnus, skiria jiems pašalpas, suteikia jiems atostogas bei siunčia juos į komandiruotes, jeigu įstatymai nenumato kitaip; gali pavesti Vyriausybės kancleriui skatinti Ministro Pirmininko politinio (asmeninio) pasitikėjimo valstybės tarnautojus, skirti jiems tarnybines ar drausmines nuobaudas ir pašalpas, suteikti jiems atostogas ir siųsti juos į komandiruotes;
+4) skiria Ministro Pirmininko priimtiems į pareigas valstybės tarnautojams tarnybines nuobaudas, skatina Ministro Pirmininko priimtus į pareigas valstybės tarnautojus ir pareigūnus, skiria jiems pašalpas, suteikia jiems atostogas ir siunčia juos į komandiruotes, jeigu įstatymai nenustato kitaip; gali pavesti Vyriausybės kancleriui skatinti Ministro Pirmininko politinio (asmeninio) pasitikėjimo valstybės tarnautojus, skirti jiems tarnybines nuobaudas ir pašalpas, suteikti jiems atostogas ir siųsti juos į komandiruotes;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
 5) Neteko galios nuo 2007 m. spalio 1 d.
 
@@ -431,11 +436,17 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 
 12) koordinuoja ir kontroliuoja įstaigų prie ministerijos veiklą, jei šių funkcijų nepaveda viceministrams ir ministerijos kancleriui ir jei įstatymai nenustato kitaip;
 
-13) įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų ministerijos valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, juos skatina, skiria jiems tarnybines ar drausmines nuobaudas ir pašalpas arba šias funkcijas gali pavesti vykdyti ministerijos kancleriui;
+13) įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų ministerijos valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, juos skatina, skiria jiems pašalpas, skiria valstybės tarnautojams tarnybines nuobaudas arba priima sprendimus dėl darbo pareigų pažeidimo ar šias funkcijas gali pavesti vykdyti ministerijos kancleriui;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
-14) įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų įstaigų prie ministerijos vadovus, juos skatina ir skiria jiems tarnybines ar drausmines nuobaudas ir pašalpas, jei įstatymai nenustato kitaip;
+14) įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų įstaigų prie ministerijos bei kitų Vyriausybės įsteigtų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina ministerija, vadovus, juos skatina ir skiria jiems tarnybines nuobaudas ir pašalpas, jeigu įstatymai nenustato kitaip;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
-15) siūlo Vyriausybei skirti į pareigas ir atleisti iš pareigų jam pavestose valdymo srityse veikiančių Vyriausybės įstaigų vadovus ir Vyriausybės priimamus kitus šių įstaigų pareigūnus, suteikia šiems pareigūnams atostogas, siunčia juos į komandiruotes, skiria pašalpas; teikia pasiūlymus Vyriausybei dėl Vyriausybės priimamiems valstybės tarnautojams ir pareigūnams, veikiantiems jam pavestose valdymo srityse, tarnybinių ar drausminių nuobaudų skyrimo, dėl jų skatinimo. Jeigu Vyriausybės įstaigos veikla yra susijusi su keliems ministrams pavestomis valdymo sritimis, šiuos įgaliojimus įgyvendina Vyriausybės paskirtas atitinkamos valdymo srities ministras;
+15) teikia pasiūlymus Vyriausybei dėl Vyriausybės priimamiems valstybės tarnautojams ir pareigūnams, veikiantiems jam pavestose valdymo srityse, tarnybinių nuobaudų skyrimo, dėl jų skatinimo. Jeigu Vyriausybės įstaigos veikla yra susijusi su keliems ministrams pavestomis valdymo sritimis, šiuos įgaliojimus įgyvendina Vyriausybės paskirtas atitinkamos valdymo srities ministras;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
 16) nustato viceministrų veiklos, ministerijos kanclerio administravimo sritis;
 
@@ -687,7 +698,9 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 
 5) organizuoja ministerijos nuostatų, ministerijos administracijos padalinių nuostatų, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių sąrašo, pareigybių aprašymų ir ministro įsakymų projektų rengimą;
 
-6) ministro pavedimu įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų ministerijos valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, taip pat juos skatina, skiria jiems tarnybines ar drausmines nuobaudas ar pašalpas;
+6) ministro pavedimu įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų ministerijos valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, taip pat juos skatina, skiria pašalpas, skiria valstybės tarnautojams tarnybines nuobaudas ar priima sprendimus dėl darbo pareigų pažeidimo;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
 7) atlieka kitas įstatymų, Vyriausybės nutarimų ir ministro pavestas funkcijas.
 
@@ -778,7 +791,9 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 
 1. Vyriausybei įstatymų, Vyriausybės nutarimų ir kitų teisės aktų projektus turi teisę teikti Ministras Pirmininkas, ministrai, savivaldybių tarybos ir kiti subjektai, kuriems tokią teisę suteikia įstatymai. Ministro Pirmininko teikiami teisės aktų projektai turi būti vizuoti Ministro Pirmininko, ministro teikiami teisės aktų projektai – ministro. Savivaldybių tarybų, kitų subjektų, kuriems tokią teisę suteikia įstatymai, teikiami teisės aktų projektai turi būti vizuoti atitinkamos valdymo srities ministro.
 
-2. Vyriausybei teikiamas teisės akto projektas, susijęs ne tik su jį parengusios (teikiančios) institucijos, bet ir su kitų institucijų kompetencija, turi būti suderintas Vyriausybės darbo reglamento nustatyta tvarka.
+2. Vyriausybei teikiamas teisės akto projektas, susijęs ne tik su jį parengusios (teikiančios) institucijos kompetencija, bet ir su kitų institucijų kompetencija, turi būti su jomis derintas Vyriausybės darbo reglamento nustatyta tvarka, išskyrus atvejus, kai teisės akto projektas teikiamas Vyriausybei karo, nepaprastosios padėties, mobilizacijos, ekstremaliosios situacijos ar ekstremaliojo įvykio metu ar kai teisės akto projektu būtina neatidėliotinai spręsti klausimus, būtinus valstybės karinės gynybos ir kitoms gyvybiškai svarbioms valstybės funkcijoms užtikrinti, ir jeigu minėtais atvejais teisės akto projekto nepriėmimas nedelsiant lemtų neigiamų pasekmių valstybės ir visuomenės saugumui ir stabilumui atsiradimą, taip pat kai teisės akto projektu siūloma skelbti gedulą. Vyriausybei teikiamų nutarimų projektų pagal Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymą derinimo su kitomis institucijomis tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 
 Straipsnio pakeitimai:
 Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
@@ -1251,3 +1266,8 @@ Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 41-1 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1431](../../pakeitimai/2018/XIII-1431.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11739
 Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 22 ir 29-1 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
+Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 6, 13, 18, 22, 24, 26, 29-1, 30, 31-1, 38, 45 ir 46 straipsnių pakeitimo įstatymas
