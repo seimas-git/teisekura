@@ -81,6 +81,10 @@ VALSTYBĖS PARAMA DAUGIABUČIAMS NAMAMS ATNAUJINTI
 
 3. Dėl būsto šildymo išlaidų kompensavimo nepasiturintiems gyventojams pagal Piniginės socialinės paramos nepasiturintiems gyventojams įstatymą bendrojo naudojimo objektų valdytojas arba savivaldybės programos įgyvendinimo administratorius teikia savivaldybės administracijai butų ir kitų patalpų savininkų sprendimo dėl daugiabučio namo atnaujinimo protokolo išrašą.
 
+4. Daugiabučio namo butų ir kitų patalpų savininkų asmens duomenys atnaujinimo projekto parengimo, įgyvendinimo ir valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) teikimo tikslais tvarkomi Vyriausybės nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1464](../../pakeitimai/2018/XIII-1464.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11779
+
 6 straipsnis. Butų ir kitų patalpų savininkų, įgyvendinančių daugiabučio namo atnaujinimo projektus, interesų apsauga
 
 1. Daugiabučio namo atnaujinimo projektai turi atitikti teisingumo, protingumo, sąžiningumo kriterijus. Atnaujinimo projektui įgyvendinti skirta kaupiamojo įnašo ir (ar) kitų įmokų mėnesinė įmoka, tenkanti buto ar kitos patalpos naudingojo ploto vienam kvadratiniam metrui, turi atitikti vykdomų darbų mastą ir buto savininkų pajamas.
@@ -304,3 +308,8 @@ Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modern
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-498](../../pakeitimai/2017/XIII-498.md), 2017-06-22, paskelbta TAR 2017-06-27, i. k. 2017-10841
 Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymo Nr. I-2455 pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1464](../../pakeitimai/2018/XIII-1464.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11779
+Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymo Nr. I-2455 5 straipsnio pakeitimo įstatymas
