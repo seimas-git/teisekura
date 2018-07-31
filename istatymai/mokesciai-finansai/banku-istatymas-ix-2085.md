@@ -1197,7 +1197,10 @@ Straipsnio pakeitimai:
 
 3. Kiekvienam esamam ar galimam klientui, jeigu jis prašo, bankas privalo pateikti metinių finansinių ataskaitų rinkinius ir auditoriaus išvadą, kuriuos pagal teisės aktus bankas turi pateikti visuomenei.
 
-4. Klientų prašymus (skundus) dėl su banku sudarytų kreditavimo sutarčių vykdymo ar banko veiksmų, kuriais bankas galėjo pažeisti sutarties su klientu ar teisės aktų reikalavimus, nagrinėja bankas. Bankas privalo išnagrinėti rašytinius kliento prašymus (skundus) ir raštu jam atsakyti ne vėliau kaip per 30 kalendorinių dienų nuo jų gavimo dienos. Esant sudėtingam atvejui, bankas privalo leisti klientui dalyvauti svarstyme, raštu informuoti klientą apie ilgesnį nagrinėjimo  terminą, tačiau šis terminas negali viršyti 45 kalendorinių dienų nuo prašymo (skundo) gavimo dienos. Jeigu kliento prašymas (skundas) nesusijęs su kliento kreditavimo sutartimi, bankas privalo atsakyti klientui ne vėliau kaip per 30 kalendorinių dienų nuo prašymo (skundo) gavimo dienos, jeigu įstatymai nenustato kitaip. Bankas klientų prašymus (skundus) nagrinėja neatlygintinai.
+4. Bankas privalo priežiūros institucijos nustatyta tvarka nagrinėti klientų skundus (prašymus), susijusius su banko teikiamomis finansinėmis paslaugomis (toliau – skundas). Bankas privalo išnagrinėti rašytinį kliento skundą ir ne vėliau kaip per 15 darbo dienų nuo skundo gavimo dienos pateikti išsamų, motyvuotą, dokumentais pagrįstą atsakymą raštu popieriuje ar naudodamas kitą patvariąją laikmeną, jeigu dėl to susitarė klientas ir bankas. Išskirtiniais atvejais, kai dėl priežasčių, kurių bankas negali kontroliuoti, atsakymo neįmanoma pateikti per 15 darbo dienų, jis turi išsiųsti negalutinį atsakymą aiškiai nurodęs atsakymo į skundą vėlavimo priežastis ir terminą, iki kurio klientas gaus galutinį atsakymą. Bet kuriuo atveju galutinio atsakymo pateikimo terminas neturi viršyti 35 darbo dienų nuo skundo gavimo dienos. Bankas klientų skundus nagrinėja neatlygintinai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1098](../../pakeitimai/2018/XIII-1098.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06739
+[Nr. XIII-1305](../../pakeitimai/2018/XIII-1305.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11310
 
 Straipsnio pakeitimai:
 [Nr. XI-1337](../../pakeitimai/2011/XI-1337.md), 2011-04-21, Žin., 2011, Nr. 52-2512 (2011-05-03)
