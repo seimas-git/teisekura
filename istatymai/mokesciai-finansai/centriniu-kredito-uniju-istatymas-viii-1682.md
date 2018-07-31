@@ -803,6 +803,12 @@ Centrinės kredito unijos paslapties apsaugai mutatis mutandis taikomas Bankų �
 
 3. Kiekvienam esamam ar galimam klientui, jeigu jis prašo, centrinė kredito unija privalo pateikti metinių finansinių ataskaitų rinkinius ir auditoriaus išvadą, kurią pagal teisės aktus centrinė kredito unija turi pateikti visuomenei.
 
+4. Centrinė kredito unija privalo priežiūros institucijos nustatyta tvarka nagrinėti klientų skundus (prašymus), susijusius su centrinės kredito unijos teikiamomis finansinėmis paslaugomis (toliau – skundas). Centrinė kredito unija privalo išnagrinėti rašytinį kliento skundą ir ne vėliau kaip per 15 darbo dienų nuo skundo gavimo dienos pateikti išsamų, motyvuotą, dokumentais pagrįstą atsakymą raštu popieriuje ar naudodama kitą patvariąją laikmeną, jeigu dėl to susitarė klientas ir centrinė kredito unija. Išskirtiniais atvejais, kai dėl priežasčių, kurių centrinė kredito unija negali kontroliuoti, atsakymo neįmanoma pateikti per 15 darbo dienų, ji turi išsiųsti negalutinį atsakymą aiškiai nurodžiusi atsakymo į skundą vėlavimo priežastis ir terminą, iki kurio klientas gaus galutinį atsakymą. Bet kuriuo atveju galutinio atsakymo pateikimo terminas neturi viršyti 35 darbo dienų nuo skundo gavimo dienos. Centrinė kredito unija klientų skundus nagrinėja neatlygintinai.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1099](../../pakeitimai/2018/XIII-1099.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06740
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1306](../../pakeitimai/2018/XIII-1306.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11311
+
 AŠTUNTASIS SKIRSNIS
 CENTRINĖS KREDITO UNIJOS APSKAITA, FINANSINIŲ ATASKAITŲ RINKINIAI IR AUDITAS
 
