@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 10-236, i. k. 1001010ISTAIII-1524
 
-TAR pastaba. Šio įstatymo 20 straipsnio 5 dalis ir 21 straipsnis įsigalioja 2018 m. sausio 1 d.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XII-2666](../../pakeitimai/2016/XII-2666.md), 2016-10-11, paskelbta TAR 2016-10-17, i. k. 2016-25262
-Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų ir įstaigų įstatymo Nr. VIII-1524 pakeitimo įstatymas
-
 Nauja redakcija nuo 2017-04-01:
 [Nr. XII-2666](../../pakeitimai/2016/XII-2666.md), 2016-10-11, paskelbta TAR 2016-10-17, i. k. 2016-25262
 
@@ -136,7 +131,9 @@ Institucija, teikdama dokumentus, vadovaujasi šiais principais:
 
 1. Vyriausybė nustato pakartotinio naudojimo plėtros kryptis, siektinus rezultatus ir jų pasiekimo būdus.
 
-2. Lietuvos Respublikos susisiekimo ministerija (toliau – Susisiekimo ministerija) formuoja valstybės politiką pakartotinio naudojimo srityje ir pagal kompetenciją:
+2. Lietuvos Respublikos ūkio ministerija formuoja valstybės politiką pakartotinio naudojimo srityje ir pagal kompetenciją:
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1365](../../pakeitimai/2018/XIII-1365.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11185
 
 1) teikia Vyriausybei pasiūlymus dėl pakartotinio naudojimo plėtros krypčių, siektinų rezultatų ir jų pasiekimo būdų;
 
@@ -148,13 +145,17 @@ Institucija, teikdama dokumentus, vadovaujasi šiais principais:
 
 5) atlieka kitas pavestas funkcijas, susijusias su pakartotiniu naudojimu.
 
-3. Lietuvos Respublikos susisiekimo ministro (toliau – susisiekimo ministras) įgaliota institucija atlieka pakartotinio naudojimo stebėseną ir:
+3. Lietuvos Respublikos ūkio ministro įgaliota institucija atlieka pakartotinio naudojimo stebėseną ir:
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1365](../../pakeitimai/2018/XIII-1365.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11185
 
 1) teikia institucijoms metodinę pagalbą dėl dokumentų rinkinių ir metaduomenų sudarymo;
 
 2) teikia dokumentų rinkinių metaduomenis į Europos atvirų duomenų portalą, užtikrina jų integralumą ir sklaidą Europos Sąjungos mastu;
 
-3) atlieka dokumentų rinkinių sudarymo stebėseną, apibendrintą informaciją teikia Susisiekimo ministerijai;
+3) atlieka dokumentų rinkinių sudarymo stebėseną, apibendrintą informaciją teikia Ūkio ministerijai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1365](../../pakeitimai/2018/XIII-1365.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11185
 
 4) konsultuoja institucijas ir pareiškėjus dokumentų rinkinių rengimo, gavimo, pakartotinio naudojimo sąlygų klausimais;
 
@@ -315,7 +316,9 @@ DOKUMENTŲ TEIKIMAS
 
 18 straipsnis. Dokumentų parengimo ir pateikimo reikalavimai
 
-1. Dokumentai pareiškėjui teikiami tokio turinio ir tokiu formatu, kurie naudojami institucijoje ir kurie nereikalauja papildomo dokumentų adaptavimo, apdorojimo ar kitokio perdirbimo. Jeigu parengtinis dokumentų ar dokumentų rinkinių turinys ar formatas nebeatitinka pareiškėjų, kurie nuolat kreipiasi tų pačių dokumentų, poreikių, institucija pritaiko turinį ir (arba) formatą pagal pareiškėjų poreikius. Rekomenduojamus formatus ir standartus nustato susisiekimo ministro įgaliota institucija.
+1. Dokumentai pareiškėjui teikiami tokio turinio ir tokiu formatu, kurie naudojami institucijoje ir kurie nereikalauja papildomo dokumentų adaptavimo, apdorojimo ar kitokio perdirbimo. Jeigu parengtinis dokumentų ar dokumentų rinkinių turinys ar formatas nebeatitinka pareiškėjų, kurie nuolat kreipiasi tų pačių dokumentų, poreikių, institucija pritaiko turinį ir (arba) formatą pagal pareiškėjų poreikius. Rekomenduojamus formatus ir standartus nustato ūkio ministro įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1365](../../pakeitimai/2018/XIII-1365.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11185
 
 2. Iš institucijos negali būti reikalaujama tvarkyti dokumentų vien dėl to, kad pareiškėjas galėtų juos pakartotinai naudoti.
 
@@ -344,7 +347,9 @@ DOKUMENTŲ RINKINIAI IR JŲ TVARKYMAS
 
 2. Prieiga prie institucijų, įskaitant registrų ir valstybės informacinių sistemų tvarkytojus, sudarytų dokumentų rinkinių ir jų metaduomenų pareiškėjams per portalą yra vieša. Dokumentai, išskyrus registro duomenis, registro informaciją, registrui pateiktus dokumentus ir (arba) jų kopijas, per šio portalo prieigą yra teikiami neatlygintinai.
 
-3. Portalą valdo Susisiekimo ministerija.
+3. Portalą valdo Ūkio ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1365](../../pakeitimai/2018/XIII-1365.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11185
 
 4. Portalas yra sudedamoji Europos Sąjungos atvirų duomenų portalo dalis.
 
@@ -449,3 +454,8 @@ Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2666](../../pakeitimai/2016/XII-2666.md), 2016-10-11, paskelbta TAR 2016-10-17, i. k. 2016-25262
 Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų ir įstaigų įstatymo Nr. VIII-1524 pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1365](../../pakeitimai/2018/XIII-1365.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11185
+Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų ir įstaigų įstatymo Nr. VIII-1524 7, 18 ir 20 straipsnių pakeitimo įstatymas
