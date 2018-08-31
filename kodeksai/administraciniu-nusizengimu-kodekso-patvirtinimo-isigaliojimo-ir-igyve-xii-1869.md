@@ -8221,7 +8221,9 @@ Straipsnio punkto pakeitimai:
 
 32) Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos – dėl šio kodekso 95, 127, 143, 150, 155, 158, 160, 161, 162, 163, 164, 165, 166, 168, 171, 172, 173, 174, 176, 187, 188, 193, 198, 205 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224, 505 straipsniuose, 506 straipsnio 4 dalyje, 508, 515 straipsniuose numatytų administracinių nusižengimų;
 
-33) Informacinės visuomenės plėtros komiteto prie Susisiekimo ministerijos – dėl šio kodekso 478, 505, 507, 552 straipsniuose numatytų administracinių nusižengimų;
+33) Informacinės visuomenės plėtros komiteto prie Ūkio ministerijos – dėl šio kodekso 478, 505, 507, 552 straipsniuose numatytų administracinių nusižengimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1366](../pakeitimai/2018/XIII-1366.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11186
 
 34) Karo policijos – dėl šio kodekso 385 straipsnio 4, 5 dalyse, 393 straipsnio 2, 3, 8, 9 dalyse, 506 straipsnio 3, 4 dalyse, 508, 556, 557, 5571, 562 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -10594,3 +10596,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 79, 479, 480, 589 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1463](../pakeitimai/2018/XIII-1427.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11778
 Lietuvos Respublikos administracinių nusižengimų kodekso 90 straipsnio pakeitimo įstatymas
+
+56.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1366](../pakeitimai/2018/XIII-1366.md), 2018-06-28, paskelbta TAR 2018-07-03, i. k. 2018-11186
+Lietuvos Respublikos administracinių nusižengimų kodekso 589 straipsnio pakeitimo įstatymas
