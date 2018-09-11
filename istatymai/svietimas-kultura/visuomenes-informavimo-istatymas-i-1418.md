@@ -645,7 +645,11 @@ Straipsnio dalies numeracijos pakeitimas:
 
 8) turi aiškiai pristatyti religines organizacijas ir jų pažiūras, kad žmonės nebūtų klaidinami;
 
-9) neturi propaguoti žmonių ar jų grupių antgamtinių, nerealių savybių, paranormalių reiškinių, išskyrus atvejus, kai tokia informacija pateikiama pramogai arba kaip tyrimo objektas. Neturi sudaryti įspūdžio, kad astrologai, chiromantai, ekstrasensai, bioenergetikai gali teikti patarimus dėl ateities, sveikatos, pinigų ir panašiai.
+9) neturi propaguoti žmonių ar jų grupių antgamtinių, nerealių savybių, paranormalių reiškinių, išskyrus atvejus, kai tokia informacija pateikiama pramogai arba kaip tyrimo objektas. Neturi sudaryti įspūdžio, kad astrologai, chiromantai, ekstrasensai, bioenergetikai gali teikti patarimus dėl ateities, sveikatos, pinigų ir panašiai;
+
+10) skelbdami žinias apie savižudybes ar bandymus nusižudyti, neturi skelbti savižudybės ar bandymo nusižudyti motyvų, priemonių ir būdų, traktuoti savižudybės kaip tinkamo kokios nors problemos sprendimo būdo ar kaip savaime suprantamo, kasdienio fakto, vartoti savižudybes romantizuojančių apibūdinimų, rodyti savižudybės proceso ar bandančio nusižudyti, nusižudžiusio žmogaus. Informacijoje apie savižudybes ar bandymus nusižudyti privalu pranešti apie esamas emocinės ir psichologinės pagalbos galimybes bei pagalbos sau grupes nusižudžiusiųjų artimiesiems.
+Papildyta straipsnio punktu:
+[Nr. XIII-1470](../../pakeitimai/2018/XIII-1470.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14698
 
 Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
@@ -2338,3 +2342,8 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 17, 19, 22, 24
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1428](../../pakeitimai/2018/XIII-1428.md), 2018-06-30, paskelbta TAR 2018-07-04, i. k. 2018-11329
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 49 ir 50 straipsnių ir priedo pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1470](../../pakeitimai/2018/XIII-1470.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14698
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 22 straipsnio pakeitimo įstatymas
