@@ -197,7 +197,9 @@ Straipsnio pakeitimai:
 
 1. Seimo nutarime dėl referendumo paskelbimo nurodoma referendumo rūšis, vykdymo data, referendumui pateikiamo sprendimo tekstas.
 
-2. Referendumo vykdymo data skiriama ne vėliau kaip po 3 mėnesių ir ne anksčiau kaip po 2 mėnesių nuo Seimo nutarimo dėl referendumo paskelbimo priėmimo dienos.
+2. Referendumo vykdymo data skiriama ne vėliau kaip po 8 mėnesių ir ne anksčiau kaip po 2 mėnesių nuo Seimo nutarimo dėl referendumo paskelbimo priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1511](../../pakeitimai/2018/XIII-1511.md), 2018-09-28, paskelbta TAR 2018-10-04, i. k. 2018-15809
 
 151 straipsnis. Referendumo ir rinkimų vykdymas tą pačią dieną arba praėjus ne daugiau kaip 45 dienoms po rinkimų
 Pakeistas straipsnio pavadinimas:
@@ -1218,3 +1220,8 @@ Lietuvos Respublikos referendumo įstatymo Nr. IX-929 15-1 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2423](../../pakeitimai/2016/XII-2423.md), 2016-06-14, paskelbta TAR 2016-06-22, i. k. 2016-17408
 Lietuvos Respublikos referendumo įstatymo Nr. IX-929 10, 11 ir 13 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1511](../../pakeitimai/2018/XIII-1511.md), 2018-09-28, paskelbta TAR 2018-10-04, i. k. 2018-15809
+Lietuvos Respublikos referendumo įstatymo Nr. IX-929 15 straipsnio pakeitimo įstatymas
