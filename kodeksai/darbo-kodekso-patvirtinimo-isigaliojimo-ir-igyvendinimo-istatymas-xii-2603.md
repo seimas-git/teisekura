@@ -926,13 +926,15 @@ Nr. XII-2688, 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26498
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
-4. Apie numatomą grupės darbuotojų atleidimą darbdavys privalo raštu pranešti teritorinei darbo biržai Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka, pasibaigus konsultacijoms su darbo taryba ar darbdavio lygmeniu veikiančia profesine sąjunga, ir ne vėliau kaip prieš trisdešimt dienų iki darbo santykių pasibaigimo, bet ne vėliau kaip įspėdamas grupės darbuotojus apie jų atleidimą. Darbdavys tokio pranešimo kopiją pateikia darbo tarybai ar darbdavio lygmeniu veikiančiai profesinei sąjungai, kuri gali pateikti teritorinei darbo biržai savo pastabas ir pasiūlymus.
+4. Apie numatomą grupės darbuotojų atleidimą darbdavys privalo raštu pranešti Užimtumo tarnybai prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka, pasibaigus konsultacijoms su darbo taryba ar darbdavio lygmeniu veikiančia profesine sąjunga, ir ne vėliau kaip prieš trisdešimt dienų iki darbo santykių pasibaigimo, bet ne vėliau kaip įspėdamas grupės darbuotojus apie jų atleidimą. Darbdavys tokio pranešimo kopiją pateikia darbo tarybai ar darbdavio lygmeniu veikiančiai profesinei sąjungai, kuri gali pateikti Užimtumo tarnybai savo pastabas ir pasiūlymus.
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
+[Nr. XIII-946](../pakeitimai/2018/XIII-946.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21636
 
-5. Darbo sutartis negali būti nutraukta pažeidus pareigą pranešti teritorinei darbo biržai apie numatomą grupės darbuotojų atleidimą ar pareigą konsultuotis su darbo taryba ar su darbdavio lygmeniu veikiančia profesine sąjunga.
+5. Darbo sutartis negali būti nutraukta pažeidus pareigą pranešti Užimtumo tarnybai apie numatomą grupės darbuotojų atleidimą ar pareigą konsultuotis su darbo taryba ar su darbdavio lygmeniu veikiančia profesine sąjunga.
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
+[Nr. XIII-946](../pakeitimai/2018/XIII-946.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21636
 
 64 straipsnis. Įspėjimas nutraukti darbo sutartį
 
