@@ -629,7 +629,9 @@ Straipsnio pakeitimai:
 
 2. Mokykla informaciją apie mokykloje vykdomas formaliojo ir neformaliojo švietimo programas, jų pasirinkimo galimybes, priėmimo sąlygas, mokamas paslaugas, mokytojų kvalifikaciją, svarbiausius mokyklos išorinio vertinimo rezultatus, mokyklos bendruomenės tradicijas ir pasiekimus skelbia viešai.
 
-3. Profesinio informavimo ir konsultavimo paslaugos – informacija apie mokymosi galimybes pagal profesinio mokymo ir aukštojo mokslo studijų programas, mokymosi galimybes kitų užsienio valstybių mokyklose, įsidarbinimo galimybes Lietuvos darbo rinkoje ir konsultavimas. Šios paslaugos teikiamos mokyklose, informavimo centruose, konsultavimo tarnybose, darbo biržose pagal švietimo ir mokslo ministro bei socialinės apsaugos ir darbo ministro nustatytus reikalavimus.
+3. Profesinio informavimo ir konsultavimo paslaugos – informacija apie mokymosi galimybes pagal profesinio mokymo ir aukštojo mokslo studijų programas, mokymosi galimybes kitų užsienio valstybių mokyklose, įsidarbinimo galimybes Lietuvos darbo rinkoje ir konsultavimas. Šios paslaugos teikiamos mokyklose, informavimo centruose, konsultavimo tarnybose, Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos pagal švietimo ir mokslo ministro bei socialinės apsaugos ir darbo ministro nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-955](../../pakeitimai/2017/XIII-955.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21668
 
 27 straipsnis. Galimybė pasirinkti švietimo programas
 
@@ -2109,3 +2111,8 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 68 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1397](../../pakeitimai/2018/XIII-1396.md), 2018-06-29, paskelbta TAR 2018-07-04, i. k. 2018-11325
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 23, 58, 66 ir 67 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-955](../../pakeitimai/2017/XIII-955.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21668
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 26 straipsnio pakeitimo įstatymas
