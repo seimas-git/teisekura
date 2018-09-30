@@ -85,7 +85,9 @@ Nelaimingų atsitikimų darbe socialiniu draudimu privalomai draudžiami asmenys
 
 4) bausmių vykdymo institucijos ir įstaigos;
 
-5) įmonės ar įstaigos, kuriose mokiniai, studentai ir darbo biržos siųsti mokytis ar reabilituotis asmenys atlieka profesinės veiklos praktiką;
+5) įmonės ar įstaigos, kuriose mokiniai, studentai ir Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos siųsti mokytis ar reabilituotis asmenys atlieka profesinės veiklos praktiką;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-948](../../pakeitimai/2018/XIII-948.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21640
 
 6) pataisos pareigūnų švietimo įstaigos, kuriose asmenys mokosi pagal profesinio mokymo programas (kursantai), vidaus reikalų profesinio mokymo įstaigos, kuriose arba kurių įvadinio mokymo kursuose mokosi asmenys, kurie yra pasirašę stojimo į vidaus tarnybą sutartį (kursantai), karo mokymo įstaigos, kuriose studijuodami asmenys atlieka karo tarnybą (kariūnai);
 
