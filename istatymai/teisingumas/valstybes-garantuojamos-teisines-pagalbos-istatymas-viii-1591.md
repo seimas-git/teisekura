@@ -260,6 +260,9 @@ VALSTYBĖS GARANTUOJAMOS TEISINĖS PAGALBOS TEIKIMO SĄLYGOS
 10) iš esmės išnagrinėjus reikalavimą, nustatoma, kad antrinės teisinės pagalbos galimos išlaidos viršytų pareiškėjo turtinių reikalavimų (turtinių interesų) dydį;
 
 11) pareiškėjui buvo suteikta antrinė teisinė pagalba kitoje byloje, tačiau jis iki nurodyto termino neapmokėjo nustatytų antrinės teisinės pagalbos išlaidų arba jų dalies;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo (2013 m. gegužės 9 d. redakcija; Žin., 2013, Nr. 54-2675) 11 straipsnio 7 dalies 11 punktas tiek, kiek pagal jame nustatytą teisinį reguliavimą antrinė teisinė pagalba neteikiama, jeigu pareiškėjui tokia pagalba buvo suteikta kitoje byloje, tačiau jis iki nurodyto termino neapmokėjo nustatytų tos pagalbos išlaidų arba jų dalies, tais atvejais, kai asmeniui tokia pagalba yra itin sunkiai prieinama dėl finansinių priežasčių ir ją užtikrinti baudžiamojoje byloje būtina teisingumo interesais, prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, 31 straipsnio 2, 6 dalims, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT20-N11/2018](../../pakeitimai/2018/KT20-N11_2018.md), 2018-10-11, paskelbta TAR 2018-10-11, i. k. 2018-16105
 
 12) nustatoma, kad pareiškėjas savarankiškai, be advokato pagalbos, gali įgyvendinti arba apginti savo teises ar įstatymų saugomus interesus;
 
@@ -930,3 +933,8 @@ Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. V
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-247](../../pakeitimai/2017/XIII-247.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05918
 Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 12, 13 ir 22 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT20-N11/2018](../../pakeitimai/2018/KT20-N11_2018.md), 2018-10-11, paskelbta TAR 2018-10-11, i. k. 2018-16105
+Dėl Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo 11 straipsnio 7 dalies 11 punkto atitikties Lietuvos Respublikos Konstitucijai
