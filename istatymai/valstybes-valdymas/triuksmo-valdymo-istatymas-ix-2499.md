@@ -599,11 +599,14 @@ TRIUKŠMO KONTROLĖ
 
 3. Lietuvos Respublikoje orlaiviai turi būti sertifikuojami dėl atitikties orlaivių keliamo triukšmo prevenciją ir kontrolę reglamentuojantiems teisės aktams.
 
-4. Orlaivių keliamo triukšmo pažymėjimą Susisiekimo ministerijos nustatyta tvarka išduoda Civilinės aviacijos administracija, įsitikinusi, kad orlaivio duomenys atitinka teisės aktų ir Tarptautinės civilinės aviacijos organizacijos standartų reikalavimus.
+4. Orlaivių keliamo triukšmo pažymėjimą Susisiekimo ministerijos nustatyta tvarka išduoda Transporto kompetencijų agentūra, įsitikinusi, kad orlaivio duomenys atitinka teisės aktų ir Tarptautinės civilinės aviacijos organizacijos standartų reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1566](../../pakeitimai/2018/XIII-1566.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17486
 
-5. Orlaivių keliamo triukšmo stebėsenos (monitoringo) sistemos privalo turėti galimybę nenutrūkstamai stebėti triukšmo lygius dieną ir naktį ne mažiau kaip tris paras iš eilės. Stebėjimo vietų ir stebėjimo taškų skaičių bei stebėjimo tvarką nustato Civilinės aviacijos administracija.
+5. Orlaivių keliamo triukšmo stebėsenos (monitoringo) sistemos privalo turėti galimybę nenutrūkstamai stebėti triukšmo lygius dieną ir naktį ne mažiau kaip tris paras iš eilės. Stebėjimo vietų ir stebėjimo taškų skaičių bei stebėjimo tvarką nustato Lietuvos transporto saugos administracija.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2341](../../pakeitimai/2016/XII-2341.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13907
+[Nr. XIII-1566](../../pakeitimai/2018/XIII-1566.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17486
 
 6. Aviacijos įmonės, kurių orlaivių keliamas triukšmas gyvenamosiose vietovėse, tyliosiose viešosiose ir tyliosiose gamtos zonose viršija nustatytus ribinius dydžius, privalo savo lėšomis padėti savivaldybėms, mokykloms, viešiesiems juridiniams asmenims ir gyventojams įgyvendinti triukšmo prevencijos ir mažinimo priemones.
 
@@ -763,3 +766,8 @@ Lietuvos Respublikos triukšmo valdymo įstatymo 13 straipsnio pakeitimo įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2341](../../pakeitimai/2016/XII-2341.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13907
 Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 2, 5, 7, 8, 9, 11, 13, 14, 17, 18, 24, 26, 27, 29 straipsnių pakeitimo ir 19, 20 straipsnių pripažinimo netekusiais galios įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1566](../../pakeitimai/2018/XIII-1566.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17486
+Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 24 straipsnio pakeitimo įstatymas
