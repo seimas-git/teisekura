@@ -1056,7 +1056,9 @@ Straipsnio pakeitimai:
 
 5) parduoti tabako gaminius rinkinyje su kitomis prekėmis, taip pat bet kokias kitas prekes kaip privalomą priedą prie parduodamų tabako gaminių;
 
-6) teikti tabako gaminius kaip loterijų, konkursų, sporto varžybų, žaidimų prizus arba kartu su jais;
+6) teikti tabako gaminius kaip loterijų, konkursų, sporto renginių, žaidimų prizus arba kartu su jais;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1551](../../pakeitimai/2018/XIII-1551.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17462
 
 7) organizuoti žaidimus ar konkursus bei loterijas, kurie skatintų įsigyti ir (ar) vartoti tabako gaminius;
 
@@ -1654,3 +1656,8 @@ Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kont
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-345](../../pakeitimai/2017/XIII-345.md), 2017-05-04, paskelbta TAR 2017-05-11, i. k. 2017-08030
 Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 5 ir 14 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1551](../../pakeitimai/2018/XIII-1551.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17462
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 18 straipsnio pakeitimo įstatymas
