@@ -516,7 +516,9 @@ Straipsnio pakeitimai:
 
 1) medžioklės metu;
 
-2) sportinių varžybų ir pratybų metu;
+2) aukšto meistriškumo sporto varžybų, aukšto meistriškumo sporto pratybų, fizinio aktyvumo pratybų ir sporto renginių metu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1548](../../pakeitimai/2018/XIII-1548.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17456
 
 3) mokymų metu.
 
@@ -1157,11 +1159,15 @@ Straipsnio pakeitimai:
 
 6. Užsienio valstybių teisėsaugos, saugumo ir gynybos institucijų pareigūnai tarnybinėms užduotims atlikti jiems priklausančius B, C kategorijų ginklus, šaudmenis gali įvežti į Lietuvos Respubliką, išvežti iš jos, gavę atitinkamai Policijos departamento, Valstybės saugumo departamento ar Krašto apsaugos ministerijos išduotą leidimą. Leidimai išduodami šių institucijų nustatyta tvarka.
 
-7. Įvežamų į Lietuvos Respubliką, išvežamų iš jos, gabenamų tranzitu per Lietuvos Respubliką pavienių ginklų skaičius negali viršyti 3 vienetų vienam asmeniui, 500 vienetų šaudmenų vienam įvežamam ar turimam to paties kalibro ginklui. Sportui (varžyboms, treniruotėms) įvežamų į Lietuvos Respubliką, išvežamų iš jos, gabenamų tranzitu per Lietuvos Respubliką ginklų, jų dalių, jų šaudmenų skaičius neribojamas. Laikinai (ne ilgiau kaip 24 mėnesiams) išvežamų iš Lietuvos Respublikos pavienių ginklų, jų dalių, taip pat įvežamų į Lietuvos Respubliką pavienių ginklų, jų dalių, jeigu šie buvo laikinai (ne ilgiau kaip 24 mėnesiams) išvežti iš jos medžioklei ar sportui, skaičius neribojamas, šaudmenų skaičius negali viršyti 800 šovinių medžiotojams ir 1 200 šovinių sportinio šaudymo atstovams.
+7. Įvežamų į Lietuvos Respubliką, išvežamų iš jos, gabenamų tranzitu per Lietuvos Respubliką pavienių ginklų skaičius negali viršyti 3 vienetų vienam asmeniui, 500 vienetų šaudmenų vienam įvežamam ar turimam to paties kalibro ginklui. Aukšto meistriškumo sporto varžyboms, aukšto meistriškumo sporto pratyboms, fizinio aktyvumo pratyboms ir sporto renginiams įvežamų į Lietuvos Respubliką, išvežamų iš jos, gabenamų tranzitu per Lietuvos Respubliką ginklų, jų dalių, jų šaudmenų skaičius neribojamas. Laikinai (ne ilgiau kaip 24 mėnesiams) išvežamų iš Lietuvos Respublikos pavienių ginklų, jų dalių, taip pat įvežamų į Lietuvos Respubliką pavienių ginklų, jų dalių, jeigu šie buvo laikinai (ne ilgiau kaip 24 mėnesiams) išvežti iš jos medžioklei ar sportui, skaičius neribojamas, šaudmenų skaičius negali viršyti 800 šovinių medžiotojams ir 1 200 šovinių sportinio šaudymo atstovams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1548](../../pakeitimai/2018/XIII-1548.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17456
 
 8. Kai ginklai, šaudmenys įvežami, išvežami parodoms organizuoti, jų skaičius neribojamas, tačiau ginklai, šaudmenys turi būti įvežti, išvežti po parodos. Už ginklų, šaudmenų įvežimą ir išvežimą atsako parodos organizatoriai.
 
-9. Juridiniai asmenys, turėdami Policijos departamento išduotą leidimą, gali laikinai įvežti į Lietuvos Respubliką, išvežti iš jos ginklus, šaudmenis tik sportui (varžyboms, treniruotėms).
+9. Juridiniai asmenys, turėdami Policijos departamento išduotą leidimą, gali laikinai įvežti į Lietuvos Respubliką, išvežti iš jos ginklus, šaudmenis tik aukšto meistriškumo sporto varžyboms, aukšto meistriškumo sporto pratyboms, fizinio aktyvumo pratyboms ir sporto renginiams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1548](../../pakeitimai/2018/XIII-1548.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17456
 
 10. Asmenys pavienius ginklus Lietuvos Respublikoje iš vienos vietos į kitą gali gabenti be leidimo laikydamiesi ginklų gabenimo reikalavimų.
 
@@ -1542,3 +1548,8 @@ Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 2, 9,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-540](../../pakeitimai/2017/XIII-540.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11937
 Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 23 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1548](../../pakeitimai/2018/XIII-1548.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17456
+Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 16 ir 37 straipsnių pakeitimo įstatymas
