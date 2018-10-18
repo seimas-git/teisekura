@@ -426,6 +426,7 @@ Papildyta straipsnio dalimi:
 [Nr. XII-2647](../../pakeitimai/2016/XII-2647.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24616
 Straipsnio dalies pakeitimai:
 [Nr. XIII-738](../../pakeitimai/2018/XI-1383--2018-08-01.md), 2017-11-16, paskelbta TAR 2017-11-23, i. k. 2017-18510
+[Nr. XIII-1562](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17477
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 Straipsnio pakeitimai:
@@ -794,6 +795,10 @@ Straipsnio dalies pakeitimai:
 9. Juridiniai asmenys, turintys Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo nustatyta tvarka išduotą licenciją asmens sveikatos priežiūros veiklai ir (ar) Lietuvos Respublikos odontologų rūmų įstatymo nustatyta tvarka išduotą odontologinės priežiūros (pagalbos) įstaigos licenciją (toliau – asmens sveikatos priežiūros įstaigos), vaistinius preparatus gali įsigyti tik iš juridinių asmenų, turinčių gamybos ar didmeninio platinimo licenciją, o kartinius vaistinius preparatus – iš vaistinės, kurios licencijoje nurodyta ekstemporaliųjų vaistinių preparatų gamyba.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+
+91. Asmens sveikatos priežiūros įstaigos įsigytus vaistinius preparatus laiko ir įtraukia į apskaitą sveikatos apsaugos ministro nustatyta tvarka, taip pat prisijungia prie Lietuvos Respublikos teritoriją aptarnaujančios kaupyklos, nurodytos Reglamento (ES) 2016/161 32 straipsnio 1 dalies b punkte (toliau – Lietuvos nacionalinė kaupykla). Asmenims, įrašytiems į sveikatos apsaugos ministro tvirtinamą Asmenų, kuriems tiekiamų vaistinių preparatų pakuočių unikalių identifikatorių autentiškumą tikrina ir juos deaktyvina didmeninio platinimo licencijos turėtojas, sąrašą, prisijungti prie Lietuvos nacionalinės kaupyklos nereikia.
+Papildyta straipsnio dalimi:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 10. Juridiniai asmenys, kurie neturi licencijos verstis farmacine veikla ar kurie nėra asmens sveikatos priežiūros įstaiga, išskyrus šio straipsnio 17 dalyje nurodytus asmenis, vaistinių preparatų gali įsigyti tik iš vaistinių.
@@ -2122,9 +2127,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies naikinimas:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
 
-5. Ligoninės vaistinė – vaistinė, kuri yra sveikatos priežiūros įstaigos (įmonės) padalinys, kuris aprūpina ligoninę vaistiniais preparatais ir (ar) ekstemporaliaisiais vaistiniais preparatais, bet neturi teisės jų parduoti (išduoti) ambulatoriškai besigydantiems pacientams.
+5. Ligoninės vaistinė – vaistinė, kuri yra asmens sveikatos priežiūros įstaigos padalinys, aprūpinantis šią įstaigą vaistiniais preparatais ir (ar) vaistinių prekėmis. Jeigu asmens sveikatos priežiūros įstaiga teikia ir dienos stacionaro paslaugas, jos struktūrinis padalinys ligoninės vaistinė gali parduoti (išduoti) ir šios įstaigos dienos stacionare gydomiems pacientams kompensuojamuosius vaistinius preparatus, skiriamus jiems gydyti šios įstaigos dienos stacionare suteikiant asmens sveikatos priežiūros paslaugą. Ligoninės vaistinei draudžiama vaistinius preparatus siūlyti parduoti nuotoliniu būdu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
+[Nr. XIII-1408](../../pakeitimai/2018/XIII-1408.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11508
 
 6. Universiteto vaistinė – vaistinė, kuri yra universiteto, rengiančio farmacijos specialistus, struktūrinis padalinys ir kuri atlieka visuomenės vaistinės funkcijas.
 Straipsnio dalies pakeitimai:
@@ -2139,6 +2145,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-1498](../../pakeitimai/2014/XII-1498.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21252
 
 9. Vaistiniai preparatai gyventojams parduodami (išduodami) sveikatos apsaugos ministro nustatyta tvarka. Parduodant (išduodant) gyventojams vaistinius preparatus turi būti tiesiogiai bendraujant suteikiama farmacinė paslauga, išskyrus tuos atvejus, kai vaistiniai preparatai siūlomi parduoti nuotoliniu būdu. Kai vaistinės siūlo parduoti vaistinius preparatus nuotoliniu būdu, farmacijos specialistas farmacinę paslaugą gyventojui teikia naudodamasis ryšio priemonėmis.
+
+91. Draudžiama parduoti (išduoti) vaistinius preparatus asmenims iki 16 metų. Kai kyla abejonių, kad asmuo yra jaunesnis negu 16 metų, farmacijos specialistai privalo iš perkančio (įsigyjančio) vaistinius preparatus asmens reikalauti pateikti asmens amžių liudijantį dokumentą. Jeigu toks asmuo nepateikia jo amžių liudijančio dokumento, farmacijos specialistai privalo atsisakyti parduoti jam vaistinius preparatus.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1408](../../pakeitimai/2018/XIII-1408.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11508
 
 10. Vaistiniai preparatai gali būti parduodami pagal veterinarinių vaistų receptus ir paraiškas sveikatos apsaugos ministro ir Valstybinės maisto ir veterinarijos tarnybos direktoriaus nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -2167,9 +2177,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies naikinimas:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
 
-17. Ligoninės vaistinę gali steigti tik sveikatos priežiūros stacionarinė įstaiga stacionarui aprūpinti.
+17. Ligoninės vaistinę gali steigti tik asmens sveikatos priežiūros įstaigos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
+[Nr. XIII-1408](../../pakeitimai/2018/XIII-1408.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11508
 
 18. Juridinio asmens, vykdančio visuomenės vaistinės veiklą, registruotame pavadinime turi būti žodis „vaistinė (vaistinės)“. Juridiniai asmenys, nevykdantys vaistinės veiklos, neturi teisės savo pavadinime vartoti žodžio „vaistinė“ ar jo vertimo į kitą kalbą.
 Straipsnio dalies pakeitimai:
@@ -2195,7 +2206,9 @@ Straipsnio pakeitimai:
 
 351 straipsnis. Pagrindiniai vaistinių preparatų siūlymo parduoti gyventojams nuotoliniu būdu reikalavimai
 
-1. Siūlyti parduoti vaistinius preparatus nuotoliniu būdu gali tik vaistinės, išskyrus šio straipsnio 3 dalyje nurodytus atvejus. Siūlymo parduoti vaistinius preparatus nuotoliniu būdu tvarką nustato sveikatos apsaugos ministras. Nuotoliniu būdu parduoti vaistiniai preparatai gali būti atsiimami vaistinėje ar pristatomi į gyventojo pageidaujamą vietą.
+1. Siūlyti parduoti vaistinius preparatus nuotoliniu būdu gali tik vaistinės, išskyrus ligoninės vaistines ir šio straipsnio 3 dalyje nurodytus atvejus. Siūlymo parduoti vaistinius preparatus nuotoliniu būdu tvarką nustato sveikatos apsaugos ministras. Nuotoliniu būdu parduoti vaistiniai preparatai gali būti atsiimami vaistinėje ar pristatomi į gyventojo pageidaujamą vietą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1408](../../pakeitimai/2018/XIII-1408.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11508
 
 2. Vaistinė, prieš pradėdama vykdyti veiklą – siūlyti parduoti vaistinius preparatus nuotoliniu būdu, apie tai ne vėliau kaip prieš 14 darbo dienų turi pranešti Valstybinei vaistų kontrolės tarnybai, pateikdama sveikatos apsaugos ministro nustatytos formos pranešimą.
 
