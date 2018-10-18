@@ -101,9 +101,10 @@ Teisę gauti pirmojo laipsnio valstybinę pensiją turi šie Lietuvos Respubliko
 
 1) ginkluoto pasipriešinimo (rezistencijos) dalyviai – kariai savanoriai;
 
-2) olimpinių žaidynių čempionai, parolimpinių žaidynių čempionai, kurčiųjų žaidynių čempionai (aukso medalio laimėtojai);
+2) olimpinių žaidynių čempionai, paralimpinių žaidynių čempionai, kurčiųjų žaidynių čempionai (aukso medalio laimėtojai);
 Straipsnio punkto pakeitimai:
 [Nr. XIII-429](../../pakeitimai/2017/XII-2514--2018-01-01.md), 2017-06-08, paskelbta TAR 2017-06-14, i. k. 2017-10030
+[Nr. XIII-1555](../../pakeitimai/2018/XIII-1351.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17471
 
 3) asmenys, kuriems teisės aktų nustatyta tvarka paskirta Lietuvos nacionalinė kultūros ir meno premija.
 
@@ -114,9 +115,10 @@ TAR pastaba. 1 punkto nuostatos taikomos daugiavaikiams motinai arba tėvui, jei
 Straipsnio punkto pakeitimai:
 [Nr. XIII-789](../../pakeitimai/2017/XII-2514--2018-01-01.md), 2017-11-21, paskelbta TAR 2017-11-23, i. k. 2017-18514
 
-2) olimpinių žaidynių prizininkai, parolimpinių žaidynių prizininkai, kurčiųjų žaidynių prizininkai (sidabro, bronzos medalių laimėtojai), olimpinių sporto šakų pasaulio čempionai, į parolimpinių ar kurčiųjų žaidynių programą įtrauktos sporto šakos rungties pasaulio čempionai (aukso medalio laimėtojai);
+2) olimpinių žaidynių prizininkai, paralimpinių žaidynių prizininkai, kurčiųjų žaidynių prizininkai (sidabro, bronzos medalių laimėtojai), olimpinių sporto šakų pasaulio čempionai, į paralimpinių ar kurčiųjų žaidynių programą įtrauktos sporto šakos rungties pasaulio čempionai (aukso medalio laimėtojai);
 Straipsnio punkto pakeitimai:
 [Nr. XIII-429](../../pakeitimai/2017/XII-2514--2018-01-01.md), 2017-06-08, paskelbta TAR 2017-06-14, i. k. 2017-10030
+[Nr. XIII-1555](../../pakeitimai/2018/XIII-1351.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17471
 
 3) asmenys, kuriems teisės aktų nustatyta tvarka suteiktas garbės donoro vardas.
 
@@ -963,3 +965,13 @@ Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 11, 12, 13 ir 14 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-962](../../pakeitimai/2017/XII-2514--2018-01-01.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21716
 Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 3, 4, 5, 9, 10, 14, 15 ir 16 straipsnių pakeitimo įstatymo Nr. XII-2514 6 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1351](../../pakeitimai/2018/XIII-1351.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11453
+Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 3 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1555](../../pakeitimai/2018/XIII-1351.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17471
+Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 4 straipsnio pakeitimo įstatymas
