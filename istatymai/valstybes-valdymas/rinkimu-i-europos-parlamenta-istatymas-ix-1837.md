@@ -1581,7 +1581,10 @@ Papildyta straipsniu:
 
 98 straipsnis. Baigiamosios nuostatos
 
-Šiame įstatyme nustatyta rinkimų į Europos Parlamentą rengimo ir vykdymo tvarka negali būti keičiama likus mažiau kaip 6 mėnesiams iki rinkimų į Europos Parlamentą dienos, išskyrus atvejus, kai būtina pašalinti šio įstatymo ar jo dalies prieštaravimą Lietuvos Respublikos Konstitucijai arba kai šis įstatymas yra keičiamas Lietuvos Respublikos vyriausiosios rinkimų komisijos įstatymo 3 straipsnio 10 dalyje nustatyta tvarka.
+Šis įstatymas negali būti keičiamas nuo rinkimų į Europos Parlamentą datos paskelbimo dienos iki rinkimų galutinių rezultatų paskelbimo arba rinkimų rezultatų pripažinimo negaliojančiais dienos, išskyrus atvejus, kai reikia įgyvendinti Konstitucinio Teismo nutarimą arba Europos Sąjungos teisės aktą.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1589](../../pakeitimai/2018/XIII-1589.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18203
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
