@@ -649,7 +649,9 @@ Vartojimo kredito davėjas turi teisę nutraukti vartojimo kredito sutartį, kai
 
 2. Vartojimo kredito davėjas ir paskolos davėjas, pažeidę šio straipsnio 1 dalyje nustatytą draudimą, turi atlyginti vartojimo kredito gavėjui visus nuostolius, susijusius su tolesniu vekselių, čekių ar skolos raštų naudojimu.
 
-3. Nepažeisdami šiame įstatyme nustatytų vartojimo kredito gavėjo teisių, vartojimo kredito davėjas ir paskolos davėjas turi teisę priimti vekselius iš vartojimo kredito gavėjo ir kitų asmenų, siekdami užtikrinti, kad vartojimo kredito gavėjo įsipareigojimai pagal vartojimo kredito sutartį bus įvykdyti.
+3. Vartojimo kredito davėjas ir paskolos davėjas neturi teisės priimti vekselių iš vartojimo kredito gavėjo ir kitų asmenų, siekdami užtikrinti, kad vartojimo kredito gavėjo įsipareigojimai pagal vartojimo kredito sutartį bus įvykdyti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1609](../../pakeitimai/2018/XIII-1609.md), 2018-11-08, paskelbta TAR 2018-11-15, i. k. 2018-18505
 
 Straipsnio pakeitimai:
 [Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
@@ -1466,3 +1468,8 @@ Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 3, 5, 11-1, 22, 25-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
 Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 22, 22-1, 25-1, 25-2, 25-3, 28, 34, 38 straipsnių pakeitimo, Įstatymo papildymo 21-2, 28-1, 28-2, 33-1, 33-2 straipsniais ir 22-2, 26, 27, 29, 30, 31, 32, 33, 35, 36, 37 straipsnių pripažinimo netekusiais galios įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1609](../../pakeitimai/2018/XIII-1609.md), 2018-11-08, paskelbta TAR 2018-11-15, i. k. 2018-18505
+Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 20 straipsnio pakeitimo įstatymas
