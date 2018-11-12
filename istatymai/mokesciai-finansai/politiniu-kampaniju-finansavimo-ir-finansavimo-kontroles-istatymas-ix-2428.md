@@ -417,7 +417,9 @@ POLITINĖ REKLAMA
 Papildyta straipsnio punktu:
 [Nr. XIII-1579](../../pakeitimai/2018/XIII-1579.md), 2018-10-25, paskelbta TAR 2018-11-09, i. k. 2018-18182
 
-7. Politinės kampanijos laikotarpiu viešosios informacijos rengėjai ar skleidėjai elektroninių ryšių priemonėmis Vyriausiajai rinkimų komisijai privalo pateikti viešosios informacijos rengėjo ar skleidėjo deklaraciją du (tris) kartus: likus 10 dienų iki rinkimų ar referendumo dienos (likus 5 dienoms – jeigu vyksta pakartotinis balsavimas) ir ne vėliau kaip per 25 dienas nuo rinkimų (pakartotinių rinkimų) ar referendumo galutinių rezultatų paskelbimo dienos.
+7. Politinės kampanijos laikotarpiu viešosios informacijos rengėjai ar skleidėjai elektroninių ryšių priemonėmis Vyriausiajai rinkimų komisijai privalo pateikti viešosios informacijos rengėjo ar skleidėjo deklaraciją du (tris) kartus: likus 10 dienų iki rinkimų ar referendumo dienos (likus 5 dienoms – jeigu vyksta pakartotinis balsavimas) ir ne vėliau kaip per 10 dienų nuo rinkimų (pakartotinių rinkimų) ar referendumo galutinių rezultatų paskelbimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1585](../../pakeitimai/2018/XIII-1585.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18199
 
 8. Politinės kampanijos dalyviai Vyriausiajai rinkimų komisijai pateikia rinkimų (referendumo) agitacijos kampanijos etapu paskleistos politinės reklamos ir jos finansavimo šaltinių ataskaitą kartu su politinės kampanijos finansavimo ataskaita.
 
@@ -674,3 +676,8 @@ Lietuvos Respublikos politinių kampanijų finansavimo ir finansavimo kontrolės
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1579](../../pakeitimai/2018/XIII-1579.md), 2018-10-25, paskelbta TAR 2018-11-09, i. k. 2018-18182
 Lietuvos Respublikos politinių kampanijų finansavimo ir finansavimo kontrolės įstatymo Nr. IX-2428 10, 16 ir 19 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1585](../../pakeitimai/2018/XIII-1585.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18199
+Lietuvos Respublikos politinių kampanijų finansavimo ir finansavimo kontrolės įstatymo Nr. IX-2428 16 straipsnio pakeitimo įstatymas
