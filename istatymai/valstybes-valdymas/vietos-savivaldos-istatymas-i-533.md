@@ -179,7 +179,9 @@ Straipsnio punkto pakeitimai:
 
 14) sąlygų savivaldybės teritorijoje gyvenančių neįgaliųjų socialiniam integravimui į bendruomenę sudarymas;
 
-15) savivaldybės socialinio būsto fondo sudarymas ir jo remontas, socialinio būsto nuoma;
+15) paramos būstui įsigyti ar išsinuomoti teikimas Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymo nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1639](../../pakeitimai/2018/XIII-1639.md), 2018-11-15, paskelbta TAR 2018-11-20, i. k. 2018-18680
 
 16) dalyvavimas sprendžiant gyventojų užimtumo, kvalifikacijos įgijimo ir perkvalifikavimo klausimus, viešųjų ir sezoninių darbų organizavimas;
 
@@ -769,7 +771,9 @@ Straipsnio punkto pakeitimai:
 
 30) sprendimų dėl socialinės ir gamybinės infrastruktūros objektų projektavimo ir statybos, dėl pavedimo savivaldybės administracijai ir kitiems subjektams atlikti šių darbų užsakovo funkcijas priėmimas;
 
-31) sprendimų dėl socialinio būsto fondo sudarymo (statybos, pirkimo ir t. t.) tvarkos, būsto suteikimo tvarkos ir dėl savivaldybės gyvenamųjų patalpų nuomos mokesčio dydžio priėmimas;
+31) sprendimų dėl savivaldybės būsto ir socialinio būsto fondo sudarymo (statybos, pirkimo ir t. t.) tvarkos, būsto suteikimo tvarkos ir nuomos mokesčio dydžio priėmimas, kitų sprendimų, numatytų Paramos būstui įsigyti ar išsinuomoti įstatyme, priėmimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1639](../../pakeitimai/2018/XIII-1639.md), 2018-11-15, paskelbta TAR 2018-11-20, i. k. 2018-18680
 
 32) savivaldybės bendrojo plano ar savivaldybės dalių bendrųjų planų tvirtinimas įstatymų nustatyta tvarka;
 
@@ -2700,3 +2704,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 9 ir 9-1 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1445](../../pakeitimai/2018/XIII-1445.md), 2018-06-30, paskelbta TAR 2018-07-16, i. k. 2018-12067
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 16, 19 ir 20 straipsnių pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1639](../../pakeitimai/2018/XIII-1639.md), 2018-11-15, paskelbta TAR 2018-11-20, i. k. 2018-18680
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 ir 16 straipsnių pakeitimo įstatymas
