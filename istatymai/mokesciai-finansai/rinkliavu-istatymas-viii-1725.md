@@ -326,10 +326,11 @@ Pakeistas skyriaus pavadinimas:
 
 14 straipsnis. Rinkliavų rinkimo kontrolė
 
-1. Valstybės rinkliavų rinkimą kontroliuoja mokesčių administratorius, Valstybės kontrolė, o vietinių rinkliavų rinkimą – savivaldybės, nustačiusios vietinę rinkliavą, kontrolierius (savivaldybės kontrolės ir audito tarnyba).
+1. Valstybės rinkliavų rinkimą kontroliuoja mokesčių administratorius, Valstybės kontrolė, o vietinių rinkliavų rinkimą – savivaldybės, nustačiusios vietinę rinkliavą, kontrolės ir audito tarnyba.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
 [Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
+[Nr. XIII-1635](../../pakeitimai/2018/XIII-1635.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18925
 
 2. Jeigu patikrinimo metu nustatyta, kad valstybės rinkliavos buvo paimta per mažai arba ji iš viso nebuvo paimta, tai trūkstama arba visa valstybės rinkliavos suma išieškoma į atitinkamą biudžetą iš institucijos, dėl kurios kaltės paimta per maža arba visai nepaimta valstybės rinkliava, Mokesčių administravimo įstatymo nustatyta tvarka. Institucijai žalą atlygina atsakingi valstybės tarnautojai įstatymų nustatyta tvarka.
 
@@ -549,3 +550,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 2  straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 5, 6, 9, 10, 11, 12, 13, 14, 15 straipsnių ir IV skyriaus pavadinimo pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1635](../../pakeitimai/2018/XIII-1635.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18925
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 14 straipsnio pakeitimo įstatymas
