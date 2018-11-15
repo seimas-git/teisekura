@@ -800,7 +800,9 @@ Skirsnio pavadinimas keistas:
 
 37 straipsnis. Biudžeto vykdymo kontrolė
 
-1. Valstybės biudžeto vykdymo auditą atlieka Valstybės kontrolė, savivaldybių biudžetų vykdymo auditą atlieka Valstybės kontrolė pagal valstybinio audito mastą ir savivaldybių kontrolieriai (savivaldybių kontrolės ir audito tarnybos).
+1. Valstybės biudžeto vykdymo auditą atlieka Valstybės kontrolė, savivaldybių biudžetų vykdymo auditą atlieka Valstybės kontrolė pagal valstybinio audito mastą ir savivaldybių kontrolės ir audito tarnybos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1632](../../pakeitimai/2018/XIII-1632.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18922
 
 2. Seimui teikiamoje Valstybės kontrolės išvadoje turi būti nurodyta, ar paskirti asignavimai panaudoti programose nustatytiems tikslams, ar asignavimai panaudoti galimu ekonomiškiausiu ir efektyviausiu būdu, ar naudojant asignavimus nepadaryta teisės aktų pažeidimų, taip pat kiek pasiekti programose nustatyti tikslai.
 
@@ -1191,3 +1193,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 5, 17, 19, 37, 38 ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1182](../../pakeitimai/2018/XIII-1182.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09073
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 5 ir 7 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1632](../../pakeitimai/2018/XIII-1632.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18922
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 37 straipsnio pakeitimo įstatymas
