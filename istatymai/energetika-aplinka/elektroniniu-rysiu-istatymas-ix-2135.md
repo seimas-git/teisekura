@@ -194,6 +194,10 @@ Straipsnio dalies pakeitimai:
 
 55. Skambutis – viešųjų telefono ryšio paslaugų priemonėmis sukurtas sujungimas, suteikiantis dvipusio ryšio galimybę.
 
+551. Sparčiojo plačiajuosčio ryšio paslauga – ne mažesnės kaip 30 Mb/s duomenų perdavimo spartos elektroninių ryšių, naudojant plačiajuostį tinklą, paslauga.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
+
 56. Specialiosios teisės – valstybės ribotam skaičiui ūkio subjektų suteiktos teisės, kai atitinkamoje geografinėje teritorijoje:
 
 1) paskiriami du ar daugiau ūkio subjektų, turinčių teisę teikti paslaugas arba verstis veikla, arba kai tokių ūkio subjektų skaičius apribojamas iki dviejų ar daugiau kitu būdu nei pagal objektyvius, proporcingus ir nediskriminacinius kriterijus;
@@ -336,11 +340,21 @@ Straipsnio pakeitimai:
 
 7 straipsnis. Ryšių reguliavimo tarnybos valdymas
 
-1. Ryšių reguliavimo tarnybai vadovauja direktorius. Ryšių reguliavimo tarnybos direktorių 5 metams skiria Respublikos Prezidentas Ministro Pirmininko teikimu.
+1. Ryšių reguliavimo tarnybai vadovauja direktorius. Ryšių reguliavimo tarnybos direktorių 5 metams skiria Respublikos Prezidentas Ministro Pirmininko teikimu. Ryšių reguliavimo tarnybos direktorius turi turėti ne mažesnę kaip 3 metų vadovaujamojo darbo bent viename iš Ryšių reguliavimo tarnybos reguliuojamų sektorių patirtį (įskaitant darbo patirtį užsienio valstybėse).
+TAR pastaba. 7 straipsnio 1 dalies nuostatos taikomos po šio įstatymo įsigaliojimo dienos skiriamiems Ryšių reguliavimo tarnybos tarybos nariams ir Ryšių reguliavimo tarnybos direktoriui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
 2. Ryšių reguliavimo tarnybos direktoriaus darbo užmokestį (pareiginę algą, priedą už ištarnautus Lietuvos valstybei metus, vienkartines priemokas) nustato Valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymas.
 
-3. Ryšių reguliavimo tarnybos taryba (toliau – Taryba) yra kolegialus Ryšių reguliavimo tarnybos organas. Tarybą sudaro septyni nariai, jos pirmininkas yra Ryšių reguliavimo tarnybos direktorius. Tarybą 5 metams skiria Respublikos Prezidentas Ministro Pirmininko teikimu. Tarybos nariai išsirenka Tarybos pirmininko pavaduotoją. Tarybos narių darbas yra neapmokamas. Tarybos darbo tvarką, posėdžių organizavimo, nutarimų priėmimo tvarką nustato Tarybos tvirtinamas Tarybos darbo reglamentas. Tarybą techniškai aprūpina Ryšių reguliavimo tarnyba iš savo lėšų.
+3. Ryšių reguliavimo tarnybos taryba (toliau – Taryba) yra kolegialus Ryšių reguliavimo tarnybos organas. Tarybą sudaro septyni nariai, jos pirmininkas yra Ryšių reguliavimo tarnybos direktorius. Tarybą 5 metams skiria Respublikos Prezidentas Ministro Pirmininko teikimu. Tarybos nariais gali būti tik nepriekaištingos reputacijos, kaip ji apibrėžta Valstybės tarnybos įstatyme, Lietuvos Respublikos piliečiai, turintys aukštąjį universitetinį ar jam prilygintą išsilavinimą ir ne mažesnę kaip vienų metų darbo Ryšių reguliavimo tarnybos reguliuojamuose sektoriuose patirtį (įskaitant darbo patirtį užsienio valstybėse). Tarybos nariu negali būti skiriamas asmuo, kuris eina pareigas Ryšių reguliavimo tarnybos reguliuojamų sektorių įmonių valdymo organuose arba gali turėti tiesioginių ar netiesioginių interesų reguliuojant reguliuojamų sektorių įmonių veiklą, taip pat asmuo, kuris yra tarnybos ar darbo santykiais susijęs su Ryšių reguliavimo tarnybos reguliuojamų sektorių politiką formuojančiomis valstybės institucijomis arba joms pavaldžiomis institucijomis, įstaigomis, organizacijomis, arba jų reguliavimo sričiai priskirtomis valstybės įmonėmis, akcinėmis bendrovėmis ir uždarosiomis akcinėmis bendrovėmis, kuriose valstybei nuosavybės teise priklausančios akcijos suteikia daugiau kaip 1/2 balsų visuotiniame akcininkų susirinkime. Tarybos nariai išsirenka Tarybos pirmininko pavaduotoją. Tarybos narių darbas yra nemokamas. Tarybos darbo tvarką, posėdžių organizavimo, nutarimų priėmimo tvarką nustato Tarybos tvirtinamas Tarybos darbo reglamentas. Tarybą techniškai aprūpina Ryšių reguliavimo tarnyba iš savo lėšų.
+TAR pastaba. 7 straipsnio 3 dalies nuostatos taikomos po šio įstatymo įsigaliojimo dienos skiriamiems Ryšių reguliavimo tarnybos tarybos nariams ir Ryšių reguliavimo tarnybos direktoriui
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
+
+31. Atlikdami savo funkcijas, Tarybos nariai privalo nesiekti gauti nurodymų ar jų nepriimti iš jokio fizinio asmens, juridinio asmens ar jo organo, nepiktnaudžiauti tarnyba, vengti viešųjų ir privačių interesų konflikto, neatstovauti Lietuvos Respublikos ir užsienio valstybių ūkio subjektų interesams.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
 4. Ryšių reguliavimo tarnybos direktorius leidžia įsakymus, o Taryba – nutarimus.
 
@@ -424,7 +438,13 @@ Straipsnio pakeitimai:
 
 8) Tarybos nariui nustojus eiti pareigas institucijoje, kurioje jis šias pareigas ėjo skyrimo metu.
 
-10. Ryšių reguliavimo tarnybos administracijos darbo tvarką nustato Ryšių reguliavimo tarnybos direktoriaus tvirtinamas Ryšių reguliavimo tarnybos vidaus darbo reglamentas.
+10. Pasibaigus Ryšių reguliavimo tarnybos direktoriaus ir (ar) Tarybos nario įgaliojimų terminui, šias pareigas einantys asmenys jų sutikimu savo pareigas eina tol, kol naujai kadencijai paskiriamas Ryšių reguliavimo tarnybos direktorius ir (ar) Tarybos narys, bet ne ilgiau kaip vienus metus nuo įgaliojimų termino pabaigos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
+
+11. Ryšių reguliavimo tarnybos administracijos darbo tvarką nustato Ryšių reguliavimo tarnybos direktoriaus tvirtinamas Ryšių reguliavimo tarnybos vidaus darbo reglamentas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
 Straipsnio pakeitimai:
 [Nr. X-1787](../../pakeitimai/2008/X-1787.md), 2008-11-06, Žin., 2008, Nr. 131-5037 (2008-11-15)
@@ -490,7 +510,13 @@ Straipsnio punkto pakeitimai:
 
 10) yra atsakinga už tiesiogiai taikomų Europos Sąjungos teisės aktų, reglamentuojančių šio Įstatymo reguliavimo dalyką, nuostatų vykdymo priežiūrą, išskyrus atvejus, kai pagal šio Įstatymo 12 straipsnio 5 dalį tai yra Valstybinės duomenų apsaugos inspekcijos kompetencija;
 
-11) šio Įstatymo ir kitų teisės aktų pagrindu priima teisės aktus, atlieka kitas šio ir kitų įstatymų, Ryšių reguliavimo tarnybos nuostatų ir kitų teisės aktų nustatytas funkcijas.
+11) vertina valstybės plėtojamų viešųjų didmeninių sparčiojo plačiajuosčio ryšio paslaugų, teikiamų vietovėse, kuriose kitos sparčiojo plačiajuosčio ryšio infrastruktūros nėra ar nėra konkurencijos teikiant šias paslaugas, tarifus, teikia išvadas dėl jų atitikties teisės aktų reikalavimams, vadovaudamasi Lietuvos Respublikos susisiekimo ministro patvirtinta Valstybės plėtojamų viešųjų didmeninių sparčiojo plačiajuosčio ryšio paslaugų, teikiamų vietovėse, kuriose kitos sparčiojo plačiajuosčio ryšio infrastruktūros nėra ar nėra konkurencijos teikiant šias paslaugas, tarifų apskaičiavimo metodika, suderinta su Ryšių reguliavimo tarnyba;
+Papildyta straipsnio punktu:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
+
+12) šio Įstatymo ir kitų teisės aktų pagrindu priima teisės aktus, atlieka kitas šio ir kitų įstatymų, Ryšių reguliavimo tarnybos nuostatų ir kitų teisės aktų nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
 Straipsnio pakeitimai:
 [Nr. XI-1552](../../pakeitimai/2011/XI-1552.md), 2011-06-28, Žin., 2011, Nr. 91-4327 (2011-07-19)
@@ -1244,7 +1270,9 @@ Straipsnio dalies naikinimas:
 
 5. Ryšių linijos, kabeliai, ryšių kabelių kanalų sistemos yra laikomi kilnojamaisiais daiktais.
 
-6. Valstybė plėtoja plačiajuosčio ryšio infrastruktūrą vietovėse, kuriose jos nėra ar kuriose nėra konkurencijos teikiant plačiajuosčio ryšio paslaugas. Viešosios plačiajuosčio ryšio infrastruktūros plėtrą koordinuoja ir įgyvendina Vyriausybės įgaliota institucija.
+6. Valstybė plėtoja viešąją sparčiojo plačiajuosčio ryšio infrastruktūrą vietovėse, kuriose jos nėra ar kuriose nėra konkurencijos teikiant sparčiojo plačiajuosčio ryšio paslaugas. Viešosios sparčiojo plačiajuosčio ryšio infrastruktūros plėtrą koordinuoja ir įgyvendina Vyriausybės įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
 7. Detalius reikalavimus bendro naudojimo statinio inžinerinėms sistemoms, vietiniams ir komunaliniams inžineriniams tinklams, skirtiems elektroninių ryšių tinklams įrengti, tvirtina Vyriausybės įgaliota institucija.
 
@@ -2325,19 +2353,31 @@ Punkto naikinimas:
 
 15. 2008 m. birželio 20 d. Europos Komisijos direktyva 2008/63/EB dėl konkurencijos telekomunikacijų galinių įrenginių rinkose (OL 2008 L 162, p. 20).
 
-16. 2013 m. birželio 24 d. Komisijos reglamentas (ES) Nr. 611/2013 dėl priemonių, kurios pagal Europos Parlamento ir Tarybos direktyvą 2002/58/EB dėl privatumo ir elektroninių ryšių taikomos pranešimams apie asmens duomenų saugumo pažeidimus (OL 2013 L 173, p. 2).
+16. 2012 m. lapkričio 21 d. Europos Parlamento ir Tarybos direktyva 2012/34/ES, kuria sukuriama bendra Europos geležinkelių erdvė (OL 2012 L 343, p. 32).
+Papildyta punktu:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
-17. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/30/ES dėl valstybių narių įstatymų, susijusių su elektromagnetiniu suderinamumu, suderinimo (nauja redakcija) (OL 2014 L 96, p. 79).
+17. 2013 m. birželio 24 d. Komisijos reglamentas (ES) Nr. 611/2013 dėl priemonių, kurios pagal Europos Parlamento ir Tarybos direktyvą 2002/58/EB dėl privatumo ir elektroninių ryšių taikomos pranešimams apie asmens duomenų saugumo pažeidimus (OL 2013 L 173, p. 2).
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
+
+18. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/30/ES dėl valstybių narių įstatymų, susijusių su elektromagnetiniu suderinamumu, suderinimo (nauja redakcija) (OL 2014 L 96, p. 79).
 Papildyta punktu:
 [Nr. XII-2670](../../pakeitimai/2016/XII-2670.md), 2016-10-11, paskelbta TAR 2016-10-17, i. k. 2016-25266
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
-18. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/53/ES dėl valstybių narių įstatymų, susijusių su radijo įrenginių tiekimu rinkai, suderinimo, kuria panaikinama Direktyva 1999/5/EB (OL 2014 L 153, p. 62).
+19. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/53/ES dėl valstybių narių įstatymų, susijusių su radijo įrenginių tiekimu rinkai, suderinimo, kuria panaikinama Direktyva 1999/5/EB (OL 2014 L 153, p. 62).
 Papildyta punktu:
 [Nr. XII-2670](../../pakeitimai/2016/XII-2670.md), 2016-10-11, paskelbta TAR 2016-10-17, i. k. 2016-25266
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
-19. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/61/ES dėl priemonių sparčiojo elektroninių ryšių tinklų diegimo sąnaudoms mažinti (OL 2014 L 155, p. 1).
+20. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/61/ES dėl priemonių sparčiojo elektroninių ryšių tinklų diegimo sąnaudoms mažinti (OL 2014 L 155, p. 1).
 Papildyta punktu:
 [Nr. XIII-105](../../pakeitimai/2016/XIII-105.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29417
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
 
 Priedo pakeitimai:
 [Nr. X-1835](../../pakeitimai/2008/X-1835.md), 2008-11-14, Žin., 2008, Nr. 137-5383 (2008-11-29)
@@ -2462,3 +2502,8 @@ Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 8, 9, 42-1 i
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1300](../../pakeitimai/2018/XIII-1300.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10961
 Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 5, 34, 66, 68, 77, 78 straipsnių ir 1 priedo pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1661](../../pakeitimai/2018/XIII-1661.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19157
+Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 7, 9, 37 straipsnių ir 2 priedo pakeitimo įstatymas
