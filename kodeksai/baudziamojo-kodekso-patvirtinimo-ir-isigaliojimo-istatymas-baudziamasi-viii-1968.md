@@ -2878,6 +2878,10 @@ baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba are�
 
 5. Už šio straipsnio 1 ir 4 dalyse numatytas veikas asmuo atsako tik tuo atveju, kai yra nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro reikalavimas.
 
+6. Už šio straipsnio 1, 2, 3 dalyse numatytas veikas atsako ir juridinis asmuo.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
+
 Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
@@ -2912,6 +2916,10 @@ baudžiamas laisvės atėmimu iki septynerių metų.
 3. Tas, kas apiplėšė panaudojęs šaunamąjį ginklą ar sprogmenį arba apiplėšęs pagrobė didelės vertės turtą ar didelės mokslinės, istorinės arba kultūrinės reikšmės turinčias vertybes, arba apiplėšė dalyvaudamas organizuotoje grupėje,
 baudžiamas laisvės atėmimu nuo dvejų iki dešimties metų.
 
+4. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
+
 Straipsnio pakeitimai:
 [Nr. IX-1706](../pakeitimai/2003/IX-1706.md), 2003-07-04, Žin., 2003, Nr. 74-3423 (2003-07-25)
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
@@ -2926,6 +2934,10 @@ baudžiamas laisvės atėmimu iki aštuonerių metų.
 
 3. Tas, kas prievartavo didelės vertės turtą arba didelės mokslinės, istorinės ar kultūrinės reikšmės turinčias vertybes arba prievartavo turtą dalyvaudamas organizuotoje grupėje,
 baudžiamas laisvės atėmimu nuo trejų iki dešimties metų..
+
+4. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 Straipsnio pakeitimai:
 [Nr. IX-1706](../pakeitimai/2003/IX-1706.md), 2003-07-04, Žin., 2003, Nr. 74-3423 (2003-07-25)
@@ -3171,8 +3183,10 @@ baudžiamas viešaisiais darbais arba bauda, arba laisvės atėmimu iki dvejų m
 2. Tas, kas šio straipsnio 1 dalyje numatytą veiką padarė daugelio informacinių sistemų elektroniniams duomenims arba strateginę reikšmę nacionaliniam saugumui ar didelę reikšmę valstybės valdymui, ūkiui ar finansų sistemai turinčios informacinės sistemos elektroniniams duomenims, arba pasinaudodamas svetimais asmens duomenimis, arba padarydamas didelės žalos,
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki šešerių metų.
 
-3. Tas, kas padarė šiame straipsnyje numatytą veiką padarydamas nedidelės žalos, padarė baudžiamąjį nusižengimą ir
+3. Tas, kas padarė šio straipsnio 1 dalyje numatytą veiką padarydamas nedidelės žalos, padarė baudžiamąjį nusižengimą ir
 baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 4. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 
@@ -3190,8 +3204,10 @@ baudžiamas bauda arba areštu, arba laisvės atėmimu iki dvejų metų.
 2. Tas, kas šio straipsnio 1 dalyje numatytą veiką padarė daugeliui informacinių sistemų arba strateginę reikšmę nacionaliniam saugumui ar didelę reikšmę valstybės valdymui, ūkiui ar finansų sistemai turinčiai informacinei sistemai, arba pasinaudodamas svetimais asmens duomenimis, arba padarydamas didelės žalos,
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki šešerių metų.
 
-3. Tas, kas padarė šiame straipsnyje numatytą veiką padarydamas nedidelės žalos, padarė baudžiamąjį nusižengimą ir
+3. Tas, kas padarė šio straipsnio 1 dalyje numatytą veiką padarydamas nedidelės žalos, padarė baudžiamąjį nusižengimą ir
 baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 4. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 
@@ -3987,8 +4003,10 @@ Kodeksas papildytas straipsniu:
 1. Tas, kas teroristiniais tikslais gamino, įgijo, laikė, gabeno, perdavė ar kitaip disponavo šaunamuoju ginklu, šaudmenimis, sprogmenimis, sprogstamosiomis, branduolinėmis ar radioaktyviosiomis medžiagomis, kitais jonizuojančiosios spinduliuotės šaltiniais, taip pat tas, kas teroristiniais tikslais kūrė, gamino, įgijo, laikė, gabeno, perdavė ar kitaip disponavo cheminiu ar biologiniu ginklu arba cheminio ar biologinio ginklo gamybai naudojamomis cheminėmis medžiagomis ar jų pirmtakais, mikroorganizmais, kitomis biologinėmis medžiagomis ar toksinais,
 baudžiamas laisvės atėmimu iki aštuonerių metų.
 
-2. Tas, kas teroristiniais tikslais sukėlė potvynį arba sutrikdė vandens, energijos ar kitų išteklių tiekimą, arba sprogdino, padegė arba kitaip dideliu mastu naikino ar gadino turtą, arba pažeidė didelę reikšmę valstybės valdymui, ūkiui ar finansų sistemai turinčios informacinės sistemos ar elektroninių duomenų saugumą, arba paskleidė radioaktyviąsias, biologines ar chemines kenksmingas medžiagas, preparatus ar mikroorganizmus, jeigu dėl to atsirado ar galėjo atsirasti sunkių padarinių, taip pat tas, kas teroristiniais tikslais nesunkiai sutrikdė sveikatą vienam ar daugiau žmonių arba sukėlė pavojų daugelio žmonių gyvybei ar sveikatai,
+2. Tas, kas teroristiniais tikslais sukėlė potvynį arba sutrikdė vandens, energijos ar kitų gamtos išteklių tiekimą, arba sprogdino, padegė arba kitaip dideliu mastu naikino ar gadino turtą, arba paveikė informacinę sistemą ar elektroninius duomenis, arba paskleidė radioaktyviąsias, biologines ar chemines kenksmingas medžiagas, preparatus ar mikroorganizmus, jeigu dėl to atsirado ar galėjo atsirasti sunkių padarinių, taip pat tas, kas teroristiniais tikslais nesunkiai sutrikdė sveikatą vienam ar daugiau žmonių arba sukėlė pavojų daugelio žmonių gyvybei ar sveikatai, arba paveikė didelę reikšmę valstybės valdymui, ūkiui ar finansų sistemai turinčią informacinę sistemą ar jos elektroninius duomenis,
 baudžiamas laisvės atėmimu iki dešimties metų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 3. Tas, kas teroristiniais tikslais sunkiai sutrikdė sveikatą vienam ar daugiau žmonių,
 baudžiamas laisvės atėmimu nuo trejų iki penkiolikos metų.
@@ -4029,8 +4047,10 @@ Kodeksas papildytas straipsniu:
 
 2503 straipsnis. Grasinimas padaryti teroristinį nusikaltimą
 
-1. Tas, kas grasino padaryti teroristinį nusikaltimą, jeigu buvo pakankamas pagrindas manyti, kad grasinimas gali būti įvykdytas,
+1. Tas, kas grasino padaryti šio Kodekso 250, 251 ar 252 straipsnyje nurodytą teroristinį nusikaltimą, jeigu buvo pakankamas pagrindas manyti, kad grasinimas gali būti įvykdytas,
 baudžiamas laisvės atėmimu iki penkerių metų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 2. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 
@@ -4130,11 +4150,14 @@ Straipsnio pakeitimai:
 
 2521 straipsnis. Sąvokų išaiškinimas
 
-1. Teroristiniai nusikaltimai yra šio Kodekso 250 straipsnyje nurodytas nusikaltimas ir teroristiniais tikslais padaryti šio Kodekso 251 ir 252 straipsniuose nurodyti nusikaltimai.
+1. Teroristiniai nusikaltimai yra šio Kodekso 250 straipsnyje nurodytas nusikaltimas ir teroristiniais tikslais padaryti šio Kodekso 2503, 251 ir 252 straipsniuose nurodyti nusikaltimai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
-2. Su teroristine veikla susiję nusikaltimai yra šio Kodekso 2491, 2501, 2502, 2503, 2504, 2505 ir 2506 straipsniuose nurodyti nusikaltimai, taip pat šio Kodekso 178, 180, 181 ir 300 straipsniuose nurodyti nusikaltimai, jeigu jais siekiama gauti lėšų, įrankių ar priemonių teroristiniams nusikaltimams daryti ar remti grupės, kurios tikslas – daryti teroristinius nusikaltimus, veiklą.
+2. Su teroristine veikla susiję nusikaltimai yra šio Kodekso 2491, 2501, 2502, 2504, 2505 ir 2506 straipsniuose nurodyti nusikaltimai, taip pat šio Kodekso 178, 180, 181 ir 300 straipsniuose nurodyti nusikaltimai, jeigu jais siekiama gauti lėšų, įrankių ar priemonių teroristiniams nusikaltimams daryti ar remti grupės, kurios tikslas – daryti teroristinius nusikaltimus, veiklą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-342](../pakeitimai/2017/XIII-342.md), 2017-05-04, paskelbta TAR 2017-05-11, i. k. 2017-08023
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 3. Teroristiniai tikslai – siekimas labai įbauginti visuomenę ar jos dalį arba neteisėtai priversti tarptautinę viešąją organizaciją, valstybę ar jos instituciją atlikti bet kokį veiksmą arba susilaikyti nuo jo atlikimo, arba destabilizuoti ar sunaikinti svarbiausius valstybės konstitucinius, politinius, ekonominius ar socialinius darinius ar tarptautinę viešąją organizaciją.
 
@@ -5235,7 +5258,9 @@ priedas
 
 5. 2001 m. birželio 26 d. Tarybos pagrindų sprendimas 2001/500/TVR dėl pinigų plovimo, nusikaltimo priemonių ir nusikalstamu būdu įgytų pajamų nustatymo, paieškos, įšaldymo, areštavimo ir konfiskavimo (OL 2004 m. specialusis leidimas, 19 skyrius, 4 tomas, p. 158).
 
-6. 2002 m. birželio 13 d. Tarybos pagrindų sprendimas 2002/475/TVR dėl kovos su terorizmu (OL 2004 m. specialusis leidimas, 19 skyrius, 6 tomas, p. 18).
+6. Neteko galios nuo 2018-12-12
+Punkto naikinimas:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 7. 2002 m. birželio 13 d. Tarybos pagrindų sprendimas 2002/584/TVR dėl Europos arešto orderio ir perdavimo tarp valstybių narių tvarkos (OL 2004 m. specialusis leidimas, 19 skyrius, 6 tomas, p. 34).
 
@@ -5286,7 +5311,9 @@ Punkto numeracijos pakeitimas:
 [Nr. XII-1324](../pakeitimai/2014/XII-1324.md), 2014-11-13, paskelbta TAR 2014-11-21, i. k. 2014-17302
 [Nr. XII-1777](../pakeitimai/2015/XII-1777.md), 2015-06-11, paskelbta TAR 2015-06-18, i. k. 2015-09697
 
-23. 2008 m. lapkričio 28 d. Tarybos pamatinis sprendimas 2008/919/TVR, iš dalies keičiantis Pamatinį sprendimą 2002/475/TVR dėl kovos su terorizmu (OL 2008 L 330, p. 21).
+23. Neteko galios nuo 2018-12-12
+Punkto naikinimas:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 Punkto numeracijos pakeitimas:
 [Nr. XII-1324](../pakeitimai/2014/XII-1324.md), 2014-11-13, paskelbta TAR 2014-11-21, i. k. 2014-17302
 [Nr. XII-1777](../pakeitimai/2015/XII-1777.md), 2015-06-11, paskelbta TAR 2015-06-18, i. k. 2015-09697
@@ -5343,6 +5370,10 @@ Papildyta punktu:
 [Nr. XII-2554](../pakeitimai/2016/XII-2554.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20291
 Punkto pakeitimai:
 [Nr. XII-2780](../pakeitimai/2016/XII-2780.md), 2016-11-10, paskelbta TAR 2016-11-16, i. k. 2016-26876
+
+34. 2017 m. kovo 15 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/541 dėl kovos su terorizmu, pakeičianti Tarybos pamatinį sprendimą 2002/475/TVR ir iš dalies keičianti Tarybos sprendimą 2005/671/TVR (OL 2017 L 88, p. 6).
+Papildyta punktu:
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
 
 Kodeksas papildytas priedu:
 [Nr. IX-2169](../pakeitimai/2004/IX-2169.md), 2004-04-27, Žin., 2004, Nr. 72-2492 (2004-04-30)
@@ -5766,3 +5797,8 @@ Lietuvos Respublikos baudžiamojo kodekso 172 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-960](../pakeitimai/2017/XIII-960.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21692
 Lietuvos Respublikos baudžiamojo kodekso 48 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
+Lietuvos Respublikos baudžiamojo kodekso 178, 180, 181, 196, 197, 250, 250-3, 252-1 straipsnių ir priedo pakeitimo įstatymas
