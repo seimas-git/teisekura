@@ -851,7 +851,9 @@ Nr. VIII-2036, 2000 10 12, Žin., 2000, Nr. 92-2876 (2000 10 31)
 
 3. Savivaldybių visuomenės sveikatos rėmimo specialiosios programos lėšos kaupiamos atskiroje savivaldybės biudžeto sąskaitoje. Savivaldybių visuomenės sveikatos rėmimo specialiosios programos pajamos ir išlaidos planuojamos savivaldybės biudžete savivaldybių tarybų nustatyta tvarka.
 
-4. Savivaldybės institucija ataskaitą, o prireikus – ir papildomą informaciją apie Savivaldybės visuomenės sveikatos rėmimo specialiosios programos priemonių vykdymą teikia Sveikatos apsaugos ministerijai ataskaitoje apie savivaldybės vykdomas visuomenės sveikatos priežiūros funkcijas Vyriausybės nustatyta tvarka.
+4. Savivaldybės institucija ataskaitą, o prireikus – ir papildomą informaciją apie Savivaldybės visuomenės sveikatos rėmimo specialiosios programos priemonių vykdymą teikia sveikatos apsaugos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1691](../../pakeitimai/2018/XIII-1691.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20189
 
 Straipsnio pakeitimai:
 [Nr. IX-2555](../../pakeitimai/2004/IX-2555.md), 2004-11-09, Žin., 2004, Nr. 171-6309 (2004-11-26)
@@ -2402,3 +2404,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 80 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-395](../../pakeitimai/2017/XIII-395.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09775
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 38-1 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1691](../../pakeitimai/2018/XIII-1691.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20189
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 41 straipsnio pakeitimo įstatymas
