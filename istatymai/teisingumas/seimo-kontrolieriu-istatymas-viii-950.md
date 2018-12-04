@@ -70,9 +70,12 @@ Seimo kontrolieriumi skiriamas nepriekaištingos reputacijos Lietuvos Respubliko
 
 7 straipsnis. Seimo kontrolierių skyrimas
 
-1. Seimo Pirmininko teikimu Seimas skiria 2 Seimo kontrolierius penkerių metų kadencijai.
+1. Seimo Pirmininko teikimu Seimas skiria 2 Seimo kontrolierius penkerių metų kadencijai. Tas pats asmuo Seimo kontrolieriumi gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės.
+TAR pastaba. Iki įstatymo Nr. XIII-1684 įsigaliojimo (2018-12-12) pareigas einantis Lietuvos Respublikos Seimo paskirtas Seimo kontrolierius pareigas eina tol, kol pasibaigia jo penkerių metų kadencija, ir Seimas paskiria Seimo kontrolierių kitai kadencijai.
+Jeigu iki įstatymo Nr. XIII-1684 įsigaliojimo (2018-12-12) pareigas ėjusį Seimo kontrolierių Lietuvos Respublikos Seimas paskiria naujai kadencijai, šio Seimo kontrolieriaus pirmoji kadencija pradedama skaičiuoti Seimui jį paskyrus po šio įstatymo įsigaliojimo.
 Straipsnio dalies pakeitimai:
 [Nr. XI-667](../../pakeitimai/2010/XI-667.md), 2010-01-21, Žin., 2010, Nr. 15-700 (2010-02-04), i. k. 1101010ISTA00XI-667
+[Nr. XIII-1684](../../pakeitimai/2018/XIII-1684.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20235
 
 2. Seimas skiria vieną Seimo kontrolierių valstybės institucijų ir įstaigų pareigūnų veiklai tirti ir vieną Seimo kontrolierių savivaldybių institucijų ir įstaigų pareigūnų veiklai tirti.
 Straipsnio dalies pakeitimai:
@@ -535,3 +538,8 @@ Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 20 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-858](../../pakeitimai/2017/XIII-858.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20342
 Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 3, 19, 19-1 straipsnių pakeitimo ir Įstatymo papildymo 19-2 straipsniu įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1684](../../pakeitimai/2018/XIII-1684.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20235
+Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 7 straipsnio pakeitimo įstatymas
