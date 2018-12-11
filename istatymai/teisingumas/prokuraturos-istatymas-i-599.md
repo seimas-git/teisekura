@@ -214,7 +214,9 @@ Straipsnio pakeitimai:
 
 10. Prokurorų atrankos, Vyriausiųjų prokurorų atrankos, Egzaminų, Etikos, Atestacijos komisijų sudėtį ir jų veiklos nuostatus įsakymu tvirtina generalinis prokuroras.
 
-11. Šiame straipsnyje nurodytų komisijų narių, išskyrus prokurorus, teisėjus, valstybės tarnautojus, darbo apmokėjimo tvarką nustato Vyriausybė.
+11. Šiame straipsnyje nurodytų komisijų narių darbas komisijose apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1740](../../pakeitimai/2019/XIII-1740.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20710
 
 Straipsnio pakeitimai:
 [Nr. XI-1562](../../pakeitimai/2011/XI-1562.md), 2011-06-30, Žin., 2011, Nr. 91-4333 (2011-07-19)
