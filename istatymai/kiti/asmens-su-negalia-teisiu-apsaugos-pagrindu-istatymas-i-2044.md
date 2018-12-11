@@ -229,7 +229,9 @@ Pakeistas skirsnio pavadinimas:
 
 3) ministerijos pagal kompetenciją formuoja neįgaliųjų socialinės integracijos politiką, organizuoja, koordinuoja ir kontroliuoja jos įgyvendinimą;
 
-4) Neįgaliųjų reikalų departamentas prie Socialinės apsaugos ir darbo ministerijos (toliau – Neįgaliųjų reikalų departamentas) pagal kompetenciją organizuoja neįgaliųjų socialinės integracijos politikos įgyvendinimą ir, įtraukdamas neįgaliųjų asociacijas, organizuoja neįgaliųjų socialinės integracijos veiklos rezultatų stebėseną, rengia Jungtinių Tautų neįgaliųjų teisių konvencijos ir jos Fakultatyvaus protokolo įgyvendinimo stebėsenos ataskaitas;
+4) Neįgaliųjų reikalų departamentas prie Socialinės apsaugos ir darbo ministerijos (toliau – Neįgaliųjų reikalų departamentas) pagal kompetenciją organizuoja neįgaliųjų socialinės integracijos politikos įgyvendinimą ir, įtraukdamas neįgaliųjų asociacijas, organizuoja neįgaliųjų socialinės integracijos veiklos rezultatų stebėseną, dalyvauja rengiant Jungtinių Tautų neįgaliųjų teisių konvencijos įgyvendinimo stebėsenos ataskaitas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1761](../../pakeitimai/2018/XIII-1761.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20742
 
 5) Neįgalumo ir darbingumo nustatymo tarnyba prie Socialinės apsaugos ir darbo ministerijos (toliau – Tarnyba) pagal kompetenciją dalyvauja formuojant ir įgyvendinant neįgaliųjų socialinės integracijos politiką dėl neįgalumo lygio, darbingumo lygio, profesinės reabilitacijos paslaugų poreikio, specialiųjų poreikių ir specialiųjų poreikių lygio nustatymo;
 Straipsnio punkto pakeitimai:
@@ -760,3 +762,8 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1553](../../pakeitimai/2018/XIII-1261.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17468
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 15 straipsnio pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1761](../../pakeitimai/2018/XIII-1761.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20742
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 16 straipsnio pakeitimo įstatymas
