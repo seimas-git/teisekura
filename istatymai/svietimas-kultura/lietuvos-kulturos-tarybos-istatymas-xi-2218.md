@@ -113,7 +113,9 @@ Straipsnio dalies pakeitimai:
 
 1. Tarybos narių susirinkimą sudaro 10 narių, renkamų šio įstatymo 8 straipsnyje nustatyta tvarka, ir Tarybos pirmininkas. Personalinę Tarybos narių susirinkimo sudėtį kultūros ministro teikimu 4 metams tvirtina Vyriausybė. Tas pats asmuo Tarybos narių susirinkimo nariu gali būti ne daugiau kaip dvi kadencijas iš eilės.
 
-2. Tarybos narių susirinkimo narių teikiamų paslaugų apmokėjimo tvarką nustato kultūros ministras. Tarybos narių susirinkimo nariai turi teisę dirbti kitą darbą.
+2. Tarybos narių susirinkimo narių (išskyrus Tarybos pirmininką) darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka. Tarybos narių susirinkimo nariai turi teisę dirbti kitą darbą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1756](../../pakeitimai/2018/XIII-1756.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20737
 
 3. Tarybos narių susirinkimas svarsto ir sprendžia šiuos klausimus:
 
@@ -203,7 +205,9 @@ Straipsnio dalies pakeitimai:
 
 7. Atliekant dokumentų, kuriais grindžiamas finansavimo suteikimo prašymas, ekspertizę, su dokumentais dirba ne mažiau kaip 2 nepriklausomi ekspertai, kurių kiekvienas Tarybai pateikia savo išvadas.
 
-8. Ekspertų teikiamų paslaugų apmokėjimo tvarką nustato kultūros ministras.
+8. Ekspertų darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1756](../../pakeitimai/2018/XIII-1756.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20737
 
 11 straipsnis. Tarybos administracija
 
@@ -235,7 +239,9 @@ Straipsnio dalies pakeitimai:
 
 2) kultūros ir meno projektams, programoms ir kitoms priemonėms finansuoti;
 
-3) Tarybos ir ekspertų paslaugoms apmokėti, Tarybos vadovo, administracijos valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, darbo užmokesčiui;
+3) Tarybos ir ekspertų atlygiui už darbą apmokėti, Tarybos vadovo, administracijos valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, darbo užmokesčiui;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1756](../../pakeitimai/2018/XIII-1756.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20737
 
 4) kitoms su Tarybos veikla susijusioms išlaidoms apmokėti.
 
@@ -258,7 +264,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
 Pakeitimai:
 
@@ -266,3 +272,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-178](../../pakeitimai/2013/XII-178.md), 2013-01-17, Žin., 2013, Nr. 11-512 (2013-01-30), i. k. 1131010ISTA0XII-178
 Lietuvos Respublikos Lietuvos kultūros tarybos įstatymo 6 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1756](../../pakeitimai/2018/XIII-1756.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20737
+Lietuvos Respublikos Lietuvos kultūros tarybos įstatymo Nr. XI-2218 7, 10 ir 12 straipsnių pakeitimo įstatymas
