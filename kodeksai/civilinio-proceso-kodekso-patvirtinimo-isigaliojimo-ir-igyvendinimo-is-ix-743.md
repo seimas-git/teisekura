@@ -1439,6 +1439,9 @@ Straipsnio pakeitimai:
 5. Jeigu apeliacinės instancijos teismas ar kasacinis teismas, neperduodamas bylos iš naujo nagrinėti, pakeičia teismo sprendimą arba priima naują sprendimą, jis atitinkamai pakeičia bylinėjimosi išlaidų paskirstymą. Jeigu apeliacinės instancijos teismas ar kasacinis teismas bylinėjimosi išlaidų nepaskirsto, šį klausimą išspendžia pirmosios instancijos teismas.
 
 6. Bylinėjimosi išlaidos, susidariusios dėl teismo kreipimosi į Konstitucinį Teismą ar kompetentingą Europos Sąjungos teisminę instituciją, taip pat dėl kreipimosi į administracinį teismą dėl norminio teisės akto teisėtumo, proceso dalyviams nepaskirstomos.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos civilinio proceso kodekso 93 straipsnio 6 dalis (2011 m. birželio 21 d. redakcija; Žin., 2011, Nr. 85-4126) prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, 109 straipsnio 1 daliai, konstituciniams teisinės valstybės, teisingumo principams.
+Straipsnio dalies pakeitimai:
+[Nr. KT22-N12/2018](../pakeitimai/2018/KT22-N12_2018.md), 2018-12-14, paskelbta TAR 2018-12-14, i. k. 2018-20548
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -11208,3 +11211,8 @@ Lietuvos Respublikos civilinio proceso kodekso 28, 336, 404, 480, 481, 482, 483,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1460](../pakeitimai/2018/XIII-1460.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11774
 Lietuvos Respublikos civilinio proceso kodekso 570, 629, 631, 663, 668, 688, 689, 736, 739, 746 ir 749 straipsnių pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT22-N12/2018](../pakeitimai/2018/KT22-N12_2018.md), 2018-12-14, paskelbta TAR 2018-12-14, i. k. 2018-20548
+Dėl Lietuvos Respublikos civilinio proceso kodekso 93 straipsnio 6 dalies atitikties Lietuvos Respublikos Konstitucijai
