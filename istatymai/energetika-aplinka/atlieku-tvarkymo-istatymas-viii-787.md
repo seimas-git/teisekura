@@ -744,100 +744,65 @@ Savivaldybės organizuoja komunalinių atliekų tvarkymo sistemas, būtinas jų 
 Straipsnio pakeitimai:
 [Nr. XI-1981](../../pakeitimai/2012/XI-1981.md), 2012-04-19, Žin., 2012, Nr. 50-2445 (2012-04-28)
 
-Šeštasis skirsnis
-atliekų tvarkymo planai IR PREVENCIJOS PROGRAMA
-Skirsnio pavadinimas keistas:
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
+ŠEŠTASIS SKIRSNIS
+Valstybinis atliekų prevencijos ir tvarkymo planas, Regioniniai ir savivaldybių ATLIEKŲ prevencijos ir TVARKYMO PLANAI
 
-26 straipsnis. Valstybinis atliekų tvarkymo planas
+26 straipsnis. Valstybinis atliekų prevencijos ir tvarkymo planas
 
-1. Šiame Įstatyme nurodytiems reikalavimams įgyvendinti parengiamas Valstybinis atliekų tvarkymo planas. Šis planas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi būti derinamas su suinteresuotomis institucijomis ir visuomene.
+1. Šiame Įstatyme nurodytiems reikalavimams įgyvendinti parengiamas Valstybinis atliekų prevencijos ir tvarkymo planas. Šis planas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi būti derinamas su suinteresuotomis institucijomis ir visuomene.
 
-2. Valstybiniame atliekų tvarkymo plane nustatomos atliekų tvarkymo užduotys, strateginiai atliekų tvarkymo tikslai ir uždaviniai jiems įgyvendinti.
+2. Valstybiniame atliekų prevencijos ir tvarkymo plane nustatomos atliekų tvarkymo užduotys, strateginiai atliekų tvarkymo tikslai ir uždaviniai jiems įgyvendinti.
 
-3. Valstybinį atliekų tvarkymo planą ir jo įgyvendinimo priemones rengia Aplinkos ministerija ir tvirtina Vyriausybė.
+3. Valstybinį atliekų prevencijos ir tvarkymo planą ir jo įgyvendinimo priemones rengia Aplinkos ministerija, tvirtina Vyriausybė.
 
-4. Valstybiniame atliekų tvarkymo plane turi būti numatyti tikslai ir uždaviniai į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
+4. Valstybiniame atliekų prevencijos ir tvarkymo plane turi būti numatyti tikslai ir uždaviniai į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
 
-5. Valstybinį atliekų tvarkymo planą Aplinkos ministerija įvertina ne rečiau kaip kas šešeri metai ir prireikus patikslintą Valstybinį atliekų tvarkymo planą teikia Vyriausybei tvirtinti.
+5. Valstybinį atliekų prevencijos ir tvarkymo planą Aplinkos ministerija įvertina ne rečiau kaip kas šešeri metai ir prireikus patikslintą Valstybinį atliekų prevencijos ir tvarkymo planą teikia Vyriausybei tvirtinti.
 
-6. Už Valstybinio atliekų tvarkymo plano įgyvendinimo priemonių vykdymo koordinavimą atsakinga Aplinkos ministerija.
+6. Už Valstybinio atliekų prevencijos ir tvarkymo plano įgyvendinimo priemonių vykdymo koordinavimą atsakinga Aplinkos ministerija.
 
-Straipsnio pakeitimai:
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
+7. Už Valstybinio atliekų prevencijos ir tvarkymo plano priemonių įgyvendinimo ataskaitų rinkimą ir viešinimą atsakinga Aplinkos ministerijos įgaliota institucija aplinkos ministro nustatyta tvarka.
 
-27 straipsnis. Regioniniai atliekų tvarkymo planai
+27 straipsnis. Regioniniai atliekų prevencijos ir tvarkymo planai
 
-1. Regioniniuose atliekų tvarkymo planuose turi būti nustatytos priemonės, užtikrinančios valstybiniame strateginiame atliekų tvarkymo plane nustatytų užduočių įgyvendinimą.
+1. Regioniniuose atliekų prevencijos ir tvarkymo planuose turi būti nustatytos priemonės, užtikrinančios Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą.
 
-2. Pagrindinis regioninių atliekų tvarkymo planų tikslas – suderinti savivaldybių veiksmus organizuojant komunalinių atliekų tvarkymo sistemas ir steigiant kelioms savivaldybėms bendrus atliekų naudojimo ar šalinimo įrenginius.
+2. Pagrindinis regioninių atliekų prevencijos ir tvarkymo planų tikslas – suderinti savivaldybių veiksmus organizuojant komunalinių atliekų tvarkymo sistemas ir steigiant kelioms savivaldybėms bendrus atliekų naudojimo ar šalinimo įrenginius.
 
-3. Regioniniai atliekų tvarkymo planai turi būti suderinti su regionų plėtros planais.
+3. Regioniniai atliekų prevencijos ir tvarkymo planai turi būti suderinti su regionų plėtros planais.
 
-4. Regioninius atliekų tvarkymo planus rengia ir tvirtina regionų plėtros tarybos.
+4. Regioninius atliekų prevencijos ir tvarkymo planus rengia ir tvirtina regionų plėtros tarybos.
 
-5. Komunalinių atliekų tvarkymo regiono regioninio atliekų tvarkymo plano rengimą koordinuoja ir jį tvirtina su komunalinių atliekų tvarkymo regiono teritorija sutampančio teritorijos aukštesniojo administracinio vieneto regiono plėtros taryba. Tuo atveju, kai komunalinių atliekų tvarkymo regionas nesutampa su teritorijos aukštesniojo administracinio vieneto ribomis, regioninį atliekų tvarkymo planą tvirtina teritorijos aukštesniojo administracinio vieneto, kuriame gyvena didžioji komunalinių atliekų tvarkymo regiono gyventojų dalis, regiono plėtros taryba savivaldybių, esančių tame komunalinių atliekų tvarkymo regione, pritarimu.
+5. Komunalinių atliekų tvarkymo regiono regioninio atliekų prevencijos ir tvarkymo plano rengimą koordinuoja ir jį tvirtina su komunalinių atliekų tvarkymo regiono teritorija sutampančio teritorijos aukštesniojo administracinio vieneto regiono plėtros taryba. Tuo atveju, kai komunalinių atliekų tvarkymo regionas nesutampa su teritorijos aukštesniojo administracinio vieneto ribomis, regioninį atliekų prevencijos ir tvarkymo planą tvirtina teritorijos aukštesniojo administracinio vieneto, kuriame gyvena didžioji komunalinių atliekų tvarkymo regiono gyventojų dalis, regiono plėtros taryba savivaldybių, esančių tame komunalinių atliekų tvarkymo regione, pritarimu.
 
-6. Regioniniuose atliekų tvarkymo planuose turi būti numatytos priemonės į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
+6. Regioniniuose atliekų prevencijos ir tvarkymo planuose turi būti numatytos priemonės į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
 
-7. Detalesnius regioninių atliekų tvarkymo planų reikalavimus nustato Aplinkos ministerija.
+7. Regioninių atliekų prevencijos ir tvarkymo planų reikalavimus nustato Aplinkos ministerija.
 
-8. Regioninių atliekų tvarkymo planų vykdymo laikotarpis turi sutapti su Valstybinio atliekų tvarkymo plano vykdymo laikotarpiu.
+8. Regioninių atliekų prevencijos ir tvarkymo planų vykdymo laikotarpis turi sutapti su Valstybinio atliekų prevencijos ir tvarkymo plano vykdymo laikotarpiu.
 
-9. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka regiono plėtros taryba teikia Aplinkos ministerijai informaciją apie jos patvirtinto regioninio atliekų tvarkymo plano priemonių, užtikrinančių valstybiniame strateginiame atliekų tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą.
+9. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka regiono plėtros taryba teikia Aplinkos ministerijai informaciją apie jos patvirtinto regioninio atliekų prevencijos ir tvarkymo plano priemonių, užtikrinančių Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą.
 
-Straipsnio pakeitimai:
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
-[Nr. XI-1981](../../pakeitimai/2012/XI-1981.md), 2012-04-19, Žin., 2012, Nr. 50-2445 (2012-04-28)
+28 straipsnis. Savivaldybių atliekų prevencijos ir tvarkymo planai
 
-28 straipsnis. Savivaldybių atliekų tvarkymo planai
+1. Savivaldybių atliekų prevencijos ir tvarkymo planuose turi būti nustatytos priemonės, užtikrinančios Valstybiniame atliekų prevencijos ir tvarkymo plane bei regioniniuose atliekų prevencijos ir tvarkymo planuose nustatytų užduočių įgyvendinimą.
 
-1. Savivaldybių atliekų tvarkymo planuose turi būti nustatytos priemonės, užtikrinančios valstybiniame strateginiame atliekų tvarkymo plane bei regioniniuose atliekų tvarkymo planuose nustatytų užduočių įgyvendinimą.
+2. Pagrindinis savivaldybių atliekų prevencijos ir tvarkymo planų tikslas – nustatyti komunalinių atliekų tvarkymo sistemų organizavimo priemones, kurios užtikrintų aplinkosaugos, techninius-ekonominius ir higienos reikalavimus atitinkančios komunalinių atliekų tvarkymo paslaugos pasiūlą visiems savivaldybės teritorijoje esantiems asmenims.
 
-2. Pagrindinis savivaldybių atliekų tvarkymo planų tikslas – nustatyti komunalinių atliekų tvarkymo sistemų organizavimo priemones, kurios užtikrintų aplinkosaugos, techninius-ekonominius ir higienos reikalavimus atitinkančios komunalinių atliekų tvarkymo paslaugos pasiūlą visiems savivaldybės teritorijoje esantiems asmenims.
+3. Savivaldybių atliekų prevencijos ir tvarkymo planus rengia savivaldybės ir tvirtina savivaldybių tarybos.
 
-3. Savivaldybių atliekų tvarkymo planus rengia savivaldybės ir tvirtina savivaldybių tarybos.
+4. Savivaldybių atliekų prevencijos ir tvarkymo planuose turi būti numatytos priemonės į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
 
-4. Savivaldybių atliekų tvarkymo planuose turi būti numatytos priemonės į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
+5. Detalesnius savivaldybių atliekų prevencijos ir tvarkymo planų reikalavimus nustato Aplinkos ministerija.
 
-5. Detalesnius savivaldybių atliekų tvarkymo planų reikalavimus nustato Aplinkos ministerija.
+6. Savivaldybių atliekų prevencijos ir tvarkymo planų vykdymo laikotarpis turi sutapti su Valstybinio atliekų prevencijos ir tvarkymo plano vykdymo laikotarpiu.
 
-6. Savivaldybių atliekų tvarkymo planų vykdymo laikotarpis turi sutapti su Valstybinio atliekų tvarkymo plano vykdymo laikotarpiu.
+7. Už patvirtintų savivaldybių atliekų prevencijos ir tvarkymo planų priemonių įgyvendinimą, už savivaldybės teritorijoje esančių komunalinių atliekų ir atliekų, kurių turėtojo nustatyti neįmanoma arba kuris neegzistuoja, sutvarkymo organizavimą atsakinga savivaldybės vykdomoji institucija.
 
-7. Už patvirtintų savivaldybių atliekų tvarkymo planų priemonių įgyvendinimą, už savivaldybės teritorijoje esančių komunalinių atliekų ir atliekų, kurių turėtojo nustatyti neįmanoma arba kuris neegzistuoja, sutvarkymo organizavimą atsakinga savivaldybės vykdomoji institucija.
+8. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka savivaldybė teikia Aplinkos apsaugos departamentui informaciją apie įstatymuose ir kituose teisės aktuose savivaldybėms nustatytų reikalavimų ir Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių vykdymą atliekų tvarkymo srityje.
 
-8. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka savivaldybė teikia Aplinkos apsaugos departamentui informaciją apie įstatymuose ir kituose teisės aktuose savivaldybėms nustatytų reikalavimų ir valstybiniame strateginiame atliekų tvarkymo plane nustatytų užduočių vykdymą atliekų tvarkymo srityje.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-773](../../pakeitimai/2017/XIII-773.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18827
-
-Straipsnio pakeitimai:
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
-[Nr. XI-1981](../../pakeitimai/2012/XI-1981.md), 2012-04-19, Žin., 2012, Nr. 50-2445 (2012-04-28)
-
-29 straipsnis. Neteko galios nuo 2011 m. gegužės 3 d.
-Straipsnio pakeitimai:
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
-
-291 straipsnis. Valstybinė atliekų prevencijos programa
-
-1. Siekiant užtikrinti atliekų prevencijos praktinį įgyvendinimą, turi būti parengta, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka derinama su suinteresuotomis institucijomis ir visuomene ir patvirtinta Valstybinė atliekų prevencijos programa.
-
-2. Valstybinėje atliekų prevencijos programoje turi būti:
-
-1) apibūdintos galiojančios atliekų prevencijos priemonės;
-
-2) nustatyti atliekų prevencijos tikslai;
-
-3) numatytos atliekų prevencijos priemonės;
-
-4) nustatyti konkretūs atliekų prevencijos priemonių kokybės ar kiekybės kriterijai.
-
-3. Valstybinė atliekų prevencijos programa turi būti įvertinama kas šešeri metai ir prireikus tikslinama.
-
-4. Valstybinę atliekų prevencijos programą rengia ir tvirtina Aplinkos ministerija.
-
-Įstatymas papildytas straipsniu:
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
+Skirsnio pakeitimai:
+[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
 
 septintasis skirsnis
 komunalinių atliekų tvarkymo sistemos
@@ -858,7 +823,9 @@ komunalinių atliekų tvarkymo sistemos
 
 4) registruoti komunalinių atliekų turėtojus;
 
-5) rinkti, analizuoti informaciją apie komunalinių atliekų tvarkymą savivaldybės ir (ar) atliekų tvarkymo regiono teritorijoje, regiono plėtros tarybos patvirtinto regioninio ir savivaldybės tarybos patvirtinto savivaldybės atliekų tvarkymo planų priemonių, užtikrinančių valstybiniame strateginiame atliekų tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą;
+5) rinkti, analizuoti informaciją apie komunalinių atliekų tvarkymą savivaldybės ir (ar) atliekų tvarkymo regiono teritorijoje, regiono plėtros tarybos patvirtinto regioninio ir savivaldybės tarybos patvirtinto savivaldybės atliekų prevencijos ir tvarkymo planų priemonių, užtikrinančių Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
 
 6) teikti pasiūlymus regiono plėtros tarybai ir savivaldybės tarybai dėl komunalinių atliekų tvarkymo sistemos tobulinimo ir plėtojimo;
 
@@ -906,7 +873,9 @@ Straipsnio dalies pakeitimai:
 
 16. Siekdamos užtikrinti geros kokybės ir prieinamų komunalinių atliekų tvarkymo paslaugų teikimą visiems savivaldybės teritorijos gyventojams, organizuodamos komunalinių atliekų sraute susidarančių elektros ir elektroninės įrangos ir pakuočių atliekų tvarkymą, savivaldybės (arba savivaldybių įsteigti juridiniai asmenys, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) privalo su gamintojais ir importuotojais, jų įsteigtomis organizacijomis sudaryti šio Įstatymo 342, 343 straipsniuose ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnyje nurodytas gaminių ir pakuočių atliekų tvarkymo organizavimo sutartis. Komunalinių atliekų sraute susidarančių elektros ir elektroninės įrangos ir pakuočių atliekų surinkėjus savivaldybės turi išrinkti Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka.
 
-17. Savivaldybės privalo įgyvendinti valstybiniame strateginiame atliekų tvarkymo plane joms nustatytas užduotis šiame plane nustatytais terminais ir užtikrinant plane numatytus minimalius reikalavimus:
+17. Savivaldybės privalo įgyvendinti Valstybiniame atliekų prevencijos ir tvarkymo plane joms nustatytas užduotis šiame plane nustatytais terminais ir užtikrinant plane numatytus minimalius reikalavimus:
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
 
 1) užtikrinti, kad komunalinių atliekų tvarkymo paslauga būtų visuotinė, geros kokybės, prieinama (įperkama) ir atitiktų aplinkosaugos, techninius-ekonominius ir visuomenės sveikatos saugos reikalavimus;
 
@@ -1011,7 +980,9 @@ Straipsnio pakeitimai:
 
 31 straipsnis. Savivaldybių atliekų tvarkymo taisyklės
 
-1. Savivaldybių tarybos turi patvirtinti taisykles, reglamentuojančias savivaldybės komunalinių atliekų tvarkymo sistemos organizavimą, komunalinių atliekų tvarkymo paslaugų teikimą ir užtikrinančias, kad šios paslaugos atitiktų aplinkosaugos, techninius-ekonominius, higienos reikalavimus ir savivaldybių bei regioninių atliekų tvarkymo planų įgyvendinimą nustatančias komunalinių atliekų tvarkymo sąlygas.
+1. Savivaldybių tarybos turi patvirtinti taisykles, reglamentuojančias savivaldybės komunalinių atliekų tvarkymo sistemos organizavimą, komunalinių atliekų tvarkymo paslaugų teikimą ir užtikrinančias, kad šios paslaugos atitiktų aplinkosaugos, techninius-ekonominius, higienos reikalavimus ir savivaldybių bei regioninių atliekų prevencijos ir tvarkymo planų įgyvendinimą nustatančias komunalinių atliekų tvarkymo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
 
 2. Kaip vykdomi savivaldybių atliekų tvarkymo taisyklėse nustatyti reikalavimai, kontroliuoja savivaldybių institucijos.
 
