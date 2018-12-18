@@ -363,7 +363,9 @@ TREČIASIS SKIRSNIS
 
 4) investicijų apimtys, finansavimo poreikis ir finansavimo šaltiniai į šilumos ūkio plėtrą ir modernizavimą;
 
-5) šilumos ūkio plėtros ir modernizavimo priemonių ir sprendinių įgyvendinimo būdai, formos (savivaldybės ar jos kontroliuojamos įmonės vykdomi projektai, investicijos viešojo ir privataus sektoriaus partnerystės ir (ar) koncesijų pagrindais, konkursai, investicijos, atliekamos privačia iniciatyva, ar kiti būdai), planas, grafikas ir terminai;
+5) šilumos ūkio plėtros ir modernizavimo priemonių ir sprendinių įgyvendinimo būdai, formos (savivaldybės ar jos valdomos įmonės vykdomi projektai, investicijos viešojo ir privataus sektoriaus partnerystės ir (ar) koncesijų pagrindais, konkursai, investicijos, atliekamos privačia iniciatyva, ar kiti būdai), planas, grafikas ir terminai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1168](../../pakeitimai/2018/XIII-1168.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08641
 
 6) savivaldybėms ar jų įmonėms nuosavybės arba patikėjimo teise priklausanti infrastruktūra ir turtas, kuris savivaldybės tarybos sprendimu, o tokio sprendimo nepriėmus per nustatytą terminą, – atskiru įstatymu turi būti perduotas valstybės nuosavybėn, siekiant užtikrinti numatytų šilumos ūkio plėtros ir modernizavimo priemonių bei sprendinių tinkamą įgyvendinimą;
 
@@ -864,10 +866,13 @@ Straipsnio dalies pakeitimai:
 
 2. Šilumos ir (ar) karšto vandens kainos grindžiamos tiekėjo būtinomis (valstybės normuojamomis) šilumos ar karšto vandens ruošimo (pirkimo), perdavimo, įvadinių atsiskaitomųjų šilumos ir (ar) karšto vandens apskaitos prietaisų įrengimo, priežiūros ir patikros, sąskaitų (mokėjimo pranešimų) už šilumą ir (ar) karštą vandenį parengimo ir pateikimo vartotojams bei apskaitos sąnaudomis. Turto nuomos mokesčiai ir kitos sąnaudos, nesusiję su šilumos ir (ar) karšto vandens tiekimo veikla, negali būti įtraukiami į šilumos ar karšto vandens kainas. Į šilumos ar karšto vandens kainas negali būti įtraukiamos jokios sąnaudos, susijusios su pastatų vidaus šildymo (įskaitant ir šilumos punktus) ir karšto vandens sistemomis. Apyvartinių taršos leidimų prekybos pajamos ar sąnaudos įvertinamos skaičiuojant šilumos kainas Šilumos kainų nustatymo metodikoje nustatyta tvarka.
 
-3. Į šilumos ir (ar) karšto vandens kainą įtraukiant pagrįstas sąnaudas už kurą, privalo būti įvertinama, ar energetikos įmonė laikėsi Energijos išteklių rinkos įstatyme numatytų įpareigojimų. Kai kuro, naudojamo šilumos ir (ar) karšto vandens gamybai, įsigijimas buvo vykdomas ne per energijos išteklių biržą, pagrįstomis sąnaudomis pripažįstama ir į šilumos ir (ar) karšto vandens kainos kintamąją dedamąją gali būti įtraukiamos įmonės biokuro įsigijimo sąnaudos, neviršijančios vidutinės biokuro kainos arba vidutinės biokuro biržos kainos. Vidutinę biokuro kainą ir vidutinę biokuro biržos kainą, vadovaudamasi savo nustatyta tvarka, nustato Valstybinė kainų ir energetikos kontrolės komisija.
+3. Į šilumos ir (ar) karšto vandens kainą įtraukiant pagrįstas sąnaudas už kurą, privalo būti įvertinama, ar energetikos įmonė laikėsi Energijos išteklių rinkos įstatyme numatytų įpareigojimų. Kai kuro, naudojamo šilumos ir (ar) karšto vandens gamybai, įsigijimas buvo vykdomas ne per energijos išteklių biržą ir (ar) gamtinių dujų biržą, pagrįstomis sąnaudomis pripažįstama ir į šilumos ir (ar) karšto vandens kainos kintamąją dedamąją gali būti įtraukiamos įmonės biokuro ir gamtinių dujų įsigijimo sąnaudos, neviršijančios vidutinės biokuro kainos arba vidutinės biokuro biržos kainos, arba vidutinės gamtinių dujų biržos kainos. Vidutinę biokuro kainą, vidutinę biokuro biržos kainą ir vidutinę gamtinių dujų biržos kainą, vadovaudamasi savo nustatyta tvarka, nustato Valstybinė kainų ir energetikos kontrolės komisija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1784](../../pakeitimai/2018/XIII-1168.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21229
 
-4. Šio straipsnio 3 dalyje nurodytas kuro, naudojamo šilumos ir (ar) karšto vandens gamybai, sąnaudų įtraukimo į šilumos ir (ar) karšto vandens kainą ribojimas pagal vidutinę biokuro biržos kainą nėra taikomas tais atvejais, kai energijos išteklių biržoje dėl objektyvių priežasčių nebuvo galima įsigyti reikalingo atitinkamos biokuro rūšies kiekio ar jo dalies.
-Pastaba. 3 ir 4 dalių nuostatos, susijusios su vidutinės biokuro kainos taikymu, galioja nuo 2014 m. sausio 1 d. iki 2016 m. sausio 1 d. Nuo 2016 m. sausio 1 d. galioja 3 ir 4 dalių nuostatos, susijusios su vidutinės biokuro biržos kainos taikymu (Įstatymas Nr. XII-492).
+4. Šio straipsnio 3 dalyje nurodytas kuro, naudojamo šilumos ir (ar) karšto vandens gamybai, sąnaudų įtraukimo į šilumos ir (ar) karšto vandens kainą ribojimas pagal vidutinę biokuro biržos kainą ir (ar) gamtinių dujų biržos kainą nėra taikomas tais atvejais, kai energijos išteklių biržoje dėl objektyvių priežasčių nebuvo galima įsigyti reikalingo atitinkamos biokuro rūšies kiekio ar jo dalies ir (ar) gamtinių dujų biržoje nebuvo galima įsigyti reikalingo gamtinių dujų kiekio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1784](../../pakeitimai/2018/XIII-1168.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21229
 
 5. Šilumos kainos, atsižvelgiant į patiriamas sąnaudas, gali būti diferencijuojamos pagal šilumos tiekimo sistemas, vartotojų grupes, šilumos pirkimo–pardavimo vietą, tiekimo–vartojimo ribą, šilumos vartojimo mastą, šilumnešius ir jų kokybę, tiekimo patikimumą, vartojimo sezoniškumą, periodiškumą ir apskaitos būdus. Diferencijuojant kainas, kryžminis subsidijavimas tarp vartotojų grupių yra draudžiamas.
 
@@ -971,7 +976,10 @@ Straipsnio dalies pakeitimai:
 
 5. Valdymo perdavimo sutartyje nurodomas valdymą perėmusio subjekto investicijų į turtą, kurio valdymas buvo perduotas, dydis per valdymo laikotarpį. Jis yra apskaičiuojamas kaip šio turto vertės padidėjimas per valdymo laikotarpį, pridedant sutartimi perduotus su šiuo turtu susijusius finansinius įsipareigojimus, kuriuos pagal šią sutartį turėjo apmokėti valdymą perėmęs subjektas, ir neatsižvelgiant į turto vertės padidėjimą dėl jo indeksavimo valdymo perdavimo laikotarpiu.
 
-6. Reorganizuojant ar privatizuojant savivaldybių kontroliuojamus šilumos tiekėjus, savivaldybės užtikrina, kad jų kontroliuojamoms įmonėms nuosavybės teise priklausytų šilumos perdavimo tinklai, kuriais realizuojama ne mažiau kaip 10 GWh per metus šilumos ir ne mažiau kaip 30 procentų šilumos vartotojų poreikiams patenkinti reikalingų šilumos gamybos pajėgumų kiekviename tinkle, įskaitant reikalingą šiluminės galios rezervą.
+6. Reorganizuojant savivaldybių valdomus šilumos tiekėjus ar privatizuojant dalį savivaldybių valdomų šilumos tiekėjų akcijų, savivaldybės užtikrina, kad jų valdomoms įmonėms nuosavybės teise priklausytų šilumos perdavimo tinklai, kuriais realizuojama ne mažiau kaip 10 GWh per metus šilumos ir ne mažiau kaip 30 procentų šilumos vartotojų poreikiams patenkinti reikalingų šilumos gamybos pajėgumų kiekviename tinkle, įskaitant reikalingą šiluminės galios rezervą, ir išlaiko nuosavybės teisę į savivaldybių valdomų šilumos tiekėjų akcijas, suteikiančias daugiau kaip 2/3 balsų visuotiniame akcininkų susirinkime.
+TAR pastaba. 6 dalies nuostatos, kad savivaldybės išlaiko nuosavybės teisę į savivaldybių valdomų šilumos tiekėjų akcijas, suteikiančias daugiau kaip 2/3 balsų visuotiniame akcininkų susirinkime, taikomos po įstatymo Nr. XIII-1168 įsigaliojimo (2019-01-01) reorganizuojant savivaldybių valdomus šilumos tiekėjus ar privatizuojant dalį savivaldybių valdomų šilumos tiekėjų akcijų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1168](../../pakeitimai/2018/XIII-1168.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08641
 
 Straipsnio pakeitimai:
 [Nr. XI-592](../../pakeitimai/2009/XI-592.md), 2009-12-21, Žin., 2010, Nr. 1-6 (2010-01-05)
@@ -1112,3 +1120,18 @@ Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 37 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
 Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2, 10, 20, 32 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1168](../../pakeitimai/2018/XIII-1168.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08641
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 7 ir 37 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1628](../../pakeitimai/2018/XIII-1168.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18861
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 30 ir 34 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1784](../../pakeitimai/2018/XIII-1168.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21229
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 32 straipsnio pakeitimo įstatymas
