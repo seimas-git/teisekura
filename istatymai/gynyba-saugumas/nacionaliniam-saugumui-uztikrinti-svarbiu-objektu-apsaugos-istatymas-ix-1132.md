@@ -464,17 +464,37 @@ antros kategorijos nacionaliniam saugumui užtikrinti svarbių įmonių SĄRAŠA
 
 12. Akcinė bendrovė „Lietuvos geležinkeliai“.
 
-13. Akcinė bendrovė Giraitės ginkluotės gamykla.
+13. Viešosios geležinkelių infrastruktūros valdytojas, nurodytas Lietuvos Respublikos geležinkelių transporto kodekse.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
 
-14. Akcinė bendrovė „Jonavos grūdai“.
+14. Lietuvos Respublikos geležinkelių transporto kodekse nurodytos geležinkelio įmonės (vežėjai), kurioms (kuriems) suteikiama išimtinė teisė gauti minimalųjį prieigos prie viešosios geležinkelių infrastruktūros paketą teikiant tranzito geležinkelių transportu paslaugas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
 
-15. Akcinė bendrovė Lietuvos radijo ir televizijos centras.
+15. Akcinė bendrovė Giraitės ginkluotės gamykla.
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
 
-16. Akcinė bendrovė Lietuvos paštas.
+16. Akcinė bendrovė „Jonavos grūdai“.
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
 
-17. UAB „Geoterma“.
+17. Akcinė bendrovė Lietuvos radijo ir televizijos centras.
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
 
-18. AB „Detonas“.
+18. Akcinė bendrovė Lietuvos paštas.
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
+
+19. UAB „Geoterma“.
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
+
+20. AB „Detonas“.
+Punkto numeracijos pakeitimas:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -506,7 +526,9 @@ b) tarptautiniuose Vilniaus, Kauno, Palangos oro uostuose ir tarptautiniame Šia
 
 c) valstybinės reikšmės automobilių keliai;
 
-d) viešoji geležinkelių infrastruktūra ir kiti įrenginiai ir turtas, reikalingi sklandžiam geležinkelių transporto eismui užtikrinti;
+d) viešoji geležinkelių infrastruktūra, Lietuvos valstybei nuosavybės teise priklausantys geležinkelių paslaugų įrenginiai ir kiti įrenginiai bei turtas, reikalingi sklandžiam geležinkelių transporto eismui užtikrinti;
+Papunkčio pakeitimai:
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
 
 e) Klaipėdos valstybinio jūrų uosto hidrotechniniai įrenginiai, krantinės, navigacijos keliai ir kanalai, navigaciniai įrenginiai ir kiti infrastruktūros objektai;
 
@@ -620,3 +642,8 @@ Lietuvos Respublikos strateginę reikšmę nacionaliniam saugumui turinčių įm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1453](../../pakeitimai/2018/XIII-1453.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11765
 Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 1 priedo pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1859](../../pakeitimai/2018/XIII-1859.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00219
+Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. XIII-992 2 ir 4 priedų pakeitimo įstatymas
