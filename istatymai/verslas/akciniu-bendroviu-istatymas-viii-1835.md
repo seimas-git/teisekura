@@ -25,9 +25,14 @@ Pakeistas straipsnio pavadinimas:
 Papildyta straipsnio dalimi:
 [Nr. XII-2062](../../pakeitimai/2015/XII-2062.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19173
 
-4. Įstatymo nuostatos yra suderintos su šio Įstatymo priede pateiktais Europos Sąjungos teisės aktais.
+4. Šis Įstatymas kolektyvinio investavimo subjektams, veikiantiems pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą, Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymą ir Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, taikomas tiek, kiek šie įstatymai nenustato kitaip.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1883](../../pakeitimai/2018/XIII-1883.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00239
+
+5. Įstatymo nuostatos yra suderintos su šio Įstatymo priede pateiktais Europos Sąjungos teisės aktais.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2062](../../pakeitimai/2015/XII-2062.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19173
+[Nr. XIII-1883](../../pakeitimai/2018/XIII-1883.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00239
 
 Straipsnio pakeitimai:
 [Nr. X-715](../../pakeitimai/2006/X-715.md), 2006-06-22, Žin., 2006, Nr. 77-2964 (2006-07-14)
@@ -3436,3 +3441,8 @@ Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 papildymo 37-1 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-849](../../pakeitimai/2017/XIII-849.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20332
 Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 41-1 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1883](../../pakeitimai/2018/XIII-1883.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00239
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 1 straipsnio pakeitimo įstatymas
