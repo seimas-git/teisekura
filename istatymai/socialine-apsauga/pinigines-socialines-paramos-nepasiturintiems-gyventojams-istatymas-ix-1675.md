@@ -100,6 +100,8 @@ Straipsnio pakeitimai:
 
 4. Seimui priėmus įstatymus arba Vyriausybei priėmus nutarimus vykdant įstatymus, dėl kurių keičiasi valstybės biudžeto ir (ar) savivaldybių biudžetų einamųjų biudžetinių metų įsipareigojimai dėl piniginės socialinės paramos teikimo, taip pat ekonomikos krizės šalyje atveju ar kai yra regioniniai socialinės ekonominės raidos pokyčiai savivaldybėse ir (ar) padidėja energijos ir (ar) kuro (žaliavos), naudojamų būstui šildyti ar karštam vandeniui ruošti, kainos rinkoje, savivaldybių vykdomosios institucijos teisės aktų nustatyta tvarka patikslina lėšų poreikį piniginei socialinei paramai finansuoti. Jeigu nepakanka pagal šio straipsnio 3 dalį skirtų lėšų piniginei socialinei paramai teikti, papildoma lėšų suma piniginei socialinei paramai finansuoti savivaldybėms skiriama iš valstybės biudžeto.
 
+5. Nepanaudotos savivaldybių biudžetų lėšos piniginei socialinei paramai skaičiuoti ir mokėti savivaldybės tarybos nustatyta tvarka naudojamos šioms socialinės apsaugos sritims ir šios dalies 12 punkte nurodytai sričiai finansuoti:
+Pirmosios pastraipos redakcija nuo 2020-01-01:
 5. Nepanaudotos savivaldybių biudžetų lėšos piniginei socialinei paramai skaičiuoti ir mokėti savivaldybės tarybos nustatyta tvarka naudojamos šioms socialinės apsaugos sritims finansuoti:
 
 1) socialinę riziką patiriančių asmenų (šeimų) socialinės reabilitacijos ir integracijos priemonėms įgyvendinti;
@@ -122,7 +124,14 @@ Straipsnio pakeitimai:
 
 10) socialinių paslaugų srities darbuotojų darbo sąlygoms gerinti ir darbo užmokesčiui didinti;
 
-11) savivaldybės administracijoje dirbančių socialinių išmokų specialistų darbo užmokesčiui didinti.
+11) savivaldybės administracijoje dirbančių socialinių išmokų specialistų darbo užmokesčiui didinti;
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1831](../../pakeitimai/2018/XIII-1403.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21851
+
+6. Nepanaudotos savivaldybių biudžetų lėšos piniginei socialinei paramai skaičiuoti ir mokėti pirmiausia naudojamos šio straipsnio 5 dalies 10 ir 11 punktuose nurodytoms sritims finansuoti skiriant ne mažiau kaip 20 procentų šių lėšų.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1732](../../pakeitimai/2018/XIII-1403.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20702
 
 Straipsnio pakeitimai:
 [Nr. XII-1366](../../pakeitimai/2014/XII-1145.md), 2014-12-02, paskelbta TAR 2014-12-12, i. k. 2014-19552
@@ -284,7 +293,7 @@ Straipsnio pakeitimai:
 
 10 straipsnis. Socialinės pašalpos papildomo skyrimo ir socialinės pašalpos mažinimo pagrindai
 
-1. Bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui papildomai skiriama socialinė pašalpa, kurios dydis lygus 50 procentų socialinės pašalpos, mokėtos per praėjusius 6 mėnesius iki įsidarbinimo, vidutinio dydžio, už kiekvieną pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu dirbtą mėnesį, bet ne ilgiau kaip 6 mėnesius, jeigu vienas gyvenantis asmuo arba bendrai gyvenantys asmenys atitinka visas šias sąlygas:
+1. Bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui papildomai skiriama socialinė pašalpa, kurios dydis lygus 50 procentų socialinės pašalpos, mokėtos per praėjusius 6 mėnesius iki įsidarbinimo, vidutinio dydžio, už kiekvieną pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu dirbtą mėnesį, bet ne ilgiau kaip 12 mėnesių, jeigu vienas gyvenantis asmuo arba bendrai gyvenantys asmenys atitinka visas šias sąlygas:
 
 1) vienas gyvenantis asmuo arba bent vienas iš bendrai gyvenančių asmenų įsidarbina ir dirba (dirbo) šio įstatymo 8 straipsnio 1 dalies 1 punkte nustatytą darbo laiko trukmę ir jam darbo užmokesčio apskaičiuojama ne mažiau už minimaliąją mėnesinę algą arba minimalųjį valandinį atlygį proporcingai dirbtam laikui arba atliktam darbui, bet ne daugiau už dvi minimaliąsias mėnesines algas ar du minimaliuosius valandinius atlygius proporcingai dirbtam laikui arba atliktam darbui;
 
@@ -294,7 +303,18 @@ Straipsnio pakeitimai:
 
 4) vienas gyvenantis asmuo ar kiekvienas vyresnis kaip 18 metų bendrai gyvenantis asmuo arba vaikas (įvaikis) nuo 16 iki 18 metų atitinka bent vieną iš šio įstatymo 8 straipsnyje nurodytų sąlygų, kurioms esant bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į piniginę socialinę paramą;
 
-5) prašymas-paraiška skirti papildomą socialinės pašalpos dalį įsidarbinus pateiktas ne vėliau kaip per 6 mėnesius nuo įsidarbinimo.
+5) prašymas-paraiška skirti papildomą socialinės pašalpos dalį įsidarbinus pateiktas ne vėliau kaip per 12 mėnesių nuo įsidarbinimo.
+
+11. Papildomai socialinė pašalpa skiriama ir mokama už kiekvieną pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu dirbtą mėnesį, bet ne ilgiau kaip už 12 dirbtų mėnesių, ir jos dydis bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui sudaro:
+
+1) pirmą–trečią papildomai mokamos socialinės pašalpos mokėjimo mėnesį – 100 procentų socialinės pašalpos, mokėtos per praėjusius 6 mėnesius iki įsidarbinimo, vidutinio dydžio;
+
+2) ketvirtą–šeštą papildomai mokamos socialinės pašalpos mokėjimo mėnesį – 80 procentų socialinės pašalpos, mokėtos per praėjusius 6 mėnesius iki įsidarbinimo, vidutinio dydžio;
+
+3) šeštą–dvyliktą papildomai mokamos socialinės pašalpos mokėjimo mėnesį – 50 procentų socialinės pašalpos, mokėtos per praėjusius 6 mėnesius iki įsidarbinimo, vidutinio dydžio.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
 
 2. Darbingo amžiaus darbingiems, bet nedirbantiems (taip pat savarankiškai nedirbantiems) asmenims (išskyrus šio straipsnio 3 dalyje nurodytus atvejus) socialinės pašalpos, apskaičiuotos pagal šio įstatymo 9 straipsnį, dydis yra mažinamas:
 
@@ -308,7 +328,7 @@ Straipsnio pakeitimai:
 
 5) gavusiems socialinę pašalpą ilgiau kaip 60 mėnesių šios dalies 4 punkte nustatyto dydžio socialinė pašalpa skiriama nepinigine forma tol, kol šioje dalyje nurodyti asmenys nedirbs (taip pat savarankiškai nedirbs) arba nedalyvaus savivaldybės administracijos organizuojamoje visuomenei naudingoje veikloje 12 mėnesių per paskutinius 24 mėnesius.
 
-3. Darbingo amžiaus darbingiems, bet nedirbantiems (taip pat savarankiškai nedirbantiems) asmenims socialinės pašalpos dydis nemažinamas, jeigu yra bent vienas iš šių atvejų, kai jie:
+3. Darbingo amžiaus darbingiems, bet nedirbantiems (taip pat savarankiškai nedirbantiems) asmenims socialinės pašalpos dydis nemažinimas, jeigu yra bent vienas iš šių atvejų, kai jie:
 
 1) nedirba dėl priežasčių, nurodytų šio įstatymo 8 straipsnio 1 dalies 2, 3, 5, 6, 7, 8, 9, 10 ir 11 punktuose;
 
@@ -452,10 +472,11 @@ Straipsnio punkto pakeitimai:
 
 2) autorinis atlyginimas, pajamos, gautos iš sporto veiklos, atlikėjo veiklos;
 
-3) pensijos ir (ar) pensijų išmokos (išskyrus senatvės ir netekto darbingumo (invalidumo) pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės ir netekto darbingumo (invalidumo) pensijų kompensavimo įstatymą, taip pat senatvės ir valstybinių pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės pensijų ir valstybinių pensijų, sumažintų dėl draudžiamųjų pajamų turėjimo, kompensavimo įstatymą), šalpos išmokos;
+3) pensijos, socialinio draudimo senatvės arba netekto darbingumo (invalidumo) pensijų priemokos (toliau – pensijos priemoka) ir (ar) pensijų išmokos (išskyrus senatvės ir netekto darbingumo (invalidumo) pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės ir netekto darbingumo (invalidumo) pensijų kompensavimo įstatymą, taip pat senatvės ir valstybinių pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės pensijų ir valstybinių pensijų, sumažintų dėl draudžiamųjų pajamų turėjimo, kompensavimo įstatymą), šalpos išmokos;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1853](../../pakeitimai/2015/XII-1853.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10599
 [Nr. XII-2519](../../pakeitimai/2016/XII-2124.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20653
+[Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
 
 4) dividendai;
 
@@ -463,7 +484,9 @@ Straipsnio punkto pakeitimai:
 
 6) individualios įmonės savininko pajamos, gautos iš šios įmonės apmokestinto pelno, ir (ar) mažosios bendrijos narių, tikrosios ūkinės bendrijos ar komanditinės ūkinės bendrijos tikrųjų narių pajamos ir iš šių įmonių asmeniniams poreikiams gautos lėšų sumos;
 
-7) individualios veiklos pajamos, įskaitant pajamas, gautas verčiantis veikla pagal verslo liudijimą ir individualios veiklos vykdymo pažymą;
+7) individualios veiklos pajamos, įskaitant pajamas, gautas verčiantis veikla pagal verslo liudijimą ir individualios veiklos vykdymo pažymą (išskyrus asmenų iki 18 metų pajamas);
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1733](../../pakeitimai/2018/XIII-1403.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20995
 
 8) pajamos iš žemės ūkio veiklos (išskyrus pajamas iš žemės ūkio naudmenų, kurių bendras plotas neviršija 3 hektarų) ir pajamų dalis, gauta teikiant žemės ūkio ir miškininkystės paslaugas pagal žemės ūkio ir miškininkystės paslaugų kvitą, kai šių paslaugų teikimą nustato Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymas (toliau – Žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymas), viršijanti 1 750 eurų per einamuosius kalendorinius metus;
 Straipsnio punkto pakeitimai:
@@ -511,7 +534,7 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
 
-2. Apskaičiuojant šio straipsnio 1 dalyje nurodytas vidutines mėnesio pajamas, į bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamas neįskaitoma šio straipsnio 1 dalies 1 punkte nurodytų pajamų dalis:
+2. Apskaičiuojant šio straipsnio 1 dalyje nurodytas vidutines mėnesio pajamas, į bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamas neįskaitoma šio straipsnio 1 dalies 1 ir 7 punktuose nurodytų pajamų dalis:
 
 1) 15 procentų – bendrai gyvenantiems asmenims, neauginantiems vaikų (įvaikių), arba vienam gyvenančiam asmeniui;
 
@@ -523,12 +546,14 @@ Straipsnio punkto pakeitimai:
 
 5) 35 procentai – asmenims, vieniems auginantiems tris ar daugiau vaikų (įvaikių).
 
-Papildyta straipsnio dalimi:
-[Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1733](../../pakeitimai/2018/XIII-1403.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20995
 
-3. Nustatant šio straipsnio 1 dalies 1 punkte nurodytų neįskaitomų pajamų dalį, vyresni kaip 18 metų pilnamečiai vaikai (įvaikiai) įskaitomi į bendrai gyvenančių asmenų sudėtį pagal šio įstatymo 2 straipsnio 2 dalį.
+3. Nustatant šio straipsnio 1 dalies 1 ir 7 punktuose nurodytų neįskaitomų pajamų dalį, vyresni kaip 18 metų vaikai (įvaikiai) įskaitomi į bendrai gyvenančių asmenų sudėtį pagal šio įstatymo 2 straipsnio 2 dalį.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1733](../../pakeitimai/2018/XIII-1403.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20995
 
 4. Jeigu iš šio straipsnio 1 dalyje nurodytų pajamų yra išskaičiuojamas gyventojų pajamų mokestis, valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokos, šios pajamos įskaitomos išskaičiavus gyventojų pajamų mokestį, valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokas.
 Straipsnio dalies numeracijos pakeitimas:
@@ -550,18 +575,19 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
 [Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
 
-8. Darbo užmokestis, užmokestis už prastovas ne dėl darbuotojo kaltės, užmokestis už kasmetines atostogas, pensijos, pensijų išmokos, šalpos išmokos, kas mėnesį gaunamos išmokos ir (ar) pašalpos, ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, statutiniams valstybės tarnautojams (pareigūnams) ir krašto apsaugos sistemos kariams laikinojo nedarbingumo, nėštumo ir gimdymo atostogų, tėvystės atostogų ar atostogų vaikui prižiūrėti laikotarpiais išmokėtos išmokos, taip pat kitos kas mėnesį gaunamos pajamos įskaitomos į pajamas tų mėnesių, už kuriuos jos paskirtos, išskyrus šio straipsnio 9 dalyje numatytą atvejį.
+8. Darbo užmokestis, užmokestis už prastovas ne dėl darbuotojo kaltės, užmokestis už kasmetines atostogas, pensijos, pensijos priemokos, pensijų išmokos, šalpos išmokos, kas mėnesį gaunamos išmokos ir (ar) pašalpos, ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, statutiniams valstybės tarnautojams (pareigūnams) ir krašto apsaugos sistemos kariams laikinojo nedarbingumo, nėštumo ir gimdymo atostogų, tėvystės atostogų ar atostogų vaikui prižiūrėti laikotarpiais išmokėtos išmokos, taip pat kitos kas mėnesį gaunamos pajamos įskaitomos į pajamas tų mėnesių, už kuriuos jos paskirtos, išskyrus šio straipsnio 9 dalyje numatytą atvejį.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2519](../../pakeitimai/2016/XII-2124.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20653
 [Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
 
-9. Darbo užmokestis, užmokestis už prastovas ne dėl darbuotojo kaltės, užmokestis už kasmetines atostogas, pensijos, pensijų išmokos, šalpos išmokos, kas mėnesį gaunamos išmokos ir (ar) pašalpos, ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, statutiniams valstybės tarnautojams (pareigūnams) ir krašto apsaugos sistemos kariams laikinojo nedarbingumo, nėštumo ir gimdymo atostogų, tėvystės atostogų ar atostogų vaikui prižiūrėti laikotarpiais išmokėtos išmokos, taip pat kitos kas mėnesį gaunamos pajamos, kurios buvo išmokėtos ne mažiau kaip vieną mėnesį pavėluotai, taip pat vienkartinės bei už du ar daugiau mėnesių iš karto išmokėtos kas mėnesį gaunamos pajamos ir piniginės lėšos, gautos vaikui (įvaikiui) išlaikyti (alimentai), išmokos, mokamos pagal Lietuvos Respublikos vaikų išlaikymo išmokų įstatymą, įskaitomos į pajamas tų mėnesių, kuriais jos buvo išmokėtos.
+9. Darbo užmokestis, užmokestis už prastovas ne dėl darbuotojo kaltės, užmokestis už kasmetines atostogas, pensijos, pensijos priemokos, pensijų išmokos, šalpos išmokos, kas mėnesį gaunamos išmokos ir (ar) pašalpos, ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, statutiniams valstybės tarnautojams (pareigūnams) ir krašto apsaugos sistemos kariams laikinojo nedarbingumo, nėštumo ir gimdymo atostogų, tėvystės atostogų ar atostogų vaikui prižiūrėti laikotarpiais išmokėtos išmokos, taip pat kitos kas mėnesį gaunamos pajamos, kurios buvo išmokėtos ne mažiau kaip vieną mėnesį pavėluotai, taip pat vienkartinės bei už du ar daugiau mėnesių iš karto išmokėtos kas mėnesį gaunamos pajamos ir piniginės lėšos, gautos vaikui (įvaikiui) išlaikyti (alimentai), išmokos, mokamos pagal Lietuvos Respublikos vaikų išlaikymo išmokų įstatymą, įskaitomos į pajamas tų mėnesių, kuriais jos buvo išmokėtos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1366](../../pakeitimai/2014/XII-1145.md), 2014-12-02, paskelbta TAR 2014-12-12, i. k. 2014-19552
 [Nr. XII-2519](../../pakeitimai/2016/XII-2124.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20653
 [Nr. XIII-651](../../pakeitimai/2017/XIII-651.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16001
+[Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
 [Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
