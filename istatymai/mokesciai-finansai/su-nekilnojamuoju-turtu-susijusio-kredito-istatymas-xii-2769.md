@@ -341,7 +341,10 @@ Straipsnio dalies pakeitimai:
 
 9. Jeigu kredito sutarties šalys, sudariusios kredito sutartį, susitaria pakeisti bendrą kredito sumą, prieš kiekvieną didesnį bendros kredito sumos padidinimą kredito davėjas atnaujina turimą informaciją apie kredito gavėją ir, remdamasis atnaujinta informacija, iš naujo atlieka išsamų kredito gavėjo kreditingumo vertinimą, išskyrus atvejus, kai toks papildomas kreditas buvo numatytas kredito sutartyje ir į jį atsižvelgta atliekant pradinį kredito gavėjo kreditingumo vertinimą.
 
-10. Kai kredito įmokos mokamos pavėluotai, netesybos kredito gavėjui netaikomos, jeigu kredito davėjas ne dėl kredito gavėjo kaltės netinkamai įvertino kredito gavėjo kreditingumą.
+10. Finansinių įsipareigojimų pagal kredito sutartį nevykdymo atvejais netesybos kredito gavėjui netaikomos, jeigu kredito davėjas ne dėl kredito gavėjo kaltės netinkamai įvertino kredito gavėjo kreditingumą.
+TAR pastaba. 10 dalis taikoma nuo 2019 m. gegužės 1 d. sudarytoms kredito sutartims.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
 
 11. Priežiūros institucija detalizuoja kredito gavėjo kreditingumo vertinimo ir atsakingojo skolinimo reikalavimus.
 
@@ -420,7 +423,10 @@ Straipsnio punkto pakeitimai:
 
 9) kredito įmokų dydis, jų skaičius ir mokėjimo periodiškumas, kredito įmokų paskirstymo, padengiant mokėtinas pagal kredito sutartį sumas, tvarka;
 
-10) pavėluoto kredito įmokų mokėjimo atvejais mokamos netesybos ir jų apskaičiavimo tvarka;
+10) finansinių įsipareigojimų pagal kredito sutartį nevykdymo atvejais mokamos netesybos ir jų apskaičiavimo tvarka;
+TAR pastaba. 10 punktas taikomas nuo 2019 m. gegužės 1 d. sudarytoms kredito sutartims.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
 
 11) kredito davėjo taikomi įkainiai, susiję su kredito sutarties vykdymu, keitimu, nutraukimu, jų dydis arba apskaičiavimo tvarka, arba aiški nuoroda, kur kredito gavėjas gali susipažinti su įkainių apskaičiavimu, šių įkainių keitimo atvejai, tvarka ir įsigaliojimo terminai bei kredito gavėjų informavimo apie pasikeitusius įkainius tvarka;
 
@@ -463,11 +469,22 @@ Straipsnio punkto pakeitimai:
 
 3. Kredito sutartyje gali būti nurodytos ir kitos šio įstatymo ir jo įgyvendinamųjų teisės aktų nuostatoms neprieštaraujančios sąlygos.
 
-4. Kredito sutartyje nustatyta marža gali būti didinama tik tiek, kiek nurodyta kredito sutartyje, ir tik esant esminiams kredito sutarties sąlygų pažeidimams, tinkamai apie tokį maržos padidinimą informuojant kredito gavėją, tačiau tik tokiam laikotarpiui, kurį truko kredito sutarties sąlygų pažeidimas.
+4. Esminių kredito sutarties sąlygų pažeidimų atvejais, išskyrus finansinių įsipareigojimų pagal kredito sutartį nevykdymo atvejus, kredito sutartyje nustatyta marža gali būti didinama tik tiek, kiek nurodyta kredito sutartyje, tinkamai apie tokį maržos padidinimą informuojant kredito gavėją, ir tik tokiam laikotarpiui, kurį truko kredito sutarties sąlygų pažeidimas. Finansinių įsipareigojimų pagal kredito sutartį nevykdymo atvejais kredito sutartyje nustatyta marža negali būti didinama.
+TAR pastaba. 4 dalis taikoma nuo 2019 m. gegužės 1 d. sudarytoms kredito sutartims.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
 
 5. Jeigu kredito sutartyje pateikta ne visa šio straipsnio 2 dalyje nurodyta privaloma pateikti informacija arba jeigu kredito sutartyje nurodyta informacija yra klaidinanti ir tai turėjo esminę įtaką kredito gavėjo sprendimui sudaryti kredito sutartį, kurios jis kitomis aplinkybėmis nebūtų sudaręs arba būtų sudaręs kitomis esminėmis sąlygomis, kredito gavėjas turi kreditą grąžinti mokėdamas kredito sutartyje nustatyto dydžio kredito įmokas, tačiau jis neprivalo mokėti kredito sutartyje nustatytų palūkanų ir kitų išlaidų.
 
-6. Pavėluoto kredito įmokų mokėjimo atvejais kredito gavėjui taikomos netesybos negali būti didesnės kaip 0,05 procento pradelstos sumokėti sumos už kiekvieną pradelstą dieną. Jokios kitos netesybos ir mokėjimai už įsipareigojimų pagal kredito sutartį nevykdymą kredito gavėjui negali būti taikomi.
+6. Finansinių įsipareigojimų pagal kredito sutartį nevykdymo atvejais kredito gavėjui gali būti taikomos netesybos, nedidesnės kaip 0,05 procento pradelstos sumokėti sumos už kiekvieną pradelstą dieną, išskyrus šio straipsnio 7 dalyje nustatytus atvejus. Visais finansinių įsipareigojimų pagal kredito sutartį nevykdymo atvejais netesybos negali būti skaičiuojamos už ilgesnį kaip 180 dienų laikotarpį. Jokios kitos netesybos ir mokėjimai už finansinių įsipareigojimų pagal kredito sutartį nevykdymą kredito gavėjui negali būti taikomi.
+TAR pastaba. 16 straipsnio 6 ir 7 dalys taikomos ir iki 2019 m. balandžio 30 d. sudarytoms kredito sutartims. 16 straipsnio 6 ir 7 dalių nuostatos taikomos toms teisėms ir pareigoms pagal kredito sutartis, sudarytas iki 2019 m. balandžio 30 d., kurios atsiranda arba yra įgyvendinamos nuo 2019 m. gegužės 1 d.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
+
+7. Nutraukus kredito sutartį arba pareikalavus grąžinti visą kreditą nepasibaigus kredito sutarties galiojimo laikotarpiui nenutraukiant kredito sutarties, kredito gavėjui gali būti taikomos netesybos, kurios negali būti didesnės kaip 0,015 procento pradelstos sumokėti sumos už kiekvieną pradelstą dieną.
+TAR pastaba. 16 straipsnio 6 ir 7 dalys taikomos ir iki 2019 m. balandžio 30 d. sudarytoms kredito sutartims. 16 straipsnio 6 ir 7 dalių nuostatos taikomos toms teisėms ir pareigoms pagal kredito sutartis, sudarytas iki 2019 m. balandžio 30 d., kurios atsiranda arba yra įgyvendinamos nuo 2019 m. gegužės 1 d.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
 
 17 straipsnis. Informavimas apie kredito palūkanų normos pasikeitimus
 
@@ -1231,7 +1248,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 4. Šio įstatymo nuostatos, išskyrus šio straipsnio 5 dalyje nurodytus atvejus, netaikomos kredito sutartims, sudarytoms iki šio įstatymo įsigaliojimo dienos.
 
-5. Šio įstatymo 14 straipsnis, 16 straipsnio 6 dalis, 17, 20, 21, 22 ir 23 straipsniai taikomi kredito sutartims, sudarytoms iki šio įstatymo įsigaliojimo dienos. Taip pat, jeigu keičiamos esminės iki šio įstatymo įsigaliojimo dienos sudarytos kredito sutarties sąlygos, pakeistai kredito sutarčiai taikomos šio įstatymo nuostatos.
+5. Šio įstatymo 14 straipsnis, 16 straipsnio 6 ir 7 dalys, 17, 20, 21, 22 ir 23 straipsniai taikomi kredito sutartims, sudarytoms iki šio įstatymo įsigaliojimo dienos. Taip pat, jeigu keičiamos esminės iki šio įstatymo įsigaliojimo dienos sudarytos kredito sutarties sąlygos, pakeistai kredito sutarčiai taikomos šio įstatymo nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
 
 6. Kredito davėjų, tarpusavio skolinimo platformos operatorių ir kredito tarpininkų, vykdžiusių šiame įstatyme nurodytą veiklą iki šio įstatymo įsigaliojimo dienos, vadovai, paskirti iki šio įstatymo įsigaliojimo dienos, reikalavimus, nustatytus šio įstatymo 31 straipsnio 3 dalyje, turi įgyvendinti iki 2022 m. rugpjūčio 1 d. Priežiūros institucija išbraukia iš šio įstatymo 25, 28 ir 38 straipsniuose nurodytų viešųjų sąrašų asmenis, kurie iki šioje dalyje nurodytos datos neįgyvendino šio įstatymo 31 straipsnio 3 dalyje nustatytų reikalavimų.
 
@@ -1267,3 +1286,8 @@ Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1476](../../pakeitimai/2018/XIII-1476.md), 2018-09-13, paskelbta TAR 2018-09-24, i. k. 2018-14922
 Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 2, 12, 14, 16, 24, 32, 37 ir 43 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 12, 16 ir 58 straipsnių pakeitimo įstatymas
