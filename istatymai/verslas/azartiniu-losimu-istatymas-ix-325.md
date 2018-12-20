@@ -11,7 +11,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato azartinių lošimų organizavimo sąlygas ir tvarką Lietuvos Respublikoje.
+Šis įstatymas nustato azartinių lošimų ir žaidimų žaidimo automatais organizavimo sąlygas ir tvarką Lietuvos Respublikoje.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -71,9 +74,11 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
 
-20. Bendrovė – Lietuvos Respublikos akcinių bendrovių įstatymo nustatyta tvarka įsteigta akcinė ar uždaroji akcinė bendrovė. Bendrove šiame įstatyme laikomas ir kitoje valstybėje narėje pagal šios valstybės teisės aktus įsteigto bet kokios teisinės formos juridinio asmens ar organizacijos, neturinčios juridinio asmens teisių, kuriai toje valstybėje narėje suteikta teisė vykdyti lošimų veiklą, filialas, turintis buveinę Lietuvos Respublikoje ir atliekantis visas juridinio asmens funkcijas ar dalį jų.
+20. Bendrovė, turinti teisę organizuoti lošimus (toliau – bendrovė) – Lietuvos Respublikos akcinių bendrovių įstatymo nustatyta tvarka įsteigta akcinė ar uždaroji akcinė bendrovė. Bendrove šiame įstatyme laikomas ir kitoje valstybėje narėje pagal šios valstybės teisės aktus įsteigto bet kokios teisinės formos juridinio asmens ar organizacijos, neturinčios juridinio asmens teisių, kuriai toje valstybėje narėje suteikta teisė vykdyti lošimų veiklą, filialas, turintis buveinę Lietuvos Respublikoje ir atliekantis visas juridinio asmens funkcijas ar dalį jų.
 Papildyta straipsnio dalimi:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 21. Lošimų veiklos leidimas – lošimų organizatoriui išduodamas leidimas, kuriuo suteikiama teisė šiame dokumente nurodytoje lošimo vietoje organizuoti tam tikros rūšies lošimus, arba leidimas organizuoti nuotolinius lošimus.
 Papildyta straipsnio dalimi:
@@ -94,6 +99,22 @@ Papildyta straipsnio dalimi:
 25. Akredituota įstaiga – pagal 2008 m. liepos 9 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 765/2008, nustatantį su gaminių prekyba susijusius akreditavimo ir rinkos priežiūros reikalavimus ir panaikinantį Reglamentą (EEB) Nr. 339/93 (OL 2008 L 218, p. 30), akredituota atitikties įvertinimo įstaiga (laboratorija), pranešusi Priežiūros tarnybai savo akreditavimo sertifikato numerį, jo galiojimo laiką ir kitą Priežiūros tarnybos reikalaujamą informaciją.
 Papildyta straipsnio dalimi:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
+
+26. Specialusis žaidimo automato ženklas – ant žaidimo automato sienelės tvirtinamas lipdukas, kuriuo patvirtinama, kad žaidimo automatas turi žaidimo automato pasą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
+
+27. Žaidimo automatas – mechaninis, elektroninis arba elektromechaninis įrenginys, kuriuo teisė pradėti žaisti įgyjama įmetus žaidimo žetoną ir (ar) pinigus ir kuriuo žaidžiant, priklausomai nuo žaidėjo gebėjimų, galima laimėti galimybę žaisti tam tikrą laiką ir (ar) laimėti daiktinį 30 eurų vertės neviršijantį laimėjimą arba žaidimo žetoną, kuriuo galima papildomą laiką žaisti žaidimo automatu ar kurį galima pakeisti į daiktinį 30 eurų vertės neviršijantį laimėjimą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
+
+28. Žaidimo automato pasas – dokumentas, kuriame nurodomi žaidimo automato duomenys: žaidimo automato modelis, gamintojas ir gamyklinis numeris, žaidimo (žaidimų) pavadinimas (pavadinimai), elektroninių skaitiklių apsaugos būdai, mechaninių skaitiklių plombavimo vietos ir plombų skaičius, taip pat patvirtinama žaidimo automato atitiktis šiame įstatyme nustatytiems reikalavimams.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
+
+29. Žaidimų žaidimo automatais organizatorius – Lietuvos Respublikoje įsteigtas juridinis asmuo, Lietuvos Respublikoje įstatymų nustatyta tvarka įsteigtas užsienio juridinio asmens filialas arba fizinis asmuo, kuris teisės aktų nustatyta tvarka verčiasi individualia veikla.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 Straipsnio pakeitimai:
 [Nr. IX-995](../../pakeitimai/2002/IX-995.md), 2002-06-27, Žin., 2002, Nr. 72-3010 (2002-07-17)
@@ -216,19 +237,19 @@ Lošimo namai (kazino) steigiami vietos savivaldybės tarybos sutikimu.
 
 2. Draudžiama organizuoti lošimus šiose vietose:
 
-1) gyvenamuosiuose namuose, išskyrus tuos, kurių pirmuosiuose aukštuose esančios negyvenamos patalpos pagal namo projektą ir eksploataciją yra pritaikytos kitai veiklai ir turi pagrindinį įėjimą iš gatvės pusės, nesutampantį su įėjimu į namo laiptinę;
+1) gyvenamuosiuose namuose, išskyrus tuos, kurių pirmuosiuose aukštuose esančios negyvenamosios patalpos pagal namo projektą ir eksploataciją yra pritaikytos kitai veiklai ir turi pagrindinį įėjimą iš gatvės pusės, nesutampantį su įėjimu į namo laiptinę;
 
-2) ikimokyklinio ugdymo įstaigose;
+2) ikimokyklinio ugdymo mokyklose;
 
-3) bendrojo lavinimo mokyklose;
+3) bendrojo ugdymo mokyklose;
 
 4) profesinio mokymo įstaigose;
 
-5) aukštesniosiose mokyklose;
+5) aukštosiose mokyklose;
 
-6) aukštosiose mokyklose;
+6) neformaliojo vaikų švietimo mokyklose ir formalųjį švietimą papildančio ugdymo mokyklose;
 
-7) papildomo ugdymo ir neformaliojo švietimo įstaigose;
+7) neformaliojo suaugusiųjų švietimo mokyklose;
 
 8) sveikatos priežiūros įstaigose;
 
@@ -251,6 +272,9 @@ Lošimo namai (kazino) steigiami vietos savivaldybės tarybos sutikimu.
 17) kino teatruose, geležinkelio ir autobusų stotyse, oro uostuose, jūrų uostuose, išskyrus lošimus automatais, jeigu jie organizuojami atskirose patalpose, nesusijusiose su šių įstaigų tiesioginėmis funkcijomis;
 
 18) pašto įstaigose, išskyrus jose įsteigtus lažybų ir totalizatorių punktus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 3. Draudžiama lošti savo bendrovės organizuojamuose lošimuose asmenims (patiems, per kitą asmenį arba pagal kito asmens išduotą įgaliojimą) – lošimus organizuojančios bendrovės steigėjams, akcininkams, juos kontroliuojantiems asmenims, lošimus organizuojančios bendrovės stebėtojų tarybos, valdybos nariams ir visiems bendrovės darbuotojams. Valstybės tarnautojai ir pareigūnai, kurie vykdo lošimų organizavimo priežiūrą ir kontrolę, gali lošti tik kontrolės vykdymo metu Priežiūros tarnybos nustatyta tvarka.
 
@@ -843,12 +867,120 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1578](../../pakeitimai/2011/XI-1578.md), 2011-09-15, Žin., 2011, Nr. 119-5611 (2011-10-01)
 
+TREČIASIS1 SKIRSNIS
+ŽAIDIMAI ŽAIDIMO AUTOMATAIS
+
+251 straipsnis. Reikalavimai žaidimams žaidimo automatais
+
+1. Žaidžiant žaidimo automatu:
+
+1) draudžiami piniginiai laimėjimai;
+
+2) draudžiama daiktinius prizus keisti į pinigus.
+
+2. Draudžiama organizuoti žaidimus žaidimo automatais, kurie:
+
+1) neįrašyti į žaidimo automatų sąrašą, nepaženklinti specialiuoju žaidimo automato ženklu ir (arba) kurių mechaniniai skaitikliai neužplombuoti arba elektroniniai skaitikliai specialiu slaptažodžiu ar kitu būdu neapsaugoti nuo juose esančios informacijos pakeitimo;
+
+2) savo išore arba funkcijomis imituoja lošimo įrenginius;
+
+3) įdiegtomis programomis arba žaidimais imituoja azartinius lošimus (lošimus lošimo automatais, bingą, stalo lošimus: ruletę, kortų arba kauliukų lošimus, lažybas, totalizatorių), įskaitant ir nuotolinius lošimus;
+
+4) tiesiogiai skatina arba propaguoja karą, žiaurų elgesį, smurtą, pornografiją ar kitaip kenkia asmenų dvasiniam ir doroviniam vystymuisi.
+
+3. Draudžiama organizuoti žaidimus žaidimo automatais šiose vietose:
+
+1) ikimokyklinio ugdymo mokyklose;
+
+2) bendrojo ugdymo mokyklose;
+
+3) profesinio mokymo įstaigose;
+
+4) aukštosiose mokyklose;
+
+5) neformaliojo vaikų švietimo mokyklose ir formalųjį švietimą papildančio ugdymo mokyklose;
+
+6) neformaliojo suaugusiųjų švietimo mokyklose;
+
+7) sveikatos priežiūros įstaigose;
+
+8) valstybės ir savivaldybių institucijose bei įstaigose.
+
+4. Kiekvienoje žaidimų žaidimo automatais organizavimo vietoje žaidimų žaidimo automatais organizatorius privalo viešai skelbti žaidimų žaidimo automatais taisykles ir instrukcijas.
+
+252 straipsnis. Reikalavimai eksploatuojamiems žaidimo automatams
+
+1. Žaidimo automate negali būti pinigų išmokėjimo įtaisų.
+
+2. Kiekvienas žaidimo automatas privalo:
+
+1) turėti užplombuotus mechaninius skaitiklius arba specialiu slaptažodžiu ar kitu būdu nuo juose esančios informacijos pakeitimo apsaugotus elektroninius skaitiklius, kuriuose turi būti fiksuojama žaidimo žetonų arba pinigų suma, sukaupta nuo žaidimo automato eksploatavimo pradžios;
+
+2) turėti specialią talpyklą pinigams arba žaidimo žetonams už suteiktas žaidimo galimybes kaupti, kurią galima atidaryti tik specialiu raktu;
+
+3) atitikti elektromagnetinio suderinamumo ir elektrotechninių gaminių saugos reikalavimus.
+
+253 straipsnis. Žaidimų žaidimo automatais organizavimas
+
+1. Siekiant organizuoti žaidimus žaidimo automatais, Priežiūros tarnybai pateikiama Priežiūros tarnybos nustatytos formos ketinimo eksploatuoti žaidimo automatus deklaracija (toliau – deklaracija). Deklaracijoje nurodomas žaidimų žaidimo automatais organizatoriaus pavadinimas, buveinės adresas arba fizinio asmens vardas, pavardė ir nuolatinės gyvenamosios vietos adresas, kai žaidimų žaidimo automatais organizatorius fizinis asmuo, kontaktiniai duomenys, numatomi eksploatuoti žaidimo automatų modeliai, gamintojai ir gamykliniai numeriai, žaidimų pavadinimai, elektroninių skaitiklių apsaugos būdai, mechaninių skaitiklių plombavimo vietos ir plombų skaičius, numatomų eksploatuoti žaidimo automatų skaičius, žaidimo automatų eksploatavimo vietos adresas (adresai). Deklaracijos forma skelbiama Priežiūros tarnybos interneto svetainėje. Kartu su deklaracija pateikiamas žaidimo automato gamintojo ar teikiančiojo deklaraciją parengtas žaidimo automato techninis aprašymas, taip pat gamintojo deklaracija (sertifikatas) arba akredituotos įstaigos liudijimas, kuriais patvirtinama žaidimo automato modelio atitiktis elektromagnetinio suderinamumo ir elektrotechninių gaminių saugos reikalavimams, ir žaidimo automato nuotrauka. Dokumentai, parengti užsienio valstybėse, pateikiami valstybine kalba kartu su originalų kopijomis.
+
+2. Priežiūros tarnyba ne vėliau kaip kitą darbo dieną nuo deklaracijos gavimo dienos užpildo ir išduoda deklaracijoje nurodyto žaidimo automato pasą, plombą ir specialųjį žaidimo automato ženklą, žaidimo automatą įrašo į žaidimo automatų sąrašą, kuris pildomas elektroniniu būdu ir skelbiamas Priežiūros tarnybos interneto svetainėje. Žaidimo automatų sąraše nurodomas ir žaidimų žaidimo automatais organizatorius. Žaidimo automato paso užpildymo ir išdavimo, plombos, specialiojo žaidimo automato ženklo išdavimo ir žaidimo automatų įrašymo į žaidimo automatų sąrašą tvarką nustato Priežiūros tarnyba. Teisė eksploatuoti žaidimo automatą laikoma suteikta kitą dieną po deklaracijos pateikimo Priežiūros tarnybai arba nuo deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu kita diena po deklaracijos pateikimo Priežiūros tarnybai dienos.
+
+3. Priežiūros tarnyba deklaracijoje pateiktą informaciją ir valstybės rinkliavos sumokėjimo faktą patikrina per 20 darbo dienų nuo deklaracijos gavimo Priežiūros tarnyboje dienos. Deklaracijoje pateiktos informacijos patikrinimo tvarką nustato Priežiūros tarnyba.
+
+4. Priežiūros tarnyba:
+
+1) atlikdama šio straipsnio 3 dalyje nurodytą informacijos patikrinimą ir nustačiusi, kad deklaracijoje pateikta netiksli, neišsami (ne visa), klaidinga informacija ar duomenys, žaidimai deklaracijoje nurodytais žaidimo automatais organizuojami neatsižvelgiant į šiame įstatyme žaidimams žaidimo automatais nustatytus reikalavimus, priima sprendimą įspėti žaidimų žaidimo automatais organizatorių apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą ir nustato ne trumpesnį kaip 5 darbo dienų terminą pažeidimams pašalinti;
+
+2) atlikdama šio straipsnio 3 dalyje nurodytą valstybės rinkliavos sumokėjimo fakto patikrinimą ir nustačiusi, kad nesumokėta valstybės rinkliava, priima sprendimą įspėti žaidimų žaidimo automatais organizatorių apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo panaikinimą ir nurodo per 5 darbo dienas sumokėti valstybės rinkliavą;
+
+3) bet kuriuo metu nustačiusi, kad žaidimai deklaracijoje nurodytais žaidimo automatais organizuojami neatsižvelgiant į šiame įstatyme žaidimams žaidimo automatais nustatytus reikalavimus, priima sprendimą įspėti žaidimų žaidimo automatais organizatorių apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą ir nustato ne trumpesnį kaip 5 darbo dienų terminą pažeidimams pašalinti.
+
+5. Žaidimų žaidimo automatais organizatorius, gavęs įspėjimą apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą arba panaikinimą ir pašalinęs pažeidimus, ne vėliau kaip kitą darbo dieną nuo pažeidimų pašalinimo dienos privalo apie tai pranešti Priežiūros tarnybai, o ši per 5 darbo dienas nuo pranešimo apie pašalintus pažeidimus gavimo dienos patikrina šią informaciją.
+
+6. Žaidimo automato įrašo žaidimo automatų sąraše galiojimas sustabdomas, jeigu žaidimų žaidimo automatais organizatorius per nustatytą terminą nepašalina pažeidimų, dėl kurių buvo įspėtas apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą, arba, pašalinęs pažeidimus, dėl kurių buvo įspėtas apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą, ne vėliau kaip kitą darbo dieną nuo pažeidimų pašalinimo dienos apie tai nepraneša Priežiūros tarnybai.
+
+7. Priežiūros tarnyba, priėmusi sprendimą sustabdyti žaidimo automato įrašo žaidimo automatų sąraše galiojimą, žaidimų žaidimo automatais organizatoriui nurodo pažeidimus ir nustato ne trumpesnį kaip 5 darbo dienų terminą trūkumams pašalinti.
+
+8. Žaidimų žaidimo automatais organizatorius, per nustatytą terminą pašalinęs pažeidimus, dėl kurių buvo sustabdytas žaidimo automato įrašo žaidimo automatų sąraše galiojimas, ne vėliau kaip kitą darbo dieną nuo pažeidimų pašalinimo dienos privalo apie tai pranešti Priežiūros tarnybai, o ši per 5 darbo dienas nuo pranešimo apie pašalintus pažeidimus gavimo dienos patikrina šią informaciją ir priima sprendimą panaikinti žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą, jeigu visi pažeidimai buvo pašalinti.
+
+9. Žaidimo automato įrašo žaidimo automatų sąraše galiojimas panaikinamas, jeigu:
+
+1) žaidimų žaidimo automatais organizatorius pateikia prašymą panaikinti įrašą;
+
+2) žaidimų žaidimo automatais organizatorius miršta arba likviduojamas;
+
+3) žaidimų žaidimo automatais organizatorius per nustatytą terminą nepašalina pažeidimų, dėl kurių buvo sustabdytas žaidimo automato įrašo žaidimo automatų sąraše galiojimas, arba, pašalinęs pažeidimus, dėl kurių buvo sustabdytas žaidimo automato įrašo žaidimo automatų sąraše galiojimas, apie tai nepraneša Priežiūros tarnybai;
+
+4) žaidimų žaidimo automatais organizatorius per 5 darbo dienas nuo įspėjimo apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo panaikinimą gavimo nesumoka valstybės rinkliavos.
+
+10. Priežiūros tarnyba apie priimtą sprendimą įspėti apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą ar panaikinimą, sustabdyti žaidimo automato įrašo žaidimo automatų sąraše galiojimą, panaikinti žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą ar panaikinti žaidimo automato įrašo žaidimo automatų sąraše galiojimą žaidimų žaidimo automatais organizatoriui praneša raštu ar per atstumą, elektroninėmis priemonėmis per Lietuvos Respublikos paslaugų įstatyme nurodytą kontaktinį centrą sprendimo priėmimo dieną.
+
+11. Žaidimų žaidimo automatais organizatorius apie pakeistą žaidimo automato eksploatavimo vietą ar žaidimo automato eksploatavimo pabaigą privalo raštu ar per atstumą, elektroninėmis priemonėmis per Paslaugų įstatyme nurodytą kontaktinį centrą informuoti Priežiūros tarnybą per 3 darbo dienas nuo žaidimo automato eksploatavimo vietos pakeitimo ar žaidimo automato eksploatavimo pabaigos dienos.
+
+12. Nuo Priežiūros tarnybos sprendimo sustabdyti ar panaikinti žaidimo automato įrašo žaidimo automatų sąraše galiojimą gavimo dienos draudžiama eksploatuoti sprendime nurodytus žaidimo automatus. Toks sprendimas gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+
+13. Deklaracijos, kiti dokumentai ir (ar) informacija, susijusi su teisės eksploatuoti žaidimo automatus įgijimu arba šios veiklos vykdymu, gali būti pateikiami ir gaunami per atstumą, elektroninėmis priemonėmis per Paslaugų įstatyme nurodytą kontaktinį centrą arba tiesiogiai kreipiantis į Priežiūros tarnybą. Priežiūros tarnybos atsakymai ir kita informacija žaidimų žaidimo organizatoriams gali būti pateikiama raštu, per atstumą, elektroninėmis priemonėmis per Paslaugų įstatyme nurodytą kontaktinį centrą.
+
+254 straipsnis. Žaidimo automatų eksploatavimas
+
+1. Žaidimų žaidimo automatais organizatorius, gavęs Priežiūros tarnybos išduotą žaidimo automato pasą, plombą ir specialųjį žaidimo automato ženklą, nedelsdamas plombuoja mechaninius žaidimo automato skaitiklius arba specialiu slaptažodžiu ar kitu būdu nuo juose esančios informacijos pakeitimo apsaugo elektroninius skaitiklius ir ant žaidimo automato priekinės sienelės užklijuoja specialųjį žaidimo automato ženklą.
+
+2. Specialusis žaidimo automato ženklas turi būti apsaugotas nuo sugadinimo ar sunaikinimo.
+
+3. Priežiūros tarnyba nustato žaidimo automato paso, plombos ir specialiojo žaidimo automato ženklo formą, jų saugojimo ir naudojimo tvarką.
+
+Papildyta skirsniu:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
+
 KETVIRTASIS SKIRSNIS
 LOŠIMŲ ORGANIZAVIMO PRIEŽIŪRA IR KONTROLĖ
 
 26 straipsnis. Priežiūros tarnyba
 
-1. Priežiūros tarnyba yra įstaiga prie Lietuvos Respublikos finansų ministerijos, teisės aktų nustatyta tvarka kartu su kitomis valstybės ir savivaldybių institucijomis dalyvaujanti įgyvendinant valstybės politiką azartinių lošimų srityje ir vykdanti lošimų kontrolę, kad būtų užtikrintas sąžiningas, skaidrus lošimų veiklos vykdymas ir lošėjų teisių bei jų teisėtų interesų apsauga.
+1. Priežiūros tarnyba yra įstaiga prie Lietuvos Respublikos finansų ministerijos, kartu su kitomis valstybės ir savivaldybių institucijomis ir įstaigomis dalyvaujanti įgyvendinant valstybės politiką azartinių lošimų ir žaidimų žaidimo automatais veiklos organizavimo srityje ir vykdanti lošimų ir žaidimų žaidimo automatais priežiūrą, kad būtų užtikrintas sąžiningas, skaidrus lošimų ir žaidimų žaidimo automatais veiklos vykdymas, lošėjų ir žaidžiančių žaidimo automatais asmenų teisių bei jų teisėtų interesų apsauga.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 2. Priežiūros tarnyba yra juridinis asmuo. Ji turi sąskaitų bankuose ir antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
 
@@ -892,15 +1024,23 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
 
-5) kontroliuoja, kaip lošimų organizatoriai laikosi įstatymų bei kitų teisės aktų, reglamentuojančių lošimų organizavimą, reikalavimų;
+5) kontroliuoja, kaip lošimų ir žaidimų žaidimo automatais organizatoriai laikosi įstatymų bei kitų teisės aktų, reglamentuojančių lošimų ir žaidimų žaidimo automatais organizavimą, reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
-6) rengia lošimų organizavimą reglamentuojančių teisės aktų projektus;
+6) rengia lošimų ir žaidimų žaidimo automatais organizavimą reglamentuojančių teisės aktų projektus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 7) tvarko Lietuvos lošimo įrenginių registrą;
 
-8) tvarko asmenų, pateikusių prašymus neleisti lošti, duomenis, taip pat ir ypatingus asmens duomenis (apie asmenų neveiksnumą arba ribotą veiksnumą šioje srityje).
+8) tvarko asmenų, pateikusių prašymus neleisti lošti, duomenis, taip pat ir ypatingus asmens duomenis (apie asmenų neveiksnumą arba ribotą veiksnumą šioje srityje);
 Papildyta straipsnio punktu:
 [Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
+
+9) išduoda žaidimo automatų pasus, plombas ir specialiuosius žaidimo automatų ženklus, įrašo žaidimo automatus į žaidimo automatų sąrašą, tikrina žaidimo automatų atitiktį šiame įstatyme nustatytiems reikalavimams, vertina, ar žaidimo automatas savo išore arba funkcijomis neimituoja lošimo įrenginio, o įdiegtomis programomis arba žaidimais neimituoja azartinių lošimų, tikrina žaidimo automatus jų eksploatavimo metu, įspėja apie galimą žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą ar panaikinimą, sustabdo arba panaikina žaidimo automato įrašo žaidimo automatų sąraše galiojimą, panaikina žaidimo automato įrašo žaidimo automatų sąraše galiojimo sustabdymą.
+Papildyta straipsnio punktu:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 Straipsnio pakeitimai:
 [Nr. IX-1271](../../pakeitimai/2002/IX-1271.md), 2002-12-10, Žin., 2002, Nr. 123-5553 (2002-12-24)
@@ -912,15 +1052,21 @@ Priežiūros tarnyba, atlikdama jai pavestas funkcijas, turi teisę:
 
 1) gauti informaciją, reikalingą priežiūros funkcijoms atlikti;
 
-2) tikrinti, kaip lošimų organizatoriai laikosi šio įstatymo ir kitų teisės aktų reikalavimų lošimų organizavimo vietose;
+2) tikrinti, kaip lošimų ir žaidimų žaidimo automatais organizatoriai laikosi šio įstatymo ir kitų teisės aktų reikalavimų lošimų ir žaidimų žaidimo automatais organizavimo vietose;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 3) tikrinti lošimus organizuojančių bendrovių finansinę veiklą;
 
-4) reikalauti, kad lošimų organizatoriai pateiktų paaiškinimus apie lošimų organizavimą;
+4) reikalauti, kad lošimų arba žaidimų žaidimo automatais organizatoriai pateiktų paaiškinimus apie lošimų arba žaidimų žaidimo automatais organizavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 5) nustatyti lošimus organizuojančių bendrovių įstatinio kapitalo dalies investavimo į Vyriausybės vertybinius popierius tvarką;
 
-6) nustatyti lošimo įrenginių ženklinimo tvarką;
+6) nustatyti lošimo įrenginių ir žaidimo automatų ženklinimo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 7) nustatyti reikalavimus lošimų įrenginiams;
 
@@ -930,7 +1076,13 @@ Priežiūros tarnyba, atlikdama jai pavestas funkcijas, turi teisę:
 
 10) nustatyti, kokias finansines ataskaitas ir kokia tvarka turi teikti lošimus organizuojanti bendrovė;
 
-11) taikyti lošimus organizuojančioms bendrovėms šio įstatymo ir kitų teisės aktų, reglamentuojančių lošimų organizavimą, nustatytas poveikio priemones.
+11) taikyti lošimus organizuojančioms bendrovėms ir žaidimų žaidimo automatais organizatoriams šio įstatymo ir kitų teisės aktų, reglamentuojančių lošimų ir žaidimų žaidimo automatais organizavimą, nustatytas poveikio priemones;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
+
+12) priskirti mechaninį, elektroninį arba elektromechaninį įrenginį prie žaidimo automatų.
+Papildyta straipsnio punktu:
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 
 Straipsnio pakeitimai:
 [Nr. IX-1843](../../pakeitimai/2003/IX-1843.md), 2003-11-25, Žin., 2003, Nr. 116-5249 (2003-12-12)
@@ -1077,3 +1229,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10, 20-6 ir 28 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-575](../../pakeitimai/2017/XIII-575.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12076
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 20 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 1, 2, 10, 26, 28, 29 straipsnių pakeitimo ir Įstatymo papildymo trečiuoju-1 skirsniu įstatymas
