@@ -53,7 +53,9 @@ Straipsnio punkto pakeitimai:
 
 1. Karo policininkai dalyvauja tarptautinėse operacijose, pratybose ir kituose karinio bendradarbiavimo renginiuose įstatymų nustatyta tvarka.
 
-2. Karo policija turi šio įstatymo nustatytus įgaliojimus tarptautinėse operacijose, pratybose ir kituose karinio bendradarbiavimo renginiuose dalyvaujantiems bei bendruose su kitomis valstybėmis kariniuose vienetuose tarnaujantiems Lietuvos kariams ir civiliams krašto apsaugos sistemos tarnautojams, taip pat kitus įgaliojimus, numatytus tarptautinėse sutartyse ar tarptautinių organizacijų rezoliucijose.
+2. Karo policija turi šio įstatymo nustatytus įgaliojimus tarptautinėse operacijose, pratybose ir kituose karinio bendradarbiavimo renginiuose dalyvaujantiems bei bendruose su kitomis valstybėmis kariniuose vienetuose tarnaujantiems Lietuvos kariams, krašto apsaugos sistemos valstybės tarnautojams, žvalgybos pareigūnams, tarnaujantiems pagal žvalgybos pareigūno tarnybos sutartis, ir darbuotojams, dirbantiems pagal darbo sutartis, taip pat kitus įgaliojimus, numatytus tarptautinėse sutartyse ar tarptautinių organizacijų rezoliucijose.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1814](../../pakeitimai/2018/XIII-1814.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21834
 
 Straipsnio pakeitimai:
 [Nr. IX-2485](../../pakeitimai/2004/IX-2485.md), 2004-10-12, Žin., 2004, Nr. 156-5692 (2004-10-26), i. k. 1041010ISTA0IX-2485
