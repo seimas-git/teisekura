@@ -27,11 +27,9 @@ BENDROSIOS NUOSTATOS
 
 3. Antrinė vertybinių popierių apyvarta – siūlymas įsigyti vertybinių popierių ir jų perleidimas pasibaigus pirminei vertybinių popierių apyvartai.
 
-4. Atvirojo tipo kolektyvinio investavimo subjektas – investicinis fondas ar investicinė bendrovė, kurių:
-
-1) tikslas – viešai platinant investicinius vienetus ar akcijas, kaupti asmenų lėšas ir padalijant riziką jas kolektyviai investuoti į vertybinius popierius ir (arba) kitą Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme nurodytą turtą;
-
-2) vertybiniai popieriai (investiciniai vienetai arba akcijos) patvirtina jų turėtojo teisę bet kada pareikalauti juos išpirkti.
+4. Atvirojo tipo kolektyvinio investavimo subjektas – kaip tai apibrėžta Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1884](../../pakeitimai/2018/XIII-1884.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00241
 
 5. Bendrovė, dėl kurios akcijų teikiamas oficialus siūlymas, – bendrovė, kurios vertybiniai popieriai yra oficialaus siūlymo objektas.
 
@@ -1333,3 +1331,8 @@ Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 24, 33, 43, 5
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1235](../../pakeitimai/2018/XIII-1235.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09842
 Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 26, 46, 47, 48, 50, 51, 52 straipsnių pakeitimo ir 53 straipsnio pripažinimo netekusiu galios įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1884](../../pakeitimai/2018/XIII-1884.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00241
+Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2 straipsnio pakeitimo įstatymas
