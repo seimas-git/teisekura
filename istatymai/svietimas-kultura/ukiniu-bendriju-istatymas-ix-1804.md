@@ -8,9 +8,14 @@ LIETUVOS RESPUBLIKOS ŪKINIŲ BENDRIJŲ ĮSTATYMAS
 2003 m. lapkričio 6 d. Nr. IX-1804
 Vilnius
 
-1 straipsnis. Įstatymo paskirtis
+1 straipsnis. Įstatymo paskirtis ir taikymo sritis
 
-Šis įstatymas reglamentuoja įmonių, kurių teisinė forma yra tikroji ūkinė bendrija, ir įmonių, kurių teisinė forma yra komanditinė ūkinė bendrija, steigimą, valdymą, veiklą, pertvarkymą, pabaigą, šių įmonių dalyvių teises ir pareigas.
+1. Šis įstatymas reglamentuoja įmonių, kurių teisinė forma yra tikroji ūkinė bendrija, ir įmonių, kurių teisinė forma yra komanditinė ūkinė bendrija, steigimą, valdymą, veiklą, pertvarkymą, pabaigą, šių įmonių dalyvių teises ir pareigas.
+
+2. Šis įstatymas kolektyvinio investavimo subjektams, veikiantiems pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą, Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymą ir Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, taikomas tiek, kiek šie įstatymai nenustato kitaip.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1885](../../pakeitimai/2018/XIII-1885.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00244
 
 2 straipsnis. Tikroji ūkinė bendrija ir komanditinė ūkinė bendrija
 
@@ -374,7 +379,7 @@ TAR pastaba. Tikrosios ūkinės bendrijos ir komanditinės ūkinės bendrijos, �
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                             ROLANDAS PAKSAS
 
 Pakeitimai:
 
@@ -402,3 +407,8 @@ Lietuvos Respublikos ūkinių bendrijų įstatymo Nr. IX-1804 16 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-410](../../pakeitimai/2017/XIII-410.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09794
 Lietuvos Respublikos ūkinių bendrijų įstatymo Nr. IX-1804 pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1885](../../pakeitimai/2018/XIII-1885.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00244
+Lietuvos Respublikos ūkinių bendrijų įstatymo Nr. IX-1804 1 straipsnio pakeitimo įstatymas
