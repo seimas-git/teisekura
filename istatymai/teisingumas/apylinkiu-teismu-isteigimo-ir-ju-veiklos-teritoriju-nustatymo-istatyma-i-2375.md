@@ -171,7 +171,7 @@ Straipsnio punkto numeracijos pakeitimas:
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
-PIRMININKAS                                                                                  VYTAUTAS LANDSBERGIS
+PIRMININKAS                                                                                    VYTAUTAS LANDSBERGIS
 
 Vilnius, 1992 m. kovo 12 d.
 Nr. I-2375
@@ -207,3 +207,8 @@ Lietuvos Respublikos apylinkių teismų įsteigimo įstatymo Nr. I-2375 pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-967](../../pakeitimai/2017/XII-2476.md), 2017-12-21, paskelbta TAR 2017-12-27, i. k. 2017-21329
 Lietuvos Respublikos apylinkių teismų įsteigimo įstatymo Nr. I-2375 pakeitimo įstatymo Nr. XII-2476 pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1832](../../pakeitimai/2018/XIII-1832.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21852
+Lietuvos Respublikos apylinkių teismų įsteigimo įstatymo Nr. I-2375 pakeitimo įstatymo Nr. XII-2476 2 straipsnio pakeitimo įstatymas
