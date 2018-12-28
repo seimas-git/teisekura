@@ -20,7 +20,9 @@ BENDROSIOS NUOSTATOS
 
 3. Karinis transportas – automobilių keliais, geležinkeliu, kita sausumos teritorija, taip pat oro ar vandens keliais karinius vežimus atliekančios krašto apsaugos sistemos valdomos ir naudojamos bendrosios ir specialiosios paskirties transporto priemonės.
 
-4. Sąvoka „karinė teritorija“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme. Sąvoka „policija“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos policijos veiklos įstatyme.
+4. Sąvoka „karinė teritorija“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme. Sąvoka „policija“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos policijos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1814](../../pakeitimai/2018/XIII-1814.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21834
 
 Straipsnio pakeitimai:
 [Nr. XI-1635](../../pakeitimai/2011/XI-1635.md), 2011-11-08, Žin., 2011, Nr. 143-6703 (2011-11-26), i. k. 1111010ISTA0XI-1635
@@ -388,3 +390,8 @@ Lietuvos Respublikos karo policijos įstatymo Nr. VIII-911 papildymo penktuoju-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2522](../../pakeitimai/2016/XII-2522.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20280
 Lietuvos Respublikos karo policijos įstatymo Nr. VIII-911 15 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1814](../../pakeitimai/2018/XIII-1814.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21834
+Lietuvos Respublikos karo policijos įstatymo Nr. VIII-911 2 ir 6 straipsnių pakeitimo įstatymas
