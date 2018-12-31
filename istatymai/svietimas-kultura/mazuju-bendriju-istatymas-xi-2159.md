@@ -175,7 +175,9 @@ Straipsnio dalies pakeitimai:
 
 2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
 
-3) teikiama mokesčių administravimo, teisėtvarkos institucijoms ir teismams teisės aktuose nustatytoms funkcijoms atlikti.
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-851](../../pakeitimai/2017/XIII-851.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20334
 
 5. Atlyginimo už informacijos teikimą dydis neturi viršyti Juridinių asmenų dalyvių informacinės sistemos administravimo išlaidų kartu su pagrįsta investicijų grąža.
 
@@ -749,3 +751,8 @@ Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 30 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1700](../../pakeitimai/2015/XII-1700.md), 2015-05-14, paskelbta TAR 2015-05-27, i. k. 2015-08122
 Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 6-1 ir 7 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-851](../../pakeitimai/2017/XIII-851.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20334
+Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 6-1 straipsnio pakeitimo įstatymas
