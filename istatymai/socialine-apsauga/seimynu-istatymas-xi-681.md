@@ -266,10 +266,11 @@ Straipsnio pakeitimai:
 
 12 straipsnis. Šeimynos dalyvių socialinės garantijos
 
-1. Šeimynos dalyviams garantuojamos Vyriausybės ar jos įgaliotos institucijos patvirtintoje Socialinių paslaugų finansavimo ir lėšų apskaičiavimo metodikoje nustatytos išlaikymo pajamos, kurios negali būti mažesnės negu Vyriausybės nustatytos 1,5 minimaliosios mėnesinės algos (MMA) dydžio, nepriklausomai nuo šeimynoje globojamų (rūpinamų) vaikų skaičiaus.
+1. Šeimynos dalyviams garantuojamos Vyriausybės ar jos įgaliotos institucijos patvirtintoje Socialinių paslaugų finansavimo ir lėšų apskaičiavimo metodikoje nustatytos išlaikymo pajamos, kurios negali būti mažesnės negu 1,1637 Vyriausybės patvirtintos minimaliosios mėnesinės algos (toliau – MMA) dydžio, nepriklausomai nuo šeimynoje globojamų (rūpinamų) vaikų skaičiaus.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2192](../../pakeitimai/2015/XII-2192.md), 2015-12-15, paskelbta TAR 2015-12-22, i. k. 2015-20219
 [Nr. XIII-648](../../pakeitimai/2017/XIII-648.md), 2017-09-28, paskelbta TAR 2017-10-10, i. k. 2017-16083
+[Nr. XIII-1347](../../pakeitimai/2018/XIII-1347.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11448
 
 2. Šeimynų dalyviai draudžiami sveikatos draudimu ir valstybiniu socialiniu draudimu Lietuvos Respublikos sveikatos draudimo įstatymo ir Lietuvos Respublikos valstybinio socialinio draudimo įstatymo nustatyta tvarka.
 
@@ -430,7 +431,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
 Pakeitimai:
 
@@ -453,3 +454,8 @@ Lietuvos Respublikos šeimynų įstatymo Nr. XI-681 7, 10, 12, 14 ir 15 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-648](../../pakeitimai/2017/XIII-648.md), 2017-09-28, paskelbta TAR 2017-10-10, i. k. 2017-16083
 Lietuvos Respublikos šeimynų įstatymo Nr. XI-681 2, 4, 5, 9, 12, 18, 19, 20, 21 ir 22 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1347](../../pakeitimai/2018/XIII-1347.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11448
+Lietuvos Respublikos šeimynų įstatymo Nr. XI-681 12 straipsnio pakeitimo įstatymas
