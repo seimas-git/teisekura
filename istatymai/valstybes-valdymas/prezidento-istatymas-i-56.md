@@ -143,7 +143,10 @@ RESPUBLIKOS PREZIDENTO PAREIGŲ VYKDYMAS
 
 2. Respublikos Prezidento kanceliarija yra viešasis juridinis asmuo, turintis atsiskaitomąją sąskaitą banke, antspaudą su Lietuvos valstybės herbu ir pavadinimu „Lietuvos Respublikos Prezidento kanceliarija“.
 
-3. Respublikos Prezidento kanceliarijai vadovauja Respublikos Prezidento kanceliarijos kancleris. Kanclerį Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka konkurso būdu priima į pareigas ir atleidžia iš jų Respublikos Prezidentas.
+3. Respublikos Prezidento kanceliarijai vadovauja Respublikos Prezidento kanceliarijos kancleris. Respublikos Prezidento kanceliarijos kancleris yra politinio (asmeninio) pasitikėjimo valstybės tarnautojas, kurį priima į pareigas ir iš pareigų atleidžia Respublikos Prezidentas.
+TAR pastaba. Respublikos Prezidento kanceliarijos kancleris, iki įstatymo Nr. XIII-1379 įsigaliojimo (2019-01-01) paskirtas į pareigas ir įstatymo Nr. XIII-1379 įsigaliojimo dieną (2019-01-01) ėjęs Respublikos Prezidento kanceliarijos kanclerio pareigas, toliau eina pareigas iki Respublikos Prezidento kadencijos pabaigos. Respublikos Prezidento kanceliarijos kancleris atleidžiamas paskutinę Respublikos Prezidento kadencijos dieną Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1379](../../pakeitimai/2018/XIII-1379.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12047
 
 4. Respublikos Prezidento kanceliarijos nuostatus ir struktūrą tvirtina Respublikos Prezidentas.
 
@@ -340,3 +343,8 @@ Lietuvos Respublikos Prezidento įstatymo pakeitimo įstatymas
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT19-N9/2017](../../pakeitimai/2017/KT19-N9_2017.md), 2017-12-15, paskelbta TAR 2017-12-15, i. k. 2017-20254
 Dėl Lietuvos Respublikos Prezidento įstatymo 23 straipsnio 4 dalies atitikties Lietuvos Respublikos Konstitucijai
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1379](../../pakeitimai/2018/XIII-1379.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12047
+Lietuvos Respublikos Prezidento įstatymo Nr. I-56 13 straipsnio pakeitimo įstatymas
