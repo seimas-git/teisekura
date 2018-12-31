@@ -226,4 +226,4 @@ Pataisos pareigūnų veiksmai skundžiami pataisos pareigūną į pareigas pasky
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
