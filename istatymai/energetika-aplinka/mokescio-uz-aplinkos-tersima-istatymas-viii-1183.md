@@ -545,8 +545,8 @@ APMOKESTINAMOSIOS PAKUOTĖS RŪŠYS IR MOKESČIO TARIFAI
  Kombinuota pakuotė
  579
 
- Metalinė pakuotė
- 753
+ Metalinė pakuotė TAR pastaba. Šios nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių mokestį už aplinkos teršimą
+ 186
 
  Popierinė ir kartoninė pakuotė
  28
@@ -559,6 +559,7 @@ APMOKESTINAMOSIOS PAKUOTĖS RŪŠYS IR MOKESČIO TARIFAI
 [Nr. X-516](../../pakeitimai/2006/X-516.md), 2006-03-16, Žin., 2006, Nr. 32-1111 (2006-03-23)
 Priedo pakeitimai:
 [Nr. XII-1195](../../pakeitimai/2014/XII-1195.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14128
+[Nr. XIII-1792](../../pakeitimai/2018/XIII-1792.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21120
 
 Lietuvos Respublikos
 mokesčio už aplinkos teršimą
@@ -672,8 +673,7 @@ mokesčio už aplinkos teršimą
 įstatymo
 7 priedėlis
 
-MOKESČIO UŽ APLINKOS TERŠIMĄ SĄVARTYNE ŠALINAMOMIS
-ATLIEKOMIS TARIFAI
+MOKESČIO UŽ APLINKOS TERŠIMĄ SĄVARTYNE ŠALINAMOMIS ATLIEKOMIS TARIFAI
 
  Sąvartyne šalinamų atliekų rūšis
  Mokesčio tarifai, Eur/t faktiškai pašalintų atliekų
@@ -688,7 +688,7 @@ ATLIEKOMIS TARIFAI
  3
  3
  5
- 21,72
+ 5
  27,51
 
  2. Inertinių atliekų sąvartyne šalinamos atliekos ir nepavojingųjų atliekų sąvartyno atskirose sekcijose šalinamos asbesto atliekos
@@ -709,6 +709,7 @@ Papildyta priedu:
 [Nr. XII-1328](../../pakeitimai/2015/XII-1328.md), 2014-11-13, paskelbta TAR 2014-12-01, i. k. 2014-18284
 Priedo pakeitimai:
 [Nr. XII-2244](../../pakeitimai/2015/XII-1328.md), 2015-12-23, paskelbta TAR 2015-12-30, i. k. 2015-21031
+[Nr. XIII-1793](../../pakeitimai/2018/XIII-1792.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21122
 
 Lietuvos Respublikos
 mokesčio už aplinkos teršimą
@@ -842,6 +843,16 @@ Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-321](../../pakeitimai/2017/XIII-321.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07680
 Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 5 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1792](../../pakeitimai/2018/XIII-1792.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21120
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 4 priedėlio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1793](../../pakeitimai/2018/XIII-1792.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21122
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 7 priedėlio pakeitimo įstatymas
 
 * Išskyrus:
 kietąsias daleles, susidarančias deginant kietąjį, skystąjį arba dujinį kurą;
