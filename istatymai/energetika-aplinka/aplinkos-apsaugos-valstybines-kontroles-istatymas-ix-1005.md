@@ -136,12 +136,12 @@ Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje organizuoja Aplink
 
 6 straipsnis. Aplinkos apsaugos valstybinės kontrolės vykdymas
 
-Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo biudžetinės įstaigos Aplinkos apsaugos departamentas, Aplinkos apsaugos agentūra, Valstybinė miškų tarnyba, Valstybinei saugomų teritorijų tarnybai prie Aplinkos ministerijos pavaldžios parkų ir rezervatų direkcijos, Lietuvos geologijos tarnyba prie Aplinkos ministerijos (toliau – aplinkos apsaugos valstybinę kontrolę vykdančios institucijos).
-
+Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo biudžetinė įstaiga Aplinkos apsaugos departamentas.
 Straipsnio pakeitimai:
 [Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
 [Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
 [Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+
 Straipsnio pakeitimai:
 [Nr. XII-1952](../../pakeitimai/2015/XII-1952.md), 2015-10-01, paskelbta TAR 2015-10-08, i. k. 2015-14939
 [Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
