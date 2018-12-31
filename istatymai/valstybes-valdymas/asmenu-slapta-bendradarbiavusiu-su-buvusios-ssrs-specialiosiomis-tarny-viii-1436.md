@@ -178,7 +178,9 @@ Papildyta straipsnio dalimi:
 
 2) eiti prokurorų, valstybės kontrolės pareigūnų, statutinių valstybės tarnautojų pareigų;
 
-3) eiti valstybės tarnautojo ar civilio statutinio valstybės tarnautojo pareigų krašto apsaugos sistemoje, atlikti tikrosios karo tarnybos;
+3) eiti valstybės tarnautojo pareigų krašto apsaugos sistemoje, atlikti tikrosios karo tarnybos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1816](../../pakeitimai/2018/XIII-1816.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21836
 
 4) eiti valstybės tarnautojo pareigų Valstybės saugumo departamente;
 
@@ -219,7 +221,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -242,3 +244,8 @@ Lietuvos Respublikos asmenų, slapta bendradarbiavusių su buvusios SSRS special
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1911](../../pakeitimai/2015/XII-1911.md), 2015-06-30, paskelbta TAR 2015-07-03, i. k. 2015-10826
 Lietuvos Respublikos asmenų, slapta bendradarbiavusių su buvusios SSRS specialiosiomis tarnybomis, registracijos, prisipažinimo, įskaitos ir prisipažinusiųjų apsaugos įstatymo Nr. VIII-1436 8 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1816](../../pakeitimai/2018/XIII-1816.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21836
+Lietuvos Respublikos asmenų, slapta bendradarbiavusių su buvusios SSRS specialiosiomis tarnybomis, registracijos, prisipažinimo, įskaitos ir prisipažinusiųjų apsaugos įstatymo Nr. VIII-1436 9 straipsnio pakeitimo įstatymas
