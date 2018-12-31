@@ -28,21 +28,43 @@ Straipsnio dalies pakeitimai:
 
 1. Buitinis gamtinių dujų vartotojas (toliau – buitinis vartotojas) – fizinis asmuo, perkantis gamtines dujas asmeninėms, šeimos ar namų ūkio reikmėms, nesusijusioms su ūkine komercine ar profesine veikla.
 
-2. Didmeninis gamtinių dujų vartotojas (toliau – didmeninis vartotojas) – asmuo, išskyrus perdavimo sistemos operatorių ar skirstymo sistemos operatorių, perkantis gamtines dujas perparduoti.
+2. Didmeninis gamtinių dujų vartotojas (toliau – didmeninis vartotojas) – asmuo, išskyrus perdavimo sistemos operatorių, regioninės gamtinių dujų rinkos zonos operatorių ar skirstymo sistemos operatorių, perkantis gamtines dujas perparduoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 3. Energetikos reguliavimo institucijų bendradarbiavimo agentūra – agentūra, įkurta 2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 713/2009, įsteigiančiu Energetikos reguliavimo institucijų bendradarbiavimo agentūrą (OL 2009 L 211, p. 1).
 
 4. Gamtinės dujos – iš žemės gelmių išgaunamų angliavandenilių mišinys, kuris normaliomis sąlygomis yra dujinės būsenos, taip pat SGD, biodujos, dujos, pagamintos iš biomasės, ir kitos nustatytus reikalavimus atitinkančios dujos, kurios gali būti tiekiamos į gamtinių dujų sistemą arba ja transportuojamos.
 
-5. Gamtinių dujų birža – prekybos gamtinėmis dujomis sistema, organizuojama rinkos operatoriaus ir (arba) energijos išteklių biržos operatoriaus, kaip tai numatyta Lietuvos Respublikos energijos išteklių rinkos įstatyme, Prekybos gamtinėmis dujomis taisyklėse nustatyta tvarka ir sąlygomis.
+5. Gamtinių dujų birža – centralizuota prekybos gamtinėmis dujomis sistema.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+
+51. Gamtinių dujų biržos operatorius (toliau – biržos operatorius) – asmuo, šio įstatymo nustatyta tvarka organizuojantis prekybą gamtinėmis dujomis, administruojantis gamtinių dujų biržą ir turintis gamtinių dujų biržos operatoriaus licenciją.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 6. Gamtinių dujų gavybos tinklas (toliau – gavybos tinklas) – vamzdynas ar vamzdynų tinklas, eksploatuojamas ir (arba) įrengtas kaip naftos ar gamtinių dujų gavybos objekto dalis arba naudojamas gamtinėms dujoms perduoti iš vieno ar kelių tokių objektų į perdirbimo gamyklą, galutinį pakrantės terminalą arba kitą terminalą.
+
+61. Gamtinių dujų išleidimo taškas (toliau – išleidimo taškas) – vieta, kurioje gamtinės dujos išleidžiamos iš perdavimo sistemos į kitą perdavimo sistemą, požeminę gamtinių dujų saugyklą, skirstymo sistemą ar tiesiogiai prie perdavimo sistemos prijungtą gamtinių dujų vartotojo sistemą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+
+62. Gamtinių dujų įleidimo ir išleidimo taškų sistema (toliau – įleidimo ir išleidimo taškų sistema) – visus gamtinių dujų įleidimo ir išleidimo taškus regioninės gamtinių dujų rinkos zonoje apimanti sistema, suteikianti teisę sistemos naudotojams, turintiems sutartis su gamtinių dujų perdavimo sistemos operatoriumi (operatoriais), laisvai rezervuoti gamtinių dujų įleidimo ir išleidimo pajėgumus kiekvienam įleidimo į sistemą ir išleidimo iš sistemos taškui ir taip užtikrinti gamtinių dujų transportavimą per regioninės gamtinių dujų rinkos zoną.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+
+63. Gamtinių dujų įleidimo taškas (toliau – įleidimo taškas) – vieta, kurioje gamtinės dujos įleidžiamos į perdavimo sistemą iš gretimos perdavimo sistemos, SGD terminalo ar požeminės gamtinių dujų saugyklos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 7. Gamtinių dujų įmonė – asmuo, kuris verčiasi bent viena iš šių rūšių veikla: gamtinių dujų gavyba, perdavimu, skirstymu, skystinimu, tiekimu, laikymu, SGD pakartotiniu dujinimu ir SGD perkrova, ir yra atsakingas už susijusius su šių rūšių veikla komercinius, techninius ir (arba) eksploatavimo įpareigojimus.
 
 8. Gamtinių dujų įmonių paslaugos – gamtinių dujų įmonių teikiamos paslaugos sistemos naudotojams ir gamtinių dujų vartotojams: gamtinių dujų perdavimas, skirstymas, skystinimas, laikymas, tiekimas, garantinis tiekimas, SGD pakartotinis dujinimas, vartotojų sistemų prijungimas, balansavimas ar kitos su gamtinėmis dujomis susijusios papildomos paslaugos, būtinos naudojantis perdavimo sistema, skirstymo sistema, SGD saugyklomis ir (arba) SGD sistema (išskyrus įrenginius, skirtus vien tik perdavimo sistemos operatoriams, atliekantiems savo funkcijas) ir jas eksploatuojant, įskaitant apkrovos balansavimo, gamtinių dujų maišymo, inertinių gamtinių dujų įleidimo paslaugas ir SGD perkrovą.
 
-9. Gamtinių dujų kainų reguliavimo periodas – penkerių metų laikotarpis, kuriam yra nustatoma reguliuojamos gamtinių dujų kainos viršutinė riba ir principai, kuriais remiantis šios kainos viršutinė riba gali būti koreguojama iki reguliavimo periodo pabaigos.
+9. Gamtinių dujų kainų reguliavimo periodas – penkerių metų laikotarpis, kuriam yra nustatoma reguliuojamos gamtinių dujų kainos ir (ar) reguliuojamų gamtinių dujų paslaugų pajamų viršutinė riba ir principai, kuriais remiantis šios kainos ir (ar) šių paslaugų pajamų viršutinė riba gali būti koreguojama iki reguliavimo periodo pabaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 10. Gamtinių dujų laikymas – gamtinių dujų sandėliavimas gamtinių dujų saugykloje.
 
@@ -68,7 +90,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1256](../../pakeitimai/2018/XIII-1256.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09924
 
-21. Gamtinių dujų rinkos operatorius (toliau – rinkos operatorius) – asmuo, organizuojantis prekybą gamtinėmis dujomis gamtinių dujų biržoje ir turintis šios veiklos licenciją.
+21. Neteko galios nuo 2019-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 22. Gamtinių dujų saugykla (toliau – saugykla) – gamtinių dujų įmonei nuosavybės teise priklausantis ir (arba) jos eksploatuojamas įrenginys gamtinėms dujoms laikyti, įskaitant įrenginius SGD laikyti, išskyrus tuos įrenginius ar įrenginių dalį, kurie naudojami gamtinių dujų gavybos operacijoms, SGD pakartotiniam dujinimui, mažos apimties SGD pakartotiniam dujinimui ir (arba) SGD perkrovai vykdyti, ir įrenginius, skirtus vien tik perdavimo sistemos operatoriams, atliekantiems savo funkcijas.
 
@@ -76,7 +100,9 @@ Straipsnio dalies pakeitimai:
 
 24. Gamtinių dujų sistema – gamtinių dujų įmonei nuosavybės teise priklausantys ir (ar) gamtinių dujų įmonės valdomi magistraliniai dujotiekiai, skirstomieji dujotiekiai, SGD sistema ir (arba) gamtinių dujų saugyklos, gamtinių dujų laikymo vamzdyne įrenginiai ir įrenginiai papildomoms paslaugoms teikti bei susijusių įmonių įrenginiai, kurie reikalingi suteikiant teisę naudotis perdavimo, skirstymo ir SGD sistema.
 
-25. Gamtinių dujų sistemos balansavimas (toliau – sistemos balansavimas) – pristatomo ir paimamo gamtinių dujų kiekio perdavimo ir (ar) skirstymo sistemose išlyginimas.
+25. Gamtinių dujų sistemos balansavimas (toliau – sistemos balansavimas) – įleidžiamo ir išleidžiamo gamtinių dujų kiekio perdavimo ir (ar) skirstymo sistemose išlyginimas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 26. Gamtinių dujų sistemos naudotojas (toliau – sistemos naudotojas) – su gamtinių dujų sistemos operatoriumi sudaręs sutartį asmuo, kuris tiekia gamtines dujas į sistemą arba kuriam jos tiekiamos iš sistemos.
 
@@ -144,7 +170,17 @@ Straipsnio dalies pakeitimai:
 
 56. Nedujofikuota teritorija – šalies teritorija, kurioje nėra įrengtų sistemų ir nė vienai gamtinių dujų įmonei nustatyta tvarka nėra išduota licencija verstis gamtinių dujų perdavimo ar skirstymo veikla.
 
-57. Prekyba gamtinėmis dujomis gamtinių dujų biržoje (toliau – prekyba gamtinių dujų biržoje) – gamtinių dujų įsigijimas ir (arba) pardavimas gamtinių dujų biržoje.
+57. Prekyba gamtinėmis dujomis gamtinių dujų biržoje (toliau – prekyba gamtinių dujų biržoje) – gamtinių dujų įsigijimas ir (ar) pardavimas gamtinių dujų biržoje pagal biržos operatoriaus prekybos gamtinių dujų biržoje reglamento nustatytas taisykles ir sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+
+571. Regioninės gamtinių dujų rinkos zona (toliau – regioninės rinkos zona) –prekybos gamtinėmis dujomis zona, apimanti kelių valstybių narių perdavimo sistemų operatorių veiklos teritorijas ir turinti bendrą gamtinių dujų perdavimo sistemų balansavimo zoną, biržos operatorių, bendrus kainodaros elementus ir priežiūros sistemą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+
+572. Regioninės gamtinių dujų rinkos zonos operatorius (toliau – regioninės rinkos zonos operatorius) – šiame įstatyme nustatytus reikalavimus atitinkantis juridinis asmuo, įsteigtas regioninės rinkos zonos perdavimo sistemų balansavimo funkcijoms atlikti ir valdomas regioninės rinkos zonoje veikiančių perdavimo sistemos operatorių.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 58. Susijusi įmonė – bet kokios teisinės formos įmonė, kurią su gamtinių dujų įmone sieja bendri dalyviai (dalyvavimas), kontrolė (kai turima 20 procentų ar daugiau akcijų arba balsavimo teisė, arba teisė skirti valdymo organų narius) ar vadovai, taip pat įmonė, priklausanti tiems patiems akcininkams.
 
@@ -168,10 +204,12 @@ Straipsnio dalies pakeitimai:
 
 68. Vietinė gamtinių dujų bendrojo naudojimo sistema (toliau – vietinė bendrojo naudojimo sistema) – asmeniui (asmenims) nuosavybės teise priklausanti arba jo (jų) valdoma ribotoje teritorijoje įrengta gamtinių dujų skirstymo sistemos dalis, kuria gamtinės dujos tiekiamos ne mažiau kaip dviem vartotojams.
 
-69. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas) ir kituose teisės aktuose.
+69. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas), Lietuvos Respublikos statybos įstatyme ir kituose teisės aktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
+
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
-
 Straipsnio pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
 
@@ -299,9 +337,10 @@ Straipsnio punkto pakeitimai:
 
 2. Komisija, įgyvendindama jai pavestas funkcijas, turi pareigą:
 
-1) vadovaudamasi skaidrumo kriterijais, poreikiu didinti energijos vartojimo efektyvumą, tiekimo saugumą, integruoti rinką, nustatyti ar patvirtinti perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainų viršutines ribas, jų skaičiavimo metodikas ir nustatyti ar patvirtinti konkrečias sistemos balansavimo, buitinių vartotojų prijungimo prie tinklo ir SGD perkrovos paslaugų kainas;
+1) vadovaudamasi skaidrumo kriterijais, poreikiu didinti energijos vartojimo efektyvumą, tiekimo saugumą, integruoti rinką, nustatyti ar patvirtinti perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainų ir (ar) pajamų viršutines ribas, jų skaičiavimo metodikas ir nustatyti ar patvirtinti konkrečias sistemos balansavimo, buitinių vartotojų prijungimo prie tinklo ir SGD perkrovos paslaugų kainas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 2) nustatyti prekybos gamtinėmis dujomis priežiūros tvarką;
 Straipsnio punkto pakeitimai:
@@ -367,13 +406,15 @@ GAMTINIŲ DUJŲ SEKTORIAUS TAISYKLĖS
 
 9 straipsnis. Kainų reguliavimas
 
-1. Gamtinių dujų sektoriuje nustatydama viršutines paslaugų kainų ribas, Komisija reguliuoja perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainas.
+1. Gamtinių dujų sektoriuje nustatydama viršutines paslaugų kainų ir (ar) pajamų ribas, Komisija reguliuoja perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
-2. Gamtinių dujų sektoriuje nustatydama konkrečias paslaugų kainas, Komisija reguliuoja tikslines gamtinių dujų kainas, gamtinių dujų sistemos balansavimo, buitinių vartotojų prijungimo prie gamtinių dujų sistemos, SGD perkrovos paslaugų kainas ir tiekimo saugumo papildomos dedamosios prie gamtinių dujų perdavimo kainos dydį (toliau – papildoma dedamoji).
+2. Gamtinių dujų sektoriuje nustatydama konkrečias paslaugų kainas, Komisija reguliuoja gamtinių dujų sistemos balansavimo, buitinių vartotojų prijungimo prie gamtinių dujų sistemos, SGD perkrovos paslaugų kainas ir tiekimo saugumo papildomos dedamosios prie gamtinių dujų perdavimo kainos dydį (toliau – papildoma dedamoji).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 3. Komisija rengia ir tvirtina šio straipsnio 1 ir 2 dalyse nurodytų paslaugų kainų nustatymo metodikas.
 
@@ -385,13 +426,17 @@ Straipsnio dalies pakeitimai:
 
 3) nustato sąnaudų padengimo mechanizmą, kuris turi skatinti efektyvumą ir, kiek įmanoma, padidinti ilgalaikę naudą vartotojams. Tuo tikslu Komisija turi atsižvelgti į kainų rodiklius, taikomus palyginamose rinkose.
 
-5. Nustatant šio straipsnio 1 ir 2 dalyse nurodytas reguliuojamas viršutines paslaugų kainų ribas ar konkrečias paslaugų kainas, turi būti numatytos būtinos investicijos, užtikrinančios efektyvią gamtinių dujų įmonės veiklą.
+5. Nustatant šio straipsnio 1 ir 2 dalyse nurodytas reguliuojamas viršutines paslaugų kainų ir (ar) pajamų ribas ar konkrečias paslaugų kainas, turi būti numatytos būtinos investicijos, užtikrinančios efektyvią gamtinių dujų įmonės veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 6. Gamtinių dujų tiekimo kaina yra reguliuojama, kai Komisijos pagal šio įstatymo 11 straipsnį atliekamo rinkos tyrimo metu yra nustatoma, kad dėl veiksmingos konkurencijos trūkumo asmuo taiko pernelyg dideles kainas, tai yra palyginamosios analizės metodu įvertintas vidutines kainas, viršijančias gamtinių dujų ir gamtinių dujų tiekimo paslaugos kainas, arba naudoja kainų spaudimą, tuo darydamas žalą rinkos dalyviams.
 
 7. Komisija, pagal šio straipsnio 6 dalį reguliuodama gamtinių dujų tiekimo kainas, turi teisę dujų įmonei taikyti šio straipsnio 4 dalyje nurodytas priemones.
 
-8. Kol asmuo per Komisijos nurodytą protingą terminą įgyvendina šio straipsnio 4 dalyje nustatytus reikalavimus, Komisija turi teisę nustatyti laikiną tiekimo kainos viršutinę ribą, atsižvelgdama į tiesioginiais ir netiesioginiais sąnaudų vertinimo metodais gautus duomenis apie atitinkamas sąnaudas. Nustatydama laikiną tiekimo kainos viršutinę ribą, Komisija lygina atitinkamų paslaugų kainų rodiklius, atsižvelgdama į kitų valstybių narių, panašaus išsivystymo užsienio valstybių ir Lietuvos Respublikos praktiką. Komisija, nustatydama tiekimo kainos viršutinę ribą, be šioje dalyje išvardytų kriterijų, vertina atitinkamų didmeninių ir mažmeninių kainų santykį.
+8. Kol asmuo per Komisijos nurodytą terminą įgyvendina šio straipsnio 4 dalyje nustatytus reikalavimus, Komisija turi teisę nustatyti laikiną tiekimo kainą, atsižvelgdama į tiesioginiais ir netiesioginiais sąnaudų vertinimo metodais gautus duomenis apie atitinkamas sąnaudas. Nustatydama laikiną tiekimo kainą, Komisija lygina atitinkamų paslaugų kainų rodiklius, atsižvelgdama į kitų valstybių narių, panašaus išsivystymo užsienio valstybių ir Lietuvos Respublikos praktiką. Komisija, nustatydama tiekimo kainą, be šioje dalyje išvardytų kriterijų, vertina atitinkamų didmeninių ir mažmeninių kainų santykį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 9. Komisija, motyvuotai nusprendusi, kad, net ir įgyvendinus šio straipsnio 4 dalyje nustatytus reikalavimus, veiksminga konkurencija gamtinių dujų tiekimo rinkoje nebus užtikrinta, didelę įtaką gamtinių dujų tiekimo rinkoje turinčiam asmeniui gali nustatyti pagrįstus ir proporcingus įpareigojimus, įskaitant įpareigojimą nesudaryti kliūčių kitiems rinkos dalyviams patekti į rinką ar neriboti konkurencijos nustatant nepagrįstas kainas, nedaryti geresnių sąlygų atskiriems vartotojams ar nepagrįstai neteikti paslaugų, taip pat įpareigojimus užtikrinti Komisijos nustatytą paslaugų kokybę. Komisija, siekdama apsaugoti vartotojų interesus ir skatinti veiksmingą konkurenciją, turi teisę didelę įtaką dujų tiekimo rinkoje turinčiam asmeniui taikyti individualias kainų kontrolės priemones ir įpareigojimus kainas grįsti sąnaudomis ar kainomis, nustatomomis palyginamose rinkose.
 
@@ -405,17 +450,23 @@ Straipsnio dalies pakeitimai:
 
 14. Gamtinių dujų perdavimo ir skirstymo kainos nustatomos neatsižvelgiant į gamtinių dujų transportavimo atstumą. Vartotojams (sistemos naudotojams) gamtinių dujų skirstymo kainos nustatomos atsižvelgiant į tai, koks gamtinių dujų kiekis yra tiekiamas į gamtinių dujų pristatymo vietą per vienų metų laikotarpį. Buitiniams vartotojams perdavimo ir skirstymo sistemų balansavimo paslauga teikiama gamtinių dujų įmonės lėšomis. Nebuitiniams vartotojams gamtinių dujų perdavimo ir skirstymo kainos nustatomos ir diferencijuojamos pagal gamtinių dujų kiekį ir sistemos pajėgumus. Buitiniams vartotojams gamtinių dujų skirstymo kainos diferencijuojamos pagal suvartojamą gamtinių dujų kiekį. Gamtinių dujų kiekio ir sistemos pajėgumų diferencijavimo principai nustatomi kainų nustatymo metodikose. Siekiant išvengti kryžminio subsidijavimo tarp vartotojų grupių, reguliuojamos kainos ir jų diferencijavimo taisyklės skelbiamos viešai gamtinių dujų įmonių interneto svetainėse, o jų nustatymo principai privalo būti pagrįsti, objektyvūs, skaidrūs ir nediskriminuojantys.
 
-15. Reguliuojamų kainų viršutinės ribos nustatomos penkerių metų gamtinių dujų kainų reguliavimo periodui. Reguliuojamų kainų viršutinės ribos Komisijos sprendimu kartą per metus gali būti koreguojamos pasikeitus infliacijos lygiui, importuojamų (atgabenamų) gamtinių dujų kainoms, mokesčiams, gamtinių dujų kiekiui, gamtinių dujų įmonių veiklą reglamentuojančių teisės aktų reikalavimams, gamtinių dujų įmonėms atlikus su Komisija suderintas investicijas, gamtinių dujų įmonėms nukrypus nuo Komisijos patvirtintose kainų viršutinių ribų skaičiavimo metodikose nustatytų rodiklių. Gamtinių dujų kainų reguliavimo periodas gali būti keičiamas motyvuotu Komisijos sprendimu. Apie sprendimą dėl gamtinių dujų kainų reguliavimo periodo pakeitimo Komisija privalo informuoti Vyriausybę ar jos įgaliotą instituciją. Komisijos sprendimas dėl gamtinių dujų kainų reguliavimo periodo pakeitimo pradedamas taikyti ne anksčiau kaip pasibaigus ankstesniajam gamtinių dujų kainų reguliavimo periodui.
+15. Reguliuojamų kainų ir (ar) pajamų viršutinės ribos nustatomos penkerių metų reguliavimo periodui. Reguliuojamų kainų ir (ar) pajamų viršutinės ribos Komisijos sprendimu kartą per metus gali būti koreguojamos pasikeitus infliacijos lygiui, importuojamų (atgabenamų) gamtinių dujų kainoms, mokesčiams, gamtinių dujų kiekiui (išskyrus atvejus, kai nustatoma pajamų viršutinė riba), gamtinių dujų įmonių veiklą reglamentuojančių teisės aktų reikalavimams, gamtinių dujų įmonėms atlikus su Komisija suderintas investicijas, nepasiekus nustatytos pajamų viršutinės ribos arba ją viršijus, gamtinių dujų įmonėms nukrypus nuo Komisijos patvirtintose kainų ir (ar) pajamų viršutinių ribų skaičiavimo metodikose nustatytų rodiklių. Gamtinių dujų perdavimo pajamų viršutinės ribos nustatomos įvertinus gamtinių dujų perdavimo veiklos pajamų paskirstymą, atliktą pagal perdavimo sistemų operatorių intersisteminio kompensavimo tvarką. Gamtinių dujų kainų reguliavimo periodas gali būti keičiamas motyvuotu Komisijos sprendimu. Apie sprendimą dėl gamtinių dujų kainų reguliavimo periodo pakeitimo Komisija privalo informuoti Vyriausybę ar jos įgaliotą instituciją. Komisijos sprendimas dėl gamtinių dujų kainų reguliavimo periodo pakeitimo pradedamas taikyti ne anksčiau kaip pasibaigus ankstesniajam gamtinių dujų kainų reguliavimo periodui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
-16. Konkrečias perdavimo, laikymo, skirstymo, SGD pakartotinio dujinimo kainas, neviršijančias nustatytų kainų viršutinių ribų, kiekvienais metais nustato gamtinių dujų įmonės. Komisija, patikrinusi ir nustačiusi, kad kainos ir (ar) buitiniams vartotojams nustatyti tarifai apskaičiuoti nesilaikant kainų ir (ar) tarifų nustatymo reikalavimų, nustatytų kainų viršutinių ribų skaičiavimo metodikose, kad jos diskriminuoja vartotojus ir (ar) yra klaidingos, gamtinių dujų įmonėms pateikia nurodymus dėl konkrečių kainų ir tarifų skaičiavimo. Gamtinių dujų įmonės kainas ir (ar) tarifus privalo pakoreguoti per 15 dienų nuo Komisijos nurodymų gavimo. Jeigu gamtinių dujų įmonės nevykdo Komisijos reikalavimo, Komisija vienašališkai nustato konkrečias kainas ir (ar) tarifus.
+16. Konkrečias perdavimo, laikymo, skirstymo, SGD pakartotinio dujinimo kainas, neviršijančias nustatytų kainų ir (ar) pajamų viršutinių ribų, kiekvienais metais nustato gamtinių dujų įmonės. Konkrečios perdavimo, SGD pakartotinio dujinimo, laikymo, skirstymo kainos gali būti nustatomos du kartus per metus. Komisija, patikrinusi ir nustačiusi, kad kainos ir (ar) buitiniams vartotojams nustatyti tarifai apskaičiuoti nesilaikant kainų ir (ar) tarifų nustatymo reikalavimų, nustatytų kainų viršutinių ribų skaičiavimo metodikose, kad jos diskriminuoja vartotojus ir (ar) yra klaidingos, gamtinių dujų įmonėms pateikia nurodymus dėl konkrečių kainų ir tarifų skaičiavimo. Gamtinių dujų įmonės kainas ir (ar) tarifus privalo pakoreguoti per 15 dienų nuo Komisijos nurodymų gavimo. Jeigu gamtinių dujų įmonės nevykdo Komisijos reikalavimo, Komisija vienašališkai nustato konkrečias kainas ir (ar) tarifus.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 17. Gamtinių dujų įmonės buitiniams vartotojams tarifus nustato kas pusę metų. Buitiniams vartotojams nustatytą tarifą sudaro prognozuojamų gamtinių dujų (produkto), įskaitant SGD pakartotinį dujinimą, SGD perkrovą ir gamtinių dujų pristatymą iki mažos apimties SGD pakartotinio dujinimo įrenginio, konkrečių perdavimo, skirstymo, laikymo, tiekimo, papildomos dedamosios kainų ir skirtumo tarp ankstesnio tarifų galiojimo laikotarpio prognozuotų ir faktinių gamtinių dujų (produkto) kainų suma. Gamtinių dujų įmonės konkrečius tarifus pateikia tvirtinti Komisijai, kuri šiuos tarifus tikrina ir priima sprendimus dėl jų šiame straipsnyje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+
+18. Komisija suderina perdavimo sistemos operatoriaus pateiktą perdavimo sistemų operatorių intersisteminio kompensavimo tvarką, parengtą pagal Reglamento (ES) Nr. 2017/460 10 straipsnyje nurodytas gaires.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 10 straipsnis. Konkurencijos priežiūra energetinių išteklių rinkoje
 
@@ -529,13 +580,24 @@ Papildyta straipsniu:
 
 1. Būti mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovu turi teisę:
 
-1) Lietuvos Respublikos juridinis asmuo, kita organizacija ar jų padalinys, turintys Valstybinės energetikos inspekcijos prie Energetikos ministerijos Energetikos įstatymo nustatyta tvarka išduotą atestatą eksploatuoti gamtinių dujų įrenginius;
+1) Lietuvos Respublikos juridinis asmuo, kita organizacija ar jų padalinys, turintys Valstybinės energetikos inspekcijos prie Energetikos ministerijos Energetikos įstatymo nustatyta tvarka išduotą gamtinių dujų įrenginių įrengimo veiklos atestatą;
 
-2) valstybės narės juridinis asmuo, kita organizacija ar jų padalinys, turintys Valstybinės energetikos inspekcijos prie Energetikos ministerijos Energetikos įstatymo nustatyta tvarka išduotą atestatą eksploatuoti gamtinių dujų įrenginius.
+2) valstybės narės juridinis asmuo, kita organizacija ar jų padalinys, turintys Valstybinės energetikos inspekcijos prie Energetikos ministerijos Energetikos įstatymo nustatyta tvarka išduotą gamtinių dujų įrenginių įrengimo veiklos atestatą.
 
-2. Įrengti mažo ir (ar) vidutinio slėgio kriterijus atitinkančias dujų sistemas pastatuose turi teisę šio straipsnio 1 dalies 1 ir 2 punktuose nurodyti asmenys ir Lietuvos Respublikos ar kitos valstybės narės fiziniai asmenys, turintys Valstybinės energetikos inspekcijos prie Energetikos ministerijos Energetikos įstatymo nustatyta tvarka išduotą atestatą eksploatuoti gamtinių dujų įrenginius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
 
-3. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovas privalo:
+2. Įrengti mažo ir (ar) vidutinio slėgio kriterijus atitinkančias vartotojo sistemas, išskyrus mažo ir (ar) vidutinio slėgio kriterijus atitinkančias vartotojo sistemas ypatinguosiuose statiniuose, turi teisę šio straipsnio 1 dalies 1 ir 2 punktuose nurodyti asmenys ir Lietuvos Respublikos ar kitos valstybės narės fiziniai asmenys, turintys Valstybinės energetikos inspekcijos prie Energetikos ministerijos Energetikos įstatymo nustatyta tvarka išduotą gamtinių dujų įrenginių įrengimo veiklos atestatą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
+
+3. Įrengti mažo ir (ar) vidutinio slėgio kriterijus atitinkančias dujų sistemas statiniuose turi teisę Lietuvos Respublikos statybos įstatyme nurodyti asmenys, kuriems suteikta teisė būti ypatingųjų statinių statybos rangovais ir vykdyti statinio dujų inžinerinių sistemų įrengimo darbus.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
+
+4. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovas privalo:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
 
 1) vykdyti mažo ir (ar) vidutinio slėgio dujotiekių įrengimo darbus pagal mažo ir (ar) vidutinio slėgio dujotiekių įrengimo projektą, šio įstatymo ir kitų teisės aktų nuostatas;
 
@@ -549,13 +611,17 @@ Papildyta straipsniu:
 
 6) gauti skirstymo sistemos operatoriaus leidimą, suteikiantį teisę vykdyti darbus skirstymo sistemos objektuose.
 
-4. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovas turi teisę:
+5. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovas turi teisę:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
 
 1) pasitelkti savo prievolėms įvykdyti kitus asmenis (subrangovus), jeigu kiti įstatymai ar rangos sutartis nenustato, kad užduotį privalo įvykdyti pats rangovas;
 
 2) gauti iš užsakovo mažo ir (ar) vidutinio slėgio dujotiekių įrengimo projektą.
 
-5. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovas turi ir kitų teisių ir pareigų, numatytų Civiliniame kodekse ir kituose įstatymuose.
+6. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovas turi ir kitų teisių ir pareigų, numatytų Civiliniame kodekse ir kituose įstatymuose.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
 
 Papildyta straipsniu:
 [Nr. XIII-267](../../pakeitimai/2016/XII-2782.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05921
@@ -657,19 +723,25 @@ LICENCIJOS, ATESTATAI IR LEIDIMAI GAMTINIŲ DUJŲ SEKTORIUJE
 
 4) SGD pakartotinio dujinimo;
 
-5) rinkos operatoriaus.
+5) biržos operatoriaus.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 2. Gamtinių dujų sektoriuje leidimais reguliuojama tiekimo, išskyrus prekybą gamtinių dujų biržoje ir degalinėse, veikla.
 
 3. Asmenims, siekiantiems gamtinių dujų sektoriuje vykdyti licencijuojamą ir leidimais reguliuojamą veiklą, licencijos ir leidimai šio įstatymo ir Energetikos įstatymo nustatytomis sąlygomis ir tvarka išduodami vadovaujantis veiklos saugumo, patikimumo ir nediskriminavimo principais, nesiekiant apriboti rinkos dalyvių skaičiaus ir neterminuotam laikui.
 
-4. Gamtinių dujų perdavimo, skirstymo, laikymo, tiekimo, SGD pakartotinio dujinimo, rinkos operatoriaus licencijavimo ir tiekimo leidimų išdavimo taisykles (toliau – Licencijavimo taisyklės) tvirtina Vyriausybė arba jos įgaliota institucija. Licencijas išduoda, sustabdo jų galiojimą, panaikina galiojimo sustabdymą, panaikina jų galiojimą, keičia, tikslina licencijas, prireikus išduoda licencijų dublikatus ir licencijuojamą veiklą kontroliuoja Komisija.
+4. Gamtinių dujų perdavimo, skirstymo, laikymo, tiekimo, SGD pakartotinio dujinimo, biržos operatoriaus licencijavimo ir tiekimo leidimų išdavimo taisykles (toliau – Licencijavimo taisyklės) tvirtina Vyriausybė arba jos įgaliota institucija. Licencijas išduoda, sustabdo jų galiojimą, panaikina galiojimo sustabdymą, panaikina jų galiojimą, keičia, tikslina licencijas, prireikus išduoda licencijų dublikatus ir licencijuojamą veiklą kontroliuoja Komisija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 5. Perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo licencijos išduodamos Lietuvos Respublikoje įsteigtam juridiniam asmeniui arba kitos valstybės narės juridinio asmens ar kitos organizacijos padaliniui, įsteigtam Lietuvos Respublikoje. Licencijos išduodamos asmenims, turintiems pakankamus technologinius, finansinius ir vadybinius pajėgumus, leidžiančius tinkamai vykdyti licencijuojamos veiklos sąlygas. Asmenų technologinius, finansinius ir vadybinius pajėgumus ir jų įvertinimo tvarką nustato Komisija, atsižvelgdama į šiuos kriterijus:
 
 1) asmenys, siekiantys įgyti sistemos operatoriaus licenciją ir vykdantys sistemos operatoriaus veiklą, privalo nuosavybės teise, kaip nurodyta šiame įstatyme, ar kitais teisėtais pagrindais valdyti perdavimo ar skirstymo sistemas;
 
-2) asmenys, siekiantys įgyti rinkos operatoriaus licenciją ir vykdantys rinkos operatoriaus veiklą, privalo nuosavybės teise ar kitais teisėtais pagrindais valdyti technines priemones, skirtas prisijungti prie perdavimo sistemos operatoriaus informacinio komplekso, ryšio priemones, reikalingas pranešimams iš rinkos dalyvių gauti ir jiems siųsti, ir programinę įrangą, kurios reikia licencijuojamai veiklai vykdyti;
+2) asmenys, siekiantys įgyti biržos operatoriaus licenciją ir vykdantys biržos operatoriaus veiklą, privalo nuosavybės teise ar kitais teisėtais pagrindais valdyti technines priemones, skirtas prisijungti prie perdavimo sistemos operatoriaus informacinio komplekso, ryšio priemones, reikalingas pranešimams iš rinkos dalyvių gauti ir jiems siųsti, ir programinę įrangą, kurios reikia licencijuojamai veiklai vykdyti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 3) asmenys, siekiantys įgyti skirstymo operatoriaus licenciją ir vykdantys skirstymo operatoriaus veiklą, privalo nuosavybės teise ar kitais teisėtais pagrindais valdyti pagal teisės aktų reikalavimus įrengtą skirstymo sistemą, kuri turi būti sujungta su veikiančia perdavimo ar skirstymo sistema, leidžiančią užtikrinti gamtinių dujų pristatymą vartotojams;
 
@@ -685,11 +757,13 @@ LICENCIJOS, ATESTATAI IR LEIDIMAI GAMTINIŲ DUJŲ SEKTORIUJE
 
 7. Perdavimo ir skirstymo licencijose nurodomos perdavimo ir skirstymo teritorijos, kuriose atitinkamą licenciją turintis asmuo turi išskirtines licencijoje nurodytos veiklos vykdymo teises ir pareigas.
 
-8. Komisija teikia informaciją Europos Komisijai apie atsisakymo išduoti licencijas priežastis.
+8. Komisija teikia informaciją Europos Komisijai apie atsisakymo išduoti perdavimo licencijas priežastis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 9. Asmenys, eksploatuojantys dujų perdavimo, skirstymo sistemas, dujų laikymo įrenginius ar SGD sistemas arba atliekantys energijos vartojimo auditą, privalo turėti Energetikos įstatymo nustatyta tvarka išduotą atestatą eksploatuoti gamtinių dujų įrenginius.
 
-10. Asmenys, kurie vykdo šio straipsnio 1 ir 2 dalyse nurodytą veiklą, neturi teisės įgalioti kitų asmenų vykdyti licencijoje ar leidime nurodytą veiklą ir privalo laikytis šių bendrųjų veiklos sąlygų:
+10. Asmenys, kurie vykdo šio straipsnio 1 ir 2 dalyse nurodytą veiklą, išskyrus šio įstatymo 391 straipsnio 3 dalyje nurodytus atvejus, neturi teisės įgalioti kitų asmenų vykdyti licencijoje ar leidime nurodytą veiklą ir privalo laikytis šių bendrųjų veiklos sąlygų:
 
 1) efektyviai ir ekonomiškai vykdyti licencijuojamą ir leidimais reguliuojamą veiklą, užtikrinti tiekimo patikimumą, reguliarumą, kokybę, vartotojų apsaugą ir aplinkosaugos reikalavimus, nediskriminuoti vartotojų, kitų gamtinių dujų įmonių ir sistemų naudotojų, laikytis sąžiningos konkurencijos, veiklos viešumo ir informavimo principų;
 
@@ -702,6 +776,9 @@ LICENCIJOS, ATESTATAI IR LEIDIMAI GAMTINIŲ DUJŲ SEKTORIUJE
 5) informuoti ir konsultuoti vartotojus ir sistemų naudotojus;
 
 6) užtikrinti, kad būtų laikomasi kitų šiame ir kituose įstatymuose nustatytų pareigų, licencijuojamos ir leidimais reguliuojamos veiklos sąlygų ir reikalavimų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 11. Gamtinių dujų įmonės, vykdydamos licencijuojamą ir (ar) leidimais reguliuojamą veiklą, privalo laikytis Europos Sąjungos teisės ir nacionalinės teisės reikalavimų ir principų bei šiame įstatyme nustatytų įpareigojimų.
 
@@ -722,7 +799,9 @@ Straipsnio pakeitimai:
 
 4. Už licencijuojamos veiklos, leidimus turinčių asmenų veiklos sąlygų ir reikalavimų pažeidimus asmenys, turintys atitinkamos veiklos licencijas, įspėjami apie galimą licencijų ar leidimų galiojimo sustabdymą ar panaikinimą Energetikos įstatymo nustatyta tvarka ir sąlygomis. Licencijos ar leidimo galiojimas sustabdomas, galiojimo sustabdymas panaikinamas, licencijos ar leidimo galiojimas panaikinamas, taip pat licencija ar leidimas yra keičiami Energetikos įstatymo nustatyta tvarka ir sąlygomis.
 
-5. Gamtinių dujų įmonė, numatanti nutraukti licencijuojamą veiklą ir (ar) leidimais reguliuojamą veiklą, privalo ne vėliau kaip prieš 6 mėnesius iki numatomo veiklos nutraukimo apie tai informuoti Komisiją. Tuo atveju, kai pranešime nurodomas asmuo, kuris ketina pasibaigus pranešime nurodytam terminui vykdyti licencijuojamą rinkos operatoriaus, perdavimo, skirstymo veiklą ir atitinka šiai veiklai keliamus reikalavimus, nustatytus šiame įstatyme ir kituose teisės aktuose, ir pranešime nurodomas asmuo Komisijai pateikia įvertinti tokią atitiktį pagrindžiančius dokumentus, pranešimo apie veiklos nutraukimą terminas derinamas Komisijos, pranešimą teikiančio asmens ir licencijuojamą veiklą ketinančio vykdyti asmens sutarimu.
+5. Gamtinių dujų įmonė, numatanti nutraukti licencijuojamą veiklą ir (ar) leidimais reguliuojamą veiklą, privalo ne vėliau kaip prieš 6 mėnesius iki numatomo veiklos nutraukimo apie tai informuoti Komisiją. Tuo atveju, kai pranešime nurodomas asmuo, kuris ketina pasibaigus pranešime nurodytam terminui vykdyti licencijuojamą biržos operatoriaus, perdavimo, skirstymo veiklą ir atitinka šiai veiklai keliamus reikalavimus, nustatytus šiame įstatyme ir kituose teisės aktuose, ir pranešime nurodomas asmuo Komisijai pateikia įvertinti tokią atitiktį pagrindžiančius dokumentus, pranešimo apie veiklos nutraukimą terminas derinamas Komisijos, pranešimą teikiančio asmens ir licencijuojamą veiklą ketinančio vykdyti asmens sutarimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 6. Jeigu sprendimas dėl licencijos ir (ar) leidimo galiojimo sustabdymo ar panaikinimo turi įtakos saugiam vartotojų aprūpinimui gamtinėms dujomis, jis gali įsigalioti ne anksčiau kaip po dviejų mėnesių nuo sprendimo priėmimo dienos. Apie tai, kad numatoma priimti tokį sprendimą, Komisija privalo informuoti Vyriausybę ir Energetikos ministeriją.
 
@@ -780,7 +859,9 @@ SISTEMŲ OPERATORIAI
 
 25 straipsnis. Sistemų operatoriai
 
-1. Lietuvos Respublikoje yra paskiriami perdavimo, skirstymo, laikymo, SGD sistemų ir rinkos operatoriai. Šiuos operatorius šio įstatymo nustatyta tvarka paskiria ir vėliau kontroliuoja, ir prižiūri Komisija.
+1. Lietuvos Respublikoje yra paskiriami perdavimo, skirstymo, laikymo, SGD sistemų ir biržos operatoriai. Šiuos operatorius šio įstatymo nustatyta tvarka paskiria ir vėliau kontroliuoja, ir prižiūri Komisija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 2. Ta pati gamtinių dujų įmonė, atitinkanti šio skirsnio reikalavimus, gali būti bendru perdavimo, laikymo, skirstymo ir SGD sistemos operatoriumi.
 
@@ -905,7 +986,9 @@ Straipsnio pakeitimai:
 
 31 straipsnis. Perdavimo sistemos operatoriaus vykdoma tinklo plėtra ir įgaliojimai priimti sprendimus dėl investavimo
 
-1. Kiekvienais metais perdavimo sistemos operatorius, pasikonsultavęs su suinteresuotaisiais subjektais, Komisijai pateikia dešimties metų tinklo plėtros planą, kuris yra grindžiamas esama ir numatoma pasiūla bei paklausa. Tinklo plėtros plane nurodomos veiksmingos priemonės, skirtos sistemos pajėgumų pakankamumui ir tiekimo saugumui užtikrinti.
+1. Perdavimo sistemos operatorius kas dvejus metus iki einamųjų metų liepos 1 dienos, pasikonsultavęs su suinteresuotaisiais subjektais, Komisijos nustatyta tvarka parengia ir Komisijai pateikia dešimties metų tinklo plėtros planą, kuris yra grindžiamas esama ir numatoma pasiūla bei paklausa. Tinklo plėtros plane nurodomos veiksmingos priemonės, skirtos sistemos pajėgumų pakankamumui ir tiekimo saugumui užtikrinti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 2. Dešimties metų tinklo plėtros plane:
 
@@ -1018,7 +1101,9 @@ Straipsnio dalies pakeitimai:
 
 5. Komisija parengia ir patvirtina prijungimo įkainių nustatymo metodiką. Komisija tvirtina naujų buitinių vartotojų sistemų prijungimo įkainius.
 
-6. Gamtinių dujų įmonė padengia ekonomiškai pagrįstas sistemos plėtros ir prie sistemos prijungiamų asmenų prijungimo išlaidas. Prie sistemos prijungiami asmenys padengia ekonomiškai pagrįstas prijungimo išlaidas viršijančias išlaidas.
+6. Perdavimo ar skirstymo sistemos operatoriai padengia ekonomiškai pagrįstas sistemos plėtros ir prie perdavimo ar skirstymo sistemos prijungiamų vartotojų prijungimo išlaidas. Prie perdavimo ar skirstymo sistemos prijungiami vartotojai padengia ekonomiškai pagrįstas prijungimo išlaidas viršijančias išlaidas. Prie skirstymo sistemos prijungiamas nebuitinis vartotojas turi teisę, suderinęs su skirstymo sistemos operatoriumi, Energetikos ministerijos nustatyta tvarka savo lėšomis organizuoti skirstymo sistemos įrengimo darbus ir ją įrengti, jeigu įrengiamos skirstymo sistemos pajėgumas yra ne mažesnis kaip 40 MWh/val. Šiuo atveju nebuitinio vartotojo atlikti skirstymo sistemos įrengimo darbai laikomi nebuitinio vartotojo prijungimo prie skirstymo sistemos paslaugos dalimi ir ši nebuitinio vartotojo įrengta skirstymo sistema yra skirstymo sistemos operatoriaus nuosavybė. Prie šios skirstymo sistemos prijungiant kitus vartotojus, už jos įrengimą ir (ar) naudojimą įrengimą atlikusiam nebuitiniam vartotojui neatlyginama.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
 
 7. Prijungimo prie esamų gamtinių dujų sistemų išlaidos negali būti pripažintos pagrįstomis, jeigu dėl jų padidėtų kainos esamiems sistemų naudotojams ir gamtinių dujų vartotojams. Naujai dujofikuojamoms teritorijoms atsipirkimo laikotarpiui gali būti nustatyta tokia gamtinių dujų perdavimo ir skirstymo kaina, kuri padengtų investicijas.
 
@@ -1027,7 +1112,9 @@ Straipsnio pakeitimai:
 
 371 straipsnis. Skirstymo sistemos operatoriaus vykdoma tinklo plėtra
 
-1. Skirstymo sistemos operatorius, aptarnaujantis daugiau negu 100 000 vartotojų, iki kiekvienų metų liepos 1 dienos parengia ir savo interneto svetainėje paskelbia dešimties metų tinklo plėtros, atnaujinimo, modernizavimo ir investicijų planą (toliau – investicijų planas). Prieš investicijų plano paskelbimą skirstymo sistemos operatorius viešai konsultuojasi su kompetentingomis valstybės institucijomis ir kitomis suinteresuotomis šalimis. Investicijų plane, be kita ko, nurodomos veiksmingos priemonės, skirtos tiekimo saugumui, patikimumui ir teikiamų paslaugų kokybei užtikrinti.
+1. Skirstymo sistemos operatorius, aptarnaujantis daugiau negu 100 000 vartotojų, kas dvejus metus iki einamųjų metų liepos 1 dienos Komisijos nustatyta tvarka parengia ir savo interneto svetainėje paskelbia dešimties metų tinklo plėtros, atnaujinimo, modernizavimo ir investicijų planą (toliau – investicijų planas). Prieš investicijų plano paskelbimą skirstymo sistemos operatorius viešai konsultuojasi su kompetentingomis valstybės institucijomis ir kitomis suinteresuotomis šalimis. Investicijų plane, be kita ko, nurodomos veiksmingos priemonės, skirtos tiekimo saugumui, patikimumui ir teikiamų paslaugų kokybei užtikrinti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 2. Šio straipsnio 1 dalyje nurodytame investicijų plane, grindžiamame sistemos patikimumu, esama ir numatoma gamtinių dujų pasiūla ir paklausa gamtinių dujų sektoriuje, šio įstatymo reikalavimais, gamtinių dujų patikimumu, leistinu įrangos tarnavimo amžiumi bei išmaniųjų tinklų ir išmaniųjų apskaitos sistemų plėtros gairėmis ir reikalavimais, nurodoma:
 
@@ -1046,24 +1133,20 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
 
-38 straipsnis. Rinkos operatoriaus ir energijos išteklių biržos operatoriaus užduotys ir veikla
-Pakeistas straipsnio pavadinimas:
-[Nr. XII-1530](../../pakeitimai/2014/XII-1530.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21324
+38 straipsnis. Biržos operatoriaus užduotys ir veikla
 
-1. Rinkos operatorius organizuoja prekybą gamtinėmis dujomis pagal Prekybos gamtinėmis dujomis taisykles ir administruoja atsiskaitymus tarp rinkos dalyvių.
+1. Biržos operatorius organizuoja prekybą gamtinėmis dujomis pagal Prekybos gamtinių dujų biržoje reglamentą, suderintą su Komisija ir atitinkantį Prekybos gamtinėmis dujomis taisyklių reikalavimus.
 
-2. Rinkos operatoriaus veikloje patiriamoms gamtinių dujų rinkos administravimo ir susijusioms sąnaudoms padengti rinkos operatorius, suderinęs su Komisija, nustato prekybos gamtinių dujų biržoje įmokas.
+2. Biržos operatoriaus veikloje patiriamoms gamtinių dujų biržos administravimo ir susijusioms sąnaudoms padengti biržos operatorius, suderinęs su Komisija, nustato prekybos gamtinių dujų biržoje įmokas.
 
-3. Rinkos operatorius pagal šio įstatymo 7 straipsnio 2 dalies 2 punkte nurodytose taisyklėse nustatytą tvarką bendradarbiauja su Komisija ir nedelsdamas Komisijai pateikia su įtartinais prekybos gamtinėmis dujomis sandoriais susijusią informaciją ir bet kurią kitą aktualią informaciją, kuri būtų reikalinga gamtinių dujų biržos priežiūrai vykdyti, ypač apie licencijų ir (ar) leidimų turėtojams nustatytų veiklos sąlygų galimus pažeidimus.
+3. Biržos operatorius pagal šio įstatymo 7 straipsnio 2 dalies 2 punkte nurodytose taisyklėse nustatytą tvarką bendradarbiauja su Komisija ir nedelsdamas Komisijai pateikia su įtartinais prekybos gamtinėmis dujomis sandoriais susijusią informaciją ir bet kurią kitą aktualią informaciją, kuri būtų reikalinga gamtinių dujų biržos priežiūrai vykdyti, ypač apie licencijų ir (ar) leidimų turėtojams nustatytų veiklos sąlygų galimus pažeidimus.
 
-4. Neteko galios nuo 2012-06-19.
-
-5. Rinkos operatorius ir energijos išteklių biržos operatorius yra atsakingi, kad gamtinių dujų biržoje sudarytų sandorių pagrindu parduotas ir įsigytas gamtinių dujų kiekis sutaptų, o už gamtinių dujų biržoje parduotų gamtinių dujų kiekių patiekimą į perdavimo sistemą ir nupirktų gamtinių dujų kiekių paėmimą iš perdavimo sistemos yra atsakingi gamtinių dujų rinkos dalyvis ir energijos išteklių biržos dalyvis.
-Papildyta straipsnio dalimi:
-[Nr. XII-1530](../../pakeitimai/2014/XII-1530.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21324
+4. Biržos operatorius yra atsakingas, kad gamtinių dujų biržoje sudarytų sandorių pagrindu parduotas ir įsigytas gamtinių dujų kiekis sutaptų, o už gamtinių dujų biržoje parduotų gamtinių dujų kiekių patiekimą į perdavimo sistemą ir nupirktų gamtinių dujų kiekių paėmimą iš perdavimo sistemos yra atsakingas gamtinių dujų biržos dalyvis.
 
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
+Straipsnio pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 SEPTINTASIS SKIRSNIS
 GARANTINIS TIEKIMAS
@@ -1074,7 +1157,9 @@ GARANTINIS TIEKIMAS
 
 2. Garantinis tiekimas užtikrinamas buitiniams vartotojams ir nebuitiniams vartotojams, kurie per metus suvartoja iki 20 000 kubinių metrų gamtinių dujų.
 
-3. Vartotojams taikomą garantinio tiekimo kainą sudaro Komisijos patvirtintos tikslinės ateinančių metų gamtinių dujų kainos, padaugintos iš koeficiento 1,25, ir kitų valstybės reguliuojamų kainų (jei tokios taikomos) suma. Tikslinė ateinančių metų gamtinių dujų kaina, vadovaujantis objektyvumo ir skaidrumo principais, apskaičiuojama Komisijos nustatyta tvarka ir paskelbiama ne vėliau kaip prieš vieną mėnesį iki šios kainos taikymo laikotarpio pradžios. Komisijai paskelbus skirtingas tikslines gamtinių dujų kainas atskirose teritorijose, apibrėžtose Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatyme, esančioms gamtinių dujų sistemoms, nesujungtoms su perdavimo sistema, vartotojams taikomą garantinio tiekimo kainą sudaro tikslinės gamtinių dujų kainos, padaugintos iš koeficiento 0,25, tikslinės gamtinių dujų kainos toje teritorijoje ir kitų valstybės reguliuojamų kainų (jei tokios taikomos) suma. Faktinių ataskaitinio laikotarpio pajamų ir skirstymo sistemos operatoriaus patirtų garantinio tiekimo veiklos sąnaudų, įskaitant gamtinių dujų įsigijimo sąnaudas, skirtumas priskiriamas skirstymo sistemos operatoriaus sąnaudoms ar pajamoms pagal šio įstatymo 9 straipsnio 3 dalyje nurodytą skaičiavimo metodiką.
+3. Vartotojams, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama kaip vidutinės praėjusio ataskaitinio mėnesio gamtinių dujų biržos kainos, susiformavusios Lietuvos gamtinių dujų biržoje, pritaikius koeficientą 1,25, ir kitų valstybės reguliuojamų kainų (jeigu tokios taikomos) suma. Vartotojams, kuriems užtikrinamas garantinis tiekimas teritorijoje, kuri nėra sujungta su gamtinių dujų perdavimo sistema, taikoma faktinės, ekonomiškai pagrįstos gamtinių dujų įsigijimo kainos, vidutinės praėjusio ataskaitinio mėnesio gamtinių dujų biržos kainos, susiformavusios Lietuvos gamtinių dujų biržoje, pritaikius koeficientą 0,25, ir kitų valstybės reguliuojamų kainų (jeigu tokios taikomos) suma. Faktinių ataskaitinio laikotarpio pajamų ir skirstymo sistemos operatoriaus patirtų garantinio tiekimo veiklos sąnaudų, įskaitant gamtinių dujų įsigijimo sąnaudas, skirtumas priskiriamas skirstymo sistemos operatoriaus sąnaudoms ar pajamoms pagal šio įstatymo 9 straipsnio 3 dalyje nurodytą skaičiavimo metodiką. Garantinio tiekimo kainą apskaičiuoja ir nustato garantinį tiekimą vykdantis skirstymo sistemos operatorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 4. Garantinį tiekimą vykdantis skirstymo sistemos operatorius privalo sudaryti visas reikalingas sutartis su sistemų operatoriais ir yra atsakingas už gamtinių dujų patiekimą iki vartotojų sistemų, esančių jam išduotoje skirstymo licencijoje nustatytoje teritorijoje.
 
@@ -1096,6 +1181,50 @@ GARANTINIS TIEKIMAS
 
 Straipsnio pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+
+SEPTINTASIS1 SKIRSNIS
+REGIONINĖ GAMTINIŲ DUJŲ RINKA
+
+391 straipsnis. Regioninės rinkos zona
+
+1. Sprendimą dėl Lietuvos prisijungimo prie regioninės rinkos zonos priima Vyriausybė, įvertinusi Energetikos ministerijos ir Komisijos pateiktas išvadas dėl tokio sprendimo ekonominės naudos šalies vartotojams. Komisija teikdama išvadą vadovaujasi šio įstatymo 392 straipsnio 1 dalimi.
+
+2. Regioninėje rinkos zonoje taikomas vienodas perdavimo sistemos balansavimo režimas, vadovaujantis regioninės rinkos zonos perdavimo sistemų balansavimo taisyklėmis. Perdavimo sistemos operatorius Komisijos nustatyta tvarka derina su Komisija ir tvirtina regioninės rinkos zonos perdavimo sistemų balansavimo taisykles.
+
+3. Regioninės rinkos zonoje funkcijos, susijusios su regioninės rinkos zonos perdavimo sistemų balansavimu, vykdomos pagal bendradarbiavimo susitarimus tarp regioninės rinkos zonoje veikiančių perdavimo sistemos operatorių arba šių operatorių sprendimu yra pavestos regioninės rinkos zonos operatoriui.
+
+4. Regioninės rinkos zonos operatorius privalo atitikti šiuos minimalius reikalavimus:
+
+1) turėti susitarimą su perdavimo sistemos operatoriais, nustatantį regioninės rinkos zonos operatoriaus ir perdavimo sistemos operatoriaus tarpusavio santykius ir veiklos vykdymo pradžią;
+
+2) nuosavybės teise ar kitais teisėtais pagrindais valdyti technines priemones, skirtas prisijungti prie perdavimo sistemos operatoriaus ir (ar) kitų regioninės rinkos zonoje veikiančių perdavimo sistemos operatorių informacinio komplekso;
+
+3) nuosavybės teise ar kitais teisėtais pagrindais valdyti ryšio priemones, reikalingas pranešimams iš rinkos dalyvių gauti ir jiems siųsti, ir programinę įrangą, kurios reikia regioninės rinkos zonos perdavimo sistemų balansavimo veiklai vykdyti;
+
+4) turėti atitinkamos valstybės narės, kurioje yra įsteigtas, nustatyta tvarka išduotą licenciją.
+
+392 straipsnis. Regioninės rinkos zonos kainodara
+
+1. Perdavimo paslaugų kainodaros modelis, pagal kurį paskirstomos perdavimo sistemos operatoriaus (operatorių) pajamos įleidimo ir išleidimo taškams, ir perdavimo sistemų operatorių intersisteminio kompensavimo tvarka turi:
+
+1) teikti ekonominę naudą šalies vartotojams skatinant didesnį gamtinių dujų rinkos likvidumą ir konkurencingumą, efektyvesnį gamtinių dujų sistemos panaudojimą, mažinant gamtinių dujų sistemos išlaikymo kaštus šalies gamtinių dujų vartotojams ir (ar) gamtinių dujų sistemos naudotojams;
+
+2) užtikrinti kiekvienam iš perdavimo sistemos operatorių nacionalinių reguliavimo institucijų nustatytas pajamų viršutines ribas;
+
+3) užtikrinti, kad tarp įleidimo ir išleidimo taškų sistemos naudotojų nebūtų diskriminavimo ir kryžminio subsidijavimo, ir atitikti kitus Reglamentu (ES) Nr. 2017/460 nustatytus suderintos gamtinių dujų perdavimo tarifų struktūros tinklo kodekso principus;
+
+4) būti suderinti su Komisija.
+
+2. Komisija, nustatydama gamtinių dujų perdavimo pajamų viršutines ribas, atsižvelgia į gamtinių dujų perdavimo sistemos įleidimo ir išleidimo taškų sistemoje esančių perdavimo sistemų operatorių reguliuojamos veiklos būtinąsias sąnaudas ir mokamas ar gaunamas sumas pagal perdavimo sistemų operatorių intersisteminio kompensavimo tvarką.
+
+393 straipsnis. Regioninės rinkos zonos priežiūra
+
+1. Regioninės rinkos zonos priežiūrą ir stebėseną pagal kompetenciją, bendradarbiaudama su atitinkamų valstybių narių nacionalinėmis reguliavimo institucijomis, vykdo Komisija.
+
+2. Perdavimo sistemos operatorius ir (ar) regioninės rinkos zonos operatorius pagal kompetenciją informuoja Komisiją apie licencijų ir (ar) leidimų turėtojams nustatytų veiklos sąlygų galimus pažeidimus.
+
+Papildyta skirsniu:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 AŠTUNTASIS SKIRSNIS
 VEIKLŲ IR APSKAITOS ATSKYRIMAS
@@ -1241,7 +1370,9 @@ GAMTINIŲ DUJŲ SEKTORIAUS PATIKIMUMAS
 
 46 straipsnis. Gamtinių dujų tiekimo saugumą užtikrinančios priemonės
 
-1. Gamtinių dujų įmonės privalo būti nuolat pasirengusios veikti galimo dujų tiekimo sutrikimo atveju ir įgyvendinti nacionalinį prevencinį planą gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Dujų tiekimo sutrikimo atveju ar sumažėjus gamtinių dujų tiekimui, kilus grėsmei sistemų saugumui, įvykus avarijai, iškilus grėsmei žmonių sveikatai ar saugumui, gamtinių dujų įmonės privalo įgyvendinti nacionalinį ekstremaliųjų situacijų valdymo planą ir nedelsdamos imtis visų pagrįstų priemonių gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Šios priemonės turi būti pagrįstos ir proporcingos. Gamtinių dujų įmonės apie taikomas prevencines ir ekstremaliųjų situacijų valdymo priemones praneša Energetikos ministerijai. Gamtinių dujų tiekimo sutrikimo ar nutraukimo atveju vartotojams gamtinių dujų tiekimą užtikrina tiekimo įmonė, kuri tiekė gamtines dujas prieš gamtinių dujų tiekimo apribojimą ar nutraukimą.
+1. Gamtinių dujų įmonės privalo būti nuolat pasirengusios veikti galimo dujų tiekimo sutrikimo atveju ir įgyvendinti nacionalinį prevencinį planą gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Dujų tiekimo sutrikimo atveju ar sumažėjus gamtinių dujų tiekimui, kilus grėsmei sistemų saugumui, įvykus avarijai, iškilus grėsmei žmonių sveikatai ar saugumui, gamtinių dujų įmonės privalo įgyvendinti nacionalinį ekstremaliųjų situacijų valdymo planą ir nedelsdamos imtis visų pagrįstų priemonių gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Šios priemonės turi būti pagrįstos ir proporcingos. Gamtinių dujų įmonės apie taikomas prevencines ir ekstremaliųjų situacijų valdymo priemones praneša Energetikos ministerijai. Gamtinių dujų tiekimo sutrikimo ar nutraukimo atveju vartotojams gamtinių dujų tiekimą užtikrina tiekimo įmonė, kuri tiekė gamtines dujas prieš gamtinių dujų tiekimo apribojimą ar nutraukimą, prioriteto tvarka tiekdama gamtines dujas pažeidžiamiems vartotojams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 2. Gamtinių dujų įmonės ir vartotojai, kurie turi didesnės kaip 5 MW galios energijos gamybos objektų, privalo planuoti būsimą gamtinių dujų paklausą, gamtinių dujų sistemų pajėgumą. Gamtinių dujų įmonės privalo planuoti gamtinių dujų sistemų techninės būklės lygį, priemones, kaip patenkinti paklausą, kai ji yra didžiausia, spręsti gamtinių dujų trūkumo problemas, kylančias dėl vienos ar kelių gamtinių dujų tiekimo įmonių kaltės. Gamtinių dujų įmonės ne vėliau kaip iki kiekvienų metų gegužės 1 dienos parengia saugumo užtikrinimo ataskaitas ir pateikia jas Energetikos ministerijai.
 
@@ -1608,11 +1739,14 @@ priedas
 
 1. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB (OL 2009 L 211, p. 94).
 
-2. 2010 m. spalio 11 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 994/2010 dėl dujų tiekimo saugumo užtikrinimo priemonių, kuriuo panaikinama Direktyva 2004/67/EB (OL 2010 L 295, p. 1).
+2. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo (OL 2014 L 307, p. 1).
 
-3. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo (OL 2014 L 307, p. 1).
-Papildyta punktu:
-[Nr. XII-2706](../../pakeitimai/2016/XII-2706.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26488
+3. 2017 m. kovo 16 d. Komisijos reglamentas (ES) 2017/460, kuriuo nustatomas suderintos gamtinių dujų perdavimo tarifų struktūros tinklo kodeksas (OL 2017 L 72, p. 29).
+
+4. 2017 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1938 dėl dujų tiekimo saugumo užtikrinimo priemonių, kuriuo panaikinamas Reglamentas (ES) Nr. 994/2010 (OL 2017 L 280, p. 1).
+
+Priedo pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 Pakeitimai:
 
@@ -1725,3 +1859,13 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1256](../../pakeitimai/2018/XIII-1256.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09924
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 13-3 ir 37 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 5, 7, 9, 20, 21, 25, 31, 37-1, 38, 39, 45, 46, 47 straipsnių ir priedo pakeitimo ir Įstatymo papildymo septintuoju-1 skirsniu įstatymas
