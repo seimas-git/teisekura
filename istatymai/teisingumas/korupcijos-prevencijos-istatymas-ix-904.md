@@ -72,21 +72,22 @@ Korupcijos prevencijos priemonės yra šios:
 
 2) kovos su korupcija programos;
 
-3) teisės aktuose įtvirtinto ar teisės aktų projektais numatomo teisinio reguliavimo poveikio korupcijos mastui vertinimas (teisės aktų ar jų projektų antikorupcinis vertinimas);
-Straipsnio punkto pakeitimai:
-[Nr. X-1571](../../pakeitimai/2008/X-1571.md), 2008-06-05, Žin., 2008, Nr. 71-2700 (2008-06-21), i. k. 1081010ISTA00X-1571
+3) teisės aktuose nustatyto ar teisės aktų projektais numatomo teisinio reguliavimo poveikio korupcijos mastui vertinimas (teisės aktų ar jų projektų antikorupcinis vertinimas);
 
 4) informacijos apie asmenį, siekiantį eiti arba einantį pareigas valstybės ar savivaldybės įstaigoje ar įmonėje, arba apie asmenį, kurį į pareigas Europos Sąjungos ar tarptautinėse institucijose teikia Lietuvos Respublika, pateikimas;
-Straipsnio punkto pakeitimai:
-[Nr. XI-1367](../../pakeitimai/2011/XI-1367.md), 2011-04-28, Žin., 2011, Nr. 57-2703 (2011-05-12), i. k. 1111010ISTA0XI-1367
 
 5) informacijos pateikimas valstybės tarnautojų ir juridinių asmenų registrams;
 
 6) visuomenės švietimas ir informavimas;
 
-7) nustatytų korupcijos atvejų paviešinimas;
+7) nustatytų korupcijos atvejų viešas paskelbimas;
 
-8) kitos įstatymų nustatytos korupcijos prevencijos priemonės.
+8) pranešimas apie korupcinio pobūdžio nusikalstamas veikas;
+
+9) kitos įstatymų nustatytos korupcijos prevencijos priemonės.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1298](../../pakeitimai/2018/XIII-1165.md), 2018-06-27, paskelbta TAR 2018-07-03, i. k. 2018-11179
 
 6 straipsnis. Korupcijos rizikos analizė
 
@@ -94,9 +95,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2742](../../pakeitimai/2016/XII-2711.md), 2016-11-08, paskelbta TAR 2016-11-15, i. k. 2016-26840
 
-2. Šiame straipsnyje valstybės ar savivaldybės įstaigomis laikomos valstybės ar savivaldybės įstaigos, valstybės ar savivaldybės įmonės, kaip jos apibrėžtos Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatyme, taip pat įmonės, kurių valstybei ar savivaldybei nuosavybės teise priklausančios akcijos visuotiniame akcininkų susirinkime suteikia daugiau kaip 50 procentų balsų, ir įmonės, kuriose valstybė ar savivaldybė gali paskirti daugiau kaip pusę įmonės administracijos, valdymo arba priežiūros tarnybos narių.
+2. Šiame straipsnyje valstybės ar savivaldybės įstaigomis laikomos valstybės ar savivaldybės įstaigos, valstybės ir savivaldybės įmonės, veikiančios pagal Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymą, akcinės bendrovės, uždarosios akcinės bendrovės, kurių valstybei nuosavybės teise priklausančios akcijos suteikia daugiau kaip 1/2 balsų visuotiniame akcininkų susirinkime, taip pat akcinės bendrovės, uždarosios akcinės bendrovės, kurių vienai ar kelioms savivaldybėms nuosavybės teise priklausančios akcijos suteikia daugiau kaip 1/2 balsų visuotiniame akcininkų susirinkime.
 Papildyta straipsnio dalimi:
 [Nr. XII-2742](../../pakeitimai/2016/XII-2711.md), 2016-11-08, paskelbta TAR 2016-11-15, i. k. 2016-26840
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1165](../../pakeitimai/2018/XIII-1165.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08535
 
 3. Valstybės ar savivaldybių įstaigų vadovai, struktūriniai padaliniai arba asmenys, valstybės ar savivaldybės įstaigos vadovo įgalioti vykdyti korupcijos prevenciją ir jos kontrolę, pagal šio straipsnio 4 dalyje numatytus kriterijus nustato valstybės ar savivaldybės įstaigos veiklos sritis, kuriose egzistuoja didelė korupcijos pasireiškimo tikimybė.
 Straipsnio dalies pakeitimai:
@@ -186,7 +189,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 3) subsidijų, dotacijų, kompensacijų, rentų, pašalpų, premijų ir kitų išmokų mokėjimu iš valstybės ar savivaldybių biudžetų;
 
-4) Europos Sąjungos struktūrinių fondų paramos teikimu;
+4) finansinės paramos teikimu, įskaitant Europos Sąjungos struktūrinių fondų paramą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1298](../../pakeitimai/2018/XIII-1165.md), 2018-06-27, paskelbta TAR 2018-07-03, i. k. 2018-11179
 
 5) prekių ar paslaugų viešaisiais pirkimais ar koncesijos suteikimu;
 
@@ -269,9 +274,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-2250](../../pakeitimai/2012/XI-2250.md), 2012-10-02, Žin., 2012, Nr. 122-6109 (2012-10-20), i. k. 1121010ISTA0XI-2250
 
-6. Rašytinio prašymo, kad Specialiųjų tyrimų tarnyba pateiktų informaciją apie asmenį, kurį į pareigas skiria Respublikos Prezidentas, Seimas, Seimo Pirmininkas, Vyriausybė arba Ministras Pirmininkas, taip pat asmenis, kuriuos rengiamasi skirti į viceministrų, ministerijų kanclerių, savivaldybių administracijos direktorių ir jų pavaduotojų, prokurorų, valstybės ar savivaldybių įstaigų vadovų ir jų pavaduotojų, valstybės ar savivaldybių įstaigų padalinių vadovų ir jų pavaduotojų (taikoma struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje), nacionaliniam saugumui užtikrinti svarbių įmonių vadovų ir jų pavaduotojų, valstybės ar savivaldybės įmonių, taip pat akcinių bendrovių ir uždarųjų akcinių bendrovių, kurių valstybei ar savivaldybei nuosavybės teise priklausančios akcijos suteikia daugiau kaip 1/2 balsų visuotiniame akcininkų susirinkime, vadovų ir jų pavaduotojų pareigas, pateikimas yra privalomas. Prašymą pateikti informaciją pasirašo į pareigas asmenį skiriantis subjektas ar jo įgaliotas asmuo. Prašymą, kad Specialiųjų tyrimų tarnyba pateiktų informaciją apie asmenį, kurį į pareigas skiria Seimas, pasirašo Seimo Pirmininkas ar jo įgaliotas asmuo, o apie asmenį, kurį į pareigas skiria Vyriausybė, – Ministras Pirmininkas ar jo įgaliotas asmuo.
+6. Rašytinio prašymo, kad Specialiųjų tyrimų tarnyba pateiktų informaciją apie asmenį, kurį į pareigas skiria Respublikos Prezidentas, Seimas, Seimo Pirmininkas, Vyriausybė arba Ministras Pirmininkas, taip pat asmenis, kuriuos rengiamasi skirti į viceministrų, ministerijų kanclerių, savivaldybių administracijos direktorių ir jų pavaduotojų, prokurorų, valstybės ar savivaldybių įstaigų vadovų ir jų pavaduotojų, valstybės ar savivaldybių įstaigų padalinių vadovų ir jų pavaduotojų (taikoma struktūriniam padaliniui, nesančiam kitame struktūriniame padalinyje), nacionaliniam saugumui užtikrinti svarbių įmonių vadovų ir jų pavaduotojų, valstybės ar savivaldybės įmonių, veikiančių pagal Valstybės ir savivaldybės įmonių įstatymą, akcinių bendrovių, uždarųjų akcinių bendrovių, kurių valstybei nuosavybės teise priklausančios akcijos suteikia daugiau kaip 1/2 balsų visuotiniame akcininkų susirinkime, taip pat akcinės bendrovės, uždarosios akcinės bendrovės, kurių vienai ar kelioms savivaldybėms nuosavybės teise priklausančios akcijos suteikia daugiau kaip 1/2 balsų visuotiniame akcininkų susirinkime, vadovų ir jų pavaduotojų pareigas, pateikimas yra privalomas. Prašymą pateikti informaciją pasirašo į pareigas asmenį skiriantis subjektas ar jo įgaliotas asmuo. Prašymą, kad Specialiųjų tyrimų tarnyba pateiktų informaciją apie asmenį, kurį į pareigas skiria Seimas, pasirašo Seimo Pirmininkas ar jo įgaliotas asmuo, o apie asmenį, kurį į pareigas skiria Vyriausybė, – Ministras Pirmininkas ar jo įgaliotas asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1003](../../pakeitimai/2018/XIII-1003.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01016
+[Nr. XIII-1165](../../pakeitimai/2018/XIII-1165.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08535
 
 7. Kriminalinės žvalgybos pagrindinių institucijų, žvalgybos institucijų vadovų ar jų įgaliotų asmenų nurodymu šio straipsnio 2 dalyje nurodyta informacija apie asmenis, kuriuos jie skiria į pareigas, kriminalinės žvalgybos subjektuose, kriminalinės žvalgybos pagrindinėse institucijose ar žvalgybos institucijose, renkama savarankiškai. Šio straipsnio 3 dalyje nurodytos institucijos, įstaigos ir įmonės turimą informaciją ir (ar) duomenis kriminalinės žvalgybos subjektų, kriminalinės žvalgybos pagrindinių institucijų ar žvalgybos institucijų vadovams privalo pateikti ne vėliau kaip per 7 kalendorines dienas nuo rašytinio prašymo pateikti informaciją ir (ar) duomenis apie asmenį gavimo dienos, o jei būtina ir įmanoma, – nedelsdamos.
 Straipsnio dalies pakeitimai:
@@ -322,6 +328,19 @@ Papildyta straipsniu:
 2. Antikorupcinis visuomenės švietimas vykdomas visų tipų ir lygių švietimo įstaigose pagal parengtas švietimo programas, per visuomenės informavimo priemones ir kitais būdais.
 
 3. Valstybės ir savivaldybių įstaigos per visuomenės informavimo priemones ir kitais būdais teikia gyventojams informaciją apie savo veiklą kovojant su korupcija.
+
+101 straipsnis. Pranešimas apie korupcinio pobūdžio nusikalstamas veikas
+
+1. Valstybės tarnautojas ar jam prilygintas asmuo apie jam žinomą korupcinio pobūdžio nusikalstamą veiką, išskyrus veiką, kurią galbūt padarė jo artimieji giminaičiai ar šeimos nariai (artimųjų giminaičių ir šeimos narių sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos baudžiamojo kodekso XXXIV skyriuje), privalo pranešti Lietuvos Respublikos prokuratūrai, Specialiųjų tyrimų tarnybai arba ikiteisminio tyrimo įstaigai, jei jis gavo neginčijamų duomenų, liudijančių šios veikos padarymą, arba pats stebėjo ar kitaip fiksavo šios veikos padarymą ir jei teisės aktuose nėra nustatyta praneštinos informacijos atskleidimo ribojimų.
+
+2. Valstybės tarnautojo ar jam prilyginto asmens pranešimas apie jam žinomą korupcinio pobūdžio nusikalstamą veiką šio straipsnio 1 dalyje nurodytiems subjektams turi būti pateikiamas per įmanomai trumpiausią laiką nuo sužinojimo apie korupcinio pobūdžio nusikalstamą veiką momento.
+
+3. Šio straipsnio 1 dalyje nurodyti subjektai privalo užtikrinti valstybės tarnautojo, jam prilyginto asmens ar kito asmens, kuris pranešė apie korupcinio pobūdžio nusikalstamą veiką, asmens duomenų konfidencialumą ar anonimiškumą įstatymų ir kitų teisės aktų nustatyta tvarka.
+
+4. Asmenims, pranešusiems apie korupcinio pobūdžio nusikalstamas veikas, Lietuvos Respublikos pranešėjų apsaugos įstatymo ir kitų teisės aktų nustatyta tvarka gali būti taikomos pagalbos, apsaugos ir skatinimo priemonės.
+
+Papildyta straipsniu:
+[Nr. XIII-1298](../../pakeitimai/2018/XIII-1165.md), 2018-06-27, paskelbta TAR 2018-07-03, i. k. 2018-11179
 
 11 straipsnis. Informacijos pateikimas valstybės tarnautojų ir juridinių asmenų registrams
 
@@ -483,3 +502,13 @@ Lietuvos Respublikos korupcijos prevencijos įstatymo Nr. IX-904 6 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1003](../../pakeitimai/2018/XIII-1003.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01016
 Lietuvos Respublikos korupcijos prevencijos įstatymo Nr. IX-904 9 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1165](../../pakeitimai/2018/XIII-1165.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08535
+Lietuvos Respublikos korupcijos prevencijos įstatymo Nr. IX-904 6 ir 9 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1298](../../pakeitimai/2018/XIII-1165.md), 2018-06-27, paskelbta TAR 2018-07-03, i. k. 2018-11179
+Lietuvos Respublikos korupcijos prevencijos įstatymo Nr. IX-904 5, 8 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
