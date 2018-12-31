@@ -122,9 +122,13 @@ Straipsnio punkto pakeitimai:
 
 3) Lietuvos Respublikos Vyriausybė ir ministerijos, Migracijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos, Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos, Valstybinis turizmo departamentas prie Lietuvos Respublikos ūkio ministerijos – už politinių sankcijų įgyvendinimo priežiūrą;
 
-4) Lietuvos Respublikos susisiekimo ministerija, Lietuvos Respublikos užsienio reikalų ministerija, Ryšių reguliavimo tarnyba, Civilinės aviacijos administracija – už susisiekimo sankcijų įgyvendinimo priežiūrą;
+4) Lietuvos Respublikos susisiekimo ministerija, Lietuvos Respublikos užsienio reikalų ministerija, Ryšių reguliavimo tarnyba, Lietuvos transporto saugos administracija – už susisiekimo sankcijų įgyvendinimo priežiūrą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1567](../../pakeitimai/2018/XIII-1552.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17487
 
-5) Lietuvos Respublikos kultūros ministerija, Lietuvos Respublikos švietimo ir mokslo ministerija, Kūno kultūros ir sporto departamentas prie Lietuvos Respublikos Vyriausybės, Valstybinis turizmo departamentas prie Lietuvos Respublikos ūkio ministerijos – už visuomeninių sankcijų įgyvendinimo priežiūrą.
+5) Lietuvos Respublikos kultūros ministerija, Lietuvos Respublikos švietimo, mokslo ir sporto ministerija, Valstybinis turizmo departamentas prie Lietuvos Respublikos ūkio ministerijos – už visuomeninių sankcijų įgyvendinimo priežiūrą.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1552](../../pakeitimai/2018/XIII-1552.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17467
 
 2. Prireikus Lietuvos Respublikos Vyriausybė gali paskirti ir kitas institucijas, kurios atsako už nutarime nustatytų tarptautinių sankcijų įgyvendinimo priežiūrą.
 
@@ -165,3 +169,13 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-1693](../../pakeitimai/2011/XI-1693.md), 2011-11-17, Žin., 2011, Nr. 146-6839 (2011-12-01), i. k. 1111010ISTA0XI-1693
 Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymo 12 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1552](../../pakeitimai/2018/XIII-1552.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17467
+Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymo Nr. IX-2160 12 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1567](../../pakeitimai/2018/XIII-1552.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17487
+Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymo Nr. IX-2160 12 straipsnio pakeitimo įstatymas
