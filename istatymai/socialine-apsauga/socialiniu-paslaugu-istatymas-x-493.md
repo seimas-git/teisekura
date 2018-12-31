@@ -697,7 +697,9 @@ Straipsnio punkto pakeitimai:
 
 5) išmokos žemės ūkio veiklai ar pajamos iš žemės ūkio veiklos, išskyrus pajamas iš žemės ūkio naudmenų, kurių bendras plotas neviršija 1 hektaro;
 
-6) pensijos, pensijų išmokos ir vietoj pensijų mokamos kompensacijos, rentos;
+6) pensijos, socialinio draudimo senatvės arba netekto darbingumo (invalidumo) pensijų priemokos, pensijų išmokos ir vietoj pensijų mokamos kompensacijos, rentos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1402](../../pakeitimai/2018/XIII-1402.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11463
 
 7) šalpos išmokos, mokamos pagal Lietuvos Respublikos šalpos pensijų įstatymą, ir slaugos ar priežiūros (pagalbos) išlaidų tikslinės kompensacijos bei tikslinis priedas, mokami pagal Tikslinių kompensacijų įstatymą;
 Straipsnio punkto pakeitimai:
@@ -999,3 +1001,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 2, 4, 16, 18, 19,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1292](../../pakeitimai/2018/XIII-647.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10596
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 2, 4, 16, 18, 19, 20, 21, 26, 29 ir 34 straipsnių pakeitimo įstatymo Nr. XIII-647 4, 5 ir 10 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1402](../../pakeitimai/2018/XIII-1402.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11463
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 30 straipsnio pakeitimo įstatymas
