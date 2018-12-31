@@ -913,9 +913,10 @@ Straipsnio dalies pakeitimai:
 
 1) ant statinių, kuriuose veikia valstybės valdžios, teisėsaugos, kitos valstybės ir savivaldybių institucijos ir įstaigos;
 
-2) valstybės ar savivaldybių kontroliuojamų įmonių naudojamose viešojo transporto priemonėse ir ant jų, išskyrus atvejus, kai reklamos plotai ar vaizdo transliavimo įrenginiai priklauso ar yra perduoti naudotis tretiesiems asmenims, kuriems valstybės ar savivaldybių įmonės negali daryti tiesioginio ar netiesioginio lemiamo poveikio;
+2) valstybės ar savivaldybių valdomų įmonių naudojamose viešojo transporto priemonėse ir ant jų, išskyrus atvejus, kai reklamos plotai ar vaizdo transliavimo įrenginiai priklauso ar yra perduoti naudotis tretiesiems asmenims, kuriems valstybės ar savivaldybių valdomos įmonės negali daryti tiesioginio ar netiesioginio lemiamo poveikio;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2052](../../pakeitimai/2015/XII-2052.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18860
+[Nr. XIII-1167](../../pakeitimai/2018/XIII-1167.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08640
 
 3) automobilių keliuose ir jų sanitarinės apsaugos zonose, taip pat gatvėse ir prie jų, jeigu ji gali užstoti technines eismo reguliavimo priemones, kelio ženklus, pabloginti matomumą, akinti eismo dalyvius, atitraukti jų dėmesį ir taip kelti pavojų eismo dalyviams, taip pat draudžiama naudoti reklamą, imituojančią kelio ženklus;
 
