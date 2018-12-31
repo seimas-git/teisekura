@@ -137,7 +137,9 @@ Straipsnio punkto pakeitimai:
 
 4. Savivaldybių vykdoma visuomenės sveikatos priežiūra finansuojama iš valstybės biudžeto, savivaldybės biudžeto, savivaldybės visuomenės sveikatos rėmimo specialiosios programos, Privalomojo sveikatos draudimo fondo bei kitų teisėtai įgytų lėšų.
 
-5. Vyriausybės nustatyta tvarka savivaldybės kasmet Sveikatos apsaugos ministerijai teikia ataskaitą, o prireikus ir papildomą informaciją apie savivaldybės vykdomas visuomenės sveikatos priežiūros funkcijas.
+5. Savivaldybės už valstybinių (valstybės perduotų savivaldybėms) visuomenės sveikatos priežiūros funkcijų vykdymą atsiskaito kasmet sveikatos apsaugos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1692](../../pakeitimai/2018/XIII-1556.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20190
 
 Straipsnio pakeitimai:
 Nr. X-1150, 2007-05-24, Žin., 2007, Nr. 64-2455 (2007-06-09)
@@ -570,7 +572,9 @@ Straipsnio dalies pakeitimai:
 
 2. Valstybės ir savivaldybių visuomenės sveikatos priežiūros įstaigos organizuoja savivaldybių bendruomenių narių, suinteresuotų visuomeninių organizacijų narių mokymą, kaip spręsti visuomenės sveikatos problemas.
 
-3. Valstybės ir savivaldybių institucijos visuomenės sveikatos stiprinimo mokymą įtraukia į sveikatos priežiūros specialistų, socialinių darbuotojų, pedagogų, vaikų ugdymo bei kūno kultūros specialistų rengimo, kvalifikacijos kėlimo ir perkvalifikavimo programas.
+3. Valstybės ir savivaldybių institucijos visuomenės sveikatos stiprinimo mokymą įtraukia į sveikatos priežiūros specialistų, socialinių darbuotojų, pedagogų, vaikų ugdymo bei fizinio aktyvumo ir aukšto meistriškumo sporto specialistų, fizinio aktyvumo ir aukšto meistriškumo sporto instruktorių rengimo, kvalifikacijos kėlimo ir perkvalifikavimo programas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1556](../../pakeitimai/2018/XIII-1556.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17472
 
 4. Asmenys, kurie dirba pagal profesijas, įrašytas į Vyriausybės ar jos įgaliotos institucijos patvirtintą sąrašą, privalo įgyti žinių sveikatos klausimais pagal sveikatos apsaugos ministro nustatytus reikalavimus. Šių asmenų privalomąjį sveikatos mokymą vykdo šiam darbui licencijuoti fiziniai, juridiniai asmenys ar filialai.
 
@@ -969,3 +973,13 @@ Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 VI 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2728](../../pakeitimai/2016/XII-2728.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26838
 Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 15 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1556](../../pakeitimai/2018/XIII-1556.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17472
+Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 34 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1692](../../pakeitimai/2018/XIII-1556.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20190
+Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 6 straipsnio pakeitimo įstatymas
