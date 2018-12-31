@@ -172,9 +172,10 @@ Straipsnio pakeitimai:
 
 1. Jeigu nukentėjusysis neteko iki 20 procentų (imtinai) darbingumo, jam išmokama 10 procentų jo 24 mėnesių kompensuojamojo uždarbio dydžio vienkartinė kompensacija; jei nukentėjusysis neteko daugiau negu 20, bet mažiau negu 30 procentų darbingumo, jam išmokama 20 procentų jo 24 mėnesių kompensuojamojo uždarbio dydžio vienkartinė kompensacija.
 
-2. Kompensuojamasis uždarbis apskaičiuojamas dauginant nukentėjusiojo kompensavimo koeficientą (k) (šio įstatymo 2 straipsnio 11 dalis) iš 65 procentų vidutinio šalies darbo užmokesčio (D) (šio įstatymo 2 straipsnio 10 dalis), galiojusio teisės į vienkartinę netekto darbingumo kompensaciją atsiradimo mėnesį, t. y. pagal formulę k x 0,65 x D.
+2. Kompensuojamasis uždarbis apskaičiuojamas dauginant nukentėjusiojo kompensavimo koeficientą (k) (šio įstatymo 2 straipsnio 11 dalis) iš 50,43 procento vidutinio šalies darbo užmokesčio (D) (šio įstatymo 2 straipsnio 10 dalis), galiojusio teisės į vienkartinę netekto darbingumo kompensaciją atsiradimo mėnesį, t. y. pagal formulę k x 0,5043 x D.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-829](../../pakeitimai/2017/XIII-829.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20026
+[Nr. XIII-1723](../../pakeitimai/2018/XIII-1723.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20977
 
 3. Jeigu nukentėjusiajam nustatytas pastovus nedarbingumas, išmokama trigubai didesnė vienkartinė kompensacija, negu nurodyta šio straipsnio 1 ir 2 dalyse.
 
@@ -199,7 +200,9 @@ Nr. VIII-1403, 1999 11 11, Žin., 1999, Nr. 102-2918 (1999 12 01)
 
 1. Jeigu nustatoma, kad nukentėjusysis neteko 30 ir daugiau procentų darbingumo, jam mokama periodinė netekto darbingumo kompensacija.
 
-2. Periodinė netekto darbingumo kompensacija nukentėjusiajam mokama kas mėnesį žalos atlyginimo mokėtojo nustatytomis dienomis, ne vėliau kaip mėnesio paskutinę darbo dieną. Periodinė netekto darbingumo kompensacija apskaičiuojama kaip darbingumo netekimo koeficiento (d) (šio įstatymo 2 straipsnio 9 dalis), kompensavimo koeficiento (k) (šio įstatymo 2 straipsnio 11 dalis) ir mokėjimo mėnesį galiojančio 65 procentų vidutinio šalies darbo užmokesčio (D) (šio įstatymo 2 straipsnio 10 dalis) sandaugos pusė, t. y. pagal formulę 0,5 x d x k x 0,65 x D.
+2. Periodinė netekto darbingumo kompensacija nukentėjusiajam mokama kas mėnesį žalos atlyginimo mokėtojo nustatytomis dienomis, ne vėliau kaip mėnesio paskutinę darbo dieną. Periodinė netekto darbingumo kompensacija apskaičiuojama kaip darbingumo netekimo koeficiento (d) (šio įstatymo 2 straipsnio 9 dalis), kompensavimo koeficiento (k) (šio įstatymo 2 straipsnio 11 dalis) ir 50,43 procento vidutinio šalies darbo užmokesčio (D) (šio įstatymo 2 straipsnio 10 dalis), galiojančio šios kompensacijos mokėjimo mėnesį, sandaugos pusė, t. y. pagal formulę 0,5 x d x k x 0,5043 x D.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1723](../../pakeitimai/2018/XIII-1723.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20977
 
 3. Laiku neišmokėjus periodinės netekto darbingumo kompensacijos, skaičiuojami ir mokami delspinigiai Lietuvos Respublikos darbo kodekso nustatyta tvarka ir dydžiais.
 
@@ -434,3 +437,8 @@ Lietuvos Respublikos žalos atlyginimo dėl nelaimingų atsitikimų darbe ar sus
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-829](../../pakeitimai/2017/XIII-829.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20026
 Lietuvos Respublikos žalos atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga laikinojo įstatymo Nr. VIII-366 2, 3, 7, 11, 12, 13 straipsnių ir antrojo skirsnio pavadinimo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1723](../../pakeitimai/2018/XIII-1723.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20977
+Lietuvos Respublikos žalos atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga laikinojo įstatymo Nr. VIII-366 12 ir 13 straipsnių pakeitimo įstatymas
