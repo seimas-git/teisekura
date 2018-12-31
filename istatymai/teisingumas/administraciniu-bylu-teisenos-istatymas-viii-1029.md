@@ -150,7 +150,9 @@ Straipsnio pakeitimai:
 
 14 straipsnis. Bylos medžiagos viešumas
 
-1. Išnagrinėtos administracinės bylos medžiaga, išskyrus medžiagą tų bylų, kurios buvo išnagrinėtos uždarame teismo posėdyje, yra vieša ir su ja gali susipažinti suinteresuoti asmenys, įskaitant ir byloje nedalyvavusius asmenis. Tokią teisę šie asmenys įgyja, kai sprendimas byloje arba nutartis nutraukti bylą ar skundą (prašymą, pareiškimą) palikti nenagrinėtą įsiteisėja. Lietuvos Respublikos Seimo kontrolierius (toliau – Seimo kontrolierius), Lietuvos Respublikos vaiko teisių apsaugos kontrolierius (toliau – vaiko teisių apsaugos kontrolierius) ir Lietuvos Respublikos lygių galimybių kontrolierius (toliau – lygių galimybių kontrolierius) turi teisę susipažinti ir su neišnagrinėtos bylos medžiaga, kai tai reikalinga vykdant jų pareigas.
+1. Išnagrinėtos administracinės bylos medžiaga, išskyrus medžiagą tų bylų, kurios buvo išnagrinėtos uždarame teismo posėdyje, arba bylos medžiagą, kurioje yra asmens, kurio konfidencialumas užtikrintas Lietuvos Respublikos pranešėjų apsaugos įstatymo (toliau – Pranešėjų apsaugos įstatymas) nustatyta tvarka, asmens duomenų, yra vieša ir su ja gali susipažinti suinteresuoti asmenys, įskaitant ir byloje nedalyvavusius asmenis. Tokią teisę šie asmenys įgyja, kai sprendimas byloje arba nutartis nutraukti bylą ar skundą (prašymą, pareiškimą) palikti nenagrinėtą įsiteisėja. Lietuvos Respublikos Seimo kontrolierius (toliau – Seimo kontrolierius), Lietuvos Respublikos vaiko teisių apsaugos kontrolierius (toliau – vaiko teisių apsaugos kontrolierius) ir Lietuvos Respublikos lygių galimybių kontrolierius (toliau – lygių galimybių kontrolierius) turi teisę susipažinti ir su neišnagrinėtos bylos medžiaga, kai tai reikalinga vykdant jų pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1848](../../pakeitimai/2016/XII-2399.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21880
 
 2. Priimdamas viešame teismo posėdyje sprendimą byloje arba nutartį nutraukti bylą ar skundą (prašymą, pareiškimą) palikti nenagrinėtą arba gavęs prašymą susipažinti su bylos medžiaga, teismas turi teisę proceso dalyvių prašymu ar savo iniciatyva motyvuota nutartimi nustatyti, kad bylos medžiaga ar jos dalis yra nevieša, kai reikia apsaugoti žmogaus asmens, jo privataus gyvenimo ir nuosavybės slaptumą, informacijos apie asmens sveikatą konfidencialumą, taip pat jeigu yra rimtas pagrindas manyti, kad bus atskleista valstybės, tarnybos, profesinė ar komercinė paslaptis. Dėl tokios teismo nutarties gali būti duodamas atskirasis skundas.
 
@@ -744,7 +746,9 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XII-2399](../../pakeitimai/2016/XII-2399.md), 2016-06-02, paskelbta TAR 2016-06-15, i. k. 2016-16849
 
-3. Mokesčio už bylos medžiagos kopijas dydį ir mokėjimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
+4. Mokesčio už bylos medžiagos kopijas dydį ir mokėjimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1848](../../pakeitimai/2016/XII-2399.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21880
 
 50 straipsnis. Skundo (prašymo, pareiškimo) atsiėmimas ar atsisakymas, skundo (prašymo, pareiškimo) dalyko ar pagrindo pakeitimas
 
