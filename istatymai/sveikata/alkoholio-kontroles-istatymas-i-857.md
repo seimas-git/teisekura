@@ -499,9 +499,10 @@ Straipsnio punkto pakeitimai:
 
 8) mažmeninės prekybos vietose, kurios nėra visiškai izoliuotos nuo gyvenamųjų ar kitų patalpų, nesusijusių su prekių pardavimo organizavimu ar jų sandėliavimu;
 
-9) sporto varžybų metu. Šis draudimas netaikomas alkoholiniams gėrimams, kurių tūrinė etilo alkoholio koncentracija neviršija 7,5 procento;
+9) sporto renginių metu. Šis draudimas netaikomas alkoholiniams gėrimams, kurių tūrinė etilo alkoholio koncentracija neviršija 7,5 procento;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1745](../../pakeitimai/2015/XII-1740.md), 2015-05-21, paskelbta TAR 2015-06-01, i. k. 2015-08525
+[Nr. XIII-1545](../../pakeitimai/2018/XIII-1545.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17453
 
 10) kiekvienų metų rugsėjo 1 dieną. Šis draudimas netaikomas alkoholiniams gėrimams, parduodamiems viešojo maitinimo vietose, tarptautinio susisiekimo traukiniuose, laivuose, orlaiviuose, vežančiuose keleivius tarptautiniais maršrutais, viešbučių kambariuose įrengtuose minibaruose, taip pat neapmuitinamose parduotuvėse ir specialiosiose prekybos vietose;
 
@@ -749,9 +750,10 @@ Alkoholinius gėrimus įtraukti į minimalų maisto produktų ir ne maisto preki
 Straipsnio punkto pakeitimai:
 [Nr. XII-1745](../../pakeitimai/2015/XII-1740.md), 2015-05-21, paskelbta TAR 2015-06-01, i. k. 2015-08525
 
-5) sporto varžybų metu salėse, kuriose jos vyksta;
+5) sporto renginių metu salėse, kuriose jie vyksta;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-394](../../pakeitimai/2017/XIII-394.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09774
+[Nr. XIII-1545](../../pakeitimai/2018/XIII-1545.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17453
 
 6) švenčių, parodų, koncertų, teatro spektaklių, cirko ir kitų masinių renginių, dėl kurių yra priimtas savivaldybės tarybos sprendimas, numatytas šio įstatymo 18 straipsnio 8 dalyje, metu šių renginių vietose;
 Papildyta straipsnio punktu:
@@ -1535,3 +1537,8 @@ Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 2, 16, 16-1, 17, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1130](../../pakeitimai/2018/XIII-1130.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07482
 Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 20 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1545](../../pakeitimai/2018/XIII-1545.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17453
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 18 ir 22 straipsnių pakeitimo įstatymas
