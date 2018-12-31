@@ -549,6 +549,7 @@ Straipsnio pakeitimai:
 9. Tais atvejais, kai šiame straipsnyje nustatyta tvarka užregistruotas pacientas paskirtu laiku neatvyksta gauti asmens sveikatos priežiūros paslaugos, šio straipsnio 2 dalies 1–5 punktuose nurodyti terminai pradedami skaičiuoti iš naujo nuo paciento pakartotinio kreipimosi į asmens sveikatos priežiūros paslaugas teikiančią LNSS įstaigą momento.
 
 Straipsnio pakeitimai:
+[Nr. XIII-903](../../pakeitimai/2017/XII-2538.md), 2017-12-19, paskelbta TAR 2017-12-27, i. k. 2017-21326
 [Nr. XIII-1763](../../pakeitimai/2018/XIII-1763.md), 2018-12-13, paskelbta TAR 2018-12-19, i. k. 2018-20876
 
 16 straipsnis. Įstaigų raštvedyba
@@ -1047,6 +1048,10 @@ Papildyta straipsnio punktu:
 16) sužinojus, kad medicinos priemonės neatitinka sveikatos apsaugos ministro nustatytų reikalavimų ar gali kenkti pacientų, naudotojų saugai, nutraukti medicinos priemonių naudojimą ir (ar) imtis reikiamų veiksmų keliamam pavojui pašalinti, taip pat apie tai informuoti sveikatos apsaugos ministro įgaliotą instituciją, atsakingą už medicinos priemones;
 Papildyta straipsnio punktu:
 [Nr. XII-2229](../../pakeitimai/2015/XII-2229.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00087
+
+17) pasiūlyti pacientui artimiausią objektyviai įmanomą asmens sveikatos priežiūros paslaugos suteikimo datą ir laiką ir registruoti visus pacientus jų kreipimosi į asmens sveikatos priežiūros įstaigą momentu, neribojant registravimosi terminų, sveikatos apsaugos ministro nustatyta tvarka.
+Papildyta straipsnio punktu:
+[Nr. XII-2538](../../pakeitimai/2017/XII-2538.md), 2016-06-29, paskelbta TAR 2016-07-14, i. k. 2016-20556
 
 46 straipsnis. Asmens sveikatos priežiūros įstaigų vidaus tvarkos taisyklės
 
