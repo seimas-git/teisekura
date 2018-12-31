@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2002, Nr. 73-3085, i. k. 1021010ISTA0IX-1007
 
-TAR pastaba. Įstatymo Nr. XIII-841 nuostatos, išskyrus šio įstatymo 16 straipsnio 3 dalyje nustatytą atvejį, taikomos apskaičiuojant ir deklaruojant 2018 metų ir vėlesnių mokestinių laikotarpių pajamas.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
-Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 2, 6, 16, 17, 18, 18-1, 19, 20, 22, 24, 27, 29, 33, 34 straipsnių pakeitimo ir Įstatymo papildymo 18-2 straipsniu įstatymas
-
 LIETUVOS RESPUBLIKOS
 GYVENTOJŲ PAJAMŲ MOKESČIO
 ĮSTATYMAS
@@ -95,7 +90,10 @@ Straipsnio punkto pakeitimai:
 
 17. Pajamos, kurių šaltinis yra ne Lietuvoje, – visos pajamos, išskyrus šio straipsnio 16 dalyje išvardytas pajamas.
 
-18. Pozityviosios pajamos – visos kontroliuojamojo vieneto, įregistruoto ar kitaip organizuoto valstybėse arba zonose, nustatytose Pelno mokesčio įstatymo 39 straipsnio 4 dalyje, pajamos ar jų dalis, įskaitomos į nuolatinio Lietuvos gyventojo – kontroliuojančiojo asmens pajamas proporcingai šio nuolatinio Lietuvos gyventojo turimų akcijų (dalių, pajų), balsų ar teisių į kontroliuojamojo vieneto pelną skaičiui.
+18. Pozityviosios pajamos – kontroliuojamojo užsienio apmokestinamojo vieneto pajamos ar jų dalis, įskaitomos į nuolatinio Lietuvos gyventojo pajamas paskutinę kontroliuojamojo užsienio apmokestinamojo vieneto mokestinio laikotarpio dieną proporcingai šio nuolatinio Lietuvos gyventojo valdomų akcijų (dalių, pajų), balsavimo teisių ar teisių į paskirstytinojo pelno dalį arba išimtinių teisių jas įsigyti skaičiui šio Įstatymo 13 straipsnyje nustatyta tvarka.
+TAR pastaba. 18 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 19. Susiję asmenys – asmenys laikomi susijusiais, jei bet kurią ataskaitinio mokestinio laikotarpio arba mokestinio laikotarpio, buvusio prieš ataskaitinį mokestinį laikotarpį, dieną jie yra:
 
@@ -115,19 +113,9 @@ Straipsnio punkto pakeitimai:
 
 20. Tikroji rinkos kaina – suma, už kurią gali būti apsikeista turtu arba kuria, sudarius tiesioginį sandorį, gali būti įskaitytas nepriklausomų ir ketinančių pirkti arba parduoti asmenų tarpusavio įsipareigojimas.
 
-21. Tikslinė teritorija – užsienio valstybė arba zona, kuri yra įtraukta į finansų ministro nustatytą Tikslinių teritorijų sąrašą ir atitinka bent du iš šioje dalyje nustatytų kriterijų:
-
-1) šioje teritorijoje pelno arba jam analogiško mokesčio tarifas yra mažesnis kaip 75 procentai Pelno mokesčio įstatymo 5 straipsnio 1 dalies 1 punkte nustatyto tarifo;
-
-2) šioje teritorijoje taikomos skirtingos apmokestinimo pelno arba jam analogišku mokesčiu taisyklės – pagal tai, kokioje valstybėje yra įregistruotas ar kitaip organizuotas kontroliuojantis asmuo;
-
-3) šioje teritorijoje taikomos skirtingos apmokestinimo pelno arba jam analogišku mokesčiu taisyklės – pagal tai, kokioje valstybėje vykdoma veikla;
-
-4) kontroliuojamasis vienetas yra sudaręs sutartį su tos valstybės mokesčio administratoriumi dėl mokesčio tarifo ar mokesčio bazės;
-
-5) šioje teritorijoje nėra efektyvaus keitimosi informacija;
-
-6) šioje teritorijoje nėra finansinio-administracinio skaidrumo: nevisiškai aiškios pelno arba jam analogiško mokesčio administravimo taisyklės ir šių taisyklių taikymo tvarka nėra pateikiama kitų valstybių mokesčių administratoriams.
+21. Tikslinė teritorija – kaip ši sąvoka apibrėžta Pelno mokesčio įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 22. Verslo liudijimas – šio Įstatymo ir jį įgyvendinančių teisės aktų nustatyta tvarka išduotas dokumentas, patvirtinantis nustatyto fiksuoto dydžio pajamų mokesčio sumokėjimą verčiantis individualia veikla ir (arba) nekilnojamojo pagal prigimtį daikto nuomos veikla, jeigu šios veiklos rūšys įtrauktos į Lietuvos Respublikos Vyriausybės patvirtintą veiklos rūšių sąrašą.
 
@@ -146,6 +134,11 @@ Straipsnio punkto pakeitimai:
 2) jame kontroliuojantis asmuo tiesiogiai ar netiesiogiai valdo daugiau kaip 50 procentų akcijų (dalių, pajų) ar kitų teisių į paskirstytinojo pelno dalį arba išimtinių teisių jas įsigyti arba
 
 3) jame kontroliuojantis asmuo kartu su susijusiais asmenimis valdo daugiau kaip 50 procentų akcijų (dalių, pajų) ar kitų teisių į paskirstytinojo pelno dalį arba išimtinių teisių jas įsigyti ir kontroliuojančio asmens valdoma dalis yra ne mažesnė kaip 10 procentų akcijų (dalių, pajų) ar kitų teisių į paskirstytinojo pelno dalį arba išimtinių teisių jas įsigyti.
+
+271. Kontroliuojamasis užsienio apmokestinamasis vienetas (toliau – kontroliuojamasis užsienio vienetas) – užsienio vienetas, kuriame nuolatinis Lietuvos gyventojas vienas arba kartu su susijusiais asmenimis paskutinę šio užsienio vieneto mokestinio laikotarpio dieną tiesiogiai ar netiesiogiai valdo daugiau kaip 50 procentų akcijų (dalių, pajų), balsavimo teisių ar teisių į paskirstytinojo pelno dalį arba išimtinių teisių jas įsigyti.
+TAR pastaba. 271 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 28. Turtas – kilnojamieji ir nekilnojamieji daiktai, finansinės priemonės, kitas nematerialus turtas.
 
@@ -177,9 +170,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
 
-39. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos mokesčių administravimo įstatyme (toliau – Mokesčių administravimo įstatymas), Lietuvos Respublikos civiliniame kodekse (toliau – Civilinis kodeksas) ir Lietuvos Respublikos baudžiamajame kodekse (toliau – Baudžiamasis kodeksas), kiek tai neprieštarauja šiam Įstatymui (išskyrus Civilinio kodekso įsakmiai nurodytus atvejus).
+39. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos mokesčių administravimo įstatyme (toliau – Mokesčių administravimo įstatymas), Lietuvos Respublikos civiliniame kodekse (toliau – Civilinis kodeksas), Lietuvos Respublikos baudžiamajame kodekse (toliau – Baudžiamasis kodeksas) ir Lietuvos Respublikos valstybinio socialinio draudimo įstatyme, kiek tai neprieštarauja šiam Įstatymui (išskyrus Civilinio kodekso įsakmiai nurodytus atvejus).
+TAR pastaba. 39 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1465](../../pakeitimai/2014/XII-1129.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21225
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
 
@@ -291,6 +286,25 @@ Straipsnio pakeitimai:
 
 1. Pajamų mokesčio tarifas yra 15 procentų, jeigu šiame straipsnyje nenustatyta kitaip.
 
+11. Gyventojo pajamos iš darbo santykių arba jų esmę atitinkančių santykių (išskyrus ligos, motinystės, tėvystės, vaiko priežiūros ir ilgalaikio darbo išmokas), tantjemos ar atlygis už veiklą stebėtojų taryboje ar valdyboje, paskolų komitete, mokamas vietoj tantjemų arba kartu su tantjemomis, iš asmens, susijusio su gyventoju darbo santykiais ar jų esmę atitinkančiais santykiais, gautos pajamos pagal autorines sutartis, taip pat mažųjų bendrijų vadovų, kurie pagal Lietuvos Respublikos mažųjų bendrijų įstatymą nėra tų mažųjų bendrijų nariai, pagal civilinę (paslaugų) sutartį už vadovavimo veiklą gautos pajamos apmokestinamos taip:
+
+1) metinė pajamų dalis, neviršijanti 120 vidutinių šalies darbo užmokesčių (toliau – VDU) dydžio sumos, taikomos apdraustųjų asmenų 2019 metų valstybinio socialinio draudimo įmokų bazei skaičiuoti, apmokestinama taikant 20 procentų pajamų mokesčio tarifą;
+
+2) metinė pajamų dalis, viršijanti 120 VDU dydžio sumą, taikomą apdraustųjų asmenų 2019 metų valstybinio socialinio draudimo įmokų bazei skaičiuoti, apmokestinama taikant 27 procentų pajamų mokesčio tarifą.
+TAR pastaba. 11 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų mokestinio laikotarpio pajamas.
+Už 2019 metų mokestinį laikotarpį apskaičiuotos su darbo santykiais ar jų esmę atitinkančiais santykiais susijusios pajamos (išskyrus ligos, motinystės, tėvystės, vaiko priežiūros ir ilgalaikio darbo išmokas), išmokėtos 2018 metais, apmokestinamos 11 dalyje nustatyta tvarka.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1704](../../pakeitimai/2018/XIII-1325.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20943
+
+12. Metinė pajamų ne iš darbo santykių arba jų esmę atitinkančių santykių (išskyrus individualios veiklos pajamas, pajamas iš paskirstytojo pelno, tantjemas ar atlygį už veiklą stebėtojų taryboje ar valdyboje, paskolų komitete, mokamą vietoj tantjemų arba kartu su tantjemomis, iš asmens, susijusio su gyventoju darbo santykiais ar jų esmę atitinkančiais santykiais, gautas pajamas pagal autorines sutartis, taip pat mažųjų bendrijų vadovų, kurie pagal Lietuvos Respublikos mažųjų bendrijų įstatymą nėra tų mažųjų bendrijų nariai, pagal civilinę (paslaugų) sutartį už vadovavimo veiklą gautas pajamas) dalis, viršijanti 120 VDU dydžio sumą, taikomą apdraustųjų asmenų einamųjų metų valstybinio socialinio draudimo įmokų bazei skaičiuoti, apmokestinama taikant 20 procentų pajamų mokesčio tarifą.
+TAR pastaba. 12 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Už 2019 metų mokestinį laikotarpį apskaičiuotos su darbo santykiais ar jų esmę atitinkančiais santykiais susijusios pajamos (išskyrus ligos, motinystės, tėvystės, vaiko priežiūros ir ilgalaikio darbo išmokas), išmokėtos 2018 metais, apmokestinamos 12dalyje nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1704](../../pakeitimai/2018/XIII-1325.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20943
+
 2. Pajamų mokesčio 5 procentų tarifas taikomas ne individualios veiklos pajamoms, gautoms pardavus ar kitaip nuosavybėn perleidus atliekas.
 
 3. Už per mokestinį laikotarpį gautas pajamas, nuo kurių mokestis sumokamas įsigyjant verslo liudijimą, mokamas savivaldybių tarybų nustatytas fiksuoto dydžio pajamų mokestis. Savivaldybių tarybos turi teisę savo biudžeto sąskaita taikyti fiksuoto dydžio pajamų mokesčio už pajamas, gautas iš veiklos, kuria verčiamasi turint verslo liudijimą, lengvatas.
@@ -342,7 +356,10 @@ PAJAMŲ PRIPAŽINIMAS
 
 2) kai bet kokia forma išmokamos išmokos, jei pagal šį Įstatymą prievolė išskaičiuoti pajamų mokestį nuo gyventojo pajamų nustatyta mokestį išskaičiuojančiam asmeniui.
 
-3. Mokestinio laikotarpio pozityviųjų pajamų gavimo momentu laikoma to mokestinio laikotarpio gruodžio 31 diena.
+3. Mokestinio laikotarpio pozityviųjų pajamų gavimo momentu laikoma paskutinė kontroliuojamojo užsienio vieneto mokestinio laikotarpio diena. Jeigu kontroliuojamojo užsienio vieneto mokestinis laikotarpis nenustatomas, laikoma, kad kontroliuojamojo užsienio vieneto mokestinis laikotarpis sutampa su kalendoriniais metais.
+TAR pastaba. 3 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 4. Priskiriamų Europos ekonominių interesų grupės pajamų gavimo momentu laikoma Europos ekonominių interesų grupės paskutinė finansinio laikotarpio, per kurį tas pajamas ji uždirbo ir (arba) gavo, diena.
 
@@ -416,13 +433,49 @@ Straipsnio pakeitimai:
 [Nr. XI-1152](../../pakeitimai/2010/XI-1152.md), 2010-11-23, Žin., 2010, Nr. 145-7410 (2010-12-11)
 [Nr. XI-2166](../../pakeitimai/2012/XI-2166.md), 2012-06-29, Žin., 2012, Nr. 83-4340 (2012-07-14)
 
-13 straipsnis. Pozityviųjų pajamų nustatymas
+13 straipsnis. Pozityviosios pajamos
 
-1. Pozityviosios pajamos apskaičiuojamos ir įtraukiamos į nuolatinio Lietuvos gyventojo pajamas ta pačia tvarka, kaip jos apskaičiuojamos ir įtraukiamos į kontroliuojančio Lietuvos vieneto pajamas pagal Pelno mokesčio įstatymo nuostatas.
+1. Pozityviosios pajamos yra apmokestinamos pagal šio straipsnio nuostatas, jeigu:
 
-2. Tos pačios kontroliuojamojo užsienio vieneto pajamos gali būti apmokestintos Lietuvoje tik vieną kartą.
+1) kontroliuojamasis užsienio vienetas yra įregistruotas ar kitaip organizuotas tikslinėje teritorijoje arba
 
-3. Jei kontroliuojamojo užsienio vieneto mokestinis laikotarpis nesutampa su kalendoriniais metais arba jis nenustatomas, laikoma, kad kontroliuojamojo užsienio vieneto mokestinis laikotarpis yra kalendoriniai metai.
+2) kontroliuojamojo užsienio vieneto pasyviosios pajamos viršija 1/3 visų šio kontroliuojamojo užsienio vieneto mokestinio laikotarpio pajamų ir
+
+3) kontroliuojamojo užsienio vieneto faktinis pelno mokestis, apskaičiuotas nuo šio kontroliuojamojo užsienio vieneto pajamų pagal toje užsienio valstybėje taikomas pelno mokesčio ar jam tapataus mokesčio taisykles, yra mažesnis negu 50 procentų faktinio pelno mokesčio, kuris būtų apskaičiuotas nuo šio kontroliuojamojo užsienio vieneto pajamų pagal Pelno mokesčio įstatymo nuostatas. Taikant šį punktą, neatsižvelgiama į kontroliuojamojo užsienio vieneto per nuolatinę buveinę kitoje užsienio valstybėje uždirbtas pajamas, kurios nėra apmokestinamos užsienio valstybėje, kurioje įregistruotas ar kitaip organizuotas kontroliuojamasis užsienio vienetas. Taikant šį punktą, į pozityviąsias pajamas įtraukiamos tik kontroliuojamojo užsienio vieneto pasyviosios pajamos.
+
+2. Šio straipsnio nuostatos netaikomos tais atvejais, kai kontroliuojamasis užsienio vienetas, atitinkantis šio straipsnio 1 dalies 2 ir 3 punktuose nurodytas sąlygas, turi darbuotojų ir naudoja turtą faktinei ekonominei veiklai užtikrinti valstybėje, kurioje šis kontroliuojamasis užsienio vienetas įregistruotas ar kitaip organizuotas.
+
+3. Pasyviosiomis pajamomis pagal šį straipsnį laikoma:
+
+1) palūkanos ir kitos iš finansinio turto gaunamos pajamos;
+
+2) honorarai ir bet kurios kitos pajamos iš intelektinės nuosavybės;
+
+3) pajamos iš paskirstytinojo pelno (įskaitant iš kitų vienetų gautus dividendus ir nuolatiniam Lietuvos gyventojui paskirstytus, bet neišmokėtus dividendus) ir akcijų (dalių, pajų), balsavimo teisių ar teisių į paskirstytinojo pelno dalį arba išimtinių teisių jas įsigyti perleidimo pajamos;
+
+4) pajamos iš draudimo ir finansinių paslaugų teikimo veiklos;
+
+5) vienetų, kurie gauna su prekių tiekimu ir paslaugų teikimu susijusių pajamų iš prekių ir paslaugų, įsigytų iš susijusių asmenų ir jiems parduotų, nesukurdami pridėtinės ekonominės vertės arba sukurdami nedidelę pridėtinę ekonominę vertę, pajamos.
+
+4. Į pozityviąsias pajamas neįtraukiama:
+
+1) išmokos, kurios nelaikomos pagal šį Įstatymą leidžiamais atskaitymais ar iš pajamų atimamomis patirtomis išlaidomis ir kurias kontroliuojamasis užsienio vienetas yra gavęs iš nuolatinio Lietuvos gyventojo;
+
+2) paskirstyti proporcingai nuolatinio Lietuvos gyventojo valdomų akcijų (dalių, pajų), balsavimo teisių ar teisių į paskirstytinojo pelno dalį arba išimtinių teisių jas įsigyti skaičiui, tačiau neišmokėti šiam nuolatiniam Lietuvos gyventojui dividendai, kurie neviršija prieš tai buvusio mokestinio laikotarpio pozityviųjų pajamų sumos, apskaičiuotos pagal šio straipsnio 5 dalį, ir išmokami per penkis vienas po kito einančius mokestinius laikotarpius. Jeigu šie dividendai per penkis vienas po kito einančius mokestinius laikotarpius neišmokėti, visi per tą laiką apskaičiuoti dividendai įtraukiami į pozityviąsias pajamas.
+
+5. Apskaičiuojant pozityviąsias pajamas, gali būti atimamos neapmokestinamosios pajamos, atskaitomi leidžiami atskaitymai ir ribojamų dydžių leidžiami atskaitymai, susiję su tų pajamų uždirbimu, pagal Pelno mokesčio įstatymo 11 straipsnio nuostatas. Jeigu apskaičiuojama neigiama suma, ši suma nemažina nuolatinio Lietuvos gyventojo pajamų.
+
+6. Jeigu nuolatinis Lietuvos gyventojas turi daugiau kaip vieną kontroliuojamąjį užsienio vienetą, kiekvieno iš jų pozityviosios pajamos apskaičiuojamos atskirai.
+
+7. Tos pačios kontroliuojamojo užsienio vieneto pajamos gali būti apmokestintos Lietuvos Respublikoje tik vieną kartą.
+
+8. Kontroliuojamojo užsienio vieneto nuolatiniam Lietuvos gyventojui išmokėti dividendai neapmokestinami, jeigu pajamos, kurių pagrindu šie dividendai išmokėti, buvo įtrauktos į šio nuolatinio Lietuvos gyventojo pajamas kaip pozityviosios pajamos. Tačiau jeigu kontroliuojamojo užsienio vieneto nuolatiniam Lietuvos gyventojui išmokėti dividendai viršija pajamas, kurios buvo įtrauktos į šio nuolatinio Lietuvos gyventojo pajamas kaip pozityviosios pajamos, išmokėtų dividendų dalis, viršijanti nuolatinio Lietuvos gyventojo pozityviąsias pajamas, apmokestinama kaip pajamos iš paskirstytojo pelno.
+
+9. Kai nuolatinis Lietuvos gyventojas perleidžia turimą kontroliuojamojo užsienio vieneto dalį ir bet kuri iš perleidimo gautų pajamų dalis anksčiau buvo įtraukta į pozityviąsias pajamas, apskaičiuojant už šias pajamas mokėtino pajamų mokesčio sumą, ta pajamų dalis nėra laikoma nuolatinio Lietuvos gyventojo pajamų mokesčio objektu.
+TAR pastaba. 13 straipsnio nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 13(1) straipsnis. Priskiriamų Europos ekonominių interesų grupės pajamų ir leidžiamų atskaitymų, priskiriant Europos ekonominių interesų grupės sąnaudas, nustatymas ir apmokestinimas
 
@@ -477,7 +530,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
 
-6) nuolatinio Lietuvos gyventojo patirtos išlaidos (apskaičiuojant mokestinio laikotarpio apmokestinamąsias pajamas, kurioms taikomas šio Įstatymo 6 straipsnio 1 dalyje nustatytas pajamų mokesčio tarifas) – šio Įstatymo 21 straipsnyje nustatyta tvarka.
+6) nuolatinio Lietuvos gyventojo patirtos išlaidos (apskaičiuojant mokestinio laikotarpio apmokestinamąsias pajamas, kurioms taikomi šio Įstatymo 6 straipsnio 1, 11 ir 12 dalyse nustatyti pajamų mokesčio tarifai) – šio Įstatymo 21 straipsnyje nustatyta tvarka.
+TAR pastaba. 6 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
 2. Apskaičiuojant nenuolatinio Lietuvos gyventojo individualios veiklos per nuolatinę bazę apmokestinamąsias pajamas, iš visų per nuolatinę bazę gautų arba uždirbtų pajamų atimama:
 
@@ -604,9 +660,13 @@ Straipsnio punkto pakeitimai:
 
 35) valstybės stipendija ir savivaldybių stipendijos;
 
-36) premijos, skirtos konkurso tvarka iš Lietuvos Respublikos valstybės ar savivaldybių biudžetų, iš užsienio valstybės, jos politinio ar teritorijos administracinio padalinio, vietos valdžios biudžetų, taip pat premijos, skirtos Lietuvos Respublikos Vyriausybės ar savivaldybių tarybų sprendimais, ir premijos profesionaliojo meno konkursų nugalėtojams, skiriamos meno kūrėjų organizacijų sprendimais iš šių organizacijų lėšų, taip pat Lietuvos Respublikos Vyriausybės nustatyto dydžio premijos sportininkams ir jų treneriams, gydytojams, masažuotojams ir mokslininkams, išmokamos iš valstybės biudžeto lėšų, skirtų Kūno kultūros ir sporto departamentui prie Lietuvos Respublikos Vyriausybės;
+36) premijos, skirtos konkurso tvarka iš Lietuvos Respublikos valstybės ar savivaldybių biudžetų, iš užsienio valstybės, jos politinio ar teritorijos administracinio padalinio, vietos valdžios biudžetų, taip pat premijos, skirtos Lietuvos Respublikos Vyriausybės ar savivaldybių tarybų sprendimais, ir premijos profesionaliojo meno konkursų nugalėtojams, skiriamos meno kūrėjų organizacijų sprendimais iš šių organizacijų lėšų, taip pat valstybės premijos sportininkams ir jų treneriams;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1547](../../pakeitimai/2018/XIII-1325.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17454
 
-37) sporto varžybų prizas, jeigu šį prizą įsteigia ir skiria olimpiniai (parolimpiniai) komitetai, tarptautinės sporto šakų federacijos (sąjungos, asociacijos) ar šių federacijų (sąjungų, asociacijų) nariai, Lietuvos sporto šakų federacijos (sąjungos, asociacijos), taip pat vardinės dovanos, dovanojamos Lietuvos Respublikos įstatymų nustatyta tvarka;
+37) sporto varžybų prizas, jeigu šį prizą įsteigia ir skiria olimpiniam, paralimpiniam, regos, klausos ar judėjimo negalią turinčių asmenų sporto judėjimams Lietuvoje vadovaujančios nevyriausybinės organizacijos, tarptautinės sporto šakų federacijos ar šių federacijų nariai, Lietuvos sporto šakų federacijos, taip pat vardinės dovanos, dovanojamos Lietuvos Respublikos įstatymų nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1547](../../pakeitimai/2018/XIII-1325.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17454
 
 38) loterijų laimėjimai, jeigu juos išmoka Europos ekonominės erdvės valstybių vienetai, kurie šių valstybių teisės aktų nustatyta tvarka moka mokestį nuo loterijų apyvartos;
 
@@ -651,9 +711,13 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1129](../../pakeitimai/2014/XII-1129.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13614
 
-56) pajamos, gautos už suteiktą pagalbą slaptai bendradarbiaujant su kriminalinės žvalgybos subjektais ar žvalgybos institucijomis.
+56) pajamos, gautos už suteiktą pagalbą slaptai bendradarbiaujant su kriminalinės žvalgybos subjektais ar žvalgybos institucijomis;
 Papildyta straipsnio punktu:
 [Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
+
+57) atlyginimas už kompetentingai institucijai Lietuvos Respublikos pranešėjų apsaugos įstatymo nustatyta tvarka pateiktą vertingą informaciją apie pažeidimą.
+Papildyta straipsnio punktu:
+[Nr. XIII-1849](../../pakeitimai/2018/XIII-1325.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21881
 
 2. Šio straipsnio 1 dalies 7, 8, 9, 91, 10, 11, 12, 13, 14, 141, 15, 16, 161, 17, 18, 20, 201, 202, 23, 24, 27, 28, 30, 32, 33, 34, 36, 39, 40, 42, 46 ir 53 punktuose nustatytos lengvatos, taip pat 26 punkte nustatyta lengvata dovanojimo būdu iš kitų negu sutuoktinis, vaikai (įvaikiai), tėvai (įtėviai), broliai, seserys, vaikaičiai ir seneliai gautoms pajamoms netaikomos, jeigu gyventojo atitinkamos pajamos gautos iš užsienio vienetų, įregistruotų ar kitaip organizuotų tikslinėse teritorijose, ar gyventojų, kurių nuolatinė gyvenamoji vieta yra tikslinėje teritorijoje.
 Straipsnio dalies pakeitimai:
@@ -842,17 +906,26 @@ Straipsnio pakeitimai:
 
 20 straipsnis. Neapmokestinamasis pajamų dydis
 
-1. Neapmokestinamasis pajamų dydis (toliau – NPD) taikomas tik su darbo santykiais arba jų esmę atitinkančiais santykiais susijusioms pajamoms. Metinis NPD (toliau – MNPD), jei šio straipsnio 6 dalyje nenustatyta kitaip, negali būti didesnis negu 4 560 eurų, jeigu gyventojo metinės pajamos (toliau – GMP) neviršija minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, dvylikos dydžių sumos. Kai GMP viršija minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, dvylikos dydžių sumą, MNPD, jeigu šio straipsnio 6 dalyje nenustatyta kitaip, negali būti didesnis negu suma, apskaičiuota pagal šią formulę:
+1. Neapmokestinamasis pajamų dydis (toliau – NPD) taikomas tik su darbo santykiais arba jų esmę atitinkančiais santykiais susijusioms pajamoms. Metinis NPD (toliau – MNPD), jei šio straipsnio 6 dalyje nenustatyta kitaip, negali būti didesnis negu 3 600 eurų, jeigu gyventojo metinės pajamos (toliau – GMP) neviršija minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, dvylikos dydžių sumos. Kai GMP viršija minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, dvylikos dydžių sumą, MNPD, jeigu šio straipsnio 6 dalyje nenustatyta kitaip, negali būti didesnis negu suma, apskaičiuota pagal šią formulę:
 
- Gyventojui taikytinas MNPD = 4 560 – 0,5 x (GMP – dvylika minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, dydžių).
+ Gyventojui taikytinas MNPD = 3 600 – 0,15 x (GMP – dvylika minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, dydžių).
+
+TAR pastaba. 1 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų mokestinio laikotarpio pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
 2. Jeigu šio straipsnio 6 dalyje nenustatyta kitaip, NPD mokestiniu laikotarpiu taikomas tokia tvarka:
 
-1) gyventojui, kurio su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos per mėnesį neviršija minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, vieno dydžio, taikomas mėnesio NPD yra 380 eurų;
+1) gyventojui, kurio su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos per mėnesį neviršija minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, vieno dydžio, taikomas mėnesio NPD yra 300 eurų;
 
 2) gyventojui, kurio su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos per mėnesį viršija minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, vieną dydį, taikytinas mėnesio NPD apskaičiuojamas pagal šią formulę:
 
- Gyventojui taikytinas mėnesio NPD = 380 – 0,5 x (gyventojo mėnesio su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos – minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, vienas dydis).
+ Gyventojui taikytinas mėnesio NPD = 300 – 0,15 x (gyventojo mėnesio su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos – minimaliosios mėnesinės algos, galiojusios einamųjų kalendorinių metų sausio 1 dieną, vienas dydis).
+
+TAR pastaba. 2 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų mokestinio laikotarpio pajamas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
 3. Jeigu pagal šio straipsnio 1 ar 2 dalyje nustatytą formulę apskaičiuotas NPD yra neigiamas, laikoma, kad jis lygus 0.
 
@@ -860,7 +933,10 @@ Straipsnio pakeitimai:
 
 5. Gyventojas turi teisę mokestiniu laikotarpiu atsisakyti NPD ar jo dalies taikymo net tuo atveju, kai jis pagal šio straipsnio 2 ar 6 dalį jam gali būti pritaikytas.
 
-6. Asmenims, kuriems nustatytas 0–25 procentų darbingumo lygis, arba senatvės pensijos amžių sukakusiems asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas didelių specialiųjų poreikių lygis, arba asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas sunkus neįgalumo lygis, taikomas mėnesio NPD yra 450 eurų. Asmenims, kuriems nustatytas 30–55 procentų darbingumo lygis, arba senatvės pensijos amžių sukakusiems asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas vidutinių ar nedidelių specialiųjų poreikių lygis, arba asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas vidutinis ar lengvas neįgalumo lygis, taikomas mėnesio NPD yra 390 eurų. Atsiradus arba pasibaigus teisei į šioje dalyje nurodytą mėnesio NPD dydį, šis dydis pradedamas arba nustojamas taikyti nuo kitą, negu atsirado arba pasibaigė teisė į jį, mėnesį gautų pajamų. Šioje dalyje nurodytiems gyventojams taikytina MNPD suma yra lygi jiems pagal šios dalies nuostatas atitinkamais mokestinio laikotarpio mėnesiais taikytinų NPD sumai, pridėjus pagal šio straipsnio 1 dalį šiems gyventojams apskaičiuotą MNPD dalį, proporcingą mokestinio laikotarpio mėnesių, kuriais jie neturėjo teisės į NPD pagal šios dalies nuostatas, skaičiui.
+6. Asmenims, kuriems nustatytas 0–25 procentų darbingumo lygis, arba senatvės pensijos amžių sukakusiems asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas didelių specialiųjų poreikių lygis, arba asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas sunkus neįgalumo lygis, taikomas mėnesio NPD yra 353 eurai. Asmenims, kuriems nustatytas 30–55 procentų darbingumo lygis, arba senatvės pensijos amžių sukakusiems asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas vidutinių ar nedidelių specialiųjų poreikių lygis, arba asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas vidutinis ar lengvas neįgalumo lygis, taikomas mėnesio NPD yra 308 eurai. Atsiradus arba pasibaigus teisei į šioje dalyje nurodytą mėnesio NPD, šis dydis pradedamas arba nustojamas taikyti nuo kitą, negu atsirado arba pasibaigė teisė į jį, mėnesį gautų pajamų. Šioje dalyje nurodytiems gyventojams taikytina MNPD suma yra lygi jiems pagal šios dalies nuostatas atitinkamais mokestinio laikotarpio mėnesiais taikytinų NPD sumai, pridėjus pagal šio straipsnio 1 dalį šiems gyventojams apskaičiuotą MNPD dalį, proporcingą mokestinio laikotarpio mėnesių, kuriais jie neturėjo teisės į NPD pagal šios dalies nuostatas, skaičiui.
+TAR pastaba. 6 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų mokestinio laikotarpio pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
 7. GMP yra lygios gyventojo mokestinio laikotarpio apmokestinamųjų pajamų, išskyrus apmokestinamąsias pajamas, kurioms taikomas šio Įstatymo 6 straipsnio 2 dalyje nustatytas mokesčio tarifas, pajamas, nuo kurių mokestis sumokėtas įsigyjant verslo liudijimą, taip pat išmokas, mokamas pasibaigus ar nutraukus gyvybės draudimo ar pensijų kaupimo sutartį, neviršijančias sumokėtų įmokų dydžio, sumai, neatėmus šio Įstatymo 21 straipsnyje nurodytų išlaidų ir gyventojui taikytino MNPD.
 
@@ -893,18 +969,32 @@ Straipsnio pakeitimai:
 
 2) savo, sutuoktinio, iki 18 metų ir vyresnių neįgaliųjų vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje), kuriems nustatytas specialusis nuolatinės slaugos poreikis, bei iki 18 metų ir vyresnių vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje, pilnamečių asmenų, kuriems iki pilnametystės buvo nustatyta nuolatinė globa (rūpyba) šeimoje), kuriems iki 2005 m. birželio 30 d. buvo nustatyta visiška negalia, naudai sumokėtos pensijų įmokos į pensijų fondus, profesinių pensijų fondų dalyvių asociacijų ir (ar) jiems analogiškų subjektų, veikiančių Europos ekonominės erdvės valstybėje, turimus pensijų fondus;
 
-3) už profesinį mokymą ir (ar) studijas, kuriuos baigus įgyjamas pirmas aukštasis išsilavinimas ir (ar) suteikiama pirma atitinkama kvalifikacija, taip pat už pirmas doktorantūros bei meno aspirantūros studijas nuolatinių Lietuvos gyventojų, kurie mokosi ar studijuoja, sumokėtos sumos. Jei už profesinį mokymą ar studijas sumokėta skolintomis lėšomis (tam tikslui paimta iš kredito įstaigos paskola), tai iš pajamų gali būti atimta per mokestinį laikotarpį grąžinta šios paskolos dalis.
+21) pensijų įmokos į pensijų fondus, profesinių pensijų fondų dalyvių asociacijų ir (ar) jiems analogiškų subjektų, veikiančių Europos ekonominės erdvės valstybėje ar Ekonominio bendradarbiavimo ir plėtros organizacijos valstybėje narėje, turimus pensijų fondus, kurias Lietuvos nuolatinis gyventojas moka kaip papildomas kaupiamąsias pensijų įmokas pagal Pensijų kaupimo įstatymo 8 straipsnio 4 dalies nuostatas ir kurios yra didesnės negu 3 procentai šio gyventojo pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos;
+TAR pastaba. 21 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Papildyta straipsnio punktu:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
+
+3) už profesinį mokymą ir (ar) studijas, kuriuos baigus įgyjamas pirmas aukštasis išsilavinimas ir (ar) suteikiama pirma atitinkama kvalifikacija, taip pat už pirmas doktorantūros bei meno aspirantūros studijas nuolatinių Lietuvos gyventojų, kurie mokosi ar studijuoja, sumokėtos sumos. Jei už profesinį mokymą ar studijas sumokėta skolintomis lėšomis (tam tikslui paimta iš kredito įstaigos paskola), tai iš pajamų gali būti atimta per mokestinį laikotarpį grąžinta šios paskolos dalis;
+
+4) sumos, sumokėtos už paties nuolatinio Lietuvos gyventojo ar jo sutuoktinio naudai atliktus pastatų ir kitų statinių apdailos ir bet kokio remonto, išskyrus daugiabučių gyvenamųjų namų atnaujinimą (modernizavimą), darbus, suteiktas lengvųjų automobilių remonto, nepilnamečių vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje), iki 18 metų priežiūros paslaugas, kai šiuos darbus atlieka ir šias paslaugas suteikia Lietuvos Respublikoje įregistruotas mokesčių mokėtojas arba registruotis mokesčių mokėtoju privalantis asmuo.
+TAR pastaba. 4 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2019, 2020, 2021 metų mokestinių laikotarpių pajamas.
+Papildyta straipsnio punktu:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
 2. Tais atvejais, kai nuolatinis Lietuvos gyventojas, kuris mokosi ar studijuoja, nėra pajamų mokesčio mokėtojas arba neturi galimybių pasinaudoti teise iš pajamų atimti sumokėtas už profesinį mokymą ar studijas, nurodytus šio straipsnio 1 dalies 3 punkte, išlaidas, šias išlaidas laikantis minėto punkto nuostatų gali iš savo pajamų atimti tėvai (įtėviai), globėjai, rūpintojai ir (arba) sutuoktinis.
 
-3. Bendra atimamų išlaidų, nurodytų šio straipsnio 1 dalyje, suma negali viršyti 25 procentų apmokestinamųjų pajamų, kurioms taikomas šio Įstatymo 6 straipsnio 1 dalyje nustatytas pajamų mokesčio tarifas, sumos, apskaičiuotos šio Įstatymo 16 straipsnio 1 dalyje nustatyta tvarka, atėmus 16 straipsnio 1 dalies 1–5 punktuose nurodytas sumas. Šio straipsnio 1 dalies 1 ir 2 punktuose nurodytų išlaidų suma bet kokiu atveju negali viršyti 2 000 eurų.
-TAR pastaba. 3 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2017 metų ir vėlesnių mokestinių laikotarpių pajamas.
+3. Bendra atimamų išlaidų, nurodytų šio straipsnio 1 dalyje, suma negali viršyti 25 procentų apmokestinamųjų pajamų, kurioms taikomi šio Įstatymo 6 straipsnio 1, 11 ir 12 dalyse nustatyti pajamų mokesčio tarifai, sumos, apskaičiuotos šio Įstatymo 16 straipsnio 1 dalyje nustatyta tvarka, atėmus šio Įstatymo 16 straipsnio 1 dalies 1–5 punktuose nurodytas sumas. Šio straipsnio 1 dalies 1, 2 ir 21 punktuose nurodytų išlaidų suma bet kokiu atveju negali viršyti 1 500 eurų, o šio straipsnio 1 dalies 4 punkte nurodytų išlaidų suma – 2 000 eurų.
+TAR pastaba. 3 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019, 2020, 2021 metų mokestinių laikotarpių pajamas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-170](../../pakeitimai/2016/XII-2203.md), 2016-12-22, paskelbta TAR 2016-12-29, i. k. 2016-29860
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
 4. Išlaidos atimamos tik iš nuolatinio Lietuvos gyventojo gautų pajamų apskaičiuojant pajamų mokestį už mokestinį laikotarpį pateikiant metinę pajamų mokesčio deklaraciją.
 
-5. Šio straipsnio 1 dalies nuostatos netaikomos, jei nuolatinis Lietuvos gyventojas atitinkamas įmokas moka užsienio vienetams, įregistruotiems ar kitaip organizuotiems tikslinėse teritorijose, nuolatinio Lietuvos gyventojo mokamoms įmokoms pensijų anuitetams įsigyti, – nuolatiniams Lietuvos gyventojams, nurodytiems šio Įstatymo 4 straipsnio 3 dalyje, taip pat kaupiamosioms pensijų įmokoms į pensijų kaupimo bendrovę pagal Pensijų kaupimo įstatymo nuostatas.
+5. Šio straipsnio 1 dalies nuostatos netaikomos, jei nuolatinis Lietuvos gyventojas atitinkamas įmokas moka užsienio vienetams, įregistruotiems ar kitaip organizuotiems tikslinėse teritorijose, nuolatinio Lietuvos gyventojo mokamoms įmokoms pensijų anuitetams įsigyti, – nuolatiniams Lietuvos gyventojams, nurodytiems šio Įstatymo 4 straipsnio 3 dalyje, taip pat kaupiamosioms pensijų įmokoms į pensijų kaupimo bendrovę pagal Pensijų kaupimo įstatymo 8 straipsnio 1 ir 2 dalių nuostatas, kai taikomas šio straipsnio 1 dalies 2 punktas.
+TAR pastaba. 5 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
 6. Gyvybės draudimo sutartims, sudarytoms nuo 2004 m. gegužės 1 d., šio straipsnio 1 dalies 1 punkto nuostatos taikomos, jeigu įmokų gavėjas pagal šias sutartis yra vienetas, įregistruotas ar kitaip organizuotas Europos ekonominės erdvės valstybėje ar Ekonominio bendradarbiavimo ir plėtros organizacijos valstybėje narėje.
 Straipsnio dalies pakeitimai:
@@ -1015,7 +1105,11 @@ Fiksuoto dydžio pajamų mokestis sumokamas į biudžetą prieš išduodant vers
 Straipsnio punkto pakeitimai:
 [Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
 
-2) per atitinkamą mokestinį laikotarpį gavo tik A klasei priskiriamų su darbo santykiais arba jų esmę atitinkančiais santykiais susijusių pajamų ir kuriam pritaikytas NPD neturi būti perskaičiuotas šio Įstatymo 20 straipsnio nustatyta tvarka. Toks gyventojas turi teisę neteikti metinės pajamų mokesčio deklaracijos ir tais atvejais, kai gauna šio punkto pirmajame sakinyje nenurodytų pajamų, jeigu šios pajamos įtrauktos į centrinio mokesčio administratoriaus nustatytą neapmokestinamųjų pajamų, kurių gavus deklaracija gali būti neteikiama, sąrašą.
+2) per atitinkamą mokestinį laikotarpį gavo tik A klasei priskiriamų su darbo santykiais arba jų esmę atitinkančiais santykiais susijusių pajamų, kuriam neatsiranda pareiga perskaičiuoti mokėtiną pajamų mokestį atsižvelgiant į šio Įstatymo 6 straipsnio 11 ir 12 dalių nuostatas ir kuriam pritaikytas NPD neturi būti perskaičiuotas šio Įstatymo 20 straipsnyje nustatyta tvarka. Toks gyventojas turi teisę neteikti metinės pajamų mokesčio deklaracijos ir tais atvejais, kai gauna šio punkto pirmajame sakinyje nenurodytų pajamų, jeigu šios pajamos įtrauktos į centrinio mokesčio administratoriaus nustatytą neapmokestinamųjų pajamų, kurių gavus deklaracija gali būti neteikiama, sąrašą.
+TAR pastaba. 2 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
+[Nr. XIII-1704](../../pakeitimai/2018/XIII-1325.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20943
 
 3. Gyventojas, kuris mokestiniu laikotarpiu buvo įsigijęs verslo liudijimą ar įregistravęs individualią veiklą, privalo pateikti metinę pajamų mokesčio deklaraciją net tuo atveju, kai individualios veiklos pajamų negavo. Gyventojas, kuriam atsiranda prievolė deklaruoti turimą turtą Gyventojų turto deklaravimo įstatymo nustatyta tvarka, išskyrus gyventoją, pageidaujantį gauti piniginę socialinę paramą ar paramą būstui įsigyti ar išsinuomoti, taip pat išskyrus atskaitinę gyventojo turto deklaraciją teikiančius Gyventojų turto deklaravimo įstatymo 2 straipsnio 1 dalies 22 punkte nurodytus asmenis, privalo pateikti metinę pajamų mokesčio deklaraciją nepaisydamas šio straipsnio 2 dalyje nustatytų išimčių. Gyventojas, kuriam atsiranda prievolė deklaruoti turimą turtą Gyventojų turto deklaravimo įstatymo nustatyta tvarka, po kalendorinių metų, už kuriuos teikiama gyventojo turto deklaracija, gegužės 1 dienos privalo pats arba per savo įgaliotą asmenį pateikti mokesčio administratoriui metinę pajamų mokesčio deklaraciją už praėjusį mokestinį laikotarpį laikydamasis gyventojo turto deklaracijos pateikimo terminų.
 Straipsnio dalies pakeitimai:
@@ -1025,11 +1119,24 @@ Straipsnio dalies pakeitimai:
 
 5. Nuolatinis Lietuvos gyventojas, kuriam pagal šį straipsnį nustatyta prievolė teikti metinę pajamų mokesčio deklaraciją, pajamų mokesčio skirtumą tarp metinėje pajamų mokesčio deklaracijoje už mokestinį laikotarpį apskaičiuotos pajamų mokesčio sumos ir mokestiniu laikotarpiu sumokėtos (išskaičiuotos) pajamų mokesčio sumos privalo sumokėti į biudžetą iki šiame straipsnyje nustatyto metinės pajamų mokesčio deklaracijos pateikimo termino pabaigos.
 
-6. Nuolatinis Lietuvos gyventojas, per mokestinį laikotarpį gavęs pozityviųjų pajamų, privalo kartu su metine pajamų mokesčio deklaracija pateikti centrinio mokesčio administratoriaus nustatytos formos priedą, kuriame turi būti nurodyta informacija apie tiesiogiai ar netiesiogiai valdomas kontroliuojamųjų vienetų akcijas (dalis, pajus) ar kitas teises į paskirstytinojo pelno dalį arba išimtines teises jas įsigyti, taip pat kontroliuojamojo vieneto pavadinimas ir buveinės adresas, kontroliuojamojo vieneto valdytojų sąrašas. Nuolatinis Lietuvos gyventojas kontroliuojamojo vieneto balansą bei pelno ir nuostolių ataskaitą privalo saugoti ne mažiau kaip 10 metų.
+6. Nuolatinis Lietuvos gyventojas, per mokestinį laikotarpį gavęs pozityviųjų pajamų, privalo kartu su metine pajamų mokesčio deklaracija pateikti centrinio mokesčio administratoriaus nustatytos formos priedą, kuriame turi būti nurodyta informacija apie tiesiogiai, netiesiogiai ar kartu su susijusiais asmenimis valdomas kontroliuojamųjų užsienio vienetų akcijas (dalis, pajus), balsavimo teises ar teises į paskirstytinojo pelno dalį arba išimtines teises jas įsigyti, taip pat kontroliuojamojo užsienio vieneto pavadinimas ir buveinės adresas, kontroliuojamojo užsienio vieneto valdytojų sąrašas. Nuolatinis Lietuvos gyventojas kontroliuojamojo užsienio vieneto balansą bei pelno ir nuostolių ataskaitą privalo saugoti ne mažiau kaip 10 metų.
+TAR pastaba. 6 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 7. Jeigu nuolatinio Lietuvos gyventojo pateiktoje metinėje pajamų mokesčio deklaracijoje apskaičiuojama pajamų mokesčio permoka, ji gali būti įskaityta arba grąžinta Mokesčių administravimo įstatymo nustatyta tvarka.
 
 8. Šio Įstatymo 29 straipsnyje nustatytais atvejais nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia.
+
+9. Nenuolatinis Lietuvos gyventojas, pasibaigus mokestiniam laikotarpiui, iki kalendorinių metų, einančių po to mokestinio laikotarpio, gegužės 1 dienos privalo pats arba per savo įgaliotą asmenį pateikti mokesčių administratoriui metinę praėjusio mokestinio laikotarpio pajamų mokesčio deklaraciją, jeigu:
+
+1) per praėjusį mokestinį laikotarpį Lietuvos Respublikoje gavo A ir (ar) B klasėms priskiriamų pajamų, nenurodytų šio Įstatymo 30 straipsnyje, ir
+
+2) jam atsiranda pareiga perskaičiuoti mokėtiną pajamų mokestį atsižvelgiant į šio Įstatymo 6 straipsnio 11 ir 12 dalių nuostatas.
+TAR pastaba. 9 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-1704](../../pakeitimai/2018/XIII-1325.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20943
 
 Straipsnio pakeitimai:
 [Nr. IX-1535](../../pakeitimai/2003/IX-1535.md), 2003-04-22, Žin., 2003, Nr. 42-1925 (2003-05-01)
@@ -1133,21 +1240,27 @@ Straipsnio pakeitimai:
 
 2. Mokesčio administratorius nuolatinio Lietuvos gyventojo prašymu, mokestiniam laikotarpiui pasibaigus, privalo išduoti pažymą, kurioje turi būti nurodytos nuolatinio Lietuvos gyventojo mokestiniu laikotarpiu gautos pajamos ir nuo jų Lietuvoje sumokėtas pajamų mokestis. Mokesčio administratorius nenuolatinio Lietuvos gyventojo prašymu privalo išduoti pažymą, kurioje turi būti nurodytos nenuolatinio Lietuvos gyventojo Lietuvoje gautos pajamos ir nuo jų sumokėtas pajamų mokestis. Pažymų išdavimo tvarką nustato centrinis mokesčio administratorius.
 
-3. Mokesčio administratorius nuolatinio Lietuvos gyventojo prašymu, mokestiniam laikotarpiui pasibaigus, Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka privalo pervesti asmenims, pagal Labdaros ir paramos įstatymą turintiems teisę gauti paramą, iki 2 procentų pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 2 procentų mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2203](../../pakeitimai/2016/XII-2203.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-21005
+3. Mokesčio administratorius nuolatinio Lietuvos gyventojo prašymu, mokestiniam laikotarpiui pasibaigus, Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka privalo pervesti asmenims (išskyrus profesines sąjungas arba profesinių sąjungų susivienijimus), pagal Labdaros ir paramos įstatymą turintiems teisę gauti paramą, iki 2 procentų pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 2 procentų mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos.
 
-4. Mokesčio administratorius nuolatinio Lietuvos gyventojo prašymu, mokestiniam laikotarpiui pasibaigus, Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka privalo pervesti politinėms partijoms, įstatymų nustatyta tvarka įregistruotoms Juridinių asmenų registre, atitinkančioms įstatymų reikalavimus dėl politinės partijos narių skaičiaus ir kurioms nėra pradėta pertvarkymo arba likvidavimo procedūra, 1 procentą pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – 1 procentą mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos. Pagal šią dalį politinėms partijoms pervedama pajamų mokesčio suma neįskaitoma į pagal šio straipsnio 3 dalį pervedamą pajamų mokesčio sumą.
+4. Mokesčio administratorius nuolatinio Lietuvos gyventojo prašymu, mokestiniam laikotarpiui pasibaigus, Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka privalo pervesti dalį pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – dalį mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos:
 
-5. Mokesčio administratorius gyventojo prašymu per 10 darbo dienų nuo prašymo pateikimo dienos privalo išduoti pažymą apie nuolatinio Lietuvos gyventojo vykdomą individualią veiklą arba nenuolatinio Lietuvos gyventojo įregistruotą nuolatinę bazę Lietuvoje.
+1) 1 procentą – politinėms partijoms, kurios yra įstatymų nustatyta tvarka įregistruotos Juridinių asmenų registre, atitinka įstatymų reikalavimus dėl politinės partijos narių skaičiaus ir kurioms nėra pradėta pertvarkymo arba likvidavimo procedūra, ir (arba)
 
-6. Šio straipsnio 3 ir 4 dalių nuostatos netaikomos tais atvejais, kai tose dalyse nurodytą prašymą pateikęs nuolatinis Lietuvos gyventojas, privalantis teikti metinę pajamų mokesčio deklaraciją, metinės pajamų mokesčio deklaracijos nepateikia iki šio Įstatymo 27 straipsnio 1 dalyje ar šio Įstatymo 28 straipsnyje nustatyto termino pabaigos.
-Papildyta straipsnio dalimi:
-[Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
+2) 1 procentą – profesinėms sąjungoms arba profesinių sąjungų susivienijimams, pagal Labdaros ir paramos įstatymą turintiems teisę gauti paramą.
 
+5. Pagal šio straipsnio 4 dalį pervedama pajamų mokesčio suma neįskaitoma į pagal šio straipsnio 3 dalį pervedamą pajamų mokesčio sumą.
+
+6. Mokesčio administratorius gyventojo prašymu per 10 darbo dienų nuo prašymo pateikimo dienos privalo išduoti pažymą apie nuolatinio Lietuvos gyventojo vykdomą individualią veiklą arba nenuolatinio Lietuvos gyventojo įregistruotą nuolatinę bazę Lietuvoje.
+
+7. Šio straipsnio 3 ir 4 dalių nuostatos netaikomos tais atvejais, kai tose dalyse nurodytą prašymą pateikęs nuolatinis Lietuvos gyventojas, privalantis teikti metinę pajamų mokesčio deklaraciją, metinės pajamų mokesčio deklaracijos nepateikia iki šio Įstatymo 27 straipsnio 1 dalyje ar šio Įstatymo 28 straipsnyje nustatyto termino pabaigos.
+TAR pastaba. 34 straipsnis taikomas apskaičiuojant ir deklaruojant 2018 metų mokestinio laikotarpio pajamas.
 Straipsnio pakeitimai:
 [Nr. IX-1848](../../pakeitimai/2003/IX-1790--2003-11-25.md), 2003-11-25, Žin., 2003, Nr. 116-5254 (2003-12-12)
 [Nr. XI-1778](../../pakeitimai/2011/XI-1778.md), 2011-12-06, Žin., 2011, Nr. 153-7206 (2011-12-15)
+
+Straipsnio pakeitimai:
+[Nr. XIII-1325](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11319
+[Nr. XIII-1705](../../pakeitimai/2018/XIII-1325.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20944
 
 35 straipsnis. Mokesčio mokėtojo pareigos
 
@@ -1174,11 +1287,16 @@ PAJAMŲ MOKESČIO, SUMOKĖTO UŽSIENIO VALSTYBĖSE, ATSKAITYMAS
 
 37 straipsnis. Pajamų, gautų užsienio valstybėse, dvigubo apmokestinimo panaikinimas
 
-1. Užsienio valstybėje, kuri yra Europos Sąjungos valstybė narė arba su kuria Lietuvos Respublika yra sudariusi ir taiko dvigubo apmokestinimo išvengimo sutartį, gautos nuolatinio Lietuvos gyventojo pajamos, išskyrus minėtoje valstybėje gautas palūkanas, dividendus ir honorarus, šio Įstatymo nustatyta tvarka yra neapmokestinamos pajamų mokesčiu Lietuvos Respublikoje, jeigu pajamų mokestis arba jam tapatus mokestis nuo šių pajamų nustatyta tvarka sumokėtas toje užsienio valstybėje. Užsienio valstybėje, kuri yra Europos Sąjungos valstybė narė arba su kuria yra sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, sumokėtą pajamų mokesčio arba jam tapataus mokesčio sumą nuo toje valstybėje gautų palūkanų, dividendų ir honorarų nuolatinis Lietuvos gyventojas gali atskaityti iš šio Įstatymo nustatyta tvarka apskaičiuoto pajamų mokesčio sumos. Šios dalies nuostatos taikomos tik tuo atveju, jeigu yra pateikti įrodymai apie užsienio valstybėje per tą mokestinį laikotarpį gautas pajamas ir nuo jų sumokėtą pajamų mokesčio arba jam tapataus mokesčio sumą.
+1. Užsienio valstybėje, su kuria Lietuvos Respublika yra sudariusi ir taiko dvigubo apmokestinimo išvengimo sutartį, gautos nuolatinio Lietuvos gyventojo pajamos, išskyrus toje valstybėje gautas palūkanas, dividendus ir honorarus, šio Įstatymo nustatyta tvarka yra neapmokestinamos pajamų mokesčiu Lietuvos Respublikoje, jeigu pajamų mokestis arba jam tapatus mokestis nuo šių pajamų nustatyta tvarka sumokėtas toje užsienio valstybėje. Užsienio valstybėje, su kuria Lietuvos Respublika yra sudariusi ir taiko dvigubo apmokestinimo išvengimo sutartį, sumokėtą pajamų mokesčio arba jam tapataus mokesčio sumą nuo toje valstybėje gautų palūkanų, dividendų ir honorarų nuolatinis Lietuvos gyventojas gali atskaityti iš šio Įstatymo nustatyta tvarka apskaičiuoto pajamų mokesčio sumos. Šios dalies nuostatos taikomos tik tuo atveju, kai yra pateikti įrodymai apie užsienio valstybėje per tą mokestinį laikotarpį gautas pajamas ir nuo jų sumokėtą pajamų mokesčio arba jam tapataus mokesčio sumą.
+TAR pastaba. 1 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2019 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 2. Nuolatinis Lietuvos gyventojas iš šio Įstatymo nustatyta tvarka apskaičiuoto pajamų mokesčio sumos gali atskaityti pajamų mokesčio arba jam tapataus mokesčio sumą, sumokėtą šio straipsnio 1 dalyje nenurodytoje užsienio valstybėje nuo toje valstybėje per tą mokestinį laikotarpį gautų pajamų. Šios dalies nuostatos taikomos tik tuo atveju, jeigu yra pateikti užsienio valstybės mokesčio administratoriaus patvirtinti dokumentai apie toje valstybėje per tą mokestinį laikotarpį gautas pajamas ir nuo jų sumokėtą pajamų mokesčio arba jam tapataus mokesčio sumą. Šios dalies nuostata netaikoma apskaičiuojant pajamų mokestį nuo pajamų, gautų užsienio valstybėje, įtrauktoje į finansų ministro nustatytą Tikslinių teritorijų sąrašą.
 
-3. Nuolatinis Lietuvos gyventojas turi teisę nuo kontroliuojamojo užsienio vieneto pozityviųjų pajamų, įskaitytų į nuolatinio Lietuvos gyventojo pajamas, mokesčio, sumokėto užsienio valstybėje, kuri yra Europos Sąjungos valstybė narė arba su kuria Lietuvos Respublika yra sudariusi ir taiko dvigubo apmokestinimo išvengimo sutartį ir pagal kurios atitinkamą įstatymą kontroliuojamojo užsienio vieneto pozityviosios pajamos yra įtrauktos į tos valstybės vieneto pajamas ir apmokestintos pagal analogiškas Pelno mokesčio įstatyme nustatytas taisykles, dydžiu sumažinti į biudžetą mokėtiną pagal šį Įstatymą apskaičiuotą pajamų mokestį nuo pozityviųjų pajamų.
+3. Neteko galios 2019-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
 
 4. Jeigu nuo užsienio valstybėje gautų pajamų šio Įstatymo nustatyta tvarka apskaičiuota pajamų mokesčio suma yra mažesnė negu pajamų mokesčio arba jam tapataus mokesčio suma, sumokėta nuo tų pajamų užsienio valstybėje, tai atskaitoma tik šio Įstatymo nustatyta tvarka apskaičiuota pajamų mokesčio suma, išskyrus šio straipsnio 6 dalyje nustatytus atvejus.
 
@@ -1723,3 +1841,38 @@ Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 ir 38
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
 Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 2, 6, 16, 17, 18, 18-1, 19, 20, 22, 24, 27, 29, 33, 34 straipsnių pakeitimo ir Įstatymo papildymo 18-2 straipsniu įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 2, 6, 16, 20, 21 ir 27 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1325](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11319
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 34 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1547](../../pakeitimai/2018/XIII-1325.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17454
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1698](../../pakeitimai/2018/XIII-1325.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20939
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 2, 8, 13, 27 ir 37 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1705](../../pakeitimai/2018/XIII-1325.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20944
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 34 straipsnio pakeitimo įstatymo Nr. XIII-1325 pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1704](../../pakeitimai/2018/XIII-1325.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20943
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 2, 6, 16, 20, 21 ir 27 straipsnių pakeitimo įstatymo Nr. XIII-1335 2, 6 ir 7 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1849](../../pakeitimai/2018/XIII-1325.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21881
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 straipsnio pakeitimo įstatymas
