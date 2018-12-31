@@ -1293,9 +1293,10 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-943](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21629
 
-3) yra sportininkas profesionalas arba treneris, kaip jie apibrėžiami Lietuvos Respublikos kūno kultūros ir sporto įstatyme, atvykstantys į Lietuvos Respubliką užsiimti sporto veikla;
+3) yra sportininkas, dalyvaujantis aukšto meistriškumo sporte, arba treneris, kaip jie apibrėžiami Lietuvos Respublikos sporto įstatyme, atvykstantys į Lietuvos Respubliką užsiimti sporto veikla;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
+[Nr. XIII-1557](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17473
 
 4) yra atlikėjas, kaip jis apibrėžiamas Lietuvos Respublikos autorių ir gretutinių teisių įstatyme, atvykstantis į Lietuvos Respubliką užsiimti atlikėjo veikla;
 Papildyta straipsnio punktu:
