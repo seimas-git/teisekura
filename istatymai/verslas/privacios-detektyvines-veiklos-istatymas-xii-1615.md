@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2015-04-30, i. k. 2015-06577
+
 LIETUVOS RESPUBLIKOS PRIVAČIOS DETEKTYVINĖS VEIKLOS ĮSTATYMAS
 
 2015 m. balandžio 16 d. Nr. XII-1615
@@ -99,7 +101,9 @@ ASMENS PRIPAŽINIMAS PRIVAČIU DETEKTYVU
 
 1) Informatikos ir ryšių departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos – dėl 1, 2, 3 ir 4 punktuose nustatytų kriterijų;
 
-2) Valstybės tarnybos departamentas – dėl 5 punkte nustatytų kriterijų;
+2) Vyriausybės įgaliota institucija – dėl 5 punkte nustatytų kriterijų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1374](../../pakeitimai/2018/XIII-1374.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12042
 
 3) asmens sveikatos priežiūros įstaigos – dėl 7 punkte nustatytų kriterijų;
 
@@ -467,4 +471,11 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1374](../../pakeitimai/2018/XIII-1374.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12042
+Lietuvos Respublikos privačios detektyvinės veiklos įstatymo Nr. XII-1615 8 straipsnio pakeitimo įstatymas
