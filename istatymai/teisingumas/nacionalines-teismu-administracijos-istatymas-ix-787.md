@@ -14,7 +14,9 @@ Vilnius
 
 2. Nacionalinė teismų administracija yra juridinis asmuo, turintis sąskaitų bankuose ir antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
 
-3. Nacionalinės teismų administracijos steigėjo funkcijas atlieka Lietuvos Aukščiausiasis Teismas.
+3. Nacionalinės teismų administracijos valstybės kaip įstaigos savininkės teises ir pareigas įgyvendinančios institucijos funkcijas atlieka Lietuvos Aukščiausiasis Teismas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1375](../../pakeitimai/2018/XIII-1375.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12044
 
 4. Nacionalinė teismų administracija savo veikloje vadovaujasi Lietuvos Respublikos Konstitucija, Teismų įstatymu, šiuo ir kitais įstatymais, kitais teisės aktais bei savo nuostatais.
 
@@ -134,9 +136,14 @@ Straipsnio punkto numeracijos pakeitimas:
 
 1. Nacionalinei teismų administracijai vadovauja direktorius. Jis yra atskaitingas Teisėjų tarybai. Direktorius gali turėti pavaduotojų.
 
-2. Nacionalinės teismų administracijos nuostatus, aprobavus Teisėjų tarybai, tvirtina steigėjas. Nacionalinės teismų administracijos struktūrą, didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių skaičių, vadovaudamasis įstatymų nustatyta tvarka ir suderinęs su steigėju, tvirtina Nacionalinės teismų administracijos direktorius.
+2. Nacionalinės teismų administracijos nuostatus, aprobavus Teisėjų tarybai, tvirtina valstybės kaip įstaigos savininkės teises ir pareigas įgyvendinanti institucija. Nacionalinės teismų administracijos struktūrą, didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių skaičių, vadovaudamasis įstatymų nustatyta tvarka ir suderinęs su valstybės kaip įstaigos savininkės teises ir pareigas įgyvendinančia institucija, tvirtina Nacionalinės teismų administracijos direktorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1375](../../pakeitimai/2018/XIII-1375.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12044
 
-3. Nacionalinės teismų administracijos direktorių konkurso būdu 5 metų kadencijai į pareigas priima steigėjo funkcijas vykdančios institucijos vadovas Valstybės tarnybos įstatymo nustatyta tvarka.
+3. Nacionalinės teismų administracijos direktorių į pareigas priima valstybės kaip įstaigos savininkės teises ir pareigas įgyvendinančios institucijos vadovas Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka.
+TAR pastaba. Iki įstatymo Nr. XIII-1375 įsigaliojimo (2019-01-01) į pareigas 5 metų kadencijai priimtas Nacionalinės teismų administracijos direktorius šias pareigas eina iki kadencijos, kuriai jis paskirtas, pabaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1375](../../pakeitimai/2018/XIII-1375.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12044
 
 4. Nacionalinės teismų administracijos direktoriumi gali būti skiriamas nepriekaištingos reputacijos asmuo, turintis aukštąjį universitetinį socialinių mokslų studijų srities išsilavinimą ir ne mažesnį kaip 5 metų teisinio ar vadovaujamo darbo stažą.
 Straipsnio dalies pakeitimai:
@@ -175,3 +182,8 @@ Lietuvos Respublikos nacionalinės teismų administracijos įstatymo 2 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-631](../../pakeitimai/2013/XII-631.md), 2013-12-03, Žin., 2013, Nr. 127-6447 (2013-12-12), i. k. 1131010ISTA0XII-631
 Lietuvos Respublikos nacionalinės teismų administracijos įstatymo 4 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1375](../../pakeitimai/2018/XIII-1375.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12044
+Lietuvos Respublikos nacionalinės teismų administracijos įstatymo Nr. IX-787 1 ir 4 straipsnių pakeitimo įstatymas
