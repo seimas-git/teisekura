@@ -63,11 +63,14 @@ Straipsnio dalies naikinimas:
 
 4. Kai atleidžiamų iš darbo darbuotojų perkvalifikavimas ar kvalifikacijos kėlimas Ignalinos AE eksploatavimo nutraukimo darbams atlikti vykdomas mokymosi įstaigose darbo laiku, darbuotojams suteikiamos mokymosi atostogos. Jų metu mokamas darbuotojo vidutinis darbo užmokestis bei apmokamos kelionės į mokymosi vietą išlaidos. Darbuotojai Ignalinos AE eksploatavimo nutraukimo darbams atlikti perkvalifikuojami ir jų kvalifikacija keliama pagal individualius planus.
 
-5. Darbdaviams, steigiantiems kompensuojamąsias darbo vietas, į kurias pagal individualius planus įdarbinami atleisti iš darbo darbuotojai, už kiekvieną darbo vietą išmokamos 24 minimalių mėnesinių algų (toliau – MMA) dydžio kompensacijos:
+5. Darbdaviams, steigiantiems kompensuojamąsias darbo vietas, į kurias pagal individualius planus įdarbinami atleisti iš darbo darbuotojai, už kiekvieną darbo vietą išmokamos 18,62 Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos (toliau – MMA) dydžio kompensacijos:
 
-1) sudarius darbo sutartį, pervedama 12 MMA;
+1) sudarius darbo sutartį, pervedama 9,31 MMA;
 
-2) praėjus 12 mėnesių nuo darbo sutarties sudarymo dienos, pervedama po 1 MMA kas mėnesį įdarbintųjų darbo laikotarpiu.
+2) praėjus 12 mėnesių nuo darbo sutarties sudarymo dienos, pervedama po 0,78 MMA kas mėnesį įdarbintųjų darbo laikotarpiu.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1343](../../pakeitimai/2018/XIII-944.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11438
 
 6. Atleidžiamiems ir atleistiems iš darbo darbuotojams sudaroma galimybė pagal jų individualius planus mokytis lietuvių kalbos iki 12 mėnesių trukmės kursuose.
 
@@ -114,8 +117,6 @@ Straipsnio pakeitimai:
 
 1. Atleistiems iš darbo darbuotojams, turintiems ne mažesnį kaip 25 metų valstybinio socialinio pensijų draudimo stažą ir ne mažesnį kaip 10 metų nepertraukiamojo darbo stažą Ignalinos AE ir tapusiems bedarbiais, jeigu nuo atleidimo iš darbo dienos iki senatvės pensijos amžiaus yra likę ne daugiau kaip 5 metai, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka skiriama priešpensinė bedarbio išmoka, kol sukaks senatvės pensijos amžius.
 
-2. Priešpensinė bedarbio išmoka mokama kartą per mėnesį. Jos dydis apskaičiuojamas sudedant pastoviąją dalį, lygią 100 procentų valstybės remiamų pajamų dydžio, ir kintamąją dalį, sudarančią 20 procentų asmens mėnesio vidutinio darbo užmokesčio dydžio. Priešpensinė bedarbio išmoka per kalendorinį mėnesį negali sudaryti daugiau kaip 55 procentų Lietuvos statistikos departamento paskelbto paskutinio ketvirčio šalies ūkio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) darbuotojų vidutinio mėnesinio bruto darbo užmokesčio.
-2 dalies redakcija nuo 2019-01-01:
 2. Priešpensinė bedarbio išmoka mokama kartą per mėnesį. Jos dydis apskaičiuojamas sudedant pastoviąją dalį, lygią 100 procentų valstybės remiamų pajamų dydžio, ir kintamąją dalį, sudarančią 15,52 procento asmens mėnesio vidutinio darbo užmokesčio dydžio. Priešpensinė bedarbio išmoka per kalendorinį mėnesį negali sudaryti daugiau kaip 42,67 procento Lietuvos statistikos departamento paskelbto paskutinio ketvirčio šalies ūkio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) darbuotojų vidutinio mėnesinio bruto darbo užmokesčio.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1343](../../pakeitimai/2018/XIII-944.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11438
@@ -132,7 +133,10 @@ Atleisti iš darbo darbuotojai, kurie pagal individualius planus buvo įdarbinti
 
 11 straipsnis. Persikėlimo išmokos skyrimas
 
-Atleistiems iš darbo darbuotojams, kurie per ne ilgesnį kaip 3 metų laikotarpį nuo atleidimo iš darbo Ignalinos AE apsisprendžia išvykti į kitą gyvenamąją vietovę Lietuvos Respublikoje arba užsienyje nuolat gyventi, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka apmokamos faktinės persikėlimo išlaidos, bet ne didesnės kaip po 3 MMA kiekvienam šeimos nariui.
+Atleistiems iš darbo darbuotojams, kurie per ne ilgesnį kaip 3 metų laikotarpį nuo atleidimo iš darbo Ignalinos AE apsisprendžia išvykti į kitą gyvenamąją vietovę Lietuvos Respublikoje arba užsienyje nuolat gyventi, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka apmokamos faktinės persikėlimo išlaidos, bet ne didesnės kaip po 2,33 MMA kiekvienam šeimos nariui.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1343](../../pakeitimai/2018/XIII-944.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11438
 
 KETVIRTASIS SKIRSNIS
 UŽIMTUMO IR SOCIALINIŲ GARANTIJŲ FINANSAVIMAS
@@ -141,9 +145,10 @@ UŽIMTUMO IR SOCIALINIŲ GARANTIJŲ FINANSAVIMAS
 
 1. Šio Įstatymo 4 straipsnyje, 5 straipsnio 2 dalyje, 7, 8, 9, 11 straipsniuose nustatytos užimtumo ir socialinės garantijos finansuojamos Ignalinos AE eksploatavimo nutraukimo fondo, tarptautinės paramos ir kitų šaltinių lėšomis.
 
-2. Šio Įstatymo 5 straipsnio 1 dalyje nustatytos užimtumo ir socialinės garantijos finansuojamos Užimtumo fondo ir kitų šaltinių lėšomis.
+2. Šio Įstatymo 5 straipsnio 1 dalyje nustatytos užimtumo ir socialinės garantijos finansuojamos valstybės biudžeto ir kitų šaltinių lėšomis.
 Straipsnio dalies pakeitimai:
 [Nr. X-1373](../../pakeitimai/2007/X-1373.md), 2007-12-13, Žin., 2007, Nr. 140-5752 (2007-12-29), i. k. 1071010ISTA00X-1373
+[Nr. XIII-1343](../../pakeitimai/2018/XIII-944.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11438
 
 3. Šio Įstatymo 3 straipsnyje nurodytos užimtumo ir socialinės programos bei projektai įgyvendinami Lietuvos Respublikos valstybės biudžeto ir savivaldybių biudžetų, Europos Sąjungos institucijų, tarptautinių organizacijų ir kitų šaltinių lėšomis.
 
