@@ -179,7 +179,9 @@ Be Civilinio kodekso 2.66 straipsnyje išvardytų duomenų, Juridinių asmenų r
 
 4) tvirtinti biudžetinės įstaigos struktūrą ir pareigybių sąrašą, neviršijant nustatyto didžiausio leistino pareigybių skaičiaus;
 
-5) garantuoti, kad pagal Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymą teikiami ataskaitų rinkiniai ir statistinės ataskaitos būtų teisingi;
+5) organizuoti biudžetinės įstaigos buhalterinę apskaitą pagal Lietuvos Respublikos buhalterinės apskaitos įstatymą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1180](../../pakeitimai/2018/XIII-1180.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09071
 
 6) užtikrinti racionalų ir taupų lėšų bei turto naudojimą, veiksmingą biudžetinės įstaigos vidaus kontrolės sistemos sukūrimą, jos veikimą ir tobulinimą.
 
@@ -203,7 +205,10 @@ Papildyta straipsniu:
 [Nr. XIII-932](../../pakeitimai/2017/XIII-932.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21607
 
 III SKYRIUS
-BIUDŽETINĖS ĮSTAIGOS TURTAS. BUHALTERINĖ APSKAITA, FINANSINIŲ IR BIUDŽETO VYKDYMO ATASKAITŲ RINKINIAI. AUDITAS
+BIUDŽETINĖS ĮSTAIGOS TURTAS. BUHALTERINĖ APSKAITA, METINIŲ ATASKAITŲ RINKINYS, JO AUDITAS IR METINĖ VEIKLOS ATASKAITA
+
+Pakeistas skyriaus pavadinimas:
+[Nr. XIII-1180](../../pakeitimai/2018/XIII-1180.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09071
 
 10 straipsnis. Biudžetinės įstaigos turtas
 
@@ -219,9 +224,12 @@ BIUDŽETINĖS ĮSTAIGOS TURTAS. BUHALTERINĖ APSKAITA, FINANSINIŲ IR BIUDŽETO 
 
 3. Šio straipsnio 2 dalies 3 punkte nurodytas lėšas iš valstybės biudžeto arba iš Valstybinio socialinio draudimo fondo, Privalomojo sveikatos draudimo fondo biudžetų ir kitų valstybės pinigų fondų išlaikoma biudžetinė įstaiga naudoja Vyriausybės, o iš savivaldybės biudžeto išlaikoma biudžetinė įstaiga – savivaldybės tarybos nustatyta tvarka.
 
-11 straipsnis. Biudžetinės įstaigos buhalterinė apskaita, finansinių ir biudžeto vykdymo ataskaitų rinkiniai
+11 straipsnis. Biudžetinės įstaigos buhalterinė apskaita, metinių ataskaitų rinkinys, metinė veiklos ataskaita
 
-Biudžetinės įstaigos buhalterinė apskaita organizuojama ir finansinių ir biudžeto vykdymo ataskaitų rinkiniai sudaromi ir teikiami Lietuvos Respublikos buhalterinės apskaitos įstatymo, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo ir kitų teisės aktų nustatyta tvarka.
+Biudžetinės įstaigos buhalterinė apskaita organizuojama ir metinių ataskaitų rinkinys, metinė veiklos ataskaita rengiami, teikiami ir skelbiami Buhalterinės apskaitos įstatymo, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo ir jų įgyvendinamųjų teisės aktų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1180](../../pakeitimai/2018/XIII-1180.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09071
 
 12 straipsnis. Biudžetinės įstaigos auditas
 
@@ -248,7 +256,9 @@ BIUDŽETINĖS ĮSTAIGOS PERTVARKYMAS IR PABAIGA
 
 2) juridinio asmens, į kurį pertvarkoma biudžetinė įstaiga, teisinė forma ir jo savininko ar dalyvio teises ir pareigas įgyvendinsianti institucija;
 
-3) kur ir kada galima susipažinti su juridinio asmens, kuris veiks po pertvarkymo, įstatais ir pertvarkomos biudžetinės įstaigos praėjusių trejų finansinių metų finansinių ir biudžeto vykdymo ataskaitų rinkiniais, finansinės būklės ataskaitomis ir žemesniojo lygio biudžeto išlaidų sąmatos vykdymo ataskaitomis.
+3) kur ir kada galima susipažinti su juridinio asmens, kuris veiks po pertvarkymo, įstatais, pertvarkomos biudžetinės įstaigos praėjusių trejų finansinių metų metinių ataskaitų rinkiniais ir metinėmis veiklos ataskaitomis.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1180](../../pakeitimai/2018/XIII-1180.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09071
 
 5. Reorganizuojama biudžetinė įstaiga negali būti pertvarkoma.
 
@@ -285,13 +295,17 @@ Straipsnio pakeitimai:
 
 1) šio straipsnio 6 dalies 1, 2 ir 3 punktuose nurodyta informacija;
 
-2) kur ir nuo kada galima susipažinti su biudžetinės įstaigos reorganizavimo sąlygomis, po reorganizavimo veiksiančių biudžetinių įstaigų nuostatų projektais ir reorganizavime dalyvaujančių biudžetinių įstaigų praėjusių trejų finansinių metų finansinių ir biudžeto vykdymo ataskaitų rinkiniais, finansinės būklės ataskaitomis ir žemesniojo lygio biudžeto išlaidų sąmatos vykdymo ataskaitomis.
+2) kur ir nuo kada galima susipažinti su biudžetinės įstaigos reorganizavimo sąlygomis, po reorganizavimo veiksiančių biudžetinių įstaigų nuostatų projektais, reorganizavime dalyvaujančių biudžetinių įstaigų praėjusių trejų finansinių metų metinių ataskaitų rinkiniais ir metinėmis veiklos ataskaitomis.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1180](../../pakeitimai/2018/XIII-1180.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09071
 
 8. Biudžetinės įstaigos reorganizavimo sąlygų aprašas ne vėliau kaip pirmą viešo paskelbimo apie jų parengimą dieną turi būti pateiktas Juridinių asmenų registrui.
 
 9. Nuo viešo paskelbimo apie biudžetinės įstaigos reorganizavimo sąlygų aprašo parengimą dienos biudžetinė įstaiga, kuri po reorganizavimo pasibaigia, įgyja reorganizuojamos biudžetinės įstaigos statusą, o biudžetinė įstaiga, kuri po reorganizavimo tęsia veiklą, – dalyvaujančios reorganizavime biudžetinės įstaigos teisinį statusą.
 
-10. Reorganizuojamos biudžetinės įstaigos kreditorius turi teisę reikalauti prievolę nutraukti ar ją įvykdyti prieš terminą, taip pat atlyginti nuostolius, jei tai numatyta sandoryje ar yra pagrindas manyti, kad prievolės įvykdymas dėl reorganizavimo pasunkės, ir jei kreditoriaus reikalavimu biudžetinė įstaiga papildomai neužtikrino prievolių įvykdymo. Reorganizuojamos biudžetinės įstaigos kreditorius savo reikalavimus gali pateikti ne vėliau kaip per 60 dienų nuo viešo paskelbimo apie biudžetinės įstaigos reorganizavimo sąlygų aprašo parengimą pirmos dienos. Reorganizuojamos biudžetinės įstaigos kreditoriai turi teisę susipažinti su reorganizavimo sąlygomis, po reorganizavimo veiksiančių biudžetinių įstaigų nuostatų projektais, taip pat visų reorganizavime dalyvaujančių biudžetinių įstaigų praėjusių trejų finansinių metų finansinių ir biudžeto vykdymo ataskaitų rinkiniais, finansinės būklės ataskaitomis ir žemesniojo lygio biudžeto išlaidų sąmatos vykdymo ataskaitomis. Kiekvienas biudžetinės įstaigos kreditorius turi teisę gauti visų šioje dalyje išvardytų dokumentų kopijas.
+10. Reorganizuojamos biudžetinės įstaigos kreditorius turi teisę reikalauti prievolę nutraukti ar ją įvykdyti prieš terminą, taip pat atlyginti nuostolius, jeigu tai numatyta sandoryje ar yra pagrindas manyti, kad prievolės įvykdymas dėl reorganizavimo pasunkės, ir jeigu kreditoriaus reikalavimu biudžetinė įstaiga papildomai neužtikrino prievolių įvykdymo. Reorganizuojamos biudžetinės įstaigos kreditorius savo reikalavimus gali pateikti ne vėliau kaip per 60 dienų nuo viešo paskelbimo apie biudžetinės įstaigos reorganizavimo sąlygų aprašo parengimą pirmos dienos. Reorganizuojamos biudžetinės įstaigos kreditoriai turi teisę susipažinti su reorganizavimo sąlygomis, po reorganizavimo veiksiančių biudžetinių įstaigų nuostatų projektais, taip pat visų reorganizavime dalyvaujančių biudžetinių įstaigų praėjusių trejų finansinių metų metinių ataskaitų rinkiniais ir metinėmis veiklos ataskaitomis. Kiekvienas biudžetinės įstaigos kreditorius turi teisę gauti visų šioje dalyje išvardytų dokumentų kopijas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1180](../../pakeitimai/2018/XIII-1180.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09071
 
 11. Sprendimas dėl biudžetinės įstaigos reorganizavimo gali būti priimtas tik praėjus 30 dienų nuo paskutinio viešo paskelbimo arba viešo paskelbimo, kai apie biudžetinės įstaigos reorganizavimo sąlygų aprašo parengimą paskelbta vieną kartą ir apie biudžetinės įstaigos reorganizavimo sąlygų aprašo parengimą raštu pranešta visiems biudžetinės įstaigos kreditoriams, dienos.
 
@@ -435,3 +449,8 @@ Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 3 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-932](../../pakeitimai/2017/XIII-932.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21607
 Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 papildymo 9-1 straipsniu įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1180](../../pakeitimai/2018/XIII-1180.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09071
+Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 9, 11, 13 ir 14 straipsnių ir III skyriaus pavadinimo pakeitimo įstatymas
