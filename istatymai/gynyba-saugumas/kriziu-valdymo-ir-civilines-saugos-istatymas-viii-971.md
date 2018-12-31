@@ -391,7 +391,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 3. Be šio straipsnio 2 dalyje nurodytų funkcijų, Priešgaisrinės apsaugos ir gelbėjimo departamentas Vyriausybės nustatyta tvarka koordinuoja valstybinio lygio civilinės saugos pratybų rengimą, informuoja kaimynines valstybes apie gresiančias ar susidariusias ekstremaliąsias situacijas, sudaro valstybės ekstremaliųjų situacijų operacijų centrą ir Vyriausybės nustatyta tvarka atlieka valstybės rezervo civilinės saugos priemonių atsargų tvarkytojo funkcijas.
 
-4. Priešgaisrinės apsaugos ir gelbėjimo departamentas rengia valstybinį ekstremaliųjų situacijų valdymo planą, Priešgaisrinės apsaugos ir gelbėjimo departamentui pavaldžios įstaigos derina savivaldybių ekstremaliųjų situacijų valdymo planus.
+4. Priešgaisrinės apsaugos ir gelbėjimo departamentas rengia valstybinį ekstremaliųjų situacijų valdymo planą, derina savivaldybių ekstremaliųjų situacijų valdymo planus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1768](../../pakeitimai/2018/XIII-1768.md), 2018-12-13, paskelbta TAR 2018-12-19, i. k. 2018-20879
 
 5. Priešgaisrinės apsaugos ir gelbėjimo departamento direktorius:
 
@@ -454,7 +456,9 @@ Savivaldybės administracijos direktorius, vykdydamas savivaldybei valstybės pe
 
 3) užtikrina galimų ekstremaliųjų situacijų savivaldybėje prognozavimą;
 
-4) atlikęs galimų pavojų ir ekstremaliųjų situacijų rizikos analizę, organizuoja savivaldybės ekstremaliųjų situacijų valdymo plano rengimą, viešąjį svarstymą ir, suderinęs su Priešgaisrinės apsaugos ir gelbėjimo departamentui pavaldžia įstaiga, jį tvirtina;
+4) atlikęs galimų pavojų ir ekstremaliųjų situacijų rizikos analizę, organizuoja savivaldybės ekstremaliųjų situacijų valdymo plano rengimą, viešąjį svarstymą ir, suderinęs su Priešgaisrinės apsaugos ir gelbėjimo departamentu, jį tvirtina;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1768](../../pakeitimai/2018/XIII-1768.md), 2018-12-13, paskelbta TAR 2018-12-19, i. k. 2018-20879
 
 5) sudaro savivaldybės ekstremalių situacijų komisiją ir savivaldybės ekstremaliųjų situacijų operacijų centrą, tvirtina šio centro nuostatus;
 
@@ -948,3 +952,8 @@ Lietuvos Respublikos civilinės saugos įstatymo Nr. VIII-971 2, 5, 6, 12, 14, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-657](../../pakeitimai/2017/XIII-657.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16015
 Lietuvos Respublikos civilinės saugos įstatymo Nr. VIII-971 9 ir 30 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1768](../../pakeitimai/2018/XIII-1768.md), 2018-12-13, paskelbta TAR 2018-12-19, i. k. 2018-20879
+Lietuvos Respublikos civilinės saugos įstatymo Nr. VIII-971 12 ir 14 straipsnių pakeitimo įstatymas
