@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1996, Nr. 18-459, i. k. 0961010ISTA00I-1201
+
 LIETUVOS RESPUBLIKOS
 EUROPOS SUTARTIES DĖL TEISINĖS PAGALBOS PRAŠYMŲ PERDAVIMO RATIFIKAVIMO
 ĮSTATYMAS
@@ -11,7 +13,10 @@ Lietuvos Respublikos Seimas, vadovaudamasis Lietuvos Respublikos Konstitucijos 6
 
 2 straipsnis. Lietuvos Respublikos pareiškimas
 
-Lietuvos Respublikos Seimas pareiškia, kad pagal Sutarties 2 straipsnį Lietuvos Respublikos teisingumo ministerija ir Užsienio reikalų ministerija yra teisinės pagalbos prašymus perduodančios institucijos, o Teisingumo ministerija yra centrinė teisinės pagalbos prašymus priimanti institucija.
+Lietuvos Respublikos Seimas pareiškia, kad pagal Sutarties 2 straipsnį Valstybės garantuojamos teisinės pagalbos tarnyba yra centrinė teisinės pagalbos prašymus perduodanti ir priimanti institucija.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1439](../../pakeitimai/2018/XIII-1439.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11751
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -151,3 +156,10 @@ Tai patvirtindami, atitinkamai įgalioti, žemiau pasirašiusieji, pasirašė š
 Sudaryta 1977 metų sausio 27 dieną Strasbūre prancūzų ir anglų kalbomis. Abu tekstai autentiški ir sudaro vieną egzempliorių, kuris turi būti saugomas Europos Tarybos archyvuose. Europos Tarybos Generalinis Sekretorius turi pasiųsti kiekvienai signatarei bei prisijungusiai valstybei patvirtintus nuorašus.
 
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1439](../../pakeitimai/2018/XIII-1439.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11751
+Lietuvos Respublikos Europos sutarties dėl teisinės pagalbos prašymų perdavimo ratifikavimo įstatymo Nr. I-1201 2 straipsnio pakeitimo įstatymas
