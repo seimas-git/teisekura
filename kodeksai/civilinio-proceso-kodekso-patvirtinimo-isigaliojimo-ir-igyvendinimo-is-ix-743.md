@@ -277,6 +277,10 @@ Straipsnio pakeitimai:
 
 4. Su bylos medžiaga, sudarančia valstybės ar tarnybos paslaptį, turi teisę susipažinti asmenys, kuriems ši teisė yra suteikta vadovaujantis įstatymais ir kuriems tokios informacijos reikia jų pareigoms atlikti. Asmuo, teikiantis teismui dokumentus ar medžiagą, kuriuose esantys duomenys sudaro profesinę ar komercinę paslaptį, gali prašyti teismo neteikti jų susipažinti ir kopijuoti. Dėl to teismas priima nutartį.
 
+5. Teismas turi teisę nuspręsti neleisti proceso dalyviams susipažinti su bylos medžiaga, kurioje yra asmens, kurio konfidencialumas užtikrintas Lietuvos Respublikos pranešėjų apsaugos įstatymo (toliau – Pranešėjų apsaugos įstatymas) nustatyta tvarka, asmens duomenų. Išnagrinėtos civilinės bylos ir vykdomosios bylos medžiaga, kurioje yra asmens, kurio konfidencialumas užtikrintas Pranešėjų apsaugos įstatymo nustatyta tvarka, asmens duomenys, yra nevieša.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1846](../pakeitimai/2018/XIII-535--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21876
+
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
@@ -949,6 +953,10 @@ Teisėjas, teismo posėdžio sekretorius, ekspertas ir vertėjas negali dalyvaut
 
 6) jeigu jis dalyvavo priimant sprendimą byloje žemesniosios ar aukštesniosios instancijos teisme arba šioje byloje dalyvavo kaip liudytojas, ekspertas, prokuroras, valstybės ar savivaldybės institucijos atstovas;
 
+7) jeigu jis šioje byloje vykdė teisminę mediaciją arba vykdė mediaciją dėl ginčo tarp tų pačių šalių, dėl to paties dalyko ir tuo pačiu pagrindu.
+Papildyta straipsnio punktu:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
+
 2. Teisėjo nušalinimo pagrindai, susiję su santuoka, globa ar rūpyba, lieka galioti ir tais atvejais, kai santuoka, globa ar rūpyba yra pasibaigusi.
 
 66 straipsnis. Kiti teisėjo nušalinimo pagrindai
@@ -1163,6 +1171,10 @@ Straipsnio dalies pakeitimai:
 6. Už skundus dėl arbitražo sprendimo mokamas penkių šimtų eurų žyminis mokestis.
 
 7. Šiame straipsnyje nurodytus procesinius dokumentus ir jų priedus pateikiant teismui tik elektroninių ryšių priemonėmis, mokama 75 procentai už atitinkamą procesinį dokumentą mokėtinos žyminio mokesčio sumos, bet ne mažiau kaip penki eurai.
+
+8. Jeigu prieš kreipdamosi į teismą šalys ginčą sprendė mediacijos būdu, mokama 75 procentai šio straipsnio 1 dalyje nurodytos mokėtinos žyminio mokesčio sumos, bet ne mažiau kaip penki eurai. Šioje dalyje nurodytu atveju teismui turi būti pateikti rašytiniai įrodymai apie ginčo sprendimą mediacijos būdu. Šioje dalyje nurodyta žyminio mokesčio lengvata netaikoma, jeigu paaiškėja, kad šalis prašymą perduoti ginčą spręsti mediacijos būdu pareiškė nesąžiningai arba nesąžiningai naudojosi mediacija, arba mediacijos metu reiškė nesąžiningus prašymus. Šioje dalyje nurodyta žyminio mokesčio lengvata taip pat netaikoma, kai Lietuvos Respublikos mediacijos įstatymo nustatyta tvarka buvo vykdoma privalomoji mediacija.
+Papildyta straipsnio dalimi:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 TAR pastaba. 80 straipsnis taikomas ieškiniams (pradiniams ar priešieškiniams), pareiškimams, skundams, atskiriesiems skundams, prašymams ir trečiųjų asmenų savarankiškiems reikalavimams, pareikštiems po 2017 m. liepos 1 d.
 Straipsnio pakeitimai:
@@ -1434,7 +1446,9 @@ Straipsnio pakeitimai:
 
 3. Šiame straipsnyje išdėstytos taisyklės taikomos taip pat ir tam žyminiam mokesčiui, kurį šalys įmoka paduodamos apeliacinius ir kasacinius skundus, taip pat prašymus dėl proceso atnaujinimo.
 
-4. Teismas gali nukrypti nuo šio straipsnio 1, 2 ir 3 dalyse nustatytų bylinėjimosi išlaidų paskirstymo taisyklių, atsižvelgdamas į tai, ar šalių procesinis elgesys buvo tinkamas, ir įvertindamas priežastis, dėl kurių susidarė bylinėjimosi išlaidos. Šalies procesinis elgesys laikomas tinkamu, jeigu ji sąžiningai naudojosi procesinėmis teisėmis ir sąžiningai atliko procesines pareigas.
+4. Teismas gali nukrypti nuo šio straipsnio 1, 2 ir 3 dalyse nustatytų bylinėjimosi išlaidų paskirstymo taisyklių, atsižvelgdamas į tai, ar šalių procesinis elgesys buvo tinkamas, ir įvertindamas priežastis, dėl kurių susidarė bylinėjimosi išlaidos. Šalies procesinis elgesys laikomas tinkamu, jeigu ji sąžiningai naudojosi procesinėmis teisėmis ir sąžiningai atliko procesines pareigas. Teismas, nustatęs, kad šalis neargumentuotai atsisakė pasinaudoti privalomąja mediacija arba prašymą perduoti ginčą spręsti mediacijos būdu pareiškė nesąžiningai, arba nesąžiningai naudojosi mediacija, arba mediacijos metu reiškė nesąžiningus prašymus, taip pat gali nukrypti nuo šio straipsnio 1, 2 ir 3 dalyse nustatytų bylinėjimosi išlaidų paskirstymo taisyklių.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 5. Jeigu apeliacinės instancijos teismas ar kasacinis teismas, neperduodamas bylos iš naujo nagrinėti, pakeičia teismo sprendimą arba priima naują sprendimą, jis atitinkamai pakeičia bylinėjimosi išlaidų paskirstymą. Jeigu apeliacinės instancijos teismas ar kasacinis teismas bylinėjimosi išlaidų nepaskirsto, šį klausimą išspendžia pirmosios instancijos teismas.
 
@@ -1987,7 +2001,9 @@ Ieškinys
 
 6) informacija, ar byla bus vedama per advokatą. Jeigu byla bus vedama per advokatą, taip pat nurodomas advokato vardas, pavardė, darbo vietos adresas;
 
-7) ieškovo nuomonė dėl taikos sutarties sudarymo galimybių, kai ieškovas pageidauja ją pateikti.
+7) ieškovo nuomonė dėl taikos sutarties sudarymo galimybių, kai ieškovas pageidauja ją pateikti, ir dėl ketinimo bei galimybių ginčą spręsti teisminės mediacijos būdu.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 2. Prie ieškinio turi būti pridėti dokumentai ir kiti įrodymai, kuriais ieškovas grindžia savo reikalavimus, taip pat duomenys, kad žyminis mokestis sumokėtas, bei prašymai dėl įrodymų, kurių ieškovas pateikti negali, išreikalavimo, nurodant priežastis, kodėl negalima pateikti šių įrodymų.
 
@@ -2101,7 +2117,9 @@ Straipsnio pakeitimai:
 
 5) informacija, ar byla bus vedama per advokatą. Jeigu byla bus vedama per advokatą, taip pat nurodomas advokato vardas, pavardė, darbo vietos adresas;
 
-6) atsakovo nuomonė dėl taikos sutarties sudarymo galimybių, kai atsakovas pageidauja ją pateikti.
+6) atsakovo nuomonė dėl taikos sutarties sudarymo galimybių, kai atsakovas pageidauja ją pateikti, ir dėl ketinimo bei galimybių ginčą spręsti teisminės mediacijos būdu.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 3. Teismas turi teisę atsisakyti priimti įrodymus ir motyvus, kurie galėjo būti pateikti atsiliepime į ieškinį, jeigu mano, kad vėlesnis jų pateikimas užvilkins sprendimo priėmimą byloje.
 
@@ -2221,10 +2239,11 @@ Straipsnio dalies pakeitimai:
 
 2. Dalyvaujantys byloje asmenys prašymus, susijusius su laikinųjų apsaugos priemonių taikymu, turi teisę paduoti spręsti apeliacinės instancijos ir kasaciniam teismui, kai šių teismų žinioje yra byla dėl ginčo esmės.
 
-3. Teismas gali taikyti laikinąsias apsaugos priemones, remdamasis pagrįstu rašytiniu suinteresuoto asmens prašymu dėl laikinųjų apsaugos priemonių taikymo, iki ieškinio teismui pareiškimo dienos. Paduodamas šį prašymą, pareiškėjas turi nurodyti priežastis, dėl kurių ieškinys nebuvo pareikštas kartu su šiuo prašymu, pateikti įrodymus, patvirtinančius grėsmę pareiškėjo interesams, ir sumokėti šio Kodekso 80 straipsnio 5 dalyje nustatytą žyminį mokestį ir pusės šio Kodekso 80 straipsnio 1 dalyje numatyto žyminio mokesčio dydžio užstatą. Prašant taikyti laikinąsias apsaugos priemones, kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėtinomis bylomis, mokamas trijų šimtų eurų užstatas. Motyvuotu ir įrodymais pagrįstu pareiškėjo prašymu dėl sunkios jo turtinės padėties teismas nutartimi užstato dydį gali sumažinti. Teismas, pritaikęs laikinąsias apsaugos priemones, nustato terminą, per kurį turi būti pareikštas ieškinys. Šis terminas negali būti ilgesnis kaip keturiolika dienų. Jeigu ieškinys turi būti reiškiamas užsienio teismui ar arbitražui, terminas negali būti ilgesnis kaip trisdešimt dienų. Nepareiškus per teismo nustatytą terminą ieškinio, laikinosios apsaugos priemonės panaikinamos. Kai ieškinys nepareiškiamas dėl suinteresuoto asmens kaltės, užstatas negrąžinamas. Šioje dalyje nurodytas prašymas dėl laikinųjų apsaugos priemonių taikymo turi būti paduodamas teismui, kuris pagal teismingumo taisykles turi nagrinėti patį ieškinį. Prašymas dėl laikinųjų apsaugos priemonių, susijusių su užsienio teisme arba užsienio ar nacionaliniame arbitraže nagrinėtina byla, taikymo paduodamas Vilniaus apygardos teismui.
+3. Teismas gali taikyti laikinąsias apsaugos priemones, remdamasis pagrįstu rašytiniu suinteresuoto asmens prašymu dėl laikinųjų apsaugos priemonių taikymo, iki ieškinio teismui pareiškimo dienos. Paduodamas šį prašymą, pareiškėjas turi nurodyti priežastis, dėl kurių ieškinys nebuvo pareikštas kartu su šiuo prašymu, pateikti įrodymus, patvirtinančius grėsmę pareiškėjo interesams, ir sumokėti šio Kodekso 80 straipsnio 5 dalyje nustatytą žyminį mokestį ir pusės šio Kodekso 80 straipsnio 1 dalyje numatyto žyminio mokesčio dydžio užstatą. Prašant taikyti laikinąsias apsaugos priemones, kurios susijusios su nacionaliniuose ar užsienio arbitražuose arba užsienio teismuose nagrinėtinomis bylomis, mokamas trijų šimtų eurų užstatas. Motyvuotu ir įrodymais pagrįstu pareiškėjo prašymu dėl sunkios jo turtinės padėties teismas nutartimi užstato dydį gali sumažinti. Teismas, pritaikęs laikinąsias apsaugos priemones, nustato terminą, per kurį turi būti pareikštas ieškinys. Šis terminas negali būti ilgesnis kaip keturiolika dienų. Jeigu ieškinys turi būti reiškiamas užsienio teismui ar arbitražui, terminas negali būti ilgesnis kaip trisdešimt dienų. Jeigu prieš pareiškiant ieškinį teismui įstatymų nustatytais atvejais privaloma pasinaudoti privalomąja mediacija, terminas, per kurį turi būti pareikštas ieškinys, pradedamas skaičiuoti nuo privalomosios mediacijos pabaigos dienos. Šiuo atveju pareiškėjas kartu su prašymu dėl laikinųjų apsaugos priemonių taikymo privalo pateikti duomenis apie kreipimąsi dėl privalomosios mediacijos, o pasibaigus privalomajai mediacijai – nedelsdamas pranešti teismui apie privalomosios mediacijos pabaigą. Nepareiškus per teismo nustatytą terminą ieškinio, laikinosios apsaugos priemonės panaikinamos. Kai ieškinys nepareiškiamas dėl suinteresuoto asmens kaltės, užstatas negrąžinamas. Šioje dalyje nurodytas prašymas dėl laikinųjų apsaugos priemonių taikymo turi būti paduodamas teismui, kuris pagal teismingumo taisykles turi nagrinėti patį ieškinį. Prašymas dėl laikinųjų apsaugos priemonių, susijusių su užsienio teisme arba užsienio ar nacionaliniame arbitraže nagrinėtina byla, taikymo paduodamas Vilniaus apygardos teismui.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 4. Kai ieškinys, kuriame prašoma taikyti laikinąsias apsaugos priemones, neatitinka procesinio dokumento turiniui ir formai keliamų reikalavimų, tačiau ieškovas sumokėjo ne mažiau kaip pusę šio Kodekso 80 straipsnyje numatyto žyminio mokesčio, teismas nustato terminą ieškinio trūkumams pašalinti ir nedelsdamas apie tai praneša ieškovui. Jeigu ieškovas, gavęs teismo nutartį dėl ieškinio trūkumų šalinimo, prašo taikyti laikinąsias apsaugos priemones net ir esant ieškinio trūkumams, teismas klausimą dėl laikinųjų apsaugos priemonių taikymo išsprendžia mutatis mutandis taikydamas šio straipsnio 3 dalies nuostatas.
 
@@ -2711,7 +2730,9 @@ BendrosIOS nuostatos
 
 4. Faktiniai duomenys, sudarantys valstybės ar tarnybos paslaptį, paprastai negali būti įrodymais civilinėje byloje, iki jie bus išslaptinti įstatymų nustatyta tvarka.
 
-5. Duomenys, gauti taikinamojo tarpininkavimo procedūros metu, negali būti įrodymais civiliniame procese, išskyrus Civilinių ginčų taikinamojo tarpininkavimo įstatyme numatytus atvejus.
+5. Duomenys, gauti mediacijos metu, negali būti įrodymais civiliniame procese, išskyrus Lietuvos Respublikos mediacijos įstatyme nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -2839,7 +2860,9 @@ Straipsnio punkto pakeitimai:
 
 4) medikai – apie aplinkybes, sudarančias jų profesinę paslaptį;
 
-5) taikinimo tarpininkai – apie aplinkybes, kurias jie sužinojo taikinamojo tarpininkavimo procedūros metu;
+5) mediatoriai – apie aplinkybes, kurias jie sužinojo mediacijos metu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 6) kiti įstatymų nustatyti asmenys.
 
@@ -2870,9 +2893,10 @@ Straipsnio pakeitimai:
 
 3. Teismas nustato liudytojo asmens tapatybę, išaiškina liudytojo teises ir pareigas bei atsakomybę už priesaikos sulaužymą ir kitų liudytojo pareigų nevykdymą ar netinkamą vykdymą.
 
-4. Prieš duodamas parodymus, liudytojas žodžiu prisiekia padėjęs ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą, nieko nenuslėpdamas, nepridėdamas ir nepakeisdamas.“ Prisiekęs liudytojas pasirašo priesaikos tekstą, išskyrus atvejus, kai parodymai duodami naudojant informacines ir elektroninių ryšių technologijas. Liudytojo pasirašytas priesaikos tekstas pridedamas prie bylos.
+4. Prieš duodamas parodymus, liudytojas žodžiu prisiekia padėjęs ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą, nieko nenuslėpdamas, nepridėdamas ir nepakeisdamas.“ Prisiekęs liudytojas pasirašo priesaikos tekstą, išskyrus atvejus, kai parodymai duodami naudojant informacines ir elektroninių ryšių technologijas. Liudytojo pasirašytas priesaikos tekstas pridedamas prie bylos. Liudytojo, kurio konfidencialumas užtikrintas Pranešėjų apsaugos įstatymo nustatyta tvarka, priesaikos tekstas laikomas voke ir saugomas atskirai nuo bylos medžiagos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+[Nr. XIII-1846](../pakeitimai/2018/XIII-535--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21876
 
 5. Išsiaiškinęs liudytojo santykius su šalimis, trečiaisiais asmenimis bei kitas aplinkybes, turinčias reikšmės liudytojo parodymams įvertinti (liudytojo išsilavinimą, veiklos sritį ar kt.), teismas pasiūlo liudytojui teisingai pasakyti teismui viską, ką jis žino byloje, ir vengti pateikti informaciją, kurios šaltinio jis negali nurodyti.
 
@@ -2881,6 +2905,10 @@ Straipsnio dalies pakeitimai:
 7. Prireikus teismas gali dalyvaujančio byloje asmens pareiškimu ar savo iniciatyva pakartotinai apklausti liudytoją tame pačiame posėdyje, apklaustą liudytoją iškviesti į to paties teismo kitą posėdį, taip pat suvesti liudytojus į akistatą.
 
 8. Išimtiniais atvejais, kai negalima arba sudėtinga apklausti liudytoją teismo posėdyje, bylą nagrinėjantis teismas turi teisę vertinti liudytojo raštu pateiktus parodymus, jeigu, teismo nuomone, atsižvelgiant į liudytojo asmenybę ir liudytinų aplinkybių esmę, tai nepakenks esminių bylos aplinkybių atskleidimui. Šalių iniciatyva liudytojas gali būti kviečiamas į papildomą apklausą teisme, kai tai būtina siekiant detaliau nustatyti bylos aplinkybes. Prieš duodamas parodymus, liudytojas pasirašo šio straipsnio 4 dalyje nustatytą priesaikos tekstą ir yra pasirašytinai įspėjamas dėl baudžiamosios atsakomybės už melagingų parodymų davimą. Rašytiniai liudytojo parodymai duodami notaro akivaizdoje ir notaras juos patvirtina.
+
+9. Asmenys, kurių konfidencialumas turi būti užtikrintas Pranešėjų apsaugos įstatymo nustatyta tvarka, liudyti paprastai nešaukiami. Kai tokio asmens parodymai turi esminę reikšmę bylai teisingai išnagrinėti ir jam nedalyvaujant nėra kitų galimybių nustatyti bylai reikšmingas aplinkybes, teismas motyvuota nutartimi gali nuspręsti asmenį, kurio konfidencialumas užtikrintas, šaukti liudytoju. Teismas gali pavesti policijai taip organizuoti šio liudytojo atvykimą į teismą, kad būtų užtikrintas jo konfidencialumas. Teismas privalo imtis priemonių, kad asmens, kurio konfidencialumas turi būti užtikrintas, tapatybė nebūtų atskleista proceso dalyviams ar kitiems asmenims. Šio liudytojo asmens duomenys surašomi atskirame procesinio dokumento priede, kuris laikomas voke ir saugomas atskirai nuo bylos medžiagos. Liudytojas gali būti apklausiamas garso ir vaizdo nuotolinio perdavimo priemonėmis sudarius akustines ir vizualines kliūtis nustatyti jo asmens tapatybę. Šiuo atveju liudytojo parodymai fiksuojami garso ar vaizdo įrašu sudarius akustines ir vizualines kliūtis nustatyti jo asmens tapatybę arba įrašomi apklausos protokole.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1846](../pakeitimai/2018/XIII-535--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21876
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -3194,7 +3222,9 @@ Priėmęs ieškinį, teismas:
 
 1) prireikus patikslina arba paskirsto šalių naštą įrodinėti;
 
-2) nusiunčia atsakovui ir tretiesiems asmenims pareikšto ieškinio ir jo priedų kopijas;
+2) nusiunčia atsakovui ir tretiesiems asmenims pareikšto ieškinio ir jo priedų kopijas, informaciją apie galimybę ginčą spręsti teisminės mediacijos būdu su siūlymu šalims šia galimybe pasinaudoti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 3) nustato terminą atsiliepimams pareikšti, nurodydamas jo nepateikimo pasekmes;
 
@@ -3264,11 +3294,15 @@ Straipsnio pakeitimai:
 
 231 straipsnis. Taikinimo procedūra
 
-1. Teismas, parengiamojo teismo posėdžio metu nustatęs ginčo esmę, pasiūlo šalims pasiekti priimtiną abiem šalims susitarimą ir sudaryti taikos sutartį. Teismas imasi priemonių šalims sutaikyti. Šalių prašymu arba sutikimu, laikantis Teisėjų tarybos nustatytos tvarkos, gali būti vykdomas teisminis taikinamasis tarpininkavimas. Taikinimo tarpininkas negali dalyvauti nagrinėjant bylą iš esmės.
+1. Teismas, parengiamojo teismo posėdžio metu nustatęs ginčo esmę, pasiūlo šalims pasiekti priimtiną abiem šalims susitarimą ir sudaryti taikos sutartį, taip pat praneša šalims apie galimybę ginčą spręsti teisminės mediacijos būdu ir pasiūlo šalims šia galimybe pasinaudoti. Teismas imasi priemonių šalims sutaikyti. Šalių prašymu arba sutikimu, laikantis šio Kodekso, Lietuvos Respublikos mediacijos įstatymo ir Teisėjų tarybos nustatytos tvarkos, gali būti vykdoma teisminė mediacija. Mediatorius negali dalyvauti nagrinėjant bylą iš esmės.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 2. Taikos sutartimi gali būti išspręstas visas ginčas ar jo dalis (atskiri reikalavimai).
 
-3. Parengiamojo teismo posėdžio metu šalių sudaryta taikos sutartis patvirtinama pagal šio Kodekso 140 straipsnio 3 dalyje nustatytas taisykles.
+3. Parengiamojo teismo posėdžio metu šalių sudaryta taikos sutartis patvirtinama pagal šio Kodekso 140 straipsnio 3 dalyje nustatytas taisykles. Teisminės mediacijos metu ginčo šalims pasiekus taikų susitarimą ir pasirašius taikos sutartį, šią sutartį šio Kodekso 140 straipsnio 3 dalyje nustatyta tvarka tvirtina civilinę bylą nagrinėjantis teisėjas. Kai teisminę mediaciją vykdo pats civilinę bylą nagrinėjantis teisėjas, jis turi teisę šio Kodekso 140 straipsnio 3 dalyje nustatyta tvarka patvirtinti ginčo šalių sudarytą taikos sutartį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 4. Nepavykus sudaryti šalių taikos sutarties, teismas, atsižvelgdamas į dalyvaujančių byloje asmenų nuomones ir parengęs bylą nagrinėti teisme, paskiria bylos nagrinėjimo vietą, laiką ir apie tai praneša dalyvaujantiems byloje asmenims.
 
@@ -3276,6 +3310,48 @@ Straipsnio pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+
+2311 straipsnis. Ginčo perdavimas spręsti teisminės mediacijos būdu
+
+1. Ginčo perdavimą spręsti teisminės mediacijos būdu gali inicijuoti civilinę bylą nagrinėjantis teisėjas (teisėjų kolegija) arba bet kuri  šalis. Ginčas perduodamas spręsti teisminės mediacijos būdu civilinę bylą nagrinėjančio teisėjo (teisėjų kolegijos) nutartimi, kai teismas išaiškina šalims teisminės mediacijos esmę, yra gautas  šalių sutikimas arba prašymas perduoti ginčą spręsti teisminės mediacijos būdu. Bylą nagrinėjantis teisėjas (teisėjų kolegija), nustatęs (nustačiusi) didelę taikaus ginčo sprendimo tikimybę, gali perduoti ginčą privalomai spręsti teisminės mediacijos būdu.
+
+2. Teisėjas, nagrinėdamas civilinę bylą, šalių sutikimu gali nuspręsti pats vykdyti mediaciją, jei jis yra mediatorius, arba parinkti ir skirti kitą mediatorių, kuris yra teisėjas, pagal galimybes atsižvelgęs į abiejų šalių suderintą nuomonę dėl mediatoriaus, kuris yra teisėjas, kandidatūros, arba pranešti Valstybės garantuojamos teisinės pagalbos tarnybai apie tai, kad reikia parinkti mediatorių iš Lietuvos Respublikos mediatorių sąrašo. Mediatorius skiriamas tik gavus jo rašytinį sutikimą.
+
+3. Šio straipsnio 1 dalyje nurodyta nutartimi bylos nagrinėjimas atidedamas ir nustatomas tikslus kito teismo posėdžio laikas. Iki jo teisminė mediacija turi būti baigta vykdyti. Mediatoriaus teikimu terminas, kuriam buvo atidėtas bylos nagrinėjimas, gali būti pratęstas civilinę bylą nagrinėjančio teisėjo (teisėjų kolegijos) nutartimi. Šiuo atveju nustatomas naujas tikslus kito teismo posėdžio laikas.
+
+4. Kai yra priimta šio straipsnio 1 dalyje nurodyta nutartis perduoti ginčą spręsti teisminės mediacijos būdu ir teisminę mediaciją vykdys ne civilinę bylą nagrinėjantis teisėjas ir ne kitas mediatorius, kuris yra teisėjas, teismas nedelsdamas praneša Valstybės garantuojamos teisinės pagalbos tarnybai apie tai, kad reikia iš Lietuvos Respublikos mediatorių sąrašo parinkti mediatorių, kuris vykdys teisminę mediaciją konkrečioje byloje. Šiame teismo pranešime nurodoma ginčo esmė, bylos šalys, bylos kategorija. Apie iš Lietuvos Respublikos mediatorių sąrašo parinktą ir paskirtą mediatorių Valstybės garantuojamos teisinės pagalbos tarnyba praneša  teismui ne vėliau kaip per tris darbo dienas nuo mediatoriaus paskyrimo dienos.
+
+5. Mediatorius, paskirtas vykdyti teisminę mediaciją, per penkias darbo dienas nuo paskyrimo privalo susikurti mediatoriaus paskyrą Lietuvos teismų informacinės sistemos Viešųjų elektroninių paslaugų posistemėje.
+
+6. Kol vyksta teisminė mediacija, sustabdomi šiame Kodekse ir kituose įstatymuose nustatyti skundų padavimo ir (ar) bylų nagrinėjimo terminai.
+
+Papildyta straipsniu:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
+
+2312 straipsnis. Mediatoriaus skyrimas ir susipažinimas su civilinės bylos medžiaga
+
+1. Mediatorius skiriamas vykdyti teisminę mediaciją Lietuvos Respublikos mediacijos įstatymo nustatyta tvarka. Jeigu teisminę mediaciją vykdys civilinę bylą nagrinėjantis teisėjas, jo sutikimas vykdyti teisminę mediaciją įforminamas nutartimi. Prieš duodamas sutikimą vykdyti teisminę mediaciją, mediatorius turi teisę gauti šio Kodekso 2311 straipsnio 4 dalyje nurodytą informaciją apie ginčo esmę, bylos šalis, bylos kategoriją.
+
+2. Mediatorius turi nusišalinti nuo ginčo sprendimo teisminės mediacijos būdu, jeigu:
+
+1) jis su ginčo šalimi ar kitu dalyvaujančiu byloje asmeniu susijęs tokiais teisiniais santykiais, dėl kurių bylos baigtis gali turėti įtakos mediatoriaus teisėms arba pareigoms;
+
+2) jis su ginčo šalimis ar kitais dalyvaujančiais byloje asmenimis susijęs giminystės (tiesiosios aukštutinės ir tiesiosios žemutinės linijos giminaičiai, tikrieji bei netikrieji broliai ir seserys, įtėviai ir įvaikiai) ar svainystės ryšiais;
+
+3) jį su viena iš ginčo šalių ar kitais dalyvaujančiais byloje asmenimis sieja santuoka, globos ar rūpybos santykiai; šis pagrindas galioja ir tais atvejais, kai santuoka, globa ar rūpyba yra pasibaigusi;
+
+4) jis buvo arba yra vienos iš ginčo šalių arba kitų dalyvaujančių byloje asmenų atstovas;
+
+5) jis pats, jo sutuoktinis (sugyventinis) arba jo artimieji giminaičiai yra tiesiogiai ar netiesiogiai suinteresuoti bylos baigtimi;
+
+6) jis dalyvavo priimant sprendimą byloje žemesnės ar aukštesnės instancijos teisme arba šioje byloje dalyvavo kaip liudytojas, ekspertas, prokuroras, valstybės ar savivaldybės institucijos atstovas;
+
+7) yra kitų aplinkybių, kurios kelia abejonių dėl jo nešališkumo.
+
+3. Paskirtam mediatoriui teisminės mediacijos laikotarpiu sudaromos sąlygos susipažinti su civiline byla arba mediatoriaus prašymu civilinė byla jam perduodama pasirašytinai. Mediatorius iki teismo nutartyje nustatyto civilinės bylos posėdžio laiko privalo grąžinti civilinę bylą teisėjui (teisėjų kolegijai).
+
+Papildyta straipsniu:
+[Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
 232 straipsnis. Nutartis skirti bylą nagrinėti teismo posėdyje
 
@@ -3568,6 +3644,10 @@ Straipsnio pakeitimai:
 1. Teismo sprendimas turi būti teisėtas ir pagrįstas.
 
 2. Teismas pagrindžia sprendimą tik tais įrodymais ir aplinkybėmis, kurios buvo ištirtos teismo posėdyje.
+
+3. Teismo sprendimas negali būti pagrįstas vien tik liudytojų, kurių konfidencialumas yra užtikrintas, parodymais.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1846](../pakeitimai/2018/XIII-535--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21876
 
 264 straipsnis. Teismo pasitarimo slaptumas
 
@@ -11216,3 +11296,8 @@ Lietuvos Respublikos civilinio proceso kodekso 570, 629, 631, 663, 668, 688, 689
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT22-N12/2018](../pakeitimai/2018/KT22-N12_2018.md), 2018-12-14, paskelbta TAR 2018-12-14, i. k. 2018-20548
 Dėl Lietuvos Respublikos civilinio proceso kodekso 93 straipsnio 6 dalies atitikties Lietuvos Respublikos Konstitucijai
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1846](../pakeitimai/2018/XIII-535--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21876
+Lietuvos Respublikos civilinio proceso kodekso 10, 192 ir 263 straipsnių pakeitimo įstatymas
