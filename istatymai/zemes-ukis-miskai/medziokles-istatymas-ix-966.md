@@ -18,7 +18,9 @@ BENDROSIOS NUOSTATOS
 
 2. Atrankinė medžioklė – medžiojamųjų gyvūnų medžiojimas pagal tam tikrą eiliškumą, siekiant užtikrinti, kad, nesant natūralios atrankos ar jai susilpnėjus, būtų atrenkami ir laiku sumedžiojami silpni individai, o gerai besivystantys, perspektyvūs žvėrys – saugomi.
 
-3. Bendro naudojimo medžioklės plotai – medžiotojų visuomeninių organizacijų arba pavienių medžiotojų poreikiams tenkinti skirti medžioklės plotai.
+3. Bendro naudojimo medžioklės plotai – medžiotojų asociacijos arba pavienių medžiotojų poreikiams tenkinti skirti medžioklės plotai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 4. Biotechninės priemonės – specialių želdinių ir pasėlių veisimas, specialūs miško kirtimai, papildomas medžiojamųjų gyvūnų šėrimas, dirbtinių lizdaviečių įrengimas ir kitos priemonės, gerinančios natūralias medžiojamųjų gyvūnų gyvenamosios aplinkos sąlygas.
 
@@ -54,7 +56,9 @@ BENDROSIOS NUOSTATOS
 
 18. Medžiotojas – fizinis asmuo, turintis Lietuvos Respublikoje išduotą medžiotojo bilietą arba užsienio šalyse išduotą analogišką dokumentą, pripažįstamą Lietuvos Respublikoje.
 
-19. Medžiotojų visuomeninė organizacija – Visuomeninių organizacijų įstatymo nustatyta tvarka įsteigtas ir veikiantis Lietuvos Respublikos piliečių ir (ar) užsieniečių, nuolat gyvenančių Lietuvos Respublikoje, susivienijimas, sudarytas bendriems narių poreikiams ir tikslams, susijusiems su medžiokle, tenkinti bei įgyvendinti.
+19. Medžiotojų asociacija – Lietuvos Respublikos asociacijų įstatymo nustatyta tvarka įsteigtas ir veikiantis Lietuvos Respublikos piliečių ir (ar) užsieniečių, nuolat gyvenančių Lietuvos Respublikoje, susivienijimas, sudarytas bendriems narių poreikiams ir tikslams, susijusiems su medžiokle, tenkinti ir įgyvendinti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 20. Mokslo ir mokymo medžioklės plotai – biologinio profilio mokslo ir mokymo įstaigų naudojami medžioklės plotai, kuriuose vykdomi laukinės gyvūnijos, jos gyvenamosios aplinkos ir medžioklės moksliniai tyrimai, studentų, medžiotojų arba siekiančių jais tapti asmenų mokymas.
 
@@ -86,7 +90,9 @@ Straipsnio dalies pakeitimai:
 
 4. Medžioklės plotų naudotojai įgytus laukinių medžiojamųjų gyvūnų išteklius gali sunaudoti savo reikmėms arba realizuoti Medžioklės Lietuvos Respublikoje taisyklių nustatyta tvarka.
 
-5 straipsnis. Medžioklės reglamentavimas ir valstybės, savivaldybių institucijų bei medžiotojų visuomeninių organizacijų, vienijančių klubus ir būrelius, kompetencija
+5 straipsnis. Medžioklės reglamentavimas ir valstybės, savivaldybių institucijų bei medžiotojų asociacijų, vienijančių medžiotojų klubus ir būrelius, kompetencija
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 1. Lietuvos Respublikos Vyriausybė:
 
@@ -116,17 +122,20 @@ Straipsnio dalies pakeitimai:
 
 7) tvirtina medžioklės egzamino tvarką ir programą, medžiotojų selekcininkų, medžioklės trofėjų ekspertų ir ekspertų kinologų mokymo programas ir kvalifikacijų suteikimo tvarką;
 
-8) nustato duomenų pateikimo medžiotojų sąvadui ir sąvade sukauptos informacijos teikimo kitoms institucijoms tvarką, taip pat tvarko šį sąvadą;
+8) nustato medžiotojo bilieto pavyzdinę formą ir medžiotojo bilieto išdavimo, paėmimo ir grąžinimo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 9) organizuoja medžioklėtvarkos projektų rengimą;
 
 10) nustato Leidimų naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išdavimo konkurso organizavimo tvarką;
 
-11) sudaro Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijas;
+11) sudaro arba paveda Aplinkos apsaugos departamentui sudaryti teisės medžioti suteikimo ir panaikinimo komisijas;
 Papildyta straipsnio punktu:
 [Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 Straipsnio punkto pakeitimai:
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 12) atlieka kitas teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
@@ -150,26 +159,20 @@ Straipsnio punkto pakeitimai:
 
 4) teikia siūlymus dėl leidimo naudoti medžiojamųjų gyvūnų išteklius, išduoto medžioklės plotų naudotojui, galiojimo sustabdymo.
 
-6. Lietuvos medžiotojų ir žvejų draugija, medžiotojų visuomeninės organizacijos, vienijančios medžiotojų klubus ir būrelius:
+6. Medžiotojų asociacijos, vienijančios medžiotojų klubus ir būrelius:
 
 1) teikia institucijoms, priimančioms medžioklę reglamentuojančius teisės aktus, pasiūlymus dėl šių teisės aktų rengimo ir tobulinimo;
 
 2) dalyvauja šio Įstatymo nustatyta tvarka sudaromų komisijų darbe ir siūlo į jas savo atstovus;
 
-3) teikia medžiotojų sąvadui duomenis apie medžiotojų organizacijai priklausančius medžiotojus;
+3) organizuoja asmenims, kurie rengiasi medžioklės egzaminui, stažuotes ir medžiotojų mokymo kursus;
 
-4) organizuoja asmenims, kurie rengiasi medžioklės egzaminui, stažuotes ir medžiotojų mokymo kursus;
+4) aplinkos ministro nustatyta tvarka organizuoja medžiotojų selekcininkų, medžioklės trofėjų ekspertų, ekspertų kinologų rengimą ir suteikia atitinkamą kvalifikaciją;
 
-5) organizuoja medžiotojų selekcininkų, medžioklės trofėjų ekspertų, ekspertų kinologų rengimą ir suteikia atitinkamą kvalifikaciją;
+5) organizuoja medžioklės trofėjų apžiūras, rengia medžioklės trofėjų parodas, medžiotojų varžybas, simpoziumus, konferencijas.
 
-6) organizuoja medžioklės trofėjų apžiūras, rengia medžioklės trofėjų parodas, medžiotojų varžybas, simpoziumus, konferencijas;
-
-7) turi teisę kasmet daryti žymas medžiotojų bilietuose apie duomenų medžiotojų sąvadui pateikimą;
-
-8) teikia Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijoms siūlymus dėl asmenims suteiktos teisės medžioti panaikinimo.
-Straipsnio punkto pakeitimai:
-[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
-[Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 6 straipsnis. Medžioklės plėtros, medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo bei medžiojamųjų gyvūnų daromos žalos prevencijos priemonių finansavimas
 
@@ -177,9 +180,10 @@ Straipsnio punkto pakeitimai:
 
 2. Mokesčių už medžiojamųjų gyvūnų išteklių naudojimą objektus, šio mokesčio mokėjimo tvarką bei jį administruojančias institucijas nustato Mokesčių už valstybinius gamtos išteklius, Mokesčių administravimo įstatymai bei kiti teisės aktai.
 
-3. Žemės sklypų, kuriuose medžioklė neuždrausta, savininkai, valdytojai ir naudotojai turi teisę Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka gauti finansinę paramą medžiojamųjų gyvūnų daromos žalos prevencijos priemonėms įgyvendinti. Prevencijos priemonėms, kuriomis miško savininkai, valdytojai ir naudotojai siekia išvengti medžiojamųjų gyvūnų daromos žalos miškui (želdinių apdorojimas repelentais, aptvėrimas tvoromis ar apsauginėmis juostomis, želdinių, gerinančių laukinių gyvūnų natūralias mitybos sąlygas, veisimas ir kitos priemonės), finansuoti turi būti skiriama ne mažiau kaip 70 procentų lėšų, surinktų iš mokesčių už medžiojamųjų gyvūnų išteklių naudojimą.
+3. Žemės sklypų, kuriuose medžioklė neuždrausta, savininkai, valdytojai ir naudotojai turi teisę Aplinkos apsaugos rėmimo programos įstatymo ir Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka gauti finansinę paramą medžiojamųjų gyvūnų daromos žalos prevencijos priemonėms įgyvendinti. Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo nustatyta tvarka iš medžioklės plotų naudotojų mokamų mokesčių finansuojamoms medžiojamų gyvūnų daromos žalos prevencijos priemonėms turi būti skiriama ne mažiau kaip 50 procentų lėšų, surinktų iš mokesčių už medžiojamųjų gyvūnų išteklių naudojimą.
 Straipsnio dalies pakeitimai:
 [Nr. IX-1612](../../pakeitimai/2003/IX-1612.md), 2003-06-10, Žin., 2003, Nr. 61-2765 (2003-06-27), i. k. 1031010ISTA0IX-1612
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 4. Laukinių gyvūnų užkrečiamųjų ligų židinių (epizootijų) likvidavimo priemonės finansuojamos iš valstybės ir savivaldybių biudžetų lėšų.
 
@@ -223,12 +227,17 @@ Straipsnio pakeitimai:
 
 3) kai medžioklės plotų vieneto ribas arba teritorijas, kuriose leidžiama medžioti, būtina patikslinti, įsteigus pagal Saugomų teritorijų įstatymą naujas saugomas teritorijas arba pakeitus esamų saugomų teritorijų, kuriose medžioti draudžiama, ribas;
 
-4) kai gaunamas atitinkamas medžioklėtvarkos projekto rengėjų siūlymas.
+4) kai gaunamas atitinkamas medžioklėtvarkos projekto rengėjų siūlymas;
 
-3. Medžioklės plotų vienetų sudarymo ir jų ribų pakeitimo projektus kiekvienoje savivaldybėje rengia šios savivaldybės administracijos direktoriaus sudaryta komisija medžioklės plotų vienetams sudaryti bei jų riboms pakeisti. Ši komisija sudaroma iš savivaldybės administracijos, aplinkos apsaugos, žemėtvarkos, valstybinius miškus prižiūrinčių institucijų, medžiotojų visuomeninių organizacijų, vienijančių medžiotojų klubus ir būrelius, žemės, miško sklypų savininkų savivaldos organizacijų atstovų. Komisijos medžioklės plotų vienetams sudaryti bei jų riboms pakeisti nuostatus tvirtina Aplinkos ir Žemės ūkio ministerijos.
+5) kai šio įstatymo 13 straipsnio 3 dalyje nurodytu atveju pateikiamas šio straipsnio 3 dalyje nurodytai komisijai prašymas sudaryti naują medžioklės plotų vienetą.
+Papildyta straipsnio punktu:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
+
+3. Medžioklės plotų vienetų sudarymo ir jų ribų pakeitimo projektus kiekvienoje savivaldybėje rengia šios savivaldybės administracijos direktoriaus sudaryta komisija medžioklės plotų vienetams sudaryti bei jų riboms pakeisti. Ši komisija sudaroma iš savivaldybės administracijos, aplinkos apsaugos, žemėtvarkos, valstybinius miškus prižiūrinčių institucijų, medžiotojų asociacijų, vienijančių medžiotojų klubus ir būrelius, žemės, miško sklypų savininkų savivaldos organizacijų atstovų. Komisijos medžioklės plotų vienetams sudaryti bei jų riboms pakeisti nuostatus tvirtina aplinkos ir žemės ūkio ministrai.
 Straipsnio dalies pakeitimai:
 [Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 [Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 4. Medžioklės plotų vieneto sudarymo ar jo ribų pakeitimo etapai:
 
@@ -248,7 +257,9 @@ Straipsnio dalies pakeitimai:
 
 3) fiziniai ir juridiniai asmenys – dėl bendrojo naudojimo medžioklės plotų vienetų.
 
-6. Medžioklės plotų vienetai gali būti sudaromi ir jų ribos keičiamos šio straipsnio 3 dalyje nurodytos komisijos iniciatyva, kai tai yra būtina siekiant užtikrinti šio straipsnio 1 dalyje nustatytus reikalavimus.
+6. Medžioklės plotų vienetų ribos keičiamos šio straipsnio 3 dalyje nurodytos komisijos iniciatyva, kai medžioklės plotų vienetų ribos neatitinka šio straipsnio 1 dalies nuostatų. Šiuo atveju sprendimo dėl medžioklės plotų vienetų ribų pakeitimo projektų patvirtinimo įsigaliojimas numatomas nuo kito medžioklės sezono pirmos dienos. Jeigu dėl šioje dalyje nurodytos priežasties rengiant medžioklės plotų vienetų ribų pakeitimo projektus negaunamas medžioklės plotų naudotojų sutikimas pakeisti medžioklės plotų vienetų ribas nedelsiant, medžioklės plotų vienetų ribų pakeitimo projektų įsigaliojimas numatomas, kai pasibaigia išduotų leidimų naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienetuose galiojimas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 7. Profesionalios medžioklės plotų vienetai bei mokslo ir mokymo medžioklės plotų vienetai sudaromi teritorijose, kuriose valstybinė žemė sudaro daugiau kaip 50 procentų, ir kitose teritorijose, būtinose keliamiems tikslams įgyvendinti medžioklėtvarkos požiūriu.
 
@@ -277,7 +288,7 @@ Straipsnio dalies pakeitimai:
 
 9 straipsnis. Medžioklėtvarkos projektas
 
-Visiems šio Įstatymo 8 straipsnyje nustatyta tvarka sudarytiems medžioklės plotų vienetams gali būti parengiami medžioklėtvarkos projektai, kuriuose, atlikus medžioklės plotų bioekologinių sąlygų bei jų pokyčių tyrimą, nustatoma:
+1. Visiems šio Įstatymo 8 straipsnyje nustatyta tvarka sudarytiems medžioklės plotų vienetams gali būti parengiami medžioklėtvarkos projektai, kuriuose, atlikus medžioklės plotų bioekologinių sąlygų bei jų pokyčių tyrimą, nustatoma:
 
 1) pagrindinės medžiojamųjų gyvūnų išteklių naudojimo sąlygos (didžiausias ir mažiausias leistinas medžiojamųjų gyvūnų gausumas, privalomos įgyvendinti biotechninės priemonės bei kitos sąlygos, būtinos išlaikyti gyvybingas medžiojamųjų gyvūnų populiacijas bei išvengti didelės šių gyvūnų daromos žalos žemės, miškų ir žuvininkystės ūkiams, kitiems žmogaus ūkinės veiklos objektams);
 
@@ -285,8 +296,11 @@ Visiems šio Įstatymo 8 straipsnyje nustatyta tvarka sudarytiems medžioklės p
 
 3) patikslinti už medžiojamųjų gyvūnų išteklių naudojimą mokėtini mokesčiai, atsižvelgiant į medžioklės plotų bioekologinių savybių pasikeitimą.
 
+2. Šio Įstatymo 13 straipsnio 3 dalyje numatytu atveju sudarytam naujam medžioklės plotų vienetui medžioklėtvarkos projektas turi būti parengtas per vienus metus nuo šio Įstatymo 8 straipsnio 9 ir 10 dalyse nustatyta tvarka parengto ir atitinkamos savivaldybės administracijos direktoriaus priimto sprendimo sudaryti naują medžioklės plotų vienetą priėmimo. Parengus medžioklėtvarkos projektą, tikslinamos medžiojamųjų gyvūnų išteklių naudojimo sąlygos, nurodytos pagal šio Įstatymo 10 straipsnyje nustatytą tvarką išduotame leidime naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete.
+
 Straipsnio pakeitimai:
 [Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 10 straipsnis. Leidimo naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išdavimas
 
@@ -304,7 +318,11 @@ Straipsnio pakeitimai:
 
 2) Žemės ūkio ministerijos siūlymu leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas žuvininkystės tvenkinių naudotojams;
 
-3) leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas medžioklės plotų naudotojams šio Įstatymo 22 straipsnyje nustatyta tvarka.
+3) leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas medžioklės plotų naudotojams šio Įstatymo 22 straipsnyje nustatyta tvarka;
+
+4) leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas medžiotojui ar grupės medžiotojų įsteigtam juridiniam asmeniui šio Įstatymo 13 straipsnio 3 dalyje numatytu naujo medžioklės plotų vieneto sudarymo atveju.
+Papildyta straipsnio punktu:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
@@ -345,7 +363,11 @@ Straipsnio punkto pakeitimai:
 
 3) nesilaikė leidime nurodytų medžiojamųjų gyvūnų išteklių naudojimo sąlygų;
 
-4) ilgiau kaip 3 mėnesius nuo leidimo naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete sustabdymo dėl priežasčių, nurodytų šio Įstatymo 19 straipsnyje, dienos neatlygino žemės, miško ar vandens telkinių sklypų savininkams, valdytojams ir naudotojams medžiojamųjų gyvūnų padarytos žalos.
+4) ilgiau kaip 3 mėnesius nuo leidimo naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete sustabdymo dėl priežasčių, nurodytų šio Įstatymo 19 straipsnyje, dienos neatlygino žemės, miško ar vandens telkinių sklypų savininkams, valdytojams ir naudotojams medžiojamųjų gyvūnų padarytos žalos;
+
+5) pateikia rašytinį prašymą panaikinti leidimą.
+Papildyta straipsnio punktu:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 12 straipsnis. Medžioklės plotų naudotojų teisės ir pareigos
 
@@ -387,13 +409,17 @@ Straipsnio punkto pakeitimai:
 
 13 straipsnis. Žemės sklypų savininkų teisės, susijusios su medžioklės plotų vienetų sudarymu ir medžiojamųjų gyvūnų išteklių naudojimu juose
 
-1. Privačios žemės sklypo savininkas, kuris turi medžiotojo bilietą ir kuriam konkrečiame medžioklės plotų vienete nuosavybės teise priklauso ne mažiau kaip 100 ha miško arba žemės ūkio paskirties žemės, turi teisę tapti medžioklės plotų naudotojo medžiotojų kolektyvo nariu, prisiimdamas visas medžiotojų kolektyvo įstatuose numatytas pareigas ir teises, o medžioklės plotų naudotojas privalo priimti į medžiotojų kolektyvą narius per 30 dienų nuo jų prašymų pateikimo dienos.
+1. Privačios žemės sklypo savininkas, turintis medžiotojo bilietą ir konkrečiame medžioklės plotų vienete nuosavybės teise valdantis ne mažiau kaip 15 ha miško ar žemės ūkio paskirties žemės sklypą, kuriame medžioklė neuždrausta, tais atvejais, kai šio medžioklės plotų vieneto naudotojas yra asmenis vienijanti asociacija, turi teisę tapti šios asociacijos nariu, prisiimdamas visas asociacijos įstatuose numatytas pareigas ir teises, o medžioklės plotų naudotojas (asociacija) priima sprendimą dėl šio savininko priėmimo į asociacijos narius per 30 dienų nuo jo prašymo pateikimo dienos. Jeigu medžioklės plotų naudotojas (asociacija) raštu atsisako šioje dalyje nurodytą privačios žemės sklypo savininką priimti į savo narius arba kai medžioklės plotų naudotojas nėra asociacija, šis savininkas, šiame medžioklės plotų vienete nuosavybės teise valdantis ne mažiau kaip 15 ha miško ar žemės ūkio paskirties žemės sklypą, kuriame medžioklė neuždrausta, turi teisę proporcingai nuosavybės teise valdomo žemės sklypo plotui naudoti jame medžiojamųjų gyvūnų išteklius (medžioti) sudaręs sutartį su medžioklės plotų naudotoju dėl šiam privačios žemės sklypo savininkui skiriamų sumedžioti gyvūnų skaičiaus nustatymo tvarkos, dėl tiesioginių ir proporcingų medžioklės plotų naudotojo išlaidų, susijusių su medžiojamosios gyvūnijos apsauga, medžioklės plotų priežiūra ir medžiojamųjų gyvūnų padarytos žalos atlyginimu, kompensavimo tvarkos, dėl medžioklės dokumentų išdavimo šiam privačios žemės sklypo savininkui ir jų grąžinimo, dėl kitų medžioklės organizavimo tvarkos reikalavimų vykdymo. Rekomendacijas dėl tipinių šioje dalyje nurodytos sutarties sąlygų nustato aplinkos ministras. Medžioklės plotų naudotojas per 30 dienų nuo privačios žemės sklypo savininko prašymo gavimo dienos privalo parengti šioje dalyje numatytos sutarties projektą ir pasiūlymą ją sudaryti pateikti šiam privačios žemės sklypo savininkui. Tais atvejais, kai privačios žemės sklypo savininkas, pateikus medžioklės plotų naudotojo (asociacijos) įgalioto organo sprendimą priimti jį į šios asociacijos narius, atsisako arba nevykdo sąlygų tapti medžioklės plotų naudotojo (asociacijos) nariu, šios dalies nuostatos dėl teisės sudaryti sutartį su medžioklės plotų naudotoju dėl medžiojamųjų gyvūnų išteklių naudojimo (medžiojimo) netaikomos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 2. Privačios žemės sklypo savininkas, kurio žemė nepatenka į šio Įstatymo 7 straipsnio 2 dalyje nurodytas teritorijas ir šio Įstatymo 8 straipsnyje nustatyta tvarka yra numatoma priskirti arba yra priskirta medžioklės plotų vienetui, medžioklės plotų vieneto sudarymo ar jo ribų pakeitimo metu, taip pat bet kuriuo metu vėliau turi teisę uždrausti medžioti jam priklausančiame žemės sklype, panaikinti ankstesnį draudimą medžioti arba nustatyti papildomas medžiojimo jam priklausančiame žemės sklype sąlygas. Žemės sklypo savininkas rašytinį sprendimą uždrausti medžioti jam priklausančiame žemės sklype, panaikinti ankstesnį draudimą medžioti arba nustatyti papildomas medžiojimo jam priklausančiame žemės sklype sąlygas turi pateikti atitinkamos savivaldybės komisijai medžioklės plotų vienetams sudaryti bei jų riboms pakeisti. Pateikdamas savo sprendimą, žemės sklypo savininkas turi nurodyti jam priklausančio žemės sklypo kadastrinį numerį ir nuosavybės teises į sklypą patvirtinantį dokumentą. Žemės sklypo savininkui pateikus sprendimą nustatyti papildomas medžiojimo sąlygas, medžioklė jam priklausančiame žemės sklype yra laikinai draudžiama, o medžioklės plotų naudotojas turi kreiptis į žemės sklypo savininką dėl papildomas medžiojimo sąlygas nustatančios rašytinės sutarties sudarymo ir šios sutarties kopiją perduoti Aplinkos apsaugos departamentui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
 
-3. Žemės sklypo ar keleto susisiekiančių sklypų, kuriuose medžioklė nėra uždrausta ir kurių bendras plotas yra didesnis kaip 1 000 ha, savininkas gali pateikti šio Įstatymo 8 straipsnyje numatytai komisijai prašymą, kad šie sklypai būtų pripažinti medžioklės plotų vienetu, atitinkančiu šio Įstatymo 8 straipsnio 1 dalyje nustatytus reikalavimus. Jeigu žemės sklypai pripažįstami medžioklės plotų vienetu ir tokio medžioklės plotų vieneto sudarymas nesuardo gretimų medžioklės plotų vienetų, ir jų savininkui pagal šio Įstatymo 10 straipsnio 1 dalyje nustatytus reikalavimus gali būti išduotas leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete, medžioklės plotų vieneto sudarymo projektas sudaromas ir patvirtinamas vadovaujantis šio Įstatymo 8 straipsnyje nustatyta tvarka, o leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas be šio Įstatymo 10 straipsnio 2 dalyje numatyto konkurso.
+3. Pavienis medžiotojas arba juridinį asmenį įsteigusi grupė medžiotojų, kurie nuosavybės teise valdo daugiau kaip 1 000 ha bendro ploto susisiekiančius žemės sklypus, kuriuose medžioklė neuždrausta, gali pateikti šio Įstatymo 8 straipsnyje nurodytai komisijai prašymą jų nuosavybės teise valdomos žemės pagrindu sudaryti naują medžioklės plotų vienetą, atitinkantį šio Įstatymo 8 straipsnio 1 dalyje nustatytus reikalavimus. Ši komisija, įsitikinusi, kad šį prašymą pateikęs medžiotojas ar juridinį asmenį įsteigusi grupė medžiotojų nuosavybės teise valdo ne mažiau kaip 1 000 ha bendro ploto susisiekiančius žemės sklypus, kuriuose medžioklė neuždrausta, vadovaudamasi šio Įstatymo 8 straipsnio 1 dalyje nurodytais principais ir kriterijais, įvertina, ar prijungiant ar atskiriant medžioklės plotų dalis, tačiau nepanaikinant esamų gretimų medžioklės plotų vienetų galima sudaryti ne mažesnį kaip 1 000 ha naują medžioklės plotų vienetą, kuriame ne mažiau kaip 70 procentų žemės ploto nuosavybės teise priklausytų prašymą sudaryti naują medžioklės plotų vienetą pateikusiam medžiotojui ar juridinį asmenį įsteigusiai medžiotojų grupei. Kai toks naujas medžioklės plotų vienetas sudaromas, prašymą pateikusiam medžiotojui ar grupės medžiotojų įsteigtam juridiniam asmeniui leidimas naudoti medžiojamųjų gyvūnų išteklius šiame medžioklės plotų vienete išduodamas be šio Įstatymo 10 straipsnio 2 dalyje numatyto konkurso. Šiuo atveju išduodamo leidimo įsigaliojimas numatomas nuo kito medžioklės sezono pirmos dienos. Sudarant naują medžioklės plotų vienetą šioje dalyje nustatyta tvarka, kartu parengiamas ir patvirtinamas esamo gretimo medžioklės plotų vieneto, kurio plotas sumažėja dėl naujo medžioklės plotų vieneto sudarymo, ribų pakeitimo projektas šio Įstatymo 8 straipsnyje nustatyta tvarka. Leidimas naudoti medžiojamųjų gyvūnų išteklius esamame gretimame medžioklės plotų vienete atitinkamai pakeičiamas ir išduodamas be šio Įstatymo 10 straipsnio 2 dalyje numatyto konkurso. Šioje dalyje nustatyta tvarka sudaryto naujo medžioklės plotų vieneto naudotojas sutartiniais pagrindais kompensuoja esamo gretimo medžioklės plotų vieneto, kurio medžioklės plotų dalis buvo atskirta ar prijungta sudarant šį naują medžioklės plotų vienetą, naudotojui toje medžioklės plotų dalyje paliekamų stacionarių medžioklės įrenginių vertę.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 Straipsnio pakeitimai:
 [Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
@@ -430,20 +456,22 @@ Straipsnio punkto pakeitimai:
 
 6) kitais teisės aktuose numatytais atvejais.
 
-3. Medžioklės egzaminą organizuoja ir teisę medžioti suteikia Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijos. Į komisiją įtraukiami medžiotojai, turintys medžioklės trofėjų eksperto kvalifikaciją, specialų medžioklėtyros išsilavinimą arba ne trumpesnį kaip 5 metų medžioklės žinovo darbo stažą ar 5 metų darbo stažą aplinkosaugos, teisėsaugos, biologijos arba veterinarijos ir miškų ūkio srityse.
+3. Medžioklės egzaminą organizuoja ir teisę medžioti suteikia Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijos.
 Straipsnio dalies pakeitimai:
 [Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
-4. Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijos:
+4. Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisija:
 
-1) Medžioklės Lietuvos Respublikos teritorijoje taisyklių nustatyta tvarka išduoda medžiotojų bilietus;
+1) aplinkos ministro nustatyta tvarka išduoda medžiotojų bilietus;
 
-2) šio Įstatymo 16 straipsnyje nustatyta tvarka panaikina asmenims suteiktą teisę medžioti ir paima medžiotojų bilietus.
+2) šio Įstatymo 16 straipsnyje nustatytais atvejais panaikina asmenims suteiktą teisę medžioti ir aplinkos ministro nustatyta tvarka paima medžiotojo bilietą.
 
 Straipsnio dalies pakeitimai:
 [Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 5. Medžiotojo teisės:
 
@@ -455,7 +483,9 @@ Straipsnio dalies pakeitimai:
 
 1) laikytis šio Įstatymo, Medžioklės Lietuvos Respublikos teritorijoje taisyklių, kitų teisės aktų, reglamentuojančių medžioklę, taip pat racionalios ir etiškos medžioklės reikalavimų;
 
-2) kasmet per medžiotojų visuomeninę organizaciją, vienijančią medžiotojų klubus ir būrelius, pateikti patikslintą informaciją medžiotojų sąvadui;
+2) neteko galios nuo 2019-01-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 3) medžiojant turėti su savimi medžiotojo bilietą bei kitus Medžioklės Lietuvos Respublikos teritorijoje taisyklių nustatytus dokumentus;
 
@@ -464,20 +494,22 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-372](../../pakeitimai/2013/XII-372.md), 2013-06-18, Žin., 2013, Nr. 67-3335 (2013-06-26), i. k. 1131010ISTA0XII-372
 
-7. Asmenys, turintys užsienio šalyse išduotus analogiškus medžiotojo bilietui dokumentus, turi šio straipsnio 5 ir 6 dalyse numatytas teises ir pareigas. Nuolat Lietuvos Respublikoje negyvenantys užsieniečiai neprivalo vykdyti šio straipsnio 6 dalies 2 punkte nustatytos pareigos kasmet pateikti patikslintą informaciją medžiotojų sąvadui.
+7. Asmenys, turintys užsienio šalyse išduotus analogiškus medžiotojo bilietui dokumentus, turi šio straipsnio 5 ir 6 dalyse numatytas teises ir pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 8. Asmenų, nurodytų šio straipsnio 7 dalyje, turimi analogiški medžiotojo bilietui dokumentai, turi būti pripažinti Lietuvos Respublikoje Lietuvos Respublikos Vyriausybės nustatyta tvarka.
 
-15 straipsnis. Medžiotojų mokymas ir medžiotojų sąvadas
+15 straipsnis. Medžiotojų mokymas
 
-1. Asmenims, kurie rengiasi medžioklės egzaminui, medžiotojų mokymo kursus rengia medžiotojų visuomeninės organizacijos ir biologinio profilio mokslo ir mokymo įstaigos.
+1. Asmenims, kurie rengiasi medžioklės egzaminui, medžiotojų mokymo kursus rengia medžiotojų asociacijos, vienijančios medžiotojų klubus ir būrelius, ir biologinio profilio mokslo ir mokymo įstaigos.
 
-2. Lietuvos medžiotojų ir žvejų draugija, kitos medžiotojų visuomeninės organizacijos, vienijančios medžiotojų klubus ir būrelius, biologinio profilio mokslo ir mokymo įstaigos pagal Aplinkos ministerijos patvirtintas mokymo programas ir tvarką ruošia medžiotojus selekcininkus, medžioklės trofėjų ekspertus, ekspertus kinologus ir suteikia atitinkamą kvalifikaciją.
+2. Medžiotojų asociacijos, vienijančios medžiotojų klubus ir būrelius, biologinio profilio mokslo ir mokymo įstaigos pagal aplinkos ministro patvirtintas mokymo programas ir tvarką ruošia medžiotojus selekcininkus, medžioklės trofėjų ekspertus, ekspertus kinologus ir suteikia atitinkamą kvalifikaciją.
 
-3. Informacija apie teisės medžioti asmenims suteikimą, medžiotojams suteiktas kvalifikacijas, skirtas nuobaudas arba teisės medžioti asmenims panaikinimą ir medžiotojų bilietų paėmimą kaupiama medžiotojų sąvade. Jį tvarko ir duomenų pateikimo šiam sąvadui bei sąvade sukauptos informacijos teikimo Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijoms bei kitoms institucijoms tvarką nustato Aplinkos ministerija.
-Straipsnio dalies pakeitimai:
-[Nr. XI-824](../../pakeitimai/2010/XI-824.md), 2010-05-18, Žin., 2010, Nr. 63-3101 (2010-05-31), i. k. 1101010ISTA00XI-824
-[Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
+3. Medžiotojų asociacijos, vienijančios medžiotojų klubus ir būrelius, aplinkos ministro nustatyta tvarka organizuoja savo narių saugaus elgesio medžioklėje ir šaudymo įgūdžių ugdymą ir reguliarų žinių ir įgūdžių patikrinimą.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 16 straipsnis. Teisės medžioti panaikinimas
 
@@ -487,11 +519,15 @@ Straipsnio dalies pakeitimai:
 
 2) asmenims, kuriems teisė medžioti buvo suteikta pažeidus šio Įstatymo reikalavimus.
 
-2. Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijoms pasiūlymus dėl asmenims suteiktos teisės medžioti panaikinimo gali pateikti Aplinkos apsaugos departamentas, policija, atitinkamos gydymo įstaigos, Lietuvos medžiotojų ir žvejų draugija ir kitos medžiotojų visuomeninės organizacijos, kai paaiškėja šio straipsnio 1 dalyje nurodytos sąlygos.
+2. Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijoms pasiūlymus dėl asmenims suteiktos teisės medžioti panaikinimo gali pateikti Aplinkos apsaugos departamentas, policija, atitinkamos gydymo įstaigos, kai paaiškėja šio straipsnio 1 dalyje nurodytos sąlygos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 3. Administracinių nusižengimų bylas dėl Medžioklės Lietuvos Respublikos teritorijoje taisyklių ir kitų medžioklę reglamentuojančių teisės aktų pažeidimo Administracinių nusižengimų kodekso nustatyta tvarka nagrinėja ir teisę medžioti atima valstybiniai aplinkos apsaugos inspektoriai, valstybiniai miškų pareigūnai ir valstybiniai saugomų teritorijų pareigūnai.
 
-4. Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijos informaciją apie priimtus sprendimus panaikinti asmenims suteiktą teisę medžioti ir kitos institucijos informaciją apie medžiotojams skirtas nuobaudas privalo pateikti Aplinkos ministerijai ir medžiotojų visuomeninėms organizacijoms, kurių nariai yra šie asmenys.
+4. Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijos informaciją apie priimtus sprendimus panaikinti asmenims suteiktą teisę medžioti ir kitos institucijos informaciją apie medžiotojams skirtas nuobaudas privalo pateikti Aplinkos ministerijai ir medžiotojų asociacijoms, kurių nariai yra šie asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 Straipsnio pakeitimai:
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
@@ -642,3 +678,8 @@ Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 14, 16 straipsnių pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
 Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 4, 5, 7, 8, 10, 12, 13, 14, 15, 16 ir 19 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
+Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2, 5, 6, 8, 9, 10, 11, 13, 14, 15 ir 16 straipsnių pakeitimo įstatymas
