@@ -85,13 +85,16 @@ GARANTIJOS DARBUOTOJAMS JŲ DARBDAVIUI TAPUS NEMOKIAM
 Straipsnio dalies pakeitimai:
 Nr. XIII-137, 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29841
 
-3. Į Garantinį fondą 0,2 procento dydžio įmokas nuo darbuotojams, kuriems taikomi Lietuvos Respublikos socialinio draudimo teisės aktai, Lietuvos Respublikos valstybinio socialinio draudimo įstatymo (toliau – Valstybinio socialinio draudimo įstatymas) nustatyta tvarka apskaičiuotų pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, moka:
+3. Į Garantinį fondą 0,16 procento dydžio įmokas nuo darbuotojams, kuriems taikomi Lietuvos Respublikos socialinio draudimo teisės aktai, Lietuvos Respublikos valstybinio socialinio draudimo įstatymo nustatyta tvarka apskaičiuotų pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, moka:
 
 1) Lietuvos Respublikoje įsteigti juridiniai asmenys, jų filialai ir atstovybės, išskyrus Lietuvos banką, biudžetines įstaigas, politines partijas, profesines sąjungas, religines bendruomenes ir bendrijas;
 
 2) fiziniai asmenys;
 
 3) valstybių narių juridinių asmenų padaliniai, įsteigti Lietuvos Respublikoje.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1348](../../pakeitimai/2018/XIII-1348.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11450
 
 4. Laikinai laisvas Garantinio fondo lėšas valdo ir sprendimus dėl šių lėšų investavimo Lietuvos Respublikos finansų ministro (toliau – finansų ministras) nustatyta tvarka priima Lietuvos Respublikos finansų ministerija (toliau – Finansų ministerija), garantuodama, kad reikalingos investuotos lėšos, taip pat investavimo metu gautos pajamos būtų laiku grąžinamos į Fondo valdybos sąskaitą išmokų iš Garantinio fondo skyrimo tęstinumui užtikrinti. Laikinai laisvomis Garantinio fondo lėšomis laikomos valstybės iždo bendrojoje sąskaitoje esančios Garantinio fondo lėšos, kurios laikinai neskiriamos išmokoms iš Garantinio fondo mokėti, nenaudojamos kredito pervedimams ir išlaidoms, susijusioms su šio įstatymo 6 straipsnio 1 dalyje nurodytų paraiškų parengimu, taip pat Garantinio fondo administravimo ir laikinai laisvų Garantinio fondo lėšų investavimo išlaidoms apmokėti.
 Straipsnio dalies pakeitimai:
@@ -182,11 +185,14 @@ PAPILDOMOS FINANSINĖS GARANTIJOS ILGALAIKIO DARBO ATVEJU
 
 1. Teisę į ilgalaikio darbo išmoką turinčiam darbuotojui, jį atleidus iš darbo ir kai tarp jo ir darbdavio per trijų mėnesių laikotarpį po atleidimo nesudaroma nauja darbo sutartis, iš Ilgalaikio darbo išmokų fondo skiriama:
 
-1) jo vidutinio mėnesinio darbo užmokesčio dydžio ilgalaikio darbo išmoka – kai darbo santykiai su darbdaviu atleidimo iš darbo dieną tęsėsi nuo penkerių iki dešimt metų;
+1) 77,58 procento jo vidutinio mėnesinio darbo užmokesčio dydžio ilgalaikio darbo išmoka – kai darbo santykiai su darbdaviu atleidimo iš darbo dieną tęsėsi nuo penkerių iki dešimt metų;
 
-2) dviejų jo vidutinių mėnesinių darbo užmokesčių dydžio ilgalaikio darbo išmoka – kai darbo santykiai su darbdaviu atleidimo iš darbo dieną tęsėsi nuo dešimt iki dvidešimt metų;
+2) 77,58 procento dviejų jo vidutinių mėnesinių darbo užmokesčių dydžio ilgalaikio darbo išmoka – kai darbo santykiai su darbdaviu atleidimo iš darbo dieną tęsėsi nuo dešimt iki dvidešimt metų;
 
-3) trijų jo vidutinių mėnesinių darbo užmokesčių dydžio ilgalaikio darbo išmoka – kai darbo santykiai su darbdaviu atleidimo iš darbo dieną tęsėsi dvidešimt ir daugiau metų.
+3) 77,58 procento trijų jo vidutinių mėnesinių darbo užmokesčių dydžio ilgalaikio darbo išmoka – kai darbo santykiai su darbdaviu atleidimo iš darbo dieną tęsėsi dvidešimt ir daugiau metų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1348](../../pakeitimai/2018/XIII-1348.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11450
 
 2. Nustatant šio straipsnio 1 dalyje nurodytą ilgalaikio darbo išmokos dydį, darbuotojo mėnesinio darbo užmokesčio dydis apskaičiuojamas remiantis Lietuvos Respublikos apdraustųjų valstybiniu socialiniu draudimu ir valstybinio socialinio draudimo išmokų gavėjų registro (toliau – Registras) duomenimis pagal tam darbuotojui priskaičiuotų su darbo santykiais susijusių pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, vidurkį. Šis vidurkis apskaičiuojamas pagal paskutinių dvylikos mėnesių darbuotojo gautas su darbo santykiais susijusias pajamas Ilgalaikio darbo išmokų fondo nuostatuose nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -194,7 +200,9 @@ Straipsnio dalies pakeitimai:
 
 11 straipsnis. Ilgalaikio darbo išmokų skyrimo ir mokėjimo tvarka
 
-1. Ilgalaikio darbo išmokos šio įstatymo 9 straipsnio 1 dalyje nurodytiems darbuotojams (išskyrus iš biudžetinių įstaigų ir Lietuvos banko atleistus asmenis), kurie ne vėliau kaip per šešis mėnesius po atleidimo iš darbo kreipėsi Ilgalaikio darbo išmokų fondo nuostatuose (toliau – IDIF nuostatai) nustatyta tvarka į administratorių, skiriamos ne anksčiau kaip praėjus trims mėnesiams nuo atleidimo dienos. Ilgalaikio darbo išmokos yra mokamos IDIF nuostatuose nustatyta tvarka už praėjusį mėnesį ne rečiau kaip kartą per mėnesį tol, kol išmokama visa darbuotojui paskirta šios išmokos suma, apskaičiuota šio įstatymo 10 straipsnyje nustatyta tvarka. Ilgalaikio darbo išmokos iš biudžetinių įstaigų ir Lietuvos banko atleistiems darbuotojams darbdavio skiriamos ir mokamos mutatis mutandis šiame įstatyme ir IDIF nuostatuose nustatyta tvarka.
+1. Ilgalaikio darbo išmokos šio įstatymo 9 straipsnio 1 dalyje nurodytiems darbuotojams (išskyrus iš biudžetinių įstaigų ir Lietuvos banko atleistus asmenis), kurie ne vėliau kaip per šešis mėnesius po atleidimo iš darbo kreipėsi Ilgalaikio darbo išmokų fondo nuostatuose (toliau – IDIF nuostatai) nustatyta tvarka į administratorių, skiriamos ne anksčiau kaip praėjus trims mėnesiams nuo atleidimo dienos. Ilgalaikio darbo išmokos yra mokamos IDIF nuostatuose nustatyta tvarka iš karto išmokant visą išmokos sumą, apskaičiuotą šio įstatymo 10 straipsnyje nustatyta tvarka. Ilgalaikio darbo išmokos iš biudžetinių įstaigų ir Lietuvos banko atleistiems darbuotojams darbdavio skiriamos ir mokamos mutatis mutandis šiame įstatyme ir IDIF nuostatuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1348](../../pakeitimai/2018/XIII-1348.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11450
 
 2. Ilgalaikio darbo išmokos skiriamos darbuotoją atleidus iš darbo, tai yra tuo atveju, kai tarp jo ir darbdavio per tris mėnesius po atleidimo iš darbo nesudaroma nauja darbo sutartis. Po ilgalaikio darbo išmokos paskyrimo nustačius, kad tarp darbuotojo ir darbdavio per tris mėnesius po atleidimo iš darbo buvo sudaryta nauja darbo sutartis, darbuotojui skirtos ilgalaikio darbo išmokos grąžinamos į Ilgalaikio darbo išmokų fondą IDIF nuostatuose nustatyta tvarka.
 
@@ -240,7 +248,9 @@ Ilgalaikio darbo išmoka IDIF nuostatuose nustatyta tvarka yra grąžinama į Il
 Straipsnio dalies pakeitimai:
 Nr. XIII-137, 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29841
 
-3. Darbdaviai, išskyrus biudžetines įstaigas ir Lietuvos banką, į Ilgalaikio darbo išmokų fondą moka 0,5 procento nuo Valstybinio socialinio draudimo įstatymo nustatyta tvarka apskaičiuotų pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos, dydžio įmokas.
+3. Darbdaviai, išskyrus biudžetines įstaigas ir Lietuvos banką, į Ilgalaikio darbo išmokų fondą moka 0,16 procento nuo Valstybinio socialinio draudimo įstatymo nustatyta tvarka apskaičiuotų pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos, dydžio įmokas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1348](../../pakeitimai/2018/XIII-1348.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11450
 
 4. Laikinai laisvas Ilgalaikio darbo išmokų fondo lėšas valdo ir sprendimus dėl šių lėšų investavimo finansų ministro nustatyta tvarka priima Finansų ministerija, garantuodama, kad reikalingos investuotos lėšos, taip pat investavimo metu gautos pajamos būtų laiku grąžinamos į Fondo valdybos sąskaitą ilgalaikio darbo išmokų mokėjimo tęstinumui užtikrinti. Laikinai laisvomis Ilgalaikio darbo išmokų fondo lėšomis laikomos valstybės iždo bendrojoje sąskaitoje esančios Ilgalaikio darbo išmokų fondo lėšos, kurios laikinai neskiriamos ilgalaikio darbo išmokoms mokėti, nenaudojamos kredito pervedimams, taip pat Ilgalaikio darbo išmokų fondo administravimo ir laikinai laisvų Ilgalaikio darbo išmokų fondo lėšų investavimo išlaidoms apmokėti.
 Straipsnio dalies pakeitimai:
@@ -254,7 +264,9 @@ Ilgalaikio darbo išmokų fondo lėšos naudojamos:
 
 1) ilgalaikio darbo išmokoms;
 
-2) įmokų į Ilgalaikio darbo išmokų fondą administravimo, Ilgalaikio darbo išmokų fondo administravimo ir valdymo išlaidoms apmokėti;
+2) Ilgalaikio darbo išmokų fondo administravimo išlaidoms apmokėti IDIF nuostatuose nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1726](../../pakeitimai/2018/XIII-1348.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20985
 
 3) laikinai laisvų lėšų investavimo išlaidoms apmokėti;
 
@@ -425,3 +437,13 @@ Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir il
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-830](../../pakeitimai/2017/XIII-830.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20027
 Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo Nr. XII-2604 10 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1348](../../pakeitimai/2018/XIII-1348.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11450
+Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo Nr. XII-2604 5, 10, 11 ir 14 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1726](../../pakeitimai/2018/XIII-1348.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20985
+Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo Nr. XII-2604 15 straipsnio pakeitimo įstatymas
