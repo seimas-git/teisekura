@@ -493,9 +493,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
 
-4. Valstybinės atominės energetikos saugos inspekcijos viršininko atlyginimas lygus keturiems, o viršininko pavaduotojų – trims ūkio subjektų, įstatymų nustatyta tvarka ir sąlygomis vykdančių branduolinės energetikos objekto (objektų) eksploatavimo, eksploatavimo nutraukimo ir (ar) uždarytų radioaktyviųjų atliekų saugyklų ar atliekynų priežiūros veiklą, darbuotojų praėjusių kalendorinių metų vidutinių mėnesinių bruto darbo užmokesčių, kuriuos teisės aktų nustatyta tvarka apskaičiuoja ir skelbia Lietuvos statistikos departamentas, vidurkio dydžiams. Vadovaudamasis Lietuvos statistikos departamento skelbiama informacija, konkretų atlyginimo dydį Valstybinės atominės energetikos saugos inspekcijos viršininkui ir jo pavaduotojams kiekvieniems metams tvirtina Ministras Pirmininkas.
+4. Valstybinės atominės energetikos saugos inspekcijos viršininko atlyginimas lygus keturiems, o viršininko pavaduotojų – trims ūkio subjektų, įstatymų nustatyta tvarka ir sąlygomis vykdančių branduolinės energetikos objekto (objektų) eksploatavimo, eksploatavimo nutraukimo ir (ar) uždarytų radioaktyviųjų atliekų saugyklų ar atliekynų priežiūros veiklą, darbuotojų praėjusių kalendorinių metų vidutinių mėnesinių bruto darbo užmokesčių, kuriuos teisės aktų nustatyta tvarka apskaičiuoja ir skelbia Lietuvos statistikos departamentas, vidurkio dydžiams.
+TAR pastaba. 2019 metais Valstybinės atominės energetikos saugos inspekcijos viršininko atlyginimas ir viršininko pavaduotojų atlyginimai, nustatyti 23 straipsnio 4 dalyje, turi būti dauginami iš koeficiento 1,289.
 Straipsnio dalies pakeitimai:
 [Nr. XII-216](../../pakeitimai/2013/XII-216.md), 2013-03-28, Žin., 2013, Nr. 36-1727 (2013-04-06), i. k. 1131010ISTA0XII-216
+[Nr. XIII-1594](../../pakeitimai/2018/XIII-1594.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18208
 
 5. Sprendimus dėl Valstybinės atominės energetikos saugos inspekcijos viršininko ir viršininko pavaduotojų atostogų ir komandiruočių priima Valstybinės atominės energetikos saugos inspekcijos viršininkas, ne vėliau kaip per tris darbo dienas nuo sprendimo dėl Valstybinės atominės energetikos saugos inspekcijos viršininko atostogų ar komandiruotės priėmimo apie priimtą sprendimą informuodamas Prezidentą ir Ministrą Pirmininką.
 
@@ -1022,7 +1024,7 @@ Užsienio valstybių laivai su branduoliniais reaktoriais ar užsienio valstybi�
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 branduolinės energijos įstatymo
@@ -1154,3 +1156,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 2, 7, 15, 16, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-994](../../pakeitimai/2018/XIII-994.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01006
 Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 7 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1594](../../pakeitimai/2018/XIII-1594.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18208
+Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 23 straipsnio pakeitimo įstatymas
