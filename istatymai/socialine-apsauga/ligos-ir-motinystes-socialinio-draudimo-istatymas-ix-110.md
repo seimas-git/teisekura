@@ -99,7 +99,9 @@ Straipsnio dalies pakeitimai:
 
 1. Kompensuojamasis uždarbis, pagal kurį nustatomas ligos ir profesinės reabilitacijos išmokų dydis, yra apskaičiuojamas pagal apdraustojo asmens draudžiamąsias pajamas, turėtas per paeiliui einančius 3 kalendorinius mėnesius, buvusius iki praeito kalendorinio mėnesio prieš laikinojo nedarbingumo nustatymo ar profesinės reabilitacijos programos pradžios mėnesį.
 
-2. Kompensuojamasis uždarbis, pagal kurį nustatomas motinystės, tėvystės ir vaiko priežiūros išmokų dydis, yra apskaičiuojamas pagal apdraustojo asmens draudžiamąsias pajamas, turėtas per paeiliui einančius 12 kalendorinių mėnesių, buvusių iki praeito kalendorinio mėnesio prieš teisės gauti motinystės, tėvystės ar vaiko priežiūros išmoką atsiradimo mėnesį.
+2. Kompensuojamasis uždarbis, pagal kurį nustatomas motinystės, tėvystės ir vaiko priežiūros išmokų dydis, yra apskaičiuojamas pagal apdraustojo asmens draudžiamąsias pajamas, turėtas per paeiliui einančius 12 kalendorinių mėnesių, buvusių iki praeito kalendorinio mėnesio prieš teisės gauti motinystės, tėvystės ar vaiko priežiūros išmoką atsiradimo mėnesį. Jeigu apdraustasis asmuo, turintis teisę gauti motinystės išmoką, per šioje dalyje nurodytą laikotarpį draudžiamųjų pajamų neturėjo iš viso ar iš dalies dėl to, kad dirbo užsienyje, motinystės išmokos dydis apskaičiuojamas iš paskutinių kalendorinių mėnesių, kuriais apdraustasis asmuo dirbo Lietuvoje, buvusių iki praeito kalendorinio mėnesio prieš teisės gauti motinystės išmoką atsiradimo mėnesį, Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
 3. Jeigu visą šio straipsnio 2 dalyje nurodytą laikotarpį arba jo dalį apdraustajam asmeniui buvo mokama vaiko priežiūros išmoka už prieš tai gimusį (globojamą ar įvaikintą) vaiką arba jam buvo suteiktos prieš tai gimusio vaiko nėštumo ir gimdymo, tėvystės, vaiko priežiūros atostogos, globojamo vaiko nėštumo ir gimdymo, vaiko priežiūros atostogos arba įvaikinto vaiko tėvystės, vaiko priežiūros atostogos, jo prašymu nauja motinystės, tėvystės ar vaiko priežiūros išmoka gali būti apskaičiuota iš kompensuojamojo uždarbio, pagal kurį buvo apskaičiuota atitinkama ankstesnė (pirmesnė) motinystės, tėvystės ar vaiko priežiūros išmoka už prieš tai gimusį (globojamą ar įvaikintą) vaiką. Kai ankstesnė (pirmesnė) motinystės, tėvystės ar vaiko priežiūros išmoka už prieš tai gimusį (globojamą ar įvaikintą) vaiką buvo apskaičiuota iš kompensuojamojo uždarbio, apriboto maksimaliu kompensuojamojo uždarbio dydžiu, nauja motinystės, tėvystės ar vaiko priežiūros išmoka apskaičiuojama pagal faktinį asmens kompensuojamąjį uždarbį, apskaičiuotą teisės į atitinkamą ankstesnę (pirmesnę) motinystės, tėvystės ar vaiko priežiūros išmoką dieną. Apskaičiuojant tėvystės ar vaiko priežiūros išmoką, taikomas šio straipsnio 5 dalyje nurodytas maksimalus kompensuojamojo uždarbio dydis.
 Straipsnio dalies pakeitimai:
@@ -109,7 +111,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 
-5. Maksimalus kompensuojamasis uždarbis ligos, profesinės reabilitacijos, tėvystės ir vaiko priežiūros išmokoms apskaičiuoti negali viršyti dviejų šalies vidutinių mėnesinių darbo užmokesčių, galiojusių užpraeitą ketvirtį iki nedarbingumo atsiradimo mėnesio, profesinės reabilitacijos programos pradžios mėnesio ar teisės gauti tėvystės ar vaiko priežiūros išmoką atsiradimo dienos, dydžio. Kompensuojamasis uždarbis motinystės išmokoms apskaičiuojamas pagal šio straipsnio 2 ir 3 dalis.
+5. Maksimalus kompensuojamasis uždarbis ligos, profesinės reabilitacijos, tėvystės ir vaiko priežiūros išmokoms apskaičiuoti negali viršyti dviejų šalies vidutinių mėnesinių darbo užmokesčių, galiojusių užpraeitą ketvirtį iki nedarbingumo atsiradimo mėnesio, profesinės reabilitacijos programos pradžios mėnesio ar teisės gauti tėvystės ar vaiko priežiūros išmoką atsiradimo dienos, dydžio. Kompensuojamasis uždarbis motinystės išmokoms apskaičiuoti negali viršyti atitinkamų kalendorinių metų socialinio draudimo įmokų bazės, galiojančios laikotarpiu, už kurį skaičiuojamas kompensuojamasis uždarbis. Kai kompensuojamasis uždarbis motinystės išmokos dydžiui nustatyti apskaičiuojamas pagal draudžiamąsias pajamas, turėtas keliose darbovietėse, atitinkamų kalendorinių metų socialinio draudimo įmokų bazė taikoma kiekvienoje darbovietėje turėtoms pajamoms atskirai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1827](../../pakeitimai/2018/XIII-1338--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21847
 
 6. Vidutinis mėnesinis kompensuojamasis uždarbis išmokoms apskaičiuoti nustatomas Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka.
 
@@ -233,19 +237,24 @@ Straipsnio dalies pakeitimai:
 
 14 straipsnis. Ligos išmokos dydis
 
-1. Ligos išmoka, kurią moka darbdavys dvi pirmąsias kalendorines nedarbingumo dienas, negali būti mažesnė negu 80 procentų ir didesnė negu 100 procentų išmokos gavėjo vidutinio darbo užmokesčio, apskaičiuoto Vyriausybės nustatyta tvarka.
+1. Ligos išmoka, kurią moka darbdavys dvi pirmąsias kalendorines nedarbingumo dienas, negali būti mažesnė negu 62,06 procento ir didesnė negu 100 procentų išmokos gavėjo vidutinio darbo užmokesčio, apskaičiuoto Vyriausybės nustatyta tvarka.
 
-2. Ligos išmoka, mokama iš Valstybinio socialinio draudimo fondo lėšų, yra lygi 80 procentų išmokos gavėjo kompensuojamojo uždarbio dydžio.
+2. Ligos išmoka, mokama iš Valstybinio socialinio draudimo fondo lėšų, yra lygi 62,06 procento išmokos gavėjo kompensuojamojo uždarbio dydžio.
 
-3. Ligos išmoka, tapus laikinai nedarbingam dėl audinių, ląstelių ar organų paėmimo transplantacijai donorystės tikslu, mokama 100 procentų išmokos gavėjo kompensuojamojo uždarbio.
+3. Ligos išmoka, tapus laikinai nedarbingam dėl audinių, ląstelių ar organų paėmimo transplantacijai donorystės tikslu, mokama 77,58 procento išmokos gavėjo kompensuojamojo uždarbio.
 
-4. Ligos išmoka sergančiam šeimos nariui slaugyti arba vaikui prižiūrėti, mokama iš Valstybinio socialinio draudimo fondo lėšų, yra lygi 85 procentams išmokos gavėjo kompensuojamojo uždarbio dydžio.
+4. Ligos išmoka sergančiam šeimos nariui slaugyti arba vaikui prižiūrėti, mokama iš Valstybinio socialinio draudimo fondo lėšų, yra lygi 65,94 procento išmokos gavėjo kompensuojamojo uždarbio dydžio.
 
-5. Ligos išmoka, mokama iš Valstybinio socialinio draudimo fondo lėšų, per mėnesį negali būti mažesnė negu 15 procentų šalies vidutinio mėnesinio darbo užmokesčio, galiojusio užpraeitą ketvirtį iki laikinojo nedarbingumo nustatymo mėnesio.
+5. Ligos išmoka, mokama iš Valstybinio socialinio draudimo fondo lėšų, per mėnesį negali būti mažesnė negu 11,64 procento šalies vidutinio mėnesinio darbo užmokesčio, galiojusio užpraeitą ketvirtį iki laikinojo nedarbingumo nustatymo mėnesio.
+
+6. Ūkininkams ir jų partneriams, šeimynos dalyviams, individualiųjų įmonių savininkams, mažųjų bendrijų nariams ir ūkinių bendrijų tikriesiems nariams, įgijusiems teisę gauti ligos išmoką, ligos išmoka mokama neatsižvelgiant į pajamas. Mokant ligos išmoką, neatsižvelgiama į meno kūrėjo statusą turinčio asmens draudimo valstybės lėšomis sumas.
+
+7. Kai ligos išmokos gavimo laikotarpiu apdraustajam asmeniui išmokamos su darbo santykiais susijusios kompensacinio ar skatinamojo pobūdžio vienkartinės išmokos, ligos išmoka mokama neatsižvelgiant į tai, kad nuo šių išmokų mokamos valstybinio socialinio draudimo įmokos.
 
 8. Ligos išmoka apskaičiuojama ir mokama Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
+
+Straipsnio pakeitimai:
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
 15 straipsnis. Sąlygos, kuriomis ligos išmoka nemokama
 
@@ -317,7 +326,9 @@ Papildyta straipsnio dalimi:
 
 18 straipsnis. Motinystės išmokos nėštumo ir gimdymo atostogų laikotarpiu dydis
 
-1. Motinystės išmoka nėštumo ir gimdymo atostogų laikotarpiu mokama 100 procentų išmokos gavėjo kompensuojamojo uždarbio dydžio.
+1. Motinystės išmoka nėštumo ir gimdymo atostogų laikotarpiu mokama 77,58 procento išmokos gavėjo kompensuojamojo uždarbio dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
 2. Motinystės išmoka per mėnesį negali būti mažesnė už 6 bazinės socialinės išmokos, kurios dydį Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą ketvirtį iki teisės gauti motinystės išmoką atsiradimo dienos.
 Straipsnio dalies pakeitimai:
@@ -364,7 +375,9 @@ Straipsnio pakeitimai:
 
 21 straipsnis. Tėvystės išmokos dydis
 
-1. Tėvystės išmoka mokama 100 procentų išmokos gavėjo kompensuojamojo uždarbio dydžio.
+1. Tėvystės išmoka mokama 77,58 procento išmokos gavėjo kompensuojamojo uždarbio dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
 2. Tėvystės išmoka per mėnesį negali būti mažesnė už 6 bazinės socialinės išmokos, kurios dydį Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą ketvirtį iki teisės gauti tėvystės išmoką atsiradimo dienos.
 Straipsnio dalies pakeitimai:
@@ -401,7 +414,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-832](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20051
 
-3. Jeigu apdraustasis asmuo, gaunantis vaiko priežiūros išmoką, įgyja teisę gauti motinystės išmoką dėl kito vaiko gimimo, globos ar įvaikinimo, jam mokamos abi šios išmokos, tačiau bendra išmokų suma negali būti didesnė kaip 100 procentų išmokos gavėjo palankesnio kompensuojamojo uždarbio dydžio, pagal kurį yra apskaičiuota motinystės išmoka arba vaiko priežiūros išmoka. Jeigu apdraustasis asmuo, gaunantis vaiko priežiūros išmoką, įgyja teisę gauti vaiko priežiūros išmoką dėl kito vaiko gimimo, globos ar įvaikinimo, jam mokamos abi šios išmokos, tačiau bendra išmokų suma negali būti didesnė kaip 100 procentų išmokos gavėjo palankesnio kompensuojamojo uždarbio dydžio, pagal kurį yra apskaičiuota vaiko priežiūros išmoka. Vaiko priežiūros išmokos mokamos neatsižvelgiant į tai, kurio vaiko priežiūrai suteiktos vaiko priežiūros atostogos.
+3. Jeigu apdraustasis asmuo, gaunantis vaiko priežiūros išmoką, įgyja teisę gauti motinystės išmoką dėl kito vaiko gimimo, globos ar įvaikinimo, jam mokamos abi šios išmokos, tačiau bendra išmokų suma negali būti didesnė kaip 77,58 procento išmokos gavėjo palankesnio kompensuojamojo uždarbio dydžio, pagal kurį yra apskaičiuota motinystės išmoka arba vaiko priežiūros išmoka. Jeigu apdraustasis asmuo, gaunantis vaiko priežiūros išmoką, įgyja teisę gauti vaiko priežiūros išmoką dėl kito vaiko gimimo, globos ar įvaikinimo, jam mokamos abi šios išmokos, tačiau bendra išmokų suma negali būti didesnė kaip 77,58 procento išmokos gavėjo palankesnio kompensuojamojo uždarbio dydžio, pagal kurį yra apskaičiuota vaiko priežiūros išmoka. Vaiko priežiūros išmokos mokamos neatsižvelgiant į tai, kurio vaiko priežiūrai suteiktos vaiko priežiūros atostogos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-832](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20051
 
@@ -444,16 +459,19 @@ Straipsnio dalies pakeitimai:
 
 24 straipsnis. Vaiko priežiūros išmokos dydis
 
-1. Vaiko priežiūros išmokos dydis iki vaikui sueis vieni metai yra 100 procentų išmokos gavėjo kompensuojamojo uždarbio dydžio, jeigu apdraustasis pasirenka gauti šią išmoką, kol vaikui sueis vieni metai. Jeigu apdraustasis pasirenka gauti vaiko priežiūros išmoką, kol vaikui sueis 2 metai, šios išmokos dydis iki vaikui sueis vieni metai yra 70 procentų, o iki vaikui sueis 2 metai – 40 procentų išmokos gavėjo kompensuojamojo uždarbio dydžio.
+1. Vaiko priežiūros išmokos dydis iki vaikui sueis vieni metai yra 77,58 procento išmokos gavėjo kompensuojamojo uždarbio dydžio, jeigu apdraustasis pasirenka gauti šią išmoką, kol vaikui sueis vieni metai. Jeigu apdraustasis pasirenka gauti vaiko priežiūros išmoką, kol vaikui sueis 2 metai, šios išmokos dydis iki vaikui sueis vieni metai yra 54,31 procento, o iki vaikui sueis 2 metai – 31,03 procento išmokos gavėjo kompensuojamojo uždarbio dydžio.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-138](../../pakeitimai/2016/XII-2501.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29842
 [Nr. XIII-245](../../pakeitimai/2017/XIII-245.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05916
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
 2. Vaiko priežiūros išmoka per mėnesį negali būti mažesnė už 6 bazinės socialinės išmokos, kurios dydį Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą ketvirtį iki teisės gauti vaiko priežiūros išmoką atsiradimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 
-3. Jeigu apdraustajam asmeniui gimsta du ir daugiau vaikų ar apdraustasis asmuo įvaikina arba globoja du ir daugiau vaikų ir jam yra suteiktos šių vaikų priežiūros atostogos, išskyrus atvejus, numatytus šio įstatymo 22 straipsnio 1 dalies 2 punkte, vaiko priežiūros išmoka (šio straipsnio 1 ir 2 dalys) didinama atsižvelgiant į vienu metu gimusių ar įvaikintų arba globojamų vaikų skaičių, tačiau mokama bendra išmokų suma negali būti didesnė kaip 100 procentų išmokos gavėjo kompensuojamojo uždarbio dydžio.
+3. Jeigu apdraustajam asmeniui gimsta du ir daugiau vaikų ar apdraustasis asmuo įvaikina arba globoja du ir daugiau vaikų ir jam yra suteiktos šių vaikų priežiūros atostogos, išskyrus atvejus, numatytus šio įstatymo 22 straipsnio 1 dalies 2 punkte, vaiko priežiūros išmoka (šio straipsnio 1 ir 2 dalys) didinama atsižvelgiant į vienu metu gimusių ar įvaikintų arba globojamų vaikų skaičių, tačiau mokama bendra išmokų suma negali būti didesnė kaip 77,58 procento išmokos gavėjo kompensuojamojo uždarbio dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
 4. Jeigu apdraustasis asmuo, kuriam yra paskirta vaiko priežiūros išmoka, pirmaisiais vaiko auginimo metais (iki vaikui sueis vieni metai) turi pajamų, nuo kurių skaičiuojamos motinystės socialinio draudimo įmokos, ar iš pirmaisiais vaiko auginimo metais (iki vaikui sueis vieni metai) vykdytos darbinės veiklos gautų pajamų, kurios pagal šį įstatymą nėra draudžiamosios pajamos, ar gauna šio įstatymo nustatytas ligos (įskaitant darbdavio mokamas dvi pirmąsias ligos dienas) ar profesinės reabilitacijos išmokas, ligos dėl nelaimingo atsitikimo darbe arba profesinės ligos išmokas, mokamas vadovaujantis Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymu, ir jų dydis mažesnis už vaiko priežiūros išmoką (bendrą šių išmokų sumą), jam mokamas vaiko priežiūros išmokos (bendros šių išmokų sumos) ir jo atitinkamą mėnesį turėtų pajamų ir (ar) išmokų skirtumas Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka. Jeigu šių pajamų ir (ar) išmokų dydis yra didesnis už vaiko priežiūros išmoką arba jai lygus, vaiko priežiūros išmoka nemokama. Mokant vaiko priežiūros išmoką, į draudžiamąsias pajamas neįtraukiamos vaiko priežiūros išmokos mokėjimo metu gautos draudžiamosios pajamos už darbą, atliktą iki pirmosios vaiko priežiūros atostogų dienos. Antraisiais vaiko auginimo metais (iki vaikui sueis 2 metai) vaiko priežiūros išmoka mokama nepriklausomai nuo tuo metu gautų pajamų ir (ar) išmokų. Asmenys, gaunantys pajamų tik iš sporto, atlikėjo veiklos, pagal autorines sutartis arba iš individualios veiklos, laikomi turinčiais draudžiamųjų pajamų visą mėnesį, jeigu motinystės socialinio draudimo įmokos sumokėtos nuo pajamų sumos, ne mažesnės negu minimalioji mėnesinė alga. Tuo atveju, kai motinystės socialinio draudimo įmokos sumokėtos nuo mažesnės negu minimalioji mėnesinė alga sumos, šių asmenų draudžiamųjų pajamų turėjimo laikotarpis laikomas proporcingai mažesniu. Ūkininkams ir jų partneriams, šeimynos dalyviams, individualių įmonių savininkams, mažųjų bendrijų nariams ir ūkinių bendrijų tikriesiems nariams, įgijusiems teisę gauti vaiko priežiūros išmoką, vaiko priežiūros išmoka mokama neatsižvelgiant į pajamas. Mokant vaiko priežiūros išmoką, neatsižvelgiama į meno kūrėjo statusą turinčio asmens draudimo valstybės lėšomis sumas.
 Straipsnio dalies pakeitimai:
@@ -509,7 +527,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 27 straipsnis. Profesinės reabilitacijos išmokos dydis
 
-1. Profesinės reabilitacijos išmoka, mokama pagal šį įstatymą, lygi 85 procentams išmokos gavėjo kompensuojamojo uždarbio.
+1. Profesinės reabilitacijos išmoka, mokama pagal šį įstatymą, lygi 65,94 procento išmokos gavėjo kompensuojamojo uždarbio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
 2. Profesinės reabilitacijos išmoka per mėnesį negali būti mažesnė kaip profesinės reabilitacijos programos pradžioje galiojusių dviejų valstybinių socialinio draudimo bazinių pensijų suma.
 
@@ -867,3 +887,8 @@ Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-1
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT23-N13/2018](../../pakeitimai/2018/XIII-1338.md), 2018-12-19, paskelbta TAR 2018-12-19, i. k. 2018-20843
 Dėl Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo 16 straipsnio nuostatų atitikties Lietuvos Respublikos Konstitucijai
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1827](../../pakeitimai/2018/XIII-1338--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21847
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 6 straipsnio pakeitimo įstatymas
