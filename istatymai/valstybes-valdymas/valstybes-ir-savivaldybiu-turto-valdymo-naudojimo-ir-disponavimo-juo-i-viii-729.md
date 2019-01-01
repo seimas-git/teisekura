@@ -718,7 +718,9 @@ Straipsnio pakeitimai:
 
 1. Valstybės turto apskaitą, valdymą, naudojimą ir disponavimą juo kontroliuoja valstybės institucijos, valstybės įmonės, įstaigos ar organizacijos vidaus audito tarnyba (vidaus auditoriai) ir Lietuvos Respublikos valstybės kontrolė (toliau – Valstybės kontrolė).
 
-2. Savivaldybės turto apskaitą, valdymą, naudojimą ir disponavimą juo kontroliuoja savivaldybės kontrolierius (Kontrolieriaus tarnyba) ir Valstybės kontrolė.
+2. Savivaldybės turto apskaitą, valdymą, naudojimą ir disponavimą juo kontroliuoja savivaldybės kontrolės ir audito tarnyba ir Valstybės kontrolė.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1636](../../pakeitimai/2018/XIII-1554.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18926
 
 KETVIRTASIS SKIRSNIS
 NEREIKALINGO ARBA NETINKAMO (NEGALIMO) NAUDOTI VALSTYBĖS IR SAVIVALDYBIŲ TURTO PERLEIDIMAS IR NURAŠYMAS
