@@ -151,7 +151,9 @@ VALSTYBĖS KONTROLĖS IR PAREIGŪNŲ KOMPETENCIJA
 
 4. Valstybės kontrolė Lietuvos Respublikos tarptautinių sutarčių, kitų teisės aktų nustatyta tvarka atlieka Lietuvos Respublikoje gaunamos Europos Sąjungos finansinės paramos auditus ir teikia atitinkamoms institucijoms šių auditų dokumentus.
 
-5. Valstybės kontrolė rengia savivaldybių kontrolieriams (savivaldybių kontrolės ir audito tarnyboms) audito metodikas ir valstybės kontrolieriaus nustatyta tvarka atlieka savivaldybių kontrolierių (savivaldybių kontrolės ir audito tarnybų) atliekamo audito išorinę peržiūrą.
+5. Valstybės kontrolė rengia savivaldybių kontrolės ir audito tarnyboms audito metodikas ir valstybės kontrolieriaus nustatyta tvarka atlieka savivaldybių kontrolės ir audito tarnybų atliekamo audito išorinę peržiūrą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1638](../../pakeitimai/2018/XIII-1638.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18928
 
 6. Valstybės kontrolė, vykdydama Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme nustatytas biudžeto politikos kontrolės institucijos funkcijas, teikia Seimui:
 
@@ -637,7 +639,7 @@ Valstybės kontrolės pareigūnai draudžiami valstybiniu socialiniu draudimu Va
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                        ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -780,3 +782,8 @@ Lietuvos Respublikos valstybės kontrolės įstatymo Nr. I-907 2, 4, 6, 9 ir 23 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1588](../../pakeitimai/2015/XII-1588.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05703
 Lietuvos Respublikos valstybės kontrolės įstatymo Nr. I-907 39 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1638](../../pakeitimai/2018/XIII-1638.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18928
+Lietuvos Respublikos valstybės kontrolės įstatymo Nr. I-907 9 straipsnio pakeitimo įstatymas
