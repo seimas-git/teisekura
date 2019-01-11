@@ -126,9 +126,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
-182. Pažeidžiamas asmuo – asmuo, turintis specialiųjų poreikių (pavyzdžiui, nepilnametis, neįgalusis, vyresnis negu 75 metų asmuo, nėščia moteris, vieniši tėvas ar motina, auginantys nepilnamečių vaikų, psichikos sutrikimų turintis asmuo, prekybos žmonėmis auka arba asmuo, kuris buvo kankintas, išprievartautas ar patyrė kitokį sunkų psichologinį, fizinį ar seksualinį smurtą).
+182. Pažeidžiamas asmuo – asmuo, turintis specialiųjų poreikių (pavyzdžiui, nepilnametis, neįgalusis, vyresnis negu 75 metų asmuo, nėščia moteris, vieniši tėvas ar motina, auginantys nepilnamečių vaikų, psichikos ir elgesio sutrikimų turintis asmuo, prekybos žmonėmis auka arba asmuo, kuris buvo kankintas, išprievartautas ar patyrė kitokį sunkų psichologinį, fizinį ar seksualinį smurtą).
 Straipsnio dalies pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
+[Nr. XIII-1921](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00854
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
@@ -1700,7 +1701,9 @@ Straipsnio dalies pakeitimai:
 
 7. Šeimos nariams, atvykstantiems gyventi kartu su užsieniečiu, nurodytu šio straipsnio 1 dalies 1 ir 2 punktuose, ir kartu gyvenantiems, išduodamas leidimas nuolat gyventi.
 
-8. Asmenims, kuriems sukako 75 metai, asmenims, kuriems nustatytas 0–25 procentų darbingumo lygis (iki 2007 m. birželio 30 d. – I grupės invalidai), ir asmenims, kuriems teisės aktų nustatyta tvarka yra nustatytas specialiųjų poreikių lygis, taip pat sunkiomis chroninėmis psichikos ligomis sergantiems asmenims ir užsieniečiams, kurių anksčiau turėtas leidimas nuolat gyventi buvo panaikintas šio Įstatymo 54 straipsnio 1 dalies 3 ar 4 punkte nustatytais pagrindais, šio Įstatymo 53 straipsnio 6 dalies reikalavimai netaikomi.
+8. Asmenims, kuriems sukako 75 metai, asmenims, kuriems nustatytas 0–25 procentų darbingumo lygis (iki 2007 m. birželio 30 d. – I grupės invalidai), ir asmenims, kuriems teisės aktų nustatyta tvarka yra nustatyti specialieji poreikiai, taip pat sunkių lėtinių psichikos ir elgesio sutrikimų turintiems asmenims ir užsieniečiams, kurių anksčiau turėtas leidimas nuolat gyventi buvo panaikintas šio Įstatymo 54 straipsnio 1 dalies 3 ar 4 punkte nustatytais pagrindais, šio Įstatymo 53 straipsnio 6 dalies reikalavimai netaikomi.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1921](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00854
 
 9. Leidimą nuolat gyventi išduodant užsieniečiui šio straipsnio 1 dalies 8 punkte nustatytu pagrindu, į pragyventą Lietuvos Respublikoje laikotarpį įskaičiuojama tik pusė laiko, pragyvento Lietuvos Respublikoje turint leidimą laikinai gyventi, išduotą vadovaujantis šio Įstatymo 40 straipsnio 1 dalies 6 punkto ir 46 straipsnio nuostatomis. Ši nuostata netaikoma užsieniečiui, kuris Lietuvos Respublikoje baigė studijas ir įgijo aukštojo mokslo kvalifikaciją.
 Straipsnio dalies pakeitimai:
