@@ -408,7 +408,9 @@ LIETUVOS RESPUBLIKOS TEISMŲ SPRENDIMŲ DĖL LAISVĖS ATĖMIMO BAUSMĖS PERDAVIM
 
 1) teismas pagrįstai mano, kad bausmės vykdymo perdavimas jo pilietybės valstybei sudarys palankesnes sąlygas nuteistojo socialinei reabilitacijai;
 
-2) šio asmens gyvenamoji vieta yra jo pilietybės valstybėje arba Lietuvos Respublikos teismas, Migracijos departamentas prie Vidaus reikalų ministerijos, policija ar Valstybės sienos apsaugos tarnyba prie Vidaus reikalų ministerijos yra priėmę sprendimą, kuriuo remiantis bausmę atlikęs asmuo bus įpareigotas išvykti, išsiųstas arba grąžintas į jo pilietybės valstybę.
+2) šio asmens gyvenamoji vieta yra jo pilietybės valstybėje arba Migracijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos ar Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos yra priėmę sprendimą, kuriuo remiantis bausmę atlikęs asmuo bus įpareigotas išvykti arba išsiųstas į jo pilietybės valstybę.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1903](../../pakeitimai/2019/XIII-1903.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00887
 
 3. Šio straipsnio 1 dalyje nurodytas Lietuvos Respublikos teismo sprendimas dėl laisvės atėmimo bausmės kitos Europos Sąjungos valstybės narės piliečiui ar kitam asmeniui, turinčiam gyvenamąją vietą ar kitų glaudžių sąsajų su šia valstybe, taip pat gali būti perduodamas vykdyti šios valstybės kompetentingai institucijai, kai yra visos šios sąlygos:
 
@@ -1536,3 +1538,8 @@ Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių spren
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
 Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ Nr. XII-1322 pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1903](../../pakeitimai/2019/XIII-1903.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00887
+Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ Nr. XII-1322 18 straipsnio pakeitimo įstatymas
