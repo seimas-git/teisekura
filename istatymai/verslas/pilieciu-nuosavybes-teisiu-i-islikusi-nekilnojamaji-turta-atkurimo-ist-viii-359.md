@@ -499,9 +499,11 @@ Straipsnio dalies naikinimas:
 
 3. Pilietis, pateikęs prašymą atkurti nuosavybės teises į išlikusį nekilnojamąjį turtą atlyginant už jį vertybiniais popieriais, iki 2013 m. liepos 1 d. turi teisę pakeisti valią dėl būdo, kuriuo atkuriamos nuosavybės teisės į išlikusį nekilnojamąjį turtą. Jeigu sprendimas atkurti nuosavybės teises į išlikusį nekilnojamąjį turtą atlyginant už jį vertybiniais popieriais jau priimtas, piliečio prašymu institucija, nagrinėjanti piliečių prašymus atkurti nuosavybės teises į išlikusį nekilnojamąjį turtą, į kurį piliečiui atkurtos nuosavybės teisės, jį pakeičia administracine tvarka. Prašymą dėl priimtų sprendimų pakeitimo piliečiai turi pateikti iki 2013 m. liepos 1 d.
 
-4. Piliečiai, pateikę prašymus atkurti nuosavybės teises į žemę, esančią miestams priskirtose teritorijose, įskaitant žemę, esančią miestams priskirtose teritorijose po 1995 m. birželio 1 d., iki 2015 m. kovo 1 d. gali pakeisti savo valią dėl atlyginimo būdo ir prašyti už valstybės išperkamą žemę arba jos dalį, už kurią nėra atlyginta, atlyginti lygiaverčiu miško plotu iš laisvos valstybinės žemės fonde esančių valstybinių miškų, rezervuotų nuosavybės teisėms atkurti, kaimo vietovėje, jeigu sprendimas dėl nuosavybės teisių atkūrimo nepriimtas arba priimtas, bet iki prašymo pakeisti valią dėl atlyginimo būdo pateikimo dienos neįvykdytas arba iš dalies įvykdytas. Institucija, nagrinėjanti piliečių prašymus atkurti nuosavybės teises į išlikusį nekilnojamąjį turtą, į kurį piliečiui atkurtos nuosavybės teisės, priimtą ir neįvykdytą arba iš dalies įvykdytą sprendimą dėl nuosavybės teisių atkūrimo pakeičia administracine tvarka.
+4. Piliečiai, pateikę prašymus atkurti nuosavybės teises į žemę, esančią miestams priskirtose teritorijose, įskaitant žemę, esančią miestams priskirtose teritorijose po 1995 m. birželio 1 d., iki 2019 m. birželio 1 d. gali pakeisti savo valią dėl atlyginimo būdo ir prašyti už valstybės išperkamą žemę arba jos dalį, už kurią nėra atlyginta, atlyginti lygiaverčiu miško plotu iš laisvos valstybinės žemės fonde esančių valstybinių miškų, rezervuotų nuosavybės teisėms atkurti, kaimo vietovėje, jeigu sprendimas dėl nuosavybės teisių atkūrimo nepriimtas arba priimtas, bet iki prašymo pakeisti valią dėl atlyginimo būdo pateikimo dienos neįvykdytas arba iš dalies įvykdytas. Institucija, nagrinėjanti piliečių prašymus atkurti nuosavybės teises į išlikusį nekilnojamąjį turtą, į kurį piliečiui atkurtos nuosavybės teisės, priimtą ir neįvykdytą arba iš dalies įvykdytą sprendimą dėl nuosavybės teisių atkūrimo pakeičia administracine tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XII-1150](../../pakeitimai/2014/XII-1150.md), 2014-09-25, paskelbta TAR 2014-10-08, i. k. 2014-13859
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1925](../../pakeitimai/2019/XIII-1925.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00888
 
 5. Tuo atveju, kai šio įstatymo nustatytais terminais piliečiai nepareiškė valios dėl būdo, kuriuo atkuriamos nuosavybės teisės į nekilnojamąjį turtą ar atlyginama už valstybės išperkamą turtą, arba nepareiškė valios dėl atlyginimo būdo pakeitimo, kai prašyme nurodytas nuosavybės teisių atkūrimo būdas nenumatytas šiame įstatyme, ar nurodytuoju būdu nėra galimybių atkurti nuosavybės teisių ir (ar) atlyginti už nekilnojamąjį turtą, nuosavybės teisės šiems piliečiams atkuriamos atlyginant pinigais.
 Straipsnio dalies numeracijos pakeitimas:
@@ -741,3 +743,8 @@ Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąj�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1610](../../pakeitimai/2018/XIII-1610.md), 2018-11-08, paskelbta TAR 2018-11-19, i. k. 2018-18614
 Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymo Nr. VIII-359 10 ir 21 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1925](../../pakeitimai/2019/XIII-1925.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00888
+Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymo Nr. VIII-359 21 straipsnio pakeitimo įstatymas
