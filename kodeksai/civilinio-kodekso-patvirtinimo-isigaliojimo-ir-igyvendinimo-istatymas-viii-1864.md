@@ -1834,7 +1834,9 @@ Straipsnio pakeitimai:
 
 4. Komisija sudaroma iš penkių narių savivaldybės tarybos sprendimu. Kai sprendžiama dėl vienos Komisijos sudarymo kelioms savivaldybėms, šį sprendimą turi patvirtinti kiekvienos iš savivaldybių, kurioje veiks Komisija, taryba. Jei du iš penkių Komisijos narių nusprendžia, kad yra tikslinga kreiptis į sprendimą pripažinti asmenį neveiksniu tam tikroje srityje priėmusį teismą dėl teismo sprendimo peržiūrėjimo, laikoma, kad yra priimtas Komisijos sprendimas kreiptis į teismą. Komisijos priimti sprendimai neturi įtakos šio kodekso 2.10 straipsnio 4 dalyje nurodytų asmenų arba neveiksniu tam tikroje srityje pripažinto asmens teisei kreiptis į teismą dėl neveiksnaus asmens pripažinimo veiksniu.
 
-5. Komisijos narių darbo apmokėjimo tvarką nustato Vyriausybė.
+5. Komisijos narių darbas Komisijoje apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1742](../pakeitimai/2019/XIII-1742.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20715
 
 Papildyta straipsniu:
 [Nr. XII-1566](../pakeitimai/2015/XII-1566.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05573
@@ -8584,6 +8586,14 @@ Straipsnio pakeitimai:
 
 2. Sąlygine hipoteka gali būti įkeičiamas būsimas nekilnojamasis daiktas, kuris bus sukurtas ateityje arba kurio savininku įkaito davėjas taps ateityje. Ši sąlyginė hipoteka įsigalioja nuo to momento, kai hipotekos objektu esantis daiktas įregistruojamas nekilnojamojo turto registre kaip įkaito davėjo nuosavybė.
 
+3. Sąlygine hipoteka gali būti įkeičiamas nekilnojamasis daiktas, kurį siekiama įsigyti nuosavybės teise Civilinio proceso kodekso VI dalyje nustatyta tvarka. Ši sąlyginė hipoteka įsigalioja nuo to momento, kai Civilinio proceso kodekso VI dalyje nustatyta tvarka įsigijęs nekilnojamąjį daiktą asmuo tampa šio daikto savininku.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1933](../pakeitimai/2019/XIII-1742.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00891
+
+4. Duomenys apie sąlyginės hipotekos sąlygos, su kuria siejamas hipotekos galiojimas, atsiradimą ar pabaigą pateikiami Hipotekos registrui Hipotekos registro nuostatuose nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1933](../pakeitimai/2019/XIII-1742.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00891
+
 Straipsnio pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
 
@@ -8796,7 +8806,9 @@ Hipotekos PABAIGA
 
 4.197 straipsnis. Hipotekos pabaigos pagrindai
 
-1. Priverstinis įkeisto daikto realizavimas hipotekos kreditoriaus prašymu išlaisvina jį nuo visų hipotekų.
+1. Priverstinis įkeisto daikto realizavimas hipotekos kreditoriaus prašymu išlaisvina jį nuo visų galiojančių hipotekų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1933](../pakeitimai/2019/XIII-1742.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00891
 
 2. Hipoteka pasibaigia, kai:
 
@@ -8818,7 +8830,9 @@ Hipotekos PABAIGA
 
 6. Sąžiningo hipotekos kreditoriaus teisė lieka galioti net ir tuo atveju, kai hipotekos sandoris pripažįstamas negaliojančiu tokiu pagrindu, už kurį hipotekos kreditorius neatsako. Kai hipotekos sandoris įstatymų nustatyta tvarka pripažintas negaliojančiu ir nėra būtinybės ginti sąžiningo hipotekos kreditoriaus, Hipotekos registre įregistruota hipoteka baigiama ir išregistruojama iš Hipotekos registro pateikus įsiteisėjusį teismo sprendimą dėl hipotekos sandorio pripažinimo negaliojančiu.
 
-7. Pasibaigusi hipoteka išregistruojama iš Hipotekos registro. Hipotekos kreditoriaus, skolininko arba turto savininko prašymas dėl hipotekos pabaigos pateikiamas notarui, o šis duomenis apie hipotekos pabaigą perduoda Hipotekos registrui.
+7. Pasibaigusi hipoteka išregistruojama iš Hipotekos registro. Hipotekos kreditoriaus, skolininko arba turto savininko prašymas dėl hipotekos pabaigos pateikiamas notarui, o šis duomenis apie hipotekos pabaigą perduoda Hipotekos registrui. Sąlyginė hipoteka, sudaryta siekiant įsigyti nuosavybės teise nekilnojamąjį daiktą Civilinio proceso kodekso VI dalyje nustatyta tvarka, išregistruojama iš Hipotekos registro pagal antstolio pranešimą, kad sąlyginę hipoteką sudaręs asmuo netapo šio turto savininku.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1933](../pakeitimai/2019/XIII-1742.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00891
 
 Straipsnio pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
@@ -20220,3 +20234,13 @@ Lietuvos Respublikos civilinio kodekso 1.84, 1.85, 2.10, 2.11, 2.26, 3.14, 3.210
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2039](../pakeitimai/2019/XIII-1923.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06551
 Lietuvos Respublikos civilinio kodekso 3.254-1 straipsnio pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1742](../pakeitimai/2019/XIII-1742.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20715
+Lietuvos Respublikos civilinio kodekso 2.10-1 straipsnio pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1933](../pakeitimai/2019/XIII-1742.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00891
+Lietuvos Respublikos civilinio kodekso 4.184 ir 4.197 straipsnių pakeitimo įstatymas
