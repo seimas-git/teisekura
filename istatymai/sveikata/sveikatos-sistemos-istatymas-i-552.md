@@ -184,7 +184,9 @@ Straipsnio punkto pakeitimai:
 
 20) neįgaliųjų medicininės ir socialinės reabilitacijos organizavimo teisinius pagrindus;
 
-21) odontologinės priežiūros, narkologinės priežiūros sąlygas, jų organizavimo bei valdymo teisinius pagrindus;
+21) odontologinės priežiūros sąlygas, jos organizavimo bei valdymo teisinius pagrindus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1908](../../pakeitimai/2019/XIII-1908.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00840
 
 22) biomedicininių tyrimų etikos reikalavimus, jų laikymosi kontrolės tvarką bei atsakomybę už biomedicininių tyrimų etikos reikalavimų pažeidimus;
 
@@ -605,13 +607,21 @@ Teismo medicinos ekspertizė atliekama pagal ikiteisminio tyrimo teisėjo ar tei
 Straipsnio pakeitimai:
 [Nr. IX-1472](../../pakeitimai/2003/IX-1472.md), 2003-04-03, Žin., 2003, Nr. 38-1717 (2003-04-24)
 
-29 straipsnis. Teismo psichiatrijos ekspertizė
+29 straipsnis. Teismo psichiatrijos ir teismo psichologijos ekspertizės
 
-Teismo psichiatrijos ekspertizė atliekama pagal ikiteisminio tyrimo teisėjo ar teismo nutartį. Ekspertizes atlieka Valstybinė teismo psichiatrijos tarnyba prie Sveikatos apsaugos ministerijos, taip pat kiti asmenys, turintys teismo psichiatro eksperto kvalifikaciją, įrašyti į Lietuvos Respublikos teismo ekspertų sąrašą. Stacionarinę teismo psichiatrijos ekspertizę atlieka tik Valstybinė teismo psichiatrijos tarnyba prie Sveikatos apsaugos ministerijos. Teismo psichiatrijos ekspertizės organizavimo ir atlikimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+1. Teismo psichiatrijos ir teismo psichologijos ekspertizės atliekamos pagal ikiteisminio tyrimo teisėjo ar teismo nutartį. Stacionarines ekspertizes atlieka Valstybinė teismo psichiatrijos tarnyba prie Sveikatos apsaugos ministerijos. Ambulatorines ekspertizes atlieka Valstybinė teismo psichiatrijos tarnyba prie Sveikatos apsaugos ministerijos ir kiti asmenys, turintys teismo psichiatro eksperto ar teismo psichologo eksperto kvalifikaciją ir įrašyti į Lietuvos Respublikos teismo ekspertų sąrašą. Teismo psichiatrijos ir teismo psichologijos ekspertizių organizavimo ir atlikimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
+2. Stacionarinių teismo psichiatrijos ir teismo psichologijos ekspertizių atlikimo metu ūmiai sutrikus paciento psichikos būklei teismo psichiatrijos ir teismo psichologijos ekspertizės atlikimas sustabdomas:
+
+1) jeigu pacientui Lietuvos Respublikos baudžiamojo kodekso nustatyta tvarka taikomos priverčiamosios medicinos priemonės, – iki tol, kol jos bus baigtos taikyti;
+
+2) šios dalies 1 punkte nenurodytais atvejais – iki tol, kol pacientui bus baigtos teikti asmens psichikos sveikatos priežiūros paslaugos, reikalingos dėl ūmaus paciento psichikos būklės sutrikimo.
 Straipsnio pakeitimai:
 [Nr. IX-1472](../../pakeitimai/2003/IX-1472.md), 2003-04-03, Žin., 2003, Nr. 38-1717 (2003-04-24)
 [Nr. XI-2360](../../pakeitimai/2012/XI-2360.md), 2012-11-06, Žin., 2012, Nr. 133-6758 (2012-11-17)
+
+Straipsnio pakeitimai:
+[Nr. XIII-1908](../../pakeitimai/2019/XIII-1908.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00840
 
 30 straipsnis. Patologoanatominė ekspertizė
 
@@ -955,7 +965,9 @@ PRIEŽIŪRA IR JOS TEIKIMO TVARKA
 
 6) asmenų, sergančių ligomis, kurių sąrašą tvirtina Sveikatos apsaugos ministerija, galūnių, sąnarių, kitų organų protezavimas;
 
-7) asmenų, sergančių tuberkulioze, lytiniu keliu plintančiomis ligomis, ŽIV (AIDS), užkrečiamosiomis, endokrininėmis, psichikos, onkologinėmis ligomis, priklausomybės nuo alkoholio sindromu, narkomanijomis, toksikomanijomis ir kitomis Sveikatos apsaugos ministerijos nustatyto sąrašo ligomis, bei nėščiųjų asmens sveikatos priežiūra;
+7) asmenų, sergančių tuberkulioze, lytiniu keliu plintančiomis ligomis, ŽIV (AIDS), užkrečiamosiomis, endokrininėmis, onkologinėmis ligomis, turinčių psichikos ir elgesio sutrikimų ir sergančių kitomis sveikatos apsaugos ministro nustatyto sąrašo ligomis, taip pat nėščiųjų asmens sveikatos priežiūra;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1908](../../pakeitimai/2019/XIII-1908.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00840
 
 8) Sveikatos apsaugos ministerijos nustatyto sąrašo vaistų ir medicinos pagalbos priemonių, kompensuojamų iš privalomojo sveikatos draudimo biudžeto, kompensavimas apdraustiesiems;
 
@@ -1709,23 +1721,9 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-248](../../pakeitimai/2017/XIII-248.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05919
 
-67(1) straipsnis. Valstybinė psichikos sveikatos komisija prie Lietuvos Respublikos
-Vyriausybės
-
-1. Valstybinė psichikos sveikatos komisija prie Lietuvos Respublikos Vyriausybės (toliau - VPSK) yra psichikos sveikatos politikos koordinavimo institucija, įgyvendinanti tarpdisciplininį požiūrį į psichikos sveikatą.
-
-2. VPSK analizuoja visuomenės moralinės aplinkos ir propaguojamų vertybinių nuostatų įtaką gyventojų psichikos sveikatai.
-
-3. VPSK analizuoja Lietuvos gyventojų psichikos sveikatos būklę, valstybės raidos ir valstybėje vykdomų švietimo, socialinių bei ekonominių permainų įtaką gyventojų psichikos sveikatai ir apie tai informuoja Vyriausybę, Seimą ir visuomenę.
-
-4. VPSK koordinuoja tarpžinybinį bendradarbiavimą psichikos sveikatos politikos srityje ir teikia pasiūlymus valstybės valdymo ir vietos savivaldos institucijoms, įstaigoms, organizacijoms dėl visuomenės psichologinės darnos gerinimo, gyventojų psichikos sveikatos išsaugojimo ir grąžinimo priemonių planavimo bei įgyvendinimo.
-
-5. VPSK sudaro ir jos nuostatus tvirtina Vyriausybė. Šios komisijos veikla finansuojama iš valstybės biudžeto.
-
-6. VPSK sudarymo tvarką, funkcijas ir teises reglamentuoja šis įstatymas, Psichikos sveikatos priežiūros įstatymas ir šios komisijos nuostatai.
-
-Įstatymas papildytas straipsniu:
-Nr. VIII-1462, 99.12.02, Žin., 1999, Nr.108-3128 (99.12.22)
+671 straipsnis. Neteko galios nuo 2019-05-01
+Straipsnio naikinimas:
+[Nr. XIII-1908](../../pakeitimai/2019/XIII-1908.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00840
 
 68 straipsnis. Valstybinė sveikatos reikalų komisija prie Lietuvos Respublikos
 Vyriausybės
@@ -1879,7 +1877,9 @@ ministerijos
 
 2. Valstybinė teismo psichiatrijos tarnyba prie Sveikatos apsaugos ministerijos:
 
-1) atlieka teismo medicinos, teismo psichiatrijos ekspertizes teismams;
+1) atlieka teismo medicinos, teismo psichiatrijos ir teismo psichologijos ekspertizes teismams;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1908](../../pakeitimai/2019/XIII-1908.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00840
 
 2) vykdo kitas įstatymų ir šios tarnybos nuostatų nustatytas funkcijas.
 
@@ -2409,3 +2409,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 38-1 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1691](../../pakeitimai/2018/XIII-1691.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20189
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 41 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1908](../../pakeitimai/2019/XIII-1908.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00840
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 3, 29, 47, 74 straipsnių pakeitimo ir 67-1 straipsnio pripažinimo netekusiu galios įstatymas
