@@ -1788,9 +1788,10 @@ Kardomosios priemonės gali būti skiriamos siekiant užtikrinti įtariamojo, ka
 
 120 straipsnis. Kardomųjų priemonių rūšys
 
-1. Kardomosios priemonės yra šios: suėmimas, intensyvi priežiūra, namų areštas, įpareigojimas gyventi skyrium nuo nukentėjusiojo ir (ar) nesiartinti prie nukentėjusiojo arčiau nei nustatytu atstumu, užstatas, dokumentų paėmimas, įpareigojimas periodiškai registruotis policijos įstaigoje, rašytinis pasižadėjimas neišvykti.
+1. Kardomosios priemonės yra šios: suėmimas, intensyvi priežiūra, namų areštas, įpareigojimas gyventi skyrium nuo nukentėjusiojo ir (ar) nesiartinti prie nukentėjusiojo arčiau nei nustatytu atstumu, užstatas, dokumentų paėmimas, specialiosios teisės sustabdymas, įpareigojimas periodiškai registruotis policijos įstaigoje, rašytinis pasižadėjimas neišvykti.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1677](../pakeitimai/2015/XII-1677.md), 2015-05-07, paskelbta TAR 2015-05-18, i. k. 2015-07564
+[Nr. XIII-1956](../pakeitimai/2019/XIII-1956.md), 2019-01-15, paskelbta TAR 2019-01-21, i. k. 2019-00868
 
 2. Kariui kaip kardomoji priemonė gali būti skiriamas karinio dalinio, kuriame jis tarnauja, vadovybės stebėjimas, o nepilnamečiui – atidavimas tėvams, rūpintojams arba kitiems fiziniams ar juridiniams asmenims, kurie rūpinasi vaikais, prižiūrėti.
 
@@ -1800,9 +1801,10 @@ Straipsnio pakeitimai:
 
 121 straipsnis. Kardomųjų priemonių skyrimo bendrosios nuostatos
 
-1. Suėmimas, intensyvi priežiūra, namų areštas ir įpareigojimas gyventi skyrium nuo nukentėjusiojo ir (ar) nesiartinti prie nukentėjusiojo arčiau nei nustatytu atstumu gali būti paskirti tik ikiteisminio tyrimo teisėjo ar teismo nutartimi, kitos kardomosios priemonės prokuroro nutarimu, ikiteisminio tyrimo teisėjo ar teismo nutartimi, o kardomosios priemonės: dokumentų paėmimas, įpareigojimas periodiškai registruotis policijos įstaigoje, rašytinis pasižadėjimas neišvykti, kario karinio dalinio, kuriame jis tarnauja, vadovybės stebėjimas ir nepilnamečio atidavimas tėvams, rūpintojams arba kitiems fiziniams ar juridiniams asmenims, kurie rūpinasi vaikais, prižiūrėti, – neatidėliotinais atvejais gali būti paskirtos ikiteisminio tyrimo pareigūno nutarimu. Tokiu atveju ikiteisminio tyrimo pareigūnas privalo nedelsdamas raštu apie paskirtą kardomąją priemonę pranešti prokurorui.
+1. Suėmimas, intensyvi priežiūra, namų areštas ir įpareigojimas gyventi skyrium nuo nukentėjusiojo ir (ar) nesiartinti prie nukentėjusiojo arčiau nei nustatytu atstumu gali būti paskirti tik ikiteisminio tyrimo teisėjo ar teismo nutartimi, kitos kardomosios priemonės – prokuroro nutarimu, ikiteisminio tyrimo teisėjo ar teismo nutartimi, o kardomosios priemonės: dokumentų paėmimas, specialiosios teisės sustabdymas, įpareigojimas periodiškai registruotis policijos įstaigoje, rašytinis pasižadėjimas neišvykti, kario karinio dalinio, kuriame jis tarnauja, vadovybės stebėjimas ir nepilnamečio atidavimas tėvams, rūpintojams arba kitiems fiziniams ar juridiniams asmenims, kurie rūpinasi vaikais, prižiūrėti, – neatidėliotinais atvejais gali būti paskirtos ikiteisminio tyrimo pareigūno nutarimu. Tokiu atveju ikiteisminio tyrimo pareigūnas privalo nedelsdamas raštu apie paskirtą kardomąją priemonę pranešti prokurorui.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1677](../pakeitimai/2015/XII-1677.md), 2015-05-07, paskelbta TAR 2015-05-18, i. k. 2015-07564
+[Nr. XIII-1956](../pakeitimai/2019/XIII-1956.md), 2019-01-15, paskelbta TAR 2019-01-21, i. k. 2019-00868
 
 2. Kardomosios priemonės gali būti skiriamos tik tuo atveju, kai yra pakankamai duomenų, leidžiančių manyti, kad įtariamasis padarė nusikalstamą veiką. Kai kardomosios priemonės skyrimo klausimą sprendžia ikiteisminio tyrimo teisėjas ar teismas, iki teismo posėdžio asmuo, kuriam skiriama kardomoji priemonė, ir jo gynėjas turi teisę susipažinti su visa prokuroro pateikta medžiaga, kuria grindžiamas pareiškimas dėl kardomosios priemonės skyrimo.
 Straipsnio dalies pakeitimai:
@@ -2096,6 +2098,15 @@ Dokumentų paėmimas kaip kardomoji priemonė gali būti skiriamas prokuroro nut
 
 Straipsnio pakeitimai:
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
+
+1341 straipsnis. Specialiosios teisės sustabdymas
+
+1. Specialiosios teisės sustabdymo laikotarpiu draudžiama naudotis šia teise.
+
+2. Asmeniui, kuriam paskirtas specialiosios teisės sustabdymas, pažeidusiam šią kardomąją priemonę, kartu su specialiosios teisės sustabdymu gali būti paskirta griežtesnė kardomoji priemonė.
+
+Papildyta straipsniu:
+[Nr. XIII-1956](../pakeitimai/2019/XIII-1956.md), 2019-01-15, paskelbta TAR 2019-01-21, i. k. 2019-00868
 
 135 straipsnis. Įtariamojo įpareigojimas periodiškai registruotis policijos įstaigoje
 
@@ -7464,3 +7475,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 51 straipsnio ir priedo pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1845](../pakeitimai/2018/XIII-1438.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21875
 Lietuvos Respublikos baudžiamojo proceso kodekso 212 ir 217 straipsnių pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1956](../pakeitimai/2019/XIII-1956.md), 2019-01-15, paskelbta TAR 2019-01-21, i. k. 2019-00868
+Lietuvos Respublikos baudžiamojo proceso kodekso 120, 121 straipsnių pakeitimo ir Kodekso papildymo 134-1 straipsniu įstatymas
