@@ -136,7 +136,9 @@ Straipsnio dalies pakeitimai:
 
 4. Teisė įsigyti vienkartinį arba terminuotą vardinį važiavimo tolimojo ir vietinio (priemiestinio) reguliaraus susisiekimo autobusais, keleiviniais traukiniais, reguliaraus susisiekimo laivais ir keltais bilietą su 50 procentų nuolaida suteikiama vežamiems vaikams nuo 7 iki 10 metų.
 
-5. Keleiviui, vežančiam keletą vaikų iki 7 metų tolimojo reguliaraus susisiekimo autobusais, vietinio (miesto ir priemiestinio) reguliaraus susisiekimo autobusais ir troleibusais, keleiviniais traukiniais, reguliaraus susisiekimo laivais ir keltais, suteikiama teisė trečiajam ir kitiems vaikams iki 7 metų įgyti vienkartinį arba terminuotą vardinį važiavimo bilietą su 50 procentų nuolaida.
+5. Keleiviui, vežančiam vaiką (vaikus) iki 7 metų tolimojo reguliaraus susisiekimo autobusais, vietinio (miesto ir priemiestinio) reguliaraus susisiekimo autobusais ir troleibusais, keleiviniais traukiniais, reguliaraus susisiekimo laivais ir keltais, suteikiama teisė vaikui (vaikams) iki 7 metų įgyti vienkartinį arba terminuotą vardinį važiavimo bilietą su 50 procentų nuolaida.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1935](../../pakeitimai/2019/XIII-1935.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00865
 
 6. Aukštųjų mokyklų studentai, studijuojantys pagal nuolatinę arba dieninę studijų formą, Lietuvos Respublikos, kitų Europos Sąjungos valstybių narių ir Europos ekonominės erdvės valstybių piliečiai bei jų šeimos nariai, studijuojantys Europos Sąjungos valstybių narių ar Europos ekonominės erdvės valstybių aukštosiose mokyklose pagal nuolatinę arba dieninę studijų formą, vaikai nuo 7 iki 8 metų, mokiniai, kurie mokosi mokyklose pagal bendrojo ugdymo programas (išskyrus pilnamečius asmenis, kurie mokosi pagal suaugusiųjų pradinio, pagrindinio, vidurinio ugdymo programas) grupinio mokymosi forma kasdieniu mokymo proceso organizavimo būdu ir pavienio mokymosi forma savarankišku mokymo proceso organizavimo būdu, pagal formaliojo profesinio mokymo programas grupinio mokymosi forma kasdieniu mokymo proceso organizavimo būdu ir pavienio mokymosi forma savarankišku mokymo proceso organizavimo būdu, ir mokyklų, vykdančių specializuoto ugdymo krypties programas, mokiniai turi teisę įsigyti važiavimo vietinio (miesto) reguliaraus susisiekimo autobusais ir troleibusais bilietą su šiomis nuolaidomis:
 
@@ -375,3 +377,8 @@ Lietuvos Respublikos transporto lengvatų istatymo Nr. VIII-1605 5 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1262](../../pakeitimai/2018/XIII-1262.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10488
 Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 5, 7 straipsnių pakeitimo ir Įstatymo papildymo 7-1 straipsniu įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1935](../../pakeitimai/2019/XIII-1935.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00865
+Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 5 straipsnio pakeitimo įstatymas
