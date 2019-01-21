@@ -775,6 +775,10 @@ TARNYBOS ŽVALGYBOS INSTITUCIJOJE SĄLYGOS
 
 5. Žvalgybos pareigūnas teisminio nagrinėjimo procese gali dalyvauti tik kaip liudytojas, kuriam įstatymų nustatyta tvarka taikomas anonimiškumas arba dalinis anonimiškumas.
 
+6. Asmeniui, kuris būdamas žvalgybos pareigūnu ir vykdydamas tarnybines pareigas galimai padarė teisės pažeidimą dėl tarnybinės rizikos ribų viršijimo (dėl to yra įtariamas ar kaltinamas nusikalstamos veikos padarymu, jo atžvilgiu pareikštas ieškinys ar paduotas skundas (prašymas, pareiškimas), iš žvalgybos institucijos lėšų kompensuojamos teisinių paslaugų išlaidos ar jų dalis. Ši kompensacija skiriama žvalgybos institucijos vadovo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1952](../../pakeitimai/2019/XIII-1952.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00867
+
 42 straipsnis. Žvalgybos pareigūnų tarnybinės veiklos vertinimas
 
 1. Žvalgybos pareigūnų tarnybinė veikla vertinama kas 12 mėnesių, taip pat tais atvejais, kai sprendžiama, ar žvalgybos pareigūnas tinka tarnybai žvalgybos institucijoje.
@@ -1678,3 +1682,8 @@ Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 69 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1821](../../pakeitimai/2018/XIII-1808.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21842
 Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 29 ir 50 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1952](../../pakeitimai/2019/XIII-1952.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00867
+Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 41 straipsnio pakeitimo įstatymas
