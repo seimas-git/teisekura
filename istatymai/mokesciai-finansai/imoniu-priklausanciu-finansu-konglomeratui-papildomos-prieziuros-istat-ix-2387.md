@@ -13,13 +13,16 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo tikslas ir taikymas
 
-1. Šio įstatymo tikslas – nustatyti papildomos priežiūros reikalavimus kredito įstaigoms, draudimo įmonėms, perdraudimo įmonėms, finansų konglomeratams, kolektyvinio investavimo subjektų valdymo įmonėms, profesionaliesiems investuotojams skirtų kolektyvinių investavimo subjektų valdymo įmonėms ir finansų maklerio įmonėms, priklausančioms finansų konglomeratui, siekiant, kad finansų sistema būtų stabili ir patikima.
+1. Šio įstatymo tikslas – nustatyti papildomos priežiūros reikalavimus kredito įstaigoms, draudimo įmonėms, perdraudimo įmonėms, finansų konglomeratams, kolektyvinio investavimo subjektų valdymo įmonėms, alternatyviųjų kolektyvinio investavimo subjektų valdymo įmonėms ir finansų maklerio įmonėms, priklausančioms finansų konglomeratui, siekiant, kad finansų sistema būtų stabili ir patikima.
 
 2. Šis įstatymas taikomas siekiant nustatyti, ar Lietuvos Respublikoje įsteigtos prižiūrimos įmonės priklauso finansų konglomeratui. Šis įstatymas nustato Lietuvos Respublikoje įsteigtų prižiūrimų įmonių teises ir pareigas vykdant papildomos priežiūros reikalavimus, Lietuvos Respublikos priežiūros institucijos teises ir pareigas atliekant papildomą priežiūrą bei kitų valstybių narių priežiūros institucijų teises atliekant Lietuvos Respublikoje įsteigtų prižiūrimų įmonių, priklausančių finansų konglomeratui, papildomą priežiūrą.
 
-3. Šiame įstatyme kolektyvinio investavimo subjekto valdymo įmonė laikoma finansų sektoriaus, kuriam ji priskirta atliekant konsoliduotą (jungtinę) priežiūrą, dalimi. Šiame įstatyme profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonė laikoma finansų sektoriaus, kuriam ji priskirta atliekant konsoliduotą (jungtinę) priežiūrą, dalimi.
+3. Šiame įstatyme kolektyvinio investavimo subjekto valdymo įmonė laikoma finansų sektoriaus, kuriam ji priskirta atliekant konsoliduotą (jungtinę) priežiūrą, dalimi. Šiame įstatyme alternatyviojo kolektyvinio investavimo subjekto valdymo įmonė laikoma finansų sektoriaus, kuriam ji priskirta atliekant konsoliduotą (jungtinę) priežiūrą, dalimi.
 
-4. Šis įstatymas skirtas užtikrinti Europos Sąjungos teisės akto, nurodyto šio įstatymo priede, taikymą.
+4. Šis įstatymas skirtas Europos Sąjungos teisės akto, nurodyto šio įstatymo priede, taikymui užtikrinti.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1879](../../pakeitimai/2018/XIII-1879.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00231
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -57,7 +60,9 @@ BENDROSIOS NUOSTATOS
 
 3) investicinių paslaugų sektorius, kuriame veikia finansų maklerio įmonės.
 
-10. Finansų sektoriaus teisės aktai (toliau – sektoriaus teisės aktai) – kredito įstaigų, draudimo įmonių, perdraudimo įmonių, kolektyvinio investavimo subjektų valdymo įmonių, profesionaliesiems investuotojams skirtų kolektyvinių investavimo subjektų valdymo įmonių arba finansų maklerio įmonių veiklą reglamentuojantys teisės aktai, įskaitant Europos Sąjungos teisės aktus.
+10. Finansų sektoriaus teisės aktai (toliau – sektoriaus teisės aktai) – kredito įstaigų, draudimo įmonių, perdraudimo įmonių, kolektyvinio investavimo subjektų valdymo įmonių, alternatyviųjų kolektyvinio investavimo subjektų valdymo įmonių arba finansų maklerio įmonių veiklą reglamentuojantys teisės aktai, įskaitant Europos Sąjungos teisės aktus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1879](../../pakeitimai/2018/XIII-1879.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00231
 
 11. Glaudus ryšys – ryšys tarp asmenų, pasireiškiantis kontrole arba dalyvavimu. Jeigu asmuo kontroliuoja du ar daugiau fizinių ar juridinių asmenų, laikoma, kad pastarieji taip pat yra susiję glaudžiais ryšiais.
 
@@ -113,13 +118,18 @@ BENDROSIOS NUOSTATOS
 
 23. Perdraudimo įmonė – perdraudimo įmonė, priklausoma perdraudimo įmonė, trečiosios valstybės perdraudimo įmonė arba specialioji įmonė, kaip šios sąvokos apibrėžtos Lietuvos Respublikos draudimo įstatyme.
 
-24. Priežiūros institucija – Lietuvos Respublikos ir (arba) kitų valstybių narių kredito įstaigas, draudimo įmones, perdraudimo įmones, finansų maklerio įmones, kolektyvinio investavimo subjektų valdymo įmones ir profesionaliesiems investuotojams skirtų kolektyvinių investavimo subjektų valdymo įmones prižiūrinti institucija. Lietuvos Respublikos priežiūros institucija yra Lietuvos bankas arba Europos centrinis bankas, atsižvelgiant į 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63), nuostatas.
+24. Priežiūros institucija – Lietuvos Respublikos ir (arba) kitų valstybių narių kredito įstaigas, draudimo įmones, perdraudimo įmones, finansų maklerio įmones, kolektyvinio investavimo subjektų valdymo įmones ir alternatyviųjų kolektyvinio investavimo subjektų valdymo įmones prižiūrinti institucija. Lietuvos Respublikos priežiūros institucija yra Lietuvos bankas arba Europos Centrinis Bankas pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63), nuostatas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1695](../../pakeitimai/2015/XII-1695.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07675
+[Nr. XIII-1879](../../pakeitimai/2018/XIII-1879.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00231
 
-25. Priežiūros institucijos prižiūrima įmonė (toliau – prižiūrima įmonė) – kredito įstaiga, draudimo įmonė, perdraudimo įmonė, finansų maklerio įmonė, kolektyvinio investavimo subjekto valdymo įmonė arba profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonė, kurias prižiūri priežiūros institucija.
+25. Priežiūros institucijos prižiūrima įmonė (toliau – prižiūrima įmonė) – kredito įstaiga, draudimo įmonė, perdraudimo įmonė, finansų maklerio įmonė, kolektyvinio investavimo subjekto valdymo įmonė arba alternatyviojo kolektyvinio investavimo subjekto valdymo įmonė, kurias prižiūri priežiūros institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1879](../../pakeitimai/2018/XIII-1879.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00231
 
-26. Profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonė – kaip ši sąvoka apibrėžta Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatyme arba užsienio įmonė, kuriai norint įsisteigti Lietuvos Respublikoje licencija būtų išduodama vadovaujantis Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymu.
+26. Alternatyviojo kolektyvinio investavimo subjekto valdymo įmonė – kaip ši sąvoka apibrėžta Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatyme arba užsienio įmonė, kuriai norint įsisteigti Lietuvos Respublikoje licencija būtų išduodama vadovaujantis Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1879](../../pakeitimai/2018/XIII-1879.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00231
 
 27. Rizikos koncentracija – rizikos susitelkimas, dėl kurio galimi nuostoliai, keliantys grėsmę visų finansų konglomerato įmonių mokumui (kapitalo pakankamumui) ir finansinei būklei. Nuostolių tikimybė gali būti grindžiama sandorio šalių (kredito), investicijų, draudimo, rinkos, kita rizika arba šių rizikos rūšių deriniu ar tarpusavio sąveika.
 
@@ -133,7 +143,9 @@ Straipsnio dalies pakeitimai:
 
 2. Laikoma, kad skirtinguose finansų sektoriuose vykdoma grupės veikla yra reikšminga, jeigu grupės konkretaus finansų sektoriaus įmonių turto ir visos grupės finansų sektoriaus įmonių turto santykio bei to paties finansų sektoriaus mokumo (kapitalo pakankamumo) reikalavimo ir visos grupės finansų sektoriaus mokumo (kapitalo pakankamumo) reikalavimo santykio vidurkis yra didesnis negu 10 procentų.
 
-3. Laikoma, kad finansų konglomerato pagrindinis finansų sektorius yra tas, kurio vidurkis, nustatytas pagal šio straipsnio 2 dalį, yra didžiausias. Laikoma, kad finansų konglomerato mažiausias finansų sektorius yra tas, kurio vidurkis yra mažiausias. Skaičiuojant minėtąjį vidurkį ir nustatant pagrindinį ir mažiausią finansų sektorius, bankų ir investicinių paslaugų sektoriai sujungiami. Kolektyvinio investavimo subjekto valdymo įmonė ir profesionaliesiems investuotojams skirto kolektyvinio investavimo subjekto valdymo įmonė priskiriamos tam sektoriui, kuriam jos priklauso grupėje. Jeigu grupėje jos nepriklauso nė vienam sektoriui, jos priskiriamos mažiausiam finansų sektoriui.
+3. Laikoma, kad finansų konglomerato pagrindinis finansų sektorius yra tas, kurio vidurkis, nustatytas pagal šio straipsnio 2 dalį, yra didžiausias. Laikoma, kad finansų konglomerato mažiausias finansų sektorius yra tas, kurio vidurkis yra mažiausias. Skaičiuojant minėtąjį vidurkį ir nustatant pagrindinį ir mažiausią finansų sektorius, bankų ir investicinių paslaugų sektoriai sujungiami. Kolektyvinio investavimo subjekto valdymo įmonė ir alternatyviojo kolektyvinio investavimo subjekto valdymo įmonė priskiriamos tam sektoriui, kuriam jos priklauso grupėje. Jeigu grupėje jos nepriklauso nė vienam sektoriui, jos priskiriamos mažiausiam finansų sektoriui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1879](../../pakeitimai/2018/XIII-1879.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00231
 
 4. Grupės veikla finansų sektoriuje laikoma reikšminga ir tuo atveju, jeigu grupės mažiausio finansų sektoriaus turtas yra didesnis negu 6 milijardai eurų. Jeigu grupė nesiekia šio straipsnio 2 dalyje nustatyto santykio, Lietuvos Respublikos priežiūros institucija turi teisę bendrai su kitomis kompetentingomis institucijomis nuspręsti nelaikyti grupės finansų konglomeratu arba netaikyti šio įstatymo 8, 9 ar 10 straipsnių nuostatų, jeigu, jų nuomone, minėtos grupės nereikia įtraukti į šio įstatymo taikymo sritį arba tokių nuostatų taikymas būtų netinkamas ar klaidinantis.
 
@@ -441,7 +453,7 @@ KOORDINATORIAUS SKYRIMAS, FUNKCIJOS IR PRIEŽIŪROS INSTITUCIJŲ BENDRADARBIAVIM
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
 
 Lietuvos Respublikos
 įmonių, priklausančių finansų
@@ -474,3 +486,8 @@ Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1695](../../pakeitimai/2015/XII-1695.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07675
 Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 2 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1879](../../pakeitimai/2018/XIII-1879.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00231
+Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 1, 2 ir 3 straipsnių pakeitimo įstatymas
