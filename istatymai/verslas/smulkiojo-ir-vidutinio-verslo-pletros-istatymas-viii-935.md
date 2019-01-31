@@ -77,7 +77,9 @@ BENDROSIOS NUOSTATOS
 
 23. Viešosios paslaugos smulkiajam ir vidutiniam verslui – informavimas, konsultavimas verslo pradžios, verslo plėtros ir kitais verslui aktualiais klausimais, mokymo, kvalifikacijos kėlimo ar perkvalifikavimo, metodinės paslaugos, teikiamos smulkiojo ir vidutinio verslo subjektams ir (arba) verslą pradėti ketinantiems fiziniams asmenims, taip pat patalpų, techninės ir biuro įrangos nuoma ir praktinė pagalba nuomojantiems šias patalpas smulkiojo ir vidutinio verslo subjektams.
 
-24. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatyme.
+24. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1882](../../pakeitimai/2018/XIII-1882.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00236
 
 II SKYRIUS
 SMULKIOJO IR VIDUTINIO VERSLO SUBJEKTŲ SAMPRATA
@@ -296,7 +298,7 @@ b) laikytis Lietuvos smulkiojo ir vidutinio verslo tarybos sprendimu tvirtinamo 
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Lietuvos Respublikos
 smulkiojo ir vidutinio verslo
@@ -353,3 +355,8 @@ Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-9
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-192](../../pakeitimai/2017/XIII-192.md), 2017-01-12, paskelbta TAR 2017-01-24, i. k. 2017-01325
 Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-935 pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1882](../../pakeitimai/2018/XIII-1882.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00236
+Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-935 2 straipsnio pakeitimo įstatymas
