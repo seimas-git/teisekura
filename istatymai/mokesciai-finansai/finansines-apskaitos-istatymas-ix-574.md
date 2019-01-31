@@ -146,9 +146,10 @@ Straipsnio pakeitimai:
 
 Ūkio subjektai apskaitą tvarko taip, kad užtikrintų finansinių ataskaitų sudarymą pagal šiuos apskaitos standartus:
 
-1) pagal tarptautinius apskaitos standartus – finansų maklerio įmonės, reguliuojamos rinkos operatorius, Centrinis vertybinių popierių depozitoriumas, draudimo įmonės, perdraudimo įmonės, valdymo įmonės, veikiančios pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą, Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymą, Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymą ir Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymą, kredito įstaigos, išskyrus kredito unijas;
+1) pagal tarptautinius apskaitos standartus – finansų maklerio įmonės, reguliuojamos rinkos operatorius, Centrinis vertybinių popierių depozitoriumas, draudimo įmonės, perdraudimo įmonės, valdymo įmonės, veikiančios pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą, Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymą, Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą ir Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymą, kredito įstaigos, išskyrus kredito unijas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-467](../../pakeitimai/2017/XIII-467.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10829
+[Nr. XIII-1880](../../pakeitimai/2018/XIII-1880.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00233
 
 2) pagal verslo apskaitos standartus arba tarptautinius apskaitos standartus – ribotos civilinės atsakomybės juridiniai asmenys, savo veikla siekiantys pelno, išskyrus šio straipsnio 1 punkte nurodytus ūkio subjektus, investiciniai fondai, profesinių pensijų fondai, veikiantys pagal Lietuvos Respublikos profesinių pensijų kaupimo įstatymą, neribotos civilinės atsakomybės juridiniai asmenys, kai savo nuožiūra nusprendžia sudaryti finansines ataskaitas arba kai Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymas įpareigoja jas sudaryti. Ūkio subjektai, kurių vertybiniais popieriais prekiaujama reguliuojamoje rinkoje, privalantys sudaryti konsoliduotąsias finansines ataskaitas, apskaitą tvarko taip, kad užtikrintų konsoliduotųjų finansinių ataskaitų sudarymą pagal tarptautinius apskaitos standartus;
 
@@ -896,3 +897,8 @@ Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 7, 9, 10, 11, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1183](../../pakeitimai/2018/XIII-1183.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09074
 Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 6 ir 10 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1880](../../pakeitimai/2018/XIII-1880.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00233
+Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 3 straipsnio pakeitimo įstatymas
