@@ -799,14 +799,27 @@ Straipsnio dalies pakeitimai:
 
 8. Registravimo reikalavimai netaikomi radiofarmaciniams preparatams, kuriuos pagal gamintojo nurodymus iš registruotų radionuklidų generatorių, radionuklidų rinkinių ar radionuklidų pirmtakų prieš vartojimą ruošia sveikatos priežiūros įstaiga, turinti veiklos su jonizuojančiosios spinduliuotės šaltiniais licenciją, vartojimui toje įstaigoje.
 
-81. Lietuvos Respublikos rinkai tiekiamų registruotų vaistinių preparatų, išskyrus retuosius vaistinius preparatus, pakuotės turi būti paženklintos ir pakuotės lapeliai parengti sveikatos apsaugos ministro nustatyta tvarka ir vadovaujantis Lietuvos Respublikos valstybinės kalbos įstatymu bei Lietuvos Respublikos vartotojų teisių apsaugos įstatymu. Sveikatos apsaugos ministras, siekdamas užtikrinti tinkamą ir reikiamo dažnumo vaistinių preparatų tiekimą, gali nustatyti, kad tam tikri pakuotės ženklinimo elementai gali būti pateikti užsienio kalba. Registruotų vaistinių preparatų, išskyrus radiofarmacinius preparatus, pakuotės turi būti su apsaugos priemonėmis, kuriomis būtų galima patikrinti vaistinio preparato autentiškumą, identifikuoti atskiras pakuotes ir nustatyti, ar nebuvo pažeista išorinė pakuotė, šiais atvejais:
+81. Lietuvos Respublikos rinkai tiekiamų registruotų vaistinių preparatų, išskyrus retuosius vaistinius preparatus, pakuotės turi būti paženklintos ir pakuotės lapeliai parengti sveikatos apsaugos ministro nustatyta tvarka ir vadovaujantis Lietuvos Respublikos valstybinės kalbos įstatymu bei Lietuvos Respublikos vartotojų teisių apsaugos įstatymu. Sveikatos apsaugos ministras, siekdamas užtikrinti tinkamą ir reikiamo dažnumo vaistinių preparatų tiekimą, gali nustatyti, kad tam tikri pakuotės ženklinimo elementai gali būti pateikti užsienio kalba. Registruotų vaistinių preparatų, išskyrus radiofarmacinius preparatus, pakuotės turi būti su unikaliais identifikatoriais ir apsauginiais įtaisais (toliau – apsaugos priemonės), kurie suteikia galimybę patikrinti vaistinio preparato autentiškumą, identifikuoti atskiras pakuotes ir nustatyti, ar nebuvo praimta išorinė arba, jeigu jos nėra, vidinė pakuotė, šiais atvejais:
 
-1) jeigu vaistinis preparatas yra receptinis vaistinis preparatas, išskyrus įrašytus į Europos Komisijos vaistinių preparatų ir jų grupių sąrašą, kuriame nurodyti receptiniai vaistiniai preparatai ar grupės, kuriems netaikomas reikalavimas, kad pakuotės turi būti su apsaugos priemonėmis;
+1) jeigu vaistinis preparatas yra receptinis vaistinis preparatas, išskyrus į Reglamento (ES) 2016/161 I priede nurodytą sąrašą įrašytus vaistinius preparatus;
 
-2) jeigu vaistinis preparatas yra nereceptinis vaistinis preparatas, kuris įrašytas į Europos Komisijos vaistinių preparatų ir jų grupių sąrašą, kuriame nurodyti nereceptiniai vaistiniai preparatai ar grupės, kuriems taikomas reikalavimas, kad pakuotės turi būti su apsaugos priemonėmis.
+2) jeigu vaistinis preparatas yra nereceptinis vaistinis preparatas, įrašytas į Reglamento (ES) 2016/161 II priede nurodytą sąrašą.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-671](../../pakeitimai/2017/XIII-393.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16701
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+
+82. Vaistinių preparatų registruotojas arba lygiagretaus importo leidimo turėtojas gali taikyti apsauginius įtaisus ir kitiems vaistiniams preparatams, kurių pakuotės pagal šio straipsnio 81 dalį neturi būti su apsaugos priemonėmis, jeigu vaistiniai preparatai atitinka vieną iš šių sąlygų: apsauginio įtaiso taikymas nurodytas vaistinio preparato registracijos pažymėjimo sąlygose arba vaistinio preparato lygiagretaus importo leidimo sąlygose arba Valstybinei vaistų kontrolės tarnybai pateiktas informacinis pranešimas apie apsauginio įtaiso taikymą sveikatos apsaugos ministro nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+
+83. Jeigu Lietuvos Respublikos rinkai tiekiamų vaistinių preparatų, įskaitant neregistruotus vaistinius preparatus ir registruotus vaistinius preparatus, kurių pakuotės paženklintos užsienio kalba, pakuotės turi apsaugos priemones, šios apsaugos priemonės turi būti tikrinamos ir nustatytais atvejais deaktyvinami unikalūs identifikatoriai Reglamento (ES) 2016/161 nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+
+84. Reikalavimas tikrinti vaistinių preparatų pakuočių unikalių identifikatorių autentiškumą ir juos deaktyvinti netaikomas asmenims, kuriems tiekiamų vaistinių preparatų pakuočių unikalių identifikatorių autentiškumą tikrina ir juos deaktyvina didmeninio platinimo licencijos turėtojas. Tokiu atveju asmenys turi atitikti Reglamento (ES) 2016/161 26 straipsnio 3 dalyje nustatytas sąlygas arba turi būti įrašyti į Asmenų, kuriems tiekiamų vaistinių preparatų pakuočių unikalių identifikatorių autentiškumą tikrina ir juos deaktyvina didmeninio platinimo licencijos turėtojas, sąrašą. Šį sąrašą tvirtina ir šiems asmenims tiekiamų vaistinių preparatų pakuočių unikalių identifikatorių autentiškumo tikrinimo ir jų deaktyvinimo tvarką nustato sveikatos apsaugos ministras, vadovaudamasis Reglamento (ES) 2016/161 nuostatomis. Į Asmenų, kuriems tiekiamų vaistinių preparatų pakuočių unikalių identifikatorių autentiškumą tikrina ir juos deaktyvina didmeninio platinimo licencijos turėtojas, sąrašą įrašomi asmenys, atitinkantys Reglamento (ES) 2016/161 23 straipsnio nuostatas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 9. Juridiniai asmenys, turintys Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo nustatyta tvarka išduotą licenciją asmens sveikatos priežiūros veiklai ir (ar) Lietuvos Respublikos odontologų rūmų įstatymo nustatyta tvarka išduotą odontologinės priežiūros (pagalbos) įstaigos licenciją (toliau – asmens sveikatos priežiūros įstaigos), vaistinius preparatus gali įsigyti tik iš juridinių asmenų, turinčių gamybos ar didmeninio platinimo licenciją, o kartinius vaistinius preparatus – iš vaistinės, kurios licencijoje nurodyta ekstemporaliųjų vaistinių preparatų gamyba.
 Straipsnio dalies pakeitimai:
@@ -815,8 +828,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-1561](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17476
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
-91. Asmens sveikatos priežiūros įstaigos įsigytus vaistinius preparatus laiko ir įtraukia į apskaitą sveikatos apsaugos ministro nustatyta tvarka, taip pat prisijungia prie Lietuvos Respublikos teritoriją aptarnaujančios kaupyklos, nurodytos Reglamento (ES) 2016/161 32 straipsnio 1 dalies b punkte (toliau – Lietuvos nacionalinė kaupykla). Asmenims, įrašytiems į sveikatos apsaugos ministro tvirtinamą Asmenų, kuriems tiekiamų vaistinių preparatų pakuočių unikalių identifikatorių autentiškumą tikrina ir juos deaktyvina didmeninio platinimo licencijos turėtojas, sąrašą, prisijungti prie Lietuvos nacionalinės kaupyklos nereikia.
+91. Asmens sveikatos priežiūros įstaigos įsigytus vaistinius preparatus laiko, įtraukia į apskaitą, tikrina gautų vaistinių preparatų pakuočių apsaugos priemones ir deaktyvina unikalius identifikatorius sveikatos apsaugos ministro nustatyta tvarka, taip pat prisijungia prie Lietuvos Respublikos teritoriją aptarnaujančios kaupyklos, nurodytos Reglamento (ES) 2016/161 32 straipsnio 1 dalies b punkte (toliau – Lietuvos nacionalinė kaupykla), ir vykdo Reglamente (ES) 2016/161 nustatytas pareigas asmenims, turintiems leidimą arba įgaliotiems tiekti vaistus visuomenei. Vaistinių preparatų pakuočių unikalūs identifikatoriai gali būti deaktyvinami nuskaitant kiekvienos pakuotės dvimatį brūkšninį kodą, kuriame užkoduotas unikalus identifikatorius, arba naudojantis gamintojo ar didmeninio platintojo saugiu būdu pateikta suvestine informacija apie patiektų vaistinių preparatų pakuočių unikalius identifikatorius. Asmenims, nurodytiems šio straipsnio 84 dalyje, prisijungti prie Lietuvos nacionalinės kaupyklos nereikia.
 Papildyta straipsnio dalimi:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+Straipsnio dalies pakeitimai:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 10. Juridiniai asmenys, kurie neturi licencijos verstis farmacine veikla ar kurie nėra asmens sveikatos priežiūros įstaiga, išskyrus šio straipsnio 17 dalyje nurodytus asmenis, vaistinių preparatų gali įsigyti tik iš vaistinių.
@@ -853,14 +868,17 @@ Straipsnio punkto pakeitimai:
 
 3) organizuoja ir (ar) dalyvauja susitikimuose, pasitarimuose ar kituose renginiuose su pacientų ir vartotojų organizacijomis bei kitomis suinteresuotomis institucijomis, kuriuose informuoja apie veiksmus ir priemones, kurių imamasi siekiant užkirsti kelią vaistinių preparatų falsifikavimui.
 
-16. Valstybinė vaistų kontrolės tarnyba, išskyrus šio straipsnio 161 dalyje nurodytą atvejį, gali laikinai leisti tiekti Lietuvos Respublikos rinkai registruotus vaistinius preparatus pakuotėmis užsienio kalba ir su pakuotės lapeliais, parengtais užsienio kalba, jeigu vaistinio preparato gamintojas, o lygiagrečiai importuojamo vaistinio preparato atveju – jo perpakavimą vykdantis gamintojas dėl objektyvių priežasčių, susijusių su vaistinio preparato gamybos, tiekimo sutrikimais arba padidėjusiu vaistinio preparato poreikiu, negali užtikrinti tinkamo ir reikiamo dažnumo vaistinio preparato lietuviškomis pakuotėmis tiekimo, atitinkančio pacientų poreikį, ir, jeigu vaistinis preparatas nėra kompensuojamasis, nėra galimybės jo pakeisti kitais registruotais nekompensuojamaisiais vaistiniais preparatais lietuviškomis pakuotėmis, kurių yra pakankamai rinkoje. Leidimas išduodamas per 7 darbo dienas ir tik įsitikinus, kad vaistinis preparatas atitinka vaistinio preparato arba lygiagrečiai importuojamo vaistinio preparato registracijos dokumentų duomenis ir informaciją, išskyrus vaistinio preparato pavadinimą, pakuotės ženklinimą ir pakuotės lapelį, ir nustačius būtinas visuomenės sveikatai apsaugoti priemones, kad vaistinis preparatas būtų teisingai identifikuojamas ir tinkamai skiriamas bei vartojamas. Leidimas galioja tol, kol tęsiasi priežastys, dėl kurių jis buvo išduotas, bet ne ilgiau kaip vienus metus nuo leidimo išdavimo datos. Jeigu vaistinis preparatas yra kompensuojamasis, leidimas galioja ne ilgiau kaip iki įsigalios sveikatos apsaugos ministro įsakymas dėl naujo Kompensuojamųjų vaistinių preparatų kainyno patvirtinimo ir vaistinį preparatą išduoti (parduoti) gyventojams kaip kompensuojamąjį vaistinį preparatą galima tik leidimo galiojimo metu. Leidimo, jeigu jis išduotas tiekti nekompensuojamąjį vaistinį preparatą, galiojimo terminas gali būti vieną kartą pratęstas, bet ne ilgiau kaip 6 mėnesiams. Sveikatos apsaugos ministras tvirtina šioje dalyje nurodytų leidimų išdavimo ir pratęsimo tvarkos aprašą, priežasčių objektyvumo vertinimo kriterijus ir būtinų visuomenės sveikatai apsaugoti priemonių sąrašą bei jų taikymo sąlygas.
+16. Valstybinė vaistų kontrolės tarnyba, išskyrus šio straipsnio 161 dalyje nurodytą atvejį, gali laikinai leisti tiekti Lietuvos Respublikos rinkai registruotus vaistinius preparatus pakuotėmis užsienio kalba ir su pakuotės lapeliais, parengtais užsienio kalba, jeigu vaistinio preparato gamintojas, o lygiagrečiai importuojamo vaistinio preparato atveju – jo perpakavimą vykdantis gamintojas dėl objektyvių priežasčių, susijusių su vaistinio preparato gamybos, tiekimo sutrikimais arba padidėjusiu vaistinio preparato poreikiu, negali užtikrinti tinkamo ir reikiamo dažnumo vaistinio preparato lietuviškomis pakuotėmis tiekimo, atitinkančio pacientų poreikį, ir jeigu vaistinis preparatas nėra kompensuojamasis, nėra galimybės jo pakeisti kitais registruotais nekompensuojamaisiais vaistiniais preparatais lietuviškomis pakuotėmis, kurių yra pakankamai rinkoje. Leidimas išduodamas per 7 darbo dienas ir tik įsitikinus, kad vaistinis preparatas atitinka vaistinio preparato arba lygiagrečiai importuojamo vaistinio preparato registracijos dokumentų duomenis ir informaciją, išskyrus vaistinio preparato pavadinimą, pakuotės ženklinimą ir pakuotės lapelį, ir nustačius būtinas visuomenės sveikatai apsaugoti priemones, kad vaistinis preparatas būtų teisingai identifikuojamas ir tinkamai skiriamas bei vartojamas. Leidimas galioja tol, kol tęsiasi priežastys, dėl kurių jis buvo išduotas, bet ne ilgiau kaip vienus metus nuo leidimo išdavimo datos. Jeigu vaistinis preparatas yra kompensuojamasis, leidimas galioja ne ilgiau kaip iki sveikatos apsaugos ministro įsakymo dėl naujo Kompensuojamųjų vaistinių preparatų kainyno patvirtinimo įsigaliojimo dienos ir vaistinį preparatą išduoti (parduoti) gyventojams kaip kompensuojamąjį vaistinį preparatą galima tik leidimo galiojimo metu. Leidimo tiekti nekompensuojamąjį vaistinį preparatą galiojimo terminas gali būti vieną kartą pratęstas, bet ne ilgiau kaip 6 mėnesiams. Sveikatos apsaugos ministras tvirtina šioje dalyje nurodytų leidimų išdavimo ir pratęsimo tvarkos aprašą, priežasčių objektyvumo vertinimo kriterijus ir būtinų visuomenės sveikatai apsaugoti priemonių sąrašą bei jų taikymo sąlygas. Vaistinių preparatų, atitinkančių šio straipsnio 81 dalies nuostatas, pakuotės turi būti su apsaugos priemonėmis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-671](../../pakeitimai/2017/XIII-393.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16701
 [Nr. XIII-1192](../../pakeitimai/2018/XIII-1192.md), 2018-05-24, paskelbta TAR 2018-05-29, i. k. 2018-08644
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
-161. Registruoti vaistiniai preparatai pakuotėmis kitos EEE valstybės kalba, vartojant lotynišką raidyną, ir su pakuotės lapeliais, parengtais kitos EEE valstybės kalba, vartojant lotynišką raidyną, gali būti tiekiami asmens sveikatos priežiūros įstaigoms taikant sveikatos apsaugos ministro nustatytas būtinas visuomenės sveikatai apsaugoti priemones, kad vaistinis preparatas būtų teisingai identifikuojamas ir tinkamai skiriamas bei vartojamas. Tiekiami vaistiniai preparatai turi atitikti vaistinio preparato registracijos dokumentų duomenis ir informaciją, išskyrus vaistinio preparato pavadinimą, pakuotės ženklinimą ir pakuotės lapelį, bei gali būti vartojami tik toje asmens sveikatos priežiūros įstaigoje teikiamoms asmens sveikatos priežiūros paslaugoms suteikti.
+161. Registruoti vaistiniai preparatai pakuotėmis kitos EEE valstybės kalba, vartojant lotynišką raidyną, ir su pakuotės lapeliais, parengtais kitos EEE valstybės kalba, vartojant lotynišką raidyną, gali būti tiekiami asmens sveikatos priežiūros įstaigoms taikant sveikatos apsaugos ministro nustatytas būtinas visuomenės sveikatai apsaugoti priemones, kad vaistinis preparatas būtų teisingai identifikuojamas ir tinkamai skiriamas bei vartojamas. Asmens sveikatos priežiūros įstaigai tiekiami vaistiniai preparatai turi atitikti vaistinio preparato registracijos dokumentų duomenis ir informaciją, išskyrus vaistinio preparato pavadinimą, pakuotės ženklinimą ir pakuotės lapelį, ir gali būti vartojami tik toje asmens sveikatos priežiūros įstaigoje teikiamoms asmens sveikatos priežiūros paslaugoms suteikti. Vaistinių preparatų, atitinkančių šio straipsnio 81 dalies nuostatas, pakuotės turi būti su apsaugos priemonėmis.
 Papildyta straipsnio dalimi:
 [Nr. XIII-671](../../pakeitimai/2017/XIII-393.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16701
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 17. Mokslo ir studijų institucijos, kurios atlieka ikiklinikinius tyrimus, bei fiziniai, juridiniai asmenys, kitos organizacijos ir jų padaliniai, kurie atlieka ikiklinikinius tyrimus (bandymus) su bandomaisiais gyvūnais turėdami Valstybinės maisto ir veterinarijos tarnybos išduotus leidimus atlikti bandymus su gyvūnais (toliau – ikiklinikinius tyrimus atliekantys asmenys), ikiklinikinio tyrimo reikmėms naudojantys vaistinius preparatus, kurie nėra šio tyrimo objektas, gali naudoti tik registruotus vaistinius preparatus. Jeigu ikiklinikiniam tyrimui atlikti reikalingas registruotas vaistinis preparatas, kuris nėra šio tyrimo objektas, netiekiamas Lietuvos Respublikos rinkai lietuviškomis pakuotėmis arba nėra galimybės tinkamai atlikti ikiklinikinį tyrimą naudojant registruotus vaistinius preparatus, kurie nėra šio tyrimo objektas, gali būti naudojami atitinkamai pagal šio straipsnio 16 dalį laikinai leisti tiekti Lietuvos Respublikos rinkai registruoti vaistiniai preparatai pakuotėmis užsienio kalba ir su pakuotės lapeliais, parengtais užsienio kalba, arba neregistruoti vaistiniai preparatai.
 Papildyta straipsnio dalimi:
@@ -1168,8 +1186,10 @@ Papildyta straipsnio dalimi:
 
 14. Vaistinio preparato registruotojas turi pranešti Valstybinei vaistų kontrolės tarnybai ir kitų EEE valstybių, kuriose registruotas vaistinis preparatas, įgaliotoms institucijoms apie veiksmus, kurių jis ėmėsi, kad būtų laikinai ar visiškai nutrauktas vaistinio preparato tiekimas ar inicijuotas vaistinio preparato atšaukimas iš rinkos, kad būtų panaikintas registracijos pažymėjimo galiojimas, kad nebūtų perregistruotas vaistinis preparatas, nurodydamas šių veiksmų priežastis. Jeigu šie veiksmai atliekami vadovaujantis šio įstatymo 66 straipsnio 1 dalyje ar 67 straipsnio 1 dalyje nurodytais pagrindais, vaistinio preparato registruotojas apie tai turi informuoti ir Europos vaistų agentūrą. Vaistinio preparato registruotojas turi pranešti Valstybinei vaistų kontrolės tarnybai ir kitų EEE valstybių, kuriose registruotas vaistinis preparatas, įgaliotoms institucijoms apie minėtus veiksmus ir tais atvejais, kai jie atliekami trečiojoje šalyje vadovaujantis šio įstatymo 66 straipsnio 1 dalyje ar 67 straipsnio 1 dalyje nurodytais pagrindais. Pranešimai turi būti pateikiami nedelsiant, vaistinio preparato registruotojui priėmus sprendimą atlikti minėtus veiksmus.
 
-141. Vaistinio preparato registruotojas turi prisijungti prie Europos Sąjungos kaupyklų sistemos centrinio informacijos ir duomenų maršruto parinktuvo, nurodyto Reglamento (ES) 2016/161 32 straipsnio 1 dalies a punkte (toliau – centrinė sistemos kaupykla).
+141. Vaistinio preparato registruotojas turi vykdyti Reglamente (ES) 2016/161 nustatytas pareigas rinkodaros leidimų turėtojams.
 Papildyta straipsnio dalimi:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+Straipsnio dalies pakeitimai:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 15. Už šio įstatymo nustatytų vaistinio preparato registruotojo pareigų vykdymą atsako vaistinio preparato registruotojas; vaistinio preparato registruotojo atstovo paskyrimas neatleidžia teisės aktų nustatyta tvarka vaistinio preparato registruotojo nuo atsakomybės.
@@ -1265,8 +1285,10 @@ Straipsnio punkto pakeitimai:
 
 6) vykdyti Valstybinės vaistų kontrolės tarnybos nurodymus, susijusius su lygiagrečiai importuojamu vaistiniu preparatu dėl lygiagretaus importo leidimo sąlygų keitimo ir lygiagrečiai importuojamo vaistinio preparato serijų atšaukimo iš rinkos;
 
-7) prisijungti prie centrinės sistemos kaupyklos.
+7) vykdyti Reglamente (ES) 2016/161 nustatytas pareigas asmenims, atsakingiems už lygiagrečiai importuojamų vaistų pateikimą rinkai.
 Papildyta straipsnio punktu:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+Straipsnio punkto pakeitimai:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 13. Kitus reikalavimus, susijusius su lygiagrečiu importu, ir kitas lygiagretaus importo leidimo turėtojo pareigas nustato sveikatos apsaugos ministras.
@@ -1732,7 +1754,11 @@ Straipsnio pakeitimai:
 
 13) savo pagamintus ar importuotus vaistinius preparatus platinti laikantis visų didmeninio platinimo licencijos turėtojui privalomų reikalavimų;
 
-14) turėti vaistų atšaukimo iš rinkos planą ir pranešti Valstybinei vaistų kontrolės tarnybai apie pradedamą vykdyti ir įvykdytą vaistinių preparatų atšaukimą iš rinkos, pateikti visą susijusią informaciją.
+14) turėti vaistų atšaukimo iš rinkos planą ir pranešti Valstybinei vaistų kontrolės tarnybai apie pradedamą vykdyti ir įvykdytą vaistinių preparatų atšaukimą iš rinkos, pateikti visą susijusią informaciją;
+
+15) vykdyti Reglamente (ES) 2016/161 nustatytas pareigas gamintojams.
+Papildyta straipsnio punktu:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
 2. Vykdydamas šio straipsnio 1 dalies 8 punkte nustatytą pareigą, gamybos licencijos turėtojas pats ar kitas jo vardu veikiantis asmuo turi atlikti auditus veikliųjų medžiagų gamintojo gamybos ir platintojo platinimo vietose, kad būtų nustatyta, ar yra laikomasi veikliųjų medžiagų geros gamybos ar geros platinimo praktikos. Gamybos licencijos turėtojas atsako už audito atlikimą ir jo rezultatus ir tais atvejais, kai auditą atlieka kitas jo vardu veikiantis asmuo pagal sutartį.
 
@@ -1999,7 +2025,7 @@ Papildyta straipsnio punktu:
 
 5) įsigyti vaistinius preparatus tik iš juridinių asmenų, turinčių gamybos ar didmeninio platinimo licenciją, išduotą Valstybinės vaistų kontrolės tarnybos, arba asmenų, turinčių gamybos ar didmeninio platinimo licenciją, išduotą kitos EEE valstybės įgaliotos institucijos, išskyrus šio straipsnio 3 dalyje nurodytus atvejus;
 
-6) prisijungti prie Lietuvos nacionalinės kaupyklos;
+6) vykdyti Reglamente (ES) 2016/161 nustatytas pareigas didmenininkams ir asmenims, atsakingiems už lygiagrečiai platinamų vaistų pateikimą rinkai, prisijungti prie Lietuvos nacionalinės kaupyklos, taip pat tikrinti vaistinių preparatų, tiekiamų asmenims, atitinkantiems Reglamento (ES) 2016/161 26 straipsnio 3 dalyje nustatytas sąlygas, ir asmenims, įrašytiems į Asmenų, kuriems tiekiamų vaistinių preparatų pakuočių unikalių identifikatorių autentiškumą tikrina ir juos deaktyvina didmeninio platinimo licencijos turėtojas, sąrašą, pakuočių unikalių identifikatorių autentiškumą ir juos deaktyvinti. Šio įstatymo 8 straipsnio 91 dalyje nurodytų asmenų prašymu saugiu būdu pateikti suvestinę informaciją apie jiems patiektų vaistinių preparatų pakuočių unikalius identifikatorius;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
@@ -2348,7 +2374,7 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
 
-10) prisijungti prie Lietuvos nacionalinės kaupyklos;
+10) vadovaudamasis Reglamento (ES) 2016/161 nuostatomis, tikrinti gyventojams ir kitiems galutiniams vartotojams išduodamų (parduodamų) vaistinių preparatų pakuočių apsaugos priemones, deaktyvinti jų unikalius identifikatorius, prisijungti prie Lietuvos nacionalinės kaupyklos ir vykdyti kitas Reglamente (ES) 2016/161 nustatytas pareigas asmenims, turintiems leidimą arba įgaliotiems tiekti vaistus visuomenei;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
@@ -3358,6 +3384,15 @@ Straipsnio dalies pakeitimai:
 
 2. Išimtiniais atvejais, jeigu Valstybinė vaistų kontrolės tarnyba dėl priežasčių, susijusių su visuomenės sveikata, negali sutikti su šio straipsnio 1 dalyje nurodytomis išvadomis, ji apie tai praneša Europos Komisijai ir Europos vaistų agentūrai.
 
+651 straipsnis. Lietuvos nacionalinės kaupyklos priežiūra
+
+1. Valstybinė vaistų kontrolės tarnyba atlieka Lietuvos nacionalinės kaupyklos priežiūrą.
+
+2. Lietuvos nacionalinės kaupyklos priežiūra vykdoma vadovaujantis sveikatos apsaugos ministro patvirtintomis taisyklėmis, Reglamento (ES) 2016/161 ir kitų Europos Sąjungos teisės aktų, reglamentuojančių nacionalinių kaupyklų priežiūrą, nuostatomis.
+
+Papildyta straipsniu:
+[Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+
 PENKIOLIKTASIS SKIRSNIS
 SANKCIJOS DĖL VAISTINIO PREPARATO REGISTRACIJOS
 Skirsnio pavadinimas keistas:
@@ -3835,7 +3870,7 @@ Priedo pakeitimai:
 [Nr. XII-388](../../pakeitimai/2013/XII-388.md), 2013-06-18, Žin., 2013, Nr. 68-3417 (2013-06-28)
 [Nr. XII-590](../../pakeitimai/2013/XII-590.md), 2013-11-12, Žin., 2013, Nr. 120-6056 (2013-11-23)
 
-part_1a8fcafbf89e4d9ab2d76afe79dd697c_end
+part_9e41df4158144eb0852e2317fc750c2a_end
 
 Pakeitimai:
 
