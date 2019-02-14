@@ -358,7 +358,9 @@ Straipsnio punkto pakeitimai:
 
 2. Jeigu bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamos neviršija valstybės remiamų pajamų bendrai gyvenantiems asmenims arba vienam gyvenančiam asmeniui dydžio, skiriama būsto šildymo išlaidų kompensacija yra lygi faktinėms būsto šildymo išlaidoms, jeigu naudingasis būsto plotas ir atskirų energijos ar kuro rūšių sąnaudos būstui šildyti yra ne didesni už šio įstatymo 12 straipsnyje nustatytus normatyvus.
 
-3. Apskaičiuojant būsto šildymo išlaidas ir karšto vandens išlaidas, centralizuotai tiekiamos šilumos, karšto vandens, kitų būstui šildyti ir karštam vandeniui ruošti naudojamų energijos ir kuro rūšių, kurių kainos reguliuojamos, taip pat geriamojo vandens karštam vandeniui ruošti sąnaudos įvertinamos pagal įstatymų nustatyta tvarka patvirtintas kainas, taikant vienanares centralizuotai tiekiamos šilumos kainas, o kuro, kurio kainos nereguliuojamos ir už kurį atsiskaitoma kas mėnesį pagal apskaitos prietaisų rodmenis, – pagal nustatytas tiekėjų kainas; kietojo ar kitokio kuro, kurio faktinės sąnaudos kiekvieną mėnesį nenustatomos, – pagal savivaldybėse patvirtintas vidutines kainas.
+3. Apskaičiuojant būsto šildymo išlaidas ir karšto vandens išlaidas, centralizuotai tiekiamos šilumos, karšto vandens, kitų būstui šildyti ir karštam vandeniui ruošti naudojamų energijos ir kuro rūšių, kurių kainos reguliuojamos, taip pat geriamojo vandens karštam vandeniui ruošti sąnaudos įvertinamos pagal įstatymų nustatyta tvarka patvirtintas kainas, taikant vienanares ar dvinares centralizuotai tiekiamos šilumos kainas, o kuro, kurio kainos nereguliuojamos ir už kurį atsiskaitoma kas mėnesį pagal apskaitos prietaisų rodmenis, – pagal nustatytas tiekėjų kainas; kietojo ar kitokio kuro, kurio faktinės sąnaudos kiekvieną mėnesį nenustatomos, – pagal savivaldybėse patvirtintas vidutines kainas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1973](../../pakeitimai/2018/XIII-1403.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03172
 
 4. Apskaičiuojant geriamojo vandens išlaidas, geriamojo vandens sąnaudos įvertinamos pagal nustatytas tiekėjų kainas.
 
