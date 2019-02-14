@@ -118,7 +118,10 @@ Bendrosios nuostatos
 
 45. Papildomas vairuotojų mokymas – Susisiekimo ministerijos arba jos įgaliotos institucijos nustatyta tvarka organizuojamas ir vykdomas mokymas:
 
-1) pradedančiųjų vairuotojų, pažeidusių KET reikalavimą (reikalavimus) vykdyti vairuotojų pareigas pėstiesiems, laikytis lenkimo taisyklių, vairuojant nesinaudoti mobiliojo ryšio priemonėmis, laikytis eismo reguliavimo signalų, KET nustatyta tvarka naudoti įspėjamuosius signalus, laikytis važiavimo per sankryžas tvarkos, vairuotojams naudoti saugos diržus, motociklininko šalmus, neviršyti nustatyto greičio daugiau kaip 10 km/h, nevairuoti transporto priemonių neblaiviems, kai nustatomas lengvas neblaivumo laipsnis (daugiau kaip 0 promilių, bet ne daugiau kaip 0,4 promilės), taip pat sukėlusių eismo įvykį, per kurį buvo sutrikdyta eismo dalyvių sveikata;
+1) pradedančiųjų vairuotojų, pažeidusių KET reikalavimą (reikalavimus) vykdyti vairuotojų pareigas pėstiesiems, laikytis lenkimo taisyklių, vairuojant nesinaudoti mobiliojo ryšio priemonėmis, laikytis eismo reguliavimo signalų, KET nustatyta tvarka naudoti įspėjamuosius signalus, laikytis važiavimo per sankryžas tvarkos, vairuotojams naudoti saugos diržus, motociklininko šalmus, neviršyti nustatyto greičio daugiau kaip 10 km/h, nevairuoti transporto priemonių neblaiviems, kai nustatomas daugiau kaip 0 promilių, bet ne daugiau kaip 0,4 promilės neblaivumas, taip pat sukėlusių eismo įvykį, per kurį buvo sutrikdyta eismo dalyvių sveikata (išskyrus atvejus, kai eismo įvykis sukeltas esant baudžiamąją atsakomybę šalinančioms aplinkybėms arba aplinkybėms, kai asmuo netraukiamas administracinėn atsakomybėn);
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1539](../../pakeitimai/2019/XIII-1539.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16597
+[Nr. XIII-1966](../../pakeitimai/2019/XIII-1539.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02746
 
 2) motorinių transporto priemonių vairuotojų, kuriems teisė vairuoti buvo atimta dėl KET pažeidimų.
 
@@ -861,7 +864,10 @@ Papildyta straipsnio dalimi:
 
 4. Vairuotojo pažymėjimai išduodami ne ilgesniam kaip 10 metų laikotarpiui, o teisė vairuoti C1, C1E, C, CE, D1, D1E, D, DE kategorijų transporto priemones galioja ne ilgiau kaip 5 metus nuo vairuotojo pažymėjimo išdavimo dienos.
 
-5. Pradedantiesiems vairuotojams išduodamas 2 metus galiojantis vairuotojo pažymėjimas, kurį jie vidaus reikalų ministro ar jo įgaliotos institucijos nustatyta tvarka turės teisę pakeisti į 10 metų galiojantį vairuotojo pažymėjimą nebaigę papildomo vairuotojų mokymo, jeigu per 2 metus nepažeidė KET reikalavimo (reikalavimų), už kurį (kuriuos) šiame įstatyme numatytas papildomas vairuotojų mokymas, arba nesukėlė eismo įvykio, dėl kurio buvo sutrikdyta eismo dalyvio sveikata. Pradedantysis vairuotojas, pažeidęs KET reikalavimą (reikalavimus), už kurį (kuriuos) šiame įstatyme numatytas papildomas vairuotojų mokymas, papildomą vairuotojų mokymą privalo baigti per vienus metus nuo pažeidimo padarymo datos.
+5. Pradedantiesiems vairuotojams išduodamas 3 metus galiojantis vairuotojo pažymėjimas, kurį jie vidaus reikalų ministro ar jo įgaliotos institucijos nustatyta tvarka po 2 metų nuo jo išdavimo dienos turės teisę pakeisti į 10 metų galiojantį vairuotojo pažymėjimą nebaigę papildomo vairuotojų mokymo, jeigu per 2 metus nuo pradedantiesiems vairuotojams išduodamo vairuotojo pažymėjimo išdavimo dienos nepažeidė KET reikalavimo (reikalavimų), už kurį (kuriuos) šiame įstatyme numatytas papildomas vairuotojų mokymas, arba nesukėlė eismo įvykio, dėl kurio buvo sutrikdyta eismo dalyvio sveikata (išskyrus atvejus, kai eismo įvykis sukeltas esant baudžiamąją atsakomybę šalinančioms aplinkybėms arba aplinkybėms, kai asmuo netraukiamas administracinėn atsakomybėn). Vairuotojas, kuris, būdamas pradedantysis vairuotojas, pažeidė KET reikalavimą (reikalavimus), už kurį (kuriuos) šiame įstatyme numatytas papildomas vairuotojų mokymas, arba sukėlė eismo įvykį, dėl kurio buvo sutrikdyta eismo dalyvio sveikata (išskyrus atvejus, kai eismo įvykis sukeltas esant baudžiamąją atsakomybę šalinančioms aplinkybėms arba aplinkybėms, kai asmuo netraukiamas administracinėn atsakomybėn), papildomą vairuotojų mokymą privalo baigti per vienus metus nuo nutarimo (teismo nuosprendžio), kuriuo asmuo pripažintas padariusiu teisės pažeidimą, įsiteisėjimo dienos ar nuo administracinio nurodymo, surašyto padarius administracinį nusižengimą, įvykdymo dienos. Tais atvejais, kai teismo nuosprendžiu ar baudžiamuoju įsakymu skiriamas areštas arba terminuotas laisvės atėmimas ir paskirtos bausmės vykdymas neatidėtas, papildomą vairuotojų mokymą privaloma baigti per vienus metus nuo paskirtos bausmės atlikimo.
+TAR pastaba. 22 straipsnio 5 dalies nuostatos pradedantiesiems vairuotojams, kuriems vairuotojo pažymėjimas išduotas iki įstatymo Nr. XIII-1539 įsigaliojimo dienos (2019-04-01), netaikomos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1539](../../pakeitimai/2019/XIII-1539.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16597
 
 6. C1, C1E, C, CE, D1, D1E, D, DE kategorijų motorinių transporto priemonių vairuotojai privalo nustatyta tvarka baigti mokymus pradinei profesinei kvalifikacijai įgyti bei periodinius profesinius mokymus.
 
@@ -1004,7 +1010,9 @@ Straipsnio pakeitimai:
 
 2. Teisė vairuoti transporto priemones grąžinama asmeniui, iš kurio teisė vairuoti transporto priemones buvo atimta pagal šio straipsnio 1 dalies 2 punktą, kai jo sveikatos būklė atitinka nustatytus reikalavimus.
 
-3. Asmeniui, kuriam teisė vairuoti transporto priemones buvo atimta dėl KET pažeidimų, teisė vairuoti transporto priemones grąžinama tik jam nustatyta tvarka užbaigus papildomus vairuotojų mokymus.
+3. Asmeniui, kuriam teisė vairuoti transporto priemones buvo atimta dėl KET pažeidimų, teisė vairuoti transporto priemones grąžinama tik jam nustatyta tvarka užbaigus papildomą vairuotojų mokymą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1539](../../pakeitimai/2019/XIII-1539.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16597
 
 4. Asmeniui, iš kurio pagal įstatymus teisė vairuoti transporto priemones buvo atimta dėl teisės pažeidimo padarymo vieniems metams ir ilgiau, teisė vairuoti transporto priemones grąžinama tik pasibaigus šios teisės atėmimo laikui ir baigus papildomą vairuotojų mokymą bei perlaikius vairavimo egzaminą, išskyrus asmenį, kuriam teisė vairuoti transporto priemones buvo atimta už tai, kad jis padarė teisės pažeidimą būdamas neblaivus arba apsvaigęs nuo narkotikų, vaistų ar kitų svaigiųjų medžiagų.
 
@@ -1016,7 +1024,10 @@ Straipsnio pakeitimai:
 
 8. Asmeniui, iš kurio pagal įstatymus teisė vairuoti transporto priemones buvo atimta tris kartus, teisė vairuoti transporto priemones grąžinama ne anksčiau kaip po 10 metų.
 
-9. Pradedantysis vairuotojas, per šio įstatymo 22 straipsnio 5 dalyje nustatytus terminus nebaigęs papildomo vairuotojų mokymo, praranda teisę vairuoti transporto priemones ir jo turimas 2 metus galiojęs vairuotojo pažymėjimas nekeičiamas į 10 metų galiojantį vairuotojo pažymėjimą. Šiuo atveju pradedančiajam vairuotojui teisė vairuoti transporto priemones grąžinama tik perlaikius vairavimo egzaminą ir išduodamas 2 metus galiojantis vairuotojo pažymėjimas, kurį jis turės teisę pakeisti į 10 metų galiojantį vairuotojo pažymėjimą šio įstatymo 22 straipsnyje nustatyta tvarka.
+9. Vairuotojas, kuris, būdamas pradedantysis vairuotojas, pažeidė KET reikalavimą (reikalavimus), už kurį (kuriuos) šiame įstatyme numatytas papildomas vairuotojų mokymas, arba sukėlė eismo įvykį, dėl kurio buvo sutrikdyta eismo dalyvio sveikata (išskyrus atvejus, kai eismo įvykis sukeltas esant baudžiamąją atsakomybę šalinančioms aplinkybėms arba aplinkybėms, kai asmuo netraukiamas administracinėn atsakomybėn), ir per šio įstatymo 22 straipsnio 5 dalyje nustatytus terminus nebaigė papildomo vairuotojų mokymo, praranda teisę vairuoti transporto priemones. Šiuo atveju vairuotojui teisė vairuoti transporto priemones grąžinama tik perlaikius vairavimo egzaminą ir išduodamas 3 metus galiojantis vairuotojo pažymėjimas, kurį jis turės teisę pakeisti į 10 metų galiojantį vairuotojo pažymėjimą šio įstatymo 22 straipsnyje nustatyta tvarka.
+TAR pastaba. 24 straipsnio 9 dalies nuostatos pradedantiesiems vairuotojams, kuriems vairuotojo pažymėjimas išduotas iki įstatymo Nr. XIII-1539 įsigaliojimo dienos (2019-04-01), netaikomos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1539](../../pakeitimai/2019/XIII-1539.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16597
 
 Straipsnio pakeitimai:
 [Nr. XII-360](../../pakeitimai/2013/XII-360.md), 2013-06-13, Žin., 2013, Nr. 68-3401 (2013-06-28)
@@ -1105,9 +1116,10 @@ Pakeistas straipsnio pavadinimas:
 
 3. Laikinai, kaip nurodyta šio straipsnio 2 dalyje, registruotos motorinės transporto priemonės ir (ar) priekabos ženklinamos laikinaisiais valstybinio registracijos numerio ženklais, ant kurių nurodomas jų galiojimo (motorinės transporto priemonės ir (ar) priekabos registracijos) terminas.
 
-4. Vidaus reikalų ministro nustatyta tvarka nustačius, kad neatlikta ar negalioja motorinės transporto priemonės ir (ar) priekabos privalomoji techninė apžiūra arba kad motorinė transporto priemonė ir (ar) priekaba neapdrausta transporto priemonių valdytojų civilinės atsakomybės privalomuoju draudimu, arba kad nesumokėti valstybės nustatyti su transporto priemone ar jos dalyvavimu viešajame eisme susiję mokesčiai, Lietuvos Respublikos kelių transporto priemonių registro tvarkytojo sprendimu leidimas tokiai motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme sustabdomas (išskyrus motorines transporto priemones ir (ar) priekabas, turinčias leidimą nuvykti į transporto priemonių techninės apžiūros įmonę privalomosios techninės apžiūros atlikti). Pašalinus priežastis, lėmusias motorinės transporto priemonės ir (ar) priekabos leidimo dalyvauti viešajame eisme sustabdymą, Lietuvos Respublikos kelių transporto priemonių registro tvarkytojas panaikina šio leidimo sustabdymą ir motorinė transporto priemonė ir (ar) priekaba vėl gali dalyvauti viešajame eisme. Draudimo motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme metu šių transporto priemonių ir (ar) priekabų valstybinio registracijos numerio ženklai laikomi negaliojančiais.
+4. Vidaus reikalų ministro nustatyta tvarka nustačius, kad neatlikta ar negalioja motorinės transporto priemonės ir (ar) priekabos privalomoji techninė apžiūra arba kad motorinė transporto priemonė ir (ar) priekaba neapdrausta transporto priemonių valdytojų civilinės atsakomybės privalomuoju draudimu, arba kad nesumokėti valstybės nustatyti su transporto priemone ar jos dalyvavimu viešajame eisme susiję mokesčiai, vidaus reikalų ministro nustatyta tvarka leidimas tokiai motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme sustabdomas (išskyrus motorines transporto priemones ir (ar) priekabas, turinčias leidimą nuvykti į transporto priemonių techninės apžiūros įmonę privalomosios techninės apžiūros atlikti). Vidaus reikalų ministro nustatyta tvarka nustačius, kad motorinės transporto priemonės ir (ar) priekabos savininkas ir valdytojas išregistruoti iš Juridinių asmenų registro (kai motorinės transporto priemonės ir (ar) priekabos savininkas ar valdytojas yra juridinis asmuo) arba mirę, po 14 dienų nuo šių aplinkybių paaiškėjimo dienos, jeigu per šį laikotarpį neįregistruojamas naujas transporto priemonės savininkas ar valdytojas, vidaus reikalų ministro nustatyta tvarka sustabdomas leidimas tokiai motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme. Šiuo atveju informacija apie ketinimą sustabdyti leidimą transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme išviešinama vidaus reikalų ministro nustatyta tvarka. Pašalinus priežastis, lėmusias motorinės transporto priemonės ir (ar) priekabos leidimo dalyvauti viešajame eisme sustabdymą (motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties atveju, įregistravus naują motorinės transporto priemonės ir (ar) priekabos savininką ar valdytoją Lietuvos Respublikos kelių transporto priemonių registre), Lietuvos Respublikos kelių transporto priemonių registro tvarkytojas panaikina šio leidimo sustabdymą ir motorinė transporto priemonė ir (ar) priekaba vėl gali dalyvauti viešajame eisme. Motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties atveju, iki bus įregistruotas naujas motorinės transporto priemonės ir (ar) priekabos savininkas, bet ne ilgesniam kaip vienų metų laikotarpiui nuo motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties aplinkybių nustatymo, gali būti registruojamas tik motorinės transporto priemonės ir (ar) priekabos valdytojas. Sustabdžius leidimą motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme, leidimo sustabdymo metu šių transporto priemonių ir (ar) priekabų valstybinio registracijos numerio ženklai laikomi negaliojančiais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-692](../../pakeitimai/2017/XIII-107.md), 2017-10-19, paskelbta TAR 2017-10-27, i. k. 2017-16995
+[Nr. XIII-1539](../../pakeitimai/2019/XIII-1539.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16597
 
 5. Neteko galios nuo 2018-05-20
 Straipsnio dalies naikinimas:
@@ -1613,3 +1625,13 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-974](../../pakeitimai/2017/XIII-974.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21733
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 13 ir 22 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1539](../../pakeitimai/2019/XIII-1539.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16597
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2, 22, 24 ir 27 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1966](../../pakeitimai/2019/XIII-1539.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02746
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2, 22, 24 ir 27 straipsnių pakeitimo įstatymo Nr. XIII-1539 1 straipsnio pakeitimo įstatymas
