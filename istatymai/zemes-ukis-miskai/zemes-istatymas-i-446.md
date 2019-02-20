@@ -924,7 +924,13 @@ VI skyrius
 
 14) organizuoja žemės išteklių naudojimo stebėseną;
 
-15) atlieka kitas šio ir kitų įstatymų jai nustatytas funkcijas.
+15) kai yra pagrindas manyti, kad viešasis interesas pažeistas valstybinės žemės naudojimo, valdymo ir disponavimo ja srityje, kreipiasi į teismą dėl viešojo intereso gynimo, išskyrus atvejus, kai viešasis interesas pažeistas dėl Nacionalinės žemės tarnybos arba institucijų, kurių funkcijas ji perėmė, veiksmų ar neveikimo. Tais atvejais, kai viešasis interesas pažeistas dėl Nacionalinės žemės tarnybos arba institucijų, kurių funkcijas ji perėmė, veiksmų ar neveikimo, Nacionalinė žemės tarnyba dėl viešojo intereso gynimo kreipiasi į prokuratūrą;
+Papildyta straipsnio punktu:
+[Nr. XIII-1967](../../pakeitimai/2019/XIII-1967.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02747
+
+16) atlieka kitas šio ir kitų įstatymų jai nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-1967](../../pakeitimai/2019/XIII-1967.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02747
 
 4. Savivaldybės institucijos savivaldybės teritorijoje:
 
@@ -1817,3 +1823,8 @@ Lietuvos Respublikos žemės įstatymo Nr. I-446 7 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1268](../../pakeitimai/2018/XIII-1268.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10513
 Lietuvos Respublikos žemės įstatymo Nr. I-446 9 ir 10 straipsnių pakeitimo ir Įstatymo papildymo 31-1 straipsniu įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1967](../../pakeitimai/2019/XIII-1967.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02747
+Lietuvos Respublikos žemės įstatymo Nr. I-446 32 straipsnio pakeitimo įstatymas
