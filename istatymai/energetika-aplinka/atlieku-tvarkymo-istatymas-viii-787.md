@@ -1473,7 +1473,9 @@ Straipsnio dalies pakeitimai:
 
 3. Siekdami įvykdyti šio straipsnio 1 dalies 2 punkte nustatytą pareigą, baterijų ir akumuliatorių gamintojai ir importuotojai gali diegti savivaldybės organizuojamą komunalinių atliekų tvarkymo sistemą papildančias baterijų ir akumuliatorių atliekų surinkimo sistemas.
 
-4. Baterijų ir akumuliatorių gamintojams ir importuotojams draudžiama tiekti Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius, kuriuose viršijamas sveikatos apsaugos ministro nustatytas gyvsidabrio ir kadmio kiekis.
+4. Baterijų ir akumuliatorių gamintojams ir importuotojams draudžiama tiekti Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius, kuriuose viršijamas ūkio ministro nustatytas gyvsidabrio ir kadmio kiekis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
 
 5. Baterijų ir akumuliatorių gamintojai ir importuotojai ūkio ministro nustatyta tvarka privalo ženklinti tiekiamas Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius.
 
