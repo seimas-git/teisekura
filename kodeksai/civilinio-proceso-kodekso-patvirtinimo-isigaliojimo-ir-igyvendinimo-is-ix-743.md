@@ -169,22 +169,18 @@ Civilinio proceso tikslai – ginti asmenų, kurių materialinės subjektinės t
 5. Teismas, nagrinėdamas bylas, taiko Europos Sąjungos teisės normas ir vadovaujasi Europos Sąjungos teisminių institucijų sprendimais, preliminariais nutarimais Europos Sąjungos teisės aktų aiškinimo ir galiojimo klausimais. Teismas, kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, kurį išnagrinėti būtina, kad sprendimas byloje būtų priimtas, turi teisę sustabdyti bylos nagrinėjimą ir kreiptis į kompetentingą Europos Sąjungos teisminę instituciją su prašymu pateikti dėl to preliminarų nutarimą. Teismas, kuris yra galutinė instancija nagrinėjamoje byloje ir kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, privalo prašyti kompetentingos Europos Sąjungos teisminės institucijos preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu.
 
 6. Teismas, nagrinėdamas bylas, taiko Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos ar jos protokolų nuostatas ir vadovaujasi Europos Žmogaus Teisių Teismo sprendimais. Lietuvos Aukščiausiasis Teismas, kai tai susiję su jo nagrinėjama byla, gali kreiptis į Europos Žmogaus Teisių Teismą su prašymu pateikti konsultacinę išvadą dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
-TAR pastaba. Papildymas 6 dalimi įsigalioja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dieną.
 Papildyta straipsnio dalimi:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
 7. Jeigu nėra įstatymo, reglamentuojančio ginčo materialinį arba procesinį santykį, teismas taiko įstatymą, reglamentuojantį panašius santykius (įstatymo analogija), o jeigu ir tokio įstatymo nėra, teismas vadovaujasi bendraisiais teisės principais (teisės analogija). Pagal analogiją negali būti taikomos specialiosios, t. y. bendrųjų taisyklių išimtis numatančios, teisės normos.
-TAR pastaba. Buvusi 6 dalis laikoma 7 dalimi nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos (2018-08-01).
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
 8. Jeigu įstatymai ar ginčo šalių susitarimas numato, kad tam tikrus klausimus teismas sprendžia savo nuožiūra, teismas tai darydamas privalo vadovautis teisingumo, protingumo ir sąžiningumo kriterijais.
-TAR pastaba. Buvusi 7 dalis laikoma 8 dalimi nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos (2018-08-01).
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
 9. Civilinių bylų procesas vyksta pagal bylos nagrinėjimo, atskirų procesinių veiksmų atlikimo arba teismo sprendimo vykdymo metu galiojančius civilinio proceso įstatymus.
-TAR pastaba. Buvusi 8 dalis laikoma 9 dalimi nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos (2018-08-01).
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
 
@@ -2542,7 +2538,6 @@ Bylos sustabdymas – procesinių veiksmų, kuriais siekiama bylą išspręsti i
 10) kitais įstatymų numatytais atvejais.
 
 2. Lietuvos Aukščiausiasis Teismas sustabdo bylą, kai kreipiasi į Europos Žmogaus Teisių Teismą šio Kodekso 3 straipsnio 6 dalyje nustatyta tvarka ir pagrindais.
-TAR pastaba. Papildymas 2 dalimi įsigalioja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dieną (2018-08-01).
 
 Straipsnio pakeitimai:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
@@ -2563,8 +2558,6 @@ Teismas gali dalyvaujančių byloje asmenų pareiškimu ar savo iniciatyva susta
 
 165 straipsnis. Teismo nutarčių dėl bylos sustabdymo apskundimas
 
-Dėl teismo nutarties sustabdyti bylą, išskyrus nutartį sustabdyti bylą dėl kreipimosi į kompetentingą Europos Sąjungos teisminę instituciją, Konstitucinį Teismą ar administracinį teismą, gali būti duodamas atskirasis skundas.
-1 dalies redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos (2018-08-01):
 Dėl teismo nutarties sustabdyti bylą, išskyrus nutartį sustabdyti bylą dėl kreipimosi į kompetentingą Europos Sąjungos teisminę instituciją, Europos Žmogaus Teisių Teismą, Konstitucinį Teismą ar administracinį teismą, gali būti duodamas atskirasis skundas.
 
 Straipsnio pakeitimai:
@@ -4286,8 +4279,11 @@ Apeliacinį skundą turi teisę paduoti dalyvaujantys byloje asmenys.
 2. Apeliacinio skundo argumentai išdėstomi glausta forma ir turi atitikti apeliacinio skundo dalyką ir pagrindą. Apeliacinis skundas negali būti grindžiamas aplinkybėmis, kurios nebuvo nurodytos pirmosios instancijos teisme.
 
 3. Apeliacinį skundą surašo advokatas. Juridinio asmens apeliacinį skundą taip pat gali surašyti juridinio asmens darbuotojai ar valstybės tarnautojai, turintys aukštąjį universitetinį teisinį išsilavinimą. Jeigu apeliantas yra fizinis asmuo, turintis aukštąjį universitetinį teisinį išsilavinimą, surašyti apeliacinį skundą turi teisę jis pats. Be to, apeliacinį skundą gali surašyti šio Kodekso 56 straipsnio 1 dalies 4, 5, 6 ir 7 punktuose nurodyti asmenys. Apeliacinį skundą pasirašo jį paduodantis asmuo ir skundą surašęs asmuo.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos civilinio proceso kodekso 306 straipsnio 3 dalis (2016 m. lapkričio 8 d. redakcija; TAR, 2016-11-17, Nr. 26956) prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, konstituciniam teisinės valstybės principui.
 Papildyta straipsnio dalimi:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+Straipsnio dalies pakeitimai:
+[Nr. KT9-N3/2019](../pakeitimai/2019/KT9-N3_2019.md), 2019-03-01, paskelbta TAR 2019-03-01, i. k. 2019-03464
 
 4. Kartu su apeliaciniu skundu turi būti pateikiami įrodymai, numatyti šio Kodekso 314 straipsnyje, ir motyvai, kodėl įrodymai nebuvo pateikti anksčiau (jeigu apeliantas jų turi), taip pat duomenys apie tai, kad už skundą sumokėtas žyminis mokestis (arba kad nuo žyminio mokesčio apeliantas atleistas, arba kad žyminio mokesčio sumokėjimas atidėtas).
 Straipsnio dalies numeracijos pakeitimas:
@@ -5042,8 +5038,6 @@ Straipsnio pakeitimai:
 
 1. Procesas gali būti atnaujinamas, jei yra šie pagrindai:
 
-1) kai Europos Žmogaus Teisių Teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika, arba kai Europos Žmogaus Teisių Teismas nagrinėjamą peticiją išbraukia iš bylų sąrašo taikaus susitarimo ar vienašalės deklaracijos pagrindu, jeigu taikiu susitarimu ar vienašale deklaracija pripažįstama, kad Lietuvos Respublikos teismų sprendimais, nutartimis ar nutarimais civilinėse bylose buvo pažeistos Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ir (ar) jos papildomuose protokoluose, kurių dalyvė yra Lietuvos Respublika, nustatytos pareiškėjų teisės dėl Lietuvos Respublikos teismų sprendimų, nutarčių ar nutarimų civilinėse bylose;
-1 punkto redakcija nuo Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos protokolo Nr. 16 įsigaliojimo Lietuvos Respublikai dienos (2018-08-01):
 1) kai Europos Žmogaus Teisių Teismas pripažįsta, kad Lietuvos Respublikos teismų sprendimai, nutartys ar nutarimai civilinėse bylose prieštarauja Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijai ir (ar) jos papildomiems protokolams, kurių dalyvė yra Lietuvos Respublika, arba kai Europos Žmogaus Teisių Teismas nagrinėjamą peticiją išbraukia iš bylų sąrašo taikaus susitarimo ar vienašalės deklaracijos pagrindu, jeigu taikiu susitarimu ar vienašale deklaracija pripažįstama, kad Lietuvos Respublikos teismų sprendimais, nutartimis ar nutarimais civilinėse bylose buvo pažeistos Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ir (ar) jos papildomuose protokoluose, kurių dalyvė yra Lietuvos Respublika, nustatytos pareiškėjų teisės dėl Lietuvos Respublikos teismų sprendimų, nutarčių ar nutarimų civilinėse bylose;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1772](../pakeitimai/2015/XII-1772.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09613
@@ -11301,3 +11295,8 @@ Dėl Lietuvos Respublikos civilinio proceso kodekso 93 straipsnio 6 dalies atiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1846](../pakeitimai/2018/XIII-535--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21876
 Lietuvos Respublikos civilinio proceso kodekso 10, 192 ir 263 straipsnių pakeitimo įstatymas
+
+38.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT9-N3/2019](../pakeitimai/2019/KT9-N3_2019.md), 2019-03-01, paskelbta TAR 2019-03-01, i. k. 2019-03464
+Dėl Lietuvos Respublikos civilinio proceso kodekso 306 straipsnio 3 dalies atitikties Lietuvos Respublikos Konstitucijai
