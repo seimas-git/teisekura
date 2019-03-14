@@ -69,13 +69,18 @@ Straipsnio dalies pakeitimai:
 
 18. Savivaldybės tarybos dauguma – savivaldybės tarybos narių frakcija ir (ar) savivaldybės tarybos narių grupė, delegavusios (delegavusi) savo kandidatų į savivaldybės vykdomąją instituciją arba mero pavaduotojo pareigas ir pirmajame ar kitame savivaldybės tarybos posėdyje viešu pareiškimu, įteiktu posėdžio pirmininkui, pateikusios (pateikusi) savo veiklos programą, taip pat savivaldybės tarybos narių frakcija ir (ar) savivaldybės tarybos narių grupė, viešu pareiškimu nedeklaravusios (nedeklaravusi), kad nedalyvauja sudarant savivaldybės vykdomąją instituciją, ir nedelegavusios (nedelegavusi) į mero pavaduotojo pareigas savo kandidatų.
 
-19. Savivaldybės tarybos mažuma (opozicija) – savivaldybės tarybos narių frakcija ir (ar) savivaldybės tarybos narių grupė, pirmajame ar kitame savivaldybės tarybos posėdyje viešu pareiškimu, įteiktu posėdžio pirmininkui, deklaravusios (deklaravusi), kad nesiūlo savo kandidato sudarant savivaldybės vykdomąją instituciją, nedelegavusios (nedelegavusi) savo kandidatų į mero pavaduotojo pareigas ir pateikusios (pateikusi) savo veiklos kryptis.
+19. Savivaldybės tarybos opozicija – savivaldybės tarybos mažumai priklausanti savivaldybės tarybos narių frakcija (frakcijos) ir (ar) savivaldybės tarybos narių grupė (grupės), pirmajame ar kitame savivaldybės tarybos posėdyje viešu pareiškimu, įteiktu posėdžio pirmininkui, deklaravusios (deklaravusi), kad nesiūlo savo kandidato sudarant savivaldybės vykdomąją instituciją, nedelegavusios (nedelegavusi) savo kandidatų į mero pavaduotojo pareigas ir pateikusios (pateikusi) savo veiklos kryptis.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 20. Išplėstinė seniūnaičių sueiga – seniūnaičių ir seniūnijos aptarnaujamoje teritorijoje veikiančių bendruomeninių organizacijų deleguotų atstovų susirinkimas, kuriame sprendžiami šio įstatymo nustatyti klausimai.
 Papildyta straipsnio dalimi:
 [Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
+
+21. Savivaldybės tarybos mažuma – savivaldybės tarybos daugumai nepriklausantys savivaldybės tarybos nariai.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 Straipsnio pakeitimai:
 [Nr. XI-1327](../../pakeitimai/2011/XI-1327.md), 2011-04-19, Žin., 2011, Nr. 52-2504 (2011-05-03)
@@ -395,9 +400,10 @@ VIEŠŲJŲ IR ADMINISTRACINIŲ PASLAUGŲ TEIKIMAS
 
 9 straipsnis. Viešųjų paslaugų teikimo administravimas
 
-1. Savivaldybė administruoja ir užtikrina viešųjų paslaugų teikimą gyventojams, nustatydama šių paslaugų teikimo būdą, taisykles ir režimą, steigdama biudžetines ir viešąsias įstaigas, įstatymų ir kitų teisės aktų nustatyta tvarka parinkdama viešųjų paslaugų teikėjus ir įgyvendindama viešųjų paslaugų teikimo priežiūrą ir kontrolę.
+1. Savivaldybė administruoja ir užtikrina viešųjų paslaugų teikimą gyventojams, nustatydama šių paslaugų teikimo būdą, taisykles ir režimą, steigdama biudžetines ir viešąsias įstaigas, savivaldybės įmones, akcines bendroves, įstatymų ir kitų teisės aktų nustatyta tvarka parinkdama viešųjų paslaugų teikėjus ir įgyvendindama viešųjų paslaugų teikimo priežiūrą ir kontrolę.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 2. Savivaldybė steigia naujus viešųjų paslaugų teikėjus tik tais atvejais, kai kiti teikėjai viešųjų paslaugų neteikia arba negali jų teikti gyventojams geros kokybės ir už mažesnę kainą. Tais atvejais, kai viešąją paslaugą teikia ne savivaldybės biudžetinė įstaiga ir viešosios paslaugos teikimas yra ūkinė veikla, kaip ji apibrėžta Lietuvos Respublikos konkurencijos įstatyme, turi būti įgyvendinti šio įstatymo 91 straipsnyje nustatyti reikalavimai. Ūkine veikla nelaikoma tokia viešosios paslaugos teikėjo veikla, kuri papildo jo teikiamą viešąją paslaugą ir teikiama tik kartu su šia viešąja paslauga.
 Straipsnio dalies pakeitimai:
@@ -548,7 +554,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1595](../../pakeitimai/2015/XII-1595.md), 2015-03-26, paskelbta TAR 2015-03-31, i. k. 2015-04843
 
-2) gali būti posėdžio pirmininkui įteikiami vieši pareiškimai dėl savivaldybės tarybos narių vienijimosi į frakcijas, dėl savivaldybės tarybos daugumos ir savivaldybės tarybos mažumos (opozicijos) sudarymo;
+2) gali būti posėdžio pirmininkui įteikiami vieši pareiškimai dėl savivaldybės tarybos narių vienijimosi į frakcijas, dėl savivaldybės tarybos daugumos ir savivaldybės tarybos opozicijos sudarymo;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 3) priimamas sprendimas dėl savivaldybės administracijos direktoriaus (direktoriaus pavaduotojo) atleidimo iš pareigų, nes baigėsi jo įgaliojimų laikas, ir mero, o jeigu meras neišrinktas, jo pareigas laikinai einančio savivaldybės tarybos nario siūlymu dėl pavedimo savivaldybės administracijos direktoriui, savivaldybės administracijos direktoriaus pavaduotojui ar kitam savivaldybės administracijos valstybės tarnautojui eiti savivaldybės administracijos direktoriaus pareigas tol, kol bus paskirtas savivaldybės administracijos direktorius (direktoriaus pavaduotojas) naujai kadencijai;
 Straipsnio punkto pakeitimai:
@@ -572,22 +580,30 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
 
-9. Savivaldybės tarybos sprendimai priimami posėdyje dalyvaujančių tarybos narių balsų dauguma. Jeigu balsai pasiskirsto po lygiai, lemia mero balsas. Jeigu meras posėdyje nedalyvauja, o balsai pasiskirsto po lygiai, laikoma, kad sprendimas nepriimtas. Dėl savivaldybės tarybos posėdžiuose svarstomų klausimų balsuojama atvirai, išskyrus atvejus, kai skiriamas mero pavaduotojas, savivaldybės administracijos direktorius, savivaldybės administracijos direktoriaus pavaduotojai, sprendžiamas mero įgaliojimų netekimo prieš terminą, mero nušalinimo klausimas, sprendžiamas nepasitikėjimo mero pavaduotojais, savivaldybės administracijos direktoriumi, savivaldybės administracijos direktoriaus pavaduotojais klausimas. Slaptas balsavimas reglamente nustatyta tvarka galimas ir tais atvejais, kai skiriami Kontrolės komiteto pirmininkas, Kontrolės komiteto pirmininko pavaduotojas, Etikos komisijos pirmininkas, Antikorupcijos komisijos pirmininkas, sprendžiamas nepasitikėjimo Kontrolės komiteto pirmininku, Kontrolės komiteto pirmininko pavaduotoju, Etikos komisijos pirmininku, Antikorupcijos komisijos pirmininku klausimas. Duomenys apie kiekvieno tarybos nario balsavimą, išskyrus atvejus, kai balsuojama slaptai, yra vieši. Kiekvieno tarybos nario balsavimo rezultatai turi būti saugomi informacinėse laikmenose ir skelbiami savivaldybės interneto svetainėje.
+9. Savivaldybės tarybos sprendimai priimami posėdyje dalyvaujančių tarybos narių balsų dauguma. Jeigu balsai pasiskirsto po lygiai (balsai laikomi pasiskirsčiusiais po lygiai tada, kai balsų „už“ gauta tiek pat, kiek „prieš“ ir „susilaikiusių“ kartu sudėjus), lemia mero balsas. Jeigu meras posėdyje nedalyvauja, o balsai pasiskirsto po lygiai, laikoma, kad sprendimas nepriimtas. Dėl savivaldybės tarybos posėdžiuose svarstomų klausimų balsuojama atvirai, išskyrus atvejus, kai skiriamas mero pavaduotojas, savivaldybės administracijos direktorius, savivaldybės administracijos direktoriaus pavaduotojai, sprendžiamas mero įgaliojimų netekimo prieš terminą, mero nušalinimo klausimas, sprendžiamas nepasitikėjimo mero pavaduotojais, savivaldybės administracijos direktoriumi, savivaldybės administracijos direktoriaus pavaduotojais klausimas. Slaptas balsavimas reglamente nustatyta tvarka galimas ir tais atvejais, kai skiriami Kontrolės komiteto pirmininkas, Kontrolės komiteto pirmininko pavaduotojas, Etikos komisijos pirmininkas, Antikorupcijos komisijos pirmininkas, sprendžiamas nepasitikėjimo Kontrolės komiteto pirmininku, Kontrolės komiteto pirmininko pavaduotoju, Etikos komisijos pirmininku, Antikorupcijos komisijos pirmininku klausimas. Duomenys apie kiekvieno tarybos nario balsavimą, išskyrus atvejus, kai balsuojama slaptai, yra vieši. Kiekvieno tarybos nario balsavimo rezultatai turi būti saugomi informacinėse laikmenose ir skelbiami savivaldybės interneto svetainėje.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1621](../../pakeitimai/2015/XII-1621.md), 2015-04-16, paskelbta TAR 2015-04-30, i. k. 2015-06522
 [Nr. XII-1887](../../pakeitimai/2016/XII-1887.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11178
 [Nr. XII-2278](../../pakeitimai/2016/XII-1887.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06429
 [Nr. XII-2495](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19348
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
-10. Tarybos narys savivaldybės tarybos posėdyje prieš pradedant svarstyti klausimą, kuris jam sukelia interesų konfliktą, privalo informuoti savivaldybės tarybą apie esamą interesų konfliktą, pareikšti apie nusišalinimą ir, jeigu savivaldybės taryba nusišalinimą priima, jokia forma nedalyvauti toliau svarstant šį klausimą. Savivaldybės taryba gali motyvuotu sprendimu, vadovaudamasi Vyriausiosios tarnybinės etikos komisijos patvirtintais kriterijais, pareikšto nusišalinimo nepriimti ir įpareigoti tarybos narį dalyvauti toliau svarstant šį klausimą. Duomenys apie sprendimą nepriimti pareikšto nusišalinimo kartu su svarstyto klausimo balsavimo rezultatais skelbiami savivaldybės interneto svetainėje ir per penkias darbo dienas nuo sprendimo priėmimo dienos elektroninėmis priemonėmis pateikiami Vyriausiajai tarnybinės etikos komisijai jos nustatyta tvarka.
+10. Tarybos narys savivaldybės tarybos posėdyje prieš pradedant svarstyti klausimą, kuris jam sukelia interesų konfliktą, privalo informuoti savivaldybės tarybą apie esamą interesų konfliktą, pareikšti apie nusišalinimą ir, jeigu savivaldybės taryba nusišalinimą priima, jokia forma nedalyvauti toliau svarstant šį klausimą. Savivaldybės taryba gali motyvuotu sprendimu, vadovaudamasi Vyriausiosios tarnybinės etikos komisijos patvirtintais kriterijais, pareikšto nusišalinimo nepriimti ir įpareigoti tarybos narį dalyvauti toliau svarstant šį klausimą. Balsavimas dėl tarybos nario nusišalinimo nepriėmimo vyksta prieš pradedant svarstyti klausimą, kuris tarybos nariui sukelia interesų konfliktą. Duomenys apie sprendimą nepriimti pareikšto nusišalinimo kartu su svarstyto klausimo balsavimo rezultatais skelbiami savivaldybės interneto svetainėje ir per 5 darbo dienas nuo sprendimo priėmimo dienos elektroninėmis priemonėmis pateikiami Vyriausiajai tarnybinės etikos komisijai jos nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2182](../../pakeitimai/2015/XII-1570.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20884
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 11. Savivaldybės tarybos posėdžiai yra atviri. Posėdžio pirmininkas turi teisę leisti posėdyje kalbėti kviestiems asmenims. Jeigu savivaldybės tarybos posėdyje svarstomas klausimas yra susijęs su kitais posėdyje dalyvaujančiais asmenimis, jiems leidžiama užduoti klausimus pranešėjams ir kalbėti reglamento nustatyta tvarka. Kai yra techninės galimybės, savivaldybės tarybos nustatyta tvarka jos posėdžiai transliuojami savivaldybės interneto svetainėje.
 
 12. Kai posėdyje svarstomas su valstybės, tarnybos ar komercine paslaptimi susijęs klausimas, savivaldybės taryba gali nuspręsti jį nagrinėti uždarame posėdyje.
 
-13. Savivaldybės tarybos posėdžiai protokoluojami. Posėdžių protokolus ir savivaldybės tarybos sprendimus privalo pasirašyti tam posėdžiui pirmininkavęs meras, jo pavaduotojas ar kitas tarybos narys. Savivaldybės tarybos posėdžių protokolus turi pasirašyti ir savivaldybės tarybos sekretorius, o jeigu jo nėra, – mero paskirtas politinio (asmeninio) pasitikėjimo valstybės tarnautojas arba savivaldybės administracijos direktoriaus (kai yra gautas mero pritarimas) paskirtas valstybės tarnautojas arba darbuotojas, dirbantis savivaldybės administracijoje pagal darbo sutartį.
+13. Savivaldybės tarybos posėdžiai protokoluojami. Posėdžių protokolus ir savivaldybės tarybos sprendimus privalo pasirašyti tam posėdžiui pirmininkavęs meras, jo pavaduotojas ar kitas tarybos narys. Savivaldybės tarybos posėdžių protokolus turi pasirašyti ir savivaldybės tarybos sekretorius, o jeigu jo nėra, – mero paskirtas politinio (asmeninio) pasitikėjimo valstybės tarnautojas arba savivaldybės administracijos direktoriaus (kai yra gautas mero pritarimas) paskirtas valstybės tarnautojas arba darbuotojas, dirbantis savivaldybės administracijoje pagal darbo sutartį. Protokolai paskelbiami savivaldybės interneto svetainėje ne vėliau kaip per 7 darbo dienas po savivaldybės tarybos posėdžio.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
+
+14. Tarybos posėdžių metu daromas garso ir (ar) vaizdo įrašas. Svarstant valstybės, tarnybos, komercinę paslaptį sudarančią, su asmens duomenimis, kurių viešinimas neatitiktų 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas) (OL 2016 L 119, p. 1) (toliau – Reglamentas (ES) 2016/679) reikalavimų, susijusią informaciją, ir (ar) teisės aktų, kuriuose yra valstybės, tarnybos, komercinę paslaptį sudarančios, su asmens duomenimis, kurių viešinimas neatitiktų Reglamento (ES) 2016/679 reikalavimų, susijusios informacijos, projektus, garso ir (ar) vaizdo įrašai nedaromi. Tarybos posėdžių garso ir (ar) vaizdo įrašai yra vieši ir Reglamento (ES) 2016/679 ir Lietuvos Respublikos dokumentų ir archyvų įstatymo nustatyta tvarka saugomi informacinėse laikmenose ir skelbiami savivaldybės interneto svetainėje.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 Straipsnio pakeitimai:
 [Nr. XI-971](../../pakeitimai/2010/XI-971.md), 2010-06-30, Žin., 2010, Nr. 86-4525 (2010-07-20)
@@ -603,7 +619,9 @@ Straipsnio pakeitimai:
 
 2. Komitetai sudaromi ne mažiau kaip iš 3 tarybos narių savivaldybės tarybos sprendimu. Kiekvienoje savivaldybėje privaloma sudaryti Kontrolės komitetą. Į Kontrolės komitetą įeina vienodas visų savivaldybės tarybos narių frakcijų ir savivaldybės tarybos narių grupės, jeigu ją sudaro ne mažiau kaip 3 savivaldybės tarybos nariai, deleguotų atstovų skaičius. Sudarant kitus komitetus, laikomasi proporcinio daugumos ir mažumos atstovavimo principo. Komitetų ir jų narių skaičių, komitetų įgaliojimus, išskyrus Kontrolės komitetą, nustato savivaldybės taryba. Kontrolės komiteto įgaliojimus savivaldybės taryba nustato atsižvelgdama į šio straipsnio 4 dalį. Komitetų darbo tvarka nustatoma reglamente.
 
-3. Komitetų, išskyrus Kontrolės komitetą, pirmininkus ir jų pavaduotojus mero siūlymu skiria komitetai. Tą pačią kandidatūrą meras gali siūlyti du kartus. Kontrolės komiteto pirmininką savivaldybės tarybos mažumos (opozicijos) siūlymu, Kontrolės komiteto pirmininko pavaduotoją mero siūlymu skiria savivaldybės taryba reglamento nustatyta tvarka. Jeigu savivaldybės tarybos mažuma (opozicija) nepasiūlo Kontrolės komiteto pirmininko kandidatūros arba jeigu nėra paskelbta savivaldybės tarybos mažuma (opozicija), Kontrolės komiteto pirmininką ir pirmininko pavaduotoją skiria savivaldybės taryba mero siūlymu.
+3. Komitetų, išskyrus Kontrolės komitetą, pirmininkus ir jų pavaduotojus iš komiteto narių mero siūlymu skiria komitetai. Kontrolės komiteto pirmininką savivaldybės tarybos opozicijos rašytiniu siūlymu, pasirašytu daugiau kaip pusės visų savivaldybės tarybos opozicijos narių, Kontrolės komiteto pirmininko pavaduotoją mero siūlymu iš komiteto narių skiria savivaldybės taryba reglamento nustatyta tvarka. Jeigu savivaldybės tarybos opozicija nepasiūlo Kontrolės komiteto pirmininko kandidatūros arba jeigu nėra paskelbta savivaldybės tarybos opozicija, Kontrolės komiteto pirmininką ir pirmininko pavaduotoją skiria savivaldybės taryba iš komiteto narių mero siūlymu. Komiteto pirmininku gali būti skiriamas tik nepriekaištingos reputacijos, kaip ji yra apibrėžta šiame įstatyme, savivaldybės tarybos narys, kuris įstatymų nustatyta tvarka per pastaruosius 3 metus nebuvo pripažintas šiurkščiai pažeidusiu Lietuvos Respublikos viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymą. Komiteto pirmininkas mero siūlymu komiteto (išskyrus Kontrolės komitetą) sprendimu prieš terminą netenka savo įgaliojimų, jeigu pripažįstamas šiurkščiai pažeidusiu Lietuvos Respublikos viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymą arba neatitinkančiu šiame įstatyme nustatytų nepriekaištingos reputacijos reikalavimų. Kontrolės komiteto pirmininkas šioje dalyje nustatytu pagrindu netenka įgaliojimų prieš terminą mero siūlymu savivaldybės tarybos sprendimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 4. Kontrolės komitetas:
 
@@ -621,7 +639,9 @@ Straipsnio pakeitimai:
 
 7) periodiškai (kartą per ketvirtį) svarsto, kaip vykdomas savivaldybės kontrolės ir audito tarnybos veiklos planas, savivaldybės kontrolės ir audito tarnybos ar savo iniciatyva išklauso institucijų, įstaigų ir įmonių vadovus dėl savivaldybės kontrolės ir audito tarnybos atlikto finansinio ir veiklos audito metu nustatytų trūkumų ar teisės aktų pažeidimų pašalinimo, prireikus kreipiasi į savivaldybės administracijos direktorių arba savivaldybės tarybą dėl savivaldybės kontrolės ir audito tarnybos reikalavimų įvykdymo;
 
-8) dirba pagal savivaldybės tarybos patvirtintą veiklos programą ir kiekvienų metų pradžioje už savo veiklą atsiskaito savivaldybės tarybai reglamento nustatyta tvarka;
+8) dirba pagal savivaldybės tarybos patvirtintą veiklos programą ir kiekvienų metų pradžioje už savo veiklą atsiskaito savivaldybės tarybai reglamento nustatyta tvarka; savivaldybės taryba Kontrolės komiteto veiklos programą patvirtina per vieną mėnesį nuo Kontrolės komiteto sudarymo, o kai Kontrolės komitetas sudarytas, – per vieną mėnesį nuo kalendorinių metų pradžios;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 9) nagrinėja iš asmenų gaunamus pranešimus ir pareiškimus apie savivaldybės administracijos, įmonių, įstaigų ir jų vadovų veiklą ir teikia dėl jų siūlymus savivaldybės administracijai ir savivaldybės tarybai.
 
@@ -641,6 +661,27 @@ Straipsnio dalies pakeitimai:
 
 8. Komitetų posėdžių metu daromas garso įrašas. Komitetų posėdžių garso įrašai saugomi informacinėse laikmenose.
 
+9. Savivaldybės tarybos narys, pretenduojantis tapti savivaldybės tarybos sudaromų komitetų ar komisijų pirmininku, nelaikomas nepriekaištingos reputacijos, jeigu jis:
+
+1) įstatymų nustatyta tvarka pripažintas kaltu dėl tyčinio nusikaltimo padarymo ir turi neišnykusį ar nepanaikintą teistumą arba nepasibaigusį laidavimo terminą;
+
+2) įstatymų nustatyta tvarka pripažintas kaltu dėl nusikaltimo valstybės tarnybai ir viešiesiems interesams ar dėl korupcinio pobūdžio nusikaltimo, kaip jis apibrėžtas Lietuvos Respublikos korupcijos prevencijos įstatyme, padarymo ir turi neišnykusį ar nepanaikintą teistumą arba nepasibaigusį laidavimo terminą;
+
+3) įstatymų nustatyta tvarka pripažintas kaltu dėl nusikaltimo, kuriuo padaryta turtinė žala valstybei, ir turi neišnykusį ar nepanaikintą teistumą arba nepasibaigusį laidavimo terminą;
+
+4) įstatymų nustatyta tvarka pripažintas kaltu dėl baudžiamojo nusižengimo valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio baudžiamojo nusižengimo, kaip jis apibrėžtas Korupcijos prevencijos įstatyme, padarymo ir nuo apkaltinamojo nuosprendžio įsiteisėjimo dienos nepraėjo 3 metai arba yra nepasibaigęs laidavimo terminas;
+
+5) atleistas iš valstybės tarnautojo pareigų už Lietuvos Respublikos valstybės tarnybos įstatyme nurodytus šiurkščius pažeidimus arba Valstybės tarnybos įstatymo numatytu atveju pripažintas padaręs šiurkštų tarnybinį nusižengimą, už kurį turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, ir nuo atleidimo iš pareigų dienos arba nuo pripažinimo padarius šiurkštų tarnybinį nusižengimą dienos nepraėjo 3 metai;
+
+6) atleistas iš darbo, pareigų ar praradęs teisę verstis atitinkama veikla už kituose įstatymuose keliamo nepriekaištingos reputacijos reikalavimo neatitiktį ar elgesio (etikos) normų pažeidimą ir nuo atleidimo iš darbo, pareigų ar teisės verstis atitinkama veikla praradimo dienos nepraėjo 3 metai;
+
+7) atleistas arba pašalintas iš skiriamų arba renkamų pareigų dėl priesaikos ar pasižadėjimo sulaužymo, pareigūno vardo pažeminimo ir nuo atleidimo arba pašalinimo iš pareigų dienos nepraėjo 3 metai;
+
+8) yra ar buvo įstatymų nustatyta tvarka uždraustos organizacijos narys, jeigu nuo narystės pabaigos nepraėjo 3 metai.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
+
 Straipsnio pakeitimai:
 [Nr. XI-1327](../../pakeitimai/2011/XI-1327.md), 2011-04-19, Žin., 2011, Nr. 52-2504 (2011-05-03)
 [Nr. XI-1567](../../pakeitimai/2011/XI-1567.md), 2011-06-30, Žin., 2011, Nr. 91-4334 (2011-07-19)
@@ -649,10 +690,11 @@ Straipsnio pakeitimai:
 
 15 straipsnis. Savivaldybės tarybos komisijos
 
-1. Savivaldybės taryba savo įgaliojimų laikui sudaro Etikos komisiją ir Antikorupcijos komisiją. Savivaldybės taryba šių komisijų pirmininkus mero teikimu skiria iš tarybos narių. Jeigu yra paskelbta savivaldybės tarybos mažuma (opozicija), Etikos komisijos ir Antikorupcijos komisijos pirmininkų kandidatūras meras teikia savivaldybės tarybos mažumos (opozicijos) siūlymu reglamento nustatyta tvarka. Jeigu savivaldybės tarybos mažuma (opozicija) nepasiūlo Etikos komisijos ir Antikorupcijos komisijos pirmininkų kandidatūrų, Etikos komisijos ir Antikorupcijos komisijos pirmininkus savivaldybės taryba skiria mero teikimu. Komisijų atsakingųjų sekretorių pareigas atlieka savivaldybės administracijos direktoriaus paskirti valstybės tarnautojai, šios funkcijos įrašomos į jų pareigybės aprašymą.
+1. Savivaldybės taryba savo įgaliojimų laikui sudaro Etikos komisiją ir Antikorupcijos komisiją. Savivaldybės taryba šių komisijų pirmininkus mero teikimu skiria iš šių komisijų narių. Jeigu yra paskelbta savivaldybės tarybos opozicija, Etikos komisijos ir Antikorupcijos komisijos pirmininkų kandidatūras iš šių komisijų narių meras teikia savivaldybės tarybos opozicijos rašytiniu siūlymu, pasirašytu daugiau kaip pusės visų savivaldybės tarybos opozicijos narių, reglamento nustatyta tvarka. Jeigu savivaldybės tarybos opozicija nepasiūlo Etikos komisijos ir Antikorupcijos komisijos pirmininkų kandidatūrų, Etikos komisijos ir Antikorupcijos komisijos pirmininkus savivaldybės taryba iš šių komisijų narių skiria mero teikimu. Komisijų atsakingųjų sekretorių pareigas atlieka savivaldybės administracijos direktoriaus paskirti valstybės tarnautojai, šios funkcijos įrašomos į jų pareigybės aprašymą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1887](../../pakeitimai/2016/XII-1887.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11178
 [Nr. XII-2278](../../pakeitimai/2016/XII-1887.md), 2016-03-25, paskelbta TAR 2016-03-29, i. k. 2016-06429
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 2. Neteko galios nuo 2017-01-01.
 Straipsnio dalies pakeitimai:
@@ -694,6 +736,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2494](../../pakeitimai/2016/XII-2494.md), 2016-06-28, paskelbta TAR 2016-07-07, i. k. 2016-19345
 [Nr. XIII-677](../../pakeitimai/2017/XIII-443.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16708
+
+61. Savivaldybės tarybos sudaromos komisijos pirmininku (įskaitant Etikos komisijos pirmininką ir Antikorupcijos komisijos pirmininką) gali būti skiriamas tik nepriekaištingos reputacijos, kaip ji yra apibrėžta šiame įstatyme, savivaldybės tarybos narys, kuris įstatymų nustatyta tvarka per pastaruosius 3 metus nebuvo pripažintas šiurkščiai pažeidusiu Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymą. Komisijos pirmininkas (išskyrus Etikos komisijos pirmininką ir Antikorupcijos komisijos pirmininką) mero siūlymu komisijos sprendimu prieš terminą netenka savo įgaliojimų, jeigu jis pripažįstamas šiurkščiai pažeidusiu Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymą arba neatitinkančiu šiame įstatyme nustatytų nepriekaištingos reputacijos reikalavimų. Etikos komisijos pirmininkas ir Antikorupcijos komisijos pirmininkas šioje dalyje nustatytu pagrindu netenka įgaliojimų prieš terminą mero siūlymu savivaldybės tarybos sprendimu.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 7. Savivaldybės tarybos komisijų sudarymo tvarka nustatyta reglamente. Komisijų nuostatus tvirtina savivaldybės taryba.
 
@@ -760,10 +806,11 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1163](../../pakeitimai/2018/XIII-1163.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08637
 [Nr. XIII-1444](../../pakeitimai/2018/XIII-1444.md), 2018-06-30, paskelbta TAR 2018-07-16, i. k. 2018-12066
 
-19) mero, savivaldybės administracijos direktoriaus, savivaldybės kontrolės ir audito tarnybos, biudžetinių ir viešųjų įstaigų (kurių savininkė yra savivaldybė), savivaldybės valdomų įmonių ir organizacijų metinių veiklos ataskaitų ir atsakymų į savivaldybės tarybos narių paklausimus išklausymas reglamento nustatyta tvarka, sprendimų dėl šių ataskaitų ir atsakymų priėmimas;
+19) mero, savivaldybės administracijos direktoriaus, savivaldybės kontrolės ir audito tarnybos, biudžetinių ir viešųjų įstaigų (kurių savininkė yra savivaldybė), savivaldybės valdomų įmonių ir organizacijų metinių veiklos ataskaitų ir atsakymų į savivaldybės tarybos narių paklausimus išklausymas reglamento nustatyta tvarka, sprendimų dėl šių ataskaitų ir atsakymų priėmimas šio įstatymo 13 straipsnio 5, 6, 8 ir 9 dalyse nustatyta tvarka rengiant, pateikiant sprendimų projektus ir dėl jų balsuojant;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1163](../../pakeitimai/2018/XIII-1163.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08637
 [Nr. XIII-1631](../../pakeitimai/2018/XIII-1444.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18921
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 20) pasiūlymų valstybės institucijoms dėl savivaldybės teritorijoje esančių šių institucijų padalinių veiklos gerinimo teikimas, prireikus šių padalinių vadovų išklausymas reglamento nustatyta tvarka;
 
@@ -953,7 +1000,9 @@ Straipsnio pakeitimai:
 
 3. Mero pavaduotojas netenka savo įgaliojimų prieš terminą, jeigu ne mažiau kaip 1/3 visų savivaldybės tarybos narių motyvuotai pareiškia nepasitikėjimą juo, savivaldybės taryba priima sprendimą atleisti mero pavaduotoją ir už tokį sprendimą slaptai balsuoja ne mažiau kaip 1/2 visų savivaldybės tarybos narių. Jeigu sprendimas atleisti mero pavaduotoją dėl nepasitikėjimo nepriimamas, šį klausimą pakartotinai svarstyti galima tik po pusės metų.
 
-4. Mero pavaduotojas mero teikimu prieš terminą netenka savo įgaliojimų, jeigu už sprendimą atleisti mero pavaduotoją balsuoja visų savivaldybės tarybos narių dauguma.
+4. Mero pavaduotojas mero siūlymu prieš terminą netenka savo įgaliojimų, jeigu už sprendimą atleisti mero pavaduotoją slaptu balsavimu balsuoja visų savivaldybės tarybos narių dauguma. Klausimą dėl mero pavaduotojo įgaliojimų netekimo kartu su įregistruotu sprendimo projektu meras šio įstatymo 13 straipsnyje nustatyta tvarka privalo įtraukti į artimiausio savivaldybės tarybos posėdžio darbotvarkę.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 
 5. Mero pavaduotojo įgaliojimai nutrūksta, jeigu jis netenka Lietuvos Respublikos pilietybės arba savivaldybės tarybos nario mandato.
 
@@ -2789,3 +2838,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 16 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1631](../../pakeitimai/2018/XIII-1444.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18921
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 12, 14, 16, 20, 27, 28 ir 29 straipsnių pakeitimo įstatymas
+
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 9, 13, 14, 15, 16 ir 19 straipsnių pakeitimo įstatymas
