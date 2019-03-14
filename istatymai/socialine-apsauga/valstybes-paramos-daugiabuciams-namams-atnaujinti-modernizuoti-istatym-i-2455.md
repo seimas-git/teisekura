@@ -43,7 +43,13 @@ VALSTYBĖS PARAMA DAUGIABUČIAMS NAMAMS ATNAUJINTI
 
 5) teikiant papildomą valstybės paramą, kai įgyvendinant atnaujinimo projektą daugiabučiame name įrengiamas atskiras ar modernizuojamas esamas neautomatizuotas šilumos punktas, įrengiami balansiniai ventiliai ant stovų ir (ar) pertvarkoma ar keičiama šildymo sistema, butuose ir kitose patalpose įrengiant individualios šilumos apskaitos prietaisus ar daliklių sistemą ir (ar) termostatinius ventilius, papildomai kompensuojant 10 procentų šių priemonių įgyvendinimo kainos;
 
-6) apmokant nepasiturintiems gyventojams tenkančias atnaujinimo projekto parengimo, įskaitant atnaujinimo projekto vykdymo priežiūrą ir atnaujinimo projekto ekspertizės, kai ji privaloma pagal Statybos įstatymą, atlikimą, jo įgyvendinimo administravimo, statybos techninės priežiūros išlaidas, kredito draudimo įmoką, kiekvieno mėnesio kredito ir palūkanų įmokas.
+6) apmokant nepasiturintiems gyventojams ir Lietuvos Respublikos nepriklausomybės gynėjams, nukentėjusiems nuo 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos, tenkančias atnaujinimo projekto parengimo, įskaitant atnaujinimo projekto vykdymo priežiūrą ir atnaujinimo projekto ekspertizės, kai ji privaloma pagal Statybos įstatymą, atlikimą, jo įgyvendinimo administravimo, statybos techninės priežiūros išlaidas, kredito draudimo įmoką, kiekvieno mėnesio kredito ir palūkanų įmokas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1899](../../pakeitimai/2019/XIII-1899.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00886
+
+11. Valstybės parama teikiama kompensuojant 30 procentų priemonių įgyvendinimo kainos, jeigu įgyvendinant atnaujinimo projektą daugiabučiame name įrengiamas atskiras automatizuotas šilumos punktas ar modernizuojamas esamas neautomatizuotas šilumos punktas, įrengiami balansiniai ventiliai ant stovų ir (ar) pertvarkomos ar keičiamos šildymo ir (ar) karšto vandens sistemos, butuose ir kitose patalpose įrengiant individualios šilumos apskaitos prietaisus ar šilumos daliklių sistemą ir (ar) termostatinius ventilius; šiuo atveju šio straipsnio 1 dalyje nustatyti valstybės paramos teikimo reikalavimai netaikomi. Šio straipsnio 1 dalyje nustatyti valstybės paramos teikimo reikalavimai taikomi, jeigu įgyvendinus šioje dalyje nurodytą priemonę vėlesniu etapu yra įgyvendinamos likusios energinį efektyvumą didinančios ir (ar) kitos priemonės pagal Daugiabučių namų atnaujinimo (modernizavimo) programą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1996](../../pakeitimai/2019/XIII-1899.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04589
 
 2. Jeigu atnaujinimo projekto ar jo dalies parengimą pirkdamas paslaugas teisės aktų nustatyta tvarka savo iniciatyva organizuoja projekto administratorius ar savivaldybė, šio atnaujinimo projekto ar jo dalies parengimo išlaidos, neviršijant šio straipsnio 1 dalies 2 punkte nurodytos paramos dydžio, apmokamos pirkimo metu projekto administratoriaus ar savivaldybės atrinktam atnaujinimo projekto ar jo dalies rengėjui arba kompensuojamos projekto administratoriui ar savivaldybei, jeigu atnaujinimo projekto ar jo dalies parengimo išlaidas jis (ji) apmokėjo savo lėšomis, kai investicijų planą patvirtina daugiabučio namo butų ir kitų patalpų savininkai.
 
@@ -313,3 +319,13 @@ Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modern
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1464](../../pakeitimai/2018/XIII-1464.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11779
 Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymo Nr. I-2455 5 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1899](../../pakeitimai/2019/XIII-1899.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00886
+Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymo Nr. I-2455 3 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1996](../../pakeitimai/2019/XIII-1899.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04589
+Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymo Nr. I-2455 3 straipsnio pakeitimo įstatymas
