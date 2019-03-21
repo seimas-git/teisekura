@@ -765,7 +765,10 @@ Straipsnio dalies pakeitimai:
 
 1. Kredito davėjo ir kredito tarpininko darbuotojai turi turėti žinių ir gebėjimų, užtikrinančių tinkamą šiame įstatyme nustatytų pareigų vykdymą.
 
-2. Kredito davėjo, kredito tarpininko darbuotojai, siūlantys ir sudarantys kredito sutartį, turi turėti aukštąjį išsilavinimą arba ne mažesnę kaip vienų metų darbo patirtį, susijusią su finansinių produktų kūrimu arba platinimu, turėti tinkamų žinių apie kredito produktus ir papildomas paslaugas, kurios siūlomos su šiais kredito produktais, nekilnojamojo turto įsigijimo procesą, nekilnojamojo turto rinką, nekilnojamojo turto registravimo procedūrą ir nuolat šias žinias atnaujinti, taip pat išmanyti teisės aktus, reglamentuojančius vartotojų teisių apsaugą, kredito gavėjų kreditingumo vertinimo procesą arba turėti patirties kredito gavėjų kreditingumo vertinimo srityje.
+2. Kredito davėjo, kredito tarpininko darbuotojai, siūlantys ir sudarantys kredito sutartis, turi turėti aukštąjį išsilavinimą ir ne mažesnę kaip vienų metų darbo patirtį, susijusią su finansinių produktų kūrimu arba platinimu, turėti tinkamų žinių apie kredito produktus ir papildomas paslaugas, kurios siūlomos su šiais kredito produktais, nekilnojamojo turto įsigijimo procesą, nekilnojamojo turto rinką, nekilnojamojo turto registravimo procedūrą ir nuolat šias žinias atnaujinti, taip pat išmanyti teisės aktus, reglamentuojančius vartotojų teisių apsaugą, kredito gavėjų kreditingumo vertinimo procesą arba turėti patirties kredito gavėjų kreditingumo vertinimo srityje.
+TAR pastaba. Kredito davėjo, kredito tarpininko darbuotojai, kurie su kredito davėju arba kredito tarpininku iki 2019 m. kovo 21 d. buvo susiję darbo santykiais arba jų esmę atitinkančiais santykiais, 32 straipsnio 2 dalyje nustatytus reikalavimus turi įgyvendinti iki 2022 m. rugpjūčio 1 d.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1476](../../pakeitimai/2018/XIII-1476.md), 2018-09-13, paskelbta TAR 2018-09-24, i. k. 2018-14922
 
 3. Kredito davėjas ir kredito tarpininkas privalo užtikrinti, kad jų darbuotojai atitiktų šiame straipsnyje nustatytus žinių ir gebėjimų reikalavimus.
 
