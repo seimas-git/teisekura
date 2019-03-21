@@ -196,7 +196,9 @@ III SKYRIUS
 
 2) koordinuoja želdynų ir želdinių inventorizavimą, apskaitą, želdinių būklės stebėseną, duomenų apie želdynus, želdinius bazių kūrimą, teikia metodinę paramą;
 
-3) organizuoja ir koordinuoja želdynuose augančių augalų genetinių išteklių atrinkimą ir kaupimą, jų priskyrimą augalų nacionaliniams genetiniams ištekliams, koordinuoja jų išsaugojimą, genetinės medžiagos perkėlimą į Augalų genų banko saugyklą, arboretumus, specialias plantacijas ir kitus biologinius tyrimus;
+3) neteko galios nuo 2019-05-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2016](../../pakeitimai/2019/XIII-2016.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05351
 
 4) koordinuoja neformalųjį ir formalųjį (darbininkų) mokymą želdinių apsaugos, tvarkymo, naujų želdinių veisimo klausimais.
 
@@ -228,7 +230,9 @@ Straipsnio punkto pakeitimai:
 
 1) organizuoja savivaldybės teritorijoje esančių želdynų ir želdinių inventorizavimą ir apskaitą, vykdo jų būklės stebėseną, kuria ir tvarko jų duomenų bazes (skaitmenines ir geoinformacines);
 
-2) organizuoja valstybinėje ir savivaldybei priskirtoje žemėje esančių želdynų ir želdinių apsaugą, pertvarkymą ir priežiūrą, želdynų kūrimą ir naujų želdinių veisimą, želdynų tvarkymo ir kūrimo projektų rengimą, derina juos;
+2) organizuoja valstybinėje ir savivaldybei priskirtoje žemėje esančių želdynų ir želdinių (tarp jų augalų nacionaliniams genetiniams ištekliams priskirtų medžių grupių ir pavienių medžių) apsaugą, pertvarkymą ir priežiūrą, želdynų kūrimą ir naujų želdinių veisimą, želdynų tvarkymo ir kūrimo projektų rengimą, derina juos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2016](../../pakeitimai/2019/XIII-2016.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05351
 
 3) organizuoja želdynų ir želdinių apsaugos ir priežiūros komisijos, veikiančios prie savivaldybės visuomeniniais pagrindais, veiklą. Komisijos sudėtį ir nuostatus tvirtina savivaldybės administracijos direktorius;
 
@@ -427,7 +431,9 @@ KULTŪRINĖS PASKIRTIES ŽELDYNAI IR VALSTYBINĖS REIKŠMĖS PARKAI
 
 2. Augalijos asortimentas kultūrinės paskirties želdynuose atnaujinamas nekeičiant želdynų meninės išraiškos, pirminio projekto idėjos, atvirų erdvių ir medynų proporcijų bei jų kontūrų plastikos.
 
-3. Kultūrinės paskirties želdynų einamoji priežiūra, apsauga nuo ligų ir kenkėjų, būklės stebėsena, inventorizacija ir apskaita, augalų genetinių išteklių atranka ir išsaugojimas, biologiniai tyrimai vykdomi vadovaujantis šiame įstatyme ir kituose teisės aktuose nustatytais reikalavimais.
+3. Kultūrinės paskirties želdynų einamoji priežiūra, apsauga nuo ligų ir kenkėjų, būklės stebėsena, inventorizacija ir apskaita vykdomi vadovaujantis šiame įstatyme ir kituose teisės aktuose nustatytais reikalavimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2016](../../pakeitimai/2019/XIII-2016.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05351
 
 4. Kultūrinės paskirties želdynų žemės sklypai yra identifikuojami, įteisinamos jų ribos.
 
@@ -506,7 +512,7 @@ Fiziniai ir juridiniai asmenys, padarę žalą želdynų ir želdinių savinink�
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -529,3 +535,8 @@ Lietuvos Respublikos želdynų įstatymo 10, 25 straipsnių pakeitimo ir papildy
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-435](../../pakeitimai/2017/XIII-435.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10251
 Lietuvos Respublikos želdynų įstatymo Nr. X-1241 9, 13 ir 20 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2016](../../pakeitimai/2019/XIII-2016.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05351
+Lietuvos Respublikos želdynų įstatymo Nr. X-1241 9, 10 ir 23 straipsnių pakeitimo įstatymas
