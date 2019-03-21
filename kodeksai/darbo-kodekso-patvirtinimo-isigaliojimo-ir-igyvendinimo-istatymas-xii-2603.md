@@ -2563,9 +2563,10 @@ PROFESINĖS SĄJUNGOS
 
 1. Profesinės sąjungos, gindamos darbuotojų darbo, profesines, ekonomines ir socialines teises ir interesus, vadovaujasi profesinių sąjungų veiklą reglamentuojančiais įstatymais, šiuo kodeksu ir savo įstatais.
 
-2. Darbdavio (fizinio asmens, įmonės, įstaigos ar organizacijos ar šio kodekso 21 straipsnio 4 dalyje nustatytu atveju – padalinio (filialo, atstovybės) lygmeniu veikiančiai profesinei sąjungai įsteigti būtina, kad ji turėtų dvidešimt steigėjų arba steigėjais būtų ne mažiau kaip 1/10 visų darbdavio darbuotojų, bet ne mažiau kaip trys.
+2. Darbdavio (fizinio asmens, įmonės, įstaigos ar organizacijos ar šio kodekso 21 straipsnio 4 dalyje nustatytu atveju – padalinio (filialo, atstovybės) lygmeniu veikiančiai profesinei sąjungai įsteigti būtina, kad ji turėtų dvidešimt steigėjų arba steigėjais būtų ne mažiau kaip 1/10 visų darbdavio darbuotojų, bet ne mažiau kaip trys. Nacionaliniu, šakos ar teritoriniu lygmeniu veikiančios profesinių sąjungų organizacijos pagal savo įstatuose nustatytą tvarką turi teisę steigti savo padalinius. Tokie padaliniai laikomi darbdavio (fizinio asmens, įmonės, įstaigos ar organizacijos ar šio kodekso 21 straipsnio 4 dalyje nustatytu atveju – padalinio (filialo, atstovybės) lygmeniu veikiančiomis profesinėmis sąjungomis ir turi visas darbuotojų atstovų teises ir pareigas, numatytas šiame kodekse ir kituose teisės aktuose, jeigu jų nariais steigimo momentu yra atitinkamai ne mažiau kaip 20 to darbdavio darbuotojų arba ne mažiau kaip 1/10 visų to darbdavio darbuotojų, bet ne mažiau kaip trys.
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
+[Nr. XIII-2009](../pakeitimai/2019/XIII-2009.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05337
 
 3. Profesinės sąjungos taip pat turi teisę steigti profesinių sąjungų organizacijas, veikiančias šakos ar teritoriniu lygmeniu, jeigu jas sudaro ne mažiau kaip penkios profesinės sąjungos, veikiančios darbdavio lygmeniu, ir stoti į jas.
 
@@ -3811,3 +3812,8 @@ Lietuvos Respublikos darbo kodekso 150 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1847](../pakeitimai/2018/XIII-1847.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21878
 Lietuvos Respublikos darbo kodekso 31 ir 59 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2009](../pakeitimai/2019/XIII-2009.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05337
+Lietuvos Respublikos darbo kodekso 179 straipsnio pakeitimo įstatymas
