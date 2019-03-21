@@ -658,6 +658,9 @@ ENERGETIKOS SEKTORIAUS PLĖTRA
 14) kiti su energetikos plėtra susiję klausimai.
 
 5. Vadovaudamasi Seimo patvirtinta Strategija, Vyriausybė tvirtina Nacionalinę atsinaujinančių energijos išteklių plėtros programą, kaip nurodyta Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme. Vyriausybė užtikrina Strategijos ir Nacionalinės atsinaujinančių energijos išteklių plėtros programos suderinamumą.
+TAR pastaba. 5 dalis netenka galios 2019-06-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2018](../../pakeitimai/2019/XIII-2018.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05353
 
 6. Vyriausybė ar jos įgaliota institucija tvirtina penkerių metų Strategijos įgyvendinimo planą ir programas.
 
@@ -892,7 +895,18 @@ Straipsnio pakeitimai:
 
 2. Draudimo objektas yra elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklos atestatą turinčio asmens turtiniai interesai, susiję su pastarojo civiline atsakomybe, atsirandančia dėl tokio asmens veiksmais padarytos žalos užsakovui ir (ar) tretiesiems asmenims, vykdant elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklą.
 
-3. Draudžiamasis įvykis yra elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklos atestatą turinčio asmens civilinės atsakomybės atsiradimas už elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiksmų (veikimo ar neveikimo), atliktų draudimo sutarties galiojimo metu, pasekmes, net jeigu šios pasekmės atsirado pasibaigus draudimo sutarčiai.
+3. Draudžiamasis įvykis yra elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklos atestatą turinčio asmens civilinės atsakomybės atsiradimas už elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiksmų (veikimo ar neveikimo), dėl kurių atsirado žala, atlikimą ir reikalavimo atlyginti žalą draudėjui arba draudikui už užsakovui ir (ar) trečiajam asmeniui padarytą žalą dėl šioje dalyje nurodytų draudėjo veiksmų pateikimas, jeigu yra visos šios sąlygos:
+
+1) elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklos atestatą turinčio asmens elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiksmai atliekami ir (ar) atlikti Lietuvos Respublikos teritorijoje draudimo sutarties galiojimo metu;
+
+2) reikalavimas pateiktas kaip rašytinė pretenzija arba ieškinys;
+
+3) reikalavimas pareikštas dėl žalos, kuri atsirado draudimo sutarties galiojimo metu ir (ar) per draudimo sutarties šalių nustatytą terminą, ne trumpesnį negu 24 mėnesiai po draudimo sutarties galiojimo pabaigos;
+
+4) reikalavimas pareikštas draudimo sutarties galiojimo metu ir (ar) per draudimo sutarties šalių nustatytą terminą, ne trumpesnį negu 24 mėnesiai po draudimo sutarties galiojimo pabaigos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2018](../../pakeitimai/2019/XIII-2018.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05353
 
 4. Draudimo sutartis sudaroma vieniems metams, jeigu likęs elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklos atestato galiojimo terminas yra ilgesnis negu vieni metai. Jeigu likęs elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklos atestato galiojimo terminas yra trumpesnis negu vieni metai, draudimo sutartis sudaroma likusiam elektros įrenginių įrengimo ir (ar) gamtinių dujų įrenginių įrengimo veiklos atestato galiojimo terminui.
 
@@ -1697,3 +1711,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 6, 9 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1455](../../pakeitimai/2018/XIII-1449.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11768
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 6, 9, 21, 22, 28 straipsnių pakeitimo ir Įstatymo papildymo 22-1 straipsniu įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2018](../../pakeitimai/2019/XIII-2018.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05353
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 14 ir 22-1 straipsnių pakeitimo įstatymas
