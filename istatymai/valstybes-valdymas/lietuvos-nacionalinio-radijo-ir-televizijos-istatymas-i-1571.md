@@ -67,7 +67,16 @@ Straipsnio pakeitimai:
 
 8. LRT rengia tautinėms mažumoms skirtas programas, kuriomis suteikiama galimybė skleisti tautinių mažumų kultūrą.
 
-9. LRT rengia programas klausos ir regos neįgaliesiems. Tokių programų transliavimo televizijos programose mastus nustato Taryba, atsižvelgdama į LRT finansines galimybes.
+9. LRT televizijos programas pritaiko klausos ir regos negalią turintiems asmenims. Tokių televizijos programų transliacijų, kurių kartojimas neįskaičiuojamas į šioje dalyje nustatytą minimalų klausos ir regos negalią turintiems asmenims pritaikytų programų transliavimo laiką, trukmė per mėnesį turi sudaryti:
+
+1) programos su lietuviškais subtitrais – ne mažiau kaip 50 procentų viso mėnesio transliavimo laiko;
+
+2) programos, verčiamos į lietuvių gestų kalbą, – ne mažiau kaip 20 procentų viso mėnesio transliavimo laiko;
+
+3) programos, pritaikytos regos negalią turintiems asmenims, – ne mažiau kaip 10 procentų viso mėnesio transliavimo laiko.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2008](../../pakeitimai/2019/XIII-2008.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05336
 
 10. LRT suteikia laiką rinkimų metu kandidatams į Respublikos Prezidentus, politinėms partijoms ir jų kandidatams į Seimo ar savivaldybių tarybų narius Prezidento rinkimų, Seimo rinkimų ir Savivaldybių tarybų rinkimų įstatymų nustatytomis sąlygomis ir tvarka.
 
@@ -450,3 +459,8 @@ Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1549](../../pakeitimai/2018/XIII-1549.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17457
 Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 4 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2008](../../pakeitimai/2019/XIII-2008.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05336
+Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 5 straipsnio pakeitimo įstatymas
