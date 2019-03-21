@@ -289,7 +289,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 1) užtikrina, kad būtų pasiekti šio įstatymo 1 straipsnio 4 ir 5 dalyse nustatyti uždaviniai;
 
-2) vadovaudamasi šiuo įstatymu ir kitais teisės aktais, tvirtina Nacionalinę atsinaujinančių energijos išteklių plėtros programą;
+2) neteko galios nuo 2019-06-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 3) neteko galios nuo 2017-11-01;
 Straipsnio punkto pakeitimai:
@@ -454,7 +456,9 @@ Susisiekimo ministerija:
 
 1) teisės aktų nustatyta tvarka ir sąlygomis pagal kompetenciją koordinuoja biodegalų naudojimo transporto sektoriuje plėtros ir skatinimo priemonių, taip pat atsinaujinančius energijos išteklius naudojančių transporto priemonių, elektromobilių ir hibridinių transporto priemonių naudojimo iniciatyvų įgyvendinimą, atlieka jų įgyvendinimo stebėseną ir užtikrina valstybinę priežiūrą ir kontrolę;
 
-2) nustato biodegalais laikytinų produktų sąrašą;
+2) neteko galios nuo 2019-06-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 3) rengia ir tvirtina transporto priemonių eksploatavimo laikotarpio poveikio energetikai ir aplinkai apskaičiavimo metodiką;
 
@@ -476,7 +480,9 @@ Susisiekimo ministerija:
 
 2) teisės aktų nustatyta tvarka ir sąlygomis pagal kompetenciją koordinuoja augalams, iš kurių gaminamas biokuras, biodegalai, biotepalai ir bioalyvos, auginti skirtų paramos priemonių įgyvendinimą, atlieka jų įgyvendinimo stebėseną ir užtikrina valstybinę priežiūrą ir kontrolę;
 
-3) rengia programas žemės ūkio produkcijos, naudojamos energijai gaminti, gamintojams remti ir teikia jas tvirtinti Vyriausybei;
+3) neteko galios nuo 2019-06-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 4) vertina žemės ūkio ir su žemės ūkio produktų perdirbimu susijusių pramonės šakų produktų ir atliekų, iš kurių gaminamas biokuras, potencialą;
 
@@ -1022,7 +1028,22 @@ KETVIRTASIS SKIRSNIS
 
 26 straipsnis. Šilumos siurblių naudojimo skatinimas
 
-Investicijos į šilumos siurblius, atitinkančius šio įstatymo 47 straipsnio 3 dalyje nustatytus reikalavimus, ir investicijos, būtinos šiems siurbliams įrengti, skatinamos šio įstatymo aštuntajame skirsnyje nustatyta tvarka. Pasinaudojus šia paramos forma, netenkama galimybės naudotis skatinimo priemone, nurodyta šio įstatymo 11 straipsnio 3 punkte.
+1. Investicijos į šilumos siurblius, atitinkančius šio įstatymo 47 straipsnio 3 dalyje nustatytus reikalavimus, ir investicijos, būtinos šiems siurbliams įrengti, skatinamos iš šių paramos šaltinių:
+
+1) valstybės biudžeto asignavimų;
+
+2) Klimato kaitos programos lėšų, kaip numatyta Lietuvos Respublikos klimato kaitos valdymo finansinių instrumentų įstatyme;
+
+3) Europos Sąjungos paramos lėšų;
+
+4) savanoriškų užsienio valstybių lėšų, skirtų atsinaujinančių energijos išteklių naudojimui skatinti;
+
+5) pajamų, gautų vykdant susitarimus dėl statistinių energijos perdavimų tarp Lietuvos Respublikos ir kitų valstybių narių ar bendrus projektus tarp Lietuvos Respublikos, kitų valstybių narių ir užsienio valstybių.
+
+2. Pasinaudojus šiais paramos šaltiniais, netenkama galimybės naudotis skatinimo priemone, nurodyta šio įstatymo 11 straipsnio 3 punkte.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 27 straipsnis. Pramoninių ir komunalinių atliekų, tinkamų energijai gaminti, panaudojimas
 
@@ -1035,7 +1056,9 @@ ATSINAUJINANČIŲ IŠTEKLIŲ ENERGIJOS KILMĖS GARANTIJOS
 
 28 straipsnis. Energijos, pagamintos iš atsinaujinančių energijos išteklių, kilmės garantijos paskirtis
 
-1. Siekiant įrodyti galutiniams vartotojams, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį sudaro atsinaujinančių išteklių energija, elektros energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į elektros tinklus, ir šilumos energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į aprūpinimo šiluma sistemą, vienetui išduodama kilmės garantija.
+1. Siekiant įrodyti galutiniams vartotojams, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį sudaro atsinaujinančių išteklių energija, elektros energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į elektros tinklus, ir šilumos energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į aprūpinimo šiluma sistemą, ir dujų, pagamintų iš atsinaujinančių energijos išteklių ir tiekiamų į gamtinių dujų sistemą, vienetui išduodama kilmės garantija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 2. Energijos tiekėjas teisės aktų nustatyta tvarka ir pagal kompetenciją savo galutiniams vartotojams teikia informaciją apie tai, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį sudaro atsinaujinančių išteklių energija. Ši tiekiamos energijos dalis ar kiekis apskaičiuojami pagal energijos, pagamintos iš atsinaujinančių energijos išteklių, kiekį, kuriam išduota kilmės garantija.
 
@@ -1045,7 +1068,9 @@ ATSINAUJINANČIŲ IŠTEKLIŲ ENERGIJOS KILMĖS GARANTIJOS
 
 2. Vyriausybė ar jos įgaliota institucija paskiria įstaigą (ar įstaigas), atsakingą (atsakingas) už kilmės garantijų išdavimą, perdavimą ir jų galiojimo panaikinimą bei kilmės garantijų naudojimo priežiūrą ir kontrolę. Paskirtosios įstaigos negali turėti sutampančios atsakomybės geografinėje teritorijoje ir verstis energijos gamybos, tiekimo ir (ar) prekybos veikla.
 
-3. Kilmės garantijos išduodamos elektros energijos, šilumos ar vėsumos energijos, pagamintos iš atsinaujinančių energijos išteklių, gamintojų prašymu, kuris Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikiamas šio straipsnio 2 dalyje nurodytai įstaigai.
+3. Kilmės garantijos išduodamos elektros energijos, šilumos ar vėsumos energijos, pagamintos iš atsinaujinančių energijos išteklių, ar dujų, pagamintų iš atsinaujinančių energijos išteklių, gamintojų prašymu, kuris Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikiamas šio straipsnio 2 dalyje nurodytai įstaigai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 4. Kilmės garantijos išduodamos, perduodamos ir jų galiojimas panaikinamas elektroniniu būdu. Kilmės garantijos turi būti tikslios, patikimos ir apsaugotos nuo klastojimo. Standartinę kilmės garantijos formą nustato Vyriausybė ar jos įgaliota institucija.
 
@@ -1055,7 +1080,9 @@ ATSINAUJINANČIŲ IŠTEKLIŲ ENERGIJOS KILMĖS GARANTIJOS
 
 7. Kilmės garantijoje, be kita ko, nurodoma:
 
-1) energijos rūšis: elektros energija, šilumos energija ar vėsumos energija;
+1) energijos rūšis: elektros energija, šilumos energija, vėsumos energija ar dujos, pagamintos iš atsinaujinančių energijos išteklių;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 2) energijos ištekliai, iš kurių buvo pagaminta energija, taip pat gamybos pradžios data ir gamybos pabaigos data;
 
@@ -1071,7 +1098,9 @@ ATSINAUJINANČIŲ IŠTEKLIŲ ENERGIJOS KILMĖS GARANTIJOS
 
 9. Kilmės garantija nenaudojama įgyvendinant šio įstatymo 55 straipsnio 2 dalyje nustatytus tarpinius nacionalinius planinius rodiklius.
 
-10. Kilmės garantijų perdavimas kartu ar atskirai su fiziniu elektros energijos perdavimu nedaro jokio poveikio sprendimui naudoti statistinius energijos perdavimus, bendrus projektus ar bendras paramos schemas, nurodytas šio įstatymo dvyliktajame skirsnyje, laikantis tarpinių nacionalinių planinių rodiklių arba apskaičiuojant bendrąjį galutinį atsinaujinančių išteklių energijos suvartojimą.
+10. Kilmės garantijų perdavimas kartu ar atskirai su fiziniu elektros energijos ar dujų perdavimu nedaro jokio poveikio sprendimui naudoti statistinius energijos perdavimus, bendrus projektus ar bendras paramos schemas, nurodytas šio įstatymo dvyliktajame skirsnyje, laikantis tarpinių nacionalinių planinių rodiklių arba apskaičiuojant bendrąjį galutinį atsinaujinančių išteklių energijos suvartojimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 11. Lietuvos Respublikoje pripažįstamos kitų valstybių narių išduotos kilmės garantijos tik kaip šio įstatymo 28 straipsnio 1 dalyje ir šio straipsnio 7 dalyje nurodytos informacijos įrodymas. Pripažinti kilmės garantiją gali būti atsisakoma tik tuo atveju, jeigu kyla tinkamai pagrįstų abejonių dėl jos tikslumo, patikimumo ar tikrumo. Sprendimą dėl kitos valstybės narės išduotos kilmės garantijos priima šio straipsnio 2 dalyje nurodyta įstaiga Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Apie atsisakymą pripažinti kitos valstybės narės išduotą kilmės garantiją ir atsisakymo priežastis Vyriausybė ar jos įgaliota institucija praneša Europos Komisijai.
 
@@ -1139,7 +1168,9 @@ ATSINAUJINANČIŲ IŠTEKLIŲ ENERGIJOS GAMYBOS IR NAUDOJIMO TRANSPORTO SEKTORIUJ
 
 1. Transporto sektoriuje skatinama naudoti biodegalus, biodujas, elektros energiją, vandenilį ir kitus alternatyvius degalus.
 
-2. Atsinaujinančių išteklių energijos gamyba ir vartojimas transporto sektoriuje yra finansuojamas šio įstatymo 42 straipsnyje nustatytomis sąlygomis.
+2. Neteko galios nuo 2019-06-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 3. Valstybės institucijos, įstaigos, įmonės, nustatyta tvarka vykdydamos viešuosius pirkimus, įvertina galimybes įsigyti transporto priemones, naudojančias atsinaujinančių išteklių energiją, vandenilį, elektromobilius ir hibridines transporto priemones.
 
@@ -1166,7 +1197,11 @@ Straipsnio pakeitimai:
 
 2) vertinant energijos gamintojų atitiktį įpareigojimams naudoti atsinaujinančių išteklių energiją;
 
-3) teikiant finansinę paramą už biodegalų ir skystųjų bioproduktų naudojimą.
+3) teikiant finansinę paramą už biodegalų ir skystųjų bioproduktų naudojimą;
+
+4) įmaišant juos į degalus, pagamintus iš mineralinių degalų, kaip nurodyta šio įstatymo 39 straipsnyje.
+Papildyta straipsnio punktu:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 2. Remiantis kitais tvarumo siekiais, negalima neatsižvelgti į biodegalus ir skystuosius bioproduktus, gautus laikantis šio įstatymo 38 straipsnyje nustatytų tvarumo kriterijų šio straipsnio 1 dalyje nurodytais tikslais.
 
@@ -1182,7 +1217,9 @@ Straipsnio pakeitimai:
 
 5. Atitinkamą veiklą vykdantys asmenys parengia tinkamą nepriklausomo pateikiamos informacijos audito standartą ir Vyriausybės įgaliotai institucijai pateikia įrodymą, kad toks standartas buvo parengtas. Vyriausybės įgaliota institucija Vyriausybės nustatyta tvarka atlieka auditą, kurio metu patikrinama, ar atitinkamą veiklą vykdančio asmens naudojamos sistemos yra tikslios, patikimos ir apsaugotos nuo klastojimo. Audito metu įvertinamas mėginių ėmimo dažnumas ir metodika, taip pat įvertinamas duomenų patikimumas.
 
-6. Jeigu asmuo pateikia įrodymų ar duomenų, gautų pagal Europos Sąjungos sudarytą dvišalį ar daugiašalį susitarimą su užsienio valstybėmis, kuriame susitariama dėl tvarumo kriterijų, ir Europos Komisija priima sprendimą, kad tokiu susitarimu įrodoma iš atitinkamose šalyse išaugintų (gautų) žaliavų pagamintų biodegalų ir skystųjų bioproduktų atitiktis tvarumo kriterijams, kiek toks Europos Komisijos sprendimas yra taikomas, Vyriausybės įgaliota institucija nereikalauja, kad asmuo pateiktų papildomų įrodymų, kad šio įstatymo 38 straipsnio 2, 3, 4, 6 ir 7 dalyse nustatyti tvarumo kriterijai yra įvykdyti, arba pateiktų informaciją apie priemones, nurodytas šio straipsnio 4 dalyje.
+6. Jeigu asmuo pateikia įrodymų ar duomenų, gautų pagal Europos Sąjungos su užsienio valstybėmis sudarytą dvišalį ar daugiašalį susitarimą, kuriame susitariama dėl tvarumo kriterijų, ir Europos Komisija priima sprendimą, kad tokiu susitarimu įrodoma iš atitinkamose šalyse išaugintų (gautų) žaliavų pagamintų biodegalų ir skystųjų bioproduktų atitiktis tvarumo kriterijams, arba pagal Europos Komisijos sprendimu pripažintą savanorišką schemą, kiek toks Europos Komisijos sprendimas yra taikomas, Vyriausybės įgaliota institucija nereikalauja, kad asmuo pateiktų papildomų įrodymų, kad šio įstatymo 38 straipsnio 2, 3, 4, 6 ir 7 dalyse nustatyti tvarumo kriterijai yra įvykdyti, arba pateiktų informaciją apie priemones, nurodytas šio straipsnio 4 dalyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 7. Vyriausybės įgaliota institucija Vyriausybės nustatyta tvarka ir terminais pateikia Europos Komisijai šio straipsnio 3 dalyje nurodytos informacijos suvestinę.
 
@@ -1233,7 +1270,13 @@ Straipsnio dalies pakeitimai:
 
 39 straipsnis. Biodegalų maišymas į degalus, pagamintus iš mineralinių degalų
 
-1. Degalų pardavimo vietose turi būti prekiaujama Lietuvos arba Europos standartų reikalavimus atitinkančiu benzinu, kuriame yra nuo 5 iki 10 procentų biodegalų, ir dyzelinu, kuriame yra ne mažiau kaip 7 procentai biodegalų.
+1. Degalų pardavimo vietose turi būti prekiaujama Lietuvos arba Europos standartų reikalavimus atitinkančiu benzinu, kuriame yra 10 procentų biodegalų, ir dyzelinu, kuriame yra ne mažiau kaip 7 procentai biodegalų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
+
+11. Biodegalai ir skystieji bioproduktai, įmaišant juos į degalus, pagamintus iš mineralinių degalų, turi atitikti šio įstatymo 38 straipsnyje nustatytus tvarumo kriterijus. Vyriausybės įgaliota institucija prižiūri ir tikrina, kad atitinkamą veiklą vykdantys asmenys laikytųsi šioje dalyje nurodytų reikalavimų.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 2. Degalų pardavimo vietose gali būti prekiaujama biodegalais ir degalų mišiniais, kuriuose biodegalų, įmaišytų į mineralinius naftos produktus, procentinė dalis viršija šio straipsnio 1 dalyje nurodytas procentines dalis ir kurie atitinka Lietuvos, Europos arba įmonės standartuose nustatytus reikalavimus.
 
@@ -1241,117 +1284,16 @@ Straipsnio dalies pakeitimai:
 
 4. Lietuvos standartizacijos departamentas parengia Lietuvos standartus dėl biodegalų ir degalų mišinių, kuriuose biodegalų, įmaišytų į mineralinius degalus, procentinė dalis viršija šio straipsnio 1 dalyje nurodytas procentines dalis.
 
-5. Degalų pardavimo vietose turi būti nurodomos biodegalų, įmaišytų į mineralinius naftos produktus, procentinės dalys, kai jos viršija 10 procentų šių produktų tūrio vertės benzine ir 7 procentus šių produktų tūrio vertės dyzeline.
+5. Neteko galios nuo 2019-06-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 Straipsnio pakeitimai:
 [Nr. XII-1327](../../pakeitimai/2014/XII-1173.md), 2014-11-13, paskelbta TAR 2014-11-18, i. k. 2014-17046
 
-AŠTUNTASIS SKIRSNIS
-NACIONALINĖ ATSINAUJINANČIŲ ENERGIJOS IŠTEKLIŲ PLĖTROS PROGRAMA IR JOS FINANSAVIMO ŠALTINIAI
-
-Pakeistas skirsnio pavadinimas:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-40 straipsnis. Nacionalinė atsinaujinančių energijos išteklių plėtros programa
-
-1. Nacionalinė atsinaujinančių energijos išteklių plėtros programa nustato valstybės energetikos politikos kryptis atsinaujinančių išteklių energetikos sektoriuje.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-2. Nacionalinės atsinaujinančių energijos išteklių plėtros programos tikslas – nustatyti suvartotos atsinaujinančių išteklių energijos nacionalinius planinius rodiklius elektros energetikos, šilumos energetikos ir transporto sektoriuose ir atitinkamas priemones šiems rodikliams pasiekti. Nacionaliniai planiniai rodikliai nustatomi 2011–2012 m., 2013–2014 m., 2015–2016 m., 2017–2018 m. ir 2019–2020 m.
-
-3. Nacionalinę atsinaujinančių energijos išteklių plėtros programą tvirtina Vyriausybė.
-
-4. Neteko galios nuo 2017-11-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-5. Nacionalinę atsinaujinančių energijos išteklių plėtros programą pagal kompetenciją įgyvendina valstybės ir (ar) savivaldybės institucijos, įstaigos ir (ar) kiti nurodyti asmenys.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-6. Nacionalinės atsinaujinančių energijos išteklių plėtros programos vykdymą koordinuoja ir jos įgyvendinimo stebėseną atlieka Vyriausybės įgaliota institucija.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-7. Nacionalinės atsinaujinančių energijos išteklių plėtros programos įgyvendinimas yra finansuojamas iš šio įstatymo 41 straipsnyje nustatytų finansavimo šaltinių.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-Straipsnio pakeitimai:
-[Nr. XII-494](../../pakeitimai/2013/XII-494.md), 2013-07-02, Žin., 2013, Nr. 78-3939 (2013-07-20)
-
-41 straipsnis. Nacionalinės atsinaujinančių energijos išteklių plėtros programos finansavimo šaltiniai
-
-Nacionalinės atsinaujinančių energijos išteklių plėtros programos finansavimo šaltiniai:
-
-1) valstybės biudžeto asignavimai;
-
-2) klimato kaitos specialiosios programos lėšos, kaip numatyta Klimato kaitos valdymo finansinių instrumentų įstatyme;
-
-3) Europos Sąjungos paramos lėšos;
-
-4) savanoriškos fizinių ir juridinių asmenų bei užsienio valstybių lėšos, skirtos atsinaujinančių energijos išteklių naudojimo plėtrai;
-
-5) pajamos, gautos vykdant susitarimus dėl statistinių energijos perdavimų tarp Lietuvos Respublikos ir kitų valstybių narių ar bendrus projektus tarp Lietuvos Respublikos, kitų valstybių narių ir užsienio valstybių;
-Papildyta straipsnio punktu:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-6) kitos lėšos, gautos Lietuvos Respublikos teisės aktų nustatyta tvarka.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-Straipsnio pakeitimai:
-[Nr. XII-494](../../pakeitimai/2013/XII-494.md), 2013-07-02, Žin., 2013, Nr. 78-3939 (2013-07-20)
-
-42 straipsnis. Nacionalinės atsinaujinančių energijos išteklių plėtros programos įgyvendinimas
-
-1. Nacionalinei atsinaujinančių energijos išteklių plėtros programai įgyvendinti skirtos finansavimo lėšos naudojamos Vyriausybės nustatyta tvarka.
-
-2. Nacionalinėje atsinaujinančių energijos išteklių plėtros programoje gali būti numatytos šios įgyvendinimo priemonės:
-
-1) biokuro naudojimo elektros energijai gaminti termofikaciniu režimu kombinuotojo elektros energijos ir šilumos gamybos ciklo elektrinėse, kai šios elektrinės tiekia šilumą į centralizuoto aprūpinimo šiluma sistemas ir sutaupomas toks pirminės energijos kiekis, kad bendrą elektros energijos ir šilumos gamybą galima laikyti efektyvia, projektai;
-
-2) kietojo biokuro naudojimo elektros, šilumos ir (ar) vėsumos energijos, tiekiamos į aprūpinimo šiluma (vėsuma) sistemas, taip pat vartojamos pramonės įmonėse, žemės ūkio ir komerciniuose objektuose, gamybos projektai;
-
-3) biodujų naudojimo elektros, šilumos ir (ar) vėsumos energijos, tiekiamos į aprūpinimo šiluma (vėsuma) sistemas, taip pat vartojamos pramonės įmonėse, žemės ūkio ir komerciniuose objektuose, gamybos projektai;
-
-4) kitų atsinaujinančių energijos išteklių naudojimo šilumos ir (ar) vėsumos energijos, tiekiamos į aprūpinimo šiluma (vėsuma) sistemas, taip pat vartojamos pramonės įmonėse, žemės ūkio ir komerciniuose objektuose, gamybos projektai;
-
-5) biodujų gamybos, gavybos, gryninimo, valymo ir paruošimo tolesniam tiesioginiam panaudojimui, tiekiant biodujas į gamtinių dujų tinklus ir (ar) transportavimui iki galutinės suvartojimo vietos, projektai;
-
-6) elektromobilių, vandenilį naudojančių ir hibridinių transporto priemonių įsigijimo ir transporto priemonių pritaikymo atsinaujinančių išteklių energijai naudoti rėmimas;
-
-7) geoterminės energijos naudojimo energijai gaminti projektai;
-
-8) technologijų, naudojančių atsinaujinančius energijos išteklius, kūrimas ir gamyba;
-
-9) biokuro gamybos rėmimas;
-
-10) mokslo tiriamieji darbai, susiję su moksliniais tyrimais atsinaujinančių energijos išteklių srityje, tokių išteklių naudojimo bandomieji projektai;
-
-11) įrangos, didinančios atsinaujinančių energijos išteklių panaudojimą savo poreikiams gyvenamajame ir visuomeniniame sektoriuose, įsigijimo rėmimas, kompensuojant fiksuotą lėšų, tenkančių vienam įrengtosios galios vienetui pagal savivaldybės patvirtintą tvarkos aprašą, sumą;
-
-12) atsinaujinančių išteklių energijos naudojimo transporto sektoriuje infrastruktūros plėtra;
-
-13) atsinaujinančių išteklių energijos, naudojamos transporto sektoriuje, gamybos infrastruktūros plėtra;
-
-14) elektromobilių baterijų įkrovimo ir vandenilį naudojančių automobilių užpildymo punktų tinklo bei kitos reikiamos infrastruktūros sukūrimo ir plėtros projektai;
-
-15) demonstracinių (parodomųjų) projektų, susijusių su hibridinių transporto priemonių, vandenilį naudojančių transporto priemonių ar elektromobilių platesniu panaudojimu ir (ar) šių transporto priemonių eksploatavimui reikiamos infrastruktūros įdiegimu, įgyvendinimas;
-
-16) visuomenės informavimas ir švietimas, konsultavimas ir mokymas atsinaujinančių energijos išteklių panaudojimo technologijų diegimo klausimais.
-
-3. Iš Nacionalinei atsinaujinančių energijos išteklių plėtros programai įgyvendinti skirtų lėšų negali būti finansuojamos asmenų, kurie šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka įgijo ir turi teisę į šio įstatymo 3 straipsnio 2 dalies 1–6 punktuose numatytas skatinimo priemones, elektrinių statybos ir įrengimo projektų parengimo ir įgyvendinimo išlaidos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-
-Straipsnio pakeitimai:
-[Nr. XII-494](../../pakeitimai/2013/XII-494.md), 2013-07-02, Žin., 2013, Nr. 78-3939 (2013-07-20)
-
-43 straipsnis. Informacijos teikimas
-
-Nacionalinės atsinaujinančių energijos išteklių plėtros finansavimo programos ir savivaldybių atsinaujinančių energijos išteklių plėtros finansavimo programų projektus įgyvendinantys asmenys, taip pat valstybinio reglamentavimo ir priežiūros funkcijas pagal kompetenciją atliekančios valstybės institucijos ir įstaigos Vyriausybės nustatyta tvarka teikia programų įgyvendinimo priežiūrą vykdančioms ir programų lėšų naudojimą administruojančioms institucijoms visą reikiamą informaciją apie vykdomą veiklą.
+8 skirsnis. Neteko galios nuo 2019-06-01
+Skirsnio naikinimas:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 DEVINTASIS SKIRSNIS
 REIKALAVIMAI, TAIKOMI energijOS IŠ atsinaujinančių išteklių GAMINTOJAMS
@@ -1543,7 +1485,9 @@ Straipsnio dalies pakeitimai:
 
 3) atitinkamos priemonės, kurių reikia imtis tiems nacionaliniams bendriesiems planiniams rodikliams pasiekti, įskaitant valstybės ir savivaldybių institucijų bendradarbiavimą, planuojamus statistinius energijos perdavimus ar bendrus projektus, nacionalinę esamų biomasės išteklių plėtojimo ir naujų biomasės išteklių sutelkimo skirtingoms reikmėms politiką;
 
-4) priemonės, susijusios su administracinių procedūrų supaprastinimu, reglamentų ir kitų teisės aktų nuostatomis, susijusiomis su atsinaujinančių energijos išteklių naudojimo skatinimu, informavimu ir mokymu atsinaujinančių energijos išteklių srityje, iš atsinaujinančių energijos išteklių pagamintos elektros energijos, šilumos ir vėsumos energijos kilmės garantijomis, prieigos prie energetikos tinklų ar sistemų ir jų eksploatavimo palengvinimu gamintojams, biodegalų ir skystųjų bioproduktų tvarumo kriterijų sistemos įgyvendinimu;
+4) priemonės, susijusios su administracinių procedūrų supaprastinimu, reglamentų ir kitų teisės aktų nuostatomis, susijusiomis su atsinaujinančių energijos išteklių naudojimo skatinimu, informavimu ir mokymu atsinaujinančių energijos išteklių srityje, iš atsinaujinančių energijos išteklių pagamintų dujų, elektros energijos, šilumos ir vėsumos energijos kilmės garantijomis, prieigos prie energetikos tinklų ar sistemų ir jų eksploatavimo palengvinimu gamintojams, biodegalų ir skystųjų bioproduktų tvarumo kriterijų sistemos įgyvendinimu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 5) vertinimas, kiek kiekviena atsinaujinančių energijos išteklių naudojimo technologija bei energijos vartojimo efektyvumas ir taupymas padės siekti atsinaujinančių išteklių energijos dalies elektros energetikos, šilumos energetikos ir transporto sektoriuose 2020 m. nacionalinių planinių rodiklių;
 
@@ -1597,7 +1541,9 @@ Straipsnio dalies pakeitimai:
 
 7. Savivaldybės pagal kompetenciją teikia pasiūlymus Nacionaliniam atsinaujinančių išteklių energijos naudojimo plėtros veiksmų planui rengti ir atnaujinti.
 
-8. Savivaldybių atsinaujinančių išteklių energijos naudojimo plėtros veiksmų planų įgyvendinimas finansuojamas iš savivaldybių biudžetuose patvirtintų bendrųjų asignavimų, Nacionalinei atsinaujinančių energijos išteklių plėtros programai įgyvendinti skirtų lėšų ir kitų finansavimo šaltinių bei lėšų.
+8. Savivaldybių atsinaujinančių išteklių energijos naudojimo plėtros veiksmų planų įgyvendinimas finansuojamas iš savivaldybių biudžetuose patvirtintų bendrųjų asignavimų ir kitų finansavimo šaltinių bei lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 9. Savivaldybių atsinaujinančių išteklių energijos naudojimo plėtros veiksmų planai turi užtikrinti, kad savivaldybių teritorijose nebūtų kuriamos sąlygos, ribojančios atsinaujinančių energijos išteklių naudojimo plėtrą.
 
@@ -1944,3 +1890,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 1, 2, 3, 5, 11, 13, 14, 17, 20, 20-1, 21 straipsnių pakeitimo, Įstatymo papildymo 63-1 straipsniu ir 15 straipsnio pripažinimo netekusiu galios įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 5, 8, 10, 26, 28, 29, 36, 37, 39, 54, 57 straipsnių pakeitimo ir aštuntojo skirsnio pripažinimo netekusiu galios įstatymas
