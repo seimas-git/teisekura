@@ -67,10 +67,11 @@ Papildyta straipsnio dalimi:
 
 11. Užsienio bankas – užsienio valstybėje įsteigta kredito įstaiga, kuri turi užsienio valstybės priežiūros institucijos išduotą leidimą ar licenciją verstis ir verčiasi indėlių ar kitų grąžintinų lėšų priėmimu iš neprofesionaliųjų rinkos dalyvių ir jų skolinimu.
 
-12. Kitos šio Įstatymo sąvokos suprantamos taip, kaip jos apibrėžtos Finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme ir 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (OL 2013 L 176, p. 1) (toliau – Reglamentas (ES) Nr. 575/2013).
+12. Kitos šio Įstatymo sąvokos suprantamos taip, kaip jos apibrėžtos Finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (OL 2013 L 176, p. 1) (toliau – Reglamentas (ES) Nr. 575/2013) ir 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (OL 2012 L 201, p. 1).
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
+[Nr. XIII-2022](../../pakeitimai/2019/XIII-2022.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05392
 
 Straipsnio pakeitimai:
 [Nr. X-273](../../pakeitimai/2005/X-273.md), 2005-06-23, Žin., 2005, Nr. 84-3110 (2005-07-12)
@@ -2086,7 +2087,7 @@ Straipsnio dalies pakeitimai:
 
 87 straipsnis. Kreditorių reikalavimų tenkinimo eilė
 
-1. Pirmąja eile yra tenkinami darbuotojų reikalavimai, susiję su darbo santykiais; reikalavimai atlyginti žalą dėl suluošinimo ar kitokio kūno sužalojimo, susirgimo profesine liga arba dėl mirties nuo nelaimingo atsitikimo darbe.
+1. Pirmąja eile tenkinami darbuotojų reikalavimai, susiję su darbo santykiais; reikalavimai atlyginti žalą dėl suluošinimo ar kitokio kūno sužalojimo, susirgimo profesine liga arba dėl mirties nuo nelaimingo atsitikimo darbe.
 
 2. Antrąja eile tenkinami reikalavimai dėl apdraustųjų indėlių, taip pat valstybės įmonės „Indėlių ir investicijų draudimas“ reikalavimai dėl išlaidų, susijusių su Indėlių draudimo fondo lėšų panaudojimu pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymą ir (arba) Finansinio tvarumo įstatymą.
 
@@ -2094,19 +2095,30 @@ Straipsnio dalies pakeitimai:
 
 4. Ketvirtąja eile tenkinami fizinių asmenų ir labai mažų, mažų ir vidutinių įmonių, kaip jos apibrėžtos Smulkiojo ir vidutinio verslo plėtros įstatyme, reikalavimai dėl indėlių dalies, viršijančios draudžiamą sumą, numatytą Indėlių ir įsipareigojimų investuotojams draudimo įstatymo 4 straipsnyje, ir fizinių asmenų ir labai mažų, mažų ir vidutinių įmonių reikalavimai dėl indėlių, kurie būtų laikomi reikalavimus atitinkančiais indėliais, jeigu būtų laikomi Lietuvos Respublikoje įsisteigusiuose bankuose, o ne jų filialuose, esančiuose trečiosiose valstybėse.
 
-5. Penktąja eile tenkinami kiti banko kreditorių reikalavimai, išskyrus šio straipsnio 1, 2, 3, 4, 6, 7 ir 8 dalyse nurodytus reikalavimus.
+5. Penktąja eile tenkinami kiti banko kreditorių reikalavimai, išskyrus šio straipsnio 1, 2, 3, 4, 6, 7, 8 ir 9 dalyse nurodytus reikalavimus.
 
-6. Šeštąja eile tenkinami kreditorių reikalavimai dėl bankui suteiktų pasitikėtinių (subordinuotų) paskolų ir banko išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius, išskyrus šio straipsnio 7 dalyje nurodytus reikalavimus.
+6. Šeštąja eile tenkinami kreditorių reikalavimai dėl skolos priemonių – obligacijų ar kitų formų perduodamos skolos, finansinių priemonių, kuriomis sukuriama arba pripažįstama skola (toliau šiame straipsnyje bet kuri (kurios) iš jų atskirai ar visos kartu – skolos priemonės), – jeigu jos atitinka visas šias sąlygas:
 
-7. Septintąja eile tenkinami kreditorių reikalavimai dėl banko išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius ir kurių įsigijimo sandoriuose numatyta, kad pagal juos reikalavimai tenkinami tik po kitų banko kreditorių reikalavimų, įskaitant reikalavimus dėl bankui suteiktų pasitikėtinių (subordinuotų) paskolų ir kitų banko išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius.
+1) skolos priemonių pradinis sutartinis terminas yra bent vieni metai;
 
-8. Aštuntąja eile tenkinami banko akcininkų, turinčių banko kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį, banko stebėtojų tarybos narių, banko valdybos narių ir banko administracijos vadovų reikalavimai.
+2) skolos priemonės nėra išvestinės finansinės priemonės ir jų sudedamąja dalimi nėra įterptosios išvestinės finansinės priemonės. Šiame punkte nurodytomis skolos priemonėmis, kurių sudedamąja dalimi yra įterptosios išvestinės finansinės priemonės, nelaikomos kintamosios palūkanų normos skolos priemonės, jeigu kintamoji palūkanų norma nustatyta taikant plačiai naudojamą pagrindinę palūkanų normą, ir emitento nacionaline valiuta neišreikštos skolos priemonės, jeigu pagrindinė skolos suma, grąžinama jos dalis ir palūkanos išreikštos ta pačia valiuta;
 
+3) sutartiniuose dokumentuose, susijusiuose su emisija, ir prospekte, kai jis rengiamas, nustatyta, kad skolos priemonės turėtojo reikalavimas bus tenkinamas šioje dalyje nustatyta šeštąja eile.
+TAR pastaba. 87 straipsnyje nustatyta kreditorių reikalavimų tenkinimo eilė taikoma bankroto procedūroms, pradėtoms po įstatymo Nr. XIII-2022 įsigaliojimo dienos (2019-04-04), išskyrus šiuos kreditorių reikalavimus:
+kreditorių reikalavimų, atsiradusių dėl 87 straipsnio 6 dalyje nurodytų ir toje dalyje nustatytus reikalavimus atitinkančių skolos priemonių, kurias bankas išleido iki įstatymo Nr. XIII-2022 įsigaliojimo dienos (2019-04-04), tenkinimo eilei nustatyti taikomos iki šio įstatymo įsigaliojimo galiojusios Bankų įstatymo 87 straipsnio nuostatos.
+
+7. Septintąja eile tenkinami kreditorių reikalavimai dėl bankui suteiktų pasitikėtinių (subordinuotų) paskolų ir banko išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius, išskyrus šio straipsnio 8 dalyje nurodytus reikalavimus.
+
+8. Aštuntąja eile tenkinami kreditorių reikalavimai dėl banko išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius ir kurių įsigijimo sandoriuose numatyta, kad pagal juos reikalavimai tenkinami tik po kitų banko kreditorių reikalavimų, įskaitant reikalavimus dėl bankui suteiktų pasitikėtinių (subordinuotų) paskolų ir kitų banko išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius.
+
+9. Devintąja eile tenkinami banko akcininkų, turinčių banko kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį, banko stebėtojų tarybos narių, banko valdybos narių ir banko administracijos vadovų reikalavimai.
 Straipsnio pakeitimai:
 [Nr. IX-2537](../../pakeitimai/2004/IX-2537--notariato-istatymas-i-2882.md), 2004-11-04, Žin., 2004, Nr. 171-6297 (2004-11-26)
 [Nr. XI-1337](../../pakeitimai/2011/XI-1337.md), 2011-04-21, Žin., 2011, Nr. 52-2512 (2011-05-03)
+
 Straipsnio pakeitimai:
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
+[Nr. XIII-2022](../../pakeitimai/2019/XIII-2022.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05392
 
 13 skirsnis. Neteko galios nuo 2015-12-03
 Skirsnio naikinimas:
@@ -2244,9 +2256,11 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
 
-15. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012 (OL 2014 L 173, p. 190).
+15. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012 (OL 2014 L 173, p. 190), su paskutiniais pakeitimais, padarytais 2017 m. gruodžio 12 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/2399 (OL 2017 L 345, p. 96).
 Papildyta punktu:
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
+Punkto pakeitimai:
+[Nr. XIII-2022](../../pakeitimai/2019/XIII-2022.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05392
 
 16. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų (OL 2014 L 352, p. 1).
 Papildyta punktu:
@@ -2444,3 +2458,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 56, 72 ir 77 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1429](../../pakeitimai/2018/XIII-1429.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11735
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 55 straipsnio pakeitimo ir 56-1 straipsnio pripažinimo netekusiu galios įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2022](../../pakeitimai/2019/XIII-2022.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05392
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 87 straipsnių ir priedo pakeitimo įstatymas
