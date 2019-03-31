@@ -116,7 +116,9 @@ MĖGĖJŲ ŽVEJYBOS REGULIAVIMAS IR PLĖTRA
 
 2) Aplinkos ministerijai pavaldžių institucijų – 2 atstovai;
 
-3) Valstybinio turizmo departamento prie Ūkio ministerijos – 1 atstovas;
+3) Lietuvos Respublikos ekonomikos ir inovacijų ministerijos – 1 atstovas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1993](../../pakeitimai/2019/XIII-1993.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04588
 
 4) žvejų mėgėjų asociacijų – 4 atstovai;
 
@@ -341,7 +343,7 @@ Juridiniai ir fiziniai asmenys, pažeidę šio įstatymo reikalavimus, atsako Li
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -369,3 +371,8 @@ Lietuvos Respublikos mėgėjiškos žūklės įstatymo pakeitimo įstatymo 1 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1198](../../pakeitimai/2014/XII-1198.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14125
 Lietuvos Respublikos mėgėjų žvejybos įstatymo Nr. IX-2389 11 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1993](../../pakeitimai/2019/XIII-1993.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04588
+Lietuvos Respublikos mėgėjų žvejybos įstatymo Nr. IX-2389 5 straipsnio pakeitimo įstatymas
