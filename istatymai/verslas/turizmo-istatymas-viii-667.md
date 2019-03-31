@@ -259,13 +259,15 @@ TAR pastaba. 8 straipsnio 1 dalyje nurodyti asmenys, kurie iki įstatymo Nr. XII
 
 3. Kelionių organizatorius gali verstis tik kelionių organizatoriaus pažymėjime nurodytos veiklos rūšimis (atvykstamasis, išvykstamasis, vietinis turizmas).
 
-4. Kelionių organizatoriaus pažymėjimo išdavimo, kelionių organizatoriaus pažymėjimo galiojimo sustabdymo, sustabdymo pratęsimo, sustabdymo panaikinimo, kelionių organizatoriaus pažymėjimo galiojimo panaikinimo tvarką nustato Lietuvos Respublikos ūkio ministerija.
+4. Kelionių organizatoriaus pažymėjimo išdavimo, kelionių organizatoriaus pažymėjimo galiojimo sustabdymo, sustabdymo pratęsimo, sustabdymo panaikinimo, kelionių organizatoriaus pažymėjimo galiojimo panaikinimo tvarkos aprašą tvirtina Lietuvos Respublikos ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 10 straipsnis. Kelionių organizatoriaus pažymėjimo galiojimo sustabdymas, sustabdymo pratęsimas ir panaikinimas
 
 1. Vyriausybės įgaliota institucija privalo nedelsdama, bet ne vėliau kaip per vieną darbo dieną nuo šioje dalyje nurodytų aplinkybių paaiškėjimo, sustabdyti kelionių organizatoriaus pažymėjimo galiojimą 10 darbo dienų šioje dalyje nurodytais atvejais:
 
-1) po sprendimo išduoti kelionių organizatoriaus pažymėjimą priėmimo paaiškėjo faktų, dėl kurių būtų atsisakyta pareiškėjui išduoti kelionių organizatoriaus pažymėjimą, išskyrus atvejus, kai paaiškėja, kad kelionių organizatorius nėra laikomas nepriekaištingos reputacijos pagal šio įstatymo 8 straipsnio 3 dalį;
+1) po sprendimo išduoti kelionių organizatoriaus pažymėjimą priėmimo paaiškėjo faktų, dėl kurių būtų atsisakyta pareiškėjui išduoti kelionių organizatoriaus pažymėjimą;
 
 2) galiojančiame prievolių įvykdymo užtikrinimą patvirtinančiame dokumente nurodyta prievolių įvykdymo užtikrinimo suma neatitinka šio įstatymo 13 straipsnyje nustatytų reikalavimų, išskyrus atvejį, kai kelionių organizatorius tikslina prievolių įvykdymo užtikrinimo sumą, kaip nurodyta šio įstatymo 14 straipsnio 1 dalyje;
 
@@ -275,7 +277,12 @@ TAR pastaba. 8 straipsnio 1 dalyje nurodyti asmenys, kurie iki įstatymo Nr. XII
 
 5) kelionių organizatorius raštu pranešė kreditoriams ir Vyriausybės įgaliotai institucijai apie tai, kad negali arba neketina vykdyti įsipareigojimų;
 
-6) motyvuotu sprendimu, kai atlikdama kelionių organizatoriaus priežiūrą Vyriausybės įgaliota institucija nustato, kad kelionių organizatorius negali vykdyti įsipareigojimų turistams pagal sudarytas organizuotos turistinės kelionės sutartis.
+6) motyvuotu sprendimu, kai atlikdama kelionių organizatoriaus priežiūrą Vyriausybės įgaliota institucija nustato, kad kelionių organizatorius negali vykdyti įsipareigojimų turistams pagal sudarytas organizuotos turistinės kelionės sutartis;
+
+7) atsiranda aplinkybių, dėl kurių kelionių organizatorius negali būti laikomas nepriekaištingos reputacijos pagal šio įstatymo 8 straipsnio 3 dalį.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 2. Vyriausybės įgaliota institucija ne vėliau kaip kitą darbo dieną nuo sprendimo sustabdyti kelionių organizatoriaus pažymėjimo galiojimą priėmimo dienos raštu praneša kelionių organizatoriui apie Vyriausybės įgaliotos institucijos sprendimą sustabdyti kelionių organizatoriaus pažymėjimo galiojimą.
 
@@ -352,7 +359,9 @@ KELIONIŲ ORGANIZATORIAUS PRIEVOLIŲ ĮVYKDYMO UŽTIKRINIMAS
 
 1. Kelionių organizatorius garantuoja, kad jo turimas prievolių įvykdymo užtikrinimas apima:
 
-1) turisto grąžinimą į pradinę jo išvykimo vietą, įskaitant būtiną organizuotos turistinės kelionės sutartyje numatytą apgyvendinimą tol, kol turistas grąžinamas į pradinę jo išvykimo vietą, ir už organizuotą turistinę kelionę turisto sumokėtų pinigų sumos, atitinkančios nesuteiktų paslaugų kainą, grąžinimą turistui, jeigu prasidėjus organizuotai turistinei kelionei paaiškėja, kad kelionių organizatorius negalės toliau vykdyti organizuotos turistinės kelionės paslaugų teikimo sutarties;
+1) turisto grąžinimą į pradinę jo išvykimo vietą, įskaitant būtiną organizuotos turistinės kelionės sutartyje numatytą apgyvendinimą tol, kol turistas grąžinamas į pradinę jo išvykimo vietą, ir už organizuotą turistinę kelionę turisto sumokėtų pinigų sumos, atitinkančios nesuteiktų paslaugų kainą, grąžinimą turistui, jeigu prasidėjus organizuotai turistinei kelionei paaiškėja, kad kelionių organizatorius negalės toliau vykdyti organizuotos turistinės kelionės sutarties;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 2) už organizuotą turistinę kelionę turisto sumokėtų pinigų grąžinimą turistui, jeigu dar neprasidėjus organizuotai turistinei kelionei paaiškėja, kad kelionių organizatorius negalės pradėti vykdyti organizuotos turistinės kelionės sutarties.
 
@@ -373,6 +382,28 @@ KELIONIŲ ORGANIZATORIAUS PRIEVOLIŲ ĮVYKDYMO UŽTIKRINIMAS
 4) žalos, kurią turistas patyrė dėl kelionių organizatoriaus nesuteiktų į organizuotą turistinę kelionę neįtrauktų paslaugų.
 
 4. Turistas ne vėliau kaip per 3 mėnesius nuo Vyriausybės įgaliotos institucijos informacijos apie prašymų dėl žalos atlyginimo pateikimą ir nagrinėjimą paskelbimo dienos turi kreiptis į Vyriausybės įgaliotą instituciją. Nuostoliai atlyginami Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+
+5. Prievolių įvykdymo užtikrinimo suma naudojama laikantis šio eiliškumo:
+
+1) turisto grąžinimo į pradinę jo išvykimo vietą, įskaitant sumą už būtiną organizuotos turistinės kelionės sutartyje numatytą apgyvendinimą tol, kol turistas grąžinamas į pradinę jo išvykimo vietą, nuostoliams kompensuoti;
+
+2) kitiems, negu nurodyti šios dalies 1 punkte, šio straipsnio 1 dalyje numatytiems nuostoliams kompensuoti ir išlaidoms padengti.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
+
+6. Prievolių įvykdymo laidavimo draudimo išmoka arba finansinėje garantijoje nustatyta suma mokama laikantis šių terminų:
+
+1) draudimo įmonė laidavimo draudimo išmoką ir (arba) finansų įstaiga suteiktoje finansinėje garantijoje nurodytą sumą, skirtą turisto grąžinimui į pradinę jo išvykimo vietą, įskaitant būtiną organizuotos turistinės kelionės sutartyje numatytą apgyvendinimą tol, kol turistas grąžinamas į pradinę jo išvykimo vietą, išmoka nedelsdama, ne vėliau kaip per vieną darbo dieną nuo Vyriausybės įgaliotos institucijos rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos; šiuo atveju dokumentus ir su jais susijusią informaciją draudimo įmonei ir (arba) finansų įstaigai Vyriausybės įgaliota institucija pateikia nedelsdama, ne vėliau kaip per vieną darbo dieną nuo rašytinį reikalavimą patvirtinančių dokumentų gavimo dienos;
+
+2) draudimo įmonė laidavimo draudimo išmoką ir (arba) finansų įstaiga suteiktoje finansinėje garantijoje nurodytą sumą, skirtą kitiems šiame straipsnyje nurodytiems nuostoliams kompensuoti, išmoka ne vėliau kaip per 10 darbo dienų nuo Vyriausybės įgaliotos institucijos rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
+
+7. Draudimo įmonė laidavimo draudimo išmokos ir (arba) finansų įstaiga suteiktoje finansinėje garantijoje nurodytos sumos turi teisę nemokėti, kai turėtus nuostolius visiškai kompensuoja kelionių organizatorius, turizmo paslaugų rinkinio pardavėjas arba trečiasis asmuo, arba sumažinti laidavimo draudimo išmoką proporcingai kelionių organizatoriaus, turizmo paslaugų rinkinio pardavėjo arba trečiojo asmens atlygintų nuostolių sumos dydžiui. Trečiajam asmeniui, atlyginusiam nuostolius, pereina reikalavimo teisė į laidavimo draudimo išmoką ar jos dalį Civilinio kodekso nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 16 straipsnis. Prievolių įvykdymo užtikrinimo teritorija
 
@@ -512,7 +543,9 @@ TURIZMO PASLAUGŲ RINKINYS
 
 6. Lietuvos Respublikoje įsteigto turizmo paslaugų rinkinio pardavėjo prievolių įvykdymas užtikrinamas visiems turistams, kurie įsigijo turizmo paslaugų rinkinį, neatsižvelgiant į jų gyvenamąją vietą, pradinę išvykimo vietą ar turizmo paslaugų rinkinio įsigijimo vietą ir į tai, kurioje valstybėje narėje yra už prievolių įvykdymo užtikrinimą atsakinga įstaiga.
 
-7. Šio įstatymo 15 straipsnio 4 dalies nuostata dėl patirtų išlaidų atlyginimo turistams turizmo paslaugų rinkinio pardavėjui taikoma mutatis mutandis.
+7. Šio įstatymo 15 straipsnio 4–7 dalių nuostatos dėl patirtų išlaidų atlyginimo turistams turizmo paslaugų rinkinio pardavėjui taikomos mutatis mutandis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 8. Turizmo paslaugų rinkinio pardavėjo prievolių įvykdymo užtikrinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
@@ -580,7 +613,9 @@ TURISTŲ INFORMAVIMO PASLAUGOS
 
 3. Gido pažymėjimas neterminuotam laikui išduodamas asmenims, turintiems aukštąjį išsilavinimą, išklausiusiems ne trumpesnį kaip 250 akademinių valandų gidų rengimo kursą, apimantį ekskursijų rengimo ir vedimo metodikos, retorikos, profesinės etikos, bendravimo, psichologijos, Lietuvos kultūros, istorijos ir geografijos dalykus, gidų veiklos teisinį reguliavimą, ir po gidų rengimo kurso išlaikiusiems praktinį ekskursijų vedimo egzaminą. Išklausytas gidų rengimo kursas ir išlaikytas praktinis ekskursijų vedimo egzaminas galioja 2 metus, per kuriuos asmuo turi pateikti Vyriausybės įgaliotai institucijai prašymą gauti gido pažymėjimą.
 
-4. Gido pažymėjimo išdavimo ir panaikinimo tvarką ir gido pažymėjimo formą nustato Vyriausybės įgaliota institucija.
+4. Gido pažymėjimo išdavimo ir panaikinimo tvarkos aprašą ir gido pažymėjimo formą tvirtina ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 5. Vyriausybės įgaliota institucija panaikina gido pažymėjimo galiojimą, kai:
 
@@ -590,15 +625,21 @@ TURISTŲ INFORMAVIMO PASLAUGOS
 
 3) priėmus sprendimą išduoti gido pažymėjimą, paaiškėjo faktų, dėl kurių būtų atsisakyta asmeniui išduoti gido pažymėjimą.
 
-6. Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gidas, kurio Europos ekonominės erdvės valstybėje, Šveicarijos Konfederacijoje įgytą gido profesinę kvalifikaciją pripažino Vyriausybės įgaliota institucija, gali teikti gido paslaugas Lietuvos Respublikoje. Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gidų profesinės kvalifikacijos pripažinimo Lietuvos Respublikoje tvarką nustato Vyriausybės įgaliota institucija, vadovaudamasi Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymu.
+6. Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gidas, kurio Europos ekonominės erdvės valstybėje, Šveicarijos Konfederacijoje įgytą gido profesinę kvalifikaciją pripažino Vyriausybės įgaliota institucija, gali teikti gido paslaugas Lietuvos Respublikoje. Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gidų profesinės kvalifikacijos pripažinimo Lietuvos Respublikoje tvarkos aprašą tvirtina ekonomikos ir inovacijų ministras, vadovaudamasis Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
-7. Turistus į Lietuvos Respubliką lydintis Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gidas, Vyriausybės įgaliotai institucijai pateikęs išankstinę deklaraciją dėl laikinai ar kartais teikiamų gido paslaugų, gali laikinai ar kartais teikti gido paslaugas. Šios deklaracijos formą ir pateikimo tvarką nustato Vyriausybės įgaliota institucija, vadovaudamasi Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymu. Laikinai ar kartais teikiamų Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gido paslaugų tvarkos aprašą tvirtina Vyriausybės įgaliota institucija.
+7. Turistus į Lietuvos Respubliką lydintis Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gidas, Vyriausybės įgaliotai institucijai pateikęs išankstinę deklaraciją dėl laikinai ar kartais teikiamų gido paslaugų, gali laikinai ar kartais teikti gido paslaugas. Šios deklaracijos formą ir pateikimo tvarką tvirtina ekonomikos ir inovacijų ministras, vadovaudamasis Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymu. Laikinai ar kartais teikiamų Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos gido paslaugų tvarkos aprašą tvirtina ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 29 straipsnis. Turizmo informacijos centro paslaugos
 
 1. Turizmo informacijos centras, teikdamas turistų informavimo paslaugas, privalo naudoti turizmo informacijos ženklą („i“ raidė žalios spalvos stačiakampyje, užrašas „Turizmo informacija“ Lietuvoje ir užrašas „Lietuvos turizmo informacija“ užsienyje).
 
-2. Turizmo informacijos ženklo naudojimo tvarką nustato Vyriausybės įgaliota institucija.
+2. Turizmo informacijos ženklo naudojimo tvarkos aprašą tvirtina ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 ANTRASIS SKIRSNIS
 APGYVENDINIMO PASLAUGOS
@@ -609,15 +650,18 @@ APGYVENDINIMO PASLAUGOS
 
 1) klasifikuojamąsias apgyvendinimo paslaugas: viešbučio paslaugos, motelio paslaugos, svečių namų paslaugos, kempingo paslaugos;
 
-2) neklasifikuojamąsias apgyvendinimo paslaugas: apartamentų komplekso paslaugos, kaimo turizmo paslaugos, nakvynės ir pusryčių paslaugos, nakvynės namų (angl. hostel) paslaugos, poilsio namų paslaugos, turistinio laivo apgyvendinimo paslaugos, turistinės stovyklos paslaugos.
+2) neklasifikuojamąsias apgyvendinimo paslaugas: apartamentų komplekso paslaugos, kaimo turizmo paslaugos, nakvynės ir pusryčių paslaugos, nakvynės namų (angl. hostel) paslaugos, poilsio namų paslaugos, turistinio laivo apgyvendinimo paslaugos, turistinės stovyklos paslaugos, sanatorijos apgyvendinimo paslaugos, trumpalaikio apgyvendinimo paslaugos.
 
 2. Klasifikuojamąsias apgyvendinimo paslaugas gali teikti apgyvendinimo paslaugų teikėjas, turintis šio įstatymo 32 straipsnyje nustatyta tvarka išduotą galiojantį apgyvendinimo paslaugų klasifikavimo pažymėjimą.
 
-3. Apgyvendinimo paslaugos klasifikuojamos pagal Vyriausybės įgaliotos institucijos nustatytus atitinkamos apgyvendinimo paslaugų rūšies klasifikavimo reikalavimus. Pagal teikiamų paslaugų kokybę ir įvairovę klasifikuojamųjų apgyvendinimo paslaugų (objektų) kokybės lygis ženklinamas žvaigždutėmis, kurių didesnis skaičius reiškia aukštesnį kokybės lygį. Aukščiausias apgyvendinimo paslaugų kokybės lygis žymimas penkiomis žvaigždutėmis.
+3. Apgyvendinimo paslaugos klasifikuojamos pagal ekonomikos ir inovacijų ministro patvirtintus nustatytus atitinkamos apgyvendinimo paslaugų rūšies klasifikavimo reikalavimus. Pagal teikiamų paslaugų kokybę ir įvairovę klasifikuojamųjų apgyvendinimo paslaugų (objektų) kokybės lygis ženklinamas žvaigždutėmis, kurių didesnis skaičius reiškia aukštesnį kokybės lygį. Aukščiausias apgyvendinimo paslaugų kokybės lygis žymimas penkiomis žvaigždutėmis.
 
-4. Apgyvendinimo paslaugų klasifikavimą atlieka Vyriausybės įgaliota institucija pagal Vyriausybės įgaliotos institucijos patvirtintą ir su Ūkio ministerija suderintą apgyvendinimo paslaugų klasifikavimo tvarkos aprašą.
+4. Apgyvendinimo paslaugų klasifikavimą atlieka Vyriausybės įgaliota institucija pagal Vyriausybės įgaliotos institucijos patvirtintą apgyvendinimo paslaugų klasifikavimo tvarkos aprašą.
 
-5. Vyriausybės įgaliota institucija tvirtina Apgyvendinimo paslaugų rūšių sąrašą, kuriame nustatytos apgyvendinimo paslaugų rūšių apibrėžtys ir minimalus apgyvendinti skirtų kambarių skaičius.
+5. Ekonomikos ir inovacijų ministras tvirtina Apgyvendinimo paslaugų rūšių sąrašą, kuriame nustatytos apgyvendinimo paslaugų rūšių apibrėžtys ir minimalus apgyvendinti skirtų kambarių skaičius.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 31 straipsnis. Apgyvendinimo paslaugų teikimo bendrieji reikalavimai
 
@@ -637,7 +681,9 @@ APGYVENDINIMO PASLAUGOS
 
 7) užtikrinti apgyvendinimo paslaugų sveikatos saugos reikalavimų vykdymą.
 
-2. Apgyvendinamų valstybių narių ir trečiųjų valstybių piliečių registravimo tvarką, įskaitant registracijos kortelėse pateikiamų duomenų tvarkymą, nustato Vyriausybė ar jos įgaliota institucija.
+2. Apgyvendinamų valstybių narių ir trečiųjų valstybių piliečių registravimo tvarkos aprašą, įskaitant registracijos kortelėse pateikiamų duomenų tvarkymą, tvirtina ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 32 straipsnis. Apgyvendinimo paslaugų klasifikavimo pažymėjimo išdavimas ir panaikinimas
 
@@ -665,7 +711,9 @@ APGYVENDINIMO PASLAUGOS
 
 2) apgyvendinimo paslaugų teikėjas neįvykdo šio straipsnio 4 dalyje nustatyto Vyriausybės įgaliotos institucijos įpareigojimo ištaisyti nustatytus trūkumus.
 
-6. Apgyvendinimo paslaugų klasifikavimo pažymėjimo išdavimo ir galiojimo panaikinimo tvarką nustato Vyriausybės įgaliota institucija.
+6. Apgyvendinimo paslaugų klasifikavimo pažymėjimo išdavimo ir galiojimo panaikinimo tvarkos aprašą tvirtina ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 33 straipsnis. Neklasifikuojamųjų apgyvendinimo paslaugų teikimas
 
@@ -676,7 +724,9 @@ TURIZMO PASLAUGŲ TEIKĖJŲ VEIKLOS PRIEŽIŪRA IR ATSAKOMYBĖ
 
 34 straipsnis. Vyriausybės įgaliotos institucijos teisės atliekant turizmo paslaugų teikėjų priežiūrą
 
-1. Lietuvos Respublikoje įsteigtų kelionių organizatorių, kelionių pardavimo agentų, turizmo paslaugų rinkinių pardavėjų, apgyvendinimo paslaugų teikėjų priežiūrą atlieka Vyriausybės įgaliota institucija Lietuvos Respublikos viešojo administravimo įstatymo, šio įstatymo ir Lietuvos Respublikos ūkio ministro nustatyta tvarka.
+1. Lietuvos Respublikoje įsteigtų kelionių organizatorių, kelionių pardavimo agentų, turizmo paslaugų rinkinių pardavėjų, apgyvendinimo paslaugų teikėjų priežiūrą atlieka Vyriausybės įgaliota institucija Lietuvos Respublikos viešojo administravimo įstatymo, šio įstatymo ir ekonomikos ir inovacijų ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 2. Vyriausybės įgaliota institucija, atlikdama šio straipsnio 1 dalyje nurodytų turizmo paslaugų teikėjų priežiūrą, turi teisę:
 
@@ -719,7 +769,9 @@ TURIZMO VALDYMAS
 
 36 straipsnis. Turizmo politikos formavimas ir turizmo valdymas
 
-1. Turizmo valdymo funkcijas Lietuvos Respublikoje atlieka Lietuvos Respublikos Seimas, Vyriausybė, Ūkio ministerija, Vyriausybės įgaliota institucija, savivaldybės.
+1. Turizmo valdymo funkcijas Lietuvos Respublikoje atlieka Lietuvos Respublikos Seimas, Vyriausybė, Ekonomikos ir inovacijų ministerija, Vyriausybės įgaliota institucija, savivaldybės.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 2. Turizmo plėtros politikos kryptis nustato Seimas, tvirtindamas Lietuvos turizmo plėtros ilgalaikę strategiją ir priimdamas įstatymus.
 
@@ -729,35 +781,44 @@ TURIZMO VALDYMAS
 
 2) atlieka kitas įstatymų nustatytas funkcijas.
 
-37 straipsnis. Ūkio ministerija
+37 straipsnis. Ekonomikos ir inovacijų ministerija
 
-Ūkio ministerija:
+Ekonomikos ir inovacijų ministerija:
 
 1) atlieka strateginį Lietuvos turizmo veiklos planavimą;
 
-2) formuoja valstybės politiką turizmo srityje ir organizuoja, koordinuoja ir kontroliuoja jos įgyvendinimą;
+2) formuoja valstybės politiką turizmo srityje, organizuoja, koordinuoja ir kontroliuoja jos įgyvendinimą;
 
 3) rengia ir teikia pasiūlymus Vyriausybei dėl kurortų ir kurortinių teritorijų plėtros;
 
-4) dalyvauja Europos Sąjungos turizmo politiką formuojančių institucijų, tarptautinių organizacijų veikloje;
+4) dalyvauja tarptautinių turizmo ir su turizmu susijusių institucijų ir organizacijų, formuojančių turizmo politiką, veikloje;
 
 5) atlieka kitas šiame įstatyme ir kituose turizmo veiklą reglamentuojančiuose teisės aktuose nustatytas funkcijas.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 38 straipsnis. Vyriausybės įgaliota institucija
 
 Vyriausybės įgaliota institucija, įgyvendindama šio įstatymo nuostatas, atlieka šias funkcijas:
 
-1) įgyvendina strateginių Lietuvos turizmo veiklos planavimo dokumentų nuostatas;
+1) įgyvendina strateginių Lietuvos turizmo veiklos planavimo dokumentų nuostatas turizmo paslaugų teikėjų veiklos priežiūros srityje;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 2) atlieka kelionių organizatorių, kelionių pardavimo agentų, turizmo paslaugų rinkinių pardavėjų, apgyvendinimo paslaugų teikėjų priežiūrą;
 
-3) atstovauja turistų interesams kelionių organizatoriaus nemokumo ar bankroto atvejais ir organizuoja turistų grąžinimą į pradinę išvykimo vietą ūkio ministro nustatyta tvarka;
+3) atstovauja turistų interesams kelionių organizatoriaus ir turizmo paslaugų rinkinio pardavėjo nemokumo ar bankroto atvejais ir organizuoja turistų grąžinimą į pradinę išvykimo vietą ekonomikos ir inovacijų ministro nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 4) atlieka kitas šiame įstatyme ir kituose teisės aktuose, kurių laikymosi priežiūra priskirta Vyriausybės įgaliotos institucijos kompetencijai, nustatytas funkcijas.
 
 39 straipsnis. Viešoji įstaiga „Keliauk Lietuvoje“
 
-1. Viešoji įstaiga „Keliauk Lietuvoje“ yra pelno nesiekiantis ribotos civilinės atsakomybės viešasis juridinis asmuo, kurio savininkė yra valstybė, o savininkės teises ir pareigas įgyvendina Ūkio ministerija.
+1. Viešoji įstaiga „Keliauk Lietuvoje“ yra pelno nesiekiantis ribotos civilinės atsakomybės viešasis juridinis asmuo, kurio savininkė yra valstybė, o savininkės teises ir pareigas įgyvendina Ekonomikos ir inovacijų ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 2. Viešoji įstaiga „Keliauk Lietuvoje“:
 
@@ -776,7 +837,6 @@ Vyriausybės įgaliota institucija, įgyvendindama šio įstatymo nuostatas, atl
 7) atlieka kitas funkcijas, susijusias su Lietuvos Respublikos, kaip turistinės vietovės, žinomumo didinimu bei atvykstamojo ir vietinio turizmo plėtra.
 
 3. Viešosios įstaigos „Keliauk Lietuvoje“ lėšas sudaro valstybės biudžeto asignavimai, pajamos už suteiktas paslaugas, lėšos, gautos kaip parama, ir kitos teisėtai gautos lėšos.
-TAR pastaba. 39 straipsnis įsigalioja 2019-01-01.
 
 40 straipsnis. Savivaldybių kompetencija turizmo srityje
 
@@ -798,11 +858,17 @@ Savivaldybės:
 
 1. Turizmo plėtros ir skatinimo klausimams nagrinėti ir pasiūlymams strateginį Lietuvos turizmo veiklos planavimą atliekančioms valstybės institucijoms teikti iš turizmo verslo asociacijų, kitų asociacijų ar organizacijų, Lietuvos savivaldybių asociacijos ir valstybės institucijų atstovų sudaroma nuolatinė Turizmo taryba. Ne mažiau kaip pusę Turizmo tarybos narių turi sudaryti šioje dalyje nurodytų asociacijų ar organizacijų deleguoti atstovai.
 
-2. Turizmo taryba sudaroma ir veikia vadovaudamasi Vyriausybės ar Ūkio ministerijos patvirtintais Turizmo tarybos nuostatais.
+2. Turizmo taryba sudaroma ir veikia vadovaudamasi ekonomikos ir inovacijų ministro patvirtintais Turizmo tarybos nuostatais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
-3. Turizmo tarybos sudėtį tvirtina ūkio ministras.
+3. Turizmo tarybos sudėtį tvirtina ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
-4. Turizmo tarybą techniškai aptarnauja Ūkio ministerija.
+4. Turizmo tarybą techniškai aptarnauja Ekonomikos ir inovacijų ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -874,3 +940,8 @@ Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 2, 4, 4-1, 6, 7, 8, 15 ir 16
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1447](../../pakeitimai/2018/XIII-1447.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11758
 Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1990](../../pakeitimai/2019/XIII-1990.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04585
+Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 9, 10, 15, 23, 28, 29, 30, 31, 32, 34, 36, 37, 38, 39 ir 41 straipsnių pakeitimo įstatymas
