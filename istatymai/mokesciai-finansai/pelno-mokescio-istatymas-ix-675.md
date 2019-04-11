@@ -1976,6 +1976,14 @@ Straipsnio pakeitimai:
 [Nr. X-1250](../../pakeitimai/2007/X-1250.md), 2007-07-03, Žin., 2007, Nr. 80-3221 (2007-07-19)
 [Nr. XI-2117](../../pakeitimai/2012/XI-2117.md), 2012-06-26, Žin., 2012, Nr. 76-3941 (2012-06-30)
 
+591 straipsnis. Įstatymo taikymas Jungtinei Didžiosios Britanijos ir Šiaurės Airijos Karalystei
+
+Dvejus metus nuo Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dienos šio Įstatymo I, V, VII–IX ir X1 skyrių nuostatos Jungtinei Didžiosios Britanijos ir Šiaurės Airijos Karalystei taikomos tiek pat, kiek ir Europos Sąjungos valstybėms narėms.
+TAR pastaba. Papildymas 591 straipsniu įsigalioja Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną.
+
+Papildyta straipsniu:
+[Nr. XIII-2052](../../pakeitimai/2019/XIII-2052.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06688
+
 60 straipsnis. Netenkantys galios teisės aktai
 
 Nuo 2003 m. sausio 1 d. netenka galios:
@@ -2592,3 +2600,8 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 17-2 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1881](../../pakeitimai/2018/XIII-1881.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00234
 Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 2 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2052](../../pakeitimai/2019/XIII-2052.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06688
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 papildymo 59-1 straipsniu įstatymas
