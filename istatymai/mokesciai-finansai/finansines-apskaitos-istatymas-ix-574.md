@@ -677,6 +677,14 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. IX-1914](../../pakeitimai/2003/IX-1914.md), 2003-12-18, Žin., 2003, Nr. 123-5586 (2003-12-30)
 
+26 straipsnis. Įstatymo taikymas Jungtinei Didžiosios Britanijos ir Šiaurės Airijos Karalystei
+
+Dvejus metus nuo Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dienos šio įstatymo 2 straipsnio 6 dalyje nuoroda į Europos Sąjungos valstybę narę apima Jungtinę Didžiosios Britanijos ir Šiaurės Airijos Karalystę.
+TAR pastaba. Papildymas 26 straipsniu  įsigalioja Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną.
+
+Papildyta straipsniu:
+[Nr. XIII-2056](../../pakeitimai/2019/XIII-2056.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06692
+
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                                 VALDAS ADAMKUS
@@ -902,3 +910,8 @@ Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 6 ir 10 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1880](../../pakeitimai/2018/XIII-1880.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00233
 Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 3 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2056](../../pakeitimai/2019/XIII-2056.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06692
+Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 papildymo 26 straipsniu įstatymas
