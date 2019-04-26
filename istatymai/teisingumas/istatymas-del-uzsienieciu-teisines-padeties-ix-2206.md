@@ -22,9 +22,15 @@ Straipsnio dalies pakeitimai:
 
 3. Šis Įstatymas netaikomas užsieniečiams, kurie naudojasi privilegijomis ir imunitetais pagal Lietuvos Respublikos tarptautines sutartis ir kitus teisės aktus.
 
-4. Kitų Lietuvos Respublikos įstatymų nuostatos šio Įstatymo reglamentuojamiems teisiniams santykiams taikomos tiek, kiek jų nereglamentuoja šis Įstatymas, išskyrus šio straipsnio 5 dalyje nurodytą išimtį.
+4. Kitų Lietuvos Respublikos įstatymų nuostatos šio Įstatymo reglamentuojamiems teisiniams santykiams taikomos tiek, kiek jų nereglamentuoja šis Įstatymas, išskyrus šio straipsnio 5 ir 6 dalyse nurodytas išimtis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2078](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07317
 
 5. Šio Įstatymo normos, reglamentuojančios leidimus dirbti ir leidimus gyventi Lietuvos Respublikoje, santykiams, susijusiems su naujos branduolinės (atominės) elektrinės projekto įgyvendinimu, taikomos tiek, kiek jų nereglamentuoja Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas.
+
+6. Šio Įstatymo normos, reglamentuojančios leidimus dirbti ir leidimus gyventi Lietuvos Respublikoje ir užsieniečių integraciją, santykiams, susijusiems su užsieniečių perkėlimu iš humanitarinės krizės ištiktos užsienio valstybės ar jos dalies į Lietuvos Respubliką nuolat gyventi ir šių užsieniečių integracija, taikomos tiek, kiek jų nereglamentuoja Lietuvos Respublikos asmenų perkėlimo į Lietuvos Respubliką įstatymas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2078](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07317
 
 Straipsnio pakeitimai:
 [Nr. XI-2190](../../pakeitimai/2012/XI-2190.md), 2012-06-30, Žin., 2012, Nr. 80-4146 (2012-07-10)
