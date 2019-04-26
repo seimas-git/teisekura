@@ -368,9 +368,13 @@ Straipsnio pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
 
-6) humanitarinei pagalbai teikti.
+6) humanitarinei pagalbai teikti;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
+
+7) perkeliamųjų asmenų perkėlimo į Lietuvos Respubliką išlaidoms apmokėti.
+Papildyta straipsnio punktu:
+[Nr. XIII-2080](../../pakeitimai/2019/XIII-2080.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07319
 
 3. Vyriausybės rezervo lėšų skyrimo ir naudojimo tvarką nustato Vyriausybė.
 
@@ -1198,3 +1202,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 5 ir 7 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1632](../../pakeitimai/2018/XIII-1632.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18922
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 37 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2080](../../pakeitimai/2019/XIII-2080.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07319
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 15 straipsnio pakeitimo įstatymas
