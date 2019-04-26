@@ -400,7 +400,9 @@ Straipsnio dalies pakeitimai:
 
 3. Šio straipsnio 2 dalyje nustatyti išmokų teikimo būdai vaiko (vaikų) poreikiams užtikrinti parenkami atsižvelgiant į socialinio darbuotojo, dirbančio su asmenimis, patiriančiais socialinę riziką, rekomendacijas.
 
-4. Asmenims, patiriantiems socialinę riziką, išmokos dydis piniginėmis lėšomis negali viršyti 50 procentų paskirtos išmokos dydžio.
+4. Asmenims, patiriantiems socialinę riziką, išmokos dydis piniginėmis lėšomis negali viršyti 50 procentų paskirtos išmokos dydžio, išskyrus atvejus, kai atvejo vadybininkas, koordinuojantis atvejo vadybos procesą, rekomenduoja didesnę kaip 50 procentų paskirtos išmokos dydžio sumą mokėti piniginėmis lėšomis, o kai atvejo vadyba netaikoma, – atsižvelgiant į socialinio darbuotojo, dirbančio su asmenimis, patiriančiais socialinę riziką, rekomendaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2091](../../pakeitimai/2019/XIII-2091.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07400
 
 20 straipsnis. Išmokų permokėjimas ir išskaitymas iš jų, išmokų neišmokėjimas
 
@@ -706,3 +708,8 @@ Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 1 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1699](../../pakeitimai/2018/XIII-1699.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20940
 Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 1, 6, 7, 9, 11, 13, 14, 15, 17, 18, 21 ir 24 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2091](../../pakeitimai/2019/XIII-2091.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07400
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 3, 16, 17, 19, 21 straipsnių, trečiojo skyriaus pavadinimo pakeitimo ir Įstatymo papildymo 12-1 straipsniu įstatymas
