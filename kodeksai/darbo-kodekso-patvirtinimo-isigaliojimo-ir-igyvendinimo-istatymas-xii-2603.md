@@ -1733,7 +1733,9 @@ POILSIO LAIKAS
 
 8) birželio 24-ąją – Rasos ir Joninių dieną;
 
-9) liepos 6-ąją – Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) dieną;
+9) liepos 6-ąją – Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) ir Tautiškos giesmės dieną;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2092](../pakeitimai/2019/XIII-2092.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07402
 
 10) rugpjūčio 15-ąją – Žolinę (Švč. Mergelės Marijos ėmimo į dangų dieną);
 
@@ -3817,3 +3819,8 @@ Lietuvos Respublikos darbo kodekso 31 ir 59 straipsnių pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2009](../pakeitimai/2019/XIII-2009.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05337
 Lietuvos Respublikos darbo kodekso 179 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2092](../pakeitimai/2019/XIII-2092.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07402
+Lietuvos Respublikos darbo kodekso 123 straipsnio pakeitimo įstatymas
