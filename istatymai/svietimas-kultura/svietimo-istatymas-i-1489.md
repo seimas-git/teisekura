@@ -936,11 +936,13 @@ Straipsnio dalies pakeitimai:
 
 5. Pagrindinės mokyklos tipui priskiriamos mokyklos, vykdančios pagrindinio ugdymo programą ar pagrindinio ugdymo ir pradinio ugdymo programas.
 
-6. netenka galios nuo 2017-09-01.
+6. Netenka galios nuo 2017-09-01.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1909](../../pakeitimai/2015/XII-1909.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11181
 
-7. Gimnazijos tipui priskiriamos mokyklos, vykdančios švietimo ir mokslo ministro nustatyta tvarka akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programos antrąją dalį. Atskiru atveju (mokykla gyvenamosiose vietovėse, kuriose nėra kitų vidurinio ugdymo programą lietuvių ar (ir) tautinės mažumos kalba vykdančių bendrojo ugdymo mokyklų, arba bendrojo ugdymo mokykla, pagal Vyriausybės patvirtintus kriterijus priskirta miesto pakraščio mokyklai; pasienio ruože esanti bendrojo ugdymo mokykla; nevalstybinė mokykla; mokykla, skirta šalies (regiono) mokiniams, turintiems specialiųjų ugdymosi poreikių; mokykla, vykdanti specializuoto ugdymo krypties programą, kuriai reikalingas ugdymo nuoseklumas, ir atitinkanti Vyriausybės patvirtintus kriterijus) gimnazija gali vykdyti akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programą ar akredituotą vidurinio ugdymo programą, pagrindinio ugdymo programą ir pradinio ugdymo programą vadovaudamasi šio įstatymo 28 straipsnio nuostatomis ir Vyriausybės patvirtintomis Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėmis.
+7. Gimnazijos tipui priskiriamos mokyklos, vykdančios švietimo ir mokslo ministro nustatyta tvarka akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programos antrąją dalį. Atskiru atveju (mokykla gyvenamosiose vietovėse, kuriose nėra kitų vidurinio ugdymo programą lietuvių ar (ir) tautinės mažumos kalba vykdančių bendrojo ugdymo mokyklų, arba bendrojo ugdymo mokykla, pagal Vyriausybės patvirtintus kriterijus priskirta prie miesto pakraščio mokyklų; pasienio ruože esanti bendrojo ugdymo mokykla; nevalstybinė mokykla; mokykla, skirta šalies (regiono) mokiniams, turintiems specialiųjų ugdymosi poreikių; mokykla, vykdanti specializuoto ugdymo krypties programą, kuriai reikalingas ugdymo nuoseklumas, mokykla, kurioje ne mažiau kaip 15 procentų visų mokinių yra didelių ir labai didelių specialiųjų ugdymosi poreikių ir (ar) vidutinį ir sunkų neįgalumą turintys mokiniai ir kuri atitinka Vyriausybės patvirtintus kriterijus) gimnazija gali vykdyti akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programą ar akredituotą vidurinio ugdymo programą, pagrindinio ugdymo programą ir pradinio ugdymo programą, vadovaudamasi šio įstatymo 28 straipsnio nuostatomis ir Vyriausybės patvirtintomis Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėmis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2090](../../pakeitimai/2019/XIII-2090.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07327
 
 8. Bendrojo ugdymo mokyklos šio įstatymo 43 straipsnyje nustatyta tvarka gali vykdyti profesinio mokymo programas.
 
@@ -2140,3 +2142,8 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 26 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1781](../../pakeitimai/2018/XIII-1781.md), 2018-12-13, paskelbta TAR 2018-12-20, i. k. 2018-20999
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 56 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2090](../../pakeitimai/2019/XIII-2090.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07327
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 41 straipsnio pakeitimo įstatymas
