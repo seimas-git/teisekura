@@ -1318,7 +1318,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 12. Televizijos reklamai taikomi ir kituose teisės aktuose nustatyti reklamos ir jos skleidimo reikalavimai.
 
-13. Kaip laikomasi šio ir kitų įstatymų nustatytų reikalavimų reklamai, kontroliuoja Valstybinė vartotojų teisių apsaugos tarnyba prie Teisingumo ministerijos, Lietuvos Respublikos konkurencijos taryba ir Komisija, bendradarbiaudamos su kitomis viešosios informacijos rengėjų ir (ar) skleidėjų veiklos reguliavimo institucijomis ir reklamos savitvarkos institucijomis.
+13. Kaip laikomasi šio ir kitų įstatymų nustatytų reikalavimų reklamai, kontroliuoja Valstybinė vartotojų teisių apsaugos tarnyba ir Komisija, bendradarbiaudamos su kitomis viešosios informacijos rengėjų ir (ar) skleidėjų veiklos reguliavimo institucijomis ir reklamos savitvarkos institucijomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2013](../../pakeitimai/2019/XIII-2013.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05346
 
 14. Šio įstatymo nuostatos, išskyrus 38 straipsnio 8, 9 dalyse ir šio straipsnio 11 dalies 1, 3 punktuose nurodytus atvejus, mutatis mutandis taikomos televizijos programoms, skirtoms tik televizijos reklamai ir teleparduotuvėms, taip pat televizijos programoms, skirtoms tik savireklamai.
 
@@ -2411,3 +2413,8 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 22 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1683](../../pakeitimai/2018/XIII-893--2019-01-01.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20184
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 2, 19, 48 straipsnių ir priedo pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2013](../../pakeitimai/2019/XIII-2013.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05346
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 39 straipsnio pakeitimo įstatymas
