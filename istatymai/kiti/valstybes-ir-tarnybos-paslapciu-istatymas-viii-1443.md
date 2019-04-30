@@ -466,9 +466,13 @@ Straipsnio dalies pakeitimai:
 
 4) buvo atleistas iš pareigų dėl priesaikos ar pasižadėjimo sulaužymo, pareigūno vardo pažeminimo, profesinės etikos pažeidimo ir nuo atleidimo iš pareigų dienos nepraėjo 3 metai;
 
-5) yra ar per pastaruosius 5 metus buvo įrašytas į sveikatos priežiūros įstaigos įskaitą dėl alkoholizmo ar narkomanijos arba per pastaruosius 3 metus daugiau negu 2 kartus buvo baustas už administracinius teisės pažeidimus, padarytus apsvaigus nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
+5) per pastaruosius 3 metus daugiau negu 2 kartus buvo baustas už administracinius nusižengimus, padarytus apsvaigus nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1922](../../pakeitimai/2019/XIII-1922.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00855
 
-6) turi psichikos ar kitų sveikatos apsaugos ministro patvirtintame sąraše numatytų sveikatos būklės sutrikimų, dėl kurių kyla grėsmė patikėtos įslaptintos informacijos saugumui.
+6) serga sveikatos apsaugos ministro tvirtinamame sąraše nurodytomis ligomis ar turi šiame sąraše nurodytų sveikatos sutrikimų, dėl kurių kyla grėsmė patikėtos įslaptintos informacijos saugumui.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1922](../../pakeitimai/2019/XIII-1922.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00855
 
 3. Informaciją, ar asmuo atitinka šio straipsnio 2 dalyje nustatytas sąlygas, surenka paslapčių subjekto vadovas ar jo įgaliotas asmuo arba krašto apsaugos ministras ar jo įgaliotas asmuo, jeigu tikrinamas asmuo yra šaulys, iš valstybės registrų (kadastrų), klasifikatorių ir kitų duomenų bankų arba kreipdamasis į teisėsaugos, kontrolės ir kitas institucijas, įstaigas ar įmones, tvarkančias atitinkamą informaciją, kad šios ne vėliau kaip per 10 darbo dienų pateiktų apie tokį asmenį jų turimą informaciją. Paslapčių subjekto vadovas arba jo įgaliotas asmuo gali tikrinamo asmens paprašyti pateikti tikrinimui reikalingą informaciją ar dokumentus.
 Straipsnio dalies pakeitimai:
@@ -528,9 +532,13 @@ Straipsnio dalies pakeitimai:
 
 16) asmuo negali pagrįsti savo turto, kurį valdo, naudoja ar kuriuo disponuoja, įgijimo teisėtumo ar nustatyta, kad jo gyvenimo lygis neatitinka gaunamų pajamų;
 
-17) asmuo yra ar per pastaruosius 5 metus buvo įrašytas į sveikatos priežiūros įstaigos įskaitą dėl alkoholizmo ar narkomanijos arba per pastaruosius 3 metus daugiau negu 2 kartus buvo baustas už administracinius teisės pažeidimus, padarytus apsvaigus nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
+17) per pastaruosius 3 metus daugiau negu 2 kartus buvo baustas už administracinius nusižengimus, padarytus apsvaigus nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1922](../../pakeitimai/2019/XIII-1922.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00855
 
-18) asmuo turi psichikos ar kitų sveikatos apsaugos ministro patvirtintame sąraše numatytų sveikatos būklės sutrikimų, dėl kurių kyla grėsmė patikėtos įslaptintos informacijos saugumui;
+18) asmuo serga sveikatos apsaugos ministro tvirtinamame sąraše nurodytomis ligomis ar turi šiame sąraše nurodytų sveikatos sutrikimų, dėl kurių kyla grėsmė patikėtos įslaptintos informacijos saugumui;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1922](../../pakeitimai/2019/XIII-1922.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00855
 
 19) asmuo ragina pažeisti Lietuvos valstybės nepriklausomybę, teritorijos vientisumą, konstitucinę santvarką ir (arba) remia judėjimus, kurie ragina šiuos valstybės interesus pažeisti;
 
@@ -1407,3 +1415,8 @@ Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1104](../../pakeitimai/2018/XIII-1104.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06742
 Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 7 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1922](../../pakeitimai/2019/XIII-1922.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00855
+Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 16 ir 17 straipsnių pakeitimo įstatymas
