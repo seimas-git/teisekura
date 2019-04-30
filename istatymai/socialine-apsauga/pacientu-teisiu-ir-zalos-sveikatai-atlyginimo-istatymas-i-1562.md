@@ -82,7 +82,9 @@ PACIENTO TEISĖS IR PAREIGOS
 
 3. Pacientas, pateikęs asmens tapatybę patvirtinančius dokumentus, turi teisę gauti informaciją apie savo sveikatos būklę, ligos diagnozę, sveikatos priežiūros įstaigoje taikomus ar gydytojui žinomus kitus gydymo ar tyrimo būdus, galimą riziką, komplikacijas, šalutinį poveikį, gydymo prognozę ir kitas aplinkybes, kurios gali turėti įtakos paciento apsisprendimui sutikti ar atsisakyti siūlomo gydymo, taip pat apie padarinius atsisakius siūlomo gydymo. Šią informaciją pacientui gydytojas turi pateikti atsižvelgdamas į jo amžių ir sveikatos būklę, jam suprantama forma, paaiškindamas specialius medicinos terminus.
 
-4. Šio straipsnio 3 dalyje nurodyta informacija pacientui gali būti nesuteikta tik tais atvejais, jeigu tai pakenktų paciento sveikatai ar sukeltų pavojų jo gyvybei arba kai pacientas šio įstatymo nustatyta tvarka atsisako šios informacijos. Sprendimą neteikti pacientui informacijos, kuri gali pakenkti paciento sveikatai ar sukelti pavojų jo gyvybei, priima gydantis gydytojas, išskyrus atvejus, kai įstatymai nustato kitokią tokio sprendimo priėmimo tvarką. Apie sprendimo neteikti informacijos priėmimą ir jo motyvus pažymima medicinos dokumentuose. Tais atvejais, kai pranešimas būtų prielaida žalai pacientui atsirasti, visa šiame straipsnyje numatyta informacija pateikiama paciento atstovui ir tai prilyginama informacijos pateikimui pacientui. Informacija pacientui pateikiama, kai išnyksta žalos atsiradimo pavojus. Paciento psichikos ligonio teisės gauti informaciją ypatumus nustato Psichikos sveikatos priežiūros įstatymas.
+4. Šio straipsnio 3 dalyje nurodyta informacija pacientui gali būti nesuteikta tik tais atvejais, jeigu tai pakenktų paciento sveikatai ar sukeltų pavojų jo gyvybei arba kai pacientas šio įstatymo nustatyta tvarka atsisako šios informacijos. Sprendimą neteikti pacientui informacijos, kuri gali pakenkti paciento sveikatai ar sukelti pavojų jo gyvybei, priima gydantis gydytojas, išskyrus atvejus, kai įstatymai nustato kitokią tokio sprendimo priėmimo tvarką. Apie sprendimo neteikti informacijos priėmimą ir jo motyvus pažymima medicinos dokumentuose. Tais atvejais, kai pranešimas būtų prielaida žalai pacientui atsirasti, visa šiame straipsnyje numatyta informacija pateikiama paciento atstovui ir tai prilyginama informacijos pateikimui pacientui. Informacija pacientui pateikiama, kai išnyksta žalos atsiradimo pavojus. Psichikos ir elgesio sutrikimų turinčio paciento teisės gauti informaciją ypatumus nustato Lietuvos Respublikos psichikos sveikatos priežiūros įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1909](../../pakeitimai/2019/XIII-1745.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00841
 
 5. Jeigu paciento tolesnis buvimas sveikatos priežiūros įstaigoje nėra mediciniškai pagrįstas, prieš išrašant iš sveikatos priežiūros įstaigos į namus ar siunčiant į kitą sveikatos priežiūros įstaigą, pacientui arba šio ir kitų įstatymų nustatytais atvejais jo atstovui turi būti išsamiai paaiškintas tokio sprendimo pagrįstumas ir tolesnės sveikatos priežiūros tęstinumas. Gavęs tokią informaciją, pacientas arba šio ir kitų įstatymų nustatytais atvejais jo atstovas patvirtina tai parašu. Kai pacientas, kuris jo hospitalizavimo metu negali būti laikomas gebančiu protingai vertinti savo interesų, išrašomas iš sveikatos priežiūros įstaigos ar siunčiamas į kitą sveikatos priežiūros įstaigą, šioje dalyje nurodyta informacija turi būti pateikta paciento atstovui, jeigu jis pasirašytinai nurodytas paciento medicinos dokumentuose arba jeigu paciento atstovas sveikatos priežiūros įstaigai yra pateikęs atstovavimą patvirtinantį dokumentą, atitinkantį šiame ir kituose įstatymuose nustatytus reikalavimus.
 Straipsnio dalies pakeitimai:
@@ -106,7 +108,9 @@ Straipsnio dalies pakeitimai:
 
 2. Sveikatos priežiūros specialistas pagal savo kompetenciją privalo paaiškinti pacientui įrašų jo medicinos dokumentuose prasmę. Jeigu paciento reikalavimas yra pagrįstas, netikslius, neišsamius, dviprasmiškus duomenis arba duomenis, nesusijusius su diagnoze, gydymu ar slauga, sveikatos priežiūros specialistas per 15 darbo dienų turi ištaisyti, papildyti, užbaigti, panaikinti ir (ar) pakeisti. Sveikatos priežiūros specialisto ir paciento ginčą dėl įrašų jo medicinos dokumentuose ištaisymo, papildymo, užbaigimo, panaikinimo ir (ar) pakeitimo sprendžia sveikatos priežiūros įstaigos vadovas.
 
-3. Paciento psichikos ligonio teisės susipažinti su paciento medicinos dokumentais ypatumus nustato Psichikos sveikatos priežiūros įstatymas.
+3. Psichikos ir elgesio sutrikimų turinčio paciento teisės susipažinti su paciento medicinos dokumentais ypatumus nustato Psichikos sveikatos priežiūros įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1909](../../pakeitimai/2019/XIII-1745.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00841
 
 4. Su nepilnamečio paciento iki 16 metų medicinos dokumentais turi teisę susipažinti jo atstovai.
 
@@ -400,3 +404,13 @@ Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1080](../../pakeitimai/2018/XIII-1080.md), 2018-04-12, paskelbta TAR 2018-04-23, i. k. 2018-06424
 Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 5, 8 ir 22 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1745](../../pakeitimai/2019/XIII-1745.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20718
+Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 24 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1909](../../pakeitimai/2019/XIII-1745.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00841
+Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 5 ir 7 straipsnių pakeitimo įstatymas
