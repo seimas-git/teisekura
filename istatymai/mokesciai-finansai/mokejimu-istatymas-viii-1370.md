@@ -199,7 +199,9 @@ b) vienos mokėjimo operacijos vertė neviršija 50 eurų ir vieno abonento bend
 
 15) kiek šiame punkte nenustatyta kitaip, grynųjų pinigų išdavimo iš bankomatų paslaugoms, kurias teikia paslaugų teikėjai, veikiantys vieno ar daugiau kortelių išdavėjų vardu ir nesantys bendrosios sutarties su mokėjimo paslaugų vartotoju, paimančiu pinigus iš mokėjimo sąskaitos, šalimi, tuo atveju, kai šie paslaugų teikėjai neteikia kitų mokėjimo paslaugų. Šiame punkte nurodyti paslaugų teikėjai, atsižvelgdami į šio įstatymo 20, 23, 24 ir 26 straipsniuose nustatytus reikalavimus, prieš suteikdami paslaugą ir suteikę paslaugą grynųjų pinigų išdavimo kvite privalo mokėjimo paslaugų vartotojui pateikti informaciją apie komisinį atlyginimą už grynųjų pinigų išdavimą;
 
-16) priverstiniam lėšų išieškojimui (nurašymui) teisės aktų nustatyta tvarka.
+16) priverstiniam lėšų išieškojimui (nurašymui) teisės aktų nustatyta tvarka. Kai teisės aktai nustato, kad išieškojimas negali būti nukreiptas į nustatyto dydžio pinigų sumą vartotojo mokėjimo sąskaitoje, mokėjimo paslaugų teikėjas užtikrina, kad vartotojas galėtų disponuoti šiomis lėšomis naudodamasis bent mokėjimo kortelėmis (išskyrus kredito korteles), o tais atvejais, kai mokėjimo paslaugų teikėjas neleidžia mokėjimo kortelių, kitais būdais.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1092](../../pakeitimai/2018/XIII-1092.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06727
 
 6. Paslaugų teikėjams, kurie teikia šio straipsnio 5 dalies 11 punkto a ir b papunkčiuose nurodytas paslaugas, taikomos šio įstatymo 8 straipsnio 1 ir 3 dalys. Paslaugų teikėjams, kurie teikia šio straipsnio 5 dalies 12 punkte nurodytas paslaugas, taikomos šio įstatymo 8 straipsnio 4 ir 5 dalys.
 
@@ -1113,11 +1115,18 @@ TAR pastaba: 63 straipsnis įsigalioja praėjus 9 mėnesiams nuo Europos Komisij
 3. Priežiūros institucija nustato detalius informacijos paskelbimo šio straipsnio 1 dalyje nurodytoje interneto svetainėje reikalavimus ir detalius reikalavimus mokėjimo paslaugų teikėjams dėl informacijos pateikimo priežiūros institucijai.
 TAR pastaba: 64 straipsnis įsigalioja praėjus 9 mėnesiams nuo Europos Komisijos priimtų deleguotųjų teisės aktų, nurodytų 2014 m. liepos 23 d. Europos Parlamento ir Tarybos direktyvos 2014/92/ES dėl mokesčių, susijusių su mokėjimo sąskaitomis, palyginamumo, mokėjimo sąskaitų perkėlimo ir galimybės naudotis būtiniausias savybes turinčiomis mokėjimo sąskaitomis 3, 4 ir 5 straipsniuose, įsigaliojimo.
 
-65 straipsnis. Mokėjimo sąskaitos, įtrauktos į paslaugų rinkinius, apimančius kitą produktą arba paslaugą
+65 straipsnis. Mokėjimo sąskaitos ir kito su mokėjimo sąskaita nesusijusio produkto arba paslaugos siejimas ir grupavimas
 
-1. Kai mokėjimo sąskaita siūloma kaip paslaugų rinkinio, apimančio kitą produktą arba paslaugą, kurie nėra susiję su mokėjimo sąskaita, dalis, mokėjimo paslaugų teikėjas privalo informuoti vartotoją, ar yra galimybė mokėjimo sąskaitą atidaryti atskirai ir, jeigu tokia galimybė yra, – pateikti atskirą informaciją apie išlaidas ir komisinį atlyginimą, susijusius su kiekvienu iš kitų į tą paslaugų rinkinį įtrauktų siūlomų produktų ir paslaugų, kuriuos galima įsigyti atskirai.
+1. Mokėjimo paslaugų teikėjas gali taikyti mokėjimo sąskaitos ir kito su mokėjimo sąskaita nesusijusio produkto arba paslaugos grupavimą. Tokiu atveju jis privalo informuoti vartotoją apie išlaidas ir komisinį atlyginimą, susijusius su mokėjimo sąskaita ir kiekvienu iš kitų į tą paslaugų grupę įtrauktų siūlomų produktų ir paslaugų, jeigu jie būtų įsigyjami atskirai.
 
-2. Mokėjimo paslaugų teikėjas, siūlydamas bendrosios sutarties dėl mokėjimo sąskaitos, kuri teikiama kaip paslaugų rinkinio, apimančio kitą produktą arba paslaugą, dalis, pakeitimus, privalo laikytis šio įstatymo 15 straipsnio 1 dalies reikalavimų ir, jeigu vartotojas nesutinka su siūlomais pakeitimais, privalo be jokių neigiamų pasekmių ir apribojimų vartotojui užtikrinti jo teisę nutraukti bendrąją sutartį arba pasinaudoti mokėjimo sąskaitos perkėlimo paslauga.
+2. Kai mokėjimo paslaugų teikėjas taiko mokėjimo sąskaitos ir kito su mokėjimo sąskaita nesusijusio produkto arba paslaugos grupavimą, jis privalo be jokių apribojimų, atsižvelgdamas į pagal šio straipsnio 1 dalies reikalavimus pateiktą informaciją, vartotojui užtikrinti jo teisę nutraukti bendrąją sutartį dėl mokėjimo sąskaitos arba pasinaudoti mokėjimo sąskaitos perkėlimo paslauga.
+
+3. Mokėjimo paslaugų teikėjas negali taikyti vartotojo mokėjimo sąskaitos, atidarytos eurais, ir terminuotojo indėlio, laidavimo ir garantijos, kuriais vartotojas užtikrina trečiųjų asmenų prievolių mokėjimo paslaugų teikėjui vykdymą, susiejimo. Mokėjimo paslaugų teikėjas turi tik teisę reikalauti, kad vartotojas, sudarydamas sutartį dėl šioje dalyje nurodytų paslaugų, turėtų riboto naudojimo mokėjimo sąskaitą, skirtą tai paslaugai administruoti. Tokia mokėjimo sąskaita atidaroma, tvarkoma, uždaroma ir su ja susijusios paslaugos, skirtos perkamai paslaugai administruoti, turi būti teikiamos nemokamai.
+
+4. Mokėjimo paslaugų teikėjas, siūlydamas bendrosios sutarties dėl mokėjimo sąskaitos, kuri yra susieta su kita, negu šio straipsnio 3 dalyje nustatyta, su mokėjimo sąskaita nesusijusia paslauga ar produktu, pakeitimus, privalo laikytis šio įstatymo 15 straipsnio 1 dalies reikalavimų ir, jeigu vartotojas nesutinka su siūlomais pakeitimais, privalo be jokių neigiamų padarinių ir apribojimų vartotojui užtikrinti jo teisę nutraukti bendrąją sutartį arba pasinaudoti mokėjimo sąskaitos perkėlimo paslauga.
+
+Straipsnio pakeitimai:
+[Nr. XIII-1092](../../pakeitimai/2018/XIII-1092.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06727
 
 VIII SKYRIUS
 MOKĖJIMO SĄSKAITOS PERKĖLIMAS
