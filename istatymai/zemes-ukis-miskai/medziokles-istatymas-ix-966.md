@@ -439,7 +439,9 @@ TEISĖ MEDŽIOTI. MEDŽIOTOJO BILIETAS
 
 2. Teisė medžioti nesuteikiama ir medžiotojo bilietas neišduodamas asmenims, kurie:
 
-1) yra sveikatos priežiūros įstaigų įskaitoje dėl alkoholizmo, narkomanijos ir psichinių susirgimų;
+1) serga sveikatos apsaugos ministro tvirtinamame sąraše nurodytomis ligomis ar turi šiame sąraše nurodytų fizinių trūkumų, trukdančių tinkamai elgtis su ginklu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1915](../../pakeitimai/2019/XIII-1915.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00848
 
 2) teisti už tyčinius nusikaltimus, jei dar neišnykęs ar nepanaikintas teistumas;
 
@@ -515,7 +517,9 @@ Straipsnio pakeitimai:
 
 1. Teisę medžioti Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijos panaikina:
 
-1) asmenims, patekusiems į sveikatos priežiūros įstaigų įskaitą dėl alkoholizmo, narkomanijos ar psichinių susirgimų;
+1) asmenims, kurie serga sveikatos apsaugos ministro tvirtinamame sąraše nurodytomis ligomis ar turi šiame sąraše nurodytų fizinių trūkumų, trukdančių tinkamai elgtis su ginklu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1915](../../pakeitimai/2019/XIII-1915.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00848
 
 2) asmenims, kuriems teisė medžioti buvo suteikta pažeidus šio Įstatymo reikalavimus.
 
@@ -683,3 +687,8 @@ Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 4, 5, 7, 8, 10, 12, 13, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2, 5, 6, 8, 9, 10, 11, 13, 14, 15 ir 16 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1915](../../pakeitimai/2019/XIII-1915.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00848
+Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 14 ir 16 straipsnių pakeitimo įstatymas
