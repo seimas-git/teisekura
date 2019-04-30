@@ -158,7 +158,9 @@ Nr. X-1150, 2007-05-24, Žin., 2007, Nr. 64-2455 (2007-06-09)
 
 1) lėtinių neinfekcinių ligų ir nelaimingų atsitikimų bei traumų profilaktiką, įgyvendindamos sveikos mitybos, fizinio aktyvumo, su mityba ir gyvensena susijusio gyventojų sergamumo mažinimo bei aplinkos sveikatos ir maisto saugos politiką;
 
-2) visuomenės psichikos sveikatos priežiūrą ir psichikos ligų bei priklausomybės ligų profilaktiką ir stebėseną (monitoringą), organizuodamos koordinuotą, multidisciplininę, kompleksinę profilaktikos, gydymo bei psichosocialinės reabilitacijos ir reintegracijos sistemą psichikos sutrikimus turintiems asmenims ir jų šeimoms, užtikrindamos tarpinstitucinį bendradarbiavimą ir veiksmų koordinavimą vykdant programas, skirtas smurto, prievartos, patyčių, agresijos šeimoje, darbe bei visuomenėje, saviagresijos augimo stabilizavimui ir mažinimui, įgyvendindamos politiką, leidžiančią mažinti priklausomybių alkoholiui, tabakui, psichoaktyvioms medžiagoms skaičių bei su tuo susijusią ekonominę naštą;
+2) visuomenės psichikos sveikatos priežiūrą, psichikos ir elgesio sutrikimų profilaktiką ir stebėseną (monitoringą), organizuodamos koordinuotą, multidisciplininę, kompleksinę profilaktikos, gydymo bei psichosocialinės reabilitacijos ir reintegracijos sistemą psichikos ir elgesio sutrikimų turintiems asmenims ir jų šeimoms, užtikrindamos tarpinstitucinį bendradarbiavimą ir veiksmų koordinavimą vykdant programas, skirtas smurto, prievartos, patyčių, agresijos šeimoje, darbe bei visuomenėje, saviagresijos augimo stabilizavimui ir mažinimui, įgyvendindamos politiką, leidžiančią mažinti priklausomybių alkoholiui, tabakui, psichoaktyviosioms medžiagoms skaičių bei su tuo susijusią ekonominę naštą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1910](../../pakeitimai/2019/XIII-1910.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00842
 
 3) žmonių užkrečiamųjų ligų epidemiologinės priežiūros profilaktikos ir kontrolės priemones, siekdamos mažinti šalies gyventojų sergamumą, mirtingumą ir invalidumą nuo jų, kai kurių užkrečiamųjų ligų likvidavimą, tinkamą pasirengimą ir reagavimą į iškilusias dėl užkrečiamųjų ligų grėsmes visuomenei;
 
@@ -983,3 +985,8 @@ Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 34 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1692](../../pakeitimai/2018/XIII-1556.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20190
 Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 6 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1910](../../pakeitimai/2019/XIII-1910.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00842
+Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 7 straipsnio pakeitimo įstatymas
