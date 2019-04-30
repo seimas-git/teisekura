@@ -918,7 +918,9 @@ Papildyta straipsnio dalimi:
 
 1) specialiojo teritorijų planavimo dokumento sprendinių viešinimas – parengto teritorijų planavimo dokumento viešinimas supaprastinta tvarka;
 
-2) specialiojo teritorijų planavimo dokumento derinimas teritorijų planavimo dokumentą derinančiose institucijose (valstybės lygmeniu) ar Teritorijų planavimo komisijoje (savivaldybės lygmeniu ar vietovės lygmeniu);
+2) specialiojo teritorijų planavimo dokumento derinimas teritorijų planavimo dokumentą derinančiose institucijose (kai specialiojo teritorijų planavimo dokumentai rengiami valstybės lygmeniu ir (ar) juos tvirtina Vyriausybė) ar Teritorijų planavimo komisijoje (savivaldybės ir (ar) vietovės lygmeniu);
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2097](../../pakeitimai/2019/XIII-2097.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07055
 
 3) specialiojo teritorijų planavimo dokumento tikrinimas teritorijų planavimo valstybinę priežiūrą atliekančioje institucijoje;
 
@@ -1412,3 +1414,8 @@ Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 22 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1320](../../pakeitimai/2018/XIII-1320.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11314
 Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 4, 6, 20, 28 ir 31 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2097](../../pakeitimai/2019/XIII-2097.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07055
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 30 straipsnio pakeitimo įstatymas
