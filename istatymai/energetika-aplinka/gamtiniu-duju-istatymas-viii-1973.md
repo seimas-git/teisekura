@@ -270,11 +270,15 @@ Straipsnio punkto pakeitimai:
 
 11) tvirtina Prekybos gamtinėmis dujomis taisykles;
 
-12) nustato gamtinių dujų atsargų kaupimo ir panaudojimo buitiniams vartotojams ir nebuitiniams vartotojams, kurie per metus suvartoja iki 20 000 kubinių metrų gamtinių dujų, tvarką;
+12) nustato gamtinių dujų atsargų kaupimo ir panaudojimo buitiniams vartotojams tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 13) nustato proporcingas laikinąsias priemones, taikytinas staiga įvykus gamtinių dujų ar visos energetikos rinkos krizei ar iškilus grėsmei asmenų, gamtinių dujų įrenginių arba gamtinių dujų sistemos vientisumo saugumui;
 
-14) nustato pažeidžiamų gamtinių dujų vartotojų ir jų grupių sąrašą;
+14) nustato pažeidžiamų gamtinių dujų vartotojų ir solidariai saugomų pažeidžiamų gamtinių dujų vartotojų ir jų grupių sąrašus, vadovaudamasi Reglamento (ES) Nr. 2017/1938 2 straipsnio 5 ir 6 punktų nuostatomis;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 15) imasi tinkamų priemonių, kurios skirtos nustatyto energijos nepritekliaus klausimams spręsti, įskaitant kovą su skurdu;
 
@@ -370,7 +374,9 @@ Straipsnio punkto pakeitimai:
 
 13) reguliariai atlikti gamtinių dujų tiekimo rinkos tyrimus ir taip užtikrinti, kad būtų išvengta piktnaudžiavimo didele įtaka gamtinių dujų rinkoje atvejų, skelbti išvadas dėl gamtinių dujų kainų ir jas pateikti konkurencijos priežiūros institucijoms;
 
-14) nustatyti gamtinių dujų įmonių apskaitos atskyrimo standartines taisykles ir su apskaitos atskyrimu susijusius reikalavimus;
+14) nustatyti gamtinių dujų įmonių reguliavimo apskaitos sistemos reikalavimus ir (ar) metodą, ir (ar) modelį;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1626](../../pakeitimai/2018/XIII-1626.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18859
 
 15) patvirtinti balansavimo taisykles, jeigu sistemų operatorių parengti taisyklių projektai neatitinka šio įstatymo ir kitų teisės aktų reikalavimų;
 
@@ -442,9 +448,13 @@ Straipsnio dalies pakeitimai:
 
 10. Gamtinių dujų įmonės, vykdydamos Komisijos joms nustatytą šio straipsnio 4 dalies 2 punkte nurodytą reikalavimą, privalo Komisijos patvirtintomis sąlygomis, tvarka ir terminais parengti sąnaudų apskaitos sistemą, jos aprašymą pateikti Komisijai ir laikytis šios sąnaudų apskaitos sistemos. Sąnaudų apskaitos sistema ir jos skelbimo būdas turi atitikti Komisijos nustatytas sąnaudų apskaitos taisykles.
 
-11. Asmenys privalo atlikti auditą dėl tvarkomos apskaitos atitikties jų parengtai ir (ar) Komisijos patvirtintai sąnaudų apskaitos sistemai ir (ar) metodui, ir (ar) modeliui ir sąnaudų apskaitos taisyklėse ir kituose teisės aktuose nustatytiems reikalavimams. Audito išvada turi būti skelbiama kartą per metus pagal Komisijos nustatytas taisykles.
+11. Gamtinių dujų įmonės, kurių teikiamų paslaugų kainos yra valstybės reguliuojamos ir (ar) kurioms šio įstatymo 9 straipsnio 7 dalies pagrindu nustatyti Komisijos įpareigojimai, susiję su reguliavimo apskaitos sistema, privalo rengti reguliuojamosios veiklos ataskaitas ir užtikrinti, kad būtų atlikta reguliuojamosios veiklos ataskaitų patikra ir reguliavimo apskaitos sistemos patikra vadovaujantis Energetikos įstatymo 161 straipsnio nuostatomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1626](../../pakeitimai/2018/XIII-1626.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18859
 
-12. Asmenų, kuriems taikomi šio straipsnio 4 dalyje nurodyti reikalavimai, Komisijai teikiami duomenys šių asmenų lėšomis turi būti patikrinti nepriklausomo audito.
+12. Neteko galios nuo 2019-05-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-1626](../../pakeitimai/2018/XIII-1626.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18859
 
 13. Gamtinių dujų įmonės viešai savo interneto svetainėse skelbia šio straipsnio 1 dalyje nurodytas Komisijos patikrintas ir šio straipsnio 2 dalyje nurodytas Komisijos nustatytas kainas.
 
@@ -767,7 +777,9 @@ Straipsnio dalies pakeitimai:
 
 1) efektyviai ir ekonomiškai vykdyti licencijuojamą ir leidimais reguliuojamą veiklą, užtikrinti tiekimo patikimumą, reguliarumą, kokybę, vartotojų apsaugą ir aplinkosaugos reikalavimus, nediskriminuoti vartotojų, kitų gamtinių dujų įmonių ir sistemų naudotojų, laikytis sąžiningos konkurencijos, veiklos viešumo ir informavimo principų;
 
-2) kalendoriniams metams pasibaigus, per keturis mėnesius atlikti nepriklausomą licencijuojamos ir leidimais reguliuojamos veiklos sąnaudų auditą ir apie rezultatus informuoti Komisiją;
+2) Neteko galios nuo 2019-05-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-1626](../../pakeitimai/2018/XIII-1626.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18859
 
 3) Licencijavimo taisyklėse nustatyta tvarka teikti Komisijai ir Energetikos ministerijai informaciją, reikalingą įstatymų ir kitų teisės aktų nustatytoms pareigoms vykdyti;
 
@@ -1155,7 +1167,9 @@ GARANTINIS TIEKIMAS
 
 1. Kai tiekimo įmonė nevykdo prisiimtų įsipareigojimų tiekti gamtines dujas su vartotojais sutartomis sąlygomis arba kai tiekimo įmonei leidimo verstis tiekimo veikla galiojimas yra sustabdomas ar panaikinamas, tokios tiekimo įmonės garantinis gamtinių dujų tiekimas vartotojams užtikrinamas šiame straipsnyje nustatyta tvarka ir sąlygomis. Garantinio tiekimo pradžia laikoma Komisijos sprendimo dėl leidimo verstis tiekimo veikla galiojimo sustabdymo ar panaikinimo paskelbimo Licencijų informacinėje sistemoje diena arba sprendime nurodyta diena, jeigu ši diena yra vėlesnė negu sprendimo paskelbimo Licencijų informacinėje sistemoje diena.
 
-2. Garantinis tiekimas užtikrinamas buitiniams vartotojams ir nebuitiniams vartotojams, kurie per metus suvartoja iki 20 000 kubinių metrų gamtinių dujų.
+2. Garantinis tiekimas užtikrinamas buitiniams vartotojams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 3. Vartotojams, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama kaip vidutinės praėjusio ataskaitinio mėnesio gamtinių dujų biržos kainos, susiformavusios Lietuvos gamtinių dujų biržoje, pritaikius koeficientą 1,25, ir kitų valstybės reguliuojamų kainų (jeigu tokios taikomos) suma. Vartotojams, kuriems užtikrinamas garantinis tiekimas teritorijoje, kuri nėra sujungta su gamtinių dujų perdavimo sistema, taikoma faktinės, ekonomiškai pagrįstos gamtinių dujų įsigijimo kainos, vidutinės praėjusio ataskaitinio mėnesio gamtinių dujų biržos kainos, susiformavusios Lietuvos gamtinių dujų biržoje, pritaikius koeficientą 0,25, ir kitų valstybės reguliuojamų kainų (jeigu tokios taikomos) suma. Faktinių ataskaitinio laikotarpio pajamų ir skirstymo sistemos operatoriaus patirtų garantinio tiekimo veiklos sąnaudų, įskaitant gamtinių dujų įsigijimo sąnaudas, skirtumas priskiriamas skirstymo sistemos operatoriaus sąnaudoms ar pajamoms pagal šio įstatymo 9 straipsnio 3 dalyje nurodytą skaičiavimo metodiką. Garantinio tiekimo kainą apskaičiuoja ir nustato garantinį tiekimą vykdantis skirstymo sistemos operatorius.
 Straipsnio dalies pakeitimai:
@@ -1173,7 +1187,9 @@ Straipsnio dalies pakeitimai:
 
 4) garantinis tiekimas visą vartotojui nustatytą laikotarpį privalo būti vykdomas nepertraukiamai, jeigu vartotojas tinkamai vykdo šiame įstatyme ir kituose teisės aktuose, taip pat su garantinį tiekimą vykdančiu skirstymo sistemos operatoriumi sudarytose sutartyse nustatytus įsipareigojimus;
 
-5) garantinis tiekimas vartotojui užtikrinamas tol, kol vartotojas energetikos ministro patvirtintose Gamtinių dujų tiekimo ir vartojimo taisyklėse nustatyta tvarka sudarys tiekimo sutartį su kita tiekimo įmone, bet ne ilgesniam kaip 6 mėnesių laikotarpiui, kuriam pasibaigus, garantinis tiekimas nutraukiamas, išskyrus atvejus, kai teritorijoje, kurioje skirstymo sistemos operatorius užtikrina garantinį tiekimą, nėra kitų tiekimo įmonių, vykdančių tiekimo veiklą pažeidžiamiems vartotojams;
+5) garantinis tiekimas vartotojui užtikrinamas tol, kol vartotojas energetikos ministro patvirtintose Gamtinių dujų tiekimo ir vartojimo taisyklėse nustatyta tvarka sudarys tiekimo sutartį su kita tiekimo įmone, bet ne ilgesniam kaip 6 mėnesių laikotarpiui, kuriam pasibaigus, garantinis tiekimas nutraukiamas, išskyrus atvejus, kai teritorijoje, kurioje skirstymo sistemos operatorius užtikrina garantinį tiekimą, nėra kitų tiekimo įmonių, vykdančių tiekimo veiklą buitiniams vartotojams;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 6) vartotojas, kuriam buvo suteikta garantinio tiekimo paslauga ir kuris pasirenka kitą tiekimo įmonę, privalo sumokėti garantinį tiekimą vykdančiam skirstymo sistemos operatoriui už suvartotas gamtines dujas pagal šio skirstymo sistemos operatoriaus pateiktą sąskaitą.
 
@@ -1313,19 +1329,16 @@ Papildyta straipsniu:
 
 44 straipsnis. Gamtinių dujų įmonių apskaitos atskyrimas ir viešumas
 
-1. Gamtinių dujų įmonės kiekvienos gamtinių dujų veiklos (perdavimo, skirstymo, laikymo, tiekimo nebuitiniams ir buitiniams vartotojams, SGD pakartotinio dujinimo) apskaitą tvarko atskirai. Atskirai tvarkoma ir su gamtinių dujų veikla nesusijusios veiklos rūšių apskaita. Gamtinių dujų įmonės savo metines finansines ataskaitas parengia, pateikia nepriklausomam auditui ir paskelbia Lietuvos Respublikos akcinių bendrovių įstatyme, Lietuvos Respublikos įmonių finansinės atskaitomybės įstatyme, Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme ir Lietuvos Respublikos buhalterinės apskaitos įstatyme nustatyta tvarka ir sąlygomis.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
+1. Gamtinių dujų įmonės kiekvienos gamtinių dujų veiklos (perdavimo, skirstymo, laikymo, tiekimo nebuitiniams ir buitiniams vartotojams, SGD pakartotinio dujinimo) apskaitą tvarko atskirai. Atskirai tvarkoma ir su gamtinių dujų veikla nesusijusios veiklos rūšių apskaita. Gamtinių dujų įmonės, kurios, vadovaudamosi Energetikos įstatymo 16 straipsnio 8 dalimi, nėra įpareigotos skelbti metinių finansinių ataskaitų interneto svetainėse, pasibaigus kiekvieniems finansiniams metams per keturis mėnesius praėjusių finansinių metų metines finansines ataskaitas ir auditoriaus išvadas, kai jos privalomos pagal Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo reikalavimus, paskelbia savo interneto svetainėje. Jeigu šios gamtinių dujų įmonės dėl techninių priežasčių negali paskelbti praėjusių finansinių metų metinių finansinių ataskaitų ir auditoriaus išvadų savo interneto svetainėse ar jų neturi, tuomet jos apie tai raštu informuoja Komisiją ir praėjusių finansinių metų metines finansines ataskaitas ir auditoriaus išvadas, kai jos privalomos pagal teisės aktų reikalavimus, teikia Komisijai, kuri paskelbia jas savo interneto svetainėje.
 
-2. Komisija nustato standartines gamtinių dujų įmonių apskaitos atskyrimo taisykles ir su apskaitos atskyrimu susijusius reikalavimus, įskaitant reikalavimą atlikti nepriklausomą auditą.
+2. Atskirų veiklos rūšių apskaita tvarkoma taip, kaip ji turėtų būti tvarkoma, jeigu šių rūšių veikla verstųsi atskiros įmonės su joms priskirtu turtu.
 
-3. Atskirų veiklos rūšių apskaita tvarkoma taip, kaip ji turėtų būti tvarkoma, jeigu šių rūšių veikla verstųsi atskiros įmonės su joms priskirtu turtu.
+3. Valstybės institucijos, įstatymų nustatyta tvarka atlikdamos joms pavestas įmonių veiklos priežiūros funkcijas, turi teisę susipažinti su gamtinių dujų įmonių apskaitos dokumentais, tačiau privalo saugoti gamtinių dujų įmonės pateiktą konfidencialią informaciją.
 
-4. Valstybės institucijos, įstatymų nustatyta tvarka atlikdamos joms pavestas įmonių veiklos priežiūros funkcijas, turi teisę susipažinti su gamtinių dujų įmonių apskaitos dokumentais, tačiau privalo saugoti gamtinių dujų įmonės pateiktą konfidencialią informaciją.
+4. Gamtinių dujų įmonės metinėse finansinėse ataskaitose turi pateikti informaciją apie 289 620 (dviejų šimtų aštuoniasdešimt devynių tūkstančių šešių šimtų dvidešimt) eurų ir didesnės vertės sandorius, sudarytus su susijusiomis įmonėmis.
 
-5. Gamtinių dujų įmonių metinės finansinės ataskaitos turi būti patikrintos nepriklausomo audito. Auditoriai išvadas teikia Komisijai. Gamtinių dujų įmonės metinėse finansinėse ataskaitose turi pateikti informaciją apie dviejų šimtų aštuoniasdešimt devynių tūkstančių šešių šimtų dvidešimties eurų ir didesnės vertės sandorius, sudarytus su susijusiomis įmonėmis.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1177](../../pakeitimai/2014/XII-1177.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13569
+Straipsnio pakeitimai:
+[Nr. XIII-1626](../../pakeitimai/2018/XIII-1626.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18859
 
 DEVINTASIS SKIRSNIS
 GAMTINIŲ DUJŲ SEKTORIAUS PATIKIMUMAS
@@ -1334,7 +1347,9 @@ GAMTINIŲ DUJŲ SEKTORIAUS PATIKIMUMAS
 
 1. Už gamtinių dujų tiekimo saugumo užtikrinimą pagal savo kompetenciją bendrai atsako gamtinių dujų įmonės, nebuitiniai vartotojai, Vyriausybė, Energetikos ministerija, Komisija, atlikdami užduotis, susijusias su gamtinių dujų tiekimo saugumą užtikrinančių priemonių įgyvendinimu.
 
-2. Vyriausybė nustato konkrečias saugumą užtikrinančias priemones, kurių įgyvendinimas Komisijai, gamtinių dujų įmonėms ir vartotojams yra privalomas. Priemonės turi apimti minimalius dujų tiekimo patikimumo reikalavimus, pažeidžiamų vartotojų apibrėžimą, dujų tiekimo prioritetus dujų tiekimo sutrikimo atveju, dujų tiekimo kontrolės ir finansavimo tvarką, jos turi būti nediskriminuojančios, aiškios ir paskelbtos teisės aktų nustatyta tvarka. Su gamtinių dujų tiekimo saugumą užtikrinančių priemonių įgyvendinimu susijusių dalyvių funkcijas ir atsakomybę Vyriausybė nustato taip, kad visų pirma veiksmų turėtų imtis gamtinių dujų įmonės ir nebuitiniai dujų vartotojai, o po to – valstybės ir Europos Sąjungos institucijos.
+2. Vyriausybė nustato konkrečias saugumą užtikrinančias priemones, kurių įgyvendinimas Komisijai, gamtinių dujų įmonėms ir vartotojams yra privalomas. Priemonės turi apimti minimalius dujų tiekimo patikimumo reikalavimus, pažeidžiamų vartotojų ir solidariai saugomų pažeidžiamų vartotojų apibrėžimus, dujų tiekimo prioritetus dujų tiekimo sutrikimo atveju, dujų tiekimo kontrolės ir finansavimo tvarką, jos turi būti nediskriminuojančios, aiškios ir paskelbtos teisės aktų nustatyta tvarka. Su gamtinių dujų tiekimo saugumą užtikrinančių priemonių įgyvendinimu susijusių dalyvių funkcijas ir atsakomybę Vyriausybė nustato taip, kad visų pirma veiksmų turėtų imtis gamtinių dujų įmonės ir nebuitiniai dujų vartotojai, o po to – valstybės ir Europos Sąjungos institucijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 3. Energetikos ministerija yra kompetentinga institucija, užtikrinanti gamtinių dujų tiekimo saugumą užtikrinančių priemonių įgyvendinimą Lietuvos Respublikoje.
 
@@ -1344,9 +1359,13 @@ GAMTINIŲ DUJŲ SEKTORIAUS PATIKIMUMAS
 
 2) nacionalinio lygmens prevencinio ir ekstremaliųjų situacijų valdymo planų rengimą;
 
-3) esant susitarimų su kitomis valstybėmis narėmis, regioninio lygmens gamtinių dujų tiekimo sutrikimų rizikos vertinimo atlikimą;
+3) regioninio lygmens gamtinių dujų tiekimo sutrikimų rizikos vertinimo atlikimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
-4) esant susitarimų su kitomis valstybėmis narėmis, regioninio lygmens prevencinio ir ekstremaliųjų situacijų valdymo planų rengimą;
+4) regioninio lygmens prevencinio ir ekstremaliųjų situacijų valdymo planų rengimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 5) nuolatinę nacionalinio lygmens gamtinių dujų tiekimo saugumo stebėseną;
 
@@ -1397,7 +1416,9 @@ Straipsnio pakeitimai:
 
 2. Gamtinių dujų tiekimo įmonės ir nebuitiniai vartotojai gamtinių dujų atsargas kaupia sudarydami sutartis su gamtinių dujų laikymo įmonėmis, registruotomis, veikiančiomis ir turinčiomis saugyklas bet kurioje valstybėje narėje, gamtinių dujų perdavimo sistema sujungtoje su Lietuvos Respublika. Gamtinių dujų tiekimo įmonės gamtinių dujų atsargas gali kaupti ir pačios.
 
-3. Vyriausybė ar jos įgaliota institucija, atsižvelgdama į vidutinį buitinių vartotojų ir nebuitinių vartotojų, kurie per metus suvartoja iki 20 000 kubinių metrų gamtinių dujų, gamtinių dujų suvartojimą Reglamento (ES) Nr. 994/2010 8 straipsnio 1 dalyje nustatytais atvejais ir į būtinybę užtikrinti nepertraukiamą gamtinių dujų tiekimą, nustato gamtinių dujų tiekėjams privalomą sukaupti gamtinių dujų kiekį ir šio kiekio sukaupimo terminus.
+3. Vyriausybė ar jos įgaliota institucija, atsižvelgdama į buitinių vartotojų gamtinių dujų suvartojimą Reglamento (ES) Nr. 2017/1938 6 straipsnio 1 dalyje nustatytais atvejais ir į būtinybę užtikrinti nepertraukiamą gamtinių dujų tiekimą, nustato gamtinių dujų tiekėjams privalomą sukaupti gamtinių dujų kiekį ir šio kiekio sukaupimo terminus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
 4. Gamtinių dujų atsargų kaupimo išlaidų įtraukimo į gamtinių dujų tiekimo sąnaudas metodiką patvirtina Komisija.
 
@@ -1869,3 +1890,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 13-3 ir 37 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 5, 7, 9, 20, 21, 25, 31, 37-1, 38, 39, 45, 46, 47 straipsnių ir priedo pakeitimo ir Įstatymo papildymo septintuoju-1 skirsniu įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1626](../../pakeitimai/2018/XIII-1626.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18859
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 7, 9, 20 ir 44 straipsnių pakeitimo įstatymas
