@@ -87,7 +87,9 @@ Straipsnio pakeitimai:
 
 1) asmuo yra neblaivus ar apsvaigęs nuo narkotinių, toksinių ar psichotropinių medžiagų arba vartojęs medikamentus, galinčius turėti įtakos tyrimui;
 
-2) asmuo serga psichikos liga arba dėl patologinės būsenos negali suprasti savo veiksmų esmės ar jų valdyti;
+2) asmuo turi psichikos ir elgesio sutrikimų arba dėl patologinės būsenos negali suprasti savo veiksmų esmės ar jų valdyti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-1918](../../pakeitimai/2019/XIII-1918.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00851
 
 3) asmuo yra laikinai nedarbingas dėl sveikatos būklės;
 
@@ -223,3 +225,8 @@ Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 2, 4, 5, 7, 8 i
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2377](../../pakeitimai/2016/XII-2377.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14737
 Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 2, 8 ir 10 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1918](../../pakeitimai/2019/XIII-1918.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00851
+Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 6 straipsnio pakeitimo įstatymas
