@@ -1725,10 +1725,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1658](../../pakeitimai/2018/XIII-1367--2019-01-01.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19227
 
-3. Atitinkamais metais priimamų trumposios pakopos, pirmosios pakopos ir vientisųjų studijų, antrosios pakopos, doktorantūros, profesinių studijų vietų, studijų stipendijų preliminarų skaičių ir skiriamą valstybės finansavimą (nustatytus pagal patvirtintas atitinkamų metų normines studijų kainas ir studijų krypčių grupes (mokslo doktorantūros – pagal mokslo sritis), iki kiekvienų metų balandžio 2 dienos nustato Vyriausybė, atsižvelgdama į valstybės ūkinės, socialinės ir kultūrinės plėtros poreikius ir valstybės finansines galimybes.
+3. Atitinkamais metais priimamų trumposios pakopos, pirmosios pakopos ir vientisųjų studijų, antrosios pakopos, doktorantūros, profesinių studijų vietų, studijų stipendijų preliminarų skaičių ir skiriamą valstybės finansavimą (nustatytus pagal patvirtintas atitinkamų metų normines studijų kainas ir studijų krypčių grupes (mokslo ir meno doktorantūros – pagal mokslo ir meno sritis) iki kiekvienų metų balandžio 2 dienos nustato Vyriausybė, atsižvelgdama į valstybės ūkinės, socialinės ir kultūrinės plėtros poreikius ir valstybės finansines galimybes.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1369](../../pakeitimai/2018/XIII-1367.md), 2018-06-29, paskelbta TAR 2018-07-10, i. k. 2018-11698
 [Nr. XIII-1658](../../pakeitimai/2018/XIII-1367--2019-01-01.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19227
+[Nr. XIII-2089](../../pakeitimai/2019/XIII-2089.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07326
 
 4. Atitinkamais metais priimamų trumposios pakopos, pirmosios pakopos ir vientisųjų studijų studentams skiriamo valstybės finansavimo ir preliminaraus valstybės finansuojamų trumposios pakopos, pirmosios pakopos ir vientisųjų studijų vietų ir studijų stipendijų skaičiaus paskirstymą pagal studijų kryptis ir (arba) jų grupes (menų studijų – ir pagal studijų programas arba specializacijas, pedagogų rengimo – pagal studijų programas arba jų grupes) iki kiekvienų metų balandžio 15 dienos nustato švietimo ir mokslo ministras, atsižvelgdamas į valstybės ūkinės, socialinės ir kultūrinės plėtros poreikius, valstybės finansines galimybes ir įvertinęs absolventų įsidarbinimo rodiklius.
 Straipsnio dalies pakeitimai:
@@ -2263,3 +2264,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 82 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2057](../../pakeitimai/2019/XIII-2057.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06693
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 80 ir 82 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2089](../../pakeitimai/2019/XIII-2089.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07326
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 77 straipsnio pakeitimo įstatymas
