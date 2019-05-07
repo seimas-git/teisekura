@@ -48,7 +48,9 @@ Vaiko teisių apsaugos kontrolieriumi gali būti skiriamas nepriekaištingos rep
 
 6 straipsnis. Vaiko teisių apsaugos kontrolieriaus skyrimas
 
-1. Seimo Pirmininko teikimu Seimas skiria vaiko teisių apsaugos kontrolierių penkerių metų kadencijai.
+1. Seimo Pirmininko teikimu Seimas skiria vaiko teisių apsaugos kontrolierių penkerių metų kadencijai. Tas pats asmuo vaiko teisių apsaugos kontrolieriumi gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2106](../../pakeitimai/2019/XIII-2106.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07643
 
 2. Vaiko teisių apsaugos kontrolieriui mirus ar atleidus jį iš pareigų šio įstatymo 8 straipsnyje nurodytais pagrindais Seimas Seimo Pirmininko teikimu skiria kitą vaiko teisių apsaugos kontrolierių penkerių metų kadencijai.
 
@@ -415,3 +417,8 @@ Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo Nr. VIII-17
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-965](../../pakeitimai/2017/XIII-965.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21719
 Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo Nr. VIII-1708 10 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2106](../../pakeitimai/2019/XIII-2106.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07643
+Lietuvos Respublikos vaiko teisių apsaugos kontrolieriaus įstatymo Nr. VIII-1708 6 straipsnio pakeitimo įstatymas
