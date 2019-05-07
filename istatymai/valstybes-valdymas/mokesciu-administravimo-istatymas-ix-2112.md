@@ -621,7 +621,13 @@ Straipsnio punkto naikinimas:
 
 20) atleisti mokesčių mokėtoją ar trečiąjį asmenį nuo mokesčių administratoriaus kompetencijai priklausančiuose įgyvendinti teisės aktuose nustatytų reikalavimų vykdymo, jeigu tinkamas mokesčių mokėtojo mokestinės prievolės įvykdymas užtikrinamas centrinio mokesčių administratoriaus pripažintomis lygiavertėmis alternatyviomis priemonėmis;
 
-21) naudotis kitomis mokesčių ir kitų įstatymų suteiktomis teisėmis.
+21) centrinio mokesčių administratoriaus nustatyta tvarka priimti automatizuotu duomenų tvarkymu, įskaitant profiliavimą, grindžiamus sprendimus;
+Papildyta straipsnio punktu:
+[Nr. XIII-2104](../../pakeitimai/2019/XIII-2104.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07640
+
+22) naudotis kitomis mokesčių ir kitų įstatymų suteiktomis teisėmis.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2104](../../pakeitimai/2019/XIII-2104.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07640
 
 Straipsnio pakeitimai:
 [Nr. X-1249](../../pakeitimai/2007/X-1249.md), 2007-07-03, Žin., 2007, Nr. 80-3220 (2007-07-19)
@@ -670,7 +676,17 @@ Mokesčių mokėtojas turi teisę:
 
 12) įstatymų nustatyta tvarka apskųsti bet kokį mokesčių administratoriaus (jo pareigūno) veiksmą ar jo neatlikimą;
 
-13) naudotis kitomis šio ir kitų įstatymų bei jų lydimųjų teisės aktų suteiktomis teisėmis.
+13) tvarkyti mokesčių apskaičiavimo teisingumui pagrįsti reikalingus asmens duomenis;
+Papildyta straipsnio punktu:
+[Nr. XIII-2104](../../pakeitimai/2019/XIII-2104.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07640
+
+14) pareikšti savo požiūrį dėl mokesčių administratoriaus priimtų sprendimų, kurie grindžiami automatizuotu duomenų tvarkymu, įskaitant profiliavimą, ir reikalauti, kad tokius sprendimus peržiūrėtų ir motyvuotus paaiškinimus dėl jų pateiktų ar juos pakeistų tam įgaliotas mokesčių administratoriaus pareigūnas;
+Papildyta straipsnio punktu:
+[Nr. XIII-2104](../../pakeitimai/2019/XIII-2104.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07640
+
+15) naudotis kitomis šio ir kitų įstatymų bei jų lydimųjų teisės aktų suteiktomis teisėmis.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2104](../../pakeitimai/2019/XIII-2104.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07640
 
 37 straipsnis. Mokesčių mokėtojų konsultavimas
 
@@ -2975,3 +2991,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 23 ir 24 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 25, 40-1, 87, 108, 118, 145, 148, 156, 158 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 61-2 straipsniu įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2104](../../pakeitimai/2019/XIII-2104.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07640
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 33 ir 36 straipsnių pakeitimo įstatymas
