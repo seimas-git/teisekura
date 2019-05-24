@@ -205,7 +205,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-320](../../pakeitimai/2017/XIII-320.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07679
 
-4. Programos finansavimo lėšos naudojamos pagal Vyriausybės patvirtintą metinę lėšų naudojimo sąmatą. Metinėje lėšų naudojimo sąmatoje numatomas iki 5 procentų Programos finansavimo lėšų rezervas valstybės reikmėms, susijusioms su keliais, finansuoti.
+4. Programos finansavimo lėšos naudojamos pagal iki atitinkamų metų vasario 1 dienos Vyriausybės patvirtintą metinę lėšų naudojimo sąmatą. Metinėje lėšų naudojimo sąmatoje numatomas iki 5 procentų Programos finansavimo lėšų rezervas valstybės reikmėms, susijusioms su keliais, finansuoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2118](../../pakeitimai/2019/XIII-2118.md), 2019-05-16, paskelbta TAR 2019-05-24, i. k. 2019-08302
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-320](../../pakeitimai/2017/XIII-320.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07679
 
@@ -916,3 +918,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-812](../../pakeitimai/2017/XIII-320.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20006
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 1 ir 4 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2118](../../pakeitimai/2019/XIII-2118.md), 2019-05-16, paskelbta TAR 2019-05-24, i. k. 2019-08302
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 straipsnio pakeitimo įstatymas
