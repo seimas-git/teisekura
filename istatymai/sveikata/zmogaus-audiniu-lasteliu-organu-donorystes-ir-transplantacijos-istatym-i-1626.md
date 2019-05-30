@@ -170,7 +170,9 @@ II SKYRIUS
 
 4) recipientai;
 
-5) audinių, ląstelių, organų paėmimo, transplantacijos, šalinimo atvejai.
+5) su žmogaus audiniais, ląstelėmis (įskaitant žmogaus lytines ląsteles), organais atliekami veiksmai.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2154](../../pakeitimai/2019/XIII-2154.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09406
 
 3. Registro objektai registruojami Žmogaus audinių, ląstelių ir organų donorų bei recipientų registro nuostatuose (toliau – Registro nuostatai) nustatyta tvarka.
 
@@ -300,7 +302,7 @@ Asmenys, pažeidę šio įstatymo reikalavimus, atsako Lietuvos Respublikos įst
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 žmogaus audinių, ląstelių, organų
@@ -345,3 +347,8 @@ Lietuvos Respublikos žmogaus audinių, ląstelių ir organų donorystės ir tra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2344](../../pakeitimai/2016/XII-2344.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13911
 Lietuvos Respublikos žmogaus audinių, ląstelių, organų donorystės ir transplantacijos įstatymo Nr. I-1626 10 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2154](../../pakeitimai/2019/XIII-2154.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09406
+Lietuvos Respublikos žmogaus audinių, ląstelių, organų donorystės ir transplantacijos įstatymo Nr. I-1626 7 straipsnio pakeitimo įstatymas
