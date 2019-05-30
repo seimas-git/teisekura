@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 132-0; Žin. 1991, Nr.20-517, i. k. 0911010ISTA00I-1497
 
+TAR pastaba. Įsigaliojus (2019-07-01) įstatymui Nr. XIII-2140, statutinių institucijų veiklą reglamentuojančiuose teisės aktuose vartojama sąvoka „štandartas“ atitinka šiame įstatyme vartojamą sąvoką „statutinės institucijos vėliava“.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
+Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo Nr. I-1497 1, 2, 4, 13 straipsnių ir penktojo skirsnio pavadinimo pakeitimo įstatymas
+
 Nauja redakcija nuo 2004-09-01:
 [Nr. IX-2331](../../pakeitimai/2004/IX-2331.md), 2004-07-08, Žin. 2004, Nr. 115-4274 (2004-07-24), i. k. 1041010ISTA0IX-2331
 
@@ -14,9 +19,10 @@ BENDROSIOS NUOSTATOS
 
 1. Šis įstatymas reglamentuoja Lietuvos valstybės vėliavą, kitas vėliavas, jų aprašymus, oficialaus naudojimo Lietuvos Respublikoje principus ir tvarką, atsakomybę už vėliavų iškėlimo tvarkos pažeidimus ar vėliavų išniekinimą, vėliavų gamybą ir priežiūrą.
 
-2. Lietuvos Respublikos teritorijoje oficialiai gali būti naudojamos Lietuvos valstybės vėliava, Lietuvos valstybės istorinė (herbinė) vėliava, užsienio valstybių vėliavos, Europos Sąjungos vėliava, tarptautinių viešųjų organizacijų vėliavos, kitų tarptautinių organizacijų vėliavos, Respublikos Prezidento vėliava, apskričių ir savivaldybių vėliavos, štandartai, kitos vėliavos, stalo ir automobilio vėliavėlės (toliau – vėliavos).
+2. Lietuvos Respublikos teritorijoje oficialiai gali būti naudojamos Lietuvos valstybės vėliava, Lietuvos valstybės istorinė (herbinė) vėliava, užsienio valstybių vėliavos, Europos Sąjungos vėliava, tarptautinių viešųjų organizacijų vėliavos, kitų tarptautinių organizacijų vėliavos, Respublikos Prezidento vėliava, Lietuvos kariuomenės ar jos karinių vienetų ir statutinių institucijų vėliavos, apskričių ir savivaldybių vėliavos, Lietuvos etnografinių regionų vėliavos, miestų, miestelių ir kaimų vėliavos, užsienio lietuvių bendruomenių vėliavos, kitos vėliavos, stalo ir automobilio vėliavėlės (toliau – vėliavos).
 Straipsnio dalies pakeitimai:
 [Nr. X-1472](../../pakeitimai/2008/X-1472.md), 2008-04-01, Žin., 2008, Nr. 45-1680 (2008-04-19), i. k. 1081010ISTA00X-1472
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
 3. Lietuvos valstybės vėliavos etalonas negali būti naudojamas kaip heraldikos pagrindas kitoms vėliavoms. Kitos vėliavos negali būti identiškos Lietuvos valstybės vėliavai.
 
@@ -44,7 +50,9 @@ Straipsnio dalies pakeitimai:
 
 7. Savivaldybės vėliava – savivaldybės tarybos su Lietuvos heraldikos komisija suderintas ir patvirtintas savivaldybės atributikos objektas.
 
-8. Štandartas – statutinės institucijos, karinio vieneto arba savivaldybės seniūnijos su Lietuvos heraldikos komisija suderintas ir jų veiklą reglamentuojančių teisės aktų nustatyta tvarka patvirtintas atributikos objektas.
+8. Lietuvos kariuomenės ar jos karinio vieneto vėliava – su Lietuvos heraldikos komisija suderintas ir Lietuvos kariuomenės veiklą reglamentuojančių teisės aktų nustatyta tvarka patvirtintas Lietuvos kariuomenės ar jos pajėgų rūšies, junginio, dalinio, kito savarankiško karinio vieneto atributikos objektas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
 9. Kitos vėliavos – viešųjų ir privačių juridinių asmenų su Lietuvos heraldikos komisija suderintas ir jų veiklą reglamentuojančių teisės aktų nustatyta tvarka patvirtintas ar priimtas atributikos objektas.
 
@@ -59,6 +67,22 @@ Straipsnio dalies pakeitimai:
 13. Valstybės švenčių dienos – su Lietuvos valstybingumu susijusios švenčių dienos, kurios yra įvykių, turėjusių išskirtinę reikšmę Lietuvos valstybės sukūrimui ir nepriklausomybei, datos: vasario 16-oji – Lietuvos valstybės atkūrimo diena, kovo 11-oji – Lietuvos nepriklausomybės atkūrimo diena, liepos 6-oji – Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) diena.
 Papildyta straipsnio dalimi:
 [Nr. XI-1621](../../pakeitimai/2011/XI-1621.md), 2011-10-13, Žin., 2011, Nr. 129-6110 (2011-10-27), i. k. 1111010ISTA0XI-1621
+
+14. Statutinės institucijos vėliava – su Lietuvos heraldikos komisija suderintas ir statutinės institucijos veiklą reglamentuojančių teisės aktų nustatyta tvarka patvirtintas statutinės institucijos atributikos objektas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
+
+15. Lietuvos etnografinių regionų vėliavos – Etninės kultūros globos tarybos su Lietuvos heraldikos komisija suderinti ir patvirtinti Lietuvos etnografinių regionų (Aukštaitijos, Dzūkijos (Dainavos), Suvalkijos (Sūduvos), Žemaitijos ir Mažosios Lietuvos) atributikos objektai.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
+
+16. Miesto, miestelio arba kaimo vėliava – savivaldybės tarybos su Lietuvos heraldikos komisija suderintas ir patvirtintas miesto, miestelio arba kaimo atributikos objektas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
+
+17. Užsienio lietuvių bendruomenių vėliavos – užsienio valstybių (kraštų) lietuvių bendruomenių valdymo institucijų su Lietuvos heraldikos komisija ir Pasaulio lietuvių bendruomenės valdyba suderinti ir patvirtinti užsienio valstybių (kraštų) lietuvių bendruomenių atributikos objektai.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
 3 straipsnis. Vėliavų spalvos ir matmenys
 
@@ -98,13 +122,24 @@ Straipsnio dalies pakeitimai:
 
 6) Respublikos Prezidento vėliava;
 
-7) štandartai;
+7) Lietuvos kariuomenės ar jos karinių vienetų vėliavos;
 
-8) apskričių vėliavos;
+8) statutinių institucijų vėliavos;
 
-9) savivaldybių vėliavos;
+9) apskričių vėliavos;
 
-10) kitos vėliavos.
+10) savivaldybių vėliavos;
+
+11) Lietuvos etnografinių regionų vėliavos;
+
+12) miestų, miestelių ir kaimų vėliavos;
+
+13) užsienio lietuvių bendruomenių vėliavos;
+
+14) kitos vėliavos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
 7. Vėliavų kėlimo laiką nustato Lietuvos Respublikos Vyriausybė.
 
@@ -336,15 +371,33 @@ UŽSIENIO VALSTYBIŲ, EUROPOS SĄJUNGOS IR TARPTAUTINIŲ VIEŠŲJŲ ORGANIZACIJ�
 7. Užsienio valstybių, Europos Sąjungos ir tarptautinių viešųjų organizacijų stalo ir automobilio vėliavėlės naudojamos šio įstatymo nustatytais atvejais Lietuvos Respublikos Vyriausybės nustatyta tvarka.
 
 PENKTASIS SKIRSNIS
-ŠTANDARTAI, APSKRIČIŲ, SAVIVALDYBIŲ VĖLIAVOS
+LIETUVOS KARIUOMENĖS AR JOS KARINIŲ VIENETŲ, STATUTINIŲ INSTITUCIJŲ, ETNOGRAFINIŲ REGIONŲ, MIESTŲ, MIESTELIŲ IR KAIMŲ, UŽSIENIO LIETUVIŲ BENDRUOMENIŲ VĖLIAVOS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
-13 straipsnis. Štandartų, apskričių ir savivaldybių vėliavų naudojimas
+13 straipsnis. Lietuvos kariuomenės ar jos karinių vienetų, statutinių institucijų, apskričių ir savivaldybių, Lietuvos etnografinių regionų, miestų, miestelių ir kaimų, užsienio lietuvių bendruomenių vėliavų naudojimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
-1. Štandartų naudojimo tvarką nustato statutinių institucijų ar karinių dalinių veiklą reglamentuojantys teisės aktai.
+1. Lietuvos kariuomenės ar jos karinio vieneto, statutinės institucijos vėliavos naudojimo tvarką nustato Lietuvos kariuomenės, statutinių institucijų veiklą reglamentuojantys teisės aktai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
 2. Apskričių vėliavų naudojimo tvarką nustato Lietuvos Respublikos Vyriausybė.
 
 3. Savivaldybės vėliava iškeliama savivaldybės tarybos nustatyta tvarka.
+
+4. Lietuvos etnografinių regionų (Aukštaitijos, Dzūkijos (Dainavos), Suvalkijos (Sūduvos), Žemaitijos ir Mažosios Lietuvos) vėliavų naudojimo tvarką nustato Etninės kultūros globos taryba.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
+
+5. Miestų, miestelių ir kaimų vėliavų naudojimo tvarką nustato savivaldybės taryba.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
+
+6. Užsienio valstybių (kraštų) lietuvių bendruomenių vėliavų naudojimo tvarką nustato užsienio valstybių (kraštų) lietuvių bendruomenių valdymo institucijos, suderinusios su Pasaulio lietuvių bendruomenės valdyba.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 
 ŠEŠTASIS SKIRSNIS
 VĖLIAVŲ GAMYBA IR JOS KONTROLĖ
@@ -420,7 +473,7 @@ Straipsnio pakeitimai:
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
-PIRMININKO PAVADUOTOJAS                                                                     B. KUZMICKAS
+PIRMININKO PAVADUOTOJAS                                                                      B. KUZMICKAS
 
 Vilnius, 1991 m. birželio 26 d.
 Nr. I-1497
@@ -511,3 +564,8 @@ Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo 18 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1020](../../pakeitimai/2018/XIII-1020.md), 2018-01-12, paskelbta TAR 2018-01-22, i. k. 2018-00964
 Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo Nr. I-1497 5, 10 ir 18 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
+Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo Nr. I-1497 1, 2, 4, 13 straipsnių ir penktojo skirsnio pavadinimo pakeitimo įstatymas
