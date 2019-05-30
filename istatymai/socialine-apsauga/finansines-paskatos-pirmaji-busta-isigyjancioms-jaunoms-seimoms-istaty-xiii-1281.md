@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2018-06-26, i. k. 2018-10518
+
 LIETUVOS RESPUBLIKOS
 FINANSINĖS PASKATOS PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOMS
 ĮSTATYMAS
@@ -57,11 +59,17 @@ FINANSINĖ PASKATA PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOMS IR JOS FIN
 
 6. Subsidija jaunai šeimai išmokama ne vėliau kaip per keturis mėnesius nuo būsto kredito pirmajam būstui įsigyti suteikimo dienos, papildoma subsidija – ne vėliau kaip per keturis mėnesius nuo kreipimosi į kredito davėją su prašymu pakeisti kreditavimo sutartį dienos. Jei būsto kreditas pirmajam būstui įsigyti suteikiamas būstui statyti, subsidija išmokama ne vėliau kaip per keturis mėnesius nuo dokumentų, patvirtinančių būsto statybos užbaigimą, pateikimo kredito davėjui dienos.
 
-4 straipsnis. Finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms finansavimas
+4 straipsnis. Finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms finansavimas ir finansinės paramos skyrimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-2146](../../pakeitimai/2019/XIII-2146.md), 2019-05-30, paskelbta TAR 2019-06-04, i. k. 2019-09048
 
 1. Finansinė paskata pirmąjį būstą įsigyjančioms jaunoms šeimoms finansuojama iš Lietuvos Respublikos valstybės biudžeto.
 
 2. Finansinė paskata pirmąjį būstą įsigyjančioms jaunoms šeimoms teikiama atsižvelgiant į atitinkamų metų Lietuvos Respublikos valstybės biudžeto asignavimus finansinei paskatai pirmąjį būstą įsigyjančioms jaunoms šeimoms teikti.
+
+3. Finansinė paskata pirmąjį būstą įsigyjančioms jaunoms šeimoms gali būti teikiama kartu su savivaldybės ir (ar) pelno siekiančio juridinio asmens finansine parama. Finansinės paramos teikimo tvarką ir sąlygas nustato savivaldybių tarybos ir (ar) pelno siekiančio juridinio asmens valdymo organai. Bendra finansinės paskatos ir finansinės paramos dalis negali būti didesnė negu 50 procentų įsigyjamo būsto vertės.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2146](../../pakeitimai/2019/XIII-2146.md), 2019-05-30, paskelbta TAR 2019-06-04, i. k. 2019-09048
 
 III SKYRIUS
 TEISĖS Į FINANSINĘ PASKATĄ PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOMS NUSTATYMAS IR FINANSINĖS PASKATOS PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOMS TEIKIMO TVARKA
@@ -163,3 +171,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2146](../../pakeitimai/2019/XIII-2146.md), 2019-05-30, paskelbta TAR 2019-06-04, i. k. 2019-09048
+Lietuvos Respublikos finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms įstatymo Nr. XIII-1281 4 straipsnio pakeitimo įstatymas
