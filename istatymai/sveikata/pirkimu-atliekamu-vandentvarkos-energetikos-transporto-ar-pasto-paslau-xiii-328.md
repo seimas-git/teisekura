@@ -793,7 +793,9 @@ PIRKIMO PLANAVIMAS IR PASIRENGIMAS PIRKIMUI
 
 1. Perkantysis subjektas, siekdamas pasirengti pirkimui ir pranešti tiekėjams apie savo pirkimų planus ir reikalavimus, gali:
 
-1) prašyti suteikti ir gauti nepriklausomų ekspertų, institucijų arba rinkos dalyvių konsultacijas. Šiomis konsultacijomis remiamasi pirkimo metu, jeigu dėl tokių konsultacijų nėra iškreipiama konkurencija ir pažeidžiami nediskriminavimo ir skaidrumo principai. Perkančiajam subjektui nusprendus paskelbti kvietimą suteikti šiame punkte nurodytas konsultacijas, šis kvietimas turi būti skelbiamas Centrinėje viešųjų pirkimų informacinėje sistemoje Viešųjų pirkimų tarnybos nustatyta tvarka;
+1) prašyti suteikti ir gauti nepriklausomų ekspertų, institucijų arba rinkos dalyvių konsultacijas, taip pat konsultuotis su visuomene. Šiomis konsultacijomis remiamasi pirkimo metu, jeigu dėl tokių konsultacijų nėra iškreipiama konkurencija ir pažeidžiami nediskriminavimo ir skaidrumo principai. Perkančiajam subjektui nusprendus paskelbti kvietimą suteikti šiame punkte nurodytas konsultacijas, šis kvietimas turi būti skelbiamas Centrinėje viešųjų pirkimų informacinėje sistemoje Viešųjų pirkimų tarnybos nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 2) iš anksto Centrinėje viešųjų pirkimų informacinėje sistemoje paskelbti pirkimų, techninių specifikacijų projektus. Techninių specifikacijų projektai, dėl šių projektų gautos pastabos ir pasiūlymai vertinami Viešųjų pirkimų tarnybos nustatyta tvarka.
 
@@ -1019,7 +1021,13 @@ Straipsnio punkto pakeitimai:
 
 30) jeigu taikoma, perkančiojo subjekto pateiktos konfidencialios informacijos apsaugos reikalavimai pagal šio įstatymo 32 straipsnio 5 dalį, kai skelbimu apie kvalifikacijos vertinimo sistemą kviečiama dalyvauti pirkime;
 
-31) kita Viešųjų pirkimų tarnybos nustatyta informacija.
+31) informacija apie tai, kad tiekėjas, sudarius sutartį, bet ne vėliau kaip iki sutarties vykdymo pradžios, turi pateikti sutartį vykdysiančių ir perkančiojo subjekto nurodytas užduotis atliksiančių darbuotojų sąrašą (vardus, pavardes, gimimo datas) ir jiems siūlomo mokėti darbo užmokesčio mėnesio medianą, taip pat informacija, kad sutarties vykdymo metu pasikeitus nurodytai informacijai tiekėjas nedelsdamas turi informuoti perkantįjį subjektą ir pateikti atnaujintą nurodytų darbuotojų sąrašą ir patikslintą darbo užmokesčio mėnesio medianą, jeigu taikytina;
+Papildyta straipsnio punktu:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
+
+32) kita Viešųjų pirkimų tarnybos nustatyta informacija.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 3. Pirkimo dokumentų sudedamoji dalis yra reguliarus orientacinis skelbimas, skelbimas apie pirkimą, skelbimas apie kvalifikacijos vertinimo sistemą. Perkantysis subjektas skelbimuose esančios informacijos vėliau papildomai gali neteikti. Perkantysis subjektas taip pat gali neteikti techninės specifikacijos, kuri pagrįsta tiekėjams nurodytais laisvai, neatlygintinai ir tiesiogiai prieinamais dokumentais ir kurioje yra pateikta nuoroda į tuos dokumentus. Tuo atveju, kai skelbime apie pirkimą, reguliariame orientaciniame skelbime, skelbime apie kvalifikacijos vertinimo sistemą, kuriais kviečiama dalyvauti pirkime, kaip nurodyta šio įstatymo 42 straipsnio 3 dalyje ir 43 straipsnio 2 dalyje, pateikta informacija neatitinka informacijos, pateiktos kituose pirkimo dokumentuose, teisinga laikoma informacija, nurodyta skelbime apie pirkimą, reguliariame orientaciniame skelbime, skelbime apie kvalifikacijos vertinimo sistemą, kuriais kviečiama dalyvauti pirkime.
 
@@ -1305,7 +1313,9 @@ Straipsnio punkto pakeitimai:
 
 1) kainos ar sąnaudų ir kokybės santykį. Vertinant atsižvelgiama į kainą arba sąnaudas ir kriterijus, susijusius su pirkimo objektu, įskaitant kokybinius, aplinkosaugos ir (arba) socialinius kriterijus, pavyzdžiui:
 
-a) techninius pranašumus, estetines ir funkcines charakteristikas, prieinamumą, tinkamumą visiems vartotojams, socialines, aplinkosaugines ir inovatyvias charakteristikas bei sąžiningos prekybos sąlygas (pavyzdžiui, taikant šį kriterijų gali būti vertinama, kiek tiekėjo siūlomas atlyginimas pirkimo sutartį vykdysiantiems darbuotojams viršija jo arba ūkio subjekto, kurio pajėgumais remiamasi, kilmės šalyje nustatytą minimalų darbo užmokestį);
+a) techninius pranašumus, estetines ir funkcines charakteristikas, prieinamumą, tinkamumą visiems vartotojams, socialines, aplinkosaugines ir inovatyvias charakteristikas bei sąžiningos prekybos sąlygas;
+Papunkčio pakeitimai:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 b) pirkimo sutarčiai įvykdyti paskirtų darbuotojų organizavimą, kvalifikaciją ir patirtį, kai tai daro reikšmingą įtaką pirkimo sutarties įvykdymo kokybei;
 
@@ -1334,6 +1344,10 @@ Straipsnio dalies pakeitimai:
 9. Vadovaudamasis šio įstatymo 58 straipsnio 5 dalimi, perkantysis subjektas gali prašyti dalyvių patikslinti, papildyti arba paaiškinti savo pasiūlymus, tačiau jis negali prašyti, siūlyti arba leisti pakeisti pasiūlymo, pateikto atviro ar riboto konkurso metu, ar galutinio pasiūlymo, pateikto konkurencinio dialogo, skelbiamų derybų, neskelbiamų derybų ar inovacijų partnerystės metu, esmės – pakeisti kainą arba padaryti kitų pakeitimų, dėl kurių pirkimo dokumentų reikalavimų neatitinkantis pasiūlymas taptų atitinkantis pirkimo dokumentų reikalavimus. Perkantysis subjektas, vertindamas pasiūlymus radęs pasiūlyme nurodytos kainos ar sąnaudų apskaičiavimo klaidų, privalo paprašyti dalyvių per jo nurodytą terminą ištaisyti pasiūlyme pastebėtas aritmetines klaidas, nekeičiant susipažinimo su pasiūlymais metu užfiksuotos kainos ar sąnaudų. Taisydamas pasiūlyme nurodytas aritmetines klaidas, dalyvis gali taisyti kainos ar sąnaudų sudedamąsias dalis, tačiau neturi teisės atsisakyti kainos ar sąnaudų sudedamųjų dalių arba papildyti kainą ar sąnaudas naujomis dalimis.
 
 10. Perkantysis subjektas gali nevertinti viso tiekėjo pasiūlymo, jeigu patikrinęs jo dalį nustato, kad pasiūlymas vadovaujantis šio įstatymo reikalavimais turi būti atmetamas.
+
+11. Perkantysis subjektas gali nustatyti socialinį pasiūlymų vertinimo kriterijų ir įvertinti, kiek tiekėjo ir subtiekėjo, jeigu jis pasitelkiamas, sutartį vykdysiantiems ir perkančiojo subjekto pirkimo dokumentuose nurodytas užduotis atliksiantiems darbuotojams (toliau – nurodyti darbuotojai) siūlomo darbo užmokesčio mėnesio mediana viršija Lietuvos Respublikoje nustatytą minimalų darbo užmokestį. Tokiu atveju perkantysis subjektas privalo reikalauti, kad tiekėjas visą pirkimo sutarties vykdymo laikotarpį užtikrintų, kad nurodytų darbuotojų darbo užmokesčio mėnesio mediana būtų ne mažesnė, negu buvo nurodyta pateikiant pasiūlymą. Jeigu perkančiajam subjektui kyla abejonių dėl tiekėjo pateiktos informacijos teisingumo, jis turi teisę kreiptis į kompetentingas institucijas, kad gautų visą reikiamą informaciją apie nurodytiems darbuotojams mokamo darbo užmokesčio mėnesio medianą. Informacija apie nurodytiems darbuotojams mokamo darbo užmokesčio mėnesio medianą perkančiajam subjektui teikiama Lietuvos Respublikos Vyriausybės nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 65 straipsnis. Gyvavimo ciklo sąnaudos
 
@@ -2266,15 +2280,21 @@ Straipsnio dalies pakeitimai:
 
 1. Perkantysis subjektas ne vėliau kaip per 10 dienų Centrinėje viešųjų pirkimų informacinėje sistemoje Viešųjų pirkimų tarnybos nustatyta tvarka skelbia informaciją apie pirkimo sutarties neįvykdžiusius ar netinkamai ją įvykdžiusius tiekėjus (tiekėjų grupės atveju – visus grupės narius), taip pat apie ūkio subjektus, kurių pajėgumais rėmėsi tiekėjas ir kurie su tiekėju prisiėmė solidarią atsakomybę už pirkimo sutarties įvykdymą pagal šio įstatymo 62 straipsnio 5 dalį, jeigu pažeidimas įvykdytas dėl tos pirkimo sutarties dalies, kuriai jie buvo pasitelkti, kai:
 
-1) sutartis nutraukta dėl esminio pirkimo sutarties pažeidimo, kaip nustatyta Civiliniame kodekse (toliau – esminis pirkimo sutarties pažeidimas);
+1) sutartis nutraukta dėl esminio pirkimo sutarties pažeidimo, kaip nustatyta Civiliniame kodekse (toliau – esminis pirkimo sutarties pažeidimas), arba priimtas perkančiojo subjekto sprendimas, kad tiekėjas pirkimo sutartyje nustatytą esminę pirkimo sutarties sąlygą vykdė su dideliais arba nuolatiniais trūkumais ir dėl to perkantysis subjektas pritaikė sutartyje nustatytą sankciją;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 2) priimtas teismo sprendimas, kuriuo tenkinamas perkančiojo subjekto reikalavimas atlyginti nuostolius, patirtus dėl to, kad tiekėjas sutartyje nustatytą esminę sutarties sąlygą vykdė su dideliais arba nuolatiniais trūkumais.
 
 2. Šio straipsnio 1 dalyje ir mutatis mutandis taikomo Viešųjų pirkimų įstatymo 46 straipsnio 4 dalies 6 punkte nurodytas terminas skaičiuojamas:
 
-1) jeigu tiekėjas nesikreipė į teismą, ginčydamas pirkimo sutarties nutraukimą dėl esminio pirkimo sutarties pažeidimo, – nuo šio įstatymo 108 straipsnio 4 dalyje nurodyto termino pabaigos;
+1) jeigu tiekėjas nesikreipė į teismą, ginčydamas pirkimo sutarties nutraukimą dėl esminio pirkimo sutarties pažeidimo ar perkančiojo subjekto sprendimą, kad tiekėjas pirkimo sutartyje nustatytą esminę pirkimo sutarties sąlygą vykdė su dideliais arba nuolatiniais trūkumais ir dėl to perkantysis subjektas pritaikė sutartyje nustatytą sankciją, – nuo šio įstatymo 108 straipsnio 4 dalyje nurodyto termino pabaigos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
-2) jeigu tiekėjas kreipėsi į teismą, ginčydamas pirkimo sutarties nutraukimą dėl esminio pirkimo sutarties pažeidimo, – nuo teismo sprendimo, kuriuo nustatoma, kad nėra pagrindo tenkinti tiekėjo reikalavimą, įsiteisėjimo dienos;
+2) jeigu tiekėjas kreipėsi į teismą, ginčydamas pirkimo sutarties nutraukimą dėl esminio pirkimo sutarties pažeidimo ar perkančiojo subjekto sprendimą, kad tiekėjas pirkimo sutartyje nustatytą esminę pirkimo sutarties sąlygą vykdė su dideliais arba nuolatiniais trūkumais ir dėl to perkantysis subjektas pritaikė sutartyje nustatytą sankciją, – nuo teismo sprendimo, kuriuo nustatoma, kad nėra pagrindo tenkinti tiekėjo reikalavimą, įsiteisėjimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 3) nuo teismo sprendimo, kuriuo tenkinamas perkančiojo subjekto reikalavimas atlyginti nuostolius, patirtus dėl to, kad tiekėjas sutartyje nustatytą esminę sutarties sąlygą vykdė su dideliais arba nuolatiniais trūkumais, įsiteisėjimo dienos.
 
@@ -2469,7 +2489,10 @@ GINČŲ NAGRINĖJIMAS, ŽALOS ATLYGINIMAS, PIRKIMO SUTARTIES PRIPAŽINIMAS NEGAL
 
 108 straipsnis. Pretenzijos pateikimo perkančiajam subjektui, prašymo pateikimo ar ieškinio pareiškimo teismui terminai
 
-1. Tiekėjas turi teisę pateikti pretenziją perkančiajam subjektui, pateikti prašymą ar pareikšti ieškinį teismui (išskyrus ieškinį dėl pirkimo sutarties ar preliminariosios sutarties pripažinimo negaliojančia ar ieškinį dėl pirkimo sutarties nutraukimo pripažinimo nepagrįstu):
+1. Tiekėjas turi teisę pateikti pretenziją perkančiajam subjektui, pateikti prašymą ar pareikšti ieškinį teismui (išskyrus šio straipsnio 3 ir 4 dalyse nurodytus atvejus):
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 1) per 10 dienų (supaprastintų pirkimų atveju – per 5 darbo dienas) nuo perkančiojo subjekto pranešimo raštu apie jo priimtą sprendimą išsiuntimo tiekėjams dienos, o jeigu šis pranešimas nebuvo siunčiamas elektroninėmis priemonėmis, – per 15 dienų;
 
@@ -2479,7 +2502,9 @@ GINČŲ NAGRINĖJIMAS, ŽALOS ATLYGINIMAS, PIRKIMO SUTARTIES PRIPAŽINIMAS NEGAL
 
 3. Tiekėjas turi teisę pareikšti ieškinį dėl pirkimo sutarties ar preliminariosios sutarties pripažinimo negaliojančia per 6 mėnesius nuo pirkimo sutarties sudarymo dienos.
 
-4. Tiekėjas, manydamas, kad perkantysis subjektas nepagrįstai nutraukė pirkimo sutartį dėl esminio pirkimo sutarties pažeidimo, turi teisę pareikšti ieškinį teismui per 30 dienų nuo pirkimo sutarties nutraukimo.
+4. Tiekėjas, manydamas, kad perkantysis subjektas nepagrįstai nutraukė pirkimo sutartį dėl esminio pirkimo sutarties pažeidimo ar nepagrįstai priėmė sprendimą, kad tiekėjas pirkimo sutartyje nustatytą esminę pirkimo sutarties sąlygą vykdė su dideliais arba nuolatiniais trūkumais ir dėl to perkantysis subjektas pritaikė sutartyje nustatytą sankciją, turi teisę pareikšti ieškinį teismui per 30 dienų nuo pirkimo sutarties nutraukimo ar perkančiojo subjekto sprendimo išsiuntimo tiekėjui dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 5. Tais atvejais, kai tiekėjui padaryta žala kildinama iš neteisėtų perkančiojo subjekto veiksmų ar sprendimų, tačiau šiame įstatyme nenustatyta pareiga perkančiajam subjektui raštu informuoti tiekėjus arba paskelbti apie jo veiksmus ar sprendimus, taikomi Civiliniame kodekse nustatyti ieškinio pareiškimo senaties terminai. Ši dalis netaikoma šio straipsnio 4 dalyje nustatytu atveju.
 
