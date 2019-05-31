@@ -20,7 +20,9 @@ BENDROSIOS NUOSTATOS
 
 2) Lietuvos Respublikos piliečiams, Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybių narių piliečiams ir jų šeimos nariams, gyvenantiems kitoje Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybėje narėje, jeigu jų paskutinio darbdavio nuolatinė buveinė arba paskutinė savarankiškos veiklos vykdymo vieta buvo Lietuvos Respublikoje;
 
-3) leidimą gyventi Lietuvos Respublikoje turintiems užsieniečiams, kurie pagal Lietuvos Respublikos teisės aktus atleidžiami nuo pareigos įsigyti leidimą dirbti Lietuvos Respublikoje;
+3) leidimą gyventi Lietuvos Respublikoje turintiems užsieniečiams, kurie pagal Lietuvos Respublikos teisės aktus atleidžiami nuo pareigos įsigyti leidimą dirbti Lietuvos Respublikoje, asmenims, kuriems suteiktas perkeliamojo asmens statusas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2082](../../pakeitimai/2019/XIII-2082.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07321
 
 4) darbdaviams, kurių nuolatinė buveinė yra Lietuvos Respublikoje, ir darbdaviams fiziniams asmenims, kurie yra nuolatiniai Lietuvos Respublikos gyventojai.
 
@@ -1487,3 +1489,8 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 35, 37, 38, 39, 39-1, 40, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1729](../../pakeitimai/2018/XIII-1342.md), 2018-12-11, paskelbta TAR 2018-12-19, i. k. 2018-20874
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 35, 37, 38, 39, 39-1, 40, 41, 44, 50, 54 straipsnių pakeitimo ir 51, 52, 53 straipsnių pripažinimo netekusiais galios įstatymo Nr. XIII-1342 3 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2082](../../pakeitimai/2019/XIII-2082.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07321
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 1 straipsnio pakeitimo įstatymas
