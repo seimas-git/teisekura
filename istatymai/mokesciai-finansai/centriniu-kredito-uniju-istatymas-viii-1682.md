@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 45-1288, i. k. 1001010ISTAIII-1682
 
+TAR pastaba. Kiekvienos centrinės kredito unijos valdyba savo darbo reglamentą turi priimti valdybos posėdyje ne vėliau kaip per 3 mėnesius nuo įstatymo Nr. XIII-2131 įsigaliojimo dienos (2019-06-01). Iki valdybos darbo reglamento priėmimo valdybos posėdyje centrinės kredito unijos vadovaujasi iki šio įstatymo įsigaliojimo priimtu valdybos darbo reglamentu.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 5, 15, 17, 20, 30, 32 ir 42 straipsnių pakeitimo įstatymas
+
 Nauja redakcija nuo 2017-01-01:
 [Nr. XII-2566](../../pakeitimai/2016/XII-2566.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20319
 
@@ -117,7 +122,11 @@ Straipsnio dalies pakeitimai:
 
 4) nustatyti kredito unijoms centrinės kredito unijos narėms papildomus reikalavimus, neprieštaraujančius teisės aktams ir priežiūros institucijos kredito unijai duotiems privalomiems nurodymams, dėl kredito unijų vidaus kontrolės ir rizikos vertinimo (valdymo) organizavimo, organizacinės struktūros ir vidaus valdymo, kapitalo pakankamumo ir kitų veiklos riziką ribojančių normatyvų dydžių, apskaitos tvarkymo ir finansinių ataskaitų rinkinių sudarymo;
 
-5) atlikdama kredito unijų stebėseną ir tikrinimą nustačiusi pažeidimus ar trūkumus, duoti nurodymus kredito unijoms centrinės kredito unijos narėms per nurodytą terminą juos pašalinti ir užtikrinti, kad nustatyti pažeidimai ir trūkumai nesikartotų, arba imtis kitų šiame įstatyme, centrinės kredito unijos įstatuose ir centrinės kredito unijos su kredito unijomis sudarytose sutartyse nustatytų veiksmų.
+5) atlikdama kredito unijų stebėseną ir tikrinimą nustačiusi pažeidimus ar trūkumus, duoti nurodymus kredito unijoms centrinės kredito unijos narėms per nurodytą terminą juos pašalinti ir užtikrinti, kad nustatyti pažeidimai ir trūkumai nesikartotų, arba imtis kitų šiame įstatyme, centrinės kredito unijos įstatuose ir centrinės kredito unijos su kredito unijomis sudarytose sutartyse nustatytų veiksmų;
+
+6) atlikti kredito unijose centrinės kredito unijos narėse vidaus audito ir atitikties funkcijas. Atlikdama šiame punkte nurodytas funkcijas, centrinė kredito unija privalo funkciškai jas atskirti nuo kitų centrinės kredito unijos atliekamų funkcijų.
+Papildyta straipsnio punktu:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
 3. Centrinė kredito unija ne vėliau kaip per 5 darbo dienas nuo savo narės kredito unijos patikrinimo ataskaitos sudarymo privalo šią ataskaitą pateikti priežiūros institucijai, taip pat nedelsdama raštu pranešti priežiūros institucijai apie nustatytą reikšmingą kredito unijos padarytą pažeidimą arba veiklos trūkumą, pagal šio straipsnio 2 dalies 5 punkto nuostatas duotą nurodymą ir jo įvykdymą, kitus veiksmus, kurių imtasi vadovaujantis šio straipsnio 2 dalies 5 punkto nuostatomis, ir bet kokią kitą informaciją, kuri galėtų būti reikšminga priežiūros institucijai atliekant savo funkcijas.
 
@@ -315,11 +324,25 @@ CENTRINĖS KREDITO UNIJOS NARIAI
 
 3. Centrinės kredito unijos įstatai gali numatyti ilgesnį, negu nustatyta šio straipsnio 1 ir 2 dalyse, pranešimo ir įspėjimo terminą.
 
-4. Apie pateiktus pagal šio straipsnio 1 ir 2 dalių nuostatas pranešimus centrinė kredito unija nedelsdama informuoja priežiūros instituciją ir paskelbia viešai centrinės kredito unijos interneto svetainėje.
+4. Apie pateiktus pagal šio straipsnio 1 ir 2 dalių nuostatas pranešimus centrinė kredito unija nedelsdama informuoja priežiūros instituciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
-5. Centrinė kredito unija, grąžindama asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, pajinius įnašus, privalo juos proporcingai, atsižvelgdama į tų metų, kuriais narystė centrinėje kredito unijoje pasibaigė, centrinės kredito unijos metinėje balansinėje ataskaitoje įrašytas centrinės kredito unijos nuostolių sumas, sumažinti.
+5. Centrinė kredito unija, grąžindama asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, pajinius įnašus, turi teisę atidėti pajinių įnašų visos sumos grąžinimą ar apriboti pajinių įnašų dalies sumos grąžinimą neribotam laikui, jeigu toks atidėjimas ar apribojimas yra pagrįstas ir proporcingas atsižvelgiant į 2014 m. sausio 7 d. Komisijos deleguotojo reglamento (ES) Nr. 241/2014, kuriuo papildomos Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 nuostatos, susijusios su įstaigų nuosavų lėšų reikalavimų techniniais reguliavimo standartais (OL 2014 L 74, p. 8) (toliau – Reglamentas (ES) Nr. 241/2014), 10 straipsnio 3 dalies nuostatas. Apie sprendimą atsiskaityti, atidėti pajinių įnašų visos sumos grąžinimą ar apriboti pajinių įnašų dalies sumos grąžinimą asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, centrinė kredito unija nedelsdama privalo raštu pranešti priežiūros institucijai. Išnykus pajinių įnašų grąžinimo atidėjimo ar apribojimo pagrindui, centrinė kredito unija privalo nedelsdama spręsti klausimą dėl pajinių įnašų visos ar dalies sumos grąžinimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
-6. Su asmeniu, kurio narystė centrinėje kredito unijoje pasibaigė, centrinė kredito unija atsiskaito išmokėdama jam priklausantį pajinį įnašą tik tada, kai įvertinusi centrinės kredito unijos finansinę būklę nustato, kad atsiskaitymas nekels grėsmės centrinės kredito unijos veiklos stabilumui ir patikimumui. Apie sprendimą atsiskaityti su asmeniu, kurio narystė centrinėje kredito unijoje pasibaigė, centrinė kredito unija nedelsdama privalo raštu pranešti priežiūros institucijai ir teisės aktų nustatyta tvarka gauti priežiūros institucijos leidimą mažinti kapitalą.
+6. Centrinė kredito unija gali atsiskaityti su asmeniu, kurio narystė centrinėje kredito unijoje pasibaigė, tik gavusi priežiūros institucijos leidimą grąžinti pajinius įnašus. Priežiūros institucijos leidimas grąžinti pajinius įnašus išduodamas vadovaujantis Reglamento (ES) Nr. 575/2013 ir Reglamento (ES) Nr. 241/2014 nuostatomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
+
+7. Centrinė kredito unija, gavusi priežiūros institucijos sprendimą dėl leidimo grąžinti pajinius įnašus asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, nedelsdama jį informuoja apie šį sprendimą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
+
+8. Asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, grąžinami pajiniai įnašai ar jų dalis ir išmokamos apyvartai proporcingos išmokos ir (ar) dividendai, jeigu dėl jų išmokėjimo už tuos metus yra priimtas centrinės kredito unijos visuotinio narių susirinkimo sprendimas. Grąžinami pajiniai įnašai ar jų dalis proporcingai sumažinami centrinės kredito unijos ankstesnių metų sukauptų nuostolių ir einamųjų metų, kuriais narystė centrinėje kredito unijoje pasibaigė, veiklos rezultato suma.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
 KETVIRTASIS SKIRSNIS
 CENTRINĖS KREDITO UNIJOS VALDYMAS
@@ -338,7 +361,9 @@ CENTRINĖS KREDITO UNIJOS VALDYMAS
 
 1. Centrinės kredito unijos visuotinis narių susirinkimas negali būti pakeistas centrinės kredito unijos narių atstovų susirinkimu.
 
-2. Eilinis centrinės kredito unijos visuotinis narių susirinkimas šaukiamas kiekvienais metais, bet ne vėliau kaip per 3 mėnesius nuo finansinių metų pabaigos. Centrinės kredito unijos visuotinis narių susirinkimas, be kitų įstatymuose nustatytų pagrindų, šaukiamas ir priežiūros institucijos nurodymu.
+2. Eilinis centrinės kredito unijos visuotinis narių susirinkimas šaukiamas kiekvienais metais, ne vėliau kaip per 4 mėnesius nuo finansinių metų pabaigos. Centrinės kredito unijos visuotinis narių susirinkimas, be kitų įstatymuose nustatytų pagrindų, šaukiamas ir priežiūros institucijos nurodymu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
 3. Centrinės kredito unijos visuotinis narių susirinkimas, be kitų įstatymuose ir centrinės kredito unijos įstatuose nustatytų teisių ir galių:
 
@@ -466,9 +491,17 @@ CENTRINĖS KREDITO UNIJOS VALDYMAS
 
 4. Kiekvienas centrinės kredito unijos valdybos narys privalo imtis visų galimų priemonių, kad valdyba spręstų jos kompetencijai priskirtus klausimus ir kad sprendimai atitiktų teisės aktų nustatytus reikalavimus, taip pat vykdyti kitas įstatymų nustatytas pareigas. Centrinės kredito unijos valdybos narys, nevykdantis ar netinkamai vykdantis šią pareigą ar kitų teisės aktų nustatytas pareigas, atsako pagal įstatymus, centrinės kredito unijos įstatus, su centrine kredito unija sudarytas sutartis.
 
-5. Valdybos posėdžiai, be valdybos darbo reglamente numatytų atvejų, šaukiami ir priežiūros institucijos nurodymu.
+5. Centrinės kredito unijos valdybos darbo tvarką nustato jos priimtas centrinės kredito unijos valdybos darbo reglamentas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
-6. Valdybos nariu negali būti centrinės kredito unijos stebėtojų tarybos narys, stabilizacijos fondo komisijos narys, vidaus audito tarnybos narys.
+6. Valdybos posėdžiai, be valdybos darbo reglamente numatytų atvejų, šaukiami ir priežiūros institucijos nurodymu.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
+
+7. Valdybos nariu negali būti centrinės kredito unijos stebėtojų tarybos narys, stabilizacijos fondo komisijos narys, vidaus audito tarnybos narys.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
 21 straipsnis. Centrinės kredito unijos administracijos vadovas ir jo pavaduotojas
 
@@ -678,7 +711,9 @@ Reglamento (ES) Nr. 575/2013 26 straipsnio 1 dalies a–e punktuose nustatytų c
 
 4. Centrinės kredito unijos nario papildomo pajaus dydį nustato centrinės kredito unijos įstatai. Narių įsigyjamų papildomų pajų skaičius neribojamas. Šiuos pajus įsigyja tik centrinės kredito unijos nariai.
 
-5. Pajinė įmoka, sumokėta už pagrindinį ir papildomą pajus, gali būti grąžinama šio įstatymo 15 straipsnyje nustatyta tvarka tik narystei centrinėje kredito unijoje pasibaigus.
+5. Pajinis įnašas, sumokėtas už pagrindinį ir papildomą pajus, gali būti grąžinamas šio įstatymo 15 straipsnyje nustatyta tvarka tik narystei centrinėje kredito unijoje pasibaigus. Jeigu centrinės kredito unijos nare yra valstybė, jai pajinis įnašas, sumokėtas už papildomus pajus, gali būti grąžinamas šio įstatymo 15 straipsnyje nustatyta tvarka ir nepasibaigus narystei centrinėje kredito unijoje laikantis teisės aktuose nustatytų pajinių įnašų grąžinimo reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
 6. Centrinės kredito unijos pajams Lietuvos Respublikos vertybinių popierių įstatymas netaikomas. Centrinės kredito unijos pajai yra nematerialūs.
 
@@ -700,7 +735,9 @@ Reglamento (ES) Nr. 575/2013 26 straipsnio 1 dalies a–e punktuose nustatytų c
 
 2. Grynasis pelnas arba nuostoliai yra grynasis centrinės kredito unijos finansinis metinės veiklos rezultatas. Jis apskaičiuojamas iš centrinės kredito unijos finansinio metinės veiklos rezultato atimant apskaičiuotas ataskaitinio laikotarpio mokesčių sumas.
 
-3. Per finansinius metus gautas grynasis finansinis metinės veiklos rezultatas (pelnas arba nuostoliai) turi būti paskirstytas ne vėliau kaip per 3 mėnesius pasibaigus finansiniams metams. Eilinis centrinės kredito unijos visuotinis narių susirinkimas tvirtina metinių finansinių ataskaitų rinkinį.
+3. Neteko galios 2019-06-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
 4. Jeigu pasibaigus finansiniams metams, kitų finansinių metų pradžioje centrinės kredito unijos nepaskirstytojo rezultato ir grynojo metinės veiklos rezultato suma yra teigiama (pelnas), centrinės kredito unijos visuotinis narių susirinkimas priima sprendimą dėl pelno paskirstymo. Sprendime turi būti nurodyta:
 
@@ -830,7 +867,9 @@ CENTRINĖS KREDITO UNIJOS APSKAITA, FINANSINIŲ ATASKAITŲ RINKINIAI IR AUDITAS
 
 42 straipsnis. Finansinių ataskaitų rinkiniai
 
-1. Centrinė kredito unija ir centrinės kredito unijos finansinė grupė sudaro tarpinių finansinių ataskaitų rinkinius ir metinių finansinių ataskaitų rinkinius.
+1. Centrinė kredito unija ir centrinės kredito unijos finansinė grupė sudaro tarpinių finansinių ataskaitų rinkinius ir metinių finansinių ataskaitų rinkinius. Centrinės kredito unijos finansinės grupės konsoliduotasis metinių finansinių ataskaitų rinkinys sudaromas priežiūros institucijos teisės aktų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
 2. Tarpinių finansinių ataskaitų rinkinys – finansinių ataskaitų rinkinys, parengtas apibendrinus laikotarpio, trumpesnio negu finansiniai metai, duomenis. Tarpinių finansinių ataskaitų rinkinio sudėtį ir pateikimo priežiūros institucijai periodiškumą nustato Europos Sąjungos ir priežiūros institucijos teisės aktai.
 
@@ -1516,3 +1555,8 @@ Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 40, 54 ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2023](../../pakeitimai/2019/XIII-2023.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05394
 Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 2, 70 straipsnių ir priedo pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 5, 15, 17, 20, 30, 32 ir 42 straipsnių pakeitimo įstatymas
