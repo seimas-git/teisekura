@@ -419,7 +419,9 @@ UOSTO ŽEMĖS NUOMA
 
 1. Lietuvos Respublikos Vyriausybės nutarimu uostas gali būti plečiamas prijungiant rezervines uosto teritorijas ir kitas žemes. Tai įforminama žemės sandoriais. Tokius sandorius su žemės savininkais valstybės vardu sudaro Uosto direkcija, suderinusi su Susisiekimo ministerija.
 
-2. Ūkinės veiklos uosto rezervinėse teritorijose apribojimus, rezervinių teritorijų priežiūros bei tvarkymo tvarką nustato Lietuvos Respublikos Vyriausybė.
+2. Specialiosios žemės naudojimo sąlygos uosto rezervinėse teritorijose nustatytos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, rezervinių teritorijų priežiūros ir tvarkymo tvarką nustato Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2180](../../pakeitimai/2019/XIII-2180.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09962
 
 3. Uosto rezervinėse teritorijose esantys statiniai ar kitas nekilnojamasis turtas negali būti perduodami privačion nuosavybėn, juo negali būti užtikrinami trečiųjų asmenų įsipareigojimai ir iš jo negali būti išieškoma pagal kreditorių reikalavimus.
 
@@ -930,3 +932,8 @@ Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 23
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1082](../../pakeitimai/2018/XIII-1082.md), 2018-04-12, paskelbta TAR 2018-04-24, i. k. 2018-06511
 Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 31-2 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2180](../../pakeitimai/2019/XIII-2180.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09962
+Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymo Nr. I-1340 22 straipsnio pakeitimo įstatymas
