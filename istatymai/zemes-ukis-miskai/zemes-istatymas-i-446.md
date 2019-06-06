@@ -1056,7 +1056,9 @@ Straipsnio pakeitimai:
 
 34 straipsnis. Žemės informacinė sistema
 
-1. Žemės informacinės sistemos paskirtis – naudojantis atskiruose teminiuose erdvinių duomenų rinkiniuose sukauptais ir į vieną sistemą susietais erdviniais duomenimis apie žemę, tvarkyti ir teikti naudotojams informaciją apie Lietuvos Respublikos žemės fondą, žemės naudmenų sudėtį, žemės kiekybines ir kokybines savybes, žemės naudojimo sąlygas, kitas žemės naudojimui turinčias įtakos charakteristikas.
+1. Žemės informacinės sistemos paskirtis – naudojantis atskiruose teminiuose erdvinių duomenų rinkiniuose sukauptais ir į vieną sistemą susietais erdviniais duomenimis apie žemę, tvarkyti ir teikti naudotojams informaciją apie Lietuvos Respublikos žemės fondą, žemės naudmenų sudėtį, žemės kiekybines ir kokybines savybes.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2193](../../pakeitimai/2019/XIII-2149.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09851
 
 2. Žemės informacinę sistemą valdo Nacionalinė žemės tarnyba, tvarko – Valstybės žemės fondas.
 
