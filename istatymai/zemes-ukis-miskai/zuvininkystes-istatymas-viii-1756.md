@@ -1325,21 +1325,13 @@ AKVAKULTŪRA
 
 2. To paties vandens šaltinio baseine draudžiama įrengti naujus akvakultūros tvenkinius aukštupio kryptimi virš jau esančių akvakultūros tvenkinių, nesuderinus išankstinio technologinio proceso aprašymo su Valstybine maisto ir veterinarijos tarnyba pagal jos kompetenciją.
 
-3. Aplink akvakultūros tvenkinius nustatomos 20 metrų pločio apsaugos juostos (toliau – akvakultūros tvenkinių apsaugos juostos).
+3. Aplink akvakultūros tvenkinius nustatomos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme nurodyto dydžio akvakultūros tvenkinių apsaugos zonos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2196](../../pakeitimai/2019/XIII-2196.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09855
 
-4. Akvakultūros tvenkinių apsaugos juostose draudžiama:
-
-1) statyti statinius (išskyrus hidrotechnikos statinius ir statinius, skirtus akvakultūros tvenkiniams eksploatuoti ir prižiūrėti);
-
-2) naudoti pesticidus ir kitus chemikalus, neskirtus akvakultūros tvenkiniams eksploatuoti ir prižiūrėti;
-
-3) dirbti žemę, ardyti velėną, ganyti gyvulius;
-
-4) įrengti poilsiavietes, kūrenti laužus;
-
-5) statyti motorines transporto priemones, išskyrus specialiąsias, kurių reikia akvakultūros tvenkiniams eksploatuoti ir prižiūrėti;
-
-6) užkasti kritusius gyvulius ir šiukšles, įrengti sąvartynus.
+4. Specialiosios žemės naudojimo akvakultūros tvenkinių apsaugos zonose sąlygos nustatytos Specialiųjų žemės naudojimo sąlygų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2196](../../pakeitimai/2019/XIII-2196.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09855
 
 5. Pramoniniams akvakultūros tvenkinių ūkiams priskiriami akvakultūros tvenkinių ūkiai, atitinkantys šiuos kriterijus:
 
@@ -2223,3 +2215,8 @@ Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 31 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2291](../../pakeitimai/2019/XIII-2291.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12179
 Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 34 straipsnio pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2196](../../pakeitimai/2019/XIII-2196.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09855
+Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 24 straipsnio pakeitimo įstatymas
