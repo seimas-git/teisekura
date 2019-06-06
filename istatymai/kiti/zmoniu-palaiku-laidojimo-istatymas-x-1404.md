@@ -242,7 +242,9 @@ Straipsnio pakeitimai:
 
 2. Parenkant vietą krematoriumui įrengti įvertinamas kremavimo veiklos poveikis aplinkai pagal Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymą.
 
-3. Krematoriumų sanitarinė apsaugos zona nustatoma vadovaujantis Vyriausybės nustatyta tvarka.
+3. Krematoriumų sanitarinės apsaugos zona nustatoma Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2194](../../pakeitimai/2019/XIII-2194.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09852
 
 11 straipsnis. Reikalavimai kremavimo įmonei
 
@@ -523,9 +525,13 @@ KAPINĖS
 
 1. Kapinės steigiamos vadovaujantis šiuo ir kitais įstatymais bei teisės aktais. Steigiamų naujų kapinių plotas neturi būti didesnis kaip 40 hektarų, įskaitant bendrojo naudojimo želdynų užimtą plotą.
 
-2. Sanitarinių apsaugos zonų ribos steigiamoms naujoms kapinėms nustatomos Vyriausybės nustatyta tvarka, tačiau negali būti mažesnės kaip 100 metrų.
+2. Steigiamų naujų kapinių, taip pat įsteigtų kapinių plečiamų teritorijų sanitarinės apsaugos zonos dydis nustatomas Specialiųjų žemės naudojimo sąlygų įstatyme nustatyta tvarka, tačiau negali būti mažesnis kaip 100 metrų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2194](../../pakeitimai/2019/XIII-2194.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09852
 
-3. Kapines steigti sanitarinėse apsaugos zonose draudžiama.
+3. Neteko galios nuo 2020-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2194](../../pakeitimai/2019/XIII-2194.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09852
 
 4. Prieš pradedant eksploatuoti įsteigtas naujas kapines, jose privalo būti iki galo sutvarkyta infrastruktūra ir užtikrintas susisiekimas visuomeniniu transportu.
 
@@ -817,3 +823,8 @@ Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 30 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1189](../../pakeitimai/2018/XIII-1189.md), 2018-05-24, paskelbta TAR 2018-06-05, i. k. 2018-09345
 Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 2, 6, 7, 11, 20, 22, 32 straipsnių pakeitimo ir Įstatymo papildymo šeštuoju-1 skyriumi įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2194](../../pakeitimai/2019/XIII-2194.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09852
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 10 ir 24 straipsnių pakeitimo įstatymas
