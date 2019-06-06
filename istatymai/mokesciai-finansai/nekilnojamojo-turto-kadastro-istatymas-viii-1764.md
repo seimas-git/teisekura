@@ -61,6 +61,10 @@ Straipsnio pakeitimai:
 
 3. Nekilnojamųjų daiktų kadastro duomenis į nekilnojamojo turto kadastrą įrašo Kadastro tvarkytojo darbuotojai, turintys Nekilnojamojo turto kadastro nuostatų (toliau – Kadastro nuostatai) nustatyta tvarka suteiktą kvalifikaciją. Kadastro nuostatus tvirtina Vyriausybė.
 
+4. Lietuvos Respublikos žemės ūkio ministerija formuoja valstybės politiką Nekilnojamojo turto kadastro srityje.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2183](../../pakeitimai/2019/XIII-2183.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09965
+
 5 straipsnis. Nekilnojamojo turto kadastro objektai
 
 1. Nekilnojamojo turto kadastro objektais laikomi nekilnojamieji daiktai:
@@ -96,7 +100,9 @@ Straipsnio pakeitimai:
 
 2) unikalus žemės sklypo numeris, kurį Kadastro nuostatų nustatyta tvarka suteikia Kadastro tvarkytojas ir kuris nekinta visą žemės sklypo egzistavimo laiką;
 
-3) pagrindinė tikslinė žemės naudojimo paskirtis;
+3) pagrindinė žemės naudojimo paskirtis;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2183](../../pakeitimai/2019/XIII-2183.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09965
 
 4) žemės sklypo naudojimo būdas;
 
@@ -108,7 +114,9 @@ Straipsnio pakeitimai:
 
 8) žemės ūkio naudmenų kokybės įvertinimas, išreikštas našumo balu;
 
-9) žemės naudojimo specialiosios sąlygos ir saugomų teritorijų apsaugos reglamentai;
+9) Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme nurodytos teritorijos ir jose taikomos specialiosios žemės naudojimo sąlygos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2183](../../pakeitimai/2019/XIII-2183.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09965
 
 10) saugomos teritorijos, kurioje yra kultūros paminklų ir kultūros vertybių, duomenys;
 
@@ -462,10 +470,11 @@ turto kadastrą ir jų pakeitimas
 
 1. Nekilnojamojo daikto kadastro duomenys įrašomi į nekilnojamojo turto kadastrą ir pakeičiami pagal nekilnojamojo daikto buvimo vietą Kadastro nuostatų nustatyta tvarka.
 
-2. Prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti pateikia nekilnojamojo daikto savininkas ar patikėjimo teise valdantis nekilnojamąjį daiktą asmuo, išskyrus šio Įstatymo 9 straipsnio 4 dalyje ir Žemės įstatymo 22 straipsnio 6 dalyje nustatytus atvejus, kai nekilnojamojo turto kadastre įrašyti duomenys Kadastro nuostatuose nustatyta tvarka keičiami atitinkamai minėtuose straipsniuose nurodytų institucijų teikimu ar asmenų prašymu. Keičiant nekilnojamojo turto kadastre įrašytus žemės sklypų kadastro duomenis, kai Kadastro nuostatuose nustatyta tvarka įrašomas sodininkų bendrijos, kurioje yra mėgėjų sodo sklypas, pavadinimas ir kodas, prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti Kadastro nuostatų nustatyta tvarka gali pateikti sodininkų bendrijos pirmininkas, jo įgaliotas asmuo arba sodininkų bendrijos valdyba, jeigu ji yra sudaryta. Kai nekilnojamojo daikto kadastro duomenys į nekilnojamojo turto kadastrą įrašomi ar pakeičiami mokesčių administravimo tikslais, prašymą įrašyti ar pakeisti kadastro duomenis pateikia mokesčių administratorius.
+2. Prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti pateikia nekilnojamojo daikto savininkas ar patikėjimo teise valdantis nekilnojamąjį daiktą asmuo, išskyrus šio Įstatymo 9 straipsnio 4 dalyje ir Specialiųjų žemės naudojimo sąlygų įstatymo 9 straipsnyje nustatytus atvejus, kai nekilnojamojo turto kadastre įrašyti duomenys Kadastro nuostatuose nustatyta tvarka keičiami atitinkamai šioje dalyje nurodytuose straipsniuose nustatytų institucijų teikimu ar asmenų prašymu. Keičiant nekilnojamojo turto kadastre įrašytus žemės sklypų kadastro duomenis, kai Kadastro nuostatuose nustatyta tvarka įrašomas sodininkų bendrijos, kurioje yra mėgėjų sodo sklypas, pavadinimas ir kodas, prašymą įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti Kadastro nuostatuose nustatyta tvarka gali pateikti sodininkų bendrijos pirmininkas, jo įgaliotas asmuo arba sodininkų bendrijos valdyba, jeigu ji yra sudaryta. Kai nekilnojamojo daikto kadastro duomenys į nekilnojamojo turto kadastrą įrašomi ar pakeičiami mokesčių administravimo tikslais, prašymą įrašyti ar pakeisti kadastro duomenis pateikia mokesčių administratorius.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1427](../../pakeitimai/2014/XII-1427.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20552
 [Nr. XII-1832](../../pakeitimai/2015/XII-1832.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10582
+[Nr. XIII-2183](../../pakeitimai/2019/XIII-2183.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09965
 
 3. Prašymai įrašyti nekilnojamojo daikto kadastro duomenis į nekilnojamojo turto kadastrą ar juos pakeisti pateikiami ir nagrinėjami Kadastro nuostatų nustatyta tvarka.
 
@@ -682,3 +691,8 @@ Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 5, 9, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2172](../../pakeitimai/2015/XII-2172.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20861
 Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 8, 11 ir 17 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2183](../../pakeitimai/2019/XIII-2183.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09965
+Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 4, 6 ir 13 straipsnių pakeitimo įstatymas
