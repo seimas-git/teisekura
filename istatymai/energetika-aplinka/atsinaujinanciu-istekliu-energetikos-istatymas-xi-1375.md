@@ -1421,10 +1421,11 @@ TERITORIJŲ PLANAVIMAS IR STATYBA
 
 7. Ant pastatų statomos ar į pastatus integruojamos saulės šviesos energijos elektrinės, saulės šilumos energijos kolektoriai, iki 30 kW įrengtosios galios vėjo elektrinės, neviršijančios teisės aktuose nustatyto triukšmo lygio, ir šilumos siurbliai įrengiami be statybą leidžiančio dokumento.
 
-8. Vėjo elektrinių statybos vietos teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo klausimus, taikomi apribojimai, iš anksto, teritorijų planavimo metu, derinamos su Lietuvos kariuomene ir kitomis institucijomis įstatymų ir kitų teisės aktų nustatyta tvarka. Vėjo elektrinių statybos vietoms nepritariama, jeigu planuojamų statyti vėjo elektrinių keliamų trukdžių negalima išvengti panaudojant papildomas priemones. Jeigu nustatoma, kad planuojamų statyti vėjo elektrinių keliamų trukdžių galima išvengti panaudojant papildomas priemones, vėjo elektrinių statybos vietos derinamos su sąlyga, kad statyti ar įrengti elektrinę planuojantis asmuo ne vėliau kaip iki statybą leidžiančio dokumento išdavimo derinimo išvadoje nurodytai institucijai pateiks patvirtintą statybos projektą ir su šia institucija pasirašys sutartį dėl kompensacijos, skirtos daliai investicijų ir kitoms išlaidoms, kurios reikalingos nacionalinio saugumo funkcijų vykdymui užtikrinti, atlyginti, sumokėjimo, ir pateiks šios prievolės įvykdymo užtikrinimą. Kompensacijos dydis apskaičiuojamas dauginant leidime plėtoti elektros energijos gamybos pajėgumus iš atsinaujinančių energijos išteklių numatomų įrengti elektrinės pajėgumų dydį (kW) iš 18 eurų už 1 kW. Kompensacijų mokėjimo tvarką nustato Vyriausybė. Kompensacijos naudojamos teisės aktų nustatyta tvarka kaip kitos biudžetinių įstaigų lėšos, kurios nėra gautos kaip valstybės biudžeto asignavimai.
+8. Vėjo elektrinių statybos vietos teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo klausimus, taikomos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme nustatytos specialiosios žemės naudojimo sąlygos, iš anksto, teritorijų planavimo metu, derinamos su Lietuvos kariuomenės vadu ir kitomis institucijomis įstatymų ir kitų teisės aktų nustatyta tvarka. Vėjo elektrinių statybos vietoms nepritariama, jeigu planuojamų statyti vėjo elektrinių keliamų trukdžių negalima išvengti panaudojant papildomas priemones. Jeigu nustatoma, kad planuojamų statyti vėjo elektrinių keliamų trukdžių galima išvengti panaudojant papildomas priemones, vėjo elektrinių statybos vietos derinamos su sąlyga, kad statyti ar įrengti elektrinę planuojantis asmuo ne vėliau kaip iki statybą leidžiančio dokumento išdavimo derinimo išvadoje nurodytai institucijai pateiks patvirtintą statybos projektą ir su šia institucija pasirašys sutartį dėl kompensacijos, skirtos daliai investicijų ir kitoms išlaidoms, kurios reikalingos nacionalinio saugumo funkcijų vykdymui užtikrinti, atlyginti, sumokėjimo, ir pateiks šios prievolės įvykdymo užtikrinimą. Kompensacijos dydis apskaičiuojamas dauginant leidime plėtoti elektros energijos gamybos pajėgumus iš atsinaujinančių energijos išteklių numatomų įrengti elektrinės pajėgumų dydį (kW) iš 18 eurų už 1 kW. Kompensacijų mokėjimo tvarką nustato Vyriausybė. Kompensacijos naudojamos teisės aktų nustatyta tvarka kaip kitos biudžetinių įstaigų lėšos, kurios nėra gautos kaip valstybės biudžeto asignavimai.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1173](../../pakeitimai/2014/XII-1173.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13575
 [Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
+[Nr. XIII-2169](../../pakeitimai/2019/XIII-2169.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09941
 
 9. Statant 1 MW ir mažesnės įrengtosios galios biodujų gamybos įrenginius esamų kitos (fermų) paskirties pastatų žemės sklypuose, pagrindinė žemės naudojimo paskirtis nekeičiama ir šių atsinaujinančių išteklių energetikos objektų statyba nėra numatoma teritorijų planavimo dokumentuose.
 
@@ -1465,7 +1466,9 @@ Straipsnio dalies pakeitimai:
 
 4. Energetikos ministerija organizuoja keitimąsi patirtimi atsinaujinančių energijos išteklių naudojimo srityje tarp valstybės ir savivaldybių institucijų, įstaigų, įmonių, organizacijų, privačių subjektų ir viešai skelbia gerosios praktikos pavyzdžius.
 
-5. Lietuvos kariuomenė Vyriausybės nustatyta tvarka teikia informaciją apie teritorijas, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, taikomi apribojimai vėjo elektrinėms projektuoti ir statyti.
+5. Lietuvos kariuomenė Vyriausybės nustatyta tvarka teikia informaciją apie teritorijas, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, taikomos specialiosios žemės naudojimo sąlygos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2169](../../pakeitimai/2019/XIII-2169.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09941
 
 6. Viešoji įstaiga Lietuvos energetikos agentūra rengia, teikia ir viešai skelbia informaciją apie sistemas ir įrenginius, naudojančius atsinaujinančius energijos išteklius, jų teikiamą naudą, sąnaudas ir šių išteklių vartojimo efektyvumą.
 Straipsnio dalies pakeitimai:
@@ -1926,3 +1929,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2200](../../pakeitimai/2019/XIII-2200.md), 2019-06-06, paskelbta TAR 2019-06-17, i. k. 2019-09723
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 13, 14, 20 ir 20-1 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2169](../../pakeitimai/2019/XIII-2169.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09941
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 49 ir 51 straipsnių pakeitimo įstatymas
