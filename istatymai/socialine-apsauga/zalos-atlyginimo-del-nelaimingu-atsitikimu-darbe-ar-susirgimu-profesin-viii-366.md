@@ -253,17 +253,21 @@ Straipsnio pakeitimai:
 
 1. Jeigu įmonė, įpareigota atlyginti nukentėjusiajam žalą dėl nelaimingo atsitikimo darbe ar susirgimo profesine liga arba kai dėl nelaimingo atsitikimo darbe ar dėl profesinės ligos asmuo miršta, reorganizuojama, reikalavimai atlyginti žalą pereina tos įmonės teisių perėmėjui.
 
-2. Jeigu įmonė, kuri turėjo mokėti nukentėjusiajam šiame įstatyme nustatytą žalos atlyginimą, likviduojama dėl bankroto, žalos atlyginimas mokamas Įmonių bankroto įstatyme nustatyta tvarka. Jeigu įmonė likviduojama ne Įmonių bankroto įstatymo nustatyta tvarka, ji nukentėjusiojo pageidavimu sumoka visą žalos atlyginimą iš karto arba jį kapitalizuoja Civilinio kodekso 508 straipsnyje nustatyta tvarka.
-
+2. Jeigu įmonė, kuri turėjo mokėti nukentėjusiajam šiame įstatyme nustatytą žalos atlyginimą, likviduojama ne Juridinių asmenų nemokumo įstatymo nustatyta tvarka, žalos atlyginimo klausimas sprendžiamas Civilinio kodekso nustatyta tvarka.
 Straipsnio pakeitimai:
 Nr. VIII-1403, 1999 11 11, Žin., 1999, Nr. 102-2918 (1999 12 01)
 [Nr. XI-752](../../pakeitimai/2010/XI-752.md), 2010-04-13, Žin., 2010, Nr. 48-2302 (2010-04-27)
+
+Straipsnio pakeitimai:
+[Nr. XIII-2233](../../pakeitimai/2019/XIII-2233.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10350
 
 18(1) straipsnis. Žalos atlyginimo mokėjimo prievolės perėjimas valstybei
 
 1. Šiame įstatyme nurodyta žalos atlyginimo mokėjimo prievolė pereina valstybei šiais atvejais:
 
-1) kai įmonei iškelta bankroto byla, kai įmonė likviduojama dėl bankroto, taip pat kai įmonė neveikia ir jai netaikoma bankroto procedūra bei dėl lėšų ir turto stokos įmonėje pagal teismo antstolių kontoros dokumentus nėra galimybės išieškoti nukentėjusiems teismo priteistą žalos atlyginimą;
+1) kai įmonei ar fiziniam asmeniui iškelta bankroto byla ar įmonės bankroto procesas vykdomas ne teismo tvarka, taip pat kai įmonė neveikia ir jos bankroto procesas nevykdomas bei dėl lėšų ir turto stokos įmonėje antstolis grąžino nukentėjusiajam vykdomuosius dokumentus arba teismas priima nutartį atsisakyti iškelti nemokaus juridinio asmens bankroto bylą ir pavesti inicijuoti juridinio asmens likvidavimą Juridinių asmenų registro tvarkytojo iniciatyva;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2233](../../pakeitimai/2019/XIII-2233.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10350
 
 2) kai įmonė yra likviduota ir (ar) išregistruota, kai nėra jos teisių ir pareigų perėmėjo, tačiau žalos atlyginimas nebuvo nei išmokėtas, nei kapitalizuotas, nei perduota ši prievolė aukštesniajai organizacijai;
 
@@ -272,6 +276,10 @@ Nr. VIII-1403, 1999 11 11, Žin., 1999, Nr. 102-2918 (1999 12 01)
 4) kai nuolatinis Lietuvos Respublikos gyventojas, turintis teisę gauti žalos atlyginimą tarptautinėje sutartyje nustatyta tvarka iš užsienyje esančios už žalą atsakingos įmonės, jo negauna.
 
 2. Šiame straipsnyje nurodytą žalos atlyginimo mokėjimo prievolės perėjimo valstybei tvarką nustato Vyriausybė. Valstybė, atlyginusi žalą šio straipsnio 1 dalies 1 punkte nustatytais atvejais, turi atgręžtinio reikalavimo teisę į žalos atlyginimo mokėtoją.
+
+3. Nutraukus įmonės ar fizinio asmens bankroto procesą, valstybės perimta žalos atlyginimo mokėjimo prievolė grąžinama įmonei ar fiziniam asmeniui.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2233](../../pakeitimai/2019/XIII-2233.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10350
 
 Įstatymas papildytas straipsniu:
 Nr. VIII-1403, 1999 11 11, Žin., 1999, Nr. 102-2918 (1999 12 01)
@@ -356,7 +364,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                      ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 1.
@@ -442,3 +450,8 @@ Lietuvos Respublikos žalos atlyginimo dėl nelaimingų atsitikimų darbe ar sus
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1723](../../pakeitimai/2018/XIII-1723.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20977
 Lietuvos Respublikos žalos atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga laikinojo įstatymo Nr. VIII-366 12 ir 13 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2233](../../pakeitimai/2019/XIII-2233.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10350
+Lietuvos Respublikos žalos atlyginimo dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga laikinojo įstatymo Nr. VIII-366 18 ir 18-1 straipsnių pakeitimo įstatymas
