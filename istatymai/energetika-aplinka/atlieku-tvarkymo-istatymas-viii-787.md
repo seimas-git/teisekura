@@ -1917,7 +1917,11 @@ Straipsnio numeracijos pakeitimas:
 
 6) tą gaminių ir (ar) pakuočių atliekų kiekį, kuris gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančio dokumento išrašymo metu dar nebuvo sutvarkytas;
 
-7) tą eksportuotą gaminių ir (ar) pakuočių atliekų kiekį, apie kurio išvežimą neinformuota ir (ar) nepateiktas iš gavėjo gautas dokumentas, patvirtinantis išvežtų gaminių ir (ar) pakuočių atliekų panaudojimą, teisės aktų nustatyta tvarka ir terminais.
+7) tą eksportuotą gaminių ir (ar) pakuočių atliekų kiekį, apie kurio išvežimą neinformuota ir (ar) nepateiktas iš gavėjo gautas dokumentas, patvirtinantis išvežtų gaminių ir (ar) pakuočių atliekų panaudojimą, teisės aktų nustatyta tvarka ir terminais;
+
+8) gaminių ir (ar) pakuočių atliekų kiekį, kurio gavimą ir sutvarkymą pagal atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus patvirtinantys dokumentai nepateikti aplinkos apsaugos valstybinę kontrolę atliekančiai institucijai.
+Papildyta straipsnio punktu:
+[Nr. XIII-2246](../../pakeitimai/2019/XIII-2246.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10380
 
 3. Sprendimus dėl gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų pripažinimo negaliojančiais, vadovaudamasi aplinkos ministro nustatyta tvarka, priima Aplinkos ministerijos įgaliota institucija.
 
@@ -1977,7 +1981,9 @@ Straipsnio numeracijos pakeitimas:
 
 1) nebeatitinka (nesilaiko) šiame straipsnyje nustatytų reikalavimų;
 
-2) pateikė klaidingus duomenis ir (ar) dokumentus.
+2) aplinkos apsaugos valstybinę kontrolę atliekančiai institucijai nepateikė dokumentų, patvirtinančių, kad gaminių ir (ar) pakuočių atliekos gautos ir sutvarkytos laikantis atliekų tvarkymą reglamentuojančių teisės aktų reikalavimų, arba pateikė klaidingus duomenis ir (ar) dokumentus.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2246](../../pakeitimai/2019/XIII-2246.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10380
 
 14. Atliekų tvarkytojų sąrašą sudaranti institucija, įspėdama gaminių ir (ar) pakuočių atliekų naudotoją (perdirbėją), gaminių ir (ar) pakuočių atliekų eksportuotoją, gaminių ir (ar) pakuočių atliekų surinkėją ir (ar) atliekų tvarkytoją, apdorojantį surinktas mišrias komunalines atliekas, atskiriant gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, apie galimą jų išbraukimą iš Atliekų tvarkytojų sąrašo nurodo galimo išbraukimo iš Atliekų tvarkytojų sąrašo priežastis ir terminą, per kurį jos turi būti pašalintos.
 
@@ -2308,3 +2314,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1571](../../pakeitimai/2018/XIII-615.md), 2018-10-25, paskelbta TAR 2018-10-29, i. k. 2018-17068
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 2 ir 4 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2246](../../pakeitimai/2019/XIII-2246.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10380
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 34-31 straipsnio pakeitimo įstatymas
