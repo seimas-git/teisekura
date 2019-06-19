@@ -228,6 +228,10 @@ Straipsnio punkto pakeitimai:
 
 3. Seimo Peticijų komisija, išnagrinėjusi peticiją, Seimo statuto nustatyta tvarka teikia Seimui išvadas dėl peticijoje išdėstytų reikalavimų ir siūlymų tenkinimo. Tuo atveju, kai prieinama išvados tenkinti peticijoje išdėstytus reikalavimus ir siūlymus, gali būti parengiamas atitinkamo teisės akto projektas arba siūloma sudaryti komisiją ar darbo grupę teisės akto projektui parengti.
 
+4. Jeigu Seimas, išnagrinėjęs Peticijų komisijos išvadą, nusprendžia nepritarti Peticijų komisijos išvadai atmesti peticijoje pateiktus pasiūlymus, laikoma, kad Seimas nusprendžia tenkinti peticijoje išdėstytus pasiūlymus. Tokiu atveju Seimas paveda atitinkamo teisės akto projektą parengti Seimo komitetui, kurio kompetencijai priklauso nagrinėti klausimus, susijusius su peticijoje išdėstytais pasiūlymais.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2207](../../pakeitimai/2019/XIII-2207.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09825
+
 13 straipsnis. Vyriausybei pateiktų peticijų nagrinėjimas
 
 1. Peticijos, pateiktos Vyriausybei, nagrinėjamos šio įstatymo, Vyriausybės darbo reglamento ir Peticijų komisijos nuostatų nustatyta tvarka.
@@ -304,3 +308,8 @@ Lietuvos Respublikos peticijų įstatymo 9 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-68](../../pakeitimai/2016/XIII-68.md), 2016-12-08, paskelbta TAR 2016-12-20, i. k. 2016-29149
 Lietuvos Respublikos peticijų įstatymo Nr. VIII-1313 10 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2207](../../pakeitimai/2019/XIII-2207.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09825
+Lietuvos Respublikos peticijų įstatymo Nr. VIII-1313 12 straipsnio pakeitimo įstatymas
