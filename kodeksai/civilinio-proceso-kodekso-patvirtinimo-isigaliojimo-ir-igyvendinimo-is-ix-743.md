@@ -1132,7 +1132,12 @@ a) mažos vertės pirkimus, kai ieškinys pareiškiamas iki perkančiosios organ
 
 b) supaprastintus pirkimus (išskyrus mažos vertės pirkimus), kai ieškinys pareiškiamas iki perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – tūkstančio eurų, o kai ieškinys pareiškiamas po perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – dviejų tūkstančių eurų;
 
-c) tarptautinius pirkimus, kai ieškinys pareiškiamas iki perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – trijų tūkstančių eurų, o kai ieškinys pareiškiamas po perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – penkių tūkstančių eurų;
+c) tarptautinius pirkimus, išskyrus tarptautinius pirkimus, skirtus ypatingos valstybinės svarbos projektams įgyvendinti, kai ieškinys pareiškiamas iki perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – trijų tūkstančių eurų, o kai ieškinys pareiškiamas po perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – penkių tūkstančių eurų;
+
+d) tarptautinius pirkimus, skirtus ypatingos valstybinės svarbos projektams įgyvendinti, kai ieškinys pareiškiamas iki perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – dešimt tūkstančių eurų, o kai ieškinys pareiškiamas po perkančiosios organizacijos pranešimo apie jos priimtą sprendimą nustatyti laimėjusį pasiūlymą, – penkiolikos tūkstančių eurų;
+
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2216](../pakeitimai/2019/XIII-2216.md), 2019-06-13, paskelbta TAR 2019-06-19, i. k. 2019-09858
 
 5) bylose, kuriose ginčijami sprendimai, priimti suteikiant:
 
@@ -11314,3 +11319,8 @@ Dėl Lietuvos Respublikos civilinio proceso kodekso 306 straipsnio 3 dalies atit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2037](../pakeitimai/2019/XIII-2037.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06549
 Lietuvos Respublikos civilinio proceso kodekso 336, 580, 581 ir 582 straipsnių pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2216](../pakeitimai/2019/XIII-2216.md), 2019-06-13, paskelbta TAR 2019-06-19, i. k. 2019-09858
+Lietuvos Respublikos civilinio proceso kodekso 80 straipsnio pakeitimo įstatymas
