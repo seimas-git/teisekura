@@ -177,6 +177,10 @@ Straipsnio punkto pakeitimai:
 
 3) pagal kompetenciją atlieka kituose įstatymuose ir teisės aktuose nustatytas funkcijas.
 
+7. Šio straipsnio 2 dalies 5 punkte nustatytos Restauravimo taryba, Kilnojamųjų kultūros vertybių restauratorių atestavimo komisija, Kilnojamųjų kultūros vertybių išvežimo taryba ir Kilnojamųjų kultūros vertybių vertinimo komisija atlieka joms jų nuostatuose priskirtas funkcijas kultūros vertybių apsaugos srityje, o jų narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1755](../../pakeitimai/2018/XIII-1755.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20736
+
 Straipsnio pakeitimai:
 [Nr. XI-780](../../pakeitimai/2010/XI-780.md), 2010-04-27, Žin., 2010, Nr. 54-2643 (2010-05-11)
 [Nr. XI-1977](../../pakeitimai/2012/XI-1977.md), 2012-04-19, Žin., 2012, Nr. 53-2638 (2012-05-08)
@@ -585,3 +589,8 @@ Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2726](../../pakeitimai/2016/XII-2618.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26896
 Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-1179 2, 11, 13, 14, 16, 17, 18 straipsnių ir priedo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1755](../../pakeitimai/2018/XIII-1755.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20736
+Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-1179 4 straipsnio pakeitimo įstatymas
