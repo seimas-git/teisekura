@@ -2185,11 +2185,16 @@ Straipsnio pakeitimai:
 
 1. Mokestinis laikotarpis yra kalendorinis mėnuo, jeigu šiame straipsnyje ar šio Įstatymo XII skyriaus penktajame skirsnyje nenustatyta kitaip.
 
-2. Jeigu visos PVM mokėtojo pajamos iš ekonominės veiklos per praėjusius kalendorinius metus neviršijo 60 000 eurų, toks PVM mokėtojas turi teisę pateikti mokesčio administratoriui prašymą mokestiniu laikotarpiu laikyti kalendorinį pusmetį. Kreiptis į mokesčio administratorių su prašymu mokestiniu laikotarpiu laikyti kalendorinį pusmetį turi teisę ir naujai įsteigti PVM mokėtojai, kurie numato, kad einamaisiais kalendoriniais metais jų pajamos iš ekonominės veiklos neviršys šioje dalyje nurodyto dydžio.
+2. Jeigu visos PVM mokėtojo, išskyrus fizinį asmenį, pajamos iš ekonominės veiklos per praėjusius kalendorinius metus neviršijo 300 000 eurų, toks PVM mokėtojas turi teisę pateikti mokesčio administratoriui prašymą mokestiniu laikotarpiu laikyti kalendorinį ketvirtį. Kreiptis į mokesčio administratorių su prašymu mokestiniu laikotarpiu laikyti kalendorinį ketvirtį turi teisę ir naujai įsteigti PVM mokėtojai, kurie numato, kad einamaisiais kalendoriniais metais jų pajamos iš ekonominės veiklos neviršys šioje dalyje nurodyto dydžio.
+TAR pastaba. PVM mokėtojui, išskyrus fizinį asmenį, kurio mokestinis laikotarpis iki įstatymo Nr. XIII-1708 įsigaliojimo (2019-07-01) pagal Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo 84 straipsnio 2 dalį buvo kalendorinis pusmetis, po šio įstatymo įsigaliojimo dienos taikomas kalendorinio ketvirčio mokestinis laikotarpis. Jeigu nuo šio įstatymo įsigaliojimo toks PVM mokėtojas pageidauja taikyti kalendorinio mėnesio mokestinį laikotarpį, jis iki 2019 m. liepos 31 d. turi kreiptis į mokesčio administratorių su atitinkamu prašymu.
+PVM mokėtojas, išskyrus fizinį asmenį, kurio mokestinis laikotarpis iki šio įstatymo įsigaliojimo buvo kalendorinis mėnuo, pradedant 2019 m. birželio 1 d. gali kreiptis į mokesčio administratorių su prašymu mokestiniu laikotarpiu laikyti kalendorinį ketvirtį.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1122](../../pakeitimai/2014/XII-1122.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13630
+[Nr. XIII-1708](../../pakeitimai/2018/XIII-1708.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20966
 
-3. Jeigu mokestiniu laikotarpiu pasirenkamas kalendorinis pusmetis, mokestinis laikotarpis PVM mokėtojo prašymu gali būti pakeistas ne anksčiau kaip kalendoriniam pusmečiui pasibaigus.
+3. Jeigu mokestiniu laikotarpiu pasirenkamas kalendorinis ketvirtis, mokestinis laikotarpis PVM mokėtojo prašymu gali būti pakeistas ne anksčiau kaip kalendoriniam ketvirčiui pasibaigus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1708](../../pakeitimai/2018/XIII-1708.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20966
 
 4. Fizinio asmens PVM mokėtojo mokestinis laikotarpis yra kalendorinis pusmetis, jeigu fizinis asmuo nesikreipia į vietos mokesčio administratorių su prašymu mokestiniu laikotarpiu laikyti kalendorinį mėnesį. Mokestinis laikotarpis gali būti pakeistas į kalendorinį mėnesį nuo kito (po prašymo pateikimo) kalendorinio pusmečio pradžios. Jeigu mokestiniu laikotarpiu fizinis asmuo pasirenka kalendorinį mėnesį, jis gali kreiptis su prašymu mokestiniu laikotarpiu vėl laikyti kalendorinį pusmetį, tačiau mokestinis laikotarpis gali būti taip pakeistas ne anksčiau kaip nuo kito (po prašymo pateikimo) kalendorinio pusmečio pradžios.
 
@@ -2211,6 +2216,10 @@ Straipsnio pakeitimai:
 85 straipsnis. Mokestinio laikotarpio PVM deklaracijos pateikimo terminas
 
 1. Jeigu mokestinis laikotarpis yra kalendorinis mėnuo, mokestinio laikotarpio PVM deklaracija turi būti pateikta ne vėliau kaip iki kito mėnesio 25 dienos.
+
+11. Jeigu mokestinis laikotarpis yra kalendorinis ketvirtis, PVM deklaracija pateikiama ne vėliau kaip iki kito ketvirčio pirmo mėnesio 25 dienos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1708](../../pakeitimai/2018/XIII-1708.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20966
 
 2. Jeigu mokestinis laikotarpis yra kalendorinis pusmetis, PVM deklaracija pateikiama ne vėliau kaip iki kito pusmečio pirmo mėnesio 25 dienos.
 
@@ -3555,3 +3564,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 123 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1707](../../pakeitimai/2018/XIII-1332.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20947
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1708](../../pakeitimai/2018/XIII-1708.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20966
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 84 ir 85 straipsnių pakeitimo įstatymas
