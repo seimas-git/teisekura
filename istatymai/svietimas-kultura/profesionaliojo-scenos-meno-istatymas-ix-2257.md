@@ -94,7 +94,9 @@ PROFESIONALIOJO SCENOS MENO VALSTYBINIS VALDYMAS
 
 4 straipsnis. Profesionaliojo scenos meno įstaigų taryba
 
-1. Prie Kultūros ministerijos sudaroma kolegiali, patariamojo balso teisę turinti Profesionaliojo scenos meno įstaigų taryba. Ši taryba atlieka eksperto ir konsultanto funkcijas sprendžiant Lietuvos profesionaliojo scenos meno įstaigų politikos formavimo ir įgyvendinimo klausimus. Profesionaliojo scenos meno įstaigų taryba sudaroma iš Lietuvos meno kūrėjų organizacijų asociacijai priklausančių profesionaliojo scenos meno srityje veikiančių asociacijų, viešųjų įstaigų ir Lietuvos meno kūrėjų organizacijų asociacijai nepriklausančių profesionaliojo scenos meno srityje veikiančių asociacijų atstovų. Lietuvos Respublikos kultūros ministras (toliau – kultūros ministras) tvirtina Profesionaliojo scenos meno įstaigų tarybos nuostatus ir šios tarybos personalinę sudėtį.
+1. Prie Kultūros ministerijos sudaroma kolegiali, patariamojo balso teisę turinti Profesionaliojo scenos meno įstaigų taryba. Ši taryba atlieka eksperto ir konsultanto funkcijas sprendžiant Lietuvos profesionaliojo scenos meno įstaigų politikos formavimo ir įgyvendinimo klausimus. Profesionaliojo scenos meno įstaigų taryba sudaroma iš Lietuvos meno kūrėjų organizacijų asociacijai priklausančių profesionaliojo scenos meno srityje veikiančių asociacijų, viešųjų įstaigų ir Lietuvos meno kūrėjų organizacijų asociacijai nepriklausančių profesionaliojo scenos meno srityje veikiančių asociacijų atstovų. Lietuvos Respublikos kultūros ministras (toliau – kultūros ministras) tvirtina Profesionaliojo scenos meno įstaigų tarybos nuostatus ir šios tarybos personalinę sudėtį. Profesionaliojo scenos meno įstaigų tarybos narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1751](../../pakeitimai/2018/XIII-1751.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20730
 
 2. Profesionaliojo scenos meno įstaigų taryba teikia išvadas ir pasiūlymus dėl:
 
@@ -557,3 +559,8 @@ Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 15 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1841](../../pakeitimai/2018/XIII-1841.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21869
 Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 2 ir 9 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1751](../../pakeitimai/2018/XIII-1751.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20730
+Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 4 straipsnio pakeitimo įstatymas
