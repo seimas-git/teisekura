@@ -292,7 +292,13 @@ Straipsnio punkto pakeitimai:
 
 27) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas, vykdo kultūros ministro įsakymus.
 
-11. Kad valstybinis valdymas būtų racionalus ir būtų galima rengti nekilnojamojo kultūros paveldo paveldotvarkos ir kitas apsaugos programas, kultūros ministro patvirtinta tvarka vykdoma stebėsena.
+11. Šio straipsnio 6 dalyje nurodytos Nekilnojamojo kultūros paveldo apsaugos specialistų (tyrėjų, projektuotojų, paveldosaugos ekspertų) atestavimo komisija ir Nekilnojamojo kultūros paveldo apsaugos ekspertų komisija atlieka joms jų nuostatuose priskirtas funkcijas, o jų narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-1757](../../pakeitimai/2018/XIII-1757.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20738
+
+12. Kad valstybinis valdymas būtų racionalus ir būtų galima rengti nekilnojamojo kultūros paveldo paveldotvarkos ir kitas apsaugos programas, kultūros ministro patvirtinta tvarka vykdoma stebėsena.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-1757](../../pakeitimai/2018/XIII-1757.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20738
 
 Straipsnio pakeitimai:
 [Nr. X-1267](../../pakeitimai/2007/X-1267.md), 2007-07-04, Žin., 2007, Nr. 81-3325 (2007-07-21)
@@ -367,7 +373,9 @@ NEKILNOJAMOJO KULTŪROS PAVELDO APSKAITA IR KULTŪROS PAVELDO OBJEKTO SKELBIMAS 
 Straipsnio dalies pakeitimai:
 [Nr. XII-2574](../../pakeitimai/2016/XII-2574.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20301
 
-6. Nekilnojamųjų kultūros vertybių vertinimo atrankos ir reikšmingumo lygmens nustatymo kriterijus, šių vertybių atskleidimui reikalingų tyrimų duomenų apimtį ir vertinimo tarybų pavyzdinius nuostatus tvirtina kultūros ministras.
+6. Nekilnojamųjų kultūros vertybių vertinimo atrankos ir reikšmingumo lygmens nustatymo kriterijus, šių vertybių atskleidimui reikalingų tyrimų duomenų apimtį ir vertinimo tarybų pavyzdinius nuostatus tvirtina kultūros ministras. Vertinimo tarybų narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1757](../../pakeitimai/2018/XIII-1757.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20738
 
 7. Kultūros vertybių registras steigiamas, tvarkomas, naudojamas ir reorganizuojamas šio įstatymo, Valstybės informacinių išteklių valdymo įstatymo, Kilnojamųjų kultūros vertybių apsaugos įstatymo ir kitų teisės aktų nustatyta tvarka.
 
@@ -1239,3 +1247,8 @@ Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-73
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2096](../../pakeitimai/2019/XIII-2096.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07053
 Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 11, 21 ir 22 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1757](../../pakeitimai/2018/XIII-1757.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20738
+Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 5 ir 8 straipsnių pakeitimo įstatymas
