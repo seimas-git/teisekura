@@ -298,9 +298,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
 
-10. Draudžiama lošti asmenims, kuriems nėra sukakę 18 metų. Lošimus, organizuojamus lošimo namuose (kazino), įskaitant ir šiuos lošimus, organizuojamus nuotoliniu būdu, gali lošti asmenys, kuriems yra sukakę 21 metai. Jaunesnius kaip 21 metų asmenis draudžiama įleisti į lošimo namus (kazino). Draudžiama įleisti į lošimo namus (kazino) asmenis, turinčius ginklų, išskyrus asmenis, saugančius lošimo namus (kazino), ir pareigūnus, įstatymų nustatyta tvarka vykdančius tarnybines funkcijas. Šių reikalavimų laikymąsi privalo užtikrinti lošimų organizatorius.
+10. Draudžiama į lošimo automatų ir bingo salonus, lažybų ir totalizatorių punktus įleisti jaunesnius kaip 18 metų asmenis, taip pat asmenis, nepateikusius asmens tapatybę patvirtinančio dokumento, ir leisti jaunesniems kaip 18 metų asmenims dalyvauti nuotoliniuose lošimuose. Lošimus, organizuojamus lošimo namuose (kazino), įskaitant šiuos lošimus, organizuojamus ir nuotoliniu būdu, gali lošti asmenys, kuriems yra sukakę 21 metai. Draudžiama jaunesnius kaip 21 metų asmenis įleisti į lošimo namus (kazino). Draudžiama įleisti į lošimo namus (kazino) asmenis, turinčius ginklų, išskyrus asmenis, saugančius lošimo namus (kazino), ir pareigūnus, įstatymų nustatyta tvarka vykdančius tarnybines funkcijas. Šioje dalyje nustatytų reikalavimų laikymąsi privalo užtikrinti lošimų organizatorius.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
+[Nr. XIII-2147](../../pakeitimai/2019/XIII-2147.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09400
 
 101. Lošimų organizatorius, nustatęs, kad jis teikia paslaugas asmeniui, kuriam draudžiama lošti, arba kad tam asmeniui draudžiama būti lošimo vietoje, privalo nedelsdamas nutraukti paslaugos teikimą asmeniui ir pašalinti jį iš lošimo vietos, o nustatęs, kad asmuo, kuriam draudžiama lošti, dalyvauja nuotoliniame lošime, – nedelsdamas nutraukti nuotolinio lošimo paslaugos teikimą tokiam asmeniui ir pranešti Priežiūros tarnybai.
 Papildyta straipsnio dalimi:
@@ -568,10 +569,11 @@ Straipsnio pakeitimai:
 
 20 straipsnis. Lošėjų tapatybės nustatymas
 
-1. Azartinius lošimus organizuojančios bendrovės privalo patikrinti kliento, įeinančio į lošimo automatų ir bingo salonus, lažybų bei totalizatoriaus punktus, tapatybę, jeigu kyla abejonių, kad asmuo yra jaunesnis negu 18 metų.
+1. Azartinius lošimus organizuojančios bendrovės privalo patikrinti klientų, įeinančių į lošimo automatų ir bingo salonus, lažybų bei totalizatoriaus punktus, tapatybę.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1166](../../pakeitimai/2014/XII-1166.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13586
 [Nr. XIII-575](../../pakeitimai/2017/XIII-575.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12076
+[Nr. XIII-2147](../../pakeitimai/2019/XIII-2147.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09400
 
 2. Laimėjusio asmens reikalavimu lošimų organizatorius privalo jam išduoti Valstybinės mokesčių inspekcijos nustatytos formos pažymą, pagrindžiančią turto deklaravimą.
 
@@ -1234,3 +1236,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 20 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1886](../../pakeitimai/2018/XIII-1886.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00021
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 1, 2, 10, 26, 28, 29 straipsnių pakeitimo ir Įstatymo papildymo trečiuoju-1 skirsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2147](../../pakeitimai/2019/XIII-2147.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09400
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10 ir 20 straipsnių pakeitimo įstatymas
