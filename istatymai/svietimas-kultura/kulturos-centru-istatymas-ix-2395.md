@@ -297,7 +297,9 @@ Savivaldybės taryba:
 
 2. Kultūros centrų tarybą sudaro 11 narių. 8 narius skiria ir atšaukia Lietuvos kultūros centrų asociacija, 3 – Kultūros ministerija.
 
-3. Tarybos sudėtį 2 metų laikotarpiui, jos nuostatus, apmokėjimo už teikiamas paslaugas tvarką tvirtina Kultūros ministerija.
+3. Kultūros centrų tarybos sudėtį 2 metų laikotarpiui, jos nuostatus tvirtina kultūros ministras. Kultūros centrų tarybos narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1748](../../pakeitimai/2018/XIII-1748.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20721
 
 ŠEŠTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -324,7 +326,7 @@ Kultūros ministerija iki šio įstatymo įsigaliojimo dienos parengia ir patvir
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -337,3 +339,8 @@ Lietuvos Respublikos kultūros centrų įstatymo 4, 8, 11 ir 13 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1417](../../pakeitimai/2018/XIII-1417.md), 2018-06-30, paskelbta TAR 2018-07-04, i. k. 2018-11328
 Lietuvos Respublikos kultūros centrų įstatymo Nr. IX-2395 9 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1748](../../pakeitimai/2018/XIII-1748.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20721
+Lietuvos Respublikos kultūros centrų įstatymo Nr. IX-2395 15 straipsnio pakeitimo įstatymas
