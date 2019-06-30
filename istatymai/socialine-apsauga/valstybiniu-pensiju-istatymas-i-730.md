@@ -63,9 +63,10 @@ Asmeniui, turinčiam teisę gauti valstybinę našlių pensiją už mirusį vals
 Straipsnio dalies pakeitimai:
 [Nr. XII-2514](../../pakeitimai/2016/XII-2514.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20671
 
-Kiekvienos šio įstatymo 1 straipsnio 1 dalies 1–4 punktuose nustatytos valstybinės pensijos dydis bei šios pensijos dydžio ir tam pačiam asmeniui paskirtų pagal šio straipsnio 1 dalį valstybinių pensijų ir socialinio draudimo pensijų bendra suma vienam asmeniui negali viršyti užpraeito ketvirčio prieš tą mėnesį, už kurį mokama valstybinė pensija, Lietuvos statistikos departamento paskelbto šalies ūkio vidutinio mėnesinio darbo užmokesčio 1,5 dydžio. Pensijos dydžio ribojimą taiko valstybinę pensiją mokanti institucija.
+Kiekvienos šio įstatymo 1 straipsnio 1 dalies 1–4 punktuose nustatytos valstybinės pensijos dydis (pareigūnų ir karių valstybinių pensijų – kartu su mokamu priedu už tarnybą) bei šios pensijos dydžio (pareigūnų ir karių valstybinių pensijų – kartu su mokamu priedu už tarnybą) ir tam pačiam asmeniui paskirtų pagal šio straipsnio 1 dalį valstybinių pensijų ir socialinio draudimo pensijų bendra suma vienam asmeniui negali viršyti užpraeito ketvirčio prieš tą mėnesį, už kurį mokama valstybinė pensija, Lietuvos statistikos departamento paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) 1,1637 dydžio. Pensijos dydžio ribojimą taiko valstybinę pensiją mokanti institucija.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2514](../../pakeitimai/2016/XII-2514.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20671
+[Nr. XIII-1351](../../pakeitimai/2018/XIII-1351.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11453
 
 Susidarius valstybinės pensijos, kurios skyrimas ir (ar) mokėjimas siejamas su asmens draudžiamosiomis pajamomis, kaip jos apibrėžtos Lietuvos Respublikos valstybinio socialinio draudimo įstatyme, permokai dėl to, kad valstybinės pensijos gavėjas turėjo draudžiamųjų pajamų už tą laikotarpį, per kurį jam buvo paskirta ir mokėta pensija, permoka valstybinę pensiją mokančios institucijos vadovo sprendimu išieškoma iš valstybinės pensijos gavėjo ne ginčo tvarka.
 
