@@ -258,9 +258,14 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-649](../../pakeitimai/2018/XIII-649.md), 2017-09-28, paskelbta TAR 2017-10-10, i. k. 2017-16086
 
-45) kitos funkcijos, nepriskirtos valstybės institucijoms.
+45) Šeimos kortelės programos įgyvendinimo priemonių organizavimas ir koordinavimas savivaldybės teritorijoje;
+Papildyta straipsnio punktu:
+[Nr. XIII-1407](../../pakeitimai/2018/XIII-1407.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11731
+
+46) kitos funkcijos, nepriskirtos valstybės institucijoms.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-649](../../pakeitimai/2018/XIII-649.md), 2017-09-28, paskelbta TAR 2017-10-10, i. k. 2017-16086
+[Nr. XIII-1407](../../pakeitimai/2018/XIII-1407.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11731
 
 Straipsnio pakeitimai:
 [Nr. XI-682](../../pakeitimai/2010/XI-682.md), 2010-02-11, Žin., 2010, Nr. 25-1177 (2010-03-02)
@@ -2843,3 +2848,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 12, 14, 16, 20, 27
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1965](../../pakeitimai/2019/XIII-1965.md), 2019-02-14, paskelbta TAR 2019-02-20, i. k. 2019-02745
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 9, 13, 14, 15, 16 ir 19 straipsnių pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-1407](../../pakeitimai/2018/XIII-1407.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11731
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 straipsnio pakeitimo įstatymas
