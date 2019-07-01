@@ -388,7 +388,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 2. Sprendimą dėl viešojo sektoriaus subjektų, kurių apskaita tvarkoma centralizuotai, ir dėl biudžetinės (biudžetinių) įstaigos (įstaigų), kuri (kurios) centralizuotai tvarko viešojo sektoriaus subjektų apskaitą, gali priimti:
 
-1) dėl Vyriausybės kanceliarijos, ministerijų, Vyriausybės įstaigų, Vyriausybės atstovų tarnybų, atitinkamo ministro valdymo sritims priskirtų įstaigų prie ministerijos ir šių subjektų kontroliuojamų viešojo sektoriaus subjektų – Vyriausybė;
+1) dėl Vyriausybės kanceliarijos, ministerijų, Vyriausybės įstaigų, Vyriausybės atstovų įstaigos, atitinkamo ministro valdymo sritims priskirtų įstaigų prie ministerijos ir šių subjektų kontroliuojamų viešojo sektoriaus subjektų – Vyriausybė;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2238](../../pakeitimai/2019/XIII-2238.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10360
 
 2) dėl savivaldybių kontroliuojamų viešojo sektoriaus subjektų – savivaldybių tarybos;
 
@@ -915,3 +917,8 @@ Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 3 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2056](../../pakeitimai/2019/XIII-2056.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06692
 Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 papildymo 26 straipsniu įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2238](../../pakeitimai/2019/XIII-2238.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10360
+Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 10-3 straipsnio pakeitimo įstatymas
