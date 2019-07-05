@@ -4666,9 +4666,13 @@ Straipsnio punkto pakeitimai:
 
 5) paskiria areštą arba laisvės atėmimo bausmę, kurių trukmė neviršija atbūto suėmimo laiko;
 
-6) paskiria areštą, atliekamą poilsio dienomis;
+6) Neteko galios nuo 2019-07-06
+Straipsnio punkto naikinimas:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
-7) atideda nuosprendžio ar bausmės vykdymą.
+7) atideda nuosprendžio ar visos bausmės vykdymą.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 2. Suimtą kaltinamąjį teismas nedelsdamas paleidžia iš suėmimo teismo posėdžių salėje taip pat tuo atveju, kai priimama nutartis nutraukti baudžiamąją bylą.
 
@@ -5181,15 +5185,23 @@ Straipsnio dalies pakeitimai:
 
 4. Šio straipsnio 1 ir 2 dalyse numatytais atvejais nuosprendis pateikiamas vykdyti:
 
-1) dėl viešųjų darbų bausmės – probacijos tarnyboms;
+1) dėl viešųjų darbų bausmės – probacijos tarnybai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 2) dėl baudos priverstinio išieškojimo – antstoliams;
 
-3) dėl laisvės apribojimo bausmės – probacijos tarnyboms;
+3) dėl laisvės apribojimo bausmės – probacijos tarnybai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
-4) dėl poilsio dienomis atliekamo arešto bausmės – areštinėms pagal Kalėjimų departamento prie Lietuvos Respublikos teisingumo ministerijos nustatytą tvarką;
+4) dėl arešto bausmės – laisvės atėmimo vietai, kurioje laikomas nuteistasis arba kurioje jis turės atlikti bausmę, jeigu nuteistajam iki nuosprendžio įsiteisėjimo nebuvo paskirta kardomoji priemonė – suėmimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
-5) dėl arešto, terminuoto laisvės atėmimo ir laisvės atėmimo iki gyvos galvos bausmių – laisvės atėmimo vietai, kurioje laikomas nuteistasis, arba policijos įstaigai, kurios teritorijoje yra nuteistojo gyvenamoji vieta, jeigu nuteistajam iki nuosprendžio įsiteisėjimo nebuvo paskirta kardomoji priemonė – suėmimas;
+5) dėl terminuoto laisvės atėmimo ir laisvės atėmimo iki gyvos galvos bausmių – laisvės atėmimo vietai, kurioje laikomas nuteistasis, arba policijos įstaigai, kurios teritorijoje yra nuteistojo gyvenamoji vieta, jeigu nuteistajam iki nuosprendžio įsiteisėjimo nebuvo paskirta kardomoji priemonė – suėmimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 6) dėl baudžiamojo poveikio priemonės – uždraudimo naudotis specialia teise – probacijos tarnybai ir institucijai, suteikusiai tą specialią teisę;
 
@@ -5199,11 +5211,15 @@ Straipsnio dalies pakeitimai:
 
 9) dėl baudžiamojo poveikio priemonės – įmokos į Nukentėjusiųjų nuo nusikaltimų asmenų fondą – Nukentėjusiųjų nuo nusikaltimų asmenų fondo administratoriui;
 
-10) dėl kitų baudžiamojo poveikio priemonių – probacijos tarnyboms;
+10) dėl kitų baudžiamojo poveikio priemonių – probacijos tarnybai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 11) dėl auklėjamojo poveikio priemonės – atidavimo į specialią auklėjimo įstaigą taikymo nepilnamečiams – specialios auklėjimo įstaigos administracijai;
 
-12) dėl kitų auklėjamojo poveikio priemonių (išskyrus įspėjimą) taikymo nepilnamečiams – probacijos tarnyboms;
+12) dėl kitų auklėjamojo poveikio priemonių (išskyrus įspėjimą) taikymo nepilnamečiams – probacijos tarnybai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 13) nuosprendis, kuriuo atidedamas paskirtos bausmės vykdymas, – probacijos tarnyboms;
 
@@ -5319,11 +5335,10 @@ Straipsnio pakeitimai:
 
 354 straipsnis. Nuosprendžio, kuriuo paskirtas areštas, vykdymas
 
-1. Nuosprendį paskelbęs teismas tuoj pat išaiškina nuteistajam paskirtos arešto bausmės atlikimo tvarką, sąlygas bei jo teises ir pareigas.
+Nuosprendį paskelbęs teismas tuoj pat išaiškina nuteistajam paskirtos arešto bausmės atlikimo tvarką, sąlygas bei jo teises ir pareigas.
 
-2. Teismas arešto atlikimo tvarką gali keisti Lietuvos Respublikos baudžiamojo kodekso 49 straipsnyje numatytais atvejais.
-
-3. Arešto atlikimo tvarka pakeičiama šio Kodekso 362 straipsnyje nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 355 straipsnis. Nuosprendžio, kuriuo paskirtas terminuotas laisvės atėmimas, vykdymas
 
@@ -5339,7 +5354,9 @@ Nuosprendį paskelbęs teismas tuoj pat išaiškina nuteistajam paskirtos laisv�
 
 2. Nuosprendį paskelbęs teismas apie viešųjų teisių nuteistajam atėmimą po nuosprendžio įsiteisėjimo paskelbia specialiame interneto tinklalapyje.
 
-3. Jeigu uždraudimas naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimas, arba viešųjų teisių atėmimas paskirtas kartu su laisvės atėmimo arba arešto bausme, šios baudžiamojo poveikio priemonės pradedamos vykdyti, kai nuteistasis atliko bausmę arba lygtinai paleidžiamas iš pataisos įstaigos. Pataisos įstaigos arba areštinės administracija ne vėliau kaip per tris darbo dienas išsiunčia pranešimą apie nuteistojo paleidimą iš pataisos įstaigos arba areštinės uždraudimą naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimą, arba viešųjų teisių atėmimą vykdančiai institucijai pagal nuteistojo gyvenamąją vietą.
+3. Jeigu uždraudimas naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimas, arba viešųjų teisių atėmimas paskirtas kartu su laisvės atėmimo arba arešto bausme, šios baudžiamojo poveikio priemonės pradedamos vykdyti, kai nuteistasis atliko bausmę arba lygtinai paleidžiamas iš pataisos įstaigos. Pataisos įstaigos administracija ne vėliau kaip per tris darbo dienas išsiunčia pranešimą apie nuteistojo paleidimą iš pataisos įstaigos uždraudimą naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimą, arba viešųjų teisių atėmimą vykdančiai institucijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 4. Jeigu panaikinamas bausmės vykdymo atidėjimas arba lygtinis paleidimas iš pataisos įstaigos ir nuteistasis pasiunčiamas į pataisos įstaigą, baudžiamojo poveikio priemonių – uždraudimo naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimo, arba viešųjų teisių atėmimo – vykdymas sustabdomas iki šio straipsnio 3 dalyje nustatytų pagrindų vykdyti šias baudžiamojo poveikio priemones atsiradimo.
 
@@ -7496,3 +7513,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 120, 121 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2006](../pakeitimai/2019/XIII-2006.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05332
 Lietuvos Respublikos baudžiamojo proceso kodekso papildymo 360-1 straipsniu įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
+Lietuvos Respublikos baudžiamojo proceso kodekso 309, 339, 342, 353, 354, 357, 358, 360, 361, 362 ir 364 straipsnių pakeitimo įstatymas
