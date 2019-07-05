@@ -1613,6 +1613,23 @@ užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims n
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo dviejų tūkstančių septynių šimtų iki šešių tūkstančių eurų.
 
+1191 straipsnis. Akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, atlygio politikos projekto ir (ar) atlygio ataskaitos projekto neparengimas ir (ar) nepaskelbimas
+
+1. Akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, atlygio politikos ir (ar) atlygio ataskaitos nepaskelbimas viešai akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, interneto svetainėje
+užtraukia baudą akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, vadovui nuo dviejų šimtų iki vieno tūkstančio eurų.
+
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo penkių šimtų iki vieno tūkstančio penkių šimtų eurų.
+
+3. Akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, atlygio politikos projekto ir (ar) atlygio ataskaitos projekto neparengimas
+užtraukia baudą akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, vadovui nuo keturių šimtų aštuoniasdešimt iki trijų tūkstančių eurų.
+
+4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo dviejų tūkstančių septynių šimtų iki šešių tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XIII-2251](../pakeitimai/2019/XIII-2251.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11170
+
 120 straipsnis. Kreditorių teisių pažeidimas
 
 1. Kreditorių teisių pažeidimas (kreditorių reikalavimų tenkinimo eilės ir tvarkos pažeidimas, pareiškimo dėl bankroto bylos iškėlimo nepateikimas ar pavėluotas pateikimas teismui, kreditorių susirinkimų nesušaukimas įstatymuose numatytais atvejais)
@@ -8924,9 +8941,10 @@ Straipsnio dalies pakeitimai:
 
 3. Administracinio nusižengimo tyrimą atlikti privalo tos pačios institucijos, kuri užfiksavo šio administracinio nusižengimo požymių turinčią veiką arba kurioje buvo gautas pranešimas, aktas ar kitoks dokumentas, kuriuo užfiksuotas administracinio nusižengimo požymius turinčios veikos padarymas, pareigūnai, jei jos pareigūnams šio kodekso 589 straipsnyje suteikta teisė atlikti administracinio nusižengimo tyrimą.
 
-4. Administracinių nusižengimų teisena dėl šio kodekso 119, 120, 204 straipsniuose nurodytų administracinių nusižengimų pradedama atitinkamai pagal akcininko, žemės ūkio bendrovės, kooperatinės bendrovės (kooperatyvo) nario ar kreditoriaus pareiškimą, kuriame turi būti išvardyti asmenys, traukiami administracinėn atsakomybėn už akcininkų, žemės ūkio bendrovių, kooperatinių bendrovių (kooperatyvų) narių ar kreditorių teisių pažeidimus. Administracinio nusižengimo byla dėl šio kodekso 547 straipsnyje numatytų pažeidimų pradedama pagal visuomenės informavimo priemonės atstovo ar žurnalisto pareiškimą. Šioje dalyje numatytais atvejais administracinio nusižengimo tyrimas neatliekamas, protokolas nesurašomas, o pareiškimas siunčiamas teismui bylai nagrinėti. Kai teismas yra sudarytas iš teismo rūmų, pareiškimas gali būti siunčiamas bet kuriems to teismo rūmams.
+4. Administracinių nusižengimų teisena dėl šio kodekso 119, 120, 204 straipsniuose nurodytų administracinių nusižengimų pradedama atitinkamai pagal akcininko, žemės ūkio bendrovės, kooperatinės bendrovės (kooperatyvo) nario ar kreditoriaus pareiškimą, kuriame turi būti išvardyti asmenys, traukiami administracinėn atsakomybėn už akcininkų, žemės ūkio bendrovių, kooperatinių bendrovių (kooperatyvų) narių ar kreditorių teisių pažeidimus. Administracinio nusižengimo teisena dėl šio kodekso 1191 straipsnyje numatytų administracinių nusižengimų pradedama pagal akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, akcininko, valdybos, stebėtojų tarybos ar atskirų valdybos ar stebėtojų tarybos narių pareiškimą. Administracinio nusižengimo byla dėl šio kodekso 547 straipsnyje numatytų administracinių nusižengimų pradedama pagal visuomenės informavimo priemonės atstovo ar žurnalisto pareiškimą. Šioje dalyje numatytais atvejais administracinio nusižengimo tyrimas neatliekamas, protokolas nesurašomas, o pareiškimas siunčiamas teismui bylai nagrinėti. Kai teismas yra sudarytas iš teismo rūmų, pareiškimas gali būti siunčiamas bet kuriems to teismo rūmams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2482](../pakeitimai/2016/XII-2482.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17980
+[Nr. XIII-2251](../pakeitimai/2019/XIII-2251.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11170
 
 591 straipsnis. Aplinkybės, dėl kurių administracinių nusižengimų teisena negalima
 
@@ -9319,7 +9337,9 @@ ADMINISTRACINIŲ NUSIŽENGIMŲ BYLŲ PRISKIRTINUMAS
 
 2) šio kodekso 224 straipsnio 1 dalyje, 322, 400, 505, 506, 507, 508 straipsniuose, 556 straipsnio 3 dalyje numatytų administracinių nusižengimų bylas, kai asmuo traukiamas administracinėn atsakomybėn už pareigūnų teisėtų reikalavimų nevykdymą, kliudymą jiems atlikti pareigas, jų garbės ir orumo įžeidimą ar už panašius nusižengimus, kai šie nusižengimai buvo padaryti tos pačios institucijos pareigūnams, kurie surašė administracinio nusižengimo protokolą;
 
-3) šio kodekso 119, 120, 204, 547 straipsniuose numatytų administracinių nusižengimų bylas, kai neatliekamas administracinio nusižengimo tyrimas ir nesurašomas administracinio nusižengimo protokolas;
+3) šio kodekso 119, 1191, 120, 204, 547 straipsniuose numatytų administracinių nusižengimų bylas, kai neatliekamas administracinio nusižengimo tyrimas ir nesurašomas administracinio nusižengimo protokolas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2251](../pakeitimai/2019/XIII-2251.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11170
 
 4) administracinių nusižengimų bylas, kuriose administracinėn atsakomybėn traukiamas asmuo arba nukentėjusysis yra nepilnametis.
 
@@ -10718,6 +10738,10 @@ Punkto numeracijos pakeitimas:
 [Nr. XIII-1427](../pakeitimai/2018/XIII-1427.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11734
 [Nr. XIII-1543](../pakeitimai/2018/XIII-538.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16601
 
+102. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/828, kuria iš dalies keičiamos Direktyvos 2007/36/EB nuostatos, susijusios su akcininkų ilgalaikio dalyvavimo skatinimu (OL 2017 L 132, p. 1).
+Papildyta punktu:
+[Nr. XIII-2251](../pakeitimai/2019/XIII-2251.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11170
+
 Priedo pakeitimai:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 
@@ -11118,4 +11142,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2127](../pakeitimai/2019/XIII-1868.md), 2019-05-16, paskelbta TAR 2019-05-24, i. k. 2019-08307
 Lietuvos Respublikos administracinių nusižengimų kodekso 541, 542 ir 589 straipsnių pakeitimo įstatymo Nr. XIII-1868 3 straipsnio pakeitimo įstatymas
 
-0
+80.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2251](../pakeitimai/2019/XIII-2251.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11170
+Lietuvos Respublikos administracinių nusižengimų kodekso papildymo 119-1 straipsniu ir 590, 614 straipsnių ir priedo pakeitimo įstatymas
