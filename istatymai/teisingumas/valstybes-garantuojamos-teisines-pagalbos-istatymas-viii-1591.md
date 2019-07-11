@@ -312,11 +312,12 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-730](../../pakeitimai/2018/XIII-730.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18797
 [Nr. XIII-1437](../../pakeitimai/2018/XIII-730.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11748
 
-8. Šio straipsnio 7 dalies 1, 2, 3, 4, 10 punktai netaikomi antrinės teisinės pagalbos teikimui administracinių nusižengimų bylose, kai antrinės teisinės pagalbos kreipiasi administracinėn atsakomybėn traukiamas asmuo, ir baudžiamosiose bylose, išskyrus prašymus dėl proceso atnaujinimo, procesinius dokumentus, kuriems paduoti įstatymų nustatytas naikinamasis terminas yra pasibaigęs. Šio straipsnio 7 dalies 1, 2, 3, 4, 10 punktai taikomi antrinės teisinės pagalbos teikimui tarptautinėse teisminėse institucijose tik tais atvejais, kai vertinama, ar kreipimasis į tarptautines institucijas atitinka nustatytus priimtinumo kriterijus.
+8. Šio straipsnio 7 dalies 1, 2, 3, 4, 10 punktai netaikomi antrinės teisinės pagalbos teikimui administracinių nusižengimų bylose, kai antrinės teisinės pagalbos kreipiasi administracinėn atsakomybėn traukiamas asmuo, ir baudžiamosiose bylose, išskyrus prašymus dėl proceso atnaujinimo, procesinius dokumentus, kuriems paduoti įstatymų nustatytas naikinamasis terminas yra pasibaigęs. Šio straipsnio 7 dalies 11 punktas netaikomas antrinės teisinės pagalbos teikimui baudžiamosiose bylose. Šio straipsnio 7 dalies 1, 2, 3, 4, 10 punktai taikomi antrinės teisinės pagalbos teikimui tarptautinėse teisminėse institucijose tik tais atvejais, kai vertinama, ar kreipimasis į tarptautines institucijas atitinka nustatytus priimtinumo kriterijus.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2715](../../pakeitimai/2016/XII-2715.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26500
 [Nr. XIII-629](../../pakeitimai/2017/XIII-629.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12576
 [Nr. XIII-1437](../../pakeitimai/2018/XIII-730.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11748
+[Nr. XIII-2317](../../pakeitimai/2019/XIII-2317.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12359
 
 9. Spręsdama dėl antrinės teisinės pagalbos suteikimo, tarnyba turi teisę prašyti advokato išvados, ar yra šio straipsnio 7 dalyje nustatytų antrinės teisinės pagalbos neteikimo pagrindų. Tarnyba, parinkdama advokatą, atsižvelgia į šio įstatymo 18 straipsnio 5 dalyje nurodytas aplinkybes. Šioje dalyje nurodytą išvadą advokatas tarnybai turi pateikti ne vėliau kaip per 10 darbo dienų nuo tarnybos kreipimosi į advokatą dienos.
 
@@ -1132,3 +1133,8 @@ Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. V
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1437](../../pakeitimai/2018/XIII-730.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11748
 Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 2, 11, 12, 13, 14, 15, 18, 19, 21, 22, 23, 24, 29, 30, 31, 32, 34 straipsnių ir priedo pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2317](../../pakeitimai/2019/XIII-2317.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12359
+Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 11 straipsnio pakeitimo įstatymas
