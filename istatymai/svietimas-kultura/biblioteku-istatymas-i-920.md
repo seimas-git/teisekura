@@ -91,7 +91,9 @@ Straipsnio punkto pakeitimai:
 
 11) tvirtina bibliotekos statistinių ataskaitų formas;
 
-12) nustato bibliotekininkų, dirbančių valstybės ar savivaldybių įsteigtose bibliotekose, atestavimo tvarką, rūpinasi jų kvalifikacijos kėlimu;
+12) rūpinasi bibliotekininkų kvalifikacijos kėlimu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2320](../../pakeitimai/2019/XIII-2320.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12115
 
 13) leidžia teisės aktus, kuriais nustatomas privalomas Lietuvos standartų taikymas bibliotekų veikloje.
 
@@ -454,3 +456,8 @@ Lietuvos Respublikos bibliotekų įstatymo Nr. I-920 6-1 straipsnio pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1749](../../pakeitimai/2018/XIII-1749.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20723
 Lietuvos Respublikos bibliotekų įstatymo Nr. I-920 5 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2320](../../pakeitimai/2019/XIII-2320.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12115
+Lietuvos Respublikos bibliotekų įstatymo Nr. I-920 4 straipsnio pakeitimo įstatymas
