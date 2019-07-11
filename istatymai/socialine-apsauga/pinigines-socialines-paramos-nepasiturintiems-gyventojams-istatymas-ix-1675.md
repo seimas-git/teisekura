@@ -790,9 +790,10 @@ Straipsnio dalies pakeitimai:
 
 1. Savivaldybės administracija, teikdama piniginę socialinę paramą, privalo:
 
-1) derinti socialinės pašalpos teikimo bendrai gyvenantiems asmenims arba vieniems gyvenantiems asmenims, patiriantiems socialinę riziką, formas – nepinigine forma ir pinigais – savivaldybės tarybos nustatyta tvarka. Socialinės pašalpos dydis pinigais negali viršyti 50 procentų paskirtos socialinės pašalpos dydžio;
+1) derinti socialinės pašalpos teikimo bendrai gyvenantiems asmenims arba vieniems gyvenantiems asmenims, patiriantiems socialinę riziką, formas – nepinigine forma ir pinigais – savivaldybės tarybos nustatyta tvarka. Socialinės pašalpos dydis pinigais negali viršyti 50 procentų paskirtos socialinės pašalpos dydžio, išskyrus atvejus, kai atvejo vadybininkas, koordinuojantis atvejo vadybos procesą, rekomenduoja didesnę kaip 50 procentų paskirtos socialinės pašalpos dydžio sumą mokėti piniginėmis lėšomis, o kai atvejo vadyba netaikoma, – atsižvelgiant į socialinio darbuotojo, dirbančio su asmenimis, patiriančiais socialinę riziką, rekomendaciją;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
+[Nr. XIII-2324](../../pakeitimai/2018/XIII-1403.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12117
 
 2) kompensacijas bendrai gyvenantiems asmenims arba vieniems gyvenantiems asmenims, patiriantiems socialinę riziką, teikti šio įstatymo 22 straipsnio 2 dalies 2 punkte nustatytu būdu;
 Straipsnio punkto pakeitimai:
