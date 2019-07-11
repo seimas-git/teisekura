@@ -715,9 +715,14 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-841](../../pakeitimai/2017/XIII-841.md), 2017-12-07, paskelbta TAR 2017-12-20, i. k. 2017-20568
 
-57) atlyginimas už kompetentingai institucijai Lietuvos Respublikos pranešėjų apsaugos įstatymo nustatyta tvarka pateiktą vertingą informaciją apie pažeidimą.
+57) atlyginimas už kompetentingai institucijai Lietuvos Respublikos pranešėjų apsaugos įstatymo nustatyta tvarka pateiktą vertingą informaciją apie pažeidimą;
 Papildyta straipsnio punktu:
 [Nr. XIII-1849](../../pakeitimai/2018/XIII-1325.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21881
+
+58) darbuotojo pagal pasirinkimo sandorius iš darbdavio ar su juo susijusio asmens nauda, gauta įsigijus akcijų neatlygintinai ar už lengvatinę kainą, jeigu akcijos įsigyjamos ne anksčiau kaip po 3 metų nuo teisės į pasirinkimo sandorį suteikimo.
+TAR pastaba. 58 punkto nuostatos taikomos pajamoms pagal pasirinkimo sandorius, kurie sudaryti nuo 2020 m. vasario 1 d.
+Papildyta straipsnio punktu:
+[Nr. XIII-2311](../../pakeitimai/2019/XIII-2311.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12110
 
 2. Šio straipsnio 1 dalies 7, 8, 9, 91, 10, 11, 12, 13, 14, 141, 15, 16, 161, 17, 18, 20, 201, 202, 23, 24, 27, 28, 30, 32, 33, 34, 36, 39, 40, 42, 46 ir 53 punktuose nustatytos lengvatos, taip pat 26 punkte nustatyta lengvata dovanojimo būdu iš kitų negu sutuoktinis, vaikai (įvaikiai), tėvai (įtėviai), broliai, seserys, vaikaičiai ir seneliai gautoms pajamoms netaikomos, jeigu gyventojo atitinkamos pajamos gautos iš užsienio vienetų, įregistruotų ar kitaip organizuotų tikslinėse teritorijose, ar gyventojų, kurių nuolatinė gyvenamoji vieta yra tikslinėje teritorijoje.
 Straipsnio dalies pakeitimai:
@@ -1904,3 +1909,8 @@ Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 2, 6, 16
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2692](../../pakeitimai/2019/XIII-2649.md), 2019-12-17, paskelbta TAR 2019-12-27, i. k. 2019-21324
 Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 34 ir 35 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2311](../../pakeitimai/2019/XIII-2311.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12110
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 straipsnio pakeitimo įstatymas
