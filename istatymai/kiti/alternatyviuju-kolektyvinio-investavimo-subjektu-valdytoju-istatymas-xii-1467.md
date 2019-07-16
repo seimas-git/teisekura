@@ -185,7 +185,9 @@ BENDROSIOS NUOSTATOS
 
 43. Valstybė narė – valstybė Europos Sąjungos narė, taip pat Europos ekonominės erdvės valstybė.
 
-44. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Finansinių priemonių rinkų įstatyme, Finansų įstaigų įstatyme, Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme, Akcinių bendrovių įstatyme, Ūkinių bendrijų įstatyme, Lietuvos Respublikos darbo kodekse, Kolektyvinio investavimo subjektų įstatyme, Informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatyme ir Vertybinių popierių įstatyme.
+44. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Finansinių priemonių rinkų įstatyme, Finansų įstaigų įstatyme, Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme, Akcinių bendrovių įstatyme, Ūkinių bendrijų įstatyme, Lietuvos Respublikos darbo kodekse, Kolektyvinio investavimo subjektų įstatyme, Informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatyme, Vertybinių popierių įstatyme ir 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB (OL 2017 L 168, p. 12) (toliau – Reglamentas (ES) 2017/1129).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
 
 II SKYRIUS
 VALDYMO ĮMONIŲ VEIKLA
@@ -635,7 +637,9 @@ INVESTUOTOJAMS IR PRIEŽIŪROS INSTITUCIJAI TEIKIAMA INFORMACIJA
 
 2. Valdymo įmonė privalo informuoti investuotojus, prieš jiems įsigyjant kolektyvinio investavimo subjekto investicinių vienetų arba akcijų, apie visus su depozitoriumu sudarytus susitarimus, kurių pagrindu depozitoriumas atleidžiamas nuo atsakomybės, ir nedelsdama – apie šių susitarimų pakeitimus.
 
-3. Jeigu kolektyvinio investavimo subjektas, vadovaudamasis Vertybinių popierių įstatymo nuostatomis, privalo parengti prospektą, atskirai arba kaip prospektą papildanti informacija turi būti paskelbta ta šio straipsnio 1 ir 2 dalyse nurodyta informacija, kurios nėra privaloma nurodyti prospekte.
+3. Jeigu kolektyvinio investavimo subjektas, vadovaudamasis Vertybinių popierių įstatymo ir Reglamento (ES) 2017/1129 nuostatomis, privalo parengti prospektą, atskirai arba kaip prospektą papildanti informacija turi būti paskelbta ta šio straipsnio 1 ir 2 dalyse nurodyta informacija, kurios nėra privaloma nurodyti prospekte.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
 
 19 straipsnis. Periodiškai atskleidžiama informacija apie kolektyvinio investavimo subjektą
 
@@ -847,7 +851,9 @@ DEPOZITORIUMAS
 
 4) depozitoriumui taikoma šio įstatymo 60 straipsnio 3 dalies 4 punkte nustatyta poveikio priemonė.
 
-11. Iki šio straipsnio 9 dalyje nurodyto priežiūros institucijos sprendimo priėmimo iš Sąrašo išbraukiamo asmens saugomas kiekvieno kolektyvinio investavimo subjekto turtas turi būti perduotas saugoti asmeniui, atitinkančiam šiame įstatyme nustatytus reikalavimus. Už šio reikalavimo įvykdymą atsakinga kolektyvinio investavimo subjekto valdymo įmonė.
+11. Iki šio straipsnio 10 dalyje nurodyto priežiūros institucijos sprendimo priėmimo iš Sąrašo išbraukiamo asmens saugomas kiekvieno kolektyvinio investavimo subjekto turtas turi būti perduotas saugoti asmeniui, atitinkančiam šiame įstatyme nustatytus reikalavimus. Už šio reikalavimo įvykdymą atsakinga kolektyvinio investavimo subjekto valdymo įmonė.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
 
 12. Asmuo, priežiūros institucijos sprendimu išbrauktas iš Sąrašo šio straipsnio 10 dalies 1 ir 3 punktuose nurodytais pagrindais, gali būti vėl įrašytas į Sąrašą šiame įstatyme nustatyta tvarka. Asmuo, išbrauktas iš Sąrašo šio straipsnio 10 dalies 4 punkte nurodytu pagrindu, gali būti vėl įrašytas į Sąrašą ne anksčiau kaip po vienų metų nuo sprendimo išbraukti jį iš Sąrašo priėmimo dienos.
 
@@ -1667,15 +1673,20 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 2. Poveikio priemonių taikymo tvarką nustato Lietuvos banko įstatymas.
 
-3. Kolektyvinio investavimo subjekto, kurio akcijos siūlomos viešai ar viešai siūloma įnešti įnašus pažeidžiant Vertybinių popierių įstatyme nustatytus prospekto rengimo, tvirtinimo ir paskelbimo reikalavimus, valdymo įmonei poveikio priemones priežiūros institucija taiko vadovaudamasi Vertybinių popierių įstatymo nuostatomis.
+3. Kolektyvinio investavimo subjekto, kurio investiciniai vienetai ar akcijos siūlomi viešai ar viešai siūloma įnešti įnašus pažeidžiant Vertybinių popierių įstatyme ir Reglamente (ES) 2017/1129 nustatytus prospekto rengimo, tvirtinimo ir paskelbimo reikalavimus (išskyrus Vertybinių popierių įstatyme ir Reglamente (ES) 2017/1129 numatytas prospektų skelbimo išimtis), valdymo įmonei poveikio priemones priežiūros institucija taiko vadovaudamasi Vertybinių popierių įstatymu ir Lietuvos banko įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
 
 62 straipsnis. Baudos
 
 1. Priežiūros institucija skiria baudas:
 
-1) juridiniams asmenims – iki 10 procentų bendrųjų metinių pajamų;
+1) juridiniams asmenims, kai netaikoma šio straipsnio 6 dalis, – iki 10 procentų bendrųjų metinių pajamų;
 
-2) juridinio asmens vadovams ir kitiems fiziniams asmenims – iki 50 000 eurų.
+2) juridinio asmens vadovams ir kitiems fiziniams asmenims, kai netaikoma šio straipsnio 6 dalis, – iki 50 000 eurų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
 
 2. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, nustatomos pagal paskutinių sudarytų (pasirašytų) metinių finansinių ataskaitų duomenis. Jeigu juridinis asmuo priklauso patronuojančiajai įmonei, kaip ji apibrėžta Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra pajamos, nurodytos pagrindinės patronuojančiosios įmonės paskutinėse sudarytose (pasirašytose) metinėse konsoliduotosiose finansinėse ataskaitose.
 
@@ -1685,9 +1696,13 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 5. Šio įstatymo 61 straipsnio 1 dalies 7 punkte nurodytais atvejais priežiūros institucija už kiekvieną privalomo nurodymo nevykdymo ar netinkamo vykdymo dieną skiria baudą iki vieno procento bendrųjų metinių pajamų, o tais atvejais, kai sunku ar neįmanoma nustatyti bendrųjų metinių pajamų, – iki 1 500 eurų.
 
-6. Baudos apskaičiuojamos vadovaujantis Lietuvos banko įstatymo 433 straipsnyje nustatyta tvarka.
+6. Už Vertybinių popierių įstatymo ir Reglamento (ES) 2017/1129 pažeidimus asmenims taikomos Vertybinių popierių įstatyme nustatytos baudos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
 
-7. Už Vertybinių popierių įstatymo pažeidimus asmenims taikomos Vertybinių popierių įstatyme nustatytos baudos.
+7. Baudos apskaičiuojamos vadovaujantis Lietuvos banko įstatymo 433 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -1742,3 +1757,8 @@ Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio inve
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1874](../../pakeitimai/2018/XIII-1874.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00224
 Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymo Nr. XII-1467 pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2362](../../pakeitimai/2019/XIII-2362.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11984
+Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymo Nr. XII-1467 3, 18, 25, 61 ir 62 straipsnių pakeitimo įstatymas
