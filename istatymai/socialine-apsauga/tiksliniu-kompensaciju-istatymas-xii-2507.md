@@ -29,9 +29,17 @@ BENDROSIOS NUOSTATOS
 
 4) užsieniečiams, kuriems suteiktas prieglobstis Lietuvos Respublikoje.
 
+5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje.
+5 punkto redakcija, įsigaliojanti Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną:
+5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams ir jų šeimos nariams, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje.
+Papildyta straipsnio punktu:
+[Nr. XIII-2347](../../pakeitimai/2019/XIII-2347.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12438
+
 4. Šis įstatymas taip pat taikomas asmenims, kuriems taikomi Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentai.
 
-5. Šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos šalpos pensijų įstatyme ir Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme.
+5. Šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos šalpos pensijų įstatyme, Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme ir Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2347](../../pakeitimai/2019/XIII-2347.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12438
 
 6. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
 
@@ -213,7 +221,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
 Lietuvos Respublikos
 tikslinių kompensacijų įstatymo
@@ -249,3 +257,8 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2416](../../pakeitimai/2019/XIII-2416.md), 2019-08-20, paskelbta TAR 2019-08-30, i. k. 2019-13754
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 5 ir 7 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2347](../../pakeitimai/2019/XIII-2347.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12438
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsnio pakeitimo įstatymas
