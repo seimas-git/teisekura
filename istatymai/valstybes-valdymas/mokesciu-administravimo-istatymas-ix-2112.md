@@ -410,7 +410,9 @@ Straipsnio dalies pakeitimai:
 
 9) nagrinėja mokestinius ginčus;
 
-10) sprendžia abipusio susitarimo procedūrų, numatytų Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse arba Konvencijoje 90/436/ EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną, taikymo klausimus. Šią funkciją kaip centrinis mokesčių administratorius atlieka tik Valstybinė mokesčių inspekcija prie Finansų ministerijos;
+10) sprendžia dvigubo apmokestinimo ginčų sprendimo procedūrų, numatytų Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse, Lietuvos Respublikos dvigubo apmokestinimo ginčų sprendimo įstatyme, Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną arba Daugiašalėje konvencijoje, kuria įgyvendinamos su mokesčių sutartimis susijusios priemonės, skirtos užkirsti kelią mokesčių bazės erozijai ir pelno perkėlimui, ratifikuotoje Lietuvos Respublikos įstatymu „Dėl Daugiašalės konvencijos, kuria įgyvendinamos su mokesčių sutartimis susijusios priemonės, skirtos užkirsti kelią mokesčių bazės erozijai ir pelno perkėlimui, ratifikavimo“ (toliau – Daugiašalė konvencija), taikymo klausimus. Šią funkciją kaip centrinis mokesčių administratorius atlieka tik Valstybinė mokesčių inspekcija prie Finansų ministerijos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 11) atstovauja valstybės interesams teismuose ir kitose institucijose;
 
@@ -1298,9 +1300,10 @@ Straipsnio dalies pakeitimai:
 
 8. Mokesčio sumos, taip pat mokesčių mokėtojo naudai apskaičiuotų palūkanų sumos mokesčių mokėtojui grąžinamos iš tų biudžetų, į kuriuos atitinkamos mokesčio sumos buvo sumokėtos (įskaitytos), arba iš jų teises ar įsipareigojimus perėmusių biudžetų. Minėtos sumos išmokamos tokiomis proporcijomis, kokiomis grąžinimo metu yra paskirstomas mokestis.
 
-9. Mokesčių administratorius, per šio straipsnio 7 dalyje nurodytą terminą negrąžinęs mokesčio permokos sumos, mokesčių mokėtojo naudai skaičiuoja palūkanas, kurių dydis lygus praėjusio kalendorinio ketvirčio aukciono būdu išleistų Lietuvos Respublikos valstybės iždo vekselių metinės palūkanų normos svertinio vidurkio dydžiui, iki ši mokesčio permoka bus mokesčių mokėtojui grąžinta. Mokesčių mokėtojo naudai palūkanos neskaičiuojamos, kai vykdoma abipusio susitarimo procedūra, numatyta Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse arba Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną. Šiuo atveju palūkanos neskaičiuojamos laikotarpiu nuo kreipimosi dėl abipusio susitarimo procedūros iki šios procedūros pabaigos, tačiau jeigu pasibaigus abipusio susitarimo procedūrai mokesčių mokėtojo prievolė sumažėja, jam proporcingai grąžinamos visos, jei jų buvo, sumokėtos ar išieškotos baudų, delspinigių ar palūkanų pagal mokestinės paskolos sutartį sumos.
+9. Mokesčių administratorius, per šio straipsnio 7 dalyje nurodytą terminą negrąžinęs mokesčio permokos sumos, mokesčių mokėtojo naudai skaičiuoja palūkanas, kurių dydis lygus praėjusio kalendorinio ketvirčio aukciono būdu išleistų Lietuvos Respublikos valstybės iždo vekselių metinės palūkanų normos svertinio vidurkio dydžiui, iki ši mokesčio permoka bus mokesčių mokėtojui grąžinta. Mokesčių mokėtojo naudai palūkanos neskaičiuojamos, kai vykdomos dvigubo apmokestinimo ginčų sprendimo procedūros, numatytos Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse, Dvigubo apmokestinimo ginčų sprendimo įstatyme, Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną arba Daugiašalėje konvencijoje. Šiuo atveju palūkanos neskaičiuojamos laikotarpiu nuo kreipimosi dėl dvigubo apmokestinimo ginčų sprendimo procedūrų iki šių procedūrų pabaigos, tačiau jeigu pasibaigus dvigubo apmokestinimo ginčų sprendimo procedūroms mokesčių mokėtojo prievolė sumažėja, jam proporcingai grąžinamos visos, jei jų buvo, sumokėtos ar išieškotos baudų, delspinigių ar palūkanų pagal mokestinės paskolos sutartį sumos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1329](../../pakeitimai/2018/XIII-1155.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10972
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 10. Jei mokesčių mokėtojas pageidauja, kad mokesčio permoka būtų įskaityta mokesčiams, kurių mokėjimo terminas nepasibaigęs, taip pat finansų ministro nustatyta tvarka mokesčiams muitinėje įskaityti, jis dėl to pateikia atitinkamą prašymą.
 
@@ -1310,10 +1313,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1329](../../pakeitimai/2018/XIII-1155.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10972
 
-13. Jei atitinkamame mokesčio įstatyme nenustatyta kitaip, mokesčio permoka gali būti grąžinta (įskaityta), jeigu ji susidarė ne anksčiau kaip per atitinkamą šio Įstatymo 68 straipsnyje nurodytą mokesčių apskaičiavimo ar perskaičiavimo terminą, – skaičiuojama atgal nuo įskaitymo dienos, kai įskaitymas atliekamas mokesčių administratoriaus iniciatyva be atskiro mokesčių mokėtojo prašymo, o kai yra mokesčių mokėtojo prašymas, – skaičiuojama atgal nuo šio prašymo pateikimo dienos. Jei iki prašymo pateikimo mokesčių mokėtojas atlieka veiksmą, liudijantį tai, kad jis žino apie mokesčio permokos buvimą ir siekia ją susigrąžinti (įskaityti), minėtas terminas skaičiuojamas nuo to veiksmo atlikimo dienos. Šiuo atveju mokesčių mokėtojas prie prašymo grąžinti (įskaityti) mokesčio permoką privalo pateikti mokesčių administratoriui minėto veiksmo atlikimą pagrindžiančius įrodymus. Į paminėtą terminą neįskaičiuojami kalendoriniai metai, kuriais dėl grąžintinų (įskaitytinų) sumų vyko mokestiniai arba teisminiai ginčai arba buvo taikoma abipusio susitarimo procedūra, numatyta Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse arba Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną.
-TAR pastaba. 87 straipsnio nuostatos, kiek jos susijusios su mokesčių mokėtojo naudai mokėtinų palūkanų dydžiu, yra taikomos tokia tvarka: iki įstatymo Nr. XIII-1329 įsigaliojimo turėta mokesčių mokėtojo teisė į palūkanas užtikrinama mokant jam palūkanas, kurių dydis lygus delspinigių už ne laiku sumokėtą mokestį dydžiui, iki ši mokesčio permoka bus mokesčių mokėtojui grąžinta; jeigu mokesčių mokėtojo teisė į palūkanas išlieka ir po šio įstatymo įsigaliojimo, mokesčių mokėtojo teisė į palūkanas, turima nuo 2019 m. sausio 1 d., užtikrinama mokant jam palūkanas, kurių dydis lygus praėjusio kalendorinio ketvirčio aukciono būdu išleistų Lietuvos Respublikos valstybės iždo vekselių metinės palūkanų normos svertinio vidurkio dydžiui, iki ši mokesčio permoka bus mokesčių mokėtojui grąžinta.
+13. Jei atitinkamame mokesčio įstatyme nenustatyta kitaip, mokesčio permoka gali būti grąžinta (įskaityta), jeigu ji susidarė ne anksčiau kaip per atitinkamą šio Įstatymo 68 straipsnyje nurodytą mokesčių apskaičiavimo ar perskaičiavimo terminą, – skaičiuojama atgal nuo įskaitymo dienos, kai įskaitymas atliekamas mokesčių administratoriaus iniciatyva be atskiro mokesčių mokėtojo prašymo, o kai yra mokesčių mokėtojo prašymas, – skaičiuojama atgal nuo šio prašymo pateikimo dienos. Jei iki prašymo pateikimo mokesčių mokėtojas atlieka veiksmą, liudijantį tai, kad jis žino apie mokesčio permokos buvimą ir siekia ją susigrąžinti (įskaityti), minėtas terminas skaičiuojamas nuo to veiksmo atlikimo dienos. Šiuo atveju mokesčių mokėtojas prie prašymo grąžinti (įskaityti) mokesčio permoką privalo pateikti mokesčių administratoriui minėto veiksmo atlikimą pagrindžiančius įrodymus. Į paminėtą terminą neįskaičiuojami kalendoriniai metai, kuriais dėl grąžintinų (įskaitytinų) sumų vyko mokestiniai arba teisminiai ginčai arba buvo taikomos dvigubo apmokestinimo ginčų sprendimo procedūros, numatytos Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse, Dvigubo apmokestinimo ginčų sprendimo įstatyme, Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną arba Daugiašalėje konvencijoje.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1329](../../pakeitimai/2018/XIII-1155.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10972
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 14. Neteko galios nuo 2017-01-01
 Straipsnio dalies naikinimas:
@@ -1731,7 +1734,9 @@ Straipsnio pakeitimai:
 
 2) šio Įstatymo 110 straipsnio 2 dalyje nurodytu pagrindu sustabdomas mokestinės nepriemokos priverstinis išieškojimas;
 
-3) priimamas sprendimas sustabdyti arba netaikyti mokestinės nepriemokos priverstinio išieškojimo pradėjus taikyti abipusio susitarimo procedūrą, numatytą Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse arba Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną;
+3) priimamas sprendimas sustabdyti arba netaikyti mokestinės nepriemokos priverstinio išieškojimo pradėjus taikyti dvigubo apmokestinimo ginčų sprendimo procedūras, numatytas Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse, Dvigubo apmokestinimo ginčų sprendimo įstatyme, Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną arba Daugiašalėje konvencijoje;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 4) kitų įstatymų arba teisės aktų nustatytais atvejais ir tvarka sustabdomas mokestinės nepriemokos išieškojimas.
 
@@ -1741,7 +1746,9 @@ Straipsnio pakeitimai:
 
 2) šio straipsnio 1 dalies 2 punkte nurodytu atveju – nuo mokestinės paskolos sutarties nutraukimo dienos;
 
-3) šio straipsnio 1 dalies 3 punkte nurodytu atveju – nuo nurodytos abipusio susitarimo procedūros užbaigimo dienos;
+3) šio straipsnio 1 dalies 3 punkte nurodytu atveju – nuo nurodytų dvigubo apmokestinimo ginčų sprendimo procedūrų užbaigimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 4) šio straipsnio 1 dalies 4 punkte nurodytu atveju – nuo to laiko, kai mokestinės nepriemokos priverstinio išieškojimo veiksmai pagal kitus įstatymus arba teisės aktus gali būti atnaujinti.
 
@@ -1866,7 +1873,9 @@ Straipsnio pakeitimai:
 
 1) operatyvaus patikrinimo atveju;
 
-2) atliekant mokesčių mokėtojo patikrinimą pagal užsienio valstybės mokesčių administracijos (kompetentingos institucijos) kreipimąsi arba su minėta institucija atliekant bendrą patikrinimą; atliekant mokestinį patikrinimą dėl abipusio susitarimo procedūros, numatytos Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse arba Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną, taikymo;
+2) atliekant mokesčių mokėtojo patikrinimą pagal užsienio valstybės mokesčių administracijos (kompetentingos institucijos) kreipimąsi arba su minėta institucija atliekant bendrą patikrinimą; atliekant mokestinį patikrinimą dėl dvigubo apmokestinimo ginčų sprendimo procedūrų, numatytų Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse, Dvigubo apmokestinimo ginčų sprendimo įstatyme, Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną arba Daugiašalėje konvencijoje;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 3) kitais šio Įstatymo nustatytais atvejais;
 
@@ -2280,7 +2289,9 @@ Mokesčių mokėtojas turi teisę apskųsti bet kurį mokesčių administratoria
 
 2. Šiame Įstatyme numatyta mokestinių ginčų nagrinėjimo procedūra taip pat taikoma nagrinėti mokesčių mokėtojo skundams dėl mokesčių administratoriaus sprendimo neatleisti nuo baudų bei (arba) delspinigių mokėjimo ir mokesčių administratoriaus atlikto mokesčių mokėtojo turimos mokesčio permokos įskaitymo.
 
-3. Mokestiniai ginčai nepradedami nagrinėti, jei dėl ginčijamų sumų yra pradėta abipusio susitarimo procedūra, numatyta Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse arba Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną.
+3. Mokestiniai ginčai nepradedami nagrinėti, jei dėl ginčijamų sumų yra pradėtos dvigubo apmokestinimo ginčų sprendimo procedūros, numatytos Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse, Dvigubo apmokestinimo ginčų sprendimo įstatyme, Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną arba Daugiašalėje konvencijoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 146 straipsnis. Kitų mokesčių administratoriaus sprendimų apskundimo tvarka
 
@@ -2327,6 +2338,10 @@ Straipsnio dalies pakeitimai:
 7. Pasibaigus įgaliojimų laikui, Komisijos nariai savo pareigas eina tol, kol paskiriami nauji nariai.
 
 8. Komisijos funkcijoms atlikti sudaroma valstybės tarnautojų ir darbuotojų administracija. Jos struktūrą ir pareigybių sąrašą, neviršydamas lėšų, patvirtintų darbo užmokesčiui, tvirtina Komisijos pirmininkas. Komisijos valstybės tarnautojų priėmimo į pareigas ir darbuotojų, dirbančių pagal darbo sutartis, priėmimo į darbą tvarką, darbo užmokesčio jiems mokėjimo tvarką ir sąlygas nustato Valstybės tarnybos įstatymas, Darbo kodeksas, kiti įstatymai ir teisės aktai.
+
+9. Komisijos nariams kasmetinės atostogos suteikiamos Valstybės tarnybos įstatymo nustatyta tvarka
+Papildyta straipsnio dalimi:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
  Straipsnio pakeitimai:
 [Nr. X-1786](../../pakeitimai/2008/X-1786.md), 2008-11-06, Žin., 2008, Nr. 131-5036 (2008-11-15)
@@ -2449,7 +2464,9 @@ Papildyta straipsnio punktu:
 
 1. Ikiteisminė mokestinį ginčą nagrinėjanti institucija gali nuspręsti skundo dėl mokestinio ginčo (jo dalies) nagrinėjimą sustabdyti, jeigu priimamas sprendimas visiškai ar iš dalies priklauso nuo tam tikro juridinio fakto buvimo ar nebuvimo ir tokio juridinio fakto buvimas ar nebuvimas dar turi būti nustatytas teismo ar teisėsaugos institucijos arba užsienio valstybės įstaigos ar institucijos. Skundo ar jo dalies dėl mokestinio ginčo nagrinėjimas sustabdomas, iki ikiteisminė mokestinį ginčą nagrinėjanti institucija sužinos, kad minėta įstaiga ar institucija nustatė tokio fakto buvimą ar nebuvimą.
 
-2. Skundo nagrinėjimas mokestiniame ginče taip pat sustabdomas, jei dėl ginčijamų sumų pradedama abipusio susitarimo procedūra, numatyta Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse arba Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną. Nagrinėjimas sustabdomas iki nurodytų procedūrų užbaigimo.
+2. Skundo nagrinėjimas mokestiniame ginče taip pat sustabdomas, jei dėl ginčijamų sumų pradedamos dvigubo apmokestinimo ginčų sprendimo procedūros, numatytos Lietuvos Respublikos sudarytose ir taikomose dvigubo apmokestinimo išvengimo sutartyse, Dvigubo apmokestinimo ginčų sprendimo įstatyme, Konvencijoje 90/436/EEB dėl dvigubo apmokestinimo išvengimo koreguojant asocijuotų įmonių pelną arba Daugiašalėje konvencijoje. Nagrinėjimas sustabdomas iki šioje dalyje nurodytų procedūrų užbaigimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 157 straipsnis. Sprendimo dėl mokestinio ginčo įteikimas
 
@@ -2457,7 +2474,12 @@ Ikiteisminė mokestinį ginčą nagrinėjanti institucija priimtą sprendimą d�
 
 158 straipsnis. Sprendimo dėl mokestinio ginčo privalomumas
 
-Praėjus šiame Įstatyme nustatytiems sprendimo dėl mokestinio ginčo apskundimo terminams, centrinio mokesčių administratoriaus ar Mokestinių ginčų komisijos priimtą sprendimą privalo vykdyti ginčo šalys, taip pat su ginču susiję tretieji asmenys.
+1. Praėjus šiame Įstatyme nustatytiems sprendimo dėl mokestinio ginčo apskundimo terminams, centrinio mokesčių administratoriaus ar Mokestinių ginčų komisijos priimtą sprendimą privalo vykdyti ginčo šalys, taip pat su ginču susiję tretieji asmenys.
+
+2. Šio straipsnio 1 dalies nuostatos dėl centrinio mokesčių administratoriaus sprendimo vykdymo privalomumo netaikomos, kai pradedamos dvigubo apmokestinimo ginčų sprendimo procedūros, numatytos Dvigubo apmokestinimo ginčų sprendimo įstatyme.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 159 straipsnis. Apskundimas teismui
 
@@ -2727,9 +2749,15 @@ priedas
 
 1. 2008 m. gegužės 26 d. Tarybos direktyva 2008/55/EB dėl tarpusavio pagalbos vykdant reikalavimus, susijusius su tam tikromis rinkliavomis, muitais, mokesčiais ir kitomis priemonėmis (OL 2008 L 150, p. 28).
 
-2. 2011 m. vasario 15 d. Tarybos direktyva 2011/16/ES dėl administracinio bendradarbiavimo apmokestinimo srityje ir panaikinanti Direktyvą 77/799/EEB (OL 2011 L 64, p. 1), su paskutiniais pakeitimais, padarytais 2016 m. gruodžio 6 d. Tarybos direktyva (ES) 2016/2258 (OL 2016 L 324, p. 1).
+2. 2011 m. vasario 15 d. Tarybos direktyva 2011/16/ES dėl administracinio bendradarbiavimo apmokestinimo srityje ir panaikinanti Direktyvą 77/799/EEB (OL 2011 L 64, p. 1) su paskutiniais pakeitimais, padarytais 2018 m. gegužės 25 d. Tarybos direktyva (ES) 2018/822 (OL 2018 L 139, p. 1).
+Punkto pakeitimai:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 3. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/849 dėl finansų sistemos naudojimo pinigų plovimui ir teroristų finansavimui prevencijos, kuria iš dalies keičiamas Europos Parlameno ir Tarybos reglamentas (ES) Nr. 648/2012 ir panaikinama Europos Parlamento ir Tarybos direktyva 2005/60/EB bei Komisijos direktyva 2006/70/EB (OL 2015 L 141, p. 73).
+
+4. 2017 m. spalio 10 d. Tarybos direktyva (ES) 2017/1852 dėl mokestinių ginčų sprendimo mechanizmų Europos Sąjungoje (OL 2017 L 265, p. 1).
+Papildyta punktu:
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
 
 Priedo pakeitimai:
 [Nr. XIII-374](../../pakeitimai/2017/XIII-374.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09154
@@ -2942,3 +2970,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 33 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1390](../../pakeitimai/2018/XIII-1155--2019-01-01.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12060
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 23 ir 24 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 25, 40-1, 87, 108, 118, 145, 148, 156, 158 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 61-2 straipsniu įstatymas
