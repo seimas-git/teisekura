@@ -755,6 +755,19 @@ Deklaranto prašymu muitinės įstaiga patvirtina naudojantis elektroninėmis du
 
 Muitinės procedūrų atlikimą reglamentuojančių muitų teisės aktų nuostatų taikymo Lietuvos Respublikos teritorijoje tvarką prireikus išsamiau nustato Vyriausybė arba jos įgaliota institucija, tačiau tik tiek, kiek šios tvarkos nereglamentuoja muitinės įgyvendinami Europos Sąjungos teisės aktai.
 
+561 straipsnis. TIR įgaliotojo siuntėjo statusas
+
+1. Muitinės departamentas arba kita Muitinės departamento generalinio direktoriaus įgaliota muitinės įstaiga, gavę asmens prašymą, gali jam suteikti leidimą naudotis TIR įgaliotojo siuntėjo statusu, kurį įgijusiam leidimo turėtojui leidžiama įforminti prekėms TIR procedūrą – tranzito procedūrą, atliekamą vadovaujantis Muitinės konvencija dėl tarptautinio krovinių gabenimo su TIR knygelėmis (1975 m. TIR konvencija), nepateikiant prekių ir TIR knygelės muitinei.
+
+2. Šio straipsnio 1 dalyje nurodytą TIR įgaliotojo siuntėjo statusą įgijęs asmuo šiuo statusu naudotis gali tik tuo atveju, kai TIR procedūra pradedama Lietuvos Respublikos teritorijoje.
+
+3. Leidimas naudotis TIR įgaliotojo siuntėjo statusu suteikiamas asmeniui, atitinkančiam Reglamento (ES) 2015/2446 191 straipsnyje nustatytus reikalavimus. Vertinant, ar asmuo atitinka Reglamento (ES) Nr. 952/2013 39 straipsnio a, b ir d punktuose nustatytus kriterijus, vadovaujamasi Reglamento (ES) 2015/2447 24, 25 ir 27 straipsniais.
+
+4. Leidimų naudotis TIR įgaliotojo siuntėjo statusu suteikimo, leidimų naudotis TIR įgaliotojo siuntėjo statusu suteikiamų teisių įgyvendinimo ir muitinės priežiūros tvarką nustato Muitinės departamento generalinis direktorius.
+
+Papildyta straipsniu:
+[Nr. XIII-2355](../../pakeitimai/2019/XIII-2355.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12388
+
 57 straipsnis. Laisvosios zonos
 
 Laisvosios zonos Lietuvos Respublikos teritorijoje yra:
@@ -922,3 +935,8 @@ Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1384](../../pakeitimai/2018/XIII-1384.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12052
 Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 3, 7, 15, 17 straipsnių pakeitimo ir Įstatymo papildymo 18-1 ir 18-2 straipsniais įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2355](../../pakeitimai/2019/XIII-2355.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12388
+Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 papildymo 56-1 straipsniu įstatymas
