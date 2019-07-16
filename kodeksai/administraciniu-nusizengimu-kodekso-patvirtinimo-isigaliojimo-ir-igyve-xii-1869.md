@@ -7968,10 +7968,10 @@ Straipsnio pakeitimai:
 
 542 straipsnis. Nepranešimas apie pasikeitusius užsieniečio duomenis
 
-1. Informacijos apie leidimą laikinai gyventi Lietuvos Respublikoje turinčio užsieniečio mokymosi, studijų, stažuotės, kvalifikacijos tobulinimo ar savanoriškos veiklos nutraukimą nepateikimas laiku Migracijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos
+1. Informacijos apie nacionalinę vizą ar leidimą laikinai gyventi Lietuvos Respublikoje turinčio užsieniečio mokymosi, studijų, stažuotės, kvalifikacijos tobulinimo ar savanoriškos veiklos nutraukimą arba apie jo neatvykimą nepateikimas laiku Migracijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos
 užtraukia baudą švietimo įstaigos, mokslo ir studijų institucijos ar kitos įmonės, įstaigos ar organizacijos vadovui ar jo įgaliotam asmeniui nuo vieno šimto keturiasdešimt iki šešių šimtų eurų.
 
-2. Informacijos apie darbo sutarties su leidimą laikinai gyventi Lietuvos Respublikoje turinčiu užsieniečiu nutraukimą, o nustatytais atvejais – apie jo darbo užmokesčio sumažėjimą nepateikimas laiku Migracijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos
+2. Informacijos apie darbo sutarties su nacionalinę vizą ar leidimą laikinai gyventi Lietuvos Respublikoje turinčiu užsieniečiu nutraukimą, o nustatytais atvejais – apie jo neatvykimą ar neįdarbinimą arba užsieniečio darbo užmokesčio sumažėjimą nepateikimas laiku Migracijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos
 užtraukia baudą darbdaviui ar jo įgaliotam asmeniui nuo vieno šimto keturiasdešimt iki šešių šimtų eurų.
 
 3. Informacijos apie sąlygų, kurios pagal Lietuvos Respublikos įstatymą „Dėl užsieniečių teisinės padėties“ taikomos užsieniečio perkėlimui įmonės viduje, pasikeitimą nepateikimas laiku Migracijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos
@@ -7979,6 +7979,7 @@ užtraukia baudą priimančiosios įmonės, įsteigtos Lietuvos Respublikoje, va
 
 Straipsnio pakeitimai:
 [Nr. XIII-1868](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21882
+[Nr. XIII-2339](../pakeitimai/2019/XIII-2331.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12402
 
 543 straipsnis. Vietinio eismo per sieną režimo pažeidimas
 
@@ -9890,6 +9891,10 @@ Administracinio nusižengimo byla, užbaigta įsiteisėjusiu nutarimu ar nutarti
 
 6) Jungtinių Tautų Žmogaus teisių komitetas pripažįsta, kad sprendimas patraukti asmenį administracinėn atsakomybėn yra priimtas pažeidžiant Tarptautinį pilietinių ir politinių teisių paktą ar jo papildomus protokolus, arba Europos Žmogaus Teisių Teismas pripažįsta, kad sprendimas patraukti asmenį administracinėn atsakomybėn yra priimtas pažeidžiant Žmogaus teisių ir pagrindinių laisvių apsaugos konvenciją ar jos papildomus protokolus, jeigu šie pažeidimai pagal pobūdį ir sunkumą kelia pagrįstų abejonių dėl asmens patraukimo administracinėn atsakomybėn ir besitęsiantys pažeidimai gali būti ištaisyti tik atnaujinus bylą.
 
+7) Lietuvos Respublikos Konstitucinis Teismas, nagrinėdamas Lietuvos Respublikos Konstitucijos 106 straipsnio ketvirtojoje dalyje nurodyto asmens prašymą, pripažįsta, kad įstatymas ar kitas Lietuvos Respublikos Seimo priimtas aktas, Respublikos Prezidento aktas ar Lietuvos Respublikos Vyriausybės aktas (ar jų dalis), kurio (kurios) pagrindu priimtas sprendimas patraukti asmenį administracinėn atsakomybėn, prieštarauja Lietuvos Respublikos Konstitucijai, taip pat jeigu dėl šio prieštaravimo kyla pagrįstų abejonių dėl asmens patraukimo administracinėn atsakomybėn ir besitęsiantys šio asmens teisių ar laisvių pažeidimai gali būti ištaisyti tik atnaujinus bylą.
+Papildyta straipsnio punktu:
+[Nr. XIII-2331](../pakeitimai/2019/XIII-2331.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12373
+
 2. Kai šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytiems asmenims negalima priimti nuosprendžio, nutarimo ar nutarties, nes administracinėn atsakomybėn patrauktas asmuo miręs arba suėjo baudžiamosios ar administracinės atsakomybės senaties terminai, paaiškėjusios naujos aplinkybės nustatomos atliekant šio kodekso 661 straipsnyje nurodytą tyrimą.
 
 659 straipsnis. Teisė paduoti prašymą atnaujinti administracinio nusižengimo bylą
@@ -9904,7 +9909,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2254](../pakeitimai/2016/XII-2254.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06343
 
-3) šio kodekso 658 straipsnio 1 dalies 6 punkte nurodytais pagrindais – administracinėn atsakomybėn patrauktas asmuo, jo teisių perėmėjas ar kitas atstovas;
+3) šio kodekso 658 straipsnio 1 dalies 6 ar 7 punkte nurodytais pagrindais – administracinėn atsakomybėn patrauktas asmuo, jo teisių perėmėjas ar kitas atstovas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2331](../pakeitimai/2019/XIII-2331.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12373
 
 4) bet kuriuo šio kodekso 658 straipsnio 1 dalyje nurodytu pagrindu – Lietuvos Respublikos generalinis prokuroras ar jo įgaliotas prokuroras.
 
@@ -9916,7 +9923,9 @@ Straipsnio punkto pakeitimai:
 
 2. Prašymas atnaujinti administracinio nusižengimo bylą šio kodekso 658 straipsnio 1 dalies 5 punkte nurodytais pagrindais paduodamas Lietuvos Aukščiausiajam Teismui per tris mėnesius nuo nutarimo ar nutarties administracinio nusižengimo byloje įsiteisėjimo dienos. Asmenims, praleidusiems šį prašymo atnaujinti administracinio nusižengimo bylą padavimo terminą dėl priežasčių, kurias teismas pripažįsta svarbiomis, praleistas terminas gali būti atnaujintas. Prašymas atnaujinti praleistą prašymo padavimo terminą negali būti paduodamas praėjus daugiau kaip vieniems metams nuo nutarimo ar nutarties administracinio nusižengimo byloje įsiteisėjimo. Dėl šio termino atnaujinimo sprendžia šio kodekso 662 straipsnio 4 dalyje nurodyta teisėjų kolegija.
 
-3. Prašymas atnaujinti administracinio nusižengimo bylą šio kodekso 658 straipsnio 1 dalies 6 punkte nurodytais pagrindais paduodamas Lietuvos Aukščiausiajam Teismui per šešis mėnesius nuo tos dienos, kurią priimtas Jungtinių Tautų Žmogaus teisių komiteto sprendimas arba Europos Žmogaus Teisių Teismo sprendimas yra ar tapo galutinis.
+3. Prašymas atnaujinti administracinio nusižengimo bylą šio kodekso 658 straipsnio 1 dalies 6 ar 7 punkte nurodytais pagrindais paduodamas Lietuvos Aukščiausiajam Teismui per šešis mėnesius nuo tos dienos, kurią priimtas Jungtinių Tautų Žmogaus teisių komiteto sprendimas arba Europos Žmogaus Teisių Teismo sprendimas, arba Lietuvos Respublikos Konstitucinio Teismo sprendimas yra ar tapo galutinis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2331](../pakeitimai/2019/XIII-2331.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12373
 
 661 straipsnis. Administracinio nusižengimo bylos atnaujinimas dėl paaiškėjusių naujų aplinkybių
 
@@ -9998,13 +10007,18 @@ Straipsnio dalies pakeitimai:
 
 16. Nutarimas ar nutartis turi būti paskelbti ne vėliau kaip per dešimt darbo dienų nuo atnaujintos administracinio nusižengimo bylos išnagrinėjimo teismo posėdyje dienos, o jei byla sudėtinga ar didelės apimties, – per teismo nustatytą kuo trumpesnį laiką, bet ne vėliau kaip per trisdešimt darbo dienų.
 
-663 straipsnis. Administracinio nusižengimo bylos atnaujinimas dėl Jungtinių Tautų Žmogaus teisių komiteto arba Europos Žmogaus Teisių Teismo sprendimo
+663 straipsnis. Administracinio nusižengimo bylos atnaujinimas dėl Jungtinių Tautų Žmogaus teisių komiteto sprendimo arba Europos Žmogaus Teisių Teismo sprendimo, arba Lietuvos Respublikos Konstitucinio Teismo sprendimo
 
 1. Prašymas atnaujinti administracinio nusižengimo bylą šio kodekso 658 straipsnio 1 dalies 6 punkte nurodytu pagrindu kartu su Jungtinių Tautų Žmogaus teisių komiteto sprendimu arba Europos Žmogaus Teisių Teismo galutiniu sprendimu ir jų vertimais į lietuvių kalbą paduodami Lietuvos Aukščiausiajam Teismui.
 
-2. Šio straipsnio 1 dalyje nurodyto prašymo priėmimo ir administracinio nusižengimo bylos atnaujinimo klausimas sprendžiamas, atnaujinta administracinio nusižengimo byla Lietuvos Aukščiausiajame Teisme nagrinėjama taikant atitinkamai Baudžiamojo proceso kodekso 459, 460 straipsnių nuostatas. Atnaujinęs administracinio nusižengimo bylą, teismas turi įgaliojimus sustabdyti toje byloje priimtų nutarimų ir nutarčių vykdymą.
+2. Prašymas atnaujinti administracinio nusižengimo bylą šio kodekso 658 straipsnio 1 dalies 7 punkte nurodytu pagrindu paduodamas Lietuvos Aukščiausiajam Teismui.
 
-3. Išnagrinėjęs atnaujintą administracinio nusižengimo bylą, teismas priima vieną iš šio kodekso 662 straipsnio 14 dalyje nurodytų sprendimų.
+3. Šio straipsnio 1 ar 2 dalyje nurodyto prašymo priėmimo ir administracinio nusižengimo bylos atnaujinimo klausimas sprendžiamas, atnaujinta administracinio nusižengimo byla Lietuvos Aukščiausiajame Teisme nagrinėjama taikant atitinkamai Baudžiamojo proceso kodekso 459, 460 straipsnių nuostatas. Atnaujinęs administracinio nusižengimo bylą, teismas turi įgaliojimus sustabdyti toje byloje priimtų nutarimų ir nutarčių vykdymą.
+
+4. Išnagrinėjęs atnaujintą administracinio nusižengimo bylą, teismas priima vieną iš šio kodekso 662 straipsnio 14 dalyje nurodytų sprendimų.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2331](../pakeitimai/2019/XIII-2331.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12373
 
 XXXIX SKYRIUS
 TURTINĖS ŽALOS IR TEISMO IŠLAIDŲ ATLYGINIMAS
@@ -11199,3 +11213,13 @@ Lietuvos Respublikos administracinių nusižengimų kodekso papildymo 188-1 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2390](../pakeitimai/2019/XIII-2390.md), 2019-07-23, paskelbta TAR 2019-08-02, i. k. 2019-12805
 Lietuvos Respublikos administracinių nusižengimų kodekso papildymo 370-1 straipsniu ir 370-1, 589 straipsnių ir priedo pakeitimo įstatymas
+
+83.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2331](../pakeitimai/2019/XIII-2331.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12373
+Lietuvos Respublikos administracinių nusižengimų kodekso 658, 659, 660 ir 663 straipsnių pakeitimo įstatymas
+
+84.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2339](../pakeitimai/2019/XIII-2331.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12402
+Lietuvos Respublikos administracinių nusižengimų kodekso 542 straipsnio pakeitimo įstatymas
