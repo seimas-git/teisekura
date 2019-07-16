@@ -66,12 +66,19 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-950](../../pakeitimai/2017/XIII-950.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21661
 
-7) Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečiams ir jų šeimos nariams, kuriems buvo išduoti dokumentai, patvirtinantys ar suteikiantys teisę gyventi Lietuvos Respublikoje. Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečio šeimos nariais laikomi sutuoktinis arba asmuo, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginiai palikuonys, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, įskaitant sutuoktinio arba asmens, su kuriuo sudaryta registruotos partnerystės sutartis, tiesioginius palikuonis, kuriems nesukakę 21 metai arba kurie yra išlaikytiniai, Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečio, sutuoktinio ar asmens, su kuriuo sudaryta registruotos partnerystės sutartis, išlaikomi giminaičiai pagal tiesiąją aukštutinę liniją;
+7) Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečiams ir jų šeimos nariams, kuriems buvo išduoti dokumentai, patvirtinantys ar suteikiantys teisę gyventi Lietuvos Respublikoje;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2344](../../pakeitimai/2019/XIII-2344.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12435
 
 8) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas dirbti sezoninį darbą Lietuvos Respublikoje;
 
 9) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas laikinai gyventi Lietuvos Respublikoje kaip perkeltiems įmonės viduje.
-TAR pastaba. 5 straipsnio 1 dalies 9 punktas įsigalioja 2017-06-01.
+
+10) Lietuvos Respublikoje gyvenusiems Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems buvo išduoti leidimai laikinai gyventi Lietuvos Respublikoje.
+10 punkto redakcija, įsigaliojanti  Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną:
+10) Lietuvos Respublikoje gyvenusiems Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems buvo išduoti leidimai laikinai gyventi Lietuvos Respublikoje.
+Papildyta straipsnio punktu:
+[Nr. XIII-2344](../../pakeitimai/2019/XIII-2344.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12435
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-302](../../pakeitimai/2017/XIII-302.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06978
@@ -158,7 +165,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 paramos mirties atveju
@@ -236,4 +243,9 @@ Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 5 straipsnio pak
 11.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-950](../../pakeitimai/2017/XIII-950.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21661
+Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 5 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2344](../../pakeitimai/2019/XIII-2344.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12435
 Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 5 straipsnio pakeitimo įstatymas
