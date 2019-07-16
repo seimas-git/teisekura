@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2015-12-14, i. k. 2015-19697
+
 LIETUVOS RESPUBLIKOS
 CIVILINĖS BŪKLĖS AKTŲ REGISTRAVIMO
 ĮSTATYMAS
@@ -129,7 +131,9 @@ SANTUOKŲ REGISTRAVIMAS IR APSKAITA
 
 2. Šio straipsnio 1 dalyje nurodytame prašyme norintys susituokti asmenys turi patvirtinti, kad yra įvykdytos visos Lietuvos Respublikos civilinio kodekso 3.12–3.17 straipsniuose nustatytos santuokos sudarymo sąlygos.
 
-3. Užsieniečiai, paduodami prašymą įregistruoti santuoką, privalo pateikti savo kilmės valstybės kompetentingos institucijos išduotą dokumentą, patvirtinantį, kad pagal kilmės valstybės teisę santuokai nėra kliūčių. Jeigu nuolat Lietuvos Respublikoje gyvenantis asmuo be pilietybės, pabėgėlis ar užsienietis, kuriam suteikta papildoma apsauga Lietuvos Respublikoje, šio dokumento pateikti negali, jis pateikia pasirašytą deklaraciją, kuria patvirtina, kad nėra kliūčių sudaryti santuoką. Deklaracijos, kuria patvirtinamas kliūčių sudaryti santuoką nebuvimas, formą tvirtina teisingumo ministras.
+3. Užsieniečiai, paduodami prašymą įregistruoti santuoką, privalo pateikti savo kilmės valstybės kompetentingos institucijos išduotą dokumentą, patvirtinantį, kad pagal kilmės valstybės teisę santuokai nėra kliūčių. Jeigu nuolat Lietuvos Respublikoje gyvenantis asmuo be pilietybės, pabėgėlis ar užsienietis, kuriam suteikta papildoma apsauga Lietuvos Respublikoje, šio dokumento pateikti negali, jis pateikia pasirašytą deklaraciją, kuria patvirtina, kad nėra kliūčių sudaryti santuoką. Deklaracijos, kuria patvirtinamas kliūčių sudaryti santuoką nebuvimas, formą tvirtina teisingumo ministras. Užsieniečiai, išskyrus Europos Sąjungos ir Europos laisvosios prekybos asociacijos valstybių narių piliečius, taip pat privalo pateikti teisėtą buvimą Lietuvos Respublikoje patvirtinančius dokumentus. Jeigu civilinės metrikacijos įstaigai kyla abejonių dėl užsieniečio, išskyrus Europos Sąjungos ir Europos laisvosios prekybos asociacijos valstybių narių piliečius, teisėto buvimo Lietuvos Respublikoje, ji kreipiasi išvados į Valstybės sienos apsaugos tarnybą prie Lietuvos Respublikos vidaus reikalų ministerijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2340](../../pakeitimai/2019/XIII-2340.md), 2019-07-16, paskelbta TAR 2019-07-30, i. k. 2019-12536
 
 4. Prašymas įregistruoti santuoką netenka galios, jeigu bent vienas iš jį padavusių asmenų nustatytu laiku neatvyksta įregistruoti santuokos arba šis prašymas atsiimamas.
 
@@ -250,4 +254,11 @@ Kituose teisės aktuose vartojami dokumentų pavadinimai „gimimo liudijimas“
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2340](../../pakeitimai/2019/XIII-2340.md), 2019-07-16, paskelbta TAR 2019-07-30, i. k. 2019-12536
+Lietuvos Respublikos civilinės būklės aktų registravimo įstatymo Nr. XII-2111 15 straipsnio pakeitimo įstatymas
