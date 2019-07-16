@@ -1079,10 +1079,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-1310](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10963
 
-16) jis yra Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos pilietis, kuris ketina dirbti ar užsiimti kita teisėta veikla Lietuvos Respublikoje.
-16 punkto redakcija, įsigaliojanti Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną:
 16) jis yra Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos pilietis, kuris ketina dirbti ar užsiimti kita teisėta veikla Lietuvos Respublikoje.
 Papildyta straipsnio punktu:
+[Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
+Straipsnio punkto pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 
 2. Leidimas laikinai gyventi užsieniečio prašymu naujai įforminamas, jeigu:
@@ -1639,20 +1639,20 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XIII-1310](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10963
 
-495 straipsnis. Leidimo laikinai gyventi išdavimas Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiui, kuris ketina dirbti ar užsiimti kita teisėta veikla Lietuvos Respublikoje
+495 straipsnis. Leidimo laikinai gyventi išdavimas Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiui, kuris ketina dirbti ar užsiimti kita teisėta veikla Lietuvos Respublikoje
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 
-1. Leidimas laikinai gyventi gali būti išduodamas ir keičiamas Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiui, kuris Lietuvos Respublikoje:
-
-1) dirba pagal darbo sutartį arba pateikiamas darbdavio įsipareigojimas jį įdarbinti pagal darbo sutartį;
-
-2) yra įmonės, kuri vykdo steigimo dokumentuose nurodytą veiklą Lietuvos Respublikoje, dalyvis ar vadovas ir jo atvykimo tikslas yra darbas toje įmonėje;
-
-3) užsiima kita teisėta veikla ar pateikia dokumentus, patvirtinančius, kad ketina užsiimti kita teisėta veikla, įskaitant individualią veiklą, kaip ji apibrėžiama Lietuvos Respublikos gyventojų pajamų mokesčio įstatyme.
-1 dalies redakcija, įsigaliojanti Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną:
 1. Leidimas laikinai gyventi gali būti išduodamas ir keičiamas Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiui, kuris Lietuvos Respublikoje:
+
 1) dirba pagal darbo sutartį arba pateikiamas darbdavio įsipareigojimas jį įdarbinti pagal darbo sutartį;
+
 2) yra įmonės, kuri vykdo steigimo dokumentuose nurodytą veiklą Lietuvos Respublikoje, dalyvis ar vadovas ir jo atvykimo tikslas yra darbas toje įmonėje;
+
 3) užsiima kita teisėta veikla ar pateikia dokumentus, patvirtinančius, kad ketina užsiimti kita teisėta veikla, įskaitant individualią veiklą, kaip ji apibrėžiama Lietuvos Respublikos gyventojų pajamų mokesčio įstatyme.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 
 2. Šio straipsnio 1 dalyje nurodytas užsienietis, ketinantis dirbti ar užsiimti veikla pagal reglamentuojamą profesiją, kaip ji apibrėžta Reglamentuojamų profesinių kvalifikacijų pripažinimo įstatyme, turi turėti dokumentą, patvirtinantį, kad atitinka Lietuvos Respublikos teisės aktuose nustatytas sąlygas užsiimti reglamentuojama profesine veikla.
 
@@ -2097,11 +2097,11 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1864](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00220
 
-13) jis yra Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos pilietis, kuris atvyksta į Lietuvos Respubliką dirbti (įskaitant nurodytoje valstybėje įsteigtos įmonės atsiunčiamą laikinai dirbti į įmonę Lietuvos Respublikoje pagal tarp šių įmonių sudarytą sutartį dėl paslaugų teikimo ar darbų atlikimo) ar užsiimti kita teisėta veikla.
-13 punkto redakcija, įsigaliojanti Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną:
 13) jis yra Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos pilietis, kuris atvyksta į Lietuvos Respubliką dirbti (įskaitant nurodytoje valstybėje įsteigtos įmonės atsiunčiamą laikinai dirbti į įmonę Lietuvos Respublikoje pagal tarp šių įmonių sudarytą sutartį dėl paslaugų teikimo ar darbų atlikimo) ar užsiimti kita teisėta veikla;
 Papildyta straipsnio punktu:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 
 14) jis yra įgijęs šio Įstatymo 71 straipsnio 1 dalies 11 punkte nurodytą teisę.
 Papildyta straipsnio punktu:
