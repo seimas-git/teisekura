@@ -570,7 +570,9 @@ Teisę gauti Respublikos Prezidento sutuoktinio valstybinę pensiją turi asmuo,
 
 Respublikos Prezidento sutuoktinio valstybinė pensija skiriama ir mokama Respublikos Prezidento, kurio įgaliojimai nutrūko pasibaigus jo kadencijai Lietuvos Respublikos Konstitucijos 88 straipsnyje nustatytais pagrindais, sutuoktiniui, jeigu jis yra Lietuvos Respublikos pilietis, sukakęs senatvės pensijos amžių arba yra pripažintas nedarbingu ar iš dalies darbingu, netekusiu 60 procentų ir daugiau darbingumo, neturi draudžiamųjų pajamų, kurių sąvoka suprantama taip, kaip ji apibrėžta Valstybinio socialinio draudimo įstatyme, ir negauna kitos valstybinės pensijos.
 
-Respublikos Prezidento sutuoktinio valstybinės pensijos dydis – 15 procentų Respublikos Prezidento darbo užmokesčio dydžio per mėnesį.
+Respublikos Prezidento sutuoktinio valstybinės pensijos dydis – 11,64 procento Respublikos Prezidento darbo užmokesčio dydžio per mėnesį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2300](../../pakeitimai/2019/XIII-2300.md), 2019-07-09, paskelbta TAR 2019-07-23, i. k. 2019-12124
 
 Respublikos Prezidento sutuoktinio valstybinės pensijos dydis nustatomas pagal Respublikos Prezidento darbo užmokesčio dydį, galiojantį tą mėnesį, už kurį ši pensija mokama. Pasikeitus Respublikos Prezidento darbo užmokesčiui, Respublikos Prezidento sutuoktinio valstybinės pensijos dydį pensiją mokanti institucija nustato iš naujo.
 
@@ -976,3 +978,8 @@ Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 3 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1555](../../pakeitimai/2018/XIII-1351.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17471
 Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 4 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2300](../../pakeitimai/2019/XIII-2300.md), 2019-07-09, paskelbta TAR 2019-07-23, i. k. 2019-12124
+Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 15-1 straipsnio pakeitimo įstatymas
