@@ -1467,6 +1467,13 @@ Straipsnio dalies pakeitimai:
 
 5. Su pareigūnu, kuris atleidžiamas iš vidaus tarnybos pagal šio statuto 72 straipsnio 1 dalies 2 punktą, Vyriausybės nustatyta tvarka gali būti sudaroma terminuota darbo sutartis dėl mentorystės ne ilgesniam kaip 2 metų laikotarpiui.
 
+701 straipsnis. Pareigūnų sielovada
+
+Pagal centrinių statutinių įstaigų vadovų susitarimus su tradicinėmis ir kitomis valstybės pripažintomis religinėmis bendruomenėmis ar bendrijomis gali būti vykdoma pareigūnų sielovada ir teikiamos su sielovada susijusios paslaugos. Šiais susitarimais nustatomos dvasininkų (kapelionų) teisės, pareigos, darbo sąlygos ir kompetencija.
+
+Papildyta straipsniu:
+[Nr. XIII-2316](../../pakeitimai/2019/XIII-2316.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12358
+
 DVYLIKTASIS SKIRSNIS
 GINČŲ SPRENDIMO VIDAUS TARNYBOJE YPATUMAI
 
@@ -1931,3 +1938,8 @@ Lietuvos Respublikos vidaus tarnybos statuto pakeitimo įstatymo Nr. XIII-1381 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1822](../../pakeitimai/2018/XIII-1381.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21844
 Lietuvos Respublikos vidaus tarnybos statuto pakeitimo įstatymo Nr. XIII-1381 1 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2316](../../pakeitimai/2019/XIII-2316.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12358
+Lietuvos Respublikos vidaus tarnybos statuto papildymo 70-1 straipsniu įstatymas
