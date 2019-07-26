@@ -356,6 +356,10 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 5. Pareigą saugoti konfidencialią informaciją (informaciją, kuri laikoma komercine (gamybine), profesine, valstybės ar tarnybos paslaptimi) ir atsakomybę už jos pažeidimą reglamentuoja įstatymai. Šio kodekso nustatyta tvarka darbo sutarties šalys gali sudaryti papildomus susitarimus dėl konfidencialios informacijos apsaugos.
 
+6. Darbo skelbime darbdavys privalo nurodyti informaciją apie siūlomo bazinio (tarifinio) darbo užmokesčio (valandinio atlygio arba mėnesinės algos, arba pareiginės algos pastoviosios dalies) dydį ir (arba) dydžio intervalą, išskyrus įstatymuose numatytus atvejus.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2327](../pakeitimai/2019/XIII-2327.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12397
+
 26 straipsnis. Darbuotojų lyčių lygybė ir nediskriminavimas kitais pagrindais
 
 1. Darbdavys privalo įgyvendinti lyčių lygybės ir nediskriminavimo kitais pagrindais principus. Tai reiškia, kad esant bet kokių darbdavio santykių su darbuotojais tiesioginė ir netiesioginė diskriminacija, priekabiavimas, seksualinis priekabiavimas, nurodymas diskriminuoti lyties, rasės, tautybės, kalbos, kilmės, socialinės padėties, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, narystės politinėje partijoje ar asociacijoje, religijos, tikėjimo, įsitikinimų ar pažiūrų, išskyrus atvejus dėl asmens išpažįstamos religijos, tikėjimo ar įsitikinimų dirbantiems religinėse bendruomenėse, bendrijose ar centruose, jeigu reikalavimas darbuotojui dėl išpažįstamos religijos, tikėjimo ar įsitikinimų, atsižvelgiant į religinės bendruomenės, bendrijos ar centro etosą, yra įprastas, teisėtas ir pateisinamas, ketinimo turėti vaiką (vaikų) pagrindu, dėl aplinkybių, nesusijusių su darbuotojų dalykinėmis savybėmis, ar kitais įstatymuose nustatytais pagrindais yra draudžiami.
@@ -2004,7 +2008,9 @@ DARBO UŽMOKESTIS
 
 2. Darbuotojo darbo užmokestį sudaro:
 
-1) bazinis (tarifinis) darbo užmokestis (valandinis atlygis arba mėnesinė alga);
+1) bazinis (tarifinis) darbo užmokestis (valandinis atlygis arba mėnesinė alga, arba pareiginės algos pastovioji dalis);
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2327](../pakeitimai/2019/XIII-2327.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12397
 
 2) papildoma darbo užmokesčio dalis, nustatyta šalių susitarimu ar mokama pagal darbo teisės normas ar darbovietėje taikomą darbo apmokėjimo sistemą;
 
@@ -3832,3 +3838,8 @@ Lietuvos Respublikos darbo kodekso 123 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1759](../pakeitimai/2018/XIII-1759.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20740
 Lietuvos Respublikos darbo kodekso 222 ir 240 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2327](../pakeitimai/2019/XIII-2327.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12397
+Lietuvos Respublikos darbo kodekso 25 ir 139 straipsnių pakeitimo įstatymas
