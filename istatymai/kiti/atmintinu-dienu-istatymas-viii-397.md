@@ -159,7 +159,9 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-861](../../pakeitimai/2017/XIII-859.md), 2017-12-07, paskelbta TAR 2017-12-13, i. k. 2017-20061
 [Nr. XIII-1951](../../pakeitimai/2019/XIII-1951.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00894
 
-34) birželio 14-oji – Gedulo ir vilties diena;
+34) birželio 14-oji – Gedulo ir vilties diena, Palaimintojo arkivyskupo Teofiliaus Matulionio diena;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2326](../../pakeitimai/2019/XIII-2326.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12396
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-859](../../pakeitimai/2017/XIII-859.md), 2017-12-07, paskelbta TAR 2017-12-13, i. k. 2017-20058
 [Nr. XIII-861](../../pakeitimai/2017/XIII-859.md), 2017-12-07, paskelbta TAR 2017-12-13, i. k. 2017-20061
@@ -680,4 +682,9 @@ Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakei
 10.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2271](../../pakeitimai/2019/XIII-2271.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11193
+Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2326](../../pakeitimai/2019/XIII-2326.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12396
 Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
