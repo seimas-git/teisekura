@@ -249,6 +249,14 @@ Straipsnio dalies pakeitimai:
 
 7. Ilgalaikio turto nusidėvėjimo minimalius ir maksimalius ekonominius normatyvus viešojo sektoriaus subjektams nustato Vyriausybė.
 
+8. Viešojo sektoriaus subjektai, išskyrus savivaldybių kontroliuojamus viešojo sektoriaus subjektus, apskaitą tvarko naudodami bendras viešojo sektoriaus finansų valdymo informacines sistemas.
+6 straipsnis papildomas 8 dalimi nuo 2020-01-01.
+8 dalies redakcija nuo 2022-01-01:
+8. Viešojo sektoriaus subjektai apskaitą tvarko naudodami bendras viešojo sektoriaus finansų valdymo informacines sistemas.
+TAR pastaba. 8 dalis taikoma nuo bendros viešojo sektoriaus finansų valdymo informacinės sistemos įdiegimo viešojo sektoriaus subjekte pagal Vyriausybės arba jos įgaliotos institucijos ar savivaldybės administracijos direktoriaus nustatytą perėjimo prie bendrų viešojo sektoriaus finansų valdymo informacinių sistemų naudojimo tvarką dienos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2313](../../pakeitimai/2019/XIII-2313.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12395
+
 Straipsnio pakeitimai:
 [Nr. IX-1263](../../pakeitimai/2002/IX-1263.md), 2002-12-10, Žin., 2002, Nr. 123-5548 (2002-12-24)
 [Nr. X-1178](../../pakeitimai/2007/X-1178.md), 2007-06-07, Žin., 2007, Nr. 68-2654 (2007-06-21)
@@ -689,7 +697,7 @@ Papildyta straipsniu:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                 VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
 
 Lietuvos Respublikos buhalterinės
 apskaitos įstatymo
@@ -922,3 +930,8 @@ Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 papildymo 26 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2238](../../pakeitimai/2019/XIII-2238.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10360
 Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 10-3 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2313](../../pakeitimai/2019/XIII-2313.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12395
+Lietuvos Respublikos buhalterinės apskaitos įstatymo Nr. IX-574 6 straipsnio pakeitimo įstatymas
