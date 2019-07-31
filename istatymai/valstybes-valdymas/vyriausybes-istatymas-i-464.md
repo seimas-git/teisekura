@@ -653,6 +653,35 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 Papildyta straipsniu:
 [Nr. XIII-934](../../pakeitimai/2017/XIII-934.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21609
 
+302 straipsnis. Vyriausybės strateginės analizės centras
+
+1. Vyriausybės strateginės analizės centras yra viešoji įstaiga, kurios savininkė yra valstybė, o savininko teises ir pareigas įgyvendina Vyriausybė arba jos įgaliota institucija.
+
+2. Vyriausybės strateginės analizės centras yra ekspertinė institucija, teikianti Vyriausybei ir ministerijoms nepriklausomą, tiriamąja veikla grįstą informaciją, reikalingą įrodymais pagrįstiems viešosios politikos sprendimams priimti. Vyriausybės strateginės analizės centras veikia pagal Vyriausybės tvirtinamus įstatus.
+
+3. Vyriausybės strateginės analizės centras:
+
+1) atlieka tyrimus ir vertinimus, rengia prognozes strateginiais klausimais;
+
+2) remdamasis atliktų tyrimų ir vertinimų rezultatais, teikia išvadas Vyriausybei dėl valstybės valdymo sričių tobulinimo;
+
+3) telkia valstybės institucijų ir įstaigų, kitų organizacijų turimas analitines kompetencijas į bendradarbiavimo tinklą ir koordinuoja šio tinklo veiklą;
+
+4) konsultuoja valstybės ir savivaldybių institucijas ir įstaigas metodiniais klausimais dėl įrodymais grįstų sprendimų projektų rengimo;
+
+5) renka, apdoroja jo funkcijoms atlikti reikalingus duomenis, pagal kompetenciją teikia statistinę informaciją Vyriausybei ir ministerijoms;
+
+6) atlieka Lietuvos Respublikos technologijų ir inovacijų įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos profesinio mokymo įstatyme, Lietuvos Respublikos užimtumo įstatyme ir kituose teisės aktuose nustatytas funkcijas.
+
+4. Vyriausybės strateginės analizės centro lėšas sudaro valstybės biudžeto asignavimai, pajamos už suteiktas paslaugas, lėšos, gautos kaip parama, ir kitos gautos lėšos.
+
+5. Vyriausybės strateginės analizės centras turi teisę gauti iš valstybės ir savivaldybių institucijų, įstaigų, įmonių ir kitų organizacijų, valstybės registrų ir informacinių sistemų visą jo funkcijoms atlikti reikalingą informaciją.
+
+6. Vyriausybės strateginės analizės centras gali būti organizacijų, veikiančių su jo veikla susijusiose srityse, narys.
+
+Papildyta straipsniu:
+[Nr. XIII-2366](../../pakeitimai/2019/XIII-2366.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12445
+
 31 straipsnis. Ministro politinio (asmeninio) pasitikėjimo valstybės tarnautojai ir visuomeniniai konsultantai
 
 1. Ministro politinio (asmeninio) pasitikėjimo valstybės tarnautojai – viceministrai, ministerijos kancleris, ministro patarėjas (patarėjai), ministro atstovas spaudai ir kiti ministro politinio (asmeninio) pasitikėjimo valstybės tarnautojai – padeda ministrui suformuoti politines nuostatas ir prioritetus, priimti sprendimus ir juos įgyvendinti.
@@ -1301,3 +1330,8 @@ Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 6, 13, 18, 22, 24, 26, 29-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2234](../../pakeitimai/2019/XIII-2234.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10353
 Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 22 ir 35 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2366](../../pakeitimai/2019/XIII-2366.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12445
+Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 papildymo 30-2 straipsniu įstatymas
