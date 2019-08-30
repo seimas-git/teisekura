@@ -97,11 +97,15 @@ TIKSLINIŲ KOMPENSACIJŲ SKYRIMO IR MOKĖJIMO TVARKA
 
 8. Tikslinė kompensacija asmeniui, kuris yra kreipęsis į teismą ar prokurorą, ar globos ir rūpybos instituciją dėl slaugomo asmens pripažinimo neveiksniu tam tikroje srityje ar ribotai veiksniu tam tikroje srityje arba globos (rūpybos) nustatymo (toliau – slaugantis asmuo), mokama jo prašymu tol, kol išlieka visos šio straipsnio 5 dalyje nurodytos aplinkybės ir kol asmuo, kuris yra kreipęsis į prokurorą ar globos ir rūpybos instituciją dėl slaugomo asmens pripažinimo neveiksniu tam tikroje srityje ar ribotai veiksniu tam tikroje srityje arba globos (rūpybos) nustatymo, atitinka bent vieną iš šio straipsnio 7 dalyje nurodytų sąlygų, tačiau ne ilgiau, negu įsiteisėja teismo sprendimas dėl asmens pripažinimo neveiksniu tam tikroje srityje ar ribotai veiksniu tam tikroje srityje ir globos (rūpybos) nustatymo.
 
-9. Savivaldybės administracija per 15 darbo dienų nuo prašymo skirti tikslinę kompensaciją, paskirtą tikslinę kompensaciją mokėti slaugančiam asmeniui ar atnaujinti (pratęsti) tikslinės kompensacijos mokėjimą ir visų socialinės apsaugos ir darbo ministro nustatyta kreipimosi dėl tikslinių kompensacijų skyrimo ir mokėjimo, tikslinių kompensacijų skyrimo ir mokėjimo tvarka pateiktų dokumentų arba trūkstamų dokumentų gavimo savivaldybės administracijoje dienos privalo priimti sprendimą dėl tikslinės kompensacijos skyrimo, mokėjimo atnaujinimo (pratęsimo) arba paskirtos tikslinės kompensacijos mokėjimo slaugančiam asmeniui ir apie tai raštu pranešti pareiškėjui.
+9. Savivaldybės administracija per 15 darbo dienų nuo prašymo skirti tikslinę kompensaciją, paskirtą tikslinę kompensaciją mokėti slaugančiam asmeniui ar atnaujinti (pratęsti) tikslinės kompensacijos mokėjimą ir visų socialinės apsaugos ir darbo ministro nustatyta kreipimosi dėl tikslinių kompensacijų skyrimo ir mokėjimo, tikslinių kompensacijų skyrimo ir mokėjimo tvarka pateiktų dokumentų arba trūkstamų dokumentų gavimo savivaldybės administracijoje dienos (kai šio įstatymo 7 straipsnio 2 dalyje nustatytu atveju atskiras prašymas atnaujinti tikslinės kompensacijos mokėjimą neteikiamas, – nuo informacijos apie šio įstatymo 7 straipsnio 1 dalyje nurodytų aplinkybių išnykimą gavimo iš valstybės ir savivaldybės institucijų, įstaigų, įmonių bei organizacijų savivaldybės administracijoje dienos) privalo priimti sprendimą dėl tikslinės kompensacijos skyrimo, mokėjimo atnaujinimo (pratęsimo) arba paskirtos tikslinės kompensacijos mokėjimo slaugančiam asmeniui ir apie tai raštu pranešti pareiškėjui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2416](../../pakeitimai/2019/XIII-2416.md), 2019-08-20, paskelbta TAR 2019-08-30, i. k. 2019-13754
 
 10. Tikslinės kompensacijos mokamos už praėjusį mėnesį.
 
-11. Tikslinės kompensacijos gavėjo mirties atveju apskaičiuotos tikslinės kompensacijos sumos, kurios jam priklausė ir kurių jis dėl mirties negavo, išmokamos mirusiojo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio tikslinės kompensacijos gavėjo turtas, kai jie pateikia paveldėjimo teisės liudijimą, ir (arba) mirusįjį pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą.
+11. Mirus tikslinės kompensacijos gavėjui, jį laidojusiam asmeniui, kuris pirmas kreipiasi, išmokama mirusio tikslinės kompensacijos gavėjo negauta praėjusio mėnesio tikslinė kompensacija ir tikslinė kompensacija už tą mėnesį, kurį tikslinės kompensacijos gavėjas mirė. Kitos tikslinės kompensacijos gavėjui priklausančios apskaičiuotos tikslinės kompensacijos sumos, kurios jam nebuvo išmokėtos dėl mirties, išmokamos mirusiojo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio asmens turtas, pateikusiems paveldėjimo teisės liudijimą, ir (ar) mirusįjį pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2416](../../pakeitimai/2019/XIII-2416.md), 2019-08-20, paskelbta TAR 2019-08-30, i. k. 2019-13754
 
 6 straipsnis. Tikslinių kompensacijų skyrimo ir mokėjimo terminai
 
@@ -121,7 +125,9 @@ TIKSLINIŲ KOMPENSACIJŲ SKYRIMO IR MOKĖJIMO TVARKA
 
 1. Tikslinės kompensacijos neskiriamos, o paskirtosios nemokamos:
 
-1) jeigu asmuo, turintis teisę gauti tikslinę kompensaciją, gyvena švietimo įstaigoje, o likęs be tėvų globos vaikas ir (ar) vaikas, patiriantis socialinę riziką, – ir socialinės globos įstaigoje arba jeigu asmeniui, turinčiam teisę gauti tikslinę kompensaciją, palaikomojo gydymo ir slaugos ligoninėje teikiamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų apmokamos slaugos, palaikomojo gydymo, paliatyviosios pagalbos, socialinės paslaugos ir patarnavimai;
+1) jeigu asmuo, turintis teisę gauti tikslinę kompensaciją, gyvena švietimo įstaigoje, o likęs be tėvų globos vaikas ir (ar) vaikas, patiriantis socialinę riziką, – ir socialinės globos įstaigoje arba jeigu asmeniui, turinčiam teisę gauti tikslinę kompensaciją, palaikomojo gydymo ir slaugos ligoninėje ar asmens sveikatos priežiūros įstaigos slaugos skyriuje arba šios įstaigos bendrajame skyriuje įsteigtoje vietoje neįgaliojo asmens slaugai teikiamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų apmokamos slaugos, palaikomojo gydymo, paliatyviosios pagalbos, socialinės paslaugos ir patarnavimai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2416](../../pakeitimai/2019/XIII-2416.md), 2019-08-20, paskelbta TAR 2019-08-30, i. k. 2019-13754
 
 2) asmens, turinčio teisę gauti tikslinę kompensaciją, kardomojo kalinimo (suėmimo) metu;
 
@@ -131,7 +137,9 @@ TIKSLINIŲ KOMPENSACIJŲ SKYRIMO IR MOKĖJIMO TVARKA
 
 5) jeigu asmuo, turintis teisę gauti tikslinę kompensaciją, persikėlė nuolat gyventi į kitą valstybę.
 
-2. Atsiradus kuriai nors iš šio straipsnio 1 dalies 1–4 punktuose nurodytų aplinkybių, paskirtos tikslinės kompensacijos mokėjimas sustabdomas nuo kitos dienos po šios aplinkybės atsiradimo dienos. Atsiradus šio straipsnio 1 dalies 5 punkte nurodytai aplinkybei, paskirtos tikslinės kompensacijos mokėjimas nutraukiamas nuo mėnesio, einančio po to mėnesio, kurį ši aplinkybė atsirado, pirmos dienos, jeigu Lietuvos Respublikos tarptautinėse sutartyse ar Europos Sąjungos teisės aktuose nenustatyta kitaip. Išnykus šio straipsnio 1 dalyje nurodytoms aplinkybėms, tikslinė kompensacija skiriama arba, gavus šio įstatymo 5 straipsnio 4 dalyje nurodyto asmens prašymą ir visus reikiamus dokumentus, tikslinės kompensacijos mokėjimas atnaujinamas nuo kitos dienos po atitinkamos aplinkybės išnykimo dienos, jeigu asmens teisė gauti tikslinę kompensaciją yra išlikusi.
+2. Atsiradus kuriai nors iš šio straipsnio 1 dalies 1–4 punktuose nurodytų aplinkybių, paskirtos tikslinės kompensacijos mokėjimas sustabdomas nuo kitos dienos po šios aplinkybės atsiradimo dienos. Atsiradus šio straipsnio 1 dalies 5 punkte nurodytai aplinkybei, paskirtos tikslinės kompensacijos mokėjimas nutraukiamas nuo mėnesio, einančio po to mėnesio, kurį ši aplinkybė atsirado, pirmos dienos, jeigu Lietuvos Respublikos tarptautinėse sutartyse ar Europos Sąjungos teisės aktuose nenustatyta kitaip. Išnykus šio straipsnio 1 dalyje nurodytoms aplinkybėms, tikslinė kompensacija skiriama arba, gavus šio įstatymo 5 straipsnio 4 dalyje nurodyto asmens prašymą ir visus reikiamus dokumentus arba gavus informaciją iš valstybės ir savivaldybės institucijų, įstaigų, įmonių bei organizacijų, tikslinės kompensacijos mokėjimas atnaujinamas nuo kitos dienos po atitinkamos aplinkybės išnykimo dienos, jeigu asmens teisė gauti tikslinę kompensaciją yra išlikusi. Gavus informaciją apie šio straipsnio 1 dalyje nurodytų aplinkybių išnykimą iš valstybės ir savivaldybės institucijų, įstaigų, įmonių bei organizacijų, tikslinės kompensacijos mokėjimas atnaujinamas be atskiro šio įstatymo 5 straipsnio 4 dalyje nurodyto asmens prašymo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2416](../../pakeitimai/2019/XIII-2416.md), 2019-08-20, paskelbta TAR 2019-08-30, i. k. 2019-13754
 
 3. Pasibaigus tikslinės kompensacijos skyrimo laikotarpiui, tikslinės kompensacijos mokėjimas nutraukiamas nuo kito mėnesio pirmos dienos po to, kai pasibaigė tikslinės kompensacijos skyrimo laikotarpis. Jeigu pakartotinai vertinant specialiuosius poreikius asmeniui vėl nustatomas specialusis poreikis, bet prašymą dėl kompensacijos mokėjimo pratęsimo asmuo pateikia po to, kai tikslinės kompensacijos mokėjimas jau nutrauktas, tikslinės kompensacijos mokėjimas atnaujinamas ir tikslinė kompensacija išmokama už visą praėjusį laikotarpį, bet ne daugiau kaip už 12 mėnesių nuo tos dienos, kurią buvo pateiktas prašymas pratęsti tikslinės kompensacijos mokėjimą ir visi reikiami dokumentai.
 
@@ -236,3 +244,8 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 ir 7 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1263](../../pakeitimai/2018/XIII-1263.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10489
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2416](../../pakeitimai/2019/XIII-2416.md), 2019-08-20, paskelbta TAR 2019-08-30, i. k. 2019-13754
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 5 ir 7 straipsnių pakeitimo įstatymas
