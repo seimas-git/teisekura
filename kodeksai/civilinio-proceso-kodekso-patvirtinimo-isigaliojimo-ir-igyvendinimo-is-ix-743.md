@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2002, Nr. 36-1340; Žin. 2002, Nr.42-0, i. k. 1021010KODE00IX-743
 
-TAR pastaba. Įstatymas Nr. XIII-1934 taikomas parduodant turtą iš varžytynių, kurios paskelbtos po šio įstatymo įsigaliojimo (2019-07-01), taip pat kai po šio įstatymo įsigaliojimo turtas parduodamas skolininko pasiūlytam pirkėjui ar perduodamas išieškotojui.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-1934](../pakeitimai/2019/XIII-1934.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00892
-Lietuvos Respublikos civilinio proceso kodekso 702, 704, 713, 715, 716, 717, 720, 724 ir 746 straipsnių pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS
 CIVILINIO PROCESO KODEKSO PATVIRTINIMO, ĮSIGALIOJIMO IR ĮGYVENDINIMO
 ĮSTATYMAS
@@ -5072,9 +5067,13 @@ Straipsnio punkto pakeitimai:
 
 8) jeigu bylą išnagrinėjo neteisėtos sudėties teismas;
 
-9) jeigu pirmosios instancijos teismo sprendime (nutartyje, įsakyme ar nutarime) yra padaryta aiški teisės normos taikymo klaida, kuri galėjo turėti įtakos priimant neteisėtą sprendimą (nutartį, įsakymą ar nutarimą), ir sprendimas (nutartis, įsakymas ar nutarimas) nebuvo peržiūrėtas apeliacine tvarka.
+9) jeigu pirmosios instancijos teismo sprendime (nutartyje, įsakyme ar nutarime) yra padaryta aiški teisės normos taikymo klaida, kuri galėjo turėti įtakos priimant neteisėtą sprendimą (nutartį, įsakymą ar nutarimą), ir sprendimas (nutartis, įsakymas ar nutarimas) nebuvo peržiūrėtas apeliacine tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+
+10) Lietuvos Respublikos Konstitucinis Teismas, nagrinėdamas Lietuvos Respublikos Konstitucijos 106 straipsnio ketvirtojoje dalyje nurodyto asmens prašymą, pripažįsta, kad įstatymas ar kitas Seimo priimtas aktas, Respublikos Prezidento aktas ar Vyriausybės aktas (ar jų dalis), kurio (kurios) pagrindu priimtas asmens konstitucines teises ar laisves pažeidžiantis sprendimas, prieštarauja Konstitucijai.
+Papildyta straipsnio punktu:
+[Nr. XIII-2329](../pakeitimai/2019/XIII-2329.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12370
 
 2. Šio straipsnio 1 dalies 6 ir 8 punktuose nurodytais atvejais procesas neatnaujinamas, jeigu šiais pagrindais prašymą padavęs asmuo galėjo remtis apeliaciniame ar kasaciniame skunde.
 
@@ -5085,7 +5084,9 @@ Straipsnio pakeitimai:
 
 367 straipsnis. Prašymų atnaujinti procesą pateikimas
 
-1. Jeigu prašymas atnaujinti procesą grindžiamas šio Kodekso 366 straipsnio 1 dalies 1 punkte numatytu pagrindu, jis pateikiamas Lietuvos Aukščiausiajam Teismui.
+1. Jeigu prašymas atnaujinti procesą grindžiamas šio Kodekso 366 straipsnio 1 dalies 1 ar 10 punkte numatytu pagrindu, jis pateikiamas Lietuvos Aukščiausiajam Teismui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2329](../pakeitimai/2019/XIII-2329.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12370
 
 2. Jeigu prašymas atnaujinti procesą grindžiamas šio Kodekso 366 straipsnio 1 dalies 8 punkte numatytu pagrindu, jis pateikiamas tam teismui, kurio neteisėtos sudėties teismas išnagrinėjo bylą.
 
@@ -11364,3 +11365,8 @@ Lietuvos Respublikos civilinio proceso kodekso 80 straipsnio pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1934](../pakeitimai/2019/XIII-1934.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00892
 Lietuvos Respublikos civilinio proceso kodekso 702, 704, 713, 715, 716, 717, 720, 724 ir 746 straipsnių pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2329](../pakeitimai/2019/XIII-2329.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12370
+Lietuvos Respublikos civilinio proceso kodekso 366 ir 367 straipsnių pakeitimo įstatymas
