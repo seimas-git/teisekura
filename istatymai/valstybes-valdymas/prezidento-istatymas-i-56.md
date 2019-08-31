@@ -293,8 +293,6 @@ Straipsnio dalies pakeitimai:
 
 6. Sprendimą, ar kadenciją baigęs Respublikos Prezidentas žuvo dėl jo eitų Respublikos Prezidento pareigų, priima Lietuvos Respublikos Vyriausybės sudaryta laikinoji komisija, dalyvaujant joje teisėsaugos ir kitų kompetentingų institucijų atstovams.
 
-7. Respublikos Prezidentas laidojamas valstybės lėšomis.
-7 dalies redakcija nuo 2019-09-01:
 7. Respublikos Prezidentas laidojamas ir jo atminimas įamžinamas valstybės lėšomis Vyriausybės ir jos įgaliotos institucijos nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2301](../../pakeitimai/2019/XIII-2301.md), 2019-07-09, paskelbta TAR 2019-07-23, i. k. 2019-12108
