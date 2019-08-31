@@ -73,7 +73,9 @@ Straipsnio dalies pakeitimai:
 
 20. Valstybės biudžetas – Lietuvos Respublikos Seimo (toliau – Seimas) tvirtinamas valstybės biudžeto pajamų ir asignavimų planas biudžetiniams metams.
 
-21. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos fiskalinės drausmės įstatyme (toliau – Fiskalinės drausmės įstatymas), Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme (toliau – Viešojo sektoriaus atskaitomybės įstatymas) ir Lietuvos Respublikos valstybės skolos įstatyme (toliau – Valstybės skolos įstatymas).
+21. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos fiskalinės drausmės įstatyme (toliau – Fiskalinės drausmės įstatymas), Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme (toliau – Viešojo sektoriaus atskaitomybės įstatymas), Lietuvos Respublikos valstybės skolos įstatyme (toliau – Valstybės skolos įstatymas), Lietuvos Respublikos civilinės saugos įstatyme ir Lietuvos Respublikos nepaprastosios padėties įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2259](../../pakeitimai/2019/XIII-2259.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10929
 
 Straipsnio pakeitimai:
 [Nr. X-1354](../../pakeitimai/2007/X-1354.md), 2007-12-06, Žin., 2007, Nr. 132-5357 (2007-12-15)
@@ -356,7 +358,9 @@ Straipsnio pakeitimai:
 
 2. Vyriausybės rezervo lėšos naudojamos:
 
-1) ekstremaliosioms situacijoms likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies padengti;
+1) ekstremaliosioms situacijoms ar krizėms likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies padengti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2259](../../pakeitimai/2019/XIII-2259.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10929
 
 2) įsipareigojimams, susijusiems su dalyvavimu tarptautinėse operacijose, vykdyti;
 
@@ -1207,3 +1211,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 37 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2080](../../pakeitimai/2019/XIII-2080.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07319
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 15 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2259](../../pakeitimai/2019/XIII-2259.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10929
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2 ir 15 straipsnių pakeitimo įstatymas
