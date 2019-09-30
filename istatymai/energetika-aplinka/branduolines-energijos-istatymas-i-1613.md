@@ -771,7 +771,9 @@ Straipsnio pakeitimai:
 
 9. Pareiškėjas ar licencijos turėtojas užtikrina, kad TATENA, Euratomo inspektoriai ir Valstybinės atominės energetikos saugos inspekcijos ir kitų priežiūrą vykdančių institucijų ar įstaigų darbuotojai, turintys įgaliojimus lankytis branduolinės energetikos objekto aikštelėje ir (ar) branduolinės energetikos apsaugos zonose, įgaliojimus dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, netrukdomi galėtų patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, netrukdomi galėtų dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, taip pat sudaro jiems sąlygas pareigoms atlikti.
 
-10. Vykdant nusikalstamų veikų, galinčių sutrikdyti branduolinės energetikos objekto eksploatavimą, prevenciją, branduolinės energetikos objekto riboto patekimo zonoje gali būti tikrinami ir apžiūrimi joje esantys fiziniai asmenys, transporto priemonės, gabenami kroviniai bei jų dokumentai, taip pat gali būti ribojamas fizinių asmenų patekimas į šią zoną. Teisę tikrinti fizinius asmenis, transporto priemones, krovinius ir jų dokumentus bei riboti fizinių asmenų patekimą į riboto patekimo zoną turi Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos ir Policijos departamento prie Vidaus reikalų ministerijos pareigūnai, vadovaudamiesi jų teises ir pareigas reglamentuojančiais įstatymais.
+10. Vykdant nusikalstamų veikų, galinčių sutrikdyti branduolinės energetikos objekto eksploatavimą, prevenciją, branduolinės energetikos objekto riboto patekimo zonoje gali būti tikrinami ir apžiūrimi joje esantys fiziniai asmenys, transporto priemonės, gabenami kroviniai bei jų dokumentai, taip pat gali būti ribojamas fizinių asmenų patekimas į šią zoną. Teisę tikrinti fizinius asmenis, transporto priemones, krovinius ir jų dokumentus bei riboti fizinių asmenų patekimą į riboto patekimo zoną turi Viešojo saugumo tarnybos prie Vidaus reikalų ministerijos ir Policijos departamento prie Vidaus reikalų ministerijos pareigūnai, vadovaudamiesi jų teises ir pareigas reglamentuojančiais įstatymais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2156](../../pakeitimai/2019/XIII-2156.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09408
 
 11. Visų rūšių orlaiviams ir kitiems skraidymo aparatams draudžiama skraidyti virš branduolinės (atominės) elektrinės ir Vyriausybės ar jos įgaliotos institucijos ar įstaigos nustatytos neskraidymo zonos, išskyrus atvejus, kai skraidyti būtina dėl branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko statybos, eksploatavimo, eksploatavimo nutraukimo arba branduolinei ar radiologinei avarijai likviduoti.
 
@@ -1177,3 +1179,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 23 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1913](../../pakeitimai/2017/XIII-654.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00846
 Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 15, 16 ir 50 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2156](../../pakeitimai/2019/XIII-2156.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09408
+Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 36 straipsnio pakeitimo įstatymas
