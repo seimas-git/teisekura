@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2002, Nr. 36-1340; Žin. 2002, Nr.42-0, i. k. 1021010KODE00IX-743
 
+TAR pastaba. Įstatymas Nr. XIII-2285 taikomas ir vykdomosioms byloms, pradėtoms iki šio įstatymo įsigaliojimo (2019-10-01).
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
+Lietuvos Respublikos civilinio proceso kodekso 626, 628, 629, 668 ir 691 straipsnių pakeitimo įstatymas
+
 LIETUVOS RESPUBLIKOS
 CIVILINIO PROCESO KODEKSO PATVIRTINIMO, ĮSIGALIOJIMO IR ĮGYVENDINIMO
 ĮSTATYMAS
@@ -8615,6 +8620,10 @@ Straipsnio punkto pakeitimai:
 
 3. Kai turtas areštuotas ar nuosavybės teisės į turtą laikinai apribotos tos pačios ar paskesnės eilės kreditorių reikalavimams užtikrinti, išieškojimas iš šio turto nestabdomas. Šiuo atveju išieškojimas iš areštuoto turto ar lėšų vykdomas Sprendimų vykdymo instrukcijoje nustatyta tvarka.
 
+4. Jeigu mirusio skolininko turtą paveldi valstybė, išskyrus atvejus, kai vykdomas išieškojimas iš įkeisto turto, sustabdydamas vykdomąją bylą, antstolis privalo panaikinti skolininko turto areštą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
+
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
@@ -8648,6 +8657,10 @@ Straipsnio dalies pakeitimai:
 
 3. Sustabdžius vykdomąją bylą šio Kodekso 626 ir 627 straipsniuose numatytais pagrindais, antstolis gali imtis tik priemonių skolininko turtui surasti bei areštuoti.
 
+4. Vykdomoji byla, kurioje mirusio skolininko turtą paveldi valstybė, išskyrus atvejus, kai vykdomas išieškojimas iš įkeisto turto, sustabdoma tol, kol valstybės institucija Vyriausybės nustatyta tvarka realizuos valstybės paveldėtą skolininko turtą ir apmokės antstoliui vykdymo išlaidas, apskaičiuotas iki vykdomosios bylos sustabdymo dėl to, kad mirusio skolininko turtą paveldi valstybė.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
+
 629 straipsnis. Vykdomosios bylos nutraukimas
 
 1. Vykdomoji byla nutraukiama:
@@ -8672,9 +8685,13 @@ Straipsnio dalies pakeitimai:
 
 10) jeigu išieškotojas atsisakė priimti paimtus iš skolininko tam tikrus daiktus, nurodytus teismo sprendime;
 
-11) jeigu vykdomojoje byloje, kurioje išieškomos bylinėjimosi išlaidos į valstybės biudžetą, neišieškoma dėl to, kad skolininkas neturi turto ar pajamų, iš kurių gali būti išieškoma, ir likusi išieškoti bylinėjimosi išlaidų suma yra mažesnė negu šio Kodekso 96 straipsnio 6 dalyje nustatyta suma.
+11) jeigu vykdomojoje byloje, kurioje išieškomos bylinėjimosi išlaidos į valstybės biudžetą, neišieškoma dėl to, kad skolininkas neturi turto ar pajamų, iš kurių gali būti išieškoma, ir likusi išieškoti bylinėjimosi išlaidų suma yra mažesnė negu šio Kodekso 96 straipsnio 6 dalyje nustatyta suma;
 Papildyta straipsnio punktu:
 [Nr. XIII-1460](../pakeitimai/2018/XIII-1460.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11774
+
+12) jeigu valstybės institucija atliko šio Kodekso 628 straipsnio 4 dalyje nurodytus veiksmus.
+Papildyta straipsnio punktu:
+[Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
 
 2. Vykdomąją bylą nutraukus, visos vykdymo priemonės, kurių ėmėsi antstolis, antstolio patvarkymu panaikinamos. Jeigu skolininko turtas buvo areštuotas teismo nutartimi, apie vykdomosios bylos nutraukimą ir būtinumą panaikinti turto areštą antstolis savo patvarkymu praneša turtą areštavusiam teismui.
 
@@ -9235,9 +9252,10 @@ Straipsnio pakeitimai:
 
 1. Vykdant išieškojimą iš fizinių asmenų, išieškojimas negali būti nukreipiamas į buities, ūkio, darbo, mokymosi reikmenis ir kitą turtą, kurie būtini skolininko ar jo šeimos pragyvenimui, darbui pagal jo profesiją ar mokymuisi. Šio turto sąrašas nustatytas Sprendimų vykdymo instrukcijoje. Be to, išieškojimas negali būti nukreipiamas į pinigų sumą, neviršijančią Vyriausybės nustatytos vienos minimaliosios mėnesinės algos (MMA), visus būtinus vaikų ir neįgaliųjų reikmenis. Šių reikmenų sąrašas nustatytas Sprendimų vykdymo instrukcijoje.
 
-2. Vykdant išieškojimą iš valstybės, savivaldybės ar biudžetinių įstaigų, išieškojimas gali būti nukreipiamas tik į joms priklausančias pinigines lėšas. Vykdant išieškojimą iš valstybės ar biudžetinių įstaigų, išieškojimas negali būti nukreipiamas į valstybės iždo bendrąją sąskaitą Lietuvos Respublikos valstybės iždo įstatyme nustatytais atvejais.
+2. Vykdant išieškojimą iš valstybės, savivaldybės ar biudžetinių įstaigų, išieškojimas gali būti nukreipiamas tik į joms priklausančias pinigines lėšas, išskyrus atvejus, kai vykdomas išieškojimas iš įkeisto turto ir mirusio skolininko turtą paveldi valstybė. Vykdant išieškojimą iš valstybės ar biudžetinių įstaigų, išieškojimas negali būti nukreipiamas į valstybės iždo bendrąją sąskaitą Lietuvos Respublikos valstybės iždo įstatyme nustatytais atvejais.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+[Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
 
 3. Išieškojimas remiamo projekto vykdymo laikotarpiu ir projekto veiklos privalomojo tęstinumo laikotarpiu, nustatytu Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse, negali būti nukreipiamas į lėšas, gautas kaip Europos Sąjungos ar kitos tarptautinės finansinės paramos ar bendrojo finansavimo lėšos remiamam projektui vykdyti. Šis draudimas išieškoti netaikomas, kai remiamo projekto vykdymą kontroliuojančių institucijų iniciatyva lėšos išieškomos, nes buvo panaudotos pažeidžiant Europos Sąjungos, Lietuvos Respublikos teisės aktus ar tarptautines sutartis arba sutartis dėl šių lėšų suteikimo.
 
@@ -9486,9 +9504,10 @@ TURTO REALIZAVIMO TVARKA
 
 1. Turto realizavimas – tai areštuoto skolininkui ar įkaito davėjui nuosavybės teise priklausančio turto priverstinis pardavimas iš varžytynių, per įmones, kurios verčiasi turto prekyba ar perdirbimu, perdavimas išieškotojui ar realizavimas kita šiame Kodekse nustatyta tvarka.
 
-2. Areštuotą turtą, atsižvelgiant į arešto pagrindus ir turto rūšis, įstatymų nustatyta tvarka realizuoja antstolis, Valstybinė mokesčių inspekcija, vertybinių popierių viešosios apyvartos tarpininkai ir prekybos įmonės.
+2. Areštuotas turtas, atsižvelgiant į arešto pagrindus ir turto rūšis, realizuojamas šiame Kodekse, Vyriausybės ir Sprendimų vykdymo instrukcijoje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
+[Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
 
 692 straipsnis. Perduodamo valstybei turto realizavimas
 
@@ -11370,3 +11389,8 @@ Lietuvos Respublikos civilinio proceso kodekso 702, 704, 713, 715, 716, 717, 720
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2329](../pakeitimai/2019/XIII-2329.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12370
 Lietuvos Respublikos civilinio proceso kodekso 366 ir 367 straipsnių pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
+Lietuvos Respublikos civilinio proceso kodekso 626, 628, 629, 668 ir 691 straipsnių pakeitimo įstatymas
