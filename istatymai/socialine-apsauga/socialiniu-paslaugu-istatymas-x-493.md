@@ -197,7 +197,10 @@ Straipsnio naikinimas:
 
 4) viešuosius pirkimus reglamentuojančių teisės aktų nustatyta tvarka perka socialines paslaugas savo teritorijos gyventojams;
 
-5) jeigu reikia, teisės aktų, reglamentuojančių valstybės ir savivaldybių turto valdymą, naudojimą ir disponavimą, nustatyta tvarka perduoda savivaldybei priklausančias patalpas socialinių paslaugų įstaigoms panaudos pagrindais laikinai neatlygintinai valdyti ir naudotis;
+5) neteko galios 2019-10-01;
+TAR pastaba. Iki įstatymo Nr. XIII-2292 įsigaliojimo dienos (2019-10-01) sudarytos terminuotos savivaldybės turto panaudos sutartys galioja iki jų pabaigos dienos. Įsigaliojus šiam įstatymui, savivaldybės turto panaudos davėjai, Lietuvos Respublikos civilinio kodekso nustatyta tvarka įspėję panaudos gavėjus, nutraukia visas neterminuotas savivaldybės turto panaudos sutartis.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2292](../../pakeitimai/2019/XIII-2292.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12180
 
 6) steigia, pertvarko, reorganizuoja ir likviduoja socialinių paslaugų įstaigas bei užtikrina jų funkcionavimą;
 Straipsnio punkto pakeitimai:
@@ -1038,3 +1041,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 30 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1660](../../pakeitimai/2018/XIII-1660.md), 2018-11-20, paskelbta TAR 2018-11-27, i. k. 2018-19128
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 11, 13, 19 ir 31 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2292](../../pakeitimai/2019/XIII-2292.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12180
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 13 straipsnio pakeitimo įstatymas
