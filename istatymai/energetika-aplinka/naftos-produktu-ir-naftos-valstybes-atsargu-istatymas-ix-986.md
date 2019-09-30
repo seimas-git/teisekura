@@ -229,7 +229,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1450](../../pakeitimai/2018/XIII-1450.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11762
 
-3. Valstybės nuosavybės teise įgytas atsargas, taip pat susitarimų su įpareigotosiomis įmonėmis pagrindu kaupiamas ir tvarkomas atsargas Agentūra gali laikyti naftos produktų ar naftos sandėliuose (terminaluose) ar saugyklose, kuriuos (ar dalį kurių) Agentūra valdo turto patikėjimo, nuomos ar panaudos pagrindais, arba sandėliavimo (terminalo) paslaugų teikėjų dispozicijoje.
+3. Valstybės nuosavybės teise įgytas atsargas, taip pat susitarimų su įpareigotosiomis įmonėmis pagrindu kaupiamas ir tvarkomas atsargas Agentūra gali laikyti naftos produktų ar naftos sandėliuose (terminaluose) ar saugyklose, kuriuos (ar dalį kurių) Agentūra valdo turto patikėjimo ar nuomos pagrindais, arba sandėliavimo (terminalo) paslaugų teikėjų dispozicijoje.
+TAR pastaba. Iki įstatymo Nr. XIII-2287 įsigaliojimo dienos (2019-10-01) sudarytos terminuotos valstybės turto panaudos sutartys galioja iki jų pabaigos dienos. Įsigaliojus šiam įstatymui, valstybės turto panaudos davėjai, Lietuvos Respublikos civilinio kodekso nustatyta tvarka įspėję panaudos gavėjus, nutraukia visas neterminuotas valstybės turto panaudos sutartis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2287](../../pakeitimai/2019/XIII-2287.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12176
 
 4. Kai ketinama atsargas laikyti sandėliavimo (terminalo) paslaugų teikėjų dispozicijoje, Agentūra parenka konkretų atsargų sandėliavimo (terminalo) paslaugų teikėją Viešųjų pirkimų įstatymo nustatyta tvarka. Sandėliavimo (terminalo) paslaugų teikėjas, sudarydamas sutartį su Agentūra dėl atsargų laikymo, privalo įsipareigoti užtikrinti nekintantį, įvertinus natūralias netektis ir matavimo paklaidas, atsargų kiekį ir atsargų kokybę, atitinkančią šio įstatymo 8 straipsnyje nurodytus privalomuosius kokybės rodiklius.
 Straipsnio dalies pakeitimai:
@@ -505,3 +508,8 @@ Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2294](../../pakeitimai/2019/XIII-2294.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12182
 Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr. IX-986 2, 4, 7, 9, 21, 22 straipsnių ir priedo pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2287](../../pakeitimai/2019/XIII-2287.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12176
+Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr. IX-986 11 straipsnio pakeitimo įstatymas
