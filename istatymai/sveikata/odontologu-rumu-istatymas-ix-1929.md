@@ -338,7 +338,10 @@ RŪMŲ TURTAS
 
 7) kitas teisėtai įgytas turtas ir lėšos.
 
-2. Rūmai turi teisę gauti valstybės turtą panaudos sutarties pagrindu
+2. Neteko galios 2019-10-01.
+TAR pastaba. Iki įstatymo Nr. XIII-2288 įsigaliojimo dienos (2019-10-01) sudarytos terminuotos valstybės turto panaudos sutartys galioja iki jų pabaigos dienos. Įsigaliojus šiam įstatymui, valstybės turto panaudos davėjai, Lietuvos Respublikos civilinio kodekso nustatyta tvarka įspėję panaudos gavėjus, nutraukia visas neterminuotas valstybės turto panaudos sutartis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2288](../../pakeitimai/2019/XIII-2288.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12177
 
 ŠEŠTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -381,3 +384,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-888](../../pakeitimai/2010/XI-888.md), 2010-06-08, Žin., 2010, Nr. 71-3560 (2010-06-19), i. k. 1101010ISTA00XI-888
 Lietuvos Respublikos odontologų rūmų įstatymo 13 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2288](../../pakeitimai/2019/XIII-2288.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12177
+Lietuvos Respublikos odontologų rūmų įstatymo Nr. IX-1929 17 straipsnio pakeitimo įstatymas
