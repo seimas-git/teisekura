@@ -194,7 +194,10 @@ Asociacijos prezidiumą sudaro Asociacijos narių-Rūmų prezidentai, generalini
 
 Rūmai bei jų Asociacija vykdydami savo pareigas bendradarbiauja su valstybės institucijomis, miestų ir rajonų savivaldos organais remdamiesi šiuo įstatymu bei kitais Lietuvos Respublikos įstatymais ir teisės aktais.
 
-Rūmai bei jų Asociacija panaudos sutarties pagrindu gali naudotis valstybės ir savivaldybių turtu.
+10 straipsnio 2 dalis neteko galios nuo 2019-10-01.
+TAR pastaba. Iki įstatymo Nr. XIII-2399 įsigaliojimo dienos (2019-10-01) sudarytos terminuotos valstybės (savivaldybės) turto panaudos sutartys galioja iki jų pabaigos dienos. Įsigaliojus įstatymui Nr. XIII-2399, valstybės (savivaldybės) turto panaudos davėjai, Lietuvos Respublikos civilinio kodekso nustatyta tvarka įspėję panaudos gavėjus, nutraukia visas neterminuotas valstybės (savivaldybės) turto panaudos sutartis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2399](../../pakeitimai/2019/XIII-2399.md), 2019-07-25, paskelbta TAR 2019-07-26, i. k. 2019-12399
 
 Straipsnio pakeitimai:
 [Nr. VIII-1294](../../pakeitimai/1999/VIII-1294.md), 1999-07-07, Žin., 1999, Nr. 64-2071 (1999-07-23), i. k. 0991010ISTAIII-1294
@@ -234,3 +237,8 @@ Lietuvos Respublikos prekybos, pramonės ir amatų rūmų įstatymo 2, 3, 5, 9, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2700](../../pakeitimai/2016/XII-2700.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26478
 Lietuvos Respublikos prekybos, pramonės ir amatų rūmų įstatymo Nr. I-1093 5 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2399](../../pakeitimai/2019/XIII-2399.md), 2019-07-25, paskelbta TAR 2019-07-26, i. k. 2019-12399
+Lietuvos Respublikos prekybos, pramonės ir amatų rūmų įstatymo Nr. I-1093 10 straipsnio pakeitimo įstatymas
