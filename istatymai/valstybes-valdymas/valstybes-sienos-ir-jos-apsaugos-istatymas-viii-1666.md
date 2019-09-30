@@ -524,7 +524,9 @@ Valstybės sienos apsaugos tarnyba automatizuotu būdu kaupia ir tvarko duomenis
 
 12) pradeda administracinių nusižengimų teiseną, atlieka administracinių nusižengimų tyrimą ir surašo administracinių nusižengimų protokolus, taiko administracinio poveikio priemones;
 
-13) vykdo Lietuvos Respublikos branduolinės energijos įstatymo nustatyta tvarka pavestų saugoti objektų fizinę apsaugą;
+13) neteko galios 2019-10-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2155](../../pakeitimai/2019/XIII-2155.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09407
 
 14) organizuoja ir vykdo Valstybės sienos apsaugos tarnybos orlaivių skrydžius, Vyriausybės nustatyta tvarka bei valstybės ir savivaldybių institucijų ir įstaigų prašymu pagal sudarytas bendradarbiavimo sutartis naudoja Valstybės sienos apsaugos tarnybos orlaivius atliekant paieškos ir gelbėjimo darbus, teikiant medicinos pagalbą, gabenant donorų organus ir audinius, vykdant Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių įmonių, įrenginių ir turto ar jų teritorijų fizinę saugą, atliekant valstybinius geodezijos ir kartografijos darbus, padedant valstybės ir savivaldybių institucijoms ir įstaigoms įgyvendinti priskirtas funkcijas;
 Straipsnio punkto pakeitimai:
@@ -800,7 +802,7 @@ Jeigu Lietuvos Respublikos tarptautinėje sutartyje nustatytos kitokios nuostato
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Lietuvos Respublikos
 valstybės sienos ir jos
@@ -852,3 +854,8 @@ Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1867](../../pakeitimai/2018/XIII-1867.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21879
 Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 26 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2155](../../pakeitimai/2019/XIII-2155.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09407
+Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 23 straipsnio pakeitimo įstatymas
