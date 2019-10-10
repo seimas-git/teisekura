@@ -54,7 +54,6 @@ Savivaldybės gauna valstybės biudžeto dotacijų. Jų apskaičiavimo, tvirtini
 
 TREČIASIS SKIRSNIS
 SAVIVALDYBIŲ BIUDŽETAMS SKIRIAMŲ VALSTYBĖS BIUDŽETO DOTACIJŲ IR PROGNOZUOJAMŲ LĖŠŲ NUSTATYMO TVARKA
-TAR pastaba. Trečiojo skirsnio nuostatos taikomos rengiant Lietuvos Respublikos 2017 metų ir vėlesnių metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymų projektus.
 
 5 straipsnis. Valstybės biudžeto dotacijos ir jų dydžio nustatymas
 
@@ -70,14 +69,10 @@ TAR pastaba. Trečiojo skirsnio nuostatos taikomos rengiant Lietuvos Respublikos
 
 2) ugdymo reikmėms finansuoti vykdant Vietos savivaldos įstatymo 6 straipsnio 8 punkte nustatytą savarankiškąją savivaldybių funkciją ir Vietos savivaldos įstatymo 7 straipsnio 7 punkte nustatytą valstybinę (valstybės perduotą savivaldybėms) funkciją – pagal Vyriausybės ar jos įgaliotos institucijos nustatytą tvarką;
 TAR pastaba. 2 punkto nuostatos taikomos rengiant Lietuvos Respublikos 2020 metų ir vėlesnių metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymų projektus.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2099](../../pakeitimai/2019/XIII-2099.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07406
 
 3) Seimo, Vyriausybės patvirtintoms programoms ar priimtiems sprendimams vykdyti.
 
 3. Netenka galios 2017-12-14.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-808](../../pakeitimai/2017/XIII-808.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20002
 
 6 straipsnis. Prognozuojamos lėšos savivaldybių gyventojų pajamų mokesčiui ir išlaidų struktūrų skirtumams išlyginti
 
@@ -163,7 +158,6 @@ RODIKLIŲ TVIRTINIMAS, DERINIMAS, DOTACIJŲ IR LĖŠŲ PERVEDIMAS
 9) rodiklis R9 – savivaldybės teritorijoje esančių gyvenamųjų vietovių, kurioms suteiktas kurortinės teritorijos statusas, bendras plotas, kurio koeficientas K9 lygus 0,005.
 
 2. Savivaldybės gyventojų skaičius ir šio straipsnio 1 dalies 3, 4 ir 5 punktuose nurodyti rodikliai nustatomi pagal einamųjų biudžetinių metų sausio 1 dienos gyvenamąją vietą deklaravusių asmenų ir neturinčių gyvenamosios vietos asmenų apskaitos duomenis, paskelbtus Lietuvos Respublikos gyventojų registro tvarkytojo interneto svetainėje šio tvarkytojo nuostatuose nustatyta tvarka ir terminais. Šio straipsnio 1 dalies 1, 2, 6, 7, 8 ir 9 punktuose nurodyti rodikliai nustatomi pagal duomenis, paskelbtus praėjusių biudžetinių metų statistiką tvarkančių institucijų, įstaigų leidinių duomenų bazėse.
-TAR pastaba. 9 straipsnio nuostatos taikomos rengiant Lietuvos Respublikos 2016 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą.
 Straipsnio pakeitimai:
 [Nr. IX-1235](../../pakeitimai/2002/IX-1235.md), 2002-12-10, Žin., 2002, Nr. 123-5527 (2002-12-24)
 [Nr. X-1683](../../pakeitimai/2008/X-1683.md), 2008-07-03, Žin., 2008, Nr. 81-3184 (2008-07-17)
@@ -196,9 +190,8 @@ Straipsnio pakeitimai:
 
 2. Savivaldybės gyventojų skaičius ir šio straipsnio 1 dalies 3, 4 ir 5 punktuose nurodyti rodikliai nustatomi pagal einamųjų biudžetinių metų sausio 1 dienos gyvenamąją vietą deklaravusių asmenų ir neturinčių gyvenamosios vietos asmenų apskaitos duomenis, paskelbtus Lietuvos Respublikos gyventojų registro tvarkytojo interneto svetainėje šio tvarkytojo nuostatuose nustatyta tvarka ir terminais. Šio straipsnio 1 dalies 1, 2, 6, 7, 8 ir 9 punktuose nurodyti rodikliai nustatomi pagal duomenis, paskelbtus praėjusių biudžetinių metų statistiką tvarkančių institucijų, įstaigų leidinių duomenų bazėse.
 
-TAR pastaba. 91 straipsnio nuostatos taikomos rengiant Lietuvos Respublikos 2017 metų ir vėlesnių metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymų projektus.
-Papildyta straipsniu:
-[Nr. XII-2144](../../pakeitimai/2015/XII-2144.md), 2015-12-08, paskelbta TAR 2015-12-16, i. k. 2015-19846
+Straipsnio pakeitimai:
+[Nr. XIII-2467](../../pakeitimai/2019/XIII-2467.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16482
 
 10 straipsnis. Finansiniai rodikliai ir pervedimai
 
@@ -207,12 +200,16 @@ Papildyta straipsniu:
 1) pastoviąją gyventojų pajamų mokesčio dalį (procentais), tenkančią visų savivaldybių biudžetams nuo šio mokesčio pajamų į konsoliduotus valstybės biudžetą ir savivaldybių biudžetus, išskyrus fiksuoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gautas iš veiklos, kuria verčiamasi turint verslo liudijimą. Ateinančių metų pastovioji gyventojų pajamų mokesčio dalis (procentais) apskaičiuojama einamųjų metų pastoviąją gyventojų pajamų mokesčio dalį (procentais) koreguojant atsižvelgus į einamųjų ar ateinančių biudžetinių metų Seimo ir (ar) Vyriausybės sprendimų nulemtus savivaldybių pajamų pokyčius. Dėl Seimo ir (ar) Vyriausybės sprendimų nulemtų savivaldybių pajamų pokyčių, kurie mažintų savivaldybių biudžetų prognozuojamas pajamas, pastovioji gyventojų pajamų mokesčio dalis (procentais) koreguojama taip:
 
 a) jeigu mažėja savivaldybių iš gyventojų pajamų mokesčio gaunamos savivaldybių biudžetų prognozuojamos pajamos, naudojama suma apskaičiuojama pagal formulę:
-PSBGPM = GPMKVSBNS · GPM%(pt) – 0,5 · GPMKVSBNS, čia:
+PSBGPM = GPMKVSBNS · GPM%(pt) – 0,3 · GPMKVSBNS, čia:
 PSBGPM – savivaldybių biudžetų gyventojų pajamų mokesčio prognozuojama suma gyventojų pajamų mokesčio daliai (procentais) koreguoti;
 GPMKVSBNS – konsoliduota valstybės biudžeto ir savivaldybių biudžetų gyventojų pajamų mokesčio prognozuojama netekti suma;
 GPM%(pt) – einamųjų biudžetinių metų savivaldybių biudžetams patvirtinta pastovioji gyventojų pajamų mokesčio dalis (procentais), tenkanti visų savivaldybių biudžetams nuo šio mokesčio pajamų į konsoliduotus valstybės biudžetą ir savivaldybių biudžetus;
 
 b) jeigu mažėja kitos savivaldybių biudžetų gaunamos prognozuojamos pajamos, naudojama visa savivaldybių biudžetų kitų prognozuojamų netekti pajamų suma;
+TAR pastaba. 1 punkto nuostatos taikomos rengiant Lietuvos Respublikos 2020 metų ir vėlesnių metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymų projektus.
+
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2467](../../pakeitimai/2019/XIII-2467.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16482
 
 2) kintamąją gyventojų pajamų mokesčio dalį (procentais), tenkančią visų savivaldybių biudžetams nuo šio mokesčio pajamų į konsoliduotus valstybės biudžetą ir savivaldybių biudžetus, išskyrus fiksuoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gautas iš veiklos, kuria verčiamasi turint verslo liudijimą, kuri gali būti skiriama bent vienam iš šių tikslų:
 
@@ -510,3 +507,8 @@ Lietuvos Respublikos savivaldybių biudžetų pajamų nustatymo metodikos įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2099](../../pakeitimai/2019/XIII-2099.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07406
 Lietuvos Respublikos savivaldybių biudžetų pajamų nustatymo metodikos įstatymo Nr. VIII-385 5, 10 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2467](../../pakeitimai/2019/XIII-2467.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16482
+Lietuvos Respublikos savivaldybių biudžetų pajamų nustatymo metodikos įstatymo Nr. VIII-385 10 straipsnio pakeitimo įstatymas
