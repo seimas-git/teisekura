@@ -66,7 +66,9 @@ Straipsnio dalies pakeitimai:
 
 2) asmeninio ūkio žemės naudotojai – jų naudojamus asmeninio ūkio žemės sklypus;
 
-3) privačių žemės sklypų savininkai – tarp jų nuosavybės teise valdomų žemės sklypų įsiterpusius valstybinės žemės ūkio paskirties žemės plotus, neviršijančius Žemės reformos įstatyme nustatyto dydžio, jeigu šiuose valstybinės žemės ūkio paskirties žemės plotuose pagal teisės aktų nuostatas, reglamentuojančias žemės sklypų formavimą, negalima suformuoti racionalių ribų ir dydžio žemės ūkio paskirties žemės sklypų.
+3) privačių žemės sklypų savininkai – tarp jų nuosavybės teise valdomų žemės sklypų įsiterpusius valstybinės žemės ūkio paskirties žemės plotus, ne didesnius kaip 3 ha. Pirmumo teisė pirkti įsiterpusį valstybinės žemės ūkio paskirties žemės plotą taikoma jį nuomojančiam ar laikinai naudojančiam besiribojančio žemės sklypo savininkui.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2465](../../pakeitimai/2019/XIII-2465.md), 2019-10-10, paskelbta TAR 2019-10-29, i. k. 2019-17211
 
 3. Žemės ūkio paskirties žemės sklypų formavimo eiliškumas asmenims, nurodytiems šio straipsnio 2 dalyje, nustatomas Žemės reformos įstatyme.
 
@@ -209,3 +211,8 @@ Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo įstatymo Nr. I
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1132](../../pakeitimai/2018/XIII-1132.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07484
 Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo įstatymo Nr. IX-1314 3 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2465](../../pakeitimai/2019/XIII-2465.md), 2019-10-10, paskelbta TAR 2019-10-29, i. k. 2019-17211
+Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo įstatymo Nr. IX-1314 4 straipsnio pakeitimo įstatymas
