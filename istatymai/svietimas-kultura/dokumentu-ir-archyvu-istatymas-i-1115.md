@@ -360,9 +360,12 @@ Straipsnio dalies pakeitimai:
 
 2. Valstybės ar savivaldybės institucijos, įstaigos ar įmonės vadovas privalo:
 
-1) nustatyti institucijos, įstaigos ar įmonės veiklos dokumentų registrus, kitus apskaitos dokumentus;
+1) nustatyti institucijos, įstaigos ar įmonės veiklos dokumentų registrus ir (ar) nurodyti jos naudojamus registrus, valstybės informacines sistemas ar kitas informacines sistemas, kuriuose registruoti dokumentai nėra registruojami institucijos, įstaigos ar įmonės veiklos dokumentų registruose, ir kitus apskaitos dokumentus;
 
 2) paskirti už veiklos dokumentų registravimą, tvarkymą, apskaitą, saugojimą ir naikinimą atsakingus asmenis ir nustatyti jų įgaliojimus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2473](../../pakeitimai/2019/XIII-2473.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16483
 
 3. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės, perduodančios valstybės archyvams nuolat saugomus dokumentus ir ilgai saugomus elektroninius dokumentus, per Elektroninio archyvo informacinę sistemą su valstybės archyvais derina dokumentacijos planų duomenis ir šio straipsnio 2 dalies 1 punkte nurodytų apskaitos dokumentų duomenis.
 Straipsnio dalies pakeitimai:
@@ -383,7 +386,9 @@ Straipsnio dalies pakeitimai:
 
 1. Dokumentai turi būti rengiami laikantis teisės norminiuose aktuose atitinkamiems dokumentams nustatytų reikalavimų.
 
-2. Valstybės ar savivaldybių institucijų, įstaigų ar įmonių vykdant teisės norminių aktų nustatytus įgaliojimus ir veiklą sudaryti ir gauti dokumentai turi būti užregistruoti dokumentų registruose, susisteminti pagal institucijos, įstaigos ar įmonės dokumentacijos planą, sutvarkyti ir įtraukti į apskaitą.
+2. Valstybės ar savivaldybių institucijų, įstaigų ar įmonių vykdant teisės norminių aktų nustatytus įgaliojimus ir veiklą sudaryti ir gauti dokumentai turi būti užregistruoti dokumentų registruose arba nurodytuose naudojamuose registruose, valstybės informacinėse sistemose ar kitose informacinėse sistemose, susisteminti pagal institucijos, įstaigos ar įmonės dokumentacijos planą, sutvarkyti ir įtraukti į apskaitą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2473](../../pakeitimai/2019/XIII-2473.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16483
 
 3. Nevalstybinės organizacijos ir privatūs juridiniai asmenys dokumentus, kurių rengimą nustato teisės norminiai aktai, privalo rengti, tvarkyti ir į apskaitą įtraukti nustatyta tvarka.
 
@@ -407,9 +412,15 @@ Straipsnio punkto pakeitimai:
 
 2. Už valstybės ar savivaldybės institucijos, įstaigos ar įmonės, nevalstybinės organizacijos, privataus juridinio asmens veiklos dokumentų išsaugojimą reikiamą laiką atsako vadovas.
 
-3. Valstybės ir savivaldybių institucijų, įstaigų ir įmonių dokumentų saugojimo ir saugyklų įrengimo reikalavimus nustato ir dokumentų saugyklų statinių projektavimo sąlygas Statybos įstatymo nustatyta tvarka išduoda Lietuvos vyriausiasis archyvaras.
+3. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės, valstybės įgalioti asmenys, nevalstybinės organizacijos, privatūs juridiniai asmenys popierinius veiklos dokumentus, išskyrus nuolat saugomus dokumentus, gali išsaugoti elektronine forma, nesaugodami popierinio dokumento, jeigu yra užtikrinamas popierinio dokumento skaitmeninio vaizdo tikrumas. Popierinių dokumentų atrankos ir jų išsaugojimo elektronine forma tvarką nustato Lietuvos vyriausiasis archyvaras.
+TAR pastaba. 12 straipsnio 3 dalies nuostatos dėl popierinių dokumentų galimo išsaugojimo elektronine forma taikomos ir iki įstatymo Nr. XIII-2473 įsigaliojimo (2020-01-01) sukurtiems popieriniams dokumentams.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2473](../../pakeitimai/2019/XIII-2473.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16483
+
+4. Valstybės ir savivaldybių institucijų, įstaigų ir įmonių dokumentų saugojimo ir saugyklų įrengimo reikalavimus nustato Lietuvos vyriausiasis archyvaras.
 Straipsnio dalies pakeitimai:
 [Nr. XI-917](../../pakeitimai/2010/XI-917.md), 2010-06-18, Žin., 2010, Nr. 79-4055 (2010-07-03), i. k. 1101010ISTA00XI-917
+[Nr. XIII-2473](../../pakeitimai/2019/XIII-2473.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16483
 
 13 straipsnis. Dokumentų saugojimo terminai
 
@@ -436,6 +447,7 @@ Straipsnio dalies pakeitimai:
 [Nr. X-992](../../pakeitimai/2006/X-992.md), 2006-12-19, Žin., 2007, Nr. 4-154 (2007-01-11), i. k. 1061010ISTA000X-992
 [Nr. X-1497](../../pakeitimai/2008/X-1497.md), 2008-04-15, Žin., 2008, Nr. 50-1846 (2008-04-30), i. k. 1081010ISTA00X-1497
 [Nr. XI-917](../../pakeitimai/2010/XI-917.md), 2010-06-18, Žin., 2010, Nr. 79-4055 (2010-07-03), i. k. 1101010ISTA00XI-917
+[Nr. XIII-2473](../../pakeitimai/2019/XIII-2473.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16483
 
 2. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės sprendimus dėl dokumentų naikinimo turi suderinti su:
 
@@ -718,3 +730,8 @@ Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 5 ir 6 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1754](../../pakeitimai/2018/XIII-1754.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20735
 Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 5 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2473](../../pakeitimai/2019/XIII-2473.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16483
+Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 10, 11, 12 ir 14 straipsnių pakeitimo įstatymas
