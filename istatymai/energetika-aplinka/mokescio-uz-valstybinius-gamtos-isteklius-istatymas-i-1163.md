@@ -33,9 +33,10 @@ Mokesčio objektas yra šie išgaunami valstybiniai gamtos ištekliai:
 Straipsnio punkto pakeitimai:
 [Nr. XI-400](../../pakeitimai/2009/XI-400.md), 2009-07-23, Žin., 2009, Nr. 93-3989 (2009-08-04), i. k. 1091010ISTA00XI-400
 
-2) vanduo ir statybinis gruntas, nurodyti šio įstatymo 2 priede;
+2) vanduo ir gruntas, nurodyti šio įstatymo 2 priede;
 Straipsnio punkto pakeitimai:
 [Nr. XI-400](../../pakeitimai/2009/XI-400.md), 2009-07-23, Žin., 2009, Nr. 93-3989 (2009-08-04), i. k. 1091010ISTA00XI-400
+[Nr. XIII-2484](../../pakeitimai/2019/XIII-2484.md), 2019-10-15, paskelbta TAR 2019-10-31, i. k. 2019-17360
 
 3) medžiojamieji gyvūnai, apmokestinami pagal medžioklės plotų kategorijas, nurodytas šio įstatymo 3 priede.
 
@@ -124,7 +125,7 @@ Straipsnio pakeitimai:
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
-PIRMININKAS                                                                                               V. LANDSBERGIS
+PIRMININKAS                                                                                                 V. LANDSBERGIS
 
 Vilnius, 1991 m. kovo 21 d.
 Nr. I-1163
@@ -213,12 +214,14 @@ Priedo pakeitimai:
 [Nr. XII-2148](../../pakeitimai/2015/XII-2148.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19625
 [Nr. XIII-1711](../../pakeitimai/2018/XIII-1711.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20969
 
+part_8e0b589b173b42d191e94dfd1906f8c3_end
+
 Lietuvos Respublikos
 mokesčio už valstybinius
 gamtos išteklius įstatymo
 2 priedas
 
-MOKESČIO UŽ VANDENĮ IR STATYBINĮ GRUNTĄ TARIFAI
+MOKESČIO UŽ VANDENĮ IR GRUNTĄ TARIFAI
 
  Eil. Nr.
  Ištekliai
@@ -226,9 +229,9 @@ MOKESČIO UŽ VANDENĮ IR STATYBINĮ GRUNTĄ TARIFAI
  Tarifas, Eur
 
  1.
- Požeminis vanduo, išskyrus mineralinį vandenį: a)   vandens tiekėjo tiekiamas namų ūkio reikmėms ir patalpų šildymui b)   juridinių asmenų naudojamas komerciniams tikslams, supilstytas į tarą c)   kitas (a ir b punktuose nenurodytas) požeminis vanduo
+ Požeminis vanduo, išskyrus mineralinį vandenį: a) vandens tiekėjo tiekiamas namų ūkio reikmėms ir patalpų šildymui b) juridinių asmenų naudojamas komerciniams tikslams, supilstytas į tarą c) kitas (a ir b punktuose nenurodytas) požeminis vanduo d) fizinių ir juridinių asmenų naudojamas žemės ūkio veiklai, išskyrus požeminį vandenį, naudojamą žemės ūkio produktams perdirbti ir iš jų pagamintiems maisto ar ne maisto produktams realizuoti
  m3
-   0,03   4,29   0,10
+   0,03   4,29   0,10   0,03
 
  2.
  Mineralinis vanduo, išskyrus mineralinį vandenį, naudojamą gydymo įstaigose
@@ -271,7 +274,7 @@ MOKESČIO UŽ VANDENĮ IR STATYBINĮ GRUNTĄ TARIFAI
  0,00003
 
  10.
- Statybinis gruntas
+ Gruntas
  m3
  0,26
 
@@ -280,6 +283,9 @@ Priedo pakeitimai:
 [Nr. XI-1818](../../pakeitimai/2011/XI-1818.md), 2011-12-20, Žin., 2011, Nr. 161-7617 (2011-12-29), i. k. 1111010ISTA0XI-1818
 [Nr. XII-1196](../../pakeitimai/2014/XII-835.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14127
 [Nr. XII-2148](../../pakeitimai/2015/XII-2148.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19625
+[Nr. XIII-2484](../../pakeitimai/2019/XIII-2484.md), 2019-10-15, paskelbta TAR 2019-10-31, i. k. 2019-17360
+
+part_8f0348bbbd0544899a7a19fe3e39062a_end
 
 Lietuvos Respublikos
 mokesčio už valstybinius
@@ -325,6 +331,8 @@ MOKESČIO UŽ MEDŽIOJAMUOSIUS GYVŪNUS TARIFAI PAGAL MEDŽIOKLĖS PLOTŲ KATEGO
 Priedo pakeitimai:
 [Nr. XII-1196](../../pakeitimai/2014/XII-835.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14127
 [Nr. XIII-1711](../../pakeitimai/2018/XIII-1711.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20969
+
+part_5811aa8607304808978a8791d18cab03_end
 
 Lietuvos Respublikos mokesčio už
 valstybinius gamtos išteklius įstatymo
@@ -404,3 +412,10 @@ Lietuvos Respublikos mokesčio už valstybinius gamtos išteklius įstatymo Nr. 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1711](../../pakeitimai/2018/XIII-1711.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20969
 Lietuvos Respublikos mokesčio už valstybinius gamtos išteklius įstatymo Nr. I-1163 11 straipsnio ir 1, 3 priedų pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2484](../../pakeitimai/2019/XIII-2484.md), 2019-10-15, paskelbta TAR 2019-10-31, i. k. 2019-17360
+Lietuvos Respublikos mokesčio už valstybinius gamtos išteklius įstatymo Nr. I-1163 4 straipsnio ir 2 priedo pakeitimo įstatymas
+
+part_bb8e8624b232454c8f86fecbf1773829_end
