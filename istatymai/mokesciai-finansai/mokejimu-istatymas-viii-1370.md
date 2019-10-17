@@ -853,9 +853,10 @@ MOKĖJIMO OPERACIJŲ VYKDYMAS
 
 42 straipsnis. Mokėjimo nurodymo gavimo momentas
 
-1. Mokėjimo nurodymo gavimo momentu laikomas momentas, kai mokėtojo mokėjimo paslaugų teikėjas gauna mokėjimo nurodymą. Lėšos iš mokėtojo sąskaitos negali būti nurašomos anksčiau, negu gaunamas mokėjimo nurodymas. Jeigu mokėjimo nurodymo gavimo momentas nėra mokėtojo mokėjimo paslaugų teikėjo darbo diena, laikoma, kad mokėjimo nurodymas gautas kitą darbo dieną. Mokėjimo paslaugų teikėjas gali nustatyti laiką baigiantis darbo dienai, po kurio bet kuris gautas mokėjimo nurodymas laikomas gautu kitą darbo dieną.
+1. Mokėjimo nurodymo gavimo momentu laikomas momentas, kai mokėtojo mokėjimo paslaugų teikėjas gauna mokėjimo nurodymą. Jeigu mokėjimo nurodymo gavimo momentas nėra mokėtojo mokėjimo paslaugų teikėjo darbo diena, laikoma, kad mokėjimo nurodymas gautas kitą darbo dieną. Mokėjimo paslaugų teikėjas gali nustatyti laiką baigiantis darbo dienai, po kurio bet kuris gautas mokėjimo nurodymas laikomas gautu kitą darbo dieną. Mokėjimo paslaugų teikėjas negali nurašyti lėšų iš mokėtojo sąskaitos anksčiau, negu gaunamas mokėjimo nurodymas, jeigu 2019 metais jis įvykdė daugiau negu vieną milijoną kredito pervedimų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1092](../../pakeitimai/2018/XIII-1092.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06727
+[Nr. XIII-2488](../../pakeitimai/2019/XIII-2488.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17215
 
 2. Mokėjimo nurodymą inicijuojantis mokėjimo paslaugų vartotojas ir jo mokėjimo paslaugų teikėjas gali susitarti, kad mokėjimo nurodymas būtų pradėtas vykdyti konkrečią dieną ar tam tikro laikotarpio pabaigoje arba dieną, kai mokėtojas pateikia lėšas savo mokėjimo paslaugų teikėjui. Tokiu atveju laikoma, kad mokėjimo nurodymo gavimo momentas yra tą sutartą dieną. Jeigu sutarta diena nėra mokėjimo paslaugų teikėjo darbo diena, laikoma, kad mokėjimo nurodymas gautas kitą darbo dieną.
 
@@ -1659,3 +1660,8 @@ Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1301](../../pakeitimai/2018/XIII-1092.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11306
 Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 pakeitimo įstatymo Nr. XIII-1092 1 ir 2 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2488](../../pakeitimai/2019/XIII-2488.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17215
+Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 pakeitimo įstatymo Nr. XIII-1092 2 straipsnio pakeitimo įstatymas
