@@ -277,7 +277,9 @@ MOTINYSTĖS, TĖVYSTĖS IR VAIKO PRIEŽIŪROS IŠMOKOS
 
 1. Teisę gauti motinystės išmoką turi asmuo, kuris:
 
-1) yra apdraustas motinystės socialiniu draudimu, išskyrus atvejus, numatytus šio straipsnio 2 dalyje;
+1) yra apdraustas motinystės socialiniu draudimu, išskyrus atvejus, numatytus šio straipsnio 3 dalyje;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2489](../../pakeitimai/2019/XIII-2323.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17216
 
 2) įstatymų nustatyta tvarka yra išleistas nėštumo ir gimdymo atostogų, išskyrus atvejus, kai apdraustasis asmuo pagal šio įstatymo 5 straipsnio 4 dalį prilyginamas asmeniui, išleistam nėštumo ir gimdymo atostogų, taip pat atvejus, numatytus šio straipsnio 3 dalyje;
 Straipsnio punkto pakeitimai:
@@ -291,10 +293,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 
-3. Moteriai, turinčiai šio straipsnio 1 dalyje nurodytą motinystės socialinio draudimo stažą, kuriai pasibaigė darbo sutartis arba kuri buvo atleista iš tarnybos, motinystės išmoka mokama šio įstatymo 17 straipsnyje nustatyta tvarka. Ši nuostata taip pat taikoma ir kitoms nėštumo ir gimdymo atostogoms, jeigu jos prasideda prieš tai gimusio, globojamo ar įvaikinto vaiko auginimo iki 3 metų laikotarpiu.
-TAR pastaba. Pripažinti, kad Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo 16 straipsnio 3 dalyje (2017 m. gruodžio 5 d. redakcija; TAR, 2017, Nr. 2017-20050) nustatytas teisinis reguliavimas tiek, kiek pagal jį teisę gauti motinystės išmoką šio įstatymo 17 straipsnyje nustatyta tvarka turi tik moteris, turinti šio įstatymo 16 straipsnio 1 dalies 3 punkte nurodytą motinystės socialinio draudimo stažą, kuriai pasibaigė darbo sutartis arba kuri buvo atleista iš tarnybos, prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, konstituciniam teisingumo principui.
+3. Moteriai, turinčiai šio straipsnio 1 dalyje nurodytą motinystės socialinio draudimo stažą ir nėštumo laikotarpiu tapusiai neapdraustu asmeniu, motinystės išmoka mokama šio įstatymo 17 straipsnyje nustatyta tvarka. Ši nuostata taikoma ir kitoms nėštumo ir gimdymo atostogoms, jeigu jos prasideda prieš tai gimusio, globojamo ar įvaikinto vaiko auginimo iki 3 metų laikotarpiu.
 Straipsnio dalies pakeitimai:
 [Nr. KT23-N13/2018](../../pakeitimai/2018/XIII-1338.md), 2018-12-19, paskelbta TAR 2018-12-19, i. k. 2018-20843
+[Nr. XIII-2489](../../pakeitimai/2019/XIII-2323.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17216
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 
@@ -892,3 +894,13 @@ Dėl Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo 16 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1827](../../pakeitimai/2018/XIII-1338--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21847
 Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 6 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2323](../../pakeitimai/2019/XIII-2323.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12116
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 5, 22, 23 ir 24 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2489](../../pakeitimai/2019/XIII-2323.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17216
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 2, 5, 9, 10, 11 ir 16 straipsnių pakeitimo įstatymas
