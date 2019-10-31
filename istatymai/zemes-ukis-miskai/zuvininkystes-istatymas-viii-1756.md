@@ -885,7 +885,7 @@ Straipsnio pakeitimai:
 
 1. Kiekvienais metais ūkio subjektams skirtinos tam tikros rūšies žuvų individualios žvejybos galimybės apskaičiuojamos pagal jiems suteiktą teisę į žvejybos galimybes, išskyrus priekrantės žvejybą, taip pat individualios žvejybos galimybės gali būti įsigyjamos aukciono būdu. Jeigu teisė į žvejybos galimybes ar individualios žvejybos galimybės buvo įsigytos aukciono būdu, individualios žvejybos galimybės skiriamos tik tuo atveju, kai ūkio subjektas sumoka už jas aukcione pasiūlytą kainą.
 
-2. Teisė į žvejybos galimybes suteikiama ūkio subjektams 3 kalendoriniams metams.
+2. Teisė į žvejybos galimybes suteikiama ūkio subjektams 15 kalendorinių metų.
 
 3. Žvejybos produktų gamintojų organizacijos nariai gali įgalioti organizaciją valdyti nariams priklausančias teises į žvejybos galimybes arba individualias žvejybos galimybes, informavę apie tai Žuvininkystės tarnybą.
 
@@ -906,7 +906,7 @@ Papildyta straipsniu:
 
 6. Ūkio subjektai, turintys teisę naudoti žvejybos įrankius viename ar keliuose priekrantės žvejybos baruose, informavę Žuvininkystės tarnybą, gali sudaryti susitarimus dėl bendro šių teisių naudojimo.
 
-7. Teisė naudoti žvejybos įrankius suteikiama ūkio subjektams 3 kalendoriniams metams.
+7. Teisė naudoti žvejybos įrankius suteikiama ūkio subjektams 15 kalendorinių metų.
 
 Papildyta straipsniu:
 [Nr. XII-2532](../../pakeitimai/2016/XII-2532.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20673
