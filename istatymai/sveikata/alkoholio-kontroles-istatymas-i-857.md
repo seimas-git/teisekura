@@ -848,7 +848,12 @@ Pakeistas skirsnio pavadinimas:
 
 6) sudaryti galimybę pirkėjui iš karto ir (ar) per tam tikrą terminą arba įvykdžius tam tikras sąlygas po vartojimo pirkimo–pardavimo sutarties sudarymo laimėti prizą, gauti dovanų ar priedą prie alkoholinių gėrimų;
 
-7) skelbti apie alkoholinių gėrimų kainų sumažinimą.
+7) skelbti apie alkoholinių gėrimų kainų sumažinimą;
+
+8) gaminti ir (ar) parduoti maisto produktus, žaislus ir kitas prekes, skirtas vaikams ir paaugliams, kurių dizainas imituoja alkoholinius gėrimus ir (ar) jų tarą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2205](../../pakeitimai/2019/XIII-2205.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09824
 
 2. Įmonėms, Europos juridiniams asmenims ir jų filialams draudžiama alkoholinių gėrimų pardavimo skatinimo veiklai pasitelkti asmenis iki 20 metų.
 Straipsnio dalies pakeitimai:
@@ -1548,3 +1553,8 @@ Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 18 ir 22 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1911](../../pakeitimai/2019/XIII-1911.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00843
 Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 27 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2205](../../pakeitimai/2019/XIII-2205.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09824
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 28 straipsnio pakeitimo įstatymas
