@@ -67,10 +67,16 @@ IŠMOKOS, JŲ SKYRIMAS IR MOKĖJIMAS
 Vaikas turi teisę į išmokas, jeigu kreipiantis ir priimant sprendimą dėl išmokų skyrimo, o paskyrus išmokas – mokant išmokas yra tenkinamos visos šios sąlygos:
 
 1) vaikas yra Lietuvos Respublikos pilietis, asmuo be pilietybės arba užsienietis, nuolat gyvenantis Lietuvos Respublikoje, kurio duomenys apie gyvenamąją vietą Lietuvos Respublikoje, o neturinčio gyvenamosios vietos – apie savivaldybę, kurios teritorijoje jis gyvena, yra įrašyti į Lietuvos Respublikos gyventojų registrą (toliau – Gyventojų registras);
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo (2017 m. rugsėjo 28 d. redakcija; TAR, 2017-10-09, Nr. 16000) 7 straipsnio 1, 3 punktai tiek, kiek juose nustatyta būtina paskirtų išmokų mokėjimo sąlyga vaikui ir pareiškėjui nuolat gyventi Lietuvos Respublikoje, prieštarauja Lietuvos Respublikos Konstitucijos 38 straipsnio 2 daliai, 39 straipsnio 3 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT44-N13/2019](../../pakeitimai/2019/KT44-N13_2019.md), 2019-11-08, paskelbta TAR 2019-11-08, i. k. 2019-17963
 
 2) vaikas ilgiau kaip mėnesį negauna vaiko išlaikymo lėšų ar gauna tik dalį vaiko išlaikymo lėšų;
 
 3) pareiškėjas yra Lietuvos Respublikos pilietis, asmuo be pilietybės arba užsienietis, nuolat gyvenantis Lietuvos Respublikoje, kurio duomenys apie gyvenamąją vietą Lietuvos Respublikoje, o neturinčio gyvenamosios vietos – apie savivaldybę, kurios teritorijoje jis gyvena, yra įrašyti į Gyventojų registrą.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo (2017 m. rugsėjo 28 d. redakcija; TAR, 2017-10-09, Nr. 16000) 7 straipsnio 1, 3 punktai tiek, kiek juose nustatyta būtina paskirtų išmokų mokėjimo sąlyga vaikui ir pareiškėjui nuolat gyventi Lietuvos Respublikoje, prieštarauja Lietuvos Respublikos Konstitucijos 38 straipsnio 2 daliai, 39 straipsnio 3 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT44-N13/2019](../../pakeitimai/2019/KT44-N13_2019.md), 2019-11-08, paskelbta TAR 2019-11-08, i. k. 2019-17963
 
 8 straipsnis. Kreipimasis dėl išmokų
 
@@ -97,10 +103,16 @@ Pareiškėjas, kreipdamasis į išmokų administratorių, Lietuvos Respublikos V
 1. Išmokų administratorius nutraukia išmokų mokėjimą, jeigu tenkinama bent viena iš šių sąlygų:
 
 1) vaikas neatitinka šio įstatymo 7 straipsnio 1 punkte nurodytos sąlygos – nuo faktinių aplinkybių atsiradimo dienos;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo (2017 m. rugsėjo 28 d. redakcija; TAR, 2017-10-09, Nr. 16000) 10 straipsnio 1 dalies 1, 3 punktai prieštarauja Lietuvos Respublikos Konstitucijos 38 straipsnio 2 daliai, 39 straipsnio 3 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT44-N13/2019](../../pakeitimai/2019/KT44-N13_2019.md), 2019-11-08, paskelbta TAR 2019-11-08, i. k. 2019-17963
 
 2) vaikas neatitinka šio įstatymo 7 straipsnio 2 punkte nurodytos sąlygos – nuo faktinių aplinkybių atsiradimo mėnesio pirmos dienos;
 
 3) pareiškėjas neatitinka šio įstatymo 7 straipsnio 3 punkte nurodytos sąlygos – nuo faktinių aplinkybių atsiradimo dienos;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo (2017 m. rugsėjo 28 d. redakcija; TAR, 2017-10-09, Nr. 16000) 10 straipsnio 1 dalies 1, 3 punktai prieštarauja Lietuvos Respublikos Konstitucijos 38 straipsnio 2 daliai, 39 straipsnio 3 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT44-N13/2019](../../pakeitimai/2019/KT44-N13_2019.md), 2019-11-08, paskelbta TAR 2019-11-08, i. k. 2019-17963
 
 4) atsiranda Lietuvos Respublikos civilinio kodekso 3.194 straipsnio 4 dalyje nustatytos priteistų vaiko išlaikymo lėšų išieškojimo nutraukimo sąlygos – nuo faktinių aplinkybių atsiradimo dienos;
 
@@ -183,7 +195,7 @@ Papildyta straipsniu:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -201,3 +213,8 @@ Lietuvos Respublikos vaikų išlaikymo fondo įstatymo Nr. X-987 pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-928](../../pakeitimai/2017/XIII-650.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21601
 Lietuvos Respublikos vaikų išlaikymo fondo įstatymo Nr. X-987 pakeitimo įstatymo Nr. XIII-650 1 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT44-N13/2019](../../pakeitimai/2019/KT44-N13_2019.md), 2019-11-08, paskelbta TAR 2019-11-08, i. k. 2019-17963
+Dėl Lietuvos Respublikos vaikų išlaikymo fondo įstatymo ir Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo nuostatų atitikties Lietuvos Respublikos Konstitucijai
