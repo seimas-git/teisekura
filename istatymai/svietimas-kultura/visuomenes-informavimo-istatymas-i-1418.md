@@ -1980,7 +1980,11 @@ Straipsnio punkto pakeitimai:
 
 10) kas dveji metai rengia ir skelbia analitinę apžvalgą – visuomenės informavimo demokratinės kultūros plėtros gaires;
 
-11) atlieka viešosios informacijos stebėseną visuomenės informavimo priemonėse, išskyrus radijo ir televizijos programų stebėseną.
+11) atlieka viešosios informacijos stebėseną visuomenės informavimo priemonėse, išskyrus radijo ir televizijos programų stebėseną;
+
+12) įgyvendina 1981 m. sausio 28 d. Strasbūre sudarytos Konvencijos dėl asmenų apsaugos ryšium su asmens duomenų automatizuotu tvarkymu (ETS Nr. 108) ir jos protokolų nuostatas, kai asmens duomenys tvarkomi žurnalistikos tikslais ir akademinės, meninės ar literatūrinės saviraiškos tikslais.
+Papildyta straipsnio punktu:
+[Nr. XIII-2501](../../pakeitimai/2019/XIII-2501.md), 2019-11-07, paskelbta TAR 2019-11-13, i. k. 2019-18190
 
 2. Atlikdamas šio straipsnio 1 dalyje nurodytas funkcijas, inspektorius turi teisę:
 
@@ -2474,3 +2478,8 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 34 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2088](../../pakeitimai/2019/XIII-1355.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07397
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 34-1 straipsnio ir priedo pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2501](../../pakeitimai/2019/XIII-2501.md), 2019-11-07, paskelbta TAR 2019-11-13, i. k. 2019-18190
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 50 straipsnio pakeitimo įstatymas
