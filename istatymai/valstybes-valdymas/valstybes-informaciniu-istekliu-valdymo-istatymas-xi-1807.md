@@ -507,7 +507,9 @@ Straipsnio dalies pakeitimai:
 
 2. Registro kūrimą organizuoja, kūrimo procesą prižiūri ir atliktus registro kūrimo darbus vertina registro valdytojas. Registrą kuria ir programinę įrangą diegia registro tvarkytojas ir (arba) teisės aktuose nustatyta tvarka parinktas (paskirtas) tiekėjas, kuriam registro valdytojas gali suteikti teisę tvarkyti duomenis registro kūrimo laikotarpiu. Registro kūrėjas privalo užtikrinti tvarkomų duomenų saugą Lietuvos Respublikos įstatymuose ir kitų teisės aktuose nustatyta tvarka.
 
-3. Vadovaujantis registro nuostatais, parengiamas registro techninis aprašymas (specifikacija). Registro techninis aprašymas (specifikacija) ir kiti projektiniai dokumentai rengiami, derinami ir tvirtinami Vyriausybės nustatyta tvarka ir institucijos, atsakingos už valstybės informacinių išteklių funkcinį suderinamumą, jų kūrimą, tvarkymą ir plėtrą, patvirtinta metodika. Registro diegimo dokumentai ir kiti projektiniai dokumentai, išskyrus registro techninį aprašymą (specifikaciją), yra konfidencialūs ir atskleidžiami tik tuo atveju, jeigu Lietuvos Respublikos įstatymai ar kiti teisės aktai reikalauja juose pateiktą informaciją atskleisti.
+3. Vadovaujantis registro nuostatais, parengiamas registro techninis aprašymas (specifikacija). Registro techninis aprašymas (specifikacija) ir kiti projektiniai dokumentai rengiami, derinami ir tvirtinami Vyriausybės nustatyta tvarka ir institucijos, atsakingos už valstybės informacinių išteklių funkcinį suderinamumą, jų kūrimą, tvarkymą ir plėtrą, patvirtinta metodika. Registro diegimo dokumentai ir kiti projektiniai dokumentai, išskyrus registro techninį aprašymą (specifikaciją), yra konfidencialūs ir teikiami, jeigu galimybė teikti juose pateiktą informaciją yra numatyta įstatymuose ar jų pagrindu priimtuose kituose norminiuose teisės aktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2539](../../pakeitimai/2019/XIII-2539.md), 2019-11-26, paskelbta TAR 2019-12-06, i. k. 2019-19760
 
 4. Registras kuriamas vadovaujantis registro techniniu aprašymu (specifikacija), kitais projektiniais ir saugos dokumentais. Registras gali turėti funkciškai savarankiškų sudedamųjų dalių, skirtų elektroninėms paslaugoms teikti ir tik registro veiklai plėtoti.
 
@@ -779,7 +781,9 @@ Straipsnio dalies pakeitimai:
 
 1. Valstybės informacinė sistema pradedama kurti patvirtinus valstybės informacinės sistemos nuostatus. Valstybės informacinės sistemos kūrimą organizuoja ir prižiūri valstybės informacinės sistemos valdytojas. Valstybės informacinę sistemą kuria ir programinę įrangą diegia valstybės informacinės sistemos tvarkytojas ir (arba) teisės aktuose nustatyta tvarka parinktas (paskirtas) tiekėjas, kuriam valstybės informacinės sistemos valdytojas gali suteikti teisę tvarkyti duomenis valstybės informacinės sistemos kūrimo laikotarpiu. Valstybės informacinės sistemos kūrėjas privalo užtikrinti tvarkomų duomenų saugą Lietuvos Respublikos įstatymuose ir kituose teisės aktuose nustatyta tvarka.
 
-2. Valstybės informacinė sistema kuriama pagal valstybės informacinės sistemos techniniame aprašyme (specifikacijoje) nurodytą kūrimo būdą. Valstybės informacinės sistemos kūrimo būdas pasirenkamas vadovaujantis institucijos, atsakingos už valstybės informacinių išteklių funkcinį suderinamumą, jų kūrimą, tvarkymą ir plėtrą, patvirtinta metodika. Valstybės informacinės sistemos techninis aprašymas (specifikacija) ir kiti projektiniai dokumentai rengiami, derinami ir tvirtinami vadovaujantis Vyriausybės nustatyta tvarka ir institucijos, atsakingos už valstybės informacinių išteklių funkcinį suderinamumą, jų kūrimą, tvarkymą ir plėtrą, patvirtinta metodika. Valstybės informacinės sistemos diegimo dokumentai ir kiti projektiniai dokumentai, išskyrus valstybės informacinės sistemos techninį aprašymą (specifikaciją), yra konfidencialūs ir atskleidžiami tik tuo atveju, jeigu Lietuvos Respublikos įstatymai ar kiti teisės aktai reikalauja juose pateiktą informaciją atskleisti.
+2. Valstybės informacinė sistema kuriama pagal valstybės informacinės sistemos techniniame aprašyme (specifikacijoje) nurodytą kūrimo būdą. Valstybės informacinės sistemos kūrimo būdas pasirenkamas vadovaujantis institucijos, atsakingos už valstybės informacinių išteklių funkcinį suderinamumą, jų kūrimą, tvarkymą ir plėtrą, patvirtinta metodika. Valstybės informacinės sistemos techninis aprašymas (specifikacija) ir kiti projektiniai dokumentai rengiami, derinami ir tvirtinami vadovaujantis Vyriausybės nustatyta tvarka ir institucijos, atsakingos už valstybės informacinių išteklių funkcinį suderinamumą, jų kūrimą, tvarkymą ir plėtrą, patvirtinta metodika. Valstybės informacinės sistemos diegimo dokumentai ir kiti projektiniai dokumentai, išskyrus valstybės informacinės sistemos techninį aprašymą (specifikaciją), yra konfidencialūs ir teikiami, jeigu galimybė teikti juose pateiktą informaciją yra numatyta įstatymuose ar jų pagrindu priimtuose kituose norminiuose teisės aktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2539](../../pakeitimai/2019/XIII-2539.md), 2019-11-26, paskelbta TAR 2019-12-06, i. k. 2019-19760
 
 3. Valstybės informacinės sistemos valdytojas rengia valstybės informacinės sistemos, kuria planuojama apdoroti visai valstybei svarbi arba kelioms institucijoms svarbi institucijos valdoma informacija, kūrimo eigos ataskaitas ir teikia jas institucijai, atsakingai už valstybės informacinių išteklių funkcinį suderinamumą, jų kūrimą, tvarkymą ir plėtrą.
 
@@ -1017,6 +1021,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-797](../../pakeitimai/2017/XIII-797.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18852
 [Nr. XIII-1871](../../pakeitimai/2018/XIII-1871.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00094
 
+7. Informacija apie saugos priemones, nurodytas šio straipsnio 1 dalyje, ir valstybės informacinių išteklių pažeidžiamumą yra konfidenciali ir teikiama, jeigu galimybė teikti šią informaciją yra numatyta įstatymuose ar jų pagrindu priimtuose kituose norminiuose teisės aktuose.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2539](../../pakeitimai/2019/XIII-2539.md), 2019-11-26, paskelbta TAR 2019-12-06, i. k. 2019-19760
+
 431 straipsnis. Valstybės informacinių išteklių atitikties nustatytiems elektroninės informacijos saugos reikalavimams stebėsena
 
 Valstybės ir kitų informacinių sistemų ir registrų valdytojai teikia duomenis apie organizacinių ir techninių elektroninės informacijos saugos reikalavimų įgyvendinimą savo valdomuose valstybės informaciniuose ištekliuose Valstybės informacinių išteklių atitikties elektroninės informacijos saugos reikalavimams stebėsenos sistemai Valstybės informacinių išteklių atitikties elektroninės informacijos saugos reikalavimams stebėsenos sistemos nuostatuose nustatyta tvarka.
@@ -1222,3 +1230,8 @@ Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. X
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2538](../../pakeitimai/2019/XIII-2538.md), 2019-11-26, paskelbta TAR 2019-11-28, i. k. 2019-19037
 Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 2 ir 43-3 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2539](../../pakeitimai/2019/XIII-2539.md), 2019-11-26, paskelbta TAR 2019-12-06, i. k. 2019-19760
+Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 19, 31 ir 43 straipsnių pakeitimo įstatymas
