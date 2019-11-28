@@ -373,17 +373,19 @@ Straipsnio dalies pakeitimai:
 
 1. Nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifų dydis priklauso nuo:
 
-1) Valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos (toliau –Valstybinė darbo inspekcija) nustatytų darbuotojų saugos ir sveikatos teisės aktų pažeidimų;
+1) Lietuvos Respublikos valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybinė darbo inspekcija) nustatytų darbuotojų saugos ir sveikatos teisės aktų pažeidimų;
 
 2) nelaimingų atsitikimų darbe sunkumo ir dėl šių įvykių nukentėjusiųjų skaičiaus;
 
-3) dėl ūmių profesinių ligų įmonėje nukentėjusiųjų skaičiaus;
+3) dėl ūmių profesinių ligų įmonėje nukentėjusiųjų skaičiaus.
+TAR pastaba. 29 straipsnio 1 dalis taikoma priskiriant draudėjus nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifų grupėms 2021 ir vėlesniems metams.
 
-4) nelaimingų atsitikimų, įvykusių dirbant pavojingus darbus, skaičiaus ir pavojingus darbus dirbančių darbuotojų skaičiaus santykio.
+2. Šio straipsnio 1 dalies 1 punkte nurodytą rodiklį Valstybinio socialinio draudimo fondo valdybai teikia Valstybinė darbo inspekcija. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodytiems rodikliams nustatyti naudojami Lietuvos Respublikos apdraustųjų valstybiniu socialiniu draudimu ir valstybinio socialinio draudimo išmokų gavėjų registro duomenys.
 
-2. Šio straipsnio 1 dalies 1 ir 4 punktuose nurodytus rodiklius Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka Valstybinio socialinio draudimo fondo valdybai teikia Valstybinė darbo inspekcija. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodytiems rodikliams nustatyti naudojami Lietuvos Respublikos apdraustųjų valstybiniu socialiniu draudimu ir valstybinio socialinio draudimo išmokų gavėjų registro duomenys.
+3. Šalies bendrasis nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifas, šio draudimo įmokos tarifų grupių skaičius ir šių grupių tarifai tvirtinami kiekvienais metais Lietuvos Respublikos Valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu. Valstybinio socialinio draudimo fondo valdyba, vadovaudamasi Vyriausybės ar jos įgaliotos institucijos patvirtinta metodika ir šio straipsnio 1 dalyje nurodytais rodikliais, kiekvienais metais apskaičiuoja draudėjų darbuotojų saugos ir sveikatos būklę apibūdinančių rodiklių dydžius, priskiria draudėjus nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifų grupėms ir tvirtina draudėjų priskyrimą konkrečiai socialinio draudimo įmokos tarifo grupei.
 
-3. Šalies bendrasis nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifas, šio draudimo įmokos tarifų grupių skaičius ir šių grupių tarifai tvirtinami kiekvienais metais Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu. Valstybinio socialinio draudimo fondo valdyba, vadovaudamasi Vyriausybės ar jos įgaliotos institucijos patvirtinta metodika ir šio straipsnio 1 dalyje nurodytais rodikliais, kiekvienais metais apskaičiuoja draudėjų darbuotojų saugos ir sveikatos būklę apibūdinančių rodiklių dydžius ir priskiria draudėjus nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifų grupėms. Draudėjų priskyrimą nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifų grupėms tvirtina Valstybinio socialinio draudimo fondo taryba.
+Straipsnio pakeitimai:
+[Nr. XIII-2556](../../pakeitimai/2019/XIII-2556.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19864
 
 30 straipsnis. Valstybinio socialinio draudimo įmokų mokėjimo tvarka
 
@@ -625,3 +627,8 @@ Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1722](../../pakeitimai/2018/XIII-1339.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20976
 Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 20 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2556](../../pakeitimai/2019/XIII-2556.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19864
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 29 straipsnio pakeitimo įstatymas
