@@ -232,9 +232,10 @@ Straipsnio dalies naikinimas:
 Papildyta straipsnio dalimi:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 
-30. Užsieniečio registracijos pažymėjimas – dokumentas, kuriuo patvirtinama užsieniečio teisė likti Lietuvos Respublikos teritorijoje ir, jeigu vidaus reikalų ministro nustatyta tvarka užsieniečio asmens tapatybė yra nustatyta, – šio užsieniečio asmens tapatybė.
+30. Užsieniečio registracijos pažymėjimas – dokumentas, kuriuo patvirtinama užsieniečio teisė likti Lietuvos Respublikos teritorijoje ir teisė dirbti (kai tokia teisė įgyjama).
 Straipsnio dalies pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
+[Nr. XIII-2582](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20018
 
 31. Užsieniečio sulaikymas – užsieniečio laikinas apgyvendinimas Valstybės sienos apsaugos tarnyboje prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Valstybės sienos apsaugos tarnyba), apribojant jo judėjimo laisvę šio Įstatymo nustatytais pagrindais ir terminais.
 Straipsnio dalies pakeitimai:
@@ -2331,6 +2332,10 @@ Užsieniečio darbas arba užsiėmimas kita veikla Lietuvos Respublikoje laikomi
 
 3) studijuoja, mokosi švietimo įstaigoje, stažuoja ar tobulina kvalifikaciją be leidimo laikinai gyventi ar vizos, išskyrus atvejus, nurodytus šio Įstatymo 32 straipsnio 2 dalies 2 punkte ir 71 straipsnio 2 dalyje;
 
+4) yra prieglobsčio prašytojas, kuris dirba be užsieniečio registracijos pažymėjimo, patvirtinančio jo teisę dirbti, ir (arba) be darbo sutarties.
+Papildyta straipsnio punktu:
+[Nr. XIII-2582](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20018
+
 Straipsnio pakeitimas:
 Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
 [Nr. XI-392](../../pakeitimai/2009/XI-392.md), 2009-07-22, Žin., 2009, Nr. 93-3984 (2009-08-04)
@@ -2780,7 +2785,9 @@ Papildyta straipsniu:
 
 2. Prieglobsčio prašytojui, atitinkančiam šio Įstatymo 86 straipsnio 1 dalyje nustatytus kriterijus, nesuteikiamas pabėgėlio statusas, jeigu:
 
-1) jis naudojasi Jungtinių Tautų institucijų ar organizacijų, išskyrus Jungtinių Tautų vyriausiojo pabėgėlių komisaro valdybą, parama ir apsauga;
+1) jis naudojasi Jungtinių Tautų institucijų ar organizacijų, išskyrus Jungtinių Tautų vyriausiojo pabėgėlių komisaro valdybą, parama ir apsauga tol, kol tokia parama ir apsauga teikiama;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2582](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20018
 
 2) valstybės, kurioje jis gyvena, kompetentingos institucijos pripažįsta jo teises ir pareigas, kurios priskiriamos tos valstybės piliečiams arba joms prilygsta;
 
