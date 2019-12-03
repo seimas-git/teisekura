@@ -438,8 +438,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
 41. Lietuvos Respublikoje mokėjimai, atliekami naudojantis trečiosiose valstybėse išduotomis anoniminėmis elektroninių pinigų mokėjimo priemonėmis, vykdomi tik tais atvejais, kai tokios priemonės atitinka šio straipsnio 4 dalyje nustatytus reikalavimus.
-TAR pastaba. 9 straipsnis papildomas 41 dalimi nuo 2020-07-10.
 Papildyta straipsnio dalimi:
+[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
 5. Jeigu pagal finansų įstaigos nustatytas rizikos vertinimo ir valdymo procedūras nustatoma maža pinigų plovimo ir (ar) teroristų finansavimo rizika, finansų įstaigos, atidarydamos sąskaitą, gali pradėti dalykinius santykius su klientu nepatikrinusios jo tapatybės, jeigu yra gavusios šio įstatymo 10 straipsnio 1 dalies 1, 2, 3 ir 4 punktuose, 10 straipsnio 2 dalyje ir 12 straipsnio 2 dalyje nustatytus duomenis ir jeigu užtikrina, kad tokioje sąskaitoje piniginės operacijos nebus vykdomos iki kliento ir naudos gavėjo tapatybės nustatymo proceso pabaigos ir kad kliento ir naudos gavėjo tapatybė galutinai bus nustatyta ne vėliau kaip per vieną mėnesį po sąskaitos atidarymo. Visais atvejais kliento ir naudos gavėjo tapatybė turi būti nustatoma prieš piniginės operacijos atlikimą. Finansų įstaigos taip pat privalo nustatyti vidaus politiką ir vidaus kontrolės procedūras, susijusias su rizikos, atsirandančios dėl sąskaitų atidarymo galutinai nenustačius kliento ir naudos gavėjo tapatybės, valdymu.
@@ -476,8 +477,6 @@ Straipsnio dalies pakeitimai:
 
 6) per parą atlieka grynųjų pinigų keitimo į žetonus arba žetonų keitimo į grynuosius pinigus operacijas, kurių suma viršija 1 000 eurų arba ją atitinkančią sumą užsienio valiuta;
 
-7) šio straipsnio 9 dalyje nurodytais atvejais vienu metu įmoka sumas ar atsiima kelis laimėjimus, kurių suma viršija 1 000 eurų arba ją atitinkančią sumą užsienio valiuta;
-7 punkto redakcija nuo 2020-07-10:
 7) šio straipsnio 9 dalyje nurodytais atvejais per parą įmoka sumas ar atsiima kelis laimėjimus, kurių suma viršija 1 000 eurų arba ją atitinkančią sumą užsienio valiuta;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
