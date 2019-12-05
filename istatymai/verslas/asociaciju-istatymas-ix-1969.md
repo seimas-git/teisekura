@@ -228,7 +228,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 1) asociacijos veiklos tikslai, uždaviniai ir atlikti darbai, taip pat nurodomi ateinančių finansinių metų veiklos tikslai, uždaviniai ir planuojami atlikti darbai;
 
-2) asociacijos narių skaičius finansinių metų pabaigoje ir praėjusių finansinių metų pabaigoje.
+2) asociacijos narių skaičius finansinių metų pabaigoje ir praėjusių finansinių metų pabaigoje, atskirai išskiriant vienijamų juridinių asmenų skaičių ir jų pavadinimus, teisinę formą, kodus. Nurodyti vienijamų juridinių asmenų skaičių, pavadinimus, teisinę formą ir kodus turi asociacijos, kurios yra nevyriausybinės organizacijos.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2627](../../pakeitimai/2019/XIII-2627.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20655
 
 5. Veiklos ataskaitoje gali būti nurodyta ir kita informacija, kurią nusprendžia pateikti asociacijos valdymo organas ar visuotinis narių susirinkimas.
 
@@ -457,7 +459,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
 
 Pakeitimai:
 
@@ -490,3 +492,8 @@ Lietuvos Respublikos asociacijų įstatymo Nr. IX-1969 8, 9, 10, 16 ir 17 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1595](../../pakeitimai/2018/XIII-1179.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18209
 Lietuvos Respublikos asociacijų įstatymo Nr. IX-1969 8 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2627](../../pakeitimai/2019/XIII-2627.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20655
+Lietuvos Respublikos asociacijų įstatymo Nr. IX-1969 10 straipsnio pakeitimo įstatymas
