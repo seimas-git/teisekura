@@ -1186,14 +1186,14 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS TARNAUTOJŲ PAREIGYBIŲ PAREIGINIŲ ALGŲ KOEFIC
  6.
  skyriaus, kuris nėra kitame struktūriniame padalinyje, vedėjas, komisijos sekretoriato vadovas, tarybos sekretoriato vadovas,  seniūnas, skyriaus, kuris yra kitame struktūriniame padalinyje, vedėjas (Seimo kanceliarijoje)
 
- 10–16,5
+ 11–16,5
  9–16
  8,1–15
 
  6.1.
  vyresnysis patarėjas, patarėjas (Seimo kanceliarijoje)
  ministro patarėjas
- 10–16
+ 11–16
  9–15,5
  8,1–14,5
 
@@ -1221,20 +1221,21 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS TARNAUTOJŲ PAREIGYBIŲ PAREIGINIŲ ALGŲ KOEFIC
  9.
  vyresnysis specialistas, valstybinis auditorius, specialistas (Seimo kanceliarijoje)
  Seimo nario patarėjas, Seimo nario padėjėjas, ministro padėjėjas, mero padėjėjas
- 5,7–12
- 5,3–11,5
- 4,8–10,5
+ 6,7–12
+ 6,3–11,5
+ 5,8–10,5
 
  10.
  specialistas, teismo administracijos sekretorius, valstybinio auditoriaus padėjėjas, teismo posėdžių sekretorius
 
- 4,6–11
- 4,3–10,5
- 4–9,5
+ 5,6–11
+ 5,3–10,5
+ 5–9,5
 
 Priedo pakeitimai:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
 [Nr. XIII-1805](../../pakeitimai/2018/XIII-1370.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21813
+[Nr. XIII-2609](../../pakeitimai/2019/XIII-2609.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20565
 
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
@@ -2132,3 +2133,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 17 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2660](../../pakeitimai/2019/XIII-2660.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20995
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2609](../../pakeitimai/2019/XIII-2609.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20565
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeitimo įstatymas
