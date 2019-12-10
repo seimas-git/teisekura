@@ -44,23 +44,20 @@ Straipsnio punkto pakeitimai:
 
 1. Organizuojant loterijas, loterijų ir lošimų mokesčio bazei taikomas 5 procentų mokesčio tarifas.
 
-2. Organizuojant bingą, totalizatorių ir lažybas, loterijų ir lošimų mokesčio bazei taikomas 15 procentų mokesčio tarifas.
+2. Organizuojant bingą, totalizatorių ir lažybas, loterijų ir lošimų mokesčio bazei taikomas 18 procentų mokesčio tarifas.
 
-21. Organizuojant nuotolinius lošimus, loterijų ir lošimų mokesčio bazei taikomas 10 procentų mokesčio tarifas.
-Papildyta straipsnio dalimi:
-[Nr. XII-1735](../../pakeitimai/2015/XII-1735.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08981
+21. Organizuojant nuotolinius lošimus, loterijų ir lošimų mokesčio bazei taikomas 13 procentų mokesčio tarifas.
 
 3. Organizuojant lošimus lošimo automatais ir stalo lošimus, nustatomas fiksuotas loterijų ir lošimų mokesčio dydis už kiekvieną lošimų veiklos leidime nurodytą lošimo įrenginį:
 
-1) už A kategorijos lošimo automatą – 232 eurai per kalendorinių metų mėnesį (toliau – mėnuo);
+1) už A kategorijos lošimo automatą – 260 eurų per kalendorinių metų mėnesį (toliau – mėnuo);
 
-2) už B kategorijos lošimo automatą – 87 eurai per mėnesį;
+2) už B kategorijos lošimo automatą – 130 eurų per mėnesį;
 
-3) už ruletės, kortų arba kauliukų stalą – 1 738 eurai per mėnesį.
+3) už ruletės, kortų arba kauliukų stalą – 2 300 eurų per mėnesį.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-1112](../../pakeitimai/2014/XII-1112.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13424
-[Nr. XII-1735](../../pakeitimai/2015/XII-1735.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08981
+Straipsnio pakeitimai:
+[Nr. XIII-2634](../../pakeitimai/2019/XIII-2634.md), 2019-12-10, paskelbta TAR 2019-12-20, i. k. 2019-20807
 
 TREČIASIS SKIRSNIS
 LOTERIJŲ IR LOŠIMŲ MOKESČIO APSKAIČIAVIMO IR MOKĖJIMO TVARKA
@@ -137,3 +134,8 @@ Lietuvos Respublikos loterijų ir lošimų mokesčio įstatymo Nr. IX-326 4 ir 5
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2243](../../pakeitimai/2015/XII-1735.md), 2015-12-23, paskelbta TAR 2015-12-30, i. k. 2015-21027
 Lietuvos Respublikos loterijų ir lošimų mokesčio įstatymo Nr. IX-326 6 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2634](../../pakeitimai/2019/XIII-2634.md), 2019-12-10, paskelbta TAR 2019-12-20, i. k. 2019-20807
+Lietuvos Respublikos loterijų ir lošimų mokesčio įstatymo Nr. IX-326 5 straipsnio pakeitimo įstatymas
