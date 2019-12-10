@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 96-1872, i. k. 0941010ISTA000I-671
 
-TAR pastaba. Pripažinti, kad Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4, 5, 6, 7, 8, 13, 18 ir 19 straipsnių pakeitimo įstatymas (TAR, 2017-07-14, Nr. 12233) pagal priėmimo tvarką prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsnio 2, 3 dalims, 69 straipsnio 1 daliai, konstituciniams teisinės valstybės, atsakingo valdymo principams.
-Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
-[Nr. KT12-N4/2019](../../pakeitimai/2019/KT12-N4_2019.md), 2019-04-16, paskelbta TAR 2019-12-02, i. k. 2019-19221
-Dėl Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4, 5, 6, 7, 8, 13, 18 ir 19 straipsnių pakeitimo įstatymo, Lietuvos Respublikos Seimo statuto 164 straipsnio 1 dalies atitikties Lietuvos Respublikos Konstitucijai
-
 Nauja įstatymo redakcija nuo 2001 m. liepos 1 d.:
 Nr. IX-240, 2001 04 10, Žin., 2001, Nr. 35-1161 (2001 04 25)
 
@@ -36,10 +31,12 @@ Straipsnio pakeitimai:
 4. Gamtotvarkos priemonės miškuose – vidinės miškotvarkos projektuose suprojektuotos specialios gamtinės aplinkos tvarkymo ir apsaugos priemonės, skirtos palankiai saugomų gyvūnų, augalų ir grybų rūšių, bendrijų, buveinių ir ekosistemų apsaugos būklei, jų ilgalaikiam išlikimui ir plėtrai užtikrinti.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 5. Kompleksinė miškų ūkio veikla – veikla, apimanti miškų įveisimą, atkūrimą, priežiūrą, apsaugą, taip pat racionalų miškų išteklių naudojimą bei prekybą mediena ir miško ištekliais, tačiau nepakenkiant gamtotvarkos priemonių miškuose įgyvendinimui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 6. Medynas – miško dalis, kurioje sumedėjusios augalijos ardų sandara yra vienoda, vyrauja tam tikra medžių rūšis, augalija yra panašaus amžiaus, turi bendrą augavietę ir ši miško dalis šiais rodikliais skiriasi nuo gretimų miško dalių.
 
@@ -60,6 +57,8 @@ Straipsnio dalies numeracijos pakeitimas:
 12. Miško kirtimo liekanos – kelmų antžeminė dalis, nuopjovos, susmulkinta pjūvių mediena, medžių viršūnės, šakos, smulkių medžių, kurių skersmuo 1,3 m aukštyje yra 6 cm ir mažesnis, stiebai, trako medžių ir krūmų stiebai.
 Papildyta straipsnio dalimi:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 13. Miško medelynas – iš vieno ar daugiau žemės sklypų sudarytas plotas, kuriame atvirame grunte ir (ar) šiltnamiuose auginami miško sodmenys ir įrengta jiems auginti reikalinga infrastruktūra – komposto ruošimo vieta, laistymo sistema ir (ar) vandens telkinys, keliai, miško sodmenų rūšiavimo ir laikymo patalpos.
 Straipsnio dalies numeracijos pakeitimas:
@@ -155,6 +154,7 @@ Straipsnio dalies numeracijos pakeitimas:
 31. Valstybinis miškų pareigūnas – valstybinių miškų miško apsaugos darbuotojas, dirbantis pagal darbo sutartį, valstybės tarnautojas, turintys įstatymų nustatytus įgaliojimus. Vyriausiųjų valstybinių miškų pareigūnų, vyresniųjų valstybinių miškų pareigūnų ir valstybinių miškų pareigūnų statusas suteikiamas Lietuvos Respublikos aplinkos ministro įsakymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2584](../../pakeitimai/2016/XII-2584.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20338
 
@@ -234,16 +234,18 @@ Straipsnio punkto pakeitimai:
 
 5. Vyriausybė ar jos įgaliota Aplinkos ministerija įgyvendina valstybinių miškų savininko teises ir pareigas.
 
-6. Valstybinę miško žemę patikėjimo teise valdo miškų urėdija (urėdijos), valstybinių rezervatų direkcijos, nacionalinių parkų direkcijos, savivaldybės ir kiti juridiniai asmenys. Valstybinės miško žemės sklypai patikėjimo teise perduodami šiems subjektams Vyriausybės nutarimais valstybinėms funkcijoms įgyvendinti Lietuvos Respublikos žemės įstatymo nustatyta tvarka.
+6. Valstybinę miško žemę patikėjimo teise valdo miškų urėdija, valstybinių rezervatų direkcijos, nacionalinių parkų direkcijos, savivaldybės ir kiti juridiniai asmenys. Valstybinės miško žemės sklypai patikėjimo teise perduodami šiems subjektams Vyriausybės nutarimais valstybinėms funkcijoms įgyvendinti Lietuvos Respublikos žemės įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1839](../../pakeitimai/2015/XII-1839.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10586
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
-7. Laisvos valstybinės žemės fonde esantys ir nepanaudoti nuosavybės teisėms atkurti valstybinių miškų sklypai, kurie yra įsiterpę į valstybinės reikšmės miškus arba su jais ribojasi, arba yra 5 hektarų ir didesni ir turi privažiavimo kelius, Vyriausybės nutarimais perduodami patikėjimo teise valdyti miškų urėdijai (urėdijoms). Kiti nuosavybės teisėms atkurti nepanaudoti valstybinių miškų sklypai parduodami aukcionuose, jeigu kituose įstatymuose nenustatyta kitaip.
+7. Laisvos valstybinės žemės fonde esantys ir nepanaudoti nuosavybės teisėms atkurti valstybinių miškų sklypai, kurie yra įsiterpę į valstybinės reikšmės miškus arba su jais ribojasi, arba yra 5 hektarų ir didesni ir turi privažiavimo kelius, Vyriausybės nutarimais perduodami patikėjimo teise valdyti miškų urėdijai. Kiti nuosavybės teisėms atkurti nepanaudoti valstybinių miškų sklypai parduodami aukcionuose, jeigu kituose įstatymuose nenustatyta kitaip.
 Papildyta straipsnio dalimi:
 [Nr. XII-2584](../../pakeitimai/2016/XII-2584.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20338
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 Straipsnio pakeitimai:
 [Nr. IX-1925](../../pakeitimai/2003/IX-1925.md), 2003-12-18, Žin., 2003, Nr. 123-5593 (2003-12-30)
@@ -295,13 +297,17 @@ Papildyta straipsniu :
 
 7) organizuoja su miškų ūkiu susijusį tarptautinį bendradarbiavimą;
 
-8) Vyriausybės pavedimu įgyvendina miškų urėdijos (urėdijų) savininko teises ir pareigas;
+8) Vyriausybės pavedimu įgyvendina miškų urėdijos savininko teises ir pareigas;
 Papildyta straipsnio punktu:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
-9) nustato miškų urėdijai (urėdijoms) privalomąsias miško įveisimo, atkūrimo, apsaugos, tvarkymo darbų ir gamtotvarkos priemonių miškuose įgyvendinimo normas;
+9) nustato miškų urėdijai privalomąsias miško įveisimo, atkūrimo, apsaugos, tvarkymo darbų ir gamtotvarkos priemonių miškuose įgyvendinimo normas;
 Papildyta straipsnio punktu:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 3. Valstybinė miškų tarnyba – įstaiga prie Aplinkos ministerijos, skirta valstybės politikai aplinkos ministrui pavestoje gamtos išteklių (tai yra miškų) valdymo srityje įgyvendinti. Valstybinė miškų tarnyba, vykdydama šio įstatymo įgyvendinimo priežiūrą, atlieka šias pagrindines funkcijas:
 
@@ -340,7 +346,7 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio dalies naikinimas:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
 
-5. Miškų urėdija (urėdijos) atlieka šias valstybines funkcijas:
+5. Miškų urėdija atlieka šias valstybines funkcijas:
 
 1) patikėjimo teise valdo, naudoja valstybinius miškus ir jais disponuoja įstatymų nustatyta tvarka, taip pat vykdo juose kompleksinę miškų ūkio veiklą;
 
@@ -352,6 +358,7 @@ Straipsnio dalies naikinimas:
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 51. Savivaldybės atlieka valstybinę funkciją – prižiūri, saugo ir tvarko joms viešosios paskirties rekreacijai ir poilsiui patikėjimo teise perduotus valstybinės miško žemės sklypus.
 Papildyta straipsnio dalimi:
@@ -410,6 +417,7 @@ Straipsnio pakeitimai:
 4. Valstybinių miškų pareigūnų – valstybinių miškų miško apsaugos darbuotojų, dirbančių pagal darbo sutartis, gyvybė ir sveikata papildomai privalomai draudžiamos nuo nelaimingų atsitikimų, susijusių su nustatytų pareigų vykdymu. Draudimo išmokų dydžiai nustatomi kolektyvinėse arba, jų nesant, darbo sutartyse ir negali būti mažesni už nurodytus Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 Straipsnio pakeitimai:
 [Nr. IX-1447](../../pakeitimai/2003/IX-1447.md), 2003-04-03, Žin., 2003, Nr. 38-1692 (2003-04-24)
@@ -419,15 +427,17 @@ Straipsnio pakeitimai:
 
 7 straipsnis. Ekonominis valstybinio miškų ūkio reguliavimas
 
-1. Lietuvos Respublikoje miškų urėdija (urėdijos) veikia pagal Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymą, vykdo kompleksinę miškų ūkio veiklą valstybiniuose miškuose, Vyriausybės nustatyta tvarka didmeninėje ir mažmeninėje prekyboje parduoda žaliavinę medieną, miško kirtimo liekanas ir nenukirstą mišką. Didmeninė prekyba valstybiniuose miškuose pagaminta žaliavine mediena ir miško kirtimo liekanomis vykdoma per elektroninę medienos pardavimo sistemą organizuojant aukcionus ilgalaikėms (nuo trijų iki dešimties metų trukmės), pusmetinėms (šešių mėnesių trukmės) ir trumpalaikėms (iki trijų mėnesių trukmės) sutartims sudaryti. Mažmeninėje prekyboje parduodama iki 7 procentų metinės pagrindinių miško kirtimų normos ir miško tarpinio naudojimo apimties. Mažmeninėje prekyboje parduodamas nenukirstas miškas ir žaliavinė mediena, prioritetą teikiant malkinės medienos pardavimui gyventojams.
+1. Lietuvos Respublikoje miškų urėdija veikia pagal Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymą, vykdo kompleksinę miškų ūkio veiklą valstybiniuose miškuose, Vyriausybės nustatyta tvarka didmeninėje ir mažmeninėje prekyboje parduoda žaliavinę medieną, miško kirtimo liekanas ir nenukirstą mišką. Didmeninė prekyba valstybiniuose miškuose pagaminta žaliavine mediena ir miško kirtimo liekanomis vykdoma per elektroninę medienos pardavimo sistemą organizuojant aukcionus ilgalaikėms (nuo trijų iki dešimties metų trukmės), pusmetinėms (šešių mėnesių trukmės) ir trumpalaikėms (iki trijų mėnesių trukmės) sutartims sudaryti. Mažmeninėje prekyboje parduodama iki 7 procentų metinės pagrindinių miško kirtimų normos ir miško tarpinio naudojimo apimties. Mažmeninėje prekyboje parduodamas nenukirstas miškas ir žaliavinė mediena, prioritetą teikiant malkinės medienos pardavimui gyventojams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1690](../../pakeitimai/2015/XII-1690.md), 2015-05-14, paskelbta TAR 2015-05-15, i. k. 2015-07419
 [Nr. XII-2584](../../pakeitimai/2016/XII-2584.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20338
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 2. Bendrosioms miškų ūkio reikmėms tenkinti ir gamtotvarkos priemonėms miškuose įgyvendinti Vyriausybės nustatyta tvarka miško valdytojams nustatomi privalomieji 5 procentų atskaitymai į valstybės biudžetą iš pajamų už parduotą žaliavinę medieną ir nenukirstą mišką. Šie atskaitymai įtraukiami į valstybės biudžeto pajamas ir naudojami bendrosioms miškų ūkio reikmėms ir gamtotvarkos priemonėms miškuose finansuoti (miškų inventorizavimui, apskaitai, valstybinių miškų miškotvarkos projektams rengti, bendrai, nepriklausomai nuo nuosavybės formos, valstybinei miško priešgaisrinės apsaugos sistemai organizuoti ir išlaikyti, stichinių nelaimių padariniams ir masinių ligų bei kenkėjų židiniams likviduoti, miško mokslo ir projektavimo darbams, privačių miškų savininkams konsultuoti bei mokyti, privačių miškų savininkų organizacinėms struktūroms kurtis, miško kelių ir susijusių miško žemės sausinimo sistemų įrenginių priežiūrai ir taisymui (remontui), informacijai apie miškus viešinti, Aplinkos ministerijai pavaldžių institucijų vykdomoms programoms miškų ūkio ir gamtotvarkos priemonių miškuose srityse bei kitoms bendrosioms miškų ūkio reikmėms ir gamtotvarkos priemonėms miškuose finansuoti). Lėšas administruoja ir jų naudojimo tvarką nustato Aplinkos ministerija.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 3. Bendrosioms valstybės biudžeto reikmėms tenkinti Vyriausybės nustatyta tvarka valstybinių miškų valdytojams nustatomi privalomieji 10 procentų atskaitymai į valstybės biudžetą iš pajamų už parduotą žaliavinę medieną ir nenukirstą mišką.
 
@@ -453,6 +463,7 @@ Straipsnio pakeitimai:
 2. Savivaldybių vykdomosios institucijos miško valdytojo teikimu, o miestų miškuose – be šio teikimo, kai yra svarbių priežasčių (didelis miško gaisrų pavojus, miško kirtimai, specializuoto ūkio plotai, saugomi objektai, būtinumas išsaugoti miško išteklius, miško verslai ir pan.), gali visuose miškuose uždrausti ar apriboti fizinių asmenų lankymąsi bei vaistažolių, grybų, uogų ir kitų miško išteklių naudojimą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 3. Miškų lankymą ir miško išteklių naudojimą saugomose teritorijose reglamentuoja Saugomų teritorijų įstatymas ir saugomų teritorijų nuostatai, tvirtinami Vyriausybės ar jos įgaliotos Aplinkos ministerijos.
 
@@ -632,6 +643,7 @@ MIŠKOTVARKOS PROJEKTAS
 1. Valstybinės miškų inventorizacijos ir miškų apskaitos tikslas – nustatyti miško išteklius, jų kokybę, teikti informaciją apie miškų gamtinę ir ūkinę būklę. Valstybinė miškų inventorizacija atliekama visuose miškuose.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 2. Medžių savaiminukais, kurių vidutinis amžius ne mažesnis kaip 20 metų, apaugusi ne miško žemė inventorizuojama ir įtraukiama į apskaitą kaip miškas Aplinkos ministerijos ir Žemės ūkio ministerijos nustatyta tvarka.
 
@@ -727,20 +739,22 @@ Miško apsaugos uždaviniai – saugoti mišką ir jo išteklius nuo neteisėtų
 
 18 straipsnis. Miško apsauga nuo gaisrų ir stichinių nelaimių
 
-1. Miškuose, nepaisant jų nuosavybės formos, privalo būti sukurta ir palaikoma bendra valstybinė miško priešgaisrinės apsaugos sistema, apimanti stebėjimo, profilaktines ir priešgaisrines saugos priemones. Šią sistemą rengia ir jos įgyvendinimą organizuoja miškų urėdija (urėdijos) kartu su savivaldybėmis ir kitomis kompetentingomis institucijomis. Miško valdytojai, savininkai, naudotojai ir lankytojai privalo laikytis teisės aktais patvirtintų miškų priešgaisrinės apsaugos reikalavimų.
+1. Miškuose, nepaisant jų nuosavybės formos, privalo būti sukurta ir palaikoma bendra valstybinė miško priešgaisrinės apsaugos sistema, apimanti stebėjimo, profilaktines ir priešgaisrines saugos priemones. Šią sistemą rengia ir jos įgyvendinimą organizuoja miškų urėdija kartu su savivaldybėmis ir kitomis kompetentingomis institucijomis. Miško valdytojai, savininkai, naudotojai ir lankytojai privalo laikytis teisės aktais patvirtintų miškų priešgaisrinės apsaugos reikalavimų.
 
-2. Bendra miško priešgaisrinės apsaugos sistema finansuojama Bendrųjų miškų ūkio reikmių finansavimo programos ir miškų urėdijos (urėdijų) lėšomis. Miško valdytojai ir savininkai savo lėšomis įgyvendina profilaktines priešgaisrines saugos priemones (įrengia priešgaisrines juostas ir laužavietes, valo užšlemštą mišką ir kita).
+2. Bendra miško priešgaisrinės apsaugos sistema finansuojama Bendrųjų miškų ūkio reikmių finansavimo programos ir miškų urėdijos lėšomis. Miško valdytojai ir savininkai savo lėšomis įgyvendina profilaktines priešgaisrines saugos priemones (įrengia priešgaisrines juostas ir laužavietes, valo užšlemštą mišką ir kita).
 
 3. Aplinkos ministras nustato specialiąsias apsaugos ir stichinių nelaimių padarinių šalinimo miškuose priemones, privalomas visiems miško valdytojams, savininkams ir naudotojams, kai savivaldybės teritorijoje išdžiūvusių, išverstų, išlaužytų, išdegusių arba kitaip pažeistų medynų tūris sudaro daugiau kaip 25 tūkst. kubinių metrų.
 
 Straipsnio pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 19 straipsnis. Miško apsauga nuo ligų ir kenkėjų
 
 1. Miško valdytojai, savininkai ir naudotojai turi laikytis teisės aktais patvirtintų miško sanitarinės apsaugos reikalavimų, per nustatytą laiką išvežti iš miško arba tinkamai apsaugoti nuo kenkėjų miške paliekamą spygliuočių medieną. Miško valdytojai, savininkai ir naudotojai turi pranešti Valstybinei miškų tarnybai apie medžių ligų ir kenkėjų židinius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
 
 2. Dideli kenkėjų ir ligų židiniai lokalizuojami ir likviduojami valstybės, miško valdytojų ir savininkų lėšomis.
 
@@ -1011,3 +1025,8 @@ Lietuvos Respublikos miškų įstatymo Nr. I-671 11 straipsnio pakeitimo įstaty
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT12-N4/2019](../../pakeitimai/2019/KT12-N4_2019.md), 2019-04-16, paskelbta TAR 2019-12-02, i. k. 2019-19221
 Dėl Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4, 5, 6, 7, 8, 13, 18 ir 19 straipsnių pakeitimo įstatymo, Lietuvos Respublikos Seimo statuto 164 straipsnio 1 dalies atitikties Lietuvos Respublikos Konstitucijai
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
+Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4, 5, 6, 7, 8, 13, 18 ir 19 straipsnių pakeitimo įstatymas
