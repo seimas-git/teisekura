@@ -113,9 +113,11 @@ l) katilinės ir šilumos tinklai;
 
 4. Savivaldybių nuosavybėn perduodamas savivaldos institucijų patikėjimo teise valdomas kilnojamasis turtas ir piniginės lėšos.
 
-5. Savivaldybių nuosavybėn perduodami apskričių viršininkų, kitų valstybės institucijų, miškų urėdijų, valstybinių parkų administracijų valdomi valstybei nuosavybės teise priklausantys vietinės reikšmės viešieji keliai.
+5. Savivaldybių nuosavybėn perduodami apskričių viršininkų, kitų valstybės institucijų, miškų urėdijos, valstybinių parkų administracijų valdomi valstybei nuosavybės teise priklausantys vietinės reikšmės viešieji keliai.
 Papildyta straipsnio dalimi:
 [Nr. IX-1114](../../pakeitimai/2002/IX-1114.md), 2002-10-03, Žin., 2002, Nr. 101-4493 (2002-10-23), i. k. 1021010ISTA0IX-1114
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2639](../../pakeitimai/2019/XIII-2639.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20661
 
 TREČIASIS SKIRSNIS
 SAVIVALDYBIŲ NUOSAVYBĖN PRISKIRTO TURTO PERDAVIMO TVARKA IR SĄLYGOS
@@ -185,7 +187,7 @@ Vyriausybės įgaliotų asmenų ir savivaldybių ginčus dėl dalies valstybės 
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -198,3 +200,8 @@ Lietuvos Respublikos valstybės turto perdavimo savivaldybių nuosavybėn įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. X-1734](../../pakeitimai/2008/X-1734.md), 2008-09-29, Žin., 2008, Nr. 120-4546 (2008-10-18), i. k. 1081010ISTA00X-1734
 Lietuvos Respublikos valstybės turto perdavimo savivaldybių nuosavybėn įstatymo 3 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2639](../../pakeitimai/2019/XIII-2639.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20661
+Lietuvos Respublikos valstybės turto perdavimo savivaldybių nuosavybėn įstatymo Nr. VIII-546 3 straipsnio pakeitimo įstatymas
