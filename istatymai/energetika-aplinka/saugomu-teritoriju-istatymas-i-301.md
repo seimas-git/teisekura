@@ -1165,11 +1165,15 @@ Papildyta straipsnio dalimi:
 
 17) atlieka kitas įstatymų ir kitų teisės aktų jai pavestas funkcijas.
 
-9. Apsaugos ir tvarkymo veiklai valstybiniame parke ar biosferos rezervate koordinuoti sudaroma jungtinė taryba iš saugomos teritorijos direkcijos, savivaldybių, kurių teritorijose yra valstybinis parkas ar biosferos rezervatas, institucijų, regionuose veikiančių aplinkos apsaugos, kultūros paveldo institucijų teritorinių padalinių, miškų urėdijų, valstybiniame parke ar biosferos rezervate veikiančių vietos bendruomenių ir nevyriausybinių organizacijų atstovų. Jungtinėje taryboje gali būti kitų valstybės ir savivaldybių institucijų ir įstaigų atstovų. Jungtinės tarybos personalinę sudėtį tvirtina saugomos teritorijos direkcijos steigėjas. Jungtinės tarybos sudarymo tvarką nustato ir veiklos aprašą tvirtina Vyriausybės įgaliotos institucijos. Valstybinio parko ar biosferos rezervato jungtinė taryba svarsto ir teikia pasiūlymus saugomos teritorijos direkcijai ir jos steigėjui dėl parengto valstybinio parko ar biosferos rezervato planavimo schemos (ribų ir tvarkymo planų) projekto ir kitais svarbiausiais valstybinio parko apsaugos ir tvarkymo organizavimo klausimais.
+9. Apsaugos ir tvarkymo veiklai valstybiniame parke ar biosferos rezervate koordinuoti sudaroma jungtinė taryba iš saugomos teritorijos direkcijos, savivaldybių, kurių teritorijose yra valstybinis parkas ar biosferos rezervatas, institucijų, regionuose veikiančių aplinkos apsaugos, kultūros paveldo institucijų teritorinių padalinių, miškų urėdijos, valstybiniame parke ar biosferos rezervate veikiančių vietos bendruomenių ir nevyriausybinių organizacijų atstovų. Jungtinėje taryboje gali būti kitų valstybės ir savivaldybių institucijų ir įstaigų atstovų. Jungtinės tarybos personalinę sudėtį tvirtina saugomos teritorijos direkcijos steigėjas. Jungtinės tarybos sudarymo tvarką nustato ir veiklos aprašą tvirtina Vyriausybės įgaliotos institucijos. Valstybinio parko ar biosferos rezervato jungtinė taryba svarsto ir teikia pasiūlymus saugomos teritorijos direkcijai ir jos steigėjui dėl parengto valstybinio parko ar biosferos rezervato planavimo schemos (ribų ir tvarkymo planų) projekto ir kitais svarbiausiais valstybinio parko apsaugos ir tvarkymo organizavimo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2638](../../pakeitimai/2019/XIII-2638.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20660
 
 10. Valstybinių rezervatų, valstybinių parkų ir biosferos rezervatų moksliniams tyrimams, stebėjimams ir muziejiniam darbui koordinuoti, svarbiausiems teritorijų planavimo ir (ar) architektūriniams sprendiniams nagrinėti gali būti sudaromos mokslinės ar kitos patariamosios konsultacinės tarybos, pagal kompetenciją atstovaujamos kraštovaizdžio, biologinės įvairovės ir kultūros paveldo apsaugos, architektūros, rekreacijos organizavimo bei socialinės ir ekonominės srities specialistų.
 
-11. Pagal kompetenciją specialias apsaugos ir tvarkymo priemones tinklo „Natura 2000“ teritorijose įgyvendina miškų urėdijos, savivaldybių ir kitos institucijos.
+11. Pagal kompetenciją specialias apsaugos ir tvarkymo priemones tinklo „Natura 2000“ teritorijose įgyvendina miškų urėdija, savivaldybių ir kitos institucijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2638](../../pakeitimai/2019/XIII-2638.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20660
 
 12. Ekologinės apsaugos zonų priežiūrą vykdo institucijos, atsakingos už šių zonų nustatymą.
 
@@ -1648,3 +1652,8 @@ Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 2, 9, 13 ir 20 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2095](../../pakeitimai/2018/XIII-1503--2019-05-01.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07052
 Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 23, 28 ir 28-1 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2638](../../pakeitimai/2019/XIII-2638.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20660
+Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 27 straipsnio pakeitimo įstatymas
