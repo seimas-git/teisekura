@@ -20,16 +20,19 @@ I skyrius
 
 1. Šis įstatymas nustato sveikatos priežiūros įstaigų klasifikaciją, jų steigimo, reorganizavimo, likvidavimo, veiklos, jos valstybinio reguliavimo pagrindus, kontrolės priemones, valdymo ir finansavimo ypatumus, Lietuvos nacionalinės sveikatos sistemos įstaigų nomenklatūrą, sveikatos priežiūros įstaigų ir pacientų santykius, atsakomybės už šio įstatymo pažeidimus pagrindus.
 
-2. Šis įstatymas taikomas tiek, kiek šiame įstatyme reglamentuojamų visuomeninių santykių nereglamentuoja Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymas ir Lietuvos Respublikos odontologų rūmų įstatymas.
+2. Šis įstatymas taikomas tiek, kiek šiame įstatyme reglamentuojamų visuomeninių santykių nereglamentuoja Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2643](../../pakeitimai/2019/XIII-2643.md), 2019-12-10, paskelbta TAR 2019-12-21, i. k. 2019-20986
 
 Straipsnio pakeitimai:
 [Nr. XII-2229](../../pakeitimai/2015/XII-2229.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00087
 
 2 straipsnis. Įstatyme vartojamos pagrindinės sąvokos ir santrumpos
 
-1. Sveikatos priežiūros įstaiga (toliau – įstaiga) – juridinis asmuo, organizacija ar jų filialas šio įstatymo, Visuomenės sveikatos priežiūros įstatymo ir Odontologų rūmų įstatymo nustatyta tvarka turintis teisę teikti sveikatos priežiūros paslaugas.
+1. Sveikatos priežiūros įstaiga (toliau – įstaiga) – juridinis asmuo, organizacija ar jų filialas šio įstatymo ir Visuomenės sveikatos priežiūros įstatymo nustatyta tvarka turintis teisę teikti sveikatos priežiūros paslaugas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2229](../../pakeitimai/2015/XII-2229.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00087
+[Nr. XIII-2643](../../pakeitimai/2019/XIII-2643.md), 2019-12-10, paskelbta TAR 2019-12-21, i. k. 2019-20986
 
 2. LNSS – Lietuvos nacionalinė sveikatos sistema, reglamentuota Sveikatos sistemos įstatymo.
 
@@ -1690,3 +1693,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 5, 9,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2702](../../pakeitimai/2019/XIII-2378.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21420
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 45 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2643](../../pakeitimai/2019/XIII-2643.md), 2019-12-10, paskelbta TAR 2019-12-21, i. k. 2019-20986
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 1 ir 2 straipsnių pakeitimo įstatymas
