@@ -363,9 +363,11 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
 
-21. Asmenis, pateikusius prašymus neleisti lošti, draudžiama įleisti į lošimų organizavimo vietas ir leisti jiems dalyvauti nuotoliniuose lošimuose jų prašyme neleisti lošti nurodytą laikotarpį, o jeigu prašyme neleisti lošti laikotarpis nenurodytas, – 2 metus nuo prašymo neleisti lošti pateikimo Priežiūros tarnybai arba lošimų organizatoriui dienos. Taip pat draudžiama į lošimų organizavimo vietas įleisti asmenis, kurie teismo tvarka pagal Lietuvos Respublikos civilinio kodekso antrosios knygos I dalies I skyriaus III skirsnį pripažinti neveiksniais arba ribotai veiksniais šioje srityje ir leisti tokiems asmenims dalyvauti nuotoliniuose lošimuose. Šių reikalavimų vykdymą privalo užtikrinti lošimų organizatorius.
+21. Asmenis, pateikusius prašymus neleisti lošti, draudžiama įleisti į lošimų organizavimo vietas ir leisti jiems dalyvauti nuotoliniuose lošimuose jų prašyme neleisti lošti nurodytą laikotarpį, o jeigu prašyme neleisti lošti laikotarpis nenurodytas, – 2 metus nuo prašymo neleisti lošti pateikimo Priežiūros tarnybai arba lošimų organizatoriui dienos. Šių reikalavimų vykdymą privalo užtikrinti lošimų organizatorius.
 Papildyta straipsnio dalimi:
 [Nr. XII-2588](../../pakeitimai/2016/XII-2588.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20336
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2745](../../pakeitimai/2019/XIII-2745.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21565
 
 Straipsnio pakeitimai:
  Nr. IX-412, 2001-06-28, Žin., 2001, Nr. 56-1984 (2001-06-30)
@@ -1325,3 +1327,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 2, 10, 15, 16, 29 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2744](../../pakeitimai/2019/XIII-2744.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21600
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 15 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2745](../../pakeitimai/2019/XIII-2745.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21565
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10 straipsnio pakeitimo įstatymas
