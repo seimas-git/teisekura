@@ -675,7 +675,7 @@ sužalojimą, bagažo praradimą, trūkumą arba sužalojimą
 
 1. Jūrų kruizo sutartis įforminama kelialapyje arba kitame dokumente, kurį kruizo organizatorius išduoda kruizo dalyviui.
 
-2. Kruizo dalyvis iki kruizo pradžios turi teisę nutraukti sutartį. Kruizo dalyvis, pranešęs       kruizo organizatoriui apie jūrų kruizo sutarties nutraukimą, turi teisę gauti visą arba dalį sumokėtos už kruizą sumos sutartyje nustatyta tvarka. Jei kruizo organizatorius negali aprūpinti kruizo dalyvio vieta jūrų kruizo sutartyje nurodytame arba kitame analogiškame laive, kruizo dalyvis turi teisę nutraukti jūrų kruizo sutartį ir gauti visą sumokėtą sumą.
+2. Kruizo dalyvis iki kruizo pradžios turi teisę nutraukti sutartį. Kruizo dalyvis, pranešęs  kruizo organizatoriui apie jūrų kruizo sutarties nutraukimą, turi teisę gauti visą arba dalį sumokėtos už kruizą sumos sutartyje nustatyta tvarka. Jei kruizo organizatorius negali aprūpinti kruizo dalyvio vieta jūrų kruizo sutartyje nurodytame arba kitame analogiškame laive, kruizo dalyvis turi teisę nutraukti jūrų kruizo sutartį ir gauti visą sumokėtą sumą.
 
 3. Kruizo organizatorius turi teisę nutraukti jūrų kruizo sutartį esant šio įstatymo 34 straipsnio 1 dalyje nurodytoms aplinkybėms.
 
@@ -1292,7 +1292,9 @@ Straipsnio pakeitimai:
 
 1. Įkeistas laivas negali būti išregistruotas iš Lietuvos Respublikos jūrų laivų registro iki laivo hipotekos baigimo arba iki nebus pateiktas notariškai patvirtintas visų hipotekos kreditorių sutikimas tai padaryti.
 
-2. Jeigu pagal Laivų registravimo taisykles įkeistas laivas privalo būti išregistruotas iš Lietuvos Respublikos jūrų laivų registro kitais negu laivo pardavimas atvejais, apie tai turi būti pranešta visiems Hipotekos registre nurodytiems hipotekos kreditoriams, kad šie turėtų laiko imtis veiksmų savo interesams apsaugoti. Šioje dalyje nurodytu atveju įkeistas laivas negali būti išregistruotas anksčiau negu po 3 mėnesių nuo hipotekos kreditorių įspėjimo. Šio reikalavimo galima nepaisyti, jei yra pateiktas notariškai patvirtintas visų hipotekos kreditorių sutikimas tai padaryti anksčiau.
+2. Jeigu įkeistas laivas pagal Laivų registravimo taisykles privalo būti išregistruotas iš Lietuvos Respublikos jūrų laivų registro kitais negu laivo pardavimas atvejais, apie tai turi būti pranešta visiems Sutarčių ir teisių suvaržymų registre nurodytiems hipotekos kreditoriams, kad šie turėtų laiko imtis veiksmų savo interesams apsaugoti. Šioje dalyje nurodytu atveju įkeistas laivas negali būti išregistruotas anksčiau negu po 3 mėnesių nuo hipotekos kreditorių įspėjimo. Šio reikalavimo galima nepaisyti, jei yra pateiktas notariškai patvirtintas visų hipotekos kreditorių sutikimas tai padaryti anksčiau.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2735](../../pakeitimai/2019/XIII-2735.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00110
 
 Straipsnio pakeitimai:
 Nr. VIII-1899, 00.08.29, Žin., 2000, Nr.75-2266 (00.09.07)
@@ -1621,3 +1623,8 @@ Lietuvos Respublikos prekybinės laivybos įstatymo Nr. I-1513 4-2 ir 8 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-214](../../pakeitimai/2021/XIV-214.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06551
 Lietuvos Respublikos prekybinės laivybos įstatymo Nr. I-1513 2, 84, 86, 88, 89 straipsnių ir priedo pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2735](../../pakeitimai/2019/XIII-2735.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00110
+Lietuvos Respublikos prekybinės laivybos įstatymo Nr. I-1513 81 straipsnio pakeitimo įstatymas
