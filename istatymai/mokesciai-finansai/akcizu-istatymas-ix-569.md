@@ -1344,9 +1344,9 @@ Akcizų už elektroninių cigarečių skystį mokėtojai yra registruoti akcizų
 
 1. Kaitinamojo tabako produktams taikomas 68,6 euro už kilogramą tabako akcizų tarifas.
 1 dalies redakcija nuo 2020-03-01:
-1. Kaitinamojo tabako produktams taikomas 78,5 euro už kilogramą tabako akcizų tarifas.
-1 dalies redakcija nuo 2021-03-01:
-1. Kaitinamojo tabako produktams taikomas 90 eurų už kilogramą tabako akcizų tarifas.
+1. Kaitinamojo tabako produktams taikomas 113,2 euro už kilogramą tabako akcizų tarifas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2612](../../pakeitimai/2019/XIII-2612.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20642
 
 2. Elektroninių cigarečių skysčiui taikomas 0,12 euro už mililitrą skysčio akcizų tarifas.
 
@@ -1857,5 +1857,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 26 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2279](../../pakeitimai/2019/XIII-2279.md), 2019-07-09, paskelbta TAR 2019-07-25, i. k. 2019-12227
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 1, 2, 3, 4 ir 70 straipsnių ir II skyriaus pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2612](../../pakeitimai/2019/XIII-2612.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20642
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 1, 2, 3, 30, 31 straipsnių, II ir III skyrių pakeitimo įstatymo Nr. XIII-1327 8 ir 9 straipsnių pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
