@@ -384,7 +384,9 @@ d) kitą teisės aktų nustatyta tvarka mokamą atlyginimą;
 
 6) būti atleisti nuo tarnybinių pareigų dalyvauti Seimo, Respublikos Prezidento, Europos Parlamento ar savivaldybių tarybų rinkimuose įstatymų nustatyta tvarka paskelbus juos kandidatais, už tą laikotarpį negaudami darbo užmokesčio;
 
-7) būti paskirti (išrinkti) valstybės įmonių, savivaldybės įmonių, akcinių bendrovių arba uždarųjų akcinių bendrovių, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 balsų šių bendrovių visuotiniuose akcininkų susirinkimuose, priklauso valstybei ar savivaldybei nuosavybės teise, kolegialių organų nariais;
+7) valstybės tarnautoją į pareigas priimančio asmens sprendimu būti paskirti (išrinkti) eiti su valstybės ar savivaldybės atstovavimu susijusias pareigas įmonių, įstaigų, organizacijų, nepaisant jų nuosavybės formos, teisinės formos, rūšies bei veiklos pobūdžio, kolegialiuose organuose;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2610](../../pakeitimai/2019/XIII-2610.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20634
 
 8) tobulinti kvalifikaciją valstybės ir savivaldybių biudžetų lėšomis ar kitomis teisėtomis lėšomis;
 
@@ -2116,3 +2118,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2235](../../pakeitimai/2019/XIII-2235.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10354
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 8, 10 ir 51 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2610](../../pakeitimai/2019/XIII-2610.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20634
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 17 straipsnio pakeitimo įstatymas
