@@ -272,7 +272,9 @@ Straipsnio pakeitimai:
 
 3) teisės teikti paslaugas, nurodytas šio Įstatymo 21 straipsnio 2 dalyje, atėmimas iki šešių mėnesių;
 
-4) teisės atlikti funkcijas, nurodytas šio Įstatymo 21 straipsnio 1 dalyje, atėmimas iki šešių mėnesių;
+4) teisės gauti vykdyti vykdomuosius dokumentus Civilinio proceso kodekso 650 straipsnio 3 dalyje nustatyta tvarka atėmimas iki šešių mėnesių;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2722](../../pakeitimai/2019/XIII-2722.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21593
 
 5) Neteko galios nuo 2020-08-01
 Straipsnio punkto naikinimas:
