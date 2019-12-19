@@ -1706,7 +1706,9 @@ Straipsnio pakeitimai:
 
 2) sudaryti su mokesčių mokėtoju hipotekos arba įkeitimo sutartį.
 
-2. Šio straipsnio 1 dalies 1 punkte numatytais atvejais mokesčių administratorius duomenis apie priverstinės hipotekos (įkeitimo) nustatymą, pakeitimą ar pabaigą nedelsdamas, ne vėliau kaip per 24 valandas, pateikia Hipotekos registrui ir priverstinė hipoteka (įkeitimas) įregistruojama Hipotekos registre Hipotekos registro nuostatų nustatyta tvarka.
+2. Šio straipsnio 1 dalies 1 punkte numatytais atvejais mokesčių administratorius duomenis apie priverstinės hipotekos (įkeitimo) nustatymą, pakeitimą ar pabaigą nedelsdamas, ne vėliau kaip per 24 valandas, pateikia priklausomai nuo įkeisto objekto – Nekilnojamojo turto registrui arba Sutarčių ir teisių suvaržymų registrui ir priverstinė hipoteka (įkeitimas) įregistruojama atitinkamai Nekilnojamojo turto registre arba Sutarčių ir teisių suvaržymų registre šio registro nuostatų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2733](../../pakeitimai/2019/XIII-2733.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00108
 
 Straipsnio pakeitimai:
 [Nr. XI-1849](../../pakeitimai/2011/XI-1849.md), 2011-12-22, Žin., 2012, Nr. 6-185 (2012-01-10)
@@ -2866,7 +2868,7 @@ Iki šio Įstatymo įsigaliojimo galiojusios kitų įstatymų ir teisės aktų n
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 LAIKINAI EINANTIS
-RESPUBLIKOS PREZIDENTO PAREIGAS                                 ARTŪRAS PAULAUSKAS
+RESPUBLIKOS PREZIDENTO PAREIGAS                                   ARTŪRAS PAULAUSKAS
 
 Lietuvos Respublikos
 mokesčių administravimo įstatymo
@@ -3154,3 +3156,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 16 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-293](../../pakeitimai/2021/XIV-293.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11761
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40 straipsnio pakeitimo ir Įstatymo papildymo 42-4 straipsniu įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2733](../../pakeitimai/2019/XIII-2733.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00108
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 103 straipsnio pakeitimo įstatymas
