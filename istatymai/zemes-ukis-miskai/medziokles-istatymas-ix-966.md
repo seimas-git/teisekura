@@ -64,7 +64,9 @@ Straipsnio dalies pakeitimai:
 
 21. Žuvininkystės tvenkiniai – vandens telkiniai, kuriuose pagal Žemės ūkio ministerijos nustatytus kriterijus veisiamos ir auginamos žuvys.
 
-22. Profesionalios medžioklės plotai – miškų urėdijų prižiūrimi ir profesionaliai tvarkomi medžioklės plotai, kuriuose įgyvendinamos specialios medžiojamųjų gyvūnų populiacijų gausinimo priemonės bei plėtojamas medžioklės turizmas.
+22. Profesionalios medžioklės plotai – miškų urėdijos prižiūrimi ir profesionaliai tvarkomi medžioklės plotai, kuriuose įgyvendinamos specialios medžiojamųjų gyvūnų populiacijų gausinimo priemonės bei plėtojamas medžioklės turizmas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2637](../../pakeitimai/2019/XIII-2637.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20659
 
 23. Smulkieji medžiojamieji gyvūnai – visi medžiojamieji gyvūnai, išskyrus kanopinius žvėris, rudąsias meškas, vilkus, lūšis ir kurtinius.
 
@@ -314,7 +316,9 @@ Straipsnio pakeitimai:
 
 2. Leidimą naudoti medžiojamųjų gyvūnų išteklius konkrečiame medžioklės plotų vienete išduoda Aplinkos apsaugos departamentas, Aplinkos ministerijos nustatyta tvarka organizuodamas leidimo naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išdavimo konkursą, išskyrus atvejus, kai:
 
-1) Aplinkos ministerijos siūlymu leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas biologinio profilio mokslo ir mokymo įstaigoms, vykdančioms laukinės gyvūnijos, jos gyvenamosios aplinkos ir medžioklės mokslinius tyrimus, studentų, medžiotojų arba siekiančių jais tapti asmenų mokymą, arba miškų urėdijoms profesionaliai medžioklei plėtoti, medžioklės turizmui organizuoti bei specialioms medžiojamųjų gyvūnų populiacijų gausinimo priemonėms įgyvendinti;
+1) Aplinkos ministerijos siūlymu leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas biologinio profilio mokslo ir mokymo įstaigoms, vykdančioms laukinės gyvūnijos, jos gyvenamosios aplinkos ir medžioklės mokslinius tyrimus, studentų, medžiotojų arba siekiančių jais tapti asmenų mokymą, arba miškų urėdijai profesionaliai medžioklei plėtoti, medžioklės turizmui organizuoti bei specialioms medžiojamųjų gyvūnų populiacijų gausinimo priemonėms įgyvendinti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2637](../../pakeitimai/2019/XIII-2637.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20659
 
 2) Žemės ūkio ministerijos siūlymu leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas žuvininkystės tvenkinių naudotojams;
 
@@ -692,3 +696,8 @@ Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2, 5, 6, 8, 9, 10, 11, 13
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1915](../../pakeitimai/2019/XIII-1915.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00848
 Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 14 ir 16 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2637](../../pakeitimai/2019/XIII-2637.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20659
+Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2 ir 10 straipsnių pakeitimo įstatymas
