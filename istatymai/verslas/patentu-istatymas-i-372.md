@@ -668,7 +668,9 @@ Suinteresuotas asmuo gali pareikšti teismui ieškinį dėl teisės į patento p
 
 1. Teisė į patento paraišką ar patentą gali būti įkeista ar areštuota (laikinai apribota teisė naudoti, valdyti teisę į paraišką arba patentą arba ja disponuoti) Lietuvos Respublikos įstatymų nustatyta tvarka.
 
-2. Gavęs hipotekos ar turto arešto aktų registro tvarkytojo pranešimą apie įkeistą ar areštuotą teisę į patento paraišką ar patentą, Valstybinis patentų biuras teisės į patento paraišką ar patentą įkeitimo ar arešto duomenis įrašo į Lietuvos Respublikos patentų registrą ir apie tai paskelbia Valstybinio patentų biuro oficialiame biuletenyje.
+2. Gavęs Sutarčių ir teisių suvaržymų registro ar Turto arešto aktų registro tvarkytojo pranešimą apie įkeistą ar areštuotą teisę į patento paraišką ar patentą, Valstybinis patentų biuras teisės į patento paraišką ar patentą įkeitimo ar arešto duomenis įrašo į Lietuvos Respublikos patentų registrą ir apie tai paskelbia Valstybinio patentų biuro oficialiame biuletenyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2734](../../pakeitimai/2019/XIII-2734.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00109
 
 ŠEŠTASIS SKIRSNIS
 PRIVERSTINĖ LICENCIJA
@@ -1061,7 +1063,7 @@ Papildyta skirsniu:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 patentų įstatymo
@@ -1159,3 +1161,8 @@ Lietuvos Respublikos patentų įstatymo Nr. I-372 2 ir 14 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2859](../../pakeitimai/2020/XIII-2859.md), 2020-04-21, paskelbta TAR 2020-04-24, i. k. 2020-08723
 Lietuvos Respublikos patentų įstatymo Nr. I-372 31 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2734](../../pakeitimai/2019/XIII-2734.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00109
+Lietuvos Respublikos patentų įstatymo Nr. I-372 47 straipsnio pakeitimo įstatymas
