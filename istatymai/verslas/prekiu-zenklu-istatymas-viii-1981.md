@@ -417,7 +417,9 @@ PENKTASIS SKIRSNIS
 
 1. Teisė į pareikštą registruoti ar įregistruotą ženklą gali būti įkeista Lietuvos Respublikos civilinio kodekso nustatyta tvarka.
 
-2. Gavęs hipotekos registro tvarkytojo pranešimą apie įkeistą teisę į ženklą, Valstybinis patentų biuras teisės į ženklą įkeitimo duomenis įrašo į Registrą ir apie tai paskelbia Valstybinio patentų biuro oficialiame biuletenyje.
+2. Gavęs Sutarčių ir teisių suvaržymų registro tvarkytojo pranešimą apie įkeistą teisę į ženklą, Valstybinis patentų biuras teisės į ženklą įkeitimo duomenis įrašo į Registrą ir apie tai paskelbia Valstybinio patentų biuro oficialiame biuletenyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2736](../../pakeitimai/2019/XIII-2736.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00123
 
 29 straipsnis. Teisės į ženklą areštas ir išieškojimas vykdymo procese
 
@@ -1166,7 +1168,7 @@ EUROPOS SĄJUNGOS PREKIŲ ŽENKLŲ REGLAMENTAS. ADMINISTRACINIS BENDRADARBIAVIMA
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Lietuvos Respublikos
 prekių ženklų įstatymo
@@ -1224,3 +1226,8 @@ Lietuvos Respublikos prekių ženklų įstatymo Nr. VIII-1981 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2860](../../pakeitimai/2020/XIII-2860.md), 2020-04-21, paskelbta TAR 2020-04-24, i. k. 2020-08724
 Lietuvos Respublikos prekių ženklų įstatymo Nr. VIII-1981 54 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2736](../../pakeitimai/2019/XIII-2736.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00123
+Lietuvos Respublikos prekių ženklų įstatymo Nr. VIII-1981 28 straipsnio pakeitimo įstatymas
