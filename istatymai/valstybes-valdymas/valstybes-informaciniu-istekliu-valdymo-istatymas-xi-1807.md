@@ -460,13 +460,17 @@ Pagrindiniai registrai yra valstybės registrai, kuriuose registruojami:
 
 2) gyventojai;
 
-3) nekilnojamasis turtas ir teisės į jį;
+3) nekilnojamasis turtas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2729](../../pakeitimai/2019/XIII-2729.md), 2019-12-19, paskelbta TAR 2020-01-03, i. k. 2020-00093
 
 4) objektų, kurių geografinė padėtis nesikeičia, adresai;
 
 5) teisės aktai;
 
-6) daiktų ir turtinių teisių įkeitimas.
+6) daiktinės teisės.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2729](../../pakeitimai/2019/XIII-2729.md), 2019-12-19, paskelbta TAR 2020-01-03, i. k. 2020-00093
 
 17 straipsnis. Pagrindas steigti registrą
 
@@ -1241,3 +1245,8 @@ Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. X
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-250](../../pakeitimai/2021/XIV-250.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08864
 Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 29 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2729](../../pakeitimai/2019/XIII-2729.md), 2019-12-19, paskelbta TAR 2020-01-03, i. k. 2020-00093
+Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 16 straipsnio pakeitimo įstatymas
