@@ -230,11 +230,12 @@ Papildyta straipsnio dalimi:
 
 38. Radionuklidų rinkinys – bet koks ruošinys, kuris (dažniausiai prieš jo vartojimą) turi būti atskiestas ar sujungtas su radionuklidais galutiniame radiofarmaciniame preparate.
 
-381. Receptas – dokumentas, kuriuo suteikiama teisė įsigyti vaistinį preparatą, medicinos priemonę (medicinos prietaisą), kompensuojamąją medicinos pagalbos priemonę ir kuris išrašytas reglamentuojamos sveikatos priežiūros profesijos, nurodytos Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatyme, atstovo, teisiškai įgalioto tą daryti valstybėje, kurioje išrašytas tas dokumentas.
+381. Receptas – dokumentas, kuriuo suteikiama teisė įsigyti vaistinį preparatą, medicinos priemonę, kompensuojamąją medicinos pagalbos priemonę ir kuris išrašytas reglamentuojamos sveikatos priežiūros profesijos, nurodytos Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatyme, atstovo, teisiškai įgalioto tą daryti valstybėje, kurioje išrašytas tas dokumentas.
 Papildyta straipsnio dalimi:
 [Nr. XII-1914](../../pakeitimai/2015/XII-1914.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11092
 Straipsnio dalies pakeitimai:
 [Nr. XII-1971](../../pakeitimai/2015/XII-1971.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16901
+[Nr. XIII-2763](../../pakeitimai/2020/XIII-2763.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00048
 
 39. Receptinis vaistinis preparatas – vaistinis preparatas, kurio priskyrimą šiai vaistinių preparatų grupei patvirtina Valstybinė vaistų kontrolės tarnyba arba Europos vaistų agentūra.
 
@@ -850,9 +851,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-1561](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17476
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
-11. Receptų rašymo, vaistinių preparatų, medicinos priemonių (prietaisų) ir kompensuojamųjų medicinos pagalbos priemonių išdavimo (pardavimo) vaistinėse gyventojams taisykles, popierinių receptų, pagal kuriuos vaistinėse buvo išduoti (parduoti) vaistiniai preparatai, medicinos priemonės (prietaisai) ir kompensuojamosios medicinos pagalbos priemonės, saugojimo ir naikinimo tvarką vaistinėse nustato sveikatos apsaugos ministras. Receptų blankų, kuriuose išrašomi kompensuojamieji vaistiniai preparatai ir kompensuojamosios medicinos pagalbos priemonės, įsigijimo, apskaitos, saugojimo ir išdavimo tvarką nustato sveikatos apsaugos ministras ar jo įgaliotas asmuo.
+11. Receptų rašymo, vaistinių preparatų, medicinos priemonių ir kompensuojamųjų medicinos pagalbos priemonių išdavimo (pardavimo) vaistinėse gyventojams taisykles, popierinių receptų, pagal kuriuos vaistinėse buvo išduoti (parduoti) vaistiniai preparatai, medicinos priemonės ir kompensuojamosios medicinos pagalbos priemonės, saugojimo ir naikinimo tvarką vaistinėse nustato sveikatos apsaugos ministras. Receptų blankų, kuriuose išrašomi kompensuojamieji vaistiniai preparatai ir kompensuojamosios medicinos pagalbos priemonės, įsigijimo, apskaitos, saugojimo ir išdavimo tvarką nustato sveikatos apsaugos ministras ar jo įgaliotas asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1971](../../pakeitimai/2015/XII-1971.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16901
+[Nr. XIII-2763](../../pakeitimai/2020/XIII-2763.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00048
 
 12. Receptiniai vaistiniai preparatai ambulatoriškai besigydantiems pacientams išduodami (parduodami) tik pagal receptus, išskyrus sveikatos apsaugos ministro nustatytus atvejus, kai, neviršijant sveikatos apsaugos ministro nustatytų maksimalių receptinių vaistinių preparatų išdavimo (pardavimo) pacientui kiekių, sveikatos apsaugos ministro nustatyta tvarka receptiniai vaistiniai preparatai ambulatoriškai besigydantiems pacientams gali būti išduodami (parduodami) be recepto.
 Straipsnio dalies pakeitimai:
@@ -3110,7 +3112,6 @@ Straipsnio pakeitimai:
 2. Pareiškėjas, siekdamas įrašyti vaistinį preparatą ar medicinos pagalbos priemonę į šio straipsnio 1 dalyje nurodytus sąrašus, sveikatos apsaugos ministro nustatyta tvarka pateikia paraišką sveikatos apsaugos ministro įgaliotai institucijai. Kartu su paraiška yra pateikiami sveikatos apsaugos ministro nustatyti dokumentai. Paraiškos ir dokumentų vertinimas atliekamas ir rekomendacija dėl vaistinio preparato ar medicinos pagalbos priemonės kompensavimo tikslingumo teikiama sveikatos apsaugos ministro nustatyta tvarka.
 
 3. Už sveikatos apsaugos ministro įgaliotos institucijos atliekamą paraiškos įrašyti vaistinį preparatą ar medicinos pagalbos priemonę į šio straipsnio 1 dalyje nurodytus sąrašus ir kartu su paraiška pateiktų dokumentų vertinimą mokama nustatyto dydžio valstybės rinkliava. Jeigu sveikatos apsaugos ministro įgaliota institucija, patikrinusi paraišką ir kartu su ja pateiktus dokumentus, nustato, kad nesumokėta valstybės rinkliava, paraiškos ir dokumentų vertinimas neatliekamas.
-TAR pastaba. 58 straipsnio 3 dalis įsigalioja 2020-01-01
 
 4. Šio straipsnio 2 dalyje nurodytoms rekomendacijoms nagrinėti bei siūlymams dėl vaistinių preparatų ar medicinos pagalbos priemonių įrašymo ar neįrašymo į šio straipsnio 1 dalyje nurodytus sąrašus, taip pat dėl jų kompensavimo sąlygų nustatymo teikti sveikatos apsaugos ministras sudaro komisiją (toliau šiame straipsnyje – komisija) iš dviejų Sveikatos apsaugos ministerijos, vieno Valstybinės ligonių kasos prie Sveikatos apsaugos ministerijos, dviejų universiteto ligoninių, dviejų nevyriausybinių organizacijų, atstovaujančių pacientams, dviejų nevyriausybinių organizacijų, atstovaujančių šeimos gydytojams, ir dviejų mokslo ir studijų institucijų deleguotų atstovų ir tvirtina komisijos personalinę sudėtį. Komisijos nariu, atstovaujančiu valstybės institucijoms, skiriamas asmuo, turintis aukštąjį universitetinį arba jam prilygintą sveikatos mokslų studijų krypčių grupės arba socialinių mokslų studijų krypčių grupės išsilavinimą ir ne mažesnę kaip vienų metų patirtį sveikatos sistemos srityje. Komisijos nariu, atstovaujančiu universiteto ligoninėms, skiriamas gydytojas, kuris ne trumpiau kaip penkerius metus verčiasi medicinos praktika. Komisijos nariu, atstovaujančiu nevyriausybinėms organizacijoms, skiriamas asmuo, turintis ne mažesnę kaip vienų metų atstovavimo atitinkamai pacientų ar šeimos gydytojų interesams patirtį. Komisijos nariu, atstovaujančiu mokslo ir studijų institucijoms, skiriamas asmuo, turintis ne mažesnę kaip vienų metų mokslinio darbo sveikatos ar socialinių mokslų srityje patirtį. Komisijos nariais negali būti asmenys, tarpusavyje susiję tiesioginio pavaldumo santykiais.
 
