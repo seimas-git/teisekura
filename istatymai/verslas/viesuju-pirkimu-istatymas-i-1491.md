@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1996, Nr. 84-2000, i. k. 0961010ISTA00I-1491
 
-TAR pastaba. Iki įstatymo Nr. XIII-2158 įsigaliojimo pradėtos pirkimų procedūros tęsiamos, sudarytų preliminariųjų sutarčių pagrindu atnaujintas tiekėjų varžymasis atliekamas, pradėtų pirkimų ataskaitos ir elektroninės sąskaitos faktūros pagal pirkimo sutartis, sudarytas pagal iki šio įstatymo įsigaliojimo pradėtas pirkimo procedūras, teikiamos pagal tuo metu galiojusias Lietuvos Respublikos viešųjų pirkimų įstatymo nuostatas.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
-Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 pakeitimo įstatymas
-
 Nauja redakcija nuo 2017-07-01:
 [Nr. XIII-327](../../pakeitimai/2017/XIII-327.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07550
 
@@ -377,7 +372,14 @@ e) kitų teisinių paslaugų, susijusių su viešosios valdžios funkcijų atlik
 
 3) kontroliuojamoje perkančiojoje organizacijoje nėra tiesioginio privataus kapitalo dalyvavimo.
 
-2. Vidaus sandoris gali būti sudaromas tik išimtiniu atveju, kai tenkinamos šio straipsnio 1 dalyje išdėstytos sąlygos ir perkant viešojo pirkimo būdu būtų neįmanoma užtikrinti paslaugos teikimo nepertraukiamumo, geros kokybės ir prieinamumo.
+2. Vidaus sandoris gali būti sudaromas tik išimtiniu atveju, kai tenkinamos šio straipsnio 1 dalyje išdėstytos sąlygos ir kai:
+
+1) perkant viešojo pirkimo būdu būtų neįmanoma užtikrinti paslaugos teikimo nepertraukiamumo, geros kokybės ir prieinamumo arba
+
+2) įsigyjamos viešosios paslaugos, administruojamos vadovaujantis Lietuvos Respublikos vietos savivaldos įstatymo 9 straipsnio 2 dalimi.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2765](../../pakeitimai/2019/XIII-2765.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21571
 
 3. Siekdama sukurti sąlygas vidaus sandorių sudarymo priežiūrai, perkančioji organizacija:
 
@@ -3701,3 +3703,8 @@ Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
 Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2765](../../pakeitimai/2019/XIII-2765.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21571
+Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 10 straipsnio pakeitimo įstatymas
