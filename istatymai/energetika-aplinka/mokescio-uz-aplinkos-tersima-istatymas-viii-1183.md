@@ -268,6 +268,7 @@ Straipsnio pakeitimai:
 1. Mokestis už aplinkos teršimą, išskyrus mokestį už aplinkos teršimą sąvartyne šalinamomis atliekomis ir gaminių ar pakuotės atliekomis, paskirstomas taip:
 
 1) 30 procentų mokama į valstybės biudžetą. Šios lėšos naudojamos pagal tikslinę paskirtį Lietuvos aplinkos apsaugos investicijų fondo programos lėšoms administruoti ir šioje programoje numatytiems aplinkos apsaugos investiciniams projektams finansuoti aplinkos ministro nustatyta tvarka;
+TAR pastaba. 2020 m. lapkričio 3 d. Konstitucinio Teismo nutarimas Nr. KT187-N15/2020, įsigaliojęs 2020 m. lapkričio 4 d., pripažįsta, kad Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo 10 straipsnio (2014 m. lapkričio 13 d. redakcija; TAR, 2014-12-01, Nr. 18284) 1 dalies 1 punktas prieštarauja Lietuvos Respublikos Konstitucijos 67 straipsnio 14 punkto nuostatai, kad Seimas tvirtina valstybės biudžetą, 94 straipsnio 4 punkto nuostatai, kad Vyriausybė rengia valstybės biudžeto projektą, 129 straipsniui, 130 straipsnio nuostatai, kad valstybės biudžeto projektą sudaro Vyriausybė, 131 straipsnio 1 dalies nuostatai, kad valstybės biudžeto projektą svarsto Seimas ir tvirtina įstatymu, 2 dalies nuostatai, kad negalima mažinti įstatymų numatytų išlaidų, kol tie įstatymai nepakeisti.
 
 2) 70 procentų mokama į savivaldybės, kurios teritorijoje yra taršos objektas, biudžetą. Šios lėšos naudojamos pagal tikslinę paskirtį Savivaldybių aplinkos apsaugos rėmimo specialiojoje programoje numatytoms priemonėms finansuoti.
 
@@ -689,7 +690,7 @@ MOKESČIO UŽ APLINKOS TERŠIMĄ SĄVARTYNE ŠALINAMOMIS ATLIEKOMIS TARIFAI
  3
  5
  5
- 27,51
+ 5
 
  2. Inertinių atliekų sąvartyne šalinamos atliekos ir nepavojingųjų atliekų sąvartyno atskirose sekcijose šalinamos asbesto atliekos
  7,24
@@ -710,6 +711,7 @@ Papildyta priedu:
 Priedo pakeitimai:
 [Nr. XII-2244](../../pakeitimai/2015/XII-1328.md), 2015-12-23, paskelbta TAR 2015-12-30, i. k. 2015-21031
 [Nr. XIII-1793](../../pakeitimai/2018/XIII-1792.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21122
+[Nr. XIII-2755](../../pakeitimai/2019/XIII-2755.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21569
 
 Lietuvos Respublikos
 mokesčio už aplinkos teršimą
@@ -852,6 +854,11 @@ Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 4 
 7.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1793](../../pakeitimai/2018/XIII-1792.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21122
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 7 priedėlio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2755](../../pakeitimai/2019/XIII-2755.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21569
 Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 7 priedėlio pakeitimo įstatymas
 
 * Išskyrus:
