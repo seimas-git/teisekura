@@ -80,7 +80,9 @@ TEISĖS Į FINANSINĘ PASKATĄ PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOM
 
 1) socialinės apsaugos ir darbo ministro patvirtintos formos prašymo dėl teisės į finansinę paskatą pirmąjį būstą įsigyjančioms jaunoms šeimoms patvirtinimo (toliau – prašymas) pateikimo metu atitinka jaunos šeimos apibrėžimą;
 
-2) iki kreipimosi į šio įstatymo 6 straipsnio 1 dalyje nurodytą instituciją dėl finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms dienos neturėjo ir kreipimosi bei pažymos išdavimo metu nė vienas jaunos šeimos narys neturi Lietuvos Respublikoje ir užsienio valstybėje nuosavybės teise priklausančio būsto;
+2) nė vienas jaunos šeimos narys, būdamas visiškai veiksnus (išskyrus jaunos šeimos vaikus), ir jaunos šeimos vaikai (kaip jie apibrėžti Paramos būstui įsigyti ar išsinuomoti įstatymo 2 straipsnio 11 dalyje) iki kreipimosi į šio įstatymo 6 straipsnio 1 dalyje nurodytą instituciją dėl finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms dienos neturėjo ir kreipimosi bei pažymos išdavimo metu nė vienas jaunos šeimos narys neturi Lietuvos Respublikoje ir užsienio valstybėje nuosavybės teise priklausančio būsto. Jeigu asmens nuosavybės teise turėtas ar asmeniui nuosavybės teise priklausantis būstas atitinka Paramos būstui įsigyti ar išsinuomoti įstatymo 8 straipsnio 2 punkto b papunktyje nustatytus būsto požymius, laikoma, kad jauna šeima atitinka šiame punkte nustatytą reikalavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2753](../../pakeitimai/2019/XIII-2753.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21603
 
 3) įsigyja pirmąjį būstą Lietuvos Respublikos regione, kurio teritorijoje nekilnojamojo turto ploto vieneto normatyvinė vertė yra ne mažiau kaip 65 procentais mažesnė negu didžiausia būsto daugiabučiuose pastatuose vieno kvadratinio metro normatyvinė vertė, kurią nustato ir savo interneto svetainėje skelbia Nekilnojamojo turto registro tvarkytojas pagal kiekvienų metų sausio 1 dienos vidutines nekilnojamojo turto rinkos vertes Lietuvos miestuose, savivaldybių centruose ir kitose savivaldybių teritorijose;
 
@@ -96,13 +98,17 @@ TEISĖS Į FINANSINĘ PASKATĄ PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOM
 
 2. Jeigu savivaldybės administracija pagal prašymą ir (ar) duomenų teikimo sutartis iš valstybės ir savivaldybės institucijų, įstaigų, įmonių ir organizacijų pati gauna papildomus dokumentus, jaunos šeimos jų pateikti neprivalo.
 
-3. Savivaldybės administracija ne vėliau kaip per 10 darbo dienų nuo šio straipsnio 1 dalyje nurodytų dokumentų gavimo dienos jaunai šeimai išduoda pažymą, galiojančią 15 kalendorinių dienų nuo jos išdavimo dienos, bet ne ilgiau kaip iki tų metų gruodžio 31 dienos, arba pateikia motyvuotą rašytinį atsisakymą išduoti pažymą, jeigu jauna šeima neatitinka šio įstatymo 5 straipsnio 1 dalyje nustatytų reikalavimų arba jeigu yra panaudoti visi tų metų Lietuvos Respublikos valstybės biudžeto asignavimai finansinei paskatai pirmąjį būstą įsigyjančioms jaunoms šeimoms teikti. Tais atvejais, kai savivaldybės administracija atsisako išduoti pažymą jaunai šeimai, nes yra panaudoti visi tų metų Lietuvos Respublikos valstybės biudžeto asignavimai finansinei paskatai pirmąjį būstą įsigyjančioms jaunoms šeimoms teikti, jauna šeima pagal prašymo užregistravimo savivaldybės administracijoje datą ir laiką įrašoma į jaunų šeimų, laukiančių finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms, sąrašą. Finansinė paskata pirmąjį būstą įsigyjančioms jaunoms šeimoms teikiama laikantis eiliškumo.
+3. Savivaldybės administracija ne vėliau kaip per 10 darbo dienų nuo šio straipsnio 1 dalyje nurodytų dokumentų gavimo dienos jaunai šeimai išduoda pažymą, galiojančią 15 kalendorinių dienų nuo jos išdavimo dienos, bet ne ilgiau kaip iki tų metų gruodžio 31 dienos, arba pateikia motyvuotą rašytinį atsisakymą išduoti pažymą, jeigu jauna šeima neatitinka šio įstatymo 5 straipsnio 1 dalyje nustatytų reikalavimų arba jeigu yra panaudoti visi tų metų Lietuvos Respublikos valstybės biudžeto asignavimai finansinei paskatai pirmąjį būstą įsigyjančioms jaunoms šeimoms teikti. Tais atvejais, kai savivaldybės administracija atsisako išduoti pažymą jaunai šeimai, nes yra panaudoti visi tų metų Lietuvos Respublikos valstybės biudžeto asignavimai finansinei paskatai pirmąjį būstą įsigyjančioms jaunoms šeimoms teikti, jauna šeima pagal prašymo užregistravimo savivaldybės administracijoje datą ir laiką įrašoma į jaunų šeimų, laukiančių finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms, sąrašą. Finansinė paskata pirmąjį būstą įsigyjančioms jaunoms šeimoms teikiama laikantis eiliškumo, išskyrus atvejus, kai kreipiamasi dėl papildomos subsidijos gavimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2753](../../pakeitimai/2019/XIII-2753.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21603
 
 4. Jauna šeima, pageidaujanti gauti būsto kreditą pirmajam būstui įsigyti, savivaldybės administracijos išduotą pažymą jos galiojimo laikotarpiu pateikia būsto kreditus pirmajam būstui įsigyti teikiančiam kredito davėjui.
 
 5. Jauna šeima, kuri įgyja teisę į papildomą subsidiją, dėl papildomos subsidijos gavimo kreipiasi į savivaldybės administraciją ir kredito davėją šiame straipsnyje nustatyta tvarka.
 
-7 straipsnis. Jaunų šeimų pareigos
+7 straipsnis. Jaunų šeimų teisės ir pareigos
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-2753](../../pakeitimai/2019/XIII-2753.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21603
 
 1. Jaunų šeimų pareigos:
 
@@ -121,6 +127,10 @@ TEISĖS Į FINANSINĘ PASKATĄ PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOM
 3) jaunai šeimai nutraukus santuoką, jeigu nuosavybės teisė pereina vienam iš buvusių sutuoktinių;
 
 4) šeimoms, kurios nuo nuosavybės teisės į įsigytą būstą įgijimo dienos praėjus 5 metams yra susilaukusios trijų ar daugiau vaikų ir nori po ne mažiau kaip 5 metų perleisti būstą kito asmens nuosavybėn todėl, kad jį pakeistų į didesnį būstą toje pačioje savivaldybėje.
+
+4. Jauna šeima turi teisę keisti kredito davėją, kuris teikia kreditus šio įstatymo 9 straipsnyje nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2753](../../pakeitimai/2019/XIII-2753.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21603
 
 8 straipsnis. Informacijos tvarkymas
 
@@ -178,3 +188,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2146](../../pakeitimai/2019/XIII-2146.md), 2019-05-30, paskelbta TAR 2019-06-04, i. k. 2019-09048
 Lietuvos Respublikos finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms įstatymo Nr. XIII-1281 4 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2753](../../pakeitimai/2019/XIII-2753.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21603
+Lietuvos Respublikos finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms įstatymo Nr. XIII-1281 5, 6 ir 7 straipsnių pakeitimo įstatymas
