@@ -664,6 +664,9 @@ Straipsnio pakeitimai:
 1. Teisėjas gali atsakyti baudžiamąja tvarka, gali būti suimtas arba gali būti kitaip suvaržyta jo laisvė tik Seimo, o tarp Seimo sesijų – Respublikos Prezidento sutikimu, išskyrus atvejus, kai teisėjas užtinkamas darantis nusikalstamą veiką (in flagranti).
 
 2. Draudžiama įeiti į teisėjo gyvenamąsias ar tarnybines patalpas, daryti ten arba teisėjo asmeniniame ar tarnybiniame automobilyje, arba kitoje asmeninėje susisiekimo priemonėje apžiūrą, kratą ar poėmį, taip pat atlikti teisėjo asmens apžiūrą ar kratą, jam priklausančių daiktų ir dokumentų apžiūrą ar poėmį, išskyrus įstatymų nustatytus atvejus.
+TAR pastaba. Nuo 2019-12-30 iki bus paskelbtas Konstitucinio Teismo nutarimas šioje byloje sustabdomas Lietuvos Respublikos teismų įstatymo 47 straipsnio 2 dalies (2013 m. gruodžio 23 d. redakcija; TAR, 2014-01-07, Nr. 63, identifikacinis kodas 2014-00063) galiojimas.
+Straipsnio dalies pakeitimai:
+Nr. 2B-56P, 2019-12-30, paskelbta TAR 2019-12-30, i. k. 2019-21605
 
 3. Įstatymų nustatytais pagrindais ir tvarka pradėti naudoti prieš teisėją kriminalinės žvalgybos informacijos rinkimo būdus ir priemones galima tik kriminalinės žvalgybos pagrindinės institucijos vadovo ar jo įgaliotų pareigūnų sprendimu, sutikus generaliniam prokurorui ar jo įgaliotam Generalinės prokuratūros ar apygardos prokuratūros prokurorui, kontroliuojančiam kriminalinės žvalgybos veiksmų teisėtumą ir koordinuojančiam jų vykdymą. Neatidėliotinais atvejais įstatymų nustatytais pagrindais ir tvarka pradėti naudoti prieš teisėją kriminalinės žvalgybos informacijos rinkimo būdus ir priemones, kuriems pagal jų naudojimo pobūdį ir (ar) trukmę nereikalinga prokuroro ar teismo sankcija, galima kriminalinės žvalgybos pagrindinės institucijos vadovo ar jo įgaliotų pareigūnų sprendimu. Priėmus šį sprendimą, per vieną darbo dieną turi būti gautas generalinio prokuroro ar jo įgalioto Generalinės prokuratūros ar apygardos prokuratūros prokuroro, kontroliuojančio kriminalinės žvalgybos veiksmų teisėtumą ir koordinuojančio jų vykdymą, sutikimas. Jeigu šis sutikimas negaunamas, kriminalinės žvalgybos informacijos rinkimo būdų ir priemonių naudojimas prieš teisėją nutraukiamas, o jų metu gauta informacija nedelsiant sunaikinama.
 
@@ -2700,3 +2703,8 @@ Lietuvos Respublikos teismų įstatymo Nr. I-480 54, 55-1, 85, 91-3 ir 122 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2284](../../pakeitimai/2019/XIII-2284.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12173
 Lietuvos Respublikos teismų įstatymo Nr. I-480 128 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Konstitucinis Teismas, Pranešimas
+Nr. 2B-56P, 2019-12-30, paskelbta TAR 2019-12-30, i. k. 2019-21605
+Dėl Lietuvos Respublikos teismų įstatymo 47 straipsnio 2 dalies (2013 m. gruodžio 23 d. redakcija) galiojimo sustabdymo
