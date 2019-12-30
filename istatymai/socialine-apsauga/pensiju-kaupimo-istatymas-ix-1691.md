@@ -1,9 +1,9 @@
 Įstatymas paskelbtas: Žin. 2003, Nr. 75-3472, i. k. 1031010ISTA0IX-1691
 
-TAR pastaba. Nuo įstatymo Nr. XIII-1360 įsigaliojimo (2019-01-01) iki 2019 m. gruodžio 31 d. pensijų išmokų rūšys nustatomos ir pensijų išmokos mokamos pagal teisės aktų nuostatas, galiojusias iki 2018 m. gruodžio 31 d.
+TAR pastaba. Nuo įstatymo Nr XIII-1360 įsigaliojimo iki 2020 m. birželio 30 d. pensijų išmokų rūšys nustatomos ir pensijų išmokos mokamos pagal teisės aktų nuostatas, galiojusias iki 2018 m. gruodžio 31 d.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-1360](../../pakeitimai/2018/XIII-1360.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11459
-Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 pakeitimo įstatymas
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 pakeitimo įstatymo Nr. XIII-1360 2 ir 3 straipsnių pakeitimo įstatymas
 
 Nauja redakcija nuo 2019-01-01:
 [Nr. XIII-1360](../../pakeitimai/2018/XIII-1360.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11459
@@ -485,7 +485,10 @@ PENSIJŲ IŠMOKOS
 8. Šio straipsnio 3–6 dalyse nurodyti dydžiai kas 5 metus indeksuojami Vyriausybės įgaliotos institucijos nustatyta tvarka, atsižvelgiant į Lietuvos statistikos departamento skaičiuojamo Lietuvos suderinto vartotojų kainų indekso ir mirtingumo kitimo tendencijas.
 
 9. Priežiūros institucija nustato periodinių pensijų išmokų dydžio apskaičiavimo tvarką ir metodiką.
-TAR pastaba. 29 straipsnis įsigalioja 2020 m. sausio 1 d.
+TAR pastaba. 29 straipsnis įsigalioja 2020 m. liepos 1 d.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 
 30 straipsnis. Pensijų išmokos sutartis
 
@@ -506,7 +509,10 @@ TAR pastaba. 29 straipsnis įsigalioja 2020 m. sausio 1 d.
 8. Pensijų išmokos sutartis gali būti nutraukta sutarties šalių susitarimu, jeigu dalyviui nėra išmokėta pensijų išmoka (jos dalis) ir (arba) jeigu pensijų išmoka (jos dalis) nėra pervesta pensijų anuiteto mokėtojui, su kuriuo dalyvis sudarė pensijų anuiteto sutartį. Pensijų kaupimo bendrovė apie pensijų išmokos sutarties nutraukimo faktą privalo per 3 darbo dienas pranešti VSDF valdybai tarpusavyje suderinta informacijos pateikimo tvarka.
 
 9. Pensijų kaupimo bendrovė atsako už laiku vykdomą ir teisingą pensijų išmokų mokėjimą laikantis pensijų išmokos sutartyje nustatytų sąlygų. Pensijų išmokos sutarčių vykdymą prižiūri priežiūros institucija.
-TAR pastaba. 30 straipsnis įsigalioja 2020 m. sausio 1 d.
+TAR pastaba. 30 straipsnis įsigalioja 2020 m. liepos 1 d.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 
 31 straipsnis. Vienkartinės pensijų išmokos mokėjimas
 
@@ -515,7 +521,10 @@ TAR pastaba. 30 straipsnis įsigalioja 2020 m. sausio 1 d.
 2. Vienkartinė pensijų išmoka pensijų išmokos gavėjui išmokama pensijų išmokos sutartyje nurodytą dieną, bet ne vėliau kaip per 30 kalendorinių dienų nuo pensijų išmokos sutarties sudarymo dienos. Vienkartinė pensijų išmoka pervedama į pensijų išmokos sutartyje nurodytą asmeninę pensijų išmokos gavėjo sąskaitą kredito ar mokėjimo įstaigoje. Jeigu dalyvio pageidavimu pensijų išmoka pervedama į sąskaitą kredito ar mokėjimo įstaigoje, esančioje ne Lietuvos Respublikos teritorijoje, mokėjimo pavedimo išlaidas padengia dalyvis.
 
 3. Vienkartinė pensijų išmoka, neišmokėta dėl pensijų išmokos gavėjo mirties, paveldima Civilinio kodekso nustatyta tvarka.
-TAR pastaba. 31 straipsnis įsigalioja 2020 m. sausio 1 d.
+TAR pastaba. 31 straipsnis įsigalioja 2020 m. liepos 1 d.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 
 32 straipsnis. Periodinių pensijų išmokų mokėjimas
 
@@ -526,7 +535,10 @@ TAR pastaba. 31 straipsnis įsigalioja 2020 m. sausio 1 d.
 3. Periodinių pensijų išmokų suma, neišmokėta dėl gavėjo mirties, yra paveldima Civilinio kodekso nustatyta tvarka.
 
 4. Sudarius periodinės pensijų išmokos sutartį, dalyviui priklausantis pensijų turtas lieka jo asmeninėje pensijos sąskaitoje. Dalyvis, gaunantis periodines išmokas, turi teisę pereiti į tos pačios arba kitos pensijų kaupimo bendrovės valdomą kitą pensijų fondą – tokiais atvejais šio įstatymo 9 ir 10 straipsnių nuostatos taikomos mutatis mutandis.
-TAR pastaba. 32 straipsnis įsigalioja 2020 m. sausio 1 d.
+TAR pastaba. 32 straipsnis įsigalioja 2020 m. liepos 1 d.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 
 33 straipsnis. Pensijų anuiteto įsigijimas ir mokėjimas
 
@@ -547,7 +559,10 @@ TAR pastaba. 32 straipsnis įsigalioja 2020 m. sausio 1 d.
 8. Pensijų anuitetas pradedamas mokėti pensijų anuiteto sutartyje nurodytą dieną. Pensijų anuiteto sutarties vykdymą prižiūri priežiūros institucija.
 
 9. Pensijų anuiteto sutarčiai mutatis mutandis taikomos Draudimo įstatymo nuostatos, reglamentuojančios draudimo sutarties nutraukimą lengvatinėmis sąlygomis.
-TAR pastaba. 33 straipsnis įsigalioja 2020 m. sausio 1 d.
+TAR pastaba. 33 straipsnis įsigalioja 2020 m. liepos 1 d.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 
 34 straipsnis. Pensijų anuiteto rūšies pasirinkimas
 
@@ -558,7 +573,10 @@ TAR pastaba. 33 straipsnis įsigalioja 2020 m. sausio 1 d.
 3. Dalyvis, gavęs šiame straipsnyje nurodytą pensijų anuiteto mokėtojo pasiūlymą, turi pasirinkti pensijų anuiteto rūšį ir iki pasiūlymo galiojimo laikotarpio pabaigos kreiptis į pensijų anuiteto mokėtoją dėl pensijų anuiteto sutarties sudarymo.
 
 4. Dalyvis, per numatytą pasiūlymo galiojimo terminą nesudaręs pensijų anuiteto sutarties arba sudarytą pensijų anuiteto sutartį nutraukęs lengvatinėmis sąlygomis Draudimo įstatymo nustatyta tvarka, turi teisę sudaryti sutartį vėliau šiame straipsnyje nustatyta tvarka.
-TAR pastaba. 34 straipsnis įsigalioja 2020 m. sausio 1 d.
+TAR pastaba. 34 straipsnis įsigalioja 2020 m. liepos 1 d.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 
 35 straipsnis. Pensijų išmokos migruojantiems asmenims
 
@@ -746,3 +764,8 @@ Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 2, 3, 21 ir 30 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1360](../../pakeitimai/2018/XIII-1360.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11459
 Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 pakeitimo įstatymo Nr. XIII-1360 2 ir 3 straipsnių pakeitimo įstatymas
