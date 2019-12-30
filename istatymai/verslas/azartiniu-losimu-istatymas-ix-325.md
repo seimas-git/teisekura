@@ -501,11 +501,17 @@ Straipsnio pakeitimai:
 
 3. Lažybų ir totalizatoriaus punktai įrengiami izoliuotose patalpose, turinčiose atskirą įėjimą ir vietą, kurioje lažybų ir totalizatoriaus tarpininkas priima lošėjų statomas sumas ir išmoka pinigus. Lažybų ir totalizatoriaus punktų patalpos turi atitikti šio straipsnio 1 dalies 4 punkte nustatytus reikalavimus, taip pat jose turi būti įrengta skaitmeninio vaizdo įrašymo sistema, nepertraukiamai filmuojanti įėjimą į lažybų ir totalizatoriaus punktą ir vietą, kurioje lažybų ir totalizatoriaus tarpininkas priima lošėjų statomas sumas ir išmoka pinigus. Lažybų ir totalizatoriaus punktuose skaitmeninio vaizdo įrašymo sistema turi veikti taip, kad vaizdo įrašuose būtų aiškiai matyti į lažybų ir totalizatoriaus punktą įeinantys asmenys, lošėjų, lažybų ir totalizatoriaus tarpininkų, atliekančių operacijas su pinigais, veiksmai.
 
-4. Lošimų priežiūrai reikalingų skaitmeninio vaizdo įrašymo sistemos vaizdo įrašų reikalavimus nustato Priežiūros tarnyba. Lošimus organizuojanti bendrovė privalo vaizdo įrašus saugoti 180 dienų, o kai nagrinėjama lošėjo pretenzija ar atliekamas lošimus organizuojančios bendrovės patikrinimas, ilgiau – iki pretenzijos išnagrinėjimo ar lošimus organizuojančios bendrovės patikrinimo pabaigos, ir juos pateikti tik Priežiūros tarnybai, ikiteisminio tyrimo pareigūnams, prokurorams arba teismui. Pretenzijas raštu pareiškusiems lošėjams gali būti pateikiami tik jų lošimo vaizdo įrašai.
+4. Izoliuotumo ir atskiro įėjimo reikalavimai netaikomi lošimo namams (kazino), automatų ir bingo salonams, lažybų ir totalizatoriaus punktams, kuriuos tas pats lošimų organizatorius įsteigia tose pačiose patalpose. Į patalpas, kuriose organizuojami lošimai A kategorijos automatais ir stalo lošimai bei kitų rūšių lošimų veikla, draudžiama įleisti jaunesnius kaip 21 metų asmenis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2744](../../pakeitimai/2019/XIII-2744.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21600
+
+5. Lošimų priežiūrai reikalingų skaitmeninio vaizdo įrašymo sistemos vaizdo įrašų reikalavimus nustato Priežiūros tarnyba. Lošimus organizuojanti bendrovė privalo vaizdo įrašus saugoti 180 dienų, o kai nagrinėjama lošėjo pretenzija ar atliekamas lošimus organizuojančios bendrovės patikrinimas, ilgiau – iki pretenzijos išnagrinėjimo ar lošimus organizuojančios bendrovės patikrinimo pabaigos, ir juos pateikti tik Priežiūros tarnybai, ikiteisminio tyrimo pareigūnams, prokurorams arba teismui. Pretenzijas raštu pareiškusiems lošėjams gali būti pateikiami tik jų lošimo vaizdo įrašai.
 Straipsnio pakeitimai:
 [Nr. IX-995](../../pakeitimai/2002/IX-995.md), 2002-06-27, Žin., 2002, Nr. 72-3010 (2002-07-17)
 [Nr. IX-1418](../../pakeitimai/2003/IX-1418.md), 2003-04-03, Žin., 2003, Nr. 38-1663 (2003-04-24)
 [Nr. XI-1578](../../pakeitimai/2011/XI-1578.md), 2011-09-15, Žin., 2011, Nr. 119-5611 (2011-10-01)
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2744](../../pakeitimai/2019/XIII-2744.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21600
 
 Straipsnio pakeitimai:
 [Nr. XIII-771](../../pakeitimai/2019/XIII-771.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18823
@@ -1314,3 +1320,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10 ir 20 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-771](../../pakeitimai/2019/XIII-771.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18823
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 2, 10, 15, 16, 29 straipsnių pakeitimo ir Įstatymo papildymo 15-1, 16-1 straipsniais įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2744](../../pakeitimai/2019/XIII-2744.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21600
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 15 straipsnio pakeitimo įstatymas
