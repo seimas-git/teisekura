@@ -515,13 +515,14 @@ Straipsnio dalies pakeitimai:
 
 2. Nuostoliai, kuriuos dėl naujų gamtinių dujų sistemų įrengimo, servitutų nustatymo ir asmenų veiklos aptarnaujant šias sistemas patiria žemės savininkas ar jos naudotojas, turi būti atlyginti Lietuvos Respublikos įstatymų nustatyta tvarka.
 
-3. Apsaugos zonų atstumai, apsaugos zonose galiojančios specialios žemės ir miško naudojimo sąlygos, apsaugos zonose ribojami darbai ir veiksmai, mažiausi leistini atstumai nuo vamzdynų ir kitų įrenginių iki statinių ir kitų objektų, žemės ir vandens paviršiaus nustatomi Vyriausybės ar jos įgaliotos institucijos patvirtintose gamtinių dujų vamzdynų ir kitų įrenginių apsaugos taisyklėse ir kituose teisės aktuose.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2782](../../pakeitimai/2016/XII-2782.md), 2016-11-10, paskelbta TAR 2016-11-16, i. k. 2016-26878
+3. Vienkartinė kompensacija nuostoliams, patiriamiems dėl specialiųjų žemės naudojimo sąlygų taikymo skirstomųjų dujotiekių apsaugos zonose, atlyginti apskaičiuojama atsižvelgiant į Vyriausybės patvirtintą metodiką.
 
-4. Didžiausią leistiną pastatų ir jų aukštų skaičių vietovės klasės teritorijoje ir vietovės klasės vienete, atsižvelgiant į magistralinio dujotiekio vamzdyno pavojingumo ir rizikos laipsnį, nustato Vyriausybė ar jos įgaliota institucija.
-Papildyta straipsnio dalimi:
-[Nr. XII-2782](../../pakeitimai/2016/XII-2782.md), 2016-11-10, paskelbta TAR 2016-11-16, i. k. 2016-26878
+4. Apsaugos zonų dydis ir specialiosios žemės naudojimo sąlygos šiose zonose nustatytos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme. Mažiausi leistini atstumai nuo vamzdynų ir kitų įrenginių iki statinių ir kitų objektų, žemės ir vandens paviršiaus nustatomi energetikos ministro patvirtintose gamtinių dujų vamzdynų ir kitų įrenginių apsaugos ir (ar) įrengimo taisyklėse.
+
+5. Didžiausią leistiną pastatų ir jų aukštų skaičių vietovės klasės teritorijoje ir vietovės klasės vienete, atsižvelgdama į magistralinio dujotiekio vamzdyno pavojingumo ir rizikos laipsnį, nustato Vyriausybė ar jos įgaliota institucija.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2175](../../pakeitimai/2019/XIII-2175.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09949
 
 131 straipsnis. Mažo ir (ar) vidutinio slėgio dujotiekių projektavimas ir įrengimas
 
@@ -1974,3 +1975,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 7, 9, 20 ir 44 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2175](../../pakeitimai/2019/XIII-2175.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09949
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 13 straipsnio pakeitimo įstatymas
