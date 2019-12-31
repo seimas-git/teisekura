@@ -673,7 +673,9 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 
-24) priimti sprendimus dėl bendrovės restruktūrizavimo Įmonių restruktūrizavimo įstatymo nustatytais atvejais;
+24) priimti sprendimus dėl bendrovės restruktūrizavimo Lietuvos Respublikos juridinių asmenų nemokumo įstatymo nustatytais atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2524](../../pakeitimai/2019/XIII-2231.md), 2019-11-14, paskelbta TAR 2019-11-21, i. k. 2019-18576
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
@@ -801,9 +803,17 @@ Straipsnio pakeitimai:
 
 5) to reikalauja visuotinio akcininkų susirinkimo sušaukimo iniciatyvos teisę turintys akcininkai, stebėtojų taryba, valdyba arba, jei valdyba nesudaroma, bendrovės vadovas;
 
-6) baigiasi įstatuose nurodytas bendrovės veiklos terminas;
+6) bendrovė tampa nemoki arba yra žinoma, kad taps nemoki, kaip suprantama pagal Juridinių asmenų nemokumo įstatymą;
+Papildyta straipsnio punktu:
+[Nr. XIII-2231](../../pakeitimai/2019/XIII-2231.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10348
 
-7) to reikia pagal šį ir kitus įstatymus ar bendrovės įstatus.
+7) baigiasi įstatuose nurodytas bendrovės veiklos terminas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2231](../../pakeitimai/2019/XIII-2231.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10348
+
+8) to reikia pagal šį ir kitus įstatymus ar bendrovės įstatus.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2231](../../pakeitimai/2019/XIII-2231.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10348
 
 3. Visuotinis akcininkų susirinkimas šaukiamas teismo sprendimu, jeigu:
 
@@ -1404,7 +1414,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-784](../../pakeitimai/2017/XIII-784.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18847
 
-12. Bendrovės valdyba atlieka funkcijas, kurios Įmonių restruktūrizavimo įstatyme priskirtos valdymo organo kompetencijai.
+12. Neteko galios 2020-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2231](../../pakeitimai/2019/XIII-2231.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10348
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-784](../../pakeitimai/2017/XIII-784.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18847
 
@@ -3092,7 +3104,9 @@ Straipsnio pakeitimai:
 
 3. Visuotinis akcininkų susirinkimas negali priimti sprendimo likviduoti nemokią bendrovę.
 
-4. Bankrutavusi bendrovė likviduojama Įmonių bankroto įstatymo nustatyta tvarka.
+4. Bendrovė dėl bankroto likviduojama Juridinių asmenų nemokumo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2231](../../pakeitimai/2019/XIII-2231.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10348
 
 5. Visuotinis akcininkų susirinkimas ar teismas, priėmę sprendimą likviduoti bendrovę, privalo išrinkti (paskirti) jos likvidatorių.
 
@@ -3612,3 +3626,13 @@ Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 1, 16, 20, 21, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2357](../../pakeitimai/2019/XIII-2357.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11979
 Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 2, 16, 27, 44 ir 78 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2231](../../pakeitimai/2019/XIII-2231.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10348
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 20, 24, 34 ir 73 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2524](../../pakeitimai/2019/XIII-2231.md), 2019-11-14, paskelbta TAR 2019-11-21, i. k. 2019-18576
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 20, 24, 34 ir 73 straipsnių pakeitimo įstatymo Nr. XIII-2231 1 straipsnio pakeitimo įstatymas
