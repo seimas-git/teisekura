@@ -178,7 +178,9 @@ Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
 
 4. Kai tą patį žemės sklypą pageidauja gauti nuosavybėn neatlygintinai keli vienodą pirmumo teisę turintys piliečiai, žemės sklypas perduodamas ar suteikiamas nuosavybėn neatlygintinai jį nuomojančiam asmeniui. Jeigu žemės sklypas, kurį pageidauja įsigyti keli vienodą pirmumo teisę turintys piliečiai, nebuvo išnuomotas, jis perduodamas ar suteikiamas nuosavybėn neatlygintinai tam piliečiui, kurio nuosavybės teise priklausantis žemės sklypas ribojasi su perduodamu ar suteikiamu nuosavybėn neatlygintinai žemės sklypu, o jeigu tokių piliečių yra keletas arba jų nėra, – piliečiui, kuris pirmiau pateikė prašymą.
 
-5. Privatizuotini valstybinėje žemėje esantys miškai ir vandens telkiniai, įsiterpę į žemės ūkio paskirties žemės sklypus, gali būti parduodami šių žemės sklypų savininkams, o besiribojantys su žemės ūkio paskirties žemės sklypais valstybinėje žemėje esantys miškai ir vandens telkiniai gali būti parduodami šių žemės sklypų savininkams, jeigu miškai sudaro atskirus, ne didesnius kaip 1 ha masyvus, o vandens telkiniai yra iki 1 ha. Šiais atvejais miškai ir vandens telkiniai parduodami be aukciono žemės sklypų savininkams nesilaikant šiame straipsnyje nustatytos eilės.
+5. Privatizuotini valstybinėje žemėje esantys miškai, medžių savaiminukais apaugusi ne miško žemė, inventorizuota ir įtraukta į apskaitą kaip miškas (toliau – medžių savaiminukais apaugusi ne miško žemė), ir vandens telkiniai, įsiterpę į žemės ūkio paskirties žemės sklypus, gali būti parduodami šių žemės sklypų savininkams, o besiribojantys su žemės ūkio paskirties žemės sklypais valstybinėje žemėje esantys miškai, medžių savaiminukais apaugusi ne miško žemė ir vandens telkiniai gali būti parduodami šių žemės sklypų savininkams, jeigu miškai sudaro atskirus, ne didesnius kaip 1 ha masyvus, medžių savaiminukais apaugusi ne miško žemė sudaro atskirus, ne didesnius kaip 3 ha sklypus, o vandens telkiniai yra iki 1 ha. Šiais atvejais miškai, medžių  savaiminukais apaugusi ne miško žemė ir vandens telkiniai parduodami be aukciono žemės sklypų savininkams, nesilaikant šiame straipsnyje nustatytos eilės.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2466](../../pakeitimai/2019/XIII-2466.md), 2019-10-10, paskelbta TAR 2019-10-29, i. k. 2019-17212
 
 6. Žemės reformos žemėtvarkos projektai, kuriuose suformuoti žemės, miško sklypai ir vandens telkiniai pagal šio straipsnio 1 dalyje nustatytą eilę, įgyvendinami Žemės ūkio ministerijos nustatyta tvarka.
 
@@ -652,3 +654,8 @@ Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 22 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1269](../../pakeitimai/2018/XIII-1269.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10514
 Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 8 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2466](../../pakeitimai/2019/XIII-2466.md), 2019-10-10, paskelbta TAR 2019-10-29, i. k. 2019-17212
+Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 10 straipsnio pakeitimo įstatymas
