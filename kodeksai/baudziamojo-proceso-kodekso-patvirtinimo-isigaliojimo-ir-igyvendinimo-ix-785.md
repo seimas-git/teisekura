@@ -392,6 +392,13 @@ Nakties metas yra paros laikas nuo 22 iki 6 valandos.
 Papildyta straipsniu:
 [Nr. XII-2194](../pakeitimai/2015/XII-2194.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-20993
 
+272 straipsnis. Nepilnamečio individualus vertinimas
+
+Nepilnamečio įtariamojo ar kaltinamojo individualus vertinimas yra informacijos apie nepilnamečio įtariamojo ar kaltinamojo asmenybę, jo aplinką ir poreikius apsaugos, švietimo ir socialinės integracijos srityse apibendrinimas, kurį atlieka valstybinė vaiko teisių apsaugos institucija ar laisvės atėmimo įstaiga, kurioje nepilnametis laikomas.
+
+Papildyta straipsniu:
+[Nr. XIII-2335](../pakeitimai/2019/XIII-2225.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12386
+
 28 straipsnis. Nukentėjusysis
 
 1. Nukentėjusysis yra fizinis asmuo, kuriam nusikalstama veika padarė fizinės, turtinės ar neturtinės žalos, arba nuo nusikalstamos veikos mirusio fizinio asmens šeimos narys ar artimasis giminaitis, kurie dėl to asmens mirties patyrė fizinės, turtinės ar neturtinės žalos. Asmuo pripažįstamas nukentėjusiuoju ikiteisminio tyrimo pareigūno, prokuroro nutarimu ar teismo nutartimi.
@@ -1762,12 +1769,14 @@ Straipsnio pakeitimai:
 
 2. Kai nagrinėjant civilinį ieškinį baudžiamojoje byloje kyla klausimų, kurių sprendimo šis Kodeksas nereglamentuoja, taikomos atitinkamos civilinio proceso normos, jeigu jos neprieštarauja baudžiamojo proceso normoms.
 
-114 straipsnis. Civilinio ieškinio perdavimas bankroto bylą nagrinėjančiam teismui
+114 straipsnis. Civilinio ieškinio perdavimas bankroto ar restruktūrizavimo bylą nagrinėjančiam teismui
 
-Jeigu į baudžiamąją bylą kaip civilinis atsakovas įtraukta įmonė ar fizinis asmuo, kuriems iškelta bankroto byla, civilinis ieškinys šioje baudžiamojoje byloje gali būti nenagrinėjamas, o visi su civiliniu ieškiniu susiję dokumentai prokuroro nutarimu ar teismo nutartimi gali būti perduodami bankroto bylą nagrinėjančiam teismui. Apie tai turi būti pranešta civiliniam ieškovui ir jam turi būti išaiškintos jo teisės bankroto byloje.
-
+Jeigu į baudžiamąją bylą kaip civilinis atsakovas įtrauktas juridinis asmuo ar fizinis asmuo, kuriems iškelta bankroto ar restruktūrizavimo byla, civilinis ieškinys šioje baudžiamojoje byloje gali būti nenagrinėjamas, o visi su civiliniu ieškiniu susiję dokumentai prokuroro nutarimu ar teismo nutartimi gali būti perduodami bankroto ar restruktūrizavimo bylą nagrinėjančiam teismui. Apie tai turi būti pranešta civiliniam ieškovui ir jam turi būti išaiškintos jo teisės bankroto ar restruktūrizavimo byloje.
 Straipsnio pakeitimai:
 [Nr. XI-2003](../pakeitimai/2012/XI-2003.md), 2012-05-10, Žin., 2012, Nr. 57-2826 (2012-05-19)
+
+Straipsnio pakeitimai:
+[Nr. XIII-2225](../pakeitimai/2019/XIII-2225.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10339
 
 115 straipsnis. Civilinio ieškinio išsprendimas
 
@@ -3103,6 +3112,19 @@ Straipsnio dalies pakeitimai:
 6. Įtariamasis, kuris negali atvykti į ikiteisminio tyrimo teisėjo atliekamą apklausą arba yra laikomas areštinėje, kardomojo kalinimo ar pataisos įstaigoje, gali būti apklausiamas garso ir vaizdo nuotolinio perdavimo priemonėmis.
 Papildyta straipsnio dalimi:
 [Nr. XII-1848](../pakeitimai/2015/XII-1848.md), 2015-06-23, paskelbta TAR 2015-07-09, i. k. 2015-11213
+
+1891 straipsnis. Nepilnamečio individualaus vertinimo tvarka
+
+1. Pirmą kartą apklausus nepilnametį įtariamąjį, ikiteisminį tyrimą atliekantis ikiteisminio tyrimo pareigūnas ar prokuroras nedelsdamas kreipiasi į valstybinę vaiko teisių apsaugos instituciją dėl nepilnamečio įtariamojo individualaus vertinimo Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka ir forma. Valstybinė vaiko teisių apsaugos institucija turi teisę gauti iš savivaldybės pedagoginės psichologinės tarnybos duomenis apie nepilnamečio specialius ugdymosi poreikius, asmenybės ir brandos vertinimą.  Šiuos duomenis savivaldybės pedagoginė psichologinė tarnyba turi pateikti ne vėliau kaip per dešimt darbo dienų nuo kreipimosi  gavimo. Jeigu nepilnametis yra suimtas, kreipimasis dėl jo individualaus vertinimo pateikiamas laisvės atėmimo vietai, kurioje šis nepilnametis laikomas. Nepilnamečio individualus vertinimas turi būti atliktas ir informacijos apibendrinimas nustatyta rašytine forma pateiktas ikiteisminio tyrimo pareigūnui ar prokurorui ne vėliau kaip per dvidešimt penkias darbo dienas nuo kreipimosi gavimo dienos.
+
+2. Į nepilnamečio individualaus vertinimo duomenis atsižvelgiama parenkant nepilnamečiui kardomąsias ir kitas procesines prievartos priemones, priimant sprendimus dėl ikiteisminio tyrimo nutraukimo ar bylos perdavimo teismui, organizuojant proceso veiksmus su nepilnamečiu įtariamuoju ar nepilnamečiu kaltinamuoju, priimant sprendimus dėl bausmės, baudžiamojo ar auklėjamojo poveikio priemonių skyrimo nepilnamečiui.
+
+3. Iš esmės pasikeitus aplinkybėms, kurios sudarė nepilnamečio individualaus vertinimo turinį, ikiteisminio tyrimo pareigūnas, prokuroras ar teismas savo iniciatyva arba nepilnamečio įtariamojo arba jo gynėjo ar nepilnamečio kaltinamojo arba jo gynėjo prašymu kreipiasi dėl papildomo ar pakartotinio nepilnamečio individualaus vertinimo.
+
+4. Bylose, kurios tiriamos pagreitinto proceso tvarka arba kuriose priimamas teismo baudžiamasis įsakymas, taip pat bylose dėl nesunkių ar neatsargių nusikaltimų arba dėl baudžiamųjų nusižengimų nepilnamečio individualus vertinimas gali būti neatliekamas, jeigu tai neprieštarauja nepilnamečio interesams.
+
+Papildyta straipsniu:
+[Nr. XIII-2335](../pakeitimai/2019/XIII-2225.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12386
 
 190 straipsnis. Akistata
 
@@ -5235,7 +5257,9 @@ Straipsnio punkto pakeitimai:
 
 6) dėl baudžiamojo poveikio priemonės – uždraudimo naudotis specialia teise – probacijos tarnybai ir institucijai, suteikusiai tą specialią teisę;
 
-7) dėl baudžiamojo poveikio priemonių – turto konfiskavimo ir išplėstinio turto konfiskavimo – antstoliams;
+7) dėl baudžiamojo poveikio priemonių – turto konfiskavimo ir išplėstinio turto konfiskavimo – antstoliui arba ikiteisminį tyrimą atlikusiai institucijai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2269](../pakeitimai/2019/XIII-2225.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11190
 
 8) dėl baudžiamojo poveikio priemonės – teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimo – probacijos tarnybai ir asmens darbovietės administracijai ir, jeigu šiam asmeniui atimta teisė užsiimti tam tikra veikla, – institucijai, išduodančiai leidimus tokiai veiklai;
 
@@ -5392,9 +5416,13 @@ Straipsnio dalies pakeitimai:
 
 5. Darbdavys, valstybės ar savivaldybės institucija, įstaiga ar įmonė, nevalstybinė organizacija ne vėliau kaip kitą darbo dieną po teismo nuosprendžio nuorašo gavimo Lietuvos Respublikos įstatymų nustatyta tvarka nutraukia darbo sutartį su nuteistuoju arba atleidžia jį iš valstybės tarnybos, jeigu nuteistasis dirba darbą arba eina pareigas, kurie uždrausti teismo nuosprendžiu, arba panaikina nuteistajam išduotą leidimą užsiimti tam tikra veikla ir ne vėliau kaip per 2 darbo dienas apie tai praneša nuosprendį priėmusiam teismui ir teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimą arba viešųjų teisių atėmimą vykdančiai institucijai pagal nuteistojo gyvenamąją vietą. Atlikusiam baudžiamojo poveikio priemonę – teisės užsiimti tam tikra veikla atėmimą – asmeniui leidimas užsiimti tam tikra veikla išduodamas Lietuvos Respublikos įstatymų nustatyta bendra tvarka.
 
-6. Jeigu nuosprendžiu paskirta baudžiamojo poveikio priemonė – turto konfiskavimas arba išplėstinis turto konfiskavimas, nuosprendį paskelbęs teismas nuosprendžio nuorašą, konfiskuotino turto dokumentų nuorašus ir vykdomąjį raštą išsiunčia nuosprendžio vykdymo vietos antstoliui ir apie tai raštu praneša teritorinei valstybinei mokesčių inspekcijai.
+6. Jeigu nuosprendžiu paskirta baudžiamojo poveikio priemonė – turto konfiskavimas arba išplėstinis turto konfiskavimas, kai konfiskuotas turtas buvo paimtas ir yra valstybės institucijos žinioje arba buvo apribotos nuosavybės teisės į šį turtą, nuosprendį paskelbęs teismas nuosprendžio nuorašą ir konfiskuoto turto dokumentų nuorašus išsiunčia ikiteisminį tyrimą atlikusiai institucijai, o ši išsprendžia konfiskuoto turto perdavimo realizuoti ar sunaikinimo klausimą. Tais atvejais, kai atliekant ikiteisminį tyrimą nebuvo apribotos nuosavybės teisės į konfiskuotiną turtą, arba Lietuvos Respublikos baudžiamojo kodekso 72 straipsnio 5 dalyje nustatytu atveju teismui nusprendus išieškoti konfiskuotino turto vertę atitinkančią pinigų sumą, nuosprendį paskelbęs teismas nuosprendžio nuorašą, konfiskuoto turto dokumentų nuorašus ir vykdomąjį raštą išsiunčia nuosprendžio vykdymo vietos antstoliui. Turto konfiskavimą ir pinigų sumų išieškojimą antstolis vykdo Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2269](../pakeitimai/2019/XIII-2225.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11190
 
-7. Antstolis, perdavęs konfiskuotą turtą teritorinei valstybinei mokesčių inspekcijai, ne vėliau kaip per 3 dienas grąžina nuosprendį priėmusiam teismui vykdomąjį raštą su įrašu, kad turtas konfiskuotas.
+7. Neteko galios 2020-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2269](../pakeitimai/2019/XIII-2225.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11190
 
 8. Nuteistiesiems, kuriems paskirta baudžiamojo poveikio priemonė – turtinės žalos atlyginimas ar pašalinimas arba nemokami darbai, arba įmoka į Nukentėjusiųjų nuo nusikaltimų asmenų fondą, Lietuvos Respublikos baudžiamojo kodekso 74 straipsnyje numatytais atvejais teismas vieną baudžiamojo poveikio priemonę gali pakeisti kita šio Kodekso 362 straipsnyje nustatyta tvarka.
 
