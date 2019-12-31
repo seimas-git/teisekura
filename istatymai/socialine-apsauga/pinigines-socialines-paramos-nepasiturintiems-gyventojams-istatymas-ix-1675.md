@@ -114,8 +114,6 @@ Straipsnio pakeitimai:
 
 4. Seimui priėmus įstatymus arba Vyriausybei priėmus nutarimus vykdant įstatymus, dėl kurių keičiasi valstybės biudžeto ir (ar) savivaldybių biudžetų einamųjų biudžetinių metų įsipareigojimai dėl piniginės socialinės paramos teikimo, taip pat ekonomikos krizės šalyje atveju ar kai yra regioniniai socialinės ekonominės raidos pokyčiai savivaldybėse ir (ar) padidėja energijos ir (ar) kuro (žaliavos), naudojamų būstui šildyti ar karštam vandeniui ruošti, kainos rinkoje, savivaldybių vykdomosios institucijos teisės aktų nustatyta tvarka patikslina lėšų poreikį piniginei socialinei paramai finansuoti. Jeigu nepakanka pagal šio straipsnio 3 dalį skirtų lėšų piniginei socialinei paramai teikti, papildoma lėšų suma piniginei socialinei paramai finansuoti savivaldybėms skiriama iš valstybės biudžeto.
 
-5. Nepanaudotos savivaldybių biudžetų lėšos piniginei socialinei paramai skaičiuoti ir mokėti savivaldybės tarybos nustatyta tvarka naudojamos šioms socialinės apsaugos sritims ir šios dalies 12 punkte nurodytai sričiai finansuoti:
-Pirmosios pastraipos redakcija nuo 2020-01-01:
 5. Nepanaudotos savivaldybių biudžetų lėšos piniginei socialinei paramai skaičiuoti ir mokėti savivaldybės tarybos nustatyta tvarka naudojamos šioms socialinės apsaugos sritims finansuoti:
 
 1) socialinę riziką patiriančių asmenų (šeimų) socialinės reabilitacijos ir integracijos priemonėms įgyvendinti;
@@ -139,6 +137,8 @@ Pirmosios pastraipos redakcija nuo 2020-01-01:
 10) socialinių paslaugų srities darbuotojų darbo sąlygoms gerinti ir darbo užmokesčiui didinti;
 
 11) savivaldybės administracijoje dirbančių socialinių išmokų specialistų darbo užmokesčiui didinti;
+
+12)  neteko galios 2020-01-01.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1831](../../pakeitimai/2018/XIII-1403.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21851
@@ -526,8 +526,6 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-651](../../pakeitimai/2017/XIII-651.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16001
 
-12) socialinio pobūdžio pajamos (išskyrus vienkartines išmokas ir (ar) pašalpas, mokamas iš valstybės, Valstybinio socialinio draudimo fondo ar savivaldybių biudžetų, socialinę paramą, skiriamą kitais šiame įstatyme nenumatytais atvejais ir mokamą iš savivaldybių biudžetų, išmokas, mokamas pagal Lietuvos Respublikos užimtumo įstatymą ir (ar) iš Europos prisitaikymo prie globalizacijos padarinių fondo, darbdavio mokamas vienkartines išmokas ir (ar) pašalpas bei kas mėnesį gaunamas socialinio pobūdžio pajamas: transporto išlaidų kompensacijas neįgaliesiems; kompensacijas donorams; pagalbos pinigus, mokamus pagal Lietuvos Respublikos socialinių paslaugų įstatymą; išmoką vaikui, globos (rūpybos) išmokos tikslinį priedą, mokamus pagal Lietuvos Respublikos išmokų vaikams įstatymą; būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensaciją, mokamą pagal Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymą; tikslines kompensacijas ir tikslinį priedą, mokamus pagal Lietuvos Respublikos tikslinių kompensacijų įstatymą);
-12 punkto redakcija nuo 2020-01-01:
 12) socialinio pobūdžio pajamos (išskyrus vienkartines išmokas ir (ar) pašalpas, mokamas iš valstybės, Valstybinio socialinio draudimo fondo ar savivaldybių biudžetų, socialinę paramą, skiriamą kitais šiame įstatyme nenumatytais atvejais ir mokamą iš savivaldybių biudžetų, išmokas, mokamas pagal Lietuvos Respublikos užimtumo įstatymą ir (ar) iš Europos prisitaikymo prie globalizacijos padarinių fondo, darbdavio mokamas vienkartines išmokas ir (ar) pašalpas bei kas mėnesį gaunamas socialinio pobūdžio pajamas: transporto išlaidų kompensacijas neįgaliesiems; kompensacijas donorams; pagalbos pinigus, mokamus pagal Lietuvos Respublikos socialinių paslaugų įstatymą; išmoką vaikui, globos (rūpybos) išmokos tikslinį priedą, vaiko laikinosios priežiūros išmoką, mokamus pagal Lietuvos Respublikos išmokų vaikams įstatymą; būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensaciją, mokamą pagal Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymą; tikslines kompensacijas ir tikslinį priedą, mokamus pagal Lietuvos Respublikos tikslinių kompensacijų įstatymą);
 Straipsnio punkto pakeitimai:
 [Nr. XII-2611](../../pakeitimai/2016/XII-2611.md), 2016-09-20, paskelbta TAR 2016-09-29, i. k. 2016-24185
