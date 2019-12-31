@@ -421,7 +421,9 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-1951](../../pakeitimai/2019/XIII-1951.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00894
 [Nr. XIII-2271](../../pakeitimai/2019/XIII-2271.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11193
 
-63) lapkričio 2-oji – Mirusiųjų atminimo (Vėlinių) diena;
+63) netenka galios 2020-01-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2417](../../pakeitimai/2019/XIII-2417.md), 2019-08-22, paskelbta TAR 2019-08-30, i. k. 2019-13759
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1497](../../pakeitimai/2014/XII-1497.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20792
 [Nr. XII-2592](../../pakeitimai/2016/XII-2592.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20669
@@ -687,4 +689,9 @@ Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakei
 11.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2326](../../pakeitimai/2019/XIII-2326.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12396
+Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2417](../../pakeitimai/2019/XIII-2417.md), 2019-08-22, paskelbta TAR 2019-08-30, i. k. 2019-13759
 Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
