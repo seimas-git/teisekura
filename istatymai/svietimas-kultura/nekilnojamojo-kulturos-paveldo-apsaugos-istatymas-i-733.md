@@ -38,7 +38,9 @@ Straipsnio pakeitimai:
 
 1. Apsaugos reglamentas – dokumentas, kuriuo nustatomi konkretaus nekilnojamojo kultūros paveldo objekto, jo teritorijos, apsaugos zonos ar tokių objektų tipo paveldosaugos reikalavimai.
 
-2. Apsaugos zonos – greta saugomo kultūros paveldo objekto ar vietovės esančios teritorijos, kurioms nustatomos žemės sklypų ir kitų nekilnojamųjų daiktų tvarkymo ir naudojimo specialiosios sąlygos, kad kultūros paveldo objekto ar vietovės vertingosios savybės būtų apsaugotos nuo galimo neigiamo veiklos tose gretimose teritorijose poveikio.
+2. Neteko galios nuo 2020-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 3. Archeologiniai radiniai – tyrimų metu ar kitaip rasti žmogaus sukurti ar turintys žmogaus būties ženklų daiktai ar jų liekanos, patys bei sąsaja su kitais ženklais turintys mokslinę istorijos pažinimo vertę. Šių daiktų buvęs savininkas negali būti nustatytas paprastai dėl to, kad praėjo daug laiko nuo tų daiktų užkasimo ar išmetimo. Archeologiniais radiniais taip pat laikomi senovės laikų žmonių palaikai ar jų liekanos.
 
@@ -90,7 +92,9 @@ Straipsnio dalies pakeitimai:
 
 23. Paveldo tvarkybos reglamentai – privalomųjų tvarkybos norminių dokumentų, nustatančių darbų planavimo, projektavimo, vykdymo ir su tvarkyba susijusių procedūrų atlikimo taisykles ir reikalavimus, užtikrinančius autentiškumo išsaugojimą, sistemos dalis.
 
-24. Paveldosaugos reikalavimai – saugomo objekto ar vietovės valdymo, naudojimo, disponavimo jais sąlygos, teritorijos ir apsaugos zonos žemės ir kitos specialiosios naudojimo sąlygos, įstatymų ir kitų teisės aktų nustatytos vertingosioms savybėms apsaugoti.
+24. Paveldosaugos reikalavimai – kultūros paveldo objekto, vietovės, jų teritorijų ir apsaugos zonų valdymo, naudojimo, disponavimo jais sąlygos, nustatytos šiame įstatyme, jame nurodytuose dokumentuose ir kituose teisės aktuose kultūros paveldo objekto, vietovės, jų teritorijų ir apsaugos zonų vertingosioms savybėms apsaugoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 25. Paveldotvarka – paveldosaugos norminių teisės aktų sistemos kūrimas, institucijų formavimas ir jų veiklos organizavimas, paveldosaugos programų projektų rengimas ir įgyvendinimas, tvarkybos administravimas, stebėsena.
 
@@ -127,6 +131,10 @@ Straipsnio dalies pakeitimai:
 40. Vertingoji savybė – kultūros paveldo objekto, vietovės, jų dalies ar elemento bruožas, vertingas etniniu, istoriniu, estetiniu ar moksliniu požiūriu.
 
 41. Vertingųjų savybių keitimas – tvarkybos darbai, veikiantys vertingąsias savybes (avarijos grėsmės pašalinimas, konservavimas, pritaikymas, restauravimas, atkūrimas), taip parenkami ir atliekami pagal šio įstatymo nustatytus reikalavimus, kad būtų maksimaliai išsaugotas autentiškumas ir kultūros paveldo objektas ar vietovė būtų tinkami naudoti.
+
+42. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos želdynų įstatyme, Lietuvos Respublikos žemės įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 Straipsnio pakeitimai:
 [Nr. X-1531](../../pakeitimai/2008/X-1531.md), 2008-05-08, Žin., 2008, Nr. 59-2203 (2008-05-24)
@@ -209,7 +217,11 @@ Straipsnio pakeitimai:
 
 3) Teritorijų planavimo įstatymo, Saugomų teritorijų įstatymo ir pagal šį įstatymą parengtų teritorijų planavimo dokumentų nustatyti reikalavimai;
 
-4) valdytojų įsipareigojimai, nustatyti apsaugos sutartyse.
+4) valdytojų įsipareigojimai, nustatyti apsaugos sutartyse;
+
+5) Specialiųjų žemės naudojimo sąlygų įstatyme nustatytos specialiosios žemės naudojimo sąlygos kultūros paveldo objektų teritorijose, kultūros paveldo vietovėse ir jų apsaugos zonose.
+Papildyta straipsnio punktu:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 5. Įstatymų ir kitų teisės aktų nustatyti paveldosaugos reikalavimai surašomi konkrečių kultūros paveldo objektų valdytojams įteikiamuose apsaugos reglamentuose.
 
@@ -575,15 +587,9 @@ Straipsnio pakeitimai:
 
 17 straipsnis. Moksliniam pažinimui saugomo nekilnojamojo kultūros paveldo apsauga
 
-1. Moksliniam pažinimui saugomame objekte, jo teritorijoje, vietovėje draudžiama:
-
-1) be institucijos, atsakingos už apsaugą, sutikimo atidengti autentiškas vertybės pase pažymėtas netirtas saugomas dalis ar elementus, atkasti netirtus pastatų rūsius, atidaryti laidojimo kriptas ar rūsius, atidengti ir judinti archeologinius sluoksnius, naudoti metalo, elektroninius ar kitokius ieškiklius;
-
-2) saugomo objekto teritorijoje, vietovėje ir jų apsaugos nuo fizinio poveikio pozonyje atlikti bet kokius vandens lygį keičiančius darbus arba veiksmus, galinčius sukelti grunto deformaciją ir vibraciją sausumoje ar po vandeniu, vandens bangavimą;
-
-3) saugomo archeologinio objekto teritorijoje plėtoti žemdirbystę ar miškų ūkį, išskyrus savaime užaugančių medžių ir krūmų šalinimą;
-
-4) be institucijos, atsakingos už apsaugą, sutikimo judinti, tirti, iškelti povandeninius objektus, atskiras jų dalis ar archeologinius radinius vidaus vandenyse, teritorinėje jūroje ir gretutinėje zonoje, kaip apibrėžta Lietuvos Respublikos tarptautinėse sutartyse.
+1. Moksliniam pažinimui saugomame objekte, jo teritorijoje, vietovėje draudžiama be institucijos, atsakingos už kultūros paveldo apsaugą, sutikimo naudoti metalo, elektroninius ar kitokius ieškiklius archeologinių ir kitų radinių ar objektų paieškai, judinti, tirti, iškelti povandeninius objektus, atskiras jų dalis ar archeologinius radinius vidaus vandenyse, jūros rajono vidaus vandenyse, teritorinėje jūroje, gretutinėje zonoje ir išskirtinėje ekonominėje zonoje, kaip tai apibrėžta Lietuvos Respublikos tarptautinėse sutartyse.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 2. Apsaugos sutartimi gali būti nustatytos sąlygos saugomo objekto teritoriją ar vietovę ribotai naudoti žemės ūkio, miškų ūkio ar kitokia paskirtimi.
 
@@ -704,13 +710,14 @@ Papildyta straipsniu:
 
 1. Viešajam pažinimui ir naudojimui saugomo objekto, kitokio objekto, esančio viešajam pažinimui ir naudojimui saugomame kompleksiniame objekte, vietovėje, valdytojas gali juo naudotis nekilnojamosios kultūros vertybės pase nurodytais būdais.
 
-2. Viešajam pažinimui ir naudojimui saugomame objekte, jo teritorijoje, vietovėje draudžiama:
+2. Viešajam pažinimui ir naudojimui saugomame objekte draudžiama:
 
-1) naikinti ar kitaip žaloti nekilnojamosios kultūros vertybės pase nurodytas vertingąsias savybes;
+1) naikinti ar kitaip žaloti saugomo objekto vertingąsias savybes;
 
-2) teritorijoje ir apsaugos zonoje statyti statinius, kurie aukščiu, apimtimi ar išraiška nustelbtų kultūros paveldo objektą ar objektus arba trukdytų juos apžvelgti;
+2) naikinti ar žaloti saugomo objekto ženklinimui skirtas lentas, informacinius stendus.
 
-3) naikinti ar žaloti paminklines lentas, nekilnojamosios kultūros vertybės informacinius stendus arba kultūros paveldo objekto ar vietovės teritorijos riboženklius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 3. Nekilnojamosios kultūros vertybės pase nurodytoms viešajam pažinimui ir naudojimui saugomo objekto ar vietovės neištirtoms dalims galioja šio įstatymo 17 straipsnio reikalavimai.
 
@@ -718,17 +725,18 @@ Papildyta straipsniu:
 
 5. Jeigu valdytojas įrodo, kad saugomo objekto naudojimas tokios vertybės pase nustatytais naudojimo būdais ir apimtimi yra nuostolingas, nepateisina jo išlaikymo išlaidų ir kad nėra norinčiųjų perimti kultūros paveldo objektą naudoti nepažeidžiant vertingųjų savybių, už šio objekto apsaugą atsakinga institucija pasiūlo valdytojo lėšomis atlikti visus būtinus mokslinio ištyrimo ir dokumentų tvarkymo darbus, kad būtų galima nustatyti galimus pakeitimus, mažiausiai kenksiančius vertingosioms savybėms, arba pareikalauja objektą užkonservuoti. Pastaruoju atveju užkonservavimo išlaidas kultūros ministro patvirtinta tvarka kompensuoja už objekto apsaugą atsakingos institucijos.
 
-6. Siekiant, kad saugomo objekto ar vietovės vertingosioms savybėms nebūtų padaryta neigiamo poveikio, turi būti gautas už kultūros paveldo apsaugą atsakingos institucijos sutikimas, jeigu norima:
+6. Siekiant, kad saugomo objekto vertingosioms savybėms nebūtų padaryta neigiamo poveikio, turi būti gautas už kultūros paveldo apsaugą atsakingos institucijos sutikimas, jeigu norima:
 
-1) dalyti į atskiras dalis nekilnojamosios kultūros vertybės teritorijoje esančius sklypus ir keisti jų ribas, išskyrus Saugomų teritorijų įstatymo nustatytus atvejus;
+1) keisti saugomų statinių paskirtį;
 
-2) kultūros paveldo objekto teritorijoje keisti žemės naudojimo būdą, užstatymo tankį, intensyvumą, tipą, pastatų ar statinių paskirtį;
+2) įrengti komercines reklamas, lauko antenas ir kitus techninius įrenginius saugomų statinių išorėje.
 
-3) nekilnojamosios kultūros vertybės teritorijoje ir apsaugos zonoje statyti statinius ir įrenginius, keisti upių vagas, keisti esamus ir įrengti naujus vandens telkinius, keisti reljefą, steigti naujus ar plėsti esamus karjerus, sodinti vertingąsias savybes užstosiančius želdinius;
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
-4) įrengti komercines reklamas, lauko antenas ir kitus techninius įrenginius saugomų statinių išorėje.
-
-7. Sutikimas pagal šio straipsnio 6 dalį nebūtinas, jeigu tokie veiksmai leidžiami pagal nekilnojamojo kultūros paveldo apsaugos specialiojo teritorijų planavimo dokumentus, kuriuose nustatomas galimas kiekvieno sklypo naudojimo būdas, užstatymo tankis, intensyvumas ir statinių aukštis.
+7. Neteko galios nuo 2020-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 8. Kultūros paveldo objektuose, jų teritorijose ir apsaugos zonose reklama įrengiama pagal kultūros ministro patvirtintas taisykles.
 
@@ -742,7 +750,9 @@ Straipsnio pakeitimai:
 
 1. Visos kapinės prižiūrimos pagal Vyriausybės arba jos įgaliotos institucijos patvirtintas kapinių tvarkymo taisykles. Neveikiančių kapinių teritorijoms nustatoma pagrindinė konservacinė (saugojimo) žemės naudojimo paskirtis, o ši gali būti pakeista tik pripažinus kitokio visuomenės poreikio viršenybę ir perkėlus mirusiųjų palaikus.
 
-2. Viešosios pagarbos nekilnojamojo kultūros paveldo vieta gali būti saugoma, nors ir nėra jokių žmogų, įvykį ar kitokias jos vertingąsias savybes liudijančių autentiškų dalių ar elementų. Ši vieta žymima paminklinėmis lentomis, skulptūros kūriniais, memorialiniais statiniais, buvusią įvykio ar gyvenamąją aplinką parodančiais daiktais. Draudžiama griauti ar žaloti statinius, skirtus tokios vietos vertingosioms savybėms pažymėti. Šie statiniai gali būti keičiami ar statomi nauji tik gavus už tos vietos apsaugą atsakingos institucijos sutikimą.
+2. Viešosios pagarbos nekilnojamojo kultūros paveldo vieta gali būti saugoma, nors ir nėra jokių žmogų, įvykį ar kitokias jos vertingąsias savybes liudijančių autentiškų dalių ar elementų. Ši vieta žymima saugomo objekto ženklinimui skirtomis lentomis, skulptūros kūriniais, memorialiniais statiniais, buvusią įvykio ar gyvenamąją aplinką parodančiais daiktais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
 
 21 straipsnis. Nekilnojamojo kultūros paveldo, esančio draustinyje, rezervate, valstybiniame parke, apsauga
 
@@ -1356,3 +1366,8 @@ Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-73
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2318](../../pakeitimai/2019/XIII-2318.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12113
 Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 2, 14 straipsnių pakeitimo ir Įstatymo papildymo 18-1 straipsniu įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
+Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 2, 4, 17, 19 ir 20 straipsnių pakeitimo įstatymas
