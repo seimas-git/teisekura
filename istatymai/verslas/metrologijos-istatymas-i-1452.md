@@ -663,7 +663,10 @@ FINANSAVIMAS
 
 31 straipsnis. Finansavimas
 
-Šio įstatymo 9 straipsnio 4 ir 5 dalyse nustatyta veikla yra finansuojama iš ministerijai skirtų valstybės biudžeto asignavimų ir (arba) kitų lėšų.
+Šio įstatymo 9 straipsnio 4 ir 5 dalyse nustatyta veikla yra finansuojama iš valstybės biudžeto asignavimų ir (arba) kitų lėšų.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2521](../../pakeitimai/2019/XIII-2521.md), 2019-11-14, paskelbta TAR 2019-11-29, i. k. 2019-19122
 
 DEVINTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
