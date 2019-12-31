@@ -21,7 +21,7 @@ Lietuvos Respublikos valstybės politikų elgesio kodeksas įsigalioja nuo 2006 
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 PATVIRTINTAS
 2006 m. rugsėjo 19 d. įstatymu Nr. X-816
@@ -120,7 +120,9 @@ Straipsnio dalies pakeitimai:
 
 2) visuomenės informavimo priemonėse paskelbta pagrįsta informacija apie valstybės politiko galimai padarytą pažeidimą.
 
-2. Valstybės politiko elgesio tyrimas pradedamas ne vėliau kaip per 10 dienų nuo šio straipsnio 1 dalyje nurodyto pagrindo atsiradimo. Komisija tiria galimus pažeidimus, jeigu nuo jų padarymo praėjo ne daugiau kaip 1 metai. Anoniminiai skundai nenagrinėjami. Komisijos atliekamas pažeidimo tyrimas turi būti baigtas ne vėliau kaip per 30 dienų nuo tyrimo pradžios. Į šį terminą neįskaičiuojamas politiko laikinojo nedarbingumo, atostogų laikas ir laikas, kai politikas yra išvykęs į tarnybinę komandiruotę. Prireikus Komisija gali, bet ne ilgiau kaip dviem mėnesiams pratęsti šioje straipsnio dalyje nustatytą tyrimo terminą.
+2. Valstybės politiko elgesio tyrimas pradedamas ne vėliau kaip per 10 dienų nuo šio straipsnio 1 dalyje nurodyto pagrindo atsiradimo. Komisija tiria galimus pažeidimus, jeigu nuo jų padarymo praėjo ne daugiau kaip vieni metai. Anoniminiai skundai nenagrinėjami. Komisijos atliekamas pažeidimo tyrimas turi būti baigtas ne vėliau kaip per tris mėnesius nuo tyrimo pradžios. Į šį terminą neįskaičiuojamas politiko laikinojo nedarbingumo, atostogų laikas ir laikas, kai politikas yra išvykęs į tarnybinę komandiruotę. Prireikus Komisija gali, bet ne ilgiau kaip vienam mėnesiui pratęsti šioje dalyje nustatytą tyrimo terminą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2276](../pakeitimai/2019/XIII-2276.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11197
 
 3. Atlikdama tyrimą, Komisija turi teisę:
 
@@ -214,10 +216,12 @@ Straipsnio dalies pakeitimai:
 
 10 straipsnis. Sprendimų apskundimas
 
-Komisijos sprendimai gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka per vieną mėnesį nuo sprendimo paskelbimo arba jo įteikimo valstybės politikui, dėl kurio yra priimtas sprendimas, dienos.
+1. Šio kodekso 6 straipsnio 1 dalies 2 punkte nurodytų komisijų priimti sprendimai gali būti skundžiami Vyriausiajai tarnybinės etikos komisijai per vieną mėnesį nuo sprendimo paskelbimo arba jo įteikimo valstybės politikui, dėl kurio yra priimtas sprendimas, dienos.
 
-Papildyta straipsniu:
-[Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
+2. Šio kodekso 6 straipsnio 1 dalies 1 punkte ir 2 dalyje nurodytų komisijų priimti sprendimai gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka per vieną mėnesį nuo sprendimo paskelbimo arba jo įteikimo valstybės politikui, dėl kurio yra priimtas sprendimas, dienos.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2276](../pakeitimai/2019/XIII-2276.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11197
 
 ______________
 
@@ -232,3 +236,8 @@ Lietuvos Respublikos valstybės politikų elgesio kodekso 3 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
 Lietuvos Respublikos valstybės politikų elgesio kodekso 2, 5, 7 ir 9 straipsnių pakeitimo ir Kodekso papildymo 10 straipsniu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2276](../pakeitimai/2019/XIII-2276.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11197
+Lietuvos Respublikos valstybės politikų elgesio kodekso 7 ir 10 straipsnių pakeitimo įstatymas
