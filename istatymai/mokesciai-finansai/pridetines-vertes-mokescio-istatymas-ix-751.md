@@ -54,6 +54,10 @@ TAR pastaba. Taikoma tik nuo 2019 m. sausio 1 d. išleistiems kuponams.
 
 10. Europos Sąjungos teritorija – valstybių narių teritorijos, kaip jos apibrėžtos šio straipsnio 39 dalyje.
 
+101. Grandininis prekių tiekimo sandoris (toliau – grandininis sandoris) – vienas po kito vykdomo tų pačių prekių tiekimo sandoris, kuriame dalyvauja tarpinis veiklos vykdytojas, kai prekės gabenamos iš vienos valstybės narės į kitą valstybę narę tiesiogiai iš pirmojo prekių tiekėjo paskutiniam prekių tiekimo grandinėje esančiam tas prekes įsigyjančiam asmeniui.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
 11. Ilgalaikis turtas – daiktai ir kiti nuosavybės teisės objektai, naudojami apmokestinamojo asmens ekonominėje veikloje ilgiau kaip vienus metus (pagal Lietuvos Respublikos pelno mokesčio įstatymo 1 priedėlyje išvardytas ilgalaikio turto grupes).
 
 12. Išvestinė finansinė priemonė – finansinė priemonė (ateities, apsikeitimo, išankstinis sandoris ar kita priemonė), kurios vertė arba kaina susieta su tam tikrų prekių verte arba kaina, vertybinių popierių kaina, valiutos kursu, palūkanų norma, biržos indeksu, kreditingumu ar kitu kintamuoju.
@@ -153,6 +157,10 @@ Straipsnio dalies pakeitimai:
 
 33. Šalies teritorija – Lietuvos Respublikos teritorija ir greta Lietuvos Respublikos teritorinių vandenų esantis plotas, kuriame pagal Lietuvos Respublikos įstatymus ir tarptautinę teisę Lietuvos Respublika turi teisę tyrinėti ir eksploatuoti jūros dugno ir požeminius gamtos išteklius.
 
+331. Tarpinis veiklos vykdytojas – grandininiame sandoryje dalyvaujantis prekių tiekėjas (išskyrus pirmąjį prekių tiekimo grandinės prekių tiekėją), kuris gabena prekes arba kurio užsakymu tai atlieka trečioji šalis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
 34. Telekomunikacijų paslaugos – paslaugos, susijusios su signalų, žodžių, vaizdo ir garso, duomenų arba kitokios informacijos perdavimu, siuntimu arba priėmimu laidinėmis, radijo, optinėmis arba kitokiomis elektromagnetinėmis sistemomis, įskaitant teisės naudotis šiomis perdavimo, siuntimo arba priėmimo galimybėmis suteikimą arba perdavimą, taip pat prieigos prie pasaulinių informacijos tinklų suteikimą.
 
 35. Trečiosios teritorijos – Lietuvos Respublikos finansų ministro (toliau – finansų ministras) patvirtintame sąraše nurodytos teritorijos, kurios šio Įstatymo tikslais nelaikomos valstybių narių teritorijomis.
@@ -251,11 +259,9 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Prekių tiekimas
 
-1. Prekių tiekimu laikomas:
-
-1) prekių perdavimas kitam asmeniui, kai pagal sandorio sąlygas šis asmuo arba trečioji šalis įgyja teisę disponuoti tomis prekėmis kaip jų savininkas, išskyrus prekių, atgabentų iš kitos valstybės narės šio Įstatymo 4(1) straipsnio 6 dalyje nurodytomis sąlygomis, nuosavybės perdavimą toje dalyje nurodytam PVM mokėtojui, arba
-
-2) prekių išgabenimas iš šalies teritorijos kitos valstybės narės PVM mokėtojui, kuriam pagal sandorio sąlygas numatytas prekių nuosavybės perdavimas, o prekės yra padedamos saugoti į šiam PVM mokėtojui nuosavybės teise priklausančius ar kitais teisėtais pagrindais naudojamus sandėlius ar kitas patalpas, jeigu toje valstybėje narėje yra taikomos nuostatos, iš esmės atitinkančios šio Įstatymo 4(1) straipsnio 6 dalies nuostatas. Toks prekių išgabenimas laikomas prekių tiekimu kitos valstybės narės PVM mokėtojui.
+1. Prekių tiekimu laikomas prekių perdavimas kitam asmeniui, kai pagal sandorio sąlygas šis asmuo arba trečioji šalis įgyja teisę disponuoti tomis prekėmis kaip jų savininkas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 2. Prekių tiekimu šiame Įstatyme taip pat laikomas prekių perdavimas pagal nuomos sutartį ar kitą sutartį, kuri numato atlyginimo už perduodamas prekes atidėjimą ir (arba) atlyginimą dalimis, jeigu pagal sandorio sąlygas asmeniui, kuriam prekės perduotos, arba trečiajai šaliai perduodama didžioji dalis rizikos ir naudos, susijusios su turto nuosavybe, ir numatytas turto nuosavybės perdavimas.
 
@@ -277,12 +283,35 @@ Straipsnio pakeitimai:
 
 5. Prekių įsigijimu iš kitos valstybės narės už atlygį šiame Įstatyme taip pat laikomas prekių atgabenimas pagal sandorį, kuris būtų laikomas prekių tiekimu pagal šio Įstatymo 4 straipsnio 2 dalį.
 
-6. Tais atvejais, kai prekės iš kitos valstybės narės yra atgabenamos PVM mokėtojui, kuriam pagal sandorio sąlygas numatytas prekių nuosavybės perdavimas ne vėliau kaip po 12 mėnesių (centrinio mokesčių administratoriaus nustatyta tvarka šis terminas dėl asmens verslo ypatumų gali būti pratęstas), o prekės yra padedamos saugoti į šiam PVM mokėtojui nuosavybės teise priklausančius ar kitais teisėtais pagrindais naudojamus sandėlius ar kitas patalpas ir jis vienintelis naudos šias prekes savo ekonominėje veikloje, toks prekių atgabenimas laikomas šio PVM mokėtojo prekių įsigijimu už atlygį ir nelaikomas asmens, disponuojančio atgabentomis iš kitos valstybės narės prekėmis kaip jų savininko, prekių įsigijimu už atlygį.
+6. Laikoma, kad prekes, patiektas pagal šio Įstatymo 42 straipsnyje nustatytas sąlygas, iš kitos valstybės narės įsigyja apmokestinamasis asmuo, kuriam perduota disponavimo tokiomis prekėmis kaip jų savininko teisė toje valstybėje narėje, į kurią prekės yra atgabentos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 Įstatymas papildytas straipsniu:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 Straipsnio pakeitimai:
 [Nr. X-932](../../pakeitimai/2006/X-932.md), 2006-11-28, Žin., 2006, Nr. 137-5203 (2006-12-16)
+
+42 straipsnis. Prekių pristatymas, kad jos būtų patiektos pagal pareikalavimą
+
+1. Laikoma, kad prekės pristatomos, kad jos būtų patiektos pagal pareikalavimą (angl. call-of stock), kai tenkinamos visos šios sąlygos:
+
+1) apmokestinamasis asmuo (arba jo užsakymu trečioji šalis) gabena prekes į kitą valstybę narę, siekdamas atgabentas prekes toje valstybėje narėje vėliau patiekti kitam prekes įsigyjančiam apmokestinamajam asmeniui, kuris turi teisę perimti tų prekių nuosavybę (toliau šiame straipsnyje – įsigyjantis apmokestinamasis asmuo), pagal galiojantį tarp šių abiejų apmokestinamųjų asmenų sudarytą sandorį;
+
+2) šios dalies 1 punkte nurodytas prekes išgabenantis apmokestinamasis asmuo nėra įsikūręs (t. y. jo buveinė (jeigu tai ne fizinis asmuo) arba nuolatinė gyvenamoji vieta (jeigu tai fizinis asmuo) nėra toje valstybėje narėje arba toje valstybėje narėje neturi padalinio) valstybėje narėje, į kurią prekės atgabenamos;
+
+3) įsigyjantis apmokestinamasis asmuo, kuriam ketinama tiekti prekes, įregistruotas PVM mokėtoju valstybėje narėje, į kurią atgabenamos prekės, o jo tapatybė ir PVM mokėtojo kodas, kurį jam priskyrė ta valstybė narė, į kurią atgabenamos prekės, žinomi šios dalies 2 punkte nurodytam apmokestinamajam asmeniui tuo momentu, kai prasideda prekių išgabenimas;
+
+4) šios dalies 2 punkte nurodytas apmokestinamasis asmuo prekių išgabenimą užregistruoja šio Įstatymo 78 straipsnio 51 dalyje numatytame arba kitos valstybės narės nustatytame atitinkamame žurnale, o įsigyjančio apmokestinamojo asmens tapatybę ir valstybės narės, į kurią atgabenamos prekės, jam suteiktą PVM mokėtojo kodą nurodo prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitoje, nurodytoje šio Įstatymo 881 straipsnio 11 dalyje, arba kitos valstybės narės nustatytoje atitinkamoje ataskaitoje;
+
+5) šios dalies 2 punkte nurodytas apmokestinamasis asmuo prekes įsigyjančiam apmokestinamajam asmeniui patiekia ne vėliau kaip per 12 mėnesių nuo prekių atgabenimo į kitą valstybę narę.
+
+2. Laikoma, kad prekės pristatomos, kad jos būtų patiektos pagal pareikalavimą, ir tuo atveju, kai per 12 mėnesių nuo prekių atgabenimo į kitą valstybę narę šio straipsnio 1 dalies 3 punkte nurodytą asmenį pakeičia kitas apmokestinamasis asmuo ir tokį keitimą šio straipsnio 1 dalies 2 punkte nurodytas apmokestinamasis asmuo užregistruoja šio Įstatymo 78 straipsnio 51 dalyje numatytame arba kitos valstybės narės nustatytame atitinkamame žurnale, ir tenkinamos kitos šio straipsnio 1 dalyje nustatytos sąlygos.
+
+3. Laikoma, kad prekių pristatymas, kad jos būtų patiektos pagal pareikalavimą, nebeatitinka šio straipsnio 1 ar 2 dalyje nustatytų sąlygų tuo atveju, jeigu prekės sunaikinamos arba prarandamos (įskaitant praradimą dėl vagystės).
+
+Papildyta straipsniu:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 5 straipsnis. Prekių suvartojimas PVM mokėtojo privatiems poreikiams tenkinti
 
@@ -322,9 +351,38 @@ Straipsnio pakeitimai:
 
 7) prekių laikinas pervežimas ne ilgesniam kaip 24 mėnesių laikotarpiui į kitą valstybę narę, jeigu šioms prekėms, jei jos būtų importuojamos iš trečiosios valstybės kitoje valstybėje narėje, galėtų būti įforminta laikinojo įvežimo muitinės procedūra, kurią taikant prekės visai neapmokestinamos importo muitais;
 
-8) dujų perdavimas Europos Sąjungos teritorijoje esančiomis gamtinių dujų sistemomis ar prie jų prijungtais tinklais į kitą valstybę narę, šilumos ar vėsumos energijos perdavimas šilumos ar vėsumos tinklais į kitą valstybę narę, elektros energijos perdavimas į kitą valstybę narę (kai tokiu būdu perduotoms prekėms kitoje valstybėje narėje bus taikomos nuostatos, iš esmės tolygios šio Įstatymo 12 straipsnio 6 dalies nuostatoms).
+8) dujų perdavimas Europos Sąjungos teritorijoje esančiomis gamtinių dujų sistemomis ar prie jų prijungtais tinklais į kitą valstybę narę, šilumos ar vėsumos energijos perdavimas šilumos ar vėsumos tinklais į kitą valstybę narę, elektros energijos perdavimas į kitą valstybę narę (kai tokiu būdu perduotoms prekėms kitoje valstybėje narėje bus taikomos nuostatos, iš esmės tolygios šio Įstatymo 12 straipsnio 6 dalies nuostatoms);
 
-3. Tuo atveju, jeigu nebetenkinamos šio straipsnio 2 dalyje nurodytos sąlygos, prekių pervežimas į kitą valstybę narę laikomas prekių tiekimu už atlygį, kaip nurodyta šio straipsnio 1 dalyje. Prekių tiekimas laikomas įvykusiu, kai šios sąlygos nebetenkinamos.
+9) prekių pristatymas, kad jos būtų patiektos pagal pareikalavimą, kaip nustatyta šio Įstatymo 42 straipsnyje;
+Papildyta straipsnio punktu:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
+10) prekių, pristatytų, kad jos būtų patiektos pagal pareikalavimą, kaip nustatyta šio Įstatymo 42 straipsnyje, pargabenimas atgal į valstybę narę, iš kurios prekės buvo išgabentos, jeigu teisė disponuoti tokiomis prekėmis kaip jų savininkui nebuvo perduota kitam apmokestinamajam asmeniui, o prekės grąžinamos per 12 mėnesių terminą, nustatytą šio Įstatymo 42 straipsnio 1 dalies 5 punkte, ir apmokestinamasis asmuo, nurodytas šio Įstatymo 42 straipsnio 1 dalies 2 punkte, tokį grąžinimą užregistruoja šio Įstatymo 78 straipsnio 51 dalyje numatytame arba kitos valstybės narės nustatytame atitinkamame žurnale.
+Papildyta straipsnio punktu:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
+3. Tuo atveju, jeigu nebetenkinamos šio straipsnio 2 dalies 1–8 punktuose nurodytos sąlygos, prekių pervežimas į kitą valstybę narę laikomas prekių tiekimu už atlygį, kaip nustatyta šio straipsnio 1 dalyje. Prekių tiekimas laikomas įvykusiu, kai šios sąlygos nebetenkinamos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
+4. Tuo atveju, jeigu nebetenkinama šio straipsnio 2 dalies 9 punkte nurodyta sąlyga, prekių išgabenimas į kitą valstybę narę laikomas prekių tiekimu už atlygį, kaip nustatyta šio straipsnio 1 dalyje. Prekių tiekimas laikomas įvykusiu:
+
+1) kitą dieną po 12 mėnesių termino, nustatyto šio Įstatymo 42 straipsnio 1 dalies 5 punkte, pabaigos, jeigu teisė disponuoti tokiomis prekėmis kaip jų savininkui per 12 mėnesių po šių prekių atgabenimo į valstybę narę, į kurią jos buvo gabenamos, nebuvo perduota apmokestinamajam asmeniui, nurodytam šio Įstatymo 42 straipsnio 1 dalies 3 punkte ar 42 straipsnio 2 dalyje;
+
+2) prieš pat į kitą valstybę narę nugabentų prekių tiekimą kitam asmeniui negu apmokestinamasis asmuo, nurodytas šio Įstatymo 42 straipsnio 1 dalies 3 punkte ar 42 straipsnio 2 dalyje, kai prekės tiekiamos dar nepasibaigus 12 mėnesių terminui, nustatytam šio Įstatymo 42 straipsnio 1 dalies 5 punkte;
+
+3) prieš pat prasidedant į kitą valstybę narę atgabentų prekių išgabenimui į valstybę narę, kuri nėra valstybė narė, iš kurios prekės buvo išgabentos, prekių pristatymui, kad jos būtų patiektos pagal pareikalavimą, kaip nustatyta šio Įstatymo 42 straipsnyje, jeigu prekės gabenamos dar nepasibaigus 12 mėnesių terminui, nustatytam šio Įstatymo 42 straipsnio 1 dalies 5 punkte;
+
+4) tą dieną, kai prekės buvo sunaikintos ar prarastos (įskaitant praradimą dėl vagystės), o jeigu neįmanoma nustatyti tos dienos, tą dieną, kai sužinoma, kad prekės sunaikintos arba prarastos (įskaitant praradimą dėl vagystės), jeigu šios aplinkybės įvyko per 12 mėnesių terminą, nustatytą šio Įstatymo 42 straipsnio 1 dalies 5 punkte;
+
+5) tuo metu, kai nebetenkinamos šio Įstatymo 42 straipsnyje nurodytos sąlygos dėl kitų aplinkybių, negu nurodyta šios dalies 2, 3 ir 4 punktuose, ir nėra pasibaigęs šio Įstatymo 42 straipsnio 1 dalies 5 punkte nustatytas 12 mėnesių terminas.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
+5. Tuo atveju, kai nebetenkinamos šio straipsnio 2 dalies 10 punkte nurodytos sąlygos, prekių pervežimas į kitą valstybę narę laikomas prekių tiekimu už atlygį, kaip nurodyta šio straipsnio 1 dalyje. Prekių tiekimas laikomas įvykusiu kitą dieną po 12 mėnesių termino, nustatyto šio Įstatymo 42 straipsnio 1 dalies 5 punkte, pabaigos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 Įstatymas papildytas straipsniu:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -401,6 +459,19 @@ Papildyta straipsniu:
 TAR pastaba. Straipsnis  taikomas tik nuo 2019 m. sausio 1 d. išleistiems kuponams.
 [Nr. XIII-1681](../../pakeitimai/2018/XIII-1681.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20183
 
+92 straipsnis. Gabenimui pagal grandininius sandorius taikomos taisyklės
+
+1. Prekių gabenimas pagal grandininį sandorį priskiriamas tik prekių tiekimui tarpiniam veiklos vykdytojui.
+
+2. Neatsižvelgiant į šio straipsnio 1 dalį, prekių gabenimas pagal grandininį sandorį priskiriamas tik tarpinio veiklos vykdytojo vykdomam prekių tiekimui, kai tarpinis veiklos vykdytojas yra pranešęs savo prekių tiekėjui valstybės narės, iš kurios prekės išgabenamos, jam suteiktą PVM mokėtojo kodą.
+
+3. Šio straipsnio nuostatos netaikomos šio Įstatymo 43 straipsnyje nustatytais prekių tiekimo atvejais.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
+Papildyta straipsniu:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
 10 straipsnis. Mainai
 
 Jeigu už tiekiamas prekes ir (arba) teikiamas paslaugas atlyginama (visiškai ar iš dalies) prekėmis ir (arba) paslaugomis, laikoma, kad kiekviena tokio sandorio šalis tiekia prekes ir (arba) teikia paslaugas.
@@ -451,6 +522,10 @@ Straipsnio punkto pakeitimai:
 
 7. Jeigu tiekiamos prekės neturi būti gabenamos, laikoma, kad prekių tiekimas įvyko šalies teritorijoje tuo atveju, jeigu šios prekės buvo šalies teritorijoje tuo momentu, kai įvyko jų tiekimas.
 
+8. Jeigu tiekiamos prekės buvo gabenamos pagal prekių pristatymui, kad jos būtų patiektos pagal pareikalavimą, taikomas sąlygas, nustatytas šio Įstatymo 42 straipsnyje, laikoma, kad prekių tiekimas įvyko šalies teritorijoje tuo atveju, kai šių prekių gabenimas prasidėjo šalies teritorijoje.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
 Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 [Nr. XI-1187](../../pakeitimai/2010/XI-1187.md), 2010-11-30, Žin., 2010, Nr. 148-7562 (2010-12-18)
@@ -484,6 +559,10 @@ Straipsnio pakeitimai:
 2. Laikoma, kad prekių įsigijimas iš kitos valstybės narės įvyko šalies teritorijoje ir tuo atveju, kai prekes įsigyjantis asmuo yra Lietuvos Respublikoje registruotas PVM mokėtojas, jo PVM mokėtojo kodas buvo nurodytas įsigyjant prekes ir šios prekės išgabenamos iš vienos valstybės narės į kitą valstybę narę, nebent įrodoma, kad PVM buvo sumokėtas toje valstybėje narėje, kurioje baigėsi šių prekių gabenimas.
 
 3. Neatsižvelgiant į šio straipsnio 2 dalies nuostatas, tuo atveju, kai iš vienos valstybės narės į kitą valstybę narę išgabenamas prekes įsigyja Lietuvos Respublikoje registruotas PVM mokėtojas, kuris šias prekes iš karto toje kitoje valstybėje narėje patiekia asmeniui, kuriam toje kitoje valstybėje narėje nustatyta prievolė apskaičiuoti ir sumokėti už šias patiektas prekes PVM, o Lietuvos Respublikos PVM mokėtojas šio Įstatymo nustatyta tvarka šiuos sandorius deklaruoja prekių tiekimo į kitas valstybes nares ataskaitoje, nelaikoma, kad šis prekių įsigijimas iš kitos valstybės narės įvyko šalies teritorijoje.
+
+4. Laikoma, kad prekių įsigijimas iš kitos valstybės narės įvyko šalies teritorijoje ir tuo atveju, kai prekės įsigyjamos pagal prekių pristatymui, kad jos būtų patiektos pagal pareikalavimą, taikomas sąlygas, nustatytas šio Įstatymo 42 straipsnyje.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 Įstatymas papildytas straipsniu:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -1094,7 +1173,9 @@ Straipsnio pakeitimai:
 
 2. PVM neapmokestinamas prekių įsigijimas iš kitos valstybės narės su sąlyga, kad jas įsigyjantis užsienio apmokestinamasis asmuo, jeigu mokestis būtų sumokėtas, turėtų teisę visą šį mokestį susigrąžinti šio Įstatymo XIII skyriaus nustatyta tvarka.
 
-3. PVM neapmokestinamas už šalies teritorijos ribų įsikūrusio apmokestinamojo asmens, įsiregistravusio PVM mokėtoju bet kurioje valstybėje narėje (išskyrus Lietuvos Respubliką), prekių įsigijimas iš kitos valstybės narės (kitos negu valstybė narė, kurioje jis įregistruotas PVM mokėtoju), kai šis asmuo šias prekes šalies teritorijoje iš karto patiekia PVM mokėtojui, kuriam pagal šį Įstatymą nustatyta prievolė apskaičiuoti ir sumokėti PVM už šias patiektas prekes.
+3. PVM neapmokestinamas už šalies teritorijos ribų įsikūrusio apmokestinamojo asmens, įsiregistravusio PVM mokėtoju bet kurioje kitoje valstybėje narėje, prekių įsigijimas iš kitos valstybės narės (kitos negu valstybė narė, kurios jam suteiktą PVM mokėtojo kodą jis nurodo įsigydamas šias prekes), kai šis asmuo šias prekes šalies teritorijoje iš karto patiekia PVM mokėtojui, kuriam pagal šį Įstatymą nustatyta prievolė apskaičiuoti ir sumokėti PVM už šias patiektas prekes.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 4. Be to, šio Įstatymo 53 straipsnyje nustatyti kiti atvejai, kuriais prekių įsigijimas iš kitos valstybės narės neapmokestinamas PVM.
 
@@ -1117,7 +1198,9 @@ Straipsnio pakeitimai:
 
 1. Importo PVM neapmokestinamos importuojamos prekės, jeigu importo metu žinoma, kad tos pačios prekės yra skirtos išgabenti ir bus išgabentos į kitą valstybę narę, o importuotojo prekių tiekimas iš Lietuvos Respublikos į kitą valstybę narę pagal šio Įstatymo VI skyriaus nuostatas apmokestinamas taikant 0 procentų PVM tarifą.
 
-2. Šio straipsnio nuostatos taikomos, jeigu importuotojas yra registruotas PVM mokėtoju Lietuvos Respublikoje, o prekės išgabenamos į kitą valstybę narę per terminą, ne ilgesnį kaip 1 mėnuo nuo apmokestinimo momento, nurodyto šio Įstatymo 14 straipsnio 12 arba 13 dalyje, dienos. Dėl objektyvių aplinkybių gali būti nustatytas ir ilgesnis išgabenimo terminas.
+2. Šio straipsnio nuostatos taikomos, jeigu importuotojas yra registruotas PVM mokėtoju Lietuvos Respublikoje, o prekės išgabenamos į kitą valstybę narę per terminą, ne ilgesnį kaip 7 dienos nuo apmokestinimo momento, nurodyto šio Įstatymo 14 straipsnio 12 arba 13 dalyje, dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 3. Šio straipsnio įgyvendinimo tvarką nustato Muitinės departamentas prie Lietuvos Respublikos finansų ministerijos (toliau – Muitinės departamentas) kartu su centriniu mokesčio administratoriumi.
 
@@ -1390,7 +1473,9 @@ Straipsnio pakeitimai:
 
 49 straipsnis. Prekės, tiekiamos į kitą valstybę narę
 
-1. Taikant 0 procentų PVM tarifą apmokestinamos prekės, tiekiamos kitoje valstybėje narėje įregistruotam PVM mokėtojui ir išgabenamos iš šalies teritorijos į kitą valstybę narę (neatsižvelgiant į tai, kas (prekių tiekėjas, pirkėjas ar bet kurio iš jų užsakymu trečioji šalis) prekes gabena).
+1. Taikant 0 procentų PVM tarifą apmokestinamos prekės, tiekiamos kitoje valstybėje narėje įregistruotam PVM mokėtojui, kuris šių prekių tiekėjui nurodė tos kitos valstybės narės jam suteiktą PVM mokėtojo kodą, ir išgabenamos iš šalies teritorijos į kitą valstybę narę (neatsižvelgiant į tai, kas (prekių tiekėjas, pirkėjas ar bet kurio iš jų užsakymu trečioji šalis) prekes gabena).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 2. Taikant 0 procentų PVM tarifą apmokestinamos naujos transporto priemonės, tiekiamos bet kuriam asmeniui ir išgabenamos iš šalies teritorijos į kitą valstybę narę (neatsižvelgiant į tai, kas (prekių tiekėjas, pirkėjas ar bet kurio iš jų užsakymu trečioji šalis) prekes gabena).
 
@@ -1399,6 +1484,10 @@ Straipsnio pakeitimai:
 4. Taikant 0 procentų PVM tarifą apmokestinamas prekių pervežimas į kitą valstybę narę (kuris laikomas prekių tiekimu pagal šio Įstatymo nuostatas), jeigu, tas prekes patiekus kitam asmeniui, joms pagal šio straipsnio 1–3 dalių nuostatas galėtų būti taikomas 0 procentų PVM tarifas.
 
 5. 0 procentų PVM tarifas netaikomas prekėms, apmokestinamoms taikant specialią schemą, nustatytą šio Įstatymo XII skyriaus trečiajame skirsnyje, išgabenamoms į kitą valstybę narę.
+
+6. Šio straipsnio 1 dalies nuostatos netaikomos, kai prekių tiekėjas nevykdo šio Įstatymo 881 straipsnyje nustatytos prievolės pateikti prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitą arba kai jo pateiktoje prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitoje nėra pateikta pagal šio Įstatymo 881 straipsnio 3 dalį centrinio mokesčių administratoriaus nustatyto turinio teisinga informacija apie šį tiekimą, išskyrus atvejus, kai prekių tiekėjas gali tokį informacijos nepateikimą arba teisingos informacijos nepateikimą tinkamai pagrįsti centrinio mokesčių administratoriaus nustatytu būdu.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -1506,7 +1595,9 @@ Straipsnio pakeitimai:
 
 56 straipsnis. 0 procentų PVM tarifo pritaikymo pagrįstumo įrodymas
 
-1. PVM mokėtojas, pritaikęs 0 procentų PVM tarifą pagal šio Įstatymo 41 straipsnį, privalo turėti dokumentus, įrodančius, kad prekės išgabentos iš Europos Sąjungos teritorijos. PVM mokėtojas, pritaikęs 0 procentų PVM tarifą pagal šio Įstatymo 49 straipsnį, privalo turėti įrodymus, kad prekės išgabentos iš šalies teritorijos, o tais atvejais, kai 0 procentų PVM tarifas taikomas prekes tiekiant kitoje valstybėje narėje registruotam PVM mokėtojui, – ir įrodymus, kad asmuo, kuriam prekės išgabentos, yra kitoje valstybėje narėje registruotas PVM mokėtojas, o kai 0 procentų PVM tarifas taikomas prekes tiekiant atvejais, nurodytais šio Įstatymo 4 straipsnio 1 dalies 2 punkte, – ir įrodymus, kad tenkinamos šio Įstatymo 4 straipsnio 1 dalies 2 punkte nurodytos sąlygos.
+1. PVM mokėtojas, pritaikęs 0 procentų PVM tarifą pagal šio Įstatymo 41 straipsnį, privalo turėti dokumentus, įrodančius, kad prekės išgabentos iš Europos Sąjungos teritorijos. PVM mokėtojas, pritaikęs 0 procentų PVM tarifą pagal šio Įstatymo 49 straipsnį, privalo turėti arba įrodymus, nurodytus Reglamento (ES) Nr. 282/2011 45a straipsnyje, arba kitus įrodymus, kad prekės išgabentos iš šalies teritorijos, ir įrodymus, kad asmuo, kuriam prekės išgabentos, yra kitoje valstybėje narėje registruotas PVM mokėtojas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 2. PVM mokėtojas, pritaikęs 0 procentų PVM tarifą 53 straipsnio 1 dalies 1–4 punktuose nurodytais atvejais, privalo turėti įrodymus, patvirtinančius prekių laikinąjį saugojimą ar atitinkamų muitinės procedūrų įforminimą.
 Straipsnio dalies pakeitimai:
@@ -1966,6 +2057,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2039](../../pakeitimai/2015/XII-2039.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18854
 
+51. Apmokestinamieji asmenys, iš šalies teritorijos išgabenantys prekes, skirtas pristatyti, kad jos būtų patiektos pagal pareikalavimą, kaip nustatyta šio Įstatymo 42 straipsnyje, ir apmokestinamieji asmenys, šalies teritorijoje įsigyjantys prekes, skirtas pristatyti, kad jos būtų patiektos pagal pareikalavimą, kaip nustatyta šio Įstatymo 42 straipsnyje, privalo pildyti tų prekių žurnalą. Gabentų prekių, skirtų pristatyti, kad jos būtų patiektos pagal pareikalavimą, žurnale reikalaujamus pateikti duomenis ir jų pateikimo (pildymo) tvarką nustato centrinis mokesčių administratorius.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
 6. Centrinis mokesčio administratorius turi teisę nustatyti ir kitus reikalavimus dėl PVM apskaičiavimui naudojamų apskaitos registrų, jų pildymo bei tvarkymo.
 
 7. Apmokestinamieji asmenys privalo užtikrinti, kad jų (ar jų vardu pirkėjų arba trečiosios šalies) išrašytos PVM sąskaitos faktūros, taip pat jų gautos PVM sąskaitos faktūros būtų saugomos šiame straipsnyje nustatyta tvarka. PVM sąskaitos faktūros, kuriomis įformintas prekių tiekimas ar paslaugų teikimas šalies teritorijoje, taip pat Lietuvos Respublikoje įsikūrusių apmokestinamųjų asmenų gautos PVM sąskaitos faktūros privalo būti saugomos 10 metų nuo jų išrašymo. Apmokestinamieji asmenys privalo saugoti dokumentus tokios formos (rašytinės ar elektroninės), kokios jie buvo išsiųsti ar pateikti, ir užtikrinti, kad per visą dokumentų saugojimo laikotarpį būtų išlaikytas PVM sąskaitų faktūrų kilmės autentiškumas ir turinio vientisumas, taip pat kad dokumentai išliktų įskaitomi, tačiau tais atvejais, kai tiekiamos prekės ar teikiamos paslaugos, nurodytos šio Įstatymo 14 straipsnio 6 dalyje, apmokestinamųjų asmenų išsiųstos rašytinės formos PVM sąskaitos faktūros gali būti saugomos tik elektronine forma. Jeigu PVM sąskaitos faktūros yra elektroninės formos, kartu naudojant elektronines priemones turi būti saugomi ir duomenys, užtikrinantys šių PVM sąskaitų faktūrų kilmės autentiškumą ir turinio vientisumą. Lietuvos Respublikos apmokestinamieji asmenys privalo šiuos dokumentus saugoti šalies teritorijoje, jeigu dokumentai nėra saugomi naudojant elektronines priemones. Jeigu Lietuvos Respublikos apmokestinamieji asmenys saugo dokumentus naudodami elektronines priemones ir užtikrina visišką prieigą prie juose esančių duomenų (t. y. galimybę gauti šiuos dokumentus elektroninėmis priemonėmis, juos skaityti ir kitaip naudoti Mokesčių administravimo įstatymo nustatytais pagrindais), dokumentai gali būti saugomi ir ne šalies teritorijoje. Lietuvos Respublikos apmokestinamieji asmenys privalo informuoti vietos mokesčio administratorių apie dokumentų saugojimo vietą, jeigu dokumentai saugomi ne šalies teritorijoje. PVM sąskaitos faktūros, kuriomis įformintas prekių tiekimas ar paslaugų teikimas šalies teritorijoje, taip pat Lietuvos Respublikoje įsikūrusių apmokestinamųjų asmenų gautos PVM sąskaitos faktūros ir kiti su šiais dokumentais susiję duomenys bet kokiu atveju negali būti saugomi teritorijose, kuriose netaikoma Direktyva 2010/24/ES ir Reglamentas (ES) Nr. 904/2010 ar jiems iš esmės savo taikymo sritimi tolygūs savitarpio pagalbos taikymo dokumentai. Apmokestinamieji asmenys, kurie šalies teritorijoje saugo savo (ar jų vardu pirkėjų arba trečiosios šalies) išrašytas PVM sąskaitas faktūras, taip pat gautas PVM sąskaitas faktūras, naudodami elektronines priemones, kurios užtikrina visišką prieigą prie jose esančių duomenų, privalo sudaryti valstybių narių, kuriose šie apmokestinamieji asmenys yra įsikūrę arba kuriose tiekiamos prekės ar teikiamos paslaugos, kompetentingoms institucijoms galimybę gauti šiuos dokumentus elektroninėmis priemonėmis, juos skaityti ir kitaip naudoti priežiūros tikslais.
@@ -2250,6 +2345,10 @@ Mokestinio laikotarpio PVM deklaracijos formą, reikalaujamus joje pateikti duom
 
 1. PVM mokėtojai, tiekiantys į kitą valstybę narę prekes ir (arba) teikiantys paslaugas, kurių teikimo vieta remiantis kriterijais, nustatančiais paslaugų teikimo vietą, yra kita valstybė narė (pagal nuostatas, iš esmės tolygias šio Įstatymo 13 straipsnio 2 dalies 1 punkto nuostatoms), pasibaigus kalendoriniam mėnesiui iki kito kalendorinio mėnesio 25 dienos privalo pateikti vietos mokesčio administratoriui, kurio veiklos teritorijoje jie registruoti mokesčių mokėtojais, prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitas. Šiose ataskaitose pateikiama informacija apie kitų valstybių narių PVM mokėtojus, kuriems buvo patiektos prekės taikant šio Įstatymo 49 straipsnio 1 ir 4 dalių nuostatas, PVM mokėtojus, kuriems kitoje valstybėje narėje buvo patiektos iš kitos valstybės narės įsigytos prekės taikant šio Įstatymo 122 straipsnio 3 dalies nuostatas, ir PVM mokėtojus, kuriems kitos valstybės narės teritorijoje buvo suteiktos šio Įstatymo 13 straipsnio 2 dalies 1 punkte nurodytos paslaugos (išskyrus paslaugas, kurios toje kitoje valstybėje narėje yra neapmokestinamos PVM arba apmokestinamos taikant 0 procentų PVM tarifą), už kurias šie PVM mokėtojai privalo apskaičiuoti ir sumokėti PVM kitoje valstybėje narėje pagal nuostatas, iš esmės tolygias šio Įstatymo 95 straipsnio 2 dalies nuostatoms. Atitinkamo kalendorinio mėnesio ataskaitoje taip pat pateikiama informacija apie ankstesniais ataskaitiniais laikotarpiais įvykusio šioje dalyje nurodytų prekių tiekimo ir (arba) paslaugų teikimo apmokestinamosios vertės patikslinimus dėl šio Įstatymo 15 straipsnio 19 dalyje nurodytų aplinkybių, atliktus per tą kalendorinį mėnesį.
 
+11. PVM mokėtojai, kurie išgabena prekes į kitą valstybę narę pagal prekių pristatymui, kad jos būtų patiektos pagal pareikalavimą, taikomas sąlygas, nustatytas šio Įstatymo 42 straipsnyje, tokį prekių išgabenimą privalo nurodyti prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitoje pateikdami informaciją apie asmenų, nurodytų šio Įstatymo 42 straipsnio 1 dalies 3 punkte ar to paties straipsnio 2 dalyje PVM mokėtojo kodus ir informaciją apie bet kokį pateiktos informacijos pasikeitimą. Informacija pateikiama to kalendorinio mėnesio, kurį buvo išgabentos prekės arba pasikeitė informacija, prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitoje.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+
 2. Išregistruojamas iš PVM mokėtojų ar likviduojamas asmuo prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitą privalo pateikti ta pačia tvarka kaip ir PVM deklaraciją ir joje nurodyti duomenis nuo atitinkamo kalendorinio mėnesio pradžios iki išregistravimo iš PVM mokėtojų ar likvidavimo.
 
 3. Prekių tiekimo ir (arba) paslaugų teikimo į kitas valstybes nares ataskaitos formą, reikalaujamus joje pateikti duomenis, ataskaitos užpildymo ir pateikimo tvarką nustato centrinis mokesčio administratorius.
@@ -2297,7 +2396,6 @@ Straipsnio pakeitimai:
 6. Jeigu beviltiškų skolų pripažinimo ar atitinkamai jų grąžinimo momentu prekių tiekėjas (paslaugų teikėjas) arba šių prekių (paslaugų) pirkėjas yra išregistruoti iš PVM mokėtojų, jie šio straipsnio nustatyta tvarka apskaičiuotas papildomai mokėtinas ar grąžintinas PVM sumas tikslina pateikdami patikslintą to mokestinio laikotarpio PVM deklaraciją, į kurią buvo įtraukti tikslinamieji duomenys.
 
 7. Šio straipsnio nuostatos netaikomos, jeigu prekių tiekėjas (paslaugų teikėjas) ir prekių (paslaugų) pirkėjas yra susiję asmenys arba jais tapo kalendoriniais metais, einančiais po tų kalendorinių metų, kuriais skola (įskaitant pardavimo PVM) buvo pripažinta beviltiška ir jai priskiriama pardavimo PVM suma buvo sumažinta mokėtina į biudžetą PVM suma.
-Pastaba. 891 straipsnio nuostatos taikomos pardavimo PVM sumoms, apskaičiuotoms ir deklaruotoms Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo nustatyta tvarka nuo 2012 m. sausio 1 d.
 
 Įstatymas papildytas straipsniu
 [Nr. XI-1817](../../pakeitimai/2011/XI-1817.md), 2011-12-20, Žin., 2011, Nr. 161-7616 (2011-12-29)
@@ -2870,10 +2968,6 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1318](../../pakeitimai/2014/XII-1318.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17215
 
-4) vykdė tik veiklą, kuriai taikoma Sąjungoje įsikūrusių asmenų schema pagal kitos valstybės narės teisės aktų nuostatas, iš esmės tolygias šio Įstatymo XII skyriaus penktojo skirsnio nuostatoms, taip pat tais atvejais, kai kartu su veikla, kuriai taikoma Sąjungoje įsikūrusių asmenų schema pagal kitos valstybės narės teisės aktų nuostatas, iš esmės tolygias šio Įstatymo XII skyriaus penktojo skirsnio nuostatoms, vykdė kitą veiklą, dėl kurios šis asmuo nėra ir neprivalo būti įregistruotas PVM mokėtoju Lietuvos Respublikoje.
-Papildyta straipsnio punktu:
-[Nr. XII-1318](../../pakeitimai/2014/XII-1318.md), 2014-11-11, paskelbta TAR 2014-11-20, i. k. 2014-17215
-
 3. Užsienio apmokestinamasis asmuo neturi teisės pateikti prašymo grąžinti jam Lietuvos Respublikoje sumokėtą PVM, jeigu valstybėje, kurioje jis įsikūręs, jam taikomos nuostatos, iš esmės tolygios šio Įstatymo 71 straipsnio 2 dalies nuostatoms.
 
 Straipsnio pakeitimai:
@@ -3150,7 +3244,7 @@ Lietuvos Respublikos Vyriausybė iki 2002 m. gegužės 1 d. patvirtina šio Įst
 Vadovaudamasis Lietuvos Respublikos Konstitucijos 71 straipsnio antrąja dalimi, skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 LIETUVOS RESPUBLIKOS
-SEIMO PIRMININKAS                                                                ARTŪRAS PAULAUSKAS
+SEIMO PIRMININKAS                                                                 ARTŪRAS PAULAUSKAS
 
 Lietuvos Respublikos
 2002 m. kovo 5 d.
@@ -3228,6 +3322,10 @@ Papildyta punktu:
 20. 2017 m. gruodžio 5 d. Tarybos direktyva (ES) 2017/2455, kuria iš dalies keičiamos Direktyvos 2006/112/EB ir Direktyvos 2009/132/EB nuostatos, susijusios su tam tikromis pridėtinės vertės mokesčio prievolėmis, taikomomis paslaugų teikimui ir nuotolinei prekybai prekėmis (OL 2017 L 348, p. 7).
 Papildyta punktu:
 [Nr. XIII-1681](../../pakeitimai/2018/XIII-1681.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20183
+
+21. 2018 m. gruodžio 4 d. Tarybos direktyva (ES) 2018/1910, kuria dėl tam tikrų pridėtinės vertės mokesčio sistemos taisyklių suderinimo ir supaprastinimo, susijusio su valstybių narių tarpusavio prekybos apmokestinimu, iš dalies keičiama Direktyva 2006/112/EB (OL 2018 L 311, p. 3).
+Papildyta punktu:
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
 
 Įstatymas papildytas priedu:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -3569,3 +3667,23 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1708](../../pakeitimai/2018/XIII-1708.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20966
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 84 ir 85 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2487](../../pakeitimai/2020/XIII-2487.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17361
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 4, 4-1, 5-1, 12, 12-2, 33-1, 35, 49, 56, 78, 88-1 straipsnių, 2 priedo pakeitimo ir Įstatymo papildymo 4-2, 9-2 straipsniais įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3169](../../pakeitimai/2020/XIII-2487.md), 2020-06-26, paskelbta TAR 2020-07-03, i. k. 2020-15004
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 75, 91, 92 ir 106 straipsnių pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3346](../../pakeitimai/2020/XIII-2487.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23933
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 9-2, 12, 13, 40, 57, 64, 71, 71-1, 75, 78, 78-1, 79, 84, 85, 90, 116, 117, 120 straipsnių, XII skyriaus penktojo skirsnio, 2 priedo pakeitimo ir Įstatymo papildymo 4-3, 9-3, 13-2, 14-1, 34-1, 53-1 straipsniais ir XII skyriaus šeštuoju, septintuoju, aštuntuoju skirsniais įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-113](../../pakeitimai/2020/XIII-2487.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28971
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio ir 2 priedo pakeitimo įstatymas
