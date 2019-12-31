@@ -485,11 +485,15 @@ GEODEZINIAI PUNKTAI ir JŲ APSAUGA
 
 3) leisti atlikti geodezinių ženklų matavimus, suderinus su geodezininku darbų grafiką.
 
-2. Apie gruntinius geodezinius ženklus nuo išorinės jų ribos teisės aktų nustatyta tvarka nustatoma apsaugos zona, kurioje draudžiama bet kokia ūkinė veikla.
+2. Gruntinio geodezinio ženklo apsaugos zonos dydis ir specialiosios žemės naudojimo sąlygos šioje zonoje nustatytos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2177](../../pakeitimai/2019/XIII-2177.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09954
 
 3. Geodeziniams punktams įrengti žemė gali būti paimama visuomenės poreikiams Lietuvos Respublikos žemės įstatymo nustatyta tvarka.
 
-4. Įrengus geodezinį ženklą, žemės savininko ar kito naudotojo prašymu nuostoliai dėl specialiųjų žemės naudojimo sąlygų nustatymo atlyginami Lietuvos Respublikos žemės įstatymo nustatyta tvarka.
+4. Įrengus gruntinį geodezinį ženklą, žemės savininko ar kito naudotojo prašymu nuostoliai dėl specialiųjų žemės naudojimo sąlygų nustatymo atlyginami Specialiųjų žemės naudojimo sąlygų įstatyme nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2177](../../pakeitimai/2019/XIII-2177.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09954
 
 5. Geodezinių punktų apskaitą tvarko ir apsaugą organizuoja savivaldybės administracijos direktorius.
 
@@ -763,3 +767,8 @@ Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 12, 13 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-601](../../pakeitimai/2017/XIII-601.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12174
 Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 4, 6, 7, 8, 9, 10, 11, 18, 19, 20, 21, 23, 25 ir 27 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2177](../../pakeitimai/2019/XIII-2177.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09954
+Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 17 straipsnio pakeitimo įstatymas
