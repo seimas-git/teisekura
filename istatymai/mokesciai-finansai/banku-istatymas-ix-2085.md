@@ -2018,12 +2018,13 @@ Straipsnio dalies pakeitimai:
 DVYLIKTASIS SKIRSNIS
 BANKO BANKROTAS
 
-83 straipsnis. Bankų bankroto procedūros teisinis reglamentavimas
+83 straipsnis. Bankų bankroto proceso teisinis reglamentavimas
 
-Bankų bankroto procedūras reglamentuoja Įmonių bankroto įstatymas, jeigu šis Įstatymas, Finansinio tvarumo įstatymas ir Finansų įstaigų įstatymas nenustato kitaip.
+Bankų bankroto procesą reglamentuoja Lietuvos Respublikos juridinių asmenų nemokumo įstatymas, jeigu šis Įstatymas, Finansinio tvarumo įstatymas ir Finansų įstaigų įstatymas nenustato kitaip.
 
 Straipsnio pakeitimai:
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
 84 straipsnis. Sąlygos pripažinti banką nemokiu
 
@@ -2048,7 +2049,9 @@ Straipsnio pakeitimai:
 
 3. Teismui priėmus nutartį iškelti bankui bankroto bylą:
 
-1) administratorius pradeda atlikti savo funkcijas, o banko organų įgaliojimai sustabdomi. Apeliacinės instancijos teismui panaikinus nutartį iškelti bankui bankroto bylą, banko organai toliau atlieka savo funkcijas;
+1) neteko galios 2020-01-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
 2) draudžiama vykdyti visas finansines prievoles, neįvykdytas iki bankroto bylos iškėlimo, tarp jų - mokėti palūkanas, netesybas, mokesčius ir kitas privalomąsias įmokas, taip pat iš bankrutuojančio banko išieškoti skolas teismo ar ne ginčo tvarka;
 
@@ -2056,11 +2059,17 @@ Straipsnio pakeitimai:
 
 4. Šio straipsnio 3 dalies 2 punkte nustatyti draudimai netaikomi įstatymų, reglamentuojančių mokėjimų ir vertybinių popierių atsiskaitymo sistemų funkcionavimą, ir kitų įstatymų nustatytais atvejais, kai yra tiesiogiai nurodyta, kad bankas privalo vykdyti prievoles po bankroto bylos iškėlimo.
 
-5. Banko administratorius ne vėliau kaip per 5 dienas nuo teismo nutarties iškelti banko bankroto bylą priėmimo dienos privalo pateikti teismui tvirtinti banko lėšų sumą, kurią administratorius turi teisę naudoti administravimo išlaidoms apmokėti, kol bus patvirtinta administravimo išlaidų sąmata.
+5. Neteko galios 2020-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
-6. Jeigu banko, kuriam iškelta bankroto byla, kreditorių pagal teismo patvirtintą sąrašą yra daugiau kaip 50, visas Įmonių bankroto įstatyme nustatytas kreditorių susirinkimo teises, išskyrus teisę sudaryti ir keisti kreditorių komitetą, turi tik kreditorių komitetas. Kreditorių komitetas sudaromas iš ne daugiau kaip 15 narių. Vienas iš kreditorių komiteto narių turi būti valstybės įmonė Indėlių ir investicijų draudimas.
+6. Jeigu banko, kuriam iškelta bankroto byla, kreditorių pagal teismo patvirtintą sąrašą yra daugiau kaip 50, visas Juridinių asmenų nemokumo įstatyme nustatytas kreditorių susirinkimo teises, išskyrus teisę sudaryti ir keisti kreditorių komitetą, turi tik kreditorių komitetas. Kreditorių komitetas sudaromas iš ne daugiau kaip 15 narių. Vienas iš kreditorių komiteto narių turi būti valstybės įmonė „Indėlių ir investicijų draudimas“.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
-7. Administratorius privalo priežiūros institucijai jos nustatyta tvarka bei terminais reguliariai teikti informaciją apie banko bankroto procedūros eigą.
+7. Banko administratorius privalo priežiūros institucijai jos nustatyta tvarka ir terminais reguliariai teikti informaciją apie banko bankroto proceso eigą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
 8. Iškėlus banko bankroto bylą, taikos sutartis negali būti sudaroma.
 
@@ -2073,25 +2082,79 @@ Straipsnio pakeitimai:
 [Nr. XI-1869](../../pakeitimai/2011/XI-1869.md), 2011-12-22, Žin., 2011, Nr. 163-7760 (2011-12-31)
 [Nr. XII-1052](../../pakeitimai/2014/XII-1052.md), 2014-07-17, paskelbta TAR 2014-08-01, i. k. 2014-10747
 
-86 straipsnis. Bankrutavusio banko likvidavimas
+851 straipsnis. Banko administratorius
 
-1. Teismas pripažįsta banką bankrutavusiu ir priima nutartį banką likviduoti ne vėliau kaip per 3 mėnesius nuo nutarties patvirtinti kreditorių reikalavimus įsiteisėjimo dienos.
+1. Banko administratorių pateikdama pareiškimą dėl bankroto bylos iškėlimo bankui arba teismo prašymu siūlo teismui pertvarkymo institucija.
 
-2. Nustatyta tvarka neparduotos ir kreditorių neperimtos banko reikalavimo teisės neatlygintinai perduodamos Vyriausybės nustatytai institucijai.
+2. Banko administratorius atrenkamas pertvarkymo institucijos nustatyta tvarka, vertinant jo kvalifikaciją (išsilavinimo lygį ir pobūdį, ryšį su konkretaus banko veiklos pobūdžiu, žinias apie finansų rinkas, kredito įstaigos apskaitos ir valdymo ypatumus), profesinės veiklos ar darbo patirtį, taip pat ir kredito įstaigų bankroto procesų vykdymo ar panašaus pobūdžio darbo patirtį, gebėjimą užtikrinti sklandžią banko bankroto administravimo eigą (planuojamus pasitelkti konkrečiame bankroto procese darbuotojus, padėjėjus, paslaugų teikėjus ir kitus išteklius), nepriekaištingą reputaciją ir nešališkumą, kaip tai apibrėžta Juridinių asmenų nemokumo įstatyme, jam galiojančias poveikio priemones, atsižvelgiant į banko turtą, veiklos mastą ir sudėtingumą.
+
+3. Teismas paskiria pertvarkymo institucijos pasiūlytą administratorių banko administratoriumi, jeigu jis vadovaujantis Juridinių asmenų nemokumo įstatymu gali būti paskirtas nemokumo administratoriumi ir teismui kartu su prašymu paskirti banko administratorių yra pateiktas sutikimas – deklaracija, kurio turiniui mutatis mutandis taikomi Juridinių asmenų nemokumo įstatyme nustatyti reikalavimai.
+
+4. Teismo nutartis paskirti banko administratorių gali būti skundžiama teismui Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+
+5. Banko administratorius pirmajam kreditorių susirinkimui pateikia banko bankroto proceso planą, kuriame turi būti nurodyta:
+
+1) numatoma banko bankroto proceso trukmė;
+
+2) vykdant banko bankroto procesą siekiami pajamų, išlaidų, kreditorių reikalavimų dengimo rodikliai;
+
+3) numatomos pajamos iš banko turto realizavimo ir turto realizavimo terminai;
+
+4) banko teisminių ginčų prognozė (teisminių ginčų pabaigos terminai, teisminių ginčų sąnaudų ir naudos analizė);
+
+5) banko bankroto procesui administruoti reikalingų išteklių (žmogiškųjų, materialinių, finansinių) prognozė;
+
+6) kita, banko administratoriaus nuomone, svarbi informacija.
+
+6. Banko administratorius teikia kreditorių susirinkimui ar kreditorių komitetui banko bankroto proceso plano įgyvendinimo ataskaitas kreditorių susirinkimo ar kreditorių komiteto nustatyta tvarka.
+
+7. Banko bankroto proceso administravimo išlaidas sudaro visos bankroto proceso metu patiriamos išlaidos (išskyrus banko ūkinės komercinės veiklos išlaidas):
+
+1) atlygis banko administratoriui;
+
+2) su darbo santykiais susijusios išmokos banko darbuotojams (įskaitant mokesčius, apskaičiuojamus nuo susijusių su darbo santykiais išmokų), kurie dalyvauja administruojant bankroto procesą, išskyrus darbuotojus, dalyvaujančius banko ūkinėje komercinėje veikloje;
+
+3) banko audito, turto įvertinimo atlikimo, teisinių ir kitų kreditorių susirinkimo patvirtintų ekspertų ar specialistų paslaugų išlaidos;
+
+4) turto išieškojimo, saugojimo, pardavimo, perdavimo išlaidos;
+
+5) banko dokumentų sutvarkymo ir saugotinų banko dokumentų perdavimo archyvui išlaidos;
+
+6) bylinėjimosi išlaidos, kurias patiria bankas ir kurias bankas turi atlyginti kitiems byloje dalyvaujantiems asmenims;
+
+7) organizacinės ir kitos kreditorių susirinkimo ar kreditorių komiteto patvirtintos išlaidos, būtinos bankroto procesui administruoti.
+
+8. Banko bankroto proceso administravimo išlaidos, įskaitant ir atlygį banko administratoriui, nustatomos ir apmokamos kreditorių susirinkimo ar kreditorių komiteto nustatyta tvarka. Banko bankroto proceso administravimo išlaidų sąmata tvirtinama Juridinių asmenų nemokumo įstatyme nustatyta tvarka.
+
+9. Banko administratoriaus minimali profesinės civilinės atsakomybės privalomojo draudimo suma yra 300 000 eurų vienam draudžiamajam įvykiui ir 1 000 000 eurų visiems draudžiamiesiems įvykiams per metus. Dėl draudžiamojo įvykio išmokėjus draudimo išmoką ir sumažėjus draudimo sumai, banko administratorius privalo per vieną mėnesį apsidrausti profesinę civilinę atsakomybę, kad būtų atkurta privalomoji minimali draudimo suma.
+
+Papildyta straipsniu:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
+
+86 straipsnis. Banko likvidavimas dėl bankroto
+
+1. Teismas priima nutartį banką likviduoti dėl bankroto ne vėliau kaip per 3 mėnesius nuo nutarties patvirtinti kreditorių reikalavimus įsiteisėjimo dienos.
+
+2. Banko reikalavimo teisės pagal skolininkų prievoles ir kitas finansinis turtas parduodami ir perduodami kreditorių susirinkimo ar kreditorių komiteto nustatyta tvarka. Nustatyta tvarka neparduotos ir kreditorių neperimtos banko reikalavimo teisės neatlygintinai perduodamos Vyriausybės nustatytai institucijai.
 
 3. Prieš kiekvieną atsiskaitymą su kreditoriais banko administratorius pateikia teismui tvirtinti atsiskaitymų su kreditoriais planą. Jame turi būti nurodyti atsiskaitymo terminai, išmokėtinų sumų dydžiai ir kreditorių reikalavimų tenkinimo mastas perduodant kreditoriams turtą, įskaitant reikalavimo teises.
 
-4. Banko kreditorių reikalavimai užsienio valiuta tenkinami eurais pagal teismo nutarties iškelti bankui bankroto bylą priėmimo dieną Europos centrinio banko paskutinį paskelbtą orientacinį oficialų euro ir užsienio valiutos santykį, o kai euro ir atitinkamos užsienio valiutos santykio Europos centrinis bankas neskelbia, – pagal Lietuvos banko paskutinį paskelbtą orientacinį euro ir užsienio valiutos santykį.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
+4. Banko kreditorių reikalavimai užsienio valiuta tenkinami eurais pagal teismo nutarties iškelti bankui bankroto bylą priėmimo dieną Europos Centrinio Banko paskutinį paskelbtą orientacinį oficialų euro ir užsienio valiutos santykį, o kai euro ir atitinkamos užsienio valiutos santykio Europos Centrinis Bankas neskelbia, – pagal Lietuvos banko paskutinį paskelbtą orientacinį euro ir užsienio valiutos santykį.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
 87 straipsnis. Kreditorių reikalavimų tenkinimo eilė
 
-1. Pirmąja eile tenkinami darbuotojų reikalavimai, susiję su darbo santykiais; reikalavimai atlyginti žalą dėl suluošinimo ar kitokio kūno sužalojimo, susirgimo profesine liga arba dėl mirties nuo nelaimingo atsitikimo darbe.
+1. Pirmąja eile tenkinami darbuotojų reikalavimai, susiję su darbo santykiais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
 2. Antrąja eile tenkinami reikalavimai dėl apdraustųjų indėlių, taip pat valstybės įmonės „Indėlių ir investicijų draudimas“ reikalavimai dėl išlaidų, susijusių su Indėlių draudimo fondo lėšų panaudojimu pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymą ir (arba) Finansinio tvarumo įstatymą.
 
-3. Trečiąja eile tenkinami reikalavimai dėl mokesčių ir kitų mokėjimų į biudžetą bei valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokų, taip pat dėl suteiktų paskolų, gautų valstybės vardu ir su valstybės garantija.
+3. Trečiąja eile tenkinami reikalavimai dėl mokesčių ir kitų mokėjimų į biudžetą bei valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokų, dėl suteiktų paskolų, gautų valstybės vardu ir su valstybės garantija, taip pat Garantinio fondo administratoriaus ir (ar) valstybei atstovaujančių institucijų atgręžtiniai reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
 4. Ketvirtąja eile tenkinami fizinių asmenų ir labai mažų, mažų ir vidutinių įmonių, kaip jos apibrėžtos Smulkiojo ir vidutinio verslo plėtros įstatyme, reikalavimai dėl indėlių dalies, viršijančios draudžiamą sumą, numatytą Indėlių ir įsipareigojimų investuotojams draudimo įstatymo 4 straipsnyje, ir fizinių asmenų ir labai mažų, mažų ir vidutinių įmonių reikalavimai dėl indėlių, kurie būtų laikomi reikalavimus atitinkančiais indėliais, jeigu būtų laikomi Lietuvos Respublikoje įsisteigusiuose bankuose, o ne jų filialuose, esančiuose trečiosiose valstybėse.
 
@@ -2463,3 +2526,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 55 straipsnio pakeitimo ir 56-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2022](../../pakeitimai/2019/XIII-2022.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05392
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 87 straipsnių ir priedo pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 83, 85, 86, 87 straipsnių pakeitimo ir Įstatymo papildymo 85-1 straipsniu įstatymas
