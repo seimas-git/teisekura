@@ -111,7 +111,9 @@ Valstybinės mokesčių inspekcijos prie Finansų ministerijos ir teritorinių v
 Straipsnio dalies pakeitimai:
 [Nr. XII-835](../../pakeitimai/2014/XII-835.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04869
 
-2. Mokestis už medžiojamųjų gyvūnų išteklius įskaitomas: 70 procentų mokesčio už medžiojamųjų gyvūnų išteklius – į savivaldybės, kurios teritorijoje išgaunami medžiojamųjų gyvūnų ištekliai, biudžetą ir teisės aktų nustatyta tvarka naudojamas Savivaldybių aplinkos apsaugos rėmimo specialiajai programai finansuoti, o 30 procentų – į valstybės biudžetą ir teisės aktų nustatyta tvarka naudojamas Aplinkos apsaugos rėmimo programai finansuoti.
+2. Mokestis už medžiojamųjų gyvūnų išteklius įskaitomas: 50 procentų mokesčio už medžiojamųjų gyvūnų išteklius – į savivaldybės, kurios teritorijoje išgaunami medžiojamųjų gyvūnų ištekliai, biudžetą ir teisės aktų nustatyta tvarka naudojamas Savivaldybių aplinkos apsaugos rėmimo specialiajai programai finansuoti, ir 50 procentų – į valstybės biudžetą ir teisės aktų nustatyta tvarka naudojamas Aplinkos apsaugos rėmimo programai finansuoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-1711](../../pakeitimai/2018/XIII-1711.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20969
 
 3. Didesnio tarifo mokestis už valstybinius gamtos išteklius įskaitomas: 90 procentų – į valstybės biudžetą ir teisės aktų nustatyta tvarka naudojamas Aplinkos apsaugos rėmimo programai finansuoti, o 10 procentų – į savivaldybės, kurios teritorijoje išgaunami gamtos ištekliai, biudžetą ir teisės aktų nustatyta tvarka naudojamas Savivaldybių aplinkos apsaugos rėmimo specialiajai programai finansuoti.
 
