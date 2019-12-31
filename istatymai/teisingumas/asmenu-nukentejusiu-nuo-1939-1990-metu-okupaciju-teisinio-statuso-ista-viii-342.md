@@ -125,7 +125,16 @@ Straipsnio punkto numeracijos pakeitimas:
 
 3) bent vieno iš tėvų (įtėvių) įkalinimo metu buvę nepilnamečiai politinių kalinių vaikai (įvaikiai) ir politinių kalinių sutuoktiniai, jeigu šeima tuo metu negalėjo legaliai gyventi ankstesnėje nuolatinėje gyvenamojoje vietoje;
 
-4) asmenys, okupacinių režimų struktūrų arba teismų sprendimais dėl politinių ar kilmės motyvų priversti išsikelti arba prievarta iškeldinti iš nuolatinės gyvenamosios vietos (ištremti), arba prievarta apgyvendinti nurodytoje vietoje (nutremti), pritaikius specialios įskaitos (komendantūros) sąlygas arba apribojus gyvenamosios vietos pasirinkimo teisę, jeigu šiuo metu jie yra Lietuvos Respublikos piliečiai.
+4) asmenys, okupacinių režimų struktūrų arba teismų sprendimais dėl politinių ar kilmės motyvų priversti išsikelti arba prievarta iškeldinti iš nuolatinės gyvenamosios vietos (ištremti), arba prievarta apgyvendinti nurodytoje vietoje (nutremti), pritaikius specialios įskaitos (komendantūros) sąlygas arba apribojus gyvenamosios vietos pasirinkimo teisę, jeigu šiuo metu jie yra Lietuvos Respublikos piliečiai;
+
+5) asmenys, gimę (įvaikinti):
+
+a) politinių kalinių ar tremtinių šeimose tremtyje (arba už Lietuvos ribų), jeigu bent vienas iš tėvų (įtėvių) tuo metu buvo politinis kalinys ar tremtinys, kuriam pasibaigė įkalinimo ar tremties (ištrėmimo, nutrėmimo) laikas, kai nėra archyvinių įrodymų, kad abiem tėvams (įtėviams) arba turėtam vieninteliam iš tėvų (įtėvių) buvo leista grįžti ir gyventi Lietuvoje;
+
+b) buvusių politinių kalinių ar tremtinių šeimose už Lietuvos ribų, jeigu bent vienam iš tėvų (įtėvių) buvo suvaržytos galimybės sugrįžti į Lietuvą, ribojamas gyvenamosios vietos įregistravimas ir įsidarbinimas Lietuvoje ir dėl šių aplinkybių jis per 6 metus nuo leidimo grįžti į Lietuvą datos nebuvo sugrįžęs į Lietuvą, kai šias aplinkybes asmenys pagrindžia dokumentais (jei tokių dokumentų nėra, aplinkybės turi būti nustatomos bendrosios kompetencijos teismo sprendimu kaip juridinę reikšmę turintis faktas).
+
+Papildyta straipsnio punktu:
+[Nr. XIII-2325](../../pakeitimai/2019/XIII-2325.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12118
 
 Straipsnio dalies pakeitimai:
 [Nr. XI-260](../../pakeitimai/2009/XI-260.md), 2009-05-14, Žin., 2009, Nr. 64-2546 (2009-05-30), i. k. 1091010ISTA00XI-260
@@ -280,7 +289,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -323,3 +332,8 @@ Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, t
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1423](../../pakeitimai/2014/XII-1025.md), 2014-12-11, paskelbta TAR 2014-12-23, i. k. 2014-20560
 Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso įstatymo Nr. VIII-342 3, 7 straipsnių pakeitimo ir Įstatymo papildymo 7-2 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2325](../../pakeitimai/2019/XIII-2325.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12118
+Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso įstatymo Nr. VIII-342 5 straipsnio pakeitimo įstatymas
