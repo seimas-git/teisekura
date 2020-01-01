@@ -392,10 +392,11 @@ Papildyta straipsnio punktu:
 
 28 straipsnis. Asmeniui suteiktos specialiosios teisės atėmimas
 
-1. Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą, teisės medžioti, teisės vairuoti vidaus vandenų transporto priemones, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla) atėmimas yra administracinio poveikio priemonė, kurią kartu su administracine nuobauda skiria teismas ar ne teismo tvarka administracinio nusižengimo bylą nagrinėjanti institucija (pareigūnas), jeigu naudodamasis šia teise asmuo padarė administracinį nusižengimą. Specialiosios teisės atėmimo terminas skaičiuojamas metais ir mėnesiais. Surašant administracinį nurodymą, siūlomas specialiosios teisės atėmimo terminas gali būti skaičiuojamas dienomis.
+1. Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės medžioti, teisės vairuoti vidaus vandenų transporto priemones, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla) atėmimas yra administracinio poveikio priemonė, kurią kartu su administracine nuobauda skiria teismas ar ne teismo tvarka administracinio nusižengimo bylą nagrinėjanti institucija (pareigūnas), jeigu naudodamasis šia teise asmuo padarė administracinį nusižengimą. Specialiosios teisės atėmimo terminas skaičiuojamas metais ir mėnesiais. Surašant administracinį nurodymą, siūlomas specialiosios teisės atėmimo terminas gali būti skaičiuojamas dienomis.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 2. Asmeniui suteiktos specialiosios teisės atėmimas gali būti skiriamas, kai tai numatyta šio kodekso specialiosios dalies straipsnyje, nustatančiame administracinę atsakomybę už asmens padarytą veiką.
 
@@ -6198,8 +6199,10 @@ užtraukia baudą nuo penkių šimtų penkiasdešimt iki vieno tūkstančio penk
 
 393 straipsnis. Orlaivių naudojimo taisyklių pažeidimas
 
-1. Įrašų, žinant, kad jie melagingi, įrašymas orlaivio techninės priežiūros ir skrydžio dokumentuose arba reikiamų įrašų neįrašymas, Lietuvos Respublikos aviacijos įstatyme nurodytų privalomų dokumentų nebuvimas orlaivyje skrydžio metu
+1. Įrašų, žinant, kad jie melagingi, įrašymas orlaivio techninės priežiūros ir skrydžio dokumentuose arba reikiamų įrašų neįrašymas, Reglamente (ES) Nr. 965/2012 nurodytų privalomų dokumentų nebuvimas orlaivyje skrydžio metu
 užtraukia baudą nuo keturiasdešimt iki devyniasdešimt eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 2. Bepiločių orlaivių naudojimo taisyklių pažeidimas, išskyrus šio straipsnio 3 dalyje nurodytus pažeidimus,
 užtraukia baudą nuo vieno šimto iki trijų šimtų eurų.
@@ -6210,14 +6213,18 @@ užtraukia baudą nuo dviejų šimtų iki keturių šimtų eurų.
 4. Orlaivio įgulos nario skrydis be galiojančios reikiamos civilinės aviacijos specialisto licencijos, orlaivio techninės priežiūros ir remonto darbų atlikimas neturint galiojančios reikiamos civilinės aviacijos specialisto licencijos, orlaivio techninės priežiūros taisyklių pažeidimas arba skrydžių saugos taisyklių pažeidimas
 užtraukia baudą nuo vieno šimto penkiasdešimt iki trijų šimtų eurų.
 
-5. Teisės aktuose oro vežėjams ir orlaivių naudotojams nustatytų reikalavimų apdrausti civilinę atsakomybę už keleiviams, bagažui, kroviniams ir tretiesiems asmenims padarytą žalą nesilaikymas
+5. Teisės aktuose oro vežėjams ir orlaivių naudotojams nustatytų reikalavimų apdrausti civilinę atsakomybę už keleiviams, bagažui, kroviniams ir tretiesiems asmenims padarytą žalą, antžeminių paslaugų teikėjams ir antžeminių paslaugų savateikiams nustatytų reikalavimų apdrausti savo civilinę atsakomybę už žalą, padarytą vykdant visų rūšių veiklą tarptautiniame oro uoste, nesilaikymas
 užtraukia baudą asmenims nuo vieno šimto penkiasdešimt iki trijų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų iki aštuonių šimtų penkiasdešimt eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 6. Nustatyta tvarka neįregistruoto orlaivio, orlaivio be atpažinimo ženklų arba su padirbtais atpažinimo ženklais naudojimas, galiojančio tinkamumo skraidyti pažymėjimo neturinčio orlaivio skrydžiai (išskyrus nustatyta tvarka bandomuosius skrydžius atliekančius orlaivius), orlaivio, žinant, kad jis neatitinka tinkamumo skraidyti reikalavimų, naudojimas
 užtraukia baudą nuo trijų šimtų iki keturių šimtų penkiasdešimt eurų.
 
-7. Bendrosios aviacijos eksperimentinės kategorijos lėktuvų ir sraigtasparnių naudojimo skrydžiams reikalavimų pažeidimas
+7. Eksperimentinės kategorijos lėktuvų ir sraigtasparnių naudojimo skrydžiams reikalavimų pažeidimas
 užtraukia baudą nuo trijų šimtų iki penkių šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 8. Šio straipsnio 2 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo trijų šimtų iki penkių šimtų eurų.
@@ -6225,13 +6232,19 @@ užtraukia baudą nuo trijų šimtų iki penkių šimtų eurų.
 9. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo keturių šimtų iki šešių šimtų eurų.
 
-10. Lietuvos Respublikos aviacijos įstatyme nurodytų civilinės aviacijos specialistų tiesioginių pareigų atlikimas, kai tai daro neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų civilinės aviacijos specialistas, avarinę situaciją sukėlęs skrydžių saugos taisyklių pažeidimas
+10. Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 1321/2014, Reglamente (ES) 2015/340 ir Reglamente (ES) 2018/1139 nurodytų civilinės aviacijos specialistų tiesioginių pareigų atlikimas, kai tai daro neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų civilinės aviacijos specialistas, arba pavojingą incidentą sukėlęs skrydžių saugos taisyklių pažeidimas
 užtraukia baudą nuo šešių šimtų iki aštuonių šimtų penkiasdešimt eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
-11. Pakartotinis Lietuvos Respublikos aviacijos įstatyme nurodytų civilinės aviacijos specialistų tiesioginių pareigų atlikimas, kai tai daro neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų civilinės aviacijos specialistas,
+11. Pakartotinis Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 1321/2014, Reglamente (ES) 2015/340 ir Reglamente (ES) 2018/1139 nurodytų civilinės aviacijos specialistų tiesioginių pareigų atlikimas, kai tai daro neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų civilinės aviacijos specialistas,
 užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
-12. Už šio straipsnio 10, 11 dalyse numatytus administracinius nusižengimus privaloma skirti teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą atėmimą nuo šešių mėnesių iki penkerių metų.
+12. Neteko galios 2020-01-02.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 13. Už šio straipsnio 3, 8 dalyse numatytus administracinius nusižengimus gali būti skiriamas bepiločio orlaivio konfiskavimas. Už šio straipsnio 9 dalyje numatytą administracinį nusižengimą privaloma skirti bepiločio orlaivio konfiskavimą.
 
@@ -9338,9 +9351,10 @@ Administracinius nusižengimus tiriantys pareigūnai, siekdami užkirsti kelią 
 
 7)  administracinį nusižengimą tiriančio pareigūno teisę susipažinti su informacija;
 
-8) teisę vairuoti vidaus vandenų transporto priemonę patvirtinančio dokumento paėmimą, teisę skraidyti orlaivio įgulos nariu, teisę atlikti orlaivių techninę priežiūrą suteikiančios licencijos galiojimo sustabdymą;
+8) teisę vairuoti vidaus vandenų transporto priemonę patvirtinančio dokumento paėmimą;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 9) specialiąją teisę patvirtinančio dokumento paėmimą, teisės vairuoti transporto priemones sustabdymą, kai administracinį nusižengimą padarė neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų ar vengiantis pasitikrinti dėl neblaivumo ar apsvaigimo asmuo;
 Straipsnio punkto pakeitimai:
@@ -9448,16 +9462,18 @@ Straipsnio dalies pakeitimai:
 
 4. Administracinį nusižengimą tiriantis pareigūnas ar administracinio nusižengimo bylą ne teismo tvarka nagrinėjanti institucija (pareigūnas) turi teisę neatlygintinai gauti valstybės registrų duomenis, reikalingus funkcijoms atlikti.
 
-602 straipsnis. Teisę vairuoti vidaus vandenų transporto priemonę patvirtinančio dokumento paėmimas, teisę skraidyti orlaivio įgulos nariu, teisę atlikti orlaivių techninę priežiūrą suteikiančios licencijos galiojimo sustabdymas, taip pat specialiąją teisę patvirtinančio dokumento paėmimas, teisės vairuoti transporto priemones sustabdymas, kai administracinį nusižengimą padarė neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų ar vengiantis pasitikrinti dėl neblaivumo ar apsvaigimo asmuo
+602 straipsnis. Teisę vairuoti vidaus vandenų transporto priemonę patvirtinančio dokumento paėmimas, taip pat specialiąją teisę patvirtinančio dokumento paėmimas, teisės vairuoti transporto priemones sustabdymas, kai administracinį nusižengimą padarė neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų ar vengiantis pasitikrinti dėl neblaivumo ar apsvaigimo asmuo
 Pakeistas straipsnio pavadinimas:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-1862](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21888
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 1. Kai įtariama, kad padarytas administracinis nusižengimas, už kurį pagal šį kodeksą gali būti skiriamas teisės vairuoti vidaus vandenų transporto priemonę atėmimas, iš vidaus vandenų transporto priemonės vairuotojo paimamas teisę vairuoti vidaus vandenų transporto priemonę patvirtinantis dokumentas (vidaus vandenų transporto specialisto laipsnio diplomas, kvalifikacijos liudijimas arba laivavedžio pažymėjimas), išduodamas laikinasis leidimas vairuoti vidaus vandenų transporto priemonę ir apie tai įrašoma administracinio nusižengimo protokole. Kai priimamas nutarimas atimti teisę vairuoti vidaus vandenų transporto priemonę, teisę vairuoti vidaus vandenų transporto priemonę patvirtinantis dokumentas (vidaus vandenų transporto specialisto laipsnio diplomas, kvalifikacijos liudijimas arba laivavedžio pažymėjimas) negrąžinamas, o laikinojo leidimo vairuoti vidaus vandenų transporto priemonę galiojimas pratęsiamas, iki baigsis nustatytas skundo padavimo terminas arba iki įsiteisės administracinio nusižengimo teiseną užbaigiantis teismo sprendimas. Kai asmeniui surašytas administracinis nurodymas, laikinas leidimas nustoja galioti asmeniui įvykdžius administracinį nurodymą.
 
-2. Įtariant, kad padarytas administracinis nusižengimas, už kurį pagal šį kodeksą gali būti atimta teisė skraidyti orlaivio įgulos nariu, teisė atlikti orlaivių techninę priežiūrą, orlaivio įgulos nariui, teisę atlikti orlaivių techninę priežiūrą turinčiam asmeniui iki nutarimo administracinio nusižengimo byloje priėmimo sustabdomas atitinkamos licencijos galiojimas ir apie tai įrašoma administracinio nusižengimo protokole.
+2. Neteko galios 2020-01-02.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 3. Kai įtariama, kad administracinis nusižengimas, už kurį pagal šį kodeksą gali būti skiriamas specialiosios teisės, išskyrus teisę vairuoti transporto priemones, atėmimas, padarytas neblaivaus ar apsvaigusio nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų asmens, arba kai administracinėn atsakomybėn traukiamas asmuo vengė pasitikrinti dėl neblaivumo ar apsvaigimo, vartojo alkoholį, narkotines, psichotropines ar kitas psichiką veikiančias medžiagas po veikos padarymo ar iki jos aplinkybių nustatymo, iš administracinėn atsakomybėn traukiamo asmens paimamas specialiąją teisę patvirtinantis dokumentas ir negrąžinamas asmeniui tol, kol administracinio nusižengimo byloje įsiteisėja galutinis sprendimas.
 Straipsnio dalies pakeitimai:
@@ -10470,11 +10486,12 @@ Vengiančiam atlikti viešuosius darbus asmeniui teismas ar kita nutarimą dėl 
 
 681 straipsnis. Administracinio poveikio priemonės – asmeniui suteiktos specialiosios teisės atėmimo vykdymas
 
-Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą, teisės medžioti, teisės vairuoti vidaus vandenų transporto priemones, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla) atėmimą vykdo specialiąją teisę suteikianti institucija.
+Asmeniui suteiktos specialiosios teisės (teisės vairuoti transporto priemones, teisės medžioti, teisės vairuoti vidaus vandenų transporto priemones, teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla) atėmimą vykdo specialiąją teisę suteikianti institucija.
 
 Straipsnio pakeitimai:
 [Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 682 straipsnis. Teisės vairuoti transporto priemones atėmimo vykdymo tvarka
 
@@ -10483,16 +10500,15 @@ Teisės vairuoti transporto priemones atėmimas vykdomas įrašant duomenis apie
 Straipsnio pakeitimai:
 [Nr. XIII-1862](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21888
 
-683 straipsnis. Teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą, teisės vairuoti vidaus vandenų transporto priemones atėmimo vykdymo tvarka
+683 straipsnis. Teisės vairuoti vidaus vandenų transporto priemones atėmimo vykdymo tvarka
 
-1. Teisės skraidyti orlaivio įgulos nariu, teisės atlikti orlaivių techninę priežiūrą atėmimas vykdomas paimant licenciją.
+1. Teisės vairuoti vidaus vandenų transporto priemones atėmimas vykdomas paimant vidaus vandenų transporto specialisto laipsnio diplomą arba kvalifikacijos liudijimą, arba laivavedžio pažymėjimą.
 
-2. Teisės vairuoti vidaus vandenų transporto priemones atėmimas vykdomas paimant vidaus vandenų transporto specialisto laipsnio diplomą arba kvalifikacijos liudijimą, arba laivavedžio pažymėjimą.
-
-3. Teisę skraidyti orlaivio įgulos nariu, teisę atlikti orlaivių techninę priežiūrą suteikiančių licencijų galiojimo sustabdymo, vidaus vandenų transporto specialisto laipsnio diplomų, kvalifikacijos liudijimų, laivavedžio pažymėjimų paėmimo ir grąžinimo tvarką nustato Lietuvos Respublikos susisiekimo ministras.
+2. Vidaus vandenų transporto specialisto laipsnio diplomų, kvalifikacijos liudijimų, laivavedžio pažymėjimų paėmimo ir grąžinimo tvarką nustato Lietuvos Respublikos susisiekimo ministras.
 
 Straipsnio pakeitimai:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 684 straipsnis. Teisės medžioti atėmimo vykdymo tvarka
 
@@ -10900,6 +10916,10 @@ Punkto numeracijos pakeitimas:
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 
+681. 2011 m. lapkričio 3 d. Komisijos reglamentas (ES) Nr. 1178/2011, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su civilinės aviacijos orlaivių įgula susiję techniniai reikalavimai ir administracinės procedūros (OL 2011 L 311, p. 1), su paskutiniais pakeitimais, padarytais 2018 m. liepos 27 d. Komisijos reglamentu (ES) 2018/1065 (OL 2018 L 192, p. 31).
+Papildyta punktu:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
+
 69. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/93/ES dėl kovos su seksualine prievarta prieš vaikus, jų seksualiniu išnaudojimu ir vaikų pornografija, kuria pakeičiamas Tarybos pamatinis sprendimas 2004/68/TVR (OL 2011 L 335, p. 1).
 Punkto numeracijos pakeitimas:
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
@@ -10939,6 +10959,10 @@ Punkto numeracijos pakeitimas:
 Punkto numeracijos pakeitimas:
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
+
+761. 2012 m. spalio 5 d. Komisijos reglamentas (ES) Nr. 965/2012, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su orlaivių naudojimu skrydžiams susiję techniniai reikalavimai ir administracinės procedūros (OL 2012 L 296, p. 1), su paskutiniais pakeitimais, padarytais 2018 m. liepos 23 d. Komisijos reglamentu (ES) 2018/1042 (OL 2018 L 188, p. 3).
+Papildyta punktu:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 77. 2013 m. sausio 15 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 98/2013 dėl prekybos sprogstamųjų medžiagų pirmtakais ir jų naudojimo (OL 2013 L 39, p. 1).
 Punkto numeracijos pakeitimas:
@@ -11039,6 +11063,14 @@ Punkto numeracijos pakeitimas:
 [Nr. XIII-1122](../pakeitimai/2018/XIII-1122.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07476
 [Nr. XIII-1137](../pakeitimai/2018/XIII-694.md), 2018-05-08, paskelbta TAR 2018-05-14, i. k. 2018-07752
 
+931. 2014 m. lapkričio 26 d. Komisijos reglamentas (ES) Nr. 1321/2014 dėl orlaivių nepertraukiamojo tinkamumo skraidyti ir aviacijos produktų, dalių bei prietaisų tinkamumo naudoti ir šias užduotis atliekančių organizacijų bei darbuotojų patvirtinimo (OL 2014 L 362, p. 1) su paskutiniais pakeitimais, padarytais 2018 m. rugpjūčio 14 d. Komisijos reglamentu (ES) 2018/1142 (OL 2018 L 207, p. 2).
+Papildyta punktu:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
+
+932. 2015 m. vasario 20 d. Komisijos reglamentas (ES) 2015/340, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su skrydžių vadovų licencijomis ir pažymėjimais susiję techniniai reikalavimai ir administracinės procedūros, iš dalies keičiamas Komisijos įgyvendinimo reglamentas (ES) Nr. 923/2012 ir panaikinamas Komisijos reglamentas (ES) Nr. 805/2011 (OL 2015 L 63, p. 1).
+Papildyta punktu:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
+
 94. 2015 m. balandžio 20 d. Tarybos direktyva (ES) 2015/652, kuria nustatomi skaičiavimo metodai ir atskaitomybės reikalavimai pagal Europos Parlamento ir Tarybos direktyvą 98/70/EB dėl benzino ir dyzelinių degalų (dyzelino) kokybės (OL 2015 L 107, p. 26).
 Papildyta punktu:
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
@@ -11102,6 +11134,10 @@ Papildyta punktu:
 1021. 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentas (ES) 2018/858 dėl motorinių transporto priemonių ir jų priekabų bei tokioms transporto priemonėms skirtų sistemų, komponentų ir atskirų techninių mazgų patvirtinimo ir rinkos priežiūros, kuriuo iš dalies keičiami reglamentai (EB) Nr. 715/2007 ir (EB) Nr. 595/2009 bei panaikinama Direktyva 2007/46/EB (OL 2018 L 151, p. 1).
 Papildyta punktu:
 [Nr. XIII-2390](../pakeitimai/2019/XIII-2390.md), 2019-07-23, paskelbta TAR 2019-08-02, i. k. 2019-12805
+
+103. 2018 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentas (ES) 2018/1139 dėl bendrųjų civilinės aviacijos taisyklių ir kuriuo įsteigiama Europos Sąjungos aviacijos saugos agentūra, iš dalies keičiami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 2111/2005, (EB) Nr. 1008/2008, (ES) Nr. 996/2010, (ES) Nr. 376/2014 ir direktyvos 2014/30/ES ir 2014/53/ES bei panaikinami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 552/2004 ir (EB) Nr. 216/2008 bei Tarybos reglamentas (EEB) Nr. 3922/91 (OL 2018 L 212, p. 1).
+Papildyta punktu:
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
 
 Priedo pakeitimai:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
@@ -11572,3 +11608,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 533 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2665](../pakeitimai/2019/XIII-2027--2020-01-01.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20856
 Lietuvos Respublikos administracinių nusižengimų kodekso 12, 29, 40, 72, 226, 417, 431, 573, 575, 589, 592, 603, 608, 613, 620, 621, 629, 640, 642, 644, 651 ir 653 straipsnių pakeitimo įstatymas
+
+94.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2374](../pakeitimai/2019/XIII-2374.md), 2019-07-16, paskelbta TAR 2019-08-02, i. k. 2019-12798
+Lietuvos Respublikos administracinių nusižengimų kodekso 28, 393, 595, 602, 681, 683 straipsnių ir priedo pakeitimo įstatymas
