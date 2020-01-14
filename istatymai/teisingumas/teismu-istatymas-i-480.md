@@ -683,8 +683,10 @@ Straipsnio pakeitimai:
 
 2. Draudžiama įeiti į teisėjo gyvenamąsias ar tarnybines patalpas, daryti ten arba teisėjo asmeniniame ar tarnybiniame automobilyje, arba kitoje asmeninėje susisiekimo priemonėje apžiūrą, kratą ar poėmį, taip pat atlikti teisėjo asmens apžiūrą ar kratą, jam priklausančių daiktų ir dokumentų apžiūrą ar poėmį, išskyrus įstatymų nustatytus atvejus.
 TAR pastaba. Nuo 2019-12-30 iki bus paskelbtas Konstitucinio Teismo nutarimas šioje byloje sustabdomas Lietuvos Respublikos teismų įstatymo 47 straipsnio 2 dalies (2013 m. gruodžio 23 d. redakcija; TAR, 2014-01-07, Nr. 63, identifikacinis kodas 2014-00063) galiojimas.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos teismų įstatymo 47 straipsnio (2013 m. gruodžio 23 d. redakcija; TAR, 2014-01-07, Nr. 63) 2 dalis prieštarauja Lietuvos Respublikos Konstitucijos 109 straipsnio 2 daliai, 114 straipsnio 2 daliai, konstituciniam teisinės valstybės principui.
 Straipsnio dalies pakeitimai:
 Nr. 2B-56P, 2019-12-30, paskelbta TAR 2019-12-30, i. k. 2019-21605
+[Nr. KT41-N4/2020](../../pakeitimai/2020/XIII-2775.md), 2020-03-09, paskelbta TAR 2020-03-09, i. k. 2020-05178
 
 3. Įstatymų nustatytais pagrindais ir tvarka pradėti naudoti prieš teisėją kriminalinės žvalgybos informacijos rinkimo būdus ir priemones galima tik kriminalinės žvalgybos pagrindinės institucijos vadovo ar jo įgaliotų pareigūnų sprendimu, sutikus generaliniam prokurorui ar jo įgaliotam Generalinės prokuratūros ar apygardos prokuratūros prokurorui, kontroliuojančiam kriminalinės žvalgybos veiksmų teisėtumą ir koordinuojančiam jų vykdymą. Neatidėliotinais atvejais įstatymų nustatytais pagrindais ir tvarka pradėti naudoti prieš teisėją kriminalinės žvalgybos informacijos rinkimo būdus ir priemones, kuriems pagal jų naudojimo pobūdį ir (ar) trukmę nereikalinga prokuroro ar teismo sankcija, galima kriminalinės žvalgybos pagrindinės institucijos vadovo ar jo įgaliotų pareigūnų sprendimu. Priėmus šį sprendimą, per vieną darbo dieną turi būti gautas generalinio prokuroro ar jo įgalioto Generalinės prokuratūros ar apygardos prokuratūros prokuroro, kontroliuojančio kriminalinės žvalgybos veiksmų teisėtumą ir koordinuojančio jų vykdymą, sutikimas. Jeigu šis sutikimas negaunamas, kriminalinės žvalgybos informacijos rinkimo būdų ir priemonių naudojimas prieš teisėją nutraukiamas, o jų metu gauta informacija nedelsiant sunaikinama.
 
@@ -2871,3 +2873,13 @@ Dėl Lietuvos Respublikos teismų įstatymo 47 straipsnio 2 dalies (2013 m. gruo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
 Lietuvos Respublikos teismų įstatymo Nr. I-480 7, 36, 39, 45, 48, 53-1, 53-2, 54, 55-1, 57, 61, 63, 69-1, 76, 78, 84, 85, 88, 91-2, 91-3, 91-4, 91-5, 93, 94, 98, 101, 102, 106, 119, 121, 122, 124, 128, 130 straipsnių pakeitimo, Įstatymo papildymo 44-1 straipsniu ir nauja VII dalimi ir 95 straipsnio pripažinimo netekusiu galios įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
+Lietuvos Respublikos teismų įstatymo Nr. I-480 68, 69-1, 73, 79, 79-1 straipsnių pakeitimo ir Įstatymo papildymo 79-1 straipsniu įstatymas
+
+18.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT41-N4/2020](../../pakeitimai/2020/XIII-2775.md), 2020-03-09, paskelbta TAR 2020-03-09, i. k. 2020-05178
+Dėl Lietuvos Respublikos teismų įstatymo 47 straipsnio (2013 m. gruodžio 23 d. redakcija) 2 dalies, Lietuvos Respublikos Konstitucinio Teismo įstatymo 8 straipsnio (2008 m. lapkričio 11 d. redakcija) 4 dalies atitikties Lietuvos Respublikos Konstitucijai
