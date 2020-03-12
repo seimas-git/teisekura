@@ -1212,7 +1212,7 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS TARNAUTOJŲ PAREIGYBIŲ PAREIGINIŲ ALGŲ KOEFIC
  7,4–13,5
 
  8.
- vyriausiasis specialistas, specialiojo atašė pavaduotojas, vyresnysis valstybinis auditorius, prokuroro padėjėjas, teisėjo padėjėjas, teismo konsultantas, padėjėjas (Seimo kanceliarijoje), vyresnysis specialistas (Seimo kanceliarijoje)
+ vyriausiasis specialistas, specialiojo atašė pavaduotojas, Seimo nuolatinio atstovo Europos Sąjungoje pavaduotojas, vyresnysis valstybinis  auditorius, prokuroro padėjėjas, teisėjo padėjėjas, teismo konsultantas, padėjėjas (Seimo  kanceliarijoje), vyresnysis specialistas (Seimo kanceliarijoje)
  savivaldybės tarybos sekretorius, mero patarėjas,  Respublikos Prezidento referentas, Seimo Pirmininko padėjėjas, Ministro Pirmininko padėjėjas, Seimo frakcijos referentas
  7,7–13,5
  7,1–13
@@ -1236,6 +1236,7 @@ Priedo pakeitimai:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
 [Nr. XIII-1805](../../pakeitimai/2018/XIII-1370.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21813
 [Nr. XIII-2609](../../pakeitimai/2019/XIII-2609.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20565
+[Nr. XIII-2809](../../pakeitimai/2020/XIII-2809.md), 2020-03-12, paskelbta TAR 2020-03-17, i. k. 2020-05602
 
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
@@ -2137,4 +2138,9 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5 straipsnio pa
 26.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2609](../../pakeitimai/2019/XIII-2609.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20565
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2809](../../pakeitimai/2020/XIII-2809.md), 2020-03-12, paskelbta TAR 2020-03-17, i. k. 2020-05602
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeitimo įstatymas
