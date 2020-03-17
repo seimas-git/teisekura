@@ -225,9 +225,13 @@ Straipsnio punkto numeracijos pakeitimas:
 
 4) Lietuvos Respublikos juridinio asmens ar Lietuvos Respublikoje įsteigto Europos ekonominės erdvės valstybės narės įmonės filialo imamų paskolų, kai tokios paskolos imamos refinansuoti perskolinamą paskolą arba valstybės garantuojamą paskolą;
 
-5) paskolų, naudojamų Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nurodytų nacionaliniam saugumui užtikrinti svarbių įmonių apyvartinėms lėšoms papildyti, kai šios lėšos naudojamos strateginiams Lietuvos Respublikos tikslams pasiekti.
+5) paskolų, naudojamų Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nurodytų nacionaliniam saugumui užtikrinti svarbių įmonių apyvartinėms lėšoms papildyti, kai šios lėšos naudojamos strateginiams Lietuvos Respublikos tikslams pasiekti;
 Papildyta straipsnio punktu:
 [Nr. XIII-1787](../../pakeitimai/2018/XIII-1787.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21240
+
+6) paskolų, naudojamų ekstremaliųjų situacijų paveiktos ekonomikos skatinimo tikslams įgyvendinti ir likvidumui didinti.
+Papildyta straipsnio punktu:
+[Nr. XIII-2820](../../pakeitimai/2020/XIII-2820.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05701
 
 3. Vyriausybė valstybės vardu gali teikti valstybės garantiją tarptautinei finansų institucijai pagal Europos Sąjungos teisės aktus, Europos Sąjungos institucijų ar organizacijų sprendimus ir (arba) su tuo susijusias sutartis ar susitarimus, Lietuvos Respublikos tarptautines sutartis ar šių sutarčių pagrindu su tarptautine finansų institucija pasirašytus susitarimus.
 Straipsnio dalies pakeitimai:
@@ -525,3 +529,8 @@ Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2, 4 ir 8 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2130](../../pakeitimai/2019/XIII-2087.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08708
 Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2, 3, 5 straipsnių pakeitimo ir 7 straipsnio pripažinimo netekusiu galios įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2820](../../pakeitimai/2020/XIII-2820.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05701
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 4 straipsnio pakeitimo įstatymas
