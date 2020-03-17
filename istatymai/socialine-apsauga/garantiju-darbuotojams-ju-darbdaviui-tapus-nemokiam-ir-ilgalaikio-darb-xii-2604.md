@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: TAR 2016-09-19, i. k. 2016-23708
 
-TAR pastaba. Įstatymas Nr. XIII-2227 taikomas, kai darbdavio bankroto byla iškelta arba bankroto procesas pradėtas ne teismo tvarka ar teismo nutartis atsisakyti iškelti nemokiam juridiniam asmeniui bankroto bylą ir siūlyti inicijuoti jo likvidavimą Juridinių asmenų registro tvarkytojo iniciatyva priimta po 2020 m. sausio 1 d.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-2227](../../pakeitimai/2019/XIII-2227.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10341
-Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo Nr. XII-2604 2, 3, 5, 6, 7, 8, 10 ir 19 straipsnių pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS
 GARANTIJŲ DARBUOTOJAMS JŲ DARBDAVIUI TAPUS NEMOKIAM IR ILGALAIKIO DARBO IŠMOKŲ
 ĮSTATYMAS
@@ -17,7 +12,9 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Šio įstatymo paskirtis – šio įstatymo nustatyta tvarka užtikrinti minimalų darbuotojų apsaugos lygį jų darbdaviui tapus nemokiam, taip pat nustatyti ilgą nepertraukiamo darbo stažą turinčių darbuotojų papildomas finansines garantijas juos atleidus.
+1. Šio įstatymo paskirtis – šio įstatymo nustatyta tvarka užtikrinti minimalų darbuotojų apsaugos lygį jų darbdaviui tapus nemokiam, nustatyti ilgą nepertraukiamo darbo stažą turinčių darbuotojų papildomas finansines garantijas juos atleidus, taip pat nustatyti išmokų Lietuvos Respublikos Vyriausybei paskelbus ekstremaliąją situaciją ar karantiną kompensavimo galimybes.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
 
 2. Šiuo įstatymu įgyvendinami Europos Sąjungos teisės aktai, nurodyti šio įstatymo priede.
 
@@ -40,7 +37,9 @@ Straipsnio dalies pakeitimai:
 7. Taryba – Garantinio fondo ir Ilgalaikio darbo išmokų fondo priežiūros organas, sudarytas iš darbdavių organizacijų, profesinių sąjungų organizacijų ir Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) atstovų.
 
 II SKYRIUS
-GARANTIJOS DARBUOTOJAMS JŲ DARBDAVIUI TAPUS NEMOKIAM
+GARANTIJOS DARBUOTOJAMS JŲ DARBDAVIUI TAPUS NEMOKIAM AR VYRIAUSYBĖS PASKELBTOS EKSTREMALIOSIOS SITUACIJOS AR KARANTINO ATVEJU
+Pakeistas skyriaus pavadinimas:
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
 
 3 straipsnis. Asmenys, kuriems užtikrinamos garantijos jų darbdaviui tapus nemokiam
 
@@ -65,6 +64,19 @@ GARANTIJOS DARBUOTOJAMS JŲ DARBDAVIUI TAPUS NEMOKIAM
 Straipsnio pakeitimai:
 [Nr. XIII-2227](../../pakeitimai/2019/XIII-2227.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10341
 
+31 straipsnis. Išmokų kompensavimas Vyriausybei paskelbus ekstremaliąją situaciją ar karantiną
+
+1. Iš Garantinio fondo lėšų kompensuojamos šios Lietuvos Respublikos užimtumo įstatyme numatytos išmokos:
+
+1) išmokos savarankiškai dirbantiems asmenims;
+
+2) subsidija darbo užmokesčiui, Lietuvos Respublikos Vyriausybei paskelbus ekstremaliąją situaciją ar karantiną.
+
+2. Administratorius pagal Užimtumo tarnybos pateiktas paraiškas iš Garantinio fondo lėšų perveda Užimtumo tarnybai šio straipsnio 1 dalyje numatytoms išmokoms pervesti reikalingų išlaidų sumą.
+
+Papildyta straipsniu:
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
+
 4 straipsnis. Garantinio fondo samprata ir paskirtis
 
 1. Garantinis fondas yra valstybės išteklių fondas, skirtas užtikrinti garantijas darbuotojams jų darbdaviui tapus nemokiam.
@@ -87,9 +99,17 @@ Straipsnio pakeitimai:
 
 4) fizinių ir juridinių asmenų, kitų organizacijų ir jų padalinių savanoriškos įmokos;
 
-5) pajamos už investuotas laikinai laisvas Garantinio fondo lėšas;
+5) iš valstybės biudžeto ar Europos Sąjungos struktūrinių ir kitų fondų pervedamos lėšos, skirtos darbo užmokesčiui už prastovą ir išmokoms savarankiškai dirbantiems asmenims mokėti;
+Papildyta straipsnio punktu:
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
 
-6) kitos teisėtai gautos lėšos.
+6) pajamos už investuotas laikinai laisvas Garantinio fondo lėšas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
+
+7) kitos teisėtai gautos lėšos.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
 
 2. Garantinio fondo lėšos kaupiamos ir saugomos Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos (toliau – Fondo valdyba) sąskaitoje, o laikinai laisvos Garantinio fondo lėšos – Lietuvos Respublikos valstybės iždo (toliau – valstybės iždas) bendrojoje sąskaitoje.
 Straipsnio dalies pakeitimai:
@@ -123,7 +143,11 @@ Garantinio fondo lėšos naudojamos:
 
 3) kredito pervedimams dėl išmokų iš Garantinio fondo pervedimo į darbuotojų asmenines sąskaitas Lietuvos Respublikoje ar kitose valstybėse narėse įregistruotose kredito įstaigose (jų filialuose) apmokėti pagal šių kredito įstaigų (jų filialų) įkainius. Jeigu išmokos iš Garantinio fondo pervedamos į darbuotojų asmenines sąskaitas kitose negu Lietuvos Respublikoje ar kitose valstybėse narėse įregistruotose kredito įstaigose (jų filialuose), su šių išmokų pervedimu susijusios išlaidos atlyginamos iš jų gavėjui skirtų išmokų iš Garantinio fondo. Jeigu kredito pervedimui apmokėti naudojamos Garantinio fondo lėšos, kai išmokos iš Garantinio fondo pervedamos į darbuotojų asmenines sąskaitas kitose negu Lietuvos Respublikoje ar kitose valstybėse narėse įsteigtose kredito įstaigose (jų filialuose), viršija darbuotojui skirtų išmokų iš Garantinio fondo sumą, išmokos iš Garantinio fondo šiam darbuotojui nepervedamos;
 
-4) Garantinio fondo administravimo išlaidoms apmokėti Garantinio fondo nuostatuose nustatyta tvarka ir laikinai laisvų Garantinio fondo lėšų investavimo išlaidoms apmokėti finansų ministro nustatyta tvarka.
+4) Garantinio fondo administravimo išlaidoms apmokėti Garantinio fondo nuostatuose nustatyta tvarka ir laikinai laisvų Garantinio fondo lėšų investavimo išlaidoms apmokėti finansų ministro nustatyta tvarka;
+
+5) šio įstatymo 31 straipsnyje numatytoms išmokoms kompensuoti.
+Papildyta straipsnio punktu:
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
 
 Straipsnio pakeitimai:
 [Nr. XIII-2227](../../pakeitimai/2019/XIII-2227.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10341
@@ -451,3 +475,8 @@ Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir il
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2227](../../pakeitimai/2019/XIII-2227.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10341
 Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo Nr. XII-2604 2, 3, 5, 6, 7, 8, 10 ir 19 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2823](../../pakeitimai/2020/XIII-2823.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05704
+Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo Nr. XII-2604 1, 5, 6 straipsnių, II skyriaus pavadinimo pakeitimo ir Įstatymo papildymo 3-1 straipsniu įstatymas
