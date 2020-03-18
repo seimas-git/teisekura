@@ -1381,7 +1381,9 @@ Straipsnio dalies pakeitimai:
 
 7. Jeigu mokesčių mokėtojas nesilaiko mokestinės paskolos sutarties sąlygų, ji nutraukiama. Šiuo atveju už mokestinę paskolą sumokėta palūkanų suma perskaičiuojama atsižvelgiant į faktiškai pasinaudotą mokestinės paskolos sumą, o nuo likusių nesumokėtų sumų nepertraukiamai šio Įstatymo 96–98 straipsnių nustatyta tvarka skaičiuojami delspinigiai. Mokestinės paskolos sutartis taip pat nutraukiama, jei mokesčių mokėtojui iškeliama bankroto byla.
 
-8. Šio straipsnio nuostatos netaikomos gyventojų pajamų mokestį išskaičiuojančiam asmeniui, išskyrus atvejus, kai prašoma atidėti mokesčio apskaičiavimo ir sumokėjimo patikrinimo metu papildomai apskaičiuoto gyventojų pajamų mokesčio bei su juo susijusių sumų sumokėjimo terminą.
+8. Neteko galios nuo 2020-03-19.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2812](../../pakeitimai/2020/XIII-2812.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05693
 
 9. Neteko galios nuo 2017-01-01
 Straipsnio dalies naikinimas:
@@ -3019,3 +3021,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 33 ir 36 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2353](../../pakeitimai/2019/XIII-2353.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12443
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 2, 38, 68, 87, 100, 132, 139, 140 straipsnių pakeitimo ir Įstatymo papildymo 40-1 straipsniu įstatymo Nr. XIII-1329 4 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2812](../../pakeitimai/2020/XIII-2812.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05693
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 88 straipsnio pakeitimo įstatymas
