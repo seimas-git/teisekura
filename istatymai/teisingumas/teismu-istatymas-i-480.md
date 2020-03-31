@@ -1115,12 +1115,14 @@ Straipsnio pakeitimai:
 
 68 straipsnis. Reikalavimai asmeniui, siekiančiam tapti Aukščiausiojo Teismo teisėju
 
-Aukščiausiojo Teismo teisėju gali būti skiriamas teisėjas arba teisės krypties socialinių mokslų daktaras, turintis ne mažesnį kaip dešimties metų teisėjo arba (ir) teisinio pedagoginio darbo stažą, pateikęs sveikatos pažymėjimą. Jeigu asmuo vienu metu dirbo teisėju ir teisinį pedagoginį darbą, skaičiuojant šiame straipsnyje nurodytą darbo stažą tokiu laikotarpiu įgytas teisėjo darbo stažas ir teisinio pedagoginio darbo stažas nėra sumuojami.
+Aukščiausiojo Teismo teisėju gali būti skiriamas teisėjų karjeros siekiančių asmenų registre įrašytas teisėjas arba teisės krypties socialinių mokslų daktaras, turintis ne mažesnį kaip dešimties metų teisėjo arba (ir) teisinio pedagoginio darbo stažą, pateikęs sveikatos pažymėjimą. Jeigu asmuo vienu metu dirbo teisėju ir teisinį pedagoginį darbą, skaičiuojant šiame straipsnyje nurodytą darbo stažą tokiu laikotarpiu įgytas teisėjo darbo stažas ir teisinio pedagoginio darbo stažas nėra sumuojami.
 
 Straipsnio pakeitimai:
 [Nr. IX-2240](../../pakeitimai/2004/IX-2240.md), 2004-05-18, Žin., 2004, Nr. 84-3042 (2004-05-25)
 [Nr. X-635](../../pakeitimai/2006/X-635.md), 2006-06-01, Žin., 2006, Nr. 68-2493 (2006-06-17)
 [Nr. XII-543](../../pakeitimai/2013/XII-543.md), 2013-10-08, Žin., 2013, Nr. 109-5363 (2013-10-17)
+Straipsnio pakeitimai:
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
 
 69 straipsnis. Teisinio pedagoginio darbo stažo pripažinimas
 
@@ -1133,7 +1135,9 @@ Straipsnio pakeitimai:
 
 1. Teisėjų karjeros siekiančių asmenų atranka į laisvas teisėjų vietas vyksta pagal Teisėjų karjeros siekiančių asmenų atrankos nuostatus, kuriuos tvirtina Teisėjų taryba. Atrenkant teisėjų karjeros siekiančius asmenis, įvertinami kiekvieno pretendento darbo teisėju kokybė, dalykinės ir asmeninės savybės, organizaciniai gebėjimai bei pirmenybę suteikiantys privalumai. Teisėjų karjeros siekiančių asmenų vertinimo kriterijus nustato Teisėjų taryba.
 
-2. Kai teisės krypties socialinių mokslų daktarai ir habilituoti daktarai, prokurorai, advokatai siekia tapti apygardos administracinio teismo, apygardos teismo, Vyriausiojo administracinio teismo ir Apeliacinio teismo teisėjais, įvertinamos tik jų asmeninės savybės ir bendrieji gebėjimai.
+2. Kai teisės krypties socialinių mokslų daktarai ir habilituoti daktarai, prokurorai, advokatai siekia tapti apygardos administracinio teismo, apygardos teismo, Vyriausiojo administracinio teismo, Apeliacinio teismo ir Aukščiausiojo Teismo teisėjais, įvertinamos tik jų asmeninės savybės ir bendrieji gebėjimai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
 
 3. Teisėjų karjeros siekiančius asmenis atrenka šio Įstatymo 551 straipsnio 1 dalyje nurodyta Atrankos komisija. Teisėjų karjeros siekiančių asmenų atrankai taikomi šio Įstatymo 551 straipsnio reikalavimai.
 
@@ -1187,13 +1191,14 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 73 straipsnis. Aukščiausiojo Teismo teisėjo skyrimas
 
-1. Aukščiausiojo Teismo teisėją skiria Seimas Respublikos Prezidento teikimu.
+1. Aukščiausiojo Teismo teisėją iš įrašytų teisėjų karjeros siekiančių asmenų registre asmenų skiria Seimas Respublikos Prezidento teikimu.
 
-2. Kandidatūras į Aukščiausiojo Teismo teisėjus Respublikos Prezidentui parenka ir pasiūlo Aukščiausiojo Teismo pirmininkas. Šis siūlymas Respublikos Prezidento nesaisto.
+2. Dėl Aukščiausiojo Teismo teisėjo skyrimo Respublikos Prezidentui pataria Teisėjų taryba.
+
+3. Kandidatūros į Aukščiausiojo Teismo teisėjus svarstomos Teisėjų taryboje šio Įstatymo 56 straipsnio 3, 4, 5 ir 6 dalyse nustatyta tvarka.
 
 Straipsnio pakeitimai:
-Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
-2006-05-09, Žin., 2006, Nr. 51-1894 (2006-05-11)
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
 
 VIII SKYRIUS
 TEISMŲ PIRMININKAI, PIRMININKŲ PAVADUOTOJAI,
@@ -1276,15 +1281,34 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 2. Aukščiausiojo Teismo skyriaus pirmininką iš paskirtų šio teismo teisėjų skiria Seimas Respublikos Prezidento teikimu.
 
-3. Aukščiausiojo Teismo pirmininkas, skyriaus pirmininkas skiriamas penkeriems metams.
+3. Dėl Aukščiausiojo Teismo pirmininko, skyriaus pirmininko skyrimo Respublikos Prezidentui pataria Teisėjų taryba.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
 
-4. Kandidatūros į Aukščiausiojo Teismo pirmininko ir skyriaus pirmininko pareigas svarstomos Teisėjų taryboje šio Įstatymo 56 straipsnio 3, 4, 5 ir 6 dalyse nustatyta tvarka.
+4. Aukščiausiojo Teismo pirmininkas, skyriaus pirmininkas skiriamas penkeriems metams.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
+
+5. Neteko galios 2020-04-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
 
 Straipsnio pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2006-05-09, Žin., 2006, Nr. 51-1894 (2006-05-11)
 [Nr. X-1099](../../pakeitimai/2007/X-1099.md), 2007-04-19, Žin., 2007, Nr. 46-1724 (2007-04-26)
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
+
+791 straipsnis. Aukščiausiojo Teismo pirmininko, skyriaus pirmininko skyrimo tvarka
+
+1. Kandidatūras į laisvas arba atsilaisvinsiančias Aukščiausiojo Teismo pirmininko, skyriaus pirmininko vietas atrenka šio Įstatymo 551 straipsnio 1 dalyje nurodyta Atrankos komisija pagal Teisėjų tarybos patvirtintus Teisėjų karjeros siekiančių asmenų atrankos nuostatus ir Teisėjų karjeros siekiančių asmenų vertinimo kriterijus.
+1 dalies redakcija nuo 2021-01-01:
+1. Kandidatūras į laisvas arba atsilaisvinsiančias Aukščiausiojo Teismo pirmininko, skyriaus pirmininko vietas atrenka Atrankos komisija pagal Teisėjų karjeros siekiančių asmenų vertinimo kriterijus šio Įstatymo 551 straipsnyje nustatyta tvarka. Kandidatų asmeninės būdo ir pažintinės savybės vertinamos šio Įstatymo 551 straipsnio 8 dalyje nustatyta tvarka.
+
+2. Kandidatūros į Aukščiausiojo Teismo pirmininko ir skyriaus pirmininko pareigas svarstomos Teisėjų taryboje šio Įstatymo 56 straipsnio 3, 4, 5 ir 6 dalyse nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
 
 80 straipsnis. Teismo pirmininko, pirmininko pavaduotojo, skyriaus pirmininko
 statusas
