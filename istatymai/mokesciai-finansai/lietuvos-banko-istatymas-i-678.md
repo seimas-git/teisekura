@@ -116,7 +116,9 @@ Straipsnio punkto pakeitimai:
 
 4) renka Lietuvos banko funkcijoms, nesusijusioms su Europos centrinių bankų sistemos veikla, vykdyti reikalingą statistinę informaciją iš valstybės ir savivaldybių institucijų ir ūkio subjektų, nustato jos rinkimo, sudarymo ir platinimo tvarką, taip pat sudaro Lietuvos Respublikos mokėjimų ir tarptautinių investicijų balansus ir finansines sąskaitas;
 
-5) savo nustatyta tvarka, sąlygomis ir terminais gali duoti paskolas, užtikrintas įkeičiamu Lietuvos bankui pakankamu turtu, Lietuvos Respublikoje įregistruotoms kredito įstaigoms, jei tai neprieštarauja reikalavimams, atsirandantiems dėl Lietuvos banko dalyvavimo Europos centrinių bankų sistemoje, ypač reikalavimams, atsirandantiems dėl viešosios teisės subjektų vardu atliekamų operacijų;
+5) savo nustatyta tvarka, sąlygomis ir terminais gali duoti paskolas, užtikrintas įkeičiamu Lietuvos bankui pakankamu turtu, Lietuvos Respublikoje įregistruotoms kredito ir kitoms finansų įstaigoms, draudimo ar perdraudimo veikla užsiimančioms įmonėms, jei tai neprieštarauja reikalavimams, atsirandantiems dėl Lietuvos banko dalyvavimo Europos centrinių bankų sistemoje, ypač reikalavimams, atsirandantiems dėl viešosios teisės subjektų vardu atliekamų operacijų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2836](../../pakeitimai/2020/XIII-2836.md), 2020-03-31, paskelbta TAR 2020-04-03, i. k. 2020-06995
 
 6) išleidžia monetas, laikydamasis Sutarties dėl Europos Sąjungos veikimo reikalavimų, ir vykdo kitą su tuo susijusią veiklą;
 
@@ -1884,3 +1886,8 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42 straipsnio ir 3 pried
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2585](../../pakeitimai/2019/XIII-2517.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20553
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 43 straipsnio ir 3 priedo pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2836](../../pakeitimai/2020/XIII-2836.md), 2020-03-31, paskelbta TAR 2020-04-03, i. k. 2020-06995
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 8 straipsnio pakeitimo įstatymas
