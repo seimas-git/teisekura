@@ -623,9 +623,10 @@ Skirsnio pavadinimas keistas:
 
 42 straipsnis. Lietuvos banko tikslas, funkcijos, teisės ir pareigos atliekant finansų rinkos priežiūrą
 
-1. Prižiūrimi finansų rinkos dalyviai yra: bankai, užsienio valstybių bankų filialai, įsteigti Lietuvos Respublikoje, centrinės kredito unijos, kredito unijos, draudimo įmonės, perdraudimo įmonės, užsienio valstybių draudimo ir perdraudimo įmonių filialai, įsteigti Lietuvos Respublikoje, draudimo brokerių įmonės ir užsienio valstybių draudimo ir perdraudimo tarpininkų filialai, įsteigti Lietuvos Respublikoje, elektroninių pinigų įstaigos, elektroninių pinigų įstaigų tarpininkai ir užsienio valstybių elektroninių pinigų įstaigų filialai, įsteigti Lietuvos Respublikoje, finansų maklerio įmonės, finansų maklerio įmonės priklausomi tarpininkai, finansų patarėjo įmonės, reguliuojamos rinkos operatoriai, informacijos apie sandorius paslaugų teikėjai, lyginamojo indekso administratoriai, prižiūrimi duomenų tiekėjai, valdymo įmonės, investicinės bendrovės, depozitoriumai, užsienio valstybių finansų maklerio įmonės ir valdymo įmonių filialai, įsteigti Lietuvos Respublikoje, profesinių pensijų asociacijos (toliau – pensijų asociacijos), kontroliuojančiosios investicinės bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai, vartojimo kredito davėjai, vartojimo kredito tarpininkai, kredito davėjai, tarpusavio skolinimo platformos operatoriai ir kredito tarpininkai, sutelktinio finansavimo platformų operatoriai, mokėjimo ir vertybinių popierių atsiskaitymo sistemų operatoriai, nacionalinės plėtros įstaigos ir valiutos keityklų operatoriai.
+1. Prižiūrimi finansų rinkos dalyviai yra: bankai, užsienio valstybių bankų filialai, įsteigti Lietuvos Respublikoje, centrinės kredito unijos, kredito unijos, draudimo įmonės, perdraudimo įmonės, užsienio valstybių draudimo ir perdraudimo įmonių filialai, įsteigti Lietuvos Respublikoje, draudimo brokerių įmonės ir užsienio valstybių draudimo ir perdraudimo tarpininkų filialai, įsteigti Lietuvos Respublikoje, elektroninių pinigų įstaigos, elektroninių pinigų įstaigų tarpininkai ir užsienio valstybių elektroninių pinigų įstaigų filialai, įsteigti Lietuvos Respublikoje, finansų maklerio įmonės, finansų maklerio įmonės priklausomi tarpininkai, finansų patarėjo įmonės, reguliuojamos rinkos operatoriai, informacijos apie sandorius paslaugų teikėjai, lyginamojo indekso administratoriai, prižiūrimi duomenų tiekėjai, valdymo įmonės, investicinės bendrovės, depozitoriumai, užsienio valstybių finansų maklerio įmonės ir valdymo įmonių filialai, įsteigti Lietuvos Respublikoje, pensijų asociacijos, pensijų anuitetų mokėtojas, kontroliuojančiosios investicinės bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai, vartojimo kredito davėjai, vartojimo kredito tarpininkai, kredito davėjai, tarpusavio skolinimo platformos operatoriai ir kredito tarpininkai, sutelktinio finansavimo platformų operatoriai, mokėjimo ir vertybinių popierių atsiskaitymo sistemų operatoriai, nacionalinės plėtros įstaigos ir valiutos keityklų operatoriai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1854](../../pakeitimai/2018/XIII-1854.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00019
+[Nr. XIII-2852](../../pakeitimai/2020/XIII-2852.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08966
 
 2. Lietuvos bankas, prižiūrėdamas, kaip prižiūrimi finansų rinkos dalyviai laikosi finansų rinką reglamentuojančiuose teisės aktuose nustatytų reikalavimų:
 
@@ -661,7 +662,11 @@ Straipsnio punkto pakeitimai:
 
 12) atlieka kredito davėjų, tarpusavio skolinimo platformos operatorių ir kredito tarpininkų priežiūrą ir kitas Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Lietuvos bankui priskirtas funkcijas;
 
-13) atlieka nacionalinių plėtros įstaigų priežiūrą ir kitas Lietuvos Respublikos nacionalinių plėtros įstaigų įstatymo Lietuvos bankui priskirtas funkcijas.
+13) atlieka nacionalinių plėtros įstaigų priežiūrą ir kitas Lietuvos Respublikos nacionalinių plėtros įstaigų įstatymo Lietuvos bankui priskirtas funkcijas;
+
+14) atlieka pensijų anuitetų mokėtojo vykdomos pensijų anuitetų mokėjimo veiklos priežiūrą ir kitas Lietuvos Respublikos pensijų kaupimo įstatyme Lietuvos bankui priskirtas funkcijas.
+Papildyta straipsnio punktu:
+[Nr. XIII-2852](../../pakeitimai/2020/XIII-2852.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08966
 
 3. Lietuvos bankas finansų rinkos priežiūrą atlieka tiek, kiek pagal Reglamento (ES) Nr. 1024/2013 nuostatas tai nepavesta Europos Centriniam Bankui.
 
@@ -1065,10 +1070,11 @@ ne teisme tvarka
 
 47 straipsnis. Vartotojų ir finansų rinkos dalyvių ginčų nagrinėjimas ne teismo tvarka
 
-1. Lietuvos bankas nagrinėja šio straipsnio 2 dalyje nurodytų vartotojų (toliau – vartotojai) ginčus su šio įstatymo 42 straipsnyje nurodytais finansų rinkos dalyviais ir kitais juridiniais asmenimis, kylančius iš finansinių ir (arba) papildomų investicinių paslaugų teikimo, iš draudimo paslaugų sutarties ar susijusius su ja, jeigu tokiai sutarčiai yra taikytina Lietuvos Respublikos teisė, taip pat vartotojų ginčus su kitais ūkio subjektais, kylančius dėl Lietuvos Respublikos mokėjimų įstatyme nustatytų reikalavimų laikymosi, kai ginčo nagrinėjimas Lietuvos bankui priskirtas finansų rinką reglamentuojančiuose įstatymuose. Lietuvos bankas taip pat nagrinėja vartotojų – Lietuvoje įsteigtų kolektyvinio investavimo subjektų, pensijų fondų dalyvių ginčus su šių subjektų ar fondų valdytojais, kylančius iš dalyvavimo atitinkamame subjekte ar fonde santykių, taip pat investuotojų ir emitentų, savo jėgomis vykdančių pirminę vertybinių popierių emisiją, ginčus, kylančius iš vertybinių popierių platinimo santykių. Šioje dalyje nurodytoms paslaugoms apibūdinti toliau šiame straipsnyje vartojama sąvoka „finansinės paslaugos“, o šių paslaugų teikėjams – „finansų rinkos dalyviai“.
+1. Lietuvos bankas nagrinėja šio straipsnio 2 dalyje nurodytų vartotojų (toliau – vartotojai) ginčus su šio įstatymo 42 straipsnyje nurodytais finansų rinkos dalyviais ir kitais juridiniais asmenimis, kylančius iš finansinių ir (arba) papildomų investicinių paslaugų teikimo, iš draudimo paslaugų sutarties ar susijusius su ja, jeigu tokiai sutarčiai yra taikytina Lietuvos Respublikos teisė, taip pat vartotojų ginčus su kitais ūkio subjektais, kylančius dėl Lietuvos Respublikos mokėjimų įstatyme nustatytų reikalavimų laikymosi, kai ginčo nagrinėjimas Lietuvos bankui priskirtas finansų rinką reglamentuojančiuose įstatymuose. Lietuvos bankas taip pat nagrinėja vartotojų – Lietuvoje įsteigtų kolektyvinio investavimo subjektų, pensijų fondų dalyvių ginčus su šių subjektų ar fondų valdytojais, kylančius iš dalyvavimo atitinkamame subjekte ar fonde santykių, pensijų anuitetų gavėjų ginčus su pensijų anuitetų mokėtoju, kylančius iš pensijų anuitetų mokėjimo santykių, taip pat investuotojų ir emitentų, savo jėgomis vykdančių pirminę vertybinių popierių emisiją, ginčus, kylančius iš vertybinių popierių platinimo santykių. Šioje dalyje nurodytoms paslaugoms apibūdinti toliau šiame straipsnyje vartojama sąvoka „finansinės paslaugos“, o šių paslaugų teikėjams – „finansų rinkos dalyviai“.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2562](../../pakeitimai/2016/XII-2562.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20316
 [Nr. XIII-1231](../../pakeitimai/2018/XIII-1231.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09837
+[Nr. XIII-2852](../../pakeitimai/2020/XIII-2852.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08966
 
 2. Šiame straipsnyje vartotojas yra fizinis asmuo:
 
@@ -1891,3 +1897,8 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 43 straipsnio ir 3 pried
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2836](../../pakeitimai/2020/XIII-2836.md), 2020-03-31, paskelbta TAR 2020-04-03, i. k. 2020-06995
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 8 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2852](../../pakeitimai/2020/XIII-2852.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08966
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42 ir 47 straipsnių pakeitimo įstatymas
