@@ -93,6 +93,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-2399](../../pakeitimai/2012/XI-2399.md), 2012-11-08, Žin., 2012, Nr. 135-6873 (2012-11-22), i. k. 1121010ISTA0XI-2399
 
+6. Paskelbus nepaprastąją padėtį ar valstybės lygio ekstremaliąją situaciją, ar karantiną visoje Lietuvos Respublikos teritorijoje ir dėl to nustačius ribojimus, susijusius su asmenų laisvu judėjimu ar ūkinės veiklos laisve, šio įstatymo nustatytų mokesčių sumokėjimo terminų eiga sustabdoma. Kai ribojimai atšaukiami, mokesčių sumokėjimo terminų eiga atnaujinama. Informacija apie terminų sustabdymą ir atnaujinimą skelbiama Valstybinio patentų biuro interneto svetainėje.
+TAR pastaba. 6 dalyje nustatytas mokesčių sumokėjimo terminų sustabdymas taikomas terminams, kurie nebuvo suėję iki Lietuvos Respublikos Vyriausybės 2020 m. kovo 14 d. nutarimo Nr. 207 „Dėl karantino Lietuvos Respublikos teritorijoje paskelbimo“ įsigaliojimo, ir terminams, kurie prasidėjo įsigaliojus šiam nutarimui.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2857](../../pakeitimai/2020/XIII-2857.md), 2020-04-21, paskelbta TAR 2020-04-24, i. k. 2020-08721
+
 7 straipsnis. Mokesčių grąžinimas
 
 1. Sumokėti mokesčiai arba jų dalis grąžinama:
@@ -130,7 +135,7 @@ Mokesčiai įskaitomi į valstybės biudžetą.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                   VALDAS ADAMKUS
 
 Lietuvos Respublikos
 2001 m. birželio 5 d.
@@ -511,3 +516,8 @@ Lietuvos Respublikos mokesčių už pramoninės nuosavybės objektų registravim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1680](../../pakeitimai/2018/XIII-1680.md), 2018-12-04, paskelbta TAR 2018-12-18, i. k. 2018-20699
 Lietuvos Respublikos mokesčių už pramoninės nuosavybės objektų registravimą įstatymo Nr. IX-352 6, 7 straipsnių ir 4 priedėlio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2857](../../pakeitimai/2020/XIII-2857.md), 2020-04-21, paskelbta TAR 2020-04-24, i. k. 2020-08721
+Lietuvos Respublikos mokesčių už pramoninės nuosavybės objektų registravimą įstatymo Nr. IX-352 6 straipsnio pakeitimo įstatymas
