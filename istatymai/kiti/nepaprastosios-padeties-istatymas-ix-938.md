@@ -341,7 +341,11 @@ Straipsnio punkto pakeitimai:
 
 15) esant būtinumui, laikinas įmonių, kitų juridinių asmenų darbo režimo pakeitimas, jų ūkinės veiklos pertvarkymas gelbėjimo ir atstatymo darbams atlikti. Už šiuos darbus gali būti atlyginama teisės aktų nustatyta tvarka;
 
-16) asmenų sulaikymas įstatymų nustatyta tvarka, siekiant užkirsti žmonių užkrečiamųjų ligų plitimą, šių asmenų hospitalizavimas ir izoliavimas bei gydymas. Ligonių ir asmenų, įtariamų, kad serga, turėjusių sąlytį su sergančiu asmeniu, ligos sukėlėjo nešiotoju ar sukėlėjus perduodančiais veiksniais, bei sukėlėjų nešiotojų priverstinio hospitalizavimo, izoliavimo ir gydymo ypatumus nustato įstatymai.
+16) asmenų sulaikymas įstatymų nustatyta tvarka, siekiant užkirsti žmonių užkrečiamųjų ligų plitimą, šių asmenų hospitalizavimas ir izoliavimas bei gydymas. Ligonių ir asmenų, įtariamų, kad serga, turėjusių sąlytį su sergančiu asmeniu, ligos sukėlėjo nešiotoju ar sukėlėjus perduodančiais veiksniais, bei sukėlėjų nešiotojų priverstinio hospitalizavimo, izoliavimo ir gydymo ypatumus nustato įstatymai;
+
+17) gyventojams, valstybės ir savivaldybių institucijoms ir įstaigoms, kitoms įstaigoms ir ūkio subjektams būtinų prekių ir (ar) paslaugų maksimalių didmeninių ir (ar) mažmeninių kainų bei šių prekių kitų pardavimo ar teikimo būtinų apribojimų nustatymas įstatymų nustatyta tvarka.
+Papildyta straipsnio punktu:
+[Nr. XIII-2865](../../pakeitimai/2020/XIII-2865.md), 2020-04-28, paskelbta TAR 2020-04-30, i. k. 2020-09206
 
 PENKTASIS SKIRSNIS
 TEISĖTUMO GARANTIJOS IR KONTROLĖ
@@ -452,3 +456,8 @@ Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 28 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2257](../../pakeitimai/2019/XIII-2257.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10927
 Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2, 3, 13, 14, 15, 16, 20, 21, 24 ir 31 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2865](../../pakeitimai/2020/XIII-2865.md), 2020-04-28, paskelbta TAR 2020-04-30, i. k. 2020-09206
+Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 28 straipsnio pakeitimo įstatymas
