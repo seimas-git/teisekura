@@ -27,6 +27,10 @@ Straipsnio pakeitimai:
 
 1. Asmuo – valstybės narės pilietis ar kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, arba valstybėje narėje įsteigtas juridinis asmuo ar kita organizacija arba jų padalinys.
 
+11. Bandomoji energetikos inovacijų aplinka – visuma priemonių, kurios asmenims leidžia realioje aplinkoje laikinai diegti ir išbandyti naudą visuomenei teikiančias energetikos inovacijas, ribojant tokios asmenų veiklos mastą ir taikant kitas vartotojų ir visuomenės interesų apsaugos priemones.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
+
 2. Buitinis energijos vartotojas (toliau – buitinis vartotojas) – fizinis asmuo, perkantis energiją asmeniniams, šeimos ar namų ūkio poreikiams, nesusijusiems su ūkine komercine ar profesine veikla.
 
 3. Centralizuotas suskystintų naftos dujų tiekimas – energetikos įmonių, turinčių leidimus verstis mažmenine prekyba suskystintomis naftos dujomis, veikla, tiekiant suskystintas naftos dujas buitinių vartotojų reikmėms vamzdynais iš rezervuarų ar grupinių balionų įrenginių.
@@ -36,6 +40,10 @@ Straipsnio pakeitimai:
 5. Ekstremalioji energetikos padėtis – dėl ekstremaliojo įvykio energetikos sektoriuje susidariusi padėtis, kai yra sutrikęs normalus energijos išteklių ar energijos tiekimas energetikos įmonėms ir (ar) vartotojams ir šis tiekimas trukdomas tiek, kad energetikos įmonės šių sutrikimų nespėja laiku prognozuoti ir valdyti ūkinės veiklos metodais, ir Vyriausybė, jos įgaliota valstybės institucija ir (ar) savivaldybės administracijos direktorius pagal kompetenciją turi reguliuoti energijos išteklių ar energijos tiekimą energetikos įmonėms ir (ar) vartotojams.
 
 6. Energetika – valstybės ūkio šaka, apimanti energetikos veiklą.
+
+61. Energetikos inovacijos – nauji ar iš esmės patobulinti produktai, technologijos, verslo sprendimai, paslaugos, tokių produktų ir paslaugų teikimo būdai, veiklos modeliai, kurie dėl naujų ar naujai pritaikytų technologijų arba dėl kitų priežasčių gali teigiamai veikti energetikos veiklą ir teikti naudą visuomenei.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
 7. Energetikos įmonė – asmuo, kuris verčiasi energetikos veikla.
 
@@ -216,7 +224,9 @@ ENERGETIKOS VEIKLOS VALDYMAS
 
 3) energijos išteklių ir energijos vartojimo efektyvumas;
 
-4) darni ir tvari energetikos sektoriaus plėtra;
+4) darni ir tvari energetikos sektoriaus plėtra, diegiant energetikos inovacijas, paremtas išmaniosiomis technologijomis, energetikos skaitmeninimu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
 5) neigiamo energetikos veiklos poveikio aplinkai mažinimas;
 
@@ -528,7 +538,17 @@ Straipsnio punkto pakeitimai:
 
 31) tvirtina technines užduotis;
 
-32) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
+32) nustato asmenų prašymų leisti veikti bandomojoje energetikos inovacijų aplinkoje pateikimo ir nagrinėjimo bei veiklos bandomojoje energetikos inovacijų aplinkoje vykdymo tvarką;
+Papildyta straipsnio punktu:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
+
+33) skatina energetikos inovacijas, savo leidžiamuose teisės aktuose nustatydama energetikos inovacijų kriterijus ir šioms inovacijoms plėtoti palankias taisykles, skatinimo mechanizmus energetikos įmonėms ir kitiems asmenims;
+Papildyta straipsnio punktu:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
+
+34) atlieka kitas šio ir kitų įstatymų nustatytas funkcijas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
 12. Taryba turi teisę visas arba dalį savo funkcijų, nustatytų šio straipsnio 11 dalies 21 ir 30 punktuose, pavesti vykdyti Tarybos pirmininkui.
 
@@ -643,7 +663,9 @@ Straipsnio punkto pakeitimai:
 
 11) atlieka atsinaujinančių išteklių energijos panaudojimo transporto sektoriuje įgyvendinimo stebėseną;
 
-12) atlieka, peržiūri ir (ar) atnaujina Lietuvos Respublikos teritorinės jūros, Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje tyrimus ir kitus veiksmus, kurie reikalingi Vyriausybės nutarimui dėl Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalių, kuriose tikslinga organizuoti konkursą (konkursus) atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai, ir dėl atsinaujinančius energijos išteklius naudojančių elektrinių įrengtųjų galių nustatymo priimti;
+12) neteko galios 2020-06-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
 13) kaupia ir tvarko naftos produktų ir naftos valstybės atsargas;
 
@@ -790,6 +812,39 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2174](../../pakeitimai/2019/XIII-2174.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09947
 
+181 straipsnis. Veikla bandomojoje energetikos inovacijų aplinkoje
+
+1. Bandomoji energetikos inovacijų aplinka yra skirta energetikos inovacijų diegimui Lietuvos energetikos sektoriuje palengvinti. Asmenys Tarybos nustatyta tvarka laikinai turi teisę veikti bandomojoje energetikos inovacijų aplinkoje.
+
+2. Taryba, atlikdama asmenų, veikiančių bandomojoje energetikos inovacijų aplinkoje, priežiūrą ir juos konsultuodama, siekia iš anksto įvertinti galimą energetikos inovacijų įtaką vartotojams ir energetikos sektoriui, nustatyti su energetikos inovacijų diegimu susijusius galimus energetikos veiklos reguliavimo trūkumus ir pagal savo kompetenciją tokius reguliavimo trūkumus ir galimą neigiamą energetikos inovacijų diegimo įtaką panaikina arba sumažina, jeigu energetikos inovacijų diegimas bandomojoje energetikos inovacijų aplinkoje pasiteisina. Taryba vertina, ar inovacijų diegimas bandomojoje energetikos inovacijų aplinkoje pasiteisina, vadovaudamasi Asmenų prašymų leisti veikti bandomojoje energetikos inovacijų aplinkoje pateikimo ir nagrinėjimo bei veiklos bandomojoje energetikos inovacijų aplinkoje vykdymo tvarkos aprašu.
+
+3. Tarybos sprendimu teisę veikti bandomojoje energetikos inovacijų aplinkoje turi asmenys, kai jų siekiama bandyti energetikos inovacija atitinka šiuos kriterijus:
+
+1) energetikos inovacija, jeigu būtų įgyvendinta, leistų vartotojams ir (ar) energetikos įmonėms teikti naudingesnes ir (ar) patogesnes paslaugas;
+
+2) energetikos inovacijos bandymas realioje aplinkoje objektyviai yra reikalingas ir gali prisidėti prie to, kad energetikos inovacija būtų įgyvendinta;
+
+3) energetikos inovacija turėtų pritaikymo ir diegimo galimybes Lietuvos Respublikoje;
+
+4) Tarybos nustatytus kitus kriterijus.
+
+4. Veiklos bandomojoje energetikos inovacijų aplinkoje metu asmeniui Taryba taiko šias priemones:
+
+1) aktyvaus asmenų konsultavimo. Taryba siekia bendradarbiauti su asmeniu, savo iniciatyva ar asmens prašymu teikia konsultacijas Tarybos kompetencijai priskirtais klausimais;
+
+2) energetikos veiklą reglamentuojančiuose teisės aktuose nustatytų išimčių taikymo;
+
+3) sankcijų ir papildomų priežiūros priemonių netaikymo. Taryba turi teisę asmeniui netaikyti teisės aktuose nustatytų sankcijų ir papildomų priežiūros priemonių dėl tų asmens veiksmų ir dėl tų veiksmų kilusių padarinių, kurie išimtinai susiję su to asmens veikla ir (ar) neveikimu bandomojoje energetikos inovacijų aplinkoje. Sankcijos taikomos tik tada, kai priežiūros tikslų negalima pasiekti kitu būdu;
+
+4) energetikos inovacijų skatinimo, taikant skatinimo mechanizmus asmenims, vykdantiems reguliuojamąją veiklą.
+
+5. Taryba ir kitos valstybės institucijos bendradarbiauja ir keičiasi informacija, kuri reikalinga Tarybai ir kitoms valstybės institucijoms konsultuojant bandomojoje energetikos inovacijų aplinkoje veikiančius asmenis ir vykdant kitas su jais susijusias teisės aktuose nustatytas funkcijas.
+
+6. Asmenys, vadovaudamiesi energetikos veiklą reglamentuojančiuose teisės aktuose nustatytais reikalavimais, turi teisę pradėti veiklą, susijusią su energetikos inovacijų diegimu, arba jau vykdydami tokią veiklą pradėti diegti energetikos inovacijas, nesinaudodami bandomąja energetikos inovacijų aplinka. Tokiu atveju nėra taikomos šio straipsnio 4 dalyje numatytos priemonės.
+
+Papildyta straipsniu:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
+
 KETVIRTASIS SKIRSNIS
 ENERGETIKOS SEKTORIAUS REGULIAVIMAS
 
@@ -797,11 +852,16 @@ ENERGETIKOS SEKTORIAUS REGULIAVIMAS
 
 1. Energetikos sektoriuje kainos yra sutartinės ir valstybės reguliuojamos. Kainos reguliuojamos tvirtinant paslaugų ar energijos kainas, nustatant jų viršutines ribas ar kainų reguliavimo tvarką. Valstybės reguliuojamų kainų reguliavimo principai nustatomi šiame įstatyme ir atskirus energetikos sektorius reglamentuojančiuose įstatymuose.
 
-2. Nustatant valstybės reguliuojamas kainas, turi būti numatytos būtinos energijos išteklių gavybos, energijos gamybos, pirkimo, perdavimo, skirstymo, tiekimo ir šio įstatymo 8 straipsnio 18 dalyje numatytos išlaidos, įvertinta protingumo kriterijus atitinkanti investicijų grąža ir (ar) nuosavybės grąža, taip pat gali būti atsižvelgiama į energetikos sektoriaus plėtrą ir energijos efektyvumą, viešuosius interesus atitinkančių paslaugų teikimą.
+2. Nustatant valstybės reguliuojamas kainas, turi būti numatytos būtinos energijos išteklių gavybos, energijos gamybos, pirkimo, perdavimo, skirstymo, tiekimo ir šio įstatymo 8 straipsnio 18 dalyje numatytos išlaidos, įvertinta protingumo kriterijus atitinkanti investicijų grąža ir (ar) nuosavybės grąža, taip pat gali būti atsižvelgiama į energetikos sektoriaus plėtrą ir energijos efektyvumą, viešuosius interesus atitinkančių paslaugų teikimą. Energetikos įmonėms, diegiant energetikos inovacijas, su šia veikla susijusios išlaidos pripažįstamos pagrįstomis, vadovaujantis Tarybos nustatyta tvarka, atsižvelgiant į vartotojų interesus, kad inovacijomis būtų siekiama energetikos sektoriaus efektyvumo, lankstumo ir tvarumo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1968](../../pakeitimai/2019/XIII-1968.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03166
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
 3. Valstybės reguliuojamos kainos turi būti skelbiamos viešai ne vėliau kaip prieš mėnesį iki jų taikymo pradžios, jeigu kituose įstatymuose nenustatyta kitaip, ir taikomos nuo mėnesio pirmos dienos.
+
+31. Energetikos įmonės prie su energetikos inovacijų plėtojimu susijusių išlaidų ne mažesne dalimi, negu skyrė Taryba šio straipsnio 2 dalyje nustatyta tvarka, turi prisidėti ir iš nuosavų lėšų.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
 Straipsnio pakeitimai:
 [Nr. XII-382](../../pakeitimai/2013/XII-382.md), 2013-06-18, Žin., 2013, Nr. 68-3414 (2013-06-28)
