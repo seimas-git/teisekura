@@ -66,9 +66,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 
-14. Elektrinė – elektros energijos gamintojo nuosavybės ar kita teise valdomi vienas ar daugiau tarpusavyje technologiškai susijusių įrenginių ir jų technologinių priklausinių elektros energijai gaminti ar elektros ir šilumos energijai gaminti bendrosios gamybos būdu.
+14. Elektrinė – elektros energijos gamintojo nuosavybės ar kita teise valdoma visuma tarpusavyje technologiškai susijusių įrenginių ir jų technologinių priklausinių elektros energijai gaminti ar elektros ir šilumos energijai gaminti bendrosios gamybos būdu. Saulės šviesos energijos elektrinėje esantys moduliai ir jų generuojamai galiai priskiriami technologiniai įrenginiai yra kilnojamieji daiktai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 15. Elektrinės įrengtoji galia – visų elektrinės generatorių aktyviųjų galių suma.
 
@@ -855,7 +856,9 @@ Straipsnio pakeitimai:
 
 3) jeigu pasibaigus kalendoriniam mėnesiui gaminančio vartotojo suvartotas elektros energijos kiekis yra didesnis negu jo kaupimo laikotarpiu sukauptas į elektros tinklus patiektas elektros energijos kiekis, už šį skirtumą gaminantis vartotojas moka gaminančio vartotojo ir elektros energijos tiekėjo sudarytoje elektros energijos pirkimo–pardavimo sutartyje nustatytą kainą;
 
-4) gaminančio vartotojo per kaupimo laikotarpį suvartotos elektros energijos kiekį viršijantis į elektros tinklus patiektas elektros energijos kiekis į kitą kaupimo laikotarpį nėra perkeliamas ir už šį kiekį gaminančiam vartotojui nėra mokama;
+4) gaminančio vartotojo per kaupimo laikotarpį suvartotos elektros energijos kiekį viršijantis į elektros tinklus patiektas elektros energijos kiekis į kitą kaupimo laikotarpį nėra perkeliamas, už šį kiekį energijos tiekėjas gaminančiam vartotojui kompensuoja iš anksto tarpusavio sutartyse nustatyta tvarka ir sąlygomis. Garantinio tiekimo atveju, kai gaminančio vartotojo per kaupimo laikotarpį į elektros tinklus patiektos elektros energijos kiekis viršija suvartotos elektros energijos kiekį, skirstymo tinklų operatorius gaminančiam vartotojui kompensuoja už faktinį, bet ne didesnį kaip 5 procentų, gaminančio vartotojo per kaupimo laikotarpį arba nuo garantinio tiekimo pradžios, jeigu garantinis tiekimas vykdomas trumpiau, negu nustatytas kaupimo laikotarpis, patiektą elektros energijos kiekį Valstybinės energetikos reguliavimo tarybos nustatyta tvarka apskaičiuota elektros energijos kaina;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 5) gaminančių vartotojų grupės elektrinėse, kurių prijungimo prie elektros tinklų taškas nesutampa su elektros energijos vartojimo vietos prijungimo tašku, pagaminto elektros energijos kiekio apskaita tvarkoma atsižvelgiant į gaminančio vartotojo nuosavybės teise ar kitais teisėtais pagrindais valdomos elektrinės dalį. Tokiu atveju įrengiamas tik vienas elektros energijos apskaitos prietaisas, o atskiro gaminančio vartotojo į elektros tinklus patiektas elektros energijos kiekis apskaičiuojamas pagal apskaitos prietaiso rodmenis proporcingai gaminančio vartotojo nuosavybės teise ar kitais teisėtais pagrindais valdomos elektrinės daliai.
 
@@ -1934,3 +1937,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2169](../../pakeitimai/2019/XIII-2169.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09941
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 49 ir 51 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 1, 2, 3, 4, 5, 6, 11, 13, 14, 16, 17, 20, 20-1, 22, 25, 28, 29, 35, 37, 38, 39, 46, 48, 49, 55, 58, 59, 60, 61, 62, 63, 63-1, 64 straipsnių ir priedo pakeitimo, 11-1 straipsnio pripažinimo netekusiu galios ir Įstatymo papildymo 20-2 straipsniu įstatymas
