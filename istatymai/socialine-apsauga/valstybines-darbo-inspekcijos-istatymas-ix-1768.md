@@ -158,7 +158,9 @@ Nr. X-1841, 2008-11-14, Žin., 2008, Nr. 137-5385 (2008-11-29)
 
 1. Valstybinės darbo inspekcijos inspektoriai turi šias teises:
 
-1) pateikę tarnybinį pažymėjimą ir įgaliojimą, laisvai ir be išankstinio perspėjimo bet kuriuo paros metu įeiti į bet kurią darbo vietą tikrinti, ar laikomasi darbo įstatymų, darbuotojų saugos ir sveikatos įstatymų ar kitų norminių teisės aktų reikalavimų;
+1) pateikę valstybės tarnautojo pažymėjimą ir įgaliojimą, laisvai ir be išankstinio perspėjimo bet kuriuo paros metu įeiti į bet kurią darbo vietą tikrinti, ar laikomasi darbuotojų saugą ir sveikatą bei darbo santykius reglamentuojančių įstatymų ar kitų norminių teisės aktų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2596](../../pakeitimai/2019/XIII-2596.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20029
 
 2) gauti iš darbdavio duomenis ir dokumentus (jų nuorašus, išrašus) ir kitus įrodymus, reikalingus Valstybinės darbo inspekcijos funkcijoms atlikti;
 
@@ -187,13 +189,20 @@ Straipsnio punkto pakeitimai:
 
 12) vykdydami darbuotojų saugos ir sveikatos bei darbo santykius reglamentuojančių įstatymų ir kitų norminių teisės aktų pažeidimų prevenciją ir kontrolę, nepažeisdami įstatymais garantuoto asmens privataus gyvenimo neliečiamumo, fotografuoti, daryti garso ir vaizdo įrašus;
 
-13) įpareigoti darbdavį atkurti iškreipiamas ar slepiamas aplinkybes, dėl kurių buvo konstatuotas nedeklaruotas darbas;
+13) atlikti kontrolinius pirkimus, kurių tikslas – nustatyti nelegalų, nedeklaruotą darbą ar nedeklaruotą savarankišką veiklą. Atliekant kontrolinius pirkimus, darbdaviui ar asmeniui, kuris galimai vykdo nedeklaruotą savarankišką veiklą, nepateikiama sprendimo atlikti neplaninį patikrinimą kopija, valstybės tarnautojo pažymėjimas bei įgaliojimas. Kontrolinių pirkimų atlikimo tvarka nustatoma socialinės apsaugos ir darbo ministro tvirtinamuose Valstybinės darbo inspekcijos nuostatuose;
+Papildyta straipsnio punktu:
+[Nr. XIII-2596](../../pakeitimai/2019/XIII-2596.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20029
+
+14) įpareigoti darbdavį atkurti iškreipiamas ar slepiamas aplinkybes, dėl kurių buvo konstatuotas nedeklaruotas darbas;
 Papildyta straipsnio punktu:
 [Nr. XII-2606](../../pakeitimai/2016/XII-2606.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23711
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2596](../../pakeitimai/2019/XIII-2596.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20029
 
-14) gali turėti ir kitų teisių, nustatytų kitais norminiais teisės aktais.
+15) gali turėti ir kitų teisių, nustatytų kitais norminiais teisės aktais.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2606](../../pakeitimai/2016/XII-2606.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23711
+[Nr. XIII-2596](../../pakeitimai/2019/XIII-2596.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20029
 
 2. Valstybinės darbo inspekcijos inspektoriai privalo:
 
@@ -479,3 +488,8 @@ Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 6 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1160](../../pakeitimai/2018/XIII-1160.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08533
 Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 1, 4, 5, 6, 7, 8, 9, 10, 11 ir 12-4 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2596](../../pakeitimai/2019/XIII-2596.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20029
+Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo Nr. IX-1768 9 straipsnio pakeitimo įstatymas
