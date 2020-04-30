@@ -10,7 +10,9 @@ Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Šis įstatymas nustato labdaros ir paramos teikimą ir gavimą, jų teikimo ir gavimo tikslus, teikėjus ir gavėjus, labdaros ir paramos teikimo ir gavimo kontrolę bei apskaitą, kai labdaros ir (arba) paramos tiekėjai ir (arba) gavėjai naudojasi įstatymų nustatytomis mokesčių ir muitų lengvatomis.
+1. Šis įstatymas nustato labdaros ir paramos teikimą ir gavimą, jų teikimo ir gavimo tikslus, teikėjus ir gavėjus, labdaros ir paramos teikimo ir gavimo kontrolę bei apskaitą, kai labdaros ir (arba) paramos teikėjai ir (arba) gavėjai naudojasi įstatymų nustatytomis mokesčių ir muitų lengvatomis. Šio įstatymo nuostatos dėl paramos teikimo ir gavimo kontrolės bei apskaitos taikomos ir tais atvejais, kai parama teikiama ir (arba) gaunama Lietuvos Respublikos loterijų įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2600](../../pakeitimai/2019/XIII-2600.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20561
 
 2. Jeigu Lietuvos Respublikos tarptautinėse sutartyse nustatytos kitokios negu šio įstatymo ir kitų Lietuvos Respublikos įstatymų normos, taikomos Lietuvos Respublikos tarptautinių sutarčių normos.
 
@@ -44,8 +46,6 @@ Vilnius
 
 1) piniginės lėšos;
 
-2) piniginės lėšos, sudarančios pajamų mokesčio dalį iki 2 procentų (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 1 procento) gyventojo pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 2 procentų (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 1 procento) mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos;
-Redakcija nuo 2020-01-01:
 2) piniginės lėšos, sudarančios pajamų mokesčio dalį iki 1,2 procento (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 0,6 procento) gyventojo pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 1,2 procento (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 0,6 procento) mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1326](../../pakeitimai/2018/XIII-1326.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10971
@@ -65,7 +65,9 @@ Straipsnio punkto pakeitimai:
 
 2. Parama pagal šį įstatymą pripažįstama, jeigu ją teikia:
 
-1) Lietuvos Respublikos fiziniai ir juridiniai asmenys, išskyrus politines partijas, politines organizacijas, valstybės ir savivaldybių įmones, biudžetines įstaigas, valstybės ir savivaldybių institucijas bei Lietuvos banką. Įmonių, kuriose valstybei ir (ar) savivaldybei nuosavybės teise priklausančios akcijos visuotiniame akcininkų susirinkime suteikia daugiau kaip 50 procentų balsų, ir jų patronuojamųjų akcinių bendrovių ir uždarųjų akcinių bendrovių (toliau – valstybės ir (ar) savivaldybės bendrovės) parama pagal šį įstatymą yra pripažįstama, jeigu jos neturi mokestinių nepriemokų Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, taip pat įsiskolinimų su praleistais mokėjimo terminais Valstybinio socialinio draudimo fondo biudžetui bei laiku neįvykdytų skolinių įsipareigojimų pagal paskolos sutartis ir kitus įsipareigojamuosius skolos dokumentus, pasirašytus su Lietuvos Respublikos finansų ministerija (toliau – Finansų ministerija), arba pagal sutartis su valstybės garantija;
+1) Lietuvos Respublikos fiziniai ir juridiniai asmenys, išskyrus politines partijas, politines organizacijas, valstybės ir savivaldybių įmones, biudžetines įstaigas, valstybės ir savivaldybių institucijas bei Lietuvos banką. Įmonių, kuriose valstybei ir (ar) savivaldybei nuosavybės teise priklausančios akcijos visuotiniame akcininkų susirinkime suteikia daugiau kaip 50 procentų balsų, jų patronuojamųjų akcinių bendrovių ir uždarųjų akcinių bendrovių, kaip jos suprantamos Lietuvos Respublikos akcinių bendrovių įstatymo 5 straipsnio 1 dalyje, bei visų kitų su valstybės ir (ar) savivaldybės valdomomis bendrovėmis per patronuojamąsias bendroves susijusių paskesnių eilių patronuojamųjų bendrovių, kaip jos suprantamos Akcinių bendrovių įstatymo 5 straipsnio 3 dalyje, (toliau – valstybės ir (ar) savivaldybės bendrovės) parama pagal šį įstatymą yra pripažįstama, jeigu jos neturi mokestinių nepriemokų Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, taip pat įsiskolinimų su praleistais mokėjimo terminais Valstybinio socialinio draudimo fondo biudžetui bei laiku neįvykdytų skolinių įsipareigojimų pagal paskolos sutartis ir kitus įsipareigojamuosius skolos dokumentus, pasirašytus su Lietuvos Respublikos finansų ministerija, arba pagal sutartis su valstybės garantija;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
 2) užsienio valstybės, užsienio valstybių fiziniai ir juridiniai asmenys, tarptautinės organizacijos.
 
@@ -158,8 +160,6 @@ Straipsnio punkto pakeitimai:
 
 1) neatlygintinai perduodant pinigines lėšas ar bet kokį kitą turtą (įskaitant pagamintas arba įsigytas prekes), suteikiant paslaugas;
 
-2) skiriant iki 2 procentų (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 1 procento) gyventojo pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 2 procentų (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 1 procento) mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos.
-Redakcija nuo 2020-01-01:
 2) skiriant iki 1,2 procento (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 0,6 procento) gyventojo pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 1,2 procento (profesinėms sąjungoms arba profesinių sąjungų susivienijimams – iki 0,6 procento) mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1326](../../pakeitimai/2018/XIII-1326.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10971
@@ -195,9 +195,17 @@ Straipsnio punkto pakeitimai:
 
 4) nešališkumo. Šis principas reiškia, kad tais atvejais, kai paraiškos vertinimas gali sukelti interesų konfliktą, vertinant paraišką ir priimant sprendimą, vertintojas (vertintojai) privalo nusišalinti nuo paraiškos vertinimo ir sprendimo priėmimo.
 
-2. Teikiant paramą, valstybės ir (ar) savivaldybės bendrovės privalo vadovautis šio įstatymo nuostatas atitinkančiomis valstybės ir (ar) savivaldybės bendrovės paramos valdymo taisyklėmis, išskyrus atvejus, kai parama teikiama per specialiai tam tikslui valstybės ir (ar) savivaldybės bendrovės įsteigtus paramos fondus ir šiuo atveju vadovaujamasi Lietuvos Respublikos labdaros ir paramos fondų įstatymo nuostatas atitinkančiomis valstybės ir (ar) savivaldybės bendrovės tam tikslui įsteigto konkretaus paramos fondo paramos valdymo taisyklėmis.
+2. Teikiant paramą, valstybės ir (ar) savivaldybės bendrovės privalo vadovautis šio įstatymo nuostatas atitinkančiomis valstybės ir (ar) savivaldybės bendrovės paramos valdymo taisyklėmis. Kai parama teikiama per specialiai tam tikslui valstybės ir (ar) savivaldybės bendrovės įsteigtus paramos fondus (toliau – paramos fondas), vadovaujamasi Lietuvos Respublikos labdaros ir paramos fondų įstatymo nuostatas atitinkančiomis konkretaus paramos fondo paramos valdymo taisyklėmis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-3. Paramai skiriama valstybės ir (ar) savivaldybės bendrovės ataskaitinių finansinių metų grynojo pelno dalis negali būti didesnė kaip:
+3. Valstybės ir (ar) savivaldybės bendrovės, prieš teikdamos paramą, turi įsivertinti teikiamos paramos atitiktį Sutarties dėl Europos Sąjungos veikimo 107 straipsnio 1 dalyje nurodytiems valstybės pagalbos kriterijams (toliau – valstybės pagalbos kriterijai). Tais atvejais, kai valstybės ir (ar) savivaldybės bendrovių teikiama parama atitinka valstybės pagalbos kriterijus, ji gali būti teikiama tik laikantis Europos Sąjungos valstybės pagalbos taisyklių.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
+
+4. Paramai skiriama valstybės ir (ar) savivaldybės bendrovės ataskaitinių finansinių metų grynojo pelno dalis negali būti didesnė kaip:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
 1) 10 procentų valstybės ir (ar) savivaldybės bendrovės ataskaitinių finansinių metų grynojo pelno, jeigu jis neviršijo 500 000 eurų;
 
@@ -205,15 +213,25 @@ Straipsnio punkto pakeitimai:
 
 3) 3 procentai valstybės ir (ar) savivaldybės bendrovės ataskaitinių finansinių metų grynojo pelno ir negali viršyti 500 000 eurų, jeigu grynasis pelnas ataskaitiniais finansiniais metais buvo didesnis kaip 2 000 000 eurų.
 
-4. Vienos valstybės ir (ar) savivaldybės bendrovės teikiamos paramos vienam paramos gavėjui suma negali būti didesnė kaip 200 000 eurų per metus.
+5. Vienos valstybės ir (ar) savivaldybės bendrovės teikiamos paramos vienam paramos gavėjui suma negali būti didesnė kaip 200 000 eurų per metus.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-5. Valstybės ir (ar) savivaldybės bendrovės negali sudaryti tokių paramos teikimo sutarčių, kuriose numatomas bendrovės įsipareigojimas skirti paramą iš ateinančių finansinių metų bendrovės pajamų (lėšų). Sprendimas skirti paramą gali būti priimamas ne vėliau kaip iki einamųjų metų, kuriais buvo patvirtintas praėjusių finansinių metų finansinių ataskaitų rinkinys, pabaigos.
+6. Valstybės ir (ar) savivaldybės bendrovės negali sudaryti tokių paramos teikimo sutarčių, kuriose numatomas bendrovės įsipareigojimas skirti paramą iš ateinančių finansinių metų bendrovės pajamų (lėšų). Sprendimas skirti paramą gali būti priimamas ne vėliau kaip iki einamųjų metų, kuriais buvo patvirtintas praėjusių finansinių metų finansinių ataskaitų rinkinys, pabaigos.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-6. Valstybės ir (ar) savivaldybės bendrovės negali teikti paramos politinio (asmeninio) pasitikėjimo valstybės tarnautojų, Lietuvos Respublikos Seimo, Vyriausybės, savivaldybių tarybų narių ir politinių partijų vienasmenių ir kolegialių valdymo organų narių, jų artimųjų giminaičių, sutuoktinių, sugyventinių, partnerių, kai partnerystė įregistruota įstatymų nustatyta tvarka, įsteigtiems fondams ir įstaigoms. Šiame punkte nurodyti asmenys negali dalyvauti vertinant paraiškas gauti paramą ir priimant sprendimus dėl paramos teikimo.
+7. Valstybės ir (ar) savivaldybės bendrovės negali teikti paramos politinio (asmeninio) pasitikėjimo valstybės tarnautojų, Lietuvos Respublikos Seimo, Vyriausybės, savivaldybių tarybų narių ir politinių partijų vienasmenių ir kolegialių valdymo organų narių, jų artimųjų giminaičių, sutuoktinių, sugyventinių, partnerių, kai partnerystė įregistruota įstatymų nustatyta tvarka, įsteigtiems fondams ir įstaigoms. Šiame punkte nurodyti asmenys negali dalyvauti vertinant paraiškas gauti paramą ir priimant sprendimus dėl paramos teikimo.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-7. Paramos sutartyse negali būti nustatomi konfidencialumo susitarimai, ribojantys informacijos apie valstybės ir (ar) savivaldybės bendrovių suteiktą paramą ir jos panaudojimą pateikimą visuomenei.
+8. Paramos sutartyse negali būti nustatomi konfidencialumo susitarimai, ribojantys informacijos apie valstybės ir (ar) savivaldybės bendrovių suteiktą paramą ir jos panaudojimą pateikimą visuomenei.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-8. Valstybės ir (ar) savivaldybės bendrovių parama negali būti teikiama, jeigu:
+9. Valstybės ir (ar) savivaldybės bendrovių parama negali būti teikiama, jeigu:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
 1) valstybės ir (ar) savivaldybės bendrovės ataskaitinių finansinių metų grynojo pelno suma yra neigiama (patirta nuostolių);
 
@@ -235,17 +253,33 @@ Papildyta straipsniu:
 
 4) paraiškų gauti paramą vertinimo kriterijai;
 
-5) sprendimų teikti paramą priėmimo tvarka;
+5) paramos atitikties valstybės pagalbos kriterijams vertinimo tvarka;
+Papildyta straipsnio punktu:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-6) paramos teikimo sutarčių sudarymo tvarka;
+6) sprendimų teikti paramą priėmimo tvarka;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-7) suteiktos paramos panaudojimo pagal paskirtį pagrindimo tvarka;
+7) paramos teikimo sutarčių sudarymo tvarka;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-8) su paramos teikimu susijusios informacijos viešinimo tvarka;
+8) suteiktos paramos panaudojimo pagal paskirtį pagrindimo tvarka;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-9) atsakomybės už valstybės ir (ar) savivaldybės bendrovės paramos valdymo taisyklių ar sudarytos paramos sutarties pažeidimus taikymo tvarka;
+9) su paramos teikimu susijusios informacijos viešinimo tvarka;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
-10) kitos bendrovei svarbios ir su paramos teikimu susijusios nuostatos.
+10) atsakomybės už valstybės ir (ar) savivaldybės bendrovės paramos valdymo taisyklių ar sudarytos paramos sutarties pažeidimus taikymo tvarka;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
+
+11) kitos bendrovei svarbios ir su paramos teikimu susijusios nuostatos.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
 2. Valstybės ir (ar) savivaldybės bendrovės paramos sutartyje nustatoma:
 
@@ -302,11 +336,21 @@ Pakeistas straipsnio pavadinimas:
 
 5. Religinės bendruomenės, bendrijos ir centrai pagal šį įstatymą gaunamos paramos apskaitą bei pačių teikiamos paramos ir (arba) labdaros apskaitą tvarko pagal savo kanonus, statutus ir kitas normas. Tradicinės Lietuvos religinės bendruomenės, bendrijos ir centrai turi teisę teikiamose ataskaitose neatsiskaityti už anonimiškai gautą paramą ir jos panaudojimą, o jeigu per ataskaitinį laikotarpį gauta ir panaudota vien tokia parama, – iš viso nepateikti to laikotarpio ataskaitos. Tradicinėms Lietuvos religinėms bendruomenėms, bendrijoms ir centrams, per kalendorinius metus gavusiems paramą vien anonimiškai, netaikomi šio straipsnio 4 dalyje nustatyti reikalavimai dėl metinių ataskaitų pateikimo.
 
-6. Paramą pagal šį įstatymą teikiančios valstybės ir (ar) savivaldybės bendrovės apie suteiktą paramą (paramos gavėją (gavėjus), paramos tikslą, paramos sumą, paramos teikimo laikotarpį) ne vėliau kaip per vieną mėnesį nuo paramos suteikimo privalo paskelbti savo interneto svetainėje.
+6. Paramą pagal šį įstatymą teikiančios valstybės ir (ar) savivaldybės bendrovės privalo savo interneto svetainėse paskelbti:
+
+1) valstybės ir (ar) savivaldybės bendrovės paramos valdymo taisykles arba paramos fondo paramos valdymo taisykles;
+
+2) ne vėliau kaip per vieną mėnesį nuo paramos suteikimo informaciją apie suteiktą paramą: paramos gavėją (gavėjus), paramos tikslą, paramos sumą ir paramos teikimo laikotarpį. Interneto svetainėje turi būti paskelbta informacija apie einamaisiais metais ir ne mažiau kaip per 3 praėjusius finansinius metus suteiktą paramą.
+
 Papildyta straipsnio dalimi:
 [Nr. XII-2679](../../pakeitimai/2016/XII-2202.md), 2016-10-12, paskelbta TAR 2016-10-17, i. k. 2016-25273
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1955](../../pakeitimai/2019/XIII-1955.md), 2019-01-15, paskelbta TAR 2019-01-29, i. k. 2019-01320
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
+
+61. Įmonių, kuriose valstybei ir (ar) savivaldybei nuosavybės teise priklausančios akcijos visuotiniame akcininkų susirinkime suteikia daugiau kaip 50 procentų balsų, interneto svetainėse skelbiama ir šio straipsnio 6 dalyje nurodyta informacija apie jų patronuojamųjų bendrovių ir per patronuojamąsias bendroves susijusių paskesnių eilių patronuojamųjų bendrovių suteiktą paramą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
 
 7. Valstybinė mokesčių inspekcija Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais savo interneto svetainėje skelbia paramos dalyko, nurodyto šio įstatymo 4 straipsnio 2 dalies 2 punkte, gavėjus ir jiems kiekvienais metais pervestų piniginių lėšų sumas, taip pat paskutiniais praėjusiais metais pervestų piniginių lėšų patikslintus duomenis.
 TAR pastaba. 7 dalies nuostatos taikomos viešinant informaciją apie paramos gavėjus ir jų 2017 metais ir vėlesniais metais gautą paramą piniginėmis lėšomis, sudarančiomis pajamų mokesčio dalį iki 2 procentų gyventojo pajamų mokesčio sumos.
@@ -523,3 +567,13 @@ Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 5, 11 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2055](../../pakeitimai/2019/XIII-2055.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06691
 Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 papildymo 15 straipsniu įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2600](../../pakeitimai/2019/XIII-2600.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20561
+Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 1 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2713](../../pakeitimai/2019/XIII-2600.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21558
+Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 5, 9-1, 9-2 ir 11 straipsnių pakeitimo įstatymas
