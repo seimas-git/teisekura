@@ -829,12 +829,13 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
-9. Juridiniai asmenys, turintys Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo nustatyta tvarka išduotą licenciją asmens sveikatos priežiūros veiklai ir (ar) Lietuvos Respublikos odontologų rūmų įstatymo nustatyta tvarka išduotą odontologinės priežiūros (pagalbos) įstaigos licenciją (toliau – asmens sveikatos priežiūros įstaigos), vaistinius preparatus gali įsigyti tik iš juridinių asmenų, turinčių gamybos ar didmeninio platinimo licenciją, o kartinius vaistinius preparatus – iš vaistinės, kurios licencijoje nurodyta ekstemporaliųjų vaistinių preparatų gamyba.
+9. Juridiniai asmenys, turintys Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo nustatyta tvarka išduotą licenciją asmens sveikatos priežiūros veiklai (toliau – asmens sveikatos priežiūros įstaigos), ir vaistinių preparatų mažmeninės prekybos įmonės vaistinius preparatus gali įsigyti tik iš juridinių asmenų, turinčių gamybos ar didmeninio platinimo licenciją, o kartinius vaistinius preparatus – iš vaistinės, kurios licencijoje nurodyta ekstemporaliųjų vaistinių preparatų gamyba.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2131](../../pakeitimai/2015/XII-2131.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19744
 [Nr. XIII-1408](../../pakeitimai/2018/XIII-1408.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11508
 [Nr. XIII-1561](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17476
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+[Nr. XIII-2645](../../pakeitimai/2019/XIII-2645.md), 2019-12-10, paskelbta TAR 2019-12-20, i. k. 2019-20823
 
 91. Asmens sveikatos priežiūros įstaigos įsigytus vaistinius preparatus laiko, įtraukia į apskaitą, tikrina gautų vaistinių preparatų pakuočių apsaugos priemones ir deaktyvina unikalius identifikatorius sveikatos apsaugos ministro nustatyta tvarka, taip pat prisijungia prie Lietuvos Respublikos teritoriją aptarnaujančios kaupyklos, nurodytos Reglamento (ES) 2016/161 32 straipsnio 1 dalies b punkte (toliau – Lietuvos nacionalinė kaupykla), ir vykdo Reglamente (ES) 2016/161 nustatytas pareigas asmenims, turintiems leidimą arba įgaliotiems tiekti vaistus visuomenei. Vaistinių preparatų pakuočių unikalūs identifikatoriai gali būti deaktyvinami nuskaitant kiekvienos pakuotės dvimatį brūkšninį kodą, kuriame užkoduotas unikalus identifikatorius, arba naudojantis gamintojo ar didmeninio platintojo saugiu būdu pateikta suvestine informacija apie patiektų vaistinių preparatų pakuočių unikalius identifikatorius. Asmenims, nurodytiems šio straipsnio 84 dalyje, prisijungti prie Lietuvos nacionalinės kaupyklos nereikia.
 Papildyta straipsnio dalimi:
@@ -3903,7 +3904,7 @@ Priedo pakeitimai:
 [Nr. XII-388](../../pakeitimai/2013/XII-388.md), 2013-06-18, Žin., 2013, Nr. 68-3417 (2013-06-28)
 [Nr. XII-590](../../pakeitimai/2013/XII-590.md), 2013-11-12, Žin., 2013, Nr. 120-6056 (2013-11-23)
 
-part_00dcea718db94a32810df23af2772abe_end
+part_da02674392bc4bfaa92e527c1c18bf38_end
 
 Pakeitimai:
 
@@ -4136,3 +4137,8 @@ Lietuvos Respublikos farmacijos įstatymo Nr. X-709 58 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2590](../../pakeitimai/2019/XIII-2590.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20023
 Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2, 51 straipsnių pakeitimo ir Įstatymo papildymo 51-1 straipsniu įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2645](../../pakeitimai/2019/XIII-2645.md), 2019-12-10, paskelbta TAR 2019-12-20, i. k. 2019-20823
+Lietuvos Respublikos farmacijos įstatymo Nr. X-709 8 straipsnio pakeitimo įstatymas
