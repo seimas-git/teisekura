@@ -202,7 +202,9 @@ Straipsnio pakeitimai:
 
 7 straipsnis. Valstybės rinkliavos lengvatos
 
-1. Valstybės rinkliavos už paso, asmens tapatybės kortelės išdavimą, keitimą bendra tvarka Lietuvos Respublikos piliečiams, kuriems nesukako 18 metų, taip pat kuriems sukako senatvės pensijos amžius, nustatytas Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatyme, dydis sumažinamas 50 procentų jų pasirinkimu tik už vieno iš šių dokumentų išdavimą, keitimą bendra tvarka.
+1. Valstybės rinkliavos už paso, asmens tapatybės kortelės išdavimą, keitimą bendra tvarka Lietuvos Respublikos piliečiams, kuriems nesukako 18 metų, dydis sumažinamas 50 procentų, o piliečiams, kuriems sukako senatvės pensijos amžius, nustatytas Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatyme, dydis sumažinamas 80 procentų. Šiems asmenims valstybės rinkliava mažinama jų pasirinkimu tik už vieno iš šių dokumentų išdavimą, keitimą bendra tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2477](../../pakeitimai/2020/XIII-2477.md), 2019-10-10, paskelbta TAR 2019-10-29, i. k. 2019-17214
 
 2. Savivaldybės taryba turi teisę savo biudžeto sąskaita paskiriems valstybės rinkliavos mokėtojams sumažinti valstybės rinkliavos dydį arba iš viso nuo jos atleisti tais atvejais, kai valstybės rinkliava įskaitoma į tos savivaldybės biudžetą.
 
@@ -264,9 +266,11 @@ VIETINĖS RINKLIAVOS
 
 5) leidimo įvažiuoti mechaninėmis transporto priemonėmis į valstybės saugomas teritorijas, savivaldybių įsteigtus saugomus draustinius, jų paskelbtų kraštovaizdžio objektų teritorijas ir nustatytas vietinės reikšmės apsaugines zonas išdavimą (išskyrus važiavimą per šias teritorijas valstybinės reikšmės keliais, naudojimąsi jų statiniais, stovėjimo ir poilsio aikštelėmis, terminalais ir pasienio kontrolės punktais; šios išimtys netaikomos Neringos miestui);
 
-6) naudojimąsi savivaldybių tarybų nustatytomis vietomis automobiliams statyti (išskyrus vietas automobiliams statyti prie valstybinės reikšmės kelių, 5–15 m pažymėtoje atkarpoje prie valstybės įstaigų, institucijų ir tarnybų, taip pat vietas, kurias nustato Vyriausybė, atsižvelgdama į saugumą, tarptautinį protokolą ar kitus viešuosius interesus užtikrinančius reikalavimus; taip pat išskyrus automobilių, pažymėtų neįgalių asmenų automobilių statymo kortele, statymą savivaldybių tarybų nustatytose nerezervuotose mokamose vietose automobiliams statyti ir Vadovybės apsaugos departamento prie Vidaus reikalų ministerijos transporto priemonių, naudojamų saugomų asmenų ir (ar) saugomų objektų apsaugai, statymą);
+6) naudojimąsi savivaldybės tarybos nustatytomis vietomis automobiliams statyti (išskyrus vietas automobiliams statyti prie valstybinės reikšmės kelių, 5–15 m pažymėtoje atkarpoje prie valstybės įstaigų, institucijų ir tarnybų, taip pat vietas, kurias nustato Vyriausybė, atsižvelgdama į saugumą, tarptautinį protokolą ar kitus viešuosius interesus užtikrinančius reikalavimus; taip pat išskyrus automobilių, pažymėtų neįgalių asmenų automobilių statymo kortele, ir mokyklinių autobusų statymą savivaldybės tarybos nustatytose nerezervuotose mokamose vietose automobiliams statyti ir Lietuvos Respublikos vadovybės apsaugos tarnybos transporto priemonių, naudojamų saugomų asmenų ir (ar) saugomų objektų apsaugai, statymą);
 Straipsnio punkto pakeitimai:
 [Nr. XII-1970](../../pakeitimai/2015/XII-1970.md), 2015-10-20, paskelbta TAR 2015-10-30, i. k. 2015-17123
+[Nr. XIII-2477](../../pakeitimai/2020/XIII-2477.md), 2019-10-10, paskelbta TAR 2019-10-29, i. k. 2019-17214
+[Nr. XIII-2918](../../pakeitimai/2020/XIII-2477.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10919
 
 7) neteko galios nuo 2018-01-01;
 Straipsnio punkto pakeitimai:
@@ -302,12 +306,15 @@ Savivaldybės taryba savo sprendimu tvirtina vietinės rinkliavos nuostatus, kur
 
 3) vietinės rinkliavos lengvatas;
 
-4) vietinės rinkliavos grąžinimo atvejus;
+4) vietinės rinkliavos grąžinimo tvarką;
 
-5) delspinigių dydį, jų apskaičiavimo, mokėjimo tvarką ir atleidimo nuo delspinigių atvejus.
+5) delspinigių dydį, jų apskaičiavimo, mokėjimo tvarką ir atleidimo nuo delspinigių atvejus;
+
+6) vietinės rinkliavos, nustatytos šio įstatymo 11 straipsnio 1 dalies 8 punkte, mokėtojui numatytos teikti paslaugos kokybės reikalavimus ir (ar) teikimo sąlygas (apimtį, asortimentą, terminus, periodiškumą ir kita), taip pat kriterijus ir subjektą, įgaliotą vertinti (nustatyti), ar yra (nėra) pažeisti šios paslaugos teikimo kokybės reikalavimai ir (ar) teikimo sąlygos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
+[Nr. XIII-2495](../../pakeitimai/2020/XIII-2477.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17225
 
 13 straipsnis. Vietinių rinkliavų dydžiai
 
@@ -327,6 +334,19 @@ Vietinė rinkliava mokama į savivaldybės, nustačiusios vietinę rinkliavą, b
 
 Papildyta straipsniu:
 [Nr. XII-2157](../../pakeitimai/2015/XII-2157.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19855
+
+132 straipsnis. Vietinės rinkliavos grąžinimas
+
+Sumokėta vietinė rinkliava arba jos dalis grąžinama šiais atvejais:
+
+1) kai sumokėta daugiau, negu nustatyta vietinės rinkliavos nuostatuose;
+
+2) jeigu paslauga nesuteikta;
+
+3) jeigu paslauga suteikta, bet pažeidžiant vietinės rinkliavos nuostatuose nustatytus šios paslaugos kokybės reikalavimus ir (ar) teikimo sąlygas.
+
+Papildyta straipsniu:
+[Nr. XIII-2495](../../pakeitimai/2020/XIII-2477.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17225
 
 IV SKYRIUS
 RINKLIAVŲ RINKIMO KONTROLĖ IR RINKLIAVŲ MOKĖJIMO TVARKOS PAŽEIDIMO TEISINĖS PASEKMĖS
