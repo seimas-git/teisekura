@@ -413,6 +413,11 @@ Straipsnio punkto pakeitimai:
 
 5) suderinusi su Tarnyba, nustato naujų buitinių vartotojų elektros energijos įrenginių prijungimo prie elektros tinklų standartines sąlygas;
 
+6) suderinusi su Tarnyba, tvirtina Buitinių vartotojų su tinklų operatoriais sudaromų elektros energijos persiuntimo paslaugos teikimo sutarčių standartinių sąlygų aprašą;
+6) Neteko galios nuo 2021-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+
 7) suderinusi su Tarnyba, tvirtina Buitinių vartotojų su tiekėjais sudaromų elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarčių standartinių sąlygų aprašą;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
