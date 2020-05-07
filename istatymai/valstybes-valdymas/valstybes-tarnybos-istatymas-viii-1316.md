@@ -135,7 +135,11 @@ Straipsnio dalies pakeitimai:
 
 9) Lietuvos Respublikos specialiųjų tyrimų tarnybos pareigūnams;
 
-10) statutiniams valstybės tarnautojams.
+10) statutiniams valstybės tarnautojams;
+
+11) Lietuvos Respublikos vadovybės apsaugos tarnybos pareigūnams.
+Papildyta straipsnio punktu:
+[Nr. XIII-2927](../../pakeitimai/2020/XIII-2679.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10936
 
 7. Priimant į seniūno pareigas, šio įstatymo nuostatos taikomos tiek, kiek priėmimo į seniūno pareigas sąlygų nenustato Lietuvos Respublikos vietos savivaldos įstatymas.
 
@@ -958,7 +962,9 @@ Straipsnio dalies pakeitimai:
 
 3) kai valstybės tarnautojai išvykę karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymu;
 
-4) kai valstybės tarnautojas atlieka privalomąją karo tarnybą arba alternatyviąją krašto apsaugos tarnybą, jam garantuojamos tik einamos pareigos;
+4) kai valstybės tarnautojas atlieka privalomąją karo tarnybą, savanorišką nenuolatinę karo tarnybą arba alternatyviąją krašto apsaugos tarnybą, jam garantuojamos tik einamos pareigos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2679](../../pakeitimai/2020/XIII-2679.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21320
 
 5) artimųjų giminaičių (tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), senelių, vaikaičių), sutuoktinio, jo tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), partnerio, sugyventinio, jo tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių) ir seserų (įseserių) mirties atveju – iki 3 darbo dienų;
 
@@ -974,9 +980,10 @@ Straipsnio dalies pakeitimai:
 
 4. Pagal šio įstatymo 25 straipsnio 1 dalį perkeltiems į kitas pareigas karjeros valstybės tarnautojams garantuojamos eitos arba kitos lygiavertės pareigos toje pačioje valstybės ar savivaldybės institucijoje ar įstaigoje. Pagal šio įstatymo 25 straipsnio 1 dalį perkeltiems kadencijai priimtiems karjeros valstybės tarnautojams ši garantija taikoma ne ilgiau negu iki kadencijos pabaigos.
 
-5. Eitos pareigos garantuojamos valstybės tarnautojui, kai jis dėl privalomosios karo tarnybos arba alternatyviosios krašto apsaugos tarnybos atlikimo, dėl dalyvavimo Europos Sąjungos, tarptautinės organizacijos finansuojamuose projektuose užsienio valstybės institucijoje (taip pat dėl atostogų dėl dalyvavimo Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių, Lietuvos arba bendrai finansuojamuose paramos teikimo ir (arba) Lietuvos vystomojo bendradarbiavimo projektuose) negali eiti pareigų, taip pat karjeros valstybės tarnautojui, kai jis dėl atostogų kvalifikacijai tobulinti, nėštumo ir gimdymo atostogų ar atostogų vaikui prižiūrėti, dėl laikino perkėlimo į kitas pareigas pagal šio įstatymo 21 straipsnį negali eiti pareigų. Ši garantija kadencijai priimtam karjeros valstybės tarnautojui taikoma ne ilgiau negu iki kadencijos pabaigos.
+5. Eitos pareigos garantuojamos valstybės tarnautojui, kai jis dėl privalomosios karo tarnybos, savanoriškos nenuolatinės karo tarnybos arba alternatyviosios krašto apsaugos tarnybos atlikimo, dėl dalyvavimo Europos Sąjungos, tarptautinės organizacijos finansuojamuose projektuose užsienio valstybės institucijoje (taip pat dėl atostogų dėl dalyvavimo Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių, Lietuvos arba bendrai finansuojamuose paramos teikimo ir (arba) Lietuvos vystomojo bendradarbiavimo projektuose) negali eiti pareigų, taip pat karjeros valstybės tarnautojui, kai jis dėl atostogų kvalifikacijai tobulinti, nėštumo ir gimdymo atostogų ar atostogų vaikui prižiūrėti, dėl laikino perkėlimo į kitas pareigas pagal šio įstatymo 21 straipsnį negali eiti pareigų. Ši garantija kadencijai priimtam karjeros valstybės tarnautojui taikoma ne ilgiau negu iki kadencijos pabaigos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1817](../../pakeitimai/2018/XIII-1370.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21837
+[Nr. XIII-2679](../../pakeitimai/2020/XIII-2679.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21320
 
 6. Valstybės tarnautojas turi teisę Vyriausybės nustatyta tvarka gauti išmokas už komandiruotės išlaidas.
 
@@ -2144,3 +2151,13 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2809](../../pakeitimai/2020/XIII-2809.md), 2020-03-12, paskelbta TAR 2020-03-17, i. k. 2020-05602
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2679](../../pakeitimai/2020/XIII-2679.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21320
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 49 straipsnio pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2927](../../pakeitimai/2020/XIII-2679.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10936
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5 straipsnio pakeitimo įstatymas
