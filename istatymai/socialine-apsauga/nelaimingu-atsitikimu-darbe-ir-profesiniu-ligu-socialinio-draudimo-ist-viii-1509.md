@@ -23,7 +23,9 @@ BENDROSIOS NUOSTATOS
 
 3 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Apdraustasis asmuo – privalomai draudžiamas nelaimingų atsitikimų darbe socialiniu draudimu asmuo, apie kurio draudimą teisės aktų nustatyta tvarka draudėjas pateikė pranešimą Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybinio socialinio draudimo fondo valdyba) teritoriniam skyriui ar Valstybinio socialinio draudimo fondo valdybos Karinių ir joms prilygintų struktūrų skyriui (toliau šis skyrius taip pat vadinamas Valstybinio socialinio draudimo fondo valdybos teritoriniu skyriumi) ir už kurį jis mokėjo ar privalėjo mokėti nelaimingų atsitikimų darbe socialinio draudimo įmokas.
+1. Apdraustasis asmuo – privalomai draudžiamas nelaimingų atsitikimų darbe socialiniu draudimu asmuo, apie kurio draudimą teisės aktų nustatyta tvarka draudėjas pateikė pranešimą Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybinio socialinio draudimo fondo valdyba) teritoriniam skyriui ir už kurį jis mokėjo ar privalėjo mokėti nelaimingų atsitikimų darbe socialinio draudimo įmokas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 2. Apdraustojo asmens draudžiamosios pajamos – visos asmens pajamos ir kitos sumos, nuo kurių buvo mokamos arba turėjo būti mokamos valstybinio socialinio draudimo įmokos nelaimingų atsitikimų darbe socialiniam draudimui, taip pat priskaičiuotos ligos dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba profesinės ligos išmokos, nustatytos šiame įstatyme, priskaičiuotos ligos (įskaitant darbdavio mokamas 2 pirmąsias ligos dienas), profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, nustatytos Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme (toliau – Ligos ir motinystės socialinio draudimo įstatymas), bei priskaičiuotos nedarbo socialinio draudimo išmokos ir dalinio darbo išmokos, nustatytos Lietuvos Respublikos nedarbo socialinio draudimo įstatyme.
 
@@ -129,7 +131,9 @@ Straipsnio punkto pakeitimai:
 
 6. Asmenims, dirbantiems pagal nuotolinio darbo sutartį, draudžiamaisiais įvykiais pripažįstami tik tie nelaimingi atsitikimai ir ūmios profesinės ligos, kuriuos, dirbant darbdavio naudai, lėmė ar sukėlė darbdavio pateiktos medžiagos ar darbo priemonės, taip pat pats gamybos procesas.
 
-7. Sprendimus dėl nelaimingų atsitikimų darbe, pakeliui į darbą ar iš darbo ir profesinių ligų pripažinimo draudžiamaisiais įvykiais, remdamiesi nelaimingų atsitikimų darbe, pakeliui į darbą ar iš darbo bei profesinių ligų priežasčių tyrimo ir patvirtinimo dokumentais, taip pat dėl išmokų nukentėjusiesiems skyrimo ir mokėjimo priima Valstybinio socialinio draudimo fondo valdybos teritoriniai skyriai ir Karinių ir joms prilygintų struktūrų skyrius, vadovaudamiesi šiuo įstatymu, Vyriausybės tvirtinamais Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatais ir kitais teisės aktais.
+7. Sprendimus dėl nelaimingų atsitikimų darbe, pakeliui į darbą ar iš darbo ir profesinių ligų pripažinimo draudžiamaisiais įvykiais, remdamiesi nelaimingų atsitikimų darbe, pakeliui į darbą ar iš darbo bei profesinių ligų priežasčių tyrimo ir patvirtinimo dokumentais, taip pat dėl išmokų nukentėjusiesiems skyrimo ir mokėjimo priima Valstybinio socialinio draudimo fondo valdybos teritoriniai skyriai, vadovaudamiesi šiuo įstatymu, Vyriausybės tvirtinamais Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatais ir kitais teisės aktais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 7 straipsnis. Nedraudžiamieji įvykiai
 
@@ -157,7 +161,9 @@ Straipsnio punkto pakeitimai:
 
 2) užtikrinti pirmąją medicinos pagalbą nukentėjusiajam dėl nelaimingo atsitikimo darbe ar ūmios profesinės ligos, taip pat prireikus nugabenti nukentėjusįjį į sveikatos priežiūros įstaigą;
 
-3) darbuotojų saugos ir sveikatos teisės aktų nustatyta tvarka pranešti apie nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo, ūmią profesinę ligą Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymo nustatytoms institucijoms ir Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui arba Karinių ir joms prilygintų struktūrų skyriui;
+3) darbuotojų saugos ir sveikatos teisės aktų nustatyta tvarka pranešti apie nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo, ūmią profesinę ligą Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatyme nustatytoms institucijoms ir Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 4) įstatymų ar Vyriausybės nustatyta tvarka organizuoti nelaimingų atsitikimų darbe, pakeliui į darbą ar iš darbo tyrimą ir dalyvauti tiriant profesines ligas;
 
@@ -171,7 +177,9 @@ Straipsnio punkto pakeitimai:
 
 1. Teisę į šio įstatymo nustatytas draudimo išmokas turi apdraustieji asmenys, kurių sveikatai dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba nustatytos profesinės ligos buvo pakenkta įvykus įvykiui, pripažintam draudžiamuoju šio įstatymo 6 straipsnyje nustatyta tvarka.
 
-2. Apdraustieji asmenys turi teisę gauti iš draudėjo informaciją apie valstybinio socialinio draudimo įmokų mokėjimą už juos, o įvykus draudžiamiesiems įvykiams apdraustieji asmenys ir jų šeimos nariai turi teisę gauti informaciją iš Valstybinio socialinio draudimo fondo valdybos, Valstybinio socialinio draudimo fondo valdybos teritorinių skyrių ir Karinių ir joms prilygintų struktūrų skyriaus apie šio įstatymo nustatytų garantijų taikymą.
+2. Apdraustieji asmenys turi teisę gauti iš draudėjo informaciją apie valstybinio socialinio draudimo įmokų mokėjimą už juos, o įvykus draudžiamiesiems įvykiams apdraustieji asmenys ir jų šeimos nariai turi teisę gauti informaciją iš Valstybinio socialinio draudimo fondo valdybos, Valstybinio socialinio draudimo fondo valdybos teritorinių skyrių apie šio įstatymo nustatytų garantijų taikymą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 10 straipsnis. Apdraustųjų asmenų pareigos
 
@@ -243,7 +251,10 @@ Ligos išmokos, susižalojus darbe, pakeliui į darbą ar iš darbo arba susirgu
 
 17 straipsnis. Sąlygos, kurioms esant ligos išmoka nemokama
 
-Laikinai nedarbingiems dėl draudžiamojo įvykio asmenims, pažeidusiems elgesio taisykles nedarbingumo metu, nustatytas Elektroninių nedarbingumo pažymėjimų bei elektroninių nėštumo ir gimdymo atostogų pažymėjimų išdavimo taisyklėse, Valstybinio socialinio draudimo fondo valdybos teritorinio skyriaus ar Karinių ir joms prilygintų struktūrų skyriaus sprendimu ligos išmoka neskiriama arba jos mokėjimas nutraukiamas nuo pažeidimo padarymo dienos Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka.
+Laikinai nedarbingiems dėl draudžiamojo įvykio asmenims, pažeidusiems elgesio taisykles nedarbingumo metu, nustatytas Elektroninių nedarbingumo pažymėjimų bei elektroninių nėštumo ir gimdymo atostogų pažymėjimų išdavimo taisyklėse, Valstybinio socialinio draudimo fondo valdybos teritorinio skyriaus sprendimu ligos išmoka neskiriama arba jos mokėjimas nutraukiamas nuo pažeidimo padarymo dienos Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 18 straipsnis. Išmokų mokėjimas mirus asmeniui, turėjusiam teisę jas gauti
 
@@ -304,7 +315,10 @@ Netekto darbingumo periodinė kompensacija mokama iki Neįgalumo ir darbingumo n
 
 23 straipsnis. Draudimo išmokos dydžio sumažinimas
 
-Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius arba Karinių ir joms prilygintų struktūrų skyrius atitinkamai sumažina nukentėjusiajam išmoką dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba nustatytos profesinės ligos, jeigu Neįgalumo ir darbingumo nustatymo tarnyba iš naujo nustato, kad nukentėjusiojo netektas darbingumas sumažėjo. Jeigu darbingumo netekimas dėl draudžiamojo įvykio buvo nustatytas teismo sprendimu, draudimo išmoka šiame straipsnyje nustatytu atveju gali būti atitinkamai sumažinta tik teismo sprendimu.
+Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai sumažina nukentėjusiajam išmoką dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba nustatytos profesinės ligos, jeigu Neįgalumo ir darbingumo nustatymo tarnyba iš naujo nustato, kad nukentėjusiojo netektas darbingumas sumažėjo. Jeigu darbingumo netekimas dėl draudžiamojo įvykio buvo nustatytas teismo sprendimu, draudimo išmoka šiame straipsnyje nustatytu atveju gali būti atitinkamai sumažinta tik teismo sprendimu.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 24 straipsnis. Draudimo išmokos dydžio padidinimas
 
@@ -393,14 +407,20 @@ Nelaimingų atsitikimų darbe socialinio draudimo įmokų mokėjimo tvarką nust
 
 31 straipsnis. Lėšų išieškojimas iš kaltų asmenų
 
-Jeigu ištyrus nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo nustatoma, kad jis įvyko dėl trečiojo asmens kaltės, Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius ar Karinių ir joms prilygintų struktūrų skyrius atgręžtinio reikalavimo teise išreikalauja išmokėtas išmokų sumas iš kalto asmens Civilinio kodekso nustatyta tvarka. Išmokų sumas, įskaitytinas į atlygintinos žalos, mokamos pagal Lietuvos Respublikos transporto priemonių savininkų ir valdytojų civilinės atsakomybės privalomojo draudimo įstatymą, dydį Valstybinio socialinio draudimo fondo biudžetui kompensuoja draudimo bendrovės.
+Jeigu ištyrus nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo nustatoma, kad jis įvyko dėl trečiojo asmens kaltės, Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atgręžtinio reikalavimo teise išreikalauja išmokėtas išmokų sumas iš kalto asmens Civilinio kodekso nustatyta tvarka. Išmokų sumas, įskaitytinas į atlygintinos žalos, mokamos pagal Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymą, dydį Valstybinio socialinio draudimo fondo biudžetui kompensuoja draudimo bendrovės.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 IV SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
 
 32 straipsnis. Nelaimingų atsitikimų darbe socialinio draudimo vykdymas
 
-Nelaimingų atsitikimų darbe socialinį draudimą vykdo Valstybinio socialinio draudimo fondo valdyba, Valstybinio socialinio draudimo fondo valdybos teritoriniai skyriai ir Karinių ir joms prilygintų struktūrų skyrius.
+Nelaimingų atsitikimų darbe socialinį draudimą vykdo Valstybinio socialinio draudimo fondo valdyba ir Valstybinio socialinio draudimo fondo valdybos teritoriniai skyriai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 
 33 straipsnis. Ginčų sprendimas
 
@@ -632,3 +652,8 @@ Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2556](../../pakeitimai/2019/XIII-2556.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19864
 Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 29 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 3, 6, 8, 9, 17, 23, 31 ir 32 straipsnių pakeitimo įstatymas
