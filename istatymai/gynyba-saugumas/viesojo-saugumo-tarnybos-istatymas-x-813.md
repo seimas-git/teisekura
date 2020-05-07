@@ -90,7 +90,9 @@ Straipsnio punkto pakeitimai:
 
 5) atlikti asmenų paiešką;
 
-6) sustiprinti Lietuvos policijos, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos, Priešgaisrinės apsaugos ir gelbėjimo departamento prie Vidaus reikalų ministerijos, Vadovybės apsaugos departamento prie Vidaus reikalų ministerijos, Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos pajėgas ir padėti šioms institucijoms įgyvendinant pavestas funkcijas;
+6) sustiprinti Lietuvos policijos, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos, Priešgaisrinės apsaugos ir gelbėjimo departamento prie Vidaus reikalų ministerijos, Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos, Lietuvos Respublikos vadovybės apsaugos tarnybos pajėgas ir padėti šioms institucijoms įgyvendinant pavestas funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2926](../../pakeitimai/2020/XIII-2926.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10935
 
 7) ginti valstybę karo atveju;
 
@@ -410,7 +412,7 @@ Vyriausybė per 6 mėnesius nuo šio įstatymo įsigaliojimo:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -438,3 +440,8 @@ Lietuvos Respublikos viešojo saugumo tarnybos įstatymo Nr. X-813 14 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2157](../../pakeitimai/2019/XIII-2157.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09410
 Lietuvos Respublikos viešojo saugumo tarnybos įstatymo Nr. X-813 2 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2926](../../pakeitimai/2020/XIII-2926.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10935
+Lietuvos Respublikos viešojo saugumo tarnybos įstatymo Nr. X-813 6 straipsnio pakeitimo įstatymas
