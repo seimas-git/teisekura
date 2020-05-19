@@ -326,7 +326,9 @@ Papildyta straipsnio punktu:
 
 4. Iš Privalomojo sveikatos draudimo fondo biudžeto apmokama medicininė reabilitacija, slauga, socialinės paslaugos bei patarnavimai, priskirti asmens sveikatos priežiūrai, apima:
 
-1) slaugos ir socialines paslaugas bei patarnavimus, palaikomojo gydymo paslaugas slaugos ir palaikomojo gydymo ligoninėse Sveikatos apsaugos ministerijos nustatyta tvarka ir terminais, bet ne ilgiau kaip 120 dienų per kalendorinius metus;
+1) slaugos ir socialines paslaugas bei patarnavimus, palaikomojo gydymo paslaugas slaugos ir palaikomojo gydymo ligoninėse sveikatos apsaugos ministro nustatyta tvarka ir terminais, bet ne ilgiau kaip 120 dienų per kalendorinius metus. Į 120 dienų per kalendorinius metus terminą neįskaičiuojamas Vyriausybės paskelbtos ekstremaliosios situacijos ir karantino laikotarpis;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2940](../../pakeitimai/2020/XIII-2940.md), 2020-05-19, paskelbta TAR 2020-05-22, i. k. 2020-10980
 
 2) šio Įstatymo 11 straipsnyje numatytą medicininę reabilitaciją ir sanatorinį gydymą.
 
@@ -1738,3 +1740,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 2 ir 6 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2844](../../pakeitimai/2020/XIII-2844.md), 2020-04-07, paskelbta TAR 2020-04-10, i. k. 2020-07702
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6, 8 ir 18 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2940](../../pakeitimai/2020/XIII-2940.md), 2020-05-19, paskelbta TAR 2020-05-22, i. k. 2020-10980
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 9 straipsnio pakeitimo įstatymas
