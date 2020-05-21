@@ -286,7 +286,9 @@ Straipsnio punkto pakeitimai:
 
 14. Glaudus ryšys nustatomas vadovaujantis Reglamento (ES) Nr. 575/2013 4 straipsnio 1 dalies 38 punkte nurodytais kriterijais.
 
-15. Apie priimtą sprendimą dėl licencijos išdavimo ar atsisakymo ją išduoti pranešama juridinių asmenų registrui šio registro nuostatuose nustatyta tvarka ir paskelbiama priežiūros institucijos interneto svetainėje.
+15. Apie priimtą sprendimą dėl licencijos išdavimo ar atsisakymo ją išduoti paskelbiama priežiūros institucijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2959](../../pakeitimai/2020/XIII-2959.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11331
 
 16. Bankas turi teisę pradėti teikti finansines paslaugas tik gavęs licenciją ir įregistruotas juridinių asmenų registre arba, jei licencija išduodama ne steigiamam bankui, – tik gavęs licenciją ir įregistravęs atitinkamus pakeitimus juridinių asmenų registre.
 
@@ -312,9 +314,10 @@ Straipsnio punkto pakeitimai:
 
 3) bankas neįmoka pirmosios (avansinės) draudimo įmokos pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymą, jei jis privalo ją mokėti ar jeigu draudimas nutraukiamas.
 
-2. Apie licencijos atšaukimą ar jos galiojimo sustabdymą pranešama bankui, juridinių asmenų registrui šio registro nuostatų nustatyta tvarka, suinteresuotų Europos Sąjungos valstybių narių priežiūros institucijoms ir paskelbiama priežiūros institucijos interneto svetainėje.
+2. Apie licencijos atšaukimą ar jos galiojimo sustabdymą pranešama bankui, suinteresuotų Europos Sąjungos valstybių narių priežiūros institucijoms ir paskelbiama priežiūros institucijos interneto svetainėje.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
+[Nr. XIII-2959](../../pakeitimai/2020/XIII-2959.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11331
 
 3. Priežiūros institucijos sprendimas atšaukti licenciją turi būti motyvuotas.
 
@@ -508,7 +511,9 @@ Straipsnio naikinimas:
 
 5) užsienio valstybėje, kurios jurisdikcijai priklauso užsienio bankas, filialų priežiūros atlikimo tvarka ir reikalavimai neužtikrina saugios ir patikimos filialo veiklos arba gali trukdyti priežiūros institucijai atlikti savo funkcijas.
 
-8. Apie priimtą sprendimą išduoti licenciją ar jos neišduoti pranešama juridinių asmenų registrui šio registro nuostatų nustatyta tvarka ir paskelbiama priežiūros institucijos interneto svetainėje.
+8. Apie priimtą sprendimą išduoti licenciją ar jos neišduoti paskelbiama priežiūros institucijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2959](../../pakeitimai/2020/XIII-2959.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11331
 
 9. Licenciją gavęs užsienio banko filialas visada turi atitikti reikalavimus, kurie yra nustatyti licencijai gauti. Užsienio banko filialas šio Įstatymo ir priežiūros institucijos teisės aktų nustatytais atvejais ir tvarka privalo informuoti priežiūros instituciją apie duomenų, kurie buvo pateikti leidimui įsteigti filialą ir licencijai gauti, pasikeitimus.
 
@@ -589,7 +594,9 @@ Straipsnio pakeitimai:
 
 3) užsienio valstybės, kurios jurisdikcijai priklauso užsienio bankas, priežiūros institucija prieštarauja atstovybės steigimui Lietuvos Respublikoje.
 
-6. Apie priimtą sprendimą išduoti leidimą užsienio banko atstovybės veiklai ar jo neišduoti priežiūros institucija raštu praneša juridinių asmenų registrui.
+6. Neteko galios nuo 2020-06-15
+Straipsnio dalies naikinimas:
+[Nr. XIII-2959](../../pakeitimai/2020/XIII-2959.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11331
 
 7. Užsienio banko atstovybė priežiūros institucijos teisės aktų nustatytais atvejais ir tvarka privalo informuoti priežiūros instituciją apie atstovybės įregistravimą juridinių asmenų registre ir duomenų, kurie buvo pateikti leidimui užsienio banko atstovybės veiklai gauti, pasikeitimus.
 
@@ -2531,3 +2538,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 87 straipsnių ir priedo pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 83, 85, 86, 87 straipsnių pakeitimo ir Įstatymo papildymo 85-1 straipsniu įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2959](../../pakeitimai/2020/XIII-2959.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11331
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 9, 10, 19 ir 22 straipsnių pakeitimo įstatymas
