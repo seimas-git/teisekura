@@ -32,6 +32,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2377](../../pakeitimai/2019/XIII-2377.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12799
 
 3. Chirurginė operacija – medicininė procedūra, kai gydytojas, siekdamas diagnozuoti, gydyti ar koreguoti ligos ar traumos pažeistų organų ir jų sistemų funkciją, medicinos prietaisais veikia paciento audinius ir (ar) organus, pažeisdamas audinių ir (ar) organų vientisumą.
+3 dalies redakcija nuo 2021-05-26:
+3. Chirurginė operacija – medicininė procedūra, kai gydytojas, siekdamas diagnozuoti, gydyti ar koreguoti ligos ar traumos pažeistų organų ir jų sistemų funkciją, medicinos priemonėmis veikia paciento audinius ir (ar) organus, pažeisdamas audinių ir (ar) organų vientisumą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2761](../../pakeitimai/2020/XIII-2761.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00045
 
 4. Diagnostikos ir gydymo metodika – universitetų, mokslo tiriamųjų įstaigų, gydytojų profesinių draugijų parengtas, medicinos mokslo ir praktikos įrodymais pagrįstas dokumentas, kuriuo nustatomi bendrieji sveikatos sutrikimų ir ligų diagnozavimo ir gydymo principai.
 
@@ -40,6 +44,10 @@ Straipsnio dalies pakeitimai:
 6. Diagnostikos ir gydymo tvarkos aprašas – sveikatos apsaugos ministro įsakymu patvirtintas dokumentas, kuriuo nustatoma diagnostikos ir gydymo, kompensuojamo iš Privalomojo sveikatos draudimo fondo biudžeto, tvarka.
 
 7. Invazinė ir (ar) intervencinė procedūra – medicininė procedūra, kai sveikatos priežiūros specialistas, siekdamas diagnozuoti, gydyti ar koreguoti organų ir jų sistemų funkciją, medicinos prietaisais veikia paciento audinius ir (ar) organus, pažeisdamas audinių ir (ar) organų vientisumą arba jo nepažeisdamas.
+7 dalies redakcija nuo 2021-05-26:
+7. Invazinė ir (ar) intervencinė procedūra – medicininė procedūra, kai sveikatos priežiūros specialistas, siekdamas diagnozuoti, gydyti ar koreguoti organų ir jų sistemų funkciją, medicinos priemonėmis veikia paciento audinius ir (ar) organus, pažeisdamas audinių ir (ar) organų vientisumą arba jo nepažeisdamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2761](../../pakeitimai/2020/XIII-2761.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00045
 
 8. Kokybiškos sveikatos priežiūros paslaugos – prieinamos, saugios, veiksmingos sveikatos stiprinimo, ligų prevencijos, diagnostikos, ligonių gydymo ir slaugos paslaugos, kurias tinkamam pacientui, tinkamu laiku, tinkamoje vietoje suteikia tinkamas sveikatos priežiūros specialistas ar sveikatos priežiūros specialistų komanda pagal šiuolaikinio medicinos ir slaugos mokslo lygį ir gerą patirtį, atsižvelgdami į paslaugos teikėjo galimybes ir paciento poreikius bei lūkesčius, juos tenkindami ar viršydami.
 
@@ -375,6 +383,10 @@ Straipsnio dalies pakeitimai:
 1) turtinės žalos:
 
 a) pagal tiesioginius nuostolius (patirtas išlaidas asmens sveikatos priežiūros paslaugoms, vaistiniams preparatams ir medicinos priemonėms (prietaisams), išskyrus apmokėtus Privalomojo sveikatos draudimo fondo, valstybės ar savivaldybės biudžeto lėšomis, kitas pagrįstas išlaidas;
+1 punkto a) papunkčio redakcija nuo 2021-05-26:
+a) pagal tiesioginius nuostolius (patirtas išlaidas asmens sveikatos priežiūros paslaugoms, vaistiniams preparatams ir medicinos priemonėms, išskyrus apmokėtus Privalomojo sveikatos draudimo fondo, valstybės ar savivaldybės biudžeto lėšomis, kitas pagrįstas išlaidas;
+Papunkčio pakeitimai:
+[Nr. XIII-2761](../../pakeitimai/2020/XIII-2761.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00045
 
 b) pagal netiesioginius nuostolius (negautas pajamas);
 
@@ -550,3 +562,13 @@ Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2703](../../pakeitimai/2019/XIII-2377--2020-01-01.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21552
 Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 2, 7, 8, 13, 20 straipsnių ir V skyriaus pakeitimo įstatymo Nr. XIII-2377 1, 4 ir 6 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2761](../../pakeitimai/2020/XIII-2761.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00045
+Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 2 ir 24 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2951](../../pakeitimai/2020/XIII-2761.md), 2020-05-21, paskelbta TAR 2020-05-25, i. k. 2020-11075
+Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 2 ir 24 straipsnių pakeitimo įstatymo Nr. XIII-2761 3 straipsnio pakeitimo įstatymas
