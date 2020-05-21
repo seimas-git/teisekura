@@ -206,7 +206,9 @@ CENTRINĖS KREDITO UNIJOS STEIGIMAS IR LICENCIJAVIMAS
 
 2) centrinė kredito unija neatitinka šio straipsnio 10 dalyje nustatytų reikalavimų.
 
-12. Apie priimtą sprendimą išduoti licenciją ar jos neišduoti pranešama Juridinių asmenų registrui Juridinių asmenų registro nuostatuose nustatyta tvarka ir paskelbiama priežiūros institucijos interneto svetainėje.
+12. Apie priimtą sprendimą išduoti licenciją ar jos neišduoti paskelbiama priežiūros institucijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2960](../../pakeitimai/2020/XIII-2960.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11333
 
 13. Centrinė kredito unija turi teisę pradėti teikti finansines paslaugas tik gavusi licenciją ir įregistruota Juridinių asmenų registre arba, jeigu licencija išduodama ne steigiamai centrinei kredito unijai, – tik gavusi licenciją ir įregistravusi atitinkamus pakeitimus Juridinių asmenų registre.
 
@@ -222,7 +224,9 @@ CENTRINĖS KREDITO UNIJOS STEIGIMAS IR LICENCIJAVIMAS
 
 3) centrinė kredito unija neįmoka pirmosios (avansinės) draudimo įmokos pagal Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymą (toliau – Indėlių ir įsipareigojimų investuotojams draudimo įstatymas), jeigu ji privalo ją mokėti ar jeigu draudimas nutraukiamas visam laikui.
 
-2. Apie licencijos atšaukimą ar jos galiojimo sustabdymą pranešama centrinei kredito unijai, Juridinių asmenų registrui Juridinių asmenų registro nuostatuose nustatyta tvarka ir paskelbiama priežiūros institucijos interneto svetainėje.
+2. Apie licencijos atšaukimą ar jos galiojimo sustabdymą pranešama centrinei kredito unijai ir paskelbiama priežiūros institucijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2960](../../pakeitimai/2020/XIII-2960.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11333
 
 3. Priežiūros institucijos sprendimas atšaukti centrinės kredito unijos licenciją turi būti motyvuotas.
 
@@ -1620,3 +1624,8 @@ Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 66, 68, 6
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2777](../../pakeitimai/2020/XIII-2777.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02012
 Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 4 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2960](../../pakeitimai/2020/XIII-2960.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11333
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 8 ir 9 straipsnių pakeitimo įstatymas
