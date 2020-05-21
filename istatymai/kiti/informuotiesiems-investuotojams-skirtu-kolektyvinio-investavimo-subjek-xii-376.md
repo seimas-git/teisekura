@@ -284,7 +284,9 @@ Straipsnio punkto pakeitimai:
 
 10. Priežiūros institucija, vertindama veiklos leidimą ketinančios gauti valdymo įmonės kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies savininkų tinkamumą ir tai pačiai įmonių grupei priklausančių įmonių vadovų reputaciją ir patirtį, gali šio straipsnio 9 dalyje nurodytais atvejais kreiptis į kitos valstybės narės priežiūros instituciją, kad ši pateiktų savo nuomonę.
 
-11. Apie valdymo įmonės ar investicinės bendrovės-valdytojos veiklos leidimo išdavimą ar jo galiojimo panaikinimą priežiūros institucija praneša Juridinių asmenų registro tvarkytojui, kitoms teisės aktuose nurodytoms institucijoms ir paskelbia viešai savo interneto svetainėje.
+11. Apie valdymo įmonės ar investicinės bendrovės-valdytojos veiklos leidimo išdavimą ar jo galiojimo panaikinimą priežiūros institucija paskelbia viešai savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2965](../../pakeitimai/2020/XIII-2965.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11345
 
 12. Šio straipsnio 2 dalies 4 punkte ir 3 dalies 6 punkte nurodytų dokumentų pateikti nereikia, jeigu jie yra valstybės registruose ar kitose valstybės informacinėse sistemose.
 
@@ -1360,7 +1362,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
 Lietuvos Respublikos
 informuotiesiems investuotojams skirtų
@@ -1420,3 +1422,8 @@ Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio invest
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2656](../../pakeitimai/2019/XIII-2656.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20828
 Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 pakeitimo įstatymo Nr. XIII-1873 1 ir 2 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2965](../../pakeitimai/2020/XIII-2965.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11345
+Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 9 straipsnio pakeitimo įstatymas
