@@ -325,7 +325,9 @@ Straipsnio punkto pakeitimai:
 
 16. Už kremavimo veiklos licencijos išdavimą, pakeitimą ar licencijos dublikato išdavimą imama Vyriausybės nustatyto dydžio valstybės rinkliava.
 
-17. Apie kremavimo veiklos licencijų išdavimą, pakeitimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir licencijų galiojimo panaikinimą Aplinkos ministerija ar jos įgaliota institucija praneša Juridinių asmenų registrui Juridinių asmenų registro nuostatuose nustatyta tvarka, skelbia leidinio „Valstybės žinios“ priede „Informaciniai pranešimai“ ir savo interneto svetainėje.
+17. Apie kremavimo veiklos licencijų išdavimą, pakeitimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir licencijų galiojimo panaikinimą Aplinkos ministerija ar jos įgaliota institucija skelbia savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2971](../../pakeitimai/2020/XIII-2971.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11356
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1044](../../pakeitimai/2010/XI-1044.md), 2010-09-30, Žin., 2010, Nr. 123-6259 (2010-10-18)
@@ -731,7 +733,7 @@ Nr. X-1684, 2008-07-03, Žin., 2008, Nr. 81-3185 (2008-07-17)
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                           VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                            VALDAS ADAMKUS
 
 Lietuvos Respublikos
 žmonių palaikų laidojimo
@@ -828,3 +830,8 @@ Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 2, 6, 7, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2194](../../pakeitimai/2019/XIII-2194.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09852
 Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 10 ir 24 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2971](../../pakeitimai/2020/XIII-2971.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11356
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 11-1 straipsnio pakeitimo įstatymas
