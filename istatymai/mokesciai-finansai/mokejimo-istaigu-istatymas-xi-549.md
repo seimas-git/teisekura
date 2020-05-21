@@ -308,7 +308,9 @@ Straipsnio dalies pakeitimai:
 
 8. Panaikinus licencijos galiojimą, ne vėliau kaip per 2 mėnesius mokėjimo įstaigos organai privalo priimti sprendimą likviduoti ar reorganizuoti mokėjimo įstaigą arba priimti sprendimą pakeisti veiklos rūšį ir atlikti atitinkamus įstatų, pavadinimo ir kitus reikiamus pakeitimus, susijusius su veiklos rūšies pakeitimu.
 
-9. Apie licencijos galiojimo panaikinimą arba sustabdymą ir sustabdymo panaikinimą priežiūros institucija skelbia savo interneto svetainėje ir pateikia šią informaciją Juridinių asmenų registro tvarkytojui. Apie licencijos galiojimo panaikinimą arba sustabdymą ir sustabdymo panaikinimą, įskaitant licencijos galiojimo panaikinimo ar sustabdymo priežastis, priežiūros institucija taip pat praneša Europos bankininkystės institucijai Europos Komisijos priimtų deleguotųjų teisės aktų, kaip nurodyta Direktyvos (ES) 2015/2366 15 straipsnio 4 ir 5 dalyse, nustatyta tvarka.
+9. Apie licencijos galiojimo panaikinimą arba sustabdymą ir sustabdymo panaikinimą priežiūros institucija skelbia savo interneto svetainėje. Apie licencijos galiojimo panaikinimą arba sustabdymą ir sustabdymo panaikinimą, įskaitant licencijos galiojimo panaikinimo ar sustabdymo priežastis, priežiūros institucija praneša Europos bankininkystės institucijai Europos Komisijos priimtų deleguotųjų teisės aktų, kaip nurodyta Direktyvos (ES) 2015/2366 15 straipsnio 4 ir 5 dalyse, nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2968](../../pakeitimai/2020/XIII-2968.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11349
 
 III SKYRIUS
 MOKĖJIMO ĮSTAIGOS VALDYMAS
@@ -898,7 +900,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
 Lietuvos Respublikos
 mokėjimo įstaigų įstatymo
@@ -949,3 +951,10 @@ Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1302](../../pakeitimai/2018/XIII-1093.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11307
 Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 pakeitimo įstatymo Nr. XIII-1093 1 ir 2 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2968](../../pakeitimai/2020/XIII-2968.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11349
+Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 8 straipsnio pakeitimo įstatymas
+
+part_64c05fba4ffc489eaa5dd6f26890429a_end
