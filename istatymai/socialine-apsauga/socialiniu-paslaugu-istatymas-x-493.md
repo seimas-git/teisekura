@@ -544,7 +544,9 @@ Licencijas išduoda, jų galiojimą sustabdo, galiojimo sustabdymą panaikina ir
 
 6. Licencija arba motyvuotas raštiškas atsisakymas išduoti licenciją turi būti pateikti įstaigai tiesiogiai, registruotu laišku ar pasirašyti saugiu elektroniniu parašu elektroninėmis priemonėmis arba per kontaktinį centrą per 30 dienų nuo visos informacijos, reikalingos licencijai išduoti, gavimo dienos.
 
-7. Socialinių paslaugų priežiūros departamentas privalo teisės aktų nustatyta tvarka pranešti Juridinių asmenų registrui apie licencijos išdavimą, jos galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą.
+7. Neteko galios nuo 2020-06-15
+Straipsnio dalies naikinimas:
+[Nr. XIII-2970](../../pakeitimai/2020/XIII-2970.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11353
 
 8. Apie licencijos išdavimą, jos galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą Socialinių paslaugų priežiūros departamentas skelbia savo interneto svetainėje.
 
@@ -1046,3 +1048,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 11, 13, 19 ir 31 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2292](../../pakeitimai/2019/XIII-2292.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12180
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 13 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2970](../../pakeitimai/2020/XIII-2970.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11353
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 23 straipsnio pakeitimo įstatymas
