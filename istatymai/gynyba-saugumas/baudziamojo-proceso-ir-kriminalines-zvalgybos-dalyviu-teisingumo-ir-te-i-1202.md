@@ -52,7 +52,9 @@ Apsaugos nuo nusikalstamo poveikio priemonės gali būti taikomos:
 Straipsnio punkto pakeitimai:
 [Nr. XI-2242](../../pakeitimai/2012/XI-2242.md), 2012-10-02, Žin., 2012, Nr. 122-6101 (2012-10-20), i. k. 1121010ISTA0XI-2242
 
-4) šio straipsnio 1–3 punktuose išvardytų asmenų tėvams (įtėviams), vaikams (įvaikiams), broliams, seserims, seneliams, vaikaičiams, sutuoktiniams ir sugyventiniams.
+4) šio straipsnio 1–3 punktuose išvardytų asmenų tėvams (įtėviams), vaikams (įvaikiams), broliams, seserims, seneliams, vaikaičiams, sutuoktiniams, sugyventiniams ir išlaikytiniams.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2977](../../pakeitimai/2020/XIII-2977.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11676
 
 5 straipsnis. Apsaugos nuo nusikalstamo poveikio priemonių taikymo pagrindai
 
@@ -234,7 +236,7 @@ Apsaugos nuo nusikalstamo poveikio priemonės finansuojamos iš valstybės biud�
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -262,3 +264,8 @@ Lietuvos Respublikos baudžiamojo proceso ir operatyvinės veiklos dalyvių, tei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-492](../../pakeitimai/2017/XIII-492.md), 2017-06-22, paskelbta TAR 2017-06-28, i. k. 2017-10913
 Lietuvos Respublikos baudžiamojo proceso ir kriminalinės žvalgybos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio įstatymo Nr. I-1202 2 straipsnio pakeitimo ir ketvirtojo skirsnio pripažinimo netekusiu galios įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2977](../../pakeitimai/2020/XIII-2977.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11676
+Lietuvos Respublikos baudžiamojo proceso ir kriminalinės žvalgybos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio įstatymo Nr. I-1202 4 straipsnio pakeitimo įstatymas
