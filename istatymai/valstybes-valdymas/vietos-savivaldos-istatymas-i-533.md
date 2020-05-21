@@ -184,7 +184,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-602](../../pakeitimai/2017/XIII-443.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12175
 
-12) socialinių paslaugų planavimas ir teikimas, socialinių paslaugų įstaigų steigimas, išlaikymas ir bendradarbiavimas su nevyriausybinėmis organizacijomis;
+12) socialinių paslaugų teikimo užtikrinimas planuojant ir organizuojant socialines paslaugas, kontroliuojant bendrųjų socialinių paslaugų ir socialinės priežiūros kokybę, taip pat socialinių paslaugų įstaigų steigimas ir išlaikymas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2946](../../pakeitimai/2020/XIII-2946.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11672
 
 13) gyventojų bendrosios kultūros ugdymas ir etnokultūros puoselėjimas (dalyvavimas kultūros plėtros projektuose, muziejų, teatrų, kultūros centrų ir kitų kultūros įstaigų steigimas, reorganizavimas, pertvarkymas, likvidavimas ir jų veiklos priežiūra, savivaldybių viešųjų bibliotekų steigimas, reorganizavimas, pertvarkymas ir jų veiklos priežiūra);
 
@@ -2893,3 +2895,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13, 14 ir 15 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2829](../../pakeitimai/2020/XIII-2829.md), 2020-03-31, paskelbta TAR 2020-04-02, i. k. 2020-06898
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 13, 14 ir 15 straipsnių pakeitimo įstatymas
+
+46.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2946](../../pakeitimai/2020/XIII-2946.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11672
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 straipsnio pakeitimo įstatymas
