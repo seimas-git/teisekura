@@ -37,7 +37,9 @@ BENDROSIOS NUOSTATOS
 
 10. Valstybės tarnautojas – fizinis asmuo, einantis pareigas valstybės tarnyboje.
 
-11. Valstybės tarnyba – valstybės ir savivaldybių institucijose ir įstaigose pareigas einančių asmenų profesinė veikla, kuria atliekamos viešojo administravimo funkcijos ir (arba) padedama valstybės ar vietos valdžią įgyvendinantiems asmenims atlikti jiems nustatytas funkcijas, išskyrus ūkinio ir (ar) techninio pobūdžio funkcijas.
+11. Valstybės tarnyba – valstybės ir savivaldybių institucijose ir įstaigose pareigas einančių asmenų profesinė veikla, kuria atliekamos viešojo administravimo funkcijos arba užtikrinamas diplomatinės tarnybos institucijų funkcionavimas, arba padedama valstybės ar vietos valdžią įgyvendinantiems asmenims atlikti jiems nustatytas funkcijas, išskyrus ūkinio ir (ar) techninio pobūdžio funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2989](../../pakeitimai/2020/XIII-2989.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12821
 
 3 straipsnis. Pagrindiniai valstybės tarnautojų veiklos ir tarnybinės etikos principai
 
@@ -2224,3 +2226,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 3, 9, 16, 18, 19, 32, 33, 34, 48, 53, 54 straipsnių, 2 priedo pakeitimo ir Įstatymo papildymo 33-1 straipsniu įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2989](../../pakeitimai/2020/XIII-2989.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12821
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 2 straipsnio pakeitimo įstatymas
