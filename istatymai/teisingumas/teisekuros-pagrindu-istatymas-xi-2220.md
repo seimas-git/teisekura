@@ -346,22 +346,27 @@ Straipsnio dalies pakeitimai:
 
 1. Rengiant teisės akto, kuriuo numatoma reglamentuoti iki tol nereglamentuotus santykius, taip pat kuriuo iš esmės keičiamas teisinis reguliavimas, projektą, privalo būti atliekamas numatomo teisinio reguliavimo poveikio vertinimas. Šio vertinimo išsamumas turi būti proporcingas galimoms numatomo teisinio reguliavimo pasekmėms. Sprendimą dėl numatomo teisinio reguliavimo poveikio vertinimo priima teisės akto projekto rengėjas.
 
-2. Atliekant numatomo teisinio reguliavimo poveikio vertinimą, nustatomas galimas teigiamas ir neigiamas poveikis to teisinio reguliavimo sričiai, asmenims ar jų grupėms, kuriems bus taikomas numatomas teisinis reguliavimas. Atsižvelgiant į teisės akte numatomo naujo teisinio reguliavimo pobūdį, mastą, turi būti įvertinamas poveikis ekonomikai, konkurencijai, valstybės finansams, socialinei aplinkai, viešajam administravimui, teisinei sistemai, kriminogeninei situacijai, korupcijos mastui, aplinkai, administracinei naštai, regionų plėtrai ir kitoms sritims.
+2. Atliekant numatomo teisinio reguliavimo poveikio vertinimą, nustatomas galimas teigiamas ir neigiamas poveikis to teisinio reguliavimo sričiai, asmenims ar jų grupėms, kuriems bus taikomas numatomas teisinis reguliavimas. Atsižvelgiant į teisės akte numatomo naujo teisinio reguliavimo pobūdį, mastą, turi būti įvertinamas poveikis ekonomikai, konkurencijai, valstybės finansams, socialinei aplinkai, viešajam administravimui, teisinei sistemai, kriminogeninei situacijai, korupcijos mastui, aplinkai, administracinei naštai, regionų plėtrai, reglamentuojamoms profesijoms ir kitoms sritims.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2220](../../pakeitimai/2019/XIII-1743--2019-07-01.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10162
+[Nr. XIII-2986](../../pakeitimai/2020/XIII-2986.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12791
 
 3. Įstatymo ar kito Seimo teisės akto projekte numatomo teisinio reguliavimo poveikio vertinimo rezultatai pateikiami aiškinamajame rašte arba atskiru dokumentu. Rengiant kitus teisės aktų projektus, numatomo teisinio reguliavimo poveikio vertinimo rezultatai pateikiami Vyriausybės ar jos įgaliotos institucijos, savivaldybės tarybos ar jos įgaliotos institucijos nustatyta tvarka.
 
-16 straipsnis. Numatomo teisinio reguliavimo poveikio korupcijos mastui vertinimas
+16 straipsnis. Numatomo teisinio reguliavimo poveikio korupcijos mastui, konkurencijai ir reglamentuojamoms profesijoms vertinimas
 
-Numatomo teisinio reguliavimo poveikio korupcijos mastui vertinimas (teisės aktų ar jų projektų antikorupcinis vertinimas) atliekamas Lietuvos Respublikos korupcijos prevencijos įstatymo nustatytais atvejais. Šio vertinimo tvarką nustato Vyriausybė.
+1. Numatomo teisinio reguliavimo poveikio korupcijos mastui vertinimas (teisės aktų ar jų projektų antikorupcinis vertinimas) atliekamas Lietuvos Respublikos korupcijos prevencijos įstatymo nustatytais atvejais. Šio vertinimo tvarką nustato Vyriausybė.
 
-161 straipsnis. Numatomo teisinio reguliavimo poveikio konkurencijai vertinimas
+2. Lietuvos Respublikos konkurencijos įstatymo nustatytais atvejais teisės aktų projektų rengėjai atlieka teisės aktų projektų poveikio konkurencijai vertinimą. Šio vertinimo tvarką nustato Vyriausybė.
 
-Lietuvos Respublikos konkurencijos įstatymo nustatytais atvejais teisės aktų projektų rengėjai atlieka teisės aktų projektų poveikio konkurencijai vertinimą. Šio vertinimo tvarką nustato Vyriausybė.
+3. Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo nustatytais atvejais teisės aktų projektų rengėjai atlieka teisės aktų projektų, susijusių su reglamentuojamomis profesijomis, proporcingumo vertinimą. Šio vertinimo tvarką nustato Vyriausybė.
 
-Papildyta straipsniu:
-[Nr. XIII-2220](../../pakeitimai/2019/XIII-1743--2019-07-01.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10162
+Straipsnio pakeitimai:
+[Nr. XIII-2986](../../pakeitimai/2020/XIII-2986.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12791
+
+161 straipsnis. Neteko galios nuo 2020-07-30
+Straipsnio naikinimas:
+[Nr. XIII-2986](../../pakeitimai/2020/XIII-2986.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12791
 
 17 straipsnis. Teisės aktų projektų rengimas elektroniniu būdu Teisės aktų informacinėje sistemoje
 
@@ -662,3 +667,8 @@ Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 15 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3085](../../pakeitimai/2020/XIII-3085.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14360
 Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 20 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2986](../../pakeitimai/2020/XIII-2986.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12791
+Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 15, 16 straipsnių pakeitimo ir 16-1 straipsnio pripažinimo netekusiu galios įstatymas
