@@ -38,6 +38,10 @@ Straipsnio dalies pakeitimai:
 
 2. Atsinaujinančių išteklių energija – energija iš atsinaujinančių neiškastinių išteklių: vėjo, saulės energija, aeroterminiai, geoterminiai, hidroterminiai ištekliai ir vandenynų energija, hidroenergija, biomasė, biodujos, įskaitant sąvartynų ir nuotekų perdirbimo įrenginių dujas, taip pat kitų atsinaujinančių neiškastinių išteklių, kurių panaudojimas technologiškai yra galimas dabar arba bus galimas ateityje, energija.
 
+21. Atsinaujinančių išteklių energijos bendrija – teisinis statusas, suteikiamas šiame įstatyme nurodytos teisinės formos juridiniam asmeniui, kuris atitinka šiame įstatyme nustatytus kriterijus ir kuris nuosavybės teise valdo ir plėtoja energijos iš atsinaujinančių išteklių gamybos įrenginius ir turi teisę juose gaminti energiją, ją vartoti, kaupti energijos kaupimo įrenginiuose ir parduoti.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
+
 3. Energijos iš atsinaujinančių išteklių gamybos įrenginys – iš atsinaujinančių energijos išteklių elektros ir (ar) šilumos energiją, ir (ar) vėsumos energiją gaminantis įrenginys.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
@@ -62,9 +66,11 @@ Straipsnio dalies pakeitimai:
 
 13. Centralizuotas šilumos ar vėsumos energijos tiekimas – šilumos energijos garų, karšto vandens ar ataušintų skysčių pavidalu iš centrinio gamybos šaltinio pristatymas ir pardavimas vartotojams.
 
-131. Didžiausioji elektros energijos iš atsinaujinančių išteklių kaina (toliau – didžiausioji kaina) – šiame įstatyme nustatyta tvarka ir sąlygomis apskaičiuojama elektros energijos kaina, kurią kaip didžiausią elektros energijos iš atsinaujinančių išteklių gamintojams nustato Valstybinė kainų ir energetikos kontrolės komisija ir į kurią atsižvelgiama šios energijos gamintojams išmokant viešuosius interesus atitinkančių paslaugų lėšas už pagamintą ir į elektros tinklus patiektą elektros energiją.
+131. Didžiausioji elektros energijos iš atsinaujinančių išteklių kaina (toliau – didžiausioji kaina) – šiame įstatyme nustatyta tvarka ir sąlygomis apskaičiuojama elektros energijos kaina, kurią kaip didžiausią elektros energijos iš atsinaujinančių išteklių gamintojams nustato Valstybinė energetikos reguliavimo taryba ir į kurią atsižvelgiama šios energijos gamintojams išmokant viešuosius interesus atitinkančių paslaugų lėšas už pagamintą ir į elektros tinklus patiektą elektros energiją.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 14. Elektrinė – elektros energijos gamintojo nuosavybės ar kita teise valdoma visuma tarpusavyje technologiškai susijusių įrenginių ir jų technologinių priklausinių elektros energijai gaminti ar elektros ir šilumos energijai gaminti bendrosios gamybos būdu. Saulės šviesos energijos elektrinėje esantys moduliai ir jų generuojamai galiai priskiriami technologiniai įrenginiai yra kilnojamieji daiktai.
 Straipsnio dalies pakeitimai:
@@ -85,18 +91,21 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-406](../../pakeitimai/2017/XIII-406.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09791
 
-19. Elektros energijos iš atsinaujinančių išteklių atskaitinė kaina (toliau – atskaitinė kaina) – Valstybinės kainų ir energetikos kontrolės komisijos nustatoma elektros energijos iš atsinaujinančių išteklių kaina, naudojama didžiausiam galimam elektros energijos iš atsinaujinančių išteklių kainos priedui nustatyti.
+19. Elektros energijos iš atsinaujinančių išteklių atskaitinė kaina (toliau – atskaitinė kaina) – Valstybinės energetikos reguliavimo tarybos nustatoma elektros energijos iš atsinaujinančių išteklių kaina, naudojama didžiausiam galimam elektros energijos iš atsinaujinančių išteklių kainos priedui nustatyti.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 191. Elektros energijos iš atsinaujinančių išteklių kainos priedas (toliau – kainos priedas) – šiame įstatyme nustatyta tvarka ir sąlygomis elektros energijos gamintojo iš viešuosius interesus atitinkančių paslaugų lėšų gaunamos papildomos pajamos už pagamintą ir į elektros tinklus patiektą elektros energijos iš atsinaujinančių išteklių vienetą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 
-192. Elektros energijos gamybos iš atsinaujinančių išteklių skatinimo kvotų paskirstymo tvarkaraštis (toliau – tvarkaraštis) – Lietuvos Respublikos Vyriausybės tvirtinamas tvarkaraštis, kuriame nustatomas trejų metų elektros energijos gamybos iš atsinaujinančių išteklių skatinimo kvotų paskirstymo dažnumas, apimtis ir elektros energijos iš atsinaujinančių išteklių kainos priedo mokėjimo laikotarpiu gamintojams planuojamos skirti viešuosius interesus atitinkančių paslaugų lėšos už pagamintą ir į elektros tinklus patiektą elektros energiją iš atsinaujinančių išteklių.
+192. Elektros energijos gamybos iš atsinaujinančių išteklių skatinimo kvotų paskirstymo tvarkaraštis (toliau – tvarkaraštis) – Lietuvos Respublikos Vyriausybės priimamas teisės aktas, kuriame nustatomos penkerių metų informacijos apie planuojamus organizuoti elektros energijos gamybos iš atsinaujinančių išteklių skatinimo kvotų paskirstymo aukcionus (toliau – aukcionas) paskelbimo datos, aukcionuose planuojamo paskirstyti metinio elektros energijos gamybos kiekio apimtis ir elektros energijos iš atsinaujinančių išteklių kainos priedo mokėjimo laikotarpiu gamintojams planuojamos skirti viešuosius interesus atitinkančių paslaugų lėšos už pagamintą ir į elektros tinklus patiektą elektros energiją iš atsinaujinančių išteklių.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 20. Elektros įrenginių prijungimo prie elektros tinklų taškas (toliau – prijungimo taškas) – elektros tinkluose tiksliai nurodytas taškas, kuriame elektros tinklų naudotojo įrenginiai prijungiami prie elektros energijos perdavimo sistemos ir (ar) elektros energijos skirstomųjų tinklų. Prijungimo taško vieta nustatoma nuosavybės ribų akte ir, jei nenurodyta kitaip, sutampa su šiame akte nustatyta elektros tinklų operatoriaus ir jų naudotojo elektros tinklų nuosavybės riba. Prijungimo taške esančius elektros tinklų įrenginius nuosavybės teise ar kitais teisėtais pagrindais valdo elektros tinklų operatorius.
 
@@ -108,9 +117,10 @@ Papildyta straipsnio dalimi:
 
 24. Energijos gamybos įrenginio pajėgumas – elektros, šilumos ar vėsumos energijos gamybos įrenginio galimybė pasiekti tam tikrą galią įprastomis darbo sąlygomis, neatsižvelgiant į laiko ribojimus ar trumpalaikius nuokrypius.
 
-25. Energijos iš atsinaujinančių išteklių gamintojas (toliau – gamintojas) – asmuo, eksploatuojantis energijos iš atsinaujinančių išteklių gamybos įrenginį ir jame gaminantis elektros, šilumos ir (ar) vėsumos energiją bei turintis (jeigu tai privaloma pagal įstatymus) atitinkamą leidimą, licenciją ar atestatą verstis šia veikla.
+25. Energijos iš atsinaujinančių išteklių gamintojas (toliau – gamintojas) – asmuo, eksploatuojantis energijos iš atsinaujinančių išteklių gamybos įrenginį (įrenginius) ir jame (juose) gaminantis elektros, šilumos ir (ar) vėsumos energiją bei turintis (jeigu tai privaloma pagal įstatymus) atitinkamą leidimą, licenciją ar atestatą verstis šia veikla. Šiame ir kituose įstatymuose vartojama energijos iš atsinaujinančių išteklių gamintojo sąvoka apima ir atsinaujinančių išteklių energijos bendrijas, jeigu konkrečiame atitinkamo įstatymo straipsnyje nenustatyta kitaip.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 26. Energijos iš atsinaujinančių išteklių gamybos įrenginių prijungimo prie energetikos tinklų išlaidos (toliau – prijungimo išlaidos) – pinigų suma, reikalinga energijos iš atsinaujinančių išteklių gamybos įrenginiams prijungti prie energetikos tinklų operatoriaus valdomų tinklų.
 Straipsnio dalies pakeitimai:
@@ -241,17 +251,28 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 
-21. Šio straipsnio 2 dalies 2 ir 3 punktuose numatytos skatinimo priemonės asmenims taikomos tik tuo atveju, kai jie šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka įgyja ir turi teisę į šio straipsnio 2 dalies 1 punkte numatytą skatinimo priemonę.
+21. Šio straipsnio 2 dalies 2 punkte nurodyta skatinimo priemonė asmenims, išskyrus atsinaujinančių išteklių energijos bendrijas, ir 3 punkte nurodyta skatinimo priemonė asmenims taikomos tik tuo atveju, kai jie šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka įgyja ir turi teisę į šio straipsnio 2 dalies 1 punkte numatytą skatinimo priemonę. Šio straipsnio 2 dalies 2 punkte nurodyta skatinimo priemonė atsinaujinančių išteklių energijos bendrijoms taikoma Elektros energetikos įstatymo 31 straipsnio 2 dalyje ir 39 straipsnio 2 dalyje nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 3. Dėl elektros energijos gamintojų atleidimo nuo atsakomybės už pagamintos elektros energijos balansavimą ir (ar) elektrinės gamybos pajėgumų rezervavimą po skatinimo laikotarpio sprendžia Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė) visiems gamintojams bendrai tam naudodama turimą infrastruktūrą ir įrenginius.
 
-4. Skatinimo priemonių taikymo tvarką ir sąlygas, kiek jų nereglamentuoja šis ir (ar) kiti įstatymai, vadovaudamasi šio įstatymo reikalavimais, nustato Vyriausybė.
+31. Gamintojas, kuriam taikomas fiksuotas tarifas, negali didinti turimos elektrinės įrengtosios galios skatinimo laikotarpiu, jeigu ją padidinus nėra galimybės įrengti atskiro elektros energijos apskaitos prietaiso elektros energijos kiekiui, generuojamam dėl elektrinės įrengtosios galios padidinimo, apskaičiuoti arba iš anksto iki elektrinės įrengtosios galios padidinimo su elektros tinklų operatoriumi, prie kurio valdomų tinklų yra prijungta elektrinė, Vyriausybės įgaliotos institucijos nustatyta tvarka nėra suderintas kitas technologiškai pagrįstas ir teisės aktų reikalavimus atitinkantis apskaitos būdas, leidžiantis tinklų operatoriui atskirai nustatyti elektros energijos kiekį, generuojamą dėl elektrinės įrengtosios galios padidinimo.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
+
+4. Neteko galios nuo 2020-05-31.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 5. Aplinkai nekenksmingų technologijų plėtrai, naudojant atsinaujinančius energijos išteklius energijos gamybai, Vyriausybė nutarimu gali suteikti bandomojo projekto statusą.
+
+6. Šio straipsnio 2 dalies 4 punkte numatyta skatinimo priemonė elektros energijos gamintojams, vykdantiems bandomuosius vėjo elektrinių projektus, taikoma projekto vykdymo laikotarpiu, tačiau ne ilgiau negu 5 metus. Skatinimo priemonės taikymo laikotarpis skaičiuojamas nuo leidimo gaminti elektros energiją išdavimo dienos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 ANTRASIS SKIRSNIS
 VEIKLOS ATSINAUJINANČIŲ IŠTEKLIŲ ENERGETIKOS SEKTORIUJE VALDYMAS
@@ -274,11 +295,15 @@ Atsinaujinančių išteklių energetikos sektorių šio įstatymo nustatyta tvar
 
 7) Žemės ūkio ministerija;
 
-8) Valstybinė kainų ir energetikos kontrolės komisija;
+8) Valstybinė energetikos reguliavimo taryba;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-9) Valstybinė energetikos inspekcija prie Energetikos ministerijos;
+9) neteko galios  nuo 2020-05-31;
 Papildyta straipsnio punktu:
 [Nr. XII-2231](../../pakeitimai/2015/XII-2231.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00089
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 10) savivaldybės.
 Straipsnio punkto numeracijos pakeitimas:
@@ -489,56 +514,51 @@ Straipsnio punkto pakeitimai:
 
 5) atlieka kitas šio ir kitų įstatymų nustatytas ar Vyriausybės pavestas funkcijas.
 
-11 straipsnis. Valstybinės kainų ir energetikos kontrolės komisijos kompetencija
+11 straipsnis. Valstybinės energetikos reguliavimo tarybos kompetencija
 
-Valstybinė kainų ir energetikos kontrolės komisija:
+Valstybinė energetikos reguliavimo taryba:
 
 1) tvirtina didžiausiosios kainos ir atskaitinės kainos nustatymo metodiką;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
-[Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 
 2) tvirtina didžiausiąją kainą ir atskaitinę kainą, kontroliuoja, kaip jos taikomos;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 
-3) nustato elektros energijos, suvartojamos šilumos siurblių (turinčių į kompresorių patenkančios elektros energijos apskaitą) darbui, lengvatinius tarifus;
+3) nustato elektros energijos, suvartojamos šilumos siurblių (turinčių į kompresorių patenkančios elektros energijos apskaitos prietaisus) darbui, lengvatinius tarifus;
 
-4) tvirtina energetikos tinklų optimizavimo, plėtros ir rekonstravimo sąnaudas bei papildomas energetikos tinklų operatoriaus sąnaudas, susijusias su atsinaujinančių energijos išteklių naudojimo plėtra;
+4) tvirtina energetikos tinklų optimizavimo, plėtros ir rekonstravimo sąnaudas bei papildomas energetikos tinklų operatoriaus sąnaudas, susijusias su atsinaujinančių išteklių naudojimo plėtra;
 
 5) derina šio įstatymo 14 straipsnio 7 dalyje nurodytą Pasinaudojimo elektros tinklais tvarkos aprašą;
 
 6) nagrinėja šio įstatymo 64 straipsnio 1 dalyje nurodytus skundus;
 
-7) Neteko galios nuo 2016-03-01
-Straipsnio punkto naikinimas:
-[Nr. XII-2231](../../pakeitimai/2015/XII-2231.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00089
+7) tvirtina ketinimų protokolo pavyzdinę formą;
 
-8) tvirtina ketinimų protokolo pavyzdinę formą;
+8) nustato šilumos supirkimo iš nepriklausomų šilumos gamintojų tvarką ir sąlygas;
 
-9) nustato šilumos supirkimo iš nepriklausomų šilumos gamintojų tvarką ir sąlygas;
+9) nustato dujų iš atsinaujinančių energijos išteklių supirkimo į gamtinių dujų sistemą kainą;
 
-10) nustato dujų iš atsinaujinančių energijos išteklių supirkimo į gamtinių dujų sistemą kainą;
+10) prižiūri ir kontroliuoja, kaip biodujų gamintojams suteikiama teisė prijungti savo įrenginius prie gamtinių dujų sistemos, kaip taikomos prijungimo įmokos ir biodujų supirkimo skaidrumą;
 
-11) prižiūri ir kontroliuoja, kaip biodujų gamintojams suteikiama teisė prijungti savo įrenginius prie gamtinių dujų sistemos, kaip taikomos prijungimo įmokos ir biodujų supirkimo skaidrumą;
+11) rengia ir tvirtina skatinimo kvotų paskirstymo aukcionų nuostatus;
 
-12) rengia ir tvirtina skatinimo kvotų paskirstymo aukcionų nuostatus;
+12) skelbia ir organizuoja skatinimo kvotų paskirstymo aukcionus;
 
-13) skelbia ir organizuoja skatinimo kvotų paskirstymo aukcionus (toliau – aukcionas);
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+13) nustato įrengtos saulės šviesos energijos elektrinės technologinį tipą;
+
+14) prižiūri ir kontroliuoja, ar energijos tiekėjas savo galutiniams vartotojams teikia informaciją apie tai, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį sudaro atsinaujinančių išteklių energija;
+Papildyta straipsnio punktu:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 14) atlieka kitas šio įstatymo nustatytas funkcijas.
 
 Straipsnio pakeitimai:
 [Nr. XII-169](../../pakeitimai/2013/XII-169.md), 2013-01-17, Žin., 2013, Nr. 12-560 (2013-02-01)
 
-111 straipsnis. Valstybinės energetikos inspekcijos prie Energetikos ministerijos kompetencija
+Straipsnio pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-Valstybinė energetikos inspekcija prie Energetikos ministerijos nustato įrengtos saulės šviesos energijos elektrinės technologinį tipą, atlieka kitas šio ir kitų įstatymų nustatytas funkcijas atsinaujinančių išteklių energetikos sektoriuje.
-
-Papildyta straipsniu:
-[Nr. XII-2231](../../pakeitimai/2015/XII-2231.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00089
+111 straipsnis. Neteko galios nuo 2020-05-31
+Straipsnio naikinimas:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 12 straipsnis. Savivaldybių kompetencija
 
@@ -563,17 +583,17 @@ TREČIASIS SKIRSNIS
 ELEKTROS ENERGIJOS GAMYBOS IŠ ATSINAUJINANČIŲ ENERGIJOS IŠTEKLIŲ SKATINIMAS, PLANAVIMAS, PLĖTRA.
 ELEKTRINIŲ PRIJUNGIMAS PRIE ELEKTROS TINKLŲ
 
-13 straipsnis. Atsinaujinančių energijos išteklių naudojimo elektros energijai gaminti plėtra
+13 straipsnis. Atsinaujinančių išteklių naudojimo elektros energijai gaminti plėtra
 
-1. Atsinaujinančių energijos išteklių naudojimo elektros energijai gaminti plėtra yra vienas iš strateginių valstybės energetikos politikos tikslų.
+1. Atsinaujinančių išteklių naudojimo elektros energijai gaminti plėtra yra vienas iš strateginių valstybės energetikos politikos tikslų.
 
 2. Siekiant šio įstatymo 1 straipsnio 5 dalies 2 punkte nurodyto uždavinio, iki 2025 metų pagamintas metinis elektros energijos iš atsinaujinančių išteklių kiekis, apskaičiuojamas šio straipsnio 5 dalyje nustatyta tvarka, turi sudaryti ne mažiau kaip 5 TWh, nepaisant elektros energijos gamybai naudojamos ar planuojamos naudoti atsinaujinančių energijos išteklių rūšies.
 
-3. Šio straipsnio 5 dalyje nustatyta tvarka apskaičiavus, kad gamintojų pagamintas metinis elektros energijos iš atsinaujinančių išteklių kiekis sudaro 5 TWh ir daugiau, asmenys turi teisę statyti ar įrengti atsinaujinančius energijos išteklius naudojančias elektrines, kuriose pagamintai elektros energijai netaikomos šio įstatymo 3 straipsnyje nurodytos skatinimo priemonės.
+3. Šio straipsnio 5 dalyje nustatyta tvarka apskaičiavus, kad gamintojų pagamintas ir planuojamas pagaminti metinis elektros energijos iš atsinaujinančių išteklių kiekis sudaro 5 TWh ir daugiau, asmenys turi teisę statyti ar įrengti atsinaujinančius išteklius naudojančias elektrines, kuriose pagamintai elektros energijai netaikomos šio įstatymo 3 straipsnyje nurodytos skatinimo priemonės. Šioje dalyje nurodytas metinis elektros energijos iš atsinaujinančių išteklių gamybos kiekis netaikomas elektros energiją iš atsinaujinančių išteklių gaminančių vartotojų (toliau – gaminantis vartotojas) veiklos plėtrai.
 
 4. Kai elektrinių metinis elektros energijos iš atsinaujinančių išteklių gamybos kiekis, apskaičiuojamas šio straipsnio 5 dalyje nustatyta tvarka, pasiekia šio straipsnio 3 dalyje nurodytą gamybos kiekį, pradėtas aukcionas užbaigiamas vadovaujantis šiuo įstatymu ir jo įgyvendinamaisiais teisės aktais, o naujas aukcionas tvarkaraštyje nurodytais terminais neorganizuojamas.
 
-5. Vertinant, kiek elektros energijos pagaminta ir planuojama pagaminti siekiant šio straipsnio 3 dalyje nurodyto kiekio, elektrinių elektros energijos iš atsinaujinančių išteklių gamybos kiekis apskaičiuojamas įvertinant asmenų, kuriems taikomos ir kuriems netaikomos šio įstatymo 3 straipsnyje nurodytos skatinimo priemonės, ir elektros energiją iš atsinaujinančių išteklių gaminančių vartotojų (toliau – gaminantis vartotojas):
+5. Vertinant, kiek elektros energijos pagaminta ir planuojama pagaminti siekiant šio straipsnio 3 dalyje nurodyto kiekio, elektrinių elektros energijos iš atsinaujinančių išteklių gamybos kiekis apskaičiuojamas įvertinant asmenų, kuriems taikomos ir kuriems netaikomos šio įstatymo 3 straipsnyje nurodytos skatinimo priemonės, ir gaminančių vartotojų:
 
 1) elektrinėse, ilgiau kaip metus gaminančiose elektros energiją, praėjusiais kalendoriniais metais pagamintą elektros energijos iš atsinaujinančių išteklių kiekį;
 
@@ -581,17 +601,16 @@ ELEKTRINIŲ PRIJUNGIMAS PRIE ELEKTROS TINKLŲ
 
 3) elektrinėse, trumpiau kaip metus gaminančiose elektros energiją, planuojamą pagaminti metinį elektros energijos iš atsinaujinančių išteklių kiekį.
 
-6. Valstybinė energetikos inspekcija prie Energetikos ministerijos, vadovaudamasi Vyriausybės įgaliotos institucijos nustatyta tvarka, vieną kartą per metus iki einamųjų metų kovo 1 dienos apskaičiuoja pagamintą ir planuojamą pagaminti elektros energijos iš atsinaujinančių išteklių kiekį ir informaciją apie tai skelbia savo interneto svetainėje.
+6. Valstybinė energetikos reguliavimo taryba, vadovaudamasi Vyriausybės įgaliotos institucijos nustatyta tvarka, vieną kartą per metus iki einamųjų metų kovo 1 dienos apskaičiuoja pagamintą ir planuojamą pagaminti elektros energijos iš atsinaujinančių išteklių kiekį ir informaciją apie tai skelbia savo interneto svetainėje.
 
-7. Gaminančių vartotojų atsinaujinančius išteklius naudojančių elektrinių įrengtoji suminė galia apskaičiuojama kaip šių elektrinių įrengtųjų galių, nurodytų galiojančiuose leidimuose plėtoti elektros energijos gamybos pajėgumus, leidimuose gaminti elektros energiją, rangovų deklaracijose, kurios pateikiamos elektros tinklų operatoriui, ir prijungimo sąlygose, išduotose elektros energiją gaminantiems vartotojams ir asmenims, siekiantiems tapti gaminančiais vartotojais ir numatantiems statyti ar įrengti atsinaujinančius išteklius naudojančias elektrines, kurioms Elektros energetikos įstatymo 16 straipsnio 14 dalyje nustatyta tvarka leidimas plėtoti elektros energijos gamybos pajėgumus nereikalingas, suma. Valstybinė energetikos inspekcija prie Energetikos ministerijos skelbia ir nuolat atnaujina informaciją apie gaminančių vartotojų elektrinių įrengtąją suminę galią savo interneto svetainėje.
+7. Gaminančių vartotojų atsinaujinančius išteklius naudojančių elektrinių įrengtoji suminė galia apskaičiuojama kaip šių elektrinių įrengtųjų galių, nurodytų galiojančiuose leidimuose plėtoti elektros energijos gamybos pajėgumus, leidimuose gaminti elektros energiją, rangovų deklaracijose, kurios pateikiamos elektros tinklų operatoriui, ir prijungimo sąlygose, išduotose elektros energiją gaminantiems vartotojams ir asmenims, siekiantiems tapti gaminančiais vartotojais ir numatantiems statyti ar įrengti atsinaujinančius išteklius naudojančias elektrines, kurioms Elektros energetikos įstatymo 16 straipsnio 14 dalyje nustatyta tvarka leidimas plėtoti elektros energijos gamybos pajėgumus nereikalingas, suma. Valstybinė energetikos reguliavimo taryba skelbia ir nuolat atnaujina informaciją apie gaminančių vartotojų elektrinių įrengtąją suminę galią savo interneto svetainėje.
+
 Straipsnio pakeitimai:
 [Nr. XII-169](../../pakeitimai/2013/XII-169.md), 2013-01-17, Žin., 2013, Nr. 12-560 (2013-02-01)
 [Nr. XII-494](../../pakeitimai/2013/XII-494.md), 2013-07-02, Žin., 2013, Nr. 78-3939 (2013-07-20)
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2200](../../pakeitimai/2019/XIII-2200.md), 2019-06-06, paskelbta TAR 2019-06-17, i. k. 2019-09723
-
 Straipsnio pakeitimai:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 14 straipsnis. Elektrinių prijungimas prie elektros tinklų
 
@@ -599,7 +618,9 @@ Straipsnio pakeitimai:
 
 2. Elektros tinklų operatorius privalo prijungti statomą elektrinę prie elektros tinklų ir tuo atveju, kai toks prijungimas galimas tik techniškai atnaujinus elektros tinklus, juos optimizavus, išplėtus elektros tinklus, padidinus elektros tinklų pajėgumą ar kitaip juos rekonstravus. Šiuo atveju elektrinė turi būti prijungiama prie elektros tinklų per šalių sutartą protingą terminą, įvertinus elektros tinklų atnaujinimo ar plėtros poreikį, kiek tai pagrįstai reikalinga elektrinei prijungti.
 
-3. Šio straipsnio 1 ir 2 dalyse nurodyti elektrinės prijungimo prie elektros tinklų terminai gali būti pratęsti tais atvejais, kai elektros tinklų operatorius nustatytais terminais negali prijungti elektrinės technologiniams bandymams elektros tinkluose atlikti tuo atveju, kai vėluoja darbai elektrinę statančio ar įrengiančio asmens elektros tinklų dalyje ar dėl kitų nuo elektros tinklų operatoriaus nepriklausančių priežasčių. Kiekvienu konkrečiu atveju elektrinės prijungimo prie elektros tinklų terminas negali būti pratęstas ilgesniam negu 6 mėnesių laikotarpiui. Elektrinės prijungimo prie elektros tinklų terminas pratęsiamas elektros tinklų operatoriaus ir elektrinę statančio ar įrengiančio asmens susitarimu elektrinės prijungimo prie elektros tinklų paslaugos sutartyje nustatyta tvarka.
+3. Šio straipsnio 1 ir 2 dalyse nurodyti elektrinės prijungimo prie elektros tinklų terminai gali būti pratęsti tais atvejais, kai elektros tinklų operatorius nustatytais terminais negali prijungti elektrinės technologiniams bandymams elektros tinkluose atlikti tuo atveju, kai vėluoja darbai elektrinę statančio ar įrengiančio asmens elektros tinklų dalyje ar dėl kitų nuo elektros tinklų operatoriaus nepriklausančių priežasčių. Kiekvienu konkrečiu atveju elektrinės prijungimo prie elektros tinklų terminas pratęsiamas tokiam laikotarpiui, kuriam pratęstas leidimas plėtoti elektros energijos gamybos pajėgumus. Elektrinės prijungimo prie elektros tinklų terminas pratęsiamas elektros tinklų operatoriaus ir elektrinę statančio ar įrengiančio asmens susitarimu elektrinės prijungimo prie elektros tinklų paslaugos sutartyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 4. Elektrinės prijungimo tašką parenka ir prijungimo sąlygose nustato elektros tinklų operatorius, prie kurio valdomų elektros tinklų jungiama elektrinė, pagal statyti ar įrengti elektrinę planuojančio asmens pateiktą prašymą ir įvertinęs technologinius ir ekonominius prijungimo taško parinkimo kriterijus pagal šio straipsnio 7 dalyje nurodytą Pasinaudojimo elektros tinklais tvarkos aprašą.
 
@@ -615,11 +636,15 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 
-7. Elektros tinklų operatorius Valstybinės kainų ir energetikos kontrolės komisijos nustatytomis sąlygomis parengia ir, suderinęs su Valstybine kainų ir energetikos kontrolės komisija, viešai paskelbia Pasinaudojimo elektros tinklais tvarkos aprašą. Pasinaudojimo elektros tinklais tvarka grindžiama objektyviais, skaidriais ir nediskriminaciniais principais, kuriais vadovaujantis atsižvelgiama į visą naudą ir sąnaudas, susijusias su elektrinių prijungimu prie elektros tinklų.
+7. Elektros tinklų operatorius Valstybinės energetikos reguliavimo tarybos nustatytomis sąlygomis parengia ir, suderinęs su Valstybine energetikos reguliavimo taryba, viešai paskelbia Pasinaudojimo elektros tinklais tvarkos aprašą. Pasinaudojimo elektros tinklais tvarka grindžiama objektyviais, skaidriais ir nediskriminaciniais principais, kuriais vadovaujantis atsižvelgiama į visą naudą ir sąnaudas, susijusias su elektrinių prijungimu prie elektros tinklų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 8. Elektros tinklų operatorius ne vėliau kaip per 30 kalendorinių dienų nuo statyti ar įrengti elektrinę planuojančio asmens prašymo išduoti išankstines prijungimo sąlygas pateikimo dienos privalo šiam asmeniui pateikti visą informaciją apie veiksmus, kuriuos šis asmuo turi atlikti dėl jo elektrinės prijungimo prie elektros tinklų, bei planuojamus elektros tinklų išplėtimo darbų terminus ir, esant būtinybei, prieš elektrinės prijungimą atlikti šio įstatymo 18 straipsnyje nurodytus veiksmus. Visais atvejais elektros tinklų operatorius ir statyti ar įrengti elektrinę planuojantis asmuo keičiasi visa elektrinei prijungti prie elektros tinklų reikalinga technine ir kita informacija. Išankstinės prijungimo sąlygos turi atitikti Pasinaudojimo elektros tinklais tvarkos aprašą, nurodytą šio straipsnio 7 dalyje. Išankstinėse prijungimo sąlygose negali būti kitų reikalavimų negu tie, kurie būtini užtikrinti patikimą, saugų ir tinkamos kokybės elektros energijos įrenginio ir elektros energetikos sistemos darbą. Išankstinės prijungimo sąlygos skelbiamos viešai elektros tinklų operatoriaus interneto svetainėje.
 
-9. Statyti ar įrengti elektrinę planuojantis asmuo turi teisę dėl šio straipsnio 8 dalyje nurodytų elektros tinklų operatoriaus išduotų išankstinių prijungimo sąlygų Valstybinei kainų ir energetikos kontrolės komisijai pateikti skundą šio įstatymo 64 straipsnyje nustatyta tvarka. Jeigu Valstybinė kainų ir energetikos kontrolės komisija pagal Valstybinės energetikos inspekcijos prie Energetikos ministerijos pateiktas išvadas nustato, kad išankstinės prijungimo sąlygos neatitinka šio straipsnio 7 dalyje nurodyto Pasinaudojimo elektros tinklais tvarkos aprašo, elektros tinklų operatorius privalo per ne ilgesnį negu 30 kalendorinių dienų laikotarpį pateikti naujas išankstines prijungimo sąlygas.
+9. Statyti ar įrengti elektrinę planuojantis asmuo turi teisę dėl šio straipsnio 8 dalyje nurodytų elektros tinklų operatoriaus išduotų išankstinių prijungimo sąlygų Valstybinei energetikos reguliavimo tarybai pateikti skundą šio įstatymo 64 straipsnyje nustatyta tvarka. Jeigu Valstybinė energetikos reguliavimo taryba nustato, kad išankstinės prijungimo sąlygos neatitinka šio straipsnio 7 dalyje nurodyto Pasinaudojimo elektros tinklais tvarkos aprašo, elektros tinklų operatorius privalo per ne ilgesnį negu 30 kalendorinių dienų laikotarpį pateikti naujas išankstines prijungimo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 10. Statyti ar įrengti elektrinę planuojantis asmuo, gavęs išankstines prijungimo sąlygas, parengia ir teikia elektros tinklų operatoriui prašymą pasirašyti ketinimų protokolą, kaip tai nurodyta Elektros energetikos įstatymo 22 straipsnio 8 dalyje, ir pateikia Elektros energetikos įstatymo 211 straipsnio 1 dalyje nurodytą prievolių įvykdymo užtikrinimą.
 Straipsnio dalies pakeitimai:
@@ -643,11 +668,14 @@ Straipsnio dalies naikinimas:
 
 15. Elektros tinklų operatorius, kai asmuo, nurodytas šio straipsnio 10 dalyje, pasirašo ketinimų protokolą ir jame nustatyta tvarka pateikia savo prievolių įvykdymo užtikrinimą, leidimą plėtoti elektros energijos gamybos pajėgumus ir suderintą techninį projektą, jeigu toks yra privalomas, pasirašo elektrinės prijungimo prie elektros tinklų paslaugos sutartį.
 
-16. Elektros tinklų operatorius kas ketvirtį teikia Valstybinei energetikos inspekcijai prie Energetikos ministerijos ir Valstybinei kainų ir energetikos kontrolės komisijai informaciją apie vykdomų elektrinių statybos projektų eigą ir ketinimų protokolų sąlygų vykdymą.
+16. Elektros tinklų operatorius kas ketvirtį teikia Valstybinei energetikos reguliavimo tarybai informaciją apie vykdomų elektrinių statybos projektų eigą ir ketinimų protokolų sąlygų vykdymą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-17. Elektros tinklų operatorius kas mėnesį teikia Valstybinei energetikos inspekcijai prie Energetikos ministerijos informaciją apie prijungimo sąlygas, išduotas gaminantiems vartotojams ir asmenims, siekiantiems tapti gaminančiais vartotojais ir numatantiems statyti ar įrengti atsinaujinančius išteklius naudojančias elektrines, kurioms Elektros energetikos įstatymo 16 straipsnio 14 dalyje nustatyta tvarka leidimas plėtoti elektros energijos gamybos pajėgumus nereikalingas.
+17. Elektros tinklų operatorius kas mėnesį teikia Valstybinei energetikos reguliavimo tarybai informaciją apie prijungimo sąlygas, išduotas gaminantiems vartotojams ir asmenims, siekiantiems tapti gaminančiais vartotojais ir numatantiems statyti ar įrengti atsinaujinančius išteklius naudojančias elektrines, kurioms Elektros energetikos įstatymo 16 straipsnio 14 dalyje nustatyta tvarka leidimas plėtoti elektros energijos gamybos pajėgumus nereikalingas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2200](../../pakeitimai/2019/XIII-2200.md), 2019-06-06, paskelbta TAR 2019-06-17, i. k. 2019-09723
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 18. Elektrinių, kuriose naudojami atsinaujinantys energijos ištekliai, prijungimo prie elektros tinklų tvarką ir sąlygas, kiek nenustatyta šiame įstatyme, reglamentuoja šio įstatymo įgyvendinamieji teisės aktai.
 
@@ -666,7 +694,9 @@ Straipsnio pakeitimai:
 
 1. Esami elektros energijos gamybos iš atsinaujinančių energijos išteklių pajėgumai gali būti plėtojami ar nauji elektros energijos gamybos iš atsinaujinančių energijos išteklių pajėgumai naujoje vietoje įrengiami Elektros energetikos įstatymo nustatyta tvarka gavus leidimą plėtoti elektros energijos gamybos pajėgumus iš atsinaujinančių energijos išteklių, išskyrus atvejus, numatytus Elektros energetikos įstatyme, kai toks leidimas nereikalingas.
 
-2. Leidimus plėtoti elektros energijos gamybos pajėgumus ir leidimus gaminti elektros energiją iš atsinaujinančių energijos išteklių išduoda Valstybinė energetikos inspekcija prie Energetikos ministerijos. Šių leidimų išdavimo tvarką ir sąlygas, jų galiojimo terminus ir galiojimo terminų pratęsimo tvarką bei sąlygas nustato Elektros energetikos įstatymas.
+2. Leidimus plėtoti elektros energijos gamybos pajėgumus ir leidimus gaminti elektros energiją iš atsinaujinančių išteklių išduoda Valstybinė energetikos reguliavimo taryba. Šių leidimų išdavimo tvarką ir sąlygas, jų galiojimo terminus ir galiojimo terminų pratęsimo tvarką bei sąlygas nustato Elektros energetikos įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 3. Leidimai plėtoti elektros energijos gamybos pajėgumus iš saulės šviesos energijos Kuršių nerijoje išduodami konkurso būdu pagal Vyriausybės ar jos įgaliotos institucijos nustatytą tvarką, atsižvelgiant į šiame įstatyme nustatytus elektros energijos gamybos iš atsinaujinančių energijos išteklių skatinimo bendruosius reikalavimus ir vadovaujantis objektyviais ir nediskriminaciniais principais bei galiojančių teritorijų planavimo dokumentų sprendiniais.
 Straipsnio dalies pakeitimai:
@@ -680,10 +710,11 @@ Straipsnio pakeitimai:
 
 17 straipsnis. Elektros energijos priėmimas ir persiuntimas elektros tinklais
 
-1. Elektros tinklų operatorius, prie kurio valdomų elektros tinklų jungiama elektrinė, turi visą elektros energijos gamintojo, kuris atitinka šio įstatymo 3 straipsnio 21 dalies nuostatas, pasiūlytos elektros energijos kiekį, pagamintą iš atsinaujinančių energijos išteklių, pirmumo teise iš gamintojo priimti, perduoti ir (ar) paskirstyti skaidriais ir nediskriminaciniais tarifais. Ši elektros energijos priėmimo, perdavimo ir (ar) paskirstymo pirmumo teisė gamintojui užtikrinama visų kitų elektros energijos gamintojų pagamintos elektros energijos atžvilgiu, kaip tai numatyta Elektros energetikos įstatymo 31 straipsnio 2 dalyje ir 39 straipsnio 2 dalyje.
+1. Elektros tinklų operatorius, prie kurio valdomų elektros tinklų jungiama elektrinė, pasiūlytos elektros energijos kiekį, pagamintą iš atsinaujinančių išteklių, iš gamintojo priima, perduoda ir (ar) paskirsto skaidriais ir nediskriminaciniais tarifais. Elektros energijos priėmimo, perdavimo ir (ar) paskirstymo pirmumo teisė gamintojui užtikrinama visų kitų elektros energijos gamintojų pagamintos elektros energijos atžvilgiu, kaip tai numatyta Elektros energetikos įstatymo 31 straipsnio 2 dalyje ir 39 straipsnio 2 dalyje.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-605](../../pakeitimai/2017/XIII-605.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12306
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 2. Jeigu elektros energiją priimantis elektros tinklų operatorius pats nėra perdavimo sistemos operatorius, įpareigojimas pirmumo teise priimti ir persiųsti šio straipsnio 1 dalyje nurodytą elektros energiją perdavimo tinklais taikomas ir perdavimo sistemos operatoriui.
 
@@ -724,31 +755,29 @@ Straipsnio dalies pakeitimai:
 
 5. Jeigu nustatoma, kad elektros tinklų operatorius, prie kurio valdomų elektros tinklų norima prijungti elektrinę, netinkamai eksploatavo, prižiūrėjo, valdė ir plėtojo elektros tinklus (tai yra esant elektros tinklų operatoriaus kaltei) ir dėl to kyla būtinybė taikyti šio straipsnio 4 dalyje nustatytą elektrinės prijungimo reguliavimą, elektros tinklų operatorius atlygina gamintojų, kurie dėl tokio reguliavimo negalėjo gaminti ir (ar) patiekti į elektros tinklus elektros energijos, patirtus tiesioginius nuostolius ir negautas pajamas įstatymų nustatyta tvarka.
 
-20 straipsnis. Atsinaujinančių energijos išteklių naudojimo elektros energijai gaminti skatinimas
+20 straipsnis. Atsinaujinančių išteklių naudojimo elektros energijai gaminti skatinimas
 
-1. Elektros energijos gamyba naudojant atsinaujinančius energijos išteklius ir šios elektros energijos, kurią gamina elektros energijos gamintojai, kurių eksploatuojama elektrinė yra mažesnė kaip 500 kW, balansavimas, vykdomi Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka, yra viešuosius interesus atitinkančios paslaugos.
+1. Elektros energijos gamyba naudojant atsinaujinančius išteklius ir šios elektros energijos, kurią gamina elektros energijos gamintojai, kurių eksploatuojama elektrinė yra mažesnė kaip 500 kW, balansavimas, vykdomi Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka, yra viešuosius interesus atitinkančios paslaugos.
 
 2. Elektros energijos gamyba iš atsinaujinančių išteklių skatinama Vyriausybės nustatyta tvarka gamintojui sumokant:
 
-1) aukcione laimėtą kainos priedą, kai kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinės kainos ir aukcione laimėto kainos priedo suma yra mažesnė už Valstybinės kainų ir energetikos kontrolės komisijos nustatytą didžiausiąją kainą arba jai lygi;
+1) aukcione laimėtą kainos priedą, kai kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinės kainos ir aukcione laimėto kainos priedo suma yra mažesnė už Valstybinės energetikos reguliavimo tarybos nustatytą didžiausiąją kainą arba jai lygi;
 
-2) aukcione laimėto kainos priedo dalį, kuri apskaičiuojama kaip Valstybinės kainų ir energetikos kontrolės komisijos nustatytos didžiausiosios kainos ir kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinės kainos skirtumas, kuris negali būti didesnis negu aukcione laimėtas kainos priedas, kai kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinės kainos ir aukcione laimėto kainos priedo suma yra didesnė už Valstybinės kainų ir energetikos kontrolės komisijos nustatytą didžiausiąją kainą.
+2) aukcione laimėto kainos priedo dalį, kuri apskaičiuojama kaip Valstybinės energetikos reguliavimo tarybos nustatytos didžiausiosios kainos ir kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinės kainos skirtumas, kuris negali būti didesnis negu aukcione laimėtas kainos priedas, kai kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinės kainos ir aukcione laimėto kainos priedo suma yra didesnė už Valstybinės energetikos reguliavimo tarybos nustatytą didžiausiąją kainą.
 
 3. Vyriausybės nustatyta tvarka gamintojui aukcione laimėtas kainos priedas nemokamas už laikotarpį, kurį kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinė kaina yra didesnė už didžiausiąją kainą ar jai lygi, ir (ar) už laikotarpį, kurį kitos paros prekybos elektros energijos biržoje Lietuvos zonoje valandinė kaina 6 valandas ar daugiau yra mažesnė už nulį arba jam lygi. Gamintojui kainos priedas taip pat nemokamas nuo to mėnesio, kurį faktiškai pagamintas ir į elektros tinklus patiektas elektros energijos kiekis pasiekia gamintojui aukcione paskirtą metinį elektros energijos gamybos kiekį.
 
-4. Teisė į kainos priedą įgyjama ir elektros energijos iš atsinaujinančių išteklių gamybos kiekis asmenims, išskyrus asmenis, savarankiškai arba per kitus asmenis siekiančius tapti gaminančiais vartotojais, asmenis, kurių elektrinės dalis nuosavybės teise ar kitais teisėtais pagrindais valdoma gaminančių vartotojų, ir asmenis, planuojančius vykdyti bandomuosius projektus, siekiant šio įstatymo 13 straipsnio 2 dalyje nurodyto elektros energijos gamybos kiekio, paskirstomas aukciono būdu. Aukcionuose turi teisę dalyvauti Lietuvos Respublikos ir kitos valstybės narės (kitų valstybių narių), jeigu yra sudarytas šio įstatymo 631straipsnyje nurodytas susitarimas, fiziniai ir (ar) juridiniai asmenys ir (ar) kitos organizacijos ar jų padaliniai. Aukcionai organizuojami tvarkaraštyje nustatytais terminais, ne vėliau kaip per 180 kalendorinių dienų nuo informacijos apie planuojamą organizuoti aukcioną paskelbimo Valstybinės kainų ir energetikos kontrolės komisijos interneto svetainėje dienos. Aukcionuose turi teisę dalyvauti visi asmenys, atitinkantys šias sąlygas:
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2200](../../pakeitimai/2019/XIII-2200.md), 2019-06-06, paskelbta TAR 2019-06-17, i. k. 2019-09723
+4. Teisė į kainos priedą įgyjama ir elektros energijos iš atsinaujinančių išteklių gamybos kiekis asmenims, išskyrus asmenis, savarankiškai arba per kitus asmenis siekiančius tapti gaminančiais vartotojais, asmenis, kurių elektrinės dalis nuosavybės teise ar kitais teisėtais pagrindais valdoma gaminančių vartotojų, ir asmenis, planuojančius vykdyti bandomuosius projektus, siekiant šio įstatymo 13 straipsnio 2 dalyje nurodyto elektros energijos gamybos kiekio, paskirstomas aukciono būdu. Aukcionuose turi teisę dalyvauti Lietuvos Respublikos ir kitos valstybės narės (kitų valstybių narių), jeigu yra sudarytas šio įstatymo 631 straipsnyje nurodytas susitarimas, fiziniai ir (ar) juridiniai asmenys ir (ar) kitos organizacijos ar jų padaliniai. Aukcionai turi būti suorganizuoti ne vėliau kaip per 180 kalendorinių dienų nuo informacijos apie planuojamą organizuoti aukcioną paskelbimo Valstybinės energetikos reguliavimo tarybos interneto svetainėje dienos. Aukcionuose turi teisę dalyvauti visi asmenys, atitinkantys šias sąlygas:
 
 1) neturintys leidimo plėtoti elektros energijos gamybos pajėgumų, prijungimo sąlygų, kuriomis rezervuojama elektros tinklų galia ir pralaidumai, reikalingi statyti ar įrengti elektrinę planuojančio asmens elektrinės prijungimui, su elektros tinklų operatoriumi suderinto techninio projekto ir elektrinės prijungimo prie elektros tinklų paslaugų sutarties;
 
-2) Valstybinei kainų ir energetikos kontrolės komisijai pateikę patvirtinimą, kad prisiima balansavimo atsakomybę, išskyrus asmenis, kurie statys ar įrengs elektrines, kurių įrengtoji galia mažesnė kaip 500 kW;
+2) Valstybinei energetikos reguliavimo tarybai pateikę patvirtinimą, kad prisiima balansavimo atsakomybę, išskyrus asmenis, kurie statys ar įrengs elektrines, kurių įrengtoji galia mažesnė kaip 500 kW;
 
 3) pasirašę Elektros energetikos įstatymo 22 straipsnio 8 dalyje nurodytą ketinimų protokolą ir pateikę Elektros energetikos įstatymo 211 straipsnio 1 dalyje nurodytą asmens prievolių įvykdymo užtikrinimą;
 
-4) Valstybinei kainų ir energetikos kontrolės komisijai pateikę patvirtinimą, kad statys naujas elektrines ar įrengs anksčiau neeksploatuotas elektrines, kurių statybai ar įrengimui bus naudojama anksčiau neeksploatuota elektrotechninė įranga;
+4) Valstybinei energetikos reguliavimo tarybai pateikę patvirtinimą, kad statys naujas elektrines ar įrengs anksčiau neeksploatuotas elektrines, kurių statybai ar įrengimui bus naudojama anksčiau neeksploatuota elektrotechninė įranga;
 
-5) Valstybinei kainų ir energetikos kontrolės komisijai sumokėję aukciono dalyvio mokestį, nurodytą šio straipsnio 7 dalyje;
+5) Valstybinei energetikos reguliavimo tarybai sumokėję aukciono dalyvio mokestį, nurodytą šio straipsnio 7 dalyje;
 
 6) nėra iškelta bankroto byla arba kreditoriai nevykdo bankroto procedūrų ne teismo tvarka;
 
@@ -768,27 +797,27 @@ Straipsnio dalies pakeitimai:
 
 5. Šio straipsnio 4 dalies 1, 2 ir 3 punktų nuostatos netaikomos fiziniams ir (ar) juridiniams asmenims ir (ar) kitoms organizacijoms ar jų padaliniams, planuojantiems statyti ar įrengti elektrines kitos valstybės narės (kitų valstybių narių) teritorijoje. Aukcione siekiant dalyvauti fiziniams ir (ar) juridiniams asmenims ir (ar) kitoms organizacijoms ar jų padaliniams, planuojantiems statyti ar įrengti elektrines kitos valstybės narės (kitų valstybių narių) teritorijoje, šio straipsnio 4 dalies 1, 2 ir 3 punktų nuostatos įtvirtinamos sudarant šio įstatymo 631 straipsnyje nurodytą susitarimą.
 
-6. Valstybinė kainų ir energetikos kontrolės komisija ne vėliau kaip prieš mėnesį iki informacijos apie aukcioną paskelbimo dienos nustato ir viešai skelbia didžiausiąją kainą, į kurią atsižvelgiama aukciono laimėtojui išmokant viešuosius interesus atitinkančių paslaugų lėšas 12 metų laikotarpiu nuo leidimo gaminti elektros energiją išdavimo dienos. Nustatydama didžiausiąją kainą, Valstybinė kainų ir energetikos kontrolės komisija, vadovaudamasi mažiausios finansinės naštos elektros energijos vartotojams principu, įvertina elektros energijos gamybos, naudojant skirtingas atsinaujinančių išteklių rūšis, sąnaudas.
+6. Valstybinė energetikos reguliavimo taryba ne vėliau kaip prieš mėnesį iki informacijos apie aukcioną paskelbimo dienos nustato ir viešai skelbia didžiausiąją kainą, į kurią atsižvelgiama aukciono laimėtojui išmokant viešuosius interesus atitinkančių paslaugų lėšas 12 metų laikotarpiu nuo leidimo gaminti elektros energiją išdavimo dienos. Nustatydama didžiausiąją kainą, Valstybinė energetikos reguliavimo taryba, vadovaudamasi mažiausios finansinės naštos elektros energijos vartotojams principu, įvertina elektros energijos gamybos, naudojant skirtingas atsinaujinančių išteklių rūšis, sąnaudas.
 
-7. Valstybinė kainų ir energetikos kontrolės komisija, įvertinusi aukciono organizavimo sąnaudas, nustato aukciono dalyvio mokestį ir kartu su informacija apie planuojamą organizuoti aukcioną skelbia savo interneto svetainėje. Asmuo, ketinantis dalyvauti aukcione, Valstybinės kainų ir energetikos kontrolės komisijos nustatyta tvarka kartu su aukciono dokumentais, nurodytais skatinimo kvotų paskirstymo aukciono nuostatuose, pateikia dokumentą, kuriuo patvirtinama, kad sumokėtas aukciono dalyvio mokestis. Jeigu asmuo nesumoka aukciono dalyvio mokesčio, Valstybinė kainų ir energetikos kontrolės komisija neįtraukia šio asmens į aukciono dalyvių sąrašą.
+7. Valstybinė energetikos reguliavimo taryba, įvertinusi aukciono organizavimo sąnaudas, nustato aukciono dalyvio mokestį ir kartu su informacija apie planuojamą organizuoti aukcioną skelbia savo interneto svetainėje. Asmuo, ketinantis dalyvauti aukcione, Valstybinės energetikos reguliavimo tarybos nustatyta tvarka kartu su aukciono dokumentais, nurodytais skatinimo kvotų paskirstymo aukciono nuostatuose, pateikia dokumentą, kuriuo patvirtinama, kad sumokėtas aukciono dalyvio mokestis. Jeigu asmuo nesumoka aukciono dalyvio mokesčio, Valstybinė energetikos reguliavimo taryba neįtraukia šio asmens į aukciono dalyvių sąrašą.
 
-8. Aukciono dalyvio pasiūlyme pateiktas kainos priedas negali būti didesnis negu Valstybinės kainų ir energetikos kontrolės komisijos nustatytų didžiausiosios kainos ir atskaitinės kainos skirtumas. Nustatant atskaitinę kainą, įvertinama faktinė elektros energijos kaina, skelbiama elektros energijos biržoje Lietuvos zonoje, ir prognozuojama metinė elektros energijos kaina.
+8. Aukciono dalyvio pasiūlyme pateiktas kainos priedas negali būti didesnis negu Valstybinės energetikos reguliavimo tarybos nustatytų didžiausiosios kainos ir atskaitinės kainos skirtumas. Nustatant atskaitinę kainą, įvertinama faktinė elektros energijos kaina, skelbiama elektros energijos biržoje Lietuvos zonoje, ir prognozuojama metinė elektros energijos kaina.
 
-9. Valstybinė kainų ir energetikos kontrolės komisija atskaitinę kainą nustato konkrečiam aukcionui. Ši kaina yra skelbiama Valstybinės kainų ir energetikos kontrolės komisijos interneto svetainėje kartu su informacija apie planuojamą organizuoti aukcioną.
+9. Valstybinė energetikos reguliavimo taryba atskaitinę kainą nustato konkrečiam aukcionui. Ši kaina yra skelbiama Valstybinės energetikos reguliavimo tarybos interneto svetainėje kartu su informacija apie planuojamą organizuoti aukcioną.
 
-10. Asmuo, ketinantis dalyvauti Valstybinės kainų ir energetikos kontrolės komisijos organizuojamame aukcione ir kuriam iki tvarkaraštyje nurodyto aukciono pradžios teisės aktų nustatyta tvarka išduotas leidimas plėtoti elektros energijos gamybos pajėgumus ir (ar) elektrinės prijungimo sąlygos ir (ar) kuris teisės aktų nustatyta tvarka yra suderinęs techninį projektą su elektros tinklų operatoriumi ir (ar) sudaręs elektrinės prijungimo prie elektros tinklų paslaugų sutartį, likus 3 mėnesiams iki tvarkaraštyje nurodyto aukciono pradžios Valstybinei energetikos inspekcijai prie Energetikos ministerijos pateikia rašytinį patvirtinimą, kad atsisako leidimo plėtoti elektros energijos gamybos pajėgumus. Asmeniui atsisakius leidimo plėtoti elektros energijos gamybos pajėgumus, elektrinės prijungimo sąlygos, techninis projektas ir elektrinės prijungimo prie elektros tinklų paslaugų sutartis netenka galios. Asmeniui, kuris nelaimi aukciono, leidimo plėtoti elektros energijos gamybos pajėgumus, elektrinės prijungimo sąlygų, techninio projekto ir elektrinės prijungimo prie elektros tinklų paslaugų sutarties galiojimas neatkuriamas.
+10. Asmuo, kuris ketina dalyvauti Valstybinės energetikos reguliavimo tarybos organizuojamame aukcione ir kuriam iki tvarkaraštyje nurodytos informacijos apie planuojamą organizuoti aukcioną paskelbimo datos teisės aktų nustatyta tvarka išduotas leidimas plėtoti elektros energijos gamybos pajėgumus ir (ar) elektrinės prijungimo sąlygos ir (ar) kuris teisės aktų nustatyta tvarka yra suderinęs techninį projektą su elektros tinklų operatoriumi ir (ar) sudaręs elektrinės prijungimo prie elektros tinklų paslaugų sutartį, likus 3 mėnesiams iki tvarkaraštyje nurodytos informacijos apie planuojamą organizuoti aukcioną paskelbimo datos Valstybinei energetikos reguliavimo tarybai pateikia rašytinį patvirtinimą, kad atsisako leidimo plėtoti elektros energijos gamybos pajėgumus. Asmeniui atsisakius leidimo plėtoti elektros energijos gamybos pajėgumus, elektrinės prijungimo sąlygos, techninis projektas ir elektrinės prijungimo prie elektros tinklų paslaugų sutartis netenka galios. Asmeniui, kuris nelaimi aukciono, leidimo plėtoti elektros energijos gamybos pajėgumus, elektrinės prijungimo sąlygų, techninio projekto ir elektrinės prijungimo prie elektros tinklų paslaugų sutarties galiojimas neatkuriamas.
 
 11. Aukciono laimėtoju (laimėtojais), vadovaujantis skatinimo kvotų paskirstymo aukcionų nuostatais, pripažįstamas (pripažįstami) dalyvis (dalyviai), nurodęs (nurodę) mažiausią pageidaujamą kainos priedą.
 
-12. Aukciono laimėtojas ne vėliau kaip per 3 mėnesius nuo aukciono laimėtojų patvirtinimo Valstybinės kainų ir energetikos kontrolės komisijos nutarimu šio įstatymo ir Elektros energetikos įstatymo nustatyta tvarka privalo kreiptis į Valstybinę energetikos inspekciją prie Energetikos ministerijos dėl leidimo plėtoti elektros energijos gamybos pajėgumus išdavimo ir jį gauti. Jeigu aukciono laimėtojas per nustatytą terminą nesikreipia dėl leidimo plėtoti elektros energijos gamybos pajėgumus išdavimo arba šis leidimas neišduodamas, pasibaigia jo galiojimo terminas ar jo galiojimas panaikinamas Energetikos įstatyme ir Elektros energetikos įstatyme nustatytais pagrindais, aukciono laimėtojas per vieną mėnesį nuo bent vienos iš nurodytų aplinkybių atsiradimo dienos išbraukiamas iš aukciono laimėtojų sąrašo.
+12. Aukciono laimėtojas ne vėliau kaip per 3 mėnesius nuo aukciono laimėtojų patvirtinimo Valstybinės energetikos reguliavimo tarybos nutarimu šio įstatymo ir Elektros energetikos įstatymo nustatyta tvarka privalo kreiptis į Valstybinę energetikos reguliavimo tarybą dėl leidimo plėtoti elektros energijos gamybos pajėgumus išdavimo ir jį gauti. Jeigu aukciono laimėtojas per nustatytą terminą nesikreipia dėl leidimo plėtoti elektros energijos gamybos pajėgumus išdavimo arba šis leidimas neišduodamas, pasibaigia jo galiojimo terminas ar jo galiojimas panaikinamas Energetikos įstatyme ir Elektros energetikos įstatyme nustatytais pagrindais, aukciono laimėtojas per vieną mėnesį nuo bent vienos iš nurodytų aplinkybių atsiradimo dienos išbraukiamas iš aukciono laimėtojų sąrašo.
 
-13. Aukciono laimėtoją išbraukus iš aukciono laimėtojų sąrašo, jam aukcione paskirtas elektros energijos gamybos kiekis ir (ar) aukciono metu likęs nepaskirstytas tvarkaraštyje nurodytas metinis elektros energijos gamybos kiekis įvertinamas Vyriausybei tvirtinant kitų 3 metų tvarkaraštį ir paskirstomas aukcione, kaip numatyta šio straipsnio 4 dalyje.
+13. Aukciono laimėtoją išbraukus iš aukciono laimėtojų sąrašo, jam aukcione paskirtas elektros energijos gamybos kiekis ir (ar) aukciono metu likęs nepaskirstytas tvarkaraštyje nurodytas metinis elektros energijos gamybos kiekis įvertinamas Vyriausybei keičiant tvarkaraštį ir paskirstomas aukcione, kaip numatyta šio straipsnio 4 dalyje.
 
-14. Jeigu yra sudarytas šio įstatymo 631 straipsnyje nurodytas susitarimas, aukcione gali dalyvauti ir kitos valstybės narės (kitų valstybių narių) fiziniai ir (ar) juridiniai asmenys ir (ar) kitos organizacijos ar jų padaliniai. Aukcione, kai jame dalyvauja ir kitos valstybės narės (kitų valstybių narių) fiziniai ir (ar) juridiniai asmenys ir (ar) kitos organizacijos ar jų padaliniai, galimas paskirstyti metinis elektros energijos gamybos kiekis nustatomas Vyriausybės įgaliotos institucijos nustatyta tvarka šio įstatymo 631 straipsnyje nurodytame susitarime, atsižvelgiant į:
+14. Jeigu yra sudarytas šio įstatymo 631 straipsnyje nurodytas susitarimas, aukcione gali dalyvauti ir kitos valstybės narės (kitų valstybių narių) fiziniai ir (ar) juridiniai asmenys ir (ar) kitos organizacijos ar jų padaliniai. Aukcione, kai jame dalyvauja ir kitos valstybės narės (kitų valstybių narių) fiziniai ir (ar) juridiniai asmenys ir (ar) kitos organizacijos ar jų padaliniai, šioms valstybėms narėms galimas paskirstyti metinis elektros energijos gamybos kiekis nustatomas Vyriausybės nustatyta tvarka šio įstatymo 631 straipsnyje nurodytame susitarime, atsižvelgiant į:
 
-1) iš valstybės narės (valstybių narių), siekiančios (siekiančių) dalyvauti aukcione praėjusiais kalendoriniais metais importuotą elektros energijos kiekį;
+1) iš valstybės narės (valstybių narių), siekiančios (siekiančių) dalyvauti aukcione, praėjusiais kalendoriniais metais importuotą elektros energijos kiekį;
 
-2) valstybėje narėje (valstybėse narėse), siekiančioje (siekiančiose) dalyvauti aukcione, atsinaujinančių energijos išteklių dalį elektros energijos gamyboje praėjusiais kalendoriniais metais;
+2) valstybėje narėje (valstybėse narėse), siekiančioje (siekiančiose) dalyvauti aukcione, atsinaujinančių išteklių dalį elektros energijos gamyboje praėjusiais kalendoriniais metais;
 
 3) bendrąjį galutinį elektros energijos suvartojimą Lietuvos Respublikoje praėjusiais kalendoriniais metais;
 
@@ -812,17 +841,19 @@ Straipsnio dalies pakeitimai:
 
 7) elektros energijos gamybos įrenginių gedimų šalinimo ar nenugalimos jėgos aplinkybių.
 
-17. Elektros tinklų operatorius, vadovaudamasis Vyriausybės nustatyta tvarka, viešuosius interesus atitinkančių paslaugų lėšų administratoriui pateikia informaciją apie gamintojo, laimėjusio aukcione, faktiškai pagamintą ir į elektros tinklus patiektą elektros energijos kiekį ir šio straipsnio 16 dalies 1–7 punktuose nurodytas aplinkybes ir dėl šių aplinkybių į elektros tinklus nepatiektą elektros energijos kiekį. Viešuosius interesus atitinkančių paslaugų lėšų administratorius įvertina per 3 metus faktiškai pagamintą ir į elektros tinklus patiektą elektros energijos kiekį, dėl šio straipsnio 16 dalies 1–7 punktuose nurodytų aplinkybių nepatiektą elektros energijos kiekį ir leidžiamą nepagaminti ne didesnį kaip 20 procentų elektros energijos kiekį ir nustatęs, kad pagaminta ir į elektros tinklus patiekta mažiau negu 80 procentų elektros energijos, palyginti su gamintojui aukcione paskirtu 3 metų elektros energijos gamybos kiekiu, ne dėl šio straipsnio 16 dalies 1–7 punktuose nurodytų aplinkybių, informuoja apie tai gamintoją.
+17. Elektros tinklų operatorius, vadovaudamasis Vyriausybės nustatyta tvarka, viešuosius interesus atitinkančių paslaugų lėšų administratoriui pateikia informaciją apie gamintojo, laimėjusio aukcione, faktiškai pagamintą ir į elektros tinklus patiektą elektros energijos kiekį ir šio straipsnio 16 dalies 1–7 punktuose nurodytas aplinkybes, ir dėl šių aplinkybių į elektros tinklus nepatiektą elektros energijos kiekį. Viešuosius interesus atitinkančių paslaugų lėšų administratorius įvertina per 3 metus faktiškai pagamintą ir į elektros tinklus patiektą elektros energijos kiekį, dėl šio straipsnio 16 dalies 1–7 punktuose nurodytų aplinkybių nepatiektą elektros energijos kiekį ir leidžiamą nepagaminti ne didesnį kaip 20 procentų elektros energijos kiekį ir nustatęs, kad pagaminta ir į elektros tinklus patiekta mažiau negu 80 procentų elektros energijos, palyginti su gamintojui aukcione paskirtu 3 metų elektros energijos gamybos kiekiu, ne dėl šio straipsnio 16 dalies 1–7 punktuose nurodytų aplinkybių, informuoja apie tai gamintoją.
 
-18. Gamintojas, vadovaudamasis Vyriausybės nustatyta tvarka, per 30 kalendorinių dienų nuo šio straipsnio 17 dalyje nurodytos informacijos gavimo dienos viešuosius interesus atitinkančių paslaugų lėšų administratoriui pateikia įrodymus ir argumentuotus paaiškinimus dėl mažesnio kaip 80 procentų elektros energijos gamybos kiekio, palyginti su gamintojui aukcione paskirtu 3 metų elektros energijos gamybos kiekiu, arba viešuosius interesus atitinkančių paslaugų lėšų administratoriui sumoka sumą, apskaičiuojamą vadovaujantis šio straipsnio 19 dalies nuostatomis. Gamintojui pateikus įrodymus ir argumentuotus paaiškinimus dėl mažesnio kaip 80 procentų elektros energijos gamybos kiekio, palyginti su gamintojui aukcione paskirtu 3 metų elektros energijos gamybos kiekiu, ir viešuosius interesus atitinkančių paslaugų lėšų administratoriui, remiantis elektros tinklų operatoriaus pateikta informacija apie šio straipsnio 16 dalies 1–7 punktuose nurodytas aplinkybes, nustačius, kad daugiau kaip 20 procentų nepagaminta ne dėl šio straipsnio 16 dalies 1–7 punktuose nurodytų aplinkybių, gamintojas per 30 kalendorinių dienų viešuosius interesus atitinkančių paslaugų lėšų administratoriui sumoka sumą, apskaičiuojamą vadovaujantis šio straipsnio 19 dalies nuostatomis. Gamintojui nesumokėjus apskaičiuotos sumos, viešuosius interesus atitinkančių paslaugų lėšų mokėjimas sustabdomas Vyriausybės nustatyta tvarka. Pirmas elektros energijos gamybos kiekio vertinimas atliekamas praėjus 3 metams po leidimo gaminti elektros energiją išdavimo dienos. Kiekvienas kitas elektros energijos gamybos kiekio vertinimas atliekamas praėjus 3 metams po paskutinio elektros energijos gamybos kiekio vertinimo.
+18. Gamintojas, vadovaudamasis Vyriausybės nustatyta tvarka, per 30 kalendorinių dienų nuo šio straipsnio 17 dalyje nurodytos informacijos gavimo dienos viešuosius interesus atitinkančių paslaugų lėšų administratoriui pateikia įrodymus ir argumentuotus paaiškinimus dėl mažesnio kaip 80 procentų elektros energijos gamybos kiekio, palyginti su gamintojui aukcione paskirtu 3 metų elektros energijos gamybos kiekiu, arba viešuosius interesus atitinkančių paslaugų lėšų administratoriui sumoka sumą, apskaičiuojamą vadovaujantis šio straipsnio 19 dalies nuostatomis. Gamintojui pateikus įrodymus ir argumentuotus paaiškinimus dėl mažesnio kaip 80 procentų elektros energijos gamybos kiekio, palyginti su gamintojui aukcione paskirtu 3 metų elektros energijos gamybos kiekiu, ir viešuosius interesus atitinkančių paslaugų lėšų administratoriui, remiantis elektros tinklų operatoriaus pateikta informacija apie šio straipsnio 16 dalies 1–7 punktuose nurodytas aplinkybes, nustačius, kad daugiau kaip 20 procentų elektros energijos kiekio nepagaminta ne dėl šio straipsnio 16 dalies 1–7 punktuose nurodytų aplinkybių, gamintojas per 30 kalendorinių dienų viešuosius interesus atitinkančių paslaugų lėšų administratoriui sumoka sumą, apskaičiuojamą vadovaujantis šio straipsnio 19 dalies nuostatomis. Gamintojui nesumokėjus apskaičiuotos sumos, viešuosius interesus atitinkančių paslaugų lėšų mokėjimas sustabdomas Vyriausybės nustatyta tvarka. Pirmas elektros energijos gamybos kiekio vertinimas atliekamas praėjus 3 metams po leidimo gaminti elektros energiją išdavimo dienos. Kiekvienas kitas elektros energijos gamybos kiekio vertinimas atliekamas praėjus 3 metams po paskutinio elektros energijos gamybos kiekio vertinimo.
 
 19. Šio straipsnio 18 dalyje nurodyta suma apskaičiuojama skirtumą tarp gamintojui aukcione paskirto 3 metų elektros energijos gamybos kiekio ir faktinio 3 metų elektros energijos gamybos kiekio, įskaitant dėl šio straipsnio 16 dalies 1–7 punktuose nurodytų aplinkybių nepagamintą elektros energijos kiekį ir leidžiamą nepagaminti ne didesnį kaip 20 procentų elektros energijos kiekį, padauginus iš gamintojo laimėto kainos priedo. Gautos lėšos naudojamos Elektros energetikos įstatymo 74 straipsnio 2 dalies 1 punkte nurodytoms viešuosius interesus atitinkančioms paslaugoms finansuoti.
 
 20. Elektros energijos gamybos kiekį ir jo atitiktį gamintojui aukcione paskirtam kiekiui nustato viešuosius interesus atitinkančių paslaugų lėšų administratorius, atsižvelgdamas į elektros tinklų operatoriaus pateiktą informaciją apie faktiškai pagamintą ir į elektros tinklus patiektą elektros energijos kiekį.
 
-21. Elektros energija, pagaminta iš atsinaujinančių išteklių, taip pat elektros energija, pagaminta elektrinėse jų technologinių bandymų metu, prekiaujama Prekybos elektros energija taisyklėse nustatyta tvarka ir būdais.
+21. Elektros energija, pagaminta iš atsinaujinančių išteklių, taip pat elektros energija, pagaminta elektrinėse jų technologinių bandymų metu, prekiaujama pagal atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartis ir (ar) Prekybos elektros energija taisyklėse nustatyta tvarka ir būdais.
 
-22. Valstybinei kainų ir energetikos kontrolės komisijai suorganizavus paskutinį tvarkaraštyje nurodytą aukcioną ir paskelbus laimėtoją (laimėtojus), Vyriausybės įgaliota institucija atlieka technologinį ir ekonominį atsinaujinančių energijos išteklių technologijų plėtros vertinimą ir, atsižvelgdama į Nacionalinės energetinės nepriklausomybės strategijos nuostatas ir Valstybinės energetikos inspekcijos prie Energetikos ministerijos apskaičiuotą elektros energijos iš atsinaujinančių išteklių gamybos kiekį, iki ateinančių kalendorinių metų liepos 1 dienos parengia ir teikia Vyriausybei tvirtinti kitų 3 metų tvarkaraštį arba argumentuotą pagrindimą, kodėl tolesnė atsinaujinančių energijos išteklių plėtra neturėtų būti skatinama.
+22. Vyriausybės įgaliota institucija ne rečiau kaip vieną kartą tvarkaraščio galiojimo metu atlieka technologinį, ekonominį ir socialinį atsinaujinančių energijos išteklių technologijų plėtros ir paramos schemos vertinimą, atsižvelgdama į tai, kokį poveikį turėtų galimi paramos schemos pakeitimai. Vyriausybės įgaliota institucija, remdamasi šiuo vertinimu, ne vėliau kaip per 3 mėnesius nuo vertinimo atlikimo pabaigos, atsižvelgdama į Nacionalinės energetinės nepriklausomybės strategijos nuostatas ir Valstybinės energetikos reguliavimo tarybos apskaičiuotą elektros energijos iš atsinaujinančių išteklių gamybos kiekį, parengia ir teikia Vyriausybei tvirtinti pakeistą tvarkaraštį arba argumentuotą pagrindimą, kodėl tolesnė atsinaujinančių energijos išteklių plėtra neturėtų būti skatinama.
+
+221. Valstybinė energetikos reguliavimo taryba kiekvienais metais iki kovo 1 dienos savo interneto svetainėje viešai skelbia informaciją apie aukciono procedūras, nurodydama aukciono laimėtojus, jų prisiimtus įsipareigojimus, laimėtą kainos priedą ir aukciono laimėtojų aukcione prisiimtų įsipareigojimų įgyvendinimo rodiklius, įskaitant šio straipsnio 16 dalyje nurodytą informaciją.
 
 23. Elektros tinklų operatorius, siekdamas įvertinti visą šalyje pagamintos ir suvartotos atsinaujinančių išteklių energijos kiekį, tvarko visos prie jo valdomų elektros tinklų prijungtų gamintojų pagamintos elektros energijos apskaitą.
 
@@ -834,15 +865,16 @@ Straipsnio dalies pakeitimai:
 
 3) Europos Sąjungos paramos lėšomis;
 
-4) savanoriškomis užsienio valstybių lėšomis, skirtomis atsinaujinančių energijos išteklių naudojimui skatinti;
+4) savanoriškomis užsienio valstybių lėšomis, skirtomis atsinaujinančių išteklių naudojimui skatinti;
 
 5) pajamomis, gautomis vykdant susitarimus dėl statistinių energijos perdavimų tarp Lietuvos Respublikos ir kitų valstybių narių ar bendrus projektus tarp Lietuvos Respublikos, kitų valstybių narių ir užsienio valstybių.
+
 Straipsnio pakeitimai:
 [Nr. XII-169](../../pakeitimai/2013/XII-169.md), 2013-01-17, Žin., 2013, Nr. 12-560 (2013-02-01)
 [Nr. XII-351](../../pakeitimai/2013/XII-351.md), 2013-05-30, Žin., 2013, Nr. 64-3175 (2013-06-18)
-
 Straipsnio pakeitimai:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 201 straipsnis. Gaminančių vartotojų veiklos plėtra ir jos kainodara
 
@@ -864,17 +896,22 @@ Straipsnio punkto pakeitimai:
 
 3. Elektros energijos apskaitos prietaisai turi fiksuoti per kalendorinį mėnesį gaminančio vartotojo į elektros tinklus patiektos elektros energijos kiekį ir iš elektros tinklų suvartotos elektros energijos kiekį.
 
-4. Gaminantis vartotojas moka Valstybinės kainų ir energetikos kontrolės komisijos nustatytą naudojimosi elektros tinklais paslaugų kainą, kuri:
+4. Gaminantis vartotojas moka Valstybinės energetikos reguliavimo tarybos nustatytą naudojimosi elektros tinklais paslaugų kainą, kuri:
 
 1) nustatoma vienų kalendorinių metų laikotarpiui, įvertinus skirstomųjų tinklų operatoriaus ekonomiškai pagrįstas (būtinas) metines kapitalo, veiklos ir kitas su naudojimosi elektros tinklais paslaugų teikimu susijusias sąnaudas, gaunamą naudą ir planuojamą atgauti gaminančių vartotojų elektros energijos kiekį ir suminę elektrinių įrengtąją galią;
 
 2) diferencijuojama atsižvelgiant į skirstomųjų tinklų, prie kurių prijungtas gaminančio vartotojo objektas, įtampą;
 
-3) ne vėliau kaip prieš mėnesį iki jos taikymo pradžios yra viešai skelbiama Valstybinės kainų ir energetikos kontrolės komisijos interneto svetainėje.
+3) ne vėliau kaip prieš mėnesį iki jos taikymo pradžios yra viešai skelbiama Valstybinės energetikos reguliavimo tarybos interneto svetainėje.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 5. Naudojimosi elektros tinklais paslaugų kaina gali būti vienanarė, mokama už 1 kWh iš skirstomųjų tinklų atgauto elektros energijos kiekio arba už 1 kW elektrinės įrengtosios galios, arba dvinarė, mokama už 1 kWh iš skirstomųjų tinklų atgauto elektros energijos kiekio ir už 1 kW elektrinės įrengtosios galios.
 
-6. Gaminantis vartotojas gali rinktis vienanarę ar dvinarę naudojimosi elektros tinklais paslaugų kainą arba atsiskaityti elektros energijos kiekiu pagal Valstybinės kainų ir energetikos kontrolės komisijos nustatytą procentą nuo kaupimo laikotarpiu gaminančio vartotojo į elektros tinklus patiektos elektros energijos kiekio. Gaminantis vartotojas gali keisti atsiskaitymo už naudojimosi elektros tinklais paslaugas būdą ne dažniau kaip vieną kartą per 12 mėnesių.
+6. Gaminantis vartotojas gali rinktis vienanarę ar dvinarę naudojimosi elektros tinklais paslaugų kainą arba atsiskaityti elektros energijos kiekiu pagal Valstybinės energetikos reguliavimo tarybos nustatytą procentą nuo kaupimo laikotarpiu gaminančio vartotojo į elektros tinklus patiektos elektros energijos kiekio. Gaminantis vartotojas gali keisti atsiskaitymo už naudojimosi elektros tinklais paslaugas būdą ne dažniau kaip vieną kartą per 12 mėnesių.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 7. Elektros energija gali būti gaminama gaminančio vartotojo elektrinėje, kuri yra geografiškai nutolusi Lietuvos Respublikos teritorijoje nuo gaminančio vartotojo elektros energijos vartojimo vietos. Elektrinėje, kurios prijungimo prie elektros tinklų taškas nesutampa su elektros energijos vartojimo vietos prijungimo tašku, visas pagamintas elektros energijos kiekis ar atskiram gaminančiam vartotojui priskirta jo dalis laikomi patiektais į elektros tinklus, nepaisant gaminančio vartotojo ar jų grupės elektros energijos vartojimo kiekio. Tokiu atveju gaminančio vartotojo nuosavybės teise ar kitais teisėtais pagrindais valdoma viena elektrinė arba jos dalis gali būti susieta tik su to paties gaminančio vartotojo viena elektros energijos vartojimo vieta.
 
@@ -886,20 +923,64 @@ Straipsnio punkto pakeitimai:
 
 11. Tinklų operatorių sąnaudos, susijusios su gaminančio vartotojo ar asmens, siekiančio tapti gaminančiu vartotoju, elektros įrenginių prijungimu prie elektros tinklų, paskirstomos tokia tvarka:
 
-1) kai prijungiami elektros vartojimo ir gamybos įrenginiai, buitiniai vartotojai, įskaitant ir pažeidžiamus vartotojus, apmoka 20 procentų skirstomųjų tinklų operatoriaus sąnaudų, o kiti vartotojai – 40 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Valstybinės kainų ir energetikos kontrolės komisijos patvirtintą įkainį;
+1) kai prijungiami elektros vartojimo ir gamybos įrenginiai, buitiniai vartotojai, įskaitant ir pažeidžiamus vartotojus, apmoka 20 procentų skirstomųjų tinklų operatoriaus sąnaudų, o kiti vartotojai – 40 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Valstybinės energetikos reguliavimo tarybos patvirtintą įkainį;
 
-2) kai prijungiami elektros gamybos įrenginiai, o elektros vartojimo įrenginiai yra prijungti prie skirstomųjų tinklų, vartotojai apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Valstybinės kainų ir energetikos kontrolės komisijos patvirtintą įkainį;
-TAR pastaba. 11 dalies 1 ir 2 punktai įsigalioja 2019 m. liepos 1 d.
+2) kai prijungiami elektros gamybos įrenginiai, o elektros vartojimo įrenginiai yra prijungti prie skirstomųjų tinklų, vartotojai apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Valstybinės energetikos reguliavimo tarybos patvirtintą įkainį;
 
-3) kai prijungiami elektros energijos gamybos įrenginiai, kurių prijungimo prie elektros tinklų taškas nesutampa su elektros energijos vartojimo vietos prijungimo tašku, vartotojai apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Valstybinės kainų ir energetikos kontrolės komisijos patvirtintą įkainį.
+3) kai prijungiami elektros energijos gamybos įrenginiai, kurių prijungimo prie elektros tinklų taškas nesutampa su elektros energijos vartojimo vietos prijungimo tašku, vartotojai apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Valstybinės energetikos reguliavimo tarybos patvirtintą įkainį.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 12. Skirstomųjų tinklų operatoriaus sąnaudos, nurodytos šio straipsnio 11 dalyje, apima ir perdavimo sistemos operatoriaus sąnaudas, patiriamas dėl elektros perdavimo tinklų plėtros ar atnaujinimo, susijusio su gaminančio vartotojo ar asmens, siekiančio tapti gaminančiu vartotoju, elektros įrenginių prijungimu prie skirstomųjų tinklų. Tokias perdavimo sistemos operatoriaus sąnaudas gaminantis vartotojas ar asmuo, siekiantis tapti gaminančiu vartotoju, taikant šio straipsnio 11 dalyje nustatytą sąnaudų paskirstymo tvarką, apmoka skirstomųjų tinklų operatoriui, o skirstomųjų tinklų operatorius padengia perdavimo sistemos operatoriui 100 procentų visų perdavimo sistemos operatoriaus sąnaudų, patirtų prijungiant gaminančio vartotojo ar asmens, siekiančio tapti gaminančiu vartotoju, nurodytų šio straipsnio 11 dalies 2 ir 3 punktuose, elektros įrenginius, arba 40 procentų visų perdavimo sistemos operatoriaus sąnaudų, patirtų prijungiant gaminančio vartotojo ar asmens, siekiančio tapti gaminančiu vartotoju, nurodytų šio straipsnio 11 dalies 1 punkte, išskyrus buitinius ir pažeidžiamus vartotojus, elektros įrenginius. Likusi nepadengta perdavimo sistemos operatoriaus sąnaudų dalis laikoma perdavimo sistemos operatoriaus tinklų plėtros išlaidomis.
-TAR pastaba. 12 dalis įsigalioja 2019 m. liepos 1 d.
 
 13. Gaminančių vartotojų kaupimo laikotarpis taikomas iki 2040 m. balandžio 1 d.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2200](../../pakeitimai/2019/XIII-2200.md), 2019-06-06, paskelbta TAR 2019-06-17, i. k. 2019-09723
+
+202 straipsnis. Atsinaujinančių išteklių energijos bendrijų veiklos sąlygos ir bendrieji principai
+
+1. Atsinaujinančių išteklių energijos bendrijos statusas suteikiamas Lietuvos Respublikos viešųjų įstaigų įstatymo ir šio įstatymo nustatyta tvarka šio straipsnio 5 ir 6 dalyse nurodytai veiklai vykdyti įsteigtai viešajai įstaigai, kurios veikla pagrįsta atviru ir savanorišku dalininkų, atitinkančių šio straipsnio 2 dalyje nurodytus reikalavimus, dalyvavimu. Viešoji įstaiga atsinaujinančių išteklių energijos bendrijos statusą įgyja Valstybinės energetikos reguliavimo tarybos leidimo gaminti elektros energiją išdavimo metu. Viešųjų įstaigų įstatymas atsinaujinančių išteklių energijos bendrijai taikomas tiek, kiek šiame įstatyme nenustatyta kitaip.
+
+2. Viešosios įstaigos, siekiančios įgyti atsinaujinančių išteklių energijos bendrijos statusą, dalininkais gali būti fiziniai asmenys, smulkiojo ar vidutinio verslo subjektai, kaip jie apibrėžti Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, ir (ar) savivaldybės, ir iš kurių:
+
+1) ne mažiau kaip 51 procentas balsų visuotiniame dalininkų susirinkime priklauso dalininkams, kurie yra fiziniai asmenys, kurių gyvenamoji vieta Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka yra deklaruota savivaldybėje, kurioje planuojama statyti ar įrengti energijos gamybos įrenginį (įrenginius), ar kitos savivaldybės seniūnijose, kurios ribojasi su šia savivaldybe;
+
+2) bet kuris iš dalininkų negali turėti daugiau kaip 20 procentų balsų kitos energetikos įmonės visuotiniame dalininkų susirinkime.
+
+3. Viešąją įstaigą steigiant siekiant įgyti atsinaujinančių išteklių energijos bendrijos statusą, viešosios įstaigos steigimo sutartyje ir (ar) įstatuose, be Viešųjų įstaigų įstatyme nustatytų reikalavimų, taip pat nurodoma tvarka:
+
+1) kuria priimami sprendimai dėl pagamintos energijos realizavimo;
+
+2) dėl energijos gamybos įrenginių administravimo ir priežiūros;
+
+3) dėl pajamų, gautų vykdant energijos gamybos veiklą, paskirstymo.
+
+4. Atsinaujinančių išteklių energijos bendrijai, siekiančiai dalyvauti šio įstatymo 20 straipsnio 4 dalyje nurodytame aukcione, netaikomos šio įstatymo 20 straipsnio 16–20 dalių nuostatos.
+
+5. Atsinaujinančių išteklių energijos bendrija turi teisę nuosavybės ar kita teise valdomuose energijos gamybos įrenginiuose pagamintą energiją savo dalininkams parduoti atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartyje nustatyta kaina, kuri gali būti lygi nuliui. Atsinaujinančių išteklių energijos bendrijos dalininkai šią elektros energiją naudoja savo reikmėms ir ūkio poreikiams tenkinti.
+
+6. Atsinaujinančių išteklių energijos bendrija, norėdama savo dalininkams ar kitiems vartotojams tiekti nuosavybės ar kita teise valdomuose energijos gamybos įrenginiuose pagamintą šilumą, turi atitikti Lietuvos Respublikos šilumos ūkio įstatyme ir kituose teisės aktuose šilumos tiekėjui nustatytus reikalavimus.
+
+7. Atsinaujinančių išteklių energijos bendrija, norėdama savo dalininkams ar kitiems vartotojams parduoti nuosavybės ar kita teise valdomuose energijos gamybos įrenginiuose pagamintą elektros energiją, turi sudaryti atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartį ir atitikti nepriklausomam elektros energijos tiekėjui nustatytas sąlygas ir reikalavimus, kaip tai nurodyta Elektros energetikos įstatyme. Šiuo atveju už elektros energijos persiuntimą perdavimo ir (ar) skirstomaisiais tinklais ir kitas operatoriaus teikiamas paslaugas atsiskaitoma Elektros energetikos įstatymo 34 straipsnyje ir 40 straipsnio 1 dalyje nurodytomis sąlygomis.
+
+8. Atsinaujinančių išteklių energijos bendrija nuosavybės ar kita teise valdomuose energijos gamybos įrenginiuose pagamintą elektros energiją taip pat gali parduoti Prekybos elektros energija taisyklėse nustatyta tvarka ir būdais.
+
+9. Valstybinė energetikos reguliavimo taryba tikrina, prižiūri ir kontroliuoja, ar atsinaujinančių išteklių energijos bendrijos atitinka šio straipsnio 2 ir (ar) 3 dalies nuostatas. Atsinaujinančių išteklių energijos bendrijai pažeidus šio straipsnio 2 ir (ar) 3 dalies nuostatas, sprendžiama dėl leidimo gaminti elektros energiją galiojimo panaikinimo Elektros energetikos įstatymo 17 straipsnyje nustatyta tvarka.
+
+10. Savivaldybės įvertina ir viešai savo interneto svetainėse skelbia informaciją apie joms nuosavybės teise priklausančius žemės sklypus ir kitas vietas, kuriuose gali būti statomi ar įrengiami atsinaujinančių išteklių energijos bendrijos energijos gamybos įrenginiai.
+
+11. Atsinaujinančių išteklių energijos bendrijai netaikomos šio įstatymo 201 straipsnio nuostatos.
+
+12. Atsinaujinančių išteklių energijos bendrijai priklausančių energijos gamybos įrenginių statyba ir eksploatavimas vykdomi vadovaujantis bendraisiais įstatymuose ir kituose teisės aktuose nustatytais veiklos energetikos sektoriuje leidimų išdavimo, projektavimo ir statybos, teritorijų planavimo, ūkinės veiklos poveikio aplinkai vertinimo, aplinkos apsaugos ir kitais susijusiais reikalavimais.
+
+13. Atsinaujinančių išteklių energijos bendrija ir (ar) jos dalininkai nemoka už viešuosius interesus atitinkančias paslaugas elektros energetikos sektoriuje už tą elektros energijos kiekį, kuris buvo pagamintas atsinaujinančių išteklių bendrijai priklausančiuose energijos gamybos įrenginiuose, patiektas į elektros tinklus ir po to suvartotas atsinaujinančių išteklių energijos bendrijos ir (ar) jos dalininkų reikmėms ir ūkio poreikiams.
+
+14. Atsinaujinančių išteklių energijos bendrijų investicijos įsigyjant ir įrengiant naujus atsinaujinančius išteklius naudojančius energijos gamybos įrenginius, kurių statybai ar įrengimui naudojama anksčiau neeksploatuota elektrotechninė įranga, skatinamos iš šio įstatymo 20 straipsnio 24 dalyje nurodytų paramos šaltinių. Skiriant paramą, jos didžiausią galimą dydį 1 kW įrenginio galios ir teikimo tvarką nustato Vyriausybės įgaliota institucija. Pasinaudojus šiais paramos šaltiniais, netenkama galimybės naudotis skatinimo priemone, nurodyta šio įstatymo 3 straipsnio 2 dalies 1 punkte.
+
+Papildyta straipsniu:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 21 straipsnis. Elektrinių prijungimo prie elektros tinklų išlaidų paskirstymas
 
@@ -920,36 +1001,40 @@ Straipsnio pakeitimai:
 
 22 straipsnis. Atsinaujinančių energijos išteklių naudojimas elektros energijos gamybai Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinėje ekonominėje zonoje Baltijos jūroje
 
-1. Viešoji įstaiga Lietuvos energetikos agentūra, atsižvelgdama į šio įstatymo 5 straipsnio 2 dalies 17 punkte nurodytą tvarkos aprašą, atlieka Lietuvos Respublikos teritorinės jūros, Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje tyrimus ir kitus veiksmus, kurie reikalingi Vyriausybės nutarimui dėl Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalių, kuriose tikslinga organizuoti konkursą (konkursus) atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai, ir dėl šių elektrinių įrengtųjų galių nustatymo priimti:
+1. Vyriausybės įgaliota institucija, atsižvelgdama į šio įstatymo 5 straipsnio 2 dalies 17 punkte nurodytą tvarkos aprašą, atlieka Lietuvos Respublikos teritorinės jūros, Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje tyrimus ir kitus veiksmus, kurie reikalingi Vyriausybės nutarimui dėl Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalių, kuriose tikslinga organizuoti konkursą (konkursus) atsinaujinančius išteklius naudojančių elektrinių plėtrai ir eksploatacijai, ir dėl šių elektrinių įrengtųjų galių nustatymo priimti:
 
-1) parengia specialųjį planą;
+1) organizuoja specialiojo plano parengimą;
 
-2) atlieka specialiojo plano strateginį pasekmių aplinkai vertinimą;
+2) organizuoja specialiojo plano strateginį pasekmių aplinkai vertinimą;
 
-3) atlieka poveikio aplinkai ir visuomenės sveikatai vertinimą;
+3) organizuoja poveikio aplinkai ir visuomenės sveikatai vertinimą;
 
-4) atlieka prisijungimo prie elektros perdavimo tinklų sausumos teritorijoje galimybių vertinimą;
+4) organizuoja prisijungimo prie elektros perdavimo tinklų sausumos teritorijoje galimybių vertinimą;
 
-5) atlieka balansavimo galimybių vertinimą;
+5) organizuoja balansavimo galimybių vertinimą;
 
-6) atlieka šios dalies 4 ir 5 punktuose nurodytų veiksmų sąnaudų vertinimą;
+6) organizuoja šios dalies 4 ir 5 punktuose nurodytų veiksmų sąnaudų vertinimą;
 
-7) atlieka kitus veiksmus, būtinus elektros energijos gamybos iš atsinaujinančių energijos išteklių leistinumui ir galimybėms įvertinti.
+7) atlieka kitus veiksmus, būtinus elektros energijos gamybos iš atsinaujinančių išteklių leistinumui ir galimybėms įvertinti.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1451](../../pakeitimai/2018/XIII-1451.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11763
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-11. Viešoji įstaiga Lietuvos energetikos agentūra, atlikusi šio straipsnio 1 dalyje nurodytus tyrimus ir kitus veiksmus, pateikia šių tyrimų ir kitų veiksmų duomenis Vyriausybės įgaliotai institucijai.
+11. Neteko galios nuo 2020-05-31.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1451](../../pakeitimai/2018/XIII-1451.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11763
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 2. Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalis (dalys) atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai naudojama (naudojamos) tik turint Vyriausybės įgaliotos institucijos išduotą leidimą. Šis leidimas išduodamas 35 metams be pratęsimo galimybės.
 
 3. Leidimai naudoti Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalį (dalis) atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai (toliau – leidimas plėtrai ir eksploatacijai) išduodami konkurso būdu.
 
-4. Vyriausybės nutarimas dėl Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalių, kuriose tikslinga organizuoti konkursą (konkursus) atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai, ir dėl šių elektrinių įrengtųjų galių nustatymo rengiamas atsižvelgiant į viešosios įstaigos Lietuvos energetikos agentūros įgyvendinant šio įstatymo 22 straipsnio 11 dalį Vyriausybės įgaliotai institucijai pateiktus duomenis, šio įstatymo 13 straipsnio 2 dalies nuostatas bei Nacionalinėje energetikos strategijoje įtvirtintus atsinaujinančių energijos išteklių plėtros tikslus. Išankstinės prijungimo sąlygos išduodamos, konkursas (konkursai) organizuojamas (organizuojami) ir leidimas (leidimai) plėtrai ir eksploatacijai šioje dalyje numatytais atvejais išduodamas (išduodami) ne anksčiau, negu yra priimtas Vyriausybės nutarimas dėl Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalių, kuriose tikslinga organizuoti konkursą (konkursus) atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai, ir dėl šių elektrinių įrengtųjų galių nustatymo. Konkursą gali inicijuoti bet kuris asmuo, atitinkantis šio straipsnio 11 dalies 2 ir 3 punktuose nustatytus reikalavimus, pateikdamas paraišką Vyriausybės įgaliotai institucijai. Konkursą privalo organizuoti Vyriausybės įgaliota institucija per 6 mėnesius nuo paraiškos organizuoti konkursą gavimo dienos šio įstatymo 5 straipsnio 1 dalies 9 punkte numatytame Vyriausybės nutarime nustatytoms dalims ir įrengtosioms galioms nustatyti.
+4. Vyriausybės nutarimas dėl Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalių, kuriose tikslinga organizuoti konkursą (konkursus) atsinaujinančius išteklius naudojančių elektrinių plėtrai ir eksploatacijai, ir dėl šių elektrinių įrengtųjų galių nustatymo rengiamas atsižvelgiant į šio straipsnio 1 dalyje nurodytų atliktų tyrimų ir kitų veiksmų duomenis ir Nacionalinėje energetikos strategijoje įtvirtintus atsinaujinančių išteklių plėtros tikslus. Išankstinės prijungimo sąlygos išduodamos, konkursas (konkursai) organizuojamas (organizuojami) ir leidimas (leidimai) plėtrai ir eksploatacijai šioje dalyje numatytais atvejais išduodamas (išduodami) ne anksčiau, negu yra priimtas Vyriausybės nutarimas dėl Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalių, kuriose tikslinga organizuoti konkursą (konkursus) atsinaujinančius išteklius naudojančių elektrinių plėtrai ir eksploatacijai, ir dėl šių elektrinių įrengtųjų galių nustatymo. Konkursą gali inicijuoti bet kuris asmuo, atitinkantis šio straipsnio 11 dalies 2 ir 3 punktuose nustatytus reikalavimus, pateikdamas paraišką Vyriausybės įgaliotai institucijai. Konkursą privalo organizuoti Vyriausybės įgaliota institucija per 6 mėnesius nuo paraiškos organizuoti konkursą gavimo dienos šio įstatymo 5 straipsnio 1 dalies 9 punkte numatytame Vyriausybės nutarime nustatytoms dalims ir įrengtosioms galioms nustatyti.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1451](../../pakeitimai/2018/XIII-1451.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11763
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 5. Konkurso laimėtojas nustatomas Konkursų organizavimo ir leidimų išdavimo tvarkos apraše nustatyta tvarka, vadovaujantis objektyviais, skaidriais ir nediskriminaciniais principais.
 
@@ -967,9 +1052,10 @@ Straipsnio dalies pakeitimai:
 
 9. Pagal šio straipsnio 7 dalyje numatytą prievolių įvykdymo užtikrinimą elektros tinklų operatoriaus gautos lėšos gali būti naudojamos tik elektros tinklų plėtrai, reikalingai atsinaujinančių išteklių energijos gamybos įrenginiams prijungti.
 
-10. Pasiekus šio įstatymo 5 straipsnio 1 dalies 9 punkte nurodytame Vyriausybės nutarime nustatytas elektrinių įrengtąsias galias ir (ar) atsiradus papildomų elektros energijos gamybos pajėgumų plėtros poreikiui, Vyriausybės įgaliota institucija įvertina jų įrengimo tikslingumą. Vyriausybės įgaliota institucija, nustačiusi, kad yra papildomų elektros energijos gamybos pajėgumų plėtros poreikis, apie tai informuoja viešąją įstaigą Lietuvos energetikos agentūrą, kuri prireikus peržiūri ar atnaujina šio straipsnio 1 dalyje numatytų tyrimų ir kitų veiksmų rezultatus ir pateikia pasiūlymus Vyriausybės įgaliotai institucijai dėl šio įstatymo 5 straipsnio 1 dalies 9 punkte nurodyto Vyriausybės nutarimo pakeitimo.
+10. Pasiekus šio įstatymo 5 straipsnio 1 dalies 9 punkte nurodytame Vyriausybės nutarime nustatytas elektrinių įrengtąsias galias ir (ar) atsiradus papildomų elektros energijos gamybos pajėgumų plėtros poreikiui, Vyriausybės įgaliota institucija įvertina jų įrengimo tikslingumą ir prireikus peržiūri ar atnaujina šio straipsnio 1 dalyje numatytų tyrimų ir kitų veiksmų rezultatus ir pateikia pasiūlymus Vyriausybei dėl šio įstatymo 5 straipsnio 1 dalies 9 punkte nurodyto Vyriausybės nutarimo pakeitimo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1451](../../pakeitimai/2018/XIII-1451.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11763
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 11. Leidimai plėtrai ir eksploatacijai šio įstatymo nustatyta tvarka ir sąlygomis išduodami fiziniams asmenims, turintiems teisę gyventi Lietuvos Respublikoje, arba Lietuvos Respublikoje įsteigtiems juridiniams asmenims, kitų valstybių narių juridinių asmenų ar kitų organizacijų padaliniams, įsteigtiems Lietuvos Respublikoje:
 
@@ -1053,7 +1139,9 @@ KETVIRTASIS SKIRSNIS
 
 4. Šilumos energiją, pagamintą iš atsinaujinančių energijos išteklių, iš nepriklausomų šilumos gamintojų, kurių šilumos įrenginiai yra prijungti prie šilumos perdavimo tinklų, centralizuotai superka ir parduoda visiems šilumos vartotojams šilumos tiekėjas.
 
-5. Skundus tarp šilumos tiekėjo ir nepriklausomo šilumos iš atsinaujinančių energijos išteklių gamintojo dėl šio ir 24 straipsnių nuostatų taikymo išankstine skundų nagrinėjimo ne teisme tvarka nagrinėja Valstybinė kainų ir energetikos kontrolės komisija.
+5. Skundus tarp šilumos tiekėjo ir nepriklausomo šilumos iš atsinaujinančių energijos išteklių gamintojo dėl šio ir 24 straipsnių nuostatų taikymo išankstine skundų nagrinėjimo ne teisme tvarka nagrinėja Valstybinė energetikos reguliavimo taryba.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 26 straipsnis. Šilumos siurblių naudojimo skatinimas
 
@@ -1085,33 +1173,46 @@ ATSINAUJINANČIŲ IŠTEKLIŲ ENERGIJOS KILMĖS GARANTIJOS
 
 28 straipsnis. Energijos, pagamintos iš atsinaujinančių energijos išteklių, kilmės garantijos paskirtis
 
-1. Siekiant įrodyti galutiniams vartotojams, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį sudaro atsinaujinančių išteklių energija, elektros energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į elektros tinklus, ir šilumos energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į aprūpinimo šiluma sistemą, ir dujų, pagamintų iš atsinaujinančių energijos išteklių ir tiekiamų į gamtinių dujų sistemą, vienetui išduodama kilmės garantija.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
+1. Siekiant įrodyti galutiniams vartotojams, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį energijos tiekėjo energijos rūšių derinyje ir energijoje, kuri vartotojams tiekiama pagal sutartis, sudaro atsinaujinančių išteklių energija, elektros energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į elektros tinklus, ir šilumos energijos, pagamintos iš atsinaujinančių energijos išteklių ir tiekiamos į aprūpinimo šiluma sistemą, ir dujų, pagamintų iš atsinaujinančių energijos išteklių ir tiekiamų į gamtinių dujų sistemą, vienetui išduodama kilmės garantija.
 
-2. Energijos tiekėjas teisės aktų nustatyta tvarka ir pagal kompetenciją savo galutiniams vartotojams teikia informaciją apie tai, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį sudaro atsinaujinančių išteklių energija. Ši tiekiamos energijos dalis ar kiekis apskaičiuojami pagal energijos, pagamintos iš atsinaujinančių energijos išteklių, kiekį, kuriam išduota kilmės garantija.
+2. Energijos tiekėjas sąskaitose arba kartu su sąskaitomis pateikiamoje reklaminėje medžiagoje savo galutiniams vartotojams privalo pateikti informaciją apie tai, kokią energijos tiekėjo tiekiamos energijos dalį ar kokį kiekį jo energijos rūšių derinyje praėjusiais metais sudarė atsinaujinančių išteklių energija. Ši tiekiamos energijos dalis ar kiekis apskaičiuojami pagal energijos, pagamintos iš atsinaujinančių energijos išteklių, kiekį, kuriam panaudota kilmės garantija, išskyrus:
+
+1) energijos dalį jo energijos rūšių derinyje, kuriai neišduota kilmės garantija ir kuriai tiekėjas gali naudoti liekamąjį derinį;
+
+2) arba kilmės garantiją, neišduotą gamintojui, kuris gauna fiksuotą tarifą.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 29 straipsnis. Kilmės garantijų išdavimas, perdavimas ir naudojimas
 
 1. Kilmės garantijos išduodamos, perduodamos ir jų galiojimas panaikinamas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir sąlygomis, vadovaujantis objektyviais, skaidriais ir nediskriminaciniais principais.
 
-2. Vyriausybė ar jos įgaliota institucija paskiria įstaigą (ar įstaigas), atsakingą (atsakingas) už kilmės garantijų išdavimą, perdavimą ir jų galiojimo panaikinimą bei kilmės garantijų naudojimo priežiūrą ir kontrolę. Paskirtosios įstaigos negali turėti sutampančios atsakomybės geografinėje teritorijoje ir verstis energijos gamybos, tiekimo ir (ar) prekybos veikla.
+2. Vyriausybė ar jos įgaliota institucija paskiria subjektą (ar subjektus) atsakingą (atsakingus) už kilmės garantijų išdavimą, perdavimą ir jų galiojimo panaikinimą bei kilmės garantijų naudojimo priežiūrą ir kontrolę. Paskirtieji subjektai negali turėti sutampančios atsakomybės geografinėje teritorijoje ir verstis energijos gamybos, tiekimo ir (ar) prekybos veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-3. Kilmės garantijos išduodamos elektros energijos, šilumos ar vėsumos energijos, pagamintos iš atsinaujinančių energijos išteklių, ar dujų, pagamintų iš atsinaujinančių energijos išteklių, gamintojų prašymu, kuris Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikiamas šio straipsnio 2 dalyje nurodytai įstaigai.
+3. Kilmės garantijos išduodamos elektros energijos, šilumos ar vėsumos energijos, pagamintos iš atsinaujinančių energijos išteklių, ar dujų, pagamintų iš atsinaujinančių energijos išteklių, gamintojų prašymu, kuris Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikiamas šio straipsnio 2 dalyje nurodytam subjektui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 4. Kilmės garantijos išduodamos, perduodamos ir jų galiojimas panaikinamas elektroniniu būdu. Kilmės garantijos turi būti tikslios, patikimos ir apsaugotos nuo klastojimo. Standartinę kilmės garantijos formą nustato Vyriausybė ar jos įgaliota institucija.
 
-5. Kilmės garantija suteikiama vienam energijos vienetui – vienai MWh. Kiekvienam pagamintos atsinaujinančių išteklių energijos vienetui gali būti išduodama ne daugiau kaip viena kilmės garantija, į tą patį energijos vienetą atsižvelgiant ne daugiau kaip vieną kartą.
+5. Kilmės garantija išduodama taikant minimalią 10 kW galios ribą. Kilmės garantija suteikiama vienam energijos vienetui – vienai MWh. Kiekvienam iš atsinaujinančių energijos išteklių pagamintos energijos vienetui gali būti išduodama ne daugiau kaip viena kilmės garantija, į tą patį energijos vienetą atsižvelgiant ne daugiau kaip vieną kartą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-6. Kilmės garantija turi būti panaudota per 12 mėnesių nuo atitinkamo energijos vieneto pagaminimo momento. Per nurodytą laikotarpį nepanaudota kilmės garantija netenka galios.
+6. Kilmės garantija galioja 12 mėnesių nuo atitinkamo energijos vieneto pagaminimo momento. Ne vėliau kaip per 6 mėnesius nuo kilmės garantijos galiojimo laikotarpio pabaigos kilmės garantija turi būti panaikinta elektros energijos, šilumos ar vėsumos energijos, pagamintos iš atsinaujinančių energijos išteklių, ar dujų, pagamintų iš atsinaujinančių energijos išteklių, gamintojų prašymu. Nepanaikinta kilmės garantija netenka galios ne vėliau kaip praėjus 18 mėnesių nuo atitinkamo energijos vieneto pagaminimo momento. Nebegaliojanti kilmės garantija įskaičiuojama į liekamąjį derinį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 7. Kilmės garantijoje, be kita ko, nurodoma:
 
-1) energijos rūšis: elektros energija, šilumos energija, vėsumos energija ar dujos, pagamintos iš atsinaujinančių energijos išteklių;
+1) energijos rūšis: elektros energija, šilumos energija, vėsumos energija ar dujos, pagamintos iš atsinaujinančių energijos išteklių, įskaitant vandenilį;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 2) energijos ištekliai, iš kurių buvo pagaminta energija, taip pat gamybos pradžios data ir gamybos pabaigos data;
 
@@ -1123,15 +1224,24 @@ Straipsnio punkto pakeitimai:
 
 6) išdavimo data bei valstybė ir unikalus identifikacinis numeris.
 
-8. Paramos schema netaikoma tokiam gamintojui, kuriam suteikiama kilmės garantija, skirta tos pačios rūšies pagamintai atsinaujinančių išteklių energijai.
+8. Neteko galios nuo 2020-05-31.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-9. Kilmės garantija nenaudojama įgyvendinant šio įstatymo 55 straipsnio 2 dalyje nustatytus tarpinius nacionalinius planinius rodiklius.
+9. Kilmės garantija nenaudojama, siekiant šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galutiniu energijos suvartojimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
-10. Kilmės garantijų perdavimas kartu ar atskirai su fiziniu elektros energijos ar dujų perdavimu nedaro jokio poveikio sprendimui naudoti statistinius energijos perdavimus, bendrus projektus ar bendras paramos schemas, nurodytas šio įstatymo dvyliktajame skirsnyje, laikantis tarpinių nacionalinių planinių rodiklių arba apskaičiuojant bendrąjį galutinį atsinaujinančių išteklių energijos suvartojimą.
+10. Kilmės garantijų perdavimas kartu ar atskirai su fiziniu elektros energijos ar dujų perdavimu nedaro jokio poveikio sprendimui naudoti statistinius energijos perdavimus, bendrus projektus ar bendras paramos schemas, nurodytas šio įstatymo dvyliktajame skirsnyje, siekiant šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių energijos išteklių energijos dalies, palyginti su šalies bendruoju galutiniu energijos suvartojimu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 11. Lietuvos Respublikoje pripažįstamos kitų valstybių narių išduotos kilmės garantijos tik kaip šio įstatymo 28 straipsnio 1 dalyje ir šio straipsnio 7 dalyje nurodytos informacijos įrodymas. Pripažinti kilmės garantiją gali būti atsisakoma tik tuo atveju, jeigu kyla tinkamai pagrįstų abejonių dėl jos tikslumo, patikimumo ar tikrumo. Sprendimą dėl kitos valstybės narės išduotos kilmės garantijos priima šio straipsnio 2 dalyje nurodyta įstaiga Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Apie atsisakymą pripažinti kitos valstybės narės išduotą kilmės garantiją ir atsisakymo priežastis Vyriausybė ar jos įgaliota institucija praneša Europos Komisijai.
+
+12. Lietuvos Respublikoje trečiosios valstybės išduotos kilmės garantijos pripažįstamos tik tuo atveju, jeigu Europos Komisija su ta trečiąja valstybe yra sudariusi susitarimą dėl Europos Sąjungoje išduodamų kilmės garantijų ir toje trečiojoje valstybėje sukurtų suderinamų kilmės garantijų sistemų abipusio pripažinimo ir jeigu energija importuojama arba eksportuojama tiesiogiai.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 ŠEŠTASIS SKIRSNIS
 ATSINAUJINANČIŲ ENERGIJOS IŠTEKLIŲ NAUDOJIMAS DUJŲ GAMYBAI
@@ -1184,11 +1294,14 @@ Vartotojui, kuris sudarė dujų pirkimo sutartį su biodujų tiekėju, pripažį
 
 35 straipsnis. Veiklos, susijusios su biodujomis, priežiūra ir kontrolė
 
-1. Valstybinė kainų ir energetikos kontrolės komisija prižiūri ir kontroliuoja, kaip biodujų gamintojams suteikiama teisė prijungti jų įrenginius prie dujų sistemų, kaip taikomos prijungimo kainos, taip pat biodujų supirkimo į dujų sistemas skaidrumą.
+1. Valstybinė energetikos reguliavimo taryba prižiūri ir kontroliuoja, kaip biodujų gamintojams suteikiama teisė prijungti jų įrenginius prie dujų sistemų, kaip taikomos prijungimo kainos, taip pat biodujų supirkimo į dujų sistemas skaidrumą.
 
-2. Valstybinė energetikos inspekcija prie Energetikos ministerijos kontroliuoja, kaip biodujų gamintojai, tiekiantys biodujas į dujų sistemas, laikosi šio įstatymo 31 straipsnyje nurodytose taisyklėse nustatytų reikalavimų.
+2. Valstybinė energetikos reguliavimo taryba kontroliuoja, kaip biodujų gamintojai, tiekiantys biodujas į dujų sistemas, laikosi šio įstatymo 31 straipsnyje nurodytose taisyklėse nustatytų reikalavimų.
 
-3. Biodujų gamintojai pagal pareikalavimą teikia su vykdoma biodujų gamybos veikla susijusią informaciją dujų sistemų operatoriams, Valstybinei kainų ir energetikos kontrolės komisijai, Energetikos ministerijai ir Valstybinei energetikos inspekcijai prie Energetikos ministerijos.
+3. Biodujų gamintojai pagal pareikalavimą teikia su vykdoma biodujų gamybos veikla susijusią informaciją dujų sistemų operatoriams, Valstybinei energetikos reguliavimo tarybai ir Energetikos ministerijai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 SEPTINTASIS SKIRSNIS
 ATSINAUJINANČIŲ IŠTEKLIŲ ENERGIJOS GAMYBOS IR NAUDOJIMO TRANSPORTO SEKTORIUJE PLĖTRA
@@ -1227,10 +1340,6 @@ Straipsnio pakeitimai:
 2) vertinant energijos gamintojų atitiktį įpareigojimams naudoti atsinaujinančių išteklių energiją;
 
 3) teikiant finansinę paramą už biodegalų ir skystųjų bioproduktų naudojimą;
-
-4) įmaišant juos į degalus, pagamintus iš mineralinių degalų, kaip nurodyta šio įstatymo 39 straipsnyje.
-Papildyta straipsnio punktu:
-[Nr. XIII-2017](../../pakeitimai/2019/XIII-2017.md), 2019-03-21, paskelbta TAR 2019-04-02, i. k. 2019-05352
 
 2. Remiantis kitais tvarumo siekiais, negalima neatsižvelgti į biodegalus ir skystuosius bioproduktus, gautus laikantis šio įstatymo 38 straipsnyje nustatytų tvarumo kriterijų šio straipsnio 1 dalyje nurodytais tikslais.
 
@@ -1361,11 +1470,11 @@ REIKALAVIMAI, TAIKOMI energijOS IŠ atsinaujinančių išteklių GAMINTOJAMS
 
 3. Jeigu yra nustatyti Europos Sąjungos standartai, įskaitant ekologinius ženklus, energijos duomenų etiketes ir kitas Europos Sąjungos standartizacijos įstaigų nustatytas techninių normatyvų sistemas, šio straipsnio 2 dalyje nurodytos techninės specifikacijos parengiamos pagal tokius standartus. Techninėse specifikacijose nenurodoma, kur įrenginiai turi būti sertifikuojami.
 
-4. Gamintojas, kuris naudojasi ar ketina pasinaudoti paramos schema, kai jo eksploatuojamos elektrinės elektros energijos gamybos įrenginiuose elektros energijos gamybai naudojami atsinaujinantys energijos ištekliai ir iškastinis kuras, privalo kiekviename elektros energijos gamybos įrenginyje įrengti atskirus elektros energijos apskaitos prietaisus, fiksuojančius pagamintos elektros energijos kiekį. Kai viename elektros energijos gamybos įrenginyje elektros energijos gamybai naudojami atsinaujinantys energijos ištekliai ir iškastinis kuras, elektros energijos, pagamintos naudojant atsinaujinančius energijos išteklius ir iškastinį kurą, kiekiai apskaičiuojami atsižvelgiant į sunaudoto kuro balansą, kuris nustatomas ir Valstybinės energetikos inspekcijos prie Energetikos ministerijos patikrinamas pagal Lietuvos Respublikos metrologijos įstatymo ir jo įgyvendinamųjų teisės aktų reikalavimus atitinkančių apskaitos prietaisų mėnesinius rodmenis, aiškiai atskiriančius į elektros energijos gamybos įrenginį patiektos energijos kiekius iš atsinaujinančius energijos išteklius ir iškastinį kurą naudojančių kurą deginančių įrenginių.
-TAR pastaba. 46 straipsnio 4 dalies nuostatos taikomos asmenims, teisės aktų nustatyta tvarka įgijusiems teisę į Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo 3 straipsnio 2 dalies 1 ir 6 punktuose numatytas skatinimo priemones.
-Asmenys, kurių elektrinėse neįrengti 46 straipsnio 4 dalyje nurodyti apskaitos prietaisai, privalo per 6 mėnesius nuo įstatymo Nr. XII-2231 įsigaliojimo (2016-03-01) juos įrengti.
+4. Gamintojas, kuris naudojasi ar ketina pasinaudoti paramos schema, kai jo eksploatuojamos elektrinės elektros energijos gamybos įrenginiuose elektros energijos gamybai naudojami atsinaujinantys energijos ištekliai ir iškastinis kuras, privalo kiekviename elektros energijos gamybos įrenginyje įrengti atskirus elektros energijos apskaitos prietaisus, fiksuojančius pagamintos elektros energijos kiekį. Kai viename elektros energijos gamybos įrenginyje elektros energijos gamybai naudojami atsinaujinantys energijos ištekliai ir iškastinis kuras, elektros energijos, pagamintos naudojant atsinaujinančius energijos išteklius ir iškastinį kurą, kiekiai apskaičiuojami atsižvelgiant į sunaudoto kuro balansą, kuris nustatomas ir Valstybinės energetikos reguliavimo tarybos patikrinamas pagal Lietuvos Respublikos metrologijos įstatymo ir jo įgyvendinamųjų teisės aktų reikalavimus atitinkančių apskaitos prietaisų mėnesinius rodmenis, aiškiai atskiriančius į elektros energijos gamybos įrenginį patiektos energijos kiekius iš atsinaujinančius energijos išteklius ir iškastinį kurą naudojančių kurą deginančių įrenginių.
 Papildyta straipsnio dalimi:
 [Nr. XII-2231](../../pakeitimai/2015/XII-2231.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00089
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 47 straipsnis. Reikalavimai, taikomi atskiriems įrenginiams
 
@@ -1400,7 +1509,9 @@ TERITORIJŲ PLANAVIMAS IR STATYBA
 
 2. Vyriausybė ar jos įgaliotos institucijos užtikrina, kad visi leidimų išdavimo, sertifikavimo ir licencijavimo procedūras reglamentuojantys aprašai ir taisyklės, taikomi elektros energijos, šilumos ir vėsumos energijos gamybos iš atsinaujinančių energijos išteklių įrenginiams, susijusioms perdavimo ir skirstymo tinklų infrastruktūroms ir biomasės pavertimo biodegalais ar kitais energijos produktais procesams, būtų objektyvūs, skaidrūs, proporcingi ir būtini, nediskriminuojantys pareiškėjų ir kad juose būtų visiškai atsižvelgta į konkrečių atsinaujinančių išteklių energijos naudojimo technologijų ypatybes.
 
-3. Atsižvelgiant į nedidelės įrengtosios galios elektrinių (iki 350 kW), naudojančių atsinaujinančius energijos išteklius, ribotą dydį ir galimą poveikį ir siekiant išvengti neproporcingos finansinės bei administracinės naštos, atsakingos institucijos užtikrina, kad nedidelės įrengtosios galios elektrinių projektavimui ir statybai, išskyrus patvankinio tipo hidroelektrines, būtų taikomi supaprastinti reikalavimai, nereikalaujant rengti detaliųjų planų ir keisti pagrindinę žemės naudojimo paskirtį, jei tai neprieštarauja vietos tvarkymo ir naudojimo reglamentams.
+3. Atsižvelgiant į nedidelės įrengtosios galios elektrinių (iki 500 kW), naudojančių atsinaujinančius energijos išteklius, ribotą dydį ir galimą poveikį ir siekiant išvengti neproporcingos finansinės bei administracinės naštos, atsakingos institucijos užtikrina, kad nedidelės įrengtosios galios elektrinių projektavimui ir statybai, išskyrus patvankinio tipo hidroelektrines, būtų taikomi supaprastinti reikalavimai, nereikalaujant rengti detaliųjų planų ir keisti pagrindinę žemės naudojimo paskirtį, jeigu tai neprieštarauja vietos tvarkymo ir naudojimo reglamentams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 4. Statomoms hidroelektrinėms keliami reikalavimai:
 
@@ -1412,7 +1523,9 @@ TERITORIJŲ PLANAVIMAS IR STATYBA
 
 4) kiti statomų hidroelektrinių aplinkosauginiai reikalavimai nustatomi teisės aktų nustatyta tvarka.
 
-5. Kaimo vietovėse statant pavienes ne didesnės kaip 350 kW įrengtosios galios vėjo elektrines ir (ar) saulės šviesos energijos elektrines, nereikalaujama keisti žemės naudojimo paskirties, rengti detaliųjų planų ir keisti bendrojo plano sprendinių, jei tai neprieštarauja vietos tvarkymo ir naudojimo reglamentams.
+5. Kaimo vietovėse statant pavienes ne didesnės kaip 500 kW įrengtosios galios vėjo elektrines ir (ar) saulės šviesos energijos elektrines, nereikalaujama keisti pagrindinės žemės naudojimo paskirties, rengti detaliųjų planų ir keisti bendrojo plano sprendinių, jeigu tai neprieštarauja vietos tvarkymo ir naudojimo reglamentams.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 6. Mažesnės kaip 30 kW įrengtosios galios vėjo elektrinėms, saulės šviesos energijos elektrinėms, saulės šilumos energijos kolektoriams, šilumos siurbliams taikomi šie supaprastinti reikalavimai:
 
@@ -1749,6 +1862,10 @@ Straipsnio pakeitimai:
 
 2. Susitarimai su kita valstybe nare (kitomis valstybėmis narėmis) dėl dalyvavimo aukcione sudaromi, jeigu kita valstybė narė (kitos valstybės narės) su Lietuvos Respublika turi tiesiogines elektros jungtis ir jeigu Lietuvos Respublikos fiziniams ir (ar) juridiniams asmenims ir (ar) kitoms organizacijoms ar jų padaliniams, ketinantiems Lietuvos Respublikoje statyti ar įrengti elektrines, suteikia teisę dalyvauti toje valstybėje narėje (valstybėse narėse) organizuojamame paramos paskirstyme.
 
+3. Susitarimuose su kita valstybe nare (kitomis valstybėmis narėmis) dėl dalyvavimo aukcione, be kita ko, privalo būti nustatytas elektros energijos iš atsinaujinančių išteklių kiekio paskirstymo principas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
+
 Papildyta straipsniu:
 [Nr. XIII-1890](../../pakeitimai/2018/XIII-1890.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00247
 
@@ -1757,9 +1874,12 @@ ATSAKOMYBĖ IR SKUNDŲ NAGRINĖJIMAS
 
 64 straipsnis. Skundų nagrinėjimas
 
-1. Valstybinė kainų ir energetikos kontrolės komisija išankstine neprivaloma skundų nagrinėjimo ne teisme tvarka nagrinėja suinteresuotų asmenų skundus dėl elektros tinklų operatorių, šilumos tiekėjų ir dujų sistemų operatorių veiksmų ar neveikimo, kreipiantis dėl šių asmenų įrenginių prijungimo prie atitinkamų tinklų ar sistemų, prijungiant įrenginius, priimant pagamintą energiją į energetikos tinklus ar sistemas ir (ar) vykdant kitas šio įstatymo nustatytas pareigas, susijusias su atsinaujinančių energijos išteklių naudojimu energijai gaminti.
+1. Valstybinė energetikos reguliavimo taryba išankstine neprivaloma skundų nagrinėjimo ne teisme tvarka nagrinėja suinteresuotų asmenų skundus dėl elektros tinklų operatorių, šilumos tiekėjų ir dujų sistemų operatorių veiksmų ar neveikimo, kreipiantis dėl šių asmenų įrenginių prijungimo prie atitinkamų tinklų ar sistemų, prijungiant įrenginius, priimant pagamintą energiją į energetikos tinklus ar sistemas ir (ar) vykdant kitas šio įstatymo nustatytas pareigas, susijusias su atsinaujinančių energijos išteklių naudojimu energijai gaminti.
 
-2. Valstybinei kainų ir energetikos kontrolės komisijai pateikti skundai nagrinėjami Energetikos įstatyme nustatyta tvarka ir sąlygomis.
+2. Valstybinei energetikos reguliavimo tarybai pateikti skundai nagrinėjami Energetikos įstatyme nustatyta tvarka ir sąlygomis.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 
 PENKIOLIKTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -1797,7 +1917,7 @@ Nr. XI-2025, 2012-05-22, Žin., 2012, Nr. 63-3166 (2012-06-05)
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ       DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                         DALIA GRYBAUSKAITĖ
 
 Lietuvos Respublikos
 atsinaujinančių išteklių
@@ -1942,3 +2062,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 1, 2, 3, 4, 5, 6, 11, 13, 14, 16, 17, 20, 20-1, 22, 25, 28, 29, 35, 37, 38, 39, 46, 48, 49, 55, 58, 59, 60, 61, 62, 63, 63-1, 64 straipsnių ir priedo pakeitimo, 11-1 straipsnio pripažinimo netekusiu galios ir Įstatymo papildymo 20-2 straipsniu įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3107](../../pakeitimai/2020/XIII-2869--2020-05-31.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15316
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 2, 4, 5, 6, 13, 20, 20-1, 22, 50, 51 ir 52 straipsnių pakeitimo įstatymas
