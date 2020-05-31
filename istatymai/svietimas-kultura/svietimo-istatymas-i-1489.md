@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 153-0; Žin. 1991, Nr.23-593, i. k. 0911010ISTA00I-1489
 
-TAR pastaba. Iki įstatymo Nr. XIII-2764 įsigaliojimo (2020-01-01) pagal Lietuvos Respublikos švietimo įstatymo Nr. I-1489 37, 43, 47, 48, 53, 56, 57, 58, 59, 60, 64, 68 straipsnių pakeitimo ir Įstatymo papildymo 51, 563 straipsniais įstatymo Nr. XIII-592 15 straipsnį penkerių metų kadencijai paskirtų valstybinės ar savivaldybės švietimo įstaigų (išskyrus aukštąsias mokyklas) vadovų einamos pareigos yra prilyginamos šiame įstatyme numatytai pirmajai penkerių metų kadencijai.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-2764](../../pakeitimai/2019/XIII-2764.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21570
-Lietuvos Respublikos švietimo įstatymo Nr. I-1489 59 straipsnio pakeitimo įstatymas
-
 Nauja įstatymo redakcija nuo 2011-07-01:
 [Nr. XI-1281](../../pakeitimai/2011/XI-1281.md), 2011-03-17, Žin., 2011, Nr. 38-1804 (2011-03-31)
 
@@ -757,6 +752,19 @@ Straipsnio dalies pakeitimai:
 6. Mokykla, negalinti užtikrinti mokinių ar jų tėvų (globėjų, rūpintojų) pageidaujamos tradicinės religinės bendruomenės ar bendrijos tikybos mokymo, įskaito mokiniui tikybos mokymą sekmadieninėje mokykloje ar kitoje tikybos mokymo grupėje pagal šio straipsnio 4 ir 5 dalyse nustatytus reikalavimus.
 
 7. Tikybai mokyti ir tikybos programą papildantiems bei mokinių saviraiškos poreikius tenkinantiems šios programos moduliams vykdyti sudaromos tokios pačios sąlygos kaip ir kitiems mokomiesiems pasirenkamiesiems dalykams mokyti bei jų programas papildantiems ir mokinių saviraiškos poreikius tenkinantiems šių programų moduliams vykdyti.
+
+311 straipsnis. Ugdymasis šeimoje
+
+1. Vaikas jo paties ir jo tėvų (globėjų, rūpintojų) pageidavimu gali pagal priešmokyklinio, pradinio, pagrindinio ir vidurinio ugdymo bendrąsias programas būti ugdomas (ugdytis) šeimoje. Pasirinkus ugdymąsi šeimoje, vaiko iki 14 metų tėvai (globėjai, rūpintojai) arba vaikas nuo 14 iki 18 metų, turėdamas tėvų (rūpintojų) rašytinį sutikimą, ir pasirinkta mokykla sudaro mokymo sutartį. Ugdantis šeimoje įgytas išsilavinimas prilyginamas mokykloje įgytam išsilavinimui.
+
+2. Prieš sutarties dėl vaiko ugdymosi šeimoje sudarymą mokykla, pasitelkdama reikalingus specialistus, įvertina ugdymosi šeimoje sąlygas, vaiko brandos ir žinių lygį.
+
+3. Mokinius konsultuoja, mokomąja medžiaga aprūpina, mokymosi pažangą ir pasiekimus, socializacijos poreikio užtikrinimą periodiškai vertina mokykla, su kuria sudaryta mokymo sutartis.
+
+4. Ugdymosi šeimoje įgyvendinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+
+Papildyta straipsniu:
+[Nr. XIII-2593](../../pakeitimai/2019/XIII-2593.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20026
 
 32 straipsnis. Švietimo prieinamumas dirbantiems asmenims
 
@@ -2171,3 +2179,8 @@ Dėl Lietuvos Respublikos švietimo įstatymo nuostatų atitikties Lietuvos Resp
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2764](../../pakeitimai/2019/XIII-2764.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21570
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 59 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2593](../../pakeitimai/2019/XIII-2593.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20026
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 papildymo 31-1 straipsniu įstatymas
