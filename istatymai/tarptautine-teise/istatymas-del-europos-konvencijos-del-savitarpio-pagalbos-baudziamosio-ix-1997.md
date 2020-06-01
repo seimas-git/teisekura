@@ -1,3 +1,8 @@
+Įstatymas paskelbtas: Žin. 2004, Nr. 42-1370, i. k. 1041010ISTA0IX-1997
+
+Nauja redakcija nuo 2020-06-02:
+[Nr. XIII-2978](../../pakeitimai/2020/XIII-2978.md), 2020-05-21, paskelbta TAR 2020-06-01, i. k. 2020-11738
+
 LIETUVOS RESPUBLIKOS
 ĮSTATYMAS
 
@@ -8,7 +13,7 @@ Vilnius
 
 1 straipsnis. Protokolo ratifikavimas
 
-Lietuvos Respublikos Seimas, vadovaudamasis Lietuvos Respublikos Konstitucijos 67 straipsnio 16 punktu, 138 straipsnio 1 dalies 6 punktu ir atsižvelgdamas į Respublikos Prezidento 2004 m. sausio 7 d. dekretą Nr. 330, ratifikuoja 2001 m. lapkričio 8 d. Strasbūre priimtą Europos konvencijos dėl savitarpio pagalbos baudžiamosiose bylose antrąjį papildomą protokolą.
+Lietuvos Respublikos Seimas, vadovaudamasis Lietuvos Respublikos Konstitucijos 67 straipsnio 16 punktu, 138 straipsnio pirmosios dalies 6 punktu ir atsižvelgdamas į Lietuvos Respublikos Prezidento 2004 m. sausio 7 d. dekretą Nr. 330, ratifikuoja 2001 m. lapkričio 8 d. Strasbūre priimtą Europos konvencijos dėl savitarpio pagalbos baudžiamosiose bylose antrąjį papildomą protokolą (toliau – Protokolas) su pareiškimais ir išlygomis.
 
 2 straipsnis. Lietuvos Respublikos išlygos
 
@@ -16,16 +21,27 @@ Vadovaudamasis Protokolo 33 straipsnio 2 dalimi, Lietuvos Respublikos Seimas par
 
 3 straipsnis. Lietuvos Respublikos pareiškimai
 
-Lietuvos Respublikos Seimas pareiškia, kad:
+1. Lietuvos Respublikos Seimas, vadovaudamasis Europos konvencijos dėl savitarpio pagalbos baudžiamosiose bylose (toliau – Konvencija) 15 straipsnio, pakeisto Protokolo 4 straipsniu, 6 dalimi, kompetentingomis institucijomis, kurioms turėtų būti teikiami prašymai dėl Konvencijos papildomo protokolo 4 straipsnyje nurodytų apkaltinamųjų nuosprendžių kopijų ir priemonių, paskiria tuos apkaltinamuosius nuosprendžius priėmusius teismus.
 
-1) vadovaujantis Protokolo 18 straipsnio 4 dalimi bei 19 straipsnio 4 dalimi, Lietuvos Respublikos prokuratūra kompetentinga teikti tarpusavio pagalbą pagal Protokolo 18 ir 19 straipsnius;
+2. Lietuvos Respublikos Seimas, vadovaudamasis Konvencijos 15 straipsnio, pakeisto Protokolo 4 straipsniu, 8 dalies d punktu, kompetentingomis institucijomis paskiria:
 
-2) vadovaujantis Protokolo 4 straipsnio 6 dalimi, kompetentingomis institucijomis 4 straipsnyje nurodytoms funkcijoms atlikti laikomos teritorinės apygardų prokuratūros, Lietuvos Respublikos apeliacinis teismas, apygardų ir apylinkių teismai;
+1) Lietuvos Respublikos generalinę prokuratūrą – prašymams pagal Konvencijos 15 straipsnio, pakeisto Protokolo 4 straipsniu, 2 dalį gauti ir teikti;
 
-3) vadovaujantis Protokolo 6 straipsniu, teisminėmis institucijomis Konvencijoje ir Protokole numatytoms funkcijoms atlikti laikoma Generalinė prokuratūra, teritorinės apygardų prokuratūros, Lietuvos Respublikos apeliacinis teismas, apygardų ir apylinkių teismai;
+2) Informatikos ir ryšių departamentą prie Lietuvos Respublikos vidaus reikalų ministerijos – prašymams dėl informacijos apie teistumą pagal Konvencijos 13 straipsnio 2 dalį gauti.
 
-4) vadovaujantis Protokolo 26 straipsnio 5 dalimi, Lietuvos Respublika neleidžia naudoti kitai Šaliai perduotų asmens duomenų 26 straipsnio 1 dalyje išvardytais tikslais be išankstinio Lietuvos Respublikos sutikimo.
+3. Lietuvos Respublikos Seimas, vadovaudamasis Konvencijos 24 straipsniu, pakeistu Protokolo 6 straipsniu, teisminėmis institucijomis Konvencijoje ir jos papildomuose protokoluose numatytoms funkcijoms atlikti paskiria Lietuvos Respublikos generalinę prokuratūrą, teritorines prokuratūras, Lietuvos apeliacinį teismą, apygardų ir apylinkių teismus.
+
+4. Lietuvos Respublikos Seimas, vadovaudamasis Protokolo 18 straipsnio 4 dalimi ir 19 straipsnio 4 dalimi, kompetentinga institucija tarpusavio pagalbai pagal Protokolo 18 ir 19 straipsnius teikti paskiria Lietuvos Respublikos generalinę prokuratūrą.
+
+5. Lietuvos Respublikos Seimas, vadovaudamasis Protokolo 26 straipsnio 5 dalimi, pareiškia, kad Lietuvos Respublika neleidžia naudoti kitai Šaliai perduotų asmens duomenų Protokolo 26 straipsnio 1 dalyje nurodytais tikslais be išankstinio Lietuvos Respublikos sutikimo.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                             ROLANDAS PAKSAS
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2978](../../pakeitimai/2020/XIII-2978.md), 2020-05-21, paskelbta TAR 2020-06-01, i. k. 2020-11738
+Lietuvos Respublikos įstatymo „Dėl Europos konvencijos dėl savitarpio pagalbos baudžiamosiose bylose antrojo papildomo protokolo ratifikavimo“ Nr. IX-1997 pakeitimo įstatymas
