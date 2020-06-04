@@ -31,7 +31,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 5. Elektros energetikos įmonė – asmuo, kuris verčiasi bent viena iš šių veiklos rūšių: elektros energijos gamybos, perdavimo, skirstymo, tiekimo veikla ir yra atsakingas už susijusius su šių rūšių veikla komercinius, techninius ir (ar) eksploatavimo įpareigojimus.
 
-6. Elektros energetikos sektorius – valstybės energetikos sektoriaus dalis, susijusi su elektros energijos gamyba, perdavimu, skirstymu, tiekimu, vartojimu ir prekyba elektros energija.
+6. Elektros energetikos sektorius – valstybės energetikos sektoriaus dalis, apimanti elektros energijos gamybą, perdavimą, skirstymą, tiekimą, paklausos telkimą, vartojimą ir prekybą elektros energija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 7. Elektros energetikos sistema – visuma tarpusavyje suderintu režimu veikiančių elektros įrenginių, skirtų elektros energijai gaminti, perduoti ir skirstyti.
 
@@ -59,13 +61,16 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1534](../../pakeitimai/2014/XII-1534.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21291
 
-15. Elektros energijos rinka – asmenų, kurie verčiasi elektros energijos gamybos, perdavimo, skirstymo ir tiekimo veikla, santykių visuma, kuri apima didmeninę ir mažmeninę prekybą elektros energija ir sisteminių paslaugų teikimą ir yra paremta teisėtumo ir lygiateisiškumo principais, taikant reguliuojamojo trečiųjų asmenų dalyvavimo principą elektros energijai persiųsti.
+15. Elektros energijos rinka – asmenų, kurie verčiasi elektros energijos gamybos, perdavimo, skirstymo, tiekimo ir paklausos telkimo veikla, santykių visuma, kuri apima didmeninę ir mažmeninę prekybą elektros energija ir sisteminių paslaugų teikimą ir yra paremta teisėtumo ir lygiateisiškumo principais, taikant reguliuojamojo trečiųjų asmenų dalyvavimo principą elektros energijai persiųsti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1534](../../pakeitimai/2014/XII-1534.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21291
 
-16. Elektros energijos rinkos dalyvis (toliau – rinkos dalyvis) – asmuo, kuris verčiasi didmenine prekyba elektros energija Prekybos elektros energija taisyklėse nustatytais būdais. Rinkos dalyviais laikomi perdavimo sistemos operatorius, skirstomųjų tinklų operatoriai, elektros energijos gamintojai, tiekėjai, teisės aktų nustatyta tvarka sudarę balansavimo energijos pirkimo–pardavimo sutartis su balansavimo energijos tiekėjais, balansavimo energijos tiekėjai, elektros energijos paklausos valdymo paslaugos teikėjai, taip pat asmenys, turintys leidimą eksportuoti elektros energiją į valstybes, kurios nėra valstybės narės, ar importuoti elektros energiją iš valstybių, kurios nėra valstybės narės.
+16. Elektros energijos rinkos dalyvis (toliau – rinkos dalyvis) – asmuo, kuris verčiasi didmenine prekyba elektros energija Prekybos elektros energija taisyklėse nustatytais būdais. Rinkos dalyviais laikomi perdavimo sistemos operatorius, skirstomųjų tinklų operatoriai, elektros energijos gamintojai, tiekėjai, balansavimo energijos tiekėjai, nepriklausomi elektros energijos paklausos telkėjai, taip pat asmenys, turintys leidimą eksportuoti elektros energiją į valstybes, kurios nėra valstybės narės, ar importuoti elektros energiją iš valstybių, kurios nėra valstybės narės.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1534](../../pakeitimai/2014/XII-1534.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21291
 
@@ -165,7 +170,9 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1534](../../pakeitimai/2014/XII-1534.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21291
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
 
-39. Rezervinė galia – elektros energijos gamybos potencialas, kuris naudojamas nustatytam dažniui palaikyti, elektros energetikos sistemos balansui užtikrinti ir elektros energijai gaminti numatytais gamybos sumažėjimo ar vartojimo padidėjimo atvejais.
+39. Rezervinė galia – elektros energijos gamybos, vartotojų elektros energijos paklausos pokyčių potencialas, kuris naudojamas nustatytam dažniui palaikyti, elektros energetikos sistemos balansui užtikrinti ir elektros energijai gaminti arba jos poreikiui sumažinti numatytais šios energijos gamybos sumažėjimo ar vartojimo padidėjimo atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1534](../../pakeitimai/2014/XII-1534.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21291
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
@@ -478,11 +485,16 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
-22) atlieka kitas Lietuvos Respublikos įstatymų, tiesiogiai taikomu Europos Sąjungos teisės aktu ir ratifikuota Lietuvos Respublikos tarptautine sutartimi pavestas funkcijas.
+22) derina perdavimo sistemos operatoriaus parengtą Pradinės elektros energijos paklausos nustatymo metodiką;
+Papildyta straipsnio punktu:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
+
+23) atlieka kitas Lietuvos Respublikos įstatymų, tiesiogiai taikomu Europos Sąjungos teisės aktu ir ratifikuota Lietuvos Respublikos tarptautine sutartimi pavestas funkcijas.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 4. Taryba turi užtikrinti konkurenciją tarp elektros energijos rinkos dalyvių, atskirų rinkos dalyvių ir vartotojų nediskriminavimą bei nustatytos kokybės paslaugų teikimą vartotojams. Siekdama šio tikslo, Taryba kontroliuoja:
 
@@ -551,10 +563,11 @@ ELEKTROS ENERGETIKOS SEKTORIAUS VEIKLOS ORGANIZAVIMO PRINCIPAI
 
 12 straipsnis. Elektros energetikos sektoriaus sandara
 
-Elektros energetikos sektorių sudaro elektros energijos vartotojai, gamintojai, nepriklausomi ir visuomeniniai tiekėjai, perdavimo sistemos ir skirstomųjų tinklų operatoriai ir elektros biržos operatorius.
+Elektros energetikos sektorių sudaro elektros energijos vartotojai, gamintojai, nepriklausomi ir visuomeniniai tiekėjai, nepriklausomi paklausos telkėjai, perdavimo sistemos ir skirstomųjų tinklų operatoriai ir elektros biržos operatorius.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1456](../../pakeitimai/2018/XIII-1456.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11769
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 13 straipsnis. Elektros energetikos sektoriaus suderinamumas ir vientisumas
 
@@ -667,6 +680,8 @@ Straipsnio dalies pakeitimai:
 6) vykdyti nepriklausomo elektros energijos tiekimo veiklą;
 
 7) vykdyti nepriklausomo paklausos telkėjo veiklą;
+Papildyta straipsnio punktu:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 8) modernizuoti iš atsinaujinančių išteklių elektros energiją gaminančią elektrinę ar elektros energijos gamybos įrenginį;
 
@@ -676,10 +691,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
 
-3. Leidimus, nurodytus šio straipsnio 1 dalies 1–6 punktuose, išduoda, sustabdo jų galiojimą, panaikina galiojimo sustabdymą, panaikina leidimų galiojimą, keičia, tikslina, išduoda leidimų dublikatus, leidimais reguliuojamą veiklą prižiūri Taryba.
+3. Leidimus, nurodytus šio straipsnio 1 dalies 1–7 punktuose, išduoda, sustabdo jų galiojimą, panaikina galiojimo sustabdymą, panaikina leidimų galiojimą, keičia, tikslina ir leidimais reguliuojamą veiklą prižiūri Taryba.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-710](../../pakeitimai/2017/XIII-604--2018-01-01.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18145
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 4. Veiklos elektros energetikos sektoriuje leidimai išduodami neterminuotam laikui, išskyrus leidimus plėtoti elektros energijos gamybos pajėgumus, tiesti tiesioginę liniją ir leidimus gaminti elektros energiją elektrinėse, įrengtose Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalyje. Leidimai plėtoti elektros energijos gamybos pajėgumus ir tiesti tiesioginę liniją išduodami 36 mėnesių laikotarpiui. Leidimai gaminti elektros energiją elektrinėse, įrengtose Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalyje išduodami Atsinaujinančių išteklių energetikos įstatymo 22 straipsnyje nustatyta tvarka išduoto ir galiojančio leidimo naudoti Lietuvos Respublikos teritorinės jūros ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalį atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai pagrindu ir galioja iki šio leidimo galiojimo laikotarpio pabaigos.
 Straipsnio dalies pakeitimai:
@@ -786,13 +802,15 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2706](../../pakeitimai/2019/XIII-2173.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21553
 
-20. Taryba savo interneto svetainėje skelbia informaciją apie išduotus leidimus, nurodytus šio straipsnio 1 dalies 1–6 punktuose.
+20. Taryba savo interneto svetainėje skelbia informaciją apie išduotus leidimus, nurodytus šio straipsnio 1 dalies 1–7 punktuose.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
-21. Leidimas vykdyti nepriklausomo elektros energijos tiekimo veiklą išduodamas asmenims, kuriems nėra pradėta bankroto, reorganizavimo ir (ar) likvidavimo procedūra.
+21. Leidimas vykdyti nepriklausomo elektros energijos tiekimo veiklą, nepriklausomo paklausos telkėjo veiklą išduodamas asmenims, kuriems nėra pradėta bankroto, reorganizavimo ir (ar) likvidavimo procedūra.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-710](../../pakeitimai/2017/XIII-604--2018-01-01.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18145
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 22. Neteko galios nuo 2018-01-01
 Straipsnio dalies naikinimas:
@@ -849,14 +867,16 @@ Straipsnio pakeitimai:
 
 17 straipsnis. Veiklos elektros energetikos sektoriuje licencijų ir leidimų išdavimas, galiojimo sustabdymas, galiojimo sustabdymo panaikinimas, galiojimo panaikinimas ir keitimas
 
-1. Asmuo, siekiantis gauti veiklos elektros energetikos sektoriuje licenciją ar leidimą, išskyrus šio įstatymo 16 straipsnio 1 dalies 6 punkte nurodytą leidimą, Licencijavimo taisyklėse ir Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikia licencijas ar leidimus išduodančiai institucijai prašymą ir šiose taisyklėse nustatytus dokumentus ir (ar) informaciją. Asmuo, siekiantis įgyti leidimą vykdyti nepriklausomo elektros energijos tiekimo veiklą, Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikia Tarybai atitikties šio įstatymo 16 straipsnio 21 dalyje nustatytiems reikalavimams deklaraciją (toliau – deklaracija). Ne vėliau kaip per 5 darbo dienas nuo asmens teisės vykdyti nepriklausomo elektros energijos tiekimo veiklą įgijimo dienos Taryba privalo patikrinti deklaracijoje pateiktą informaciją.
+1. Asmuo, siekiantis gauti veiklos elektros energetikos sektoriuje licenciją ar leidimą, išskyrus šio įstatymo 16 straipsnio 1 dalies 6 ar 7 punkte nurodytą leidimą, Licencijavimo taisyklėse ir Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikia licencijas ar leidimus išduodančiai institucijai prašymą ir šiose taisyklėse nustatytus dokumentus ir (ar) informaciją. Asmuo, siekiantis įgyti leidimą vykdyti nepriklausomo elektros energijos tiekimo veiklą ar leidimą vykdyti nepriklausomo paklausos telkėjo veiklą, Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikia Tarybai atitikties šio įstatymo 16 straipsnio 21 dalyje nustatytiems reikalavimams deklaraciją (toliau – deklaracija). Ne vėliau kaip per 5 darbo dienas nuo asmens teisės vykdyti nepriklausomo elektros energijos tiekimo veiklą ar nuo asmens teisės vykdyti nepriklausomo paklausos telkėjo veiklą įgijimo dienos Taryba privalo patikrinti deklaracijoje pateiktą informaciją.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-710](../../pakeitimai/2017/XIII-604--2018-01-01.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18145
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
-2. Licencija ar leidimas, išskyrus šio įstatymo 16 straipsnio 1 dalies 6 punkte nurodytą leidimą, išduodami arba rašytinis motyvuotas atsisakymas išduoti licenciją ar leidimą pateikiamas pareiškėjui ne vėliau kaip per 30 kalendorinių dienų nuo Licencijavimo taisyklėse ir Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikto prašymo bei visų reikalingų ir tinkamai įformintų dokumentų registravimo licencijas ar leidimus išduodančioje institucijoje dienos. Jeigu į tinkamai pateiktą prašymą išduoti licenciją ar leidimą neatsakoma per šioje dalyje nurodytą terminą, laikoma, kad yra priimtas teigiamas sprendimas dėl licencijos ar leidimo išdavimo.
+2. Licencija ar leidimas, išskyrus šio įstatymo 16 straipsnio 1 dalies 6 ar 7 punkte nurodytą leidimą, išduodami arba rašytinis motyvuotas atsisakymas išduoti licenciją ar leidimą pateikiamas pareiškėjui ne vėliau kaip per 30 dienų nuo Licencijavimo taisyklėse ir Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikto prašymo bei visų reikalingų ir tinkamai įformintų dokumentų registravimo licencijas ar leidimus išduodančioje institucijoje dienos. Jeigu į tinkamai pateiktą prašymą išduoti licenciją ar leidimą neatsakoma per šioje dalyje nurodytą terminą, laikoma, kad yra priimtas teigiamas sprendimas dėl licencijos ar leidimo išdavimo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-710](../../pakeitimai/2017/XIII-604--2018-01-01.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18145
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 3. Šio straipsnio 2 dalyje nustatyta sąlyga dėl licencijos ar leidimo išdavimo termino netaikoma, kai vyksta teisminiai ginčai su trečiaisiais asmenimis dėl licencijuojamos ar leidimais reguliuojamos veiklos sąlygų (teritorijos) ir kai yra prašoma išduoti perdavimo, skirstymo ar visuomeninio tiekimo veiklos licenciją teritorijoje, kurioje jau yra išduota perdavimo, skirstymo ar visuomeninio tiekimo veiklos licencija, ar dėl kitų priežasčių, pateisinamų svarbiais visuomenės interesais, ir pareiškėjas apie tai yra informuotas Licencijavimo taisyklėse ar Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka. Šiuo atveju licencija ar leidimas išduodami arba rašytinis motyvuotas atsisakymas pareiškėjui išduoti licenciją ar leidimą pateikiamas ne vėliau kaip per 30 dienų, pasibaigus atitinkamo teisminio ginčo nagrinėjimui ar nelikus kitų priežasčių, pateisinamų svarbiais visuomenės interesais, dėl kurių buvo atidėtas sprendimo dėl licencijos ar leidimo išdavimo priėmimas.
 
@@ -1152,7 +1172,9 @@ Perdavimo sistemos operatorius turi teisę:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-774](../../pakeitimai/2014/XII-774.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03219
 
-8) reikalauti iš balansavimo energijos tiekėjų, sudariusių sutartis su perdavimo sistemos operatoriaus licencijoje nurodytoje teritorijoje esančiais vartotojais, pateikti pakankamą prievolių įvykdymo užtikrinimą, kuriuo būtų užtikrintos būsimos ir (ar) esamos nepriklausomų tiekėjų prievolės nupirkti iš perdavimo sistemos operatoriaus vartotojų suvartotą, tačiau nepriklausomo tiekėjo nenupirktą elektros energiją ir atlyginti dėl to susidariusius nuostolius.
+8) reikalauti iš balansavimo energijos tiekėjų pateikti perdavimo sistemos operatoriui pakankamą prievolių įvykdymo užtikrinimą, kuriuo, laikantis su perdavimo sistemos operatoriumi sudaromų balansavimo elektros energijos pirkimo–pardavimo sutarčių standartinių sąlygų, būtų užtikrintos būsimos ir (ar) esamos balansavimo energijos tiekėjų prievolės nupirkti balansavimo energiją iš perdavimo sistemos operatoriaus.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-774](../../pakeitimai/2014/XII-774.md), 2014-03-13, paskelbta TAR 2014-03-19, i. k. 2014-03219
 
@@ -1238,9 +1260,10 @@ ELEKTROS ENERGIJOS SKIRSTYMAS
 
 1. Skirstomųjų tinklų operatorius yra atsakingas už jam priklausančius skirstomuosius tinklus nuo perdavimo tinklų įrenginių prijungimo taško iki vartotojų ar gamintojų įrenginių prijungimo taško ir už jų saugumą, patikimumą, eksploatavimą, priežiūrą, valdymą bei plėtojimą pagal skirstomųjų tinklų naudotojų poreikius, taip pat už elektros energijos persiuntimą vartotojams skirstomaisiais tinklais, persiunčiamos elektros energijos kokybę bei persiunčiamos elektros energijos apskaitą ir jos diegimą.
 
-2. Skirstomųjų tinklų operatorius privalo užtikrinti elektros tinklų naudotojams ir elektros energijos paklausos valdymo paslaugų teikėjams nediskriminuojančias naudojimosi skirstomaisiais tinklais sąlygas, atsižvelgiant į technines ir elektros energijos paklausos valdymo galimybes.
+2. Skirstomųjų tinklų operatorius privalo užtikrinti elektros tinklų naudotojams ir nepriklausomiems paklausos telkėjams nediskriminuojančias naudojimosi skirstomaisiais tinklais sąlygas, atsižvelgdamas į technines paklausos telkimo galimybes ir sąlygas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 3. Skirstomųjų tinklų operatorius privalo teikti elektros tinklų naudotojams informaciją, reikalingą efektyviai prieigai prie skirstomųjų tinklų. Energetikos ministerija nustato tokios informacijos teikimo tvarką ir sąlygas.
 
@@ -1946,6 +1969,19 @@ Straipsnio pakeitimai:
 [Nr. XIII-1456](../../pakeitimai/2018/XIII-1456.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11769
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
+611 straipsnis. Vartotojo ir nepriklausomo paklausos telkėjo sutartis
+
+1. Vartotojas, nusprendęs dalyvauti telkiant elektros energijos paklausą, turintis tam tinkamą elektros apskaitos prietaisą, sudaro sutartį su nepriklausomu paklausos telkėju. Vartotojas turi teisę sudaryti sutartį be tiekėjo, kuris vartotojui tiekia elektros energiją, sutikimo.
+
+2. Vartotojo ir nepriklausomo paklausos telkėjo sutartis yra konfidenciali ir gali būti atskleista tik perdavimo sistemos operatoriui ir tinklų operatoriui, prie kurio tinklų yra prijungti vartotojo įrenginiai, ir priežiūros institucijoms. Vartotojas turi teisę tretiesiems asmenims atskleisti informaciją apie sutarties su nepriklausomu paklausos telkėju sudarymo faktą, tačiau negali atskleisti šios sutarties nuostatų ir sąlygų turinio, neturėdamas nepriklausomo paklausos telkėjo sutikimo.
+
+3. Nepriklausomas paklausos telkėjas, prieš sudarydamas sutartį su vartotoju, privalo išsamiai informuoti vartotoją apie jam siūlomos pasirašyti sutarties nuostatas ir sąlygas.
+
+4. Nepriklausomas paklausos telkėjas, prieš sudarydamas arba nutraukdamas sutartį su vartotoju, prieš 3 savaites apie tai raštu privalo pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai.
+
+Papildyta straipsniu:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
+
 62 straipsnis. Naujų elektros energijos gamintojų dalyvavimas rinkoje
 
 Elektros energijos gamintoju gali tapti kiekvienas asmuo, šio įstatymo 16 ir 17 straipsniuose nustatyta tvarka ir sąlygomis gavęs leidimą gaminti elektros energiją.
@@ -2183,17 +2219,18 @@ Straipsnio dalies pakeitimai:
 
 3. Viršutinės perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainų ribos ir viešuosius interesus atitinkančių paslaugų kainos gali būti koreguojamos ne dažniau kaip du kartus per metus, kai yra esminių vieno ar kelių veiksnių, kuriais remiantis buvo nustatytos viršutinės kainų ribos ar viešuosius interesus atitinkančių paslaugų kainos, pokyčių, įskaitant esminį paslaugų apimties, infliacijos, mokesčių, kitų objektyvių (nuo rinkos dalyvio nepriklausančių) veiksnių pokytį.
 
-4. Nustatydama viršutines perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba užtikrina, kad perdavimo sistemos ir skirstomųjų tinklų operatoriams būtų suteiktos tinkamos paskatos diegti energetikos inovacijas, trumpalaikiu ir ilgalaikiu laikotarpiu didinti, sudarant sąlygas diegti išmaniuosius elektros tinklus ir užtikrinti sistemos saugumą, elektros energijos vartojimo efektyvumą, teikiant tinklo naudotojams sistemines paslaugas, plėtoti elektros energijos paklausos valdymo ir reagavimo į paklausą paslaugas, taip pat skatinti elektros energijos rinkos integraciją ir tiekimo saugumą bei remti susijusius mokslinius tyrimus. Siekiant elektros energijos vartojimo efektyvumo didinimo, nustatydama viršutines perdavimo ir skirstymo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba įvertina perdavimo sistemos ir skirstomųjų tinklų operatorių veiklos sąnaudų sumažėjimą dėl paklausos, reagavimo į paklausą priemonių diegimo, gamybos pajėgumų plėtros, įskaitant sutaupymą dėl elektros energijos perdavimo ar skirstymo paslaugų teikimo ar investicijų į tinklus sąnaudų sumažėjimo ir optimalaus tinklo eksploatavimo.
+4. Nustatydama viršutines perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba užtikrina, kad perdavimo sistemos ir skirstomųjų tinklų operatoriams būtų suteiktos tinkamos paskatos diegti energetikos inovacijas, trumpalaikiu ir ilgalaikiu laikotarpiu didinti, sudarant sąlygas diegti išmaniuosius elektros tinklus ir užtikrinti sistemos saugumą, elektros energijos vartojimo efektyvumą, teikiant tinklo naudotojams sistemines paslaugas, plėtoti elektros energijos paklausos valdymo priemones, įskaitant paklausos telkimą, taip pat skatinti elektros energijos rinkos integraciją ir tiekimo saugumą bei remti susijusius mokslinius tyrimus. Siekdama elektros energijos vartojimo efektyvumo didinimo, nustatydama viršutines perdavimo ir skirstymo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba įvertina perdavimo sistemos ir skirstomųjų tinklų operatorių veiklos sąnaudų sumažėjimą dėl paklausos mažinimo ir paklausos valdymo priemonių diegimo perdavimo ir skirstomuosiuose tinkluose, įskaitant paklausos telkimo plėtrą, ir dėl gamybos pajėgumų plėtros, įskaitant sutaupymą dėl elektros energijos perdavimo ar skirstymo paslaugų teikimo ar investicijų į tinklus sąnaudų sumažėjimo bei optimalaus tinklo eksploatavimo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
-5. Elektros energijos perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainų reguliavimas neturi riboti paslaugų, susijusių su elektros energijos paklausos valdymu, reagavimu į paklausą, elektros energijos pajėgumų plėtra, plėtojimo, įskaitant:
+5. Elektros energijos perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainų reguliavimas neturi riboti paslaugų, susijusių su elektros energijos paklausos valdymu, įskaitant paklausos telkimą, elektros energijos pajėgumų plėtra, plėtojimo, įskaitant:
 
 1) vartotojų elektros energijos vartojimo perkėlimą iš piko meto, atsižvelgiant į elektros energijos gamybą iš atsinaujinančių energijos išteklių, kogeneracijos būdu pagamintą elektros energiją ir gamybos pajėgumų plėtrą;
 
-2) elektros energijos sutaupymą reaguojant į vartojimo paklausą ir pasitelkiant elektros energijos paklausos valdymo paslaugų teikėjus;
+2) elektros energijos sutaupymą dėl elektros energijos paklausos valdymo priemonių, įskaitant paklausos telkimą;
 
 3) elektros energijos paklausos sumažinimą, pasitelkiant energijos taupymo paslaugų teikėjus;
 
@@ -2203,8 +2240,8 @@ Straipsnio dalies pakeitimai:
 
 6) elektros energijos kaupimą.
 
-Papildyta straipsnio dalimi:
-[Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 6. Viršutinė perdavimo paslaugos kainos riba turi būti nustatyta ar perskaičiuota ne vėliau kaip likus 90 kalendorinių dienų, viršutinės skirstymo ir visuomeninio tiekimo paslaugų kainų ribos – ne vėliau kaip likus 75 kalendorinėms dienoms iki reguliavimo periodo arba atitinkamų reguliavimo periodo metų pradžios.
 Straipsnio dalies numeracijos pakeitimas:
@@ -2722,6 +2759,11 @@ priedas
 10. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo.
 
 11. 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2012/27/ES dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamos direktyvos 2009/125/EB ir 2010/30/ES bei kuria panaikinamos direktyvos 2004/8/EB ir 2006/32/EB.
+
+12. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES.
+
+Priedo pakeitimai:
+[Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 
 Pakeitimai:
 
