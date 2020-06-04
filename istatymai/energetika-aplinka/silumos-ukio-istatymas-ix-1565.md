@@ -516,6 +516,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1974](../../pakeitimai/2019/XIII-1974.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03173
 
+6. Įvadinių atsiskaitomųjų šilumos apskaitos prietaisų ir šio straipsnio 4 dalyje nurodytų apskaitos prietaisų rodmenis turi būti galima nuskaityti nuotoliniu būdu. Karšto vandens skaitikliai, šilumos skaitikliai ir dalikliai, kurių rodmenis galima nuskaityti nuotoliniu būdu, įrengiami visame pastate, jeigu tai techniškai įmanoma ir ekonomiškai naudinga.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3018](../../pakeitimai/2020/XIII-3018.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13235
+
 12 straipsnis. Atsiskaitymas su šilumos tiekėju
 
 1. Šilumos vartotojai atsiskaito su šilumos tiekėju už sunaudotą šilumą pagal šilumos pirkimo–pardavimo vietoje įrengtų atsiskaitomųjų šilumos apskaitos prietaisų rodmenis. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka šilumos tiekėjas privalo suteikti slaptažodį šilumos vartotojams, kad šie galėtų elektroninių ryšių priemonėmis susipažinti su šilumos pirkimo–pardavimo vietoje įrengtų atsiskaitomųjų šilumos apskaitos prietaisų rodmenimis.
@@ -561,6 +565,8 @@ Straipsnio dalies pakeitimai:
 1. Vartotojai daugiabučiuose namuose gali Civilinio kodekso 4.85 straipsnyje nustatyta tvarka pasirinkti apsirūpinimo karštu vandeniu būdą arba karšto vandens tiekėją ir sudaryti su juo karšto vandens pirkimo–pardavimo sutartį. Pasirinktas karšto vandens tiekėjas įrengia vartotojo suvartojamo karšto vandens atsiskaitomuosius apskaitos prietaisus, sudaro sutartis ir perka karštam vandeniui ruošti reikalingą geriamąjį vandenį bei šilumą ar kitą energiją iš atitinkamų tiekėjų. Nupirkto geriamojo vandens kiekis nustatomas pagal atsiskaitomojo apskaitos prietaiso, vandens tiekėjo įrengto pastate prieš karšto vandens ruošimo įrenginius, rodmenis. Nupirktos šilumos ar kitos energijos kiekis nustatomas pagal šilumos ar kitos energijos tiekėjo įrengto prieš karšto vandens ruošimo įrenginius šilumos apskaitos prietaiso rodmenis, o jeigu jo nėra arba jis sugedęs, – pagal Tarybos patvirtintas normas. Vartotojams parduodamo karšto vandens kiekis nustatomas pagal vartotojų patalpose esančių atsiskaitomųjų karšto vandens apskaitos prietaisų rodmenis. Karšto vandens kaina, pranešimų apie suvartotą karštą vandenį pateikimo ir mokesčio už karštą vandenį apmokėjimo tvarka nustatoma karšto vandens tiekėjo ir vartotojo sutartyje. Nustatant mokesčius už karštą vandenį, su nepaskirstytu karštu vandeniu suvartotas šilumos kiekis gali būti priskirtas ir išdalijamas apmokėti vartotojams tik tuo atveju, jeigu tiekėjai įvykdė visas savo prievoles sutvarkyti karšto vandens apskaitą tame name. Tuo atveju, kai daugiabučio namo vartotojai karšto vandens tiekėju pasirenka šilumos tiekėją, šilumos tiekėjas privalo su šio namo vartotojais sudaryti karšto vandens pirkimo–pardavimo sutartį.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1974](../../pakeitimai/2019/XIII-1974.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03173
+
+11. Geriamojo vandens atsiskaitomųjų apskaitos prietaisų, įrengtų prieš karšto vandens ruošimo įrenginį, rodmenis turi būti galima nuskaityti nuotoliniu būdu.
 
 2. Kol vartotojai pasirenka karšto vandens tiekėją arba apsirūpinimo karštu vandeniu būdą, karšto vandens tiekėjas yra šilumos tiekėjas. Karšto vandens apskaitos prietaisus daugiabučio namo butuose ir kitose patalpose įrengia, prižiūri ir jų patikrą atlieka karšto vandens tiekėjas, jeigu iki šio įstatymo įsigaliojimo sudarytose karšto vandens apskaitos prietaisų įrengimo, priežiūros ir patikros daugiabučio namo butuose ir kitose patalpose sutartyse nenumatyta kitaip.
 
