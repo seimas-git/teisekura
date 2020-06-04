@@ -1664,7 +1664,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-592](../../pakeitimai/2017/XIII-592.md), 2017-06-30, paskelbta TAR 2017-07-12, i. k. 2017-12081
 
-6. Mokykloje gali veikti ir kitos mokyklos savivaldos institucijos (mokytojų, mokinių, tėvų (globėjų, rūpintojų).
+6. Mokykloje veikia ir kitos mokyklos savivaldos institucijos (mokytojų, mokinių, tėvų (globėjų, rūpintojų) mokyklos nuostatuose (įstatuose) nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3022](../../pakeitimai/2020/XIII-3022.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13239
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-592](../../pakeitimai/2017/XIII-592.md), 2017-06-30, paskelbta TAR 2017-07-12, i. k. 2017-12081
 
@@ -2146,3 +2148,8 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 papildymo 31-1 straipsniu į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3266](../../pakeitimai/2020/XIII-3266.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15540
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 5-1, 37, 53, 56-3, 59 ir 69 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3022](../../pakeitimai/2020/XIII-3022.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13239
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 60 straipsnio pakeitimo įstatymas
