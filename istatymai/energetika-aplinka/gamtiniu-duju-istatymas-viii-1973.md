@@ -1010,7 +1010,11 @@ Straipsnio pakeitimai:
 
 2) nurodomos visos investicijos, dėl kurių jau priimtas sprendimas, ir nustatomos naujos investicijos, kurias reikės atlikti per artimiausius trejus metus;
 
-3) nustatomas visų investicinių projektų terminas.
+3) nustatomas visų investicinių projektų terminas;
+
+4) nurodomos investiciniuose projektuose pateikiamos galimos paklausos mažinimo, diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones gamtinių dujų perdavimo sistemoje, alternatyvos siekiant įgyvendinti Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą.
+Papildyta straipsnio punktu:
+[Nr. XIII-3019](../../pakeitimai/2020/XIII-3019.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13236
 
 3. Rengdamas dešimties metų tinklo plėtros planą, perdavimo sistemos operatorius daro pagrįstas prielaidas apie gamtinių dujų gavybos, tiekimo, vartojimo ir mainų su kitomis šalimis raidą, atsižvelgdamas į regioniniams kelių valstybių narių ir visos Europos Sąjungos tinklams skirtus investicijų planus, taip pat laikymo ir SGD sistemai skirtus investicijų planus.
 
@@ -1145,7 +1149,11 @@ Straipsnio pakeitimai:
 
 2) metinė investicijų į skirstymo sistemų infrastruktūrą apimtis per planuojamą dešimties metų laikotarpį;
 
-3) numatomi lėšų investicijoms per planuojamą dešimties metų laikotarpį finansuoti šaltiniai.
+3) numatomi lėšų investicijoms per planuojamą dešimties metų laikotarpį finansuoti šaltiniai;
+
+4) investiciniuose projektuose pateikiamos galimos paklausos mažinimo, diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones gamtinių dujų skirstymo sistemoje, alternatyvos siekiant įgyvendinti Energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą.
+Papildyta straipsnio punktu:
+[Nr. XIII-3019](../../pakeitimai/2020/XIII-3019.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13236
 
 3. Rengdamas investicijų planą, skirstymo sistemos operatorius įvertina gamtinių dujų gavybos, tiekimo ir vartojimo tendencijas, atsižvelgdamas į valstybės politikos kryptis, pagrįstas gamtinių dujų sektoriaus veiklos valstybinio valdymo bendraisiais principais.
 
@@ -1980,3 +1988,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2175](../../pakeitimai/2019/XIII-2175.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09949
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 13 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3019](../../pakeitimai/2020/XIII-3019.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13236
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 31 ir 37-1 straipsnių pakeitimo įstatymas
