@@ -84,7 +84,9 @@ TEISĖS Į FINANSINĘ PASKATĄ PIRMĄJĮ BŪSTĄ ĮSIGYJANČIOMS JAUNOMS ŠEIMOM
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2753](../../pakeitimai/2019/XIII-2753.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21603
 
-3) įsigyja pirmąjį būstą Lietuvos Respublikos regione, kurio teritorijoje nekilnojamojo turto ploto vieneto normatyvinė vertė yra ne mažiau kaip 65 procentais mažesnė negu didžiausia būsto daugiabučiuose pastatuose vieno kvadratinio metro normatyvinė vertė, kurią nustato ir savo interneto svetainėje skelbia Nekilnojamojo turto registro tvarkytojas pagal kiekvienų metų sausio 1 dienos vidutines nekilnojamojo turto rinkos vertes Lietuvos miestuose, savivaldybių centruose ir kitose savivaldybių teritorijose;
+3) įsigyja pirmąjį būstą Lietuvos Respublikos regione, kurio teritorijoje nekilnojamojo turto ploto vieneto normatyvinė vertė yra ne mažiau kaip 65 procentais mažesnė negu didžiausia būsto daugiabučiuose pastatuose vieno kvadratinio metro normatyvinė vertė, kurią nustato ir savo interneto svetainėje skelbia Nekilnojamojo turto registro tvarkytojas pagal kiekvienų metų sausio 1 dienos vidutines nekilnojamojo turto rinkos vertes Lietuvos miestuose, savivaldybių centruose ir kitose savivaldybių teritorijose. Lietuvos Respublikos regionai, kurių teritorijose pirmąjį būstą įsigyjančios jaunos šeimos turi teisę į finansinę paskatą, peržiūrimi tik kai pagal šiame punkte nustatytą tvarką apskaičiuota nekilnojamojo turto ploto vieneto normatyvinė vertė to regiono teritorijoje padidėjo daugiau kaip 20 procentų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3060](../../pakeitimai/2020/XIII-3060.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13627
 
 4) Gyventojų turto deklaravimo įstatyme nustatyta tvarka deklaravo turtą.
 
@@ -138,7 +140,9 @@ Papildyta straipsnio dalimi:
 
 2. Savivaldybės administracija informaciją apie savivaldybės teritorijas, kuriose pagal savivaldybės strateginio planavimo dokumentus numatoma būstų plėtra, skelbia savo interneto svetainėje.
 
-3. Socialinės apsaugos ir darbo ministerijos interneto svetainėje kasmet ne vėliau kaip vasario 1 d. paskelbiama informacija apie Lietuvos Respublikos regionus, kurių teritorijose nekilnojamojo turto ploto vieneto normatyvinė vertė yra ne mažiau kaip 65 procentais mažesnė negu didžiausia būsto daugiabučiuose pastatuose vieno kvadratinio metro normatyvinė vertė, kurią nustato ir savo interneto svetainėje skelbia Nekilnojamojo turto registro tvarkytojas pagal kiekvienų metų sausio 1 dienos vidutines nekilnojamojo turto rinkos vertes Lietuvos miestuose, savivaldybių centruose ir kitose savivaldybių teritorijose.
+3. Socialinės apsaugos ir darbo ministerijos interneto svetainėje kiekvienais metais ne vėliau kaip vasario 1 dieną paskelbiama informacija apie Lietuvos Respublikos regionus, kurių teritorijose nekilnojamojo turto ploto vieneto normatyvinė vertė yra ne mažiau kaip 65 procentais mažesnė negu didžiausia būsto daugiabučiuose pastatuose vieno kvadratinio metro normatyvinė vertė, kurią nustato ir savo interneto svetainėje skelbia Nekilnojamojo turto registro tvarkytojas pagal kiekvienų metų sausio 1 dienos vidutines nekilnojamojo turto rinkos vertes Lietuvos miestuose, savivaldybių centruose ir kitose savivaldybių teritorijose, ir apie Lietuvos Respublikos regionų teritorijas, kuriose nekilnojamojo turto ploto vieneto normatyvinės vertės pokytis neviršija 20 procentų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3060](../../pakeitimai/2020/XIII-3060.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13627
 
 4. Valstybės ir savivaldybių institucijos, įstaigos, įmonės ir organizacijos savivaldybės administracijos prašymu privalo nemokamai teikti jai duomenis ir (ar) informaciją, reikalingus nustatant, ar jauna šeima turi teisę į finansinę paskatą pirmąjį būstą įsigyjančioms jaunoms šeimoms.
 
@@ -180,7 +184,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
 Pakeitimai:
 
@@ -193,3 +197,8 @@ Lietuvos Respublikos finansinės paskatos pirmąjį būstą įsigyjančioms jaun
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2753](../../pakeitimai/2019/XIII-2753.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21603
 Lietuvos Respublikos finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms įstatymo Nr. XIII-1281 5, 6 ir 7 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3060](../../pakeitimai/2020/XIII-3060.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13627
+Lietuvos Respublikos finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms įstatymo Nr. XIII-1281 5 straipsnio pakeitimo įstatymas
