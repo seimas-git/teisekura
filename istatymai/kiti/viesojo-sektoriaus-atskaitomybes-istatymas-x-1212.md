@@ -365,7 +365,9 @@ Straipsnio dalies pakeitimai:
 
 4. Valstybinio socialinio draudimo fondo bei šio fondo administravimo įstaigų biudžeto vykdymo ataskaitos ir Privalomojo sveikatos draudimo fondo bei šio fondo administravimo įstaigų biudžeto vykdymo ataskaitos sudaromos vadovaujantis šių fondų veiklą reglamentuojančiais teisės aktais.
 
-5. Išteklių fondai, išskyrus Valstybinio socialinio draudimo fondą ir Privalomojo sveikatos draudimo fondą, mokesčių fondai ir viešosios įstaigos, kurių vadovai nėra asignavimų valdytojai ir kurios pagal šį įstatymą priskiriamos prie viešojo sektoriaus subjektų, nesudaro biudžeto vykdymo ataskaitų, jeigu kituose teisės aktuose nenustatyta kitaip.
+5. Išteklių fondai, išskyrus Valstybinio socialinio draudimo fondą ir Privalomojo sveikatos draudimo fondą, mokesčių fondai, regionų plėtros tarybos ir viešosios įstaigos, kurių vadovai nėra asignavimų valdytojai ir kurios pagal šį įstatymą priskiriamos prie viešojo sektoriaus subjektų, nesudaro biudžeto vykdymo ataskaitų, jeigu kituose teisės aktuose nenustatyta kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3046](../../pakeitimai/2020/XIII-3046.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13962
 
 6. Viešojo sektoriaus subjektai, kurie į savo finansines ataskaitas įtraukia juridinių asmenų, nurodytų šio įstatymo 1 straipsnio 2 dalyje, finansinius duomenis, gali reikalauti, kad šie juridiniai asmenys jiems pateiktų finansinę informaciją, reikalingą viešojo sektoriaus subjektų finansinėms ataskaitoms parengti.
 TAR pastaba. 19 straipsnio 6 dalies nuostatos taikomos rengiant 2018-01-01 ir vėliau prasidedančių ataskaitinių laikotarpių veiklos ataskaitas ir grupės veiklos ataskaitas.
@@ -455,6 +457,10 @@ Straipsnio dalies pakeitimai:
 3. Konsoliduotosiose finansinėse ataskaitose turi būti parodytas visas konsoliduojamų viešojo sektoriaus subjektų grupės turtas, įsipareigojimai, finansavimo sumos ir grynasis turtas, pajamos ir sąnaudos, pinigų srautai.
 
 4. Valstybės, savivaldybės, Valstybinio socialinio draudimo fondo, Privalomojo sveikatos draudimo fondo konsoliduotosiose biudžeto vykdymo ataskaitose turi būti parodytos visos atitinkamo biudžeto pajamos ir išlaidos, o kitų viešojo sektoriaus subjektų grupių konsoliduotosiose biudžeto vykdymo ataskaitose turi būti parodyta tik viešojo sektoriaus subjekto grupės atitinkamo biudžeto išlaidų dalis.
+
+5. Viešojo sektoriaus subjektas, kurio teisinė forma yra regiono plėtros taryba ir kurio finansinės ataskaitos pagal Lietuvos Respublikos regioninės plėtros įstatymą turi būti audituotos, veiklos ataskaitoje, be šio straipsnio 1 dalyje nurodytos informacijos, turi pateikti informaciją, nurodytą šio straipsnio 4 dalyje.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3046](../../pakeitimai/2020/XIII-3046.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13962
 
 Straipsnio pakeitimas:
 Nr. X-1821, 2008-11-14, Žin., 2008, Nr. 137-5370 (2008-11-29)
@@ -866,3 +872,8 @@ Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 1, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1634](../../pakeitimai/2018/XIII-1634.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18924
 Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 30 ir 32 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3046](../../pakeitimai/2020/XIII-3046.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13962
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 19 ir 22-1  straipsnių pakeitimo įstatymas
