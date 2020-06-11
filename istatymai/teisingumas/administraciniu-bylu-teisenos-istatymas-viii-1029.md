@@ -252,7 +252,9 @@ Straipsnio punkto pakeitimai:
 
 7) dėl Seimo kontrolieriaus pareiškimų dėl tarnybos santykių su valstybės tarnautojais nutraukimo;
 
-8) pagal prašymus, kai kyla ginčai tarp nepavaldžių vienas kitam viešojo administravimo subjektų dėl kompetencijos ar įstatymų pažeidimo (šio įstatymo 17 straipsnio 1 dalies 8 punktas);
+8) Neteko galios nuo 2020-06-23
+Straipsnio punkto naikinimas:
+[Nr. XIII-3049](../../pakeitimai/2016/XII-2399.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13617
 
 9) pagal skundus dėl apylinkės rinkimų komisijos sprendimo arba apylinkės referendumo komisijos sprendimo dėl rinkėjų sąraše ar piliečių, turinčių teisę dalyvauti referendume, sąraše padarytų klaidų;
 
@@ -391,7 +393,9 @@ PAGRINDINĖS SKUNDŲ (PRAŠYMŲ, PAREIŠKIMŲ) PADAVIMO ADMINISTRACINIAM TEISMUI
 
 28 straipsnis. Skundo (prašymo, pareiškimo) padavimas administraciniam teismui dėl administracinių ginčų komisijos ar kitos išankstinio ginčų nagrinėjimo ne teismo tvarka institucijos sprendimo
 
-1. Administracinių ginčų komisijos ar kitos išankstinio ginčų nagrinėjimo ne teismo tvarka institucijos sprendimą, priimtą išnagrinėjus administracinį ginčą ne teismo tvarka, administraciniam teismui gali skųsti ginčo šalis, nesutinkanti su administracinių ginčų komisijos ar kitos išankstinio ginčų nagrinėjimo ne teismo tvarka institucijos sprendimu. Tokiu atveju į administracinį teismą galima kreiptis per vieną mėnesį nuo sprendimo gavimo dienos, jeigu įstatymai nenustato kitaip.
+1. Administracinių ginčų komisijos ar kitos išankstinio ginčų nagrinėjimo ne teismo tvarka institucijos sprendimą, priimtą ne teismo tvarka išnagrinėjus administracinį ginčą, galima skųsti administraciniam teismui per vieną mėnesį nuo sprendimo priėmimo dienos, jeigu įstatymai nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3049](../../pakeitimai/2016/XII-2399.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13617
 
 2. Tais atvejais, kai administracinių ginčų komisija ar kita išankstinio ginčų nagrinėjimo ne teismo tvarka institucija nustatytu laiku skundo (prašymo, pareiškimo) neišnagrinėja, šio įstatymo 23 straipsnio 1 dalyje nurodyti subjektai skundą (prašymą, pareiškimą) dėl pažeistos teisės gali paduoti administraciniam teismui per du mėnesius nuo dienos, iki kurios turėjo būti priimtas sprendimas.
 
@@ -2372,7 +2376,9 @@ Straipsnio dalies pakeitimai:
 
 1. Teisėjas pranešėjas vienas atlieka veiksmus, reikalingus bylai nagrinėti.
 
-2. Apeliacinės instancijos teismas išsiunčia proceso dalyviams apeliacinio skundo ir jo priedų nuorašus, reikalaudamas per keturiolika kalendorinių dienų nuo apeliacinio skundo ir jo priedų nuorašų gavimo pateikti apeliacinės instancijos teismui išsamius atsiliepimus į apeliacinį skundą. Šio įstatymo 74 straipsnio 7 dalyje nurodytais atvejais teismas apeliacinio skundo ir jo priedų skaitmenines kopijas siunčia elektroninių ryšių priemonėmis.
+2. Apeliacinį skundą priėmęs teismas išsiunčia proceso dalyviams apeliacinio skundo ir jo priedų nuorašus, reikalaudamas per keturiolika kalendorinių dienų nuo apeliacinio skundo ir jo priedų nuorašų gavimo pateikti apeliacinės instancijos teismui išsamius atsiliepimus į apeliacinį skundą. Šio įstatymo 74 straipsnio 7 dalyje nurodytais atvejais teismas apeliacinio skundo ir jo priedų skaitmenines kopijas siunčia elektroninių ryšių priemonėmis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3049](../../pakeitimai/2016/XII-2399.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13617
 
 3. Žodinio bylos nagrinėjimo atveju proceso dalyviai apie apeliacinės bylos nagrinėjimo vietą ir laiką informuojami pranešimais. Šių asmenų neatvykimas į teismo posėdį nekliudo nagrinėti bylą.
 
