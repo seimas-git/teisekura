@@ -58,11 +58,16 @@ Straipsnio pakeitimai:
 
 6 straipsnis. Nedarbo draudimo išmokos skyrimo sąlygos
 
-1. Nedarbo draudimo išmoka skiriama bedarbiais Užimtumo tarnyboje registruotiems asmenims ir pradedama mokėti nuo aštuntos po įsiregistravimo dienos, išskyrus šio straipsnio 2, 3 ir 4 dalyse nurodytus atvejus.
+1. Nedarbo draudimo išmoka skiriama bedarbiais Užimtumo tarnyboje registruotiems asmenims ir pradedama mokėti nuo aštuntos po įsiregistravimo dienos, išskyrus šio straipsnio 2 ir 4 dalyse nurodytus atvejus.
+TAR pastaba. 1 dalies nuostatos taikomos skiriant nedarbo socialinio draudimo išmokas asmenims, kurie įsiregistravo Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos ir kuriems bedarbio statusas suteiktas ne anksčiau kaip Lietuvos Respublikos Vyriausybės 2020 m. kovo 14 d. nutarime Nr. 207 „Dėl karantino Lietuvos Respublikos teritorijoje paskelbimo“ nustatytą karantino režimo pradžios dieną.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3007](../../pakeitimai/2020/XIII-3007.md), 2020-06-04, paskelbta TAR 2020-06-11, i. k. 2020-12830
 
 2. Bedarbiams, nurodytiems šio įstatymo 5 straipsnio 1 dalies 1 punkte, atleistiems iš darbo (tarnybos) dėl darbuotojo (tarnautojo) kaltės, nedarbo draudimo išmoka pradedama mokėti praėjus 3 kalendoriniams mėnesiams nuo įsiregistravimo Užimtumo tarnyboje dienos.
 
-3. Bedarbiui, atleistam iš darbo (tarnybos), kuriam priskaičiuota išeitinė išmoka arba šalių susitarimu kompensacija, nedarbo draudimo išmoka pradedama mokėti ne anksčiau kaip praėjus tiek kalendorinių mėnesių po darbo sutarties nutraukimo (atleidimo iš tarnybos), už kiek mėnesių vidutinio darbo užmokesčio dydžio išeitinė išmoka arba kompensacija jam buvo priskaičiuota.
+3. Neteko galios nuo 2020-06-12
+Straipsnio dalies naikinimas:
+[Nr. XIII-3007](../../pakeitimai/2020/XIII-3007.md), 2020-06-04, paskelbta TAR 2020-06-11, i. k. 2020-12830
 
 4. Bedarbiams, gaunantiems ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros ar ligos dėl nelaimingo atsitikimo darbe ar profesinės ligos socialinio draudimo išmoką, paskirtą iki įsiregistravimo Užimtumo tarnyboje dienos, nedarbo draudimo išmoka pradedama mokėti ne anksčiau, negu baigiasi šių išmokų mokėjimo laikas.
 Straipsnio dalies pakeitimai:
@@ -424,3 +429,8 @@ Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 2, 3, 6, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2652](../../pakeitimai/2019/XIII-2652.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20993
 Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 7, 8, 12, 13, 15, 17 ir 18 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3007](../../pakeitimai/2020/XIII-3007.md), 2020-06-04, paskelbta TAR 2020-06-11, i. k. 2020-12830
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 6 straipsnio pakeitimo įstatymas
