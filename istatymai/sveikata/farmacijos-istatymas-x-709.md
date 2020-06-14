@@ -1429,7 +1429,9 @@ Straipsnio pakeitimai:
 
 10. Licencija išduodama neterminuotam laikui.
 
-11. Valstybinė vaistų kontrolės tarnyba apie licencijų išdavimą, patikslinimą, papildymą, pakeitimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ar licencijos galiojimo panaikinimą praneša Juridinių asmenų registrui Juridinių asmenų registro nuostatuose nustatyta tvarka ir Farmacinės veiklos licencijavimo taisyklėse nurodytus duomenis paskelbia savo interneto svetainėje ne vėliau kaip kitą darbo dieną nuo licencijos išdavimo ar atitinkamo Valstybinės vaistų kontrolės tarnybos sprendimo priėmimo dienos.
+11. Valstybinė vaistų kontrolės tarnyba Farmacinės veiklos licencijavimo taisyklėse nurodytus duomenis apie licencijų išdavimą, patikslinimą, papildymą, pakeitimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ar licencijos galiojimo panaikinimą paskelbia savo interneto svetainėje ne vėliau kaip kitą darbo dieną nuo licencijos išdavimo ar atitinkamo Valstybinės vaistų kontrolės tarnybos sprendimo priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2963](../../pakeitimai/2020/XIII-2963.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11338
 
 12. Už juridinio asmens pasirengimo vykdyti farmacinę veiklą teisės aktų nustatyta tvarka vertinimą, taip pat licencijos išdavimą mokama nustatyto dydžio valstybės rinkliava.
 
@@ -3904,7 +3906,7 @@ Priedo pakeitimai:
 [Nr. XII-388](../../pakeitimai/2013/XII-388.md), 2013-06-18, Žin., 2013, Nr. 68-3417 (2013-06-28)
 [Nr. XII-590](../../pakeitimai/2013/XII-590.md), 2013-11-12, Žin., 2013, Nr. 120-6056 (2013-11-23)
 
-part_da02674392bc4bfaa92e527c1c18bf38_end
+part_8e4f518f7d3f47e3ba671d2af3af6c4b_end
 
 Pakeitimai:
 
@@ -4142,3 +4144,8 @@ Lietuvos Respublikos farmacijos įstatymo Nr. X-709 2, 51 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2645](../../pakeitimai/2019/XIII-2645.md), 2019-12-10, paskelbta TAR 2019-12-20, i. k. 2019-20823
 Lietuvos Respublikos farmacijos įstatymo Nr. X-709 8 straipsnio pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2963](../../pakeitimai/2020/XIII-2963.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11338
+Lietuvos Respublikos farmacijos įstatymo Nr. X-709 20 straipsnio pakeitimo įstatymas
