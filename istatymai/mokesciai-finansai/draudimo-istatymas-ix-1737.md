@@ -666,7 +666,9 @@ Straipsnio dalies pakeitimai:
 
 3. Steigiama draudimo ar perdraudimo įmonė gali būti įregistruota Juridinių asmenų registre, o jei veiklos licencija išduodama ne steigiamai draudimo įmonei, atitinkami pakeitimai Juridinių asmenų registre gali būti padaryti tik po veiklos licencijos išdavimo.
 
-4. Priežiūros institucija privalo Juridinių asmenų registro nuostatuose nustatyta tvarka pranešti Juridinių asmenų registrui apie veiklos licencijos išdavimą, galiojimo sustabdymą ar panaikinimą.
+4. Neteko galios nuo 2020-06-15
+Straipsnio dalies naikinimas:
+[Nr. XIII-2961](../../pakeitimai/2020/XIII-2961.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11334
 
 5. Apie draudimo ar perdraudimo įmonės įregistravimo Juridinių asmenų registre faktą Juridinių asmenų registro tvarkytojas per 5 darbo dienas privalo pranešti priežiūros institucijai.
 
@@ -4781,3 +4783,8 @@ Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 1, 2, 31, 45, 50, 95, 158-1,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2232](../../pakeitimai/2019/XIII-2232.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10349
 Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 143, 147, 148, 154 ir 157 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2961](../../pakeitimai/2020/XIII-2961.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11334
+Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 13 straipsnio pakeitimo įstatymas
