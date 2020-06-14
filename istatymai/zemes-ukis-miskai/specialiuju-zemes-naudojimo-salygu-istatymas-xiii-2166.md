@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2019-06-19, i. k. 2019-09862
+
 LIETUVOS RESPUBLIKOS
 SPECIALIŲJŲ ŽEMĖS NAUDOJIMO SĄLYGŲ
 ĮSTATYMAS
@@ -1337,7 +1339,9 @@ VALSTYBINIŲ GAMTINIŲ REZERVATŲ BUFERINĖSE APSAUGOS ZONOSE TAIKOMOS SPECIALIO
 
 1) įrengti naujus karjerus;
 
-2) naudoti trąšas ir augalų apsaugos produktus ne žemės ūkio naudmenose;
+2) naudoti trąšas ir augalų apsaugos produktus ne žemės ūkio naudmenose, išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 3) kirsti mišką pagrindinio naudojimo plynuoju kirtimu 300 metrų atstumu aplink rezervatą;
 
@@ -1597,7 +1601,9 @@ Pedologiniuose draustiniuose draudžiama:
 
 1) ardyti natūralią dirvožemio dangą ir miško paklotę, išskyrus atvejus, kai atkuriamas ar įveisiamas miškas, atliekami archeologiniai tyrimai;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat atvejus, kai nustatomas masinis kenkėjų išplitimas arba užkrėtimas kenksmingaisiais organizmais;
+2) naudoti trąšas ir augalų apsaugos produktus, išskyrus augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 3) neįšalus gruntui vykdyti miškų ūkio darbus, kurių metu pažeidžiama paklotė ir (ar) paviršinis dirvožemio sluoksnis, išskyrus miško atkūrimo ir (ar) įveisimo darbus, atlikti kitus ūkinius darbus, kurie gali suardyti dirvožemio dangą, išskyrus atvejus, kai atliekami ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai.
 
@@ -1610,7 +1616,9 @@ Botaniniuose draustiniuose draudžiama:
 
 1) miško laukymėse ir aikštėse sodinti medžius, išskyrus saugomų teritorijų planavimo dokumentuose numatytus atvejus;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, ir atvejus, kai nustatomas masinis kenkėjų išplitimas arba užkrėtimas kenksmingaisiais organizmais;
+2) naudoti trąšas ir augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 3) sakinti mišką;
 
@@ -1631,7 +1639,9 @@ ZOOLOGINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 1) keisti vandens telkinių terminį ir cheminį režimą, kalkinti žemę;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus atvejus, kai aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose numatytas augalų apsaugos produktų panaudojimas invaziniams augalams naikinti, ir atvejus, kai nustatomas masinis kenkėjų išplitimas arba užkrėtimas kenksmingaisiais organizmais.
+2) naudoti trąšas ir augalų apsaugos produktus, išskyrus atvejus, kai aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose numatytas augalų apsaugos produktų panaudojimas invaziniams augalams naikinti, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 2. Atskirų rūšių zoologiniuose draustiniuose taikomos specialiosios žemės naudojimo sąlygos papildomai nustatytos šio skyriaus penkioliktajame, šešioliktajame ir septynioliktajame skirsniuose.
 
@@ -1659,7 +1669,16 @@ ORNITOLOGINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 2) tiesti antžemines viešųjų ryšių tinklų laidines linijas, elektros tinklų oro linijas ir oro kabelių linijas, statyti vėjo elektrines, įrengti automobilių stovėjimo aikšteles;
 
-3) skraidyti orlaiviais su varikliu (varikliais) žemesniame kaip vieno kilometro aukštyje, išskyrus ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo, žmonių paieškos ir gelbėjimo, nusikalstamų veikų užkardymo ir jas padariusių asmenų nustatymo bei sulaikymo ir karinės jėgos naudojimo taikos metu atvejus;
+3) skraidyti orlaiviais su varikliu (varikliais) žemesniame kaip vieno kilometro aukštyje, išskyrus:
+
+a) ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo, žmonių paieškos ir gelbėjimo, nusikalstamų veikų užkardymo ir jas padariusių asmenų nustatymo bei sulaikymo ir karinės jėgos naudojimo taikos metu atvejais;
+
+b) nustatyto užkrėtimo kenksmingaisiais organizmais atvejais;
+
+c) aplinkos ministro nustatyta tvarka nustatytų masinio miško kenkėjų išplitimo židinių naikinimo atvejais;
+
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 4) medžioti paukščius, o kitus gyvūnus – nuo balandžio 1 d. iki rugpjūčio 1 d., išskyrus atvejus, kai varninių paukščių ar kitų žalingų gyvūnų gausą reguliuoti numatyta saugomų teritorijų planavimo dokumentuose;
 
@@ -1679,7 +1698,16 @@ e) lankomi ir (ar) eksploatuojami šiuose draustiniuose esantys statiniai, taip 
 
 f) nustatytas draudimo lankytis laikotarpis aplinkos ministro įsakymu dėl draustinio geografinės padėties ir (ar) saugomų gyvūnų rūšių ypatybių paankstintas arba pratęstas ne ilgiau kaip 30 dienų;
 
-7) sakinti mišką, neįšalus gruntui vykdyti miškų ūkio darbus, kurių metu pažeidžiama paklotė ir (ar) paviršinis dirvožemio sluoksnis, išskyrus miško atkūrimo ir (ar) įveisimo darbus, nuo kovo 1 d. iki rugpjūčio 1 d., išskyrus atvejus, kai atliekami ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai.
+7) sakinti mišką, neįšalus gruntui vykdyti miškų ūkio darbus, kurių metu pažeidžiama paklotė ir (ar) paviršinis dirvožemio sluoksnis, nuo kovo 1 d. iki rugpjūčio 1 d., išskyrus:
+
+a) miško atkūrimo ir (ar) įveisimo darbus;
+
+b) sanitarinius miško kirtimus atvejais, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+
+c) kai atliekami ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai.
+
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 2. Šio straipsnio 1 dalies 6 punkto b ir c papunkčiuose nurodytą veiklą vykdyti draudžiama, aplinkos ministro nustatyta tvarka negavus už ornitologinio draustinio apsaugą atsakingos institucijos pritarimo šiai veiklai. Už ornitologinio draustinio apsaugą atsakinga institucija nepritaria numatomai veiklai, jeigu nurodyti darbai sunaikins ir (ar) sužalos ornitologiniame draustinyje saugomas gamtos vertybes arba neleis jų atkurti, eksponuoti ar tvarkyti.
 
@@ -1708,7 +1736,9 @@ e) lankomi ir (ar) eksploatuojami šiose teritorijose esantys statiniai, taip pa
 
 f) nustatytas draudimo lankytis laikotarpis aplinkos ministro įsakymu paankstintas arba pratęstas ne ilgiau kaip 30 dienų;
 
-4) vykdyti entomologiniuose draustiniuose kai kurių rūšių medžių sanitarinius kirtimus aplinkos ministro patvirtintose Miško kirtimo taisyklėse nustatytais atvejais;
+4) vykdyti entomologiniuose draustiniuose sanitarinius miško kirtimus, išskyrus atvejus, kai jie privalomi pagal aplinkos ministro patvirtintas Miško sanitarinės apsaugos taisykles;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 5) įrengti šėryklas kanopiniams žvėrims;
 
@@ -1725,7 +1755,9 @@ BOTANINIUOSE-ZOOLOGINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIM
 
 1) apsodinti mišku miško laukymes ir aikštes;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, ir atvejus, kai nustatomas masinis kenkėjų išplitimas arba užkrėtimas kenksmingaisiais organizmais;
+2) naudoti trąšas ir augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 3) vykdyti verslinę žvejybą;
 
@@ -1769,7 +1801,16 @@ TELMOLOGINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 2) vykdyti plynuosius ir atvejinius pagrindinius miško kirtimus pelkėse ir jų apypelkiuose 100 metrų atstumu nuo pelkės ribos, taip pat pelkių mineralinio grunto salose;
 
-3) neįšalus gruntui vykdyti miškų ūkio darbus, kurių metu pažeidžiama paklotė ir (ar) paviršinis dirvožemio sluoksnis (išskyrus miško atkūrimo ir (ar) įveisimo darbus), išskyrus atvejus, kai atliekami ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai;
+3) neįšalus gruntui vykdyti miškų ūkio darbus, kurių metu pažeidžiama paklotė ir (ar) paviršinis dirvožemio sluoksnis, išskyrus:
+
+a) miško atkūrimo ir (ar) įveisimo darbus;
+
+b) sanitarinius miško kirtimus atvejais, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka nustatomas masinis miško kenkėjų išplitimas;
+
+c) atvejus, kai atliekami ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai;
+
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 4) lankytis nuo balandžio l d. iki rugpjūčio l d., išskyrus atvejus, kai:
 
@@ -2264,7 +2305,9 @@ Pajūrio juostoje draudžiama:
 
 4) važiuoti motorinėmis transporto priemonėmis, traktoriais ir savaeigėmis mašinomis pajūrio juostos paplūdimiu, kopagūbriu (kopomis) ir povandeniniu krantu, išskyrus atvejus, kai:
 
-a) vykdomi žmonių paieškos ir gelbėjimo darbai, valstybės sienos ir (ar) krašto apsauga, įgyvendinamos ekstremaliųjų įvykių ir (ar) avarijų prevencinės priemonės, vykdomi ekstremaliųjų įvykių ir avarijų padarinių likvidavimo darbai;
+a) vykdomi žmonių paieškos ir gelbėjimo darbai, valstybės sienos ir (ar) krašto apsauga, įgyvendinamos ekstremaliųjų įvykių ir (ar) avarijų prevencinės priemonės, naikinami nustatyti užkrėtimo kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka nustatyti masinio kenkėjų išplitimo židiniai, vykdomi ekstremaliųjų įvykių ir avarijų padarinių likvidavimo darbai;
+Papunkčio pakeitimai:
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 
 b) vykdomi paplūdimių tvarkymo ir priežiūros darbai;
 
@@ -4086,3 +4129,10 @@ Pastatams, kuriuose laikomi ūkiniai gyvūnai (iki 300 sutartinių gyvulių), su
 * Sutartinių gyvulių skaičius nustatomas perskaičiuojant gyvūnų skaičių Lietuvos Respublikos aplinkos ministro ir Lietuvos Respublikos žemės ūkio ministro nustatyta tvarka.
 
 ____________________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 66, 73, 74, 75, 77, 78, 79, 81 ir 97 straipsnių pakeitimo įstatymas
