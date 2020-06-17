@@ -1178,8 +1178,9 @@ Straipsnio dalies pakeitimai:
 
 33 straipsnis. Perdavimo tinklų plėtra ir įgaliojimai priimti sprendimus dėl investavimo
 
-1. Perdavimo sistemos operatorius ne vėliau kaip iki kiekvienų metų liepos 1 dienos Tarybai pateikia 10 metų perdavimo tinklų plėtros planą, grindžiamą esama ir numatoma elektros energijos pasiūla ir paklausa elektros energetikos sistemoje. Prieš teikiant tinklų plėtros planą Tarybai, perdavimo sistemos operatoriaus sprendimu vykdomos konsultacijos su kompetentingomis valstybės institucijomis ir suinteresuotais tinklų naudotojais. Tinklų plėtros plane nurodomos veiksmingos priemonės, skirtos sistemos pajėgumų pakankamumui ir tiekimo saugumui užtikrinti.
-TAR pastaba. Pirmą kartą po įstatymo Nr. XIII-1970 įsigaliojimo (2019-07-01) teikiant 33 straipsnio 1 dalyje nurodytą perdavimo tinklų plėtros planą, perdavimo tinklų plėtros planas pateikiamas Valstybinei energetikos reguliavimo tarybai, jeigu perdavimo sistemos operatorius šio plano nebuvo pateikęs Valstybinei kainų ir energetikos kontrolės komisijai iki šio įstatymo įsigaliojimo.
+1. Perdavimo sistemos operatorius, vadovaudamasis šio įstatymo 18 straipsnyje nustatytais reikalavimais, parengia ir ne vėliau kaip iki kiekvienų metų liepos 1 dienos Tarybai pateikia 10 metų perdavimo tinklų plėtros planą, kuriame pateikiamas esamos ir numatomos elektros energijos pasiūlos ir paklausos vertinimas, atlikto tikimybinio elektros energetikos sistemos adekvatumo vertinimo išvados. Prieš teikiant tinklų plėtros planą Tarybai, perdavimo sistemos operatoriaus sprendimu su kompetentingomis valstybės institucijomis ir suinteresuotais tinklų naudotojais vykdomos viešos konsultacijos, kurių metu pristatomos ir tikimybinio elektros energetikos sistemos adekvatumo vertinimo išvados. Tinklų plėtros plane nurodomos veiksmingos priemonės, skirtos sistemos pajėgumų pakankamumui ir tiekimo saugumui užtikrinti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
 
 2. Šio straipsnio 1 dalyje nurodytame tinklų plėtros plane visų pirma nurodoma:
 
