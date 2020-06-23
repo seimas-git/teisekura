@@ -242,7 +242,9 @@ Straipsnio pakeitimai:
 
 3) asmeniui pareikštus įtarimus padarius korupcinio pobūdžio nusikalstamą veiką, taip pat priimtus procesinius sprendimus šiose bylose;
 
-4) asmens atžvilgiu taikomas ar taikytas organizuoto nusikalstamumo prevencines poveikio priemones pagal Lietuvos Respublikos organizuoto nusikalstamumo užkardymo įstatymą;
+4) asmens atžvilgiu taikomas ar taikytas organizuoto nusikalstamumo prevencijos priemones pagal Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3076](../../pakeitimai/2020/XIII-3076.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14351
 
 5) asmens atleidimą iš tarnybos ar pareigų dėl priesaikos sulaužymo, pareigūno (teisėjo) vardo pažeminimo;
 
@@ -512,3 +514,8 @@ Lietuvos Respublikos korupcijos prevencijos įstatymo Nr. IX-904 6 ir 9 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1298](../../pakeitimai/2018/XIII-1165.md), 2018-06-27, paskelbta TAR 2018-07-03, i. k. 2018-11179
 Lietuvos Respublikos korupcijos prevencijos įstatymo Nr. IX-904 5, 8 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3076](../../pakeitimai/2020/XIII-3076.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14351
+Lietuvos Respublikos korupcijos prevencijos įstatymo Nr. IX-904 9 straipsnio pakeitimo įstatymas
