@@ -142,11 +142,15 @@ Straipsnio dalies pakeitimai:
 
 1. Keliai nuosavybės teise priklauso valstybei, savivaldybėms, fiziniams ar juridiniams asmenims.
 
-2. Valstybinės reikšmės keliai išimtine nuosavybės teise priklauso valstybei. Juos turto patikėjimo teise valdo, naudoja ir jais disponuoja Lietuvos automobilių kelių direkcija prie Susisiekimo ministerijos.
+2. Valstybinės reikšmės keliai išimtine nuosavybės teise priklauso valstybei. Juos turto patikėjimo teise valdo, naudoja ir jais disponuoja valstybės įmonė Lietuvos automobilių kelių direkcija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 3. Vietinės reikšmės viešieji keliai ir gatvės nuosavybės teise priklauso savivaldybėms, o vidaus keliai – valstybei, savivaldybėms, kitiems juridiniams ir (ar) fiziniams asmenims.
 
-4. Valstybinės reikšmės kelias ar jo ruožas Susisiekimo ministerijos teikimu išbraukiamas iš valstybinės reikšmės kelių sąrašo, kai nutiesiamas naujas valstybinės reikšmės kelias arba miestų ar kitų gyvenamųjų vietovių aplinkkelis, pasikeičia kelio socialinė ekonominė reikšmė ir (ar) kelyje sumažėja transporto priemonių eismo intensyvumas, rekonstrukcijos metu kelių ruožai ištiesinami ir (ar) nutiesiamas to paties pavadinimo kelio ruožas naujoje vietoje. Gavus atitinkamos savivaldybės tarybos sutikimą, tokie keliai teisės aktų nustatyta tvarka perduodami savivaldybių nuosavybėn su visais jiems priklausančiais statiniais ir techninėmis eismo reguliavimo priemonėmis ir įrašomi į vietinės reikšmės kelių sąrašą. Savivaldybės tarybos sutikimu vietinės reikšmės kelias ar (ir) kelio ruožas išbraukiamas iš vietinės reikšmės kelių sąrašo, kai pasikeičia to kelio socialinė ekonominė reikšmė ir kelyje padidėja transporto priemonių eismo intensyvumas ir (ar) jis rekonstruojamas į valstybinės reikšmės kelią ir suderinus su Susisiekimo ministerija perduodamas su visais jam priklausančiais statiniais ir techninėmis eismo reguliavimo priemonėmis valstybės nuosavybėn bei turto patikėjimo teise valdyti, naudotis ir juo disponuoti Lietuvos automobilių kelių direkcijai prie Susisiekimo ministerijos ir įrašomas į valstybinės reikšmės kelių sąrašą.
+4. Valstybinės reikšmės kelias ar jo ruožas Susisiekimo ministerijos teikimu išbraukiamas iš valstybinės reikšmės kelių sąrašo, kai nutiesiamas naujas valstybinės reikšmės kelias arba miestų ar kitų gyvenamųjų vietovių aplinkkelis, pasikeičia kelio socialinė ekonominė reikšmė ir (ar) kelyje sumažėja transporto priemonių eismo intensyvumas, rekonstrukcijos metu kelių ruožai ištiesinami ir (ar) nutiesiamas to paties pavadinimo kelio ruožas naujoje vietoje. Gavus atitinkamos savivaldybės tarybos sutikimą, tokie keliai teisės aktų nustatyta tvarka perduodami savivaldybių nuosavybėn su visais jiems priklausančiais statiniais ir techninėmis eismo reguliavimo priemonėmis ir įrašomi į vietinės reikšmės kelių sąrašą. Savivaldybės tarybos sutikimu vietinės reikšmės kelias ar (ir) kelio ruožas išbraukiamas iš vietinės reikšmės kelių sąrašo, kai pasikeičia to kelio socialinė ekonominė reikšmė ir kelyje padidėja transporto priemonių eismo intensyvumas ir (ar) jis rekonstruojamas į valstybinės reikšmės kelią ir suderinus su Susisiekimo ministerija perduodamas su visais jam priklausančiais statiniais ir techninėmis eismo reguliavimo priemonėmis valstybės nuosavybėn bei turto patikėjimo teise valdyti, naudotis ir juo disponuoti valstybės įmonei Lietuvos automobilių kelių direkcijai ir įrašomas į valstybinės reikšmės kelių sąrašą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 Straipsnio pakeitimai:
 [Nr. XIII-474](../../pakeitimai/2017/XIII-474.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10838
@@ -159,37 +163,29 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XI-1634](../../pakeitimai/2011/XI-1634.md), 2011-11-08, Žin., 2011, Nr. 141-6615 (2011-11-22), i. k. 1111010ISTA0XI-1634
 
-3. Lietuvos automobilių kelių direkcija prie Susisiekimo ministerijos yra Lietuvos Respublikos Vyriausybės įsteigta biudžetinė įstaiga, kuri organizuoja ir koordinuoja valstybinės reikšmės kelių atkūrimą, priežiūrą ir plėtrą ir kuri:
+3. Valstybės įmonė Lietuvos automobilių kelių direkcija organizuoja ir koordinuoja valstybinės reikšmės kelių atkūrimą, priežiūrą ir plėtrą, taip pat:
 
-1) neteko galios;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-474](../../pakeitimai/2017/XIII-474.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10838
+1) atlieka valstybinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros darbų užsakovo funkcijas;
 
-2) atlieka valstybinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros darbų užsakovo funkcijas;
+2) atlieka valstybinės reikšmės kelių būklės ir eismo tyrimus;
 
-3) atlieka valstybinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros darbų organizavimo funkcijas;
+3) tvarko ir analizuoja duomenis apie valstybinės reikšmės kelius;
 
-4) kontroliuoja, kad valstybinės reikšmės kelius projektuotų, tiestų, statytų, rekonstruotų, taisytų (remontuotų), prižiūrėtų tik asmenys, atitinkantys teisės aktų nustatytus reikalavimus.
+4) teikia Susisiekimo ministerijai pasiūlymus dėl valstybinės reikšmės kelių tinklo plėtros, modernizavimo ir priežiūros užtikrinimo programų rengimo;
+
+5) atlieka planuojamų valstybinės reikšmės kelių tiesimo, statybos ir rekonstrukcijos projektų analizę;
+
+6) atlieka valstybinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros darbų, kurie finansuojami valstybės biudžeto lėšomis ar iš kitų finansavimo šaltinių, kokybės vertinimą, kokybės kontrolinius patikrinimus ir techninę, ekonominę ir aplinkos apsaugos stebėseną.
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 4. Vietinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros užsakovo funkcijas vykdo jų savininkai ir (ar) valdytojai.
 
-5. Susisiekimo ministerijos įgaliota viešoji įstaiga, kurios vienintelis dalininkas arba savininkas yra valstybė, atlieka kelių tiesimo, statybos, rekonstrukcijos, taisymo (remonto) ir priežiūros darbams planuoti, projektuoti ir atliktų darbų kokybei įvertinti reikalingas funkcijas:
-
-1) atlieka valstybinės reikšmės kelių būklės ir eismo tyrimus, renka, inventorizuoja ir analizuoja duomenis apie valstybinės reikšmės kelius ir teikia pasiūlymus dėl valstybinės reikšmės kelių plėtros, modernizavimo ir veiklos užtikrinimo programų rengimo;
-
-2) atlieka planuojamų valstybinės reikšmės kelių tiesimo, statybos ir rekonstrukcijos projektų analizę techniniu, ekonominiu ir aplinkos apsaugos požiūriais;
-
-3) vykdo atliktų kelių tiesimo, statybos, rekonstrukcijos, taisymo (remonto) ir priežiūros darbų, kurie finansuojami valstybės biudžeto lėšomis, kokybės kontrolinius patikrinimus ir techninę, ekonominę ir aplinkos apsaugos stebėseną;
-
-4) atlieka valstybinės reikšmės kelių saugos patikrinimus, kelių saugos valdymą, eismo įvykių ir avaringų vietų analizę ir stebėseną, nustato kelių saugos lygius ir teikia pasiūlymus dėl valstybinės eismo saugumo programos rengimo.
-Straipsnio punkto pakeitimai:
-[Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
-
-Papildyta straipsnio dalimi:
-[Nr. XI-1634](../../pakeitimai/2011/XI-1634.md), 2011-11-08, Žin., 2011, Nr. 141-6615 (2011-11-22), i. k. 1111010ISTA0XI-1634
+5. Neteko galios nuo 2020-09-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 6. Kelių projektavimo, tiesimo, statybos, rekonstravimo ir taisymo (remonto) darbai vykdomi Viešųjų pirkimų įstatymo ir kitų teisės aktų nustatyta tvarka. Keliai gali būti tiesiami ar rekonstruojami koncesiniais pagrindais.
 Straipsnio dalies numeracijos pakeitimas:
@@ -217,9 +213,13 @@ Straipsnio dalies numeracijos pakeitimas:
 
 7 straipsnis. Informacijos kaupimas ir sklaida
 
-1. Lietuvos automobilių kelių direkcija prie Susisiekimo ministerijos informuoja visuomenę apie eismo sąlygas valstybinės ir vietinės reikšmės keliuose per visuomenės informavimo priemones.
+1. Valstybės įmonė Lietuvos automobilių kelių direkcija informuoja visuomenę apie eismo sąlygas valstybinės ir vietinės reikšmės keliuose per visuomenės informavimo priemones.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
-2. Kelių savininkai arba jų įgalioti valdytojai teikia kelių eismo ir kelių duomenis Lietuvos automobilių kelių direkcijai prie Susisiekimo ministerijos susisiekimo ministro nustatyta tvarka.
+2. Kelių savininkai arba jų įgalioti valdytojai teikia kelių eismo ir kelių duomenis valstybės įmonei Lietuvos automobilių kelių direkcijai susisiekimo ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 3. Valstybinės ir vietinės reikšmės kelių duomenys tvarkomi Kelių kadastre.
 
@@ -248,15 +248,19 @@ KELIŲ TIESIMAS IR PRIEŽIŪRA
 
 9 straipsnis. Kelių kategorijos nustatymas
 
-Kelių kategorijos nustatomos atsižvelgiant į transporto priemonių eismo pralaidumą ir kelių padėtį gyvenamųjų vietovių atžvilgiu bei vadovaujantis Aplinkos ministerijos ir Susisiekimo ministerijos patvirtintais Lietuvos kelių projektavimo normatyviniais dokumentais. Valstybinės reikšmės kelių kategorijas nustato Lietuvos automobilių kelių direkcija prie Susisiekimo ministerijos. Vietinės reikšmės viešųjų kelių kategorijas nustato savivaldybės, o vidaus kelių – juridiniai ar fiziniai asmenys, kuriems nuosavybės teise priklauso šie keliai.
+Kelių kategorijos nustatomos atsižvelgiant į kelių funkcinę paskirtį, transporto priemonių eismo pralaidumą ir kelių padėtį gyvenamųjų vietovių atžvilgiu bei vadovaujantis aplinkos ministro ir susisiekimo ministro nustatyta tvarka ir kriterijais. Kelio kategoriją priskiria kelio savininkai ar valdytojai: valstybinės reikšmės kelių kategorijas priskiria valstybės įmonė Lietuvos automobilių kelių direkcija, vietinės reikšmės viešųjų kelių kategorijas – savivaldybės, o vidaus kelių – juridiniai ar fiziniai asmenys.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 10 straipsnis. Žemės naudojimas kelių reikmėms
 
 1. Žemė keliams tiesti, statiniams statyti, taip pat statybinių medžiagų ir grunto karjerams įrengti perduodama Žemės įstatymo ir kitų teisės aktų nustatyta tvarka.
 
-2. Įstatymų ar Vyriausybės nustatyta tvarka valstybinės reikšmės keliams priskirta žemė priklauso valstybei išimtine nuosavybės teise. Ją patikėjimo teise valdo, naudoja ir ja disponuoja Lietuvos automobilių kelių direkcija prie Susisiekimo ministerijos.
+2. Įstatymų ar Vyriausybės nustatyta tvarka valstybinės reikšmės keliams priskirta žemė priklauso valstybei išimtine nuosavybės teise. Ją patikėjimo teise valdo, naudoja ir ja disponuoja valstybės įmonė Lietuvos automobilių kelių direkcija.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-474](../../pakeitimai/2017/XIII-474.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10838
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 Straipsnio pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
@@ -370,9 +374,10 @@ Straipsnio dalies pakeitimai:
 
 2. Policijos pareigūnai, įspėję kelio savininką, turi teisę keisti, apriboti ir uždrausti kelių eismą, kai tai būtina saugiam eismui užtikrinti ar eismo sąlygoms gerinti.
 
-3. Kelio savininkas arba valdytojas informaciją apie kelio uždarymą teikia Lietuvos automobilių kelių direkcijai prie Susisiekimo ministerijos ir besiribojančių kelių savininkams arba valdytojams.
+3. Kelio savininkas arba valdytojas informaciją apie kelio uždarymą teikia valstybės įmonei Lietuvos automobilių kelių direkcijai ir besiribojančių kelių savininkams arba valdytojams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 4. Dėl šio straipsnio 1 ir 2 dalyse nurodytų ribojimų atsiradę nuostoliai eismo dalyviams neatlyginami.
 
@@ -390,7 +395,9 @@ Straipsnio dalies pakeitimai:
 
 2. Leidimai naudotis valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis išduodami ir naudojami susisiekimo ministro nustatyta tvarka. Leidimai naudotis vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis išduodami ir naudojami savivaldybių tarybų nustatyta tvarka. Leidimai išduodami pateikus prašymą išduoti leidimą ir sumokėjus Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestį, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis arba pateikus važiavimo deklaraciją, kai naudojamasi keliais važiuojant Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytomis transporto priemonėmis, už kurias šis mokestis nemokamas.
 
-3. Leidimą naudotis valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis išduoda Lietuvos automobilių kelių direkcija prie Susisiekimo ministerijos, važiavimo maršrutą suderinusi su Alytaus miesto, Druskininkų, Kauno miesto, Klaipėdos miesto, Marijampolės, Palangos miesto, Panevėžio miesto, Šiaulių miesto, Vilniaus miesto savivaldybių administracijomis, kai važiuojama jų teritorijose esančiomis gatvėmis, kurios yra valstybinės reikšmės kelių tąsa, o leidimą naudotis vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis – savivaldybių vykdomosios institucijos (toliau kartu – leidimus išduodanti institucija).
+3. Leidimą naudotis valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis išduoda valstybės įmonė Lietuvos automobilių kelių direkcija, važiavimo maršrutą suderinusi su Alytaus miesto, Druskininkų, Kauno miesto, Klaipėdos miesto, Marijampolės, Palangos miesto, Panevėžio miesto, Šiaulių miesto, Vilniaus miesto savivaldybių administracijomis, kai važiuojama jų teritorijose esančiomis gatvėmis, kurios yra valstybinės reikšmės kelių tąsa, o leidimą naudotis vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis – savivaldybių vykdomosios institucijos (toliau kartu – leidimus išduodanti institucija).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 4. Leidimo naudotis valstybinės reikšmės ar vietinės reikšmės viešaisiais keliais nereikia, kai traktoriumi ar savaeige žemės ūkio mašina, kurių matmenys (ilgis, plotis, aukštis) su kroviniu ar be jo yra didesni už didžiausiuosius leidžiamus naudojantis keliais transporto priemonės ar jų junginio matmenis ir kurios kraštiniai taškai paženklinti, važiuojama į lauką, iš vieno lauko į kitą lauką ar grįžtama iš jo.
 
@@ -446,7 +453,9 @@ Straipsnio dalies pakeitimai:
 
 2) transporto priemonės masė su kroviniu ar be jo yra didesnė už transporto priemonės gamintojo nustatytą didžiausiąją leidžiamąją masę;
 
-3) nesumokėta nustatyto dydžio valstybės rinkliava už leidimo išdavimą ir (ar) Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, arba jeigu toks mokestis gali būti sumokėtas ne vėliau kaip po 2 darbo dienų po leidimo išdavimo dienos;
+3) nesumokėta nustatyto dydžio valstybės rinkliava už leidimo išdavimą, jeigu yra nustatyta, ir (ar) Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, arba jeigu toks mokestis gali būti sumokėtas ne vėliau kaip po 2 darbo dienų po leidimo išdavimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 
 4) kelio savininkas nesuderino važiavimo maršruto;
 
@@ -533,7 +542,7 @@ Vyriausybė per 3 mėnesius nuo šio Įstatymo įsigaliojimo peržiūri galiojan
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 kelių įstatymo
@@ -614,3 +623,8 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 2 ir 20 straipsnių pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2179](../../pakeitimai/2019/XIII-2179.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09959
 Lietuvos Respublikos kelių įstatymo Nr. I-891 2, 12 ir 13 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
+Lietuvos Respublikos kelių įstatymo Nr. I-891 4, 5, 7, 9, 10, 18 ir 20 straipsnių pakeitimo įstatymas
