@@ -273,7 +273,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2341](../../pakeitimai/2016/XII-2341.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13907
 
-3) nustato pavaldžių viešojo administravimo institucijų kompetenciją triukšmo valdymo srityje ir prižiūri, kaip ji įgyvendinama;
+3) nustato pavaldžių viešojo administravimo institucijų ir įmonių, kurių savininko teises ir pareigas įgyvendina, kompetenciją triukšmo valdymo srityje ir prižiūri, kaip ji įgyvendinama;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3091](../../pakeitimai/2020/XIII-3091.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13969
 
 4) kartu su Aplinkos ministerija rengia ir tvirtina orlaivių triukšmo ribojimo taisykles;
 
@@ -500,7 +502,9 @@ Straipsnio pakeitimai:
 
 1) savivaldybių, kuriose yra aglomeracijų, tarybų tvirtinamus aglomeracijų triukšmo prevencijos veiksmų planus;
 
-2) Vyriausybės nustatyta tvarka Susisiekimo ministerijos ar jos įgaliotų pavaldžių įstaigų tvirtinamus ne aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų triukšmo prevencijos veiksmų planus.
+2) Vyriausybės nustatyta tvarka Susisiekimo ministerijos ar jos įgaliotų pavaldžių įstaigų ir įmonių, kurių savininko teises ir pareigas įgyvendina, tvirtinamus ne aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų triukšmo prevencijos veiksmų planus.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3091](../../pakeitimai/2020/XIII-3091.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13969
 
 2. Šio straipsnio 1 dalyje nurodyti triukšmo prevencijos veiksmų planai Vyriausybės nustatyta tvarka sudaromi ir patvirtinami ne rečiau kaip kas penkerius metus. Triukšmo prevencijos veiksmų planai sudaromi ir patvirtinami ne anksčiau negu strateginiai triukšmo žemėlapiai.
 
@@ -730,7 +734,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
 
 Lietuvos Respublikos
 triukšmo valdymo įstatymo
@@ -773,3 +777,8 @@ Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 24 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2189](../../pakeitimai/2019/XIII-2189.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09845
 Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 24 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3091](../../pakeitimai/2020/XIII-3091.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13969
+Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 9 ir 18 straipsnių pakeitimo įstatymas
