@@ -72,7 +72,11 @@ Prokuroras ir ikiteisminio tyrimo įstaigos kiekvienu atveju, kai paaiškėja nu
 
 6) asmeniui, kuriam įsiteisėjo teismo nuosprendis dėl to paties kaltinimo arba teismo nutartis ar prokuroro nutarimas nutraukti procesą tuo pačiu pagrindu;
 
-7) jeigu egzistuoja Lietuvos Respublikos baudžiamojo kodekso V skyriuje numatyta baudžiamąją atsakomybę šalinanti aplinkybė.
+7) jeigu egzistuoja Lietuvos Respublikos baudžiamojo kodekso V skyriuje numatyta baudžiamąją atsakomybę šalinanti aplinkybė;
+
+8) asmeniui, kurį atsisakyta persekioti baudžiamąja tvarka Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymo nustatytais pagrindais.
+Papildyta straipsnio punktu:
+[Nr. XIII-3081](../pakeitimai/2020/XIII-2265--2020-07-01.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14356
 
 2. Jeigu šio straipsnio 1 dalies 1 punkte nurodyta aplinkybė paaiškėja bylos nagrinėjimo teisme metu, teismas baigia nagrinėti bylą ir priima išteisinamąjį nuosprendį.
 
@@ -5204,14 +5208,16 @@ Nepateikiamas vykdyti ir nevykdomas įsiteisėjęs apkaltinamasis teismo nuospre
 
 339 straipsnis. Bausmės vykdymo atidėjimas
 
-1. Teismas, remdamasis Lietuvos Respublikos baudžiamojo kodekso 75 ar 92 straipsniu ir įvertinęs socialinio tyrimo išvadoje, jeigu ji buvo rengta, pateiktą informaciją, priimdamas nuosprendį gali nuspręsti bausmės vykdymą atidėti.
+1. Teismas, remdamasis Lietuvos Respublikos baudžiamojo kodekso 75 ar 92 straipsniu ir įvertinęs socialinio tyrimo išvadoje, jeigu ji buvo rengta, pateiktą informaciją, priimdamas nuosprendį gali nuspręsti bausmės vykdymą atidėti ar iš dalies atidėti jos vykdymą.
 
-2. Atidėdamas bausmės vykdymą, teismas nuosprendyje nurodo bausmės atidėjimo trukmę ir nuteistajam paskirtas auklėjamojo poveikio priemones, baudžiamojo poveikio priemones ir (ar) pareigas.
+2. Atidėdamas bausmės vykdymą, teismas nuosprendyje nurodo bausmės atidėjimo trukmę ir nuteistajam paskirtas auklėjamojo poveikio priemones, baudžiamojo poveikio priemones, pareigas ir (ar) intensyvią priežiūrą. Kai bausmės vykdymas atidedamas iš dalies, papildomai nurodoma, kokią bausmės dalį nuteistasis turi atlikti nedelsiant, kai įsiteisės nuosprendis.
 
-3. Bausmės vykdymo atidėjimo terminas skaičiuojamas nuo nuosprendžio įsiteisėjimo dienos.
-
+3. Kai atidėtas visos bausmės vykdymas, atidėjimo terminas skaičiuojamas nuo nuosprendžio įsiteisėjimo dienos. Kai bausmės vykdymas atidėtas iš dalies, bausmės vykdymo atidėjimo terminas skaičiuojamas nuo nuteistojo paleidimo iš pataisos įstaigos dienos.
 Straipsnio pakeitimai:
 [Nr. XI-1862](../pakeitimai/2011/XI-1862.md), 2011-12-22, Žin., 2012, Nr. 4-109 (2012-01-06)
+
+Straipsnio pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 340 straipsnis. Nedelstinas paskelbto nuosprendžio vykdymas
 
@@ -5275,7 +5281,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
-13) nuosprendis, kuriuo atidedamas paskirtos bausmės vykdymas, – probacijos tarnyboms;
+13) nuosprendis, kuriuo atidedamas visos paskirtos bausmės vykdymas, – probacijos tarnybai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 14) nuosprendis, kuriuo nuteistajam paskiriama bausmė už labai sunkų ar sunkų nusikaltimą, nusikalstamą veiką valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikalstamą veiką, – bausmę vykdančiai institucijai ir nuteistojo darbovietės, kurioje jis dirbo arba ėjo pareigas nusikalstamos veikos padarymo metu, administracijai, jeigu nuteistasis toliau dirba arba eina pareigas toje darbovietėje.
 
@@ -5380,12 +5388,14 @@ Straipsnio pakeitimai:
 
 1. Nuosprendį paskelbęs teismas tuoj pat išaiškina nuteistajam paskirtos laisvės apribojimo bausmės atlikimo tvarką, sąlygas bei jo teises ir pareigas.
 
-2. Teismas laisvės apribojimo bausmę gali pakeisti kita bausme arba atleisti nuteistąjį nuo šios bausmės atlikimo ir jam paskirti baudžiamojo poveikio priemonę Lietuvos Respublikos baudžiamojo kodekso 48 straipsnyje numatytais atvejais.
+2. Teismas laisvės apribojimo bausmę kita bausme arba jos atlikimo sąlygas pakeičia Lietuvos Respublikos baudžiamojo kodekso 48 straipsnyje numatytais atvejais.
 
-3. Laisvės apribojimo bausmė pakeičiama šio Kodekso 362 straipsnyje nustatyta tvarka.
-
+3. Laisvės apribojimo bausmė ar jos atlikimo sąlygos pakeičiamos šio Kodekso 362 straipsnyje nustatyta tvarka.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
+
+Straipsnio pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 354 straipsnis. Nuosprendžio, kuriuo paskirtas areštas, vykdymas
 
@@ -5431,29 +5441,29 @@ Straipsnio pakeitimai:
 [Nr. XI-1473](../pakeitimai/2011/XI-1473.md), 2011-06-21, Žin., 2011, Nr. 81-3960 (2011-07-05)
 [Nr. XI-1862](../pakeitimai/2011/XI-1862.md), 2011-12-22, Žin., 2012, Nr. 4-109 (2012-01-06)
 
-358 straipsnis. Bausmės vykdymo atidėjimo panaikinimas arba bausmės vykdymo atidėjimo sąlygų pakeitimas
+358 straipsnis. Nuosprendžio, kuriuo nuteistajam bausmės vykdymas atidėtas, vykdymas
 
-1. Nuteistajam, kuriam bausmės vykdymas atidėtas remiantis Lietuvos Respublikos baudžiamojo kodekso 75 ar 92 straipsniu, bausmės vykdymo atidėjimo sąlygas pakeičia arba bausmės vykdymo atidėjimą panaikina ir nuteistąjį pasiunčia atlikti paskirtą bausmę nuteistojo gyvenamosios vietos apylinkės teismas nuteistojo elgesį kontroliuojančios institucijos teikimu.
+1. Nuosprendį paskelbęs teismas tuoj pat išaiškina nuteistajam, kuriam bausmės vykdymas atidėtas, nuosprendžio vykdymo tvarką, sąlygas bei jo teises ir pareigas.
 
-2. Teismas, gavęs Lietuvos Respublikos probacijos įstatymo 30 straipsnio 2 dalyje nurodytą probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
-Papildyta straipsnio dalimi:
-[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
+2. Jeigu nuteistajam bausmės vykdymas buvo atidėtas iš dalies, bausmės vykdymo atidėjimas pradedamas vykdyti, kai nuteistasis atliko nuosprendyje nustatytą bausmės dalį. Pataisos įstaigos administracija ne vėliau kaip per tris darbo dienas nuo nuteistojo paleidimo iš pataisos įstaigos išsiunčia teismo nuosprendį su patvarkymu probacijos tarnybai.
 
-3. Šio straipsnio 1 ir 2 dalyse nurodytus klausimus teismas nagrinėja teismo posėdyje. Šiame posėdyje dalyvauja prokuroras ir nuteistojo elgesį kontroliuojančios institucijos atstovas. Į teismo posėdį šaukiamas nuteistasis arba jo atstovas pagal įstatymą ir gynėjas, tačiau šių asmenų neatvykimas nesustabdo klausimo nagrinėjimo.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
+3. Nuteistajam, kuriam bausmės vykdymas atidėtas remiantis Lietuvos Respublikos baudžiamojo kodekso 75 ar 92 straipsniu, bausmės vykdymo atidėjimo sąlygas pakeičia arba bausmės vykdymo atidėjimą panaikina ir nuteistąjį pasiunčia atlikti paskirtą bausmę, išskyrus Lietuvos Respublikos bausmių vykdymo kodekso 1641 straipsnyje nurodytą atvejį, nuteistojo gyvenamosios vietos apylinkės teismas probacijos tarnybos teikimu.
 
-4. Bylos nagrinėjimas pradedamas teisėjo pranešimu. Po to teismas išklauso atvykusius į posėdį asmenis.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
+4. Lietuvos Respublikos bausmių vykdymo kodekso 1641 straipsnyje nurodytu atveju bausmės vykdymo atidėjimą nuteistajam panaikina bausmės atlikimo vietos apylinkės teismas pataisos įstaigos teikimu.
 
-5. Teismas nuteistajam pakeičia bausmės vykdymo atidėjimo sąlygas arba panaikina bausmės vykdymo atidėjimą ir nuteistąjį pasiunčia atlikti paskirtą bausmę motyvuota nutartimi. Nutarties nuorašas išsiunčiamas bylą nagrinėjusiam pirmosios instancijos teismui.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-2409](../pakeitimai/2016/XII-2409.md), 2016-06-02, paskelbta TAR 2016-06-08, i. k. 2016-15664
+5. Teismas, gavęs Lietuvos Respublikos bausmių vykdymo kodekso 1641 straipsnyje arba Lietuvos Respublikos probacijos įstatymo 30 straipsnio 2 dalyje nurodytą pataisos įstaigos arba probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
 
+6. Šio straipsnio 3, 4 ir 5 dalyse nurodytus klausimus teismas nagrinėja teismo posėdyje. Šiame posėdyje dalyvauja prokuroras ir institucijos, pateikusios teikimą, atstovas. Į teismo posėdį šaukiamas nuteistasis arba jo atstovas pagal įstatymą ir gynėjas, tačiau šių asmenų neatvykimas nesustabdo klausimo nagrinėjimo.
+
+7. Bylos nagrinėjimas pradedamas teisėjo pranešimu. Po to teismas išklauso atvykusius į posėdį asmenis.
+
+8. Teismas nuteistajam pakeičia bausmės vykdymo atidėjimo sąlygas arba panaikina bausmės vykdymo atidėjimą ir nuteistąjį pasiunčia atlikti paskirtą bausmę motyvuota nutartimi. Nutarties nuorašas išsiunčiamas bylą nagrinėjusiam pirmosios instancijos teismui.
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 [Nr. XI-1862](../pakeitimai/2011/XI-1862.md), 2011-12-22, Žin., 2012, Nr. 4-109 (2012-01-06)
+
+Straipsnio pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 359 straipsnis. Nuteistojo atleidimas nuo bausmės atlikimo dėl ligos
 
@@ -5479,9 +5489,13 @@ Straipsnio pakeitimai:
 
 3) patenkinti skundą ir pakeisti Lygtinio paleidimo iš pataisos įstaigos komisijos nutarimą – kai nagrinėjamas šios dalies 2 punkte nenurodytas klausimas.
 
-5. Priėmęs nutartį patvirtinti Lygtinio paleidimo iš pataisos įstaigos komisijos nutarimą arba patenkinti skundą ir taikyti lygtinį paleidimą iš pataisos įstaigos, teismas kartu nustato nuteistajam probacijos sąlygas.
+5. Neteko galios 2020-07-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
-6. Nuteistajam, pateikusiam Lietuvos Respublikos bausmių vykdymo kodekso 157 straipsnio 3 dalyje nurodytą sutikimą, nustatoma intensyvi priežiūra, kitos probacijos sąlygos nustatomos atsižvelgiant į Lygtinio paleidimo iš pataisos įstaigos komisijos rekomendacijas ir (ar) lygtinai paleidžiamo iš pataisos įstaigos nuteistojo kriminogeninius veiksnius.
+6. Neteko galios 2020-07-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 7. Šiame straipsnyje nurodytų teismo nutarčių nuorašai ne vėliau kaip kitą darbo dieną nuo nutarčių priėmimo išsiunčiami nuteistajam ir prokurorui. Nutartys skundžiamos ir skundai nagrinėjami šio Kodekso 364 straipsnyje nustatyta tvarka.
 
@@ -5515,7 +5529,9 @@ Papildyta straipsniu:
 
 1. Teismas nuosprendžio vykdymo metu turi teisę išspręsti dėl nuosprendžio kylančias abejones, jeigu jas išsprendus nepakeičiama nuosprendžio esmė.
 
-2. Teismas turi teisę priimti sprendimus: panaikinti kardomąją priemonę tais atvejais, kai išteisinamajame nuosprendyje arba nuosprendyje, kuriuo kaltinamasis nuteistas ir nuo bausmės atlikimo atleistas, nenurodyta, kad kardomoji priemonė panaikinama; panaikinti priemones civiliniam ieškiniui, turto konfiskavimui ar išplėstiniam turto konfiskavimui užtikrinti, jeigu šios priemonės išteisinamajame nuosprendyje ar nuosprendyje, kuriuo ieškinys atmestas arba turto konfiskavimas netaikomas, nepanaikintos; įskaityti kardomąjį kalinimą į bausmės atlikimo laiką, jeigu kardomasis kalinimas teismo nuosprendžiu neįskaitytas arba įskaitytas netiksliai; įskaityti atliktą bausmę, kai bausmė paskirta pagal kelis nuosprendžius, jeigu atliktoji bausmė teismo nuosprendžiu neįskaityta arba įskaityta netiksliai; taip pat sprendimus dėl nuosprendyje nepaskirtos ar netinkamai paskirtos bausmės vykdymo įstaigos rūšies; dėl daiktinių įrodymų, jeigu jų klausimas neišspręstas teismo nuosprendyje; dėl proceso išlaidų dydžio nustatymo ir jų paskirstymo, jeigu šie klausimai neišspręsti teismo nuosprendyje; dėl be priežiūros likusių nuteistojo vaikų likimo ir jų atidavimo artimiesiems giminaičiams, kitiems asmenims ar įstaigoms globoti ar rūpintis, jeigu šių klausimų teismas neišsprendė nuosprendyje; dėl darbo arba veiklos patikslinimo, jeigu nuosprendyje, kuriuo paskirta baudžiamojo poveikio priemonė – teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimas, tiksliai nenurodytas darbas arba veikla; dėl klaidingai nuosprendyje užrašyto nuteistojo vardo, pavardės ar kitų biografijos duomenų, taip pat rašybos ir aritmetinių klaidų ištaisymo ir kitokių netikslumų.
+2. Teismas turi teisę priimti sprendimus: panaikinti kardomąją priemonę tais atvejais, kai išteisinamajame nuosprendyje arba nuosprendyje, kuriuo kaltinamasis nuteistas ir nuo bausmės atlikimo atleistas, nenurodyta, kad kardomoji priemonė panaikinama; panaikinti priemones civiliniam ieškiniui, turto konfiskavimui ar išplėstiniam turto konfiskavimui užtikrinti, jeigu šios priemonės išteisinamajame nuosprendyje ar nuosprendyje, kuriuo ieškinys atmestas arba turto konfiskavimas netaikomas, nepanaikintos; įskaityti kardomąjį kalinimą į bausmės atlikimo laiką, jeigu kardomasis kalinimas teismo nuosprendžiu neįskaitytas arba įskaitytas netiksliai; įskaityti atliktą bausmę, kai bausmė paskirta pagal kelis nuosprendžius, jeigu atliktoji bausmė teismo nuosprendžiu neįskaityta arba įskaityta netiksliai; dėl daiktinių įrodymų, jeigu jų klausimas neišspręstas teismo nuosprendyje; dėl proceso išlaidų dydžio nustatymo ir jų paskirstymo, jeigu šie klausimai neišspręsti teismo nuosprendyje; dėl be priežiūros likusių nuteistojo vaikų likimo ir jų atidavimo artimiesiems giminaičiams, kitiems asmenims ar įstaigoms globoti ar rūpintis, jeigu šių klausimų teismas neišsprendė nuosprendyje; dėl darbo arba veiklos patikslinimo, jeigu nuosprendyje, kuriuo paskirta baudžiamojo poveikio priemonė – teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimas, tiksliai nenurodytas darbas arba veikla; dėl klaidingai nuosprendyje užrašyto nuteistojo vardo, pavardės ar kitų biografijos duomenų, taip pat rašybos ir aritmetinių klaidų ištaisymo ir kitokių netikslumų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 3. Teismas gali pašalinti po nuosprendžio priėmimo atsiradusius neaiškumus, jei pasikeitė aplinkybės iki jo įvykdymo. Teismas gali priimti sprendimą: dėl papildomai rasto nuteistojo iki nuosprendžio priėmimo įgyto turto, kurį pagal įstatymus reikia konfiskuoti, konfiskavimo; dėl daiktų ir reikmenų, kuriuos pagal teismo nuosprendį reikia konfiskuoti, sąrašo patikslinimo, jeigu nuosprendyje nurodyta, kad konfiskuojama nuteistajam priklausančio turto dalis, bei dėl kitokių neaiškumų.
 
@@ -5529,7 +5545,9 @@ Straipsnio pakeitimai:
 
 362 straipsnis. Su nuosprendžio vykdymu susijusių klausimų išsprendimo tvarka
 
-1. Klausimus dėl nuteistojo atleidimo nuo bausmės atlikimo dėl ligos pagal šio Kodekso 359 straipsnį, dėl viešųjų darbų pakeitimo kita bausme ar, atleidus nuo viešųjų darbų bausmės, baudžiamojo poveikio priemonės paskyrimo vietoj šios bausmės pagal šio Kodekso 351 straipsnį, dėl laisvės apribojimo bausmės pakeitimo kita bausme ar, atleidus nuo laisvės apribojimo bausmės, baudžiamojo poveikio priemonės paskyrimo vietoj šios bausmės pagal šio Kodekso 353 straipsnį, dėl arešto atlikimo tvarkos pakeitimo pagal šio Kodekso 354 straipsnį, dėl vienos baudžiamojo poveikio priemonės pakeitimo kita baudžiamojo poveikio priemone pagal šio Kodekso 357 straipsnį nagrinėja ir nutartimi išsprendžia nuteistojo bausmės atlikimo vietos apylinkės teismas. Šiems klausimams spręsti gali, o kai teikimas ar prašymas paduotas remiantis nuteistojo padėtį bloginančiais pagrindais, privalo būti rengiamas teismo posėdis. Tais atvejais, kai teismo posėdyje nagrinėjamas nuteistojo atleidimo nuo bausmės atlikimo dėl ligos pagal šio Kodekso 359 straipsnį klausimas, teismo posėdyje dalyvauja išvadą apie nuteistojo sveikatos būklę pateikusios gydytojų komisijos atstovas ir prokuroras, visais kitais atvejais – bausmę vykdančios institucijos atstovas ir prokuroras. Į posėdį reikiamais atvejais teismas gali šaukti, o kai teikimas ar prašymas paduotas remiantis nuteistojo padėtį bloginančiais pagrindais, privalo šaukti ir nuteistąjį, tačiau jo neatvykimas klausimo sprendimo nesustabdo.
+1. Klausimus dėl nuteistojo atleidimo nuo bausmės atlikimo dėl ligos pagal šio Kodekso 359 straipsnį, dėl viešųjų darbų pakeitimo kita bausme ar, atleidus nuo viešųjų darbų bausmės, baudžiamojo poveikio priemonės paskyrimo vietoj šios bausmės pagal šio Kodekso 351 straipsnį, dėl laisvės apribojimo bausmės atlikimo sąlygų ar šios bausmės pakeitimo kita bausme pagal šio Kodekso 353 straipsnį, dėl vienos baudžiamojo poveikio priemonės pakeitimo kita baudžiamojo poveikio priemone pagal šio Kodekso 357 straipsnį nagrinėja ir nutartimi išsprendžia nuteistojo bausmės atlikimo vietos apylinkės teismas. Šiems klausimams spręsti gali, o kai teikimas ar prašymas paduotas remiantis nuteistojo padėtį bloginančiais pagrindais, privalo būti rengiamas teismo posėdis. Tais atvejais, kai teismo posėdyje nagrinėjamas nuteistojo atleidimo nuo bausmės atlikimo dėl ligos pagal šio Kodekso 359 straipsnį klausimas, teismo posėdyje dalyvauja išvadą apie nuteistojo sveikatos būklę pateikusios gydytojų komisijos atstovas ir prokuroras, visais kitais atvejais – bausmę vykdančios institucijos atstovas ir prokuroras. Į posėdį reikiamais atvejais teismas gali šaukti, o kai teikimas ar prašymas paduotas remiantis nuteistojo padėtį bloginančiais pagrindais, privalo šaukti ir nuteistąjį, tačiau jo neatvykimas klausimo sprendimo nesustabdo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 2. Klausimus dėl baudos nuteistajam pakeitimo kita bausme pagal šio Kodekso 352 straipsnį nagrinėja ir nutartimi išsprendžia nuosprendį priėmęs teismas. Klausimus dėl nuteistojo lygtinio paleidimo iš pataisos įstaigos pagal šio Kodekso 360 straipsnio 8 dalį nagrinėja ir nutartimi išsprendžia bausmės atlikimo vietos apylinkės teismas. Šioje dalyje nurodytiems klausimams spręsti gali, o kai teikimas ar prašymas paduotas remiantis nuteistojo padėtį bloginančiais pagrindais, privalo būti rengiamas teismo posėdis, kuriame dalyvauja bausmę vykdančios institucijos atstovas. Į posėdį teismas šaukia nuteistąjį, prokurorą ir gynėją, tačiau šių asmenų neatvykimas klausimo sprendimo nesustabdo.
 
@@ -5592,9 +5610,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1820](../pakeitimai/2015/XII-1820.md), 2015-06-23, paskelbta TAR 2015-07-07, i. k. 2015-11076
 
-4. Skundo padavimas sustabdo teismo nutarčių atidėti nuosprendžio vykdymą, atleisti nuteistąjį nuo bausmės atlikimo dėl ligos, pripažinti Europos Sąjungos valstybės narės teismo priimtą sprendimą konfiskuoti ir šio Kodekso 360 straipsnio 5 dalyje nurodytų nutarčių vykdymą.
+4. Skundo padavimas sustabdo teismo nutarčių atidėti nuosprendžio vykdymą, atleisti nuteistąjį nuo bausmės atlikimo dėl ligos, pripažinti Europos Sąjungos valstybės narės teismo priimtą sprendimą konfiskuoti ir nutarčių, kurių pagrindu nuteistasis turėtų būti lygtinai paleistas, vykdymą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1820](../pakeitimai/2015/XII-1820.md), 2015-06-23, paskelbta TAR 2015-07-07, i. k. 2015-11076
+[Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 5. Aukštesniojo teismo pirmininkas ar Baudžiamųjų bylų skyriaus pirmininkas skundą paskiria nagrinėti teisėjui ar trijų teisėjų kolegijai ir vieną iš šių teisėjų patvirtina kolegijos pirmininku. Kai skundžiamą nutartį žemesniajame teisme priėmė vienas teisėjas, aukštesniajame teisme skundą nagrinėja vienas teisėjas; kai nutartį žemesniajame teisme priėmė teisėjų kolegija, aukštesniajame teisme skundą nagrinėja trijų teisėjų kolegija.
 
@@ -7622,3 +7641,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 21, 22, 53, 54, 105, 188 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2740](../pakeitimai/2019/XIII-2740.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21595
 Lietuvos Respublikos baudžiamojo proceso kodekso 89 ir 326 straipsnių pakeitimo įstatymas
+
+48.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3081](../pakeitimai/2020/XIII-2265--2020-07-01.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14356
+Lietuvos Respublikos baudžiamojo proceso kodekso 3 straipsnio pakeitimo įstatymas
