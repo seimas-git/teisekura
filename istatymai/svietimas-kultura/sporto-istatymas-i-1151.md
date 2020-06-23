@@ -479,7 +479,13 @@ Straipsnio punkto pakeitimai:
 
 6. Sportininkas, tapęs pasaulio čempionatų 7–16 vietos, Europos čempionatų, Europos žaidynių (jeigu atitinkamoje sporto šakoje neorganizuojami Europos čempionatai), paralimpinių ar kurčiųjų žaidynių 4–6 vietos, pasaulio neįgaliųjų čempionatų 2, 3 vietos, Europos neįgaliųjų čempionatų 1–3 vietos, pasaulio jaunimo čempionatų, jaunimo olimpinių žaidynių 1–6 vietos, Europos jaunimo čempionatų 1–3 vietos, pasaulio jaunimo neįgaliųjų ar Europos jaunimo neįgaliųjų čempionatų 1 vietos laimėtoju, turi teisę valstybės stipendiją gauti iki kito tos pačios kategorijos sporto renginio, kuris vyksta po to sporto renginio, kuriame buvo pasiektas atitinkamas laimėjimas, paskutinės dienos, bet ne ilgiau kaip 2 metus, jeigu dėl valstybės stipendijos skyrimo į Vyriausybės įgaliotą instituciją kreipėsi ne vėliau kaip per 3 mėnesius nuo atitinkamo laimėjimo pasiekimo dienos. Jeigu sportininkas dėl valstybės stipendijos skyrimo į Vyriausybės įgaliotą instituciją kreipėsi vėliau kaip per 3 mėnesius nuo atitinkamo laimėjimo pasiekimo dienos, jam valstybės stipendija skiriama tik nuo šio kreipimosi dienos iki kito tos pačios kategorijos sporto renginio, kuris vyksta po to sporto renginio, kuriame buvo pasiektas atitinkamas laimėjimas, paskutinės dienos, bet ne ilgiau kaip 2 metams (skaičiuojant nuo atitinkamo laimėjimo pasiekimo dienos).
 
-7. Sportininkui šio straipsnio 1 dalyje nurodyta valstybės stipendija neskiriama, o paskirtoji nemokama, kai atsiranda bent viena iš šių aplinkybių:
+7. Jeigu paskutiniaisiais valstybės stipendijos, paskirtos vadovaujantis šio straipsnio 5 ar 6 dalimi, mokėjimo metais turėjęs vykti šio straipsnio 1 dalyje nurodytas sporto renginys, kuriame turėtų galimybę dalyvauti stipendiją gaunantis sportininkas, nukeliamas dėl priežasčių, nepriklausančių nuo šį sporto renginį organizuojančių subjektų valios, valstybės stipendijos mokėjimas pratęsiamas iki kito tos pačios kategorijos sporto renginio, kuriame pasiekto laimėjimo pagrindu sportininkui mokama valstybės stipendija, paskutinės dienos, bet ne ilgiau kaip 2 metams (skaičiuojant nuo paskutinės valstybės stipendijos, paskirtos pagal šio straipsnio 5 ar 6 dalį, mokėjimo dienos). Jeigu sportininkas pratęstos stipendijos gavimo laikotarpiu nedalyvauja bent viename iš šio straipsnio 1 dalyje nurodytų sporto renginių, kuriame jis turėjo galimybę dalyvauti, sportininkas išmokėtą pratęstą valstybės stipendiją grąžina Vyriausybės įgaliotai institucijai, o jos negrąžinus, valstybės stipendijos suma išieškoma iš valstybės stipendijos gavėjo įstatymų nustatyta tvarka. Išmokėta pratęsta valstybės stipendija nėra grąžinama, jeigu šio straipsnio 1 dalyje nurodytame sporto renginyje nedalyvaujama dėl aplinkybių, kurių sąrašą tvirtina švietimo, mokslo ir sporto ministras.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
+
+8. Sportininkui šio straipsnio 1 dalyje nurodyta valstybės stipendija neskiriama, o paskirtoji nemokama, kai atsiranda bent viena iš šių aplinkybių:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
 
 1) jis neteko Lietuvos Respublikos pilietybės;
 
@@ -499,17 +505,27 @@ Straipsnio punkto pakeitimai:
 
 9) jis sporto varžybose atstovauja (ar sporto pratybose rengdamasis toms sporto varžyboms ketina atstovauti) kitai valstybei.
 
-8. Vyriausybės nustatyta tvarka šio straipsnio 1 dalyje nurodytas valstybės stipendijas iš valstybės biudžeto lėšų skiria ir moka Vyriausybės įgaliota institucija.
+9. Vyriausybės nustatyta tvarka šio straipsnio 1 dalyje nurodytas valstybės stipendijas iš valstybės biudžeto lėšų skiria ir moka Vyriausybės įgaliota institucija.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
 
-9. Sportininkas privalo pranešti šio straipsnio 1 dalyje nurodytą valstybės stipendiją mokančiai Vyriausybės įgaliotai institucijai apie šio straipsnio 7 dalyje nurodytas aplinkybes per 5 darbo dienas nuo jų atsiradimo. Jeigu apie šias aplinkybes laiku nepranešama ir dėl to valstybės stipendija permokama, permokėtos valstybės stipendijos sumą sportininkas privalo grąžinti Vyriausybės įgaliotai institucijai, o jos negrąžinus, permokėtos valstybės stipendijos suma išieškoma iš valstybės stipendijos gavėjo įstatymų nustatyta tvarka.
+10. Sportininkas privalo pranešti šio straipsnio 1 dalyje nurodytą valstybės stipendiją mokančiai Vyriausybės įgaliotai institucijai apie šio straipsnio 8 dalyje nurodytas aplinkybes per 5 darbo dienas nuo jų atsiradimo. Jeigu apie šias aplinkybes laiku nepranešama ir dėl to valstybės stipendija permokama, permokėtos valstybės stipendijos sumą sportininkas privalo grąžinti Vyriausybės įgaliotai institucijai, o jos negrąžinus, permokėtos valstybės stipendijos suma išieškoma iš valstybės stipendijos gavėjo įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
 
-10. Šio straipsnio 7 dalies 5 punkte nurodytu atveju sportininkas privalo grąžinti visą anuliuotų laimėjimų pagrindu jam išmokėtos valstybės stipendijos sumą, o jos negrąžinus, išmokėtos valstybės stipendijos suma išieškoma iš valstybės stipendijos gavėjo įstatymų nustatyta tvarka.
+11. Šio straipsnio 8 dalies 5 punkte nurodytu atveju sportininkas privalo grąžinti visą anuliuotų laimėjimų pagrindu jam išmokėtos valstybės stipendijos sumą, o jos negrąžinus, išmokėtos valstybės stipendijos suma išieškoma iš valstybės stipendijos gavėjo įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
 
-11. Sportininkas apie baigiamą karjerą informuoja Vyriausybės įgaliotą instituciją švietimo, mokslo ir sporto ministro nustatyta tvarka.
+12. Sportininkas apie baigiamą karjerą informuoja Vyriausybės įgaliotą instituciją švietimo, mokslo ir sporto ministro nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2668](../../pakeitimai/2019/XIII-2668.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21308
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
 
-12. Informacija apie sportininkams skirtas valstybės stipendijas skelbiama Vyriausybės įgaliotos institucijos interneto svetainėje.
+13. Informacija apie sportininkams skirtas valstybės stipendijas skelbiama Vyriausybės įgaliotos institucijos interneto svetainėje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
 
 25 straipsnis. Rentos buvusiems sportininkams mokėjimo sąlygos ir tvarka
 
@@ -629,3 +645,13 @@ Lietuvos Respublikos kūno kultūros ir sporto įstatymo Nr. I-1151 pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2668](../../pakeitimai/2019/XIII-2668.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21308
 Lietuvos Respublikos sporto įstatymo Nr. I-1151 11, 17, 18, 19, 20, 24 ir 25 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2602](../../pakeitimai/2020/XIII-2602.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20032
+Lietuvos Respublikos sporto įstatymo Nr. I-1151 15 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3083](../../pakeitimai/2020/XIII-2602.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14358
+Lietuvos Respublikos sporto įstatymo Nr. I-1151 24 straipsnio pakeitimo įstatymas
