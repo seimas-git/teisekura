@@ -646,6 +646,10 @@ Punkto pakeitimai:
 
 11. Įmonė, patikėjimo teise valdanti Lietuvos valstybinius miškus.
 
+12. Įmonė, patikėjimo teise valdanti valstybinės reikšmės automobilių kelius.
+Papildyta punktu:
+[Nr. XIII-3090](../../pakeitimai/2020/XIII-3090.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13967
+
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
 svarbių objektų apsaugos įstatymo
