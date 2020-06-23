@@ -247,7 +247,9 @@ CIVILINIŲ PIROTECHNIKOS PRIEMONIŲ gamybos, PLATINIMO, importo, eksporto, įve�
 
 1) asmuo, sergantis ligomis ar turintis fizinių trūkumų, dėl kurių asmuo negali tinkamai elgtis su pirotechnikos priemonėmis;
 
-2) asmuo, kuriam Lietuvos Respublikos organizuoto nusikalstamumo užkardymo įstatymo nustatyta tvarka taikomi teismo įpareigojimai;
+2) asmuo, kuriam Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymo nustatyta tvarka taikomi teismo įpareigojimai ar per pastaruosius 5 metus Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymo nustatyta tvarka buvo skirtas vienas ar keli teismo įpareigojimai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3077](../../pakeitimai/2020/XIII-3077.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14352
 
 3) asmuo, kuriam įsiteisėjusiu teismo nuosprendžiu paskirta baudžiamojo poveikio priemonė – teisės dirbti darbą, susijusį su civilinių pirotechnikos priemonių apyvarta, arba užsiimti šio įstatymo nustatyta veikla atėmimas;
 
@@ -662,7 +664,7 @@ Asmenys, pažeidę šio įstatymo reikalavimus, atsako Lietuvos Respublikos įst
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                   VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                     VALDAS ADAMKUS
 
 Lietuvos Respublikos
 civilinių pirotechnikos
@@ -697,3 +699,8 @@ Lietuvos Respublikos civilinių pirotechnikos priemonių apyvartos kontrolės į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1770](../../pakeitimai/2018/XIII-1770.md), 2018-12-13, paskelbta TAR 2018-12-19, i. k. 2018-20881
 Lietuvos Respublikos civilinių pirotechnikos priemonių apyvartos kontrolės įstatymo Nr. IX-931 15, 16 ir 22 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3077](../../pakeitimai/2020/XIII-3077.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14352
+Lietuvos Respublikos civilinių pirotechnikos priemonių apyvartos kontrolės įstatymo Nr. IX-931 11 straipsnio pakeitimo įstatymas
