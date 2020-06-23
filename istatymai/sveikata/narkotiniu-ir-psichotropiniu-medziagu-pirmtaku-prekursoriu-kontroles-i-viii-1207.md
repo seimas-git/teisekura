@@ -43,7 +43,9 @@ Nepriekaištingos reputacijos subjektu nelaikomas:
 
 1) fizinis ar juridinis asmuo, dėl kurio buvo priimtas ir įsiteisėjęs apkaltinamasis teismo nuosprendis už bet kokios valstybės baudžiamuosiuose įstatymuose numatytą bet kokį tyčinį nusikaltimą, – kol neišnyko ar nebuvo panaikintas teistumas;
 
-2) fizinis asmuo, kuriam per pastaruosius vienus metus Lietuvos Respublikos organizuoto nusikalstamumo užkardymo įstatymo nustatyta tvarka skirtas vienas ar keli teismo įpareigojimai, – kol galioja įpareigojimai;
+2) fizinis asmuo, kuriam per pastaruosius vienus metus Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymo nustatyta tvarka skirtas vienas ar keli teismo įpareigojimai, – kol galioja teismo įpareigojimai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3074](../../pakeitimai/2020/XIII-3074.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14349
 
 3) fizinis asmuo, kuris padarė administracinį nusižengimą, numatytą Lietuvos Respublikos administracinių nusižengimų kodekso 62, 65, 66, 71, 339 ar 340 straipsnyje, – vienus metus nuo administracinio nurodymo ar administracinės nuobaudos įvykdymo dienos.
 Straipsnio punkto pakeitimai:
@@ -320,4 +322,9 @@ Lietuvos Respublikos narkotinių ir psichotropinių medžiagų pirmtakų (prekur
 6.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-160](../../pakeitimai/2016/XIII-160.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29854
+Lietuvos Respublikos narkotinių ir psichotropinių medžiagų pirmtakų (prekursorių) kontrolės įstatymo Nr. VIII-1207 3 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3074](../../pakeitimai/2020/XIII-3074.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14349
 Lietuvos Respublikos narkotinių ir psichotropinių medžiagų pirmtakų (prekursorių) kontrolės įstatymo Nr. VIII-1207 3 straipsnio pakeitimo įstatymas
