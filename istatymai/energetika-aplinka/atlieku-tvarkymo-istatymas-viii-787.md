@@ -346,6 +346,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2301](../../pakeitimai/2016/XII-2301.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10405
 
+41. Draudžiama įvežti (importuoti) į Lietuvą iš kitų valstybių komunalines ir pavojingąsias atliekas, skirtas šalinti ir (arba) naudoti energijai gauti, ir komunalinių atliekų deginimo proceso likučius (pelenus ir šlakus).
+Papildyta straipsnio dalimi:
+[Nr. XIII-3157](../../pakeitimai/2020/XIII-3157.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15135
+
 5. Atliekų vežimą tranzitu, išvežimą iš Lietuvos Respublikos ir įvežimą į Lietuvos Respubliką reglamentuoja Lietuvos Respublikos, Europos Sąjungos teisės aktai ir tarptautinės sutartys. Aplinkos ministerijos įgaliota institucija pagal kompetenciją kontroliuoja atliekų vežimo tranzitu, išvežimo iš Lietuvos Respublikos ir įvežimo į Lietuvos Respubliką reikalavimų vykdymą pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1013/2006 dėl atliekų vežimo (OL 2006 L 190, p. 1) su paskutiniais pakeitimais, padarytais 2010 m. gegužės 12 d. Komisijos reglamentu (ES) Nr. 413/2010 (OL 2010 L 119, p. 1), ir kitų Lietuvos Respublikos, Europos Sąjungos teisės aktų ir tarptautinių sutarčių nuostatas.
 
 6. Atliekų tvarkymo objektai, atitinkantys Vyriausybės nustatytus kriterijus, steigiami ir pripažįstami atliekų tvarkymo valstybinės reikšmės objektais Vyriausybės nustatyta tvarka. Tik Vyriausybės pripažintuose atliekų tvarkymo valstybinės reikšmės objektuose kaip kuras energijai gaminti gali būti naudojamos ar planuojamos naudoti po rūšiavimo likusios ir perdirbti netinkamos energinę vertę turinčios komunalinės atliekos ir tokie objektai gali būti statomi ne arčiau kaip 20 kilometrų atstumu nuo gyvenamosios teritorijos.
@@ -2356,3 +2360,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 30-1 straipsnio pa
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT31-N3/2020](../../pakeitimai/2020/KT31-N3_2020.md), 2020-02-18, paskelbta TAR 2020-02-18, i. k. 2020-03538
 Dėl Lietuvos Respublikos atliekų tvarkymo įstatymo, Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 2 ir 4 straipsnių pakeitimo įstatymo, Lietuvos Respublikos Vyriausybės 2000 m. vasario 2 d. nutarimu Nr. 113 patvirtinto Valstybinės reikšmės atliekų tvarkymo objektų steigimo ir pripažinimo tvarkos aprašo (2014 m. vasario 19 d. redakcija) nuostatų atitikties Lietuvos Respublikos Konstitucijai
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3157](../../pakeitimai/2020/XIII-3157.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15135
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 4 straipsnio pakeitimo įstatymas
