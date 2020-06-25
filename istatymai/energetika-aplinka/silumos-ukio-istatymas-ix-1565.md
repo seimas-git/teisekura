@@ -399,7 +399,9 @@ Straipsnio pakeitimai:
 
 2. Šilumos ūkio specialieji planai rengiami pagal Teritorijų planavimo įstatymo, šio įstatymo ir aplinkos bei energetikos ministrų patvirtintas Šilumos ūkio specialiųjų planų rengimo taisykles.
 
-3. Pagrindinis šilumos ūkio specialiojo plano tikslas yra tenkinti vartotojų šilumos poreikius vartotojams mažiausiomis sąnaudomis ir neviršijant leidžiamo neigiamo poveikio aplinkai. Rengiant šilumos ūkio specialiuosius planus, vadovaujamasi Aplinkos oro apsaugos įstatymo, Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatomis dėl oro užterštumo ir urbanistiniais kriterijais (užstatymo tankis, pastatų aukštingumas, užstatymo specifika), taip pat kitais kriterijais, kurie nepažeidžia technologinio neutralumo principo. Šilumos ūkio specialiajame plane nustatomos esamos ir planuojamos naujos šilumos vartotojų teritorijos ir pateikiami principiniai techniniai sprendimai dėl kiekvienai teritorijai nustatytų alternatyvių energijos ar kuro rūšių naudojimo, kad būtų patenkinami šios teritorijos vartotojų šilumos poreikiai.
+3. Pagrindinis šilumos ūkio specialiojo plano tikslas yra tenkinti vartotojų šilumos poreikius vartotojams mažiausiomis sąnaudomis ir neviršijant leidžiamo neigiamo poveikio aplinkai. Rengiant šilumos ūkio specialiuosius planus, vadovaujamasi Aplinkos oro apsaugos įstatymo, Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatomis dėl oro užterštumo ir urbanistiniais kriterijais (užstatymo tankis, pastatų aukštingumas, užstatymo specifika), taip pat kitais kriterijais, kurie nepažeidžia technologinio neutralumo principo, ir Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatyme nurodytu energijos vartojimo efektyvumo didinimo pirmumo principu. Šilumos ūkio specialiajame plane nustatomos esamos ir planuojamos naujos šilumos vartotojų teritorijos ir pateikiami principiniai techniniai sprendimai dėl kiekvienai teritorijai nustatytų alternatyvių energijos ar kuro rūšių naudojimo, kad būtų patenkinami šios teritorijos vartotojų šilumos poreikiai. Priimant galutinius sprendimus, būtina įvertinti techninių sprendimų ekonominį efektyvumą ir palyginti juos su energijos efektyvumo didinimo priemonėmis, mažinančiomis vartotojų šilumos poreikius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3018](../../pakeitimai/2020/XIII-3018.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13235
 
 4. Rengiant savivaldybės šilumos ūkio specialųjį planą, dalyvauja jos teritorijoje esančios šilumos, elektros, dujų tiekimo įmonės ir kiti su šilumos ūkiu susiję subjektai bei šilumos vartotojų teises ginančios organizacijos. Rengiant ir tvirtinant šilumos ūkio specialiuosius planus, negalima nepagrįstai trukdyti vartotojui pasirinkti norimą alternatyvią energijos ar kuro rūšį. Elektros, geoterminės energijos ir kiti ekologiškai švarūs šilumos šaltiniai galimi visoje savivaldybės teritorijoje.
 
@@ -504,7 +506,6 @@ Straipsnio pakeitimai:
 2) šilumos skaitiklius, jeigu atkuriant ar pagerinant pastato atitvarų ir (ar) inžinerinių sistemų fizines ir energines savybes yra rekonstruojamas, atnaujinamas (modernizuojamas) ar remontuojamas pastatas (jo dalis), kurio rekonstravimo, atnaujinimo (modernizavimo) ar remonto kaina sudaro daugiau kaip 25 procentus pastato atkuriamosios vertės, neįskaitant žemės sklypo, ant kurio stovi pastatas, ir gautas daugumos rekonstruojamo, atnaujinamo (modernizuojamo) ar remontuojamo pastato savininkų sutikimas įrengti šilumos skaitiklius;
 
 3) šilumos skaitiklius arba daliklius, jeigu yra techninės galimybės ir vartotojai pageidauja.
-TAR pastaba. 11 straipsnio 4 dalis įsigalioja 2017-03-01.
 
 Papildyta straipsnio dalimi:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
@@ -1198,3 +1199,8 @@ Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 32 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1974](../../pakeitimai/2019/XIII-1974.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03173
 Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2, 3, 10, 10-1, 11, 12, 15, 18, 20, 21, 22, 26, 29, 30, 31, 32, 33, 34, 35 ir 37 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3018](../../pakeitimai/2020/XIII-3018.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13235
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 8, 11 ir 15 straipsnių pakeitimo įstatymas
