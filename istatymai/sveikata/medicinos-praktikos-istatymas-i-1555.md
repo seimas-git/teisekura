@@ -23,9 +23,16 @@ Straipsnio dalies pakeitimai:
 
 2) gydytojo teisės verstis medicinos praktika įgijimo, įgyvendinimo ir praradimo sąlygas;
 
-3) gydytojo pagrindines profesines teises, pareigas ir atsakomybę.
+3) gydytojo pagrindines profesines teises, pareigas ir atsakomybę;
 
-3. Šis Įstatymas taikomas gydytojams, dirbantiems Lietuvos Respublikoje.
+4) gydytojo vertimosi medicinos praktika savanoriškos veiklos pagrindais sąlygas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3156](../../pakeitimai/2020/XIII-3156.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15134
+
+3. Šis Įstatymas taikomas gydytojams, kurie verčiasi medicinos praktika Lietuvos Respublikoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3156](../../pakeitimai/2020/XIII-3156.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15134
 
 4. Šiuo Įstatymu įgyvendinami šio Įstatymo priede nurodyti Europos Sąjungos teisės aktai dėl gydytojų rengimo, diplomų, pažymėjimų ir kitų oficialią gydytojo kvalifikaciją patvirtinančių dokumentų abipusio pripažinimo ir gydytojo praktikos sąlygų.
 
@@ -88,6 +95,10 @@ Straipsnio dalies pakeitimai:
 141. Pakopinių kompetencijų patvirtinimo pažymėjimas – universiteto nustatyta tvarka medicinos rezidentūros studijų metu universiteto išduodamas pažymėjimas, kuriuo patvirtinama gydytojo rezidento sveikatos apsaugos ministro nustatyta kompetencija šio įstatymo nustatyta tvarka savarankiškai be gydytojo vadovo priežiūros verstis medicinos praktika.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1410](../../pakeitimai/2018/XIII-1410.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11468
+
+142. Paliatyvioji pagalba – paciento, sergančio pavojinga gyvybei, nepagydoma, progresuojančia liga, ir jo artimųjų gyvenimo kokybės gerinimo priemonės, lengvinančios kančias, padedančios spręsti kitas fizines, psichosocialines ir dvasines problemas.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3156](../../pakeitimai/2020/XIII-3156.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15134
 
 15. Neteko galios nuo 2015-11-01
 Straipsnio dalies naikinimas:
@@ -247,6 +258,15 @@ Straipsnio dalies naikinimas:
 
 Straipsnio pakeitimai:
 [Nr. XIII-2559](../../pakeitimai/2019/XIII-2379.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19867
+
+51 straipsnis. Gydytojo vertimosi medicinos praktika savanoriškos veiklos pagrindais sąlygos
+
+1. Gydytojas, išskyrus gydytoją rezidentą, turi teisę verstis medicinos praktika savanoriškos veiklos pagrindais pagal Lietuvos Respublikos savanoriškos veiklos įstatymą tik sveikatos priežiūros įstaigoje, teikiančioje stacionarines, ambulatorines ir (ar) dienos stacionaro paliatyviosios pagalbos paslaugas, ir tik sudaręs su ja savanoriškos veiklos sutartį.
+
+2. Gydytojas, versdamasis medicinos praktika šio straipsnio 1 dalyje nustatytomis sąlygomis, turi tas pačias šio Įstatymo ir kitų teisės aktų, reguliuojančių medicinos praktiką, nustatytas teises ir pareigas.
+
+Papildyta straipsniu:
+[Nr. XIII-3156](../../pakeitimai/2020/XIII-3156.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15134
 
 6 straipsnis. Licencijos galiojimo panaikinimo pagrindai
 
@@ -432,7 +452,7 @@ Gydytojas, pažeidęs šio Įstatymo reikalavimus, atsako Lietuvos Respublikos t
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos medicinos  praktikos įstatymo
 priedas
@@ -519,3 +539,10 @@ Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 2, 4, 5, 6, 8 ir 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2872](../../pakeitimai/2020/XIII-2872.md), 2020-04-30, paskelbta TAR 2020-04-30, i. k. 2020-09246
 Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 3 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3156](../../pakeitimai/2020/XIII-3156.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15134
+Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 1, 2 straipsnių pakeitimo ir Įstatymo papildymo 5-1 straipsniu įstatymas
+
+part_dc08c65fb181423aa0cebcaa121d705f_end
