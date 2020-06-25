@@ -692,7 +692,7 @@ Straipsnio pakeitimai:
 
 32 straipsnis. Asignavimų naudojimas ir grąžinimas
 
-1. Metams pasibaigus, asignavimų valdytojai ir jiems pavaldžios biudžetinės įstaigos, ministrų valdymo sričių įstaigoms, vykdančioms atitinkamo asignavimų valdytojo programas, pavaldžios biudžetinės įstaigos ir kiti subjektai disponuojamose sąskaitose esančias biudžeto lėšas, skirtas programoms finansuoti, išskyrus politinėms partijoms paskirstytus valstybės biudžeto asignavimus ir nepanaudotas įmokėtas šio Įstatymo 2 straipsnio 16 dalies 1 ir 2 punktuose nurodytas lėšas, naudojamas atsižvelgiant į šio Įstatymo 14 straipsnio 2 ir 3 dalių nuostatas, grąžina ne vėliau kaip iki sausio 10 dienos:
+1. Metams pasibaigus, asignavimų valdytojai ir jiems pavaldžios biudžetinės įstaigos, ministrų valdymo sričių įstaigoms, vykdančioms atitinkamo asignavimų valdytojo programas, pavaldžios biudžetinės įstaigos ir kiti subjektai disponuojamose sąskaitose esančias biudžeto lėšas, skirtas programoms finansuoti, išskyrus politinėms partijoms paskirstytus valstybės biudžeto asignavimus, Lietuvos Respublikos nacionalinių plėtros įstaigų įstatyme apibrėžtoms skatinamosioms finansinėms priemonėms, kai fondų fondas nesteigiamas, įgyvendinti ir (arba) fondų fondams valdyti pagal finansavimo sutartis, kurių šalys yra atitinkami asignavimų valdytojai, skatinamųjų finansinių priemonių ir (arba) fondų fondų valdytojai ir (arba) Finansų ministerija, pervestas biudžeto lėšas ir nepanaudotas įmokėtas šio Įstatymo 2 straipsnio 16 dalies 1 ir 2 punktuose nurodytas lėšas, naudojamas atsižvelgiant į šio Įstatymo 14 straipsnio 2 ir 3 dalių nuostatas, grąžina ne vėliau kaip iki sausio 10 dienos:
 
 1) valstybės biudžeto lėšas pervesdami į valstybės iždo sąskaitą;
 
@@ -700,6 +700,7 @@ Straipsnio pakeitimai:
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-2143](../../pakeitimai/2015/XII-2143.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19627
+[Nr. XIII-3109](../../pakeitimai/2020/XIII-3109.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15319
 
 2. Ministerijoms ir kitoms valstybės institucijoms ar įstaigoms paliekami mėnesio išlaidų dydžio pereinamieji lėšų likučiai, esantys Lietuvos Respublikos diplomatinių ir kitų atstovybių, konsulinių įstaigų, specialiųjų bei gynybos atašė ir Lietuvos atstovų, perkeltų į tarptautines ir užsienio institucijas, sąskaitose užsienio kredito įstaigose. Krašto apsaugos ministerijai paliekami trijų mėnesių išlaidų dydžio pereinamieji lėšų likučiai, esantys tarptautinių operacijų karinio vieneto, dislokuoto užsienio valstybėje, sąskaitose užsienio kredito įstaigose ar pas atskaitingus asmenis.
 
@@ -1222,3 +1223,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2 ir 15 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2904](../../pakeitimai/2020/XIII-2904.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10901
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 4 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3109](../../pakeitimai/2020/XIII-3109.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15319
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2, 5, 8, 17, 18, 32 straipsnių pakeitimo ir Įstatymo papildymo 14-1 straipsniu įstatymas
