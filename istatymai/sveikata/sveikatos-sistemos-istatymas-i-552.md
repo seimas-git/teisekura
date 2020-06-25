@@ -358,7 +358,9 @@ Straipsnio pakeitimai:
 
 3) farmacinė veikla;
 
-4) LNSS vykdomųjų subjektų teikiamos kitos (mokamos) paslaugos, nepriskiriamos sveikatos priežiūros ir farmacinėms paslaugoms, tačiau reikalingos jų teikimui užtikrinti. Paslaugų kainas nustato paslaugas teikiančių įstaigų administracija.
+4) LNSS vykdomųjų subjektų teikiamos kitos (mokamos) paslaugos, nepriskiriamos sveikatos priežiūros ir farmacinėms paslaugoms, tačiau reikalingos jų teikimui užtikrinti. Paslaugų kainas nustato paslaugas teikiančios įstaigos vadovas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3155](../../pakeitimai/2020/XIII-3155.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15133
 
 2. LNSS vykdomieji subjektai pagal kompetenciją teikia šių rūšių sveikatos priežiūros paslaugas:
 
@@ -1067,7 +1069,9 @@ ir jo finansavimas
 
 53 straipsnis. Medicininis ir visuomenės sveikatos priežiūros auditas
 
-1. Kiekvienos asmens ar visuomenės sveikatos priežiūros įstaigos, įmonės, turinčios teisę vykdyti asmens ar visuomenės sveikatos priežiūrą, administracija privalo organizuoti vidaus medicininį ar visuomenės sveikatos priežiūros auditą Sveikatos apsaugos ministerijos nustatyta tvarka.
+1. Kiekvienos asmens ar visuomenės sveikatos priežiūros įstaigos, įmonės, turinčios teisę vykdyti asmens ar visuomenės sveikatos priežiūrą, vadovas privalo organizuoti vidaus medicininį ar visuomenės sveikatos priežiūros auditą sveikatos apsaugos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3155](../../pakeitimai/2020/XIII-3155.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15133
 
 2. Asmens ir visuomenės sveikatos priežiūros įstaigų ir įmonių, kurios verčiasi asmens ar visuomenės sveikatos priežiūros veikla, valstybinį medicininį ar visuomenės sveikatos priežiūros auditą pagal kompetenciją atlieka Sveikatos apsaugos ministerijos įgaliota institucija.
 
@@ -2413,3 +2417,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 77 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3148](../../pakeitimai/2020/XIII-3148.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15131
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 38-1 straipsnio pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3155](../../pakeitimai/2020/XIII-3155.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15133
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 11 ir 53 straipsnių pakeitimo įstatymas
