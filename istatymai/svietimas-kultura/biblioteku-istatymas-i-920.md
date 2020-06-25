@@ -61,7 +61,9 @@ Papildyta straipsniu:
 
 Kultūros ministerija atlieka bibliotekų valstybinio valdymo institucijos funkcijas:
 
-1) nustato valstybės ar savivaldybių įsteigtų bibliotekų plėtros strategiją, rengia ir finansuoja ją įgyvendinančias programas;
+1) nustato valstybės ar savivaldybių įsteigtų bibliotekų veiklos prioritetus, tvirtina ir koordinuoja juos įgyvendinančių veiksmų planų vykdymą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3108](../../pakeitimai/2020/XIII-3108.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15318
 
 2) vykdo bibliotekų, kurių savininko teises ir pareigas įgyvendina Kultūros ministerija, viešųjų paslaugų teikimo administravimą;
 Straipsnio punkto pakeitimai:
@@ -73,15 +75,20 @@ Straipsnio punkto naikinimas:
 
 4) rengia, derina ir teisės aktų nustatyta tvarka tvirtina bibliotekų veiklą reglamentuojančius dokumentus;
 
+41) tvirtina bibliotekų, kurių vadovai yra valstybės biudžeto asignavimų valdytojai, kaip jie apibrėžti Lietuvos Respublikos biudžeto sandaros įstatyme, strateginius veiklos planus;
+Papildyta straipsnio punktu:
+[Nr. XIII-3108](../../pakeitimai/2020/XIII-3108.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15318
+
 5) užsako ir finansuoja mokslinius tyrimus;
 
 6) koordinuoja valstybės ar savivaldybių įsteigtų bibliotekų veiklą, jų dalyvavimą tarpvalstybinėse programose;
 
 7) finansuoja apskričių ir savivaldybių viešųjų bibliotekų dokumentų įsigijimą;
 
-8) gali finansuoti bibliotekas, įgyvendinančias valstybines bibliotekų plėtros programas, neatsižvelgdama į jų teisinę formą ir statusą;
+8) gali finansuoti bibliotekas, vykdančias valstybės ar savivaldybių įsteigtų bibliotekų veiklos prioritetus įgyvendinančius veiksmų planus, neatsižvelgdama į jų teisinę formą ir statusą;
 Straipsnio punkto pakeitimai:
 [Nr. XI-775](../../pakeitimai/2010/XI-775.md), 2010-04-22, Žin., 2010, Nr. 53-2597 (2010-05-08), i. k. 1101010ISTA00XI-775
+[Nr. XIII-3108](../../pakeitimai/2020/XIII-3108.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15318
 
 9) tvirtina valstybės ar savivaldybių įsteigtų bibliotekų teikiamų mokamų paslaugų sąrašą ir nustato, kad tame sąraše nesančias paslaugas šios bibliotekos teikia nemokamai;
 
@@ -119,7 +126,9 @@ Straipsnio dalies pakeitimai:
 
 6. Specialiosios ir kitos bibliotekos atitinkamai finansuojamos iš savininko, dalininko, savininko teises ir pareigas arba valstybės ar savivaldybės, kaip viešosios įstaigos dalininkės (savininkės), turtines ir neturtines teises įgyvendinančių institucijų lėšų.
 
-7. Valstybinės bibliotekų plėtojimo ir mokslinių tyrimų programos finansuojamos iš valstybės biudžeto ir savivaldybių biudžetų bei paramos teikėjų lėšų.
+7. Valstybės ar savivaldybių įsteigtų bibliotekų veiklos prioritetus įgyvendinantys veiksmų planai ir mokslinių tyrimų programos finansuojami iš valstybės biudžeto ir savivaldybių biudžetų bei paramos teikėjų lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3108](../../pakeitimai/2020/XIII-3108.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15318
 
 8. Bibliotekų lėšų šaltiniai gali būti teikiamos mokamos paslaugos ir kitos teisėtais būdais įgytos lėšos.
 
@@ -263,7 +272,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XII-752](../../pakeitimai/2013/XII-752.md), 2013-12-23, Žin., 2013, Nr. 141-7113 (2013-12-31); paskelbta TAR 2013-12-31, i. k. 2013-00289
 
-2. Apskrities viešoji biblioteka yra nustatytoje teritorijoje veikiančių bibliotekų veiklos tyrimo, koordinavimo, metodinės pagalbos, bibliotekininkų kvalifikacijos kėlimo, tarpbibliotekinio skolinimo paslaugų, bibliografijos, kraštotyros ir informacijos centras, kuris užtikrina valstybinių bibliotekininkystės plėtros programų vykdymą, aptarnauja vartotojus, suteikia galimybių tenkinti kultūros, savišvietos ir švietimo  poreikius, ugdyti etnografinių regionų tradicijas, didinti kultūros ir meno paslaugų sklaidą.
+2. Apskrities viešoji biblioteka yra nustatytoje teritorijoje veikiančių bibliotekų veiklos tyrimo, koordinavimo, metodinės pagalbos, bibliotekininkų kvalifikacijos kėlimo, tarpbibliotekinio skolinimo paslaugų, bibliografijos, kraštotyros ir informacijos centras, kuris užtikrina valstybės ar savivaldybių įsteigtų bibliotekų veiklos prioritetus įgyvendinančių veiksmų planų vykdymą, aptarnauja vartotojus, suteikia galimybių tenkinti kultūros, savišvietos ir švietimo poreikius, ugdyti etnografinių regionų tradicijas, didinti kultūros ir meno paslaugų sklaidą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3108](../../pakeitimai/2020/XIII-3108.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15318
 
 3. Įstatymų ir kitų teisės aktų nustatyta tvarka gali būti pripažinta, kad apskrities viešoji biblioteka atlieka mokslinius tyrimus ir eksperimentinę (socialinę, kultūrinę) plėtrą.
 Papildyta straipsnio dalimi:
@@ -418,7 +429,7 @@ Lietuvos bibliotekų fondas yra komplektuojamas iš Vyriausybės nustatyta tvark
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -461,3 +472,8 @@ Lietuvos Respublikos bibliotekų įstatymo Nr. I-920 5 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2320](../../pakeitimai/2019/XIII-2320.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12115
 Lietuvos Respublikos bibliotekų įstatymo Nr. I-920 4 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3108](../../pakeitimai/2020/XIII-3108.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15318
+Lietuvos Respublikos bibliotekų įstatymo Nr. I-920 4, 6 ir 9 straipsnių pakeitimo įstatymas
