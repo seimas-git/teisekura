@@ -709,15 +709,24 @@ VALSTYBĖS TARNAUTOJŲ SKATINIMAS IR ATSAKOMYBĖ
 
 32 straipsnis. Valstybės tarnautojų atsakomybė
 
-1. Valstybės tarnautojai už tarnybinius nusižengimus traukiami tarnybinėn atsakomybėn. Už valstybės ir savivaldybės institucijai ir įstaigai padarytą materialinę žalą valstybės tarnautojai traukiami materialinėn atsakomybėn.
+1. Valstybės tarnautojai už tarnybinius nusižengimus, išskyrus mažareikšmius tarnybinius nusižengimus, traukiami tarnybinėn atsakomybėn. Tarnybiniu nusižengimu laikomas valstybės tarnautojo pareigų neatlikimas ar netinkamas atlikimas dėl valstybės tarnautojo kaltės.
 
-2. Ginčai dėl valstybės tarnautojų tarnybinės ir materialinės atsakomybės nagrinėjami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+2. Mažareikšmiu tarnybiniu nusižengimu laikomas tarnybinis nusižengimas, kurio tyrimą atlikus nustatyta, kad jis yra formalaus pobūdžio, nesukėlęs neigiamų pasekmių, o tarnybinės nuobaudos paskyrimas būtų neproporcingas tarnybinio nusižengimo sunkumui.
+
+3. Už valstybės ir savivaldybių institucijoms ir įstaigoms padarytą materialinę žalą valstybės tarnautojai traukiami materialinėn atsakomybėn.
+
+4. Ginčai dėl valstybės tarnautojų tarnybinės ir materialinės atsakomybės nagrinėjami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 
 33 straipsnis. Tarnybinės nuobaudos
 
 1. Už tarnybinius nusižengimus skiriamos šio įstatymo nustatytos tarnybinės nuobaudos.
 
-2. Tarnybinė nuobauda skiriama atsižvelgiant į kaltę, tarnybinio nusižengimo padarymo priežastis, aplinkybes ir padarinius, į valstybės tarnautojo veiklą iki tarnybinio nusižengimo padarymo, tarnybinę atsakomybę lengvinančias ir sunkinančias aplinkybes, į Korupcijos prevencijos įstatymo ar į Kriminalinės žvalgybos įstatymo nustatytais atvejais ir tvarka pateiktą informaciją. Pagal Korupcijos prevencijos įstatymą gauta informacija gali būti panaudota skiriant valstybės tarnautojui tarnybinę nuobaudą tik tuo atveju, kai ši informacija yra išslaptinama teisės aktų nustatyta tvarka.
+2. Tarnybinė nuobauda skiriama atsižvelgiant į kaltę, tarnybinio nusižengimo padarymo priežastis, aplinkybes ir pasekmes, į valstybės tarnautojo veiklą iki tarnybinio nusižengimo padarymo, tarnybinę atsakomybę lengvinančias ir sunkinančias aplinkybes.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 
 3. Už tarnybinius nusižengimus valstybės tarnautojui gali būti skiriama viena iš šių tarnybinių nuobaudų:
 
@@ -752,6 +761,27 @@ VALSTYBĖS TARNAUTOJŲ SKATINIMAS IR ATSAKOMYBĖ
 9) valstybės ar savivaldybės lėšų ir turto apskaitos pažeidimas, turėjęs reikšmingos įtakos valstybės ar savivaldybės institucijos ar įstaigos finansinių ir biudžeto vykdymo ataskaitų rinkinių, konsoliduotųjų ataskaitų rinkinių ir (ar) kitų ataskaitų duomenų teisingumui, ar reikšmingas valstybės ar savivaldybės lėšų ir turto valdymo, naudojimo ir disponavimo jais teisėtumo pažeidimas, nustatytas valstybės kontrolieriaus ar jo pavaduotojo arba savivaldybės kontrolieriaus sprendimu;
 
 10) įsiteisėjusių teismo sprendimų, susijusių su valstybės tarnautojo pareigomis ir jų atlikimu, nevykdymas.
+
+331 straipsnis. Asmenų, dėl kurių pradėtas tarnybinio nusižengimo tyrimas, teisės
+
+Valstybės tarnautojas ar valstybės tarnautojo pareigas ėjęs asmuo, dėl kurio pradėtas tarnybinio nusižengimo tyrimas, turi teisę:
+
+1) būti raštu informuotas apie pradėtą tarnybinio nusižengimo tyrimą ir jo prašymu susipažinti su valstybės ar savivaldybės institucijos ar įstaigos turimais neįslaptintais duomenimis apie jo galimai padarytą tarnybinį nusižengimą arba gauti šiuos duomenis;
+
+2) teikti paaiškinimus, įrodymus, prašymus ar kitą informaciją dėl jo galimai padaryto tarnybinio nusižengimo;
+
+3) dalyvauti tikrinant vietoje su jo galimai padarytu tarnybiniu nusižengimu susijusius faktinius duomenis;
+
+4) pareikšti motyvuotą nušalinimą tarnybinį nusižengimą tirti įgaliotiems asmenims dėl jų galimo šališkumo, apskųsti šių asmenų veikimą ar neveikimą;
+
+5) baigus tarnybinio nusižengimo tyrimą, gauti priimtą sprendimą, jo prašymu susipažinti su neįslaptinta tarnybinio nusižengimo tyrimo medžiaga arba gauti jos kopiją;
+
+6) turėti atstovą. Atstovas turi tokias pačias teises kaip ir asmuo, kuriam jis atstovauja;
+
+7) skųsti sprendimus dėl tarnybinės nuobaudos skyrimo ar valstybės tarnautojo pareigas ėjusio asmens pripažinimo padariusiu tarnybinį nusižengimą ir tarnybinės nuobaudos, kuri turėtų būti jam skirta, nustatymo.
+
+Papildyta straipsniu:
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 
 34 straipsnis. Tarnybinių nuobaudų skyrimas
 
@@ -940,7 +970,9 @@ Straipsnio dalies pakeitimai:
 
 4. Šio straipsnio 2 dalyje nustatyta išeitinė išmoka pradedama mokėti praėjus mėnesiui nuo valstybės tarnautojo atleidimo dienos ir mokama kas mėnesį lygiomis dalimis. Jos mokėjimas nutraukiamas, jeigu asmuo pradeda eiti valstybės tarnautojo pareigas ar priimamas į darbą valstybės ar savivaldybės įstaigoje, išlaikomoje iš valstybės ar savivaldybės biudžeto, Valstybinio socialinio draudimo fondo biudžeto ar iš kitų valstybės įsteigtų fondų lėšų, valstybės ar savivaldybės įmonėje, viešojoje įstaigoje, kurių savininkė yra valstybė arba savivaldybė, ar Lietuvos banke. Jeigu asmuo pradeda eiti valstybės tarnautojo pareigas ne pirmą mėnesio dieną, išeitinė išmoka mokama tik už to mėnesio dienas iki priėmimo į valstybės tarnautojo pareigas ar priėmimo į darbą valstybės ar savivaldybės įstaigoje, išlaikomoje iš valstybės ar savivaldybės biudžeto, Valstybinio socialinio draudimo fondo biudžeto ar iš kitų valstybės įsteigtų fondų lėšų, valstybės ar savivaldybės įmonėje, viešojoje įstaigoje, kurių savininkė yra valstybė arba savivaldybė, ar Lietuvos banke dienos. Asmeniui mirus, išeitinės išmokos dalis, priklausanti asmeniui už tą mėnesį, kurį jis mirė, neišmokėta iki asmens mirties dienos, išmokama įpėdiniui, pateikusiam paveldėjimo dokumentus.
 
-5. Šio įstatymo 51 straipsnio 1 dalyje nurodytais pagrindais atleidžiamam, perkeliamam laimėjus konkursą į kitas valstybės tarnautojo pareigas į kitą valstybės ar savivaldybės instituciją ar įstaigą valstybės tarnautojui jo atleidimo (perkėlimo) iš pareigų dieną išmokamos visos jam priklausančios pinigų sumos, išskyrus šio straipsnio 1 dalyje nurodytą išeitinę išmoką, mokamą politinio (asmeninio) pasitikėjimo valstybės tarnautojams, ir šio straipsnio 2 dalyje nurodytą išeitinę išmoką.
+5. Šio įstatymo 51 straipsnio 1 dalyje nurodytais pagrindais atleidžiamam, pagal šio įstatymo 21 straipsnio 2 dalį, 22 straipsnio 3 dalį, 26 straipsnio 1 dalį perkeliamam į kitą valstybės ar savivaldybės instituciją ar įstaigą valstybės tarnautojui jo atleidimo (perkėlimo) iš pareigų dieną išmokamos visos jam priklausančios pinigų sumos, išskyrus šio straipsnio 1 dalyje nurodytą išeitinę išmoką, mokamą politinio (asmeninio) pasitikėjimo valstybės tarnautojams, ir šio straipsnio 2 dalyje nurodytą išeitinę išmoką.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 
 6. Šio įstatymo 51 straipsnio 1 dalies 18 punkte nurodytu pagrindu atleidžiamam iš pareigų įstaigos vadovui (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo pagrindu) ir karjeros valstybės tarnautojui gali būti mokama kompensacija, kuri yra ne didesnė negu šio straipsnio 2 dalyje nurodyta išeitinė išmoka ir kuri išmokama tokiam valstybės tarnautojui jo atleidimo iš pareigų dieną.
 
@@ -1099,7 +1131,13 @@ VALSTYBĖS TARNYBOS VALDYMAS
 
 5) valstybės ir savivaldybių institucijų ir įstaigų darbuotojus, gaunančius darbo užmokestį iš valstybės, savivaldybių biudžetų ir valstybės pinigų fondų, ir jų darbo užmokestį;
 
-6) Vyriausybės narius ir valstybės pareigūnus tiek, kiek reikalinga jų tarnybiniams pažymėjimams ar kitokioms elektroniniu parašu pasirašyti skirtoms priemonėms pagaminti.
+6) valstybės politikus, valstybės pareigūnus ir profesinės karo tarnybos karius tiek, kiek reikalinga jų tarnybiniams pažymėjimams ar kitokioms elektroniniu parašu pasirašyti skirtoms priemonėms pagaminti arba jiems pavaldžių valstybės tarnautojų tarnybinės veiklos vertinimui atlikti ir pareigybėms aprašyti ir vertinti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
+
+7) biudžetinių įstaigų struktūrą, laisvas ir užimtas pareigybes ir darbuotojus tiek, kiek reikia biudžetinių įstaigų personalo administravimo ir buhalterinės apskaitos tvarkymo funkcijoms centralizuotai atlikti Vyriausybės nustatyta tvarka.
+Papildyta straipsnio punktu:
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 
 2. Šio straipsnio 1 dalyje nurodyto valstybės registro valdytoja yra Vidaus reikalų ministerija.
 
@@ -1109,7 +1147,10 @@ VALSTYBĖS TARNYBOS VALDYMAS
 
 54 straipsnis. Valstybės tarnybos valdymo informacinė sistema
 
-Valstybės tarnybos valdymo informacinė sistema skirta valstybės tarnybos, valstybės ir savivaldybių institucijų ir įstaigų personalo valdymo sprendimams priimti, kitoms šiame įstatyme ir su juo susijusiuose teisės aktuose nurodytoms funkcijoms įgyvendinti.
+Valstybės tarnybos valdymo informacinė sistema skirta valstybės tarnybos, valstybės ir savivaldybių institucijų ir įstaigų, biudžetinių įstaigų, kurių personalo administravimo ir buhalterinės apskaitos tvarkymo funkcijos centralizuotai atliekamos Vyriausybės nustatyta tvarka, personalo valdymo ir (ar) administravimo sprendimams priimti, kitoms šiame įstatyme ir su juo susijusiuose teisės aktuose nurodytoms funkcijoms įgyvendinti.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 
 55 straipsnis. Valstybės tarnautojo pažymėjimas
 
@@ -1266,7 +1307,7 @@ VALSTYBĖS IR SAVIVALDYBIŲ INSTITUCIJŲ IR ĮSTAIGŲ SKIRSTYMO Į GRUPES KRITER
  padėjimas vykdyti Seimo funkcijas   arba   padėjimas vykdyti Respublikos Prezidento funkcijas   arba   padėjimas vykdyti Vyriausybės ir Ministro Pirmininko funkcijas   arba   teismų savivaldos institucijų aptarnavimas
  valstybinio audito funkcijų vykdymas   arba   dalyvavimas formuojant valstybės politiką nacionalinio saugumo srityje ir jos įgyvendinimas
  –
- valstybės politikos formavimas ir įgyvendinimas keliose valdymo srityse   arba   dalyvavimas formuojant valstybės politiką valstybinio socialinio draudimo srityje ir jos įgyvendinimas
+ valstybės politikos formavimas ir įgyvendinimas keliose valdymo srityse
  –
  100
 
@@ -1274,7 +1315,7 @@ VALSTYBĖS IR SAVIVALDYBIŲ INSTITUCIJŲ IR ĮSTAIGŲ SKIRSTYMO Į GRUPES KRITER
  –
  skundų nagrinėjimas dėl pareigūnų ir kitų asmenų veiksmų ar neveikimo, dėl kurių gali būti pažeistos asmens teisės, laisvės ar teisėti interesai   arba   dalyvavimas formuojant daugiau kaip vienos valdymo srities valstybės politiką ir jos įgyvendinimas
  –
- dalyvavimas formuojant daugiau kaip vienos valdymo srities valstybės politiką ir jos įgyvendinimas    arba      valstybės politikos formavimas ir įgyvendinimas vienoje valdymo srityje    arba   valstybės politikos valstybinio socialinio draudimo srityje įgyvendinimas   arba    Europos Sąjungos struktūrinių ir investicinių fondų administravimo ir kontrolės funkcijų vykdymas
+ dalyvavimas formuojant daugiau kaip vienos valdymo srities valstybės politiką ir jos įgyvendinimas    arba      valstybės politikos formavimas ir įgyvendinimas vienoje valdymo srityje    arba    Europos Sąjungos struktūrinių ir investicinių fondų administravimo ir kontrolės funkcijų vykdymas
  –
  80
 
@@ -1346,7 +1387,7 @@ VALSTYBĖS IR SAVIVALDYBIŲ INSTITUCIJŲ IR ĮSTAIGŲ SKIRSTYMO Į GRUPES KRITER
  20
 
  3.
- Valstybės ar savivaldybių institucijos ar įstaigos dydis, santykis su pavaldžiais ir nepavaldžiais subjektais:
+ Valstybės ar savivaldybių institucijos ar įstaigos santykis su pavaldžiais ir nepavaldžiais subjektais:
 
  3.1.
  –
@@ -1360,7 +1401,7 @@ VALSTYBĖS IR SAVIVALDYBIŲ INSTITUCIJŲ IR ĮSTAIGŲ SKIRSTYMO Į GRUPES KRITER
  –
  –
  –
- vertikalusis vadovavimas, kai valstybės institucija ar įstaiga vadovauja 2 pakopų pavaldžių subjektų sistemai   arba   įstaiga, kurioje dirba daugiau kaip 1 000 valstybės tarnautojų
+ vertikalusis vadovavimas, kai valstybės institucija ar įstaiga vadovauja 2 pakopų pavaldžių subjektų sistemai
  –
  80
 
@@ -1427,6 +1468,7 @@ Pastaba. Gyventojų skaičius savivaldybės teritorijoje nustatomas pagal kalend
 
 Priedo pakeitimai:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
 
 Pakeitimai:
 
@@ -2161,3 +2203,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 49 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2927](../../pakeitimai/2020/XIII-2679.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10936
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5 straipsnio pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3136](../../pakeitimai/2020/XIII-3136.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15128
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 3, 9, 16, 18, 19, 32, 33, 34, 48, 53, 54 straipsnių, 2 priedo pakeitimo ir Įstatymo papildymo 33-1 straipsniu įstatymas
