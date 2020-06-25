@@ -30,7 +30,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
-3. Energetikos reguliavimo institucijų bendradarbiavimo agentūra – agentūra, įkurta 2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 713/2009, įsteigiančiu Energetikos reguliavimo institucijų bendradarbiavimo agentūrą (OL 2009 L 211, p. 1).
+3. Europos Sąjungos energetikos reguliavimo institucijų bendradarbiavimo agentūra – agentūra, kurios veiklą reglamentuoja 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/942, kuriuo įsteigiama Europos Sąjungos energetikos reguliavimo institucijų bendradarbiavimo agentūra (toliau – Agentūra).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 4. Gamtinės dujos – iš žemės gelmių išgaunamų angliavandenilių mišinys, kuris normaliomis sąlygomis yra dujinės būsenos, taip pat SGD, biodujos, dujos, pagamintos iš biomasės, ir kitos nustatytus reikalavimus atitinkančios dujos, kurios gali būti tiekiamos į gamtinių dujų sistemą arba ja transportuojamos.
 
@@ -142,9 +144,13 @@ Straipsnio dalies pakeitimai:
 
 43. Įsipareigojimo mokėti už nepaimtą gamtinių dujų kiekį sutartis – gamtinių dujų tiekimo sutartis, kurios viena pagrindinių sąlygų yra įsipareigojimas mokėti už numatytas pirkti, bet nepaimtas gamtines dujas. Įsipareigojimo mokėti už nepaimtą gamtinių dujų kiekį sutartis dar vadinama sutartimi „imk arba mokėk“.
 
-44. Jungiamasis gamtinių dujų vamzdynas (toliau – jungiamasis vamzdynas) – valstybių narių sienas kertantis ar tarp valstybių narių nutiestas gamtinių dujų perdavimo vamzdynas, kurio paskirtis – sujungti tų valstybių narių nacionalines gamtinių dujų perdavimo sistemas.
+44. Jungiamasis gamtinių dujų vamzdynas (toliau – jungiamasis vamzdynas) – valstybių narių sienas kertantis ar tarp valstybių narių nutiestas gamtinių dujų perdavimo vamzdynas, kurio paskirtis – sujungti tų valstybių narių nacionalines gamtinių dujų perdavimo sistemas, arba gamtinių dujų perdavimo vamzdynas tarp valstybės narės ir trečiosios šalies iki šios valstybės narės teritorijos arba jos teritorinės jūros.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
-45. Jungtinė gamtinių dujų sistema (toliau – jungtinė sistema) – keletas viena su kita sujungtų gamtinių dujų sistemų, neįskaitant vartotojų sistemų.
+45. Jungtinė gamtinių dujų sistema (toliau – jungtinė sistema) – keletas viena su kita sujungtų gamtinių dujų sistemų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 46. Magistralinio dujotiekio vietovės klasė (toliau – vietovės klasė) – saugos kriterijus, kuriuo apibūdinamas magistralinio dujotiekio vamzdynas ir išilgai šio vamzdyno besitęsianti teritorija, esanti po 200 metrų į abi puses nuo jo ašies, ir pagal kurį nustatomi šioje teritorijoje taikomi užstatymo normatyvai (didžiausias leistinas pastatų ir jų aukštų skaičius, mažiausi leistini atstumai nuo magistralinio dujotiekio iki statinių ir kitų objektų, žemės ir vandens paviršiaus).
 
@@ -342,11 +348,15 @@ Straipsnio pakeitimai:
 
 2. Taryba, įgyvendindama jai pavestas funkcijas, turi pareigą:
 
-1) vadovaudamasi skaidrumo kriterijais, poreikiu didinti energijos vartojimo efektyvumą, tiekimo saugumą, integruoti rinką, nustatyti ar patvirtinti perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainų ir (ar) pajamų viršutines ribas, jų skaičiavimo metodikas ir nustatyti ar patvirtinti konkrečias sistemos balansavimo, buitinių vartotojų prijungimo prie tinklo ir SGD perkrovos paslaugų kainas;
+1) vadovaudamasi skaidrumo kriterijais, poreikiu didinti energijos vartojimo efektyvumą, tiekimo saugumą, integruoti rinką, nustatyti ar patvirtinti perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainų ir (ar) pajamų viršutines ribas, jų skaičiavimo metodikas ir nustatyti ar patvirtinti konkrečias buitinių vartotojų prijungimo prie tinklo ir SGD perkrovos paslaugų kainas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 2) nustatyti prekybos gamtinėmis dujomis priežiūros tvarką;
 
-3) tarpvalstybiniais klausimais bendradarbiauti su atitinkamų valstybių narių reguliavimo institucijomis ir Energetikos reguliavimo institucijų bendradarbiavimo agentūra (toliau – Agentūra);
+3) tarpvalstybiniais klausimais bendradarbiauti su atitinkamų valstybių narių reguliavimo institucijomis ir Agentūra;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 4) laikytis visų teisiškai privalomų Europos Komisijos ir Agentūros sprendimų;
 
@@ -407,7 +417,9 @@ GAMTINIŲ DUJŲ SEKTORIAUS TAISYKLĖS
 
 1. Gamtinių dujų sektoriuje nustatydama viršutines paslaugų kainų ir (ar) pajamų ribas, Taryba reguliuoja perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainas.
 
-2. Gamtinių dujų sektoriuje nustatydama konkrečias paslaugų kainas, Taryba reguliuoja gamtinių dujų sistemos balansavimo, buitinių vartotojų prijungimo prie gamtinių dujų sistemos, SGD perkrovos paslaugų kainas ir tiekimo saugumo papildomos dedamosios prie gamtinių dujų perdavimo kainos dydį (toliau – papildoma dedamoji).
+2. Gamtinių dujų sektoriuje nustatydama konkrečias paslaugų kainas, Taryba reguliuoja buitinių vartotojų prijungimo prie gamtinių dujų sistemos, SGD perkrovos paslaugų kainas ir tiekimo saugumo papildomos dedamosios prie gamtinių dujų perdavimo kainos dydį (toliau – papildoma dedamoji).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 3. Taryba rengia ir tvirtina šio straipsnio 1 ir 2 dalyse nurodytų paslaugų kainų nustatymo metodikas.
 
@@ -417,7 +429,12 @@ GAMTINIŲ DUJŲ SEKTORIAUS TAISYKLĖS
 
 2) nustato reikalavimus sąnaudų apskaitos sistemoms, metodams ir (arba) modeliams, skirtiems konkrečioms paslaugų rūšims teikti. Tokią apskaitos sistemą, metodą ir (arba) modelį Taryba privalo paskelbti viešai savo interneto svetainėje;
 
-3) nustato sąnaudų padengimo mechanizmą, kuris turi skatinti efektyvumą ir, kiek įmanoma, padidinti ilgalaikę naudą vartotojams. Tuo tikslu Taryba turi atsižvelgti į kainų rodiklius, taikomus palyginamose rinkose.
+3) nustato sąnaudų padengimo mechanizmą, kuris turi skatinti efektyvumą ir, kiek įmanoma, padidinti ilgalaikę naudą vartotojams. Tuo tikslu Taryba turi atsižvelgti į kainų rodiklius, taikomus palyginamose rinkose;
+
+4) užtikrina, kad perdavimo ir skirstymo sistemos operatoriams būtų suteiktos tinkamos paskatos trumpalaikiu ir ilgalaikiu laikotarpiu didinti energijos vartojimo efektyvumą, skatinti rinkos integraciją ir tiekimo saugumą bei remti susijusius mokslinius tyrimus. Siekdama didinti gamtinių dujų vartojimo efektyvumą, nustatydama viršutines perdavimo ir skirstymo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba įvertina perdavimo sistemos ir skirstomųjų tinklų operatorių veiklos sąnaudų sumažėjimą dėl efektyvumo priemonių diegimo, įskaitant sutaupymą dėl gamtinių dujų perdavimo ar skirstymo paslaugų teikimo ar investicijų į tinklus sąnaudų sumažėjimo bei optimalaus tinklo eksploatavimo.
+TAR pastaba. 4 dalies papildymas 4 punktu įsigalioja 2020-10-01.
+Papildyta straipsnio punktu:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 5. Nustatant šio straipsnio 1 ir 2 dalyse nurodytas reguliuojamas viršutines paslaugų kainų ir (ar) pajamų ribas ar konkrečias paslaugų kainas, turi būti numatytos būtinos investicijos, užtikrinančios efektyvią gamtinių dujų įmonės veiklą.
 
@@ -1386,9 +1403,10 @@ GAMTINIŲ DUJŲ SEKTORIAUS PATIKIMUMAS
 
 45 straipsnis. Atsakomybė už gamtinių dujų tiekimo saugumo užtikrinimą
 
-1. Už gamtinių dujų tiekimo saugumo užtikrinimą pagal savo kompetenciją bendrai atsako gamtinių dujų įmonės, nebuitiniai vartotojai, Vyriausybė, Energetikos ministerija, Taryba, atlikdami užduotis, susijusias su gamtinių dujų tiekimo saugumą užtikrinančių priemonių įgyvendinimu.
+1. Už gamtinių dujų tiekimo saugumo užtikrinimą pagal savo kompetenciją kartu atsako Vyriausybė, Energetikos ministerija, Taryba, viešoji įstaiga Lietuvos energetikos agentūra (toliau – Lietuvos energetikos agentūra), gamtinių dujų įmonės ir nebuitiniai vartotojai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 2. Vyriausybė nustato konkrečias saugumą užtikrinančias priemones, kurių įgyvendinimas Tarybai, gamtinių dujų įmonėms ir vartotojams yra privalomas. Priemonės turi apimti minimalius dujų tiekimo patikimumo reikalavimus, pažeidžiamų vartotojų ir solidariai saugomų pažeidžiamų vartotojų apibrėžimus, dujų tiekimo prioritetus dujų tiekimo sutrikimo atveju, dujų tiekimo kontrolės ir finansavimo tvarką, jos turi būti nediskriminuojančios, aiškios ir paskelbtos teisės aktų nustatyta tvarka. Su gamtinių dujų tiekimo saugumą užtikrinančių priemonių įgyvendinimu susijusių dalyvių funkcijas ir atsakomybę Vyriausybė nustato taip, kad visų pirma veiksmų turėtų imtis gamtinių dujų įmonės ir nebuitiniai dujų vartotojai, o po to – valstybės ir Europos Sąjungos institucijos.
 Straipsnio dalies pakeitimai:
@@ -1401,13 +1419,19 @@ Straipsnio dalies pakeitimai:
 
 1) gamtinių dujų tiekimo sutrikimų rizikos vertinimo atlikimą;
 
-2) nacionalinio lygmens prevencinio ir ekstremaliųjų situacijų valdymo planų rengimą;
+2) prevencinio ir ekstremaliųjų situacijų valdymo planų rengimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
-3) regioninio lygmens gamtinių dujų tiekimo sutrikimų rizikos vertinimo atlikimą;
+3) Neteko galios nuo 2020-07-04
+Straipsnio punkto naikinimas:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
-4) regioninio lygmens prevencinio ir ekstremaliųjų situacijų valdymo planų rengimą;
+4) Neteko galios nuo 2020-07-04
+Straipsnio punkto naikinimas:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
@@ -1432,7 +1456,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
 
-6. Siekdami gamtinių dujų tiekimo saugumo užtikrinimo, šio straipsnio 1 dalyje nurodyti dalyviai tarpusavyje bendradarbiauja rengiant gamtinių dujų tiekimo sutrikimų rizikos vertinimą, rengiant nacionalinio ir regioninio lygmens prevencinių ir ekstremaliųjų situacijų valdymo planus, įgyvendinant infrastruktūros ir tiekimo standartus ir fizinį pajėgumą transportuoti gamtines dujas tarpvalstybinėmis jungtimis abiem (priešpriešinėmis) kryptimis.
+6. Siekdami gamtinių dujų tiekimo saugumo užtikrinimo, šio straipsnio 1 dalyje nurodyti dalyviai tarpusavyje bendradarbiauja rengiant gamtinių dujų tiekimo sutrikimų rizikos vertinimą, rengiant prevencinį ir ekstremaliųjų situacijų valdymo planus, įgyvendinant infrastruktūros ir tiekimo standartus ir fizinį pajėgumą transportuoti gamtines dujas tarpvalstybinėmis jungtimis abiem (priešpriešinėmis) kryptimis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 46 straipsnis. Gamtinių dujų tiekimo saugumą užtikrinančios priemonės
 
@@ -1450,11 +1476,14 @@ Straipsnio dalies pakeitimai:
 
 5. Buitinių vartotojų nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidos įtraukiamos apskaičiuojant gamtinių dujų tiekimo kainą kaip atskira tiekimo kainos dalis. Nebuitiniai vartotojai pagal sutartis nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidas padengia savo lėšomis.
 
-6. Energetikos ministerija teikia informaciją apie gamtinių dujų saugumo užtikrinimo priemones Europos Komisijai ir kitoms Europos Sąjungos valstybėms narėms bei kiekvienais metais ne vėliau kaip iki liepos 31 dienos parengia ir paskelbia apibendrintą gamtinių dujų tiekimo saugumo stebėsenos ataskaitą ir pateikia ją Europos Komisijai.
+6. Lietuvos energetikos agentūra, vadovaudamasi Reglamento (ES) 2017/1938 nuostatomis, atlieka gamtinių dujų tiekimo sutrikimų rizikos vertinimą, rengia ir teikia tvirtinti Energetikos ministerijai prevencinį ir ekstremaliųjų situacijų valdymo planus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
-7. Energetikos ministerija rengia ir viešai ministerijos interneto svetainėje paskelbia prevencinius ir ekstremaliųjų situacijų valdymo planus ir užtikrina nuolatinę jų įgyvendinimo stebėseną. Apie parengtus prevencinius ir ekstremaliųjų situacijų valdymo planus ir jų atnaujinimus Energetikos ministerija nedelsdama praneša Europos Komisijai. Vyriausybei paskelbus ekstremaliąją situaciją gamtinių dujų sektoriuje, gamtinių dujų įmonės, Vyriausybė, Energetikos ministerija, Taryba imasi iš anksto nustatytų veiksmų, apibūdintų ekstremaliųjų situacijų valdymo plane, ir nedelsdamos apie tai pranešama Europos Komisijai ir kitoms valstybėms narėms. Paskelbus ekstremaliąją situaciją gamtinių dujų sektoriuje, Vyriausybė su prašymu kreipiasi į Europos Komisiją ir Europos Komisijai atlikus patikrinimus gali būti paskelbta regioninio lygmens arba Europos Sąjungos lygmens ekstremalioji situacija gamtinių dujų sektoriuje.
+7. Energetikos ministro patvirtintus prevencinį ir ekstremaliųjų situacijų valdymo planus Energetikos ministerija viešai paskelbia ministerijos interneto svetainėje ir užtikrina nuolatinę jų įgyvendinimo stebėseną. Apie patvirtintus prevencinį ir ekstremaliųjų situacijų valdymo planus ir jų atnaujinimus Energetikos ministerija nedelsdama praneša Europos Komisijai. Vyriausybei paskelbus ekstremaliąją situaciją gamtinių dujų sektoriuje, Vyriausybė, Energetikos ministerija, Taryba ir gamtinių dujų įmonės imasi iš anksto nustatytų veiksmų, apibūdintų ekstremaliųjų situacijų valdymo plane, ir nedelsdamos apie tai praneša Europos Komisijai ir kitoms valstybėms narėms. Paskelbus ekstremaliąją situaciją gamtinių dujų sektoriuje, Energetikos ministerija gali kreiptis į Europos Komisiją su prašymu paskelbti regioninio arba Europos Sąjungos lygmens ekstremaliąją situaciją, kuri gali būti paskelbta Europos Komisijai atlikus patikrinimą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
@@ -1526,7 +1555,9 @@ Straipsnio pakeitimai:
 
 3. Taryba ginčus dėl naudojimosi gavybos tinklais sprendžia operatyviai ir vadovaudamasi Energetikos įstatymo ir kitų teisės aktų nustatyta tvarka.
 
-4. Kilus tarptautiniam ginčui, jo sprendimui taikoma valstybės narės, kurios jurisdikcijai priklauso gavybos tinklas, kuriuo atsisakoma leisti naudotis, arba tarptautiniuose susitarimuose numatyta teisė. Jei, kilus tarptautiniam ginčui, ginčijamas gavybos tinklas yra ne tik Lietuvos Respublikos, bet ir kitos valstybės narės teritorijoje, turi būti konsultuojamasi su atitinkama valstybe nare siekiant užtikrinti, kad Europos Sąjungos teisės aktų reikalavimai būtų taikomi nuosekliai.
+4. Kilus tarptautiniam ginčui, jo sprendimui taikoma valstybės narės, kurios jurisdikcijai priklauso gavybos tinklas, kuriuo atsisakoma leisti naudotis, arba tarptautiniuose susitarimuose numatyta teisė. Jei, kilus tarptautiniam ginčui, ginčijamas gavybos tinklas yra ne tik Lietuvos Respublikos, bet ir kitos valstybės narės ir (ar) trečiosios šalies teritorijoje, turi būti konsultuojamasi su atitinkama valstybe nare ir (ar) trečiąja šalimi siekiant užtikrinti, kad Europos Sąjungos teisės aktų reikalavimai būtų taikomi nuosekliai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 Straipsnio pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
@@ -1562,16 +1593,22 @@ Straipsnio pakeitimai:
 
 4) iš būsimų naujos stambios gamtinių dujų sistemos vartotojų turi būti imamas užmokestis už naudojimąsi šia sistema;
 
-5) išimtis neturi kenkti konkurencijai ar veiksmingam gamtinių dujų vidaus rinkos funkcionavimui arba veiksmingam sistemos, su kuria ta infrastruktūra yra sujungta, funkcionavimui.
+5) išimtis neturi kenkti konkurencijai ar veiksmingam gamtinių dujų vidaus rinkos funkcionavimui arba veiksmingam sistemos, su kuria ta infrastruktūra yra sujungta, funkcionavimui, taip pat valstybių narių gamtinių dujų tiekimo saugumui.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
 
-2. Vyriausybė teikia Seimui priimti sprendimą dėl šio straipsnio 1 dalyje nurodytų išimčių taikymo.
+2. Seimui priimti sprendimą dėl šio straipsnio 1 dalyje nurodytų išimčių taikymo teikia Vyriausybė, įvertinusi Tarybos pateiktą išvadą. Taryba, prieš pateikdama išvadą dėl išimčių taikymo Vyriausybei, konsultuojasi su valstybių narių, kurių rinkoms galėtų turėti įtakos nauja infrastruktūra, nacionalinėmis reguliavimo institucijomis ir trečiųjų šalių, kurių teritorijoje prasideda arba baigiasi nauja infrastruktūra, atsakingomis institucijomis, šioms konsultacijoms skiriant pagrįstą ne ilgesnį kaip trijų mėnesių terminą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 3. Išimtį galima suteikti naujos infrastruktūros arba esamos infrastruktūros, kurios pajėgumas smarkiai padidėjo, visiems pajėgumams arba jų daliai.
 
-4. Priimant sprendimą suteikti išimtį, kiekvienu atskiru atveju atsižvelgiama į poreikį nustatyti sąlygas, susijusias su išimties galiojimo laikotarpiu ir nediskriminacine teise naudotis infrastruktūra. Nustatant šias sąlygas, visų pirma atsižvelgiama į planuojamus sukurti papildomus pajėgumus, esamų pajėgumų pakeitimus, projekto įgyvendinimo laikotarpį ir kitas reikšmingas aplinkybes.
+4. Priimant sprendimą suteikti išimtį, įvertinama, ar šio straipsnio 2 dalyje nurodytų konsultacijų metu nebuvo gauta pagrįstų prieštaravimų iš suinteresuotų valstybių narių ir (ar) trečiųjų šalių, taip pat kiekvienu atskiru atveju atsižvelgiama į poreikį nustatyti sąlygas, susijusias su išimties galiojimo laikotarpiu ir nediskriminacine teise naudotis infrastruktūra. Nustatant šias sąlygas, visų pirma atsižvelgiama į planuojamus sukurti papildomus pajėgumus, esamų pajėgumų pakeitimus, projekto įgyvendinimo laikotarpį ir kitas reikšmingas aplinkybes.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 5. Sprendimas suteikti išimtį turi būti tinkamai pagrindžiamas ir paskelbiamas.
 
@@ -1841,16 +1878,19 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB (OL 2009 L 211, p. 94).
+1. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB.
 
-2. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo (OL 2014 L 307, p. 1).
+2. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo.
 
-3. 2017 m. kovo 16 d. Komisijos reglamentas (ES) 2017/460, kuriuo nustatomas suderintos gamtinių dujų perdavimo tarifų struktūros tinklo kodeksas (OL 2017 L 72, p. 29).
+3. 2017 m. kovo 16 d. Komisijos reglamentas (ES) 2017/460, kuriuo nustatomas suderintos gamtinių dujų perdavimo tarifų struktūros tinklo kodeksas.
 
-4. 2017 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1938 dėl dujų tiekimo saugumo užtikrinimo priemonių, kuriuo panaikinamas Reglamentas (ES) Nr. 994/2010 (OL 2017 L 280, p. 1).
+4. 2017 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1938 dėl dujų tiekimo saugumo užtikrinimo priemonių, kuriuo panaikinamas Reglamentas (ES) Nr. 994/2010.
+
+5. 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/692, kuria iš dalies keičiama Direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių.
 
 Priedo pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
 
 Pakeitimai:
 
@@ -1993,3 +2033,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 13 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3019](../../pakeitimai/2020/XIII-3019.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13236
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 31 ir 37-1 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 7, 9, 45, 46, 51, 53 straipsnių ir priedo pakeitimo įstatymas
