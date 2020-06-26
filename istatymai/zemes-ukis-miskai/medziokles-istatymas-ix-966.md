@@ -54,6 +54,10 @@ Straipsnio dalies pakeitimai:
 
 17. Medžioklėtvarka – kompleksas priemonių, projektuojamų medžioklės plotams naudoti bei medžiojamųjų gyvūnų ištekliams saugoti, gausinti bei medžioti.
 
+171. Medžioklėje dalyvaujantis medžiotojas – medžiotojas, įrašytas į aplinkos ministro nustatytos formos medžioklės lapą medžioti ir esantis šiame dokumente nurodytu laiku nurodytame medžioklės plotų vienete.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3200](../../pakeitimai/2020/XIII-3200.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15393
+
 18. Medžiotojas – fizinis asmuo, turintis Lietuvos Respublikoje išduotą medžiotojo bilietą arba užsienio šalyse išduotą analogišką dokumentą, pripažįstamą Lietuvos Respublikoje.
 
 19. Medžiotojų asociacija – Lietuvos Respublikos asociacijų įstatymo nustatyta tvarka įsteigtas ir veikiantis Lietuvos Respublikos piliečių ir (ar) užsieniečių, nuolat gyvenančių Lietuvos Respublikoje, susivienijimas, sudarytas bendriems narių poreikiams ir tikslams, susijusiems su medžiokle, tenkinti ir įgyvendinti.
@@ -61,6 +65,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
 20. Mokslo ir mokymo medžioklės plotai – biologinio profilio mokslo ir mokymo įstaigų naudojami medžioklės plotai, kuriuose vykdomi laukinės gyvūnijos, jos gyvenamosios aplinkos ir medžioklės moksliniai tyrimai, studentų, medžiotojų arba siekiančių jais tapti asmenų mokymas.
+
+201. Neblaivumas – etilo alkoholio vartojusio asmens būsena, kai šio alkoholio koncentracija biologinėse organizmo terpėse (iškvėptame ore, kraujyje, šlapime, seilėse ar kituose organizmo skysčiuose) yra 0,41 promilės ar daugiau.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3200](../../pakeitimai/2020/XIII-3200.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15393
 
 21. Žuvininkystės tvenkiniai – vandens telkiniai, kuriuose pagal Žemės ūkio ministerijos nustatytus kriterijus veisiamos ir auginamos žuvys.
 
@@ -91,6 +99,15 @@ Straipsnio dalies pakeitimai:
 [Nr. XI-327](../../pakeitimai/2009/XI-327.md), 2009-07-07, Žin., 2009, Nr. 85-3584 (2009-07-18), i. k. 1091010ISTA00XI-327
 
 4. Medžioklės plotų naudotojai įgytus laukinių medžiojamųjų gyvūnų išteklius gali sunaudoti savo reikmėms arba realizuoti Medžioklės Lietuvos Respublikoje taisyklių nustatyta tvarka.
+
+41 straipsnis. Blaivumo ir neapsvaigimo dalyvaujant medžioklėje reikalavimai
+
+1. Medžioklėje dalyvaujančiam medžiotojui draudžiama būti neblaiviam ar apsvaigusiam nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų.
+
+2. Medžioklėje dalyvaujantis medžiotojas, jeigu kyla įtarimų dėl jo neblaivumo ar apsvaigimo nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, aplinkos apsaugos valstybinės kontrolės pareigūno reikalavimu privalo leistis Vyriausybės nustatyta tvarka būti patikrinamas dėl neblaivumo ar apsvaigimo nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų.
+
+Papildyta straipsniu:
+[Nr. XIII-3200](../../pakeitimai/2020/XIII-3200.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15393
 
 5 straipsnis. Medžioklės reglamentavimas ir valstybės, savivaldybių institucijų bei medžiotojų asociacijų, vienijančių medžiotojų klubus ir būrelius, kompetencija
 Pakeistas straipsnio pavadinimas:
@@ -701,3 +718,8 @@ Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 14 ir 16 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2637](../../pakeitimai/2019/XIII-2637.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20659
 Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2 ir 10 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3200](../../pakeitimai/2020/XIII-3200.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15393
+Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2, 16 straipsnių pakeitimo ir Įstatymo papildymo 4-1 straipsniu įstatymas
