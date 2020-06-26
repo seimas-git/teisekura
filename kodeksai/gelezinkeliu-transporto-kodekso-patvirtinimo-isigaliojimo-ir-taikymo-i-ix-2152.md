@@ -1214,7 +1214,9 @@ Papildyta straipsniu:
 
 3. Visos akcinės bendrovės „Lietuvos geležinkeliai“ akcijos nuosavybės teise priklauso Lietuvos valstybei.
 
-4. Akcinės bendrovės „Lietuvos geležinkeliai“ įsteigtų bendrovių kolegialių valdymo organų nariais gali būti renkami tik vertikaliosios integracijos įmonių grupės darbuotojai.
+4. Neteko galios nuo 2020-08-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-3193](../pakeitimai/2020/XIII-3193.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15514
 
 Papildyta straipsniu:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
@@ -2327,3 +2329,8 @@ Lietuvos Respublikos geležinkelių transporto kodekso papildymo 33-2 straipsniu
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2176](../pakeitimai/2019/XIII-2176.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09950
 Lietuvos Respublikos geležinkelių transporto kodekso 19 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3193](../pakeitimai/2020/XIII-3193.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15514
+Lietuvos Respublikos geležinkelių transporto kodekso 24-3 straipsnio pakeitimo įstatymas
