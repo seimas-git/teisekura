@@ -90,7 +90,9 @@ Inovacijų srities paskirtis – skatinti šiame įstatyme nurodytus subjektus v
 
 1. Siekiant valstybės socialinės ir technologinės pažangos, moksliniai tyrimai, eksperimentinė plėtra ir inovacinė veikla skatinami ugdant asmenų kūrybingumą ir verslumą, stiprinant mokslines, technologines, praktines ir verslo žinias ir užtikrinant efektyvų jų panaudojimą, siekiant kurti naujas idėjas, jas įgyvendinti ir diegti.
 
-2. Mokslo, technologijų ir inovacijų plėtros kryptis tvirtina Vyriausybė strateginio planavimo dokumentuose.
+2. Mokslo, technologijų ir inovacijų politikos vystymosi kryptis nustato Lietuvos Respublikos Seimas, tvirtindamas Valstybės pažangos strategiją ir priimdamas įstatymus. Mokslo, technologijų ir inovacijų politikos strateginius tikslus ir (arba) pažangos uždavinius nustato Vyriausybė, tvirtindama Nacionalinį pažangos planą. Mokslo, technologijų ir inovacijų politikos pažangos uždavinius įgyvendinančios priemonės suplanuojamos Vyriausybės tvirtinamose nacionalinėse plėtros programose.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3102](../../pakeitimai/2020/XIII-3102.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15308
 
 8 straipsnis. Eksperimentinės plėtros ir inovacinės veiklos principai
 
@@ -182,7 +184,9 @@ Straipsnio dalies pakeitimai:
 
 3) rengia nacionalinių mokslo ir technologijų programų nuostatus ir koordinuoja jų įgyvendinimą;
 
-4) rengia ilgalaikę mokslo, technologijų ir inovacijų plėtros strategiją, kurią Vyriausybės teikimu tvirtina Seimas.
+4) rengia mokslo, technologijų ir inovacijų politikos pažangos uždavinius įgyvendinančias nacionalines plėtros programas, organizuoja, koordinuoja ir kontroliuoja jų įgyvendinimą.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3102](../../pakeitimai/2020/XIII-3102.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15308
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2368](../../pakeitimai/2019/XIII-2368.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12446
@@ -234,7 +238,9 @@ Valstybės technologijų ir inovacijų politiką pagal šiame ir kituose įstaty
 
 10) skatina Lietuvos Respublikos fizinių ir juridinių asmenų integraciją į tarptautinę technologijų ir inovacijų erdvę;
 
-11) administruoja Inovacijų skatinimo fondą šio fondo veiklą reguliuojančių teisės aktų nustatyta tvarka;
+11) atlieka su Inovacijų skatinimo fondu susijusias funkcijas, nustatytas Lietuvos Respublikos inovacijų skatinimo fondo įstatyme ir kituose šio fondo veiklą reglamentuojančiuose teisės aktuose;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3168](../../pakeitimai/2020/XIII-3102.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15501
 
 12) atlieka kitas šiame įstatyme nustatytas, taip pat Vyriausybės arba jos įgaliotos valstybės technologijų ir inovacijų politiką formuojančios ministerijos apibrėžtas funkcijas.
 
@@ -291,7 +297,9 @@ Technologijų plėtros ir inovacijų skatinimo viešųjų paslaugų teikėjai ga
 
 6) interneto svetainėje skelbti informaciją apie teikiamų paslaugų įkainius, teikiamas nuolaidas ir įmonių priėmimo į mokslo ir technologijų parką tvarką.
 
-6. Mokslo ir technologijų parkai gali dalyvauti įgyvendinant valstybės ir savivaldybių institucijų patvirtintas programas.
+6. Mokslo ir technologijų parkai gali dalyvauti įgyvendinant mokslo, technologijų ir inovacijų politikos pažangos uždavinius įgyvendinančiose nacionalinėse plėtros programose nustatytas priemones ir jas įgyvendinančius projektus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3102](../../pakeitimai/2020/XIII-3102.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15308
 
 7. Šio įstatymo 14 straipsnyje nurodyta Vyriausybės įgaliota institucija atlieka mokslo ir technologijų parkų veiklos stebėseną ir vertinimą. Vertinimo rezultatai teikiami valstybės technologijų ir inovacijų politiką formuojančiai ministerijai.
 
@@ -351,9 +359,10 @@ EKPERIMENTINĖS PLĖTROS IR INOVACINĖS VEIKLOS finansavimas IR SKATINIMAS
 
 2. Eksperimentinės plėtros finansavimą mokslo ir studijų institucijose ir eksperimentinės plėtros finansavimą iš šio straipsnio 1 dalies 1 punkte nurodytų lėšų reguliuoja Mokslo ir studijų įstatymas.
 
-3. Nacionalinės mokslo ir technologijų programos – konkursinės programos, kuriomis, sutelkus Lietuvos mokslo, technologijų ir verslo potencialą bei kryptingai naudojant valstybės finansinius išteklius, inicijuojamas valstybės, verslo ir visuomenės poreikius tenkinančių naujų sprendinių kūrimas pasirinktose srityse. Nacionalinių mokslo ir technologijų programų projektus įgyvendina konkurso būdu atrinktos valstybės mokslo ir studijų institucijos ir ūkio subjektai. Kiekvienos nacionalinės mokslo ir technologijų programos nuostatus rengia valstybės technologijų ir inovacijų politiką formuojanti ministerija kartu su Švietimo, mokslo ir sporto ministerija, o tvirtina Vyriausybė. Nacionalinės mokslo ir technologijų programos gali būti finansuojamos iš valstybės technologijų ir inovacijų politiką formuojančios ministerijos, Švietimo, mokslo ir sporto ministerijos, kitų ministerijų, šio įstatymo 14 straipsnyje nurodytos Vyriausybės įgaliotos institucijos, Lietuvos mokslo tarybos valstybės biudžeto asignavimų, Inovacijų skatinimo fondo ir kitų šaltinių. Nacionalines mokslo ir technologijų programas gali įgyvendinti šio įstatymo 14 straipsnyje nurodyta Vyriausybės įgaliota institucija ir Lietuvos mokslo taryba. Konkrečios nacionalinės mokslo ir technologijų programos finansavimo šaltinis arba šaltiniai ir programą įgyvendinanti institucija nurodomi tos programos nuostatuose.
+3. Nacionalinės mokslo ir technologijų programos – konkursinės programos, kuriomis, sutelkus Lietuvos mokslo, technologijų ir verslo potencialą bei kryptingai naudojant valstybės finansinius išteklius, inicijuojamas valstybės, verslo ir visuomenės poreikius tenkinančių naujų sprendinių kūrimas pasirinktose srityse. Nacionalinių mokslo ir technologijų programų projektus įgyvendina konkurso būdu atrinktos valstybės mokslo ir studijų institucijos ir ūkio subjektai. Kiekvienos nacionalinės mokslo ir technologijų programos nuostatus rengia valstybės technologijų ir inovacijų politiką formuojanti ministerija kartu su Švietimo, mokslo ir sporto ministerija, o tvirtina Vyriausybė. Nacionalinės mokslo ir technologijų programos gali būti finansuojamos iš valstybės technologijų ir inovacijų politiką formuojančiai  ministerijai, Švietimo, mokslo ir sporto ministerijai, kitoms ministerijoms, šio įstatymo 14 straipsnyje nurodytai Vyriausybės įgaliotai institucijai, Lietuvos mokslo tarybai skirtų valstybės biudžeto asignavimų ir kitų šaltinių. Nacionalines mokslo ir technologijų programas gali įgyvendinti šio įstatymo 14 straipsnyje nurodyta Vyriausybės įgaliota institucija ir Lietuvos mokslo taryba. Konkrečios nacionalinės mokslo ir technologijų programos finansavimo šaltinis arba šaltiniai ir programą įgyvendinanti institucija nurodomi tos programos nuostatuose.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2368](../../pakeitimai/2019/XIII-2368.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12446
+[Nr. XIII-3168](../../pakeitimai/2020/XIII-3102.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15501
 
 4. Valstybės teikiamus užsakymus inovacinei veiklai vykdo konkurso būdu atrinktos valstybės mokslo ir studijų institucijos ir ūkio subjektai.
 
@@ -404,7 +413,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
 Pakeitimai:
 
