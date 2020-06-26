@@ -552,7 +552,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
 
-3. Administracinių nusižengimų bylas dėl Medžioklės Lietuvos Respublikos teritorijoje taisyklių ir kitų medžioklę reglamentuojančių teisės aktų pažeidimo Administracinių nusižengimų kodekso nustatyta tvarka nagrinėja ir teisę medžioti atima valstybiniai aplinkos apsaugos inspektoriai, valstybiniai miškų pareigūnai ir valstybiniai saugomų teritorijų pareigūnai.
+3. Administracinių nusižengimų bylas dėl Medžioklės Lietuvos Respublikos teritorijoje taisyklių ir kitų medžioklę reglamentuojančių teisės aktų pažeidimo Administracinių nusižengimų kodekso nustatyta tvarka nagrinėja ir teisę medžioti atima aplinkos apsaugos valstybinės kontrolės pareigūnai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3200](../../pakeitimai/2020/XIII-3200.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15393
 
 4. Aplinkos apsaugos departamento teisės medžioti suteikimo ir panaikinimo komisijos informaciją apie priimtus sprendimus panaikinti asmenims suteiktą teisę medžioti ir kitos institucijos informaciją apie medžiotojams skirtas nuobaudas privalo pateikti Aplinkos ministerijai ir medžiotojų asociacijoms, kurių nariai yra šie asmenys.
 Straipsnio dalies pakeitimai:
@@ -669,7 +671,7 @@ Lietuvos Respublikos Vyriausybė, atsižvelgdama į šio Įstatymo ir kai kurių
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
