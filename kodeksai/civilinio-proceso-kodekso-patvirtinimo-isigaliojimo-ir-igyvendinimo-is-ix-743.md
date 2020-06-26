@@ -167,7 +167,9 @@ Civilinio proceso tikslai – ginti asmenų, kurių materialinės subjektinės t
 
 4. Nagrinėdamas konkrečią bylą nustatęs, kad norminis teisės aktas ar jo dalis, kurio atitikties Konstitucijai ar įstatymams kontrolė nepriklauso Konstitucinio Teismo kompetencijai, gali prieštarauti įstatymui ar Vyriausybės norminiam teisės aktui, teismas, priimdamas sprendimą, neturi tokiu teisės aktu vadovautis. Šiuo atveju bendrosios kompetencijos teismas sustabdo bylos nagrinėjimą ir nutartimi kreipiasi į administracinį teismą prašydamas patikrinti, ar atitinkamas norminis teisės aktas ar jo dalis atitinka įstatymą ar Vyriausybės norminį teisės aktą. Gavęs įsiteisėjusį administracinio teismo sprendimą, teismas atnaujina bylos nagrinėjimą. Teismas taip pat nutartimi sustabdo bylos nagrinėjimą, kai administracinis teismas yra priėmęs nagrinėti kito teismo nutartyje suformuluotą paklausimą tuo pačiu teisės klausimu ir teismas neturi kitų teisinių argumentų dėl norminio teisės akto ar jo dalies atitikties įstatymui ar Vyriausybės norminiam teisės aktui. Šiuo atveju teismas bylos į administracinį teismą nesiunčia. Įsiteisėjus administracinio teismo sprendimui, teismas atnaujina bylos nagrinėjimą. Norminis administracinis aktas ar jo dalis laikomas panaikintu ir paprastai negali būti taikomas nuo tos dienos, kurią oficialiai buvo paskelbtas įsiteisėjęs administracinio teismo sprendimas dėl tokio norminio akto ar jo dalies pripažinimo neteisėtu.
 
-5. Teismas, nagrinėdamas bylas, taiko Europos Sąjungos teisės normas ir vadovaujasi Europos Sąjungos teisminių institucijų sprendimais, preliminariais nutarimais Europos Sąjungos teisės aktų aiškinimo ir galiojimo klausimais. Teismas, kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, kurį išnagrinėti būtina, kad sprendimas byloje būtų priimtas, turi teisę sustabdyti bylos nagrinėjimą ir kreiptis į kompetentingą Europos Sąjungos teisminę instituciją su prašymu pateikti dėl to preliminarų nutarimą. Teismas, kuris yra galutinė instancija nagrinėjamoje byloje ir kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, privalo prašyti kompetentingos Europos Sąjungos teisminės institucijos preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu.
+5. Teismas, nagrinėdamas bylas, taiko Europos Sąjungos teisės normas ir vadovaujasi Europos Sąjungos teisminių institucijų sprendimais, prejudiciniais sprendimais Europos Sąjungos teisės aktų aiškinimo ir galiojimo klausimais. Teismas, kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, kurį išnagrinėti būtina, kad sprendimas byloje būtų priimtas, turi teisę sustabdyti bylos nagrinėjimą ir kreiptis į kompetentingą Europos Sąjungos teisminę instituciją su prašymu pateikti dėl to prejudicinį sprendimą. Teismas, kuris yra galutinė instancija nagrinėjamoje byloje ir kuriam taikant Europos Sąjungos teisės normas iškilo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimas, privalo prašyti kompetentingos Europos Sąjungos teisminės institucijos prejudicinio sprendimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3175](../pakeitimai/2020/XIII-3175.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15238
 
 6. Teismas, nagrinėdamas bylas, taiko Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos ar jos protokolų nuostatas ir vadovaujasi Europos Žmogaus Teisių Teismo sprendimais. Lietuvos Aukščiausiasis Teismas, kai tai susiję su jo nagrinėjama byla, gali kreiptis į Europos Žmogaus Teisių Teismą su prašymu pateikti konsultacinę išvadą dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
 Papildyta straipsnio dalimi:
@@ -10894,6 +10896,13 @@ Atsakovo teisė, kad jo turėtos bylinėjimosi išlaidos būtų atlygintos iš s
 
 Šio skirsnio nuostatos dėl užstato yra taikomos ir ypatingosios teisenos bylose, kai pareiškėjas yra kitos valstybės fizinis ar juridinis asmuo.
 
+7991 straipsnis. Normų taikymas Europos Sąjungos valstybių narių teismų sprendimams
+
+Šio skyriaus ketvirtojo, penktojo ir šeštojo skirsnių nuostatos taikomos Europos Sąjungos valstybių narių teismų sprendimams, teisme patvirtintoms taikos sutartims ir teismo nutartims, kai nėra Europos Sąjungos reglamentų, nustatančių šių teismų sprendimų, teisme patvirtintų taikos sutarčių ir teismo nutarčių pripažinimą ir leidimą juos vykdyti.
+
+Papildyta straipsniu:
+[Nr. XIII-3175](../pakeitimai/2020/XIII-3175.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15238
+
 Antrasis skirsnis
 KITOS VALSTYBĖS FIZINIO iR JURIDINIO ASMENS atleidimas
 nuo bylinėjimosi išlaidų APmokėjimo, teisinė pagalba,
@@ -10907,18 +10916,28 @@ nuo bylinėjimosi išlaidų APmokėjimo, teisinė pagalba,
 
 801 straipsnis. Teismų susižinojimas
 
-1. Nagrinėdami bylas Lietuvos Respublikos teismai su užsienio valstybių teismais dėl teisinės pagalbos susižino per Lietuvos Respublikos teisingumo ministeriją, išskyrus tarptautinių sutarčių ir Europos Sąjungos teisės aktų nustatytus atvejus, kai susižinoma tiesiogiai.
+1. Nagrinėdami bylas Lietuvos Respublikos teismai su užsienio valstybių teismais dėl teisinės pagalbos susižino tarptautinių sutarčių ir Europos Sąjungos teisės aktų nustatyta tvarka ir sąlygomis.
 
-2. Lietuvos Respublikos teismai atsisako teikti teisinę pagalbą, jeigu:
+2. Lietuvos Respublikos teismai su Europos Sąjungos valstybių narių teismais dėl teisinės pagalbos susižino tiesiogiai Europos Sąjungos teisės aktų nustatyta tvarka ir sąlygomis.
 
-1) veiksmas, kurį reikalaujama atlikti, prieštarautų Lietuvos Respublikos viešajai tvarkai arba jos nepriklausomybei;
+3. Tais atvejais, kai galioja Lietuvos Respublikos ir valstybės, kuri nėra Europos Sąjungos valstybė narė, sudaryta tarptautinė sutartis, nustatanti tiesioginį bendradarbiavimą (susižinojimą), Lietuvos Respublikos teismai susižino šios tarptautinės sutarties nustatyta tvarka ir sąlygomis.
+
+4. Jeigu nėra galiojančios Lietuvos Respublikos ir valstybės, kuri nėra Europos Sąjungos valstybė narė, sudarytos šio straipsnio 3 dalyje nurodytos tarptautinės sutarties, tačiau galioja sudaryta tarptautinė sutartis, kuri nenustato tiesioginio bendradarbiavimo (susižinojimo), Lietuvos Respublikos teismai susižino šios sutarties nustatyta tvarka ir sąlygomis per Lietuvos Respublikos teisingumo ministeriją.
+
+5. Tais atvejais, kai nėra galiojančios Lietuvos Respublikos ir valstybės, kuri nėra Europos Sąjungos valstybė narė, sudarytos tarptautinės sutarties, kurios pagrindu Lietuvos Respublikos teismai galėtų susižinoti, susižinojimas vyksta diplomatine tvarka per Lietuvos Respublikos užsienio reikalų ministeriją.
+
+6. Lietuvos Respublikos teismai atsisako teikti teisinę pagalbą, jeigu:
+
+1) veiksmas, kurį reikalaujama atlikti, prieštarautų Lietuvos Respublikos viešajai tvarkai arba keltų grėsmę jos nepriklausomybei;
 
 2) atlikti reikalaujamus veiksmus nepriklauso Lietuvos Respublikos teismų kompetencijai;
 
 3) valstybė, iš kurios teismų gautas teisinės pagalbos prašymas, atsisako suteikti teisinę pagalbą Lietuvos Respublikos teismams.
 
 Straipsnio pakeitimai:
- [Nr. IX-2171](../pakeitimai/2004/IX-2171.md), 2004-04-27, Žin., 2004, Nr. 72-2494 (2004-04-30)
+[Nr. IX-2171](../pakeitimai/2004/IX-2171.md), 2004-04-27, Žin., 2004, Nr. 72-2494 (2004-04-30)
+Straipsnio pakeitimai:
+[Nr. XIII-3175](../pakeitimai/2020/XIII-3175.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15238
 
 802 straipsnis. Teismų pavedimai
 
@@ -10977,9 +10996,11 @@ Užsienio teisės taikymas
 4. Išimtiniais atvejais, kai būtina imtis skubių laikinų asmens teisių ar jo turto apsaugos priemonių, kol bus nustatyta ginčui taikytina teisė ir jos turinys, teismas gali išspręsti neatidėliotinus klausimus taikydamas Lietuvos Respublikos teisę.
 
 KETVIRTASIS SKIRSNIS
-UŽSIENIO TEISMŲ (ARBITRAŽŲ), IŠSKYRUS EUROPOS SĄJUNGOS VALSTYBIŲ NARIŲ TEISMUS, SPRENDIMŲ PRIPAŽINIMO TVARKA
+UŽSIENIO TEISMŲ (ARBITRAŽŲ) SPRENDIMŲ PRIPAŽINIMO TVARKA
 Skirsnio pavadinimas keistas:
 [Nr. IX-2171](../pakeitimai/2004/IX-2171.md), 2004-04-27, Žin., 2004, Nr. 72-2494 (2004-04-30)
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-3175](../pakeitimai/2020/XIII-3175.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15238
 
 809 straipsnis. Užsienio teismų (arbitražų) sprendimų pripažinimo teisinė reikšmė
 
@@ -11039,8 +11060,7 @@ Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 [Nr. XI-2090](../pakeitimai/2012/XI-2090.md), 2012-06-21, Žin., 2012, Nr. 76-3933 (2012-06-30)
 
-8111 straipsnis. Bylos dėl užsienio arbitražo sprendimo pripažinimo
-ir vykdymo nagrinėjimas
+8111 straipsnis. Bylos dėl užsienio arbitražo sprendimo pripažinimo ir vykdymo nagrinėjimas
 
 1. Prašymus dėl užsienio arbitražo sprendimų pripažinimo ir vykdymo nagrinėja Lietuvos apeliacinio teismo trijų teisėjų kolegija rašytinio proceso tvarka. Apie rašytinį procesą arbitražo proceso šalims pranešama pranešimais.
 
@@ -11081,9 +11101,11 @@ Straipsnio pakeitimai:
 [Nr. XII-72](../pakeitimai/2012/XII-72.md), 2012-12-20, Žin., 2012, Nr. 153-7824 (2012-12-29)
 
 PENKTASIS SKIRSNIS
-LEIDIMO VYKDYTI UŽSIENIO TEISMŲ (ARBITRAŽŲ), IŠSKYRUS EUROPOS SĄJUNGOS VALSTYBIŲ NARIŲ TEISMUS, SPRENDIMUS TVARKA
+LEIDIMO VYKDYTI UŽSIENIO TEISMŲ (ARBITRAŽŲ) SPRENDIMUS TVARKA.
 Skirsnio pavadinimas keistas:
 [Nr. IX-2171](../pakeitimai/2004/IX-2171.md), 2004-04-27, Žin., 2004, Nr. 72-2494 (2004-04-30)
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-3175](../pakeitimai/2020/XIII-3175.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15238
 
 813 straipsnis. Vykdytinumas
 
@@ -11120,9 +11142,11 @@ Straipsnio pakeitimai:
 [Nr. XI-2090](../pakeitimai/2012/XI-2090.md), 2012-06-21, Žin., 2012, Nr. 76-3933 (2012-06-30)
 
 ŠEŠTASIS SKIRSNIS
-UŽSIENIO VALSTYBĖS TEISME, IŠSKYRUS EUROPOS SĄJUNGOS VALSTYBIŲ NARIŲ TEISMUS, PATVIRTINTŲ TAIKOS SUTARČIŲ IR TEISMO NUTARČIŲ, PRIPAŽINIMO IR LEIDIMO VYKDYTI TVARKA
+UŽSIENIO VALSTYBĖS TEISME PATVIRTINTŲ TAIKOS SUTARČIŲ IR TEISMO NUTARČIŲ PRIPAŽINIMO IR LEIDIMO VYKDYTI TVARKA
 Skirsnio pavadinimas keistas:
 [Nr. IX-2171](../pakeitimai/2004/IX-2171.md), 2004-04-27, Žin., 2004, Nr. 72-2494 (2004-04-30)
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-3175](../pakeitimai/2020/XIII-3175.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15238
 
 816 straipsnis. Taikos sutarčių pripažinimo ir leidimo vykdyti tvarka
 
@@ -11570,3 +11594,8 @@ Lietuvos Respublikos civilinio proceso kodekso 145 ir 668 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3035](../pakeitimai/2020/XIII-2721.md), 2020-06-09, paskelbta TAR 2020-06-19, i. k. 2020-13473
 Lietuvos Respublikos civilinio proceso kodekso 570, 629, 631, 663, 668, 688, 689, 736, 739, 746 ir 749 straipsnių pakeitimo įstatymo Nr. XIII-1460 12 straipsnio pakeitimo įstatymas
+
+52.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3175](../pakeitimai/2020/XIII-3175.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15238
+Lietuvos Respublikos civilinio proceso kodekso 3, 801 straipsnių, LX skyriaus ketvirtojo, penktojo ir šeštojo skirsnių pavadinimų pakeitimo ir Kodekso papildymo 799-1 straipsniu įstatymas
