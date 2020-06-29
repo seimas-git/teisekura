@@ -16,59 +16,44 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Gyvūnas – žmogaus poreikius tenkinantis naminis arba laukinis gyvūnas.
+1. Gyvūno ženklinimas – gyvūno žymėjimas išoriniu ženklu, tatuiruote ar mikroschema.
 
-2. Gyvūniniai produktai – produktai ir žaliavos, gaunami iš žinduolių, paukščių, vabzdžių, roplių, žuvų, vėžiagyvių ir kitų vandens organizmų, moliuskų, sraigių, naudojami maistui, gyvūnams šerti ar pramonei.
+2. Gyvūnų laikymo vieta – pastatas  arba tuo atveju, kai gyvūnai laikomi lauke, bet kuri vieta, kur gyvūnai yra laikomi, auginami ir prižiūrimi.
 
-3. Gyvūno laikytojas – fizinis ar juridinis asmuo, kita organizacija ir jų filialas, kuris yra gyvūno savininkas ar gyvūno savininko pavedimu ar kitais pagrindais jį laiko už atlyginimą arba nemokamai.
+3. Gyvūnų užkrečiamosios ligos apsauginė zona (toliau – apsauginė zona) – Valstybinės maisto ir veterinarijos tarnybos oficialiai kontroliuojama gyvūnų užkrečiamosios ligos grėsmės teritorija aplink gyvūnų užkrečiamosios ligos židinį, kurioje taikomos užkrečiamosios ligos kontrolės priemonės, neleidžiančios ligos sukėlėjams plisti iš šios teritorijos.
 
-4. Gyvūno ženklinimas – gyvūno žymėjimas išoriniu ženklu, tatuiruote ar mikroschema.
+4. Gyvūnų užkrečiamosios ligos buferinė zona (toliau – ligos buferinė zona) – Valstybinės maisto ir veterinarijos tarnybos oficialiai kontroliuojama gyvūnų užkrečiamosios ligos grėsmės teritorija, kuri yra aplink tos ligos židinį, apsauginę ir priežiūros zonas, arba teritorija, kurioje nustatyta laukinių gyvūnų užkrečiamosios ligos atvejų, bet tos ligos sukėlėjų ūkinių gyvūnų laikymo vietose dar nenustatyta, kurioms taikomos gyvūnų užkrečiamosios ligos kontrolės priemonės, neleidžiančios plisti ligos sukėlėjams.
 
-5. Gyvūnų laikymo vieta – pastatas (pastatai) arba tuo atveju, kai gyvūnai laikomi lauke, bet kuri vieta, kur gyvūnai yra laikomi, auginami ir prižiūrimi.
+5. Gyvūnų užkrečiamosios ligos priežiūros zona (toliau – priežiūros zona) – Valstybinės maisto ir veterinarijos tarnybos oficialiai kontroliuojama gyvūnų užkrečiamosios ligos grėsmės teritorija aplink gyvūnų užkrečiamosios ligos apsauginę zoną, kurioje taikomos užkrečiamosios ligos kontrolės priemonės, neleidžiančios ligos sukėlėjams plisti iš gyvūnų užkrečiamosios ligos apsauginės zonos.
 
 6. Išlauka – laikotarpis nuo paskutinio veterinarinio vaisto naudojimo gyvūnams nurodytomis sąlygomis iki maisto iš tokių gyvūnų gavimo, būtinas apsaugoti visuomenės sveikatą ir užtikrinti, kad tokiame maiste esantys veikliųjų ir pagalbinių medžiagų liekanų kiekiai neviršija nustatytos didžiausios veterinarinio vaisto medžiagų liekanų koncentracijos.
 
-7. Pašaras – natūralus, šviežias arba konservuotas augalinis ar gyvūninis produktas, iš jo pramoniniu būdu gautas produktas, taip pat šalutinis maisto produktas, skirti gyvūnams šerti tiesiogiai arba juos sumaišius, į juos pridėjus ar nepridėjus pašarų priedų.
+7. Privati veterinarijos praktika – veterinarijos gydytojo veikla, apimanti gyvūnų sveikatos priežiūrą (anamnezės surinkimą, gyvūno sveikatos būklės vertinimą, ligų diagnozavimą, profilaktiką ir gydymą), gyvūno gaišimo priežasčių nustatymą ir kitas teisės aktais pavestas funkcijas.
 
 8. Privatus veterinarijos gydytojas – pagal veterinarijos veiklą reglamentuojančius teisės aktus privačia veterinarijos praktika užsiimantis veterinarijos gydytojas.
 
-9. Šalutiniai gyvūniniai produktai – kaip apibrėžta 2002 m. spalio 3 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1774/2002, nustatančio sveikatos taisykles gyvūninės kilmės šalutiniams produktams, neskirtiems vartoti žmonėms, 2 straipsnyje.
+9. Ūkinių gyvūnų apskaita – ūkinių gyvūnų apskaitos žurnaluose arba kompiuterinėje laikmenoje daromi įrašai apie laikymo vietoje esančius ūkinius gyvūnus, jų perkėlimą ir kaitą.
 
-10. Ūkinis gyvūnas – gyvūnas, laikomas ar veisiamas maistui, kailiams, vaistams ir kitai produkcijai gauti, darbo ir kitais tikslais.
+10. Valstybinė veterinarinė priežiūra – Valstybinės maisto ir veterinarijos tarnybos veikla, apimanti metodinės pagalbos valstybinės veterinarinės kontrolės subjektams teikimą, prižiūrėjimą, kaip šie subjektai laikosi veterinarijos sritį reglamentuojančiuose teisės aktuose, įskaitant Reglamentą (ES) 2017/625, nustatytų reikalavimų, kontroliavimą, ar tinkamai tuos reikalavimus vykdo, ir kitų priemonių, užtikrinančių tinkamą veterinarijos sritį reglamentuojančių teisės aktų reikalavimų laikymąsi, įgyvendinimą.
 
-11. Ūkinių gyvūnų apskaita – ūkinių gyvūnų apskaitos žurnaluose arba kompiuterinėje laikmenoje daromi įrašai apie gyvūnų laikymo vietoje esančius ūkinius gyvūnus, jų perkėlimą ir kaitą.
+11. Valstybinės veterinarinės kontrolės subjektas (toliau – veterinarinės kontrolės subjektas) – fizinis ar juridinis asmuo, kita organizacija ar jos filialas (filialai), tvarkantys gyvūninius produktus, pašarus ir jų priedus, šalutinius gyvūninius produktus ir jų gaminius, genetinės medžiagos produktus, naudojantys veterinarinius vaistus ir veterinarines priemones, laikantys, naudojantys, vežantys gyvūnus ar jais prekiaujantys arba vykdantys kitą veterinarijos reikalavimus reglamentuojančiuose teisės aktuose nustatytą veiklą, kurią pagal kompetenciją kontroliuoja Valstybinė maisto ir veterinarijos tarnyba.
 
-12. Valstybinė veterinarinė kontrolė – Valstybinės maisto ir veterinarijos tarnybos pareigūnų atliekamas veterinarinės kontrolės subjektų tikrinimas vadovaujantis teisės aktų reikalavimais.
+12. Veterinarija – mokslo ir praktinės veiklos sritis, apimanti gyvūnų priežiūrą, gerovę ir apsaugą, jų ligų diagnostiką, gydymą ir prevenciją, gyvūninių produktų, šalutinių gyvūninių produktų ir jų gaminių, genetinės medžiagos produktų, veterinarinių vaistų ir veterinarinių priemonių, pašarų ir jų priedų tvarkymą ir valstybinę veterinarinę priežiūrą, teritorijos apsaugą nuo gyvūnų užkrečiamųjų ligų ir šių ligų kontrolę.
 
-13. Valstybinė veterinarinė priežiūra – nuolatinė Valstybinės maisto ir veterinarijos tarnybos pareigūnų veikla veterinarinės kontrolės subjekte, siekiant užtikrinti veterinarijos teisės aktų laikymąsi.
+13. Veterinarijos gydytojas rezidentas – veterinarijos gydytojas, studijuojantis pagal veterinarijos mokslų veterinarijos studijų krypties rezidentūros studijų programą.
 
-14. Veterinarija – mokslo ir praktinės veiklos sritis, apimanti gyvūnų priežiūrą, gerovę ir apsaugą, jų ligų diagnostiką, gydymą ir prevenciją, gyvūninių produktų tvarkymo valstybinę veterinarinę priežiūrą, veterinarinių vaistų ir veterinarinių priemonių, pašarų ir jų priedų tvarkymą, teritorijos apsaugą nuo gyvūnų užkrečiamųjų ligų.
+14. Veterinarijos praktikos licencija – Valstybinės maisto ir veterinarijos tarnybos išduodamas dokumentas, kuriuo patvirtinama, kad veterinarijos gydytojas turi teisę verstis privačia veterinarijos praktika.
 
-15. Veterinarijos gydytojas rezidentas – veterinarijos gydytojas, studijuojantis pagal veterinarinės medicinos studijų krypties rezidentūros studijų programą.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1686](../../pakeitimai/2018/XIII-1686.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20186
+15. Veterinarinės medicinos rezidentūra – universitetinės veterinarijos mokslų veterinarijos studijų krypties studijos, skirtos asmenims, turintiems veterinarijos mokslų magistro kvalifikacinį laipsnį (arba jam lygiavertę aukštojo mokslo kvalifikaciją) ir siekiantiems įgyti veterinarinės medicinos praktikos specializaciją.
 
-16. Veterinarijos praktika – specialių žinių ir praktinių įgūdžių reikalaujanti fizinio asmens veikla, apimanti gyvūnų ligų diagnozavimą, profilaktiką ir gydymą.
+16. Veterinarinės medicinos rezidentūros bazė – universitetas, vykdantis veterinarinės medicinos rezidentūrą, ir (ar) kitas žemės ūkio ministro nustatyta tvarka universiteto įvertintas ir parinktas juridinis asmuo, kita organizacija, juridinio asmens ar kitos organizacijos padalinys (filialas, atstovybė) veterinarinės medicinos rezidentūros studijų programos praktinei daliai vykdyti.
 
-17. Veterinarijos praktikos licencija – Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) nustatyta tvarka išduotas dokumentas, kuriuo patvirtinama, kad fizinis asmuo turi teisę savarankiškai verstis privačia veterinarijos praktika.
+17. Veterinarinės priemonės – veterinariniai biocidiniai produktai, veterinarinėje medicinoje naudojami įrankiai, medžiagos.
 
-18. Veterinarinės kontrolės subjektai – gyvūninių produktų, pašarų, veterinarinių vaistų subjektai ar juos tvarkantys subjektai, gyvūnai ar juos laikantys subjektai, kurie teisės aktų nustatyta tvarka kontroliuojami Valstybinės maisto ir veterinarijos tarnybos.
+18. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos yra apibrėžtos Lietuvos Respublikos farmacijos įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos maisto įstatyme, Lietuvos Respublikos pašarų įstatyme ir Reglamente (ES) 2017/625.
 
-19. Veterinarinės medicinos rezidentūra – universitetinės veterinarinės medicinos studijų krypties studijos, skirtos asmenims, turintiems veterinarinės medicinos magistro kvalifikacinį laipsnį (arba jam lygiavertę aukštojo mokslo kvalifikaciją) ir siekiantiems įgyti veterinarinės medicinos praktikos specializaciją.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1686](../../pakeitimai/2018/XIII-1686.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20186
-
-20. Veterinarinės medicinos rezidentūros bazė – universitetas, vykdantis veterinarinės medicinos rezidentūrą, ir (ar) kitas žemės ūkio ministro nustatyta tvarka universiteto įvertintas ir parinktas juridinis asmuo, kita organizacija, juridinio asmens ar kitos organizacijos padalinys (filialas, atstovybė) veterinarinės medicinos rezidentūros studijų programos praktinei daliai vykdyti.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1686](../../pakeitimai/2018/XIII-1686.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20186
-
-21. Veterinarinės priemonės – veterinariniai biocidai, veterinarinėje medicinoje naudojami veterinariniai įrankiai, medžiagos.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1686](../../pakeitimai/2018/XIII-1686.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20186
-
-22. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos pašarų įstatyme, Lietuvos Respublikos maisto įstatyme ir kituose teisės aktuose.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1686](../../pakeitimai/2018/XIII-1686.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20186
+Straipsnio pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 3 straipsnis. Pagrindiniai veterinarijos uždaviniai
 
@@ -88,12 +73,14 @@ Veterinarijos uždaviniai yra:
 
 7) diegti veterinarijos mokslo naujoves.
 
-4 straipsnis. Veterinarijos formos
-
-Lietuvos Respublikos veterinarija yra valstybinė ir privati.
+4 straipsnis. Neteko galios nuo 2020-07-10
+Straipsnio naikinimas:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 ANTRASIS SKIRSNIS
-VALSTYBINĖ VETERINARIJA
+VETERINARIJOS VALSTYBINIS REGLAMENTAVIMAS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 5 straipsnis. Veterinarijos valdymas
 
@@ -109,63 +96,73 @@ Straipsnio dalies pakeitimai:
 
 1. Valstybinė maisto ir veterinarijos tarnyba:
 
-1) atlieka gyvūnų užkrečiamųjų ligų profilaktiką ir kontrolę;
+1) tvirtina gyvūnų užkrečiamųjų ligų valstybinės stebėsenos ir (ar) kontrolės programas ir atlieka gyvūnų užkrečiamųjų ligų valstybinę stebėseną ir kontrolę;
 
-2) atlieka valstybinę veterinarinę kontrolę;
+2) atlieka valstybinę veterinarinę priežiūrą;
 
-3) kontroliuoja, kaip laikomasi gyvūnų ir gyvūninių produktų, veterinarinių vaistų, veterinarinių priemonių, pašarų ir pašarų priedų importo, eksporto ir tranzito reikalavimų;
+3) kontroliuoja, kaip laikomasi gyvūnų, šalutinių gyvūninių produktų ir jų gaminių, gyvūninių produktų, genetinės medžiagos produktų, veterinarinių vaistų, veterinarinių priemonių, pašarų ir pašarų priedų įvežimo į Europos Sąjungą, įskaitant tranzitą, ir eksporto reikalavimų;
 
-4) atlieka gyvūnų užkrečiamųjų ligų laboratorinius tyrimus, gyvūnų susirgimų įvairiomis ligomis diagnostinius tyrimus, mokslinį rizikos, susijusios su gyvūnų sveikata, gerove, pašarais, pašarų priedais, veterinariniais vaistais, veterinarinėmis priemonėmis ir gyvūniniais produktais, vertinimą;
+4) ima mėginius ir atlieka gyvūnų užkrečiamųjų ligų laboratorinius tyrimus, gyvūnų susirgimų įvairiomis ligomis diagnostinius tyrimus, mokslinį rizikos, susijusios su gyvūnų sveikata, gerove, pašarais, pašarų priedais, veterinariniais vaistais, veterinarinėmis priemonėmis, šalutiniais gyvūniniais produktais ir jų gaminiais, gyvūniniais produktais, genetinės medžiagos produktais, vertinimą;
 
-5) atlieka veterinarinės kontrolės subjektų projektavimo, statybos ir rekonstravimo, žemės kasybos veterinarinę ekspertizę;
+5) atlieka maistinių gyvūnų, gyvūninių produktų, šalutinių gyvūninių produktų ir jų gaminių užterštumo kenksmingosiomis medžiagomis, įskaitant pesticidus ir kitus teršalus, veterinarinių vaistų liekanomis, mikroorganizmais valstybinę stebėseną, imdama ir tirdama mėginius;
 
-6) atlieka veterinarinės kontrolės subjektų valstybinę veterinarinę priežiūrą;
+6) siekdama saugoti, kad į Lietuvos Respublikos teritoriją nepatektų gyvūnų užkrečiamųjų ligų sukėlėjų, organizuoja gyvūnų apsaugą nuo užkrečiamųjų ligų, o joms atsiradus – tokių ligų protrūkių likvidavimą, kontroliuoja, kad eksportuojami gyvūnai, šalutiniai gyvūniniai produktai ir jų gaminiai, gyvūniniai produktai, genetinės medžiagos produktai atitiktų Europos Sąjungos, Lietuvos Respublikos ir importuojančios trečiosios šalies reikalavimus;
 
-7) atlieka maistui auginamų gyvūnų, gyvūninių produktų žaliavų ir gyvūninių produktų užterštumo kenksmingosiomis medžiagomis, įskaitant pesticidus ir kitus teršalus, veterinarinių vaistų liekanomis, mikroorganizmais stebėseną;
+7) nustato atskirų rūšių gyvūnų sveikatos, Lietuvos Respublikos teritorijos apsaugos nuo gyvūnų užkrečiamųjų ligų, šių ligų prevencijos, kontrolės  ir likvidavimo  reikalavimus, veterinarinių receptų ir veterinarinių vaistų paraiškų rašymo taisykles, veterinarinės kontrolės subjektų registravimo, tvirtinimo tvarką;
 
-8) siekdama saugoti, kad į Lietuvos Respublikos teritoriją nepatektų gyvūnų užkrečiamųjų ligų sukėlėjų, organizuoja gyvūnų apsaugą nuo užkrečiamųjų ligų, o joms atsiradus – tokių ligų židinių likvidavimą, užtikrina, kad eksportuojami gyvūnai, gyvūniniai produktai atitiktų Europos Sąjungos, Lietuvos Respublikos ir importuojančios valstybės reikalavimus;
+8) kontroliuoja gyvūnų sveikatos reikalavimų laikymąsi,  veterinarinių vaistų, veterinarinių priemonių naudojimą, pašarų ir pašarų priedų, šalutinių gyvūninių produktų ir jų gaminių, genetinės medžiagos produktų, gyvūninių produktų gamybą (gavybą), tiekimą rinkai ir naudojimą;
 
-9) nustato gyvūnų sveikatos būklės įvertinimo ir kontrolės ir gyvūnų gerovės apsaugos reikalavimus, teritorijos apsaugos nuo gyvūnų užkrečiamųjų ligų, šių ligų prevencijos ir jų židinių likvidavimo privalomuosius reikalavimus, veterinarinių vaistų gamybos, tyrimų, tiekimo rinkai tvarką, veterinarinių vaistų registravimo taisykles;
+9) tvirtina privalomuosius biologinio saugumo priemonių reikalavimus atskirų rūšių ūkinių gyvūnų laikymo vietose;
 
-10) kontroliuoja gyvūnų sveikatą, gerovę, veterinarinių vaistų, kitų veterinarinių priemonių, pašarų ir pašarų priedų, gyvūninių produktų gamybą, prekybą ir naudojimą, taip pat kaip laikomasi privalomųjų reikalavimų;
+10) kartu su kitomis valstybės institucijomis ir įstaigomis vykdo apsaugos nuo bendrų žmonėms ir gyvūnams užkrečiamųjų ligų, taip pat kitų gyvūnų užkrečiamųjų ligų likvidavimo, profilaktikos ar apsaugos priemones;
 
-11) kartu su kitomis valstybės institucijomis ir įstaigomis vykdo apsaugos nuo bendrų žmonėms ir gyvūnams užkrečiamųjų ligų, taip pat kitų gyvūnų užkrečiamųjų ligų likvidavimo, profilaktikos ar apsaugos priemones;
+11) išduoda veterinarijos praktikos licencijas, veterinarinių biocidinių produktų autorizavimo liudijimus, teisės aktų nustatyta tvarka tvirtina, registruoja veterinarinės kontrolės subjektus, jų veiklos vietas;
 
-12) išduoda veterinarijos praktikos licencijas, veterinarinių priemonių registravimo, autorizavimo liudijimus, leidimus atlikti bandymus su gyvūnais, teisės aktų nustatyta tvarka tvirtina veterinarinės kontrolės subjektus;
+12) prižiūri ūkinių gyvūnų laikymo vietų registravimą ir jose laikomų ūkinių gyvūnų ženklinimą ir apskaitą, tikrina ženklinimo ir registravimo reikalavimų laikymąsi;
 
-13) koordinuoja ūkinių gyvūnų laikymo vietų registravimą ir jose laikomų ūkinių gyvūnų ženklinimą ir apskaitą;
+13) taiko Reglamento (ES) 2017/625 138 straipsnio 2 dalyje nustatytas rinkos ribojimo ir kitas poveikio priemones, skiria Lietuvos Respublikos administracinių nusižengimų kodekse nustatytas administracines nuobaudas ir poveikio priemones veterinarinės kontrolės subjektams fiziniams asmenims ar juridinių asmenų vadovams ar kitiems atsakingiems asmenims, pažeidusiems veterinarijos veiklą reglamentuojančių teisės aktų reikalavimus;
 
 14) pagal kompetenciją palaiko ryšius su užsienio valstybių atitinkamomis institucijomis ir tarptautinėmis organizacijomis, keičiasi informacija, atstovauja Lietuvos Respublikai užsienio valstybėse ar tarptautinėse organizacijose veterinarijos klausimais;
 
 15) atlieka kitas įstatymuose ir kituose teisės aktuose nustatytas funkcijas.
 
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
+
 2. Šiame straipsnyje nustatytas funkcijas Valstybinė maisto ir veterinarijos tarnyba įgyvendina tiek tiesiogiai, tiek per pavaldžius teritorinius padalinius ir kitas pavaldžias įstaigas.
 
 3. Valstybinė maisto ir veterinarijos tarnyba pagal kompetenciją, nustatytą šiame įstatyme ir kituose teisės aktuose, priima teisės aktus.
 
-7 straipsnis. Valstybinės maisto ir veterinarijos tarnybos teisės
+7 straipsnis. Valstybinės maisto ir veterinarijos tarnybos pareigūnų teisės, teismo leidimų atlikti kontrolės veiksmus išdavimas
 
-Valstybinės maisto ir veterinarijos tarnybos pareigūnai pagal savo kompetenciją turi teisę:
+1. Valstybinės maisto ir veterinarijos tarnybos pareigūnai, vykdydami valstybinę veterinarinę priežiūrą, be teisių, nustatytų kituose įstatymuose ir teisės aktuose, pagal savo kompetenciją turi teisę:
 
-1) duoti privalomus nurodymus fiziniams ar juridiniams asmenims, kitoms organizacijoms ir jų filialams, kurie verčiasi gyvūnų auginimu, pašarų ir pašarų priedų, įskaitant pirminę pašarų gamybą, gyvūninių produktų ir žaliavų gamyba, perdirbimu, veterinarine farmacija, sandėliavimu, transportavimu ar prekyba, vykdyti Valstybinės maisto ir veterinarijos tarnybos ir kitų teisės aktų reikalavimus, kad neplistų gyvūnų užkrečiamosios ligos, gaminami pašarai, pašarų priedai, gyvūniniai produktai nebūtų kenksmingi žmonių ir gyvūnų sveikatai;
+1) taikyti Reglamento (ES) 2017/625 14 straipsnyje nustatytus oficialios kontrolės metodus ir priemones;
 
-2) lankytis veterinarinės kontrolės objektuose, gauti informaciją, būtiną epizootinei būklei nustatyti, gyvūnų ligų priežastims išaiškinti, veterinarinei kontrolei atlikti;
+2) nekliudomi patekti į veterinarinės kontrolės subjektų patalpas, transportą ar teritoriją, kurioje veterinarinės kontrolės subjektai vykdo Valstybinės maisto ir veterinarijos tarnybos kontroliuojamą veiklą, šių subjektų darbo valandomis;
 
-3) nustačius užkrečiamąją ar įtarus labai pavojingą gyvūnų ligą, vadovaudamiesi šio įstatymo 15 straipsniu, nurodyti fiziniams ar juridiniams asmenims, kitoms organizacijoms ir jų filialams privalomas vykdyti gyvūnų skerdimo ar sunaikinimo, pašarų ar pašarų priedų, gyvūninių produktų ar žaliavų kenksmingumo pašalinimo, perdirbimo arba sunaikinimo sąlygas;
+3) kai yra įtarimų dėl veterinarijos veiklą reglamentuojančių teisės aktų pažeidimo, bet kuriuo metu patekti į veterinarinės kontrolės subjektų transportą, teritoriją ir patalpas;
 
-4) sprendžiamoms problemoms nagrinėti pasitelkti kitų valstybės ir savivaldybių institucijų ir įstaigų, organizacijų atstovus ir specialistus, susitarus su jų vadovais, sudaryti komisijas, darbo grupes teisės aktų projektams rengti;
+4) gauti ar paimti iš veterinarinės kontrolės subjektų visus valstybinei veterinarinei priežiūrai reikalingus dokumentus ir susijusią informaciją, gauti informaciją, būtiną epizootinei būklei, gyvūnų ligų priežastims nustatyti;
 
-5) drausti statyti, rekonstruoti, remontuoti arba naudoti tuos gyvulininkystės pastatus, gyvūninių produktų perdirbimo, saugojimo ar kitoms gyvūninių produktų tvarkymo operacijoms skirtus objektus, kurie neatitinka veterinarinės higienos reikalavimų;
+5) reikalauti, kad tikrinami veterinarinės kontrolės subjektai ar jų įgalioti asmenys duotų paaiškinimus raštu ar žodžiu patikrinimo vietoje ar atvyktų duoti paaiškinimų į tyrimą atliekančio pareigūno tarnybines patalpas;
 
-6) neleisti vartoti, tiekti rinkai, gaminti saugos reikalavimų neatitinkančių gyvūninių produktų, pašarų, pašarų priedų, veterinarinių vaistų, veterinarinių priemonių ir perdirbti gyvūninių žaliavų;
+6) nepažeisdami teisės aktų, reglamentuojančių asmens duomenų tvarkymą ir fizinių asmenų privataus gyvenimo neliečiamumą, fotografuoti, daryti garso ir vaizdo įrašus;
 
-7) tikrinti gyvūnų laikymo vietas, privačių veterinarijos gydytojų veiklą, veterinarinės kontrolės subjektus, prireikus imti ir tirti mėginius;
+7) imti mėginius laboratoriniams tyrimams;
 
-8) įstatymų nustatyta tvarka skirti administracines nuobaudas ir taikyti kitas administracinio poveikio priemones asmenims už šio įstatymo, kitų įstatymų ir kitų teisės aktų, reglamentuojančių veterinariją, taip pat už Vyriausybės ir savivaldybių institucijų sprendimų epizootijų klausimais pažeidimus;
+8) atlikdami jiems pavestas funkcijas, pasitelkti į pagalbą kitų valstybės ir savivaldybės institucijų ir įstaigų pareigūnus;
 
-9) esant įtarimui dėl veterinariją reglamentuojančių teisės aktų pažeidimo, bet kuriuo metu patekti į valstybinės veterinarinės kontrolės objektų patalpas, atlikti tikrinimus, gauti visą su tikrinimu susijusią informaciją;
+9) nustačius užkrečiamąją ar įtarus labai pavojingą gyvūnų ligą, vadovaudamiesi šio įstatymo 15 straipsniu, duoti privalomus nurodymus fiziniams ar juridiniams asmenims, kitoms organizacijoms ar jų filialams dėl gyvūnų skerdimo ar nužudymo ir sunaikinimo, transporto, teritorijos, patalpų ar įrangos kenksmingumo pašalinimo, pašarų ar pašarų priedų, gyvūninių produktų, šalutinių gyvūninių produktų ir jų gaminių, genetinės medžiagos produktų, veterinarinių vaistų ir veterinarinių priemonių kenksmingumo pašalinimo, perdirbimo arba sunaikinimo;
 
-10) turėti kitų įstatymuose ir kituose teisės aktuose nustatytų teisių.
+10) atlikti šios dalies 3–7 punktuose nustatytus veiksmus su teismo leidimu, išduotu vadovaujantis šio straipsnio 2 dalimi, jeigu veterinarinės kontrolės subjektas ar kitas asmuo trukdo atlikti veterinarinės kontrolės subjekto veiklos patikrinimą ar kitais būdais siekia išvengti veterinarinės kontrolės subjekto veiklos patikrinimo ir yra pagrindo manyti, kad jis pažeidžia šio įstatymo ir kitų veterinarijos veiklą reglamentuojančių teisės aktų reikalavimus.
+
+2. Prašymas išduoti leidimą, nustatytą šio straipsnio 1 dalies 10 punkte, pateikiamas apygardos administraciniam teismui. Apygardos administracinis teismas išnagrinėja prašymą ir priima motyvuotą nutartį prašymą patenkinti arba atmesti ne vėliau kaip per 3 darbo dienas nuo prašymo pateikimo momento. Jeigu Valstybinė maisto ir veterinarijos tarnyba nesutinka su apygardos administracinio teismo sprendimu atmesti prašymą, ji turi teisę per 7 darbo dienas apskųsti teismo nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl apygardos administracinio teismo nutarties ne vėliau kaip per 7 darbo dienas. Valstybinės maisto ir veterinarijos tarnybos įgaliotas pareigūnas ir (arba) Valstybinės maisto ir veterinarijos tarnybos atstovas turi teisę dalyvauti Lietuvos vyriausiajame administraciniame teisme nagrinėjant skundą žodinio proceso tvarka. Lietuvos vyriausiojo administracinio teismo priimta nutartis yra galutinė ir neskundžiama. Teismai, nagrinėdami prašymus ir skundus dėl leidimo atlikti atitinkamus veiksmus išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
+
+3. Neatidėliotinais atvejais, kai veterinarinės kontrolės subjektas ar kitas asmuo trukdo atlikti veterinarinės kontrolės subjekto veiklos patikrinimą ar kitais būdais siekia išvengti veterinarinės kontrolės subjekto veiklos patikrinimo ir yra pagrįstų įtarimų, kad pažeidžiami veterinarijos sritį reglamentuojantys teisės aktai, bei dėl tokio pažeidimo gresia pavojus aplinkai, gyvūnų, žmonių sveikatai ar gyvybei, šio straipsnio 1 dalies 3–7 punktuose nurodyti Valstybinės maisto ir veterinarijos tarnybos pareigūnų veiksmai gali būti atliekami Valstybinės maisto ir veterinarijos tarnybos direktoriaus sprendimu. Pastaruoju atveju prašymas pateikiamas apygardos administraciniam teismui šio straipsnio 2 dalyje nurodyta tvarka ne vėliau kaip per 2 darbo dienas po tokio sprendimo priėmimo. Apygardos administracinis teismas šio straipsnio 2 dalyje nustatyta tvarka priima nutartį patvirtinti taikytų veiksmų teisėtumą arba atsisako patvirtinti taikytų veiksmų teisėtumą. Valstybinė maisto ir veterinarijos tarnyba užtikrina informacijos, gautos vykdant neatidėliotinus veiksmus, slaptumą, iki įsiteisės teismo nutartis. Jeigu apygardos administracinis teismas atsisako patvirtinti taikytų veiksmų teisėtumą, Valstybinė maisto ir veterinarijos tarnyba turi teisę apskųsti teismo nutartį šio straipsnio 2 dalyje nustatyta tvarka. Įsiteisėjus teismo nutarčiai, kuria atsisakoma patvirtinti taikytų veiksmų teisėtumą, Valstybinės maisto ir veterinarijos tarnybos veiksmai nutraukiami, o jų metu gauta informacija sunaikinama.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 8 straipsnis. Valstybinės maisto ir veterinarijos tarnybos ir jai pavaldžių įstaigų pareigūnai ir darbuotojai
 
@@ -306,47 +303,88 @@ Papildyta straipsniu:
 KETVIRTASIS SKIRSNIS
 GYVŪNŲ UŽKREČIAMŲJŲ LIGŲ PROFILAKTIKA, VALSTYBINĖ VETERINARINĖ KONTROLĖ
 
-14 straipsnis. Veterinarinės kontrolės subjektų pareigos
+14 straipsnis. Veterinarinės kontrolės subjektų pareigos ir teisės
 
-1. Veterinarinės kontrolės subjektai užtikrina, kad laiku būtų imamasi veterinarinės higienos ir ūkinių priemonių sustabdyti gyvūnų užkrečiamųjų ligų plitimą ir likviduoti jų židinius.
+1. Veterinarinės kontrolės subjektai privalo:
 
-2. Įvežti į Lietuvos Respubliką gyvūnus, gyvūninius produktus, žaliavas, pašarus, pašarų priedus, veterinarinius vaistus, veterinarines priemones galima tik teisės aktuose nustatyta tvarka.
+1) užtikrinti, kad laiku būtų imamasi veterinarinės higienos ir ūkinių priemonių, siekiant sustabdyti gyvūnų užkrečiamųjų ligų plitimą ir likviduoti jų židinius;
 
-3. Esant pagrįstam įtarimui dėl ypač pavojingos gyvūnų užkrečiamosios ligos, gyvūnų laikytojai privalo nedelsdami pranešti Valstybinei maisto ir veterinarijos tarnybai ar privačiam veterinarijos gydytojui apie staigius arba gausius gyvūnų susirgimus ir gaišimus.
+2) leisti veterinarijos gydytojams apžiūrėti gyvūnus, imti tyrimui jų kraują ar kitą medžiagą, juos vakcinuoti, imtis priešepizootinių ir kitų veterinarinių profilaktikos priemonių ir padėti atlikti šiuos darbus, teisės aktų nustatyta tvarka sumokėti už atliktą darbą;
 
-4. Gyvūnų laikytojai privalo leisti veterinarijos gydytojams apžiūrėti gyvūnus, imti tyrimui jų kraują ar kitą medžiagą, juos vakcinuoti, imtis priešepizootinių ir kitų veterinarinių profilaktikos priemonių ir padėti atlikti šiuos darbus, teisės aktų nustatyta tvarka sumokėti už atliktą darbą.
+3) kai yra pagrįstų įtarimų dėl ypač pavojingos gyvūnų užkrečiamosios ligos, nedelsdami pranešti Valstybinei maisto ir veterinarijos tarnybai ar privačiam veterinarijos gydytojui apie staigius arba gausius gyvūnų susirgimus ir gaišimus;
 
-5. Prekiauti gyvūnais, gyvūniniais produktais, žaliavomis, veterinariniais vaistais, veterinarinėmis priemonėmis, pašarais ir jų priedais gali fiziniai ar juridiniai asmenys, kitos organizacijos ir jų filialai, Valstybinės maisto ir veterinarijos tarnybos, Europos Sąjungos ar kituose teisės aktuose nustatyta tvarka.
+4) laikytis teisės aktuose nustatytų gyvūnų laikymo, naudojimo, vežimo, prekybos, įvežimo į Lietuvos Respubliką reikalavimų;
 
-6. Veterinarinės kontrolės subjektai šalutinius gyvūninius produktus teisės aktų nustatyta tvarka tvarko patys arba atiduoda veterinarinės kontrolės subjektams.
+5) užtikrinti, kad ūkiniai gyvūnai būtų skerdžiami maistui, iš jų gauti gyvūniniai produktai būtų tiekiami maistui arba naudojami gyvūnams šerti teisės aktuose nustatyta tvarka ir tik pasibaigus išlaukai;
 
-7. Teisės aktų nustatyta tvarka veterinarinės kontrolės subjektai turi būti įdiegę vidinės savikontrolės sistemas.
+6) užtikrinti, kad sergantys ūkiniai gyvūnai priverstinai būtų skerdžiami Valstybinės maisto ir veterinarijos tarnybos nustatyta tvarka;
 
-8. Sergantys ūkiniai gyvūnai priverstinai skerdžiami Valstybinės maisto ir veterinarijos tarnybos nustatyta tvarka. Sveikų ūkinių gyvūnų skerdimo, turint tikslą parduoti skerdeną ir subproduktus, tvarką nustato Valstybinė maisto ir veterinarijos tarnyba.
+7) teisės aktų nustatyta tvarka įdiegti ir įgyvendinti savikontrolės sistemas;
 
-9. Vežti gyvūnus, gyvūninius produktus, pašarus ir pašarų priedus, veterinarinius vaistus galima tik tam skirtu transportu, užtikrinančiu tinkamas vežimo sąlygas ir atitinkančiu teisės aktuose nustatytus reikalavimus.
+8) laikytis teisės aktuose nustatytų gyvūninių produktų, šalutinių gyvūninių produktų ir jų gaminių, genetinės medžiagos produktų, pašarų, pašarų priedų įvežimo į Lietuvos Respubliką, tvarkymo (gamybos, perdirbimo, pakavimo, laikymo, saugojimo, paskirstymo, tiekimo rinkai, pateikimo parduoti, pardavimo) reikalavimų;
 
-10. Ūkinių gyvūnų laikytojai yra atsakingi, kad gyvūnai būtų skerdžiami maistui, gyvūniniai produktai būtų tiekiami maistui arba naudojami gyvūnams šerti tik pasibaigus išlaukai.
+9) užtikrinti, kad gyvūnai, gyvūniniai produktai, šalutiniai gyvūniniai produktai ir jų gaminiai, genetinės medžiagos produktai, pašarai ir pašarų priedai, veterinariniai vaistai ir veterinarinės priemonės bus vežami transportu, užtikrinančiu tinkamas vežimo sąlygas ir atitinkančiu teisės aktuose nustatytus reikalavimus;
+
+10) bendradarbiauti su Valstybine maisto ir veterinarijos tarnyba atliekant veiksmus, leidžiančius išvengti pavojaus, kurį kelia jų laikomi gyvūnai, tiekiami arba jau patiekti rinkai gyvūniniai produktai, šalutiniai gyvūniniai produktai ir jų gaminiai, genetinės medžiagos produktai, pašarai ir pašarų priedai, veterinariniai vaistai ir veterinarinės priemonės, arba jį sumažinti;
+
+11) vykdyti teisėtus Valstybinės maisto ir veterinarijos tarnybos nurodymus.
+
+2. Veterinarinės kontrolės subjektai turi teisę:
+
+1) dalyvauti ar paskirti atsakingą asmenį, kai Valstybinės maisto ir veterinarijos tarnybos pareigūnai atlieka jų veiklos patikrinimą, patenka  į veterinarinės kontrolės subjekto transportą, patalpas, teritoriją, išskyrus atvejus, kai į transportą, patalpas ar teritoriją Valstybinės maisto ir veterinarijos tarnybos pareigūnai patenka turėdami šio įstatymo nustatyta tvarka išduotą teismo leidimą;
+
+2) teikti paaiškinimus, įrodymus dėl veiklos tikrinimo metu nustatytų pažeidimų. Rašytinės veterinarinės kontrolės subjekto ar jo įgalioto asmens  pastabos, paaiškinimai įrašomi į patikrinimo aktą, o įrodymai pridedami prie patikrinimo akto ir apie jų pateikimą yra pažymima patikrinimo akte;
+
+3) gauti konsultacijas veterinarijos veiklą reglamentuojančių teisės aktų įgyvendinimo klausimais;
+
+4) asmeniškai dalyvauti arba būti atstovaujami savo atstovo pagal įstatymą ar įgalioto atstovo esant santykių su Valstybine maisto ir veterinarijos tarnyba;
+
+5) susipažinti su  dokumentais, suteikiančiais Valstybinės maisto ir veterinarijos tarnybos pareigūnams teisę tikrinti jų veiklą, teismo leidimu patekti į transportą, patalpas ar teritoriją;
+
+6) nevykdyti neteisėtų Valstybinės maisto ir veterinarijos tarnybos nurodymų, įskaitant teisę atsisakyti pateikti informaciją, kurios pagal galiojančius teisės aktus kaupti veterinarinės kontrolės subjektas neprivalo;
+
+7) reikalauti, kad Valstybinė maisto ir veterinarijos tarnyba, atlikdama veterinarinės kontrolės subjekto priežiūros veiksmus, tiksliai laikytųsi veterinarijos veiklą reglamentuojančiuose teisės aktuose numatytų procedūrų ir neviršytų jai suteiktų įgaliojimų;
+
+8) reikalauti užtikrinti informacijos, sudarančios veterinarinės kontrolės subjekto komercinę paslaptį, slaptumą;
+
+9) reikalauti atlyginti neteisėta Valstybinės maisto ir veterinarijos tarnybos veika padarytą turtinę ir neturtinę žalą;
+
+10) įstatymų nustatyta tvarka apskųsti bet kokį Valstybinės maisto ir veterinarijos tarnybos (jos pareigūno) veiksmą ar neveikimą;
+
+11) naudotis kitomis šio ir kitų įstatymų suteiktomis teisėmis.
+
+3. Veterinarinės kontrolės subjektams draudžiama užsiimti nesąžininga, klaidinančia veikla, už kurią taikoma atsakomybė pagal Pašarų įstatymą, Maisto įstatymą, Lietuvos Respublikos mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymą, Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymą, Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymą ar Lietuvos Respublikos konkurencijos įstatymą.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 15 straipsnis. Gyvūnų užkrečiamųjų ligų kontrolės, prevencijos, šių ligų židinių ir epizootijų likvidavimo priemonės
 
 1. Gyvūnų laikytojai, įtarę, kad jų laikomi gyvūnai serga užkrečiamąja liga, nedelsdami praneša Valstybinei maisto ir veterinarijos tarnybai ar privačiam veterinarijos gydytojui ir imasi būtiniausių priemonių, kad liga neplistų.
 
-2. Gavęs pranešimą apie įtarimą, kad gyvūnas serga užkrečiamąja liga, ir įvertinęs riziką dėl gyvūnų užkrečiamosios ligos pavojaus, Valstybinės maisto ir veterinarijos tarnybos pareigūnas vyksta į gyvūnų laikymo vietą, tikslina diagnozę, ima mėginius ir siunčia juos laboratoriniams tyrimams, imasi priemonių, kad būtų išvengta gyvūnų užkrečiamosios ligos plitimo, įskaitant draudimą išvežti gyvūnus, gyvūninius produktus iš įtariamo židinio ir židinyje esantiems žmonėms išvykti už židinio teritorijos.
+2. Gavęs pranešimą apie įtarimą, kad gyvūnas serga užkrečiamąja liga, ir įvertinęs riziką dėl gyvūnų užkrečiamosios ligos pavojaus, Valstybinės maisto ir veterinarijos tarnybos pareigūnas vyksta į gyvūnų laikymo vietą, tikslina diagnozę, ima mėginius ir siunčia juos laboratoriniams tyrimams, imasi priemonių, kad būtų išvengta gyvūnų užkrečiamosios ligos plitimo, įskaitant draudimą išvežti gyvūnus, gyvūninius produktus, šalutinius gyvūninius produktus ir jų gaminius, genetinės medžiagos produktus, pašarus, pašarų priedus, veterinarinius vaistus, veterinarines priemones iš įtariamo židinio ir židinyje esantiems žmonėms išvykti už židinio teritorijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 3. Nustačiusi, kad gyvūnai serga užkrečiamąja liga, Valstybinė maisto ir veterinarijos tarnyba, atsižvelgusi į ligos sukėlėjo pavojingumą, plitimo savybes, vietos geografinę padėtį ir kitas gamtines sąlygas, nustato gyvūnų užkrečiamosios ligos židinio teritorijos ribas, apsaugos ir priežiūros zonas, prireikus – ligos buferinę zoną, likvidavimo, kontrolės, stebėsenos, prevencijos ir biologinės apsaugos priemones, įskaitant draudimą laikyti tam tikrus gyvūnus ar nurodymą juos paskersti, nugaišinti ar sunaikinti. Valstybinė maisto ir veterinarijos tarnyba, nustačiusi, kad gyvūnų laikytojas nevykdo nustatyto draudimo laikyti gyvūnus ar nurodymo juos paskersti, nugaišinti ar sunaikinti, organizuoja gyvūnų nugaišinimą ir sunaikinimą bei mėginių paėmimą gyvūnų užkrečiamajai ligai nustatyti. Valstybinės maisto ir veterinarijos tarnybos patirtas gyvūnų nugaišinimo ir sunaikinimo bei mėginių paėmimo užkrečiamajai ligai nustatyti išlaidas atlygina gyvūnų laikytojai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1611](../../pakeitimai/2018/XIII-1611.md), 2018-11-08, paskelbta TAR 2018-11-15, i. k. 2018-18506
 
-4. Valstybinė maisto ir veterinarijos tarnyba tvirtina gyvūnų užkrečiamųjų ligų kontrolės programas.
+4. Neteko galios nuo 2020-07-10
+Straipsnio dalies naikinimas:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 5. Kai gyvūnų užkrečiamosios ligos sukėlėjas yra pavojingas žmonėms, žmonių sveikatos apsaugos priemones nustato sveikatos apsaugos ministras arba jo įgaliota institucija.
 
 6. Jeigu būtina, Valstybinė maisto ir veterinarijos tarnyba kreipiasi į atitinkamos miesto ar jo rajono savivaldybės instituciją dėl papildomų apsaugos priemonių – policijos postų steigimo, keleivinių autobusų maršrutų pakeitimo, transporto srauto nukreipimo aplenkiant šio straipsnio 3 dalyje nurodytas teritorijas, gyventojų stebėjimo ir kitų priemonių. Atitinkamos savivaldybės institucija klausimus dėl papildomų apsaugos priemonių svarsto skubos tvarka ir per 24 valandas nuo Valstybinės maisto ir veterinarijos tarnybos kreipimosi priima sprendimą.
 
-7. Nustačius, kad gyvūnai serga užkrečiamąja liga, Valstybinės maisto ir veterinarijos tarnybos nurodymų gyvūnų užkrečiamosios ligos židiniui likviduoti privalo laikytis visi apsaugos ir priežiūros zonos teritorijose esantys fiziniai ir juridiniai asmenys bei kitos organizacijos ir jų filialai.
+7. Valstybinės maisto ir veterinarijos tarnybos nurodymų, duodamų pagal šio straipsnio 3 dalį, privalo laikytis visi apsaugos, priežiūros, ligos buferinės zonos teritorijose esantys fiziniai ir juridiniai asmenys, kitos organizacijos ar jų filialai, valstybės ir savivaldybės institucijos ir įstaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
-8. Valstybinės maisto ir veterinarijos tarnybos vadovas ar jo pavaduotojai gali įpareigoti skerdyklą ar veterinarinės kontrolės subjektus, nepaisant jų pavaldumo, paskersti gyvūnus ar perdirbti gyvūninius produktus laikantis veterinarijos reikalavimų, kai tai būtina gyvūnų užkrečiamosios ligos prevencijai ar tokios ligos židiniui likviduoti. Gyvūnų savininkams patirti nuostoliai kompensuojami Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka iš biudžeto lėšų.
+8. Valstybinės maisto ir veterinarijos tarnybos pareigūnai gali įpareigoti veterinarinės kontrolės subjektus paskersti gyvūnus ar perdirbti gyvūninius produktus, šalutinius gyvūninius produktus, pašarus laikantis veterinarijos reikalavimų, kai tai būtina gyvūnų užkrečiamosios ligos prevencijai ar tokios ligos židiniui likviduoti. Gyvūnų savininkams patirti nuostoliai kompensuojami Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais ir nustatyta tvarka iš biudžeto lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 9. Valstybinės maisto ir veterinarijos tarnybos pareigūno rašytiniu nurodymu, siekiant likviduoti gyvūnų užkrečiamąsias ligas ar išvengti jų plitimo, fiziniai ar juridiniai asmenys, kitos organizacijos ir jų filialai privalo saugiai sunaikinti pašarus ir jų priedus, veterinarinius vaistus, veterinarines priemones, šalutinius gyvūninius produktus teisės aktų nustatyta tvarka.
 
@@ -354,13 +392,17 @@ Straipsnio dalies pakeitimai:
 
 16 straipsnis. Ūkinių gyvūnų registravimo ir ženklinimo kontrolė
 
-1. Lietuvos Respublikoje privalomas visų ūkinių gyvūnų laikymo vietų registravimas, jose esančių galvijų, kiaulių, avių, ožkų, arklių apskaita ir ženklinimas.
+1. Lietuvos Respublikoje privalomas galvijų, kiaulių, avių, ožkų, arklinių šeimos gyvūnų laikymo vietų registravimas, laikomų galvijų, kiaulių, avių, ožkų, arklinių šeimos gyvūnų ženklinimas ir registravimas. Kitų ūkinių gyvūnų laikymo vietų ir jose laikomų ūkinių gyvūnų registravimas privalomas, jeigu dėl šių ūkinių gyvūnų jų laikytojai siekia valstybės paramos. Iš vienos galvijų, kiaulių, avių, ožkų, arklinių šeimos gyvūnų laikymo vietos perkelti į kitą galima tik paženklintus ir registruotus galvijus, kiaules, avis, ožkas, arklinių šeimos gyvūnus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 2. Šio straipsnio 1 dalyje nurodytų ūkinių gyvūnų laikymo vietų registravimo ir jose laikomų ūkinių gyvūnų apskaitos ir ženklinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
 3. Kiekvienas galvijų, kiaulių, avių, ožkų ar arklių laikytojas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka pildo laikomų ūkinių gyvūnų apskaitos žurnalą arba daro įrašus kompiuterinėje laikmenoje, atsako už turimų ūkinių gyvūnų ženklinimą, informacijos apie ūkinių gyvūnų skaičiaus pokytį pateikimą.
 
-4. Valstybinės veterinarinės kontrolės objektų atsakingi asmenys Valstybinės maisto ir veterinarijos tarnybos nustatyta tvarka teikia informaciją Valstybinei maisto ir veterinarijos tarnybai apie ūkinių gyvūnų perkėlimą ir kaitą.
+4. Šio straipsnio 1 dalyje nurodytų ūkinių gyvūnų laikytojai gyvūnų perkėlimo ir kaitos duomenis teikia Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 5. Valstybinė maisto ir veterinarijos tarnyba, nustačiusi galvijų, kiaulių, avių, ožkų, arklinių šeimos gyvūnų registravimo ir ženklinimo pažeidimų, atsižvelgdama į pažeidimų pobūdį ir mastą, gali taikyti galvijų, kiaulių, avių, ožkų, arklinių šeimos gyvūnų perkėlimo iš bandų, kuriose laikomi netinkamai paženklinti ar neženklinti galvijai, kiaulės, avys, ožkos, arklinių šeimos gyvūnai, apribojimus. Šie apribojimai panaikinami, kai pašalinami šioje dalyje nurodyti pažeidimai. Jeigu ūkinių gyvūnų laikytojai per nustatytą terminą negali įrodyti galvijų, kiaulių, avių, ožkų, arklinių šeimos gyvūnų atsekamumo, reikalingo užkrečiamųjų ligų kontrolei užtikrinti, Valstybinė maisto ir veterinarijos tarnyba nurodo gyvūnų laikytojams savo lėšomis atlikti užkrečiamųjų ligų tyrimus ir, atsižvelgdama į šių tyrimų rezultatus, leidžia jiems paskersti gyvūnus ir iš jų gautą mėsą suvartoti asmeninėms reikmėms arba įpareigoja juos gyvūnus nugaišinti ir sunaikinti neatlyginant patirtų nuostolių. Valstybinė maisto ir veterinarijos tarnyba, nustačiusi, kad gyvūnų laikytojai nevykdo nurodymų laikomus gyvūnus ištirti dėl užkrečiamosios ligos, paskersti arba nugaišinti ir sunaikinti, organizuoja šių gyvūnų nugaišinimą ir sunaikinimą bei mėginių paėmimą gyvūnų užkrečiamajai ligai nustatyti. Valstybinės maisto ir veterinarijos tarnybos patirtas gyvūnų nugaišinimo ir sunaikinimo bei mėginių paėmimo užkrečiamajai ligai nustatyti išlaidas atlygina gyvūnų laikytojai.
 Papildyta straipsnio dalimi:
@@ -391,11 +433,16 @@ Straipsnio pakeitimai:
 
 Medžioklės plotų naudotojai privalo užtikrinti tinkamą medžiojamųjų gyvūnų apdorojimą, maistui skirtos medžiojamųjų gyvūnų mėsos veterinarinį patikrinimą ir tinkamą šalutinių gyvūninių produktų tvarkymą.
 
-19 straipsnis. Valstybinės veterinarinės kontrolės principai
+19 straipsnis. Valstybinės veterinarinės priežiūros teisiniai pagrindai
 
-1. Valstybinė veterinarinė kontrolė atliekama reguliariai rizikos vertinimo pagrindu, be išankstinio įspėjimo pagal iš anksto sudarytas programas, kuriose numatomas tikrinimų dažnumas ir kontrolės pobūdis. Valstybinė veterinarinė kontrolė gali būti atliekama kilus įtarimui, kad buvo pažeisti šio įstatymo ir kitų teisės aktų reikalavimai.
+1. Valstybinė veterinarinė priežiūra atliekama vadovaujantis Reglamentu (ES) 2017/625 ir Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis tiek, kiek jos neprieštarauja Reglamentui (ES) 2017/625.
 
-2. Valstybinė veterinarinė kontrolė turi būti skaidri, efektyvi, nešališka, nuosekli ir proporcinga, valstybinės veterinarinės kontrolės metodai turi atitikti jos tikslus.
+2. Veterinarinės kontrolės subjektų, tvarkančių gyvūninius produktus, pašarus ir jų priedus, šalutinius gyvūninius produktus ir jų gaminius, genetinės medžiagos produktus, laikančių, naudojančių, vežančių gyvūnus ar jais prekiaujančių, valstybinei veterinarinei priežiūrai šio įstatymo nuostatos taikomos tiek, kiek jos neprieštarauja Pašarų įstatymo, Maisto įstatymo, Lietuvos Respublikos ūkinių gyvūnų veislininkystės įstatymo, Gyvūnų gerovės ir apsaugos įstatymo nuostatoms.
+
+3. Valstybinė maisto ir veterinarijos tarnyba užtikrina asmenų, kurie pranešė apie šio įstatymo ir kitų veterinarijos reikalavimus reglamentuojančių teisės aktų pažeidimus, asmens duomenų konfidencialumą ar anonimiškumą įstatymų ir kitų teisės aktų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 PENKTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -408,9 +455,26 @@ BAIGIAMOSIOS NUOSTATOS
 
 3. Valstybinę veterinarinę kontrolę ir valstybinę veterinarinę priežiūrą atliekantys pareigūnai, pažeidę šio įstatymo ir kitų teisės aktų reikalavimus, atsako įstatymų nustatyta tvarka.
 
+21 straipsnis. Komercinių paslapčių apsauga ir valstybinę veterinarinę priežiūrą atliekančių pareigūnų atsakomybė
+
+1. Veterinarinės kontrolės subjektai ar kiti asmenys, teikdami šiame įstatyme nustatytų reikalavimų pažeidimams tirti reikalingus dokumentus ar kitą informaciją Valstybinei maisto ir veterinarijos tarnybai arba kai tik sužino, kad Valstybinė maisto ir veterinarijos tarnyba turi dokumentų ar kitos informacijos, sudarančios jų komercinę paslaptį, gali pateikti Valstybinei maisto ir veterinarijos tarnybai prašymą dėl jų komercinių paslapčių apsaugos. Šiame prašyme turi būti aiškiai ir motyvuotai nurodyta, kurią informaciją Valstybinė maisto ir veterinarijos tarnyba turėtų laikyti veterinarinės kontrolės subjektų ar kitų asmenų komercine paslaptimi. Jeigu toks prašymas nėra pateikiamas, laikoma, kad Valstybinės maisto ir veterinarijos tarnybos turimuose dokumentuose nėra informacijos, sudarančios veterinarinės kontrolės subjektų ar kitų asmenų komercinę paslaptį.
+
+2. Valstybinė maisto ir veterinarijos tarnyba ar jos įgalioti pareigūnai ne vėliau kaip iki nutarimo ar kitokio galutinio sprendimo dėl nagrinėjamo klausimo priėmimo dienos priima sprendimą dėl prašymo tenkinimo ar atsisakymo jį tenkinti ir praneša veterinarinės kontrolės subjektui ar kitam asmeniui, jeigu priimamas sprendimas prašyme nurodytos informacijos nelaikyti komercine paslaptimi. Prašymas dėl komercinių paslapčių apsaugos netenkinamas, jeigu jame nurodyta informacija nelaikoma komercine paslaptimi pagal įstatymus arba turi įrodomosios reikšmės nustatant šiame įstatyme nustatytų reikalavimų pažeidimą. Šio prašymo nagrinėjimo metu veterinarinės kontrolės subjekto ar kito asmens prašyme nurodyta informacija laikoma komercinę paslaptį sudarančia informacija.
+
+3. Jeigu veterinarinės kontrolės subjektas ar kitas asmuo pateikia prašymą dėl komercinių paslapčių apsaugos, bet nenurodo, kurią konkrečią informaciją Valstybinė maisto ir veterinarijos tarnyba turi laikyti veterinarinės kontrolės subjekto ar kito asmens komercine paslaptimi, Valstybinė maisto ir veterinarijos tarnyba per 3 darbo dienas nuo prašymo gavimo Valstybinėje maisto ir veterinarijos tarnyboje dienos pareikalauja, kad prašymą pateikęs veterinarinės kontrolės subjektas ar kitas asmuo per Valstybinės maisto ir veterinarijos tarnybos nustatytą ne trumpesnį kaip 3 darbo dienų terminą nurodytų šią informaciją. Veterinarinės kontrolės subjektas ar kitas asmuo, kurio komercinę paslaptį sudarančią informaciją turi Valstybinė maisto ir veterinarijos tarnyba, gali būti įpareigotas per Valstybinės maisto ir veterinarijos tarnybos nustatytą terminą pateikti dokumento ar kitos informacijos išrašą be komercinę paslaptį sudarančios informacijos ir siekiamos apsaugoti informacijos aprašymą. Jeigu per nustatytą terminą veterinarinės kontrolės subjektas ar kitas asmuo nenurodo, kurią konkrečią informaciją Valstybinė maisto ir veterinarijos tarnyba turi laikyti komercine paslaptimi, nepateikia dokumento ar kitos informacijos išrašo be komercinę paslaptį sudarančios informacijos bei siekiamos apsaugoti informacijos aprašymo, laikoma, kad Valstybinės maisto ir veterinarijos tarnybos turima informacija nėra komercinę paslaptį sudaranti informacija.
+
+4. Valstybinė maisto ir veterinarijos tarnyba, spręsdama klausimą, ar informaciją laikyti veterinarinės kontrolės subjektų ar kitų asmenų komercine paslaptimi, atsižvelgia į galimą riziką žmonių, gyvūnų ar augalų sveikatai ar aplinkai ir tokios rizikos pobūdį, rimtumą ir mastą.
+
+5. Šio straipsnio nuostatos dėl komercinių paslapčių apsaugos taikomos ir pagal Reglamento (ES) 2017/625 37 straipsnį paskirtoms oficialiosioms laboratorijoms bei asmenims, turėjusiems darbo santykių su Valstybine maisto ir veterinarijos tarnyba arba pagal Reglamento (ES) 2017/625 37 straipsnį paskirtomis oficialiosiomis laboratorijomis, 3 metus po šių santykių pasibaigimo dienos.
+
+6. Valstybinės maisto ir veterinarijos tarnybos ir jos pareigūnų veiksmai ir sprendimai gali būti skundžiami įstatymų nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
+
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
-PIRMININKAS                                                                              VYTAUTAS LANDSBERGIS
+PIRMININKAS                                                                               VYTAUTAS LANDSBERGIS
 
 Vilnius, 1991 m. gruodžio 17 d.
 Nr. I-2110
@@ -421,17 +485,20 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1989 m. lapkričio 21 d. Tarybos direktyva 89/608/EEB dėl valstybių narių administracinės valdžios institucijų tarpusavio pagalbos ir jų bendradarbiavimo su Komisija, siekiant užtikrinti teisingą veterinarijos ir zootechnikos teisės aktų taikymą (OL 2004 m. specialusis leidimas, 2 skyrius, 4 tomas, p. 135).
+1. 1996 m. balandžio 29 d. Tarybos direktyva 96/22/EB dėl draudimo vartoti gyvulininkystėje tam tikras medžiagas, turinčias hormoninį ar tirostatinį poveikį, bei beta agonistus ir dėl direktyvų 81/602/EEB, 88/146/EEB ir 88/299/EEB panaikinimo.
 
-2. 1996 m. balandžio 29 d. Tarybos direktyva 96/22/EB dėl draudimo vartoti gyvulininkystėje tam tikras medžiagas, turinčias hormoninį ar tirostatinį poveikį, bei beta agonistus ir dėl direktyvų 81/602/EEB, 88/146/EEB ir 88/299/EEB panaikinimo (OL 2004 m. specialusis leidimas, 3 skyrius, 19 tomas, p. 64) su paskutiniais pakeitimais, padarytais 2008 m. lapkričio 19 d. Europos Parlamento ir Tarybos direktyva 2008/97/EB (OL 2008 L 318, p. 9).
+2. 1998 m. vasario 27 d. Komisijos reglamentas (EB) Nr. 494/98, nustatantis išsamias Tarybos reglamento (EB) Nr. 820/97 įgyvendinimo taisykles dėl minimalių administracinių sankcijų, taikomų įgyvendinant galvijų ženklinimo ir registravimo tvarką.
 
-3. 1998 m. vasario 27 d. Komisijos reglamentas (EB) Nr. 494/98, nustatantis išsamias Tarybos reglamento (EB) Nr. 820/97 įgyvendinimo taisykles dėl minimalių administracinių sankcijų, taikomų įgyvendinant galvijų ženklinimo ir registravimo tvarką (OL 2004 m. specialusis leidimas, 3 skyrius, 46 tomas, p. 12).
+3. 2001 m. lapkričio 6 d. Europos Parlamento ir Tarybos direktyva 2001/82/EB dėl Bendrijos kodekso, reglamentuojančio veterinarinius vaistus.
 
-4. 2002 m. sausio 28 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 178/2002, nustatantis maistui skirtų teisės aktų bendruosius principus ir reikalavimus, įsteigiantis Europos maisto saugos tarnybą ir nustatantis su maisto saugos klausimais susijusias procedūras (OL 2004 m. specialusis leidimas, 15 skyrius, 6 tomas, p. 463), su paskutiniais pakeitimais, padarytais 2009 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 596/2009 (OL 2009 L 188, p. 14).
+4. 2002 m. sausio 28 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 178/2002, nustatantis maistui skirtų teisės aktų bendruosius principus ir reikalavimus, įsteigiantis Europos maisto saugos tarnybą ir nustatantis su maisto saugos klausimais susijusias procedūras.
 
-5. 2002 m. gruodžio 16 d. Tarybos direktyva 2002/99/EB, nustatanti gyvūnų sveikatos taisykles, reglamentuojančias žmonėms skirtų gyvūninės kilmės produktų gamybą, perdirbimą, paskirstymą ir importą (OL 2004 m. specialusis leidimas, 3 skyrius, 38 tomas, p. 124).
+5. 2002 m. gruodžio 16 d. Tarybos direktyva 2002/99/EB, nustatanti gyvūnų sveikatos taisykles, reglamentuojančias žmonėms skirtų gyvūninės kilmės produktų gamybą, perdirbimą, paskirstymą ir importą.
 
-6. 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 882/2004 dėl oficialios kontrolės, kuri atliekama siekiant užtikrinti, kad būtų įvertinama, ar laikomasi pašarus ir maistą reglamentuojančių teisės aktų, gyvūnų sveikatos ir gerovės taisyklių (OL 2004 m. specialusis leidimas, 3 skyrius, 45 tomas, p. 200), su paskutiniais pakeitimais, padarytais 2009 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 596/2009 (OL 2009 L 188, p. 14).
+6. 2017 m. kovo 15 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/625 dėl oficialios kontrolės ir kitos oficialios veiklos, kuri vykdoma siekiant užtikrinti maisto ir pašarų srities teisės aktų bei gyvūnų sveikatos ir gerovės, augalų sveikatos ir augalų apsaugos produktų taisyklių taikymą, kuriuo iš dalies keičiami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 999/2001, (EB) Nr. 396/2005, (EB) Nr. 1069/2009, (EB) Nr. 1107/2009, (ES) Nr. 1151/2012, (ES) Nr. 652/2014, (ES) 2016/429 ir (ES) 2016/2031, Tarybos reglamentai (EB) Nr. 1/2005 ir (EB) Nr. 1099/2009 bei Tarybos direktyvos 98/58/EB, 1999/74/EB, 2007/43/EB, 2008/119/EB ir 2008/120/EB, ir kuriuo panaikinami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 854/2004 ir (EB) Nr. 882/2004, Tarybos direktyvos 89/608/EEB, 89/662/EEB, 90/425/EEB, 91/496/EEB, 96/23/EB, 96/93/EB ir 97/78/EB bei Tarybos sprendimas 92/438/EEB (Oficialios kontrolės reglamentas).
+
+Priedo pakeitimai:
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
 Pakeitimai:
 
@@ -464,3 +531,8 @@ Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 2 straipsnio, trečiojo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1611](../../pakeitimai/2018/XIII-1611.md), 2018-11-08, paskelbta TAR 2018-11-15, i. k. 2018-18506
 Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 15, 16 ir 17 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
+Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 2, 6, 7, 14, 15, 16 ir 19 straipsnių, antrojo skirsnio pavadinimo, priedo pakeitimo, 4 straipsnio pripažinimo netekusiu galios ir Įstatymo papildymo 21 straipsniu įstatymas
