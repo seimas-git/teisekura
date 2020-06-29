@@ -119,7 +119,9 @@ MOKESČIŲ TEISINIS REGLAMENTAVIMAS. MOKESČIŲ ĮSTATYMŲ ĮGYVENDINIMAS
 
 3. Lietuvos Respublikos Seimas turi užtikrinti, kad Lietuvos Respublikos mokesčių įstatymai, nustatantys naują mokestį, naują mokesčio tarifą, mokesčio lengvatą, sankcijas už mokesčių įstatymų pažeidimus arba iš esmės pakeičiantys apmokestinimo tam tikru mokesčiu tvarką ar apmokestinimo teisinio reglamentavimo bei taikymo principus, įsigaliotų ne anksčiau kaip po šešių mėnesių nuo jų paskelbimo dienos.
 
-4. Šio straipsnio 3 dalis netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimams bei teisės aktams, kurie derinami su Europos Sąjungos teisės aktų nuostatomis.
+4. Šio straipsnio 3 dalis netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimams, teisės aktams, kurie derinami su Europos Sąjungos teisės aktų nuostatomis, taip pat Lietuvos Respublikos mokesčių įstatymams, reikalingiems susidarius išskirtinėms aplinkybėms, kaip jos apibrėžtos Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3086](../../pakeitimai/2020/XIII-3086.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14361
 
 5. Visi Lietuvos Respublikos mokesčių teisės aktų prieštaravimai ar neaiškumai aiškinami mokesčių mokėtojo naudai.
 
@@ -3026,3 +3028,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 2, 38, 68, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2812](../../pakeitimai/2020/XIII-2812.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05693
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 88 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3086](../../pakeitimai/2020/XIII-3086.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14361
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 3 straipsnio pakeitimo įstatymas
