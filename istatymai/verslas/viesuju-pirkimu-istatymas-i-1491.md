@@ -651,7 +651,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 1) socialinei įmonei;
 
-2) neįgaliųjų socialinei įmonei;
+2) neteko galios nuo 2020-07-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2429](../../pakeitimai/2019/XIII-2429.md), 2019-09-19, paskelbta TAR 2019-10-09, i. k. 2019-16067
 
 3) tiekėjui, kuriame nuteistųjų, atliekančių arešto, terminuoto laisvės atėmimo ir laisvės atėmimo iki gyvos galvos bausmes, dirba daugiau kaip 50 procentų to tiekėjo metinio vidutinio sąrašuose esančių darbuotojų skaičiaus;
 
@@ -3717,3 +3719,8 @@ Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 10 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2814](../../pakeitimai/2020/XIII-2814.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05694
 Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 46 ir 72 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2429](../../pakeitimai/2019/XIII-2429.md), 2019-09-19, paskelbta TAR 2019-10-09, i. k. 2019-16067
+Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 23 straipsnio pakeitimo įstatymas
