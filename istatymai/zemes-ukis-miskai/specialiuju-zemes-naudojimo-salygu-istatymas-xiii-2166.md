@@ -179,7 +179,9 @@ ANTRASIS SKIRSNIS
 
 2) krašto apsaugai ir Lietuvos Respublikos valstybės sienos apsaugai;
 
-3) Lietuvos Respublikos valstybės saugumo departamento ir Vadovybės apsaugos departamento prie Vidaus reikalų ministerijos (toliau – Vadovybės apsaugos departamentas) saugomiems objektams;
+3) Lietuvos Respublikos valstybės saugumo departamento ir Lietuvos Respublikos vadovybės apsaugos tarnybos saugomiems objektams;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2921](../../pakeitimai/2020/XIII-2921.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10923
 
 4) valstybinių aerodromų apsaugos zonoms ir triukšmo apsauginėms zonoms;
 
@@ -2957,18 +2959,20 @@ KLAIPĖDOS VALSTYBINIO JŪRŲ UOSTO REZERVINĖSE TERITORIJOSE TAIKOMOS SPECIALIO
 2. Valstybės įmonė Klaipėdos valstybinio jūrų uosto direkcija nepritaria atitinkamam žemės valdos arba kitam projektui ar numatomai veiklai, jeigu šio straipsnio 1 dalyje nurodyti darbai ir (ar) veikla trukdys įgyvendinti Klaipėdos valstybinio jūrų uosto strategijos projektuose, teritorijų planavimo dokumentuose numatytus Klaipėdos valstybinio jūrų uosto infrastruktūros plėtros planus.
 
 IX SKYRIUS
-VADOVYBĖS APSAUGOS DEPARTAMENTO IR VALSTYBĖS SAUGUMO DEPARTAMENTO SAUGOMŲ OBJEKTŲ APSAUGA
+VADOVYBĖS APSAUGOS TARNYBOS IR VALSTYBĖS SAUGUMO DEPARTAMENTO SAUGOMŲ OBJEKTŲ APSAUGA
+Pakeistas skyriaus pavadinimas:
+[Nr. XIII-2921](../../pakeitimai/2020/XIII-2921.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10923
 
 PIRMASIS SKIRSNIS
-VADOVYBĖS APSAUGOS DEPARTAMENTO APSAUGOS ZONOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
+VADOVYBĖS APSAUGOS TARNYBOS APSAUGOS ZONOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
-127 straipsnis. Vadovybės apsaugos departamento saugomi objektai
+127 straipsnis. Vadovybės apsaugos tarnybos saugomi objektai
 
-Prie Vadovybės apsaugos departamento saugomų objektų priskiriami: Lietuvos Respublikos Prezidentūros, Lietuvos Respublikos Seimo, Vyriausybės pastatai, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Ministro Pirmininko rezidencijų pastatai su jiems priskirtais žemės sklypais ir priklausiniais.
+Prie Vadovybės apsaugos tarnybos saugomų objektų priskiriami: Lietuvos Respublikos Prezidentūros, Lietuvos Respublikos Seimo, Vyriausybės pastatai, Respublikos Prezidento, Lietuvos Respublikos Ministro Pirmininko rezidencijų pastatai su jiems priskirtais žemės sklypais ir priklausiniais.
 
-128 straipsnis. Specialiosios žemės naudojimo sąlygos Vadovybės apsaugos departamento saugomų objektų apsaugos zonose
+128 straipsnis. Specialiosios žemės naudojimo sąlygos Vadovybės apsaugos tarnybos saugomų objektų apsaugos zonose
 
-1. Vadovybės apsaugos departamento saugomų objektų apsaugos zonose draudžiama:
+1. Vadovybės apsaugos tarnybos saugomų objektų apsaugos zonose draudžiama:
 
 1) statyti visuomeninės paskirties pastatus, dėl kurių gali padidėti transporto priemonių ir (ar) žmonių srautai;
 
@@ -2978,7 +2982,7 @@ Prie Vadovybės apsaugos departamento saugomų objektų priskiriami: Lietuvos Re
 
 4) statyti statinius, kurių aukštis viršija Vyriausybės nustatytą maksimalų aukštį.
 
-2. Vadovybės apsaugos departamento saugomų objektų apsaugos zonose, Statybos įstatyme, Vyriausybės ar Vyriausybės įgaliotos institucijos nustatyta tvarka negavus Vadovybės apsaugos departamento pritarimo projektui ar numatomai veiklai, draudžiama:
+2. Vadovybės apsaugos tarnybos saugomų objektų apsaugos zonose, Statybos įstatyme, Vyriausybės ar Vyriausybės įgaliotos institucijos nustatyta tvarka negavus Vadovybės apsaugos tarnybos pritarimo projektui ar numatomai veiklai, draudžiama:
 
 1) statyti ar rekonstruoti statinius, išskyrus statinius, kurių statyba (įrengimas) draudžiama (draudžiamas) pagal šio straipsnio 1 dalį;
 
@@ -2986,7 +2990,10 @@ Prie Vadovybės apsaugos departamento saugomų objektų priskiriami: Lietuvos Re
 
 3) sudaryti žemės sklypų ir (ar) statinių perleidimo, nuomos ar panaudos sandorius.
 
-3. Vadovybės apsaugos departamentas nepritaria projektui, numatomai veiklai ar sandoriui, jeigu šio straipsnio 2 dalyje nurodyti darbai (sandoriai) trukdys atlikti Vadovybės apsaugos departamento funkcijas ir kels grėsmę saugomų asmenų ar objektų saugumui ir (ar) sudarys prielaidas šiai grėsmei kilti.
+3. Vadovybės apsaugos tarnyba nepritaria projektui, numatomai veiklai ar sandoriui, jeigu šio straipsnio 2 dalyje nurodyti darbai (sandoriai) trukdys atlikti Vadovybės apsaugos tarnybos funkcijas ir kels grėsmę saugomų asmenų ar objektų saugumui ir (ar) sudarys prielaidas šiai grėsmei kilti.
+
+Skirsnio pakeitimai:
+[Nr. XIII-2921](../../pakeitimai/2020/XIII-2921.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10923
 
 ANTRASIS SKIRSNIS
 VALSTYBĖS SAUGUMO DEPARTAMENTO SAUGOMŲ OBJEKTŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -3245,7 +3252,9 @@ Pakeisti šio įstatymo II skyriaus antrąjį skirsnį ir jį išdėstyti taip:
 
 2) krašto apsaugai ir Lietuvos Respublikos valstybės sienos apsaugai;
 
-3) Lietuvos Respublikos valstybės saugumo departamento ir Vadovybės apsaugos departamento prie Vidaus reikalų ministerijos (toliau – Vadovybės apsaugos departamentas) saugomiems objektams;
+3) Lietuvos Respublikos valstybės saugumo departamento ir Lietuvos Respublikos vadovybės apsaugos tarnybos saugomiems objektams;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2921](../../pakeitimai/2020/XIII-2921.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10923
 
 4) valstybinių aerodromų apsaugos zonoms ir triukšmo apsauginėms zonoms;
 
@@ -4136,3 +4145,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 66, 73, 74, 75, 77, 78, 79, 81 ir 97 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2921](../../pakeitimai/2020/XIII-2921.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10923
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 7 straipsnio, IX skyriaus pavadinimo, IX skyriaus pirmojo skirsnio ir 142 straipsnio pakeitimo įstatymas
