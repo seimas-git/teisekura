@@ -25,6 +25,13 @@ BENDROSIOS NUOSTATOS
 
 5. Šis įstatymas suderintas su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
 
+11 straipsnis. Įstatymo keitimas
+
+Šis įstatymas negali būti keičiamas nuo eilinių savivaldybių tarybų rinkimų datos paskelbimo dienos iki rinkimų galutinių rezultatų paskelbimo arba rinkimų rezultatų pripažinimo negaliojančiais dienos, išskyrus atvejus, kai reikia įgyvendinti Konstitucinio Teismo nutarimą arba Europos Sąjungos teisės aktą.
+
+Papildyta straipsniu:
+[Nr. XIII-1587](../../pakeitimai/2018/XIII-1587.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18201
+
 2 straipsnis. Visuotinė rinkimų teisė
 
 1. Teisę rinkti savivaldybės tarybos narius turi nuolatiniai šios savivaldybės gyventojai, kuriems rinkimų dieną yra sukakę 18 metų (toliau – rinkėjai). Savivaldybių tarybų rinkimuose (toliau – rinkimai) nedalyvauja asmenys, teismo pripažinti neveiksniais.
