@@ -48,7 +48,9 @@ BENDROSIOS NUOSTATOS
 
 11. Šeima – sutuoktiniai, asmenys, sudarę registruotos partnerystės sutartį, ir, jeigu turi, jų vaikas (vaikai) iki 18 metų ar (ir) vaikas (vaikai) iki 18 metų, kuriam (kuriems) nustatyta nuolatinė globa (rūpyba), taip pat susituokęs asmuo ir su juo teismo sprendimu dėl sutuoktinių gyvenimo skyrium likęs (likę) gyventi jų vaikas (vaikai) iki 18 metų ar (ir) vaikas (vaikai) iki 18 metų, kuriam (kuriems) nustatyta nuolatinė globa (rūpyba), arba vienas iš tėvų, globėjų (rūpintojų) ir jo vaikas (vaikai) iki 18 metų ar (ir) vaikas (vaikai) iki 18 metų, kuriam (kuriems) nustatyta nuolatinė globa (rūpyba), asmenys, teismo sprendimu pripažinti šeimos nariais. Į šeimos sudėtį taip pat įskaitomi nesusituokę ir savo vaikų neauginantys pilnamečiai vaikai iki 24 metų ir (ar) pilnamečiai vaikai iki 24 metų, kuriems iki pilnametystės buvo nustatyta rūpyba, kurie mokosi bendrojo ugdymo mokyklose, profesinio mokymo įstaigose, aukštosiose mokyklose, bendrojo ugdymo mokyklas ar profesinio mokymo įstaigas baigę pilnamečiai vaikai ir (ar) pilnamečiai vaikai, kuriems iki pilnametystės buvo nustatyta rūpyba, nuo bendrojo ugdymo mokyklų ar profesinio mokymo įstaigų baigimo dienos iki tų pačių metų rugsėjo 1 dienos, neįgalieji, gyvenantys kartu su savo tėvais, taip pat globėjai (rūpintojai) su kartu gyvenančiais globojamais (rūpinamais) asmenimis, kuriems yra nustatyta globa (rūpyba), kartu gyvenantys sutuoktinių, asmenų, sudariusių registruotos partnerystės sutartį, ar asmens tėvai, jeigu visi šie asmenys yra nurodyti prašyme suteikti paramą būstui įsigyti ar išsinuomoti.
 
-12. Tinkamas būstas – būstas, kurio vienam asmeniui ar šeimos nariui tenkantis naudingasis plotas, vertinamas mokant būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensaciją, yra ne mažesnis kaip 8 kvadratiniai metrai.
+12. Tinkamas būstas – būstas, kurio vienam asmeniui ar šeimos nariui tenkantis naudingasis plotas, vertinamas moka         nt būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensaciją, yra ne mažesnis kaip 10 kvadratinių metrų ir ne didesnis kaip 14 kvadratinių metrų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 13. Valstybės iš dalies kompensuojamas būsto kreditas – kredito davėjo, įrašyto į viešąjį kredito davėjų sąrašą (toliau – kredito davėjas), pagal kreditavimo sutartį asmenims ir šeimoms, atitinkantiems šiame įstatyme nustatytus reikalavimus, skolinami pinigai būstui įsigyti – būstui pirkti ar (ir) statyti – arba nuosavybės teise turimam būstui rekonstruoti. Pagal šį įstatymą dalis valstybės iš dalies kompensuojamo būsto kredito gali būti panaudota žemės sklypui, kuriame yra arba planuojamas statyti būstas, pirkti.
 
@@ -119,7 +121,9 @@ UŽ PARAMĄ BŪSTUI ĮSIGYTI AR IŠSINUOMOTI ATSAKINGOS INSTITUCIJOS. PARAMOS B�
 
 4. Socialinio būsto fondo plėtra finansuojama iš valstybės biudžeto, savivaldybės biudžeto, savivaldybės būsto pardavimo ir kitų teisėtai gautų lėšų, kurios naudojamos vadovaujantis šiuo įstatymu, savivaldybės tarybos patvirtinta socialinio būsto fondo plėtros programa arba kitais savivaldybės strateginio planavimo dokumentais, kuriuose numatyta socialinio būsto fondo plėtra.
 
-5. Būstų nuoma ne trumpesniam kaip 5 metų laikotarpiui iš fizinių ar juridinių asmenų Vilniaus miesto ar rajono, Kauno miesto, Klaipėdos miesto, Palangos miesto ar Neringos savivaldybėms finansuojama iš valstybės biudžeto apmokant 70 procentų išsinuomotų būstų nuomos kainos, kitoms savivaldybėms – 80 procentų išsinuomotų būstų nuomos kainos. Valstybės biudžeto lėšos, skirtos būstų nuomai iš fizinių ar juridinių asmenų apmokėti, savivaldybių biudžetams paskirstomos, pervedamos, tikslinamos, naudojamos ir už jas atsiskaitoma socialinės apsaugos ir darbo ministro nustatyta tvarka.
+5. Būstų nuoma ne trumpesniam kaip 5 metų laikotarpiui iš fizinių ar juridinių asmenų Vilniaus miesto ar rajono, Kauno miesto, Klaipėdos miesto, Palangos miesto ar Neringos savivaldybėms finansuojama iš valstybės biudžeto apmokant 70 procentų išsinuomotų būstų nuomos kainos, kitoms savivaldybėms – 80 procentų išsinuomotų būstų nuomos kainos, užtikrinant šioje dalyje nurodytos būstų nuomos savivaldybėse finansavimą pagal poreikį. Valstybės biudžeto lėšos, skirtos būstų nuomai iš fizinių ar juridinių asmenų apmokėti, savivaldybių biudžetams paskirstomos, pervedamos, tikslinamos, naudojamos ir už jas atsiskaitoma socialinės apsaugos ir darbo ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 6. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijoms administruoti iš valstybės biudžeto specialiosios tikslinės dotacijos savivaldybių biudžetams panaudojama ne daugiau kaip 4 procentai būsto nuomos ar išperkamosios būsto nuomos mokesčio daliai kompensuoti skiriamų lėšų. Konkretų būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijoms administruoti skiriamų lėšų dydį procentais, šių lėšų paskirstymo, pervedimo, tikslinimo, naudojimo ir atsiskaitymo už jų panaudojimą tvarką nustato socialinės apsaugos ir darbo ministras.
 
@@ -184,7 +188,9 @@ Teisę į būsto nuomos mokesčio dalies kompensaciją turi asmenys ir šeimos, 
 
 2) neturi Lietuvos Respublikos teritorijoje nuosavybės teise būsto arba nuosavybės teise turimas būstas, Nekilnojamojo turto kadastro duomenimis, yra fiziškai nusidėvėjęs daugiau kaip 60 procentų, arba nuosavybės teise turimo būsto naudingasis plotas, tenkantis vienam asmeniui ar šeimos nariui, yra mažesnis kaip 10 kvadratinių metrų arba mažesnis kaip 14 kvadratinių metrų, jeigu šeimoje yra neįgalusis arba asmuo, sergantis sunkia lėtinės ligos, įrašytos į Vyriausybės ar jos įgaliotos institucijos patvirtintą sąrašą, forma;
 
-3) šio įstatymo 17 straipsnio 1 dalyje nustatyta tvarka išsinuomojo fiziniams ar juridiniams asmenims (išskyrus savivaldybes) priklausantį tinkamą būstą.
+3) šio įstatymo 17 straipsnio 1 dalyje nustatyta tvarka išsinuomojo fiziniams ar juridiniams asmenims (išskyrus savivaldybes) priklausantį būstą.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 11 straipsnis. Asmenų ir šeimų vertinamų pajamų ir turto metiniai dydžiai, pagal kuriuos nustatoma teisė į paramą būstui įsigyti ar išsinuomoti
 
@@ -229,7 +235,9 @@ PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI TEIKIMO TVARKA IR SĄLYGOS
 
 2. Valstybės iš dalies kompensuojamus būsto kreditus pageidaujantys teikti kredito davėjai su Socialinės apsaugos ir darbo ministerija ar jos įgaliota institucija sudaro sutartis dėl valstybės iš dalies kompensuojamų būsto kreditų teikimo (subsidijų finansavimo) tvarkos. Sutartyse turi būti nustatyti šių kreditų teikimo metiniai limitai, valstybės iš dalies kompensuojamo būsto kredito dalies (subsidijos) apmokėjimo tvarka ir reikalavimas įregistruoti hipoteką už valstybės iš dalies kompensuojamą būsto kreditą įsigyjamam būstui.
 
-3. Valstybės iš dalies kompensuojamų būsto kreditų teikimo metinius limitus kredito davėjams nustato socialinės apsaugos ir darbo ministras, atsižvelgdamas į šių kreditų davėjų skaičių ir valstybės biudžeto asignavimus valstybės iš dalies kompensuojamiems būsto kreditams teikti, įvertindamas kiekvieno kredito davėjo suteiktų būsto kreditų kiekį per praėjusius kalendorinius metus.
+3. Valstybės iš dalies kompensuojamų būsto kreditų teikimo bendrą metinį limitą nustato socialinės apsaugos ir darbo ministras, atsižvelgdamas į valstybės biudžeto asignavimus valstybės iš dalies kompensuojamiems būsto kreditams teikti.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 4. Valstybės iš dalies kompensuojamų būsto kreditų suma neturi būti didesnė kaip:
 
@@ -277,7 +285,9 @@ PARAMOS BŪSTUI ĮSIGYTI AR IŠSINUOMOTI TEIKIMO TVARKA IR SĄLYGOS
 
 4. Socialinio būsto fondo plėtra vykdoma statant naujus arba rekonstruojant ir pritaikant būsto paskirčiai esamus pastatus, perkant ar kitokiu būdu įsigyjant gyvenamuosius namus, jų dalis, butus, ne trumpesniam kaip 5 metų laikotarpiui išsinuomojant fiziniams ar juridiniams asmenims priklausančius būstus, taip pat savivaldybėms Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme nustatyta tvarka perimant valstybės reikmėms nereikalingas laisvas gyvenamąsias patalpas arba gyvenamąsias patalpas, kuriose gyvena asmenys ir šeimos, atitinkantys šio įstatymo 9 straipsnio 1 dalyje nustatytus reikalavimus.
 
-5. Savivaldybės būstas, atsižvelgiant į socialinio būsto poreikį, savivaldybės tarybos sprendimu įrašomas į socialinio būsto fondą ir naudojamas teisę į socialinio būsto nuomą turintiems asmenims ir šeimoms aprūpinti būstu.
+5. Savivaldybės būstas, atsižvelgiant į socialinio būsto poreikį, savivaldybės tarybos ar jos įgaliotos savivaldybės administracijos sprendimu įrašomas į socialinio būsto fondą ir naudojamas teisę į socialinio būsto nuomą turintiems asmenims ir šeimoms aprūpinti būstu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 6. Savivaldybės būstas, nuomojamas teisę į socialinio būsto nuomą turintiems asmenims ir šeimoms, negali būti parduodamas ar kitaip perleidžiamas kitų asmenų nuosavybėn.
 
@@ -333,7 +343,9 @@ Papildyta straipsnio dalimi:
 
 5) asmeniui ar šeimai jau išnuomotas socialinis būstas ar mokama išperkamosios būsto nuomos mokesčio dalies kompensacija, išskyrus atvejus, kai asmuo ar šeima, gyvenantys savivaldybės išnuomotame socialiniame būste, turi teisę į socialinio būsto nuomos sąlygų pagerinimą;
 
-6) asmuo ar šeima savivaldybės administracijos nustatytu laiku be svarbių priežasčių du kartus neišreiškė rašytinio sutikimo ar nesutikimo nuomotis jiems siūlomą socialinį būstą, atitinkantį jų prašyme nurodytus socialinio būsto reikalavimus, susijusius su vietove, kurioje yra socialinis būstas, ar namo, kuriame yra socialinis būstas, aukštu. Savivaldybės administracija antrą pasiūlymą dėl to paties socialinio būsto nuomos turi pateikti ne anksčiau kaip po 10 darbo dienų nuo pirmo pasiūlymo pateikimo dienos;
+6) asmuo ar šeima savivaldybės administracijos nustatytu laiku be svarbių priežasčių du kartus neišreiškė rašytinio sutikimo ar nesutikimo nuomotis jiems siūlomą socialinį būstą arba asmuo ar šeima savivaldybės administracijos nustatytu laiku be svarbių priežasčių du kartus neišreiškė rašytinio sutikimo ar nesutikimo nuomotis jiems siūlomą socialinį būstą, atitinkantį jų prašyme nurodytus socialinio būsto reikalavimus, susijusius su vietove, kurioje yra socialinis būstas, ar namo, kuriame yra socialinis būstas, aukštu. Savivaldybės administracija antrą pasiūlymą dėl to paties socialinio būsto nuomos turi pateikti ne anksčiau kaip po 10 darbo dienų nuo pirmo pasiūlymo pateikimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 7) jiems yra suteiktas valstybės iš dalies kompensuojamas būsto kreditas;
 
@@ -367,7 +379,11 @@ Papildyta straipsnio dalimi:
 
 8) šeimoms, auginančioms vaikus ar (ir) vaikus, kuriems nustatyta nuolatinė globa (rūpyba), kai ne mažiau kaip dviem iš jų yra nustatytas sunkus neįgalumo lygis;
 
-9) šeimoms, kuriose ne mažiau kaip dviem šeimos nariams yra nustatytas 0–25 procentų darbingumo lygis ir (ar) didelių specialiųjų poreikių lygis, kai šeimos nariai yra sukakę senatvės pensijos amžių.
+9) šeimoms, kuriose ne mažiau kaip dviem šeimos nariams yra nustatytas 0–25 procentų darbingumo lygis ir (ar) didelių specialiųjų poreikių lygis, kai šeimos nariai yra sukakę senatvės pensijos amžių;
+
+10) likusiems be tėvų globos asmenims, palikusiems socialinės globos, grupinio gyvenimo ir (ar) savarankiško gyvenimo namus.
+Papildyta straipsnio punktu:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 9. Savivaldybės tarybos nustatyta tvarka informacija apie šio straipsnio 8 dalyje nurodytais atvejais išnuomotus socialinius būstus skelbiama savivaldybės interneto svetainėje.
 
@@ -375,7 +391,9 @@ Papildyta straipsnio dalimi:
 
 17 straipsnis. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensavimo tvarka
 
-1. Asmenys ir šeimos, turintys teisę į būsto nuomos mokesčio dalies kompensaciją ir (ar) į išperkamosios būsto nuomos mokesčio dalies kompensaciją, šio įstatymo 7 straipsnyje nustatyta tvarka kreipiasi į savivaldybės administraciją dėl būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos, pateikdami pagal Civiliniame kodekse nustatytas sąlygas ne trumpiau kaip vieniems metams sudarytą būsto nuomos ar išperkamosios būsto nuomos sutartį, pagal kurią išsinuomoja fiziniams ar juridiniams asmenims (išskyrus savivaldybes) priklausantį tinkamą būstą, esantį savivaldybės, kurioje asmuo ar šeima yra deklaravę savo gyvenamąją vietą, o jeigu deklaruotos gyvenamosios vietos neturi, – savivaldybės, kurioje yra įtraukti į gyvenamosios vietos nedeklaravusių asmenų apskaitą, teritorijoje. Būsto nuomos ar išperkamosios būsto nuomos sutartis privalo būti įregistruota Lietuvos Respublikos nekilnojamojo turto registre.
+1. Asmenys ir šeimos, turintys teisę į būsto nuomos mokesčio dalies kompensaciją ir (ar) į išperkamosios būsto nuomos mokesčio dalies kompensaciją, šio įstatymo 7 straipsnyje nustatyta tvarka kreipiasi į savivaldybės administraciją dėl būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos, pateikdami pagal Civiliniame kodekse nustatytas sąlygas ne trumpiau kaip vieniems metams sudarytą būsto nuomos ar išperkamosios būsto nuomos sutartį, pagal kurią išsinuomoja fiziniams ar juridiniams asmenims (išskyrus savivaldybes) priklausantį būstą, esantį savivaldybės, kurioje asmuo ar šeima yra deklaravę savo gyvenamąją vietą, o jeigu deklaruotos gyvenamosios vietos neturi, – savivaldybės, kurioje yra įtraukti į gyvenamosios vietos nedeklaravusių asmenų apskaitą, teritorijoje. Būsto nuomos ar išperkamosios būsto nuomos sutartis privalo būti įregistruota Lietuvos Respublikos nekilnojamojo turto registre.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 2. Savivaldybės administracija sprendimą dėl būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos mokėjimo priima ne vėliau kaip per 30 kalendorinių dienų nuo asmens ar šeimos kreipimosi dėl būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos mokamos už laikotarpį nuo būsto nuomos ar išperkamosios būsto nuomos sutarties sudarymo dienos, jeigu savivaldybės administracija priėmė sprendimą mokėti būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensaciją, bet ne anksčiau kaip nuo asmens ar šeimos kreipimosi dėl būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos.
 
@@ -387,11 +405,14 @@ Papildyta straipsnio dalimi:
 
 18 straipsnis. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydis
 
-1. Asmenims ir šeimoms, turintiems teisę į būsto nuomos mokesčio dalies kompensaciją pagal šio įstatymo 10 straipsnį ar į išperkamosios būsto nuomos mokesčio dalies kompensaciją pagal šio įstatymo 8 straipsnį, būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydis nustatomas pagal būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies bazinį dydį, kurį nustato socialinės apsaugos ir darbo ministras, vadovaudamasis Vyriausybės patvirtinta Savivaldybės būsto, socialinio būsto nuomos mokesčių ir būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydžio apskaičiavimo metodika.
+1. Asmenims ir šeimoms, turintiems teisę į būsto nuomos mokesčio dalies kompensaciją pagal šio įstatymo 10 straipsnį ar į išperkamosios būsto nuomos mokesčio dalies kompensaciją pagal šio įstatymo 8 straipsnį, būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydis nustatomas pagal bazinį būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydį, kurį nustato socialinės apsaugos ir darbo ministras, vadovaudamasis Vyriausybės patvirtinta Savivaldybės būsto, socialinio būsto nuomos mokesčių ir būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydžio apskaičiavimo metodika, ir kuris negali būti mažesnis negu Vyriausybės nustatytas minimalus bazinis būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydis.
 
-2. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydis perskaičiuojamas pagal Vyriausybės patvirtintą bazinio būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydžio perskaičiavimo koeficientą, nustatomą pagal vidutines būsto nuomos rinkos kainas, ir atsižvelgiant į valstybės biudžeto galimybes gali būti perskaičiuojamas įvertinus vartotojų kainų indekso, kainų ir gyventojų pajamų pokyčius, kai šie pokyčiai didesni kaip 3 procentai.
+2. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydis perskaičiuojamas pagal Vyriausybės patvirtintą bazinio būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydžio perskaičiavimo koeficientą, nustatomą pagal vidutines būsto nuomos rinkos kainas, šeimos narių skaičių, ir atsižvelgiant į valstybės biudžeto galimybes gali būti perskaičiuojamas įvertinus vartotojų kainų indekso, kainų ir gyventojų pajamų pokyčius, kai šie pokyčiai didesni kaip 3 procentai.
 
 3. Vyriausybė, tvirtindama šio straipsnio 2 dalyje nurodytą koeficientą, turi užtikrinti, kad būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos dydis būtų ne mažesnis kaip 50 procentų rinkos vidutinio nuomos mokesčio, apskaičiuoto asmeniui pagal tinkamo būsto naudingojo ploto normatyvą. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacija negali viršyti būsto nuomos ar išperkamosios būsto nuomos mokesčio dydžio.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
 
 19 straipsnis. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensacijos mokėjimo nutraukimo ir sustabdymo pagrindai
 
@@ -584,3 +605,8 @@ Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymo Nr. XII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2752](../../pakeitimai/2019/XIII-2752.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21602
 Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymo Nr. XII-1215 14 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2885](../../pakeitimai/2020/XIII-2885.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10373
+Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymo Nr. XII-1215 2, 5, 10, 12, 14, 16, 17, 18 ir 29 straipsnių pakeitimo įstatymas
