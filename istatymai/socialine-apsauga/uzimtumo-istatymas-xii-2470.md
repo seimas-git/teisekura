@@ -543,7 +543,9 @@ Straipsnio pakeitimai:
 
 2) atsiranda ne ilgesnės kaip 6 mėnesių trukmės terminuoti darbo santykiai ar darbo santykiams prilyginti teisiniai santykiai arba bedarbis pradeda individualią veiklą ir ją vykdo ne ilgiau kaip 6 mėnesius;
 
-3) bedarbis atlieka privalomąją pradinę karo tarnybą ar alternatyviąją krašto apsaugos tarnybą arba bedarbis, kuris yra karys savanoris, kitas aktyviojo rezervo karys ar parengtojo rezervo karys, pašaukiamas į pratybas, mokymus ar vykdyti tarnybos užduočių, kai už tarnybos dienas jam mokamas atlyginimas;
+3) bedarbis atlieka privalomąją pradinę karo tarnybą, savanorišką nenuolatinę karo tarnybą ar alternatyviąją krašto apsaugos tarnybą arba bedarbis, kuris yra karys savanoris, kitas aktyviojo rezervo karys ar parengtojo rezervo karys, pašaukiamas į pratybas, mokymus ar vykdyti tarnybos užduočių, kai už tarnybos dienas jam mokamas atlyginimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2878](../../pakeitimai/2020/XIII-2877.md), 2020-04-30, paskelbta TAR 2020-05-07, i. k. 2020-09848
 
 4) bedarbis dalyvauja psichologinės socialinės reabilitacijos priemonėse, aktyvinimo ir socializacijos projektuose ar programose.
 
@@ -1407,7 +1409,7 @@ Straipsnio punkto pakeitimai:
 
 3) įdarbinto asmens darbo sutartyje keičiama darbo vieta ar funkcijos be Užimtumo tarnybos sutikimo (šiuo atveju darbo vieta laikoma panaikinta nuo darbo vietos ar funkcijų pakeitimo dienos);
 
-4) šio įstatymo 25 straipsnio 1, 2, 6 ar 8 punkte nurodytas bedarbis, pradėjęs savo verslą sau įsteigtoje darbo vietoje, ilgiau kaip 120 dienų iš eilės arba daugiau kaip 140 dienų per pastaruosius 12 mėnesių nevykdo veiklos, išskyrus atvejus, kai bedarbis, pradėjęs savo verslą sau įsteigtoje darbo vietoje, informuoja Užimtumo tarnybą, kad ilgiau kaip 120 dienų iš eilės arba daugiau kaip 140 dienų per pastaruosius 12 mėnesių nevykdys veiklos dėl nėštumo ir gimdymo atostogų, tėvystės atostogų ir (arba) atostogų vaikui prižiūrėti arba privalomosios pradinės karo tarnybos ar alternatyviosios krašto apsaugos tarnybos atlikimo, nurodydamas veiklos nevykdymo laikotarpį. Įsteigtos darbo vietos išlaikymo ne mažiau kaip 36 mėnesius laikotarpis šiame punkte nurodytais atvejais pratęsiamas tiek, kiek trunka veiklos nevykdymo laikotarpis;
+4) šio įstatymo 25 straipsnio 1, 2, 6 ar 8 punkte nurodytas bedarbis, pradėjęs savo verslą sau įsteigtoje darbo vietoje, ilgiau kaip 120 dienų iš eilės arba daugiau kaip 140 dienų per pastaruosius 12 mėnesių nevykdo veiklos, išskyrus atvejus, kai bedarbis, pradėjęs savo verslą sau įsteigtoje darbo vietoje, informuoja Užimtumo tarnybą, kad ilgiau kaip 120 dienų iš eilės arba daugiau kaip 140 dienų per pastaruosius 12 mėnesių nevykdys veiklos dėl nėštumo ir gimdymo atostogų, tėvystės atostogų ir (arba) atostogų vaikui prižiūrėti arba privalomosios pradinės karo tarnybos, savanoriškos nenuolatinės karo tarnybos ar alternatyviosios krašto apsaugos tarnybos atlikimo, nurodydamas veiklos nevykdymo laikotarpį. Įsteigtos darbo vietos išlaikymo ne mažiau kaip 36 mėnesius laikotarpis šiame punkte nurodytais atvejais pratęsiamas tiek, kiek trunka veiklos nevykdymo laikotarpis;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2878](../../pakeitimai/2020/XIII-2877.md), 2020-04-30, paskelbta TAR 2020-05-07, i. k. 2020-09848
 
