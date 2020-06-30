@@ -90,7 +90,9 @@ Papildyta straipsnio dalimi:
 
 5) Lietuvos Respublikos teismai, Nacionalinė teismų administracija;
 
-6) Lietuvos Respublikos generalinė prokuratūra, teritorinės prokuratūros, Lietuvos Respublikos valstybės saugumo departamentas, jo teritorinės įstaigos ir specialios paskirties įstaigos prie Lietuvos Respublikos valstybės saugumo departamento, Lietuvos Respublikos specialiųjų tyrimų tarnyba ir jos teritoriniai padaliniai, Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos, teritorinės ir specializuotos policijos įstaigos;
+6) Lietuvos Respublikos generalinė prokuratūra, teritorinės prokuratūros, Lietuvos Respublikos valstybės saugumo departamentas, jo teritorinės įstaigos ir specialios paskirties įstaigos prie Lietuvos Respublikos valstybės saugumo departamento, Lietuvos Respublikos specialiųjų tyrimų tarnyba ir jos teritoriniai padaliniai, Lietuvos Respublikos vadovybės apsaugos tarnyba, Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos ir kitos policijos įstaigos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2922](../../pakeitimai/2020/XIII-2922.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10929
 
 7) Lietuvos Respublikos diplomatinės atstovybės, konsulinės įstaigos ir šių atstovybių bei įstaigų padaliniai, taip pat specialiosios misijos, esančios užsienio valstybėse;
 
@@ -370,7 +372,7 @@ Straipsnio pakeitimai:
 2. Lietuvos valstybės herbo išniekinimas baudžiamas įstatymų nustatyta tvarka.
 
 LIETUVOS RESPUBLIKOS
-AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                           V.LANDSBERGIS
+AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                                            V.LANDSBERGIS
 
 Vilnius, 1990 m. balandžio 10 d.
 Nr. I-130
@@ -487,3 +489,8 @@ Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2139](../../pakeitimai/2019/XIII-2139.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09398
 Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstatymo Nr. I-130 2, 8 ir 10 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2922](../../pakeitimai/2020/XIII-2922.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10929
+Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstatymo Nr. I-130 5 straipsnio pakeitimo įstatymas
