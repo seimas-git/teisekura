@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: TAR 2015-07-09, i. k. 2015-11209
 
+TAR pastaba. Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymas (2015 m. birželio 25 d. redakcija; TAR, 2015-07-09, Nr. 11209) pagal priėmimo tvarką prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsnio 2, 3 dalims, konstituciniams teisinės valstybės, atsakingo valdymo principams.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT22-N1/2020](../../pakeitimai/2020/KT22-N1_2020.md), 2020-02-06, paskelbta TAR 2020-07-01, i. k. 2020-14609
+Dėl Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymo atitikties Lietuvos Respublikos Konstitucijai
+
 LIETUVOS RESPUBLIKOS
 ŪKIO SUBJEKTŲ, PERKANČIŲ–PARDUODANČIŲ ŽALIĄ PIENĄ IR PREKIAUJANČIŲ PIENO GAMINIAIS, NESĄŽININGŲ VEIKSMŲ DRAUDIMO
 ĮSTATYMAS
@@ -243,7 +248,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
 Pakeitimai:
 
@@ -256,3 +261,8 @@ Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pien�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1214](../../pakeitimai/2018/XIII-1214.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09729
 Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymo Nr. XII-1907 2, 3, 5, 6 ir 14 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT22-N1/2020](../../pakeitimai/2020/KT22-N1_2020.md), 2020-02-06, paskelbta TAR 2020-07-01, i. k. 2020-14609
+Dėl Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pieno gaminiais, nesąžiningų veiksmų draudimo įstatymo atitikties Lietuvos Respublikos Konstitucijai
