@@ -92,7 +92,9 @@ Straipsnio punkto pakeitimai:
 
 5) turintis neišnykusį ar nepanaikintą teistumą;
 
-6) kuriam Lietuvos Respublikos organizuoto nusikalstamumo užkardymo įstatymo nustatyta tvarka taikomi teismo įpareigojimai;
+6) kuriam Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymo nustatyta tvarka taikomi teismo įpareigojimai ar per pastaruosius 5 metus Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymo nustatyta tvarka buvo skirtas vienas ar keli teismo įpareigojimai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3079](../../pakeitimai/2020/XIII-3079.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14354
 
 7) buvęs apsaugininku ar apsaugos darbuotoju, kurio pažymėjimo galiojimas buvo panaikintas už šio įstatymo ar kitų su asmens ir turto apsauga susijusių teisės aktų pažeidimus, jeigu nuo pažymėjimo galiojimo panaikinimo nėra praėję 3 metai;
 
@@ -582,3 +584,8 @@ Lietuvos Respublikos asmens ir turto saugos įstatymo Nr. IX-2327 pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1912](../../pakeitimai/2019/XIII-1912.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00845
 Lietuvos Respublikos asmens ir turto saugos įstatymo Nr. IX-2327 3 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3079](../../pakeitimai/2020/XIII-3079.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14354
+Lietuvos Respublikos asmens ir turto apsaugos įstatymo Nr. IX-2327 3 straipsnio pakeitimo įstatymas
