@@ -466,9 +466,11 @@ Straipsnio pakeitimai:
 
 5) Vyriausybės nustatyta tvarka pagal kompetenciją rengia civilinės saugos pratybas;
 
-6) ministerijos ir kitos valstybės institucijos ir įstaigos, nurodytos šio straipsnio  2 dalyje, organizuoja operacijų centro patalpų ir darbo vietų įrengimą;
+6) ministerijos ir kitos valstybės institucijos ir įstaigos, nurodytos šio straipsnio 2 dalyje, organizuoja operacijų centro patalpų ir darbo vietų įrengimą;
 
-7) ministerijos ir kitos valstybės institucijos ir įstaigos, nurodytos šio straipsnio  2 dalyje, taip pat Lietuvos Respublikos Seimo kanceliarija, Generalinė prokuratūra, Lietuvos bankas, Ryšių reguliavimo tarnyba, Specialiųjų tyrimų tarnyba, Valstybės saugumo departamentas ir Nacionalinė teismų administracija, atlikę galimų pavojų ir ekstremaliųjų situacijų rizikos analizę, rengia ir tvirtina ekstremaliųjų situacijų valdymo planą ir jį įgyvendina;
+7) ministerijos ir kitos valstybės institucijos ir įstaigos, nurodytos šio straipsnio 2 dalyje, taip pat Lietuvos Respublikos Seimo kanceliarija, Generalinė prokuratūra, Lietuvos bankas, Ryšių reguliavimo tarnyba, Specialiųjų tyrimų tarnyba, Valstybės saugumo departamentas, Lietuvos Respublikos vadovybės apsaugos tarnyba ir Nacionalinė teismų administracija, atlikę galimų pavojų ir ekstremaliųjų situacijų rizikos analizę, rengia ir tvirtina ekstremaliųjų situacijų valdymo planą ir jį įgyvendina;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2905](../../pakeitimai/2020/XIII-2905.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10902
 
 8) atlieka kitas šiame įstatyme ir kituose teisės aktuose nustatytas su civilinės saugos sistemos uždavinių įgyvendinimu susijusias funkcijas.
 
@@ -1048,3 +1050,8 @@ Lietuvos Respublikos civilinės saugos įstatymo Nr. VIII-971 12 ir 14 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2864](../../pakeitimai/2020/XIII-2864.md), 2020-04-28, paskelbta TAR 2020-04-30, i. k. 2020-09205
 Lietuvos Respublikos civilinės saugos įstatymo Nr. VIII-971 2, 8, 9, 11, 12, 14, 22, 27, 28 straipsnių pakeitimo ir Įstatymo papildymo 30-1 straipsniu įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2905](../../pakeitimai/2020/XIII-2905.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10902
+Lietuvos Respublikos civilinės saugos įstatymo Nr. VIII-971 13 straipsnio pakeitimo įstatymas
