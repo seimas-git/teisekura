@@ -47,7 +47,11 @@ Straipsnio dalies naikinimas:
 
 4) Finansų ministerijos įgaliota institucija;
 
-5) Specialiųjų tyrimų tarnyba.
+5) Specialiųjų tyrimų tarnyba;
+
+6) Vadovybės apsaugos tarnyba.
+Papildyta straipsnio punktu:
+[Nr. XIII-2916](../../pakeitimai/2020/XIII-2916.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10917
 
 2. Šio įstatymo 5 straipsnio 2 dalyje nustatytais atvejais tyrimo subjektai tiria poligrafu tuos asmenis, kurių veikla yra susijusi su įslaptintos informacijos naudojimu, apsauga ar susipažinimu su ja:
 
@@ -207,7 +211,7 @@ Vyriausybė iki 2000 m. lapkričio 1 d. patvirtina teisės aktus, reikalingus š
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -230,3 +234,8 @@ Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 2, 8 ir 10 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1918](../../pakeitimai/2019/XIII-1918.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00851
 Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 6 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2916](../../pakeitimai/2020/XIII-2916.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10917
+Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 4 straipsnio pakeitimo įstatymas
