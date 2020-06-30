@@ -280,7 +280,9 @@ RESPUBLIKOS PREZIDENTO MATERIALINĖS IR SOCIALINĖS GARANTIJOS NUTRŪKUS RESPUBL
 
 2) užtikrinamas aptarnaujantis personalas ir transportas. Aptarnaujančio personalo pareigybių ir transporto priemonių skaičių Respublikos Prezidento kanceliarijos teikimu tvirtina Lietuvos Respublikos Vyriausybė;
 
-3) užtikrinama apsauga. Ją teisės aktų nustatyta tvarka vykdo Vadovybės apsaugos departamentas prie Vidaus reikalų ministerijos.
+3) užtikrinama apsauga. Ją teisės aktų nustatyta tvarka vykdo Lietuvos Respublikos vadovybės apsaugos tarnyba.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2917](../../pakeitimai/2020/XIII-2917.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10918
 
 3. Respublikos Prezidentui, jei jis pageidauja, panaudos pagrindais suteikiamas būstas (gyvenamosios patalpos) Lietuvos Respublikos Vyriausybės nustatyta tvarka.
 
@@ -305,7 +307,7 @@ BAIGIAMOSIOS NUOSTATOS
 Lėšos, skirtos Respublikos Prezidentui, Respublikos Prezidento rezidencijai ir Respublikos Prezidento kanceliarijai bei kitoms šiame įstatyme nustatytoms išlaidoms finansuoti, yra nustatomos Respublikos Prezidento kanceliarijai kiekvienų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme.
 
 LAIKINAI EINANTIS
-RESPUBLIKOS PREZIDENTO PAREIGAS                                    ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTO PAREIGAS                                       ALGIRDAS BRAZAUSKAS
 
 Vilnius, 1993 m. sausio 26 d.
 Nr. I-56
@@ -371,3 +373,8 @@ Lietuvos Respublikos Prezidento įstatymo Nr. I-56 13 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2301](../../pakeitimai/2019/XIII-2301.md), 2019-07-09, paskelbta TAR 2019-07-23, i. k. 2019-12108
 Lietuvos Respublikos Prezidento įstatymo Nr. I-56 14, 17, 19 ir 23 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2917](../../pakeitimai/2020/XIII-2917.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10918
+Lietuvos Respublikos Prezidento įstatymo Nr. I-56 23 straipsnio pakeitimo įstatymas
