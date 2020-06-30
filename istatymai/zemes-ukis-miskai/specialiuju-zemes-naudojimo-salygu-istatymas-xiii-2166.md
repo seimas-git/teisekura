@@ -3604,15 +3604,10 @@ Gamybinių objektų sanitarinės apsaugos zonų dydIS
  Žuvų perdirbimas ir konservavimas:
  10.2
 
- 4.1.
- objektai, kurių gamybos pajėgumas – 5 ir daugiau tonų žuvies per parą;
+ 4.1.   4.2.     4.3.
+ objektai, kurių gamybos pajėgumas – 5 ir daugiau tonų žuvies per parą; objektai, kurių gamybos pajėgumas – iki 5 tonų žuvies per parą, išskyrus šios lentelės 4.3 papunktyje nurodytus atvejus; objektai, kurių pajėgumas – 50 ir mažiau kilogramų žuvies per parą, kai gamyba vykdoma savivaldybės tarybos nustatyta tvarka
 
- 100
-
- 4.2.
- objektai, kurių gamybos pajėgumas – iki 5 tonų žuvies per parą
-
- 50
+ 100   50     0
 
  5.
  Gyvūninių ir augalinių riebalų bei aliejaus gamyba, kai gamybos pajėgumas – 5 ir daugiau tonų per parą
@@ -3991,6 +3986,9 @@ Gamybinių objektų sanitarinės apsaugos zonų dydIS
  38.31, 38.32
  100
 
+Priedo pakeitimai:
+[Nr. XIII-3264](../../pakeitimai/2020/XIII-3264.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15776
+
 Lietuvos Respublikos specialiųjų
 žemės naudojimo sąlygų įstatymo
 3 priedas
@@ -4150,3 +4148,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2921](../../pakeitimai/2020/XIII-2921.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10923
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 7 straipsnio, IX skyriaus pavadinimo, IX skyriaus pirmojo skirsnio ir 142 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3264](../../pakeitimai/2020/XIII-3264.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15776
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2 priedo pakeitimo įstatymas
