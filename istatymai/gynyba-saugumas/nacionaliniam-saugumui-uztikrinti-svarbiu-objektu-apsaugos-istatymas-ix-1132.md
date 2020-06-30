@@ -742,6 +742,10 @@ trečios kategorijos nacionaliniam saugumui užtikrinti svarbių įmonių SĄRA�
 
 4. Telia Lietuva, AB.
 
+5. Įmonė, teikianti penktosios kartos judriojo ryšio (5G) paslaugas ar valdanti šioms paslaugoms teikti reikalingą infrastruktūrą. Vyriausybė ar jos įgaliota institucija nustato kriterijus, pagal kuriuos įmonė laikoma teikianti penktosios kartos judriojo ryšio (5G) paslaugas ar valdanti šioms paslaugoms teikti reikalingą infrastruktūrą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
+
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
 svarbių objektų apsaugos įstatymo
