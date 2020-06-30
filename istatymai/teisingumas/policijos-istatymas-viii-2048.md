@@ -150,7 +150,9 @@ Straipsnio punkto pakeitimai:
 
 19) nustatyta tvarka atlieka sulaikytų, suimtų ir nuteistų asmenų konvojavimą;
 
-20) saugo Lietuvos Respublikos diplomatines atstovybes ir konsulines įstaigas ir Lietuvos Respublikoje esančias užsienio šalių diplomatines atstovybes ir konsulines įstaigas;
+20) saugo Lietuvos Respublikoje esančias užsienio šalių diplomatines atstovybes ir konsulines įstaigas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-2923](../../pakeitimai/2020/XIII-2923.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10931
 
 21) atlieka pretendentų į policijos profesinio mokymo ar kitas švietimo įstaigas atranką;
 
@@ -612,7 +614,7 @@ IV SKYRIUS POLICIJOS FINANSAVIMAS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                          VALDAS ADAMKUS
 
 Lietuvos Respublikos
 policijos įstatymo
@@ -712,3 +714,8 @@ Lietuvos Respublikos policijos įstatymo Nr. VIII-2048 6, 23 ir 27 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1917](../../pakeitimai/2019/XIII-1866.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00850
 Lietuvos Respublikos policijos įstatymo Nr. VIII-2048 2 ir 23 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2923](../../pakeitimai/2020/XIII-2923.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10931
+Lietuvos Respublikos policijos įstatymo Nr. VIII-2048 6 straipsnio pakeitimo įstatymas
