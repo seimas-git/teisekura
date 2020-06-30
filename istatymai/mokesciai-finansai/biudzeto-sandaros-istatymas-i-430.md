@@ -116,9 +116,10 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
 
-3) Lietuvos Respublikos Konstitucinis Teismas, teismai, Nacionalinė teismų administracija, Lietuvos Respublikos generalinė prokuratūra, Lietuvos administracinių ginčų komisija, Mokestinių ginčų komisija prie Lietuvos Respublikos Vyriausybės;
+3) Lietuvos Respublikos Konstitucinis Teismas, teismai, Nacionalinė teismų administracija, Lietuvos Respublikos generalinė prokuratūra, Lietuvos Respublikos vadovybės apsaugos tarnyba, Lietuvos administracinių ginčų komisija, Mokestinių ginčų komisija prie Lietuvos Respublikos Vyriausybės;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
+[Nr. XIII-2904](../../pakeitimai/2020/XIII-2904.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10901
 
 4) valstybinis universitetas, valstybinis mokslinių tyrimų institutas arba kunigų seminarija;
 
@@ -1216,3 +1217,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 15 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2259](../../pakeitimai/2019/XIII-2259.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10929
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2 ir 15 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2904](../../pakeitimai/2020/XIII-2904.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10901
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 4 straipsnio pakeitimo įstatymas
