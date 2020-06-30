@@ -333,9 +333,10 @@ ATLIEKŲ TVARKYMAS
 
 4 straipsnis. Atliekų tvarkymo organizavimas
 
-1. Atliekų turėtojas šio Įstatymo ir kitų teisės aktų nustatyta tvarka turi atliekas perduoti atliekų tvarkytojams arba gali tvarkyti atliekas pats. Atliekos tvarkomos aplinkos ministro patvirtintose Atliekų tvarkymo taisyklėse nustatyta tvarka. Komunalinės atliekos tvarkomos savivaldybių atliekų tvarkymo taisyklėse nustatyta tvarka. Atliekų turėtojas pagal sudarytą rašytinės formos sutartį dėl atliekų naudojimo ir (ar) šalinimo atliekas perduoda atliekų tvarkytojams, turintiems teisę tvarkyti atliekas, išskyrus komunalinių atliekų perdavimą vadovaujantis šio Įstatymo 301 straipsniu.
+1. Atliekų turėtojas šio Įstatymo ir kitų teisės aktų nustatyta tvarka turi atliekas perduoti atliekų tvarkytojams arba gali tvarkyti atliekas pats. Atliekos tvarkomos aplinkos ministro patvirtintose Atliekų tvarkymo taisyklėse nustatyta tvarka. Komunalinės atliekos tvarkomos savivaldybių atliekų tvarkymo taisyklėse nustatyta tvarka. Atliekų turėtojas pagal sudarytą rašytinės formos sutartį dėl atliekų naudojimo ir (ar) šalinimo atliekas perduoda atliekų tvarkytojams, turintiems teisę tvarkyti atliekas, išskyrus komunalinių atliekų perdavimą vadovaujantis šio Įstatymo 301 straipsniu. Atliekų turėtojas, kuris perdavė atliekas atliekų tvarkytojui (tvarkytojams), privalo turėti galutinį atliekų sutvarkymą patvirtinantį dokumentą, išskyrus komunalinių atliekų perdavimą vadovaujantis šio Įstatymo 301 straipsniu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2301](../../pakeitimai/2016/XII-2301.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10405
+[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
 
 2. Atliekų turėtojai privalo rūšiuoti atliekas jų susidarymo vietoje. Išrūšiavus atliekas jų susidarymo vietoje, atliekas surenkančios įmonės privalo atlikti rūšiuojamąjį atliekų surinkimą.
 
