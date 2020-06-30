@@ -12,6 +12,13 @@ BENDROSIOS NUOSTATOS
 
 Respublikos Prezidentą renka Lietuvos Respublikos piliečiai penkeriems metams, remdamiesi visuotine, lygia ir tiesiogine rinkimų teise, slaptu balsavimu.
 
+11 straipsnis. Įstatymo keitimas
+
+Šis įstatymas negali būti keičiamas nuo Respublikos Prezidento rinkimų datos paskelbimo dienos iki rinkimų galutinių rezultatų paskelbimo arba rinkimų rezultatų pripažinimo negaliojančiais dienos, išskyrus atvejus, kai reikia įgyvendinti Konstitucinio Teismo nutarimą.
+
+Papildyta straipsniu:
+[Nr. XIII-1586](../../pakeitimai/2018/XIII-1586.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18200
+
 2 straipsnis. Teisė būti kandidatu į Respublikos Prezidentus
 
 1. Respublikos Prezidentu gali būti renkamas Lietuvos Respublikos pilietis pagal kilmę, ne mažiau kaip trejus pastaruosius metus gyvenęs Lietuvoje, jeigu jam iki rinkimų dienos yra suėję ne mažiau kaip keturiasdešimt metų ir jeigu jis gali būti renkamas Lietuvos Respublikos Seimo (toliau – Seimas) nariu.
