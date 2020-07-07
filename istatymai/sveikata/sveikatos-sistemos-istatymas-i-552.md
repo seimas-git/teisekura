@@ -801,7 +801,9 @@ YPATYBĖS
 
 2. Valstybinis visuomenės sveikatos stiprinimo fondas nėra juridinis asmuo.
 
-3. Valstybinį visuomenės sveikatos stiprinimo fondą administruoja Sveikatos apsaugos ministerija, vadovaudamasi Valstybinio visuomenės sveikatos stiprinimo fondo nuostatais. Valstybinio visuomenės sveikatos stiprinimo fondo lėšos laikomos atskiroje Sveikatos apsaugos ministerijos sąskaitoje ir įtraukiamos į apskaitą pagal atskirą programą. Valstybinio visuomenės sveikatos stiprinimo fondo administravimo išlaidos negali viršyti 1 procento metinio Valstybinio visuomenės sveikatos stiprinimo fondo biudžeto.
+3. Valstybinį visuomenės sveikatos stiprinimo fondą administruoja Sveikatos apsaugos ministerija, vadovaudamasi Valstybinio visuomenės sveikatos stiprinimo fondo nuostatais. Valstybinio visuomenės sveikatos stiprinimo fondo lėšos laikomos atskiroje Sveikatos apsaugos ministerijos sąskaitoje ir įtraukiamos į apskaitą pagal atskirą programą. Valstybinio visuomenės sveikatos stiprinimo fondo administravimo išlaidos negali viršyti 2 procentų metinio Valstybinio visuomenės sveikatos stiprinimo fondo biudžeto.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3148](../../pakeitimai/2020/XIII-3148.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15131
 
 4. Valstybinio visuomenės sveikatos stiprinimo fondo lėšas sudaro:
 
@@ -2406,3 +2408,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 3, 29, 47, 74 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2701](../../pakeitimai/2019/XIII-2701.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21419
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 77 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3148](../../pakeitimai/2020/XIII-3148.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15131
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 38-1 straipsnio pakeitimo įstatymas
