@@ -342,7 +342,9 @@ PRIĖMIMAS Į VIDAUS TARNYBĄ
 
 2. Gavus šio straipsnio 1 dalies 4 arba 7 punkte nurodytų duomenų, sprendimą dėl asmens tinkamumo vidaus tarnybai priima centrinės statutinės įstaigos vadovas.
 
-3. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama priimti asmenį, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar su kuriuo svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje ar pataisos įstaigoje arba jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti viešųjų ir privačių interesų konfliktą.
+3. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama priimti asmenį, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar su kuriuo svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje ar pataisos įstaigoje arba jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatyme nustatytą interesų konfliktą (toliau – interesų konfliktas).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 17 straipsnis. Pareigūno priesaika
 
@@ -447,7 +449,9 @@ Straipsnio punkto pakeitimai:
 
 23 straipsnis. Pareigūnų teisė dirbti kitą darbą
 
-1. Pareigūnams leidžiama dirbti įmonėse, įstaigose, organizacijose, nepaisant jų nuosavybės formos, teisinės formos, rūšies ir veiklos pobūdžio, ir už šį darbą gauti darbo užmokestį ar atlyginimą (toliau – dirbti kitą darbą), jeigu tai nesukelia viešųjų ir privačių interesų konflikto valstybės tarnyboje, nesudaro prielaidų tarnybą panaudoti asmeniniais interesais, nediskredituoja vidaus tarnybos autoriteto, nekliudo asmeniui, einančiam pareigūno pareigas, tinkamai atlikti jo pareigybės aprašyme nustatytas funkcijas, taip pat kai tai nėra darbas tose įmonėse, įstaigose, organizacijose, kurių atžvilgiu pareigūnas turi valdingus įgaliojimus ar kurių veiklą kontroliuoja, prižiūri arba dėl kurių priima kokius nors kitus sprendimus, ir kai nėra kitų aplinkybių, dėl kurių pareigūnai negali dirbti kito darbo ir gauti atlyginimo.
+1. Pareigūnams leidžiama dirbti įmonėse, įstaigose, organizacijose, nepaisant jų nuosavybės formos, teisinės formos, rūšies ir veiklos pobūdžio, ir už šį darbą gauti darbo užmokestį ar atlyginimą (toliau – dirbti kitą darbą), jeigu tai nesukelia interesų konflikto, nesudaro prielaidų tarnybą panaudoti privačiais interesais, nediskredituoja vidaus tarnybos autoriteto, nekliudo asmeniui, einančiam pareigūno pareigas, tinkamai atlikti jo pareigybės aprašyme nustatytas funkcijas, taip pat kai tai nėra darbas tose įmonėse, įstaigose, organizacijose, kurių atžvilgiu pareigūnas turi valdingus įgaliojimus ar kurių veiklą kontroliuoja, prižiūri arba dėl kurių priima kokius nors kitus sprendimus, ir kai nėra kitų aplinkybių, dėl kurių pareigūnai negali dirbti kito darbo ir gauti atlyginimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 2. Sprendimą dėl leidimo pareigūnui dirbti kitą darbą pagal darbo sutartį priima pareigūną į pareigas skiriantis asmuo pareigūno prašymu. Pareigūnų prašymai leisti dirbti kitą darbą pagal darbo sutartį nagrinėjami vidaus reikalų ministro nustatyta tvarka, suderinta su finansų ir teisingumo ministrais.
 
@@ -467,7 +471,9 @@ Pareigūnui draudžiama:
 
 3) atstovauti Lietuvos Respublikos ir užsienio valstybių įmonėms, užsienio valstybių institucijoms ar įstaigoms, už Lietuvos Respublikos ar užsienio valstybių įmonių lėšas vykti į užsienį, mokytis ar kitaip naudotis jų lėšomis; draudimas atstovauti užsienio valstybių institucijoms ir įstaigoms netaikomas į pareigas šiose institucijose ar įstaigose pagal šio statuto 36 straipsnio 1 dalį perkeltam pareigūnui;
 
-4) dirbti įmonėse, įstaigose, organizacijose ir už šį darbą gauti darbo užmokestį ar atlyginimą, steigti individualias įmones ar verstis individualia veikla, jeigu tai sukelia viešųjų ir privačių interesų konfliktą valstybės tarnyboje, sudaro prielaidas tarnybą panaudoti asmeniniais interesais, diskredituoja vidaus tarnybos autoritetą, kliudo pareigūnui tinkamai atlikti jo pareigybės aprašyme nustatytas funkcijas, taip pat kai tai yra darbas tose įmonėse, įstaigose, organizacijose, kurių atžvilgiu pareigūnas turi valdingus įgaliojimus ar kurių veiklą kontroliuoja, prižiūri arba dėl kurių priima kokius nors kitus sprendimus, ir kai yra kitų aplinkybių, dėl kurių pareigūnai negali dirbti kito darbo ir gauti už jį darbo užmokesčio ar atlyginimo;
+4) dirbti įmonėse, įstaigose, organizacijose ir už šį darbą gauti darbo užmokestį ar atlyginimą, steigti individualias įmones ar verstis individualia veikla, jeigu tai sukelia interesų konfliktą, sudaro prielaidas tarnybą panaudoti privačiais interesais, diskredituoja vidaus tarnybos autoritetą, kliudo pareigūnui tinkamai atlikti jo pareigybės aprašyme nustatytas funkcijas, taip pat kai tai yra darbas tose įmonėse, įstaigose, organizacijose, kurių atžvilgiu pareigūnas turi valdingus įgaliojimus ar kurių veiklą kontroliuoja, prižiūri arba dėl kurių priima kokius nors kitus sprendimus, ir kai yra kitų aplinkybių, dėl kurių pareigūnai negali dirbti kito darbo ir gauti už jį darbo užmokesčio ar atlyginimo;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 5) eiti daugiau negu vienas valstybės tarnautojo pareigas, dirbti pagal darbo sutartį statutinėje įstaigoje, kurioje jis eina pareigūno pareigas;
 
@@ -590,7 +596,9 @@ Straipsnio dalies pakeitimai:
 
 10) vidaus tarnybos jaunesniojo puskarininkio, policininko – 15 pareigybių grupės pareigybėms.
 
-2. Perkeliamam į kitas pareigas pareigūnui suteikiamas pareigybę, į kurią jis perkeliamas, atitinkantis laipsnis.
+2. Perkeliamam į kitas pareigas pareigūnui, išskyrus atvejus, kai perkeliama šio statuto 31 straipsnyje nustatyta tvarka, suteikiamas pareigybę, į kurią jis perkeliamas, atitinkantis laipsnis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 PENKTASIS SKIRSNIS
 PAREIGŪNŲ KARJERA
@@ -605,11 +613,15 @@ Pareigūnai į aukštesnes pareigas gali būti perkelti tarnybinės veiklos vert
 
 2. Duomenys apie skelbiamas atrankas į laisvas pareigūno pareigas skelbiami ministerijos ir atitinkamos centrinės statutinės įstaigos interneto svetainėse, išskyrus šio straipsnio 4 dalyje nurodytas pareigybes.
 
-3. Atrankos į laisvas pareigūno pareigas tvarką nustato vidaus reikalų ministras, suderinęs su finansų ir teisingumo ministrais. Atrankai vykdyti statutinėje įstaigoje sudaroma atrankos į laisvas pareigūno pareigas komisija (toliau – atrankos komisija). Jeigu statutinėje įstaigoje yra įsteigta profesinė sąjunga ir atrankoje dalyvaujantis pareigūnas yra šios profesinės sąjungos narys, vienas atrankos komisijos narys turi būti šios profesinės sąjungos atstovas. Kitais atvejais atrankos komisijoje stebėtojų teisėmis dalyvauja darbo tarybos atstovas.
+3. Atrankos į laisvas pareigūno pareigas tvarką nustato vidaus reikalų ministras, suderinęs su finansų ir teisingumo ministrais. Atrankai vykdyti statutinėje įstaigoje sudaroma atrankos į laisvas pareigūno pareigas komisija (toliau – atrankos komisija). Jeigu statutinėje įstaigoje veikia profesinė sąjunga ir atrankoje dalyvaujantis pareigūnas yra šios profesinės sąjungos narys, vienas atrankos komisijos narys turi būti šios profesinės sąjungos atstovas. Kitais atvejais atrankos komisijoje stebėtojų teisėmis dalyvauja darbo tarybos atstovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 4. Atrankos į laisvas pareigūnų, vykdančių kriminalinę žvalgybą, pareigas tvarką nustato vidaus reikalų ministras, suderinęs su finansų ir teisingumo ministrais.
 
-5. Į centrinėms statutinėms įstaigoms pavaldžių statutinių įstaigų ir statutinių profesinio mokymo įstaigų vadovų ir vadovų pavaduotojų, statutinių įstaigų struktūrinių padalinių vadovų pareigas pareigūnai skiriami tik atrankos būdu, išskyrus šio statuto 29 straipsnio 4 dalyje, 30 straipsnio 1 ir 2 dalyse, 31 straipsnio 1 ir 2 dalyse ir 32 straipsnio 3 dalies 3 punkte nustatytus atvejus.
+5. Į centrinėms statutinėms įstaigoms pavaldžių statutinių įstaigų ir statutinių profesinio mokymo įstaigų vadovų ir vadovų pavaduotojų, statutinių įstaigų struktūrinių padalinių vadovų pareigas pareigūnai skiriami tik atrankos būdu, išskyrus šio statuto 29 straipsnio 4 ir 7 dalyse, 30 straipsnio 1, 2 ir 4 dalyse, 31 straipsnio 1, 2, 3 ir 5 dalyse, 32 straipsnio 3 dalies 3 ir 4 punktuose, 33 straipsnio 1 dalies 1, 2, 3, 4, 5, 6 ir 7 punktuose nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 6. Pareigūnus iš vienų pareigų į kitas savo įsakymu perkelia juos į pareigas skiriantys asmenys.
 
@@ -619,7 +631,9 @@ Pareigūnai į aukštesnes pareigas gali būti perkelti tarnybinės veiklos vert
 
 9. Draudžiama pareigūną perkelti į pareigas statutinėje įstaigoje, kurioje pareigas eina jo sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar su juo svainystės ryšiais susijęs asmuo, jeigu pagal einamas pareigas tarp jų būtų tiesioginis pavaldumas.
 
-10. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti viešųjų ir privačių interesų konfliktą.
+10. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti interesų konfliktą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 29 straipsnis. Centrinių statutinių įstaigų vadovų ir vadovų pavaduotojų skyrimo tvarka
 
@@ -634,6 +648,13 @@ Pareigūnai į aukštesnes pareigas gali būti perkelti tarnybinės veiklos vert
 5. Pasibaigus centrinės statutinės įstaigos vadovo kadencijai ar šios įstaigos vadovo pavaduotojo tarnybos einant šias pareigas laikotarpiui, jeigu jie nesutinka šio straipsnio 4 dalyje nustatyta tvarka būti paskirti į kitas pareigūno pareigas, šie pareigūnai atleidžiami iš vidaus tarnybos šio statuto 72 straipsnio 1 dalies 17 punkte nustatytu pagrindu.
 
 6. Visais šiame statute nustatytais atvejais sprendimus dėl centrinių statutinių įstaigų vadovų tarnybos santykių (išskyrus sprendimus dėl skyrimo į pareigas, laipsnio suteikimo, atleidimo iš pareigų ir tarnybinių nuobaudų skyrimo), neatsižvelgiant į tai, kas juos paskyrė į šias pareigas, priima ministras.
+
+291 straipsnis. Centrinėms statutinėms įstaigoms pavaldžių statutinių įstaigų vadovų skyrimas
+
+Centrinėms statutinėms įstaigoms pavaldžių statutinių įstaigų vadovus į pareigas skiria ir iš pareigų atleidžia centrinės statutinės įstaigos, kuriai yra pavaldi statutinė įstaiga, vadovas, jeigu kituose šių įstaigų veiklą reglamentuojančiuose įstatymuose nenustatyta kitaip.
+
+Papildyta straipsniu:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 30 straipsnis. Tarnybinis kaitumas
 
@@ -655,7 +676,9 @@ Pareigūnai į aukštesnes pareigas gali būti perkelti tarnybinės veiklos vert
 
 7. Draudžiama pareigūną perkelti į kitas pareigas statutinėje įstaigoje, kurioje pareigas eina jo sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar su juo svainystės ryšiais susijęs asmuo, jeigu pagal einamas pareigas tarp jų būtų tiesioginis pavaldumas.
 
-8. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba kai jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti viešųjų ir privačių interesų konfliktą.
+8. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba kai jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti interesų konfliktą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 31 straipsnis. Perkėlimas į kitas pareigas tarnybinio būtinumo atvejais
 
@@ -677,14 +700,16 @@ Pareigūnai į aukštesnes pareigas gali būti perkelti tarnybinės veiklos vert
 
 9. Draudžiama pareigūną perkelti į pareigas statutinėje įstaigoje (padalinyje), kurioje (kuriame) pareigas eina jo sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar su juo svainystės ryšiais susijęs asmuo, jeigu pagal einamas pareigas tarp jų būtų tiesioginis pavaldumas.
 
-10. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba kai jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti viešųjų ir privačių interesų konfliktą.
+10. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba kai jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti interesų konfliktą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 311 straipsnis. Perkėlimas į karjeros valstybės tarnautojo pareigas
 
-Tarnybinio būtinumo atveju, kai valstybės institucijų ar įstaigų vadovai šį klausimą suderina, centrinės statutinės įstaigos vadovo įsakymu pareigūnas jo rašytiniu sutikimu gali būti laikinai, iki 3 metų laikotarpiui, perkeltas į karjeros valstybės tarnautojo pareigas kitoje valstybės institucijoje ar įstaigoje, jeigu pareigūnas atitinka Valstybės tarnybos įstatyme nustatytus priėmimo į valstybės tarnautojo pareigas bendruosius reikalavimus ir pareigybės, į kurią jis perkeliamas, aprašyme nustatytus specialiuosius reikalavimus. Tarnybinio būtinumo atveju pareigūno perkėlimo į karjeros valstybės tarnautojo pareigas terminas, valstybės institucijų ar įstaigų vadovams suderinus, gali būti pratęstas, tačiau ne ilgiau kaip 2 metams. Pareigūno perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpis įskaitomas į pareigūno vidaus tarnybos stažą. Perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpiu pareigūnui taikomos šio statuto nuostatos, išskyrus darbo užmokestį reglamentuojančias nuostatas. Perkeltam į karjeros valstybės tarnautojo pareigas pareigūnui darbo užmokestis nustatomas pagal jo einamas ne statutinio valstybės tarnautojo pareigas, tačiau ne mažesnis kaip nustatytasis iki perkėlimo. Pasibaigus pareigūno perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpiui, pareigūnas grąžinamas į iki perkėlimo eitas pareigas, o kai šių pareigų nėra, jo rašytiniu sutikimu gali būti skiriamas į kitas lygiavertes pareigas, o kai ir šių pareigų nėra, – laikinai, iki atsiras laisvos lygiavertės pareigos, jo rašytiniu sutikimu gali būti skiriamas į žemesnes pareigas. Visais atvejais šiam pareigūnui mokamas ne mažesnis negu iki perkėlimo į karjeros valstybės tarnautojo pareigas nustatytas darbo užmokestis.
+Tarnybinio būtinumo atveju, kai valstybės institucijų ar įstaigų vadovai šį klausimą suderina, centrinės statutinės įstaigos vadovo įsakymu pareigūnas jo rašytiniu sutikimu gali būti laikinai, iki 3 metų laikotarpiui, perkeltas į karjeros valstybės tarnautojo pareigas kitoje valstybės institucijoje ar įstaigoje, jeigu pareigūnas atitinka Valstybės tarnybos įstatyme nustatytus priėmimo į valstybės tarnautojo pareigas bendruosius reikalavimus ir pareigybės, į kurią jis perkeliamas, aprašyme nustatytus specialiuosius reikalavimus. Tarnybinio būtinumo atveju pareigūno perkėlimo į karjeros valstybės tarnautojo pareigas terminas, valstybės institucijų ar įstaigų vadovams suderinus, gali būti pratęstas, tačiau ne ilgiau kaip 2 metams. Pareigūno perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpis įskaitomas į pareigūno vidaus tarnybos stažą. Perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpiu pareigūnui taikomos šio statuto nuostatos, išskyrus darbo užmokestį reglamentuojančias nuostatas, taip pat mutatis mutandis taikomos Valstybės tarnybos įstatymo nuostatos dėl tarnybinės veiklos vertinimo. Perkeltam į karjeros valstybės tarnautojo pareigas pareigūnui darbo užmokestis nustatomas pagal jo einamas ne statutinio valstybės tarnautojo pareigas, tačiau ne mažesnis kaip nustatytasis iki perkėlimo. Pasibaigus pareigūno perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpiui, pareigūnas grąžinamas į iki perkėlimo eitas pareigas, o kai šių pareigų nėra, jo rašytiniu sutikimu gali būti skiriamas į kitas lygiavertes pareigas, o kai ir šių pareigų nėra, – laikinai, iki atsiras laisvos lygiavertės pareigos, jo rašytiniu sutikimu gali būti skiriamas į žemesnes pareigas. Visais atvejais šiam pareigūnui mokamas ne mažesnis negu iki perkėlimo į karjeros valstybės tarnautojo pareigas nustatytas darbo užmokestis.
 
-Papildyta straipsniu:
-[Nr. XIII-1822](../../pakeitimai/2018/XIII-1381.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21844
+Straipsnio pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 32 straipsnis. Pareigūnų rotacija
 
@@ -704,7 +729,9 @@ Papildyta straipsniu:
 
 4. Draudžiama pareigūną rotacijos tvarka perkelti į kitas lygiavertes pareigas statutinėje įstaigoje, kurioje pareigas eina jo sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar su juo svainystės ryšiais susijęs asmuo, jeigu pagal einamas pareigas tarp jų būtų tiesioginis pavaldumas.
 
-5. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama rotacijos tvarka perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba kai jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti viešųjų ir privačių interesų konfliktą.
+5. Į vidaus tarnybą Kalėjimų departamente ir jam pavaldžiose statutinėse įstaigose taip pat draudžiama rotacijos tvarka perkelti pareigūną, kurio sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar svainystės ryšiais susijęs asmuo yra laikomas tardymo izoliatoriuje arba pataisos įstaigoje arba kai jo priežiūrą vykdo probacijos tarnyba ir tai gali sukelti interesų konfliktą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 6. Pareigūno, kuris rotacijos tvarka perkeliamas į kitas lygiavertes pareigas kitoje tarnybos vietovėje, ir jo šeimos narių kelionės ir turto perkėlimo išlaidos kompensuojamos Vyriausybės nustatyta tvarka.
 
@@ -726,13 +753,26 @@ Papildyta straipsniu:
 
 6) pasibaigus tarnybos einant atitinkamas pareigas laikotarpiui;
 
-7) paties prašymu.
+7) paties prašymu;
+
+8) laimėjus atranką.
+Papildyta straipsnio punktu:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 2. Perkelti pareigūną į žemesnes pareigas šio straipsnio 1 dalies 1, 4, 5 ir 6 punktuose nustatytais pagrindais galima tik tuo atveju, kai nėra galimybės jį perkelti į lygiavertes pareigas ir pareigūnas pateikia rašytinį sutikimą.
 
 3. Pareigūnui, perkeltam į žemesnes pareigas, pareiginė alga nustatoma pagal šio statuto priede šiai pareigybei nustatytą pareiginės algos koeficientų intervalą, taikant 0,5 mažesnį koeficientą, negu jam buvo nustatytas iki perkėlimo, tačiau ne didesnį negu didžiausias ir ne mažesnį negu mažiausias tai pareigybei nustatytas pareiginės algos koeficientas.
 
 4. Draudžiama pareigūną perkelti į žemesnes pareigas statutinėje įstaigoje, kurioje pareigas eina jo sutuoktinis, sugyventinis (partneris), artimasis giminaitis ar su juo svainystės ryšiais susijęs asmuo, jeigu pagal einamas pareigas tarp jų būtų tiesioginis pavaldumas.
+
+331 straipsnis. Atsiskaitymas su perkeliamais į kitas pareigūno pareigas pareigūnais
+
+1. Su perkeliamu į kitas pareigūno pareigas kitoje statutinėje įstaigoje, priklausančioje kitai statutinių įstaigų sistemai, pareigūnu turi būti visiškai atsiskaityta jo perkėlimo dieną, išskyrus atvejus, kai pareigūnas nevykdo šio straipsnio 2 dalyje nustatytų reikalavimų.
+
+2. Pareigūnas, perkeliamas į kitas pareigūno pareigas kitoje statutinėje įstaigoje arba šio statuto 311 straipsnyje nustatyta tvarka perkeliamas į karjeros valstybės tarnautojo pareigas, privalo ne vėliau kaip jo perkėlimo dieną grąžinti pareigūno tarnybinį pažymėjimą, specialų ženklą, tarnybinį šaunamąjį ginklą, specialiąsias priemones ir sprogmenis jį į pareigas skiriančiam asmeniui arba jo įgaliotam asmeniui, taip pat atiduoti jam patikėtus tarnybinius dokumentus, inventorių, kitas darbo priemones.
+
+Papildyta straipsniu:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 34 straipsnis. Pareigūnų tarnybinės veiklos vertinimas
 
@@ -824,7 +864,9 @@ Papildyta straipsniu:
 
 1. Pareigūnų tarnybinei veiklai vertinti statutinių įstaigų vadovų sprendimais sudaromos pareigūnų vertinimo komisijos. Centrinei statutinei įstaigai pavaldžių įstaigų vadovų ir vadovų pavaduotojų, taip pat šių įstaigų vertinimo komisijų narių tarnybinę veiklą vertina centrinės statutinės įstaigos vadovo sudaryta vertinimo komisija. Centrinių statutinių įstaigų vadovų ir vadovų pavaduotojų, šių įstaigų vertinimo komisijų narių tarnybinę veiklą vertina ministro sudaryta vertinimo komisija.
 
-2. Vertinimo komisija sudaroma 2 metams iš ne mažiau kaip 5 narių. Vertinimo komisiją sudariusio asmens motyvuotu sprendimu arba komisijos nario motyvuotu prašymu vertinimo komisijos sudėtis gali būti keičiama nepraėjus 2 metams nuo sudarymo dienos. Jeigu statutinėje įstaigoje yra įsteigta profesinė sąjunga ir vertinamas pareigūnas yra šios profesinės sąjungos narys, vienas vertinimo komisijos narys turi būti šios profesinės sąjungos atstovas. Kitais atvejais vertinimo komisijoje stebėtojų teisėmis dalyvauja darbo tarybos atstovas.
+2. Vertinimo komisija sudaroma 2 metams iš ne mažiau kaip 5 narių. Vertinimo komisiją sudariusio asmens motyvuotu sprendimu arba komisijos nario motyvuotu prašymu vertinimo komisijos sudėtis gali būti keičiama nepraėjus 2 metams nuo sudarymo dienos. Jeigu statutinėje įstaigoje veikia profesinė sąjunga ir vertinamas pareigūnas yra šios profesinės sąjungos narys, vienas vertinimo komisijos narys turi būti šios profesinės sąjungos atstovas. Kitais atvejais vertinimo komisijoje stebėtojų teisėmis dalyvauja darbo tarybos atstovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 36 straipsnis. Tarnyba užsienyje
 
@@ -871,13 +913,18 @@ PAREIGŪNŲ SKATINIMAS IR ATSAKOMYBĖ
 
 38 straipsnis. Pareigūnų atsakomybė
 
-1. Pareigūnai, kurie atlikdami pareigas pažeidė įstatymų reikalavimus, įstatymų ir kitų teisės aktų nustatyta tvarka, atsižvelgiant į pažeidimo pobūdį, traukiami tarnybinėn, administracinėn, materialinėn ar baudžiamojon atsakomybėn. Pareigūnai už tarnybinius nusižengimus ar pareigūno vardą žeminančią veiką tarnybinėn atsakomybėn traukiami neatsižvelgiant į baudžiamosios ar administracinės atsakomybės taikymą.
+1. Pareigūnai, kurie atlikdami pareigas pažeidė įstatymų reikalavimus, įstatymų ir kitų teisės aktų nustatyta tvarka, atsižvelgiant į pažeidimo pobūdį, traukiami tarnybinėn, administracinėn, materialinėn ar baudžiamojon atsakomybėn. Pareigūnai už mažareikšmius tarnybinius nusižengimus tarnybinėn atsakomybėn netraukiami. Pareigūnai už tarnybinius nusižengimus ar pareigūno vardą žeminančią veiką tarnybinėn atsakomybėn traukiami neatsižvelgiant į baudžiamosios ar administracinės atsakomybės taikymą.
 
-2. Už statutinei įstaigai, kitai valstybės ar savivaldybių institucijai padarytą žalą pareigūnai įstatymų nustatyta tvarka traukiami materialinėn atsakomybėn.
+2. Mažareikšmiu tarnybiniu nusižengimu laikomas tarnybinis nusižengimas, kuris yra formalus, nesukėlė neigiamų padarinių, o tarnybinės nuobaudos paskyrimas būtų neproporcingas tarnybinio nusižengimo sunkumui.
 
-3. Įsakymų ar nurodymų vykdymas, žinant, kad jie yra neteisėti, pareigūnų nuo atsakomybės neatleidžia.
+3. Už statutinei įstaigai, kitai valstybės ar savivaldybių institucijai padarytą žalą pareigūnai įstatymų nustatyta tvarka traukiami materialinėn atsakomybėn.
 
-4. Pareigūnai, veikiantys pagal įstatymuose ir kituose teisės aktuose nustatytus įgaliojimus, neatsako už žalą, padarytą veikiant pagal įstatymuose ir kituose teisės aktuose nustatytus įgaliojimus.
+4. Įsakymų ar nurodymų vykdymas, žinant, kad jie yra neteisėti, pareigūnų nuo atsakomybės neatleidžia.
+
+5. Pareigūnai, veikiantys pagal įstatymuose ir kituose teisės aktuose nustatytus įgaliojimus, neatsako už žalą, padarytą veikiant pagal įstatymuose ir kituose teisės aktuose nustatytus įgaliojimus.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 39 straipsnis. Tarnybinė atsakomybė ir jos taikymas
 
@@ -905,7 +952,9 @@ Straipsnio dalies pakeitimai:
 
 3) piktnaudžiavimą tarnyba;
 
-4) Lietuvos Respublikos viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimų pažeidimą siekiant gauti neteisėtų pajamų ar privilegijų sau ar kitiems asmenims;
+4) Viešųjų ir privačių interesų derinimo įstatymo nuostatų pažeidimą siekiant gauti neteisėtų pajamų ar privilegijų sau ar kitiems asmenims;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 5) korupcinio pobūdžio nusikalstamos veikos požymių turinčią veiką, susijusią su tarnybinių pareigų atlikimu, nors už šią veiką pareigūnas ir nebuvo traukiamas baudžiamojon atsakomybėn;
 
@@ -919,7 +968,9 @@ Straipsnio dalies pakeitimai:
 
 10) kitus nusižengimus, kuriais šiurkščiai nusižengiama pareigūno pareigoms ar tarnybinės etikos principams.
 
-4. Tarnybinė nuobauda turi būti paskirta ne vėliau kaip per 30 dienų nuo tarnybinio nusižengimo paaiškėjimo dienos, šio straipsnio 9 dalyje nustatytais atvejais – ne vėliau kaip per 2 mėnesius nuo baudžiamojo proceso ar bylos dėl administracinio nusižengimo teisenos pabaigos, o kai kompetentinga institucija atlieka tyrimą, – ne vėliau kaip per 2 mėnesius nuo kompetentingos institucijos atlikto tyrimo, patikrinimo pabaigos dienos. Negalima skirti tarnybinės nuobaudos, jei nuo tarnybinio nusižengimo padarymo dienos praėjo vieni metai, išskyrus atvejus, kai tarnybinis patikrinimas sustabdomas šio straipsnio 9 dalyje nustatytais atvejais arba kai tarnybinis nusižengimas nustatomas atliekant auditą, piniginių ar kitokių vertybių inventorizaciją ar kompetentingos institucijos atliekamo tyrimo, patikrinimo metu, arba kai yra pažeidžiamos Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo nuostatos. Šiais atvejais tarnybinė nuobauda turi būti paskirta ne vėliau kaip per 3 metus nuo tarnybinio nusižengimo padarymo dienos. Tarnybinei atsakomybei už pareigūno vardo pažeminimą taip pat taikomas 3 metų tarnybinės atsakomybės senaties terminas, skaičiuojamas nuo veikos padarymo dienos.
+4. Tarnybinė nuobauda turi būti paskirta ne vėliau kaip per 30 dienų nuo tarnybinio nusižengimo paaiškėjimo dienos, šio straipsnio 9 dalyje nustatytais atvejais – ne vėliau kaip per 2 mėnesius nuo baudžiamojo proceso ar bylos dėl administracinio nusižengimo teisenos pabaigos, o kai kompetentinga institucija atlieka tyrimą, – ne vėliau kaip per 2 mėnesius nuo kompetentingos institucijos atlikto tyrimo, patikrinimo pabaigos dienos. Negalima skirti tarnybinės nuobaudos, jei nuo tarnybinio nusižengimo padarymo dienos praėjo vieni metai, išskyrus atvejus, kai tarnybinis patikrinimas sustabdomas šio straipsnio 9 dalyje nustatytais atvejais arba kai tarnybinis nusižengimas nustatomas atliekant auditą, piniginių ar kitokių vertybių inventorizaciją ar kompetentingos institucijos atliekamo tyrimo, patikrinimo metu, arba kai yra pažeidžiamos Viešųjų ir privačių interesų derinimo įstatymo nuostatos. Šiais atvejais tarnybinė nuobauda turi būti paskirta ne vėliau kaip per 3 metus nuo tarnybinio nusižengimo padarymo dienos. Tarnybinei atsakomybei už pareigūno vardo pažeminimą taip pat taikomas 3 metų tarnybinės atsakomybės senaties terminas, skaičiuojamas nuo veikos padarymo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 5. Į šio straipsnio 4 dalyje nustatytus 30 dienų ir 2 mėnesių terminus neįskaitomas laikas, kurį pareigūnas nebuvo tarnyboje dėl nedarbingumo, buvo komandiruotėje ar atostogavo arba buvo nušalintas nuo pareigų, taip pat laikas, per kurį įstatymų nustatyta tvarka turi būti išnagrinėtas skundas dėl profesinės sąjungos renkamojo organo nesutikimo dėl tarnybinės nuobaudos skyrimo pareigūnui.
 
@@ -1188,7 +1239,9 @@ Straipsnio dalies pakeitimai:
 
 3. Priimamo į pareigūno pareigas asmens pareiginė alga nustatoma taikant ne daugiau kaip 1,5 didesnį pareiginės algos koeficientą negu šio statuto priede tai pareigūno pareigybei nustatytas mažiausias pareiginės algos koeficientas ir jį apvalinat dešimtosios tikslumu.
 
-4. Pareigūnui, paskirtam į aukštesnes pareigas tarnybinės veiklos vertinimo ar atrankos būdu, taip pat šio statuto 29 straipsnio 1 ir 3 dalyse nustatyta tvarka, pareiginė alga nustatoma pagal šio statuto priede šiai pareigybei nustatytą pareiginės algos koeficientų intervalą, taikant ne mažiau kaip 0,5 ir ne daugiau kaip 1,5 didesnį pareiginės algos koeficientą, negu jam iki paskyrimo buvo nustatyta, tačiau neviršijantį tai pareigybei nustatyto didžiausio pareiginės algos koeficiento.
+4. Pareigūnui, paskirtam į aukštesnes pareigas tarnybinės veiklos vertinimo ar atrankos būdu, taip pat šio statuto 29 straipsnio 1 ir 3 dalyse nustatyta tvarka, pareiginė alga nustatoma pagal šio statuto priede šiai pareigybei nustatytą pareiginės algos koeficientų intervalą, taikant ne mažiau kaip 0,5 ir ne daugiau kaip 1,5 didesnį pareiginės algos koeficientą, negu jam iki paskyrimo buvo nustatyta, tačiau neviršijantį tai pareigybei nustatyto didžiausio pareiginės algos koeficiento ir ne mažesnį negu mažiausias tai pareigybei nustatytas pareiginės algos koeficientas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 5. Pareigūnų, dirbusių ne visas mėnesio darbo dienas ar dirbančių ne visą darbo dieną, pareiginė alga apskaičiuojama taip: pareiginės algos dydis padalijamas iš to mėnesio darbo valandų skaičiaus pagal pareigūnui nustatytą darbo laiko normą ir gautas darbo valandos atlygis padauginamas iš pareigūno faktiškai dirbtų valandų skaičiaus.
 
@@ -1289,9 +1342,10 @@ PAREIGŪNŲ SVEIKATOS PRIEŽIŪRA IR SU TUO SUSIJUSIOS SOCIALINĖS GARANTIJOS
 
 59 straipsnis. Kompensacijos pareigūno ar kursanto mirties arba sveikatos sutrikdymo atvejais
 
-1. Pareigūno, kuris žuvo atlikdamas tarnybines pareigas arba kurio mirties priežastis yra susijusi su jo tarnybinių pareigų atlikimu, arba kuris nužudytas dėl tarnybinių pareigų atlikimo ar pareigūno statuso, šeimai per vienus metus nuo pareigūno mirties išmokama 93,1 mėnesio jo vidutinio darbo užmokesčio dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu. Ši kompensacija išmokama lygiomis dalimis kiekvienam žuvusio pareigūno šeimos nariui ir nedarbingiems asmenims, kurie buvo žuvusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą. Žuvusio pareigūno šeimos nariai, turintys teisę gauti šioje dalyje numatytą kompensaciją, yra jo vaikai (įvaikiai) (įskaitant vaikus, gimusius po pareigūno mirties), kol jiems sukaks 18 metų, taip pat vyresni vaikai (įvaikiai), kurie mokosi įregistruotose bendrojo ugdymo mokyklose ir statutinėse profesinio mokymo įstaigose pagal bendrojo ugdymo ir profesinio mokymo programas grupinio mokymosi forma kasdieniu, neakivaizdiniu ir nuotoliniu mokymo proceso organizavimo būdais ar pavienio mokymosi forma savarankišku ir nuotoliniu mokymo proceso organizavimo būdais arba studijuoja aukštojoje mokykloje pagal nuolatinės formos studijų programas, kol jiems sukaks 24 metai, sutuoktinis, sugyventinis (partneris), tėvas (įtėvis) ir motina (įmotė).
+1. Pareigūno, kuris žuvo atlikdamas tarnybines pareigas arba kurio mirties priežastis yra susijusi su jo tarnybinių pareigų atlikimu, arba kuris nužudytas dėl tarnybinių pareigų atlikimo ar pareigūno statuso, šeimai per vienus metus nuo pareigūno mirties išmokama 93,1 mėnesio jo vidutinio darbo užmokesčio dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu. Ši kompensacija išmokama lygiomis dalimis kiekvienam žuvusio pareigūno šeimos nariui ir išlaikytiniams, kurių globėju ar rūpintoju yra paskirtas pareigūnas ar jo sutuoktinis, sugyventinis (partneris). Žuvusio pareigūno šeimos nariai, turintys teisę gauti šioje dalyje numatytą kompensaciją, yra jo vaikai (įvaikiai) (įskaitant vaikus, gimusius po pareigūno mirties), kol jiems sukaks 18 metų, taip pat vyresni vaikai (įvaikiai), kurie mokosi įregistruotose bendrojo ugdymo mokyklose ir statutinėse profesinio mokymo įstaigose pagal bendrojo ugdymo ir profesinio mokymo programas grupinio mokymosi forma kasdieniu, neakivaizdiniu ir nuotoliniu mokymo proceso organizavimo būdais ar pavienio mokymosi forma savarankišku ir nuotoliniu mokymo proceso organizavimo būdais arba studijuoja aukštojoje mokykloje pagal nuolatinės formos studijų programas, kol jiems sukaks 24 metai, sutuoktinis, sugyventinis (partneris), tėvas (įtėvis) ir motina (įmotė).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1790](../../pakeitimai/2018/XIII-1381.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21121
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 2. Šio straipsnio 1 dalyje nurodytomis aplinkybėmis žuvęs pareigūnas ar kursantas laidojamas už valstybės lėšas arba jo artimiesiems giminaičiams išmokama 40 bazinių socialinių išmokų dydžio piniginė kompensacija laidotuvių išlaidoms padengti. Pareigūno, kuris žuvo užsienyje atlikdamas tarnybines pareigas ar profesinio mokymo metu, palaikų pervežimo į Lietuvą išlaidas Vyriausybės nustatyta tvarka apmoka valstybė. Valstybės apmokamų laidojimo išlaidų aprašą tvirtina Vyriausybė ar jos įgaliota institucija.
 
@@ -1436,9 +1490,13 @@ Pareigūnų, jų šeimos narių ir jų nuosavybės apsauga, kai dėl pareigūno 
 
 69 straipsnis. Kompensacijos, pašalpos ir kitos išmokos
 
-1. Pareigūnui ir jo šeimos nariams padaryta materialinė žala, kurią jie patyrė dėl su pareigūno tarnyba susijusių priežasčių ir kuri yra nustatyta remiantis tarnybinio patikrinimo išvada, atlyginama Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+1. Pareigūnui ir jo šeimos nariams padaryta materialinė žala, kurią jie patyrė dėl su pareigūno tarnyba susijusių priežasčių ir kuri yra nustatyta remiantis tarnybinio patikrinimo išvada, atlyginama Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Šioje dalyje nurodytais šeimos nariais laikomi šio straipsnio 2 dalyje nurodyti asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
-2. Pareigūnui, kurio materialinė padėtis sunki dėl jo paties ar jo šeimos nario ligos, šeimos nario mirties, stichinės nelaimės ar turto netekimo, jeigu yra pareigūno rašytinis prašymas ir pateikti šias aplinkybes patvirtinantys dokumentai, gali būti skiriama iki 5 minimaliųjų mėnesinių algų dydžio pašalpa. Pareigūno, kuris mirė dėl priežasčių, nesusijusių su tarnyba, šeimos nariams išmokama 2 minimaliųjų mėnesinių algų dydžio pašalpa. Šias pašalpas skiria statutinės įstaigos vadovas iš statutinei įstaigai skirtų lėšų. Statutinės įstaigos vadovui pašalpa skiriama iš jo vadovaujamai statutinei įstaigai skirtų lėšų. Pašalpą centrinės statutinės įstaigos vadovui skiria ministras.
+2. Pareigūnui, kurio materialinė padėtis sunki dėl jo paties ar jo artimųjų giminaičių, sutuoktinio, sugyventinio (partnerio), sutuoktinio, sugyventinio (partnerio) tėvo (įtėvio), motinos (įmotės), vaikų (įvaikių), brolių (įbrolių) ir seserų (įseserių), taip pat išlaikytinių, kurių globėju ar rūpintoju yra paskirtas pareigūnas ar jo sutuoktinis, sugyventinis (partneris), ligos ar mirties, stichinės nelaimės ar turto netekimo, jeigu yra pareigūno rašytinis prašymas ir pateikti šias aplinkybes patvirtinantys dokumentai, gali būti skiriama iki 5 minimaliųjų mėnesinių algų dydžio pašalpa. Pareigūno, kuris mirė dėl priežasčių, nesusijusių su tarnyba, sutuoktiniui, sugyventiniui (partneriui), vaikams (įvaikiams), tėvams (įtėviams) lygiomis dalimis išmokama 2 minimaliųjų mėnesinių algų dydžio pašalpa. Šias pašalpas skiria statutinės įstaigos vadovas iš statutinei įstaigai skirtų lėšų. Statutinės įstaigos vadovui pašalpa skiriama iš jo vadovaujamai statutinei įstaigai skirtų lėšų. Pašalpą centrinės statutinės įstaigos vadovui skiria ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 3. Pareigūnai gali būti vežami į tarnybos vietą ir iš jos tarnybiniu transportu. Pareigūnų vežimo į tarnybos vietą tvarką ir sąlygas nustato ministras ar jo įgalioti centrinių statutinių įstaigų vadovai.
 
@@ -1528,7 +1586,9 @@ ATLEIDIMAS IŠ VIDAUS TARNYBOS
 
 1) jo paties prašymu;
 
-2) kai jam sukanka šio statuto 73 straipsnyje nustatytas amžius;
+2) kai jam sukanka šio statuto 73 straipsnyje nustatytas amžius arba baigiasi pratęstos jo tarnybos laikas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3176](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15239
 
 3) kai pagal vertinimo komisijos pasiūlymą priimamas sprendimas atleisti pareigūną iš vidaus tarnybos;
 
@@ -1568,13 +1628,19 @@ ATLEIDIMAS IŠ VIDAUS TARNYBOS
 
 73 straipsnis. Pareigūnų vidaus tarnybos trukmė
 
-Pareigūnai gali tarnauti:
+1. Pareigūnai gali tarnauti:
 
 1) pirminės grandies pareigūnai – kol jiems sukaks 55 metai;
 
 2) vidurinės grandies pareigūnai – kol jiems sukaks 60 metų;
 
 3) aukštesniosios ir aukščiausiosios grandies pareigūnai – kol jiems sukaks 65 metai.
+
+2. Pirminės grandies pareigūnų vidaus tarnybos trukmė gali būti pratęsta vieniems metams, tačiau ne ilgiau, negu jiems sukaks 60 metų. Rašytinį prašymą pratęsti tarnybą pirminės grandies pareigūnai turi teisę pateikti ne vėliau kaip prieš 4 mėnesius iki šio straipsnio 1 dalies 1 punkte nustatytos jų tarnybos trukmės pabaigos. Tarnyba pirminės grandies pareigūnui pratęsiama jį į pareigas paskyrusio asmens sprendimu, jeigu šio pareigūno paskutinių 2 metų tarnybinė veikla buvo įvertinta gerai arba labai gerai, jo sveikatos būklė atitinka nustatytus reikalavimus (pagal tai patvirtinančią Centrinės medicinos ekspertizės komisijos išvadą), jis atitinka nustatytus fizinio pasirengimo reikalavimus ir nėra galimybių kitais būdais užtikrinti įstaigai nustatytų funkcijų atlikimą.
+TAR pastaba. Pirminės grandies pareigūnai, kuriems po įstatymo Nr. XIII-3176 įsigaliojimo (2020-07-09) iki jų tarnybos trukmės, nustatytos Lietuvos Respublikos vidaus tarnybos statuto 73 straipsnio 1 dalyje, pabaigos liko mažiau kaip 4 mėnesiai, rašytinį prašymą pratęsti tarnybą pagal Lietuvos Respublikos vidaus tarnybos statuto 73 straipsnio 2 dalį turi teisę pateikti per vieną mėnesį nuo šio įstatymo įsigaliojimo, bet ne vėliau kaip iki tarnybos trukmės pabaigos.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3176](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15239
 
 74 straipsnis. Atleidimas iš vidaus tarnybos pareigūno prašymu
 
@@ -1586,7 +1652,10 @@ Pareigūnai gali tarnauti:
 
 75 straipsnis. Atleidimas iš vidaus tarnybos šalių susitarimu
 
-Pareigūnas gali pateikti jį į pareigas skiriančiam asmeniui, o pareigūną į pareigas skiriantis asmuo – pareigūnui rašytinį pasiūlymą dėl atleidimo iš vidaus tarnybos šalių susitarimu. Jeigu šį pasiūlymą gavusi šalis su juo sutinka, ji turi per 7 dienas apie tai pranešti pasiūlymą pateikusiai šaliai. Jeigu pasiūlymą gavusi šalis per 7 dienas nepraneša, kad sutinka su gautu pasiūlymu, laikoma, kad pasiūlymas dėl atleidimo iš vidaus tarnybos šalių susitarimu atmestas. Šalims susitarus dėl pareigūno atleidimo iš vidaus tarnybos šalių susitarimu, sudaromas rašytinis susitarimas, kuriame nurodomas pareigūno atleidimo iš vidaus tarnybos šalių susitarimu laikas, nuo kurio pareigūnas atleidžiamas iš vidaus tarnybos, susitariama dėl išeitinės kompensacijos dydžio, nepanaudotų atostogų suteikimo ir gali būti susitariama dėl kitų sąlygų.
+Pareigūnas gali pateikti jį į pareigas skiriančiam asmeniui, o pareigūną į pareigas skiriantis asmuo – pareigūnui rašytinį pasiūlymą dėl atleidimo iš vidaus tarnybos šalių susitarimu. Jeigu šį pasiūlymą gavusi šalis su juo sutinka, ji turi per 7 dienas apie tai pranešti pasiūlymą pateikusiai šaliai. Jeigu pasiūlymą gavusi šalis per 7 dienas nepraneša, kad sutinka su gautu pasiūlymu, laikoma, kad pasiūlymas dėl atleidimo iš vidaus tarnybos šalių susitarimu atmestas. Šalims susitarus dėl pareigūno atleidimo iš vidaus tarnybos šalių susitarimu, sudaromas rašytinis susitarimas, kuriame nurodomas pareigūno atleidimo iš vidaus tarnybos šalių susitarimu laikas, nuo kurio pareigūnas atleidžiamas iš vidaus tarnybos, susitariama dėl išeitinės kompensacijos dydžio, nepanaudotų atostogų suteikimo ir gali būti susitariama dėl kitų sąlygų. Rašytinio pasiūlymo ir rašytinio susitarimo dėl centrinės statutinės įstaigos vadovo atleidimo iš vidaus tarnybos šalių susitarimu šalimis laikomos centrinės statutinės įstaigos vadovas ir ministras.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
 
 76 straipsnis. Atleidimo iš vidaus tarnybos kitais pagrindais tvarka
 
@@ -1984,3 +2053,13 @@ Lietuvos Respublikos vidaus tarnybos statuto 70 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2928](../../pakeitimai/2019/XIII-2678.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10937
 Lietuvos Respublikos vidaus tarnybos statuto 4, 25, 36, 53, 69 straipsnių ir priedo pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3176](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15239
+Lietuvos Respublikos vidaus tarnybos statuto 72 ir 73 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3177](../../pakeitimai/2020/XIII-3176.md), 2020-06-26, paskelbta TAR 2020-07-08, i. k. 2020-15240
+Lietuvos Respublikos vidaus tarnybos statuto 16, 19, 20, 23, 24, 26, 28, 29, 30, 31, 31-1, 32, 33, 34, 35, 37, 38, 39, 51, 53, 56, 58, 59, 64, 68, 69, 75, 80 straipsnių pakeitimo ir Įstatymo papildymo 29-1, 33-1 straipsniais įstatymas
