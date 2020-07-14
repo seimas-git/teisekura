@@ -292,6 +292,10 @@ Straipsnio punkto pakeitimai:
 
 10) nustatyti teisinius pagrindus nacionalinės energetikos sektoriaus reguliavimo institucijos ir perdavimo sistemos operatoriaus bendradarbiavimui regioniniu ir Europos Sąjungos lygmeniu;
 
+11) nustatyti pagrindinius elektros energetikos sektoriaus krizių prevencijos, pasiruošimo šioms krizėms ir jų valdymo teisinius pagrindus.
+Papildyta straipsnio punktu:
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
+
 ANTRASIS SKIRSNIS
 ELEKTROS ENERGETIKOS SEKTORIAUS VEIKLOS VALDYMAS
 
@@ -371,10 +375,15 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
 
-11) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
+11) tvirtina Elektros energijos tiekimo saugumo užtikrinimo priemonių aprašą;
+Papildyta straipsnio punktu:
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
+
+12) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 
 2. Vyriausybė ar jos įgaliota institucija:
 
@@ -436,10 +445,15 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
 
-18) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
+18) tvirtina Pasirengimo valdyti riziką elektros energetikos sektoriuje planą;
+Papildyta straipsnio punktu:
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
+
+19) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 
 8 straipsnis. Neteko galios nuo 2019-07-01
 Straipsnio naikinimas:
@@ -2602,7 +2616,9 @@ Papildyta skirsniu:
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
 
 VIENUOLIKTASIS SKIRSNIS
-APRŪPINIMO ELEKTROS ENERGIJA NUTRAUKIMAS IR RIBOJIMAS. TECHNINIAI IR SAUGUMO REIKALAVIMAI
+APRŪPINIMO ELEKTROS ENERGIJA NUTRAUKIMAS IR RIBOJIMAS. TECHNINIAI REIKALAVIMAI IR ELEKTROS ENERGIJOS TIEKIMO SAUGUMO UŽTIKRINIMAS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 
 71 straipsnis. Laikino elektros energijos persiuntimo iš elektros energijos tinklų nutraukimo ir ribojimo sąlygos tinklų naudotojams nesant tinklų naudotojų kaltės
 Pakeistas straipsnio pavadinimas:
@@ -2689,6 +2705,25 @@ Straipsnio dalies pakeitimai:
 4. Taryba kontroliuoja, kaip elektros energetikos sektoriuje laikomasi elektros energijos persiuntimo patikimumo ir paslaugų kokybės reikalavimų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
+
+731 straipsnis. Elektros energijos tiekimo saugumo užtikrinimas
+
+1. Už elektros energijos tiekimo saugumo užtikrinimą pagal savo kompetenciją atsako Vyriausybė, Energetikos ministerija, Taryba, viešoji įstaiga Lietuvos energetikos agentūra (toliau – Agentūra), elektros energetikos įmonės ir vartotojai, kurių įrenginiai yra prijungti prie perdavimo tinklų.
+
+2. Vyriausybė tvirtina Elektros energijos tiekimo saugumo užtikrinimo priemonių aprašą, kuriame nustato elektros energijos tiekimo saugumą užtikrinančių priemonių, kurios yra būtinos krizių elektros energetikos sektoriuje prevencijai, pasiruošimui šioms krizėms bei jų valdymui ir kurių įgyvendinimas šio straipsnio 1 dalyje nurodytoms institucijoms ir asmenims yra privalomas, taikymo ir įgyvendinimo tvarką. Šios priemonės apima nacionalinių elektros energetikos krizės scenarijų identifikavimo ir Pasirengimo valdyti riziką elektros energetikos sektoriuje plano rengimo procesus, išankstinio perspėjimo apie gresiančias elektros energetikos sektoriaus krizes ir krizės elektros energetikos sektoriuje paskelbimo sistemą bei kitas elektros energijos tiekimo saugumą užtikrinančias priemones.
+
+3. Kompetentinga institucija, atsakinga už Reglamente (ES) 2019/941 numatytų užduočių, susijusių su elektros energetikos sektoriaus krizių prevencija, pasirengimu šioms krizėms ir jų valdymu, vykdymą, yra Energetikos ministerija.
+
+4. Nacionalinius elektros energetikos sektoriaus krizės scenarijus identifikuoja ir Pasirengimo valdyti riziką elektros energetikos sektoriuje planą rengia ir kompetentingai institucijai tvirtinti teikia Agentūra.
+
+5. Šio straipsnio 1 dalyje nurodytos institucijos ir asmenys, siekdami užtikrinti energijos tiekimo saugumą, tarpusavyje bendradarbiauja identifikuojant nacionalinius elektros energetikos sektoriaus krizės scenarijus, rengiant Pasirengimo valdyti riziką elektros energetikos sektoriuje planą ir įgyvendinant kitas elektros energijos tiekimo saugumą užtikrinančias priemones, vadovaudamiesi Vyriausybės tvirtinamo Elektros energijos tiekimo saugumo užtikrinimo priemonių aprašo nuostatomis.
+
+6. Energetikos ministerija, vykdydama užduotis, susijusias su elektros energijos tiekimo saugumo įgyvendinimu, tvirtina ir savo interneto svetainėje skelbia Pasirengimo valdyti riziką elektros energetikos sektoriuje planą, teikia informaciją apie elektros energijos tiekimo saugumo užtikrinimo priemones Europos Komisijai ir valstybėms narėms, skelbia apie gresiančią, prasidėjusią elektros energetikos sektoriaus krizę, informuoja apie tai regioninių (tiesiogiai sujungtų) valstybių narių kompetentingas institucijas ir Europos Komisiją.
+
+7. Nacionaliniai elektros energetikos sektoriaus krizės scenarijai ir Pasirengimo valdyti riziką elektros energetikos sektoriuje planas atnaujinami kas ketverius metus, nebent dėl svarbių priežasčių, inicijavus Energetikos ministerijai, Tarybai ar perdavimo sistemos operatoriui, juos reikėtų atnaujinti dažniau.
+
+Papildyta straipsniu:
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 
 DVYLIKTASIS SKIRSNIS
 VIEŠIEJI INTERESAI ELEKTROS ENERGETIKOS SEKTORIUJE. ELEKTROS ENERGETIKOS OBJEKTŲ IR ĮRENGINIŲ PROJEKTAVIMAS IR ĮRENGIMAS
@@ -3082,13 +3117,20 @@ priedas
 
 11. 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2012/27/ES dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamos direktyvos 2009/125/EB ir 2010/30/ES bei kuria panaikinamos direktyvos 2004/8/EB ir 2006/32/EB.
 
-12. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos.
+12. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/941 dėl pasirengimo valdyti riziką elektros energijos sektoriuje, panaikinantis Direktyvą 2005/89/EB.
+Papildyta punktu:
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
+
+13. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos.
 Papildyta punktu:
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
+Punkto numeracijos pakeitimas:
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 
-13. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES.
+14. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES.
 Punkto numeracijos pakeitimas:
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
+[Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 
 Priedo pakeitimai:
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
