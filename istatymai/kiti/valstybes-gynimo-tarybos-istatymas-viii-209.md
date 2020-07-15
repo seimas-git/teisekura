@@ -94,7 +94,9 @@ Straipsnio dalies pakeitimai:
 
 4. Į Valstybės gynimo tarybos posėdžius paprastai kviečiami šie pareigūnai:
 
-1) Seimo Nacionalinio saugumo komiteto pirmininkas;
+1) Seimo Nacionalinio saugumo ir gynybos komiteto pirmininkas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3256](../../pakeitimai/2020/XIII-3256.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15771
 
 2) Valstybės saugumo departamento generalinis direktorius;
 
@@ -171,7 +173,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -184,3 +186,8 @@ Lietuvos Respublikos valstybės gynimo tarybos įstatymo 4 straipsnio papildymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
 Lietuvos Respublikos valstybės gynimo tarybos įstatymo 4 straipsnio papildymo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3256](../../pakeitimai/2020/XIII-3256.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15771
+Lietuvos Respublikos valstybės gynimo tarybos įstatymo Nr. VIII-209 5 straipsnio pakeitimo įstatymas
