@@ -119,9 +119,10 @@ MOKESČIŲ TEISINIS REGLAMENTAVIMAS. MOKESČIŲ ĮSTATYMŲ ĮGYVENDINIMAS
 
 3. Lietuvos Respublikos Seimas turi užtikrinti, kad Lietuvos Respublikos mokesčių įstatymai, nustatantys naują mokestį, naują mokesčio tarifą, mokesčio lengvatą, sankcijas už mokesčių įstatymų pažeidimus arba iš esmės pakeičiantys apmokestinimo tam tikru mokesčiu tvarką ar apmokestinimo teisinio reglamentavimo bei taikymo principus, įsigaliotų ne anksčiau kaip po šešių mėnesių nuo jų paskelbimo dienos.
 
-4. Šio straipsnio 3 dalis netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimams, teisės aktams, kurie derinami su Europos Sąjungos teisės aktų nuostatomis, taip pat Lietuvos Respublikos mokesčių įstatymams, reikalingiems susidarius išskirtinėms aplinkybėms, kaip jos apibrėžtos Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme.
+4. Šio straipsnio 3 dalis netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimams, teisės aktams, kurie derinami su Europos Sąjungos teisės aktų nuostatomis, Lietuvos Respublikos mokesčių įstatymams, reikalingiems susidarius išskirtinėms aplinkybėms, kaip jos apibrėžtos Lietuvos Respublikos Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme, taip pat kai šie įstatymai reikalingi nepaprastosios padėties įvedimo tikslams pasiekti ar valstybės gynybai, kitoms gyvybiškai svarbioms valstybės funkcijoms mobilizacijos ar karo padėties metu atlikti.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3086](../../pakeitimai/2020/XIII-3086.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14361
+[Nr. XIII-3238](../../pakeitimai/2020/XIII-3238.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15875
 
 5. Visi Lietuvos Respublikos mokesčių teisės aktų prieštaravimai ar neaiškumai aiškinami mokesčių mokėtojo naudai.
 
@@ -3090,3 +3091,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 3 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2691](../../pakeitimai/2019/XIII-2352--2020-07-01.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21547
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 13 ir 14 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3238](../../pakeitimai/2020/XIII-3238.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15875
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 3 straipsnio pakeitimo įstatymas
