@@ -1223,8 +1223,14 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-1932](../../pakeitimai/2019/XIII-1932.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00863
 
 7. Asmeniui, iš kurio pagal įstatymus teisė vairuoti transporto priemones buvo atimta du kartus už tai, kad jis padarė teisės pažeidimą būdamas neblaivus arba apsvaigęs nuo narkotikų, vaistų ar kitų svaigiųjų medžiagų, teisė vairuoti transporto priemones grąžinama ne anksčiau kaip po 10 metų.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo 24 straipsnio 7 dalis (2013 m. birželio 13 d. redakcija; Žin., 2013, Nr. 68-3401) prieštarauja Lietuvos Respublikos Konstitucijos 31 straipsnio 5 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT133-N10/2020](../../pakeitimai/2020/KT133-N10_2020.md), 2020-07-24, paskelbta TAR 2020-07-24, i. k. 2020-16411
 
 8. Asmeniui, iš kurio pagal įstatymus teisė vairuoti transporto priemones buvo atimta tris kartus, teisė vairuoti transporto priemones grąžinama ne anksčiau kaip po 10 metų.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo 24 straipsnio 8 dalis (2013 m. birželio 13 d. redakcija; Žin., 2013, Nr. 68-3401) prieštarauja Lietuvos Respublikos Konstitucijos 31 straipsnio 5 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT133-N10/2020](../../pakeitimai/2020/KT133-N10_2020.md), 2020-07-24, paskelbta TAR 2020-07-24, i. k. 2020-16411
 
 9. Vairuotojas, kuris, būdamas pradedantysis vairuotojas, pažeidė KET reikalavimą (reikalavimus), už kurį (kuriuos) šiame įstatyme numatytas papildomas vairuotojų mokymas, arba sukėlė eismo įvykį, dėl kurio buvo sutrikdyta eismo dalyvio sveikata (išskyrus atvejus, kai eismo įvykis sukeltas esant baudžiamąją atsakomybę šalinančioms aplinkybėms arba aplinkybėms, kai asmuo netraukiamas administracinėn atsakomybėn), ir per šio įstatymo 22 straipsnio 5 dalyje nustatytus terminus nebaigė papildomo vairuotojų mokymo, praranda teisę vairuoti transporto priemones. Šiuo atveju vairuotojui teisė vairuoti transporto priemones grąžinama tik perlaikius vairavimo egzaminą ir išduodamas 3 metus galiojantis vairuotojo pažymėjimas, kurį jis turės teisę pakeisti į 10 metų galiojantį vairuotojo pažymėjimą šio įstatymo 22 straipsnyje nustatyta tvarka.
 TAR pastaba. 24 straipsnio 9 dalies nuostatos pradedantiesiems vairuotojams, kuriems vairuotojo pažymėjimas išduotas iki įstatymo Nr. XIII-1539 įsigaliojimo dienos (2019-04-01), netaikomos.
@@ -1847,3 +1853,8 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2920](../../pakeitimai/2020/XIII-2920.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10921
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2 ir 19 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT133-N10/2020](../../pakeitimai/2020/KT133-N10_2020.md), 2020-07-24, paskelbta TAR 2020-07-24, i. k. 2020-16411
+Dėl Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo 24 straipsnio 7, 8 dalių atitikties Lietuvos Respublikos Konstitucijai
