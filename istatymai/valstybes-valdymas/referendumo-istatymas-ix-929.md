@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2002, Nr. 64-2570, i. k. 1021010ISTA00IX-929
 
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos referendumo įstatymas (2018 m. gruodžio 20 d. redakcija; TAR, 2018-12-28, Nr. 21715) pagal priėmimo tvarką prieštarauja Lietuvos Respublikos Konstitucijos 69 straipsnio 3 daliai, konstituciniam teisinės valstybės principui, o pagal formą – Lietuvos Respublikos konstitucinių įstatymų sąrašo konstitucinio įstatymo 2 straipsnio 1 dalies (2014 m. spalio 9 d. redakcija) 5 punktui.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT135-N11/2020](../../pakeitimai/2020/KT135-N11_2020.md), 2020-07-30, paskelbta TAR 2021-07-01, i. k. 2021-14847
+Dėl Lietuvos Respublikos referendumo įstatymo (2018 m. gruodžio 20 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai ir konstituciniam įstatymui
+
 Nauja redakcija nuo 2019-01-01:
 [Nr. XIII-1830](../../pakeitimai/2018/XIII-1779.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21715
 
@@ -1303,3 +1308,8 @@ Dėl Lietuvos Respublikos referendumo įstatymo (2018 m. gruodžio 20 d. redakci
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2787](../../pakeitimai/2020/XIII-2787.md), 2020-01-14, paskelbta TAR 2020-01-31, i. k. 2020-02279
 Lietuvos Respublikos referendumo įstatymo Nr. IX-929 11, 12, 17, 19, 20, 23, 26, 33, 35, 39, 40, 41, 45, 50, 51, 53, 54, 56, 58, 59, 60, 61, 63, 67, 69 ir 80 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT135-N11/2020](../../pakeitimai/2020/KT135-N11_2020.md), 2020-07-30, paskelbta TAR 2021-07-01, i. k. 2021-14847
+Dėl Lietuvos Respublikos referendumo įstatymo (2018 m. gruodžio 20 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai ir konstituciniam įstatymui
