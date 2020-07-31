@@ -807,6 +807,10 @@ Straipsnio punkto pakeitimai:
 
 4. Jeigu, perkančiojo subjekto nuomone, šio straipsnio 3 dalyje nurodytų priemonių nepakanka norint užtikrinti tiekėjų lygiateisiškumo principo laikymąsi, perkantysis subjektas, tikrindamas, ar nėra tiekėjo pašalinimo pagrindų, privalo prašyti kandidato ar dalyvio, padėjusio pasirengti pirkimui, raštu pagrįsti, kad jų išankstinės konsultacijos negalėjo pažeisti konkurencijos. Tokio kandidato ar dalyvio paraiška ar pasiūlymas šiuo pagrindu atmetamas tik tuo atveju, jeigu jis nepateikia perkančiajam subjektui tinkamo pagrindimo.
 
+5. Perkantysis subjektas, valdantis ypatingos svarbos informacinę infrastruktūrą, pasirengdamas pirkimui ir siekdamas įvertinti, ar pirkimas susijęs su nacionaliniu saugumu, privalo kreiptis į Lietuvos Respublikos krašto apsaugos ministeriją su prašymu pateikti motyvuotą rekomendaciją dėl sutarties vykdymo metu galinčių kilti technologinių rizikų, susijusių su ypatingos svarbos informacine infrastruktūra, ir šio įstatymo 50 straipsnio 2 dalyje nurodytų reikalavimų, susijusių su nacionaliniu saugumu, nustatymo pirkimo dokumentuose tikslingumo (toliau šioje dalyje – rekomendacija). Kartu su prašymu pateikti rekomendaciją perkantysis subjektas turi pateikti pirkimo objektui apibūdinti  reikalingus duomenis, pagrindines ketinamos sudaryti pirkimo sutarties sąlygas ir motyvus, kodėl pirkimas galėtų būti susijęs su nacionaliniu saugumu. Rekomendacijos pateikiamos Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3259](../../pakeitimai/2020/XIII-3259.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15774
+
 40 straipsnis. Pirkimo objekto skaidymas į dalis
 
 1. Pirkimas gali būti atliekamas skaidant pirkimo objektą į dalis, kurių kiekvienai numatoma sudaryti atskirą pirkimo sutartį, ir apibrėžiant šių dalių apimtį ir dalyką. Pirkimo objektas skaidomas kiekybiniu, kokybiniu pagrindu ar pagal skirtingus jo įgyvendinimo etapus.
@@ -1027,9 +1031,14 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
-32) kita Viešųjų pirkimų tarnybos nustatyta informacija.
+32) informacija apie tai, kad, jeigu pirkimo metu bus atliekama patikra Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatyta tvarka, tiekėjas turės pateikti tokiai patikrai atlikti reikalingus dokumentus;
+Papildyta straipsnio punktu:
+[Nr. XIII-3259](../../pakeitimai/2020/XIII-3259.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15774
+
+33) kita Viešųjų pirkimų tarnybos nustatyta informacija.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
+[Nr. XIII-3259](../../pakeitimai/2020/XIII-3259.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15774
 
 3. Pirkimo dokumentų sudedamoji dalis yra reguliarus orientacinis skelbimas, skelbimas apie pirkimą, skelbimas apie kvalifikacijos vertinimo sistemą. Perkantysis subjektas skelbimuose esančios informacijos vėliau papildomai gali neteikti. Perkantysis subjektas taip pat gali neteikti techninės specifikacijos, kuri pagrįsta tiekėjams nurodytais laisvai, neatlygintinai ir tiesiogiai prieinamais dokumentais ir kurioje yra pateikta nuoroda į tuos dokumentus. Tuo atveju, kai skelbime apie pirkimą, reguliariame orientaciniame skelbime, skelbime apie kvalifikacijos vertinimo sistemą, kuriais kviečiama dalyvauti pirkime, kaip nurodyta šio įstatymo 42 straipsnio 3 dalyje ir 43 straipsnio 2 dalyje, pateikta informacija neatitinka informacijos, pateiktos kituose pirkimo dokumentuose, teisinga laikoma informacija, nurodyta skelbime apie pirkimą, reguliariame orientaciniame skelbime, skelbime apie kvalifikacijos vertinimo sistemą, kuriais kviečiama dalyvauti pirkime.
 
@@ -1063,9 +1072,10 @@ Straipsnio dalies pakeitimai:
 
 1. Perkamų prekių, paslaugų ar darbų ypatybės apibūdinamos pirkimo dokumentuose pateikiamoje techninėje specifikacijoje. Techninėje specifikacijoje taip pat gali būti pateikiamos perkamų prekių, paslaugų ar darbų ypatybės, susijusios su konkretaus prekių gamybos, paslaugų teikimo ar darbų atlikimo procesu ar metodu arba konkretaus kito gyvavimo ciklo etapo procesu, net jeigu šie veiksniai nėra susiję su fizinėmis perkamų prekių, paslaugų ar darbų ypatybėmis. Šios ypatybės turi būti susijusios su pirkimo objektu ir proporcingos perkamų prekių, paslaugų ar darbų vertei ir tikslams. Techninėje specifikacijoje taip pat gali būti nurodyta, ar bus reikalaujama kartu perduoti ar suteikti intelektinės nuosavybės teises.
 
-2. Visų pirkimų, skirtų fiziniams asmenims (visai visuomenei, perkančiojo subjekto darbuotojams), techninės specifikacijos, išskyrus pagrįstus atvejus, turėtų būti parengtos taip, kad jose būtų atsižvelgta į neįgaliųjų kriterijus ir tinkamumą visiems naudotojams. Jeigu Europos Sąjungos ar nacionalinės teisės aktu yra nustatyti privalomi neįgaliųjų kriterijai ir tinkamumo visiems naudotojams kriterijai, perkantysis subjektas privalo jais vadovautis rengdamas technines specifikacijas. Perkantysis subjektas, veikiantis gynybos srityje ar valdantis ypatingos svarbos informacinę infrastruktūrą, ar veikiantis srityse, kurios laikomos nacionaliniam saugumui užtikrinti strategiškai svarbių ūkio sektorių dalimi, rengdamas su nacionaliniu saugumu susijusių pirkimų technines specifikacijas, turi teisę reikalauti, kad tiekėjo siūlomos prekės, paslaugos ar darbai nekeltų grėsmės nacionaliniam saugumui.
+2. Visų pirkimų, skirtų fiziniams asmenims (visai visuomenei, perkančiojo subjekto darbuotojams), techninės specifikacijos, išskyrus pagrįstus atvejus, turėtų būti parengtos taip, kad jose būtų atsižvelgta į neįgaliųjų kriterijus ir tinkamumą visiems naudotojams. Jeigu Europos Sąjungos ar nacionalinės teisės aktu yra nustatyti privalomi neįgaliųjų kriterijai ir tinkamumo visiems naudotojams kriterijai, perkantysis subjektas privalo jais vadovautis rengdamas technines specifikacijas. Perkantysis subjektas, veikiantis gynybos srityje ar valdantis ypatingos svarbos informacinę infrastruktūrą, ar veikiantis srityse, kurios laikomos nacionaliniam saugumui užtikrinti strategiškai svarbių ūkio sektorių dalimi, rengdamas su nacionaliniu saugumu susijusių pirkimų technines specifikacijas, turi teisę reikalauti, kad tiekėjo siūlomos prekės, paslaugos ar darbai nekeltų grėsmės nacionaliniam saugumui. Perkantysis subjektas, veikiantis gynybos srityje, turi teisę spręsti, ar tiekėjo siūlomos prekės, paslaugos ar darbai kelia grėsmę nacionaliniam saugumui, įvertinęs kompetentingų institucijų pateiktą informaciją. Perkantysis subjektas, veikiantis srityse, kurios laikomos nacionaliniam saugumui užtikrinti strategiškai svarbių ūkio sektorių dalimi, ar valdantis ypatingos svarbos informacinę infrastruktūrą, turi teisę laikyti, kad tiekėjo siūlomos prekės, paslaugos ar darbai kelia grėsmę nacionaliniam saugumui, kai Lietuvos Respublikos Vyriausybė yra priėmusi sprendimą, patvirtinantį, kad ketinamas sudaryti sandoris neatitinka nacionalinio saugumo interesų vadovaujantis Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
+[Nr. XIII-3259](../../pakeitimai/2020/XIII-3259.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15774
 
 3. Techninė specifikacija turi užtikrinti konkurenciją ir nediskriminuoti tiekėjų.
 
@@ -2189,6 +2199,10 @@ Straipsnio punkto pakeitimai:
 
 2) nurodytos pirkimo dokumentuose.
 
+3. Perkantysis subjektas, veikiantis srityse, kurios laikomos nacionaliniam saugumui užtikrinti strategiškai svarbių ūkio sektorių dalimi, ar valdantis ypatingos svarbos informacinę infrastruktūrą, nustato specialų pirkimo sutarties nutraukimo atvejį, pagal kurį sutartis būtų nutraukta, kai Lietuvos Respublikos Vyriausybė Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo nustatyta tvarka priima sprendimą, patvirtinantį, kad sutartis neatitinka nacionalinio saugumo interesų.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3259](../../pakeitimai/2020/XIII-3259.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15774
+
 96 straipsnis. Subtiekimas
 
 1. Perkantysis subjektas turi reikalauti, kad dalyvis savo pasiūlyme nurodytų, kokiai pirkimo sutarties daliai jis ketina pasitelkti subtiekėjus ir kokius subtiekėjus, jeigu jie yra žinomi, jis ketina pasitelkti.
@@ -2325,9 +2339,11 @@ PIRKIMŲ VALDYMAS
 
 9. Duomenis apie pirkimo sutarčių ir vidaus sandorių vykdymą iš informacinės sistemos „E. sąskaita“ į Centrinę viešųjų pirkimų informacinę sistemą teikia valstybės įmonė Registrų centras. Informaciją, kuri turi būti teikiama pagal šį reikalavimą, nustato Viešųjų pirkimų tarnyba.
 
-10. Šio įstatymo 50 straipsnio 2 dalyje nurodytą informaciją, reikalingą įvertinti, ar perkančiojo subjekto, veikiančio gynybos srityje, ketinama sudaryti pirkimo sutartis keltų grėsmę nacionalinio saugumo interesams pagal perkančiojo subjekto kreipimąsi teikia kompetentingos institucijos, vadovaudamosi Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nurodytais sandorių atitikties nacionalinio saugumo interesams kriterijais. Šio įstatymo 50 straipsnio 2 dalyje nurodytos informacijos vertinimas, ar perkančiojo subjekto, valdančio ypatingos svarbos informacinę infrastruktūrą ar veikiančio srityse, kurios laikomos nacionaliniam saugumui užtikrinti strategiškai svarbių ūkio sektorių dalimi, ketinama sudaryti pirkimo sutartis keltų grėsmę nacionalinio saugumo interesams, atliekamas Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo nustatyta tvarka.
+10. Šio įstatymo 50 straipsnio 2 dalyje nurodytą informaciją, reikalingą įvertinti, ar perkančiojo subjekto, veikiančio gynybos srityje, ketinama sudaryti pirkimo sutartis keltų grėsmę nacionalinio saugumo interesams, pagal perkančiojo subjekto kreipimąsi teikia kompetentingos institucijos, vadovaudamosi Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nurodytais sandorių patikros dėl atitikties nacionalinio saugumo interesams vertinimo kriterijais.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3259](../../pakeitimai/2020/XIII-3259.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15774
 
 101 straipsnis. Viešųjų pirkimų tarnybos kompetencija
 
@@ -3083,3 +3099,8 @@ Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2766](../../pakeitimai/2019/XIII-2766.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21572
 Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 19 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3259](../../pakeitimai/2020/XIII-3259.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15774
+Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 39, 48, 50, 95 ir 100 straipsnių pakeitimo įstatymas
