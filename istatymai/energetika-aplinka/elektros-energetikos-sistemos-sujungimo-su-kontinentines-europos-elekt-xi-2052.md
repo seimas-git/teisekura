@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2012, Nr. 68-3465, i. k. 1121010ISTA0XI-2052
 
-TAR pastaba. Iki įstatymo Nr. XIII-2214 įsigaliojimo (2019-06-28) pradėti rengti elektros energetikos sistemos sinchronizacijos projekto vietovės lygmens teritorijų planavimo dokumentai, dėl kurių rengimo kreiptasi planavimo sąlygų, baigiami rengti, derinami, tikrinami ir tvirtinami pagal iki šio įstatymo įsigaliojimo galiojusį teisinį reguliavimą.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-2214](../../pakeitimai/2019/XIII-2214.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10320
-Lietuvos Respublikos elektros energetikos sistemos integracijos į Europos elektros energetikos sistemas įstatymo Nr. XI-2052 pakeitimo įstatymas
-
 Nauja redakcija nuo 2019-06-28:
 [Nr. XIII-2214](../../pakeitimai/2019/XIII-2214.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10320
 
@@ -201,6 +196,25 @@ Siekiant laiku užtikrinti tinkamą Lietuvos Respublikos elektros energetikos si
 
 5. Lietuvos Respublikos Seimas atlieka Elektros energetikos sistemos sinchronizacijos projekto įgyvendinimo parlamentinę kontrolę Lietuvos Respublikos Seimo statuto ir kitų teisės aktų nustatyta tvarka ir sąlygomis.
 
+131 straipsnis. Specialieji saugumo reikalavimai, taikomi elektros energetikos sistemos sinchronizacijos projektui
+
+1. Perdavimo sistemos operatorius, įgyvendindamas elektros energetikos sistemos sinchronizacijos projektą, užtikrina šiuos specialiuosius saugumo reikalavimus, kurių tinkamas įgyvendinimas yra būtinas siekiant apsaugoti esminius valstybės energetinio saugumo interesus ir strateginius tikslus energetikos sektoriuje, sujungiant Lietuvos Respublikos elektros energetikos sistemą su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu:
+
+1) elektros energijos perdavimo sistemos darbo stabilumą, saugumą (įskaitant techninę saugą), patikimumą ir kokybę naujų perdavimo tinklo objektų ir įrenginių, reikalingų elektros energetikos sistemos sinchronizacijos projektui įgyvendinti, projektavimo, statybos, įrengimo, prijungimo prie perdavimo tinklo, bandomosios eksploatacijos (paleidimo ir derinimo darbų), statybos užbaigimo ir eksploatacijos metu Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos elektros energetikos įstatyme ir jų įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis;
+
+2) su elektros energetikos sistemos sinchronizacijos projekto įgyvendinimu susijusios konfidencialios informacijos, įskaitant komercines (gamybines) paslaptis ir kitą konfidencialią informaciją, ar kitos su valstybės energetiniu saugumu susijusios informacijos apsaugą, įskaitant perdavimo sistemos operatoriaus atliekamuose elektros energetikos sistemos sinchronizacijos projektui įgyvendinti reikalingų prekių, paslaugų ir (ar) darbų pirkimuose dalyvaujantiems tiekėjams ir subtiekėjams atskleidžiamą informaciją, be kita ko, užtikrinant, kad saugoma informacija nebūtų atskleista asmenims, kurie Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatyta tvarka ir sąlygomis pripažinti neatitinkančiais nacionalinio saugumo interesų;
+
+3) elektros energetikos sistemos sinchronizacijos projekto apsaugą nuo visų galinčių kelti grėsmę nacionalinio saugumo interesams rizikos veiksnių, iš anksto kreipdamasis į Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos koordinavimo komisiją dėl nuomonės, išvados ar rekomendacijos pagal Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo 19 straipsnio 2 dalies 10 punktą dėl asmenų, su kuriais įgyvendinant elektros energetikos sistemos sinchronizacijos projektą perdavimo sistemos operatorius ketina pasirengimo pirkimui metu vykdyti rinkos dalyvių konsultacijas, juos kviesti dalyvauti konkurse ar teikti pasiūlymus, taip pat inicijuodamas elektros energetikos sistemos sinchronizacijos projektą įgyvendinančių asmenų ar šio projekto įgyvendinimui skirtų sandorių patikrą Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatyta tvarka ir sąlygomis;
+
+4) elektros energetikos sistemos sinchronizacijos projektui įgyvendinti reikalingų prekių tiekimo, paslaugų teikimo ir darbų vykdymo saugumą;
+
+5) elektros energetikos sistemos sinchronizacijos projektui įgyvendinti įrengiamų ir įrengtų perdavimo tinklo objektų ir įrenginių apsaugą ir fizinę saugą bei susijusių informacinių sistemų kibernetinį saugumą Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos kibernetinio saugumo įstatyme ir kituose teisės aktuose nustatyta tvarka ir sąlygomis.
+
+2. Perdavimo sistemos operatorius, užtikrindamas šio straipsnio 1 dalyje nustatytus specialiuosius saugumo reikalavimus, taikomus elektros energetikos sistemos sinchronizacijos projektui, bendradarbiauja su atsakingomis valstybės institucijomis, kitais tinklų operatoriais ir kitais asmenimis.
+
+Papildyta straipsniu:
+[Nr. XIII-3181](../../pakeitimai/2020/XIII-3181.md), 2020-06-26, paskelbta TAR 2020-07-03, i. k. 2020-15007
+
 14 straipsnis. Ginčų nagrinėjimas
 
 Administracinės bylos, kurioje nagrinėjami ginčai, susiję su elektros energetikos sistemos sinchronizacijos projekto įgyvendinimu, išskyrus ginčus dėl žemės paėmimo visuomenės poreikiams, nagrinėjimas administraciniame teisme turi būti užbaigtas ir sprendimas pirmosios instancijos teisme turi būti priimtas ne vėliau kaip per vieną mėnesį nuo nutarties skirti bylą nagrinėti teismo posėdyje priėmimo dienos, o apeliacinės instancijos teisme – ne vėliau kaip per du mėnesius nuo apeliacinio skundo priėmimo dienos.
@@ -219,3 +233,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2214](../../pakeitimai/2019/XIII-2214.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10320
 Lietuvos Respublikos elektros energetikos sistemos integracijos į Europos elektros energetikos sistemas įstatymo Nr. XI-2052 pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3181](../../pakeitimai/2020/XIII-3181.md), 2020-06-26, paskelbta TAR 2020-07-03, i. k. 2020-15007
+Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymo Nr. XI-2052 papildymo 13-1 straipsniu įstatymas
