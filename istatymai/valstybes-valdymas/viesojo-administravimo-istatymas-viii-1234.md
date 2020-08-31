@@ -29,7 +29,9 @@ Straipsnio pakeitimai:
 
 3. Vidaus administravimas – veikla, kuria užtikrinamas viešojo administravimo subjekto savarankiškas funkcionavimas (struktūros tvarkymas, dokumentų, personalo, turimų materialinių ir finansinių išteklių valdymas), kad jis galėtų atlikti viešąjį administravimą.
 
-4. Viešojo administravimo subjektas – valstybės institucija ar įstaiga, savivaldybės institucija ar įstaiga, pareigūnas, valstybės tarnautojas, valstybės ar savivaldybės įmonė, viešoji įstaiga, kurios savininkė ar dalininkė yra valstybė ar savivaldybė, asociacija, šio įstatymo nustatyta tvarka įgalioti atlikti viešąjį administravimą.
+4. Viešojo administravimo subjektas – valstybės institucija ar įstaiga, savivaldybės institucija ar įstaiga, pareigūnas, valstybės tarnautojas, valstybės ar savivaldybės įmonė, viešoji įstaiga, kurios savininkė ar dalininkė yra valstybė ar savivaldybė, asociacija, regiono plėtros taryba, šio įstatymo nustatyta tvarka įgalioti atlikti viešąjį administravimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3042](../../pakeitimai/2020/XIII-3042.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13954
 
 5. Viešojo administravimo institucija – kolegialus ar vienvaldis viešojo administravimo subjektas, šio įstatymo nustatyta tvarka įgaliotas priimti norminius administracinius aktus.
 
@@ -149,7 +151,7 @@ VIEŠASIS ADMINISTRAVIMAS
 
 1. Viešojo administravimo subjektų sistema – pavaldumo ir koordinaciniais ryšiais tarpusavyje susieti viešojo administravimo subjektai, turintys šio įstatymo nustatyta tvarka jiems suteiktus įgaliojimus atlikti viešąjį administravimą.
 
-2. Viešojo administravimo subjektų sistemą sudaro valstybinio administravimo subjektai ir savivaldybių administravimo subjektai.
+2. Viešojo administravimo subjektų sistemą sudaro valstybinio administravimo subjektai, regioninio administravimo subjektai ir savivaldybių administravimo subjektai.
 
 3. Valstybinio administravimo subjektai – valstybės institucijos ar įstaigos, jų valstybės tarnautojai ir pareigūnai, valstybės įmonės, viešosios įstaigos, kurių savininkė arba dalininkė yra valstybė, asociacijos, šio įstatymo nustatyta tvarka įstatymu, tiesiogiai taikomu Europos Sąjungos teisės aktu, ratifikuota Lietuvos Respublikos tarptautine sutartimi, įstatymų įgaliotos valstybės institucijos priimtu teisės aktu, Vyriausybės nutarimu, priimtu vadovaujantis tiesiogiai taikomu Europos Sąjungos teisės aktu, ratifikuota Lietuvos Respublikos tarptautine sutartimi, nustatančiais Europos Sąjungos ar atskirų valstybių finansinės paramos Lietuvai teikimo mastą, principus ar bendrąsias taisykles, įgalioti atlikti viešąjį administravimą.
 
@@ -159,13 +161,12 @@ VIEŠASIS ADMINISTRAVIMAS
 
 2) teritoriniai – valstybinio administravimo subjektai, kurių veiklos teritorija yra nustatyta valstybės teritorijos dalis.
 
-5. Savivaldybių administravimo subjektai – savivaldybių institucijos ar įstaigos, jų valstybės tarnautojai ir pareigūnai, savivaldybės įmonės, viešosios įstaigos, kurių savininkė ar dalininkė yra savivaldybė, asociacijos, įgalioti atlikti viešąjį administravimą. Tokius viešojo administravimo įgaliojimus suteikia įstatymų įgaliotos savivaldybės institucijos savo priimtu teisės aktu.
+5. Regioninio administravimo subjektai – regionų plėtros tarybos.
 
-6. Neteko galios nuo 2011-05-01.
+6. Savivaldybių administravimo subjektai – savivaldybių institucijos ar įstaigos, jų valstybės tarnautojai ir pareigūnai, savivaldybės įmonės, viešosios įstaigos, kurių savininkė ar dalininkė yra savivaldybė, asociacijos, įgalioti atlikti viešąjį administravimą. Tokius viešojo administravimo įgaliojimus suteikia įstatymų įgaliotos savivaldybės institucijos savo priimtu teisės aktu.
 
 Straipsnio pakeitimai:
-[Nr. XI-283](../../pakeitimai/2009/XI-283.md), 2009-06-11, Žin., 2009, Nr. 75-3062 (2009-06-25)
-[Nr. XI-1259](../../pakeitimai/2010/XI-1259.md), 2010-12-23, Žin., 2011, Nr. 4-125 (2011-01-10)
+[Nr. XIII-3042](../../pakeitimai/2020/XIII-3042.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13954
 
 41 straipsnis. Viešojo administravimo įgaliojimų suteikimas
 
@@ -182,6 +183,10 @@ Straipsnio pakeitimai:
 4. Valstybės ir savivaldybių įmonėms viešojo administravimo įgaliojimai atlikti jų pačių priimtų administracinių sprendimų įgyvendinimo kontrolę ir teikti administracines paslaugas gali būti suteikiami tik tuo atveju, jeigu nėra valstybės ar savivaldybių institucijų ar įstaigų, kurioms šie įgaliojimai galėtų būti suteikti, ir jeigu šie įgaliojimai yra tiesiogiai susiję su tos valstybės ar savivaldybės įmonės veiklos tikslais.
 Papildyta straipsnio dalimi:
 [Nr. XII-1301](../../pakeitimai/2014/XII-1301.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17031
+
+5. Regionų plėtros taryboms viešojo administravimo įgaliojimai gali būti suteikti įstatymu arba įstatymų įgaliotų savivaldybių institucijų priimtais teisės aktais, šiuose teisės aktuose nurodant konkrečius regionų plėtros taryboms suteikiamus viešojo administravimo įgaliojimus.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3042](../../pakeitimai/2020/XIII-3042.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13954
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-283](../../pakeitimai/2009/XI-283.md), 2009-06-11, Žin., 2009, Nr. 75-3062 (2009-06-25)
@@ -1108,3 +1113,8 @@ Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 papildymo 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2239](../../pakeitimai/2019/XIII-2239.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10362
 Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 3 ir 34 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3042](../../pakeitimai/2020/XIII-3042.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13954
+Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 2, 4 ir 4-1 straipsnių pakeitimo įstatymas
