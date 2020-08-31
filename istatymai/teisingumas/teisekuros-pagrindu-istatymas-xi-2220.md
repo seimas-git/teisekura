@@ -175,9 +175,13 @@ Straipsnio punkto pakeitimai:
 
 16) savivaldybių institucijų norminiai teisės aktai, taip pat savivaldybių merų priimami teisės aktai, kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus;
 
-17) įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų priimti norminiai teisės aktai. Kitų asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų priimti teisės aktai Teisės aktų registro objektais yra tik tais atvejais, kai šiuos teisės aktus skelbti Teisės aktų registre privaloma pagal teisės aktus;
+17) įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų ir regionų plėtros tarybų kolegijų priimti norminiai teisės aktai. Kitų asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų priimti teisės aktai Teisės aktų registro objektais yra tik tais atvejais, kai šiuos teisės aktus skelbti Teisės aktų registre privaloma pagal teisės aktus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3045](../../pakeitimai/2020/XIII-3045.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13961
 
-18) ministrų, Vyriausybės įstaigų, kitų valstybės ir savivaldybių institucijų ir įstaigų vadovų ir kolegialių institucijų, taip pat Lietuvos banko valdybos ar valdybos pirmininko, teisės aktų nustatyta tvarka įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų priimti teisės taikymo aktai, kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus;
+18) ministrų, Vyriausybės įstaigų, kitų valstybės ir savivaldybių institucijų ir įstaigų vadovų ir kolegialių institucijų, taip pat Lietuvos banko valdybos ar valdybos pirmininko, teisės aktų nustatyta tvarka įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų ir regionų plėtros tarybų kolegijų priimti teisės taikymo aktai, kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3045](../../pakeitimai/2020/XIII-3045.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13961
 
 19) Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo;
 
@@ -367,6 +371,13 @@ Straipsnio pakeitimai:
 161 straipsnis. Neteko galios nuo 2020-07-30
 Straipsnio naikinimas:
 [Nr. XIII-2986](../../pakeitimai/2020/XIII-2986.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12791
+
+162 straipsnis. Numatomo teisinio reguliavimo poveikio regionų plėtrai vertinimas
+
+Teisės akto projekto rengėjas atlieka teisės akto projekto poveikio regionų plėtrai vertinimą, kai teisės akto projektu nustatomas, keičiamas ar panaikinamas teisinis reguliavimas gali turėti įtakos regionų plėtrai. Teisinio reguliavimo poveikio regionų plėtrai vertinimo tvarką nustato Vyriausybė.
+
+Papildyta straipsniu:
+[Nr. XIII-3045](../../pakeitimai/2020/XIII-3045.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13961
 
 17 straipsnis. Teisės aktų projektų rengimas elektroniniu būdu Teisės aktų informacinėje sistemoje
 
@@ -672,3 +683,8 @@ Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 20 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2986](../../pakeitimai/2020/XIII-2986.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12791
 Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 15, 16 straipsnių pakeitimo ir 16-1 straipsnio pripažinimo netekusiu galios įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3045](../../pakeitimai/2020/XIII-3045.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13961
+Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 6 straipsnio pakeitimo ir Įstatymo papildymo 16-2 straipsniu įstatymas
