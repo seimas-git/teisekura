@@ -1547,9 +1547,13 @@ AKADEMINĖ BENDRUOMENĖ
 
 6. Mokslo ir studijų institucijų dėstytojams ir mokslo darbuotojams šių institucijų nustatyta tvarka gali būti rengiama neeilinė atestacija.
 
-721 straipsnis. Valstybinių mokslinių tyrimų institutų, veikiančių kaip biudžetinės įstaigos, administracijos (instituto direktoriaus, direktoriaus pavaduotojo, mokslinio sekretoriaus), mokslo darbuotojų ir kitų tyrėjų darbo apmokėjimo sąlygos ir socialinės garantijos
+721 straipsnis. Valstybinių mokslinių tyrimų institutų, veikiančių kaip biudžetinės įstaigos ir viešosios įstaigos, administracijos (instituto direktoriaus, direktoriaus pavaduotojo, mokslinio sekretoriaus), mokslo darbuotojų ir kitų tyrėjų darbo apmokėjimo sąlygos ir socialinės garantijos
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-3269](../../pakeitimai/2020/XIII-3269.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15545
 
-1. Valstybinių mokslinių tyrimų institutų, veikiančių kaip biudžetinės įstaigos (toliau šiame straipsnyje – institutai), administracijos (instituto direktoriaus, direktoriaus pavaduotojo, mokslinio sekretoriaus), mokslo darbuotojų ir kitų tyrėjų (toliau kartu – darbuotojai) darbo užmokestį sudaro pareiginė alga (mėnesinė alga), priedai ir priemokos, mokėjimas už darbą poilsio ir švenčių dienomis, nakties bei viršvalandinį darbą, budėjimą ir esant nukrypimams nuo normalių darbo sąlygų, premijos.
+1. Valstybinių mokslinių tyrimų institutų, veikiančių kaip biudžetinės įstaigos ir viešosios įstaigos (toliau šiame straipsnyje – institutai), administracijos (instituto direktoriaus, direktoriaus pavaduotojo, mokslinio sekretoriaus), mokslo darbuotojų ir kitų tyrėjų (toliau kartu – darbuotojai) darbo užmokestį sudaro pareiginė alga (mėnesinė alga), priedai ir priemokos, mokėjimas už darbą poilsio ir švenčių dienomis, nakties bei viršvalandinį darbą, budėjimą ir esant nukrypimams nuo normalių darbo sąlygų, premijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3269](../../pakeitimai/2020/XIII-3269.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15545
 
 2. Darbo apmokėjimo sistema nustatoma kolektyvinėje sutartyje ir (ar) institutų vidaus ar darbo tvarkos taisyklėse. Darbo apmokėjimo sistemoje, atsižvelgiant į šio straipsnio nuostatas, detalizuojami kriterijai (atliekamų užduočių, mokslinių tyrimų lygis ir sudėtingumas, atsakomybės lygis, vykdomų projektų ar užsakymų specifika, pobūdis, rezultatų svarba šalies, visuomenės gerovei ar ūkio plėtrai, specifinių žinių ar įgūdžių, svarbių einamoms pareigoms, turėjimas ir panašiai), kuriais remiantis nustatomi konkretūs instituto darbuotojų pareiginės algos koeficientai, jiems skiriami priedai, priemokos, taip pat nustatoma priedų, priemokų ir premijų mokėjimo tvarka ir sąlygos. Pareiginės algos koeficientus pareigybėms, priedus, priemokas ir premijas darbuotojams, vadovaudamasis šiuo straipsniu ir institute galiojančia darbo apmokėjimo sistema, nustato instituto direktorius arba jo įgaliotas asmuo. Pareiginės algos koeficientai pareigybėms, priedai, priemokos ir premijos darbuotojams nustatomi neviršijant institutui atitinkamų metų programų sąmatose patvirtintų lėšų darbo užmokesčiui.
 
@@ -1559,21 +1563,22 @@ AKADEMINĖ BENDRUOMENĖ
 
 5. Pareiginės algos koeficientai yra šie:
 
-1) instituto direktoriaus – 10,0–17,83;
+1) instituto direktoriaus – 10,81–19,28;
 
-2) instituto mokslinio sekretoriaus – 7,51–14,35;
+2) instituto mokslinio sekretoriaus – 8,12–15,52;
 
-3) vyriausiojo mokslo darbuotojo – 8,61–15,5;
+3) vyriausiojo mokslo darbuotojo – 9,31–16,76;
 
-4) vyresniojo mokslo darbuotojo – 7,51–12,04;
+4) vyresniojo mokslo darbuotojo – 8,12–13,02;
 
-5) mokslo darbuotojo, tyrėjo, mokslininko stažuotojo – 7,51–9,16;
+5) mokslo darbuotojo, tyrėjo, mokslininko stažuotojo – 8,12–9,90;
 
-6) jaunesniojo mokslo darbuotojo – 5,0–6,32.
+6) jaunesniojo mokslo darbuotojo – 5,41–6,83.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-969](../../pakeitimai/2017/XIII-969.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21727
 [Nr. XIII-1367](../../pakeitimai/2018/XIII-1367.md), 2018-06-29, paskelbta TAR 2018-07-10, i. k. 2018-11695
+[Nr. XIII-3269](../../pakeitimai/2020/XIII-3269.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15545
 
 6. Instituto direktoriaus pavaduotojų pareiginės algos koeficientai nustatomi 10–20 procentų mažesni už jų instituto direktoriui nustatytą pareiginės algos koeficientą.
 
@@ -2305,3 +2310,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 82 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3144](../../pakeitimai/2020/XIII-2991.md), 2020-06-25, paskelbta TAR 2020-06-29, i. k. 2020-14365
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 90 straipsnio pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3269](../../pakeitimai/2020/XIII-3269.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15545
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pakeitimo įstatymas
