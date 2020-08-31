@@ -164,7 +164,9 @@ Straipsnio pakeitimai:
 
 12) Lietuvos Respublikos valstybės biudžeto lėšų, skirtų keliams tiesti, rekonstruoti, taisyti (remontuoti) ir saugaus eismo priemonėms įgyvendinti, daliai padengti vykdant Europos Sąjungos paramos lėšomis bendrai finansuojamus projektus;
 
-13) valstybės įmonių, prižiūrinčių valstybinės reikšmės kelius, kelių technikai, technologijoms, transporto ir kitoms gamybos priemonėms įsigyti;
+13) Lietuvos Respublikos susisiekimo ministerijos įgaliotos viešosios įstaigos Transporto kompetencijų agentūros funkcijoms, nurodytoms Saugaus eismo automobilių keliais įstatymo 10 straipsnio 12 dalyje, atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
 
 14) išlaidoms už skirtą žemę, nukeliamus ar (ir) griaunamus pastatus ir kitus statinius, želdinius ir kitas naudmenas, tiesiant, rekonstruojant, taisant (remontuojant), prižiūrint kelius, apmokėti, aplinkos apsaugos reikmėms ir apsaugos nuo triukšmo statiniams prie kelių statyti, žemės rekultivavimo darbams vykdyti tiesiant ir taisant (remontuojant) kelius;
 
@@ -174,9 +176,13 @@ Straipsnio pakeitimai:
 
 17) kelių transporto priemonių svėrimo įrangai įsigyti;
 
-18) institucijų ir įstaigų, atsakingų už valstybinės reikšmės kelius, išlaikymo išlaidoms apmokėti;
+18) institucijų ir įstaigų, atsakingų už valstybinės reikšmės kelius, ir valstybės įmonės Lietuvos automobilių kelių direkcijos išlaikymo išlaidoms apmokėti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
 
-19) institucijų ir įstaigų, atsakingų už valstybinės reikšmės kelius, paskoloms, skirtoms tiesioginėms funkcijoms atlikti, grąžinti ir palūkanoms mokėti;
+19) institucijų ir įstaigų, atsakingų už valstybinės reikšmės kelius, ir valstybės įmonės Lietuvos automobilių kelių direkcijos paskoloms, skirtoms tiesioginėms funkcijoms atlikti, grąžinti ir palūkanoms mokėti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
 
 20) kelių naudotojo mokesčiui, mokesčiams už Lietuvos Respublikoje įregistruotas krovinines transporto priemones, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, už eismo ribojimą administruoti ir jų surinkimo priežiūrai atlikti;
 Straipsnio punkto pakeitimai:
@@ -186,7 +192,13 @@ Straipsnio punkto pakeitimai:
 
 22) saugaus eismo keliuose programoms ir jų priemonėms įgyvendinti (tarp jų keliuose įrengtai stacionariajai Kelių eismo taisyklių pažeidimų fiksavimo įrangai prižiūrėti, gaunamai informacijai apdoroti ir kitoms saugaus eismo programoms įgyvendinti, naudojant lėšas iš sumokėtų ar išieškotų baudų už nustatyto greičio viršijimą);
 
-23) kitoms kelių srities reikmėms finansuoti.
+23) viešosios įstaigos Centrinės projektų valdymo agentūros (toliau – CPVA) veiklai, susijusiai su Programos lėšų, skiriamų valstybinės reikšmės kelių tinklui plėsti ir užtikrinti, kad šis tinklas veiktų, priežiūra, užtikrinti;
+Papildyta straipsnio punktu:
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
+
+24) kitoms kelių srities reikmėms finansuoti.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-320](../../pakeitimai/2017/XIII-320.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07679
@@ -228,7 +240,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2120](../../pakeitimai/2019/XIII-2120.md), 2019-05-16, paskelbta TAR 2019-05-24, i. k. 2019-08304
 
-4. Vyriausybė nustato Programos finansavimo lėšų naudojimo tvarką ir paskiria institucijas šiam įstatymui įgyvendinti. Šio įstatymo įgyvendinimą prižiūri nuolatinė Programos komisija. Jos sudėtį ir nuostatus tvirtina Vyriausybė.
+4. Vyriausybė nustato Programos finansavimo lėšų naudojimo tvarką. Programos finansavimo lėšų naudojimo tvarką įgyvendina valstybės įmonė Lietuvos automobilių kelių direkcija. Programos finansavimo lėšų naudojimo šio straipsnio 1 dalyje nurodytoms kelių reikmėms atliekant viešuosius pirkimus priežiūrą vykdo CPVA. Šio įstatymo įgyvendinimą prižiūri Susisiekimo ministerija. Susisiekimo ministras kiekvienais metais atsiskaito Seimui už Programos finansavimo lėšų panaudojimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-320](../../pakeitimai/2017/XIII-320.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07679
 [Nr. XIII-2120](../../pakeitimai/2019/XIII-2120.md), 2019-05-16, paskelbta TAR 2019-05-24, i. k. 2019-08304
@@ -284,6 +298,19 @@ Papildyta straipsnio punktu:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-320](../../pakeitimai/2017/XIII-320.md), 2017-04-27, paskelbta TAR 2017-05-05, i. k. 2017-07679
 [Nr. XIII-2120](../../pakeitimai/2019/XIII-2120.md), 2019-05-16, paskelbta TAR 2019-05-24, i. k. 2019-08304
+
+91 straipsnis. CPVA funkcijos
+
+CPVA, vykdydama Programos finansavimo lėšų naudojimo šio įstatymo 9 straipsnio 1 dalyje nurodytoms kelių reikmėms atliekant viešuosius pirkimus priežiūrą, atlieka šias funkcijas:
+
+1) prižiūri Programos lėšų naudojimą, atlikdama prevencinę viešųjų pirkimų kontrolę ir stebėseną, taip pat vertindama išlaidų, patiriamų atliekant viešųjų pirkimų procedūras, pagrįstumą ir teisėtumą;
+
+2) tikrina ir tvirtina deklaruotų išlaidų tinkamumą finansuoti Programos finansavimo lėšomis;
+
+3) atlieka patikrinimus, įskaitant patikrinimus vietoje, siekdama nustatyti, ar Programos finansavimo lėšos panaudotos tinkamai.
+
+Papildyta straipsniu:
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
 
 10 straipsnis. Programos finansavimo garantijos
 
@@ -989,3 +1016,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2120](../../pakeitimai/2019/XIII-2120.md), 2019-05-16, paskelbta TAR 2019-05-24, i. k. 2019-08304
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 4 ir 9 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3088](../../pakeitimai/2020/XIII-3088.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13965
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 straipsnio pakeitimo ir Įstatymo papildymo 9-1 straipsniu įstatymas
