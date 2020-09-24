@@ -299,20 +299,23 @@ Teisė naudoti Lietuvos valstybės vardą ir teisė naudotis Lietuvos Respubliko
 
 1) biudžetinėms įstaigoms;
 
-2) viešosioms įstaigoms, kurios pagal Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymą laikomos viešojo sektoriaus subjektais;
+2) viešosioms įstaigoms, kurios pagal Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymą laikomos viešojo sektoriaus subjektais, viešosioms įstaigoms – mokykloms;
 
 3) asociacijoms (tik šio straipsnio 2 dalyje nustatytiems veiklos tikslams);
 
 4) labdaros ir paramos fondams (tik šio straipsnio 2 dalyje nustatytiems veiklos tikslams);
 
-5) egzilio sąlygomis veikiančioms aukštosioms mokykloms;
+5) viešosios naudos nevyriausybinėms organizacijoms, teikiančioms nemokamą kompleksinę pagalbą krizinį nėštumą išgyvenančioms moterims ir jų artimiesiems, arba viešosios naudos nevyriausybinėms organizacijoms, teikiančioms nemokamą paliatyviąją pagalbą;
 
-6) regionų plėtros taryboms;
+6) egzilio sąlygomis veikiančioms aukštosioms mokykloms;
 
-7) kitiems subjektams, jeigu tokio perdavimo tvarka ir sąlygos nustatytos Lietuvos Respublikos Prezidento įstatyme, Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos šeimynų įstatyme, Lietuvos Respublikos Lietuvos šaulių sąjungos įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos valstybės įmonės Lietuvos oro uostų valdomų oro uostų koncesijos įstatyme, Lietuvos Respublikos tarptautinėse sutartyse ar tarptautiniuose susitarimuose.
+7) regionų plėtros taryboms;
+
+8) kitiems subjektams, jeigu tokio perdavimo tvarka ir sąlygos nustatytos Lietuvos Respublikos Prezidento įstatyme, Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos šeimynų įstatyme, Lietuvos Respublikos Lietuvos šaulių sąjungos įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos valstybės įmonės Lietuvos oro uostų valdomų oro uostų koncesijos įstatyme, Lietuvos Respublikos tarptautinėse sutartyse ar tarptautiniuose susitarimuose.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3047](../../pakeitimai/2020/XIII-3047.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13963
+[Nr. XIII-3295](../../pakeitimai/2020/XIII-3295.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20890
 
 2. Valstybės ir savivaldybių turtas panaudos pagrindais laikinai neatlygintinai valdyti ir naudotis gali būti perduodamas asociacijoms ir labdaros ir paramos fondams, kurių pagrindinis veiklos tikslas yra bent vienas iš šių tikslų:
 
@@ -334,7 +337,7 @@ Straipsnio dalies pakeitimai:
 
 9) tenkinti etninės kultūros, meno kūrėjų ir kultūros darbuotojų poreikius per kultūros ir meno plėtros, kultūrinės edukacijos ar kultūros paveldo apsaugos veiklą.
 
-3. Valstybės ir savivaldybių turtas šio straipsnio 1 dalies 2–6 punktuose nurodytiems subjektams gali būti perduodamas panaudos pagrindais laikinai neatlygintinai valdyti ir naudotis, jeigu:
+3. Valstybės ir savivaldybių turtas šio straipsnio 1 dalies 2–7 punktuose nurodytiems subjektams gali būti perduodamas panaudos pagrindais laikinai neatlygintinai valdyti ir naudotis, jeigu:
 
 1) panaudos subjektas pagrindžia, kad prašomas panaudos pagrindais suteikti turtas reikalingas jo vykdomai veiklai (jeigu subjektas yra asociacija ar labdaros ir paramos fondas, – šio straipsnio 2 dalyje nustatytiems veiklos tikslams), dėl kurios turtas galėtų būti perduotas, ir jo naudojimo paskirtis atitinka šio subjekto steigimo dokumentuose nustatytus veiklos sritis ir tikslus;
 
@@ -342,10 +345,12 @@ Straipsnio dalies pakeitimai:
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3047](../../pakeitimai/2020/XIII-3047.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13963
+[Nr. XIII-3295](../../pakeitimai/2020/XIII-3295.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20890
 
-4. Sprendimą dėl valstybės turto perdavimo pagal panaudos sutartį šio straipsnio 1 dalyje nurodytiems subjektams priima Vyriausybė arba jos įgalioti turto valdytojai Vyriausybės nustatyta tvarka. Sprendimą dėl savivaldybės turto perdavimo pagal panaudos sutartį šio straipsnio 1 dalyje nurodytiems subjektams priima savivaldybės taryba ar jos įgaliota institucija. Valstybės ir savivaldybių ilgalaikis materialusis turtas šio straipsnio 1 dalies 2–7 punktuose nurodytiems subjektams gali būti perduotas panaudos teise ne ilgesniam kaip 10 metų laikotarpiui, jeigu įstatymai nenustato kitaip. Sprendime turi būti nurodytas panaudos sutarties terminas ir turto panaudojimo paskirtis, taip pat gali būti nurodytos kitos panaudos sąlygos. Šios sąlygos privalo būti įrašytos į panaudos sutartį. Valstybės ar savivaldybės turto panaudos sutartį su panaudos subjektais sudaro valstybės ar savivaldybės turto valdytojas.
+4. Sprendimą dėl valstybės turto perdavimo pagal panaudos sutartį šio straipsnio 1 dalyje nurodytiems subjektams priima Vyriausybė arba jos įgalioti turto valdytojai Vyriausybės nustatyta tvarka. Sprendimą dėl savivaldybės turto perdavimo pagal panaudos sutartį šio straipsnio 1 dalyje nurodytiems subjektams priima savivaldybės taryba ar jos įgaliota institucija. Valstybės ir savivaldybių ilgalaikis materialusis turtas šio straipsnio 1 dalies 2–8 punktuose nurodytiems subjektams gali būti perduotas panaudos teise ne ilgesniam kaip 10 metų laikotarpiui, jeigu įstatymai nenustato kitaip. Sprendime turi būti nurodytas panaudos sutarties terminas ir turto panaudojimo paskirtis, taip pat gali būti nurodytos kitos panaudos sąlygos. Šios sąlygos privalo būti įrašytos į panaudos sutartį. Valstybės ar savivaldybės turto panaudos sutartį su panaudos subjektais sudaro valstybės ar savivaldybės turto valdytojas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3047](../../pakeitimai/2020/XIII-3047.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13963
+[Nr. XIII-3295](../../pakeitimai/2020/XIII-3295.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20890
 
 5. Valstybės ar savivaldybės turto panaudos sutartyje turi būti nustatyta pagal panaudos sutartį perduodamo turto naudojimo paskirtis, panaudos gavėjo pareiga savo lėšomis atlikti nekilnojamojo daikto einamąjį ar statinio kapitalinį remontą, kito ilgalaikio materialiojo turto remontą, apmokėti visas turto išlaikymo išlaidas ir kitos Civiliniame kodekse nustatytos panaudos sąlygos. Panaudos davėjas privalo nutraukti panaudos sutartį, jeigu panaudos gavėjas nevykdo veiklos, dėl kurios buvo perduotas valstybės ar savivaldybės turtas, arba šį turtą naudoja ne pagal paskirtį. Panaudos davėjas gali nutraukti panaudos sutartį, jeigu panaudos gavėjas nevykdo įsipareigojimų savo lėšomis atlikti nekilnojamojo daikto einamąjį ar statinio kapitalinį remontą arba kito ilgalaikio materialiojo turto remontą. Panaudos gavėjui, pagerinusiam pagal panaudos sutartį perduotą turtą, už turto pagerinimą neatlyginama.
 
@@ -1086,3 +1091,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3047](../../pakeitimai/2020/XIII-3047.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13963
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 14 ir 15 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3295](../../pakeitimai/2020/XIII-3295.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20890
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 14 straipsnio pakeitimo įstatymas
