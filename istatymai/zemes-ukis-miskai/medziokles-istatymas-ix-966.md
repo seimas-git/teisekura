@@ -92,7 +92,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
 
-2. Medžiojamųjų gyvūnų, laikomų ir naudojamų nelaisvėje pagal Aplinkos ministerijos ir Valstybinės maisto ir veterinarijos tarnybos patvirtintas Laukinių gyvūnų laikymo nelaisvėje taisykles, išteklių naudojimo teisė priklauso šių gyvūnų savininkui.
+2. Medžiojamųjų gyvūnų, laikomų ir naudojamų nelaisvėje pagal su Valstybine maisto ir veterinarijos tarnyba suderintas ir aplinkos ministro patvirtintas Laukinių gyvūnų naudojimo taisykles, išteklių naudojimo teisė priklauso šių gyvūnų savininkui.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3299](../../pakeitimai/2020/XIII-3299.md), 2020-09-24, paskelbta TAR 2020-10-09, i. k. 2020-21148
 
 3. Sodybose ir negyvenamuose pastatuose bei jų priklausiniuose šių objektų savininkai, valdytojai ir naudotojai turi teisę, nepaisydami Medžioklės Lietuvos Respublikos teritorijoje taisyklėse nustatytų medžioklės terminų, naudodami šiose taisyklėse numatytas leistinas gaudymo priemones, gaudyti bei pasiimti tų rūšių plėšriuosius medžiojamuosius žvėris, kuriems minėtose taisyklėse yra nustatytas leistinas jų medžioklės terminas. Ši veikla nelaikoma medžiojimu, ir ją vykdantis asmuo neprivalo būti medžiotojas.
 Straipsnio dalies pakeitimai:
@@ -133,7 +135,9 @@ Pakeistas straipsnio pavadinimas:
 
 3) nustato elninių žvėrių, kurie gali būti medžiojami tik atrankinėse medžioklėse, medžiojimo reikalavimus patvirtindama Elninių žvėrių atrankinės medžioklės nuostatus ir Medžioklės trofėjų apžiūros tvarką;
 
-4) kartu su Valstybine maisto ir veterinarijos tarnyba tvirtina Laukinių gyvūnų laikymo nelaisvėje taisykles;
+4) Neteko galios nuo 2021-05-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-3299](../../pakeitimai/2020/XIII-3299.md), 2020-09-24, paskelbta TAR 2020-10-09, i. k. 2020-21148
 
 5) tvirtina medžioklės plotų vieneto vientisumo kriterijus ir reikalavimus medžioklės plotų vienetų riboms nustatyti;
 
@@ -723,3 +727,8 @@ Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2 ir 10 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3200](../../pakeitimai/2020/XIII-3200.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15393
 Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 2, 16 straipsnių pakeitimo ir Įstatymo papildymo 4-1 straipsniu įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3299](../../pakeitimai/2020/XIII-3299.md), 2020-09-24, paskelbta TAR 2020-10-09, i. k. 2020-21148
+Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 4 ir 5 straipsnių pakeitimo įstatymas
