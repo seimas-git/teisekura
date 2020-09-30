@@ -325,7 +325,9 @@ Sveikatos apsaugos ministerija:
 
 1) šio įstatymo nustatyta tvarka steigia, reorganizuoja ar likviduoja jai pavaldžias LNSS įstaigas;
 
-2) šio įstatymo nustatyta tvarka kartu su valstybinėmis aukštosiomis mokyklomis ar valstybinėmis mokslo įstaigomis steigia, reorganizuoja ir likviduoja įstaigas;
+2) šio ir kitų įstatymų nustatyta tvarka įgyvendina valstybės, kaip LNSS biudžetinių įstaigų, išlaikomų iš valstybės biudžeto arba iš Privalomojo sveikatos draudimo fondo biudžeto ir kitų valstybės pinigų fondų, savininkės, taip pat valstybės, kaip LNSS viešųjų įstaigų savininkės ar dalininkės, teises ir pareigas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 3) Neteko galios nuo 2016-05-01
 Straipsnio punkto naikinimas:
@@ -678,9 +680,13 @@ LNSS įstaigos
 
 1. LNSS biudžetinė įstaiga yra iš valstybės ar savivaldybių biudžetų visiškai arba iš dalies išlaikoma įstaiga. Ji tai pat gali gauti lėšų iš privalomojo sveikatos draudimo fondo, sveikatos fondų, gauti kitų nebiudžetinių lėšų.
 
-2. LNSS biudžetinių įstaigų, išlaikomų iš valstybės biudžeto, steigėjai gali būti Vyriausybė, Sveikatos apsaugos ministerija, valstybinės tarnybos prie Sveikatos apsaugos ministerijos, Socialinės apsaugos ir darbo ministerija, Vidaus reikalų ministerija, Krašto apsaugos ministerija.
+2. LNSS biudžetinių įstaigų, išlaikomų iš valstybės biudžeto arba iš Privalomojo sveikatos draudimo fondo biudžeto ir kitų valstybės pinigų fondų, savininkė yra valstybė, o jų savininko teises ir pareigas įgyvendinančiomis institucijomis gali būti Vyriausybė ar Sveikatos apsaugos ministerija, specialiųjų įstatymų nustatytais atvejais įsteigtų LNSS biudžetinių įstaigų – Vyriausybė ar jos įgaliotos valstybės valdymo institucijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
-3. Biudžetinių įstaigų, išlaikomų iš savivaldybių biudžetų, steigėjos yra savivaldybių tarybos.
+3. Biudžetinių įstaigų, išlaikomų iš savivaldybių biudžetų, savininkės yra savivaldybės, o jų savininko teises ir pareigas įgyvendina savivaldybių tarybos, jeigu kiti įstatymai nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 Straipsnio pakeitimai:
 [Nr. XI-767](../../pakeitimai/2010/XI-767.md), 2010-04-20, Žin., 2010, Nr. 51-2477 (2010-05-04)
@@ -692,9 +698,10 @@ Biudžetinių įstaigų steigimo, veiklos, valdymo, reorganizavimo ir likvidavim
 
 22 straipsnis. Biudžetinių įstaigų valdymo, veiklos ir lėšų naudojimo ypatumai
 
-1. Biudžetinių įstaigų valdymo organų sudarymo ir atšaukimo tvarką, kompetenciją, funkcijas ir atsakomybę nustato Biudžetinių įstaigų nuostatai. Biudžetinės įstaigos valdymo organas yra administracija, kuri valdo įstaigą jos nuostatuose nustatyta tvarka. Biudžetinėje įstaigoje gali būti sudaromi kolegialūs valdymo organai, kurių nuostatus tvirtina įstaigos administracijos vadovas.
+1. Biudžetinių įstaigų valdymo organų sudarymo ir atšaukimo tvarką, kompetenciją, funkcijas ir atsakomybę nustato Biudžetinių įstaigų nuostatai. Biudžetinės įstaigos valdymo organas yra įstaigos vadovas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-702](../../pakeitimai/2017/XIII-702.md), 2017-11-07, paskelbta TAR 2017-11-10, i. k. 2017-17816
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 2. Biudžetinė įstaiga turi teisę sudaryti sveikatos priežiūros sutartis su LNSS veiklos užsakovais, kitais juridiniais ir fiziniais asmenimis dėl nemokamų ir mokamų paslaugų teikimo, gauti nebiudžetinių lėšų už mokamų paslaugų teikimą. Visuomenės sveikatos priežiūros biudžetinės įstaigos turi teisę verstis su jų kompetencija susijusia leidybos veikla ir iš šios veiklos gauti nebiudžetinių lėšų.
 
@@ -781,28 +788,26 @@ Straipsnio dalies naikinimas:
 
 2. Viešoji įstaiga yra ne pelno įstaiga. Gautų pajamų ji negali skirstyti steigėjams, o jas naudoja tik įstatymuose ir kituose teisės aktuose nustatyta tvarka.
 
-27 straipsnis. LNSS viešosios įstaigos steigėjai
+27 straipsnis. LNSS viešosios įstaigos steigėjai ir viešosios įstaigos savininko ar dalininko teises ir pareigas įgyvendinančios institucijos
 
-1. LNSS viešosios įstaigos steigėjais gali būti:
+LNSS viešųjų įstaigų steigėjais gali būti ir viešosios įstaigos savininko ar dalininko teises ir pareigas įgyvendinti gali:
 
-1) Sveikatos apsaugos ministerija;
+1) valstybė (Sveikatos apsaugos ministerija įgyvendina valstybės, kaip viešųjų įstaigų savininkės, teises ir pareigas);
 
-2) neteko galios nuo 2010-07-01;
+2) savivaldybės (savivaldybių tarybos įgyvendina savivaldybių, kaip viešųjų įstaigų savininkių, teises ir pareigas, jeigu įstatymai nenustato kitaip);
 
-3) savivaldybių tarybos;
+3) valstybinės aukštosios mokyklos (universitetai) kartu su valstybe (Sveikatos apsaugos ministerija įgyvendina valstybės, kaip viešųjų įstaigų dalininkės, teises ir pareigas), gavus Vyriausybės leidimą;
 
-4) valstybės aukštosios mokyklos kartu su Sveikatos apsaugos ministerija, gavusios Vyriausybės leidimą;
-
-5) valstybinės švietimo ir mokslo įstaigos kartu su Sveikatos apsaugos ministerija, gavusios Vyriausybės leidimą.
-
-2. LNSS įstaigų steigėjai jų kompetencijai priskirtas funkcijas gali įgalioti vykdyti ir kitas institucijas.
+4) valstybiniai mokslinių tyrimų institutai kartu su valstybe (Sveikatos apsaugos ministerija įgyvendina valstybės, kaip viešųjų įstaigų dalininkės, teises ir pareigas), gavę Vyriausybės leidimą.
 
 Straipsnio pakeitimai:
 [Nr. XI-767](../../pakeitimai/2010/XI-767.md), 2010-04-20, Žin., 2010, Nr. 51-2477 (2010-05-04)
+Straipsnio pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
-28 straipsnis. LNSS viešosios įstaigos steigėjo (steigėjų) kompetencija
+28 straipsnis. LNSS viešosios įstaigos savininko (dalininkų) kompetencija
 
-LNSS viešosios įstaigos steigėjo (steigėjų) kompetencijai priklauso:
+LNSS viešosios įstaigos savininko (dalininkų) kompetencijai priklauso:
 
 1) priimti, keisti ir papildyti LNSS viešosios įstaigos įstatus;
 
@@ -814,15 +819,18 @@ LNSS viešosios įstaigos steigėjo (steigėjų) kompetencijai priklauso:
 
 5) nustatyti LNSS viešosios įstaigos išlaidų, skirtų darbo užmokesčiui ir medikamentams, normatyvus arba pavesti juos patvirtinti pačiai LNSS viešajai įstaigai;
 
-6) organizuoti viešą konkursą LNSS viešosios įstaigos administracijos vadovo pareigoms eiti ir tvirtinti šio konkurso nuostatus. Sudaryti su konkursą laimėjusiu asmeniu darbo sutartį, taip pat šią sutartį nutraukti įstatymų nustatyta tvarka;
+6) organizuoti viešą konkursą LNSS viešosios įstaigos vadovo pareigoms eiti ir tvirtinti šio konkurso nuostatus. Sudaryti su konkursą laimėjusiu asmeniu darbo sutartį, taip pat šią sutartį nutraukti įstatymų nustatyta tvarka;
 
 7) detalizuoti LNSS viešosios įstaigos turto naudojimo, valdymo ir disponavimo juo tvarką Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka;
 
-8) nustatyti valdymo organų narių ir revizoriaus atlyginimus;
+8) neteko galios 2020-10-01;
 
 9) steigti LNSS viešosios įstaigos filialus, reorganizuoti ir likviduoti LNSS viešąją įstaigą;
 
 10) turėti kitokių teisių ir pareigų, jei jos neprieštarauja įstatymams.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 29 straipsnis. LNSS viešosios įstaigos įstatai
 
@@ -836,21 +844,28 @@ LNSS viešosios įstaigos steigėjo (steigėjų) kompetencijai priklauso:
 
 3) įstaigos steigėjai;
 
-4) steigėjų teisės, pareigos;
+4)  įstaigos savininko (dalininkų) teisės ir pareigos;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 5) įstaigos veiklos tikslai;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1335](../../pakeitimai/2014/XII-1335.md), 2014-11-18, paskelbta TAR 2014-11-26, i. k. 2014-17988
 
-6) steigėjų susirinkimo kompetencija ir sušaukimo tvarka (jei yra keli steigėjai);
+6) visuotinio dalininkų susirinkimo kompetencija ir sušaukimo tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 7) stebėtojų tarybos kompetencija ir šios tarybos sušaukimo tvarka;
 
-8) viešo konkurso administracijos, padalinių, filialų vadovų priėmimo į darbą organizavimo ir sveikatos priežiūros specialistų priėmimo į darbą tvarka, administracijos vadovo atšaukimo iš pareigų pagrindai ir tvarka;
+8) viešo konkurso įstaigos, padalinių, filialų vadovų priėmimo į darbą organizavimo ir sveikatos priežiūros specialistų priėmimo į darbą tvarka, įstaigos vadovo atšaukimo iš pareigų pagrindai ir tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-702](../../pakeitimai/2017/XIII-702.md), 2017-11-07, paskelbta TAR 2017-11-10, i. k. 2017-17816
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
-9) valdymo organų sudarymo ir jų narių atšaukimo tvarka, šių organų kompetencija, funkcijos ir atsakomybė;
+9) kolegialių organų sudarymo ir jų narių atšaukimo tvarka, šių organų kompetencija, funkcijos ir atsakomybė;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 10) filialų steigimo bei likvidavimo tvarka;
 
@@ -868,61 +883,76 @@ Straipsnio punkto pakeitimai:
 
 17) kitos su įstaigos veiklos ypatumais (specifika) susijusios nuostatos, neprieštaraujančios įstatymams.
 
-3. Iniciatyvos teisę keisti ir papildyti įstatus turi įstaigos administracija, jos kolegialus valdymo organas ir steigėjas (steigėjai bendru sprendimu). Pakeistus ar papildytus įstatus tvirtina steigėjas (steigėjai).
+3. Neteko galios nuo 2020-10-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 4. Įstatų pakeitimai ir papildymai įsigalioja nuo jų teisinio perregistravimo įstatymų nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. X-1044](../../pakeitimai/2007/X-1044.md), 2007-01-18, Žin., 2007, Nr. 17-630 (2007-02-08)
 
-30 straipsnis. LNSS viešosios įstaigos valdymo organai
+30 straipsnis. LNSS viešosios įstaigos organai
 
-1. Viešojoje įstaigoje turi būti administracijos vadovas, kuris įstatymų nustatyta tvarka sudaro darbo sutartis su sveikatos priežiūros specialistais ir kitais įstaigų darbuotojais ir jas nutraukia. Administracijos vadovas, suderinęs su įstaigos stebėtojų taryba, tvirtina įstaigos darbuotojų darbo apmokėjimo tvarką. Administracijos vadovo kitas funkcijas ir kompetenciją nustato LNSS viešosios įstaigos įstatai.
+1. LNSS viešoji įstaiga turi turėti  organą – visuotinį dalininkų susirinkimą ir vienasmenį valdymo organą – įstaigos vadovą, kuris įstatymų nustatyta tvarka sudaro darbo sutartis su sveikatos priežiūros specialistais ir kitais įstaigų darbuotojais ir jas nutraukia. Įstaigos vadovas, suderinęs su įstaigos stebėtojų taryba, tvirtina įstaigos darbuotojų darbo apmokėjimo tvarką. Įstaigos vadovo kitas funkcijas ir kompetenciją nustato Viešųjų įstaigų įstatymas ir LNSS viešosios įstaigos įstatai.
 
-2. Būtinas LNSS viešosios įstaigos valdymo organas yra administracija. Ji organizuoja ir valdo įstaigos veiklą. Administracijos darbo reglamentą tvirtina administracijos vadovas.
+2. LNSS asmens sveikatos priežiūros viešosios įstaigos privalo turėti kolegialius organus: stebėtojų tarybą, gydymo tarybą, slaugos tarybą.
 
-3. Viešojoje įstaigoje turi būti vyriausiasis finansininkas (buhalteris) arba jo funkcijas gali atlikti pagal sutartį kitas juridinis asmuo ar juridinio asmens teisių neturinti įmonė.
+Straipsnio pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
-31 straipsnis. LNSS viešųjų įstaigų patariamieji valdymo organai
+31 straipsnis. Neteko galios nuo 2020-10-01
+Straipsnio naikinimas:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
-1. LNSS asmens sveikatos priežiūros viešosios įstaigos privalo turėti stebėtojų tarybą, gydymo tarybą, slaugos tarybą. LNSS visuomenės sveikatos priežiūros viešoji įstaiga, kuri verčiasi antrine ar tretine sveikatos priežiūra, privalo turėti stebėtojų tarybą.
+32 straipsnis. Valstybinių aukštųjų mokyklų (universitetų), valstybinių mokslinių tyrimų institutų kartu su valstybe įsteigtų viešųjų įstaigų vadovai
 
-2. LNSS viešųjų įstaigų kolegialių valdymo organų narių skaičių, šių organų formavimo tvarką, jų narių teises ir pareigas, darbo apmokėjimo sąlygas bei atsakomybę nustato įstaigos įstatai.
+Viešą konkursą valstybinių aukštųjų mokyklų (universitetų), valstybinių mokslinių tyrimų institutų kartu su valstybe įsteigtų viešųjų įstaigų vadovų pareigoms eiti organizuoja valstybinė aukštoji mokykla (universitetas) ar mokslinių tyrimų institutas kartu su Sveikatos apsaugos ministerija. Darbo sutartį su konkursą laimėjusiu įstaigos vadovu sudaro ir ją nutraukia sveikatos apsaugos ministras.
 
-32 straipsnis. Valstybės aukštųjų mokyklų, valstybinių mokslo įstaigų ir Sveikatos
-apsaugos ministerijos įsteigtų įstaigų administracijos vadovai
-
-Viešą konkursą valstybės aukštųjų mokyklų, valstybinių mokslo įstaigų ir Sveikatos apsaugos ministerijos įsteigtų įstaigų administracijos vadovų pareigoms eiti organizuoja valstybės aukštoji mokykla ar mokslo įstaiga kartu su Sveikatos apsaugos ministerija. Darbo sutartį su konkursą laimėjusiu įstaigos vadovu sudaro ir ją nutraukia sveikatos apsaugos ministras.
+Straipsnio pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 33 straipsnis. LNSS viešosios įstaigos stebėtojų taryba
 
-1. LNSS viešosios įstaigos veiklos viešumui užtikrinti sudaroma stebėtojų taryba.
+1. LNSS viešosios įstaigos stebėtojų taryba (toliau – stebėtojų taryba) sudaroma penkeriems metams.
 
-2. LNSS viešosios įstaigos stebėtojų taryba (toliau - stebėtojų taryba) yra patariamasis organas, sudaromas penkeriems metams.
+2. Stebėtojų tarybos tikslai yra:
 
-3. LNSS viešosios įstaigos, išskyrus valstybės aukštųjų mokyklų ar valstybinių mokslo įstaigų ir Sveikatos apsaugos ministerijos įsteigtas įstaigas, stebėtojų taryba sudaroma iš dviejų įstaigos steigėjo (steigėjų) bendru sprendimu paskirtų atstovų; vieno savivaldybės, kurios teritorijoje yra įstaiga, tarybos paskirto tarybos nario; vieno savivaldybės, kurios teritorijoje yra įstaiga, tarybos paskirto visuomenės atstovo ir įstaigos sveikatos priežiūros specialistų profesinių sąjungų paskirto vieno atstovo.
+1) užtikrinti LNSS viešosios įstaigos veiklos viešumą;
 
-4. Valstybės aukštųjų mokyklų ar valstybinių mokslo įstaigų ir Sveikatos apsaugos ministerijos įsteigtų įstaigų stebėtojų taryba sudaroma iš dviejų Sveikatos apsaugos ministerijos paskirtų atstovų, valstybės aukštųjų mokyklų ar valstybinių mokslo įstaigų vadovų paskirtų dviejų atstovų; vieno savivaldybės, kurios teritorijoje yra valstybės aukštoji mokykla, tarybos paskirto tarybos nario; vieno savivaldybės, kurios teritorijoje yra valstybinė mokslo įstaiga, tarybos paskirto visuomenės atstovo ir vieno šios įstaigos sveikatos priežiūros specialistų profesinių sąjungų paskirto atstovo.
+2) patarti LNSS viešosios įstaigos dalininkui ir (ar) dalininko (savininko) teises ir pareigas įgyvendinančiai institucijai LNSS viešosios įstaigos veiklos klausimais.
 
-5. Į stebėtojų tarybą negali įeiti asmenys, kurie dirba įstaigos administracijoje, Valstybinėje ar teritorinėje ligonių kasoje, taip pat Pacientų sveikatai padarytos žalos nustatymo komisijoje, veikiančioje prie Sveikatos apsaugos ministerijos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2378](../../pakeitimai/2019/XIII-2378.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12801
+3. LNSS viešosios įstaigos, išskyrus valstybinių aukštųjų mokyklų (universitetų) ar valstybinių mokslinių tyrimų institutų kartu su valstybe įsteigtų įstaigų stebėtojų tarybas, stebėtojų taryba sudaroma iš dviejų LNSS viešosios įstaigos savininko teises ir pareigas įgyvendinančios institucijos paskirtų asmenų; dviejų savivaldybės, kurios teritorijoje yra įstaigos buveinė, tarybos paskirtų asmenų ir vieno įstaigos pagal Darbo kodeksą veikiančio darbuotojų atstovo paskirto asmens. Stebėtojų tarybos narių kadencijų skaičius nėra ribojamas.
+
+4. Valstybinių aukštųjų mokyklų (universitetų) ar valstybinių mokslinių tyrimų institutų kartu su valstybe įsteigtų įstaigų stebėtojų taryba sudaroma iš dviejų Sveikatos apsaugos ministerijos paskirtų asmenų, dviejų valstybinės aukštosios mokyklos (universiteto) ar valstybinio mokslinių tyrimų instituto vadovo paskirtų asmenų, vieno savivaldybės, kurios teritorijoje yra valstybinė aukštoji mokykla (universitetas), tarybos paskirto asmens arba vieno savivaldybės, kurios teritorijoje yra valstybinis mokslinių tyrimų institutas, tarybos paskirto asmens ir vieno įstaigos pagal Darbo kodeksą veikiančio darbuotojų atstovo paskirto asmens.
+
+5. Į stebėtojų tarybą negali būti paskirti asmenys, kurie dirba įstaigos vadovu, vadovo pavaduotoju, padalinių ir filialų vadovais, vyriausiaisiais finansininkais (buhalteriais), dirba institucijose, vykdančiose privalomąjį sveikatos draudimą, taip pat Pacientų sveikatai padarytos žalos nustatymo komisijoje, veikiančioje prie Sveikatos apsaugos ministerijos.
+
+6. Stebėtojų tarybos funkcijos nustatomos LNSS viešosios įstaigos įstatuose.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 34 straipsnis. LNSS viešosios įstaigos gydymo taryba ir slaugos taryba
 
-1. LNSS viešosios įstaigos gydymo taryba (toliau - gydymo taryba) sudaroma iš įstaigos padalinių ir filialų gydytojų.
+1. LNSS viešosios įstaigos gydymo taryba (toliau – gydymo taryba) sudaroma iš įstaigos padalinių ir filialų gydytojų.
 
-2. Gydymo taryba svarsto asmens sveikatos priežiūros organizavimo ir tobulinimo klausimus, periodiškai rengia klinikines konferencijas, svarsto naujų asmens sveikatos priežiūros technologijų įsigijimo klausimus. Gydymo taryba svarstomais klausimais gali teikti rekomendacinio pobūdžio pasiūlymus įstaigos administracijai. Jei įstaigos administracija su pasiūlymu nesutinka, gydymo taryba savo pasiūlymą gali pateikti steigėjui (steigėjams).
+2. Gydymo taryba svarsto asmens sveikatos priežiūros organizavimo ir tobulinimo klausimus, periodiškai rengia klinikines konferencijas, svarsto naujų asmens sveikatos priežiūros technologijų įsigijimo klausimus. Gydymo taryba svarstomais klausimais gali teikti rekomendacinio pobūdžio pasiūlymus įstaigos vadovui. Jeigu įstaigos vadovas su pasiūlymu nesutinka, gydymo taryba savo pasiūlymą gali pateikti viešosios įstaigos dalininkui ir (ar) dalininko (savininko) teises ir pareigas įgyvendinančiai institucijai.
 
-3. Asmens sveikatos priežiūros viešosios įstaigos slaugos taryba (toliau - slaugos taryba) sudaroma iš įstaigos padalinių ir filialų slaugos specialistų.
+3. Asmens sveikatos priežiūros viešosios įstaigos slaugos taryba (toliau – slaugos taryba) sudaroma iš įstaigos padalinių ir filialų slaugos specialistų.
 
-4. Slaugos taryba svarsto pacientų slaugos organizavimo ir tobulinimo klausimus.Ši taryba svarstomais klausimais gali teikti rekomendacinio pobūdžio pasiūlymus įstaigos administracijai. Jei įstaigos administracija su pasiūlymu nesutinka, slaugos taryba savo pasiūlymą gali pateikti steigėjui (steigėjams).
+4. Slaugos taryba svarsto pacientų slaugos organizavimo ir tobulinimo klausimus. Slaugos taryba svarstomais klausimais gali teikti rekomendacinio pobūdžio pasiūlymus įstaigos vadovui. Jeigu įstaigos vadovas su pasiūlymu nesutinka, slaugos taryba savo pasiūlymą gali pateikti viešosios įstaigos dalininkui ir (ar) dalininko (savininko) teises ir pareigas įgyvendinančiai institucijai.
 
-5. Gydymo ar slaugos tarybai pirmininkauja įstaigos administracijos vadovas arba jo įgaliotas administracijos darbuotojas. Gydymo tarybos, slaugos tarybos sudarymą, šių tarybų teises ir pareigas, darbo tvarką, narių teises, pareigas, jų paskyrimo ir atšaukimo, darbo apmokėjimo sąlygas bei atsakomybę nustato viešųjų įstaigų įstatai.
+5. Gydymo tarybai ar slaugos tarybai pirmininkauti negali įstaigos vadovas, vadovo pavaduotojas, padalinio ir filialo vadovas. Gydymo tarybos, slaugos tarybos sudarymą, šių tarybų teises ir pareigas, darbo tvarką, narių teises, pareigas, jų paskyrimo ir atšaukimo, darbo apmokėjimo sąlygas bei atsakomybę nustato viešųjų įstaigų įstatai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 35 straipsnis. LNSS viešosios įstaigos medicinos etikos komisija
 
-1. LNSS viešojoje įstaigoje sudaroma medicinos etikos komisija, kuri kontroliuoja, kaip laikomasi medicinos etikos reikalavimų.
+1. LNSS viešojoje įstaigoje sudaroma medicinos etikos komisija, kuri LNSS viešojoje įstaigoje nagrinėja sveikatos priežiūros specialistų elgesio ir sveikatos priežiūros specialistų   tarpusavio etikos klausimus, kontroliuoja,  kaip  LNSS viešojoje įstaigoje laikomasi medicinos etikos reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 2. LNSS viešosios įstaigos medicinos etikos komisijos sudarymo ir veiklos tvarką nustato Sveikatos apsaugos ministerijos patvirtinti Sveikatos priežiūros įstaigos medicinos etikos komisijos pavyzdiniai nuostatai.
 
@@ -967,7 +997,9 @@ Straipsnio pakeitimai:
 
 3) teismo sprendimas likviduoti viešąją įstaigą už įstatymų nustatytus teisės pažeidimus.
 
-2. Institucija, nutarusi likviduoti įstaigą, skiria likvidatorių, nustato likvidavimo terminus, inventorizacijos ir turto perėmimo tvarką. Nuo likvidatoriaus paskyrimo dienos administracija ir kiti valdymo organai netenka įgaliojimų, jų funkcijas atlieka likvidatorius.
+2. Institucija, nutarusi likviduoti įstaigą, skiria likvidatorių, nustato likvidavimo terminus, inventorizacijos ir turto perėmimo tvarką. Nuo likvidatoriaus paskyrimo dienos įstaigos vadovas ir kolegialūs organai netenka įgaliojimų, jų funkcijas atlieka likvidatorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 3. Likviduojamos viešosios įstaigos dokumentai saugomi Archyvų įstatymo nustatyta tvarka.
 
@@ -979,7 +1011,9 @@ Straipsnio pakeitimai:
 
 38 straipsnis. Viešosios įstaigos likvidatoriaus įgaliojimai
 
-1. Viešosios įstaigos likvidatorius turi įstaigos administracijos vadovo teises ir pareigas. Jis atstovauja likviduojamai įstaigai valstybės ar savivaldybių institucijose, teisme, santykiuose su kitais juridiniais ir fiziniais asmenimis.
+1. Viešosios įstaigos likvidatorius turi įstaigos vadovo teises ir pareigas. Jis atstovauja likviduojamai įstaigai valstybės ar savivaldybių institucijose, teisme, santykiuose su kitais juridiniais ir fiziniais asmenimis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 2. Viešosios įstaigos likvidatorius:
 
@@ -1167,7 +1201,9 @@ Straipsnio pakeitimai:
 
 7) ligos istorijų, ambulatorinių kortelių, kitų dokumentų nuorašų darymo, išdavimo pacientui ar kitiems fiziniams ir juridiniams asmenims tvarka;
 
-8) įstaigos administracijos, kitų pagalbinių tarnybų darbo laikas;
+8) įstaigos darbo laikas;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 9) darbų saugą reglamentuojančių įstatymų, kitų teisės aktų ir norminių dokumentų nuostatos;
 
@@ -1382,7 +1418,9 @@ skyrimo tvarka
 
 1) įstaiga nepašalina nustatytų pažeidimų ar trūkumų ir dėl to iškyla grėsmė, kad jos teikiamos paslaugos bus netinkamos bei kenks pacientų sveikatai, tačiau dar yra reali galimybė pataisyti padėtį;
 
-2) įstaigoje tais pačiais metais pasikartoja hospitalinės infekcijos protrūkis dėl įstaigos administracijos organizacinės veiklos trūkumų;
+2) įstaigoje tais pačiais metais pasikartoja hospitalinės infekcijos protrūkis dėl įstaigos         organizacinės veiklos trūkumų;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 3) įstaigoje tais pačiais kalendoriniais metais yra daugiau kaip vienas mirties atvejis dėl įstaigos specialisto ar specialistų kaltės.
 
@@ -1394,7 +1432,9 @@ skyrimo tvarka
 
 2. Nuo laikinojo administratoriaus paskyrimo dienos visi įstaigos valdymo organų įgaliojimai pereina laikinajam administratoriui.
 
-3. Laikinasis administratorius turi teisę nutraukti ar sudaryti darbo sutartis su įstaigos valdymo organų nariais ir kitais darbuotojais.
+3. Laikinasis administratorius turi teisę nutraukti ar sudaryti darbo sutartis su įstaigos darbuotojais.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
 
 4. Laikinajam administratoriui neprivalomi įstaigos steigėjo ar savininko sprendimai, išskyrus šio straipsnio 5 dalyje nurodytus atvejus.
 
@@ -1711,3 +1751,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 1 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3149](../../pakeitimai/2020/XIII-3149.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15132
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 36 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3150](../../pakeitimai/2020/XIII-3150.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15142
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 10, 20, 22, 27, 28, 29, 30, 32, 33, 34, 35, 37, 38, 46, 55, 56 straipsnių pakeitimo ir 31 straipsnio pripažinimo netekusiu galios įstatymas
