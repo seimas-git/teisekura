@@ -111,54 +111,50 @@ Straipsnio dalies pakeitimai:
 
 2) asmens tapatybę patvirtinantį dokumentą;
 
-3) ūkininku registruojamo asmens žemės nuosavybės ar kitais pagrindais naudojamos žemės valdymo ir naudojimo teisę suteikiančių dokumentų kopijas;
+3) ūkininku registruojamo asmens žemės nuosavybės ar kitais pagrindais naudojamos žemės valdymo ir naudojimo teisę suteikiančius dokumentus;
 
-4) registruojamo asmens nuosavybės teise turimo ar kitais pagrindais naudojamo žemės sklypo plano arba schemos kopiją;
+4) registruojamo asmens nuosavybės teise turimo ar kitais pagrindais naudojamo žemės sklypo planą arba schemą;
 
-5) dokumento, patvirtinančio asmens profesinį pasirengimą ūkininkauti, kopiją.
+5) dokumentą, patvirtinantį asmens profesinį pasirengimą ūkininkauti.
 
 2. Jeigu ūkininkas žemės ūkio veikla verčiasi kartu su kitais asmenimis (partneriais), turi būti papildomai pateikiama:
 
-1) partnerių asmens tapatybę patvirtinančių dokumentų kopijos;
+1) partnerių asmens tapatybę patvirtinantys dokumentai;
 
-2) jungtinės veiklos (partnerystės) sutarties kopija;
+2) jungtinės veiklos (partnerystės) sutartis;
 
-3) partnerių bendrai veiklai skirtos nuosavybės teise priklausančios žemės nuosavybės teisę patvirtinančių ar kitais pagrindais naudojamos žemės valdymo ir naudojimo teisę suteikiančių dokumentų bei žemės sklypo plano arba schemos kopijos, jei partneriai bendrai veiklai skiria žemę;
+3) partnerių bendrai veiklai skirtos nuosavybės teise priklausančios žemės nuosavybės teisę patvirtinantys ar kitais pagrindais naudojamos žemės valdymo ir naudojimo teisę suteikiantys dokumentai bei žemės sklypo planas arba schema, jei partneriai bendrai veiklai skiria žemę;
 
 4) ūkininko sutuoktinio prašymas įregistruoti jį partneriu šio Įstatymo 4 straipsnio 5 dalyje nurodytu atveju.
 
-3. Su šio straipsnio 1 ir 2 dalyse nurodytų dokumentų kopijomis kartu turi būti pateikiami ir jų originalai arba notaro patvirtinti dokumentų nuorašai.
+3. Vietoj šio straipsnio 1 ir 2 dalyse nurodytų dokumentų gali būti pateikiami notaro patvirtinti dokumentų nuorašai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3205](../../pakeitimai/2020/XIII-3205.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15398
 
 8 straipsnis. Ūkio įregistravimas
 
-1. Ūkis įregistruojamas, jei pageidaujančio įregistruoti ūkį asmens pateikti dokumentai atitinka šio Įstatymo 4 straipsnyje nurodytas sąlygas.
+1. Ūkis įregistruojamas ir ūkio įregistravimo pažymėjimas išduodamas ne vėliau kaip per 10 darbo dienų nuo prašymo įregistruoti ūkį pateikimo Ūkininkų ūkių registro tvarkytojai – savivaldybės administracijai dienos, jeigu pageidaujančio įregistruoti ūkį asmens pateikti dokumentai patvirtina atitiktį šio Įstatymo 4 straipsnyje nurodytoms sąlygoms. Jeigu ūkį įregistruoti atsisakoma, priežastys nurodomos raštu.
 
-2. Ūkis turi būti įregistruotas ir ūkio įregistravimo pažymėjimas išduotas ne vėliau kaip per 10 darbo dienų nuo dokumentų, nurodytų šio įstatymo 7 straipsnyje, pateikimo dienos. Jeigu ūkį įregistruoti atsisakoma, priežastys nurodomos raštu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
-
-3. Ūkis neįregistruojamas, jeigu:
+2. Ūkis neįregistruojamas, jeigu:
 
 1) ūkininko veiklos pagrindai neatitinka šio Įstatymo 4 straipsnyje nurodytų sąlygų;
 
-2) pateikti ne visi ūkininko ūkiui įregistruoti reikiami dokumentai;
+2) pateikti ne visi ūkininko ūkiui įregistruoti reikiami dokumentai, nurodyti šio Įstatymo 7 straipsnyje;
 
 3) pateikti dokumentai neatitinka teisės aktų reikalavimų.
 
-4. Neteko galios nuo 2018-01-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
+3. Kiekvienais kalendoriniais metais iki gruodžio 31 dienos ūkininkas privalo Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka atnaujinti ūkio duomenis Ūkininkų ūkių registre. Jeigu ūkio duomenys nepasikeitė, ūkininkas privalo šį faktą patvirtinti.
 
-5. Kiekvienais kalendoriniais metais iki gruodžio 31 dienos ūkininkas privalo Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka atnaujinti ūkio duomenis Ūkininkų ūkių registre. Jeigu ūkio duomenys nepasikeitė, ūkininkas privalo šį faktą patvirtinti.
-Papildyta straipsnio dalimi:
-[Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
+Straipsnio pakeitimai:
+[Nr. XIII-3205](../../pakeitimai/2020/XIII-3205.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15398
 
 81 straipsnis. Ūkininko ūkio duomenų pasikeitimo įregistravimas ūkininkui mirus
 
-Ūkininkui mirus, jeigu įpėdinis tęsia ūkio veiklą, registro tvarkymo įstaigai pateikiami ūkio įregistravimo pažymėjimas ir prašymas įregistruoti ūkį įpėdinio vardu kartu su tai patvirtinančiais ir kitais dokumentais, nurodytais šio Įstatymo 7 straipsnyje.
+Ūkininkui mirus, jeigu įpėdinis tęsia ūkio veiklą, Ūkininkų ūkių registro tvarkytojai – savivaldybės administracijai pateikiami ūkio įregistravimo pažymėjimas ir prašymas įregistruoti ūkį įpėdinio vardu kartu su paveldėjimo teisę patvirtinančiais dokumentais ir dokumentais, įrodančiais, kad įvykdytos šio Įstatymo 4 straipsnyje nurodytos sąlygos.
 
-Papildyta straipsniu:
-[Nr. X-1420](../../pakeitimai/2008/X-1420.md), 2008-01-17, Žin., 2008, Nr. 10-336 (2008-01-24), i. k. 1081010ISTA00X-1420
+Straipsnio pakeitimai:
+[Nr. XIII-3205](../../pakeitimai/2020/XIII-3205.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15398
 
 9 straipsnis. Ūkio išregistravimas
 
@@ -219,7 +215,7 @@ Papildyta straipsniu:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -267,3 +263,8 @@ Lietuvos Respublikos ūkininko ūkio įstatymo 5 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-585](../../pakeitimai/2017/XIII-585.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11955
 Lietuvos Respublikos ūkininko ūkio įstatymo Nr. VIII-1159 6, 8 ir 9 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3205](../../pakeitimai/2020/XIII-3205.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15398
+Lietuvos Respublikos ūkininko ūkio įstatymo Nr. VIII-1159 7, 8 ir 8-1 straipsnių pakeitimo įstatymas
