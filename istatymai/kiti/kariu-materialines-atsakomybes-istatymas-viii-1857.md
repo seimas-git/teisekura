@@ -27,12 +27,12 @@ Straipsnio dalies naikinimas:
 
 5. Jeigu įsigaliojusios ratifikuotos Lietuvos Respublikos tarptautinės sutartys nustato kitokias normas negu šis įstatymas, taikomos tarptautinių sutarčių nuostatos.
 
-11 straipsnis. Asmens duomenų tvarkymo tikslai
+11 straipsnis. Asmens duomenų tvarkymas
 
-Renkamų asmens duomenų, nurodytų šiame įstatyme, tvarkymo tikslai – karių materialinės atsakomybės sutarčių administravimas, materialinės atsakomybės už padarytą žalą taikymas, padarytos žalos nustatymas ir atlyginimas, skundų dėl žalos atlyginimo nagrinėjimas.
+Administruojant karių materialinės atsakomybės sutartis, taikant materialinę atsakomybę už padarytą žalą, nustatant ir atlyginant padarytą žalą, nagrinėjant skundus dėl žalos atlyginimo krašto apsaugos sistemos institucijų renkami karių asmens duomenys tvarkomi nacionalinio saugumo ir gynybos tikslais, vadovaujantis Lietuvos Respublikos asmens duomenų, tvarkomų nusikalstamų veikų prevencijos, tyrimo, atskleidimo ar baudžiamojo persekiojimo už jas, bausmių vykdymo arba nacionalinio saugumo ar gynybos tikslais, teisinės apsaugos įstatymu ir Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymu.
 
-Papildyta straipsniu:
-[Nr. XIII-2675](../../pakeitimai/2019/XIII-2675.md), 2019-12-12, paskelbta TAR 2019-12-30, i. k. 2019-21531
+Straipsnio pakeitimai:
+[Nr. XIII-3249](../../pakeitimai/2020/XIII-3249.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15764
 
 2 straipsnis. Karių materialinės atsakomybės sąlygos
 
@@ -533,7 +533,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -566,3 +566,8 @@ Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2675](../../pakeitimai/2019/XIII-2675.md), 2019-12-12, paskelbta TAR 2019-12-30, i. k. 2019-21531
 Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 1, 4, 10, 12, 13, 15, 21, 25, 26 straipsnių pakeitimo ir Įstatymo papildymo 1-1 straipsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3249](../../pakeitimai/2020/XIII-3249.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15764
+Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 1-1 straipsnio pakeitimo įstatymas
