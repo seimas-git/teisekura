@@ -9493,9 +9493,11 @@ Papildyta straipsnio punktu:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
 
-101) kitų oficialiąją statistiką tvarkančių įstaigų – valstybės ir savivaldybių institucijų ir įstaigų, jeigu jų atliekami statistiniai tyrimai yra įtraukti į Oficialiosios statistikos programos I dalį, – dėl šio kodekso 221 straipsnyje numatytų administracinių nusižengimų;
+101) kitų oficialiąją statistiką tvarkančių įstaigų – dėl šio kodekso 221 straipsnyje numatytų administracinių nusižengimų;
 Papildyta punktu:
 [Nr. XIII-1129](../pakeitimai/2018/XIII-1129.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07481
+Punkto pakeitimai:
+[Nr. XIII-3307](../pakeitimai/2020/XIII-3307.md), 2020-09-29, paskelbta TAR 2020-10-07, i. k. 2020-20892
 Punkto numeracijos pakeitimas:
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
 
@@ -11992,3 +11994,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 589 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2587](../pakeitimai/2019/XIII-2587.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20556
 Lietuvos Respublikos administracinių nusižengimų kodekso 589 straipsnio pakeitimo ir Kodekso papildymo 198-1 straipsniu įstatymas
+
+113.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3307](../pakeitimai/2020/XIII-3307.md), 2020-09-29, paskelbta TAR 2020-10-07, i. k. 2020-20892
+Lietuvos Respublikos administracinių nusižengimų kodekso 589 straipsnio pakeitimo įstatymas
