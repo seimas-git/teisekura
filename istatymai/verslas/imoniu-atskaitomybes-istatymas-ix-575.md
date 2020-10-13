@@ -309,19 +309,19 @@ Kiekvienos finansinės ataskaitos pradžioje turi būti nurodyta:
 
 1. Sutrumpinto balanso, trumpo balanso, trumpos pelno (nuostolių) ataskaitos reikalavimus nustato verslo apskaitos standartai, jeigu finansinės ataskaitos sudaromos pagal verslo apskaitos standartus.
 
-2. Jeigu labai maža įmonė pasirenka taikyti šio įstatymo 20 straipsnio 2 dalyje ir 23 straipsnio 6 dalyje nustatytas išimtis, ji po balansu pateikia, jeigu turi:
+2. Jeigu labai maža įmonė pasirenka taikyti šio įstatymo 20 straipsnio 2 dalyje ir 23 straipsnio 7 dalyje nustatytas išimtis, ji po balansu pateikia, jeigu turi:
 
-1) informaciją apie balanse neparodytus finansinius pasižadėjimus, garantijas, neapibrėžtuosius įsipareigojimus, neapibrėžtąjį turtą bendromis sumomis, nurodant visų reikšmingų užstatų rūšį ir pobūdį;
+1) informaciją apie balanse neparodytus finansinius pasižadėjimus, garantijas, neapibrėžtuosius įsipareigojimus, neapibrėžtąjį turtą bendromis sumomis, nurodydama visų reikšmingų užstatų rūšį ir pobūdį;
 
 2) informaciją apie visus pasižadėjimus, susijusius su pensijomis pagal ilgalaikio atlygio planus ir įmonių grupės įmonėmis, pagal jungtinės veiklos sutartį kontroliuojamomis bendrosiomis įmonėmis arba asocijuotosiomis įmonėmis;
 
-3) informaciją apie įmonės vadovui, valdymo ir priežiūros organų nariams išmokėtų avansų ir suteiktų paskolų sumas, nurodant palūkanų normas, pagrindines paskolų sąlygas ir visas sugrąžintas, nurašytas arba atsisakytas sumas, taip pat už šiuos asmenis teikiant visų rūšių garantijas įmonės prisiimtų pasižadėjimų sumą, nurodant atskirai įmonės vadovui, valdymo ir priežiūros organų nariams tenkančią sumą;
+3) informaciją apie įmonės vadovui, valdymo ir priežiūros organų nariams išmokėtų avansų ir suteiktų paskolų sumas, nurodydama palūkanų normas, pagrindines paskolų sąlygas ir visas sugrąžintas, nurašytas arba atsisakytas sumas, taip pat už šiuos asmenis teikiant visų rūšių garantijas įmonės prisiimtų pasižadėjimų sumą, nurodydama atskirai įmonės vadovui, valdymo ir priežiūros organų nariams tenkančią sumą;
 
-4) šio įstatymo 23 straipsnio 6 dalyje nurodytą informaciją.
-TAR pastaba. 2 dalis taikoma rengiant 2017 m. sausio 1 d. ir vėliau prasidedančių ataskaitinių laikotarpių įmonės metinius pranešimus.
+4) šio įstatymo 23 straipsnio 7 dalyje nurodytą informaciją.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-94](../../pakeitimai/2016/XIII-94.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29406
+[Nr. XIII-3316](../../pakeitimai/2020/XIII-3316.md), 2020-10-01, paskelbta TAR 2020-10-13, i. k. 2020-21255
 
 3. Mažųjų bendrijų ir šio įstatymo 2 straipsnio 2 dalyje nurodytų neribotos civilinės atsakomybės juridinių asmenų finansinių ataskaitų rinkinio sudėties ir sudarymo reikalavimus nustato verslo apskaitos standartai, jeigu finansinės ataskaitos sudaromos pagal verslo apskaitos standartus.
 
@@ -604,7 +604,7 @@ MOKĖJIMŲ VALDŽIOS INSTITUCIJOMS ATASKAITA
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Lietuvos Respublikos
 įmonių finansinės atskaitomybės
@@ -708,3 +708,8 @@ Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo Nr. IX-575 4,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2250](../../pakeitimai/2019/XIII-2250.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11169
 Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo Nr. IX-575 4, 23, 23-1 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 23-3 straipsniu įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3316](../../pakeitimai/2020/XIII-3316.md), 2020-10-01, paskelbta TAR 2020-10-13, i. k. 2020-21255
+Lietuvos Respublikos įmonių finansinės atskaitomybės įstatymo Nr. IX-575 3, 16, 22 straipsnių, aštuntojo skirsnio pavadinimo pakeitimo ir Įstatymo papildymo 28-1 straipsniu įstatymas
