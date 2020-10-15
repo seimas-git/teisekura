@@ -406,15 +406,15 @@ Nustatomos šios kelių apsaugos zonos:
 
 1. Kelių apsaugos zonose draudžiama:
 
-1) statyti pastatus, kurie nesusiję su transporto priemonių ir eismo dalyvių aptarnavimu;
+1) statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), kurie nesusiję su kelių transporto priemonių ir eismo dalyvių aptarnavimu, išskyrus pastatus miestuose, miesteliuose, kompaktiškai užstatytose kaimų teritorijose, kurie statomi ir (ar) rekonstruojami pagal šio straipsnio 2 dalies reikalavimus;
 
 2) įrengti išorinę reklamą;
 
 3) naudoti reklamą, imituojančią kelio ženklus ir (arba) naudojančią kelio ženklų simboliką.
 
-2. Kelių apsaugos zonose, Teritorijų planavimo įstatyme, Statybos įstatyme ar Lietuvos Respublikos susisiekimo ministro nustatyta tvarka negavus kelio savininko pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama:
+2. Kelių apsaugos zonose, Teritorijų planavimo įstatyme, Statybos įstatyme ar Lietuvos Respublikos susisiekimo ministro nustatyta tvarka gavus kelio savininko ar valdytojo pritarimą (derinimą) projektui ar numatomai veiklai, leidžiama:
 
-1) statyti, rekonstruoti (jeigu rekonstravimo metu didėja statinio išorės matmenys) statinius ar įrengti įrenginius, išskyrus statinius ar įrenginius, kurių statyba ar įrengimas draudžiami pagal šio straipsnio 1 dalį, taip pat laikinus sniegą sulaikančius įrenginius rudens, žiemos ir pavasario laikotarpiais;
+1) statyti, rekonstruoti statinius ar įrengti įrenginius, išskyrus pastatus, kurių statyba nėra draudžiama pagal šio straipsnio 1 dalies 1 punktą, taip pat laikinus sniegą sulaikančius įrenginius rudens, žiemos ir pavasario laikotarpiais;
 
 2) statyti paminklinius akcentus-simbolius;
 
@@ -422,9 +422,14 @@ Nustatomos šios kelių apsaugos zonos:
 
 4) statinio statybos ar įrenginio įrengimo reikmėms vykdyti grunto kasimo, supylimo, tankinimo darbus (toliau – žemės darbai), sandėliuoti bet kokias medžiagas;
 
-5) kelių apsaugos zonos dalyje, sutampančioje su kelio juostos dalimi – organizuoti renginius, susijusius su žmonių susibūrimu, vykdyti prekybinę veiklą ir (ar) kitus darbus, nenurodytus šios dalies 1–4 punktuose.
+5) miestuose, miesteliuose ir kaimų kompaktiškai užstatytose teritorijose statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), kurie nesusiję su kelių transporto priemonių ir eismo dalyvių aptarnavimu;
 
-3. Kelio savininkas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai trukdys numatytam kelių plėtros vystymui ir priežiūrai, pablogins kelio techninę būklę, neužtikrins kelių transporto eismo saugumo reikalavimų ir (ar) kels pavojų aplinkai, žmonių turtui, gyvybei ar sveikatai.
+6) kelių apsaugos zonos dalyje, sutampančioje su kelio juostos dalimi, organizuoti renginius, susijusius su žmonių susibūrimu, vykdyti prekybinę veiklą ir (ar) kitus darbus, nenurodytus šios dalies 1–5 punktuose.
+
+3. Kelio savininkas ar valdytojas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai trukdys numatytam kelių plėtros vystymui ir priežiūrai, pablogins kelio techninę būklę, neužtikrins kelių transporto eismo saugumo reikalavimų laikymosi ir (ar) kels pavojų aplinkai, žmonių turtui, gyvybei ar sveikatai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3331](../../pakeitimai/2020/XIII-3331.md), 2020-10-15, paskelbta TAR 2020-10-29, i. k. 2020-22473
 
 TREČIASIS SKIRSNIS
 GELEŽINKELIO KELIŲ IR JŲ ĮRENGINIŲ, GELEŽINKELIO ŽELDINIŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -459,7 +464,7 @@ c) siaurųjų geležinkelių (600 mm ir 750 mm pločio vėžės) ir jų įrengin
 
 22 straipsnis. Specialiosios žemės naudojimo sąlygos geležinkelio kelių ir jų įrenginių, geležinkelio želdinių apsaugos zonose
 
-1. Geležinkelio kelių ir jų įrenginių apsaugos zonose, geležinkelio želdinių apsaugos zonose draudžiama statyti ir rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), nesusijusius su geležinkelių transporto veikla.
+1. Geležinkelio kelių ir jų įrenginių apsaugos zonose, geležinkelio želdinių apsaugos zonose draudžiama statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), nesusijusius su geležinkelių transporto veikla, išskyrus šio straipsnio 3 dalyje nurodytą atvejį.
 
 2. Geležinkelio kelių ir jų įrenginių, geležinkelio želdinių apsaugos zonose, Statybos įstatyme, Teritorijų planavimo įstatyme ar susisiekimo ministro nustatyta tvarka negavus geležinkelių infrastruktūros savininko ar valdytojo pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama:
 
@@ -475,7 +480,12 @@ c) siaurųjų geležinkelių (600 mm ir 750 mm pločio vėžės) ir jų įrengin
 
 6) kirsti medžius ir krūmus, išskyrus atvejus, kai šie medžiai ir krūmai susisiekimo ministro nustatyta tvarka pripažinti keliančiais pavojų geležinkelių transporto eismo saugai.
 
-3. Geležinkelių infrastruktūros savininkas ar valdytojas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai trukdys numatytam geležinkelio kelių ir jų įrenginių plėtros vystymui ir priežiūrai, neužtikrins geležinkelių transporto eismo saugos reikalavimų ir kels pavojų aplinkai, žmonių turtui, gyvybei ar sveikatai.
+3. Viešosios geležinkelių infrastruktūros kelių ir jų įrenginių apsaugos zonose, patenkančiose į miestuose esančių geležinkelio stočių užimamus žemės sklypus ar jų dalis (jeigu geležinkelio stotis užima ne visą žemės sklypą), ne arčiau kaip 10 metrų abipus kraštinių geležinkelio kelių ašių ir ne arčiau kaip 5 metrai iki geležinkelio statinio (geležinkelio kelio ir jo priklausinių), Statybos įstatyme, Teritorijų planavimo įstatyme ar susisiekimo ministro nustatyta tvarka negavus viešosios geležinkelių infrastruktūros valdytojo pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), nesusijusius su geležinkelių transporto veikla.
+
+4. Geležinkelių infrastruktūros savininkas ar valdytojas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 ir 3 dalyse nurodyti darbai trukdys numatytam geležinkelio kelių ir jų įrenginių plėtros vystymui ir priežiūrai, neužtikrins geležinkelių transporto eismo saugos reikalavimų laikymosi ir kels pavojų aplinkai, žmonių turtui, gyvybei ar sveikatai, apribos galimybę keleiviams prieiti, kelių transporto priemonėms privažiuoti prie pastatų ar įrenginių geležinkelio stotyje.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3331](../../pakeitimai/2020/XIII-3331.md), 2020-10-15, paskelbta TAR 2020-10-29, i. k. 2020-22473
 
 KETVIRTASIS SKIRSNIS
 ELEKTROS TINKLŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -3400,7 +3410,7 @@ Pakeisti šio įstatymo 10 straipsnį ir jį išdėstyti taip:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-Respublikos Prezidentė                                                                                        Dalia Grybauskaitė
+Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
 Lietuvos Respublikos specialiųjų žemės
 naudojimo sąlygų įstatymo
@@ -4153,3 +4163,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3264](../../pakeitimai/2020/XIII-3264.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15776
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2 priedo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3331](../../pakeitimai/2020/XIII-3331.md), 2020-10-15, paskelbta TAR 2020-10-29, i. k. 2020-22473
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 19 ir 22 straipsnių pakeitimo įstatymas
