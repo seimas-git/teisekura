@@ -1085,7 +1085,9 @@ Straipsnio pakeitimai:
 
 36 straipsnis. Pranešimas apie branduolines ir radiologines avarijas, branduolinius incidentus ir kitus neįprastuosius įvykius
 
-1. Valstybinė atominės energetikos saugos inspekcija yra valstybės įgaliota institucija perduoti ir priimti informaciją pagal 1986 m. Konvenciją dėl ankstyvo pranešimo apie branduolinę avariją, pagal 1987 m. gruodžio 14 d. Tarybos sprendimą 87/600/Euratomas dėl Bendrijoje nustatomos skubaus pasikeitimo informacija radiologinės avarijos atveju tvarkos (OL 2004 m. specialusis leidimas, 15 skyrius, 1 tomas, p. 337) ir pagal tarpvalstybinius dvišalius susitarimus.
+1. Valstybinė atominės energetikos saugos inspekcija yra valstybės įgaliota institucija perduoti ir priimti informaciją pagal 1986 m. Konvenciją dėl ankstyvo pranešimo apie branduolinę avariją, pagal 1987 m. gruodžio 14 d. Tarybos sprendimą 87/600/Euratomas dėl Bendrijoje nustatomos skubaus pasikeitimo informacija radiologinės avarijos atveju tvarkos ir pagal tarpvalstybinius dvišalius susitarimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3332](../../pakeitimai/2020/XIII-3332.md), 2020-10-15, paskelbta TAR 2020-10-26, i. k. 2020-22201
 
 2. Licencijų ir leidimų turėtojai privalo nedelsdami pranešti Valstybinei atominės energetikos saugos inspekcijai apie įvykusias branduolines ir radiologines avarijas, branduolinius incidentus ir kitus neįprastuosius įvykius. Pranešimų perdavimo tvarką nustato Valstybinė atominės energetikos saugos inspekcija.
 Straipsnio dalies pakeitimai:
@@ -1437,13 +1439,12 @@ branduolinės saugos įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2006 m. lapkričio 20 d. Tarybos direktyva 2006/117/Euratomas dėl radioaktyviųjų atliekų ir panaudoto branduolinio kuro vežimo priežiūros ir kontrolės (OL 2006 L  337, p. 21).
+1. 2006 m. lapkričio 20 d. Tarybos direktyva 2006/117/Euratomas dėl radioaktyviųjų atliekų ir panaudoto branduolinio kuro vežimo priežiūros ir kontrolės.
 
-2. 2009 m. birželio 25 d. Tarybos direktyva 2009/71/Euratomas, kuria nustatoma Bendrijos branduolinių įrenginių branduolinės saugos sistema (OL 2009 L 172, p. 18), su paskutiniais pakeitimais, padarytais 2014 m. liepos 8 d. Tarybos direktyva 2014/87/Euratomas, kuria iš dalies keičiama Direktyva 2009/71/Euratomas, kuria nustatoma Bendrijos branduolinių įrenginių branduolinės saugos sistema (OL 2014 L 219, p. 42).
-Punkto pakeitimai:
-[Nr. XIII-655](../../pakeitimai/2017/XIII-288.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16012
+2. 2009 m. birželio 25 d. Tarybos direktyva 2009/71/Euratomas, kuria nustatoma Bendrijos branduolinių įrenginių branduolinės saugos sistema, su paskutiniais pakeitimais, padarytais 2014 m. liepos 8 d. Tarybos direktyva 2014/87/Euratomas, kuria iš dalies keičiama Direktyva 2009/71/Euratomas, kuria nustatoma Bendrijos branduolinių įrenginių branduolinės saugos sistema.
 
-_________________
+Priedo pakeitimai:
+[Nr. XIII-3332](../../pakeitimai/2020/XIII-3332.md), 2020-10-15, paskelbta TAR 2020-10-26, i. k. 2020-22201
 
 Pakeitimai:
 
@@ -1471,3 +1472,8 @@ Lietuvos Respublikos branduolinės saugos įstatymo Nr. XI-1539 2, 3, 9, 11, 14,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1565](../../pakeitimai/2018/XIII-1565.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17485
 Lietuvos Respublikos branduolinės saugos įstatymo Nr. XI-1539 32 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3332](../../pakeitimai/2020/XIII-3332.md), 2020-10-15, paskelbta TAR 2020-10-26, i. k. 2020-22201
+Lietuvos Respublikos branduolinės saugos įstatymo Nr. XI-1539 5, 22, 23, 24, 25, 26, 29, 32, 36, 39-1 straipsnių ir 2 priedo pakeitimo įstatymas
