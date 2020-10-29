@@ -131,7 +131,9 @@ PRETENDENTŲ ATRANKA
 
 2) buvo atleistas iš statutinio valstybės tarnautojo arba valstybės pareigūno pareigų pritaikius tarnybinę nuobaudą, jeigu nuo atleidimo nepraėjo 3 metai;
 
-3) buvo pripažintas pažeidusiu Lietuvos Respublikos viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimus ir jeigu nuo pažeidimo paaiškėjimo dienos nepraėjo vieni metai arba jeigu buvo pripažintas šiurkščiai pažeidęs Viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimus ir jeigu nuo pažeidimo paaiškėjimo dienos nepraėjo 3 metai;
+3) buvo pripažintas pažeidusiu Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo reikalavimus ir jeigu nuo pažeidimo paaiškėjimo dienos nepraėjo vieni metai arba jeigu buvo pripažintas šiurkščiai pažeidęs Viešųjų ir privačių interesų derinimo įstatymo reikalavimus ir jeigu nuo pažeidimo paaiškėjimo dienos nepraėjo 3 metai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3326](../../pakeitimai/2020/XIII-3326.md), 2020-10-15, paskelbta TAR 2020-10-29, i. k. 2020-22471
 
 4) nebūtų laikomas nepriekaištingos reputacijos vadovaujantis Lietuvos Respublikos valstybės tarnybos įstatymo nuostatomis.
 
@@ -553,3 +555,8 @@ Lietuvos Respublikos asmenų delegavimo į tarptautines ir Europos Sąjungos ins
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2906](../../pakeitimai/2020/XIII-2906.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10903
 Lietuvos Respublikos asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo Nr. X-1262 priedo pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3326](../../pakeitimai/2020/XIII-3326.md), 2020-10-15, paskelbta TAR 2020-10-29, i. k. 2020-22471
+Lietuvos Respublikos asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo Nr. X-1262 10, 18 straipsnių ir priedo pakeitimo įstatymas
