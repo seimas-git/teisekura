@@ -760,7 +760,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1968](../../pakeitimai/2019/XIII-1968.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03166
 
-4. Vartotojo, gamintojo ar kito asmens pageidaujami rekonstruoti ar perkelti energetikos įmonei priklausantys energetikos objektai, kliudantys statinių statybai ar dėl kitų priežasčių, yra rekonstruojami ar perkeliami vartotojo, gamintojo ar kito asmens ir energetikos įmonės susitarimu teisės aktų nustatyta tvarka ir sąlygomis. Šiuo atveju vartotojas, gamintojas ar kitas asmuo, kurio prašymu energetikos objektas yra rekonstruojamas ar perkeliamas, apmoka energetikos įmonei energetikos objekto rekonstravimo ar perkėlimo išlaidas. Perkeltų ar rekonstruotų energetikos objektų nuosavybė nekeičiama.
+4. Vartotojo, gamintojo ar kito asmens pageidaujami rekonstruoti ar perkelti energetikos įmonei priklausantys energetikos objektai, kliudantys statinių statybai ar dėl kitų priežasčių, yra rekonstruojami ar perkeliami vartotojo, gamintojo ar kito asmens ir energetikos įmonės susitarimu teisės aktų nustatyta tvarka ir sąlygomis. Vartotojas, gamintojas ar kitas asmuo, kurio prašymu energetikos objektas yra rekonstruojamas ar perkeliamas, apmoka energetikos objekto rekonstravimo ar perkėlimo išlaidas. Atskirus energetikos sektorius reglamentuojančiuose įstatymuose gali būti numatytos specialiosios energetikos objektų rekonstravimo ar perkėlimo išlaidų apmokėjimo sąlygos. Perkeltų ar rekonstruotų energetikos objektų nuosavybė nekeičiama.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3337](../../pakeitimai/2020/XIII-3337.md), 2020-10-20, paskelbta TAR 2020-10-26, i. k. 2020-22205
 
 16 straipsnis. Energetikos veikla
 
@@ -1920,3 +1922,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2 straipsnio pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3138](../../pakeitimai/2020/XIII-3138.md), 2020-06-25, paskelbta TAR 2020-06-30, i. k. 2020-14375
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 6, 8, 13-1, 21, 22, 23, 24, 28 straipsnių pakeitimo ir Įstatymo papildymo 28-1 ir 28-2 straipsniais įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3337](../../pakeitimai/2020/XIII-3337.md), 2020-10-20, paskelbta TAR 2020-10-26, i. k. 2020-22205
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 15 straipsnio pakeitimo įstatymas
