@@ -3088,9 +3088,10 @@ Skirsnio pavadinimas keistas:
 
 2. Kompensuojamųjų vaistinių preparatų ir kompensuojamųjų medicinos pagalbos priemonių mažmeninės kainos apskaičiuojamos prie vaistinio preparato registruotojo ar jo atstovo, lygiagretaus importo leidimo turėtojo ar asmens, pagal šį įstatymą turinčio teisę vykdyti vaistinių preparatų lygiagretų platinimą, ar jų atstovo arba medicinos pagalbos priemonės gamintojo ar jo atstovo (toliau – vaistinio preparato ar medicinos pagalbos priemonės tiekėjas) Lietuvai taikomos vaistinio preparato ar medicinos pagalbos priemonės kainos pridedant ne didesnius negu sveikatos apsaugos ministro nustatytus didmeninės ir mažmeninės prekybos antkainius ir pridėtinės vertės mokestį, jeigu vaistinis preparatas ar medicinos pagalbos priemonė apmokestinama šiuo mokesčiu. Kompensuojamųjų ekstemporaliųjų vaistinių preparatų mažmeninės kainos apskaičiuojamos prie vaistinių medžiagų didmeninės kainos pridedant ne didesnį kaip 22 procentų šios kainos mažmeninės prekybos antkainį, ne didesnę kaip sveikatos apsaugos ministro patvirtintą šių vaistinių preparatų gamybos vaistinėse kainą, priklausančią nuo gamybos sąnaudų, vaistinių preparatų pakavimui ir ženklinimui naudojamų medžiagų kainas ir pridėtinės vertės mokestį, jeigu vaistinis preparatas apmokestinamas šiuo mokesčiu. Kompensuojamųjų vaistinių preparatų ir kompensuojamųjų medicinos pagalbos priemonių bazinės kainos ir paciento priemokos už juos apskaičiuojamos Vyriausybės nustatyta tvarka.
 
-3. Kompensuojamieji vaistiniai preparatai ir kompensuojamosios medicinos pagalbos priemonės vaistinei ir asmens sveikatos priežiūros įstaigai parduodami ne brangiau kaip už didmeninę kainą, kuri apskaičiuojama prie vaistinio preparato ar medicinos pagalbos priemonės tiekėjo Lietuvai taikomos vaistinio preparato ar medicinos pagalbos priemonės kainos pridedant ne didesnį negu sveikatos apsaugos ministro nustatytą didmeninės prekybos antkainį.
+3. Kompensuojamieji vaistiniai preparatai ir kompensuojamosios medicinos pagalbos priemonės vaistinei, asmens sveikatos priežiūros įstaigai ir ūkio subjektams, nurodytiems Lietuvos Respublikos sveikatos draudimo įstatymo 262 straipsnyje, parduodami ne brangiau kaip už didmeninę kainą, kuri apskaičiuojama prie vaistinio preparato ar medicinos pagalbos priemonės tiekėjo Lietuvai taikomos vaistinio preparato ar medicinos pagalbos priemonės kainos pridedant ne didesnį negu sveikatos apsaugos ministro nustatytą didmeninės prekybos antkainį.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
+[Nr. XIII-2589](../../pakeitimai/2019/XIII-2589.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20022
 
 4. Kompensuojamieji vaistiniai preparatai didmeninio platinimo licencijos turėtojui, kompensuojamos medicinos pagalbos priemonės didmeniniams šių priemonių platintojams parduodami ne didesne negu vaistinio preparato ar medicinos pagalbos priemonės tiekėjo Lietuvai taikoma vaistinio preparato ar medicinos pagalbos priemonės kaina.
 Straipsnio pakeitimai:
@@ -3906,7 +3907,7 @@ Priedo pakeitimai:
 [Nr. XII-388](../../pakeitimai/2013/XII-388.md), 2013-06-18, Žin., 2013, Nr. 68-3417 (2013-06-28)
 [Nr. XII-590](../../pakeitimai/2013/XII-590.md), 2013-11-12, Žin., 2013, Nr. 120-6056 (2013-11-23)
 
-part_8e4f518f7d3f47e3ba671d2af3af6c4b_end
+part_64586339d0164c7fb9b9dd5987b0bbca_end
 
 Pakeitimai:
 
@@ -4149,3 +4150,8 @@ Lietuvos Respublikos farmacijos įstatymo Nr. X-709 8 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2963](../../pakeitimai/2020/XIII-2963.md), 2020-05-21, paskelbta TAR 2020-05-28, i. k. 2020-11338
 Lietuvos Respublikos farmacijos įstatymo Nr. X-709 20 straipsnio pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-2589](../../pakeitimai/2019/XIII-2589.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20022
+Lietuvos Respublikos farmacijos įstatymo Nr. X-709 57 straipsnio pakeitimo įstatymas
