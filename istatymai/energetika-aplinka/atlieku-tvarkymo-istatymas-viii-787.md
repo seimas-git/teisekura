@@ -1070,6 +1070,9 @@ Straipsnio pakeitimai:
 4) Programos lėšų ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių ir pakuotės atliekomis ir mokesčio už aplinkos teršimą sąvartyne šalinamomis atliekomis administravimo priemones.
 
 4. Programos lėšos naudojamos einamaisiais biudžetiniais metais šio straipsnio 3 dalyje numatytoms priemonėms finansuoti, o jeigu nėra galimybės, – perkeliamos į kitus biudžetinius metus.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos atliekų tvarkymo įstatymo 34 straipsnio (2015 m. birželio 23 d. redakcija; TAR, 2015-06-29, Nr. 10371) 4 dalis prieštarauja Lietuvos Respublikos Konstitucijos 129 straipsniui, 131 straipsnio 2 dalies nuostatai, kad negalima mažinti įstatymų numatytų išlaidų, kol tie įstatymai nepakeisti.
+Straipsnio dalies pakeitimai:
+[Nr. KT187-N15/2020](../../pakeitimai/2020/KT187-N15_2020--atlieku-tvarkymo-istatymas-viii-787.md), 2020-11-03, paskelbta TAR 2020-11-04, i. k. 2020-23045
 
 5. Savivaldybės ir ūkio subjektai, įgyvendindami atliekų tvarkymo sistemų kūrimo, funkcionavimo ir vystymo projektus, Programos lėšas naudoja vadovaudamiesi Lietuvos Respublikos viešųjų pirkimų įstatymu.
 
@@ -2365,3 +2368,8 @@ Dėl Lietuvos Respublikos atliekų tvarkymo įstatymo, Lietuvos Respublikos atli
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3157](../../pakeitimai/2020/XIII-3157.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15135
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 4 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT187-N15/2020](../../pakeitimai/2020/KT187-N15_2020--atlieku-tvarkymo-istatymas-viii-787.md), 2020-11-03, paskelbta TAR 2020-11-04, i. k. 2020-23045
+Dėl Lietuvos Respublikos įstatymų, kuriais reguliuojamas tam tikrų programų, fondų arba institucijų finansavimas, nuostatų atitikties Lietuvos Respublikos Konstitucijai
