@@ -3425,9 +3425,10 @@ Ikiteisminis tyrimas nutraukiamas:
 Papildyta straipsnio punktu:
 [Nr. XIII-1845](../pakeitimai/2018/XIII-1438.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21875
 
-8) kai yra Lietuvos Respublikos baudžiamojo kodekso 93 straipsnyje, 114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 226 straipsnio 6 dalyje, 227 straipsnio 6 dalyje, 259 straipsnio 3 dalyje, 291 straipsnio 2 ir 3 dalyse numatyti atleidimo nuo baudžiamosios atsakomybės sąlygos ir pagrindai;
+8) kai yra Lietuvos Respublikos baudžiamojo kodekso 93 straipsnyje, 114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1471 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 226 straipsnio 6 dalyje, 227 straipsnio 6 dalyje, 259 straipsnio 3 dalyje, 291 straipsnio 2 ir 3 dalyse numatyti atleidimo nuo baudžiamosios atsakomybės sąlygos ir pagrindai;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1845](../pakeitimai/2018/XIII-1438.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21875
+[Nr. XIII-3351](../pakeitimai/2020/XIII-3351.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24236
 
 9) dėl atskirų veikų, kelių nusikalstamų veikų padarymo, kai yra šio Kodekso 213 straipsnyje numatytos sąlygos;
 
@@ -3984,9 +3985,10 @@ Straipsnio dalies pakeitimai:
 [Nr. KT19-N10/2016](../pakeitimai/2016/KT19-N10_2016.md), 2016-06-27, paskelbta TAR 2016-06-27, i. k. 2016-17705
 [Nr. XIII-805](../pakeitimai/2017/XIII-805.md), 2017-11-28, paskelbta TAR 2017-12-04, i. k. 2017-19449
 
-5. Nagrinėjimo teisme metu, kai nustatomi Lietuvos Respublikos baudžiamojo kodekso 36–40, 93 straipsniuose, 114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 226 straipsnio 6 dalyje, 227 straipsnio 6 dalyje, 259 straipsnio 3 dalyje ir 291 straipsnio 2 ir 3 dalyse numatyti pagrindai atleisti asmenį nuo baudžiamosios atsakomybės, byla nutraukiama nuosprendžiu.
+5. Nagrinėjimo teisme metu, kai nustatomi Lietuvos Respublikos baudžiamojo kodekso 36–40, 93 straipsniuose, 114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1471 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 226 straipsnio 6 dalyje, 227 straipsnio 6 dalyje, 259 straipsnio 3 dalyje ir 291 straipsnio 2 ir 3 dalyse numatyti pagrindai atleisti asmenį nuo baudžiamosios atsakomybės, byla nutraukiama nuosprendžiu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-805](../pakeitimai/2017/XIII-805.md), 2017-11-28, paskelbta TAR 2017-12-04, i. k. 2017-19449
+[Nr. XIII-3351](../pakeitimai/2020/XIII-3351.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24236
 
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
@@ -5081,7 +5083,7 @@ Apeliacinės instancijos teismas panaikina pirmosios instancijos teismo nuospren
 
 1) yra šio Kodekso 3 straipsnio 1 dalies 3–7 punktuose numatytos aplinkybės, dėl kurių baudžiamasis procesas negalimas;
 
-2) yra Lietuvos Respublikos baudžiamojo kodekso 36–40, 93 straipsniuose, 114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 226 straipsnio 6 dalyje, 227 straipsnio 6 dalyje, 259 straipsnio 3 dalyje ir 291 straipsnio 2 ir 3 dalyse numatyti pagrindai atleisti kaltinamąjį nuo baudžiamosios atsakomybės arba suėjo apkaltinamojo nuosprendžio priėmimo senaties terminas.
+2) yra Lietuvos Respublikos baudžiamojo kodekso 36–40, 93 straipsniuose, 114 straipsnio 3 dalyje, 147 straipsnio 3 dalyje, 1471 straipsnio 3 dalyje, 1472 straipsnio 2 dalyje, 157 straipsnio 3 dalyje, 1891 straipsnio 2 dalyje, 226 straipsnio 6 dalyje, 227 straipsnio 6 dalyje, 259 straipsnio 3 dalyje ir 291 straipsnio 2 ir 3 dalyse numatyti pagrindai atleisti kaltinamąjį nuo baudžiamosios atsakomybės arba suėjo apkaltinamojo nuosprendžio priėmimo senaties terminas.
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -5090,6 +5092,7 @@ Straipsnio pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XIII-805](../pakeitimai/2017/XIII-805.md), 2017-11-28, paskelbta TAR 2017-12-04, i. k. 2017-19449
+[Nr. XIII-3351](../pakeitimai/2020/XIII-3351.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24236
 
 328 straipsnis. Nuosprendžio pakeitimo pagrindai
 
@@ -7664,3 +7667,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 50, 51 ir 106 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2976](../pakeitimai/2020/XIII-2976.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11675
 Lietuvos Respublikos baudžiamojo proceso kodekso 8, 28, 38 ir 82 straipsnių pakeitimo įstatymas
+
+51.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3351](../pakeitimai/2020/XIII-3351.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24236
+Lietuvos Respublikos baudžiamojo proceso kodekso 212, 254 ir 327 straipsnių pakeitimo įstatymas
