@@ -5331,21 +5331,35 @@ Straipsnio punkto pakeitimai:
 
 9) dėl baudžiamojo poveikio priemonės – įmokos į Nukentėjusiųjų nuo nusikaltimų asmenų fondą – Nukentėjusiųjų nuo nusikaltimų asmenų fondo administratoriui;
 
-10) dėl kitų baudžiamojo poveikio priemonių – probacijos tarnybai;
+10) dėl baudžiamojo poveikio priemonės – įpareigojimo pranešti apie gyvenamosios vietos pakeitimą ar išvykimą iš jos – policijos įstaigai, kurios teritorijoje yra nuteistojo gyvenamoji vieta, pagal Lietuvos policijos generalinio komisaro nustatytą tvarką;
+Papildyta straipsnio punktu:
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
+
+11) dėl kitų baudžiamojo poveikio priemonių – probacijos tarnybai;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 
-11) dėl auklėjamojo poveikio priemonės – atidavimo į specialią auklėjimo įstaigą taikymo nepilnamečiams – specialios auklėjimo įstaigos administracijai;
+12) dėl auklėjamojo poveikio priemonės – atidavimo į specialią auklėjimo įstaigą taikymo nepilnamečiams – specialios auklėjimo įstaigos administracijai;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 
-12) dėl kitų auklėjamojo poveikio priemonių (išskyrus įspėjimą) taikymo nepilnamečiams – probacijos tarnybai;
+13) dėl kitų auklėjamojo poveikio priemonių (išskyrus įspėjimą) taikymo nepilnamečiams – probacijos tarnybai;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 
-13) nuosprendis, kuriuo atidedamas visos paskirtos bausmės vykdymas, – probacijos tarnybai;
+14) nuosprendis, kuriuo atidedamas visos paskirtos bausmės vykdymas, – probacijos tarnybai;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 
-14) nuosprendis, kuriuo nuteistajam paskiriama bausmė už labai sunkų ar sunkų nusikaltimą, nusikalstamą veiką valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikalstamą veiką, – bausmę vykdančiai institucijai ir nuteistojo darbovietės, kurioje jis dirbo arba ėjo pareigas nusikalstamos veikos padarymo metu, administracijai, jeigu nuteistasis toliau dirba arba eina pareigas toje darbovietėje.
+15) nuosprendis, kuriuo nuteistajam paskiriama bausmė už labai sunkų ar sunkų nusikaltimą, nusikalstamą veiką valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikalstamą veiką, – bausmę vykdančiai institucijai ir nuteistojo darbovietės, kurioje jis dirbo arba ėjo pareigas nusikalstamos veikos padarymo metu, administracijai, jeigu nuteistasis toliau dirba arba eina pareigas toje darbovietėje.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 
 5. Jeigu nuosprendžiu nuteistajam paskirta bausmė – bauda arba baudžiamojo poveikio priemonė – įmoka į Nukentėjusių nuo nusikaltimų asmenų fondą arba teismas iš nuteistojo nusprendė išieškoti proceso išlaidas, o nuteistasis ar turtas, į kurį gali būti nukreiptas išieškojimas, yra kitoje Europos Sąjungos valstybėje narėje, teismas savo iniciatyva arba bausmę (baudžiamojo poveikio priemonę) vykdančios institucijos teikimu gali šią bausmę ar baudžiamojo poveikio priemonę arba sprendimą dėl proceso išlaidų išieškojimo perduoti vykdyti Europos Sąjungos valstybės narės kompetentingai institucijai. Sprendimas priimamas šio Kodekso 362 straipsnyje nustatyta tvarka. Lietuvos Respublikos teismų paskirtų piniginių sankcijų perdavimo vykdyti kitoms Europos Sąjungos valstybėms narėms taisykles patvirtina Lietuvos Respublikos Vyriausybė.
 Straipsnio dalies pakeitimai:
@@ -5479,11 +5493,14 @@ Nuosprendį paskelbęs teismas tuoj pat išaiškina nuteistajam paskirtos laisv�
 
 2. Nuosprendį paskelbęs teismas apie viešųjų teisių nuteistajam atėmimą po nuosprendžio įsiteisėjimo paskelbia specialiame interneto tinklalapyje.
 
-3. Jeigu uždraudimas naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimas, arba viešųjų teisių atėmimas paskirtas kartu su laisvės atėmimo arba arešto bausme, šios baudžiamojo poveikio priemonės pradedamos vykdyti, kai nuteistasis atliko bausmę arba lygtinai paleidžiamas iš pataisos įstaigos. Pataisos įstaigos administracija ne vėliau kaip per tris darbo dienas išsiunčia pranešimą apie nuteistojo paleidimą iš pataisos įstaigos uždraudimą naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimą, arba viešųjų teisių atėmimą vykdančiai institucijai.
+3. Jeigu uždraudimas naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimas, arba viešųjų teisių atėmimas, arba įpareigojimas pranešti apie gyvenamosios vietos pakeitimą ar išvykimą iš jos paskirtas kartu su laisvės atėmimo arba arešto bausme, šios baudžiamojo poveikio priemonės pradedamos vykdyti, kai nuteistasis atliko bausmę arba lygtinai paleidžiamas iš pataisos įstaigos. Pataisos įstaigos administracija ne vėliau kaip per tris darbo dienas išsiunčia pranešimą apie nuteistojo paleidimą iš pataisos įstaigos, uždraudimą naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimą, arba viešųjų teisių atėmimą, arba įpareigojimą pranešti apie gyvenamosios vietos pakeitimą ar išvykimą iš jos vykdančiai institucijai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 
-4. Jeigu panaikinamas bausmės vykdymo atidėjimas arba lygtinis paleidimas iš pataisos įstaigos ir nuteistasis pasiunčiamas į pataisos įstaigą, baudžiamojo poveikio priemonių – uždraudimo naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimo, arba viešųjų teisių atėmimo – vykdymas sustabdomas iki šio straipsnio 3 dalyje nustatytų pagrindų vykdyti šias baudžiamojo poveikio priemones atsiradimo.
+4. Jeigu panaikinamas bausmės vykdymo atidėjimas arba lygtinis paleidimas iš pataisos įstaigos ir nuteistasis pasiunčiamas į pataisos įstaigą, baudžiamojo poveikio priemonių – uždraudimo naudotis specialia teise arba teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimo, arba viešųjų teisių atėmimo, arba įpareigojimo pranešti apie gyvenamosios vietos pakeitimą ar išvykimą iš jos – vykdymas sustabdomas iki šio straipsnio 3 dalyje nustatytų pagrindų vykdyti šias baudžiamojo poveikio priemones atsiradimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 
 5. Darbdavys, valstybės ar savivaldybės institucija, įstaiga ar įmonė, nevalstybinė organizacija ne vėliau kaip kitą darbo dieną po teismo nuosprendžio nuorašo gavimo Lietuvos Respublikos įstatymų nustatyta tvarka nutraukia darbo sutartį su nuteistuoju arba atleidžia jį iš valstybės tarnybos, jeigu nuteistasis dirba darbą arba eina pareigas, kurie uždrausti teismo nuosprendžiu, arba panaikina nuteistajam išduotą leidimą užsiimti tam tikra veikla ir ne vėliau kaip per 2 darbo dienas apie tai praneša nuosprendį priėmusiam teismui ir teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimą arba viešųjų teisių atėmimą vykdančiai institucijai pagal nuteistojo gyvenamąją vietą. Atlikusiam baudžiamojo poveikio priemonę – teisės užsiimti tam tikra veikla atėmimą – asmeniui leidimas užsiimti tam tikra veikla išduodamas Lietuvos Respublikos įstatymų nustatyta bendra tvarka.
 
@@ -7688,3 +7705,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 35, 168, 170, 214, 217, 218, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-33](../pakeitimai/2020/XIV-33.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27338
 Lietuvos Respublikos baudžiamojo proceso kodekso 94, 342, 364, 365-5 straipsnių ir priedo pakeitimo ir 17-3, 365-3, 365-4 straipsnių pripažinimo netekusiais galios įstatymas
+
+54.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
+Lietuvos Respublikos baudžiamojo proceso kodekso 342 ir 357 straipsnių pakeitimo įstatymas
