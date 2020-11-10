@@ -1080,10 +1080,12 @@ Papildyta straipsnio punktu:
 [Nr. XIII-1310](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10963
 
 16) jis yra Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos pilietis, kuris ketina dirbti ar užsiimti kita teisėta veikla Lietuvos Respublikoje.
+TAR pastaba. 1 dalies 16 punkto nuostatos taikomos nuo pereinamojo laikotarpio, nustatyto 2020 m. sausio 24 d. Briuselyje ir Londone pasirašyto Susitarimo dėl Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos ir Europos atominės energijos bendrijos 126 straipsnyje, pabaigos.
 Papildyta straipsnio punktu:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
+[Nr. XIII-3390](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24539
 
 2. Leidimas laikinai gyventi užsieniečio prašymu naujai įforminamas, jeigu:
 
@@ -1650,9 +1652,11 @@ Pakeistas straipsnio pavadinimas:
 2) yra įmonės, kuri vykdo steigimo dokumentuose nurodytą veiklą Lietuvos Respublikoje, dalyvis ar vadovas ir jo atvykimo tikslas yra darbas toje įmonėje;
 
 3) užsiima kita teisėta veikla ar pateikia dokumentus, patvirtinančius, kad ketina užsiimti kita teisėta veikla, įskaitant individualią veiklą, kaip ji apibrėžiama Lietuvos Respublikos gyventojų pajamų mokesčio įstatyme.
+TAR pastaba. 1 dalies nuostatos taikomos nuo pereinamojo laikotarpio, nustatyto 2020 m. sausio 24 d. Briuselyje ir Londone pasirašyto Susitarimo dėl Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos ir Europos atominės energijos bendrijos 126 straipsnyje, pabaigos.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
+[Nr. XIII-3390](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24539
 
 2. Šio straipsnio 1 dalyje nurodytas užsienietis, ketinantis dirbti ar užsiimti veikla pagal reglamentuojamą profesiją, kaip ji apibrėžta Reglamentuojamų profesinių kvalifikacijų pripažinimo įstatyme, turi turėti dokumentą, patvirtinantį, kad atitinka Lietuvos Respublikos teisės aktuose nustatytas sąlygas užsiimti reglamentuojama profesine veikla.
 
@@ -2026,14 +2030,15 @@ Straipsnio pakeitimas:
 
 2. Remdamasis Užimtumo tarnybos atliekama darbo rinkos stebėsena, padėties darbo rinkoje vertinimu ir jos pokyčių prognoze Užimtumo tarnybos direktorius tvirtina Profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą pagal ekonominės veiklos rūšis kalendoriniams metams ir socialinės apsaugos ir darbo ministrui teikia siūlymą dėl kvotos nustatymo ar jos patikslinimo. Profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašas pagal ekonominės veiklos rūšis gali būti patikslintas vieną kartą per metus.
 
-3. Atsižvelgdamas į šio straipsnio 2 dalyje nurodytą siūlymą dėl kvotos nustatymo, kvotą kalendoriniams metams tvirtina socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru. Kvotos dydis gali būti patikslintas vieną kartą per metus.
+3. Atsižvelgdamas į šio straipsnio 2 dalyje nurodytą siūlymą dėl kvotos nustatymo, kvotą kalendoriniams metams tvirtina socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru. Kvotos dydis gali būti patikslintas vieną kartą per metus. Kvotos nustatymo kalendoriniams metams tvarką nustato socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
 
 4. Kvota laikoma išnaudota, jeigu užsieniečiams, kurie atvyksta dirbti pagal profesiją, kuri įtraukta į Profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą pagal ekonominės veiklos rūšis, Lietuvos Respublikos diplomatinių atstovybių ar konsulinių įstaigų užsienyje išduotų nacionalinių vizų, Migracijos departamento išduotų leidimų laikinai gyventi skaičius ir šio Įstatymo 62 straipsnio 11 dalyje nurodytų užsieniečių, apie kurių įdarbinimą pagal tokią profesiją pranešta Užimtumo tarnybai, skaičius bendrai pasiekia kalendoriniams metams nustatytą kvotą.
 
 5. Migracijos departamentas skaičiuoja kvotos išnaudojimą ir apie išnaudotą kvotą skelbia viešai. Užimtumo tarnyba teikia Migracijos departamentui informaciją apie šio Įstatymo 62 straipsnio 11 dalyje nurodytų užsieniečių įdarbinimą ne vėliau kaip kitą darbo dieną nuo informacijos apie užsieniečio įdarbinimą gavimo šio Įstatymo 62 straipsnio 7 dalyje nustatyta tvarka.
 
 6. Išnaudojus kvotą, šio straipsnio 1 dalyje nurodyti užsieniečiai, kurie ketina dirbti Lietuvos Respublikoje, privalo įsigyti leidimą dirbti.
-TAR pastaba. Įstatymas papildomas 571straipsniu nuo 2020-07-01.
 
 Papildyta straipsniu:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
@@ -2098,10 +2103,12 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1864](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00220
 
 13) jis yra Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos pilietis, kuris atvyksta į Lietuvos Respubliką dirbti (įskaitant nurodytoje valstybėje įsteigtos įmonės atsiunčiamą laikinai dirbti į įmonę Lietuvos Respublikoje pagal tarp šių įmonių sudarytą sutartį dėl paslaugų teikimo ar darbų atlikimo) ar užsiimti kita teisėta veikla;
+TAR pastaba. 13 punkto nuostatos taikomos nuo pereinamojo laikotarpio, nustatyto 2020 m. sausio 24 d. Briuselyje ir Londone pasirašyto Susitarimo dėl Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos ir Europos atominės energijos bendrijos 126 straipsnyje, pabaigos.
 Papildyta straipsnio punktu:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
+[Nr. XIII-3390](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24539
 
 14) jis yra įgijęs šio Įstatymo 71 straipsnio 1 dalies 11 punkte nurodytą teisę.
 Papildyta straipsnio punktu:
