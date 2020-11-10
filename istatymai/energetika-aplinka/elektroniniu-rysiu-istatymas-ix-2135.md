@@ -428,7 +428,9 @@ Papildyta straipsnio dalimi:
 
 3) dėl sveikatos būklės;
 
-4) kai sukanka pensinis amžius;
+4) Neteko galios nuo 2021-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-3407](../../pakeitimai/2020/XIII-3407.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24568
 
 5) išrinkus į kitas pareigas arba jų pačių sutikimu perkėlus į kitą darbą;
 
@@ -2531,3 +2533,8 @@ Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 41 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2516](../../pakeitimai/2019/XIII-2516.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18824
 Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 12, 74 straipsnių ir 2 priedo pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3407](../../pakeitimai/2020/XIII-3407.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24568
+Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 7 straipsnio pakeitimo įstatymas
