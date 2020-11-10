@@ -98,7 +98,11 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1262](../../pakeitimai/2018/XIII-1262.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10488
 
-3) į Sveikatos apsaugos ministerijos nustatytą sąrašą įrašytomis ligomis sergantys asmenys, kuriems gydyti nuolat reikalinga hemodializė, ir juos lydintys asmenys (vienam asmeniui – vienas lydintysis);
+3) asmenys, kuriems gydyti nuolat reikalinga hemodializė, ir juos lydintys asmenys (vienam asmeniui – vienas lydintysis);
+3 punkto redakcija nuo 2021-01-01:
+3) asmenys, kuriems gydyti nuolat reikalinga hemodializė, ir juos lydintys asmenys (vienam asmeniui – vienas lydintysis), taip pat onkologinėmis ligomis sergantys asmenys;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3418](../../pakeitimai/2020/XIII-3418.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24574
 
 4) 80 metų ir vyresni asmenys;
 
@@ -164,6 +168,17 @@ Straipsnio pakeitimai:
 [Nr. XII-848](../../pakeitimai/2014/XII-848.md), 2014-04-24, paskelbta TAR 2014-05-02, i. k. 2014-04864
 Straipsnio pakeitimai:
 [Nr. XII-1505](../../pakeitimai/2014/XII-1505.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21264
+
+51 straipsnis. Važiavimo keleiviniu transportu lengvatų teikimas
+
+1. Teisę naudotis važiavimo keleiviniu transportu lengvata turi asmenys, pateikę keleivinį transportą kontroliuojantiems pareigūnams ir vežėjui šio įstatymo 4 straipsnio 1 dalyje ir 5 straipsnyje nurodytą statusą ar aplinkybes patvirtinančius dokumentus (pažymėjimus) (toliau – statusą patvirtinantys dokumentai), išskyrus atvejus, kai nėra abejonių, kad vaikas, kuris ketina važiuoti ar važiuoja keleiviniu transportu, yra jaunesnis kaip 7 metų.
+
+2. Statusą patvirtinančių dokumentų pavyzdžių pateikimo keleivinį transportą kontroliuojantiems pareigūnams ir vežėjams tvarką nustato Vyriausybė.
+
+3. Asmenims Lietuvos Respublikoje naudojantis važiavimo keleiviniu transportu lengvata galioja kitų Europos Sąjungos valstybių narių, Europos ekonominės erdvės valstybių, taip pat kitų užsienio valstybių išduoti statusą patvirtinantys dokumentai.
+
+Papildyta straipsniu:
+[Nr. XIII-3418](../../pakeitimai/2020/XIII-3418.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24574
 
 6 straipsnis. Važiavimo išlaidų kompensavimas mokiniams ir vaikų globos įstaigų gyventojams bei kitais atvejais
 
@@ -382,3 +397,8 @@ Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 5, 7 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1935](../../pakeitimai/2019/XIII-1935.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00865
 Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 5 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3418](../../pakeitimai/2020/XIII-3418.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24574
+Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 5 straipsnio pakeitimo ir Įstatymo papildymo 5-1 straipsniu įstatymas
