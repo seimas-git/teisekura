@@ -361,7 +361,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1932](../../pakeitimai/2019/XIII-1932.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00863
 
-81. Transporto priemones tikrinantys pareigūnai (toliau – tikrinantys pareigūnai) – uniformuoti valstybės institucijų (policijos, muitinės, Lietuvos transporto saugos administracijos, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos, aplinkos apsaugos valstybinės kontrolės) įgalioti pareigūnai, kuriems Lietuvos Respublikos įstatymų nustatyta tvarka suteikta teisė stabdyti transporto priemones ir atlikti būtiną patikrinimą.
+81. Transporto priemones tikrinantys pareigūnai (toliau – tikrinantys pareigūnai) – uniformuoti valstybės institucijų (policijos, Karo policijos, muitinės, Lietuvos transporto saugos administracijos, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos, aplinkos apsaugos valstybinės kontrolės) įgalioti pareigūnai, kuriems Lietuvos Respublikos įstatymų nustatyta tvarka suteikta teisė stabdyti transporto priemones ir atlikti būtiną patikrinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3441](../../pakeitimai/2020/XIII-3122.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24618
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1932](../../pakeitimai/2019/XIII-1932.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00863
 
@@ -508,16 +510,21 @@ SAUGAUS EISMO UŽTIKRINIMO VALDYMAS
 
 7 straipsnis. Valstybinė eismo saugumo užtikrinimo politika
 
-Valstybinę eismo saugumo užtikrinimo politiką formuoja, Valstybinę eismo saugumo programą ir šios programos įgyvendinimo priemonių planą tvirtina Vyriausybė.
+Valstybinę eismo saugumo užtikrinimo politiką formuoja ir valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemones nacionalinėse plėtros programose tvirtina Vyriausybė.
 
 Straipsnio pakeitimai:
 [Nr. XI-893](../../pakeitimai/2010/XI-893.md), 2010-06-10, Žin., 2010, Nr. 75-3791 (2010-06-29)
+Straipsnio pakeitimai:
+[Nr. XIII-3122](../../pakeitimai/2020/XIII-3122.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15365
 
-8 straipsnis. Valstybinės eismo saugumo programos vykdymo finansavimas
+8 straipsnis. Valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemonių finansavimas
 
-1. Valstybinė eismo saugumo programa finansuojama valstybės ir savivaldybių biudžetų lėšomis.
+1. Valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemonės, suplanuotos nacionalinėse plėtros programose, finansuojamos valstybės ir savivaldybių biudžetų lėšomis.
 
-2. Valstybinei eismo saugumo programai finansuoti gali būti naudojamos ir kitos teisėtai gautos lėšos.
+2. Valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemonėms, suplanuotoms nacionalinėse plėtros programose, finansuoti gali būti naudojamos ir kitos teisėtai gautos lėšos.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3122](../../pakeitimai/2020/XIII-3122.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15365
 
 9 straipsnis. Valstybinė eismo saugumo komisija
 
@@ -535,7 +542,9 @@ Straipsnio punkto pakeitimai:
 
 2) teikia valstybės ir savivaldybių institucijoms ir įstaigoms išvadas dėl teisės aktų atitikties eismo saugumo reikalavimams;
 
-3) rengia Valstybinės eismo saugumo programos projektą ir jį teikia Vyriausybei;
+3) dalyvauja rengiant nacionalines plėtros programas, kuriose planuojamos valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemonės;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3122](../../pakeitimai/2020/XIII-3122.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15365
 
 4) svarsto eismo saugumo užtikrinimo klausimus ir priima dėl jų sprendimus.
 
@@ -553,6 +562,10 @@ Straipsnio pakeitimai:
 1) tvirtina techninius motorinių transporto priemonių ir jų priekabų reikalavimus, nustato motorinių transporto priemonių ir jų priekabų trūkumų, aptinkamų privalomosios techninės apžiūros ir techninio patikrinimo metu, sąrašą ir jų klasifikaciją, tvirtina motorinių transporto priemonių ir jų priekabų gamybos ir perdirbimo reikalavimus, normatyvinius statybos techninius dokumentus, nustatančius kelių rekonstrukcijos, kelių projektavimo, kelių saugumo audito, poveikio kelio saugumui vertinimo, kelių saugumo patikrinimo, kelių tinklo saugumo lygio ir didelio avaringumo ruožų nustatymo reikalavimus ir tvarką;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-692](../../pakeitimai/2017/XIII-107.md), 2017-10-19, paskelbta TAR 2017-10-27, i. k. 2017-16995
+
+11) rengia valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemones, organizuoja, koordinuoja ir kontroliuoja jų įgyvendinimą;
+Papildyta straipsnio punktu:
+[Nr. XIII-3122](../../pakeitimai/2020/XIII-3122.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15365
 
 2) suderinusi su Vidaus reikalų ministerija, nustato tvarką ir atvejus, kada taisomuose kelių (gatvių) ruožuose keliuose dirbantys asmenys gali reguliuoti eismą;
 
@@ -712,7 +725,9 @@ Straipsnio punkto pakeitimai:
 
 8. Užtikrindamas eismo saugumą, savivaldybės administracijos direktorius:
 
-1) vadovaudamasis Valstybine eismo saugumo programa, tvirtina savivaldybės eismo saugumo programą;
+1) vadovaudamasis nacionalinėse plėtros programose suplanuotomis valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemonėmis, tvirtina savivaldybės eismo saugumo užtikrinimo priemones ir projektus;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3122](../../pakeitimai/2020/XIII-3122.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15365
 
 2) iš savivaldybės administravimo subjektų ir valstybinio administravimo subjektų savivaldybėje, nevyriausybinių organizacijų atstovų sudaro savivaldybės eismo saugumo komisiją, tvirtina jos nuostatus. Savivaldybės pagrįstu prašymu valstybinio administravimo subjektai turi deleguoti atstovus į savivaldybės saugaus eismo komisiją;
 
@@ -757,6 +772,15 @@ Papildyta straipsnio punktu:
 12) gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-692](../../pakeitimai/2017/XIII-107.md), 2017-10-19, paskelbta TAR 2017-10-27, i. k. 2017-16995
+
+91. Užtikrindama eismo saugumą, Karo policija:
+
+1) reguliuoja eismą, užtikrindama karinio transporto judėjimą;
+
+2) įstatymų nustatytais atvejais tiria KET pažeidimus, atlieka ikiteisminį tyrimą eismo įvykių bylose, įstatymų nustatytais atvejais surašo administracinių nusižengimų protokolus, nagrinėja administracinių nusižengimų bylas ir priima nutarimus šiose bylose, taiko kitas įstatymų numatytas priemones.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-3441](../../pakeitimai/2020/XIII-3122.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24618
 
 10. Užtikrindama eismo saugumą, Lietuvos transporto saugos administracija:
 Straipsnio dalies pakeitimai:
@@ -1920,3 +1944,13 @@ Dėl Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo 24 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3089](../../pakeitimai/2020/XIII-3089.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13966
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 1, 6, 9, 10, 11 ir 12 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3122](../../pakeitimai/2020/XIII-3122.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15365
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 7, 8, 9 ir 10 straipsnių pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3441](../../pakeitimai/2020/XIII-3122.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24618
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2 ir 10 straipsnių pakeitimo įstatymas
