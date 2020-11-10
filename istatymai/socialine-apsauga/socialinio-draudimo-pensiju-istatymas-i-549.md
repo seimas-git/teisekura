@@ -194,10 +194,11 @@ Papildyta straipsnio dalimi:
 
 10. Per visus kalendorinius metus įgytas stažas sudedamas. Jis išreiškiamas metais ir skaičiuojamas keturių skaitmenų po kablelio tikslumu.
 
-11. Stažas, įgytas Jungtinėje Didžiosios Britanijos ir Šiaurės Airijos Karalystėje iki Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dienos, apskaičiuojamas Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentuose nustatyta tvarka.
-TAR pastaba. 10 straipsnio papildymas 11 dalimi įsigalioja Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną.
+11. Stažas, įgytas Jungtinėje Didžiosios Britanijos ir Šiaurės Airijos Karalystėje iki pereinamojo laikotarpio, nustatyto 2020 m. sausio 24 d. Briuselyje ir Londone pasirašyto Susitarimo dėl Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos ir Europos atominės energijos bendrijos (toliau – Išstojimo susitarimas) 126 straipsnyje (toliau – pereinamasis laikotarpis), pabaigos ir Išstojimo susitarime nustatytais atvejais pasibaigus pereinamajam laikotarpiui, įskaitomas Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentuose nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2048](../../pakeitimai/2019/XIII-2048.md), 2019-04-11, paskelbta TAR 2019-04-18, i. k. 2019-06366
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3384](../../pakeitimai/2020/XIII-3384.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24530
 
 Straipsnio pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
@@ -2162,3 +2163,8 @@ Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 8 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3370](../../pakeitimai/2020/XIII-3370.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23937
 Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 38 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3384](../../pakeitimai/2020/XIII-3384.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24530
+Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 10 straipsnio pakeitimo įstatymas
