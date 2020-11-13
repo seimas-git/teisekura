@@ -122,6 +122,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. IX-2564](../../pakeitimai/2004/IX-2564.md), 2004-11-11, Žin., 2004, Nr. 171-6313 (2004-11-26), i. k. 1041010ISTA0IX-2564
 
+6. Teisė gauti valstybinę signataro našlaičių rentą išlieka šio straipsnio 1 ir 4 dalyse nustatytus reikalavimus atitinkantiems našlaičiams, kurie tais pačiais kalendoriniais metais baigė bendrojo ugdymo programą ir įstojo į švietimo įstaigą mokytis pagal formaliojo profesinio ugdymo programą ar studijuoti pagal nuolatinių studijų programą – laikotarpiu nuo rugsėjo 1 dienos iki dienos, kurią švietimo įstaigoje prasideda mokslo ar studijų metai pagal formaliojo profesinio ugdymo programą ar nuolatinių studijų programą, pagal kurią mokytis ar studijuoti įstojo našlaitis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3373](../../pakeitimai/2020/XIII-3373.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23940
+
 10 straipsnis. Valstybinės signataro rentos, valstybinės signataro našlių ir našlaičių rentos skyrimo ir mokėjimo tvarka
 
 1. Valstybinę signataro rentą, valstybinę signataro našlių ir našlaičių rentą skiria Vyriausybė.
@@ -491,3 +495,8 @@ Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Lais
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1352](../../pakeitimai/2018/XIII-1352.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11454
 Lietuvos Respublikos Lietuvos Nepriklausomybės Akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio Tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo Nr. IX-1789 6 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3373](../../pakeitimai/2020/XIII-3373.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23940
+Lietuvos Respublikos Lietuvos nepriklausomybės akto signatarų ir Lietuvos Laisvės Kovos Sąjūdžio Tarybos 1949 m. vasario 16 d. deklaraciją pasirašiusių asmenų statuso įstatymo Nr. IX-1789 9 straipsnio pakeitimo įstatymas
