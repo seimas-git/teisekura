@@ -283,7 +283,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2242](../../pakeitimai/2019/XIII-2242.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10367
 
-4) tolimojo, vietinio (miesto) reguliaraus susisiekimo autobusų, dviračių, autocisternų, kuriomis vežamas kuras į Kuršių neriją;
+4) tolimojo, vietinio (miesto) reguliaraus susisiekimo autobusų, dviračių, autocisternų, kuriomis vežamas kuras į Kuršių neriją, ir transporto priemonių, kuriomis gabenamas biokuras į Kuršių neriją;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3420](../../pakeitimai/2020/XIII-3420.md), 2020-11-10, paskelbta TAR 2020-11-18, i. k. 2020-24269
 
 5) juridinių asmenų, turinčių Kuršių nerijoje registruotą buveinę, transporto priemonių ir darbuotojų;
 
@@ -325,7 +327,7 @@ Papildyta straipsniu:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                   VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                     VALDAS ADAMKUS
 
 Lietuvos Respublikos
 kelių priežiūros ir
@@ -1031,3 +1033,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT187-N15/2020](../../pakeitimai/2020/KT187-N15_2020--keliu-prieziuros-ir-pletros-programos-finansavimo-istatymas-viii-2032.md), 2020-11-03, paskelbta TAR 2020-11-04, i. k. 2020-23045
 Dėl Lietuvos Respublikos įstatymų, kuriais reguliuojamas tam tikrų programų, fondų arba institucijų finansavimas, nuostatų atitikties Lietuvos Respublikos Konstitucijai
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3420](../../pakeitimai/2020/XIII-3420.md), 2020-11-10, paskelbta TAR 2020-11-18, i. k. 2020-24269
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo įstatymas
