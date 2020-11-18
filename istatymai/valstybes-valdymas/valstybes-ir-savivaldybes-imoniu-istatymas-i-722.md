@@ -447,7 +447,6 @@ Straipsnio dalies pakeitimai:
 [Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
 
 6. Kiti rezervai sudaromi įmonės įstatuose nustatyta tvarka iš įmonės paskirstytinojo pelno, naudojami įmonės įstatuose nustatytiems tikslams ir naikinami įmonės įstatuose nustatyta tvarka. Šie rezervai gali būti sudaromi tik po to, kai yra atliktas atskaitymas į privalomąjį rezervą. Skirstant finansinių metų pelną, kiti nepanaudoti rezervai, jeigu jų nenumatoma panaudoti, gali būti pervedami į paskirstytinąjį pelną (nuostolius).
-TAR pastaba. 12 straipsnio 6 dalies nuostatos taikomos paskirstant įmonių 2017 metų ir vėlesnių metų paskirstytinąjį pelną.
 Straipsnio dalies pakeitimai:
 [Nr. X-353](../../pakeitimai/2005/X-353.md), 2005-09-29, Žin., 2005, Nr. 122-4360 (2005-10-13); Žin., 2005, Nr. 127-0 (2005-10-27), i. k. 1051010ISTA000X-353
 [Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
@@ -573,7 +572,12 @@ Straipsnio pakeitimai:
 
 1) įmonė įgyvendina arba dalyvauja įgyvendinant Vyriausybės sprendimu pripažintą valstybei svarbų ekonominį projektą arba valstybės įmonė įgyvendina ar dalyvauja įgyvendinant Lietuvos Respublikos Seimo sprendimu pripažintą ypatingos valstybinės svarbos projektą;
 
-2) įmonės paskolos, išperkamosios nuomos įsipareigojimai ir kitos ilgalaikės mokėtinos sumos ir įsipareigojimai (išskyrus ateinančių laikotarpių pajamas, atidėtojo pelno mokesčio įsipareigojimus ir dotacijas), kurie nurodyti įmonės audituotame ataskaitinių metinių finansinių ataskaitų rinkinyje, sumokėjus pelno įmoką, viršytų įmonės nuosavo kapitalo dydį.
+2) įmonės paskolos, išperkamosios nuomos įsipareigojimai ir kitos ilgalaikės mokėtinos sumos ir įsipareigojimai (išskyrus ateinančių laikotarpių pajamas, atidėtojo pelno mokesčio įsipareigojimus ir dotacijas), kurie nurodyti įmonės audituotame ataskaitinių metinių finansinių ataskaitų rinkinyje, sumokėjus pelno įmoką, viršytų įmonės nuosavo kapitalo dydį;
+
+3) sumokėjusi pelno įmoką įmonė taptų nemoki.
+TAR pastaba. 9 dalies 3 punkto nuostatos taikomos priimant sprendimus dėl įmonės paskirstytinojo pelno (nuostolių) paskirstymo už 2020 ir vėlesnius metus.
+Papildyta straipsnio punktu:
+[Nr. XIII-3358](../../pakeitimai/2020/XIII-3358.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24246
 
 10. Neteko galios nuo 2019-01-01.
 Straipsnio dalies pakeitimai:
@@ -582,7 +586,6 @@ Straipsnio dalies pakeitimai:
 11. Įmonės pelno dalis, likusi pagal šio straipsnio 9 dalies 1 punktą sumažinus įmonės pelno įmoką, turi būti skiriama Lietuvos Respublikos Seimo sprendimu pripažintiems ypatingos valstybinės svarbos arba Vyriausybės sprendimu pripažintiems valstybei svarbiems ekonominiams projektams, kuriuos ši įmonė įgyvendina arba dalyvauja juos įgyvendinant.
 
 12. Įmonė pelno įmoką į valstybės ar savivaldybės biudžetą turi pervesti ne vėliau kaip per vieną mėnesį nuo sprendimo paskirstyti pelną priėmimo dienos.
-TAR pastaba. 15 straipsnio nuostatos taikomos paskirstant įmonių 2017 metų ir vėlesnių metų paskirstytinąjį pelną.
 
 Straipsnio pakeitimai:
 [Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
@@ -950,7 +953,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -1108,3 +1111,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 19
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1861](../../pakeitimai/2018/XIII-1076.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21886
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 4 ir 22 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3358](../../pakeitimai/2020/XIII-3358.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24246
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 15 straipsnio pakeitimo įstatymas
