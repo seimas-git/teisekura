@@ -306,6 +306,19 @@ Europos Sąjungos valstybės narės teismo priimtas sprendimas konfiskuoti – d
 Kodeksas papildytas straipsniu:
 [Nr. XI-2200](../pakeitimai/2012/XI-2200.md), 2012-06-30, Žin., 2012, Nr. 82-4278 (2012-07-13)
 
+174 straipsnis. Europos prokuratūra
+
+1. Europos prokuratūra yra Europos Sąjungos baudžiamojo persekiojimo įstaiga, atliekanti, organizuojanti ir kontroliuojanti nusikalstamų veikų tyrimą ir vykdanti asmenų baudžiamąjį persekiojimą pagal Reglamente (ES) 2017/1939 nustatytą kompetenciją.
+
+2. Europos prokuratūra pagal savo kompetenciją nusikalstamų veikų tyrimo ir baudžiamojo persekiojimo srityje dalyvauja baudžiamajame procese per Europos prokuratūros vardu Lietuvos Respublikos teritorijoje veikiančius Europos deleguotąjį prokurorą ir Europos prokurorą.
+
+3. Europos prokuratūros nuolatinė kolegija, vadovaudamasi Reglamente (ES) 2017/1939 nustatytomis taisyklėmis, priima šiame reglamente nurodytus sprendimus dėl Europos deleguotojo prokuroro atliekamų tyrimų ir baudžiamojo persekiojimo, duoda privalomus nurodymus Europos deleguotajam prokurorui arba perduoda savo sprendimo priėmimo įgaliojimus ikiteisminį tyrimą ir baudžiamąjį persekiojimą prižiūrinčiam Europos prokurorui.
+
+4. Europos deleguotasis prokuroras ir Europos prokuroras ikiteisminio tyrimo ir baudžiamojo persekiojimo teismuose metu prokuroro funkcijas atlieka ir sprendimus priima vadovaudamiesi Reglamente (ES) 2017/1939 ir šiame Kodekse nustatytomis baudžiamojo proceso taisyklėmis.
+
+Papildyta straipsniu:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+
 18 straipsnis. Ikiteisminio tyrimo pareigūnas
 
 1. Ikiteisminio tyrimo pareigūnas yra ikiteisminio tyrimo įstaigoje dirbantis asmuo, kuris šios įstaigos ar jos padalinio vadovo ar jų įgaliotų asmenų pavedimu atlieka šio Kodekso numatytus ikiteisminio tyrimo veiksmus: siekia nustatyti nusikalstamą veiką padariusį asmenį ir tokios veikos aplinkybes.
@@ -448,7 +461,10 @@ Straipsnio naikinimas:
 
 35 straipsnis. Prokuroras
 
-Prokuroras yra Lietuvos Respublikos generalinis prokuroras ir jam pavaldūs prokurorai, dalyvaujantys baudžiamajame procese pagal savo kompetenciją.
+Prokuroras yra Lietuvos Respublikos generalinis prokuroras ir jam pavaldūs prokurorai, taip pat Europos prokuratūros vardu Lietuvos Respublikoje veikiantys Europos deleguotasis prokuroras ir Europos prokuroras, dalyvaujantys baudžiamajame procese pagal savo kompetenciją.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 36 straipsnis. Protokolas
 
@@ -992,6 +1008,13 @@ Papildyta straipsnio dalimi:
 
 Straipsnio pakeitimai:
 [Nr. XII-346](../pakeitimai/2013/XII-346.md), 2013-05-30, Žin., 2013, Nr. 62-3058 (2013-06-12)
+
+671 straipsnis. Susižinojimo su užsienio valstybių įstaigomis ir tarptautinėmis organizacijomis tvarka tiriant bylas, kai kompetentinga institucija paskirta Europos prokuratūra
+
+Tiriant bylas, kai kompetentinga institucija paskirta Europos prokuratūra, susižinojimas su užsienio valstybių įstaigomis ir tarptautinėmis organizacijomis vyksta Reglamento (ES) 2017/1939, šio Kodekso ir įstatymų nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 68 straipsnis. Prašymas pradėti arba perimti baudžiamąjį persekiojimą
 
@@ -2725,11 +2748,14 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-357](../pakeitimai/2017/XIII-357.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08713
 
 6. Atsisakius pradėti ikiteisminį tyrimą šio straipsnio 1 dalyje nustatytais atvejais ir esant duomenų apie administracinį nusižengimą ar kituose teisės aktuose numatytą nusižengimą, prokuroras, ikiteisminio tyrimo pareigūnas nutarimu atsisakyti pradėti ikiteisminį tyrimą perduoda šį skundą, pareiškimą ar pranešimą ir patikslinimą išspręsti Lietuvos Respublikos administracinių nusižengimų kodekse ar kituose teisės aktuose nustatyta tvarka.
-TAR pastaba. 168 straipsnio 5 dalies nuostatos taikomos ir tais atvejais, kai yra duomenų apie administracinį teisės pažeidimą, numatytą Lietuvos Respublikos administracinių teisės pažeidimų kodekse, patvirtintame 1984 m. įstatymu Nr. X-4449.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2710](../pakeitimai/2016/XII-2556.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26495
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-357](../pakeitimai/2017/XIII-357.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08713
+
+7. Europos prokuratūros nuolatinė kolegija, vadovaudamasi Reglamente (ES) 2017/1939 nustatytomis taisyklėmis, gali nurodyti Europos deleguotajam prokurorui pradėti ikiteisminį tyrimą, jei Europos deleguotasis prokuroras yra priėmęs sprendimą atsisakyti pradėti ikiteisminį tyrimą arba patvirtinęs ikiteisminio tyrimo pareigūno priimtą nutarimą atsisakyti pradėti ikiteisminį tyrimą ar atmetęs asmens, pateikusio pareiškimą ar pranešimą dėl ikiteisminio tyrimo pradėjimo, skundą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 Straipsnio pakeitimai:
 [Nr. IX-1637](../pakeitimai/2003/IX-1637.md), 2003-06-19, Žin., 2003, Nr. 68-3070 (2003-07-09)
@@ -2764,9 +2790,17 @@ Straipsnio pakeitimai:
 
 5) dėl tyrimo užbaigimo ir kaltinamojo akto surašymo.
 
-5. Aukštesnysis prokuroras nustato prokurorų padarytus proceso įstatymų pažeidimus, panaikina neteisėtus ar nepagrįstus jų nutarimus ir duoda prokurorams privalomus nurodymus, išskyrus nurodymą, kokį proceso sprendimą priimti.
+5. Europos deleguotasis prokuroras ar Europos prokuroras, priimdamas šio straipsnio 4 dalies 1, 3, 4 ir 5 punktuose nurodytus sprendimus, vadovaujasi Reglamente (ES) 2017/1939 ir šiame Kodekse nustatytomis taisyklėmis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
-6. Tik prokuroras gali kreiptis į ikiteisminio tyrimo teisėją dėl šio teisėjo kompetencijai priskirtų veiksmų atlikimo. Šio Kodekso 214 ir 217 straipsniuose numatytais atvejais prokuroro nutarimus dėl ikiteisminio tyrimo nutraukimo ir dėl nutraukto ikiteisminio tyrimo atnaujinimo turi patvirtinti ikiteisminio tyrimo teisėjas.
+6. Aukštesnysis prokuroras nustato prokurorų padarytus proceso įstatymų pažeidimus, panaikina neteisėtus ar nepagrįstus jų nutarimus ir duoda prokurorams privalomus nurodymus, išskyrus nurodymą, kokį proceso sprendimą priimti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+
+7. Tik prokuroras gali kreiptis į ikiteisminio tyrimo teisėją dėl šio teisėjo kompetencijai priskirtų veiksmų atlikimo. Šio Kodekso 214 ir 217 straipsniuose numatytais atvejais prokuroro nutarimus dėl ikiteisminio tyrimo nutraukimo ir dėl nutraukto ikiteisminio tyrimo atnaujinimo turi patvirtinti ikiteisminio tyrimo teisėjas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 Straipsnio pakeitimai:
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
@@ -3467,6 +3501,10 @@ Straipsnio dalies pakeitimai:
 
 7. Asmeniui, pagal kurio skundą, pareiškimą ar pranešimą pradėtas ikiteisminis tyrimas, pranešama apie sprendimą nutraukti bylą.
 
+8. Europos deleguotasis prokuroras ar Europos prokuroras, nutraukdamas ikiteisminį tyrimą, vadovaujasi Reglamente (ES) 2017/1939 nustatytomis taisyklėmis ir šio Kodekso 212, 213, 214 straipsniuose nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 [Nr. XI-1478](../pakeitimai/2011/XI-1478.md), 2011-06-21, Žin., 2011, Nr. 81-3965 (2011-07-05)
@@ -3521,6 +3559,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1845](../pakeitimai/2018/XIII-1438.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21875
 
+9. Europos deleguotasis prokuroras ar Europos prokuroras, atnaujindamas ikiteisminį tyrimą, vadovaujasi Reglamente (ES) 2017/1939 nustatytomis taisyklėmis ir šio straipsnio nuostatomis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -3545,9 +3587,15 @@ Ikiteisminio tyrimo pabaiga kaltinamojo akto surašymu
 
 7. Atlikus šiame straipsnyje numatytus veiksmus, prokuroras surašo kaltinamąjį aktą.
 
-8. Jeigu įtariamasis yra ne Lietuvos Respublikos teritorijoje, prokuroras siunčia pranešimą apie ikiteisminio tyrimo dėl nusikaltimo, už kurį numatyta atsakomybė Lietuvos Respublikos tarptautinių sutarčių ir Baudžiamojo kodekso 7 straipsnio pagrindais, arba dėl nusikaltimo, kuriuo padaryta didelės žalos, pabaigą Lietuvos Respublikos tarptautinėse sutartyse numatytoms centrinėms susižinojimo įstaigoms užsienio valstybėje.
+8. Europos deleguotasis prokuroras ar Europos prokuroras, surašydamas kaltinamąjį aktą, vadovaujasi Reglamente (ES) 2017/1939 nustatytomis taisyklėmis ir šio Kodekso 219 straipsnio nuostatomis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+
+9. Jeigu įtariamasis yra ne Lietuvos Respublikos teritorijoje, prokuroras siunčia pranešimą apie ikiteisminio tyrimo dėl nusikaltimo, už kurį numatyta atsakomybė Lietuvos Respublikos tarptautinių sutarčių ir Baudžiamojo kodekso 7 straipsnio pagrindais, arba dėl nusikaltimo, kuriuo padaryta didelės žalos, pabaigą Lietuvos Respublikos tarptautinėse sutartyse numatytoms centrinėms susižinojimo įstaigoms užsienio valstybėje.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-696](../pakeitimai/2017/XIII-696.md), 2017-10-19, paskelbta TAR 2017-10-25, i. k. 2017-16806
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
@@ -3762,7 +3810,9 @@ Straipsnio pakeitimai:
 
 3) įstatymų numatytais atvejais kreipiamasi į Konstitucinį Teismą, – kol bus gautas Konstitucinio Teismo nutarimas;
 
-4) įstatymų numatytais atvejais kreipiamasi į kompetentingą Europos Sąjungos teisminę instituciją dėl Europos Sąjungos teisės aktų aiškinimo ar galiojimo, – kol bus gautas šios institucijos preliminarus nutarimas.
+4) įstatymų numatytais atvejais kreipiamasi į kompetentingą Europos Sąjungos teisminę instituciją dėl Europos Sąjungos teisės aktų aiškinimo ar galiojimo, – kol bus gautas šios institucijos prejudicinis sprendimas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 Straipsnio pakeitimai:
 [Nr. IX-1490](../pakeitimai/2003/IX-1490--teismu-istatymas-i-480.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
@@ -6085,10 +6135,11 @@ Straipsnio pakeitimai:
 
 2. Jeigu proceso dalyvis, kurio dalyvavimą žodiniame teismo posėdyje teismas pripažįsta būtinu, dėl ligos ar dėl kitos svarbios priežasties neatvyko į teismo posėdį, kasacinės bylos nagrinėjimas atidedamas.
 
-3. Kasacinės bylos nagrinėjimas taip pat atidedamas, jei prireikia kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar įstatymas arba kitas teisės aktas neprieštarauja Lietuvos Respublikos Konstitucijai, arba jei prireikia kreiptis į kompetentingą Europos Sąjungos teisminę instituciją preliminaraus nutarimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu, arba jei prireikia prašyti Europos žmogaus teisių teismo konsultacinės išvados dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
+3. Kasacinės bylos nagrinėjimas taip pat atidedamas, jei prireikia kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar įstatymas arba kitas teisės aktas neprieštarauja Lietuvos Respublikos Konstitucijai, arba jei prireikia kreiptis į kompetentingą Europos Sąjungos teisminę instituciją prejudicinio sprendimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu, arba jei prireikia prašyti Europos žmogaus teisių teismo konsultacinės išvados dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1773](../pakeitimai/2015/XII-1773.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09616
 [Nr. XIII-1436](../pakeitimai/2018/XIII-1436.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11746
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 Straipsnio pakeitimai:
 [Nr. IX-1490](../pakeitimai/2003/IX-1490--teismu-istatymas-i-480.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
@@ -6454,6 +6505,10 @@ TEISMO Baudžiamojo įsakymo PRIĖMIMO procesas
 
 4. Prokuroras, priėmęs sprendimą užbaigti procesą teismo baudžiamuoju įsakymu, privalo apie tai pranešti nukentėjusiajam. Nukentėjusysis per septynias dienas nuo tokio pranešimo gavimo gali prokuroro sprendimą apskųsti ikiteisminio tyrimo teisėjui. Skundas nagrinėjamas šio Kodekso 64 straipsnyje nustatyta tvarka.
 
+5. Europos deleguotasis prokuroras ar Europos prokuroras, surašydamas pareiškimą dėl proceso užbaigimo teismo baudžiamuoju įsakymu, vadovaujasi Reglamente (ES) 2017/1939 nustatytomis taisyklėmis, šio straipsnio ir šio Kodekso 419 straipsnio nuostatomis.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
@@ -6554,6 +6609,10 @@ Pagreitintas procesas
 1. Jeigu nusikalstamos veikos padarymo aplinkybės yra aiškios, o baudžiamoji byla dėl tos veikos padarymo turi būti nagrinėjama apylinkės teisme, prokuroras ikiteisminio tyrimo pradžios dieną arba ne vėliau kaip per keturiolika dienų nuo ikiteisminio tyrimo pradžios dienos gali kreiptis į teismą, kuriam ta byla teisminga, su pareiškimu dėl bylos nagrinėjimo pagreitinto proceso tvarka.
 
 2. Prokuroras šio straipsnio 1 dalyje nurodytu atveju kaltinamojo akto nesurašo, tačiau su pareiškimu teismui pateikia ikiteisminio tyrimo metu surinktą medžiagą, jeigu buvo atliekami proceso veiksmai. Prokuroras kartu su ikiteisminio tyrimo įstaiga privalo pranešti kaltinamajam, jo gynėjui, nukentėjusiajam, civiliniam ieškovui, civiliniam atsakovui ir jų atstovams bei liudytojams apie teismo posėdžio, kuriame byla bus nagrinėjama pagreitinto proceso tvarka, laiką ir vietą. Ikiteisminio tyrimo metu apklaustiems nukentėjusiesiems, civiliniams ieškovams ir civiliniams atsakovams taip pat pranešama, kad jų neatvykimas be svarbių priežasčių laikomas sutikimu nagrinėti bylą jiems nedalyvaujant ir nekliudo nagrinėti bylą, išskyrus atvejus, kai teismas pripažįsta, kad jų dalyvavimas būtinas.
+
+3. Europos deleguotasis prokuroras ar Europos prokuroras, surašydamas pareiškimą dėl bylos nagrinėjimo pagreitinto proceso tvarka, vadovaujasi Reglamente (ES) 2017/1939 nustatytomis taisyklėmis, šio straipsnio ir šio Kodekso 427 straipsnyje nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
 
 Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
@@ -7129,6 +7188,10 @@ Papildyta punktu:
 Punkto numeracijos pakeitimas:
 [Nr. XIII-2335](../pakeitimai/2019/XIII-2225.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12386
 
+23. 2017 m. spalio 12 d. Europos Tarybos reglamentas (ES) 2017/1939, kuriuo įgyvendinamas tvirtesnis bendradarbiavimas Europos prokuratūros įsteigimo srityje.
+Papildyta punktu:
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+
 Kodeksas papildytas priedu:
 [Nr. IX-2170](../pakeitimai/2004/IX-2170.md), 2004-04-27, Žin., 2004, Nr. 72-2493 (2004-04-30)
 Priedo pakeitimai:
@@ -7672,3 +7735,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 8, 28, 38 ir 82 straipsnių pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3351](../pakeitimai/2020/XIII-3351.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24236
 Lietuvos Respublikos baudžiamojo proceso kodekso 212, 254 ir 327 straipsnių pakeitimo įstatymas
+
+52.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+Lietuvos Respublikos baudžiamojo proceso kodekso 35, 168, 170, 214, 217, 218, 234, 381, 418, 426 straipsnių ir priedo pakeitimo ir Kodekso papildymo 17-4, 67-1 straipsniais įstatymas
