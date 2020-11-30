@@ -88,10 +88,11 @@ Straipsnio pakeitimai:
 
 1. Valstybės biudžeto ir savivaldybių biudžetų pajamos ir asignavimai gali būti tik piniginės lėšos.
 
-2. Valstybės biudžeto ir savivaldybių biudžetų asignavimai naudojami valstybės ir savivaldybių funkcijoms atlikti. Lietuvos Respublikoje surenkami mokesčiai, privalomos įmokos ir rinkliavos gali būti perskirstomi tik per valstybės biudžetą ir savivaldybių biudžetus, Valstybinio socialinio draudimo fondą, Privalomojo sveikatos draudimo fondą, Rezervinį (stabilizavimo) fondą, Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondą, Garantinį fondą, Ilgalaikio darbo išmokų fondą.
+2. Valstybės biudžeto ir savivaldybių biudžetų asignavimai naudojami valstybės ir savivaldybių funkcijoms atlikti. Lietuvos Respublikoje surenkami mokesčiai, privalomos įmokos ir rinkliavos gali būti perskirstomi tik per valstybės biudžetą ir savivaldybių biudžetus, Valstybinio socialinio draudimo fondą, Privalomojo sveikatos draudimo fondą, Rezervinį (stabilizavimo) fondą, Garantinį fondą, Ilgalaikio darbo išmokų fondą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2024](../../pakeitimai/2015/XII-1884.md), 2015-11-17, paskelbta TAR 2015-11-24, i. k. 2015-18615
 [Nr. XIII-85](../../pakeitimai/2016/XIII-85.md), 2016-12-13, paskelbta TAR 2016-12-23, i. k. 2016-29273
+[Nr. XIII-3429](../../pakeitimai/2020/XIII-3429.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24626
 
 3. Seimas tvirtina trejų biudžetinių metų valstybės biudžeto ir savivaldybių biudžetų konsoliduotos visumos (neįskaitant savivaldybių biudžetams skirtų valstybės biudžeto asignavimų) planuojamus rodiklius – pajamas ir asignavimus.
 Straipsnio pakeitimai:
@@ -1228,3 +1229,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 4 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3109](../../pakeitimai/2020/XIII-3109.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15319
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2, 5, 8, 17, 18, 32 straipsnių pakeitimo ir Įstatymo papildymo 14-1 straipsniu įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3429](../../pakeitimai/2020/XIII-3429.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24626
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 3 straipsnio pakeitimo įstatymas
