@@ -143,7 +143,9 @@ UŽIMTUMO IR SOCIALINIŲ GARANTIJŲ FINANSAVIMAS
 
 12 straipsnis. Užimtumo ir socialinių garantijų finansavimas
 
-1. Šio Įstatymo 4 straipsnyje, 5 straipsnio 2 dalyje, 7, 8, 9, 11 straipsniuose nustatytos užimtumo ir socialinės garantijos finansuojamos Ignalinos AE eksploatavimo nutraukimo fondo, tarptautinės paramos ir kitų šaltinių lėšomis.
+1. Šio Įstatymo 4 straipsnyje, 5 straipsnio 2 dalyje, 8, 9, 11 straipsniuose nustatytos užimtumo ir socialinės garantijos finansuojamos tarptautinės paramos ir kitų šaltinių lėšomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3433](../../pakeitimai/2020/XIII-3433.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24609
 
 2. Šio Įstatymo 5 straipsnio 1 dalyje nustatytos užimtumo ir socialinės garantijos finansuojamos valstybės biudžeto ir kitų šaltinių lėšomis.
 Straipsnio dalies pakeitimai:
@@ -171,7 +173,7 @@ Vyriausybė ar jos įgaliota institucija nustato:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                 ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
 
 Pakeitimai:
 
@@ -209,3 +211,8 @@ Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuot
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1343](../../pakeitimai/2018/XIII-944.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11438
 Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuotojų papildomų užimtumo ir socialinių garantijų įstatymo Nr. IX-1541 4, 9, 11 ir 12 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3433](../../pakeitimai/2020/XIII-3433.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24609
+Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuotojų papildomų užimtumo ir socialinių garantijų įstatymo Nr. IX-1541 12 straipsnio pakeitimo įstatymas
