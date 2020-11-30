@@ -681,7 +681,9 @@ Straipsnio punkto pakeitimai:
 
 13) kaupia ir tvarko naftos produktų ir naftos valstybės atsargas;
 
-14) administruoja Valstybės įmonės Ignalinos atominės elektrinės eksploatavimo nutraukimo fondą;
+14) Neteko galios nuo 2020-12-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-3431](../../pakeitimai/2020/XIII-3431.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24606
 
 15) administruoja ir (ar) įgyvendina priemones, įskaitant finansinės paskatos priemones, kuriomis didinamas energijos vartojimo efektyvumas ir saugumas, vystoma atsinaujinančių energijos išteklių energetikos plėtra;
 Papildyta straipsnio punktu:
@@ -1927,3 +1929,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 6, 8, 13-1, 21, 22, 23,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3337](../../pakeitimai/2020/XIII-3337.md), 2020-10-20, paskelbta TAR 2020-10-26, i. k. 2020-22205
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 15 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3431](../../pakeitimai/2020/XIII-3431.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24606
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 13-1 straipsnio pakeitimo įstatymas
