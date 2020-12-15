@@ -37,11 +37,15 @@ Vilnius
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2604](../../pakeitimai/2019/XIII-2604.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20563
 
-4. Valstybinių pensijų bazės dydis negali būti didesnis už galiojančios socialinio draudimo bazinės pensijos dydį.
+4. Neteko galios nuo 2021-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-82](../../pakeitimai/2020/XIV-82.md), 2020-12-15, paskelbta TAR 2020-12-23, i. k. 2020-28363
 
 5. Laikoma, kad šio straipsnio 3 dalyje nurodyti socialinės apsaugos išmokų atskaitos rodikliai sudaro daugiau procentų už nurodytą atitinkamą praėjusių metų MVPD procentinį dydį, kai jų dydis viršija MVPD suapvalintu procentiniu sveikuoju skaičiumi, skaičiuojant pagal matematines skaičių apvalinimo taisykles: jeigu po paskutinio skaitmens, iki kurio apvalinama, yra skaitmuo 5 arba didesnis negu 5, prie paskutinio skaitmens, iki kurio apvalinama, yra pridedamas 1; jeigu skaitmuo po paskutinio skaitmens, iki kurio apvalinama, yra mažesnis negu 5, paskutinis skaitmuo, iki kurio apvalinama, lieka nepakitęs.
 
-6. Bazinės socialinės išmokos dydį, šalpos pensijų bazės dydį, tikslinių kompensacijų bazės dydį, valstybės remiamų pajamų dydį, valstybinių pensijų bazės dydį tvirtina Lietuvos Respublikos Vyriausybė.
+6. Bazinės socialinės išmokos dydį, šalpos pensijų bazės dydį, tikslinių kompensacijų bazės dydį, valstybės remiamų pajamų dydį tvirtina Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-82](../../pakeitimai/2020/XIV-82.md), 2020-12-15, paskelbta TAR 2020-12-23, i. k. 2020-28363
 
 3 straipsnis. MVPD apskaičiavimo tvarka
 
@@ -64,7 +68,6 @@ Straipsnio dalies pakeitimai:
 3) n – minimalaus maisto produktų rinkinio struktūros produktų skaičius.
 
 3. Ateinančių kalendorinių metų MVPD eurais vienam asmeniui per mėnesį apskaičiuojamas pagal formulę:
-
 , kur:
 1) MVPDM – minimalių maisto poreikių dydis, apskaičiuotas pagal šio straipsnio 2 dalyje nurodytą formulę;
 2) EC – maisto ir nealkoholinių gėrimų lyginamasis svoris (Engel koeficientas), palyginti su faktine Lietuvos Respublikos gyventojų piniginių vartojimo išlaidų struktūra, apskaičiuotas remiantis paskutiniais skelbiamais NŪBT duomenimis ir atitinkantis procentinę maisto ir nealkoholinių gėrimų vartojimo išlaidų dalį, palyginti su bendromis piniginėmis namų ūkio vartojimo išlaidomis. Siekiant išvengti šio koeficiento svyravimo dėl statistinių, o ne faktinių Lietuvos Respublikos gyventojų piniginių vartojimo išlaidų struktūros pokyčių, EC skaičiuojamas tų gyventojų, kurių išlaidos maistui ir nealkoholiniams gėrimams, NŪBT duomenimis, yra:
@@ -88,7 +91,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                          VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -110,4 +113,9 @@ Lietuvos Respublikos socialinės apsaugos išmokų atskaitos rodiklių ir bazini
 4.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2604](../../pakeitimai/2019/XIII-2604.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20563
+Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo Nr. X-1710 2 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-82](../../pakeitimai/2020/XIV-82.md), 2020-12-15, paskelbta TAR 2020-12-23, i. k. 2020-28363
 Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo Nr. X-1710 2 straipsnio pakeitimo įstatymas
