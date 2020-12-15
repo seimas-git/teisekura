@@ -29,7 +29,9 @@ Straipsnio pakeitimai:
 
 1. Viešoji įstaiga − tai pagal šį ir kitus įstatymus įsteigtas pelno nesiekiantis ribotos civilinės atsakomybės viešasis juridinis asmuo, kurio tikslas − tenkinti viešuosius interesus vykdant švietimo, mokymo ir mokslinę, kultūrinę, sveikatos priežiūros, aplinkos apsaugos, sporto plėtojimo, socialinės ar teisinės pagalbos teikimo, taip pat kitokią visuomenei naudingą veiklą.
 
-2. Viešoji įstaiga turi turėti bent vieną sąskaitą banke.
+2. Viešoji įstaiga turi turėti bent vieną sąskaitą kredito ar elektroninių pinigų įstaigoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-78](../../pakeitimai/2020/XIV-78.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28124
 
 3. Viešosios įstaigos buveinė turi būti Lietuvos Respublikoje.
 
@@ -785,3 +787,8 @@ Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 1, 3, 9, 10, 11, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-852](../../pakeitimai/2018/XIII-852.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20335
 Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 8-1 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-78](../../pakeitimai/2020/XIV-78.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28124
+Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 2 straipsnio pakeitimo įstatymas
