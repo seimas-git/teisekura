@@ -225,7 +225,9 @@ Papildyta straipsnio dalimi:
 
 4. Bendrovės steigimo sutartį pasirašo visi steigėjai arba jų įgalioti asmenys.
 
-5. Bendrovės steigimo sutartis, sudaryta šiame straipsnyje nustatyta tvarka, suteikia teisę atidaryti steigiamos bendrovės kaupiamąją sąskaitą banke.
+5. Bendrovės steigimo sutartis, sudaryta šiame straipsnyje nustatyta tvarka, suteikia teisę atidaryti steigiamos bendrovės kaupiamąją sąskaitą kredito ar elektroninių pinigų įstaigoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-77](../../pakeitimai/2020/XIV-77.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28123
 
 6. Bendrovės steigimo sutartis pateikiama juridinių asmenų registro tvarkytojui kartu su kitais įstatymų nustatytais bendrovei įregistruoti reikalingais dokumentais. Steigimo sutartį pakeitus iki bendrovės įregistravimo, juridinių asmenų registro tvarkytojui kartu su steigimo sutartimi pateikiami ir pakeitimai.
 
@@ -3663,3 +3665,8 @@ Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 20, 24, 34 ir 7
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3183](../../pakeitimai/2020/XIII-3183.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15506
 Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 31 ir 33 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-77](../../pakeitimai/2020/XIV-77.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28123
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 7 straipsnio pakeitimo įstatymas
