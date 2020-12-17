@@ -1,140 +1,109 @@
 Įstatymas paskelbtas: Žin. 1995, Nr. 31-701, i. k. 0951010ISTA000I-830
 
-Nauja redakcija nuo 2003-06-13:
-[Nr. IX-1584](../../pakeitimai/2003/IX-1584.md), 2003-05-27, Žin. 2003, Nr. 57-2532 (2003-06-13), i. k. 1031010ISTA0IX-1584
+TAR pastaba. Lietuvos Respublikos įstatymuose ir kituose teisės aktuose nuoroda į Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatymą reiškia nuorodą į Lietuvos Respublikos tiesioginio valdymo savivaldybės teritorijoje įstatymą, o vartojama sąvoka „laikinas tiesioginis valdymas“ atstoja sąvoką „tiesioginis valdymas“.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-92](../../pakeitimai/2020/XIV-92.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28941
+Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatymo Nr. I-830 pakeitimo įstatymas
 
-LIETUVOS RESPUBLIKOS LAIKINO TIESIOGINIO VALDYMO SAVIVALDYBĖS TERITORIJOJE ĮSTATYMAS
+Nauja redakcija nuo 2021-01-02:
+[Nr. XIV-92](../../pakeitimai/2020/XIV-92.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28941
+
+LIETUVOS RESPUBLIKOS
+TIESIOGINIO VALDYMO SAVIVALDYBĖS TERITORIJOJE
+ĮSTATYMAS
 
 1995 m. kovo 28 d. Nr. I-830
 Vilnius
 
-1 straipsnis. Įstatymo paskirtis
+1 straipsnis. Įstatymo paskirtis ir taikymas
 
-Šis Įstatymas nustato tiesioginio valdymo laikino įvedimo savivaldybės teritorijoje atvejus ir tvarką bei laikino tiesioginio valdymo tvarką.
+1. Šis įstatymas reglamentuoja tiesioginio valdymo savivaldybės teritorijoje įvedimo atvejus ir tvarką, tiesioginio valdymo savivaldybės teritorijoje įgyvendinimą.
 
-2 straipsnis. Tiesioginio valdymo laikinas įvedimas
+2. Kai tiesioginio valdymo savivaldybės teritorijoje ir nepaprastosios padėties įvedimo visoje Lietuvos Respublikos teritorijoje ar tos savivaldybės teritorijoje laikotarpiai visiškai ar iš dalies sutampa, šis įstatymas taikomas tiek, kiek jis neprieštarauja Lietuvos Respublikos nepaprastosios padėties įstatymui.
 
-1. Tiesioginis valdymas savivaldybės teritorijoje gali būti laikinai įvedamas Lietuvos Respublikos Seimo nutarimu, kai yra šio straipsnio 3 dalyje nustatyti (-as) pagrindai (-as).
+2 straipsnis. Tiesioginio valdymo savivaldybės teritorijoje įvedimo pagrindai ir trukmė
 
-2. Tiesioginis valdymas negali trukti ilgiau kaip 6 mėnesius, išskyrus:
+1. Tiesioginis valdymas reiškia, kad savivaldybės teritorijoje laikinai apribojamas Lietuvos Respublikos Konstitucijoje ir Lietuvos Respublikos vietos savivaldos įstatyme savivaldybėms laiduojamos savivaldos teisės įgyvendinimas.
 
-1) kai nuo Seimo nutarimo dėl laikino tiesioginio valdymo įvedimo priėmimo iki savivaldybės tarybos kadencijos pabaigos liko mažiau kaip vieni metai, tiesioginis valdymas įvedamas iki savivaldybės tarybos kadencijos pabaigos;
+2. Tiesioginis valdymas savivaldybės teritorijoje gali būti įvedamas Lietuvos Respublikos Seimo nutarimu, jeigu:
 
-2) kai tiesioginio valdymo laikotarpiu savivaldybės tarybos rinkimų rezultatai pripažinti negaliojančiais, tiesioginis valdymas pratęsiamas iki pakartotiniuose rinkimuose išrinkta savivaldybės taryba susirenka į pirmąjį posėdį, kuriame šios tarybos nariai prisiekia ir kuriame, jeigu savivaldybės tarybos narys – meras (toliau – meras) neišrinktas, išrenkamas mero pareigas laikinai einantis savivaldybės tarybos narys;
+1) savivaldybės tarybos veiksmai ar neveikimas kelia grėsmę valstybės konstitucinei santvarkai ar teritorijos vientisumui;
 
-3) kai tiesioginis valdymas, remiantis šio straipsnio 3 dalies 6 punktu, įvedamas tam laikui, per kurį savivaldybės taryba negali vykdyti savo įgaliojimų;
+2) savivaldybės taryba per Vietos savivaldos įstatyme nustatytą laiką nepaskiria mero pavaduotojo (pavaduotojų), savivaldybės administracijos direktoriaus, savivaldybės administracijos direktoriaus pavaduotojo (pavaduotojų);
 
-4) kai tiesioginis valdymas įvedamas šio straipsnio 3 dalies 7 punkte nustatytu pagrindu, – šiuo pagrindu tiesioginis valdymas įvedamas iki karo padėties atšaukimo.
-Papildyta straipsnio punktu:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+3) 6 mėnesius iš eilės nevyksta savivaldybės tarybos posėdžiai;
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1654](../../pakeitimai/2018/XIII-1654.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19163
+4) Lietuvos Respublikos vyriausioji rinkimų komisija pakartotinių rinkimų į savivaldybės tarybą rezultatus pripažino negaliojančiais;
 
-3. Tiesioginis valdymas savivaldybės teritorijoje gali būti laikinai įvedamas, jeigu:
+5) savivaldybės taryba negali vykdyti savo įgaliojimų dėl aplinkybių, susijusių su nepaprastosios padėties ar karo padėties įvedimu savivaldybės teritorijoje;
 
-1) savivaldybės taryba savo veiksmais kėsinasi į valstybės teritorijos vientisumą bei konstitucinę santvarką;
+6) savivaldybės administracijos direktorius neatlieka Lietuvos Respublikos karo padėties įstatyme nustatytų funkcijų ar jas atlieka neatsižvelgdamas į ginkluotųjų pajėgų poreikius ir savivaldybės taryba, gavusi Karo padėties įstatyme nustatytų subjektų siūlymą atleisti savivaldybės administracijos direktorių iš pareigų, jo neatleidžia.
 
-2) remdamasi teismų sprendimais, Vyriausybė konstatuoja, kad savivaldybės taryba šiurkščiai pažeidinėja Lietuvos Respublikos Konstituciją bei įstatymus;
+3. Tiesioginis valdymas savivaldybės teritorijoje negali trukti ilgiau kaip 6 mėnesius, išskyrus atvejus:
 
-3) savivaldybės taryba per Vietos savivaldos įstatyme nustatytą laiką nepaskiria mero pavaduotojo (pavaduotojų), savivaldybės administracijos direktoriaus, nesudaro savivaldybės tarybos Kontrolės komiteto ir (ar) nepaskiria šio komiteto pirmininko, nesudaro Vietos savivaldos įstatyme nustatytų savivaldybės tarybos komisijų ir (ar) nepaskiria šių komisijų pirmininkų;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2637](../../pakeitimai/2016/XII-2637.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24612
+1) kai nuo Seimo nutarimo dėl tiesioginio valdymo įvedimo priėmimo iki savivaldybės tarybos kadencijos pabaigos liko mažiau kaip vieni metai; šiuo atveju tiesioginis valdymas įvedamas iki savivaldybės tarybos kadencijos pabaigos;
 
-4) 2 ketvirčius iš eilės nevyksta savivaldybės tarybos posėdžiai;
+2) kai tiesioginio valdymo laikotarpiu savivaldybės tarybos rinkimų rezultatai pripažinti negaliojančiais; šiuo atveju tiesioginis valdymas pratęsiamas, iki pakartotiniuose rinkimuose išrinkta savivaldybės taryba susirenka į pirmąjį posėdį, kuriame šios tarybos nariai prisiekia;
 
-5) Vyriausioji rinkimų komisija pakartotinių rinkimų į savivaldybės tarybą rezultatus pripažino negaliojančiais;
+3) kai tiesioginis valdymas įvedamas šio straipsnio 2 dalies 5 punkte nustatytu pagrindu; šiuo atveju tiesioginis valdymas įvedamas tam laikui, kurį savivaldybės taryba negali vykdyti savo įgaliojimų;
 
-6) savivaldybės taryba negali vykdyti savo įgaliojimų dėl aplinkybių, susijusių su nepaprastosios ar karo padėties įvedimu savivaldybės teritorijoje;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+4) kai tiesioginis valdymas įvedamas šio straipsnio 2 dalies 6 punkte nustatytu pagrindu; šiuo pagrindu tiesioginis valdymas įvedamas iki karo padėties atšaukimo.
 
-7) savivaldybės administracijos direktorius nevykdo Lietuvos Respublikos karo padėties įstatyme nustatytų funkcijų ar jas vykdo neatsižvelgdamas į ginkluotųjų pajėgų poreikius ir savivaldybės taryba, gavusi Karo padėties įstatyme nustatytų subjektų siūlymą atleisti savivaldybės administracijos direktorių iš pareigų, jo neatleidžia.
-Papildyta straipsnio punktu:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+3 straipsnis. Tiesioginio valdymo įvedimas
 
-4. Motyvuotą pasiūlymą laikinai įvesti tiesioginį valdymą savivaldybės teritorijoje šio straipsnio 3 dalies 1–4 ir 7 punktuose nustatytais pagrindais Seimui teikia Vyriausybė, Vyriausybės nustatyta tvarka įvertinusi šių pagrindų buvimą.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1654](../../pakeitimai/2018/XIII-1654.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19163
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+1. Motyvuotą pasiūlymą įvesti tiesioginį valdymą savivaldybės teritorijoje šio įstatymo 2 straipsnio 2 dalies 1, 2, 3 ir 6 punktuose nustatytais pagrindais Seimui teikia Lietuvos Respublikos Vyriausybė, Vyriausybės nustatyta tvarka įvertinusi šių pagrindų buvimą.
 
-5. Pasiūlymą laikinai įvesti tiesioginį valdymą savivaldybės teritorijoje šio straipsnio 3 dalies 5 punkte nustatytu pagrindu Seimui teikia Seimo Valstybės valdymo ir savivaldybių komitetas.
+2. Motyvuotą pasiūlymą įvesti tiesioginį valdymą savivaldybės teritorijoje šio įstatymo 2 straipsnio 2 dalies 4 punkte nustatytais pagrindais Seimui teikia Seimo Valstybės valdymo ir savivaldybių komitetas.
 
-6. Pasiūlymą laikinai įvesti tiesioginį valdymą savivaldybės teritorijoje šio straipsnio 3 dalies 6 punkte nustatytu pagrindu, kai savivaldybės taryba negali vykdyti savo įgaliojimų dėl aplinkybių, susijusių su nepaprastosios padėties įvedimu savivaldybės teritorijoje, Seimui teikia Seimo Valstybės valdymo ir savivaldybių komitetas arba Respublikos Prezidentas savo dekrete dėl nepaprastosios padėties įvedimo. Pasiūlymą laikinai įvesti tiesioginį valdymą savivaldybės teritorijoje šio straipsnio 3 dalies 6 punkte nustatytu pagrindu, kai savivaldybės taryba negali vykdyti savo įgaliojimų dėl aplinkybių, susijusių su karo padėties įvedimu savivaldybės teritorijoje, Seimui teikia Seimo Valstybės valdymo ir savivaldybių komitetas ar Nacionalinio saugumo ir gynybos komitetas, taip pat šį pasiūlymą gali pateikti Respublikos Prezidentas savo dekrete dėl karo padėties įvedimo.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+3. Motyvuotą pasiūlymą įvesti tiesioginį valdymą savivaldybės teritorijoje šio įstatymo 2 straipsnio 2 dalies 5 punkte nustatytu pagrindu, kai savivaldybės taryba negali vykdyti savo įgaliojimų dėl aplinkybių, susijusių su nepaprastosios padėties įvedimu savivaldybės teritorijoje, Seimui teikia Seimo Valstybės valdymo ir savivaldybių komitetas arba Respublikos Prezidentas savo dekrete dėl nepaprastosios padėties įvedimo. Motyvuotą pasiūlymą įvesti tiesioginį valdymą savivaldybės teritorijoje šio įstatymo 2 straipsnio 2 dalies 5 punkte nustatytu pagrindu, kai savivaldybės taryba negali vykdyti savo įgaliojimų dėl aplinkybių, susijusių su karo padėties įvedimu savivaldybės teritorijoje, Seimui teikia Seimo Valstybės valdymo ir savivaldybių komitetas ar Nacionalinio saugumo ir gynybos komitetas, taip pat šį pasiūlymą gali pateikti Respublikos Prezidentas savo dekrete dėl karo padėties įvedimo.
 
-7. Seimas, priimdamas sprendimą savivaldybės teritorijoje įvesti tiesioginį valdymą šio straipsnio 3 dalies 1–5 punktuose nustatytais pagrindais, nustato naujų rinkimų į savivaldybės tarybą datą. Šiuo atveju naujai išrinktos savivaldybės tarybos kadencija baigiasi tuo laiku ir tokia pačia tvarka, kaip būtų pasibaigusi įgaliojimų netekusios savivaldybės tarybos kadencija.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1654](../../pakeitimai/2018/XIII-1654.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19163
+4. Seimas, priimdamas sprendimą įvesti tiesioginį valdymą savivaldybės teritorijoje šio įstatymo 2 straipsnio 2 dalies 1, 2, 3, 4 punktuose nustatytais pagrindais arba pratęsdamas tiesioginį valdymą šio įstatymo 2 straipsnio 3 dalies 2 punkte nustatytu atveju, nustato naujų savivaldybės tarybos rinkimų datą. Šiais atvejais naujai išrinktos savivaldybės tarybos kadencija baigiasi tuo laiku ir tokia pačia tvarka, kaip būtų pasibaigusi įgaliojimų netekusios savivaldybės tarybos kadencija.
 
-8. Pasibaigus laikino tiesioginio valdymo, įvesto šio straipsnio 3 dalies 6 ar 7 punkte nustatytais pagrindais, terminui, savivaldybės taryba, vykdžiusi įgaliojimus iki laikino tiesioginio valdymo įvedimo, tęsia jų vykdymą iki kadencijos pabaigos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+5. Įsigaliojus Seimo nutarimui dėl tiesioginio valdymo įvedimo savivaldybės teritorijoje šio įstatymo 2 straipsnio 2 dalies 1, 2, 3, 4 punktuose nustatytais pagrindais, šios savivaldybės taryba, tarybos nariai ir savivaldybės tarybos narys – savivaldybės meras (toliau – meras) netenka įgaliojimų.
 
-3 straipsnis. Laikino tiesioginio valdymo įgyvendinimas savivaldybės teritorijoje
+6. Įsigaliojus Seimo nutarimui dėl tiesioginio valdymo savivaldybės teritorijoje įvedimo šio įstatymo 2 straipsnio 2 dalies 5 ar 6 punkte nustatytu pagrindu, šios savivaldybės tarybos, tarybos narių ir mero įgaliojimai sustabdomi.
 
-1. Laikiną tiesioginį valdymą savivaldybės teritorijoje įgyvendina Vyriausybė per paskirtą Vyriausybės įgaliotinį.
+7. Pasibaigus šio įstatymo 2 straipsnio 2 dalies 5 ar 6 punkte nustatytais pagrindais įvesto tiesioginio valdymo terminui, savivaldybės taryba, vykdžiusi įgaliojimus iki tiesioginio valdymo įvedimo, tęsia įgaliojimų vykdymą iki kadencijos pabaigos.
 
-2. Savivaldybės taryba ir tarybos nariai po laikino tiesioginio valdymo įvedimo savivaldybės teritorijoje netenka įgaliojimų, išskyrus atvejus, kai tiesioginis valdymas laikinai įvedamas remiantis šio Įstatymo 2 straipsnio 3 dalies 6 ar 7 punktu, – šiais atvejais savivaldybės tarybos ir tarybos narių įgaliojimai laikino tiesioginio valdymo laikotarpiu sustabdomi.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+4 straipsnis. Tiesioginio valdymo įgyvendinimas, Vyriausybės įgaliotinis, Vyriausybės įgaliotinio pavaduotojas ir jų įgaliojimai
 
-4 straipsnis. Vyriausybės įgaliotinio ir jo pavaduotojo skyrimas ir atleidimas
+1. Tiesioginį valdymą savivaldybės teritorijoje įgyvendina Vyriausybė per Vyriausybės įgaliotinį.
 
-1. Vyriausybė, įgyvendindama Seimo nutarimą dėl laikino tiesioginio valdymo įvedimo savivaldybės teritorijoje, vidaus reikalų ministro teikimu paskiria Vyriausybės įgaliotinį ir jo pavaduotoją.
+2. Vyriausybės įgaliotinis ir Vyriausybės įgaliotinio pavaduotojas (pavaduotojai) yra Vyriausybės skiriami politinio (asmeninio) pasitikėjimo valstybės tarnautojai.
 
-2. Vyriausybės įgaliotinis ir Vyriausybės įgaliotinio pavaduotojas yra politinio (asmeninio) pasitikėjimo valstybės tarnautojai. Vyriausybės įgaliotinio ir jo pavaduotojo skyrimo ir atleidimo bei darbo apmokėjimo tvarką nustato Valstybės tarnybos įstatymas.
+3. Vyriausybės įgaliotinis veikia Vyriausybės vardu, yra pavaldus ir atskaitingas Vyriausybei.
 
-3. Vyriausybės įgaliotinio ir jo pavaduotojo įgaliojimai pasibaigia, kai išrinkta nauja savivaldybės taryba susirenka į pirmąjį posėdį, kuriame šios tarybos nariai prisiekia ir kuriame, jei meras neišrinktas, išrenkamas mero pareigas laikinai einantis savivaldybės tarybos narys. Jeigu laikinas tiesioginis valdymas įvestas remiantis šio Įstatymo 2 straipsnio 3 dalies 6 ar 7 punktu, Vyriausybės įgaliotinio ir jo pavaduotojo įgaliojimai pasibaigia, kai pasibaigia įvesto laikino tiesioginio valdymo terminas ir negalėjusi vykdyti įgaliojimų savivaldybės taryba posėdyje priima sprendimą dėl savo įgaliojimų vykdymo. Vyriausybės įgaliotinis ir jo pavaduotojas iš pareigų atleidžiami Vyriausybės nutarimu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+4. Vyriausybės įgaliotinis vykdo savivaldybės tarybos ir mero įgaliojimus, kurie būtini įstatymų nustatytoms savivaldybių funkcijoms atlikti.
 
-Straipsnio pakeitimai:
-[Nr. XIII-1654](../../pakeitimai/2018/XIII-1654.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19163
+5. Vyriausybės įgaliotinis, išskyrus atvejį, kai tiesioginis valdymas įvestas šio įstatymo  2 straipsnio 2 dalies 5 punkte nustatytu pagrindu, gali atleisti savivaldybės administracijos direktorių, administracijos direktoriaus pavaduotoją iš pareigų. Vyriausybės įgaliotinis gali pavesti savivaldybės administracijos valstybės tarnautojui laikinai atlikti savivaldybės administracijos direktoriaus funkcijas. Savivaldybės administracijos direktoriaus funkcijas atliekantis asmuo yra pavaldus ir atskaitingas Vyriausybės įgaliotiniui.
 
-5 straipsnis. Vyriausybės įgaliotinio ir jo pavaduotojo funkcijos ir įgaliojimai
+6. Jeigu tiesioginis valdymas įvedamas šio įstatymo 2 straipsnio 2 dalies 5 punkte nustatytu pagrindu, savivaldybės administracijos direktorius, direktoriaus pavaduotojas (pavaduotojai) toliau eina savo pareigas.
 
-1. Vyriausybės įgaliotinis įgyvendina savivaldybės tarybos ir mero kompetencijai priskirtus įgaliojimus, kurie būtini Vietos savivaldos įstatymo nustatytoms savivaldybių funkcijoms vykdyti. Vyriausybės įgaliotinis nevykdo funkcijų, kurios galimos tik tuo atveju, kai veikia savivaldybės taryba (t. y. dėl savivaldybės tarybos veiklos reglamento tvirtinimo, mero pavaduotojo skyrimo, savivaldybės tarybos komitetų, komisijų ir kolegijos sudarymo, Kontrolės komiteto pirmininko ir jo pavaduotojo skyrimo, sprendimų dėl seniūnijų steigimo ir jų skaičiaus, dėl savivaldybės tarybos narių delegavimo į regionines tarybas bei komisijas, dėl jungimosi į savivaldybių sąjungas, dėl savivaldybės tarybos veiklos planavimo, taip pat nepriima sprendimų, kurie nėra priskirti savivaldybės tarybos ar mero kompetencijai).
+7. Vyriausybės įgaliotinis atleidžia iš pareigų mero politinio (asmeninio) pasitikėjimo valstybės tarnautojus, išskyrus atvejį, kai tiesioginis valdymas įvedamas šio įstatymo 2 straipsnio 2 dalies 5 punkte nustatytu pagrindu.
 
-2. Vyriausybės įgaliotinis, manydamas, kad savivaldybės institucijų sprendimai, priimti iki laikino tiesioginio valdymo įvedimo, arba jų pagrindu sudaryti sandoriai neatitinka Konstitucijos ar įstatymų, kreipiasi į Vyriausybės atstovą, kad šis Savivaldybių administracinės priežiūros įstatymo nustatyta tvarka imtųsi reikiamų priemonių.
+8. Vyriausybės įgaliotinis, manydamas, kad savivaldybės administravimo subjektų sprendimai, priimti iki tiesioginio valdymo savivaldybės teritorijoje įvedimo, arba jų pagrindu sudaryti viešąjį interesą pažeidžiantys sandoriai neatitinka Konstitucijos, įstatymų ar Vyriausybės nutarimų, kreipiasi į Vyriausybės atstovą.
 
-3. Nepaprastosios padėties metu Vyriausybės įgaliotinis užtikrina, kad savivaldybės teritorijoje būtų vykdomi Lietuvos Respublikos nepaprastosios padėties įstatymo reikalavimai, o karo padėties metu – Karo padėties įstatymo reikalavimai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
+9. Vyriausybės įgaliotinio sprendimai įforminami potvarkiais.
 
-4. Laikino tiesioginio valdymo metu mero priimamus ir atleidžiamus politinio (asmeninio) pasitikėjimo valstybės tarnautojus įstatymų nustatytais pagrindais iš pareigų atleidžia Vyriausybės įgaliotinis. Jis turi teisę į politinio (asmeninio) pasitikėjimo valstybės tarnautojų pareigas tuo pačiu pagrindu priimti kitus asmenis. Į pareigas priimami valstybės tarnautojai turi atitikti Valstybės tarnybos įstatymo ir kitų teisės aktų nustatytus reikalavimus.
+10. Vyriausybės įgaliotinio pavaduotojas (pavaduotojai) atlieka Vyriausybės įgaliotinio jam (jiems) pavestas funkcijas, o kai Vyriausybės įgaliotinis laikinai negali eiti savo pareigų, Ministrui Pirmininkui pavedus vienas iš Vyriausybės įgaliotinio pavaduotojų atlieka visas Vyriausybės įgaliotinio funkcijas.
 
-5. Vyriausybės įgaliotinis, išskyrus atvejį, kai tiesioginis valdymas įvedamas remiantis šio Įstatymo 2 straipsnio 3 dalies 6 punktu, priima sprendimą dėl savivaldybės administracijos direktoriaus ir direktoriaus pavaduotojo (pavaduotojų), jeigu tokia (tokios) pareigybė (pareigybės) yra įsteigta (įsteigtos), atleidimo iš pareigų ir paveda buvusiam savivaldybės administracijos direktoriui, buvusiam savivaldybės administracijos direktoriaus pavaduotojui arba kitam savivaldybės administracijos valstybės tarnautojui eiti savivaldybės administracijos direktoriaus pareigas, iki bus paskirtas savivaldybės administracijos direktorius (direktoriaus pavaduotojas) naujai kadencijai. Laikinai savivaldybės administracijos direktoriaus ir jo pavaduotojo (pavaduotojų) pareigas einantys asmenys yra pavaldūs ir atskaitingi Vyriausybės įgaliotiniui. Jeigu tiesioginis valdymas įvedamas remiantis šio Įstatymo 2 straipsnio 3 dalies 6 punktu, savivaldybės administracijos direktorius (direktoriaus pavaduotojas) toliau eina savo pareigas.
+11. Vyriausybės įgaliotinio, Vyriausybės įgaliotinio pavaduotojo (pavaduotojų) įgaliojimai pasibaigia, kai išrinkta nauja savivaldybės taryba susirenka į pirmąjį posėdį, kuriame šios tarybos nariai prisiekia. Jeigu tiesioginis valdymas savivaldybės teritorijoje įvestas šio įstatymo 2 straipsnio 2 dalies 5 ar 6 punkte nustatytu pagrindu, Vyriausybės įgaliotinio, Vyriausybės įgaliotinio pavaduotojo (pavaduotojų) įgaliojimai pasibaigia, kai pasibaigia tiesioginio valdymo terminas ir negalėjusi vykdyti įgaliojimų savivaldybės taryba susirenka į posėdį. Posėdį ne vėliau kaip per vieną savaitę pasibaigus tiesioginio valdymo terminui šaukia Vyriausybės įgaliotinis, o kai jis negali, – Vyriausybės įgaliotinio pavaduotojas.
 
-6. Vyriausybės įgaliotinio sprendimai įforminami potvarkiais.
+5 straipsnis. Savivaldybės veiklos finansavimas
 
-7. Vyriausybės įgaliotinio pavaduotojas atlieka Vyriausybės įgaliotinio jam pavestas funkcijas, o kai Vyriausybės įgaliotinis laikinai negali eiti savo pareigų, – visas jo funkcijas ir įgaliojimus.
+Iki tiesioginio valdymo savivaldybės teritorijoje įvedimo patvirtintas savivaldybės biudžetas vykdomas nustatyta tvarka. Vyriausybės įgaliotinis prireikus gali keisti savivaldybės biudžetą. Jeigu tiesioginis valdymas įvedamas, kai savivaldybės biudžetas dar nepatvirtintas, savivaldybės veikla finansuojama Lietuvos Respublikos biudžeto sandaros įstatymo 29 straipsnyje nustatyta tvarka.
 
-Straipsnio pakeitimai:
-[Nr. XIII-1654](../../pakeitimai/2018/XIII-1654.md), 2018-11-20, paskelbta TAR 2018-11-28, i. k. 2018-19163
+6 straipsnis. Savivaldybės įstaigų ir savivaldybės valdomų įmonių veikla
 
-6 straipsnis. Savivaldybės finansavimas
+Įvedus tiesioginį valdymą savivaldybės teritorijoje, savivaldybės administracija, kitos savivaldybės įstaigos ir savivaldybės valdomos įmonės tęsia savo veiklą, vykdo įstatymų nustatytas funkcijas, iki tiesioginio valdymo įvedimo priimtus savivaldybės tarybos sprendimus ir savivaldybės administracijos direktoriaus įsakymus, taip pat Vyriausybės įgaliotinio potvarkius.
 
-1. Iki laikino tiesioginio valdymo įvedimo savivaldybės teritorijoje patvirtintas savivaldybės biudžetas vykdomas nustatyta tvarka. Prireikus Vyriausybės įgaliotinis gali tikslinti savivaldybės biudžetą, suderinęs tai su Finansų ministerija.
+7 straipsnis. Atributikos naudojimas savivaldybėje
 
-2. Jeigu savivaldybės biudžetas iki laikino tiesioginio valdymo įvedimo savivaldybės teritorijoje nėra patvirtintas, savivaldybės išlaidos kiekvieną mėnesį negali viršyti 1/12 tos savivaldybės praėjusių metų biudžeto.
-
-7 straipsnis. Savivaldybės viešojo administravimo institucijų įgaliojimai
-
-Savivaldybės teritorijoje laikinai įvedus tiesioginį valdymą, savivaldybės viešojo administravimo institucijos ir įstaigos vykdo Vietos savivaldos ir kitų įstatymų nustatytas funkcijas, iki laikino tiesioginio valdymo įvedimo priimtus savivaldybės tarybos sprendimus bei savivaldybės administracijos direktoriaus įsakymus, taip pat Vyriausybės įgaliotinio potvarkius.
-
-8 straipsnis. Vyriausybės įgaliotinio veiklos priežiūra
-
-Vyriausybės įgaliotinio veiklos priežiūrą atlieka Vyriausybė ar jos įgaliota institucija.
-
-9 straipsnis. Atributikos naudojimas savivaldybėje
-
-Savivaldybė, kurios teritorijoje laikinai įvestas tiesioginis valdymas, naudoja Lietuvos valstybės vėliavą, apvalų antspaudą su valstybės herbu ir spaudą „Vyriausybės įgaliotinis …………… savivaldybėje“.
+Savivaldybė, kurios teritorijoje įvestas tiesioginis valdymas, naudoja Lietuvos valstybės vėliavą, apvalų antspaudą su valstybės herbu ir spaudą „Vyriausybės įgaliotinis .... savivaldybėje“.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -172,3 +141,8 @@ Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3236](../../pakeitimai/2020/XIII-3236.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15871
 Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatymo Nr. I-830 2, 3, 4 ir 5 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-92](../../pakeitimai/2020/XIV-92.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28941
+Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatymo Nr. I-830 pakeitimo įstatymas
