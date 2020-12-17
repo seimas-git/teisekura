@@ -153,6 +153,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
 
+9. Kai savivaldybės teritorijoje įvedamas tiesioginis valdymas, šio įstatymo nuostatos, reglamentuojančios savivaldybės administracijos direktoriaus, direktoriaus pavaduotojo statusą ir savivaldybės mero politinio (asmeninio) pasitikėjimo valstybės tarnautojų atleidimą iš pareigų, taikomos tiek, kiek šių santykių nereglamentuoja Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatymas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-95](../../pakeitimai/2020/XIII-3399.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28946
+
 6 straipsnis. Darbo santykius reglamentuojančių įstatymų taikymas valstybės tarnautojams ir kolektyvinės sutartys valstybės tarnyboje
 
 1. Darbo santykius ir socialines garantijas reglamentuojantys įstatymai ir kiti teisės aktai valstybės tarnautojams taikomi tiek, kiek jų statuso ir socialinių garantijų nereglamentuoja šis įstatymas.
@@ -2237,3 +2241,13 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 2 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3408](../../pakeitimai/2020/XIII-3408.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24571
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 pakeitimo įstatymo Nr. XIII-1370 2 straipsnio pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3399](../../pakeitimai/2020/XIII-3399.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24541
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5 ir 48 straipsnių pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-95](../../pakeitimai/2020/XIII-3399.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28946
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5 straipsnio pakeitimo įstatymas
