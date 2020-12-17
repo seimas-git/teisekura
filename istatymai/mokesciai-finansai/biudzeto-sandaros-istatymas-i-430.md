@@ -429,7 +429,9 @@ Straipsnio pakeitimai:
 
 4) grynasis skolinių įsipareigojimų pokyčio limitas ir jo dalis, skiriama kaupti piniginiams ištekliams skolai grąžinti;
 
-5) biudžetiniais metais pasirašomų valstybės garantijų limitas;
+5) valstybės garantijų ir valstybės garantuojamų garantijų institucijų prisiimtų įsipareigojimų pagal garantijas limitai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-61](../../pakeitimai/2020/XIV-61.md), 2020-12-10, paskelbta TAR 2020-12-17, i. k. 2020-27621
 
 6) savivaldybių biudžetams skiriamų dotacijų sumos;
 Straipsnio punkto pakeitimai:
@@ -1234,3 +1236,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2, 5, 8, 17, 18, 32 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3429](../../pakeitimai/2020/XIII-3429.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24626
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 3 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-61](../../pakeitimai/2020/XIV-61.md), 2020-12-10, paskelbta TAR 2020-12-17, i. k. 2020-27621
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 18 straipsnio pakeitimo įstatymas
