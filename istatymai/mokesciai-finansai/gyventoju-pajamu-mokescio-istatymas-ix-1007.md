@@ -985,7 +985,10 @@ TAR pastaba. 21 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2019 m
 Papildyta straipsnio punktu:
 [Nr. XIII-1335](../../pakeitimai/2018/XIII-1325.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10977
 
-3) už profesinį mokymą ir (ar) studijas, kuriuos baigus įgyjamas pirmas aukštasis išsilavinimas ir (ar) suteikiama pirma atitinkama kvalifikacija, taip pat už pirmas doktorantūros bei meno aspirantūros studijas nuolatinių Lietuvos gyventojų, kurie mokosi ar studijuoja, sumokėtos sumos. Jei už profesinį mokymą ar studijas sumokėta skolintomis lėšomis (tam tikslui paimta iš kredito įstaigos paskola), tai iš pajamų gali būti atimta per mokestinį laikotarpį grąžinta šios paskolos dalis;
+3) už profesinį mokymą pagal formaliojo profesinio mokymo programą, kurią baigus įgyjama atitinkama kvalifikacija, formaliojo profesinio mokymo programos modulį, kurį baigus įgyjama atitinkama kompetencija (kompetencijos), ir (ar) už studijas, kurias baigus įgyjama aukštojo mokslo kvalifikacija, nuolatinių Lietuvos gyventojų, kurie mokosi ar studijuoja, sumokėtos sumos. Jei už profesinį mokymą pagal formaliojo profesinio mokymo programą, formaliojo profesinio mokymo programos modulį ir (ar) už studijas sumokėta skolintomis lėšomis (tam tikslui paimta iš kredito įstaigos paskola), tai iš pajamų gali būti atimta per mokestinį laikotarpį grąžinta šios paskolos dalis;
+TAR pastaba. 3 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2020 metų ir vėlesnių mokestinių laikotarpių pajamas.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-62](../../pakeitimai/2020/XIV-62.md), 2020-12-10, paskelbta TAR 2020-12-17, i. k. 2020-27623
 
 4) sumos, sumokėtos už paties nuolatinio Lietuvos gyventojo ar jo sutuoktinio naudai atliktus pastatų ir kitų statinių apdailos ir bet kokio remonto, išskyrus daugiabučių gyvenamųjų namų atnaujinimą (modernizavimą), darbus, suteiktas lengvųjų automobilių remonto, nepilnamečių vaikų (įvaikių, globotinių, kuriems nustatyta nuolatinė globa (rūpyba) šeimoje), iki 18 metų priežiūros paslaugas, kai šiuos darbus atlieka ir šias paslaugas suteikia Lietuvos Respublikoje įregistruotas mokesčių mokėtojas arba registruotis mokesčių mokėtoju privalantis asmuo.
 TAR pastaba. 4 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2019, 2020, 2021 metų mokestinių laikotarpių pajamas.
@@ -1926,3 +1929,8 @@ Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2941](../../pakeitimai/2020/XIII-2941.md), 2020-05-19, paskelbta TAR 2020-05-25, i. k. 2020-11079
 Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-62](../../pakeitimai/2020/XIV-62.md), 2020-12-10, paskelbta TAR 2020-12-17, i. k. 2020-27623
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 21 straipsnio pakeitimo įstatymas
