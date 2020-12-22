@@ -106,7 +106,9 @@ Straipsnio punkto pakeitimai:
 
 2. Lietuvos bankas taip pat:
 
-1) pagal susitarimą su Lietuvos Respublikos finansų ministerija (toliau – Finansų ministerija) atlieka valstybės iždo agento funkcijas;
+1) pagal susitarimus su Sutarties dėl Europos Sąjungos veikimo Protokolo dėl Europos centrinių bankų sistemos ir Europos centrinio banko statuto 21.1 straipsnyje nustatytais viešaisiais subjektais (toliau – viešieji subjektai) atlieka fiskalinio agento funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-111](../../pakeitimai/2020/XIV-111.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28967
 
 2) atlieka finansų rinkos priežiūrą, išskyrus atvejus, kai pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63) (toliau – Reglamentas (ES) Nr. 1024/2013), nuostatas šias funkcijas atlieka Europos centrinis bankas, taip pat pagal Reglamentą (ES) Nr. 1024/2013 nacionalinei priežiūros institucijai priskirtas funkcijas;
 Straipsnio punkto pakeitimai:
@@ -595,19 +597,23 @@ Lietuvos bankas gali sudaryti atsiskaitymų sutartis su užsienio valstybinėmis
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25, Žin., 2006, Nr. 48-1699 (2006-04-29)
 
 ŠEŠTASIS SKIRSNIS
-VALSTYBĖS IŽDO AGENTO FUNKCIJOS
+FISKALINIO AGENTO FUNKCIJOS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIV-111](../../pakeitimai/2020/XIV-111.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28967
 
 37 straipsnis. Neteko galios nuo 2015-01-01.
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25, Žin., 2006, Nr. 48-1699 (2006-04-29)
 
-38 straipsnis. Valstybės iždo sąskaitų atidarymas
+38 straipsnis. Viešųjų subjektų sąskaitų tvarkymas ir finansinių operacijų viešiesiems subjektams atlikimas
 
-Lietuvos bankas turi teisę atidaryti ir tvarkyti Lietuvos Respublikos valstybės iždo sąskaitas.
-
+Lietuvos bankas turi teisę atidaryti ir tvarkyti viešųjų subjektų sąskaitas ir atlikti finansines operacijas viešiesiems subjektams Lietuvos banko nustatyta tvarka ir sąlygomis.
 Straipsnio pakeitimai:
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25, Žin., 2006, Nr. 48-1699 (2006-04-29)
+
+Straipsnio pakeitimai:
+[Nr. XIV-111](../../pakeitimai/2020/XIV-111.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28967
 
 39 straipsnis. Operacijos su Vyriausybės vertybiniais popieriais
 
@@ -1916,3 +1922,8 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42 ir 47 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3189](../../pakeitimai/2020/XIII-3189.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15512
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 15 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-111](../../pakeitimai/2020/XIV-111.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28967
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 8, 38 straipsnių ir šeštojo skirsnio pavadinimo pakeitimo įstatymas
