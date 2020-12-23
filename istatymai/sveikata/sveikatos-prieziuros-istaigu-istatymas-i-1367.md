@@ -682,9 +682,10 @@ LNSS nepriklausančios įstaigos gali teikti visų rūšių asmens ir visuomenė
 
 4. LNSS nepriklausančios įstaigos pagal savo kompetenciją ir savo lėšomis privalo įgyvendinti būtinąsias visuomenės sveikatos priežiūros priemones, kurias nustato Sveikatos apsaugos ministerija.
 
-5. Jeigu LNSS nepriklausančios įstaigos įstatymų nustatyta tvarka gauna lėšų iš valstybės arba savivaldybių biudžetų, Sveikatos apsaugos ministerija bei įgalioti Valstybės kontrolės pareigūnai, savivaldybių kontrolės ir audito tarnybos turi teisę tikrinti, kaip tos lėšos naudojamos.
+5. Jeigu LNSS nepriklausančios įstaigos įstatymų nustatyta tvarka gauna lėšų iš valstybės arba savivaldybių biudžetų, Sveikatos apsaugos ministerija turi teisę tikrinti, kaip tos lėšos naudojamos, o Valstybės kontrolė ir savivaldybių kontrolės ir audito tarnybos turi teisę pagal kompetenciją atlikti šių lėšų naudojimo auditus.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1637](../../pakeitimai/2018/XIII-1637.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18927
+[Nr. XIV-142](../../pakeitimai/2020/XIV-142.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00263
 
 II skyrius
 LNSS įstaigos
@@ -1843,3 +1844,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 5, 45
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3343](../../pakeitimai/2020/XIII-2756.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24232
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 5, 45, 50 ir 54 straipsnių pakeitimo įstatymo Nr. XIII-2756 1 straipsnio pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-142](../../pakeitimai/2020/XIV-142.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00263
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 19 straipsnio pakeitimo įstatymas
