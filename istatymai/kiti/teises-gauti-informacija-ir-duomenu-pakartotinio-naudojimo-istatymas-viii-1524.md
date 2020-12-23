@@ -122,7 +122,9 @@ Straipsnio dalies pakeitimai:
 
 1) nuasmenintos Lietuvos Respublikos Seimo kontrolierių pažymos dėl atlikto tyrimo dėl skundo ir informacija apie Seimo kontrolierių siūlymų (rekomendacijų) nagrinėjimo institucijoje rezultatus;
 
-2) nuasmeninta informacija apie Lietuvos Respublikos valstybės kontrolieriaus ir jo pavaduotojų sprendimus dėl institucijos pagal valstybinio audito ataskaitas, taip pat apie sprendimuose nurodytų teisės aktų pažeidimų pašalinimą, nurodymų, teikimų ir siūlymų vykdymą;
+2) Neteko galios nuo 2021-07-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-145](../../pakeitimai/2020/XIV-145.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00267
 
 3) įsiteisėję nuasmeninti teismų sprendimai, kuriuose konstatuojami pažeidimai institucijoje, taip pat informacija apie priemones, kurių buvo imtasi dėl šių teisės aktų pažeidimų pašalinimo;
 
@@ -479,3 +481,8 @@ Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2988](../../pakeitimai/2020/XIII-2988.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12820
 Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų ir įstaigų įstatymo Nr. VIII-1524 1, 18 straipsnių pakeitimo ir III skyriaus pripažinimo netekusiu galios įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-145](../../pakeitimai/2020/XIV-145.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00267
+Lietuvos Respublikos teisės gauti informaciją iš valstybės ir savivaldybių institucijų ir įstaigų įstatymo Nr. VIII-1524 5 straipsnio pakeitimo įstatymas
