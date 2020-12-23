@@ -356,13 +356,16 @@ Straipsnio pakeitimai:
 
 15 straipsnis. Vyriausybės rezervo lėšos
 
-1. Valstybės biudžete sudaromas Vyriausybės rezervas. Jis turi būti ne didesnis kaip 1 procentas patvirtintų valstybės biudžeto asignavimų sumos. Konkretų Vyriausybės rezervo dydį kasmet nustato Seimas Valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme. Vyriausybės rezervo lėšos skirstomos Vyriausybės nutarimu.
+1. Valstybės biudžete sudaromas Vyriausybės rezervas. Jis turi būti ne didesnis kaip 1 procentas patvirtintų valstybės biudžeto asignavimų sumos, išskyrus atvejus, kai rengiant Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą yra paskelbta valstybės lygio ekstremalioji situacija. Konkretų Vyriausybės rezervo dydį kasmet nustato Seimas Valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme. Vyriausybės rezervo lėšos skirstomos Vyriausybės nutarimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-120](../../pakeitimai/2020/XIV-120.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28976
 
 2. Vyriausybės rezervo lėšos naudojamos:
 
-1) ekstremaliosioms situacijoms ar krizėms likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies padengti;
+1) ekstremaliosioms situacijoms ar krizėms likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies padengti, inter alia, fizinių ir juridinių asmenų, patyrusių ekstremaliosios situacijos ar krizės padarinių, rėmimui Vyriausybės patvirtintomis priemonėmis;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2259](../../pakeitimai/2019/XIII-2259.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10929
+[Nr. XIV-120](../../pakeitimai/2020/XIV-120.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28976
 
 2) įsipareigojimams, susijusiems su dalyvavimu tarptautinėse operacijose, vykdyti;
 
@@ -1241,3 +1244,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 3 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-61](../../pakeitimai/2020/XIV-61.md), 2020-12-10, paskelbta TAR 2020-12-17, i. k. 2020-27621
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 18 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-120](../../pakeitimai/2020/XIV-120.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28976
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 15 straipsnio pakeitimo įstatymas
