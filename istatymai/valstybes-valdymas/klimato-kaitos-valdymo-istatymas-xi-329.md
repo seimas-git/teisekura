@@ -58,11 +58,13 @@ Straipsnio dalies pakeitimai:
 16. Veiklos vykdytojas – asmuo, kuris valdo ir (ar) naudoja Lietuvos Respublikos teritorijoje esančius šiltnamio efektą sukeliančias dujas išmetančius įrenginius ir pagal Lietuvos Respublikos teisės aktus turi lemiamų ekonominių svertų įrenginių techninio funkcionavimo klausimams spręsti, arba orlaivio naudotojas, kurių veikla patenka į šio įstatymo 1 priede nurodytą veiklos rūšių sąrašą.
 
 ANTRASIS SKIRSNIS
-NACIONALINĖ KLIMATO KAITOS VALDYMO POLITIKOS STRATEGIJA
+NACIONALINĖS KLIMATO KAITOS VALDYMO POLITIKOS FORMAVIMAS IR ĮGYVENDINIMAS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIII-3132](../../pakeitimai/2020/XIII-3132.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15377
 
-3 straipsnis. Nacionalinė klimato kaitos valdymo politikos strategija ir jos įgyvendinimo priemonių planas
+3 straipsnis. Nacionalinės klimato kaitos valdymo politikos formavimas ir įgyvendinimas
 
-1. Nacionalinė klimato kaitos valdymo politikos strategija apima šias valstybės valdymo sritis:
+1. Nacionalinės klimato kaitos valdymo politikos formavimas ir įgyvendinimas apima šias sritis:
 
 1) aplinkos apsaugos ir racionalaus gamtos išteklių naudojimo;
 
@@ -82,21 +84,29 @@ NACIONALINĖ KLIMATO KAITOS VALDYMO POLITIKOS STRATEGIJA
 
 9) transporto;
 
-10) vidaus reikalų;
+10) teritorijų planavimo ir regioninės plėtros;
 
-11) žemės ūkio.
+11) vidaus reikalų;
 
-2. Nacionalinė klimato kaitos valdymo politikos strategija, atsižvelgiant į valstybės strateginius tikslus ir (ar) tarptautinius įsipareigojimus, gali būti skirta ir kitoms valstybės valdymo sritims, susijusioms su prisitaikymu prie klimato kaitos pokyčių ir klimato kaitos padarinių švelninimu, įgyvendinti.
+12) žemės ūkio.
 
-3. Nacionalinę klimato kaitos valdymo politikos strategiją ir jos įgyvendinimo priemonių planą rengia ministerijos ir Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) pavedimu – kitos valstybės valdymo institucijos. Nacionalinę klimato kaitos valdymo politikos strategiją tvirtina Lietuvos Respublikos Seimas (toliau – Seimas), o jos įgyvendinimo priemonių planą – Vyriausybė.
+2. Nacionalinė klimato kaitos valdymo politika, atsižvelgiant į valstybės strateginius tikslus ir (ar) tarptautinius įsipareigojimus, gali būti skirta ir kitoms sritims, susijusioms su prisitaikymu prie klimato kaitos pokyčių ir klimato kaitos padarinių švelninimu.
 
-4 straipsnis. Nacionalinę klimato kaitos valdymo politikos strategiją įgyvendinančios institucijos
+3. Nacionalinės klimato kaitos valdymo politikos kryptis nustato Lietuvos Respublikos Seimas tvirtindamas Valstybės pažangos strategiją ir priimdamas įstatymus. Ilgesnės negu 10 metų trukmės nacionalinės klimato kaitos valdymo politikos tikslus ir uždavinius nustato Seimas tvirtindamas Nacionalinę klimato kaitos valdymo darbotvarkę. Nacionalinės klimato kaitos valdymo politikos 10 metų strateginius tikslus ir (arba) pažangos uždavinius tvirtina Lietuvos Respublikos Vyriausybė Nacionaliniame pažangos plane. Nacionalinės klimato kaitos valdymo politikos priemones Nacionaliniame pažangos plane ir Nacionalinėje klimato kaitos valdymo darbotvarkėje numatytiems uždaviniams įgyvendinti Vyriausybė suplanuoja nacionalinėse plėtros programose ir Nacionalinės klimato kaitos valdymo darbotvarkės plane.
 
-Nacionalinę klimato kaitos valdymo politikos strategiją ir jos įgyvendinimo priemonių planą įgyvendina:
+Straipsnio pakeitimai:
+[Nr. XIII-3132](../../pakeitimai/2020/XIII-3132.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15377
 
-1) Vyriausybė, ministerijos ar kitos Vyriausybės įgaliotos institucijos pagal kompetenciją;
+4 straipsnis. Nacionalinę klimato kaitos valdymo politiką formuojančios ir įgyvendinančios institucijos
+
+Nacionalinę klimato kaitos valdymo politiką formuoja ir įgyvendina:
+
+1) Seimas, Vyriausybė, ministerijos ar kitos Vyriausybės įgaliotos institucijos pagal kompetenciją;
 
 2) savivaldybių institucijos.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3132](../../pakeitimai/2020/XIII-3132.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15377
 
 TREČIASIS SKIRSNIS
 PREKYBA APYVARTINIAIS TARŠOS LEIDIMAIS IR KIOTO VIENETAIS
@@ -186,7 +196,9 @@ Straipsnio dalies pakeitimai:
 
 4. Kai nustatytosios normos vienetus perkančioji valstybė ar jos įgaliotas asmuo siūlo sudaryti sandorį, už kurį būtų atsiskaitoma nauju ilgalaikiu materialiuoju turtu, Vyriausybė įvertina šio įstatymo 10 straipsnio 4 dalies 1 punkte nurodytos Vyriausybės įgaliotos institucijos pateiktą aplinkosauginės ir finansinės naudos reikšmingumo pagrindimą. Pagrindimas parengiamas Vyriausybės nustatyta tvarka, numatant, kad turi būti įvertintas ir pagrįstas ekvivalentiškų gautinų lėšų už perleidžiamus nustatytosios normos vienetus ir siūlomo naujo ilgalaikio materialiojo turto verčių skirtumas. Vyriausybė gali priimti sprendimą, kad nustatytosios normos vienetus perkančioji valstybė ar jos įgaliotas asmuo už perleidžiamus nustatytosios normos vienetus gali atsiskaityti ekvivalentišku lėšų už perleidžiamus nustatytosios normos vienetus kiekiui nauju ilgalaikiu materialiuoju turtu, kuris atitinka Europos ir Lietuvos standartų reikalavimus ir bus naudojamas klimato kaitą mažinantiems šio įstatymo 10 straipsnio 3 dalies 1 ir 2 punktuose nurodytų Klimato kaitos programos lėšų panaudojimo krypčių projektams ir (ar) priemonėms įgyvendinti (toliau – turtas). Nustatytosios normos vienetų vertė nustatoma pagal šio įstatymo 10 straipsnio 4 dalies 1 punkte nurodytos Vyriausybės įgaliotos institucijos derybų būdu su nustatytosios normos vienetus perkančiąja valstybe ar jos įgaliotu asmeniu sutartą Lietuvos Respublikai palankiausią kainą.
 
-5. Ūkio subjektams, kurių vykdoma veikla nepatenka į šio įstatymo 1 priede nurodytą veiklos rūšių sąrašą ir kurie priskiriami Europos Sąjungos šiltnamio efektą sukeliančių dujų apyvartinių taršos leidimų prekybos sistemoje nedalyvaujantiems sektoriams, metiniai išmetamųjų šiltnamio efektą sukeliančių dujų kiekio mažinimo tikslai ir šių tikslų nustatymo principai nustatomi Nacionalinėje klimato kaitos valdymo politikos strategijoje. Vadovaudamasi Europos Sąjungos teisės aktais ir Nacionaline klimato kaitos valdymo politikos strategija, Vyriausybė arba jos įgaliota institucija nustato metiniams išmetamųjų šiltnamio efektą sukeliančių dujų kiekio mažinimo tikslams pasiekti taikomų lankstumo priemonių naudojimo tvarką.
+5. Ūkio subjektams, kurių vykdoma veikla nepatenka į šio įstatymo 1 priede nurodytą veiklos rūšių sąrašą ir kurie priskiriami Europos Sąjungos šiltnamio efektą sukeliančių dujų apyvartinių taršos leidimų prekybos sistemoje nedalyvaujantiems sektoriams, metiniai išmetamųjų šiltnamio efektą sukeliančių dujų kiekio mažinimo įsipareigojimai ir prie šių įsipareigojimų pasiekimo prisidedančios priemonės suplanuojamos nacionalinės klimato kaitos valdymo politikos pažangos uždavinius įgyvendinančiose nacionalinėse plėtros programose ir Nacionalinės klimato kaitos valdymo darbotvarkės plane. Vadovaudamasi Europos Sąjungos teisės aktais, Nacionaline klimato kaitos valdymo darbotvarke, Nacionaliniu pažangos planu, nacionalinės klimato kaitos valdymo politikos pažangos uždavinius įgyvendinančiomis nacionalinėmis plėtros programomis ir Nacionalinės klimato kaitos valdymo darbotvarkės planu, Vyriausybė arba jos įgaliota institucija nustato metiniams išmetamųjų šiltnamio efektą sukeliančių dujų kiekio mažinimo įsipareigojimams pasiekti taikomų lankstumo priemonių naudojimo tvarką.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3132](../../pakeitimai/2020/XIII-3132.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15377
 
 Straipsnio pakeitimai:
 [Nr. XIII-1466](../../pakeitimai/2018/XIII-1466.md), 2018-06-30, paskelbta TAR 2018-07-05, i. k. 2018-11504
@@ -218,7 +230,9 @@ Straipsnio dalies pakeitimai:
 
 2) atsinaujinančių energijos išteklių panaudojimui skatinti, aplinkai palankioms technologijoms, tarp jų efektyvios energijos gamybos kogeneracijos būdu, diegti;
 
-3) Nacionalinės klimato kaitos valdymo politikos strategijos tikslų ir uždavinių įgyvendinimo priemonėms vykdyti;
+3) Nacionaliniame pažangos plane ir Nacionalinės klimato kaitos valdymo darbotvarkėje numatytus nacionalinės klimato kaitos valdymo politikos uždavinius įgyvendinančių nacionalinių plėtros programų ir Nacionalinės klimato kaitos valdymo darbotvarkės plano priemonėms ir jas įgyvendinantiems projektams vykdyti;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3132](../../pakeitimai/2020/XIII-3132.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15377
 
 4) miškams atkurti ir įveisti;
 
@@ -504,9 +518,13 @@ BAIGIAMOSIOS NUOSTATOS
 
 3. Šio įstatymo 5 straipsnio 2 dalies reikalavimai kai kuriems veiklos vykdytojams pagal šio įstatymo 1 priede nurodytą veiklos rūšių sąrašą taikomi nuo 2010 m. sausio 1 d.
 
+23 straipsnis. Neteko galios nuo 2021-01-01
+Straipsnio naikinimas:
+[Nr. XIII-3132](../../pakeitimai/2020/XIII-3132.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15377
+
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                              DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                DALIA GRYBAUSKAITĖ
 
 Lietuvos Respublikos
 klimato kaitos
@@ -756,3 +774,8 @@ Lietuvos Respublikos klimato kaitos valdymo finansinių instrumentų įstatymo N
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT187-N15/2020](../../pakeitimai/2020/KT187-N15_2020--klimato-kaitos-valdymo-istatymas-xi-329.md), 2020-11-03, paskelbta TAR 2020-11-04, i. k. 2020-23045
 Dėl Lietuvos Respublikos įstatymų, kuriais reguliuojamas tam tikrų programų, fondų arba institucijų finansavimas, nuostatų atitikties Lietuvos Respublikos Konstitucijai
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3132](../../pakeitimai/2020/XIII-3132.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15377
+Lietuvos Respublikos klimato kaitos valdymo finansinių instrumentų įstatymo Nr. XI-329 antrojo skirsnio pavadinimo, 3, 4, 9, 10 straipsnių pakeitimo ir 23 straipsnio pripažinimo netekusiu galios įstatymas
