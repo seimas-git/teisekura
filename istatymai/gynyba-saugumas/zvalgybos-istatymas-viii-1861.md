@@ -489,7 +489,9 @@ Straipsnio punkto pakeitimai:
 
 1. Valstybės saugumo departamentas yra juridinis asmuo, finansuojamas iš valstybės biudžeto, turintis savo antspaudą su Lietuvos valstybės herbu ir pavadinimu „Lietuvos Respublika. Valstybės saugumo departamentas“, taip pat sąskaitų bankuose.
 
-2. Antrasis operatyvinių tarnybų departamentas yra juridinis asmuo, finansuojamas iš valstybės biudžeto, turintis savo antspaudą su Lietuvos valstybės herbu ir užrašu „Lietuvos Respublika. Antrasis operatyvinių tarnybų departamentas prie Krašto apsaugos ministerijos“, taip pat sąskaitų bankuose.
+2. Antrasis operatyvinių tarnybų departamentas yra juridinis asmuo, finansuojamas iš valstybės biudžeto, turintis savo antspaudą su Lietuvos valstybės herbu ir užrašu „Lietuvos Respublika. Antrasis operatyvinių tarnybų departamentas prie Krašto apsaugos ministerijos“, taip pat sąskaitų bankuose. Įvedus karo padėtį ar ginkluotos gynybos nuo agresijos (karo) metu Antrasis operatyvinių tarnybų departamentas tampa ginkluotųjų pajėgų dalimi ir gina valstybę.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3245](../../pakeitimai/2020/XIII-3245.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15883
 
 3. Žvalgybos institucijos turi savo vėliavas, ženklus, medalius ir kitą atributiką. Žvalgybos institucijų vėliavas, ženklus, medalius ir kitą atributiką gaminti ne pagal žvalgybos institucijų užsakymus draudžiama. Žvalgybos institucijoms priklauso išimtinė vėliavų, ženklų, medalių ir kitos atributikos realizavimo ir naudojimo teisė.
 
@@ -1633,7 +1635,7 @@ Papildyta straipsnio dalimi:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Lietuvos Respublikos
 žvalgybos įstatymo
@@ -1685,7 +1687,7 @@ ___________________________________________________________________________
  _________________ (vardas, pavardė) _________________ (parašas)
 
 A. V.
-Žvalgybos pareigūnas paskirtas į pareigas _____________ įsakymu Nr. _____________ .
+Žvalgybos pareigūnas paskirtas į pareigas _____________ įsakymu Nr. ____________ .
 (data)
 Sutartis nutraukta ________________________________________________________
 ___________________________________________________________________________
@@ -1777,3 +1779,8 @@ Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 50 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3254](../../pakeitimai/2020/XIII-3254.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15769
 Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 14, 16 straipsnių pakeitimo ir Įstatymo papildymo 16-1 straipsniu įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3245](../../pakeitimai/2020/XIII-3245.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15883
+Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 27 straipsnio pakeitimo įstatymas
