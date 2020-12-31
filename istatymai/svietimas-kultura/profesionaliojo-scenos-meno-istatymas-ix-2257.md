@@ -155,9 +155,13 @@ PROFESIONALIOJO SCENOS MENO ĮSTAIGŲ SISTEMA IR ĮSTAIGŲ VEIKLOS PAGRINDAI
 
 4. Sprendimą dėl biudžetinės įstaigos nacionalinio ir valstybinio teatro ir koncertinės įstaigos pertvarkymo į viešąją įstaigą priima biudžetinės įstaigos savininko teises ir pareigas įgyvendinanti institucija, gavusi išankstinį Vyriausybės sutikimą. Sprendimą dėl biudžetinės įstaigos savivaldybės teatro ir koncertinės įstaigos pertvarkymo į viešąją įstaigą priima savivaldybės taryba.
 
-5. Nacionalinių teatrų ir koncertinių įstaigų, nepaisant jų teisinės formos, vadovai rengia strateginius veiklos planus ir juos tvirtina, suderinę su savininko teises ir pareigas įgyvendinančia institucija.
+5. Nacionaliniai teatrai ir koncertinės įstaigos, kurių vadovai yra valstybės biudžeto asignavimų valdytojai, kaip jie apibrėžti Lietuvos Respublikos biudžeto sandaros įstatyme, rengia strateginius veiklos planus ir teikia juos tvirtinti savininko teises ir pareigas įgyvendinančiai institucijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3135](../../pakeitimai/2020/XIII-3135.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15381
 
-6. Valstybinių ir savivaldybių teatrų ir koncertinių įstaigų, nepaisant jų teisinės formos, vadovai rengia metinius veiklos planus ir teikia juos tvirtinti savininko teises ir pareigas įgyvendinančiai institucijai.
+6. Valstybiniai ir savivaldybių teatrai ir koncertinės įstaigos, taip pat nacionaliniai teatrai ir koncertinės įstaigos, kurių vadovai nėra valstybės biudžeto asignavimų valdytojai, kaip jie apibrėžti Lietuvos Respublikos biudžeto sandaros įstatyme, nepaisant jų teisinės formos, rengia metinius veiklos planus ir teikia juos tvirtinti savininko teises ir pareigas įgyvendinančiai institucijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3135](../../pakeitimai/2020/XIII-3135.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15381
 
 7 straipsnis. Profesionaliojo scenos meno įstaigų steigimo dokumentų papildomi duomenys
 
@@ -506,7 +510,7 @@ NACIONALINIŲ, VALSTYBINIŲ IR SAVIVALDYBIŲ TEATRŲ IR KONCERTINIŲ ĮSTAIGŲ T
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 LAIKINAI EINANTIS
-RESPUBLIKOS PREZIDENTO PAREIGAS                                      ARTŪRAS PAULAUSKAS
+RESPUBLIKOS PREZIDENTO PAREIGAS                                         ARTŪRAS PAULAUSKAS
 
 Pakeitimai:
 
@@ -564,3 +568,8 @@ Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 2 ir 9 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1751](../../pakeitimai/2018/XIII-1751.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20730
 Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 4 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3135](../../pakeitimai/2020/XIII-3135.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15381
+Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 6 straipsnio pakeitimo įstatymas
