@@ -83,7 +83,9 @@ PRIEŽIŪROS INSTITUCIJOS
 
 8 straipsnis. Valstybinės duomenų apsaugos inspekcijos statusas ir veiklos principai
 
-1. Valstybinė duomenų apsaugos inspekcija yra Lietuvos Respublikos Vyriausybės įstaiga. Jos administracijos struktūrą tvirtina Valstybinės duomenų apsaugos inspekcijos direktorius.
+1. Valstybinė duomenų apsaugos inspekcija yra Lietuvos Respublikos Vyriausybės įstaiga. Jos administracijos struktūrą, strateginį ir metinį veiklos planus tvirtina Valstybinės duomenų apsaugos inspekcijos direktorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3410](../../pakeitimai/2020/XIII-3410.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24577
 
 2. Valstybinės duomenų apsaugos inspekcijos veikla grindžiama teisėtumo, nešališkumo, viešumo, profesionalumo atliekant savo funkcijas principais. Valstybinė duomenų apsaugos inspekcija, atlikdama Reglamente (ES) 2016/679 nustatytas priežiūros institucijos užduotis ir šiame įstatyme jai nustatytas funkcijas bei priimdama sprendimus dėl jų atlikimo, yra nepriklausoma. Jos teisės gali būti suvaržytos tik įstatymų.
 
@@ -477,7 +479,7 @@ ADMINISTRACINĖS BAUDOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 asmens duomenų teisinės apsaugos
@@ -559,3 +561,8 @@ Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 9 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2500](../../pakeitimai/2019/XIII-2500.md), 2019-11-07, paskelbta TAR 2019-11-13, i. k. 2019-18189
 Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 11 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3410](../../pakeitimai/2020/XIII-3410.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24577
+Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 8 straipsnio pakeitimo įstatymas
