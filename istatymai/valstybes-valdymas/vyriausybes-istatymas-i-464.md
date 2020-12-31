@@ -608,7 +608,9 @@ Nr. VIII-2050, 2000 10 17, Žin., 2000, Nr. 89-2755 (2000 10 25)
 
 6. Vyriausybės įstaiga Vyriausybės sprendimu gali turėti kolegiją. Šios kolegijos sudarymo tvarką ir kompetenciją nustato Vyriausybė.
 
-7. Vyriausybės įstaiga veikia pagal Vyriausybės nustatyta tvarka parengtus strateginį ir metinį veiklos planus. Vyriausybės įstaigos strateginį veiklos planą tvirtina atitinkamos valdymo srities ministras ar atitinkamų valdymo sričių ministrai bendru įsakymu, o metinį veiklos planą – Vyriausybės įstaigos vadovas, suderinęs su atitinkamos valdymo srities ministru ar atitinkamų valdymo sričių ministrais.
+7. Vyriausybės įstaiga veikia pagal Vyriausybės nustatyta tvarka parengtus strateginį ir metinį veiklos planus. Vyriausybės įstaigos strateginį veiklos planą tvirtina atitinkamos valdymo srities ministras ar atitinkamų valdymo sričių ministrai bendru įsakymu, o metinį veiklos planą – Vyriausybės įstaigos vadovas, suderinęs su atitinkamos valdymo srities ministru ar atitinkamų valdymo sričių ministrais, jeigu specialus Vyriausybės įstaigos veiklą reglamentuojantis įstatymas nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3409](../../pakeitimai/2020/XIII-3409.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24576
 
 8. Vyriausybės įstaigai vadovauja jos vadovas, priimamas į pareigas ir atleidžiamas iš jų Valstybės tarnybos įstatymo nustatyta tvarka.
 
@@ -1083,7 +1085,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -1349,3 +1351,8 @@ Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 papildymo 30-2 straipsniu 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2817](../../pakeitimai/2020/XIII-2817.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05698
 Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 37, 38 ir 42 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3409](../../pakeitimai/2020/XIII-3409.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24576
+Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 29-1 straipsnio pakeitimo įstatymas
