@@ -144,10 +144,9 @@ Straipsnio dalies pakeitimai:
 
 6 straipsnis. Išmoka vaikui
 
-1. Kiekvienam vaikui nuo gimimo dienos iki 18 metų arba iki nepilnametis vaikas pripažįstamas emancipuotu ar sudaro santuoką ir emancipuotam ar susituokusiam nepilnamečiam vaikui arba vyresniam kaip 18 metų asmeniui, jeigu jie mokosi pagal bendrojo ugdymo programą (įskaitant ir profesinio mokymo įstaigose besimokančius pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa, iki baigs bendrojo ugdymo programą), bet ne ilgiau, iki jiems sukaks 21 metai, skiriama ir mokama 1,54 bazinės socialinės išmokos dydžio išmoka per mėnesį.
-1 dalies redakcija nuo 2021-01-01:
-1. Kiekvienam vaikui nuo gimimo dienos iki 18 metų arba iki nepilnametis vaikas pripažįstamas emancipuotu ar sudaro santuoką ir emancipuotam ar susituokusiam nepilnamečiam vaikui arba vyresniam kaip 18 metų asmeniui, jeigu jie mokosi pagal bendrojo ugdymo programą (įskaitant ir profesinio mokymo įstaigose besimokančius pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa, iki baigs bendrojo ugdymo programą), bet ne ilgiau, iki jiems sukaks 21 metai, skiriama ir mokama 1,8 bazinės socialinės išmokos dydžio išmoka per mėnesį.
-TAR pastaba. Jeigu išmoka vaikui paskirta iki įstatymo Nr. XIII-2693 2 straipsnio 2 dalies įsigaliojimo (2021-01-01) ir jos mokėjimo laikotarpis nepasibaigęs, įsigaliojus šio įstatymo 2 straipsnio 2 daliai, išmokos vaikui mokėjimas tęsiamas, mokant šio įstatymo 2 straipsnio 2 dalyje išdėstytoje Išmokų vaikams įstatymo 6 straipsnio 1 dalyje nustatyto dydžio išmoką vaikui.
+1. Kiekvienam vaikui nuo gimimo dienos iki 18 metų arba iki nepilnametis vaikas pripažįstamas emancipuotu ar sudaro santuoką ir emancipuotam ar susituokusiam nepilnamečiam vaikui arba vyresniam kaip 18 metų asmeniui, jeigu jie mokosi pagal bendrojo ugdymo programą (įskaitant ir profesinio mokymo įstaigose besimokančius pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa, iki baigs bendrojo ugdymo programą), bet ne ilgiau, iki jiems sukaks 21 metai, skiriama ir mokama 1,75 bazinės socialinės išmokos dydžio išmoka per mėnesį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-129](../../pakeitimai/2020/XIV-83.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28985
 
 2. Papildomai išmoka vaikui už tą patį vaiką skiriama ir mokama tik pagal vieną iš šios dalies punktų:
 
@@ -200,9 +199,11 @@ Straipsnio dalies pakeitimai:
 
 9 straipsnis. Išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai
 
-1. Auginančiam vaiką vienam iš vaiko tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar vaiko globėjui mokymosi ar studijų laikotarpiu ir 12 mėnesių po mokymosi ar studijų baigimo dienos, jeigu jis mokosi (mokėsi) pagal formaliojo profesinio mokymo programą (įskaitant ir profesinio mokymo įstaigose besimokančius pagal bendrojo ugdymo programą kartu su profesinio mokymo programa nuo mokymosi pagal profesinio mokymo programą pradžios iki jos pabaigos) ar studijuoja (studijavo) aukštojoje mokykloje pagal nuolatinės studijų formos programą, iki jam sukaks 26 metai, arba jeigu jis studijuoja (studijavo) doktorantūroje ar rezidentūroje, iki jam sukaks 30 metų (įskaitant ir akademinių atostogų dėl nėštumo ar vaiko priežiūros laikotarpį), ir jeigu pagal Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymą jis neturi (neturėjo) teisės gauti vaiko priežiūros išmokos, skiriama 6 bazinių socialinių išmokų dydžio išmoka per mėnesį. Ši išmoka mokama nuo vaiko gimimo dienos, iki vaikui sukaks 2 metai.
+1. Auginančiam vaiką vienam iš vaiko tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar vaiko globėjui mokymosi ar studijų laikotarpiu ir 12 mėnesių po mokymosi ar studijų baigimo dienos, jeigu jis mokosi (mokėsi) pagal formaliojo profesinio mokymo programą (įskaitant ir profesinio mokymo įstaigose besimokančius pagal bendrojo ugdymo programą kartu su profesinio mokymo programa nuo mokymosi pagal profesinio mokymo programą pradžios iki jos pabaigos) ar studijuoja (studijavo) aukštojoje mokykloje pagal nuolatinės studijų formos programą arba doktorantūroje ar rezidentūroje (įskaitant ir akademinių atostogų dėl nėštumo ar vaiko priežiūros laikotarpį) ir jeigu pagal Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymą jis neturi (neturėjo) teisės gauti vaiko priežiūros išmokos, skiriama 6 bazinių socialinių išmokų dydžio išmoka per mėnesį. Ši išmoka mokama nuo vaiko gimimo dienos, iki vaikui sukaks 2 metai.
+TAR pastaba. Jeigu vaikas gimė iki įstatymo Nr. XIV-83 įsigaliojimo (2021-01-01) ir jam nėra sukakę 2 metai, išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai vaiką auginančiam vienam iš vaiko tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar vaiko globėjui skiriama ir mokama nuo šio įstatymo įsigaliojimo, iki vaikui sukaks  2 metai, jeigu asmuo atitinka Lietuvos Respublikos išmokų vaikams įstatymo 9 straipsnyje nustatytus reikalavimus.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2490](../../pakeitimai/2019/XIII-2091--2020-01-01.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17222
+[Nr. XIV-83](../../pakeitimai/2020/XIV-83.md), 2020-12-15, paskelbta TAR 2020-12-23, i. k. 2020-28364
 
 2. Išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai skiriama, jeigu nors vienas iš vaiko tėvų (įtėvių) ar globėjas ir vaikas atitinka šio įstatymo 1 straipsnio 2 dalies 1, 2, 7, 9 ar 10 punkto nuostatas arba jeigu nors vienas iš vaiko tėvų (įtėvių) ar globėjas atitinka šio įstatymo 1 straipsnio 2 dalies 4, 5 ar 8 punkto nuostatas, o vaikui yra išduoti dokumentai, patvirtinantys teisę gyventi Lietuvos Respublikoje, arba jeigu šio įstatymo 1 straipsnio 2 dalies 6 punkto nuostatą atitinka nors vienas iš vaiko tėvų (įtėvių) ar globėjas ir vaikas gyvena Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje, ar Šveicarijos Konfederacijoje, ar Jungtinėje Karalystėje, ir mokama vienam iš vaiką auginančių tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar globėjui.
 Straipsnio dalies pakeitimai:
@@ -604,7 +605,7 @@ Straipsnio punkto pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                        ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 išmokų vaikams įstatymo
@@ -851,3 +852,13 @@ Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 17 ir 18 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3381](../../pakeitimai/2020/XIII-3381.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24526
 Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 1, 6, 7, 8 ir 9 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-83](../../pakeitimai/2020/XIV-83.md), 2020-12-15, paskelbta TAR 2020-12-23, i. k. 2020-28364
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 9 straipsnio pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-129](../../pakeitimai/2020/XIV-83.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28985
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 2, 6, 10, 15, 17, 18, 20 ir 21 straipsnių pakeitimo įstatymo Nr. XIII-2693 2 straipsnio pakeitimo įstatymas
