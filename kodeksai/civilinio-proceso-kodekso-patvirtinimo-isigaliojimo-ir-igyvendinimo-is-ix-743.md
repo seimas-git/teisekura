@@ -9133,6 +9133,11 @@ TAR pastaba. 650 straipsnio 2 dalies nuostatos taikomos ir administracinių teis
 Straipsnio dalies pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
 
+3. Vykdomuosius dokumentus dėl pinigų sumų išieškojimo antstoliams paskirsto Antstolių informacinė sistema Sprendimų vykdymo instrukcijoje nustatyta tvarka: proporcingai visiems toje veiklos teritorijoje veikiantiems antstoliams atsižvelgiant į Sprendimų vykdymo instrukcijoje nustatytas vykdomųjų dokumentų kategorijas ir išieškotinų sumų dydžius, taip pat užtikrinant, kad naujas vykdomasis dokumentas dėl išieškojimo iš to paties skolininko būtų paskirtas vykdyti antstoliui, jau vykdančiam išieškojimą iš šio skolininko, išskyrus atvejus, kai naujas vykdomasis dokumentas nėra vykdytinas šio antstolio veiklos teritorijoje.
+TAR pastaba. Ppaildymas 3 dalimi taikomas vykdomuosius dokumentus pateikiant vykdyti nuo 2021 m. sausio 1 d. ir 3 dalyje nustatyta tvarka vykdomieji dokumentai antstoliams paskirstomi neatsižvelgiant į vykdomuosius dokumentus, pateiktus vykdyti iki įstatymo Nr. XIII-2721 įsigaliojimo.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2721](../pakeitimai/2020/XIII-2721.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21560
+
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
