@@ -78,7 +78,9 @@ Straipsnio pakeitimai:
 
 6) nuteistieji, palikti tardymo izoliatoriuose atlikti ūkio darbus Bausmių vykdymo kodekso 68 straipsnyje nustatyta tvarka;
 
-7) asmenys, nurodyti Lietuvos Respublikos karo padėties įstatymo 12 straipsnio 5 dalyje.
+7) Neteko galios nuo 2021-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-3242](../../pakeitimai/2020/XIII-3242.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15879
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3025](../../pakeitimai/2020/XIII-3025.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13463
@@ -150,7 +152,9 @@ Straipsnio dalies pakeitimai:
 
 6) asmenys, kuriems taikomos Lietuvos Respublikos baudžiamojo proceso ir kriminalinės žvalgybos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio įstatymo nuostatos, – atskirai nuo kitų suimtųjų ir nuteistųjų;
 
-7) asmenys, nurodyti Lietuvos Respublikos karo padėties įstatymo 12 straipsnio 5 dalyje, – atskirai nuo kitų suimtųjų ir nuteistųjų.
+7) Neteko galios nuo 2021-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-3242](../../pakeitimai/2020/XIII-3242.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15879
 
 2. Įtariamieji arba kaltinamieji, įtariami arba kaltinami toje pačioje byloje, arba proceso dalyviai toje pačioje byloje laikomi atskirai tik gavus ikiteisminiam tyrimui vadovaujančio ar jį atliekančio prokuroro arba teismo, kurio žinioje yra byla, rašytinį nurodymą.
 
@@ -861,3 +865,8 @@ Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 45 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3025](../../pakeitimai/2020/XIII-3025.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13463
 Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 2, 7, 8, 9, 10, 11, 12, 17, 20, 22, 24, 26, 27, 28, 30, 32, 34, 36, 38, 39, 40 ir 42 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3242](../../pakeitimai/2020/XIII-3242.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15879
+Lietuvos Respublikos suėmimo vykdymo įstatymo Nr. I-1175 7 ir 10 straipsnių pakeitimo įstatymas
