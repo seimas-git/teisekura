@@ -204,7 +204,9 @@ Pakeistas skirsnio pavadinimas:
 
 1. Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė):
 
-1) nustato dokumentų ir archyvų valdymo ir naudojimo srities plėtros kryptis bei prioritetus, tvirtindama strateginio planavimo dokumentus;
+1) tvirtina nacionalines plėtros programas, kuriose suplanuojamos dokumentų ir archyvų valdymo ir naudojimo srities politikos pažangos uždavinius įgyvendinančios priemonės;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3110](../../pakeitimai/2020/XIII-3110.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15320
 
 2) tvirtina Dokumentų saugojimo paslaugos licencijavimo tvarkos aprašą;
 Straipsnio punkto pakeitimai:
@@ -238,7 +240,9 @@ Straipsnio punkto pakeitimai:
 
 3) dalyvauja formuojant ir įgyvendina valstybės politiką Europos Sąjungos dokumentų ir archyvų valdymo ir naudojimo srityje;
 
-4) koordinuoja strateginio planavimo dokumentų rengimą ir įgyvendinimą dokumentų ir archyvų valdymo ir naudojimo srityje;
+4) rengia ir (arba) koordinuoja dokumentų ir archyvų valdymo ir naudojimo srities priemonių rengimą ir organizuoja, koordinuoja ir kontroliuoja jų įgyvendinimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3110](../../pakeitimai/2020/XIII-3110.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15320
 
 5) Vyriausybės pavedimu įgyvendina dalį Lietuvos vyriausiojo archyvaro tarnybos ir valstybės archyvų savininko teisių ir pareigų;
 
@@ -735,3 +739,8 @@ Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 5 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2473](../../pakeitimai/2019/XIII-2473.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16483
 Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 10, 11, 12 ir 14 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3110](../../pakeitimai/2020/XIII-3110.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15320
+Lietuvos Respublikos dokumentų ir archyvų įstatymo Nr. I-1115 5 straipsnio pakeitimo įstatymas
