@@ -65,13 +65,17 @@ BENDROSIOS NUOSTATOS
 
 17. Indėlių draudimo sistemos dalyvio mokėjimo įsipareigojimai – indėlių draudimo sistemos dalyvio mokėjimo įsipareigojimai Indėlių draudimo fondui, visiškai užtikrinti užstatu, kurį sudaro mažos rizikos turtas ir į kurį neturi teisių jokie tretieji asmenys, ir kuriuo gali disponuoti Indėlių draudimo fondas.
 
-18. Indėlių draudžiamasis įvykis – bankroto bylos iškėlimas indėlių draudimo sistemos dalyviui arba priežiūros institucijos sprendimas pripažinti indėlių draudimo sistemos dalyvį nemokiu, kai indėlių draudimo sistemos dalyvis dėl su savo finansine padėtimi susijusių priežasčių negali įvykdyti pagrįsto reikalavimo grąžinti indėlio ir yra pagrindas manyti, kad to negalės padaryti artimiausiu metu.
+18. Indėlių draudžiamasis įvykis – indėlių draudimo sistemos dalyviui iškelta bankroto byla arba priežiūros institucijos raštu pareikšta nuomonė, kad indėlių draudimo sistemos dalyvis dėl su savo finansine padėtimi tiesiogiai susijusių priežasčių negali įvykdyti pagrįsto reikalavimo grąžinti indėlį ir to negalės padaryti artimiausiu metu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 19. Investavimo rizika – tikimybė patirti nuostolių dėl to, kad investicija neduos pelno arba praras vertę.
 
 20. Investicinės paslaugos – investicinės paslaugos, investicinė veikla ir papildomos paslaugos, kaip tai apibrėžta Lietuvos Respublikos finansinių priemonių rinkų įstatyme.
 
-21. Investuotojas – fizinis ar juridinis asmuo arba kita organizacija, perdavę įsipareigojimų investuotojams draudimo sistemos dalyviui pinigų ir (arba) finansinių priemonių, norėdami pasinaudoti įsipareigojimų investuotojams draudimo sistemos dalyvio teikiamomis investicinėmis paslaugomis, arba, jeigu investicija bendra, kiekvienas įsipareigojimų investuotojams draudimo sistemos dalyviui perduotų pinigų arba finansinių priemonių bendraturtis (fizinis ar juridinis asmuo arba kita organizacija).
+21. Investuotojas – fizinis ar juridinis asmuo arba kita organizacija, naudodamiesi įsipareigojimų investuotojams draudimo sistemos dalyvio teikiamomis investicinėmis paslaugomis perdavę (patikėję) įsipareigojimų investuotojams draudimo sistemos dalyviui pinigų ir (arba) finansinių priemonių, arba, jeigu investicija bendra, kiekvienas įsipareigojimų investuotojams draudimo sistemos dalyviui perduotų (patikėtų) pinigų arba finansinių priemonių bendraturtis (fizinis ar juridinis asmuo arba kita organizacija).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 22. Įsipareigojimai investuotojui – įsipareigojimų investuotojams draudimo sistemos dalyvio įsipareigojimai grąžinti investuotojui priklausančius pinigus ir (arba) finansines priemones.
 
@@ -119,7 +123,9 @@ Straipsnio dalies pakeitimai:
 
 42. Valstybės narės indėlių draudimo sistemos administratorius – kitos valstybės narės indėlių draudimo sistemą administruojanti įstaiga arba tuo atveju, kai indėlių draudimo sistemą administruoja privatus asmuo, viešosios valdžios institucija, kurią atitinkama valstybė narė paskyrė vykdyti tos indėlių draudimo sistemos priežiūrą.
 
-43. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos bankų įstatyme, Lietuvos Respublikos Centrinės kredito unijos įstatyme, Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos įsakomųjų ir paprastųjų vekselių įstatyme, Lietuvos Respublikos kredito unijų įstatyme, Lietuvos Respublikos mokėjimų įstatyme.
+43. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos bankų įstatyme, Lietuvos Respublikos centrinių kredito unijų įstatyme, Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos įsakomųjų ir paprastųjų vekselių įstatyme, Lietuvos Respublikos kredito unijų įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 ANTRASIS SKIRSNIS
 IndĖlių draudimas
@@ -144,7 +150,9 @@ IndĖlių draudimas
 
 7) indėliai, kurių savininkų tapatybė nenustatyta (anoniminėse ir koduotose sąskaitose laikomi indėliai);
 
-8) pagal Lietuvos Respublikos draudimo įstatymą veikiančių draudimo įmonių ir perdraudimo įmonių indėliai;
+8) draudimo įmonių ir perdraudimo įmonių, kitose valstybėse narėse ir trečiosiose valstybėse įsteigtų draudimo įmonių ir perdraudimo įmonių indėliai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 9) kolektyvinio investavimo subjektų indėliai;
 
@@ -156,9 +164,17 @@ IndĖlių draudimas
 
 13) paties indėlių draudimo sistemos dalyvio išleisti skolos vertybiniai popieriai ir įsipareigojimai, susiję su jo akceptais ir paprastaisiais vekseliais;
 
-14) elektroniniai pinigai ir elektroninių pinigų įstaigos iš elektroninių pinigų turėtojų mainams į elektroninius pinigus gautos lėšos.
+14) elektroniniai pinigai ir iš elektroninių pinigų turėtojų mainams į elektroninius pinigus gautos lėšos.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
-3. Nustatydama, ar indėlininko indėliai yra tinkami drausti, kredito įstaiga turi teisę vadovautis kliento ar priežiūros institucijos pateikta informacija, išskyrus atvejus, kai kredito įstaigai yra žinoma arba turėtų būti žinoma, kad ta informacija yra neteisinga.
+3. Šio straipsnio 2 dalyje nurodytų subjektų indėliai nėra indėlių draudimo objektas, neatsižvelgiant į tai, pagal kurios valstybės teisės aktus šie subjektai yra įsteigti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
+4. Nustatydama, ar indėlininko indėliai yra tinkami drausti, kredito įstaiga turi teisę vadovautis kliento ar priežiūros institucijos pateikta informacija, išskyrus atvejus, kai kredito įstaigai yra žinoma arba turėtų būti žinoma, kad ta informacija yra neteisinga.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 4 straipsnis. Indėlių draudimo suma
 
@@ -178,19 +194,9 @@ IndĖlių draudimas
 
 3. Apskaičiuojant indėlių draudimo sumą vienam indėlininkui pagal šio straipsnio 2 dalį, prie indėlininkui priklausančių tinkamų drausti indėlių sumos, buvusios kredito įstaigoje indėlių draudžiamojo įvykio dieną, bet ne didesnės kaip 100 000 eurų, pridedami šio straipsnio 2 dalyje nurodyti pinigai. Bendra indėlių draudimo suma vienam indėlininkui negali viršyti indėlio likučio, buvusio kredito įstaigoje indėlių draudžiamojo įvykio dieną.
 
-5 straipsnis. Papildomas indėlių draudimas
-
-1. Papildomai draudžiami tik tie tinkami drausti indėliai, kurių draudimo (arba kitokio saugumo užtikrinimo) sąlygos pagal trečiosios valstybės teisės aktus yra blogesnės, negu nustatyta šiame įstatyme.
-
-2. Jeigu trečiosios valstybės bankas Lietuvos Respublikoje įsteigia filialą ir šiame filiale laikomi indėliai draudžiami (kompensuojami) arba kitaip užtikrinamas jų saugumas pagal trečiosios valstybės teisės aktus, tačiau valstybės įmonės „Indėlių ir investicijų draudimas“ (toliau – draudimo įmonė) taryba nustato, kad šios indėlių draudimo (kompensavimo) arba kitokio saugumo užtikrinimo sąlygos yra blogesnės, negu nustatyta šiame įstatyme, filialą įsteigęs trečiosios valstybės bankas privalo dalyvauti Lietuvos indėlių draudimo sistemoje ir papildomai apdrausti banko filiale laikomus tinkamus drausti indėlius.
-
-3. Papildomo indėlių draudimo suma yra lygi trečiosios valstybės banko filiale laikomų tinkamų drausti indėlių sumos ir sumos, kuri išmokama indėlininkui pagal trečiosios valstybės teisės aktus, reglamentuojančius tos šalies indėlių draudimo sistemą, skirtumui, tačiau papildomo indėlių draudimo suma kartu su pagal trečiosios valstybės teisės aktus išmokama suma negali viršyti šio įstatymo 4 straipsnyje nustatytos sumos.
-
-4. Papildomo indėlių draudimo tvarką nustato ir draudimo įmonės interneto svetainėje skelbia draudimo įmonės taryba.
-
-5. Jeigu trečiosios valstybės bankas Lietuvos Respublikoje įsteigia filialą ir šiame filiale tinkami drausti indėliai nedraudžiami (arba kitaip neužtikrinamas jų saugumas pagal trečiosios valstybės teisės aktus), filialą įsteigęs trečiosios valstybės bankas privalo dalyvauti Lietuvos indėlių draudimo sistemoje ir apdrausti banko filiale laikomus tinkamus drausti indėlius pagal šį įstatymą.
-
-6. Trečiosios valstybės bankas, pateikdamas Lietuvos bankui prašymą įsteigti Lietuvos Respublikoje filialą, kuriame numatoma priimti indėlius, arba prašymą suteikti teisę priimti indėlius, turi pateikti draudimo įmonei teisės aktų, kuriuose nustatomos indėlių draudimo sąlygos toje trečiojoje valstybėje, kopijas ir patvirtintus jų vertimus į lietuvių kalbą. Apie indėlių draudimo sąlygų trečiojoje valstybėje pasikeitimus trečiosios valstybės bankas privalo nedelsdamas informuoti draudimo įmonę.
+5 straipsnis. Neteko galios nuo 2021-01-01
+Straipsnio naikinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 6 straipsnis. Indėlių draudimo išmokos apskaičiavimas
 
@@ -198,7 +204,9 @@ IndĖlių draudimas
 
 2. Jeigu tinkamas drausti indėlis laikomas bendroje sąskaitoje, tinkamas drausti indėlis padalijamas kiekvienam bendraturčiui lygiomis dalimis, jeigu sutartyse, iš kurių atsiranda reikalavimo teisės, ar teismų sprendimuose nenustatyta kitaip. Kiekvienas asmuo, atidarydamas bendrą sąskaitą kredito įstaigoje, privalo kredito įstaigai nurodyti, kad atidaroma sąskaita yra bendra sąskaita, ir kredito įstaigai pateikti asmenų, kurie turi teises į bendroje sąskaitoje laikomus indėlius, tapatybę patvirtinančius dokumentus teisės aktų ir kredito įstaigos nustatyta tvarka.
 
-3. Jeigu tinkamas drausti indėlis yra depozitinėje sąskaitoje, tinkamas drausti indėlis padalijamas kiekvienam fiziniam ar juridiniam asmeniui arba kitai organizacijai, kuriems priklauso depozitinėje sąskaitoje laikomos lėšos, pagal jiems priklausančią indėlio dalį. Kiekvienas asmuo, atidarydamas kredito įstaigoje sąskaitą, kurioje bus laikomos tik kitiems asmenims nuosavybės, patikėjimo teise ar kitais pagrindais priklausančios lėšos, privalo kredito įstaigai nurodyti, kad atidaroma sąskaita yra depozitinė sąskaita, nurodyti įstatymą, kuriuo vadovaujantis atidaryta tokia sąskaita, ir kredito įstaigos arba draudimo įmonės reikalavimu per 5 darbo dienas pateikti duomenis apie tokioje sąskaitoje laikomas kiekvienam asmeniui priklausančias lėšas. Duomenų pateikimo draudimo įmonei formą, turinį ir tvarką nustato ir savo interneto svetainėje skelbia draudimo įmonė.
+3. Jeigu tinkamas drausti indėlis yra depozitinėje sąskaitoje, tinkamas drausti indėlis padalijamas kiekvienam fiziniam ar juridiniam asmeniui arba kitai organizacijai, kuriems priklauso depozitinėje sąskaitoje laikomos lėšos, pagal jiems priklausančią indėlio dalį. Kiekvienas asmuo, atidarydamas kredito įstaigoje sąskaitą, kurioje bus laikomos tik kitiems asmenims nuosavybės, patikėjimo teise ar kitais pagrindais priklausančios lėšos, privalo kredito įstaigai nurodyti, kad atidaroma sąskaita yra depozitinė sąskaita, nurodyti įstatymą, kuriuo vadovaujantis atidaryta ši sąskaita, ir kredito įstaigos arba valstybės įmonės „Indėlių ir investicijų draudimas“ (toliau – draudimo įmonė) reikalavimu per 5 darbo dienas pateikti duomenis apie šioje sąskaitoje laikomas kiekvienam asmeniui priklausančias lėšas. Duomenų pateikimo draudimo įmonei formą, turinį ir tvarką nustato ir savo interneto svetainėje skelbia draudimo įmonė.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 4. Indėlių draudimo išmokos suma vienam indėlininkui yra lygi indėlių draudimo sumai, nustatytai pagal šio įstatymo 4 straipsnį.
 
@@ -208,7 +216,9 @@ IndĖlių draudimas
 
 7. Indėlių draudimo išmokos apskaičiuojamos ir mokamos pagal indėlių draudimo sistemos dalyvio indėlių draudžiamojo įvykio dienos duomenis apie indėlius ir indėlininkus. Indėlių draudimo išmokos sumą pagal indėlių draudimo sistemos dalyvio pateiktus duomenis apskaičiuoja ir indėlių draudimo išmokų išmokėjimą organizuoja draudimo įmonė. Už draudimo įmonei perduotų duomenų tikrumą ir pateikimą laiku atsako indėlių draudimo sistemos dalyvis.
 
-8. Indėlių draudimo sistemos dalyviai privalo įdiegti priemones, leidžiančias iš karto identifikuoti kiekvienam indėlininkui priklausančią tinkamų drausti indėlių sumą, pagrindinių apdraustųjų indėlių sumą ir kitus duomenis, reikalingus indėlių draudimo išmokoms apskaičiuoti, kuriuos draudimo įmonės prašymu indėlių draudimo sistemos dalyviai privalo pateikti draudimo įmonei nedelsdami, bet ne vėliau kaip per 2 darbo dienas nuo indėlių draudžiamojo įvykio dienos, išskyrus atvejus, numatytus šio straipsnio 3 ir 5 dalyse.
+8. Indėlių draudimo sistemos dalyviai privalo įdiegti priemones, leidžiančias iš karto identifikuoti kiekvienam indėlininkui priklausančią tinkamų drausti indėlių sumą, pagrindinių apdraustųjų indėlių sumą ir kitus indėlių draudimo išmokoms apskaičiuoti reikalingus duomenis, kuriuos draudimo įmonės prašymu indėlių draudimo sistemos dalyviai privalo pateikti draudimo įmonei nedelsdami, bet ne vėliau kaip per 2 darbo dienas nuo draudimo įmonės prašymo pateikimo dienos, išskyrus atvejus, numatytus šio straipsnio 3 ir 5 dalyse.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 9. Indėlių draudimo išmokų apskaičiavimo tvarką nustato ir draudimo įmonės interneto svetainėje skelbia draudimo įmonės taryba.
 
@@ -216,8 +226,6 @@ IndĖlių draudimas
 
 1. Indėlininkas įgyja teisę į indėlių draudimo išmoką nuo indėlių draudžiamojo įvykio dienos. Jeigu indėlių draudžiamojo įvykio dieną indėlininkui priklausančios lėšos vadovaujantis įstatymais turi būti laikomos depozitinėje sąskaitoje, indėlininkams priklausančios draudimo išmokos šiame straipsnyje nustatyta tvarka išmokamos tam asmeniui, kurio vardu atidarytoje sąskaitoje laikomos indėlininkams priklausančios lėšos. Indėlių draudimo išmoka mokama eurais. Indėlių draudimo išmoka mokama euro centų tikslumu – dviejų skaitmenų po kablelio tikslumu ir apvalinama pagal matematines skaičių apvalinimo taisykles.
 
-2. Indėlių draudimo išmokos išmokamos, išskyrus šio straipsnio 4 dalyje nustatytas išimtis, per 15 darbo dienų nuo indėlių draudžiamojo įvykio dienos.
-2 dalies redakcija nuo 2021 m. sausio 1 d. iki 2023 m. gruodžio 31 d.:
 2. Indėlių draudimo išmokos išmokamos, išskyrus šio straipsnio 4 dalyje nustatytas išimtis, per 10 darbo dienų nuo indėlių draudžiamojo įvykio dienos.
 2 dalies redakcija nuo 2024 m. sausio 1 d.:
 2. Indėlių draudimo išmokos išmokamos, išskyrus šio straipsnio 4 dalyje nustatytas išimtis, per 7 darbo dienas nuo indėlių draudžiamojo įvykio dienos.
@@ -235,13 +243,17 @@ TAR pastaba. 7 straipsnio 3 dalis įsigalioja 2016 m. gegužės 31 d. 7 straipsn
 
 4) draudimo įmonė iš indėlių draudimo sistemos dalyvio gauna duomenis apie indėlių draudimo išmokos sumą, kuri bus didesnė kaip 100 000 eurų dėl šio įstatymo 4 straipsnio 2 dalyje nurodytų priežasčių, sumai, viršijančiai 100 000 eurų, – iki bus išsiaiškintos šio įstatymo 4 straipsnio 2 dalyje nurodytos sumos, bet ne ilgiau kaip 3 mėnesiams nuo indėlių draudžiamojo įvykio dienos;
 
-5) reikalavimus atitinkantis indėlis laikomas bendroje ar depozitinėje sąskaitoje – iki bus išsiaiškintos konkrečiam asmeniui bendroje ar depozitinėje sąskaitoje priklausančios sumos, bet ne ilgiau kaip 3 mėnesiams nuo indėlių draudžiamojo įvykio dienos;
+5) tinkamas drausti indėlis laikomas bendroje ar depozitinėje sąskaitoje – iki bus išsiaiškintos konkrečiam asmeniui bendroje ar depozitinėje sąskaitoje priklausančios sumos, bet ne ilgiau kaip 3 mėnesiams nuo indėlių draudžiamojo įvykio dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 6) indėlių draudimo išmokos mokamos Lietuvos Respublikoje įsteigtos kredito įstaigos priimančiojoje valstybėje narėje įsteigto filialo indėlininkams pagal šio straipsnio 7 dalį – iki priimančiosios valstybės narės indėlių draudimo sistemos administratorius patvirtins, kad jis yra pasiruošęs mokėti indėlių draudimo išmokas;
 
 7) indėlių draudimo išmokos mokamos kitoje valstybėje narėje buveinę turinčios kredito įstaigos Lietuvos Respublikoje įsteigto filialo indėlininkams pagal šio straipsnio 8 dalį – iki buveinės valstybės narės indėlių draudimo sistemos, kurios dalyvė yra kredito įstaiga, įsteigusi filialą Lietuvos Respublikoje, administratorius pateiks draudimo įmonei duomenis, reikalingus draudimo išmokoms išmokėti, ir perves draudimo išmokoms išmokėti reikiamą lėšų sumą;
 
-8) papildomo draudimo pagal šio įstatymo 5 straipsnio 2 dalį indėlių draudimo išmokos mokamos trečiosios valstybės kredito įstaigos Lietuvos Respublikoje įsteigto filialo indėlininkams pagal šio straipsnio 9 dalį – iki trečiosios valstybės indėlių draudimo sistemos, kurios dalyvė yra kredito įstaiga, įsteigusi filialą Lietuvos Respublikoje, administratorius pateiks draudimo įmonei duomenis, reikalingus draudimo išmokoms išmokėti.
+8) indėlininkui ar kitam asmeniui, kurie turi reikalavimo teisę į indėlių draudimo išmoką, dėl jų laikomų kaip indėlių pinigų įsigijimo teisėtumo pareikštas kaltinimas dėl pinigų plovimo ir (ar) teroristų finansavimo, – iki galutinio teismo sprendimo įsiteisėjimo.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 5. Indėlių draudimo išmokos Indėlių draudimo fondo vardu gali būti išmokamos draudimo įmonės tarybos nustatytais atvejais per draudimo įmonę arba per draudimo įmonės atrinktą mokėjimo paslaugų teikėją. Draudimo įmonės taryba nustato mokėjimo paslaugų teikėjo (teikėjų), per kurį (kuriuos) bus mokamos indėlių draudimo išmokos, atrankos tvarką. Indėlių draudimo išmokų išmokėjimo paslaugų įsigijimui taikomas specialus informacijos apsaugos reikalavimas – apie vykdomą pasirengimą įsigyti indėlių draudimo išmokų išmokėjimo paslaugas ir šių paslaugų įsigijimą neskelbiama viešai.
 
@@ -251,7 +263,9 @@ TAR pastaba. 7 straipsnio 3 dalis įsigalioja 2016 m. gegužės 31 d. 7 straipsn
 
 8. Valstybės narės jurisdikcijai priklausančio banko Lietuvos Respublikoje įsteigto filialo indėlininkams indėlių draudimo išmokas buveinės valstybės narės, kurioje įsteigtas bankas, indėlių draudimo sistemos administratoriaus vardu moka draudimo įmonė, gavusi iš tos valstybės narės indėlių draudimo sistemos administratoriaus duomenis ir lėšas, reikalingas indėlių draudimo išmokoms išmokėti. Draudimo įmonė neatsako už buveinės valstybės narės, kurioje įsteigtas bankas, indėlių draudimo sistemos administratoriaus pateiktų duomenų teisingumą ir indėlių draudimo išmokų dydžio apskaičiavimą. Šiuo atveju ginčai sprendžiami buveinės valstybės narės, kurioje įsteigtas bankas, teismuose pagal tos valstybės narės teisę. Draudimo įmonė kreipiasi į buveinės valstybės narės, kurioje įsteigtas bankas, indėlių draudimo sistemos administratorių dėl indėlių draudimo išmokų išmokėjimo šio banko Lietuvos Respublikoje įsteigto filialo indėlininkams administravimo išlaidų apmokėjimo. Draudimo įmonė teikia tokio filialo indėlininkams informaciją valstybės narės indėlių draudimo sistemos, kurios dalyvė yra kredito įstaiga, administratoriaus vardu ir jo vardu turi teisę gauti korespondenciją iš tokio filialo indėlininkų.
 
-9. Draudimo įmonė trečiosios valstybės kredito įstaigos Lietuvos Respublikoje įsteigto filialo indėlininkams papildomo draudimo pagal šio įstatymo 5 straipsnio 2 dalį išmoką išmoka tik iš trečiosios valstybės indėlių draudimo sistemos, kurios dalyvė yra kredito įstaiga, gavusi duomenis, reikalingus draudimo išmokoms išmokėti.
+9. Neteko galios nuo 2021-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 10. Draudimo įmonė priimančiosios valstybės narės indėlių draudimo sistemos administratoriui teikia informaciją, kaip indėlių draudimo sistemos dalyviai, įsteigę filialą valstybėje narėje, laikosi šio įstatymo nustatytų reikalavimų, apie jų testavimo nepalankiausiomis sąlygomis rezultatus ir visą informaciją, reikalingą pasirengti išmokėti indėlių draudimo išmokas filialo indėlininkams, įskaitant duomenis apie tinkamus drausti indėlius, laikydamasi duomenų apsaugos ir konfidencialumo reikalavimų.
 
@@ -267,13 +281,16 @@ TAR pastaba. 7 straipsnio 3 dalis įsigalioja 2016 m. gegužės 31 d. 7 straipsn
 
 8 straipsnis. Indėlių draudimo išmokų mokėjimo apribojimai
 
-1. Indėlių draudimo išmokos nemokamos:
+Indėlių draudimo išmokos nemokamos:
 
 1) už šio įstatymo 3 straipsnio 2 dalyje nurodytus indėlius, lėšas, pinigus, vertybinius popierius ir įsipareigojimus;
 
-2) indėlininkams už indėlius sąskaitoje, kurioje per pastaruosius 24 mėnesius iki indėlių draudžiamojo įvykio dienos nėra atlikta jokių su indėliu susijusių operacijų ir laikomo indėlio suma yra mažesnė kaip 10 eurų.
+2) indėlininkams už indėlius sąskaitoje, kurioje per pastaruosius 24 mėnesius iki indėlių draudžiamojo įvykio dienos nėra atlikta jokių su indėliu susijusių operacijų ir laikomo indėlio suma yra mažesnė kaip 10 eurų;
 
-2. Indėlių draudimo išmokų išmokėjimas stabdomas, kai indėlininkui ar kitam asmeniui, turintiems reikalavimo teisę į indėlių draudimo išmoką, yra pareikštas kaltinimas dėl pinigų plovimo, iki galutinio teismo sprendimo įsiteisėjimo.
+3) indėlininkams ar kitiems asmenims, kurie turi reikalavimo teisę į indėlių draudimo išmoką ir kuriems dėl jų laikomų kaip indėlių pinigų įsigijimo teisėtumo priimtas apkaltinamasis nuosprendis baudžiamojoje byloje dėl pinigų plovimo ir (ar) teroristų finansavimo
+
+Straipsnio pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 9 straipsnis. Indėlių draudimo išmokos išmokėjimo padariniai
 
@@ -300,7 +317,9 @@ TAR pastaba. Indėlių draudimo sistemos dalyviai esamus indėlininkus privalo p
 
 7. Jeigu kredito įstaiga pasitraukė iš indėlių draudimo sistemos arba indėlių draudimas jai buvo nutrauktas, ji per vieną mėnesį apie tai privalo informuoti savo klientus šio straipsnio 4 dalyje nustatyta tvarka.
 
-8. Indėlių draudimo sistemos dalyvis privalo informuoti savo indėlininkus apie numatomą reorganizavimą įstatymų nustatyta tvarka, bet ne vėliau kaip likus vienam mėnesiui iki reorganizavimo pabaigos. Jeigu būtina išsaugoti komercinę paslaptį arba siekiama finansų sistemos stabilumo, priežiūros institucija turi teisę sutrumpinti šioje dalyje nustatytą terminą. Nuo informavimo apie indėlių draudimo sistemos dalyvio reorganizavimą dienos indėlininkai, nepatirdami jokių finansinių nuostolių, turi teisę per 3 mėnesius savo tinkamus drausti indėlius, įskaitant visas sukauptas palūkanas ir bet kokią kitą finansinę naudą, neapsiribodami šio įstatymo 4 straipsnyje nustatyta indėlių draudimo suma, tačiau ne didesnius negu buvusius reorganizavimo pabaigos dieną, atsiimti arba perkelti į kitą kredito įstaigą.
+8. Indėlių draudimo sistemos dalyvis privalo informuoti savo indėlininkus apie numatomą reorganizavimą įstatymų nustatyta tvarka, bet ne vėliau kaip likus vienam mėnesiui iki reorganizavimo pabaigos. Jeigu būtina išsaugoti komercinę paslaptį arba siekiama finansų sistemos stabilumo, priežiūros institucija turi teisę sutrumpinti šioje dalyje nustatytą terminą. Nuo informavimo apie indėlių draudimo sistemos dalyvio reorganizavimą dienos indėlininkai, nepatirdami jokių finansinių nuostolių, turi teisę per 3 mėnesius savo tinkamus drausti indėlius, įskaitant visas sukauptas palūkanas ir bet kokią kitą finansinę naudą, viršijančius šio įstatymo 4 straipsnyje nustatytą indėlių draudimo sumą, tačiau ne didesnius negu buvusius reorganizavimo pabaigos dieną, atsiimti arba perkelti į kitą kredito įstaigą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 9. Šio straipsnio nuostatų mutatis mutandis privalo laikytis Lietuvos Respublikoje veikiantys valstybių narių ar trečiųjų valstybių kredito įstaigų filialai, kurie nėra Lietuvos Respublikos indėlių draudimo sistemos dalyviai.
 
@@ -312,11 +331,14 @@ TAR pastaba. Indėlių draudimo sistemos dalyviai esamus indėlininkus privalo p
 
 1) Lietuvos Respublikoje įsteigti bankai, įskaitant šių bankų filialus, įsteigtus Lietuvos Respublikoje ir kitose valstybėse narėse;
 
-2) trečiųjų valstybių bankai, Lietuvos Respublikoje įsteigę filialą, kuriuose laikomi indėliai nedraudžiami arba kitaip neužtikrinamas jų saugumas pagal trečiosios valstybės, kurios jurisdikcijai priklauso filialą įsteigęs bankas, teisės aktus;
+2) Lietuvos Respublikoje įsteigti trečiųjų valstybių bankų filialai, kai draudimo įmonės taryba nustato, kad filiale laikomų indėlių apsauga nėra lygiavertė šiame įstatyme nustatytai indėlių apsaugai. Draudimo įmonės taryba, vertindama Lietuvos Respublikoje įsteigtame trečiosios valstybės banko filiale laikomų indėlių apsaugos lygiavertiškumą, bent jau patikrina, ar filialo indėlininkams yra užtikrinta tokio pat dydžio indėlių draudimo suma ir indėlių draudimo objektas, kaip nustatyta šiame įstatyme;
 
-3) trečiųjų valstybių bankai, Lietuvos Respublikoje įsteigę filialą, kuriuose laikomi indėliai draudžiami (kompensuojami) arba kitaip užtikrinamas jų saugumas pagal trečiosios valstybės teisės aktus, tačiau draudimo įmonės taryba nustato, kad šios indėlių draudimo (kompensavimo) arba kitokio saugumo užtikrinimo sąlygos yra blogesnės, negu nustatyta šiame įstatyme;
+3) Lietuvos Respublikoje įsteigtos centrinės kredito unijos;
 
-4) Lietuvos Respublikoje įsteigtos kredito unijos ir Centrinė kredito unija.
+4) Lietuvos Respublikoje įsteigtos kredito unijos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 2. Šio straipsnio 1 dalyje nurodyti subjektai Lietuvos Respublikos indėlių draudimo sistemos dalyviais tampa nuo tos dienos, kai į Indėlių draudimo fondą sumoka pirmąją (avansinę) indėlių draudimo įmoką.
 
@@ -338,56 +360,60 @@ TAR pastaba. Indėlių draudimo sistemos dalyviai esamus indėlininkus privalo p
 
 12 straipsnis. Periodinės (ex ante) indėlių draudimo įmokos
 
-1. Indėlių draudimo sistemos dalyviai į Indėlių draudimo fondą privalo mokėti periodines (ex ante) ir specialiąsias (ex post) indėlių draudimo įmokas. Periodinės (ex ante) ir specialiosios (ex post) indėlių draudimo įmokos į Indėlių draudimo fondą skaičiuojamos ir mokamos nuo pas indėlių draudimo sistemos dalyvį indėlininkų laikomų pagrindinių apdraustųjų indėlių sumos, išskyrus šio įstatymo 11 straipsnio 1 dalies 3 punkte nurodytus indėlių draudimo sistemos dalyvius, kurių periodinės (ex ante) ir specialiosios (ex post) įmokos yra skaičiuojamos nuo šio įstatymo 5 straipsnio 3 dalyje nurodytos papildomos indėlių draudimo sumos. Periodinių (ex ante) draudimo įmokų apskaičiavimo tikslais visos vienoje depozitinėje sąskaitoje esančios lėšos laikomos priklausančiomis vienam indėlininkui.
+1. Indėlių draudimo sistemos dalyviai į Indėlių draudimo fondą privalo mokėti periodines (ex ante) indėlių draudimo įmokas. Periodinės (ex ante) indėlių draudimo įmokos į Indėlių draudimo fondą skaičiuojamos ir mokamos nuo pas indėlių draudimo sistemos dalyvį indėlininkų laikomų pagrindinių apdraustųjų indėlių sumos. Periodinių (ex ante) draudimo įmokų apskaičiavimo tikslais visos vienoje depozitinėje sąskaitoje esančios lėšos laikomos priklausančiomis vienam indėlininkui.
 
 2. Indėlių draudimo sistemos dalyvio periodinės (ex ante) indėlių draudimo įmokos dydis apskaičiuojamas atsižvelgiant į:
 
 1) pas indėlių draudimo sistemos dalyvį indėlininkų laikomų pagrindinių apdraustųjų indėlių sumą;
 
-2) pas konkretų indėlių draudimo sistemos dalyvį indėlininkų laikomų apdraustųjų pagrindinių indėlių sumos ir pas visus indėlių draudimo sistemos dalyvius indėlininkų laikomų pagrindinių apdraustųjų indėlių sumos santykį;
+2) pas konkretų indėlių draudimo sistemos dalyvį indėlininkų laikomų pagrindinių apdraustųjų indėlių sumos ir pas visus indėlių draudimo sistemos dalyvius indėlininkų laikomų pagrindinių apdraustųjų indėlių sumos santykį;
 
-3) konkretaus indėlių draudimo sistemos dalyvio veiklos rizikingumą, kurį nustato priežiūros institucija;
-TAR pastaba. 12 straipsnio 2 dalies 3 punktas įsigalioja 2016 m. sausio 1 d.
+3) konkretaus indėlių draudimo sistemos dalyvio veiklos rizikos koeficientą, kurį nustato priežiūros institucija;
 
-4) visų indėlių draudimo sistemos dalyvių tam tikrais metais į Indėlių draudimo fondą mokėtiną metinę periodinių (ex ante) indėlių draudimo įmokų sumą (toliau – metinė periodinių (ex ante) indėlių draudimo įmokų suma).
+4) metinę periodinių (ex ante) indėlių draudimo įmokų normą, kuri yra lygi visų indėlių draudimo sistemos dalyvių tam tikrais metais į Indėlių draudimo fondą mokėtinos metinės periodinių (ex ante) indėlių draudimo įmokų sumos ir visų indėlių draudimo sistemos dalyvių pagrindinių apraustųjų indėlių sumos santykiui, išreikštam procentais (toliau – metinė periodinių (ex ante) indėlių draudimo įmokų norma).
 
-3. Periodinių (ex ante) indėlių draudimo įmokų ir specialiųjų (ex post) indėlių draudimo įmokų apskaičiavimo tikslais indėlių draudimo sistemos dalyvio veiklos rizikingumas nustatomas atsižvelgiant į konkretaus indėlių draudimo sistemos dalyvio vykdomo verslo modelį, jo turto kokybę, teisės aktuose įtvirtintus indėlių draudimo sistemos dalyvių veiklos riziką ribojančius normatyvus ir kitus indėlių draudimo sistemos dalyvio veiklos riziką apibūdinančius kriterijus. Indėlių draudimo sistemos dalyvio veiklos rizikos įvertinimo metodus ir tvarką, atsižvelgdama į Europos bankininkystės institucijos 2015 m. gegužės 28 d. gaires EBA/GL/2015/10 dėl įnašų į indėlių garantijų sistemas apskaičiavimo metodų (toliau – Europos bankininkystės institucijos gairės EBA/GL/2015/10), bendradarbiaudama su draudimo įmone, nustato ir tvirtina priežiūros institucija. Apie patvirtintus indėlių draudimo sistemos dalyvio veiklos rizikos įvertinimo metodus priežiūros institucija informuoja Europos bankininkystės instituciją.
+3. Periodinių (ex ante) indėlių draudimo įmokų ir specialiųjų (ex post) indėlių draudimo įmokų apskaičiavimo tikslais indėlių draudimo sistemos dalyvio veiklos rizikos koeficientas nustatomas kartą per metus, atsižvelgiant į konkretaus indėlių draudimo sistemos dalyvio verslo modelį, jo turto kokybę, teisės aktuose nustatytus indėlių draudimo sistemos dalyvių veiklos riziką ribojančius normatyvus ir kitus indėlių draudimo sistemos dalyvio veiklos riziką apibūdinančius kriterijus. Per einamuosius metus prie Lietuvos Respublikos indėlių draudimo sistemos prisijungusiems naujiems indėlių draudimo sistemos dalyviams, atsižvelgiant į tuos pačius kriterijus, nustatomas laikinas atskirasis rizikos koeficientas, taikytinas iki reguliaraus metinio visų indėlių draudimo sistemos dalyvių veiklos rizikos koeficientų nustatymo. Indėlių draudimo sistemos dalyvio veiklos rizikos koeficiento ir laikino atskirojo rizikos koeficiento nustatymo metodus ir tvarką, atsižvelgdama į Europos bankininkystės institucijos 2015 m. gegužės 28 d. gaires EBA/GL/2015/10 dėl įnašų į indėlių garantijų sistemas apskaičiavimo metodų (toliau – Europos bankininkystės institucijos gairės EBA/GL/2015/10), bendradarbiaudama su draudimo įmone, nustato ir tvirtina priežiūros institucija. Apie patvirtintus indėlių draudimo sistemos dalyvio veiklos rizikos koeficiento nustatymo metodus priežiūros institucija informuoja Europos bankininkystės instituciją.
 
-4. Metinę periodinių (ex ante) indėlių draudimo įmokų sumą nustato ir peržiūri draudimo įmonės savininko teises ir pareigas įgyvendinanti institucija, gavusi draudimo įmonės tarybos išvadą. Metinė periodinių (ex ante) indėlių draudimo įmokų suma negali būti didesnė kaip 0,5 procento visų indėlių draudimo sistemos dalyvių pagrindinių apdraustųjų indėlių sumos. Metinė periodinių (ex ante) indėlių draudimo įmokų suma nustatoma kuo tolygiau paskirstant finansinę naštą per laikotarpį, iki bus pasiekti mažiausiasis ir nacionalinis tiksliniai lygiai, atsižvelgiant į:
+4. Metinę periodinių (ex ante) indėlių draudimo įmokų normą nustato ir peržiūri draudimo įmonės savininko teises ir pareigas įgyvendinanti institucija, gavusi draudimo įmonės tarybos išvadą. Metinė periodinių (ex ante) indėlių draudimo įmokų norma negali būti didesnė kaip 0,5 procento. Metinė periodinių (ex ante) indėlių draudimo įmokų norma nustatoma kuo tolygiau paskirstant finansinę naštą per laikotarpį, iki bus pasiekti mažiausiasis ir nacionalinis tiksliniai lygiai, atsižvelgiant į:
 
-1) Indėlių draudimo fondo turimus finansinius išteklius, įvertinus jo turimus skolinius įsipareigojimus;
+1) Indėlių draudimo fondo turimus finansinius išteklius, įvertinus šio fondo turimus skolinius įsipareigojimus;
 
-2) tikslą iki 2024 m. liepos 3 d. pasiekti mažiausiąjį tikslinį lygį, išskyrus šio įstatymo 15 straipsnio 3 ir 4 dalyse nustatytas išimtis, ir iki 2028 m. liepos 3 d. – nacionalinį tikslinį lygį;
+2) tikslą iki 2024 m. liepos 3 d. pasiekti mažiausiąjį tikslinį lygį ir iki 2038 m. liepos 3 d. pasiekti nacionalinį tikslinį lygį, išskyrus šio įstatymo 15 straipsnio 3 ir 4 dalyse nustatytas išimtis;
 
 3) poreikį išlaikyti ir atkurti mažiausiąjį ir nacionalinį tikslinius lygius;
 
 4) esamą verslo ciklo stadiją ir galimą prociklinį periodinių (ex ante) indėlių draudimo įmokų poveikį indėlių draudimo sistemos dalyvių finansinei būklei, atsižvelgiant į Europos bankininkystės institucijos gaires EBA/GL/2015/10.
 
-5. Metinė periodinių (ex ante) indėlių draudimo įmokų suma nustatoma iki gegužės 31 d. vieniems metams nuo liepos 1 d. iki kitų metų birželio 30 d. Nustatant metinę periodinių (ex ante) indėlių draudimo įmokų sumą, vertinami praėjusių kalendorinių metų gruodžio 31 d. duomenys. Draudimo įmonės savininko teises ir pareigas įgyvendinanti institucija turi teisę kartą per metus peržiūrėti nustatytą metinę periodinių (ex ante) indėlių draudimo įmokų sumą ir ją pakeisti, jeigu Indėlių draudimo fondo finansiniai ištekliai padidėja arba sumažėja didesne kaip dviejų trečdalių mažiausiojo tikslinio lygio suma. Tokia peržiūra gali būti atliekama iki lapkričio 30 d. 6 mėnesių laikotarpiui nuo kitų metų sausio 1 d. iki birželio 30 d. Peržiūrint metinę periodinių (ex ante) indėlių draudimo įmokų sumą, vertinami praėjusio pusmečio (birželio 30 d.) duomenys. Metinė periodinių (ex ante) indėlių draudimo įmokų suma nustatoma tol, kol pasiekiamas ar atkuriamas nacionalinis tikslinis lygis.
+5. Metinė periodinių (ex ante) indėlių draudimo įmokų norma nustatoma iki gegužės 31 d. vieniems metams nuo liepos 1 d. iki kitų metų birželio 30 d. Nustatant metinę periodinių (ex ante) indėlių draudimo įmokų normą, vertinami praėjusių kalendorinių metų gruodžio 31 d. duomenys. Draudimo įmonės savininko teises ir pareigas įgyvendinanti institucija turi teisę kartą per metus peržiūrėti nustatytą metinę periodinių (ex ante) indėlių draudimo įmokų normą ir ją pakeisti, jeigu Indėlių draudimo fondo finansiniai ištekliai padidėja arba sumažėja didesne kaip dviejų trečdalių mažiausiojo tikslinio lygio suma. Tokia peržiūra gali būti atliekama iki lapkričio 30 d. 6 mėnesių laikotarpiui nuo kitų metų sausio 1 d. iki birželio 30 d. Peržiūrint metinę periodinių (ex ante) indėlių draudimo įmokų normą, vertinami praėjusio pusmečio (birželio 30 d.) duomenys. Metinė periodinių (ex ante) indėlių draudimo įmokų norma nustatoma tol, kol pasiekiamas ar atkuriamas nacionalinis tikslinis lygis.
 
-6. Kai Indėlių draudimo fondo finansiniai ištekliai pasiekia šiame įstatyme nustatytą nacionalinį tikslinį lygį, metinė periodinių (ex ante) indėlių draudimo įmokų suma yra 0,05 procento visų indėlių draudimo sistemos dalyvių pagrindinių apdraustųjų indėlių.
+6. Kai Indėlių draudimo fondo finansiniai ištekliai pasiekia šiame įstatyme nustatytą nacionalinį tikslinį lygį, metinė periodinių (ex ante) indėlių draudimo įmokų norma yra 0,05.
 
 7. Šio įstatymo 11 straipsnio 1 dalyje nurodyti subjektai, įgiję teisę priimti indėlius, į draudimo įmonės nurodytą Indėlių draudimo fondo sąskaitą per 10 dienų nuo draudimo įmonės nurodymo gavimo dienos sumoka pirmąją (avansinę) draudimo įmoką:
 
-1) šio įstatymo 11 straipsnio 1 dalies 1, 2 ir 3 punktuose nurodyti subjektai – 2 000 eurų;
+1) šio įstatymo 11 straipsnio 1 dalies 1 ir 2 punktuose nurodyti subjektai – 2 000 eurų;
 
-2) šio įstatymo 11 straipsnio 1 dalies 4 punkte nurodyti subjektai – 200 eurų.
+2) šio įstatymo 11 straipsnio 1 dalies 3 ir 4 punktuose nurodyti subjektai – 200 eurų.
 
 8. Sumokėta pirmoji (avansinė) įmoka įskaitoma į indėlių draudimo sistemos dalyvio mokėtinų vėlesnių periodinių (ex ante) indėlių draudimo įmokų sumą.
 
-9. Periodinių (ex ante) ir specialiųjų (ex post) indėlių draudimo įmokų ir pirmųjų (avansinių) draudimo įmokų apskaičiavimo ir mokėjimo tvarką bei terminus, vadovaudamasi šiuo įstatymu ir kitais teisės aktais, nustato ir draudimo įmonės interneto svetainėje skelbia draudimo įmonės taryba.
+9. Periodinių (ex ante) indėlių draudimo įmokų ir pirmųjų (avansinių) draudimo įmokų apskaičiavimo ir mokėjimo tvarką bei terminus, vadovaudamasi šiuo įstatymu ir kitais teisės aktais, nustato ir draudimo įmonės interneto svetainėje skelbia draudimo įmonės taryba.
 
-10. Kiekvieno indėlių draudimo sistemos dalyvio mokėtinos periodinės (ex ante) ir specialiosios (ex post) indėlių draudimo įmokos dydį, atsižvelgdama į Europos bankininkystės institucijos gaires EBA/GL/2015/10, apskaičiuoja draudimo įmonė. Draudimo įmonei informaciją, reikalingą indėlių draudimo įmokoms apskaičiuoti, pateikia:
+10. Kiekvieno indėlių draudimo sistemos dalyvio mokėtinos periodinės (ex ante) indėlių draudimo įmokos dydį, atsižvelgdama į Europos bankininkystės institucijos gaires EBA/GL/2015/10, kiekvieną kalendorinį ketvirtį pagal praėjusio kalendorinio ketvirčio paskutinio mėnesio paskutinės dienos duomenis apskaičiuoja draudimo įmonė. Draudimo įmonei informaciją, reikalingą indėlių draudimo įmokoms apskaičiuoti, pateikia:
 
-1) priežiūros institucija – apie indėlių draudimo sistemos dalyvių veiklos rizikingumo vertinimą;
+1) priežiūros institucija – apie nustatytus indėlių draudimo sistemos dalyvių veiklos rizikos koeficientus;
 
 2) indėlių draudimo sistemos dalyviai – apie pagrindinių apdraustųjų indėlių sumą.
+
+Straipsnio pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 13 straipsnis. Indėlių draudimo įmokų mokėjimas
 
 1. Indėlių draudimo sistemos dalyviui jo mokėtinų periodinės (ex ante) ir specialiosios (ex post) indėlių draudimo įmokų į Indėlių draudimo fondą sumą nurodo draudimo įmonė. Periodinė (ex ante) indėlių draudimo įmoka turi būti sumokėta per 10 darbo dienų, o specialioji (ex post) indėlių draudimo įmoka – per 2 darbo dienas nuo draudimo įmonės nurodymo gavimo dienos.
 
-2. Periodines (ex ante) indėlių draudimo įmokas indėlių draudimo sistemos dalyvis moka vieną kartą per mėnesį.
+2. Periodines (ex ante) indėlių draudimo įmokas indėlių draudimo sistemos dalyvis moka ne rečiau kaip vieną kartą per metus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 3. Specialiąsias (ex post) indėlių draudimo įmokas indėlių draudimo sistemos dalyvis moka, kai yra šio įstatymo 14 straipsnyje nustatytos sąlygos.
 
@@ -403,7 +429,9 @@ TAR pastaba. 12 straipsnio 2 dalies 3 punktas įsigalioja 2016 m. sausio 1 d.
 
 14 straipsnis. Specialiosios (ex post) indėlių draudimo įmokos
 
-1. Jeigu įvykus indėlių draudžiamajam įvykiui Indėlių draudimo fondo finansinių išteklių nepakanka visoms indėlininkams priklausančioms indėlių draudimo išmokoms išmokėti, indėlių draudimo sistemos dalyviai Indėlių draudimo fondui privalo mokėti specialiąsias (ex post) indėlių draudimo įmokas.
+1. Jeigu, įvykus indėlių draudžiamajam įvykiui, Indėlių draudimo fondo finansinių išteklių nepakanka visoms indėlininkams priklausančioms indėlių draudimo išmokoms išmokėti, indėlių draudimo sistemos dalyviai draudimo įmonės nurodymu Indėlių draudimo fondui privalo mokėti specialiąsias (ex post) indėlių draudimo įmokas. Apie Indėlių draudimo fondo finansinių išteklių nepakankamumą draudimo įmonė informuoja draudimo įmonės savininko teises ir pareigas įgyvendinančią instituciją ir priežiūros instituciją per vieną darbo dieną nuo indėlių draudžiamojo įvykio dienos. Priežiūros institucija išvadą draudimo įmonės savininko teises ir pareigas įgyvendinančiai institucijai turi pateikti per 2 darbo dienas nuo informacijos apie Indėlių draudimo fondo finansinių išteklių nepakankamumą gavimo iš draudimo įmonės dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 2. Indėlių draudimo sistemos dalyvio specialiosios (ex post) indėlių draudimo įmokos dydis apskaičiuojamas atsižvelgiant į šio įstatymo 12 straipsnio 2 dalyje nurodytus kriterijus ir į sumos, reikalingos draudimo išmokoms indėlininkams išmokėti, ir Indėlių draudimo fondo turimų finansinių išteklių skirtumą.
 
@@ -413,17 +441,36 @@ TAR pastaba. 12 straipsnio 2 dalies 3 punktas įsigalioja 2016 m. sausio 1 d.
 
 5. Indėlių draudimo sistemos dalyvis, gavęs draudimo įmonės nurodymą sumokėti specialiąją (ex post) indėlių draudimo įmoką į Indėlių draudimo fondą, turi teisę per 2 darbo dienas nuo šio nurodymo gavimo dienos pateikti priežiūros institucijai motyvuotą prašymą atidėti tokios įmokos mokėjimą. Specialiosios (ex post) indėlių draudimo įmokos mokėjimo terminas sustabdomas tą dieną, kurią priežiūros institucija gauna prašymą atidėti įmokos mokėjimą, iki priežiūros institucija priima sprendimą dėl atidėjimo. Priežiūros institucija apie tokio prašymo gavimą nedelsdama informuoja draudimo įmonę. Priežiūros institucija gali visiškai ar iš dalies atidėti indėlių draudimo sistemos dalyvio specialiosios (ex post) indėlių draudimo įmokos mokėjimą, jeigu tokių įmokų mokėjimas keltų pavojų indėlių draudimo sistemos dalyvio likvidumui ar mokumui. Sprendimą dėl specialiosios (ex post) indėlių draudimo įmokos atidėjimo priežiūros institucija priima ne vėliau kaip per 2 darbo dienas nuo prašymo gavimo dienos ir apie tai nedelsdama informuoja draudimo įmonę ir indėlių draudimo sistemos dalyvį. Toks atidėjimas gali būti leidžiamas ne ilgesniam kaip 6 mėnesių laikotarpiui, bet indėlių draudimo sistemos dalyvio motyvuotu prašymu gali būti pratęstas. Atidėta įmoka sumokama, kai toks mokėjimas nebekelia pavojaus indėlių draudimo sistemos dalyvio likvidumui ar mokumui.
 
+6. Specialiųjų (ex post) indėlių draudimo įmokų apskaičiavimo ir mokėjimo tvarką bei terminus, vadovaudamasi šiuo įstatymu ir kitais teisės aktais, nustato ir draudimo įmonės interneto svetainėje skelbia draudimo įmonės taryba.
+Papildyta straipsnio dalimi:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
+7. Kiekvieno indėlių draudimo sistemos dalyvio mokėtinos specialiosios (ex post) indėlių draudimo įmokos dydį, atsižvelgdama į Europos bankininkystės institucijos gaires EBA/GL/2015/10, pagal praėjusio kalendorinio ketvirčio paskutinio mėnesio paskutinės dienos duomenis apskaičiuoja draudimo įmonė. Draudimo įmonei informaciją, reikalingą indėlių draudimo įmokoms apskaičiuoti, pateikia:
+
+1) priežiūros institucija – apie nustatytus indėlių draudimo sistemos dalyvių veiklos rizikos koeficientus;
+
+2) indėlių draudimo sistemos dalyviai – apie pagrindinių apdraustųjų indėlių sumą.
+
+Papildyta straipsnio dalimi:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
 15 straipsnis. Indėlių draudimo fondo tiksliniai lygiai
 
 1. Mažiausiasis tikslinis lygis privalo būti pasiektas iki 2024 m. liepos 3 d.
 
-2. Nacionalinis tikslinis lygis privalo būti pasiektas iki 2028 m. liepos 3 d.
+2. Nacionalinis tikslinis lygis privalo būti pasiektas iki 2038 m. liepos 3 d.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 3. Jeigu nuo šio įstatymo įsigaliojimo dienos iki 2024 m. liepos 3 d. iš Indėlių draudimo fondo išmokėtų indėlių draudimo išmokų bendra suma viršija 0,8 procento visų indėlių draudimo sistemos dalyvių pagrindinių apdraustųjų indėlių sumos, draudimo įmonės savininko teises ir pareigas įgyvendinanti institucija, gavusi priežiūros institucijos išvadą, kad periodinių (ex ante) įmokų mokėjimas keltų pavojų indėlių draudimo sistemos dalyvių likvidumui ar mokumui, gali šio straipsnio 1 dalyje nustatytą mažiausiojo tikslinio lygio pasiekimo terminą pratęsti, tačiau ne ilgiau kaip iki 2028 m. liepos 3 d. Jeigu šis terminas yra pratęsiamas, tokiam pačiam laikotarpiui pratęsiamas ir šio straipsnio 2 dalyje nustatytas nacionalinio tikslinio lygio pasiekimo terminas.
 
-4. Jeigu pirmą kartą pasiekus mažiausiąjį tikslinį lygį, Indėlių draudimo fondo finansiniai ištekliai sumažėja ir sudaro mažiau negu du trečdalius mažiausiojo tikslinio lygio, mažiausiasis tikslinis lygis privalo būti atkurtas per 6 metus, o nacionalinis tikslinis lygis privalo būti pasiektas per 10 metų.
+4. Jeigu, pirmą kartą pasiekus mažiausiąjį tikslinį lygį, Indėlių draudimo fondo finansiniai ištekliai sumažėja ir sudaro mažiau negu du trečdalius mažiausiojo tikslinio lygio, mažiausiasis tikslinis lygis privalo būti atkurtas per 6 metus, o atkūrus mažiausiąjį tikslinį lygį, nacionalinis tikslinis lygis privalo būti pasiektas per 10 metų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
-5. Jeigu mažiausiasis tikslinis lygis pasiekiamas anksčiau negu šio straipsnio 1 dalyje nustatytas terminas, periodinės (ex ante) indėlių draudimo įmokos toliau mokamos, kad būtų pasiektas nacionalinis tikslinis lygis, kurio pasiekimo terminas sutrumpinamas atitinkamu laikotarpiu, kuriuo sutrumpėjo mažiausiojo tikslinio lygio pasiekimo terminas.
+5. Neteko galios nuo 2021-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 16 straipsnis. Indėlių draudimo fondas
 
@@ -441,23 +488,49 @@ TAR pastaba. 12 straipsnio 2 dalies 3 punktas įsigalioja 2016 m. sausio 1 d.
 
 4) pajamos iš Indėlių draudimo fondo lėšų investavimo;
 
-5) kitos lėšos.
+5) paskolos, gautos Indėlių draudimo fondo įsipareigojimams vykdyti;
+Papildyta straipsnio punktu:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
+6) lėšos, gautos kitų valstybių narių indėlių draudimo sistemoms grąžinant Indėlių draudimo fondo suteiktą paskolą, įskaitant palūkanas ir delspinigius;
+Papildyta straipsnio punktu:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
+7) kitos lėšos.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 4. Indėlių draudimo fondo lėšos naudojamos:
 
-1) indėlių draudimo išmokoms;
+1) indėlių draudimo išmokoms, įskaitant palūkanas ir delspinigius, mokėtinus pagal teismų sprendimus;
 
 2) pertvarkymo priemonėms finansuoti, kaip nustatyta šio įstatymo 46 straipsnyje;
 
-3) kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimui finansuoti pagal šio įstatymo 47 straipsnį;
+3) Indėlių draudimo fondo lėšų investavimo sąnaudoms padengti;
 
-4) fondo administravimo sąnaudoms padengti.
+4) Indėlių draudimo fondo administravimo sąnaudoms padengti;
+
+5) paskolų, gautų Indėlių draudimo fondo įsipareigojimams vykdyti, grąžinimo įmokoms, įskaitant palūkanas ir delspinigius.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 5. Indėlių draudimo fondo administravimo sąnaudų dydį, įvertinusi šio fondo numatomas administravimo sąnaudas, nustato draudimo įmonės taryba, tvirtindama Indėlių draudimo fondo administravimo sąnaudų sąmatą.
 
-6. Jeigu indėlių draudimo išmokoms mokėti Indėlių draudimo fonde trūksta finansinių išteklių ir nepakanka surinktų specialiųjų (ex post) indėlių draudimo įmokų, indėlių draudimo išmokos gali būti mokamos iš draudimo įmonės nuosavo kapitalo privalomojo rezervo. Tokiu atveju Indėlių draudimo fondo pajamos naudojamos draudimo įmonės nuosavo kapitalo privalomajam rezervui atkurti. Atkūrus draudimo įmonės nuosavo kapitalo privalomojo rezervo lygį, buvusį iki jo lėšų panaudojimo, Indėlių draudimo fondo pajamos perduodamos Indėlių draudimo fondui.
+6. Jeigu indėlių draudimo išmokoms mokėti Indėlių draudimo fonde trūksta finansinių išteklių, indėlių draudimo išmokos gali būti mokamos iš šių lėšų šaltinių:
 
-7. Draudimo įmonė, kai indėlių draudimo išmokoms mokėti Indėlių draudimo fonde trūksta finansinių išteklių, turi teisę skolintis. Lėšų indėlių draudimo išmokoms išmokėti skolinimo paslaugų įsigijimui taikomas specialus informacijos apsaugos reikalavimas – apie vykdomą pasirengimą įsigyti lėšų indėlių draudimo išmokoms išmokėti skolinimo paslaugas ir šių paslaugų įsigijimą viešai neskelbiama.
+1) indėlių draudimo sistemos dalyvių specialiųjų (ex post) indėlių draudimo įmokų, surinktų šio įstatymo 14 straipsnyje nustatyta tvarka;
+
+2) draudimo įmonės nuosavo kapitalo privalomojo rezervo. Šiuo atveju Indėlių draudimo fondo pajamos naudojamos draudimo įmonės nuosavo kapitalo privalomajam rezervui atkurti. Atkūrus draudimo įmonės nuosavo kapitalo privalomojo rezervo lygį, buvusį iki jo lėšų panaudojimo, Indėlių draudimo fondo pajamos perduodamos Indėlių draudimo fondui;
+
+3) skolintų lėšų. Lėšų indėlių draudimo išmokoms išmokėti skolinimo paslaugų įsigijimui taikomas specialus informacijos apsaugos reikalavimas – apie pasirengimą įsigyti lėšų indėlių draudimo išmokoms išmokėti skolinimo paslaugas ir šių paslaugų įsigijimą viešai neskelbiama.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
+7. Kai indėlių draudimo išmokoms mokėti Indėlių draudimo fonde trūksta finansinių išteklių visoms indėlininkams priklausančioms indėlių draudimo išmokoms išmokėti, draudimo įmonė ne vėliau kaip per vieną darbo dieną nuo indėlių draudžiamojo įvykio dienos draudimo įmonės savininko teises ir pareigas įgyvendinančią instituciją informuoja apie trūkstamų lėšų dydį ir pateikia pagrįstus pasiūlymus ir argumentus dėl lėšų šaltinio (prioritetą teikti siekiui gauti trūkstamas lėšas palankiausiomis sąlygomis ir užtikrinti indėlių draudimo išmokų išmokėjimą per šiame įstatyme nurodytus terminus).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 8. Indėlių draudimo fondo finansiniai ištekliai gali būti:
 
@@ -501,7 +574,9 @@ TAR pastaba. 12 straipsnio 2 dalies 3 punktas įsigalioja 2016 m. sausio 1 d.
 
 13. Į Indėlių draudimo fondo lėšas negali būti nukreipti reikalavimai pagal draudimo įmonės prievoles.
 
-14. Indėlių draudimo fondo lėšos laikomos atskiroje (atskirose) banko sąskaitoje (sąskaitose). Draudimo įmonė, atidarydama tokią sąskaitą (tokias sąskaitas), privalo kredito įstaigai nurodyti, kad šioje sąskaitoje (šiose sąskaitose) laikomos Indėlių draudimo fondo lėšos ir kad į šias lėšas draudžiama nukreipti reikalavimus pagal draudimo įmonės prievoles.
+14. Indėlių draudimo fondo lėšos laikomos atskirose sąskaitose, atidarytose kredito įstaigoje ir (ar) Lietuvos banke. Draudimo įmonė, atidarydama tokias sąskaitas, privalo kredito įstaigai ir (ar) Lietuvos bankui nurodyti, kad šiose sąskaitose laikomos Indėlių draudimo fondo lėšos ir kad į šias lėšas draudžiama nukreipti reikalavimus pagal draudimo įmonės prievoles.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 15. Indėlių draudimo fondo buhalterinę apskaitą tvarko ir finansinių ataskaitų rinkinius rengia draudimo įmonė šio įstatymo 45 straipsnyje nustatyta tvarka.
 
@@ -511,25 +586,34 @@ Indėlių draudimo fondo lėšos tinkamai diversifikuojant investuojamos į maž
 
 18 straipsnis. Indėlių draudimo nutraukimo tvarka
 
-1. Jeigu priežiūros institucija laikinai ar visam laikui atšaukia indėlių draudimo sistemos dalyvio teisę priimti indėlius, tokiam indėlių draudimo sistemos dalyviui atitinkamai laikinai ar visam laikui indėlių draudimas (papildomas indėlių draudimas) nutrūksta.
+1. Jeigu priežiūros institucija laikinai ar visam laikui atšaukia indėlių draudimo sistemos dalyvio teisę priimti indėlius, tokiam indėlių draudimo sistemos dalyviui atitinkamai laikinai ar visam laikui indėlių draudimas nutrūksta.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 2. Apie teisės priimti indėlius atšaukimą priežiūros institucija nedelsdama informuoja draudimo įmonę.
 
 3. Jeigu indėlių draudimo sistemos dalyvis pažeidžia šiame įstatyme nustatytą tvarką, draudimo įmonė apie tai nedelsdama informuoja priežiūros instituciją, kuri, bendradarbiaudama su draudimo įmone, skubiai imasi visų būtinų priemonių, įskaitant sankcijų taikymą, siekdama užtikrinti, kad indėlių draudimo sistemos dalyvis laikytųsi šiame įstatyme nustatytos tvarkos.
 
-4. Jeigu priemonėmis, kurių buvo imtasi pagal šio straipsnio 3 dalį, nepavyksta užtikrinti, kad indėlių draudimo sistemos dalyvis laikytųsi šiame įstatyme nustatytos tvarkos, ir (arba) jo veikla kelia pavojų Indėlių draudimo fondo įsipareigojimų vykdymui, draudimo įmonės taryba, pranešusi apie tai priežiūros institucijai ir su ja suderinusi, ne vėliau kaip prieš vieną mėnesį gali įspėti indėlių draudimo sistemos dalyvį apie galimą indėlių draudimo (papildomo indėlių draudimo) nutraukimą. Įspėjus apie galimą indėlių draudimo (papildomo indėlių draudimo) nutraukimą, įnešti indėliai visiškai draudžiami. Jeigu per vieną mėnesį nuo įspėjimo dienos indėlių draudimo sistemos dalyvis nepašalina pažeidimų, draudimo įmonės tarybos sprendimu, suderintu su priežiūros institucija, indėlių draudimo sistemos dalyvio priimamų indėlių draudimas (papildomas indėlių draudimas) nutraukiamas.
+4. Jeigu priemonėmis, kurių buvo imtasi pagal šio straipsnio 3 dalį, nepavyksta užtikrinti, kad indėlių draudimo sistemos dalyvis laikytųsi šiame įstatyme nustatytos tvarkos, ir (arba) jo veikla kelia pavojų Indėlių draudimo fondo įsipareigojimų vykdymui, draudimo įmonės taryba, pranešusi apie tai priežiūros institucijai ir su ja suderinusi, ne vėliau kaip prieš vieną mėnesį gali įspėti indėlių draudimo sistemos dalyvį apie galimą indėlių draudimo nutraukimą. Įspėjus apie galimą indėlių draudimo nutraukimą, įnešti indėliai visiškai draudžiami. Jeigu per vieną mėnesį nuo įspėjimo dienos indėlių draudimo sistemos dalyvis nepašalina pažeidimų, draudimo įmonės tarybos sprendimu, suderintu su priežiūros institucija, indėlių draudimo sistemos dalyvio priimamų indėlių draudimas nutraukiamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
-5. Apie indėlių draudimo (papildomo indėlių draudimo) nutrūkimą arba nutraukimą draudimo įmonė nedelsdama informuoja priežiūros instituciją ir paskelbia savo interneto svetainėje.
+5. Apie indėlių draudimo nutrūkimą arba nutraukimą draudimo įmonė nedelsdama informuoja priežiūros instituciją ir paskelbia savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 6. Indėlių draudimo sistemos dalyvis, kuriam nutrūko arba buvo nutrauktas indėlių draudimas, nedelsdamas informaciją apie tai privalo pateikti visose vietose, kuriose jis teikia finansines paslaugas, klientui laisvai prieinamoje vietoje ir savo interneto svetainėje.
 
 19 straipsnis. Indėlių draudimo nutraukimo padariniai
 
-1. Jeigu indėlių draudimo sistemos dalyviui, kuriam pagal šio įstatymo 18 straipsnio 1 dalį nutrūko indėlių draudimas, įvyksta indėlių draudžiamasis įvykis, indėlių draudimo išmokos išmokamos tik už tuos indėlius, kurie buvo priimti iki indėlių draudimo (papildomo indėlių draudimo) nutrūkimo dienos (imtinai) ir nebuvo grąžinti iki indėlių draudžiamojo įvykio dienos (imtinai).
+1. Jeigu indėlių draudimo sistemos dalyviui, kuriam pagal šio įstatymo 18 straipsnio 1 dalį nutrūko indėlių draudimas, įvyksta indėlių draudžiamasis įvykis, indėlių draudimo išmokos išmokamos tik už tuos indėlius, kurie buvo priimti iki indėlių draudimo nutrūkimo dienos (imtinai) ir nebuvo grąžinti iki indėlių draudžiamojo įvykio dienos (imtinai).
 
-2. Jeigu indėlių draudimo sistemos dalyviui, kuriam pagal šio įstatymo 18 straipsnio 4 dalį buvo nutrauktas indėlių draudimas (papildomas indėlių draudimas), įvyksta indėlių draudžiamasis įvykis, indėlių draudimo išmokos išmokamos tik už tuos indėlius, kurie buvo priimti iki sprendimo dėl indėlių draudimo (papildomo indėlių draudimo) nutraukimo įsigaliojimo dienos (imtinai) ir nebuvo grąžinti iki indėlių draudžiamojo įvykio dienos (imtinai).
+2. Jeigu indėlių draudimo sistemos dalyviui, kuriam pagal šio įstatymo 18 straipsnio 4 dalį buvo nutrauktas indėlių draudimas, įvyksta indėlių draudžiamasis įvykis, indėlių draudimo išmokos išmokamos tik už tuos indėlius, kurie buvo priimti iki sprendimo dėl indėlių draudimo nutraukimo įsigaliojimo dienos (imtinai) ir nebuvo grąžinti iki indėlių draudžiamojo įvykio dienos (imtinai).
 
-3. Indėlių draudimo sistemos dalyviui, kuriam indėlių draudimas (papildomas indėlių draudimas) nutrauktas pagal šio įstatymo 18 straipsnio 4 dalį, priežiūros institucija nedelsdama atšaukia teisę priimti indėlius.
+3. Indėlių draudimo sistemos dalyviui, kuriam indėlių draudimas nutrauktas pagal šio įstatymo 18 straipsnio 4 dalį, priežiūros institucija nedelsdama atšaukia teisę priimti indėlius.
+
+Straipsnio pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 Trečiasis SKIRSNIS
 Įsipareigojimų investuotojams DRAUDIMAS
@@ -548,7 +632,9 @@ Trečiasis SKIRSNIS
 
 4) finansų įstaigoms;
 
-5) pagal Lietuvos Respublikos draudimo įstatymą veikiančioms draudimo įmonėms ir perdraudimo įmonėms;
+5) draudimo įmonėms ir perdraudimo įmonėms, kitose valstybėse narėse ir trečiosiose valstybėse įsteigtoms draudimo įmonėms ir perdraudimo įmonėms;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 6) pensijų fondams;
 
@@ -580,9 +666,12 @@ Trečiasis SKIRSNIS
 
 2. Investuotojas įgyja teisę į įsipareigojimų investuotojams draudimo išmoką tokiu atveju, kai įsipareigojimų investuotojams draudimo sistemos dalyvis negali įvykdyti pagal teisės aktus ar sutartis prisiimtų šių įsipareigojimų investuotojui:
 
-1) grąžinti investuotojui priklausančius ir jo vardu laikomus pinigus, perduotus įsipareigojimų investuotojams draudimo sistemos dalyviui norint pasinaudoti jo teikiamomis investicinėmis paslaugomis;
+1) grąžinti investuotojui pinigus, kuriuos įsipareigojimų investuotojams draudimo sistemos dalyvis yra skolingas investuotojui ir kurie laikomi investuotojo naudai jam naudojantis įsipareigojimų investuotojams draudimo sistemos dalyvio teikiamomis investicinėmis paslaugomis;
 
-2) grąžinti investuotojui priklausančias ir jo vardu laikomas, tvarkomas ar valdomas finansines priemones, perduotas įsipareigojimų investuotojams draudimo sistemos dalyviui naudojantis jo teikiamomis investicinėmis paslaugomis.
+2) grąžinti investuotojui priklausančias ir jo vardu laikomas, tvarkomas ar valdomas finansines priemones, perduotas (patikėtas) įsipareigojimų investuotojams draudimo sistemos dalyviui naudojantis jo teikiamomis investicinėmis paslaugomis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 3. Įsipareigojimų investuotojams draudimo išmoka mokama eurais (euro centų tikslumu – dviejų skaitmenų po kablelio tikslumu ir apvalinama pagal matematines skaičių apvalinimo taisykles).
 
@@ -602,7 +691,9 @@ Trečiasis SKIRSNIS
 
 11. Įsipareigojimų investuotojams draudimo išmoka išmokama per 3 mėnesius nuo įsipareigojimų investuotojui draudžiamojo įvykio dienos. Draudimo įmonės taryba išskirtinėmis aplinkybėmis, suderinusi su priežiūros institucija, gali pratęsti šį terminą ne ilgiau kaip 3 mėnesiams.
 
-12. Įsipareigojimų investuotojams draudimo išmokos išmokėjimas gali būti atidedamas investuotojams ar kitiems šio straipsnio 6 dalyje nurodytiems reikalavimo į įsipareigojimų investuotojams draudimo išmoką teisę turintiems asmenims, dėl kurių pinigų ir (arba) finansinių priemonių įsigijimo teisėtumo pareikštas kaltinimas dėl pinigų plovimo, – iki galutinio teismo sprendimo priėmimo.
+12. Įsipareigojimų investuotojams draudimo išmokos išmokėjimas gali būti atidedamas investuotojams ar kitiems šio straipsnio 6 dalyje nurodytiems reikalavimo į įsipareigojimų investuotojams draudimo išmoką teisę turintiems asmenims, kuriems dėl jiems priklausančių ir (ar) jų vardu laikomų pinigų ir (arba) finansinių priemonių įsigijimo teisėtumo pareikštas kaltinimas dėl pinigų plovimo ir (ar) teroristų finansavimo, – iki galutinio teismo sprendimo priėmimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 13. Įsipareigojimų investuotojams draudimo išmokos išmokėjimo tvarkai mutatis mutandis taikomos šio įstatymo 7 straipsnio 5 dalies nuostatos.
 
@@ -612,7 +703,9 @@ Trečiasis SKIRSNIS
 
 1) šio įstatymo 20 straipsnio 2 dalyje išvardytiems subjektams;
 
-2) investuotojams, dėl kurių finansinių priemonių ir (arba) pinigų priimtas apkaltinamasis nuosprendis baudžiamojoje byloje dėl pinigų plovimo;
+2) investuotojams, kuriems dėl jiems priklausančių ir (ar) jų vardu laikomų finansinių priemonių ir (arba) pinigų įsigijimo teisėtumo priimtas apkaltinamasis nuosprendis baudžiamojoje byloje dėl pinigų plovimo ir (ar) teroristų finansavimo;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 3) įsipareigojimų investuotojams draudimo sistemos dalyvio administracijos vadovams, tarybos (stebėtojų tarybos) ir valdybos nariams, asmenims, turintiems ne mažesnę kaip 5 procentų įsipareigojimų investuotojams draudimo sistemos dalyvio akcinio kapitalo dalį, asmenims, atliekantiems nepriklausomą įsipareigojimų investuotojams draudimo sistemos dalyvio auditą (atlikusiems auditą ne daugiau kaip prieš vienus metus iki įsipareigojimų investuotojams draudžiamojo įvykio dienos);
 
@@ -646,7 +739,9 @@ Trečiasis SKIRSNIS
 
 1) Lietuvos Respublikoje įsteigti bankai;
 
-2) Lietuvos Respublikoje įsteigta Centrinė kredito unija;
+2) Lietuvos Respublikoje įsteigtos centrinės kredito unijos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 3) Lietuvos Respublikoje įsteigtos finansų maklerio įmonės;
 
@@ -698,13 +793,26 @@ Trečiasis SKIRSNIS
 
 3) pajamos iš Įsipareigojimų investuotojams draudimo fondo lėšų investavimo;
 
-4) kitos lėšos.
+4) paskolos, gautos Įsipareigojimų investuotojams draudimo fondo įsipareigojimams vykdyti;
+Papildyta straipsnio punktu:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
+5) kitos lėšos.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 4. Įsipareigojimų investuotojams draudimo fondo lėšos naudojamos:
 
-1) įsipareigojimų investuotojams draudimo išmokoms;
+1) įsipareigojimų investuotojams draudimo išmokoms, įskaitant palūkanas ir delspinigius, mokėtinus pagal teismų sprendimus;
 
-2) fondo administravimo sąnaudoms padengti.
+2) Įsipareigojimų investuotojams draudimo fondo lėšų investavimo sąnaudoms padengti;
+
+3) paskolų, gautų Įsipareigojimų investuotojams draudimo fondo įsipareigojimams vykdyti, grąžinimo įmokoms, įskaitant palūkanas ir delspinigius;
+
+4) Įsipareigojimų investuotojams draudimo fondo administravimo sąnaudoms padengti.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 5. Įsipareigojimų investuotojams draudimo fondo administravimo sąnaudų dydį, įvertinusi šio fondo numatomas administravimo sąnaudas, nustato draudimo įmonės taryba, tvirtindama Įsipareigojimų investuotojams draudimo fondo administravimo sąnaudų sąmatą.
 
@@ -714,7 +822,9 @@ Trečiasis SKIRSNIS
 
 8. Į Įsipareigojimų investuotojams draudimo fondo lėšas negali būti nukreipti reikalavimai pagal draudimo įmonės prievoles.
 
-9. Įsipareigojimų investuotojams draudimo fondo lėšos laikomos atskiroje (atskirose) banko sąskaitoje (sąskaitose). Draudimo įmonė, atidarydama tokią sąskaitą (tokias sąskaitas), privalo kredito įstaigai nurodyti, kad šioje sąskaitoje (šiose sąskaitose) laikomos Įsipareigojimų investuotojams draudimo fondo lėšos ir kad į šias lėšas draudžiama nukreipti reikalavimus pagal draudimo įmonės prievoles.
+9. Įsipareigojimų investuotojams draudimo fondo lėšos laikomos atskirose sąskaitose, atidarytose kredito įstaigoje ir (ar) Lietuvos banke. Draudimo įmonė, atidarydama tokias sąskaitas, privalo kredito įstaigai ir (ar) Lietuvos bankui nurodyti, kad šiose sąskaitose laikomos Įsipareigojimų investuotojams draudimo fondo lėšos ir kad į šias lėšas draudžiama nukreipti reikalavimus pagal draudimo įmonės prievoles.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 10. Įsipareigojimų investuotojams draudimo fondo buhalterinę apskaitą tvarko ir finansinių ataskaitų rinkinius rengia draudimo įmonė šio įstatymo 45 straipsnyje nustatyta tvarka.
 
@@ -777,7 +887,9 @@ PERTVARKYMO FONDO FINANSAVIMAS IR ADMINISTRAVIMAS
 
 4. Į Pertvarkymo fondo lėšas negali būti nukreipti reikalavimai pagal draudimo įmonės prievoles.
 
-5. Pertvarkymo fondo lėšos laikomos atskiroje (atskirose) banko sąskaitoje (sąskaitose). Draudimo įmonė, atidarydama tokią sąskaitą (tokias sąskaitas), privalo kredito įstaigai nurodyti, kad šioje sąskaitoje (šiose sąskaitose) laikomos Pertvarkymo fondo lėšos ir kad į šias lėšas draudžiama nukreipti reikalavimus pagal draudimo įmonės prievoles.
+5. Pertvarkymo fondo lėšos laikomos sąskaitose, atidarytose kredito įstaigoje ir (ar) Lietuvos banke. Draudimo įmonė, atidarydama tokias sąskaitas, privalo kredito įstaigai ir (ar) Lietuvos bankui nurodyti, kad šiose sąskaitose laikomos Pertvarkymo fondo lėšos ir kad į šias lėšas draudžiama nukreipti reikalavimus pagal draudimo įmonės prievoles.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 6. Pertvarkymo fondo buhalterinę apskaitą tvarko ir finansinių ataskaitų rinkinius rengia draudimo įmonė šio įstatymo 45 straipsnyje nustatyta tvarka.
 
@@ -791,7 +903,9 @@ PERTVARKYMO FONDO FINANSAVIMAS IR ADMINISTRAVIMAS
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1254](../../pakeitimai/2018/XIII-1254.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09922
 
-2. Pertvarkymo fondas finansuojamas Lietuvos Respublikos finansinio tvarumo įstatymo 1 straipsnio 2 dalies 3 punkte nurodytų subjektų, kurie nepatenka į 2014 m. liepos 15 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 806/2014, kuriuo nustatomos kredito įstaigų ir tam tikrų investicinių įmonių pertvarkymo vienodos taisyklės ir vienoda procedūra, kiek tai susiję su bendru pertvarkymo mechanizmu ir Bendru pertvarkymo fondu, ir iš dalies keičiamas Reglamentas (ES) Nr. 1093/2010 (OL 2014 L 225, p. 1), 2 straipsnyje nurodytą to reglamento taikymo apimtį, ir trečiose valstybėse licencijuotų kredito įstaigų ir finansų maklerio įmonių filialų, įsteigtų Lietuvos Respublikoje, lėšomis (toliau – Pertvarkymo fondo dalyviai). Kiti Lietuvos Respublikos finansinio tvarumo įstatymo 1 straipsnio 2 dalyje išvardyti subjektai moka įmokas į Bendrą pertvarkymo fondą Reglamento (ES) Nr. 806/2014 ir jo įgyvendinamųjų teisės aktų nustatyta tvarka.
+2. Pertvarkymo fondas finansuojamas Lietuvos Respublikos finansinio tvarumo įstatymo 1 straipsnio 2 dalies 3 punkte nurodytų subjektų, kurie nepatenka į 2014 m. liepos 15 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 806/2014, kuriuo nustatomos kredito įstaigų ir tam tikrų investicinių įmonių pertvarkymo vienodos taisyklės ir vienoda procedūra, kiek tai susiję su bendru pertvarkymo mechanizmu ir Bendru pertvarkymo fondu, ir iš dalies keičiamas Reglamentas (ES) Nr. 1093/2010 (toliau – Reglamentas (ES) Nr. 806/2014), 2 straipsnyje nurodytą šio reglamento taikymo apimtį, ir trečiosiose valstybėse licencijuotų įstaigų filialų, įsteigtų Lietuvos Respublikoje, lėšomis (toliau – Pertvarkymo fondo dalyviai). Kiti Lietuvos Respublikos finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodyti subjektai moka įmokas į Bendrą pertvarkymo fondą Reglamento (ES) Nr. 806/2014 ir jo įgyvendinamųjų teisės aktų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 3. Kiekvieno Pertvarkymo fondo dalyvio įmoka nustatoma proporcingai jo įsipareigojimų, išskyrus nuosavas lėšas ir pagrindinius apdraustuosius indėlius, sumos ir bendros visų Lietuvos Respublikoje licencijuotų įstaigų įsipareigojimų, išskyrus nuosavas lėšas ir pagrindinius apdraustuosius indėlius, sumos santykiui. Šis dydis koreguojamas įvertinus Pertvarkymo fondo dalyvio rizikos pobūdį, kaip nustatyta Europos Komisijos deleguotuosiuose ir pertvarkymo institucijos teisės aktuose.
 
@@ -831,7 +945,9 @@ Straipsnio dalies pakeitimai:
 
 35 straipsnis. Pertvarkymo fondo administravimo finansavimas
 
-1. Pertvarkymo fondo administravimas finansuojamas iš Pertvarkymo fondo dalyvių mokamų administravimo įmokų. Kiti Lietuvos Respublikos finansinio tvarumo įstatymo 1 straipsnio 2 dalyje išvardyti subjektai moka įmokas Bendros pertvarkymo valdybos administracinėms išlaidoms finansuoti Reglamento (ES) Nr. 806/2014 ir jo įgyvendinamųjų teisės aktų nustatyta tvarka.
+1. Pertvarkymo fondo administravimas finansuojamas iš Pertvarkymo fondo dalyvių mokamų administravimo įmokų. Kiti Lietuvos Respublikos finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodyti subjektai moka įmokas Bendros pertvarkymo valdybos administracinėms išlaidoms finansuoti Reglamento (ES) Nr. 806/2014 ir Reglamento (ES) Nr. 2017/2361 nustatyta tvarka. Lietuvos banko ir (arba) Bendros pertvarkymo valdybos pateiktus prašymus patikrinti Bendros pertvarkymo valdybos sprendimų dėl Lietuvos Respublikoje licencijuoto finansų sektoriaus subjekto atskirų mokėtinų sumų (toliau – Bendros pertvarkymo valdybos sprendimas) autentiškumą nagrinėja Lietuvos apeliacinis teismas mutatis mutandis taikydamas Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymo 4 straipsnio 4, 5 ir 6 dalių nuostatas tiek, kiek šioje dalyje nenustatyta kitaip. Lietuvos apeliacinis teismas patikrina Bendros pertvarkymo valdybos sprendimo autentiškumą ne vėliau kaip per 20 darbo dienų nuo prašymo gavimo teisme dienos. Lietuvos apeliacinio teismo nutartis, kuria išsprendžiamas Bendros pertvarkymo valdybos sprendimo autentiškumo klausimas, kasacine tvarka neskundžiama. Bendros pertvarkymo valdybos sprendimas ir įsiteisėjusi Lietuvos apeliacinio teismo nutartis, kuria išspręstas Bendros pertvarkymo valdybos sprendimo autentiškumo klausimas, yra vykdomieji dokumentai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 2. Pertvarkymo fondo dalyvio administravimo įmokos metinė norma yra ne didesnė kaip 0,1 procento nuo jo metinės įmokos sumos, mokamos į Pertvarkymo fondą pagal šio įstatymo 33 straipsnį, bet visais atvejais mokėtina įmokos suma yra ne mažesnė kaip 1 000 eurų.
 
@@ -916,9 +1032,13 @@ TAR pastaba. Pirmasis indėlių draudimo sistemos testavimas pagal 39 straipsnį
 
 8) draudimo įmonės tarybos nustatyta tvarka suteikti paskolas kitų valstybių narių indėlių draudimo sistemoms;
 
-9) turėti sąskaitų Lietuvos Respublikos kredito įstaigose ar kitos valstybės narės kredito įstaigose (įskaitant valstybės narės kredito įstaigos filialus, veikiančius Lietuvos Respublikoje);
+9) turėti sąskaitų Lietuvos Respublikos kredito įstaigose ar kitos valstybės narės kredito įstaigose (įskaitant valstybės narės kredito įstaigos filialus, veikiančius Lietuvos Respublikoje) ir Lietuvos banke.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
-10) šio įstatymo 47 straipsnyje nustatytais būdais ir sąlygomis dalyvauti finansuojant kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą.
+10) Neteko galios nuo 2021-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 2. Draudimo įmonė gali turėti ir kitų teisių, nustatytų šiame ir kituose įstatymuose.
 
@@ -934,11 +1054,15 @@ TAR pastaba. Pirmasis indėlių draudimo sistemos testavimas pagal 39 straipsnį
 
 3) tvirtina draudimo įmonės ir administruojamų fondų metinių finansinių ataskaitų rinkinius ir draudimo įmonės pelno (nuostolių) paskirstymą;
 
-4) gavusi draudimo įmonės tarybos išvadą, nustato metinę periodinių (ex ante) indėlių draudimo įmokų sumą ir, gavusi priežiūros institucijos išvadą, – specialiųjų (ex post) indėlių draudimo įmokų sumą;
+4) gavusi draudimo įmonės tarybos išvadą, nustato metinę periodinių (ex ante) indėlių draudimo įmokų normą ir, gavusi priežiūros institucijos išvadą, – specialiųjų (ex post) indėlių draudimo įmokų sumą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 5) gavusi priežiūros institucijos išvadą, nustato Pertvarkymo fondo administravimo įmokų apskaičiavimo metodiką ir tvirtina tam tikrų metų Pertvarkymo fondo administravimo įmokų dydį;
 
-6) gavusi draudimo įmonės tarybos išvadą, priima sprendimą šio įstatymo 47 straipsnyje nustatytais būdais ir sąlygomis dalyvauti finansuojant kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą;
+6) Neteko galios nuo 2021-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 7) tvirtina draudimo įmonės savininko teises ir pareigas įgyvendinančios institucijos ir draudimo įmonės tarybos informavimo apie atstovavimą draudimo įmonei bankrutuojančiose kredito įstaigose aprašą;
 
@@ -958,11 +1082,15 @@ TAR pastaba. Pirmasis indėlių draudimo sistemos testavimas pagal 39 straipsnį
 
 3) priima su šio įstatymo įgyvendinimu susijusius teisės aktus;
 
-4) nustato informacijos teikimo indėlininkams tvarką;
+4) nustato informacijos teikimo indėlininkams ir investuotojams tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 5) tvirtina Indėlių draudimo fondo ir Įsipareigojimų investuotojams draudimo fondo administravimo sąnaudų sąmatą;
 
-6) teikia draudimo įmonės savininko teises ir pareigas įgyvendinančiai institucijai metinę veiklos ataskaitą;
+6) Neteko galios nuo 2021-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 7) atlieka kitas šiame įstatyme nustatytas funkcijas.
 
@@ -972,7 +1100,9 @@ TAR pastaba. Pirmasis indėlių draudimo sistemos testavimas pagal 39 straipsnį
 
 1. Informacija, kuri laikoma draudimo įmonės paslaptimi, gali būti teikiama tik įstatymų nustatytoms institucijoms įstatymų nustatyta tvarka.
 
-2. Draudimo įmonė indėlininkų ir investuotojų duomenis tvarko vadovaudamasi Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu.
+2. Draudimo įmonė indėlininkų ir investuotojų duomenis Indėlių draudimo fondo ir Įsipareigojimų investuotojams draudimo fondo administravimo tikslais tvarko vadovaudamasi 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas) ir Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 43 straipsnis. Draudimo įmonės nuosavas kapitalas ir pelno paskirstymas
 
@@ -1033,47 +1163,40 @@ TAR pastaba. Pirmasis indėlių draudimo sistemos testavimas pagal 39 straipsnį
 5. Patvirtintus savo ir administruojamų fondų metinių finansinių ataskaitų rinkinius draudimo įmonė turi paskelbti savo interneto svetainėje ne vėliau kaip per 5 mėnesius nuo finansinių metų pabaigos.
 
 ŠEŠTASIS SKIRSNIS
-BANKO AR CENTRINĖS KREDITO UNIJOS PERTVARKYMO IR KREDITO UNIJŲ TURTO, TEISIŲ, SANDORIŲ IR ĮSIPAREIGOJIMŲ PERDAVIMO FINANSAVIMAS
+BANKO AR CENTRINĖS KREDITO UNIJOS PERTVARKYMO FINANSAVIMAS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
-46 straipsnis. Draudimo įmonės dalyvavimas finansuojant banko ar Centrinės kredito unijos pertvarkymą
+46 straipsnis. Draudimo įmonės dalyvavimas finansuojant banko ar centrinės kredito unijos pertvarkymą
 
-1. Lietuvos Respublikos finansinio tvarumo įstatymo 105 straipsnyje nustatytu atveju draudimo įmonė dalyvauja finansuojant banko ar Centrinės kredito unijos pertvarkymą, iš Indėlių draudimo fondo pervesdama lėšų pertvarkymo institucijos nurodytam subjektui. Pervedamų lėšų sumą, pasikonsultavusi su draudimo įmonės savininko teises ir pareigas įgyvendinančia institucija, nustato pertvarkymo institucija.
+1. Lietuvos Respublikos finansinio tvarumo įstatymo 105 straipsnyje nustatytu atveju draudimo įmonė dalyvauja finansuojant banko ar centrinės kredito unijos pertvarkymą, iš Indėlių draudimo fondo pervesdama lėšų pertvarkymo institucijos nurodytam subjektui. Pervedamų lėšų sumą, suderinusi su draudimo įmonės savininko teises ir pareigas įgyvendinančia institucija, nustato pertvarkymo institucija.
 
 2. Šio straipsnio 1 dalyje nurodyta suma:
 
-1) kai taikoma gelbėjimo privačiomis lėšomis priemonė, turi būti lygi apdraustųjų indėlių sumai, kuri būtų buvusi nurašyta siekiant padengti banko ar Centrinės kredito unijos nuostolius pagal Lietuvos Respublikos finansinio tvarumo įstatymo 78 straipsnio 1 dalies 1 punktą. Tokiu atveju laikoma, kad apdraustieji indėliai yra įtraukti į gelbėjimo privačiomis lėšomis priemonės taikymo apimtį ir nurašomi kaip antrąja eile tenkinami kreditoriaus reikalavimai;
+1) kai taikoma gelbėjimo privačiomis lėšomis priemonė, turi būti lygi apdraustųjų indėlių sumai, kuri būtų buvusi nurašyta siekiant padengti banko ar centrinės kredito unijos nuostolius pagal Lietuvos Respublikos finansinio tvarumo įstatymo 80 straipsnio 2 dalies 1 punktą. Tokiu atveju laikoma, kad apdraustieji indėliai yra įtraukti į gelbėjimo privačiomis lėšomis priemonės taikymo apimtį ir nurašomi kaip antrąja eile tenkinami kreditorių reikalavimai;
 
 2) kai taikoma bet kuri kita pertvarkymo priemonė, išskyrus šios dalies 1 punkte nurodytą priemonę, turi būti lygi nuostolių, kurių apdraustųjų indėlių savininkai būtų patyrę, sumai. Tokiu atveju laikoma, kad apdraustųjų indėlių savininkų nuostoliai atsiranda kaip kreditorių nuostoliai, kreditorių reikalavimus tenkinant antrąja eile;
 
-3) negali būti didesnė už sumą, kurią Indėlių draudimo fondas būtų turėjęs išmokėti apdraustųjų indėlių savininkams, jeigu bankui ar Centrinei kredito unijai būtų buvusi iškelta bankroto byla. Jeigu pagal Lietuvos Respublikos finansinio tvarumo įstatymo 90 straipsnį atlikus vertinimą nustatoma, kad Indėlių draudimo fondo sumokėta suma buvo didesnė už sumą, kurią Indėlių draudimo fondas būtų išmokėjęs apdraustųjų indėlių savininkams, jeigu bankui ar Centrinei kredito unijai būtų buvusi iškelta bankroto byla, tas sumų skirtumas turi būti grąžintas į Indėlių draudimo fondą iš Pertvarkymo fondo lėšų;
+3) negali būti didesnė už sumą, kurią Indėlių draudimo fondas būtų turėjęs išmokėti apdraustųjų indėlių savininkams, jeigu bankui ar centrinei kredito unijai būtų buvusi iškelta bankroto byla. Jeigu pagal Lietuvos Respublikos finansinio tvarumo įstatymo 90 straipsnį atlikus vertinimą nustatoma, kad Indėlių draudimo fondo sumokėta suma buvo didesnė už sumą, kurią Indėlių draudimo fondas būtų išmokėjęs apdraustųjų indėlių savininkams, jeigu bankui ar centrinei kredito unijai būtų buvusi iškelta bankroto byla, tas sumų skirtumas turi būti grąžintas į Indėlių draudimo fondą iš Pertvarkymo fondo lėšų;
 
 4) visais atvejais negali viršyti 50 procentų nacionalinio tikslinio lygio.
 
-3. Indėlių draudimo fondo lėšos negali būti naudojamos banko, Centrinės kredito unijos ar laikinosios įstaigos rekapitalizavimui, taikant gelbėjimo privačiomis lėšomis priemonę pagal Lietuvos Respublikos finansinio tvarumo įstatymo 78 straipsnio 1 dalies 2 punktą.
+3. Indėlių draudimo fondo lėšos negali būti naudojamos banko, centrinės kredito unijos ar laikinosios įstaigos rekapitalizavimui, taikant gelbėjimo privačiomis lėšomis priemonę pagal Lietuvos Respublikos finansinio tvarumo įstatymo 80 straipsnio 2 dalies 2 punktą.
 
-4. Indėlininkas, kurio tinkamas drausti indėlis, laikytas pertvarkomame finansų sektoriaus subjekte (toliau – pertvarkomas subjektas), buvo perduotas kitam subjektui įgyvendinant verslo perleidimo priemonę arba laikinosios įstaigos priemonę, nuo indėlio perdavimo dienos netenka teisių reikalauti iš draudimo įmonės indėlių draudimo išmokos už neperduotą savo indėlio dalį, likusią pertvarkomame subjekte, jeigu perduota indėlio suma lygi arba didesnė už šio įstatymo 4 straipsnyje nustatytą indėlių draudimo sumą.
+4. Indėlininkas, kurio tinkamas drausti indėlis, laikytas pertvarkomame finansų sektoriaus subjekte (toliau – pertvarkomas subjektas), buvo perduotas kitam subjektui įgyvendinant verslo perleidimo priemonę arba laikinosios įstaigos priemonę, nuo indėlio perdavimo dienos netenka teisių reikalauti iš draudimo įmonės indėlių draudimo išmokos už neperduotą savo indėlio dalį, likusią pertvarkomame subjekte, jeigu perduota indėlio suma lygi šio įstatymo 4 straipsnyje nustatytai indėlių draudimo sumai arba už ją didesnė.
 
-5. Draudimo įmonės dalyvavimas finansuojant banko ar Centrinės kredito unijos pertvarkymą prilyginamas indėlių draudimo išmokos išmokėjimui. Kreipimosi į teismą dėl bankroto bylos iškėlimo pertvarkomam subjektui atveju tas pertvarkomas subjektas privalo pertvarkymui finansuoti panaudota suma padidinti įsipareigojimus draudimo įmonei.
+5. Draudimo įmonės dalyvavimas finansuojant banko ar centrinės kredito unijos pertvarkymą prilyginamas indėlių draudimo išmokos išmokėjimui. Kreipimosi į teismą dėl bankroto bylos iškėlimo pertvarkomam subjektui atveju tas pertvarkomas subjektas privalo pertvarkymui finansuoti panaudota suma padidinti įsipareigojimus draudimo įmonei.
 
-47 straipsnis. Draudimo įmonės dalyvavimas finansuojant kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą
+Straipsnio pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
-1. Draudimo įmonės savininko teises ir pareigas įgyvendinanti institucija, iš priežiūros institucijos gavusi informaciją apie pagal Lietuvos Respublikos kredito unijų įstatymo nuostatas numatomą vykdyti kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą kitam bankui ar kitai kredito įstaigai, sprendžia klausimą dėl draudimo įmonės dalyvavimo finansuojant kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą.
-
-2. Draudimo įmonė dalyvauja finansuojant kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą pervesdama lėšas kitai kredito įstaigai, kuri pagal Lietuvos Respublikos kredito unijų įstatymo 651 straipsnio nuostatas perima kredito unijos turtą, teises, sandorius ir įsipareigojimus, kad būtų padengta perduodamų įsipareigojimų vertės ir kartu perduodamo turto, teisių ir sandorių vertės skirtumo suma.
-
-3. Jeigu draudimo įmonė dalyvauja finansuojant kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą, bendra draudimo įmonės mokama suma neturi viršyti:
-
-1) sumos, kurią, įvykus indėlių draudžiamajam įvykiui, draudimo įmonė pagal šį įstatymą privalėtų išmokėti kredito unijos, kurios turtas, teisės, sandoriai ir įsipareigojimai perduodami, indėlininkams;
-
-2) 50 procentų nacionalinio tikslinio lygio.
-
-4. Draudimo įmonės dalyvavimas finansuojant kredito unijos turto, teisių, sandorių ir įsipareigojimų perdavimą prilyginamas indėlių draudimo išmokų kredito unijos indėlininkams išmokėjimui. Kredito unija, kurios turtas, teisės, sandoriai ir įsipareigojimai perduodami, privalo perdavimui finansuoti panaudota suma padidinti įsipareigojimus draudimo įmonei.
-
-5. Indėlininkas, kurio tinkami drausti indėliai, laikyti kredito unijoje, buvo perduoti bankui ar kitai kredito įstaigai, nuo indėlių perdavimo dienos netenka teisių reikalauti iš draudimo įmonės indėlių draudimo išmokos už neperduotą savo indėlių dalį, likusią kredito unijoje, jeigu perduota indėlių suma lygi arba didesnė už šio įstatymo 4 straipsnyje nustatytą indėlių draudimo sumą.
+47 straipsnis. Neteko galios nuo 2021-01-01
+Straipsnio naikinimas:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                           VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                            VALDAS ADAMKUS
 
 Lietuvos Respublikos
 indėlių ir įsipareigojimų
@@ -1130,6 +1253,8 @@ Kita svarbi informacija.
 Iš principo visi mažmeninių indėlininkų ir įmonių indėliai yra apdrausti valstybės įmonėje „Indėlių ir investicijų draudimas“.
 Tam tikriems indėliams taikomos išimtys nurodytos valstybės įmonės „Indėlių ir investicijų draudimas“ interneto svetainėje www.iidraudimas.lt. Jūsų paprašyta kredito įstaiga taip pat informuos jus, ar tam tikri produktai yra apdrausti. Jeigu indėliai apdrausti, kredito įstaiga tai patvirtina ir sąskaitos išraše.
 
+part_8172711e7be54fd19ac28f3dcade05df_end
+
 Lietuvos Respublikos
 indėlių ir įsipareigojimų
 investuotojams draudimo įstatymo
@@ -1137,11 +1262,18 @@ investuotojams draudimo įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1997 m. kovo 3 d. Europos Parlamento ir Tarybos direktyva 97/9/EB dėl investuotojų kompensavimo sistemų (OL 2004 m. specialusis leidimas, 6 skyrius, 2 tomas, p. 311).
+1. 1997 m. kovo 3 d. Europos Parlamento ir Tarybos direktyva 97/9/EB dėl investuotojų kompensavimo sistemų.
 
-2. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų (OL 2014 L 173, p. 149).
+2. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų.
 
-3. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012 (OL 2014 L 173, p. 190).
+3. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2162.
+
+4. 2017 m. rugsėjo 14 d. Komisijos deleguotasis reglamentas (ES) Nr. 2017/2361 dėl galutinės įnašų, skirtų Bendros pertvarkymo valdybos administracinėms išlaidoms padengti, sistemos.
+
+Priedo pakeitimai:
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+
+part_e57dc5849dfd4ac5940f6b5c2e89d09a_end
 
 Pakeitimai:
 1.
@@ -1221,3 +1353,8 @@ Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1878](../../pakeitimai/2018/XIII-1878.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00229
 Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymo Nr. IX-975 2 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-107](../../pakeitimai/2020/XIV-107.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28954
+Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymo Nr. IX-975 2, 3, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 23, 26, 28, 32, 33, 35, 40, 41, 42, 46 straipsnių, šeštojo skirsnio pavadinimo ir 2 priedo pakeitimo ir 5, 47 straipsnių pripažinimo netekusiais galios įstatymas
