@@ -58,7 +58,9 @@ Papildyta straipsnio dalimi:
 
 2. Lietuvos Respublikos asociacijų įstatymas LŠS taikomas tiek, kiek jis neprieštarauja šiam įstatymui.
 
-3. Ginkluotos gynybos nuo agresijos (karo) ir mokymų bei pratybų su Lietuvos kariuomenės (toliau – kariuomenė) vienetais metu LŠS koviniams būriams taikomi tarnybą kariuomenėje reglamentuojantys statutai.
+3. Karo padėties ar ginkluotos gynybos nuo agresijos (karo) ir mokymų bei pratybų su Lietuvos kariuomenės (toliau – kariuomenė) vienetais metu LŠS koviniams būriams taikomi tarnybą kariuomenėje reglamentuojantys statutai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3237](../../pakeitimai/2020/XIII-3237.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15872
 
 4 straipsnis. LŠS statutas
 
@@ -149,7 +151,9 @@ LŠS tikslai – stiprinti Lietuvos Respublikos nacionalinį saugumą telkiant L
 
 Siekdama šio įstatymo 7 straipsnyje nustatytų tikslų, LŠS įgyvendina šiuos uždavinius:
 
-1) rengia šaulius ginkluotai valstybės gynybai ir pilietiniam pasipriešinimui, o ginkluotos gynybos nuo agresijos (karo) metu dalyvauja ginkluotoje valstybės gynyboje ir pilietiniame pasipriešinime;
+1) rengia šaulius ginkluotai valstybės gynybai ir pilietiniam pasipriešinimui, o karo padėties ar ginkluotos gynybos nuo agresijos (karo) metu dalyvauja ginkluotoje valstybės gynyboje ir pilietiniame pasipriešinime;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3237](../../pakeitimai/2020/XIII-3237.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15872
 
 2) prisideda prie savanoriško Lietuvos Respublikos piliečių karinio rengimo ir padeda kariuomenei atrinkti Lietuvos Respublikos piliečius į profesinę karo tarnybą ir savanorišką nenuolatinę karo tarnybą;
 Straipsnio punkto pakeitimai:
@@ -182,11 +186,16 @@ Straipsnio punkto pakeitimai:
 
 7) saugo LŠS priklausančius ar jos naudojamus objektus ir teritorijas, taip pat krašto apsaugos ministro įsakymais ar sutarčių pagrindu LŠS priskirtus objektus ir teritorijas.
 
-2. Ginkluotos gynybos nuo agresijos (karo) metu LŠS dalyvauja valstybės ginkluotoje gynyboje ir pilietiniame pasipriešinime:
+2. Karo padėties ar ginkluotos gynybos nuo agresijos (karo) metu LŠS dalyvauja valstybės ginkluotoje gynyboje ir pilietiniame pasipriešinime:
 
-1) paskelbus mobilizaciją, LŠS koviniai būriai integruojami į kariuomenės karinius vienetus ir ginklu gina valstybę, o mobilizacijos neįvykdžius – ginklu gina valstybę veikdami kaip savarankiški ginkluotųjų pajėgų vienetai;
+1) LŠS koviniai būriai tampa ginkluotųjų pajėgų dalimi ir vykdo ginkluotos gynybos plane numatytas užduotis;
 
-2) netinkantys tikrajai karo tarnybai šauliai ir LŠS padaliniai atlieka pagalbines gynybos užduotis, taip pat organizuoja ir vykdo pilietinį pasipriešinimą.
+2) šauliai, išskyrus jaunuosius šaulius, šaulius, tarnaujančius LŠS koviniuose būriuose, esančius tikrosios karo tarnybos kariais, ir šaulius, įtrauktus į šios dalies 3 punkte nurodytus vienetus, šio įstatymo nustatytais atvejais ir tvarka teikia pagalbą savivaldybės administracijos direktoriui ar karo komendantui, taip pat organizuoja ir vykdo pilietinį pasipriešinimą;
+
+3) LŠS vadas iš šaulių, išskyrus jaunuosius šaulius ir šaulius, tarnaujančius LŠS koviniuose būriuose, esančius tikrosios karo tarnybos kariais, sudaro kovinius asmenų ir jų organizacijų ginkluoto pasipriešinimo vienetus, kurie Lietuvos Respublikos karo padėties įstatyme nustatyta tvarka ir sąlygomis priskiriami ginkluotosioms pajėgoms ir vykdo ginkluotos gynybos plane numatytas užduotis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3237](../../pakeitimai/2020/XIII-3237.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15872
 
 10 straipsnis. LŠS veiklos organizavimas ir vykdymas
 
@@ -348,9 +357,19 @@ Straipsnio dalies pakeitimai:
 
 LŠS padeda švietimo įstaigoms įgyvendinti pilietinio ir tautinio ugdymo bei kitas neformaliojo švietimo programas, rengti mokinius ir studentus tikrajai karo tarnybai ir pilietiniam pasipriešinimui, supažindinti juos su kariuomene ir karo tarnyba.
 
+201 straipsnis. Šaulių pagalba savivaldybės administracijos direktoriui ar karo komendantui karo padėties metu
+
+Šauliai, išskyrus jaunuosius šaulius, šaulius, tarnaujančius LŠS koviniuose būriuose, LŠS vado sudarytuose koviniuose asmenų ir jų organizacijų ginkluoto pasipriešinimo vienetuose, Karo padėties įstatyme nustatyta tvarka ir sąlygomis priskirtuose ginkluotosioms pajėgoms, taip pat šaulius, esančius tikrosios karo tarnybos kariais, karo padėties metu padeda savivaldybės administracijos direktoriui arba karo komendantui Karo padėties įstatyme nustatytais atvejais vykdyti minėtame įstatyme savivaldybės administracijos direktoriui nustatytas funkcijas. Šauliai šiame straipsnyje nurodytą pagalbą teikia LŠS vado ar jo įgalioto asmens įsakymu, gavus savivaldybės administracijos direktoriaus ar karo komendanto prašymą.
+
+Papildyta straipsniu:
+[Nr. XIII-3237](../../pakeitimai/2020/XIII-3237.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15872
+
 21 straipsnis. Bendradarbiavimo sutartys
 
-LŠS bendradarbiavimą su valstybės ir savivaldybių institucijomis bei įstaigomis, švietimo įstaigomis išsamiau reglamentuoja LŠS ir atitinkamų valstybės ir savivaldybių institucijų bei įstaigų, švietimo įstaigų bendradarbiavimo sutartys.
+LŠS bendradarbiavimą su valstybės ir savivaldybių institucijomis bei įstaigomis, švietimo įstaigomis išsamiau reglamentuoja LŠS ir atitinkamų valstybės ir savivaldybių institucijų bei įstaigų, švietimo įstaigų bendradarbiavimo sutartys. Šis reikalavimas netaikomas, kai šauliai teikia pagalbą savivaldybės administracijos direktoriui ar karo komendantui karo padėties metu, kaip tai numatyta šio įstatymo 201 straipsnyje.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3237](../../pakeitimai/2020/XIII-3237.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15872
 
 22 straipsnis. LŠS pareiga teikti informaciją apie savo veiklą valstybės ir savivaldybių institucijoms bei įstaigoms
 
@@ -804,6 +823,25 @@ Straipsnio dalies pakeitimai:
 
 7) laikytis įstatymų, kitų teisės aktų, patikėtas užduotis atlikti laiku ir tiksliai.
 
+331 straipsnis. Šaulių teisės ir pareigos teikiant pagalbą savivaldybės administracijos direktoriui ar karo komendantui karo padėties metu
+
+1. Kai šauliai teikia šio įstatymo 201 straipsnyje nustatytą pagalbą savivaldybės administracijos direktoriui ar karo komendantui karo padėties metu, jie turi teisę:
+
+1) reikalauti, kad asmenys laikytųsi viešosios tvarkos, nepažeidinėtų įstatymų ir savivaldybės administracijos direktoriaus ar karo komendanto įsakymų;
+
+2) reikalauti, kad asmenys pateiktų informaciją ar dokumentus, kurie yra reikalingi šauliui pavestoms pareigoms vykdyti.
+
+2. Kai šauliai teikia šio įstatymo 201 straipsnyje nustatytą pagalbą savivaldybės administracijos direktoriui ar karo komendantui karo padėties metu, jie privalo:
+
+1) gerbti žmogaus teises ir laisves;
+
+2) atlikdami pavestas užduotis, dėvėti šaulio uniformą ar šaulio skiriamuosius ženklus, prisistatyti ir pateikti šaulio pažymėjimą;
+
+3) laikytis įstatymų, kitų teisės aktų, patikėtas užduotis atlikti laiku ir tiksliai.
+
+Papildyta straipsniu:
+[Nr. XIII-3237](../../pakeitimai/2020/XIII-3237.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15872
+
 PENKTASIS1 SKIRSNIS
 ŠAULIŲ ATSAKOMYBĖ
 
@@ -1060,7 +1098,9 @@ Straipsnio dalies pakeitimai:
 
 10. Šio straipsnio 9 dalyje nurodytos vienkartinės pašalpos mokamos iš LŠS lėšų. Joms mokėti negali būti naudojamos valstybės biudžeto lėšos. Pašalpų mokėjimo tvarką nustato LŠS vadas su LŠS Centro valdybos pritarimu.
 
-11. Šis straipsnis netaikomas ginkluotos gynybos nuo agresijos (karo) metu.
+11. Šis straipsnis netaikomas karo padėties ar ginkluotos gynybos nuo agresijos (karo) metu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3237](../../pakeitimai/2020/XIII-3237.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15872
 
 35 straipsnis. Kitos šaulių garantijos
 
@@ -1260,7 +1300,7 @@ LŠS gali būti reorganizuojama ir likviduojama tik atskiru įstatymu.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
