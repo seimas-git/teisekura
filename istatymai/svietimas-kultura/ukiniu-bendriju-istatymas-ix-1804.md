@@ -47,7 +47,9 @@ Straipsnio pakeitimai:
 
 4. Bendrijos veiklos sutartį pasirašo visi steigėjai ar jų įgalioti asmenys.
 
-5. Bendrijos veiklos sutartis suteikia teisę atidaryti steigiamos bendrijos kaupiamąją sąskaitą banke. Kaupiamojoje sąskaitoje esančios lėšos gali būti naudojamos tik po bendrijos įregistravimo Juridinių asmenų registre.
+5. Bendrijos veiklos sutartis suteikia teisę atidaryti steigiamos bendrijos kaupiamąją sąskaitą kredito ar elektroninių pinigų įstaigoje. Kaupiamojoje sąskaitoje esančios lėšos gali būti naudojamos tik po bendrijos įregistravimo Juridinių asmenų registre.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-79](../../pakeitimai/2020/XIV-79.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28126
 
 6. Bendrija laikoma įsteigta nuo jos įregistravimo Juridinių asmenų registre.
 
@@ -412,3 +414,8 @@ Lietuvos Respublikos ūkinių bendrijų įstatymo Nr. IX-1804 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1885](../../pakeitimai/2018/XIII-1885.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00244
 Lietuvos Respublikos ūkinių bendrijų įstatymo Nr. IX-1804 1 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-79](../../pakeitimai/2020/XIV-79.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28126
+Lietuvos Respublikos ūkinių bendrijų įstatymo Nr. IX-1804 3 straipsnio pakeitimo įstatymas
