@@ -155,8 +155,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
 
-9. Kai savivaldybės teritorijoje įvedamas tiesioginis valdymas, šio įstatymo nuostatos, reglamentuojančios savivaldybės administracijos direktoriaus, direktoriaus pavaduotojo statusą ir savivaldybės mero politinio (asmeninio) pasitikėjimo valstybės tarnautojų atleidimą iš pareigų, taikomos tiek, kiek šių santykių nereglamentuoja Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatymas.
+9. Kai savivaldybės teritorijoje įvedamas tiesioginis valdymas, šio įstatymo nuostatos, reglamentuojančios savivaldybės administracijos direktoriaus, direktoriaus pavaduotojo statusą ir savivaldybės mero politinio (asmeninio) pasitikėjimo valstybės tarnautojų atleidimą iš pareigų, taikomos tiek, kiek šių santykių nereglamentuoja Lietuvos Respublikos tiesioginio valdymo savivaldybės teritorijoje įstatymas.
 Papildyta straipsnio dalimi:
+[Nr. XIV-95](../../pakeitimai/2020/XIII-3399.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28946
+Straipsnio dalies pakeitimai:
 [Nr. XIV-95](../../pakeitimai/2020/XIII-3399.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28946
 
 6 straipsnis. Darbo santykius reglamentuojančių įstatymų taikymas valstybės tarnautojams ir kolektyvinės sutartys valstybės tarnyboje
