@@ -602,10 +602,10 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
 
 23) nedarbo socialinio draudimo išmoka, mokama pagal Lietuvos Respublikos nedarbo socialinio draudimo įstatymą, darbo paieškos išmoka, mokama pagal Užimtumo įstatymą.
-23 punkto redakcija nuo 2021-01-01:
-23) nedarbo socialinio draudimo išmoka, mokama pagal Lietuvos Respublikos nedarbo socialinio draudimo įstatymą;.
 Papildyta straipsnio punktu:
 [Nr. XIII-2883](../../pakeitimai/2018/XIII-1403.md), 2020-05-07, paskelbta TAR 2020-05-20, i. k. 2020-10665
+Straipsnio punkto pakeitimai:
+[Nr. XIV-160](../../pakeitimai/2021/XIV-160.md), 2021-01-12, paskelbta TAR 2021-01-19, i. k. 2021-00837
 
 2. Apskaičiuojant šio straipsnio 1 dalyje nurodytas vidutines mėnesio pajamas, į bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamas neįskaitoma šio straipsnio 1 dalies 1, 7, 71 ir 23 punktuose nurodytų pajamų dalis:
 
@@ -1352,3 +1352,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3375](../../pakeitimai/2020/XIII-3375.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23942
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 2 ir 8 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-160](../../pakeitimai/2021/XIV-160.md), 2021-01-12, paskelbta TAR 2021-01-19, i. k. 2021-00837
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 17 straipsnio pakeitimo įstatymas
