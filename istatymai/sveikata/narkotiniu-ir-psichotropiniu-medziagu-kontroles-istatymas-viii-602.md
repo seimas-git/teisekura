@@ -73,8 +73,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1659](../../pakeitimai/2018/XIII-1529.md), 2018-11-20, paskelbta TAR 2018-11-27, i. k. 2018-19127
 
-14. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos biomedicininių tyrimų etikos įstatyme, Lietuvos Respublikos farmacijos įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos sveikatos sistemos įstatyme ir Lietuvos Respublikos veterinarijos įstatyme.
+14. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos biomedicininių tyrimų etikos įstatyme, Lietuvos Respublikos farmacijos įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos sveikatos sistemos įstatyme, Lietuvos Respublikos veterinarijos įstatyme ir 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 536/2014 dėl žmonėms skirtų vaistų klinikinių tyrimų, kuriuo panaikinama Direktyva 2001/20/EB) (toliau – Reglamentas (ES) Nr. 536/2014).
 Papildyta straipsnio dalimi:
+[Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
+Straipsnio dalies pakeitimai:
 [Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
 
 3 straipsnis. Narkotinių ir psichotropinių medžiagų, kurioms taikoma viena iš konvencijų, ar naujų psichoaktyviųjų medžiagų įrašymas į kontroliuojamų medžiagų sąrašus
@@ -166,7 +168,9 @@ Straipsnio pakeitimai:
 
 4. Juridiniai asmenys, turintys teisę vykdyti veiklą su vaistiniais preparatais, kurių sudėtyje yra I sąrašo medžiagų, ją vykdo vadovaudamiesi šio įstatymo trečiajame skirsnyje nustatytais veiklos, susijusios su į II sąrašą įtrauktomis medžiagomis, reikalavimais.
 
-5. Mokslinį tyrimą, kuriame naudojamos į I sąrašą įtrauktos medžiagos, gali vykdyti tik juridinis asmuo, turintis šio įstatymo ketvirtajame2 skirsnyje nustatyta tvarka išduotą specialųjį leidimą naudoti I, II ir (ar) III sąrašų medžiagas moksliniam tyrimui (toliau – specialusis leidimas). Šis reikalavimas netaikomas klinikinio vaistinio preparato tyrimo užsakovui ir juridiniam asmeniui, Farmacijos įstatymo ir Biomedicininių tyrimų etikos įstatymo nustatyta tvarka vykdantiems klinikinį vaistinio preparato tyrimą su tiriamuoju vaistiniu preparatu, kurio sudėtyje yra I sąrašo medžiagų. Juridinis asmuo, vykdantis klinikinį vaistinio preparato tyrimą su tiriamuoju vaistiniu preparatu, kurio sudėtyje yra I sąrašo medžiagų, turi vykdyti šio įstatymo 9 straipsnio 6 dalyje nustatytas pareigas juridiniam asmeniui, vykdančiam klinikinį vaistinio preparato tyrimą, kuriame naudojamos į II sąrašą įtrauktos medžiagos.
+5. Mokslinį tyrimą, kuriame naudojamos į I sąrašą įtrauktos medžiagos, gali vykdyti tik juridinis asmuo, turintis šio įstatymo ketvirtojo2 skirsnio nustatyta tvarka išduotą specialųjį leidimą naudoti I, II ir (ar) III sąrašų medžiagas moksliniam tyrimui (toliau – specialusis leidimas). Šis reikalavimas netaikomas klinikinio vaistinio preparato tyrimo užsakovui ir juridiniam asmeniui Reglamento (ES) Nr. 536/2014 ir Biomedicininių tyrimų etikos įstatymo nustatyta tvarka vykdantiems klinikinį vaistinio preparato tyrimą su tiriamuoju vaistiniu preparatu, kurio sudėtyje yra I sąrašo medžiagų. Juridinis asmuo, vykdantis klinikinį vaistinio preparato tyrimą su tiriamuoju vaistiniu preparatu, kurio sudėtyje yra I sąrašo medžiagų, turi vykdyti šio įstatymo 9 straipsnio 6 dalyje nustatytas pareigas juridiniam asmeniui, vykdančiam klinikinį vaistinio preparato tyrimą, kuriame naudojamos į II sąrašą įtrauktos medžiagos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
 
 6. Tiriamuosius vaistinius preparatus, kurių sudėtyje yra I sąrašo medžiagų, turi teisę gaminti ir (ar) importuoti iš valstybių, kurios nėra Europos ekonominės erdvės (toliau – EEE) valstybės (toliau – trečiosios šalys), juridiniai asmenys, turintys šio įstatymo 10 straipsnio 1 dalies 1 punkte nurodytą licenciją, importuoti iš EEE valstybių – juridiniai asmenys, turintys šio įstatymo 10 straipsnio 1 dalies 2 punkte nurodytą licenciją.
 
@@ -212,7 +216,9 @@ SU MEDŽIAGOMIS, ĮTRAUKTOMIS Į II IR III SĄRAŠUS, SUSIJUSIOS VEIKLOS REIKALA
 
 4. Veiklai, susijusiai su medžiagomis, įtrauktomis į II ar III sąrašą, taikomi kitų teisės aktų, reglamentuojančių veiklą su medžiagomis ir preparatais, vartojamais ar naudojamais sveikatos priežiūros ir veterinarijos tikslams, reikalavimai, jeigu šiame įstatyme nenustatyta kitaip.
 
-5. Mokslinį tyrimą, kuriame naudojamos į II ir (ar) III sąrašus įtrauktos medžiagos, gali vykdyti tik juridinis asmuo, turintis šio įstatymo ketvirtajame2 skirsnyje nustatyta tvarka išduotą specialųjį leidimą. Šis reikalavimas netaikomas klinikinio vaistinio preparato tyrimo užsakovui ir juridiniam asmeniui, Farmacijos įstatymo ir Biomedicininių tyrimų etikos įstatymo nustatyta tvarka vykdančiam klinikinį vaistinio preparato tyrimą su tiriamuoju vaistiniu preparatu, kurio sudėtyje yra II ar III sąrašo medžiagų, taip pat juridiniam asmeniui, Gyvūnų gerovės ir apsaugos įstatymo nustatyta tvarka vykdančiam ikiklinikinį tyrimą (bandymą) su bandomaisiais gyvūnais, kuriame naudojamas veterinarinis vaistas ir (ar) ikiklinikinio tyrimo (bandymo) reikmėms reikalingas vaistinis preparatas, kurių sudėtyje yra II ar III sąrašo medžiagų (toliau – juridinis asmuo, vykdantis klinikinį vaistinio preparato tyrimą ar ikiklinikinį tyrimą (bandymą).
+5. Mokslinį tyrimą, kuriame naudojamos į II ir (ar) III sąrašus įtrauktos medžiagos, gali vykdyti tik juridinis asmuo, turintis šio įstatymo ketvirtajame2 skirsnyje nustatyta tvarka išduotą specialųjį leidimą. Šis reikalavimas netaikomas klinikinio vaistinio preparato tyrimo užsakovui ir juridiniam asmeniui, Reglamento (ES) Nr. 536/2014 ir Biomedicininių tyrimų etikos įstatymo nustatyta tvarka vykdančiam klinikinį vaistinio preparato tyrimą su tiriamuoju vaistiniu preparatu, kurio sudėtyje yra II ar III sąrašo medžiagų, taip pat juridiniam asmeniui, Gyvūnų gerovės ir apsaugos įstatymo nustatyta tvarka vykdančiam ikiklinikinį tyrimą (bandymą) su bandomaisiais gyvūnais, kuriame naudojamas veterinarinis vaistas ir (ar) ikiklinikinio tyrimo (bandymo) reikmėms reikalingas vaistinis preparatas, kurių sudėtyje yra II ar III sąrašo medžiagų (toliau – juridinis asmuo, vykdantis klinikinį vaistinio preparato tyrimą ar ikiklinikinį tyrimą (bandymą).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
 
 6. Juridinis asmuo, vykdantis klinikinį vaistinio preparato tyrimą ar ikiklinikinį tyrimą (bandymą), turi:
 
@@ -969,7 +975,7 @@ Sveikatos apsaugos ministerija per tris mėnesius nuo Narkotinių ir psichotropi
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 narkotinių ir psichotropinių
