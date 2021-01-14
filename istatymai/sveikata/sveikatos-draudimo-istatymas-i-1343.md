@@ -113,9 +113,11 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-1602](../../pakeitimai/2015/XII-1602.md), 2015-04-09, paskelbta TAR 2015-04-17, i. k. 2015-05896
 [Nr. XIII-953](../../pakeitimai/2017/XIII-612.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21664
 
-21) Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiai ir jų šeimos nariai, kurie iki šios valstybės išstojimo iš Europos Sąjungos dienos buvo įgiję teisę gyventi Lietuvos Respublikoje ir teisėtai gyvena Lietuvos Respublikoje. Šeimos nariai suprantami taip, kaip jie apibrėžti Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“;
+21) Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiai ir jų šeimos nariai, kurie iki pereinamojo laikotarpio, nustatyto 2020 m. sausio 24 d. Briuselyje ir Londone pasirašyto Susitarimo dėl Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos ir Europos atominės energijos bendrijos 126 straipsnyje (toliau – pereinamasis laikotarpis), pabaigos buvo įgiję teisę gyventi Lietuvos Respublikoje ir teisėtai gyvena Lietuvos Respublikoje. Šeimos nariai suprantami taip, kaip jie apibrėžti Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“;
 Papildyta straipsnio punktu:
 [Nr. XIII-2051](../../pakeitimai/2019/XIII-1950--2019-05-01.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06686
+Straipsnio punkto pakeitimai:
+[Nr. XIV-166](../../pakeitimai/2021/XIV-166.md), 2021-01-14, paskelbta TAR 2021-01-22, i. k. 2021-01179
 
 22) leidimą laikinai gyventi Lietuvos Respublikoje turintys užsieniečiai, nurodyti 6 straipsnio 4 dalies 21 punkte;
 Papildyta straipsnio punktu:
@@ -163,11 +165,11 @@ Straipsnio punkto pakeitimai:
 
 6) asmenys iki 18 metų;
 
-7) Lietuvos Respublikos aukštųjų mokyklų studentai, studijuojantys pagal nuolatinės studijų formos studijų programas, Lietuvos Respublikos piliečiai ir kitų valstybių piliečiai bei asmenys be pilietybės, nuolat gyvenantys Lietuvos Respublikoje, studijuojantys Europos Sąjungos valstybių narių (taip pat Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, jeigu studijos buvo pradėtos iki šios valstybės išstojimo iš Europos Sąjungos dienos) aukštosiose mokyklose pagal nuolatinės studijų formos studijų programas, mokiniai, kurie mokosi Lietuvos Respublikos mokyklose pagal bendrojo ugdymo programas grupinio mokymosi forma kasdieniu mokymo proceso organizavimo būdu (išskyrus pilnamečius asmenis, kurie mokosi pagal suaugusiųjų pradinio, pagrindinio, vidurinio ugdymo programas) ir pavienio mokymosi forma savarankišku mokymo proceso organizavimo būdu, pagal formaliojo profesinio mokymo programas grupinio mokymosi forma kasdieniu mokymo proceso organizavimo būdu ir pavienio mokymosi forma savarankišku mokymo proceso organizavimo būdu;
-7 punkto redakcija, įsigaliojanti 2023-09-01:
-7) Lietuvos Respublikos aukštųjų mokyklų studentai, studijuojantys pagal nuolatinės studijų formos studijų programas, Lietuvos Respublikos piliečiai ir kitų valstybių piliečiai bei asmenys be pilietybės, nuolat gyvenantys Lietuvos Respublikoje, studijuojantys Europos Sąjungos valstybių narių aukštosiose mokyklose pagal nuolatinės studijų formos studijų programas, mokiniai, kurie mokosi Lietuvos Respublikos mokyklose pagal bendrojo ugdymo programas grupinio mokymosi forma kasdieniu mokymo proceso organizavimo būdu (išskyrus pilnamečius asmenis, kurie mokosi pagal suaugusiųjų pradinio, pagrindinio, vidurinio ugdymo programas) ir pavienio mokymosi forma savarankišku mokymo proceso organizavimo būdu, pagal formaliojo profesinio mokymo programas grupinio mokymosi forma kasdieniu mokymo proceso organizavimo būdu ir pavienio mokymosi forma savarankišku mokymo proceso organizavimo būdu;
+7) Lietuvos Respublikos aukštųjų mokyklų studentai, studijuojantys pagal nuolatinės studijų formos studijų programas, asmenys, studijuojantys Europos Sąjungos valstybių narių (taip pat Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, jeigu studijos buvo pradėtos iki pereinamojo laikotarpio pabaigos) aukštosiose mokyklose pagal nuolatinės studijų formos studijų programas, mokiniai (įskaitant pilnamečius asmenis), kurie mokosi Lietuvos Respublikos ir  Europos Sąjungos valstybių narių (taip pat ir Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, jeigu mokymasis buvo pradėtas iki pereinamojo laikotarpio pabaigos) mokyklose pagal bendrojo ugdymo programas (išskyrus pilnamečius asmenis, kurie mokosi pagal suaugusiųjų pradinio, pagrindinio, vidurinio ugdymo programas) ir (ar) formaliojo profesinio mokymo programas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2051](../../pakeitimai/2019/XIII-1950--2019-05-01.md), 2019-04-11, paskelbta TAR 2019-04-24, i. k. 2019-06686
+[Nr. XIV-167](../../pakeitimai/2021/XIV-166.md), 2021-01-14, paskelbta TAR 2021-01-22, i. k. 2021-01180
+[Nr. XIV-166](../../pakeitimai/2021/XIV-166.md), 2021-01-14, paskelbta TAR 2021-01-22, i. k. 2021-01179
 
 8) nepasiturintys gyventojai, gaunantys socialinę pašalpą;
 
@@ -1841,3 +1843,13 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 15, 27, 28, 30, 31,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3012](../../pakeitimai/2020/XIII-3012.md), 2020-06-04, paskelbta TAR 2020-06-15, i. k. 2020-13047
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 18 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-167](../../pakeitimai/2021/XIV-166.md), 2021-01-14, paskelbta TAR 2021-01-22, i. k. 2021-01180
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio pakeitimo įstatymo Nr. XIII-2051 1 ir 2 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-166](../../pakeitimai/2021/XIV-166.md), 2021-01-14, paskelbta TAR 2021-01-22, i. k. 2021-01179
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio pakeitimo įstatymas
