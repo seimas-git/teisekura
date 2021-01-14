@@ -17,7 +17,9 @@ BENDROSIOS NUOSTATOS
 
 1. Šio įstatymo paskirtis – užtikrinti vaiko teisių ir laisvių įgyvendinimą, gynimą ir apsaugą, stiprinti tėvų ir kitų vaiko atstovų pagal įstatymą atsakomybę ir galimybes rūpintis vaiku, užtikrinti vaiko interesus, nustatyti pagalbos vaikui ir šeimai ar kitiems jo atstovams pagal įstatymą organizavimo pagrindus, atsižvelgiant į Lietuvos Respublikos Konstitucijos, Jungtinių Tautų vaiko teisių konvencijos ir Vaiko teisių deklaracijos nuostatas, apibrėžti vaiko teisių užtikrinimo ir apsaugos mechanizmus, vaiko teisių apsaugos sistemos institucijas, jų veiklos teisinius pagrindus ir bendrąsias atsakomybės už vaiko teisių pažeidimus nuostatas.
 
-2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktu, nurodytu šio įstatymo priede.
+2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-171](../../pakeitimai/2021/XIV-171.md), 2021-01-14, paskelbta TAR 2021-01-20, i. k. 2021-00911
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -71,9 +73,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2035](../../pakeitimai/2019/XIII-2035.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06546
 
-16. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos socialinių paslaugų įstatyme, Lietuvos Respublikos šeimos stiprinimo įstatyme ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas) (OL 2016 L 119, p. 1) (toliau – Reglamentas (ES) 2016/679).
+16. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos socialinių paslaugų įstatyme, Lietuvos Respublikos šeimos stiprinimo įstatyme, Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatyme, Lietuvos Respublikos pagalbos nuo nusikalstamos veikos nukentėjusiems asmenims įstatyme ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2035](../../pakeitimai/2019/XIII-2035.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06546
+[Nr. XIV-171](../../pakeitimai/2021/XIV-171.md), 2021-01-14, paskelbta TAR 2021-01-20, i. k. 2021-00911
 
 3 straipsnis. Smurto prieš vaiką formos
 
@@ -364,6 +367,10 @@ Vaikas, kuris yra prieglobsčio prašytojas ar kuriam yra suteiktas pabėgėlio 
 7. Vaiko autoriaus teisių į jo kūrinius įgyvendinimą ir apsaugą nustato Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymas, vaiko teisę į jo išradimų apsaugą nustato Lietuvos Respublikos patentų įstatymas.
 
 8. Vaiko minimalios ir vidutinės priežiūros priemonių sistemą nustato Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymas (toliau – Vaiko minimalios ir vidutinės priežiūros įstatymas) ir kiti teisės aktai.
+
+9. Pagalbos ir paslaugų nuo nusikalstamos veikos nukentėjusiam vaikui teikimą reglamentuoja Pagalbos nuo nusikalstamos veikos nukentėjusiems asmenims įstatymas, Apsaugos nuo smurto artimoje aplinkoje įstatymas, Socialinių paslaugų įstatymas, kiti pagalbos ir paslaugų teikimą vaikui reglamentuojantys įstatymai ir jų įgyvendinamieji teisės aktai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-171](../../pakeitimai/2021/XIV-171.md), 2021-01-14, paskelbta TAR 2021-01-20, i. k. 2021-00911
 
 24 straipsnis. Vaiko ugdymas naudotis savo teisėmis ir laisvėmis
 
@@ -1089,18 +1096,24 @@ Straipsnio punkto pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos vaiko teisių
 apsaugos pagrindų įstatymo
 priedas
 
-ĮGYVENDINAMAS EUROPOS SĄJUNGOS TEISĖS AKTAS
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/93/ES dėl kovos su seksualine prievarta prieš vaikus, jų seksualiniu išnaudojimu ir vaikų pornografija, kuria pakeičiamas Tarybos pamatinis sprendimas 2004/68/TVR (OL 2011 L 335, p. 1).
+1. 2011 m. balandžio 5 d. Europos Parlamento ir Tarybos direktyva 2011/36/ES dėl prekybos žmonėmis prevencijos, kovos su ja ir aukų apsaugos, pakeičianti Tarybos pamatinį sprendimą 2002/629/TVR.
 
-Papildyta priedu:
-[Nr. XII-1965](../../pakeitimai/2015/XII-1965.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16900
+2. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/93/ES dėl kovos su seksualine prievarta prieš vaikus, jų seksualiniu išnaudojimu ir vaikų pornografija, kuria pakeičiamas Tarybos pamatinis sprendimas 2004/68/TVR.
+
+3. 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2012/29/ES, kuria nustatomi būtiniausi nusikaltimų aukų teisių, paramos joms ir jų apsaugos standartai ir kuria pakeičiamas Tarybos pamatinis sprendimas 2001/220/TVR.
+
+4. 2017 m. kovo 15 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/541 dėl kovos su terorizmu, pakeičianti Tarybos pamatinį sprendimą 2002/475/TVR ir iš dalies keičianti Tarybos sprendimą 2005/671/TVR.
+
+Priedo pakeitimai:
+[Nr. XIV-171](../../pakeitimai/2021/XIV-171.md), 2021-01-14, paskelbta TAR 2021-01-20, i. k. 2021-00911
 
 Pakeitimai:
 
@@ -1168,3 +1181,8 @@ Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 2, 3,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3397](../../pakeitimai/2020/XIII-3397.md), 2020-11-10, paskelbta TAR 2020-11-18, i. k. 2020-24268
 Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 4 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-171](../../pakeitimai/2021/XIV-171.md), 2021-01-14, paskelbta TAR 2021-01-20, i. k. 2021-00911
+Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 1, 2, 23 straipsnių ir priedo pakeitimo įstatymas
