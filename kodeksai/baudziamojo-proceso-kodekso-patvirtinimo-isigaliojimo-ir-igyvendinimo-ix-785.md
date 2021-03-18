@@ -1697,14 +1697,14 @@ Straipsnio dalies pakeitimai:
 1. Kai įtariamajam, kaltinamajam ar nuteistajam buvo paskirta valstybės garantuojama teisinė pagalba, advokatui apmokama įstatymo, reglamentuojančio valstybės garantuojamos teisinės pagalbos teikimą, nustatyta tvarka. Kitais atvejais advokatui moka įtariamasis, kaltinamasis ar nuteistasis arba jų pavedimu ar sutikimu – kiti asmenys.
 
 2. Pripažinęs kaltinamąjį kaltu, teismas, priimdamas nuosprendį, priima sprendimą iš kaltinamojo išieškoti valstybės garantuojamos teisinės pagalbos išlaidas, susidariusias dėl būtino gynėjo dalyvavimo, atsižvelgdamas į kaltinamojo turtinę padėtį, išskyrus šio Kodekso 51 straipsnio 1 dalies 1 ir 2 punktuose nurodytus atvejus. Be to, teismas turi teisę nuspręsti iš kaltinamojo išieškoti nukentėjusiojo ir civilinio ieškovo patirtas išlaidas advokato, kuris dalyvavo byloje kaip nukentėjusiojo ar civilinio ieškovo atstovas, paslaugoms apmokėti.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3180](../pakeitimai/2020/XIII-3180.md), 2020-06-26, paskelbta TAR 2020-07-03, i. k. 2020-15006
+TAR PASTABA. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso 106 straipsnis (su 2020 m. birželio 26 d. pakeitimu; TAR, 2020-07-03, Nr. 15006) tiek, kiek pagal jį asmeniui, dėl kurio priimtas išteisinamasis nuosprendis, atsižvelgiant į bylos aplinkybes, nėra atlyginamos būtinos ir pagristos išlaidos advokatui, prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, 31 straipsnio 6 daliai, konstituciniam teisinės valstybės principui.
 
 Straipsnio pakeitimai:
 [Nr. X-81](../pakeitimai/2005/X-81.md), 2005-01-20, Žin., 2005, Nr. 18-575 (2005-02-08)
 [Nr. XII-275](../pakeitimai/2013/XII-275.md), 2013-05-09, Žin., 2013, Nr. 54-2680 (2013-05-25)
 Straipsnio pakeitimai:
 [Nr. XIII-165](../pakeitimai/2017/XII-2480.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29859
+[Nr. KT45-A-N3/2021](../pakeitimai/2021/KT45-A-N3_2021.md), 2021-03-19, paskelbta TAR 2021-03-19, i. k. 2021-05546
 
 II dalis
 Nusikalstama veika padarytos žalos atlyginimas
@@ -7710,3 +7710,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 94, 342, 364, 365-5 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3354](../pakeitimai/2020/XIII-3354.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24241
 Lietuvos Respublikos baudžiamojo proceso kodekso 342 ir 357 straipsnių pakeitimo įstatymas
+
+55.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT45-A-N3/2021](../pakeitimai/2021/KT45-A-N3_2021.md), 2021-03-19, paskelbta TAR 2021-03-19, i. k. 2021-05546
+Dėl Lietuvos Respublikos administracinių teisės pažeidimų kodekso 302-1 straipsnio, Lietuvos Respublikos baudžiamojo proceso kodekso 106 straipsnio atitikties Lietuvos Respublikos Konstitucijai
