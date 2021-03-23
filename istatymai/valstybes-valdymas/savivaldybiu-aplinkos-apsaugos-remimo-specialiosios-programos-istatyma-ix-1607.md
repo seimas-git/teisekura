@@ -68,11 +68,12 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-374](../../pakeitimai/2013/XII-374.md), 2013-06-18, Žin., 2013, Nr. 67-3337 (2013-06-26), i. k. 1131010ISTA0XII-374
 [Nr. XIII-1889](../../pakeitimai/2018/XIII-1889.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00097
 
-4) želdynų ir želdinių apsaugai, tvarkymui, būklės stebėsenai, želdynų kūrimui, želdinių veisimui, inventorizacijai;
+4) viešųjų želdynų kūrimui, viešųjų želdynų ir želdinių apsaugai, priežiūrai, tvarkymui, būklės stebėsenai, viešųjų želdinių veisimui, privalomai viešųjų želdynų ir želdinių būklės ekspertizei, želdinių ir želdynų, neatsižvelgiant į žemės, kurioje jie yra, nuosavybės formą, inventorizavimui ir apskaitai;
 Papildyta straipsnio punktu:
 [Nr. X-1243](../../pakeitimai/2007/X-1243.md), 2007-06-28, Žin., 2007, Nr. 80-3217 (2007-07-19), i. k. 1071010ISTA00X-1243
 Straipsnio punkto pakeitimai:
 [Nr. XI-1104](../../pakeitimai/2010/XI-1104.md), 2010-11-09, Žin., 2010, Nr. 137-7005 (2010-11-23), i. k. 1101010ISTA0XI-1104
+[Nr. XIV-202](../../pakeitimai/2021/XIV-202.md), 2021-03-23, paskelbta TAR 2021-04-08, i. k. 2021-07419
 
 5) savanoriškos juridinių ir fizinių asmenų įmokos naudojamos pagal mokėtojų pageidavimus.
 Straipsnio punkto numeracijos pakeitimas:
@@ -133,4 +134,9 @@ Lietuvos Respublikos savivaldybių aplinkos apsaugos rėmimo specialiosios progr
 6.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1889](../../pakeitimai/2018/XIII-1889.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00097
+Lietuvos Respublikos savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo Nr. IX-1607 4 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-202](../../pakeitimai/2021/XIV-202.md), 2021-03-23, paskelbta TAR 2021-04-08, i. k. 2021-07419
 Lietuvos Respublikos savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatymo Nr. IX-1607 4 straipsnio pakeitimo įstatymas
