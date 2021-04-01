@@ -29,7 +29,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 4. Didmeninė prekyba elektros energija – prekyba elektros energija pagal dvišales sutartis, išskyrus su elektros energijos vartotojais sudaromas sutartis, ir (ar) prekyba elektros biržoje.
 
-5. Elektros energetikos įmonė – asmuo, kuris verčiasi bent viena iš šių veiklos rūšių: elektros energijos gamybos, perdavimo, skirstymo, tiekimo veikla ir yra atsakingas už susijusius su šių rūšių veikla komercinius, techninius ir (ar) eksploatavimo įpareigojimus.
+5. Elektros energetikos įmonė – asmuo, kuris vykdo bent vieną iš šių veiklų: elektros energijos gamybos, perdavimo, skirstymo, kaupimo, tiekimo, elektros energijos paklausos telkimo, elektros energijos pirkimo siekiant ją perparduoti ir yra atsakingas už susijusius su šiomis veiklomis komercinius, techninius ir (ar) eksploatavimo įpareigojimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-232](../../pakeitimai/2020/XIII-2900.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07423
 
 6. Elektros energetikos sektorius – valstybės energetikos sektoriaus dalis, apimanti elektros energijos gamybą, perdavimą, skirstymą, tiekimą, paklausos telkimą, vartojimą ir prekybą elektros energija.
 Straipsnio dalies pakeitimai:
@@ -422,7 +424,9 @@ Straipsnio punkto naikinimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
-8) nustato gamintojų ir vartotojų elektros įrenginių prijungimo prie elektros tinklų tvarką ir sąlygas;
+8) nustato tinklų naudotojų elektros įrenginių prijungimo prie elektros tinklų ir (ar) tiesioginės linijos tvarką ir sąlygas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-232](../../pakeitimai/2020/XIII-2900.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07423
 
 9) nustato tinklų naudotojų įrenginių prijungimo prie elektros tinklų ir aprūpinimo elektros energija atkūrimo trukmę;
 Straipsnio punkto pakeitimai:
@@ -492,7 +496,9 @@ Straipsnio punkto pakeitimai:
 
 8) nustato elektros energijos perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainų diferencijavimo tvarką;
 
-9) tvirtina vartotojų ir gamintojų elektros įrenginių prijungimo prie elektros tinklų įkainius, jų nustatymo metodiką, kurioje nustatytos ir įkainių apskaičiavimo sąlygos, vadovaudamasi šiame įstatyme nustatytais bendraisiais įkainių nustatymo reikalavimais;
+9) tvirtina tinklų naudotojų elektros įrenginių prijungimo prie elektros tinklų įkainius, jų nustatymo metodiką, kurioje nustatytos ir įkainių apskaičiavimo sąlygos, vadovaudamasi šiame įstatyme nustatytais bendraisiais įkainių nustatymo reikalavimais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-232](../../pakeitimai/2020/XIII-2900.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07423
 
 10) nustato įėjimo į Lietuvos Respublikos elektros energijos rinką įmokos skaičiavimo metodiką, nustato įėjimo į Lietuvos Respublikos elektros energijos rinką įmoką. Įėjimo į Lietuvos Respublikos elektros energijos rinką įmoka Tarybos nustatytais atvejais ir tvarka gali būti taikoma tik asmenims, importuojantiems elektros energiją iš trečiųjų šalių;
 
@@ -1639,6 +1645,40 @@ Straipsnio dalies pakeitimai:
 2. Tinklų operatorių pagal apskaitos prietaisų rodmenis nustatytas vartotojų, prijungtų prie perdavimo ar skirstomųjų tinklų ir perkančių elektros energiją iš visuomeninių ar nepriklausomų tiekėjų, suvartotos elektros energijos kiekis perdavimo sistemos operatoriaus pripažįstamas faktiniu suvartotos elektros energijos kiekiu, kurį privalo nusipirkti visuomeninis, nepriklausomas tiekėjas. Ši nuostata netaikoma gamintojams, elektros energiją gaminantiems iš atsinaujinančių išteklių, ar kitiems nepriklausomiems tiekėjams, kurie taip pat turi ir leidimą gaminti elektros energiją. Gamintojas, elektros energiją gaminantis iš atsinaujinančių išteklių, ar nepriklausomas tiekėjas, kuris taip pat turi ir leidimą gaminti elektros energiją, privalo nusipirkti tokį elektros energijos kiekį, kuris nepadengia perdavimo sistemos operatoriaus pripažinto vartotojo faktinio suvartoto elektros energijos kiekio.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
+
+SEPTINTASIS1 SKIRSNIS
+ENERGIJOS KAUPIMAS
+
+481 straipsnis. Energijos kaupimo veiklos principai ir energijos kaupimo įrenginių savininkų teisės
+
+1. Energijos kaupimo veikla vykdoma ir elektros energijos kaupimo paslaugos elektros energijos rinkoje teikiamos rinkos sąlygomis. Elektros energijos kaupimo paslaugų kainos nereguliuojamos, išskyrus izoliuoto elektros energetikos sistemos darbo rezervo užtikrinimo paslaugos (toliau – izoliuoto darbo rezervo paslauga), teikiamos perdavimo sistemos operatoriui Elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatyme nustatyta tvarka ir sąlygomis, kainą ir kitus šio įstatymo 67 ir (ar) 68 straipsniuose nustatytus atvejus.
+
+2. Elektros energijos kaupimo paslaugos teikiamos sutarties tarp asmens, nuosavybės teise ar kitais teisėtais pagrindais valdančio energijos kaupimo įrenginį (toliau – energijos kaupimo įrenginio savininkas), ir elektros energijos rinkos dalyvio, kuris naudojasi tokiomis paslaugomis, pagrindu. Energijos kaupimo įrenginio savininkui draudžiama diskriminuoti elektros energijos rinkos dalyvius ar jų grupes.
+
+3. Energijos kaupimo įrenginio savininkas turi teisę teikti visas elektros energijos kaupimo paslaugas, turinčias paklausą elektros energijos rinkoje ir kurioms teikti gali būti panaudoti jo valdomi energijos kaupimo įrenginiai, išskyrus perdavimo sistemos operatoriui teikiamą izoliuoto darbo rezervo paslaugą.
+
+4. Energijos kaupimo įrenginio savininkas turi teisę vykdyti ir kitą energetikos veiklą, išskyrus atvejus, kai tokia veikla yra nesuderinama su šiame įstatyme ir (ar) Lietuvos Respublikos gamtinių dujų įstatyme nustatytais nepriklausomumo ir (ar) veiklos atskyrimo reikalavimais vykdant elektros energijos ar gamtinių dujų perdavimo ar skirstymo veiklą.
+
+5. Energijos kaupimo įrenginio savininkui, perdavimo sistemos operatoriui teikiančiam izoliuoto darbo rezervo paslaugą, šio straipsnio nuostatos taikomos tiek, kiek jos neprieštarauja Elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymo nuostatoms.
+
+482 straipsnis. Energijos kaupimo įrenginių prijungimas prie elektros tinklų
+
+1. Energijos kaupimo įrenginiai prijungiami prie elektros tinklų šiame įstatyme, Europos Sąjungos reglamentuose, reglamentuojančiuose energijos kaupimo įrenginių prijungimą prie elektros tinklų ir naudojimąsi elektros tinklais, ir jų įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis.
+
+2. Tinklų operatorius neturi teisės atsisakyti prijungti naujo energijos kaupimo įrenginio prie elektros tinklų dėl ateityje galimo elektros tinklų pajėgumo apribojimo. Tinklų operatorius privalo prijungti naują energijos kaupimo įrenginį prie elektros tinklų, atsižvelgdamas į atitinkamų techninių norminių dokumentų reikalavimus, keliamus tokių įrenginių prijungimui, taip pat elektros tinklų įrengimui ir (ar) atnaujinimui tinklų naudotojo elektros tinklo ir tinklų operatoriaus tinklų dalyje.
+
+3. Šio straipsnio 2 dalis nedraudžia tinklų operatoriui riboti energijos kaupimo įrenginių prijungimo prie elektros tinklų pajėgumų arba pasiūlyti prijungimo, kuriam taikomi eksploatavimo apribojimai, galimybių siekiant užtikrinti ekonominį efektyvumą naujų energijos kaupimo įrenginių atžvilgiu tik tuo atveju, kad tokius apribojimus perdavimo sistemos operatoriaus teikimu pagal kompetenciją patvirtino Taryba.
+
+4. Taryba užtikrina, kad visi šio straipsnio 3 dalyje nurodyti prijungimo pajėgumų arba eksploatavimo apribojimai būtų nustatomi remiantis skaidriomis ir nediskriminacinėmis procedūromis ir nesukurtų nepagrįstų kliūčių patekti į elektros energijos rinką.
+
+5. Jeigu energijos kaupimo įrenginio savininkas padengia išlaidas, susijusias su neriboto prijungimo užtikrinimu, įskaitant tinklų operatoriaus nurodytos būtinos elektros tinklų plėtros išlaidas, prijungimo pajėgumų arba eksploatavimo apribojimai netaikomi.
+
+6. Tinklų operatorius neturi teisės atsisakyti energijos kaupimo įrenginių prijungimo prie elektros tinklų nauja jungtimi dėl to, kad atsirastų papildomų išlaidų, susijusių su būtinu elektros tinklų pajėgumo padidinimu.
+
+7. Tinklų operatorius teisės aktų nustatyta tvarka teikia suinteresuotiems asmenims visą informaciją, susijusią su energijos kaupimo įrenginių prijungimu prie elektros tinklų, įskaitant techninius reikalavimus, prijungimo terminus ir reikalingas investicijas.
+
+Papildyta skirsniu:
+[Nr. XIV-232](../../pakeitimai/2020/XIII-2900.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07423
 
 AŠTUNTASIS SKIRSNIS
 VARTOTOJŲ TEISIŲ APSAUGA
