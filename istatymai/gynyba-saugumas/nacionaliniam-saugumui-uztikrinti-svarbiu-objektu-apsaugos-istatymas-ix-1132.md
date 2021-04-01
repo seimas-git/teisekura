@@ -115,13 +115,18 @@ Straipsnio pakeitimai:
 
 5 straipsnis. Operatorių, valdančių nacionaliniam saugumui užtikrinti svarbius įrenginius ir turtą, teisių įgyvendinimas
 
-Vyriausybė ir valstybės institucijos, priimdamos sprendimus ir sudarydamos susitarimus, valstybės valdomų akcinių bendrovių akcijų valdytojai, priimdami sprendimus, sudarydami susitarimus ir įgyvendindami valstybei nuosavybės teise priklausančių elektros perdavimo sistemos operatoriaus, suskystintų gamtinių dujų terminalo operatoriaus, gamtinių dujų perdavimo sistemos operatoriaus akcijų suteikiamas neturtines teises, užtikrina, kad:
+Vyriausybė ir valstybės institucijos, priimdamos sprendimus ir sudarydamos susitarimus, valstybės valdomų akcinių bendrovių akcijų valdytojai, priimdami sprendimus, sudarydami susitarimus ir įgyvendindami valstybei nuosavybės teise priklausančių elektros perdavimo sistemos operatoriaus, suskystintų gamtinių dujų terminalo operatoriaus, gamtinių dujų perdavimo sistemos operatoriaus ir (ar) paskirtojo kaupimo sistemos operatoriaus, numatyto Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatyme (toliau – paskirtasis kaupimo sistemos operatorius), akcijų suteikiamas neturtines teises, užtikrina, kad:
 
 1) elektros perdavimo sistemos operatorius, suskystintų gamtinių dujų terminalo operatorius, gamtinių dujų perdavimo sistemos operatorius, įvertinę atitinkamų nacionaliniam saugumui užtikrinti svarbių įrenginių ir turto funkcinę paskirtį, prisidėtų prie pagrindinio Lietuvos Respublikos energetikos sistemos uždavinio įgyvendinimo – neribotą laiką, nepriklausomai, saugiai ir patikimai aprūpinti Lietuvos vartotojus elektros energija ir (arba) šiluma bei gamtinėmis dujomis ekonomiškai palankiausiomis sąlygomis;
 
 2) Lietuvos Respublikos elektros energetikos sistema sugebėtų užtikrinti savarankišką elektros energijos generavimą ir būtų parengta neatidėliotinam prisijungimui prie kontinentinės Europos elektros tinklų darbui sinchroniniu režimu, kai tik bus įrengtos elektros tinklų jungtys, įgyvendintos techninės priemonės ir atlikti veiksmai, reikalingi tam, kad Lietuvos Respublika taptų kontinentinės Europos elektros tinklų dalimi;
 
-3) gamtinių dujų perdavimo sistemos operatorius, atsakingas už Lietuvos Respublikos dujų perdavimo sistemos saugią ir patikimą veiklą bei plėtrą, įgyvendintų regioninės reikšmės dujų perdavimo sistemos plėtros projektus, kurie yra svarbūs Europos Sąjungos dujų sektoriaus vystymo tikslams pasiekti, diversifikuotų dujų tiekimo šaltinius, sudarytų sąlygas maksimaliai išnaudoti Klaipėdos suskystintų gamtinių dujų terminalo pajėgumus ir užtikrintų gamtinių dujų sistemos darbo saugumą ir patikimumą.
+3) gamtinių dujų perdavimo sistemos operatorius, atsakingas už Lietuvos Respublikos dujų perdavimo sistemos saugią ir patikimą veiklą bei plėtrą, įgyvendintų regioninės reikšmės dujų perdavimo sistemos plėtros projektus, kurie yra svarbūs Europos Sąjungos dujų sektoriaus vystymo tikslams pasiekti, diversifikuotų dujų tiekimo šaltinius, sudarytų sąlygas maksimaliai išnaudoti Klaipėdos suskystintų gamtinių dujų terminalo pajėgumus ir užtikrintų gamtinių dujų sistemos darbo saugumą ir patikimumą;
+
+4) paskirtasis kaupimo sistemos operatorius, atsakingas už elektros energijos kaupimo įrenginių sistemos įrengimą, eksploatavimą, priežiūrą ir valdymą, saugiai ir patikimai išimties tvarka teiktų izoliuoto elektros energetikos sistemos darbo rezervo užtikrinimo paslaugą.
+
+Straipsnio pakeitimai:
+[Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
 
 6 straipsnis. Nacionaliniam saugumui užtikrinti strategiškai svarbūs ūkio sektoriai
 
@@ -727,6 +732,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2529](../../pakeitimai/2019/XIII-2529.md), 2019-11-14, paskelbta TAR 2019-11-15, i. k. 2019-18359
 
+23. Paskirtasis kaupimo sistemos operatorius, numatytas Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatyme.
+Papildyta punktu:
+[Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
+
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
 svarbių objektų apsaugos įstatymo
@@ -807,7 +816,11 @@ l) valstybės kontroliuojamas naftos terminalas, esantis Subačiaus gyvenvietėj
 
 m) Būtingės naftos terminalas ir jo priklausiniai;
 
-n) aerodromai pagal Vyriausybės nutarimu patvirtintą sąrašą.
+n) aerodromai pagal Vyriausybės nutarimu patvirtintą sąrašą;
+
+o) elektros energijos kaupimo įrenginiai, įrengti įgyvendinant Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymą.
+Papildyta papunkčiu:
+[Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -932,3 +945,8 @@ Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaug
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3284](../../pakeitimai/2020/XIII-3284.md), 2020-09-17, paskelbta TAR 2020-09-18, i. k. 2020-19502
 Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 15 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
+Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 5 straipsnio, 2 ir 4 priedų pakeitimo įstatymas
