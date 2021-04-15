@@ -254,9 +254,13 @@ TAR pastaba. Viešosios įstaigos, įsteigtos iki 2017 m. spalio 31 d., kurių d
 
 2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
 
-3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis.
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-852](../../pakeitimai/2018/XIII-852.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20335
+
+4) teikiama žurnalistams Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
+Papildyta straipsnio punktu:
+[Nr. XIV-246](../../pakeitimai/2021/XIV-246.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08854
 
 8. Atlyginimo už Juridinių asmenų dalyvių informacinėje sistemoje sukauptų duomenų pagrindu parengtos informacijos teikimą dydis neturi viršyti Juridinių asmenų dalyvių informacinės sistemos administravimo išlaidų kartu su pagrįsta investicijų grąža.
 
@@ -792,3 +796,8 @@ Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 8-1 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-78](../../pakeitimai/2020/XIV-78.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28124
 Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 2 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-246](../../pakeitimai/2021/XIV-246.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08854
+Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 8-1 straipsnio pakeitimo įstatymas
