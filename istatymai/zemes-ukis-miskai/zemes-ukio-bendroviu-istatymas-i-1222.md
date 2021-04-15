@@ -204,13 +204,18 @@ TAR pastaba. Bendrovės, įsteigtos iki įstatymo Nr. XIII-743 įsigaliojimo (20
 
 3. Už bendrovės narių ir pajininkų duomenų pateikimą Juridinių asmenų dalyvių informacinės sistemos tvarkytojui atsako bendrovės valdybos pirmininkas ar administracijos vadovas (pirmininkas).
 
-4. Juridinių asmenų dalyvių informacinėje sistemoje sukauptų duomenų pagrindu parengta informacija turintiems teisę ją gauti fiziniams ir juridiniams asmenims teikiama už atlyginimą, išskyrus atvejus, jeigu ji:
+4. Pagal Juridinių asmenų dalyvių informacinėje sistemoje sukauptus duomenis parengta informacija turintiems teisę ją gauti fiziniams ir juridiniams asmenims teikiama už atlyginimą, išskyrus atvejus, jeigu ji:
 
 1) teikiama bendrovės nariams ir pajininkams, kai Juridinių asmenų dalyvių informacinėje sistemoje tvarkomi duomenys apie juos, kartą per kalendorinius metus;
 
 2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
 
-3) teikiama mokesčių administravimo, teisėtvarkos institucijoms ir teismams, kitoms valstybės institucijoms ir įstaigoms  teisės aktuose nustatytoms funkcijoms atlikti.
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis;
+
+4) teikiama žurnalistams Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-247](../../pakeitimai/2021/XIV-247.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08857
 
 Papildyta straipsniu:
 [Nr. XIII-743](../../pakeitimai/2017/XIII-743.md), 2017-11-16, paskelbta TAR 2017-11-23, i. k. 2017-18511
@@ -628,7 +633,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
-PIRMININKAS                                                                                                    V. LANDSBERGIS
+PIRMININKAS                                                                                                     V. LANDSBERGIS
 
 Vilnius, 1991 m. balandžio 16 d.
 Nr. I-1222
@@ -739,3 +744,8 @@ Lietuvos Respublikos žemės ūkio bendrovių įstatymo Nr. I-1222 30 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-743](../../pakeitimai/2017/XIII-743.md), 2017-11-16, paskelbta TAR 2017-11-23, i. k. 2017-18511
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo Nr. I-1222 papildymo 11-1 straipsniu įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-247](../../pakeitimai/2021/XIV-247.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08857
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo Nr. I-1222 11-1 straipsnio pakeitimo įstatymas
