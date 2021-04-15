@@ -237,13 +237,18 @@ Straipsnio dalies pakeitimai:
 
 3. Už kooperatinės bendrovės narių duomenų pateikimą Juridinių asmenų dalyvių informacinės sistemos tvarkytojui atsako kooperatinės bendrovės administracijos vadovas.
 
-4. Juridinių asmenų dalyvių informacinėje sistemoje sukauptų duomenų pagrindu parengta informacija turintiems teisę ją gauti fiziniams ir juridiniams asmenims teikiama už atlyginimą, išskyrus atvejus, jeigu ji:
+4. Pagal Juridinių asmenų dalyvių informacinėje sistemoje sukauptus duomenis parengta informacija turintiems teisę ją gauti fiziniams ir juridiniams asmenims teikiama už atlyginimą, išskyrus atvejus, jeigu ji:
 
 1) teikiama kooperatinės bendrovės nariams, kai Juridinių asmenų dalyvių informacinėje sistemoje tvarkomi duomenys apie juos, kartą per kalendorinius metus;
 
 2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
 
-3) teikiama mokesčių administravimo, teisėtvarkos institucijoms ir teismams, kitoms valstybės institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti.
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis;
+
+4) teikiama žurnalistams Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-243](../../pakeitimai/2021/XIV-243.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08849
 
 5. Pagal šį įstatymą įregistruotos kredito unijos, kurios yra įsteigtos ir savo veikloje vadovaujasi Lietuvos Respublikos civiliniu kodeksu, Lietuvos Respublikos kredito unijų įstatymu, Lietuvos Respublikos finansų įstaigų įstatymu, šiuo įstatymu, Juridinių asmenų dalyvių informacinės sistemos tvarkytojui duomenų apie savo narius neteikia.
 TAR pastaba. Kooperatinės bendrovės, įsteigtos iki įstatymo Nr. XIII-744 įsigaliojimo (2018-05-01), 61 straipsnio 1 dalies 1–4 punktuose nurodytus duomenis Juridinių asmenų dalyvių informacinės sistemos tvarkytojui turi pateikti iki 2018 m. gruodžio 31 d.
@@ -778,7 +783,7 @@ KOOPERATINIŲ BENDROVIŲ SĄJUNGOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                       ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 
@@ -861,3 +866,8 @@ Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo Nr. I-164
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3201](../../pakeitimai/2020/XIII-3201.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15394
 Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo Nr. I-164 3-1, 5, 10, 11, 14, 15, 16 straipsnių pakeitimo ir Įstatymo papildymo 16-1, 16-2 straipsniais įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-243](../../pakeitimai/2021/XIV-243.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08849
+Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymo Nr. I-164 6-1 straipsnio pakeitimo įstatymas
