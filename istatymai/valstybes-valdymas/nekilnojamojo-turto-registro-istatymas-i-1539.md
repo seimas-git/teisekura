@@ -473,7 +473,11 @@ Atlyginimo už daiktinių teisių į nekilnojamąjį daiktą, šių teisių suva
 
 4) savivaldybėms – savivaldybių funkcijoms atlikti;
 
-5) valstybės institucijoms ir kitiems asmenims – valstybės pavestoms funkcijoms atlikti ar įstatymuose nustatytoms teisinėms paslaugoms teikti.
+5) valstybės institucijoms ir kitiems asmenims – valstybės pavestoms funkcijoms atlikti ar įstatymuose nustatytoms teisinėms paslaugoms teikti;
+
+6) žurnalistams – Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
+Papildyta straipsnio punktu:
+[Nr. XIV-248](../../pakeitimai/2021/XIV-248.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08859
 
 3. Duomenys apie visą asmens nekilnojamąjį turtą, daiktines teises į jį ir šių teisių turėtojus, daiktinių teisių suvaržymus, juridinius faktus ir kitas žymas, įregistruotus šiame registre, ir su šiais suvaržymais, juridiniais faktais ir žymomis susijusių asmenų duomenys teikiami tik:
 
@@ -602,3 +606,8 @@ Lietuvos Respublikos nekilnojamojo turto registro įstatymo Nr. I-1539 1, 2, 3, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2726](../../pakeitimai/2019/XIII-2726.md), 2019-12-19, paskelbta TAR 2020-01-03, i. k. 2020-00086
 Lietuvos Respublikos nekilnojamojo turto registro įstatymo Nr. I-1539 5, 11, 15, 17 ir 38 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-248](../../pakeitimai/2021/XIV-248.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08859
+Lietuvos Respublikos nekilnojamojo turto registro įstatymo Nr. I-1539 42 straipsnio pakeitimo įstatymas
