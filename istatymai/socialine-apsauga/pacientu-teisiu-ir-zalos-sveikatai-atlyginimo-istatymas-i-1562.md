@@ -261,13 +261,23 @@ informuoto PACIENTO Sutikimas
 
 2. Būtina šio straipsnio 1 dalyje nurodyta informacija laikoma informacija apie toje sveikatos priežiūros įstaigoje teikiamų mokamų, iš dalies mokamų paslaugų kainas, nemokamas paslaugas ir galimybes jomis pasinaudoti, siuntimo į kitas sveikatos priežiūros įstaigas tvarką, apie įstaigos vidaus tvarkos taisykles, sveikatos priežiūros paslaugas teikiančių specialistų profesinę kvalifikaciją, galimybę rinktis sveikatos priežiūros specialistą, taip pat paciento pareigą bendradarbiauti su sveikatos priežiūros paslaugas paskyrusiu (ar teikiančiu) sveikatos priežiūros specialistu, vykdyti jo paskyrimus ir nurodymus, pranešti apie bet kokius nukrypimus nuo paskyrimų. Tokios informacijos teikimo tvarką nustato sveikatos priežiūros įstaiga.
 
+161 straipsnis. Sutikimo skiepytis nuo užkrečiamosios pandemiją sukėlusios ligos, dėl kurios yra paskelbta valstybės lygio ekstremalioji situacija ir (ar) karantinas, išreiškimas
+
+1. Laikoma, kad savanoriškai į sveikatos priežiūros įstaigą ar kitą sveikatos apsaugos ministro nustatytus reikalavimus atitinkančią skiepijimo vietą skiepytis nuo užkrečiamosios pandemiją sukėlusios ligos, dėl kurios yra paskelbta valstybės lygio ekstremalioji situacija ir (ar) karantinas, atvykęs pacientas yra informuotas ir sutinka, kad jis būtų paskiepytas, jeigu sveikatos priežiūros įstaiga arba asmenys, atsakingi už kitos sveikatos apsaugos ministro nustatytus reikalavimus atitinkančios skiepijimo vietos įrengimą, yra užtikrinę, kad visa būtina informacija pacientui būtų suteikta (prieinama) jo buvimo ar lankymosi šioje įstaigoje arba kitoje sveikatos apsaugos ministro nustatytus reikalavimus atitinkančioje skiepijimo vietoje metu, o šios įstaigos darbuotojai arba asmenys, dirbantys kitoje sveikatos apsaugos ministro nustatytus reikalavimus atitinkančioje skiepijimo vietoje, atsakytų į visus paciento klausimus, susijusius su šia informacija.
+
+2. Būtina šio straipsnio 1 dalyje nurodyta informacija laikoma informacija apie skiepijimo nuo užkrečiamosios pandemiją sukėlusios ligos, dėl kurios yra paskelbta valstybės lygio ekstremalioji situacija ir (ar) karantinas, esmę, pobūdį, tikslus, žinomas ir galimas komplikacijas (nepageidaujamus padarinius), kitas aplinkybes, kurios gali turėti įtakos paciento apsisprendimui sutikti arba atsisakyti skiepijimo, taip pat galimi padariniai atsisakius. Tokios informacijos teikimo tvarką nustato sveikatos apsaugos ministras.
+
+Papildyta straipsniu:
+[Nr. XIV-257](../../pakeitimai/2021/XIV-257.md), 2021-04-20, paskelbta TAR 2021-04-26, i. k. 2021-08634
+
 17 straipsnis. Paciento sutikimo rašytinė forma
 
 1. Jeigu yra galimybė konkrečioje sveikatos priežiūros įstaigoje rinktis taikomus diagnostikos ir gydymo metodus, pacientas turi būti apie tai informuojamas ir jo pasirinkimas patvirtinamas paciento parašu.
 
-2. Prieš atliekant pacientui chirurginę operaciją, invazinę ir (ar) intervencinę procedūrą, turi būti gautas informacija pagrįstas paciento sutikimas, kad jam būtų atliekama konkreti chirurginė operacija, invazinė ir (ar) intervencinė procedūra. Toks sutikimas, išskyrus atvejus, kai invazinės ir (ar) intervencinės procedūros metu nepažeidžiamas audinių ir (ar) organų vientisumas ir ta procedūra gali kelti tik nedidelį nepageidaujamą laikiną poveikį paciento sveikatai,  turi būti išreikštas raštu, pasirašant sveikatos apsaugos ministro patvirtintus reikalavimus atitinkančią formą.
+2. Prieš atliekant pacientui chirurginę operaciją, invazinę ir (ar) intervencinę procedūrą, turi būti gautas informacija pagrįstas paciento sutikimas, kad jam būtų atliekama konkreti chirurginė operacija, invazinė ir (ar) intervencinė procedūra. Toks sutikimas, išskyrus atvejus, kai invazinės ir (ar) intervencinės procedūros metu nepažeidžiamas audinių ir (ar) organų vientisumas ir ta procedūra gali kelti tik nedidelį nepageidaujamą laikiną poveikį paciento sveikatai arba kai skiepijimas nuo užkrečiamosios pandemiją sukėlusios ligos, dėl kurios yra paskelbta valstybės lygio ekstremalioji situacija ir (ar) karantinas, atliekamas šio įstatymo 161 straipsnyje nustatyta tvarka, turi būti išreikštas raštu, pasirašant sveikatos apsaugos ministro patvirtintus reikalavimus atitinkančią formą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2591](../../pakeitimai/2019/XIII-2377--2020-01-01.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20024
+[Nr. XIV-257](../../pakeitimai/2021/XIV-257.md), 2021-04-20, paskelbta TAR 2021-04-26, i. k. 2021-08634
 
 3. Gaunant informacija pagrįstą sutikimą dėl chirurginės operacijos, invazinės ir (ar) intervencinės procedūros, informacija laikoma tinkama, kai pacientui buvo išaiškinta chirurginės operacijos ar invazinės ir (ar) intervencinės procedūros esmė, jų alternatyvos, pobūdis, tikslai, žinomos ir galimos komplikacijos (nepageidaujami padariniai), kitos aplinkybės, kurios gali turėti įtakos paciento apsisprendimui sutikti arba atsisakyti numatomos chirurginės operacijos ar invazinės ir (ar) intervencinės procedūros, taip pat galimi padariniai atsisakius numatomos chirurginės operacijos ar invazinės ir (ar) intervencinės procedūros.
 
@@ -572,3 +582,8 @@ Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2951](../../pakeitimai/2020/XIII-2761.md), 2020-05-21, paskelbta TAR 2020-05-25, i. k. 2020-11075
 Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 2 ir 24 straipsnių pakeitimo įstatymo Nr. XIII-2761 3 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-257](../../pakeitimai/2021/XIV-257.md), 2021-04-20, paskelbta TAR 2021-04-26, i. k. 2021-08634
+Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo Nr. I-1562 papildymo 16-1 straipsniu ir 17 straipsnio pakeitimo įstatymas
