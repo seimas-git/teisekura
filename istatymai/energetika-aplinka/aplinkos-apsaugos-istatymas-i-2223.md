@@ -44,7 +44,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2803](../../pakeitimai/2020/XIII-2799.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02854
 
-15) genetiškai modifikuotas organizmas – organizmas (išskyrus žmogų), kurio genetinė medžiaga yra taip pakeista ir įgijusi tokių savybių, kurios negalėtų atsirasti organizmui dauginantis natūraliu būdu;
+15) genetiškai modifikuotas organizmas – suprantama taip, kaip apibrėžta Lietuvos Respublikos genetiškai modifikuotų organizmų įstatyme;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3263](../../pakeitimai/2020/XIII-3263.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15887
 
 16) pasekmės ar poveikis aplinkai – tokios pasekmės ar poveikis (fizinis, cheminis ir kt.) aplinkai, dėl kurių įvyksta ar gali įvykti reikšmingi ekosistemos ar jos elementų natūralių funkcijų pokyčiai;
 
@@ -2958,3 +2960,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1, 5 ir 6 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3363](../../pakeitimai/2020/XIII-3097.md), 2020-11-05, paskelbta TAR 2020-11-20, i. k. 2020-24519
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1, 6, 25, 26 ir 57 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3263](../../pakeitimai/2020/XIII-3263.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15887
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1 straipsnio pakeitimo įstatymas
