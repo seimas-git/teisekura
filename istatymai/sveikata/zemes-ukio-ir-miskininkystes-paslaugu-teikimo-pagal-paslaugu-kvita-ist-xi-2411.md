@@ -13,7 +13,12 @@ Vilnius
 
 2 straipsnis. Žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą administravimas
 
-Valstybinio socialinio draudimo fondo administravimo įstaigos yra pagal paslaugų kvitą teikiamas atlygintinas žemės ūkio ir miškininkystės paslaugas administruojančios institucijos, kurios organizuoja paslaugų kvito blankų gamybą ir pardavimą bei atlieka funkcijas, susijusias su sveikatos draudimo įmokų surinkimu.
+1. Paslaugų kvito blankų gamybą ir pardavimą organizuoja valstybės įmonė Žemės ūkio informacijos ir kaimo verslo centras.
+
+2. Valstybinio socialinio draudimo fondo administravimo įstaigos atlieka funkcijas, susijusias su duomenų apie asmenų suteiktas žemės ūkio ir miškininkystės paslaugas pagal paslaugų kvitus administravimu ir sveikatos draudimo įmokų surinkimu.
+
+Straipsnio pakeitimai:
+[Nr. XIV-298](../../pakeitimai/2021/XIV-298.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11770
 
 3 straipsnis. Teisė gauti ir teikti žemės ūkio ir miškininkystės paslaugas pagal paslaugų kvitą
 
@@ -73,7 +78,7 @@ Straipsnio naikinimas:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
 Pakeitimai:
 
@@ -81,3 +86,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-407](../../pakeitimai/2017/XIII-407.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09792
 Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 8 straipsnio pripažinimo netekusiu galios įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-298](../../pakeitimai/2021/XIV-298.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11770
+Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 2 straipsnio pakeitimo įstatymas
