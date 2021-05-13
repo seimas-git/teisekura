@@ -848,9 +848,14 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
 
-13) atlikti kitas šiame ir kituose įstatymuose bei jų lydimuosiuose teisės aktuose numatytas pareigas.
+13) Lietuvos Respublikos Vyriausybės arba jos įgaliotos institucijos nustatytais atvejais, būdais ir tvarka fiksuoti atsiskaitymų už parduodamas prekes (kai prekės superkamos, – superkamas prekes) ir teikiamas paslaugas duomenis;
+Papildyta straipsnio punktu:
+[Nr. XIV-293](../../pakeitimai/2021/XIV-293.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11761
+
+14) atlikti kitas šiame ir kituose įstatymuose bei jų lydimuosiuose teisės aktuose numatytas pareigas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2038](../../pakeitimai/2015/XII-2038.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18853
+[Nr. XIV-293](../../pakeitimai/2021/XIV-293.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11761
 
 Straipsnio pakeitimai:
 [Nr. XI-1875](../../pakeitimai/2011/XI-1875.md), 2011-12-22, Žin., 2011, Nr. 163-7766 (2011-12-31)
@@ -3144,3 +3149,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 14 ir 87 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3159](../../pakeitimai/2020/XIII-3010.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15137
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 16 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-293](../../pakeitimai/2021/XIV-293.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11761
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40 straipsnio pakeitimo ir Įstatymo papildymo 42-4 straipsniu įstatymas
