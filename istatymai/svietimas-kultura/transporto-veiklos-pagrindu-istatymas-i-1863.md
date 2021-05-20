@@ -320,9 +320,10 @@ Straipsnio dalies pakeitimai:
 1. Vežėjas, kuris verčiasi keleivių vežimu oro keliais, ne vėliau kaip prieš 48 valandas iki tvarkaraštyje numatyto skrydžio laiko ir iš karto po to, kai uždaromi keleivių įlaipinimo vartai, bet ne vėliau negu pradedamas skrydis, privalo šio straipsnio 2 dalyje nurodytam įgaliotam padaliniui neatlygintinai elektroninių ryšių priemonėmis pateikti šio Įstatymo 1 priede nurodytus bilietų užsakymo ir išvykimo kontrolės, keleivių skrydžio duomenis apie atvykstančius į Lietuvos Respublikos teritoriją ar išvykstančius iš jos oro keliais keleivius.
 TAR pastaba. Bylos dėl Lietuvos Respublikos transporto veiklos pagrindų 191 straipsnio 1 dalies reikalavimų pažeidimo, pradėtos iki 2017-01-01, baigiamos nagrinėti pagal tvarką, galiojusią iki įstatymo Nr. XII-2483 įsigaliojimo (2017-01-01), išskyrus įstatymo Nr. XII-2483 16  straipsnio 4 dalyje nurodytą išimtį.
 
-2. Įgaliotas padalinys yra Lietuvos policijos generalinio komisaro įsakymu įgaliota policijos įstaiga ar jos struktūrinis padalinys. Įgaliotam padaliniui priklauso Valstybės sienos apsaugos tarnybos, Muitinės departamento prie Lietuvos Respublikos finansų ministerijos ir Lietuvos Respublikos valstybės saugumo departamento deleguoti pareigūnai, įgalioti atlikti funkcijas, susijusias su šio Įstatymo 1 priede nurodytų duomenų tvarkymu.
+2. Įgaliotas padalinys yra Lietuvos policijos generalinio komisaro įsakymu įgaliota policijos įstaiga ar jos struktūrinis padalinys. Įgaliotam padaliniui priklauso Valstybės sienos apsaugos tarnybos, Muitinės departamento prie Lietuvos Respublikos finansų ministerijos, Lietuvos Respublikos valstybės saugumo departamento ir Antrojo operatyvinių tarnybų departamento prie Krašto apsaugos ministerijos deleguoti pareigūnai, įgalioti atlikti funkcijas, susijusias su šio Įstatymo 1 priede nurodytų duomenų tvarkymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2662](../../pakeitimai/2019/XIII-2662.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20997
+[Nr. XIV-330](../../pakeitimai/2021/XIV-330.md), 2021-05-20, paskelbta TAR 2021-06-01, i. k. 2021-12501
 
 3. Šio Įstatymo 1 priede nurodyti duomenys tvarkomi teroristinių nusikaltimų ir su teroristine veikla susijusių nusikaltimų, taip pat sunkių ir labai sunkių nusikaltimų, kaip jie apibrėžti Lietuvos Respublikos baudžiamajame kodekse, prevencijos, nustatymo, tyrimo ir patraukimo už juos baudžiamojon atsakomybėn tikslais.
 
@@ -674,4 +675,9 @@ Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 3, 5, 11 
 5.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2662](../../pakeitimai/2019/XIII-2662.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20997
+Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 19-1 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-330](../../pakeitimai/2021/XIV-330.md), 2021-05-20, paskelbta TAR 2021-06-01, i. k. 2021-12501
 Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 19-1 straipsnio pakeitimo įstatymas
