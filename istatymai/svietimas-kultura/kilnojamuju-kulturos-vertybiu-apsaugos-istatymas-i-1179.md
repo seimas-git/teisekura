@@ -157,7 +157,9 @@ Straipsnio punkto pakeitimai:
 
 14) organizuoja Lietuvos Respublikoje dingusių ar pavogtų kilnojamųjų kultūros vertybių ir antikvarinių daiktų įkainojimą, antikvarinių daiktų kultūrinės vertės nustatymą, pavogtų ar neteisėtai iš Lietuvos Respublikos bei užsienio valstybių išvežtų kilnojamųjų kultūros vertybių įkainojimą;
 
-15) organizuoja paveldimų antikvarinių meno kūrinių, meno kūrinių, kilnojamųjų kultūros vertybių įkainojimą, kartu su Lietuvos prabavimo rūmais organizuoja paveldėtų antikvarinių tauriųjų metalų gaminių ir antikvarinių brangakmenių gaminių įkainojimą, išduoda asmenims Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos nustatytos formos pažymą apie paveldėto turto vertę;
+15) organizuoja paveldimų antikvarinių meno kūrinių, meno kūrinių, kilnojamųjų kultūros vertybių įkainojimą, kartu su viešąja įstaiga Lietuvos prabavimo rūmais organizuoja paveldėtų antikvarinių tauriųjų metalų gaminių ir antikvarinių brangakmenių gaminių įkainojimą, išduoda asmenims Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos nustatytos formos pažymą apie paveldėto turto vertę;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-335](../../pakeitimai/2021/XIV-335.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12777
 
 16) organizuoja ir finansuoja Lietuvai reikšmingų kultūros objektų, esančių užsienyje, paiešką ir grąžinimą, istorinės apžvalgos rengimą, kaupia ir sistemina informaciją apie juos, organizuoja ir finansuoja leidinių apie Lietuvai reikšmingus kultūros objektus užsienyje leidimą;
 
@@ -600,4 +602,9 @@ Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-
 5.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2142](../../pakeitimai/2019/XIII-2142.md), 2019-05-30, paskelbta TAR 2019-06-04, i. k. 2019-09047
+Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-1179 4 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-335](../../pakeitimai/2021/XIV-335.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12777
 Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-1179 4 straipsnio pakeitimo įstatymas
