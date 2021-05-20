@@ -220,7 +220,10 @@ UŽ PINIGŲ PLOVIMO IR (ar) TERORISTŲ FINANSAVIMO PREVENCIJĄ ATSAKINGOS INSTIT
 
 3 straipsnis. Už pinigų plovimo ir (ar) teroristų finansavimo prevenciją atsakingos institucijos
 
-Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė), Finansinių nusikaltimų tyrimo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Finansinių nusikaltimų tyrimo tarnyba), Lietuvos Respublikos valstybės saugumo departamentas (toliau – Valstybės saugumo departamentas), Lietuvos bankas, Muitinės departamentas prie Lietuvos Respublikos finansų ministerijos, Kultūros paveldo departamentas prie Lietuvos Respublikos kultūros ministerijos (toliau – Kultūros paveldo departamentas), Lošimų priežiūros tarnyba prie Lietuvos Respublikos finansų ministerijos (toliau – Lošimų priežiūros tarnyba), Lietuvos notarų rūmai, Lietuvos auditorių rūmai, Lietuvos antstolių rūmai, Lietuvos prabavimo rūmai ir Lietuvos advokatūra yra institucijos, pagal kompetenciją atsakingos už šiame įstatyme nustatytą pinigų plovimo ir (ar) teroristų finansavimo prevenciją.
+Lietuvos Respublikos Vyriausybė, Finansinių nusikaltimų tyrimo tarnyba prie Vidaus reikalų ministerijos (toliau – Finansinių nusikaltimų tyrimo tarnyba), Lietuvos Respublikos valstybės saugumo departamentas, Lietuvos bankas, Muitinės departamentas prie Lietuvos Respublikos finansų ministerijos, Kultūros paveldo departamentas prie Kultūros ministerijos (toliau – Kultūros paveldo departamentas), Lošimų priežiūros tarnyba prie Lietuvos Respublikos finansų ministerijos (toliau – Lošimų priežiūros tarnyba), Lietuvos notarų rūmai, Lietuvos auditorių rūmai, Lietuvos antstolių rūmai, viešoji įstaiga Lietuvos prabavimo rūmai (toliau – Lietuvos prabavimo rūmai) ir Lietuvos advokatūra yra institucijos, pagal kompetenciją atsakingos už šiame įstatyme nustatytą pinigų plovimo ir (ar) teroristų finansavimo prevenciją.
+
+Straipsnio pakeitimai:
+[Nr. XIV-334](../../pakeitimai/2021/XIV-249.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12773
 
 4 straipsnis. Už pinigų plovimo ir (ar) teroristų finansavimo prevenciją atsakingų institucijų pareigos
 
@@ -1252,7 +1255,11 @@ Papildyta straipsniu:
 
 2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
 
-3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis.
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis;
+
+4) teikiama žurnalistams Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
+Papildyta straipsnio punktu:
+[Nr. XIV-249](../../pakeitimai/2021/XIV-249.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08862
 
 4. Atlyginimo už informacijos teikimą dydis neturi viršyti Juridinių asmenų dalyvių informacinės sistemos (JADIS) administravimo išlaidų kartu su pagrįsta investicijų grąža.
 
@@ -1981,3 +1988,13 @@ Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-291](../../pakeitimai/2021/XIV-291.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11759
 Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 2, 7, 11, 14, 15, 16, 22, 25-2, 51 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 5-1 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-249](../../pakeitimai/2021/XIV-249.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08862
+Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 25-2 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-334](../../pakeitimai/2021/XIV-249.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12773
+Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 3 straipsnio pakeitimo įstatymas
