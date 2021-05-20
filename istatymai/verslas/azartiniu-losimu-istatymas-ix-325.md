@@ -495,14 +495,9 @@ Straipsnio dalies pakeitimai:
 
 18. Šio straipsnio 4, 11 ir 14 dalių apribojimai taikomi ir bendrovėms, pateikusioms prašymą išduoti licenciją organizuoti azartinius lošimus.
 
-19. Lietuvos Respublikoje draudžiama skatinti dalyvauti lošimuose šiais būdais:
-
-1) suteikti teisę lošėjui iš karto ar per tam tikrą terminą po dalyvavimo lošimuose gauti dovanų iš lošimų organizatoriaus;
-
-2) ne lošimų organizavimo vietose ar lošimų organizatoriaus interneto svetainėje organizuoti žaidimus ar konkursus, bandomuosius lošimus, loterijas ir kitus renginius, kurie skatintų dalyvauti lošimuose, įskaitant nuotolinius lošimus.
-
-Papildyta straipsnio dalimi:
-[Nr. XII-1734](../../pakeitimai/2015/XII-1734.md), 2015-05-21, paskelbta TAR 2015-06-08, i. k. 2015-08980
+19. Lietuvos Respublikoje draudžiama skatinti dalyvauti lošimuose – bet kuria forma ir bet kokiomis priemonėmis skleisti informaciją ar atlikti įtikinėjimo veiksmus, įskaitant paties lošimo organizatoriaus organizuojamus specialius renginius, bandomuosius lošimus, akcijas, nuolaidas, dovanas ir panašaus pobūdžio skatinamąsias priemones, skatinančius dalyvauti lošimuose ar nuotoliniuose lošimuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-337](../../pakeitimai/2021/XIV-337.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12786
 
 20. Kiekvienas asmuo turi teisę Priežiūros tarnybai arba lošimų organizatoriui pateikti prašymą neleisti jam lošti ir dalyvauti nuotoliniuose lošimuose (toliau – prašymas neleisti lošti). Prašyme neleisti lošti gali būti nurodomas asmens pasirinktas laikotarpis, per kurį jam neleidžiama lošti, kuris negali būti trumpesnis kaip 6 mėnesiai. Asmuo gali atsiimti pateiktą prašymą neleisti lošti arba sutrumpinti prašyme neleisti lošti nurodytą terminą, tačiau ne anksčiau kaip po 6 mėnesių nuo prašymo neleisti lošti pateikimo. Prašymų neleisti lošti pateikimo Priežiūros tarnybai arba lošimų organizatoriui tvarką nustato Priežiūros tarnyba.
 Papildyta straipsnio dalimi:
@@ -1617,4 +1612,9 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 4, 6, 10, 10-2, 11
 13.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2871](../../pakeitimai/2020/XIII-2743.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09590
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-337](../../pakeitimai/2021/XIV-337.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12786
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 10 straipsnio pakeitimo įstatymas
