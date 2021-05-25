@@ -922,7 +922,7 @@ Straipsnio punkto pakeitimai:
 
 2) iki 2022 m. gruodžio 31 d. tiekiamoms vakcinoms nuo COVID-19 ligos (koronaviruso infekcijos);
 
-3) iki 2022 m. gruodžio 31 d. tiekiamoms in vitro diagnostikos medicinos priemonėms (prietaisams), skirtoms (skirtiems) COVID-19 ligos (koronaviruso infekcijos) diagnostikai.
+3) iki 2022 m. gruodžio 31 d. tiekiamoms in vitro diagnostikos medicinos priemonėms, skirtoms COVID-19 ligos (koronaviruso infekcijos) diagnostikai.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-113](../../pakeitimai/2020/XIII-2487.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28971
