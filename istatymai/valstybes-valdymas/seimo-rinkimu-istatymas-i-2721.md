@@ -1910,9 +1910,10 @@ Straipsnio pakeitimai:
 1. Savivaldybės tarybos nario, savivaldybės tarybos nario –  mero ar Europos Parlamento nario pareigas einantis asmuo, išrinktas Seimo nariu arba juo tapęs užimdamas laisvą Seimo nario vietą, netenka savivaldybės tarybos nario, savivaldybės tarybos nario –  mero ar Europos Parlamento nario mandato.
 
 2. Vyriausioji rinkimų komisija per 15 dienų nuo šio straipsnio 1 dalyje nustatyto pagrindo atsiradimo savivaldybės tarybos nario, savivaldybės tarybos nario –  mero ar Europos Parlamento nario įgaliojimus pripažįsta nutrūkusiais prieš terminą.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos Seimo rinkimų įstatymo 931 straipsnis (2015 m. lapkričio 19 d. redakcija, TAR, 2015-11-27, Nr. 18860) prieštarauja Lietuvos Respublikos Konstitucijos 34 straipsnio 2 daliai, 59 straipsnio 2, 3 dalims, 60 straipsnio 1 daliai, konstituciniam teisinės valstybės principui.
 
-Papildyta straipsniu:
-[Nr. XII-2052](../../pakeitimai/2015/XII-2052.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18860
+Straipsnio pakeitimai:
+[Nr. KT84-N8/2021](../../pakeitimai/2021/KT84-N8_2021--seimo-rinkimu-istatymas-i-2721.md), 2021-05-28, paskelbta TAR 2021-05-28, i. k. 2021-12007
 
 94 straipsnis. Seimo nario pažymėjimas
 
@@ -2294,3 +2295,8 @@ Lietuvos Respublikos Seimo rinkimų įstatymo Nr. I-2721 98 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3214](../../pakeitimai/2020/XIII-3214.md), 2020-06-30, paskelbta TAR 2020-06-30, i. k. 2020-14376
 Lietuvos Respublikos Seimo rinkimų įstatymo Nr. I-2721 62, 67-1 ir 70 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT84-N8/2021](../../pakeitimai/2021/KT84-N8_2021--seimo-rinkimu-istatymas-i-2721.md), 2021-05-28, paskelbta TAR 2021-05-28, i. k. 2021-12007
+Dėl Lietuvos Respublikos Seimo rinkimų įstatymo, Lietuvos Respublikos rinkimų į Europos Parlamentą įstatymo, Lietuvos Respublikos savivaldybių tarybų rinkimų įstatymo nuostatų atitikties Lietuvos Respublikos Konstitucijai ir bylos dalies nutraukimo
