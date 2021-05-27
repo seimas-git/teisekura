@@ -183,11 +183,11 @@ Straipsnio punkto pakeitimai:
 
 13 straipsnis. Nedarbo draudimo išmokos mokėjimas kartu su kitomis socialinės apsaugos išmokomis
 
-1. Asmenims, gaunantiems jiems patiems priklausančias socialinio draudimo pensijas, šalpos išmokas, valstybines pensijas, rentas buvusiems sportininkams, kompensacines išmokas profesionaliojo scenos meno įstaigų kūrybiniams darbuotojams, taip pat netekto darbingumo periodines kompensacijas ar ligos išmokas dėl nelaimingų atsitikimų darbe ir profesinių ligų, taip pat ligos, motinystės, tėvystės ar vaiko priežiūros socialinio draudimo išmokas, profesinės reabilitacijos išmokas, iš nedarbo draudimo lėšų mokama tik nedarbo draudimo išmokos dalis, viršijanti gaunamą pensijų, kompensacijų, rentų ar išmokų sumą.
-TAR pastaba. 1 dalies nuostatos taikomos skiriant nedarbo socialinio draudimo išmokas asmenims, kurie įsiregistravo Užimtumo tarnyboje prie Socialinės apsaugos ir darbo ministerijos ir kuriems suteiktas bedarbio statusas po 2020 m. sausio 1 d., bei skiriant dalinio darbo išmokas asmenims, kuriems Lietuvos Respublikos darbo kodekso nustatyta tvarka darbdavio sprendimas nustatyti dalinį darbą įsigalioja po 2020 m. sausio 1 d.
+1. Asmenims, gaunantiems valstybines pensijas, rentas buvusiems sportininkams, kompensacines išmokas profesionaliojo scenos meno įstaigų kūrybiniams darbuotojams, taip pat ligos išmokas dėl nelaimingų atsitikimų darbe ir profesinių ligų, ligos, motinystės, tėvystės ar vaiko priežiūros socialinio draudimo išmokas, profesinės reabilitacijos išmokas, iš nedarbo draudimo lėšų mokama tik nedarbo draudimo išmokos dalis, viršijanti gaunamą pensijų, kompensacijų, rentų ar išmokų sumą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
 [Nr. XIII-2652](../../pakeitimai/2019/XIII-2652.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20993
+[Nr. XIV-360](../../pakeitimai/2021/XIV-360.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13163
 
 2. Asmeniui permokėta, atsižvelgiant į šio straipsnio 1 dalies nuostatas, nedarbo draudimo išmokos dalis Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybinio socialinio draudimo fondo valdyba) teritorinio skyriaus direktoriaus sprendimu gali būti išieškota (išskaityta) iš bet kurios kitos Valstybinio socialinio draudimo fondo valdybos teritoriniame skyriuje jam paskirtos (mokamos) išmokos.
 
@@ -269,7 +269,7 @@ Nedarbo draudimo įmokų mokėjimo tvarką nustato Valstybinio socialinio draudi
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                           ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                            ROLANDAS PAKSAS
 
 Pakeitimai:
 
@@ -442,3 +442,8 @@ Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 6 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-376](../../pakeitimai/2021/XIV-376.md), 2021-06-08, paskelbta TAR 2021-06-15, i. k. 2021-13641
 Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 11 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-360](../../pakeitimai/2021/XIV-360.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13163
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 13 straipsnio pakeitimo įstatymas
