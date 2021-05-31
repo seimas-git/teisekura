@@ -180,9 +180,13 @@ Straipsnio pakeitimai:
 
 5 straipsnis. Pakuočių ženklinimas
 
-1. Kad pakuotes būtų galima identifikuoti ir klasifikuoti, jos turi būti ženklinamos nurodant pakuotėms pagaminti naudotų medžiagų prigimtį. Pakuočių ženklinimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
+1. Pakuotės, kad jas būtų galima identifikuoti ir klasifikuoti, gali būti ženklinamos, nurodant pakuotėms pagaminti naudotų medžiagų rūšis  ir tinkamiausią pakuočių atliekų tvarkymo būdą. Pakuočių ženklinimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-287](../../pakeitimai/2021/XIV-287.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09689
 
-2. Gamintojai ir importuotojai (arba jiems atstovaujančios organizacijos), patys organizuojantys pakuočių atliekų tvarkymą, gali savo gaminių pakuotes žymėti tam tikru ženklu.
+2. Gamintojai ir importuotojai (arba jiems atstovaujančios organizacijos), patys ar kolektyviai organizuojantys pakuočių, įskaitant pakuotes, kurioms taikomas užstatas pagal šio įstatymo 11 straipsnio 1 ar 2 dalį, atliekų tvarkymą, be šio straipsnio 1, 3 ir 4 dalyse nurodyto ženklinimo, papildomai gali savo gaminių pakuotes žymėti kitais jų pačių pasirinktais ženklais, nurodančiais dalyvavimą atitinkamoje organizacijoje ar pakuočių atliekų tvarkymo sistemoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-287](../../pakeitimai/2021/XIV-287.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09689
 
 3. Gamintojai ir importuotojai, tiekdami Lietuvos Respublikos vidaus rinkai gaminius, už kurių pakuotę nustatytas užstatas pagal šio įstatymo 11 straipsnio 1 ar 2 dalį, privalo pakuotę pažymėti pakuotės gamintoją ar importuotoją identifikuojančiu brūkšniniu kodu ir atitinkamos užstato sistemos taikymą nurodančiu ženklu. Ženklas turi būti visuotinis Lietuvos Respublikos teritorijoje. Atitinkamos užstato sistemos taikymo pakuotei ženklo formą atitinkamos užstato sistemos administratoriaus (administratorių) teikimu ir pakuotės ženklinimo tokiu ženklu tvarką nustato aplinkos ministras.
 
@@ -759,3 +763,8 @@ Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-681](../../pakeitimai/2017/XIII-681.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16709
 Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 8 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-287](../../pakeitimai/2021/XIV-287.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09689
+Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 5 straipsnio pakeitimo įstatymas
