@@ -343,7 +343,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2940](../../pakeitimai/2020/XIII-2940.md), 2020-05-19, paskelbta TAR 2020-05-22, i. k. 2020-10980
 
-2) šio Įstatymo 11 straipsnyje numatytą medicininę reabilitaciją ir sanatorinį gydymą.
+2) šio Įstatymo 11 straipsnyje numatytą medicininę reabilitaciją ir sanatorinį (antirecidyvinį) gydymą (toliau – sanatorinis gydymas).
+Straipsnio punkto pakeitimai:
+[Nr. XIV-285](../../pakeitimai/2021/XIV-285.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09686
 
 5. Iš Privalomojo sveikatos draudimo fondo biudžeto apmokamos šios asmens sveikatos ekspertizės paslaugos:
 
@@ -485,31 +487,20 @@ Straipsnio pakeitimai:
 Nr. X-194, 2005-05-12, Žin., 2005, Nr. 67-2402 (2005-05-28)
 Nr. X-317, 2005-07-05, Žin., 2005, Nr. 86-3209 (2005-07-16)
 
-11 straipsnis. Medicininės reabilitacijos ir sanatorinio gydymo išlaidų kompensavimas
-apdraustiesiems
+11 straipsnis. Medicininės reabilitacijos ir sanatorinio gydymo paslaugų apmokėjimas asmens sveikatos priežiūros įstaigoms
 
-1. Visa bazinė medicininės reabilitacijos, įskaitant sveikatą grąžinantį gydymą, kaina kompensuojama šiems apdraustiesiems:
+1. Medicininės reabilitacijos ir sanatorinio gydymo paslaugų bazines kainas ir šių paslaugų apmokėjimo asmens sveikatos priežiūros įstaigoms tvarką nustato sveikatos apsaugos ministras. Medicininės reabilitacijos ir sanatorinio gydymo paslaugų bazinės kainos nustatomos įvertinus Valstybinės ligonių kasos ir Privalomojo sveikatos draudimo tarybos nuomones.
 
-1) vaikams iki 18 metų;
+2. Apmokama 100 procentų medicininės reabilitacijos paslaugų bazinės kainos.
 
-2) asmenims, kuriems nustatytas 0–25 procentų darbingumo lygis (iki 2005 m. liepos 1 d. pripažintiems I grupės invalidais), ar asmenims, sukakusiems senatvės pensijos amžių, kuriems yra nustatytas didelių specialiųjų poreikių lygis;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2492](../../pakeitimai/2019/XIII-2492.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17224
+3. 90 procentų sanatorinio gydymo paslaugų bazinės kainos apmokama:
 
-3) asmenims, siunčiamiems baigti gydymą po sunkios ligos ar traumos, kurios įrašytos į sveikatos apsaugos ministro patvirtintą sąrašą.
+1) už vaikų iki 7 metų gydymą;
 
-2. 90 procentų bazinės sanatorinio (antirecidyvinio) gydymo kainos kompensuojama šiems apdraustiesiems:
-
-1) vaikams iki 7 metų;
-
-2) asmenims iki 18 metų, kurie teisės aktų nustatyta tvarka pripažinti neįgaliaisiais.
-
-3. Bazinę medicininės reabilitacijos ir sanatorinio (antirecidyvinio) gydymo kainą nustato Sveikatos apsaugos ministerija, įvertinusi Valstybinės ligonių kasos ir Privalomojo sveikatos draudimo tarybos nuomones.
-
-4. Išlaidų medicininei reabilitacijai ir sanatoriniam (antirecidyviniam) gydymui kompensacijų skyrimo ir mokėjimo tvarką nustato Sveikatos apsaugos ministerija.
+2) už asmenų iki 18 metų, kurie teisės aktų nustatyta tvarka pripažinti neįgaliaisiais, gydymą.
 
 Straipsnio pakeitimai:
-Nr. X-317, 2005-07-05, Žin., 2005, Nr. 86-3209 (2005-07-16)
+[Nr. XIV-285](../../pakeitimai/2021/XIV-285.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09686
 
 12 straipsnis. Galūnių, sąnarių ir organų protezavimo, protezų įsigijimo ir
 centralizuotai apmokamų vaistų bei medicinos pagalbos priemonių
@@ -1886,3 +1877,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 1, 2, 9, 12-1, 12-2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2949](../../pakeitimai/2020/XIII-2762.md), 2020-05-21, paskelbta TAR 2020-05-25, i. k. 2020-11072
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 1, 2, 9, 12-1, 12-2, 15, 21, 26-1, 27 ir 30 straipsnių pakeitimo įstatymo Nr. XIII-2762 9, 10 ir 11 straipsnių pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-285](../../pakeitimai/2021/XIV-285.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09686
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 9 ir 11 straipsnių pakeitimo įstatymas
