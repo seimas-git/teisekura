@@ -34,9 +34,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2078](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07317
 
-7. Šio Įstatymo normos, reglamentuojančios leidimus dirbti ir leidimus gyventi Lietuvos Respublikoje, teisiniams santykiams, susijusiems su stambaus projekto investicijų sutarties įgyvendinimu, taikomos tiek, kiek jų nereglamentuoja Lietuvos Respublikos investicijų įstatymas.
+7. Šio Įstatymo normos, reglamentuojančios leidimus dirbti ir leidimus gyventi Lietuvos Respublikoje, teisiniams santykiams, susijusiems su investicijų sutarčių, sudarytų Lietuvos Respublikos investicijų įstatymo 131 straipsnyje nustatyta tvarka, ar stambaus projekto investicijų sutarčių, sudarytų Investicijų įstatymo 155 straipsnyje nustatyta tvarka, įgyvendinimu, taikomos tiek, kiek jų nereglamentuoja Investicijų įstatymas.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3162](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15493
+Straipsnio dalies pakeitimai:
+[Nr. XIV-378](../../pakeitimai/2015/XI-392--2015-03-01.md), 2021-06-08, paskelbta TAR 2021-06-14, i. k. 2021-13520
 
 Straipsnio pakeitimai:
 [Nr. XI-2190](../../pakeitimai/2012/XI-2190.md), 2012-06-30, Žin., 2012, Nr. 80-4146 (2012-07-10)
