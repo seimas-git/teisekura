@@ -851,6 +851,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-1561](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-31, i. k. 2018-17476
 [Nr. XIII-1559](../../pakeitimai/2018/XIII-1408.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17329
 
+101. Jeigu pirmą kartą arba po 12 mėnesių laikotarpio, kai baigėsi paciento gydymo laikotarpis prieš tai elektroniniame recepte išrašytu kompensuojamuoju vaistiniu preparatu, pakartotinai tik bendriniu pavadinimu (nepaisant stiprumo ir farmacinės formos) kompensuojamasis vaistinis preparatas išrašomas elektroniniame recepte su žyma „Pirmas paskyrimas“, vaistinėje pacientui parduodamas (išduodamas) kompensuojamasis vaistinis preparatas, už kurio to paties bendrinio pavadinimo, stiprumo ir tos pačios farmacinės formos vaistinių preparatų dozuotę Kompensuojamųjų vaistinių preparatų kainyno grupėje bazinei kainai apskaičiuoti nustatyta paciento priemoka yra mažiausia (toliau – kompensuojamasis vaistinis preparatas su mažiausia paciento priemoka), išskyrus atvejus, kai sveikatos apsaugos ministro nustatyta tvarka nustatomas kompensuojamojo vaistinio preparato su mažiausia paciento priemoka tiekimo sutrikimas arba kai pacientui negali būti parduotas (išduotas) kompensuojamojo vaistinio preparato su mažiausia paciento priemoka dozuočių skaičius, kuris atitinka nurodytąjį recepte ar sveikatos apsaugos ministro patvirtintas leidžiamas parduoti (išduoti) vaistinių preparatų dozuočių skaičiaus ribas. Sveikatos apsaugos ministras leidžiamas parduoti (išduoti) vaistinių preparatų dozuočių skaičiaus ribas tvirtina atsižvelgdamas į registruotų vaistinių preparatų pakuočių dydžius ir jų dalijimo galimybes. Jeigu pacientui negali būti parduotas (išduotas) kompensuojamasis vaistinis preparatas su mažiausia paciento priemoka, parduodamas (išduodamas) kitas iš eilės kompensuojamasis vaistinis preparatas, kuriam nustatyta mažiausia paciento priemoka. Jeigu šioje dalyje nurodytomis sąlygomis pacientas atsisako įsigyti kompensuojamąjį vaistinį preparatą su mažiausia paciento priemoka, jam gali būti parduotas (išduotas) kitas recepte nurodyto bendrinio pavadinimo, stiprumo ir farmacinės formos kompensuojamasis vaistinis preparatas, pacientui sumokant šio vaistinio preparato paciento priemoką.
+Papildyta straipsnio dalimi:
+[Nr. XIV-385](../../pakeitimai/2021/XI-627--2021-07-01.md), 2021-06-10, paskelbta TAR 2021-06-22, i. k. 2021-14067
+
 11. Receptų rašymo, vaistinių preparatų, medicinos priemonių ir kompensuojamųjų medicinos pagalbos priemonių išdavimo (pardavimo) vaistinėse gyventojams taisykles, popierinių receptų, pagal kuriuos vaistinėse buvo išduoti (parduoti) vaistiniai preparatai, medicinos priemonės ir kompensuojamosios medicinos pagalbos priemonės, saugojimo ir naikinimo tvarką vaistinėse nustato sveikatos apsaugos ministras. Receptų blankų, kuriuose išrašomi kompensuojamieji vaistiniai preparatai ir kompensuojamosios medicinos pagalbos priemonės, įsigijimo, apskaitos, saugojimo ir išdavimo tvarką nustato sveikatos apsaugos ministras ar jo įgaliotas asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1971](../../pakeitimai/2015/XII-1971.md), 2015-10-20, paskelbta TAR 2015-10-27, i. k. 2015-16901
@@ -3936,7 +3940,7 @@ Priedo pakeitimai:
 [Nr. XII-388](../../pakeitimai/2013/XII-388.md), 2013-06-18, Žin., 2013, Nr. 68-3417 (2013-06-28)
 [Nr. XII-590](../../pakeitimai/2013/XII-590.md), 2013-11-12, Žin., 2013, Nr. 120-6056 (2013-11-23)
 
-part_0839a2cc4cb74b7f861adcd1c07945d9_end
+part_eedfb1a5d55d4ca79ccdeadd8605a7bb_end
 
 Pakeitimai:
 
