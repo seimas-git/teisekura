@@ -632,7 +632,9 @@ REIKALAVIMAI ASMENIMS, PAGEIDAUJANTIEMS VYKDYTI VEIKLĄ AR DIRBTI DARBĄ, GALIN�
 
 7) pateikti eismo saugos institucijai prašymą papildyti turimą ECM sertifikatą tuo atveju, kai įgyvendinami esminiai techninės priežiūros pakeitimai ir (ar) ketinama vykdyti veiklą, kuri nėra nurodyta ECM sertifikate; šių prašymų ir dokumentų vertinimui mutatis mutandis taikomos šio straipsnio 3–6 dalių nuostatos;
 
-8) vykdyti Reglamento (ES) 2019/779 5 ir 9 straipsniuose nurodytas informavimo pareigas.
+8) vykdyti Reglamento (ES) 2019/779 4, 5 ir 9 straipsniuose nurodytas informavimo pareigas.
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3424](../../pakeitimai/2020/XIII-3424.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24593
 
 8. Eismo saugos institucija prižiūri, ar asmuo, įgijęs techninio prižiūrėtojo sertifikatą, laikosi šio straipsnio 7 dalyje nustatytų reikalavimų. Eismo saugos institucija ne rečiau kaip kartą per metus privalo atlikti techninio prižiūrėtojo, įgijusio ECM sertifikatą, patikrinimą jo veiklos vykdymo vietoje dėl šio straipsnio 7 dalies 2 punkte nustatytų veiklos sąlygų laikymosi.
 
