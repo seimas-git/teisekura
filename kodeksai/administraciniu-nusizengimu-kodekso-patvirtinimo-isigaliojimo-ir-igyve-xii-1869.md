@@ -9097,7 +9097,9 @@ Kai administracinėn atsakomybėn traukiamas asmuo ir nukentėjusysis yra nepiln
 
 2. Įgaliotas atstovas turi teisę susipažinti su bylos medžiaga, dalyvauti nagrinėjant bylą žodinio proceso tvarka, pareikšti prašymus, teikti raštu ar elektroninių ryšių priemonėmis paaiškinimus nagrinėjant bylą rašytinio proceso tvarka, nustatyta tvarka skųsti priimtus procesinius sprendimus.
 
-3. Advokato įgaliojimai patvirtinami advokatų kontoros išduodamu orderiu, kito įgalioto atstovo įgaliojimai – notaro patvirtintu įgaliojimu arba pavedimo sutartimi. Įgalioto atstovo įgaliojimai gali būti patvirtinti administracinėn atsakomybėn traukiamo asmens ar nukentėjusiojo pareiškimu bylos nagrinėjimo teismo posėdyje metu pateikus aukštąjį teisinį universitetinį arba jam prilyginamą išsilavinimą patvirtinantį dokumentą ir šio straipsnio 1 dalyje nurodytą ryšį patvirtinantį dokumentą.
+3. Advokato arba advokato padėjėjo įgaliojimai patvirtinami advokato arba advokato padėjėjo orderiu arba su klientu pasirašyta teisinių paslaugų sutartimi ar sutarties išrašu. Tuo atveju, kai yra teikiama valstybės garantuojama teisinė pagalba, advokato įgaliojimai patvirtinami Valstybės garantuojamos teisinės pagalbos įstatyme nurodytais dokumentais. Kito įgalioto atstovo įgaliojimai patvirtinami notaro patvirtintu įgaliojimu arba pavedimo sutartimi. Įgalioto atstovo įgaliojimai gali būti patvirtinti administracinėn atsakomybėn traukiamo asmens ar nukentėjusiojo pareiškimu bylos nagrinėjimo teismo posėdyje metu pateikus aukštąjį teisinį universitetinį arba jam prilyginamą išsilavinimą patvirtinantį dokumentą ir šio straipsnio 1 dalyje nurodytą ryšį patvirtinantį dokumentą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-391](../pakeitimai/2021/XIV-391.md), 2021-06-15, paskelbta TAR 2021-06-17, i. k. 2021-13829
 
 586 straipsnis. Įgalioto atstovo nušalinimas
 
@@ -12285,3 +12287,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 70, 77, 132, 170, 20
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-366](../pakeitimai/2021/XIV-366.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13173
 Lietuvos Respublikos administracinių nusižengimų kodekso 346 straipsnio pakeitimo įstatymas
+
+128.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-391](../pakeitimai/2021/XIV-391.md), 2021-06-15, paskelbta TAR 2021-06-17, i. k. 2021-13829
+Lietuvos Respublikos administracinių nusižengimų kodekso 585 straipsnio pakeitimo įstatymas
