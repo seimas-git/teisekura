@@ -187,7 +187,10 @@ e) seniūnija;
 
 f) prokuroras;
 
-g) teismas (dėl vaikų nuo 16 iki 18 metų padarytų administracinių nusižengimų);
+g) teismas ir administracinio nusižengimo bylą ne teismo tvarka nagrinėjanti institucija (pareigūnas) (dėl vaikų nuo 16 iki 18 metų padarytų administracinių nusižengimų);
+
+Straipsnio punkto pakeitimai:
+[Nr. XIV-416](../../pakeitimai/2021/XIV-416.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14573
 
 2) vaiko vidutinės priežiūros priemonės skyrimo turi teisę kreiptis:
 
@@ -201,7 +204,10 @@ d) seniūnija;
 
 e) prokuroras;
 
-f) teismas (dėl vaikų nuo 16 iki 18 metų padarytų administracinių nusižengimų);
+f) teismas ir administracinio nusižengimo bylą ne teismo tvarka nagrinėjanti institucija (pareigūnas) (dėl vaikų nuo 16 iki 18 metų padarytų administracinių nusižengimų);
+
+Straipsnio punkto pakeitimai:
+[Nr. XIV-416](../../pakeitimai/2021/XIV-416.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14573
 
 3) vaiko minimalios priežiūros priemonių pakeitimo ar panaikinimo turi teisę kreiptis tarpinstitucinio bendradarbiavimo koordinatorius, vaikas, vaiko atstovai pagal įstatymą, teritorinė policijos įstaiga, mokykla, prokuroras, atvejo vadybininkas; dėl vaiko vidutinės priežiūros priemonių pakeitimo ar panaikinimo turi teisę kreiptis vaikas, vaiko atstovai pagal įstatymą, teritorinė policijos įstaiga, prokuroras, specialistas, vykdęs koordinuotai teikiamų paslaugų teikimo atvejo vadybininko funkcijas (toliau – atvejo vadybininkas) ir vaikų socializacijos centras;
 
@@ -801,3 +807,8 @@ Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymo Nr. X
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3292](../../pakeitimai/2020/XIII-3292.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20886
 Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymo Nr. X-1238 pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-416](../../pakeitimai/2021/XIV-416.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14573
+Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymo Nr. X-1238 12 straipsnio pakeitimo įstatymas
