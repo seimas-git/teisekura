@@ -32,11 +32,17 @@ BENDROSIOS NUOSTATOS
 
 1) nuotekoms;
 
-2) šalutiniams gyvūniniams produktams ir jų gaminiams, kuriems taikomas 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1069/2009, kuriuo nustatomos žmonėms vartoti neskirtų šalutinių gyvūninių produktų ir jų gaminių sveikumo taisyklės ir panaikinamas Reglamentas (EB) Nr. 1774/2002 (Šalutinių gyvūninių produktų reglamentas) (OL 2009 L 300, p. 1), su paskutiniais pakeitimais, padarytais 2013 m. gruodžio 17 d. Tarybos reglamentu (ES) Nr. 1385/2013 (OL 2013 L 354, p. 86) (toliau – Reglamentas (EB) Nr. 1069/2009), išskyrus šalutinius gyvūninius produktus ir jų gaminius, kurie skirti sudeginti, pašalinti sąvartyne arba panaudoti biologinių dujų ar komposto gamybos įmonėje;
+2) šalutiniams gyvūniniams produktams ir jų gaminiams, kuriems taikomas 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1069/2009, kuriuo nustatomos žmonėms vartoti neskirtų šalutinių gyvūninių produktų ir jų gaminių sveikumo taisyklės ir panaikinamas Reglamentas (EB) Nr. 1774/2002 (Šalutinių gyvūninių produktų reglamentas), su visais pakeitimais, išskyrus šalutinius gyvūninius produktus ir jų gaminius, kurie skirti sudeginti, pašalinti sąvartyne arba panaudoti biologinių dujų ar komposto gamybos įmonėje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 3) nepaskerstų gyvūnų gaišenoms (įskaitant gyvūnus, nužudytus siekiant likviduoti epizootines ligas), kurios tvarkomos pagal Reglamente (EB) Nr. 1069/2009 nustatytus reikalavimus;
 
-4) atliekoms, susidarančioms žvalgant, išgaunant, apdorojant ir saugant mineralinius išteklius, ir karjerų eksploatavimo atliekoms.
+4) atliekoms, susidarančioms žvalgant, išgaunant, apdorojant ir saugant mineralinius išteklius, ir karjerų eksploatavimo atliekoms;
+
+5) medžiagoms, skirtoms naudoti kaip pašarines žaliavas, apibrėžtoms 2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 767/2009 dėl pašarų tiekimo rinkai ir naudojimo, iš dalies keičiančio Reglamentą (EB) Nr. 1831/2003 ir panaikinančio Direktyvas 79/373/EEB, 80/511/EEB, 82/471/EEB, 83/228/EEB, 93/74/EEB, 93/113/EB, 96/25/EB bei Sprendimą 2004/217/EB, su visais pakeitimais, 3 straipsnio 2 dalies g punkte, jeigu tos medžiagos pagamintos ne iš šalutinių gyvūninių produktų ir jų nėra šiose medžiagose.
+Papildyta straipsnio punktu:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1214](../../pakeitimai/2014/XII-1214.md), 2014-10-09, paskelbta TAR 2014-10-20, i. k. 2014-14329
@@ -78,6 +84,10 @@ Straipsnio dalies pakeitimai:
 
 11. Atliekų naudojimas – veikla, kurios pagrindinis rezultatas yra atliekas sudarančių medžiagų naudojimas konkrečiai paskirčiai vietoj kitų medžiagų, arba veikla, kurios rezultatas yra atliekų paruošimas naudoti pagal tą paskirtį įmonėje arba visame ūkyje. Nebaigtinį atliekų naudojimo veiklų sąrašą nustato Lietuvos Respublikos aplinkos ministerija (toliau – Aplinkos ministerija).
 
+111. Atliekų naudojimas medžiagoms gauti – atliekų naudojimo veikla, apimanti atliekų paruošimą pakartotinai naudoti, jų perdirbimą ir užpildymą atliekomis, išskyrus atliekų naudojimą energijai gauti ir jų perdirbimą į medžiagas, kurios naudojamos kaip kuras arba su kuriomis atliekami kiti veiksmai siekiant gaminti energiją.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
 12. Atliekų perdirbimas – atliekų naudojimo veikla, kai atliekas sudarančios medžiagos perdirbamos į tos pačios ar kitos paskirties produktus ar medžiagas. Ši veikla apima organinių medžiagų perdirbimą, tačiau neapima naudojimo energijai gauti ir perdirbimo į medžiagas, kurios turi būti naudojamos kaip kuras ar užpildas.
 
 13. Atliekų rūšiavimas jų susidarymo vietoje – atliekų atskyrimas jų susidarymo vietoje atsižvelgiant į jų rūšį ir pobūdį, siekiant jas atskirai surinkti.
@@ -92,23 +102,33 @@ Straipsnio dalies pakeitimai:
 
 17. Atliekų turėtojas – atliekų darytojas arba asmuo, turintis atliekų.
 
-18. Atliekų tvarkymas – atliekų surinkimas, vežimas, naudojimas ir šalinimas, šių veiklų organizavimas ir stebėsena, šalinimo vietų vėlesnė priežiūra, įskaitant, kai minėtus veiksmus atlieka prekiautojas atliekomis ar tarpininkas.
+18. Atliekų tvarkymas – atliekų surinkimas, vežimas, paruošimas naudoti, įskaitant pradinį apdorojimą, naudojimas ir šalinimas, šių veiklų organizavimas ir stebėsena, šalinimo vietų vėlesnė priežiūra, įskaitant, kai minėtus veiksmus atlieka prekiautojas atliekomis ar tarpininkas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 19. Atliekų tvarkymo valstybinės reikšmės objektai – veikiantys arba statomi atliekų tvarkymo objektai, atitinkantys Vyriausybės nustatytus kriterijus.
 
-20. Atliekų tvarkytojas – įmonė, kuri surenka ir (ar) veža, ir (ar) naudoja, ir (ar) šalina atliekas, atlieka šių veiklų organizavimą ir stebėseną, šalinimo vietų vėlesnę priežiūrą. Prie atliekų tvarkytojų priskiriami prekiautojai atliekomis ar tarpininkai, vykdantys nurodytą veiklą.
+20. Atliekų tvarkytojas – įmonė, kuri surenka ir (ar) veža, ir (ar) paruošia naudoti, įskaitant pradinį apdorojimą, ir (ar) naudoja, ir (ar) šalina atliekas, atlieka šių veiklų organizavimą ir stebėseną, šalinimo vietų vėlesnę priežiūrą. Prie atliekų tvarkytojų priskiriami prekiautojai atliekomis ar tarpininkai, vykdantys nurodytą veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 21. Atliekų vežėjas – įmonė, kuri priima atliekas iš jų turėtojo, jas veža ir perduoda atliekų naudotojui ar šalintojui.
 
 22. Atliekų vežimas – atliekų paėmimas iš jų turėtojo, vežimas ir perdavimas atliekų naudotojui ar šalintojui.
 
+221. Atskirai surenkamos atliekos – pagal rūšį ir pobūdį atskiriamos ir atskirai renkamos atliekos, įskaitant rūšiuojamuoju būdu renkamas atliekas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
 23. Baterija (galvaninis elementas) ar akumuliatorius (toliau – baterija ar akumuliatorius) – vykstant cheminės energijos tiesioginei konversijai elektros energiją gaminantis šaltinis, susidedantis iš vieno ar kelių pirminių (vienkartinių) ar antrinių (pakartotinai įkraunamų) elementų.
 
 24. Baterijų ar akumuliatorių atliekos – baterijos ar akumuliatoriai, kurie pagal šio straipsnio 6 dalį yra atliekos.
 
-241. Biologinės atliekos – biologiškai skaidžios sodų ir parkų atliekos (šakos, lapai, žolė), namų ūkių, restoranų, viešojo maitinimo, mažmeninės prekybos įstaigų maisto ir virtuvės atliekos ir panašios atliekos iš maisto perdirbimo įmonių. Prie jų nepriskiriamos miškų ar žemės ūkio atliekos, nuotekų dumblas, natūralių audinių, popieriaus ir kartono, medienos atliekos.
+241. Biologinės atliekos – biologiškai skaidžios sodų ir parkų atliekos (pavyzdžiui, šakos, lapai, žolė), maisto ir virtuvės atliekos iš namų ūkių, biurų, restoranų, didmeninės prekybos, valgyklų, viešojo maitinimo įstaigų ir mažmeninės prekybos punktų ir panašios atliekos iš maisto perdirbimo įmonių. Prie jų nepriskiriamos miškų ar žemės ūkio atliekos, nuotekų dumblas, natūralių audinių, popieriaus ir kartono, medienos atliekos.
 Papildyta straipsnio dalimi:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 25. Biologiškai skaidžios atliekos – bet kokios atliekos, kurios gali skaidytis ar būti suskaidytos aerobiniu ar anaerobiniu būdu.
 
@@ -142,9 +162,15 @@ Papildyta straipsnio dalimi:
 
 4) gamina transporto priemones ar verslo tikslais importuoja į valstybę narę.
 
-361. Gyvenamoji teritorija – teritorija, kuri pagal teritorijų planavimo dokumentuose ar žemės valdos projektuose nustatytą žemės naudojimo būdą laikoma vienbučių ir dvibučių gyvenamųjų pastatų teritorija arba daugiabučių gyvenamųjų pastatų ir bendrabučių teritorija.
+361. Gamintojo ir importuotojo atsakomybės principas (toliau – gamintojo atsakomybės principas) – gamintojams ir importuotojams taikomas principas, pagal kurį gamintojai ir importuotojai atsakingi už jų vidaus rinkai tiekiamų gaminių ir pakuočių poveikį aplinkai per visą jų gyvavimo ciklą nuo gamybos iki saugaus atliekų sutvarkymo.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
+362. Gyvenamoji teritorija – teritorija, kuri pagal teritorijų planavimo dokumentuose ar žemės valdos projektuose nustatytą žemės naudojimo būdą laikoma vienbučių ir dvibučių gyvenamųjų pastatų teritorija arba daugiabučių gyvenamųjų pastatų ir bendrabučių teritorija.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1571](../../pakeitimai/2018/XIII-615.md), 2018-10-25, paskelbta TAR 2018-10-29, i. k. 2018-17068
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 37. Įmonė šiame Įstatyme apibrėžiama kaip fizinis asmuo, vykdantis individualią veiklą, juridinis asmuo, kita organizacija ar jų padaliniai.
 
@@ -162,7 +188,9 @@ Papildyta straipsnio dalimi:
 
 6) iš lizingo (finansinės nuomos) paslaugas teikiančios finansų įstaigos lizingo (finansinės nuomos) būdu įsigyja į Lietuvos Respublikos teritoriją importuotus ir (ar) įvežtus 1–5 punktuose išvardytus gaminius ir (ar) gaminių pripildytas pakuotes. Šiuo atveju lizingo (finansinės nuomos) paslaugas teikianti finansų įstaiga nelaikoma importuotoju. Jeigu lizingo (finansinės nuomos) sutartis nutraukiama, šiuo Įstatymu gaminių importuotojui nustatytas pareigas, atsiradusias po sutarties nutraukimo ir turto susigrąžinimo iš buvusio lizingo (finansinės nuomos) gavėjo, perima lizingo (finansinės nuomos) paslaugas teikianti finansų įstaiga.
 
-39. Komunalinės atliekos – buitinės (buityje susidarančios) atliekos ir kitokios atliekos, kurios savo pobūdžiu ar sudėtimi yra panašios į buitines atliekas.
+39. Komunalinės atliekos – mišrios ir atskirai surinktos buitinės (buityje susidarančios) atliekos, įskaitant popieriaus ir kartono, stiklo, metalų, plastiko, biologines, medienos, tekstilės, pakuočių, elektros ir elektroninės įrangos, baterijų ir akumuliatorių, taip pat stambiąsias atliekas, įskaitant čiužinius ir baldus, ir atliekos, surinktos iš kitų šaltinių, kai jos savo pobūdžiu ar sudėtimi yra panašios į buitines atliekas. Prie komunalinių atliekų nepriskiriamos gamybos, sveikatos priežiūros veikloje susidarančios atliekos, žemės ūkio, miškininkystės, žvejybos, septikų, taip pat kanalizacijos ir nuotekų valymo atliekos, įskaitant nuotekų dumblą, eksploatuoti netinkamos transporto priemonės ir statybinės atliekos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 40. Komunalinių atliekų tvarkymo paslauga – viešoji paslauga, apimanti komunalinių atliekų surinkimą, vežimą, naudojimą, šalinimą, šių veiklų organizavimą, stebėseną, šalinimo vietų vėlesnę priežiūrą.
 
@@ -182,7 +210,15 @@ Papildyta straipsnio dalimi:
 
 46. Leidimas – taršos integruotos prevencijos ir kontrolės leidimas arba taršos leidimas, rengiami ir išduodami teisės aktų nustatyta tvarka.
 
+461. Maisto atliekos – atliekomis virtęs maistas, apibrėžtas 2002 m. sausio 28 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 178/2002, nustatančio maistui skirtų teisės aktų bendruosius principus ir reikalavimus, įsteigiančio Europos maisto saugos tarnybą ir nustatančio su maisto saugos klausimais susijusias procedūras, su visais pakeitimais, 2 straipsnyje.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
 47. Medicininės atliekos – žmonių sveikatos priežiūros, gyvūnų sveikatos priežiūros ir su jomis susijusių mokslinių tyrimų atliekos.
+
+471. Mišriosios komunalinės atliekos – buityje susidarančios įvairios, sumaišytos atliekos, likusios po pirminio atliekų rūšiavimo, neatskirtos pagal rūšį ir pobūdį atliekų susidarymo vietoje, įskaitant atliekas, surinktas iš kitų šaltinių, kai šios atliekos savo pobūdžiu ar sudėtimi yra panašios į buitines atliekas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 49. Neteko galios nuo 2018-12-22
 Straipsnio dalies naikinimas:
@@ -200,9 +236,10 @@ Straipsnio dalies naikinimas:
 
 53. Paruošimas naudoti pakartotinai – atliekų naudojimo veikla, kai atliekomis tapę produktai ar jų sudedamosios dalys tikrinami, valomi ar taisomi, siekiant, kad būtų tinkami naudoti pakartotinai be jokio kito pradinio apdirbimo.
 
-54. Pavojingosios atliekos – atliekos, kurios pasižymi viena ar keliomis pavojingomis savybėmis, nurodytomis 2014 m. gruodžio 18 d. Komisijos reglamento (ES) Nr. 1357/2014, kuriuo pakeičiamas Europos Parlamento ir Tarybos direktyvos 2008/98/EB dėl atliekų ir panaikinančios kai kurias direktyvas III priedas (OL 2014 L 365, p. 89), priede ir 2017 m. birželio 8 d. Tarybos reglamento (ES) 2017/997, kuriuo iš dalies keičiamos Europos Parlamento ir Tarybos direktyvos 2008/98/EB III priedo nuostatos dėl pavojingos savybės HP 14 „ekotoksiškumas“ (OL 2017 L 150, p. 1), priede.
+54. Pavojingosios atliekos – atliekos, kurios pasižymi viena ar keliomis pavojingomis savybėmis, nurodytomis 2014 m. gruodžio 18 d. Komisijos reglamento (ES) Nr. 1357/2014, kuriuo pakeičiamas Europos Parlamento ir Tarybos direktyvos 2008/98/EB dėl atliekų ir panaikinančios kai kurias direktyvas III priedas, priede ir 2017 m. birželio 8 d. Tarybos reglamento (ES) 2017/997, kuriuo iš dalies keičiamos Europos Parlamento ir Tarybos direktyvos 2008/98/EB III priedo nuostatos dėl pavojingos savybės HP 14 „ekotoksiškumas“, priede.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 55. Pradinis apdorojimas – fizikiniai, terminiai, cheminiai ar biologiniai procesai, įskaitant rūšiavimą, kurių metu pakeičiamos atliekų savybės tam, kad sumažėtų jų tūris ar pavojingumas, supaprastėtų ir pagerėtų atliekų naudojimas.
 
@@ -214,7 +251,9 @@ Straipsnio dalies pakeitimai:
 
 2) susidariusių atliekų neigiamą poveikį aplinkai ir žmonių sveikatai;
 
-3) kenksmingųjų medžiagų kiekį produktuose ir medžiagose.
+3) pavojingųjų medžiagų kiekį produktuose ir medžiagose.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 58. Neigiamas poveikis – numatomas aplinkos ir visuomenės sveikatos pokytis, kurio poveikiui išvengti, sumažinti, kompensuoti ar jo padariniams likviduoti būtina numatyti atitinkamas priemones.
 
@@ -238,6 +277,10 @@ Straipsnio dalies pakeitimai:
 
 65. Transporto priemonė – bet kokia transporto priemonė, priskiriama M1 klasei (ne mažiau kaip keturis ratus turinti transporto priemonė, skirta keleiviams vežti, kurioje yra ne daugiau kaip 8 sėdimosios vietos keleiviams ir viena sėdimoji vieta vairuotojui) arba N1 klasei (ne mažiau kaip keturis ratus turinti transporto priemonė, skirta kroviniams vežti, kurios bendroji masė yra ne didesnė kaip 3,5 t), ir triratė motorinė transporto priemonė, išskyrus motorines trirates transporto priemones su simetriškai išdėstytais ratais.
 
+651. Užpildymas atliekomis – atliekų naudojimo veikla, kai nepavojingosios atliekos naudojamos iškastoms vietoms užpildyti arba inžineriniais tikslais kraštovaizdžiui formuoti. Užpildymui naudojamos atliekos (kuriomis pakeičiamos neatliekinės medžiagos) turi būti tinkamos naudoti minėtiems tikslams ir jų turi būti tik tiek, kiek būtina tikslams pasiekti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
 66. Valstybė narė – Europos Sąjungos valstybė narė arba Europos ekonominės erdvės valstybė.
 
 67. Sąvoka „medicinos prietaisas“ suprantama kaip „medicinos prietaisas“ arba „priedas“, kuris atitinkamai apibrėžtas 1993 m. birželio 14 d. Tarybos direktyvos 93/42/EEB dėl medicinos prietaisų 1 straipsnio 2 dalies a arba b punkte ir kuris yra elektros ir elektroninė įranga. Sąvoka „in vitro diagnostikos medicinos prietaisas“ suprantama kaip „in vitro diagnostikos prietaisas“ arba „priedas“, kuris atitinkamai apibrėžtas 1998 m. spalio 27 d. Europos Parlamento ir Tarybos direktyvos 98/79/EB dėl in vitro diagnostikos medicinos prietaisų 1 straipsnio 2 dalies b arba c punkte ir kuris yra elektros ir elektroninė įranga. Sąvoka „aktyvusis implantuojamasis medicinos prietaisas“ suprantama kaip „aktyvusis implantuojamasis medicinos prietaisas“, kuris apibrėžtas 1990 m. birželio 20 d. Tarybos direktyvos 90/385/EEB dėl valstybių narių įstatymų, reglamentuojančių aktyviuosius implantuojamuosius medicinos prietaisus, suderinimo 1 straipsnio 2 dalies c punkte ir kuris yra elektros ir elektroninė įranga.
@@ -245,6 +288,14 @@ Straipsnio dalies pakeitimai:
 68. Sąvoka „maisto tvarkymo subjektas“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos maisto įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
+
+69. Sąvoka „statybinės atliekos“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos statybos įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
+70. Sąvoka „strateginės prekės“ suprantama taip, kaip ji apibrėžta Lietuvos Respublikos strateginių prekių kontrolės įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 Straipsnio pakeitimai:
 [Nr. IX-2214](../../pakeitimai/2004/IX-2214.md), 2004-04-29, Žin., 2004, Nr. 73-2544 (2004-04-30)
@@ -281,7 +332,13 @@ Skirsnio pavadinimas keistas:
 
 2. Atliekų prevencijos ir tvarkymo prioritetų eiliškumas taikomas atsižvelgiant į bendruosius aplinkos apsaugos principus – atsargumą ir tvarumą, technines galimybes ir ekonominį pagrįstumą, išteklių apsaugą, taip pat į bendrą poveikį aplinkai, visuomenės sveikatai, ekonomikai ir socialinei aplinkai.
 
-3. Atliekų tvarkytojai ir atliekų darytojai turi imtis visų galimų ir ekonomiškai pateisinamų priemonių atliekų kiekiui bei neigiamam poveikiui visuomenės sveikatai ir aplinkai mažinti, kurti ir diegti mažaatliekes technologijas, taupyti gamtos išteklius. Tokios įmonės privalo laikytis šio straipsnio 1 dalyje nurodyto atliekų prevencijos ir tvarkymo prioritetų eiliškumo. Produktų gamintojai turi gaminti ir rinkai tiekti produktus, kuriuos būtų galima ilgai ar pakartotinai naudoti, o pasibaigus jų naudojimo laikui ir virtus atliekomis jas perdirbti arba kitaip sunaudoti ir taip sumažinti atliekų kiekį bei pavojų visuomenės sveikatai ir aplinkai.
+3. Atliekų tvarkytojai ir atliekų darytojai turi imtis visų galimų ir ekonomiškai pateisinamų priemonių atliekų kiekiui bei neigiamam poveikiui visuomenės sveikatai ir aplinkai mažinti, kurti ir diegti mažaatliekes technologijas, taikyti ekologinio projektavimo reikalavimus, taupyti gamtos išteklius. Tokios įmonės privalo laikytis šio straipsnio 1 dalyje nurodyto atliekų prevencijos ir tvarkymo prioritetų eiliškumo. Produktų gamintojai turi gaminti ir rinkai tiekti produktus ir produktų komponentus, kurių sudėtyje būtų perdirbtų medžiagų (jeigu tai technologiškai įmanoma ir užtikrinami produkto saugos reikalavimai), kurie būtų patvarūs, juos būtų galima ilgai ar pakartotinai naudoti, lengva taisyti, o pasibaigus jų naudojimo laikui ir virtus atliekomis – jas perdirbti arba kitaip sunaudoti ir taip sumažinti atliekų, ypač tų, kurių negalima paruošti pakartotinai naudoti ar perdirbti, kiekį bei pavojų visuomenės sveikatai ir aplinkai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
+31. Gamintojai, importuotojai, atliekų turėtojai ir atliekų tvarkytojai, vykdydami veiklą ir savo veikloje taikydami atliekų prevencijos ir tvarkymo prioritetus, turi vadovautis Valstybiniame atliekų prevencijos ir tvarkymo plane numatytomis atliekų prevencijos ir tvarkymo priemonėmis.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 4. Atliekų tvarkymo veikloje dalyvaujantys subjektai yra atsakingi, kad su atliekų tvarkymu susijusi jų veikla ir visa apie šią veiklą visuomenei jų pateikiama informacija atitiktų atliekų prevencijos ir tvarkymo prioritetų eiliškumą.
 
@@ -295,38 +352,77 @@ Antrasis1 skirsnis
 
 31 straipsnis. Šalutiniai produktai
 
-1. Medžiaga ar daiktas, gaunamas gamybos proceso, kurio pirminis tikslas nėra šios medžiagos ar šio daikto gamyba, metu, gali būti laikomas šalutiniu produktu ir nepriskiriamas atliekoms, jeigu įvykdomos šios sąlygos:
+1. Medžiaga ar daiktas, gaunamas gamybos proceso, kurio pirminis tikslas nėra šios medžiagos ar šio daikto gamyba, metu, turi būti laikomas šalutiniu produktu ir nepriskiriamas atliekoms, jeigu įvykdomos šios sąlygos:
 
 1) tolesnis medžiagos ar daikto naudojimas yra žinomas;
 
-2) medžiaga ar daiktas gali būti panaudoti tiesiogiai, be jokio papildomo apdirbimo, išskyrus, jeigu tai yra atliekama įprastos pramoninės praktikos būdu;
+2) medžiaga ar daiktas gali būti panaudoti tiesiogiai, be jokio papildomo apdirbimo, išskyrus atvejus, jeigu tai yra atliekama įprastos pramoninės praktikos būdu;
 
 3) medžiagos ar daikto gamyba yra gamybos proceso sudėtinė dalis;
 
-4) tolesnis naudojimas yra teisėtas (medžiaga ar daiktas atitinka visus svarbiausius produkto, aplinkos ir sveikatos apsaugos reikalavimus konkretaus naudojimo atveju ir nedarys neigiamo poveikio visuomenės sveikatai ir aplinkai).
-Straipsnio punkto pakeitimai:
-[Nr. XII-1214](../../pakeitimai/2014/XII-1214.md), 2014-10-09, paskelbta TAR 2014-10-20, i. k. 2014-14329
+4) tolesnis naudojimas yra teisėtas (medžiaga ar daiktas atitinka visus svarbiausius produkto, aplinkos ir visuomenės sveikatos apsaugos reikalavimus konkretaus naudojimo atveju ir nedarys neigiamo poveikio visuomenės sveikatai ir aplinkai).
 
-2. Lietuvos Respublikos ūkio ministerija (toliau – Ūkio ministerija) ir Aplinkos ministerija, vadovaudamosi šio straipsnio 1 dalyje nustatytomis sąlygomis, nustato medžiagų ar daiktų priskyrimo šalutiniams produktams kriterijus ir priskyrimo tvarką.
+2. Išsamesni medžiagos ar daikto priskyrimo prie šalutinių produktų reikalavimai ir priskyrimo tvarka, laikantis šio straipsnio 1 dalyje nustatytų sąlygų, gali būti nustatomi Europos Sąjungos ir (ar) šio straipsnio 3 dalyje nurodyta tvarka. Nustatant šiuos reikalavimus, turi būti užtikrinama aplinkos apsauga ir visuomenės sveikatos sauga, skatinama tausiai ir racionaliai naudoti gamtos išteklius.
 
-3. Medžiaga ar daiktas laikomas atliekomis, jeigu vadovaujantis šio straipsnio 2 dalyje nurodyta tvarka nepriskiriamas šalutiniams produktams ir atitinka šio Įstatymo 2 straipsnio 6 dalyje pateiktą atliekų sąvoką.
+3. Lietuvos Respublikos ekonomikos ir inovacijų ministras ir aplinkos ministras, vadovaudamiesi šio straipsnio 1 dalyje nustatytomis sąlygomis, nustato medžiagų ar daiktų priskyrimo prie šalutinių produktų kriterijus ir priskyrimo tvarką.
+
+4. Medžiaga ar daiktas laikomas atliekomis, jeigu vadovaujantis šio straipsnio 2 dalyje nurodyta tvarka nepriskiriamas prie šalutinių produktų ir atitinka šio Įstatymo 2 straipsnio 6 dalyje pateiktą atliekų sąvoką.
+
+Straipsnio pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 32 straipsnis. Atliekų nebelaikymas atliekomis
 
-1. Tam tikros konkrečios atliekos tampa nebe atliekomis jas panaudojus, įskaitant, kai jos perdirbamos, Europos Sąjungos ir (ar) nacionalinių teisės aktų nustatyta tvarka.
+1. Tam tikros konkrečios atliekos, jas perdirbus ar kitaip panaudojus, tampa nebe atliekomis, jeigu įvykdomos šios sąlygos:
 
-2. Konkrečius atliekų nebelaikymo atliekomis kriterijus atskiriems atliekų srautams nustato aplinkos ministras, laikydamasis šių sąlygų:
+1) medžiaga ar daiktas skirtas naudoti konkrečiam tikslui;
 
-1) medžiaga ar daiktas yra visuotinai naudojamas konkretiems tikslams;
+2) medžiagai ar daiktui egzistuoja rinka ar paklausa;
 
-2) tokiai medžiagai ar daiktui egzistuoja rinka ar paklausa;
+3) medžiaga ar daiktas atitinka techninius reikalavimus, produktams taikytinus galiojančius teisės aktus ir standartus;
 
-3) medžiaga ar daiktas tenkina techninius reikalavimus konkretiems tikslams ir atitinka produktams taikytinus galiojančius teisės aktus ir standartus;
+4) naudojant medžiagą ar daiktą nebus padarytas neigiamas poveikis aplinkai ir (ar) visuomenės sveikatai.
 
-4) naudojant medžiagą ar daiktą nebus padarytas neigiamas poveikis aplinkai ar žmonių sveikatai.
+2. Kai atliekų nebelaikymo atliekomis kriterijai atskiriems atliekų srautams nenustatyti Europos Sąjungos teisės aktuose, atliekų nebelaikymo atliekomis kriterijus atskiriems atliekų srautams gali nustatyti aplinkos ministras, vadovaudamasis šio straipsnio 1 dalyje nurodytomis sąlygomis.
+
+3. Nustatant atliekų nebelaikymo atliekomis kriterijus atskiriems atliekų srautams, turi būti užtikrinama aplinkos apsauga ir visuomenės sveikatos sauga, skatinama tausiai ir racionaliai naudoti gamtos išteklius. Šie kriterijai turi apimti:
+
+1) leistinas naudoti atliekas ir jų kiekį atliekų naudojimo veikloje;
+
+2) leistinus atliekų naudojimo procesus ir metodus;
+
+3) medžiagų ar daiktų, kurie po atliekų naudojimo veiklos nebelaikomi atliekomis, kokybės kriterijus pagal taikytinus produktų standartus, medžiagos ar daikto kokybės reikalavimus, įskaitant, jeigu taikoma, teršalų ribines vertes ir priemaišų kiekį;
+
+4) medžiagos ar daikto atitikties nustatytoms sąlygoms ir kriterijams, pagal kuriuos atliekos nebelaikomos atliekomis, įrodymų pateikimo reikalavimus ir tvarką, įskaitant kokybės kontrolę ir savikontrolę (pavyzdžiui, darbuotojų kvalifikacijos reikalavimus ir, jeigu taikoma, akreditacijos reikalavimus);
+
+5) medžiagos ar daikto atitiktį patvirtinančių dokumentų išdavimo, laikymo ir saugojimo reikalavimus.
+
+4. Jeigu, vadovaujantis šio straipsnio 1 ir 3 dalyse nustatytais reikalavimais, nėra Europos Sąjungos ir (ar) Lietuvos Respublikos teisės aktais nustatytų konkrečių atliekų nebelaikymo atliekomis kriterijų atskiriems atliekų srautams, aplinkos ministro įgaliota institucija gali priimti sprendimą dėl konkrečių atliekų nebelaikymo atliekomis atvejų arba taikyti priemones, norėdama patikrinti, ar tam tikros atliekos nebelaikomos atliekomis, atsižvelgdama į šio straipsnio 1 dalyje nustatytas sąlygas ir prireikus į šio straipsnio 3 dalyje nustatytus reikalavimus, taip pat į teršalų ribines vertes.
+TAR pastaba. 4 dalis įsigalioja 2022-01-01.
+
+5. Kai medžiagos ar daiktai nebelaikomi atliekomis, jie turi atitikti cheminėms medžiagoms ir produktams teisės aktuose nustatytus reikalavimus. Fizinis arba juridinis asmuo, kuris pirmą kartą panaudoja medžiagą ar daiktą, kuris nebelaikomas atliekomis ir kuris nebuvo patiektas rinkai, arba kuris patiekia rinkai medžiagą ar daiktą, kuris nebelaikomas atliekomis, pirmą kartą, turi užtikrinti, kad ši medžiaga ar daiktas atitiktų teisės aktų, taikomų cheminėms medžiagoms ir produktams, reikalavimus.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
+ANTRASIS2 SKIRSNIS
+PAREIGA TEIKTI INFORMACIJĄ APIE GAMINIUOSE ESANČIAS CHEMINES MEDŽIAGAS
+
+33 straipsnis. Informacijos apie gaminiuose esančias chemines medžiagas teikimo tvarka
+
+1. Kiekvienas gaminio tiekėjas, kaip apibrėžta 2006 m. gruodžio 18 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1907/2006 dėl cheminių medžiagų registracijos, įvertinimo, autorizacijos ir apribojimų (REACH), įsteigiančio Europos cheminių medžiagų agentūrą, iš dalies keičiančio Direktyvą 1999/45/EB bei panaikinančio Tarybos reglamentą (EEB) Nr. 793/93, Komisijos reglamentą (EB) Nr. 1488/94, Tarybos direktyvą 76/769/EEB ir Komisijos direktyvas 91/155/EEB, 93/67/EEB, 93/105/EB bei 2000/21/EB, su visais pakeitimais, 3 straipsnio 33 punkte, naudodamasis Europos cheminių medžiagų agentūros suteiktomis duomenų teikimo priemonėmis ir formatu, turi teikti informaciją Europos cheminių medžiagų agentūrai pagal Reglamento (EB) Nr. 1907/2006 33 straipsnio 1 dalį. Informacija teikiama:
+
+1) pirmą kartą gaminį tiekiant rinkai;
+
+2) pirmą kartą gaminį tiekiant rinkai, po to kai gaminio sudėtyje esanti cheminė medžiaga įtraukiama į Kandidatinį autorizuotinų cheminių medžiagų sąrašą, sudarytą pagal Reglamento (EB) Nr. 1907/2006 59 straipsnio 1 dalį;
+
+3) pasikeitus gaminio cheminei sudėčiai, kai ji lemia saugaus gaminio naudojimo ir (ar) atliekų tvarkymo reikalavimų ir (ar) priemonių pasikeitimus.
+
+2. Šio straipsnio 1 dalies reikalavimai netaikomi gaminių – strateginių prekių – tiekėjams, kai šiuos gaminius įsigyja Lietuvos Respublikos krašto apsaugos sistemos institucijos ir kitos institucijos, kai tai būtina gynybos tikslais.
+
+Papildyta skirsniu:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 Trečiasis skirsnis
 ATLIEKŲ TVARKYMAS
@@ -342,6 +438,14 @@ Straipsnio dalies pakeitimai:
 
 3. Neteko galios nuo 2011 m. gegužės 3 d.
 
+31. Atskirai surinktos atliekos, siekiant jas paruošti pakartotinai naudoti ir (ar) perdirbti, negali būti šalinamos sąvartyne arba naudojamos energijai gauti. Išimtis taikoma atliekoms, kurios susidaro apdorojant atskirai surinktas atliekas ir kurių šalinimas sąvartyne arba naudojimas energijai gauti yra saugiausias, aplinkosauginiu požiūriu geriausias ir efektyviausias tvarkymo būdas, atsižvelgus į bendruosius aplinkos apsaugos principus, technologines galimybes, poveikį aplinkai ir visuomenės sveikatai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
+32. Atliekas apdorojanti įmonė turi užtikrinti, kad atliekų apdorojimo metu iš pavojingųjų atliekų būtų atskirtos arba stabilizuotos pavojingosios medžiagos, junginiai ir komponentai, siekiant šias atliekas apdoroti visuomenės sveikatai ir aplinkai saugiu būdu.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
 4. Atliekas tvarkančios įmonės vadovaujasi šio Įstatymo ir aplinkos ministro nustatytais atliekų tvarkymo reikalavimais, taip pat darbuotojų saugos ir sveikatos teisės aktais.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2301](../../pakeitimai/2016/XII-2301.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10405
@@ -350,7 +454,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-3157](../../pakeitimai/2020/XIII-3157.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15135
 
-5. Atliekų vežimą tranzitu, išvežimą iš Lietuvos Respublikos ir įvežimą į Lietuvos Respubliką reglamentuoja Lietuvos Respublikos, Europos Sąjungos teisės aktai ir tarptautinės sutartys. Aplinkos ministerijos įgaliota institucija pagal kompetenciją kontroliuoja atliekų vežimo tranzitu, išvežimo iš Lietuvos Respublikos ir įvežimo į Lietuvos Respubliką reikalavimų vykdymą pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1013/2006 dėl atliekų vežimo (OL 2006 L 190, p. 1) su paskutiniais pakeitimais, padarytais 2010 m. gegužės 12 d. Komisijos reglamentu (ES) Nr. 413/2010 (OL 2010 L 119, p. 1), ir kitų Lietuvos Respublikos, Europos Sąjungos teisės aktų ir tarptautinių sutarčių nuostatas.
+5. Atliekų vežimą tranzitu, išvežimą iš Lietuvos Respublikos ir įvežimą į Lietuvos Respubliką reglamentuoja Lietuvos Respublikos, Europos Sąjungos teisės aktai ir tarptautinės sutartys. Aplinkos ministro įgaliota institucija pagal kompetenciją kontroliuoja atliekų vežimo tranzitu, išvežimo iš Lietuvos Respublikos ir įvežimo į Lietuvos Respubliką reikalavimų vykdymą pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1013/2006 dėl atliekų vežimo su paskutiniais pakeitimais, padarytais 2010 m. gegužės 12 d. Komisijos reglamentu (ES) Nr. 413/2010, ir kitų Lietuvos Respublikos, Europos Sąjungos teisės aktų ir tarptautinių sutarčių nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 6. Atliekų tvarkymo objektai, atitinkantys Vyriausybės nustatytus kriterijus, steigiami ir pripažįstami atliekų tvarkymo valstybinės reikšmės objektais Vyriausybės nustatyta tvarka. Tik Vyriausybės pripažintuose atliekų tvarkymo valstybinės reikšmės objektuose kaip kuras energijai gaminti gali būti naudojamos ar planuojamos naudoti po rūšiavimo likusios ir perdirbti netinkamos energinę vertę turinčios komunalinės atliekos ir tokie objektai gali būti statomi ne arčiau kaip 20 kilometrų atstumu nuo gyvenamosios teritorijos.
 TAR pastaba. Pripažinti, kad Lietuvos Respublikos atliekų tvarkymo įstatymo 4 straipsnio 6 dalis (2018 m. spalio 25 d. redakcija; TAR, 2018-10-29, Nr. 17068) tiek, kiek joje nustatyta, kad atliekų tvarkymo valstybinės reikšmės objektai, kuriuose kaip kuras energijai gaminti gali būti naudojamos ar planuojamos naudoti po rūšiavimo likusios ir perdirbti netinkamos energinę vertę turinčios komunalinės atliekos, gali būti statomi ne arčiau kaip 20 kilometrų atstumu nuo gyvenamosios teritorijos, taip pat tiek, kiek joje Lietuvos Respublikos Vyriausybei pavesta nustatyti atliekų tvarkymo objektų, kuriuose kaip kuras energijai gaminti gali būti naudojamos ar planuojamos naudoti po rūšiavimo likusios ir perdirbti netinkamos energinę vertę turinčios komunalinės atliekos, pripažinimo valstybinės reikšmės objektais kriterijus, prieštarauja Lietuvos Respublikos Konstitucijos 46 straipsnio 1, 3 dalims, konstituciniam teisinės valstybės principui.
@@ -452,6 +558,10 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai
 [Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
 
+3. Duomenų skaičiavimo ir kokybės patikros ataskaitų apie atliekų susidarymą ir tvarkymą, įskaitant informaciją apie atliekų naudojimą medžiagoms gauti, teikimo Europos Komisijai tvarką nustato aplinkos ministras.
+Papildyta straipsnio dalimi:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
 Straipsnio pakeitimai:
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
 
@@ -520,7 +630,9 @@ Straipsnio pakeitimai:
 
 1. Aplinkos apsaugos valstybinės kontrolės ir kitų įgaliotų institucijų pareigūnai teisės aktų nustatyta tvarka atlieka atliekas apdorojančių, surenkančių ar vežančių įmonių, tarpininkų, prekiautojų atliekomis ir atliekų darytojų priežiūrą, įskaitant šių įmonių patikrinimus.
 
-2. Nustatant šio straipsnio 1 dalyje nurodytų įmonių patikrinimų dažnumą, atsižvelgiama į aplinkos apsaugos vadybos sistemos (ISO 14001 standarto) ir Europos Bendrijos aplinkosaugos vadybos ir audito sistemos (EMAS) įdiegimą gamyboje vadovaujantis 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 1221/2009 dėl organizacijų savanoriško Bendrijos aplinkosaugos vadybos ir audito sistemos (EMAS) taikymo, panaikinančiu Reglamentą (EB) Nr. 761/2001 ir Komisijos sprendimus 2001/681/EB bei 2006/193/EB (OL 2009 L 342, p. 1).
+2. Nustatant šio straipsnio 1 dalyje nurodytų įmonių patikrinimų dažnumą, atsižvelgiama į aplinkos apsaugos vadybos sistemos (ISO 14001 standarto) ir Europos Bendrijos aplinkosaugos vadybos ir audito sistemos (EMAS) įdiegimą gamyboje vadovaujantis 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 1221/2009 dėl organizacijų savanoriško Bendrijos aplinkosaugos vadybos ir audito sistemos (EMAS) taikymo, panaikinančiu Reglamentą (EB) Nr. 761/2001 ir Komisijos sprendimus 2001/681/EB bei 2006/193/EB, su visais pakeitimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 3. Atliekų surinkimo ir vežimo patikrinimas apima surinktų bei vežamų atliekų kilmės, pobūdžio, kiekio, paskirties vietos tikrinimą. Teisės aktų nustatyta tvarka aplinkos apsaugos valstybinės kontrolės, kitų įgaliotų institucijų pareigūnai gali tikrinti, kaip laikomasi ir kitų teisės aktų reikalavimų.
 
@@ -603,9 +715,13 @@ Straipsnio pakeitimai:
 
 1) alyvos atliekas rūšiuoti jų susidarymo vietoje ir, jeigu yra techninės galimybės, surinkti atskirai;
 
-2) alyvos atliekas apdoroti pagal šio Įstatymo 3 ir 41 straipsnių reikalavimus;
+2) alyvos atliekas apdoroti pagal šio Įstatymo 3 ir 41 straipsnių reikalavimus. Apdorojant alyvos atliekas, pirmenybę teikti alyvos regeneravimui arba kitoms perdirbimo veikloms, kurios, vertinant alyvos atliekų geriausiai prieinamus gamybos būdus, yra lygiavertės alyvos atliekų regeneracijai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
-3) jeigu techniškai įmanoma ir ekonomiškai pagrįsta, alyvos atliekų nemaišyti su skirtingas savybes turinčiomis alyvos atliekomis ir su kitomis atliekomis ar medžiagomis, jeigu toks maišymas trukdo jas apdoroti.
+3) alyvos atliekų nemaišyti su skirtingas savybes turinčiomis alyvos atliekomis ir su kitomis atliekomis ar medžiagomis, jeigu toks maišymas trukdo jas regeneruoti, perdirbti ar kitaip apdoroti.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1214](../../pakeitimai/2014/XII-1214.md), 2014-10-09, paskelbta TAR 2014-10-20, i. k. 2014-14329
@@ -672,7 +788,9 @@ Straipsnio naikinimas:
 
 182 straipsnis. Laivų perdirbimas ir pavojingųjų medžiagų kontrolė laivuose
 
-1. Laivų perdirbimas vykdomas pagal Lietuvos Respublikos teisės aktuose, 2013 m. lapkričio 20 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1257/2013 dėl laivų perdirbimo, kuriuo iš dalies keičiami Reglamentas (EB) Nr. 1013/2006 ir Direktyva 2009/16/EB (OL 2013 L 330, p. 1), ir tarptautinėse sutartyse nustatytus reikalavimus.
+1. Laivų perdirbimas vykdomas pagal Lietuvos Respublikos teisės aktuose, 2013 m. lapkričio 20 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1257/2013 dėl laivų perdirbimo, kuriuo iš dalies keičiami Reglamentas (EB) Nr. 1013/2006 ir Direktyva 2009/16/EB, ir tarptautinėse sutartyse nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 2. Pavojingųjų medžiagų kontrolės laivuose ir laivų perdirbimo tvarką nustato Aplinkos ministerija ir Lietuvos Respublikos susisiekimo ministerija.
 
@@ -704,16 +822,16 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1889](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-188 (2012-01-10)
 
-22 straipsnis. Ūkio ministerijos funkcijos
+22 straipsnis. Ekonomikos ir inovacijų ministerijos funkcijos
 
-1. Ūkio ministerija rengia ir tvirtina programas, skatinančias atliekų prevenciją, taip pat skatinančias mažinti gamyboje susidarančių atliekų kiekį, diegti mažaatliekes technologijas, kurti rinkas iš antrinių žaliavų pagamintiems produktams; koordinuoja šių programų įgyvendinimą.
+1. Ekonomikos ir inovacijų ministerija rengia ir tvirtina priemones, skatinančias atliekų prevenciją, taip pat skatinančias mažinti gamyboje susidarančių atliekų kiekį, diegti mažaatliekes technologijas, kurti rinkas iš antrinių žaliavų pagamintiems produktams; koordinuoja šių priemonių įgyvendinimą.
 
-2. Ūkio ministerija koordinuoja pramonės įmonių veiksmus diegiant jų gamyboje susidarančių atliekų tvarkymo pajėgumus.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
-
+2. Ekonomikos ir inovacijų ministerija koordinuoja pramonės įmonių veiksmus diegiant jų gamyboje susidarančių atliekų tvarkymo pajėgumus.
 Straipsnio pakeitimai:
 [Nr. XI-1889](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-188 (2012-01-10)
+
+Straipsnio pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 23 straipsnis. Žemės ūkio ministerijos funkcijos
 
@@ -745,64 +863,93 @@ Straipsnio pakeitimai:
 [Nr. XI-1981](../../pakeitimai/2012/XI-1981.md), 2012-04-19, Žin., 2012, Nr. 50-2445 (2012-04-28)
 
 ŠEŠTASIS SKIRSNIS
-Valstybinis atliekų prevencijos ir tvarkymo planas, Regioniniai ir savivaldybių ATLIEKŲ prevencijos ir TVARKYMO PLANAI
+VALSTYBINIS ATLIEKŲ PREVENCIJOS IR TVARKYMO PLANAS, REGIONINIAI IR SAVIVALDYBIŲ ATLIEKŲ PREVENCIJOS IR TVARKYMO PLANAI
 
 26 straipsnis. Valstybinis atliekų prevencijos ir tvarkymo planas
 
-1. Šiame Įstatyme nurodytiems reikalavimams įgyvendinti parengiamas Valstybinis atliekų prevencijos ir tvarkymo planas. Šis planas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi būti derinamas su suinteresuotomis institucijomis ir visuomene.
+1. Šiame Įstatyme nurodytiems reikalavimams įgyvendinti parengiamas Valstybinis atliekų prevencijos ir tvarkymo planas, kuris Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi būti derinamas su suinteresuotomis institucijomis ir visuomene.
 
-2. Valstybiniame atliekų prevencijos ir tvarkymo plane nustatomos atliekų tvarkymo užduotys, strateginiai atliekų tvarkymo tikslai ir uždaviniai jiems įgyvendinti.
+2. Valstybinį atliekų prevencijos ir tvarkymo planą ir jo įgyvendinimo priemones rengia Aplinkos ministerija, tvirtina Vyriausybė.
 
-3. Valstybinį atliekų prevencijos ir tvarkymo planą ir jo įgyvendinimo priemones rengia Aplinkos ministerija, tvirtina Vyriausybė.
+3. Valstybiniame atliekų prevencijos ir tvarkymo plane pateikiamos ekonominės ir kitos priemonės, numatytos atitinkamose nacionalinėse plėtros programose, skatinančios laikytis atliekų prevencijos ir tvarkymo prioritetų Nacionaliniame pažangos plane nustatytiems strateginiams atliekų prevencijos ir tvarkymo tikslams ir pažangos uždaviniams įgyvendinti, pateikiami investicinių ir kitų finansinių priemonių vertinimo rezultatai. Minėtos priemonės gali būti: siūlymai dėl įvairių mokesčių, mokestinių lengvatų, paramos poreikio, gamintojo atsakomybės principo taikymas, investicijų į atliekų tvarkymo infrastruktūrą planavimas, geriausių atliekų apdorojimo technologijų taikymas, visuomenės švietimas ir informavimas atliekų prevencijos ir tvarkymo klausimais, gamintojų ir importuotojų, atliekų tvarkytojų ir institucijų bendradarbiavimo skatinimas, kitos priemonės, užtikrinančios atliekų prevencijos ir tvarkymo prioritetų įgyvendinimą. Valstybiniame atliekų prevencijos ir tvarkymo plane turi būti numatytos priemonės ir uždaviniai:
 
-4. Valstybiniame atliekų prevencijos ir tvarkymo plane turi būti numatyti tikslai ir uždaviniai į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
+1) į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti ir priemonės, užtikrinančios, kad sąvartynuose nebūtų šalinamos perdirbti ar kitaip panaudoti tinkamos atliekos;
+
+2) kovai su visų rūšių šiukšlinimu, įskaitant jo prevencijos ir visų rūšių šiukšlių valymo priemones;
+
+3) kovai su maisto švaistymu skirtos ir maisto atliekų prevenciją skatinančios priemonės.
+
+4. Valstybiniame atliekų prevencijos ir tvarkymo plane, planuojant atliekų tvarkymo įrenginių plėtrą ir pajėgumus, turi būti vadovaujamasi šiais kriterijais:
+
+1) iki 2025 m. padidinti pakartotiniam naudojimui paruošiamų ir perdirbamų komunalinių atliekų kiekį, kad jos sudarytų bent 55 procentus susidarančių komunalinių atliekų (pagal svorį);
+
+2) iki 2030 m. padidinti pakartotiniam naudojimui paruošiamų ir perdirbamų komunalinių atliekų kiekį, kad jos sudarytų bent 60 procentų susidarančių komunalinių atliekų (pagal svorį);
+
+3) iki 2035 m. padidinti pakartotiniam naudojimui paruošiamų ir perdirbamų komunalinių atliekų kiekį, kad jos sudarytų bent 65 procentus susidarančių komunalinių atliekų (pagal svorį);
+
+4) ne vėliau kaip 2025 m. gruodžio 31 d. bent 65 procentai visų pakuočių atliekų (pagal svorį) turi būti perdirbama;
+
+5) ne vėliau kaip 2030 m. gruodžio 31 d. bent 70 procentų visų pakuočių atliekų (pagal svorį) turi būti perdirbama;
+
+6) ne vėliau kaip 2035 m. sąvartynuose šalinamų komunalinių atliekų kiekis turi būti sumažintas ir sudaryti ne daugiau kaip 5 procentus ar mažiau visų susidarančių komunalinių atliekų (pagal svorį).
 
 5. Valstybinį atliekų prevencijos ir tvarkymo planą Aplinkos ministerija įvertina ne rečiau kaip kas šešeri metai ir prireikus patikslintą Valstybinį atliekų prevencijos ir tvarkymo planą teikia Vyriausybei tvirtinti.
 
 6. Už Valstybinio atliekų prevencijos ir tvarkymo plano įgyvendinimo priemonių vykdymo koordinavimą atsakinga Aplinkos ministerija.
 
-7. Už Valstybinio atliekų prevencijos ir tvarkymo plano priemonių įgyvendinimo ataskaitų rinkimą ir viešinimą atsakinga Aplinkos ministerijos įgaliota institucija aplinkos ministro nustatyta tvarka.
+7. Už Valstybinio atliekų prevencijos ir tvarkymo plano priemonių įgyvendinimo ataskaitų rinkimą ir viešinimą aplinkos ministro nustatyta tvarka atsakinga aplinkos ministro įgaliota institucija.
 
 27 straipsnis. Regioniniai atliekų prevencijos ir tvarkymo planai
 
-1. Regioniniuose atliekų prevencijos ir tvarkymo planuose turi būti nustatytos priemonės, užtikrinančios Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą.
+1. Regioniniuose atliekų prevencijos ir tvarkymo planuose numatomos priemonės, užtikrinančios Nacionaliniame pažangos plane nustatytų strateginių atliekų prevencijos ir tvarkymo tikslų ir pažangos uždavinių, Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą.
 
 2. Pagrindinis regioninių atliekų prevencijos ir tvarkymo planų tikslas – suderinti savivaldybių veiksmus organizuojant komunalinių atliekų tvarkymo sistemas ir steigiant kelioms savivaldybėms bendrus atliekų naudojimo ar šalinimo įrenginius.
 
-3. Regioniniai atliekų prevencijos ir tvarkymo planai turi būti suderinti su regionų plėtros planais.
+3. Regioniniai atliekų prevencijos ir tvarkymo planai turi būti suderinti su regionų plėtros planais. Regioniniai atliekų prevencijos ir tvarkymo planai Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka derinami su suinteresuotomis institucijomis ir visuomene.
 
-4. Regioninius atliekų prevencijos ir tvarkymo planus rengia ir tvirtina regionų plėtros tarybos.
+4. Regioninius atliekų prevencijos ir tvarkymo planus rengia ir tvirtina regionų plėtros tarybos. Kai komunalinių atliekų tvarkymo regionas nesutampa su teritorijos aukštesniojo administracinio vieneto ribomis, regioninį atliekų prevencijos ir tvarkymo planą rengia su komunalinių atliekų tvarkymo regiono teritorija sutampančio teritorijos aukštesniojo administracinio vieneto regiono plėtros taryba. Parengtas planas tvirtinamas teritorijos aukštesniojo administracinio vieneto, kuriame gyvena dauguma komunalinių atliekų tvarkymo regiono gyventojų, regiono plėtros tarybos su savivaldybių, esančių tame komunalinių atliekų tvarkymo regione, pritarimu.
 
-5. Komunalinių atliekų tvarkymo regiono regioninio atliekų prevencijos ir tvarkymo plano rengimą koordinuoja ir jį tvirtina su komunalinių atliekų tvarkymo regiono teritorija sutampančio teritorijos aukštesniojo administracinio vieneto regiono plėtros taryba. Tuo atveju, kai komunalinių atliekų tvarkymo regionas nesutampa su teritorijos aukštesniojo administracinio vieneto ribomis, regioninį atliekų prevencijos ir tvarkymo planą tvirtina teritorijos aukštesniojo administracinio vieneto, kuriame gyvena didžioji komunalinių atliekų tvarkymo regiono gyventojų dalis, regiono plėtros taryba savivaldybių, esančių tame komunalinių atliekų tvarkymo regione, pritarimu.
+5. Regioniniuose atliekų prevencijos ir tvarkymo planuose turi būti numatytos priemonės ir uždaviniai:
 
-6. Regioniniuose atliekų prevencijos ir tvarkymo planuose turi būti numatytos priemonės į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
+1) į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti ir priemonės, užtikrinančios, kad sąvartynuose nebūtų šalinamos perdirbti ar kitaip panaudoti tinkamos atliekos;
 
-7. Regioninių atliekų prevencijos ir tvarkymo planų reikalavimus nustato Aplinkos ministerija.
+2) kovai su visų rūšių šiukšlinimu, įskaitant jo prevencijos ir visų rūšių šiukšlių valymo priemones;
 
-8. Regioninių atliekų prevencijos ir tvarkymo planų vykdymo laikotarpis turi sutapti su Valstybinio atliekų prevencijos ir tvarkymo plano vykdymo laikotarpiu.
+3) kovai su maisto švaistymu skirtos ir maisto atliekų prevenciją skatinančios priemonės.
 
-9. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka regiono plėtros taryba teikia Aplinkos ministerijai informaciją apie jos patvirtinto regioninio atliekų prevencijos ir tvarkymo plano priemonių, užtikrinančių Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą.
+6. Konkrečius regioninių atliekų prevencijos ir tvarkymo planų sudėties, rengimo ir skelbimo reikalavimus nustato aplinkos ministras.
+
+7. Regioninių atliekų prevencijos ir tvarkymo planų vykdymo laikotarpis turi sutapti su Valstybinio atliekų prevencijos ir tvarkymo plano vykdymo laikotarpiu.
+
+8. Regionų plėtros tarybos prašymu regioninio atliekų prevencijos ir tvarkymo plano priemonių vykdytojai regionų plėtros tarybai teikia informaciją apie šio plano priemonių, už kurių vykdymą jie atsakingi, vykdymą. Regiono plėtros taryba, apibendrinusi iš regioninio atliekų prevencijos ir tvarkymo plano priemonių vykdytojų gautą informaciją apie patvirtinto regioninio atliekų prevencijos ir tvarkymo plano priemonių, užtikrinančių Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą, ją Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikia Aplinkos apsaugos agentūrai.
 
 28 straipsnis. Savivaldybių atliekų prevencijos ir tvarkymo planai
 
-1. Savivaldybių atliekų prevencijos ir tvarkymo planuose turi būti nustatytos priemonės, užtikrinančios Valstybiniame atliekų prevencijos ir tvarkymo plane bei regioniniuose atliekų prevencijos ir tvarkymo planuose nustatytų užduočių įgyvendinimą.
+1. Savivaldybių atliekų prevencijos ir tvarkymo planuose numatomos priemonės, užtikrinančios Nacionaliniame pažangos plane nustatytų strateginių atliekų prevencijos ir tvarkymo tikslų ir pažangos uždavinių, Valstybiniame atliekų prevencijos ir tvarkymo plane, regioniniuose atliekų prevencijos ir tvarkymo planuose nustatytų užduočių įgyvendinimą.
 
 2. Pagrindinis savivaldybių atliekų prevencijos ir tvarkymo planų tikslas – nustatyti komunalinių atliekų tvarkymo sistemų organizavimo priemones, kurios užtikrintų aplinkosaugos, techninius-ekonominius ir higienos reikalavimus atitinkančios komunalinių atliekų tvarkymo paslaugos pasiūlą visiems savivaldybės teritorijoje esantiems asmenims.
 
-3. Savivaldybių atliekų prevencijos ir tvarkymo planus rengia savivaldybės ir tvirtina savivaldybių tarybos.
+3. Savivaldybių atliekų prevencijos ir tvarkymo planus rengia savivaldybės, tvirtina savivaldybių tarybos. Savivaldybių atliekų prevencijos ir tvarkymo planai Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka derinami su suinteresuotomis institucijomis ir visuomene.
 
-4. Savivaldybių atliekų prevencijos ir tvarkymo planuose turi būti numatytos priemonės į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti.
+4. Savivaldybių atliekų prevencijos ir tvarkymo planuose turi būti numatytos priemonės ir uždaviniai:
 
-5. Detalesnius savivaldybių atliekų prevencijos ir tvarkymo planų reikalavimus nustato Aplinkos ministerija.
+1) į sąvartynus vežamų biologiškai skaidžių atliekų kiekiui mažinti ir priemonės, užtikrinančios, kad sąvartynuose nebūtų šalinamos perdirbti ar kitaip panaudoti tinkamos atliekos;
+
+2) kovai su visų rūšių šiukšlinimu, įskaitant jo prevencijos ir visų rūšių šiukšlių valymo priemones;
+
+3) kovai su maisto švaistymu skirtos ir maisto atliekų prevenciją skatinančios priemonės.
+
+5. Konkrečius savivaldybių atliekų prevencijos ir tvarkymo planų sudėties, rengimo ir skelbimo reikalavimus nustato aplinkos ministras.
 
 6. Savivaldybių atliekų prevencijos ir tvarkymo planų vykdymo laikotarpis turi sutapti su Valstybinio atliekų prevencijos ir tvarkymo plano vykdymo laikotarpiu.
 
-7. Už patvirtintų savivaldybių atliekų prevencijos ir tvarkymo planų priemonių įgyvendinimą, už savivaldybės teritorijoje esančių komunalinių atliekų ir atliekų, kurių turėtojo nustatyti neįmanoma arba kuris neegzistuoja, sutvarkymo organizavimą atsakinga savivaldybės vykdomoji institucija.
+7. Už patvirtintų savivaldybių atliekų prevencijos ir tvarkymo planų priemonių įgyvendinimą, savivaldybės teritorijoje esančių komunalinių atliekų ir atliekų, kurių turėtojo nustatyti neįmanoma arba kuris neegzistuoja, sutvarkymo organizavimą atsakinga savivaldybės vykdomoji institucija.
 
-8. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka savivaldybė teikia Aplinkos apsaugos departamentui informaciją apie įstatymuose ir kituose teisės aktuose savivaldybėms nustatytų reikalavimų ir Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių vykdymą atliekų tvarkymo srityje.
+8. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka savivaldybės teikia Aplinkos apsaugos agentūrai informaciją apie įstatymuose ir kituose teisės aktuose savivaldybėms nustatytų reikalavimų ir Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių vykdymą atliekų tvarkymo srityje.
 
 Skirsnio pakeitimai:
 [Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 septintasis skirsnis
 komunalinių atliekų tvarkymo sistemos
@@ -847,17 +994,22 @@ Straipsnio punkto pakeitimai:
 
 9. Savivaldybių komunalinių atliekų tvarkymo sistemose gali būti tvarkomos visos atliekos, išskyrus atliekas įmonių, kurių leidimuose nustatyti atliekų tvarkymo reikalavimai negali būti įvykdyti šiose sistemose.
 
-10. Komunalinių atliekų tvarkymas turi būti organizuojamas taip, kad skatintų atliekas naudoti ir perdirbti. Visiems komunalinių atliekų turėtojams, neimant papildomo mokesčio, išskyrus nustatytą vietinę rinkliavą už komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų tvarkymą (toliau – rinkliava) ar kitą įmoką už komunalinių atliekų surinkimą iš atliekų turėtojų ir komunalinių atliekų tvarkymą, turi būti:
+10. Komunalinių atliekų tvarkymas turi būti organizuojamas taip, kad skatintų atliekas paruošti naudoti pakartotinai ir perdirbti. Visiems komunalinių atliekų turėtojams, neimant papildomo mokesčio, išskyrus nustatytą vietinę rinkliavą už komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų tvarkymą (toliau – rinkliava) ar kitą įmoką už komunalinių atliekų surinkimą iš atliekų turėtojų ir komunalinių atliekų tvarkymą, turi būti:
 
 1) užtikrintas aprūpinimas mišrių komunalinių atliekų surinkimo priemonėmis;
 
 2) užtikrintas aprūpinimas biologiškai skaidžių atliekų sutvarkymo priemonėmis;
 
-3) užtikrintas aprūpinimas antrinių žaliavų (popieriaus ir kartono, stiklo, plastiko, metalo, įskaitant pakuočių atliekas) rūšiavimo jų susidarymo vietose priemonėmis;
+3) užtikrintas aprūpinimas antrinių žaliavų (popieriaus ir kartono, stiklo, plastiko, metalų, įskaitant pakuočių atliekas) rūšiavimo jų susidarymo vietose priemonėmis;
 
-4) užtikrinta galimybė atiduoti buityje susidarančias statybos ir griovimo atliekas, baldų, elektros ir elektroninės įrangos, naudotų padangų ir kitas komunalines atliekas;
+4) užtikrinta galimybė atiduoti buityje susidarančias statybines atliekas ir naudotų padangų atliekas;
 
-5) užtikrinta galimybė atiduoti buityje susidarančias pavojingas atliekas (išskyrus baterijų ir akumuliatorių atliekas). Savivaldybės privalo užtikrinti, kad jų organizuojamos komunalinių atliekų tvarkymo sistemos neatsisakytų priimti baterijų ir akumuliatorių atliekų iš gyventojų.
+5) užtikrinta galimybė atiduoti baldų, elektros ir elektroninės įrangos, baterijų ir akumuliatorių ir kitas komunalines atliekas. Savivaldybės privalo užtikrinti, kad jų organizuojamos komunalinių atliekų tvarkymo sistemos neatsisakytų priimti baterijų ir akumuliatorių atliekų iš gyventojų;
+
+6) užtikrinta galimybė atiduoti buityje susidarančias pavojingąsias atliekas (išskyrus baterijų ir akumuliatorių atliekas). Pavojingosios atliekos turi būti tvarkomos pagal šio Įstatymo 3 ir 41 straipsnių reikalavimus, siekiant, kad pavojingosiomis atliekomis nebūtų užterštos kitos komunalinės atliekos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 11. Savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius atrenka komunalinių atliekų tvarkymo paslaugą teikiančius atliekų tvarkytojus įstatymų ir kitų teisės aktų nustatyta tvarka.
 
@@ -883,7 +1035,9 @@ Straipsnio dalies pakeitimai:
 
 3) atskirai rinkti antrines žaliavas (esančias komunalinėse atliekose) iš įmonių, įstaigų ir organizacijų į specialius konteinerius ir (ar) naudojant kitas surinkimo priemones;
 
-4) įrengti didelių gabaritų atliekų (baldų, statybos ir griovimo, elektros ir elektroninės įrangos atliekų, naudotų padangų, pavojingų buitinių atliekų ir kt.) surinkimo aikšteles ir organizuoti didelių gabaritų atliekų surinkimą kitais būdais;
+4) užtikrinti buityje susidarančių statybinių atliekų (medienos, mineralinių atliekų (pavyzdžiui, betono, plytų, keramikos ir kt.), metalų, stiklo, plastiko, gipso) rūšiavimo galimybę ir atskirą surinkimą, įrengti didelių gabaritų atliekų (baldų, statybinių, elektros ir elektroninės įrangos atliekų, naudotų padangų, pavojingųjų buitinių atliekų ir kt.) surinkimo aikšteles ir organizuoti didelių gabaritų atliekų surinkimą kitais būdais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 5) užtikrinti buityje susidarančių pavojingų atliekų (išskyrus baterijų ir akumuliatorių atliekas) atskirą surinkimą ir kad jų organizuojamose komunalinių atliekų tvarkymo sistemose nebūtų atsisakoma iš gyventojų priimti baterijų ir akumuliatorių atliekas;
 
@@ -996,7 +1150,9 @@ ATLIEKŲ TVARKYMO EKONOMINĖS IR FINANSINĖS PRIEMONĖS
 
 32 straipsnis. Principas „teršėjas moka“
 
-1. Atliekų tvarkymo srityje taikomas principas „teršėjas moka“, kuris reiškia, kad atliekų tvarkymo išlaidas turi apmokėti pirminis atliekų darytojas arba dabartinis ar ankstesnis atliekų turėtojas ir (ar) produktų, dėl kurių naudojimo susidaro atliekos, gamintojas ar importuotojas.
+1. Atliekų tvarkymo srityje taikomas principas „teršėjas moka“, kuris reiškia, kad atliekų tvarkymo išlaidas, įskaitant išlaidas, patirtas reikiamai atliekų tvarkymo infrastruktūrai įrengti ir jai eksploatuoti, turi apmokėti pirminis atliekų darytojas arba dabartinis ar ankstesnis atliekų turėtojas ir (ar) produktų, dėl kurių naudojimo susidaro atliekos, gamintojas ir (ar) importuotojas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 2. Mokesčio už aplinkos teršimą įstatymas nustato mokestį už aplinkos teršimą gaminių ir (ar) pakuotės atliekomis.
 
@@ -1007,9 +1163,10 @@ Straipsnio pakeitimai:
 
 Atliekų tvarkymo papildomi finansavimo šaltiniai:
 
-1) Atliekų tvarkymo programos lėšos;
+1) Atliekų prevencijos ir tvarkymo programos lėšos;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1841](../../pakeitimai/2015/XII-1841.md), 2015-06-23, paskelbta TAR 2015-06-29, i. k. 2015-10371
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 2) valstybės biudžetas ir savivaldybių biudžetai;
 
@@ -1024,34 +1181,31 @@ Straipsnio punkto pakeitimai:
 Straipsnio pakeitimai:
 [Nr. IX-1615](../../pakeitimai/2003/IX-1615.md), 2003-06-10, Žin., 2003, Nr. 61-2768 (2003-06-27)
 
-34 straipsnis. Atliekų tvarkymo programa
+34 straipsnis. Atliekų prevencijos ir tvarkymo programa
 
-1. Atliekų tvarkymo programa (toliau – Programa) sudaroma atliekų tvarkymo finansavimo galimybėms padidinti.
+1. Atliekų prevencijos ir tvarkymo programa (toliau – Programa) sudaroma atliekų prevencijos ir tvarkymo sistemos finansavimo galimybėms padidinti.
 
-2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą apmokestinamųjų gaminių ir pakuotės atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis, taip pat lėšos, gautos pagal šio Įstatymo 341 straipsnio 7 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 2 dalyje ir 3412 straipsnio 2 dalyje nurodytus dokumentus, užtikrinančius atliekų tvarkymo finansavimą.
+2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą gaminių ir pakuočių atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis, taip pat lėšos, gautos pagal šio Įstatymo 341 straipsnio 7 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 2 dalyje, 3412 straipsnio 2 dalyje, 3416 straipsnio 2 dalyje ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 51 dalyje nurodytus dokumentus, užtikrinančius atliekų tvarkymo finansavimą.
 
-3. Programos lėšos naudojamos finansuoti:
+3. Programos lėšos skiriamos finansuoti:
 
-1) atliekų tvarkymo sistemų kūrimą, funkcionavimą ir vystymą, įskaitant ir investicinių projektų įgyvendinimą;
+1) atliekų prevencijos, tvarkymo, apskaitos ir kontrolės sistemų kūrimui, funkcionavimui ir vystymui, įskaitant investicinių projektų įgyvendinimą, dotacijas savivaldybėms ir subsidijas ūkio subjektams;
 
-2) visuomenės ir savivaldybių darbuotojų mokymą, švietimą ir informavimą atliekų tvarkymo klausimais – ne daugiau kaip 5 procentai Programos metinių įplaukų;
+2) valstybinių aplinkos apsaugos institucijų ir savivaldybių, kitų subjektų, veikiančių atliekų prevencijos ir tvarkymo srityje, darbuotojų, ūkio subjektų mokymui, visuomenės švietimui ir informavimui žiedinės ekonomikos, atliekų prevencijos, tvarkymo, apskaitos ir kontrolės klausimais;
 
-3) atliekų tvarkymo sistemų kūrimą, funkcionavimą ir vystymą, teikiant dotacijas savivaldybėms ir subsidijas ūkio subjektams;
+3) mokslo tiriamiesiems darbams, žiedinės ekonomikos, atliekų prevencijos ir tvarkymo srities taikomiesiems moksliniams tyrimams, aplinkos taršos atliekomis tyrimams ir stebėsenai, atliekų prevencijos ir tvarkymo strateginių dokumentų rengimui;
 
-4) Programos lėšų ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių ir pakuotės atliekomis ir mokesčio už aplinkos teršimą sąvartyne šalinamomis atliekomis administravimo priemones.
+4) Programos, atliekų prevencijos ir tvarkymo valstybės politikos, aplinkos apsaugos valstybinės kontrolės įgyvendinimo ir administravimo priemonėms;
 
-4. Programos lėšos naudojamos einamaisiais biudžetiniais metais šio straipsnio 3 dalyje numatytoms priemonėms finansuoti, o jeigu nėra galimybės, – perkeliamos į kitus biudžetinius metus.
-TAR pastaba. Pripažinti, kad Lietuvos Respublikos atliekų tvarkymo įstatymo 34 straipsnio (2015 m. birželio 23 d. redakcija; TAR, 2015-06-29, Nr. 10371) 4 dalis prieštarauja Lietuvos Respublikos Konstitucijos 129 straipsniui, 131 straipsnio 2 dalies nuostatai, kad negalima mažinti įstatymų numatytų išlaidų, kol tie įstatymai nepakeisti.
-Straipsnio dalies pakeitimai:
-[Nr. KT187-N15/2020](../../pakeitimai/2020/KT187-N15_2020--atlieku-tvarkymo-istatymas-viii-787.md), 2020-11-03, paskelbta TAR 2020-11-04, i. k. 2020-23045
+5) atliekų sutvarkymui ekstremaliojo įvykio arba ekstremaliosios situacijos dėl taršos atliekomis atveju, lėšas išieškant regreso (atgręžtinio reikalavimo) teise iš atliekų turėtojo arba atliekų darytojo, vadovaujantis principu „teršėjas moka“, ir (arba), iki bus gautas finansavimas, vadovaujantis šio Įstatymo 11 straipsniu.
 
-5. Savivaldybės ir ūkio subjektai, įgyvendindami atliekų tvarkymo sistemų kūrimo, funkcionavimo ir vystymo projektus, Programos lėšas naudoja vadovaudamiesi Lietuvos Respublikos viešųjų pirkimų įstatymu.
+4. Programos lėšos naudojamos šio straipsnio 3 dalyje numatytoms einamųjų metų ar tęstinėms priemonėms finansuoti.
 
-6. Programos lėšų naudojimo tvarką, finansuojamų priemonių tikslus, uždavinius, siekiamus rezultatus, paraiškų pateikimo ir vertinimo kriterijus, subsidijų ir dotacijų teikimo tvarką nustato Aplinkos ministerija.
+5. Programos priemonių vykdytojai programos lėšomis prekes, paslaugas ir darbus perka vadovaudamiesi Lietuvos Respublikos viešųjų pirkimų įstatymu arba Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymu. Programos priemonių vykdytojai, kurie nėra perkančiosios organizacijos pagal Viešųjų pirkimų įstatymą ir nėra perkantieji subjektai pagal Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymą, Programos lėšas naudoja vadovaudamiesi aplinkos ministro nustatyta pirkimų vykdymo tvarka.
 
-7. Programos lėšas administruoja Aplinkos ministerijos įgaliota institucija.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-584](../../pakeitimai/2017/XIII-584.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11952
+6. Programos lėšų administravimo, naudojimo ir kontrolės tvarką, finansuojamų priemonių tikslus, uždavinius, siekiamus rezultatus, vykdytojus nustato aplinkos ministras. Konkrečių finansuojamų priemonių paraiškų teikimo ir vertinimo, atrankos ir sutarčių sudarymo, projektų įgyvendinimo, atsiskaitymo ir lėšų, skirtų projektui, išmokėjimo reikalavimus ir tvarką nustato Aplinkos ministerijos įgaliota institucija.
+
+7. Programos įgyvendinimą koordinuoja Aplinkos ministerija, Programos lėšas administruoja Aplinkos ministerijos įgaliota institucija.
 
 Straipsnio pakeitimai:
 [Nr. X-279](../../pakeitimai/2005/X-279.md), 2005-06-28, Žin., 2005, Nr. 84-3111 (2005-07-12)
@@ -1060,6 +1214,7 @@ Straipsnio pakeitimai:
 [Nr. XI-1892](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-190 (2012-01-10)
 Straipsnio pakeitimai:
 [Nr. XII-1841](../../pakeitimai/2015/XII-1841.md), 2015-06-23, paskelbta TAR 2015-06-29, i. k. 2015-10371
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 AŠTUNTASIS1 SKIRSNIS
 ELEKTROS IR ELEKTRONINĖS ĮRANGOS ATLIEKŲ TVARKYMO YPATUMAI
@@ -1458,11 +1613,14 @@ Straipsnio dalies pakeitimai:
 
 3. Siekdami įvykdyti šio straipsnio 1 dalies 2 punkte nustatytą pareigą, baterijų ir akumuliatorių gamintojai ir importuotojai gali diegti savivaldybės organizuojamą komunalinių atliekų tvarkymo sistemą papildančias baterijų ir akumuliatorių atliekų surinkimo sistemas.
 
-4. Baterijų ir akumuliatorių gamintojams ir importuotojams draudžiama tiekti Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius, kuriuose viršijamas ūkio ministro nustatytas gyvsidabrio ir kadmio kiekis.
+4. Baterijų ir akumuliatorių gamintojams ir importuotojams draudžiama tiekti Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius, kuriuose viršijamas ekonomikos ir inovacijų ministro nustatytas gyvsidabrio ir kadmio kiekis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
-5. Baterijų ir akumuliatorių gamintojai ir importuotojai ūkio ministro nustatyta tvarka privalo ženklinti tiekiamas Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius.
+5. Baterijų ir akumuliatorių gamintojai ir importuotojai ekonomikos ir inovacijų ministro nustatyta tvarka privalo ženklinti tiekiamas Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 6. Pramoninių ir automobiliams skirtų baterijų ir akumuliatorių gamintojai ir importuotojai gali susitarti su šių baterijų ir akumuliatorių vartotojais pramoninių ir automobiliams skirtų baterijų ir akumuliatorių atliekų tvarkymą finansuoti kitaip, negu nurodyta šio straipsnio 1 dalyje. Tokie susitarimai turi užtikrinti, kad pramoninių ir automobiliams skirtų baterijų ir akumuliatorių atliekos bus surinktos ir sutvarkytos laikantis šio Įstatymo ir kitų teisės aktų reikalavimų.
 
@@ -1934,7 +2092,9 @@ Papildyta straipsnio punktu:
 
 1) gaminių ir (ar) pakuočių atliekas naudoja (perdirba) taikydami aplinkos ministro nustatytus atliekų tvarkymo geriausiai prieinamus gamybos būdus, tai yra veiksmingiausias šioje pramonės šakoje išplėtotas atliekų tvarkymo technologijas, nekenkiančias visuomenės sveikatai ir aplinkai arba, jeigu poveikio neįmanoma išvengti, darančias kuo mažesnę įtaką visuomenės sveikatai ir aplinkai;
 
-2) pagal tarptautinių ir (ar) nacionalinių standartų reikalavimus technologinio proceso metu iš gaminių ar pakuočių atliekų pagamina produktą, kuris turi paklausą ar rinką, yra visuotinai naudojamas konkretiems tikslams ir žymimas prekių kodu pagal Kombinuotosios nomenklatūros versiją, patvirtintą 2010 m. spalio 5 d. Europos Komisijos reglamentu (ES) Nr. 861/2010 (OL 2010 L 284, p. 1);
+2) pagal tarptautinių ir (ar) nacionalinių standartų reikalavimus technologinio proceso metu iš gaminių ar pakuočių atliekų pagamina produktą, kuris turi paklausą ar rinką, yra visuotinai naudojamas konkretiems tikslams ir žymimas prekių kodu pagal Kombinuotosios nomenklatūros versiją, patvirtintą 2010 m. spalio 5 d. Europos Komisijos reglamentu (ES) Nr. 861/2010, su visais pakeitimais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 3) savo teritorijoje, kurioje gaminių ir (ar) pakuočių atliekos naudojamos (perdirbamos), turi įrengtą metrologiškai patikrintą ir galiojantį metrologinės patikros sertifikatą turintį svėrimo įrenginį (toliau šiame straipsnyje – svėrimo įrenginys);
 
@@ -1942,7 +2102,9 @@ Papildyta straipsnio punktu:
 
 5. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi tie gaminių ir (ar) pakuočių atliekų eksportuotojai, kurie, be kitų šiame Įstatyme nustatytų reikalavimų atliekų išvežimo veiklai, atitinka šiuos reikalavimus:
 
-1) pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1013/2006 dėl atliekų vežimo (OL 2006 L 190, p. 1) nustatytus reikalavimus turi teisę išvežti gaminių ir (ar) pakuočių atliekas;
+1) pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1013/2006 dėl atliekų vežimo su visais pakeitimais nustatytus reikalavimus turi teisę išvežti gaminių ir (ar) pakuočių atliekas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 2) atlieka pradinį gaminių atliekų apdorojimą ir išveža panaudoti (perdirbti) jų sudedamąsias medžiagas ar dalis į valstybes nares arba į valstybes nares išveža panaudoti (perdirbti) neapdorotas gaminių atliekas, arba į valstybes nares išveža panaudoti (perdirbti) pakuočių atliekas;
 
@@ -2102,34 +2264,32 @@ atliekų tvarkymo įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1994 m. gruodžio 20 d. Europos Parlamento ir Tarybos direktyva 94/62/EB dėl pakuočių ir pakuočių atliekų (OL 2004 m. specialusis leidimas, 13 skyrius, 13 tomas, p. 349) su paskutiniais pakeitimais, padarytais 2005 m. kovo 9 d. Europos Parlamento ir Tarybos direktyva Nr. 2005/20/EB (OL 2005 L 70, p. 17).
+1. 1994 m. gruodžio 20 d. Europos Parlamento ir Tarybos direktyva 94/62/EB dėl pakuočių ir pakuočių atliekų su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/852.
 
-2. 1996 m. rugsėjo 24 d. Tarybos direktyva 96/61/EB dėl taršos integruotos prevencijos ir kontrolės (OL 2004 m. specialusis leidimas, 15 skyrius, 3 tomas, p. 80) su paskutiniais pakeitimais, padarytais 2006 m. sausio 18 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 166/2006 (OL 2006 L 33, p. 1).
+2. 1996 m. rugsėjo 24 d. Tarybos direktyva 96/61/EB dėl taršos integruotos prevencijos ir kontrolės su paskutiniais pakeitimais, padarytais 2006 m. sausio 18 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 166/2006.
 
-3. 1999 m. balandžio 26 d. Tarybos direktyva 1999/31/EB dėl atliekų sąvartynų (OL 2004 m. specialusis leidimas, 15 skyrius, 4 tomas, p. 228) su paskutiniais pakeitimais, padarytais 2003 m. rugsėjo 29 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 1882/2003 (OL 2004 m. specialusis leidimas, 1 skyrius, 4 tomas, p. 447).
+3. 1999 m. balandžio 26 d. Tarybos direktyva 1999/31/EB dėl atliekų sąvartynų su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/850.
 
-4. 2000 m. rugsėjo 18 d. Europos Parlamento ir Tarybos direktyva 2000/53/EB dėl eksploatuoti netinkamų transporto priemonių (OL 2004 m. specialusis leidimas, 15 skyrius, 5 tomas, p. 224) su paskutiniais pakeitimais, padarytais 2005 m. rugsėjo 20 d. Tarybos sprendimu 2005/673/EB (OL 2005 L 254, p. 69).
+4. 2000 m. rugsėjo 18 d. Europos Parlamento ir Tarybos direktyva 2000/53/EB dėl eksploatuoti netinkamų transporto priemonių su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/849.
 
-5. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos direktyva 2012/19/ES dėl elektros ir elektroninės įrangos atliekų (OL 2012 L 197, p. 38).
+5. 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1013/2006 dėl atliekų vežimo su visais pakeitimais.
 
-6. 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1013/2006 dėl atliekų vežimo (OL 2006 L 190, p. 1) su paskutiniais pakeitimais, padarytais 2010 m. gegužės 12 d. Komisijos reglamentu (ES) Nr. 413/2010 (OL 2010 L 119, p. 1).
+6. 2006 m. rugsėjo 6 d. Europos Parlamento ir Tarybos direktyva 2006/66/EB dėl baterijų ir akumuliatorių bei baterijų ir akumuliatorių atliekų ir Direktyvos 91/157/EEB panaikinimo su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/849.
 
-7. 2006 m. rugsėjo 6 d. Europos Parlamento ir Tarybos direktyva 2006/66/EB dėl baterijų ir akumuliatorių bei baterijų ir akumuliatorių atliekų ir Direktyvos 91/157/EEB panaikinimo (OL 2006 L 266, p. 1).
+7. 2008 m. lapkričio 19 d. Europos Parlamento ir Tarybos direktyva 2008/98/EB dėl atliekų ir panaikinanti kai kurias direktyvas su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/851.
 
-8. 2008 m. lapkričio 19 d. Europos Parlamento ir Tarybos direktyva 2008/98/EB dėl atliekų ir panaikinanti kai kurias direktyvas (OL 2008 L 312, p. 1).
+8. 2009 m. balandžio 23 d. Europos Parlamento ir Tarybos direktyva 2009/31/EB dėl anglies dioksido geologinio saugojimo, iš dalies keičianti Tarybos direktyvą 85/337/EEB, direktyvas 2000/60/EB, 2001/80/EB, 2004/35/EB, 2006/12/EB, 2008/1/EB ir Reglamentą (EB) Nr. 1013/2006.
 
-9. 2009 m. balandžio 23 d. Europos Parlamento ir Tarybos direktyva 2009/31/EB dėl anglies dioksido geologinio saugojimo, iš dalies keičianti Tarybos direktyvą 85/337/EEB, direktyvas 2000/60/EB, 2001/80/EB, 2004/35/EB, 2006/12/EB, 2008/1/EB ir Reglamentą (EB) Nr. 1013/2006 (OL 2009 L 140, p. 114).
+9. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos direktyva 2012/19/ES dėl elektros ir elektroninės įrangos atliekų su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/849.
 
-10. 2014 m. gruodžio 18 d. Komisijos reglamentas (ES) Nr. 1357/2014, kuriuo pakeičiamas Europos Parlamento ir Tarybos direktyvos 2008/98/EB dėl atliekų ir panaikinančios kai kurias direktyvas III priedas (OL 2014 L 365, p. 89).
-Papildyta punktu:
-[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+10. 2014 m. gruodžio 18 d. Komisijos reglamentas (ES) Nr. 1357/2014, kuriuo pakeičiamas Europos Parlamento ir Tarybos direktyvos 2008/98/EB dėl atliekų ir panaikinančios kai kurias direktyvas III priedas.
 
- Įstatymas papildytas priedu:
-[Nr. IX-2214](../../pakeitimai/2004/IX-2214.md), 2004-04-29, Žin., 2004, Nr. 73-2544 (2004-04-30)
+11. 2019 m. gegužės 3 d. Komisijos deleguotasis sprendimas (ES) 2019/1597, kuriuo, siekiant vienodo maisto atliekų kiekio matavimo, Europos Parlamento ir Tarybos direktyva 2008/98/EB papildoma nuostatomis dėl bendros metodikos ir būtiniausiųjų kokybės reikalavimų.
+
+12. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/904 dėl tam tikrų plastikinių gaminių poveikio aplinkai mažinimo.
+
 Priedo pakeitimai:
-[Nr. X-1605](../../pakeitimai/2008/X-1605.md), 2008-06-17, Žin., 2008, Nr. 76-2999 (2008-07-05)
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
-[Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
 Pakeitimai:
 
@@ -2344,3 +2504,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 4 straipsnio pakei
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT187-N15/2020](../../pakeitimai/2020/KT187-N15_2020--atlieku-tvarkymo-istatymas-viii-787.md), 2020-11-03, paskelbta TAR 2020-11-04, i. k. 2020-23045
 Dėl Lietuvos Respublikos įstatymų, kuriais reguliuojamas tam tikrų programų, fondų arba institucijų finansavimas, nuostatų atitikties Lietuvos Respublikos Konstitucijai
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 1, 2, 3, 3-1, 3-2, 4, 7, 11-1, 12-1, 18-2, 22, 30, 32, 33, 34, 34-1, 34-2, 34-3, 34-4, 34-7, 34-8, 34-15, 34-18, 34-23, 34-25, 34-26, 34-28, 34-31 straipsnių, šeštojo skirsnio, 5 priedo pakeitimo ir Įstatymo papildymo 32-1 straipsniu ir antruoju-2 skirsniu įstatymas
