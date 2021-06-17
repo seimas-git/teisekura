@@ -1440,6 +1440,10 @@ Straipsnio dalies pakeitimai:
 
 2) užtikrinti antrinių žaliavų rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
 
+21) užtikrinti biologiškai skaidžių atliekų rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
+Papildyta straipsnio punktu:
+[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
 3) atskirai rinkti antrines žaliavas (esančias komunalinėse atliekose) iš įmonių, įstaigų ir organizacijų į specialius konteinerius ir (ar) naudojant kitas surinkimo priemones;
 
 4) užtikrinti buityje susidarančių statybinių atliekų (medienos, mineralinių atliekų (pavyzdžiui, betono, plytų, keramikos ir kt.), metalų, stiklo, plastiko, gipso) rūšiavimo galimybę ir atskirą surinkimą, įrengti didelių gabaritų atliekų (baldų, statybinių, elektros ir elektroninės įrangos atliekų, naudotų padangų, pavojingųjų buitinių atliekų ir kt.) surinkimo aikšteles ir organizuoti didelių gabaritų atliekų surinkimą kitais būdais;
