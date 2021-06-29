@@ -1594,7 +1594,9 @@ KOMANDIRUOTŲ DARBUOTOJŲ DARBO SANTYKIŲ YPATUMAI
 4. Kai faktinė komandiruotės trukmė viršija 12 mėnesių, šio straipsnio 1 dalyje nurodytam darbuotojui, neatsižvelgiant į teisę, taikytiną darbo sutarčiai ar darbo santykiams, taikomos šio straipsnio 2 dalyje nurodytos sąlygos bei visos kitos šio kodekso ir kitų darbo santykius reglamentuojančių Lietuvos Respublikos norminių teisės aktų, įskaitant nacionalines (tarpšakines), teritorines ir šakos (gamybos, paslaugų, profesines) kolektyvines sutartis ar atskiras jų nuostatas, kurių taikymas buvo išplėstas, normos, išskyrus normas dėl darbo sutarties sudarymo ir pasibaigimo sąlygų bei susitarimų dėl nekonkuravimo sąlygų.
 TAR pastaba. Jeigu komandiruotė prasidėjo iki įstatymo Nr. XIII-2888 įsigaliojimo (2020-07-30), šiuo įstatymu keičiamo Darbo kodekso 108 straipsnio 4 dalyje nustatytu atveju komandiruotės trukmė pradedama skaičiuoti nuo šio įstatymo įsigaliojimo. Komandiruočių laikotarpiai, buvę iki šio įstatymo įsigaliojimo, neįskaitomi į bendrą faktinės komandiruotės trukmę.
 
-5. Jeigu užsienio valstybės jurisdikcijai priklausantis darbdavys Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka pateikia Valstybinės darbo inspekcijos teritoriniam skyriui motyvuotą pranešimą dėl šio straipsnio 4 dalyje numatyto laikotarpio pratęsimo, kol faktinė komandiruotės trukmė neviršija 12 mėnesių, šis laikotarpis pratęsiamas, tačiau neviršijant 18 mėnesių faktinės komandiruotės trukmės.
+5. Jeigu užsienio valstybės jurisdikcijai priklausantis darbdavys Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka pateikia Valstybinei darbo inspekcijai motyvuotą pranešimą dėl šio straipsnio 4 dalyje numatyto laikotarpio pratęsimo, kol faktinė komandiruotės trukmė neviršija 12 mėnesių, šis laikotarpis pratęsiamas, tačiau neviršijant 18 mėnesių faktinės komandiruotės trukmės.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-457](../pakeitimai/2021/XIV-457.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15454
 
 6. Šio straipsnio 1 dalies 3 punkte nurodytam darbuotojui, neatsižvelgiant į faktinę komandiruotės trukmę, taikomos šio kodekso 75 straipsnio nuostatos, užtikrinančios nediskriminavimo principo taikymą laikinajam darbuotojui. Laikinojo darbo naudotojas informuoja laikinojo įdarbinimo įmonę apie jo taikomas darbo sąlygas ir darbo užmokestį tiek, kiek toms sąlygoms taikomas šio kodekso 75 straipsnis.
 
@@ -1621,9 +1623,10 @@ Straipsnio pakeitimai:
 
 109 straipsnis. Užsienio darbdavio darbuotojų darbo sąlygų užtikrinimas
 
-1. Užsienio valstybės jurisdikcijai priklausantis darbdavys, komandiruojantis darbuotoją laikinai dirbti Lietuvos Respublikos teritorijoje ilgesniam kaip trisdešimt dienų laikotarpiui arba dirbti statybos darbų, nustatytų Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka iš anksto informuoja komandiruojamo darbuotojo darbo funkcijos atlikimo vietos Valstybinės darbo inspekcijos teritorinį skyrių apie šiam darbuotojui taikomas šio kodekso 108 straipsnio 2 dalies 1–9 punktuose nustatytas sąlygas.
+1. Užsienio valstybės jurisdikcijai priklausantis darbdavys, komandiruojantis darbuotoją laikinai dirbti Lietuvos Respublikos teritorijoje ilgesniam kaip trisdešimties dienų laikotarpiui arba dirbti statybos darbų, nustatytų Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka apie tai ne vėliau kaip iki šio darbuotojo darbo Lietuvos Respublikos teritorijoje pradžios informuoja Valstybinę darbo inspekciją.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2888](../pakeitimai/2020/XIII-2888.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10789
+[Nr. XIV-457](../pakeitimai/2021/XIV-457.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15454
 
 2. Su komandiruotu darbuotoju susijusius dokumentus darbdaviai privalo turėti darbo funkcijos atlikimo vietoje visą komandiruotės laikotarpį ir nedelsdami pateikti kompetentingoms institucijoms šių prašymu.
 
@@ -3992,41 +3995,40 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1991 m. birželio 25 d. Tarybos direktyva 91/383/EEB, pateikianti papildomas priemones, skatinančias gerinti terminuotuose arba laikinuose darbo santykiuose esančių darbuotojų saugą ir sveikatą darbe (OL 2004 m. specialusis leidimas, 5 skyrius, 1 tomas, p. 418), su paskutiniais pakeitimais, padarytais 2007 m. birželio 20 d. Europos Parlamento ir Tarybos direktyva 2007/30/EB (OL 2007 L 165, p. 21).
+1. 1991 m. birželio 25 d. Tarybos direktyva 91/383/EEB, pateikianti papildomas priemones, skatinančias gerinti terminuotuose arba laikinuose darbo santykiuose esančių darbuotojų saugą ir sveikatą darbe, su paskutiniais pakeitimais, padarytais 2007 m. birželio 20 d. Europos Parlamento ir Tarybos direktyva 2007/30/EB.
 
-2. 1991 m. spalio 14 d. Tarybos direktyva 91/533/EEB dėl darbdavio pareigos informuoti darbuotojus apie galiojančias sutarties arba darbo santykių sąlygas (OL 2004 m. specialusis leidimas, 5 skyrius, 2 tomas, p. 3).
+2. 1991 m. spalio 14 d. Tarybos direktyva 91/533/EEB dėl darbdavio pareigos informuoti darbuotojus apie galiojančias sutarties arba darbo santykių sąlygas.
 
-3. 1996 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 96/71/EB dėl darbuotojų komandiravimo paslaugų teikimo sistemoje (OL 2004 m. specialusis leidimas, 5 skyrius, 2 tomas, p. 431) su paskutiniais pakeitimais, padarytais 2018 m. birželio 28 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/957 (OL 2018 L 173, p. 16).
-Punkto pakeitimai:
-[Nr. XIII-2888](../pakeitimai/2020/XIII-2888.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10789
+3. 1996 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 96/71/EB dėl darbuotojų komandiravimo paslaugų teikimo sistemoje su paskutiniais pakeitimais, padarytais 2018 m. birželio 28 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/957.
 
-4. 1997 m. gruodžio 15 d. Tarybos direktyva 97/81/EB dėl Bendrojo susitarimo dėl darbo ne visą darbo dieną, kurį sudarė Europos pramonės ir darbdavių konfederacijų sąjunga (UNICE), Europos įmonių, kuriose dalyvauja valstybė, centras (CEEP) ir Europos profesinių sąjungų konfederacija (ETUC) (OL 2004 m. specialusis leidimas, 5 skyrius, 3 tomas, p. 267).
+4. 1997 m. gruodžio 15 d. Tarybos direktyva 97/81/EB dėl Bendrojo susitarimo dėl darbo ne visą darbo dieną, kurį sudarė Europos pramonės ir darbdavių konfederacijų sąjunga (UNICE), Europos įmonių, kuriose dalyvauja valstybė, centras (CEEP) ir Europos profesinių sąjungų konfederacija (ETUC), su paskutiniais pakeitimais, padarytais 1998 m. balandžio 7 d. Tarybos direktyva 98/23/EB dėl Direktyvos 97/81/EB dėl Bendrojo susitarimo dėl darbo ne visą darbo dieną, kurį sudarė Europos pramonės ir darbdavių konfederacijų sąjunga (UNICE), Europos įmonių, kuriose dalyvauja valstybė, centras (CEEP) ir Europos profesinių sąjungų konfederacija (ETUC), taikymo išplėtimo Jungtinei Didžiosios Britanijos ir Šiaurės Airijos Karalystei.
 
-5. 1998 m. liepos 20 d. Tarybos direktyva 98/59/EB dėl valstybių narių įstatymų, susijusių su kolektyviniu atleidimu iš darbo, suderinimo (OL 2004 m. specialusis leidimas, 5 skyrius, 3 tomas, p. 327).
+5. 1998 m. liepos 20 d. Tarybos direktyva 98/59/EB dėl valstybių narių įstatymų, susijusių su kolektyviniu atleidimu iš darbo, suderinimo su paskutiniais pakeitimais, padarytais 2015 m. spalio 6 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/1794.
 
-6. 1999 m. birželio 28 d. Tarybos direktyva 1999/70/EB dėl Europos profesinių sąjungų konfederacijos (ETUC), Europos pramonės ir darbdavių konfederacijų sąjungos (UNICE) ir Europos įmonių, kuriose dalyvauja valstybė, centro (CEEP) bendrojo susitarimo dėl darbo pagal terminuotas sutartis (OL 2004 m. specialusis leidimas, 5 skyrius, 3 tomas, p. 368).
+6. 1999 m. birželio 28 d. Tarybos direktyva 1999/70/EB dėl Europos profesinių sąjungų konfederacijos (ETUC), Europos pramonės ir darbdavių konfederacijų sąjungos (UNICE) ir Europos įmonių, kuriose dalyvauja valstybė, centro (CEEP) bendrojo susitarimo dėl darbo pagal terminuotas sutartis.
 
-7. 2000 m. birželio 29 d. Tarybos direktyva 2000/43/EB, įgyvendinanti vienodo požiūrio principą asmenims nepriklausomai nuo jų rasės arba etninės priklausomybės (OL 2004 m. specialusis leidimas, 20 skyrius, 1 tomas, p. 23).
+7. 2000 m. birželio 29 d. Tarybos direktyva 2000/43/EB, įgyvendinanti vienodo požiūrio principą asmenims nepriklausomai nuo jų rasės arba etninės priklausomybės.
 
-8. 2000 m. lapkričio 27 d. Tarybos direktyva 2000/78/EB, nustatanti vienodo požiūrio užimtumo ir profesinėje srityje bendruosius pagrindus (OL 2004 m. specialusis leidimas, 5 skyrius, 4 tomas, p. 79).
+8. 2000 m. lapkričio 27 d. Tarybos direktyva 2000/78/EB, nustatanti vienodo požiūrio užimtumo ir profesinėje srityje bendruosius pagrindus.
 
-9. 2001 m. kovo 12 d. Tarybos direktyva 2001/23/EB dėl valstybių narių įstatymų, skirtų darbuotojų teisių apsaugai įmonių, verslo arba įmonių ar verslo dalių perdavimo atveju, suderinimo (OL 2004 m. specialusis leidimas, 5 skyrius, 4 tomas, p. 98).
+9. 2001 m. kovo 12 d. Tarybos direktyva 2001/23/EB dėl valstybių narių įstatymų, skirtų darbuotojų teisių apsaugai įmonių, verslo arba įmonių ar verslo dalių perdavimo atveju, suderinimo su paskutiniais pakeitimais, padarytais 2015 m. spalio 6 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/1794.
 
-10. 2002 m. kovo 11 d. Europos Parlamento ir Tarybos direktyva 2002/14/EB dėl bendros darbuotojų informavimo ir konsultavimosi su jais sistemos sukūrimo Europos bendrijoje (OL 2004 m. specialusis leidimas, 5 skyrius, 4 tomas, p. 219).
+10. 2002 m. kovo 11 d. Europos Parlamento ir Tarybos direktyva 2002/14/EB dėl bendros darbuotojų informavimo ir konsultavimosi su jais sistemos sukūrimo Europos bendrijoje su paskutiniais pakeitimais, padarytais 2015 m. spalio 6 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/1794.
 
-11. 2003 m. lapkričio 4 d. Europos Parlamento ir Tarybos direktyva 2003/88/EB dėl tam tikrų darbo laiko organizavimo aspektų (OL 2004 m. specialusis leidimas, 5 skyrius, 4 tomas, p. 381).
+11. 2003 m. lapkričio 4 d. Europos Parlamento ir Tarybos direktyva 2003/88/EB dėl tam tikrų darbo laiko organizavimo aspektų.
 
-12. 2006 m. liepos 5 d. Europos Parlamento ir Tarybos direktyva 2006/54/EB dėl moterų ir vyrų lygių galimybių ir vienodo požiūrio į moteris ir vyrus užimtumo bei profesinės veiklos srityje principo įgyvendinimo (nauja redakcija) (OL 2006 L 204, p. 23).
+12. 2006 m. liepos 5 d. Europos Parlamento ir Tarybos direktyva 2006/54/EB dėl moterų ir vyrų lygių galimybių ir vienodo požiūrio į moteris ir vyrus užimtumo bei profesinės veiklos srityje principo įgyvendinimo (nauja redakcija).
 
-13. 2008 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2008/94/EB dėl darbuotojų apsaugos jų darbdaviui tapus nemokiam (kodifikuota redakcija) (OL 2008 L 283, p. 36).
+13. 2008 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2008/94/EB dėl darbuotojų apsaugos jų darbdaviui tapus nemokiam (kodifikuota redakcija) su paskutiniais pakeitimais, padarytais 2015 m. spalio 6 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/1794.
 
-14. 2008 m. lapkričio 19 d. Europos Parlamento ir Tarybos direktyva 2008/104/EB dėl darbo per laikinojo įdarbinimo įmones (OL 2008 L 327, p. 9).
+14. 2008 m. lapkričio 19 d. Europos Parlamento ir Tarybos direktyva 2008/104/EB dėl darbo per laikinojo įdarbinimo įmones.
 
-15. 2009 m. birželio 18 d. Europos Parlamento ir Tarybos direktyva 2009/52/EB, kuria numatomi sankcijų ir priemonių nelegaliai esančių trečiųjų šalių piliečių darbdaviams būtiniausi standartai (OL 2009 L 168, p. 24).
+15. 2009 m. birželio 18 d. Europos Parlamento ir Tarybos direktyva 2009/52/EB, kuria numatomi sankcijų ir priemonių nelegaliai esančių trečiųjų šalių piliečių darbdaviams būtiniausi standartai.
 
-16. 2010 m. kovo 8 d. Tarybos direktyva 2010/18/ES, įgyvendinanti patikslintą BUSINESSEUROPE, UEAPME, CEEP ir ETUC sudarytą Bendrąjį susitarimą dėl vaiko priežiūros atostogų ir panaikinanti Direktyvą 96/34/EB (OL 2010 L 68, p. 13).
+16. 2010 m. kovo 8 d. Tarybos direktyva 2010/18/ES, įgyvendinanti patikslintą BUSINESSEUROPE, UEAPME, CEEP ir ETUC sudarytą Bendrąjį susitarimą dėl vaiko priežiūros atostogų ir panaikinanti Direktyvą 96/34/EB.
 
-__________________
+Priedo pakeitimai:
+[Nr. XIV-457](../pakeitimai/2021/XIV-457.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15454
 
 Pakeitimai:
 
@@ -4159,3 +4161,8 @@ Lietuvos Respublikos darbo kodekso 179 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-453](../pakeitimai/2021/XIV-453.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15471
 Lietuvos Respublikos darbo kodekso 208 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-457](../pakeitimai/2021/XIV-457.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15454
+Lietuvos Respublikos darbo kodekso 108, 109, 139, 213 straipsnių ir priedo pakeitimo įstatymas
