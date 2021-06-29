@@ -387,7 +387,12 @@ Nr. VIII-2036, 2000 10 12, Žin., 2000, Nr. 92-2876 (2000 10 31)
 
 1) savivaldybių;
 
-2) valstybės.
+2) valstybės;
+
+3) mišrus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-456](../../pakeitimai/2021/XIV-456.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15474
 
 2. Sveikatos priežiūros paslaugų lygiai yra:
 
@@ -411,7 +416,9 @@ Nr. VIII-2036, 2000 10 12, Žin., 2000, Nr. 92-2876 (2000 10 31)
 Straipsnio dalies pakeitimai:
 [Nr. XII-1231](../../pakeitimai/2014/XII-1231.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14522
 
-6. Sveikatos apsaugos ministerija ir jai pavaldžios valstybės institucijos pagal kompetenciją organizuoja nustatyto masto asmens ir visuomenės sveikatos priežiūrą joms pavaldžiose LNSS įstaigose. Sveikatos priežiūros įstaigose, kurių steigėja yra Krašto apsaugos ministerija, Teisingumo ministerija arba Vidaus reikalų ministerija, nustatyto masto sveikatos priežiūrą organizuoja atitinkamai Krašto apsaugos ministerija, Teisingumo ministerija, Vidaus reikalų ministerija arba joms pavaldžios valstybės institucijos.
+6. Sveikatos apsaugos ministerija ir jai pavaldžios valstybės institucijos pagal kompetenciją organizuoja nustatyto masto asmens ir visuomenės sveikatos priežiūrą LNSS įstaigose, kuriose Sveikatos apsaugos ministerija įgyvendina valstybės, kaip LNSS įstaigos savininkės ar dalininkės, teises ir pareigas. Sveikatos priežiūros įstaigose, kuriose valstybės, kaip LNSS įstaigos savininkės, teises ir pareigas įgyvendina Krašto apsaugos ministerija, Teisingumo ministerija arba Vidaus reikalų ministerija, nustatyto masto sveikatos priežiūrą organizuoja atitinkamai Krašto apsaugos ministerija, Teisingumo ministerija, Vidaus reikalų ministerija arba joms pavaldžios valstybės institucijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-456](../../pakeitimai/2021/XIV-456.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15474
 
 7. Tretinio LNSS sveikatos priežiūros paslaugų lygio įstaigos pirmine ir antrine sveikatos priežiūra gali verstis tik mokslo ir mokymo tikslais. Pirminės ir antrinės sveikatos priežiūros mastą ir apimtį nustato Sveikatos apsaugos ministerija.
 
@@ -1552,7 +1559,9 @@ reikalams tvarkyti
 
 1. Sveikatos apsaugos ministerija:
 
-1) steigia, reorganizuoja, likviduoja jos pavaldumui priskirtas įstaigas ir valdymo institucijas;
+1) įstatymų nustatytais atvejais įgyvendina valstybės, kaip sveikatinimo veiklos srityje veiklą vykdančių juridinių asmenų savininkės ar dalininkės, teises ir pareigas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-456](../../pakeitimai/2021/XIV-456.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15474
 
 2) analizuoja gyventojų sveikatos būklę ir jos raidos prognozę, dalyvauja rengiant Nacionalinį pažangos planą dėl nacionalinės sveikatinimo veiklos strateginių tikslų ir (arba) pažangos uždavinių, valstybės siekiamo sveikatos lygio rodiklių nustatymo;
 Straipsnio punkto pakeitimai:
@@ -1634,7 +1643,9 @@ Straipsnio punkto naikinimas:
 
 6) sudaro bendruomenės sveikatos tarybą, skiria jos pirmininką ir tvirtina šios tarybos nuostatus;
 
-7) steigia, reorganizuoja ar likviduoja pirminės sveikatos priežiūros įstaigas, farmacijos įmones ir vykdo jų steigėjos funkcijas;
+7) įstatymų nustatytais atvejais įgyvendina savivaldybės, kaip sveikatinimo veiklos srityje veiklą vykdančių juridinių asmenų savininkės ar dalininkės, teises ir pareigas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-456](../../pakeitimai/2021/XIV-456.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15474
 
 8) valdo jos pavaldumui priskirtas antrinio lygio sveikatos priežiūros įstaigas;
 
@@ -2201,7 +2212,7 @@ Jeigu Lietuvos Respublikos tarptautinėje sutartyje nustatyti kitokie reikalavim
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                        VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
 
 Priedas. Neteko galios nuo 2017-11-24
 Priedo naikinimas:
@@ -2561,3 +2572,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 2, 3, 16, 59-1, 59-2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-403](../../pakeitimai/2021/XIV-403.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14507
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 67 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-456](../../pakeitimai/2021/XIV-456.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15474
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 12, 61 ir 63 straipsnių pakeitimo įstatymas
