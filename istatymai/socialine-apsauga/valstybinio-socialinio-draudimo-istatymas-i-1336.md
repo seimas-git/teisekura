@@ -1109,9 +1109,10 @@ Straipsnio dalies pakeitimai:
 
 1. Draudėjai, apdraustieji asmenys ir kiti suinteresuoti asmenys (toliau šiame straipsnyje – suinteresuoti asmenys) turi teisę apskųsti Fondo valdybos teritorinių skyrių sprendimus ir veiksmus (neveikimą) Fondo valdybai. Fondo valdyba yra privaloma išankstinio ginčų nagrinėjimo ne teismo tvarka institucija.
 
-2. Skundai Fondo valdybai dėl Fondo valdybos teritorinių skyrių sprendimų ir veiksmų (neveikimo) nagrinėjami, jeigu jie pateikti per 20 darbo dienų nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo veiksmo atlikimą (neatlikimą) ar sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundai dėl sprendimų pensijų, rentų, šalpos išmokų ir pagal Lietuvos Respublikos profesionaliojo scenos meno įstatymą mokamų kompensacinių išmokų kūrybiniams darbuotojams skyrimo ir (ar) mokėjimo klausimais nagrinėjami, jeigu jie pateikti per 6 mėnesius nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas. Skundų nagrinėjimo tvarką Fondo valdyboje nustato Fondo valdybos direktorius.
+2. Skundai Fondo valdybai dėl Fondo valdybos teritorinių skyrių sprendimų ir veiksmų (neveikimo) nagrinėjami, jeigu jie pateikti per 20 darbo dienų nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo veiksmo atlikimą (neatlikimą) ar sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundai dėl sprendimų pensijų, rentų, šalpos išmokų, vienišo asmens išmokų ir pagal Lietuvos Respublikos profesionaliojo scenos meno įstatymą mokamų kompensacinių išmokų kūrybiniams darbuotojams skyrimo ir (ar) mokėjimo klausimais nagrinėjami, jeigu jie pateikti per 6 mėnesius nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas. Skundų nagrinėjimo Fondo valdyboje tvarką nustato Fondo valdybos direktorius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-883](../../pakeitimai/2017/XIII-824.md), 2017-12-12, paskelbta TAR 2017-12-28, i. k. 2017-21484
+[Nr. XIV-357](../../pakeitimai/2021/XIV-357.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13160
 
 3. Šio straipsnio 2 dalyje nustatytais terminais pateiktas skundas Fondo valdyboje turi būti išnagrinėtas ir sprendimas dėl jo turi būti priimtas ne vėliau kaip per 20 darbo dienų nuo skundo gavimo dienos. Šis terminas gali būti pratęstas dar iki 20 darbo dienų, jeigu skundui nagrinėti reikia papildomo tyrimo. Apie tai turi būti raštu pranešta suinteresuotam asmeniui.
 
@@ -1828,3 +1829,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 6, 10,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-124](../../pakeitimai/2020/XIII-3011--2021-01-01.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28980
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 12 ir 19 straipsnių pakeitimo įstatymo Nr. XIII-3011 pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-357](../../pakeitimai/2021/XIV-357.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13160
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 41 straipsnio pakeitimo įstatymas
